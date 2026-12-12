@@ -12,8 +12,6 @@ cheered the first dark days of my parting with the sea
 these pages are affectionately inscribed
 
 ===Chinese===
-谨以此书
-
 献给
 
 凯瑟琳·桑德森夫人（Mrs. Katherine Sanderson）
@@ -62,7 +60,7 @@ This perhaps is enough for me to say on this particular occasion about these, my
 This is what I always felt vaguely; and therefore the following pages rest like a true confession on matters of fact which to a friendly and charitable person may convey the inner truth of almost a lifetime. From sixteen to thirty-six cannot be called an age, yet it is a pretty long stretch of that sort of experience which teaches a man slowly to see and feel. It is for me a distinct period; and when I emerged from it into another air, as it were, and said to myself: “Now I must speak of these things or remain unknown to the end of my days,” it was with the ineradicable hope, that accompanies one through solitude as well as through a crowd, of ultimately, some day, at some moment, making myself understood.
 
 ===Chinese===
-这正是我一直模糊感受到的；因此，接下来的篇章如同真诚的忏悔般建立在事实之上，对于一位友善而宽容的读者，它们或许能传达几乎整整一生的内在真相。十六岁到三十六岁不能算作一个时代，但这是相当漫长的一段经历，它缓慢地教会人去观察与感受。于我而言，这是一个明确的时期；当我仿佛从中挣脱，步入另一种空气，对自己说："现在我必须谈论这些事，否则将至死默默无闻"时，心中怀抱着一种根深蒂固的希望——它陪伴我穿过孤独，也穿过人群——总有一天，在某一刻，我能让自己被理解。
+这正是我一直模糊感受到的；因此，接下来的篇章如同真诚的忏悔般建立在事实之上，对于一位友善而宽容的读者，它们或许能传达几乎整整一生的内在真相。十六岁到三十六岁不能算作一个时代，但这是相当漫长的一段经历，它缓慢地教会人去观察与感受。于我而言，这是一个明确的时期；当我仿佛从中挣脱，步入另一种空气，对自己说：“现在我必须谈论这些事，否则将至死默默无闻”时，心中怀抱着一种根深蒂固的希望——它陪伴我穿过孤独，也穿过人群——总有一天，在某一刻，我能让自己被理解。
 
 ===Original===
 And I have been! I have been understood as completely as it is possible to be understood in this, our world, which seems to be mostly composed of riddles. There have been things said about this book which have moved me profoundly; the more profoundly because they were uttered by men whose occupation was avowedly to understand, and analyze, and expound﻿—in a word, by literary critics. They spoke out according to their conscience, and some of them said things that made me feel both glad and sorry of ever having entered upon my confession. Dimly or clearly, they perceived the character of my intention and ended by judging me worthy to have made the attempt. They saw it was of a revealing character, but in some cases they thought that the revelation was not complete.
@@ -74,7 +72,7 @@ And I have been! I have been understood as completely as it is possible to be un
 One of them said: “In reading these chapters one is always hoping for the revelation; but the personality is never quite revealed. We can only say that this thing happened to Mr. Conrad, that he knew such a man and that thus life passed him leaving those memories. They are the records of the events of his life, not in every instance striking or decisive events but rather those haphazard events which for no definite reason impress themselves upon the mind and recur in memory long afterward as symbols of one knows not what sacred ritual taking place behind the veil.”
 
 ===Chinese===
-其中一位说道："在阅读这些篇章时，人们总是期待着揭示；但那个人格却从未完全显露。我们只能说，这件事发生在康拉德（Conrad）先生身上，他认识了这样一个人，生活就这样从他身边流过，留下了那些记忆。它们是他生活事件的记录，并非每一件都是惊人的或决定性的，而往往是那些偶然发生的、并无明确理由却铭刻于心的事件，在很久以后仍作为某种神圣仪式的象征在记忆中重现——那仪式在帷幕之后进行，令人不知其详。"
+其中一位说道：“在阅读这些篇章时，人们总是期待着揭示；但那个人格却从未完全显露。我们只能说，这件事发生在康拉德（Conrad）先生身上，他认识了这样一个人，生活就这样从他身边流过，留下了那些记忆。它们是他生活事件的记录，并非每一件都是惊人的或决定性的，而往往是那些偶然发生的、并无明确理由却铭刻于心的事件，在很久以后仍作为某种神圣仪式的象征在记忆中重现——那仪式在帷幕之后进行，令人不知其详。”
 
 ===Original===
 To this I can only say that this book written in perfect sincerity holds back nothing﻿—unless the mere bodily presence of the writer. Within these pages I make a full confession not of my sins but of my emotions. It is the best tribute my piety can offer to the ultimate shapers of my character, convictions, and, in a sense, destiny﻿—to the imperishable sea, to the ships that are no more, and to the simple men who have had their day.
@@ -98,9 +96,9 @@ J. C.
 
 ===Chinese===
 
-> "……盖因此一奇迹或此一奇观，
+> “……盖因此一奇迹或此一奇观，
 
-> 令我惶惑不已。"
+> 令我惶惑不已。”
 
 ===Original===
 
@@ -128,19 +126,19 @@ Landfall and Departure mark the rhythmical swing of a seaman's life and of a shi
 A "Departure" is not what a vain people of landsmen may think. The term "Landfall" is more easily understood; you fall in with the land, and it is a matter of a quick eye and of a clear atmosphere. The Departure is not the ship's going away from her port any more than the Landfall can be looked upon as the synonym of arrival. But there is this difference in the Departure: that the term does not imply so much a sea event as a definite act entailing a process—the precise observation of certain landmarks by means of the compass card.
 
 ===Chinese===
-"离港定位"并非陆居者自以为是的那样。"抵港"这个词更容易理解——你与陆地猝然相遇，那是眼疾与天清气朗之事。离港定位不等于船舶驶离母港，正如抵港也不能视作到达的同义词。但离港定位有一层不同之处：这个术语与其说暗示一个海事事件，不如说指向一个包含过程的确定行为——即借助罗经卡精确观测若干地标。
+“离港定位”并非陆居者自以为是的那样。“抵港”这个词更容易理解——你与陆地猝然相遇，那是眼疾与天清气朗之事。离港定位不等于船舶驶离母港，正如抵港也不能视作到达的同义词。但离港定位有一层不同之处：这个术语与其说暗示一个海事事件，不如说指向一个包含过程的确定行为——即借助罗经卡精确观测若干地标。
 
 ===Original===
 Your Landfall, be it a peculiarly-shaped mountain, a rocky headland, or a stretch of sand-dunes, you meet at first with a single glance. Further recognition will follow in due course; but essentially a Landfall, good or bad, is made and done with at the first cry of "Land ho!" The Departure is distinctly a ceremony of navigation. A ship may have left her port some time before; she may have been at sea, in the fullest sense of the phrase, for days; but, for all that, as long as the coast she was about to leave remained in sight, a southern-going ship of yesterday had not in the sailor's sense begun the enterprise of a passage.
 
 ===Chinese===
-无论你的抵港之物是形貌奇崛的山、嶙峋的岬角，还是一带沙丘，你一眼便将其纳入视野。进一步的辨认自会接踵而至；但本质上，一次抵港——无论好坏——在第一声"陆地！"的呼喊中便已完成。离港定位则显然是一场航海的仪式。一艘船或许早已驶离母港多日；它可能已在最完整的意义上漂泊于海上数天；但尽管如此，只要它即将告别的海岸仍在视线之内，一艘南行的旧式船舶在水手的意义上便尚未真正开启一段航程。
+无论你的抵港之物是形貌奇崛的山、嶙峋的岬角，还是一带沙丘，你一眼便将其纳入视野。进一步的辨认自会接踵而至；但本质上，一次抵港——无论好坏——在第一声“陆地！”的呼喊中便已完成。离港定位则显然是一场航海的仪式。一艘船或许早已驶离母港多日；它可能已在最完整的意义上漂泊于海上数天；但尽管如此，只要它即将告别的海岸仍在视线之内，一艘南行的旧式船舶在水手的意义上便尚未真正开启一段航程。
 
 ===Original===
 The taking of Departure, if not the last sight of the land, is, perhaps, the last professional recognition of the land on the part of a sailor. It is the technical, as distinguished from the sentimental, "goodbye." Henceforth he has done with the coast astern of his ship. It is a matter personal to the man. It is not the ship that takes her departure; the seaman takes his Departure by means of cross-bearings which fix the place of the first tiny pencil-cross on the white expanse of the track-chart, where the ship's position at noon shall be marked by just such another tiny pencil cross for every day of her passage. And there may be sixty, eighty, any number of these crosses on the ship's track from land to land. The greatest number in my experience was a hundred and thirty of such crosses from the pilot station at the Sand Heads in the Bay of Bengal to the Scilly's light. A bad passage…
 
 ===Chinese===
-离港定位，即便不是最后一眼望见陆地，至少是水手对陆地最后一次专业性的认知。这是技术性的、区别于感伤的"道别"。从此他便与船尾后方的海岸一刀两断。这纯粹是个人之事。离港定位并非船舶所为；是水手本人通过交叉方位测定，在航迹图的白色旷野上落下第一个微小的铅笔十字，此后每一天正午船舶的位置都将以同样微小的铅笔十字标出。从陆地到陆地的航线上，这样的十字可能有六十个、八十个乃至更多。以我的经验，最多的一次是从孟加拉湾（Bay of Bengal）沙头（the Sand Heads）引航站到锡利群岛（the Scilly Isles）灯塔之间的一百三十个十字。一次糟糕的航程……
+离港定位，即便不是最后一眼望见陆地，至少是水手对陆地最后一次专业性的认知。这是技术性的、区别于感伤的“道别”。从此他便与船尾后方的海岸一刀两断。这纯粹是个人之事。离港定位并非船舶所为；是水手本人通过交叉方位测定，在航迹图的白色旷野上落下第一个微小的铅笔十字，此后每一天正午船舶的位置都将以同样微小的铅笔十字标出。从陆地到陆地的航线上，这样的十字可能有六十个、八十个乃至更多。以我的经验，最多的一次是从孟加拉湾（Bay of Bengal）沙头（the Sand Heads）引航站到锡利群岛（the Scilly Isles）灯塔之间的一百三十个十字。一次糟糕的航程……
 
 ===Original===
 A Departure, the last professional sight of land, is always good, or at least good enough. For, even if the weather be thick, it does not matter much to a ship having all the open sea before her bows. A Landfall may be good or bad. You encompass the earth with one particular spot of it in your eye. In all the devious tracings the course of a sailing-ship leaves upon the white paper of a chart she is always aiming for that one little spot—maybe a small island in the ocean, a single headland upon the long coast of a continent, a lighthouse on a bluff, or simply the peaked form of a mountain like an ant-heap afloat upon the waters. But if you have sighted it on the expected bearing, then that Landfall is good. Fogs, snowstorms, gales thick with clouds and rain—those are the enemies of good Landfalls.
@@ -172,9 +170,9 @@ The good MacW﻿—﻿— would not even come out to his meals, and fed solitari
 But a grumpy recluse cannot worry his subordinates, whereas the man in whom the sense of duty is strong (or, perhaps, only the sense of self-importance), and who persists in airing on deck his moroseness all day—and perhaps half the night—becomes a grievous infliction. He walks the poop darting gloomy glances, as though he wished to poison the sea, and snaps your head off savagely whenever you happen to blunder within earshot. And these vagaries are the harder to bear patiently, as becomes a man and an officer, because no sailor is really good-tempered during the first few days of a voyage. There are regrets, memories, the instinctive longing for the departed idleness, the instinctive hate of all work. Besides, things have a knack of going wrong at the start, especially in the matter of irritating trifles. And there is the abiding thought of a whole year of more or less hard life before one, because there was hardly a southern-going voyage in the yesterday of the sea which meant anything less than a twelvemonth. Yes; it needed a few days after the taking of your departure for a ship’s company to shake down into their places, and for the soothing deep-water ship routine to establish its beneficent sway.
 
 ===Chinese===
-那是在你完成离港定位（Departure）之后的时日，船长的精神会以低沉的嗓音与你交谈，仿佛来自神庙的至圣所；因为，无论你称它为庙宇还是"水上地狱"——就像某些船被叫的那样——船长的舱室无疑是每艘船里最庄严的所在。
+那是在你完成离港定位（Departure）之后的时日，船长的精神会以低沉的嗓音与你交谈，仿佛来自神庙的至圣所；因为，无论你称它为庙宇还是“水上地狱”——就像某些船被叫的那样——船长的舱室无疑是每艘船里最庄严的所在。
 
-善良的麦克沃——船长甚至不肯出来用餐，独自在至圣所里用一个铺着白餐巾的托盘进食。我们的管事从那里端出空空如也的餐盘时，总会投去一抹嘲讽的目光。这种对家园的思念——它压倒了许多已婚水手——并未剥夺麦克沃——船长的正当食欲。事实上，管事几乎总会走到我面前（我当时坐在船长席、餐桌主位），用庄重的低语说："船长要再来一片肉和两个土豆。"我们这些官员能听见他在卧铺上辗转反侧，或轻轻打鼾，或深叹一口气，或在浴室里哗哗冲水、吹气；我们仿佛通过钥匙孔向他汇报。而他那和蔼性格的巅峰体现在于：我们得到的答复总是以一种极为温和友善的语调发出。有些船长在独处期间总是闷闷不乐，仿佛你的声音本身就是一种伤害和侮辱。
+善良的麦克沃——船长甚至不肯出来用餐，独自在至圣所里用一个铺着白餐巾的托盘进食。我们的管事从那里端出空空如也的餐盘时，总会投去一抹嘲讽的目光。这种对家园的思念——它压倒了许多已婚水手——并未剥夺麦克沃——船长的正当食欲。事实上，管事几乎总会走到我面前（我当时坐在船长席、餐桌主位），用庄重的低语说：“船长要再来一片肉和两个土豆。”我们这些官员能听见他在卧铺上辗转反侧，或轻轻打鼾，或深叹一口气，或在浴室里哗哗冲水、吹气；我们仿佛通过钥匙孔向他汇报。而他那和蔼性格的巅峰体现在于：我们得到的答复总是以一种极为温和友善的语调发出。有些船长在独处期间总是闷闷不乐，仿佛你的声音本身就是一种伤害和侮辱。
 
 但一个脾气乖戾的隐士不会折磨下属；而那种责任感强烈（或者，也许仅仅是自尊心作祟）的人，却整天——甚至大半夜——在甲板上散发他的阴郁，便成了令人痛苦的折磨。他在艉楼上踱步，投射阴沉的目光，仿佛要给大海下毒，只要你稍有不慎闯入他的听力范围，他便凶狠地把你骂个狗血喷头。而这些乖张行径更难让人以男子汉和军官应有的风度去忍耐，因为没有哪个水手在航程的头几天真的脾气好。有遗憾、有回忆，有对已逝闲暇的本能渴望，有对一切劳作的本能厌恶。况且，事情往往在开头就出差错，尤其是那些令人恼火的琐事。还有一个挥之不去的念头：前方是整整一年或多或少的艰苦生活，因为在过去的航海岁月里，向南的航程几乎没有少于十二个月的。是的；启航之后需要几天时间，船员们才能各就各位，让令人宽慰的深海船舶日常建立起它那仁慈的统治。
 
@@ -190,13 +188,13 @@ Then is the spirit of the ship’s commander stirred strongly again. But it is n
 
 在别处，日子、星期和月份都不会像在海上那样迅速坠入过去。它们仿佛被轻易地抛在船尾，就像船尾旋涡中的轻盈气泡，消失在一片巨大的静寂中——你的船在这静寂里继续前行，带着某种魔幻般的效果。日子过去了，星期过去了，月份过去了。唯有大风才能扰乱船舶的有序生活；而那种似乎笼罩着船员们声音的、不可动摇的单调魔咒，唯有在抵港（Landfall）在望时才会被打破。
 
-届时，船长的精神再次被强烈唤醒。但这一次，它不再寻求独处，不再蛰伏不动、躲在小舱室里，以良好的食欲自慰。当即将见到陆地时，船长的精神被一种不可征服的不安所折磨。它似乎无法在船长室的至圣所里连续待上几秒钟；它会走到甲板上，透过紧张的双眼向前凝望，随着那一刻的临近。它被置于高度警惕的紧张状态中。与此同时，船长的身体正因食欲不振而衰弱——至少我的经验如此，尽管"衰弱"或许并非确切的词。更确切地说，它因对食物、睡眠以及海上生活中那些普通舒适（无论它们是什么）的漠视而升华。在我所知的一两个案例中，这种对生存粗陋需求的超脱，在饮酒问题上令人遗憾地不够彻底。
+届时，船长的精神再次被强烈唤醒。但这一次，它不再寻求独处，不再蛰伏不动、躲在小舱室里，以良好的食欲自慰。当即将见到陆地时，船长的精神被一种不可征服的不安所折磨。它似乎无法在船长室的至圣所里连续待上几秒钟；它会走到甲板上，透过紧张的双眼向前凝望，随着那一刻的临近。它被置于高度警惕的紧张状态中。与此同时，船长的身体正因食欲不振而衰弱——至少我的经验如此，尽管“衰弱”或许并非确切的词。更确切地说，它因对食物、睡眠以及海上生活中那些普通舒适（无论它们是什么）的漠视而升华。在我所知的一两个案例中，这种对生存粗陋需求的超脱，在饮酒问题上令人遗憾地不够彻底。
 
 ===Original===
 But these two cases were, properly speaking, pathological cases, and the only two in all my sea experience. In one of these two instances of a craving for stimulants, developed from sheer anxiety, I cannot assert that the man’s seamanlike qualities were impaired in the least. It was a very anxious case, too, the land being made suddenly, close-to, on a wrong bearing, in thick weather, and during a fresh onshore gale. Going below to speak to him soon after, I was unlucky enough to catch my captain in the very act of hasty cork-drawing. The sight, I may say, gave me an awful scare. I was well aware of the morbidly sensitive nature of the man. Fortunately, I managed to draw back unseen, and, taking care to stamp heavily with my sea-boots at the foot of the cabin stairs, I made my second entry. But for this unexpected glimpse, no act of his during the next twenty-four hours could have given me the slightest suspicion that all was not well with his nerve.
 
 ===Chinese===
-但严格来说，这两起案例属于病态案例，是我整个航海生涯中仅有的两例。在这两例因纯粹焦虑而产生的对刺激物的渴望中，我不能断言那个人的水手品质受到了丝毫损害。那也是一个非常令人焦虑的案例：陆地突然出现，距离很近，方位错误，天气浓雾弥漫，还刮着强劲的离岸风。不久后我下舱去和他说话，倒霉得很，恰好撞见船长正匆忙地拔瓶塞。我得说，这一幕把我吓坏了。我深知这个人病态的敏感天性。幸运的是，我设法悄无声息地退了回去，并且特意在舱室楼梯脚下重重地踩了几下我的航海靴，然后才再次进去。若非这意外的一瞥，他在接下来二十四小时里的任何举动都不会让我对他的神经状态产生丝毫怀疑。
+但严格来说，这两起案例属于病态案例，是我整个航海生涯中仅有的两例。在这两例因纯粹焦虑而产生的对刺激物的渴望中，我不能断言那个人的水手品质受到了丝毫损害。那也是一个非常令人焦虑的案例：陆地突然出现，距离很近，方位错误，天气浓雾弥漫，还刮着强劲的向岸风。不久后我下舱去和他说话，倒霉得很，恰好撞见船长正匆忙地拔瓶塞。我得说，这一幕把我吓坏了。我深知这个人病态的敏感天性。幸运的是，我设法悄无声息地退了回去，并且特意在舱室楼梯脚下重重地踩了几下我的航海靴，然后才再次进去。若非这意外的一瞥，他在接下来二十四小时里的任何举动都不会让我对他的神经状态产生丝毫怀疑。
 
 ### III / 第三篇
 
@@ -213,34 +211,34 @@ He shook hands with me, and pronounced the memorable words:
 "If you happen to be in want of employment, remember that as long as I have a ship you have a ship, too."
 
 ===Chinese===
-"考上之后有船想上了吗？"
+“考上之后有船想上了吗？”
 我答说毫无头绪。
 他同我握手，说出了那句令人难忘的话：
-"要是碰上需要找活儿干的时候，记住：只要我有船，你就有一条船。"
+“要是碰上需要找活儿干的时候，记住：只要我有船，你就有一条船。”
 
 ===Original===
 In the way of compliment there is nothing to beat this from a ship's captain to his second mate at the end of a voyage, when the work is over and the subordinate is done with. And there is a pathos in that memory, for the poor fellow never went to sea again after all. He was already ailing when we passed St. Helena; was laid up for a time when we were off the Western Islands, but got out of bed to make his Landfall. He managed to keep up on deck as far as the Downs, where, giving his orders in an exhausted voice, he anchored for a few hours to send a wire to his wife and take aboard a North Sea pilot to help him sail the ship up the east coast. He had not felt equal to the task by himself, for it is the sort of thing that keeps a deep-water man on his feet pretty well night and day.
 
 ===Chinese===
-在船长对二副所能说出的恭维话中，航行结束、工作完成、下属即将离去时，没有什么比这更动人的了。这段记忆里有一种感伤，因为可怜的B船长终究再也没有出过海。我们经过圣赫勒拿岛时他就已经病了；船到西群岛一带，他卧床不起了一阵子，但还是挣扎着起床，完成了他的"抵港"（Landfall）。他勉强撑到甲板上，在船驶入当斯锚地（the Downs）时，以声嘶力竭的嗓音下达了指令，让船抛锚几个小时——他给妻子发了一封电报，并从北海请来一位引航员，协助他把船沿东海岸开上去。他觉得自己已无力独自完成这一程，因为那种活儿是要让远洋水手夜以继日、几乎不眠不休地守着的。
+在船长对二副所能说出的恭维话中，航行结束、工作完成、下属即将离去时，没有什么比这更动人的了。这段记忆里有一种感伤，因为可怜的B船长终究再也没有出过海。我们经过圣赫勒拿岛时他就已经病了；船到西群岛（Western Islands，即亚速尔群岛）一带，他卧床不起了一阵子，但还是挣扎着起床，完成了他的“抵港”（Landfall）。他勉强撑到甲板上，在船驶入当斯锚地（the Downs）时，以声嘶力竭的嗓音下达了指令，让船抛锚几个小时——他给妻子发了一封电报，并从北海请来一位引航员，协助他把船沿东海岸开上去。他觉得自己已无力独自完成这一程，因为那种活儿是要让远洋水手夜以继日、几乎不眠不休地守着的。
 
 ===Original===
 When we arrived in Dundee, Mrs. B— was already there, waiting to take him home. We travelled up to London by the same train; but by the time I had managed to get through with my examination the ship had sailed on her next voyage without him, and, instead of joining her again, I went by request to see my old commander in his home. This is the only one of my captains I have ever visited in that way. He was out of bed by then, "quite convalescent," as he declared, making a few tottering steps to meet me at the sitting-room door. Evidently he was reluctant to take his final cross-bearings of this earth for a Departure on the only voyage to an unknown destination a sailor ever undertakes. And it was all very nice—the large, sunny room; his deep easy-chair in a bow window, with pillows and a footstool; the quiet, watchful care of the elderly, gentle woman who had borne him five children, and had not, perhaps, lived with him more than five full years out of the thirty or so of their married life. There was also another woman there in a plain black dress, quite grey-haired, sitting very erect on her chair with some sewing, from which she snatched side-glances in his direction, and uttering not a single word during all the time of my call. Even when, in due course, I carried over to her a cup of tea, she only nodded at me silently, with the faintest ghost of a smile on her tight-set lips. I imagine she must have been a maiden sister of Mrs. B— come to help nurse her brother-in-law. His youngest boy, a latecomer, a great cricketer it seemed, twelve years old or thereabouts, chattered enthusiastically of the exploits of W. G. Grace. And I remember his eldest son, too, a newly-fledged doctor, who took me out to smoke in the garden, and, shaking his head with professional gravity, but with genuine concern, muttered: "Yes, but he doesn't get back his appetite. I don't like that—I don't like that at all." The last sight of Captain B— I had was as he nodded his head to me out of the bow window when I turned round to close the front gate.
 
 ===Chinese===
-我们抵达邓迪时，B夫人已经在那里等着接他回家。我们搭同一班火车去了伦敦；可等我好不容易通过考试时，那条船已经不带他，开了下一趟航程。我没有重新上船，而是受邀去老船长家中探望。这是我唯一一次这样去拜访我船上的某位船长。他那时已经下了床，自称"完全康复"，颤颤巍巍地走了几步，到起居室门口迎接我。显然，他不情愿在这地球上做最后一次定位观测，为那趟唯有水手才会踏上的、目的地未知的航行做"离港定位"（Departure）。屋子里一切都那么好：宽敞明亮的房间，弓形窗前那把放着靠垫和脚凳的深坐大扶手椅，还有那位温柔年长的妇人——她为他生了五个孩子，在三十多年的婚姻里，和他真正在一起的日子大概不超过五年——那种安静而专注的照拂。房间里还有一位穿素净黑衣的妇人，头发已花白，端端正正地坐在椅子上做针线活，时不时侧过头看他一眼，在我造访的全部时间里一言不发。即便我适时端了茶给她，她也只是无声地点点头，紧闭的嘴唇上掠过一丝极淡的笑意。我猜她一定是B夫人的未婚姐姐，来帮忙照顾她姐夫的。最小的儿子，大概是老来得子，看上去极爱打板球，约莫十二岁，兴高采烈地讲着W. G. 格雷斯（W. G. Grace）的战绩。我还记得他的长子，一个刚出道的医生，带我去花园里抽烟，以医生的严肃而又带着真诚的忧虑摇着头低声说："是啊，可他胃口一直没回来。这可不好——这可一点都不好。"我最后一次见到B船长，是他从弓形窗里朝我点头致意，而我正转身去关上院门。
+我们抵达邓迪时，B夫人已经在那里等着接他回家。我们搭同一班火车去了伦敦；可等我好不容易通过考试时，那条船已经不带他，开了下一趟航程。我没有重新上船，而是受邀去老船长家中探望。这是我唯一一次这样去拜访我船上的某位船长。他那时已经下了床，自称“完全康复”，颤颤巍巍地走了几步，到起居室门口迎接我。显然，他不情愿在这地球上做最后一次定位观测，为那趟唯有水手才会踏上的、目的地未知的航行做“离港定位”（Departure）。屋子里一切都那么好：宽敞明亮的房间，弓形窗前那把放着靠垫和脚凳的深坐大扶手椅，还有那位温柔年长的妇人——她为他生了五个孩子，在三十多年的婚姻里，和他真正在一起的日子大概不超过五年——那种安静而专注的照拂。房间里还有一位穿素净黑衣的妇人，头发已花白，端端正正地坐在椅子上做针线活，时不时侧过头看他一眼，在我造访的全部时间里一言不发。即便我适时端了茶给她，她也只是无声地点点头，紧闭的嘴唇上掠过一丝极淡的笑意。我猜她一定是B夫人的未婚姐姐，来帮忙照顾她姐夫的。最小的儿子，大概是老来得子，看上去极爱打板球，约莫十二岁，兴高采烈地讲着W. G. 格雷斯（W. G. Grace）的战绩。我还记得他的长子，一个刚出道的医生，带我去花园里抽烟，以医生的严肃而又带着真诚的忧虑摇着头低声说：“是啊，可他胃口一直没回来。这可不好——这可一点都不好。”我最后一次见到B船长，是他从弓形窗里朝我点头致意，而我正转身去关上院门。
 
 ===Original===
 It was a distinct and complete impression, something that I don't know whether to call a Landfall or a Departure. Certainly he had gazed at times very fixedly before him with the Landfall's vigilant look, this sea-captain seated incongruously in a deep-backed chair. He had not then talked to me of employment, of ships, of being ready to take another command; but he had discoursed of his early days, in the abundant but thin flow of a wilful invalid's talk. The women looked worried, but sat still, and I learned more of him in that interview than in the whole eighteen months we had sailed together. It appeared he had "served his time" in the copper-ore trade, the famous copper-ore trade of old days between Swansea and the Chilean coast, coal out and ore in, deep-loaded both ways, as if in wanton defiance of the great Cape Horn seas—a work, this, for staunch ships, and a great school of staunchness for West-Country seamen. A whole fleet of copper-bottomed barques, as strong in rib and planking, as well-found in gear, as ever was sent upon the seas, manned by hardy crews and commanded by young masters, was engaged in that now long defunct trade. "That was the school I was trained in," he said to me almost boastfully, lying back amongst his pillows with a rug over his legs. And it was in that trade that he obtained his first command at a very early age. It was then that he mentioned to me how, as a young commander, he was always ill for a few days before making land after a long passage. But this sort of sickness used to pass off with the first sight of a familiar landmark. Afterwards, he added, as he grew older, all that nervousness wore off completely; and I observed his weary eyes gaze steadily ahead, as if there had been nothing between him and the straight line of sea and sky, where whatever a seaman is looking for is first bound to appear. But I have also seen his eyes rest fondly upon the faces in the room, upon the pictures on the wall, upon all the familiar objects of that home, whose abiding and clear image must have flashed often on his memory in times of stress and anxiety at sea. Was he looking out for a strange Landfall, or taking with an untroubled mind the bearings for his last Departure?
 
 ===Chinese===
-这是一种分明而完整的印象，我不知道该称之为"抵港"（Landfall）还是"离港定位"（Departure）。诚然，这位海船船长坐在深靠背椅里，姿态与周遭格格不入，有时却以抵港（Landfall）时特有的那种警觉目光，极专注地凝望着前方。他没有和我谈论谋职、船只或准备再掌一回舵；而是聊起了早年的经历，像一位固执的病人那样，说起来滔滔不绝却有气无力。两位妇人面有忧色，却静静坐着；那次会面让我对他的了解，比同船十八个月的朝夕相处还要多。看来他曾在铜矿石贸易中"熬过学徒期"，那是斯旺西（Swansey）与智利海岸之间著名的铜矿石贸易——去时装煤，回时装矿石，来回都是满载，仿佛存心向合恩角（Cape Horn）的巨浪挑衅。这是考验坚船的差事，也是西郡水手磨砺坚韧的大学堂。整整一支铜底三桅帆船（barque）船队——肋骨与板壁之坚固、索具之精良，在派往大海的所有船只中首屈一指——由强悍的水手驾驶、年轻船长指挥，从事着这项早已消亡的贸易。"那就是我受训的学堂，"他几乎是炫耀地对我说，靠回靠垫，腿上盖着毯子。他就是在那行当里，年纪轻轻便获得了第一条船的指挥权。正是那时，他向我提起，作为一个年轻的船长，长途航行后每次快要看见陆地之前的几天，他总会生病。但这种病一看到熟悉的地标就会不药而愈。后来他补充说，年岁渐长后，这种紧张感便完全消退了。我看见他疲惫的目光定定地望向前方，仿佛他与海天之间那条直线之间空无一物，而水手要找的任何东西，最先必定出现在那条线上。可我也看见他的目光深情地停留在室内的每一张面庞、墙上的每一幅画、家中每一件熟悉的物件上——在海上紧张焦虑的日子里，那个恒久而清晰的家的影像必定常常闪现于他的记忆。他是在眺望一个陌生的抵港（Landfall），还是正以平静的心态为他最后的离港定位（Departure）测定方位？
+这是一种分明而完整的印象，我不知道该称之为“抵港”（Landfall）还是“离港定位”（Departure）。诚然，这位海船船长坐在深靠背椅里，姿态与周遭格格不入，有时却以抵港（Landfall）时特有的那种警觉目光，极专注地凝望着前方。他没有和我谈论谋职、船只或准备再掌一回舵；而是聊起了早年的经历，像一位固执的病人那样，说起来滔滔不绝却有气无力。两位妇人面有忧色，却静静坐着；那次会面让我对他的了解，比同船十八个月的朝夕相处还要多。看来他曾在铜矿石贸易中“熬过学徒期”，那是斯旺西（Swansea）与智利海岸之间著名的铜矿石贸易——去时装煤，回时装矿石，来回都是满载，仿佛存心向合恩角（Cape Horn）的巨浪挑衅。这是考验坚船的差事，也是西郡水手磨砺坚韧的大学堂。整整一支铜底三桅帆船（barque）船队——肋骨与板壁之坚固、索具之精良，在派往大海的所有船只中首屈一指——由强悍的水手驾驶、年轻船长指挥，从事着这项早已消亡的贸易。“那就是我受训的学堂，”他几乎是炫耀地对我说，靠回靠垫，腿上盖着毯子。他就是在那行当里，年纪轻轻便获得了第一条船的指挥权。正是那时，他向我提起，作为一个年轻的船长，长途航行后每次快要看见陆地之前的几天，他总会生病。但这种病一看到熟悉的地标就会不药而愈。后来他补充说，年岁渐长后，这种紧张感便完全消退了。我看见他疲惫的目光定定地望向前方，仿佛他与海天之间那条直线之间空无一物，而水手要找的任何东西，最先必定出现在那条线上。可我也看见他的目光深情地停留在室内的每一张面庞、墙上的每一幅画、家中每一件熟悉的物件上——在海上紧张焦虑的日子里，那个恒久而清晰的家的影像必定常常闪现于他的记忆。他是在眺望一个陌生的抵港（Landfall），还是正以平静的心态为他最后的离港定位（Departure）测定方位？
 
 ===Original===
 It is hard to say; for in that voyage from which no man returns Landfall and Departure are instantaneous, merging together into one moment of supreme and final attention. Certainly I do not remember observing any sign of faltering in the set expression of his wasted face, no hint of the nervous anxiety of a young commander about to make land on an uncharted shore. He had had too much experience of Departures and Landfalls! And had he not "served his time" in the famous copper-ore trade out of the Bristol Channel, the work of the staunchest ships afloat, and the school of staunch seamen?
 
 ===Chinese===
-这很难说得清；因为在那趟无人归返的航行中，抵港（Landfall）与离港定位（Departure）是同时发生的，在那至高而终极的一刻融为一体。我确实记得，他那憔悴的面容上凝固的表情里没有任何犹疑的迹象，全无一个年轻船长即将在未知海岸登陆时会有的那种紧张焦虑。他经历过太多的离港定位（Departure）和抵港（Landfall）了！况且，他不是曾在布里斯托尔海峡（Bristol Channel）外那著名的铜矿石贸易中"熬过学徒期"吗？那是最坚固的船只才能胜任的差事，也是培养坚韧水手的大学堂。
+这很难说得清；因为在那趟无人归返的航行中，抵港（Landfall）与离港定位（Departure）是同时发生的，在那至高而终极的一刻融为一体。我确实记得，他那憔悴的面容上凝固的表情里没有任何犹疑的迹象，全无一个年轻船长即将在未知海岸登陆时会有的那种紧张焦虑。他经历过太多的离港定位（Departure）和抵港（Landfall）了！况且，他不是曾在布里斯托尔海峡（Bristol Channel）外那著名的铜矿石贸易中“熬过学徒期”吗？那是最坚固的船只才能胜任的差事，也是培养坚韧水手的大学堂。
 
 ## Emblems of Hope / 希望之徽
 
@@ -254,37 +252,37 @@ Your journalist, whether he takes charge of a ship or a fleet, almost invariably
 ===Chinese===
 锚要起，必先落——这一浅显到近乎愚蠢的道理，把我径直引向了我国日报上航海语言日趋庸俗化的话题。
 
-你的记者，无论写的是单船还是舰队，几乎一成不变地写"抛锚"。然而锚从未被"抛"过，对技术语言的随意亵渎，无异于对成熟语言的清晰、精确与优美犯下的罪行。
+你的记者，无论写的是单船还是舰队，几乎一成不变地写“抛锚”。然而锚从未被“抛”过，对技术语言的随意亵渎，无异于对成熟语言的清晰、精确与优美犯下的罪行。
 
 ===Original===
 An anchor is a forged piece of iron, admirably adapted to its end, and technical language is an instrument wrought into perfection by ages of experience, a flawless thing for its purpose. An anchor of yesterday (because nowadays there are contrivances like mushrooms and things like claws, of no particular expression or shape—just hooks)—an anchor of yesterday is in its way a most efficient instrument. To its perfection its size bears witness, for there is no other appliance so small for the great work it has to do. Look at the anchors hanging from the cat-heads of a big ship! How tiny they are in proportion to the great size of the hull! Were they made of gold they would look like trinkets, like ornamental toys, no bigger in proportion than a jewelled drop in a woman's ear. And yet upon them will depend, more than once, the very life of the ship.
 
 ===Chinese===
-锚是锻铁铸就的器具，与其使命天造地设；而技术语言则是千百年经验锤炼而成的精密仪器，完美无瑕。昨日之锚——因为如今已有了蘑菇状的、爪子状的种种新玩意儿，形不成形，意不成意，不过是一些钩子罢了——昨日之锚自有一种高效得令人叹服的品格。它的尺寸便是它完美的明证：没有别的器具能在如此小巧的身躯里完成如此艰巨的工作。看看大船猫头（cat-head）上悬挂的那些锚吧！与硕大的船体相比，它们何其渺小！即便用黄金铸就，看上去也不过是些小饰件、小摆设，大小不过如妇人耳垂上一颗镶嵌宝石的水滴。然而，这颗"水滴"一旦失效，船的性命便岌岌可危——而且不止一次。
+锚是锻铁铸就的器具，与其使命天造地设；而技术语言则是千百年经验锤炼而成的精密仪器，完美无瑕。昨日之锚——因为如今已有了蘑菇状的、爪子状的种种新玩意儿，形不成形，意不成意，不过是一些钩子罢了——昨日之锚自有一种高效得令人叹服的品格。它的尺寸便是它完美的明证：没有别的器具能在如此小巧的身躯里完成如此艰巨的工作。看看大船猫头（cat-head）上悬挂的那些锚吧！与硕大的船体相比，它们何其渺小！即便用黄金铸就，看上去也不过是些小饰件、小摆设，大小不过如妇人耳垂上一颗镶嵌宝石的水滴。然而，这颗“水滴”一旦失效，船的性命便岌岌可危——而且不止一次。
 
 ===Original===
 An anchor is forged and fashioned for faithfulness; give it ground that it can bite, and it will hold till the cable parts, and then, whatever may afterwards befall its ship, that anchor is "lost." The honest, rough piece of iron, so simple in appearance, has more parts than the human body has limbs: the ring, the stock, the crown, the flukes, the palms, the shank. All this, according to the journalist, is "cast" when a ship arriving at an anchorage is brought up.
 
 ===Chinese===
-锚从锻造之日起便注定要忠贞不渝；只要给它一口能咬住的底质，它便死死抓住不放，直到锚链断裂——此后，无论它的船遭遇什么，那枚锚都算"丢了"。这块朴实粗砺的铁疙瘩，看上去如此简单，零件之多却超过了人体的肢节：环（ring）、横杆（stock）、冠（crow crown）、锚爪（flukes）、锚掌（palms）、锚杆（shank）。而在记者笔下，当一艘船抵达锚地停泊时，所有这一切都被"抛"了出去。
+锚从锻造之日起便注定要忠贞不渝；只要给它一口能咬住的底质，它便死死抓住不放，直到锚链断裂——此后，无论它的船遭遇什么，那枚锚都算“丢了”。这块朴实粗砺的铁疙瘩，看上去如此简单，零件之多却超过了人体的肢节：环（ring）、横杆（stock）、冠（crown）、锚爪（flukes）、锚掌（palms）、锚杆（shank）。而在记者笔下，当一艘船抵达锚地停泊时，所有这一切都被“抛”了出去。
 
 ===Original===
 This insistence in using the odious word arises from the fact that a particularly benighted landsman must imagine the act of anchoring as a process of throwing something overboard, whereas the anchor ready for its work is already overboard, and is not thrown over, but simply allowed to fall. It hangs from the ship's side at the end of a heavy, projecting timber called the cat-head, in the bight of a short, thick chain whose end link is suddenly released by a blow from a top-maul or the pull of a lever when the order is given. And the order is not "Heave over!" as the paragraphist seems to imagine, but "Let go!"
 
 ===Chinese===
-之所以顽固地使用这个令人生厌的词，是因为那些特别不开窍的陆上人，必定把下锚想象成把什么东西往船外扔的过程。然而，准备就绪的锚早已悬在船外，它不是被"抛"出去的，而是被"放"下去的。它挂在船舷外侧一根沉重的、向前伸出的粗木头——猫头——的末端，悬在一段短而粗的锚链的弯弧里，一声令下，以锤击顶桅锤或扳动杠杆，链端的最后一节便骤然松脱。而那声令下，绝不是诸位记者臆想中的"抛出去！"（Heave over!），而是"松！"（Let go!）
+之所以顽固地使用这个令人生厌的词，是因为那些特别不开窍的陆上人，必定把下锚想象成把什么东西往船外扔的过程。然而，准备就绪的锚早已悬在船外，它不是被“抛”出去的，而是被“放”下去的。它挂在船舷外侧一根沉重的、向前伸出的粗木头——猫头——的末端，悬在一段短而粗的锚链的弯弧里，一声令下，以锤击顶桅锤或扳动杠杆，链端的最后一节便骤然松脱。而那声令下，绝不是诸位记者臆想中的“抛出去！”（Heave over!），而是“松！”（Let go!）
 
 ===Original===
 As a matter of fact, nothing is ever cast in that sense on board ship but the lead, of which a cast is taken to search the depth of water on which she floats. A lashed boat, a spare spar, a cask or whatnot secured about the decks, is "cast adrift" when it is untied. Also the ship herself is "cast to port or starboard" when getting under way. She, however, never "casts" her anchor.
 
 ===Chinese===
-事实上，船上按此含义被"抛"出去的只有一样东西——测深锤（lead）。测深时，测深锤被抛下水以探知船底水深。一条系紧的救生艇、一根备用圆材、一只绑在甲板上的桶或诸如此类的东西，一旦松了绑，便被"放漂"（cast adrift）。船舶自身在起航时也会被"甩向左舷或右舷"（cast to port or starboard）。但船绝不会"抛"它的锚。
+事实上，船上按此含义被“抛”出去的只有一样东西——测深锤（lead）。测深时，测深锤被抛下水以探知船底水深。一条系紧的救生艇、一根备用圆材、一只绑在甲板上的桶或诸如此类的东西，一旦松了绑，便被“放漂”（cast adrift）。船舶自身在起航时也会被“甩向左舷或右舷”（cast to port or starboard）。但船绝不会“抛”它的锚。
 
 ===Original===
 To speak with severe technicality, a ship or a fleet is "brought up"—the complementary words unpronounced and unwritten being, of course, "to an anchor." Less technically, but not less correctly, the word "anchored," with its characteristic appearance and resolute sound, ought to be good enough for the newspapers of the greatest maritime country in the world. "The fleet anchored at Spithead": can anyone want a better sentence for brevity and seamanlike ring? But the "cast-anchor" trick, with its affectation of being a sea-phrase—for why not write just as well "threw anchor," "flung anchor," or "shied anchor"?—is intolerably odious to a sailor's ear. I remember a coasting pilot of my early acquaintance (he used to read the papers assiduously) who, to define the utmost degree of lubberliness in a landsman, used to say, "He's one of them poor, miserable 'cast-anchor' devils."
 
 ===Chinese===
-严格按航海术语来说，船或舰队应被"拉停"（brought up）——当然，那省略了且不必说出口的补足语是"在锚上"（to an anchor）。稍欠专业，但同样无误的表述是"下锚"（anchored）——这词以其特有的面貌和坚定的读音，理应足以胜任这个世界上最伟大航海国家的报纸用语。"舰队在斯皮特黑德（Spithead）下锚"：谁还能造出比这更简洁、更具航海气韵的句子？然而那种"抛锚"的把戏，装模作样地冒充海话——为何不干脆写"甩锚"（threw anchor）、"甩出锚"（flung anchor）或"投锚"（shied anchor）呢？——在水手听来简直令人难以忍受。我早年认识一个近海引航员（他读报极其用功），为了形容陆上人蠢到极点，他常说："他就是那号可悲可怜的'抛锚'混蛋。"
+严格按航海术语来说，船或舰队应被“拉停”（brought up）——当然，那省略了且不必说出口的补足语是“在锚上”（to an anchor）。稍欠专业，但同样无误的表述是“下锚”（anchored）——这词以其特有的面貌和坚定的读音，理应足以胜任这个世界上最伟大航海国家的报纸用语。“舰队在斯皮特黑德（Spithead）下锚”：谁还能造出比这更简洁、更具航海气韵的句子？然而那种“抛锚”的把戏，装模作样地冒充海话——为何不干脆写“甩锚”（threw anchor）、“甩出锚”（flung anchor）或“投锚”（shied anchor）呢？——在水手听来简直令人难以忍受。我早年认识一个近海引航员（他读报极其用功），为了形容陆上人蠢到极点，他常说：“他就是那号可悲可怜的‘抛锚’混蛋。”
 
 ### V / 第五篇
 
@@ -292,43 +290,43 @@ To speak with severe technicality, a ship or a fleet is "brought up"—the compl
 From first to last the seaman's thoughts are very much concerned with his anchors. It is not so much that the anchor is a symbol of hope as that it is the heaviest object that he has to handle on board his ship at sea in the usual routine of his duties. The beginning and the end of every passage are marked distinctly by work about the ship's anchors. A vessel in the Channel has her anchors always ready, her cables shackled on, and the land almost always in sight. The anchor and the land are indissolubly connected in a sailor's thoughts. But directly she is clear of the narrow seas, heading out into the world with nothing solid to speak of between her and the South Pole, the anchors are got in and the cables disappear from the deck. But the anchors do not disappear. Technically speaking, they are "secured inboard"; and, on the forecastle head, lashed down to ringbolts with ropes and chains, under the straining sheets of the headsails, they look very idle and as if asleep. Thus bound, but carefully looked after, inert and powerful, those emblems of hope make company for the lookout man in the night watches; and so the days glide by, with a long rest for those characteristically shaped pieces of iron, reposing forward, visible from almost every part of the ship's deck, waiting for their work on the other side of the world somewhere, while the ship carries them on with a great rush and splutter of foam underneath, and the sprays of the open sea rust their heavy limbs.
 
 ===Chinese===
-从始至终，水手的心思大半萦系于他的锚。与其说锚是希望的象征，不如说它是他在海上日常职责中最须对付的沉重之物。每一次航程的始与末，都以锚的操劳清晰地标出。在海峡（the Channel）中航行的船舶时刻备好锚，锚链已接好，陆地几乎始终在望。在水手的思绪里，锚与陆地密不可分。但船一旦驶出狭海，朝大洋深处驶去，自船首至南极之间再无坚实之物时，锚便被收起，锚链也从甲板上消失。然而锚并未消失。在航海术语中，它们被"固定在船内"；在艏楼甲板上，锚被绳索和铁链缚在系环上，压在绷紧的艏帆帆脚索之下，看起来慵懒至极，仿佛酣眠。就这样被绑缚却悉心看管，沉默而有力——这些希望的象征在夜间值更中陪伴着瞭望员；日子便这样流逝，那些造型独特的铁家伙长期休憩于船首，从甲板几乎每一处都望得见，等待着在世界某个远方重新施展身手，而船舶则载着它们破浪疾驶，船底翻涌着泡沫的喧嚣，外海的飞沫锈蚀着它们沉重的肢体。
+从始至终，水手的心思大半萦系于他的锚。与其说锚是希望的象征，不如说它是他在海上日常职责中最须对付的沉重之物。每一次航程的始与末，都以锚的操劳清晰地标出。在海峡（the Channel）中航行的船舶时刻备好锚，锚链已接好，陆地几乎始终在望。在水手的思绪里，锚与陆地密不可分。但船一旦驶出狭海，朝大洋深处驶去，自船首至南极之间再无坚实之物时，锚便被收起，锚链也从甲板上消失。然而锚并未消失。在航海术语中，它们被“固定在船内”；在艏楼甲板上，锚被绳索和铁链缚在系环上，压在绷紧的艏帆帆脚索之下，看起来慵懒至极，仿佛酣眠。就这样被绑缚却悉心看管，沉默而有力——这些希望的象征在夜间值更中陪伴着瞭望员；日子便这样流逝，那些造型独特的铁家伙长期休憩于船首，从甲板几乎每一处都望得见，等待着在世界某个远方重新施展身手，而船舶则载着它们破浪疾驶，船底翻涌着泡沫的喧嚣，外海的飞沫锈蚀着它们沉重的肢体。
 
 ===Original===
 The first approach to the land, as yet invisible to the crew's eyes, is announced by the brisk order of the chief mate to the boatswain: "We will get the anchors over this afternoon" or "first thing tomorrow morning," as the case may be. For the chief mate is the keeper of the ship's anchors and the guardian of her cable. There are good ships and bad ships, comfortable ships and ships where, from first day to last of the voyage, there is no rest for a chief mate's body and soul. And ships are what men make them: this is a pronouncement of sailor wisdom, and, no doubt, in the main it is true.
 
 ===Chinese===
-当陆地尚在船员视野之外时，大副对水手长的一声干脆的命令便宣告了它最初的临近："今天下午把锚备好"或"明天一早"，视情况而定。因为大副是船上锚与锚链的守护者。船有好船坏船，有舒服的船，也有从航程头一天到末一天让大副身心俱疲、毫无宁日的船。船因人而异——这是水手的至理之言，无疑大体不差。
+当陆地尚在船员视野之外时，大副对水手长的一声干脆的命令便宣告了它最初的临近：“今天下午把锚备好”或“明天一早”，视情况而定。因为大副是船上锚与锚链的守护者。船有好船坏船，有舒服的船，也有从航程头一天到末一天让大副身心俱疲、毫无宁日的船。船因人而异——这是水手的至理之言，无疑大体不差。
 
 ===Original===
 However, there are ships where, as an old grizzled mate once told me, "nothing ever seems to go right!" And, looking from the poop where we both stood (I had paid him a neighbourly call in dock), he added: "She's one of them." He glanced up at my face, which expressed a proper professional sympathy, and set me right in my natural surmise: "Oh no; the old man's right enough. He never interferes. Anything that's done in a seamanlike way is good enough for him. And yet, somehow, nothing ever seems to go right in this ship. I tell you what: she is naturally unhandy."
 
 ===Chinese===
-然而，有些船——正如一位头发花白的老大副曾经对我说的——"什么都不对劲！"他站在艉楼上（我到船坞里串门，和他一起站在那里），接着说："她就是那种船。"他抬眼看了看我的脸，我脸上适时流露出职业性的同情，于是他纠正了我的自然猜测："不，不，老头儿没毛病，他从不插手。只要操做得像个水手样，他就满意。可不知怎的，这船上就是事事不顺。我告诉你吧：她天生就笨手笨脚的。"
+然而，有些船——正如一位头发花白的老大副曾经对我说的——“什么都不对劲！”他站在艉楼上（我到船坞里串门，和他一起站在那里），接着说：“她就是那种船。”他抬眼看了看我的脸，我脸上适时流露出职业性的同情，于是他纠正了我的自然猜测：“不，不，老头儿没毛病，他从不插手。只要操做得像个水手样，他就满意。可不知怎的，这船上就是事事不顺。我告诉你吧：她天生就笨手笨脚的。”
 
 ===Original===
 The "old man," of course, was his captain, who just then came on deck in a silk hat and brown overcoat, and, with a civil nod to us, went ashore. He was certainly not more than thirty, and the elderly mate, with a murmur to me of "That's my old man," proceeded to give instances of the natural unhandiness of the ship in a sort of deprecatory tone, as if to say, "You mustn't think I bear a grudge against her for that."
 
 ===Chinese===
-"老头儿"自然是他的船长。这时船长头戴丝质礼帽、身穿褐色大衣走上甲板，对我们礼貌地点点头，便上岸去了。他肯定不超过三十岁；而那位上了年纪的大副低声对我说了句"那就是我的老头儿"，随即用一种辩解式的语气列举起这艘船天生笨拙的种种事例，仿佛在说："你可别以为我为此记恨她。"
+“老头儿”自然是他的船长。这时船长头戴丝质礼帽、身穿褐色大衣走上甲板，对我们礼貌地点点头，便上岸去了。他肯定不超过三十岁；而那位上了年纪的大副低声对我说了句“那就是我的老头儿”，随即用一种辩解式的语气列举起这艘船天生笨拙的种种事例，仿佛在说：“你可别以为我为此记恨她。”
 
 ===Original===
 The instances do not matter. The point is that there are ships where things *do* go wrong; but whatever the ship—good or bad, lucky or unlucky—it is in the forepart of her that her chief mate feels most at home. It is emphatically *his* end of the ship, though, of course, he is the executive supervisor of the whole. There are *his* anchors, *his* headgear, his foremast, his station for manoeuvring when the captain is in charge. And there, too, live the men, the ship's hands, whom it is his duty to keep employed, fair weather or foul, for the ship's welfare. It is the chief mate, the only figure of the ship's afterguard, who comes bustling forward at the cry of "All hands on deck!" He is the satrap of that province in the autocratic realm of the ship, and more personally responsible for anything that may happen there.
 
 ===Chinese===
-那些事例并不重要。要点是：有些船上*确实*诸事不顺；但无论好船坏船、走运的船还是倒霉的船——大副最自在的所在始终是船的前部。那里毫无疑问是*他的*地盘，尽管他当然是全船的执行总监。那里有*他的*锚、他的艏部索具、他的前桅，还有船长操船时他的操舵位。船员——那些水手——也住在那里，无论晴天雨天，他都有责任让他们有活干，为船的福祉效劳。大副是船上后甲板梯队中唯一会在"全体上甲板！"的喊声中匆匆赶到船首的人。在船舶这专制王国的版图中，他是那片领地的总督，对那里发生的一切负有更直接的个人责任。
+那些事例并不重要。要点是：有些船上*确实*诸事不顺；但无论好船坏船、走运的船还是倒霉的船——大副最自在的所在始终是船的前部。那里毫无疑问是*他的*地盘，尽管他当然是全船的执行总监。那里有*他的*锚、他的艏部索具、他的前桅，还有船长操船时他的操舵位。船员——那些水手——也住在那里，无论晴天雨天，他都有责任让他们有活干，为船的福祉效劳。大副是船上后甲板梯队中唯一会在“全体上甲板！”的喊声中匆匆赶到船首的人。在船舶这专制王国的版图中，他是那片领地的总督，对那里发生的一切负有更直接的个人责任。
 
 ===Original===
 There, too, on the approach to the land, assisted by the boatswain and the carpenter, he "gets the anchors over" with the men of his own watch, whom he knows better than the others. There he sees the cable ranged, the windlass disconnected, the compressors opened; and there, after giving his own last order, "Stand clear of the cable!" he waits attentive, in a silent ship that forges slowly ahead towards her picked-out berth, for the sharp shout from aft, "Let go!" Instantly bending over, he sees the trusty iron fall with a heavy plunge under his eyes, which watch and note whether it has gone clear.
 
 ===Chinese===
-同样，在接近陆地时，他在水手长和木匠的协助下，带领自己班次的水手们"把锚备好"——这些人他比其他班次的更熟悉。他亲眼看着锚链被排列整齐、起锚机被断开、制链器被松开；在他发出最后一道命令"远离锚链！"之后，他专注地等待着，在一艘沉默的船缓缓向预定泊位驶去时，等来艉部一声尖锐的"放锚！"他立刻俯身，看着那忠诚的铁块在他眼前沉重地坠入水中，并留意它是否自由落下。
+同样，在接近陆地时，他在水手长和木匠的协助下，带领自己班次的水手们“把锚备好”——这些人他比其他班次的更熟悉。他亲眼看着锚链被排列整齐、起锚机被断开、制链器被松开；在他发出最后一道命令“远离锚链！”之后，他专注地等待着，在一艘沉默的船缓缓向预定泊位驶去时，等来艉部一声尖锐的“放锚！”他立刻俯身，看着那忠诚的铁块在他眼前沉重地坠入水中，并留意它是否自由落下。
 
 ===Original===
 For the anchor "to go clear" means to go clear of its own chain. Your anchor must drop from the bow of your ship with no turn of cable on any of its limbs, else you would be riding to a foul anchor. Unless the pull of the cable is fair on the ring, no anchor can be trusted even on the best of holding ground. In time of stress it is bound to drag, for implements and men must be treated fairly to give you the "virtue" which is in them. The anchor is an emblem of hope, but a foul anchor is worse than the most fallacious of false hopes that ever lured men or nations into a sense of security. And the sense of security, even the most warranted, is a bad councillor. It is the sense which, like that exaggerated feeling of well-being ominous of the coming on of madness, precedes the swift fall of disaster. A seaman labouring under an undue sense of security becomes at once worth hardly half his salt. Therefore, of all my chief officers, the one I trusted most was a man called B——.
 
 ===Chinese===
-所谓锚"自由落下"，是指它不被自身的锚链缠绕。你的锚必须从船首坠下时四肢不挂一丝缠链，否则你便是在被缠锚上泊船。除非拉力均匀地作用于锚环，否则即便在最好的抓力地层上也没有锚是可靠的。紧要关头它必然走锚，因为器械与人必须被公平对待，才能发挥内在的"德性"。锚是希望的象征，但一个被缠住的锚比曾经诱骗个人或民族陷入虚假安全感的最虚妄的假希望还要糟糕。而安全感——即便是最有根据的安全感——也不是好参谋。它就像预示疯狂降临的那种过度的安康感，是灾难急速坠落的前兆。一个沉溺于不当安全感的水手立刻变得连半分价值都不值。因此，在我所有的大副中，我最信赖的一位名叫 B——（B先生）。
+所谓锚“自由落下”，是指它不被自身的锚链缠绕。你的锚必须从船首坠下时四肢不挂一丝缠链，否则你便是在被缠锚上泊船。除非拉力均匀地作用于锚环，否则即便在最好的抓力地层上也没有锚是可靠的。紧要关头它必然走锚，因为器械与人必须被公平对待，才能发挥内在的“德性”。锚是希望的象征，但一个被缠住的锚比曾经诱骗个人或民族陷入虚假安全感的最虚妄的假希望还要糟糕。而安全感——即便是最有根据的安全感——也不是好参谋。它就像预示疯狂降临的那种过度的安康感，是灾难急速坠落的前兆。一个沉溺于不当安全感的水手立刻变得连半分价值都不值。因此，在我所有的大副中，我最信赖的一位名叫 B——（B先生）。
 
 ===Original===
 He had a red moustache, a lean face, also red, and an uneasy eye. He was worth all his salt. On examining now, after many years, the residue of the feeling which was the outcome of the contact of our personalities, I discover, without much surprise, a certain flavour of dislike. Upon the whole, I think he was one of the most uncomfortable shipmates possible for a young commander. If it is permissible to criticise the absent, I should say he had a little too much of the sense of insecurity which is so invaluable in a seaman. He had an extremely disturbing air of being everlastingly ready (even when seated at table at my right hand before a plate of salt beef) to grapple with some impending calamity.
@@ -364,13 +362,13 @@ The bond between us was the ship; and therein a ship, though she has female attr
 That was the effect of his love for the barque. The effect of his admirable lack of the sense of security once went so far as to make him remark to me: "Well, sir, you *are* a lucky man!" It was said in a tone full of significance, but not exactly offensive, and it was, I suppose, my innate tact that prevented my asking, "What on earth do you mean by that?"
 
 ===Chinese===
-这就是他对那艘三桅帆船的爱的效果。而他那令人钦佩的安全感缺失，有一次竟到了对我说出这番话的地步："好吧，先生，你*还真是*走运！"语气意味深长，但算不上冒犯；我想是我天生的克制阻止了我追问："你这话到底什么意思？"
+这就是他对那艘三桅帆船的爱的效果。而他那令人钦佩的安全感缺失，有一次竟到了对我说出这番话的地步：“好吧，先生，你*还真是*走运！”语气意味深长，但算不上冒犯；我想是我天生的克制阻止了我追问：“你这话到底什么意思？”
 
 ===Original===
 Later on his meaning was illustrated more fully on a dark night in a tight corner during a dead onshore gale. I had called him up on deck to help me consider our extremely unpleasant situation. There was not much time for deep thinking, and his summing-up was: "It looks pretty bad, whichever we try; but, then, sir, you always do get out of a mess somehow."
 
 ===Chinese===
-后来，在一个狂风正对岸吹来的黑夜里，我们陷入了窘迫的境地，他的意思得到了更充分的诠释。我把他叫上甲板，帮我研判我们极其棘手的处境。没有多少深思的时间，他的结论是："无论怎么试都够呛；不过嘛，先生，您总能想法子脱身的。"
+后来，在一个狂风正对岸吹来的黑夜里，我们陷入了窘迫的境地，他的意思得到了更充分的诠释。我把他叫上甲板，帮我研判我们极其棘手的处境。没有多少深思的时间，他的结论是：“无论怎么试都够呛；不过嘛，先生，您总能想法子脱身的。”
 
 ### VI / 第六篇
 
@@ -378,19 +376,19 @@ Later on his meaning was illustrated more fully on a dark night in a tight corne
 It is difficult to disconnect the idea of ships’ anchors from the idea of the ship’s chief mate﻿—the man who sees them go down clear and come up sometimes foul; because not even the most unremitting care can always prevent a ship, swinging to winds and tide, from taking an awkward turn of the cable round stock or fluke. Then the business of “getting the anchor” and securing it afterwards is unduly prolonged, and made a weariness to the chief mate. He is the man who watches the growth of the cable﻿—a sailor’s phrase which has all the force, precision, and imagery of technical language that, created by simple men with keen eyes for the real aspect of the things they see in their trade, achieves the just expression seizing upon the essential, which is the ambition of the artist in words. Therefore the sailor will never say, “cast anchor,” and the shipmaster aft will hail his chief mate on the forecastle in impressionistic phrase: “How does the cable grow?” Because “grow” is the right word for the long drift of a cable emerging aslant under the strain, taut as a bowstring above the water. And it is the voice of the keeper of the ship’s anchors that will answer: “Grows right ahead, sir,” or “Broad on the bow,” or whatever concise and deferential shout will fit the case.
 
 ===Chinese===
-很难将船锚（anchor）的观念与船上大副（chief mate）的观念割裂开来——大副亲眼看着锚清晰地落下，有时却污浊地拉起；因为即便最不懈的关照，也无法始终阻止一艘在风与潮汐中摇摆的船，将锚链（cable）在锚杆或锚爪上缠成尴尬的一圈。于是，"起锚"（getting the anchor）及其后固定锚的工作便过度延长，让大副疲惫不堪。他便是那个注视着锚链"生长"的人——这是一个水手的用语，蕴含着技术语言所有的力量、精确与意象，这种语言由朴实的人们创造，他们用敏锐的双眼洞察着职业中事物的真实面貌，从而把握住本质，达成精准的表达——这正是文字艺术家的雄心。因此，水手从不会说"抛锚"（cast anchor），而船尾的船长会用印象派般的短语向艏楼上的大副喊话："锚链长得怎样了？"（How does the cable grow?）因为"长"（grow）正是描述锚链在水下斜向漂出、受力时绷得如弓弦般笔直的恰切词语。而那位船锚的守护者会回应道："径直向前长着，先生"（Grows right ahead, sir），或"船首正横方向"（Broad on the bow），或是任何简洁而恭敬、适合当时情景的喊声。
+很难将船锚（anchor）的观念与船上大副（chief mate）的观念割裂开来——大副亲眼看着锚清晰地落下，有时却污浊地拉起；因为即便最不懈的关照，也无法始终阻止一艘在风与潮汐中摇摆的船，将锚链（cable）在锚杆或锚爪上缠成尴尬的一圈。于是，“起锚”（getting the anchor）及其后固定锚的工作便过度延长，让大副疲惫不堪。他便是那个注视着锚链“生长”的人——这是一个水手的用语，蕴含着技术语言所有的力量、精确与意象，这种语言由朴实的人们创造，他们用敏锐的双眼洞察着职业中事物的真实面貌，从而把握住本质，达成精准的表达——这正是文字艺术家的雄心。因此，水手从不会说“抛锚”（cast anchor），而船尾的船长会用印象派般的短语向艏楼上的大副喊话：“锚链长得怎样了？”（How does the cable grow?）因为“长”（grow）正是描述锚链在水下斜向漂出、受力时绷得如弓弦般笔直的恰切词语。而那位船锚的守护者会回应道：“径直向前长着，先生”（Grows right ahead, sir），或“船首正横方向”（Broad on the bow），或是任何简洁而恭敬、适合当时情景的喊声。
 
 ===Original===
 There is no order more noisily given or taken up with lustier shouts on board a homeward-bound merchant ship than the command, “Man the windlass!” The rush of expectant men out of the forecastle, the snatching of handspikes, the tramp of feet, the clink of the pawls, make a stirring accompaniment to a plaintive up-anchor song with a roaring chorus; and this burst of noisy activity from a whole ship’s crew seems like a voiceful awakening of the ship herself, till then, in the picturesque phrase of Dutch seamen, "lying asleep upon her iron."
 
 ===Chinese===
-在一艘归航的商船上，没有哪道命令比"操起起锚机！"（Man the windlass!）喊得更响亮、响应得更起劲了。满怀期待的人们涌出艏楼，抢过手锤，脚步铿锵，棘爪咔哒作响，这一切伴随着一首哀婉的起锚歌（chorus轰然），构成一段激昂的伴奏；全船船员爆发出的这片喧嚣活动，仿佛是船舶自身的发声苏醒，而此前，用荷兰水手那生动的短语说，她正"沉睡在自己的铁锚上"（lying asleep upon her iron）。
+在一艘归航的商船上，没有哪道命令比“操起起锚机！”（Man the windlass!）喊得更响亮、响应得更起劲了。满怀期待的人们涌出艏楼，抢过摇杠，脚步铿锵，棘爪咔哒作响，这一切伴随着一首哀婉的起锚歌，副歌轰然应和，构成一段激昂的伴奏；全船船员爆发出的这片喧嚣活动，仿佛是船舶自身的发声苏醒，而此前，用荷兰水手那生动的短语说，她正“沉睡在自己的铁锚上”（lying asleep upon her iron）。
 
 ===Original===
 For a ship with her sails furled on her squared yards, and reflected from truck to waterline in the smooth gleaming sheet of a landlocked harbour, seems, indeed, to a seaman’s eye the most perfect picture of slumbering repose. The getting of your anchor was a noisy operation on board a merchant ship of yesterday﻿—an inspiring, joyous noise, as if, with the emblem of hope, the ship’s company expected to drag up out of the depths, each man all his personal hopes into the reach of a securing hand﻿—the hope of home, the hope of rest, of liberty, of dissipation, of hard pleasure, following the hard endurance of many days between sky and water. And this noisiness, this exultation at the moment of the ship’s departure, make a tremendous contrast to the silent moments of her arrival in a foreign roadstead﻿—the silent moments when, stripped of her sails, she forges ahead to her chosen berth, the loose canvas fluttering softly in the gear above the heads of the men standing still upon her decks, the master gazing intently forward from the break of the poop. Gradually she loses her way, hardly moving, with the three figures on her forecastle waiting attentively about the cat-head for the last order of, perhaps, full ninety days at sea: “Let go!”
 
 ===Chinese===
-一艘收拢帆桁于横梁之上、从桅顶到水线都倒映在港湾静谧粼波中的船，在水手眼中，确实是一幅沉眠安憩的完美图景。起锚在昨日的商船上是一项喧嚣的操作——那鼓舞人心、欢快的喧闹，仿佛随着希望的象征，全体船员期待着从深渊中拖拽出各自的个人期许，让它们落入一双稳固的手中——归家的希望、休憩的希望、自由的希望、放纵的希望、辛劳后的欢愉希望，这一切都紧随在天水之间漫长忍耐之后。而这片喧嚣、这船舶启程时刻的狂喜，与她抵达异邦锚地时的静默时刻——形成了巨大的反差。静默时刻里，她卸去帆装，破浪驶向选中的泊位，松散的帆布在头顶的索具中轻轻飘动，船员们静立甲板之上，船长从艉楼船首全神贯注地望向前方。她渐渐减速，几乎静止，只有三个人影在艏楼的锚架（cat-head）旁专注地等待着——或许是九十天航行之后的最后命令："松锚！"（Let go!）
+一艘收拢帆桁于横梁之上、从桅顶到水线都倒映在港湾静谧粼波中的船，在水手眼中，确实是一幅沉眠安憩的完美图景。起锚在昨日的商船上是一项喧嚣的操作——那鼓舞人心、欢快的喧闹，仿佛随着希望的象征，全体船员期待着从深渊中拖拽出各自的个人期许，让它们落入一双稳固的手中——归家的希望、休憩的希望、自由的希望、放纵的希望、辛劳后的欢愉希望，这一切都紧随在天水之间漫长忍耐之后。而这片喧嚣、这船舶启程时刻的狂喜，与她抵达异邦锚地时的静默时刻——形成了巨大的反差。静默时刻里，她卸去帆装，破浪驶向选中的泊位，松散的帆布在头顶的索具中轻轻飘动，船员们静立甲板之上，船长从艉楼断阶处全神贯注地望向前方。她渐渐减速，几乎静止，只有三个人影在艏楼的锚架（cat-head）旁专注地等待着——或许是九十天航行之后的最后命令：“松锚！”（Let go!）
 
 ===Original===
 This is the final word of a ship’s ended journey, the closing word of her toil and of her achievement. In a life whose worth is told out in passages from port to port, the splash of the anchor’s fall and the thunderous rumbling of the chain are like the closing of a distant period, of which she seems conscious with a slight deep shudder of all her frame. By so much is she nearer to her appointed death, for neither years nor voyages can go on forever. It is to her like the striking of a clock, and in the pause which follows she seems to take count of the passing time.
@@ -402,7 +400,7 @@ This is the final word of a ship’s ended journey, the closing word of her toil
 This is the last important order; the others are mere routine directions. Once more the master is heard: “Give her forty-five fathom to the water’s edge,” and then he, too, is done for a time. For days he leaves all the harbour work to his chief mate, the keeper of the ship’s anchor and of the ship’s routine. For days his voice will not be heard raised about the decks, with that curt, austere accent of the man in charge, till, again, when the hatches are on, and in a silent and expectant ship, he shall speak up from aft in commanding tones: “Man the windlass!”
 
 ===Chinese===
-这是最后一道重要的命令；其余的只是例行指示。船长的声音再次响起："给她四十五英寻（fathom）到水边"，然后，他也有了一段空闲。一连几天，他将港口里的所有事务都交给大副——那位船舶锚具与日常规程的守护者。一连几天，他的声音不会以那种简短、威严的负责者口吻在甲板上响起，直到又一次，当舱盖合上，在一片静默而期待的船中，他将在船尾以命令的语调高声说："操起起锚机！"（Man the windlass!）
+这是最后一道重要的命令；其余的只是例行指示。船长的声音再次响起：“给她四十五英寻（fathom）到水边”，然后，他也有了一段空闲。一连几天，他将港口里的所有事务都交给大副——那位船舶锚具与日常规程的守护者。一连几天，他的声音不会以那种简短、威严的负责者口吻在甲板上响起，直到又一次，当舱盖合上，在一片静默而期待的船中，他将在船尾以命令的语调高声说：“操起起锚机！”（Man the windlass!）
 
 ## The Fine Art / 这门行当
 
@@ -412,7 +410,7 @@ This is the last important order; the others are mere routine directions. Once m
 The other year, looking through a newspaper of sound principles, but whose staff *will* persist in "casting" anchors and going to sea "on" a ship (ough!), I came across an article upon the season's yachting. And, behold! it was a good article. To a man who had but little to do with pleasure sailing (though all sailing is a pleasure), and certainly nothing whatever with racing in open waters, the writer's strictures upon the handicapping of yachts were just intelligible and no more. And I do not pretend to any interest in the enumeration of the great races of that year. As to the 52-foot linear raters, praised so much by the writer, I am warmed up by his approval of their performances; but, as far as any clear conception goes, the descriptive phrase, so precise to the comprehension of a yachtsman, evokes no definite image in my mind.
 
 ===Chinese===
-前些年，我翻阅一份原则正派、但编辑们偏偏要"抛锚"说成"投锚"、"乘船出海"说成"在船上出海"（呜！）的报纸时，偶读到一篇谈当季游艇赛的文章。嘿，竟是一篇好文章。对于一个同休闲帆船运动几乎无关——尽管一切帆船航行都是乐事——更不用说对公开水域的赛艇一无所知的人来说，作者对游艇让赛规则的批评刚好能读懂而已，仅此而已。我对那一年各项大赛的罗列也无意装出什么兴趣。至于那位作者盛赞的52英尺线制赛艇，他对其表现的称许让我心头一热；但就清晰概念而言，那个对游艇玩家来说含义精准的描述短语，在我脑中唤不出任何明确的意象。
+前些年，我翻阅一份原则正派、但编辑们偏偏要“抛锚”说成“投锚”、“乘船出海”说成“在船上出海”（呜！）的报纸时，偶读到一篇谈当季游艇赛的文章。嘿，竟是一篇好文章。对于一个同休闲帆船运动几乎无关——尽管一切帆船航行都是乐事——更不用说对公开水域的赛艇一无所知的人来说，作者对游艇让赛规则的批评刚好能读懂而已，仅此而已。我对那一年各项大赛的罗列也无意装出什么兴趣。至于那位作者盛赞的52英尺线制赛艇，他对其表现的称许让我心头一热；但就清晰概念而言，那个对游艇玩家来说含义精准的描述短语，在我脑中唤不出任何明确的意象。
 
 ===Original===
 The writer praises that class of pleasure vessels, and I am willing to endorse his words, as any man who loves every craft afloat would be ready to do. I am disposed to admire and respect the 52-foot linear raters on the word of a man who regrets in such a sympathetic and understanding spirit the threatened decay of yachting seamanship.
@@ -454,7 +452,7 @@ To penalize a yacht in proportion to the fineness of her performance is unfair t
 His contention is that racing, without time allowances for anything else but tonnage—that is, for size—has fostered the fine art of sailing to the pitch of perfection. Every sort of demand is made upon the master of a sailing-yacht, and to be penalized in proportion to your success may be of advantage to the sport itself, but it has an obviously deteriorating effect upon the seamanship. The fine art is being lost.
 
 ===Chinese===
-他的论点是：竞速赛中，除了吨位——即尺寸——之外不给予任何其他时间让步，恰恰将驾驶帆船这门精美艺术推到了极致。赛艇的艇长要应对各类要求，按成绩加重处罚或许对运动本身有利，但对船艺的退化却显而易见。这门精美艺术正在失传。
+他的论点是：竞速赛中，除了吨位——即尺寸——之外不给予任何其他时间让步，恰恰将驾驶帆船这门精美艺术推到了极致。赛艇的艇长要应对各类要求，按成绩加重处罚或许对运动本身有利，但对船艺显然有败坏作用。这门精美艺术正在失传。
 
 ### VIII / 第八篇
 
@@ -468,19 +466,19 @@ The sailing and racing of yachts has developed a class of fore-and-aft sailors, 
 A fleet of fore-and-afters at anchor has its own slender graciousness. The setting of their sails resembles more than anything else the unfolding of a bird's wings; the facility of their evolutions is a pleasure to the eye. They are birds of the sea, whose swimming is like flying, and resembles more a natural function than the handling of man-invented appliances. The fore-and-aft rig in its simplicity and the beauty of its aspect under every angle of vision is, I believe, unapproachable. A schooner, yawl, or cutter in charge of a capable man seems to handle herself as if endowed with the power of reasoning and the gift of swift execution. One laughs with sheer pleasure at a smart piece of manoeuvring, as at a manifestation of a living creature's quick wit and graceful precision.
 
 ===Chinese===
-一支纵帆船队泊于锚地，自有一种纤秀的优雅。扬帆时酷似鸟翼舒展；灵动的旋回赏心悦目。它们是海上的飞鸟，游弋如同飞翔，与其说是操纵人造器具，不如说是一种天然本能。纵帆装之简洁、其在任何视角下的美感之隽永，我以为无可匹敌。一艘由能手操持的纵帆船、双桅小艇或单桅快艇，仿佛自行其是、通晓推理、行动迅捷。你看到一次漂亮的操舵会由衷大笑，如同目睹一个活物展露机敏与优雅的精确。
+一支纵帆船队泊于锚地，自有一种纤秀的优雅。扬帆时酷似鸟翼舒展；灵动的旋回赏心悦目。它们是海上的飞鸟，游弋如同飞翔，与其说是操纵人造器具，不如说是一种天然本能。纵帆装之简洁、其在任何视角下的美感之隽永，我以为无可匹敌。一艘由能手操持的纵帆船、双桅小艇或单桅纵帆船（cutter），仿佛自行其是、通晓推理、行动迅捷。你看到一次漂亮的操舵会由衷大笑，如同目睹一个活物展露机敏与优雅的精确。
 
 ===Original===
 Of those three varieties of fore-and-aft rig, the cutter—the racing rig *par excellence*—is of an appearance the most imposing, from the fact that practically all her canvas is in one piece. The enormous mainsail of a cutter, as she draws slowly past a point of land or the end of a jetty under your admiring gaze, invests her with an air of lofty and silent majesty. At anchor a schooner looks better; she has an aspect of greater efficiency and a better balance to the eye, with her two masts distributed over the hull with a swaggering rake aft. The yawl rig one comes in time to love. It is, I should think, the easiest of all to manage.
 
 ===Chinese===
-在这三种纵帆装中，单桅快艇——竞速帆装中的翘楚——外观最为壮观，原因是她的帆面几乎连成一体。当你以欣赏的目光注视一艘单桅快艇缓缓驶过一个岬角或防波堤的尽头时，那巨大的主帆赋予她一种高傲而静穆的庄严。泊于锚地时，纵帆船更好看；两根桅杆以潇洒的后倾角分布在船体上，给人以更高效、更均衡的视觉印象。双桅小艇则越处越爱。我想，它是所有类型中最容易操驾的。
+在这三种纵帆装中，单桅纵帆船——竞速帆装中的翘楚——外观最为壮观，原因是她的帆面几乎连成一体。当你以欣赏的目光注视一艘单桅纵帆船缓缓驶过一个岬角或防波堤的尽头时，那巨大的主帆赋予她一种高傲而静穆的庄严。泊于锚地时，纵帆船更好看；两根桅杆以潇洒的后倾角分布在船体上，给人以更高效、更均衡的视觉印象。双桅小艇则越处越爱。我想，它是所有类型中最容易操驾的。
 
 ===Original===
 For racing, a cutter; for a long pleasure voyage, a schooner; for cruising in home waters, the yawl; and the handling of them all is indeed a fine art. It requires not only the knowledge of the general principles of sailing, but a particular acquaintance with the character of the craft. All vessels are handled in the same way as far as theory goes, just as you may deal with all men on broad and rigid principles. But if you want that success in life which comes from the affection and confidence of your fellows, then with no two men, however similar they may appear in their nature, will you deal in the same way. There may be a rule of conduct; there is no rule of human fellowship. To deal with men is as fine an art as it is to deal with ships. Both men and ships live in an unstable element, are subject to subtle and powerful influences, and want to have their merits understood rather than their faults found out.
 
 ===Chinese===
-竞速用单桅快艇，长途休闲远航用纵帆船，近海水域巡航用双桅小艇——而操驾它们的确是一门精妙的艺术。这不仅需要掌握航行的一般原理，更须对每条船的性格有独特的了解。就理论而言，操驾所有船舶的方式都相同，正如你对所有人都可以秉持宽泛而刻板的原则。但若你想要从同僚的爱戴与信任中获得人生的成功，那么面对气质再相似的两个人，你也不能以同样的方式相处。行为可以有准则；人际交往却没有定法。与人打交道和与船打交道同为精妙的艺术。人与船都栖身于不稳定的元素之中，受微妙而强大的力量支配，它们期望自身的优点被理解，而非缺点被揭穿。
+竞速用单桅纵帆船，长途休闲远航用纵帆船，近海水域巡航用双桅小艇——而操驾它们的确是一门精妙的艺术。这不仅需要掌握航行的一般原理，更须对每条船的性格有独特的了解。就理论而言，操驾所有船舶的方式都相同，正如你对所有人都可以秉持宽泛而刻板的原则。但若你想要从同僚的爱戴与信任中获得人生的成功，那么面对气质再相似的两个人，你也不能以同样的方式相处。行为可以有准则；人际交往却没有定法。与人打交道和与船打交道同为精妙的艺术。人与船都栖身于不稳定的元素之中，受微妙而强大的力量支配，它们期望自身的优点被理解，而非缺点被揭穿。
 
 ===Original===
 It is not what your ship will *not* do that you want to know to get on terms of successful partnership with her; it is, rather, that you ought to have a precise knowledge of what she will do for you when called upon to put forth what is in her by a sympathetic touch. At first sight the difference does not seem great in either line of dealing with the difficult problem of limitations. But the difference is great. The difference lies in the spirit in which the problem is approached. After all, the art of handling ships is finer, perhaps, than the art of handling men.
@@ -536,7 +534,7 @@ Every passage of a ship of yesterday, whose yards were braced round eagerly the 
 Some of them were like Royal Academicians of a certain kind. They never startled you by a touch of originality, by a fresh audacity of inspiration. They were safe, very safe. They went about solemnly in the assurance of their consecrated and empty reputation. Names are odious, but I remember one of them who might have been their very president, the P.R.A. of the sea-craft. His weather-beaten and handsome face, his portly presence, his shirtfronts and broad cuffs and gold links, his air of bluff distinction, impressed the humble beholders (stevedores, tally clerks, tide-waiters) as he walked ashore over the gangway of his ship lying at the Circular Quay in Sydney. His voice was deep, hearty, and authoritative﻿—the voice of a very prince amongst sailors. He did everything with an air which put your attention on the alert and raised your expectations, but the result somehow was always on stereotyped lines, unsuggestive, empty of any lesson that one could lay to heart. He kept his ship in apple-pie order, which would have been seamanlike enough but for a finicking touch in its details. His officers affected a superiority over the rest of us, but the boredom of their souls appeared in their manner of dreary submission to the fads of their commander. It was only his apprenticed boys whose irrepressible spirits were not affected by the solemn and respectable mediocrity of that artist. There were four of these youngsters: one the son of a doctor, another of a colonel, the third of a jeweller; the name of the fourth was Twentyman, and this is all I remember of his parentage. But not one of them seemed to possess the smallest spark of gratitude in his composition. Though their commander was a kind man in his way, and had made a point of introducing them to the best people in the town in order that they should not fall into the bad company of boys belonging to other ships, I regret to say that they made faces at him behind his back, and imitated the dignified carriage of his head without any concealment whatsoever.
 
 ===Chinese===
-他们中有些人就像某种类型的皇家学院院士。他们从不以一丝原创性或崭新大胆的灵感让你震惊。他们是安全的，非常安全。他们带着对其那已成定规却空洞的声誉的笃定，庄严地四处走动。名字令人厌烦，但我记得其中一位本可以成为他们会长的人物，船舶艺术的"院长"（P.R.A.）。他那饱经风霜（weather-beaten）而英俊的面容、魁梧的身形、挺括的衬衫前襟、宽大的袖口和金链、那种率直的尊贵气度，当他在悉尼圆形码头（Circular Quay）泊位的船上走下舷梯（gangway）上岸时，给卑微的旁观者（装卸工、理货员、海关人员）留下了深刻印象。他的嗓音深沉、热忱而威严——那是水手中的王者之音。他做任何事都带着一种让你警觉并提升期望的架势，但结果总莫名其妙地落入俗套，毫无启示意蕴，没有任何值得铭刻于心的教训。他把船保持得井井有条（apple-pie order），若非在细节上过于挑剔，本已足够像个航海家。他的属官们表现出一种对我们其他人的优越感，但他们灵魂中的厌倦，在于他们那种沉闷地顺从指挥官心血来潮的方式。只有那些学徒少年们那不可压抑的精神，未受这位艺术家那庄严而体面的平庸所影响。其中有四个年轻人：一个是医生的儿子，一个是上校的儿子，第三个是珠宝商的儿子；第四个名叫特威蒂曼（Twentyman），这是我对他家世的全部记忆。但他们中似乎没有一个人身上有丝毫感恩的因子。尽管他们的指挥官以他的方式是个善意的人，并特意将他们引荐给镇上的上流人士，以免他们与来自其他船只的坏孩子为伍，但我遗憾地说，他们在背后对他做鬼脸，并毫无掩饰地模仿他那庄严的头颅姿态。
+他们中有些人就像某种类型的皇家学院院士。他们从不以一丝原创性或崭新大胆的灵感让你震惊。他们是安全的，非常安全。他们带着对其那已成定规却空洞的声誉的笃定，庄严地四处走动。名字令人厌烦，但我记得其中一位本可以成为他们会长的人物，船舶艺术的“院长”（P.R.A.）。他那饱经风霜（weather-beaten）而英俊的面容、魁梧的身形、挺括的衬衫前襟、宽大的袖口和金链、那种率直的尊贵气度，当他在悉尼圆形码头（Circular Quay）泊位的船上走下舷梯（gangway）上岸时，给卑微的旁观者（装卸工、理货员、海关人员）留下了深刻印象。他的嗓音深沉、热忱而威严——那是水手中的王者之音。他做任何事都带着一种让你警觉并提升期望的架势，但结果总莫名其妙地落入俗套，毫无启示意蕴，没有任何值得铭刻于心的教训。他把船保持得井井有条（apple-pie order），若非在细节上过于挑剔，本已足够像个航海家。他的属官们表现出一种对我们其他人的优越感，但他们灵魂中的厌倦，在于他们那种沉闷地顺从指挥官心血来潮的方式。只有那些学徒少年们那不可压抑的精神，未受这位艺术家那庄严而体面的平庸所影响。其中有四个年轻人：一个是医生的儿子，一个是上校的儿子，第三个是珠宝商的儿子；第四个名叫特温蒂曼（Twentyman），这是我对他家世的全部记忆。但他们中似乎没有一个人身上有丝毫感恩的因子。尽管他们的指挥官以他的方式是个善意的人，并特意将他们引荐给镇上的上流人士，以免他们与来自其他船只的坏孩子为伍，但我遗憾地说，他们在背后对他做鬼脸，并毫无掩饰地模仿他那庄严的头颅姿态。
 
 ===Original===
 This master of the fine art was a personage and nothing more; but, as I have said, there was an infinite diversity of temperament amongst the masters of the fine art I have known. Some were great impressionists. They impressed upon you the fear of God and Immensity﻿—or, in other words, the fear of being drowned with every circumstance of terrific grandeur. One may think that the locality of your passing away by means of suffocation in water does not really matter very much. I am not so sure of that. I am, perhaps, unduly sensitive, but I confess that the idea of being suddenly spilt into an infuriated ocean in the midst of darkness and uproar affected me always with a sensation of shrinking distaste. To be drowned in a pond, though it might be called an ignominious fate by the ignorant, is yet a bright and peaceful ending in comparison with some other endings to one’s earthly career which I have mentally quaked at in the intervals or even in the midst of violent exertions.
@@ -560,19 +558,19 @@ There were masters, too, I have known, whose very art consisted in avoiding ever
 As, rounding a dark, wooded point, bathed in fresh air and sunshine, we opened to view a crowd of shipping at anchor lying half a mile ahead of us perhaps, he called me aft from my station on the forecastle head, and, turning over and over his binoculars in his brown hands, said: “Do you see that big, heavy ship with white lower masts? I am going to take up a berth between her and the shore. Now do you see to it that the men jump smartly at the first order.”
 
 ===Chinese===
-当我们的船绕过一个林木幽深的海角，沐浴在清新的空气和阳光中，前方约半英里处，一群锚泊的船只展现在眼前时，他从我所在的艏楼船头将我唤到船尾，在棕色的双手中反复转动着双筒望远镜（binoculars），说道："你看到那条下桅刷成白色的大船了吗？我要在她和岸边之间找一个泊位。你留神着，让伙计们听到第一道命令就机灵点跳动起来。"
+当我们的船绕过一个林木幽深的海角，沐浴在清新的空气和阳光中，前方约半英里处，一群锚泊的船只展现在眼前时，他从我所在的艏楼船头将我唤到船尾，在棕色的双手中反复转动着双筒望远镜（binoculars），说道：“你看到那条下桅刷成白色的大船了吗？我要在她和岸边之间找一个泊位。你留神着，让伙计们听到第一道命令就机灵点跳动起来。”
 
 ===Original===
 I answered, “Ay, ay, sir,” and verily believed that this would be a fine performance. We dashed on through the fleet in magnificent style. There must have been many open mouths and following eyes on board those ships﻿—Dutch, English, with a sprinkling of Americans and a German or two﻿—who had all hoisted their flags at eight o’clock as if in honour of our arrival. It would have been a fine performance if it had come off, but it did not. Through a touch of self-seeking that modest artist of solid merit became untrue to his temperament. It was not with him art for art’s sake: it was art for his own sake; and a dismal failure was the penalty he paid for that greatest of sins. It might have been even heavier, but, as it happened, we did not run our ship ashore, nor did we knock a large hole in the big ship whose lower masts were painted white. But it is a wonder that we did not carry away the cables of both our anchors, for, as may be imagined, I did not stand upon the order to “Let go!” that came to me in a quavering, quite unknown voice from his trembling lips. I let them both go with a celerity which to this day astonishes my memory. No average merchantman’s anchors have ever been let go with such miraculous smartness. And they both held. I could have kissed their rough, cold iron palms in gratitude if they had not been buried in slimy mud under ten fathoms of water. Ultimately they brought us up with the jibboom of a Dutch brig poking through our spanker﻿—nothing worse. And a miss is as good as a mile.
 
 ===Chinese===
-我答道："是，是，先生"，并且真心相信这将是一场精彩的表演。我们以壮观的姿态冲过船队。那些船上一定有许多张开的嘴和追随的目光——荷兰船、英国船，间或几艘美国船和一两艘德国船——他们在八点钟都升起了旗帜，仿佛是为我们的到来致敬。倘若表演成功，那本该是场精彩的表演，但它没有。因为一丝自私的念头，那位谦逊而实力不凡的艺术家背离了自己的性情。于他而言，这不是为艺术而艺术：这是为他自己而艺术；他为这最大的罪过付出的代价，是一场惨败。或许代价本该更重，但碰巧，我们没有让自己的船搁浅，也没有在那条下桅刷成白色的船上撞出一个大洞。不过，奇迹是我们没有拽断两根锚链（cables），因为可以想见，当他颤抖的嘴唇发出那颤抖、陌生的声音下达"松锚！"（Let go!）的命令时，我没有丝毫犹豫。我以至今令我自己记忆犹新的敏捷将它们都放了下去。没有哪艘普通商船的锚，曾以如此神奇的速度被放下去过。而它们都抓住了底。如果它们不是埋在十英寻（fathom）深水下的淤泥里，我真想亲吻它们那粗糙、冰冷的铁掌以示感激。最终，它们让我们停住了，只是荷兰双桅横帆船（Dutch brig）的艏斜桅（jibboom）戳穿了我们的后桅纵帆（spanker）——仅此而已。失之毫厘，差之千里。
+我答道：“是，是，先生”，并且真心相信这将是一场精彩的表演。我们以壮观的姿态冲过船队。那些船上一定有许多张开的嘴和追随的目光——荷兰船、英国船，间或几艘美国船和一两艘德国船——他们在八点钟都升起了旗帜，仿佛是为我们的到来致敬。倘若表演成功，那本该是场精彩的表演，但它没有。因为一丝自私的念头，那位谦逊而实力不凡的艺术家背离了自己的性情。于他而言，这不是为艺术而艺术：这是为他自己而艺术；他为这最大的罪过付出的代价，是一场惨败。或许代价本该更重，但碰巧，我们没有让自己的船搁浅，也没有在那条下桅刷成白色的船上撞出一个大洞。不过，奇迹是我们没有拽断两根锚链（cables），因为可以想见，当他颤抖的嘴唇发出那颤抖、陌生的声音下达“松锚！”（Let go!）的命令时，我没有丝毫犹豫。我以至今令我自己记忆犹新的敏捷将它们都放了下去。没有哪艘普通商船的锚，曾以如此神奇的速度被放下去过。而它们都抓住了底。如果它们不是埋在十英寻（fathom）深水下的淤泥里，我真想亲吻它们那粗糙、冰冷的铁掌以示感激。最终，它们让我们停住了，只是荷兰双桅横帆船（Dutch brig）的艏斜桅（jibboom）戳穿了我们的后桅纵帆（spanker）——仅此而已。侥幸脱险，差之毫厘与差之千里并无不同。
 
 ===Original===
 But not in art. Afterwards the master said to me in a shy mumble, “She wouldn’t luff up in time, somehow. What’s the matter with her?” And I made no answer.
 
 ===Chinese===
-但在艺术中不是这样。事后，大师害羞地咕哝着对我说："她没能及时迎风偏转（luff）上来。她出什么毛病了？"我没有回答。
+但在艺术中不是这样。事后，大师害羞地咕哝着对我说：“她没能及时迎风偏转（luff）上来。她出什么毛病了？”我没有回答。
 
 ===Original===
 Yet the answer was clear. The ship had found out the momentary weakness of her man. Of all the living creatures upon land and sea, it is ships alone that cannot be taken in by barren pretences, that will not put up with bad art from their masters.
@@ -618,7 +616,7 @@ When they yield to a squall in a gaunt and naked submission, their tallness is b
 No doubt a fair amount of climbing up iron ladders can be achieved by an active man in a ship's engine-room, but I remember moments when even to my supple limbs and pride of nimbleness the sailing-ship's machinery seemed to reach up to the very stars.
 
 ===Chinese===
-诚然，在机舱里一个灵活的人可以攀爬相当多的铁梯，但我记得有些时刻，即便以我柔软的四肢和敏捷的自负，帆船的那套"机械装置"仿佛直抵星辰。
+诚然，在机舱里一个灵活的人可以攀爬相当多的铁梯，但我记得有些时刻，即便以我柔软的四肢和敏捷的自负，帆船的那套“机械装置”仿佛直抵星辰。
 
 ===Original===
 For machinery it is, doing its work in perfect silence and with a motionless grace, that seems to hide a capricious and not always governable power, taking nothing away from the material stores of the earth. Not for it the unerring precision of steel moved by white steam and living by red fire and fed with black coal. The other seems to draw its strength from the very soul of the world, its formidable ally, held to obedience by the frailest bonds, like a fierce ghost captured in a snare of something even finer than spun spun. For what is the array of the strongest ropes, the tallest spars and the stoutest canvas against the mighty breath of the infinite, but thistle stalks, cobwebs and gossamer?
@@ -650,7 +648,7 @@ And this recollection of a personal wish, experienced upon several oceans, where
 I had been some time at sea before I became aware of the fact that hearing plays a perceptible part in gauging the force of the wind. It was at night. The ship was one of those iron wool-clippers that the Clyde had floated out in swarms upon the world during the seventh decade of the last century. It was a fine period in shipbuilding, and also, I might say, a period of over-masting. The spars rigged up on the narrow hulls were indeed tall then, and the ship of which I think, with her coloured-glass skylight ends bearing the motto, "Let Glasgow Flourish," was certainly one of the most heavily-sparred specimens. She was built for hard driving, and unquestionably she got all the driving she could stand.
 
 ===Chinese===
-我出海已有相当一段时日，才意识到听觉在估测风力时所起的显著作用。那是一个夜晚。那条船是克莱德河（the Clyde）在上世纪七十年代成群结队地漂向世界的铁质运羊毛快帆船（iron wool-clipper）之一。那是一个造船的黄金时代，同时也可以说是一个桅杆过剩的时代。架在狭窄船体上的桅桁确实高得惊人，而我此刻想起的那条船，其彩色玻璃天窗端部镌刻着格言"愿格拉斯哥繁荣"（Let Glasgow Flourish），无疑是桅杆最为繁密的标本之一。她是为苦干而生的，而她也确实吃尽了一切她能承受的苦干。
+我出海已有相当一段时日，才意识到听觉在估测风力时所起的显著作用。那是一个夜晚。那条船是克莱德河（the Clyde）在上世纪七十年代成群结队地漂向世界的铁质运羊毛快帆船（iron wool-clipper）之一。那是一个造船的黄金时代，同时也可以说是一个桅杆过剩的时代。架在狭窄船体上的桅桁确实高得惊人，而我此刻想起的那条船，其彩色玻璃天窗端部镌刻着格言“愿格拉斯哥繁荣”（Let Glasgow Flourish），无疑是桅杆最为繁密的标本之一。她是为苦干而生的，而她也确实吃尽了一切她能承受的苦干。
 
 ===Original===
 Our captain was a man famous for the quick passages he had been used to make in the old *Tweed*, a ship famous the world over for her speed. The *Tweed* had been a wooden vessel, and he brought the tradition of quick passages with him into the iron clipper. I was the junior in her, a third mate, keeping watch with the chief officer; and it was just during one of the night watches in a strong, freshening breeze that I overheard two men in a sheltered nook of the main deck exchanging these informing remarks. Said one:
@@ -662,7 +660,7 @@ Our captain was a man famous for the quick passages he had been used to make in 
 "Should think 'twas time some of them light sails were coming off her."
 
 ===Chinese===
-"我看是时候把那些轻帆收几面下来了。"
+“我看是时候把那些轻帆收几面下来了。”
 
 ===Original===
 And the other, an older man, uttered grumpily:
@@ -674,13 +672,13 @@ And the other, an older man, uttered grumpily:
 "No fear! not while the chief mate's on deck. He's that deaf he can't tell how much wind there is."
 
 ===Chinese===
-"想都别想！只要大副还在甲板上。他聋得根本不知道风有多大。"
+“想都别想！只要大副还在甲板上。他聋得根本不知道风有多大。”
 
 ===Original===
 And, indeed, poor P——, quite young, and a smart seaman, was very hard of hearing. At the same time, he had the name of being the very devil of a fellow for carrying on sail on a ship. He was wonderfully clever at concealing his deafness, and, as to carrying on heavily, though he was a fearless man, I don't think that he ever meant to take undue risks. I can never forget his naive sort of astonishment when remonstrated with for what appeared a most daredevil performance. The only person, of course, that could remonstrate with telling effect was our captain, himself a man of daredevil tradition; and really, for me, who knew under whom I was serving, those were impressive scenes. Captain S—— had a great name for sailor-like qualities—the sort of name that compelled my youthful admiration. To this day I preserve his memory, for, indeed, it was he in a sense who completed my training. It was often a stormy process, but let that pass. I am sure he meant well, and I am certain that never, not even at the time, could I bear him malice for his extraordinary gift of incisive criticism. And to hear *him* make a fuss about too much sail on the ship seemed one of those incredible experiences that take place only in one's dreams.
 
 ===Chinese===
-确实，可怜的P先生（Mr. P——）年纪虽轻，却是个出色的水手，只是耳朵很背。与此同时，他又以猛撑帆的"亡命徒"名声著称。他隐藏耳聋的本事令人叹服，而关于猛撑帆——虽然他确实是个无所畏惧的人——我倒不认为他有意冒不必要的风险。我永远忘不了他那种天真的惊愕：有人对他那看似玩命的行径提出抗议时，他竟一脸莫名其妙。当然，唯一能有效劝阻他的人便是我们的船长（Captain S——）——他自己也是一个有着亡命徒传统的人；而对我来说，知道自己在谁手下当差，那些场面实在令人刻骨铭心。S船长以水手本色著称——那是一种令我年轻时肃然起敬的名声。时至今日我仍铭记着他，因为在某种意义上，正是他完成了我的训练。那常常是一个暴风骤雨般的过程，但暂且不提。我相信他本意是好的，我也确信，即便在当时，我也从未因他那令人叹服的犀利批评天赋而对他怀恨在心。而听到*他*因为船上帆挂得太多而大动肝火，简直就像是只在梦中才会发生的不可思议的经历。
+确实，可怜的P先生（Mr. P——）年纪虽轻，却是个出色的水手，只是耳朵很背。与此同时，他又以猛撑帆的“亡命徒”名声著称。他隐藏耳聋的本事令人叹服，而关于猛撑帆——虽然他确实是个无所畏惧的人——我倒不认为他有意冒不必要的风险。我永远忘不了他那种天真的惊愕：有人对他那看似玩命的行径提出抗议时，他竟一脸莫名其妙。当然，唯一能有效劝阻他的人便是我们的船长（Captain S——）——他自己也是一个有着亡命徒传统的人；而对我来说，知道自己在谁手下当差，那些场面实在令人刻骨铭心。S船长以水手本色著称——那是一种令我年轻时肃然起敬的名声。时至今日我仍铭记着他，因为在某种意义上，正是他完成了我的训练。那常常是一个暴风骤雨般的过程，但暂且不提。我相信他本意是好的，我也确信，即便在当时，我也从未因他那令人叹服的犀利批评天赋而对他怀恨在心。而听到*他*因为船上帆挂得太多而大动肝火，简直就像是只在梦中才会发生的不可思议的经历。
 
 ===Original===
 It generally happened in this way: Night clouds racing overhead, wind howling, royals set, and the ship rushing on in the dark, an immense white sheet of foam level with the lee rail. Mr. P——, in charge of the deck, hooked on to the windward mizzen rigging in a state of perfect serenity; myself, the third mate, also hooked on somewhere to windward of the slanting poop, in a state of the utmost preparedness to jump at the very first hint of some sort of order, but otherwise in a perfectly acquiescent state of mind. Suddenly, out of the companion would appear a tall, dark figure, bareheaded, with a short white beard of a perpendicular cut, very visible in the dark—Captain S——, disturbed in his reading down below by the frightful bounding and lurching of the ship. Leaning very much against the precipitous incline of the deck, he would take a turn or two, perfectly silent, hang on by the compass for a while, take another couple of turns, and suddenly burst out:
@@ -692,7 +690,7 @@ It generally happened in this way: Night clouds racing overhead, wind howling, r
 "What are you trying to do with the ship?"
 
 ===Chinese===
-"你到底想把这条船怎么样？"
+“你到底想把这条船怎么样？”
 
 ===Original===
 And Mr. P——, who was not good at catching what was shouted in the wind, would say interrogatively:
@@ -704,7 +702,7 @@ P大副——他不擅长在风中听清喊话——会试探性地问：
 "Yes, sir?"
 
 ===Chinese===
-"什么事，先生？"
+“什么事，先生？”
 
 ===Original===
 Then in the increasing gale of the sea there would be a little private ship's storm going on in which you could detect strong language, pronounced in a tone of passion and exculpatory protestations uttered with every possible inflection of injured innocence.
@@ -716,7 +714,7 @@ Then in the increasing gale of the sea there would be a little private ship's st
 "By Heavens, Mr. P-! I used to carry on sail in my time, but—"
 
 ===Chinese===
-"天哪，P先生！我当年也是猛撑帆的主儿，可——"
+“天哪，P先生！我当年也是猛撑帆的主儿，可——”
 
 ===Original===
 And the rest would be lost to me in a stormy gust of wind.
@@ -734,7 +732,7 @@ Then, in a lull, P——'s protesting innocence would become audible:
 "She seems to stand it very well."
 
 ===Chinese===
-"她似乎扛得很好。"
+“她似乎扛得很好。”
 
 ===Original===
 And then another burst of an indignant voice:
@@ -746,7 +744,7 @@ And then another burst of an indignant voice:
 "Any fool can carry sail on a ship—"
 
 ===Chinese===
-"随便哪个傻瓜都能往船上挂帆——"
+“随便哪个傻瓜都能往船上挂帆——”
 
 ===Original===
 And so on and so on, the ship meanwhile rushing on her way with a heavier list, a noisier splutter, a more threatening hiss of the white, almost blinding, sheet of foam to leeward. For the best of it was that Captain S—— seemed constitutionally incapable of giving his officers a definite order to shorten sail; and so that extraordinarily vague row would go on till at last it dawned upon them both, in some particularly alarming gust, that it was time to do something. There is nothing like the fearful inclination of your tall spars overloaded with canvas to bring a deaf man and an angry one to their senses.
@@ -760,7 +758,7 @@ And so on and so on, the ship meanwhile rushing on her way with a heavier list, 
 So sail did get shortened more or less in time even in that ship, and her tall spars never went overboard while I served in her. However, all the time I was with them, Captain S— and Mr. P— did not get on very well together. If P— carried on "like the very devil" because he was too deaf to know how much wind there was, Captain S—(who, as I have said, seemed constitutionally incapable of ordering one of his officers to shorten sail) resented the necessity forced upon him by Mr. P—'s desperate goings on. It was in Captain S—'s tradition rather to reprove his officers for not carrying on quite enough—in his phrase "for not taking every ounce of advantage of a fair wind." But there was also a psychological motive that made him extremely difficult to deal with on board that iron clipper.
 
 ===Chinese===
-于是，在那条船上，收帆的时机大体上还是把控住了，高耸的帆桁在我服役期间也没落过水。然而，我与他们共事的那段时间里，S 船长（Captain S—）与 P 大副（Mr. P—）相处得并不融洽。P 大副因为耳聋太厉害，听不出风力有多大，便"像魔鬼似的"猛撑着帆；而 S 船长——正如我所说的，他似乎天生就不愿命令手下的军官收帆——对 P 大副那种不要命的操船方式强加给他的无奈十分反感。在 S 船长的传统里，他更习惯责备军官们没有把帆撑够——用他的话说，就是"没有把顺风的每一盎司好处都榨干"。但还有一个心理层面的原因，使他在那条铁质快帆船上极难相处。
+于是，在那条船上，收帆的时机大体上还是把控住了，高耸的帆桁在我服役期间也没落过水。然而，我与他们共事的那段时间里，S 船长（Captain S—）与 P 大副（Mr. P—）相处得并不融洽。P 大副因为耳聋太厉害，听不出风力有多大，便“像魔鬼似的”猛撑着帆；而 S 船长——正如我所说的，他似乎天生就不愿命令手下的军官收帆——对 P 大副那种不要命的操船方式强加给他的无奈十分反感。在 S 船长的传统里，他更习惯责备军官们没有把帆撑够——用他的话说，就是“没有把顺风的每一盎司好处都榨干”。但还有一个心理层面的原因，使他在那条铁质快帆船上极难相处。
 
 ===Original===
 He had just come out of the marvellous *Tweed*, a ship, I have heard, heavy to look at but of phenomenal speed. In the middle sixties she had beaten by a day and a half the steam mail-boat from Hong Kong to Singapore. There was something peculiarly lucky, perhaps, in the placing of her masts—who knows? Officers of men-of-war used to come on board to take the exact dimensions of her sail-plan. Perhaps there had been a touch of genius or the finger of good fortune in the fashioning of her lines at bow and stern. It is impossible to say. She was built in the East Indies somewhere, of teakwood throughout, except the deck. She had a great sheer, high bows, and a clumsy stern.
@@ -772,13 +770,13 @@ He had just come out of the marvellous *Tweed*, a ship, I have heard, heavy to l
 The men who had seen her described her to me as "nothing much to look at." But in the great Indian famine of the seventies that ship, already old then, made some wonderful dashes across the Gulf of Bengal with cargoes of rice from Rangoon to Madras. She took the secret of her speed with her, and, unsightly as she was, her image surely has its glorious place in the mirror of the old sea.
 
 ===Chinese===
-见过她的人对我说，她"没什么好看的"。但在七十年代那场印度大饥荒中，这条已经老迈的船，从仰光（Rangoon）运载大米到马德拉斯（Madras），在孟加拉湾（the Bay of Bengal）上完成了一系列令人惊叹的冲刺。她把速度的秘密随身带走了，尽管其貌不扬，但在旧日大海的镜子里，她的形象必定有其荣耀的一席之地。
+见过她的人对我说，她“没什么好看的”。但在七十年代那场印度大饥荒中，这条已经老迈的船，从仰光（Rangoon）运载大米到马德拉斯（Madras），在孟加拉湾（the Bay of Bengal）上完成了一系列令人惊叹的冲刺。她把速度的秘密随身带走了，尽管其貌不扬，但在旧日大海的镜子里，她的形象必定有其荣耀的一席之地。
 
 ===Original===
 The point, however, is that Captain S—, who used to say frequently, "She never made a decent passage after I left her," seemed to think that the secret of her speed lay in her famous commander. No doubt the secret of many a ship's excellence does lie with the man on board, but it was hopeless for Captain S— to try to make his new iron clipper equal the feats which made the old *Tweed* a name of praise upon the lips of English-speaking seamen. There was something pathetic in it, as in the endeavour of an artist in his old age to equal the masterpieces of his youth—for the *Tweed*'s famous passages were Captain S—'s masterpieces. It was pathetic, and perhaps just the least bit dangerous.
 
 ===Chinese===
-然而关键在于，S 船长常挂在嘴边的话是"自从我离开她之后，她再没跑出过一次像样的航程"——他似乎认为那条船的速度秘诀全在她那位著名的船长身上。毫无疑问，许多船的卓越确实系于船上的人，但 S 船长想让他的新铁质快帆船重现旧日特威德号在讲英语的水手们口中传为佳话的壮举，那是无望的。这里面有某种令人心酸的东西，就像一位老年的艺术家试图重现年轻时的杰作——因为特威德号那些著名的航程，正是 S 船长的杰作。这令人心酸，也许还带着一丝极其微末的危险。
+然而关键在于，S 船长常挂在嘴边的话是“自从我离开她之后，她再没跑出过一次像样的航程”——他似乎认为那条船的速度秘诀全在她那位著名的船长身上。毫无疑问，许多船的卓越确实系于船上的人，但 S 船长想让他的新铁质快帆船重现旧日特威德号在讲英语的水手们口中传为佳话的壮举，那是无望的。这里面有某种令人心酸的东西，就像一位老年的艺术家试图重现年轻时的杰作——因为特威德号那些著名的航程，正是 S 船长的杰作。这令人心酸，也许还带着一丝极其微末的危险。
 
 ===Original===
 At any rate, I am glad that, what between Captain S—'s yearning for old triumphs and Mr. P—'s deafness, I have seen some memorable carrying on to make a passage. And I have carried on myself upon the tall spars of that Clyde shipbuilder's masterpiece as I have never carried on in a ship before or since.
@@ -796,7 +794,7 @@ The second mate falling ill during the passage, I was promoted to officer of the
 If I had the watch from eight till midnight, he would leave the deck about nine with the words, "Don't take any sail off her." Then, on the point of disappearing down the companionway, he would add curtly: "Don't carry anything away." I am glad to say that I never did; one night, however, I was caught, not quite prepared, by a sudden shift of wind.
 
 ===Chinese===
-如果我的值更时间是从八点到午夜，他大约九点就会离开甲板，丢下一句"别收她的帆"。然后，在即将消失在升降口之前，他会简短地补上一句："别把什么东西撑飞了。"我很高兴地说，我从未出过事；不过有一个夜晚，一阵突如其来的风向突变，让我措手不及。
+如果我的值更时间是从八点到午夜，他大约九点就会离开甲板，丢下一句“别收她的帆”。然后，在即将消失在升降口之前，他会简短地补上一句：“别把什么东西撑飞了。”我很高兴地说，我从未出过事；不过有一个夜晚，一阵突如其来的风向突变，让我措手不及。
 
 ===Original===
 There was, of course, a good deal of noise—running about, the shouts of the sailors, the thrashing of the sails—enough, in fact, to wake the dead. But S— never came on deck. When I was relieved by the chief mate an hour afterwards, he sent for me. I went into his stateroom; he was lying on his couch wrapped up in a rug, with a pillow under his head.
@@ -812,11 +810,11 @@ There was, of course, a good deal of noise—running about, the shouts of the sa
 "Why didn't you have your courses hauled up at once, then?" he asked in a tone that ought to have made my blood run cold.
 
 ===Chinese===
-"刚才上面怎么回事？"他问道。
-"风向转到了下风舷，先生，"我说。
-"你没看出来要转吗？"
-"看出来了，先生，我觉得还有一阵子才到。"
-"那你为什么不立刻把主下帆收起来？"他问，那语气本该让我血液冰冷。
+“刚才上面怎么回事？”他问道。
+“风向转到了下风舷，先生，”我说。
+“你没看出来要转吗？”
+“看出来了，先生，我觉得还有一阵子才到。”
+“那你为什么不立刻把下帆收起来？”他问，那语气本该让我血液冰冷。
 
 ===Original===
 But this was my chance, and I did not let it slip.
@@ -827,23 +825,23 @@ And that was all I got in the way of a wigging. I waited a little while and then
 
 ===Chinese===
 但这正是我的机会，我不能放过它。
-"是这样的，先生，"我用一种歉疚的口吻说，"她跑着十一节，跑得很好，我以为还能再撑个半小时左右。"
+“是这样的，先生，”我用一种歉疚的口吻说，“她跑着十一节，跑得很好，我以为还能再撑个半小时左右。”
 他阴沉沉地盯着我，一动不动地躺在白色的枕头上，沉默了好一会儿。
-"啊，对，再撑半小时。船就是这样被弄断桅杆的。"
+“啊，对，再撑半小时。船就是这样被弄断桅杆的。”
 这就是我得到的全部训斥。我等了一会儿，然后走出去，小心地关上了特等舱的门。
 
 ===Original===
 Well, I have loved, lived with, and left the sea without ever seeing a ship's tall fabric of sticks, cobwebs and gossamer go by the board. Sheer good luck, no doubt. But as to poor P—, I am sure that he would not have got off scot-free like this but for the god of gales, who called him away early from this earth, which is three parts ocean, and therefore a fit abode for sailors. A few years afterwards I met in an Indian port a man who had served in the ships of the same company. Names came up in our talk, names of our colleagues in the same employ,, and, naturally enough, I asked after P—. Had he got a command yet? And the other man answered carelessly:
 
 ===Chinese===
-说来也怪，我爱过大海，与大海一起生活过，最后离开了大海，却从未亲眼目睹过一艘船那由桅杆、蛛网和轻纱构成的高耸结构轰然倒塌入海。这纯粹是运气好，毫无疑问。但至于可怜的 P 大副，我确信，若非那位飓风之神早早地将他从这个三分之二都是海洋因而适合水手栖居的地球上召走，他绝不会像这样全身而退。几年后，我在一个印度港口遇到了一个曾在同一家公司船上服役的人。谈话中提到了一些名字，都是我们曾经的同事，于是我很自然地问起了 P 大副。他当上船长了吗？那人漫不经心地回答道：
+说来也怪，我爱过大海，与大海一起生活过，最后离开了大海，却从未亲眼目睹过一艘船那由桅杆、蛛网和轻纱构成的高耸结构轰然倒塌入海。这纯粹是运气好，毫无疑问。但至于可怜的 P 大副，我确信，若非那位飓风之神早早地将他从这个四分之三是海洋因而适合水手栖居的地球上召走，他绝不会像这样全身而退。几年后，我在一个印度港口遇到了一个曾在同一家公司船上服役的人。谈话中提到了一些名字，都是我们曾经的同事，于是我很自然地问起了 P 大副。他当上船长了吗？那人漫不经心地回答道：
 
 ===Original===
 "No; but he's provided for, anyhow. A heavy sea took him off the poop in the run between New Zealand and the Horn."
 Thus P— passed away from amongst the tall spars of ships that he had tried to their utmost in many a spell of boisterous weather. He had shown me what carrying on meant, but he was not a man to learn discretion from. He could not help his deafness. One can only remember his cheery temper, his admiration for the jokes in *Punch*, his little oddities—like his strange passion for borrowing looking-glasses, for instance. Each of our cabins had its own looking-glass screwed to the bulkhead, and what he wanted with more of them we never could fathom. He asked for the loan in confidential tones. Why? Mystery. We made various surmises. No one will ever know now. At any rate, it was a harmless eccentricity, and may the god of gales, who took him away so abruptly between New Zealand and the Horn, let his soul rest in some Paradise of true seamen, where no amount of carrying on will ever dismast a ship!
 
 ===Chinese===
-"没有；不过他好歹有了着落。从新西兰到合恩角（Cape Horn）的航程中，一排大浪把他从艉楼上卷走了。"
+“没有；不过他好歹有了着落。从新西兰到合恩角（Cape Horn）的航程中，一排大浪把他从艉楼上卷走了。”
 就这样，P 大副从那些他曾竭尽全力拼搏过的高耸帆桁间消逝了。他曾向我展示过猛撑硬闯的含义，但他并非一个能让人学到谨慎的人。他耳聋也是无奈。人们只能记住他那爽朗的脾气、他对《笨拙》杂志（Punch）笑话的欣赏、他那些小小的怪癖——比如他奇怪地热衷于借镜子。我们每个人的舱室舱壁上都用螺丝固定着一面镜子，而他为何需要更多面镜子，我们始终不得其解。他总是用一种神秘兮兮的口吻借镜子。为什么？这是个谜。我们做了各种猜测。如今再没人能知道了。无论如何，这不过是一种无害的怪癖。愿那位飓风之神——他在新西兰和合恩角之间如此突然地带走了 P 大副——让他的灵魂安息在某个真正水手的天堂里，在那里，再怎么猛撑硬闯也不会弄断桅杆！
 
 ## The Weight of the Burden / 重负之重
@@ -876,7 +874,7 @@ Stevedoring, which had been a skilled labour, is fast becoming a labour without 
 
 装载船舶曾经是一门需要技能、判断力和知识的行当。为此写过厚厚的专著。《斯蒂文斯论积载》（*Stevens on Stowage*）是一部厚重的大部头，在其专业领域内享有与《科克论利特尔顿》（*Coke on Littleton*）同等的声誉和分量。斯蒂文斯是个令人愉悦的作家，和许多才子一样，他的天赋为其扎实的功底增色。他向你传授这一课题的官方教义，对规则一丝不苟，列举说明性事件，引用那些判决取决于积载要点的法律案件。他从不学究气十足，尽管严格遵循广泛的原则，他也随时准备承认没有两艘船能被一视同仁地对待。
 
-曾经是技术性劳动的装卸工作，正迅速变成无需技术的劳动。现代蒸汽船拥有众多货舱，其装载方式已不具有水手所理解的"装载"含义。它只是被填满。它的货物谈不上任何意义上的积载；不过是通过大约六个舱口、由大约十二台绞车倾倒进去，伴随着叮当声、匆忙、喧嚣和热浪，蒸汽弥漫，煤灰四散。只要你让螺旋桨没入水中，并且注意——比如说——不要把油桶扔到丝绸包上，也不要把五吨左右的铁桥大梁压在咖啡袋上，那么，对于那"快速调度"的呼唤所允许你履行的职责而言，你便已做到了一切。
+曾经是技术性劳动的装卸工作，正迅速变成无需技术的劳动。现代蒸汽船拥有众多货舱，其装载方式已不具有水手所理解的“装载”含义。它只是被填满。它的货物谈不上任何意义上的积载；不过是通过大约六个舱口、由大约十二台绞车倾倒进去，伴随着叮当声、匆忙、喧嚣和热浪，蒸汽弥漫，煤灰四散。只要你让螺旋桨没入水中，并且注意——比如说——不要把油桶扔到丝绸包上，也不要把五吨左右的铁桥大梁压在咖啡袋上，那么，对于那“快速调度”的呼唤所允许你履行的职责而言，你便已做到了一切。
 
 ## XIV / 第十四篇
 
@@ -884,7 +882,7 @@ Stevedoring, which had been a skilled labour, is fast becoming a labour without 
 The sailing-ship, when I knew her in her days of perfection, was a sensible creature. When I say her days of perfection, I mean perfection of build, gear, seaworthy qualities and ease of handling, not the perfection of speed. That quality has departed with the change of building material. No iron ship of yesterday ever attained the marvels of speed which the seamanship of men famous in their time had obtained from their wooden, copper-sheeted predecessors. Everything had been done to make the iron ship perfect, but no wit of man had managed to devise an efficient coating composition to keep her bottom clean with the smooth cleanness of yellow metal sheeting. After a spell of a few weeks at sea, an iron ship begins to lag as if she had grown tired too soon. It is only her bottom that is getting foul. A very little affects the speed of an iron ship which is not driven on by a merciless propeller. Often it is impossible to tell what inconsiderate trifle puts her off her stride. A certain mysteriousness hangs around the quality of speed as it was displayed by the old sailing-ships commanded by a competent seaman. In those days the speed depended upon the seaman; therefore, apart from the laws, rules, and regulations for the good preservation of his cargo, he was careful of his loading——or what is technically called the trim of his ship. Some ships sailed fast on an even keel, others had to be trimmed quite one foot by the stern, and I have heard of a ship that gave her best speed on a wind when so loaded as to float a couple of inches by the head.
 
 ===Chinese===
-我所认识的帆船，在她全盛时代，是一种通情达理的生灵。我说她的全盛时代，是指建造工艺、索具装备、适航性能与操驾便捷都臻于完美的时代，而非速度的完美。那种品质随造船材料的更迭而消逝了。昨日的铁壳船，从未达到那个时代以精湛船艺闻名的水手们从覆铜木帆船上榨取的惊人航速。一切手段都用上了，为的是让铁壳船趋于完美，然而人类的才智始终未能发明出一种有效的涂层配方，能让船底保持如铜皮包裹那般光洁。在海上漂泊几个星期后，铁壳船便开始迟滞，仿佛过早地疲倦了。不过是她的船底变脏了而已。对于一艘不靠无情螺旋桨驱动的铁壳船，微乎其微的污损便足以影响航速。究竟是哪桩不经意的微末小事打乱了她的节奏，往往无从断定。由称职的水手统率的老式帆船所展现出的那种速度品质，始终笼罩着一层神秘色彩。在那个年代，航速取决于水手；因此，除了那些旨在妥善保管货物的法规条例之外，水手还十分在意装船——即航海术语所说的"配载"。有些船平吃水便跑得快，另一些则必须尾倾整整一英尺，我还听说过一条船，当货物装到船首吃水深出几英寸时，反而在戗风中达到了最佳航速。
+我所认识的帆船，在她全盛时代，是一种通情达理的生灵。我说她的全盛时代，是指建造工艺、索具装备、适航性能与操驾便捷都臻于完美的时代，而非速度的完美。那种品质随造船材料的更迭而消逝了。昨日的铁壳船，从未达到那个时代以精湛船艺闻名的水手们从覆铜木帆船上榨取的惊人航速。一切手段都用上了，为的是让铁壳船趋于完美，然而人类的才智始终未能发明出一种有效的涂层配方，能让船底保持如铜皮包裹那般光洁。在海上漂泊几个星期后，铁壳船便开始迟滞，仿佛过早地疲倦了。不过是她的船底变脏了而已。对于一艘不靠无情螺旋桨驱动的铁壳船，微乎其微的污损便足以影响航速。究竟是哪桩不经意的微末小事打乱了她的节奏，往往无从断定。由称职的水手统率的老式帆船所展现出的那种速度品质，始终笼罩着一层神秘色彩。在那个年代，航速取决于水手；因此，除了那些旨在妥善保管货物的法规条例之外，水手还十分在意装船——即航海术语所说的“配载”。有些船平吃水便跑得快，另一些则必须尾倾整整一英尺，我还听说过一条船，当货物装到船首吃水深出几英寸时，反而在戗风中达到了最佳航速。
 
 ===Original===
 I call to mind a winter landscape in Amsterdam——a flat foreground of waste land, with here and there stacks of timber, like the huts of a camp of some very miserable tribe; the long stretch of the Handelskade; cold, stone-faced quays, with the snow-sprinkled ground and the hard, frozen water of the canal, in which were set ships one behind another with their frosty mooring-ropes hanging slack and their decks idle and deserted, because, as the master stevedore (a gentle, pale person, with a few golden hairs on his chin and a reddened nose) informed me, their cargoes were frozen-in upcountry on barges and schuyts. In the distance, beyond the waste ground, and running parallel with the line of ships, a line of brown, warm-toned houses seemed bowed under snow-laden roofs. From afar at the end of Tsar Peter Straat, issued in the frosty air the tinkle of bells of the horse tramcars, appearing and disappearing in the opening between the buildings, like little toy carriages harnessed with toy horses and played with by people that appeared no bigger than children.
@@ -896,7 +894,7 @@ I call to mind a winter landscape in Amsterdam——a flat foreground of waste l
 I was, as the French say, biting my fists with impatience for that cargo frozen upcountry; with rage at that canal set fast, at the wintry and deserted aspect of all those ships that seemed to decay in grim depression for want of the open water. I was chief mate, and very much alone. Directly I had joined I received from my owners instructions to send all the ship's apprentices away on leave together, because in such weather there was nothing for anybody to do, unless to keep up a fire in the cabin stove. That was attended to by a snuffy and mop-headed, inconceivably dirty, and weirdly toothless Dutch ship-keeper, who could hardly speak three words of English, but who must have had some considerable knowledge of the language, since he managed invariably to interpret in the contrary sense everything that was said to him.
 
 ===Chinese===
-我正像法国人所说的那样，咬着拳头干着急，为那些冻在上游的货物而焦躁；对那条冻封的运河满腔怒火，对所有那些船萧索凄寒、了无生气的冬日景象满腔怒火——它们仿佛因失去了开阔水面而颓然衰朽，一片死寂。我是大副，而且孤身一人。我一上任，便接到船东的指令，把所有见习水手一律放假遣走，因为这种天气谁也无事可做，除非在船长室的炉子里维持一炉火。这炉火由一个邋遢的荷兰看船人照管——他满头乱发，鼻烟渍斑斑，脏得不可理喻，牙齿奇异地掉光了，几乎说不出三个英文词来，但想必对这门语言有相当的了解，因为他说什么都会被理解成相反的意思。
+我正像法国人所说的那样，咬着拳头干着急，为那些冻在上游的货物而焦躁；对那条冻封的运河满腔怒火，对所有那些船萧索凄寒、了无生气的冬日景象满腔怒火——它们仿佛因失去了开阔水面而颓然衰朽，一片死寂。我是大副，而且孤身一人。我一上任，便接到船东的指令，把所有见习水手一律放假遣走，因为这种天气谁也无事可做，除非在船长室的炉子里维持一炉火。这炉火由一个邋遢的荷兰看船人照管——他满头乱发，鼻烟渍斑斑，脏得不可理喻，牙齿奇异地掉光了，几乎说不出三个英文词来，但想必对这门语言有相当的了解，因为凡是别人对他说的话，他总能领会成完全相反的意思。
 
 ===Original===
 Notwithstanding the little iron stove, the ink froze on the swing-table in the cabin, and I found it more convenient to go ashore stumbling over the arctic wasteland and shivering in glazed tramcars in order to write my evening letter to my owners in a gorgeous café in the centre of the town. It was an immense place, lofty and gilt, upholstered in red plush, full of electric lights and so thoroughly warmed that even the marble tables felt tepid to the touch. The waiter who brought me my cup of coffee bore, by comparison with my utter isolation, the dear aspect of an intimate friend. There, alone in a noisy crowd, I would write slowly a letter addressed to Glasgow, of which the gist would be: There is no cargo, and no prospect of any coming till late spring apparently. And all the time I sat there the necessity of getting back to the ship bore heavily on my already half-congealed spirits——the shivering in glazed tramcars, the stumbling over the snow-sprinkled waste ground, the visions of ships frozen in a row, appearing vaguely like corpses of black vessels in a white world, so silent, so lifeless, so soulless they seemed to be.
@@ -944,7 +942,7 @@ This stranger was walking up and down absorbed in the marked contemplation of th
 ===Chinese===
 新船长似乎也是这么想的。我们装完货的次日——启航前夜——他到了。我第一眼看见他是在码头上，一个素不相识的人，显然不是荷兰人，头戴黑色圆顶硬礼帽，身穿一件短短的土黄色大衣，与这荒凉冬景极不相称：四周棕褐色的房屋墙面前，屋顶的残雪正滴滴答答地融化。
 
-这陌生人踱来踱去，全神贯注地审视着船的前后吃水差；可当我看见他蹲在码头边缘的泥泞里，弯腰去看船尾水下的吃水线时，我心里断定："这就是船长。"不多时，我便望见他的行李运来了——一只真正的水手箱，两个人用绳套抬着，箱盖上堆着两皮箱和一卷用帆布裹着的海图。他翻身跳过栏杆上船，那身手的敏捷与自如，让我头一回窥见了他此人的真性情。除了一个友善的点头，没有任何寒暄，他便开口对我说："你把她的前后吃水调得不错。那么，你的载重分布怎样？"
+这陌生人踱来踱去，全神贯注地审视着船的前后吃水差；可当我看见他蹲在码头边缘的泥泞里，弯腰去看船尾水下的吃水线时，我心里断定：“这就是船长。”不多时，我便望见他的行李运来了——一只真正的水手箱，两个人用绳套抬着，箱盖上堆着两皮箱和一卷用帆布裹着的海图。他翻身跳过栏杆上船，那身手的敏捷与自如，让我头一回窥见了他此人的真性情。除了一个友善的点头，没有任何寒暄，他便开口对我说：“你把她的前后吃水调得不错。那么，你的载重分布怎样？”
 
 ===Original===
 I told him I had managed to keep the weight sufficiently well up, as I thought, one-third of the whole being in the upper part "above the beams," as the technical expression has it. He whistled "Phew!" scrutinizing me from head to foot. A sort of smiling vexation was visible on his ruddy face.
@@ -954,9 +952,9 @@ I told him I had managed to keep the weight sufficiently well up, as I thought, 
 He knew. It turned out he had been chief mate of her for the two preceding voyages; and I was already familiar with his handwriting in the old logbooks I had been perusing in my cabin with a natural curiosity, looking up the records of my new ship's luck, of her behaviour, of the good times she had had, and of the troubles she had escaped.
 
 ===Chinese===
-我告诉他，我以为载重分布还算妥当，整船货物有三分之一装在"甲板以上"——行话是这么说的。他吹了声口哨——"嚯！"——上下打量着我。那张红润的脸上浮起一种似笑非笑的懊恼。
+我告诉他，我以为载重分布还算妥当，整船货物有三分之一装在“甲板以上”——行话是这么说的。他吹了声口哨——“嚯！”——上下打量着我。那张红润的脸上浮起一种似笑非笑的懊恼。
 
-"好吧，我敢打赌，这趟航程够咱们受的，"他说。
+“好吧，我敢打赌，这趟航程够咱们受的，”他说。
 
 他果然知情。原来此前两个航次，他都在这条船上做大副；而我在舱里翻阅那些旧航海日志时——出于一种自然的好奇，想查查新船的运势、她的脾性、她经历过的好时光和逃脱过的麻烦——早已认得他的笔迹了。
 
@@ -968,11 +966,11 @@ To travel along with a cranky ship for ninety days or so is no doubt a nerve-try
 Neither before nor since have I felt a ship roll so abruptly, so violently, so heavily. Once she began, you felt that she would never stop, and this hopeless sensation, characterizing the motion of ships whose centre of gravity is brought down too low in loading, made everyone on board weary of keeping on his feet. I remember once overhearing one of the hands say: "By Heavens, Jack! I feel as if I didn't mind how soon I let myself go, and let the blamed hooker knock my brains out if she likes." The captain used to remark frequently: "Ah, yes; I dare say one-third weight above beams would have been quite enough for most ships. But then, you see, there's no two of them alike on the seas, and she's an uncommonly ticklish jade to load."
 
 ===Chinese===
-他的预言丝毫不差。从阿姆斯特丹到三宝垄（Samarang），我们运载着一批杂货——唉！按重量算，只有三分之一装在"甲板以上"——这一路真是够热闹的。热闹是热闹，却毫无乐趣。连一刻舒坦都谈不上，因为水手一旦让船身不得安稳，身心便都不会自在。
+他的预言丝毫不差。从阿姆斯特丹到三宝垄（Samarang），我们运载着一批杂货——唉！按重量算，只有三分之一装在“甲板以上”——这一路真是够热闹的。热闹是热闹，却毫无乐趣。连一刻舒坦都谈不上，因为水手一旦让船身不得安稳，身心便都不会自在。
 
 跟一条横摇不止的船走上九十来天，无疑是件磨神经的事；但我们的船问题出在别处：照我的装货法，她吃水太稳了，稳过了头。
 
-此前此后，我再没有体会过一条船摇得如此突兀、如此暴烈、如此沉重。一旦开摇起来，便仿佛永无止境。那种绝望的感觉——重心在装货时被压得太低的船所特有的摇荡方式——让船上所有人都懒得再站稳脚跟。我记得有一次无意中听见一个水手说："老天爷，杰克！我真巴不得干脆撒手不管了，让这该死的破船爱怎么撞怎么撞，把我的脑浆撞出来算了。"船长也常念叨："啊，是啊；我敢说对大多数船来说，甲板以上三分之一的配重已经绰绰有余了。可你瞧，这世上没有两条一模一样的船，而她偏偏是一匹极难伺候的犟马。"
+此前此后，我再没有体会过一条船摇得如此突兀、如此暴烈、如此沉重。一旦开摇起来，便仿佛永无止境。那种绝望的感觉——重心在装货时被压得太低的船所特有的摇荡方式——让船上所有人都懒得再站稳脚跟。我记得有一次无意中听见一个水手说：“老天爷，杰克！我真巴不得干脆撒手不管了，让这该死的破船爱怎么撞怎么撞，把我的脑浆撞出来算了。”船长也常念叨：“啊，是啊；我敢说对大多数船来说，甲板以上三分之一的配重已经绰绰有余了。可你瞧，这世上没有两条一模一样的船，而她偏偏是一匹极难伺候的犟马。”
 
 ===Original===
 Down south, running before the gales of high latitudes, she made our life a burden to us. There were days when nothing would keep even on the swing-tables, when there was no position where you could fix yourself so as not to feel a constant strain upon all the muscles of your body. She rolled and rolled with an awful dislodging jerk and that dizzily fast sweep of her masts on every swing. It was a wonder that the men sent aloft were not flung off the yards, the yards not flung off the masts, the masts not flung overboard. The captain in his armchair, holding on grimly at the head of the table, with the soup-tureen rolling on one side of the cabin and the steward sprawling on the other, would observe, looking at me: "That's your one-third above the beams. The only thing that surprises me is that the sticks have stuck to her all this time."
@@ -980,9 +978,9 @@ Down south, running before the gales of high latitudes, she made our life a burd
 Ultimately some of the minor spars did go—nothing important: spanker-booms and suchlike—because at times the frightful impetus of her rolling would part a fourfold tackle of new three-inch Manilla line as if it were weaker than packthread.
 
 ===Chinese===
-往南走，在高纬度的大风中顺风行驶，她把我们的日子变成了煎熬。有些日子，摇桌上什么也搁不住，浑身上下找不到一个不酸痛的姿势。她摇啊摇，每一下都带着骇人的离心猛甩，桅杆在空中划出令人目眩的弧线。被派上桅杆的人没被从桁上甩下来，桁没被从桅上甩下来，桅没被从船上甩出去——简直是奇迹。船长坐在扶手椅里，死死抓住桌子尽头，汤盆在舱室一侧滚来滚去，侍者在另一侧趴着，他却看着我说："这就是你那甲板以上的三分之一。唯一让我吃惊的是，那些木杆到现在还连在船上。"
+往南走，在高纬度的大风中顺风行驶，她把我们的日子变成了煎熬。有些日子，摇桌上什么也搁不住，浑身上下找不到一个不酸痛的姿势。她摇啊摇，每一下都带着骇人的离心猛甩，桅杆在空中划出令人目眩的弧线。被派上桅杆的人没被从桁上甩下来，桁没被从桅上甩下来，桅没被从船上甩出去——简直是奇迹。船长坐在扶手椅里，死死抓住桌子尽头，汤盆在舱室一侧滚来滚去，侍者在另一侧趴着，他却看着我说：“这就是你那甲板以上的三分之一。唯一让我吃惊的是，那些木杆到现在还连在船上。”
 
-最终，一些小圆材还是断了——无关紧要的东西：后桅纵帆桁（spanker-boom）之类——因为那骇人的摇晃势头有时会把四股新马尼拉绳编成的索具崩断，就像扯断一根棉线那么容易。
+最终，一些小圆材还是断了——无关紧要的东西：后桅纵帆桁（spanker-boom）之类——因为那骇人的摇晃势头有时会把由三英寸新马尼拉绳组成的四轮滑车组崩断，就像扯断一根棉线那么容易。
 
 ===Original===
 It was only poetic justice that the chief mate who had made a mistake—perhaps a half-excusable one—about the distribution of his ship's cargo should pay the penalty. A piece of one of the minor spars that did carry away flew against the chief mate's back, and sent him sliding on his face for quite a considerable distance along the main deck. Thereupon followed various and unpleasant consequences of a physical order—"queer symptoms," as the captain, who treated them, used to say; inexplicable periods of powerlessness, sudden accesses of mysterious pain; and the patient agreed fully with the regretful mutters of his very attentive captain wishing that it had been a straightforward broken leg. Even the Dutch doctor who took the case up in Samarang offered no scientific explanation. All he said was: "Ah, friend, you are young yet; it may be very serious for your whole life. You must leave your ship; you must quite silent be for three months—quite silent."
@@ -990,9 +988,9 @@ It was only poetic justice that the chief mate who had made a mistake—perhaps 
 Of course, he meant the chief mate to keep quiet—to lay up, as a matter of fact. His manner was impressive enough, if his English was childishly imperfect when compared with the fluency of Mr. Hudig, the figure at the other end of that passage, and memorable enough in its way. In a great airy ward of a Far Eastern hospital, lying on my back, I had plenty of leisure to remember the dreadful cold and snow of Amsterdam, while looking at the fronds of the palm-trees tossing and rustling at the height of the window. I could remember the elated feeling and the soul-gripping cold of those tramway journeys taken into town to put what in diplomatic language is called pressure upon the good Hudig, with his warm fire, his armchair, his big cigar, and the never-failing suggestion in his good-natured voice: "I suppose in the end it is you they will appoint captain before the ship sails?" It may have been his extreme good-nature, the serious, unsmiling good-nature of a fat, swarthy man with coal-black moustache and steady eyes; but he might have been a bit of a diplomatist, too. His enticing suggestions I used to repel modestly by the assurance that it was extremely unlikely, as I had not enough experience. "You know very well how to go about business matters," he used to say, with a sort of affected moodiness clouding his serene round face. I wonder whether he ever laughed to himself after I had left the office. I dare say he never did, because I understand that diplomatists, in and out of the career, take themselves and their tricks with an exemplary seriousness.
 
 ===Chinese===
-犯了错的大副——或许情有可原——理应为他对货物分配的失误付出代价，这不过是天道报应。一根断裂的小圆材碎片飞起来砸中大副的后背，让他在主甲板上脸朝下往前滑了好长一段。随后便是各种身体上的不适——船长，也就是给他看病的那个人，管这叫"怪毛病"；莫名其妙的无力期，突如其来的隐痛；病人完全同意他那位尽心尽责的船长的遗憾嘀咕——巴不得干脆痛快地断条腿算了。就连三宝垄接手治伤的荷兰医生也没给出什么科学解释，只是说："唉，朋友，你还年轻；这可能会困扰你一辈子。你必须离开船；必须静养三个月——完全静养。"
+犯了错的大副——或许情有可原——理应为他对货物分配的失误付出代价，这不过是天道报应。一根断裂的小圆材碎片飞起来砸中大副的后背，让他在主甲板上脸朝下往前滑了好长一段。随后便是各种身体上的不适——船长，也就是给他看病的那个人，管这叫“怪毛病”；莫名其妙的无力期，突如其来的隐痛；病人完全同意他那位尽心尽责的船长的遗憾嘀咕——巴不得干脆痛快地断条腿算了。就连三宝垄接手治伤的荷兰医生也没给出什么科学解释，只是说：“唉，朋友，你还年轻；这可能会困扰你一辈子。你必须离开船；必须静养三个月——完全静养。”
 
-船长的本意其实是让大副安心静养、卧床休息。他的态度够严肃的，虽然比起通道另一头那位胡迪格（Hudig）先生的流利英语，他的英语简直像个孩子。但在远东一家医院宽敞通风的大病房里，我仰面躺着，有大把空闲回想阿姆斯特丹那可怕的严寒和积雪，同时望着窗外高处棕榈叶在风中摇曳沙沙作响。我想起了那种兴奋的感觉和刺骨的寒意——坐着电车进城去对那位好心的胡迪格施加外交辞令式的"压力"时，他总是坐在温暖的炉火旁，坐在扶手椅里，叼着大雪茄，用他那和善的嗓音暗示着一句永远不会落空的话："我猜到最后，船启航之前，他们任命的船长该是你吧？"也许是他那过分的和善——一个黝胖、黑胡子、眼神坚定的人那种严肃、不苟言笑的和善；但他或许也有几分外交手腕。他那些诱人的暗示，我总是谦逊地以经验不足为由婉拒，说当船长的可能性微乎其微。"你处理事务很在行嘛，"他常常这么说，圆脸上装出一副忧郁的神情。我有时想，我离开办公室后他会不会独自笑出声来。我敢说他从不如此，因为据我所知，无论职业外交官还是业余外交家，都对自己的把戏和本人抱着一种堪称典范的严肃态度。
+那位医生的本意其实是让大副安心静养、卧床休息。他的态度够严肃的，虽然比起通道另一头那位胡迪格（Hudig）先生的流利英语，他的英语简直像个孩子。但在远东一家医院宽敞通风的大病房里，我仰面躺着，有大把空闲回想阿姆斯特丹那可怕的严寒和积雪，同时望着窗外高处棕榈叶在风中摇曳沙沙作响。我想起了那种兴奋的感觉和刺骨的寒意——坐着电车进城去对那位好心的胡迪格施加外交辞令式的“压力”时，他总是坐在温暖的炉火旁，坐在扶手椅里，叼着大雪茄，用他那和善的嗓音暗示着一句永远不会落空的话：“我猜到最后，船启航之前，他们任命的船长该是你吧？”也许是他那过分的和善——一个黝胖、黑胡子、眼神坚定的人那种严肃、不苟言笑的和善；但他或许也有几分外交手腕。他那些诱人的暗示，我总是谦逊地以经验不足为由婉拒，说当船长的可能性微乎其微。“你处理事务很在行嘛，”他常常这么说，圆脸上装出一副忧郁的神情。我有时想，我离开办公室后他会不会独自笑出声来。我敢说他从不如此，因为据我所知，无论职业外交官还是业余外交家，都对自己的把戏和本人抱着一种堪称典范的严肃态度。
 
 ===Original===
 But he had nearly persuaded me that I was fit in every way to be trusted with a command. There came three months of mental worry, hard rolling, remorse, and physical pain to drive home the lesson of insufficient experience.
@@ -1006,7 +1004,7 @@ A ship is not a slave. You must make her easy in a seaway, you must never forget
 
 是啊，你的船需要你用知识去迁就。你必须体谅她那女性化的神秘天性，带着善解人意的体贴去对待她，如此她才会在与自然力量永无休止的搏斗中忠实陪伴你——在那里，败北并非耻辱。人与船之间的关系是严肃的。她拥有自己的权利，仿佛能呼吸、能说话；而事实上，俗话说得好，遇到对的人，有些船什么都能做，唯独不会开口。
 
-船不是奴隶。你必须让她在风浪中安稳舒适，切记要把最充分的心思、技艺和自尊心分给她。若你将这份义务铭记在心，自然而然、毫不费力，如同你内心深处的本能感受，她便会为你航行、为你驻泊、为你驰骋，直到力竭为止；又如一只海鸟栖息在怒涛之上，她会替你挡住那场令你疑心再也见不到日出的狂风巨浪。
+船不是奴隶。你必须让她在风浪中安稳舒适，切记要把最充分的心思、技艺和自尊心分给她。若你将这份义务铭记在心，自然而然、毫不费力，如同你内心深处的本能感受，她便会为你扬帆、为你戗风、为你驰骋，直到力竭为止；又如一只海鸟栖息在怒涛之上，她会替你挡住那场令你疑心再也见不到日出的狂风巨浪。
 
 ## Overdue and Missing / 逾期与失踪
 
@@ -1020,11 +1018,11 @@ The different divisions of that kind of news are set down in their order, which 
 On some days there appears the heading "Overdue"—an ominous threat of loss and sorrow trembling yet in the balance of fate. There is something sinister to a seaman in the very grouping of the letters which form this word, clear in its meaning, and seldom threatening in vain.
 
 ===Chinese===
-我时常怀着忧郁的渴望，翻阅报纸上"航运消息"（Shipping Intelligence）栏目预留的版面。我在那里遇见我所熟悉的船名。每年，其中一些名字都会消失——那些老友的名字。"逝者如斯！"（*Tempi passati!*）
+我时常怀着忧郁的渴望，翻阅报纸上“航运消息”（Shipping Intelligence）栏目预留的版面。我在那里遇见我所熟悉的船名。每年，其中一些名字都会消失——那些老友的名字。“逝者如斯！”（*Tempi passati!*）
 
-这类新闻的不同栏目按顺序排列，简洁的标题编排变化不大。首先是"相遇"（Speakings）——报告在海上相遇并发出信号的船舶：船名、港口、从何处来、驶往何处、出海多少天，常以"一切安好"结尾。然后是"海难与事故"（Wrecks and Casualties）——除非天气晴好，对全世界的船舶都友好，否则会有一长串简报。
+这类新闻的不同栏目按顺序排列，简洁的标题编排变化不大。首先是“相遇”（Speakings）——报告在海上相遇并发出信号的船舶：船名、港口、从何处来、驶往何处、出海多少天，常以“一切安好”结尾。然后是“海难与事故”（Wrecks and Casualties）——除非天气晴好，对全世界的船舶都友好，否则会有一长串简报。
 
-有些日子会出现"逾期"（Overdue）的标题——一个不祥的威胁，意味着损失与悲伤仍在命运的天平上摇摆。对水手而言，构成这个词的字母组合本身就带着某种险恶，其含义清晰，且鲜少是虚张声势的威胁。
+有些日子会出现“逾期”（Overdue）的标题——一个不祥的威胁，意味着损失与悲伤仍在命运的天平上摇摆。对水手而言，构成这个词的字母组合本身就带着某种险恶，其含义清晰，且鲜少是虚张声势的威胁。
 
 ===Original===
 Only a very few days more—appallingly few to the hearts which had set themselves bravely to hope against hope—three weeks, a month later, perhaps, the name of ships under the blight of the "Overdue" heading shall appear again in the column of "Shipping Intelligence," but under the final declaration of "Missing."
@@ -1034,9 +1032,9 @@ Only a very few days more—appallingly few to the hearts which had set themselv
 Who can say? Perhaps the men she carried had asked her to do too much, had stretched beyond breaking-point the enduring faithfulness which seems wrought and hammered into that assemblage of iron ribs and plating, of wood and steel and canvas and wire, which goes to the making of a ship—a complete creation endowed with character, individuality, qualities and defects, by men whose hands launch her upon the water, and that other men shall learn to know with an intimacy surpassing the intimacy of man with man, to love with a love nearly as great as that of man for woman, and often as blind in its infatuated disregard of defects.
 
 ===Chinese===
-只需再过寥寥数日——对那些勇敢地抱持绝望中之希望的心灵而言，这寥寥数日令人惊恐地短暂——三周、一个月后，或许，那些笼罩在"逾期"标题阴影下的船舶名字，将再次出现在"航运消息"栏目中，但这次是在最终的宣告之下："失踪"（Missing）。
+只需再过寥寥数日——对那些勇敢地抱持绝望中之希望的心灵而言，这寥寥数日令人惊恐地短暂——三周、一个月后，或许，那些笼罩在“逾期”标题阴影下的船舶名字，将再次出现在“航运消息”栏目中，但这次是在最终的宣告之下：“失踪”（Missing）。
 
-"某某号三桅帆船（barque）或双桅横帆船（brig），从某某港驶往某某港，载有某某货物，于某日启航，最后于某日被海上目击，此后杳无音讯，今日被公告为失踪。"这便是以严格官方的雄辩形式，为那些或许已厌倦了漫长搏斗、或在某个疏忽大意的瞬间（这种瞬间可能降临到我们中最警觉的人身上）被敌人突袭击垮的船舶所作的悼词。
+“某某号三桅帆船（barque）或双桅横帆船（brig），从某某港驶往某某港，载有某某货物，于某日启航，最后于某日被海上目击，此后杳无音讯，今日被公告为失踪。”这便是以严格官方的雄辩形式，为那些或许已厌倦了漫长搏斗、或在某个疏忽大意的瞬间（这种瞬间可能降临到我们中最警觉的人身上）被敌人突袭击垮的船舶所作的悼词。
 
 谁能说清呢？也许她搭载的船员要求她做得太多，将那似乎被锻造并锤打进铁肋、铁板、木材、钢铁、帆布和缆索之组合体——这构成了一艘船——的坚韧忠诚拉伸到了断裂点之外。这艘船是一件完整的造物，被赋予了性格、个性、品质与缺陷；那些用双手将她放归水面的人塑造了她，而另一些人则将学会以超越人与人之间亲密程度的亲密去了解她，以近乎男人对女人之爱般的爱去爱她，并且往往像痴迷地忽视缺陷的恋人一样盲目。
 
@@ -1050,13 +1048,13 @@ How did she do it? In the word "missing" there is a horrible depth of doubt and 
 However, such a case must be rare. I imagine a raft of some sort could always be contrived; and, even if it saved no one, it would float on and be picked up, perhaps conveying some hint of the vanished name. Then that ship would not be, properly speaking, missing. She would be "lost with all hands," and in that distinction there is a subtle difference—less horror and a less appalling darkness.
 
 ===Chinese===
-有些船背负着恶名，但我至今未曾遇到过哪艘船的船员在当时不曾愤怒地为她辩护、对抗一切批评。我现在想起一艘船，她每航行一次就要夺去一条人命。这绝非诽谤，然而我清楚地记得，在遥远的七十年代末的某个地方，那艘船的船员若有什么不同，那便是他们对她的恶名颇为自豪，仿佛他们是一群彻头彻尾的亡命之徒，因与一个残暴的生灵为伍而得意洋洋。我们这些停泊在悉尼环形码头（Circular Quay）各处其他船只上的人，总是对她摇头，心中充满对自家深受爱戴之船的无瑕美德的优越感。
+有些船背负着恶名，但我至今未曾遇到过哪艘船的船员在当时不曾愤怒地为她辩护、对抗一切批评。我现在想起一艘船，她每航行一次就要夺去一条人命。这绝非诽谤，然而我清楚地记得，在遥远的七十年代末的某个地方，那艘船的船员若有什么不同，那便是他们对她的恶名颇为自豪，仿佛他们是一群彻头彻尾的亡命之徒，因与一个残暴的生灵为伍而得意洋洋。我们这些停泊在悉尼圆形码头（Circular Quay）各处其他船只上的人，总是对她摇头，心中充满对自家深受爱戴之船的无瑕美德的优越感。
 
-我不会说出她的名字。她如今"失踪"了，在经历了一段邪恶但——从船东的角度看——却有用的生涯之后，这段生涯延续多年，而且我敢说，跨越了我们地球的每一片海洋。每航行一次便杀死一个人，或许因岁月施加于船舶的衰老而变得更加厌世，她下定决心在离开她施展身手的舞台之前，一次性杀死所有船员。这便是对一段既有益又有罪的生命的恰当终结——在某个狂野的夜晚，也许，在风浪的欢呼喧嚣中，以邪恶激情的最后一次爆发作为巅峰，得到彻底的满足。
+我不会说出她的名字。她如今“失踪”了，在经历了一段邪恶但——从船东的角度看——却有用的生涯之后，这段生涯延续多年，而且我敢说，跨越了我们地球的每一片海洋。每航行一次便杀死一个人，或许因岁月施加于船舶的衰老而变得更加厌世，她下定决心在离开她施展身手的舞台之前，一次性杀死所有船员。这便是对一段既有益又有罪的生命的恰当终结——在某个狂野的夜晚，也许，在风浪的欢呼喧嚣中，以邪恶激情的最后一次爆发作为巅峰，得到彻底的满足。
 
-她是如何做到的？在"失踪"这个词背后，隐藏着可怕的疑虑和猜测。她是迅速从船员脚下消失了吗？还是抵抗到了最后，任凭大海将她击成碎片，撑开她的接缝，扭曲她的框架，用不断加重的海水压垮她，最终在失去桅杆、无法操纵、沉重翻滚、小艇无踪、甲板被扫荡一空的情况下，在她像石头一样与船员们一同沉没之前，用泵的持续劳作将他们累得半死？
+她是如何做到的？在“失踪”这个词背后，隐藏着可怕的疑虑和猜测。她是迅速从船员脚下消失了吗？还是抵抗到了最后，任凭大海将她击成碎片，撑开她的接缝，扭曲她的框架，用不断加重的海水压垮她，最终在失去桅杆、无法操纵、沉重翻滚、小艇无踪、甲板被扫荡一空的情况下，在她像石头一样与船员们一同沉没之前，用泵的持续劳作将他们累得半死？
 
-然而，这种情况必定罕见。我想总能设法造出某种筏子；即使它救不了任何人，它也会漂浮着被捡起，或许传递出那个消失名字的些许线索。那么这艘船严格来说便不是"失踪"。她是"连人带船全部遇难"（lost with all hands），而这种区别有着微妙的不同——恐怖少一些，骇人的黑暗也少一些。
+然而，这种情况必定罕见。我想总能设法造出某种筏子；即使它救不了任何人，它也会漂浮着被捡起，或许传递出那个消失名字的些许线索。那么这艘船严格来说便不是“失踪”。她是“连人带船全部遇难”（lost with all hands），而这种区别有着微妙的不同——恐怖少一些，骇人的黑暗也少一些。
 
 ### XVII / 第十七篇
 
@@ -1064,7 +1062,7 @@ However, such a case must be rare. I imagine a raft of some sort could always be
 The unholy fascination of dread dwells in the thought of the last moments of a ship reported as “missing” in the columns of the *Shipping Gazette*. Nothing of her ever comes to light﻿—no grating, no lifebuoy, no piece of boat or branded oar﻿—to give a hint of the place and date of her sudden end. The *Shipping Gazette* does not even call her “lost with all hands.” She remains simply “missing”; she has disappeared enigmatically into a mystery of fate as big as the world, where your imagination of a brother-sailor, of a fellow-servant and lover of ships, may range unchecked.
 
 ===Chinese===
-在《航运公报》（*Shipping Gazette*）的版面上，关于一艘被报告为"失踪"（missing）的船舶，其最后时刻的念头里，盘踞着一种不祥的魅惑。她的任何东西都未曾显露——没有格栅、没有救生圈、没有船板或刻有标记的船桨——无从暗示她戛然而止的地点与日期。《航运公报》甚至不说她"连人带船沉没"（lost with all hands）。她仅仅"失踪"；她已神秘地消失在一个与世界同大的命运谜团里，在那里，你对一位水手兄弟、一位同为船舶仆役与爱好者的想象，可以不受约束地驰骋。
+在《航运公报》（*Shipping Gazette*）的版面上，关于一艘被报告为“失踪”（missing）的船舶，其最后时刻的念头里，盘踞着一种不祥的魅惑。她的任何东西都未曾显露——没有格栅、没有救生圈、没有船板或刻有标记的船桨——无从暗示她戛然而止的地点与日期。《航运公报》甚至不说她“连人带船沉没”（lost with all hands）。她仅仅“失踪”；她已神秘地消失在一个与世界同大的命运谜团里，在那里，你对一位水手兄弟、一位同为船舶仆役与爱好者的想象，可以不受约束地驰骋。
 
 ===Original===
 And yet sometimes one gets a hint of what the last scene may be like in the life of a ship and her crew, which resembles a drama in its struggle against a great force bearing it up, formless, ungraspable, chaotic and mysterious, as fate.
@@ -1088,7 +1086,7 @@ Our craft, a Clyde-built barque of 1,000 tons, rolled so heavily that something 
 Sometimes we had to drop everything and cling with both hands to the swaying spars, holding our breath in fear of a terribly heavy roll. And, wallowing as if she meant to turn over with us, the barque, her decks full of water, her gear flying in bights, ran at some ten knots an hour. We had been driven far south﻿—much farther that way than we had meant to go; and suddenly, up there in the slings of the foreyard, in the midst of our work, I felt my shoulder gripped with such force in the carpenter’s powerful paw that I positively yelled with unexpected pain. The man’s eyes stared close in my face, and he shouted, “Look, sir! look! What’s this?” pointing ahead with his other hand.
 
 ===Chinese===
-有时我们不得不丢下一切，双手紧抓住摇摆的桅桁（spars），屏住呼吸，唯恐船体遭遇一次骇人的剧烈横摇。而这艘三桅帆船，甲板满是积水，索具在环扣中飞扬，以每小时约10节（knots）的速度航行，那颠簸仿佛要连我们一同掀翻。我们被驱赶到了南方很远的地方——比我们意图前往的还要远得多；突然间，在前桅横桁（foreyard）的吊索高处，在我们工作之际，我感到木匠那有力的手掌紧紧抓住了我的肩膀，疼得我不由自主地大叫起来。那人的双眼直盯着我的脸，他喊道："看，先生！看！那是什么？"同时用另一只手指向前方。
+有时我们不得不丢下一切，双手紧抓住摇摆的桅桁（spars），屏住呼吸，唯恐船体遭遇一次骇人的剧烈横摇。而这艘三桅帆船，甲板满是积水，索具在环扣中飞扬，以每小时约10节（knots）的速度航行，那颠簸仿佛要连我们一同掀翻。我们被驱赶到了南方很远的地方——比我们意图前往的还要远得多；突然间，在前桅横桁（foreyard）的吊索高处，在我们工作之际，我感到木匠那有力的手掌紧紧抓住了我的肩膀，疼得我不由自主地大叫起来。那人的双眼直盯着我的脸，他喊道：“看，先生！看！那是什么？”同时用另一只手指向前方。
 
 ===Original===
 At first I saw nothing. The sea was one empty wilderness of black and white hills. Suddenly, half-concealed in the tumult of the foaming rollers I made out awash, something enormous, rising and falling﻿—something spread out like a burst of foam, but with a more bluish, more solid look.
@@ -1112,13 +1110,13 @@ And as we stood near the taffrail side by side, my captain and I, looking at it,
 “But for the turn of that wheel just in time, there would have been another case of a ‘missing’ ship.”
 
 ===Chinese===
-"要不是那一把舵转得及时，又会多一桩'失踪'船舶的案例了。"
+“要不是那一把舵转得及时，又会多一桩‘失踪’船舶的案例了。”
 
 ===Original===
 Nobody ever comes back from a “missing” ship to tell how hard was the death of the craft, and how sudden and overwhelming the last anguish of her men. Nobody can say with what thoughts, with what regrets, with what words on their lips they died. But there is something fine in the sudden passing away of these hearts from the extremity of struggle and stress and tremendous uproar﻿—from the vast, unrestful rage of the surface to the profound peace of the depths, sleeping untroubled since the beginning of ages.
 
 ===Chinese===
-从"失踪"的船舶上，从没有人回来讲述那艘船的死有多么艰难，她船员们最后的痛苦有多么突然而令人窒息。没有人能说他们死去时怀着怎样的思绪、怎样的遗憾、唇边吐出怎样的字句。然而，当这些心脏从斗争、重压与巨大喧嚣的极端——从那表面广袤而不安的狂怒——突然消逝，归于那自太初便安眠无扰的深渊的深沉宁静时，这其中自有一种壮美。
+从“失踪”的船舶上，从没有人回来讲述那艘船的死有多么艰难，她船员们最后的痛苦有多么突然而令人窒息。没有人能说他们死去时怀着怎样的思绪、怎样的遗憾、唇边吐出怎样的字句。然而，当这些心脏从斗争、重压与巨大喧嚣的极端——从那表面广袤而不安的狂怒——突然消逝，归于那自太初便安眠无扰的深渊的深沉宁静时，这其中自有一种壮美。
 
 ### XVIII / 第十八篇
 
@@ -1176,7 +1174,7 @@ The efficiency of a steamship consists not so much in her courage as in the powe
 So that big steamer, dying by a sudden stroke, drifted, an unwieldy corpse, away from the track of other ships. And she would have been posted really as "overdue," or maybe as "missing," had she not been sighted in a snowstorm, vaguely, like a strange rolling island, by a whaler going north from her Polar cruising ground. There was plenty of food on board, and I don't know whether the nerves of her passengers were at all affected by anything else than the sense of interminable boredom or the vague fear of that unusual situation. Does a passenger ever feel the life of the ship in which he is being carried like a sort of honoured bale of highly sensitive goods? For a man who has never been a passenger it is impossible to say. But I know that there is no harder trial for a seaman than to feel a dead ship under his feet.
 
 ===Chinese===
-于是那艘大汽船，因一场突袭而死，像一具笨重的尸体般漂离了其他船只的航线。若非一艘从极地巡航地北上的捕鲸船（whaler）在暴风雪中隐约望见了它——如同一座奇特的、滚动着的岛屿——它本会被正式通报为"逾期"，或许"失踪"。船上的食物充裕得很，我不确定乘客的神经是否还受到其他任何东西的影响，除了无尽的倦怠感或对这异常处境的隐约恐惧。乘客是否曾感受到载着他的那艘船的生命，如同感受到一件尊贵的、高度敏感的货物？对一个从未当过乘客的人来说，这无从断言。但我知道，对水手而言，没有什么比感觉脚下是一艘死去的船更严酷的考验了。
+于是那艘大汽船，因一场突袭而死，像一具笨重的尸体般漂离了其他船只的航线。若非一艘从极地巡航地北上的捕鲸船（whaler）在暴风雪中隐约望见了它——如同一座奇特的、滚动着的岛屿——它本会被正式通报为“逾期”，或许“失踪”。船上的食物充裕得很，我不确定乘客的神经是否还受到其他任何东西的影响，除了无尽的倦怠感或对这异常处境的隐约恐惧。乘客是否曾感受到载着他的那艘船的生命，如同感受到一件尊贵的、高度敏感的货物？对一个从未当过乘客的人来说，这无从断言。但我知道，对水手而言，没有什么比感觉脚下是一艘死去的船更严酷的考验了。
 
 ===Original===
 There is no mistaking that sensation, so dismal, so tormenting and so subtle, so full of unhappiness and unrest. I could imagine no worse eternal punishment for evil seamen who die unrepentant upon the earthly sea than that their souls should be condemned to man the ghosts of disabled ships, drifting forever across a ghostly and tempestuous ocean.
@@ -1194,7 +1192,7 @@ She must have looked ghostly enough, that broken-down steamer, rolling in that s
 The track she had made when drifting while her heart stood still within her iron ribs looked like a tangled thread on the white paper of the chart. It was shown to me by a friend, her second officer. In that surprising tangle there were words in minute letters—"gales," "thick fog," "ice"—written by him here and there as memoranda of the weather. She had interminably turned upon her tracks, she had crossed and recrossed her haphazard path till it resembled nothing so much as a puzzling maze of pencilled lines without a meaning. But in that maze there lurked all the romance of the "overdue" and a menacing hint of "missing."
 
 ===Chinese===
-她在漂泊时留下的轨迹——当她铁骨之内的那颗心停止跳动时——在海图的白纸上看起来像一团纠缠的线。是她的大副——我的一位朋友——拿给我看的。在那惊人的缠绕中，有一些以微小字母书写的词语——"大风"、"浓雾"、"冰"——是他各处随手写下的天气备忘。她无休止地在自己的轨迹上打转，她横越又横越她那随意飘荡的路径，直到它看起来简直就像是一个令人困惑的、铅笔线条构成的无意义迷宫。但在这个迷宫中，潜伏着"逾期"的全部浪漫，以及"失踪"的不祥暗示。
+她在漂泊时留下的轨迹——当她铁骨之内的那颗心停止跳动时——在海图的白纸上看起来像一团纠缠的线。是她的二副——我的一位朋友——拿给我看的。在那惊人的缠绕中，有一些以微小字母书写的词语——“大风”、“浓雾”、“冰”——是他各处随手写下的天气备忘。她无休止地在自己的轨迹上打转，她横越又横越她那随意飘荡的路径，直到它看起来简直就像是一个令人困惑的、铅笔线条构成的无意义迷宫。但在这个迷宫中，潜伏着“逾期”的全部浪漫，以及“失踪”的不祥暗示。
 
 ===Original===
 "We had three weeks of it," said my friend, "just think of that!"
@@ -1205,18 +1203,18 @@ He waved his hand as much as to say: It's all in the day's work. But then, abrup
 "Shed tears," he explained briefly, and rolled up the chart.
 
 ===Chinese===
-"我们熬了整整三个星期，"我的朋友说，"你想想看！"
-"你当时什么感觉？"我问。
+“我们熬了整整三个星期，”我的朋友说，“你想想看！”
+“你当时什么感觉？”我问。
 他挥了挥手，仿佛在说：这不过是日常差事。但接着，他突然像是下定了决心：
-"我告诉你吧。到了最后那阵子，我常常把自己关在铺位里哭。"
-"哭？"
-"掉眼泪，"他简短地解释道，然后卷起了海图。
+“我告诉你吧。到了最后那阵子，我常常把自己关在铺位里哭。”
+“哭？”
+“掉眼泪，”他简短地解释道，然后卷起了海图。
 
 ===Original===
 I can answer for it, he was a good man—as good as ever stepped upon a ship's deck—but he could not bear the feeling of a dead ship under his feet: the sickly, disheartening feeling which the men of some "overdue" ships that come into harbour at last under a jury-rig must have felt, combated, and overcome in the faithful discharge of their duty.
 
 ===Chinese===
-我可以为他担保，他是个好人——好得如同踏上过甲板的人中最优秀的那一个——但他承受不了脚下是一艘死去的船的那种感觉：那种病态的、令人灰心的感觉，那些最终以临时修补的帆装驶入港口的"逾期"船上的水手们必定感受到、与之抗争并克服了，以忠实地履行他们的职责。
+我可以为他担保，他是个好人——好得如同踏上过甲板的人中最优秀的那一个——但他承受不了脚下是一艘死去的船的那种感觉：那种病态的、令人灰心的感觉，那些最终以临时修补的帆装驶入港口的“逾期”船上的水手们必定感受到、与之抗争并克服了，以忠实地履行他们的职责。
 
 ## The Grip of the Land / 陆地的钳制
 
@@ -1238,13 +1236,13 @@ Stranding is, indeed, the reverse of sinking. The sea does not close upon the wa
 More than any other event does "stranding" bring to the sailor a sense of utter and dismal failure. There are strandings and strandings, but I am safe to say that 90 percent of them are occasions in which a sailor, without dishonour, may well wish himself dead; and I have doubt that of those who had the experience of their ship taking the ground, 90 percent did actually for five seconds or so wish themselves dead.
 
 ===Chinese===
-比起任何其他事故，"搁浅"给水手带来的那种彻底而凄惨的挫败感都要更甚。搁浅各有不同，但我敢说，其中百分之九十的场合，水手都可以——且并无辱没——希望自己已经死了；而我毫不怀疑，凡经历过自己船只坐底的人，有百分之九十确实在那五秒钟左右的时间里希望自己已死。
+比起任何其他事故，“搁浅”给水手带来的那种彻底而凄惨的挫败感都要更甚。搁浅各有不同，但我敢说，其中百分之九十的场合，水手都可以——且并无辱没——希望自己已经死了；而我毫不怀疑，凡经历过自己船只坐底的人，有百分之九十确实在那五秒钟左右的时间里希望自己已死。
 
 ===Original===
 "Taking the ground" is the professional expression for a ship that is stranded in gentle circumstances. But the feeling is more as if the ground had taken hold of her. It is for those on her deck a surprising sensation. It is as if your feet had been caught in an imponderable snare; you feel the balance of your body threatened, and the steady poise of your mind is destroyed at once. This sensation lasts only a second, for even while you stagger something seems to turn over in your head, bringing uppermost the mental exclamation, full of astonishment and dismay, "By Jove! she's on the ground!"
 
 ===Chinese===
-"坐底"是温和情形下搁浅的专业说法。但给人的感觉更像是地面抓住了她。对于甲板上的人来说，这是一种令人惊骇的感觉。仿佛你的双脚陷入了一张无重的罗网；你感到身体的平衡受到威胁，心灵的沉稳瞬间瓦解。这种感觉只持续一秒，因为在你踉跄的同时，有什么东西在脑海里翻了个个儿，把那句充满震惊与沮丧的内心惊呼顶到了嘴边："天哪！她坐底了！"
+“坐底”是温和情形下搁浅的专业说法。但给人的感觉更像是地面抓住了她。对于甲板上的人来说，这是一种令人惊骇的感觉。仿佛你的双脚陷入了一张无重的罗网；你感到身体的平衡受到威胁，心灵的沉稳瞬间瓦解。这种感觉只持续一秒，因为在你踉跄的同时，有什么东西在脑海里翻了个个儿，把那句充满震惊与沮丧的内心惊呼顶到了嘴边：“天哪！她坐底了！”
 
 ===Original===
 And that is very terrible. After all, the only mission of a seaman's calling is to keep ships' keels off the ground. Thus the moment of her stranding takes away from him every excuse for his continued existence. To keep ships afloat is his business; it is his trust; it is the effective formula of the bottom of all these vague impulses, dreams, and illusions that go to the making up of a boy's vocation. The grip of the land upon the keel of your ship, even if nothing worse comes of it than the wear and tear of tackle and the loss of time, remains in a seaman's memory an indelibly fixed taste of disaster.
@@ -1256,7 +1254,7 @@ And that is very terrible. After all, the only mission of a seaman's calling is 
 "Stranded" within the meaning of this paper stands for a more or less excusable mistake. A ship may be "driven ashore" by stress of weather. It is a catastrophe, a defeat. To be "run ashore" has the littleness, poignancy, and bitterness of human error.
 
 ===Chinese===
-本文中的"搁浅"（stranded）指的是多少可以原谅的过失。一条船可以被恶劣天气"冲上岸"（driven ashore），那是灾难，是失败。而"驶上岸"（run ashore）则有着人为失误的卑微、尖锐与苦涩。
+本文中的“搁浅”（stranded）指的是多少可以原谅的过失。一条船可以被恶劣天气“冲上岸”（driven ashore），那是灾难，是失败。而“驶上岸”（run ashore）则有着人为失误的卑微、尖锐与苦涩。
 
 ### XXI / 第二十一篇
 
@@ -1268,11 +1266,11 @@ The land suddenly at night looms up right over your bows, or perhaps the cry of 
 You contemplate mentally your mischance, till little by little your mood changes, cold doubt steals into the very marrow of your bones, you see the inexplicable fact in another light. That is the time when you ask yourself, How on earth could I have been fool enough to get there? And you are ready to renounce all belief in your good sense, in your knowledge, in your fidelity, in what you thought till then was the best in you, giving you the daily bread of life and the moral support of other men's confidence.
 
 ===Chinese===
-正因如此，你的"搁浅"在大多数时候才显得如此出人意料。事实上，除了少数几次因短促的危险预兆而惊醒——满是惊惶与兴奋，仿佛从一场荒唐透顶的梦中醒来——之外，搁浅全都是意料之外的事。
+正因如此，你的“搁浅”在大多数时候才显得如此出人意料。事实上，除了少数几次因短促的危险预兆而惊醒——满是惊惶与兴奋，仿佛从一场荒唐透顶的梦中醒来——之外，搁浅全都是意料之外的事。
 
-陆地在夜间突然耸立在你船首正前方，又或许有人喊了一声"前方有浅滩！"，于是一桩长久的过错，一座由自欺、自负和错误推论堆砌而成的复杂大厦，在致命的冲击中轰然倒塌，你经历了船底龙骨刮擦、碾过珊瑚礁石时那撕心裂肺的一刻。那个声响，就其体量而言，对你灵魂的震撼远比一个世界的暴力终结更为剧烈。但在这混乱之中，你对自己审慎与明智的信念又重新抬起头来。你问自己：我究竟怎么到了这一步？我到底是怎么走到这儿来的？——心里确信这不可能是你自己的作为，一定是某种神秘的事故阴谋在作祟；海图全错了，要是海图没错，那一定是陆地和海洋互换了位置；你的不幸将永远无法解释，因为你一直怀着对职责的敬畏入睡，那是你合上眼的最后一个念头，睁开眼的第一个念头，仿佛你在睡眠中也始终牢牢攥着自己的使命。
+陆地在夜间突然耸立在你船首正前方，又或许有人喊了一声“前方有浅滩！”，于是一桩长久的过错，一座由自欺、自负和错误推论堆砌而成的复杂大厦，在致命的冲击中轰然倒塌，你经历了船底龙骨刮擦、碾过珊瑚礁石时那撕心裂肺的一刻。那个声响，就其体量而言，对你灵魂的震撼远比一个世界的暴力终结更为剧烈。但在这混乱之中，你对自己审慎与明智的信念又重新抬起头来。你问自己：我究竟怎么到了这一步？我到底是怎么走到这儿来的？——心里确信这不可能是你自己的作为，一定是某种神秘的事故阴谋在作祟；海图全错了，要是海图没错，那一定是陆地和海洋互换了位置；你的不幸将永远无法解释，因为你一直怀着对职责的敬畏入睡，那是你合上眼的最后一个念头，睁开眼的第一个念头，仿佛你在睡眠中也始终牢牢攥着自己的使命。
 
-你在心中反复咀嚼这场不幸，直到心境渐渐改变，冰冷的疑虑渗入骨髓，你用另一种眼光来看这件无法解释的事。这便是你自问"我究竟蠢到什么地步才会走到这一步"的时刻。你准备好放弃对自身判断力、学识、忠诚——以及你曾以为是自己最好之物的一切——的全部信念，那曾为你提供日常生计与他人信任之精神支撑的一切。
+你在心中反复咀嚼这场不幸，直到心境渐渐改变，冰冷的疑虑渗入骨髓，你用另一种眼光来看这件无法解释的事。这便是你自问“我究竟蠢到什么地步才会走到这一步”的时刻。你准备好放弃对自身判断力、学识、忠诚——以及你曾以为是自己最好之物的一切——的全部信念，那曾为你提供日常生计与他人信任之精神支撑的一切。
 
 ===Original===
 The ship is lost or not lost. Once stranded, you have to do your best by her. She may be saved by your efforts, by your resource and fortitude bearing up against the heavy weight of guilt and failure. And there are justifiable strandings in fogs, on uncharted seas, on dangerous shores, through treacherous tides. But, saved or not saved, there remains with her commander a distinct sense of loss, a flavour in the mouth of the real, abiding danger that lurks in all the forms of human existence. It is an acquisition, too, that feeling. A man may be the better for it, but he will not be the same. Damocles has seen the sword suspended by a hair over his head, and though a good man need not be made less valuable by such a knowledge, the feast shall not henceforth have the same flavour.
@@ -1286,7 +1284,7 @@ Years ago I was concerned as chief mate in a case of stranding which was not fat
 I went into the cuddy. My captain sat at the head of the table like a statue. There was a strange motionlessness of everything in that pretty little cabin. The swing-table which for seventy odd days had been always on the move, if ever so little, hung quite still above the soup-tureen. Nothing could have altered the rich colour of my commander's complexion, laid on generously by wind and sea; but between the two tufts of fair hair above his ears, his skull, generally suffused with the hue of blood, shone dead white, like a dome of ivory. And he looked strangely untidy. I perceived he had not shaved himself that day; and yet the wildest motion of the ship in the most stormy latitudes we had passed through, never made him miss one single morning ever since we left the Channel. The fact must be that a commander cannot possibly shave himself when his ship is aground. I have commanded ships myself, but I don't know; I have never tried to shave in my life.
 
 ===Chinese===
-多年前，我以大副身份经历了一次搁浅——船没有报废。我们连续干了十个小时，布设锚位，准备趁高潮时将船绞离浅滩。我还在前甲板忙碌时，侍者在我耳边说："船长问您今天打算不打算进来吃点东西，先生。"
+多年前，我以大副身份经历了一次搁浅——船没有报废。我们连续干了十个小时，布设锚位，准备趁高潮时将船绞离浅滩。我还在前甲板忙碌时，侍者在我耳边说：“船长问您今天打算不打算进来吃点东西，先生。”
 
 我走进了船员餐室。我的船长坐在桌子尽头，像一尊雕像。那间漂亮的小小舱室里，一切都诡异地静止不动了。那张七十多天来始终轻微晃动的摇桌，此刻纹丝不动地悬在汤盆上方。风浪给我指挥官的面庞染上的那层健康的红润，什么也改变不了；但在他两鬓浅发之间，那通常血色充盈的头颅却白得死气沉沉，像一座象牙圆顶。他还显得出奇地不修边幅。我发现他那天没刮胡子；然而自从我们驶离海峡以来，即使在最狂暴的纬度上经历过最剧烈的颠簸，他也从未错过一天早晨的剃须。事实必定是：船搁了浅，指挥官就不可能刮胡子。我自己也指挥过船，但我不知道；我这辈子还从没试过刮胡子。
 
@@ -1312,15 +1310,15 @@ It's the captain who puts the ship ashore; it's *we* who get her off.
 ===Chinese===
 他没有起身帮我或自己，直到我刻意咳嗽了好几声。我用欢快的语气跟他谈了谈专业的事，最后自信地断言：
 
-"午夜之前我们就能把她弄下水，先生。"
+“午夜之前我们就能把她弄下水，先生。”
 
 他淡淡一笑，没有抬头，自言自语般嘟囔着：
 
-"是啊，是啊；船长把船弄搁浅了，我们再把她弄下来。"
+“是啊，是啊；船长把船弄搁浅了，我们再把她弄下来。”
 
 然后他抬起头，没好气地冲侍者发难。那侍者是个瘦长、焦虑的年轻人，长脸煞白，两颗门牙很大。
 
-"这汤怎么这么苦？大副居然喝得下这玩意儿，我真是佩服。准是厨子错舀了海水进去。"
+“这汤怎么这么苦？大副居然喝得下这玩意儿，我真是佩服。准是厨子错舀了海水进去。”
 
 这指控荒唐至极，侍者唯一的回应只是羞怯地垂下了眼帘。
 
@@ -1376,7 +1374,7 @@ No; the seamen of three hundred years hence will probably be neither touched nor
 And so much depends upon the craft which, made by man, is one with man, that the sea shall wear for him another aspect. I remember once seeing the commander—officially the master, by courtesy the captain—of a fine iron ship of the old wool fleet shaking his head at a very pretty brigantine. She was bound the other way. She was a taut, trim, neat little craft, extremely well kept; and on that serene evening when we passed her close she looked the embodiment of coquettish comfort on the sea. It was somewhere near the Cape—*The* Cape being, of course, the Cape of Good Hope, the Cape of Storms of its Portuguese discoverer. And whether it is that the word "storm" should not be pronounced upon the sea where the storms dwell thickly, or because men are shy of confessing their good hopes, it has become the nameless cape—the Cape *tout court*. The other great cape of the world, strangely enough, is seldom if ever called a cape. We say, "a voyage round the Horn"; "we rounded the Horn"; "we got a frightful battering off the Horn"; but rarely "Cape Horn," and, indeed, with some reason, for Cape Horn is as much an island as a cape. The third stormy cape of the world, which is the Leeuwin, receives generally its full name, as if to console its second-rate dignity. These are the capes that look upon the gales.
 
 ===Chinese===
-人的命运何其依赖于那艘由人制造、与人合一的船舶，以至于大海将为他呈现另一副面貌。我曾见过一位指挥官——官方称船长（master），礼貌上称船长（captain）——他是老旧羊毛船队中一艘精良铁船的指挥官，对着一艘非常漂亮的双桅纵帆船（brigantine）摇头。她正驶往相反的方向。她是一艘整洁、利落、精致的小船，保养得极好；在那个宁静的傍晚，当我们近距离驶过她时，她看起来像是海上娇媚舒适的化身。那是在好望角（Cape）附近——"好望角"（*The* Cape），当然指好望角（Cape of Good Hope），其葡萄牙发现者所称的风暴角（Cape of Storms）。无论这是因为"风暴"一词不应在风暴频繁出没的大海上被提及，还是因为人们羞于承认自己的美好希望，它已成为无名之角——*the Cape tout court*（好望角，简称）。世界上另一个伟大的海角，奇怪的是，很少甚至从不被称为海角。我们说"绕合恩角的航行"；"我们绕过了合恩角"；"我们在合恩角外遭到可怕的猛击"；但很少说"合恩角"（Cape Horn），确实有些道理，因为合恩角既像海角又像岛屿。世界上第三个风暴海角是卢因角（Leeuwin），通常被完整称呼，仿佛要安慰它那二等的尊严。这些便是注视着风暴的海角。
+人的命运何其依赖于那艘由人制造、与人合一的船舶，以至于大海将为他呈现另一副面貌。我曾见过一位指挥官——官方称船长（master），礼貌上称船长（captain）——他是老旧羊毛船队中一艘精良铁船的指挥官，对着一艘非常漂亮的双桅纵帆船（brigantine）摇头。她正驶往相反的方向。她是一艘整洁、利落、精致的小船，保养得极好；在那个宁静的傍晚，当我们近距离驶过她时，她看起来像是海上娇媚舒适的化身。那是在好望角（Cape）附近——“好望角”（*The* Cape），当然指好望角（Cape of Good Hope），其葡萄牙发现者所称的风暴角（Cape of Storms）。无论这是因为“风暴”一词不应在风暴频繁出没的大海上被提及，还是因为人们羞于承认自己的美好希望，它已成为无名之角——*the Cape tout court*（好望角，简称）。世界上另一个伟大的海角，奇怪的是，很少甚至从不被称为海角。我们说“绕合恩角的航行”；“我们绕过了合恩角”；“我们在合恩角外遭到可怕的猛击”；但很少说“合恩角”（Cape Horn），确实有些道理，因为合恩角既像海角又像岛屿。世界上第三个风暴海角是卢因角（Leeuwin），通常被完整称呼，仿佛要安慰它那二等的尊严。这些便是注视着风暴的海角。
 
 ===Original===
 The little brigantine, then, had doubled the Cape. Perhaps she was coming from Port Elizabeth, from East London—who knows? It was many years ago, but I remember well the captain of the wool-clipper nodding at her with the words, "Fancy having to go about the sea in a thing like that!"
@@ -1386,17 +1384,17 @@ He was a man brought up in big deep-water ships, and the size of the craft under
 Some years later, the second mate, the recipient of that almost involuntary mutter, could have told his captain that a man brought up in big ships may yet take a peculiar delight in what we should both then have called a small craft. Probably the captain of the big ship would not have understood very well. His answer would have been a gruff, "Give me size," as I heard another man reply to a remark praising the handiness of a small vessel. It was not a love of the grandiose or the prestige attached to the command of great ton位, for he continued, with an air of disgust and contempt, "Why, you get flung out of your bunk as likely as not in any sort of heavy weather."
 
 ===Chinese===
-那么，那艘小小的双桅纵帆船（brigantine）已经绕过了海角。也许她从伊丽莎白港（Port Elizabeth）、从东伦敦（East London）来——谁知道呢？那是很多年前的事了，但我清楚地记得那位运羊毛快帆船（wool-clipper）的船长对着她点头，说道："想想看，得乘那样的东西在海上航行！"
+那么，那艘小小的双桅纵帆船（brigantine）已经绕过了海角。也许她从伊丽莎白港（Port Elizabeth）、从东伦敦（East London）来——谁知道呢？那是很多年前的事了，但我清楚地记得那位运羊毛快帆船（wool-clipper）的船长对着她点头，说道：“想想看，得乘那样的东西在海上航行！”
 
-他是一个在大型深海船舶上长大的人，脚下船舶的大小是他对大海构想的一部分。他自己的船按当时的船的标准来说确实很大。他也许想到了自己船舱的大小，或者——也许是无意识地——想象出一艘如此小的船在巨浪中颠簸的景象。我没有追问，而对于一个年轻的大副来说，那位坐在折叠凳上、下巴搁在交叉放在栏杆的双手上的漂亮小船船长，在人群中可能看起来像个小小的国王。我们在能听见呼喊的距离内驶过她，没有打招呼，用肉眼读着彼此的船名。
+他是一个在大型深海船舶上长大的人，脚下船舶的大小是他对大海构想的一部分。他自己的船按当时的船的标准来说确实很大。他也许想到了自己船舱的大小，或者——也许是无意识地——想象出一艘如此小的船在巨浪中颠簸的景象。我没有追问，而对于一个年轻的二副来说，那位坐在折叠凳上、下巴搁在交叉放在栏杆的双手上的漂亮小船船长，在人群中可能看起来像个小小的国王。我们在能听见呼喊的距离内驶过她，没有打招呼，用肉眼读着彼此的船名。
 
-多年后，那个无意中听到那句嘟囔的大副，本可以告诉他的船长：一个在大型船舶上长大的人，仍然可能对我们当时都称之为小船的东西怀有特殊的喜爱。那位大船船长可能不会太理解。他的回答会是粗声粗气的"给我大船"，就像我听到另一个人在回应赞扬小船灵活时说的那样。这不是对宏伟的热爱，也不是对指挥大吨位船舶的声望的迷恋，因为他继续带着厌恶和轻蔑的神情说："哎，任何恶劣天气里，你都可能从铺位上被甩出来。"
+多年后，那个无意中听到那句嘟囔的二副，本可以告诉他的船长：一个在大型船舶上长大的人，仍然可能对我们当时都称之为小船的东西怀有特殊的喜爱。那位大船船长可能不会太理解。他的回答会是粗声粗气的“给我大船”，就像我听到另一个人在回应赞扬小船灵活时说的那样。这不是对宏伟的热爱，也不是对指挥大吨位船舶的声望的迷恋，因为他继续带着厌恶和轻蔑的神情说：“哎，任何恶劣天气里，你都可能从铺位上被甩出来。”
 
 ===Original===
 I don't know. I remember a few nights in my lifetime, and in a big ship, too (as big as they made them then), when one did not get flung out of one's bed simply because one never even attempted to get in; one had been made too weary, too hopeless, to try. The expedient of turning your bedding out on to a damp floor and lying on it there was no earthly good, since you could not keep your place or get a second's rest in that or any other position. But of the delight of seeing a small craft run bravely amongst the great seas there can be no question to him whose soul does not dwell ashore. Thus I well remember a three days' run got out of a little barque of 400 tons somewhere between the islands of St. Paul and Amsterdam and Cape Otway on the Australian coast. It was a hard, long gale, grey clouds and green sea, heavy weather undoubtedly, but still what a sailor would call manageable. Under two lower topsails and a reefed foresail the barque seemed to race with a long, steady sea that did not becalm her in the troughs. The solemn thundering combers caught her up from astern, passed her with a fierce boiling up of foam level with the bulwarks, swept on ahead with a swish and a roar: and the little vessel, dipping her jibboom into the tumbling froth, would go on running in a smooth, glassy hollow, a deep valley between two ridges of the sea, hiding the horizon ahead and astern. There was such fascination in her pluck, nimbleness, the continual exhibition of unfailing seaworthiness, in the semblance of courage and endurance, that I could not give up the delight of watching her run through the three unforgettable days of that gale which my mate also delighted to extol as "a famous shove."
 
 ===Chinese===
-我不知道。我记得我生命中有几个夜晚，而且是在大船上（当时最大的那种），那时你不会从床上被甩出来，仅仅是因为你根本就没试图躺进去；你已经太疲惫、太绝望，不想尝试了。把铺盖卷扔到潮湿的地板上、躺在上面的权宜之计毫无用处，因为无论在那个位置还是其他任何位置，你都无法保持不动或获得片刻休息。但对于灵魂不驻留在岸上的人来说，看着小船在巨浪中勇敢地航行，其喜悦是毋庸置疑的。因此，我清楚地记得，在圣保罗岛（St. Paul）和阿姆斯特丹岛（Amsterdam）之间、澳大利亚海岸的奥特韦角（Cape Otway）附近的某处，一艘400吨的小三桅帆船（barque）连续航行了三天。那是一场漫长而猛烈的风暴，灰色的云，绿色的海，无疑是恶劣天气，但用水手的话说仍算可控。在两顶下顶帆（lower topsails）和一面收帆的前帆（reefed foresail）下，这艘三桅帆船似乎在与一道绵长而平稳的海浪竞速，海浪没有在浪谷中使她停滞。庄严轰鸣的涌浪从船尾追上她，从她身旁掠过，泡沫翻滚得与船舷齐高，呼啸着向前冲去：而小船，将艏斜桁（jibboom）探入翻滚的浪沫，继续在一道光滑、玻璃般的凹谷中航行——那是两道海脊之间的深谷，遮蔽了前后方的海平线。她的勇敢、敏捷、不断展现的适航性、勇气与坚韧的表象，这一切如此令人着迷，以至于我无法放弃观看她航行的喜悦，那场持续了三天、令人难忘的风暴，我的大副也乐于称赞为"一场了不起的猛推"。
+我不知道。我记得我生命中有几个夜晚，而且是在大船上（当时最大的那种），那时你不会从床上被甩出来，仅仅是因为你根本就没试图躺进去；你已经太疲惫、太绝望，不想尝试了。把铺盖卷扔到潮湿的地板上、躺在上面的权宜之计毫无用处，因为无论在那个位置还是其他任何位置，你都无法保持不动或获得片刻休息。但对于灵魂不驻留在岸上的人来说，看着小船在巨浪中勇敢地航行，其喜悦是毋庸置疑的。因此，我清楚地记得，在圣保罗岛（St. Paul）和阿姆斯特丹岛（Amsterdam）之间、澳大利亚海岸的奥特韦角（Cape Otway）附近的某处，一艘400吨的小三桅帆船（barque）连续航行了三天。那是一场漫长而猛烈的风暴，灰色的云，绿色的海，无疑是恶劣天气，但用水手的话说仍算可控。在两顶下顶帆（lower topsails）和一面收帆的前帆（reefed foresail）下，这艘三桅帆船似乎在与一道绵长而平稳的海浪竞速，海浪没有在浪谷中使她停滞。庄严轰鸣的涌浪从船尾追上她，从她身旁掠过，泡沫翻滚得与船舷齐高，呼啸着向前冲去：而小船，将艏斜桁（jibboom）探入翻滚的浪沫，继续在一道光滑、玻璃般的凹谷中航行——那是两道海脊之间的深谷，遮蔽了前后方的海平线。她的勇敢、敏捷、不断展现的适航性、勇气与坚韧的表象，这一切如此令人着迷，以至于我无法放弃观看她航行的喜悦，那场持续了三天、令人难忘的风暴，我的大副也乐于称赞为“一场了不起的猛推”。
 
 ===Original===
 And this is one of those gales whose memory in after-years returns, welcome in dignified austerity, as you would remember with pleasure the noble features of a stranger with whom you crossed swords once in knightly encounter and are never to see again. In this way gales have their physiognomy. You remember them by your own feelings, and no two gales stamp themselves in the same way upon your emotions. Some cling to you in woebegone misery; others come back fiercely and weirdly, like ghouls bent upon sucking your strength away; others, again, have a catastrophic splendour; some are unvenerated recollections, as of spiteful wildcats clawing at your agonized vitals; others are severe, like a visitation; and one or two rise up draped and mysterious, with an aspect of ominous menace. In each of them there is a characteristic point at which the whole feeling seems contained in one single moment. Thus there is a certain four o'clock in the morning in the confused roar of a black and white world when coming on deck to take charge of my watch I received the instantaneous impression that the ship could not live for another hour in such a raging sea.
@@ -1416,7 +1414,7 @@ When we officers clambered at last upon the poop, he seemed to come out of that 
 
 另一场风暴，奇怪地，让我想起一个沉默的人。然而并非缺乏喧嚣；事实上，那喧嚣是惊人的。那是一场像潘佩罗风（pampero）一样迅速袭击船舶的风暴，后者确实是一种非常突然的风。在我们弄清发生了什么之前，我们升起的所有帆都爆裂了；收起的帆被吹散，缆绳飞舞，大海嘶嘶作响——那嘶声震耳欲聋——风在呼啸，船侧倾着，以至于一半船员在游泳，另一半则拼命抓住手边能抓住的东西，取决于每个人被灾难抛在哪一侧甲板上，要么在下风侧，要么在上风侧。喊叫声我无需提及——在喧嚣的海洋中那只是最微不足道的一滴——然而这场风暴的特性似乎包含在一个不起眼、不太令人印象深刻、面色苍白、没戴帽子、面容异常平静的小个子男人的回忆中。琼斯船长（Captain Jones）——我们称他为琼斯——被打了个措手不及。在完全未预料的袭击初露端倪时，他下达了两道命令；之后，他错误的严重性似乎压倒了他。我们正在做必要且可行的事。船舶表现良好。当然，我们激烈的劳作之后过了一段时间才能停下来；但在整个工作、兴奋、喧嚣和些许沮丧中，我们都意识到这个沉默的小个子男人站在艉楼（poop）的断裂处，完全静止，悄无声息，经常被飘来的浪花遮蔽。
 
-当我们这些官员最终爬上艉楼时，他似乎从那种麻木的镇定中醒来，迎风向我们喊道："试试泵。"之后他便消失了。至于船，我无需说，尽管她很快被我记忆中最黑暗的夜色之一吞噬，她并没有消失。事实上，我并不认为当时真有多大危险，但那段经历确实喧闹得特别令人心烦——然而留存下来的是对一种非常安静的寂静的记忆。
+当我们这些官员最终爬上艉楼时，他似乎从那种麻木的镇定中醒来，迎风向我们喊道：“试试泵。”之后他便消失了。至于船，我无需说，尽管她很快被我记忆中最黑暗的夜色之一吞噬，她并没有消失。事实上，我并不认为当时真有多大危险，但那段经历确实喧闹得特别令人心烦——然而留存下来的是对一种非常安静的寂静的记忆。
 
 ## XXIV / 第二十四篇
 
@@ -1436,13 +1434,13 @@ It was off that other cape which is always deprived of its title as the Cape of 
 The ship, brought-to and bowing to enormous flashing seas, glistened wet from deck to trucks; her one set sail stood out a coal-black shape upon the gloomy blueness of the air. I was a youngster then, and suffering from weariness, cold, and imperfect oilskins which let water in at every seam. I craved human companionship, and, coming off the poop, took my place by the side of the boatswain (a man whom I did not like) in a comparatively dry spot where at worst we had water only up to our knees. Above our heads the explosive booming gusts of wind passed continuously, justifying the sailor's saying "It blows great guns." And just from that need of human companionship, being very close to the man, I said, or rather shouted:
 
 ===Chinese===
-船顶风停住（brought-to），在滔天巨浪前俯首，从甲板到桅顶湿漉漉地泛着光；她仅存的一面帆在阴郁的蓝灰色天空中凸显为一道煤黑色的剪影。那时我还是个毛头小伙，疲惫不堪，寒冷刺骨，油布雨衣处处开缝往里灌水。我渴望人的陪伴，便从艉楼下来，在水手长（一个我不喜欢的人）身旁找了个相对干燥的位置——最坏的情况下，水也只没到膝盖。我们头顶上，爆炸般的狂风持续隆隆掠过，印证了水手的那句老话："风猛如炮。"恰恰因为那份对人的陪伴的渴望，又因为离他很近，我开口了——或者说，喊道：
+船顶风停住（brought-to），在滔天巨浪前俯首，从甲板到桅顶湿漉漉地泛着光；她仅存的一面帆在阴郁的蓝灰色天空中凸显为一道煤黑色的剪影。那时我还是个毛头小伙，疲惫不堪，寒冷刺骨，油布雨衣处处开缝往里灌水。我渴望人的陪伴，便从艉楼下来，在水手长（一个我不喜欢的人）身旁找了个相对干燥的位置——最坏的情况下，水也只没到膝盖。我们头顶上，爆炸般的狂风持续隆隆掠过，印证了水手的那句老话：“风猛如炮。”恰恰因为那份对人的陪伴的渴望，又因为离他很近，我开口了——或者说，喊道：
 
 ===Original===
 "Blows very hard, boatswain."
 
 ===Chinese===
-"风真大啊，水手长。"
+“风真大啊，水手长。”
 
 ===Original===
 His answer was:
@@ -1454,7 +1452,7 @@ His answer was:
 "Ay, and if it blows only a little harder things will begin to go. I don't mind as long as everything holds, but when things begin to go it's bad."
 
 ===Chinese===
-"嗯，再大一点儿，东西就该开始出事了。只要撑得住我倒不在乎，可一旦出了事就糟了。"
+“嗯，再大一点儿，东西就该开始出事了。只要撑得住我倒不在乎，可一旦出了事就糟了。”
 
 ===Original===
 The note of dread in the shouting voice, the practical truth of these words, heard years ago from a man I did not like, have stamped its peculiar character on that gale.
@@ -1542,7 +1540,7 @@ It would be merely the instinctive voicing of an ever-present thought associated
 Thus would the mate’s voice repeat the thought of the master, both gazing ahead, while under their feet the ship rushes at some twelve knots in the direction of the lee shore; and only a couple of miles in front of her swinging and dripping jibboom, carried naked with an upward slant like a spear, a grey horizon closes the view with a multitude of waves surging upwards violently as if to strike at the stooping clouds.
 
 ===Chinese===
-西南天气是“坏天气”的典范。它并非雾的浓重；而更像是地平线的收缩，云层神秘地遮蔽了海岸，仿佛在疾驰的船只四周筑起一个低矮的穹顶地牢。它不是失明；而是视线的缩短。西风并未对水手说：“你将失明”；它仅仅是限制了他的视野范围，却在他心中唤起了对陆地的恐惧。它使人丧失了一半的力量，一半的效能。我一生中许多次，穿着长筒海靴和滴水的油布雨衣，站在一艘驶向海峡的返航船只的艉楼甲板上，在指挥官身旁，凝望着前方那灰暗而翻腾的荒原，曾听到一声疲惫的叹息，化作一句刻意装作随意的评论：
+西南天气是“浓浊天气”（thick weather）的典范。它并非雾的浓重；而更像是地平线的收缩，云层神秘地遮蔽了海岸，仿佛在疾驰的船只四周筑起一个低矮的穹顶地牢。它不是失明；而是视线的缩短。西风并未对水手说：“你将失明”；它仅仅是限制了他的视野范围，却在他心中唤起了对陆地的恐惧。它使人丧失了一半的力量，一半的效能。我一生中许多次，穿着长筒海靴和滴水的油布雨衣，站在一艘驶向海峡的返航船只的艉楼甲板上，在指挥官身旁，凝望着前方那灰暗而翻腾的荒原，曾听到一声疲惫的叹息，化作一句刻意装作随意的评论：
 
 “这天气看不远。”
 
@@ -1586,7 +1584,7 @@ The temper of the ruler of the ocean has changed. Each gust of the clouded mood 
 To see! to see!—this is the craving of the sailor, as of the rest of blind humanity. To have his path made clear for him is the aspiration of every human being in our beclouded and tempestuous existence. I have heard a reserved, silent man, with no nerves to speak of, after three days of hard running in thick southwesterly weather, burst out passionately: "I wish to God we could get sight of something!"
 
 ===Chinese===
-看见！看见！——这是水手的渴望，也是所有盲目的人类共同的渴望。让前方的道路变得清晰可见，是每一个身处我们这阴云密布、风暴肆虐的存在中的人的夙愿。我曾听过一个沉默寡言、几乎没有神经可言的人，在浓重的西南天气中连续苦跑了三天之后，突然爆发出一声激烈的呐喊："老天保佑，哪怕让我们看见什么东西也好！"
+看见！看见！——这是水手的渴望，也是所有盲目的人类共同的渴望。让前方的道路变得清晰可见，是每一个身处我们这阴云密布、风暴肆虐的存在中的人的夙愿。我曾听过一个沉默寡言、从不神经紧张的人，在浓重的西南天气中连续苦跑了三天之后，突然爆发出一声激烈的呐喊：“老天保佑，哪怕让我们看见什么东西也好！”
 
 ===Original===
 We had just gone down below for a moment to commune in a battened-down cabin, with a large white chart lying limp and damp upon a cold and clammy table under the light of a smoky lamp. Sprawling over that seaman's silent and trusted adviser, with one elbow upon the coast of Africa and the other planted in the neighbourhood of Cape Hatteras (it was a general track-chart of the North Atlantic), my skipper lifted his rugged, hairy face, and glared at me in a half-exasperated, half-appealing way. We had seen no sun, moon, or stars for something like seven days. By the effect of the West Wind's wrath the celestial bodies had gone into hiding for a week or more, and the last three days had seen the force of a southwest gale grow from fresh, through strong, to heavy, as the entries in my logbook could testify.
@@ -1598,7 +1596,7 @@ We had just gone down below for a moment to commune in a battened-down cabin, wi
 Then we separated, he to go on deck again, in obedience to that mysterious call that seems to sound forever in a shipmaster's ears, I to stagger into my cabin with some vague notion of putting down the words "Very heavy weather" in a logbook not quite written up-to-date. But I gave it up, and crawled into my bunk instead, boots and hat on, all standing (it did not matter; everything was soaking wet, a heavy sea having burst the poop skylights the night before), to remain in a nightmarish state between waking and sleeping for a couple of hours of so-called rest.
 
 ===Chinese===
-然后我们分开了。他又回到甲板上去，听从那似乎永远在船长耳中回响的神秘召唤；而我则摇摇晃晃走进自己的舱室，模糊地想在尚未写完的航海日志上记下"天气极恶劣"几个字。但我放弃了，转而爬进了铺位，靴子、帽子什么都没脱——也没关系，一切都湿透了，前一天夜里一排巨浪冲破了艉楼的天窗。我就这样在似醒似睡的噩梦状态中躺了大约两个小时，权当所谓的休息。
+然后我们分开了。他又回到甲板上去，听从那似乎永远在船长耳中回响的神秘召唤；而我则摇摇晃晃走进自己的舱室，模糊地想在尚未写完的航海日志上记下“天气极恶劣”几个字。但我放弃了，转而爬进了铺位，靴子、帽子什么都没脱——也没关系，一切都湿透了，前一天夜里一排巨浪冲破了艉楼的天窗。我就这样在似醒似睡的噩梦状态中躺了大约两个小时，权当所谓的休息。
 
 ===Original===
 The southwesterly mood of the West Wind is an enemy of sleep, and even of a recumbent position, in the responsible officers of a ship. After two hours of futile, lightheaded, inconsequent thinking upon all things under heaven in that dark, dank, wet and devastated cabin, I arose suddenly and staggered up on deck. The autocrat of the North Atlantic was still oppressing his kingdom and its outlying dependencies, even as far as the Bay of Biscay, in the dismal secrecy of thick, very thick, weather.
@@ -1612,7 +1610,7 @@ The force of the wind, though we were running before it at the rate of some ten 
 
 ===Chinese===
 风力之猛——尽管我们正以大约每小时十节的速度顺风疾驶——把我一路稳稳地推到了艉楼前端，我的指挥官正紧紧扶着那里。
-"你觉得怎么样？"他以一种质问般的喊声向我发话。
+“你觉得怎么样？”他以一种质问般的喊声向我发话。
 
 ===Original===
 What I really thought was that we both had had just about enough of it. The manner in which the great West Wind chooses at times to administer his possessions does not commend itself to a person of peaceful and law-abiding disposition, inclined to draw distinctions between right and wrong in the face of natural forces, whose standard, naturally, is that of might alone. But, of course, I said nothing.
@@ -1641,22 +1639,22 @@ But he got no suggestion from me. I understood his psychology. Besides, I had my
 ===Chinese===
 我必须为他说句公道话：这种骄傲是他唯一的弱点。
 但他从我这里得不到建议。我理解他的心理。况且，我那时也有自己的一堆弱点（如今换成了另一堆），其中之一便是自以为对西风天气的心理了如指掌。我不怕说得直白——我相信自己有解读那位高纬度大统治者心思的天赋。我自以为已经能察觉到他皇家心绪即将发生的变化。而我说的不过是：
-"风一转，天气必定会放晴。"
-"这谁都知道！"他以最高的嗓门对我厉声说道。
+“风一转，天气必定会放晴。”
+“这谁都知道！”他以最高的嗓门对我厉声说道。
 
 ===Original===
 "I mean before dark!" I cried.
 This was all the opening he ever got from me. The eagerness with which he seized upon it gave me the measure of the anxiety he had been labouring under.
 
 ===Chinese===
-"我是说天黑之前！"我喊道。
+“我是说天黑之前！”我喊道。
 这就是他从我这里得到的全部暗示。他急切地抓住这个暗示的劲头，让我掂量出了他一直在承受的焦虑有多深。
 
 ===Original===
 "Very well," he shouted, with an affectation of impatience, as if giving way to long entreaties. "All right. If we don't get a shift by then we'll take that foresail off her and put her head under her wing for the night."
 
 ===Chinese===
-"好吧，"他喊道，装出一副不耐烦的样子，仿佛是在长久的恳求之后终于让步。"行。到时候要是风还没转，我们就收掉前帆，让她把头埋在翅膀底下过夜。"
+“好吧，”他喊道，装出一副不耐烦的样子，仿佛是在长久的恳求之后终于让步。“行。到时候要是风还没转，我们就收掉前帆，让她把头埋在翅膀底下过夜。”
 
 ===Original===
 I was struck by the picturesque character of the phrase as applied to a ship brought-to in order to ride out a gale with wave after wave passing under her breast. I could see her resting in the tumult of the elements like a seabird sleeping in wild weather upon the raging waters with its head tucked under its wing. In imaginative precision, in true feeling, this is one of the most expressive sentences I have ever heard on human lips.
@@ -1683,7 +1681,7 @@ The transparency and ingenuousness, in a way, of that delusion, the airy tone, t
 
 ===Chinese===
 我的船长最先从惊愕中回过神来。他那双鼓起的眼睛慢慢缩回了眼眶。总体而言，他的心理表现对于一个普通水手来说确实相当不错。他免于在顺风中停船的屈辱；于是这个性格开朗、诚实的人立刻以十足的诚意开口说道，一边搓着他那双棕色的、毛茸茸的手——那是一位海上匠人的手：
-"哼！我估摸着咱们大概就在这一带。"
+“哼！我估摸着咱们大概就在这一带。”
 那种自欺的透明与天真、那轻飘飘的语调、那隐隐已经冒出来的骄傲，实在令人忍俊不禁。但说实话，这是西风的放晴心绪有史以来向他最出色的朝臣发动的最大突袭之一。
 
 ### XXVIII / 第二十八篇
@@ -1698,13 +1696,13 @@ The winds of North and South are, as I have said, but small princes amongst the 
 The West Wind keeps faith with his brother, the King of the Easterly Weather. "What we have divided we have divided," he seems to say in his gruff voice, this ruler without guile, who hurls as if in sport enormous masses of cloud across the sky, and flings the great waves of the Atlantic clear across from the shores of the New World upon the hoary headlands of Old Europe, which harbours more kings and rulers upon its seamed and furrowed body than all the oceans of the world together. "What we have divided we have divided; and if no rest and peace in this world have fallen to my share, leave me alone. Let me play at quoits with cyclonic gales, flinging the discs of spinning cloud and whirling air from one end of my dismal kingdom to the other: over the Great Banks or along the edges of pack-ice—this one with true aim right into the bight of the Bay of Biscay, that other upon the fjords of Norway, across the North Sea where the fishermen of many nations look watchfully into my angry eye. This is the time of kingly sport."
 
 ===Chinese===
-西风信守着与他的兄弟——东风之王——的盟约。"我们瓜分了的就瓜分了，"他仿佛用粗犷的嗓音这样说，这位没有诡计的统治者，嬉戏般地将大团大团的云抛过天空，将大西洋的巨浪从新大陆的海岸直接甩向古欧洲那苍老的海角——欧洲那沟壑纵横的身躯上容纳的国王和统治者，比全世界所有海洋加在一起还要多。"我们瓜分了的就瓜分了；如果这世间的安逸与和平没有我的份，那就别管我。让我用气旋风暴玩套圈游戏，把旋转的云盘和旋涡气流从我这阴郁王国的一端甩到另一端：越过纽芬兰大浅滩（Great Banks），或者沿着浮冰边缘——这一个准准地射入比斯开湾（Bay of Biscay）的弧形水域，那一个落在挪威的峡湾上空，横跨北海——那里的多国渔民正警觉地注视着我愤怒的眼睛。这才是王者的游戏。"
+西风信守着与他的兄弟——东风之王——的盟约。“我们瓜分了的就瓜分了，”他仿佛用粗犷的嗓音这样说，这位没有诡计的统治者，嬉戏般地将大团大团的云抛过天空，将大西洋的巨浪从新大陆的海岸直接甩向古欧洲那苍老的海角——欧洲那沟壑纵横的身躯上容纳的国王和统治者，比全世界所有海洋加在一起还要多。“我们瓜分了的就瓜分了；如果这世间的安逸与和平没有我的份，那就别管我。让我用气旋风暴玩套圈游戏，把旋转的云盘和旋涡气流从我这阴郁王国的一端甩到另一端：越过纽芬兰大浅滩（Great Banks），或者沿着浮冰边缘——这一个准准地射入比斯开湾（Bay of Biscay）的弧形水域，那一个落在挪威的峡湾上空，横跨北海——那里的多国渔民正警觉地注视着我愤怒的眼睛。这才是王者的游戏。”
 
 ===Original===
 And the royal master of high latitudes sighs mightily, with the sinking sun upon his breast and the double-edged sword upon his knees, as if wearied by the innumerable centuries of a strenuous rule and saddened by the unchangeable aspect of the ocean under his feet—by the endless vista of future ages where the work of sowing the wind and reaping the whirlwind shall go on and on till his realm of living waters becomes a frozen and motionless ocean. But the other, crafty and unmoved, nursing his shaven chin between the thumb and forefinger of his slim and treacherous hand, thinks deep within his heart full of guile: "Aha! our brother of the West has fallen into the mood of kingly melancholy. He is tired of playing with circular gales, and blowing great guns, and unrolling thick streamers of fog in wanton sport at the cost of his own poor, miserable subjects. Their fate is most pitiful. Let us make a foray upon the dominions of that noisy barbarian, a great raid from Finisterre to Hatteras, catching his fishermen unawares, baffling the fleets that trust to his power, and shooting sly arrows into the livers of men who court his good graces. He is, indeed, a worthless fellow." And forthwith, while the West Wind meditates upon the vanity of his irresistible might, the thing is done, and the Easterly weather sets in upon the North Atlantic.
 
 ===Chinese===
-高纬度的王者之主便长叹一声，落日映在他的胸膛，双刃剑横在膝头，仿佛被无以计数的艰辛统治岁月所累，又为脚下那亘古不变的海洋面容而哀伤——为那无尽的未来远景而哀伤，在那远景中，播撒风暴与收获旋风的劳作将永无止境地持续下去，直到他那生机勃勃的水域王国变成一片冰封死寂的海洋。而另一位——狡诈而无动于衷，用纤细而诡诈的手的拇指与食指托着光洁的下巴，在他那满腹诡计的心灵深处思忖："啊哈！我们的西风兄弟陷入了王者的忧郁。他厌倦了玩气旋风暴的游戏，厌倦了吹大炮，厌倦了以肆意的戏耍为代价，在他那些可怜的臣民头顶上展开厚重的雾帘。他们的命运何其悲惨。让我们去那个喧闹蛮族的领地掠夺一番吧——从菲尼斯特雷角（Finisterre）到哈特拉斯角（Hatteras）的大突袭，打他个措手不及，挫败那些信赖他力量的舰队，将阴险的箭射入那些巴结他恩宠的人的肝胆。他确实是个不值一提的家伙。"说干就干，当西风还在沉思他那不可抗拒之力的虚妄时，事情已经办妥，东风天气登上了北大西洋的舞台。
+高纬度的王者之主便长叹一声，落日映在他的胸膛，双刃剑横在膝头，仿佛被无以计数的艰辛统治岁月所累，又为脚下那亘古不变的海洋面容而哀伤——为那无尽的未来远景而哀伤，在那远景中，播撒风暴与收获旋风的劳作将永无止境地持续下去，直到他那生机勃勃的水域王国变成一片冰封死寂的海洋。而另一位——狡诈而无动于衷，用纤细而诡诈的手的拇指与食指托着光洁的下巴，在他那满腹诡计的心灵深处思忖：“啊哈！我们的西风兄弟陷入了王者的忧郁。他厌倦了玩气旋风暴的游戏，厌倦了刮起猛如炮轰的狂风，厌倦了以肆意的戏耍为代价，在他那些可怜的臣民头顶上展开厚重的雾帘。他们的命运何其悲惨。让我们去那个喧闹蛮族的领地掠夺一番吧——从菲尼斯特雷角（Finisterre）到哈特拉斯角（Hatteras）的大突袭，打他个措手不及，挫败那些信赖他力量的舰队，将阴险的箭射入那些巴结他恩宠的人的肝胆。他确实是个不值一提的家伙。”说干就干，当西风还在沉思他那不可抗拒之力的虚妄时，事情已经办妥，东风天气登上了北大西洋的舞台。
 
 ===Original===
 The prevailing weather of the North Atlantic is typical of the way in which the West Wind rules his realm on which the sun never sets. North Atlantic is the heart of a great empire. It is the part of the West Wind's dominions most thickly populated with generations of fine ships and hardy men. Heroic deeds and adventurous exploits have been performed there, within the very stronghold of his sway. The best sailors in the world have been born and bred under the shadow of his sceptre, learning to manage their ships with skill and audacity before the steps of his stormy throne. Reckless adventurers, toiling fishermen, admirals as wise and brave as the world has ever known, have waited upon the signs of his westerly sky. Fleets of victorious ships have hung upon his breath. He has tossed in his hand squadrons of war-scarred three-deckers, and shredded out in mere sport the bunting of flags hallowed in the traditions of honour and glory. He is a good friend and a dangerous enemy, without mercy to unseaworthy ships and fainthearted seamen. In his kingly way he has taken but little account of lives sacrificed to his impulsive policy; he is a king with a double-edged sword bared in his right hand. The East Wind, an interloper in the dominions of Westerly weather, is an impassive-faced tyrant with a sharp poniard held behind his back for a treacherous stab.
@@ -1766,7 +1764,7 @@ The natures of those two winds that share the dominions of the great oceans are 
 The autocratic sway of the West Wind, whether forty north or forty south of the Equator, is characterized by an open, generous, frank, barbarous recklessness. For he is a great autocrat, and to be a great autocrat you must be a great barbarian. I have been too much moulded to his sway to nurse now any idea of rebellion in my heart. Moreover, what is a rebellion within the four walls of a room against the tempestuous rule of the West Wind? I remain faithful to the memory of the mighty King with a double-edged sword in one hand, and in the other holding out rewards of great daily runs and famously quick passages to those of his courtiers who knew how to wait watchfully for every sign of his secret mood. As we deep-water men always reckoned, he made one year in three fairly lively for anybody having business upon the Atlantic or down there along the "forties" of the Southern Ocean.
 
 ===Chinese===
-西风的专制统治——无论在赤道以北四十度还是以南四十度——都以一种坦荡、慷慨、率直、蛮横的不计后果为特征。因为他是伟大的专制君主，而要做伟大的专制君主，就必须是伟大的蛮族人。我被他的统治塑造得太深，如今心中已不敢滋生任何反叛之念。况且，在四壁之内的房间里对西风的暴烈统治发起叛乱又算什么？我仍忠实地铭记着那位强大的君王——他一手持双刃剑，另一手向那些善于敏锐捕捉他隐秘心情之征兆的廷臣们抛出丰厚的日航程与著名快航的奖赏。正如我们这些深海水手一贯的估算，他每三年让大西洋或南方大洋"四十纬度带"上有事可做的人过上一年相当热闹的日子。
+西风的专制统治——无论在赤道以北四十度还是以南四十度——都以一种坦荡、慷慨、率直、蛮横的不计后果为特征。因为他是伟大的专制君主，而要做伟大的专制君主，就必须是伟大的蛮族人。我被他的统治塑造得太深，如今心中已不敢滋生任何反叛之念。况且，在四壁之内的房间里对西风的暴烈统治发起叛乱又算什么？我仍忠实地铭记着那位强大的君王——他一手持双刃剑，另一手向那些善于敏锐捕捉他隐秘心情之征兆的廷臣们抛出丰厚的日航程与著名快航的奖赏。正如我们这些深海水手一贯的估算，他每三年让大西洋或南方大洋“四十纬度带”上有事可做的人过上一年相当热闹的日子。
 
 ===Original===
 You had to take the bitter with the sweet; and it cannot be denied he played carelessly with our lives and fortunes. But, then, he was always a great king, fit to rule over the great waters where, strictly speaking, a man would have no business whatever but for his audacity.
@@ -1816,15 +1814,15 @@ The Nore sand remains covered at low-water, and never seen by human eye; but the
 Coming in from the eastward, the bright colouring of the lightship marking the part of the river committed to the charge of an Admiral (the Commander-in-Chief at the Nore) accentuates the dreariness and the great breadth of the Thames Estuary. But soon the course of the ship opens the entrance of the Medway, with its men-of-war moored in line, and the long wooden jetty of Port Victoria, with its few low buildings like the beginning of a hasty settlement upon a wild and unexplored shore. The famous Thames barges sit in brown clusters upon the water with an effect of birds floating upon a pond. On the imposing expanse of the great estuary the traffic of the port where so much of the world's work and the world's thinking is being done becomes insignificant, scattered, streaming away in thin lines of ships stringing themselves out into the eastern quarter through the various navigable channels of which the Nore lightship marks the divergence. The coasting traffic inclines to the north; the deep-water ships steer east with a southern inclination, on through the Downs, to the most remote ends of the world. In the widening of the shores sinking low in the grey, smoky distances the greatness of the sea receives the mercantile fleet of good ships that London sends out upon the turn of every tide. They follow each other, going very close by the Essex shore. Such as the beads of a rosary told by businesslike shipowners for the greater profit of the world they slip one by one into the open: while in the offing the inward-bound ships come up singly and in bunches from under the sea horizon closing the mouth of the river between Orfordness and North Foreland. They all converge upon the Nore, the warm speck of red upon the tones of drab and grey, with the distant shores running together towards the west, low and flat, like the sides of an enormous canal. The sea-reach of the Thames is straight, and, once Sheerness is left behind, its banks seem very uninhabited, except for the cluster of houses which is Southend, or here and there a lonely wooden jetty where petroleum ships discharge their dangerous cargoes, and the oil-storage tanks, low and round with slightly-domed roofs, peep over the edge of the foreshore, as it were a village of Central African huts imitated in iron. Bordered by the black and shining mudflats, the level marsh extends for miles. Away in the far background the land rises, closing the view with a continuous wooded slope, forming in the distance an interminable rampart overgrown with bushes.
 
 ===Chinese===
-诺尔（the Nore）沙洲在低潮时沉于水下，永不见天日；但"诺尔"这个名字却能唤起历史事件、战役、舰队、兵变的幻象，以及对国家那伟大而跳动的心脏的守望与警戒。这个河口的理想之点，这片记忆的中心，在钢灰色的水面上标示出一艘漆成红色的灯船——离它一两英里望去，它不过是一件廉价而怪诞的小玩具。我记得第一次溯河而上时，看到那个鲜明的小东西竟然如此之小，不禁吃了一惊——它是灰色调的广袤中一个微小的温暖红点。我吓了一跳，仿佛作为世界上最伟大城市的水道中的首要航标，它理应呈现出雄伟的规模才对。然而！一条驳船棕色的斜桁帆一挡，它便完全从我视野中消失了。
+诺尔（the Nore）沙洲在低潮时沉于水下，永不见天日；但“诺尔”这个名字却能唤起历史事件、战役、舰队、兵变的幻象，以及对国家那伟大而跳动的心脏的守望与警戒。这个河口的理想之点，这片记忆的中心，在钢灰色的水面上标示出一艘漆成红色的灯船——离它一两英里望去，它不过是一件廉价而怪诞的小玩具。我记得第一次溯河而上时，看到那个鲜明的小东西竟然如此之小，不禁吃了一惊——它是灰色调的广袤中一个微小的温暖红点。我吓了一跳，仿佛作为世界上最伟大城市的水道中的首要航标，它理应呈现出雄伟的规模才对。然而！一条驳船棕色的斜桁帆一挡，它便完全从我视野中消失了。
 
-从东面驶来，那艘灯船鲜艳的色彩标示出河段的管辖归属——由一位海军上将（诺尔总司令）负责——这反而突显了泰晤士河口（Thames Estuary）的荒凉与辽阔。不久，船的航线便敞开了梅德韦河（Medway）的入口，河中战舰一字排开锚泊着，维多利亚港长长的木质栈桥上矗立着几座低矮的建筑，像是在一片荒凉而未知的海岸上仓促建起的定居点雏形。著名的泰晤士驳船三五成群地浮在水面，棕褐色一片，宛如池塘上的水鸟。在大河口那气势恢宏的水面上，这座承载了世界如此多的劳作与思索的港口的交通变得微不足道、散乱无章，船舶排成细线，沿着诺尔灯船标示的各个通航航道向东方延伸。沿岸贸易航线偏向北方；远洋深水船则偏南向东行驶，穿过当斯锚地（the Downs），驶向世界最遥远的角落。在灰色烟霭中缓缓下沉、向两侧退去的海岸间，大海的恢弘接纳了伦敦每个潮汐都送出去的商船队。它们一条跟着一条，紧贴埃塞克斯海岸行驶。如同虔诚的船主们为世界更大的利润而拨动的念珠，它们逐一滑入开阔水域；而在外海，返航的船只单只或成群地从奥福德角（Orfordness）和北福兰角（North Foreland）之间那封住河口的海平面下浮现。它们全都汇聚于诺尔——那灰褐色调上的一点温暖红色——远处的海岸在西方合拢，低平如一条巨型运河的两壁。泰晤士河的海段笔直，一旦离开希尔内斯（Sheerness），两岸便显得异常荒凉，唯有绍森德（Southend）那簇房屋，或这里那里一座孤零零的木质栈桥——石油船在那里卸下危险的货物——以及那些低矮圆润、穹顶微隆的储油罐从岸线边缘探出头来，仿佛用铁仿制的中非茅屋村落。黑亮的泥滩镶边，平坦的沼泽地延伸数里。远处地势升高，以一道连绵的林木斜坡收束视野，化作远方一道似乎永无尽头的灌木丛生的壁垒。
+从东面驶来，那艘灯船鲜艳的色彩标示出河段的管辖归属——由一位海军上将（诺尔总司令）负责——这反而突显了泰晤士河口（Thames Estuary）的荒凉与辽阔。不久，船的航线便敞开了梅德韦河（Medway）的入口，河中战舰一字排开锚泊着，维多利亚港长长的木质栈桥上矗立着几座低矮的建筑，像是在一片荒凉而未知的海岸上仓促建起的定居点雏形。著名的泰晤士驳船三五成群地浮在水面，棕褐色一片，宛如池塘上的水鸟。在大河口那气势恢宏的水面上，这座承载了世界如此多的劳作与思索的港口的交通变得微不足道、散乱无章，船舶排成细线，沿着诺尔灯船标示的各个通航航道向东方延伸。沿岸贸易航线偏向北方；远洋深水船则偏南向东行驶，穿过当斯锚地（the Downs），驶向世界最遥远的角落。在灰色烟霭中缓缓下沉、向两侧退去的海岸间，大海的恢弘接纳了伦敦每个潮汐都送出去的商船队。它们一条跟着一条，紧贴埃塞克斯海岸行驶。如同虔诚的船主们为世界更大的利润而拨动的念珠，它们逐一滑入开阔水域；而在外海，返航的船只单只或成群地从奥福德角（Orfordness）和北福兰角（North Foreland）之间那封住河口的海平面下浮现。它们全都汇聚于诺尔——那灰褐色调上的一点温暖红色——远处的海岸在西方合拢，低平如一条巨型运河的两壁。泰晤士河的海段笔直，一旦离开希尔内斯（Sheerness），两岸便显得异常荒凉，唯有绍森德（Southend）那簇房屋，或这里那里一座孤零零的木质栈桥——石油船在那里卸下危险的货物——以及那些低矮圆润、穹顶微隆的储油罐从岸线边缘探出头来，仿佛用铁仿制的中非茅屋村落。黑亮的泥滩镶边，平坦的沼泽地延伸数英里。远处地势升高，以一道连绵的林木斜坡收束视野，化作远方一道似乎永无尽头的灌木丛生的壁垒。
 
 ===Original===
 Then, on the slight turn of the Lower Hope Reach, clusters of factory chimneys come distinctly into view, tall and slender above the squat ranges of cement works in Grays and Greenhithe. Smoking quietly at the top against the great blaze of a magnificent sunset, they give an industrial character to the scene, speak of work, manufactures, and trade, as palm-groves on the coral strands of distant islands speak of the luxuriant grace, beauty and vigour of tropical nature. The houses of Gravesend crowd upon the shore with an effect of confusion as if they had tumbled down haphazard from the top of the hill at the back. The flatness of the Kentish shore ends there. A fleet of steam-tugs lies at anchor in front of the various piers. A conspicuous church spire, the first seen distinctly coming from the sea, has a thoughtful grace, the serenity of a fine form above the chaotic disorder of men's houses. But on the other side, on the flat Essex side, a shapeless and desolate red edifice, a vast pile of bricks with many windows and a slate roof more inaccessible than an Alpine slope, towers over the bend in monstrous ugliness, the tallest, heaviest building for miles around, a thing like an hotel, like a mansion of flats (all to let), exiled into these fields out of a street in West West Kensington. Just round the corner, as it were, on a pier defined with stone blocks and wooden piles, a white mast, slender like a stalk of straw and crossed by a yard like a knitting-needle, flying the signals of flag and balloon, watches over a set of heavy dock-gates. Mastheads and funnel-tops of ships peep above the ranges of corrugated iron roofs. This is the entrance to Tilbury Dock, the most recent of all London docks, the nearest to the sea.
 
 ===Chinese===
-接着，在下霍普河段（Lower Hope Reach）微微转弯处，一簇簇工厂烟囱清晰可见，高高瘦瘦地矗立在格雷斯（Grays）和格林海斯（Greenhithe）那些低矮的水泥厂之上。它们在壮丽的落日余晖中安静地冒着烟，赋予这片景致以工业气息，诉说着劳作、制造与贸易——正如远处珊瑚海岸上的棕榈林诉说着热带自然的丰饶、优雅、美丽与活力。格雷夫森德（Gravesend）的房屋拥挤在岸上，一副混乱不堪的样子，仿佛是从背后山顶上随手滚落下来的。肯特海岸的平坦在那里终结。各码头前停泊着一支蒸汽拖轮船队。一座醒目的教堂尖塔——从海上驶来时第一座清晰辨认的建筑——有着沉思般的优雅，一种精美造型的宁静，凌驾于人类房屋的杂乱无章之上。但在对岸——平坦的埃塞克斯一侧——一座不成形、荒凉的红色庞然大物，一座由无数砖块堆砌而成的巨大建筑，窗户众多，石板屋顶比阿尔卑斯山坡更难以攀登，丑陋得令人生畏地耸立在河弯处，方圆数英里内最高最重的建筑，像一座旅馆，像一栋公寓大厦（全部出租），仿佛从西肯辛顿（West Kensington）的一条街道上被放逐到了这片田野。就在这拐角处——仿佛在一座由石块和木桩界定的栈桥上——一根白色的桅杆，细如稻草，一根横桁如织针，悬着旗号和气球信号，守望着一组沉重的船闸。船的桅顶和烟囱顶端从波纹铁皮屋顶群上方探出头来。这就是蒂尔伯里码头（Tilbury Dock）的入口，伦敦所有码头中离海最近、年代最近的一个。
+接着，在下霍普河段（Lower Hope Reach）微微转弯处，一簇簇工厂烟囱清晰可见，高高瘦瘦地矗立在格雷斯（Grays）和格林海斯（Greenhithe）那些低矮的水泥厂之上。它们在壮丽的落日余晖中安静地冒着烟，赋予这片景致以工业气息，诉说着劳作、制造与贸易——正如远处珊瑚海岸上的棕榈林诉说着热带自然的丰饶、优雅、美丽与活力。格雷夫森德（Gravesend）的房屋拥挤在岸上，一副混乱不堪的样子，仿佛是从背后山顶上随手滚落下来的。肯特海岸的平坦在那里终结。各码头前停泊着一支蒸汽拖轮船队。一座醒目的教堂尖塔——从海上驶来时第一座清晰辨认的建筑——有着沉思般的优雅，一种精美造型的宁静，凌驾于人类房屋的杂乱无章之上。但在对岸——平坦的埃塞克斯一侧——一座不成形、荒凉的红色庞然大物，一座由无数砖块堆砌而成的巨大建筑，窗户众多，石板屋顶比阿尔卑斯山坡更难以攀登，丑陋得令人生畏地耸立在河弯处，方圆数英里内最高最重的建筑，像一座旅馆，像一栋公寓大厦（全部出租），仿佛从西·西肯辛顿（West West Kensington）的一条街道上被放逐到了这片田野。就在这拐角处——仿佛在一座由石块和木桩界定的栈桥上——一根白色的桅杆，细如稻草，一根横桁如织针，悬着旗号和气球信号，守望着一组沉重的船闸。船的桅顶和烟囱顶端从波纹铁皮屋顶群上方探出头来。这就是蒂尔伯里码头（Tilbury Dock）的入口，伦敦所有码头中离海最近、年代最近的一个。
 
 ===Original===
 Between the crowded houses of Gravesend and the monstrous redbrick pile on the Essex shore the ship is surrendered fairly to the grasp of the river. That hint of loneliness, that soul of the sea which had accompanied her as far as the Lower Hope Reach, abandons her at the turn of the first bend above. The salt, acrid flavour is gone out of the air, together with a sense of unlimited space opening free beyond the threshold of sandbanks below the Nore. The waters of the sea rush on past Gravesend, tumbling the big mooring buoys laid along the face of the town; but the sea-freedom stops short there, surrendering the salt tide to the needs, the artifices, the contrivances of toiling men. Wharves, landing-places, dock-gates, waterside stairs, follow each other continuously right up to London Bridge, and the hum of men's work fills the river with a menacing, muttering note as of a breathless, ever-driving gale. The waterway, so fair above and wide below, flows oppressed by bricks and mortar and stone, by blackened timber and grimed glass and rusty iron, covered with black barges, whipped up by paddles and screws, overburdened with craft, overhung with chains, overshadowed by walls making a steep gorge for its bed, filled with a haze of smoke and dust.
@@ -1848,9 +1846,9 @@ It is a strange conjunction this of roofs and mastheads, of walls and yardarms. 
 "All right, all right! can't do everything at once."
 
 ===Chinese===
-屋顶与桅杆、墙壁与桁端——这种搭配着实奇怪。我记得有一次，这种不协调的关系以一种切身的方式让我领教了。我是一条好船的大副，刚刚带着一批从悉尼运来的羊毛进港靠泊，航程九十天。事实上，我们进港不过半小时，我还在忙着将船系在一座高大仓库前方一条极窄的码头的石柱上。一个下巴底下灰白连鬓胡、粗呢夹克上铜纽扣闪亮的老人沿着码头急匆匆赶来，喊着我的船名。他是那种被称为"泊位管理员"（berthing-master）的官员——不是给我们安排泊位的那位，而是另一个，显然一直在码头另一端忙着给一条蒸汽船系泊。我远远就看见他那双坚硬的蓝眼睛盯着我们，仿佛着了魔，带着一种古怪的专注。我纳闷这位可敬的老水手在我船的索具上挑出了什么毛病。我也紧张地朝桅杆上望去。什么毛病也没看出来。但也许这位退了休的同行只是在欣赏船上索具的完美整齐，我暗自得意地想；因为大副对船的外观负全责，至于船的外部状态，他是那个接受褒贬的人。与此同时，那位老水手（"前沿海船长"几个大字写满了他全身）穿着坑坑洼洼、锃光瓦亮的靴子一瘸一拐地走到近旁，挥着一只短粗如海豹鳍肢的手臂——末端那只爪子红得像一块生牛排——用一种沉闷、微弱、仿佛在咆哮的声音朝船尾喊道，仿佛他一生中所有北海大雾的样本都永远沉积在他的喉咙里："把桁转过去，大副先生！"这是他的原话。"你要是不麻利点儿，你的顶桅帆桁马上就要捅进那边仓库的窗户了！"这就是他对船上美丽的圆材感兴趣的唯一原因。我承认，那一刻我被桁端与窗户之间那荒诞的联想震住了，一时说不出话来。打碎窗户是人们最不可能与一艘船的顶桅帆桁联系在一起的事情，除非你恰好是伦敦某个码头里经验丰富的泊位管理员。这位老伙计正在以他应有的效率完成他对世界的一份微薄贡献。他的小蓝眼在几百码外就看出了危险。他的风湿脚——在小型沿海船甲板上保持矮胖身躯的平衡多年而疲惫不堪，在码头石板路上跋涉数英里而疼痛不已——及时赶来避免了一场荒唐的灾难。我大概没好气地回答了他，而且装作自己早已了然于心。
+屋顶与桅杆、墙壁与桁端——这种搭配着实奇怪。我记得有一次，这种不协调的关系以一种切身的方式让我领教了。我是一条好船的大副，刚刚带着一批从悉尼运来的羊毛进港靠泊，航程九十天。事实上，我们进港不过半小时，我还在忙着将船系在一座高大仓库前方一条极窄的码头的石柱上。一个下巴底下灰白连鬓胡、粗呢夹克上铜纽扣闪亮的老人沿着码头急匆匆赶来，喊着我的船名。他是那种被称为“泊位管理员”（berthing-master）的官员——不是给我们安排泊位的那位，而是另一个，显然一直在码头另一端忙着给一条蒸汽船系泊。我远远就看见他那双坚硬的蓝眼睛盯着我们，仿佛着了魔，带着一种古怪的专注。我纳闷这位可敬的老水手在我船的索具上挑出了什么毛病。我也紧张地朝桅杆上望去。什么毛病也没看出来。但也许这位退了休的同行只是在欣赏船上索具的完美整齐，我暗自得意地想；因为大副对船的外观负全责，至于船的外部状态，他是那个接受褒贬的人。与此同时，那位老水手（“前沿海船长”几个大字写满了他全身）穿着坑坑洼洼、锃光瓦亮的靴子一瘸一拐地走到近旁，挥着一只短粗如海豹鳍肢的手臂——末端那只爪子红得像一块生牛排——用一种沉闷、微弱、仿佛在咆哮的声音朝船尾喊道，仿佛他一生中所有北海大雾的样本都永远沉积在他的喉咙里：“把桁转过去，大副先生！”这是他的原话。“你要是不麻利点儿，你的顶桅帆桁马上就要捅进那边仓库的窗户了！”这就是他对船上美丽的圆材感兴趣的唯一原因。我承认，那一刻我被桁端与窗户之间那荒诞的联想震住了，一时说不出话来。打碎窗户是人们最不可能与一艘船的顶桅帆桁联系在一起的事情，除非你恰好是伦敦某个码头里经验丰富的泊位管理员。这位老伙计正在以他应有的效率完成他对世界的一份微薄贡献。他的小蓝眼在几百码外就看出了危险。他的风湿脚——在小型沿海船甲板上保持矮胖身躯的平衡多年而疲惫不堪，在码头石板路上跋涉数英里而疼痛不已——及时赶来避免了一场荒唐的灾难。我大概没好气地回答了他，而且装作自己早已了然于心。
 
-"好的好的！又不能一下子把所有事都办了。"
+“好的好的！又不能一下子把所有事都办了。”
 
 ===Original===
 He remained near by, muttering to himself till the yards had been hauled round at my order, and then raised again his foggy, thick voice:
@@ -1862,7 +1860,7 @@ It was good advice. But one cannot think of everything or foresee contacts of th
 ===Chinese===
 他留在近旁，自言自语地嘟囔着，直到横桁在我命令下转了过去，然后他再次举起那雾气沉沉的粗嗓门：
 
-"再晚可就来不及了，"他瞥了一眼高耸的仓库墙壁，评论道，"这半镑金币（half-sovereign）你可省下了，大副先生。你以后靠码头之前，得先看看那些窗户的位置。"
+“再晚可就来不及了，”他瞥了一眼高耸的仓库墙壁，评论道，“这半镑金币（half-sovereign）你可省下了，大副先生。你以后靠码头之前，得先看看那些窗户的位置。”
 
 这是好建议。但人不可能面面俱到，也不可能预见到那些看起来如星星与啤酒花架杆一般遥远的事物之间竟会产生接触。
 
@@ -1920,19 +1918,19 @@ The absence of picturesqueness cannot be laid to the charge of the docks opening
 In their way they are as romantic as the river they serve is unlike all the other commercial streams of the world. The cosiness of the St. Katherine's Dock, the old-world air of the London Docks, remain impressed upon the memory. The docks down the river, abreast of Woolwich, are imposing by their proportions and the vast scale of the ugliness that forms their surroundings—ugliness so picturesque as to become a delight to the eye. When one talks of the Thames docks, "beauty" is a vain word, but romance has lived too long upon this river not to have thrown a mantle of glamour upon its banks.
 
 ===Chinese===
-在各自的方式上，它们与它们所服务的河流一样浪漫——而那条河不同于世界上所有其他商业河流。圣凯瑟琳码头的温馨、伦敦码头的旧日风情，都深深印刻在记忆中。河下游伍利奇（Woolwich）对面的码头，以其宏大的规模和周围丑陋景观的磅礴气势而令人肃然起敬——那种丑陋如此富有画面感，反倒成了赏心悦目之事。当人们谈论泰晤士河的码头时，"美"是一个空洞的词，但浪漫在这条河上住了太久，早已将一层魅力的斗篷披在了它的两岸。
+在各自的方式上，它们与它们所服务的河流一样浪漫——而那条河不同于世界上所有其他商业河流。圣凯瑟琳码头的温馨、伦敦码头的旧日风情，都深深印刻在记忆中。河下游伍利奇（Woolwich）对面的码头，以其宏大的规模和周围丑陋景观的磅礴气势而令人肃然起敬——那种丑陋如此富有画面感，反倒成了赏心悦目之事。当人们谈论泰晤士河的码头时，“美”是一个空洞的词，但浪漫在这条河上住了太久，早已将一层魅力的斗篷披在了它的两岸。
 
 ===Original===
 The antiquity of the port appeals to the imagination by the long chain of adventurous enterprises that had their inception in the town and floated out into the world on the waters of the river. Even the newest of the docks, the Tilbury Dock, shares in the glamour conferred by historical associations. Queen Elizabeth has made one of her progresses down there, not one of her journeys of pomp and ceremony, but an anxious business progress at a crisis of national history. The menace of that time has passed away, and now Tilbury is known by its docks. These are very modern, but their remoteness and isolation upon the Essex marsh, the days of failure attending their creation, invested them with a romantic air.
 
 ===Chinese===
-这座港口的古老，通过一长串始于此城、乘着河水漂向世界的冒险事业，激发着人们的想象力。即使是最新的码头——蒂尔伯特码头（Tilbury Dock）——也分享着历史联想所赋予的魅力。伊丽莎白女王曾驾临此地，不是她那些盛装铺张的巡游，而是在国家历史危急关头一次焦灼的公务之行。那个时代的威胁早已消散，如今蒂尔伯里以其码头闻名。这些码头非常现代，但它们在埃塞克斯（Essex）沼泽地上的偏远与孤立，建造过程中那些失败的日子，赋予了它们一种浪漫的气息。
+这座港口的古老，通过一长串始于此城、乘着河水漂向世界的冒险事业，激发着人们的想象力。即使是最新的码头——蒂尔伯里码头（Tilbury Dock）——也分享着历史联想所赋予的魅力。伊丽莎白女王曾驾临此地，不是她那些盛装铺张的巡游，而是在国家历史危急关头一次焦灼的公务之行。那个时代的威胁早已消散，如今蒂尔伯里以其码头闻名。这些码头非常现代，但它们在埃塞克斯（Essex）沼泽地上的偏远与孤立，建造过程中那些失败的日子，赋予了它们一种浪漫的气息。
 
 ===Original===
 Nothing in those days could have been more striking than the vast, empty basins, surrounded by miles of bare quays and the ranges of cargo-sheds, where two or three ships seemed lost like bewitched children in a forest of gaunt, hydraulic cranes. One received a wonderful impression of utter abandonment, of wasted efficiency. From the first the Tilbury Docks were very efficient and ready for their task, but they had come, perhaps, too soon into the field. A great future lies before Tilbury Docks. They shall never fill a long-felt want (in the sacramental phrase that is applied to railways, tunnels, newspapers, and new editions of books). They were too early in the field. The want shall never be felt because, free of the trammels of the tide, easy of access, magnificent and desolate, they are already there, prepared to take and keep the biggest ships that float upon the sea. They are worthy of the oldest river port in the world.
 
 ===Chinese===
-在那些日子里，没有什么比这些巨大的、空荡荡的水池更令人震撼的了——它们被数英里的空旷码头和一排排货棚环绕着，两三艘船仿佛迷失的孩子，在一片瘦骨嶙峋的液压起重机的森林中不知所措。人会获得一种彻底荒废、效率被虚耗的奇异印象。蒂尔伯特码头从一开始就非常高效、准备就绪，但也许它们进入这个领域太早了。蒂尔伯特码头有着伟大的未来。它们永远不会填上一个"由来已久的需要"（这是人们用来形容铁路、隧道、报纸和书籍新版的那句庄严用语）。它们进场太早了。这个需要永远不会被感受到，因为它们不受潮汐的羁绊、进出便利、宏伟而荒凉，已经在那里了，准备承接并留住漂浮在海上的最大型船只。它们配得上世界上最古老的河港。
+在那些日子里，没有什么比这些巨大的、空荡荡的水池更令人震撼的了——它们被数英里的空旷码头和一排排货棚环绕着，两三艘船仿佛迷失的孩子，在一片瘦骨嶙峋的液压起重机的森林中不知所措。人会获得一种彻底荒废、效率被虚耗的奇异印象。蒂尔伯里码头从一开始就非常高效、准备就绪，但也许它们进入这个领域太早了。蒂尔伯里码头有着伟大的未来。它们永远不会填上一个“由来已久的需要”（这是人们用来形容铁路、隧道、报纸和书籍新版的那句庄严用语）。它们进场太早了。这个需要永远不会被感受到，因为它们不受潮汐的羁绊、进出便利、宏伟而荒凉，已经在那里了，准备承接并留住漂浮在海上的最大型船只。它们配得上世界上最古老的河港。
 
 ===Original===
 And truth to say, for all the criticisms flung upon the heads of the dock companies, the other docks of the Thames are no disgrace to the town with a population greater than that of some commonwealths. The growth of London as a well-equipped port has been slow, while not unworthy of a great capital, of a great centre of distribution. It must not be forgotten that London has not the backing of great industrial districts or great fields of natural exploitation. In this it differs from Liverpool, from Cardiff, from Newcastle, from Glasgow; and therein the Thames differs from the Mersey, from the Tyne, from the Clyde. It is an historical river; it is a romantic stream flowing through the centre of great affairs, and for all the criticism of the river's administration, my contention is that its development has been worthy of its dignity.
@@ -1960,13 +1958,13 @@ After the gradual cessation of all sound and movement on the faithful river, onl
 A ship in dock, surrounded by quays and the walls of warehouses, has the appearance of a prisoner meditating upon freedom in the sadness of a free spirit put under restraint. Chain cables and stout ropes keep her bound to stone posts at the edge of a paved shore, and a berthing-master, with brass buttons on his coat, walks about like a weather-beaten and ruddy gaoler, casting jealous, watchful glances upon the moorings that fetter a ship lying passive and still and safe, as if lost in deep regrets of her days of liberty and danger on the sea.
 
 ===Chinese===
-一艘停泊在船坞里的船，四周是码头和仓库的围墙，看上去像一个被束缚的自由灵魂，在忧伤中冥想着自由。锚链和粗缆将她牢牢系在铺砌岸壁边缘的石桩上，一个衣襟上钉着黄铜纽扣的带缆工（berthing-master），像个风吹日晒、面色红润的狱卒一样踱来踱去，用嫉妒而警觉的目光审视着那些束缚住这条船的系泊缆——她被动地、静止地、安全地躺着，仿佛深深陷入对她往昔自由与海上历险的追悔之中。
+一艘停泊在船坞里的船，四周是码头和仓库的围墙，看上去像一个被束缚的自由灵魂，在忧伤中冥想着自由。锚链和粗缆将她牢牢系在铺砌岸壁边缘的石桩上，一个衣襟上钉着黄铜纽扣的泊位管理员（berthing-master），像个风吹日晒、面色红润的狱卒一样踱来踱去，用嫉妒而警觉的目光审视着那些束缚住这条船的系泊缆——她被动地、静止地、安全地躺着，仿佛深深陷入对她往昔自由与海上历险的追悔之中。
 
 ===Original===
 The swarm of renegades—dockmasters, berthing-masters, gatemen, and suchlike—appear to nurse an immense distrust of the captive ship's resignation. There never seem chains and ropes enough to satisfy their minds concerned with the safe binding of free ships to the strong, muddy, enslaved earth. "You had better put another bight of a hawser astern, Mr. Mate," is the usual phrase in their mouth. I brand them for renegades, because most of them have been sailors in their time. As if the infirmities of old age—the grey hair, the wrinkles at the corners of the eyes, and the knotted veins of the hands—were the symptoms of moral poison, they prowl about the quays with an underhand air of gloating over the broken spirit of noble captives.
 
 ===Chinese===
-那群叛徒——船坞长、带缆工、门卫之流——似乎对被囚之船的顺从心怀莫大的不信任。他们总觉得铁链和缆绳还不够多，不够满足他们要把自由的船只牢牢绑缚在坚实、泥泞、被奴役的大地上的念头。"大副先生，您最好在船尾再加一道粗缆圈，"是他们嘴里的口头禅。我称他们为叛徒，因为他们中的大多数当年都是水手。仿佛衰老的征兆——灰白的头发、眼角的皱纹、手上暴突的青筋——是道德中毒的症状，他们在码头上四处游荡，带着一种幸灾乐祸的阴郁气，觊觎着高贵囚徒那已被折服的灵魂。
+那群叛徒——船坞长、泊位管理员、门卫之流——似乎对被囚之船的顺从心怀莫大的不信任。他们总觉得铁链和缆绳还不够多，不够满足他们要把自由的船只牢牢绑缚在坚实、泥泞、被奴役的大地上的念头。“大副先生，您最好在船尾再加一道粗缆圈，”是他们嘴里的口头禅。我称他们为叛徒，因为他们中的大多数当年都是水手。仿佛衰老的征兆——灰白的头发、眼角的皱纹、手上暴突的青筋——是道德中毒的症状，他们在码头上四处游荡，带着一种幸灾乐祸的阴郁气，觊觎着高贵囚徒那已被折服的灵魂。
 
 ===Original===
 They want more fenders, more breasting-ropes; they want more springs, more shackles, more fetters; they want to make ships with volatile souls as motionless as square blocks of stone. They stand on the mud of pavements, these degraded sea-dogs, with long lines of railway-trucks clanking their couplings behind their backs, and run malevolent glances over your ship from headgear to taffrail, only wishing to tyrannize over the poor creature under the hypocritical cloak of benevolence and care.
@@ -1990,7 +1988,7 @@ Fortunately, nothing can deface the beauty of a ship. That sense of a dungeon, t
 A ship anchored in an open roadstead, with cargo-lighters alongside and her own tackle swinging the burden over the rail, is accomplishing in freedom a function of her life. There is no restraint; there is space: clear water around her, and a clear sky above her mastheads, with a landscape of green hills and charming bays opening around her anchorage. She is not abandoned by her own men to the tender mercies of shore people. She still shelters, and is looked after by her own little devoted band, and you feel that presently she will glide between the headlands and disappear.
 
 ===Chinese===
-一艘在开阔锚地抛锚的船，身旁紧靠着货驳（cargo-lighter），用自己的吊索将货物从舷侧吊起，是在自由中完成她生命的一项功能。没有束缚；有的是空间：四周是清澈的海水，桅顶上方是明净的天空，锚地周围展开着青山与迷人海湾的风景。她没有被自己的人抛弃，交给岸上人的"温柔"处置。她仍然有庇护，仍然由她自己那支忠心耿耿的小队伍照看着，你会觉得她不久便会滑过两座海岬之间，消失在远方。
+一艘在开阔锚地抛锚的船，身旁紧靠着货驳（cargo-lighter），用自己的吊索将货物从舷侧吊起，是在自由中完成她生命的一项功能。没有束缚；有的是空间：四周是清澈的海水，桅顶上方是明净的天空，锚地周围展开着青山与迷人海湾的风景。她没有被自己的人抛弃，交给岸上人的“温柔”处置。她仍然有庇护，仍然由她自己那支忠心耿耿的小队伍照看着，你会觉得她不久便会滑过两座海岬之间，消失在远方。
 
 ===Original===
 It is only at home, in dock, that she lies abandoned, shut off from freedom by all the artifices of men that think of quick despatch and profitable freights. It is only then that the odious, rectangular shadows of walls and roofs fall upon her decks, with showers of soot.
@@ -2002,7 +2000,7 @@ It is only at home, in dock, that she lies abandoned, shut off from freedom by a
 To a man who has never seen the extraordinary nobility, strength, and grace that the devoted generations of shipbuilders have evolved from some pure nooks of their simple souls, the sight that could be seen five-and-twenty years ago of a large fleet of clippers moored along the north side of the New South Dock was an inspiring spectacle. Then there was a quarter of a mile of them, from the iron dockyard-gates guarded by policemen, in a long, forest-like perspective of masts, moored two and two to many stout wooden jetties. Their spars dwarfed with their loftiness the corrugated-iron sheds, their jibbooms extended far over the shore, their white-and-gold figureheads, almost dazzling in their purity, overhung the straight, long quay above the mud and dirt of the wharfside, with the busy figures of groups and single men moving to and fro, restless and grimy under their soaring immobility.
 
 ===Chinese===
-对于一个从未见过世代献身的造船匠从他们淳朴灵魂的某个纯净角落里锤炼出的那种非凡高贵、力量与优雅的人来说，二十五年前在新南码头（New South Dock）北侧所见的那支庞大的快帆船（clipper）船队，是一幅令人振奋的景象。从警察守卫的铁质船坞大门望去，足足有四分之一英里的船只，在一道森林般绵延的桅杆透视线中，两两系泊在许多坚固的木质突堤码头上。它们高耸的桅桁使波纹铁皮棚屋相形见绌，它们的艏斜桅（jibboom）远远伸向岸上，它们白底描金的船首像——纯净得几乎令人目眩——悬在码头边上泥泞污垢之上的笔直长堤上方，忙碌的人影三五成群或孑然独行，在它们高耸的静止之下穿梭不息，满身污垢。
+对于一个从未见过世代献身的造船匠从他们淳朴灵魂的某个纯净角落里锤炼出的那种非凡高贵、力量与优雅的人来说，二十五年前在新南船坞（New South Dock）北侧所见的那支庞大的快帆船（clipper）船队，是一幅令人振奋的景象。从警察守卫的铁质船坞大门望去，足足有四分之一英里的船只，在一道森林般绵延的桅杆透视线中，两两系泊在许多坚固的木质突堤码头上。它们高耸的桅桁使波纹铁皮棚屋相形见绌，它们的艏斜桅（jibboom）远远伸向岸上，它们白底描金的船首像——纯净得几乎令人目眩——悬在码头边上泥泞污垢之上的笔直长堤上方，忙碌的人影三五成群或孑然独行，在它们高耸的静止之下穿梭不息，满身污垢。
 
 ===Original===
 At tide-time you would see one of the loaded ships with battened-down hatches drop out of the ranks and float in the clear space of the dock, held by lines dark and slender, like the first threads of a spider's web, extending from her bows and her quarters to the mooring-posts on shore. There, graceful and still, like a bird ready to spread its wings, she waited till, at the opening of the gates, a tug or two would hurry in noisily, hovering round her with an air of fuss and solicitude, and take her out into the river, tending, shepherding her through open bridges, through dam-like gates between the flat pier-heads, with a bit of green lawn surrounded by gravel and a white signal-mast with yard and gaff, flying a couple of dingy blue, red, or white flags.
@@ -2014,13 +2012,13 @@ At tide-time you would see one of the loaded ships with battened-down hatches dr
 This New South Dock (it was its official name), round which my earlier professional memories are centred, belongs to the group of West India Docks, together with two smaller and much older basins called Import and Export respectively, both with the greatness of their trade departed from them already. Picturesque and clean as docks go, these twin basins spread side by side the dark lustre of their glassy water sparsely peopled by a few ships laid up on buoys or tucked far away from each other at the end of sheds in the corners of empty quays, where they seemed to slumber quietly remote, untouched by the bustle of men's affairs—in retreat rather than in captivity.
 
 ===Chinese===
-这新南码头（New South Dock）——它的正式名称——是我早年职业记忆的核心所在，属于西印度码头（West India Docks）群，另外还有两个更小、更古老的船坞，分别叫作进口码头和出口码头，两者的贸易辉煌都已成往事。作为船坞来说，这两座孪生的池塘算得上风景如画、干净整洁，并排铺展着幽暗而如镜的水面，零星停泊着几条系泊在浮筒上的船，或者远远地藏在空旷码头角落的棚屋尽头，彼此相隔甚远，仿佛在远离尘嚣的静谧中沉睡——与其说是囚禁，不如说是隐遁。
+这新南船坞（New South Dock）——它的正式名称——是我早年职业记忆的核心所在，属于西印度码头（West India Docks）群，另外还有两个更小、更古老的船坞，分别叫作进口码头和出口码头，两者的贸易辉煌都已成往事。作为船坞来说，这两座孪生的池塘算得上风景如画、干净整洁，并排铺展着幽暗而如镜的水面，零星停泊着几条系泊在浮筒上的船，或者远远地藏在空旷码头角落的棚屋尽头，彼此相隔甚远，仿佛在远离尘嚣的静谧中沉睡——与其说是囚禁，不如说是隐遁。
 
 ===Original===
 They were quaint and sympathetic, those two homely basins, unfurnished and silent, with no aggressive display of cranes, no apparatus of hurry and work on their narrow shores. No railway-lines cumbered them. The knots of labourers trooping in clumsily round the corners of cargo-sheds to eat their food in peace out of red cotton handkerchiefs had the air of picnicking by the side of a lonely mountain pool. They were restful (and I should say very unprofitable), those basins, where the chief officer of one of the ships involved in the harassing, strenuous, noisy activity of the New South Dock only a few yards away could escape in the dinner-hour to stroll, unhampered by men and affairs, meditating (if he chose) on the vanity of all things human.
 
 ===Chinese===
-那两座质朴的池塘是古雅而令人亲近的，没有任何摆设，寂静无声，没有咄咄逼人的起重机阵列，狭窄的岸上没有忙碌工作的器械。没有铁路线在那里盘踞。几群工人笨拙地绕过货棚的角落，在那里安安静静地从红色棉手帕里取出食物来吃，那样子像是在一座孤寂的山塘边野餐。那些池塘是令人安心的（我得说也非常无利可图），在那儿，新南码头那令人疲惫、繁重、喧闹的活动就在几码之外，而某条船的大副可以在午饭时间逃到这里来，不受人事干扰地散步，（如果他愿意的话）冥想人世间一切事物的虚妄。
+那两座质朴的池塘是古雅而令人亲近的，没有任何摆设，寂静无声，没有咄咄逼人的起重机阵列，狭窄的岸上没有忙碌工作的器械。没有铁路线在那里盘踞。几群工人笨拙地绕过货棚的角落，在那里安安静静地从红色棉手帕里取出食物来吃，那样子像是在一座孤寂的山塘边野餐。那些池塘是令人安心的（我得说也非常无利可图），在那儿，新南船坞那令人疲惫、繁重、喧闹的活动就在几码之外，而某条船的大副可以在午饭时间逃到这里来，不受人事干扰地散步，（如果他愿意的话）冥想人世间一切事物的虚妄。
 
 ===Original===
 At one time they must have been full of good old slow West Indiamen of the square-stern type, that took their captivity, one imagines, as stolidly as they had faced the buffeting of the waves with their blunt, honest bows, and disgorged sugar, rum, molasses, coffee, or logwood sedately with their own winch and tackle. But when I knew them, of exports there was never a sign that one could detect; and all the imports I have ever seen were some rare cargoes of tropical timber, enormous baulks roughed out of iron trunks grown in the woods about the Gulf of Mexico. They lay piled up in stacks of mighty boles, and it was hard to believe that all this mass of dead and stripped trees had come out of the flanks of a slender, innocent-looking little barque with, as likely as not, a homely woman's name—Ellen this or Annie that—upon her fine bows. But this is generally the case with a discharged cargo. Once spread at large over the quay, it looks the most impossible bulk to have all come there out of that ship alongside.
@@ -2038,13 +2036,13 @@ They were quiet, serene nooks in the busy world of docks, these basins where it 
 In the New South Dock there was certainly no time for remorse, introspection, repentance, or any phenomena of inner life either for the captive ships or for their officers. From six in the morning till six at night the hard labour of the prison-house, which rewards the valiance of ships that win the harbour, went on steadily, great slings of general cargo swinging over the rail, to drop plumb into the hatchways at the sign of the gangway-tender's hand. The New South Dock was especially a loading dock for the Colonies in those great (and last) days of smart wool-clippers, good to look at and—well—exciting to handle.
 
 ===Chinese===
-在新南码头，无论是被囚的船还是它们的船员，确实都没有时间来反省、内省、忏悔或进行任何内心生活的现象。从早晨六点到夜里六点，监狱般的苦役——那是对赢得港口的船只英勇航行的奖赏——稳步进行，巨大的杂货吊索从舷侧摆过，随着舷梯看守的手势笔直落入舱口。在那些运羊毛快帆船（wool-clipper）的伟大（也是最后的）岁月里，新南码头尤其是一个为殖民地装货的码头，那些船看上去漂亮极了——嗯——驾驭起来也令人兴奋。
+在新南船坞，无论是被囚的船还是它们的船员，确实都没有时间来反省、内省、忏悔或进行任何内心生活的现象。从早晨六点到夜里六点，监狱般的苦役——那是对赢得港口的船只英勇航行的奖赏——稳步进行，巨大的杂货吊索从舷侧摆过，随着舷梯看守的手势笔直落入舱口。在那些运羊毛快帆船（wool-clipper）的伟大（也是最后的）岁月里，新南船坞尤其是一个为殖民地装货的码头，那些船看上去漂亮极了——嗯——驾驭起来也令人兴奋。
 
 ===Original===
 Some of them were more fair to see than the others; many were (to put it mildly) somewhat overmasted; all were expected to make good passages; and of all that line of ships, whose rigging made a thick, enormous network against the sky, whose brasses flashed almost as far as the eye of the policeman at the gates could reach, there was hardly one that knew of any other port amongst all the ports on the wide earth but London and Sydney, or London and Melbourne, or London and Adelaide, perhaps with Hobart Town added for those of smaller tonnage. One could almost have believed, as her grey-whiskered second mate used to say of the old *Duke of S——*, that they knew the road to the Antipodes better than their own skippers, who, year in, year out, took them from London—the place of captivity—to some Australian port where, twenty-five years ago, though moored well and tight enough to the wooden wharves, they felt themselves no captives, but honoured guests.
 
 ===Chinese===
-其中有些比其他的更漂亮；许多——说得委婉些——桅杆略嫌过多；所有的船都被期望创造良好的航速；在那整排船中，索具在天空下织成浓密巨大的网络，黄铜配件的闪光几乎能被大门处警察的目光触及，而它们之中几乎没有一条知道广阔地球上除了伦敦和悉尼、或伦敦和墨尔本、或伦敦和阿德莱德之外还有什么别的港口——也许吨位较小的还会加上霍巴特（Hobart Town）。你几乎可以相信，正如那条老船"萨——公爵号"（Duke of S——）的灰胡子二副常说的那样，它们认识通往对跖地（Antipodes）的航路比它们自己的船长更清楚——那些船长年复一年地将它们从伦敦——囚禁之地——带到某个澳大利亚港口，而在二十五年前，虽然同样紧紧系泊在木质码头上，它们却觉得自己不是囚徒，而是尊贵的客人。
+其中有些比其他的更漂亮；许多——说得委婉些——桅杆略嫌过高；所有的船都被期望创造良好的航速；在那整排船中，索具在天空下织成浓密巨大的网络，黄铜配件的闪光几乎能被大门处警察的目光触及，而它们之中几乎没有一条知道广阔地球上除了伦敦和悉尼、或伦敦和墨尔本、或伦敦和阿德莱德之外还有什么别的港口——也许吨位较小的还会加上霍巴特（Hobart Town）。你几乎可以相信，正如那条老船萨——公爵号（Duke of S——）的灰胡子二副常说的那样，它们认识通往对跖地（Antipodes）的航路比它们自己的船长更清楚——那些船长年复一年地将它们从伦敦——囚禁之地——带到某个澳大利亚港口，而在二十五年前，虽然同样紧紧系泊在木质码头上，它们却觉得自己不是囚徒，而是尊贵的客人。
 
 ### XXXIV / 第三十四篇
 
@@ -2052,55 +2050,55 @@ Some of them were more fair to see than the others; many were (to put it mildly)
 These towns of the Antipodes, not so great then as they are now, took an interest in the shipping, the running links with “home,” whose numbers confirmed the sense of their growing importance. They made it part and parcel of their daily interests. This was especially the case in Sydney, where, from the heart of the fair city, down the vista of important streets, could be seen the wool-clippers lying at the Circular Quay﻿—no walled prison-house of a dock that, but the integral part of one of the finest, most beautiful, vast, and safe bays the sun ever shone upon. Now great steam-liners lie at these berks, always reserved for the sea aristocracy﻿—grand and imposing enough ships, but here today and gone next week; whereas the general cargo, emigrant, and passenger clippers of my time, rigged with heavy spars, and built on fine lines, used to remain for months together waiting for their load of wool. Their names attained the dignity of household words. On Sundays and holidays the citizens trooped down, on visiting bent, and the lonely officer on duty solaced himself by playing the cicerone﻿—especially to the citizenesses with engaging manners and a well-developed sense of the fun that may be got out of the inspection of a ship’s cabins and staterooms. The tinkle of more or less untuned cottage pianos floated out of open stern-ports till the gas-lamps began to twinkle in the streets, and the ship’s night-watchman, coming sleepily on duty after his unsatisfactory day slumbers, hauled down the flags and fastened a lighted lantern at the break of the gangway.
 
 ===Chinese===
-这些对跖地（Antipodes）的城镇，当时远不似今日这般宏伟，却对航运——那些与"家乡"的流动纽带——怀有浓厚兴趣，船舶的数量印证着它们日益增长的重要感。航运成了日常关切的一部分。在悉尼尤为如此，从这座美丽城市的中心，沿着重要街道的纵深望去，便能看见那些运羊毛快帆船（wool-clippers）停泊在圆形码头（Circular Quay）——那不是一道围困的牢狱，而是阳光照耀下最优良、最壮美、最辽阔、最安全的港湾的天然组成部分。如今，巨大的蒸汽邮轮停靠在这些泊位——它们总是为海上的贵族保留——船舰宏伟壮观，但今日在此，下周便不见踪影；而我那个时代的杂货、移民与客船快帆船，挂着厚重的帆桁，线条优美，往往一等就是几个月，等待装载羊毛。它们的名字获得了家喻户晓的尊严。在周日和节假日，市民们成群结队前来参观，而独自值勤的军官则以充当导游来自慰——尤其是对那些仪态迷人、深知参观船舶舱室与特等舱之乐趣的女市民们。或多或少走了调的家庭钢琴的叮咚声，从敞开的艉部舷窗飘出，直到街上的煤气灯开始闪烁，船上的夜间看守人睡眼惺忪地值勤——白日里他那不如人意的睡眠刚刚结束——降下旗帜，在舷梯的折角处挂上一盏点亮的提灯。
+这些对跖地（Antipodes）的城镇，当时远不似今日这般宏伟，却对航运——那些与“家乡”的流动纽带——怀有浓厚兴趣，船舶的数量印证着它们日益增长的重要感。航运成了日常关切的一部分。在悉尼尤为如此，从这座美丽城市的中心，沿着重要街道的纵深望去，便能看见那些运羊毛快帆船（wool-clippers）停泊在圆形码头（Circular Quay）——那不是一道围困的牢狱，而是阳光照耀下最优良、最壮美、最辽阔、最安全的港湾的天然组成部分。如今，巨大的蒸汽邮轮停靠在这些泊位——它们总是为海上的贵族保留——船舰宏伟壮观，但今日在此，下周便不见踪影；而我那个时代的杂货、移民与客船快帆船，挂着厚重的帆桁，线条优美，往往一等就是几个月，等待装载羊毛。它们的名字获得了家喻户晓的尊严。在周日和节假日，市民们成群结队前来参观，而独自值勤的军官则以充当导游来自慰——尤其是对那些仪态迷人、深知参观船舶舱室与特等舱之乐趣的女市民们。或多或少走了调的家庭钢琴的叮咚声，从敞开的艉部舷窗飘出，直到街上的煤气灯开始闪烁，船上的夜间看守人睡眼惺忪地值勤——白日里他那不如人意的睡眠刚刚结束——降下旗帜，在舷梯的折角处挂上一盏点亮的提灯。
 
 ===Original===
 The night closed rapidly upon the silent ships with their crews on shore. Up a short, steep ascent by the King’s Head pub., patronized by the cooks and stewards of the fleet, the voice of a man crying “Hot saveloys!” at the end of George Street, where the cheap eating-houses (sixpence a meal) were kept by Chinamen (Sun-kum-on’s was not bad), is heard at regular intervals. I have listened for hours to this most pertinacious pedlar (I wonder whether he is dead or has made a fortune), while sitting on the rail of the old *Duke of S﻿—﻿—﻿* (she’s dead, poor thing! a violent death on the coast of New Zealand), fascinated by the monotony, the regularity, the abruptness of the recurring cry, and so exasperated at the absurd spell, that I wished the fellow would choke himself to death with a mouthful of his own infamous wares.
 
 ===Chinese===
-夜晚迅速笼罩了这些静默的船舶，船员们已上岸。沿着国王酒馆（King's Head pub.）旁一段陡峭的短坡——那酒馆深受船队厨师与管事们的光顾——在乔治街（George Street）尽头，一个男人叫卖"热萨维罗肠！"（Hot saveloys!）的声音，以规律的间隔传来，那里有许多廉价餐馆（一餐六便士），由中国移民经营（孙金安的（Sun-kum-on's）还不错）。我曾一连数小时聆听这位最执着的商贩（我纳闷他是否已死或已发了财）的叫卖声，当时我正坐在老旧的《S公爵号》（*Duke of S—*）的栏杆上（她已死去，可怜的东西！在新西兰海岸上死于非命），被那单调、规律、突兀而反复的叫喊声所迷住，又因这荒谬的魔咒而恼火，直希望那家伙被自己那些声名狼藉的货品噎死。
+夜晚迅速笼罩了这些静默的船舶，船员们已上岸。沿着国王酒馆（King's Head pub.）旁一段陡峭的短坡——那酒馆深受船队厨师与管事们的光顾——在乔治街（George Street）尽头，一个男人叫卖“热萨维罗肠！”（Hot saveloys!）的声音，以规律的间隔传来，那里有许多廉价餐馆（一餐六便士），由中国移民经营（孙金安的（Sun-kum-on's）还不错）。我曾一连数小时聆听这位最执着的商贩（我纳闷他是否已死或已发了财）的叫卖声，当时我正坐在老旧的萨——公爵号（*Duke of S—*）的栏杆上（她已死去，可怜的东西！在新西兰海岸上死于非命），被那单调、规律、突兀而反复的叫喊声所迷住，又因这荒谬的魔咒而恼火，直希望那家伙被自己那些声名狼藉的货品噎死。
 
 ===Original===
 A stupid job, and fit only for an old man, my comrades used to tell me, to be the night-watchman of a captive (though honoured) ship. And generally the oldest of the able seamen in a ship’s crew does get it. But sometimes neither the oldest nor any other fairly steady seaman is forthcoming. Ships’ crews had the trick of melting away swiftly in those days. So, probably on account of my youth, innocence, and pensive habits (which made me sometimes dilatory in my work about the rigging), I was suddenly nominated, in our chief mate Mr. B﻿—﻿—’s most sardonic tones, to that enviable situation. I do not regret the experience. The night humours of the town descended from the street to the waterside in the still watches of the night: larrikins rushing down in bands to settle some quarrel by a stand-up fight, away from the police, in an indistinct ring half hidden by piles of cargo, with the sounds of blows, a groan now and then, the stamping of feet, and the cry of “Time!” rising suddenly above the sinister and excited murmurs; night-prowlers, pursued or pursuing, with a stifled shriek followed by a profound silence, or slinking stealthily alongside like ghosts, and addressing me from the quay below in mysterious tones with incomprehensible propositions.
 
 ===Chinese===
-"一份愚蠢的差事，只配老头子干，"我的同伴们过去常对我说，当一个被俘获（尽管光荣）的船舶的夜间看守人。通常，船上一等水手中最年长的那个确实会得到这职位。但有时，最年长的或其他任何相当稳健的水手都找不到。船员们在那些日子里有迅速消失的本事。所以，很可能因为我的年轻、天真和忧郁的习性（这有时让我在索具方面的工作有些拖拉），我突然被大副B先生（Mr. B—）以最刻薄的语调提名担任了这个令人羡慕的职位。我不后悔这段经历。城市的夜间风情在夜深人静的守望时刻从街道降临到水边：一群群街头混混（larrikins）为了某个争执，远离警察，在一堆堆货物半遮半掩的模糊圈子里，以一场面对面的打斗来了结，传来击打声、偶尔一声呻吟、跺脚声，以及"时间到！"（Time!）的喊声突然从险恶而激动的低语中升起；夜游者，或追逐或被追逐，伴随着一声压抑的尖叫，随后是深沉的寂静，或像幽灵般鬼鬼祟祟地沿船侧溜达，从下方的码头用神秘的语调向我提出令人费解的提议。
+“一份愚蠢的差事，只配老头子干，”我的同伴们过去常对我说，当一个被俘获（尽管光荣）的船舶的夜间看守人。通常，船上一等水手中最年长的那个确实会得到这职位。但有时，最年长的或其他任何相当稳健的水手都找不到。船员们在那些日子里有迅速消失的本事。所以，很可能因为我的年轻、天真和忧郁的习性（这有时让我在索具方面的工作有些拖拉），我突然被大副B先生（Mr. B—）以最刻薄的语调提名担任了这个令人羡慕的职位。我不后悔这段经历。城市的夜间风情在夜深人静的守望时刻从街道降临到水边：一群群街头混混（larrikins）为了某个争执，远离警察，在一堆堆货物半遮半掩的模糊圈子里，以一场面对面的打斗来了结，传来击打声、偶尔一声呻吟、跺脚声，以及“时间到！”（Time!）的喊声突然从险恶而激动的低语中升起；夜游者，或追逐或被追逐，伴随着一声压抑的尖叫，随后是深沉的寂静，或像幽灵般鬼鬼祟祟地沿船侧溜达，从下方的码头用神秘的语调向我提出令人费解的提议。
 
 ===Original===
 The cabmen, too, who twice a week, on the night when the A.S.N. Company’s passenger-boat was due to arrive, used to range a battalion of blazing lamps opposite the ship, were very amusing in their way. They got down from their perches and told each other impolite stories in racy language, every word of which reached me distinctly over the bulwarks as I sat smoking on the main-hatch. On one occasion I had an hour or so of a most intellectual conversation with a person whom I could not see distinctly, a gentleman from England, he said, with a cultivated voice, I on deck and he on the quay sitting on the case of a piano (landed out of our hold that very afternoon), and smoking a cigar which smelt very good. We touched, in our discourse, upon science, politics, natural history, and operatic singers. Then, after remarking abruptly, “You seem to be rather intelligent, my man,” he informed me pointedly that his name was Mr. Senior, and walked off﻿—to his hotel, I suppose. Shadows! Shadows! I think I saw a white whisker as he turned under the lamppost. It is a shock to think that in the natural course of nature he must be dead by now. There was nothing to object to in his intelligence but a little dogmatism maybe. And his name was Senior! Mr. Senior!
 
 ===Chinese===
-那些马车夫，每周两次，在A.S.N.公司（A.S.N. Company）的客轮预计抵达的夜晚，会在船对面排列起一队耀眼的灯火，他们自有其风趣。他们从座位上下来，用粗俗的语言互相讲不礼貌的故事，每一个字都清晰地越过舱壁传到我耳中——当时我正坐在主舱口（main-hatch）上抽烟。有一次，我与一位我无法看清的人进行了大约一个小时极富智性的交谈，他说他是一位来自英格兰的绅士，嗓音有教养，我在甲板上，他在码头上，坐在一架钢琴箱上（那钢琴正是当天下午从我们底舱卸下的），抽着一支气味极好的雪茄。在我们的谈话中，我们触及了科学、政治、自然史和歌剧演员。然后，他突兀地评论道："你似乎相当聪明，伙计，"并明确地告诉我他叫塞尼尔先生（Mr. Senior），然后走开了——我猜是去了他的旅馆。幻影！幻影！我觉得当他转过灯柱时，我瞥见了一撮白髭。想到他在自然的进程中此刻必然已经去世，令人震惊。他的才智无可非议，或许只有一点点武断。而他的名字叫塞尼尔（Senior）！塞尼尔先生（Mr. Senior）！
+那些马车夫，每周两次，在A.S.N.公司（A.S.N. Company）的客轮预计抵达的夜晚，会在船对面排列起一队耀眼的灯火，他们自有其风趣。他们从座位上下来，用粗俗的语言互相讲不礼貌的故事，每一个字都清晰地越过舱壁传到我耳中——当时我正坐在主舱口（main-hatch）上抽烟。有一次，我与一位我无法看清的人进行了大约一个小时极富智性的交谈，他说他是一位来自英格兰的绅士，嗓音有教养，我在甲板上，他在码头上，坐在一架钢琴箱上（那钢琴正是当天下午从我们底舱卸下的），抽着一支气味极好的雪茄。在我们的谈话中，我们触及了科学、政治、自然史和歌剧演员。然后，他突兀地评论道：“你似乎相当聪明，伙计，”并明确地告诉我他叫塞尼尔先生（Mr. Senior），然后走开了——我猜是去了他的旅馆。幻影！幻影！我觉得当他转过灯柱时，我瞥见了一撮白髭。想到他在自然的进程中此刻必然已经去世，令人震惊。他的才智无可非议，或许只有一点点武断。而他的名字叫塞尼尔（Senior）！塞尼尔先生（Mr. Senior）！
 
 ===Original===
 The position had its drawbacks, however. One wintry, blustering, dark night in July, as I stood sleepily out of the rain under the break of the poop something resembling an ostrich dashed up the gangway. I say ostrich because the creature, though it ran on two legs, appeared to help its progress by working a pair of short wings; it was a man, however, only his coat, ripped up the back and flapping in two halves above his shoulders, gave him that weird and fowl-like appearance. At least, I suppose it was his coat, for it was impossible to make him out distinctly. How he managed to come so straight upon me, at speed and without a stumble over a strange deck, I cannot imagine. He must have been able to see in the dark better than any cat. He overwhelmed me with panting entreaties to let him take shelter till morning in our forecastle. Following my strict orders, I refused his request, mildly at first, in a sterner tone as he insisted with growing impudence.
 
 ===Chinese===
-然而，这个职位也有其弊端。七月一个冬夜，风狂雨骤，天色昏暗，当我睡眼惺忪地站在艉楼（poop）的遮雨处时，一个类似鸵鸟的东西冲上了舷梯（gangway）。我说鸵鸟是因为那生物虽然用两条腿奔跑，却似乎靠扑腾一对短翅来助力前进；然而，那是一个人，只不过他的外套，从背后裂开，在肩膀上方两片翻飞，给了他那种怪异而禽类般的外表。至少，我猜是他的外套，因为根本无法看清他。他如何能在一条陌生的甲板上，如此径直、快速且不跌撞地冲到我面前，我无法想象。他必定能在黑暗中看得比任何猫都清楚。他气喘吁吁地恳求我，让我在我们的艏楼（forecastle）里躲到天亮。遵循我严格的命令，我拒绝了他的请求，起初温和，随着他越发无礼地坚持，语气也严厉起来。
+然而，这个职位也有其弊端。七月一个冬夜，风狂雨骤，天色昏暗，当我睡眼惺忪地站在艉楼（poop）的遮雨处时，一个类似鸵鸟的东西冲上了舷梯（gangway）。我说鸵鸟是因为那生物虽然用两条腿奔跑，却似乎靠扑腾一对短翅来助力前进；然而，那是一个人，只不过他的外套，从背后裂开，在肩膀上方两片翻飞，给了他那种怪异而禽类般的外表。至少，我猜是他的外套，因为根本无法看清他。他如何能在一条陌生的甲板上，如此径直、快速且不跌撞地冲到我面前，我无法想象。他必定能在黑暗中看得比任何猫都清楚。他气喘吁吁地恳求我，让他在我们的艏楼（forecastle）里躲到天亮。遵循我严格的命令，我拒绝了他的请求，起初温和，随着他越发无礼地坚持，语气也严厉起来。
 
 ===Original===
 “For God’s sake let me, matey! Some of ’em are after me﻿—and I’ve got hold of a ticker here.”
 
 ===Chinese===
-"看在上帝的份上让我进去吧，伙计！他们中有几个人在追我——而且我这里弄到了一块表。"（I’ve got hold of a ticker here.）
+“看在上帝的份上让我进去吧，伙计！他们中有几个人在追我——而且我这里弄到了一块表（ticker）。”
 
 ===Original===
 “You clear out of this!” I said.
 
 ===Chinese===
-"你给我离开这里！"我说。
+“你给我离开这里！”我说。
 
 ===Original===
 “Don’t be hard on a chap, old man!” he whined pitifully.
 
 ===Chinese===
-"别对一个可怜人这么狠心，老兄！"他可怜巴巴地哀求道。
+“别对一个可怜人这么狠心，老兄！”他可怜巴巴地哀求道。
 
 ===Original===
 “Now, then, get ashore at once. Do you hear?”
 
 ===Chinese===
-"好了，立刻上岸去。听见了吗？"
+“好了，立刻上岸去。听见了吗？”
 
 ===Original===
 Silence. He appeared to cringe, mute, as if words had failed him through grief; then﻿—bang! came a concussion and a great flash of light in which he vanished, leaving me prone on my back with the most abominable black eye that anybody ever got in the faithful discharge of duty. Shadows! Shadows! I hope he escaped the enemies he was fleeing from to live and flourish to this day. But his fist was uncommonly hard and his aim miraculously true in the dark.
@@ -2118,7 +2116,7 @@ There were other experiences, less painful and more funny for the most part, wit
 He used to go ashore every night to foregather in some hotel’s parlour with his crony, the mate of the barque *Cicero*, lying on the other side of the Circular Quay. Late at night I would hear from afar their stumbling footsteps and their voices raised in endless argument. The mate of the *Cicero* was seeing his friend on board. They would continue their senseless and muddled discourse in tones of profound friendship for half an hour or so at the shore end of our gangway, and then I would hear Mr. B﻿—﻿— insisting that he must see the other on board his ship. And away they would go, their voices, still conversing with excessive amity, being heard moving all round the harbour. It happened more than once that they would thus perambulate three or four times the distance, each seeing the other on board his ship out of pure and disinterested affection. Then, through sheer weariness, or perhaps in a moment of forgetfulness, they would manage to part from each other somehow, and by-and-by the planks of our long gangway would bend and creak under the weight of Mr. B﻿—﻿— coming on board for good at last.
 
 ===Chinese===
-他每晚都会上岸，去某家酒店的客厅与他的老友——停泊在圆形码头（Circular Quay）另一边的三桅帆船（barque）《西塞罗号》（*Cicero*）的大副——聚会。深夜，我会从远处听到他们蹒跚的脚步声和提高嗓门进行的无尽争论。《西塞罗号》的大副正送他的朋友上船。他们会在我们舷梯的岸端，以极其深厚的友谊，继续他们那毫无意义且混乱的交谈大约半小时，然后我会听到B先生坚持一定要送对方上他的船。于是他们走远了，他们的声音——依然极其友好地交谈着——在港口周围回荡。不止一次，他们就这样绕行了三四次距离，每人出于纯粹而无私的情谊，将对方送上自己的船。然后，或许纯粹因为疲惫，或许是一时遗忘，他们设法分了手，不久之后，我们长长舷梯的木板会在B先生的重压下弯曲、嘎吱作响——他终于要永远上船了。
+他每晚都会上岸，去某家酒店的客厅与他的老友——停泊在圆形码头（Circular Quay）另一边的三桅帆船（barque）西塞罗号（*Cicero*）的大副——聚会。深夜，我会从远处听到他们蹒跚的脚步声和提高嗓门进行的无尽争论。西塞罗号的大副正送他的朋友上船。他们会在我们舷梯的岸端，以极其深厚的友谊，继续他们那毫无意义且混乱的交谈大约半小时，然后我会听到B先生坚持一定要送对方上他的船。于是他们走远了，他们的声音——依然极其友好地交谈着——在港口周围回荡。不止一次，他们就这样绕行了三四次距离，每人出于纯粹而无私的情谊，将对方送上自己的船。然后，或许纯粹因为疲惫，或许是一时遗忘，他们设法分了手，不久之后，我们长长舷梯的木板会在B先生的重压下弯曲、嘎吱作响——他终于要永远上船了。
 
 ===Original===
 On the rail his burly form would stop and stand swaying.
@@ -2130,13 +2128,13 @@ On the rail his burly form would stop and stand swaying.
 “Watchman!”
 
 ===Chinese===
-"看守人！"
+“看守人！”
 
 ===Original===
 “Sir.”
 
 ===Chinese===
-"先生。"
+“先生。”
 
 ===Original===
 A pause.
@@ -2160,25 +2158,25 @@ Then with a rush and a thump it would be done. He never had to pick himself up; 
 “Watchman!”
 
 ===Chinese===
-"看守人！"
+“看守人！”
 
 ===Original===
 “Sir.”
 
 ===Chinese===
-"先生。"
+“先生。”
 
 ===Original===
 “Captain aboard?”
 
 ===Chinese===
-"船长在船上吗？"
+“船长在船上吗？”
 
 ===Original===
 “Yes, sir.”
 
 ===Chinese===
-"在，先生。"
+“在，先生。”
 
 ===Original===
 Pause.
@@ -2190,13 +2188,13 @@ Pause.
 “Dog aboard?”
 
 ===Chinese===
-"狗在船上吗？"
+“狗在船上吗？”
 
 ===Original===
 “Yes, sir.”
 
 ===Chinese===
-"在，先生。"
+“在，先生。”
 
 ===Original===
 Pause.
@@ -2214,7 +2212,7 @@ Our dog was a gaunt and unpleasant beast, more like a wolf in poor health than a
 “Let’s have your arm to steady me along.”
 
 ===Chinese===
-"借你的胳膊扶我一把。"
+“借你的胳膊扶我一把。”
 
 ===Original===
 I was always prepared for that request. He leaned on me heavily till near enough the cabin-door to catch hold of the handle. Then he would let go my arm at once.
@@ -2226,7 +2224,7 @@ I was always prepared for that request. He leaned on me heavily till near enough
 “That’ll do. I can manage now.”
 
 ===Chinese===
-"够了。我现在能行了。"
+“够了。我现在能行了。”
 
 ===Original===
 And he could manage. He could manage to find his way into his berth, light his lamp, get into his bed﻿—ay, and get out of it when I called him at half-past five, the first man on deck, lifting the cup of morning coffee to his lips with a steady hand, ready for duty as though he had virtuously slept ten solid hours﻿—a better chief officer than many a man who had never tasted grog in his life. He could manage all that, but could never manage to get on in life.
@@ -2244,7 +2242,7 @@ Only once he failed to seize the cabin-door handle at the first grab. He waited 
 “D﻿—﻿—﻿n that handle!”
 
 ===Chinese===
-"该死的那把手！"
+“该死的那把手！”
 
 ===Original===
 Without letting go his hold of me he turned about, his face lit up bright as day by the full moon.
@@ -2256,13 +2254,13 @@ Without letting go his hold of me he turned about, his face lit up bright as day
 “I wish she were out at sea,” he growled savagely.
 
 ===Chinese===
-"我愿她此刻在海上，"他凶狠地咆哮道。
+“我愿她此刻在海上，”他凶狠地咆哮道。
 
 ===Original===
 “Yes, sir.”
 
 ===Chinese===
-"是，先生。"
+“是，先生。”
 
 ===Original===
 I felt the need to say something, because he hung on to me as if lost, breathing heavily.
@@ -2274,7 +2272,7 @@ I felt the need to say something, because he hung on to me as if lost, breathing
 “Ports are no good﻿—ships rot, men go to the devil!”
 
 ===Chinese===
-"港口毫无用处——船会腐烂，人会堕落！"
+“港口毫无用处——船会腐烂，人会堕落！”
 
 ===Original===
 I kept still, and after a while he repeated with a sigh.
@@ -2286,13 +2284,13 @@ I kept still, and after a while he repeated with a sigh.
 “I wish she were at sea out of this.”
 
 ===Chinese===
-"我愿她在海上，离开这里。"
+“我愿她在海上，离开这里。”
 
 ===Original===
 “So do I, sir,” I ventured.
 
 ===Chinese===
-"我也是，先生，"我鼓起勇气说。
+“我也是，先生，”我鼓起勇气说。
 
 ===Original===
 Holding my shoulder, he turned upon me.
@@ -2304,37 +2302,37 @@ Holding my shoulder, he turned upon me.
 “You! What’s that to you where she is? You don﻿—﻿—drink.”
 
 ===Chinese===
-"你！她在哪里与你何干？你又不——喝酒。"
+“你！她在哪里与你何干？你又不——喝酒。”
 
 ===Original===
 And even on that night he “managed it” at last. He got hold of the handle. But he did not manage to light his lamp (I don’t think he even tried), though in the morning as usual he was the first on deck, bull-necked, curly-headed, watching the hands turn-to with his sardonic expression and unflinching gaze.
 
 ===Chinese===
-而就在那个夜晚，他最终还是"设法做到了"。他抓住了门把手。但他没能设法点亮灯（我想他甚至没有尝试），不过早晨他照例是第一个上甲板的人，牛颈般粗壮，卷发，带着他那冷嘲的表情和坚定的目光，注视着船员们开始干活。
+而就在那个夜晚，他最终还是“设法做到了”。他抓住了门把手。但他没能设法点亮灯（我想他甚至没有尝试），不过早晨他照例是第一个上甲板的人，牛颈般粗壮，卷发，带着他那冷嘲的表情和坚定的目光，注视着船员们开始干活。
 
 ===Original===
 I met him ten years afterwards, casually, unexpectedly, in the street, on coming out of my consignee office. I was not likely to have forgotten him with his “I can manage now.” He recognized me at once, remembered my name, and in what ship I had served under his orders. He looked me over from head to foot.
 
 ===Chinese===
-十年后，我偶然地、出乎意料地在街上遇见了他，当时我刚从我的收货人办公室出来。我本不太可能忘记他，还有他那句"我现在能行了"。他立刻认出了我，记得我的名字，以及我在他麾下服役的那条船。他将我从头到脚打量了一番。
+十年后，我偶然地、出乎意料地在街上遇见了他，当时我刚从我的收货人办公室出来。我本不太可能忘记他，还有他那句“我现在能行了”。他立刻认出了我，记得我的名字，以及我在他麾下服役的那条船。他将我从头到脚打量了一番。
 
 ===Original===
 “What are you doing here?” he asked.
 
 ===Chinese===
-"你在这里做什么？"他问。
+“你在这里做什么？”他问。
 
 ===Original===
 “I am commanding a little barque,” I said, “loading here for Mauritius.” Then, thoughtlessly, I added: “And what are you doing, Mr. B-?”
 
 ===Chinese===
-"我在指挥一条小三桅帆船（barque），"我说，"在这里装货去毛里求斯。"接着，我漫不经心地补充道："您在做什么呢，B先生？"
+“我在指挥一条小三桅帆船（barque），”我说，“在这里装货去毛里求斯。”接着，我漫不经心地补充道：“您在做什么呢，B先生？”
 
 ===Original===
 “I,” he said, looking at me unflinchingly, with his old sardonic grin﻿—“I am looking for something to do.”
 
 ===Chinese===
-"我，"他看着我，毫不退缩，带着他那旧时冷嘲的笑容——"我在找点事做。"
+“我，”他看着我，毫不退缩，带着他那旧时冷嘲的笑容——“我在找点事做。”
 
 ===Original===
 I felt I would rather have bitten out my tongue. His jet-black, curly hair had turned iron-grey; he was scrupulously neat as ever, but frightfully threadbare. His shiny boots were worn down at heel. But he forgave me, and we drove off together in a hansom to dine on board my ship. He went over her conscientiously, praised her heartily, congratulated me on my command with absolute sincerity. At dinner, as I offered him wine and beer he shook his head, and as I sat looking at him interrogatively, muttered in an undertone:
@@ -2346,25 +2344,25 @@ I felt I would rather have bitten out my tongue. His jet-black, curly hair had t
 “I’ve given up all that.”
 
 ===Chinese===
-"我已经戒掉那些了。"
+“我已经戒掉那些了。”
 
 ===Original===
 After dinner we came again on deck. It seemed as though he could not tear himself away from the ship. We were fitting some new lower rigging, and he hung about, approving, suggesting, giving me advice in his old manner. Twice he addressed me as “My boy,” and corrected himself quickly to “Captain.” My mate was about to leave me (to get married), but I concealed the fact from Mr. B﻿—﻿—. I was afraid he would ask me to give him the berth in some ghastly jocular hint that I could not refuse to take. I was afraid. It would have been impossible. I could not have given orders to Mr. B﻿—﻿—, and I am sure he would not have taken them from me very long. He could not have managed that, though he had managed to break himself from drink﻿—too late.
 
 ===Chinese===
-晚餐后我们再次来到甲板上。仿佛他无法离开这条船。我们正在安装一些新的下部索具，他四处闲逛，赞许着，提议着，以他旧时的方式给我建议。两次他称我为"我的孩子"（My boy），随即又迅速改口为"船长"（Captain）。我的大副即将离开我（去结婚），但我对B先生隐瞒了此事。我怕他会用某种可怕的玩笑暗示，要求我将那个职位给他，而我无法拒绝接受。我怕。那本是不可能的。我无法对B先生发号施令，而且我确信他也不会从我这里接受太久。他本无法设法做到这一点，尽管他已设法戒了酒——但为时已晚。
+晚餐后我们再次来到甲板上。仿佛他无法离开这条船。我们正在安装一些新的下部索具，他四处闲逛，赞许着，提议着，以他旧时的方式给我建议。两次他称我为“我的孩子”（My boy），随即又迅速改口为“船长”（Captain）。我的大副即将离开我（去结婚），但我对B先生隐瞒了此事。我怕他会用某种可怕的玩笑暗示，要求我将那个职位给他，而我无法拒绝接受。我怕。那本是不可能的。我无法对B先生发号施令，而且我确信他也不会从我这里接受太久。他本无法设法做到这一点，尽管他已设法戒了酒——但为时已晚。
 
 ===Original===
 He said goodbye at last. As I watched his burly, bull-necked figure walk away up the street, I wondered with a sinking heart whether he had much more than the price of a night’s lodging in his pocket. And I understood that if that very minute I were to call out after him, he would not even turn his head. He, too, is no more than a shadow, but I seem to hear his words spoken on the moonlit deck of the old *Duke of S﻿—﻿—﻿*:
 
 ===Chinese===
-他终于道别了。当我望着他那魁梧、牛颈般的身影走上街头时，我心情沉重地揣测，他口袋里是否除了住一晚客栈的钱外，还有更多。而且我明白，如果那一刻我在他身后呼喊，他甚至不会回头。他也已不再是别的，只是一个影子，但我似乎能听到他的话语在古老《S公爵号》（*Duke of S—*）月光下的甲板上响起：
+他终于道别了。当我望着他那魁梧、牛颈般的身影走上街头时，我心情沉重地揣测，他口袋里是否除了住一晚客栈的钱外，还有更多。而且我明白，如果那一刻我在他身后呼喊，他甚至不会回头。他也已不再是别的，只是一个影子，但我似乎能听到他的话语在古老的萨——公爵号（*Duke of S—*）月光下的甲板上响起：
 
 ===Original===
 “Ports are no good﻿—ships rot, men go to the devil!”
 
 ===Chinese===
-"港口毫无用处——船会腐烂，人会堕落！"
+“港口毫无用处——船会腐烂，人会堕落！”
 
 ## Initiation / 入门
 
@@ -2374,13 +2372,13 @@ He said goodbye at last. As I watched his burly, bull-necked figure walk away up
 "Ships!" exclaimed an elderly seaman in clean shore togs. "Ships"—and his keen glance, turning away from my face, ran along the vista of magnificent figureheads that in the late seventies used to overhang in a serried rank the muddy pavement by the side of the New South Dock—"ships are all right; it's the men in 'em…"
 
 ===Chinese===
-"船啊！"一位穿着整洁上岸服装的老水手喊道。"船啊"——他犀利的目光从我脸上移开，沿着那一排宏伟的船头雕饰望去——那些在七十年代末，曾在新南船坞旁泥泞的人行道上密密麻麻地排列着——"船都没问题；是船上的人啊……"
+“船啊！”一位穿着整洁上岸服装的老水手喊道。“船啊”——他犀利的目光从我脸上移开，沿着那一排宏伟的船头雕饰望去——那些在七十年代末，曾在新南船坞旁泥泞的人行道上密密麻麻地排列着——“船都没问题；是船上的人啊……”
 
 ===Original===
 Fifty hulls, at least, moulded on lines of beauty and speed—hulls of wood, of iron, expressing in their forms the highest achievement of modern shipbuilding—lay moored all in a row, stem to quay, as if assembled there for an exhibition, not of a great industry, but of a great art. Their colours were grey, black, dark green, with a narrow strip of yellow moulding defining their sheer, or with a row of painted ports decking in warlike decoration their robust flanks of cargo-carriers that would know no triumph but of speed in carrying a burden, no glory other than of a long service, no victory but that of an endless, obscure contest with the sea. The great empty hulls with swept holds, just out of dry-dock, with their paint glistening freshly, sat high-sided with ponderous dignity alongside the wooden jetties, looking more like unmovable buildings than things meant to go afloat; others, half loaded, far on the way to recover the true sea-physiognomy of a ship brought down to her load-line, looked more accessible. Their less steeply slanting gangways seemed to invite the strolling sailors in search of a berth to walk on board and try "for a chance" with the chief mate, the guardian of a ship's efficiency. As if anxious to remain unperceived amongst their overtopping sisters, two or three "finished" ships floated low, with an air of straining at the leash of their level headfasts, exposing to view their cleared decks and covered hatches, prepared to drop stern first out of the labouring ranks, displaying the true comeliness of form which only her proper sea-trim gives to a ship. And for a good quarter of a mile, from the dockyard gate to the farthest corner, where the old housed-in hulk, the *President* (drill-ship, then, of the Naval Reserve), used to lie with her frigate side rubbing against the stone of the quay, above all these hulls, ready and unready, a hundred and fifty lofty masts, more or less, held out the web of their rigging like an immense net, in whose close mesh, black against the sky, the heavy yards seemed to be entangled and suspended.
 
 ===Chinese===
-至少有五十条船壳，依着美与速度的线条塑成——木质的、铁质的，其形制代表着现代造船术的最高成就——首尾相衔，整整齐齐地系泊在那里，仿佛被召集来举办一场展览，展示的不是一项伟大产业，而是一门伟大艺术。它们的色彩有灰、黑、深绿，一线窄窄的黄色饰条勾勒出舷弧，或者一排漆成仿炮眼的装饰，披挂在那些货运船坚实饱满的舷侧——这些船除了驮载重物的速度之外不知何为凯旋，除了长久服役之外不知何为荣耀，除了与大海永无休止的隐秘较量之外不知何为胜利。那些刚出干船坞、舱内清扫一空的巨大空壳，油漆闪亮如新，高高地侧坐在木质码头旁，带着沉甸甸的庄严，看上去更像不可移动的建筑而非将要浮起来的器物；另一些半装载的船，已经大体恢复了一条船被压到载重线时真正的海上面貌，看上去更亲近些。它们那坡度较缓的舷梯，似乎在邀请那些找差事的闲逛水手走上船去，跟大副——一位船舶效率的守护者——碰碰运气。仿佛急于在那些高过自己的姊妹中不被察觉，两三条"装修完毕"的船低低地浮着，一副挣着水平系缆的架势，露出光洁的甲板和盖好的舱口，随时准备从劳碌的队列中掉头先走，展示出唯有合宜的海上装具才能赋予一条船的真正端庄。从船坞大门到最远处的角落——那条旧的、带棚壳的"总统号"（*President*，当时的海军预备队练舰），护卫舰的一侧摩挲着码头的石壁——长达整整四分之一英里，在这一大片就绪与未就绪的船壳上方，大约一百五十根高高的桅杆，以它们的索具之网向外伸展，如同一张巨网，在那密密的网眼里——映着天空黑黢黢的——沉重的帆桁仿佛被缠住、悬在半空。
+至少有五十条船壳，依着美与速度的线条塑成——木质的、铁质的，其形制代表着现代造船术的最高成就——首尾相衔，整整齐齐地系泊在那里，仿佛被召集来举办一场展览，展示的不是一项伟大产业，而是一门伟大艺术。它们的色彩有灰、黑、深绿，一线窄窄的黄色饰条勾勒出舷弧，或者一排漆成仿炮眼的装饰，披挂在那些货运船坚实饱满的舷侧——这些船除了驮载重物的速度之外不知何为凯旋，除了长久服役之外不知何为荣耀，除了与大海永无休止的隐秘较量之外不知何为胜利。那些刚出干船坞、舱内清扫一空的巨大空壳，油漆闪亮如新，高高地侧坐在木质码头旁，带着沉甸甸的庄严，看上去更像不可移动的建筑而非将要浮起来的器物；另一些半装载的船，已经大体恢复了一条船被压到载重线时真正的海上面貌，看上去更亲近些。它们那坡度较缓的舷梯，似乎在邀请那些找差事的闲逛水手走上船去，跟大副——一位船舶效率的守护者——碰碰运气。仿佛急于在那些高过自己的姊妹中不被察觉，两三条“装修完毕”的船低低地浮着，一副挣着水平系缆的架势，露出光洁的甲板和盖好的舱口，随时准备从劳碌的队列中掉头先走，展示出唯有合宜的海上装具才能赋予一条船的真正端庄。从船坞大门到最远处的角落——那条旧的、带棚壳的“总统号”（*President*，当时的海军预备队练舰），护卫舰的一侧摩挲着码头的石壁——长达整整四分之一英里，在这一大片就绪与未就绪的船壳上方，大约一百五十根高高的桅杆，以它们的索具之网向外伸展，如同一张巨网，在那密密的网眼里——映着天空黑黢黢的——沉重的帆桁仿佛被缠住、悬在半空。
 
 ===Original===
 It was a sight. The humblest craft that floats makes its appeal to a seaman by the faithfulness of her life; and this was the place where one beheld the aristocracy of ships. It was a noble gathering of the fairest and the swiftest, each bearing at the bow the carved emblem of her name, as in a gallery of plaster-casts, figures of women with mural crowns, women with flowing robes, with gold fillets on their hair or blue scarves round their waists, stretching out rounded arms as if to point the way; heads of men helmeted or bare; full lengths of warriors, of kings, of statesmen, of lords and princesses, all white from top to toe; with here and there a dusky turbaned figure, bedizened in many colours, of some Eastern sultan or hero, all inclined forward under the slant of mighty bowsprits as if eager to begin another run of 11,000 miles in their leaning attitudes. These were the fine figureheads of the finest ships afloat. But why, unless for the love of the life those effigies shared with us in their wandering impassivity, should one try to reproduce in words an impression of whose fidelity there can be no critic and no judge, since such an exhibition of the art of shipbuilding and the art of figurehead carving as was seen from year's end to year's end in the open-air gallery of the New South Dock no man's eye shall behold again? All that patient, pale company of queens and princesses, of kings and warriors, of allegorical women, of heroines and statesmen and heathen gods, crowned, helmeted, bareheaded, has run for good off the sea stretching to the last above the tumbling foam their fair, rounded arms; holding out their spears, swords, shields, tridents in the same unwearied, striving forward pose. And nothing remains but lingering perhaps in the memory of a few men, the sound of their names, vanished a long time ago from the first page of the great London dailies; from big posters in railway-stations and the doors of shipping offices; from the minds of sailors, dockmasters, pilots, and tugmen; from the hail of gruff voices and the flutter of signal flags exchanged between ships closing upon each other and drawing apart in the open immensity of the sea.
@@ -2392,37 +2390,37 @@ It was a sight. The humblest craft that floats makes its appeal to a seaman by t
 The elderly, respectable seaman, withdrawing his gaze from that multitude of spars, gave me a glance to make sure of our fellowship in the craft and mystery of the sea. We had met casually, and had got into contact as I had stopped near him, my attention being caught by the same peculiarity he was looking at in the rigging of an obviously new ship, a ship with her reputation all to make yet in the talk of the seamen who were to share their life with her. Her name was already on their lips. I had heard it uttered between two thick, red-necked fellows of the semi-nautical type at the Fenchurch Street Railway-station, where, in those days, the everyday male crowd was attired in jerseys and pilot-cloth mostly, and had the air of being more conversant with the times of high-water than with the times of the trains. I had noticed that new ship's name on the first page of my morning paper. I had stared at the unfamiliar grouping of its letters, blue on white ground, on the advertisement-boards, whenever the train came to a standstill alongside one of the shabby, wooden, wharf-like platforms of the dock railway-line. She had been named, with proper observances, on the day she came off the stocks, no doubt, but she was very far yet from "having a name." Untried, ignorant of the ways of the sea, she had been thrust amongst that renowned company of ships to load for her maiden voyage. There was nothing to vouch for her soundness and the worth of her character, but the reputation of the building-yard whence she was launched headlong into the world of waters. She looked modest to me. I imagined her diffident, lying very quiet, with her side nestling shyly against the wharf to which she was made fast with very new lines, intimidated by the company of her tried and experienced sisters already familiar with all the violences of the ocean and the exacting love of men. They had had more long voyages to make their names in than she had known weeks of carefully tended life, for a new ship receives as much attention as if she were a young bride. Even crabbed old dockmasters look at her with benevolent eyes. In her shyness at the threshold of a laborious and uncertain life, where so much is expected of a ship, she could not have been better heartened and comforted, had she only been able to hear and understand, than by the tone of deep conviction in which my elderly, respectable seaman repeated the first part of his saying, "Ships are all right…"
 
 ===Chinese===
-那位体面的老水手将目光从那密密的桅杆群上收回，瞥了我一眼，确认我们在航海这门行当与奥秘中是同道中人。我们偶然相遇，我恰好在他身旁停下，被他正看着的那条崭新船只索具上的某个特征吸引了注意——这条船在那些将要与她共度海上生涯的水手们的谈论中，名声还全然未立。但她的名字已经在他们嘴边了。我曾在芬丘奇街（Fenchurch Street）火车站听两个半海员类型的粗脖子汉子念叨过这个名字；那时候，每天那里的男性人群大多穿着针织衫和领港呢，看上去对涨潮时间比对火车时刻更了然于胸。我也在晨报头版上注意到了那条新船的名字。每当火车停靠在码头铁路线上那些破旧的、木头的、像栈桥一样的站台旁时，我总盯着广告牌上那陌生的字母组合——白底蓝字。她下水那天，无疑举行了正式的命名仪式，但离"有了名声"还差得远。未经试航、不谙海路，她被塞进了这群赫赫有名的船队中，准备装载她处女航的货物。没有任何东西能担保她的坚固和品性——除了她被一股脑儿抛入汪洋世界的那个造船厂的声誉。在我眼里她显得谦逊。我想象她怯生生的，静静地躺着，船身紧贴着码头，用崭新的缆绳系泊，在那些久经沙场、深谙海洋一切暴虐与人类苛求的姊妹面前心生畏葸。她们在扬名立万的漫长航行中所积累的，比她所知道的几个月精心呵护的生命还要多，因为一条新船受到的照料不亚于一位年轻的新娘。就连脾气古怪的老船坞长也用慈祥的目光打量她。在这劳碌而前途未卜的人生门槛上，她那羞怯的模样——在这条船上被寄予如此厚望的门槛上——若她能听见并理解，没有什么比那位体面的老水手以深信不疑的口吻重复他的前半句话更能给她鼓劲和安慰的了："船都没问题……"
+那位体面的老水手将目光从那密密的桅杆群上收回，瞥了我一眼，确认我们在航海这门行当与奥秘中是同道中人。我们偶然相遇，我恰好在他身旁停下，被他正看着的那条崭新船只索具上的某个特征吸引了注意——这条船在那些将要与她共度海上生涯的水手们的谈论中，名声还全然未立。但她的名字已经在他们嘴边了。我曾在芬丘奇街（Fenchurch Street）火车站听两个半海员类型的粗脖子汉子念叨过这个名字；那时候，每天那里的男性人群大多穿着针织衫和领港呢，看上去对涨潮时间比对火车时刻更了然于胸。我也在晨报头版上注意到了那条新船的名字。每当火车停靠在码头铁路线上那些破旧的、木头的、像栈桥一样的站台旁时，我总盯着广告牌上那陌生的字母组合——白底蓝字。她下水那天，无疑举行了正式的命名仪式，但离“有了名声”还差得远。未经试航、不谙海路，她被塞进了这群赫赫有名的船队中，准备装载她处女航的货物。没有任何东西能担保她的坚固和品性——除了她被一股脑儿抛入汪洋世界的那个造船厂的声誉。在我眼里她显得谦逊。我想象她怯生生的，静静地躺着，船身紧贴着码头，用崭新的缆绳系泊，在那些久经沙场、深谙海洋一切暴虐与人类苛求的姊妹面前心生畏葸。她们在扬名立万的漫长航行中所积累的，比她所知道的几个月精心呵护的生命还要多，因为一条新船受到的照料不亚于一位年轻的新娘。就连脾气古怪的老船坞长也用慈祥的目光打量她。在这劳碌而前途未卜的人生门槛上，她那羞怯的模样——在这条船上被寄予如此厚望的门槛上——若她能听见并理解，没有什么比那位体面的老水手以深信不疑的口吻重复他的前半句话更能给她鼓劲和安慰的了：“船都没问题……”
 
 ===Original===
 His civility prevented him from repeating the other, the bitter part. It had occurred to him that it was perhaps indelicate to insist. He had recognized in me a ship's officer, very possibly looking for a berth like himself, and so far a comrade, but still a man belonging to that sparsely-peopled after-end of a ship, where a great part of her reputation as a "good ship," in seaman's parlance, is made or marred.
 
 ===Chinese===
-他的礼貌使他没有重复后半句——那句辛酸的话。他想到，再往下说或许有失分寸。他认出我是一名船上的高级船员，很可能也和他一样在找差事，在这个层面上是同道；但他仍然是船尾那个人员稀疏的部门的人——一条船作为"好船"的名声，在水手行话里，有很大一部分就是在那个部门成就或败坏的。
+他的礼貌使他没有重复后半句——那句辛酸的话。他想到，再往下说或许有失分寸。他认出我是一名船上的高级船员，很可能也和他一样在找差事，在这个层面上是同道；但我毕竟仍是船尾那个人员稀疏的军官区的人——一条船作为“好船”的名声，在水手行话里，有很大一部分就是在那个部门成就或败坏的。
 
 ===Original===
 "Can you say that of all ships without exception?" I asked, being in an idle mood, because, if an obvious ship's officer, I was not, as a matter of fact, down at the docks to "look for a berth," an occupation as engrossing as gambling, and as little favourable to the free exchange of ideas, besides being destructive of the kindly temper needed for casual intercourse with one's fellow-creatures.
 
 ===Chinese===
-"你能说每条船都毫无例外吗？"我以一种闲散的心境问道。因为，虽然明摆着是一名船员，我实际上到船坞来并不是"找差事"——那是一种和赌博一样令人全神贯注、一样不利于思想自由交流，而且还损毁与同行随意交谈所需的温和性情的营生。
+“你能说每条船都毫无例外吗？”我以一种闲散的心境问道。因为，虽然明摆着是一名船员，我实际上到船坞来并不是“找差事”——那是一种和赌博一样令人全神贯注、一样不利于思想自由交流，而且还损毁与同行随意交谈所需的温和性情的营生。
 
 ===Original===
 "You can always put up with 'em," opined the respectable seaman judicially.
 
 ===Chinese===
-"你总能将就，"那位体面的水手以法官般的口吻说道。
+“你总能将就，”那位体面的水手以法官般的口吻说道。
 
 ===Original===
 He was not averse from talking, either. If he had come down to the dock to look for a berth, he did not seem oppressed by anxiety as to his chances. He had the serenity of a man whose estimable character is fortunately expressed by his personal appearance in an unobtrusive, yet convincing, manner which no chief officer in want of hands could resist. And, true enough, I learned presently that the mate of the *Hyperion* had "taken down" his name for quartermaster. "We sign on Friday, and join next day for the morning tide," he remarked, in a deliberate, careless tone, which contrasted strongly with his evident readiness to stand there yarning for an hour or so with an utter stranger.
 
 ===Chinese===
-他也不排斥聊天。若他来船坞是找差事，他对自己的前景似乎并无焦虑之色。他身上有一种安宁，这种令人敬重的品格幸运地通过他的外表以一种不事张扬却令人信服的方式流露出来，任何缺人手的大副都抵挡不住。果然，我很快得知许珀里翁号（*Hyperion*）的大副已经"记下"了他的名字，录用为舵手长。"我们周五签合同，第二天一早就赶上早潮上船，"他用一种从容而随意的口吻说道，这与他显然愿意站在这里和一个素不相识的人聊上一小时的架势形成了强烈的反差。
+他也不排斥聊天。若他来船坞是找差事，他对自己的前景似乎并无焦虑之色。他身上有一种安宁，这种令人敬重的品格幸运地通过他的外表以一种不事张扬却令人信服的方式流露出来，任何缺人手的大副都抵挡不住。果然，我很快得知许珀里翁号（*Hyperion*）的大副已经“记下”了他的名字，录用为舵手长。“我们周五签合同，第二天一早就赶上早潮上船，”他用一种从容而随意的口吻说道，这与他显然愿意站在这里和一个素不相识的人聊上一小时的架势形成了强烈的反差。
 
 ===Original===
 "*Hyperion*," I said. "I don't remember ever seeing that ship anywhere. What sort of a name has she got?"
 
 ===Chinese===
-"许珀里翁号，"我说。"我不记得在哪儿见过这条船。她名声怎么样？"
+“许珀里翁号，”我说。“我不记得在哪儿见过这条船。她名声怎么样？”
 
 ===Original===
 It appeared from his discursive answer that she had not much of a name one way or another. She was not very fast. It took no fool, though, to steer her straight, he believed. Some years ago he had seen her in Calcutta, and he remembered being told by somebody then, that on her passage up the river she had carried away both her hawsepipes. But that might have been the pilot's fault. Just now, yarning with the apprentices on board, he had heard that this very voyage, brought up in the Downs, outward bound, she broke her sheer, struck adrift, and lost an anchor and chain. But that might have occurred through want of careful tending in a tideway. All the same, this looked as though she were pretty hard on her ground-tackle. Didn't it? She seemed a heavy ship to handle, anyway. For the rest, as she had a new captain and a new mate this voyage, he understood, one couldn't say how she would turn out.…
@@ -2434,31 +2432,31 @@ It appeared from his discursive answer that she had not much of a name one way o
 In such marine shore-talk as this is the name of a ship slowly established, her fame made for her, the tale of her qualities and of her defects kept, her idiosyncrasies commented upon with the zest of personal gossip, her achievements made much of, her faults glossed over as things that, being without remedy in our imperfect world, should not be dwelt upon too much by men who, with the help of ships, wrest out a bitter living from the rough grasp of the sea. All that talk makes up her "name," which is handed over from one crew to another without bitterness, without animosity, with the indulgence of mutual dependence, and with the feeling of close association in the exercise of her perfections and in the danger of her defects.
 
 ===Chinese===
-正是在这类岸上的海员闲谈中，一条船的名字慢慢立起来了，名声造出来了，她的品性与缺陷的故事传下来了，她的特性被兴致勃勃地当作私房话议论着，她的功绩被大加宣扬，她的缺点被轻描淡写地带过——因为在一个不完美的世界里无法弥补的事情，那些靠船舶的帮助从大海粗糙的手中苦挣苦熬的人，不应该纠缠太多。所有这些议论构成了她的"名声"，它被从一代船员传给下一代，没有怨恨、没有敌意，带着相互依存的宽容，以及在运用她的长处和承受她的缺陷时那种亲密的连带感。
+正是在这类岸上的海员闲谈中，一条船的名字慢慢立起来了，名声造出来了，她的品性与缺陷的故事传下来了，她的特性被兴致勃勃地当作私房话议论着，她的功绩被大加宣扬，她的缺点被轻描淡写地带过——因为在一个不完美的世界里无法弥补的事情，那些靠船舶的帮助从大海粗糙的手中苦挣苦熬的人，不应该纠缠太多。所有这些议论构成了她的“名声”，它被从一代船员传给下一代，没有怨恨、没有敌意，带着相互依存的宽容，以及在运用她的长处和承受她的缺陷时那种亲密的连带感。
 
 ===Original===
 This feeling explains men's pride in ships. "Ships are all right," as my middle-aged, respectable quartermaster said with much conviction and some irony; but they are not exactly what men make them. They have their own nature; they can of themselves minister to our self-esteem by the demand their qualities make upon our skill and their shortcomings upon our hardiness and endurance. Which is the more flattering exaction it is hard to say; but there is the fact that in listening for upwards of twenty years to the sea-talk that goes on afloat and ashore I have never detected the true note of animosity. I won't deny that at sea, sometimes, the note of profanity was audible enough in those chiding interpellations a wet, cold, weary seaman addresses to his ship, and in moments of exasperation is disposed to extend to all ships that ever were launched—to the whole everlastingly exacting brood that swims in deep waters. And I have heard curses launched at the unstable element itself, whose fascination, outlasting the accumulated experience of ages, had captured him as it had captured the generations of his forbears.
 
 ===Chinese===
-这种感情解释了人对船的自豪。"船都没问题，"我那位中年的、体面的舵手长带着深信和几分反讽说道；但船并不完全是人使它们成为的样子。它们有自己的天性；它们能凭自身的品性满足我们的自尊——其优点对我们的技艺提出要求，其缺陷对我们的坚韧和耐力提出要求。哪一种要求更令人受用，很难说得清；但有一个事实：在听了二十多年船上和岸上的海员闲谈后，我从未听出过真正的敌意。我不否认在海上，有时候，在那些湿冷疲惫的水手对他船的责骂式追问中，亵渎之语确实不绝于耳，而在恼怒的时刻，那种情绪还会蔓延到所有下过水的船——蔓延到那整群永远苛刻地要求着的、在深水中游弋的后代。我也听到过诅咒被投向那不稳定的元素本身——它的迷惑力跨越世代积累的经验，俘获了他，正如俘获了他的祖辈一样。
+这种感情解释了人对船的自豪。“船都没问题，”我那位中年的、体面的舵手长带着深信和几分反讽说道；但船并不完全是人使它们成为的样子。它们有自己的天性；它们能凭自身的品性满足我们的自尊——其优点对我们的技艺提出要求，其缺陷对我们的坚韧和耐力提出要求。哪一种要求更令人受用，很难说得清；但有一个事实：在听了二十多年船上和岸上的海员闲谈后，我从未听出过真正的敌意。我不否认在海上，有时候，在那些湿冷疲惫的水手对他船的责骂式追问中，亵渎之语确实不绝于耳，而在恼怒的时刻，那种情绪还会蔓延到所有下过水的船——蔓延到那整群永远苛刻地要求着的、在深水中游弋的后代。我也听到过诅咒被投向那不稳定的元素本身——它的迷惑力跨越世代积累的经验，俘获了他，正如俘获了他的祖辈一样。
 
 ===Original===
 For all that has been said of the love that certain natures (on shore) have professed to feel for it, for all the celebrations it had been the object of in prose and song, the sea has never been friendly to man. At most it has been the accomplice of human restlessness, and playing the part of dangerous abettor of worldwide ambitions. Faithful to no race after the manner of the kindly earth, receiving no impress from valour and toil and self-sacrifice, recognising no finality of dominion, the sea has never adopted the cause of its masters like those lands where the victorious nations of humanity have taken root, rocking their cradles and setting up their gravestones. He—man or people—who, putting his trust in the friendship of the sea, neglects the strength and cunning of his right hand, is a fool! As if it were too great, too mighty for common virtues, the ocean has no compassion, no faith, no law, no memory. Its fickleness is to be held true to men's purposes only by an undaunted resolution and by a sleepless, armed, jealous vigilance, in which, perhaps, there has always been more hate than love. *Odi et amo* may well be the confession of those who consciously or blindly have surrendered their existence to the fascination of the sea. All the tempestuous passions of mankind's young days, the love of loot and the love of glory, the love of adventure and the love of danger, with the great love of the unknown and vast dreams of dominion and power, have passed like images reflected from a mirror, leaving no record upon the mysterious face of the sea. Impenetrable and heartless, the sea has given nothing of itself to the suitors for its precarious favours. Unlike the earth, it cannot be subjugated at any cost of patience and toil. For all its fascination that has lured so many to a violent death, its immensity has never been loved as the mountains, the plains, the desert itself, have been loved. Indeed, I suspect that, leaving aside the protestations and tributes of writers who, one is safe in saying, care for little else in the world than the rhythm of their lines and the cadence of their phrase, the love of the sea, to which some men and nations confess so readily, is a complex sentiment wherein pride enters for much, necessity for not a little, and the love of ships—the untiring servants of our hopes and our self-esteem—for the best and most genuine part. For the hundreds who have reviled the sea, beginning with Shakespeare in the line—
 
 ===Chinese===
-尽管有人（在岸上）宣称自己热爱大海，尽管它被散文和诗歌讴歌过无数次，大海从未对人友善过。它充其量不过是人类不安分的同谋，充当着世界野心的危险帮凶。它不像仁慈的大地那样忠于任何种族，不留下英勇、辛劳与自我牺牲的印记，不承认任何终极的统治权；它从未像那些胜利民族扎根的陆地那样，采纳它主人的事业——那些陆地摇着主人的摇篮，也竖着主人的墓碑。把信念寄托在大海的友谊上，却忽视了右手的力量与机巧的人——无论是个人还是民族——是个傻瓜！仿佛它太过伟大、太过强悍，容不下寻常的德行，大海没有怜悯、没有信仰、没有法度、没有记忆。它的反复无常只能靠不屈不挠的决心和不眠的、武装的、嫉妒般的警惕来加以约束，而在这警惕中，或许恨一直多于爱。*Odi et amo*——"我又恨又爱"——或许是那些自觉或盲目地将生命交托给大海魅力的人的坦白。人类青年时代所有激荡的激情——对掠物的爱、对荣光的爱、对冒险的爱、对危险的爱，连同对未知的深爱和对统治与权力的宏大梦想——都像镜中映出的影像一样掠过，没有在大海神秘的面庞上留下任何痕迹。不可穿透而无情的大海，没有给予那些觊觎它那靠不住的恩宠的追求者任何东西。不同于大地，它不能以任何耐心与辛劳的代价来征服。尽管它的魅力引诱了那么多人走向暴死，它的辽阔却从未像山峦、平原乃至沙漠本身那样被爱过。确实，我猜想——且不说那些作家的表白和颂词（可以放心地说，他们对世上其他东西的兴趣还不如对他们自己句子的韵律和措辞的节奏那么大）——那种人们和民族轻易便承认的对大海的爱，是一种复杂的感情，其中自尊占了很大成分，必要性占了不小成分，而对船舶——对我们希望与自尊的不倦仆人——的爱，则是最好的、最真实的部分。因为从莎士比亚的这行诗开始——
+尽管有人（在岸上）宣称自己热爱大海，尽管它被散文和诗歌讴歌过无数次，大海从未对人友善过。它充其量不过是人类不安分的同谋，充当着世界野心的危险帮凶。它不像仁慈的大地那样忠于任何种族，不留下英勇、辛劳与自我牺牲的印记，不承认任何终极的统治权；它从未像那些胜利民族扎根的陆地那样，采纳它主人的事业——那些陆地摇着主人的摇篮，也竖着主人的墓碑。把信念寄托在大海的友谊上，却忽视了右手的力量与机巧的人——无论是个人还是民族——是个傻瓜！仿佛它太过伟大、太过强悍，容不下寻常的德行，大海没有怜悯、没有信仰、没有法度、没有记忆。它的反复无常只能靠不屈不挠的决心和不眠的、武装的、嫉妒般的警惕来加以约束，而在这警惕中，或许恨一直多于爱。*Odi et amo*——“我又恨又爱”——或许是那些自觉或盲目地将生命交托给大海魅力的人的坦白。人类青年时代所有激荡的激情——对掠物的爱、对荣光的爱、对冒险的爱、对危险的爱，连同对未知的深爱和对统治与权力的宏大梦想——都像镜中映出的影像一样掠过，没有在大海神秘的面庞上留下任何痕迹。不可穿透而无情的大海，没有给予那些觊觎它那靠不住的恩宠的追求者任何东西。不同于大地，它不能以任何耐心与辛劳的代价来征服。尽管它的魅力引诱了那么多人走向暴死，它的辽阔却从未像山峦、平原乃至沙漠本身那样被爱过。确实，我猜想——且不说那些作家的表白和颂词（可以放心地说，他们对世上其他东西的兴趣还不如对他们自己句子的韵律和措辞的节奏那么大）——那种人们和民族轻易便承认的对大海的爱，是一种复杂的感情，其中自尊占了很大成分，必要性占了不小成分，而对船舶——对我们希望与自尊的不倦仆人——的爱，则是最好的、最真实的部分。因为从莎士比亚的这行诗开始——
 
 ===Original===
 > "More fell than hunger, anguish, or the sea."
 
 ===Chinese===
-> "比饥饿、苦痛或大海更凶残。"
+> “比饥饿、苦痛或大海更凶残。”
 
 ===Original===
 down to the last obscure sea-dog of the "old model," having but few words and still fewer thoughts, there could not be found, I believe, one sailor who has ever coupled a curse with the good or bad name of a ship. If ever his profanity, provoked by the hardships of the sea, went so far as to touch his ship, it would be lightly, as a hand may, without sin, be laid in the way of kindness on a woman.
 
 ===Chinese===
-直到最后一个寡言少语、更少思想的"旧式"老水手——我相信你找不到一个水手，会把诅咒和一条船的好名声或坏名声绑在一起说。即便他的亵渎之语——被大海的艰辛所激——达到了涉及他的船的地步，那也只是轻轻的，正如一只手可以毫无罪过地以怜爱的姿态搭在一个女人的肩上。
+直到最后一个寡言少语、更少思想的“旧式”老水手——我相信你找不到一个水手，会把诅咒和一条船的好名声或坏名声绑在一起说。即便他的亵渎之语——被大海的艰辛所激——达到了涉及他的船的地步，那也只是轻轻的，正如一只手可以毫无罪过地以怜爱的姿态搭在一个女人的肩上。
 
 ### XXXVI / 第三十六篇
 
@@ -2472,19 +2470,19 @@ The love that is given to ships is profoundly different from the love men feel f
 I felt its dread for the first time in mid-Atlantic one day, many years ago, when we took off the crew of a Danish brig homeward bound from the West Indies. A thin, silvery mist softened the calm and majestic splendour of light without shadows—seemed to render the sky less remote and the ocean less immense. It was one of the days, when the might of the sea appears indeed lovable, like the nature of a strong man in moments of quiet intimacy. At sunrise we had made out a black speck to the westward, apparently suspended high up in the void behind a stirring, shimmering veil of silvery blue gauze that seemed at times to stir and float in the breeze which fanned us slowly along. The peace of that enchanting forenoon was so profound, so untroubled, that it seemed that every word pronounced loudly on our deck would penetrate to the very heart of that infinite mystery born from the conjunction of water and sky. We did not raise our voices. "A waterlogged derelict, I think, sir," said the second officer quietly, coming down from aloft with the binoculars in their case slung across his shoulders; and our captain, without a word, signed to the helmsman to steer for the black speck. Presently we made out a low, jagged stump sticking up forward—all that remained of her departed masts.
 
 ===Chinese===
-许多年前的一天，我第一次在大西洋中部感受到这种恐惧；当时我们正在救援一艘从西印度群岛返航的丹麦双桅横帆船（brig）的船员。一层薄薄的银色薄雾柔化了那无影的、平静而庄严的光辉——似乎让天空不再那么遥远，让海洋不再那么浩瀚。那是大海的力量显得确实可爱的日子之一，如同一个强壮之人在安静亲密时刻的天性。日出时分，我们辨认出西方有一个黑色的小点，显然悬浮在虚空的高处，背后是一层颤动闪烁的银蓝色薄纱面纱，似乎时而在拂过我们徐徐前行的微风中摇曳飘荡。那个迷人的上午，其宁静如此深邃、如此不受搅扰，仿佛在我们甲板上说出的每一个响亮的字，都会穿透那由水与天结合而生的无尽神秘的核心。我们没有提高嗓门。"我想是一艘进水的废船，长官，"大副平静地说，从高处下来，望远镜连同皮套斜挎在肩上；我们的船长一言不发，向舵手指了指那个黑点。不一会儿，我们辨认出前方伸出一截低矮的、参差不齐的断桩——那是她那已逝的桅杆仅存的遗骸。
+许多年前的一天，我第一次在大西洋中部感受到这种恐惧；当时我们正在救援一艘从西印度群岛返航的丹麦双桅横帆船（brig）的船员。一层薄薄的银色薄雾柔化了那无影的、平静而庄严的光辉——似乎让天空不再那么遥远，让海洋不再那么浩瀚。那是大海的力量显得确实可爱的日子之一，如同一个强壮之人在安静亲密时刻的天性。日出时分，我们辨认出西方有一个黑色的小点，显然悬浮在虚空的高处，背后是一层颤动闪烁的银蓝色薄纱面纱，似乎时而在拂过我们徐徐前行的微风中摇曳飘荡。那个迷人的上午，其宁静如此深邃、如此不受搅扰，仿佛在我们甲板上说出的每一个响亮的字，都会穿透那由水与天结合而生的无尽神秘的核心。我们没有提高嗓门。“我想是一艘进水的废船，长官，”二副平静地说，从高处下来，望远镜连同皮套斜挎在肩上；我们的船长一言不发，向舵手指了指那个黑点。不一会儿，我们辨认出前方伸出一截低矮的、参差不齐的断桩——那是她那已逝的桅杆仅存的遗骸。
 
 ===Original===
 The captain was expatiating in a low conversational tone to the chief mate upon the danger of these derelicts, and upon his dread of coming upon them at night, when suddenly a man forward screamed out, "There's people on board of her, sir! I see them!" in a most extraordinary voice—a voice never heard before in our ship; the amazing voice of a stranger. It gave the signal for a sudden tumult of shouts. The watch below ran up the forecastle head in a body, the cook dashed out of the galley. Everybody saw the poor fellows now. They were there! And all at once our ship, which had the well-earned name of being without a rival for speed in light winds, seemed to us to have lost the power of motion, as if the sea, becoming viscous, had clung to her sides. And yet she moved. Immensity, the inseparable companion of a ship's life, chose that day to breathe upon her as gently as a sleeping child. The clamour of our excitement had died out, and our living ship, famous for never losing steerage way as long as there was air enough to float a feather, stole, without a ripple, silent and white as a ghost, towards her mutilated and wounded sister, come upon at the point of death in the sunlit haze of a calm day at sea.
 
 ===Chinese===
-船长正以低声的谈话口吻向大副详述这些废船的危险，以及他对于在夜间遭遇它们的恐惧，这时突然一个前方的人尖叫起来："船上有活人，长官！我看见他们了！"——用一种前所未闻的、极其异常的声音——一种我们在自己船上从未听过的声音；一个陌生人的惊异之声。它发出了突然爆发的一片喊叫的信号。值班水手们全体跑上船首楼，厨师从厨房里冲了出来。现在所有人都看见了那些可怜的家伙。他们就在那里！突然之间，我们这艘以轻风中无人能及的速度而享有盛名的船，在我们看来似乎失去了行动的能力，仿佛大海变得黏稠，粘附在她两侧。然而她还是在动。浩瀚——船之生命不可分离的伴侣——那天选择像对待一个熟睡的孩子般，温柔地向她呼吸。我们兴奋的喧嚣已经平息，我们这艘活生生的船——以只要有足以托起一根羽毛的空气便永不失舵效而闻名——悄然无波、寂静如幽灵般白色地滑向她那残损受伤的姊妹；那姊妹在一个风平浪静的日子、阳光照耀的薄雾中，被发现时已奄奄一息。
+船长正以低声的谈话口吻向大副详述这些废船的危险，以及他对于在夜间遭遇它们的恐惧，这时突然一个前方的人尖叫起来：“船上有活人，长官！我看见他们了！”——用一种前所未闻的、极其异常的声音——一种我们在自己船上从未听过的声音；一个陌生人的惊异之声。它发出了突然爆发的一片喊叫的信号。休班水手们全体跑上船首楼，厨师从厨房里冲了出来。现在所有人都看见了那些可怜的家伙。他们就在那里！突然之间，我们这艘以轻风中无人能及的速度而享有盛名的船，在我们看来似乎失去了行动的能力，仿佛大海变得黏稠，粘附在她两侧。然而她还是在动。浩瀚——船之生命不可分离的伴侣——那天选择像对待一个熟睡的孩子般，温柔地向她呼吸。我们兴奋的喧嚣已经平息，我们这艘活生生的船——以只要有足以托起一根羽毛的空气便永不失舵效而闻名——悄然无波、寂静如幽灵般白色地滑向她那残损受伤的姊妹；那姊妹在一个风平浪静的日子、阳光照耀的薄雾中，被发现时已奄奄一息。
 
 ===Original===
 With the binoculars glued to his eyes, the captain said in a quavering tone: "They are waving to us with something aft there." He put down the glasses on the skylight brusquely, and began to walk about the poop. "A shirt or a flag," he ejaculated irritably. "Can't make it out… Some damn rag or other!" He took a few more turns on the poop, glancing down over the rail now and then to see how fast we were moving. His nervous footsteps rang sharply in the quiet of the ship, where the other men, all looking the same way, had forgotten themselves in a staring immobility. "This will never do!" he cried out suddenly. "Lower the boats at once! Down with them!"
 
 ===Chinese===
-船长把望远镜紧贴在眼睛上，用颤抖的声音说："他们在船尾那边用什么东西朝我们挥舞。"他粗暴地把望远镜放在天窗上，开始在艉楼上踱步。"一件衬衫，还是一面旗子，"他烦躁地脱口而出。"看不清……管它什么破布！"他在艉楼上又转了几圈，不时低头越过栏杆看看我们航行的速度。他紧张的脚步在船上的寂静中发出清脆的响声，其他人都望着同一个方向，陷入了一种凝视的静止之中，忘却了自身。"这可不行！"他突然喊道。"立刻放下艇去！放下去！"
+船长把望远镜紧贴在眼睛上，用颤抖的声音说：“他们在船尾那边用什么东西朝我们挥舞。”他粗暴地把望远镜放在天窗上，开始在艉楼上踱步。“一件衬衫，还是一面旗子，”他烦躁地脱口而出。“看不清……管它什么破布！”他在艉楼上又转了几圈，不时低头越过栏杆看看我们航行的速度。他紧张的脚步在船上的寂静中发出清脆的响声，其他人都望着同一个方向，陷入了一种凝视的静止之中，忘却了自身。“这可不行！”他突然喊道。“立刻放下艇去！放下去！”
 
 ===Original===
 Before I jumped into mine he took me aside, as being an inexperienced junior, for a word of warning:
@@ -2495,10 +2493,10 @@ It takes many lessons to make a real seaman, and I got my rebuke at once. My exp
 
 ===Chinese===
 在我跳进艇之前，他把我——作为一个缺乏经验的初级船员——拉到一边，叮嘱了一句：
-"你靠上去的时候小心，别让她把你连人带艇拖下去。明白吗？"
-他压低声音说出这番告诫，以免吊艇索边的水手们听见，我感到震惊。"天哪！在这种紧急关头，谁还有功夫去想危险！"我在心里对自己喊道，对这种冷血的谨慎嗤之以鼻。
+“你靠上去的时候小心，别让她把你连人带艇拖下去。明白吗？”
+他压低声音说出这番告诫，以免吊艇索边的水手们听见，我感到震惊。“天哪！在这种紧急关头，谁还有功夫去想危险！”我在心里对自己喊道，对这种冷血的谨慎嗤之以鼻。
 要成为一个真正的水手，需要许多教训，而我立刻就领教了。我那经验丰富的指挥官仿佛仅凭一道审视的目光，便读懂了我天真脸庞上的想法。
-"你去是为了救人，不是让你的艇员白白淹死，"他严厉地在我耳边低吼。但当我们离船时，他俯身喊道："全靠你们胳膊的力量了，伙计们。拼命划啊，为了活命！"
+“你去是为了救人，不是让你的艇员白白淹死，”他严厉地在我耳边低吼。但当我们离船时，他俯身喊道：“全靠你们胳膊的力量了，伙计们。拼命划啊，为了活命！”
 
 ===Original===
 We made a race of it, and I would never have believed that a common boat's crew of a merchantman could keep up so much determined fierceness in the regular swing of their stroke. What our captain had clearly perceived before we left had become plain to all of us since. The issue of our enterprise hung on a hair above that abyss of waters which will not give up its dead till the Day of Judgment. It was a race of two ship's boats matched against Death for a prize of nine men's lives, and Death had a long start. We saw the crew of the brig from afar working at the pumps—still pumping on that wreck, which already had settled so far down that the gentle, low swell, over which our boats rose and fell easily without a check to their speed, welling up almost level with her head-rails, plucked at the ends of broken gear swinging desolately under her naked bowsprit.
@@ -2516,13 +2514,13 @@ We could not, in all conscience, have picked out a better day for our regatta ha
 It had been a weirdly silent rescue—a rescue without a hail, without a single uttered word, without a gesture or a sign, without a conscious exchange of glances. Up to the very last moment those on board stuck to their pumps, which spouted two clear streams of water upon their bare feet. Their brown skin showed through the rents of their shirts; and the two small bunches of half-naked, tattered men went on bowing from the waist to each other in their backbreaking labour, up and down, absorbed, with no time for a glance over the shoulder at the help that was coming to them. As we dashed, unregarded, alongside a voice let out one, only one hoarse howl of command, and then, just as they stood, without caps, with the salt drying grey in the wrinkles and folds of their hairy, haggard faces, blinking stupidly at us their red eyelids, they made a bolt away from the handles, tottering and jostling against each other, and positively flung themselves over upon our very heads. The clatter they made tumbling into the boats had an extraordinarily destructive effect upon the illusion of tragic dignity our self-esteem had thrown over the contests of mankind with the sea. On that exquisite day of gently breathing peace and veiled sunshine perished my romantic love to what men's imagination had proclaimed the most august aspect of Nature. The cynical indifference of the sea to the merits of human suffering and courage, laid bare in this ridiculous, panic-tainted performance extorted from the dire extremity of nine good and honourable seamen, revolted me. I saw the duplicity of the sea's most tender mood. It was so because it could not help itself, but the awed respect of the early days was gone. I felt ready to smile bitterly at its enchanting charm and glare viciously at its furies. In a moment, before we shoved off, I had looked coolly at the life of my choice. Its illusions were gone, but its fascination remained. I had become a seaman at all.
 
 ===Chinese===
-那是一场诡异的寂静救援——没有一声呼喊，没有说出一个字，没有一个手势或示意，没有有意识的目光交流。直到最后一刻，船上的那些人仍坚守在水泵旁，两道清澈的水流喷溅在他们赤裸的脚上。他们褐色的皮肤透过衬衫的裂口显露出来；这两小群半裸的、衣衫褴褛的人继续弯着腰在他们累断腰的劳作中彼此鞠躬——上上下下，全神贯注，没有时间回头看一眼正向他们驶来的救援。当我们不被注意地冲到他们旁边时，一个声音发出了一声——仅仅一声——嘶哑的命令式嚎叫，然后，就在他们站着的地方，没戴帽子，盐霜在他们毛发蓬乱、憔悴的脸上皱纹和褶皱中风干成灰色，他们用发红的眼睑傻傻地眨巴着看我们，他们离开了水泵把手，跌跌撞撞地互相推搡，然后简直就像直接扑到了我们头上。他们跌进艇里时发出的哗啦声，对我们的自尊心投射在人与大海较量上的悲剧尊严的幻象，产生了极具破坏性的影响。在那微风轻拂、阳光朦胧的美妙日子里，我对人类想象力所宣告的自然最庄严面貌的浪漫之爱死去了。大海对人类苦难与勇气之价值的冷嘲般的漠视，在这场从九名善良正直的水手的绝境中逼出来的可笑、充满恐慌的表演中暴露无遗，令我憎恶。我看到了大海最温柔情绪中的虚伪。它如此，是因为它别无选择，但早年那种敬畏的尊重已经消失了。我感到准备好对它迷人的魅力报以苦涩的微笑，对它的暴怒投以恶狠狠的一瞥。片刻之间，在我们离艇之前，我冷冷地审视了我选择的生活。它的幻象已经消失，但它的魅力犹存。我终于成了一个水手。
+那是一场诡异的寂静救援——没有一声呼喊，没有说出一个字，没有一个手势或示意，没有有意识的目光交流。直到最后一刻，船上的那些人仍坚守在水泵旁，两道清澈的水流喷溅在他们赤裸的脚上。他们褐色的皮肤透过衬衫的裂口显露出来；这两小群半裸的、衣衫褴褛的人继续弯着腰在他们累断腰的劳作中彼此鞠躬——上上下下，全神贯注，没有时间回头看一眼正向他们驶来的救援。当我们不被注意地冲到他们旁边时，一个声音发出了一声——仅仅一声——嘶哑的命令式嚎叫，然后，就在他们站着的地方，没戴帽子，盐霜在他们毛发蓬乱、憔悴的脸上皱纹和褶皱中风干成灰色，他们用发红的眼睑傻傻地眨巴着看我们，他们离开了水泵把手，跌跌撞撞地互相推搡，然后简直就像直接扑到了我们头上。他们跌进艇里时发出的哗啦声，对我们的自尊心投射在人与大海较量上的悲剧尊严的幻象，产生了极具破坏性的影响。在那微风轻拂、阳光朦胧的美妙日子里，我对人类想象力所宣告的自然最庄严面貌的浪漫之爱死去了。大海对人类苦难与勇气之价值的冷嘲般的漠视，在这场从九名善良正直的水手的绝境中逼出来的可笑、充满恐慌的表演中暴露无遗，令我憎恶。我看到了大海最温柔情绪中的虚伪。它如此，是因为它别无选择，但早年那种敬畏的尊重已经消失了。我感到准备好对它迷人的魅力报以苦涩的微笑，对它的暴怒投以恶狠狠的一瞥。片刻之间，在我们推离沉船之前，我冷冷地审视了我选择的生活。它的幻象已经消失，但它的魅力犹存。我终于成了一个水手。
 
 ===Original===
 We pulled hard for a quarter of an hour, then laid on our oars waiting for our ship. She was coming down on us with swelling sails, looking delicately tall and exquisitely noble through the mist. The captain of the brig, who sat in the stern sheets by my side with his face in his hands, raised his head and began to speak with a sort of sombre volubility. They had lost their masts and sprung a leak in a hurricane; drifted for weeks, always at the pumps, met more bad weather; the ships they sighted failed to make them out, the leak gained upon them slowly, and the seas had left them nothing to make a raft of. It was very hard to see ship after ship pass by at a distance, "as if everybody had agreed that we must be left to drown," he added. But they went on trying to keep the brig afloat as long as possible, and working the pumps constantly on insufficient food, mostly raw, till "yesterday evening," he continued monotonously, "just as the sun went down, the men's hearts broke."
 
 ===Chinese===
-我们奋力划了十五分钟，然后停桨等待我们的船。她张着鼓起的帆向我们驶来，在薄雾中显得修长精致、高贵绝伦。那艘双桅横帆船的船长坐在我旁边的艉座板上，双手捂着脸，抬起头来，以一种阴郁的流利开始讲述。他们在一场飓风中失去了桅杆，船身漏水；漂流了数周，一直守在水泵旁，又遭遇了更恶劣的天气；他们望见的船只没有发现他们，漏水慢慢地加剧，大海没有给他们留下任何可以制作木筏的东西。看着一艘又一艘船从远处驶过，"仿佛所有人都商定好了，要把我们丢下淹死，"他补充道。但他们继续尽力让双桅横帆船尽可能久地漂浮，在不足的——大多是生的——食物供给下不停地操作水泵，直到"昨天傍晚，"他单调地继续说，"就在太阳落山的时候，水手们的心碎了。"
+我们奋力划了十五分钟，然后停桨等待我们的船。她张着鼓起的帆向我们驶来，在薄雾中显得修长精致、高贵绝伦。那艘双桅横帆船的船长坐在我旁边的艉座板上，双手捂着脸，抬起头来，以一种阴郁的流利开始讲述。他们在一场飓风中失去了桅杆，船身漏水；漂流了数周，一直守在水泵旁，又遭遇了更恶劣的天气；他们望见的船只没有发现他们，漏水慢慢地加剧，大海没有给他们留下任何可以制作木筏的东西。看着一艘又一艘船从远处驶过，“仿佛所有人都商定好了，要把我们丢下淹死，”他补充道。但他们继续尽力让双桅横帆船尽可能久地漂浮，在不足的——大多是生的——食物供给下不停地操作水泵，直到“昨天傍晚，”他单调地继续说，“就在太阳落山的时候，水手们的心碎了。”
 
 ===Original===
 He made an almost imperceptible pause here, and went on again with exactly the same intonation:
@@ -2530,13 +2528,13 @@ He made an almost imperceptible pause here, and went on again with exactly the s
 
 ===Chinese===
 他在这里做了一个几乎无法察觉的停顿，然后以完全相同的语调继续说下去：
-"他们告诉我这艘双桅横帆船救不了了，他们觉得自己已经为自己做了够多的事了。对此我什么也没说。这是事实。这不是兵变。我对他们无话可说。他们整个晚上都躺在船尾，像死人一样一动不动。我没有躺下。我保持着瞭望。当第一道光出现时，我立刻看见了你们的船。我等待更多的光亮；我脸上的微风开始减弱。然后我尽可能大声地喊：'看那艘船！'但只有两个人非常缓慢地站起来，走到我身边。起初只有我们三个孤独地站着，站了很长时间，看着你们向我们驶来，感觉风几乎要停成无风；但后来其他人也一个接一个地站起来，渐渐地，我所有的船员都站在我身后了。我转身对他们说，他们可以看到那艘船正朝我们这边来，但在这微风中，她可能终究来得太迟了，除非我们开始努力让双桅横帆船尽可能久地漂浮，给你们争取时间来救我们所有人。我那样对他们说了，然后我下令到水泵边去。"
+“他们告诉我这艘双桅横帆船救不了了，他们觉得自己已经为自己做了够多的事了。对此我什么也没说。这是事实。这不是兵变。我对他们无话可说。他们整个晚上都躺在船尾，像死人一样一动不动。我没有躺下。我保持着瞭望。当第一道光出现时，我立刻看见了你们的船。我等待更多的光亮；我脸上的微风开始减弱。然后我尽可能大声地喊：‘看那艘船！’但只有两个人非常缓慢地站起来，走到我身边。起初只有我们三个孤独地站着，站了很长时间，看着你们向我们驶来，感觉风几乎要停成无风；但后来其他人也一个接一个地站起来，渐渐地，我所有的船员都站在我身后了。我转身对他们说，他们可以看到那艘船正朝我们这边来，但在这微风中，她可能终究来得太迟了，除非我们开始努力让双桅横帆船尽可能久地漂浮，给你们争取时间来救我们所有人。我那样对他们说了，然后我下令到水泵边去。”
 
 ===Original===
 He gave the command, and gave the example, too, by going himself to the handles, but it seems that these men did actually hang back for a moment, looking at each other dubiously before they followed him. "He! he! he!" He broke out into a most unexpected, imbecile, pathetic, nervous little giggle. "Their hearts were broken so! They had been played with too long," he explained, apologetically, lowering his eyes, and became silent.
 
 ===Chinese===
-他下了命令，也给出了榜样——亲自走到水泵把手前——但这些人似乎确实犹豫了片刻，彼此怀疑地看了看，才跟上他。"嘿！嘿！嘿！"他突然发出一阵极其出人意料的、低能的、可怜的、神经质的小声窃笑。"他们的心就是这样碎的！他们被捉弄得太久了，"他抱歉地解释道，垂下眼睛，沉默了。
+他下了命令，也给出了榜样——亲自走到水泵把手前——但这些人似乎确实犹豫了片刻，彼此怀疑地看了看，才跟上他。“嘿！嘿！嘿！”他突然发出一阵极其出人意料的、低能的、可怜的、神经质的小声窃笑。“他们的心就是这样碎的！他们被捉弄得太久了，”他抱歉地解释道，垂下眼睛，沉默了。
 
 ===Original===
 Twenty-five years is a long time—a quarter of a century is a dim and distant past; but to this day I remember the dark-brown feet, hands, and faces of two of these men whose hearts had been broken by the sea. They were lying very still on their sides on the bottom boards between the thwarts, curled up like dogs. My boat's crew, leaning over the looms of their oars, stared and listened as if at the play. The master of the brig looked up suddenly to ask me what day it was.
@@ -2558,7 +2556,7 @@ Neither angry, nor playful, nor smiling, it enveloped our distant ship growing b
 He was steadying himself on my shoulder with a strong grip, while his other arm, flung up rigidly, pointed a denunciatory finger at the immense tranquillity of the ocean. After his first exclamation, which stopped the swing of our oars, he made no sound, but his whole attitude seemed to cry out an indignant "Behold!"… I could not imagine what vision of evil had come to him. I was startled, and the amazing energy of his immobilized gesture made my heart beat faster with the anticipation of something monstrous and unsuspected. The stillness around us became crushing.
 
 ===Chinese===
-他用一只手紧紧抓住我的肩膀以稳住自己，另一只手臂僵直地举起，用一根控诉般的手指指向大海广袤的宁静。在他那止住了我们划桨节奏的第一声惊呼之后，他没有再发出声音，但他整个姿态似乎在喊出一声愤慨的"看哪！"……我无法想象他眼前出现了什么恐怖的景象。我吃了一惊，他那僵定手势中惊人的能量让我的心跳加速，预感到某种巨大而未料之事。我们周围的寂静变得令人窒息。
+他用一只手紧紧抓住我的肩膀以稳住自己，另一只手臂僵直地举起，用一根控诉般的手指指向大海广袤的宁静。在他那止住了我们划桨节奏的第一声惊呼之后，他没有再发出声音，但他整个姿态似乎在喊出一声愤慨的“看哪！”……我无法想象他眼前出现了什么恐怖的景象。我吃了一惊，他那僵定手势中惊人的能量让我的心跳加速，预感到某种巨大而未料之事。我们周围的寂静变得令人窒息。
 
 ===Original===
 For a moment the succession of silky undulations ran on innocently. I saw each of them swell up the misty line of the horizon, far, far away beyond the derelict brig, and the next moment, with a slight friendly toss of our boat, it had passed under us and was gone. The lulling cadence of the rise and fall, the invariable gentleness of this irresistible force, the great charm of the deep waters, warmed my breast deliciously, like the subtle poison of a love-potion. But all this lasted only a few soothing seconds before I jumped up too, making the boat roll like the veriest landlubber.
@@ -2576,19 +2574,19 @@ Something startling, mysterious, hastily confused, was taking place. I watched i
 "Gone!" ejaculated from the depths of his chest my bowman in a final tone. He spat in his hands, and took a better grip on his oar. The captain of the brig lowered his rigid arm slowly, and looked at our faces in a solemnly conscious silence, which called upon us to share in his simple-minded, marvelling awe. All at once he sat down by my side, and leaned forward earnestly at my boat's crew, who, swinging together in a long, easy stroke, keep their eyes fixed upon him faithfully.
 
 ===Chinese===
-"沉了！"我的艇首桨手从胸腔深处以终结的语气喊了一声。他往手掌上吐了口唾沫，更紧地握住了桨。双桅横帆船的船长缓缓放下他那僵直的手臂，在庄严而自觉的沉默中注视着我们的脸庞，那沉默要求我们分享他那单纯的、惊愕的敬畏。突然间，他在我身边坐下，向前倾身，诚恳地看着我的艇员们；他们以整齐的长划共同荡桨，忠实地将目光锁定在他身上。
+“沉了！”我的艇首桨手从胸腔深处以终结的语气喊了一声。他往手掌上吐了口唾沫，更紧地握住了桨。双桅横帆船的船长缓缓放下他那僵直的手臂，在庄严而自觉的沉默中注视着我们的脸庞，那沉默要求我们分享他那单纯的、惊愕的敬畏。突然间，他在我身边坐下，向前倾身，诚恳地看着我的艇员们；他们以整齐的长划共同荡桨，忠实地将目光锁定在他身上。
 
 ===Original===
 "No ship could have done so well," he addressed them firmly, after a moment of strained silence, during which he seemed with trembling lips to seek for words fit to bear such high testimony. "She was small, but she was good. I had no anxiety. She was strong. Last voyage I had my wife and two children in her. No other ship could have stood so long the weather she had to live through for days and days before we got dismasted a fortnight ago. She was fairly worn out, and that's all. You may believe me. She lasted under us for days and days, but she could not last forever. It was long enough. I am glad it is over. No better ship was ever left to sink at sea on such a day as this."
 
 ===Chinese===
-"没有船能做得比她更好了，"他在一阵紧张的沉默后坚定地对他们说，在那沉默中，他似乎用颤抖的嘴唇寻找着足以承载如此崇高证词的言辞。"她很小，但她很好。我曾毫不担忧。她很结实。上一趟航程，我带着我的妻子和两个孩子在她上面。没有别的船能像她那样经受住我们必须承受的那么多天的恶劣天气——直到两周前我们失去桅杆。她只是彻底磨损了，仅此而已。你们可以相信我。她在我们身下撑了又撑，但不可能永远撑下去。够久了。我很高兴这一切结束了。在这样一个日子里，没有比她更好的船被留在海上沉没了。"
+“没有船能做得比她更好了，”他在一阵紧张的沉默后坚定地对他们说，在那沉默中，他似乎用颤抖的嘴唇寻找着足以承载如此崇高证词的言辞。“她很小，但她很好。我曾毫不担忧。她很结实。上一趟航程，我带着我的妻子和两个孩子在她上面。没有别的船能像她那样经受住我们必须承受的那么多天的恶劣天气——直到两周前我们失去桅杆。她只是彻底磨损了，仅此而已。你们可以相信我。她在我们身下撑了又撑，但不可能永远撑下去。够久了。我很高兴这一切结束了。在这样一个日子里，没有比她更好的船被留在海上沉没了。”
 
 ===Original===
 He was competent to pronounce the funereal oration of a ship, this son of ancient sea-folk, whose national existence, so little stained by the excesses of manly virtues, had demanded nothing but the merest foothold from the earth. By the merits of his sea-wise forefathers and by the artlessness of his heart, he was made fit to deliver this excellent discourse. There was nothing wanting in its orderly arrangement—neither piety nor faith, nor the tribute of praise due to the worthy dead, with the edifying recital of their achievement. She had lived, he had loved her; she had suffered, and he was glad she was at rest. It was an excellent discourse. And it was orthodox, too, in its fidelity to the cardinal article of a seaman's faith, of which it was a single-minded confession. "Ships are all right." They are. They who live with the sea have got to hold by that creed first and last; and it came to me, as I glanced at him sideways, that some men were not altogether unworthy in honour and conscience to pronounce the funereal eulogium of a ship's constancy in life and death.
 
 ===Chinese===
-这个古老海洋民族的后裔——其民族生存极少被男子汉美德的过度行为所玷污，从大地那里所要求的不过是最微小的立足之处——完全有能力为一艘船宣读葬礼悼词。凭借他那通晓海洋的先祖的功德，以及他那质朴心灵的纯真，他适于发表这篇精彩的演说。在其有序的安排中，什么都不缺——既有虔诚，也有信仰，还有对可敬死者的应有赞颂，以及对其成就的令人感奋的叙述。她曾存活过，他曾爱过她；她曾受苦，而他欣慰于她的安息。这是一篇精彩的演说。而且它也是正统的，因为它忠于水手信仰的核心信条——这演说便是对其真诚的告白。"船是靠得住的。"它们确实靠得住。那些与大海为生的人，必须自始至终恪守这一信条；当我侧目看他时，我想到，有些人——以荣誉和良知而言——并非全然不配宣读对一艘船在生与死中之忠诚的葬礼颂词。
+这个古老海洋民族的后裔——其民族生存极少被男子汉美德的过度行为所玷污，从大地那里所要求的不过是最微小的立足之处——完全有能力为一艘船宣读葬礼悼词。凭借他那通晓海洋的先祖的功德，以及他那质朴心灵的纯真，他适于发表这篇精彩的演说。在其有序的安排中，什么都不缺——既有虔诚，也有信仰，还有对可敬死者的应有赞颂，以及对其成就的令人感奋的叙述。她曾存活过，他曾爱过她；她曾受苦，而他欣慰于她的安息。这是一篇精彩的演说。而且它也是正统的，因为它忠于水手信仰的核心信条——这演说便是对其真诚的告白。“船都没问题。”它们确实没问题。那些与大海为生的人，必须自始至终恪守这一信条；当我侧目看他时，我想到，有些人——以荣誉和良知而言——并非全然不配宣读对一艘船在生与死中之忠诚的葬礼颂词。
 
 ===Original===
 After this, sitting by my side with his loosely-clasped hands hanging between his knees, he uttered no word, made no movement till the shadow of our ship's sails fell on the boat, when, at the loud cheer greeting the return of the victors with their prize, he lifted up his troubled face with a faint smile of pathetic indulgence. This smile of the worthy descendant of the most ancient sea-folk whose audacity and hardihood had left no trace of greatness and glory upon the waters, completed the cycle of my initiation. There was an infinite depth of hereditary wisdom in its pitying sadness. It made the hearty bursts of cheering sound like a childish noise of triumph. Our crew shouted with immense confidence—honest souls! As if anybody could ever make sure of having prevailed against the sea, which has betrayed so many ships of great "name," so many proud men, so many towering ambitions of fame, power, wealth, greatness!
@@ -2603,8 +2601,8 @@ Sarcasm was "his way," and the most that can be said for it is that it was natur
 
 ===Chinese===
 当我把艇划到吊艇索下方时，我的船长兴高采烈地俯身趴在栏杆上，将他那发红而多斑点的胳膊肘张开，从他那愤世嫉俗的哲学家般的胡须深处向我讽刺地喊道：
-"所以你到底还是把艇划回来了，是吗？"
-讽刺是"他的风格"，对其最好的评价不过是：这是自然的。这并未使它变得可爱。但遵从指挥官的作风，是得体而明智的。"是的。我把艇好好地带回来了，长官，"我回答。这个好人相信了我。他看不出我身上最近经历入门仪式留下的印记。然而，我已不再是当初划走那艘艇时的那个毛头小子了——当时一心想与死亡赛跑，赌注是九条人命。
+“所以你到底还是把艇划回来了，是吗？”
+讽刺是“他的风格”，对其最好的评价不过是：这是自然的。这并未使它变得可爱。但遵从指挥官的作风，是得体而明智的。“是的。我把艇好好地带回来了，长官，”我回答。这个好人相信了我。他看不出我身上最近经历入门仪式留下的印记。然而，我已不再是当初划走那艘艇时的那个毛头小子了——当时一心想与死亡赛跑，赌注是九条人命。
 
 ===Original===
 Already I looked with other eyes upon the sea. I knew it capable of betraying the generous ardour of youth as implacably as, indifferent to evil and good, it would have betrayed the basest greed or the noblest heroism. My conception of its magnanimous greatness was gone. And I looked upon the true sea—the sea that plays with men till their hearts are broken, and wears stout ships to death. Nothing can touch the brooding bitterness of its heart. Open to all and faithful to none, it exercises its fascination for the undoing of the best. To love it is not well. It knows no bond of plighted troth, no fidelity to misfortune, to long companionship, to long devotion. The promise it holds out perpetually is very great; but the only secret of its possession is strength, strength—the jealous, sleepless strength of a man guarding a coveted treasure within his gates.
@@ -2620,7 +2618,7 @@ Already I looked with other eyes upon the sea. I knew it capable of betraying th
 The cradle of oversea traffic and of the art of naval combats, the Mediterranean, apart from all the associations of adventure and glory, the common heritage of all mankind, makes a tender appeal to a seaman. It has sheltered the infancy of his craft. He looks upon it as a man may look at a vast nursery in an old, old mansion where innumerable generations of his own people have learned to walk. I say his own people because, in a sense, all sailors belong to one family: all are descended from that adventurous and shaggy ancestor who, bestriding a shapeless log and paddling with a crooked branch, accomplished the first coasting-trip in a sheltered bay ringing with the admiring howls of his tribe. It is a matter of regret that all those brothers in craft and feeling, whose generations have learned to walk a ship's deck in that nursery, have been also more than once fiercely engaged in cutting each other's throats there. But life, apparently, has such exigencies. Without human propensity to murder and other sorts of unrighteousness there would have been no historical heroism. It is a consoling reflection.
 
 ===Chinese===
-地中海——远洋贸易与海战艺术的摇篮，冒险与荣耀的共同遗产、全人类的共有之物——除了这一切联想之外，它还向水手发出温柔的呼唤。它庇护过他这门行当的幼年。他注视它，如同注视一座古老宅邸中广袤的育儿室，无数代他自己的族人曾在那里学会行走。我说"他自己的族人"，因为在某种意义上，所有水手同属一家：他们都源于那位毛发蓬乱的冒险祖先——他骑跨一段不成形的圆木，以一根弯曲的树枝作桨，在一片受庇护的海湾中完成了第一次沿岸航行，耳边回荡着部落中仰慕的嚎叫。令人遗憾的是，所有那些在行当与情感上同为兄弟的人——他们的世代在那间育儿室里学会在船甲板上行走——在那里也曾不止一次凶猛地互相割喉。但生活显然有这种苛求。若无人类嗜杀及种种不义的倾向，便不会有历史上的英雄壮举。这是一个令人宽慰的反思。
+地中海——远洋贸易与海战艺术的摇篮，冒险与荣耀的共同遗产、全人类的共有之物——除了这一切联想之外，它还向水手发出温柔的呼唤。它庇护过他这门行当的幼年。他注视它，如同注视一座古老宅邸中广袤的育儿室，无数代他自己的族人曾在那里学会行走。我说“他自己的族人”，因为在某种意义上，所有水手同属一家：他们都源于那位毛发蓬乱的冒险祖先——他骑跨一段不成形的圆木，以一根弯曲的树枝作桨，在一片受庇护的海湾中完成了第一次沿岸航行，耳边回荡着部落中仰慕的嚎叫。令人遗憾的是，所有那些在行当与情感上同为兄弟的人——他们的世代在那间育儿室里学会在船甲板上行走——在那里也曾不止一次凶猛地互相割喉。但生活显然有这种苛求。若无人类嗜杀及种种不义的倾向，便不会有历史上的英雄壮举。这是一个令人宽慰的反思。
 
 ===Original===
 And then, if one examines impartially the deeds of violence, they appear of but small consequence. From Salamis to Actium, through Lepanto and the Nile to the naval massacre of Navarino, not to mention other armed encounters of lesser interest, all the blood heroically spilt into the Mediterranean has not stained with a single trail of purple the deep azure of its classic waters.
@@ -2650,7 +2648,7 @@ The whole question of improved armaments has been approached by the governments 
 A frugal mind cannot defend itself from considerable bitterness when reflecting that at the Battle of Actium (which was fought for no less a stake than the dominion of the world) the fleet of Octavianus Caesar and the fleet of Antonius, including the Egyptian division and Cleopatra's galley with purple sails, probably cost less than two modern battleships, or, as the modern naval book-jargon has it, two capital units. But no amount of lubberly book-jargon can disguise a fact well calculated to afflict the soul of every sound economist. It is not likely that the Mediterranean will ever behold a battle with a greater issue; but when the time comes for another historical fight its bottom will be enriched as never before by a quantity of jagged scrap-iron, paid for at pretty nearly its weight of gold by the deluded populations inhabiting the isles and continents of this planet.
 
 ===Chinese===
-一个俭省的人在反思时无法不感到相当的苦涩：在阿克提乌姆之战中（那场战役的赌注不亚于世界霸权），屋大维（Octavianus Caesar）的舰队与安东尼（Antonius）的舰队——包括埃及分舰队和克利奥帕特拉（Cleopatra）那紫帆 galley——的总造价大概还不及两艘现代战列舰，或者说用现代海军书本术语来说，两艘主力舰。但无论多么笨拙的书本术语，都无法掩盖一个令每一位健全经济学家灵魂痛苦的事实。地中海不太可能再目睹一场结果更为重大的战役了；但当又一场历史性战斗到来时，它的海底将比以往任何时候都更丰富地堆满锯齿状的废铁——由这颗星球上岛屿和大陆上受骗的民众以近乎等重的黄金代价购得。
+一个俭省的人在反思时无法不感到相当的苦涩：在阿克提乌姆之战中（那场战役的赌注不亚于世界霸权），屋大维（Octavianus Caesar）的舰队与安东尼（Antonius）的舰队——包括埃及分舰队和克利奥帕特拉（Cleopatra）那紫帆单层桨战船（galley）——的总造价大概还不及两艘现代战列舰，或者说用现代海军书本术语来说，两艘主力舰。但无论多么笨拙的书本术语，都无法掩盖一个令每一位健全经济学家灵魂痛苦的事实。地中海不太可能再目睹一场结果更为重大的战役了；但当又一场历史性战斗到来时，它的海底将比以往任何时候都更丰富地堆满锯齿状的废铁——由这颗星球上岛屿和大陆上受骗的民众以近乎等重的黄金代价购得。
 
 ### XXXVIII / 第三十八篇
 
@@ -2696,7 +2694,7 @@ We—or, rather, they, for I had hardly had two glimpses of salt water in my lif
 The thing (I will not call her a ship twice in the same half-hour) leaked. She leaked fully, generously, overflowingly, all over—like a basket. I took an enthusiastic part in the excitement caused by that last infirmity of noble ships, without concerning myself much with the why or the wherefore. The surmise of my maturer years is that, bored by her interminable life, the venerable antiquity was simply yawning with ennui at every seam. But at the time I did not know; I knew generally very little, and least of all what I was doing in that galère.
 
 ===Chinese===
-那玩意儿——我不会在同一个半小时里叫它两次"船"——漏水。她漏得很彻底、很慷慨、很汹涌，到处都漏——像一只篮子。我热情洋溢地参与了由高贵船只这最后的痼疾所引起的骚动，并不太关心缘由。以我后来更成熟的推测来看，大概是那条老古董厌倦了她漫长的一生，在每一道接缝处打着无聊的哈欠。但当时我什么都不知道；我总体上知之甚少，尤其不知道自己在那条破船（galère）上干什么。
+那玩意儿——我不会在同一个半小时里叫它两次“船”——漏水。她漏得很彻底、很慷慨、很汹涌，到处都漏——像一只篮子。我热情洋溢地参与了由高贵船只这最后的痼疾所引起的骚动，并不太关心缘由。以我后来更成熟的推测来看，大概是那条老古董厌倦了她漫长的一生，在每一道接缝处打着无聊的哈欠。但当时我什么都不知道；我总体上知之甚少，尤其不知道自己在那条破船（galère）上干什么。
 
 ===Original===
 I remember that, exactly as in the comedy of Molière, my uncle asked the precise question in the very words—not of my confidential valet, however, but across great distances of land, in a letter whose mocking but indulgent turn ill concealed his almost paternal anxiety. I fancy I tried to convey to him my (utterly unfounded) impression that the West Indies awaited my coming. I had to go there. It was a sort of mystic conviction—something in the nature of a call. But it was difficult to state intelligibly the grounds of this belief to that man of rigorous logic, if of infinite charity.
@@ -2746,13 +2744,13 @@ She who was my cradle in those years had been built on the River of Savona by a 
 ===Chinese===
 如果地中海——所有航海者那令人敬畏（有时脾气坏得可怕）的乳母——注定要摇晃我的青春，那么为这摇篮提供必要的襁褓，命运便将它交给了最随意的一群不靠谱的年轻人（尽管他们个个比我年长），这些人仿佛被普罗旺斯的阳光灌醉了，以巴尔扎克（Balzac）《十三人故事》（*Histoire des Treize*）为范本，掺着几分披风与剑（*de cape et d'épée*）的浪漫，挥霍着生活，轻浮而快活。
 
-那些年里充当我摇篮的那条船，由一位著名的造船匠在萨沃纳河（River of Savona）上建造，由另一位好心人在科西嘉装配索具，证件上登记为一艘六十吨的"塔尔塔纳帆船"（tartane）。实际上，她是一艘地道的巴朗瑟勒帆船（balancelle），两根短桅前倾，两根弯曲的横桁各与船体等长；一个真正的拉丁之湖的孩子，两面巨大的帆展开来像海鸟纤细身躯上尖尖的翅膀，而她自己——像一只鸟——与其说在航行，不如说在海面上掠过。
+那些年里充当我摇篮的那条船，由一位著名的造船匠在萨沃纳河（River of Savona）上建造，由另一位好心人在科西嘉装配索具，证件上登记为一艘六十吨的“塔尔塔纳帆船”（tartane）。实际上，她是一艘地道的巴朗瑟勒帆船（balancelle），两根短桅前倾，两根弯曲的横桁各与船体等长；一个真正的拉丁之湖的孩子，两面巨大的帆展开来像海鸟纤细身躯上尖尖的翅膀，而她自己——像一只鸟——与其说在航行，不如说在海面上掠过。
 
 ===Original===
 Her name was the *Tremolino*. How is this to be translated? The *Quiverer*? What a name to give the pluckiest little craft that ever dipped her sides in angry foam! I had felt her, it is true, trembling for nights and days together under my feet, but it was with the high-strung tenseness of her faithful courage. In her short, but brilliant, career she has taught me nothing, but she has given me everything. I owe to her the awakened love for the sea that, with the quivering of her swift little body and the humming of the wind under the foot of her lateen sails, stole into my heart with a sort of gentle violence, and brought my imagination under its despotic sway. The *Tremolino*! To this day I cannot utter or even write that name without a strange tightening of the breast and the gasp of mingled delight and dread of one's first passionate experience.
 
 ===Chinese===
-她的名字叫*特雷莫利诺号*（*Tremolino*）。这个名字该怎么译？*颤动号*（*The Quiverer*）？把这样的名字赐给一条曾在怒涛的白色泡沫中侧身破浪的最勇敢的小船，未免太不像话了！诚然，我感受过她在我的脚下日日夜夜地颤抖，但那是她忠实勇气的紧绷与亢奋。在她短暂而辉煌的生涯中，她没有教给我什么，却给了我一切。我对大海被唤醒的热爱，正是拜她所赐——伴随着她那灵巧小船身的震颤和拉丁帆脚下风的嗡鸣，这热爱以一种温柔的暴力潜入了我的心房，将我的想象力置于它专横的统治之下。*特雷莫利诺号*！直到今天，每当我念出或写下这个名字，胸口总会涌起一种奇异的紧缩感，夹杂着初次激情体验的欣喜与畏惧，令人屏息。
+她的名字叫特雷莫利诺号（*Tremolino*）。这个名字该怎么译？颤动号（*The Quiverer*）？把这样的名字赐给一条曾在怒涛的白色泡沫中侧身破浪的最勇敢的小船，未免太不像话了！诚然，我感受过她在我的脚下日日夜夜地颤抖，但那是她忠实勇气的紧绷与亢奋。在她短暂而辉煌的生涯中，她没有教给我什么，却给了我一切。我对大海被唤醒的热爱，正是拜她所赐——伴随着她那灵巧小船身的震颤和拉丁帆脚下风的嗡鸣，这热爱以一种温柔的暴力潜入了我的心房，将我的想象力置于它专横的统治之下。特雷莫利诺号！直到今天，每当我念出或写下这个名字，胸口总会涌起一种奇异的紧缩感，夹杂着初次激情体验的欣喜与畏惧，令人屏息。
 
 ### XLI / 第四十一篇
 
@@ -2812,13 +2810,13 @@ It was not *Tremolino*'s fault that the syndicate depended so much on the wit an
 Whether Don Carlos was one of the "old friends," too, it's hard to say. More unlikely things have been heard of in smoking-rooms. All I know is that one evening, entering incautiously the salon of the little house just after the news of a considerable Carlist success had reached the faithful, I was seized round the neck and waist and whirled recklessly three times round the room, to the crash of upsetting furniture and the humming of a valse tune in a warm contralto voice.
 
 ===Chinese===
-唐·卡洛斯（Don Carlos）是否也是"老朋友"之一，这很难说。在吸烟室里听到过更不可思议的事。我所知道的只是，一天晚上，就在卡利斯特（Carlist）取得重大胜利的消息传到忠臣们耳中之后，我不小心走进了那幢小房子的客厅，便被搂住脖子和腰，鲁莽地在房间里旋转了三圈，伴随着家具翻倒的碰撞声和一个温暖的女中音哼唱的华尔兹旋律。
+唐·卡洛斯（Don Carlos）是否也是“老朋友”之一，这很难说。在吸烟室里听到过更不可思议的事。我所知道的只是，一天晚上，就在卡尔派（Carlist）取得重大胜利的消息传到忠臣们耳中之后，我不小心走进了那幢小房子的客厅，便被搂住脖子和腰，鲁莽地在房间里旋转了三圈，伴随着家具翻倒的碰撞声和一个温暖的女中音哼唱的华尔兹旋律。
 
 ===Original===
 When released from the dizzy embrace, I sat down on the carpet—suddenly, without affectation. In this unpretentious attitude I became aware that J. M. K. B. had followed me into the room, elegant, fatal, correct and severe in a white tie and large shirtfront. In answer to his politely sinister, prolonged glance of inquiry, I overheard Doña Rita murmuring, with some confusion and annoyance, "*Vous êtes bête mon cher. Voyons! Ça n'a aucune conséquence.*" Well content in this case to be of no particular consequence, I had already about me the elements of some worldly sense.
 
 ===Chinese===
-从那令人眩晕的拥抱中解脱出来后，我一屁股坐在了地毯上——突然的，毫不做作。在这不事张扬的姿态中，我意识到J. M. K. B.跟着我进了房间，他优雅、致命、得体而严肃，系着白领结，穿着大衬胸。为了回应他那礼貌而不祥的、探究的凝视，我无意中听见丽塔夫人带着几分困惑和烦恼喃喃道："*Vous êtes bête mon cher. Voyons! Ça n'a aucune conséquence.*（你真傻，亲爱的。瞧！这毫无关系。）"我很高兴在这种情况下自己确实无关紧要，我身上已有些许世故的端倪。
+从那令人眩晕的拥抱中解脱出来后，我一屁股坐在了地毯上——突然的，毫不做作。在这不事张扬的姿态中，我意识到J. M. K. B.跟着我进了房间，他优雅、致命、得体而严肃，系着白领结，穿着大衬胸。为了回应他那礼貌而不祥的、探究的凝视，我无意中听见丽塔夫人带着几分困惑和烦恼喃喃道：“*Vous êtes bête mon cher. Voyons! Ça n'a aucune conséquence.*（你真傻，亲爱的。瞧！这毫无关系。）”我很高兴在这种情况下自己确实无关紧要，我身上已有些许世故的端倪。
 
 ===Original===
 Rearranging my collar, which, truth to say, ought to have been a round one above a short jacket, but was not, I observed felicitously that I had come to say goodbye, being ready to go off to sea that very night with the *Tremolino*. Our hostess, slightly panting yet, and just a shade dishevelled, turned tartly upon J. M. K. B., desiring to know when *he* would be ready to go off by the *Tremolino*, or in any other way, in order to join the royal headquarters. Did he intend, she asked ironically, to wait for the very eve of the entry into Madrid? Thus by a judicious exercise of tact and asperity we reestablished the atmospheric equilibrium of the room long before I left them a little before midnight, now tenderly reconciled, to walk down to the harbour and hail the *Tremolino* by the usual soft whistle from the edge of the quay. It was our signal, invariably heard by the ever-watchful Dominic, the padrone.
@@ -2830,7 +2828,7 @@ Rearranging my collar, which, truth to say, ought to have been a round one above
 He would raise a lantern silently to light my steps along the narrow, springy plank of our primitive gangway. "And so we are going off," he would murmur directly my foot touched the deck. I was the harbinger of sudden departures, but there was nothing in the world sudden enough to take Dominic unawares. His thick black moustaches, curled every morning with hot tongs by the barber at the corner of the quay, seemed to hide a perpetual smile. But nobody, I believe, had ever seen the true shape of his lips. From the slow, imperturbable gravity of that broad-chested man you would think he had never smiled in his life. In his eyes lurked a look of perfectly remorseless irony, as though he had been provided with an extremely experienced soul; and the slightest distension of his nostrils would give to his bronzed face a look of extraordinary boldness. This was the only play of feature of which he seemed capable, being a Southerner of a concentrated, deliberate type. His ebony hair curled slightly on the temples. He may have been forty years old, and he was a great voyager on the inland sea.
 
 ===Chinese===
-他会默默地举起一盏灯笼，照亮我沿着我们原始舷梯那狭窄而有弹性的跳板行走的脚步。"所以我们要出发了，"我的脚一踏上甲板，他便会低声说。我是突然启程的先兆，但世上没有任何事突然得能让多米尼克措手不及。他那浓密的黑色髭须——每天早上由码头拐角的理发师用热钳卷过——似乎隐藏着一种永恒的微笑。但我相信，没有人见过他嘴唇的真实形状。从这个宽胸男人缓慢、镇定的庄重，你会以为他这辈子从未笑过。他的眼中潜伏着一种完全无情的讽刺神情，仿佛他被赋予了一个极其老练的灵魂；而他鼻翼最轻微的翕动，便会让他那古铜色的脸庞显出非凡的勇猛。这是他似乎唯一能表现的面部活动，他是一个沉着、审慎类型的南方人。他乌黑的头发在太阳穴处微微卷曲。他大约四十岁，是内海上的伟大航行者。
+他会默默地举起一盏灯笼，照亮我沿着我们原始舷梯那狭窄而有弹性的跳板行走的脚步。“所以我们要出发了，”我的脚一踏上甲板，他便会低声说。我是突然启程的先兆，但世上没有任何事突然得能让多米尼克措手不及。他那浓密的黑色髭须——每天早上由码头拐角的理发师用热钳卷过——似乎隐藏着一种永恒的微笑。但我相信，没有人见过他嘴唇的真实形状。从这个宽胸男人缓慢、镇定的庄重，你会以为他这辈子从未笑过。他的眼中潜伏着一种完全无情的讽刺神情，仿佛他被赋予了一个极其老练的灵魂；而他鼻翼最轻微的翕动，便会让他那古铜色的脸庞显出非凡的勇猛。这是他似乎唯一能表现的面部活动，他是一个沉着、审慎类型的南方人。他乌黑的头发在太阳穴处微微卷曲。他大约四十岁，是内海上的伟大航行者。
 
 ===Original===
 Astute and ruthless, he could have rivalled in resource the unfortunate son of Laertes and Anticlea. If he did not pit his craft and audacity against the very gods, it is only because the Olympian gods are dead. Certainly no woman could frighten him. A one-eyed giant would not have had the ghost of a chance against Dominic Cervoni, of Corsica, not Ithaca; and no king, son of kings, but of very respectable family—authentic Caporali, he affirmed. But that is as it may be. The Caporali families date back to the twelfth century.
@@ -2848,7 +2846,7 @@ For want of more exalted adversaries Dominic turned his audacity fertile in impi
 He had the physical assurance of strong-hearted men. After half an hour's interview in the dining-room, during which they got in touch with each other in an amazing way, Rita told us in her best grande dame manner: "*Mais il est parfait, cet homme.*" He was perfect. On board the *Tremolino*, wrapped up in a black *caban*, the picturesque cloak of Mediterranean seamen, with those massive moustaches and his remorseless eyes set off by the shadow of the deep hood, he looked piratical and monkish and darkly initiated into the most awful mysteries of the sea.
 
 ===Chinese===
-他拥有内心强大之人特有的身体上的自信。在餐厅里会谈了半小时——其间他们以惊人的速度相互了解——丽塔夫人以她最佳的贵妇姿态告诉我们："*Mais il est parfait, cet homme.*（这个人真是完美。）"他是完美的。在特雷莫利诺号上，裹在一件黑色*caban*（地中海水手标志性的斗篷）里，带着那浓密的髭须和无情的眼睛，在深兜帽的阴影映衬下，他看起来既像海盗，又像修士，仿佛深谙大海最可怖的奥秘。
+他拥有内心强大之人特有的身体上的自信。在餐厅里会谈了半小时——其间他们以惊人的速度相互了解——丽塔夫人以她最佳的贵妇姿态告诉我们：“*Mais il est parfait, cet homme.*（这个人真是完美。）”他是完美的。在特雷莫利诺号上，裹在一件黑色*caban*（地中海水手标志性的斗篷）里，带着那浓密的髭须和无情的眼睛，在深兜帽的阴影映衬下，他看起来既像海盗，又像修士，仿佛深谙大海最可怖的奥秘。
 
 ### XLIII / 第四十三篇
 
@@ -2866,7 +2864,7 @@ This is why—because in Corsica your dead will not leave you alone—Dominic’
 
 “我绝不敢把他带上你的巴朗瑟勒帆船（balancelle），”他曾向我致歉。“但我有什么办法呢？他的母亲去世了，而我的兄弟进了丛林。”
 
-由此我得知，我们的多米尼克还有一个兄弟。至于“进了丛林”，这仅仅意味着一个人成功地履行了追讨世仇的职责。切沃尼（Cervoni）与布鲁纳斯基（Brunaschi）两大家族间存续了数个世纪的世仇，久远到似乎终于渐渐平息了。一天傍晚，皮埃特罗·布鲁纳斯基（Pietro Brunaschi）在橄榄园劳作了一整天后，背靠着自家的墙坐在椅子上，膝上放着一碗肉汤，手里拿着一块面包。多米尼克的兄弟扛着枪回家，看到这幅满足与安歇的画面——它显然旨在唤醒仇恨与复仇的情感——顿时心生冒犯。他和皮埃特罗素无个人恩怨；但是，正如多米尼克解释的那样，“我们所有的死者都在向他呼喊。”他从一堵石墙后喊道：“噢，皮埃特罗！看哪，什么来了！”当对方天真地抬起头时，他瞄准额头，漂亮地清算了那笔旧日的仇账，以至于，据多米尼克说，那死者继续坐在那里，膝上放着那碗肉汤，手里拿着那块面包。
+由此我得知，我们的多米尼克还有一个兄弟。至于“进了丛林”，这仅仅意味着一个人成功地履行了追讨世仇的职责。切尔沃尼（Cervoni）与布鲁纳斯基（Brunaschi）两大家族间存续了数个世纪的世仇，久远到似乎终于渐渐平息了。一天傍晚，皮埃特罗·布鲁纳斯基（Pietro Brunaschi）在橄榄园劳作了一整天后，背靠着自家的墙坐在椅子上，膝上放着一碗肉汤，手里拿着一块面包。多米尼克的兄弟扛着枪回家，看到这幅满足与安歇的画面——它显然旨在唤醒仇恨与复仇的情感——顿时心生冒犯。他和皮埃特罗素无个人恩怨；但是，正如多米尼克解释的那样，“我们所有的死者都在向他呼喊。”他从一堵石墙后喊道：“噢，皮埃特罗！看哪，什么来了！”当对方天真地抬起头时，他瞄准额头，漂亮地清算了那笔旧日的仇账，以至于，据多米尼克说，那死者继续坐在那里，膝上放着那碗肉汤，手里拿着那块面包。
 
 这就是为什么——因为在科西嘉（Corsica），你的死者不会让你安宁——多米尼克的兄弟不得不躲进灌木丛（maquis），躲进荒山野岭的丛林里，为余下那微不足道的生命躲避宪兵，而多米尼克则担起了照管侄子的责任，使命是将他培养成一个男子汉。
 
@@ -2880,7 +2878,7 @@ To look at Cesar was not pleasant. His parchment skin, showing dead white on his
 It was for this venomous performance rather than for his lies, impudence, and laziness that his uncle used to knock him down. It must not be imagined that it was anything in the nature of a brutal assault. Dominic’s brawny arm would be seen describing deliberately an ample horizontal gesture, a dignified sweep, and Cesar would go over suddenly like a ninepin—which was funny to see. But, once down, he would writhe on the deck, gnashing his teeth in impotent rage—which was pretty horrible to behold. And it also happened more than once that he would disappear completely—which was startling to observe. This is the exact truth. Before some of these majestic cuffs Cesar would go down and vanish. He would vanish heels overhead into open hatchways, into scuttles, behind upended casks, according to the place where he happened to come into contact with his uncle’s mighty arm.
 
 ===Chinese===
-再没有比这更没有指望的事业了。完成这项任务所需的材料似乎都付之阙如。切沃尼家族的人，即便算不上英俊，也都是结实健壮的血肉之躯。但这个异常消瘦、面色青灰的年轻人，体内的血液似乎还不如一只蜗牛多。
+再没有比这更没有指望的事业了。完成这项任务所需的材料似乎都付之阙如。切尔沃尼家族的人，即便算不上英俊，也都是结实健壮的血肉之躯。但这个异常消瘦、面色青灰的年轻人，体内的血液似乎还不如一只蜗牛多。
 
 “某个该死的巫婆一定从摇篮里偷走了我兄弟的孩子，把一个饿瘪了的恶魔崽子塞了进去，”多米尼克会这样对我说。“看看他！你看看他！”
 
@@ -2906,7 +2904,7 @@ He approached me to resume the interrupted conversation.
 ===Chinese===
 有一次——就在老港口，特雷莫利诺号（*Tremolino*）最后一次航行前——他这样从船上消失了，让我无比惊骇。多米尼克和我正在艉部谈生意，切萨尔则偷偷溜到我们身后偷听，因为，在他其他的“优点”之外，他还是个彻头彻尾的偷听者和密探。听到船边那沉重的扑通声，恐惧让我僵在原地；但多米尼克平静地走到船舷边，俯身等待，等着他侄子那可怜的脑袋第一次冒出来。
 
-“喂，切萨尔！”他轻蔑地朝那呛水的可怜虫喊道。“抓住那根系泊缆——*charogne*（贱种）！”
+“喂，切萨尔！”他轻蔑地朝那呛水的可怜虫喊道。“抓住那根系泊缆——*charogne*（臭尸）！”
 
 他走近我，继续被打断的谈话。
 
@@ -2934,11 +2932,11 @@ This voyage, of which the details need not be given, we had to range far afield 
 ===Chinese===
 我忍住了那句显然的反驳，即他这样下去有风险，用不朽的曼塔里尼先生（Mr. Mantalini）的话说，会“把他弄成一具该死的、湿漉漉的、令人不快的尸体”。
 
-“他想当个锁匠！”切沃尼脱口而出。“我想，是想学怎么撬锁吧，”他带着辛辣的苦涩补充道。
+“他想当个锁匠！”切尔沃尼脱口而出。“我想，是想学怎么撬锁吧，”他带着辛辣的苦涩补充道。
 
 “为什么不让他当锁匠呢？”我试探着问。
 
-“谁会教他？”他喊道。“我能把他托付给谁？”他问道，声音低了下去；我第一次瞥见了他真正的绝望。“他偷东西，你知道的，唉！*Par ta Madonne!*（以你圣母之名！）我相信他会把毒药放进你我的食物里——那条毒蛇！”
+“谁会教他？”他喊道。“我能把他托付给谁？”他问道，声音低了下去；我第一次瞥见了他真正的绝望。“他偷东西，你知道的，唉！*Par ta Madonne!*（看在圣母份上！）我相信他会把毒药放进你我的食物里——那条毒蛇！”
 
 他慢慢抬起脸和紧握的双拳，指向天空。然而，切萨尔从未在我们的杯中下过毒。谁也无法确定，但我猜想他另有行事之道。
 
@@ -3008,9 +3006,9 @@ The Padrone made no remark, but, wrapping his black cloak close about him, stood
 
 ===Chinese===
 天亮时分，我在渐聚的风暴前方数面帆之中，向多米尼克指出了其中一条格外显眼的船。她满帆而来，迎面看上去高耸如柱，像一根灰色的圆柱纹丝不动地矗立在我们正后方的尾迹上。
-"看看这家伙，多米尼克，"我说，"他好像很着急。"
+“看看这家伙，多米尼克，”我说，“他好像很着急。”
 老板没有答话，只是把黑斗篷裹紧，站起身来眺望。他那被风浪晒得黝黑的脸庞嵌在兜帽里，带着威严和挑衅的力量，深陷的双眼一眨不眨地凝视远方，像海鸟那专注、冷酷、沉稳的目光。
-"*Chi va piano va sano*（慢慢走，走得稳），"他终于说道，朝舷外轻蔑地瞥了一眼，反讽地暗示我们自己的惊人速度。
+“*Chi va piano va sano*（慢慢走，走得稳），”他终于说道，朝舷外轻蔑地瞥了一眼，反讽地暗示我们自己的惊人速度。
 
 ===Original===
 The *Tremolino* was doing her best, and seemed to hardly touch the great burst of foam over which she darted. I crouched down again to get some shelter from the low bulwark. After more than half an hour of swaying immobility expressing a concentrated, breathless watchfulness, Dominic sank on the deck by my side. Within the monkish cowl his eyes gleamed with a fierce expression which surprised me. All he said was:
@@ -3020,8 +3018,8 @@ The perpetual suggestion of a smile under Dominic's piratical moustaches seemed 
 
 ===Chinese===
 特雷莫利诺号正竭尽全力，仿佛几乎不曾触碰那劈面而来的巨大浪花。我蹲回低矮的舷墙后面寻求遮挡。在超过半小时一动不动的摇摆中——一种集中而屏息的警觉姿态——多米尼克在我身旁的甲板上坐了下来。修士般的兜帽下，他的眼中闪烁着凶猛的光芒，令我惊讶。他只说了一句：
-"他大概是出来洗新漆的吧。"
-"什么？"我跪起身来喊道，"那是缉私船（*guardacosta*）？"
+“他大概是出来洗新漆的吧。”
+“什么？”我跪起身来喊道，“那是缉私船（*guardacosta*）？”
 多米尼克海盗般的髭须下那始终隐含的笑意似乎变得更加明显——那笑是真的、冷酷的，透过湿漉漉、卷曲着的头发几乎可以看得出来。从这个征兆判断，他一定怒不可遏。但我还能看出他困惑了，而这一发现令我不安。多米尼克竟然困惑了！
 
 ===Original===
@@ -3039,7 +3037,7 @@ Dominic did not look at me. He remarked absently, but justly, that the heavy wea
 
 ===Chinese===
 从那一刻起，我注意到他们似乎不再理会彼此，也不理会任何别的事物。他们的眼睛和心思只能顾及我们身后那个纤细的柱状轮廓。它的摇摆已经可以察觉了。有一瞬间她亮白得刺目，随后在一场飑中渐渐消隐无踪，继而又重新出现，近乎墨色，仿佛一根柱子矗立在板岩般密实的云层背景前。从最初发现她起，她没有追近我们一英尺。
-"她永远追不上特雷莫利诺号，"我得意地说。
+“她永远追不上特雷莫利诺号，”我得意地说。
 多米尼克没有看我。他心不在焉但公正地评论说，恶劣天气对追者有利。她是我们的三倍大。我们能做的就是保持距离直到天黑——这不难——然后转向外海，再做打算。但他的思绪似乎在一个未解之谜的黑暗中绊住了，很快便沉默下来。
 
 ===Original===
@@ -3052,9 +3050,9 @@ I never doubted his opinion. But with all the ardour of a neophyte and the pride
 ===Chinese===
 我们稳稳地跑着，两舷受风（wing-and-wing）。圣塞巴斯蒂安角（Cape San Sebastian）几乎在正前方，在阵阵雨飑中似乎渐渐退离我们，又在雨歇的间隙重新迎面而来，每次比上次更清晰。
 至于我，我远不确信这条*gabelou*（水手们给她起的蔑称）是在追我们。从航海角度看，这种判断存在疑点，于是我乐观地表示她不过是无辜地在换防区。对此，多米尼克屈尊转过头来。
-"我告诉你她在追，"他阴郁地断言，只朝后瞥了一短眼。
+“我告诉你她在追，”他阴郁地断言，只朝后瞥了一短眼。
 我从未怀疑他的判断。但以一个新手的热忱和一个聪敏学生的骄傲，我当时是个出色的航海诡辩家。
-"我不明白的是，"我精微地坚持道，"在这风向之下，她怎么可能恰好在我们最初发现她的位置。显然她在夜间不可能、也没有追近我们十二英里。还有其他不可能的事……"
+“我不明白的是，”我精微地坚持道，“在这风向之下，她怎么可能恰好在我们最初发现她的位置。显然她在夜间不可能、也没有追近我们十二英里。还有其他不可能的事……”
 
 ===Original===
 Dominic had been sitting motionless, like an inanimate black cone posed on the stern deck, near the rudder-head, with a small tassel fluttering on its sharp point, and for a time he preserved the immobility of his meditation. Then, bending over with a short laugh, he gave my ear the bitter fruit of it. He understood everything now perfectly. She was where we had seen her first, not because she had caught us up, but because we had passed her during the night while she was already waiting for us, hove-to, most likely, on our very track.
@@ -3062,7 +3060,7 @@ Dominic had been sitting motionless, like an inanimate black cone posed on the s
 
 ===Chinese===
 多米尼克一直一动不动地坐着，像一个摆放在艉甲板舵柱附近的黑色锥体模型，尖端有穗子飘荡，有一阵子他保持着冥想般的静止。然后他弯下腰来，短促地笑了一声，把苦涩的果实递到我耳中。他现在完全明白了。她出现在我们最初看见她的位置，不是因为她追上了我们，而是因为我们在夜间经过了她——她当时很可能已经在我们的航路上顶风停泊，等候着我们。
-"你明白了吗——已经？"多米尼克用凶狠的低声咕哝道，"已经！你知道我们比预计时间提前了整整八小时出发，否则她就来得及在角的另一侧埋伏我们，"——他在我脸旁像狼一样咬了咬牙——"那她就会那样抓住我们。"
+“你明白了吗——已经？”多米尼克用凶狠的低声咕哝道，“已经！你知道我们比预计时间提前了整整八小时出发，否则她就来得及在角的另一侧埋伏我们，”——他在我脸旁像狼一样咬了咬牙——“那她就会那样抓住我们。”
 
 ===Original===
 I saw it all plainly enough now. They had eyes in their heads and all their wits about them in that craft. We had passed them in the dark as they jogged on easily towards their ambush with the idea that we were yet far behind. At daylight, however, sighting a balancelle ahead under a press of canvas, they had made sail in chase. But if that was so, then—
@@ -3076,11 +3074,11 @@ He pulled the edge of the hood well forward over his brow before he muttered:
 ===Chinese===
 我现在完全看清了。那条船上的人眼尖心活。我们在暗夜中经过了他们，他们当时正不慌不忙地驶向埋伏点，以为我们还在很远的后方。但天亮时，他们发现前方满帆的巴朗瑟勒帆船，便扬帆追来。但如果是这样，那么——
 多米尼克抓住了我的手臂。
-"对，对！她出来是有情报的——你看到了吗？——有情报。……我们被出卖了——被背叛了。为什么？怎么搞的？图什么？我们在岸上对谁都给得那么好。……不！我的头要炸了。"
+“对，对！她出来是有情报的——你看到了吗？——有情报。……我们被出卖了——被背叛了。为什么？怎么搞的？图什么？我们在岸上对谁都给得那么好。……不！我的头要炸了。”
 他似乎哽住了，拽着斗篷的领口扣子，跳起来张嘴欲骂、欲斥，但立刻控制住了自己，把斗篷裹得更紧，在甲板上重新坐下，一如既往地安静。
-"一定是岸上哪个混蛋干的，"我说。
+“一定是岸上哪个混蛋干的，”我说。
 他把兜帽的边缘用力拉低到额前，才咕哝道：
-"一个混蛋。……对。……明摆着。"
+“一个混蛋。……对。……明摆着。”
 
 ===Original===
 "Well," I said, "they can't get us, that's clear."
@@ -3089,10 +3087,10 @@ We shaved the Cape very close to avoid an adverse current. On the other side, by
 I would have had the yard thrown overboard, too, he said, leading me aft again, "if it had not been for the trouble. Let no sign escape you," he continued, lowering his voice, "but I am going to tell you something terrible. Listen: I have observed that the roping stitches on that sail have been cut! You hear? Cut with a knife in many places. And yet it stood all that time. Not enough cut. That flap did it at last. What matters it? But look! there's treachery seated on this very deck. By the horns of the devil! seated here at our very backs. Do not turn, *signorino*."
 
 ===Chinese===
-"好吧，"我说，"他们抓不到我们，这是明摆着的。"
-"不，"他平静地附和，"抓不到。"
-我们紧贴着海角驶过，以避开逆流。在另一侧，由于陆地的遮挡，风一时完全停了，特雷莫利诺号两面巨大的高帆在身后惊涛拍岸的雷鸣般的轰响中无力地垂挂在桅杆上。当回头风再次鼓满它们时，我们惊愕地发现，那面我们以为足以在断裂前把船压沉的新主帆，竟有一半直接从帆脚索中飞了出去。我们立刻降下桁臂，保住了全部布料，但它已不再是帆了；只是一堆浸透了水的帆布条，堆在甲板上，给船增添了负担。多米尼克下令把整堆扔下海去。
-他说，领着我再次走到船尾，"要不是嫌麻烦，我连桁臂也一块儿扔下去了。别露出任何神色，"他压低声音继续说，"但我要告诉你一件可怕的事。听好：我发现那面帆的帆边缝线被割断了！听见了吗？用刀在好几处割断了。就这样它还撑了那么久。没割够。最后那一阵拍打终于要了它的命。那又算什么？但你看看！背叛就坐在这甲板上。以魔鬼的犄角起誓！就坐在我们身后。别回头，*少爷（signorino*）。"
+“好吧，”我说，“他们抓不到我们，这是明摆着的。”
+“不，”他平静地附和，“抓不到。”
+我们紧贴着海角驶过，以避开逆流。在另一侧，由于陆地的遮挡，风一时完全停了，特雷莫利诺号两面巨大的高帆在身后惊涛拍岸的雷鸣般的轰响中无力地垂挂在桅杆上。当回头风再次鼓满它们时，我们惊愕地发现，那面我们以为足以在断裂前把船压沉的新主帆，竟有一半直接从帆边绳中飞了出去。我们立刻降下桁臂，保住了全部布料，但它已不再是帆了；只是一堆浸透了水的帆布条，堆在甲板上，给船增添了负担。多米尼克下令把整堆扔下海去。
+他说，领着我再次走到船尾，“要不是嫌麻烦，我连桁臂也一块儿扔下去了。别露出任何神色，”他压低声音继续说，“但我要告诉你一件可怕的事。听好：我发现那面帆的帆边缝线被割断了！听见了吗？用刀在好几处割断了。就这样它还撑了那么久。没割够。最后那一阵拍打终于要了它的命。那又算什么？但你看看！背叛就坐在这甲板上。以魔鬼的犄角起誓！就坐在我们身后。别回头，少爷（*signorino*）。”
 
 ===Original===
 We were facing aft then.
@@ -3104,11 +3102,11 @@ To show I could be a man, I resolved to utter no sound as long as Dominic himsel
 
 ===Chinese===
 我们当时正面向船尾。
-"怎么办？"我惊恐地问。
-"什么都不办。沉默！做个男子汉，*少爷*。"
-"还能怎样？"我说。
+“怎么办？”我惊恐地问。
+“什么都不办。沉默！做个男子汉，少爷。”
+“还能怎样？”我说。
 为了表明我能做一个男子汉，我下定决心在多米尼克自己还能绷住嘴唇的时候不出一声。唯有沉默才配得上某些特定的境况。况且，背叛的体验似乎在我思维与感官上蒙上了一层无望的倦意。一个多小时里，我们看着追者从时隐时现的飑群中涌出，越来越近。即便看不见她时，我们也感到她在那儿，像一把抵在喉咙上的刀。她可怕地逼近了。而特雷莫利诺号，在猛烈的微风中、在平滑得多的水面上，仅凭一面帆悠然摇荡着前行，那欢畅自由的运动中有一种令人毛骨悚然的漫不经心。又过了半小时。我再也受不了了。
-"他们会抓住这条可怜的小船的，"我突然结结巴巴地说出来，几乎要落泪了。
+“他们会抓住这条可怜的小船的，”我突然结结巴巴地说出来，几乎要落泪了。
 
 ===Original===
 Dominic stirred no more than a carving. A sense of catastrophic loneliness overcame my inexperienced soul. The vision of my companions passed before me. The whole Royalist gang was in Monte Carlo now, I reckoned. And they appeared to me clear-cut and very small, with affected voices and stiff gestures, like a procession of rigid marionettes upon a toy stage. I gave a start. What was this? A mysterious, remorseless whisper came from within the motionless black hood at my side.
@@ -3124,21 +3122,21 @@ My heart began to beat violently.
 
 ===Chinese===
 多米尼克纹丝不动，像一尊雕像。一种灾难性的孤独感笼罩了我未经世事的灵魂。我的同伴们的身影在我眼前浮现。我估摸着，保皇党那帮人现在都在蒙特卡洛（Monte Carlo）了。他们在我面前轮廓分明却极其渺小，声音做作，姿态僵硬，像一队木偶在玩具舞台上僵直地行进。我猛地一惊。怎么回事？一个神秘的、冷酷无情的低语从我身旁那纹丝不动的黑色兜帽中传来。
-"*Il faut la tuer*（必须杀了她）。"
+“*Il faut la tuer*（必须杀了她）。”
 我听得清清楚楚。
-"你说什么，多米尼克？"我问，嘴唇之外纹丝不动。
-兜帽里的声音神秘地重复道："必须杀了她。"
+“你说什么，多米尼克？”我问，嘴唇之外纹丝不动。
+兜帽里的声音神秘地重复道：“必须杀了她。”
 我的心猛烈地跳了起来。
-"就这么办，"我嗫嚅道，"可怎么杀？"
-"你很爱她？"
-"是的。"
-"那你也要有干那件事的胆量。你自己来掌舵，我来确保她死得干脆，不留半片碎片。"
+“就这么办，”我嗫嚅道，“可怎么杀？”
+“你很爱她？”
+“是的。”
+“那你也要有干那件事的胆量。你自己来掌舵，我来确保她死得干脆，不留半片碎片。”
 
 ===Original===
 "Can you?" I murmured, fascinated by the black hood turned immovably over the stern, as if in unlawful communion with that old sea of magicians, slave-dealers, exiles and warriors, the sea of legends and terrors, where the mariners of remote antiquity used to hear the restless shade of an old wanderer weep aloud in the dark.
 
 ===Chinese===
-"你能做到？"我喃喃道，被那面朝船尾纹丝不动的黑色兜帽迷住了，仿佛它在与那片古老的、属于巫师、奴隶贩子、流亡者和战士的海洋进行着非法的交流——那片传说与恐惧的海洋，远古的航海者曾在暗夜中听到一个不安的游魂在黑暗中放声哭泣。
+“你能做到？”我喃喃道，被那面朝船尾纹丝不动的黑色兜帽迷住了，仿佛它在与那片古老的、属于巫师、奴隶贩子、流亡者和战士的海洋进行着非法的交流——那片传说与恐惧的海洋，远古的航海者曾在暗夜中听到一个不安的游魂在黑暗中放声哭泣。
 
 ===Original===
 "I know a rock," whispered the initiated voice within the hood secretly. "But—caution! It must be done before our men perceive what we are about. Whom can we trust now? A knife drawn across the fore halyards would bring the foresail down, and put an end to our liberty in twenty minutes. And the best of our men may be afraid of drowning. There is our little boat, but in an affair like this no one can be sure of being saved."
@@ -3147,10 +3145,10 @@ The voice ceased. We had started from Barcelona with our dinghy in tow; afterwar
 "Not yet. We must get a little more in first," answered the voice from the hood in a ghostly murmur.
 
 ===Chinese===
-"我知道一块暗礁，"兜帽里那个知情人的声音秘密地低语，"但——小心！必须在水手们看出我们的意图之前动手。我们现在还能信谁？一刀割断前桅升帆索就能把前帆放下来，二十分钟内结束我们的自由。我们最好的水手也可能怕淹死。我们有小艇，但这种事没人能保证得了被救。"
+“我知道一块暗礁，”兜帽里那个知情人的声音秘密地低语，“但——小心！必须在水手们看出我们的意图之前动手。我们现在还能信谁？一刀割断前桅升帆索就能把前帆放下来，二十分钟内结束我们的自由。我们最好的水手也可能怕淹死。我们有小艇，但这种事没人能保证得了被救。”
 声音消失了。我们从巴塞罗那出发时拖着小艇；后来再冒险把她收进来就太危险了，于是我们让她拖在一段够长的绳索末端听天由命。好多次她似乎被完全吞没了，但不久我们又会看到她在浪头上重新冒出来，照旧那样浮力十足、完好无损。
-"我明白，"我轻声说，"很好，多米尼克。什么时候？"
-"还不急。我们得再靠近一点，"兜帽里的声音幽灵般地回答道。
+“我明白，”我轻声说，“很好，多米尼克。什么时候？”
+“还不急。我们得再靠近一点，”兜帽里的声音幽灵般地回答道。
 
 ### XLV / 第四十五篇
 
@@ -3172,21 +3170,21 @@ Directly he saw me, Dominic, in a placid tone, wanted to know what was the matte
 “Not yet. I am waiting for that squall to come over,” he muttered. And a few leaden minutes passed.
 
 ===Chinese===
-事情已定。我此刻有了调转船头的勇气。我们的船员们蹲伏在甲板各处，面色焦虑、垂头丧气，全都朝一个方向望着追击者。那天早上，我第一次看见切萨尔（Cesar）四肢伸展地躺在前桅附近的甲板上，纳闷他此前一直躲在哪里。但说实话，他可能一直在我肘边，我却一无所知。我们太过专注于注视自己的命运，彼此无暇顾及。那天早上没人吃过东西，但船员们一直不停地来水桶边喝水。
+事情已定。我此刻有了转过身去的勇气。我们的船员们蹲伏在甲板各处，面色焦虑、垂头丧气，全都朝一个方向望着追击者。那天早上，我第一次看见切萨尔（Cesar）四肢伸展地躺在前桅附近的甲板上，纳闷他此前一直躲在哪里。但说实话，他可能一直在我肘边，我却一无所知。我们太过专注于注视自己的命运，彼此无暇顾及。那天早上没人吃过东西，但船员们一直不停地来水桶边喝水。
 
 我跑下船舱。那里，锁在柜子里的，是一万法郎金币，据我所知，除了多米尼克（Dominic），船上无人知晓它们的存在。当我再次回到甲板上时，多米尼克已转过身，正从兜帽下凝视海岸。克雷乌斯角（Cape Creux）挡住了前方的视野。左边，一片宽阔的海湾，水面被猛烈的飑撕扯席卷，仿佛充满了烟。后方的天空带着威胁的神色。
 
 他一看到我，多米尼克便用平静的语调问出了什么事。我走近他，尽可能装作若无其事，低声告诉他我发现柜子被撬开，钱袋不见了。昨晚它还在那里。
 
-"你打算用它做什么？"他剧烈地颤抖着问我。
+“你打算用它做什么？”他剧烈地颤抖着问我。
 
-"当然是系在腰上，"我答道，惊讶于听到他的牙齿在打颤。
+“当然是系在腰上，”我答道，惊讶于听到他的牙齿在打颤。
 
-"该死的金子！"他喃喃道。"这些钱的重量也许会要了你的命。"他打了个寒颤。"现在没时间谈那个了。"
+“该死的金子！”他喃喃道。“这些钱的重量也许会要了你的命。”他打了个寒颤。“现在没时间谈那个了。”
 
-"我准备好了。"
+“我准备好了。”
 
-"还没。我在等那阵飑过去，"他喃喃道。几分钟沉闷如铅的时间过去了。
+“还没。我在等那阵飑过去，”他喃喃道。几分钟沉闷如铅的时间过去了。
 
 ===Original===
 The squall came over at last. Our pursuer, overtaken by a sort of murky whirlwind, disappeared from our sight. The *Tremolino* quivered and bounded forward. The land ahead vanished, too, and we seemed to be left alone in a world of water and wind.
@@ -3202,15 +3200,15 @@ Dominic went forward. He paused to look down at Cesar, who, as I have said befor
 I bore on the tiller, as instructed before. Again I heard him faintly, and then I had only to hold her straight. No ship ran so joyously to her death before. She rose and fell, as if floating in space, and darted forward, whizzing like an arrow. Dominic, stooping under the foot of the foresail, reappeared, and stood steadying himself against the mast, with a raised forefinger in an attitude of expectant attention. A second before the shock his arm fell down by his side. At that I set my teeth. And then—
 
 ===Chinese===
-飑终于来了。我们的追击者被一团暗沉的旋风吞没，从我们的视野中消失了。*特雷莫利诺号*（Tremolino）颤抖着向前冲去。前方的陆地也消失了，我们仿佛被独自留在一个由水和风构成的世界里。
+飑终于来了。我们的追击者被一团暗沉的旋风吞没，从我们的视野中消失了。特雷莫利诺号（*Tremolino*）颤抖着向前冲去。前方的陆地也消失了，我们仿佛被独自留在一个由水和风构成的世界里。
 
-"掌舵，先生，"多米尼克突然打破沉默，声音严峻。"握住舵柄。"他将兜帽凑近我的耳朵。"巴朗瑟勒帆船（balancelle）是你的了。你自己的手必须给出这致命一击。我——我还有另一件事要做。"他高声对掌舵的人说。"让少爷（*signorino*）来掌舵，你和其他人准备好，听到命令就迅速把船靠过来。"
+“*Prenez la barre, monsieur*（掌舵，先生），”多米尼克突然打破沉默，声音严峻。“握住舵柄。”他将兜帽凑近我的耳朵。“巴朗瑟勒帆船（balancelle）是你的了。你自己的手必须给出这致命一击。我——我还有另一件事要做。”他高声对掌舵的人说。“让少爷（*signorino*）来掌舵，你和其他人准备好，听到命令就迅速把小艇拉到船边。”
 
-那人照做了，惊讶但沉默。其他人动了动，竖起了耳朵。我听见他们的低语。"现在怎么办？我们要跑进某个地方然后逃命吗？老大（Padrone）知道他在做什么。"
+那人照做了，惊讶但沉默。其他人动了动，竖起了耳朵。我听见他们的低语。“现在怎么办？我们要跑进某个地方然后逃命吗？老大（Padrone）知道他在做什么。”
 
 多米尼克向前走去。他停下脚步，低头看了看切萨尔——如前所述，他四肢伸展、面朝下躺在前桅旁——然后跨过他，钻到前帆下，从我的视线中消失了。我什么也看不见前方。除了张开的、静止的前帆，像一只巨大的暗影之翼，我什么也看不见。但多米尼克知道方位。他的声音从前方传来，勉强能听见：
 
-"现在，少爷！"
+“现在，少爷！”
 
 我按之前的指示扳住舵柄。我又隐约听见他的声音，然后我只需把船稳住。从未有哪艘船如此欢快地奔向死亡。她起伏着，仿佛漂浮在空中，向前疾驰，像箭一样嗖嗖作响。多米尼克，俯身在前帆的下桁下，重新出现，站稳身子靠着桅杆，竖起食指，一副期待关注的姿态。撞击前一秒，他的手臂垂了下来。我咬紧了牙关。然后——
 
@@ -3226,15 +3224,15 @@ To the right, below us, the wide, smoky bay was empty. Dominic had kept his word
 “Dominic, where’s Cesar?” I cried.
 
 ===Chinese===
-且说那些碎裂的木板和折断的梁木吧！这场海难以杀人般的恐惧和恐怖压在我的灵魂上，带着那因一击之下碾碎了一颗鲜活、忠诚的心而产生的、无法忘却的悔恨。前一刻还是速度的冲刺和昂扬的摆荡；下一刻便是撞击、死亡、静止——一阵可怕的凝固，风的歌唱变成了刺耳的哀嚎，沉重的海水在尸体周围翻腾，带着威胁而迟缓。在那令人心碎的一分钟里，我看见前桅桁（foreyard）前后猛烈地摆动，船员们挤作一堆，恐惧地咒骂着，疯狂地拉拽着小艇的缆绳。我还以一种奇怪的熟悉感认出了切萨尔也在其中，并辨认出多米尼克那古老、知名、有力的手势——他那强壮手臂的横向挥击。我清楚地记得对自己说："切萨尔当然要下去了，"然后，当我四肢并用向上爬时，我松开的、摆动的舵柄击中了我的耳下，把我打晕了过去。
+且说那些碎裂的木板和折断的梁木吧！这场海难以杀人般的恐惧和恐怖压在我的灵魂上，带着那因一击之下碾碎了一颗鲜活、忠诚的心而产生的、无法忘却的悔恨。前一刻还是速度的冲刺和昂扬的摆荡；下一刻便是撞击、死亡、静止——一阵可怕的凝固，风的歌唱变成了刺耳的哀嚎，沉重的海水在尸体周围翻腾，带着威胁而迟缓。在那令人心碎的一分钟里，我看见前桅桁（foreyard）前后猛烈地摆动，船员们挤作一堆，恐惧地咒骂着，疯狂地拉拽着小艇的缆绳。我还以一种奇怪的熟悉感认出了切萨尔也在其中，并辨认出多米尼克那古老、知名、有力的手势——他那强壮手臂的横向挥击。我清楚地记得对自己说：“切萨尔当然要下去了，”然后，当我四肢并用向上爬时，我松开的、摆动的舵柄击中了我的耳下，把我打晕了过去。
 
 我想我并没有真正失去意识超过几分钟，但当我醒来时，小艇正顺风驶入一个隐蔽的小海湾，两个人正用桨保持着它的航向。多米尼克用手臂环着我的肩膀，在船尾座（stern sheets）上扶着我。
 
 我们在一个熟悉的地区上岸。多米尼克带走了小艇的一支桨。我想他是在考虑我们即将要渡过的小溪，那里有一条可怜的平底船（punt），船篙经常被偷。但我们首先得爬上海角后面的那道山脊。他扶我上去。我头晕目眩。我的头感觉又大又沉。在山顶上，我紧抓着他，我们停下来休息。
 
-在我们右边下方，宽阔的、烟雾弥漫的海湾空无一物。多米尼克信守了诺言。从那块黑色的岩石周围，看不见任何碎片，*特雷莫利诺号*——她那勇敢的心被一击粉碎——从那里滑入深水，永远安息了。广阔的公海被翻滚的薄雾笼罩，在逐渐减弱的飑中心，幽灵般的，*海岸巡逻舰*（guardacosta）在可怕的重帆压榨下，茫然地继续向北追击。我们的船员已经在下坡，去寻找那艘我们根据经验知道并不总是容易找到的平底船。我用迷离、朦胧的眼睛望着他们。一、二、三、四。
+在我们右边下方，宽阔的、烟雾弥漫的海湾空无一物。多米尼克信守了诺言。从那块黑色的岩石周围，看不见任何碎片，特雷莫利诺号——她那勇敢的心被一击粉碎——从那里滑入深水，永远安息了。广阔的公海被翻滚的薄雾笼罩，在逐渐减弱的飑中心，幽灵般的，缉私船（*guardacosta*）在可怕的重帆压榨下，茫然地继续向北追击。我们的船员已经在下坡，去寻找那艘我们根据经验知道并不总是容易找到的平底船。我用迷离、朦胧的眼睛望着他们。一、二、三、四。
 
-"多米尼克，切萨尔在哪儿？"我喊道。
+“多米尼克，切萨尔在哪儿？”我喊道。
 
 ===Original===
 As if repulsing the very sound of the name, the Padrone made that ample, sweeping, knocking-down gesture. I stepped back a pace and stared at him fearfully. His open shirt uncovered his muscular neck and the thick hair on his chest. He planted the oar upright in the soft soil, and rolling up slowly his right sleeve, extended the bare arm before my face.
@@ -3264,27 +3262,27 @@ He pulled the oar out of the ground and helped me carefully down the slope. All 
 ===Chinese===
 仿佛连这个名字的声音都要排斥，老大（Padrone）做了那个大幅度的、横扫的、击倒式的手势。我后退一步，恐惧地盯着他。他敞开的衬衫露出肌肉发达的脖子和浓密的胸毛。他把桨竖直插进松软的土壤，慢慢卷起右袖，将赤裸的手臂伸到我面前。
 
-"这只，"他开口了，带着极度的审慎，这种超人的克制因压抑的情感暴力而震颤，"就是给出那一下的手臂。恐怕剩下的也是你自己的金子干的。我完全忘了你的钱。"他突然痛苦地紧握双手。"我忘了，我忘了，"他沮丧地重复着。
+“这只，”他开口了，带着极度的审慎，这种超人的克制因压抑的情感暴力而震颤，“就是给出那一下的手臂。恐怕剩下的也是你自己的金子干的。我完全忘了你的钱。”他突然痛苦地紧握双手。“我忘了，我忘了，”他沮丧地重复着。
 
-"切萨尔偷了钱袋？"我结结巴巴地说，困惑不已。
+“切萨尔偷了钱袋？”我结结巴巴地说，困惑不已。
 
-"还能有谁？*Canallia!*（恶棍！）他一定监视你好几天了。整件事都是他干的。整天在巴塞罗那不见人影。*Traditore!*（叛徒！）卖掉他的外套——去雇一匹马。哈！哈！好一笔买卖！我告诉你，就是他把那人引来的……"
+“还能有谁？*Canallia!*（恶棍！）他一定监视你好几天了。整件事都是他干的。整天在巴塞罗那不见人影。*Traditore!*（叛徒！）卖掉他的外套——去雇一匹马。哈！哈！好一笔买卖！我告诉你，就是他把那人引来的……”
 
-多米尼克指向大海，*海岸巡逻舰*在那儿只是一个小小的黑点。他的下巴垂到了胸前。
+多米尼克指向大海，缉私船在那儿只是一个小小的黑点。他的下巴垂到了胸前。
 
-"……提供情报，"他用阴郁的声音喃喃道。"一个切尔沃尼（Cervoni）！噢！我可怜的兄弟！……"
+“……提供情报，”他用阴郁的声音喃喃道。“一个切尔沃尼（Cervoni）！噢！我可怜的兄弟！……”
 
-"你淹死了他，"我虚弱地说。
+“你淹死了他，”我虚弱地说。
 
-"我打了一下，那恶棍像石头一样沉下去了——带着金子。是的。但他来得及从我的眼睛里读到：只要我还活着，就没人能救他。而且我难道没有权利——我，多米尼克·切尔沃尼（Dominic Cervoni），老大（Padrone），把他带上你的三桅帆船（fellucca）——我的侄子，一个叛徒？"
+“我打了一下，那恶棍像石头一样沉下去了——带着金子。是的。但他来得及从我的眼睛里读到：只要我还活着，就没人能救他。而且我难道没有权利——我，多米尼克·切尔沃尼（Dominic Cervoni），老大（Padrone），把他带上你的小帆船（fellucca）——我的侄子，一个叛徒？”
 
 他把桨从地里拔出来，小心翼翼地扶我下坡。他始终没有看我一眼。他撑船送我们过去，然后再次把桨扛在肩上，等到我们的船员走远一些才向我伸出手臂。我们走了一小段路后，我们要去的渔村映入眼帘。多米尼克停了下来。
 
-"你能自己走到那些房子那里吗？"他平静地问我。
+“你能自己走到那些房子那里吗？”他平静地问我。
 
-"是的，我想可以。但是为什么？你要去哪里，多米尼克？"
+“是的，我想可以。但是为什么？你要去哪里，多米尼克？”
 
-"任何地方。这算什么问题！少爷，你还是个孩子，不该问一个家族里有这种事的人这样的问题。啊！*Traditore!*（叛徒！）我怎么会认那个饥饿恶魔的崽子为我们的血亲！小偷、骗子、懦夫、撒谎者——别人可以对付这些。但我是他的叔叔，所以……我真希望他毒死我——*charogne*（尸骸）！但是这个：我，一个心腹之人、一个科西嘉人，竟然要为把一个切尔沃尼带上你的船——而我正是那艘船的老大（Padrone）——向你请求原谅，他背叛了你——一个叛徒！——这太过分了。太过分了。好吧，我请求你的原谅；你可以在多米尼克的脸上吐口水，因为我们血统中的一个叛徒玷污了我们所有人。偷窃可以偿还，谎言可以纠正，死亡可以复仇，但怎么能为这样的背叛赎罪呢？……不能。"
+“任何地方。这算什么问题！少爷，你还是个孩子，不该问一个家族里有这种事的人这样的问题。啊！*Traditore!*（叛徒！）我怎么会认那个饥饿恶魔的崽子为我们的血亲！小偷、骗子、懦夫、撒谎者——别人可以对付这些。但我是他的叔叔，所以……我真希望他毒死我——*charogne*（臭尸）！但是这个：我，一个心腹之人、一个科西嘉人，竟然要为把一个切尔沃尼带上你的船——而我正是那艘船的老大（Padrone）——向你请求原谅，他背叛了你——一个叛徒！——这太过分了。太过分了。好吧，我请求你的原谅；你可以在多米尼克的脸上吐口水，因为我们血统中的一个叛徒玷污了我们所有人。偷窃可以偿还，谎言可以纠正，死亡可以复仇，但怎么能为这样的背叛赎罪呢？……不能。”
 
 ===Original===
 He turned and walked away from me along the bank of the stream, flourishing a vengeful arm and repeating to himself slowly, with savage emphasis: “Ah! *Canaille! Canaille! Canaille!*…” He left me there trembling with weakness and mute with awe. Unable to make a sound, I gazed after the strangely desolate figure of that seaman carrying an oar on his shoulder up a barren, rock-strewn ravine under the dreary leaden sky of *Tremolino*’s last day. Thus, walking deliberately, with his back to the sea, Dominic vanished from my sight.
@@ -3292,7 +3290,7 @@ He turned and walked away from me along the bank of the stream, flourishing a ve
 With the quality of our desires, thoughts, and wonder proportioned to our infinite littleness we measure even time itself by our own stature. Imprisoned in the house of personal illusions, thirty centuries in mankind’s history seem less to look back upon than thirty years of our own life. And Dominic Cervoni takes his place in my memory by the side of the legendary wanderer on the sea of marvels and terrors, by the side of the fatal and impious adventurer, to whom the evoked shade of the soothsayer predicted a journey inland with an oar on his shoulder, till he met men who had never set eyes on ships and oars. It seems to me I can see them side by side in the twilight of an arid land, the unfortunate possessors of the secret lore of the sea, bearing the emblem of their hard calling on their shoulders, surrounded by silent and curious men: even as I, too, having turned my back upon the sea, am bearing those few pages in the twilight, with the hope of finding in an inland valley the silent welcome of some patient listener.
 
 ===Chinese===
-他转身沿着溪岸走开，挥舞着复仇的手臂，慢慢地、带着野蛮的强调对自己重复着："啊！*Canaille! Canaille! Canaille!*（贱民！贱民！贱民！）……"他把我留在那里，因虚弱而颤抖，因敬畏而失声。无法发出任何声音，我凝望着那个水手奇特而孤寂的身影，他肩扛着桨，走在*特雷莫利诺号*最后一天那阴沉铅灰天空下布满岩石的荒凉峡谷中。就这样，多米尼克背对着大海，从容地走着，从我的视线中消失了。
+他转身沿着溪岸走开，挥舞着复仇的手臂，慢慢地、带着野蛮的强调对自己重复着：“啊！*Canaille! Canaille! Canaille!*（贱民！贱民！贱民！）……”他把我留在那里，因虚弱而颤抖，因敬畏而失声。无法发出任何声音，我凝望着那个水手奇特而孤寂的身影，他肩扛着桨，走在特雷莫利诺号最后一天那阴沉铅灰天空下布满岩石的荒凉峡谷中。就这样，多米尼克背对着大海，从容地走着，从我的视线中消失了。
 
 我们的欲望、思想和惊奇的品质与我们无限的渺小相称，我们甚至以自身的尺度来衡量时间本身。囚禁在个人幻想的屋子里，人类历史上三十个世纪回望起来，似乎不如我们自己生命中的三十年。而多米尼克·切尔沃尼在我记忆中占据了一席之地，与那传说中在奇迹与恐怖之海上漫游的流浪者并肩，与那致命而亵渎的冒险者并肩——占卜者召唤出的幽灵预言他将肩扛着桨内陆远行，直到遇见那些从未见过船和桨的人。在我看来，我能看到他们并肩站在一片贫瘠土地的暮色中，不幸地掌握着海洋秘密知识的人们，肩上扛着他们艰辛行当的徽记，被沉默而好奇的人们包围着：正如我，也已背对大海，在暮色中携带着这几页文字，希望能在这片内陆山谷里，找到某位耐心听众的无言欢迎。
 
@@ -3304,7 +3302,7 @@ With the quality of our desires, thoughts, and wonder proportioned to our infini
 "A fellow has now no chance of promotion unless he jumps into the muzzle of a gun and crawls out of the touchhole."
 
 ===Chinese===
-"一个家伙现在要想晋升，除非他跳进炮口，再从火门里爬出来。"
+“一个家伙现在要想晋升，除非他跳进炮口，再从火门里爬出来。”
 
 ===Original===
 He who, a hundred years ago, more or less, pronounced the above words in the uneasiness of his heart, thirsting for professional distinction, was a young naval officer. Of his life, career, achievements, and end nothing is preserved for the edification of his young successors in the fleet of today—nothing but this phrase, which, sailor-like in the simplicity of personal sentiment and strength of graphic expression, embodies the spirit of the epoch. This obscure but vigorous testimony has its price, its significance, and its lesson. It comes to us from a worthy ancestor. We do not know whether he lived long enough for a chance of that promotion whose way was so arduous. He belongs to the great array of the unknown—who are great, indeed, by the sum total of the devoted effort put out, and the colossal scale of success attained by their insatiable and steadfast ambition. We do not know his name; we only know of him what is material for us to know—that he was never backward on occasions of desperate service. We have this on the authority of a distinguished seaman of Nelson's time. Departing this life as Admiral of the Fleet on the eve of the Crimean War, Sir Thomas Byam Martin has recorded for us amongst his all too short autobiographical notes these few characteristic words uttered by one young man of the many who must have felt that particular inconvenience of a heroic age.
@@ -3316,13 +3314,13 @@ He who, a hundred years ago, more or less, pronounced the above words in the une
 The distinguished Admiral had lived through it himself, and was a good judge of what was expected in those days from men and ships. A brilliant frigate captain, a man of sound judgment, of dashing bravery and of serene mind, scrupulously concerned for the welfare and honour of the navy, he missed a larger fame only by the chances of the service. We may well quote on this day the words written of Nelson, in the decline of a well-spent life, by Sir T. B. Martin, who died just fifty years ago on the very anniversary of Trafalgar.
 
 ===Chinese===
-这位杰出的海军上将亲身经历过那个时代，对那个时代对人与船的期望有着精准的判断。他是一位出色的护卫舰（frigate）舰长，一位判断力扎实、勇猛果敢、心绪沉静的人，一丝不苟地关心着海军的福祉与荣誉，他只因服役中的机缘而未能享有更大的名声。我们今天很可以引用T. B. 马丁爵士在生命晚期、度过充实一生后写下的关于纳尔逊的话——他恰好在五十年前的特拉法加（Trafalgar）纪念日辞世。
+这位杰出的海军上将亲身经历过那个时代，对那个时代对人与船的期望有着精准的判断。他是一位出色的护卫舰（frigate）舰长，一位判断力扎实、勇猛果敢、心绪沉静的人，一丝不苟地关心着海军的福祉与荣誉，他只因服役中的机缘而未能享有更大的名声。我们今天很可以引用T. B. 马丁爵士在生命晚期、度过充实一生后写下的关于纳尔逊的话——他恰好在五十年前的特拉法尔加（Trafalgar）纪念日辞世。
 
 ===Original===
 "Nelson's nobleness of mind was a prominent and beautiful part of his character. His foibles—faults if you like—will never be dwelt upon in any memorandum of mine," he declares, and goes on—"he whose splendid and matchless achievements will be remembered with admiration while there is gratitude in the hearts of Britons, or while a ship floats upon the ocean; he whose example on the breaking out of the war gave so chivalrous an impulse to the younger men of the service that all rushed into rivalry of daring which disdained every warning of prudence, and led to acts of heroic enterprise which tended greatly to exalt the glory of our nation."
 
 ===Chinese===
-"纳尔逊心灵的高尚是他性格中一个显著而优美的部分。他的小缺点——如果你愿意称之为缺点的话——绝不会在我的任何回忆录中被提及，"他宣称，然后继续说——"他那辉煌无匹的功业，将随着英国人心中的感激、或随着一艘船漂浮在海上而被永远铭记；他那战争爆发时的榜样，给予军中年轻人如此骑士般的激励，以至于所有人都竞相争先，蔑视一切审慎的警告，投身于那些极大地提升了我们国家荣耀的英雄壮举。"
+“纳尔逊心灵的高尚是他性格中一个显著而优美的部分。他的小缺点——如果你愿意称之为缺点的话——绝不会在我的任何回忆录中被提及，”他宣称，然后继续说——“他那辉煌无匹的功业，将随着英国人心中的感激、或随着一艘船漂浮在海上而被永远铭记；他那战争爆发时的榜样，给予军中年轻人如此骑士般的激励，以至于所有人都竞相争先，蔑视一切审慎的警告，投身于那些极大地提升了我们国家荣耀的英雄壮举。”
 
 ===Original===
 These are his words, and they are true. The dashing young frigate captain, the man who in middle age was nothing loth to give chase single-handed in his seventy-four to a whole fleet, the man of enterprise and consummate judgment, the old Admiral of the Fleet, the good and trusted servant of his country under two kings and a queen, had felt correctly Nelson's influence, and expressed himself with precision out of the fullness of his seaman's heart.
@@ -3334,7 +3332,7 @@ These are his words, and they are true. The dashing young frigate captain, the m
 "Exalt," he wrote, not "augment." And therein his feeling and his pen captured the very truth. Other men there were ready and able to add to the treasure of victories the British navy has given to the nation. It was the lot of Lord Nelson to exalt all this glory. Exalt! the word seems to be created for the man.
 
 ===Chinese===
-"Exalt（提升）"，他写道，而非"augment（增加）"。在这一点上，他的感情与他的笔触捕捉到了真理本身。有其他人准备好并且有能力为英国海军献给国家的胜利宝藏添砖加瓦。提升所有这些荣耀，是纳尔逊勋爵（Lord Nelson）的命运。Exalt！这个词仿佛就是为这个人而生的。
+“Exalt（提升）”，他写道，而非“augment（增加）”。在这一点上，他的感情与他的笔触捕捉到了真理本身。有其他人准备好并且有能力为英国海军献给国家的胜利宝藏添砖加瓦。提升所有这些荣耀，是纳尔逊勋爵（Lord Nelson）的命运。Exalt！这个词仿佛就是为这个人而生的。
 
 ## XLVII / 第四十七篇
 
@@ -3354,31 +3352,31 @@ It is too great for mere pride. It should make the seamen of today humble in the
 Whatever earthly affection he abandoned or grasped, the great Admiral was always, before all, beyond all, a lover of Fame. He loved her jealously, with an inextinguishable ardour and an insatiable desire—he loved her with a masterful devotion and an infinite trustfulness. In the plenitude of his passion he was an exacting lover. And she never betrayed the greatness of his trust! She attended him to the end of his life, and he died pressing her last gift (nineteen prizes) to his heart. "Anchor, Hardy—anchor!" was as much the cry of an ardent lover as of a consummate seaman. Thus he would hug to his breast the last gift of Fame.
 
 ===Chinese===
-无论他抛弃或攫取了什么样的人间情愫，这位伟大的海军上将始终——凌驾一切、超越一切——是荣誉的恋人。他嫉妒地爱着她，以不灭的热忱和不餍的渴望——他以主宰般的忠贞和无限的信任爱着她。在他的激情巅峰，他是一个苛求的爱人。而她从未辜负他那份伟大的信赖！她陪伴他直到生命的终点，他死时将她最后的礼物（十九件战利品）紧贴在心口。"抛锚，哈迪——抛锚！"这既是一位炽热情侣的呼喊，也是一位登峰造极的水手的遗言。就这样，他将荣誉的最后馈赠拥入了怀中。
+无论他抛弃或攫取了什么样的人间情愫，这位伟大的海军上将始终——凌驾一切、超越一切——是荣誉的恋人。他嫉妒地爱着她，以不灭的热忱和不餍的渴望——他以主宰般的忠贞和无限的信任爱着她。在他的激情巅峰，他是一个苛求的爱人。而她从未辜负他那份伟大的信赖！她陪伴他直到生命的终点，他死时将她最后的礼物（十九件战利品）紧贴在心口。“抛锚，哈迪——抛锚！”这既是一位炽热情侣的呼喊，也是一位登峰造极的水手的遗言。就这样，他将荣誉的最后馈赠拥入了怀中。
 
 ===Original===
 It was this ardour which made him great. He was a flaming example to the wooers of glorious fortune. There have been great officers before—Lord Hood, for instance, whom he himself regarded as the greatest sea officer England ever had. A long succession of great commanders opened the sea to the vast range of Nelson's genius. His time had come; and, after the great sea officers, the great naval tradition passed into the keeping of a great man. Not the least glory of the navy is that it understood Nelson. Lord Hood trusted him. Admiral Keith told him: "We can't spare you either as Captain or Admiral." Earl St. Vincent put into his hands, untrammelled by orders, a division of his fleet, and Sir Hyde Parker gave him two more ships at Copenhagen than he had asked for. So much for the chiefs; the rest of the navy surrendered to him their devoted affection, trust, and admiration. In return he gave them no less than his own exalted soul. He breathed into them his own ardour and his own ambition. In a few short years he revolutionized, not the strategy or tactics of sea-warfare, but the very conception of victory itself. And this is genius. In that alone, through the fidelity of his fortune and the power of his inspiration, he stands unique amongst the leaders of fleets and sailors. He brought heroism into the line of duty. Verily he is a terrible ancestor.
 
 ===Chinese===
-正是这股热忱造就了他的伟大。他是那些追逐辉煌命运者的炽烈楷模。此前并非没有伟大的军官——比如胡德勋爵（Lord Hood），纳尔逊本人认为他是英格兰有史以来最伟大的海军军官。一长列伟大的统帅为纳尔逊天才的广阔驰骋开辟了舞台。他的时代来临了；而在那些伟大的海军军官之后，伟大的海军传统便托付给了一位伟人。海军最不可忽视的荣耀之一，便是它理解了纳尔逊。胡德勋爵信任他。基思（Keith）海军上将对他说："无论当舰长还是上将，我们都离不开你。"圣文森特伯爵（Earl St. Vincent）不受任何命令约束地将一支分舰队交到他手中，海德·帕克爵士（Sir Hyde Parker）在哥本哈根给他的船比他请求的还多两艘。以上是首领们；海军其余的人则将他们由衷的爱戴、信任与仰慕一并献给了他。作为回报，他至少拿出了自己那颗高贵的灵魂。他将自身的热忱与雄心注入了他们体内。短短几年间，他变革了——不是海战的战略或战术——而是胜利概念本身。这就是天才。仅凭这一点，凭借命运的忠诚和感召的力量，他在舰队统帅和水手之中独树一帜。他将英雄主义带入了职责的行列。他确实是一位令人敬畏的先祖。
+正是这股热忱造就了他的伟大。他是那些追逐辉煌命运者的炽烈楷模。此前并非没有伟大的军官——比如胡德勋爵（Lord Hood），纳尔逊本人认为他是英格兰有史以来最伟大的海军军官。一长列伟大的统帅为纳尔逊天才的广阔驰骋开辟了舞台。他的时代来临了；而在那些伟大的海军军官之后，伟大的海军传统便托付给了一位伟人。海军最不可忽视的荣耀之一，便是它理解了纳尔逊。胡德勋爵信任他。基思（Keith）海军上将对他说：“无论当舰长还是上将，我们都离不开你。”圣文森特伯爵（Earl St. Vincent）不受任何命令约束地将一支分舰队交到他手中，海德·帕克爵士（Sir Hyde Parker）在哥本哈根给他的船比他请求的还多两艘。以上是首领们；海军其余的人则将他们由衷的爱戴、信任与仰慕一并献给了他。作为回报，他毫不吝惜地献出了自己那颗高贵的灵魂。他将自身的热忱与雄心注入了他们体内。短短几年间，他变革了——不是海战的战略或战术——而是胜利概念本身。这就是天才。仅凭这一点，凭借命运的忠诚和感召的力量，他在舰队统帅和水手之中独树一帜。他将英雄主义带入了职责的行列。他确实是一位令人敬畏的先祖。
 
 ===Original===
 And the men of his day loved him. They loved him not only as victorious armies have loved great commanders; they loved him with a more intimate feeling as one of themselves. In the words of a contemporary, he had "a most happy way of gaining the affectionate respect of all who had the felicity to serve under his command."
 
 ===Chinese===
-而他那个时代的人们爱戴他。他们爱戴他，不仅像胜利之师爱戴伟大的统帅那样；他们以一种更亲密的情愫，将他视为自己人。用一位同时代人的话说，他"有一种极为可亲的方式，赢得所有有幸在他麾下服役的人深情的敬意"。
+而他那个时代的人们爱戴他。他们爱戴他，不仅像胜利之师爱戴伟大的统帅那样；他们以一种更亲密的情愫，将他视为自己人。用一位同时代人的话说，他“有一种极为可亲的方式，赢得所有有幸在他麾下服役的人深情的敬意”。
 
 ===Original===
 To be so great and to remain so accessible to the affection of one's fellow-men is the mark of exceptional humanity. Lord Nelson's greatness was very human. It had a moral basis; it needed to feel itself surrounded by the warm devotion of a band of brothers. He was vain and tender. The love and admiration which the navy gave him so unreservedly soothed the restlessness of his professional pride. He trusted them as much as they trusted him. He was a seaman of seamen. Sir T. B. Martin states that he never conversed with any officer who had served under Nelson "without hearing the heartiest expressions of attachment to his person and admiration of his frank and conciliatory manner to his subordinates." And Sir Robert Stopford, who commanded one of the ships with which Nelson chased to the West Indies a fleet nearly double in number, says in a letter: "We are half-starved and otherwise inconvenienced by being so long out of port, but our reward is that we are with Nelson."
 
 ===Chinese===
-如此伟大而又如此平易近人、能为同伴之情所触及，这正是非凡人性的标志。纳尔逊勋爵的伟大是极其人性化的。它有道德的根基；它需要感受到被一班弟兄的热烈忠忱所包围。他虚荣而温柔。海军给予他的毫无保留的爱戴与仰慕，抚慰了他职业自尊中的焦躁不安。他信任他们，如同他们信任他。他是一位水手中的水手。T. B. 马丁爵士（Sir T. B. Martin）说，他从未与任何曾在纳尔逊麾下服役的军官交谈过，"不曾听到他们对他本人最由衷的依恋之情，以及对他坦率而宽和地对待下属的态度的钦佩。"罗伯特·斯托普福德爵士（Sir Robert Stopford）曾指挥纳尔逊追往西印度群岛的舰队中的一条船——那支追兵在数量上几乎只有对手的一半——他在一封信中写道："我们因久未靠港而半饥半饱，还有诸多不便，但我们的报酬就是我们与纳尔逊同在。"
+如此伟大而又如此平易近人、能为同伴之情所触及，这正是非凡人性的标志。纳尔逊勋爵的伟大是极其人性化的。它有道德的根基；它需要感受到被一班弟兄的热烈忠忱所包围。他虚荣而温柔。海军给予他的毫无保留的爱戴与仰慕，抚慰了他职业自尊中的焦躁不安。他信任他们，如同他们信任他。他是一位水手中的水手。T. B. 马丁爵士（Sir T. B. Martin）说，他从未与任何曾在纳尔逊麾下服役的军官交谈过，“不曾听到他们对他本人最由衷的依恋之情，以及对他坦率而宽和地对待下属的态度的钦佩。”罗伯特·斯托普福德爵士（Sir Robert Stopford）曾指挥纳尔逊追往西印度群岛的舰队中的一条船——那支追兵在数量上几乎只有对手的一半——他在一封信中写道：“我们因久未靠港而半饥半饱，还有诸多不便，但我们的报酬就是我们与纳尔逊同在。”
 
 ===Original===
 This heroic spirit of daring and endurance, in which all public and private differences were sunk throughout the whole fleet, is Lord Nelson's great legacy, triply sealed by the victorious impress of the Nile, Copenhagen, and Trafalgar. This is a legacy whose value the changes of time cannot affect. The men and the ships he knew how to lead lovingly to the work of courage and the reward of glory have passed away, but Nelson's uplifting touch remains in the standard of achievement he has set for all time. The principles of strategy may be immutable. It is certain they have been, and shall be again, disregarded from timidity, from blindness, through infirmity of purpose. The tactics of great captains on land and sea can be infinitely discussed. The first object of tactics is to close with the adversary on terms of the greatest possible advantage; yet no hard-and-fast rules can be drawn from experience, for this capital reason, amongst others—that the quality of the adversary is a variable element in the problem. The tactics of Lord Nelson have been amply discussed, with much pride and some profit. And yet, truly, they are already of but archaic interest. A very few years more and the hazardous difficulties of handling a fleet under canvas shall have passed beyond the conception of seamen who hold in trust for their country Lord Nelson's legacy of heroic spirit. The change in the character of the ships is too great and too radical. It is good and proper to study the acts of great men with thoughtful reverence, but already the precise intention of Lord Nelson's famous memorandum seems to lie under that veil which Time throws over the clearest conceptions of every great art. It must not be forgotten that this was the first time when Nelson, commanding in chief, had his opponents under way—the first time and the last. Had he lived, had there been other fleets left to oppose him, we would, perhaps, have learned something more of his greatness as a sea officer. Nothing could have been added to his greatness as a leader. All that can be affirmed is, that on no other day of his short and glorious career was Lord Nelson more splendidly true to his genius and to his country's fortune.
 
 ===Chinese===
-这股敢于冒险、坚忍不拔的英雄精神——在整个舰队中消弭了一切公私分歧——便是纳尔逊勋爵的伟大遗产，由尼罗河、哥本哈根和特拉法尔加（Trafalgar）三次胜利的印记三重封缄。这是一份岁月变迁无法损其价值的遗产。他所懂得如何以爱引领的那些人和船，已驶向了勇气的劳作与荣耀的回报，但纳尔逊那向上的触感留存于他为万世树立的成就标准之中。战略的原则或许恒久不变。但可以肯定的是，它们曾经、也将再次被漠视——出于怯懦、盲目，或意志的软弱。伟大将领在陆地与海上的战术可以无穷地讨论。战术的首要目标是以尽可能有利的条件与对手交锋；然而，从经验中无法抽出一成不变的规则，首要原因——及其他诸多原因——在于对手的素质本身是一个变数。纳尔逊勋爵的战术已被充分讨论过，伴随着诸多自豪和一些教益。然而，说真的，那些战术如今已只具有古旧的兴趣。再过几年，在帆下操驾舰队的艰险将超出那些为祖国守护纳尔逊英雄精神遗产的水手们的想象。船舶的性质发生了太大、太根本的变化。以敬慎之心研习伟人的事迹是好的、恰当的，但纳尔逊那份著名备忘录的确切意图，似乎已经蒙上了时间抛在一切伟大艺术最清晰概念上的那层纱幕。不可忘记的是，这是纳尔逊以全军统帅之身，首次将对手逼入航程之中——第一次，也是最后一次。倘若他活下来，倘若还有舰队留下来与他对阵，我们或许会更多地了解他作为海军军官的伟大。作为领袖的伟大则不可能再有增添。唯一可以肯定的是，在他短暂而辉煌的生涯中，没有哪一天比这一天更辉煌地忠实于他的天才与他的祖国的命运。
+这股敢于冒险、坚忍不拔的英雄精神——在整个舰队中消弭了一切公私分歧——便是纳尔逊勋爵的伟大遗产，由尼罗河、哥本哈根和特拉法尔加（Trafalgar）三次胜利的印记三重封缄。这是一份岁月变迁无法损其价值的遗产。那些他曾以爱引领、奔赴勇气的劳作与荣耀的回报的人和船，皆已逝去，但纳尔逊那向上的触感留存于他为万世树立的成就标准之中。战略的原则或许恒久不变。但可以肯定的是，它们曾经、也将再次被漠视——出于怯懦、盲目，或意志的软弱。伟大将领在陆地与海上的战术可以无穷地讨论。战术的首要目标是以尽可能有利的条件与对手交锋；然而，从经验中无法抽出一成不变的规则，首要原因——及其他诸多原因——在于对手的素质本身是一个变数。纳尔逊勋爵的战术已被充分讨论过，伴随着诸多自豪和一些教益。然而，说真的，那些战术如今已只具有古旧的兴趣。再过几年，在帆下操驾舰队的艰险将超出那些为祖国守护纳尔逊英雄精神遗产的水手们的想象。船舶的性质发生了太大、太根本的变化。以敬慎之心研习伟人的事迹是好的、恰当的，但纳尔逊那份著名备忘录的确切意图，似乎已经蒙上了时间抛在一切伟大艺术最清晰概念上的那层纱幕。不可忘记的是，这是纳尔逊以全军统帅之身，首次将对手逼入航程之中——第一次，也是最后一次。倘若他活下来，倘若还有舰队留下来与他对阵，我们或许会更多地了解他作为海军军官的伟大。作为领袖的伟大则不可能再有增添。唯一可以肯定的是，在他短暂而辉煌的生涯中，没有哪一天比这一天更辉煌地忠实于他的天才与他的祖国的命运。
 
 ### XLVIII / 第四十八篇
 
@@ -3396,7 +3394,7 @@ Against every risk, I have said; and the men of today, born and bred to the use 
 ===Chinese===
 现代海军人必定感到，将过往伟大海军将领的战术实践供奉于庄严记忆的殿堂之中的时刻已经到来。帆船时代的舰队战术受制于两点：舷侧纵射火力的致命性，以及一个依赖风力的指挥官在某个关键时刻发现部分舰队被无望地抛到下风处的恐惧。这两点是帆船战术的精髓，而动力与武器的革新已将这两点从现代战术问题中彻底消除。纳尔逊勋爵是第一个以信念和胆魄——以及对他麾下将士的无限信任——将这两点弃之不顾的人。这种信念、这种胆魄和这种信任，在那份著名的备忘录的字里行间格外醒目；那份备忘录不过是他在宣告自己的信仰——压倒性的火力优势是胜利的唯一途径，也是健全战术的唯一目标。在当时艰难的条件下，他为此而奋斗，仅此而已，冒着一切风险将信念付诸实践。在这份专一的信仰中，纳尔逊勋爵在我们眼中成了现代人的先驱。
 
-我说过"冒着一切风险"；而今天这些生于蒸汽、长于蒸汽的人，几乎无法想象那风险中有多少来自天气。除了在尼罗河海战（the Nile）——在那里，条件理想，敌舰队锚泊在浅水中——之外，纳尔逊勋爵在天气上并不走运。事实上，特内里费（Teneriffe）远征中令他失去一条手臂的，不过是一次相当罕见的风力中断。特拉法尔加日当天的天气与其说是不利，不如说是极度危险。
+我说过“冒着一切风险”；而今天这些生于蒸汽、长于蒸汽的人，几乎无法想象那风险中有多少来自天气。除了在尼罗河海战（the Nile）——在那里，条件理想，敌舰队锚泊在浅水中——之外，纳尔逊勋爵在天气上并不走运。事实上，特内里费（Teneriffe）远征中令他失去一条手臂的，不过是一次相当罕见的风力中断。特拉法尔加日当天的天气与其说是不利，不如说是极度危险。
 
 ===Original===
 It was one of these covered days of fitful sunshine, of light, unsteady winds, with a swell from the westward, and hazy in general, but with the land about the Cape at times distinctly visible. It has been my lot to look with reverence upon the very spot more than once, and for many hours together. All but thirty years ago, certain exceptional circumstances made me very familiar for a time with that bight in the Spanish coast which would be enclosed within a straight line drawn from Faro to Spartel. My well-remembered experience has convinced me that, in that corner of the ocean, once the wind has got to the northward of west (as it did on the 20th, taking the British fleet aback), appearances of westerly weather go for nothing, and that it is infinitely more likely to veer right round to the east than to shift back again. It was in those conditions that, at seven on the morning of the 21st, the signal for the fleet to bear up and steer east was made. Holding a clear recollection of these languid easterly sighs rippling unexpectedly against the run of the smooth swell, with no other warning than a ten-minutes' calm and a queer darkening of the coastline, I cannot think, without a gasp of professional awe, of that fateful moment. Perhaps personal experience, at a time of life when responsibility had a special freshness and importance, has induced me to exaggerate to myself the danger of the weather. The great Admiral and good seaman could read aright the signs of sea and sky, as his order to prepare to anchor at the end of the day sufficiently proves; but, all the same, the mere idea of these baffling easterly airs, coming on at any time within half an hour or so, after the firing of the first shot, is enough to take one's breath away, with the image of the rearmost ships of both divisions falling off, unmanageable, broadside on to the westerly swell, and of two British Admirals in desperate jeopardy. To this day I cannot free myself from the impression that, for some forty minutes, the fate of the great battle hung upon a breath of wind such as I have felt stealing from behind, as it were, upon my cheek while engaged in looking to the westward for the signs of the true weather.
@@ -3416,7 +3414,7 @@ Never more shall British seamen going into action have to trust the success of t
 This the navy of the Twenty Years' War knew well how to do, and never better than when Lord Nelson had breathed into its soul his own passion of honour and fame. It was a fortunate navy. Its victories were no mere smashing of helpless ships and massacres of cowed men. It was spared that cruel favour, for which no brave heart had ever prayed. It was fortunate in its adversaries. I say adversaries, for on recalling such proud memories we should avoid the word "enemies," whose hostile sound perpetuates the antagonisms and strife of nations, so irremediable perhaps, so fateful—and also so vain. War is one of the gifts of life; but, alas! no war appears so very necessary when time has laid its soothing hand upon the passionate misunderstandings and the passionate desires of great peoples. "*Le temps*," as a distinguished Frenchman has said, "*est un galant homme.*" He fosters the spirit of concord and justice, in whose work there is as much glory to be reaped as in the deeds of arms.
 
 ===Chinese===
-二十年战争的海军深谙此道，而做得最好的时刻，莫过于纳尔逊勋爵（Lord Nelson）将他自己对荣誉与声名的激情注入其灵魂之际。这是一支幸运的海军。它的胜利不是对无助船只的粉碎，不是对怯懦水手的屠杀。它被免除了那种残忍的恩宠——从来没有一颗勇敢的心为此祈祷过。它幸运地拥有它的对手。我说"对手"，因为回忆如此骄傲的往事时，我们应当避免使用"敌人"这个词——它那敌对的音调延续着民族之间的对抗与争斗，那些或许无可挽回、或许命定——但同样虚妄的对抗与争斗。战争是生命的馈赠之一；但是，唉！当时间将它抚慰的手放在伟大民族的激情误解与激情渴望之上时，没有哪场战争显得如此必要。"时间（*Le temps*），"一位杰出的法国人曾说，"是一位殷勤的绅士（*est un galant homme*）。"他培育着和谐与正义的精神，在这一精神的事业中，可以收获的荣耀不亚于任何武功。
+二十年战争的海军深谙此道，而做得最好的时刻，莫过于纳尔逊勋爵（Lord Nelson）将他自己对荣誉与声名的激情注入其灵魂之际。这是一支幸运的海军。它的胜利不是对无助船只的粉碎，不是对怯懦水手的屠杀。它被免除了那种残忍的恩宠——从来没有一颗勇敢的心为此祈祷过。它幸运地拥有它的对手。我说“对手”，因为回忆如此骄傲的往事时，我们应当避免使用“敌人”这个词——它那敌对的音调延续着民族之间的对抗与争斗，那些或许无可挽回、或许命定——但同样虚妄的对抗与争斗。战争是生命的馈赠之一；但是，唉！当时间将它抚慰的手放在伟大民族的激情误解与激情渴望之上时，没有哪场战争显得如此必要。“时间（*Le temps*），”一位杰出的法国人曾说，“是一位殷勤的绅士（*est un galant homme*）。”他培育着和谐与正义的精神，在这一精神的事业中，可以收获的荣耀不亚于任何武功。
 
 ===Original===
 One of them disorganized by revolutionary changes, the other rusted in the neglect of a decayed monarchy, the two fleets opposed to us entered the contest with odds against them from the first. By the merit of our daring and our faithfulness, and the genius of a great leader, we have in the course of the war augmented our advantage and kept it to the last. But in the exulting illusion of irresistible might a long series of military successes brings to a nation the less obvious aspect of such a fortune may perchance be lost to view. The old navy in its last days earned a fame that no belittling malevolence dare cavil at. And this supreme favour they owe to their adversaries alone.
@@ -3428,7 +3426,7 @@ One of them disorganized by revolutionary changes, the other rusted in the negle
 Deprived by an ill-starred fortune of that self-confidence which strengthens the hands of an armed host, impaired in skill but not in courage, it may safely be said that our adversaries managed yet to make a better fight of it in 1797 than they did in 1793. Later still, the resistance offered at the Nile was all, and more than all, that could be demanded from seamen, who, unless blind or without understanding, must have seen their doom sealed from the moment that the *Goliath*, bearing up under the bows of the *Guerrier*, took up an inshore berth. The combined fleets of 1805, just come out of port, and attended by nothing but the disturbing memories of reverses, presented to our approach a determined front, on which Captain Blackwood, in a knightly spirit, congratulated his Admiral. By the exertions of their valour our adversaries have but added a greater lustre to our arms. No friend could have done more, for even in war, which severs for a time all the sentiments of human fellowship, this subtle bond of association remains between brave men—that the final testimony to the value of victory must be received at the hands of the vanquished.
 
 ===Chinese===
-被厄运剥夺了那使武装力量倍增勇气的自信，技艺虽有减损但勇气未衰，可以说我们的对手在1797年打了一场比1793年更好的仗。再后来，他们在尼罗河口（the Nile）的抵抗，是所能要求水手的一切，甚至超出了要求——除非是瞎子或懵懂之人，否则他们一定从"歌利亚号"（Goliath）从"勇士号"（Guerrier）的船首下方穿过、抢占近岸泊位的那一刻起，便已看到自己的命运已定。1805年的联合舰队刚刚驶出港口，身后只有挫败的令人不安的记忆，却在我们逼近时摆出了决一死战的阵势——布莱克伍德舰长（Captain Blackwood）以骑士般的气度为此向他的海军上将致贺。凭借他们英勇的付出，我们的对手不过为我们的武勋增添了更大的光辉。没有朋友能做得更多，因为即便在战争中——战争暂时割断了人类同胞情谊的一切纽带——勇敢者之间仍然维系着这条微妙的纽带：胜利的最终证词必须由战败者来授予。
+被厄运剥夺了那使武装力量倍增勇气的自信，技艺虽有减损但勇气未衰，可以说我们的对手在1797年打了一场比1793年更好的仗。再后来，他们在尼罗河口（the Nile）的抵抗，是所能要求水手的一切，甚至超出了要求——除非是瞎子或懵懂之人，否则他们一定从“歌利亚号”（Goliath）从“勇士号”（Guerrier）的船首下方穿过、抢占近岸泊位的那一刻起，便已看到自己的命运已定。1805年的联合舰队刚刚驶出港口，身后只有挫败的令人不安的记忆，却在我们逼近时摆出了决一死战的阵势——布莱克伍德舰长（Captain Blackwood）以骑士般的气度为此向他的海军上将致贺。凭借他们英勇的付出，我们的对手不过为我们的武勋增添了更大的光辉。没有朋友能做得更多，因为即便在战争中——战争暂时割断了人类同胞情谊的一切纽带——勇敢者之间仍然维系着这条微妙的纽带：胜利的最终证词必须由战败者来授予。
 
 ===Original===
 Those who from the heat of that battle sank together to their repose in the cool depths of the ocean would not understand the watchwords of our day, would gaze with amazed eyes at the engines of our strife. All passes, all changes: the animosity of peoples, the handling of fleets, the forms of ships; and even the sea itself seems to wear a different and diminished aspect from the sea of Lord Nelson's day. In this ceaseless rush of shadows and shades, that, like the fantastic forms of clouds cast darkly upon the waters on a windy day, fly past us to fall headlong below the hard edge of an implacable horizon, we must turn to the national spirit, which, superior in its force and continuity to good and evil fortune, can alone give us the feeling of an enduring existence and of an invincible power against the fates.
@@ -3440,4 +3438,4 @@ Those who from the heat of that battle sank together to their repose in the cool
 Like a subtle and mysterious elixir poured into the perishable clay of successive generations, it grows in truth, splendour, and potency with the march of ages. In its incorruptible flow all round the globe of the earth it preserves from the decay and forgetfulness of death the greatness of our great men, and amongst them the passionate and gentle greatness of Nelson, the nature of whose genius was, on the faith of a brave seaman and distinguished Admiral, such as to "Exalt the glory of our nation."
 
 ===Chinese===
-如同一种微妙而神秘的灵药，注入一代又一代凡俗的陶土之躯，它随着岁月的脚步在真理、光辉与力量中生长。在它环绕地球那不腐不朽的奔流中，它将我们伟大人物的伟大从死亡的腐蚀与遗忘中保存下来，而在他们中间，有纳尔逊那激情而温柔的伟大——据一位勇敢的水手和杰出的海军上将的见证，他的天才之本质，足以"光耀吾国之荣"。
+如同一种微妙而神秘的灵药，注入一代又一代凡俗的陶土之躯，它随着岁月的脚步在真理、光辉与力量中生长。在它环绕地球那不腐不朽的奔流中，它将我们伟大人物的伟大从死亡的腐蚀与遗忘中保存下来，而在他们中间，有纳尔逊那激情而温柔的伟大——据一位勇敢的水手和杰出的海军上将的见证，他的天才之本质，足以“光耀吾国之荣”。

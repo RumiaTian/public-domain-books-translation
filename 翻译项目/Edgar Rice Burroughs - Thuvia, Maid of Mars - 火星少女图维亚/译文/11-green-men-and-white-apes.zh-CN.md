@@ -136,7 +136,8 @@ Carthoris had read of the existence of tribes of apes that seemed to be progress
 As he glanced about the courtyard, he saw fully fifty of the hideous beasts, squatting on their haunches, and at a little distance from him another human being, closely guarded.
 
 ===Chinese===
-在地下通道里疾行了半个多钟头——地下通道是巴苏姆一切城池，无论今古，的共同特色——掳他的人忽然钻进一座院子的月光里，这里离中央广场已经很远。
+
+在地下通道里疾行了半个多钟头——地下通道是巴苏姆古今一切城池的共同特色——掳他的人忽然钻进一座院子的月光里，这里离中央广场已经很远。
 
 卡托里斯立刻看出，自己落在了巴苏姆大白猿一个部族的手里。先前让他认不准袭击者身份的，只有他们胸口的毛——因为大白猿除了头顶那一蓬炸开的乱毛，浑身是光的。
 
@@ -236,7 +237,8 @@ Kar Komak laughed.
 “You forget,” he said, “that they are but thin air﻿—figments of my brain. They will vanish, unscathed, when we have no further need for them. Praised be your first ancestor, redman, that you thought of this chance in time! It would never have occurred to me to imagine that I might wield the same power that brought me into existence.”
 
 ===Chinese===
-猿群怒啸着跳起来迎击。一阵箭雨半路迎头罩下，打翻了一打畜生，滚在地上没了声息。随后猿群与对手短兵相接。他们全部心神都被进攻者占了——连看守也撇下俘虏加入战团。
+
+猿群怒啸着跳起来迎击。一阵箭雨半路迎头罩下，打翻了十来头畜生，滚在地上没了声息。随后猿群与对手短兵相接。他们全部心神都被进攻者占了——连看守也撇下俘虏加入战团。
 
 「走！」卡·科马克低声道，「趁我那些弓手引开他们的注意，咱们现在可以逃了。」
 
@@ -336,6 +338,7 @@ The other bull, still squealing and enraged, followed after his fellow. There wa
 Even in the hands of the giant green men bridle reins would be hopelessly futile against the mad savagery and mastodonic strength of the thoat, and so they are guided by that strange telepathic power with which the men of Mars have learned to communicate in a crude way with the lower orders of their planet.
 
 ===Chinese===
+
 卡托里斯立刻猜破他们的错误，并加以利用。他知道，杀戮的快感会让他们即便发觉了误会也再打个没完，除非真凶现身岔开他们的注意。于是他抓紧时间继续穿过屋子，奔向对面那道门——门通向里面的围场，凶悍的索阿特正在那里嘶叫着互相打斗。
 
 一到这儿，摆在面前的可不是轻松差事。逮住并骑上这样一头惯常暴怒、桀骜难驯的畜生，即便在最好的条件下也绝非儿戏；何况眼下分秒必争、又须屏息敛声——换一个不像大统领之子那样足智多谋、乐观豁达的人，多半要觉得全然无望了。
@@ -348,7 +351,7 @@ Even in the hands of the giant green men bridle reins would be hopelessly futile
 
 另一头雄兽兀自嘶叫着、怒气冲冲，跟着同伴去了。两头都没笼头，因为这些奇特的生灵全凭暗示驾驭——它们若肯受驾驭的话。
 
-即便在绿人巨汉手里，缰绳笼头对付索阿特的疯狂凶暴和巨象般的力量也是全然无用，所以驭使他们的是那种奇异的心灵感应力——火星人凭它学会了与这颗行星上的低等生灵作粗浅的沟通。
+即便在绿人巨汉手里，缰绳笼头对付索阿特的疯狂凶暴和巨象般的力量也是全然无用，所以驭使它们的是那种奇异的心灵感应力——火星人凭它学会了与这颗行星上的低等生灵作粗浅的沟通。
 
 ===Original===
 With difficulty Carthoris urged the two beasts to the gate, where, leaning down, he raised the latch. Then the thoat that he was riding placed his great shoulder to the skeel-wood planking, pushed through, and a moment later the man and the two beasts were swinging silently down the avenue to the edge of the plaza, where Kar Komak hid.

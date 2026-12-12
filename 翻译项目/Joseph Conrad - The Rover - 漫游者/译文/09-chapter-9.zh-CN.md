@@ -116,7 +116,7 @@ On the afterdeck Michel was keeping a lookout. He had carried out the orders he 
 These words brought instantly a deathlike silence. Michel ceased to grin. He wondered at the power of these few words of a foreign language.
 
 ===Chinese===
-后甲板上，米歇尔正在放哨。他在升降口那儿已经把接到的命令一一照办了。那扇舱门除了用一眼便看得见的挂锁锁牢之外，还用一根小帆桁顶住，叫它稳如磐石。那如雷的闷响仿佛是从它这纹丝不动的躯体里魔法般地发出来的。它停了一小会儿，能听见一种心神错乱似的、绵绵不绝的低吼。接着那闷雷般的响声又起。米歇尔报告道：
+后甲板上，米歇尔正在放哨。他已经把在井边接到的命令一一照办了。那扇舱门除了用一眼便看得见的挂锁锁牢之外，还用一根小帆桁顶住，叫它稳如磐石。那如雷的闷响仿佛是从它这纹丝不动的躯体里魔法般地发出来的。它停了一小会儿，能听见一种心神错乱似的、绵绵不绝的低吼。接着那闷雷般的响声又起。米歇尔报告道：
 
 “这是他第三回闹这一出了。”
 
@@ -142,7 +142,7 @@ Down there the man with the bandaged head was hanging on to the table and sweari
 ===Chinese===
 下面，那个头上缠着绷带的人正扒着桌子，有气无力地一刻不停地骂着脏话。佩罗尔带着一种饶有兴味、似曾相识的神情听了一阵——就像听一支许多年前听过的曲子那样——然后用一声低沉的嗓门止住了它：
 
-“够了。”短短一阵沉默之后，他又补了一句：“你瞧着*bien malade，hein*（病得不轻吧，嗯）？就是你们说的 sick。”说这话的口气纵然算不上温柔，却也绝无敌意。“咱们来补救补救。”
+“够了。”短短一阵沉默之后，他又补了一句：“你瞧着*bien malade，hein*（病得不轻吧，嗯）？就是你们说的“病了”（sick）。”说这话的口气纵然算不上温柔，却也绝无敌意。“咱们来补救补救。”
 
 ===Original===
 “Who are you?” asked the prisoner, looking frightened and throwing his arm up quickly to guard his head against the coming blow. But Peyrol’s uplifted hand fell only on his shoulder in a hearty slap which made him sit down suddenly on a locker in a partly collapsed attitude and unable to speak. But though very much dazed, he was able to watch Peyrol open a cupboard and produce from there a small demijohn and two tin cups. He took heart to say plaintively: “My throat’s like tinder,” and then suspiciously: “Was it you who broke my head?”
@@ -402,7 +402,7 @@ Peyrol’s patience was positively angelic.
 
 “你可别说那条塔尔塔纳的闲话，”他郑重其事地说道，把每一个字咬得尽可能清晰。“我跟你说过，她跟别的塔尔塔纳不一样。那是因为她是一条信使船。她每回出海，都要冲着你们英国所有的巡洋舰做一个 *pied-de-nez*——就是你们说的把大拇指按在鼻尖上那种嘲弄的手势。我不妨告诉你，因为你是我的俘虏。这会儿起，你很快就要学会法国话了。”
 
-“你到底是谁？是这玩意儿的看护人，还是怎么的？”毫不气馁的西蒙斯问道。可佩罗尔那讳莫如深的沉默，到末了似乎反倒把他镇住了。他变得垂头丧气起来，开始有气无力地咒骂起一切乘小艇出动的差事，咒骂大舢板上的那个舵手，还有他自己那倒霉透顶的运气。
+“你到底是谁？是这玩意儿的看护人，还是怎么的？”毫不气馁的西蒙斯问道。可佩罗尔那讳莫如深的沉默，到末了似乎反倒把他镇住了。他变得垂头丧气起来，开始有气无力地咒骂起一切乘小艇出动的差事，咒骂小艇上的那个舵手，还有他自己那倒霉透顶的运气。
 
 ===Original===
 Peyrol sat alert and attentive like a man interested in an experiment, while after a moment Symons’ face began to look as if he had been hit with a club again, but not as hard as before. A film came over his round eyes and the words “fishy *marinero*” made their way out of his lips in a sort of deathbed voice. Yet such was the hardness of his head that he actually rallied enough to address Peyrol in an ingratiating tone.

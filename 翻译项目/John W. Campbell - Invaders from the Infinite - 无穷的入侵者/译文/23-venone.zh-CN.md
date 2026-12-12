@@ -162,7 +162,8 @@ Quickly Zezdon Afthen told Arcot what he had learned.
 The sun of Venone was close, now, and Arcot prepared to use as he intended the little space machine he had made. Morey took it, and went away from the *Thought* flying on its time field. The ship had been stocked with lead fuel for its matter-burning generators from the supply that had been brought on the *Thought* for emergencies, and the air had come from the *Thought*’s great tanks. Morey was going to Venone ahead of the *Thought* to scout—“to see many of the important men of Venone and find out from them what I can of the relationship between Venone and Thett.”
 
 ===Chinese===
-泽兹登·阿夫森率先出手。两艘船以难以想象的速度并肩疾驰，那两个维诺恩人则在意志之力中较起了劲。
+
+泽兹登·阿夫森率先出手。两艘船以难以想象的速度并肩疾驰，两人则在意志之力中较起了劲。
 
 泽兹登·阿夫森很快便把探得的结果告诉了阿科特。
 

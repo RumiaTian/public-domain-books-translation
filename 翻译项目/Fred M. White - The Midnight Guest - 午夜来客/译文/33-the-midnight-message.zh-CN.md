@@ -1,4 +1,4 @@
-## XXXII The Midnight Message / 第三十二章 午夜消息
+## XXXII The Midnight Message / 第三十三章 午夜消息
 
 ===Original===
 It was with the greatest difficulty that Walter restrained himself. He dared not look round again until Silva’s back was turned and the Italian returned to the house. Even then it would have been impolitic to make a sign, for there might be prying, suspicious eyes looking from other windows who would understand, and then the whole of Venables’ ingenious scheme would be wasted. Turning sideways, Walter glanced up again. It seemed to him that he could still catch the outline of Vera’s figure. Then a desperate idea occurred to him. He stooped down and went through all the motions of patting and caressing some favourite animal. There was just the outside chance that Vera might take this as an allusion to Bruno, and the knowledge that the dog had put her friends on her track. The girl was sharp and quick enough, and she might easily, in the light of events, guess the identity of the trio on the lawn. Before Walter could speak, Venables glanced in his direction and smiled.

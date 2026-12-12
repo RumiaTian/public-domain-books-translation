@@ -92,9 +92,10 @@ This reference to the tall and stately mistress of the house raised a general la
 “Nonsense, Madeleine! I’m only joking. Of course I’ll go to the hotel. Only too glad to accommodate Miss Morton. Forget it, girl; I assure you I don’t mind a bit. I’ll pack up a few traps after dinner and skip down to the picturesque, if rather ostentatious, Mapleton Inn.”
 
 ===Chinese===
+
 随后两人便踱到茶几旁马德琳的座处。她正读着一封刚送到的电报，笑着向汤姆解释说，这封信要给他添点小小的麻烦。
 
-“莫顿小姐（Miss Morton）到底还是决定来参加婚礼了，”她说，“她先前写信告诉我说不来了，看样子又变了主意。我知道，这要求听着实在荒唐，可这么大一所房子，除了你住的那间，再没有多余的房间给她了。你想呀，一间卧室做了‘礼品间’，一间明天要留给斯凯勒，伴娘们又占了一间，除了我们自家的屋子，再加上宾客们已经住下的，就再没有了。我真不愿开这个口，汤姆，可你能不能搬去旅馆住？”
+“莫顿小姐（Miss Morton）到底还是决定来参加婚礼了，”她说，“她先前写信告诉我说不来了，看样子又变了主意。我知道，这要求听着实在荒唐，可这么大一所房子，除了你住的那间，再没有多余的房间给她了。你想呀，一间卧室做了‘存放贺礼的屋子’，一间明天要留给斯凯勒，伴娘们又占了一间，除了我们自家的屋子，再加上宾客们已经住下的，就再没有了。我真不愿开这个口，汤姆，可你能不能搬去旅馆住？”
 
 “没问题，亲爱的玛迪；乐意效劳。只可惜啊，你自主张罗待客的最后一天，偏要把我扫地出门。明天那位气派十足的大领主就要成为这里的主人了，我那怯生生的小马德琳，可就再不能自己说了算喽。”
 
@@ -248,11 +249,12 @@ As Fessenden watched Madeleine, she changed swiftly from a perturbed, troubled g
 “I didn’t come exactly out of kindness,” said Miss Morton, “but because I desired to come. I hope you are quite well. Will you give me some tea?”
 
 ===Chinese===
+
 “您认识多萝西·伯特（Dorothy Burt）吗？”马德琳终于脱口而出，仿佛这话是被硬生生从她嘴里挤出来的。
 
 “不认识，”费森登愕然道，“这个名字我从来没有听见过。她是谁？”
 
-“嘘！她什么也不是——比什么都不是还不如。往后别再向我提起她——对任何人也别提。啊，莫顿小姐来了。”
+“嘘！她谁也不是——连无名小卒都算不上。往后别再向我提起她——对任何人也别提。啊，莫顿小姐来了。”
 
 费森登眼看着马德琳霎时间换了一个人：方才还是心绪烦乱的姑娘，转眼已是谦和有礼、圆熟周到的女主人。
 

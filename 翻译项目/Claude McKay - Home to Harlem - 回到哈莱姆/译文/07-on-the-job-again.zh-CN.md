@@ -16,7 +16,8 @@ Jake was working longshore. Hooking barrels and boxes, wrestling with chains and
 He never took money from her. If he gambled away his own and was short, he borrowed from Nije Gridley, the longshoreman broker. Nije Gridley was a tall, thin, shiny black man. His long eyelashes gave his sharp eyes a sleepy appearance, but he was always wide awake. Before Jake was shipped to France, Nije had a rooming-house in Harlem’s Fifth Avenue, worked a little at long-shoring himself, and lent money on the checks of the hard-gambling boys. Now he had three rooming-houses, one of which, free of mortgage, he owned. His lean belly bore a heavy gold chain and he strutted Fifth and Lenox in a ministerial crow-black suit. With the war boom of wages, the boys had gambled heavily and borrowed recklessly.
 
 ===Chinese===
-杰克在码头扛活。挂钩吊桶吊箱，跟铁链和吊车较劲。这一回他没捞到小工头的差事。可这他并不犯愁。他这么条黑大个，对地位不地位的，怀着十成的轻蔑。有些日子，他就在罗丝、「老杜克」酒馆和「迪克西·雷德」（Dixie Red）的弹子房之间，把一天分作三份。
+
+杰克在码头扛活。挂钩吊桶吊箱，跟铁链和吊车较劲。这一回他没捞到小工头的差事。可这他并不犯愁。他这么条黑大个，对地位不地位的，怀着十成的轻蔑。有些日子，他就在罗丝、「老杜克」酒馆和「迪克西·雷德」弹子房（Dixie Red』s poolroom）之间，把一天分作三份。
 
 他从没拿过她的钱。自己的钱赌光了、手头短了，就去找码头工里的放债人尼杰·格里德利（Nije Gridley）借。尼杰·格里德利是个瘦高个的黑人，浑身油亮。长长的睫毛给他那双锐利的眼睛添了一副睡意惺忪的相貌，可他永远醒得十足。杰克被运去法国之前，尼杰在哈莱姆第五大道开着一幢寄宿屋，自己偶尔也下码头扛几天活，又专给那些赌红了眼的小子们凭工资单放债。如今他名下已有三幢寄宿屋，其中一幢还清了押款，完全归他自己。他那精瘦的肚皮上坠一条沉甸甸的金链，穿一身牧师气派的乌黑西装，在第五大道和勒诺克斯大道之间大摇大摆。趁着大战工资高涨的东风，小子们赌得凶，借得也狠。
 
@@ -104,7 +105,8 @@ At Dixie Red’s poolroom that evening there were some fellows with bandaged arm
 “They done jumped on me soon as I turned mah black moon on that li’l saloon tha’s catering to us niggers. Heabenly God! But if the stars them didn’t twinkle way down in mah eyes. But easy, easy, old man, I got out mah shaving steel and draws it down the goosey flesh o’ one o’ them, and, buddy, you shoulda heah him squeal.﻿ ﻿… The pohlice?” His massive mouth molded the words to its own form, “They tooks me, yes, but tunned me loose by’n’by. They’s with us this time, boh, but, Lawdy! if they hadn’t did entervention I woulda gutted gizzard and kidney outa that white tripe.”
 
 ===Chinese===
-那天晚上，「迪克西·雷德」的弹子房里有几个胳膊缠着绷带、脑袋裹着纱布的家伙。一个铁打般沉、蓝黑肤色的小伙子（背地里人家叫他「肝嘴唇」，因为他那两片嘴唇厚得像块板子）胳膊吊在三角巾里，跟杰克讲起自己怎么落到了这般田地。
+
+那天晚上，「迪克西·雷德」弹子房里有几个胳膊缠着绷带、脑袋裹着纱布的家伙。一个铁打般沉、蓝黑肤色的小伙子（背地里人家叫他「肝嘴唇」，因为他那两片嘴唇厚得像块板子）胳膊吊在三角巾里，跟杰克讲起自己怎么落到了这般田地。
 
 「我刚把我的黑月亮掉向那家伺候咱们黑鬼的小酒馆，他们就一齐扑上来揍我。老天爷在上！好家伙，那些星星可不就一路闪进了我的眼底。可是别慌，别慌，老哥，我掏出我的刮脸钢刀，顺他们一个的鸡皮疙瘩肉拉了下去，兄弟，你真该听听他嚎的那一声。……警察？」他那张大嘴把这些字音捏成了它自个儿的形状，「他们把我带走了，没错，可后来又把我放了。这一回他们向着咱们，兄弟。不过老天爷！要不是他们横插一手，我准把那坨白下水里的肫啊腰啊全掏出来。」
 

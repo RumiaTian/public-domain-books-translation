@@ -192,8 +192,6 @@ And Tom-Tom sat up, his fingers tugging at the clamps that imprisoned him.
 
 汤姆-汤姆坐了起来，手指扯着拘住它的夹子。
 
----
-
 ===Original===
 The Los Angeles papers made little enough fuss over the death of old Bratton. True, he was murdered﻿—they found him stabbed, lying face down across the threshold of his rear room that was jammed full of strange mechanical junk﻿—but the murder of a janitor is not really big crime news in a city the size of Los Angeles.
 
@@ -238,7 +236,7 @@ He admitted a part in the kidnapping and ransom collection. He described the cel
 
 肉票获释后讲起被囚的经历：一间阴湿的地窖，蒙着眼，戴着镣。有一回，一瞥之间他看见一个看押人，长相酷似前科档案照里的朱尼·索尔茨，可那人显然不当家。事实上，那人对一个发号施令的尖利而专断的嗓音恭恭敬敬地听着。而那尖嗓子的主人有一次走近他被绑着的椅子；声音发出的位置离地窖地面非常、非常近，仿佛说话者身高不过两英尺。
 
-一个又矮又尖的家伙！难道是哪个娃娃在统率这伙亡命徒？法律界的智者们更倾向于认为这是巧妙的伪装——发令者蹲得低、捏着嗓子说话，免得被认出来。对几家乌烟瘴气的酒馆进行了一番讲究章法的大网捞捕之后，警方捞到迪尔森旧部中的一员，并被巧妙地——虽说粗暴了点——撬开了嘴。
+一个又矮又尖的家伙！难道是哪个娃娃在统率这伙亡命徒？法律界的智者们更倾向于认为这是巧妙的伪装——发令者蹲得低、捏着嗓子说话，免得被认出来。对几家乌烟瘴气的酒馆进行了一番讲究章法的大网捞捕之后，警方捞到迪尔森旧部中的一员，并巧妙地——虽说粗暴了点——撬开了他的嘴。
 
 他承认参与了绑票和收赎金。他交代地窖窝点在城郊一处破败地段。他指名道姓地咬出了几个同伙，包括朱尼·索尔茨。可审讯的人一碰到索尔特帮真正老大的话题，他嘴巴啪地一下就闭死了。不是朱尼·索尔茨——朱尼只是个幌子。不是，警局档案里查得到的都不是，他脸色发白地一口咬定，再多一个字也不说。要杀便杀，他的话已经说完了。
 
@@ -337,8 +335,6 @@ On the same day, police, federal agents, newspapers and the public generally wer
 他被人从背后用一圈细而结实的绳索勒住了喉咙。自杀？可那绳索被拽进了那道小小的通气孔，牢牢系在孔内上方深处一根凸出的铆钉上。
 
 同一天，警方、联邦探员、报界和广大公众都被一条消息搅得沸沸扬扬：红遍舞台、银幕和广播的女低音明星香农·科尔，在贝弗利山的卧室里遭了绑架。毫无线索，于是调查转向她的熟人，其中有刚从舞台、银幕和广播界退下来的本·加斯孔。
-
----
 
 ===Original===
 Benjamin Franklin Gascon left the office of the Los Angeles chief of detectives, where he had spent a most trying forenoon convincing his interrogators that he had no idea why he should be brought into the case. He knew nothing of the underworld. True, he knew Miss Cole professionally, but﻿—and his face was rueful﻿—had no reason to count himself a really close friend of hers. He had not seen her since the termination of their latest radio assignment. His personal affairs, meanwhile, were quite open to investigation; he had grown weary of ventriloquism, and had retired to live on the income from his investments. Later, he might resume his earlier profession, medicine. He was attending lectures now at the University of California in Los Angeles. And once again, he had no idea of how he was being brought into this case, or of who could have kidnapped Miss Cole.
@@ -634,8 +630,6 @@ Gascon spun around. A moment ago he had put his hand on the doorknob. When he ha
 
 “进来吧，加斯管，”木偶汤姆-汤姆命令道。
 
----
-
 ===Original===
 Tom-Tom did not look as Gascon had remembered him. The checked jacket was filthy and frayed, and in the breast of it was a round black hole the size of a fingertip. The paint had been flaked away from the comical face, one broad ear was half broken off, the wig was tousled and matted. And the eyes goggled no more in the clownish fashion that had been made so famous in publicity photographs. They crouched deep in Tom-Tom’s wooden face and glowed greenly, like the eyes of a meat-eating animal.
 
@@ -671,8 +665,6 @@ His wooden hand moved across the desktop and touched a button. A section of the 
 它的木头手横过桌面，按下一个按钮。一面墙像舞台幕布似的滑开，露出一个衣橱门大小的开口。开口装着金属栅栏。栅栏后面站着香农·科尔，长长的黑发凌乱，脸色苍白，金线锦缎的睡衣皱巴巴的。
 
 “本！”她声音发哽地说。“它把你也抓来了？”
-
----
 
 ===Original===
 Gascon exclaimed, and turned as if to spring toward the grating. But at the same instant, with a swiftness that was more than a cat’s, Tom-Tom also moved. He seemed to fly across his desk as though flung by a catapult. His hard head struck Gascon’s stomach, doubling him up, and then Tom-Tom’s arms whipped around Gascon’s ankles, dragging them sidewise. Down fell the ventriloquist, heavily and clumsily. The gun flew from his hand, bouncing on the floor like a ball. Tom-Tom caught it in mid-bounce, and lifted it with both hands.
@@ -898,8 +890,6 @@ Gascon decided to think such thoughts with the greatest stealth. If Tom-Tom coul
 
 加斯孔打定主意，这类念头要想得万分隐秘。倘若汤姆-汤姆能窥破它们，就要出大事了。他脱掉外衣，带着生死攸关的郑重，动手干起了机器人的活计。
 
----
-
 ===Original===
 Morning had probably come to the outside world. Gascon, wan and weary, stepped back and mopped his brow with a shirt sleeve. Tom-Tom spoke from where he sat cross-legged on the bench beside the controls.
 
@@ -938,7 +928,7 @@ Simple reactions﻿—and Tom-Tom had sprung up from his birthcouch to kill the 
 
 简单的反应——而汤姆-汤姆当年正是从产床上蹦起来，杀了赐它生命的人。加斯孔把脑线接到充作神经的接线柱上时，双手微微发颤。汤姆-汤姆亲自拿一块盖板扣上开口，用烙铁焊死。
 
-“我自己的脑子，装在这木头脑壳里，有装甲护着，”它评点道。“子弹也好斧头也好，都够不着。至于星期五这儿的脑子，除非从头顶上头够下来，谁也伤不着。它个子够高，想从顶上够可不容易，对吧，加斯管？”
+“我自己的脑子，装在这木头脑壳里，有装甲护着，”它评点道。“子弹也好斧头也好，都够不着。至于星期五这儿的脑子，除非从头顶上方够下来，谁也伤不着。它个子够高，想从顶上够可不容易，对吧，加斯管？”
 
 “没错，”加斯孔点头，脑海里浮出一幅画面：那大金属家伙弯下腰去，露出那块焊死的软肋。汤姆-汤姆和他把引线夹上了手腕、脚踝和脖颈。
 
@@ -1063,8 +1053,6 @@ Shannon said one thing: “Ben, how much can we tell the police?”
 香农只说了一句话：“本，这些事我们能跟警察说多少？”
 
 “问题不在于能说多少，”加斯孔字字千钧地答道，“而在于能少说多少。”
-
----
 
 ===Original===
 When Autumn returned, Ben Gascon was on the air again after all. His sponsors feared that his marriage to Shannon Cole might damage their popularity as co-stars, but radio fans showed quite the opposite reaction. Gascon introduced a fresh note in the form of a new dummy, which he named Jack Duffy, a greenhorn character with a husky voice instead of a shrill one and rural humor instead of cocktail-hour repartee.

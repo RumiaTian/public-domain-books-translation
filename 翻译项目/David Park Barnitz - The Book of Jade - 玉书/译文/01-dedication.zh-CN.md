@@ -6,8 +6,9 @@ To the Memory
  **Charles Baudelaire**
 
 ===Chinese===
-谨以纪念
 
- 
+谨此
 
- **夏尔·波德莱尔（Charles Baudelaire）**
+纪念
+
+**夏尔·波德莱尔（Charles Baudelaire）**

@@ -16,7 +16,7 @@ We—or, rather, they, for I had hardly had two glimpses of salt water in my lif
 The thing (I will not call her a ship twice in the same half-hour) leaked. She leaked fully, generously, overflowingly, all over—like a basket. I took an enthusiastic part in the excitement caused by that last infirmity of noble ships, without concerning myself much with the why or the wherefore. The surmise of my maturer years is that, bored by her interminable life, the venerable antiquity was simply yawning with ennui at every seam. But at the time I did not know; I knew generally very little, and least of all what I was doing in that galère.
 
 ===Chinese===
-那玩意儿——我不会在同一个半小时里叫它两次"船"——漏水。她漏得很彻底、很慷慨、很汹涌，到处都漏——像一只篮子。我热情洋溢地参与了由高贵船只这最后的痼疾所引起的骚动，并不太关心缘由。以我后来更成熟的推测来看，大概是那条老古董厌倦了她漫长的一生，在每一道接缝处打着无聊的哈欠。但当时我什么都不知道；我总体上知之甚少，尤其不知道自己在那条破船（galère）上干什么。
+那玩意儿——我不会在同一个半小时里叫它两次“船”——漏水。她漏得很彻底、很慷慨、很汹涌，到处都漏——像一只篮子。我热情洋溢地参与了由高贵船只这最后的痼疾所引起的骚动，并不太关心缘由。以我后来更成熟的推测来看，大概是那条老古董厌倦了她漫长的一生，在每一道接缝处打着无聊的哈欠。但当时我什么都不知道；我总体上知之甚少，尤其不知道自己在那条破船（galère）上干什么。
 
 ===Original===
 I remember that, exactly as in the comedy of Molière, my uncle asked the precise question in the very words—not of my confidential valet, however, but across great distances of land, in a letter whose mocking but indulgent turn ill concealed his almost paternal anxiety. I fancy I tried to convey to him my (utterly unfounded) impression that the West Indies awaited my coming. I had to go there. It was a sort of mystic conviction—something in the nature of a call. But it was difficult to state intelligibly the grounds of this belief to that man of rigorous logic, if of infinite charity.

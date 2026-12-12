@@ -6,9 +6,9 @@ As the parliament of Erl ran down the hill they ran into the dusk of evening. Gr
 And so they came to the holy place of the Freer, which lay on the side of the village that was towards the witch’s hill. And it was the hour at which he was wont to celebrate after-bird-song, as they named the singing that they sang in the holy place when all the birds were home. But the Freer was not within his holy place; he stood in the cold night air on the upper step without it, his face turned towards Elfland. He had on his sacred robe with its border of purple, and the emblem of gold round his neck; but the door of his holy place was shut and his back was towards it. They wondered to see him stand thus.
 
 ===Chinese===
-当厄尔议会的人跑下山时，他们跑进了暮色之中。那暮色灰蒙蒙地笼罩在山谷里，浮于溪流升起的薄雾之上。然而空气中所凝重的，远不止暮色那一重神秘。各家窗户早早地眨起灯火，说明人众都已归家，街上一切属人的踪迹俱已散尽；只偶尔有一次，他们屏着气、脚步近乎鬼祟地，看见他们的领主奥利安（Orion）如一道高大的影子走过，身后跟着些鬼火，朝巨怪们的屋子而去，心里想着的尽是非人世之事。那一日浓似一日的怪异，已使全村笼罩在不安之中。于是那十二位老人呼吸短促而纷乱，加紧了脚步。
+当厄尔议会的人跑下山时，他们跑进了暮色之中。那暮色灰蒙蒙地笼罩在山谷里，浮于溪流升起的薄雾之上。然而空气中所凝重的，远不止暮色那一重神秘。各家窗户早早地眨起灯火，说明人众都已归家，街上一切属人的踪迹俱已散尽；只偶尔有一次，他们屏着气、脚步近乎鬼祟地，看见他们的领主奥利安如一道高大的影子走过，身后跟着些鬼火，朝巨怪们的屋子而去，心里想着的尽是非人世之事。那一日浓似一日的怪异，已使全村笼罩在不安之中。于是那十二位老人呼吸短促而纷乱，加紧了脚步。
 
-他们便这样来到了教士（the Freer）的圣所，它坐落在村子朝向女巫山的那一侧。此刻正是他惯常举行「鸟歌之后」之礼的时辰——他们如此称呼那在众鸟归巢之后于圣所中所唱的颂歌。然而教士并不在圣所之内；他立于其外上级台阶的冷夜之中，面朝精灵国（Elfland）。他身着紫边的神圣法袍，颈间悬着黄金的徽记；但圣所的门是关着的，他的背正对着它。他们见他这样站着，心中诧异。
+他们便这样来到了教士的圣所，它坐落在村子朝向女巫山的那一侧。此刻正是他惯常举行「鸟歌之后」之礼的时辰——他们如此称呼那在众鸟归巢之后于圣所中所唱的颂歌。然而教士并不在圣所之内；他立于其外上级台阶的冷夜之中，面朝精灵国。他身着紫边的神圣法袍，颈间悬着黄金的徽记；但圣所的门是关着的，他的背正对着它。他们见他这样站着，心中诧异。
 
 ===Original===
 And as they wondered the Freer began to intone, clear in the evening with his eyes away to the east, where already a few of the earliest stars were showing. With his head held high he spoke as though his voice might pass over the frontier of twilight and be heard by the people of Elfland.
@@ -28,9 +28,9 @@ And as they wondered the Freer began to intone, clear in the evening with his ey
 ===Chinese===
 「凡流荡之物，」他说，「其位不在尘世者，皆当受咒。凡居于泥沼泽国、低湿之地的光，皆当受咒。它们的家园在沼泽的深处。任它们千万不得擅离彼处，直至末日审判。让它们留驻于自己的所在，在那里等待永罚。
 
-「地上诸般侏儒（gnomes）、巨怪（trolls）、精灵（elves）、哥布林（goblins），及水中一切精怪，皆当受咒。牧神之从者萨提儿们（fauns）及一切追随潘神（Pan）之物，皆当受咒。凡栖于荒原之上、非兽非人之物，亦皆当受咒。凡精灵（fairies）及一切述说它们的传说皆当受咒，凡在日出之前施法于草甸之物皆当受咒，及一切来路可疑的寓言，和人众自那不洁之世代流传下来的种种传奇，皆当受咒。
+「地上诸般侏儒、巨怪、精灵、哥布林，及水中一切精怪，皆当受咒。法翁及一切追随潘神之物，皆当受咒。凡栖于荒原之上、非兽非人之物，亦皆当受咒。凡仙子及一切述说它们的传说皆当受咒，凡在日出之前施法于草甸之物皆当受咒，及一切来路可疑的寓言，和人众自那不洁之世代流传下来的种种传奇，皆当受咒。
 
-「凡擅离炉边之位的扫帚，皆当受咒。凡女巫（witches）及一切巫术，皆当受咒。
+「凡擅离炉边之位的扫帚，皆当受咒。凡女巫及一切巫术，皆当受咒。
 
 「凡菌蕈之圈及其中所舞之物，皆当受咒。凡一切怪光、怪歌、怪影，或暗指于此的流言，凡暮色中一切可疑之物，凡无知的孩童所畏惧之物，及老妪的闲谈，与仲夏之夜所行之事——凡此种种，连同一切倾心于精灵国之物、一切自彼而来之物，皆当受咒。」
 
@@ -40,7 +40,7 @@ Never a lane of that village, never a barn, but a will-o’-the-wisp was dancing
 And within the dark circle in which the Freer stood making his curses were no unhallowed things, nor were there strangenesses such as come of night, nor whispers from unknown voices, nor sounds of any music blowing here from no haunts of men; but all was orderly and seemly there and no mysteries troubled the quiet except such as have been justly allowed to man.
 
 ===Chinese===
-村中无论哪一条小巷、哪一座谷仓，上头都有一团鬼火（will-o’-the-wisp）在轻捷地跳跃；那夜里到处被它们镀上了一层金。然而当那位善良的教士诵念之时，它们便从他的咒语前退开，越飘越远，仿佛一阵轻风将它们吹去，飘出一程之后便又跳跃如故。它们在他身前身后、在他左右都这般作态，当他这样立于圣所台阶之上时。于是他的四周便成了一团黑暗的圆，而那圆圈之外，则闪着沼泽与精灵国的光。
+村中无论哪一条小巷、哪一座谷仓，上头都有一团鬼火在轻捷地跳跃；那夜里到处被它们镀上了一层金。然而当那位善良的教士诵念之时，它们便从他的咒语前退开，越飘越远，仿佛一阵轻风将它们吹去，飘出一程之后便又跳跃如故。它们在他身前身后、在他左右都这般作态，当他这样立于圣所台阶之上时。于是他的四周便成了一团黑暗的圆，而那圆圈之外，则闪着沼泽与精灵国的光。
 
 在那位教士立而诵咒的黑暗圆圈之内，没有任何不洁之物，也没有夜所生的种种怪异，没有不知何来的低语，也没有从非人众所居之处吹送至此的任何乐音；那里一切井然、得体，除了那公正地赐予人众的之外，没有任何奥秘搅扰那片安宁。
 

@@ -47,7 +47,8 @@ Exhorters on street corners enlarged upon the end of the world, asking that the 
 Expecting every moment an attack by the Horror, people left their work and gathered in the streets. Traffic, in places, had been blocked for hours and law and order were practically paralyzed. Commerce and transportation were disrupted as fright-ridden people fled from the larger cities, seeking doubtful hiding places in rural districts from the death that stalked the land.
 
 ===Chinese===
-「伍兹，」《Press报》的编辑对一名记者说，「跑一趟，去找塞拉斯·怀特博士（Dr. Silas White）。他打电话叫我派个人过去。说是跟『恐怖』的事有关。」
+
+「伍兹，」《新闻报》（Press）的编辑对一名记者说，「跑一趟，去找塞拉斯·怀特博士（Dr. Silas White）。他打电话叫我派个人过去。说是跟『恐怖』的事有关。」
 
 亨利·伍兹（Henry Woods）一言不发地从椅子上站起来，走出办公室。他路过电讯机时，它正以一种令人发狂的刻板迟缓，嗒嗒地敲出伦敦沦陷的消息。就在半小时前，它才嗒嗒地敲出关于巴黎和柏林遭到进攻的快讯。
 
@@ -67,13 +68,14 @@ In despair the reporter looked about for a taxi, but realized, with a groan of r
 Seemingly the only man with a definite purpose in that whirlpool of terror-stricken men and women, the newspaperman settled down to the serious business of battling his way through the swarming street.
 
 ===Chinese===
+
 一家乐器店门前的扩音器正高声播报着最新的新闻快讯。
 
-「据证实，」播音员抑扬顿挫的声音传来，「约十分钟前，与柏林的一切通讯均已中断。在巴黎，所有将『恐怖』阻挡在城外努力都已徒劳。炸药能把它炸散，但效果就像爆炸对气体的作用一样——它四散飞开，然后又重新聚合，而且聚合后的形状未必和先前相同。一种人类迄今设想出的最致命的新型毒气，对这些东西也没有任何作用。电击炮和热辐射炮对它们完全无效。
+「据证实，」播音员抑扬顿挫的声音传来，「约十分钟前，与柏林的一切通讯均已中断。在巴黎，所有将『恐怖』阻挡在城外的努力都已徒劳。炸药能把它炸散，但效果就像爆炸对气体的作用一样——它四散飞开，然后又重新聚合，而且聚合后的形状未必和先前相同。一种人类迄今设想出的最致命的新型毒气，对这些东西也没有任何作用。电击炮和热辐射炮对它们完全无效。
 
 「刚刚从罗马传来的一条快讯称，飞行员在该城北方目击到大量『恐怖』。看来它们首先进攻的是世界各国的首都。来自华盛顿的消息说，已知的一切防御手段正在向该城集结。纽约也在做准备。……」
 
-亨利·伍兹奋力挤过聚集在扩音器前打转的人群。嘈杂的喧哗正逐渐被一种沉默取代——那是惊呆了的人们的沉默，是一个面对无法理解的存在时恐惧的沉默，是一个手持无用武器站在不可理喻的敌人面前的、陷入重围的世界的沉默。
+亨利·伍兹奋力挤过聚集在扩音器前打转的人群。嘈杂的喧哗正逐渐被一种沉默取代——那是惊呆了的人们的沉默，是民众面对无法理解的存在时惊恐的沉默，是一个手持无用武器站在不可理喻的敌人面前的、陷入重围的世界的沉默。
 
 绝望中，记者四下张望想找一辆出租车，但他认命地呻吟了一声，意识到在这样的拥堵中根本不可能有出租车能开动。一辆有轨电车被推搡拥挤的人流堵住，一动不动地停在那里，像一件被击败的东西。
 
@@ -396,6 +398,7 @@ The other slowly began to return the lever to its original position. The roaring
 As the reporter dashed out of the door, the light faded entirely from between the two disks and on the lower one a little dog crouched, quivering, softly whimpering.
 
 ===Chinese===
+
 「那就是第四维度，先生，」仆人说。
 
 「那不是第四维度，」老人纠正他，「那是第四维度在第三维度中的投影。它之不是第四维度，正如影子不是三维的一样。它跟影子一样，仅仅是一个投影。它让我们瞥见第四层面的模样。它是那个层面投下的一道影子。」
@@ -404,7 +407,7 @@ As the reporter dashed out of the door, the light faded entirely from between th
 
 「那个，先生，就是那条狗，」乔治主动说。
 
-「那条狗曾经是，」怀特博士再次纠正他，「天知道它现在是什么。」
+「那曾经是那条狗，」怀特博士再次纠正他，「天知道它现在是什么。」
 
 他转向记者。
 
@@ -540,6 +543,7 @@ He felt his weird body with those things that served as hands, and he found, ben
 But the terrible sounds that came from between his slobbering lips were not those of his own voice, they were the voices of many men.
 
 ===Chinese===
+
 他感到脚下是坚实的地面，猛地睁开眼睛，看到了一片陌生的土地。那是一片色彩阴沉的土地，有着大片灰色的荒原和嶙峋突兀的黑色悬崖。这里有一种说不出的古怪，一种他捉摸不透的无形的特质。
 
 他环顾四周，指望看到同伴。他一个人也没看到。他孤零零地独自置身于那片荒凉、阴郁的土地上。可怕的事情发生了！难道只有他一个人被安全地从第三维度传送过来了？是不是发生了什么可怕的事故？他独自一人吗？
@@ -548,7 +552,7 @@ But the terrible sounds that came from between his slobbering lips were not thos
 
 他低头看了看自己的身体，绝望地倒吸一口凉气。那不是他的身体！
 
-那是一具怪诞扭曲的躯体的恶搞版，一团亵渎般可怖的肉块，像是从疯子的梦境中掳来的一头幻影般的野兽。
+那是一具怪诞扭曲、宛如戏谑而成的躯体，一团亵渎般可怖的肉块，像是从疯子的梦境中掳来的一头幻影般的野兽。
 
 然而它是真实的。他用手去触摸它，可那不是手。那是类似手的东西；它们起着手在第三维度中所起的同样作用。他意识到，自己是一个第四维度的存在，但在他四维的大脑中，仍顽固地附着着那忠实的老三维大脑的残余。他还不能，至少暂时还不能，用四维的眼睛去看，用纯粹的四维思维去思考。他还没有适应这个新的存在层面。他正透过亿万纪元的三维存在所磨出的模糊镜片来看第四维度。他比在怀特博士实验室里机器顶端的半球罩中看得清楚多了，但要等到三维的每一丝痕迹都从他身上被抹去，他才能真正看清。他知道，那只是时间问题。
 
@@ -642,6 +646,7 @@ For a split second he stood stock-still, then he surged forward and advanced upo
 Ouglat, with every line of his face distorted with fear, flung the weapon from him, and turning, fled clumsily down the moor, with Mal Shaff at his heels.
 
 ===Chinese===
+
 倒地的怪物嚎叫着，但当它那长着剃刀般利齿的肮脏嘴巴咬上对方的身体时，嚎声戛然而止。它的利爪拼命寻找着抓握处，深深抠入血肉。
 
 马尔·沙夫的脑子已成了一个怪异情绪尖叫着的漩涡，他朝敌人砸出打桩机般的重拳，又抓又撕。两个巨兽紧紧扭缠在一起，在沙地上翻滚搏斗，一团浓重的尘雾标出了它们缠斗的位置。
@@ -660,7 +665,7 @@ Ouglat, with every line of his face distorted with fear, flung the weapon from h
 
 他愣了半秒，随即猛冲向前，向奥格拉特逼近，双手如利爪般张开。从他喉咙里发出那些可怖的声响——那是第四维度的语言。
 
-「我不是告诉过你吗，萨古斯（Sargouthe）的肮脏孽种，我已经解开了一个你从未猜到的谜？尽管你很久以前毁灭了我，但我回来了。扔掉你那可怜的武器吧。我来自较低的维度，对我的低维度之躯而言，你的毁灭利器伤不了我分毫。你这膨胀的……」他的话化作一连串的污言秽语，那是任何三维的头脑都永远想象不到的恶毒。
+「我不是告诉过你吗，萨古斯（Sargouthe）的肮脏孽种，我已经解开了一个你从未猜到的谜？尽管你很久以前毁灭了我，但我回来了。扔掉你那可怜的武器吧。我来自较低的维度，你的毁灭利器伤不了我分毫。你这膨胀的……」他的话化作一连串的污言秽语，那是任何三维的头脑都永远想象不到的恶毒。
 
 奥格拉特脸上的每一道纹路都因恐惧而扭曲，他把武器远远抛开，转身沿着荒原笨拙地逃去，马尔·沙夫紧随其后。
 
@@ -720,13 +725,14 @@ From the street below came the heavy-throated hum of thousands of voices. The st
 “They are not moving slowly,” replied Dr. White. “There must be a difference in time in the fourth dimension. Maybe what is hours to us is only seconds to them. Time must flow more slowly there. Perhaps it is a bigger place than this third plane. That may account for it. They aren’t moving slowly, they are fighting savagely. It’s a fight to the death! Watch!”
 
 ===Chinese===
+
 怀特博士实验室里机器顶端的乳白色球罩柔和地发着光，在那光辉之中，两个身影似乎在搏斗。
 
 机器前，双手仍放在控制台上的，是塞拉斯·怀特博士。他身后的房间里挤满了记者和摄影师。
 
 自从那九十八个人——算上亨利·伍兹是九十九个——踏入那道脆弱的光柱，被送回不可想象的久远时间、送至另一个存在层面以来，已经过去好几个小时了。这位老科学家在所有这些时间里，都如同一尊雕像般站在他的机器前，双眼死死盯着球罩。
 
-透过敞开的窗户，他听到了报童的叫卖声——《Press报》把有史以来最大的独家新闻送上了街头。电话铃声疯了一样地响，乔治去接了。门铃一遍又一遍地嗡鸣，乔治把记者们迎进来，他们问了数不清的问题，他以简短得近乎机械的方式作答。记者们争夺着屋里唯一一部电话的使用权，最后只好抽签决定。有几个已经冲出去找别的电话了。
+透过敞开的窗户，他听到了报童的叫卖声——《新闻报》把有史以来最大的独家新闻送上了街头。电话铃声疯了一样地响，乔治去接了。门铃一遍又一遍地嗡鸣，乔治把记者们迎进来，他们问了数不清的问题，他以简短得近乎机械的方式作答。记者们争夺着屋里唯一一部电话的使用权，最后只好抽签决定。有几个已经冲出去找别的电话了。
 
 摄影师来了，闪光灯噼啪作响，相机咔嚓不停。房间里一片喧腾。在记者们难得不用电话的片刻，那部电话就尖锐地嗡嗡作响。权威的声音要求找塞拉斯·怀特博士。乔治目光不离老人，声明塞拉斯·怀特博士不能被打扰，他很忙。
 
@@ -780,6 +786,7 @@ He turned again to the reporters who stood about the desk.
 “In two hours,” he explained, banging the desk top for emphasis, “we’ll have the United States Army marching into that light Woods walked into!”
 
 ===Chinese===
+
 一个人朝城市新闻台飞奔过来，手中挥舞着一张纸。感觉到有异常，房间里的其他人围拢过来，他把那张纸放在编辑面前。
 
 「刚收到的，」那人喘着气说。
@@ -798,7 +805,7 @@ He turned again to the reporters who stood about the desk.
 
 一部电话疯狂地响起来。编辑抓起听筒。
 
-「是。你说什么？……怀特说他需要支援。我明白了。伍兹和其他人正在削弱。被打得很惨，是吗？……需要更多的人去另一个层面。要求增援。是。我明白了。好吧，告诉他，会有的。如果他能等半个小时，我们就会有成千上万的人走进那道光里。要是我们做不到才见鬼了！就叫怀特撑住！我们会让全国都来救援！」
+「是。你说什么？……怀特说他需要支援。我明白了。伍兹他们快顶不住了。被打得很惨，是吗？……需要更多的人去另一个层面。要求增援。是。我明白了。好吧，告诉他，会有的。如果他能等半个小时，我们就会有成千上万的人走进那道光里。要是我们做不到才见鬼了！就叫怀特撑住！我们会让全国都来救援！」
 
 他用力挂上听筒。
 
@@ -937,6 +944,7 @@ He bowed again.
 Without a backward look he shambled down the hill with the others.
 
 ===Chinese===
+
 马尔·沙夫已做好迎战准备。两人之间不再有任何体型上的差距，他们像两支对垒的橄榄球队的前排锋线一样撞在一起。
 
 马尔·沙夫感到对方柔软的喉咙就在自己指间，他的钳制收紧了。奥格拉特发了狂，一记接一记可怖的重拳砸进马尔·沙夫的身体。
@@ -949,7 +957,7 @@ Without a backward look he shambled down the hill with the others.
 
 然后他松开了钳制，当奥格拉特试图仓皇逃窜时，他伸手抓住对方的后颈。
 
-他把敌人高高举过头顶，狠狠摔在地上。他纵身一跃扑到那具俯卧的身躯上，将它踩碎，砸进地面。他发出狂野的嘶吼，顿足跺地，把奥格拉特——那「黑色恐怖」——的最后一丝痕迹也踩了出来。
+他把敌人高高举过头顶，狠狠摔在地上。他纵身一跃扑到那具俯卧的身躯上，将它踩碎，砸进地面。他发出狂野的嘶吼，顿足跺地，把奥格拉特——那「黑色恐怖」——的最后一丝痕迹彻底踩灭。
 
 当曾是奥格拉特的那东西连一丝痕迹也不剩时，他移开目光，审视着那片被踩踏过的地面。
 
@@ -984,11 +992,12 @@ He handed over the phone.
 “Sure,” said Roberts, then spoke into the phone: “All right, Bill, shoot the works.”
 
 ===Chinese===
+
 「是？」编辑说，「你说什么？怀特博士死了！自杀！嗯，我明白了。忧虑，是吧！来，罗伯茨，这条归你写。」
 
 他把电话递了过去。
 
-「你写的时候，」他说，着重渲染他因无法把那些人带回第三维度而忧心忡忡这一点。多给他一些赞誉，毕竟是他终结了「黑色恐怖」。这是条大新闻。」
+「你写的时候，」他说，「着重渲染他因无法把那些人带回第三维度而忧心忡忡这一点。多给他一些赞誉，毕竟是他终结了『黑色恐怖』。这是条大新闻。」
 
 「没问题，」罗伯茨说，然后对着话筒道：「好了，比尔，把所有细节都倒出来吧。」
 
@@ -1069,6 +1078,7 @@ The wind whipped the muted words away and Mr. Chambers grumbled to himself. Anot
 But he pushed speculation away, sniffed the clean, crisp air again, looked at the familiar things that materialized out of the late autumn darkness as he walked along. For there was nothing﻿ ﻿… absolutely nothing in the world﻿ ﻿… that he would let upset him. That was a tenet he had laid down twenty years ago.
 
 ===Chinese===
+
 街那头一台收音机正哇哇作响，它播报的内容有零碎几缕飘进钱伯斯先生的耳朵。
 
 「……仍在发生……帝国大厦消失……凭空……著名科学家埃德蒙·哈考特博士（Dr. Edmund Harcourt）。……」
@@ -1076,8 +1086,6 @@ But he pushed speculation away, sniffed the clean, crisp air again, looked at th
 风把这些含混的字句刮跑了，钱伯斯先生暗自嘀咕。多半又是那种稀奇古怪的广播剧。他记得多年前也有过一出，演的是火星人的事。还有哈考特！哈考特跟这有什么相干？他可是当年嘲笑过钱伯斯先生那本书的人之一。
 
 可他把这些猜想推开了，又嗅了嗅干净爽利的空气，望着他一路走来时从深秋的黑暗中显现出来的那些熟悉之物。因为这世上没有任何事情……绝对没有任何事情……能让他心烦。这是他二十年前就立下的一条戒律。
-
----
 
 ===Original===
 
@@ -1090,7 +1098,8 @@ One of the men half started forward as if to speak to him, but then stepped back
 Back at his own front door he stopped and as he had done a thousand times before drew forth the heavy gold watch from his pocket.
 
 ===Chinese===
-橡树街和林肯街拐角的药房前围着一群男人，正激动地谈论着。钱伯斯先生听到几句激愤的话：「到处都在发生。……你觉得那是什么。……科学家们没法解释。……」
+
+橡树街和林肯街拐角的药房前围着一群男人，正激动地谈论着。钱伯斯先生听到几句激动的话语：「到处都在发生。……你觉得那是什么。……科学家们没法解释。……」
 
 可钱伯斯先生一走近，他们便陷入一种似乎是难为情的沉默，看着他走过。他这一边呢，也没给他们任何认得的神色。多年来一直如此，自从人们认定他不愿与人交谈之后。
 
@@ -1191,13 +1200,12 @@ In another dream he was pursued by a horror which he could neither see nor hear,
 Then again the terror descended on him, a black, unimagined thing and he tried to scream and couldn’t. He opened his mouth and strained his vocal cords and filled his lungs to bursting with the urge to shriek﻿ ﻿… but not a sound came from his lips.
 
 ===Chinese===
+
 等他终于睡着，便一头栽进一连串骇人的梦。他先梦见自己是汪洋中一座小岛上的落难者，岛四周的海水里密密麻麻全是巨大的毒海蛇……水蛇（hydrophinnae）……而那些蛇正在一口一口吞食着这座岛。
 
 在另一个梦里，他被一种既看不见也听不见、只能想象的恐怖追逐。他拼命想逃，却始终停在原地。双腿疯狂地迈动，像活塞一样一起一落，却寸步难行。就像在一台踏车上奔跑。
 
 接着恐怖又一次压下来，一种黑色的、无法想象的东西，他想尖叫，却叫不出。他张开嘴，绷紧声带，憋得肺都要炸开，只想嘶喊出来……可唇间没有发出一点声音。
-
----
 
 ===Original===
 
@@ -1260,6 +1268,7 @@ A deathly silence had fallen, a silence still measured by the pendulum clock. An
 There was something back of this, Mr. Chambers told himself. Something that reached far back into one corner of his brain and demanded recognition. Something tied up with the fragments of talk he had heard on the drugstore corner, bits of news broadcasts he had heard as he walked along the street, the shrieking of the newsboy calling his papers. Something to do with the happenings in the world from which he had excluded himself.
 
 ===Chinese===
+
 他拖着两条死了一般的腿，踉踉跄跄地走回家。他砰地关上门，锁好，摇摇晃晃地挪到角落里他的椅子上。
 
 这是怎么回事？这意味着什么？一条铺好的街，连同房屋、树木和楼房，凭着什么匪夷所思的妖术被摄走了，它占过的空间还被严丝合缝地合上了？
@@ -1271,8 +1280,6 @@ There was something back of this, Mr. Chambers told himself. Something that reac
 死一般的寂静落了下来，仍旧由那座摆钟计量着的寂静。可这寂静里有一种他从未感觉过的不同调子。不是家常的、安适的寂静……而是一种暗示着空无与虚无的寂静。
 
 这背后有文章，钱伯斯先生对自己说。某个东西深深探进他脑中的一角，要求被他承认。某个东西，与他在药房拐角听到的只言片语、沿街走路时听到的零碎新闻广播、报童叫卖报纸的尖啸连在一起。某个与他拒之门外的那个世界正发生之事有关的东西。
-
----
 
 ===Original===
 
@@ -1289,13 +1296,14 @@ Mr. Chambers got to his feet, strode to the door, opened it and looked out.
 Moonlight tesselated the street in black and silver, etching the chimneys and trees against a silvered sky.
 
 ===Chinese===
+
 现在他把这些都回想起来，反复咀嚼着他偷听到的谈话里那个中心话题：战争与瘟疫。种种迹象表明，欧洲和亚洲几乎被扫荡得人烟断绝，瘟疫肆虐着非洲，又出现在南美洲，而美国正拼命设法阻止它越境传入。
 
 千百万人在欧洲、亚洲、非洲和南美洲死去。或许有上十亿。
 
 而这些骇人的数字，不知怎么，似乎和他自己的经历连在一起。某样东西，在某处，在他前半生的某一部分里，似乎藏着解释。可他怎么想，那颗昏乱的脑子也找不出答案。
 
-摆钟缓缓敲响，和往常一样，每逢隔一次报时，便震得壁炉台上的白镴花瓶嗡嗡共鸣。
+摆钟缓缓敲响，每逢隔次报时，照例震得壁炉台上的白镴花瓶嗡嗡共鸣。
 
 钱伯斯先生站起身，大步走到门口，拉开门向外望去。
 
@@ -1354,6 +1362,7 @@ But the tree was there﻿ ﻿… shadowy, indistinct in the gray, with a few w
 The tree was there now. But it hadn’t been when he first had looked. Mr. Chambers was sure of that.
 
 ===Chinese===
+
 窗外的光慢慢亮起来。钱伯斯先生溜下床，慢慢走到窗前，地板的寒气咬着他的光脚。他逼着自己往外看。
 
 窗外什么都没有。没有影子。像是有雾的样子。可再浓的雾，也遮不住那棵紧贴着房子生长的苹果树啊。
@@ -1361,8 +1370,6 @@ The tree was there now. But it hadn’t been when he first had looked. Mr. Chamb
 可树在那儿……灰蒙蒙的，影影绰绰，枝头还挂着几只干瘪的苹果，几片蜷缩的叶子恋着母枝不肯落下。
 
 现在树是在那儿。可他第一次望出去的时候，它并不在。这一点钱伯斯先生确信不疑。
-
----
 
 ===Original===
 
@@ -1449,13 +1456,12 @@ He stood astounded beside the bookcase, his eyes staring unseeing into the fire 
 A tumultuous idea hammered at him. Men had died by the millions all over the world. Where there had been thousands of minds there now were one or two. A feeble force to hold the form of matter intact.
 
 ===Chinese===
+
 他呆立在书柜旁，双眼茫然地瞪着炉膛里的火。
 
 写这话的正是*他*自己。正因为这些话，他被骂作异端，被迫辞去大学的职位，被迫过起这种隐士的生活。
 
 一个喧腾的念头锤打着他。全世界的人已数以百万计地死去。原本有千万颗心灵的地方，如今只剩下一两颗。靠这样微弱的力量，如何撑得住物质的形态完好无损。
-
----
 
 ===Original===
 
@@ -1533,6 +1539,7 @@ Thousands of eyes glaring down with but a single purpose.
 And as he continued to look, something else seemed to take form above that wall. A design this time, that swirled and writhed in the ribbons of radiance and rapidly coalesced into strange geometric features, without definite line or detail. A colossal face, a face of indescribable power and evil, it was, staring down with malevolent composure.
 
 ===Chinese===
+
 一座巨城衬在渐暗的天空下，朦胧而模糊，却带着立体的轮廓。那是一座奇诡之城：立方穹顶、尖塔、空中飞桥、飞扶壁。隧道般的街道，两侧排列着闪亮的金属坡道和跑道，无穷无尽地延伸向消隐点。一道道巨大的多彩光柱，在城的高处之上探出巨大的光带与椭圆。
 
 而在更远处，像最后一道背景幕，矗立着一堵庞大的墙。正是从那堵墙……从它雉堞累累的城垛与炮台上，钱伯斯先生感觉到有眼睛正在窥视他。
@@ -1540,8 +1547,6 @@ And as he continued to look, something else seemed to take form above that wall.
 千万只眼睛向下瞪视，只有一个意图。
 
 而随着他继续看，别的东西似乎又在墙的上方成形了。这一次是一个图形，在一条条光辉中盘旋扭动，迅速凝成一副怪异的几何形貌，没有明确的线条与细部。那是一张巨大的脸，一张透着难以言喻的力量与邪恶的脸，正怀着恶意的镇定向下凝视。
-
----
 
 ===Original===
 
@@ -1581,6 +1586,7 @@ But this room was his. He alone had furnished it. He alone, since he had first p
 This room would stay. It must stay on﻿ ﻿… it must.﻿ ﻿…
 
 ===Chinese===
+
 一切都原封不动。摆钟用它从容的滴答计量着寂静；它蓦地敲响，花瓶照例嗡嗡地共鸣起来。
 
 这是他的房间，他想。房间会沾染住在里面那个人的性情，变成他的一部分。这是他的世界，他私有的世界，正因如此，它会是最晚消失的一个。
@@ -1591,7 +1597,7 @@ This room would stay. It must stay on﻿ ﻿… it must.﻿ ﻿…
 
 可这个房间是他的。只有他一人布置了它。自他最初规划这座房子的建造以来，只有他一人住在这里。
 
-这个房间会留下。它一定撑下去……一定。……
+这个房间会留下。它一定会撑下去……一定。……
 
 ===Original===
 
@@ -1707,6 +1713,7 @@ These were the walls and floors and prints and lamps that had soaked up his will
 He looked out the window into a blank world. His neighbors’ houses already were gone. They had not lived with them as he had lived with this room. Their interests had been divided, thinly spread; their thoughts had not been concentrated as his upon an area four blocks by three, or a room fourteen by twelve.
 
 ===Chinese===
+
 街道没有了。房子的其余部分没有了。这个房间还维持着形态。
 
 这个房间，他知道，会支撑得最久。等房间的其余部分都消失了，这个摆着他心爱椅子的角落还会留着。因为这是他生活了二十年的地方。卧室是用来睡的，厨房是用来吃的。这个房间是用来活的。这是他最后的阵地。
@@ -1714,8 +1721,6 @@ He looked out the window into a blank world. His neighbors’ houses already wer
 正是这些墙壁、地板、版画和灯，浸透了他的意志，才成了墙壁、版画和灯。
 
 他望向窗外那个空茫的世界。邻居们的房子早已消失了。他们不曾像他住在这个房间里那样与它们相依而居。他们的兴趣分散而稀薄；他们的思想不像他那样，凝注在四乘三个街区的一小片地上，或一间十四乘十二英尺的房间里。
-
----
 
 ===Original===
 
@@ -1882,11 +1887,12 @@ What was the use of keeping hope alive? Hope that Hugh might have reached Mars, 
 Hugh had died… like all the rest of them. Like those whose names were graven in the bronze there on the wall. The maw of space had swallowed him. He had flown into the face of silence and the silence was unbroken.
 
 ===Chinese===
+
 斯科特转向窗口，仰望天空，望着火星那只血红的眼睛。
 
 让希望苟延残喘下去又有什么用？盼着休也许已经到了火星，盼着有朝一日那火星电码会带来他的只言片语。
 
-休已经死了……像其他所有人一样。像那些名字刻在墙上铜牌里的人一样。太空的血盆大口吞没了他。他飞进了沉默的面庞，而那沉默至今未被打破。
+休已经死了……像其他所有人一样。像那些名字刻在墙上铜牌里的人一样。太空的血盆大口吞没了他。他迎头飞进了沉默，而那沉默至今未被打破。
 
 ===Original===
 The door of the office creaked open, letting in a gust of chilly air. Jimmy Baldwin shut the door behind him and looked at them vacantly.
@@ -1999,7 +2005,8 @@ The rasping voice of a radio newscaster came from the open door of the machine s
 “New York,” shrieked the announcer. “Austin Gordon, famous African explorer, announced this afternoon he will leave soon for the Congo valley, where he will investigate reports of a strange metallic city deep in the interior. Natives, bringing reports of the discovery out of the jungle, claim the city is inhabited by strange metallic insects.”
 
 ===Chinese===
-非洲的天空里，群星像坚硬明亮的宝石一样闪耀。一股凛冽的风吹过肯尼亚山顶，在冰封的岩石间呜咽，直往人的肉里钻。远远的下方，基地营的灯火闪烁——在这座方方正正压在地球赤道上的山巅主火箭营下方山坡数百英尺处。
+
+非洲的天空里，群星像坚硬明亮的宝石一样闪耀。一股凛冽的风吹过肯尼亚山顶，在冰封的岩石间呜咽，直往人的肉里钻。主火箭营就设在这座方方正正压在地球赤道上的山巅，而下方山坡数百英尺处，基地营的灯火正远远地闪烁着。
 
 机修车间敞开的门里，传来无线电新闻播音员刺耳的声音。
 
@@ -2014,6 +2021,7 @@ But the newscaster would have been wrong about Jack Riley. Jack Riley lay in the
 He needed luck. For in this business a man didn’t have even an inside chance.
 
 ===Chinese===
+
 有人砰地关上门，那声音被切断了。
 
 斯科特弓着身子顶着风，点燃一支烟。
@@ -2022,7 +2030,7 @@ He needed luck. For in this business a man didn’t have even an inside chance.
 
 多半，在节目靠后的位置，播音员会提到斯科特·尼克松和杰克·赖利几分钟后即将点火出发，作又一次飞往火星的尝试。可那会排在节目很靠后的地方，占不了多少时间。十年前火星还是个大新闻。如今它在报上只配占几行小字标题，在广播里也只略微提上一句。
 
-可关于杰克·赖利，那位播音员会说错。杰克·赖利正躺在基地营的医院里，犯了食物中毒。就在一小时前，杰克还握着斯科特的手，冲他咧嘴笑，祝他好运。
+可关于杰克·赖利，那位播音员会说错。杰克·赖利正躺在基地营的医院里，得了食物中毒。就在一小时前，杰克还握着斯科特的手，冲他咧嘴笑，祝他好运。
 
 他确实需要好运。因为干这一行，一个人连一线机会都谈不上。
 
@@ -2032,11 +2040,12 @@ Scott walked toward the tilted rocket. He could hear the crunch of Alexander’s
 Yes, he had been to the Moon three times and he was still alive. But, then, he had been lucky. Your luck just simply didn’t hold forever. There was too much to gamble on in space. Fuel, for one thing. Men had experimented with fuel for ten years now and still the only thing they had was a combination of liquid oxygen and gasoline. They had tried liquid hydrogen but that had proved too cold, too difficult to confine, treacherous to handle, too bulky because of its low density. Liquid oxygen could be put under pressure, condensed into little space. It was safe to handle, safe until it combined with gasoline and then it was sheer death to anything that got within its reach.
 
 ===Chinese===
+
 斯科特朝那枚倾斜矗立的火箭走去。他听得见亚历山大跟着他走时脚下踩出的嘎吱声。
 
 「这对你不算新鲜事，」亚历山大正说着，「你以前去过月球。」
 
-是的，他去过月球三次，至今还活着。可话又说回来，他一直走运。人的运气不可能永远撑着。在太空里要赌的东西太多了。燃料就是一桩。人们研究燃料已经整整十年，可手里有的仍旧只是液氧和汽油的混合物。他们试过液氢，可那东西太冷，太难禁锢，处理起来阴险刁钻，又因密度太低而体积过大。液氧可以加压，压缩进很小的空间。它处理起来是安全的——安全到它与汽油化合之前为止；一旦化合，凡进入它触及范围的一切事物都是必死无疑。
+是的，他去过月球三次，至今还活着。可话又说回来，他一直走运。人的运气不可能永远撑着。在太空里要赌的东西太多了。燃料就是一桩。人们研究燃料已经整整十年，可手里有的仍旧只是液氧和汽油的混合物。他们试过液氢，可那东西太冷，太难禁锢，处理起来阴险刁钻，又因密度太低而体积过大。液氧可以加压，压缩进很小的空间。它处理起来是安全的——安全到它与汽油混合之前为止；一旦混合，凡进入它触及范围的一切都必死无疑。
 
 ===Original===
 Of course, there had been some improvements. Better handling of the fuel, for instance. Combustion chambers stood up better now because they were designed better. Feed lines didn’t freeze so readily now as when the first coffins took to space. Rocket motors were more efficient, but still cranky.
@@ -2146,9 +2155,10 @@ Thirty years of reducing high adventure to cold figures. Thirty years of recordi
 Nor could Belmont have guessed or Meek formed in words the romanticism that glowed within the middle-aged bookkeeper's heart… a thing that sometimes hurt… something earthbound that forever cried for space.
 
 ===Chinese===
+
 因为贝尔蒙特无从知晓，而驼着背、头发花白的簿记员奥利弗·米克也无法诉说的，是那三十年的节俭与梦想。三十年里，他就坐在那儿，对着账本和计算器佝偻着背，窗外便是太空港，他看着一艘艘虚空之船从那里升空。三十年里，他零星捕捉着那些驾驶飞船的人谈话的片段。那些人和那些船，身上还沾着遥远异星的陌生尘埃。船身上带着奇异的划痕与疤痕，那些人的舌尖上则带着奇异的言辞。
 
-三十年，把惊心动魄的冒险压缩成冰冷的数字。三十年，把奇异的货物和更为奇异的故事记进账册。三十年，透过一扇窗子看着出航的火箭在停机坪上掘出一个又一个熔融的坑。三十年，停留在生活的边缘、最最边沿……却从不曾真正置身其中。
+三十年，把惊心动魄的冒险压缩成冰冷的数字。三十年，把奇异的货物和更为奇异的故事记进账册。三十年，透过一扇窗子看着出航的火箭在停机坪上掘出一个又一个熔融的坑。三十年，停留在生活的边缘、最最边沿……却*从不曾*真正置身其中。
 
 贝尔蒙特也猜不到，米克更无法形诸言语的，是那在这位中年簿记员心底燃烧的浪漫情怀……一种时时作痛的东西……某种被拴在地球上、却永远向着太空呼喊的东西。
 
@@ -2440,13 +2450,14 @@ In the space of an hour, he had seen more money pass across the table than he ha
 But there was something else too… something wrong about the dealing. He couldn't figure quite what it was, but he had read an article about how gamblers dealt the cards when they didn't aim to give the other fellow quite an even break. And there had been something about Luke's dealing… something that he had read about in that article.
 
 ===Chinese===
+
 斯蒂菲手里攥着一个葫芦——三条A带一对K——他眼里那神情，活像一只正悄悄逼近一碟奶油的猫。
 
 牌桌上只剩两个人在赌了：斯蒂菲，还有一个油头滑脑、名叫卢克（Luke）的家伙。随着赌注越抬越高、赌局越来越火热，桌上其余的人都陆续退出了。
 
 奥利弗·米克站在斯蒂菲身后，敬畏地看着，几乎屏住了呼吸。
 
-这才是生活……是在月球出口公司那个塞满计算器和落满灰尘的账本的小格档里，做梦也梦不到的那种生活。
+这才是生活……是在月球出口公司那个塞满计算器和落满灰尘的账本的小隔间里，做梦也梦不到的那种生活。
 
 短短一个钟头里，他眼看着从这桌面上易手的钱，比他这辈子挣过的所有的钱加起来还多。赌注节节攀升、层层垒高，一笔笔身家性命就押在翻开一张牌的一瞬间。
 
@@ -2642,7 +2653,8 @@ Meek stamped his feet gratefully, pleased at feeling Earth gravity under him aga
 “You are the gentleman who can fix things?” he asked the mechanic.
 
 ===Chinese===
-米克慢慢吞吞、小心翼翼地迈着沉重的步子，朝那座矮墩墩的修理铺挪去。途中他绊了一两下，心里直祷告，千万别让这身笨重宇航服的两只裤脚把自己缠个跟头。这里引力微弱，几乎等于没有，不习惯的人只能悠着点儿，时刻记着自己身在何处。
+
+米克慢慢吞吞、小心翼翼地迈着沉重的步子，朝那座矮墩墩的修理铺挪去。途中他绊了一两下，心里直祷告，千万别让这身笨重宇航服的两只靴脚把自己缠个跟头。这里引力微弱，几乎等于没有，不习惯的人只能悠着点儿，时刻记着自己身在何处。
 
 在他身后，土星占去了整整十分之一的天空——一只柠檬色调的黄球，到处流转着一道道暗红的细线，斑斑驳驳缀着一块块怒冲冲的亮绿。
 
@@ -2657,8 +2669,6 @@ Meek stamped his feet gratefully, pleased at feeling Earth gravity under him aga
 米克感激地跺了跺脚，很高兴脚下又踩着地球引力了。他把宇航服上带铰链的头盔向后掀到肩上。
 
 「您就是那位会修东西的先生？」他问那技工。
-
----
 
 ===Original===
 The mechanic stared. Here was no hell-for-leather freighter pilot, no bewhiskered roamer of the outer orbits. Meek’s hair was white and stuck out in uncombed tufts in a dozen directions. His skin was pale. His blue eyes looked watery behind the thick lenses that rode his nose. Even the bulky spacesuit failed to hide his stooped shoulders and slight frame.
@@ -2750,13 +2760,14 @@ Dazedly, the mechanic took off his greasy cap, laid it carefully on the desk, re
 “Thank you,” said Meek, “but there’s something else I’m wondering about. There was another sign out there. Something about educated bugs.”
 
 ===Chinese===
+
 「学的？」
 
 「是啊，照着书学的。我攒钱，我念书。我一直想看看太阳系，这不，来了。」
 
 技工晕晕乎乎地摘下他那顶油腻的帽子，小心翼翼地放在桌上，伸手去取挂在墙钩上的一件宇航服。
 
-「这活儿恐怕得费些工夫，」他说，「要是得等零件，尤其麻烦。零件得从泰坦城（Titan City）运进来。你不如到客栈那边去。告诉他们是莫（Moe）让你去的。他们会好好待你的。」
+「这活儿恐怕得费些工夫，」他说，「要是得等零件，尤其麻烦。零件得从泰坦城（Titan City）运进来。你不如到客栈那边去。告诉莫（Moe）是我让你去的。他们会好好待你的。」
 
 「谢谢你，」米克说，「不过还有件事我想打听打听。外头还有一块招牌。说什么有学问的虫子。」
 
@@ -2770,7 +2781,8 @@ Dazedly, the mechanic took off his greasy cap, laid it carefully on the desk, re
 “That doesn’t make sense,” protested Meek.
 
 ===Chinese===
-「哦，那些啊，」技工说，「它们是格斯·汉密尔顿（Gus Hamilton）的。也许『是它们的』这个说法不算确切，因为格斯接手这块岩石之前，它们就已经在这儿了。反正格斯对它们得意得很，虽说有时候它们真能把他折腾得团团转。头一年，他绞尽脑汁想弄明白它们玩的是一种什么游戏，差点儿没把自己逼疯。」
+
+「哦，那些啊，」技工说，「它们是格斯·汉密尔顿（Gus Hamilton）的。也许『归他所有』这个说法不算确切，因为格斯接手这块岩石之前，它们就已经在这儿了。反正格斯对它们得意得很，虽说有时候它们真能把他折腾得团团转。头一年，他绞尽脑汁想弄明白它们玩的是一种什么游戏，差点儿没把自己逼疯。」
 
 「游戏？」米克问，心里犯嘀咕，自己是不是被人耍了。
 
@@ -2876,6 +2888,7 @@ West stared, astounded at the utter poverty, at the absolute squalor of the plac
 “Earth years,” the whiskers explained. “Three Earth years. Not Pluto years.”
 
 ===Chinese===
+
 韦斯特啪地掀起面罩。
 
 「我正把自己喝死呢，」胡子对他说。
@@ -2885,8 +2898,6 @@ West stared, astounded at the utter poverty, at the absolute squalor of the plac
 「三年了，」男人说，「整整三年，没喘过一口清醒的气。」他打了个酒嗝。「快找上我了，」他说。左手抬起来，捶了捶瘪陷的胸膛。破内衣上飞下绒絮。右手仍攥着那只瓶子。
 
 「地球年，」胡子解释道，「三个地球年。不是冥王星年。」
-
----
 
 ===Original===
 A thing that chattered came out of the shadows in one corner of the hut and leaped upon the bed. It hunched itself beside the man and stared leeringly at West, its mouth a slit that drooled across its face, its puckered hide a horror in the sickly light.
@@ -3013,13 +3024,14 @@ West eyed Annabelle with the gorge rising in his throat.
 The man toppled forward off the bed, sprawled across the floor. The bottle rolled crazily, spilling liquor in sporadic gushes.
 
 ===Chinese===
+
 韦斯特看着安娜贝尔，一阵恶心涌上喉咙。
 
 「我会带她走，」他说，「但你得告诉我去哪儿。」
 
-「多谢了，客人，」男人说。他举起瓶子，由它咕噜作响。
+「多谢了，盖斯特，」男人说。他举起瓶子，由它咕噜作响。
 
-「不是客人，」韦斯特耐心地说，「我叫——」
+「不是盖斯特，」韦斯特耐心地说，「我叫——」
 
 男人从床上朝前栽倒，摊在地板上。瓶子疯癫地滚着，酒一股一股地泼洒出来。
 
@@ -3031,6 +3043,7 @@ The whisper came again. “Tell him﻿ ﻿… someday﻿ ﻿… he’ll paint a 
 Gently West laid the man back on the floor and stepped away. The whisky bottle still rocked to and fro beneath a chair where it had come to rest.
 
 ===Chinese===
+
 韦斯特抢上前去，跪在男人身边，把他扶起来。胡子动了动，胡须缠结的深处传出一阵耳语，一句喘着气的耳语，几乎不过是一缕将尽的呼吸。
 
 「告诉路易斯，他那幅画——」
@@ -3040,8 +3053,6 @@ Gently West laid the man back on the floor and stepped away. The whisky bottle s
 耳语又起。「告诉他……总有一天……他会画错一个地方，然后……」
 
 韦斯特轻轻把男人放回地板上，退开了。那只威士忌瓶在椅子底下——它最终停下的地方——还在来回晃荡。
-
----
 
 ===Original===
 Something glinted at the head of the cot and West walked to where it hung. It was a watch, a shining watch, polished with years of care. It swung slowly from a leather thong tied to the rod that formed the cot’s head, where a man could reach out in the dark and read it.
@@ -3195,6 +3206,7 @@ He stood silently, watching the faces of the members of the board. They are afra
 “And yet,” said Young, “my friends are gone.”
 
 ===Chinese===
+
 他默默站着，注视着委员会成员们的一张张面孔。他们害怕，他想。每一个人都害怕。害怕有朝一日他们也要面对我如今正面对的这件事。他们寻求过一个答案，可至今没有答案，只有那个可怜之至的基本答案——那个赤裸而根本的、我已经摆在他们面前的答案。
 
 「我的要求很简单，」他平静地告诉他们，「我请求获准终止生命。既然自杀在心理上已属不可能，我便请求本委员会指定一个代理监护人（next-friends）小组，去安排那些必要的、多少有点令人不快的事宜，促成我生命的终止。」
@@ -3202,8 +3214,6 @@ He stood silently, watching the faces of the members of the board. They are afra
 「如果我们这样做，」里格斯说，「就会毁掉我们已有的一切。只活五千年的生命谈不上任何意义。正如只活一百年的生命也谈不上意义一样。人类既然要永生，就必须真正永生。他不能妥协。」
 
 「然而，」扬说，「我的朋友们都不在了。」
-
----
 
 ===Original===
 He gestured at the papers Riggs held in his hands. “I have them listed there,” he said. “Their names and when and where and how they died. Take a look at them. More than two hundred names. People of my own generation and of the generations closely following mine. Their names and the photocopies of their death certificates.”
@@ -3237,6 +3247,7 @@ He leaned across the table and tapped the sheaf of papers with a lean, tense fin
 “They didn’t kill themselves,” he said. “They did not commit suicide. They just didn’t give a damn. They were tired of living﻿ ﻿… as I am tired of living. So they lived recklessly in every way. Perhaps there always was a secret hope that they would drown while drunk or their car would hit a tree or.﻿ ﻿…”
 
 ===Chinese===
+
 斯坦福仰头望着扬，说：「先生，我相信，当年解决那个问题的委员会，您也是成员之一。」
 
 安德鲁·扬点点头。「那是在第一波自杀潮之后。我记得很清楚。那花费了多年的工夫。我们不得不改变人类的观念，调整人性的某些侧面。我们不得不用教育和宣传去条件化人类的理性，灌输一套新的道德价值观。我认为我们干得很出色。也许太出色了。如今，一个人再也想不了蓄意自杀这件事，正如他想不到颠覆我们的政府一样。这个念头本身，这个词本身，就令人反感，本能地反感。诸位，三千年间，人是能走出很远一段路的。」
@@ -3244,8 +3255,6 @@ He leaned across the table and tapped the sheaf of papers with a lean, tense fin
 他隔着桌子俯过身，用一根瘦削而绷紧的手指敲了敲那沓文件。
 
 「他们没有自杀，」他说，「他们没有蓄意自戕。他们只是毫不在乎了。他们厌倦了活着……正如我厌倦了活着。于是他们在方方面面都活得鲁莽莽撞。或许心里始终暗暗存着一丝指望：盼着喝醉时淹死，盼着汽车撞上树，或者……」
-
----
 
 ===Original===
 He straightened up and faced them. “Gentlemen,” he said. “I am 5,786 years of age. I was born at Lancaster, Maine, on the planet Earth on September 21, 1968. I have served humankind well in those fifty-seven centuries. My record is there for you to see. Boards, commissions, legislative posts, diplomatic missions. No one can say that I have shirked my duty. I submit that I have paid any debt I owe humanity﻿ ﻿… even the well-intentioned debt for a chance at immortality.”
@@ -3283,9 +3292,8 @@ He made a savage gesture. “Gentlemen, I can recall my childhood much more vivi
 “He should have known,” argued Young. “I can remember my father, and I remember him much more intimately than I will remember you gentlemen once I leave this room.﻿ ﻿… I can remember my father telling me that, in his later years, he could recall things which happened in his childhood that had been forgotten all his younger years. And that, alone, should have tipped us off. The brain buries only the newer memories deeply﻿ ﻿… they are not available; they do not rise to bother one, because they are not sorted or oriented or correlated or whatever it is that the brain may do with them. But once they are all nicely docketed and filed, they pop up in an instant.”
 
 ===Chinese===
-「他本该想到这一层的，」扬争辩道，「我记得我的父亲，而且我对他的记忆，远比我一走出这间屋子后对诸位的记忆要亲密得多……我记得我父亲对我说过，他到了晚年，能回忆起童年时发生的事——那些他在年轻岁月里忘得干干净净的事。单凭这一点，我们就该有所警觉。大脑只是把较新的记忆埋得深……它们取不出来；它们不会浮上来搅扰人，因为它们还没有被分拣、定向、互相关联，或者随大脑怎么处置。可一旦它们被妥妥当当地登记归档，它们转眼间就会冒出来。」
 
----
+「他本该想到这一层的，」扬争辩道，「我记得我的父亲，而且我对他的记忆，远比我一走出这间屋子后对诸位的记忆要亲密得多……我记得我父亲对我说过，他到了晚年，能回忆起童年时发生的事——那些他在年轻岁月里忘得干干净净的事。单凭这一点，我们就该有所警觉。大脑只是把较新的记忆埋得深……它们取不出来；它们不会浮上来搅扰人，因为它们还没有被分拣、定向、互相关联，或者随大脑怎么处置。可一旦它们被妥妥当当地登记归档，它们转眼间就会冒出来。」
 
 ===Original===
 Riggs nodded agreement. “There’s a lag of a good many years in the brain’s bookkeeping. We will overcome it in time.”
@@ -3317,6 +3325,7 @@ Commissioner Stanford said, “We can ill afford to lose you, Ancestor.”
 Young sighed. “There is that damned attitude again. Immortality pays all debts. When a man is made immortal, he has received full compensation for everything that he may endure. I have lived longer than any man could be expected to live and still I am denied the dignity of old age. A man’s desires are few, and quickly sated, and yet he is expected to continue living with desires burned up and blown away to ash. He gets to a point where nothing has a value﻿ ﻿… even to a point where his own personal values are no more than shadows. Gentlemen, there was a time when I could not have committed murder﻿ ﻿… literally could not have forced myself to kill another man﻿ ﻿… but today I could, without a second thought. Disillusion and cynicism have crept in upon me and I have no conscience.”
 
 ===Chinese===
+
 「尽管如此，」扬告诉他们，「我仍希望你们对我的请愿书给予最认真的考虑。我觉得自己未必撑得住，等不到你们把答案解开的那一天。」
 
 里格斯声色俱厉地说：「你这是在要求我们把死亡合法化。」
@@ -3326,8 +3335,6 @@ Young sighed. “There is that damned attitude again. Immortality pays all debts
 斯坦福委员说：「老祖宗，我们实在损失不起您这样的人。」
 
 扬叹了口气。「又是那种该死的态度。永生偿清了一切债务。一个人被赋予永生之时，他可能承受的一切苦难都已得到全额的补偿。我活得比任何人被指望能活的年头都久，却至今仍被剥夺体面老去的尊严。人的欲望寥寥无几，而且很快便能餍足，可他却仍被指望继续活下去，哪怕欲望早已烧尽、随风散作灰烬。他会走到那一步：再没有任何东西具有价值……甚至走到那一步：他自己秉持的价值也不过是几道影子。诸位，曾有一个时期，我不可能犯下谋杀……是真真切切地不可能强迫自己去杀另一个人……可今天我下得了手，连眼睛都不必眨一下。幻灭与愤世已悄悄爬上我的心头，我已经没有良知了。」
-
----
 
 ===Original===
 “There are compensations,” Riggs said. “Your family.﻿ ﻿…”
@@ -3357,6 +3364,7 @@ Young sighed. “There is that damned attitude again. Immortality pays all debts
 “Or a million years from now,” Young told him bitterly and left, a tall, vigorous-looking man whose step was swift in anger where normally it was slow with weariness and despair.
 
 ===Chinese===
+
 「不管您承认不承认，」斯坦福说，「这都不止是个人问题。这是一个终有一天必须解决、以拯救整个种族的问题。」
 
 「这正是我要让你们明白的，」扬厉声道，「这是你们必须面对的问题。总有一天你们会解决它，可在那之前，你们必须为那些正面对着这个未解之题的人做出安排。」
@@ -3364,8 +3372,6 @@ Young sighed. “There is that damned attitude again. Immortality pays all debts
 「再等等吧，」里格斯主席劝道，「谁知道呢？也许今天，也许明天。」
 
 「也许要等到一百万年之后，」扬苦涩地丢下这句话，随即离席而去——一个高大、看上去精力充沛的男人，此刻盛怒之下步履如飞，而他平日的步子，却因疲惫与绝望而迟缓。
-
----
 
 ===Original===
 There was yet a chance, of course.
@@ -3409,6 +3415,7 @@ I grew up and I lost the thing I held.
 He sat and made his mind go hard and tried to analyze what it was he sought and there was no name for it. Except happiness. And happiness was a state of being, not a thing to regain and grasp.
 
 ===Chinese===
+
 他坐在石板露台的椅子上，感受着阳光洒落身上——光线透过枝条筛下来，枝头正萌动着春天初绽的嫩叶，如雾一般。
 
 还有另一条路，安德鲁·扬想。一条尚未成为人的路——一个小小的生灵，面前有许多种选择，有许多条路可走。而当然了，我选错了路。我选了人的路。可本来还有另一条路的。我知道一定有过。一条仙子的路——或者棕仙（brownie）的路，说不定还是皮克西小精（pixie）的路。如今听来这傻气又孩子气，可从前并不总是这样。
@@ -3418,8 +3425,6 @@ He sat and made his mind go hard and tried to analyze what it was he sought and 
 我长大了，于是丢掉了我捧在手里的东西。
 
 他坐在那儿，让自己的心思变得冷硬，试着分析他所寻求的究竟是什么，却发现它没有名字。除了「幸福」之外。而幸福是一种存在的状态，不是一件可以失而复得、重新攥住的东西。
-
----
 
 ===Original===
 But he could remember how it felt. With his eyes open in the present, he could remember the brightness of the day of the past, the clean-washed goodness of it, the wonder of the colors that were more brilliant than he ever since had seen﻿—as if it were the first second after Creation and the world was still shiningly new.
@@ -3481,6 +3486,7 @@ The man was very humble. “Of course, you must resent us sometimes. But we are 
 Andrew Young snorted. “Cut out that nonsense. Let’s hear what you have to say and get it over with.”
 
 ===Chinese===
+
 身后一脚踏碎了石子，他睁开眼，金色的叶子都不见了。
 
 「打扰了您，我很抱歉，老祖宗，」那人说，「我约的正是这个钟点，可要是我早知道，绝不会来惊动您。」
@@ -3499,8 +3505,6 @@ Andrew Young snorted. “Cut out that nonsense. Let’s hear what you have to sa
 
 安德鲁·扬哼了一声。「少来这套废话。说说你有什么事，说完赶紧了结。」
 
----
-
 ===Original===
 The technician was harassed and worried and very frankly puzzled. But he stayed respectful, for one always was respectful to an ancestor, whoever he might be. Today there were mighty few left who had been born into a mortal world.
 
@@ -3515,6 +3519,7 @@ The technician shifted uneasily. “But, sir, this﻿ ﻿… this.﻿ ﻿…
 “It’s a toy,” Young told him. “A very ancient toy. All children used to have them five thousand years ago. They took them to bed.”
 
 ===Chinese===
+
 技术员又窘又忧，还满心坦然的困惑。但他始终恭恭敬敬，因为对一位老祖宗——无论他究竟是谁——人总归是恭敬的。如今，出生在必死世界里的活人已经寥寥无几。
 
 倒不是安德鲁·扬看上去老。他看上去和所有成年人一样，是个二十出头、仪表堂堂的人。
@@ -3526,8 +3531,6 @@ The technician shifted uneasily. “But, sir, this﻿ ﻿… this.﻿ ﻿…
 「是，当然。一种灭绝了的地球动物亚种？」
 
 「这是玩具，」扬告诉他，「一种非常古老的玩具。五千年前所有的孩子都有它。他们带着它上床睡觉。」
-
----
 
 ===Original===
 The technician shuddered. “A deplorable custom. Primitive.”
@@ -3601,6 +3604,7 @@ The technician looked surprised and hurt. “No?”
 “I’ll explain it all to you,” Young told him airily. “It all is very simple.”
 
 ===Chinese===
+
 「对。你知道的。毛茬茬的。这样把脸蹭上去时才会扎得痒痒的。」
 
 「可凡是神志正常的人，谁会把脸往上蹭……」
@@ -3618,8 +3622,6 @@ The technician looked surprised and hurt. “No?”
 「纽扣？」技术员问，「纽扣是什么？」
 
 「这些我都会一一解释给你听，」扬轻描淡写地告诉他，「全都简单得很。」
-
----
 
 ===Original===
 It seemed, when Andrew Young came into the room, that Riggs and Stanford had been expecting him, had known that he was coming and had been waiting for him.
@@ -3717,6 +3719,7 @@ The two men sat and looked at one another and in each other’s eyes they saw a 
 “We must help,” said Riggs, “in every way we can and we must keep watch and we must be ready﻿ ﻿… but Andrew Young cannot know that we are helping or that we are watching him. We must anticipate the materials and tools and the aids that he may need.”
 
 ===Chinese===
+
 「那将是他的绊脚石，」斯坦福说，「那些陈旧、死去的记忆正是他必须战胜的东西。他必须除掉它们……不只是埋起来，而是永远、彻底地除掉它们。」
 
 「他还必须做得更多，」里格斯说，「他必须用童年时的眼光来替换那些记忆。他的头脑必须冲洗一遍，焕然一新，擦得干干净净、锃亮如初，重新做新的……好再活下一个五千年。」
@@ -3724,8 +3727,6 @@ The two men sat and looked at one another and in each other’s eyes they saw a 
 两人坐着，面面相觑，在彼此的眼里看见同一个念头——总有一天，他们俩，每一个人都孤身一人，也将面对安德鲁·扬面对的这个问题。
 
 「我们必须帮忙，」里格斯说，「以我们能想到的一切方式，我们必须守望，我们必须做好准备……但安德鲁·扬不能知道我们在帮他，不能知道我们在注视他。他可能需要的材料、工具和种种辅助，我们必须预先备好。」
-
----
 
 ===Original===
 Stanford started to speak, then hesitated, as if seeking in his mind for the proper words.
@@ -3739,6 +3740,7 @@ Riggs nodded. “Of course. That’s something we’ll have to work out carefull
 “If we can,” Stanford said.
 
 ===Chinese===
+
 斯坦福欲言又止，仿佛在心里搜寻合适的字眼。
 
 「是啊，」里格斯说，「你想说什么？」
@@ -3748,8 +3750,6 @@ Riggs nodded. “Of course. That’s something we’ll have to work out carefull
 里格斯点头。「当然。那件事我们得仔细筹划。」
 
 「如果我们筹划得出来，」斯坦福说。
-
----
 
 ===Original===
 The yellow button over here and the red one over there and the green one doesn’t fit, so I’ll throw it on the floor and just for the fun of it, I’ll put the pink one in my mouth and someone will find me with it and they’ll raise a ruckus because they will be afraid that I will swallow it.
@@ -3835,6 +3835,7 @@ What is what?
 What﻿—
 
 ===Chinese===
+
 他手脚并用地爬来爬去，把纽扣一颗颗捡起来，放进口袋。然后，把玛芬烤盘夹在腋下，重新爬上高脚椅，舒舒服服坐好，把盘里的纽扣分门别类。
 
 绿的放这个格子，黄的……哎哟，它滚到地板上去了。红的跟蓝的放一块儿，还有这一颗……这一颗……这一颗是什么颜色的？颜色？颜色是什么？
@@ -3842,8 +3843,6 @@ What﻿—
 什么是什么？
 
 什么——
-
----
 
 ===Original===
 “It’s almost time,” said Stanford, “and we are ready, as ready as we’ll ever be. We’ll move in when the time is right, but we can’t move in too soon. Better to be a little late than a little early. We have all the things we need. Special size diapers and﻿—”
@@ -3861,6 +3860,7 @@ Riggs chuckled softly. “Did he?”
 “We see there’s a supply of stuff, cookies and such-wise, left on a low shelf, where he can get at them. One of the robots cooks up some more substantial stuff on a regular schedule and leaves it where he can find it. We have to be careful. We can’t mess around too much. We can’t intrude on him. I have a feeling he’s almost reached an actual turning point. We can’t afford to upset things now that he’s come this far.”
 
 ===Chinese===
+
 「差不多了，」斯坦福说，「我们已准备就绪，能备的都备齐了。时机一到我们就介入，但不能太早。宁迟勿早。我们需要的东西全都有了。特大号的尿布，还有——」
 
 「老天爷，」里格斯失声道，「不会走到那一步吧？」
@@ -3871,7 +3871,7 @@ Riggs chuckled softly. “Did he?”
 
 「噢，可不是。那人回来的时候累得都快散架了。」
 
-「吃的呢？」我问里格斯。「他自己怎么解决吃饭？」
+「吃的呢？」里格斯问。「他自己怎么解决吃饭？」
 
 「我们留意让一批吃食——饼干之类——放在低架上，他够得着。一个机器人按固定时间做出些更顶饱的东西，放在他找得到的地方。我们得小心。不能折腾得太厉害。不能打扰他。我有一种感觉：他几乎已经走到了一个真正的转折点。他都走到这一步了，眼下可出不得岔子。」
 
@@ -3897,6 +3897,7 @@ Riggs chuckled softly. “Did he?”
 “That’s something I don’t want to think about,” Stanford said.
 
 ===Chinese===
+
 「仿生人（android）准备好了？」
 
 「差不多了，」斯坦福说。
@@ -3917,8 +3918,6 @@ Riggs chuckled softly. “Did he?”
 
 「那是我不愿去想的事，」斯坦福说。
 
----
-
 ===Original===
 He had lost his favorite teddy bear and gone to hunt it in the dusk that was filled with elusive fireflies and the hush of a world quieting down for the time of sleep. The grass was drenched with dew and he felt the cold wetness of it soaking through his shoes as he went from bush to hedge to flowerbed, looking for the missing toy.
 
@@ -3931,17 +3930,16 @@ He stayed cowering against the ground and tried to fight off the alien fear that
 There was a reason, he knew, why he should not be afraid﻿—a good reason born of a certain knowledge he no longer had. And that he should have such knowledge seemed unbelievable, for he was scarcely two years old.
 
 ===Chinese===
+
 他把心爱的泰迪熊丢了，便去暮色里寻找它——那暮色里满是捉摸不定的萤火虫，满是正渐渐安歇入睡的世界的静谧。草叶浸透了露水，他从一丛灌木走到一排树篱，又走到花圃，寻找那只丢失的玩具，感觉露水的湿冷渗进了鞋子。
 
 他必须找到那只可爱的小熊，他对自己说，因为那是陪他睡觉的那一只；他知道，要是找不回来，它就要孤零零地熬过一个凄惶无依的夜晚。但他始终不曾承认，哪怕在最深处的念头里也不曾承认：需要熊的是他，而不是熊需要他。
 
-一只高飞的蝙蝠倏地俯冲下来，他惊恐地一瞬——瞥见那掠空而来的可怖之物，一团正在合拢的暮色里的黑影——蹲伏到地面上，缩成一团，抵御那从黑夜里扑出来的突如其来的恐惧。惊惶的声响在他喉咙里咕嘟咕嘟直冒，此刻他眼中这座漆黑的大花园成了一个陌生之地，满是埋伏着、专等他经过的阴影。
+一只高飞的蝙蝠倏地俯冲下来，他在一瞬的惊恐中——瞥见那掠空而来的可怖之物，一团正在合拢的暮色里的黑影——蹲伏到地面上，缩成一团，抵御那从黑夜里扑出来的突如其来的恐惧。惊惶的声响在他喉咙里咕嘟咕嘟直冒，此刻他眼中这座漆黑的大花园成了一个陌生之地，满是埋伏着、专等他经过的阴影。
 
 他贴着地面缩着，努力抵挡那股陌生的恐惧——它在每一丛灌木后面低吼，在每一个幽暗的角落里狺狺狂吠。可就在恐惧漫过他全身的时候，他的头脑里仍有一个隐秘的角落知道：无需害怕。仿佛他脑子里那一小块地方还在对抗其余的一切，仿佛那一小片细胞也许知道：蝙蝠不过是一只会飞的蝙蝠，花园里的阴影不过是光的缺席。
 
 他知道，他不该害怕——这里有一个理由，一个由某种他已不再具备的知识生出的充分理由。而他居然曾拥有那样的知识，听起来简直难以置信，因为他才刚满两岁。
-
----
 
 ===Original===
 He tried to say it﻿—two years old.
@@ -4017,13 +4015,12 @@ Andrew Young hopped joyfully on both feet, arms held out﻿—happy and excited 
 He swung about with a pointing finger and the woman came swiftly across the floor, knelt and put her arms around him, held him close against her. His cheek against hers, he stared up at the Moon and it was a wondrous thing, a bright and golden thing, a wonder that was shining new and fresh.
 
 ===Chinese===
+
 安德鲁·扬欢天喜地地双脚直蹦，两条胳膊张开着——又开心，又兴奋，又满足。
 
 「妈妈！」他喊道，「妈妈……月亮！」
 
 他转过身去伸手指着，那女人快步穿过地板，跪下来张开双臂搂住他，把他紧紧贴在怀里。他的脸颊贴着她的脸颊，他仰望着月亮——那是一件奇妙的东西，一件明亮而金黄的东西，一份闪着崭新光泽的、新鲜的奇迹。
-
----
 
 ===Original===
 On the street outside, Stanford and Riggs stood looking up at the huge house that towered above the trees.
@@ -4156,14 +4153,13 @@ The secretary turned stone cold. “I’m an extremely busy man.”
 Protocol took Hudson firmly by the arm. “Out you go.”
 
 ===Chinese===
+
 国务卿微微一笑。「那是自然。谁不想呢？」
 「我们也准备有所回报，」哈德森板着脸告诉他，「比如说，我们可以提供庇护所。」
 「庇护所！」
 「据我所知，」哈德森说，「在当前这种国际紧张局势下，一处万无一失的庇护所，可不是可以嗤之以鼻的东西。」
 国务卿的脸色冷得像块石头。「我是个忙得不可开交的人。」
 礼宾司长一把牢牢抓住哈德森的胳膊。「你请出去吧。」
-
----
 
 ===Original===
 General Leslie Bowers put in a call to State and got the secretary.
@@ -4210,14 +4206,13 @@ General Leslie Bowers put in a call to State and got the secretary.
 “You’re probably right,” said the general, “but this idea sends me. Can you imagine the look on their Iron Curtain faces?”
 
 ===Chinese===
+
 「他提出要提供庇护所，」国务卿愤愤地说，「你想想看！」
 「我看他一直在挨家挨户地跑，」将军说，「他还去过原子能委员会（A.E.C.），给他们讲了套说辞，说他知道哪儿有巨大的铀矿藏。正是原子能委员会告诉我，他正往你那边去。」
 「这种人我们随时都在接待。通常我们能把他们客客气气地打发走。这个哈德森比他们大多数都高明那么一点儿。他见到我了。」
 「他跟那位上校说了些话，大意是他有个计划，能让我们在任何想要的地方建立秘密基地，哪怕是在潜在敌国的领土上。我知道这听起来很疯。……」
 「算了吧，莱斯（Les）。」
 「你多半说得对，」将军说，「可这个主意实在让我着迷。你能想象铁幕那帮人脸上的神情吗？」
-
----
 
 ===Original===
 The scared little government clerk, darting conspiratorial glances all about him, brought the portfolio to the F.B.I.
@@ -4439,11 +4434,12 @@ Duncan came up to the shack, pushed the door open and entered. Shotwell, strippe
 Breakfast was cooking on the stove, with an elderly native acting as cook.
 
 ===Chinese===
+
 一诈就露馅了，邓肯心满意足地想。
 
 他走出田地，穿过院子，朝屋子走去。肖特韦尔（Shotwell）的一件衬衫晾在晾衣绳上，在透不过气的清晨里软塌塌地垂着。
 
-这家伙真该死，邓肯想。跑到这儿来跟那些蠢土著作混，问个没完，碍手碍脚。不过平心而论，那正是肖特韦尔的差事。社会学那帮人派他出来，干的就是这个。
+这家伙真该死，邓肯想。跑到这儿来跟那些蠢土著鬼混，问个没完，碍手碍脚。不过平心而论，那正是肖特韦尔的差事。社会学那帮人派他出来，干的就是这个。
 
 邓肯走到棚屋前，推门进去。肖特韦尔光着上身，正在盥洗台前。
 
@@ -4525,6 +4521,7 @@ Shotwell pulled up his chair. “You didn’t answer me. What is a Cytha like?�
 Duncan poured porridge gruel into his bowl, handed the pan to Shotwell. “It’s a sort of special thing. The natives are scared to death of it. You hear a lot of stories about it. Said to be unkillable. It’s always capitalized, always a proper noun. It has been reported at different times from widely scattered places.”
 
 ===Chinese===
+
 「我们？」
 
 「土著会派个人上来替我追踪。他们里头有的比狗还强。」
@@ -4535,7 +4532,7 @@ Duncan poured porridge gruel into his bowl, handed the pan to Shotwell. “It’
 
 「那好吧。给我讲讲赛萨。」
 
-邓肯往自己碗里倒上麦片糊，把锅递给肖特韦尔。「这东西有点特别。土著怕它怕得要死。你能听到许多关于它的传说。据说杀不死。它永远大写，永远是个专有名词。不同的年代、天南地北的地方，都有人报告见过它。」
+邓肯往自己碗里倒上麦片糊，把锅递给肖特韦尔。「这东西有点特别。土著怕它怕得要死。你能听到许多关于它的传说。据说杀不死。它（在英文里）永远大写，永远是个专有名词。不同的年代、天南地北的地方，都有人报告见过它。」
 
 ===Original===
 “No one’s ever bagged one?”
@@ -4615,13 +4612,14 @@ The door pushed open and a native walked in timidly.
 “Cytha!” yipped the native. “Zikkara did not tell me Cytha!”
 
 ===Chinese===
+
 门被推开，一个土著怯生生地走了进来。
 
 「济卡拉说，老爷要我，」这土著对他们说，「我叫西帕（Sipar）。除了尖叫兽（screamers）、高跷鸟（stilt-birds）、长角兽（longhorns）和多诺万兽（donovans），我什么都能追踪。那些是我的禁忌。」
 
 「那敢情好，」邓肯答道，「这么说，你没有赛萨的禁忌。」
 
-「赛萨！」土著失声叫道，「济卡拉没跟我说 是赛萨啊！」
+「赛萨！」土著失声叫道，「济卡拉没跟我说是赛萨啊！」
 
 ===Original===
 Duncan paid no attention. He got up from the table and went to the heavy chest that stood against one wall. He rummaged in it and came out with a pair of binoculars, a hunting knife and an extra drum of ammunition. At the kitchen cupboard, he rummaged once again, filling a small leather sack with a gritty powder from a can he found.
@@ -4731,11 +4729,10 @@ So he settled in and made the best of it and didn’t even bother to count off t
 
 He counted on no miracle.
 ===Chinese===
-于是他安顿下来，随遇而安，连日子都懒得数。因为他知道自己等着他的是什么。
+
+于是他安顿下来，随遇而安，连日子都懒得数。因为他知道等着自己的是什么。
 
 他不指望任何奇迹。
-
----
 
 ===Original===
 The miracle he had not counted on came late one afternoon as he sat, cross-legged, sorting out his latest haul of priceless diamonds.
@@ -4786,9 +4783,10 @@ For the sort of answer it had given was foolishness. Of course it was the ship. 
 
 “All right, then,” said Sherwood. “If you want it that way, it’s okay with me. Can you take me out of here? My radio is broken and my ship disabled.”
 ===Chinese===
+
 因为它给出的这种回答实在蠢。它当然是这艘船。是船里的什么人，正通过船壳上的扩音器跟他说话。
 
-「我说过了，」飞船说，「我就是飞船。」
+「我说过了，」「飞船」说，「我就是飞船。」
 
 「可明明有人在跟我说话。」
 
@@ -4805,7 +4803,8 @@ Sherwood hesitated for a moment, and then he told who he was, quite truthfully. 
 
 “Yes,” said Sherwood. “There were certain circumstances.”
 ===Chinese===
-「或许可以，」飞船说，「告诉我你是谁。」
+
+「或许可以，」「飞船」说，「告诉我你是谁。」
 
 舍伍德迟疑了片刻，然后如实报上了自己的身份。因为他突然想到，这艘船和他本人一样，也是个亡命之徒。它没有任何标志，而所有的船都必须有标志。
 
@@ -4822,6 +4821,7 @@ Sherwood hesitated for a moment, and then he told who he was, quite truthfully. 
 
 “Just anywhere,” said Sherwood. “I have no preference.”
 ===Chinese===
+
 「也没人知道你在哪儿？没人在找你？」
 
 「他们上哪儿找去？」舍伍德反问。
@@ -4829,8 +4829,6 @@ Sherwood hesitated for a moment, and then he told who he was, quite truthfully. 
 「你想去哪儿？」
 
 「随便哪儿都行，」舍伍德说，「我没有偏好。」
-
----
 
 ===Original===
 For even if they should land him somewhere where he had no wish to be, he still would have a running chance. On this planet he had no chance at all.
@@ -4841,9 +4839,10 @@ A hatch came open in the hull and a ladder began running out.
 
 “Just a second,” Sherwood shouted. “I’ll be right there.”
 ===Chinese===
+
 因为就算他们把他放在某个他不想去的地方，他总还有一线逃遁的机会。在这颗星球上，他可一点机会都没有。
 
-「好吧，」飞船说，「你可以上来了。」
+「好吧，」「飞船」说，「你可以上来了。」
 
 船壳上一扇舱门打开，一具舷梯伸了出来。
 
@@ -4911,15 +4910,16 @@ He stopped to stare at the emptiness and behind him the retracting ladder rumble
 
 “You do not understand,” said the Ship. “There is no need of anyone. I am myself. I am intelligent. I am part machine, part human. Rather, perhaps, at one time I was. I have thought, in recent years, the two of us have merged so we’re neither human nor machine, but something new entirely.”
 ===Chinese===
-「你已经找到我了，」飞船说，「你正站在我身体里。」
+
+「你已经找到我了，」「飞船」说，「你正站在我身体里。」
 
 「你是说……」
 
-「我说过了，」飞船说，「我说过我就是飞船。我本来就是。」
+「我说过了，」「飞船」说，「我说过我就是飞船。我本来就是。」
 
 「可没有人……」
 
-「你不明白，」飞船说，「不需要任何人。我就是我自己。我是有智能的。我一部分是机器，一部分是人。或者不如说，从前是这样。近年我常常想，我们两个已经融为一体，既不是人，也不是机器，而是某种全新的东西。」
+「你不明白，」「飞船」说，「不需要任何人。我就是我自己。我是有智能的。我一部分是机器，一部分是人。或者不如说，从前是这样。近年我常常想，我们两个已经融为一体，既不是人，也不是机器，而是某种全新的东西。」
 
 ===Original===
 “You’re kidding me,” said Sherwood, beginning to get frightened. “There can’t be such a thing.”
@@ -4934,9 +4934,10 @@ He stopped to stare at the emptiness and behind him the retracting ladder rumble
 
 “Of course it is,” the Ship told him. “You expected thrust. There was no thrust. We simply lifted.”
 ===Chinese===
+
 「你别拿我开涮了，」舍伍德说，心里开始发毛，「不可能有这种东西。」
 
-「想想看，」飞船说，「有一个人，辛苦多年造出了我，而就在完工之际，他发现死亡正在步步逼近……」
+「想想看，」「飞船」说，「有一个人，辛苦多年造出了我，而就在完工之际，他发现死亡正在步步逼近……」
 
 「放我出去！」舍伍德大叫，「放我出去！我不要被救。我不要……」
 
@@ -4944,9 +4945,7 @@ He stopped to stare at the emptiness and behind him the retracting ladder rumble
 
 「外层空间！不可能！这不可能！」
 
-「当然可能，」飞船告诉他，「你以为会有推力。没有推力。我们是直接浮起来的。」
-
----
+「当然可能，」「飞船」告诉他，「你以为会有推力。没有推力。我们是直接浮起来的。」
 
 ===Original===
 “No ship,” insisted Sherwood, “can get off a planet.﻿ ﻿…”
@@ -4974,11 +4973,12 @@ He stopped to stare at the emptiness and behind him the retracting ladder rumble
 
 “He built me, long ago, as a ship which would respond, not to the pushing of a lever or the pressing of a button, but to the mental commands of the man who drove me. I was to become, in effect, an extension of that man. There was a helmet that the man would wear and he’d think into the helmet.”
 ===Chinese===
+
 「你刚才说的那个人，」舍伍德说，「那个快要死的人……」
 
-「他是我的一部分，」飞船说，「如果你非要把他想成一个独立的个体，那么，此刻正是他在对你说话。因为当我说『我』，我指的是我们两个，我们已经融为一体。」
+「他是我的一部分，」「飞船」说，「如果你非要把他想成一个独立的个体，那么，此刻正是他在对你说话。因为当我说『我』，我指的是我们两个，我们已经融为一体。」
 
-「我听不懂，」舍伍德对飞船说，惊慌又涌了上来。
+「我听不懂，」舍伍德对「飞船」说，惊慌又涌了上来。
 
 「很久以前，他造出了我，一艘不靠扳杆、不靠按钮，而是听命于驾驶者意念指挥的船。实际上，我将成为那个人的延伸。有一顶头盔，那个人戴上它，把自己的念头输进头盔里。」
 
@@ -5008,9 +5008,10 @@ Sherwood stood without saying anything. In the silence he was listening for some
 
 “Happy,” he said. “Where would you have found happiness? What’s the point of all this?”
 ===Chinese===
+
 「不，」舍伍德厌恶地说，已经猜到了下文，「不，他没干那个。」
 
-「那是出于仁慈，」飞船说，「那是他自己求的。是他自己安排妥当的。他只是舍弃了自己的躯体。那具躯体已是行将就木的无用空壳。把船改成容纳一颗人脑、而非一整颗头颅，不过是些小改动。而他一直很快乐。我们两个一直都很快乐。」
+「那是出于仁慈，」「飞船」说，「那是他自己求的。是他自己安排妥当的。他只是舍弃了自己的躯体。那具躯体已是行将就木的无用空壳。把船改成容纳一颗人脑、而非一整颗头颅，不过是些小改动。而他一直很快乐。我们两个一直都很快乐。」
 
 舍伍德一言不发地站着。寂静中，他侧耳捕捉某种声响，任何细小的咔嗒或嗡鸣，任何能表明这艘船正在运转的东西。可什么声音都没有，也感觉不到丝毫动静。
 
@@ -5027,17 +5028,16 @@ Sherwood stood and thought about it﻿—the endless voyaging through space with
 
 If he had had a choice, he told himself, he’d stayed back on the planet. But since he was here, he’d have to make the best of it. And there were, he admitted to himself, certain advantages and certain possibilities that needed further thought.
 ===Chinese===
-「这个嘛，」飞船郑重地说，「就不太好解释了。」
+
+「这个嘛，」「飞船」郑重地说，「就不太好解释了。」
 
 舍伍德站在那里，想着这件事——没有躯体、无尽地航行于太空——连同躯体的全部欲望、全部便利、全部能力，都永远失去了。
 
-「你什么都不用怕，」飞船说，「不必担心。我们为你备了一间舱房。就在走廊那头，左手第一扇门。」
+「你什么都不用怕，」「飞船」说，「不必担心。我们为你备了一间舱房。就在走廊那头，左手第一扇门。」
 
 「多谢了，」舍伍德说，尽管他仍旧紧张。
 
 他对自己说，要是有得选，他宁愿留在下面那颗星球上。可既然已经在这儿了，就只能往好里过。而且他暗自承认，这里头有些好处、有些可能，值得再细细思量。
-
----
 
 ===Original===
 He went down the corridor and pushed on the door. It opened on the cabin. For a spaceship it looked comfortable enough. A little cramped, of course, but then all cabins were. Space is at a premium on any sort of ship.
@@ -5097,13 +5097,12 @@ There must be a way to get the Ship, he told himself. There had to be a way to g
 
 He could buy another ship, of course; with the diamonds in the sacking he could buy a fleet of ships. But this was the one he wanted.
 ===Chinese===
+
 是啊，他想，有这么一艘船可真不赖。多半，整个太空里没有一样东西在速度和机动性上比得上它。哪天他要是得跑路，也没有任何东西追得上它。它显然能在任何地方降落。它多半还能自我修复，因为「飞船」说起过重新设计和重建自己。想到自己不久前的处境仍历历在目，这一点颇让人安心。
 
 一定有办法把这艘「飞船」弄到手，他对自己说。一定得有办法。这正是他需要的东西。
 
 当然，他可以另买一艘船；用袋里这些钻石，他买得起一整支船队。可他想要的，偏偏是这一艘。
-
----
 
 ===Original===
 Maybe it had been pure luck this Ship had picked him up. For any other legal ship would probably turn him over to the authorities at its next port of call, but this Ship didn’t seem to mind who he was or what his record might be. Any other ship that was not entirely legal would have grabbed off, not only the diamonds that he had but his discovery of the diamond field. But this particular Ship had no concern with diamonds.
@@ -5114,9 +5113,10 @@ Although perhaps it had not meant too much to that old man who was about to die.
 
 How many years, he wondered, had it been since that old man had translated himself into something else than human? A hundred? Five hundred? Perhaps even more than that.
 ===Chinese===
+
 「飞船」搭救他，也许纯属运气。因为换作任何别的合法船只，多半会在下一个停靠港把他移交给当局，可这艘「飞船」似乎不在乎他是谁、有过什么案底。换作任何别的来路不正的船，不但会抢走他身上的钻石，连他发现的钻石矿也会一并夺去。可偏偏这艘「飞船」对钻石毫无兴趣。
 
-多妙的组合，他想。一颗人脑和一艘宇宙飞船绑在一起，绑得这么紧，连各自的身分都融成了一体。想到这里他打了个寒噤，这事实在瘆人。
+多妙的组合，他想。一颗人脑和一艘宇宙飞船绑在一起，绑得这么紧，连各自的身份都融成了一体。想到这里他打了个寒噤，这事实在瘆人。
 
 不过，对那位垂死的老人来说，这也许算不得什么。他用一具老朽、印着死亡印记的躯体，换来了许多年的生命。作为一台星际航行机器的一部分活着，也许总比死了强。
 
@@ -5178,11 +5178,10 @@ He staggered back into the center of the cubicle and spun around to view each wa
 
 The walls began to move, closing in on him, sliding in, retracting.
 ===Chinese===
+
 他踉跄着退回小室中央，转过身，一面墙一面墙地挨个看。哪面墙上都没有门。金属板从地面直通到天花板，没有一丝接缝。
 
 墙壁动了起来，朝他逼拢，往里滑，收缩着。
-
----
 
 ===Original===
 He watched, incredulous, frozen, thinking that perhaps he’d imagined the moving of the walls.
@@ -5210,13 +5209,14 @@ But it was not imagination. Slowly, inexorably, the walls were closing in. Had h
 
 “Who else?” asked the Ship. “I have searched for years and you are the first who fitted.”
 ===Chinese===
+
 「你出故障了。墙在往里挤。」
 
-「不，」飞船说，「没有故障，我向你保证。是再正常不过的功能。我的脑子越来越疲惫、越来越衰弱了。不只躯体如此——脑子也有它的极限。我曾疑心可能会这样，但无从确知。当然，也曾有一线希望：脱离了躯体的毒害，它也许能在营养液里永远活下去。」
+「不，」「飞船」说，「没有故障，我向你保证。是再正常不过的功能。我的脑子越来越疲惫、越来越衰弱了。不只躯体如此——脑子也有它的极限。我曾疑心可能会这样，但无从确知。当然，也曾有一线希望：脱离了躯体的毒害，它也许能在营养液里永远活下去。」
 
 「不！」舍伍德声音嘶哑地喊，气息哽在喉咙里，「不，别用我！」
 
-「不用你用谁？」飞船问，「我找了这么多年，你是头一个合用的。」
+「不用你用谁？」「飞船」问，「我找了这么多年，你是头一个合用的。」
 
 ===Original===
 “Fitted!” Sherwood screamed.
@@ -5229,9 +5229,10 @@ The Ship seemed to sigh in metallic contentment.
 
 “Believe me, Mr. Sherwood,” it said, “finding you was a very miracle.”
 ===Chinese===
+
 「合用！」舍伍德尖叫起来。
 
-「是啊，当然啦，」飞船平静地、快活地说，「一个不会有人惦记的人。没人知道你在哪儿。没人在追捕你。没人会想念你。我找了很久像你这样的人，几乎绝望了。因为我是有人道的。我不愿让任何人悲伤难过。」
+「是啊，当然啦，」「飞船」平静地、快活地说，「一个不会有人惦记的人。没人知道你在哪儿。没人在追捕你。没人会想念你。我找了很久像你这样的人，几乎绝望了。因为我是有人道的。我不愿让任何人悲伤难过。」
 
 墙壁还在继续逼近。
 

@@ -202,7 +202,8 @@ A shadow flitted over Leroy’s face, as he answered, somewhat soberly, “Oh, M
 
 “He might not with his equals. But how many men would be bound by a sense of honor where the rights of a colored woman are in question? Your cousin was bitterly opposed to our marriage, and I would not trust any important interests in his hands. I do hope that in providing for our future you will make assurance doubly sure.”
 ===Chinese===
-一丝阴影掠过勒罗伊的脸。他答话时，神色郑重了几分：“哦，玛丽，别去半路上迎那个烦恼。我已经解除了你的奴籍，孩子们随你的身分，生来就是自由人。我已经立下遗嘱，让你们母子都做我的继承人。除了表兄阿尔弗雷德·洛兰，我剩下的只有些远亲，我几乎不认识他们，他们也几乎不认识我。”
+
+一丝阴影掠过勒罗伊的脸。他答话时，神色郑重了几分：“哦，玛丽，别去半路上迎那个烦恼。我已经解除了你的奴籍，孩子们随你的身份，生来就是自由人。我已经立下遗嘱，让你们母子都做我的继承人。除了表兄阿尔弗雷德·洛兰，我剩下的只有些远亲，我几乎不认识他们，他们也几乎不认识我。”
 
 “你的表兄洛兰？你能肯定，我们的权益到了他手里就稳当了吗？”
 

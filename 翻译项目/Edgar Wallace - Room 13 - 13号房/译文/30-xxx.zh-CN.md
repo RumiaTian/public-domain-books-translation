@@ -1,4 +1,4 @@
-## XXX
+## XXX / 第三十章
 
 ===Original===
 The girl looked at him, speechless.
@@ -9,9 +9,9 @@ He poured himself out a stiff dose of whisky and drank it undiluted, and the man
 
 ===Chinese===
 那女孩看着他，说不出话来。
-"这不是真的！"她喊道。
-"不是真的，是吗？"杰弗里几乎是嚎叫着说出这句话的。他被仇恨、悲痛和残忍的报复欲折磨得几近疯狂，"我会让你看看是不是真的，我的夫人。你是我的妻子——你明白吗？不明白的话，你会明白的。"
-他猛冲出牢房，转身还想吐出些污言秽语，但牢门已经哐当一声在她面前关上了。他大步穿过大厅，走进那座曾经是典狱长住所、如今已是"大印钞师"（the Big Printer）总指挥部的小房子。
+「这不是真的！」她喊道。
+「不是真的，是吗？」杰弗里几乎是嚎叫着说出这句话的。他被仇恨、悲痛和残忍的报复欲折磨得几近疯狂，「我会让你看看是不是真的，我的夫人。你是我的妻子——你明白吗？不明白的话，你会明白的。」
+他猛冲出牢房，转身还想吐出些污言秽语，但牢门已经哐当一声在她面前关上了。他大步穿过大厅，走进那座曾经是典狱长住所、如今已是「大印钞师」（the Big Printer）总指挥部的小房子。
 他给自己倒了一大杯威士忌，一饮而尽，没有兑水。陪他一起来的那个人好奇地看着他。
 
 ===Original===
@@ -22,11 +22,11 @@ Legge thought for a long time, and when he spoke his voice was more calm.
 "Perhaps you're right," he said. "Tell them they can clear tonight."
 
 ===Chinese===
-"杰夫，我看是时候撤了。这些人我们关不了太久。手底下的人也害怕了。"
-"害怕了？"杰弗里·莱格冷笑道，"我猜要是让他们站到法官和陪审团面前，他们会更害怕。"
-"他们想避免的正是那种害怕，"他的副手平静地说，"总之，杰夫，快到头了。我觉得该是所有聪明人到水那边去找个小窝安身的时候了。"
+「杰夫，我看是时候撤了。这些人我们关不了太久。手底下的人也害怕了。」
+「害怕了？」杰弗里·莱格冷笑道，「我猜要是让他们站到法官和陪审团面前，他们会更害怕。」
+「他们想避免的正是那种害怕，」他的副手平静地说，「总之，杰夫，快到头了。我觉得该是所有聪明人到水那边去找个小窝安身的时候了。」
 莱格沉思了许久，再开口时声音平静了许多。
-"也许你说得对，"他说，"告诉他们今晚可以走。"
+「也许你说得对，」他说，「告诉他们今晚可以走。」
 
 ===Original===
 The other man was taken aback by the answer.
@@ -38,10 +38,10 @@ He sat awhile, staring moodily at the glass in his hand.
 
 ===Chinese===
 对方被这个回答惊到了。
-"今晚？"他说，"嗯，我看没那么急吧。"
-"告诉他们今晚走。他们想要的钱已经够了。我要关门大吉了。"
-"谁杀了你父亲？"
-"彼得·凯恩，"莱格恶狠狠地说，"我已经查得一清二楚。警察在包庇他，但人确实是他杀的。第二天早上他们在他自己的地盘上发现了他。"
+「今晚？」他说，「嗯，我看没那么急吧。」
+「告诉他们今晚走。他们想要的钱已经够了。我要关门大吉了。」
+「谁杀了你父亲？」
+「彼得·凯恩，」莱格恶狠狠地说，「我已经查得一清二楚。警察在包庇他，但人确实是他杀的。第二天早上他们在俱乐部里发现了他。」
 他坐了一会儿，闷闷不乐地盯着手中的酒杯。
 
 ===Original===
@@ -54,12 +54,12 @@ Legge nodded.
 He jumped to his feet and strode out of the room, the man following at a distance.
 
 ===Chinese===
-"让他们今晚走，"他说，"一个不留。我亲自去告诉他们。"
-"那你要我走吗？"对方问。
+「让他们今晚走，」他说，「一个不留。我亲自去告诉他们。」
+「那你要我走吗？」对方问。
 莱格点了点头。
-"要；我想一个人待着。今晚我要收拾两个人，"他咬牙切齿地说，"而且要收拾得干干净净。"
-"有些人跟约翰尼·格雷关系不错；他们一起蹲过监狱，"他的助手提醒道，但杰弗里一句粗话打断了他。
-"这正是他们可以走的另一个理由，"他说，"越快知道越好。"
+「要；我想一个人待着。今晚我要收拾两个人，」他咬牙切齿地说，「而且要收拾得干干净净。」
+「有些人跟约翰尼·格雷关系不错；他们一起蹲过监狱，」他的助手提醒道，但杰弗里一句粗话打断了他。
+「这正是他们可以走的另一个理由，」他说，「越快知道越好。」
 他一跃而起，大步冲出房间，那人远远地跟在后面。
 
 ===Original===
@@ -74,9 +74,9 @@ His speech was short and to the point.
 "Boys, I guess that the time has come when we've got to make the best of our way home. You've all enough money to live comfortably on for the rest of your lives, and I advise you to get out of the country as soon as you can. You have your passports; you know the way; and there's no time like the present."
 
 ===Chinese===
-当局相信基镇监狱掌握在一个从事高度复杂实验工作的财团手中，因此没有在铺设通往"实验室"的电缆方面设置任何障碍。杰夫找到了全国最安全的庇护所，一个比他自己能建的任何地方都守卫更森严的所在。
+当局相信基镇监狱掌握在一个从事高度复杂实验工作的财团手中，因此没有在铺设通往「实验室」的电缆方面设置任何障碍。杰夫找到了全国最安全的庇护所，一个比他自己能建的任何地方都守卫更森严的所在。
 他的话简短而切中要害。
-"伙计们，我想是时候各回各家了。你们手里的钱够你们舒舒服服过完这辈子了，我建议你们尽快离开这个国家。你们有护照，知道路怎么走；现在正是最好的时机。"
+「伙计们，我想是时候各回各家了。你们手里的钱够你们舒舒服服过完这辈子了，我建议你们尽快离开这个国家。你们有护照，知道路怎么走；现在正是最好的时机。」
 
 ===Original===
 "Do you mean that we've got to go tonight, Jeff?" asked a voice.
@@ -86,11 +86,11 @@ His speech was short and to the point.
 The proposal did not find universal favour, but they stood in such awe of the Big Printer that, though they demurred, they obeyed. By ten o'clock that night the prison was empty, except for Jeffrey and his assistant.
 
 ===Chinese===
-"你是说我们今晚就得走，杰夫？"有人问。
-"我说的就是今晚。我会派车送你们进伦敦；你们的家伙什得留下，不过你们也买得起新的。"
-"工厂你打算怎么办？"
-"那是我的事，"杰夫说。
-这个提议并未获得全体赞同，但他们对"大印钞师"如此敬畏，虽然心存异议，还是服从了。当晚十点，监狱里已空无一人，只剩下杰弗里和他的助手。
+「你是说我们今晚就得走，杰夫？」有人问。
+「我说的就是今晚。我会派车送你们进伦敦；你们的家伙什得留下，不过你们也买得起新的。」
+「工厂你打算怎么办？」
+「那是我的事，」杰夫说。
+这个提议并未获得全体赞同，但他们对「大印钞师」如此敬畏，虽然心存异议，还是服从了。当晚十点，监狱里已空无一人，只剩下杰弗里和他的助手。
 
 ===Original===
 "I didn't see Bill Holliss go," said the latter; but Jeffrey Legge was too intent upon his plans to give the matter a moment's thought.
@@ -99,10 +99,10 @@ The proposal did not find universal favour, but they stood in such awe of the Bi
 "You'll go tonight. Otherwise, what's the use of sending the other fellows away?"
 
 ===Chinese===
-"我没看见比尔·霍利斯（Bill Holliss）走，"后者说；但杰弗里·莱格全神贯注于自己的计划，顾不上想这件事。
-"杰金斯（Jenkins），也许你现在也该走了，"他说，"你可以开你的双座车，爱去哪儿去哪儿。"
-"让我待到早上吧，"那人请求道。
-"你今晚走。不然把其他人送走还有什么意义？"
+「我没看见比尔·霍利斯（Bill Holliss）走，」后者说；但杰弗里·莱格全神贯注于自己的计划，顾不上想这件事。
+「杰金斯（Jenkins），也许你现在也该走了，」他说，「你可以开你的双座车，爱去哪儿去哪儿。」
+「让我待到早上吧，」那人请求道。
+「你今晚走。不然把其他人送走还有什么意义？」
 
 ===Original===
 He closed the big gate upon the car. He was alone with his wife and with the man he hated. He could think calmly now. The madness of rage had passed. He made a search of a little storeroom and found what he was looking for. It was a stout rope. With this over his arm, and a storm-lamp in his hand, he went out into the yard and came to a little shed built against the wall. Unlocking the rusty padlock, he pulled the doors apart. The shed was empty; the floor was inches thick with litter, and, going back, he found a broom and swept it clean. With the aid of a ladder he mounted to a beam that ran transversely across the roof, and fastened one end of the rope securely. Coming down, he spent half an hour in making a noose.
@@ -128,6 +128,6 @@ And then two hands like steel clamps caught him by the throat and flung him back
 ===Chinese===
 他踮着脚尖走上铁楼梯来到平台，终于走到了4号牢房前，犹豫了。他的敌人可以再等等。他蹑手蹑脚地再次走下楼梯，心如擂鼓，站在了死囚牢房的门前。钥匙插入锁孔时他的手在颤抖。牢门悄无声息地打开了，没有打破一片寂静，他溜进了房间。
 他屏住呼吸等着，不知道她是醒着还是睡着，然后蹑手蹑脚地朝床铺走去。他看到一个模糊的人影。
-"玛妮，"他沙哑地唤道，伸手去摸她的脸。
+「玛妮，」他沙哑地唤道，伸手去摸她的脸。
 紧接着，两只铁钳般的手扼住了他的喉咙，把他猛地向后摔去。
-"我找你算账来了，杰弗里·莱格，"一个声音说——那是约翰尼·格雷的声音。
+「我找你算账来了，杰弗里·莱格，」一个声音说——那是约翰尼·格雷的声音。

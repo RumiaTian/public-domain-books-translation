@@ -22,7 +22,7 @@ Toby Crooke, the lank sexton, now fifty or upwards, had passed an hour or two wi
 Many things are now raked up and talked over about him.
 
 ===Chinese===
-托比·克鲁克这瘦长条子的司事，年过半百，头天夜里还在那间舒适客栈的厨房里，同几个村中老友一起正正经经地灌了一壶热气腾腾的苦艾麦酒，消磨了一两个时辰。他照例在七点左右踅进店里来，听一听各路消息。这便够他受用了：他本就话少，面色也总是阴沉沉的。
+托比·克鲁克这瘦长条子的司事，年过半百，头天夜里还在那间舒适客栈的厨房里，同几个村中老友一起正正经经地灌了一壶热气腾腾的香料热麦酒，消磨了一两个时辰。他照例在七点左右踅进店里来，听一听各路消息。这便够他受用了：他本就话少，面色也总是阴沉沉的。
 
 如今关于他的种种旧事，又被翻出来，你一言我一语地议论开了。
 
@@ -32,7 +32,7 @@ In early youth, he had been a bit of a scamp. He broke his indentures, and ran a
 For twelve years he had disappeared, and no one knew what had become of him. Then, suddenly, as I say, he reappeared at Golden Friars—a very black and silent man, sedate and orderly. His mother was dead and buried; but the “prodigal son” was received good-naturedly. The good vicar, Doctor Jenner, reported to his wife:
 
 ===Chinese===
-他年少时节本是个不学好的浪荡子。他撕毁了学徒契约，从师父——布莱米尔（Bryemere）那个鞣皮匠——那里跑了；前前后后闯了不知多少祸，又不知多少次脱身出来。正当金修士镇这方小天地里的人一致断定：若在他脖子上吊上一罗格特酒壶，将他沉到湖底去——金修士镇的灰色山墙、榆树和巍巍群峰都倒映其中的那面湖水——那于各方（也许除了他本人）都是件大好事，对他那苦命的母亲来说也是甩掉了一个大包袱——恰在这般议论纷纷之际，他却忽然回来了，四十岁的人，说是已改邪归正。
+他年少时节本是个不学好的浪荡子。他撕毁了学徒契约，从师父——布莱米尔（Bryemere）那个鞣皮匠——那里跑了；前前后后闯了不知多少祸，又不知多少次脱身出来。正当金修士镇这方小天地里的人一致断定：若在他脖子上吊上一罗夸脱酒壶，将他沉到湖底去——金修士镇的灰色山墙、榆树和巍巍群峰都倒映其中的那面湖水——那于各方（也许除了他本人）都是件大好事，对他那苦命的母亲来说也是甩掉了一个大包袱——恰在这般议论纷纷之际，他却忽然回来了，四十岁的人，说是已改邪归正。
 
 整整十二年，他杳无音信，没人知道他的下落。后来，正如我所说，他又突然出现在金修士镇——一个黑黝黝的、沉默寡言的人，举止端方，行事规矩。他的母亲早已下葬；但这"浪子回头"，镇上人倒也好脾气地接纳了。好心的牧师詹纳博士（Doctor Jenner）对他妻子说：
 
@@ -274,7 +274,7 @@ The sack that lay in the vestibule was examined, and found to contain all the ch
 The body was carried into the yard of the George and Dragon and laid in the old coach-house; and the townsfolk came grouping in to have a peep at the corpse, and stood round, looking darkly, and talking as low as if they were in a church.
 
 ===Chinese===
-门廊里那只麻袋也经了查验，里头装的全是教堂的金银器皿：一只银托盘——约莫一个月前从林科特医生的珍品贮藏中不翼而飞的；牧师的金铅笔——他一直以为是忘在议事录里的；银勺若干，还有从十来户人家陆续"征用"来的各色物件。这些物件近年来相继神秘失踪，已叫这诚实的小小社区人心惶惶。编钟里被摘下了两口；此刻人群中那些精明的人，把种种线索串联起来，渐渐看明白了这位司事的奸谋——他此刻血肉模糊地横死在钟楼地板上，而仅仅两天之前，他还在这里敲响神圣的钟声，召唤金修士镇的好基督徒们前来礼拜。
+门廊里那只麻袋也经了查验，里头装的全是教堂的金银器皿：一只银托盘——约莫一个月前从林科特医生的珍品贮藏中不翼而飞的；牧师的金铅笔——他一直以为是忘在堂区记事簿里的；银勺若干，还有从十来户人家陆续"征用"来的各色物件。这些物件近年来相继神秘失踪，已叫这诚实的小小社区人心惶惶。编钟里被摘下了两口；此刻人群中那些精明的人，把种种线索串联起来，渐渐看明白了这位司事的奸谋——他此刻血肉模糊地横死在钟楼地板上，而仅仅两天之前，他还在这里敲响神圣的钟声，召唤金修士镇的好基督徒们前来礼拜。
 
 尸首被抬进了"乔治与龙"的院子，搁在那间旧马车房里；镇上的人三三两两地涌进来看死人，围着站了一圈，面色阴沉，说话的声音低得像在教堂里一样。
 
@@ -286,7 +286,7 @@ The Vicar, in gaiters and slightly shovel hat, stood erect, as one in a little c
 “The deaul will hev his ain noo,” answered Dick, in his friend’s ear. “T’ sexton’s got a craigthraw like he gav’ the lass over the clints of Scarsdale; ye mind what the ald soger telt us when he hid his face in the kitchen of the George here? By Jen! I’ll ne’er forget that story.”
 
 ===Chinese===
-牧师裹着绑腿，微微戴一顶铲形帽，笔直地站着——他和医生、律师，还有恰好在镇上的杰弗里·马迪克斯爵士（Sir Geoffrey Mardykes），以及掌柜特恩布尔，构成一个小小的头面人物圈子——站在铺了石板的院子正中央。他们方才查看过尸体，院子四周一拨拨进进出出的闲人，伸着脖子、皱着眉头，一边交头接耳地说着种种骇人的揣测。
+牧师裹着绑腿，戴一顶略呈铲形的礼帽，笔直地站着——他和医生、律师，还有恰好在镇上的杰弗里·马迪克斯爵士（Sir Geoffrey Mardykes），以及掌柜特恩布尔，构成一个小小的头面人物圈子——站在铺了石板的院子正中央。他们方才查看过尸体，院子四周一拨拨进进出出的闲人，伸着脖子、皱着眉头，一边交头接耳地说着种种骇人的揣测。
 
 "你怎么看？"汤姆·斯凯尔斯（Tom Scales）说道——他是"乔治与龙"的老马夫，脸色发白，嘴唇上挂着一丝冷峻而隐约的笑意。他同迪克·林克林（Dick Linklin）一道从马车房里踱了出来。
 
@@ -302,7 +302,7 @@ The Vicar, in gaiters and slightly shovel hat, stood erect, as one in a little c
 While this discussion was going on, the gentlefolk who were talking the matter over in the centre of the yard had dispatched a message for the coroner all the way to the town of Hextan.
 
 ===Chinese===
-"我琢磨那全是真的，"马夫答道，"还有他趁人睡着时用拨火棍敲在人家额头上的那一下。你瞧钟沿劈在他额头上，把他自己的眼皮砸了个稀烂，一模一样。老天在上，我真纳闷那魔鬼怎的没在夜里把他的尸首摄了去——就像他对穆尔特恩磨坊（Mooltern Mill）汤姆·伦德（Tam Lunder）的那具干的一样。"
+"我琢磨那全是真的，"马夫答道，"还有他趁人睡着时用拨火棍敲在人家额头上的那一下。你瞧钟沿劈在他额头上，把他自己的额头砸了个稀烂，一模一样。老天在上，我真纳闷那魔鬼怎的没在夜里把他的尸首摄了去——就像他对穆尔特恩磨坊（Mooltern Mill）汤姆·伦德（Tam Lunder）的那具干的一样。"
 
 "得了吧，老兄，谁见过魔鬼钻进教堂里头来？"
 
@@ -570,8 +570,6 @@ The old hostler applied his key and removed the padlock.
 
 "你怕什么？进去，把光照在他脸上，"陌生人阴沉沉地说。"把灯笼打开：站*那儿*。俯下身去看看他——他不会咬你的。稳着点，不然你可就要陪他过夜了！"
 
----
-
 ===Original===
 In the meantime the company at the George had dispersed; and, shortly after, Anthony Turnbull—who, like a good landlord, was always last in bed, and first up, in his house—was taking, alone, his last look round the kitchen before making his final visit to the stable-yard, when Tom Scales tottered into the kitchen, looking like death, his hair standing upright; and he sat down on an oak chair, all in a tremble, wiped his forehead with his hand, and, instead of speaking, heaved a great sigh or two.
 
@@ -744,15 +742,11 @@ From the shadow at the left they saw the figure of the gaunt horseman, in short 
 
 "开火！"汤姆大喊一声，火铳砰地一声巨响，震耳欲聋。成千只麻雀的翅膀从浓密的常春藤丛中扑棱棱地飞上天。看门狗发出一声狂吠。空气中有一阵奇异的尖啸和呼哨声。那火铳从枪膛一直炸到了枪尾，碎成了齑粉。后坐力把掌柜掀了个仰面朝天，摔在地板上；汤姆·斯凯尔斯也被抛到了窗框的侧壁上——幸亏有那凹壁挡着，才没摔得同样惨。就在这狼狈的当口，他们听见了那远去的骑手刺耳的笑声，只见他驮着那具阴森的负担，骑马出了院门。
 
----
-
 ===Original===
 Perhaps some of my readers, like myself, have heard this story told by Roger Turnbull, now host of the George and Dragon, the grandson of the very Tony who then swayed the spigot and keys of that inn, in the identical kitchen of which the fiend treated so many of the neighbours to punch.
 
 ===Chinese===
 也许有些读者和我一样，曾听罗杰·特恩布尔（Roger Turnbull）亲口讲过这桩故事——他如今是"乔治与龙"的掌柜，正是当年那位把持着客栈酒桶钥匙的安东尼的孙子；而那间厨房，也正是当年那恶魔请了那么多街坊喝潘趣酒的同一间厨房。
-
----
 
 ===Original===
 What infernal object was subserved by the possession of the dead villain’s body, I have not learned. But a very curious story, in which a vampire resuscitation of Crooke the sexton figures, may throw a light upon this part of the tale.
@@ -760,6 +754,6 @@ What infernal object was subserved by the possession of the dead villain’s bod
 The result of Turnbull’s shot at the disappearing fiend certainly justifies old Andrew Moreton’s dictum, which is thus expressed in his curious “History of Apparitions”: “I warn rash brands who, pretending not to fear the devil, are for using the ordinary violences with him, which affect one man from another—or with an apparition, in which they may be sure to receive some mischief. I knew one fired a gun at an apparition and the gun burst in a hundred pieces in his hand; another struck at an apparition with a sword, and broke his sword in pieces and wounded his hand grievously; and ’tis next to madness for anyone to go that way to work with any spirit, be it angel or be it devil.”
 
 ===Chinese===
-那恶灵攫取那个死去的恶棍的尸首，究竟为着怎样一桩不可告人的目的，我至今未能查明。不过，另有一篇十分离奇的故事，其中涉及了司事克鲁克被吸血鬼复活（vampire）复生的情节——或许可以为这段故事的后半投下一线光亮。
+那恶灵攫取那个死去的恶棍的尸首，究竟为着怎样一桩不可告人的目的，我至今未能查明。不过，另有一篇十分离奇的故事，其中涉及了司事克鲁克化作吸血鬼复生的情节——或许可以为这段故事的后半投下一线光亮。
 
 特恩布尔朝那远去的恶魔开了一铳，其后果恰好印证了老安德鲁·莫顿（Andrew Moreton）的一句箴言——他在那部奇特的《幽灵史》（History of Apparitions）中如此写道："我在此警告那些冒失的亡命之徒——他们自称不怕魔鬼，偏要像对付常人一般对魔鬼动粗，或对付一个幽灵——他们大可确信，此举必遭祸殃。我曾认识一人，朝一个幽灵开了一枪，枪在他手中炸成了碎片；又有一人拔剑砍向一个幽灵，剑断成了数截，他的手也伤得不轻。无论对任何灵体——天使也罢、魔鬼也罢——以这种蛮力相向，与疯狂何异。"

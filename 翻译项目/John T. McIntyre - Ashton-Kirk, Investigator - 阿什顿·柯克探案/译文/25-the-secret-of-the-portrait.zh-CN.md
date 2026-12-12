@@ -68,7 +68,7 @@ The other rose up instantly.
 
 “那样的话，”彭德尔顿有点没精打采地说，“这些吃的可就金贵了。不过我盼着，咱们不必待到把它们吃完的地步。”
 
-“彭，”阿什顿·柯克说，“这一回，我该不会是让你揽了件太苦的差事吧？”
+“佩恩，”阿什顿·柯克说，“这一回，我该不会是让你揽了件太苦的差事吧？”
 
 对方霍地坐直了身子。
 
@@ -136,7 +136,7 @@ Pendleton shook his head in the gloom.
 “May induce her to do her utmost to see him through this trouble,” interrupted Ashton-Kirk. “But it may not carry her much further. When once the thing is over, a reaction may set in. Who knows?”
 
 ===Chinese===
-“我想，”阿什顿·柯克说，“她至少在一定程度上已经看清了他的处境。他这个人软弱，这一点，我想她早已心知肚明；他那明摆着的自私，兴许不用多久她也会看在眼里。倘若真到那一天——嘿，彭，你不就还有几分指望吗？”
+“我想，”阿什顿·柯克说，“她至少在一定程度上已经看清了他的处境。他这个人软弱，这一点，我想她早已心知肚明；他那明摆着的自私，兴许不用多久她也会看在眼里。倘若真到那一天——嘿，佩恩，你不就还有几分指望吗？”
 
 彭德尔顿在暗影里摇了摇头。
 
@@ -176,7 +176,7 @@ Pendleton did not expect anything, either, but he said:
 
 过了午夜好一阵，彭德尔顿打起了呵欠。阿什顿·柯克便说：
 
-“彭，把毯子解开几条，躺下吧。今晚用不着两个人守；我几乎不指望会有什么事。”
+“佩恩，把毯子解开几条，躺下吧。今晚用不着两个人守；我几乎不指望会有什么事。”
 
 彭德尔顿其实也不指望会有什么，可他还是说：
 
@@ -226,11 +226,11 @@ Ashton-Kirk took his cigar from his mouth.
 “Yes,” said Pendleton, “those, I think, were the points.”
 
 ===Chinese===
-“*为什么下此毒手。
+“*为什么下此毒手。*
 
-“*洛克的同伙是什么人。
+“*洛克的同伙是什么人。*
 
-“*此人还会回到凶案现场。”
+“*此人还会回到凶案现场。*”
 
 “对，”彭德尔顿说，“我想，就是这几点。”
 

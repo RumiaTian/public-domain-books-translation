@@ -190,11 +190,12 @@ Now they must begin work on other phases of the expedition—food supplies and t
 In the interval Arcot had decided to make a special ventilated suit for use on Venus. This was to make use of a small molecular motion director apparatus to cool the air, and blow it through the suit. The apparatus consisted of a small compressed air-driven generator and a power tube bank that could be carried on the back.
 
 ===Chinese===
+
 设计推进得慢得叫人冒火。活计的细节繁复，因为所有的机器都全新。过了好几个星期，连动力机组才得以下单，船体的首批工序才动起来。此后，订货单天天从办公室发出去。尽管如此，把最后一张订单发完，也已是十一月下旬。
 
 接下来得着手远征的其他方面——食品补给和装备的标准件。
 
-这期间，阿科特决定做一套金星用的特制降温服。它用一台小型分子运动定向装置冷却空气，把冷风灌进衣服。装置包括一台小小的压缩空气发电机和一组可背在背上的功率管。
+这期间，阿科特决定做一套金星用的特制降温服。它用一台小型分子运动定向器冷却空气，把冷风灌进衣服。装置包括一台小小的压缩空气发电机和一组可背在背上的功率管。
 
 ===Original===
 “Arcot,” Wade said when he saw the apparatus completed and the testing machine ready, “I’ve just noticed how similar this is to the portable invisibility apparatus I developed as the Pirate. I wonder if it might not be handy at times to be invisible—we could incorporate that with a slight change. It wouldn’t add more than five pounds, and those tubes you are using I’m sure are easily strong enough to carry the extra load.”
@@ -284,7 +285,8 @@ The three walked quickly to the bow where Arcot stood, and following the line of
 “We can’t have a pretty girl christen this ship, that’s sure. A flying bachelor’s apartment christened by a mere woman? Never! We will have the foreman of the works here do that. Since we can’t have the ship slide down the ways or anything, we will get inside and move it when he smashes the bottle. But in the meantime, let’s have a symbol set in contrasting metal on the bow. We can have a blazing sun, with nine planets circling it, the Earth indicated conspicuously; and below it the word *Solarite*.”
 
 ===Chinese===
-「我也想到了她的家乡——那个她永别的家乡。我喜欢这么想：咱们会在金星上遇到人，我也愿意她的名字译成那边的话，能少些生分、多些亲近——何不叫*索拉里特号*（*Solarite*）？」
+
+「我也想到了她的家乡——那个她永远不会离开的家乡。我喜欢这么想：咱们会在金星上遇到人，我也愿意她的名字译成那边的话，能少些生分、多些亲近——何不叫*索拉里特号*（*Solarite*）？」
 
 「*索拉里特号*——太阳系的一员——她永远是。她远航时自成一方世界——她将绕太阳取一条轨道——太阳系名副其实的一员。我喜欢！」阿科特转向众人。「怎么样？」全票通过。
 
@@ -292,7 +294,7 @@ The three walked quickly to the bow where Arcot stood, and following the line of
 
 「错——不是气体——实际上几乎什么都没有。给一艘太空船行命名礼，还有什么比一瓶硬真空更合适？
 
-「咱们没法请漂亮姑娘来掷瓶，这是铁定的。一间飞行的单身公寓，能让区区一个娘们儿来命名？休想！咱们就请工地工长来干这个。船又没法滑下船台什么的，等他砸瓶子的时候，咱们就进船动她一动。趁这会儿，先在船首用异色金属嵌一枚徽记：一轮烈日，九大行星环绕，地球标得醒目；下面一个词——*Solarite*。」
+「咱们没法请漂亮姑娘来掷瓶，这是铁定的。一间飞行的单身公寓，能让区区一个娘们儿来命名？休想！咱们就请工地工长来干这个。船又没法滑下船台什么的，等他砸瓶子的时候，咱们就进船动她一动。趁这会儿，先在船首用异色金属嵌一枚徽记：一轮烈日，九大行星环绕，地球标得醒目；下面一个词——*Solarite*（索拉里特号）。」
 
 ## III / 三
 
@@ -318,13 +320,12 @@ Morey explained: “There’s a device aboard whose job it is to get us out of t
 The doctor was through now, and he began to revive his patient. In a moment he stirred and raised his hand to feel the sore spot. In ten minutes he was conversing with his friends, apparently none the worse except for a very severe headache. The doctor gave him a mild opiate, and sent him to bed to sleep off the effects of the blow.
 
 ===Chinese===
+
 「这是怎么弄的？」医生一边冲洗伤口，一边麻利地包扎，问道。
 
 莫雷解释：「船上有个专职替我们躲流星的家伙，全自动的。阿科特和我正换班操舵，谁都没扣安全带，一颗流星进了警戒圈，火箭管便把船射了出去。我们俩都翻了个倒栽葱，阿科特耳朵着了地。我运气好些，双手卸了力，可那一跤结结实实——我们的速度下体重约为两倍，虽说不过七英尺高，跟从十四英尺摔下来也差不离。我们轮班开船，阿科特正要把我们带回来，那一下震荡差点把我们甩遍全船。得改一改。活儿它干得不赖——可总得给咱们个抓扶手的工夫。」
 
 医生处置完毕，开始唤他的病人。片刻，病人动了动，抬手去摸痛处。十分钟后，他已能和朋友们交谈，除了剧烈的头痛，似乎并无大碍。医生给他服了一剂温和的安眠药，打发他上床，把那一击睡过去。
-
----
 
 ===Original===
 With the ship fully equipped, tested and checked in every possible way, the time for leaving was set for the following Saturday, three days off. Great supplies of stores had to be carried aboard in the meantime. Care had to be exercised in this work, lest the cargo slip free under varying acceleration of the *Solarite*, and batter itself to bits, or even wreck some vital part of the ship. At noon on the day chosen, the first ship ever to leave the bounds of the Earth’s gravity was ready to start!
@@ -774,13 +775,14 @@ They walked briskly up to the massive gold and black entrance, and passed throug
 At last the party had crossed the great hall, and stopped beside a large doorway. The officer halted for a moment, and gestured toward two of his men, who remained, while the others walked quickly away. The diminished party stepped through the doorway into a small room whose walls were lined with copper, and an instant later, as the officer pushed a small button, there was a low hiss of escaping air, and a copper grating sprang quickly up across the opening of the elevator. He touched another button, and there was the familiar sinking feeling as the car rose, a low hum seeming to come from its base.
 
 ===Chinese===
+
 「要是别的行星来了客，这帮家伙可拦不住这么一群地球看客！」莫雷叹道。
 
 「他们怎么知道咱们是别的行星来的？」阿科特反驳，「咱们是凭空冒出来的——连咱们打哪个方向来他们都不知道。在他们想来，咱们说不定是金星上哪个古怪的族类。」
 
 他们快步走到金黑二色的宏大正门前，穿过那两扇仿佛纯铜铸就的大门——门上涂着某种透明罩漆，保得金属光亮，浓艳的色泽灿灿生辉。门此刻大敞着，其实它们素来如此。即便是金星巨人，走过这样的大门也显得矮小。门内是同样浩大的厅堂，一间巨室，想必占满了大楼底层的前半——厅中列着优雅的廊柱，把巨大的承重构件藏在里面。他们知道，这种石头之于金星人，必如大理石之于我们，只是它远比大理石俊。它是浓艳的绿，像夏日雨水丰沛时厚重的草色。颜色悦目，也叫人心安。地面用这种绿石拼成棋盘格，间着另一种浓蓝的石头。两种石头都坚硬，配色构成的图案十分醒目，与他们习见的迥然不同、却令人愉快——后来才知道，这在金星上寻常得很。
 
-一行人终于穿过大殿，在一道大门口停下。军官稍驻，朝两名部下一示意，两人留下，其余快步散去。变小的队伍跨过门洞，进了一间四壁衬铜的小室；片刻，军官一按小小的按钮——嘶的一声轻响，气泄了出去，一道铜栅在电梯口刷地落下。他又碰了下按钮，轿厢上升，那熟悉的下坠感来了，低低的嗡鸣仿佛发自轿底。
+一行人终于穿过大殿，在一道大门口停下。军官稍驻，朝两名部下一示意，两人留下，其余快步散去。变小的队伍跨过门洞，进了一间四壁衬铜的小室；片刻，军官一按小小的按钮——嘶的一声轻响，气泄了出去，一道铜栅在电梯口刷地升起。他又碰了下按钮，轿厢上升，那熟悉的下坠感来了，低低的嗡鸣仿佛发自轿底。
 
 ===Original===
 The elevator rose swiftly through a very considerable distance—up—up, endlessly.
@@ -926,13 +928,14 @@ Quickly Arcot followed the Venerian down the long corridors of the building. The
 At last they seated themselves in the office where Arcot had first met his escort; and there he listened to a new history—the history of another planet.
 
 ===Chinese===
+
 「我们尽快教会了你们我们的语言——你也许会头痛，但我们必须让你们尽早知道我们所知道的。两个世界的命运，很可能就悬在你们的行动上。这些人把心力聚在你身上，以众念之力飞快地教了你，给了你那些景象——那是我们确知正在筹备中的事。你必须尽快回到你那条了不起的船上；可你也必须知道，近几年我们的世界出了什么事，以及二十个世纪前出了什么事。
 
 「随我到办公室来，我们细谈。等你的朋友也学会了，你可以转告他。」
 
 阿科特快步跟着金星人穿过大楼的长廊。路上遇见的寥寥几人各忙各的，很少留意他们。
 
-末了，两人在阿科特初见那位军官的办公室里坐定；在那里，他听了一段全新的历史——另一颗行星的历史。
+末了，两人在阿科特初见这位领路人的办公室里坐定；在那里，他听了一段全新的历史——另一颗行星的历史。
 
 ===Original===
 “My name is Tonlos,” the old man said. “I am a leader of my people—though my title and position are unimportant. To explain would entail a prolonged discussion of our social structure, and there is no time for that. Later, perhaps—but now to our history.
@@ -1106,6 +1109,7 @@ There was one difficulty—one step in the synthesis required a considerable qua
 It was quite late when the Venerians left, to go again into the scalding hot rain, rain that seemed to them to be a cold drizzle. After they had gone, the Terrestrians turned in for the night, leaving a telephone connection with the armed guard outside.
 
 ===Chinese===
+
 可有一样他能给，他也给了。他要的几种液体这儿没有样品，可他们的化学足以承接必要的数据，阿科特便把韦德毒气的方子告诉了他们。它能在常温下穿透一切材料的本事，加上麻醉的性能，用作武器、叫敌军束手就擒，好处一望即知。
 
 既然它穿透万物，便没法贮存。于是做成两种液体，临场自发反应生成毒气，再把它喷到要用的地方。
@@ -1115,8 +1119,6 @@ It was quite late when the Venerians left, to go again into the scalding hot rai
 难处有一桩——合成的某一步需要相当数量的氯。金星上氯少，众人只得贡献出他们大部分的存盐；好在这样制出的氯可以反复用。
 
 金星人告辞时已经很晚，又走进那滚烫的热雨里——在他们，那雨不过是场冷冷的毛毛雨。他们走后，地球人上床歇息，只留一根电话线连着外头的武装卫队。
-
----
 
 ===Original===
 The dull light of the Venerian day was filtering in through the windows the next morning when the Terrestrians awoke. It was eight o’clock, New York time, but Sonor was working on a twenty-three hour day. It happened that Sonor and New York had been in opposition at midnight two nights ago, which meant that it was now ten o’clock Sonorian time. The result was that Arcot left the car to speak to the officer in charge of the guard about the ship.
@@ -1236,7 +1238,8 @@ Tensely the Terrestrians waited. Moments—and the gigantic plane wobbled! There
 That the ship should crash into the ground below was not at all Arcot’s plan, and he was greatly relieved when it flattened its dive and started to climb, its incalculable mass rapidly absorbing its kinetic energy. Down from its seven mile height it glided, controlling itself perfectly as Arcot released the last of the first four containers of the liquid gas makers, putting to sleep the last man on the ship below.
 
 ===Chinese===
-「咱们隐身了。」阿科特宣布。「留神！」开关咔哒合上，*索拉里特号*变得同头顶的空气一样透明。阿科特驾船飞快抢到那庞然大物的上方前方，随后施放毒气。动力舱里嘶的一声轻响——隔着真空，又断了麦克风，几乎察觉不出。排气口涌出一团紫色的毒气，一出隐身装置的作用圈，便隐约现形——也只有知道往哪儿看的人才瞧得见。巨机里的人看不见它，他们的机器正一头扎进那一小团毒气。
+
+「咱们隐身了。」阿科特宣布。「留神！」开关咔哒合上，*索拉里特号*变得同头顶的空气一样透明。阿科特驾船飞快抢到那庞然大物的上方前方，随后施放毒气。动力舱里嘶的一声轻响——尽管有真空层替他们隔绝了卡克索里亚巨机的轰鸣，又早已断了麦克风，这声响也几乎察觉不出。排气口涌出一团紫色的毒气，一出隐身装置的作用圈，便隐约现形——也只有知道往哪儿看的人才瞧得见。巨机里的人看不见它，他们的机器正一头扎进那一小团毒气。
 
 地球人屏息以待。片刻——巨机晃了！猛地一歪，一头栽下去，直奔七英里下的金星。
 
@@ -1272,6 +1275,7 @@ Slowly Arcot sent the *Solarite* away into the night—into the kindly darkness 
 “And such awful forces as these are to be released on our Earth!” For an interminable period they sat silent as the panorama of hills glided by at a slow two-hundred miles an hour. Abruptly Arcot exclaimed, “We *must* capture a ship. We’ll try again—we’ll either destroy or capture it—and either way we’re ahead!”
 
 ===Chinese===
+
 莫雷打破了敬畏的沉默。「老天——那玩意儿装着多大的功率！怪不得他们能把它托在天上！可是——这样的功率，他们怎么驾驭？何等骇人的力！」
 
 阿科特缓缓驾着*索拉里特号*遁入夜色——重又投进夜色仁慈的庇护。他终于开口时，嗓音出奇地克制。
@@ -1279,8 +1283,6 @@ Slowly Arcot sent the *Solarite* away into the night—into the kindly darkness 
 「真不知那些力是什么——比人类见过的任何东西都强！整整一座山熔成了白炽的岩浆，更别提铸成那条船的成吨成吨的金属了。
 
 「而这样骇人的力，就要砸到咱们地球头上了！」众人默默坐了许久，山峦的画卷以每小时两百英里的慢速在舷侧滑过。阿科特猛地开口：「咱们*必须*俘一条船。再试一回——不是毁掉它，就是拿下它——横竖都是赚！」
-
----
 
 ===Original===
 Aimlessly they continued their leisurely course across a vast plain. There were no great mountains on Venus, for this world had known no such violent upheaval as the making of a moon. The men were lost in thought, each intent on his own ideas. At length Wade stood up, and walked slowly back to the power room.
@@ -1544,13 +1546,14 @@ Again he fell silent, thinking—hoping for an idea that would once more give th
 Briefly he spoke to the young Venerian officer, and told him what he had learned about the ship. Perhaps they could fly it to Sonor; or it could be left there undestroyed if he would open a certain control just before he left. Arcot showed him which one—it would drain out the power of the great storage tank, throwing it harmlessly against the clouds above. The Kaxorians might destroy the machine if they wanted to—Arcot felt that they would not wish to. They would hope, with reason, they might recapture it! It would be impossible to move that tremendous machine without the power that its “tank” was intended to hold.
 
 ===Chinese===
+
 「哦，差点忘了说。」阿科特说得又慢又颓。「方才激战里，这事几乎没人留意。咱们除毒气外唯一的武器，也作废了。记得那船似乎有一瞬失了隐身吗？查验的时候我弄清了缘由。那些人是第一流的物理学家。咱们必须认清将要迎战的，是怎样骇人的力——无论身的还是心的。他们破解了咱们隐身的秘密，如今还能反制。这回他们用得晚了点，可他们已经找出了船的隐身装置造成的无线电干扰，正朝咱们发一道干扰的电波束。咱们隐身，靠的全是分子在外加无线电振荡下的振动。分子谐振，频率骇人，光便畅通无阻。可要是有人找出了电波的源头呢？他们只消发一道无线电束，碰咱们隐形的船一下。两道电波一齐加在身上便乱了拍，干扰立时叫咱们显形。原子氢喷焰也好，毒气也好，都再不能拿来攻它——两样都得凑近了才有用，可如今咱们连它十英里之内都近不了。他们的炸弹，隔着那么远照样够得着。」
 
 他又陷入沉默，思索着——盼着蹦出一个主意，好让他们重新有本钱同卡克索里亚人较量。三个同伴一样消沉，一样拿不出可行的主意，也都默着。蓦地，阿科特站了起来。
 
 「我去同这儿的战地司令谈谈。然后咱们就回索诺——兴许还是回家好。看这样子，这儿咱们帮不上什么忙了。」
 
-他简短地向那位年轻金星军官交代了此船的所得。他们也许能把它飞回索诺；或者，若军官肯在他离开前打开某个开关，船也可以原样留下、不予销毁。阿科特指给他看是哪一个——那会把大蓄力罐的功率泄空，无害地打在头顶的云上。卡克索里亚人想毁掉这机器也随他们——阿科特料他们舍不得。他们有理由指望把船夺回去！没有那『罐子』本该蓄住的功率，那台天大的机器便挪不动一步。
+他简短地向那位年轻金星军官交代了此船的所得。他们也许能把它飞回索诺；或者，若军官肯在他离开前打开某个开关，船也可以原样留下、不予销毁。阿科特指给他看是哪一个——那会把大蓄力罐的功率泄空，无害地打在头顶的云上。卡克索里亚人想毁掉这机器也随他们——阿科特料他们舍不得。他们有理由指望把船夺回去！没有那「罐子」本该蓄住的功率，那台天大的机器便挪不动一步。
 
 ## VII / 七
 
@@ -1672,11 +1675,12 @@ The four Terrestrians got into their cooling suits, and stepped outside the ship
 “There is, of course, no adequate reward for this service; we can in no way repay you, but in a measure we may show our appreciation. We have learned from the greatest psychologist of our nation, Tonlos, that in your world aluminum is plentiful, but gold and platinum are rare, and that *morlus* is unknown. I have had a small token made for you, and your friends. It is a little plaque, a disc of *morlus*, and on it there is a small map of the Solar System. On the reverse side there is a globe of Venus, with one of Earth beside it, as well as our men could copy the small globe you have given us. The northern hemisphere of each is depicted—America, your nation, and Lanor, ours, thus being shown. We want you, and each of your friends, to accept these. They are symbols of your wonderful flight across space!” The Venerians turned to each of the Terrestrians and presented each with a small metal disc.
 
 ===Chinese===
+
 四位地球人穿好降温服，步出飞船。拉诺的显贵撇下卫队，迈着方正的步子走向地球来的四人，在他们面前站定。
 
 「地球人，」他以深沉清朗的嗓音开口，「我们今晨聚集于此，向你们致意，感谢你们为我们建立的殊勋。你们跨越空寂太空的可怖深渊，跋涉四千万英里来访，却只见金星人正在备战，要攻打你们的世界。你们两度出手，救下了我们的城。
 
-「这样的功劳，当然无从酬答；我们无论如何还不清，但略表寸心尚可。我们从严洛斯——我国最伟大的心理学家——处得知：在你们的世界，铝多，金和铂少，而*莫鲁斯*无人知晓。我命人制了一件小小心意，给你们和你们的朋友。那是一方小小的徽牌，一枚*莫鲁斯*的圆盘，上面刻着太阳系的小图。背面是金星的地球仪，旁边伴着一只地球——是我们的匠人照你们赠的小球尽力摹下的。两只球各绘北半球——美洲，你们的家国；拉诺，我们的家国。望您和您的每位朋友笑纳。它们是你们跨越太空的壮举的见证！」金星人转向每一位地球人，奉上一枚小小的金属圆盘。
+「这样的功劳，当然无从酬答；我们无论如何还不清，但略表寸心尚可。我们从通洛斯——我国最伟大的心理学家——处得知：在你们的世界，铝多，金和铂少，而*莫鲁斯*无人知晓。我命人制了一件小小心意，给你们和你们的朋友。那是一方小小的徽牌，一枚*莫鲁斯*的圆盘，上面刻着太阳系的小图。背面是金星的地球仪，旁边伴着一只地球——是我们的匠人照你们赠的小球尽力摹下的。两只球各绘北半球——美洲，你们的家国；拉诺，我们的家国。望您和您的每位朋友笑纳。它们是你们跨越太空的壮举的见证！」金星人转向每一位地球人，奉上一枚小小的金属圆盘。
 
 ===Original===
 Arcot spoke for the Terrestrians.
@@ -1740,13 +1744,14 @@ A few minutes after ten the next morning Arcot came back, followed by half a doz
 “I think we’d better charge up the gas tanks and the batteries as soon as this is done. Then tonight we’ll attack the Kaxorian construction camp. I’ve just learned that no spy reports have been coming in, and I’m afraid they’ll spring a surprise.”
 
 ===Chinese===
+
 凌晨三点过，设备完工，控制器全部接好，最后一具投射定向器装上了位。只差投射器本体，莫雷、韦德和富勒去抓紧眯一会儿。阿科特却说要取一样东西，又服了一剂不眠药，跨进热气腾腾的雨里。
 
 次日上午十点过几分，阿科特回来了，身后跟着六个金星人，各用摇篮抬着一具大金属筒。它们被装上*索拉里特号*的起落架，装法讲究：熔断一根铁丝，整件便能脱落。
 
 「原来你孵的是这个，嗯？是什么？」韦德在他进船时问。
 
-「一件我想试试的东西——暂时还是个深藏的黑秘密。等见了这些炸弹开工，你们准会大吃一惊！它们用着陆灯的电流触发释放。灯暂时点不成灯了，可我宁要炸弹。
+「一件我想试试的东西——暂时还是个深藏的黑秘密。等见了这些炸弹开工，你们准会大吃一惊！它们用着陆灯的电流触发释放。灯暂时点不成了，可我宁要炸弹。
 
 「富勒，你的投射器零件机械师们完工了，一会儿就送过来。我请来帮忙的小队也到了，你来调度。」阿科特顿了顿，懊恼地皱眉。「见鬼——他们往外壳上打孔，两层壁间的真空就完了，热气全灌进来。这地方转眼就是烤炉。分子运动冷却器倒是有，怕是不顶大用。发电机又使不上——真空墙把它隔在主舱外头。
 

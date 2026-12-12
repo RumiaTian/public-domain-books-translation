@@ -16,8 +16,6 @@ Then began the technical inquisition: Why did the wires move up and down all the
 
 接着开始了技术性的审讯：电线为什么老是上下动个不停？电线是做什么用的？电线杆为什么嗖嗖地掠过去？「电报」（telegraph）是什么意思？那种古怪的响声又是哪里来的，成天*咔-嗒-哩-咔-咔*、*咔-嗒-哩-咔-咔-咔*响个不停？如此等等，不一而足。司闸员知道的东西叫他惊叹。他知道得那么多，真是*了不起*。随后一声汽笛，报知下一站将到；司闸员甩开车门，吼出一嗓子，把孩子吓了一跳，让他想起了南雷丁那位浸信会牧师；随即便使出全身力气拧起手闸来。隔着敞开的车门，孩子把这一切尽收眼底。一个人竟能有这样的膂力，把跑得这么飞快的一节车生生刹停，何等奇妙！看一个大丈夫临事当行，何等壮丽！他当即把「路加」这个名字安在了新朋友头上。到了站，路加扶他下了踏级，他便着手核实若干论断。因为路加不过是*讲*给他听；他要*看*。于是他查验了连接环与车钩插销、车轮上的轮缘、铁轨——他发现轨身磨耗得绽了毛边——还有豁开的轨缝、鱼尾板、道钉、枕木；他正往车底下爬、要去察看转向架，一个陌生的汉子把他猛拽出来，问他是不是疯了。车铃响了；司闸员把他提溜上车，他还来不及赶到前头去，问问司机尊姓大名、问问司炉尊姓大名，问问要烧多少木柴、又是什么弄出了那*突突*声。不错，司闸员确是把这一切都讲给他听了，可讲不等于看；再说他还想亲身结识司机和司炉，因为他们必定是伟人——照司闸员的说法，能把机车稳稳保持在轨道上、驾着它拐过那么多道弯的，必定是一位了不起的人物。司闸员还说，司炉盼望有朝一日当上司机，可他自己并不打算一辈子净给车皮踩闸——冬天里那日子简直是地狱；接着他讲起了自己的抱负，说要是再替旁人干多久，他就见鬼了；他要攒下一笔钱，要让别的人来替*他*做工，他还要从*他们*身上赚更多的钱。他要驱使他们，他说；等他们替他做工了，他要好好教教他们什么叫做一天的工，他一定是要教的；如此等等，说得慷慨激昂。孩子对这个毫无兴趣，便荡回母亲身边去；母亲见他一直在稳妥的手里，也就不曾费心。他开始对她讲起他的新朋友的一切：他是何等伟大的人物，冬天要穿三件羊毛内衣，认得每一站的名字，还懂得连接环和插销、机车和电报，以及一切的一切——讲着讲着，妈妈倦怠地朝他转过脸来，喘着气说：「路易斯！路易斯！！*Mon dieu*——我的天哪，你可真是个磨人精！」路易斯觉得奇怪，他的妈妈竟对他兴致勃勃的东西毫无兴致；却不曾想一想，司闸员那套发财的罗曼史早把他听得腻烦了。火车就这样一路前行：摇荡，哐啷，哐当，铿锵，猛然一沉，又猛然一升，转过弯道时发出地狱般的尖啸，裹在煤烟、尘土和一片排山倒海的轰鸣之中。不多时，便有狼狈不堪的母子两个，汗涔涔地并排睡着了；而对其中一个来说，从那轰鸣里展开了一场梦，梦里搅作一团的，是司闸员啊、车轮啊、司机啊、电报啊、木柴啊、连接环啊、插销啊、司炉啊、转向架啊——唯独没有列车员；列车员不曾引起过他的兴趣，因为那人大腹便便，肚皮上横着一条粗金表链，下巴一把花白的络腮胡，鼻梁上架着眼镜，什么事也不做，只管走来走去，剪剪车票，往人们的帽子上插些小纸片儿。刹车轮幽幽地吱呀了一响；一个遥远的声音仿佛在报一个站名——「**纽伯里波特！！**」
 
----
-
 ===Original===
 
 The town, in, by, and of itself, made no first impression on him, other than one of quiet commonplace. It was not very different from the village of South Reading, only it was larger and had more streets and houses.
@@ -32,7 +30,7 @@ The family had taken quarters in an old-looking building called a “hotel”﻿
 
 ===Chinese===
 
-一家人在一座样子古旧、唤作「旅馆」的建筑里落了脚——这个词对孩子来说是新鲜的。旅馆面朝一个广场，广场上种着树；广场另一侧——但并不正对旅馆——是镇公所，镇公所前面立着镇上的水泵——这个，后文还有话说。于是这家人便在旅馆里「搭伙」。饭厅是一大间阴惨惨的洞穴，摆着一张长桌，搭伙的客人们隔桌对坐。坐在中段，望不见两排空落落的蜡黄面孔的尽头。一家的座位在中段——路易斯挨着妈妈坐。他饿了——总是饿。这是他们母子头一回并肩抗击消化不良。有一阵子谁也不大说话；随后路易斯用一种推心置腹、颇有牧师布道派头的语气，发表了他的贤明判词：「妈妈；这个肉汁不像外祖母的肉汁；这个就只是一点点面粉兑水！」妈妈瞪圆了眼睛，一把抓住他的胳膊；对面那一排人里荡开一阵窃笑，餐巾纷纷掩上面孔，耳语四下交换，几个失礼的家伙笑出了声，还有人喊了一声「好哇！」幸亏外祖父不在场——不然天花板也要塌下来。人人都叫这孩子的胆大包天惊呆了，可是赞许的光彩灼灼照人。说不定，他们自己还馋外祖母的那种肉汁呢；为什么不呢？他们要是知道就好了！孩子诧异地望着对面那一排面孔。这都是怎么了？肉汁既然只是一点点面粉兑水，为什么不说出来？再说，他反正不过是同妈妈说话呀。何况，他压根儿看不出这里头有什么好笑的。面粉兑水，这是一件严肃的事。
+一家人在一座样子古旧、唤作「旅馆」的建筑里落了脚——这个词对孩子来说是新鲜的。旅馆面朝一个广场，广场上种着树；广场另一侧——但并不正对旅馆——是镇公所，镇公所前面立着镇上的水泵——这个，后文还有话说。于是这家人便在旅馆里「搭伙」。饭厅是一大间阴惨惨的洞穴，摆着一张长桌，搭伙的客人们隔桌对坐。坐在中段，望不见两排空落落的蜡黄面孔的尽头。一家的座位在中段——路易斯挨着妈妈坐。他饿了——总是饿。这是他们母子头一回并肩抗击消化不良。有一阵子谁也不大说话；随后路易斯用一种自以为推心置腹、实则适合在牧场大喊的调门，发表了他的贤明判词：「妈妈；这个肉汁不像外祖母的肉汁；这个就只是一点点面粉兑水！」妈妈瞪圆了眼睛，一把抓住他的胳膊；对面那一排人里荡开一阵窃笑，餐巾纷纷掩上面孔，耳语四下交换，几个失礼的家伙笑出了声，还有人喊了一声「好哇！」幸亏外祖父不在场——不然天花板也要塌下来。人人都叫这孩子的胆大包天惊呆了，可是赞许的光彩灼灼照人。说不定，他们自己还馋外祖母的那种肉汁呢；为什么不呢？他们要是知道就好了！孩子诧异地望着对面那一排面孔。这都是怎么了？肉汁既然只是一点点面粉兑水，为什么不说出来？再说，他反正不过是同妈妈说话呀。何况，他压根儿看不出这里头有什么好笑的。面粉兑水，这是一件严肃的事。
 
 ===Original===
 
@@ -138,8 +136,6 @@ The child’s anxious heart hurt him. What could this monster mean? He tried to 
 
 孩子那颗焦灼的心隐隐作痛。这个怪物能有什么来头？他想喊爸爸，却找不着声音。他想喊，喊不出。他看见巨大的铁链悬在半空。铁链怎么能悬在半空？他想起朱莉娅（Julia）的童话，想起巨人们干下的那些事。近旁的林子里会不会藏着一位仙女？随后他看见铁链底下有一件长长的扁平的东西；这件东西似乎也浮在空中；随后他看见两座高过树木的大石塔。这些莫非就是巨人？随后，冷不防地，神秘中的神秘，他看见一个山妖（troll），个头比人大不了多少，从仙林里赶着一队仙马走了出来。
 
----
-
 ===Original===
 
 The troll went right across on the flat thing that floated in the air, and vanished. This must be the land of enchantment that Julia told about. A wicked wizard has done this thing. A giant will come soon to eat up a little boy. And the trees murmured: “Yes; a wicked wizard has done this thing﻿—a giant will come to eat up a little boy﻿—goodbye, little boy”﻿—and the river said: “Goodbye little boy”﻿—and the great iron chains said: “Goodbye little boy.” The child shrieked: “Papa! Papa! Papa!” Instanter Papa appeared﻿—ah, the good fairy had waved her wand in the enchanted wood! Papa had become concerned at the child’s long absence, and was angry that his son should have gone away without asking permission. He had intended to spank the child; but one look at that upturned face, at those eyes glazed with approaching madness halted him in alarm. “What’s the matter, Sonny? Did something frighten you?” “Oh, Papa, Papa, see the big iron chains hanging in the air, see the two giants turned to stone, see the flat thing floating in the air. A troll just came over it with horses and wagon. I am to be eaten up by a giant. The troll with the magic wagon is coming to get me now. I am to be eaten by a giant, Papa; the trees have just said goodbye, little boy; the river has said goodbye, little boy; Oh, Papa, did the good fairy send you to save me?” Papa, thoroughly alarmed, impulsively said: “Yes, dear”; then, soothingly: “Sonny, you must not listen any more in memory to Julia’s Irish tales. They are not true, now. There are not any giants or goblins, or trolls or elves or even fairies any more anywhere. They lived only in people’s fancy long ago, when Ireland was young. It is only the *tales* that are told today﻿—for the Irish have ever loved romance. Their heads are filled with queer notions. They imagine things that are not so. Papa lived in Ireland once; he knows what is true. Now we will go to the bridge and see it all.”
@@ -190,7 +186,7 @@ Now they are at the shipyards, father and son. Four or five ships are in progres
 
 ===Chinese===
 
-如今父子俩到了船厂。船台上有四五条船正在建造；另几条泊在船槽里装配索具。一条还只是副骨架，另一条已快待下水。到处人声鼎沸；人们来来往往。捻缝铁锤尖利的歌声锯着空气；柏油的气味四处弥漫；港口尽收眼底，各式船只来来去去——有的泊在锚地。船厂里是一群一群的人在做工，做着种种活计，一齐动作——一齐朝着一个伟大的终点奋进。孩子欢喜得上了七重天；这里有他心爱的壮汉，那些劳动者——他的偶像们。这是怎样一个伟大的世界啊，他就这样被投了进来——大河，奇桥，海港，满帆的船只那么英姿飒爽地行驶。还有那些新词——循环、健身体操、悬链线（catenary）、饮食法（dietary）、悬索桥，还有别的，个个显得很长很长，实在古怪得很。莫非他也在进到一个词语的世界里去？这样的词还有许许多多么？
+如今父子俩到了船厂。船台上有四五条船正在建造；另几条泊在船槽里装配索具。一条还只是副骨架，另一条已快待下水。到处人声鼎沸；人们来来往往。捻缝铁凿尖利的歌声锯着空气；柏油的气味四处弥漫；港口尽收眼底，各式船只来来去去——有的泊在锚地。船厂里是一群一群的人在做工，做着种种活计，一齐动作——一齐朝着一个伟大的终点奋进。孩子欢喜得上了七重天；这里有他心爱的壮汉，那些劳动者——他的偶像们。这是怎样一个伟大的世界啊，他就这样被投了进来——大河，奇桥，海港，满帆的船只那么英姿飒爽地行驶。还有那些新词——循环、健身体操、悬链线（catenary）、饮食法（dietary）、悬索桥，还有别的，个个显得很长很长，实在古怪得很。莫非他也在进到一个词语的世界里去？这样的词还有许许多多么？
 
 ===Original===
 

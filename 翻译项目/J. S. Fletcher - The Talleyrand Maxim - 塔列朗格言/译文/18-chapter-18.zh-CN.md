@@ -376,4 +376,4 @@ They separated on that understanding, and Byner went his own ways. His first pro
 “If person named Pratt sends any communication to us re Parrawhite, on no account let him know I am in Barford, but forward whatever he sends to me at once, addressed to H. D. Black, Central Station Hotel.”
 
 ===Chinese===
-“如有名唤普拉特之人就帕拉怀特一事向本所来函，切不可让他知道我人在巴福德，惟将其寄来的一切即刻转寄于我，收报人：H. D. 布莱克，中央车站旅馆。”
+“如有名唤普拉特之人就帕拉怀特一事向本所来函，切不可让他知道我人在巴福德，惟将其寄来的一切即刻转寄于我，收报人：H·D·布莱克，中央车站旅馆。”

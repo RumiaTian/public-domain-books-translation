@@ -128,7 +128,7 @@ Sergeant Gonzales relaxed on the bench again, and the landlord gave him a glance
 
 「不过这位佐罗先生总有歇脚的时候——他总得吃、得睡，」老板说，「他必定有个藏身养息的去处，这是明摆着的。总有一天，大兵们会循迹跟到他的巢穴。」
 
-「哈！」冈萨雷斯应道，「人当然得吃睡！可他如今又放出了什么话？他说，他算不得真正的贼——圣徒在上！他说，他不过是惩戒那些苛待传教区弟兄的人罢了。受压迫者的朋友，呸？他前些日子还在圣巴巴拉留下一张告示，把这话写得堂而皇之，有没有？哈！那又该怎么回敬？传教区的修士们在护着他、藏着他，供他吃供他喝！把哪个穿法袍的修士（fray）搜一搜，保准搜出这位俊俏剪径贼的行踪来——不然，我就算个游手好闲的平头百姓！」
+「哈！」冈萨雷斯应道，「人当然得吃睡！可他如今又放出了什么话？他说，他算不得真正的贼——圣徒在上！他说，他不过是惩戒那些苛待传教区弟兄的人罢了。受压迫者的朋友，呸？他前些日子还在圣巴巴拉留下一张告示，把这话写得堂而皇之，有没有？哈！那又该怎么回敬？传教区的修士们在护着他、藏着他，供他吃供他喝！把哪个穿法袍的修士（fray）搜一搜，保准搜出这位俊俏剪径大盗的行踪来——不然，我就算个游手好闲的平头百姓！」
 
 ===Original===
 “I have no doubt that you speak the truth,” the landlord replied. “I put it not past the *frailes* to do such a thing. But may this Señor Zorro never visit us here!”
@@ -308,7 +308,7 @@ The landlord quickly filled the mugs. Don Diego sipped at his wine slowly, as a 
 
 「我护送您平安冒雨回家！」冈萨雷斯中士嚷道，因为他心里十分清楚，唐·迭戈家中藏着上好的陈年佳酿。
 
-「你就乖乖守在这呼呼作响的炉火前！」唐·迭戈斩钉截铁地对他说。「横穿一个广场，还用不着要塞（presidio）派兵护送。我要同我的秘书对账，对完说不定还回答栈来。要那罐蜂蜜，就是为了我们边理账边吃。」
+「你就乖乖守在这呼呼作响的炉火前！」唐·迭戈斩钉截铁地对他说。「横穿一个广场，还用不着要塞（presidio）派兵护送。我要同我的秘书对账，对完说不定还回客栈来。要那罐蜂蜜，就是为了我们边理账边吃。」
 
 ===Original===
 “Ha! And why did you not send that secretary of yours for the honey, caballero? Why be wealthy and have servants, if a man cannot send them on errands on such a stormy night?”
@@ -428,7 +428,7 @@ The man before them bowed.
 
 「这话是什么意思？」
 
-「你在这儿，是不是？你进了这家客栈，是不是？众圣徒在上，你一头钻进了圈套，我俊俏的拦路强盗！」
+「你在这儿，是不是？你进了这家客栈，是不是？众圣徒在上，你一头钻进了圈套，我俊俏的剪径大盗！」
 
 ===Original===
 “Will the señor please explain?” Señor Zorro asked. His voice was deep and held a peculiar ring.
@@ -480,7 +480,7 @@ Señor Zorro laughed not unpleasantly, but he did not take his eyes from Gonzale
 
 「四天之前，先生，你凶残地毒打了一个惹你不快的原住民。那件事就出在此地通往圣加布里埃尔（San Gabriel）传教区的大路上。」
 
-「那是个恶犬般的粗坯，挡了我的道！这又与你何干，我俊俏的拦路强盗？」
+「那是个恶犬般的粗坯，挡了我的道！这又与你何干，我俊俏的剪径大盗？」
 
 「我是受压迫者的朋友，先生，我此来是要惩罚你。」
 
@@ -573,7 +573,7 @@ Gonzales shrugged his shoulders and turned his back. In an instant he heard the 
 
 「我说出的话便是，先生！」佐罗答道，话音铮然，透着威吓。
 
-冈萨雷斯耸了耸肩，转过背去。刹那间，那强盗的声音又响了起来。
+冈萨雷斯耸了耸肩，转过背去。刹那间，那剪径大盗的声音又响了起来。
 
 「防守，先生！」
 
@@ -595,7 +595,7 @@ Gonzales attacked furiously, as was his custom, and he found the point of his bl
 
 可眼前这人的打法却截然不同。佐罗先生仿佛在原地生了根，连脸也不朝别处偏转半分。他不退一寸，不上前一步，也不向两侧挪动。
 
-冈萨雷斯循着老习惯凶猛抢攻，却发觉剑尖被干干净净地格了开去。他这才收殓几分，把满腹诡招一一使出，却似乎全然无用。他试图绕到对手身侧，对方的剑锋便将他逼退；他试作后撤，想诱对方出招，佐罗先生却寸土不让，反倒逼得冈萨雷斯再度进攻。至于那强盗，除却招架，他什么也不做。
+冈萨雷斯循着老习惯凶猛抢攻，却发觉剑尖被干干净净地格了开去。他这才收敛几分，把满腹诡招一一使出，却似乎全然无用。他试图绕到对手身侧，对方的剑锋便将他逼退；他试作后撤，想诱对方出招，佐罗先生却寸土不让，反倒逼得冈萨雷斯再度进攻。至于那剪径大盗，除却招架，他什么也不做。
 
 ===Original===
 Anger got the better of Gonzales then, for he knew the corporal was jealous of him, and that the tale of this fight would be told to all the pueblo tomorrow, and so travel up and down the length of El Camino Real.
@@ -621,7 +621,7 @@ Sergeant Gonzales realized then that he had been angry, and he knew an angry man
 ===Chinese===
 「有本事你倒自己打呀，你这凶徒恶贼！」怒极的中士吼道，「别跟块山岩似的杵在那儿，蠢货！挪上一步，有违你的教规么？」
 
-「你激我也没用。」强盗答道，又低笑起来。
+「你激我也没用。」剪径大盗答道，又低笑起来。
 
 冈萨雷斯中士这才醒悟自己动了怒气，而他深知，动怒之人使剑，断不及心平气静者。于是他此刻变得冷若冰霜，双目眯细，浑身的吹嘘劲儿一扫而空。
 
@@ -649,7 +649,7 @@ And then there came a sudden battering at the door, which the native had bolted.
 ===Chinese===
 他忽然转守为攻，一步又一步，缓慢而有章法地向前紧逼，逼得冈萨雷斯节节后退。那剑尖活似一颗吐着千百条信子的蛇头。冈萨雷斯自觉性命已操在对方掌心，却咬紧牙关，强自镇定，硬着头皮缠斗下去。
 
-此时他已背抵墙壁，而那位置偏偏刁钻——佐罗先生既能同他周旋，又分得出眼来照看墙角那几个人。他明白这强盗是在耍弄他。他已顾不得颜面，只想唤下士和士兵们冲进来助他一臂之力。
+此时他已背抵墙壁，而那位置偏偏刁钻——佐罗先生既能同他周旋，又分得出眼来照看墙角那几个人。他明白这剪径大盗是在耍弄他。他已顾不得颜面，只想唤下士和士兵们冲进来助他一臂之力。
 
 就在这时，那扇由原住民仆役闩死的大门忽然被人擂得咚咚作响。冈萨雷斯的心猛地一跳。外头有人要进来。无论来者是谁，见胖老板或他的仆人不立刻开门，都要觉得蹊跷。兴许救星就在眼前。
 
@@ -661,9 +661,9 @@ The pounding at the door was louder now. Gonzales raised his voice:
 “Ha! We have Señor Zorro here!”
 
 ===Chinese===
-「有人搅了咱们的雅兴，先生。」强盗道，「遗憾得很，我没工夫给你应得的惩罚了，只好改日再登门拜访你一趟。说实在的，你还不值得我跑两趟。」
+「有人搅了咱们的雅兴，先生。」剪径大盗道，「遗憾得很，我没工夫给你应得的惩罚了，只好改日再登门拜访你一趟。说实在的，你还不值得我跑两趟。」
 
-擂门声愈发了。冈萨雷斯扯开嗓门：
+擂门声愈发响了。冈萨雷斯扯开嗓门：
 
 「哈！佐罗先生就在这儿哪！」
 
@@ -677,7 +677,7 @@ And suddenly it darted in and hooked itself properly, and Sergeant Gonzales felt
 “So!” Señor Zorro cried.
 
 ===Chinese===
-「懦夫！」强盗喝道。
+「懦夫！」剪径大盗喝道。
 
 他的剑仿佛骤然活了过来，穿梭出入，快得令人目眩。剑身从摇曳的烛焰上揽住千道光芒，又一一掷了回去。
 
@@ -741,7 +741,7 @@ There was a tumult, of course, in which the men of the pueblo joined. Sergeant G
 The corporal and soldiers and landlord stared at him, but none was brave enough to say a word.
 
 ===Chinese===
-「不是强盗，不是凶徒恶贼，干不出这等事来！」他高声嚷道。
+「不是剪径大盗，不是凶徒恶贼，干不出这等事来！」他高声嚷道。
 
 「此话怎讲，勇士？」门口人群里有人喊道。
 
@@ -759,7 +759,7 @@ The corporal gasped, and the fat landlord was almost ready to speak, but thought
 ===Chinese===
 「在场的诸位都可以作证，先生们。」冈萨雷斯接着说，「这位佐罗先生一进门，立时从斗篷底下抽出一把手枪——魔王的兵器——把枪口对准我们，逼得除我以外的所有人退进那个墙角。我拒不后退。
 
-「『那么你就得跟我打。』这位俊俏的强盗如是说。我拔剑出鞘，心想正好除掉这个祸害。他却怎么对我说来着？『咱们是要打的，』他说，『我要在剑点上胜你，日后也好拿去吹嘘。我左手擎着枪。你的进攻若不中我的意，我便开枪，随即将你一剑穿透，就此结果某位中士。』」
+「『那么你就得跟我打。』这位俊俏的剪径大盗如是说。我拔剑出鞘，心想正好除掉这个祸害。他却怎么对我说来着？『咱们是要打的，』他说，『我要在剑点上胜你，日后也好拿去吹嘘。我左手擎着枪。你的进攻若不中我的意，我便开枪，随即将你一剑穿透，就此结果某位中士。』」
 
 下士听得倒抽一口冷气；胖老板几乎就要开口，却在冈萨雷斯中士的怒目逼视下，把话又咽了回去。
 
@@ -771,7 +771,7 @@ The corporal gasped, and the fat landlord was almost ready to speak, but thought
 “He heard those at the door. He threatened me with the devil’s pistol and forced me to toss my blade in yonder far corner. He threatened us all, ran to the window, and sprang through. And how could we find him in the darkness or track him through the sheets of rain? But I am determined now! In the morning I go to my Captain Ramón and ask permission to be absolved from all other duty, that I may take some comrades and run down this pretty Señor Zorro. Ha! We shall go foxhunting!”
 
 ===Chinese===
-「还有比这更歹毒的么？」冈萨雷斯问道，「要我打，可我若抢攻，肚肠里就得吃一颗魔王的铅弹。天下可曾有过这等闹剧？这位俊俏的强盗是何等货色，由此便可见得一斑。总有一天，我要在他不带枪的时候撞上他——到那时——」
+「还有比这更歹毒的么？」冈萨雷斯问道，「要我打，可我若抢攻，肚肠里就得吃一颗魔王的铅弹。天下可曾有过这等闹剧？这位俊俏的剪径大盗是何等货色，由此便可见得一斑。总有一天，我要在他不带枪的时候撞上他——到那时——」
 
 「可他是怎么脱身的？」人堆里有人问。
 
@@ -801,7 +801,7 @@ Gonzales choked; the fat landlord turned away to hide his smile; the corporal an
 “Have done with your modesty, sergeant!” Don Diego cried. “Am I not your friend? Did you not promise to tell me the story if you met this cutthroat? I know you would spare my feelings, knowing that I do not love violence, yet I am eager for the facts because you, my friend, have been engaged with this fellow. How much was the reward?”
 
 ===Chinese===
-「你当时不在场么？说给我听不行么？」唐·迭戈问，「只是求你别把故事讲得太血淋淋。我不明白人何以非动武不可。那强盗的尸首在哪里？」
+「你当时不在场么？说给我听不行么？」唐·迭戈问，「只是求你别把故事讲得太血淋淋。我不明白人何以非动武不可。那剪径大盗的尸首在哪里？」
 
 冈萨雷斯噎住了；胖老板扭过脸去，好掩住嘴角的笑；下士和士兵们赶忙拾掇酒杯，在这个要命的时刻装出一副忙碌模样。
 
@@ -853,7 +853,7 @@ Sergeant Gonzales choked again, and reached gropingly for a wine mug.
 
 「够了！容得你们这般戏弄我么？」魁梧的中士大吼。他一口气灌下杯中酒，将杯子远远掷了出去。
 
-「莫非这一仗你没有打赢？」唐·迭戈问，「可是照理说，这位俊俏的强盗在你面前断难招架几个回合，我的中士。结果究竟如何？」
+「莫非这一仗你没有打赢？」唐·迭戈问，「可是照理说，这位俊俏的剪径大盗在你面前断难招架几个回合，我的中士。结果究竟如何？」
 
 ===Original===
 “He had a pistol—”
@@ -1373,7 +1373,7 @@ She threw up her head proudly, lifted her silken skirts aside, and so passed him
 “I—I believe she is displeased with me,” he said, in his timid voice.
 
 ===Chinese===
-「谁要娶我，就得追求我，赢取我的爱情，」姑娘接着说。「他必须打动我的心。你当我是哪个铜色皮肤的原住民丫头，谁先开口就把自身许给谁么？配做我丈夫的男人，必须是个自身满贮生气、真心想要我的人。打发你的仆人到我校窗下弹吉他？哦，方才的话我可听见了，先生！你只管派他来，先生，我就把滚水浇在他身上，把他那红皮肤烫得褪尽颜色！日安，先生（Buenas dias, señor）！」
+「谁要娶我，就得追求我，赢取我的爱情，」姑娘接着说。「他必须打动我的心。你当我是哪个铜色皮肤的原住民丫头，谁先开口就把自身许给谁么？配做我丈夫的男人，必须是个自身满贮生气、真心想要我的人。打发你的仆人到我窗下弹吉他？哦，方才的话我可听见了，先生！你只管派他来，先生，我就把滚水浇在他身上，把他那红皮肤烫得褪尽颜色！日安，先生（Buenas dias, señor）！」
 
 她骄傲地昂起头，把绸裙往旁边一撩，从他身旁扬长而过，径自进屋去了，连母亲也不屑一顾。唐娜·卡塔琳娜为破灭的指望低低呻吟了一声。唐·迭戈·维加目送小姐的身影渐渐隐没，若有所思地搔了搔头皮，又朝自己的马瞟了一眼。
 
@@ -1481,7 +1481,7 @@ Before her stood a man whose body was enveloped in a long cloak, and whose face 
 
 忽然，手臂上被轻轻一碰，她惊醒了，霍地坐起身，正要尖叫，一只手已紧紧捂住了她的嘴唇。
 
-她面前立着一个男人，一袭长斗篷裹住全身，脸上罩着黑面罩，五官一概瞧不见，只瞧得见那双灼灼放光的眼睛。她听人形容过拦路大盗佐罗先生（Señor Zorro）的装束，猜到此必是他，一时吓得心口几乎停跳。
+她面前立着一个男人，一袭长斗篷裹住全身，脸上罩着黑面罩，五官一概瞧不见，只瞧得见那双灼灼放光的眼睛。她听人形容过剪径大盗佐罗先生（Señor Zorro）的装束，猜到此必是他，一时吓得心口几乎停跳。
 
 ===Original===
 “Silence, and no harm comes to you, señorita,” the man whispered hoarsely.
@@ -1561,7 +1561,7 @@ Señorita Lolita had the grace to blush.
 
 「可是，先生！这儿会有人来撞见你的！你会给抓住的！」
 
-「小姐难道不愿看一个拦路大盗落网么？何况，若由令尊把我拿住，说不定倒能修补他的家运。我听说，总督为我的营生烦恼得很呢。」
+「小姐难道不愿看一个剪径大盗落网么？何况，若由令尊把我拿住，说不定倒能修补他的家运。我听说，总督为我的营生烦恼得很呢。」
 
 「你——你还是快走的好，」她说。
 
@@ -1725,7 +1725,7 @@ Now one hand came from beneath the cloak, and it held a pistol. Doña Catalina s
 ===Chinese===
 「我来讨一份款待，先生。说白了，便是要吃要喝。我是个绅士（caballero），提出这份要求，理直气壮。」
 
-「你血管里纵曾流过高贵的血，也叫你的行径玷污干净了！」唐·卡洛斯道，「偷儿和剪径的强盗，休想从我这座庄园（hacienda）讨得款待。」
+「你血管里纵曾流过高贵的血，也叫你的行径玷污干净了！」唐·卡洛斯道，「偷儿和剪径大盗，休想从我这座庄园（hacienda）讨得款待。」
 
 「依我看，你是怕款待了我，风声会传到总督耳朵里去。」佐罗先生应道，「你大可说是被逼无奈就是了——那也正是实情！」
 
@@ -1813,11 +1813,11 @@ His object now was to delay this Señor Zorro as much as possible. For he knew t
 “A few,” the highwayman admitted.
 
 ===Chinese===
-他眼下的目标，便是尽力拖住这位佐罗先生。他知道士兵们定会赶来，这强盗不是丧命便是被擒，总督大人想必也会承认：唐·卡洛斯立下这般功劳，理当蒙受几分眷顾。
+他眼下的目标，便是尽力拖住这位佐罗先生。他知道士兵们定会赶来，这剪径大盗不是丧命便是被擒，总督大人想必也会承认：唐·卡洛斯立下这般功劳，理当蒙受几分眷顾。
 
 「先生想必历过些惊心动魄的奇遇。」唐·卡洛斯回到桌边时说。
 
-「有过几桩。」强盗坦然承认。
+「有过几桩。」剪径大盗坦然承认。
 
 ===Original===
 “There was that affair at Santa Barbara, for instance. I never did hear the straight of that.”
@@ -1833,7 +1833,7 @@ His object now was to delay this Señor Zorro as much as possible. For he knew t
 
 「我自己那点勾当，不乐意挂在嘴上，先生。」
 
-「求你讲了。」洛丽塔小姐央道；于是佐罗先生暂且撇开了顾虑。
+「求你讲吧。」洛丽塔小姐央道；于是佐罗先生暂且撇开了顾虑。
 
 「其实不值一提。」他说，「日落时分，我到了圣巴巴拉左近。那里有个开铺子的家伙，一贯殴打原住民，还偷修士们（frailes）的东西。他惯常硬要修士们把传教区的货物卖给他，随后又告说分量不足，总督的手下人便逼修士们再赔补一份。我便决意惩一惩此人。」
 
@@ -1863,11 +1863,11 @@ His object now was to delay this Señor Zorro as much as possible. For he knew t
 ===Chinese===
 「随后我纵身上马，一溜烟跑了。在一座原住民的棚屋里，我写下一张告示，声明我是受压迫者的朋友。那一晚我胆气格外豪壮，竟一路疾驰，直奔要塞（presidio）门前，把哨兵拨到一旁——那人只当我是送公文的信使——用刀子把告示钉在了要塞的大门上。恰好这时，士兵们蜂拥而出。我朝他们头顶放了一枪，趁他们发懵，便打马往山里去了。」
 
-「居然叫他逃脱了！」唐·卡洛斯惊叹。
+「居然逃脱了！」唐·卡洛斯惊叹。
 
 「我此刻就坐在你面前——这便是回答。」
 
-「可总督为何单单恨你入骨呢，先生？」唐·卡洛斯问道，「旁的强盗多着呢，他可是想都不想。」
+「可总督为何单单恨你入骨呢，先生？」唐·卡洛斯问道，「旁的剪径大盗多着呢，他可是想都不想。」
 
 ===Original===
 “Ha! I had a personal clash with his excellency. He was driving from San Francisco de Asis to Santa Barbara on official business, with an escort of soldiers about him. They stopped at a brook to refresh themselves, and the soldiers scattered while the governor spoke with his friends. I was hiding in the forest, and suddenly dashed out and at them.
@@ -1883,7 +1883,7 @@ His object now was to delay this Señor Zorro as much as possible. For he knew t
 
 「转眼间我已到那扇敞开的车门旁。手枪抵住他的脑袋，喝令他交出那只鼓胀的钱袋——他乖乖交了。随即我一踢马腹，从他的士兵中间硬冲过去，顺带撞翻了好几个——
 
-「又叫他逃脱了！」唐·卡洛斯喊道。
+「又逃脱了！」唐·卡洛斯喊道。
 
 「我这不是在这里么！」佐罗先生欣然应道。
 
@@ -1895,7 +1895,7 @@ The servant brought a tray of food and placed it before the highwayman, retreati
 Don Carlos and his daughter sat where they had been directed, and the bandit ate with evident relish. Now and then he stopped to talk to them, and once he had Don Carlos send out for more wine, declaring it to be the best he had tasted for a year.
 
 ===Chinese===
-仆人端来一盘食物，摆在这强盗面前，随即赶紧退了下去。他双眼瞪得老大，满心恐惧，两手簌簌发抖——外间传着许多关于这位佐罗先生及其凶残手段的离奇故事，其实没有一件是真的。
+仆人端来一盘食物，摆在这剪径大盗面前，随即赶紧退了下去。他双眼瞪得老大，满心恐惧，两手簌簌发抖——外间传着许多关于这位佐罗先生及其凶残手段的离奇故事，其实没有一件是真的。
 
 「我请两位坐到屋子那一头去，」佐罗先生说，「想必你们能宽宥。我每咬一口，都得掀起面罩的下缘，我可不想让人认出真面目。手枪就摆在我面前的桌上——喏，就这么放着——好教谁也不敢背地里使坏。好了，唐·卡洛斯·普利多（Don Carlos Pulido），你备下的这顿饭，我可要不客气地领受了。」
 
@@ -2001,7 +2001,7 @@ Then a terrified servant who knew little concerning the events of the evening ru
 ===Chinese===
 「只怕，」佐罗先生说，「士兵们已经近在咫尺了，唐·卡洛斯。」
 
-老爷登时面无人色——那强盗正拾起手枪，唐·卡洛斯只怕自己这番包藏祸心的款待，转眼就要教他偿付代价。佐罗先生却毫无开枪的动静。
+老爷登时面无人色——那剪径大盗正拾起手枪，唐·卡洛斯只怕自己这番包藏祸心的款待，转眼就要教他偿付代价。佐罗先生却毫无开枪的动静。
 
 「唐·卡洛斯，你这不义的待客之道，我原谅你，因为我是法外之人，项上人头本就悬了赏格。」他说，「况且，我并不因此对你怀恨。晚安，小姐（Buenas noches, señorita）！先生，就此别过（á Dios）！」
 
@@ -2099,7 +2099,7 @@ It was not the highwayman returned; it was Captain Ramón, comandante of the pre
 
 「感谢诸位圣徒！」唐·卡洛斯长出一口气。
 
-去而复返的并非那剪径贼，而是拉蒙上尉（Captain Ramón）——雷纳·德·洛斯安赫莱斯要塞（presidio）的指挥官（comandante）。
+去而复返的并非那剪径大盗，而是拉蒙上尉（Captain Ramón）——雷纳·德·洛斯安赫莱斯要塞（presidio）的指挥官（comandante）。
 
 ===Original===
 “Where are my men?” the captain cried.
@@ -2117,7 +2117,7 @@ It was not the highwayman returned; it was Captain Ramón, comandante of the pre
 ===Chinese===
 「我的人呢？」上尉嚷道。
 
-「走了，先生！追那头猪猡似的剪径贼去了！」唐·卡洛斯回禀道。
+「走了，先生！追那头猪猡似的剪径大盗去了！」唐·卡洛斯回禀道。
 
 「他逃了？」
 
@@ -2207,7 +2207,7 @@ The closet door was hurled open—and Señor Zorro stepped into the room.
 
 橱门砰地敞开——佐罗先生跨进了房间。
 
-「这番话，我可得跟先生讨个说法，因为通篇是谎言！」剪径贼朗声喝道。
+「这番话，我可得跟先生讨个说法，因为通篇是谎言！」剪径大盗朗声喝道。
 
 ===Original===
 Don Carlos whirled around and gasped his surprise. Doña Catalina felt suddenly weak in the knees and collapsed on a chair. Señorita Lolita felt some pride in the man’s statement, and a great deal of fear for him.
@@ -2239,7 +2239,7 @@ Don Carlos whirled around and gasped his surprise. Doña Catalina felt suddenly 
 
 「我还以为——你已经逃了！」唐·卡洛斯又喘出这么一句，似乎脑子里再想不出别的话来，一边照着佐罗先生的吩咐去做。
 
-「圈套！」剪径贼笑着又说了一遍，「我有一匹高贵的骏马。诸位方才兴许听见了从我口中发出的一声怪叫？我的坐骑便是调教得听见这声怪叫就行动。它撒开四蹄狂奔而去，闹出好大的动静，士兵们便追着它去了。跑出一段路，它便拐到一旁停下，等追兵过去，再回来听候我的号令。这会儿它多半就在庭院后面。等我惩戒了这位上尉，便翻身上马，扬长而去！」
+「圈套！」剪径大盗笑着又说了一遍，「我有一匹高贵的骏马。诸位方才兴许听见了从我口中发出的一声怪叫？我的坐骑便是调教得听见这声怪叫就行动。它撒开四蹄狂奔而去，闹出好大的动静，士兵们便追着它去了。跑出一段路，它便拐到一旁停下，等追兵过去，再回来听候我的号令。这会儿它多半就在庭院后面。等我惩戒了这位上尉，便翻身上马，扬长而去！」
 
 ===Original===
 “With a pistol in your hand!” Ramón cried.
@@ -2263,7 +2263,7 @@ And then Señor Zorro chuckled! For now he had solved the other’s manner of co
 “’Twere a shame to kill you,” he said. “You are an excellent officer, I have heard, and the army needs a few such. But you have spoken falsehood regarding me, and so must pay a price. Presently I shall run you through, but in such manner that your life will not emerge when I withdraw my blade.”
 
 ===Chinese===
-上尉步步进逼，把他压得连连后退，剑光闪动，恰似阴霾天上掣过的一道道闪电。这会儿佐罗先生几乎已被逼到厨房门边的墙上，上尉眼里，胜利的光焰已开始燃烧。他剑招疾如骤雨，不给剪径贼半刻喘息，自己稳稳站定桩步，把对手死死压在墙边。
+上尉步步进逼，把他压得连连后退，剑光闪动，恰似阴霾天上掣过的一道道闪电。这会儿佐罗先生几乎已被逼到厨房门边的墙上，上尉眼里，胜利的光焰已开始燃烧。他剑招疾如骤雨，不给剪径大盗半刻喘息，自己稳稳站定桩步，把对手死死压在墙边。
 
 而这时，佐罗先生嗤地轻笑出声！因为他已经摸透了对方的路数，知道稳操胜券了。守势一转而为攻势，攻得那上尉心头疑惑，不由得退让了半步。佐罗先生朗声轻笑起来。
 
@@ -2281,7 +2281,7 @@ And then Señor Zorro chuckled! For now he had solved the other’s manner of co
 ===Chinese===
 「夸口的狂徒！」上尉龇着牙骂道。
 
-「是夸口是实情，片刻便见分晓。哈！方才那一下，险些就叫着你，我的上尉。你比你们那位大个子中士机灵些，可机灵得连一半也不够。你情愿剑尖落在哪一边——左边，还是右边？」
+「是夸口是实情，片刻便见分晓。哈！方才那一下，险些就刺着你，我的上尉。你比你们那位大个子中士机灵些，可机灵得连一半也不够。你情愿剑尖落在哪一边——左边，还是右边？」
 
 「你既这么有把握，便刺穿我的右肩吧。」上尉说。
 
@@ -2297,7 +2297,7 @@ And so he ran him through the right shoulder, as the captain had said, and twist
 Señor Zorro stepped back and sheathed his blade.
 
 ===Chinese===
-上尉绕圈游走，想把烛光晃进剪径贼的眼中，可佐罗先生机敏过人，岂容他得逞。反倒引得上尉掉转方向，逼得他步步后退，直把他缠斗到墙角。
+上尉绕圈游走，想把烛光晃进剪径大盗的眼中，可佐罗先生机敏过人，岂容他得逞。反倒引得上尉掉转方向，逼得他步步后退，直把他缠斗到墙角。
 
 「就是此刻，我的上尉！」他喝道。
 
@@ -2337,7 +2337,7 @@ Having looked into the eyes of the Señorita Lolita, the captain had answered th
 
 不过半个钟头工夫，拉蒙上尉（Captain Ramón）负伤的肩膀已经洗净血污、包扎停当；上尉坐在桌子一头，一口一口啜着酒，脸色煞白，一副倦态。
 
-唐娜·卡塔琳娜（Doña Catalina）和洛丽塔小姐（Señorita Lolita）都对上尉大表同情；只是后者一想起上尉夸下的海口——他打算如何发落那剪径贼——再拿实际发生的事一比，便几乎忍不住要笑出声来。唐·卡洛斯（Don Carlos）则使出浑身解数款待上尉，务要他有宾至如归之感——结好军方、攀些奥援总是稳妥的事——他已再三恳请这位军官在庄园（hacienda）上盘桓几日，等伤好再走。
+唐娜·卡塔琳娜（Doña Catalina）和洛丽塔小姐（Señorita Lolita）都对上尉大表同情；只是后者一想起上尉夸下的海口——他打算如何发落那剪径大盗——再拿实际发生的事一比，便几乎忍不住要笑出声来。唐·卡洛斯（Don Carlos）则使出浑身解数款待上尉，务要他有宾至如归之感——结好军方、攀些奥援总是稳妥的事——他已再三恳请这位军官在庄园（hacienda）上盘桓几日，等伤好再走。
 
 上尉同洛丽塔小姐四目相对之后，便答说哪怕只住上一天，他也乐意之至；又不顾身上的伤，竭力要说些客套风趣的场面话，却败得狼狈不堪。
 
@@ -2373,7 +2373,7 @@ There passed a moment during which those inside the house heard nothing at all, 
 
 「唐·迭戈！」宅子的主人惊呼道，「你一天之内，第二遭从小镇（pueblo）骑马赶出来？」
 
-「这么折腾，我少不得要病一场，」唐·迭戈说。「周身已经发僵，脊背也酸疼起来。可我觉得非来不可。镇上敲起了警讯，四处都在说，那位佐罗先生（Señor Zorro）——那剪径贼——光顾了这座庄园。我望见大兵们朝这边疯狂疾驰，心里便害怕起来。你定能体谅，唐·卡洛斯，这一点我深信。」
+「这么折腾，我少不得要病一场，」唐·迭戈说。「周身已经发僵，脊背也酸疼起来。可我觉得非来不可。镇上敲起了警讯，四处都在说，那位佐罗先生（Señor Zorro）——那剪径大盗——光顾了这座庄园。我望见大兵们朝这边疯狂疾驰，心里便害怕起来。你定能体谅，唐·卡洛斯，这一点我深信。」
 
 「我体谅，绅士（caballero），」唐·卡洛斯答道，对他满面春风，又朝洛丽塔小姐溜了一眼。
 
@@ -2409,7 +2409,7 @@ Don Carlos beamed, and Doña Catalina smiled bewitchingly, but the Señorita Lol
 
 ===Chinese===
 
-「在追，」上尉没好气地答道——他不乐意听人说他交手落败。「他们会一直追下去，直到把他捉拿归案。我有个大个子中士，冈萨雷斯（Gonzales）——我想他是你的朋友吧，唐·迭戈——一心想拿人立功，领总督（the governor）的赏格。等他回来，我便吩咐他带上他那一队人马，去追这剪径贼，直到把他料理妥当为止。」
+「在追，」上尉没好气地答道——他不乐意听人说他交手落败。「他们会一直追下去，直到把他捉拿归案。我有个大个子中士，冈萨雷斯（Gonzales）——我想他是你的朋友吧，唐·迭戈——一心想拿人立功，领总督（the governor）的赏格。等他回来，我便吩咐他带上他那一队人马，去追这剪径大盗，直到把他料理妥当为止。」
 
 「但愿士兵们马到成功，先生。那恶棍搅扰了唐·卡洛斯和诸位女眷——而唐·卡洛斯是我的朋友。这一点，我要叫天下人都知道！」
 
@@ -2539,7 +2539,7 @@ Señorita Lolita thought of it now. She remembered again what the marriage would
 
 ===Chinese===
 
-洛丽塔小姐这会儿想起这事来了。她重新记起这门婚事对爹娘和他们的家运意味着什么；也记起了那剪径贼，记起他的英姿豪气，心想唐·迭戈若是那样一个人，该有多好。于是，那句一出口便把她许给唐·迭戈·维加的话，她终究说不出来。
+洛丽塔小姐这会儿想起这事来了。她重新记起这门婚事对爹娘和他们的家运意味着什么；也记起了那剪径大盗，记起他的英姿豪气，心想唐·迭戈若是那样一个人，该有多好。于是，那句一出口便把她许给唐·迭戈·维加的话，她终究说不出来。
 
 「我——我还没来得及细想呢，绅士。」她答道。
 
@@ -2613,7 +2613,7 @@ A little hope came into Lolita’s breast. Could it be possible that Don Diego V
 
 ===Chinese===
 
-「可是，万一那剪径贼半路拦住你呢？」
+「可是，万一那剪径大盗半路拦住你呢？」
 
 「我不必怕，小姐。我难道没有家财么？还怕赎不回自己么？」
 
@@ -2685,7 +2685,7 @@ Here was a fix! Don Carlos had no wish to anger Don Diego Vega or a man who stoo
 
 「哈！」
 
-「您知道他的血统和他的家族，先生。我怎能回绝他？按理说，回绝不得。但有句话我不妨明讲——除非小姐自己情愿，否则她不嫁任何人。所以，唐·迭戈已得了我的允准，可以向你女儿求爱；可他若打动不了她的心——」
+「您知道他的血统和他的家族，先生。我怎能回绝他？按理说，回绝不得。但有句话我不妨明讲——除非小姐自己情愿，否则她不嫁任何人。所以，唐·迭戈已得了我的允准，可以向我女儿求爱；可他若打动不了她的心——」
 
 「那我便可以一试？」上尉问。
 
@@ -3979,7 +3979,7 @@ He was inside in an instant. Before him was the big lounging-room with its hard 
 ===Chinese===
 他双手扼住那士兵的咽喉，膝盖同时撞上他的后背。两人霎时滚倒在地，惊愕的骑兵拼尽全力想要挣脱。可佐罗先生深知，稍有声响便可能给他招来大祸，便用沉重的枪柄砸在他太阳穴上，叫他没了声息。
 
-他把昏死过去的士兵拖回暗影里，从自己瑟拉佩披毯（serape）的末端撕下一条，塞住他的嘴，又撕了几条，捆上他的手脚。随后他裹紧斗篷，查验了手枪，侧耳听了片刻，确信这短短一场所杀没有惊动房里的人，便再次朝大门溜去。
+他把昏死过去的士兵拖回暗影里，从自己瑟拉佩披毯（serape）的末端撕下一条，塞住他的嘴，又撕了几条，捆上他的手脚。随后他裹紧斗篷，查验了手枪，侧耳听了片刻，确信这短短一场搏斗没有惊动房里的人，便再次朝大门溜去。
 
 转眼间他已置身屋内。迎面是宽大的休憩室，夯土的地面坚硬平整；屋里摆着几张长桌、几张铺位，还有酒杯、马具、马鞍和笼头。佐罗先生略扫一眼，确认四下无人，便疾步而行，声息几不可闻，直奔那扇通往指挥官办公室的门。
 
@@ -4239,7 +4239,7 @@ Nor was he mistaken in that. The troopers dashed up the driveway, and dogs howle
 ===Chinese===
 转眼间佐罗先生已冲破队伍扬长而去，众骑兵拨转马头重新追上来，队首领着个咒骂不休的中士——只是这一遭，距离比方才又远了一截。
 既能保住距离，他便由着马放缓了些脚程，驰到头一条交叉小径，拐了进去。他登上高地，回头望去，只见追兵涌过山头，在远处渐渐没了踪影，却仍是不肯死心。
-「好一记妙招！」佐罗先生对自己的马说道。「只是这一招，可使不得常使！」
+「好一记妙招！」佐罗先生对自己的马说道。「只是这一招，可不能常使！」
 他经过一座庄园，庄主素与总督相善，心头便转过一个念头——冈萨雷斯兴许会在此停留，替自己和手下换几匹新马。
 他猜得半点不差。骑兵们冲上宅前车道，群狗嗥叫着迎了上来。庄园主人手擎一支烛台（*candelero*），高高举过头顶，来到门前。
 
@@ -4329,7 +4329,7 @@ Presently light showed through the windows, and after a time the door was thrown
 
 「讲实话是我的天性，当兵的！」
 
-「照这样讲下去，我这穿法袍的方济各会修士，迟早要同当权的结下梁子。」
+「照这样讲下去，你这穿法袍的方济各会修士，迟早要同当权的结下梁子。」
 
 ===Original===
 “I fear no politician, soldier!”
@@ -4577,7 +4577,7 @@ Sitting in the chamber that had been assigned to her, Señorita Lolita listened 
 ===Chinese===
 唐·卡洛斯（Don Carlos）当下便要取剑在手，直奔要塞（presidio），向拉蒙上尉下了战书，要同他决一死战；唐娜·卡塔琳娜（Doña Catalina）却镇定得多。她向丈夫指明：这样做，无异于向世人宣扬他们的女儿受了侮辱；况且唐·卡洛斯若同军中军官结下仇怨，于自家家运也毫无助益；再者，他已上了年纪，上尉多半两个照面便能一剑把他穿个透，只留下唐娜·卡塔琳娜做个哭哭啼啼的寡妇——她可不愿当这样的寡妇。
 
-于是这位唐便在大起居室里踱来踱去，又是冒火，又是抱怨，只恨自己不能年轻十岁，或是重掌昔日的权势；他还许下诺言：待女儿嫁了唐·迭戈、他自家重又跻身体面之列，定要亲眼看着拉蒙上尉身败名裂，把那身军装从他肩头剥下来！
+于是这位老爷便在大起居室里踱来踱去，又是冒火，又是抱怨，只恨自己不能年轻十岁，或是重掌昔日的权势；他还许下诺言：待女儿嫁了唐·迭戈、他自家重又跻身体面之列，定要亲眼看着拉蒙上尉身败名裂，把那身军装从他肩头剥下来！
 
 洛丽塔小姐坐在分派给她的房间里，听着父亲的咆哮，发觉自己正面临一重境地。自然，她如今再不能嫁唐·维加（Don Vega）了。她已把双唇与爱情一并给了一个男人——一个她从未见过面目的男人，一个被官兵追捕的恶棍——而她说过，普利多家族（the Pulidos）的人一生只爱一回，此言不虚。
 
@@ -4937,7 +4937,7 @@ The face of the comandante flushed red.
 
 「说来真是桩奇事，」唐·迭戈评说道，「你们这些大兵，竟没有一个能在旗鼓相当的情形下同这位卡皮斯特拉诺的诅咒（the Curse of Capistrano）交一交手。他总是拣你们束手无策的时候降临，要么一手用剑同你们过招、一手拿手枪相胁迫，要么身边带着他那二十来个手下。
 
-「昨夜我在弗雷·费利佩（Fray Felipe）的庄园上遇见冈萨雷斯中士（Sergeant Gonzales）和他的人马，大个子中士讲了个惊心动魄的故事，说那剪径大盗带着他的一伙人，如何把他的骑兵冲得七零八落。」
+「昨夜我在弗雷·费利佩（Fray Felipe）的庄园上遇见冈萨雷斯中士（Sergeant Gonzales）和他的人马，大个子中士讲了个惊心动魄的故事，说那剪径大盗带着他二十来个手下，如何把他的骑兵冲得七零八落。」
 
 「我们迟早会拿住他的！」上尉许诺道。「还有几桩耐人寻味的事，恕我提请绅士你留意。唐·卡洛斯·普利多（Don Carlos Pulido），众所周知，在当权者跟前并不得势。这位佐罗先生当时就在普利多的庄园上——你该记得——从一间壁橱里蹿出来，向我下的手。」
 
@@ -5365,7 +5365,7 @@ Don Diego nodded, and the other went on:
 
 「对维加家的人来说，这该是桩易事才对。随便哪位姑娘，都会以冠上这个姓氏为荣。」
 
-「我本指望娶洛丽塔·普利多 小姐（Señorita Lolita Pulido），她颇合我的心意。」
+「我本指望娶洛丽塔·普利多小姐（Señorita Lolita Pulido），她颇合我的心意。」
 
 「一位可敬的小姐！她父亲也同样遭受着不公的欺压。你两家若结了亲，便再没人敢对他抬手了。」
 
@@ -5967,7 +5967,7 @@ Don Alejandro glanced at the deaf and dumb native and grinned. Bernardo grinned 
 “Ah! He would be!” said Don Alejandro.
 
 ===Chinese===
-「我去了一趟普利多家的庄园，同唐·卡洛斯（Don Carlos）和他的夫人谈了谈，也见了洛丽塔 小姐（Señorita Lolita）。」
+「我去了一趟普利多家的庄园，同唐·卡洛斯（Don Carlos）和他的夫人谈了谈，也见了洛丽塔小姐（Señorita Lolita）。」
 
 「那位小姐可合你的意？」
 
@@ -6775,7 +6775,7 @@ And at Santa Barbara his hopes of basking in the señorita’s smiles at San Fra
 
 于是，自指挥官（comandante）的办公房出来之后，他玩命似的纵马狂驰，在圣费尔南多（San Fernando）和沿途一座庄园（hacienda）各换了一次马，于某个黄昏薄暮时分驰入圣巴巴拉（Santa Barbara），打算再换一回马，在要塞弄些肉、面包和酒，便又匆匆赶路。
 
-可到了圣巴巴拉，他满指望到圣弗朗西斯科·德·阿西斯去沐那位小姐盈盈笑靥的美梦，竟被残酷地击得粉碎。只因要塞门前停着一辆华美至极的马车，相形之下，唐·迭戈（Don Diego）那辆简直像乡下的一辆牛车（carreta）；二十来匹马拴在那儿，大路上往来走动的骑兵比圣巴巴拉平日常驻的人马还多，正彼此说笑打趣。
+可到了圣巴巴拉，他满指望到圣弗朗西斯科·德·阿西斯去沐那位小姐盈盈笑靥的美梦，竟被残酷地击得粉碎。只因要塞门前停着一辆华美至极的马车，相形之下，唐·迭戈（Don Diego）那辆简直像乡下的一辆大车（carreta）；二十来匹马拴在那儿，大路上往来走动的骑兵比圣巴巴拉平日常驻的人马还多，正彼此说笑打趣。
 
 ===Original===
 The governor was in Santa Barbara!
@@ -7253,11 +7253,11 @@ And so, finally, they came to the edge of Reina de Los Angeles, and there they m
 At the edge of the plaza they were met by the mob. There were cruel jeers and jests, some of which no innocent señorita should have heard. Don Carlos’s face was red with wrath, and there were tears in Doña Catalina’s eyes, and Señorita Lolita’s lips were trembling, but they gave no other sign that they heard.
 
 ===Chinese===
-仆人们把一辆卡雷塔车（carreta）拉到门前，唐·卡洛斯同妻子、女儿上了车，这趟前往小镇（pueblo）的受辱之旅便开始了。
+仆人们把一辆大车（carreta）拉到门前，唐·卡洛斯同妻子、女儿上了车，这趟前往小镇（pueblo）的受辱之旅便开始了。
 
 他们的心纵然悲恸欲裂，却没有一个普利多家人显露分毫。他们把头昂得高高的，两眼直视前方，把兵丁们的低声奚落全当作充耳不闻。
 
-沿途又有旁人被骑兵们挤下路面，惊异地望着卡雷塔车里的人，却没有谁开口。有人怀着悲悯注目，有人对着他们的境遇咧嘴嬉笑——全看路过的是总督一党，还是憎恶不义的诚实百姓。
+沿途又有旁人被骑兵们挤下路面，惊异地望着大车里的人，却没有谁开口。有人怀着悲悯注目，有人对着他们的境遇咧嘴嬉笑——全看路过的是总督一党，还是憎恶不义的诚实百姓。
 
 就这样，他们终于到了雷纳·德·洛斯安赫莱斯的镇口，在那里又遭了一茬新的羞辱。原来总督大人早拿定主意，要把普利多一家踩进尘埃里去；他派了几个骑兵四下张扬此事的风声，又散钱给原住民和苦力们，只要他们肯在囚徒到来时加以嘲骂。总督要借这一课儆戒旁的名门望族，教他们再也不敢与他为敌，还要装出普利多一家为各阶层所共弃的模样。
 
@@ -7297,7 +7297,7 @@ The sergeant beat against it with the heavy hilt of his sword. An aperture was o
 “Three prisoners charged with treason,” the sergeant replied.
 
 ===Chinese===
-卡雷塔车终于停在了监牢门前，围观嘲骂的原住民和苦力把它围了个水泄不通。兵丁们装模作样地拦挡了一阵，中士翻身下马，逼着唐·卡洛斯同妻子女儿下了地。
+大车终于停在了监牢门前，围观嘲骂的原住民和苦力把它围了个水泄不通。兵丁们装模作样地拦挡了一阵，中士翻身下马，逼着唐·卡洛斯同妻子女儿下了地。
 
 他们走上台阶往门口去时，粗鄙的醉汉们推推搡搡地挤过来。又有烂泥掷来，几点溅污了唐娜·卡塔琳娜的裙裾。然而，暴众若是等着看这位老绅士发作一场，那便要失望了。唐·卡洛斯昂首而行，对那班存心折磨他的人视若无睹，就这样领着他的女眷走到了门前。
 
@@ -7721,7 +7721,7 @@ And all the caballeros chuckled, for they had an idea the fever was caused by co
 
 「我们必须悄没声息地进镇，」佐罗先生说道。「今夜没有月亮，只要行事谨慎，便不会被人察觉。我们从南面逼近监牢。各人有各人的差事。
 
-「一些人把那座房子团团围住，若有人靠近，便发信号示警。另一些人须作好准备，一旦警报传来、士兵出动，便将他们击退。再有一些人随我一同志进监牢，救出囚犯。」
+「一些人把那座房子团团围住，若有人靠近，便发信号示警。另一些人须作好准备，一旦警报传来、士兵出动，便将他们击退。再有一些人随我一同闯进监牢，救出囚犯。」
 
 「这计划妙极了，」一人说道。
 
@@ -8463,7 +8463,7 @@ The house was still being guarded when he dismounted before it, and his men repo
 
 「这话编得倒像样！讲给那些蠢笨的原住民听去吧！可休想拿来哄一个精明的兵，修士！这位佐罗先生来求你什么？」
 
-「先生，你们追得那样紧，那人才刚进门，连求点什么工夫都没有，」弗雷·费利佩说。
+「先生，你们追得那样紧，那人才刚进门，连求点什么的工夫都没有，」弗雷·费利佩说。
 
 「可你们总说过几句话？」
 
@@ -8669,7 +8669,7 @@ The two men started toward the corner. But they had not covered one-half the dis
 ===Chinese===
 弗雷·费利佩迟疑了，冈萨雷斯中士咧嘴一笑。
 
-「是不敢发那个伪誓了，呃？」中士问道。「我就料到这一问会叫你迟疑，我这穿法袍的方济各会修士！士兵们，搜那些皮捆！」
+「是不敢发那个伪誓了，呃？」中士问道。「我就料到这一问会叫你迟疑，这位穿法袍的方济各会修士！士兵们，搜那些皮捆！」
 
 那两人朝屋角走去。可还没走完一半的路，洛丽塔·普利多小姐（Señorita Lolita Pulido）已从皮捆后面站起身来，直面着他们。
 
@@ -8699,7 +8699,7 @@ Sergeant Gonzales uttered an exclamation of annoyance. He did not doubt that the
 
 「洛丽塔·普利多小姐绝不回那污秽的监牢去——现在不去，任何时候也不去，诸位先生！」她说道。「她宁可把这柄刀刺进自己的心窝，像名门血裔的女子那样死去！总督大人（his excellency）若是想要一名死囚，尽可以如他的愿！」
 
-冈萨雷斯中士懊恼地叫出声来。他毫不怀疑，倘若手下人上前捉拿，小姐当真会照她威胁的那样去做。若是寻常囚犯，他本可以下令动手；可此刻下这道命令，他拿不准总督是否会认可他处置得当。毕竟，普利多小姐是一位唐的女儿，她若自戕身亡，说不定会给总督大人招来麻烦，或许会成为引爆火药库的那粒火星。
+冈萨雷斯中士懊恼地叫出声来。他毫不怀疑，倘若手下人上前捉拿，小姐当真会照她威胁的那样去做。若是寻常囚犯，他本可以下令动手；可此刻下这道命令，他拿不准总督是否会认可他处置得当。毕竟，普利多小姐是一位绅士的女儿，她若自戕身亡，说不定会给总督大人招来麻烦，或许会成为引爆火药库的那粒火星。
 
 ===Original===
 “Señorita, the person who takes his or her own life risks eternal damnation,” the sergeant said. “Ask this *fray* if it is not so. You are only under arrest, not convicted and sentenced. If you are innocent, no doubt you soon will be set at liberty.”
@@ -9287,7 +9287,7 @@ Captain Ramón could not force him to give way now. His blade seemed to be a sco
 
 猛然间，他把手枪抛上桌去，随即一个旋身，换了个方位，教那两人谁要想从角落里蹿出来夺枪，就得冒着肋间吃进一剑的险。就在那里，他扎稳脚跟，放手而战。
 
-这一下，拉蒙上尉再也逼得他不得半步。他手中剑仿佛化作了二十把，倏进倏出，只在上尉身上寻一处落点；佐罗先生急于了结这一场，好抽身离去。他知道天将破晓，唯恐哪个骑兵赶到宅子里来向总督复命。
+这一下，拉蒙上尉再也逼他退不得半步。他手中剑仿佛化作了二十把，倏进倏出，只在上尉身上寻一处落点；佐罗先生急于了结这一场，好抽身离去。他知道天将破晓，唯恐哪个骑兵赶到宅子里来向总督复命。
 
 ===Original===
 “Fight, insulter of girls!” he cried. “Fight, man who tells a falsehood to injure a noble family! Fight, coward and poltroon! Now death stares you in the face, and soon you’ll be claimed! Ha! I almost had you then! Fight, cur!”
@@ -9437,7 +9437,7 @@ He gripped his sword now, and was prepared for fight, for he knew it was going t
 
 佐罗先生拨转马头。右侧转不得——一道石墙拦着。他的马原也跳得过去，可墙那头是翻耕过的松软田地，他知道横穿过去寸步难行，骑兵们还可能用手枪的铅弹把他撂倒。
 
-左侧也转不得——那里是绝壁悬崖，纵马下去断无安然无恙之理。他只能拨马回头，朝冈萨雷斯中士和他那班人马迎上去，只盼抢在他们赶到此地之前，奔出两三百码，寻一处能够下坡的地段。
+左侧也转不得——那里是绝壁悬崖，纵马下去断无安然无恙之理。他只能拨马回头，朝冈萨雷斯中士和他那班人马迎上去，只盼抢在他们赶到此地之前，奔出两百来码，寻一处能够下坡的地段。
 
 这时他攥紧了剑，准备接仗，他知道这将是一场贴身的恶斗。他回头一望——不由倒抽一口冷气，惊愕万分。
 
@@ -9855,7 +9855,7 @@ They galloped along the face of the tavern, between the door and the soldiers wh
 ===Chinese===
 「哈！」总督尖声叫道。「我明白了！南国各家名门望族的年轻公子，全都到齐了。他们是来捉拿这个卡皮斯特拉诺的诅咒（the Curse of Capistrano），好表一表忠心的！多谢诸位绅士（caballeros）了！只是我可不愿你们当中有哪一位折在这个家伙手里。他不配各位出剑，诸位先生（señores）！
 
-「请诸位退往一侧，赏光压阵，让我的骑兵来收拾这恶棍。再度多谢诸位这一番忠忱的表示，多谢诸位昭示天下：你们拥护法律与秩序及其全部要义，拥护合法的当权当局——」
+「请诸位退往一侧，赏光压阵，让我的骑兵来收拾这恶棍。再度多谢诸位这一番忠忱的表示，多谢诸位昭示天下：你们拥护法律与秩序及其全部要义，拥护合法当局——」
 
 ===Original===
 “Peace!” their leader cried. “Your excellency, we represent power in this section, do we not?”
@@ -9869,7 +9869,7 @@ They galloped along the face of the tavern, between the door and the soldiers wh
 
 「正是，诸位绅士，」总督说。
 
-「由谁当权、什么样的法律称得上公正，都由我们的各家族说了算，不是么？」
+「由谁当权、什么样的法律称得上公正，都由我们各家族说了算，不是么？」
 
 ===Original===
 “They have great influence,” the governor said.
@@ -10049,7 +10049,7 @@ There was a moment’s hesitation, and then the battered door was unbarred and o
 “By the saints, he is a caballero!” Gonzales cried.
 
 ===Chinese===
-迟疑了一瞬，那扇伤痕累累的门便下了闩、打了开，佐罗先生挽着小姐走了出来。他在紧贴门口的地方站定，摘下宽边帽（sombrero），向众人深深一躬。
+迟疑了一瞬，那扇伤痕累累的门便下了闩、打了开来，佐罗先生挽着小姐走了出来。他在紧贴门口的地方站定，摘下宽边帽（sombrero），向众人深深一躬。
 
 「诸位绅士，日安！」他朗声喊道。「中士，你错失了那笔赏金，我深以为憾；不过我会关照客栈的老板，把那笔赏金的数目记到你和你手下人的名下。」
 
@@ -10161,7 +10161,7 @@ They crowded forward—troopers, natives, caballeros, surrounding Don Diego Vega
 “Perhaps there was some method in that, also. For she turned from the wealth of Don Diego Vega to the man she loved, though she deemed him, then, an outcast and outlaw.
 
 ===Chinese===
-「哈！你在那里面对我说过，你没有见过佐罗先生。」
+「哈！你在那里对我说过，你没有见过佐罗先生。」
 
 「我是没见过！修士（*fray*）家里不备镜子，说是免得滋生虚荣。至于旁的种种，自然不难。你们很容易明白，指挥官（comandante）羞辱这位小姐的时候，身为佐罗先生的我，为何恰好在城里我自家的宅子里。
 

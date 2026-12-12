@@ -20,7 +20,7 @@ Fionn1 got his first training among women. There is no wonder in that, for it is
 It will be wondered why his own mother did not train him in the first natural savageries of existence, but she could not do it. She could not keep him with her for dread of the clann-Morna. The sons of Morna had been fighting and intriguing for a long time to oust her husband, Uail, from the captaincy of the Fianna of Ireland, and they had ousted him at last by killing him. It was the only way they could get rid of such a man; but it was not an easy way, for what Fionn’s father did not know in arms could not be taught to him even by Morna. Still, the hound that can wait will catch a hare at last, and even Mananánn sleeps.
 
 ===Chinese===
-人们会奇怪，他自己的母亲为什么不亲口传授他生存最初的那几课天然的野性。她是没法子。她不敢把他留在身边，因为怕莫尔纳部族（clann-Morna）。莫尔纳的儿子们明争暗斗了许久，要把她的丈夫尤尔（Uail）从爱尔兰芬尼亚勇士团大统领的位子上挤下去，最后他们挤掉了他——用的法子是杀掉他。要除掉那样一个男人，这是唯一的法子；可这法子也来之不易，因为在兵器这一门上，芬恩的父亲不知道的东西，连莫尔纳也教不了他。不过，等得起的那只猎狗，终究逮得着野兔；就连玛纳南（Mananánn），也有打盹的时候。
+人们会奇怪，他自己的母亲为什么不亲口传授他生存最初的那几课天然的野性。她是没法子。她不敢把他留在身边，因为怕莫尔纳氏族（clann-Morna）。莫尔纳的儿子们明争暗斗了许久，要把她的丈夫尤尔（Uail）从爱尔兰芬尼亚勇士团大统领的位子上挤下去，最后他们挤掉了他——用的法子是杀掉他。要除掉那样一个男人，这是唯一的法子；可这法子也来之不易，因为在兵器这一门上，芬恩的父亲不知道的东西，连莫尔纳也教不了他。不过，等得起的那只猎狗，终究逮得着野兔；就连玛纳南（Mananánn），也有打盹的时候。
 
 ===Original===
 Fionn’s mother was beautiful, long-haired Muirne: so she is always referred to. She was the daughter of Teigue, the son of Nuada from Faery, and her mother was Ethlinn. That is, her brother was Lugh of the Long Hand himself, and with a god, and such a god, for brother we may marvel that she could have been in dread of Morna or his sons, or of anyone. But women have strange loves, strange fears, and these are so bound up with one another that the thing which is presented to us is not often the thing that is to be seen.
@@ -56,7 +56,7 @@ Perhaps he did not see the lark for a long time, but he would have heard him, fa
 There would be flies to be watched, slender atoms in yellow gauze that flew, and filmy specks that flittered, and sturdy, thick-ribbed brutes that pounced like cats and bit like dogs and flew like lightning. He may have mourned for the spider in bad luck who caught that fly.
 
 ===Chinese===
-还有苍蝇要看：有披着黄纱的细身子的，飞着；有薄雾似的虚影一点，飘着；也有筋粗骨壮的壮实家伙，扑起来像猫，咬起来像狗，飞起来像闪电。
+还有苍蝇要看：有披着黄纱的细身子的，飞着；有薄雾似的虚影一点，飘着；也有筋粗骨壮的壮实家伙，扑起来像猫，咬起来像狗，飞起来像闪电。他或许还替哪只倒了霉、偏偏捉住这么一只苍蝇的蜘蛛哀悼过呢。
 
 ===Original===
 There would be much to see and remember and compare, and there would be, always, his two guardians. The flies change from second to second; one cannot tell if this bird is a visitor or an inhabitant, and a sheep is just sister to a sheep; but the women were as rooted as the house itself.
@@ -174,13 +174,13 @@ Perhaps it was he that was afraid of the sons of Morna, and perhaps she loved hi
 The women Druids, his guardians, belonged to his father’s people. Bovmall was Uail’s sister, and, consequently, Fionn’s aunt. Only such a blood-tie could have bound them to the clann-Baiscne, for it is not easy, having moved in the world of court and camp, to go hide with a baby in a wood; and to live, as they must have lived, in terror.
 
 ===Chinese===
-两位女德鲁伊，他的保护人，是他父亲族里的人。波芙玛尔是尤尔的姊妹，也就是说，是芬恩的姑母。唯有这样一条血缘，才拴得住她们去依附巴斯克内部族（clann-Baiscne）；因为在宫廷与军营里走动过的人，再带着一个婴儿躲进林子里去，可不是容易的事；还得照她们必定经历过的那样，在恐惧里过活。
+两位女德鲁伊，他的保护人，是他父亲族里的人。波芙玛尔是尤尔的姊妹，也就是说，是芬恩的姑母。唯有这样一条血缘，才拴得住她们去依附巴斯克内氏族（clann-Baiscne）；因为在宫廷与军营里走动过的人，再带着一个婴儿躲进林子里去，可不是容易的事；还得照她们必定经历过的那样，在恐惧里过活。
 
 ===Original===
 What stories they would have told the child of the sons of Morna. Of Morna himself, the huge-shouldered, stern-eyed, violent Connachtman; and of his sons﻿—young Goll Mor mac Morna in particular, as huge-shouldered as his father, as fierce in the onset, but merry-eyed when the other was grim, and bubbling with a laughter that made men forgive even his butcheries. Of Conán Mael mac Morna his brother, gruff as a badger, bearded like a boar, bald as a crow, and with a tongue that could manage an insult where another man would not find even a stammer. His boast was that when he saw an open door he went into it, and when he saw a closed door he went into it. When he saw a peaceful man he insulted him, and when he met a man who was not peaceful he insulted him. There was Garra Duv mac Morna, and savage Art Og, who cared as little for their own skins as they did for the next man’s, and Garra must have been rough indeed to have earned in that clan the name of the Rough mac Morna. There were others: wild Connachtmen all, as untameable, as unaccountable as their own wonderful countryside.
 
 ===Chinese===
-她们会给这孩子讲多少莫尔纳之子们的故事啊。讲莫尔纳本人，那个宽肩膀、狠眼睛、暴脾气的康诺特（Connacht）人；讲他的儿子们——尤其是年轻的戈尔·麦克·莫尔纳（Goll Mor mac Morna），肩膀跟他父亲一样宽，冲杀起来一样凶猛，只是那一个满面阴沉的时候，这一双眼睛却亮着笑意，肚子里咕嘟咕嘟直冒笑，那份笑叫男人们连他的屠杀都能宽恕。讲他的兄弟柯南·梅尔·麦克·莫尔纳（Conán Mael mac Morna），獾子一样粗声粗气，野猪一样满脸鬃须，乌鸦一样秃着头，还有一条舌头，换个人连结巴都结不上的地方，它也能张口就骂出一句漂亮话。他的自夸是：见到开着的门，他进去；见到关着的门，他也进去。见到和气的人，他骂；遇到不和气的人，他也骂。还有加拉·杜夫·麦克·莫尔纳（Garra Duv mac Morna），还有凶悍的阿特·奥格（Art Og），这两位自己的皮和旁人的皮一样不当回事；而加拉得粗野到什么地步，才在那个部族里挣得“粗暴的麦克·莫尔纳”这个名号，也可想而知了。还有别的人：清一色狂野的康诺特人，跟他们家乡那片奇妙的山水一样，驯不服，也捉摸不透。
+她们会给这孩子讲多少莫尔纳之子们的故事啊。讲莫尔纳本人，那个宽肩膀、狠眼睛、暴脾气的康诺特（Connacht）人；讲他的儿子们——尤其是年轻的戈尔·麦克·莫尔纳（Goll Mor mac Morna），肩膀跟他父亲一样宽，冲杀起来一样凶猛，只是那一个满面阴沉的时候，这一双眼睛却亮着笑意，肚子里咕嘟咕嘟直冒笑，那份笑叫男人们连他的屠杀都能宽恕。讲他的兄弟柯南·梅尔·麦克·莫尔纳（Conán Mael mac Morna），獾子一样粗声粗气，野猪一样满脸鬃须，乌鸦一样秃着头，还有一条舌头，换个人连结巴都结不上的地方，它也能张口就骂出一句漂亮话。他的自夸是：见到开着的门，他进去；见到关着的门，他也进去。见到和气的人，他骂；遇到不和气的人，他也骂。还有加拉·杜夫·麦克·莫尔纳（Garra Duv mac Morna），还有凶悍的阿特·奥格（Art Og），这两位自己的皮和旁人的皮一样不当回事；而加拉得粗野到什么地步，才在那个氏族里挣得“粗暴的麦克·莫尔纳”这个名号，也可想而知了。还有别的人：清一色狂野的康诺特人，跟他们家乡那片奇妙的山水一样，驯不服，也捉摸不透。
 
 ===Original===
 Fionn would have heard much of them, and it is likely that he practised on a nettle at taking the head off Goll, and that he hunted a sheep from cover in the implacable manner he intended later on for Conán the Swearer.
@@ -414,7 +414,7 @@ Fionn saw that deed, and his blood may have been cold enough as he watched the g
 And at that the robber ceased to be a robber, the murderer disappeared, the black-rimmed chasm packed with red fish and precipices changed to something else, and the round eyes that had been popping out of their sockets and trying to bite, changed also. There remained a laughing and crying and loving servant who wanted to tie himself into knots if that would please the son of his great captain. Fionn went home on the robber’s shoulder, and the robber gave great snorts and made great jumps and behaved like a first-rate horse. For this same Fiacuil was the husband of Bovmall, Fionn’s aunt. He had taken to the wilds when clann-Baiscne was broken, and he was at war with a world that had dared to kill his Chief.
 
 ===Chinese===
-这一报家门，强盗便不再是强盗，杀人犯也无影无踪，那口镶着黑边、塞满红鱼与悬崖的深渊变了副样子，那两只从眼眶里爆出来、想咬人的圆眼睛也变了。剩下的是又笑又哭、一腔热爱的仆人，只要能讨大统领之子欢心，恨不得把自己打成个结。芬恩骑在强盗肩膀上回了家，强盗一路打着响鼻，纵着大跳，活像一匹上等好马。原来这位菲亚库尔，正是芬恩的姑母波芙玛尔的丈夫。巴斯克内部族倾覆之后，他就落了草，同那个胆敢杀他首领的整个世界结下了战端。
+这一报家门，强盗便不再是强盗，杀人犯也无影无踪，那口镶着黑边、塞满红鱼与悬崖的深渊变了副样子，那两只从眼眶里爆出来、想咬人的圆眼睛也变了。剩下的是又笑又哭、一腔热爱的仆人，只要能讨大统领之子欢心，恨不得把自己打成个结。芬恩骑在强盗肩膀上回了家，强盗一路打着响鼻，纵着大跳，活像一匹上等好马。原来这位菲亚库尔，正是芬恩的姑母波芙玛尔的丈夫。巴斯克内氏族倾覆之后，他就落了草，同那个胆敢杀他首领的整个世界结下了战端。
 
 ### VII / VII
 
@@ -478,8 +478,6 @@ He lived there until his guardians found out where he was and came after him. Fi
 ===Chinese===
 他在那里一直住到保护人们打听到他的下落，找上门来。菲亚库尔把他交还了，他又被带回斯利夫·布卢姆的林子；可他已经攒下了一大堆学问，还添了好几样本事。
 
----
-
 ===Original===
 The sons of Morna left him alone for a long time. Having made their essay they grew careless.
 
@@ -514,7 +512,7 @@ The time must have been nigh when he would think of taking the world itself by t
 But reports of his prowess were getting abroad. Clann-Morna began to stretch itself uneasily, and, one day, his guardians sent him on his travels.
 
 ===Chinese===
-可他骁勇的名声渐渐传了出去。莫尔纳部族开始不安地伸展腰身。于是有一天，保护人们打发他出门游历去了。
+可他骁勇的名声渐渐传了出去。莫尔纳氏族开始不安地伸展腰身。于是有一天，保护人们打发他出门游历去了。
 
 ===Original===
 “It is best for you to leave us now,” they said to the tall stripling, “for the sons of Morna are watching again to kill you.”
@@ -752,7 +750,7 @@ Fionn went on his travels again.
 All desires save one are fleeting, but that one lasts forever. Fionn, with all desires, had the lasting one, for he would go anywhere and forsake anything for wisdom; and it was in search of this that he went to the place where Finegas lived on a bank of the Boyne Water. But for dread of the clann-Morna he did not go as Fionn. He called himself Deimne on that journey.
 
 ===Chinese===
-一切欲愿都会消散，只有一样例外，那一样是永远的。芬恩怀有一切欲愿，也怀有那永久的一样，因为为了智慧，他什么地方都肯去，什么东西都肯舍。正是为寻这个，他去了芬尼加斯（Finegas）住的地方——博因河（Boyne Water）的一道河岸上。但因为怕莫尔纳部族，他这一路没有叫芬恩。这一程他自称代姆内。
+一切欲愿都会消散，只有一样例外，那一样是永远的。芬恩怀有一切欲愿，也怀有那永久的一样，因为为了智慧，他什么地方都肯去，什么东西都肯舍。正是为寻这个，他去了芬尼加斯（Finegas）住的地方——博因河（Boyne Water）的一道河岸上。但因为怕莫尔纳氏族，他这一路没有叫芬恩。这一程他自称代姆内。
 
 ===Original===
 We get wise by asking questions, and even if these are not answered we get wise, for a well-packed question carries its answer on its back as a snail carries its shell. Fionn asked every question he could think of, and his master, who was a poet, and so an honourable man, answered them all, not to the limit of his patience, for it was limitless, but to the limit of his ability.
@@ -970,7 +968,7 @@ Life continued for him in a round of timeless time, wherein days and nights were
 If he had told of these days he would have told of a succession of meals and sleeps, and of an endless conversation, from which his mind would now and again slip away to a solitude of its own, where, in large hazy atmospheres, it swung and drifted and reposed. Then he would be back again, and it was a pleasure for him to catch up on the thought that was forward and recreate for it all the matter he had missed. But he could not often make these sleepy sallies; his master was too experienced a teacher to allow any such bright-faced, eager-eyed abstractions, and as the druid women had switched his legs around a tree, so Finegas chased his mind, demanding sense in his questions and understanding in his replies.
 
 ===Chinese===
-这些日子若讲给人听，无非是一顿顿饭、一场场睡，和一场没完没了的谈话；谈话中间，他的心思时不时溜出去，溜进它自个儿的一方幽境，在那片浩渺朦胧的大气里荡着、漂着、歇着。然后他又回来，把走到前头的话头追上，为它把错过的材料一一补造出来，这对他是一桩乐事。可这样昏昏欲睡的溜号他难得逞一回；他的老师是太老练的教书人了，才容不下这等脸上放光、眼睛发亮的神游。当年德鲁伊女人们绕着树抽他的腿，如今芬尼加斯就追着他的心思，要他的问话里见见识见，要他的答话里见出领悟。
+这些日子若讲给人听，无非是一顿顿饭、一场场睡，和一场没完没了的谈话；谈话中间，他的心思时不时溜出去，溜进它自个儿的一方幽境，在那片浩渺朦胧的大气里荡着、漂着、歇着。然后他又回来，把走到前头的话头追上，为它把错过的材料一一补造出来，这对他是一桩乐事。可这样昏昏欲睡的溜号他难得逞一回；他的老师是太老练的教书人了，才容不下这等脸上放光、眼睛发亮的神游。当年德鲁伊女人们绕着树抽他的腿，如今芬尼加斯就追着他的心思，要他的问话里见出见识，要他的答话里见出领悟。
 
 ===Original===
 To ask questions can become the laziest and wobbliest occupation of a mind, but when you must yourself answer the problem that you have posed, you will meditate your question with care and frame it with precision. Fionn’s mind learned to jump in a bumpier field than that in which he had chased rabbits. And when he had asked his question, and given his own answer to it, Finegas would take the matter up and make clear to him where the query was badly formed or at what point the answer had begun to go astray, so that Fionn came to understand by what successions a good question grows at last to a good answer.

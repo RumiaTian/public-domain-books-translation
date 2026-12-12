@@ -10,7 +10,8 @@ Three days, because there had been a quarrel. But days pass quickly when the sun
 "Well, you know what I mean," said Elfrida. "Come on!" and they went.
 
 ===Chinese===
-三天，因为吵了一场架。可日子过得快：太阳照着，又是假期，手边还有一座废弃的大城堡可探可察——一座属于你自己的、或者说属于你哥哥的城堡。
+
+三天，因为吵了一场架。可日子过得快：太阳照着，又是假期，手边还有一座废弃的大城堡可探可察——一座属于你自己的、或者说属于你弟弟的城堡。
 
 「说到底，」埃尔弗丽达明事理地说，「咱们满可以自己找到宝藏，全然用不着什么穆迪沃普（Mouldiwarp）式的魔法。咱们细细地找。一块石头也不放过。」
 
@@ -222,7 +223,8 @@ The sensations which now held Edred and Elfrida were exactly like those which—
 Edred remained silent, his mouth half open and his eyes half shut in a sort of trance of astonishment. This was very different from the last adventure in which he had taken part. For then he had only gone to the house in Arden Castle as it was in Boney's time, and he had gone to it by the simple means of walking down a staircase with which he was already familiar. But now he had been transported in a most violent and unpleasing manner, not only from his own times to times much earlier, but also from Arden Castle, which he knew, to Arden House, which he did not know. So he was silent, and when he did speak it was with discontent verging on disgust.
 
 ===Chinese===
-「哦，我知道了，」她站在屋子正中，僵挺的裙子、沉重的鞋里，喊道。「我知道了。这是阿登勋爵城里的宅子。我同贝蒂表姐（Cousin Betty）来过这儿。只是如今没有那时候那些好椅子好摆设，那时候还满屋子都是人。」
+
+「哦，我知道了，」她穿着僵挺的裙子和沉重的鞋，站在屋子正中喊道。「我知道了。这是阿登勋爵城里的宅子。我同贝蒂表姐（Cousin Betty）来过这儿。只是如今没有那时候那些好椅子好摆设，那时候还满屋子都是人。」
 
 埃德雷德不作声，嘴半张着，眼半闭着，惊得出了神。这同他上一回的历险大不一样。上一回，他不过是走进了拿破仑时代的阿登城堡里的那座宅子，走的是一道他本来就熟的楼梯，再简单不过。可这一回，他是被一种极其猛烈、极不痛快的方式搬运来的：不光从自己的时代搬到了早得多的时候，还从他所熟识的阿登城堡，搬到了他不认识的阿登宅邸（Arden House）。所以他闷声不响，等到开口，那不满已近乎嫌恶。
 
@@ -332,7 +334,8 @@ It was not Edred's tutor who had taught him to bow. But when a rustling of silks
 She swept on, and the children followed. Lord Arden was in the hall, hardly less splendid than his wife, and they all went off in a coach that was very grand, if rather clumsy. Its shape reminded Elfrida of the coach which the fairy-godmother made for Cinderella out of the pumpkin, and she herself, as she peeped through the crowd of liveried servants to see it start, felt as much like Cinderella as anyone need wish to feel, and perhaps a little more. But she consoled herself by encouraging a secret feeling she had that something was bound to happen; and sure enough something did. And that is what I am going to tell you about. I own that I should like to tell you also what happened to Edred, but his part of the adventure was not really an adventure at all—though it was a thing that he will never forget as long as he remembers any magic happenings.
 
 ===Chinese===
-教埃德雷德行礼的，其实并不是他的老师。可楼梯上一响起丝绸的窸窣声，他还是走出去，朝那朝他款款而下的雍容华贵，行了一个颇拿得出手的礼。埃尔弗丽达觉得最好在哥哥身旁行个屈膝礼。伊迪丝姑姑教过他们跳小步舞，而小步舞里配套的鞠躬与屈膝，此刻不知怎么正对路。楼梯上的夫人微微一笑，满心欢喜。她是位穿戴得美妙绝伦的夫人。她的紧身衣是黄缎的，绣得富丽；衬裙是织金的，带着条纹；长袍是红天鹅绒的，里子是黄纱，间着纯金的条纹。她系一条针绣花边的围裙，细工细作的皱领底下衬着白缎领片。而且她浑身珠宝，灼灼生辉。
+
+教埃德雷德行礼的，其实并不是他的老师。可楼梯上一响起丝绸的窸窣声，他还是走出去，朝那朝他款款而下的雍容华贵，行了一个颇拿得出手的礼。埃尔弗丽达觉得最好在弟弟身旁行个屈膝礼。伊迪丝姑姑教过他们跳小步舞，而小步舞里配套的鞠躬与屈膝，此刻不知怎么正对路。楼梯上的夫人微微一笑，满心欢喜。她是位穿戴得美妙绝伦的夫人。她的紧身衣是黄缎的，绣得富丽；衬裙是织金的，带着条纹；长袍是红天鹅绒的，里子是黄纱，间着纯金的条纹。她系一条针绣花边的围裙，细工细作的皱领底下衬着白缎领片。而且她浑身珠宝，灼灼生辉。
 
 「你真是个俊俏的侍童，我亲爱的儿子。」夫人说。「站到旁边去，我走过时替我牵住裙裾。还有你，亲爱的女儿，等你到了年纪，也会有裙裾，也会有个小侍童替你捧着。」
 

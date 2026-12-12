@@ -86,7 +86,7 @@ George could not rest after his return, he wrote, until he had communicated to J
 
 “不会有什么让你宽心的话。”
 
-“姑妈，照我对他的种种观察，乔治正是那种我真能爱上的人；您知道，这话我对亨利可从来说不出口”——
+“姑妈，照我对他的种种观察，乔治正是那种我真能爱上的人；您知道，这话我对亨利可从来说不出口——”
 
 “那就别嫁他。”艾比姑母打断了她。
 

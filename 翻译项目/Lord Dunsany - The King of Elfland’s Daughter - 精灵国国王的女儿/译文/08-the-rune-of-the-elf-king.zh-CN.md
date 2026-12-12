@@ -28,7 +28,7 @@ He came clanging to the ivory doors that shut the tower below, and through them 
 I have said that no time passed at all in Elfland. Yet the happening of events is in itself a manifestation of time, and no event can occur unless time pass. Now it is thus with time in Elfland: in the eternal beauty that dreams in that honied air nothing stirs or fades or dies, nothing seeks its happiness in movement or change or a new thing, but has its ecstasy in the perpetual contemplation of all the beauty that has ever been, and which always glows over those enchanted lawns as intense as when first created by incantation or song. Yet if the energies of the wizard’s mind arose to meet a new thing, then that power that had laid its calm upon Elfland and held back time troubled the calm awhile, and time for awhile shook Elfland. Cast anything into a deep pool from a land strange to it, where some great fish dreams, and green weeds dream, and heavy colours dream, and light sleeps; the great fish stirs, the colours shift and change, the green weeds tremble, the light wakes, a myriad things know slow movement and change; and soon the whole pool is still again. It was the same when Alveric passed through the border of twilight and right through the enchanted wood, and the King was troubled and moved, and all Elfland trembled.
 
 ===Chinese===
-我曾说精灵国之中根本无所谓时光流逝。然而事件之发生本身即是时间的一种显现，除非时间流逝，否则无一事可以发生。精灵国中的时间原是如此：在那馥郁如蜜的空气里梦幻着的那种永恒的美之中，无一物移动、凋零或死去，无一物于运动、变化或新奇之物中寻求其幸福，却只在永恒凝望一切曾经存在之美中获得其狂喜——那种美永远辉耀于那些施过魔法的草坪之上，一如最初由咒语或歌谣所创造之时那般浓烈。然而若巫者之心的精力奋起以迎一新事，那么那曾将其宁静加诸精灵国、阻住时间之力便会搅扰那宁静片刻，时间便也片刻之间震动了精灵国。从一片与之全然陌生的土地上向一口深潭里投下任何一物——那深潭之中有大鱼在梦，有碧绿的水草在梦，有浓重的色彩在梦，有光在酣睡；大鱼便动了起来，色彩移动变幻，碧绿的水草颤抖，光醒了过来，无数事物缓缓地知觉了运动与变化；不久整潭之水又归于寂静。当阿尔韦里克（Alveric）穿过暮色的边境、径直穿过那片施过魔法的森林之时，情形便是如此，于是精灵国王为之烦扰、为之动摇，整片精灵国都战栗了。
+我曾说精灵国之中根本无所谓时光流逝。然而事件之发生本身即是时间的一种显现，除非时间流逝，否则无一事可以发生。精灵国中的时间原是如此：在那馥郁如蜜的空气里梦幻着的那种永恒的美之中，无一物移动、凋零或死去，无一物于运动、变化或新奇之物中寻求其幸福，却只在永恒凝望一切曾经存在之美中获得其狂喜——那种美永远辉耀于那些施过魔法的草坪之上，一如最初由咒语或歌谣所创造之时那般浓烈。然而若巫者之心的精力奋起以迎一新事，那么那曾将其宁静加诸精灵国、阻住时间之力便会搅扰那宁静片刻，时间便也片刻之间震动了精灵国。从一片与之全然陌生的土地上向一口深潭里投下任何一物——那深潭之中有大鱼在梦，有碧绿的水草在梦，有浓重的色彩在梦，有光在酣睡；大鱼便动了起来，色彩移动变幻，碧绿的水草颤抖，光醒了过来，无数事物缓缓地知觉了运动与变化；不久整潭之水又归于寂静。当阿尔韦里克穿过暮色的边境、径直穿过那片施过魔法的森林之时，情形便是如此，于是精灵国王为之烦扰、为之动摇，整片精灵国都战栗了。
 
 ===Original===
 When the King saw that no guard came he looked into the wood which he knew to be troubled, through the deep mass of the trees, that were quivering yet with the coming of Alveric; he looked through the deeps of the wood and the silver walls of his palace, for he looked by enchantment, and there he saw the four knights of his guard lying stricken upon the ground with their thick elvish blood hanging out through slits in their armour. And he thought of the early magic whereby he had made the eldest, with a rune all newly inspired, before he had conquered Time. He passed out through the splendour and glow of one of his flashing portals, and over a gleaming lawn and came to the fallen guard, and saw the trees still troubled.
@@ -60,9 +60,9 @@ He went back then to his palace, while he sent the last of his guard to fetch hi
 Dark brown of skin and two or three feet high the trolls are a gnomish tribe that inhabit Elfland. And soon there was a scamper in the throne-room that may only be told of in song, and a troll lit by the throne on its two bare feet and stood before its king. The King gave it the parchment with the rune written thereon, saying: “Scamper hence, and pass over the end of the Land, until you come to the fields that none know here; and find the Princess Lirazel who is gone to the haunts of men, and give her this rune and she shall read it and all shall be well.”
 
 ===Chinese===
-他于是回到他的宫殿，同时派遣他最后的一名卫兵去替他抓一只巨怪（troll）。
+他于是回到他的宫殿，同时派遣他最后的一名卫兵去替他抓一只巨怪。
 
-巨怪是居于精灵国的一支地精之族，皮肤深褐，身高不过两三尺。不久觐见之殿里便响起一阵窸窸窣窣的蹦跳之声——那情景惟有歌谣方能述说——一只巨怪以其两只赤裸的脚落在了宝座旁，立在其国王之前。国王将那写着符文的羊皮纸交给它，说道：「由此蹦跳而去，越过此地的尽头，直走到这里无人知晓的那些原野之上；寻着已经去到人类所居之处的莉拉泽尔（Lirazel）公主，将这道符文交给她，她读罢便一切都会好的。」
+巨怪是居于精灵国的一支地精之族，皮肤深褐，身高不过两三尺。不久觐见之殿里便响起一阵窸窸窣窣的蹦跳之声——那情景惟有歌谣方能述说——一只巨怪以其两只赤裸的脚落在了宝座旁，立在其国王之前。国王将那写着符文的羊皮纸交给它，说道：「由此蹦跳而去，越过此地的尽头，直走到这里无人知晓的那些原野之上；寻着已经去到人类所居之处的莉拉泽尔公主，将这道符文交给她，她读罢便一切都会好的。」
 
 ===Original===
 And the troll scampered thence.

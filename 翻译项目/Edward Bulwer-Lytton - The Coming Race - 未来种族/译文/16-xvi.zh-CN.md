@@ -60,11 +60,12 @@ From this mysterious personage, at once a sage and a hero, all the principal sec
 The portraits are of the philosopher himself, of his grandfather, and great-grandfather. They are all at full length. The philosopher is attired in a long tunic which seems to form a loose suit of scaly armour, borrowed, perhaps, from some fish or reptile, but the feet and hands are exposed: the digits in both are wonderfully long, and webbed. He has little or no perceptible throat, and a low receding forehead, not at all the ideal of a sage’s. He has bright brown prominent eyes, a very wide mouth and high cheekbones, and a muddy complexion. According to tradition, this philosopher had lived to a patriarchal age, extending over many centuries, and he remembered distinctly in middle life his grandfather as surviving, and in childhood his great-grandfather; the portrait of the first he had taken, or caused to be taken, while yet alive﻿—that of the latter was taken from his effigies in mummy. The portrait of the grandfather had the features and aspect of the philosopher, only much more exaggerated: he was not dressed, and the colour of his body was singular; the breast and stomach yellow, the shoulders and legs of a dull bronze hue: the great-grandfather was a magnificent specimen of the Batrachian genus, a Giant Frog, *pur et simple*.
 
 ===Chinese===
+
 但收藏中最奇特的，是三幅属于史前时代的画像；据神话传说，它们是奉一位哲人之命绘制的——此人的来历与属性，同印度的佛陀或希腊的普罗米修斯的一样，大都同象征性的寓言纠缠在一起。
 
 弗里尔-雅种族的一切主要支系，都自称源出于这位神秘人物——他既是贤者，又是英雄。
 
-这些画像画的是哲人本人、他的祖父和曾祖父，全是全身像。哲人身着一件长袍，那长袍仿佛构成一副宽松的鳞甲，兴许是从某种鱼或爬虫借取来的；但手足裸露：手足的指都出奇地长，且带蹼。他几乎没有看得见的脖颈，额部低平后倾，全然不是贤者的理想型。他生着明亮的褐色暴眼，一张很宽的嘴和高高的颧骨，面色泥浊。据传说，这位哲人活到了族长般的高寿，绵延许多世纪；他中年时还清楚地记得祖父尚在人间，孩提时记得曾祖父尚在人间。前者的画像是他趁其尚在世时绘下、或命人绘下的——后者的画像则取自其木乃伊遗像。祖父的画像具有哲人的容貌与神态，只是夸张得多：他不著衣物，身体颜色奇特；胸腹黄色，肩与腿呈暗青铜色：至于曾祖父，则是两栖类中一个堂堂的标本——一只巨蛙，不折不扣（*pur et simple*）的巨蛙。
+这些画像画的是哲人本人、他的祖父和曾祖父，全是全身像。哲人身着一件长袍，那长袍仿佛构成一副宽松的鳞甲，兴许是从某种鱼或爬虫借取来的；但手足裸露：手足的指都出奇地长，且带蹼。他几乎没有看得见的脖颈，额部低平后倾，全然不是贤者的理想型。他生着明亮的褐色暴眼，一张很宽的嘴和高高的颧骨，面色泥浊。据传说，这位哲人活到了族长般的高寿，绵延许多世纪；他中年时还清楚地记得祖父尚在人间，孩提时记得曾祖父尚在人间。前者的画像是他趁其尚在世时绘下、或命人绘下的——后者的画像则取自其木乃伊遗像。祖父的画像具有哲人的容貌与神态，只是夸张得多：他不着衣物，身体颜色奇特；胸腹黄色，肩与腿呈暗青铜色：至于曾祖父，则是两栖类中一个堂堂的标本——一只巨蛙，不折不扣（*pur et simple*）的巨蛙。
 
 ===Original===
 Among the pithy sayings which, according to tradition, the philosopher bequeathed to posterity in rhythmical form and sententious brevity, this is notably recorded: “Humble yourselves, my descendants; the father of your race was a *twat* (tadpole): exalt yourselves, my descendants, for it was the same Divine Thought which created your father that develops itself in exalting you.”
@@ -74,11 +75,12 @@ Aph-Lin told me this fable while I gazed on the three Batrachian portraits. I sa
 “Pardon me,” answered Aph-Lin: “in what we call the Wrangling or Philosophical Period of History, which was at its height about seven thousand years ago, there was a very distinguished naturalist, who proved to the satisfaction of numerous disciples such analogical and anatomical agreements in structure between an *An* and a Frog, as to show that out of the one must have developed the other. They had some diseases in common; they were both subject to the same parasitical worms in the intestines; and, strange to say, the *An* has, in his structure, a swimming-bladder, no longer of any use to him, but which is a rudiment that clearly proves his descent from a Frog. Nor is there any argument against this theory to be found in the relative difference of size, for there are still existent in our world Frogs of a size and stature not inferior to our own, and many thousand years ago they appear to have been still larger.”
 
 ===Chinese===
+
 据传说，哲人以韵文的形式、格言式的简赅，给后世留下了许多精辟的话，其中有一句格外著称：“谦卑吧，我的后裔；你们种族的父亲原是一只蝌蚪（*twat*，tadpole）：自尊吧，我的后裔，因为正是那创造了你们父亲的同一神思，在抬高你们之中发展着它自身。”
 
 我凝视那三幅两栖类画像时，阿弗-林（Aph-Lin）对我讲了这个寓言。我回答说：“你们是在拿我这个未受教育的蒂什（Tish）想象中的无知与轻信打趣；不过，这些骇人的涂鸦尽管或许年代久远、或许是意在作某种粗陋的戏画，我想你们种族中谁也不曾相信——即便在较不开明的时代也不曾——青蛙的曾孙会变成一位好发格言的哲学家；也不曾相信任何一个支系——且不说高贵的弗里尔-雅人的支系，就说人类最低微的变种的支系吧——竟起源于一只蝌蚪。”
 
-“恕我直言，”阿弗-林答道，“在我们所谓的史学的争辩期、即哲学期——其鼎盛约在七千年前——有一位极有声望的博物学家，向众多弟子满意地证明了安（An）与蛙在构造上有如此之类的比的与解剖学的一致，足以表明二者之一必由另一发展而来。他们共有某些疾病；两者肠中都同样寄生着同样的寄生虫；而且说来奇怪，安的身体构造里有一个鳔，于他已毫无用处，却是清楚地证明他源出于蛙的一个退化痕迹。至于体型大小的相对差异，也提不出任何反对这个理论的论证，因为在我们这个世界中，至今还存在体量与身形不逊于我们自己的蛙，而数千年前，它们似乎还要更大。”
+“恕我直言，”阿弗-林答道，“在我们所谓的史学的争辩期、即哲学期——其鼎盛约在七千年前——有一位极有声望的博物学家，向众多弟子满意地证明了安（An）与蛙在构造上有如此类比上与解剖学上的一致，足以表明二者之一必由另一发展而来。他们共有某些疾病；两者肠中都同样寄生着同样的寄生虫；而且说来奇怪，安的身体构造里有一个鳔，于他已毫无用处，却是清楚地证明他源出于蛙的一个退化痕迹。至于体型大小的相对差异，也提不出任何反对这个理论的论证，因为在我们这个世界中，至今还存在体量与身形不逊于我们自己的蛙，而数千年前，它们似乎还要更大。”
 
 ===Original===
 “I understand that,” said I, “because Frogs this enormous are, according to our eminent geologists, who perhaps saw them in dreams, said to have been distinguished inhabitants of the upper world before the Deluge; and such Frogs are exactly the creatures likely to have flourished in the lakes and morasses of your subterranean regions. But pray, proceed.”

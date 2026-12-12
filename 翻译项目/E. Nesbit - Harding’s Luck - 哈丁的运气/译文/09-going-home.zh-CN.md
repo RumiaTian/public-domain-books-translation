@@ -78,7 +78,7 @@ This took some time to settle, and some more time to write down. And then, when 
 “An’ I can’t go and leave the little beast till he knows ’imself a bit in ’is noo place,” said Mr. Beale, “an’ ’ave ’im boltin’ off gracious knows where, and being pinched or carted off to the Dogs’ Home, or that. Can I, now?”
 
 ===Chinese===
-「对我来说就是娃娃——反正一样金贵。这么着吧，你就搬来住在这儿，米莉娅——听见没？我们一礼拜给你五先令。再让那孩子拿铅笔把一切都给你写在纸上：它们该吃什么，该吃什么药，哪一只该吃什么。」
+「对我来说就是娃娃——反正一样金贵。这么着吧，你就搬来住在这儿，米莉亚——听见没？我们一礼拜给你五先令。再让那孩子拿铅笔把一切都给你写在纸上：它们该吃什么，该吃什么药，哪一只该吃什么。」
 
 这些事情商量了好一阵，写下来又花了好一阵。后来呢，等婴儿车上那一层新漆快要干透，他们的衬衫袜子也都洗好补好，摊在厨房窗台上只等打包裹扎，比尔先生却干出了什么事？一天早上出门去，回来时竟带回来一只素不相识的腊肠犬。
 
@@ -152,7 +152,7 @@ This admiration of the cleverness by which he himself had been cheated set Dicki
 
 「咱们这趟徒步远游。一路的花销都是自己掏的？没白吃白拿过人家的？」
 
-「我想你总该更明白我的为人，」比尔一脸正气地说；「打从办完那次『集会』、改行做起狗生意起，讨饭的那一套我就一句没沾过。」
+「我想你总该更明白我的为人，」比尔一脸正气地说；「打从学罗利那一回铺外套、改行做起狗生意起，讨饭的那一套我就一句没沾过。」
 
 ===Original===
 “Nor yet no dealings with that redheaded chap what I never see?”
@@ -370,7 +370,7 @@ Remembrance showed him the father who had leaned on his shoulder as they walked 
 
 「我的意思：*去吧*，」迪基说。「我敢打赌，他要是活着，见了你准像一礼拜里过三个礼拜天那么乐。你从前是他的小儿子，不是吗？」
 
-「是啊，」比尔说；「他给阿登勋爵（Lord Arden）手下的一个人当赶车帮手。他常让我骑在高头大拉车上。他当年是个又体面又精神的汉子。」
+「是啊，」比尔说；「他给阿登勋爵（Lord Arden）手下的一个人当赶车帮手。他常让我骑在高头大拉车马上。他当年是个又体面又精神的汉子。」
 
 ===Original===
 To hear the name of Arden on Beale’s lips gave Dickie a very odd, half-pleasant, half-frightened feeling. It seemed to bring certain things very near.
@@ -510,7 +510,7 @@ So then they had dinner, when the old man had set down the frying-pan expressly 
 
 他回去的时候，老人正对着灶火煎牛排，比尔在水槽边，用漏勺滤着夏天的卷心菜，仿佛他一辈子都住在这里，从没在别处待过。他也只穿着衬衫，外套和帽子挂在后门后头。
 
-老人特意放下煎锅，郑重其事地跟迪基握了手，说：「这就是你跟我说起的那个孩子。是啊，是啊。」然后他们才吃晚饭。晚饭好得很，除了牛排和蔬菜，还有凉的醋栗馅酥饼。厨房里舒适而暖和，只是有些暗，因为绕着窗户长了一丛白色的攀缘蔷薇。饭后，两个大人坐在太阳底下抽烟；迪基自得其乐，教那只猎犬和特鲁明白：它们俩谁也不是该挨咆哮的狗。迪基刚为着特鲁那副蔫头耷脑的臭脸、那四只直挺挺戳在地上的爪子仰头大笑，忽然觉得老人那只干枯多皱的手托到了自己下巴底下。
+老人特意放下煎锅，郑重其事地跟迪基握了手，说：「这就是你跟我说起的那个孩子。是啊，是啊。」然后他们才吃午饭。午饭好得很，除了牛排和蔬菜，还有凉的醋栗馅酥饼。厨房里舒适而暖和，只是有些暗，因为绕着窗户长了一丛白色的攀缘蔷薇。饭后，两个大人坐在太阳底下抽烟；迪基自得其乐，教那只猎犬和特鲁明白：它们俩谁也不是该挨咆哮的狗。迪基刚为着特鲁那副蔫头耷脑的臭脸、那四只直挺挺戳在地上的爪子仰头大笑，忽然觉得老人那只干枯多皱的手托到了自己下巴底下。
 
 ===Original===
 “Let’s ’ave a look at you,” he said, and peered closely at the child. “Where’d you get that face, eh? What did you say your name was?”

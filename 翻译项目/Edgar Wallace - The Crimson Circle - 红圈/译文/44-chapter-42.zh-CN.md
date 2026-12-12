@@ -6,7 +6,7 @@ Mother
 
 ===Chinese===
 
-‘妈妈’
+“妈妈”
 
 ===Original===
 

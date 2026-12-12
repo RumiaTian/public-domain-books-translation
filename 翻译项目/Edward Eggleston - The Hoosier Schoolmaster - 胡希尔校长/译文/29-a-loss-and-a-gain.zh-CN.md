@@ -6,9 +6,9 @@ Dr. Small, silent, attentive, assiduous Dr. Small, set himself to work to bind u
 To be thus deserted in his darkest hour by his only friend was the bitterest ingredient in Ralph’s cup. In vain he sought an interview. Bud always eluded him. While by all the faces about him Ralph learned that the storm was getting nearer and nearer to himself. It might delay. If it had been Pete Jones alone, it might blow over. But Ralph felt sure that the relentless hand of Dr. Small was present in all his troubles. And he had only to look into Small’s eye to know how inextinguishable was a malignity that burned so steadily and so quietly.
 
 ===Chinese===
-斯莫尔医生——沉默、周到、勤勉的斯莫尔医生——着手医治巴德·明斯那颗受了伤的心，就像他先前接好那条断胳膊一样。他那一双漂亮眼睛里的谀意，艳羡地盯着巴德的筋肉骨，连巴德最不经意的一句话也郑重其事地听着——这份抬举，年轻的弗拉特克里克大力士并非无动于衷。至少在表面上，皮特·琼斯已无意对巴德寻仇。这是敬畏筋肉呢，还是斯莫尔的力量使然？无论如何，皮特·琼斯和他那一伙浓缩提炼过的怨毒，如今正备好了要一股脑儿泼到哈茨克头上。拉尔夫发觉自己陷于绝境，连巴德的支持也失掉了——巴德那些向好之心，似乎一下子全垮了。世上多少有教养、境遇优渥的人，受的挫还不如这重，也就此自暴自弃了。事实是，巴德退了学，躲着拉尔夫，似乎比以往更受斯莫尔医生的摆布，还跟沃尔特·约翰逊成了密友——约翰逊是斯莫尔的学生，玛蒂尔达·怀特太太的儿子。这两人凑成古怪的一对：巴德下巴坚毅，沉默而谨慎；沃尔特·约翰逊下巴绵软，系着讲究的领结，浑身上下一股纨绔气。
+斯莫尔大夫——沉默、周到、勤勉的斯莫尔大夫——着手医治巴德·米恩斯那颗受了伤的心，就像他先前接好那条断胳膊一样。他那一双漂亮眼睛里的谀意，艳羡地盯着巴德的筋肉，连巴德最不经意的一句话也郑重其事地听着——这份抬举，年轻的弗拉特溪大力士并非无动于衷。至少在表面上，皮特·琼斯已无意对巴德寻仇。这是敬畏筋肉呢，还是斯莫尔的力量使然？无论如何，皮特·琼斯和他那一伙浓缩提炼过的怨毒，如今正备好了要一股脑儿泼到哈茨克头上。拉尔夫发觉自己陷于绝境，连巴德的支持也失掉了——巴德那些向好之心，似乎一下子全垮了。世上多少有教养、境遇优渥的人，受的挫还不如这重，也就此自暴自弃了。事实是，巴德退了学，躲着拉尔夫，似乎比以往更受斯莫尔大夫的摆布，还跟沃尔特·约翰逊成了密友——约翰逊是斯莫尔的学生，玛蒂尔达·怀特太太的儿子。这两人凑成古怪的一对：巴德下巴坚毅，沉默而谨慎；沃尔特·约翰逊下巴绵软，系着讲究的领结，浑身上下一股纨绔气。
 
-在自己最黑暗的时辰被唯一的朋友这样抛下，是拉尔夫那杯苦酒里最苦的一味。他屡次求见，全是白费——巴德总是躲着他。与此同时，从周围一张张脸上，拉尔夫看出风暴正一步步朝自己逼近。也许还会拖延些时日。倘若只有皮特·琼斯一个人，兴许也就烟消云散了。可拉尔夫确信，他的一切祸事背后都有斯莫尔医生那只冷酷的手。他只消望进斯莫尔的眼睛，便知道一种烧得这样平稳、这样安静的恶意，是浇不灭的。
+在自己最黑暗的时辰被唯一的朋友这样抛下，是拉尔夫那杯苦酒里最苦的一味。他屡次求见，全是白费——巴德总是躲着他。与此同时，从周围一张张脸上，拉尔夫看出风暴正一步步朝自己逼近。也许还会拖延些时日。倘若只有皮特·琼斯一个人，兴许也就烟消云散了。可拉尔夫确信，他的一切祸事背后都有斯莫尔大夫那只冷酷的手。他只消望进斯莫尔的眼睛，便知道一种烧得这样平稳、这样安静的恶意，是浇不灭的。
 
 ===Original===
 But there is no cup of unmixed bitterness. With an innocent man there is no night so dark that some star does not shine. Ralph had one strong sheet-anchor. On his return from Lewisburg on Monday Bud had handed him a note, written on common blue foolscap, in round, old-fashioned hand. It ran:

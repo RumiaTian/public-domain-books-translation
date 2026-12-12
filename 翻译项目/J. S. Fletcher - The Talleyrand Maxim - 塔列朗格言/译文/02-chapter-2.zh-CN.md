@@ -90,7 +90,7 @@ Pratt shook his head again.
 Eldrick silently motioned his clerk to open the door; together they walked into the room. And Eldrick looked at his quiet figure and wan face, and knew that Pratt was right.
 
 ===Chinese===
-“您拿得准他是死了？——不是晕过去了？”埃尔德里克问。
+“你拿得准他是死了？——不是晕过去了？”埃尔德里克问。
 
 “死了，先生——死透了，”普拉特答道。“我已经给梅尔罗斯医生（Dr. Melrose）挂了电话——他一两分钟就到——市政厅——警察局——也都通知了。您去看看他吗，先生？”
 
@@ -130,9 +130,9 @@ Eldrick silently motioned his clerk to open the door; together they walked into 
 Pratt had not thought of that—he began to think. And while he was thinking, the doctor whom he had summoned came in. He looked at the dead man, asked the clerk a few questions, and was apparently satisfied. “I don’t think there’s any need for an inquest,” he said in reply to Eldrick. “I knew the old man very well—he was much feebler than he would admit. The exertion of coming up these stairs of yours, and the coughing brought on by the fog outside—that was quite enough. Of course, the death will have to be reported in the usual way, but I have no hesitation in giving a certificate. You’ve let the Town Hall people know? Well, the body had better be removed to his rooms—we must send over and tell his housekeeper. He’d no relations in the town, had he?”
 
 ===Chinese===
-“哦，他明儿一早头一趟赶来也来得及——由他自己定吧，”埃尔德里克说。“我说，普拉特，你看需要验尸审理吗？”
+“哦，他明儿一早头一趟赶来也来得及——由他自己定吧，”埃尔德里克说。“我说，普拉特，你看需要验尸审讯吗？”
 
-这一层普拉特倒没想过——他开始盘算起来。他正盘算着，他请的那位医生走了进来。医生看了看死者，问了文书几句话，看样子颇为满意。“我看用不着验尸审理，”他回答埃尔德里克道。“这老头子我熟得很——他的身子骨，比他自己肯承认的虚得多。爬你们那道楼梯费的力气，再加上外头的雾呛出来的咳嗽——光这两样就尽够了。当然，死亡照例得申报，不过开具死亡证明，我是毫无顾虑的。市政厅那边你们通知过了？嗯，遗体最好抬回他住处去——得派人知会他的女管家一声。他在镇上没有亲眷，是吧？”
+这一层普拉特倒没想过——他开始盘算起来。他正盘算着，他请的那位医生走了进来。医生看了看死者，问了文书几句话，看样子颇为满意。“我看用不着验尸审讯，”他回答埃尔德里克道。“这老头子我熟得很——他的身子骨，比他自己肯承认的虚得多。爬你们那道楼梯费的力气，再加上外头的雾呛出来的咳嗽——光这两样就尽够了。当然，死亡照例得申报，不过开具死亡证明，我是毫无顾虑的。市政厅那边你们通知过了？嗯，遗体最好抬回他住处去——得派人知会他的女管家一声。他在镇上没有亲眷，是吧？”
 
 ===Original===
 “Only one in the world that he ever mentioned—his grandson—a young barrister in London,” answered Eldrick. “We’ve just been wiring to him. Here, Pratt, you take these messages now, and get them off. Then we’ll see about making all arrangements. By the by,” he added, as Pratt moved towards the door, “you don’t know what—what he came to see me about?”
@@ -168,7 +168,7 @@ It was past eight o’clock before Pratt was able to go home to his lodgings. Hi
 First of all, the will was a good will. Nothing could upset it. It was absolutely valid. It was not couched in the terms which a solicitor would have employed, but it clearly and plainly expressed John Mallathorpe’s intentions and meanings in respect to the disposal of his property. Nothing could be clearer. The properly appointed trustees were to realize his estate. They were to distribute it according to his specified instructions. It was all as plain as a pikestaff. Pratt, who was a good lawyer, knew what the Probate Court would say to that will if it were ever brought up before it, as he did, a quite satisfactory will. And it was validly executed. Hundreds of people, competent to do so, could swear to John Mallathorpe’s signature; hundreds to Gaukrodger’s; thousands to Marshall’s—who as cashier was always sending his signature broadcast. No, there was nothing to do but to put that into the hands of the trustees named in it, and then. …
 
 ===Chinese===
-首先，这是一份立得住的遗嘱。什么都推翻不了它。它绝对有效。措辞虽不是律师惯用的那套章程，却清清楚楚、明明白白道出了约翰·马拉索普对自己财产处分的心意和盘算。再没有比这更清楚的了。正式指定的受托人须把他的产业变现，再照他明定的指示分发出去。桩桩件件，一望而知。普拉特是个懂行的，深知这份遗嘱若果真呈到遗嘱检验法庭面前，法庭会下什么断语——同他一样：一份无可挑剔的遗嘱。何况它签署手续完备有效。够格作证的人成百上千：能起誓认得约翰·马拉索普签名的，成百；认得高克罗杰的，成百；认得马歇尔的，上千——他当着出纳主任，成天把签名撒向四面八方。所以说，别无二话，只消把这份遗嘱交到其中指名的受托人手上，然后。……
+首先，这是一份立得住的遗嘱。什么都推翻不了它。它绝对有效。措辞虽不是律师惯用的那套章程，却清清楚楚、明明白白道出了约翰·马拉索普对自己财产处分的心意和盘算。再没有比这更清楚的了。正式指定的受托人须把他的产业变现，再照他明定的指示分发出去。桩桩件件，一望而知。普拉特是个懂行的，深知这份遗嘱若果真呈到遗嘱检验法庭面前，法庭会下什么断语——同他一样：一份无可挑剔的遗嘱。何况它签署手续完备有效。够格作证的人成百上千：能起誓认得约翰·马拉索普签名的，成百；认得高克罗杰的，成百；认得马歇尔的，上千——他当着出纳主任，成天把签名撒向四面八方。所以说，别无二话，只消把这份遗嘱交到其中指名的受托人手上，然后……
 
 ===Original===
 Pratt thought next of the two trustees. They were well-known men in the town. They were comparatively young men—about forty. They were men of great energy. Their chief interests were in educational matters—that, no doubt, was why John Mallathorpe had appointed them trustees. Wyatt had been plaguing the town for two years to start commercial schools: Charlesworth was a devoted champion of technical schools. Pratt knew how the hearts of both would leap, if he suddenly told them that enormous funds were at their disposal for the furtherance of their schemes. And he also knew something else—that neither Charlesworth nor Wyatt had the faintest, remotest notion or suspicion that John Mallathorpe had ever made such a will, or they would have moved heaven and earth, pulled down Normandale Grange and Mallathorpe’s Mill, in their efforts to find it.

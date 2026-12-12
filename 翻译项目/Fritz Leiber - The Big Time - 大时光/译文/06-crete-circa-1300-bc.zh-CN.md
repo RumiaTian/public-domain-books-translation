@@ -6,15 +6,13 @@
 ===Chinese===
 > 少女、宁芙与母亲，是这座岛屿永恒的王家三一体；而女神在这三种面目中受人崇拜——新月、满月与残月——她便是至高的主宰。（译注：罗伯特·格雷夫斯《白色女神》。）
 
----
-
 ===Original===
 Kaby pushed back at Sid some seconds of bread and olives, and, when he raised his bushy eyebrows, gave him a curt nod that meant she knew what she was doing. She stood up and sort of took a position. All the talk quieted down fast, even Bruce’s and Lili’s. Kaby’s face and voice weren’t strained now, but they weren’t relaxed either.
 
 “Woe to Spider! Woe to Cretan! Heavy is the news I bring you. Bear it bravely, like strong women. When we got the gun unlimbered, I heard seaweed fry and crackle. We three leaped behind the rock wall, saw our gun grow white as sunlight in a heat-ray of the Serpents! Natch, we feared we were outnumbered and I called upon my Caller.”
 
 ===Chinese===
-卡比把面包和橄榄朝西德推回去了几秒钟，等他扬起浓眉，便朝他利落地一点头，意思是她知道自己在于什么。她站起身，摆出了一种登台的架势。所有谈话声飞快静了下来，连布鲁斯和莉莉的也一样。卡比的脸和嗓音此刻都不紧绷了，可也谈不上松弛。
+卡比把西德添给她的第二份面包和橄榄推了回去，等他扬起浓眉，便朝他利落地一点头，意思是她知道自己在干什么。她站起身，摆出了一种登台的架势。所有谈话声飞快静了下来，连布鲁斯和莉莉的也一样。卡比的脸和嗓音此刻都不紧绷了，可也谈不上松弛。
 
 「蜘蛛遭殃！克里特遭殃！我带来的消息沉甸甸。要像刚强的女子那样，勇敢地担着。我们刚把炮架开，我就听见海草炸得噼啪响。我们三个跃到石墙后，眼看着我们的炮在蛇方的热射线里白得像太阳！自然，我们怕对方人多，我便向我的呼叫器呼告。」
 
@@ -45,8 +43,6 @@ There was an indignant murmur at this, for our cutthroat Change War has its code
 「我们望见他们的当口，他们也望见了我们，」卡比滔滔而下，「他们放出一阵索命的齐射。热射线和刀子射线裹着风火的风暴砸在我们四周，月球人为克里特三重女神而战，折了一条触手。于是我们闪进一座沙丘背后，掉头朝水边败退。我们在那儿看见的景象可怕极了：克里特英勇的船队尽数沉没或正在沉没，蓝天被它们的死亡之烟熏得污浊。希腊人又一次把我们打趴了！——靠着那群肮脏的蛇方帮衬。
 
 「在我们的残骸四周，他们的黑船窜来窜去，像一群黑甲虫，以污秽为食，这一天却拿英雄下酒。在那片安静向阳的海滩上，我觉出一阵变更飓风在刮，在我身体深处动着手脚，一阵阵酸痛，都是陌生人的。我一半的记忆翻成了双份，一半的生命线折了又拧，持剑的手上添了三颗新痣。女神，女神，三重女神——」
-
----
 
 ===Original===
 Her voice wavered and Sid reached out a hand, but she straightened her back.
@@ -81,8 +77,6 @@ No murmur this time. This reaction was genuine; we’d been hit where we lived a
 这回没有低吼。这一下反应是实打实的；我们被人打到了家门口，我看得出每个人都被吓得跟我一样五内翻腾。也许布鲁斯和莉莉除外——他们还牵着手，柔光焕发。我断定他们是那种被爱情壮了胆的人；爱情可没这功效——对我而言。它只给我添两个要操心的人。
 
 「我看得出来，你们懂我们的心情，」卡比续道。「这玩意儿把我们的裤子都吓掉了。要是由得我们，我们连内闭维持器都干了——扯断一切拴着我们的纽带，豁出去与世隔绝碰运气。可那位小老维持器已经烧成一汪滚烫通红的浆水，咕嘟咕嘟顶着有手球大的泡。我们死死坐定，看着虚空合拢。我一遍又一遍向我的呼叫器呼告。」
-
----
 
 ===Original===
 I squeezed my eyes shut, but that made it easier to see the three of them with the Void shutting down on them. (Was ours still behaving? Yes, Bibi Miriam.) Poetry or no poetry, it got me.

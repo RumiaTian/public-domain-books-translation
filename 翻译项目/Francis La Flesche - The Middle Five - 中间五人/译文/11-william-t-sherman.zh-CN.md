@@ -56,6 +56,7 @@ The teacher looked serious, then we became scared. After a moment his face relax
 A number of hands went up and as many historic names were offered and rejected. Finally it was determined to call him William T. Sherman and that name was entered upon the Register.
 
 ===Chinese===
+
 “新来的男孩叫什么名字？”他问。
 
 “Thinʻ-je-zhin-ga。”一个男孩答。
@@ -64,7 +65,7 @@ A number of hands went up and as many historic names were offered and rejected. 
 
 老师神色一沉，我们跟着害怕起来。过了一会儿他的脸缓和下来，用愉快的声调说：“学籍簿上得有新同学的名字，可没法登记一个念不出来的名字。我们得给他起个英文名。你们提议一个吧。”
 
-好几只手举了起来，好几历史名人的名字报上来又被否掉。最后议定叫他威廉·T·谢尔曼（William T. Sherman），这名字登上了学籍簿。
+好几只手举了起来，好几个历史名人的名字报上来又被否掉。最后议定叫他威廉·T·谢尔曼（William T. Sherman），这名字登上了学籍簿。
 
 ===Original===
 After school a few boys were detailed to wash and dress the new arrival; so, with arms full of clothing, towels, and other bathing appliances, the lad was taken up to the boys’ dormitory. The first thing to be done was to cut his long hair. A towel was put around his neck, and soon the shears were singing a tune about his ears. He seemed to enjoy it, and laughed at the jokes made by the boys; but when by some chance he caught sight of his scalp-lock lying on the floor like a little black snake, he put his fists into his eyes and fell to sobbing as though his heart would break.
@@ -78,9 +79,10 @@ When the bath was over, William T. Sherman was dressed. He was delighted with hi
 William T. Sherman was quick to learn, and by the time winter was over he was speaking the peculiar English used by the boys of the school; he said, “fool bird,” for quail; “first time,” for long ago, and other Indian expressions turned into English. He was fond of arithmetic, and spent much time ciphering on his slate; he would write down the figure 1, 2, or 3, add to it a string of aughts, and then try to read them off. Grammar he abhorred, and in the spelling class, he held a permanent place at the foot. In outdoor sports he excelled; he could beat any boy of his size in leaping and running, and we had yet to learn other things in which he was expert.
 
 ===Chinese===
+
 放学后，派了几个男孩给新来的洗身换装；于是小伙子被带上男生宿舍，大家怀里抱满了衣裳、毛巾和别的洗浴家什。头一件事是剪掉他的长发。一条毛巾围上脖子，剪刀很快在他耳朵周围唱起歌来。他好像挺受用，男孩们的玩笑他也跟着笑；可无意间瞥见自己的头皮辫像条小黑蛇躺在地上，他登时把拳头塞进眼睛，抽抽噎噎哭得心都要碎了。
 
-“呸！”小艾萨克摩着自家剪得精光的脑袋说，“剪的时候我的比你的长呢，我可没哭！”
+“呸！”小以撒摩着自家剪得精光的脑袋说，“剪的时候我的比你的长呢，我可没哭！”
 
 “我也没哭！”亚伯拉罕喊，拾起那条辫好的发辫，摆到自己的后脑勺上；其余男孩全笑了。
 
@@ -230,9 +232,10 @@ While we were talking, William came and sat down with us. Every now and then a q
 “I don’t want to say it; I said it enough.” After a pause he asked, “What is swear?”
 
 ===Chinese===
+
 “我打赌准是那个长舌的埃德森（Edson）；该捶他一顿！”我猜。
 
-我们正说着，威廉来了，挨着我们坐下。他不时从胸腔里漏出一声颤抖的叹息，尽管他竭力不叫人看出哭过。小鲍勃和我们一样，认定威廉挨了鞭子，想表示同情，便问：“哎，疼不疼？”威廉不答；谁也从来不答鲍勃的话。
+我们正说着，威廉来了，挨着我们坐下。他不时从胸腔里漏出一声颤抖的叹息，尽管他竭力不叫人看出哭过。小鲍勃和我们一样，认定威廉挨了鞭子，想表示同情，便问：“哎，疼不疼？”威廉不答；谁也从来不答小鲍勃的话。
 
 “灰胡子把你怎么样了？”我转向威廉问。
 

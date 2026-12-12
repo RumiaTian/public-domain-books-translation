@@ -324,11 +324,12 @@ So gentle and sweet was she, that many a questioner would have dismissed her the
 “Tell us, please, Miss Burt, what you know of Mr. Carleton’s actions on the night of Miss Van Norman’s death.”
 
 ===Chinese===
+
 伯特小姐微微蹙起那对好看的眉毛，想了一想。
 
 “不知道，”她静静地答道，“我确实什么都不知道。”
 
-她这般温柔甜美，换个别个问官，当场就会把她打发过去；可本森先生指望至少捞到一星半点同斯凯勒·卡尔顿古怪行止有关的证据，便接着盘问下去。
+她这般温柔甜美，换个问官，当场就会把她打发过去；可本森先生指望至少捞到一星半点同斯凯勒·卡尔顿古怪行止有关的证据，便接着盘问下去。
 
 “伯特小姐，请你告诉我们，范·诺曼小姐身亡的那天夜里，卡尔顿先生的一举一动，你都知道些什么？”
 

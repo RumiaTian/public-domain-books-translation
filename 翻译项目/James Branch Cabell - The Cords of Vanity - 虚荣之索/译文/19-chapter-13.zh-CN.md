@@ -232,7 +232,7 @@ I said nothing. It seemed expedient.
 “Well, he isn’t the least bit dissipated now. You know he isn’t. That is the first big thing I have done.” Stella checked it off with a small, spear-pointed, glinting fingernail. “Then—oh, I have helped him in lots of ways. He is doing splendidly in consequence; and it is my part to see that the proper people are treated properly.”
 
 ===Chinese===
-「喏，他如今一星半点儿也不放荡了。你知道他不放了。这是我办成的头一件大事。」斯特拉扳着一根小小的、尖如矛头、莹莹发亮的指甲，把它记上了账。「然后——哦，我在好些方面都帮衬过他。他因此干得有声有色；而我的本分，便是看着该受礼遇的人，都得到应有的礼遇。」
+「喏，他如今一星半点儿也不放荡了。你知道他不放荡了。这是我办成的头一件大事。」斯特拉扳着一根小小的、尖如矛头、莹莹发亮的指甲，把它记上了账。「然后——哦，我在好些方面都帮衬过他。他因此干得有声有色；而我的本分，便是看着该受礼遇的人，都得到应有的礼遇。」
 
 ===Original===
 Stella reflected a moment. “There was the last appointment, for instance. I found that the awarding of it lay with that funny old Judge Willoughby, with the wart on his nose, and I asked him for it—not the wart, you understand—and got it. We simply had him to dinner, and I was specially butterfly; I fluttered airily about, was as silly as I knew how to be, looked helpless and wore my best gown. He thought me a pretty little fool, and gave Peter the appointment. That is only an instance, but it shows how I help.” Stella regarded me, uncertainly. “Why, but an authorman ought to understand!”

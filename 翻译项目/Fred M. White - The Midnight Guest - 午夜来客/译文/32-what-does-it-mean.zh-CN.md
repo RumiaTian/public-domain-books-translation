@@ -1,4 +1,4 @@
-## XXXI What Does It Mean? / 第三十一章 这意味着什么？
+## XXXI What Does It Mean? / 第三十二章 这意味着什么？
 
 ===Original===
 Roused by the angry uproar of the dogs, a tall, round-shouldered individual appeared in the doorway. He had a melancholy cast of face which was intensified by the lank black hair which hung upon his shoulders. Indeed, the man looked more like some street preacher than a suspect with a record of crime behind him. But the eyes were shrewd enough, and so was the smile with which Perks greeted Venables when the latter disclosed his identity.
@@ -40,7 +40,8 @@ Perks bowed to the inevitable. He cursed himself slightly under his breath for h
 “This is a bit of a curio in its way,” he said. “Intrinsically it is worth very little, only a few shillings at the outside. If you like to take a sovereign for it﻿—”
 
 ===Chinese===
-“这东西也算件别致的小古玩，”他说，“论本身的价值，它值不了几个钱，往多里说也就几先令。您要是愿意，就收一枚金镑，把它让给我—”
+
+“这东西也算件别致的小古玩，”他说，“论本身的价值，它值不了几个钱，往多里说也就几先令。您要是愿意，就收一枚金镑，把它让给我——”
 
 ===Original===
 Perks fell in with the suggestion eagerly enough. There was no reason to stay any longer, and the trio set out for the hotel, feeling now that it was possible to move without the slightest fear of alarming the inhabitants of the cottage on the common.
@@ -166,7 +167,8 @@ The whole thing was so coolly and naturally done that Silva was taken aback for 
 “That will be very inconvenient,” he said, in quite another voice. “I hope you will be able to manage without that if you can. However, if you will give me an hour’s notice, I daresay﻿—”
 
 ===Chinese===
-“那就太不方便了，”他说，口吻已全然换了另一副，“但愿你们能设法免了这一着。不过，倘若肯提前一个钟头知会我，我想不妨—”
+
+“那就太不方便了，”他说，口吻已全然换了另一副，“但愿你们能设法免了这一着。不过，倘若肯提前一个钟头知会我，我想不妨——”
 
 ===Original===
 But Walter was no longer listening. He was standing up regarding the house with a professional eye. His gaze vaguely took in a dormer window immediately under the roof. There were bars to the window, pointing to the fact that at some time or another the room had been used as a nursery. The window was blank for a moment, then a face appeared and looked out.

@@ -1,4 +1,4 @@
-## VII
+## VII / 第七章
 
 ===Original===
 With the cool air and firmly packed sand under foot, walking should have been easy. Lea spoiled that. The concussion seemed to have temporarily cut off the reasoning part of her brain, leaving a direct connection to her vocal cords. As she stumbled along, only half conscious, she mumbled all of her darkest fears that were better left unvoiced. Occasionally there was relevancy in her complaints. They would lose their way, never find the city, die of thirst, freezing, heat or hunger. Interspersed and entwined with these were fears from her past that still floated, submerged in the timeless ocean of her subconscious. Some Brion could understand, though he tried not to listen. Fears of losing credits, not getting the highest grade, falling behind, a woman alone in a world of men, leaving school, being lost, trampled among the nameless hordes that struggled for survival in the crowded city-states of Earth.

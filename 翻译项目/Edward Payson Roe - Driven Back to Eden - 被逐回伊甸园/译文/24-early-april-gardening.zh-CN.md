@@ -6,7 +6,7 @@ Spring was coming on apace, and we all made the most of every pleasant hour. The
 “Some day,” I said, “you shall have a carriage and a gay young horse.” When we sat down to supper, I was glad to see that a little color was dawning in Mousie’s face.
 
 ===Chinese===
-春光一日紧似一日，我们都恨不得把每一个晴好的钟点都用在实处。拍卖后的第二天果然是个好天；我把家里交给温妮（Winnie）和默顿（Merton）照看，自己带着妻子，还有鲍勃西（Bobsey）和裹得严严实实的小耗子（Mousie），去拜访那位深谙科学的葡萄种植行家，顺道办了点采买。同时我们只当这是一趟兜风散心的快游；看到久困室内的母女俩玩得那样畅快，我心里也着实受用。琼斯先生（Mr. Jones）说得不错。看看人家干得地道的活计，再向一位实干家问上几句，半个钟头里，我对葡萄修剪所得的明白透彻的心得，比从书本上所能得来的不知强多少。我们发现，老枣红马在泥泞路上不紧不慢地颠着小跑，步子已是所能指望的最好的了；我因此断定，这马性子足够安稳，等妻子学会了赶车、添了几分胆量，尽可以放心交给她来赶。回家路上缰绳便由她握着；进了自家院子，我还教了她几手转弯、倒车之类的功夫。
+春光一日紧似一日，我们都恨不得把每一个晴好的钟点都用在实处。拍卖后的第二天果然是个好天；我把家里交给温妮和默顿照看，自己带着妻子，还有鲍勃西和裹得严严实实的小耗子，去拜访那位深谙科学的葡萄种植行家，顺道办了点采买。同时我们只当这是一趟兜风散心的快游；看到久困室内的母女俩玩得那样畅快，我心里也着实受用。琼斯先生说得不错。看看人家干得地道的活计，再向一位实干家问上几句，半个钟头里，我对葡萄修剪所得的明白透彻的心得，比从书本上所能得来的不知强多少。我们发现，老枣红马在泥泞路上不紧不慢地颠着小跑，步子已是所能指望的最好的了；我因此断定，这马性子足够安稳，等妻子学会了赶车、添了几分胆量，尽可以放心交给她来赶。回家路上缰绳便由她握着；进了自家院子，我还教了她几手转弯、倒车之类的功夫。
 
 “总有一天，”我说，“你要有一辆自己的马车，一匹欢蹦乱跳的年轻马。”坐下来吃晚饭时，我高兴地看到，小耗子的脸上已经隐隐透出些许血色。
 
@@ -84,11 +84,11 @@ In a few moments they had stuck the fifteen feet of shallow trench, or drill, fu
 ===Chinese===
 “好，多谢。那我就先种点小萝卜、豌豆和菜豆。”
 
-“菜豆还不到时候，达勒姆先生（Mr. Durham）。月底再下种，到那时也务必要种得极浅。”
+“菜豆还不到时候，达勒姆先生。月底再下种，到那时也务必要种得极浅。”
 
 “没多少经验可依傍，人就是这样丢三落四！这下我想起来了，书上说过，在这个纬度，菜豆要到五月一日前后方能下种。”
 
-“利马豆更得挨到五月十号，”琼斯先生补了一句。“这儿倒可以点上几行早熟甜菜，虽说这地对它们来说嫌松了些。你那正经的大田一茬，尽可以另找地方。好了，几时备好，知会我一声。今儿早上，我跟小琼斯（Junior）也都在赶着活计往前奔呢；”说罢他迈开大步走了，嘴里吹着一支赞美诗的调子，节拍还相当轻快。
+“利马豆更得挨到五月十号，”琼斯先生补了一句。“这儿倒可以点上几行早熟甜菜，虽说这地对它们来说嫌松了些。你那正经的大田一茬，尽可以另找地方。好了，几时备好，知会我一声。今儿早上，我跟小琼斯也都在赶着活计往前奔呢；”说罢他迈开大步走了，嘴里吹着一支赞美诗的调子，节拍还相当轻快。
 
 ===Original===
 I said: “Youngsters, I think I’ll get my garden book and be sure I’m right about sowing the radish and beet seed and the peas. Mr. Jones has rather shaken my confidence.”
@@ -112,7 +112,7 @@ All the children helped to plant the peas, which we placed carefully and evenly,
 The children stampeded for the house, Winnie crying: “Hurry up, mamma, for right after dinner papa will set the great brush pile on fire, and we’re going to dance round it like Indians. You must come out, too.”
 
 ===Chinese===
-孩子们全都动手帮着种豌豆。我们把豆粒仔仔细细、匀匀整整地放进沟里，一粒挨一粒，相距一英寸，覆上两英寸厚的土，行与行相隔两英尺。我早已打定主意，以「麦克莱恩小宝石」（McLean’s Little Gem）为主，因为这品种无须木桩或枝条撑扶。活计眼看要收尾，我偶然朝屋子那边一望，只见妻子立在门口，活脱脱一幅镶了框的画。
+孩子们全都动手帮着种豌豆。我们把豆粒仔仔细细、匀匀整整地放进沟里，一粒挨一粒，相距一英寸，覆上两英寸厚的土，行与行相隔两英尺。我早已打定主意，以“麦克莱恩小宝石”（McLean’s Little Gem）为主，因为这品种无须木桩或枝条撑扶。活计眼看要收尾，我偶然朝屋子那边一望，只见妻子立在门口，活脱脱一幅镶了框的画。
 
 “吃饭啦，”她唤道。那声音在我听来，同在她头顶樱桃树上啼唱的知更鸟一般甜美。
 

@@ -66,7 +66,7 @@ They crowded forward—troopers, natives, caballeros, surrounding Don Diego Vega
 “Perhaps there was some method in that, also. For she turned from the wealth of Don Diego Vega to the man she loved, though she deemed him, then, an outcast and outlaw.
 
 ===Chinese===
-「哈！你在那里面对我说过，你没有见过佐罗先生。」
+「哈！你在那里对我说过，你没有见过佐罗先生。」
 
 「我是没见过！修士（*fray*）家里不备镜子，说是免得滋生虚荣。至于旁的种种，自然不难。你们很容易明白，指挥官（comandante）羞辱这位小姐的时候，身为佐罗先生的我，为何恰好在城里我自家的宅子里。
 

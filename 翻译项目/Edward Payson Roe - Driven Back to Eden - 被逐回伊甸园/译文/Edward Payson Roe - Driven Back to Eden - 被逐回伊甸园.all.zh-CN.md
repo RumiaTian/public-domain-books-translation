@@ -110,7 +110,7 @@ In mischief I did find him—a very harmful kind of mischief, it appeared to me.
 
 “哦，罗伯特（Robert），你简直要把我逼疯了。哪怕房子着了火，你也会停下脚步，把整件事从头到尾想个通透。我都累死了。快把孩子们找回来吧。等安顿他们上了床，你尽管去演算你的难题，我也能坐下来歇口气了。”
 
-我朝楼上达格茨家的公寓走去时，隐隐约约又意识到了另一道难题。我的妻子正变得越来越烦躁易怒。我们那几间屋子，在讲究的荷兰主妇眼里也未必过得关，可倘若“秩序乃上苍的第一法则”，那么同达格茨家的房间一比，我们这儿就算得上一方小小乐园了。我上前问了一声，得到的回答是：“不错，温妮正同梅莉茜（Melissy）在卧室里呢。”
+我朝楼上达格茨家的公寓走去时，隐隐约约又意识到了另一道难题。我的妻子正变得越来越烦躁易怒。我们那几间屋子，在讲究的荷兰主妇眼里也未必过得了关，可倘若“秩序乃上苍的第一法则”，那么同达格茨家的房间一比，我们这儿就算得上一方小小乐园了。我上前问了一声，得到的回答是：“不错，温妮正同梅莉茜（Melissy）在卧室里呢。”
 
 门上了锁，两个女孩迟疑了一下才把门打开。下楼时，我瞥见我女儿的口袋里露出一角报纸。她不情愿地把它交给我，说是梅莉茜借给她的。我叫她去帮妈妈张罗晚饭，自己去找默顿。在路灯下展开那张报纸，我发现这是一份便宜下流的小报，满纸都是报摊上时常刺人眼目的那种花哨图片。我心里掠过一阵寒意：“又是一道难题。”达格茨家的孩子们几个月前出过猩红热。“可这里有更毒的传染，”我思忖着，“谢天谢地，温妮还是个孩子，看不懂这些图画；”于是我把报纸撕得粉碎，扔进它本该去的地方——阴沟。
 
@@ -204,9 +204,9 @@ My wife asked me humorously for the news. She saw that I was not reading my pape
 At last Winnie too was ready to go to bed, and I said to her, gravely: “Here is money to pay Melissa for that paper. It was only fit for the gutter, and into the gutter I put it. I wish you to promise me never to look at such pictures again, or you can never hope to grow up to be a lady like mamma.”
 
 ===Chinese===
-妻子和温妮（Winnie）收拾碗碟、把鲍勃西（Bobsey）放进他的小床时，我在深深地思虑。我感到，痛下决心加以改变的时机已经到了，而且必须赶在我们境遇中的种种祸害酿成尖锐而真实的灾祸之前，就把这改变实行起来。
+妻子和温妮收拾碗碟、把鲍勃西放进他的小床时，我在深深地思虑。我感到，痛下决心加以改变的时机已经到了，而且必须赶在我们境遇中的种种祸害酿成尖锐而真实的灾祸之前，就把这改变实行起来。
 
-我该怎样照管我这一家子？倘若我住在遥远的边疆，与敌对的印第安人为邻，我倒更知道该怎样保护他们。我可以盖一座粗原木的屋子，干活时也让妻子儿女始终不离我左右。可在我眼里，梅莉茜·达格茨（Melissa Daggett）和她那帮亲戚，连同他们那些花里胡哨的报纸，再加上街头对默顿（Merton）和鲍勃西的熏染，给我这支小小队伍带来的危险，比自有史以来所有嗷嗷呐喊、专事剥头皮的莫多克人（Modoc）加在一起还要大。孩子们一迈出房门，就有撞见歹人受害的危险。拥挤的城市生活，其可诅咒之处正在于此：对孩子来说，自然又有趣的事情少得可怜，而近在咫尺的祸害却比比皆是。
+我该怎样照管我这一家子？倘若我住在遥远的边疆，与敌对的印第安人为邻，我倒更知道该怎样保护他们。我可以盖一座粗原木的屋子，干活时也让妻子儿女始终不离我左右。可在我眼里，梅莉茜·达格茨（Melissa Daggett）和她那帮亲戚，连同他们那些花里胡哨的报纸，再加上街头对默顿和鲍勃西的熏染，给我这支小小队伍带来的危险，比自有史以来所有嗷嗷呐喊、专事剥头皮的莫多克人（Modoc）加在一起还要大。孩子们一迈出房门，就有撞见歹人受害的危险。拥挤的城市生活，其可诅咒之处正在于此：对孩子来说，自然又有趣的事情少得可怜，而近在咫尺的祸害却比比皆是。
 
 妻子打趣地向我讨报上的新闻看。她看出我并没有在读报；我紧锁的眉头和抿紧的嘴唇表明，我这道难题绝非无足轻重的小事。不过她猜到的，也不过是我在盘算到好些的地段另赁住处，正暗自纳闷我如何办得到，因为她知道，我这点进项，在开销之外已所剩无几。
 
@@ -222,7 +222,7 @@ Merton brought his schoolbooks, and my wife took up her mending, and we three sa
 “Don’t do any more work tonight,” I said, looking into my wife’s face, and noting for a few moments that it was losing its rounded lines.
 
 ===Chinese===
-小姑娘的脸霎时涨得通红，含着眼泪、满心悔悟地上床去了。小耗子（Mousie）也随后安歇，脸上带着一副怅然的神情，因为她看出，有一桩极为要紧的事正盘踞着我的心。
+小姑娘的脸霎时涨得通红，含着眼泪、满心悔悟地上床去了。小耗子也随后安歇，脸上带着一副怅然的神情，因为她看出，有一桩极为要紧的事正盘踞着我的心。
 
 无论多么劳累，妻子不把屋子收拾停当，总不肯坐下：晚饭桌上铺好一方绿布，再把那盏读书灯摆到桌子正中。
 
@@ -240,7 +240,7 @@ Her hands dropped wearily into her lap, and she began gratefully: “I’m glad 
 “Well, so far as I am your teacher, Merton, I wish you always to think why you should do a thing or why you shouldn’t, and to try not to be satisfied with any reason but a good one.”
 
 ===Chinese===
-她疲惫地把双手搁在膝上，不无感激地开了口：“罗伯特（Robert），你今晚说话这么和气，我真高兴。我这会儿神经脆弱、浑身不对劲，半句指责也受不住——我准会顶撞几句，然后明天懊悔一整天。老天知道，每天的日子已经够受的了，可别再把烦恼从今天拖到明天。来，念报纸给我听，或者讲讲你究竟在深思什么，只要你不介意默顿听见。我想有那么一小会儿，忘掉我自己，忘掉活计，忘掉一切烦心的事。”
+她疲惫地把双手搁在膝上，不无感激地开了口：“罗伯特，你今晚说话这么和气，我真高兴。我这会儿神经脆弱、浑身不对劲，半句指责也受不住——我准会顶撞几句，然后明天懊悔一整天。老天知道，每天的日子已经够受的了，可别再把烦恼从今天拖到明天。来，念报纸给我听，或者讲讲你究竟在深思什么，只要你不介意默顿听见。我想有那么一小会儿，忘掉我自己，忘掉活计，忘掉一切烦心的事。”
 
 “我先把报纸念完，等默顿做完了功课，就把我的想法讲给你听——差不多可以说是我的打算。这件事默顿很快也会知道，他已经渐渐到了懂得事情‘为什么’的年纪。孩子，我希望你们的老师在一切功课上，都十分注重这个**为什么**。”
 
@@ -276,7 +276,7 @@ Then I told her how I had found three of the children engaged that evening, conc
 “Not very much, but I am not yet too old to learn; and there would be something for the children to do at once, pure air for them to breathe, and space for them to grow healthfully in body, mind, and soul. You know I have but little money laid by, and am not one of those smart men who can push their way. I don’t know much besides bookkeeping, and my employers think I am not remarkably quick at that. I can’t seem to acquire the lightning speed with which things are done nowadays; and while I try to make up by long hours and honesty, I don’t believe I could ever earn much more than I am getting now, and you know it doesn’t leave much of a margin for sickness or misfortune of any kind. After all, what does my salary give us but food and clothing and shelter, such as it is, with a little to spare in some years? It sends a cold chill to my heart to think what should become of you and the children if I should be sick or anything should happen to me. Still, it is the present welfare of the children that weighs most on my mind, Winifred. They are no longer little things that you can keep in these rooms and watch over; there is danger for them just outside that door. It wouldn’t be so if beyond the door lay a garden and fields and woods. You, my overtaxed wife, wouldn’t worry about them the moment they were out of sight, and my work, instead of being away from them all day, could be with them. And all could do something, even down to pale Mousie and little Bobsey. Outdoor life and pure air, instead of that breathed over and over, would bring quiet to your nerves and the roses back to your cheeks. The children would grow sturdy and strong; much of their work would be like play to them; they wouldn’t be always in contact with other children that we know nothing about. I am aware that the country isn’t Eden, as we have imagined it—for I lived there as a boy—but it seems like Eden compared to this place and its surroundings; and I feel as if I were being driven back to it by circumstances I can’t control.”
 
 ===Chinese===
-“这么说，你已提防着我的花言巧语了。不过相信我，温妮弗蕾德（Winifred），我心里这道难题，可不像我平日里那些出神的玄想。平日里，我常常爱去追问那些人们习以为常、懒得多想的事情的所以然；而眼下我考虑的这个问题，却是直逼我们自家门庭的，我们非面对不可。有些日子了，我一直觉得这样的事不能再拖延；到今晚，我更是认定了这一点。”
+“这么说，你已提防着我的花言巧语了。不过相信我，温妮弗蕾德，我心里这道难题，可不像我平日里那些出神的玄想。平日里，我常常爱去追问那些人们习以为常、懒得多想的事情的所以然；而眼下我考虑的这个问题，却是直逼我们自家门庭的，我们非面对不可。有些日子了，我一直觉得这样的事不能再拖延；到今晚，我更是认定了这一点。”
 
 接着，我把今晚撞见三个孩子各自在忙些什么，原原本本讲给她听，末了说道：“错处更多在他们所处的境遇，而不在他们本人。再说，你神经紧张，我又为什么要怪你呢？你没法不紧张、没法不稍稍急躁，正如你把手指头伸到灯罩上头，就拦不住灯的热气烫着你一样。这一切的缘由，我心里明白。至于小耗子，她一天比一天苍白、瘦弱。我的进项如何，你是知道的；另赁几间屋子、搬到城里另一处去，境况也好不了多少，说不定反倒会发现更糟了。我的提议是：我们到乡下去，靠土地讨生活。”
 
@@ -300,7 +300,7 @@ There is no need of dwelling further on the reasons for or against the step we p
 
 “我们很快就会个个都变好，是不是？”我家最小的这个说道。他对自己身上的毛病有一种格外鲜明的自觉，而且还总能让旁人也把这些毛病牢记在心。
 
-“怎么这么说呢，鲍勃西（Bobsey）？”
+“怎么这么说呢，鲍勃西？”
 
 “因为妈妈说，上帝把最早的人安置在一座园子里，他们可乖啦，比后来哪一辈的人都强。上帝最该知道人住在什么地方最好。”
 
@@ -316,11 +316,11 @@ Merton’s counsel was that we should seek a region abounding in Indians, bears,
 ===Chinese===
 鲍勃西这番话，等于给我们的计划盖上了一道神意的印可。当然，如此重大的一步，我们原就不曾不求万有的天父引领便贸然迈出；因为我们感到，在人生的奥秘面前，我们自己也不过是一群小孩子，不知道明天会有什么，也不知道怎样才能十拿九稳地为明天作好打算。而在我们这些满怀希望的人心里，鲍勃西的话隐隐透出的意味，可不止是恩准我们出埃及这一层。
 
-于是事情就这么定了：我们要离开那几间狭窄的屋子，离开达格茨（Daggett）家和里克茨（Rickett）家，到乡下去。为我们开春后要迁往的那块流奶与蜜之地寻一个去处，这担子自然落在我的肩上。与此同时，我们在心里早已是移民了，满怀着精神筹备带来的忙碌和兴奋。
+于是事情就这么定了：我们要离开那几间狭窄的屋子，离开达格茨家和里克茨家，到乡下去。为我们开春后要迁往的那块流奶与蜜之地寻一个去处，这担子自然落在我的肩上。与此同时，我们在心里早已是移民了，满怀着精神筹备带来的忙碌和兴奋。
 
 我对自己洞悉人性的本事颇有些自负，而就孩子而论，人性遵循的规律还算比较简单。我知道，这一变动意味着大量的苦活、克己和精打细算，任凭怎么点染也改不了它平淡的本色；但我打算给我们这场“出埃及”式的迁徙，尽可能添上孩子们最心爱的冒险与神秘的成分。我们该往哪儿去，这个问题引出了许许多多的商议、一遍遍的看地图，还顺带学到了不少地理知识。
 
-默顿（Merton）出的主意是，我们该去找一处印第安人、熊和“这类大猎物”成群出没的地方。他这番高见，让人明白了他近来读的都是些什么书。不过，在挑选安家地点时，他痛痛快快地放弃了这些诱人的条件，倒也证明他并不缺少头脑。
+默顿出的主意是，我们该去找一处印第安人、熊和“这类大猎物”成群出没的地方。他这番高见，让人明白了他近来读的都是些什么书。不过，在挑选安家地点时，他痛痛快快地放弃了这些诱人的条件，倒也证明他并不缺少头脑。
 
 ===Original===
 Mousie’s soft black eyes always lighted up at the prospect of a flower garden that should be as big as our sitting room. Even in our city apartments, poisoned by gas and devoid of sunlight, she usually managed to keep a little houseplant in bloom, and the thought of placing seeds in the open ground, where, as she said, “the roots could go down to China if they wanted to,” brought the first color I had seen in her face for many a day.
@@ -330,9 +330,9 @@ Winnie was our strongest child, and also the one who gave me the most anxiety. I
 As for Bobsey, he should have a pig which he could name and call his own, and for which he might pull weeds and pick up apples. We soon found that he was communing with that phantom pig in his dreams.
 
 ===Chinese===
-一想到将有一座跟我们家客厅一般大的花园，小耗子（Mousie）那双温柔的黑眼睛总会倏地亮起来。哪怕在被煤气熏害、终年不见阳光的城市公寓里，她通常也能设法让一盆小小的花草开着花；而一想到要把种子撒进露天的泥土——照她说，“根要是愿意，尽可以一直扎到中国去”——她的脸上便泛起了血色，那是我多日以来头一回见到的颜色。
+一想到将有一座跟我们家客厅一般大的花园，小耗子那双温柔的黑眼睛总会倏地亮起来。哪怕在被煤气熏害、终年不见阳光的城市公寓里，她通常也能设法让一盆小小的花草开着花；而一想到要把种子撒进露天的泥土——照她说，“根要是愿意，尽可以一直扎到中国去”——她的脸上便泛起了血色，那是我多日以来头一回见到的颜色。
 
-温妮（Winnie）是我们孩子里最结实的一个，也是最叫我操心费神的一个。她性子急、心肠热、一刻也闲不住，总让我想起一泓满得直往外溢的泉水。她那双机灵的黑眼睛什么都急于看个真切，那颗好探究的心也什么都想探个究竟。一个女孩家，她的身子骨算生得结实了，我们能加诸她的最重的惩罚之一，就是让她坐在一把椅子上，告诉她一个钟头之内不许动。我们渐渐明白，想把她圈在我们家客厅里，就跟拦住一道山涧一样办不到——那涧水白沫翻腾地涌进石潭，转眼又翻腾着漫了出去。梅莉茜·达格茨（Melissa Daggett）却是截然不同的另一路孩子——我一见到她，脑子里准会蹦出“狡黠”两个字——她那些小小的神秘勾起了温妮的好奇心。如今温妮既已得到鸡和林间漫游的许诺，梅莉茜和她的秘密顿时变得无足轻重，温妮便痛痛快快地答应不再同她来往。
+温妮是我们孩子里最结实的一个，也是最叫我操心费神的一个。她性子急、心肠热、一刻也闲不住，总让我想起一泓满得直往外溢的泉水。她那双机灵的黑眼睛什么都急于看个真切，那颗好探究的心也什么都想探个究竟。一个女孩家，她的身子骨算生得结实了，我们能加诸她的最重的惩罚之一，就是让她坐在一把椅子上，告诉她一个钟头之内不许动。我们渐渐明白，想把她圈在我们家客厅里，就跟拦住一道山涧一样办不到——那涧水白沫翻腾地涌进石潭，转眼又翻腾着漫了出去。梅莉茜·达格茨却是截然不同的另一路孩子——我一见到她，脑子里准会蹦出“狡黠”两个字——她那些小小的神秘勾起了温妮的好奇心。如今温妮既已得到鸡和林间漫游的许诺，梅莉茜和她的秘密顿时变得无足轻重，温妮便痛痛快快地答应不再同她来往。
 
 至于鲍勃西嘛，他该有一头小猪，可以给它起名字、管它叫自己的，还能为它拔草、捡苹果。没过多久我们就发现，他连做梦都在跟那头幻影小猪拉家常。
 
@@ -344,7 +344,7 @@ By the time Christmas week began we all had agreed to do without candy, toys, an
 “All right, Merton,” I said: “you shall have the book and a breech-loading shotgun also. As for fishing tackle, you can get along with a pole cut from the woods until you have earned money enough yourself to buy what you need.”
 
 ===Chinese===
-圣诞周开始的时候，我们全家已经商量妥当：糖果、玩具、小摆设一概不要，改买那些能教我们怎样在乡下过日子的书。一个快活的晚上，我们早早吃过晚饭，一家人前往百老汇（Broadway）上一家大名鼎鼎的农业书店兼出版社；我口袋里装着十五块钱，当晚就要统统花在书刊上，这桩大事让每个孩子都几乎生出几分敬畏。在孩子们眼里，这家铺子简直像个发售伊甸园（Eden）直达车票的地方；那些印得色彩鲜艳的果蔬图样，画的无非是伊甸园的出产——同我们市场摊子上见到的样品相比，它们的大小和美色真有天壤之别。架子上还摆着鸟类和兽类的标本；要说品咂那股野味儿，再讲究的老饕也不如我们津津有味。可等到翻开书细看，书中插图几乎把乡间劳作与生产的方方面面一一展示出来，我们便觉得，一条长长的通景正在眼前展开，笔直通向我们那尚不知坐落何处的新家，一路都被动人的图画照得亮堂堂。温妮（Winnie）分到一本讲家禽的书；书中各色禽鸟的版画，比圣诞晚餐上从禽鸟身上切下来的肉还合她的心意。默顿（Merton）身上，那股祖传的宁录（Nimrod，圣经中的著名猎手）式本能被唤醒了；我很快发觉，他一心惦记上了一本书，里头讲的是猎物、鱼、飞禽和走兽。这种渴望出于天性，也有益身心。我自己做男孩的时候，就曾感同身受。这样的乡间游猎，会让他的四肢更结实，脸上添上那种恰到好处的血色。
+圣诞周开始的时候，我们全家已经商量妥当：糖果、玩具、小摆设一概不要，改买那些能教我们怎样在乡下过日子的书。一个快活的晚上，我们早早吃过晚饭，一家人前往百老汇（Broadway）上一家大名鼎鼎的农业书店兼出版社；我口袋里装着十五块钱，当晚就要统统花在书刊上，这桩大事让每个孩子都几乎生出几分敬畏。在孩子们眼里，这家铺子简直像个发售伊甸园（Eden）直达车票的地方；那些印得色彩鲜艳的果蔬图样，画的无非是伊甸园的出产——同我们市场摊子上见到的样品相比，它们的大小和美色真有天壤之别。架子上还摆着鸟类和兽类的标本；要说品咂那股野味儿，再讲究的老饕也不如我们津津有味。可等到翻开书细看，书中插图几乎把乡间劳作与生产的方方面面一一展示出来，我们便觉得，一条长长的通景正在眼前展开，笔直通向我们那尚不知坐落何处的新家，一路都被动人的图画照得亮堂堂。温妮分到一本讲家禽的书；书中各色禽鸟的版画，比圣诞晚餐上从禽鸟身上切下来的肉还合她的心意。默顿身上，那股祖传的宁录（Nimrod，圣经中的著名猎手）式本能被唤醒了；我很快发觉，他一心惦记上了一本书，里头讲的是猎物、鱼、飞禽和走兽。这种渴望出于天性，也有益身心。我自己做男孩的时候，就曾感同身受。这样的乡间游猎，会让他的四肢更结实，脸上添上那种恰到好处的血色。
 
 “行，默顿，”我说，“这本书归你，再添一支后膛装填的猎枪。至于渔具嘛，你先用林子里砍来的竿子凑合，等自己挣够了钱，再买你需要的。”
 
@@ -374,9 +374,9 @@ Bobsey taxed his mother’s patience and agility, for he seemed all over the sto
 What pleased me most was to see how my wife enjoyed our little outing. Wrapped up in the children, she reflected their joy in her face, and looked almost girlish in her happiness. I whispered in her ear, “Your present shall be the home itself, for I shall have the deed made out in your name, and then you can turn me out of doors as often as you please.”
 
 ===Chinese===
-小耗子（Mousie）照例安安静静；只是两颊又泛起淡淡的红晕，眼睛里有了柔和的光。我多半时候都守着我这个多病的孩子，生怕她兴致太高，撑坏了身子。我让她在桌边坐下，把最能引起她兴趣的书一本本取来。她那甜美瘦削的小脸实在耐看，我感到，大自然母亲那抚慰人心的爱抚，她已经在领受了。动身回家时，她把一本讲花草的书紧紧搂在心口。
+小耗子照例安安静静；只是两颊又泛起淡淡的红晕，眼睛里有了柔和的光。我多半时候都守着我这个多病的孩子，生怕她兴致太高，撑坏了身子。我让她在桌边坐下，把最能引起她兴趣的书一本本取来。她那甜美瘦削的小脸实在耐看，我感到，大自然母亲那抚慰人心的爱抚，她已经在领受了。动身回家时，她把一本讲花草的书紧紧搂在心口。
 
-鲍勃西（Bobsey）可把妈妈的耐心和腿脚都考较够了：他仿佛同一时刻遍布店里每个角落，店里件件东西都想要，还满有把握，认为十五块钱买遍全店之后还能富富裕裕剩下一大截；到头来，一本书从头到尾画满了猪，他就心满意足了。
+鲍勃西可把妈妈的耐心和腿脚都考较够了：他仿佛同一时刻遍布店里每个角落，店里件件东西都想要，还满有把握，认为十五块钱买遍全店之后还能富富裕裕剩下一大截；到头来，一本书从头到尾画满了猪，他就心满意足了。
 
 最让我高兴的，是看妻子如何享受我们这趟小小的出游。她一心扑在孩子身上，脸上映着他们的欢乐，幸福得几乎有了少女的模样。我贴着她耳朵悄声说：“你的礼物就是那个家本身——我会把地契写在你的名下，往后你高兴，随时可以把我赶到门外去。”
 
@@ -388,7 +388,7 @@ What pleased me most was to see how my wife enjoyed our little outing. Wrapped u
 ===Chinese===
 “那自然是天天吃过早饭之后喽，”她笑着说，“你知道的，东西交到我手里，万无一失。”
 
-“是啊，温妮弗蕾德（Winifred），”我偷偷握了握她的手，答道，“自从我把自己交给你那天起，我就一直在领教这一点了。”
+“是啊，温妮弗蕾德，”我偷偷握了握她的手，答道，“自从我把自己交给你那天起，我就一直在领教这一点了。”
 
 ===Original===
 I bought Henderson’s *Gardening for Profit* and some other practical books. I also subscribed for a journal devoted to rural interests and giving simple directions for the work of each month. At last we returned. Never did a jollier little procession march up Broadway. People were going to the opera and evening companies, and carriages rolled by, filled with elegantly dressed ladies and gentlemen; but my wife remarked, “None of those people are so happy as we are, trudging in this roundabout way to our country home.”
@@ -398,7 +398,7 @@ Her words suggested our course of action during the months which must intervene 
 ===Chinese===
 我买了亨德森（Henderson）的《园艺生利》（Gardening for Profit）和另外几本实用的书，还订了一份专门关注乡间事务、按月简单指点农事的刊物。最后我们动身回家。百老汇上还从没走过一支更快活的小小队伍。人们正赶去歌剧院和晚间聚会，一辆辆马车辘辘驶过，载满衣着华贵的男男女女；我妻子却说：“那些人没有一个比得上我们快活——我们正绕着弯儿、一步一步走向我们的乡间新家呢。”
 
-她这句话，恰好点明了此后几个月我们行事的方针——离开城之前必得捱过的那段时日里，唯有等到稳妥明智之时才动得身。我们的所思、所言、所行，都是通向那个心爱目标的一条迂回之路，却也是眼下情形所能采取的最直的路。田野和园圃盖着积雪，地面冻得花岗岩一般硬，冬天的寒气直往我们那股巴不得立刻启程的急切劲儿上浇；但我们尽可能生活在乡土的气息里，在城里的公寓中学着按乡下人的规矩过日子，自得其乐。连温妮都宣称，她听见黎明的鸡叫了；鲍勃西呢，他书里的每一头猪，他都能学出一种不同的哼哼唧唧。
+她这话正好点明了我们在稳妥离城之前这几个月里的行事方针。我们的所思、所言、所行，都是通向那个心爱目标的一条迂回之路，却也是眼下情形所能采取的最直的路。田野和园圃盖着积雪，地面冻得花岗岩一般硬，冬天的寒气直往我们那股巴不得立刻启程的急切劲儿上浇；但我们尽可能生活在乡土的气息里，在城里的公寓中学着按乡下人的规矩过日子，自得其乐。连温妮都宣称，她听见黎明的鸡叫了；鲍勃西呢，他书里的每一头猪，他都能学出一种不同的哼哼唧唧。
 
 ## V A Country Christmas in a City Flat / V 城市公寓里的乡村圣诞节
 
@@ -408,7 +408,7 @@ On Christmas morning we all brought out our purchases and arranged them on a tab
 Our Christmas dinner consisted almost wholly of such vegetables as we proposed to raise in the coming summer. Never before were such connoisseurs of carrots, beets, onions, parsnips, and so on through almost the entire list of such winter stock as was to be obtained at our nearest greengrocery. We celebrated the day by nearly a dozen dishes which the children aided my wife in preparing. Then I had Merton figure the cost of each, and we were surprised at the cheapness of much of country fare, even when retailed in very small quantities.
 
 ===Chinese===
-圣诞节早晨，我们把各自买的礼物统统拿了出来，在一张桌子上摆开。默顿（Merton）发现墙角立着一支锃亮的单管猎枪，连带全套枪具，欢喜得简直要发狂。连小耗子（Mousie）也对着盘子里那些色彩鲜艳的花卉种子纸包高兴得叫出声来。温妮（Winnie）得到的是六只瓷蛋，好用来引诱将来要进窝下蛋的小母鸡，让它们把蛋下在人容易够着的窝里；她还对着那几只瓷蛋煞有介事地学母鸡咯咯叫，模样滑稽极了。小鲍勃西（Bobsey）自然少不了玩具和糖果，可在他的眼里，这些东西统统成了谷仓场院里天然的家畜家禽。论这一天里吞下肚的家畜家禽数目，他足以媲美霍桑（Hawthorne）《七个尖角阁的房子》里的那个小男孩——那孩子在赫普兹芭·平琼（Hepzibah Pyncheon）小姐的铺子里买下一整队姜饼骆驼和大象，一股脑儿全吃进了肚子。
+圣诞节早晨，我们把各自买的礼物统统拿了出来，在一张桌子上摆开。默顿发现墙角立着一支锃亮的单管猎枪，连带全套枪具，欢喜得简直要发狂。连小耗子也对着盘子里那些色彩鲜艳的花卉种子纸包高兴得叫出声来。温妮得到的是六只瓷蛋，好用来引诱将来要进窝下蛋的小母鸡，让它们把蛋下在人容易够着的窝里；她还对着那几只瓷蛋煞有介事地学母鸡咯咯叫，模样滑稽极了。小鲍勃西自然少不了玩具和糖果，可在他的眼里，这些东西统统成了谷仓场院里天然的家畜家禽。论这一天里吞下肚的家畜家禽数目，他足以媲美霍桑（Hawthorne）《七个尖角阁的房子》里的那个小男孩——那孩子在赫普兹芭·平琼（Hepzibah Pyncheon）小姐的铺子里买下一整队姜饼骆驼和大象，一股脑儿全吃进了肚子。
 
 我们的圣诞晚餐，几乎全由我们打算在来年夏天亲手种出来的那类蔬菜组成。胡萝卜、甜菜、洋葱、欧洲防风——凡就近菜铺里能买到的冬季菜蔬，几乎整张单子上的每一样，他们都品评得头头是道；从前哪里见过这样的行家。为庆祝这个节日，我们张罗了差不多十二道菜，由孩子们帮着妻子一起下厨。随后我让默顿把每道菜的成本逐一算清，我们不禁惊讶：许多乡土食物竟如此便宜，哪怕按极小的分量零买，价钱也不高。
 
@@ -464,7 +464,7 @@ My duties to my employers had ceased the 1st of March: I had secured tenants who
 
 三月一日，我对雇主的职责便告终了；房客也已物色停当，我们一搬走，他们就搬进我们的屋子。如今，每一刻空闲都用来琢磨乡村生活这个课题，并做起行的准备。我从几家种子商那里弄来几种带插图的目录，每天晚上全家伏在灯下细细研读。起初，那长长的品种名单看得我们眼花缭乱，而那些新问世的蔬菜品种被描写得天花乱坠，在我们心里唤起了几分赌徒般的兴致。
 
-“多巧啊，”妻子嚷道，“这些蔬菜奇品刚刚被发现，我们就要下乡了！嗳，罗伯特（Robert），只要传闻有一半是真的，我们就要发财了。”
+“多巧啊，”妻子嚷道，“这些蔬菜奇品刚刚被发现，我们就要下乡了！嗳，罗伯特，只要传闻有一半是真的，我们就要发财了。”
 
 ===Original===
 With us, hitherto, a beet had been a beet, and a cabbage a cabbage; but here were accounts of beets which, as Merton said, “beat all creation,” and pictures of prodigious cabbage heads which well-nigh turned our own. With a blending of hope and distrust I carried two of the catalogues to a shrewd old fellow in Washington Market. He was a dealer in country produce who had done business so long at the same stand that among his fellows he was looked upon as a kind of patriarch. During a former interview he had replied to my questions with a blunt honesty that had inspired confidence. The day was somewhat mild, and I found him in his shirtsleeves, smoking his pipe among his piled-up barrels, boxes, and crates, after his eleven o’clock dinner. His day’s work was practically over; and well it might be, for, like others of his calling, he had begun it long before dawn. Now his old felt hat was pushed well back on his bald head, and his red face, fringed with a grizzled beard, expressed a sort of heavy, placid content. His small gray eyes twinkled as shrewdly as ever. With his pipe he indicated a box on which I might sit while we talked.
@@ -474,7 +474,7 @@ With us, hitherto, a beet had been a beet, and a cabbage a cabbage; but here wer
 The old man gave a contemptuous grunt; then, removing his pipe, he blew out a cloud of smoke that half obscured us both as he remarked, gruffly, “ ‘A fool and his money are soon parted.’ ”
 
 ===Chinese===
-在我们家里，从前的甜菜就只是甜菜，卷心菜就只是卷心菜；可如今目录里尽是些——照默顿（Merton）的话说——“盖过世上一切”的甜菜，还有那些硕大无朋的卷心菜图片，几乎把我们自己的脑袋也转晕了。我怀着希望与狐疑各半的心情，带上其中两本目录，去找华盛顿市场（Washington Market）里一个精明的老头儿。他是个经营农产品的商人，在同一个摊位上做了这么多年的买卖，在同行中间俨然被看成一位元老。先前一次见面时，他回答我的问题直来直去、毫不客套，那种坦率反倒叫人信得过。那天天气还算和暖，我到他那里，他刚吃过十一点钟的正餐，只穿着衬衫，坐在堆积的木桶、木箱和板条箱中间抽着烟斗。一天的工作实际上已经收尾；这也难怪，干他这一行的，天不亮老早就开工了。此刻他那顶旧毡帽推到了脑后，露出秃顶，红彤彤的脸膛四周围着一圈花白络腮胡，透出一种沉甸甸、安安稳稳的满足。一双灰色的小眼睛依旧闪烁着往日那股精明劲儿。他用烟斗指了指一只木箱，叫我坐下说话。
+在我们家里，从前的甜菜就只是甜菜，卷心菜就只是卷心菜；可如今目录里尽是些——照默顿的话说——“盖过世上一切”的甜菜，还有那些硕大无朋的卷心菜图片，几乎把我们自己的脑袋也转晕了。我怀着希望与狐疑各半的心情，带上其中两本目录，去找华盛顿市场里一个精明的老头儿。他是个经营农产品的商人，在同一个摊位上做了这么多年的买卖，在同行中间俨然被看成一位元老。先前一次见面时，他回答我的问题直来直去、毫不客套，那种坦率反倒叫人信得过。那天天气还算和暖，我到他那里，他刚吃过十一点钟的正餐，只穿着衬衫，坐在堆积的木桶、木箱和板条箱中间抽着烟斗。一天的工作实际上已经收尾；这也难怪，干他这一行的，天不亮老早就开工了。此刻他那顶旧毡帽推到了脑后，露出秃顶，红彤彤的脸膛四周围着一圈花白络腮胡，透出一种沉甸甸、安安稳稳的满足。一双灰色的小眼睛依旧闪烁着往日那股精明劲儿。他用烟斗指了指一只木箱，叫我坐下说话。
 
 “博加特（Bogart）先生，你听我说，”我拿着种子目录开了口，“这单子长得赛过你的胳膊，叫人怎么挑得明白该种些什么菜？要依我说，那些老式品种兴许一样都不该要，干脆全种这些了不起的新品——它们可是预示着园艺新纪元的。”
 
@@ -550,7 +550,7 @@ We drove inland for two or three miles.
 "No, I didn't crack up the place, and I ain't a-goin' to," said my real estate agent. "As I wrote you, you can see for yourself when we get there, and I'll answer all questions square. I've got the sellin' of the property, and I mean it shall be a good bargain, good for me and good for him who buys. I don't intend havin' any neighbors around blamin' me for a fraud;" and that is all he would say about it.
 
 ===Chinese===
-第二天，我如约前往梅兹维尔（Maizeville）。约翰·琼斯（John Jones）到车站来接我，驾着他那辆箱式雪橇，载我去看他信上简短提到的那座农场。雪橇载着我们在渐消的残雪上一路颠颠地慢行，我便好奇地打量起他来。难得这天万里无云，太阳渐增的威力，把路上的雪橇辙印都照成了一道道闪亮的细流。我这位新相识的面相，同那位吃牛肉的市场贩子红润润的脸膛，恰成鲜明的对照：他连眉毛带肤色都是沙黄色；灯笼似的瘦长脸颊上，那把稀稀拉拉的胡子，叫人想起长不出好庄稼的瘠土；身架干瘦得如同稻草人，手脚却又大得出奇。不过他有一处长处聊为补救——一双蓝眼睛端端地直望着你，叫你觉得那背后没有半点“歪门歪道”。他那封短信原使我料想此人寡言少语，可不久我就发现，约翰·琼斯不仅健谈，还是个和和气气的闲话篓子。我们一路遇见的人他无有不识，人家招呼他，调子总是往上一挑的，就像这样：“约翰，你好哇？”
+第二天，我如约前往梅兹维尔。约翰·琼斯到车站来接我，驾着他那辆箱式雪橇，载我去看他信上简短提到的那座农场。雪橇载着我们在渐消的残雪上一路颠颠地慢行，我便好奇地打量起他来。难得这天万里无云，太阳渐增的威力，把路上的雪橇辙印都照成了一道道闪亮的细流。我这位新相识的面相，同那位吃牛肉的市场贩子红润润的脸膛，恰成鲜明的对照：他连眉毛带肤色都是沙黄色；灯笼似的瘦长脸颊上，那把稀稀拉拉的胡子，叫人想起长不出好庄稼的瘠土；身架干瘦得如同稻草人，手脚却又大得出奇。不过他有一处长处聊为补救——一双蓝眼睛端端地直望着你，叫你觉得那背后没有半点“歪门歪道”。他那封短信原使我料想此人寡言少语，可不久我就发现，约翰·琼斯不仅健谈，还是个和和气气的闲话篓子。我们一路遇见的人他无有不识，人家招呼他，调子总是往上一挑的，就像这样：“约翰，你好哇？”
 
 我们又朝内陆赶了两三英里。
 
@@ -596,7 +596,7 @@ At first I was not at all enthusiastic, but the more I examined the place, and t
 
 “我还道你压根儿不打算吹嘘那地方的呢。”
 
-“我本来也没吹。你坐那把旧扶手椅，我原原本本讲给你听。这地方瞧着相当破败，方才你也看见了。老贾米森（Jamison）先生和太太一向住到这里，直到不久前。今年一月老头儿过世了——他可是位顶好的老人。老伴儿如今跟一个闺女过活去了。遗嘱上委派我做了遗嘱执行人和受托人。这产业的价钱我已经定了公道的一口数，不到这个数我不撒手。能耕的地带果园一共二十英亩，另有五英亩的林子，先前我同你讲过。这产业顶要紧的好处还在这里：贾米森先生天生是块种果树的料。他这里好果子攒了一大堆，除了顶好的，他啥也不种。他老在四下里踅摸，一碰上出挑的品种，就讨一枝接穗，或是弄它一两株根苗。这么着，这一带顶好的果木，便渐渐都归了他。达勒姆（Durham）先生，如今我把话给你挑明：新的、光秃秃的地方，你尽可以买上一大把，可要把老贾米森栽下、侍弄到挂果的那些果树等出来，只怕你的头发都等白了；带着漂亮遮荫树啦、花园果园都像模像样的地方，你也买得着，可贾米森老爱说，苹果树、樱桃树给他当遮荫树就够体面的了；他还常说，结的苹果又大又好的树，占的地方并不比那等只配送进榨汁机的树多。如今，话就说到这个点子上。你到乡下来，不是像多数城里人那样，拿置产业、办产业当消遣，你是来谋生计的。喏，你可明白？这座农场就是一盘磨。等太阳再爬高一个月，苹果树、樱桃树、梨树和小果树上那一整套机器就要开动起来；你来的头一年，它就能转出一茬收成，把钱装进你的腰包。”
+“我本来也没吹。你坐那把旧扶手椅，我原原本本讲给你听。这地方瞧着相当破败，方才你也看见了。老贾米森（Jamison）先生和太太一向住到这里，直到不久前。今年一月老头儿过世了——他可是位顶好的老人。老伴儿如今跟一个闺女过活去了。遗嘱上委派我做了遗嘱执行人和受托人。这产业的价钱我已经定了公道的一口数，不到这个数我不撒手。能耕的地带果园一共二十英亩，另有五英亩的林子，先前我同你讲过。这产业顶要紧的好处还在这里：贾米森先生天生是块种果树的料。他这里好果子攒了一大堆，除了顶好的，他啥也不种。他老在四下里踅摸，一碰上出挑的品种，就讨一枝接穗，或是弄它一两株根苗。这么着，这一带顶好的果木，便渐渐都归了他。达勒姆先生，如今我把话给你挑明：新的、光秃秃的地方，你尽可以买上一大把，可要把老贾米森栽下、侍弄到挂果的那些果树等出来，只怕你的头发都等白了；带着漂亮遮荫树啦、花园果园都像模像样的地方，你也买得着，可贾米森老爱说，苹果树、樱桃树给他当遮荫树就够体面的了；他还常说，结的苹果又大又好的树，占的地方并不比那等只配送进榨汁机的树多。如今，话就说到这个点子上。你到乡下来，不是像多数城里人那样，拿置产业、办产业当消遣，你是来谋生计的。喏，你可明白？这座农场就是一盘磨。等太阳再爬高一个月，苹果树、樱桃树、梨树和小果树上那一整套机器就要开动起来；你来的头一年，它就能转出一茬收成，把钱装进你的腰包。”
 
 ===Original===
 Then he named the price, half down and the rest on mortgage, if I so preferred. It was within the limit that my means permitted.
@@ -610,7 +610,7 @@ I got up and went all over the house, which was still plainly furnished in part.
 
 我起身把房子里里外外走了一遍；屋里还有几分是原先那副家常简朴的陈设。后门近旁有间宽大的柴房，亏得那位老人过日子有算计，里面填得满满当当。地窖也很宽敞，还能防潮气。随后我出门，绕着屋子走了一圈。一切都那么古拙而家常，叫我觉得，用不了多久，它在我们眼里便是一个家了。四下见不到一点时髦气，也没有什么新东西，只有一座新近盖起的谷仓，紧挨着我平生所见最古老、最灰白的一座同类屋舍。披雪的群山在我四围耸立，仿佛许下诺言：往后我每回从活计上抬眼，都能望见一角美景。可绕到最后，我凝望得最久的，还是宅子四围那片果园和那些果树。
 
-“这话在理，”琼斯先生（Mr. Jones）说。他一路跟着我，不见半点焦躁或不耐烦。“油漆、油灰，再添上松木，几个星期就能变出一幢房子；可要养成这么一片果园，得从一个世纪的年头里实实在在割下一大块来。”
+“这话在理，”琼斯先生说。他一路跟着我，不见半点焦躁或不耐烦。“油漆、油灰，再添上松木，几个星期就能变出一幢房子；可要养成这么一片果园，得从一个世纪的年头里实实在在割下一大块来。”
 
 ===Original===
 "That was just what I was thinking, Mr. Jones."
@@ -622,7 +622,7 @@ I got up and went all over the house, which was still plainly furnished in part.
 ===Chinese===
 “我心里想的正是这个，琼斯先生。”
 
-“嗐，我知道你想着什么。好，我还有两句话，说完就完，买不买随你。你瞧见没有？房子坐落在一面朝东南的坡上，早晨的太阳、南来的风，你都占着。有人不晓得这两样值几个钱，可我在这里住了一辈子，知道它们值得花钱买。还有，你看见地势朝着那边小溪往下溜。这就是说，泄水痛快。我们这儿从来没有疟疾，单凭这一条就顶得上整座农场；周围要是有疟疾，就是把伊甸园（Eden）割一块给我，我也不要。”
+“嗐，我知道你想着什么。好，我还有两句话，说完就完，买不买随你。你瞧见没有？房子坐落在一面朝东南的坡上，早晨的太阳、南来的风，你都占着。有人不晓得这两样值几个钱，可我在这里住了一辈子，知道它们值得花钱买。还有，你看见地势朝着那边小溪往下溜。这就是说，泄水痛快。我们这儿从来没有疟疾，单凭这一条就顶得上整座农场；周围要是有疟疾，就是把伊甸园割一块给我，我也不要。”
 
 “琼斯先生，如今你拿人格担保告诉我，他们得疟疾的那个拐角，离这儿有多远？”
 
@@ -674,7 +674,7 @@ She laughed as she said, “I decided two minutes after you arrived.”
 “How is that?”
 
 ===Chinese===
-还从来没有一个从遥远异邦归来的旅人，能像我这样被人屏住呼吸、竖着耳朵听过。我回来那天，晚饭吃得很迟，席间我便讲起自己的这番经历。小耗子（Mousie）兴奋得两颊几乎发烧；温妮（Winnie）和鲍勃西（Bobsey）一听到那座将同我们做紧邻的大山的名字，乐得炸开了锅，当场就给那地方起了个诨名，叫做“舒内芒克”（Schunemunks）。默顿（Merton）盘问我的时候，摆出一副一本正经的行猎架势，明摆着指望日后靠他亲手猎到的野味，给家里的进项添上大大一笔。我也不怎么费心去戳破他的幻梦，知道只消他徒步跑上一天，这幻梦自会破灭；就算别的都捞不着，他至少还能带回来更旺盛的健康和体力。
+还从来没有一个从遥远异邦归来的旅人，能像我这样被人屏住呼吸、竖着耳朵听过。我回来那天，晚饭吃得很迟，席间我便讲起自己的这番经历。小耗子兴奋得两颊几乎发烧；温妮和鲍勃西一听到那座将同我们做紧邻的大山的名字，乐得炸开了锅，当场就给那地方起了个诨名，叫做“舒内芒克”（Schunemunks）。默顿盘问我的时候，摆出一副一本正经的行猎架势，明摆着指望日后靠他亲手猎到的野味，给家里的进项添上大大一笔。我也不怎么费心去戳破他的幻梦，知道只消他徒步跑上一天，这幻梦自会破灭；就算别的都捞不着，他至少还能带回来更旺盛的健康和体力。
 
 童话从来不曾像这番对老屋及其四邻光景的描绘这样，把孩子们牢牢迷住；好容易劝得他们去睡觉，我把种种要权衡的利弊更切实地细说了一遍，然后对妻子说：“全看你了。你若愿意，赶头一个晴和的日子，我就带你上去，等你亲眼看过，咱们再拿主意。”
 
@@ -694,7 +694,7 @@ My wife was too shrewd not to make a point in her favor, and she remarked, with 
 She put her head a little to one side with the old roguish look which used to be so distracting when the question of questions with me was whether pretty Winnie Barlow would give half a dozen young fellows the go-by for my sake, and she said, “Perhaps the other girl is glad too.”
 
 ===Chinese===
-“我瞧出你眼里已经装着那地方了。哎呀，罗伯特（Robert）！你这个人，我像读书一样一读就透。小事上你样样让着我——你也知道，这最叫女人心里受用。可这样的问题得由你来定，因为它是关系到全家生计的问题；住在一处合你心意的地方，你一定比住在一处总不对你脾胃的地方干得出色。整个晚上，我越来越看得明白：你已经爱上那老地方了。这一来就算定了。”
+“我瞧出你眼里已经装着那地方了。哎呀，罗伯特！你这个人，我像读书一样一读就透。小事上你样样让着我——你也知道，这最叫女人心里受用。可这样的问题得由你来定，因为它是关系到全家生计的问题；住在一处合你心意的地方，你一定比住在一处总不对你脾胃的地方干得出色。整个晚上，我越来越看得明白：你已经爱上那老地方了。这一来就算定了。”
 
 “唉，你们女人家决断一件事，自有一套你们自己的门道。”
 
@@ -738,7 +738,7 @@ So we chose our country home. The small patrimony to which we had added but litt
 
 我为她脸上的那份神情感谢上帝——她做新娘的时候就有这份神情，多少拮据的年月也没能把它磨灭。
 
-就这样，我们选定了乡间的家。那笔小小的祖产——我们没往里添过多少（说实话，为了不动它的本，我们常常省吃俭用）——几乎要尽数投进这座农场，此外还得再背上一笔债。我这一步虽是依着自己的心愿，却相信同时也挑得高明；因为，照约翰·琼斯（John Jones）的说法，地里那些已然长成的果树，很快就能开始见收益了。
+就这样，我们选定了乡间的家。那笔小小的祖产——我们没往里添过多少（说实话，为了不动它的本，我们常常省吃俭用）——几乎要尽数投进这座农场，此外还得再背上一笔债。我这一步虽是依着自己的心愿，却相信同时也挑得高明；因为，照约翰·琼斯的说法，地里那些已然长成的果树，很快就能开始见收益了。
 
 ## IX “Breaking Camp” / IX 拔营
 
@@ -752,11 +752,11 @@ The children entered into the spirit of the thing with great zest. They were all
 On the morning of the day preceding the one of our departure I began to use military figures of speech.
 
 ===Chinese===
-这时我们全都巴望着动身，天气也遂了我们的心愿。一场暖雨挟着强劲的南风下了起来，河面上的冰转眼消融，像变戏法一般。我打听到，停靠梅兹维尔码头（Maizeville）的那班下午轮船，下周就要开始定期航行。
+这时我们全都巴望着动身，天气也遂了我们的心愿。一场暖雨挟着强劲的南风下了起来，河面上的冰转眼消融，像变戏法一般。我打听到，停靠梅兹维尔码头的那班下午轮船，下周就要开始定期航行。
 
-我把屋里还没处理掉的家具，连同约翰·琼斯（John Jones）给它们开的价钱，一五一十讲给妻子听。两口子一合计，发觉城里公寓里的好些笨重大件尽可以就地变卖，在搬运和货运上省下一笔可观的钱。我们就像弹药告罄的士兵，必须让每一块钱都花在刀刃上；但凡凭着一番盘算调度省下些许，夫妻俩总要念叨半天，把它当作一桩值得骄傲的胜仗来谈论。
+我把屋里还没处理掉的家具，连同约翰·琼斯给它们开的价钱，一五一十讲给妻子听。两口子一合计，发觉城里公寓里的好些笨重大件尽可以就地变卖，在搬运和货运上省下一笔可观的钱。我们就像弹药告罄的士兵，必须让每一块钱都花在刀刃上；但凡凭着一番盘算调度省下些许，夫妻俩总要念叨半天，把它当作一桩值得骄傲的胜仗来谈论。
 
-孩子们兴致勃勃，个个进入了角色，都打算做吃苦耐劳的拓荒先锋。一天晚上，我给他们讲「五月花号」（Mayflower）靠岸的故事，又讲了随后新英格兰的那些严冬，他们竟恨不得立刻顿顿改吃印第安玉米面，把它当作家常主食。说真的，到了后来，我们的伙食确实相当简单了——打包时一件一件收拾过去，终究收拾到了锅碗瓢盆头上。
+孩子们兴致勃勃，个个进入了角色，都打算做吃苦耐劳的拓荒先锋。一天晚上，我给他们讲“五月花号”（Mayflower）靠岸的故事，又讲了随后新英格兰的那些严冬，他们竟恨不得立刻顿顿改吃印第安玉米面，把它当作家常主食。说真的，到了后来，我们的伙食确实相当简单了——打包时一件一件收拾过去，终究收拾到了锅碗瓢盆头上。
 
 到了动身前一天的早晨，我说起话来开始满口军营比方。
 
@@ -774,9 +774,9 @@ Bobsey, however, at last overstepped the bounds of our patience and became unman
 
 这么一来，孩子们的想象点着了火，我们这桩平淡无味的搬迁，倒成了天大的热闹。他们板着小脸，一本正经地心满意足，看着一间间屋子被逐渐拆空；大车拉走我卖掉的那些笨重物件时，又如释重负地舒一口长气。
 
-温妮（Winnie）和鲍勃西（Bobsey）本想把邻家的孩子引为心腹，招来看热闹，我说这可万万使不得——士兵拔营的时候，顶要紧的一条，就是把一切做得越机密、越麻利越好。打这以后，我们的一举一动都笼罩着一层神秘的气氛。
+温妮和鲍勃西本想把邻家的孩子引为心腹，招来看热闹，我说这可万万使不得——士兵拔营的时候，顶要紧的一条，就是把一切做得越机密、越麻利越好。打这以后，我们的一举一动都笼罩着一层神秘的气氛。
 
-可是鲍勃西终究越过了我们忍耐的界限，闹得没法收拾。捣蛋的精灵仿佛整个儿钻进了他那兴奋过度的小脑袋。他解开捆好的包袱，专把东西挪到碍手碍脚的地方，缠着忙得团团转的妈妈问东问西，没完没了，逼得我想出一条断然措施来叫他安静。我给他讲，有一位大统帅，在一次要紧的战役里让人把自己绑在桅杆上，好纵观全局。说完我就把这个小家伙绑在了椅子上。起初他得意非常，像喜鹊一样叽叽喳喳说个不停；可过了一阵发现并没有人来放他，便嚎叫起来，讨要自由。我索性连人带椅子把他抱进一间后屋。不多时哭声停了，心肠最软的小耗子（Mousie）蹑手蹑脚跟去瞧他。回来时她低低一笑：“这会儿他能老实一阵子了；他睡得正香呢。”
+可是鲍勃西终究越过了我们忍耐的界限，闹得没法收拾。捣蛋的精灵仿佛整个儿钻进了他那兴奋过度的小脑袋。他解开捆好的包袱，专把东西挪到碍手碍脚的地方，缠着忙得团团转的妈妈问东问西，没完没了，逼得我想出一条断然措施来叫他安静。我给他讲，有一位大统帅，在一次要紧的战役里让人把自己绑在桅杆上，好纵观全局。说完我就把这个小家伙绑在了椅子上。起初他得意非常，像喜鹊一样叽叽喳喳说个不停；可过了一阵发现并没有人来放他，便嚎叫起来，讨要自由。我索性连人带椅子把他抱进一间后屋。不多时哭声停了，心肠最软的小耗子蹑手蹑脚跟去瞧他。回来时她低低一笑：“这会儿他能老实一阵子了；他睡得正香呢。”
 
 ===Original===
 And so passed the last day in our city rooms. Except as wife and children were there, they had never appeared very homelike to me, and now they looked bare and comfortless indeed. The children gloated over their appearance, for it meant novelty to them. “The old camp is about broken up,” Merton remarked, with the air of a veteran. But my wife sighed more than once.
@@ -788,13 +788,13 @@ And so passed the last day in our city rooms. Except as wife and children were t
 “Well, my dear, the prospects are that in our new home you will not have to watch over them in sickness very much. Better still, you will not have to be so constantly on your guard against contagions that harm the soul as well as the body. I was told that there are rattlesnakes on Schunemunk, but greater dangers for Winnie and Merton lurk in this street—yes, in this very house;” and I exulted over the thought that we were about to bid Melissa Daggett a final goodbye.
 
 ===Chinese===
-我们在城里寓所的最后一天，就这样过去了。这些屋子，若不是有妻子儿女住着，在我眼里从来就不怎么像个家；如今看上去，更是四壁空空、索然无着。孩子们对着这副光景反倒乐不可支，因为这在他们意味着新鲜。“老营盘眼看就要拔完啦，”默顿（Merton）一副老兵的派头说道。可我妻子不止叹了一回气。
+我们在城里寓所的最后一天，就这样过去了。这些屋子，若不是有妻子儿女住着，在我眼里从来就不怎么像个家；如今看上去，更是四壁空空、索然无着。孩子们对着这副光景反倒乐不可支，因为这在他们意味着新鲜。“老营盘眼看就要拔完啦，”默顿一副老兵的派头说道。可我妻子不止叹了一回气。
 
-“温妮弗蕾德（Winifred），什么事叫你心烦？”
+“温妮弗蕾德，什么事叫你心烦？”
 
-“罗伯特（Robert），孩子们是在这儿出生的，无论病中还是平日，我在这儿守着他们，过了多少个日日夜夜啊。”
+“罗伯特，孩子们是在这儿出生的，无论病中还是平日，我在这儿守着他们，过了多少个日日夜夜啊。”
 
-“好了，亲爱的，照眼下的情形看，到了新家，你就不必这样时常守着他们生病了。更好的是，你也不必再时时刻刻提防那些既害身体、又蚀灵魂的污浊侵染。人家告诉我，舒内芒克山（Schunemunk）上有响尾蛇；可对温妮和默顿来说，更凶险的祸患就潜伏在这条街上——对，就在这座房子里。”想到马上就要同梅莉茜·达格茨（Melissa Daggett）永远道别，我心里真有说不出的畅快。
+“好了，亲爱的，照眼下的情形看，到了新家，你就不必这样时常守着他们生病了。更好的是，你也不必再时时刻刻提防那些既害身体、又蚀灵魂的污浊侵染。人家告诉我，舒内芒克山上有响尾蛇；可对温妮和默顿来说，更凶险的祸患就潜伏在这条街上——对，就在这座房子里。”想到马上就要同梅莉茜·达格茨永远道别，我心里真有说不出的畅快。
 
 ===Original===
 “Oh, I know. I’m glad; but then—”
@@ -820,9 +820,9 @@ The prospect, however, of seeing the wharves, the boats, and the river destroyed
 We spent a little time in arranging our goods so that they would be safer and more compact. Then we went to the captain and laughingly told him we were emigrants to Maizeville, and hoped before long to send a good deal of produce by his boat. We therefore wished him to “lump” us, goods, children, and all, and deliver us safely at the Maizeville wharf for as small a sum as possible.
 
 ===Chinese===
-在城里公寓的最后一夜，说实话倒像是在露营；一天的劳乏换来了酣畅的沉睡，我们看上去、感觉上都像一户移民人家了。可第二天一早，天刚亮，我们就从地板上的临时地铺上爬起来，热切而满怀希望地着手动身前的最后准备。约翰·琼斯（John Jones）接了我的信，答应驾他那辆结实的带篷轻便四轮马车到梅兹维尔码头（Maizeville Landing）来接我们，并预先把老农舍的炉火生好。行李一车接一车地运往船上，因为我情愿只跟一个靠得住的搬运车夫打交道。等东西都运完了，我们向邻舍道过别，乘有轨马车去搭船，用最省钱的方式悄悄离开了这座城市。我知道船上又暖和又舒服，便提议午饭就在船上吃。
+在城里公寓的最后一夜，说实话倒像是在露营；一天的劳乏换来了酣畅的沉睡，我们看上去、感觉上都像一户移民人家了。可第二天一早，天刚亮，我们就从地板上的临时地铺上爬起来，热切而满怀希望地着手动身前的最后准备。约翰·琼斯接了我的信，答应驾他那辆结实的带篷轻便四轮马车到梅兹维尔码头（Maizeville Landing）来接我们，并预先把老农舍的炉火生好。行李一车接一车地运往船上，因为我情愿只跟一个靠得住的搬运车夫打交道。等东西都运完了，我们向邻舍道过别，乘有轨马车去搭船，用最省钱的方式悄悄离开了这座城市。我知道船上又暖和又舒服，便提议午饭就在船上吃。
 
-可是一想到能看看码头、轮船和大河，连孩子们都把胃口忘到了脑后。我们很快到了拥挤的码头。那艘大轮船仿佛成了码头的一部分，顺着码头长长的身子泊着，搭了几道跳板；箱子、木桶、包裹正手忙脚乱地被往船上搬，喧闹声不绝于耳。年纪小的几个起初被那噪音和表面的乱哄哄吓着了一点儿。小耗子（Mousie）紧紧挨在我身边，连鲍勃西（Bobsey）也攥着妈妈的手不放。上层加长的客舱两侧开着一间间客房，配着扶手椅和摇椅，舒服得像一间漂在水上的客厅。就在这儿，离大火炉不远，我把我们的大本营安下了。我让孩子们把这块地方牢牢记准，然后说：“咱们就打这儿出发，四处去逛。第一件事，默顿（Merton），你跟我来，看看咱们的全部家用什物是不是都在一处、完好无缺。你得学会像个男子汉那样出门旅行、照管东西。”
+可是一想到能看看码头、轮船和大河，连孩子们都把胃口忘到了脑后。我们很快到了拥挤的码头。那艘大轮船仿佛成了码头的一部分，顺着码头长长的身子泊着，搭了几道跳板；箱子、木桶、包裹正手忙脚乱地被往船上搬，喧闹声不绝于耳。年纪小的几个起初被那噪音和表面的乱哄哄吓着了一点儿。小耗子紧紧挨在我身边，连鲍勃西也攥着妈妈的手不放。上层加长的客舱两侧开着一间间客房，配着扶手椅和摇椅，舒服得像一间漂在水上的客厅。就在这儿，离大火炉不远，我把我们的大本营安下了。我让孩子们把这块地方牢牢记准，然后说：“咱们就打这儿出发，四处去逛。第一件事，默顿，你跟我来，看看咱们的全部家用什物是不是都在一处、完好无缺。你得学会像个男子汉那样出门旅行、照管东西。”
 
 我们花了一点工夫，把货物归置得更稳妥、更紧凑些，然后去见船长，笑呵呵地告诉他，我们是迁往梅兹维尔的移民，盼着不多久就能有许多出产搭他这条船运下来。所以我们想请他把我们连人带货、连大带小“一揽子”全包了，用最省的价钱，把我们平平安安送到梅兹维尔码头。
 
@@ -838,7 +838,7 @@ Thus far all had gone so well that I began to fear that a change must take place
 
 到此为止，一切顺利得出奇，我反倒开始担心：过不多久必定要出点变故，我们的经历才更合乎世人共同的命运。后来我把孩子们统统带到后甲板上去，想先消一消他们的好奇心，一眼就看出，天气至少起了不祥的变化。早晨本来挺温和，惯常三月里的风也歇着。这会儿一团团碎云正从东边飞快地飘来，冷飕飕的阵风忽起忽落，开始在我们四周呜咽叹息。一场暴风雨分明要来了，我只盼我们能在它来之前先抵达安身的港湾。我把这份忧虑闷在心里，一家人望着长长的一列列大车，朝我们这条船和别的几条轮船的跳板汇聚过去。
 
-“瞧见没有，小家伙们，”我大声说，“这一切说的就是商业。这一车又一车的货物，很快就会送到河上游的店铺和人家里去，供应当地人的种种需要。明天，河沿岸的住户又要把他们要卖的东西送到这同一条船上，后天一清早，大车便载着乡下的出产和城里制造的货品，满城奔走。这样你们就明白了，商业就是人们用彼此需要的东西互相供应。等哪天我们能运下一板条箱浆果，送给博加特先生（Mr. Bogart），我们就是在用顶好的法子给世界的商业添份量了。我们也就成了人们所说的‘生产者’；要是没有这一类人，这世界用不了多久就要完蛋。”
+“瞧见没有，小家伙们，”我大声说，“这一切说的就是商业。这一车又一车的货物，很快就会送到河上游的店铺和人家里去，供应当地人的种种需要。明天，河沿岸的住户又要把他们要卖的东西送到这同一条船上，后天一清早，大车便载着乡下的出产和城里制造的货品，满城奔走。这样你们就明白了，商业就是人们用彼此需要的东西互相供应。等哪天我们能运下一板条箱浆果，送给博加特先生，我们就是在用顶好的法子给世界的商业添份量了。我们也就成了人们所说的‘生产者’；要是没有这一类人，这世界用不了多久就要完蛋。”
 
 ===Original===
 “ ’Rah!” cried Bobsey, “I’m goin’ to be a p’oducer.”
@@ -852,7 +852,7 @@ Winnie was almost as bad, or as good, perhaps I should say; for, however great t
 
 不过，往后好长一阵子，他注定还是个消费者——尤其是耐心的消费者。他天生的胆大很快便冒了头，哪儿都想去，什么都想看：机器、航行、河上的船具，还有我们见到的每只箱子、每个货包、每只木桶里装的是什么，样样都要问，问得我觉得自己简直给当成街头的一台公用水泵在使。我把他拽回客舱，决意至少先拿午餐篮子里的东西堵住他的嘴。
 
-温妮（Winnie）也差不了多少——也许我该说，也差不了多少地好；因为，不管我多么劳神费力，我知道这些活跃的小脑瓜正在张开，好装进一大批新的观念。
+温妮也差不了多少——也许我该说，也差不了多少地好；因为，不管我多么劳神费力，我知道这些活跃的小脑瓜正在张开，好装进一大批新的观念。
 
 ===Original===
 Mousie was quiet as usual, and made no trouble, but I saw with renewed hope that this excursion into the world awakened in her a keen and natural interest. Ever since the project of country life had been decided upon, her listless, weary look had been giving place to one of greater animation. The hope of flowers and a garden had fed her life like a deep, hidden spring.
@@ -922,7 +922,7 @@ Mousie clung timidly to my side, but I reassured her by saying: “See how stead
 She smiled, but whispered, “I think I’ll go back and stay with mamma;” but she soon found much amusement in looking at passing scenes from the windows of the warm after cabin—scenes that were like pictures set in oval frames.
 
 ===Chinese===
-“这就是年轻和年老的分别，”我心想。“年轻人嘴边总挂着‘向前’两个字。”可我们发现，前甲板根本出不去——那风非把我家小耗子（Mousie）那轻盈纤弱的小身板像片羽毛似的卷走不可。我们此刻正站在一间四围镶着玻璃窗的小舱室里，风在外面呼啸着，吹的是一支野腔野调的曲子。浪涛头上顶着白沫飞溅的白色浪冠，那些不得不顶着大风留在河上的小船，颠得上上下下，像着了魔一般。河面上泛着一种怪异而阴惨的光，与其说它来自天空，不如说来自浪花撞击迸溅之处，因为乱云疾走，天空正黑沉得厉害。
+“这就是年轻和年老的分别，”我心想。“年轻人嘴边总挂着‘向前’两个字。”可我们发现，前甲板根本出不去——那风非把我家小耗子那轻盈纤弱的小身板像片羽毛似的卷走不可。我们此刻正站在一间四围镶着玻璃窗的小舱室里，风在外面呼啸着，吹的是一支野腔野调的曲子。浪涛头上顶着白沫飞溅的白色浪冠，那些不得不顶着大风留在河上的小船，颠得上上下下，像着了魔一般。河面上泛着一种怪异而阴惨的光，与其说它来自天空，不如说来自浪花撞击迸溅之处，因为乱云疾走，天空正黑沉得厉害。
 
 小耗子怯生生地偎在我身边，我便宽慰她说：“瞧，我们这条大船开进宽阔的河面，走得多么安稳，多么从容，多么有胆量。我们也该这样朝前走，什么都不必怕。冰一消融，这些船天天都开，管船的人不管遇上什么样的天气，都知道该怎么办。”
 
@@ -938,11 +938,11 @@ The other children appeared fascinated by the scene, especially Winnie, whose bo
 “Melissy Daggett, indeed!” cried Winnie. “This beats all her stories. She tried to tell me the other day about a theatre at which a woman killed a man—”
 
 ===Chinese===
-别的孩子们也看得出神，尤其是温妮（Winnie），一双乌黑大胆的眼睛兴奋得闪闪发亮。
+别的孩子们也看得出神，尤其是温妮，一双乌黑大胆的眼睛兴奋得闪闪发亮。
 
 “我什么都想看，什么都想知道，”她说。
 
-“像这样的东西，我巴不得你多看多知道，”我答道，“可梅莉茜·达格茨（Melissa Daggett）给你看的那些，就完全是另一回事了。”
+“像这样的东西，我巴不得你多看多知道，”我答道，“可梅莉茜·达格茨给你看的那些，就完全是另一回事了。”
 
 “又是梅莉茜·达格茨！”温妮叫了起来。“这个可比她讲的那些故事都强。前几天她还想跟我说，有家戏园子里一个女人杀了个男人——”
 
@@ -976,9 +976,9 @@ This we all did for a time, and then I took them on excursions about the enclose
 ===Chinese===
 我承认，天色和开始在空中回旋飞舞的雪花，都叫我瞧着不大放心；可是这艘坚固的轮船照旧破浪疾进，驶过了城市，又驶过再远处坐落着幢幢别墅的河岸。风暴与提前降临的暮色，把一切笼罩在阴沉里；西边远岸的帕利塞兹峭壁（the Palisades），隔着昏暗隐隐地蹙着眉头。
 
-妻子走了过来，匆匆看了一眼，便打了个寒噤，正要转身走开，我说：“温妮弗蕾德（Winifred），你头一回看乡下，就不喜欢吗？”
+妻子走了过来，匆匆看了一眼，便打了个寒噤，正要转身走开，我说：“温妮弗蕾德，你头一回看乡下，就不喜欢吗？”
 
-“到明年六月，看上去就两样了。孩子们在这儿要着凉的。让他们来看机器吧。”
+“到今年六月，看上去就两样了。孩子们在这儿要着凉的。让他们来看机器吧。”
 
 大家便依着她的话看了一阵机器，随后我带着他们在船上有舱棚遮蔽的各处逛了一圈。灯已经点上，堆积的货物在光影相映之间显出种种古怪的轮廓。
 
@@ -992,7 +992,7 @@ The smoking room door stood open, and we lingered near it for some moments, attr
 ===Chinese===
 没过多久，我们便站在了一间锅炉房旁边，满面烟灰的司炉猛地敞开炉膛的铁门。强光扑面涌出，近处的一切霎时显影分明，几乎像被一道持续的闪电照亮一般。司炉工转眼成了个触目的黑色剪影；他一铲铲送进那张岩洞火口般的大嘴里的煤块，竟像一颗颗乌黑发亮的钻石在闪光。风把雪花卷过敞开的大窗，雪花微微地闪烁；远处望得见另一条正向城里疾驶的轮船，灯光点点，轮廓依稀。哐当！铁门重新关上，一切又归于昏暗。
 
-“这下子船吃过晚饭啦，”鲍勃西（Bobsey）说。“哎呀！真希望我也能吃上一顿热腾腾的大晚饭。”
+“这下子船吃过晚饭啦，”鲍勃西说。“哎呀！真希望我也能吃上一顿热腾腾的大晚饭。”
 
 吸烟室的门敞开着，我们在门口流连了片刻，起先吸引我们的，是一幅画着一头肥硕大公牛的图画，叫人联想到青青的草场、犁地的营生、多汁的牛排，还有种种惬意的事情。随后，我们的注意力又让一个汉子引了过去，此人显然是个牛贩子，正对着几个行当跟他多少相近的人高谈阔论。
 
@@ -1004,7 +1004,7 @@ The smoking room door stood open, and we lingered near it for some moments, attr
 We went away laughing, and I said: “Don’t you be troubled, Mousie; we won’t go to the frying pan altogether to find roses for your cheeks. We’ll paint them red with strawberries and raspberries, the color put on from the inside.”
 
 ===Chinese===
-“可不是嘛，”他说，“乡下人吃的老母牛肉可真叫多，还净是又瘦又老的。上礼拜我到沙旺克山（Shawangunk Mountains）那一带收牛犊，在一家小客栈落脚。他们给我端来一块牛排，我拿刀往里切——起初还当是刀不快，可我这口后槽牙利不利索，自己心里有数。老天爷！那块牛排我就是从那时一直嚼到这会儿，也休想嚼动半分。我把店家叫来，对他说：‘喂，外乡的朋友，你要是再拿旧靴底子当牛排端给我，我就把你这店给抖搂出去。’——‘我对天起誓，’他说，‘这地界儿上，我能弄到的顶好的就是这个了。你们这些城里来的老哥，把凡是像样点的牲口全买了个精光，剩下的只好我们自个儿吃。’你们瞧，他这话正戳在我两只犄角当间，因为情形差不多就是这个样。老天爷在上，我要是把那样的老母牛肉运一大批给华盛顿市场（Washington Market）的斯蒂尔斯-平克汉姆商号（Steers and Pinkham），他们准会剥了我的皮，把它挂在我的牛肉旁边一起示众。”
+“可不是嘛，”他说，“乡下人吃的老母牛肉可真叫多，还净是又瘦又老的。上礼拜我到沙旺克山（Shawangunk Mountains）那一带收牛犊，在一家小客栈落脚。他们给我端来一块牛排，我拿刀往里切——起初还当是刀不快，可我这口后槽牙利不利索，自己心里有数。老天爷！那块牛排我就是从那时一直嚼到这会儿，也休想嚼动半分。我把店家叫来，对他说：‘喂，外乡的朋友，你要是再拿旧靴底子当牛排端给我，我就把你这店给抖搂出去。’——‘我对天起誓，’他说，‘这地界儿上，我能弄到的顶好的就是这个了。你们这些城里来的老哥，把凡是像样点的牲口全买了个精光，剩下的只好我们自个儿吃。’你们瞧，他这话正戳在我两只犄角当间，因为情形差不多就是这个样。老天爷在上，我要是把那样的老母牛肉运一大批给华盛顿市场的斯蒂尔斯-平克汉姆商号（Steers and Pinkham），他们准会剥了我的皮，把它挂在我的牛肉旁边一起示众。”
 
 “就算你说的全在理，”另一个人说，“乡下人要是少吃些猪肉，多吃些老母牛肉，日子还要好过得多。你们总知道那句老话，‘才出煎锅，又落火坑’吧？嗐，在我走过的一些地方，他们顶好是先出了煎锅再说，哪怕往后落到哪儿都成。”
 
@@ -1040,7 +1040,7 @@ Mousie at last began to show signs of fatigue; and learning that it would be sev
 
 饭前饭后，我都领着鲍勃西去了一趟盥洗室；他站在椅子上洗脸，逗得众人直乐。好在这小家伙结实得很，有人说他瞧着像要一头扎进脸盆里去，他也只回敬人家一阵笑。
 
-小耗子终于显出了倦意；听说风暴这般猛烈，还得有几个钟头才指望得靠岸，我便设法弄到一间客舱。不多时，鲍勃西已在上铺打起了鼾，我那多病的小女儿在下铺躺着，笑盈盈地跟妈妈轻声说话。温妮、默顿（Merton）和我四处游逛，尽力消磨时光。我们不时凑到船头的窗前张望，纳闷领航员在这样的暴风雪里怎么认得路。我承认自己心里发怵，生怕他认不得；觉得唯有等我这一小队人马平平安安上了岸，我才真正要感激不尽。好在管船的人都懂得自己的行当。
+小耗子终于显出了倦意；听说风暴这般猛烈，还得有几个钟头才指望得靠岸，我便设法弄到一间客舱。不多时，鲍勃西已在上铺打起了鼾，我那多病的小女儿在下铺躺着，笑盈盈地跟妈妈轻声说话。温妮、默顿和我四处游逛，尽力消磨时光。我们不时凑到船头的窗前张望，纳闷领航员在这样的暴风雪里怎么认得路。我承认自己心里发怵，生怕他认不得；觉得唯有等我这一小队人马平平安安上了岸，我才真正要感激不尽。好在管船的人都懂得自己的行当。
 
 ## XII A March Evening in Eden / XII 伊甸园的三月之夜
 
@@ -1052,9 +1052,9 @@ But there he was, looking in the light of the lanterns as grizzled as old Time h
 “Mr. Jones,” I exclaimed, “you are a neighbor to be proud of already. Why didn’t you go home and leave us to our fate?”
 
 ===Chinese===
-我们总算在梅兹维尔码头（Maizeville Landing）靠稳了岸，只是比平常到站的时辰晚了许久。我心里着实焦急，很想知道约翰·琼斯（John Jones）究竟来没来接我们；还是说他认定我们不会在这样的暴风雪里动身，等得没了耐心，早已回家去了，撂下我们自己去寻个力所能及的落脚处。
+我们总算在梅兹维尔码头靠稳了岸，只是比平常到站的时辰晚了许久。我心里着实焦急，很想知道约翰·琼斯究竟来没来接我们；还是说他认定我们不会在这样的暴风雪里动身，等得没了耐心，早已回家去了，撂下我们自己去寻个力所能及的落脚处。
 
-可他就在那儿——灯笼的光影里，他须眉上挂满雪花，灰白苍老，活像光阴老人本人。我和他冒着扑面的风雪，急急忙忙把三个小的孩子抱上岸，安置在货栈的一个角落里，默顿（Merton）跟着母亲随后也下了船。
+可他就在那儿——灯笼的光影里，他须眉上挂满雪花，灰白苍老，活像光阴老人本人。我和他冒着扑面的风雪，急急忙忙把三个小的孩子抱上岸，安置在货栈的一个角落里，默顿跟着母亲随后也下了船。
 
 “琼斯先生，”我叫道，“有这样一位邻居，已经值得骄傲了。您怎么不回家去，任凭我们听天由命呢？”
 
@@ -1070,7 +1070,7 @@ But there he was, looking in the light of the lanterns as grizzled as old Time h
 
 “这倒不用担心。我们如今是义无反顾了——等于应征入伍，誓要打完这场仗。你看我们该怎么办？”
 
-“这个，说实话我也说不好。不管怎样，先办一件事——得让达勒姆太太（Mrs. Durham）和孩子们进暖和的候车室待着，然后再照应你们的行李。”
+“这个，说实话我也说不好。不管怎样，先办一件事——得让达勒姆太太和孩子们进暖和的候车室待着，然后再照应你们的行李。”
 
 ===Original===
 The room was already crowded, but we squeezed them in, white from scarcely more than a moment’s exposure to the storm. Then we took hold and gave the deckhands a lift with my baggage, Merton showing much manly spirit in his readiness to face the weather and the work. My effects were soon piled up by themselves, and then we held a council.
@@ -1114,7 +1114,7 @@ How my heart jumped at her use of the word “home” in regard to a place that 
 ===Chinese===
 我把眼下的情形和琼斯先生的话一说，她就嚷了起来：“哦，咱们回家吧。”
 
-听她把那个她从未见过的地方叫作“家”，我的心猛地一跳。“可是，温妮弗蕾德（Winifred），”我提醒她，“你可想清楚了，今夜的天有多坏？让小耗子（Mousie）冒这个险，妥当吗？”
+听她把那个她从未见过的地方叫作“家”，我的心猛地一跳。“可是，温妮弗蕾德，”我提醒她，“你可想清楚了，今夜的天有多坏？让小耗子冒这个险，妥当吗？”
 
 “只要不迎着风雪，天其实不算太冷，”她答道，“琼斯先生也说了，咱们用不着挨冻。我看好歹比去那家小旅馆冒的险小，那儿的上房早叫人占下了。既然能做到，去一个咱们觉得是自个儿家的地方，可就好得多了！”
 
@@ -1144,7 +1144,7 @@ I must have been nodding and swaying around rather loosely, when I felt myself g
 
 我多半是迷迷糊糊打着盹儿，身子松松垮垮地东倒西歪，忽觉一个倒栽葱栽进了雪里。我爬起身来，只听妻子和孩子们连声惊叫，约翰·琼斯正朝他的马吆喝：“驾！”一面挥鞭猛抽。我的脸上糊满了雪，什么也看不清，只望见一团黑影，分明正被猛力地从沟里往外拖；等车上了平路，琼斯先生才吆喝一声：“吁——！”
 
-“罗伯特（Robert），你伤着没有？”妻子喊道。
+“罗伯特，你伤着没有？”妻子喊道。
 
 ===Original===
 “No, are you?”
@@ -1250,9 +1250,9 @@ The wind roared and shrieked around us, and it was growing colder. With a chill 
 
 “孩子们，冷不冷？”我问。
 
-“冷，我都冻僵了，”温妮（Winnie）抽抽搭搭地说。“乡下我一点儿也不喜欢。”
+“冷，我都冻僵了，”温妮抽抽搭搭地说。“乡下我一点儿也不喜欢。”
 
-“这可真不是我们朝思暮想的那个伊甸园（Eden），”我不无苦涩地想。随即我高声喊：“还有多远，琼斯先生？”
+“这可真不是我们朝思暮想的那个伊甸园，”我不无苦涩地想。随即我高声喊：“还有多远，琼斯先生？”
 
 ===Original===
 The howling of the wind was my only answer. I shouted again. The increasing violence of the tempest was the only response.
@@ -1280,7 +1280,7 @@ The howling of the wind was my only answer. I shouted again. The increasing viol
 Moments passed which seemed like ages, and I scarcely knew what to do. The absence of all signs of Mr. Jones filled me with a nameless and unspeakable dread. Could anything have happened to him? Could he have lost his way and fallen into some hole or over some steep bank? If I drove on, we might tumble after him and perish, maimed and frozen, in the wreck of the wagon. One imagines all sorts of horrible things when alone and helpless at night.
 
 ===Chinese===
-“琼斯先生到底出什么事了？”妻子问，话音里几乎透着悲声；温妮和鲍勃西（Bobsey）更是放声大哭起来。
+“琼斯先生到底出什么事了？”妻子问，话音里几乎透着悲声；温妮和鲍勃西更是放声大哭起来。
 
 “哎，亲爱的，”我竭力把话说得宽心些，“就算他离咱们很近，咱们也一样看不见他、听不见他。”
 
@@ -1314,7 +1314,7 @@ A great guffaw of laughter mingled with the howl of the storm, and my neighbor's
 ===Chinese===
 自有诗人以来，历代诗人写光的一切诗句，也道不尽我望见左边那点微光渐渐挨近时心里的欢喜。它出现之前，暴风雨叫我胆战心惊，湿衣裹身，冻得浑身发麻，种种可怕的忧惧和揣测轮番折磨着我；此刻我却喊道：“打起精神；瞧，灯来了。”
 
-接着，我满心欢喜，用那路人人见了琼斯先生（Mr. Jones）都要招呼一句的话高声喊道：“*你好*哇，**约翰**？”
+接着，我满心欢喜，用那路人人见了琼斯先生都要招呼一句的话高声喊道：“*你好*哇，**约翰**？”
 
 一阵呵呵的大笑混进风暴的呼啸里，接着黑暗深处传来我这位邻居的声音：“好极了——像个士兵似的，胆气一直没垮。”
 
@@ -1336,7 +1336,7 @@ A great hope sprung up in my heart, and I hushed Winnie's and Bobsey's crying by
 
 “让我提着灯笼瞅一瞅，马上就什么都告诉你。”他提着灯像一星磷火似的，前前后后晃动了一会儿。“好，往左急转，跟着灯光走。”
 
-我心里腾起一股大大的希望，一面哄住温妮（Winnie）和鲍勃西（Bobsey）的哭声，一面说：“听着，好消息马上就来了。”
+我心里腾起一股大大的希望，一面哄住温妮和鲍勃西的哭声，一面说：“听着，好消息马上就来了。”
 
 ===Original===
 Our wheels crunched through the deep snow for a few moments, and soon I saw a ruddy light shining from the window of a dwelling, and then Mr. Jones shouted, "Whoa! 'Light down, neighbors; you're at your own door."
@@ -1350,9 +1350,9 @@ Never did the word mean more to a half-frozen and badly frightened family. At fi
 ===Chinese===
 车轮在深雪里咯吱咯吱轧了一阵，不多时我便看见一座住宅的窗口透出红彤彤的灯光，琼斯先生随即吆喝道：“吁！下吧，街坊们；到你们自己家门口啦。”
 
-一片欢叫响成一片。默顿（Merton）急着下车，差点儿从我身上翻过去。门开了，涌出一股暖融融的光亮。啊，单是这光叫人提前尝到的那份安全与温暖的甜美滋味，就已经够醉人的了！
+一片欢叫响成一片。默顿急着下车，差点儿从我身上翻过去。门开了，涌出一股暖融融的光亮。啊，单是这光叫人提前尝到的那份安全与温暖的甜美滋味，就已经够醉人的了！
 
-我一把抱起小耗子（Mousie），在深及膝盖的雪里深一脚浅一脚地走过去，把她安放在一把大摇椅里。琼斯先生抱着温妮跟上来，默顿背着鲍勃西也进了屋。小家伙哭得正起劲，一时收不住，虽然眼泪很快就让笑声顶了回去。我又赶忙折回去，把妻子抱进屋，然后带着因百感交集而微微发颤的声音说：“欢迎回家，欢迎大伙儿。”
+我一把抱起小耗子，在深及膝盖的雪里深一脚浅一脚地走过去，把她安放在一把大摇椅里。琼斯先生抱着温妮跟上来，默顿背着鲍勃西也进了屋。小家伙哭得正起劲，一时收不住，虽然眼泪很快就让笑声顶了回去。我又赶忙折回去，把妻子抱进屋，然后带着因百感交集而微微发颤的声音说：“欢迎回家，欢迎大伙儿。”
 
 对一家冻得半僵、又受了大惊吓的人来说，这句话还从来没有这么受用过。起先，我们满脑子只有安全、温暖、舒服；可等裹着的衣物脱下来，妻子和孩子们缓过暖来，眼巴巴的好奇心便开始四处探查了。我把小耗子抱在膝上，搓着她的手，一答一应，尽情受用那一声声欢喜的惊叹。
 
@@ -1372,7 +1372,7 @@ His only response to our profuse thanks was another laugh, which the wind swept 
 
 “小琼斯是谁？”默顿问。
 
-“琼斯先生的儿子，一个跟你年纪相仿的男孩。他刚才在这儿等我们，还一直看着火。我们到的时候，他出来把马牵走了，所以你们没见着。他会是你的好玩伴。用他父亲自己的话说，‘照男孩子里头数，他还算不赖’；这话出自约翰·琼斯（John Jones）之口，就是说这孩子顶好。”
+“琼斯先生的儿子，一个跟你年纪相仿的男孩。他刚才在这儿等我们，还一直看着火。我们到的时候，他出来把马牵走了，所以你们没见着。他会是你的好玩伴。用他父亲自己的话说，‘照男孩子里头数，他还算不赖’；这话出自约翰·琼斯之口，就是说这孩子顶好。”
 
 ===Original===
 Oh, what a happy group we were, as we gathered around the great, open fire, on which I piled more wood!
@@ -1388,9 +1388,9 @@ Oh, what a happy group we were, as we gathered around the great, open fire, on w
 
 “想不想先去四下里看看？”我问妻子。
 
-“不，”她靠在摇椅背上答道：“先让我把这滋味品个够。哦，罗伯特（Robert），我浑身都是安歇、清静、舒适、有家的感觉，只想这么坐着不动，好好受用这一切。暴风雨的呼啸，只叫这地方越发像个避难的港湾；我宁可听它，也不愿再听达格茨（Daggett）一家在头顶上咚咚地走来走去，还有里克茨（Rickett）家的孩子们在楼下哭。哦，就这么一家人守着这间古雅的老屋子，多好？把灯拧暗些，罗伯特，好看火光在每样东西上跳动。多美啊？——简直像书里的一幅画。”
+“不，”她靠在摇椅背上答道：“先让我把这滋味品个够。哦，罗伯特，我浑身都是安歇、清静、舒适、有家的感觉，只想这么坐着不动，好好受用这一切。暴风雨的呼啸，只叫这地方越发像个避难的港湾；我宁可听它，也不愿再听达格茨一家在头顶上咚咚地走来走去，还有里克茨家的孩子们在楼下哭。哦，就这么一家人守着这间古雅的老屋子，多好？把灯拧暗些，罗伯特，好看火光在每样东西上跳动。多美啊？——简直像书里的一幅画。”
 
-“书里可没有这样的画，温妮弗蕾德（Winifred）——再没有哪个画家，能画出一幅在我眼里有这么大魅力的画来，”我应声道，胳膊肘支在壁炉台的一头，满眼怜爱地望着这一小群人。红彤彤的火光里，妻子的脸显得像个少女。小耗子凝望着炉火，那份心满意足无以言表，还宣称她“快活得都顾不上怕着凉了”。温妮和鲍勃西像小土耳其人似的盘腿坐在地板上，眼皮直往下耷拉。这趟又冷又长的车程把他们连精神头都磨光了，乱跑了一小阵之后，两人便渐渐瞌睡起来。默顿带着男孩的大胃口，眼馋地直瞟桌上那些吃食，吃食的主打是一只烤鸡。
+“书里可没有这样的画，温妮弗蕾德——再没有哪个画家，能画出一幅在我眼里有这么大魅力的画来，”我应声道，胳膊肘支在壁炉台的一头，满眼怜爱地望着这一小群人。红彤彤的火光里，妻子的脸显得像个少女。小耗子凝望着炉火，那份心满意足无以言表，还宣称她“快活得都顾不上怕着凉了”。温妮和鲍勃西像小土耳其人似的盘腿坐在地板上，眼皮直往下耷拉。这趟又冷又长的车程把他们连精神头都磨光了，乱跑了一小阵之后，两人便渐渐瞌睡起来。默顿带着男孩的大胃口，眼馋地直瞟桌上那些吃食，吃食的主打是一只烤鸡。
 
 ===Original===
 There seemed to be no occasion for haste. I wished to let the picture sink deep into my heart. At last my wife sprang up and said:—
@@ -1404,7 +1404,7 @@ I took the lamp and led the way—my wife, Mousie, and Merton following—first 
 ===Chinese===
 看来用不着着急。我巴不得把这幅画深深印进心里。末了，妻子终于一跃而起，说道：
 
-“我这儿多愁善感得也够久了。家务上你可派不上多少用场，罗伯特”——她俏皮地瞟了他一眼——“我得张罗去了，不然温妮和鲍勃西要在地板上睡着啦。我觉得自己能在这儿坐到天亮，可等孩子们上了床我就回来。来，带我看看我的家，至少也看个大概，好让我知道咱们睡在哪儿。”
+“我这儿多愁善感得也够久了。家务上你可派不上多少用场，罗伯特”——她俏皮地瞟了我一眼——“我得张罗去了，不然温妮和鲍勃西要在地板上睡着啦。我觉得自己能在这儿坐到天亮，可等孩子们上了床我就回来。来，带我看看我的家，至少也看个大概，好让我知道咱们睡在哪儿。”
 
 “今晚咱们还得再露营一回。琼斯太太把屋里剩下那张唯一的床铺好了，给你和小耗子睡。温妮和鲍勃西安置在长榻上；小家伙们，你们就穿着衣裳睡，跟士兵们在地上睡一个样。默顿和我就窝在炉前这几把椅子里打盹。明天夜里，咱们就都能舒舒服服的了。”
 
@@ -1494,7 +1494,7 @@ Soon the old house was quiet. The wind had utterly ceased. I opened the door a m
 I stole silently through the house. Here, too, all seemed in accord with nature. The life of a good old man had quietly ceased in this home; new, hopeful life was beginning. Evil is everywhere in the world, but it seemed to me that we had as safe a nook as could be found.
 
 ===Chinese===
-不多时，老房子里静了下来。风已经完全停了。我开门站了片刻，望着外面雪白而安宁的世界。星星从云隙里闪着清寒的光。舒内芒克山（Schunemunk Mountain）在西边地平线上横着一道暗影，东边的高地层层隆起，与云层交融成一片。大自然也像人生一样，有它躁动不安的脾气，有它的风暴与激情；可就在三月，也有恬静安宁的时刻。这景象，跟我前夜深夜向我们的城市街道投去告别一瞥时的那副模样，是多么不同啊！那里没有这般廓然开阔的雄浑轮廓，没有这般深沉的静谧与安宁，能抚慰人心，同时又令人心胸昂扬。即使在午夜，城市生活里也有一缕不安的烦躁——总有人睡不安稳，搅扰着别人的安眠。
+不多时，老房子里静了下来。风已经完全停了。我开门站了片刻，望着外面雪白而安宁的世界。星星从云隙里闪着清寒的光。舒内芒克山在西边地平线上横着一道暗影，东边的高地层层隆起，与云层交融成一片。大自然也像人生一样，有它躁动不安的脾气，有它的风暴与激情；可就在三月，也有恬静安宁的时刻。这景象，跟我前夜深夜向我们的城市街道投去告别一瞥时的那副模样，是多么不同啊！那里没有这般廓然开阔的雄浑轮廓，没有这般深沉的静谧与安宁，能抚慰人心，同时又令人心胸昂扬。即使在午夜，城市生活里也有一缕不安的烦躁——总有人睡不安稳，搅扰着别人的安眠。
 
 我蹑手蹑脚地轻轻穿过屋子。这里的一切，也都仿佛与自然相契。一位善良老人的生命已在这户人家安然终了；新的、有希望的生活正在开始。世上处处有罪恶，可在我看，我们已经安身在一处再稳妥不过的角落里了。
 
@@ -1512,11 +1512,11 @@ I remember little that followed until I was startled out of my chair by a loud k
 
 ===Chinese===
 
-此后的情形我记不大清了，直到一阵响亮的敲门声把我从椅子里惊起。阳光正涌进窗口，门外响着约翰·琼斯（John Jones）的嗓音。
+此后的情形我记不大清了，直到一阵响亮的敲门声把我从椅子里惊起。阳光正涌进窗口，门外响着约翰·琼斯的嗓音。
 
 “我看咱们全都睡过头了，”我一面放他进门，一面说。
 
-“哪儿的话。像昨天那样熬了一天，往后合的每一眼觉，都跟存进银行的钱一样金贵。不过要趁雪橇赶路，眼下正合适，再晚些今天就不行了。到晌午太阳就相当毒了，雪眼看要化成烂泥。现在正是赶紧把你们的行李家什运上来的机会。半个钟头我就能备好一架双马平板雪橇；你若点头，我再上邻居家雇一辆大雪橇，赶在晌午饭前，咱们就能把什么东西都弄到这儿。等一切安顿停当，哪怕往后路烂上一阵子，你也满不在乎了。嗐，你们*可*真受了一场罪。默顿（Merton）本来可以上我们家去住的。”
+“哪儿的话。像昨天那样熬了一天，往后合的每一眼觉，都跟存进银行的钱一样金贵。不过要趁雪橇赶路，眼下正合适，再晚些今天就不行了。到晌午太阳就相当毒了，雪眼看要化成烂泥。现在正是赶紧把你们的行李家什运上来的机会。半个钟头我就能备好一架双马平板雪橇；你若点头，我再上邻居家雇一辆大雪橇，赶在晌午饭前，咱们就能把什么东西都弄到这儿。等一切安顿停当，哪怕往后路烂上一阵子，你也满不在乎了。嗐，你们*可*真受了一场罪。默顿本来可以上我们家去住的。”
 
 “哦，我没事儿，”男孩说着从地板上爬起来，一边揉开眼睛，一边从僵酸的骨节里领教到：地毯终究不是褥垫。
 
@@ -1532,11 +1532,11 @@ I caught him, and said: “Do you see that chair? Well, we all have a busy day b
 
 ===Chinese===
 
-“琼斯先生（Mr. Jones），什么也比不上你这雷厉风行的章程更合我的心意；起步就遇上你这样一位有远见、又会打算的邻居，我是天底下最有福气的人。另外那一套车马，我知道你去准能讲个好价钱。今夜就寝之前，我要把一切账目结算清楚。至少在梅兹维尔（Maizeville），我打算就这样开个头。”
+“琼斯先生，什么也比不上你这雷厉风行的章程更合我的心意；起步就遇上你这样一位有远见、又会打算的邻居，我是天底下最有福气的人。另外那一套车马，我知道你去准能讲个好价钱。今夜就寝之前，我要把一切账目结算清楚。至少在梅兹维尔，我打算就这样开个头。”
 
-“嗳，慢着，慢着！”琼斯先生说，“要叫镇上人察觉你三月里兜里就揣着现钱，他们非把你团团围住不可。小琼斯（John junior）过几分钟就提着一壶咖啡、一罐牛奶过来，咱们说走就走。”
+“嗳，慢着，慢着！”琼斯先生说，“要叫镇上人察觉你三月里兜里就揣着现钱，他们非把你团团围住不可。小琼斯过几分钟就提着一壶咖啡、一罐牛奶过来，咱们说走就走。”
 
-头顶上响起一阵啪嗒啪嗒的小脚步声，转眼鲍勃西（Bobsey）便飞奔下楼，样样都新鲜，欢喜得半疯。他径直朝门口冲去，像要一头栽进雪地里。
+头顶上响起一阵啪嗒啪嗒的小脚步声，转眼鲍勃西便飞奔下楼，样样都新鲜，欢喜得半疯。他径直朝门口冲去，像要一头栽进雪地里。
 
 我一把逮住他，说：“看见那把椅子没有？好，咱们今天人人有一整天的忙。你可以帮不少忙，也可以玩一小会儿，可就是不能由着性子捣乱缠人，一丝一毫也不行。你要么服从命令，要么就被押起来，绑在椅子上。”
 
@@ -1594,7 +1594,7 @@ I saw that Merton was ill at ease, but I made a sign to his mother not to interf
 
 “这个嘛，”小琼斯照他一贯就事论事的口气说，“得看情形。就像你爸说的，有风险。”
 
-这一诱惑，一时实难抵挡。“哎呀！”默顿嚷道，“这样的好机会也许再也不会有了。雪眼看就要化，再下场得等到明年冬天。我把裤脚扎在靴子外头；回来以后，这一天剩下的工夫我全帮你干活。”
+这一诱惑，一时实难抵挡。“哎呀！”默顿嚷道，“这样的好机会也许再也不会有了。雪眼看就要化，再下雪得等到明年冬天。我把裤脚扎在靴子外头；回来以后，这一天剩下的工夫我全帮你干活。”
 
 “很好。”我平静地说。他随即飞快地吃起早饭来——早饭就是昨夜那顿午餐剩下的一大堆吃食——小琼斯则动身回家取枪去了。
 
@@ -1718,7 +1718,7 @@ John Jones soon proved that Junior came honestly by his passion for hunting. In 
 
 这时约翰·琼斯和我几乎同孩子们一样激动，那位跟在后面的邻居罗林斯先生也从雪橇里站起来观战。好戏转瞬就来。那兔子仿佛凭着一股本能，认定小琼斯更危险，竟几乎打默顿脚边的墙根破壁而出，其疾其猛，像一颗出膛的枪弹从他身旁掠过。头一跳的势头一尽，它便落进了天设的陷坑——雪又深又软，容不得它撒腿飞奔。
 
-约翰·琼斯随即证明，小琼斯这股打猎的痴劲确实是家传的。眨眼间，他已同儿子和默顿一道在灌木丛里深一脚浅一脚地扑腾。这样的追捕，我儿子占着便宜，他敏捷得像只猫。不过也追了一两分钟，他才赶上兔子，纵身把它扑住，随即站起身来，浑身雪白，活像个雪人，一手拎着那小东西的耳朵高举过头，欢声报捷。
+约翰·琼斯随即证明，小琼斯这股打猎的痴劲确实是家传的。眨眼间，他已同儿子和默顿一道在灌木丛里深一脚浅一脚地扑腾。这样的追捕，我儿子占着便宜，他敏捷得像只猫。不过一转眼的工夫，他便赶上了兔子，纵身把它扑住，随即站起身来，浑身雪白，活像个雪人，一手拎着那小东西的耳朵高举过头，欢声报捷。
 
 ===Original===
 
@@ -1734,7 +1734,7 @@ As we rode on, Merton was a picture of exultation, and Junior was on the sharp l
 
 “我想也八九不离十，”我的邻居咧嘴承认。“不瞒你说，我从前玩起这路闹腾来，也疯得够呛。咱们老是记不得，自己也当过孩子。”
 
-我们继续前行，默顿一副心花怒放的样子，小琼斯却又眼尖地瞭望起来。他父亲扭头冲他说：“喂，听着，见好就收。你再不肯放过那些脚印，我就蒙上你的眼。达勒姆太太（Mrs. Durham）等着她的家当，好开张过日子呢。给我走起来；”一记响鞭，把两个孩子余下的指望斩断殆尽。不过他们觉得这一趟没有白来，默顿还向小琼斯保证，这份功劳足有一半归他，因为只有他懂得怎样掌这场猎事的局。
+我们继续前行，默顿一副心花怒放的样子，小琼斯却又眼尖地瞭望起来。他父亲扭头冲他说：“喂，听着，见好就收。你再不肯放过那些脚印，我就蒙上你的眼。达勒姆太太等着她的家当，好开张过日子呢。给我走起来；”一记响鞭，把两个孩子余下的指望斩断殆尽。不过他们觉得这一趟没有白来，默顿还向小琼斯保证，这份功劳足有一半归他，因为只有他懂得怎样掌这场猎事的局。
 
 ## XV Our Sunny Kitchen / XV 我们阳光明媚的厨房
 
@@ -1748,13 +1748,13 @@ After we had carried in the things I interceded with Mr. Jones and then told the
 I had bought at Maizeville Landing such provisions, tools, etc., as I should need immediately. Therefore I did not worry because the fickle March sky was clouding up again with the promise of rain. A heavy downpour now with snow upon the ground would cause almost a flood, but I felt that we could shut the door and find the old house a very comfortable ark.
 
 ===Chinese===
-还没到码头，我就在四双胶靴上破费了一笔可观的数目，因为我知道，想把温妮（Winnie）和鲍勃西（Bobsey）关在屋里，纯属枉然。至于小耗子（Mousie），她就得安分些，等地面干爽暖和起来再说。
+还没到码头，我就在四双胶靴上破费了一笔可观的数目，因为我知道，想把温妮和鲍勃西关在屋里，纯属枉然。至于小耗子，她就得安分些，等地面干爽暖和起来再说。
 
 家什运回家、归置停当的经过，无须多费笔墨。我们十点刚过便回来了，只见温妮和鲍勃西把屋里可施展的本事都使尽了之后，得了许可，从前门口动起手来，拿着一把旧火铲和一块木板，一条通到井边的路差不多已经修成，两人一路往前走一路把雪堆起来，套鞋也就尽够顶事了。
 
-把东西搬进屋后，我替他们向琼斯先生（Mr. Jones）讨了个情，然后告诉两个男孩，准他们带上枪出去两三个钟头，但须答应这一天剩下的工夫里老老实实帮忙。
+把东西搬进屋后，我替他们向琼斯先生讨了个情，然后告诉两个男孩，准他们带上枪出去两三个钟头，但须答应这一天剩下的工夫里老老实实帮忙。
 
-眼下就要用的粮食、工具等物，我在梅兹维尔码头（Maizeville Landing）都置办齐了，因此三月的天气变得快、又阴上来像要落雨，我也不犯愁。这会儿地上积着雪，再来一场倾盆大雨，几乎要闹成水灾；可我心里想，只要把门一关，这座老房子便是一只顶舒服的方舟。
+眼下就要用的粮食、工具等物，我在梅兹维尔码头都置办齐了，因此三月的天气变得快、又阴上来像要落雨，我也不犯愁。这会儿地上积着雪，再来一场倾盆大雨，几乎要闹成水灾；可我心里想，只要把门一关，这座老房子便是一只顶舒服的方舟。
 
 ===Original===
 "A smart warm rain would be the best thing that could happen to yer," said Mr. Jones, as he helped me carry in furniture and put up beds; "it would take the snow off. Nat’rally you want to get out on the bare ground, for there’s allus a lot of clearin’ up to be done in the spring and old man Jamison was poorly last year and didn’t keep things up to the mark."
@@ -1768,7 +1768,7 @@ By this time everything had been brought in and either put in place or stowed ou
 "Now," I said, when we had finished, "carry out our agreement."
 
 ===Chinese===
-“下场又急又暖的雨，对你们可是再好不过的事，”琼斯先生帮着我往屋里搬家具、支床铺，嘴上说道，“雪一冲就没了。你自然巴不得早点儿上露地干活，开春总有收拾不完的一摊子，再说老贾米森（Jamison）去年身子不济，好多事情都没做到家。”
+“下场又急又暖的雨，对你们可是再好不过的事，”琼斯先生帮着我往屋里搬家具、支床铺，嘴上说道，“雪一冲就没了。你自然巴不得早点儿上露地干活，开春总有收拾不完的一摊子，再说老贾米森去年身子不济，好多事情都没做到家。”
 
 “不错，”我答道，“我巴望到屋外干活的劲头，就跟孩子们追兔子的劲头一样。我相信我会喜欢这活计，可问题不在这儿。我到乡下来，不像许多城里人那样，是为了消遣。我不怪他们；但愿我也有那份闲钱，种田只图好玩。我是来给妻子儿女谋生计的，恨不能马上动手。除了指教，我什么都不求你。我受的教养全是城里的，我那套务农的空论，说出来只怕你要发笑。不过跟你相处这半天，我已看得出你为人厚道、乐于邻里相帮，你要表示这份情，顶好的法子就是多给我些切实、地道、合乎常识的指点。可你不能摆架子，也不能对我性急。你精明归精明，城里的门道，我也能指给你几样。”
 
@@ -1792,7 +1792,7 @@ My wife was so absorbed in unpacking her china, kitchen utensils, and groceries 
 ===Chinese===
 琼斯先生朝我挤了挤眼，赶车去了。
 
-我们的约定是这么两条：第一，他和罗林斯先生（Mr. Rollins）——另一辆车的主人——工钱须在天黑前付清；第二，琼斯太太给我们备一顿饭，主菜得是一只锅派，用默顿（Merton）打来的那只兔子做，琼斯先生一点钟把东西一并送过来。
+我们的约定是这么两条：第一，他和罗林斯先生——另一辆车的主人——工钱须在天黑前付清；第二，琼斯太太给我们备一顿饭，主菜得是一只锅派，用默顿打来的那只兔子做，琼斯先生一点钟把东西一并送过来。
 
 我妻子一心开她的瓷器、厨具和杂货包裹，光阴溜走了也不觉得，到末了忽然失声叫道：“哎呀，都到开饭的时辰了！”
 
@@ -1818,7 +1818,7 @@ My wife was so absorbed in unpacking her china, kitchen utensils, and groceries 
 
 “爸爸有桩秘密——要给我们个意外，”小耗子嚷道；“我从他眼睛里看得出来。”
 
-“嗳，罗伯特（Robert），我知道你干的什么名堂。你请琼斯太太给我们备饭了。你可真够破费的，其实我自己随手弄点什么，也就将就过去了。”
+“嗳，罗伯特，我知道你干的什么名堂。你请琼斯太太给我们备饭了。你可真够破费的，其实我自己随手弄点什么，也就将就过去了。”
 
 “不；我精打细算得很呢，省下的是你的时间和气力，而省这两样，有时正是世上头一等的节省。小耗子说的倒更沾边儿。这顿饭是桩秘密，置办它的主要是自家人。”
 
@@ -1870,7 +1870,7 @@ Father and son soon appeared, well laden. Winnie and Bobsey came in ravenous fro
 The potpie was exulted over, and the secret of its existence explained. Even Junior laughed till the tears came as I described him, his father, and Merton, floundering through the deep snow after the rabbit, and we all congratulated Merton as the one who had provided our first country dinner.
 
 ===Chinese===
-这时小琼斯（Junior）和默顿回来了，一人拎着一只兔子。可我儿子一脸愁云，有点儿丧气地说：“我打枪瞄不准——回回都落空；都是我放了空枪之后，小琼斯才打中的。”
+这时小琼斯和默顿回来了，一人拎着一只兔子。可我儿子一脸愁云，有点儿丧气地说：“我打枪瞄不准——回回都落空；都是我放了空枪之后，小琼斯才打中的。”
 
 “嗐！”小琼斯嚷道；“默顿得跟大伙儿一样，学会又快又稳地瞄准。他就是太沉不住气。”
 
@@ -1890,7 +1890,7 @@ Before the meal was over, I said, seriously, “Now, boys, there must be no more
 “Well, hereafter you must look after hawks, and other enemies of poultry. Especially do I hope you will never fire at our useful songbirds. If boys throughout the country would band together to protect game when out of season, they would soon have fine sport in the autumn.”
 
 ===Chinese===
-饭还没吃完，我就郑重地说：“好了，孩子们，在我弄清狩猎法规之前，不许再去打猎了。法规理应遵守，打猎的人尤其该遵守。我想，在我们自己的地界上打兔子并不犯禁，特别是当它们眼看要成祸害的时候；今天早晨这场狩猎来得太突然，我没有想到法规的事，可这类法规是可能被人拿来给我们找麻烦的。其余那几只兔子，也是在这块地上打死的吧，小琼斯（Junior）？”
+饭还没吃完，我就郑重地说：“好了，孩子们，在我弄清狩猎法规之前，不许再去打猎了。法规理应遵守，打猎的人尤其该遵守。我想，在我们自己的地界上打兔子并不犯禁，特别是当它们眼看要成祸害的时候；今天早晨这场狩猎来得太突然，我没有想到法规的事，可这类法规是可能被人拿来给我们找麻烦的。其余那几只兔子，也是在这块地上打死的吧，小琼斯？”
 
 “是的，先生，就那两只，都是。”
 
@@ -1904,11 +1904,11 @@ A hearty supper, prepared in our own kitchen, made us feel that our home machine
 After breakfast the following morning, with Merton, Winnie, and Bobsey, I started out to see if any damage had been done. The sky was still clouded, but the rain had ceased. Our rubber boots served us well, for the earth was like an overfull sponge, while down every little incline and hollow a stream was murmuring.
 
 ===Chinese===
-下午，我们让温妮（Winnie）和鲍勃西（Bobsey）到雪地里去施展精力，四下八方地踩出一条条小径和巷道；南风正吹，雪化得很快。三点钟光景，雨下起来了；到天色黑透时，四面八方都是汩汩的水声。我们那炉噼啪作响的火，把屋里的温暖舒适映衬得十倍的怡人。
+下午，我们让温妮和鲍勃西到雪地里去施展精力，四下八方地踩出一条条小径和巷道；南风正吹，雪化得很快。三点钟光景，雨下起来了；到天色黑透时，四面八方都是汩汩的水声。我们那炉噼啪作响的火，把屋里的温暖舒适映衬得十倍的怡人。
 
 一顿在自己厨房里备下的丰盛晚饭，让我们觉得家里这套机器总算正经开动起来了，而且我们知道，它往后会越转越顺当。三月的风暴无常，果真名不虚传。风又呼啸起来，这回却满载着雨水，沉重的雨点一阵阵扑打着窗子。好在我们这座老屋子虽在狂风里微微摇晃，却保我们干燥平安。不多时，那风雨声竟成了催眠曲，伴我们度过了在家的第二夜。
 
-第二天早饭后，我带着默顿（Merton）、温妮和鲍勃西出门，去看有没有什么地方受了损坏。天上依旧阴云未散，好在雨已经停了。我们的胶靴帮了大忙，泥土活像一块吸饱了水的海绵，每一条小坡、每一处洼地，都有细流在低声潺湲。
+第二天早饭后，我带着默顿、温妮和鲍勃西出门，去看有没有什么地方受了损坏。天上依旧阴云未散，好在雨已经停了。我们的胶靴帮了大忙，泥土活像一块吸饱了水的海绵，每一条小坡、每一处洼地，都有细流在低声潺湲。
 
 ===Original===
 The old barn showed the need of a good many nails to be driven here and there, and a deal of mending. Then it would answer for cornstalks and other coarse fodder. The new barn had been fairly built, and the interior was dry. It still contained as much hay as would be needed for the keeping of a horse and cow until the new crop should be harvested.
@@ -1954,7 +1954,7 @@ This idea delighted Winnie, and pleased Merton almost as much as hunting rabbits
 “Oh, John Jones will put me in the way of getting them soon;” and we started out to our morning’s work. Mousie looked after us wistfully, but her mother soon found light tasks for her, and she too felt that she was helping. “Remember, Mousie,” I said, in parting, “that I have three helpers, and surely mamma needs one;” and she was content.
 
 ===Chinese===
-“温妮弗蕾德（Winifred），”我对妻子说，“能给温妮一小桶热水和一些旧布片吗？”
+“温妮弗蕾德，”我对妻子说，“能给温妮一小桶热水和一些旧布片吗？”
 
 “你们这又要搞什么名堂？”
 
@@ -1962,7 +1962,7 @@ This idea delighted Winnie, and pleased Merton almost as much as hunting rabbits
 
 “可是鸡从哪儿来呢？”妻子问着，把盆递给默顿，让他替妹妹拿着。
 
-“哦，约翰·琼斯（John Jones）很快就会指点我上哪儿弄去；”说完，我们便出门去做上午的活计。小耗子（Mousie）眼巴巴地望着我们走去，好在母亲很快给她找了些轻省活儿，她也觉得自己在帮着做事。“小耗子，记住，”我临走时说，“我有三个帮手，妈妈那儿准也缺一个；”她便心满意足了。
+“哦，约翰·琼斯很快就会指点我上哪儿弄去；”说完，我们便出门去做上午的活计。小耗子眼巴巴地望着我们走去，好在母亲很快给她找了些轻省活儿，她也觉得自己在帮着做事。“小耗子，记住，”我临走时说，“我有三个帮手，妈妈那儿准也缺一个；”她便心满意足了。
 
 ===Original===
 Merton at first was for pitching all the old cornstalks out into the yard, but I said: “That won’t do. We shall need a cow as well as chickens, and these stalks must be kept dry for her bedding. We’ll pile them up in the inner empty stall. You can help at that, Bobsey;” and we set to work.
@@ -1989,11 +1989,11 @@ By eleven o’clock we had all the basement cleaned except the one cow stall tha
 I smiled.
 
 ===Chinese===
-到十一点钟，整个地下室都已收拾干净，只剩那一格牛栏还没弄——栏里的褥草一直堆到天花板；温妮（Winnie）把窗户也都擦洗干净了。这时，约翰·琼斯（John Jones）那瘦长的身影堵住了门口，他大声嚷道：“喂，邻居，你们这是要干啥呀？”
+到十一点钟，整个地下室都已收拾干净，只剩那一格牛栏还没弄——栏里的褥草一直堆到天花板；温妮把窗户也都擦洗干净了。这时，约翰·琼斯那瘦长的身影堵住了门口，他大声嚷道：“喂，邻居，你们这是要干啥呀？”
 
 “你四下里瞧瞧，瞧明白了，再告诉我们上哪儿能弄到一大群鸡。”
 
-“嗐，真是的！你们把这儿拾掇得这样利索！不是连这泥地也要刷洗吧？嗯，嗯，这架势看着是正经要办起来了——养鸡再合适不过。怪的是贾米森老头（old man Jamison）先前怎么没在这儿养；原来他不喜欢家禽。对了，我想起来了，下礼拜初头有一场拍卖会（vandoo），告示上还印着有一批鸡要出手呢。”
+“嗐，真是的！你们把这儿拾掇得这样利索！不是连这泥地也要刷洗吧？嗯，嗯，这架势看着是正经要办起来了——养鸡再合适不过。怪的是贾米森老头先前怎么没在这儿养；原来他不喜欢家禽。对了，我想起来了，下礼拜初头有一场拍卖会（vandoo），告示上还印着有一批鸡要出手呢。”
 
 我微微一笑。
 
@@ -2009,7 +2009,7 @@ I smiled.
 ===Chinese===
 “噢，我不是说告示上印着鸡本身，是说上面登明有一批鸡要拍卖。只要是一批好鸡，我就替你把它们拍进手里。你一个城里人去出价，随便哪个托价的家伙都会跟你抬上去。它们值几个钱，我心里有数，到场的人也都知道我有数，谁也别想跟我耍把戏。”
 
-“那再合我的意不过了，琼斯先生（Mr. Jones）。‘把戏’鸡我可不想要。”
+“那再合我的意不过了，琼斯先生。‘把戏’鸡我可不想要。”
 
 “哈哈！我听出你这话里的俏皮劲儿了。菜窖（root cellar）你进去看过没有？”
 
@@ -2031,7 +2031,7 @@ I smiled.
 
 “我要了，”我一口应承。
 
-“这一照，胡萝卜简直让这儿像座金矿了，”默顿（Merton）嚷道。
+“这一照，胡萝卜简直让这儿像座金矿了，”默顿嚷道。
 
 ===Original===
 “Well, you’re wise,” resumed Mr. Jones. “You’ll have to get a cow and a horse, and here’s fodder for ’em handy. Perhaps I can pick ’em out for you, too, at the vandoo. You can go along, and if anything strikes your fancy I’ll bid on it.”
@@ -2085,7 +2085,7 @@ They were already shouting over the idea, but I said dubiously, “How about the
 
 听了这个主意，孩子们已经欢呼成一片；我却有些迟疑，问道：“接树液的桶上哪儿找呢？”
 
-“这个嘛，”琼斯先生说，“我也早想过了。我们有一批闲着不用的挤奶桶和盆子。小琼斯（Junior）懂这一行；眼下我们又不大忙，他可以来帮你，工钱就用糖抵。”
+“这个嘛，”琼斯先生说，“我也早想过了。我们有一批闲着不用的挤奶桶和盆子。小琼斯懂这一行；眼下我们又不大忙，他可以来帮你，工钱就用糖抵。”
 
 ===Original===
 The subject of poultry was forgotten; and the children scampered off to the house to tell of this new project.
@@ -2107,7 +2107,7 @@ I restrained the children until after dinner, which my wife hastened. By that ti
 I told her that she was wiser than the queen of Sheba and did not need to go to Solomon.
 
 ===Chinese===
-我按捺住孩子们，一直等到午饭过后——这顿午饭是妻子赶着张罗出来的。到那时，小琼斯（Junior）已经带着满满一小车的桶盆罐锅到了。
+我按捺住孩子们，一直等到午饭过后——这顿午饭是妻子赶着张罗出来的。到那时，小琼斯已经带着满满一小车的桶盆罐锅到了。
 
 “哎呀，我还指望你们下午帮我干活呢，”妻子方才这样说过；可一看见孩子们满脸的沮丧，她又添了一句：“嗯，我想这事也不急。咱们家里过得挺舒坦，往后总会有刮风下雨的日子，那时你们想出门也出不成。”
 
@@ -2123,9 +2123,9 @@ Away we went, down the lane, Junior and Merton in the shafts, playing horses. I 
 ===Chinese===
 马被牵进了谷仓——那又长又松软塌陷的车道，再加上我们必得穿过的草甸，非把它陷进泥里不可。于是大家决定，把轻便马车用手推下去。
 
-小琼斯带着一把钻子，好往树上钻孔。“去年那些树就是我钻的眼儿，老贾米森先生（Mr. Jamison）懒得费那个事，”这孩子说，“后来我又把一锅树汁搁在林子里熬；不过那活儿又慢又冻人。去年用的小木槽我都留着呢，就搁在其中一个桶里。我还捎来一口大铁锅，是我妈准我拿的。只要咱们把我这口和你们那口一齐烧上，很快就能熬出糖来。”
+小琼斯带着一把钻子，好往树上钻孔。“去年那些树就是我钻的眼儿，老贾米森先生懒得费那个事，”这孩子说，“后来我又把一锅树汁搁在林子里熬；不过那活儿又慢又冻人。去年用的小木槽我都留着呢，就搁在其中一个桶里。我还捎来一口大铁锅，是我妈准我拿的。只要咱们把我这口和你们那口一齐烧上，很快就能熬出糖来。”
 
-我们动身了，顺着车道往下走，小琼斯和默顿（Merton）套在车辕里扮马；有的地方我上前帮着推，有的地方我又拽住车往后带，温妮（Winnie）和鲍勃西（Bobsey）则在泥塘水洼之间挑着道儿走。积雪已经化得差不多了，只有北坡上还剩着一点。整整一上午，我们都听见穆德纳溪（Moodna Creek）深沉的轰鸣，本打算一吃过早饭就去看它；可给鸡张罗个窝这件事，对孩子们吸引力更大，对我也是更划算的时光投资。这会儿，从最后一道山坡顶上，我们望见一股大水奔腾而过，发出嘶哑汹涌的喧声。
+我们动身了，顺着车道往下走，小琼斯和默顿套在车辕里扮马；有的地方我上前帮着推，有的地方我又拽住车往后带，温妮和鲍勃西则在泥塘水洼之间挑着道儿走。积雪已经化得差不多了，只有北坡上还剩着一点。整整一上午，我们都听见穆德纳溪（Moodna Creek）深沉的轰鸣，本打算一吃过早饭就去看它；可给鸡张罗个窝这件事，对孩子们吸引力更大，对我也是更划算的时光投资。这会儿，从最后一道山坡顶上，我们望见一股大水奔腾而过，发出嘶哑汹涌的喧声。
 
 ===Original===
 “Winnie, Bobsey, if you go near the water without me you march straight home,” I cried.
@@ -2195,7 +2195,7 @@ Mrs. Jones had been over to see my wife, and they promised to become good friend
 
 “今儿夜里要结霜，明儿一早树汁准流得顶欢。”这是他临动身前撂下的鼓劲话。
 
-琼斯太太（Mrs. Jones）过来串过门，见过我妻子，两人许诺要做一对好朋友。我着手把屋里的东西拾掇得更像样，又搬进好大一堆柴火。不多时，默顿提着满满一桶出现了。一口锅挂上了炉边的吊架，可树汁还没架上火，人人就都得先尝一口——尝一尝大自然亲手蒸馏出来的原汁。大家很快都尝过了。连小耗子（Mousie）都说它“太水了”，温妮更是做了个鬼脸，嚷道：“我说默顿，我敢说你这些桶是从小溪里灌来的！”
+琼斯太太（Mrs. Jones）过来串过门，见过我妻子，两人许诺要做一对好朋友。我着手把屋里的东西拾掇得更像样，又搬进好大一堆柴火。不多时，默顿提着满满一桶出现了。一口锅挂上了炉边的吊架，可树汁还没架上火，人人就都得先尝一口——尝一尝大自然亲手蒸馏出来的原汁。大家很快都尝过了。连小耗子都说它“太水了”，温妮更是做了个鬼脸，嚷道：“我说默顿，我敢说你这些桶是从小溪里灌来的！”
 
 ===Original===
 “Patience, youngsters; sap, as well as some other things, is better for boiling down.”
@@ -2221,7 +2221,7 @@ I laughed, and then stood still in the middle of the floor, lost in thought.
 By the time it was dark, we had both the kettles boiling and bubbling over the fire, and fine music they made. With Junior for guest, we enjoyed our supper, which consisted principally of baked apples and milk.
 
 ===Chinese===
-“又发愣啦！你这回又琢磨出什么理论来了，罗伯特（Robert）？”
+“又发愣啦！你这回又琢磨出什么理论来了，罗伯特？”
 
 “我在琢磨，有些女人怎么凭着嘴尖舌辣，就把自己丈夫的心拴得牢牢的。这法子古怪，可看来挺管用。”
 
@@ -2241,7 +2241,7 @@ By the time it was dark, we had both the kettles boiling and bubbling over the f
 
 “可‘祸事’还是值得一说的，”妻子说，“不过我想，它迟早要来。”
 
-“我们决不会半路迎上去接它，温妮弗蕾德（Winifred）。”
+“我们决不会半路迎上去接它，温妮弗蕾德。”
 
 ===Original===
 When the meal was over, Junior went out on the porch and returned with a mysterious sack.
@@ -2297,7 +2297,7 @@ With an exclamation of terror, his own cry forming a faint echo, I sprang forwar
 
 我惊骇地叫出了声，他那声呼喊仿佛是我叫声的隐隐回音；我发疯似的纵身扑上前去，可是湍急的水流已经卷住他，把他冲走了。
 
-## XIX John Jones, Jun. / XIX 小约翰·琼斯
+## XIX John Jones, Jun. / XIX 小琼斯
 
 ===Original===
 My agonized shout as I saw Bobsey swept away by the swollen current of the Moodna Creek was no more prompt than his own shrill scream. It so happened, or else a kind Providence so ordered it, that Junior was further down the stream, tapping a maple that had been overlooked the previous day. He sprang to his feet, whirled around in the direction of the little boy’s cry, with the quickness of thought rushed to the bank and plunged in with a headlong leap like a Newfoundland dog. I paused, spellbound, to watch him, knowing that I was much too far away to be of aid, and that all now depended on the hardy country lad. He disappeared for a second beneath the tide, and then his swift strokes proved that he was a good swimmer. In a moment or two he caught up with Bobsey, for the current was too swift to permit the child to sink. Then, with a wisdom resulting from experience, he let the torrent carry him in a long slant toward the shore, for it would have been hopeless to try to stem the tide. Running as I never ran before, I followed, reached the bank where there was an eddy in the stream, sprang in up to my waist, seized them both as they approached and dragged them to solid ground. Merton and Winnie meanwhile stood near with white, scared faces.
@@ -2307,7 +2307,7 @@ Bobsey was conscious, although he had swallowed some water, and I was soon able 
 Instead of punishing him, which he evidently expected, I clasped him to my heart with a nervous force that almost made him cry out with pain.
 
 ===Chinese===
-眼看鲍勃西（Bobsey）被穆德纳溪（Moodna Creek）暴涨的水流卷走，我失声惨叫；这一声惨叫，并不比他自己那声尖利的呼救来得更快。也真是凑巧——要不然就是仁慈的上天有意如此安排——小琼斯（Junior）正在下游不远处，给前一天漏掉的一棵枫树钻眼取汁。他一跃而起，朝着小男孩喊声的方向霍地转过身来，快得如同思想一闪，便冲到了岸边，像一条纽芬兰犬（Newfoundland dog）似的纵身一个猛子扎进水里。我像被定住了似的立在原地望着他，心里明白自己相距太远，帮不上手，此刻一切都系在这个健壮的乡下少年身上了。他有一秒钟工夫没入水下，随即那双迅疾划动的手臂证明他水性极好。不过一两分钟，他便追上了鲍勃西——水流太急，孩子想沉也沉不下去。接着，凭着经验教给他的道理，他索性听凭激流带着自己，斜斜地朝岸边冲出长长的一道——要同水流硬顶，那是全然无望的。我一路飞奔，平生从没跑得那样快，赶到溪水现出回旋的岸边，一脚踏进水里，深及腰部，趁两人漂近时一把抓住，把他们拖上了坚实的地面。这工夫，默顿（Merton）和温妮（Winnie）就站在近旁，一个个脸色煞白，吓得不轻。
+眼看鲍勃西被穆德纳溪暴涨的水流卷走，我失声惨叫；这一声惨叫，并不比他自己那声尖利的呼救来得更快。也真是凑巧——要不然就是仁慈的上天有意如此安排——小琼斯正在下游不远处，给前一天漏掉的一棵枫树钻眼取汁。他一跃而起，朝着小男孩喊声的方向霍地转过身来，快得如同思想一闪，便冲到了岸边，像一条纽芬兰犬（Newfoundland dog）似的纵身一个猛子扎进水里。我像被定住了似的立在原地望着他，心里明白自己相距太远，帮不上手，此刻一切都系在这个健壮的乡下少年身上了。他有一秒钟工夫没入水下，随即那双迅疾划动的手臂证明他水性极好。不过一两分钟，他便追上了鲍勃西——水流太急，孩子想沉也沉不下去。接着，凭着经验教给他的道理，他索性听凭激流带着自己，斜斜地朝岸边冲出长长的一道——要同水流硬顶，那是全然无望的。我一路飞奔，平生从没跑得那样快，赶到溪水现出回旋的岸边，一脚踏进水里，深及腰部，趁两人漂近时一把抓住，把他们拖上了坚实的地面。这工夫，默顿和温妮就站在近旁，一个个脸色煞白，吓得不轻。
 
 鲍勃西神志还清醒，虽呛了几口水；我很快便让他缓了过来，他能自己站住脚了，哭道：“我——我——我以——以后再——再也不敢了。”
 
@@ -2325,7 +2325,7 @@ Mrs. Jones came over, and we made her rubicund face beam and grow more round, if
 
 我抱着鲍勃西回家；他母亲问长问短，连声感恩称谢，给小家伙脱掉湿衣，用绒布裹起来，放上床去，不多时他便安安稳稳地睡熟了，仿佛什么都不曾发生过。
 
-琼斯太太（Mrs. Jones）也过来了；我们大家夸她的儿子，夸得她那张红扑扑的脸乐开了花，那脸盘看去仿佛也更圆了几分。我随她一道回去，因为我觉得自己要把小琼斯谢了又谢才好。可他一见我来，便从后门溜走了。真的，这个又勇敢又怕臊的孩子，一连好几天见了我们都躲躲闪闪。末了我妻子总算逮住了他，用做母亲的人惯有的那种口吻同他谈，他却把整件事满不在乎地轻轻撇开了。
+琼斯太太也过来了；我们大家夸她的儿子，夸得她那张红扑扑的脸乐开了花，那脸盘看去仿佛也更圆了几分。我随她一道回去，因为我觉得自己要把小琼斯谢了又谢才好。可他一见我来，便从后门溜走了。真的，这个又勇敢又怕臊的孩子，一连好几天见了我们都躲躲闪闪。末了我妻子总算逮住了他，用做母亲的人惯有的那种口吻同他谈，他却把整件事满不在乎地轻轻撇开了。
 
 ===Original===
 “I’ve swum in that crick so often that it was nothin’ to me. I only had to keep cool, and that was easy enough in snow water, and the swift current would keep us both up. I wish you wouldn’t say anything more about it. It kinder makes me feel—I don’t know how—all over, you know.”
@@ -2367,7 +2367,7 @@ Mousie sometimes aided her mother, and again watched us from the window with gre
 
 就这样，在教给他们克制这一课的同时，也给了他们一份对奇景的盼望。开头好一阵子，他们还觉得这活儿新鲜有趣，过后就想去做点别的了。我说：“不行，不行；你们如今是园丁了，我是总园丁。你们俩都得帮我干到开饭。那以后你们可以做别的，愿意玩也随你们；可是每天，连鲍勃西在内，都得干点踏实的活儿，来挣他那份饭。我告诉你们，我们到乡下来可不是来野餐的。人人都得尽力，帮着把这个家维持下去；”于是我便心安理得地让我这支小小的队伍一直忙个不停——活儿原是轻省的，只是渐渐变得单调了。
 
-小耗子（Mousie）有时帮母亲做事，有时又凭着窗户，兴致十足地望我们干活。我在独轮车上架了个架子，远处捡拢的垃圾就用它推运；等到妻子圆润的嗓音喊出“来吃饭吧”——在三月的寒风里劳作了大半天之后，这嗓音、这呼唤是多么甜美！——我们那堆枯枝已经比我的头顶还高出一大截，那地方也开始显出整洁的模样了。
+小耗子有时帮母亲做事，有时又凭着窗户，兴致十足地望我们干活。我在独轮车上架了个架子，远处捡拢的垃圾就用它推运；等到妻子圆润的嗓音喊出“来吃饭吧”——在三月的寒风里劳作了大半天之后，这嗓音、这呼唤是多么甜美！——我们那堆枯枝已经比我的头顶还高出一大截，那地方也开始显出整洁的模样了。
 
 ===Original===
 Such appetites, such red cheeks and rosy noses as the outdoor workers brought to that plain meal! Mousie was much pleased with the promise that the bonfire should not be lighted until some still, mild day when she could go out and stand with me beside it.
@@ -2391,9 +2391,9 @@ It must be remembered that I had spent all my leisure during the winter in readi
 By the middle of the afternoon Mr. Jones appeared, and I was glad to see him, for there were some kinds of work about which I wanted his advice. At one end of the garden were several rows of blackcap raspberry bushes, which had grown into an awful snarl. The old canes that had borne fruit the previous season were still standing, ragged and unsightly; the new stalks that would bear the coming season sprawled in every direction; and I had found that many tips of the branches had grown fast in the ground. I took my neighbor to see this briery wilderness, and asked his advice.
 
 ===Chinese===
-要说明的是，整个冬天，我一有闲暇便用来读书，研究我们乡下生计这个难题。因此我知道，三月是修剪果树的最好月份，对这门活计该怎么做，心里也已有相当准确的底稿。老贾米森先生（Mr. Jamison）直到去世前两三年，都一直把这件事料理得十分周到，所以留给我做的，无非是锯掉近来枯死的枝子，剔去粗枝上无用的萌条。离开城里之前，我已备齐了自己盘算必定用得着的工具；又在棚子底下找到一架梯子，便劲头十足地朝果树动起手来。风已经差不多停息，我知道，在这个多风的月份里，每一个无风的日子都必须充分利用。温妮（Winnie）和鲍勃西（Bobsey）先在一旁疯玩了一阵，随后断定，把我剪下的枝条捡拢来堆成一堆，同别的玩耍一样有趣，于是我又有了帮手。
+要说明的是，整个冬天，我一有闲暇便用来读书，研究我们乡下生计这个难题。因此我知道，三月是修剪果树的最好月份，对这门活计该怎么做，心里也已有相当准确的底稿。老贾米森先生直到去世前两三年，都一直把这件事料理得十分周到，所以留给我做的，无非是锯掉近来枯死的枝子，剔去粗枝上无用的萌条。离开城里之前，我已备齐了自己盘算必定用得着的工具；又在棚子底下找到一架梯子，便劲头十足地朝果树动起手来。风已经差不多停息，我知道，在这个多风的月份里，每一个无风的日子都必须充分利用。温妮和鲍勃西先在一旁疯玩了一阵，随后断定，把我剪下的枝条捡拢来堆成一堆，同别的玩耍一样有趣，于是我又有了帮手。
 
-到午后过半时分，琼斯先生（Mr. Jones）来了，我见他很高兴，因为有几种活计正想向他讨教。园子一头长着几行黑帽树莓（blackcap raspberry），已经纠缠成一大团乱麻。上一季结过果的老枝还立在那儿，蓬乱不雅观；要应接下来一季的新枝则四下里横生蔓长；我还发现许多枝梢已经在土里扎牢了根。我领着这位邻人去看这一片荆棘丛生的荒地，向他讨主意。
+到午后过半时分，琼斯先生来了，我见他很高兴，因为有几种活计正想向他讨教。园子一头长着几行黑帽树莓（blackcap raspberry），已经纠缠成一大团乱麻。上一季结过果的老枝还立在那儿，蓬乱不雅观；要应接下来一季的新枝则四下里横生蔓长；我还发现许多枝梢已经在土里扎牢了根。我领着这位邻人去看这一片荆棘丛生的荒地，向他讨主意。
 
 ===Original===
 “Have you got a pair of pruning nippers?” he asked.
@@ -2405,7 +2405,7 @@ Taking the nippers, Mr. Jones snipped off from one third to one half the length 
 ===Chinese===
 “你有一副修枝剪吗？”他问。
 
-进屋去取剪子之前，我先吹了一声尖利的哨子召唤默顿（Merton），因为琼斯先生要说的话，我也想让他一字不落地听到。我随身带着一只小金属哨：吹一声是叫默顿，两声是叫温妮，三声是叫鲍勃西；他们听见召唤，就得撒开腿尽快赶来。
+进屋去取剪子之前，我先吹了一声尖利的哨子召唤默顿，因为琼斯先生要说的话，我也想让他一字不落地听到。我随身带着一只小金属哨：吹一声是叫默顿，两声是叫温妮，三声是叫鲍勃西；他们听见召唤，就得撒开腿尽快赶来。
 
 琼斯先生接过修枝剪，从一丛树上把枝条剪短三分之一到二分之一，又把枯死的老枝剔除掉。
 
@@ -2477,7 +2477,7 @@ Having reached the patch, we found almost as bad a tangle as in the blackcap pat
 
 “那么这些枝子该怎么修剪？”我问。
 
-“这个要看情形。你要果子出得早，就由它们照现在的样子长着；你要莓子结得大，就把枝子剪掉三分之一。我想想。这儿有五行高地耐寒（Highland Hardy）；味道差劲得很；可是成熟得那么早，倒常常最来钱。让它们保留整根的枝条，你要是能从谷仓场院刮拢些细粪肥，好好铺上一层作追肥，莓子就能长得大些。其余那几行卡思伯特（Cuthbert）、雷兰斯（Reliance）和特纳（Turner），把枝条剪去三分之一，结的果子会比多留枝干多得多。剪短了莓子就大，这样价钱兴许就跟早熟的卖得一样好了。”
+“这个要看情形。你要果子出得早，就由它们照现在的样子长着；你要莓子结得大，就把枝子剪掉三分之一。我想想。这儿有五行海兰哈迪（Highland Hardy）；味道差劲得很；可是成熟得那么早，倒常常最来钱。让它们保留整根的枝条，你要是能从谷仓场院刮拢些细粪肥，好好铺上一层作追肥，莓子就能长得大些。其余那几行卡思伯特（Cuthbert）、雷兰斯（Reliance）和特纳（Turner），把枝条剪去三分之一，结的果子会比多留枝干多得多。剪短了莓子就大，这样价钱兴许就跟早熟的卖得一样好了。”
 
 ===Original===
 “Well, Merton, this all accords with what I’ve read, only Mr. Jones makes it much clearer. I think we know how to go to work now, and surely there’s plenty to do.”
@@ -2533,9 +2533,9 @@ The solemnity with which Winnie and Bobsey promised to obey orders gave some hop
 The farmhouse in question was about two miles away. By the time we arrived, all sorts of vehicles were converging to it on the muddy roads, for the weather had become mild again. Stylish-looking people drove up in top buggies, and there were many heavy, springless wagons driven by rusty-looking countrymen, whose trousers were thrust into the top of their cowhide boots. I strolled through the house before the sale began, thinking that I might find something there which would please Mousie and my wife. The rooms were already half filled with the housewives from the vicinity; red-faced Irish women, who stalked about and examined everything with great freedom; placid, peach-cheeked dames in Quaker bonnets, who softly cooed together, and took every chance they could to say pleasant words to the flurried, nervous family that was being thrust out into the world, as it were, while still at their own hearth.
 
 ===Chinese===
-第二天早晨八点钟光景，琼斯先生（Mr. Jones）赶着一辆装了弹簧的长身农用马车来了，车上只安着一个座位；小琼斯（Junior）却已在车斗里垫了半车稻草，还对默顿（Merton）说：“我琢磨着，兴许你们爷儿几个都能去，铺着稻草坐车，该挺乐呵的。”
+第二天早晨八点钟光景，琼斯先生赶着一辆装了弹簧的长身农用马车来了，车上只安着一个座位；小琼斯却已在车斗里垫了半车稻草，还对默顿说：“我琢磨着，兴许你们爷儿几个都能去，铺着稻草坐车，该挺乐呵的。”
 
-温妮（Winnie）和鲍勃西（Bobsey）保证听话时那副一本正经的架势，倒叫人有几分指望他们真能做到；于是我把他们俩扔进稻草里，我们一行人欢欢喜喜地上路了，留下小耗子（Mousie）守在家里——好在她还盼着能从拍卖会上得点什么回来，心里也就得了安慰。
+温妮和鲍勃西保证听话时那副一本正经的架势，倒叫人有几分指望他们真能做到；于是我把他们俩扔进稻草里，我们一行人欢欢喜喜地上路了，留下小耗子守在家里——好在她还盼着能从拍卖会上得点什么回来，心里也就得了安慰。
 
 “开春嘛，总免不了些变动、散伙的事儿，”琼斯先生赶着车说；“这一家子要上西部去了。屋里屋外，样样都要卖掉。”
 
@@ -2651,7 +2651,7 @@ This plan was carried out, and it worked pretty well, although it was evident th
 ===Chinese===
 我接过他的位子坐下，发觉花斑儿（Brindle）朝我翻起一个凶巴巴的眼色。无疑，我手法笨拙，也把它弄疼了一点；冷不防眨眼之间，奶桶飞上了半空，我四仰八叉摔在地上，花斑儿哞哞叫着满院子乱转，尾巴甩个不停，小琼斯和默顿在旁边笑得直打滚。我爬起来，满肚子的和气荡然无存，粗声粗气地对两个男孩喝道：“别胡闹了。”
 
-可能们实在憋不住，到头来我只得自己也跟着大笑一场。
+可他们实在憋不住，到头来我只得自己也跟着大笑一场。
 
 “唉，它凶得要命，”小琼斯说。“我给你出个主意。这会儿先让它带着小牛犊，明儿一早，我们把它赶下谷仓地下室的一格牛栏里，把头拴牢。那样挤奶就没有风险了。等小牛犊一离手，它还会温驯得多。”
 
@@ -2665,7 +2665,7 @@ Spring was coming on apace, and we all made the most of every pleasant hour. The
 “Some day,” I said, “you shall have a carriage and a gay young horse.” When we sat down to supper, I was glad to see that a little color was dawning in Mousie’s face.
 
 ===Chinese===
-春光一日紧似一日，我们都恨不得把每一个晴好的钟点都用在实处。拍卖后的第二天果然是个好天；我把家里交给温妮（Winnie）和默顿（Merton）照看，自己带着妻子，还有鲍勃西（Bobsey）和裹得严严实实的小耗子（Mousie），去拜访那位深谙科学的葡萄种植行家，顺道办了点采买。同时我们只当这是一趟兜风散心的快游；看到久困室内的母女俩玩得那样畅快，我心里也着实受用。琼斯先生（Mr. Jones）说得不错。看看人家干得地道的活计，再向一位实干家问上几句，半个钟头里，我对葡萄修剪所得的明白透彻的心得，比从书本上所能得来的不知强多少。我们发现，老枣红马在泥泞路上不紧不慢地颠着小跑，步子已是所能指望的最好的了；我因此断定，这马性子足够安稳，等妻子学会了赶车、添了几分胆量，尽可以放心交给她来赶。回家路上缰绳便由她握着；进了自家院子，我还教了她几手转弯、倒车之类的功夫。
+春光一日紧似一日，我们都恨不得把每一个晴好的钟点都用在实处。拍卖后的第二天果然是个好天；我把家里交给温妮和默顿照看，自己带着妻子，还有鲍勃西和裹得严严实实的小耗子，去拜访那位深谙科学的葡萄种植行家，顺道办了点采买。同时我们只当这是一趟兜风散心的快游；看到久困室内的母女俩玩得那样畅快，我心里也着实受用。琼斯先生说得不错。看看人家干得地道的活计，再向一位实干家问上几句，半个钟头里，我对葡萄修剪所得的明白透彻的心得，比从书本上所能得来的不知强多少。我们发现，老枣红马在泥泞路上不紧不慢地颠着小跑，步子已是所能指望的最好的了；我因此断定，这马性子足够安稳，等妻子学会了赶车、添了几分胆量，尽可以放心交给她来赶。回家路上缰绳便由她握着；进了自家院子，我还教了她几手转弯、倒车之类的功夫。
 
 “总有一天，”我说，“你要有一辆自己的马车，一匹欢蹦乱跳的年轻马。”坐下来吃晚饭时，我高兴地看到，小耗子的脸上已经隐隐透出些许血色。
 
@@ -2743,11 +2743,11 @@ In a few moments they had stuck the fifteen feet of shallow trench, or drill, fu
 ===Chinese===
 “好，多谢。那我就先种点小萝卜、豌豆和菜豆。”
 
-“菜豆还不到时候，达勒姆先生（Mr. Durham）。月底再下种，到那时也务必要种得极浅。”
+“菜豆还不到时候，达勒姆先生。月底再下种，到那时也务必要种得极浅。”
 
 “没多少经验可依傍，人就是这样丢三落四！这下我想起来了，书上说过，在这个纬度，菜豆要到五月一日前后方能下种。”
 
-“利马豆更得挨到五月十号，”琼斯先生补了一句。“这儿倒可以点上几行早熟甜菜，虽说这地对它们来说嫌松了些。你那正经的大田一茬，尽可以另找地方。好了，几时备好，知会我一声。今儿早上，我跟小琼斯（Junior）也都在赶着活计往前奔呢；”说罢他迈开大步走了，嘴里吹着一支赞美诗的调子，节拍还相当轻快。
+“利马豆更得挨到五月十号，”琼斯先生补了一句。“这儿倒可以点上几行早熟甜菜，虽说这地对它们来说嫌松了些。你那正经的大田一茬，尽可以另找地方。好了，几时备好，知会我一声。今儿早上，我跟小琼斯也都在赶着活计往前奔呢；”说罢他迈开大步走了，嘴里吹着一支赞美诗的调子，节拍还相当轻快。
 
 ===Original===
 I said: “Youngsters, I think I’ll get my garden book and be sure I’m right about sowing the radish and beet seed and the peas. Mr. Jones has rather shaken my confidence.”
@@ -2771,7 +2771,7 @@ All the children helped to plant the peas, which we placed carefully and evenly,
 The children stampeded for the house, Winnie crying: “Hurry up, mamma, for right after dinner papa will set the great brush pile on fire, and we’re going to dance round it like Indians. You must come out, too.”
 
 ===Chinese===
-孩子们全都动手帮着种豌豆。我们把豆粒仔仔细细、匀匀整整地放进沟里，一粒挨一粒，相距一英寸，覆上两英寸厚的土，行与行相隔两英尺。我早已打定主意，以「麦克莱恩小宝石」（McLean’s Little Gem）为主，因为这品种无须木桩或枝条撑扶。活计眼看要收尾，我偶然朝屋子那边一望，只见妻子立在门口，活脱脱一幅镶了框的画。
+孩子们全都动手帮着种豌豆。我们把豆粒仔仔细细、匀匀整整地放进沟里，一粒挨一粒，相距一英寸，覆上两英寸厚的土，行与行相隔两英尺。我早已打定主意，以“麦克莱恩小宝石”（McLean’s Little Gem）为主，因为这品种无须木桩或枝条撑扶。活计眼看要收尾，我偶然朝屋子那边一望，只见妻子立在门口，活脱脱一幅镶了框的画。
 
 “吃饭啦，”她唤道。那声音在我听来，同在她头顶樱桃树上啼唱的知更鸟一般甜美。
 
@@ -2801,7 +2801,7 @@ I was growing abstracted, when my wife remarked, “Robert, will you deign to co
 
 凡靠自己的双手直接从大自然取得食物、摆上自家饭桌的人，都该有一股劲头，把一切做到最好。许多农家的饭食粗劣单调，那是脑筋迟钝、墨守成规的结果。只要我们照着这条真理行事——丰富而有益健康的饮食能养血健脑，进而塑造品格——就会有更硬朗的男子、更贤淑的女子成长起来。
 
-我正想得出神，妻子开了口：“罗伯特（Robert），可否请你屈尊从遥远的思绪里回来，吃点米饭布丁？”
+我正想得出神，妻子开了口：“罗伯特，可否请你屈尊从遥远的思绪里回来，吃点米饭布丁？”
 
 ===Original===
 “You may all fare the better for my thoughts,” I replied.
@@ -2813,9 +2813,9 @@ Very soon we were all at the brush pile, which towered above our heads, and I sa
 ===Chinese===
 “我的这些念头，说不定倒叫大家有口福呢，”我回答。
 
-可孩子们早就在以火车飞驰的速度狼吞虎咽地对付布丁了，我看得出，光想不干的时刻已经过去，该动起来了。温妮（Winnie）和鲍勃西（Bobsey）巴不得我立刻点火，我却说：“不行，得等妈妈和小耗子（Mousie）准备好出来才行。你们俩留下，帮着把桌子收拾干净。等一切就绪，这把火就由你们俩来点。”
+可孩子们早就在以火车飞驰的速度狼吞虎咽地对付布丁了，我看得出，光想不干的时刻已经过去，该动起来了。温妮和鲍勃西巴不得我立刻点火，我却说：“不行，得等妈妈和小耗子准备好出来才行。你们俩留下，帮着把桌子收拾干净。等一切就绪，这把火就由你们俩来点。”
 
-一转眼，我们全家都到了柴草堆前，它堆得比人还高。我说：“默顿（Merton），咱们爬上去把它踩瓷实一点，火烧起来才旺，现在这样太松了。我们踩的这工夫，温妮和鲍勃西去捡干草和枯草，那样的草见火就着。好了，现在风往哪边刮？”
+一转眼，我们全家都到了柴草堆前，它堆得比人还高。我说：“默顿，咱们爬上去把它踩瓷实一点，火烧起来才旺，现在这样太松了。我们踩的这工夫，温妮和鲍勃西去捡干草和枯草，那样的草见火就着。好了，现在风往哪边刮？”
 
 ===Original===
 “There isn’t any wind, papa,” Merton replied.
@@ -2843,7 +2843,7 @@ Little hands that trembled with eagerness soon held lighted matches to the dry g
 When the pile sank down into glowing embers, I turned to Bobsey, and added: “I have let you light a fire under my direction. Never think of doing anything of the kind without my permission, for if you do, you will certainly sit in a chair, facing the wall, all day long, with nothing to cheer you but bread and water and a sound whipping. There is one thing which you children must learn from the start, and that is, you can’t play with fire except under my eyes.”
 
 ===Chinese===
-一双双小手兴奋得直发颤，很快就把点着的火柴凑向干草；阳光下闪起一朵黄色的火苗，接着腾起烈焰，响起噼啪的爆裂声，火舌贪婪地往上蹿，越蹿越高，连同四周盘旋的烟柱，汇成一场冲天大火——这要是在夜里，准会惊动四乡。孩子们起初又敬又畏地瞪眼看着，一边感到热浪渐盛，一步步往后退。我们的火堆像座烽火台，把小琼斯（Junior）也引来了，他翻过一道道篱笆，蹦蹦跳跳地朝我们奔来；不多会儿，他就和默顿较上了劲，看谁敢朝火冲得最近又不被燎着。我很快制止了这把戏。
+一双双小手兴奋得直发颤，很快就把点着的火柴凑向干草；阳光下闪起一朵黄色的火苗，接着腾起烈焰，响起噼啪的爆裂声，火舌贪婪地往上蹿，越蹿越高，连同四周盘旋的烟柱，汇成一场冲天大火——这要是在夜里，准会惊动四乡。孩子们起初又敬又畏地瞪眼看着，一边感到热浪渐盛，一步步往后退。我们的火堆像座烽火台，把小琼斯也引来了，他翻过一道道篱笆，蹦蹦跳跳地朝我们奔来；不多会儿，他就和默顿较上了劲，看谁敢朝火冲得最近又不被燎着。我很快制止了这把戏。
 
 “默顿，有需要的时候再拿出你的胆量来，”我说。“鲁莽逞能不是勇敢，是愚蠢，往往叫人付出高昂的代价。”
 
@@ -2871,7 +2871,7 @@ We followed Mr. Jones for a few turns around the garden, I inhaling the fresh wh
 Our neighbor soon paused and resumed: “I guess I’ll give you a hint that’ll add bushels of pertaters to yer crop. After I’ve plowed the garden, I’ll furrow out deep a lot of rows, three feet apart. Let Merton take a hoe and scrape up the fine old manure in the barnyard. Don’t use any other kind. Then sprinkle it thickly in the furrows, and draw your hoe through ’em to mix the fertilizer well with the soil. Drop your seed then, eight inches apart in the row, and cover with four inches of dirt. One can’t do this very handy by the acre, but I’ve known such treatment to double the crop and size of the pertaters in a garden or small patch.”
 
 ===Chinese===
-第二天一大早，琼斯（Jones）先生就赶着他那几匹壮实的牲口来了，每道犁沟来回犁上两遍，把犁头一直压到犁梁没进土里。“像这样把土翻得又深又松，”他说，“天旱就不必怕，除非旱得邪乎、没完没了。嘿，老天在上，达勒姆（Durham）先生，这一带有些庄稼人，刨地比老母鸡刨食深不了多少，却成天为旱灾唉声叹气。要是我能把犁压下去十八英寸，生长季节又有工夫勤翻动表土，就是旱上一个月我也不怕。”
+第二天一大早，琼斯先生就赶着他那几匹壮实的牲口来了，每道犁沟来回犁上两遍，把犁头一直压到犁梁没进土里。“像这样把土翻得又深又松，”他说，“天旱就不必怕，除非旱得邪乎、没完没了。嘿，老天在上，达勒姆先生，这一带有些庄稼人，刨地比老母鸡刨食深不了多少，却成天为旱灾唉声叹气。要是我能把犁压下去十八英寸，生长季节又有工夫勤翻动表土，就是旱上一个月我也不怕。”
 
 我们跟着琼斯先生绕着园子转了几圈，我惬意地闻着泥土那清新宜人的气息，默顿和两个小的则一路捡蚯蚓。
 
@@ -2911,11 +2911,11 @@ My wife and Mousie also started another book of household expenses, that we migh
 Weeks would elapse before our place would be food-producing to any great extent. In the meantime we must draw chiefly on our capital in order to live. Winifred and I resolved to meet this necessity in no careless way, feeling that not a penny should be spent which might be saved. The fact that I had only my family to support was greatly in our favor. There was no kitchen cabinet, that ate much and wasted more, to satisfy. Therefore, our revenue of eggs and milk went a long way toward meeting the problem. We made out a list of cheap, yet wholesome, articles of food, and found that we could buy oatmeal at four cents per pound, Indian meal at two and a half cents, rice at eight cents, samp at four, mackerel at nine, pork at twelve, and ham at fifteen cents. The last two articles were used sparingly, and more as relishes and for flavoring than as food. Flour happened to be cheap at the time, the best costing but seven dollars a barrel; of vegetables, we had secured abundance at slight cost; and the apples still added the wholesome element of fruit. A butcher drove his wagon to our door three times a week and, for cash, would give us, at very reasonable rates, certain cuts of beef and mutton. These my wife conjured into appetizing dishes and delicious soups.
 
 ===Chinese===
-一个风雨连天的漫长日子，我备好了一本账簿。左边的页码上，我记下置办这处产业的花费以及迄今支出的一切费用；右边的页码则留着记载进项——眼下确实还少得可怜。进项只有卖牛犊所得的款项、温妮（Winnie）捡集的鸡蛋，以及每天称量的牛奶，一律按市价折算。我下定决心，决不朝着失败这堆暗礁盲目漂流——到年底，我们该知道自己究竟是前进了，原地踏步，还是倒退了。我记账的法子十分简单，轻易便向妻子、默顿（Merton）和小耗子（Mousie）解释清楚了，因为我相信，倘若他们对这番乡下生活的尝试心中有数，就会更乐意实行成功所必需的克己功夫。说实在的，大部分账目我都是让默顿抄写的，账本因此算不上整洁。见他对着墨渍和笔误发愁，我便一句宽慰止住了他：“你这个人可比账簿要紧，多练练手，你准能记得跟谁一样精确。”
+一个风雨连天的漫长日子，我备好了一本账簿。左边的页码上，我记下置办这处产业的花费以及迄今支出的一切费用；右边的页码则留着记载进项——眼下确实还少得可怜。进项只有卖牛犊所得的款项、温妮捡集的鸡蛋，以及每天称量的牛奶，一律按市价折算。我下定决心，决不朝着失败这堆暗礁盲目漂流——到年底，我们该知道自己究竟是前进了，原地踏步，还是倒退了。我记账的法子十分简单，轻易便向妻子、默顿和小耗子解释清楚了，因为我相信，倘若他们对这番乡下生活的尝试心中有数，就会更乐意实行成功所必需的克己功夫。说实在的，大部分账目我都是让默顿抄写的，账本因此算不上整洁。见他对着墨渍和笔误发愁，我便一句宽慰止住了他：“你这个人可比账簿要紧，多练练手，你准能记得跟谁一样精确。”
 
 妻子和小耗子也另立了一本家务开销簿，好让我们随时弄清自己的处境究竟怎样，前景又如何。
 
-还得过上好几个星期，我们这地方才能在相当程度上出产食物。在此之前，要维持生活，主要就得动用本钱。温妮弗蕾德（Winifred）和我决意郑重其事地应付这份必需，一分可以省下的钱也绝不乱花。我只需养活一家人，这个事实对我们大为有利。这里没有什么“厨房内阁”等着供养——那班人吃得多，糟蹋得更多。这样一来，鸡蛋和牛奶的进项在应付难题上就派了大用场。我们开出一张价廉而滋养的食物单子，发现燕麦片每磅四美分就能买到，印第安玉米粉两美分半，大米八美分，玉米糁四美分，鲭鱼九美分，猪肉十二美分，火腿十五美分。后两样用得很省，与其说是当饭吃，不如说用来提味佐餐。面粉碰巧正贱，上好的每桶也只要七美元；蔬菜我们早已花小钱囤得足足的；苹果依旧给餐桌添上水果这份滋养。有个肉贩每星期三次把车赶到我们门口，只要付现钱，他便以十分公道的价钱卖给我们几样牛肉和羊肉的部位。经妻子像变戏法似的一番调制，这些都成了开胃的菜肴和鲜美的浓汤。
+还得过上好几个星期，我们这地方才能在相当程度上出产食物。在此之前，要维持生活，主要就得动用本钱。温妮弗蕾德和我决意郑重其事地应付这份必需，一分可以省下的钱也绝不乱花。我只需养活一家人，这个事实对我们大为有利。这里没有一帮吃得多、糟蹋得更多的闲人要养。这样一来，鸡蛋和牛奶的进项在应付难题上就派了大用场。我们开出一张价廉而滋养的食物单子，发现燕麦片每磅四美分就能买到，印第安玉米粉两美分半，大米八美分，玉米糁四美分，鲭鱼九美分，猪肉十二美分，火腿十五美分。后两样用得很省，与其说是当饭吃，不如说用来提味佐餐。面粉碰巧正贱，上好的每桶也只要七美元；蔬菜我们早已花小钱囤得足足的；苹果依旧给餐桌添上水果这份滋养。有个肉贩每星期三次把车赶到我们门口，只要付现钱，他便以十分公道的价钱卖给我们几样牛肉和羊肉的部位。经妻子像变戏法似的一番调制，这些都成了开胃的菜肴和鲜美的浓汤。
 
 ===Original===
 Thus it can be seen that we had a varied diet at a surprisingly small outlay. Such details may appear to some very homely, yet our health and success depended largely upon thoughtful attention to just such prosaic matters. The children were growing plump and ruddy at an expense less than would be incurred by one or two visits from a fashionable physician in the city.
@@ -2929,7 +2929,7 @@ In the matter of food, I also gave more thought to my wife’s time and strength
 
 在吃的方面，我考虑妻子的时间和精力，也多过考虑小家伙们的口腹之愿。我们固然花样多、吃食足，可每一餐的菜色并不繁多。
 
-“除非万不得已，我们决不许妈妈守在热灶台跟前，”我说，“她和默顿每天给我们做的饭菜，必须是既省时间又省钱的。”
+“除非万不得已，我们决不许妈妈守在热灶台跟前，”我说，“她和小耗子每天给我们做的饭菜，必须是既省时间又省钱的。”
 
 ===Original===
 Fortunately, plain, wholesome food does not require much time in preparation. There would be better health in many homes if there was more economy in labor. For instance, the children at first clamored for griddlecakes, but I said, “Isn’t it nicer to have mamma sit down quietly with us at breakfast than to see her running back and forth from the hot stove?” and even Bobsey, though rather ruefully, voted against cakes, except on rare occasions.
@@ -2937,9 +2937,9 @@ Fortunately, plain, wholesome food does not require much time in preparation. Th
 The washtub I forbade utterly, and the services of a stout Irishwoman were secured for one day in the week. Thus, by a little management, my wife was not overtaxed. Indeed, she had so much leisure that she and Mousie began giving Winnie and Bobsey daily lessons, for we had decided that the children should not go to school until the coming autumn. Early in April, therefore, our country life was passing into a quiet routine, not burdensome, at least within doors; and I justly felt that if all were well in the citadel of home, the chances of the outdoor campaign were greatly improved.
 
 ===Chinese===
-所幸家常而滋养的饭菜，烹制起来本不需太多工夫。许多人家若在劳作上更节省些，健康情况本来会更好。比方说，孩子们起先吵着要吃烙饼，我却说：“让妈妈安安静静坐下来同我们一起吃早饭，是不是比瞧着她在热炉子边跑来跑去强得多？”于是连鲍勃西（Bobsey）也投了烙饼的反对票——尽管满心不舍——只在难得的场合才吃上一回。
+所幸家常而滋养的饭菜，烹制起来本不需太多工夫。许多人家若在劳作上更节省些，健康情况本来会更好。比方说，孩子们起先吵着要吃烙饼，我却说：“让妈妈安安静静坐下来同我们一起吃早饭，是不是比瞧着她在热炉子边跑来跑去强得多？”于是连鲍勃西也投了烙饼的反对票——尽管满心不舍——只在难得的场合才吃上一回。
 
-洗衣盆我可断然禁绝了，另雇了一位健壮的爱尔兰妇人，每星期来帮工一天。这样，稍加调度，妻子便不至于劳累过度。她闲余得很，竟同默顿一起给温妮和鲍勃西天天上起课来，因为我们已打定主意，孩子们要到今年秋天才送进学校。于是，四月初，我们的乡下生活渐渐归入一种安静的常规，至少在家里，这常规并不沉重；我也满有理由觉得，只要家庭这座堡垒之中一切安好，户外这场战役的胜算便会大大增加。
+洗衣盆我可断然禁绝了，另雇了一位健壮的爱尔兰妇人，每星期来帮工一天。这样，稍加调度，妻子便不至于劳累过度。她闲余得很，竟同小耗子一起给温妮和鲍勃西天天上起课来，因为我们已打定主意，孩子们要到今年秋天才送进学校。于是，四月初，我们的乡下生活渐渐归入一种安静的常规，至少在家里，这常规并不沉重；我也满有理由觉得，只要家庭这座堡垒之中一切安好，户外这场战役的胜算便会大大增加。
 
 ## XXV Owls and Antwerps / XXV 猫头鹰与安特卫普树莓
 
@@ -2953,7 +2953,7 @@ I did not share in the superstition, although I disliked the uncanny sounds, and
 The moonlight illumined everything with a soft, mild radiance; and the trees, with their tracery of bough and twig, stood out distinctly. Before we could discover the creature, it flew with noiseless wing from a maple near the door to another perch up the lane, and again uttered its weird notes.
 
 ===Chinese===
-每天清晨，只要不是风雨天气，默顿（Merton）便挎着枪在园中四处巡查，寻找鹰隼和其他这时节准许射猎的动物。他那份神情煞是庄重要紧，仿佛正出门迎击更凶恶的敌人、护卫我们全家。起初他一直没瞧见可打的目标，因为他答应过我不射无害的鸟儿。不过他总要让着自己，对一处靶子放上一枪，打固定目标的准头也日渐长进。然而一天傍晚，我们差不多正要歇息的时候，一个怪声把我们惊动了。起初它让我想起小狗呜呜咽咽的半截吠声，可随后那阵低沉的喉音颤鸣使我断定，这是一只鸣角鸮（screech owl），因为我记得小时候听过这种鸟的叫声。
+每天清晨，只要不是风雨天气，默顿便挎着枪在园中四处巡查，寻找鹰隼和其他这时节准许射猎的动物。他那份神情煞是庄重要紧，仿佛正出门迎击更凶恶的敌人、护卫我们全家。起初他一直没瞧见可打的目标，因为他答应过我不射无害的鸟儿。不过他总要让着自己，对一处靶子放上一枪，打固定目标的准头也日渐长进。然而一天傍晚，我们差不多正要歇息的时候，一个怪声把我们惊动了。起初它让我想起小狗呜呜咽咽的半截吠声，可随后那阵低沉的喉音颤鸣使我断定，这是一只鸣角鸮（screech owl），因为我记得小时候听过这种鸟的叫声。
 
 我一说明这声音的来历，默顿便飞身去取枪，妻子却惊呼道：“哎呀！这回又是什么祸事临头了？我母亲常说，房屋附近有猫头鹰啼叫可不是好兆头。”
 
@@ -2999,13 +2999,13 @@ By the 7th of April there was a prospect of warmer and more settled weather, and
 The canes were left until a heavy shower of rain washed them clean; then Winnie and Bobsey tied them up. We gave steady and careful attention to the Antwerps, since they would be our main dependence for income. I also raked in around the hills of one row a liberal dressing of wood ashes, intending to note its effect.
 
 ===Chinese===
-那孩子戴上鹿皮手套护住双手，往我们这位伤员的翅膀上敷羊脂。伤处终于痊愈，鸟儿也重获自由。它渐渐精神起来，也驯顺了，晚间还爱与人亲近，给孩子们和小琼斯（Junior）添了不少乐趣。
+那孩子戴上鹿皮手套护住双手，往我们这位伤员的翅膀上敷羊脂。伤处终于痊愈，鸟儿也重获自由。它渐渐精神起来，也驯顺了，晚间还爱与人亲近，给孩子们和小琼斯添了不少乐趣。
 
-到了四月七日，天气眼看要转暖，也趋于稳定，琼斯先生（Mr. Jones）嘱咐我们抓紧时间，把安特卫普（Antwerp）树莓的覆土揭开。去岁入冬时，这些枝条都被压弯得贴着地面，再覆上泥土。要不折断枝条而除掉覆土，得细心又有技巧地干。不过我们很快便摸到了窍门：先把土推开、拨到一旁，再把枝条轻轻从余土里穿提出来，抖搂干净。
+到了四月七日，天气眼看要转暖，也趋于稳定，琼斯先生嘱咐我们抓紧时间，把安特卫普树莓的覆土揭开。去岁入冬时，这些枝条都被压弯得贴着地面，再覆上泥土。要不折断枝条而除掉覆土，得细心又有技巧地干。不过我们很快便摸到了窍门：先把土推开、拨到一旁，再把枝条轻轻从余土里穿提出来，抖搂干净。
 
 “务必当心把地面耙平，”琼斯先生叮嘱我们，“株丛周围留下一堆堆土疙瘩，那是万万不行的。”我们一一照办。
 
-枝条先那样晾着，等一场大雨冲刷干净；随后温妮（Winnie）和鲍勃西（Bobsey）便把它们捆扎起来。我们对安特卫普树莓照料得又勤又细，因为它们将是我们赖以进项的主要指望。我还往其中一行的株丛周围搂进足量的草木灰，打算看看它的功效如何。
+枝条先那样晾着，等一场大雨冲刷干净；随后温妮和鲍勃西便把它们捆扎起来。我们对安特卫普树莓照料得又勤又细，因为它们将是我们赖以进项的主要指望。我还往其中一行的株丛周围搂进足量的草木灰，打算看看它的功效如何。
 
 ## XXVI A Country Sunday / XXVI 乡间的礼拜天
 
@@ -3017,9 +3017,9 @@ Junior joined us, and led the children to a sunny bank, from which soon came sho
 Her glad smile was more eloquent than words could have been. Mousie came running to us, holding in her hand, which trembled from excitement, a little bunch of liverworts and anemones. Tears of happiness actually stood in her eyes, and she could only falter, "O mamma! just *look*!" and then she hastened away to gather more.
 
 ===Chinese===
-此前那些礼拜天总是风雨不断、道路泥泞，我们便把日子用在休息与阖家团聚上。可这一回终于盼来一个和暖晴朗的早晨，我们决意去寻一处安身常往的教堂。我听说，在最近的那个村子里讲道的莱曼博士（Dr. Lyman）有一样本事，能让年轻人听道不打瞌睡。于是我们把那匹枣红老马套上赶集的马车，换上“上礼拜堂的行头”——小琼斯（Junior）就是这样称呼他礼拜天衣裳的——出发了。且不说那场布道效果如何，单是这趟驱车出游准保对我们有益。路边柔嫩的青草、枝头鼓胀的芽苞，吐出清甜的气息；一抹春霭柔化了群山的轮廓，使群山几乎美得如同披上了绿叶；知更鸟、歌雀和其他鸟儿唱得那样动听，小耗子（Mousie）说她真希望这些鸟儿能凑成教堂的唱诗班。的确，春天欢欣的灵气正弥漫四野，也悄悄潜入了我们的心田。我们很快便发现，它也大大地进了莱曼博士的讲章。人们并不把我们当作陌生人和不速之客，而是热诚相迎，引我们坐上教堂长椅，令我们有宾至如归之感。我发觉，连我自己也会听得毫无睡意，还有许多值得回味思索的东西。礼拜之后是主日学校（Sunday school），我们一直待到散课才回家，心里觉得，今生也罢，来世也罢，活着都是一件值得感谢的事。饭后，我们连锁门这样的小心防备都省了，一家人信步走下小路和陡斜的草坡，来到我们的林地和穆德纳溪（Moodna Creek）畔。这一片地方妻子从前没有见过，她满心欢喜于它的野趣与清幽。可是，当她望见那条溪水——依旧涨得又高又急、把鲍勃西（Bobsey）卷走的那条溪——时，她打了个寒噤，脸色微微发白了。
+此前那些礼拜天总是风雨不断、道路泥泞，我们便把日子用在休息与阖家团聚上。可这一回终于盼来一个和暖晴朗的早晨，我们决意去寻一处安身常往的教堂。我听说，在最近的那个村子里讲道的莱曼博士（Dr. Lyman）有一样本事，能让年轻人听道不打瞌睡。于是我们把那匹枣红老马套上赶集的马车，换上“上礼拜堂的行头”——小琼斯就是这样称呼他礼拜天衣裳的——出发了。且不说那场布道效果如何，单是这趟驱车出游准保对我们有益。路边柔嫩的青草、枝头鼓胀的芽苞，吐出清甜的气息；一抹春霭柔化了群山的轮廓，使群山几乎美得如同披上了绿叶；知更鸟、歌雀和其他鸟儿唱得那样动听，小耗子说她真希望这些鸟儿能凑成教堂的唱诗班。的确，春天欢欣的灵气正弥漫四野，也悄悄潜入了我们的心田。我们很快便发现，它也大大地进了莱曼博士的讲章。人们并不把我们当作陌生人和不速之客，而是热诚相迎，引我们坐上教堂长椅，令我们有宾至如归之感。我发觉，连我自己也会听得毫无睡意，还有许多值得回味思索的东西。礼拜之后是主日学校（Sunday school），我们一直待到散课才回家，心里觉得，今生也罢，来世也罢，活着都是一件值得感谢的事。饭后，我们连锁门这样的小心防备都省了，一家人信步走下小路和陡斜的草坡，来到我们的林地和穆德纳溪畔。这一片地方妻子从前没有见过，她满心欢喜于它的野趣与清幽。可是，当她望见那条溪水——依旧涨得又高又急、把鲍勃西卷走的那条溪——时，她打了个寒噤，脸色微微发白了。
 
-小琼斯也赶上来会合，把孩子们领向一处向阳的土坡；不多时，坡那边便传来阵阵欢呼——他们发现了今年头一茬野花。我把妻子安顿在一块岩石上，两人静静地坐了一会儿，呼吸着林间清新的气息，听溪水潺潺低语，听鸟儿声声鸣啭。这时我问道：“这总比城里的公寓和闹哄哄的街道强些吧？这些鸟儿做邻居，岂不比达格茨（Daggett）家和里克茨（Rickett）家叫人舒心？”
+小琼斯也赶上来会合，把孩子们领向一处向阳的土坡；不多时，坡那边便传来阵阵欢呼——他们发现了今年头一茬野花。我把妻子安顿在一块岩石上，两人静静地坐了一会儿，呼吸着林间清新的气息，听溪水潺潺低语，听鸟儿声声鸣啭。这时我问道：“这总比城里的公寓和闹哄哄的街道强些吧？这些鸟儿做邻居，岂不比达格茨家和里克茨家叫人舒心？”
 
 她那欢喜的笑容，比千言万语更有说服力。小耗子跑着来到我们跟前，手里捧着一小束獐耳细辛和银莲花，那只手兴奋得直颤。她眼里真的噙着幸福的泪花，只结结巴巴地挤出一句：“哦，妈妈！你快*看*呀！”话音未落，她又匆匆跑去采了更多的花。
 
@@ -3033,9 +3033,9 @@ Winnie already had three hens sitting on their nests full of eggs, and she was c
 ===Chinese===
 “这孩子本属于大自然，”我说，“搁在城里，她永远是个流放者。瞧瞧，她的身子骨已经好了一大截！”
 
-空气早早地变得潮湿阴凉，我们不多时便回了家。星期一又是晴好天气，我们重新埋头于繁忙的生活，人人都有干不完的事。树莓地一等到可以揭开覆盖物的时候，我和默顿（Merton）便立刻动手，一刻也不曾耽搁。写到此处的那阵子，我们在缺桩的地方补立了支架，其中不少便是从林地里弄来的。我们还在园子里下了第二轮种，种了土豆和其他耐寒的菜蔬。厨房窗台上的秧苗长得正旺，遇上温和无风的日子，我们就把它们搬到屋外一处避风的地方，好叫它们渐渐受得住露天吹拂。
+空气早早地变得潮湿阴凉，我们不多时便回了家。星期一又是晴好天气，我们重新埋头于繁忙的生活，人人都有干不完的事。树莓地一等到可以揭开覆盖物的时候，我和默顿便立刻动手，一刻也不曾耽搁。写到此处的那阵子，我们在缺桩的地方补立了支架，其中不少便是从林地里弄来的。我们还在园子里下了第二轮种，种了土豆和其他耐寒的菜蔬。厨房窗台上的秧苗长得正旺，遇上温和无风的日子，我们就把它们搬到屋外一处避风的地方，好叫它们渐渐受得住露天吹拂。
 
-温妮（Winnie）已有三只母鸡伏在满窝的蛋上抱窝，她掰着指头数日子，巴望三个星期的孵抱期一满，小鸡雏便啄破蛋壳。谁知其中一只母鸡是个三心二意的家伙，竟弃了窝，气得这孩子又恼又嫌。好在另外两只忠心耿耿。一天早晨，温妮一路蹦跳着进屋来，说她听见了头一声“唧唧”。我嘱咐她耐心些，让这一窝再留到第二天，因为我读过，小鸡雏不过早挪出窝，会长得更壮实。她素来把鸡妈妈们待得极好，母鸡都让她喂驯了，任凭她拣出空蛋壳丢掉，对着每一个新降临世间、注定一世短促的小家伙欢天喜地。
+温妮已有三只母鸡伏在满窝的蛋上抱窝，她掰着指头数日子，巴望三个星期的孵抱期一满，小鸡雏便啄破蛋壳。谁知其中一只母鸡是个三心二意的家伙，竟弃了窝，气得这孩子又恼又嫌。好在另外两只忠心耿耿。一天早晨，温妮一路蹦跳着进屋来，说她听见了头一声“唧唧”。我嘱咐她耐心些，让这一窝再留到第二天，因为我读过，小鸡雏不过早挪出窝，会长得更壮实。她素来把鸡妈妈们待得极好，母鸡都让她喂驯了，任凭她拣出空蛋壳丢掉，对着每一个新降临世间、注定一世短促的小家伙欢天喜地。
 
 ===Original===
 Our radishes had come up nicely; but no sooner had the first green leaves expanded than myriads of little flea-like beetles devoured them. A timely article in my horticultural paper explained that if little chickens were allowed to run in the garden they would soon destroy these and other insects. Therefore I improvised a coop by laying down a barrel near the radishes and driving stakes in front of it to confine the hen, which otherwise, with the best intentions, would have scratched up all my sprouting seeds. Hither we brought her the following day, with her downy brood of twelve, and they soon began to make themselves useful. Winnie fed them with Indian meal and mashed potatoes and watched over them with more than their mother's solicitude, while Merton renewed his vigilance against hawks and other enemies.
@@ -3049,7 +3049,7 @@ Merton, also, had two afternoons in the week and he and Junior began to bring ho
 
 有了这桩新鲜乐子，再加上林子里处处野花，给树莓绑枝的活计，在温妮和鲍勃西眼里就成了一篇冗长乏味的散文。可每逢晴朗的日子，我照旧让他们把上午的大部分时光耗在这上头；活儿要是干得马虎，我就叫他们返工重做。我知道，那样的时辰终会到来：许多种活计对我们全家都不再是游戏；这个事实，与其最后面对，不如现在就面对。上午的活儿料理完，下午的功课也温熟了，剩下的辰光尽够玩耍，两个小人儿反倒玩得更加尽兴。
 
-默顿也一样，每星期有两个下午归他支配，他和小琼斯开始往家拎回一串串鲜美的小太阳鱼和文鱼（winfish）。男孩子们之所以常常对乡村生活心生厌倦，多半是因为大人把日子弄得又苦又单调。
+默顿也一样，每星期有两个下午归他支配，他和小琼斯开始往家拎回一串串鲜美的小太阳鱼和白鲦（winfish）。男孩子们之所以常常对乡村生活心生厌倦，多半是因为大人把日子弄得又苦又单调。
 
 ## XXVII Strawberry Visions and “Pertaters” / XXVII 草莓憧憬与“土豆”
 
@@ -3061,9 +3061,9 @@ From the first, my mind had often turned toward strawberries as one of our chief
 “Don’t go into too many kinds,” he advised, “and don’t set too much ground. A few crates of fine berries will pay you better than bushels of small, soft, worthless trash. Steer clear of high-priced novelties and fancy sorts, and begin with only those known to pay well in your region. Try Wilson’s (they’re good to sell if not to eat) and Duchess for early, and Sharpless and Champion for late. Set the last two kinds out side by side, for the Champions won’t bear alone. A customer of mine runs on these four sorts. He gives them high culture, and gets big crops and big berries, which pay big. When you want crates, I can furnish them, and take my pay out of the sales of your fruit. Don’t spend much money for plants. Buy a few of each kind, and set ’em in moist ground and let ’em run. By winter you’ll have enough plants to cover your farm.”
 
 ===Chinese===
-我早已打定主意，在弄清庄上已有的那些树莓价值究竟如何之前，不再新栽树莓。等我亲眼见过手头各个品种的挂果情形、又把收成卖上市之后，才更有把握作出高明的取舍。“为什么不只种最好、最来钱的呢？”我这样盘算。经琼斯先生（Mr. Jones）提议，我在人们聚集的公共场所张贴了告示，又在本地一家报纸上登了一则简短广告，说明我有树莓苗出售。结果，价钱固然卖得低，原先开沟假植的幼苗却出手了大半，换来的现钱也很是顶用。
+我早已打定主意，在弄清庄上已有的那些树莓价值究竟如何之前，不再新栽树莓。等我亲眼见过手头各个品种的挂果情形、又把收成卖上市之后，才更有把握作出高明的取舍。“为什么不只种最好、最来钱的呢？”我这样盘算。经琼斯先生提议，我在人们聚集的公共场所张贴了告示，又在本地一家报纸上登了一则简短广告，说明我有树莓苗出售。结果，价钱固然卖得低，原先开沟假植的幼苗却出手了大半，换来的现钱也很是顶用。
 
-打一开始，我心里就时常惦着草莓，把它算作我们的主要作物之一。有几条理由叫我看好它，主要一条是：它能让所有的孩子都担起一份轻省而有用的活计。就连鲍勃西（Bobsey）摘起果来也几乎不比我们谁差，他背不长，弯腰俯身也不至于腰酸。这种作物还能赶在树莓季开始之前采收卖掉，这一层利害关系非同小可。这样我们便又多了一项更早的进项。关于草莓的栽培，我读过许多书，也拜访过梅兹维尔（Maizeville）一位大面积种植草莓的邻人，听取了他的见解。为了把这门学问补得更齐全，我又写信给在华盛顿市场（Washington Market）结识的朋友博加特先生（Mr. Bogart），他迅速寄来的回信着实令人鼓舞。
+打一开始，我心里就时常惦着草莓，把它算作我们的主要作物之一。有几条理由叫我看好它，主要一条是：它能让所有的孩子都担起一份轻省而有用的活计。就连鲍勃西摘起果来也几乎不比我们谁差，他背不长，弯腰俯身也不至于腰酸。这种作物还能赶在树莓季开始之前采收卖掉，这一层利害关系非同小可。这样我们便又多了一项更早的进项。关于草莓的栽培，我读过许多书，也拜访过梅兹维尔一位大面积种植草莓的邻人，听取了他的见解。为了把这门学问补得更齐全，我又写信给在华盛顿市场结识的朋友博加特先生，他迅速寄来的回信着实令人鼓舞。
 
 “别弄太多品种，”他出主意说，“也别铺太大的地面。几板条箱上等莓子，比几蒲式耳又小又软、一无可取的次货来钱得多。那些要价高昂的新奇品种和花哨货色，躲远一点，起头只种你们那一带公认赚钱的几样。早熟的试试威尔逊草莓（Wilson，卖是好卖，未必好吃）和公爵草莓（Duchess），晚熟的用夏普利斯（Sharpless）和冠军（Champion）。后两种要并排挨着栽，因为冠军单栽不结果。我有个主顾专种这四样，伺候得精细，收成大、果子大，赚头也大。你要板条箱，我供得上，钱从你果子卖得的钱里扣。买苗别花大钱。每个品种买上几株，栽到潮润的地里，任它们发蔓。到冬天，你手头的苗就够把你的农场都铺满了。”
 
@@ -3119,7 +3119,7 @@ When at last the ground was plowed, he said: “I wouldn’t harrow the part mea
 “If we keep the ground clean and well worked the sod will then be decayed, won’t it?”
 
 ===Chinese===
-“哎呀，达勒姆先生（Mr. Durham），这土豆种的面积可不小啊。”
+“哎呀，达勒姆先生，这土豆种的面积可不小啊。”
 
 “是这样，我有个打算，想听听你的意见。要是我当下就把早玫瑰（Early Rose）土豆种下去，什么时候能收？”
 
@@ -3143,7 +3143,7 @@ When at last the ground was plowed, he said: “I wouldn’t harrow the part mea
 
 “你要是算得对，那自然划算。草莓的行道，我不在行。”
 
-“嗯，”我接着说，“听着是合情合理。我的幼苗本来就在我自家园子里长着。默顿（Merton）和我可以在傍晚凉快时、或是雨天里起苗，它们压根儿不会觉得挪过窝。我打算尽早把这些早土豆起出土，哪怕有一部分没熟透就得先卖掉；随后把地深耕，划行定好草莓的位置，把能张罗到的肥料统统下到行里，尽快把苗栽下去。许许多多种植的人都把这条路数看作最好的法子之一，这样的说法我读了一遍又一遍。”
+“嗯，”我接着说，“听着是合情合理。我的幼苗本来就在我自家园子里长着。默顿和我可以在傍晚凉快时、或是雨天里起苗，它们压根儿不会觉得挪过窝。我打算尽早把这些早土豆起出土，哪怕有一部分没熟透就得先卖掉；随后把地深耕，划行定好草莓的位置，把能张罗到的肥料统统下到行里，尽快把苗栽下去。许许多多种植的人都把这条路数看作最好的法子之一，这样的说法我读了一遍又一遍。”
 
 ===Original===
 “Well, you’re comin’ on for a beginner. I’m kind o’ shy of book plans, though. But try it. I’ll come over, as I used to when old man Jamison was here, and sit on the fence and make remarks.”
@@ -3151,9 +3151,9 @@ When at last the ground was plowed, he said: “I wouldn’t harrow the part mea
 Planting an acre of potatoes was no light task for us, even after the ground was plowed and harrowed, and the furrows for the rows were marked out. I also had to make a half day’s journey to the city of Newtown to buy more seed, since the children’s appetites had greatly reduced the stock in the root cellar. For a few days we worked like beavers. Even Winnie helped Merton to drop the seed; and in the evening we had regular potato-cutting “bees,” Junior coming over to aid us, and my wife and Mousie helping also. Songs and stories enlivened these evening hours of labor. Indeed, my wife and Mousie performed, during the day, a large part of this task, and they soon learned to cut the tubers skilfully. I have since known this work to be done so carelessly that some pieces were cut without a single eye upon them. Of course, in such cases there is nothing to grow.
 
 ===Chinese===
-“喏，就一个新手说，你长进得不慢。不过书本上那套章程，我总有点不敢全信。你只管试。我会常过来，就像贾米森老头（Jamison）在世那会儿一样，坐在栅栏上说长道短。”
+“喏，就一个新手说，你长进得不慢。不过书本上那套章程，我总有点不敢全信。你只管试。我会常过来，就像贾米森老头在世那会儿一样，坐在栅栏上说长道短。”
 
-种一英亩土豆，对我们来说绝非轻省活计，纵然地已犁好耙好、各行下种的沟也都划了出来。我还得花半天工夫跑一趟纽敦（Newtown）城，再买些种薯，因为孩子们的胃口已把菜窖（root cellar）里的存货吃去大半。接连几天，我们像河狸似的卖力苦干。连温妮（Winnie）也帮着默顿往沟里下种；到了晚上，我们还要像模像样地开切种薯的“互助会”，小琼斯（Junior）过来搭手，我妻子和小耗子（Mousie）也来帮忙。歌声和故事给这些夜间劳作的时辰添了生气。其实，这道切薯活计的大半，白天正是我妻子和小耗子做的，她们很快便学会了熟练地把块茎切开。我后来见过这活计做得马虎到家的：有些切块上连一个芽眼都不留。那样的切块，自然什么也长不出来。
+种一英亩土豆，对我们来说绝非轻省活计，纵然地已犁好耙好、各行下种的沟也都划了出来。我还得花半天工夫跑一趟纽敦（Newtown）城，再买些种薯，因为孩子们的胃口已把菜窖里的存货吃去大半。接连几天，我们像河狸似的卖力苦干。连温妮也帮着默顿往沟里下种；到了晚上，我们还要像模像样地开切种薯的“互助会”，小琼斯过来搭手，我妻子和小耗子也来帮忙。歌声和故事给这些夜间劳作的时辰添了生气。其实，这道切薯活计的大半，白天正是我妻子和小耗子做的，她们很快便学会了熟练地把块茎切开。我后来见过这活计做得马虎到家的：有些切块上连一个芽眼都不留。那样的切块，自然什么也长不出来。
 
 ===Original===
 One Saturday night, the last of April, we exulted over the fact that our acre was planted and the seed well covered.
@@ -3175,9 +3175,9 @@ With the first days of the month we planted, on a part of the garden slope, wher
 “These several kinds,” I said, “will give us a succession of boiling ears for weeks together. When this planting is up a few inches high, we will make another, for, by so doing, my garden book says we may have this delicious vegetable till frost comes.”
 
 ===Chinese===
-五月初，青草正长得丰茂茁壮，花斑牛（Brindle）被人赶着，沿小道下到溪边那片灌木丛生的草场。在那儿，它自能觅草饮水，一直待到深秋。
+五月初，青草正长得丰茂茁壮，花斑儿被人赶着，沿小道下到溪边那片灌木丛生的草场。在那儿，它自能觅草饮水，一直待到深秋。
 
-进月初头几天，我们就在园子坡地上挑了块土性干爽暖和的地方，种下极早熟的矮生甜玉米，又种了次早熟的「伯尔巨人」（Burr's Mammoth）和「斯托威尔常青」（Stowell's Evergreen）。
+进月初头几天，我们就在园子坡地上挑了块土性干爽暖和的地方，种下极早熟的矮生甜玉米，又种了次早熟的“伯尔巨人”（Burr's Mammoth）和“斯托威尔常青”（Stowell's Evergreen）。
 
 “这几个品种，”我说，“能叫咱们一连几个星期都有嫩玉米穗接连下锅。等这一茬蹿出几英寸高，我们就再种一茬；我那本园艺书上讲，这样办，这美味的吃食就能一直吃到下霜。”
 
@@ -3189,9 +3189,9 @@ Nor were Mousie's flowering plants forgotten. She had watched over them from the
 “Truly,” I thought, as I looked into her sparkling eyes, “if we can but barely live in the country, I am glad we came.”
 
 ===Chinese===
-一冬天的阅读和打听下来，我拿定主意，豌豆种只买「麦克莱恩宝石」（McLean's Gem）一种。这矮生品种无须搭枝支架，因此省力得多。只要隔十天下一行，一直种到六月底，我们就能吃上甜皱皮种的青豌豆，吃到发腻为止——倘若真有腻的一天。我们还种了早熟矮生黄荚菜豆（wax beans），照书上的指点，覆土只有两英寸深。我另有一桩心愿，想收一大茬利马豆（lima beans），因为书上说，论小块地方的出产，没有几种蔬菜胜得过它。于是默顿（Merton）和我带上斧子和手斧，到林子边一片幼树丛里砍下三十根杆子，把枝条削尽，只留些小杈，好让豆藤攀着借力。杆子削尖之后，牢牢插进园里，纵横相距各四英尺，再绕着每根杆子锄进些细碎腐熟的粪肥，把土搁上一两天，让它变得温暖松软。书上说得明白：土若又冷又湿又板结，豆种便会烂掉，出不得苗。这个月十号天气晴好，大有指望，我便把豆粒长着豆眼——也就是胚——的那一面按进土里，覆土仅一英寸深。傍晚，我们把卷心菜和花椰菜的秧苗移栽到让它们长大成熟的地里。番茄秧比一同在厨房窗台上育出来的伙伴更娇嫩，就移到一处避风的地方，株距四英寸上下；这样往后一两个星期里，夜里可以给它们遮盖，正午的烈日也能稍加遮挡。
+一冬天的阅读和打听下来，我拿定主意，豌豆种只买“麦克莱恩宝石”（McLean's Gem）一种。这矮生品种无须搭枝支架，因此省力得多。只要隔十天下一行，一直种到六月底，我们就能吃上甜皱皮种的青豌豆，吃到发腻为止——倘若真有腻的一天。我们还种了早熟矮生黄荚菜豆（wax beans），照书上的指点，覆土只有两英寸深。我另有一桩心愿，想收一大茬利马豆（lima beans），因为书上说，论小块地方的出产，没有几种蔬菜胜得过它。于是默顿和我带上斧子和手斧，到林子边一片幼树丛里砍下三十根杆子，把枝条削尽，只留些小杈，好让豆藤攀着借力。杆子削尖之后，牢牢插进园里，纵横相距各四英尺，再绕着每根杆子锄进些细碎腐熟的粪肥，把土搁上一两天，让它变得温暖松软。书上说得明白：土若又冷又湿又板结，豆种便会烂掉，出不得苗。这个月十号天气晴好，大有指望，我便把豆粒长着豆眼——也就是胚——的那一面按进土里，覆土仅一英寸深。傍晚，我们把卷心菜和花椰菜的秧苗移栽到让它们长大成熟的地里。番茄秧比一同在厨房窗台上育出来的伙伴更娇嫩，就移到一处避风的地方，株距四英寸上下；这样往后一两个星期里，夜里可以给它们遮盖，正午的烈日也能稍加遮挡。
 
-小耗子（Mousie）的花草也没给忘掉。打从下种起，她就不知疲倦地悉心照看；这会儿我们做好一个花畦，帮这个欢天喜地的孩子把她那些小小的苗苗栽进露天地里，让它们日后在那儿开花。苹果花把空气熏得芬芳；那花朵娇嫩的粉红，也有几分染上了小耗子的脸颊。
+小耗子的花草也没给忘掉。打从下种起，她就不知疲倦地悉心照看；这会儿我们做好一个花畦，帮这个欢天喜地的孩子把她那些小小的苗苗栽进露天地里，让它们日后在那儿开花。苹果花把空气熏得芬芳；那花朵娇嫩的粉红，也有几分染上了小耗子的脸颊。
 
 望着她那双晶亮的眼睛，我暗自想道：“说真的，哪怕在乡下只能勉强糊口，我也庆幸我们来了。”
 
@@ -3205,7 +3205,7 @@ A furrow was now made of which Mr. Jones himself need not have been ashamed; and
 We kept at work manfully, although the day was warm, and by noon the plot was furrowed one way. After dinner we took an hour's partial rest in shelling our corn and then resumed our work, and in the same manner began furrowing at right angles with the first rows. The hills were thus about four feet apart each way. Merton dropped the corn after we had run half a dozen furrows.
 
 ===Chinese===
-第二天一早，默顿和我开始了一桩大工程——把挨着马铃薯地的另一英亩地种上大田玉米。琼斯先生（Mr. Jones）已经把它耙得相当平整；我有一架轻便犁，用来划出纵横各隔四英尺的犁沟，沟沟相交之处，便是下种的窝。我发觉，任凭怎么赶，咱那匹老枣红马也休想走得笔直；我头几趟犁出的弯弯曲曲，惹得邻居琼斯笑得直不起腰。
+第二天一早，默顿和我开始了一桩大工程——把挨着马铃薯地的另一英亩地种上大田玉米。琼斯先生已经把它耙得相当平整；我有一架轻便犁，用来划出纵横各隔四英尺的犁沟，沟沟相交之处，便是下种的窝。我发觉，任凭怎么赶，咱那匹老枣红马也休想走得笔直；我头几趟犁出的弯弯曲曲，惹得邻居琼斯笑得直不起腰。
 
 “喂，默顿，”我毫不气馁，大声说，“咱们又得搭手干了。去拿根杆子，立在这块地那一头，从草皮边往里量四英尺。对了。这会儿过来，牵住老枣红的笼头，眼睛盯牢那根杆子，牵着它稳稳当当地朝那边走。”
 
@@ -3237,9 +3237,9 @@ A jubilant shout greeted this proposal, and when it had subsided, Mousie asked, 
 Mr. Jones said, “Yes,” and Merton and Junior were soon busy with their preparations, which were continued until the long twilight deepened into dusk.
 
 ===Chinese===
-我们头几茬种下的马铃薯和早熟菜蔬都已出苗，看着很有指望。于是劳动进入了一个新阶段——中耕培育。新出的一窝窝小鸡接连不断，温妮（Winnie）手底下要照看的小家庭多着呢。尽管事情不少，这个时节却送来一小段喘息的空当，我决意趁一趁。于是一个星期五的晚上，我说：“明天要是天晴，咱们放一天假。到河上钓一天鱼、扬一天帆，你们说怎么样？”
+我们头几茬种下的马铃薯和早熟菜蔬都已出苗，看着很有指望。于是劳动进入了一个新阶段——中耕培育。新出的一窝窝小鸡接连不断，温妮手底下要照看的小家庭多着呢。尽管事情不少，这个时节却送来一小段喘息的空当，我决意趁一趁。于是一个星期五的晚上，我说：“明天要是天晴，咱们放一天假。到河上钓一天鱼、扬一天帆，你们说怎么样？”
 
-这提议引来一片欢腾的呐喊；欢声落定，小耗子问道：“可不可以带小琼斯（Junior）一块儿去？”
+这提议引来一片欢腾的呐喊；欢声落定，小耗子问道：“可不可以带小琼斯一块儿去？”
 
 “当然可以，”我答道，“晚饭后我就过去，跟他父亲问个准话，看他肯不肯。”
 
@@ -3253,9 +3253,9 @@ The following day, happily, proved all that we could desire. The children were u
 My wife entered into the spirit of this little outing with a zest which gave me deep content. Her face indicated no regretful thoughts turning toward the Egypt of the city; her mother love was so strong that she was happy with the children. The robins, of which there seemed no end about the house, gave us a tuneful and hilarious sendoff; the grown people and children whom we met smiled and cheered, following us with envious eyes. Each of the children held a pole aloft, and Merton said that “the wagon looked as if our lima bean patch was off on a visit.”
 
 ===Chinese===
-第二天，真个天遂人愿，一切正如我们所盼。孩子们天一亮就起了床，小琼斯（Junior）也没过多久就来同我们会合。到八点钟，早饭和晨间的活计都已做完，午饭篮子装好了，赶集马车也停在了门口。琼斯先生（Mr. Jones）和和气气地应承下来，不时照看一眼宅子，看看一切是否如常。车上我只给妻子和我自己安了一个座位，因为年轻人认定，坐干草车到河边去，要比头等客厅车厢“更好玩”。
+第二天，真个天遂人愿，一切正如我们所盼。孩子们天一亮就起了床，小琼斯也没过多久就来同我们会合。到八点钟，早饭和晨间的活计都已做完，午饭篮子装好了，赶集马车也停在了门口。琼斯先生和和气气地应承下来，不时照看一眼宅子，看看一切是否如常。车上我只给妻子和我自己安了一个座位，因为年轻人认定，坐干草车到河边去，要比头等客厅车厢“更好玩”。
 
-妻子把这次小小出游的兴味领会得十足，那份兴致让我深感快慰。她脸上看不出丝毫回望城市——那座“埃及”——的怅惘；她的母爱如此深厚，同孩子们在一起便觉快乐。宅子四周的知更鸟似乎多得没有尽头，啭鸣欢腾地给我们送行；一路遇见的大人小孩都笑着欢呼，用艳羡的目光目送我们。每个孩子都高高举着一根钓竿，默顿（Merton）说，这车看上去“就像我们那片利马豆地出门做客去了”。
+妻子把这次小小出游的兴味领会得十足，那份兴致让我深感快慰。她脸上看不出丝毫回望城市——那座“埃及”——的怅惘；她的母爱如此深厚，同孩子们在一起便觉快乐。宅子四周的知更鸟似乎多得没有尽头，啭鸣欢腾地给我们送行；一路遇见的大人小孩都笑着欢呼，用艳羡的目光目送我们。每个孩子都高高举着一根钓竿，默顿说，这车看上去“就像我们那片利马豆地出门做客去了”。
 
 ===Original===
 In the village we increased our stock of lines and hooks, and bought a few corks for floats. We soon reached the mouth of the Moodna Creek, where stood a weather-beaten boathouse, with a stable adjoining, in which old Bay could enjoy himself in his quiet, prosaic way. A good-sized boat was hired, and, as the tide was in, we at first decided to go up the creek as far as possible and float down with the ebb. This, to the children, was like a voyage of discovery, and there was a general airing of geography, each little bay, point, and gulf receiving some noted name. At last we reached a deep, shaded pool, which was eventually dubbed “Bobsey’s Luck;” for he nearly fell into it in his eagerness to take off a minnow that had managed to fasten itself to his hook.
@@ -3263,7 +3263,7 @@ In the village we increased our stock of lines and hooks, and bought a few corks
 Merton and Junior, being more experienced anglers, went ashore to make some casts on the ripples and rapids of the stream above, and secured several fine “winfish.” The rest of us were content to take it easy in the shade and hook an occasional cat and sun fish. At last the younger children wanted variety, so I permitted them to land on the wooded bank, kindle a little fire, and roast some clams that we had bought at the boathouse. The smoke and the tempting odors lured Merton and Junior, who soon proved that boys’ appetites can always be depended upon.
 
 ===Chinese===
-在村子里，我们添置了几副钓线和鱼钩，又买了几只做浮子的软木塞。不多时就到了穆德纳溪（Moodna Creek）的溪口；那里立着一座饱经风霜的船屋，旁边连着马厩，好让老枣红马（old Bay）在里头照它那安安静静、平平常常的性子自得其乐。我们雇了一条不小的船；正赶上涨潮，起初大家决定尽量往溪的上游划，再趁退潮漂下来。在孩子们看来，这简直就是一场发现新大陆的航行，人人卖弄起地理学问来，每一处小湾、小岬、小汊都被安上某个响当当的名号。最后我们到了一泓荫翳的深潭，这潭后来得了个“鲍勃西的运气”（Bobsey’s Luck）的名号；因为他急着去摘一条死死咬在钩上的小鱼，险些一头栽进潭里。
+在村子里，我们添置了几副钓线和鱼钩，又买了几只做浮子的软木塞。不多时就到了穆德纳溪的溪口；那里立着一座饱经风霜的船屋，旁边连着马厩，好让老枣红马（old Bay）在里头照它那安安静静、平平常常的性子自得其乐。我们雇了一条不小的船；正赶上涨潮，起初大家决定尽量往溪的上游划，再趁退潮漂下来。在孩子们看来，这简直就是一场发现新大陆的航行，人人卖弄起地理学问来，每一处小湾、小岬、小汊都被安上某个响当当的名号。最后我们到了一泓荫翳的深潭，这潭后来得了个“鲍勃西的运气”（Bobsey’s Luck）的名号；因为他急着去摘一条死死咬在钩上的小鱼，险些一头栽进潭里。
 
 默顿和小琼斯是老练些的钓手，便上了岸，到上游波纹荡漾、水流湍急的地方甩了几竿，钓着了好几条上好的“白鲦”。我们其余的人安于在树荫下悠然自得，偶尔钓起一条鲇鱼或太阳鱼，也就心满意足。到后来，小些的孩子想换换花样，我便许他们登上林木葱茏的岸坡，生起一小堆火，烤几只在船屋买的蛤蜊吃。炊烟和馋人的香气把默顿和小琼斯也勾了过去；这两位随即证明，男孩子的胃口任何时候都靠得住。
 
@@ -3279,7 +3279,7 @@ They scrambled on board, and we started downstream, but soon came to shallow wat
 
 “喂，小家伙们，”我喊道，“咱们必须马上往回走，不然就得困在这儿，一直待到天快黑了。”
 
-他们连爬带跳地上了船，我们便顺流而下；可是不久水流湍急、波纹乍起，表明水浅了。转眼间，船就结结实实地搁了浅。我们用桨推了又推，全然白费，船纹丝不动。这时小琼斯坐了下来，不动声色地开始脱鞋褪袜。默顿一转眼也照办起来。事已至此别无他法，而且一刻也耽搁不得。两个孩子噗通噗通蹚进水里，给船减了载，又抓住船头的“painter”——就是系船的缆绳——使出全身力气往前拖。龙骨起先慢慢蹭着石子挪动，越走越顺，我们终于重新浮了起来。两个孩子纵身跳回船上时，迎来一片喝彩；我们随即继续下行，小心翼翼地避开浅滩和沙洲，来到普拉姆角（Plum Point）——我们打算在这里消磨这天余下的时光。这地方有一阵子鱼汛极佳，我们拉上来的太阳鱼和白鲈个头都相当可观。鲍勃西钓着的那条太阳鱼尤其大，单是这一条，就为他备下了一顿连他那副肚量也对付得了的晚饭。
+他们连爬带跳地上了船，我们便顺流而下；可是不久水流湍急、波纹乍起，表明水浅了。转眼间，船就结结实实地搁了浅。我们用桨推了又推，全然白费，船纹丝不动。这时小琼斯坐了下来，不动声色地开始脱鞋褪袜。默顿一转眼也照办起来。事已至此别无他法，而且一刻也耽搁不得。两个孩子噗通噗通蹚进水里，给船减了载，又抓住船头的“船头缆”（painter）——就是系船的缆绳——使出全身力气往前拖。龙骨起先慢慢蹭着石子挪动，越走越顺，我们终于重新浮了起来。两个孩子纵身跳回船上时，迎来一片喝彩；我们随即继续下行，小心翼翼地避开浅滩和沙洲，来到普拉姆角（Plum Point）——我们打算在这里消磨这天余下的时光。这地方有一阵子鱼汛极佳，我们拉上来的太阳鱼和白鲈个头都相当可观。鲍勃西钓着的那条太阳鱼尤其大，单是这一条，就为他备下了一顿连他那副肚量也对付得了的晚饭。
 
 ===Original===
 The day ended in unalloyed pleasure, and never had the old farmhouse looked so like home as when it greeted us again in the evening glow of the late spring sun. Merton and Junior divided the finny spoils to their satisfaction, while Winnie and I visited the chicken coops and found that there had been no mishaps during our absence. I told my boy that I would milk the cow while he cleaned the fish for supper, and when at last we sat down we formed a tired, hilarious, and hungry group. Surely, if fish were created to be eaten, our enjoyment of their browned sweetness must have rounded out their existence completely.
@@ -3289,7 +3289,7 @@ The day ended in unalloyed pleasure, and never had the old farmhouse looked so l
 “That is true,” I replied. “I find that I overlooked melons in making out my list of seeds. Indeed, I passed them over, I imagine, as a luxury that we could dispense with the first year.”
 
 ===Chinese===
-这一天在毫无杂质的欢乐中收了尾；当老农舍在暮春夕阳的余晖里再度迎候我们时，它从来没有显得这么像个家。默顿和小琼斯把那一堆鳞光闪闪的渔获分得两下称心，温妮（Winnie）则随我去看了鸡舍，见我们不在的这段工夫没出一点儿岔子。我对儿子说，他去收拾晚饭吃的鱼，我来挤牛奶；等末了大家坐下来，凑成的是又疲惫、又欢腾、又饥饿的一群。说真的，倘若鱼生来就是要给人吃的，那么我们品尝它们烤得焦黄的鲜美的这番享受，想必也把它们的鱼生成全得十全十美了。
+这一天在毫无杂质的欢乐中收了尾；当老农舍在暮春夕阳的余晖里再度迎候我们时，它从来没有显得这么像个家。默顿和小琼斯把那一堆鳞光闪闪的渔获分得两下称心，温妮则随我去看了鸡舍，见我们不在的这段工夫没出一点儿岔子。我对儿子说，他去收拾晚饭吃的鱼，我来挤牛奶；等末了大家坐下来，凑成的是又疲惫、又欢腾、又饥饿的一群。说真的，倘若鱼生来就是要给人吃的，那么我们品尝它们烤得焦黄的鲜美的这番享受，想必也把它们的鱼生成全得十全十美了。
 
 “哎呀，爸爸！”星期一早晨的早饭桌上，默顿嚷了起来，“咱们还没种香瓜和西瓜呢！”
 
@@ -3323,7 +3323,7 @@ This plan was carried out, and the melon seed came up in a very promising way.
 ===Chinese===
 “要我说，要是能腾出地方种瓜，玉米少种点儿也使得，”这是默顿出的主意。
 
-“我看这么办，”我接着说。“咱们早先的活计办得这样顺当，你们又帮得这样像样，这一回就由你们试着种瓜吧。今天上午赶车送你妈妈和小耗子（Mousie）到村里去，买些肉豆蔻香瓜（nutmeg muskmelon）和菲尼早熟西瓜（Phinney’s early watermelon）的种子。我在菜园向阳坡的早玉米里要上两行，每隔两穴拔掉一穴，在原处弄成又暖和又肥沃的好苗床，等你们一回来就把种子播下去。我不信玉米会给瓜藤遮太多荫；再说一等掰下嫩玉米棒子，我们就把秸秆砍掉。这样，同一块地就能收两茬。”
+“我看这么办，”我接着说。“咱们早先的活计办得这样顺当，你们又帮得这样像样，这一回就由你们试着种瓜吧。今天上午赶车送你妈妈和小耗子到村里去，买些肉豆蔻香瓜（nutmeg muskmelon）和菲尼早熟西瓜（Phinney’s early watermelon）的种子。我在菜园向阳坡的早玉米里要上两行，每隔两穴拔掉一穴，在原处弄成又暖和又肥沃的好苗床，等你们一回来就把种子播下去。我不信玉米会给瓜藤遮太多荫；再说一等掰下嫩玉米棒子，我们就把秸秆砍掉。这样，同一块地就能收两茬。”
 
 这个计划照办了，瓜种出苗的情形也十分喜人。
 
@@ -3339,7 +3339,7 @@ He laughed and said: “The Philistines are on you, sure enough. I’m busy whac
 ===Chinese===
 春去夏来的这段美丽时节，本该叫我们满心欢喜，无奈我们发现一支敌军正步步进逼——那便是一年生的杂草。我们下种的时候，泥土还褐黑而洁净；早熟菜蔬出了苗，一行行绿线清清楚楚，杂草虽然也跟着冒头，却稀稀拉拉，不足以叫人担心。如今却全变了样。杂草仿佛一夜之间凭魔法生了出来。整座园子眼看着绿成浑然一片；有些地方的菜苗几乎辨认不出，全都混在行间和四周那些长得更疯的不知名野草当中。我还看出，我们那块玉米土豆地若听凭下去，要不了多久也会绿得同远处那片草场一般无二。我开始担心，我们对付不了这千千万万的敌人：它们眼下还小，却在我们睡觉的时候一个劲儿地长，我们在这头剿灭它们，它们便在那头偷偷抢了先。
 
-我怀着近乎惊惶的心情，请琼斯先生（Mr. Jones）留意这些无声进犯的大军——它们侵入的不只是菜园和田地，还有树莓地，实在说，凡是如今种着果木的地，一处都没有放过。
+我怀着近乎惊惶的心情，请琼斯先生留意这些无声进犯的大军——它们侵入的不只是菜园和田地，还有树莓地，实在说，凡是如今种着果木的地，一处都没有放过。
 
 他笑道：“你这是叫非利士人（Philistines）围上了，千真万确。我自己这会儿也正忙着收拾他们呢，不过我想我非得来搭把手不可，因为不等割草晒草和采树莓的时节到来，你就得把这些杂草收拾得服服帖帖。今儿天暖，地里的土也算挺干。我来露一手给你瞧瞧，看转眼工夫能干出个什么名堂。对了，我再奉送你一条顶值得知道的窍门。我瞧出来了，你们把孩子们带到乡下来，可不是让他们当杂草的——光知道傻长、结籽去，你明白吧。真是了不得，杂草这东西，不管是人，还是马齿苋，多快就撒起籽来、变得寒碜了。好了，快把孩子们叫上，跟我到园子里去。”
 
@@ -3353,7 +3353,7 @@ By this time Merton and I were following his example, and in a few moments a par
 ===Chinese===
 我们很快便都到了园里，我妻子也来了，她同我一样悬心。
 
-“你瞧，”琼斯先生接着说，“胡萝卜、甜菜、洋葱这些细弱的秧垄，眼看就要叫这些还不满一寸高的杂草闷死了。玉米、豌豆和别的菜蔬也是一样。土豆倒是够壮实，一时半会儿能自己照应自己，可也撑不了多久。我看出来了，你跟默顿（Merton）想把拔草、锄地两样活儿一块儿干。嗐，这么干，这活儿你永远赶不完。就拿这畦甜菜说吧，杂草已经长得满畦都是，齐齐整整，要说哪里最稠，恰恰就在垄上，不长一双好眼力，简直找不出甜菜在哪儿。可它们就在这儿，横着穿过整畦。这会儿瞧着我。好好看上一遍示范，比从今儿讲到圣诞节、读到大年夜都顶用。你们瞧，我先动用两只手，把小垄两边的杂草统统拔掉；拔的时候要离开小甜菜下手，别惊动了它们，要让它们直挺挺、精神抖擞地立着。毛手毛脚的人拔草，会连菜苗也一齐半拔出来。小琼斯（Junior）就是挨了我一顿皮带，才把这个道理记牢的；说来也神，我抽他的脊背，倒把他的眼力和手指头都训练出来了。好了，你们瞧，这垄甜菜我已经清到畦中央，垄两边一两寸的地面也拾掇干净了。拔下来的草，我就撂在行间的空地上，不出晌午，日头就会把它们晒蔫。现在我来再清一垄。”
+“你瞧，”琼斯先生接着说，“胡萝卜、甜菜、洋葱这些细弱的秧垄，眼看就要叫这些还不满一寸高的杂草闷死了。玉米、豌豆和别的菜蔬也是一样。土豆倒是够壮实，一时半会儿能自己照应自己，可也撑不了多久。我看出来了，你跟默顿想把拔草、锄地两样活儿一块儿干。嗐，这么干，这活儿你永远赶不完。就拿这畦甜菜说吧，杂草已经长得满畦都是，齐齐整整，要说哪里最稠，恰恰就在垄上，不长一双好眼力，简直找不出甜菜在哪儿。可它们就在这儿，横着穿过整畦。这会儿瞧着我。好好看上一遍示范，比从今儿讲到圣诞节、读到大年夜都顶用。你们瞧，我先动用两只手，把小垄两边的杂草统统拔掉；拔的时候要离开小甜菜下手，别惊动了它们，要让它们直挺挺、精神抖擞地立着。毛手毛脚的人拔草，会连菜苗也一齐半拔出来。小琼斯就是挨了我一顿皮带，才把这个道理记牢的；说来也神，我抽他的脊背，倒把他的眼力和手指头都训练出来了。好了，你们瞧，这垄甜菜我已经清到畦中央，垄两边一两寸的地面也拾掇干净了。拔下来的草，我就撂在行间的空地上，不出晌午，日头就会把它们晒蔫。现在我来再清一垄。”
 
 这工夫，默顿和我已经照他的样子做起来，不多时，又有三垄各清出了一段，如法炮制。
 
@@ -3385,9 +3385,9 @@ We made good progress, and the two younger children speedily learned the knack o
 ===Chinese===
 他大笑着走了，留给我们一腔指望。
 
-“来，温妮（Winnie）、鲍勃西（Bobsey），就在我两边这儿动手。今天上午我做给你们看，明天我想就能放心让你们自己仔细地拔草了。活儿虽然急迫，果子熟透之前，每天下午照旧归你们。”
+“来，温妮、鲍勃西，就在我两边这儿动手。今天上午我做给你们看，明天我想就能放心让你们自己仔细地拔草了。活儿虽然急迫，果子熟透之前，每天下午照旧归你们。”
 
-“我也帮点忙不行吗？”小耗子（Mousie）问。
+“我也帮点忙不行吗？”小耗子问。
 
 我望着她那热切而怅然的小脸，却口气坚决地说：“现在不行，亲爱的。日头太毒。也许傍晚可以让你干一点儿。你在家里帮妈妈做事，也就是出了你的一份力了。”
 
@@ -3449,7 +3449,7 @@ Then Merton got up, saying that he felt as “fresh as if he had had a night’s
 ===Chinese===
 “唉，我这体贴的夏娃（Eve），”我说，“我发现，我们这个现代的伊甸园，要叫人赔上数不清的腰酸背痛呢。”
 
-“只要你肯这样爱惜自己，也就省得我心疼了。罗伯特（Robert），你有志气，却干不惯这种活儿。求你千万别傻到忘了菜蔬跟你们爷儿俩相比，究竟哪个值钱。老实说吧”（她递来一个娇嗔的眼色），“我宁可少收几蒲式耳，也不肯少了你和默顿；”说着她坐下身来，硬叫我闲了一个钟头。
+“只要你肯这样爱惜自己，也就省得我心疼了。罗伯特，你有志气，却干不惯这种活儿。求你千万别傻到忘了菜蔬跟你们爷儿俩相比，究竟哪个值钱。老实说吧”（她递来一个娇嗔的眼色），“我宁可少收几蒲式耳，也不肯少了你和默顿；”说着她坐下身来，硬叫我闲了一个钟头。
 
 随后默顿爬起来，说自己觉得“神清气爽，就像睡过了一整夜”；趁着一天里凉快的时辰，我们干出的活儿，反比一味死撑着干要多。
 
@@ -3493,7 +3493,7 @@ Now, looking out, I saw that the needful watering was not coming from a passing 
 ===Chinese===
 那个把我们带到六月中旬跟前的星期六夜晚，真是备受欢迎。此前连日的劳作辛苦，却也卓有成效，杂草已被成百万地剿杀。我们的庄稼大半出苗良好，长得喜人。锄玉米的时候，少数缺苗的穴都补种过了；此刻，恰似打赢了战役头一场大胜仗的士兵，我们正满心情愿要痛享一番歇息。
 
-第二天清晨，我们在细雨轻柔的滴答声中醒来，只觉得这场歇息愈发的可喜。前些日子异常干燥炎热，青草和娇嫩的菜蔬都开始受熬煎了。我心里还惦着树莓，它们正打花谢走向坐果。中耕机已经从树莓地里过了一遍；就在头天傍晚，默顿（Merton）和我刚锄净了才冒头的杂草和多余的根出条。我忧心忡忡地留意到，恰恰在果子坐胎的当口，泥土——尤其是株丛四周——已经渐渐干了起来。
+第二天清晨，我们在细雨轻柔的滴答声中醒来，只觉得这场歇息愈发的可喜。前些日子异常干燥炎热，青草和娇嫩的菜蔬都开始受熬煎了。我心里还惦着树莓，它们正打花谢走向坐果。中耕机已经从树莓地里过了一遍；就在头天傍晚，默顿和我刚锄净了才冒头的杂草和多余的根出条。我忧心忡忡地留意到，恰恰在果子坐胎的当口，泥土——尤其是株丛四周——已经渐渐干了起来。
 
 此刻向窗外一望，只见这场急需的浇灌并非过路阵雨所能顶替。铅灰色的浓云从天这边一直铺到天那边；雨下得温柔而绵密，是一场安安静静的夏雨，而且显然已经落了好几个钟头。空气馥郁芬芳，我把门窗全数敞开。这是真正的六月香氛，任何人工都蒸馏不出来；末了，大家坐下来吃早饭——桌上就有几分钟前刚从自家菜园里拔来的脆生生的小萝卜——我们只觉得，大自然正接着我们过去一星期的活计干下去，那副光景叫人满心感激。天气温暖，我们并不怕潮气。门窗就这样敞着，好领略那醉人的气息，听雨声叮咚如乐；雨落得那样轻柔，鸟儿照旧唱得同平日一样欢。
 
@@ -3511,13 +3511,13 @@ The clouds gave us a more and more copious downfall as the day advanced, and I s
 ===Chinese===
 孩子们到门廊里来陪我；妻子笑着走出来，一只手搭上我的肩头说：“可你还没熬过七月和八月呢。”
 
-小耗子（Mousie）把两只手伸在暖融融的雨里，说道：“我觉得这雨好像也要叫我长个儿似的。瞧上面那些青樱桃，雨点一打上去，它们就一颠一颠地点头。”
+小耗子把两只手伸在暖融融的雨里，说道：“我觉得这雨好像也要叫我长个儿似的。瞧上面那些青樱桃，雨点一打上去，它们就一颠一颠地点头。”
 
-“下雨天对鸡可不好，”温妮（Winnie）将信将疑地说。
+“下雨天对鸡可不好，”温妮将信将疑地说。
 
 “淋不坏它们，”我回答，“我把它们喂得足足的，它们犯不着冒雨出去觅食。”
 
-天色越晚，云头给我们的雨越发丰沛。我坐在门廊里歇息，怀着自觉的感激，看大自然何等美妙地推进我们全部的劳作，成全我们的盼愿。这场雨会大大增添老枣红马和母牛的干草收成；会催着我的菜蔬迅速走向成熟；顶要好的一项，是把树莓地浸得透透彻彻，果子便几乎万无一失了。我们这小块地上如此，邻居琼斯先生（Mr. Jones）的农场上如此，千万别处也都如此。这一天多半时光，妻子都陪我坐着；我确确实实觉得，我们心中的感念，便是一种蒙悦纳的敬拜。下午四点光景，西边天际放亮，乌云不久便告消散，太阳短暂露了一下面，光辉丝毫不减，把枝叶草尖上无数雨珠化作颗颗宝石——实实在在是至纯之水凝成的宝石。鸟啭几近如醉如狂；终于获准出门的孩子们，欢声与鸟鸣争起高下来。
+天色越晚，云头给我们的雨越发丰沛。我坐在门廊里歇息，怀着自觉的感激，看大自然何等美妙地推进我们全部的劳作，成全我们的盼愿。这场雨会大大增添老枣红马和母牛的干草收成；会催着我的菜蔬迅速走向成熟；顶要好的一项，是把树莓地浸得透透彻彻，果子便几乎万无一失了。我们这小块地上如此，邻居琼斯先生的农场上如此，千万别处也都如此。这一天多半时光，妻子都陪我坐着；我确确实实觉得，我们心中的感念，便是一种蒙悦纳的敬拜。下午四点光景，西边天际放亮，乌云不久便告消散，太阳短暂露了一下面，光辉丝毫不减，把枝叶草尖上无数雨珠化作颗颗宝石——实实在在是至纯之水凝成的宝石。鸟啭几近如醉如狂；终于获准出门的孩子们，欢声与鸟鸣争起高下来。
 
 ===Original===
 "Let July and August—yes, and bleak January—bring what they may," I said to my wife, "nevertheless, this is Eden."
@@ -3529,13 +3529,13 @@ I found that Brindle in the pasture hadn't minded the rain, but only appeared th
 "There will be lively times for us when we must get a dozen bushels a day, like these, off to Mr. Bogart."
 
 ===Chinese===
-“随它七月八月——是啊，哪怕还有寒气砭骨的一月——爱带来什么都带来吧，”我对妻子说，“不管怎样，这里是伊甸园（Eden）。”
+“随它七月八月——是啊，哪怕还有寒气砭骨的一月——爱带来什么都带来吧，”我对妻子说，“不管怎样，这里是伊甸园。”
 
 尽管小径泥泞，我们还是拣着脚下的路，绕园子走了一遍，眼见菜秧子们在短短几个钟头里蹿起的长势，欢喜得连声惊叹；田野那一头，一行行玉米和土豆现出青翠而刚劲的轮廓。
 
-我发现牧场上的花斑牛（Brindle）压根没把雨放在心上，反倒显得毛色愈加油亮。末了我进屋吃晚饭，递给妻子一把浆果，她和孩子们见了都惊叹出声。园中草莓的各个品种，我都留了十二株让它们结果，好对果子的情形有个数；其余植株的花，一露头便摘掉，好叫养分丝毫不动地全拿去养新苗。两个早熟品种已有几颗果子熟了，还发现知更鸟已经先来尝过鲜。至少论个头，它们同田里的野果一比，实在惊人；我便说道：
+我发现牧场上的花斑儿压根没把雨放在心上，反倒显得毛色愈加油亮。末了我进屋吃晚饭，递给妻子一把浆果，她和孩子们见了都惊叹出声。园中草莓的各个品种，我都留了十二株让它们结果，好对果子的情形有个数；其余植株的花，一露头便摘掉，好叫养分丝毫不动地全拿去养新苗。两个早熟品种已有几颗果子熟了，还发现知更鸟已经先来尝过鲜。至少论个头，它们同田里的野果一比，实在惊人；我便说道：
 
-“等哪天我们非得一天装上十二蒲式耳这样的草莓，送博加特先生（Mr. Bogart）那儿去，可有我们热闹的了。”
+“等哪天我们非得一天装上十二蒲式耳这样的草莓，送博加特先生那儿去，可有我们热闹的了。”
 
 ===Original===
 The children, then, thought it would be the greatest fun in the world. By the time supper was over, Mr. Jones and Junior appeared, and my neighbor said in hearty goodwill:
@@ -3547,7 +3547,7 @@ I soon perceived that our enemies, the weeds, had millions in reserve, and on Mo
 As the ground dried after the rain, a light crust formed on the surface, and in the wetter portions it was even inclined to bake or crack. I was surprised at the almost magical effect of breaking up the crust and making the soil loose and mellow by cultivation. The letting in of air and light caused the plants to grow with wonderful vigor.
 
 ===Chinese===
-孩子们一听，都觉着这准是天底下顶有趣的事。晚饭刚罢，琼斯先生和小琼斯（Junior）就露面了，我的邻居一片热诚地说：
+孩子们一听，都觉着这准是天底下顶有趣的事。晚饭刚罢，琼斯先生和小琼斯就露面了，我的邻居一片热诚地说：
 
 “达勒姆先生，你的中耕赶得正是节骨眼。这场雨就是实打实的一百块钱，进了你的腰包，也进了我的。”
 
@@ -3571,7 +3571,7 @@ That afternoon I mixed a heaping tablespoonful of the hellebore through the cont
 
 照书上的指点，我吩咐道：“默顿，妈妈想进村一趟。你赶车送她和小耗子下去，到药店里买两磅白藜芦，再买一磅巴黎绿——我发现土豆甲虫已经密得用手捉不过来了。记住，这两样都是毒药，巴黎绿更是烈性的。叫人仔细包好，别让它们挨着别的东西。你回来就交给我保管。另外，再买一把新的大洒水壶。”
 
-那天下午，我把冒尖的一汤匙藜芦掺进洒水壶的水里——壶身上我已漆了“毒药”两个字。拿这药水，凡是找见虫子的灌木丛，我都喷了个透；第二天早晨，我们发现这些敌人多半已经毙命，好不痛快。可是仍有漏网的，又有新孵出来的；我们看出，要保住红醋栗，唯有时时刻刻警戒。每晚我们都把灌木丛巡查一遍，直到果子将近成熟；凡见着那些可恶的小害虫，就地赏它一剂。另一把壶我也漆上“毒药”，底下另添几道短杠，表明它只许用来配巴黎绿。照我那本书所说，一小茶匙这烈性药剂，足够兑一只普通木桶盛的清水。这种毒药我收在鲍勃西（Bobsey）够不着的地方——说实在的，除了我自己，谁也别想拿到；靠着它，土豆甲虫连同幼虫也一并剿灭了。世上别处情形如何我不敢说，可在我们这一带，千真万确：唯有敏捷而明智的努力，才能确保成功。
+那天下午，我把冒尖的一汤匙藜芦掺进洒水壶的水里——壶身上我已漆了“毒药”两个字。拿这药水，凡是找见虫子的灌木丛，我都喷了个透；第二天早晨，我们发现这些敌人多半已经毙命，好不痛快。可是仍有漏网的，又有新孵出来的；我们看出，要保住红醋栗，唯有时时刻刻警戒。每晚我们都把灌木丛巡查一遍，直到果子将近成熟；凡见着那些可恶的小害虫，就地赏它一剂。另一把壶我也漆上“毒药”，底下另添几道短杠，表明它只许用来配巴黎绿。照我那本书所说，一小茶匙这烈性药剂，足够兑一只普通木桶盛的清水。这种毒药我收在鲍勃西够不着的地方——说实在的，除了我自己，谁也别想拿到；靠着它，土豆甲虫连同幼虫也一并剿灭了。世上别处情形如何我不敢说，可在我们这一带，千真万确：唯有敏捷而明智的努力，才能确保成功。
 
 ## XXXII Cherries, Berries, and Berry-Thieves / XXXII 樱桃、莓果与偷莓贼
 
@@ -3583,11 +3583,11 @@ After supper I went over and asked Mr. Jones about these children, and he replie
 “Mr. Durham, steer clear of those people. You know there are certain varmints on a farm to which we give a wide berth and kill ’em when we can. Of course we can’t kill off this family, although a good contribution could be taken up any day to move ’em a hundred miles away. Still about everybody gives ’em a wide berth, and is civil to their faces. They’ll rob you more or less, and you might as well make up your mind to it, and let ’em alone.”
 
 ===Chinese===
-这一两晚之后，我们便领教了：即便躲在我们这处僻静的角落，也未能逃开城市生活的种种危险。温妮（Winnie）和鲍勃西（Bobsey）出去寻草莓游逛的时候，遇见了另外两个孩子，而且刚一结识，就幸运地把他们带到了家里。我一见那陌生姑娘，便认出她是梅莉茜·达格茨（Melissa Daggett）一类的乡下翻版；而那个同鲍勃西年纪相仿的小顽童，竟当着我的面毫无顾忌地满口脏话。我疑心这可怜的小野人嘴里也吐不出什么更好的语言。我和气然而坚决地告诉他们，不经我的许可，不许再踏进我们这个地方。
+这一两晚之后，我们便领教了：即便躲在我们这处僻静的角落，也未能逃开城市生活的种种危险。温妮和鲍勃西出去寻草莓游逛的时候，遇见了另外两个孩子，而且刚一结识，就幸运地把他们带到了家里。我一见那陌生姑娘，便认出她是梅莉茜·达格茨一类的乡下翻版；而那个同鲍勃西年纪相仿的小顽童，竟当着我的面毫无顾忌地满口脏话。我疑心这可怜的小野人嘴里也吐不出什么更好的语言。我和气然而坚决地告诉他们，不经我的许可，不许再踏进我们这个地方。
 
-晚饭后我过去问琼斯先生（Mr. Jones），这几个孩子是什么来路。他先朝四下里张望，确信没有旁人听见，才意味深长地答道：
+晚饭后我过去问琼斯先生，这几个孩子是什么来路。他先朝四下里张望，确信没有旁人听见，才意味深长地答道：
 
-“达勒姆先生（Mr. Durham），那路人你可得避而远之。你知道，农场上总有那么几种祸害，我们向来绕着走，能除掉的时候就除掉。这一家子我们当然没法除掉，虽说随便哪一天都募得起一笔可观的捐款，把他们送到一百英里以外去。话虽如此，差不多人人见了他们都绕道走，当面倒还客客气气。他们多少要偷你一点，你索性认了这件事，别去招惹他们。”
+“达勒姆先生，那路人你可得避而远之。你知道，农场上总有那么几种祸害，我们向来绕着走，能除掉的时候就除掉。这一家子我们当然没法除掉，虽说随便哪一天都募得起一笔可观的捐款，把他们送到一百英里以外去。话虽如此，差不多人人见了他们都绕道走，当面倒还客客气气。他们多少要偷你一点，你索性认了这件事，别去招惹他们。”
 
 ===Original===
 “Suppose I don’t let them alone?”
@@ -3601,7 +3601,7 @@ After supper I went over and asked Mr. Jones about these children, and he replie
 ===Chinese===
 “倘若我不随他们去呢？”
 
-“嗯——记着，这话只在你我之间说——这一带烧过谷仓。放火的人个个心安理得，可什么证据也抓不着。你的牛啊马啊，也说不定哪天突然就死了。你要是招了他们的恨，会出什么样的‘意外’，谁也说不准。”
+“嗯——记着，这话只在你我之间说——这一带烧过谷仓。谁放的火，大伙儿心里都有数，可什么证据也抓不着。你的牛啊马啊，也说不定哪天突然就死了。你要是招了他们的恨，会出什么样的‘意外’，谁也说不准。”
 
 “对这一家人，我可不能照你说的法子办，”我略想了想，说道，“依我看，这事两头都不对。一头，人们把他们当法外之徒看待，这本身就会把他们真逼成法外之徒；另一头，又听任他们勒索一种变相的买路钱，犯了事也逍遥法外。当然，我一定要让孩子离他们远远的；可只要有机会，我会对这一家表示善意；他们若来侵害我，我就尽力依法究办，一追到底。”
 
@@ -3629,11 +3629,11 @@ I had bought a number of old Mr. Jamison’s crates, had painted out his name an
 The corn and potatoes were becoming weedy again. This time I made use of a light plow, Merton leading old Bay as at first. Then, with our hoes, we gave the rows a final dressing out. By the time we had finished, some of our grass was fit to cut, the raspberries needed a careful picking over, and the cherries on one tree were ready for market. The children and robins had already feasted, but I was hungry for a check from New York.
 
 ===Chinese===
-这个季节顶要紧的农事，眼看就要到了。樱桃鼓胀得飞快；红醋栗渐渐泛红，已经被评定为“做馅饼很好了”；一天早晨，默顿（Merton）捧着一颗“高地耐寒”（Highland Hardy）品种的红树莓，冲进屋里来。我暗自欢喜：不久之后，博加特先生（Mr. Bogart）给我的就不光是指导，还会有别的进项了；因为尽管我们处处节俭，我的本钱却长年不断地往外流，我们一心巴望着时来运转。
+这个季节顶要紧的农事，眼看就要到了。樱桃鼓胀得飞快；红醋栗渐渐泛红，已经被评定为“做馅饼很好了”；一天早晨，默顿捧着一颗“海兰哈迪”品种的红树莓，冲进屋里来。我暗自欢喜：不久之后，博加特先生给我的就不光是指导，还会有别的进项了；因为尽管我们处处节俭，我的本钱却长年不断地往外流，我们一心巴望着时来运转。
 
-我买下了老贾姆森先生（Mr. Jamison）的几只板条箱，用油漆涂掉箱上他的名字，换上了我的。这时我写信给博加特先生，要一批最适合装运樱桃、红醋栗和树莓的包装。装樱桃用的，他寄来约莫一配克一只的篮子。这种篮子便宜得很，可以连篮带果一并出卖。装红醋栗的，寄来的是装有二十四只夸脱篮的板条箱。他信上说，这种箱子这一季还能装黑帽树莓（blackcaps），明年还能装草莓。红树莓用的则是全然不同的板条箱，里面盛着只装半品脱果子的小篮。这些包装寄来的数量有限，因为他说，只要拍个电报，当天就能再运一批来。
+我买下了老贾米森先生的几只板条箱，用油漆涂掉箱上他的名字，换上了我的。这时我写信给博加特先生，要一批最适合装运樱桃、红醋栗和树莓的包装。装樱桃用的，他寄来约莫一配克一只的篮子。这种篮子便宜得很，可以连篮带果一并出卖。装红醋栗的，寄来的是装有二十四只夸脱篮的板条箱。他信上说，这种箱子这一季还能装黑帽树莓，明年还能装草莓。红树莓用的则是全然不同的板条箱，里面盛着只装半品脱果子的小篮。这些包装寄来的数量有限，因为他说，只要拍个电报，当天就能再运一批来。
 
-玉米和马铃薯地里又长起草来。这一回我用的是轻犁，仍像当初那样，由默顿牵着老枣红马（old Bay）在前头走。随后我们又用锄头把垄间最后清理了一遍。活刚干完，我们的草场已有一部分可以开割，树莓需要细心拣摘一遍，有一棵树上的樱桃也可以应市了。孩子们和知更鸟早已大饱口福，我馋的却是一张从纽约寄来的支票。
+玉米和马铃薯地里又长起草来。这一回我用的是轻犁，仍像当初那样，由默顿牵着老枣红马在前头走。随后我们又用锄头把垄间最后清理了一遍。活刚干完，我们的草场已有一部分可以开割，树莓需要细心拣摘一遍，有一棵树上的樱桃也可以应市了。孩子们和知更鸟早已大饱口福，我馋的却是一张从纽约寄来的支票。
 
 ===Original===
 I had long since decided not to attempt to carry on haying alone at this critical season, but had hired a man, too aged to hold his own among the harvesters on the neighboring farms. Mr. Jones had said of him: “He’s a careful, trusty old fellow, who can do a good day’s work yet if you don’t hurry him. Most of your grass is in the meadow, some parts fit to cut before the others. Let the old man begin and mow what he can, every day. Then you won’t have to cure and get in a great lot of hay all at once, and perhaps, too, when your raspberries most need pickin’.”
@@ -3647,7 +3647,7 @@ On the last day of June we gathered a crate of early raspberries and eight baske
 
 于是，在六月末的几天里，老杰科克斯先生（Mr. Jacox）以适中的工钱应雇而来，到高处的旱地上挥镰开割。草由我摊开翻晒，干了便耙拢起来；凭着默顿搭手，加上运货马车上现凑的一个粗陋草架，干草渐渐运进了谷仓。这桩活只占去一天里的一部分；其余的时间，便用来料理园子和采摘果子。
 
-六月的最后一天，我们收了一箱早树莓、八篮樱桃。下午凉快下来的时候，这些果子装上了马车；我带着妻子和三个小的，赶到梅兹维尔码头（Maizeville Landing），把头一批货发给博加特先生。
+六月的最后一天，我们收了一箱早树莓、八篮樱桃。下午凉快下来的时候，这些果子装上了马车；我带着妻子和三个小的，赶到梅兹维尔码头，把头一批货发给博加特先生。
 
 ===Original===
 “We are ‘p’oducers,’ at last, as Bobsey said,” I cried, joyously. “And I trust that this small beginning will end in such big loads as will leave us no room for wife and children, but will eventually give them a carriage to ride in.”
@@ -3657,7 +3657,7 @@ Merton remained on guard to watch our precious ripening fruit.
 After our departure he began a vigilant patrol of the place, feeling much like a sentinel left on guard. About sundown, he told me, as he was passing through the raspberry field, he thought he caught a glimpse of an old straw hat dodging down behind the bushes. He bounded toward the spot, a moment later confronting three children with tin pails. The two younger proved to be Winnie’s objectionable acquaintances that I had told to keep off the place. The eldest was a boy, not far from Merton’s age, and had justly won the name of being the worst boy in the region. All were the children of the dangerous neighbor against whom Mr. Jones had warned me.
 
 ===Chinese===
-“咱们终于是‘生厂者’啦——这是鲍勃西的说法，”我喜滋滋地大声说。“我指望这个小小的开头，日后会变成满满当当的大车装载，挤得车上再腾不出妻子孩子的座位，到头来，却好给他们换一辆出行的马车来坐。”
+“咱们终于是‘生产者’啦——这是鲍勃西的说法，”我喜滋滋地大声说。“我指望这个小小的开头，日后会变成满满当当的大车装载，挤得车上再腾不出妻子孩子的座位，到头来，却好给他们换一辆出行的马车来坐。”
 
 默顿留下来守卫，看护我们那些宝贝似的、正在成熟的果子。
 
@@ -3689,11 +3689,11 @@ Fortunately, this ally was coming along the road toward our house, and he gave a
 The vagrants, apparently, had a wholesome fear of John Jones, junior, for, on hearing his voice, they beat a hurried retreat; but knowing that no one was at the house, and in the spirit of revengeful mischief, they took their flight in that direction. Seeing Mousie’s flowerbed, they ran and jumped upon that, breaking down half the plants, then dashed off through the coops, releasing the hens, and scattering the broods of chickens. Merton and Junior, who for a few moments had lost sight of the invaders in the thick raspberry bushes, were now in hot pursuit, and would have caught them again, had they not seen a man coming up the lane, accompanied by a big dog. Junior laid a hand on headlong Merton, whose blood was now at boiling heat, and said, “Stop.”
 
 ===Chinese===
-接着两人扭作一团。他的对手虽然更沉些，默顿自忖本来打得赢他，怎奈那两个小强盗像猫一样连抓带咬，一齐扑到他身上。眼见自己渐渐吃了亏，他出于本能，高声呼唤他那位忠实的朋友小琼斯（Junior）。
+接着两人扭作一团。他的对手虽然更沉些，默顿自忖本来打得赢他，怎奈那两个小强盗像猫一样连抓带咬，一齐扑到他身上。眼见自己渐渐吃了亏，他出于本能，高声呼唤他那位忠实的朋友小琼斯。
 
 幸好这位援军正沿着大路朝我们家走来，闻声高高地应了一声。
 
-显然，这伙流浪儿对约翰·琼斯家的小琼斯着实有些忌惮，一听见他的喊声，便仓皇后撤；可他们知道家里没有人，又存着报复捣乱的心，便朝那个方向逃去。一看见小耗子（Mousie）的花圃，他们就跑过去从上面一路践踏，踏坏了半畦花草；跟着又冲过鸡笼，放走了母鸡，惊得一群群小鸡四散奔逃。默顿和小琼斯方才在茂密的树莓丛里一时望不见这些入侵者的踪影，此刻已紧紧追了上来，眼看又要抓住他们，却见巷口走来一个男人，还带着一条大狗。小琼斯一把按住直往前冲的默顿——他的血此刻正烧得滚沸——说道：“站住。”
+显然，这伙流浪儿对约翰·琼斯家的小琼斯着实有些忌惮，一听见他的喊声，便仓皇后撤；可他们知道家里没有人，又存着报复捣乱的心，便朝那个方向逃去。一看见小耗子的花圃，他们就跑过去从上面一路践踏，踏坏了半畦花草；跟着又冲过鸡笼，放走了母鸡，惊得一群群小鸡四散奔逃。默顿和小琼斯方才在茂密的树莓丛里一时望不见这些入侵者的踪影，此刻已紧紧追了上来，眼看又要抓住他们，却见巷口走来一个男人，还带着一条大狗。小琼斯一把按住直往前冲的默顿——他的血此刻正烧得滚沸——说道：“站住。”
 
 ## XXXIII Given His Choice / XXXIII 得到一个选择
 
@@ -3707,7 +3707,7 @@ Merton, however, was almost reckless from anger and a sense of unprovoked wrong,
 "See here, Merton," said Junior, firmly, "shoot the dog if they set him on us, but never fire at a human being. You'd better give me the gun; I am cooler than you are."
 
 ===Chinese===
-小琼斯（Junior）把默顿（Merton）那股冒冒失失、来意汹汹的冲劲猛地拦住，自有他充分的理由。顺着小路走来的那个男人带着一条凶恶的狗，正是那一群缺乏管教的孩子的父亲。他对自己那伙孩子洗劫我们的果子会落个什么下场，心里也有些不踏实，便穿过田地步行过来，好亲自到场给他们壮胆，或是替他们撤退打掩护——而这一回，这掩护他打得着实彻底。
+小琼斯把默顿那股冒冒失失、来意汹汹的冲劲猛地拦住，自有他充分的理由。顺着小路走来的那个男人带着一条凶恶的狗，正是那一群缺乏管教的孩子的父亲。他对自己那伙孩子洗劫我们的果子会落个什么下场，心里也有些不踏实，便穿过田地步行过来，好亲自到场给他们壮胆，或是替他们撤退打掩护——而这一回，这掩护他打得着实彻底。
 
 小琼斯没费多少口舌，就让我的儿子明白了：照他自己的说法，他们两个不是“那两个畜生”的对手；他还添了一句：“那人比狗还坏。”
 
@@ -3727,9 +3727,9 @@ All this was related to me after nightfall, when I returned with my wife and you
 ===Chinese===
 不过，那件家伙到底没有用上。那男人朝他们挥舞拳头，他的孩子们则肆意辱骂，满口粗话地奚落不休。那条狗倒是承袭了主人的凶劲，没承袭主人的算计，径直朝两个孩子扑去，却被唤了回去。我们这些不受欢迎的邻居，就这样大摇大摆、慢悠悠地走掉了。
 
-这一切是入夜以后才讲给我听的，那时我正带着妻子和年幼的孩子们从梅兹维尔码头（Maizeville Landing）回来。我承认，默顿的怒气我感同身受，虽然我听的时候一声不响。
+这一切是入夜以后才讲给我听的，那时我正带着妻子和年幼的孩子们从梅兹维尔码头回来。我承认，默顿的怒气我感同身受，虽然我听的时候一声不响。
 
-“罗伯特（Robert），你一生气，脸色就发白，”妻子说，“我看那才是最危险的一种火——白热的火。这件事别太往心里去。咱们可冒不起招惹这伙可憎的人的险。琼斯先生（Mr. Jones）是怎么议论他们的，你知道。”
+“罗伯特，你一生气，脸色就发白，”妻子说，“我看那才是最危险的一种火——白热的火。这件事别太往心里去。咱们可冒不起招惹这伙可憎的人的险。琼斯先生是怎么议论他们的，你知道。”
 
 “这个问题，二十四小时之内必须了断！”我答道，“那家伙和他一家是四邻八舍的祸害，人人都在一种低声下气的恐惧里过日子。如今，这地方究竟还要不要体面、要不要法律和秩序，街坊们必须对这个问题说一声‘要’或者‘不要’。默顿，去把马卸下来。小琼斯，跟我来；我这就去见你父亲。”
 
@@ -3745,11 +3745,11 @@ I found Mr. Jones sleepy and about to retire, but his blue eyes were soon wide o
 ===Chinese===
 琼斯先生这时睡意正浓，正要歇息，可他那双蓝眼睛很快便睁大了，眼里燃起一簇怒火。
 
-“达勒姆先生（Mr. Durham），您这事对待得可真平静，”他说，“换了我，可平静不到这个份上。”
+“达勒姆先生，您这事对待得可真平静，”他说，“换了我，可平静不到这个份上。”
 
 “这件事我一分钟也不打算干生气，我要动手。你和别的街坊要决定的只有一件事：肯不肯跟我一道动手？明天我就到这个巴格利（Bagley）的家里去，给他自己选择：要么，打现在起做个守规矩、遵法律的人；要么，就由我出面送他见官法办。你说过，你肯定他烧过谷仓，早成了这一带人人谈之色变的祸星。听着，我可不乐意住在一片让一群比野蛮印第安人好不了多少的家伙搅得乌烟瘴气的地方。身为男子汉，这般受辱受害，我的血性咽不下去。再说，这一带的乡亲也早该除一除这个祸害了。”
 
-“你说得对，罗伯特·达勒姆！”琼斯先生霍地站起身，向我伸出手来。“由着这个泼皮作践，我心里早就憋屈，旁人也都一样。你明天去，我一定奉陪，罗林斯（Rollins）也会去。前儿夜里他的鸡窝遭了偷，他顺着脚印一直追到巴格利家跟前。他说他的耐性已经使到头了。这地方只缺一个领头的把四邻唤起来；可让初来乍到的你打头阵，我们脸上实在不光彩。”
+“你说得对，罗伯特·达勒姆！”琼斯先生霍地站起身，向我伸出手来。“由着这个泼皮作践，我心里早就憋屈，旁人也都一样。你明天去，我一定奉陪，罗林斯也会去。前儿夜里他的鸡窝遭了偷，他顺着脚印一直追到巴格利家跟前。他说他的耐性已经使到头了。这地方只缺一个领头的把四邻唤起来；可让初来乍到的你打头阵，我们脸上实在不光彩。”
 
 ===Original===
 "Very well," I said, "it's for you and your neighbors to show now how much grit and manhood you have. I shall start for Bagley's house at nine tomorrow. Of course I shall be glad to have company, and if he sees that the people will not stand any more of his rascality, he'll be more apt to behave himself or else clear out."
@@ -3845,7 +3845,7 @@ Ominous murmurs were arising from all my neighbors, and Mr. Jones now came out s
 The man and the children followed me wonderingly. I sat down and looked the man steadily in the eye for a moment.
 
 ===Chinese===
-“进来吧，巴格利先生（Mr. Bagley），”我说，“把孩子们都带上。我要跟你们大家谈一谈。默顿（Merton），你跟小琼斯（Junior）回家去。”
+“进来吧，巴格利先生，”我说，“把孩子们都带上。我要跟你们大家谈一谈。默顿，你跟小琼斯回家去。”
 
 “可是，爸爸——”他提出异议。
 
@@ -3865,7 +3865,7 @@ The man and the children followed me wonderingly. I sat down and looked the man 
 
 “您有那么硬的后援撑着，想来不会怕。”他回答，语气有些发虚。
 
-“昨儿晚上到家以后，我就对琼斯先生（Mr. Jones）说过，要是没人肯站在我一边，我就一个人把这件事斗到底。可你也看见了，街坊们已经忍到了头。巴格利先生，我留下来不是为了吓唬你。那一套已经够多了，放话的还是些顶坚决、顶动怒的人。我想给你和你一家一个机会。你如今走到了岔路口，两条路，你必须拣一条走。这由不得你。你和你的孩子们，再不许偷摸，再不许四处游荡。这是定了的。你要是搬到别处，重开这号可怜巴巴的日子，很快还会落到同一个下场：你和你儿子会被关进监狱，押去服苦役。你何不打定主意，像个体面人那样，靠自己的力气养活自己和家人？你瞧瞧这几个孩子。你把他们往什么道上带呢？——往右边这条道走。拿出全部力气来，我会帮你。过去的账我一概不算，还要帮你变成一个受人敬重的公民。”
+“昨儿晚上到家以后，我就对琼斯先生说过，要是没人肯站在我一边，我就一个人把这件事斗到底。可你也看见了，街坊们已经忍到了头。巴格利先生，我留下来不是为了吓唬你。那一套已经够多了，放话的还是些顶坚决、顶动怒的人。我想给你和你一家一个机会。你如今走到了岔路口，两条路，你必须拣一条走。这由不得你。你和你的孩子们，再不许偷摸，再不许四处游荡。这是定了的。你要是搬到别处，重开这号可怜巴巴的日子，很快还会落到同一个下场：你和你儿子会被关进监狱，押去服苦役。你何不打定主意，像个体面人那样，靠自己的力气养活自己和家人？你瞧瞧这几个孩子。你把他们往什么道上带呢？——往右边这条道走。拿出全部力气来，我会帮你。过去的账我一概不算，还要帮你变成一个受人敬重的公民。”
 
 ===Original===
 "Oh, Hank, do be a man, now that Mr. Durham gives you a chance," sobbed his wife; "you know we've been living badly."
@@ -3875,7 +3875,7 @@ The man and the children followed me wonderingly. I sat down and looked the man 
 The man showed his emotion by a slight tremor only, and after a moment's thoughtful hesitation he took my hand and said, in a hoarse, choking voice: "You've got a claim on me now which all the rest couldn't git, even if they put a rope around my neck. I s'pose I have lived like a brute, but I've been treated like one, too."
 
 ===Chinese===
-“哦，汉克（Hank），如今达勒姆先生（Mr. Durham）给了你一个机会，你可千万要做个男子汉啊，”他的妻子呜咽道，“你也知道，咱们这日子过得不像话。”
+“哦，汉克（Hank），如今达勒姆先生给了你一个机会，你可千万要做个男子汉啊，”他的妻子呜咽道，“你也知道，咱们这日子过得不像话。”
 
 “正是这话，巴格利。这些问题必须由你自己拿主意。只要你肯试着做一个男子汉，我就把手伸给你，扶你一把。我那点信仰虽说浅薄，却要求我：只要力所能及，就不能眼看着一个人往邪路上滑。你若肯拣右边这条路，拿出全部力气来——我的手就在这儿。”
 
@@ -3917,9 +3917,9 @@ My wife, Merton, and tenderhearted Mousie were at the head of the lane watching 
 
 几分钟以后，好些街坊大为惊讶，看见巴格利和我并肩沿大路走去。
 
-我妻子、默顿，还有心肠软的小耗子（Mousie），正在车道口上守望着我。见我们走近，他们放了心，又满腹狐疑地回到屋里，在门口迎住我们。
+我妻子、默顿，还有心肠软的小耗子，正在车道口上守望着我。见我们走近，他们放了心，又满腹狐疑地回到屋里，在门口迎住我们。
 
-“这位是达勒姆太太（Mrs. Durham），”我说，“亲爱的，请给巴格利先生十磅面粉，再给一块腌猪肉。巴格利先生，等你吃过午饭，我就等着你过来，咱们已经讲定了。还有，你要是把那条狗拴起来，或者，更好一点，一斧子结果了它，达勒姆太太就肯下去一趟，跟你太太商量怎么把你那些孩子拾掇利落。”
+“这位是达勒姆太太，”我说，“亲爱的，请给巴格利先生十磅面粉，再给一块腌猪肉。巴格利先生，等你吃过午饭，我就等着你过来，咱们已经讲定了。还有，你要是把那条狗拴起来，或者，更好一点，一斧子结果了它，达勒姆太太就肯下去一趟，跟你太太商量怎么把你那些孩子拾掇利落。”
 
 ===Original===
 Winifred gave me a pleased, intelligent look, and said, "Come in, Mr. Bagley;" while Merton and I hastened away to catch up with neglected work.
@@ -3931,7 +3931,7 @@ Winifred gave me a pleased, intelligent look, and said, "Come in, Mr. Bagley;" w
 "Will you come and see my wife?" he asked.
 
 ===Chinese===
-温妮弗蕾德（Winifred）给了我一个欣喜而又心领神会的眼色，说了声“巴格利先生，请进”；默顿和我便赶紧走开，去补做耽误下的活计。
+温妮弗蕾德给了我一个欣喜而又心领神会的眼色，说了声“巴格利先生，请进”；默顿和我便赶紧走开，去补做耽误下的活计。
 
 “你男人待我真好。”那男人没头没脑地说。
 
@@ -3985,7 +3985,7 @@ My wife beamed and nodded at me. "I'm not going to say anything to set you up to
 "It isn't solved yet," I replied. "We have only started Bagley and his people on the right road. It will require much patience and good management to keep them there. I rather think you'll have the hardest part of the problem yet on your hands. I have little time for problems now, however, except that of making the most of this season of rapid growth and harvest. I declare I'm almost bewildered when I see how much there is to be done on every side. Children, we must all act like soldiers in the middle of a fight. Every stroke must tell. Now, we'll hold a council of war, so as to make the most of the afternoon's work. Merton, how are the raspberries?"
 
 ===Chinese===
-“这活我包下了，达勒姆先生。您把手伸给了我，我要让您瞧瞧，这个比整个梅兹维尔（Maizeville）连吓带吼的狠话都顶用。”巴格利有些动情地说。
+“这活我包下了，达勒姆先生。您把手伸给了我，我要让您瞧瞧，这个比整个梅兹维尔连吓带吼的狠话都顶用。”巴格利有些动情地说。
 
 “那你就是让大家看看，你也能像我们大家一样做个男子汉。”我说着，赶回去吃那顿开得早的午饭。
 
@@ -4005,7 +4005,7 @@ My wife beamed and nodded at me. "I'm not going to say anything to set you up to
 ===Chinese===
 “熟了的比我预想的多，爸爸。”
 
-“那么，温妮（Winnie），今天下午你跟鲍勃西（Bobsey）放下菜园里锄草的活儿，去帮默顿摘浆果。”
+“那么，温妮，今天下午你跟鲍勃西放下菜园里锄草的活儿，去帮默顿摘浆果。”
 
 “等天再凉快些，”妻子说，“我和小耗子也去摘。”
 
@@ -4097,7 +4097,7 @@ I thought a moment, and then said, promptly: "I'll agree to this if Rollins will
 
 到六点钟，谷仓里已经收进三车干草，默顿也装好了四箱浆果，只等上市。这时的鲍勃西又满地乱跑了，欢蹦得像只蟋蟀；温妮带着孩子的那股弹跳劲儿，也差不离地撒起欢来。巴格利把那半个钟头的工夫补足以后，扛着搂草耙顺着车道走上来了，跟前一个傍晚不一样，没有跟着他那条丑狗。过了一会儿，他帮我把箱子抬上赶集马车；然后，有些笨拙地踌躇了一阵，开了口：
 
-“我说，达勒姆先生，您就不能自个儿给老弟派个活儿？我跟您交个实底，我是真心想撑起来的；可我知道，去了罗林斯（Rollins）那儿会是什么光景。他会凶得跟剁肉的斧子似的，他的伙计们还要百般奚落我。您自个儿雇我吧，我从工钱里省出钱来赔他的鸡，要么您就先扣下够数的一截，替我赔上。”
+“我说，达勒姆先生，您就不能自个儿给老弟派个活儿？我跟您交个实底，我是真心想撑起来的；可我知道，去了罗林斯那儿会是什么光景。他会凶得跟剁肉的斧子似的，他的伙计们还要百般奚落我。您自个儿雇我吧，我从工钱里省出钱来赔他的鸡，要么您就先扣下够数的一截，替我赔上。”
 
 我思量了片刻，随即爽快地说：“只要罗林斯肯答应，我就照这个办。今晚我去见他。”
 
@@ -4129,9 +4129,9 @@ Returning home, poor Merton was so tired and drowsy that he nearly fell off the 
 As I sat alone with my wife, resting a few minutes before retiring, I said: “Well, Winifred, it must be plain to you by this time that the summer campaign will be a hard one. How are we going to stand it?”
 
 ===Chinese===
-树莓和牛奶，配上面包黄油和一杯茶，这顿晚饭我们个个吃得津津有味；随后，默顿（Merton）和我便动身去船码头。我让男孩赶车，把板条箱交给货运员，因为我希望他不时替我分担这份差事。去码头的路上，我遇见了罗林斯（Rollins），他爽快地应承了巴格利（Bagley）的心愿，条件是由我担保那笔鸡钱。再往前，我在那人的小屋前停了停，把这话告诉了他；他用他那副斩钉截铁的腔调宣称：“俺对您起誓，达勒姆先生（Mr. Durham），这些鸡您一根羽毛的价钱也折损不了。”
+树莓和牛奶，配上面包黄油和一杯茶，这顿晚饭我们个个吃得津津有味；随后，默顿和我便动身去船码头。我让男孩赶车，把板条箱交给货运员，因为我希望他不时替我分担这份差事。去码头的路上，我遇见了罗林斯，他爽快地应承了巴格利的心愿，条件是由我担保那笔鸡钱。再往前，我在那人的小屋前停了停，把这话告诉了他；他用他那副斩钉截铁的腔调宣称：“俺对您起誓，达勒姆先生，这些鸡您一根羽毛的价钱也折损不了。”
 
-回家的路上，可怜的默顿又乏又困，险些从座位上栽下来。不多时我便从他手里接过缰绳，他头枕着我的肩膀睡着了。温妮弗蕾德（Winifred）正在椅子里打盹，见我们进门，便又精神起来。几句恰到好处的夸奖，外加一碗面包泡牛奶，让男孩的气力奇妙地恢复了。他看得出，眼下这个节骨眼需要格外出力；也看得出，自己并非被人无情地驱赶着。
+回家的路上，可怜的默顿又乏又困，险些从座位上栽下来。不多时我便从他手里接过缰绳，他头枕着我的肩膀睡着了。温妮弗蕾德正在椅子里打盹，见我们进门，便又精神起来。几句恰到好处的夸奖，外加一碗面包泡牛奶，让男孩的气力奇妙地恢复了。他看得出，眼下这个节骨眼需要格外出力；也看得出，自己并非被人无情地驱赶着。
 
 就寝前几分钟，我独自陪妻子坐着歇息，说道：“好了，温妮弗蕾德，事到如今，你总该看得明白，今年夏天这场战役必将是一场硬仗。咱们可怎么撑得过去？”
 
@@ -4145,9 +4145,9 @@ As I sat alone with my wife, resting a few minutes before retiring, I said: “W
 “And a city greenhorn of a man at the head of you all,” I concluded.
 
 ===Chinese===
-“等到明年秋天再告诉你吧，”她笑着答道，“难题嘛，今晚就免了，多谢。”
+“等到今年秋天再告诉你吧，”她笑着答道，“难题嘛，今晚就免了，多谢。”
 
-“我这乡下安家的营生，招来的帮手真是一班怪角色，”我接着说，“有老杰科克斯先生（Mr. Jacox），年纪老得在旁的收割场上已站不住脚；有巴格利和他那一族人——”
+“我这乡下安家的营生，招来的帮手真是一班怪角色，”我接着说，“有老杰科克斯先生，年纪老得在旁的收割场上已站不住脚；有巴格利和他那一族人——”
 
 “外加一个城里媳妇和一群城里娃娃，”她补上一句。
 
@@ -4219,7 +4219,7 @@ Winnie and Bobsey were to pick in another part of the field, Mousie aiding until
 “Yes,” came the unanimous reply, although Bobsey’s voice was rather faint.
 
 ===Chinese===
-温妮（Winnie）和鲍勃西（Bobsey）在地里另一头摘，小耗子（Mousie）在一旁帮衬，直到日头晒得那娇弱的孩子受不住为止。巴格利则把工夫分成两半，一半在菜园里锄草，一半跟在老杰科克斯先生的大镰刀后面摊晒割下的草。我靠着一架斜倚樱桃树的梯子，把这支杂牌军尽收眼底；到吃正餐时大家都进展顺利，而正餐呢，同我们雇的帮工一样，如今也改在十二点吃。巴格利和他的孩子们在离得老远的一棵苹果树荫下坐定，吃他们的午饭，可透过我们敞开的门仍看得一清二楚。瞧他们收拾那顿饭的工夫，就知道这顿饭准是寒素的；妻子便说：“能不能给他们送点什么去？”
+温妮和鲍勃西在地里另一头摘，小耗子在一旁帮衬，直到日头晒得那娇弱的孩子受不住为止。巴格利则把工夫分成两半，一半在菜园里锄草，一半跟在老杰科克斯先生的大镰刀后面摊晒割下的草。我靠着一架斜倚樱桃树的梯子，把这支杂牌军尽收眼底；到吃正餐时大家都进展顺利，而正餐呢，同我们雇的帮工一样，如今也改在十二点吃。巴格利和他的孩子们在离得老远的一棵苹果树荫下坐定，吃他们的午饭，可透过我们敞开的门仍看得一清二楚。瞧他们收拾那顿饭的工夫，就知道这顿饭准是寒素的；妻子便说：“能不能给他们送点什么去？”
 
 “当然可以；你有什么可送的？”
 
@@ -4257,7 +4257,7 @@ Fortunately, the shower came up slowly, and we nearly stripped the cherry trees,
 
 他的话让我记起小时候见过的景象——满满一树裂了口、半腐烂的樱桃——我便叫他立刻动手去摘，又打发他的大儿子和默顿上了树。老杰科克斯也得到吩咐，要赶在阵雨之前，把割下的草尽量收拾妥帖。妻子和小耗子撇下饭桌，匆匆赶往树莓地，帮温妮、鲍勃西和巴格利家另一个孩子拣最熟的摘。我们个个像河狸似的卖力苦干，直到耀眼的闪电和大颗的雨点把我们赶进屋里。
 
-所幸阵雨来得慢，我们几乎把樱桃树摘了个精光，把果子搬进屋里，用博加特（Bogart）先生送我的那些带粗麻布盖的齐整配克篮子装盛妥当，预备上市。雨落下来时，一小篮一小篮的树莓差不多铺满了谷仓的地板，好在都安然无恙。起初，孩子们几乎被耀眼的闪电吓着，但风暴的这一幕很快就过去了，云层似乎渐渐沉坠下来，化作一场绵绵的稳雨。
+所幸阵雨来得慢，我们几乎把樱桃树摘了个精光，把果子搬进屋里，用博加特先生送我的那些带粗麻布盖的齐整配克篮子装盛妥当，预备上市。雨落下来时，一小篮一小篮的树莓差不多铺满了谷仓的地板，好在都安然无恙。起初，孩子们几乎被耀眼的闪电吓着，但风暴的这一幕很快就过去了，云层似乎渐渐沉坠下来，化作一场绵绵的稳雨。
 
 “这雨不会停了，”过了一会儿，巴格利说，“俺们这就动身家去，早走晚走都一样。”
 
@@ -4337,9 +4337,9 @@ We were not able to make much of the Fourth of July. Bobsey and Winnie had some 
 ===Chinese===
 从上文讲述的种种经历可以看出，这一年间的紧张操劳，大半都汇聚在七月里。园子里的作物几乎样样都等着照料；草场上的青草得翻晒成干草，醋栗和樱桃得摘下来，还有冬卷心菜、芜菁、芹菜这类秋季作物得下地栽种。最后说的这种蔬菜，我只栽了短短的几行，把它当成一种难得的美味，舍不得多破费工夫。
 
-琼斯先生（Mr. Jones）和小琼斯（Junior），说实在的，还有我们所有的邻居，都同我们一样起早贪黑地忙着。各家的谷仓渐渐装满，远处草场上竖起一座座圆锥形的干草垛，人人都在忙着收获大自然的丰饶馈赠。
+琼斯先生和小琼斯，说实在的，还有我们所有的邻居，都同我们一样起早贪黑地忙着。各家的谷仓渐渐装满，远处草场上竖起一座座圆锥形的干草垛，人人都在忙着收获大自然的丰饶馈赠。
 
-七月四日独立日，我们也没能好好庆祝一番。鲍勃西（Bobsey）和温妮（Winnie）得了些鞭炮；到了晚上，默顿（Merton）和小琼斯放了几支烟花，看着它们拖着短短的火尾窜上天去，我们都赞叹地“啊”出了声；可这一天的大半光阴，还是不得不花在采摘渐渐熟透的黑树莓和红树莓上。不过，我好歹设法安排了一下，让默顿和小琼斯到溪边脆岩（Brittle Rock）旁畅畅快快地游了一回泳，小耗子（Mousie）、温妮和鲍勃西则在溪水下游的浅水沙滩上蹚水玩耍。果子季节一过，就许他们全体放假，因此他们颇为识大体，顺顺当当地接受了这几乎不间断劳作的境况。
+七月四日独立日，我们也没能好好庆祝一番。鲍勃西和温妮得了些鞭炮；到了晚上，默顿和小琼斯放了几支烟花，看着它们拖着短短的火尾窜上天去，我们都赞叹地“啊”出了声；可这一天的大半光阴，还是不得不花在采摘渐渐熟透的黑树莓和红树莓上。不过，我好歹设法安排了一下，让默顿和小琼斯到溪边脆岩（Brittle Rock）旁畅畅快快地游了一回泳，小耗子、温妮和鲍勃西则在溪水下游的浅水沙滩上蹚水玩耍。果子季节一过，就许他们全体放假，因此他们颇为识大体，顺顺当当地接受了这几乎不间断劳作的境况。
 
 ===Original===
 The results of our labor were cheering. Our table was supplied with delicious vegetables, which, in the main, it was Mousie’s task to gather and prepare. The children were as brown as little Indians, and we daily thanked God for health. Checks from Mr. Bogart came regularly, the fruit bringing a fair price under his good management. The outlook for the future grew brighter with the beginning of each week; for on Monday he made his returns and sent me the proceeds of the fruit shipped previously. I was able to pay all outstanding accounts for what had been bought to stock the place, and I also induced Mr. Jones to receive the interest in advance on the mortgage he held. Then we began to hoard for winter.
@@ -4349,9 +4349,9 @@ The Bagleys did as well as we could expect, I suppose. The children did need the
 As July drew to a close, my wife and I felt that we were succeeding better than we had had reason to expect. In the height of the season we had to employ more children in gathering the raspberries, and I saw that I could increase the yield in coming years, as I learned the secrets of cultivation. I also decided to increase the area of this fruit by a fall planting of some varieties that ripened earlier and later, thus extending the season and giving me a chance to ship to market for weeks instead of days. My strawberry plants were sending out a fine lot of new runners, and our hopes for the future were turning largely toward the cultivation of this delicious fruit.
 
 ===Chinese===
-我们辛劳的成果着实令人振奋。饭桌上不断有鲜美的蔬菜，而采回来、烹制出来，多半是小耗子的差事。孩子们晒得黑黝黝的，活像一群小印第安人，我们天天感谢上帝赐下健康。博加特先生（Mr. Bogart）的支票按时寄到，果子经他一手妥善操办，卖出了公道的价钱。前途的光景一星期比一星期亮堂；因为每逢星期一，他便结一回账，把先前发运果子的货款寄给我。置办庄园家什所欠下的账目，我已能一一付清；我还劝得琼斯先生把他手上那笔抵押借款的利息提前收下。这之后，我们便开始为过冬囤聚了。
+我们辛劳的成果着实令人振奋。饭桌上不断有鲜美的蔬菜，而采回来、烹制出来，多半是小耗子的差事。孩子们晒得黑黝黝的，活像一群小印第安人，我们天天感谢上帝赐下健康。博加特先生的支票按时寄到，果子经他一手妥善操办，卖出了公道的价钱。前途的光景一星期比一星期亮堂；因为每逢星期一，他便结一回账，把先前发运果子的货款寄给我。置办庄园家什所欠下的账目，我已能一一付清；我还劝得琼斯先生把他手上那笔抵押借款的利息提前收下。这之后，我们便开始为过冬囤聚了。
 
-巴格利（Bagley）一家干得同我们所能指望的一样好，我想可以这样评说。孩子们偶尔也确实需要“鞭策”一下，当父亲的也有过几天懒散乖戾、借酒消磨的日子；不过，我认定这个人是真心实意想学好，便发现只要稍稍施点婉转、加点和气，总能让他回心转意，重新卖力气。指望他们那样的人性立刻改过自新、一贯向善，未免要求太高了。
+巴格利一家干得同我们所能指望的一样好，我想可以这样评说。孩子们偶尔也确实需要“鞭策”一下，当父亲的也有过几天懒散乖戾、借酒消磨的日子；不过，我认定这个人是真心实意想学好，便发现只要稍稍施点婉转、加点和气，总能让他回心转意，重新卖力气。指望他们那样的人性立刻改过自新、一贯向善，未免要求太高了。
 
 七月将尽，我和妻子都觉得，我们的光景比当初有理由指望的还要好。收获最盛的时节，我们不得不多雇些孩子来摘树莓；我看出，随着我渐渐摸到栽培的诀窍，往后几年的产量还能提高。我还拿定主意，秋季再栽种几个成熟期或早或晚的品种，扩大这种果子的种植面积，这样便拉长了上市的季节，让我向市场发货的机会从几天变成几个星期。我们的草莓秧正抽出一大批茁壮的新匍匐茎，我们对前途的指望，也就大多转到了这种可口果子的栽培上。
 
@@ -4363,7 +4363,7 @@ Late one afternoon, he was helping me gather up almost the last load down by the
 Then we gathered in our sitting room, where Mousie and my wife had prepared supper; but we all were too oppressed with awe of the coming tempest to sit down quietly, as usual. There was a deathlike stillness in the sultry air, broken only at intervals by the heavy rumble of thunder. The strange, dim twilight soon passed into the murkiest gloom, and we had to light the lamp far earlier than our usual hour. I had never seen the children so affected before. Winnie and Bobsey even began to cry with fear, while Mousie was pale and trembling. Of course, we laughed at them and tried to cheer them; but even my wife was nervously apprehensive, and I admit that I felt a disquietude hard to combat.
 
 ===Chinese===
-老杰科克斯（Jacox）扛着长柄大镰刀，一步一个脚印、忠忠实实地把草场割完了；如今谷仓已经装得满满当当，我想，即便到了田野光秃或大雪盖地的月份，我们那匹枣红马和那头花斑牛的草料也有了下落。
+老杰科克斯扛着长柄大镰刀，一步一个脚印、忠忠实实地把草场割完了；如今谷仓已经装得满满当当，我想，即便到了田野光秃或大雪盖地的月份，我们那匹枣红马和花斑儿的草料也有了下落。
 
 一天傍晚，天色已晚，他正帮我在溪边收拾差不多最后一车干草，忽然雷声沉沉，滚滚而来，催我们赶快。等我们上了房舍近旁的高地，两人都被西边升起的一团乌云震住了——那黑色透着不祥。我心想，眼下唯一该做的，就是学那风暴当前的海船船长，把样样东西都弄得“严严实实、稳稳当当”。那车干草径直赶进谷仓，卸在仓底；老马连挽具一起牵到下面的厩里。巴格利带着孩子们，还有老杰科克斯，都被打发即刻动身，好赶在骤雨之前到家；门窗一一闩牢，一切都布置得尽量稳妥。
 
@@ -4401,9 +4401,9 @@ In a moment my wife, although very pale, was reassuring the younger children, an
 “Lead the horse out of the barn basement, Merton,” I cried, “and tie him securely behind the house. If he won’t go readily, throw a blanket over his eyes.”
 
 ===Chinese===
-好在我们住得离谷仓足够远，那声霹雳的震撼只叫我们慌乱了一两分钟，还没到彻底吓瘫的地步。默顿（Merton）从椅子上跌了下来，却几乎立刻站起了身；其余的孩子也很快呜呜咽咽，紧紧偎着我和妻子。
+好在我们住得离谷仓足够远，那声霹雳的震撼只叫我们慌乱了一两分钟，还没到彻底吓瘫的地步。默顿从椅子上跌了下来，却几乎立刻站起了身；其余的孩子也很快呜呜咽咽，紧紧偎着我和妻子。
 
-我竭力让自己的声音显得沉着而平静：“别再这么瞎害怕了。我们在上帝手里，他会照看我们的。温妮弗蕾德（Winifred），你定定神，把孩子们安抚好；我和默顿出去，能抢出多少是多少。房子已经没有危险了，最凶的风头已经过去。”
+我竭力让自己的声音显得沉着而平静：“别再这么瞎害怕了。我们在上帝手里，他会照看我们的。温妮弗蕾德，你定定神，把孩子们安抚好；我和默顿出去，能抢出多少是多少。房子已经没有危险了，最凶的风头已经过去。”
 
 转眼之间，妻子虽然脸色煞白，已在宽慰年幼的几个孩子；我和默顿冲了出去。
 
@@ -4423,7 +4423,7 @@ From this point we could see the great pyramid of fire and smoke ascending into 
 
 我推开谷仓大门，干草已经烧着了。一秒钟也耽搁不得，亢奋使我平添了一倍力气。车上那垛干草还没引着，我虽然几乎被硫磺味的浓烟呛得透不过气，仍一把抓住车辕，把载着草的货车倒退着拖进雨里。接着我又抓起一把草叉，连推带掷地把草卸下来，好把我们这辆顶用的上市货车拉到安全的地方。谷仓里还有不少板条箱和篮子，也有些工具之类，这些只好舍弃了。我赶到底层，发现默顿已经把马牵了出去。还来得及砸开家禽室的窗子，把鸡抛到外面。万幸的是，我们那头牛正在草地上。
 
-这时琼斯先生（Mr. Jones）和小琼斯（Junior）已经赶到现场，罗林斯（Rollins）、巴格利（Bagley）和旁人相继而来。可是眼下除了站开一旁，眼睁睁看着大火迅速吞没一切，再没有事情可做。头一阵狂风刮过之后，幸而风势已很小，倾盆大雨又压住了火头，不许它蔓延。我们就站在这大雨里，当此人心激荡的时刻，几乎没有把雨放在心上。过了一小会儿，我赶紧去安抚浑身发抖的妻子和啼哭的孩子们，叫他们放心：大雨已使房子万无一失，他们丝毫没有危险。随后我招呼邻居们过来，站进门廊顶棚底下。
+这时琼斯先生和小琼斯已经赶到现场，罗林斯、巴格利和旁人相继而来。可是眼下除了站开一旁，眼睁睁看着大火迅速吞没一切，再没有事情可做。头一阵狂风刮过之后，幸而风势已很小，倾盆大雨又压住了火头，不许它蔓延。我们就站在这大雨里，当此人心激荡的时刻，几乎没有把雨放在心上。过了一小会儿，我赶紧去安抚浑身发抖的妻子和啼哭的孩子们，叫他们放心：大雨已使房子万无一失，他们丝毫没有危险。随后我招呼邻居们过来，站进门廊顶棚底下。
 
 从那里望得见烈火浓烟堆成的巨大金字塔，直冲漆黑的天空。雨点在炽亮的火光和云中依然夺目的闪电映照下闪闪发亮，宛如一片片火红的冰雹。
 
@@ -4437,7 +4437,7 @@ Then we heard the horse neighing and tugging at his halter. Bagley had the good 
 In a very brief space of time the whole structure, with my summer crop of hay, gathered with so much labor, sunk down into glowing, hissing embers. I was glad to have the ordeal over, and to be relieved from fear that the wind would rise again. Now I was assured of the extent of our loss, as well as of its certainty.
 
 ===Chinese===
-“真是飞来横祸啊，达勒姆（Durham）邻居，”琼斯先生长长叹了口气说。
+“真是飞来横祸啊，达勒姆邻居，”琼斯先生长长叹了口气说。
 
 “我的妻子和孩子都平安。”我平静地答道。
 
@@ -4461,9 +4461,9 @@ I expressed my thanks, adding, “This isn’t as bad as you think; I’m insure
 
 我道了谢，又添上一句：“事情没有你们想的那么糟；我是保过险的。”
 
-“嘿，这才是明白话，”琼斯先生说，“听了这话，我睡觉能踏实些，你也会踏实些的，罗伯特·达勒姆（Robert Durham）。你在这个地方终究能干出个样子来。”
+“嘿，这才是明白话，”琼斯先生说，“听了这话，我睡觉能踏实些，你也会踏实些的，罗伯特·达勒姆。你在这个地方终究能干出个样子来。”
 
-“我丝毫不气馁，”我回答，“再糟的事本来都可能出呢。我在报上注意到，今年夏天遭雷劈的谷仓多得很，所以我这点遭遇并不稀罕。唯一的办法就是沉着地对待这类事情，尽力往好处安排。只要一家人平安康健，身外之物总有法子补救。谢谢你，巴格利，”这时他把马牵上前，我转向他说下去，“你当时头脑很清楚。老枣红马（Old Bay）今晚只好委屈它在棚子底下站一宿了。”
+“我丝毫不气馁，”我回答，“再糟的事本来都可能出呢。我在报上注意到，今年夏天遭雷劈的谷仓多得很，所以我这点遭遇并不稀罕。唯一的办法就是沉着地对待这类事情，尽力往好处安排。只要一家人平安康健，身外之物总有法子补救。谢谢你，巴格利，”这时他把马牵上前，我转向他说下去，“你当时头脑很清楚。老枣红马今晚只好委屈它在棚子底下站一宿了。”
 
 “是了，达勒姆先生，马具还全套在它身上呢，就差个笼头没戴；它这会儿也安静下来了。”
 
@@ -4523,7 +4523,7 @@ The ground was too wet for the use of the hoe, but there was plenty of weeding t
 After all, my strawberry beds gave me the most hope. There were hundreds of young plants already rooted, and still more lying loosely on the ground; so I spent the greater part of the morning in weeding these out and pressing the young plants on the ends of the runners into the moist soil, having learned that with such treatment they form roots and become established in a very few days.
 
 ===Chinese===
-早晨，谷仓的空缺使我们看惯的景致豁开一道大口子，也引来许多沉重的思虑；但是随着天色放亮，希望又重新萌生。四下里都沐浴在灿烂的阳光中，唯有那片烧黑的废墟，令人相信前一晚那场可怕的风暴确乎发生过。温妮（Winnie）一唤，鸡几乎全都应声而来，模样实在拖沓狼狈、可怜巴巴，实际上却毫发无损，在太阳地里晒上个把钟头，便又准备欢叫如常了。我们把果园里的旧鸡棚收拾出来给它们安身，又腾出那座破败老谷仓的一部分——它本来只打算用来堆玉米秸秆。倾盆大雨救下了这座老仓和毗邻的棚屋，如今我们遭此大难，它们果然大有用处。
+早晨，谷仓的空缺使我们看惯的景致豁开一道大口子，也引来许多沉重的思虑；但是随着天色放亮，希望又重新萌生。四下里都沐浴在灿烂的阳光中，唯有那片烧黑的废墟，令人相信前一晚那场可怕的风暴确乎发生过。温妮一唤，鸡几乎全都应声而来，模样实在拖沓狼狈、可怜巴巴，实际上却毫发无损，在太阳地里晒上个把钟头，便又准备欢叫如常了。我们把果园里的旧鸡棚收拾出来给它们安身，又腾出那座破败老谷仓的一部分——它本来只打算用来堆玉米秸秆。倾盆大雨救下了这座老仓和毗邻的棚屋，如今我们遭此大难，它们果然大有用处。
 
 谷仓原址四周的树木熏得乌黑，叶子都烤成了焦炭。石基之内，尚未熄透的残骸冒着烟，懒洋洋地缓缓上升。
 
@@ -4551,7 +4551,7 @@ Rollins and one or two others came the next day, and with Bagley’s help the co
 
 默顿总算摘出了好几板条箱树莓，但他说，再摘两三遍也就摘完了。自从我们开始每天往梅兹维尔码头跑，就把吃不完的蔬菜送到村里一家铺子，讲定货款折成店里的货物取用。这样我们名下已积起一点结余，随时可以支取，购些杂货之类。
 
-这天傍晚，我把板条箱送到码头，给园里的土豆找到了买主，价钱是一蒲式耳一块钱。我还在一家消夏包饭的公寓里谈妥了交易，店主答应，只要我们有富余，他就收下我们个头最大的春鸡、甜玉米、西红柿和一些别的蔬菜。眼见树莓的收入就要断了，务必把庄上其余能换钱的东西统统用到极致，哪怕自家省吃俭用。我们不能说“这个那个留着自己吃吧”。要拿定主意的问题是：一样东西卖掉之后，换来的钱是不是比东西本身更能维持全家的生计。倘若甜玉米、利马豆，甚至孩子们心心念念的瓜也都是这个道理，那我们就得节省着，不能自家享用。我把这层道理讲明白，除鲍勃西（Bobsey）而外，人人都看出这样做是明智的，或者不如说，是势在必行。鲍勃西眼下的禀性还是个消费者，还算不上生产者或攒家。
+这天傍晚，我把板条箱送到码头，给园里的土豆找到了买主，价钱是一蒲式耳一块钱。我还在一家消夏包饭的公寓里谈妥了交易，店主答应，只要我们有富余，他就收下我们个头最大的春鸡、甜玉米、西红柿和一些别的蔬菜。眼见树莓的收入就要断了，务必把庄上其余能换钱的东西统统用到极致，哪怕自家省吃俭用。我们不能说“这个那个留着自己吃吧”。要拿定主意的问题是：一样东西卖掉之后，换来的钱是不是比东西本身更能维持全家的生计。倘若甜玉米、利马豆，甚至孩子们心心念念的瓜也都是这个道理，那我们就得节省着，不能自家享用。我把这层道理讲明白，除鲍勃西而外，人人都看出这样做是明智的，或者不如说，是势在必行。鲍勃西眼下的禀性还是个消费者，还算不上生产者或攒家。
 
 第二天，罗林斯和另外一两个人来了；有巴格利帮忙，玉米很快便下了地。
 
@@ -4583,7 +4583,7 @@ I also resolved that the burning of the barn should add to our success in this d
 I was now eager to begin the setting of the strawberry plants in the field where we had put potatoes, but the recent heavy shower had kept the latter still green and growing. During the first week in August, however, I found that the tubers had attained a good size, and I began to dig long rows on the upper side of the patch, selling in the village three or four barrels of potatoes a week for immediate use. By this course I soon had space enough cleared for ten rows of strawberries; and on the 6th of August Mr. Jones came and plowed the land deeply, going twice in a furrow. Then I harrowed the ground, and, with a corn plow, marked out the space with shallow furrows three feet apart. Through five of these furrows Merton sprinkled a good dressing of the poultry compost, and in the remaining five drills we scattered wood ashes. Thus we should learn the comparative value of these fertilizers. Then I made a rude tray with two handles, so that it could be carried between Merton and myself. When the sun declined, we went to the strawberry bed, and having selected the Duchess variety to set out first, soaked with water a certain portion of the ground that was thick with plants. Half an hour later, we could dig up these plants with a ball of earth attached to their roots. These were carried carefully on the tray to the field, and set out in the furrows. We levelled the ground first, so that the crown of the plant should be even with the surrounding surface. We set the plants a foot apart in the rows, and by dusk had three rows out. Early the next morning we gave these plants a good soaking in their new starting place, and, although the weather was now dry and warm, not a leaf withered, and all began to grow as if they had not been moved. It seemed slow work, but I believed it would pay in the end, especially as Merton, Winnie, and I performed nearly all the labor.
 
 ===Chinese===
-我这会儿一心巴望着动手，把草莓秧栽到那块种过土豆的地里去，可是不久前那场透雨，偏叫土豆还一片青葱、长势正旺。不过到了八月的头一个星期，我发现薯块已长得颇有份量，便开始从薯地地势高的一头一长垄一长垄地刨起来，每星期卖三四桶土豆到村里，供眼下的吃用。这样，我不多时便腾出了足栽十行草莓的空地；八月六日那天，琼斯先生（Mr. Jones）来了，把地深耕一遍，一道道犁沟来回犁上两遍。随后我把地面耙平，又用中耕犁在整块地上划出一道道三英尺间距的浅沟。其中五道沟，默顿（Merton）厚厚地施上一层禽粪堆肥；其余五道，我们撒的是草木灰——这样便能比出这两种肥料的功效高下。接着我做了个粗陋的托盘，安上两只把手，好让我和默顿一头一个抬着走。日头偏西，我们便到草莓苗床去；先选定头一批移栽公爵（Duchess）这个品种，把苗床上秧苗稠密的一片用水浇透。半个钟头以后，便能把这些秧苗带着根上的土坨挖起，小心翼翼地用托盘抬到地里，栽进沟中。我们先把土面整平，好叫秧苗的根颈与四周地皮齐平；行内株距一英尺。到黄昏收工，已经栽满三行。第二天一大早，又把这些初到新居的秧苗浇了个透；天气虽说已燥热起来，却没有一片叶子打蔫，全都像不曾挪动过似的照常生长起来。这活计瞧着慢，可我相信到头来准有报偿，何况这活计几乎全由我、默顿和温妮（Winnie）三人亲手包办。
+我这会儿一心巴望着动手，把草莓秧栽到那块种过土豆的地里去，可是不久前那场透雨，偏叫土豆还一片青葱、长势正旺。不过到了八月的头一个星期，我发现薯块已长得颇有份量，便开始从薯地地势高的一头一长垄一长垄地刨起来，每星期卖三四桶土豆到村里，供眼下的吃用。这样，我不多时便腾出了足栽十行草莓的空地；八月六日那天，琼斯先生来了，把地深耕一遍，一道道犁沟来回犁上两遍。随后我把地面耙平，又用中耕犁在整块地上划出一道道三英尺间距的浅沟。其中五道沟，默顿厚厚地施上一层禽粪堆肥；其余五道，我们撒的是草木灰——这样便能比出这两种肥料的功效高下。接着我做了个粗陋的托盘，安上两只把手，好让我和默顿一头一个抬着走。日头偏西，我们便到草莓苗床去；先选定头一批移栽公爵这个品种，把苗床上秧苗稠密的一片用水浇透。半个钟头以后，便能把这些秧苗带着根上的土坨挖起，小心翼翼地用托盘抬到地里，栽进沟中。我们先把土面整平，好叫秧苗的根颈与四周地皮齐平；行内株距一英尺。到黄昏收工，已经栽满三行。第二天一大早，又把这些初到新居的秧苗浇了个透；天气虽说已燥热起来，却没有一片叶子打蔫，全都像不曾挪动过似的照常生长起来。这活计瞧着慢，可我相信到头来准有报偿，何况这活计几乎全由我、默顿和温妮三人亲手包办。
 
 ===Original===
 We had now dispensed with Bagley’s services, a good word from me having secured him work elsewhere. I found that I could not make arrangements for rebuilding the barn before the last of August, and we now began to take a little much-needed rest. Our noonings were two or three hours long. Merton and Junior had time for a good swim every day, while the younger children were never weary of wading in the shallows. I insisted, however, that they should not remain long in the water on any one occasion, and now and then we each took a grain or two of quinine to fortify our systems against any malarial influences that might be lurking around at this season.
@@ -4591,7 +4591,7 @@ We had now dispensed with Bagley’s services, a good word from me having secure
 The children were also permitted to make expeditions to mountainsides for huckleberries and blackberries. As a result, we often had these wholesome fruits on the table, while my wife canned the surplus for winter use. A harvest apple tree also began to be one of the most popular resorts, and delicious pies made the dinner hour more welcome than ever. The greater part of the apples were sold, however, and this was true also of the lima beans, sweet corn, and melons. We all voted that the smaller ears and melons tasted just as good as if we had picked out the best of everything, and my account book showed that our income was still running well ahead of our expenses.
 
 ===Chinese===
-这时我们已辞退了巴格利（Bagley），经我一番好言保举，他在别处寻得了活计。我发觉，重盖谷仓的事，八月底以前是张罗不起来的，于是我们开始稍稍歇息一下——这歇息本是早就需要的。我们歇晌，一歇便是两三个钟头。默顿和小琼斯（Junior）天天得空痛痛快快游一阵泳，几个小的则在浅水里蹚来蹚去，百玩不厌。不过我立下规矩：每回下水都不许久泡；还不时全家每人服上一两粒奎宁，给身子添一道防备，抵御这个时节潜伏在四野的瘴疠之气。
+这时我们已辞退了巴格利，经我一番好言保举，他在别处寻得了活计。我发觉，重盖谷仓的事，八月底以前是张罗不起来的，于是我们开始稍稍歇息一下——这歇息本是早就需要的。我们歇晌，一歇便是两三个钟头。默顿和小琼斯天天得空痛痛快快游一阵泳，几个小的则在浅水里蹚来蹚去，百玩不厌。不过我立下规矩：每回下水都不许久泡；还不时全家每人服上一两粒奎宁，给身子添一道防备，抵御这个时节潜伏在四野的瘴疠之气。
 
 也准许孩子们结伴远足，到山坡上去采越橘（huckleberry）和黑莓。于是饭桌上常常摆着这些于人大有补益的果子，多出来的，妻子便装罐储藏，留作冬用。那棵早熟苹果树（Harvest apple）也渐渐成了最招人的去处之一，香喷喷的苹果馅饼端上桌来，开饭的时辰比什么时候都更受欢迎。不过苹果的绝大部分都卖掉了，利马豆、甜玉米和瓜也是一样。全家一致表决通过：个头小些的玉米棒子和瓜，吃起来同专拣顶好的那些一样香甜；而我的账簿表明，我们的进项照旧远远跑在开销前头。
 
@@ -4601,7 +4601,7 @@ Bobsey and Winnie had to receive another touch of discipline and learn another l
 Merton caught a glimpse of the little marauders, and followed them. They cut the melon in two, and found it green and tasteless as a pumpkin. He made me laugh as he described their dismay and disgust, then their fears and forebodings. The latter were soon realized; for seeing me in the distance, he beckoned. As I approached, the children stole out of the bushes, looking very guilty.
 
 ===Chinese===
-鲍勃西（Bobsey）和温妮却少不得再领受一回管教，凭经验再学一课。我早就相中了一只极大极周正的香瓜，决定留作瓜种。他们俩也早相中了它；一天早晨，自以为无人瞧见，竟把瓜搬运到树莓丛深处的隐蔽角落，打算关起门来，自私自利地独享一顿美餐。
+鲍勃西和温妮却少不得再领受一回管教，凭经验再学一课。我早就相中了一只极大极周正的香瓜，决定留作瓜种。他们俩也早相中了它；一天早晨，自以为无人瞧见，竟把瓜搬运到树莓丛深处的隐蔽角落，打算关起门来，自私自利地独享一顿美餐。
 
 默顿瞥见了这两个小小的劫掠者，悄悄跟了上去。他们把瓜一刀剖作两半，却发现瓜还青生生的，寡淡无味，跟南瓜一个样。他学说着两个孩子先是惊愕作呕、继而惶恐畏罪的种种狼狈，逗得我直笑。后一种心事不久便应验了：他远远望见我，便招手唤我过去。我走近时，两个孩子从树丛里讪讪地溜出来，满脸的愧色。
 
@@ -4657,7 +4657,7 @@ I resumed my journey to the village, feeling that never before had melons been b
 ===Chinese===
 “这桩事我应下了，”那人高声说，“再来握一握手，就这么定了。”
 
-“上帝保佑您和达勒姆太太（Mrs. Durham）！”他的妻子补上一句，“我们如今可算开始过上人过的日子了。”
+“上帝保佑您和达勒姆太太！”他的妻子补上一句，“我们如今可算开始过上人过的日子了。”
 
 我重新上路，往村里去，心里觉得，天底下的瓜，从来不曾有一回像这样投资得合算。
 
@@ -4665,7 +4665,7 @@ I resumed my journey to the village, feeling that never before had melons been b
 The Moodna Creek had now become very low, and not more than half its stony bed was covered with water. At many points, light, active feet could find their way across and not be wet. Junior now had a project on hand, of which he and Merton had often spoken lately. A holiday was given to the boys and they went to work to construct an eel weir and trap. With trousers well rolled up, they selected a point on one side of the creek where the water was deepest, and here they left an open passageway for the current. On each side of this they began to roll large stones, and on these placed smaller ones, raising two long obstructions to the natural flow. These continuous obstructions ran obliquely upstream, directing the main current to the open passage, which was only about two feet wide, with a post on either side, narrowing it still more. In this they placed the trap, a long box made of lath, sufficiently open to let the water run through it, and having a peculiar opening at the upper end where the current began to rush down the narrow passageway. The box rested closely on the gravelly bottom, and was fastened to the posts. Short, close-fitting slats from the bottom and top of the box, at its upper end, sloped inward, till they made a narrow opening. All its other parts were eel-tight. The eels coming down with the current which had been directed toward the entrance of the box, as has been explained, passed into it, and there they would remain. They never had the wit to find the narrow aperture by which they had entered. This turned out to be useful sport, for every morning the boys lifted their trap and took out a goodly number of eels; and when the squirmers were nicely dressed and browned, they proved delicious morsels.
 
 ===Chinese===
-这时穆德纳溪（Moodna Creek）的水已落得很低，满是碎石的溪床，有水盖着的不到一半。好多地方，腿脚轻快的人踏着石头便能过溪，鞋袜不沾一点湿。小琼斯眼下正有一桩大计，近来同默顿念叨过不知多少回。两个男孩得了假，便兴兴头头动起手来，修筑一道捕鳗的拦堰和鱼笼。他们裤腿卷得老高，在溪的一侧挑中水最深的一点，在那里给水流留出一条畅通的水道。水道两旁，他们先把大块石头滚过去垒起，上面再压上小石，筑成两道长长的障壁，拦住溪水天然的去路。这两道连绵的障壁斜向上游伸去，把主流逼向那道敞开的水口；水口只有约莫两英尺宽，两侧各立一根木桩，愈发收窄了。水口里安上鱼笼——一只板条钉成的长匣，缝隙宽宽绰绰，任水畅流而过；匣子的上端，正当水流涌入窄道奔腾而下之处，开着一个构造特别的口。木匣紧紧扣在砾石溪底上，又拴牢在那两根桩子上。匣子上端，底、顶两面各斜嵌进一排密合的短板条，向里倾收，末了只留一道窄缝。其余各处都严丝合缝，鳗鱼休想钻得出去。鳗鱼顺流而下——水流如前所述被引向匣口——一经入匣，便留在里头了。它们从来没有那份聪明，找得回进来的那道窄缝。这桩营生到头来证明既有用处又有趣味：每天清晨，两个男孩提起鱼笼，总能取出数目可观的一串鳗鱼；这些扭来扭去的家伙收拾干净、炙得焦黄之后，委实是叫人称快的美味。
+这时穆德纳溪的水已落得很低，满是碎石的溪床，有水盖着的不到一半。好多地方，腿脚轻快的人踏着石头便能过溪，鞋袜不沾一点湿。小琼斯眼下正有一桩大计，近来同默顿念叨过不知多少回。两个男孩得了假，便兴兴头头动起手来，修筑一道捕鳗的拦堰和鱼笼。他们裤腿卷得老高，在溪的一侧挑中水最深的一点，在那里给水流留出一条畅通的水道。水道两旁，他们先把大块石头滚过去垒起，上面再压上小石，筑成两道长长的障壁，拦住溪水天然的去路。这两道连绵的障壁斜向上游伸去，把主流逼向那道敞开的水口；水口只有约莫两英尺宽，两侧各立一根木桩，愈发收窄了。水口里安上鱼笼——一只板条钉成的长匣，缝隙宽宽绰绰，任水畅流而过；匣子的上端，正当水流涌入窄道奔腾而下之处，开着一个构造特别的口。木匣紧紧扣在砾石溪底上，又拴牢在那两根桩子上。匣子上端，底、顶两面各斜嵌进一排密合的短板条，向里倾收，末了只留一道窄缝。其余各处都严丝合缝，鳗鱼休想钻得出去。鳗鱼顺流而下——水流如前所述被引向匣口——一经入匣，便留在里头了。它们从来没有那份聪明，找得回进来的那道窄缝。这桩营生到头来证明既有用处又有趣味：每天清晨，两个男孩提起鱼笼，总能取出数目可观的一串鳗鱼；这些扭来扭去的家伙收拾干净、炙得焦黄之后，委实是叫人称快的美味。
 
 ## XXXIX A Trip to the Seashore / XXXIX 海滨一日游
 
@@ -4675,9 +4675,9 @@ In the comparative leisure which the children enjoyed during August, they felt a
 Whom do you think we employed to mount guard during our absence? No other than Bagley. Mr. Jones said that it was like asking a wolf to guard the flock, for his prejudices yielded slowly; but I felt sure that this proof of trust would do the man more good than a dozen sermons.
 
 ===Chinese===
-八月里，孩子们得享一段比较清闲的日子，觉得先前几个月的辛劳得到了丰厚的报偿。我们也设法安排出了两个盛大的欢庆日子。头一个便消磨在海滨之游上；这是一桩了不得的大事，只有一点小小的缺憾略损其美。行驶飞快的轮船「玛丽·鲍威尔」号（Mary Powell）每天早晨都停靠梅兹维尔码头（Maizeville Landing）。我打听到，在纽约，从「鲍威尔」号停靠的那座码头，另有一班轮船开往康尼岛（Coney Island），返航的时刻也正赶得上，好让我们搭下午三点半的「鲍威尔」号回家。这样，我们既能沿河顺湾享一程畅快的航行，又能在海滩上盘桓几个钟头。我和妻子把这桩小小的出游合计了一番，发现只要自带午餐，花费并不大。我去见琼斯先生（Mr. Jones），说动了他和他的太太，带着小琼斯（Junior），同我们一道去。随后把计划告诉了孩子们，一片欢呼声震得老屋嗡嗡作响。既然横竖是去定了，我们备办起来就绝不含糊。四只肥嫩的童子鸡宰了烤上，又添上许许多多的火腿三明治和煮鸡蛋，多得我直说，这份储备够我们吃上一个礼拜。妻子朝鲍勃西（Bobsey）点了点头，说：“等着瞧吧！”
+八月里，孩子们得享一段比较清闲的日子，觉得先前几个月的辛劳得到了丰厚的报偿。我们也设法安排出了两个盛大的欢庆日子。头一个便消磨在海滨之游上；这是一桩了不得的大事，只有一点小小的缺憾略损其美。行驶飞快的轮船“玛丽·鲍威尔”号（Mary Powell）每天早晨都停靠梅兹维尔码头。我打听到，在纽约，从“鲍威尔”号停靠的那座码头，另有一班轮船开往康尼岛（Coney Island），返航的时刻也正赶得上，好让我们搭下午三点半的“鲍威尔”号回家。这样，我们既能沿河顺湾享一程畅快的航行，又能在海滩上盘桓几个钟头。我和妻子把这桩小小的出游合计了一番，发现只要自带午餐，花费并不大。我去见琼斯先生，说动了他和他的太太，带着小琼斯，同我们一道去。随后把计划告诉了孩子们，一片欢呼声震得老屋嗡嗡作响。既然横竖是去定了，我们备办起来就绝不含糊。四只肥嫩的童子鸡宰了烤上，又添上许许多多的火腿三明治和煮鸡蛋，多得我直说，这份储备够我们吃上一个礼拜。妻子朝鲍勃西点了点头，说：“等着瞧吧！”
 
-你们猜，我们出门期间雇了谁来看家守卫？不是别人，正是巴格利（Bagley）。琼斯先生说，这无异于请一头狼来看守羊群，因为此人的成见消解得很慢；可我确信，这份信任的明证，比十几场布道对这个人更有益处。
+你们猜，我们出门期间雇了谁来看家守卫？不是别人，正是巴格利。琼斯先生说，这无异于请一头狼来看守羊群，因为此人的成见消解得很慢；可我确信，这份信任的明证，比十几场布道对这个人更有益处。
 
 ===Original===
 Indeed, he did seem wonderfully pleased with his task, and said, “Ye’ll find I’ve ’arned my dollar when ye git back.”
@@ -4687,7 +4687,7 @@ The children scarcely slept in their glad anticipation, and were up with the sun
 ===Chinese===
 说真的，他看来对这趟差事喜欢得不得了，还说：“等你们回来就知道了，我这块钱没白挣。”
 
-孩子们欢欢喜喜地盼着，简直没怎么合眼，太阳一露头就全起来了。琼斯先生夫妇驾着他们的轻便马车下来，小琼斯则挤在几只午餐篮子中间，同我们的孩子们一道，坐上另一辆铺着干草的车子。到了码头，时间还很宽裕，我们把马匹车辆安置在稳妥的地方，随后便守候「鲍威尔」号进港。不大工夫，便望见它驶近上游四英里处的纽敦（Newtown），接着朝码头疾驰而来，随即一个回旋靠上泊位，从容娴雅，宛如一只天鹅。我们连爬带跨地上了船，人人望着我们直笑。我料想，挎着午餐篮子的我们这一伙，未必显得多么时髦体面，可那原是我们最不当回事的事。我敢肯定，同我们摩肩接踵的那些雅致人物，快活程度没有一个是及得上我们一半的。
+孩子们欢欢喜喜地盼着，简直没怎么合眼，太阳一露头就全起来了。琼斯先生夫妇驾着他们的轻便马车下来，小琼斯则挤在几只午餐篮子中间，同我们的孩子们一道，坐上另一辆铺着干草的车子。到了码头，时间还很宽裕，我们把马匹车辆安置在稳妥的地方，随后便守候“鲍威尔”号进港。不大工夫，便望见它驶近上游四英里处的纽敦，接着朝码头疾驰而来，随即一个回旋靠上泊位，从容娴雅，宛如一只天鹅。我们连爬带跨地上了船，人人望着我们直笑。我料想，挎着午餐篮子的我们这一伙，未必显得多么时髦体面，可那原是我们最不当回事的事。我敢肯定，同我们摩肩接踵的那些雅致人物，快活程度没有一个是及得上我们一半的。
 
 ===Original===
 We stowed away our baskets and then gave ourselves up to the enjoyment of the lovely Highland scenery, and to watching the various kinds of craft that we were constantly passing. Winnie and Bobsey had been placed under bonds for good behavior, and were given to understand that they must exercise the grace of keeping moderately still. The sail down the river and bay was a long, grateful rest to us older people, and I saw with pleasure that my wife was enjoying every moment, and that the fresh salt breeze was fanning color into her cheeks. Plump Mrs. Jones dozed and smiled, and wondered at the objects we passed, for she had never been much of a traveller; while her husband’s shrewd eyes took in everything, and he often made us laugh by his quaint remarks. Junior and Merton were as alert as hawks. They early made the acquaintance of deckhands who good-naturedly answered their numerous questions. I took the younger children on occasional exploring expeditions, but never allowed them to go beyond my reach, for I soon learned that Bobsey’s promises sat lightly on his conscience.
@@ -4695,7 +4695,7 @@ We stowed away our baskets and then gave ourselves up to the enjoyment of the lo
 At last we reached the great Iron Pier at Coney Island, which we all traversed with wondering eyes.
 
 ===Chinese===
-我们把篮子安顿好，便一头沉入高地秀色的享受之中，一路观赏着不断从身旁掠过的种种船只。温妮（Winnie）和鲍勃西先前已被“具结画押”，保证循规蹈矩，他们也心里有数：多少得拿出点功夫，安分些，别闹腾。对我们这些年纪大些的人来说，顺河入湾的这一程，是一场绵长而惬意的歇息；我高兴地看到，妻子每一刻都自得其乐，带着咸味的新鲜海风阵阵拂过，把红晕扇回了她的面颊。丰腴的琼斯太太（Mrs. Jones）打着盹儿，含着微笑，对沿途掠过的景物样样称奇，因为她向来算不得爱旅行的人；她丈夫那双精明的眼睛却把什么都收进眼底，言语古怪俏皮，时常逗得我们大笑。小琼斯和默顿（Merton）机灵得像两只小鹰，早早便同甲板上的水手们混熟了，那些人一团和气，把他们数不清的问题一一作答。我不时带着几个小的四处探险，却从不许他们跑到我伸手可及的范围之外，因为我很快便发现，鲍勃西许下的诺言，在他良心上是搁不住的。
+我们把篮子安顿好，便一头沉入高地秀色的享受之中，一路观赏着不断从身旁掠过的种种船只。温妮和鲍勃西先前已被“具结画押”，保证循规蹈矩，他们也心里有数：多少得拿出点功夫，安分些，别闹腾。对我们这些年纪大些的人来说，顺河入湾的这一程，是一场绵长而惬意的歇息；我高兴地看到，妻子每一刻都自得其乐，带着咸味的新鲜海风阵阵拂过，把红晕扇回了她的面颊。丰腴的琼斯太太打着盹儿，含着微笑，对沿途掠过的景物样样称奇，因为她向来算不得爱旅行的人；她丈夫那双精明的眼睛却把什么都收进眼底，言语古怪俏皮，时常逗得我们大笑。小琼斯和默顿机灵得像两只小鹰，早早便同甲板上的水手们混熟了，那些人一团和气，把他们数不清的问题一一作答。我不时带着几个小的四处探险，却从不许他们跑到我伸手可及的范围之外，因为我很快便发现，鲍勃西许下的诺言，在他良心上是搁不住的。
 
 终于，我们抵达了康尼岛那座大铁码头，一家人满眼惊奇地把它从头走了一遍。
 
@@ -4729,7 +4729,7 @@ Mrs. Jones could not be induced to go beyond a point where the water was a foot 
 The onslaught then made on the lunch baskets was never surpassed, even at that place of hungry excursionists. In due time we reached home, tired, sleepy, yet content with the fact that we had filled one day with enjoyment and added to our stock of health.
 
 ===Chinese===
-怎么劝也没法让琼斯太太再往前挪一步，她只站在水深一二英尺的地方，让海浪推来拥去，活像一头好性儿的鼠海豚。默顿和小琼斯转眼便毫无惧色地游开了，后者一边游，一边还惊叹海水浮力之大。我妻子、小耗子（Mousie）和温妮由着我带她们游过碎浪，不多时便游得胆壮心定。一刻钟后，我发出召回信号，大家一齐上了岸；又高又瘦的琼斯先生浑身湿衣紧贴在身上，这一回真真做成了一个活脱脱的标准稻草人。鲍勃西的干衣服取了回来，半个钟头后，人人都穿戴整齐；用琼斯先生的话说，“难得这一回，咱们个个又都心智如常了。”
+怎么劝也没法让琼斯太太再往前挪一步，她只站在水深一二英尺的地方，让海浪推来拥去，活像一头好性儿的鼠海豚。默顿和小琼斯转眼便毫无惧色地游开了，后者一边游，一边还惊叹海水浮力之大。我妻子、小耗子和温妮由着我带她们游过碎浪，不多时便游得胆壮心定。一刻钟后，我发出召回信号，大家一齐上了岸；又高又瘦的琼斯先生浑身湿衣紧贴在身上，这一回真真做成了一个活脱脱的标准稻草人。鲍勃西的干衣服取了回来，半个钟头后，人人都穿戴整齐；用琼斯先生的话说，“难得这一回，咱们个个又都心智如常了。”
 
 随后对午餐篮子发动的那场猛攻，便是在那个饿汉云集的游览胜地，也从未有人超出其右。到了时候，我们回到了家，又乏又困，心里却很满足：我们把整整一天填满了欢乐，还给健康的积蓄上又添了一笔。
 
@@ -4749,7 +4749,7 @@ The month of August was now well advanced. We had been steadily digging the pota
 I now began to tighten the reins on the children, and we all devoted more hours to work.
 
 ===Chinese===
-这时八月已过了大半。我们一直在地里稳扎稳打地刨土豆，趁没长熟便卖出去，直到整块薯地清出了一半。地势低的那半边薯秧，如今黄得越来越深，我决定先留着不动，等块茎彻底长熟，好留作冬天的吃食。到了本月二十号，凡腾出来的空地——也就是那半英亩——我们已经全栽上了公爵（Duchess）草莓和威尔逊（Wilson）草莓；头一批栽下的秧苗青翠茁壮，又萌发出抽匍匐茎的势头。不过匍匐茎一露头便被及时剪去，好叫秧苗长得足够壮实，来年六月好结出一季丰收的果子。
+这时八月已过了大半。我们一直在地里稳扎稳打地刨土豆，趁没长熟便卖出去，直到整块薯地清出了一半。地势低的那半边薯秧，如今黄得越来越深，我决定先留着不动，等块茎彻底长熟，好留作冬天的吃食。到了本月二十号，凡腾出来的空地——也就是那半英亩——我们已经全栽上了公爵草莓和威尔逊草莓；头一批栽下的秧苗青翠茁壮，又萌发出抽匍匐茎的势头。不过匍匐茎一露头便被及时剪去，好叫秧苗长得足够壮实，来年六月好结出一季丰收的果子。
 
 这时我开始把勒在孩子们身上的缰绳收紧了些，大伙儿每天拨给活计的时辰也多了。
 
@@ -4759,7 +4759,7 @@ During the month we gathered a few bushels of plums on the place. My wife preser
 During the last week of August the potatoes were fully ripe, and Merton, Winnie, Bobsey, and I worked manfully, sorting the large from the small, as they were gathered. The crop turned out very well, especially on the lower side of the field, where the ground had been rather richer and moister than in the upper portion.
 
 ===Chinese===
-这个月里，我们在庄上收了几蒲式耳李子。妻子把一部分做成了蜜饯，其余的卖给膳宿公寓和村中的店铺，因为博加特先生（Mr. Bogart）曾来信说，倘能使小批量的出产在家门口找到买主，那比运进城去卖对我更为合算。我一直留心城里的行情，发觉他给我的指点既高明，又无私心。于是，早梨和桃子那一小茬收成，我们也照李子的办法脱了手。一天又一天，我越发相信，买下一座原本就挂满果实的地方是何等明智；因为纵然当初价钱贵些，我们却即刻便有了一笔进项，而且看光景，付清各项开销之后还能有盈余。
+这个月里，我们在庄上收了几蒲式耳李子。妻子把一部分做成了蜜饯，其余的卖给膳宿公寓和村中的店铺，因为博加特先生曾来信说，倘能使小批量的出产在家门口找到买主，那比运进城去卖对我更为合算。我一直留心城里的行情，发觉他给我的指点既高明，又无私心。于是，早梨和桃子那一小茬收成，我们也照李子的办法脱了手。一天又一天，我越发相信，买下一座原本就挂满果实的地方是何等明智；因为纵然当初价钱贵些，我们却即刻便有了一笔进项，而且看光景，付清各项开销之后还能有盈余。
 
 八月最后一个星期，土豆已完全熟透，默顿、温妮、鲍勃西和我干得虎虎有生气，一边收，一边把大的小的分开拣。这季收成着实不坏，尤其地势低的那半边地，土质比上头那半边更肥，也更润。
 
@@ -4783,9 +4783,9 @@ Then, one bright day toward the end of August, we all started, after an early di
 “We use a ton of hay daily, after the pasture season is over,” remarked our guide.
 
 ===Chinese===
-霍顿农场（Houghton Farm）远在几英里之外，是一片占地约一千英亩的宏丽庄园，庄上的附属建筑，比起我财力所能营造的任何屋舍来，都堪称王侯一般的气派。不过它们都是按照实用而科学的原则建成的，我盼望这一趟参观能给我几点有益的启示。健全的原则，朴朴素素地用在我经济能力所及的建筑上，也未尝不可。无论如何，参观这样一座农场，必定趣味盎然、赏心悦目。于是我们埋头刨土豆，像蚂蚁一般不停地拾掇，直到差不多储存了一百蒲式耳才罢手。土豆当时每蒲式耳只卖五角钱，我便决意把它们存到第二年冬春——那时我兴许比现在更缺钱用，还能卖上更好的价钱。
+霍顿农场远在几英里之外，是一片占地约一千英亩的宏丽庄园，庄上的附属建筑，比起我财力所能营造的任何屋舍来，都堪称王侯一般的气派。不过它们都是按照实用而科学的原则建成的，我盼望这一趟参观能给我几点有益的启示。健全的原则，朴朴素素地用在我经济能力所及的建筑上，也未尝不可。无论如何，参观这样一座农场，必定趣味盎然、赏心悦目。于是我们埋头刨土豆，像蚂蚁一般不停地拾掇，直到差不多储存了一百蒲式耳才罢手。土豆当时每蒲式耳只卖五角钱，我便决意把它们存到第二年冬春——那时我兴许比现在更缺钱用，还能卖上更好的价钱。
 
-八月将尽的一个晴朗日子，我们早早吃过午饭，便全体动身前往那座农场，小琼斯（Junior）照例同行。早就听说，这座模范农场的主人胸襟开阔、慷慨好客，欢迎客人参观，因此我们对将受到的接待毫不怀疑。果然没有落空：我们沿着宽广肥沃的田地绕行了一段，便向右拐进一条悠长宽阔的乡间车道，道旁嘉木繁荫，清幽可爱，一直通向那几座巍然的大建筑，建筑物上都标着醒目的编号。殷勤迎候我们的是阿尔弗德少校（Major Alvord），执掌整个庄园的总管。我说明来意，他客气地拨出片刻工夫，领我们看了一座座谷仓和马厩。见到经营这偌大种畜场的种种设备一应俱全，我们瞪大了惊奇的眼睛。夏季作物已经收毕，草棚里储存着数百吨的干草、饲草和秸秆，令我们啧啧惊叹。
+八月将尽的一个晴朗日子，我们早早吃过午饭，便全体动身前往那座农场，小琼斯照例同行。早就听说，这座模范农场的主人胸襟开阔、慷慨好客，欢迎客人参观，因此我们对将受到的接待毫不怀疑。果然没有落空：我们沿着宽广肥沃的田地绕行了一段，便向右拐进一条悠长宽阔的乡间车道，道旁嘉木繁荫，清幽可爱，一直通向那几座巍然的大建筑，建筑物上都标着醒目的编号。殷勤迎候我们的是阿尔弗德少校（Major Alvord），执掌整个庄园的总管。我说明来意，他客气地拨出片刻工夫，领我们看了一座座谷仓和马厩。见到经营这偌大种畜场的种种设备一应俱全，我们瞪大了惊奇的眼睛。夏季作物已经收毕，草棚里储存着数百吨的干草、饲草和秸秆，令我们啧啧惊叹。
 
 “过了放牧季节，我们每天要用一吨干草，”我们的向导说。
 
@@ -4797,9 +4797,9 @@ We next visited a great Norman mare, as big as two ordinary horses, and the larg
 "Possess your soul in patience, Bobsey," I said. "With our barn, I am going to make a sty, and then we will have some pigs."
 
 ===Chinese===
-待看到那些毛色油亮的泽西牛（Jersey）和牛犊时，它们一张张小脸像幼鹿似的娇俏可爱，我们的赞叹简直无以复加。我们细细看了那些牛栏，每栏能容三十四头母牛，栏上都标着住客的名字；这些全是血统最纯正的良种牲畜，那份谱系，足以叫许多炫示家徽的新贵相形见绌。孩子们对着泽西牛犊一张张美丽无邪的小脸欢喜得如痴如醉，小耗子（Mousie）说它们“可爱得叫人想亲一口”。随后又有人领我们去看那头硕大的泽西公牛，脖颈粗壮，头顶乌黑；听说它连同它的母亲和六个兄弟，身价合计约摸十万美元，我们几乎不能相信自己的耳朵。
+待看到那些毛色油亮的泽西牛（Jersey）和牛犊时，它们一张张小脸像幼鹿似的娇俏可爱，我们的赞叹简直无以复加。我们细细看了那些牛栏，合起来能容下三十四头奶牛，每栏上方都标着住客的名字；这些全是血统最纯正的良种牲畜，那份谱系，足以叫许多炫示家徽的新贵相形见绌。孩子们对着泽西牛犊一张张美丽无邪的小脸欢喜得如痴如醉，小耗子说它们“可爱得叫人想亲一口”。随后又有人领我们去看那头硕大的泽西公牛，脖颈粗壮，头顶乌黑；听说它连同它的母亲和六个兄弟，身价合计约摸十万美元，我们几乎不能相信自己的耳朵。
 
-接着我们去看了一匹高大的诺尔曼母马（Norman），足有寻常两匹马那么大，身边还挨着一匹笨头笨脑的大马驹；然后又欣赏了几匹骏美的种公马，目光炯炯，颈项弯出优美的弧线；此外还有华贵的挽车马，以及油光水滑、强壮有力的役马。马厩都用佐治亚松木装修得十分精致。过了不久，鲍勃西（Bobsey）又对那些肥嘟嘟的小埃塞克斯猪（Essex）着了迷——它们黑得像煤球，出的猪肉却最白最香甜。
+接着我们去看了一匹高大的诺尔曼母马（Norman），足有寻常两匹马那么大，身边还挨着一匹笨头笨脑的大马驹；然后又欣赏了几匹骏美的种公马，目光炯炯，颈项弯出优美的弧线；此外还有华贵的挽车马，以及油光水滑、强壮有力的役马。马厩都用佐治亚松木装修得十分精致。过了不久，鲍勃西又对那些肥嘟嘟的小埃塞克斯猪（Essex）着了迷——它们黑得像煤球，出的猪肉却最白最香甜。
 
 “鲍勃西，你且安下心耐心等着，”我说，“等咱们的谷仓盖起来，我还要修个猪圈，到时候咱们也养上几口猪。”
 
@@ -4829,7 +4829,7 @@ It was hard to get Winnie away from the poultry houses and yards, where each cel
 
 看过养羊部和家禽部之后——各自单独占着一座大农场——我们觉得，所见之丰富，足够我们好好思量、细细谈论的了。
 
-好不容易才把温妮（Winnie）从那些禽舍禽场里拉走，那里每一种名贵品种都一丝不苟地分开单养。那里养着一千只母鸡，此外还有数不清的雏鸡。我们还参观了孵化器，一到春天，它们便能孵出数以百计的小鸡。
+好不容易才把温妮从那些禽舍禽场里拉走，那里每一种名贵品种都一丝不苟地分开单养。那里养着一千只母鸡，此外还有数不清的雏鸡。我们还参观了孵化器，一到春天，它们便能孵出数以百计的小鸡。
 
 ===Original===
 "Think of fifteen hundred eggs at a sitting, Winnie!" I cried; "that's quite a contrast to the number that you put under one of your biddies at home."
@@ -4857,7 +4857,7 @@ I was thoughtful as we drove home, and at last my wife held out a penny.
 ===Chinese===
 坐车回家的路上，我一路沉吟，末了，妻子递过来一枚便士。
 
-“不，”我笑着说道，“我的这点心思，连一个便士也不值你破费。今天所见的一切，把我原先的信念照得更加清楚了。要在田间户外的事务上取得成功，有两条截然不同的路子。一条是我们走的，另一条便是霍顿农场的路数。对我们来说，唯有前者可行——经营一小块地方，活计尽可能都由自己动手。倘若我摆起巴格利（Bagley）有时叫我的那副‘东家’架子，把我们自己干的活统统雇人来做，孩子们却在一旁闲着，那我们的乡间试验很快就会收场，而且收得很惨。我们全家辛勤劳动，而且大体上都干得聪明，只在活计超出自家能力时才雇额外的帮手——这个事实足以说明，为什么我们的账簿上结余归我们这边。我相信，同我们境况相似的人之所以失败，主要原因之一，就在于雇人去做本该自己动手的事；小农和种果木的农户，若想揽下一年里大半时光单靠自己的双手照管不过来的营生，那是不会、也断然不可能有利可图的。至于另一条路子——像我们今天看到的那样，由大资本来经营——农场便成了一座大工厂或大商号。一切必须由一个极富组织才干的头脑来主持，他既要能订立并贯彻周密的制度，又要能精明地调度人工与投资，做到花钱最少、收效最大。像我们方才见到的那样一座农场，若落在笨拙粗心的手里，便成了一个填不满的无底钱洞。”
+“不，”我笑着说道，“我的这点心思，连一个便士也不值你破费。今天所见的一切，把我原先的信念照得更加清楚了。要在田间户外的事务上取得成功，有两条截然不同的路子。一条是我们走的，另一条便是霍顿农场的路数。对我们来说，唯有前者可行——经营一小块地方，活计尽可能都由自己动手。倘若我摆起巴格利有时叫我的那副‘东家’架子，把我们自己干的活统统雇人来做，孩子们却在一旁闲着，那我们的乡间试验很快就会收场，而且收得很惨。我们全家辛勤劳动，而且大体上都干得聪明，只在活计超出自家能力时才雇额外的帮手——这个事实足以说明，为什么我们的账簿上结余归我们这边。我相信，同我们境况相似的人之所以失败，主要原因之一，就在于雇人去做本该自己动手的事；小农和种果木的农户，若想揽下一年里大半时光单靠自己的双手照管不过来的营生，那是不会、也断然不可能有利可图的。至于另一条路子——像我们今天看到的那样，由大资本来经营——农场便成了一座大工厂或大商号。一切必须由一个极富组织才干的头脑来主持，他既要能订立并贯彻周密的制度，又要能精明地调度人工与投资，做到花钱最少、收效最大。像我们方才见到的那样一座农场，若落在笨拙粗心的手里，便成了一个填不满的无底钱洞。”
 
 “咱们自己的小地方、小门小户的过法，我就很知足，”妻子说，“我总不愿意家务事大到那个地步，连每天晚上想商量商量都顾不过来。”
 
@@ -4871,7 +4871,7 @@ This forerunner of bustling workmen, and all the mystery of fashioning crude mat
 "Tomorrow the stonemasons come," I said at supper, "and by October we are promised a new barn."
 
 ===Chinese===
-第二天，我和默顿（Merton）把谷仓地基内外与四周残余的瓦砾清理干净；天黑之前，承办工程的木匠运到了第一车木料。
+第二天，我和默顿把谷仓地基内外与四周残余的瓦砾清理干净；天黑之前，承办工程的木匠运到了第一车木料。
 
 这车打头的木料，预示着即将蜂拥而至的工匠；而把粗陋的原料，渐渐变成我们全家翻来覆去揣摩过多少遍的那张图样的模样——这中间的种种神奇，在孩子们看来，比所罗门圣殿的营造还有趣味。
 
@@ -4887,11 +4887,11 @@ I had decided that the poultry house and pigsty should form an extension to the 
 The poultry house, between the barn and sty, was to be built so that its side, facing the south, should be chiefly of glass. It was so constructed as to secure the greatest amount of light and warmth. Eggs in winter form the most profitable item in poultry keeping, and these depend on warmth, food, shelter, and cleanliness, with the essential condition that the hens are young. All the pullets of Winnie’s early broods therefore had been kept, and only the young cockerels eaten or sold. We had the prospect of wintering about fifty laying hens; and the small potatoes we had saved would form a large portion of their food. Indeed, for some weeks back, such small tubers, boiled and mashed with meal, had formed the main feed of our growing chickens.
 
 ===Chinese===
-在这部朴素的记述开篇不久便已交代过，原先的谷仓是沿着一面山坡盖的，仓背朝向东南；既然旧地基还很完好，地势又便利，我便决意在原址重建，把旧图样稍加改动。我读到过粪肥加盖贮存的重要性，眼下便作了这样一番安排：马棚和牛栏里清扫出的粪草，从一扇活动地板门倒进地下室；地下室用一道坚实的砖砌隔墙隔开，留出宽绰的地方做一间黑暗的菜窖，好存放根菜和苹果。厩棚里这扇活板门，也用来把肥土和穆德纳溪（Moodna Creek）岸边挖来的河泥倒下去，覆盖在粪肥上头；逢着雨天，便把这些东西统统翻捣掺和。这样，我的肥料就能物尽其用，而肥料这种东西，尽可以看作农场的主动轮。
+在这部朴素的记述开篇不久便已交代过，原先的谷仓是沿着一面山坡盖的，仓背朝向东南；既然旧地基还很完好，地势又便利，我便决意在原址重建，把旧图样稍加改动。我读到过粪肥加盖贮存的重要性，眼下便作了这样一番安排：马棚和牛栏里清扫出的粪草，从一扇活动地板门倒进地下室；地下室用一道坚实的砖砌隔墙隔开，留出宽绰的地方做一间黑暗的菜窖，好存放根菜和苹果。厩棚里这扇活板门，也用来把肥土和穆德纳溪岸边挖来的河泥倒下去，覆盖在粪肥上头；逢着雨天，便把这些东西统统翻捣掺和。这样，我的肥料就能物尽其用，而肥料这种东西，尽可以看作农场的主动轮。
 
-我已定下主意，让鸡舍和猪圈接在谷仓后头，构成一排附属建筑，两处也同样掘进土坡里去盖。这样它们朝南采光，同时又因为有一部分是向地下开挖而成，夏天还能保持阴凉。猪圈的地坪要带一点向下的坡度，并抹上水泥，如此便能保洁得干干净净。这处鲍勃西（Bobsey）未来的宠物们的居所，安排在这排附属建筑的最尽头；它上首再隔出一间屋子，好存放我拾来的落果、玉米，以及别的合乎猪子需要的饲料；还要设一条溜槽，泔水从这里倒下去，直落底下的食槽，用不着人走进猪栏。我打算一回只养两三口猪，向邻近农户买猪崽，照我自己的心思把它们喂肥，供自家食用。
+我已定下主意，让鸡舍和猪圈接在谷仓后头，构成一排附属建筑，两处也同样掘进土坡里去盖。这样它们朝南采光，同时又因为有一部分是向地下开挖而成，夏天还能保持阴凉。猪圈的地坪要带一点向下的坡度，并抹上水泥，如此便能保洁得干干净净。这处鲍勃西未来的宠物们的居所，安排在这排附属建筑的最尽头；它上首再隔出一间屋子，好存放我拾来的落果、玉米，以及别的合乎猪子需要的饲料；还要设一条溜槽，泔水从这里倒下去，直落底下的食槽，用不着人走进猪栏。我打算一回只养两三口猪，向邻近农户买猪崽，照我自己的心思把它们喂肥，供自家食用。
 
-鸡舍夹在谷仓与猪圈之间，盖法是朝南的一面主要镶玻璃，构造上务求采光和暖意都收得最足。冬天的鸡蛋，是养鸡收益最厚的一项，而蛋靠的是温暖、饲料、棚舍和清洁，外有一条顶要紧的条件：母鸡要年轻。因此，温妮（Winnie）早先几窝孵出的小母鸡全数留下，只把小公鸡宰了吃或是卖掉。我们有望囤下五十只上下下蛋的母鸡过冬；存下的那些小土豆，将充作它们食料的大头。其实往前几个星期，这种小薯煮烂了掺上谷粉捣碎，一直就是我们那些正在长个的鸡子的主食。
+鸡舍夹在谷仓与猪圈之间，盖法是朝南的一面主要镶玻璃，构造上务求采光和暖意都收得最足。冬天的鸡蛋，是养鸡收益最厚的一项，而蛋靠的是温暖、饲料、棚舍和清洁，外有一条顶要紧的条件：母鸡要年轻。因此，温妮早先几窝孵出的小母鸡全数留下，只把小公鸡宰了吃或是卖掉。我们有望囤下五十只上下下蛋的母鸡过冬；存下的那些小土豆，将充作它们食料的大头。其实往前几个星期，这种小薯煮烂了掺上谷粉捣碎，一直就是我们那些正在长个的鸡子的主食。
 
 ===Original===
 I learned that Bagley was out of work, and employed him to excavate the bank for these new buildings. We saved the surface earth carefully for compost purposes, and then struck some clean, nice gravel, which was carted away to a convenient place for our roads and walks. On a hillside near the creek were large stones and rocks in great quantity, and some of these were broken up for the foundations. Along the edge of the creek we also found some excellent sand, and therefore were saved not a little expense in starting our improvements.
@@ -4901,11 +4901,11 @@ It did not take the masons long to point up and strengthen the old foundations, 
 “The ease and quickness with which we can build fires next winter,” I said, “is a pleasant thing to think of.”
 
 ===Chinese===
-我打听到巴格利（Bagley）失了业，便雇他开挖土坡，给这几处新建筑腾出地方。表土我们仔仔细细存起来备作堆肥；往下便挖到一层干净漂亮的砾石，一车车运到合宜的地方，留着铺我们的车道和走道。穆德纳溪近旁的山坡上，大石和岩石多得是，敲碎了一些用来砌地基。沿溪岸边又寻着上好的沙子，这一步兴修的工料钱，倒省下了不少。
+我打听到巴格利失了业，便雇他开挖土坡，给这几处新建筑腾出地方。表土我们仔仔细细存起来备作堆肥；往下便挖到一层干净漂亮的砾石，一车车运到合宜的地方，留着铺我们的车道和走道。穆德纳溪近旁的山坡上，大石和岩石多得是，敲碎了一些用来砌地基。沿溪岸边又寻着上好的沙子，这一步兴修的工料钱，倒省下了不少。
 
 瓦工们没费多久就把旧地基勾缝加固了；到了九月上旬，各项工程已全面铺开，锤子、锯子、刨子的声响整天价回荡不歇。温妮和鲍勃西的任务，是把刨花和零碎木料拾掇起来，送到柴房去。
 
-“想到明年冬天生起火来会多么省事、多么快当，”我说，“真叫人心里痛快。”
+“想到今年冬天生起火来会多么省事、多么快当，”我说，“真叫人心里痛快。”
 
 ===Original===
 Meanwhile the garden was not neglected. The early flight of summer-boarders had greatly reduced the demand for vegetables, and now we began to hoard them for our own use. The lima beans were allowed to dry on the vines; the matured pods of the bush beans were spread in the attic; thither also the ripened onions were brought and placed in shallow boxes. As far as possible we had saved our own seed, and I had had a box made and covered with tin, so as to be mouseproof, and in this we placed the different varieties, carefully labelled. Although it was not “apple year,” a number of our trees were in bearing. The best of the windfalls were picked up, and, with the tomatoes and such other vegetables as were in demand, sent to the village twice a week. As fast as crops matured, the ground was cleared, and the refuse, such as contained no injurious seeds, was saved as a winter covering for the strawberry plants.
@@ -4933,7 +4933,7 @@ I had watched our maturing corn with great satisfaction. For a long time Merton 
 ===Chinese===
 “树梢间的风，在悄悄念叨着冬天了，”我对孩子们说，“凡是有攒积心思的活物——蚂蚁、蜜蜂、松鼠——都在囤积各自的存粮。我们也该这样。”
 
-我们那片日渐成熟的玉米，我看在眼里，说不出的称心。好些日子了，默顿（Merton）在玉米棵子里穿来穿去，他那顶草帽绝不会被瞧见露在摇曳的缨子梢上。约莫二十号那天，琼斯先生（Mr. Jones）赶着车过来了，车上放着几捆长长的黑麦秸，开口便说：“你猜不着这些是干啥用的。”
+我们那片日渐成熟的玉米，我看在眼里，说不出的称心。好些日子了，默顿在玉米棵子里穿来穿去，他那顶草帽绝不会被瞧见露在摇曳的缨子梢上。约莫二十号那天，琼斯先生赶着车过来了，车上放着几捆长长的黑麦秸，开口便说：“你猜不着这些是干啥用的。”
 
 “横竖是个有用的用场，不然你也不会拉了来，”我回他一句。
 
@@ -4949,7 +4949,7 @@ With his left hand gathering the stalks of a hill together above the ears, he cu
 ===Chinese===
 动身时他腋下夹了一捆麦秸，我瞧见他手里拿着一件家伙，名叫割玉米刀。顺着行垄走过去，他不时从一个棒子上剥开苞叶瞧瞧。
 
-末了他开口道：“对喽，熟透了。你瞧这籽粒，又饱满又发亮，还会有错？明儿个我跟小琼斯（Junior）就动手割自家的玉米，我心里直念叨：‘我们家的熟到能割了，邻居达勒姆家的也一准儿熟了。’玉米熟了就割，越早越好。秸秆趁这时割，拿去作饲料更值钱，也不用担心早霜——早霜一来可就全毁了。你跟默顿还是老样子一齐下手，割法就是这么个割法。”
+末了他开口道：“对喽，熟透了。你瞧这籽粒，又饱满又发亮，还会有错？明儿个我跟小琼斯就动手割自家的玉米，我心里直念叨：‘我们家的熟到能割了，邻居达勒姆家的也一准儿熟了。’玉米熟了就割，越早越好。秸秆趁这时割，拿去作饲料更值钱，也不用担心早霜——早霜一来可就全毁了。你跟默顿还是老样子一齐下手，割法就是这么个割法。”
 
 只见他左手把一穴玉米的秸秆在棒子上头拢作一把，割玉米刀离地六英寸之内手起一刀，齐齐割断，随即靠在旁边一穴未割的秸秆上。他就这样一穴接一穴地干下去，直割到扎成了他口中的“一抱”（stout）——也就是两臂正好合抱得拢的一大捆，正中间那穴未割的秸秆便是支撑。随后他抽出一绺黑麦秸，理得匀匀的，梢对梢并作一处，手上一捻，转眼便捻成一根草绳模样。凭着这个，他用一个再简单不过的法子，把绳圈在棒子上头把整捆勒得紧紧的——经他这么一演示，我就全看明白了。
 
@@ -4975,9 +4975,9 @@ After an early supper I drove to the village with what I had to sell, and return
 On the following day I helped Bagley sharpen one of the hooks, and we began to cut the fodder corn which now stood, green and succulent, averaging two feet in height throughout the field.
 
 ===Chinese===
-“老天爷！瞧你这一套一套的！我这就回家去，叫我老婆子往后管我叫圣琼斯。再置办个锡皮的光环戴戴上——反正我那顶草帽也快戴到头了。”说罢他就走了，为自己这些古怪念头暗自好笑；可是好意得了人家的领情，他心里究竟欢喜——世上男人个个如此。要说有哪一种卑鄙劲儿，比别的更叫寻常人的天性厌恶，那就是受了人家的恩惠，却自私而不识好歹，人家抛来珍珠，他报之以猪狗的嘴脸。
+“老天爷！瞧你这一套一套的！我这就回家去，叫我老婆子往后管我叫圣琼斯。再置办个锡皮的光环戴上——反正我那顶草帽也快戴到头了。”说罢他就走了，为自己这些古怪念头暗自好笑；可是好意得了人家的领情，他心里究竟欢喜——世上男人个个如此。要说有哪一种卑鄙劲儿，比别的更叫寻常人的天性厌恶，那就是受了人家的恩惠，却自私而不识好歹，人家抛来珍珠，他报之以猪狗的嘴脸。
 
-早早吃了晚饭，我赶车进村，把要卖的东西捎去，回来时带回两把割玉米钩刀。第二天黄昏时分，巴格利和我已把玉米割倒捆好，帮工的不止一回地念叨：“我跟你说吧，达勒姆先生，梅兹维尔（Maizeville）全镇，再找不出第二块结棒结得这么好的玉米地了。”
+早早吃了晚饭，我赶车进村，把要卖的东西捎去，回来时带回两把割玉米钩刀。第二天黄昏时分，巴格利和我已把玉米割倒捆好，帮工的不止一回地念叨：“我跟你说吧，达勒姆先生，梅兹维尔全镇，再找不出第二块结棒结得这么好的玉米地了。”
 
 第二天，我帮巴格利磨快了一把钩刀，我们动手去割那片青饲料玉米——它这时还满田立着，青翠多汁，高矮全田平均约莫两英尺。
 
@@ -4993,9 +4993,9 @@ The child was all solicitude about her pets, and after dinner she and Merton, th
 The lima beans, as fast as the pods grew dry, or even yellow, were picked and spread in the attic. They could be shelled at our leisure on stormy winter days.
 
 ===Chinese===
-谷仓这时已经立了起来，木匠们正在上屋顶；再有两天工夫，猪圈和鸡舍也就完工了。如今锤锤都见效，我们全家都为乡下生活的计划有了这套更新更好的设备而欢欣鼓舞。工程既是包出去做的，我只要盯着把活干得扎实，也就心安了。这期间，默顿（Merton）忙着赶车，从穆德纳溪（Moodna Creek）岸边运回肥沃的泥土。我打定主意，堆制大堆大堆的堆肥，要成为我秋冬劳作中不小的一宗。这一季肥料用得得当，庄稼便显著增收；由此可见，我们致富的最好门路，就在于把地养肥。
+谷仓这时已经立了起来，木匠们正在上屋顶；再有两天工夫，猪圈和鸡舍也就完工了。如今锤锤都见效，我们全家都为乡下生活的计划有了这套更新更好的设备而欢欣鼓舞。工程既是包出去做的，我只要盯着把活干得扎实，也就心安了。这期间，默顿忙着赶车，从穆德纳溪岸边运回肥沃的泥土。我打定主意，堆制大堆大堆的堆肥，要成为我秋冬劳作中不小的一宗。这一季肥料用得得当，庄稼便显著增收；由此可见，我们致富的最好门路，就在于把地养肥。
 
-九月最后一周，夜里已经凉得叫人想到霜，我便对小耗子（Mousie）说：“我想，最好把你那些天竺葵和别的窗台花草起出来，栽进花盆或木箱。然后可以把它们摆在一棵树底下，让树替它们挡一挡轻霜。倘若霜情吃紧，把它们搬进屋也不过几分钟的事。你一夏天把它们照料得这样好，我可不想让你如今失掉它们。去把你的花卉书拿来，查一查它们过冬宜用哪种土，回头让默顿帮你弄来。”
+九月最后一周，夜里已经凉得叫人想到霜，我便对小耗子说：“我想，最好把你那些天竺葵和别的窗台花草起出来，栽进花盆或木箱。然后可以把它们摆在一棵树底下，让树替它们挡一挡轻霜。倘若霜情吃紧，把它们搬进屋也不过几分钟的事。你一夏天把它们照料得这样好，我可不想让你如今失掉它们。去把你的花卉书拿来，查一查它们过冬宜用哪种土，回头让默顿帮你弄来。”
 
 这孩子一心惦着她那些宝贝花草。饭后，她便和默顿——后者推着一辆独轮车——下到溪边，弄回好些细沙，又从林中树下取了些腐叶土。我们把这些东西同花圃里挖来的肥土细心拌匀，装进盆里箱里，护住花草的根；阳光和煦的厨房窗前那张桌子上能摆多少，就摆多少。浇透水之后，我们把它们放到一棵树下，就让它们待在那里，直到空气里透出某种凛冽的意味，提醒我们把它们搬进过冬的住所。
 
@@ -5009,7 +5009,7 @@ I added, however: “The evenings have grown so long that you can write for half
 During the ensuing weeks we carried out this plan partially, but after a busy day in the open air we were apt to nod over our tasks. We were both taught the soundness of the principle that brain work should precede physical exercise.
 
 ===Chinese===
-九月初，妻子便重新给小耗子、温妮（Winnie）和鲍勃西（Bobsey）上课了。既然我们离学校有段路，我们决定冬天继续让三个小的留在家里念。我觉得默顿应该尽快上学，他却苦苦求情，要求宽限到十月底，说他不肯在小琼斯（Junior）之前先开学。我们手头要做的活还很多，这孩子又一门心思想着秋天打猎，我便让了步；他答应，一旦开学，就要加倍用功。
+九月初，妻子便重新给小耗子、温妮和鲍勃西上课了。既然我们离学校有段路，我们决定冬天继续让三个小的留在家里念。我觉得默顿应该尽快上学，他却苦苦求情，要求宽限到十月底，说他不肯在小琼斯之前先开学。我们手头要做的活还很多，这孩子又一门心思想着秋天打猎，我便让了步；他答应，一旦开学，就要加倍用功。
 
 不过我又补上一句：“如今夜长得多了，晚饭后你可以写上半个钟头字，随后我们一起复习算术。这对我也一样有好处。”
 
@@ -5085,7 +5085,7 @@ At supper I said: “Children, picking up apples, which was such fun this evenin
 
 下午约莫五点钟，他们运回最后一趟，我对他们说：“来看看我弄到了什么。”
 
-我把他们领到猪圈，只见三头半大的猪在里面哼哼唧唧。圈既然已经备好，我便不再耽搁；听罗林斯（Rollins）说他肯出让几口猪，就买了三头，个头都够大，到十二月一日准能养成好猪肉。
+我把他们领到猪圈，只见三头半大的猪在里面哼哼唧唧。圈既然已经备好，我便不再耽搁；听罗林斯说他肯出让几口猪，就买了三头，个头都够大，到十二月一日准能养成好猪肉。
 
 孩子们欢呼着迎接这几位新客；我却说：“这样可不行。你们会把它们吓着，吓得往圈外跳。快去用车装一车落苹果来，扔给猪吃。这样的欢迎，它们才懂得，也更中意。”后来果然如此。
 
@@ -5145,7 +5145,7 @@ Even Bobsey laughed at the idea that this was work; but I knew that it would soo
 He laughed and, with Junior, started for the village, to get their powder and shot.
 
 ===Chinese===
-“唉，爸爸，只怕等您这些美妙的想法实现，我都熬白头了。听小琼斯说，我猜巴格利（Bagley）和他的孩子们，还有同他们相仿的人，今年冬天弄到手的猎物会比我们多，而且一枪不放。他们简直同猎物一样野，而且知道在什么地方下套子最灵。我可等不起猎物打光，也等不起您说的那种好时候到来。我指望明天至少打到够做一张野味馅饼的猎物，还要玩得痛痛快快。”
+“唉，爸爸，只怕等您这些美妙的想法实现，我都熬白头了。听小琼斯说，我猜巴格利和他的孩子们，还有同他们相仿的人，今年冬天弄到手的猎物会比我们多，而且一枪不放。他们简直同猎物一样野，而且知道在什么地方下套子最灵。我可等不起猎物打光，也等不起您说的那种好时候到来。我指望明天至少打到够做一张野味馅饼的猎物，还要玩得痛痛快快。”
 
 “巴格利家的孩子有好消息，”妻子说。“我今天到他们那边去了，几个孩子下星期一统统开学。把我们孩子穿不下的衣裳，加上巴格利太太自己买得起、做得出的那些，三个小巴格利如今的样子都满体面了。我自作主张，告诉孩子们，只要他们按部就班上学，我们就送他们漂亮的圣诞礼物。”
 
@@ -5163,13 +5163,13 @@ Our poultry house was now ready for use, and I said to Winnie, “Tonight we wil
 The old horse had already been established in the stable, and I resolved that the cow should come in from this time. In the afternoon I began turning over the fodder corn, and saw that a very tew more days would cure it. Although I decided not to begin the main husking until after the middle of the month, I gathered enough ears to start the pigs on the fattening process. Toward night I examined the apples, and determined to adopt old Mr. Jarmson’s plan of picking the largest and ripest at once, leaving the smaller and greener fruit to mature until the last of the month. The dark cellar was already half filled with potatoes, but the space left for such apples as we should pick was ready. From time to time when returning from the village I had brought up empty barrels; and in some of these, earlier kinds, like tall pippins and greenings, had been packed and shipped to Mr. Bogart. By his advice I had resolved to store the later varieties and those which would keep well, disposing of them gradually to the best advantage. I made up my mind that the morrow should see the beginning of our chief labor in the orchard. I had sold a number of barrels of windfalls, but they brought a price that barely repaid us. My examination of the trees now convinced me that there should be no more delay in taking off the large and fine-looking fruit.
 
 ===Chinese===
-第二天早晨，两个男孩在早饭前备好一大堆弹药便出发了；因为有一整天工夫，他们带了午饭，打算去探一探舒内芒克山（Schunemunk Mountain）。家左近的松鼠、鸟儿和兔子先留着，等哪天两个小伙子只能偷空出来几个钟头时再打。
+第二天早晨，两个男孩在早饭前备好一大堆弹药便出发了；因为有一整天工夫，他们带了午饭，打算去探一探舒内芒克山。家左近的松鼠、鸟儿和兔子先留着，等哪天两个小伙子只能偷空出来几个钟头时再打。
 
 我们的新谷仓这时已近完工，它给予妻子和我的欢愉，不亚于坚果和猎物给予孩子们的。我在仓里外走了一遍，这里补一笔、那里添一样，弄些收尾的小巧便利；同时有个漆匠给它刷上最后一道深色的廉价涂料。
 
 我们的鸡舍已经可以启用了，我对温妮说：“今晚我们把鸡捉进去。”
 
-枣红老马已经先期住进了马厩，我拿定主意，从今往后牛也进棚来养。下午我开始翻动饲料玉米，眼看再有几天就能把它晒干。虽然我决定过了月中再开始大剥玉米，还是掰下足够的玉米棒，给猪开始了催肥。天快黑时，我察看了苹果，决定照老贾姆森先生（Mr. Jarmson）的法子，立刻就摘最大最熟的，小些、青些的留着长到月底。黑黢黢的地窖里已经装了一半土豆，余下的地方正等着放我们摘下的苹果。我从村里回来时，时不时捎几只空桶上来；其中几只，已经装了“高桩皮平”“青皮”那类早熟品种，运给了博加特先生（Mr. Bogart）。依他的建议，我决意把晚熟的和耐储的品种存起来，慢慢择善价出脱。我拿定主意，明天就动手干果园里这桩主活。落果我已卖了几桶，价钱却刚够抵偿本钱。察看过树上的情形，我确信个大色鲜的苹果再不能耽搁，必须赶紧摘了。
+枣红老马已经先期住进了马厩，我拿定主意，从今往后牛也进棚来养。下午我开始翻动饲料玉米，眼看再有几天就能把它晒干。虽然我决定过了月中再开始大剥玉米，还是掰下足够的玉米棒，给猪开始了催肥。天快黑时，我察看了苹果，决定照老贾米森先生的法子，立刻就摘最大最熟的，小些、青些的留着长到月底。黑黢黢的地窖里已经装了一半土豆，余下的地方正等着放我们摘下的苹果。我从村里回来时，时不时捎几只空桶上来；其中几只，已经装了“高桩皮平”“青皮”那类早熟品种，运给了博加特先生。依他的建议，我决意把晚熟的和耐储的品种存起来，慢慢择善价出脱。我拿定主意，明天就动手干果园里这桩主活。落果我已卖了几桶，价钱却刚够抵偿本钱。察看过树上的情形，我确信个大色鲜的苹果再不能耽搁，必须赶紧摘了。
 
 ===Original===
 With the setting sun Merton and Junior arrived, scarcely able to drag their weary feet down the lane. Nevertheless their fatigue was caused by efforts entirely after their own hearts, and they declared that they had had a “splendid time.” Then they emptied their game bags. Each of the boys had a partridge, Merton one rabbit, and Junior two. Merton kept up his prestige by showing two gray squirrels to Junior’s one. Red squirrels abounded, and a few robins, brought down on the wing as the boys had promised.
@@ -5309,7 +5309,7 @@ These labors and the final picking of the apples brought us to the last week of 
 
 剥玉米时默顿帮着我，不过我许他把枪搁在手边，偶尔得一枪，好给苦工添点兴致。猪圈和鸡舍上方两只大箱装起金黄的玉米棒，最长最美的存进一只，另一只装那些“小棒子”，转眼就要变成猪肉。部分玉米秸捆起来，放进我们叫作“玉米秸仓”的旧屋，其余就近堆成垛。我们的牛食料自然是不愁了。
 
-这时花斑牛产的奶已不够我们家用，而饲料充足的农户留她过冬倒合算。我拿她同一个邻家农户换了一头新的奶牛，另贴了二十美元。我们全家都是喝牛奶的大户，奶油也差不多够我们自家做黄油了。
+这时花斑儿产的奶已不够我们家用，而饲料充足的农户留她过冬倒合算。我拿她同一个邻家农户换了一头新的奶牛，另贴了二十美元。我们全家都是喝牛奶的大户，奶油也差不多够我们自家做黄油了。
 
 玉米清走之后，琼斯先生把那块地深耕了一遍；随后默顿和我把我们这一带看来最有出息的几个树莓品种栽了下去，穴与穴在行内相距四英尺，行与行相距五英尺。我严格遵照果树书上的指教，把秧苗的枝条剪短到六英寸，把根埋得深深的，根上留约四英寸厚的土，每穴栽两三株。然后在每穴上面和四周的地面上撒两锹堆肥，最后用一小堆浮土把秧苗盖住。这样就能保护它们熬过冬天的严霜。
 
@@ -5321,13 +5321,13 @@ These labors and the final picking of the apples brought us to the last week of 
 November weather was occasionally so blustering and stormy that I turned schoolmaster in part, to relieve my wife. During the month, however, were bright, genial days, and others softened by a smoky haze, which gave me opportunity to gather and store a large crop of turnips, to trench in my celery on a dry knoll, and to bury, with their heads downward, all the cabbages for which I could not find a good market. The children still gave me some assistance, but, lessons over, they were usually permitted to amuse themselves in their own way. Winnie, however, did not lose her interest in the poultry, and Merton regularly aided in the care of the stock and in looking after the evening supply of firewood. I also spent a part of my time in the wood lot, but the main labor there was reserved for December. The chief task of the month was the laying down and covering of the tender raspberries; and in this labor Bagley again gave me his aid.
 
 ===Chinese===
-十一月的天气偶尔狂暴得风雨大作，我便客串起半个教书先生，替妻子分劳。不过这个月里也有晴朗温和的日子，还有些日子被烟霭般的天色烘得柔和，这就给了我机会，收贮下一大茬芜菁，在一处干燥的小丘上开沟壅埋芹菜，又把所有卖不上好价钱的白菜一棵棵头朝下埋进土里。孩子们照旧给我搭把手，不过功课一完，通常就由着他们自寻乐趣去了。但温妮（Winnie）没有丢开她对家禽的兴趣，默顿（Merton）也照例帮着照料牲口，并经管晚间的柴火。我自己也把一部分时间花在林地里，只是那里主要的活计留待十二月。这个月的主要任务，是把娇嫩的树莓枝压倒、覆盖起来；这项活计巴格利（Bagley）又来帮了我一把。
+十一月的天气偶尔狂暴得风雨大作，我便客串起半个教书先生，替妻子分劳。不过这个月里也有晴朗温和的日子，还有些日子被烟霭般的天色烘得柔和，这就给了我机会，收贮下一大茬芜菁，在一处干燥的小丘上开沟壅埋芹菜，又把所有卖不上好价钱的白菜一棵棵头朝下埋进土里。孩子们照旧给我搭把手，不过功课一完，通常就由着他们自寻乐趣去了。但温妮没有丢开她对家禽的兴趣，默顿也照例帮着照料牲口，并经管晚间的柴火。我自己也把一部分时间花在林地里，只是那里主要的活计留待十二月。这个月的主要任务，是把娇嫩的树莓枝压倒、覆盖起来；这项活计巴格利又来帮了我一把。
 
 ===Original===
 Thanksgiving Day was celebrated with due observance. In the morning we all heard Dr. Lyman preach, and came home with the feeling that we and the country at large were prosperous. Mr. and Mrs. Jones, with Junior, dined with us in great state, and we had our first four-course dinner since arriving in Maizeville, and at the fashionable hour of six in the evening. I had protested against my wife’s purpose of staying at home in the morning, saying we would “browse around during the day and get up appetites, while in the afternoon we could all turn cooks and help her.” Merton was excepted, and, after devouring a hasty cold lunch, he and Junior were off with their guns. As for Bobsey, he appeared to browse steadily after church, but seemed in no wise to have exhausted his capacity when at last he attacked his soup, turkey drumstick, and the climax of a pudding. Our feast was a very informal affair, seasoned with mirth and sauced with hunger. The viands, however, under my wife’s skill, would compare with any eaten in the great city, which we never once had regretted leaving. Winifred looked after the transfers from the kitchen at critical moments, while Mousie and Winnie were our waitresses. A royal blaze crackled in the open fireplace, and seemed to share in the sparkle of our rustic wit and unforced mirth, which kept plump Mrs. Jones in a perpetual quiver, like a form of jelly.
 
 ===Chinese===
-感恩节过得一应如仪。上午我们全家去听莱曼博士（Dr. Lyman）讲道，回到家时心里都觉得，我们自家连同举国上下，日子都过得兴旺。琼斯先生和琼斯太太带着小琼斯（Junior），极隆重地来与我们共进晚餐；这是我们到梅兹维尔（Maizeville）之后头一回吃四道菜的宴席，而且开席赶的还是时兴的钟点——傍晚六点。我原先还抗议过妻子上午守在家里的打算，说我们要“白天四处觅食游逛，养出好胃口来，下午再一齐改行当厨子，给她搭把手”。默顿是例外，他三口两口吞下一顿匆匆的冷饭，便和小琼斯挎着枪出发了。至于鲍勃西（Bobsey），做完礼拜之后他好像就一直在稳稳当当地“啃食”个没停，可到最后对汤、火鸡腿和压轴的布丁发起总攻时，那份肚量似乎丝毫不曾告罄。我们的宴席极不拘礼数，以欢笑调味，以饥饿佐汁。不过菜肴经妻子妙手调理，足可与大城里吃到的任何一餐媲美——而对于离开那座大城，我们从来没有后悔过一回。温妮弗蕾德（Winifred）在要紧关头照管着从厨房到餐桌的转运，小耗子（Mousie）和温妮则充当我们的侍者。敞开的壁炉里一大蓬旺火噼啪作响，似乎也来分享我们乡野妙语与天然欢笑的光彩；那欢笑逗得富态的琼斯太太像一具果冻似的颤个不停。
+感恩节过得一应如仪。上午我们全家去听莱曼博士讲道，回到家时心里都觉得，我们自家连同举国上下，日子都过得兴旺。琼斯先生和琼斯太太带着小琼斯，极隆重地来与我们共进晚餐；这是我们到梅兹维尔之后头一回吃四道菜的宴席，而且开席赶的还是时兴的钟点——傍晚六点。我原先还抗议过妻子上午守在家里的打算，说我们要“白天四处觅食游逛，养出好胃口来，下午再一齐改行当厨子，给她搭把手”。默顿是例外，他三口两口吞下一顿匆匆的冷饭，便和小琼斯挎着枪出发了。至于鲍勃西，做完礼拜之后他好像就一直在稳稳当当地“啃食”个没停，可到最后对汤、火鸡腿和压轴的布丁发起总攻时，那份肚量似乎丝毫不曾告罄。我们的宴席极不拘礼数，以欢笑调味，以饥饿佐汁。不过菜肴经妻子妙手调理，足可与大城里吃到的任何一餐媲美——而对于离开那座大城，我们从来没有后悔过一回。温妮弗蕾德在要紧关头照管着从厨房到餐桌的转运，小耗子和温妮则充当我们的侍者。敞开的壁炉里一大蓬旺火噼啪作响，似乎也来分享我们乡野妙语与天然欢笑的光彩；那欢笑逗得富态的琼斯太太像一具果冻似的颤个不停。
 
 ===Original===
 Her husband came out strong in his comical resume of the past year’s experience, concluding: “Well, we owe you and Mrs. Durham a vote of thanks for reforming the Bagley tribe. That appears to me an orthodox case of convarsion. First we gave him the terrors of the law. Tell yer what it is, we was a-smokin’ in wrath around him that mornin’, like Mount Sinai, and you had the sense to bring, in the nick of time, the gospel of givin’ a feller a chance. It’s the best gospel there is, I reckon.”
@@ -5339,7 +5339,7 @@ Her husband came out strong in his comical resume of the past year’s experienc
 “So did we,” my wife replied, sotto voce.
 
 ===Chinese===
-她丈夫把过去一年的经历作了一番滑稽的回顾，讲得格外卖力，末了说道：“呃，为着把巴格利一家子改造过来，我们真该给你和达勒姆太太（Mrs. Durham）投上一票谢意。照我看，这就是一桩正正经经的皈依案例。起先，我们叫他领教了律法的可怕。不瞒你说，那天早晨，我们一伙人满腔怒火，围着他烟气腾腾，活像西奈山；亏得你有见识，赶在节骨眼上，把‘给人一个机会’的福音带了来。要我说，这是天底下顶好的福音。”
+她丈夫把过去一年的经历作了一番滑稽的回顾，讲得格外卖力，末了说道：“呃，为着把巴格利一家子改造过来，我们真该给你和达勒姆太太投上一票谢意。照我看，这就是一桩正正经经的皈依案例。起先，我们叫他领教了律法的可怕。不瞒你说，那天早晨，我们一伙人满腔怒火，围着他烟气腾腾，活像西奈山；亏得你有见识，赶在节骨眼上，把‘给人一个机会’的福音带了来。要我说，这是天底下顶好的福音。”
 
 “呃，”我答道，一时让儿时的回忆勾得出了神，“我那位善良的老母亲教导过我：给我们机会，再帮我们把机会用到十足，这正是上帝的安排。”
 
@@ -5357,7 +5357,7 @@ How homely it all was! how free from any attempt at display of style! yet equall
 ===Chinese===
 我们后来才知道，巴格利一家靠着街坊们的好意，已经备下了差不多够吃一个月的口粮；而不久之前，这些街坊还恨不得抄起家伙来对付他们呢。
 
-到八点钟，席面全收拾停当——琼斯太太帮着我妻子的忙，而且分明表示，若不许她插手，她是要伤心的。随后我们全都围拢到红彤彤的炉火旁；小琼斯那里*嗒嗒——咔*！地响成一片，证明我们最后一道坚果和苹果酒，正照老法子张罗出来。
+到八点钟，席面全收拾停当——琼斯太太帮着我妻子的忙，而且分明表示，若不许她插手，她是要伤心的。随后我们全都围拢到红彤彤的炉火旁；小琼斯那里*嗒嗒——咔嚓*！地响成一片，证明我们最后一道坚果和苹果酒，正照老法子张罗出来。
 
 这一切多么家常！全然没有一点摆阔炫排场的企图，却也全然没有一丝粗俗或恶意闲话的影子。小耗子用她那些开花的盆栽和干草穗给宴席添了几分雅致；菜盘虽是妻子和孩子们亲手端上桌的，却点缀得精致诱人。一切都量力而行，一切都亲手办成；第二天早晨也没有带来半点追悔的念头。我们那些古道热肠的朋友回家去了，心里觉得，这份好意并没有错施给不知感恩的人——那种人的活法只知捞取和领受，从想不到回报。
 
@@ -5371,11 +5371,11 @@ I next gave all my attention, when the weather permitted, to the proper winter c
 The increasing cold brought new and welcome pleasures to the children. There was ice on the neighboring ponds, and skates were bought as premature Christmas presents. The same was true of sleds after the first fall of snow. This white covering of the earth enabled Merton and Junior to track some rabbits in the vicinity, which thus far had eluded their search.
 
 ===Chinese===
-就这样，我们的头一个年头眼看要过完了。十二月一日那天，我们家以一桩大事来庆贺，这事的隆重，不亚于宰我们自家养的猪，惹得温妮（Winnie）和鲍勃西（Bobsey）兴奋万分。这桩事情上，我和妻子几乎帮不上手，好在琼斯先生（Mr. Jones）和巴格利（Bagley）都在跟前，一出手便显出是老把式；琼斯太太则守在我妻子身旁，直到宰好收拾停当的那几口猪，统统变作了醋渍肉、头肉冻、香肠和腌得透透的咸肉。孩子们在道道工序里又是大嚼又是欢呼，尤其美美地享用了几根香甜的肋条。
+就这样，我们的头一个年头眼看要过完了。十二月一日那天，我们家以一桩顶顶重大的事来庆贺——那就是宰杀我们自家养的猪，惹得温妮和鲍勃西兴奋万分。这桩事情上，我和妻子几乎帮不上手，好在琼斯先生和巴格利都在跟前，一出手便显出是老把式；琼斯太太则守在我妻子身旁，直到宰好收拾停当的那几口猪，统统变作了醋渍肉、头肉冻、香肠和腌得透透的咸肉。孩子们在道道工序里又是大嚼又是欢呼，尤其美美地享用了几根香甜的肋条。
 
 接着，趁天公作美，我把全副心思放在两件事上：一是给全部草莓盖好妥帖的越冬覆盖物，二是把林子里那些老树枯树砍倒，一车一车拉回家来。
 
-寒意日甚一日，却给孩子们捎来了新的、受欢迎的乐子。附近的池塘上了冰，冰鞋当作提前的圣诞礼物买了回来；头场雪一落，又照方抓药置办了雪橇。大地上这一层白色的覆盖，让默顿（Merton）和小琼斯（Junior）得以在左近追踪几只野兔——这些兔子先前一直躲着他们的搜寻，未曾落网。
+寒意日甚一日，却给孩子们捎来了新的、受欢迎的乐子。附近的池塘上了冰，冰鞋当作提前的圣诞礼物买了回来；头场雪一落，又照方抓药置办了雪橇。大地上这一层白色的覆盖，让默顿和小琼斯得以在左近追踪几只野兔——这些兔子先前一直躲着他们的搜寻，未曾落网。
 
 ===Original===
 By the middle of the month we realized that winter had begun in all its rather stern reality; but we were sheltered and provided for. We had so far imitated the ants that we had abundant stores until the earth should again yield its bounty.
@@ -5387,9 +5387,9 @@ Christmas brought us more than its wonted joy, and a better fulfilment of the ho
 ===Chinese===
 到了月中，我们意识到，冬天已带着它那相当严峻的真面目开场了；可我们有屋遮身，有粮备足。到此为止，我们一直效法蚂蚁的榜样储藏，存下的物什丰丰富富，尽可支撑到大地重新慷慨出产的那一天。
 
-圣诞节给我们带来的欢乐胜过往年，去年同一天我们怀抱的那些希望与憧憬，这一年也有了更好的应验。对于自己这场逃往乡下的行动，我们非但没有半点懊悔，尽管它让我们陷进了繁重的劳苦与重重忧虑。那些冷得没法干户外活的日子，让我得着好些炉边安坐的时辰，又有妻子在旁作伴，她为此大为高兴；而我们最深切、最绵长的满足，则在一天晚上吐露了出来——那时孩子们已睡熟，屋里只剩我们两个静静地坐着。
+圣诞节给我们带来的欢乐胜过往年，去年同一天我们怀抱的那些希望与憧憬，这一年也有了更好的应验。对于自己这场逃往乡下的行动，尽管它让我们经历了繁重的劳苦与重重忧虑，我们却丝毫不曾懊悔。那些冷得没法干户外活的日子，让我得着好些炉边安坐的时辰，又有妻子在旁作伴，她为此大为高兴；而我们最深切、最绵长的满足，则在一天晚上吐露了出来——那时孩子们已睡熟，屋里只剩我们两个静静地坐着。
 
-“罗伯特（Robert），那个一直愁得你不安的难题，你已经解开了。这里地方宽敞，孩子们尽可以舒舒展展地长；达格茨家（the Daggetts）和里克茨家（the Ricketts）以及他们那一类人家，住得都不算近，不致把孩子带得长歪，这一点几乎不消我们操心。一年前，我们只觉得自己实际上是被逼到乡下来的；如今我却觉得，我们像是被一只仁慈而神圣的手引领着，走到了这里。”近来我把不少心思用在账本上，还说过一句话：‘到新年那天早晨，我要把咱们头一年劳作的成绩，原原本本讲给你听。’
+“罗伯特，那个一直愁得你不安的难题，你已经解开了。这里地方宽敞，孩子们尽可以舒舒展展地长；达格茨家和里克茨家以及他们那一类人家，住得都不算近，不致把孩子带得长歪，这一点几乎不消我们操心。一年前，我们只觉得自己实际上是被逼到乡下来的；如今我却觉得，我们像是被一只仁慈而神圣的手引领着，走到了这里。”近来我把不少心思用在账本上，还说过一句话：“到新年那天早晨，我要把咱们头一年劳作的成绩，原原本本讲给你听。”
 
 ===Original===
 At breakfast, after our greetings and good wishes for the New Year, all looked expectantly at me as I opened our financial record. Carefully and clearly as possible, so that even Winnie might understand in part, I went over the different items, and the expense and proceeds of the different crops, so far as I was able to separate them. Bobsey’s attention soon wandered, for he had an abiding faith that breakfast, dinner, and supper would follow the sun, and that was enough for him. But the other children were pleased with my confidence, and tried to understand me.
@@ -5413,7 +5413,7 @@ At breakfast, after our greetings and good wishes for the New Year, all looked e
 And so my simple history ends in glad content and hope.
 
 ===Chinese===
-“好了，孩子们，妈妈和我都跟你们想法一样。况且，在城里，我本来就没有多少出头的指望，也挣不来大薪水。在这儿，只要全家拧成一股绳，我们几乎十拿九稳能挣到不止糊口之资，还能为不时有雨的日子攒下几个钱。不过，我们农场最大的一项收益，并没有记在我的账本上，它显在你们更加壮实的身板里，显在小耗子（Mousie）红扑扑的脸蛋上。而最要紧的是，我们相信，比起一年前，你们的心地更善良、也更健康了。”
+“好了，孩子们，妈妈和我都跟你们想法一样。况且，在城里，我本来就没有多少出头的指望，也挣不来大薪水。在这儿，只要全家拧成一股绳，我们几乎十拿九稳能挣到不止糊口之资，还能为不时之需攒下几个钱。不过，我们农场最大的一项收益，并没有记在我的账本上，它显在你们更加壮实的身板里，显在小耗子红扑扑的脸蛋上。而最要紧的是，我们相信，比起一年前，你们的心地更善良、也更健康了。”
 
 “现在，说新年。让我们把这一年过得最好、最充实，并祈求上帝帮助我们。”
 

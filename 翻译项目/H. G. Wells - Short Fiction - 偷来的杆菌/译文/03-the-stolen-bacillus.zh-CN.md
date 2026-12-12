@@ -172,7 +172,7 @@ Minnie went by in a perfect roar of applause. She did not like it, but she felt 
 The man in the foremost cab sat crouched in the corner, his arms tightly folded, and the little tube that contained such vast possibilities of destruction gripped in his hand. His mood was a singular mixture of fear and exultation. Chiefly he was afraid of being caught before he could accomplish his purpose, but behind this was a vaguer but larger fear of the awfulness of his crime. But his exultation far exceeded his fear. No Anarchist before him had ever approached this conception of his. Ravachol, Vaillant, all those distinguished persons whose fame he had envied dwindled into insignificance beside him. He had only to make sure of the water supply, and break the little tube into a reservoir. How brilliantly he had planned it, forged the letter of introduction and got into the laboratory, and how brilliantly he had seized his opportunity! The world should hear of him at last. All those people who had sneered at him, neglected him, preferred other people to him, found his company undesirable, should consider him at last. Death, death, death! They had always treated him as a man of no importance. All the world had been in a conspiracy to keep him under. He would teach them yet what it is to isolate a man. What was this familiar street? Great Saint Andrew’s Street, of course! How fared the chase? He craned out of the cab. The Bacteriologist was scarcely fifty yards behind. That was bad. He would be caught and stopped yet. He felt in his pocket for money, and found half a sovereign. This he thrust up through the trap in the top of the cab into the man’s face. “More,” he shouted, “if only we get away.”
 
 ===Chinese===
-明妮在一阵喝彩声中呼啸而过。她并不喜欢这样，可她觉得自己是在尽本分，便一路飞驰下哈弗斯托克山，转入卡姆登镇（Camden Town）大街，两眼始终盯着老乔治那生动活跃的背影——正是这个老乔治，正不可理喻地把她那离家出走的丈夫越拉越远。
+明妮在一阵喝彩声中呼啸而过。她并不喜欢这样，可她觉得自己是在尽本分，便一路飞驰下哈弗斯托克山，转入卡姆登镇大街（Camden Town High Street），两眼始终盯着老乔治那生动活跃的背影——正是这个老乔治，正不可理喻地把她那离家出走的丈夫越拉越远。
 
 最前面那辆马车里，那男人蜷缩在角落，双臂紧紧抱在胸前，手里紧紧攥着那根装着无穷毁灭可能的小试管。他的心境是恐惧与狂喜的奇异交织。他主要是怕还没得手就被逮住，可在这层恐惧背后，还有一团更模糊却更庞大的对自己罪行之可怖的惧意。然而他的狂喜远远压过了恐惧。在他之前，没有一个无政府主义者曾经企及他这等构想。拉瓦肖尔（Ravachol）、瓦扬（Vaillant），所有那些他曾艳羡其声名的显赫人物，在他面前都黯然失色。他只需找到水源，把这根小试管敲碎投进蓄水池。他的计划何等周全——伪造引荐信混进实验室，又何等利落地抓住了机会！世人终于要听到他的名字了。所有那些嘲笑过他、冷落过他、宁可选别人也不选他、嫌和他作伴煞风景的人，终于要正眼看他了。死亡，死亡，死亡！他们一向把他当作一个无足轻重的人。整个世界都串通好了要把他压在底下。他终要让他们见识见识，把一个人孤立起来是怎么回事。这条眼熟的街道是哪儿？大圣安德鲁街（Great Saint Andrew’s Street），自然是！追得怎么样了？他探身车外。细菌学家就在不到五十码之后。这下不妙。他还是要被追上、被拦下来的。他在口袋里摸钱，摸到半索维林（sovereign）。他把钱从车顶的活动小窗塞上去，怼到车夫脸上。“跑掉了还有，”他喊道，“只要咱们能甩掉他。”
 
@@ -212,7 +212,7 @@ The Bacteriologist from his cab beamed curiously at him through his spectacles. 
 “Put on my coat on this hot day! Why? Because we might meet Mrs. Jabber. My dear, Mrs. Jabber is not a draught. But why should I wear a coat on a hot day because of Mrs.﻿—Oh! *very* well.”
 
 ===Chinese===
-细菌学家坐在车里，隔着镜片古怪地笑眯眯望着他。“你把它喝了！一个无政府主义者！我这下明白了。”他还要再说点什么，又止住了。一丝笑意挂在他嘴角。他掀开马车的挡帘，像是要下车，那无政府主义者见状，朝他戏剧性地一挥手作别，便大步朝滑铁卢桥（Waterloo Bridge）走去，一路上刻意用自己那染了病身子去挤撞尽可能多的人。细菌学家满脑子都是他那副身影，及至明妮拿着他的帽子、皮鞋和外套出现在人行道上，他也几乎没显出半点惊讶。“难为你把我的东西送来。”他说着，仍出神地凝视着无政府主义者远去的背影。
+细菌学家坐在车里，隔着镜片古怪地笑眯眯望着他。“你把它喝了！一个无政府主义者！我这下明白了。”他还要再说点什么，又止住了。一丝笑意挂在他嘴角。他掀开马车的挡帘，像是要下车，那无政府主义者见状，朝他戏剧性地一挥手作别，便大步朝滑铁卢桥（Waterloo Bridge）走去，一路上刻意用自己那染了病的身子去挤撞尽可能多的人。细菌学家满脑子都是他那副身影，及至明妮拿着他的帽子、皮鞋和外套出现在人行道上，他也几乎没显出半点惊讶。“难为你把我的东西送来。”他说着，仍出神地凝视着无政府主义者远去的背影。
 
 “你还是上车吧。”他说，眼睛仍盯着前方。明妮这下彻底确信他是疯了，便自作主张吩咐车夫回家。“穿上我的鞋？当然，亲爱的。”他说着，马车开始转弯，把那个昂首阔步的黑色身影——此刻已远成一个小点——挡在了他的视线之外。忽然，他觉得有件事滑稽透顶，便笑了起来。随后他开口说：“不过，这事还真挺严重的。
 

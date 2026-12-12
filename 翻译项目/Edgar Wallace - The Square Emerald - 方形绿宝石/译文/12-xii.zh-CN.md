@@ -198,7 +198,7 @@ The child looked up, her eyes swollen, her face red, and cast one fearful glance
 ===Chinese===
 "你的外套在哪儿，伊丽莎白？"彼得温和地问。
 孩子抬起头，眼睛红肿，脸上通红，恐惧地瞥了母亲一眼。
-"你想干什么？"英格尔索恩太太不稳定地问。
+"你想干什么？"英格尔索恩太太声音发颤地问。
 "她今晚睡我的房间，"彼得回答。"明天我会为她做其他安排，如果你再找麻烦，我就叫警察。"
 
 ===Original===
@@ -369,7 +369,8 @@ He shrugged his shoulders.
 "I suppose she rather feels there isn't room enough for both of us in London."
 
 ===Chinese===
-"一次正常的紧张会面，"他愉快地回答。"她试图向我灌输对农业的热情，而且是加拿大的农业。我热爱加拿大：即使只是周末去加拿大旅行也会爱上它。但在萨斯喀彻温省（Saskatchewan）挤牛奶的前景并不吸引我。"
+"一次正常的紧张会面，"他愉快地回答。"她试图向我灌输对农业的热情，而且是加拿大的农业。"
+"我热爱加拿大：即使只是周末去加拿大旅行也会爱上它。但在萨斯喀彻温省（Saskatchewan）挤牛奶的前景并不吸引我。"
 "她想让你出国？为什么？"
 他耸了耸肩。
 "我想她觉得我们俩在伦敦待不下去了。"
@@ -673,7 +674,7 @@ Mrs. Inglethorne was in a state of collapse when the detectives came in to arres
 ===Chinese===
 他朝窗户点了点头，她踉跄着走过他身边，拉起窗扇向外望去。两个男人站在对面人行道上，其中一个像老朋友一样点了点头。她认出了逮捕她丈夫的那位探长。
 "他们不能碰我！"她尖叫道。"他们不能碰我！我的话和你的话哪个更可信。"
-"不幸的是，你在橱柜里留下了幾匹丝绸，"彼得回答。
+"不幸的是，你在橱柜里留下了几匹丝绸，"彼得回答。
 当侦探进来逮捕她时，英格尔索恩太太已经瘫倒了。
 
 ===Original===
@@ -721,7 +722,8 @@ Alice was illiterate; he had extracted a note of this fact from the register of 
 e Leslie jotted down on her pad.
 
 ===Chinese===
-爱丽丝是文盲；他是从教会学校的登记簿中查到这个事实的。另一方面，安妮是一个勤奋的学生，"在所谓的死语言学习中表现出惊人的天赋"，因此"很快在埃克塞特（Exeter）一家杂货店找到了一份体面的工作，店主是沃森先生（Mr. Watson）。她是一个敬畏上帝的年轻女子，是圣餐参与者，最终嫁给了托基（Torquay）附近一位富裕的农民。"莱斯利把那个农民的名字记在了拍纸簿上。
+爱丽丝是文盲；他是从教会学校的登记簿中查到这个事实的。另一方面，安妮是一个勤奋的学生，"在所谓的死语言学习中表现出惊人的天赋"，因此"很快在埃克塞特（Exeter）一家杂货店找到了一份体面的工作，店主是沃森先生（Mr. Watson）。她是一个敬畏上帝的年轻女子，是圣餐参与者，最终嫁给了托基（Torquay）附近一位富裕的农民。"
+莱斯利把那个农民的名字记在了拍纸簿上。
 
 ===Original===
 The third of the daughters, Martha, was of an "exemplary character, though of no great educational attainments." About her the clergyman was very explicit, for it was he who had obtained her a post, first as stillroom maid at a Plymouth hospital, and afterwards, on his recommendation, as a probationary nurse. It was believed that she went to South Africa and "married a prosperous carpenter."
@@ -813,8 +815,7 @@ Again she looked back. At that moment, with a crash, the door opened. She had a 
 It was not a dignified landing, but for the moment Leslie Maughan was less interested in her dignity than her safety. A crowd had already gathered, attracted by the unusual happening, and there appeared from nowhere an inspector of police, a resourceful man who, having heard the story, immediately stopped an omnibus and ordered the driver to bring his big machine on to the sidewalk immediately beneath the window. Standing on the rail of the bus, one of the policemen reached the windowsill and climbed inside, and was followed by the inspector. There was no sound of the struggle which the morbid crowd expected. A few minutes later the door below was unbolted and Le
 
 ===Chinese===
-落地姿势不太优雅，但此刻莱斯利·莫恩更关心安全而非尊严。人群已经聚集起来，被这不寻常的事件吸引，不知从哪里冒出一个警官，他是个足智多谋的人，听完事情经过后，立即拦下一辆公共汽车，命令司机把这辆大车开到窗下的人行道上。一个警察站在公共汽车的栏杆上，够到了窗台爬了进去，警官也跟着进去了。病态的人群期待的打斗声并没有出现。几分钟后，楼下的门被打开了锁，莱斯利和颤抖的卢克丽霞走进了走廊。
-他们发现一楼楼梯平台上的大厅窗户敞开着。街上传来警哨的嗡嗡声；很快整个街区就会被包围。
+落地姿势不太优雅，但此刻莱斯利·莫恩更关心安全而非尊严。人群已经聚集起来，被这不寻常的事件吸引，不知从哪里冒出一个警官，他是个足智多谋的人，听完事情经过后，立即拦下一辆公共汽车，命令司机把这辆大车开到窗下的人行道上。一个警察站在公共汽车的栏杆上，够到了窗台爬了进去，警官也跟着进去了。病态的人群期待的打斗声并没有出现。几分钟后，楼下的门被打开了锁，莱斯利和颤抖的卢克丽霞走进了走廊。他们发现一楼楼梯平台上的大厅窗户敞开着。街上传来警哨的嗡嗡声；很快整个街区就会被包围。
 
 ===Original===
 "No, they haven't cut the wire, as far as I can see," said the inspector, examining the wall of the passage with his lamp. "Where do you keep your fuse-box?"
@@ -845,10 +846,10 @@ Coldwell's voice sounded from the hall; there was the slam of a door—the littl
 科尔德威尔先生摇了摇头。
 "你得另外找个地方住一段时间。明天你最好把你的东西和卢克丽霞转移到我在汉普斯特德（Hampstead）的房子里去。"
 他低声讨论了他提出的理论和制定的计划，持续了五分钟。
-"我认为没有必要在房子里留一个警察，"他最后说。这时，莱斯利房间高柜顶上蜷缩着的一个小黄种人松了一口气——他被衣柜上老式的飞檐挡住了视线，没有被发现。
+"我认为没有必要在房子里留一个警察，"他最后说。这时，莱斯利房间高柜顶上蜷缩着的一个黄脸小个子松了一口气——他被衣柜上老式的飞檐挡住了视线，没有被发现。
 他听到警察咔嗒咔嗒地走下楼梯，过了一会儿：
 "如果你有任何不安，就给我打电话，莱斯利——晚安。"
-科尔德威尔的声音从大厅传来；接着是门砰地关上的声音——那个小黄种人英语说得很好，也听得懂，但他没有暗自微笑，因为他属于一个很少微笑的种族。
+科尔德威尔的声音从大厅传来；接着是门砰地关上的声音——那个黄脸小个子英语说得很好，也听得懂，但他没有暗自微笑，因为他属于一个很少微笑的种族。
 
 ===Original===
 Leslie came into her bedroom with a yawn, gathered her sleeping things and disappeared into the bathroom. The listener heard the sound of running water, heard her bid a reassuring good night to the tremulous servant, and then the door of the bedroom opened and closed, the light was extinguished, there was the creak of a bed, and after a while the sound of deep, regular breathing.
@@ -857,7 +858,7 @@ The wardrobe hardly creaked as he moved; save for the soft pad of his bare feet 
 
 ===Chinese===
 莱斯利打着哈欠走进卧室，收拾好睡觉用的东西，消失在浴室里。偷听者听到流水声，听到她安慰那个颤抖的女仆道晚安，然后卧室的门开了又关上，灯熄灭了，床发出嘎吱声，过了一会儿传来深沉、有规律的呼吸声。
-那个黄种人躺了一个小时，一动不动，然后他伸手抓住木质装饰条，测试其强度，感到满意。他摸了摸腰带里那把细长、形状古怪的刀，用拇指沿着刀刃试了试，然后把它叼在嘴里，以猫一般的敏捷，仅靠他强健的手指支撑，把自己从衣柜上移开，悄无声息地落在地毯上。
+那个黄脸小个子躺了一个小时，一动不动，然后他伸手抓住木质装饰条，测试其强度，感到满意。他摸了摸腰带里那把细长、形状古怪的刀，用拇指沿着刀刃试了试，然后把它叼在嘴里，以猫一般的敏捷，仅靠他强健的手指支撑，把自己从衣柜上移开，悄无声息地落在地毯上。
 他移动时衣柜几乎没发出声响；除了他赤脚柔软的脚步声和沉睡者的呼吸声，没有任何声音。他右手轻轻握着刀，左手沿着枕头摸索，准备在尖叫发出之前就扑上去掐住它。
 
 ===Original===
@@ -893,7 +894,7 @@ He nodded.
 "我听说过这种事情，"科尔德威尔说，"我也见过——在舞台上。但在现实生活中，而且是穿过四分之三英寸厚的装饰条，我从未见过。"
 莱斯利还穿着衣服。她一直在女仆的房间里等着，腿上放着一把手枪，直到打斗声把她引出来，但为时已晚。科尔德威尔先生走进卧室，拿出了那个人掉落的那把丑陋而形状古怪的刀。
 "东方的，"他小心翼翼地摸着刀刃说。"我猜是马来亚的。"
-他后来检查时才知道，他的袭击者是从衣柜右边的一把椅子上出来的。
+他自己就坐在衣柜右边的一把椅子上，直到后来查看时才知道袭击者是从哪儿出来的。
 "我以为他会从窗户回来，"他沉思道。"这是人性的奇妙之处，莱斯利；记在你的笔记本上。我们总是往东西下面搜寻隐藏的罪犯——从不往上看；但有史以来最聪明的逃脱警察的人是一个烟囱修理工，他在烟囱顶上躲了两个星期。你戴吊袜带吗，莱斯利？"
 她轻声笑了。
 "这对我来说听起来几乎有点不雅，"她说。"不，我不想深究这个问题，但我不戴吊袜带。"

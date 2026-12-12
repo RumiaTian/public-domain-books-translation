@@ -50,7 +50,7 @@ Then he told us this story. The version I give is one he afterwards wrote down w
 It all started one afternoon, early in May, when I came out of the House of Commons with Tommy Deloraine. I had got in by an accident at a by-election, when I was supposed to be fighting a forlorn hope, and as I was just beginning to be busy at the Bar I found my hands pretty full. It was before Tommy succeeded, in the days when he sat for the family seat in Yorkshire, and that afternoon he was in a powerful bad temper. Out of doors it was jolly spring weather, there was greenery in Parliament Square and bits of gay colour, and a light wind was blowing up from the river. Inside a dull debate was winding on, and an advertising member had been trying to get up a row with the Speaker. The contrast between the frowsy place and the cheerful world outside would have impressed even the soul of a Government Whip.
 
 ===Chinese===
-这一切始自五月上旬的一个下午，那时我和汤米·德洛兰（Tommy Deloraine）一同走出下议院。我是靠一次补选中的意外才得以进身的——本是被派去打一场毫无希望的硬仗——而由于我在律师界（the Bar）的事务才刚刚繁忙起来，我发觉自己实在分身乏术。那时汤米尚未发迹，他还坐着自家在约克郡（Yorkshire）的世袭议席，那天下午他正一肚子邪火。门外是明媚的春光，议会广场（Parliament Square）里绿意盎然，点缀着斑驳的鲜色，一阵轻风从河面上吹来。门内却是一场沉闷乏味的辩论没完没了，还有个爱出风头的议员刚跟议长大闹了一场。这霉气熏天的所在与门外那欢快世界之间的反差，纵然是一个政府督导（Government Whip）的灵魂见了，也要为之一动。
+这一切始自五月上旬的一个下午，那时我和汤米·德洛兰（Tommy Deloraine）一同走出下议院。我是靠一次补选中的意外才得以进身的——本是被派去打一场毫无希望的硬仗——而由于我在律师界（the Bar）的事务才刚刚繁忙起来，我发觉自己实在分身乏术。那时汤米尚未袭爵，他还坐着自家在约克郡（Yorkshire）的世袭议席，那天下午他正一肚子邪火。门外是明媚的春光，议会广场（Parliament Square）里绿意盎然，点缀着斑驳的鲜色，一阵轻风从河面上吹来。门内却是一场沉闷乏味的辩论没完没了，还有个爱出风头的议员刚跟议长大闹了一场。这霉气熏天的所在与门外那欢快世界之间的反差，纵然是一个政府督导（Government Whip）的灵魂见了，也要为之一动。
 
 ===Original===
 Tommy sniffed the spring breeze like a supercilious stag.
@@ -290,7 +290,7 @@ To be watchful, I decided, was my business. And I could not get rid of the feeli
 A fortnight later—to be accurate, on the 21st of May—I did a thing I rarely do, and went down to South London on a County Court case. It was an ordinary taxicab accident, and, as the solicitors for the company were good clients of mine, and the regular county-court junior was ill in bed, I took the case to oblige them. There was the usual dull conflict of evidence. An empty taxicab, proceeding slowly on the right side of the road and hooting decorously at the corners, had been run into by a private motorcar, which had darted down a side street. The taxi had been swung round and its bonnet considerably damaged, while its driver had suffered a dislocated shoulder. The bad feature in the case was that the motorcar had not halted to investigate the damage, but had proceeded unconscientiously on its way, and the assistance of the London police had been called in to trace it. It turned out to be the property of a Mr. Julius Pavia, a retired East India merchant, who lived in a large villa in the neighbourhood of Blackheath, and at the time of the accident it had been occupied by his butler. The company brought an action for damages against its owner.
 
 ===Chinese===
-两星期之后——确切地说是五月二十一日——我做了一件我极少做的事：南下伦敦南区，去办一桩郡法院（County Court）的案子。那是一起寻常的出租汽车事故。由于该公司的代理律师是我的老主顾，而那位固定的郡法院初级律师又卧病在床，我便接下这桩案子，算是帮他们一个忙。案情不出所料，是那种乏味的各执一词。一辆空载的出租汽车在马路右侧缓缓行驶，拐角处规规矩矩地按着喇叭，却被一辆从小巷里窜出来的私人汽车撞了个正着。出租车被撞得打了个旋儿，车头损毁得不轻，司机也肩关节脱了臼。案中最恶劣的一节是：那辆私人汽车肇事后竟没有停车查看损情，反倒不管不顾地扬长而去，于是只好请伦敦警方协助追缉。后来查明，车主是一位朱利厄斯·帕维亚（Julius Pavia）先生，退休的东印度商人，住在布莱克希思（Blackheath）附近的一幢大宅子里；出事时车是由他的管家驾驶的。出租汽车公司遂向车主提起了损害赔偿之诉。
+两星期之后——确切地说是五月二十一日——我做了一件我极少做的事：南下伦敦南区，去办一桩郡法院（County Court）的案子。那是一起寻常的出租汽车事故。由于该公司的代理律师是我的老主顾，而那位固定的郡法院初级律师又卧病在床，我便接下这桩案子，算是帮他们一个忙。案情不出所料，是那种乏味的各执一词。一辆空载的出租汽车在马路右侧缓缓行驶，拐角处规规矩矩地按着喇叭，却被一辆从小巷里窜出来的私人汽车撞了个正着。出租车被撞得打了个旋儿，车头损毁得不轻，司机也肩关节脱了臼。案中最恶劣的一节是：那辆私人汽车肇事后竟没有停车查看损情，反倒不管不顾地扬长而去，于是只好请伦敦警方协助追缉。后来查明，车主是一位朱利厄斯·帕维亚（Julius Pavia）先生，退休的东印度商人，住在布莱克希思（Blackheath）附近的一幢大宅子里；出事时车里坐着的是他的管家。出租汽车公司遂向车主提起了损害赔偿之诉。
 
 ===Original===
 The butler, Tuke, by name, was the only witness for the defence. He was a tall man, with a very long, thin face, and a jaw the two parts of which seemed scarcely to fit. He was profuse in his apologies on behalf of his master, who was abroad. It seemed that on the morning in question—it was the 8th of May—he had received instructions from Mr. Pavia to convey a message to a passenger by the Continental express from Victoria, and had been hot on this errand when he met the taxi. He was not aware that there had been any damage, thought it only a slight grazing of the two cars, and on his master’s behalf consented to the judgment of the court.
@@ -526,7 +526,7 @@ Hitherto I had been the looker-on; now I was to become a person of the drama. Th
 I am wrong; there was one episode out of London, and that perhaps was the true beginning of my story.
 
 ===Chinese===
-此前我一直是袖手旁观的看客；如今，我却要成为这出戏里的一名角色了。那封电报，便是我在这一桩离奇案子里亲身入局的起点。人们常说，只要你在皮卡迪利广场（Piccadilly Circus）的拐角处等得够久，天下人迟早都会在那里出现。我发觉自己仿佛成了哈里发（the Caliph）盛世里的一名巴格达（Bagdad）百姓，奇遇接踵而至，可我分明连"公寓、事务所、俱乐部、再回公寓"这一成不变的日子半步也不曾挪动。
+此前我一直是袖手旁观的看客；如今，我却要成为这出戏里的一名角色了。那封电报，便是我在这一桩离奇案子里亲身入局的起点。人们常说，只要你在皮卡迪利广场（Piccadilly Circus）的拐角处等得够久，天下人迟早都会在那里出现。我发觉自己仿佛成了哈里发（the Caliph）盛世里的一名巴格达（Bagdad）百姓，奇遇接踵而至，可我分明连“公寓、事务所、俱乐部、再回公寓”这一成不变的日子半步也不曾挪动。
 
 我说错了；有一桩事发生在伦敦城外，而那或许才是我这故事真正的开端。
 
@@ -550,7 +550,7 @@ She had ransacked his papers in the hope of finding a clue to the affair which h
 “You must have thought me mad, or worse, to treat you as I have done. But there was a terrible reason, which some day I hope to tell you all about. I want you as soon as you get this to make ready to come out to me at… You will travel by… and arrive at… I enclose a letter which I want you to hand in deepest confidence to Knowles, the solicitor. He will make all arrangements about your journey and about sending me the supplies of money I want. Darling, you must leave as secretly as I did, and tell nobody anything, not even that I am alive﻿—that least of all. I would not frighten you for worlds, but I am on the edge of a horrible danger, which I hope with God’s help and yours to escape﻿…”
 
 ===Chinese===
-"你一定以为我疯了，或者更糟，才会这样待你。可是这其中有一个可怕的原委，但愿有朝一日我能把它向你和盘托出。我要你一收到这封信，便立刻打点行装，到……来与我相聚。你将乘……动身，抵达……随信附上一封书信，务必在绝密之中面交事务律师诺尔斯（Knowles）。由他为你此行作出一切安排，并替我把所需的钱款汇来。亲爱的，你必须像我一样悄然离去，对任何人只字不提，甚至连我还活着也不要说——这一点尤其要紧。我万不愿吓着你，可我此刻正濒临一场可怖的危难，但愿靠着上帝和你的帮助，我能得以脱身……"
+“你一定以为我疯了，或者更糟，才会这样待你。可是这其中有一个可怕的原委，但愿有朝一日我能把它向你和盘托出。我要你一收到这封信，便立刻打点行装，到……来与我相聚。你将乘……动身，抵达……随信附上一封书信，务必在绝密之中面交事务律师诺尔斯（Knowles）。由他为你此行作出一切安排，并替我把所需的钱款汇来。亲爱的，你必须像我一样悄然离去，对任何人只字不提，甚至连我还活着也不要说——这一点尤其要紧。我万不愿吓着你，可我此刻正濒临一场可怖的危难，但愿靠着上帝和你的帮助，我能得以脱身……”
 
 ===Original===
 That was all﻿—obviously the draft of a letter which he intended to post to her from some foreign place. But can you conceive a missive more calculated to shatter a woman’s nerves? It filled me, I am bound to say, with heavy disquiet. Pitt-Heron was no coward, and he was not the man to make too much of a risk. Yet it was clear that he had fled that day in May under the pressure of some mortal fear.
@@ -563,9 +563,6 @@ The affair in my eyes began to look very bad. Ethel wanted me to go to Scotland 
 
 ===Chinese===
 这桩案子在我眼里开始显得十分不妙。埃塞尔要我去找苏格兰场（Scotland Yard），却被我劝住了。我对苏格兰场向来极为敬重，可到了这一步，我还不愿把事情闹得满城风雨。这案子说不定有某些过于微妙、不便于警方插手之处，我以为还是暂且按兵不动为上。
-
----
-
 ===Original===
 I reflected a great deal about the Pitt-Heron business the first day or two of my trip, but the air and the swift motion helped me to forget it. We had a fortnight of superb weather, and sailed all day through a glistening green country under the hazy blue heavens of June. Soon I fell into the blissful state of physical and mental ease which such a life induces. Hard toil, such as deerstalking, keeps the nerves on the alert and the mind active, but swimming all day in a smooth car through a heavenly landscape mesmerises brain and body.
 
@@ -636,7 +633,7 @@ It was a library, the most attractive I think I have ever seen. The room was lon
 “Good evening, Mr. Leithen,” a voice said. “It is a kindly mischance which gives a lonely old man the pleasure of your company.”
 
 ===Chinese===
-"晚上好，利思滕先生，"一个声音说道。"这一桩好心的意外，让一个孤寂的老人有幸得您作伴。"
+“晚上好，利思滕先生，”一个声音说道。“这一桩好心的意外，让一个孤寂的老人有幸得您作伴。”
 
 ===Original===
 He switched on an electric lamp, and I saw before me﻿—what I had not guessed from the voice﻿—an old man. I was thirty-four at the time, and counted anything over fifty old, but I judged my host to be well on in the sixties. He was about my own size, but a good deal bent in the shoulders as if from study. His face was clean-shaven and extraordinarily fine, with every feature delicately chiselled. He had a sort of Hapsburg mouth and chin, very long and pointed, but modelled with a grace which made the full lower lip seem entirely right. His hair was silver, brushed so low on the forehead as to give him a slightly foreign air, and he wore tinted glasses, as if for reading.
@@ -704,7 +701,7 @@ He asked me why I chose the profession.
 ===Chinese===
 他问我为何选了这一行。
 
-"图的是它最顺手，"我说。"我是个枯燥的人，爱的是事实与逻辑。我不是那种锋芒毕露的人，没有什么新主意，不想领袖群伦，只喜欢做事。我不过是个受过寻常教育的英国人，我这一类人，自然而然便汇聚到了律师界。我们喜欢这样一种感觉：纵然算不上大厦的建造者，至少我们也是黏合文明的灰泥。"
+“图的是它最顺手，”我说。“我是个枯燥的人，爱的是事实与逻辑。我不是那种锋芒毕露的人，没有什么新主意，不想领袖群伦，只喜欢做事。我不过是个受过寻常教育的英国人，我这一类人，自然而然便汇聚到了律师界。我们喜欢这样一种感觉：纵然算不上大厦的建造者，至少我们也是黏合文明的灰泥。”
 
 ===Original===
 He repeated the words “cement of civilisation” in his soft voice.
@@ -712,9 +709,9 @@ He repeated the words “cement of civilisation” in his soft voice.
 “In a sense you are right. But civilisation needs more than the law to hold it together. You see all mankind are not equally willing to accept as divine justice what is called human law.”
 
 ===Chinese===
-他用他那柔和的嗓音，把"黏合文明的灰泥"几个字复述了一遍。
+他用他那柔和的嗓音，把“黏合文明的灰泥”几个字复述了一遍。
 
-"在某种意义上，你说得对。但要把文明黏合在一起，光靠法律还不够。你要知道，并非全人类都同样甘心情愿地把那所谓的人间法律，当作神明的公正来接受。"
+“在某种意义上，你说得对。但要把文明黏合在一起，光靠法律还不够。你要知道，并非全人类都同样甘心情愿地把那所谓的人间法律，当作神明的公正来接受。”
 
 ===Original===
 “Of course there are further sanctions,” I said. “Police and armies and the goodwill of civilisation.”
@@ -722,9 +719,9 @@ He repeated the words “cement of civilisation” in his soft voice.
 He caught me up quickly. “The last is your true cement. Did you ever reflect, Mr. Leithen, how precarious is the tenure of the civilisation we boast about?”
 
 ===Chinese===
-"当然，此外还有别的制裁力量，"我说。"警察、军队，以及文明本身的善意。"
+“当然，此外还有别的制裁力量，”我说。“警察、军队，以及文明本身的善意。”
 
-他马上截住我的话。"最后这一项，才是你真正的灰泥。利思滕先生，你可曾想过，我们所夸耀的这种文明，其根基其实岌岌可危到何种地步？"
+他马上截住我的话。“最后这一项，才是你真正的灰泥。利思滕先生，你可曾想过，我们所夸耀的这种文明，其根基其实岌岌可危到何种地步？”
 
 ===Original===
 “I should have thought it fairly substantial,” I said, “and the foundations grow daily firmer.”
@@ -732,9 +729,9 @@ He caught me up quickly. “The last is your true cement. Did you ever reflect, 
 He laughed. “That is the lawyer’s view, but believe me you are wrong. Reflect, and you will find that the foundations are sand. You think that a wall as solid as the earth separates civilisation from barbarism. I tell you the division is a thread, a sheet of glass. A touch here, a push there, and you bring back the reign of Saturn.”
 
 ===Chinese===
-"我倒以为它根基相当扎实，"我说，"而且这根基与日俱坚。"
+“我倒以为它根基相当扎实，”我说，“而且这根基与日俱坚。”
 
-他笑了起来。"这是律师的见解，可相信我，你错了。你只要细想一想，便会发觉那根基原是沙土。你以为横亘在文明与野蛮之间的，是一堵坚如大地的城墙。我告诉你，那分野不过是一根丝线、一层薄玻璃。这儿一碰，那儿一推，萨图恩（Saturn）的时代便会卷土重来。"
+他笑了起来。“这是律师的见解，可相信我，你错了。你只要细想一想，便会发觉那根基原是沙土。你以为横亘在文明与野蛮之间的，是一堵坚如大地的城墙。我告诉你，那分野不过是一根丝线、一层薄玻璃。这儿一碰，那儿一推，萨图恩（Saturn）的时代便会卷土重来。”
 
 ===Original===
 It was the kind of paradoxical, undergraduate speculation which grown men indulge in sometimes after dinner. I looked at my host to discover his mood, and at the moment a log flared up again.
@@ -750,25 +747,25 @@ His face was perfectly serious. His light wild eyes were intently watching me.
 “Take one little instance,” he said. “We are a commercial world, and have built up a great system of credit. Without our cheques and bills of exchange and currency the whole of our life would stop. But credit only exists because behind it we have a standard of value. My Bank of England notes are worthless paper unless I can get sovereigns for them if I choose. Forgive this elementary disquisition, but the point is important. We have fixed a gold standard, because gold is sufficiently rare, and because it allows itself to be coined into a portable form. I am aware that there are economists who say that the world could be run on a pure credit basis, with no metal currency at the back of it; but, however sound their argument may be in the abstract, the thing is practically impossible. You would have to convert the whole of the world’s stupidity to their economic faith before it would work.
 
 ===Chinese===
-"举一个小小的例子，"他说。"我们身处一个商业的世界，业已建立起一套庞大的信用制度。离开了我们的支票、汇票和货币，我们整个生活便会停摆。可信用之所以存在，全赖其背后有一种价值本位。我手里的英格兰银行（Bank of England）钞票，若不能在我情愿时拿去兑换金币，便不过是废纸一张。恕我这一番浅显的叨唠，可这一点至关重要。我们确立了金本位，因为黄金足够稀少，又便于铸成可以随身携带的形状。我知道有些经济学家主张，世界完全可以建立在纯粹的信用之上，背后无须任何金属通货支撑；然而他们的论证无论在抽象意义上多么站得住脚，在实际上却行不通。你非得把全世界的愚蠢都尽数感化、皈依他们那套经济信仰，这事才推行得开。
+“举一个小小的例子，”他说。“我们身处一个商业的世界，业已建立起一套庞大的信用制度。离开了我们的支票、汇票和货币，我们整个生活便会停摆。可信用之所以存在，全赖其背后有一种价值本位。我手里的英格兰银行（Bank of England）钞票，若不能在我情愿时拿去兑换金币，便不过是废纸一张。恕我这一番浅显的叨唠，可这一点至关重要。我们确立了金本位，因为黄金足够稀少，又便于铸成可以随身携带的形状。我知道有些经济学家主张，世界完全可以建立在纯粹的信用之上，背后无须任何金属通货支撑；然而他们的论证无论在抽象意义上多么站得住脚，在实际上却行不通。你非得把全世界的愚蠢都尽数感化、皈依他们那套经济信仰，这事才推行得开。
 
 ===Original===
 “Now, suppose something happened to make our standard of value useless. Suppose the dream of the alchemists came true, and all metals were readily transmutable. We have got very near it in recent years, as you will know if you interest yourself in chemical science. Once gold and silver lost their intrinsic value, the whole edifice of our commerce would collapse. Credit would become meaningless, because it would be untranslatable. We should be back at a bound in the age of barter, for it is hard to see what other standard of value could take the place of the precious metals. All our civilisation, with its industries and commerce, would come toppling down. Once more, like primitive man, I would plant cabbages for a living and exchange them for services in kind from the cobbler and the butcher. We should have the simple life with a vengeance﻿—not the self-conscious simplicity of the civilised man, but the compulsory simplicity of the savage.”
 
 ===Chinese===
-"那么，假定发生了某桩事，使我们的价值本位变得毫无用处。假定炼金术士的迷梦成真，一切金属皆可轻易互相转化。近年以来我们离这一步已近在咫尺，你若留意化学这门学问，自然知道。金银一旦丧失其内在价值，我们整座商业大厦便会轰然倾覆。信用将变得毫无意义，因为它无从折算。我们转眼之间就要退回物物交换的时代，因为很难想出还有什么别的价值本位能取代贵金属的位置。我们的全部文明——连同它的工业与商业——都将土崩瓦解。我不得不像原始人那样，靠种卷心菜糊口，再拿菜去和鞋匠、屠夫换取他们出力的活计。我们将过起一种变本加厉的简朴生活——不是文明人那种自觉的简朴，而是野蛮人那种被迫的简朴。"
+“那么，假定发生了某桩事，使我们的价值本位变得毫无用处。假定炼金术士的迷梦成真，一切金属皆可轻易互相转化。近年以来我们离这一步已近在咫尺，你若留意化学这门学问，自然知道。金银一旦丧失其内在价值，我们整座商业大厦便会轰然倾覆。信用将变得毫无意义，因为它无从折算。我们转眼之间就要退回物物交换的时代，因为很难想出还有什么别的价值本位能取代贵金属的位置。我们的全部文明——连同它的工业与商业——都将土崩瓦解。我不得不像原始人那样，靠种卷心菜糊口，再拿菜去和鞋匠、屠夫换取他们出力的活计。我们将过起一种变本加厉的简朴生活——不是文明人那种自觉的简朴，而是野蛮人那种被迫的简朴。”
 
 ===Original===
 I was not greatly impressed by the illustration. “Of course, there are many key-points in civilisation,” I said, “and the loss of them would bring ruin. But these keys are strongly held.”
 
 ===Chinese===
-这番譬喻并没怎样打动我。"文明之中当然有许多关键之处，"我说，"失了其中任何一个都会招致毁灭。但这些关键所在，都把守得十分牢固。"
+这番譬喻并没怎样打动我。“文明之中当然有许多关键之处，”我说，“失了其中任何一个都会招致毁灭。但这些关键所在，都把守得十分牢固。”
 
 ===Original===
 “Not so strongly as you think. Consider how delicate the machine is growing. As life grows more complex, the machinery grows more intricate and therefore more vulnerable. Your so-called sanctions become so infinitely numerous that each in itself is frail. In the Dark Ages you had one great power﻿—the terror of God and His Church. Now you have a multiplicity of small things, all delicate and fragile, and strong only by our tacit agreement not to question them.”
 
 ===Chinese===
-"并不如你想的那样牢固。你且想想，这架机器正变得何等精密。生活愈是繁复，机械便愈是精巧，因而也愈发脆弱。你那些所谓的制裁力量，多到不可胜数，以至于每一项本身都弱不禁风。在黑暗时代，你只有一种强大的力量——对上帝及其教会的敬畏。而如今你有的是千千万万细小之物，无不精致而脆弱，其所以有力，全仗我们彼此心照不宣地不去诘问它们。"
+“并不如你想的那样牢固。你且想想，这架机器正变得何等精密。生活愈是繁复，机械便愈是精巧，因而也愈发脆弱。你那些所谓的制裁力量，多到不可胜数，以至于每一项本身都弱不禁风。在黑暗时代，你只有一种强大的力量——对上帝及其教会的敬畏。而如今你有的是千千万万细小之物，无不精致而脆弱，其所以有力，全仗我们彼此心照不宣地不去诘问它们。”
 
 ===Original===
 “You forget one thing,” I said﻿—“the fact that men really are agreed to keep the machine going. That is what I called the ‘goodwill of civilisation.’”
@@ -776,7 +773,7 @@ I was not greatly impressed by the illustration. “Of course, there are many ke
 He got up from his chair and walked up and down the floor, a curious dusky figure lit by the rare spurts of flame from the hearth.
 
 ===Chinese===
-"你忘了一件事，"我说——"那就是人们其实都真心愿意让这架机器继续运转下去。这正是我方才所说的'文明的善意'。"
+“你忘了一件事，”我说——“那就是人们其实都真心愿意让这架机器继续运转下去。这正是我方才所说的‘文明的善意’。”
 
 他从椅子上起身，在屋里来回踱步，那昏暗的身影被壁炉里偶尔窜起的火光映得影影绰绰。
 
@@ -784,7 +781,7 @@ He got up from his chair and walked up and down the floor, a curious dusky figur
 “You have put your finger on the one thing that matters. Civilisation is a conspiracy. What value would your police be if every criminal could find a sanctuary across the Channel, or your law courts if no other tribunal recognised their decisions? Modern life is the silent compact of comfortable folk to keep up pretences. And it will succeed till the day comes when there is another compact to strip them bare.”
 
 ===Chinese===
-"你这一指，正点在唯一要紧的关节上。文明是一桩共谋。倘若每一个罪犯都能在海峡对岸寻得一处避难所，你的警察又有何用？倘若再无别的法庭承认你家法庭的判决，你的法庭又有何用？现代生活，不过是安逸之辈心照不宣地共同维持着种种体面。这套把戏会一直奏效下去，直到有那么一天，出现了另一桩共谋，要把这些体面尽数剥个精光。"
+“你这一指，正点在唯一要紧的关节上。文明是一桩共谋。倘若每一个罪犯都能在海峡对岸寻得一处避难所，你的警察又有何用？倘若再无别的法庭承认你家法庭的判决，你的法庭又有何用？现代生活，不过是安逸之辈心照不宣地共同维持着种种体面。这套把戏会一直奏效下去，直到有那么一天，出现了另一桩共谋，要把这些体面尽数剥个精光。”
 
 ===Original===
 I do not think that I have ever listened to a stranger conversation. It was not so much what he said﻿—you will hear the same thing from any group of half-baked young men﻿—as the air with which he said it. The room was almost dark, but the man’s personality seemed to take shape and bulk in the gloom. Though I could scarcely see him, I knew that those pale strange eyes were looking at me. I wanted more light, but did not know where to look for a switch. It was all so eery and odd that I began to wonder if my host were not a little mad. In any case, I was tired of his speculations.
@@ -798,7 +795,7 @@ I do not think that I have ever listened to a stranger conversation. It was not 
 He dropped into his chair again.
 
 ===Chinese===
-"我们就不必为无可争辩之事争辩了，"我说。"不过我原以为，维持你所说的这桩'共谋'，正是天下一切最聪慧的头脑的切身利益所在。"
+“我们就不必为无可争辩之事争辩了，”我说。“不过我原以为，维持你所说的这桩‘共谋’，正是天下一切最聪慧的头脑的切身利益所在。”
 
 他又跌坐回椅子里。
 
@@ -806,13 +803,13 @@ He dropped into his chair again.
 “I wonder,” he said slowly. “Do we really get the best brains working on the side of the compact? Take the business of Government. When all is said, we are ruled by the amateurs and the second-rate. The methods of our departments would bring any private firm to bankruptcy. The methods of Parliament﻿—pardon me﻿—would disgrace any board of directors. Our rulers pretend to buy expert knowledge, but they never pay the price for it that a business man would pay, and if they get it they have not the courage to use it. Where is the inducement for a man of genius to sell his brains to our insipid governors?”
 
 ===Chinese===
-"我可说不准，"他慢悠悠地说。"当真有最聪慧的头脑，肯为我们这桩默契效力么？且看治理国家这桩事。说到底，统治我们的，不过是些业余之辈与二三流的角色。我们各部的做派，搁在哪一家私人商号都足以叫它破产。议会的做派——恕我直言——搁在任何一个董事会里都是耻辱。我们的统治者装作要采买专门的知识，可他们出的价，从不及一个生意人肯出的数目；纵然弄到了手，他们又没有胆量去用。一个天才，有什么诱因肯把自己的脑力出卖给这帮乏味的当朝诸公呢？"
+“我可说不准，”他慢悠悠地说。“当真有最聪慧的头脑，肯为我们这桩默契效力么？且看治理国家这桩事。说到底，统治我们的，不过是些业余之辈与二三流的角色。我们各部的做派，搁在哪一家私人商号都足以叫它破产。议会的做派——恕我直言——搁在任何一个董事会里都是耻辱。我们的统治者装作要采买专门的知识，可他们出的价，从不及一个生意人肯出的数目；纵然弄到了手，他们又没有胆量去用。一个天才，有什么诱因肯把自己的脑力出卖给这帮乏味的当朝诸公呢？”
 
 ===Original===
 “And yet knowledge is the only power﻿—now as ever. A little mechanical device will wreck your navies. A new chemical combination will upset every rule of war. It is the same with our commerce. One or two minute changes might sink Britain to the level of Ecuador or give China the key of the world’s wealth. And yet we never dream that these things are possible. We think our castles of sand are the ramparts of the universe.”
 
 ===Chinese===
-"然而知识才是唯一的力量——古今皆然。一个小小的机械装置，便能摧毁你的舰队。一种新的化学配方，便能推翻一切战争的法则。商业亦然。一两个细微的变动，便足以使不列颠沉沦到厄瓜多尔（Ecuador）那般地步，或者把世界财富的钥匙交到中国（China）手里。可我们做梦也想不到这些竟有可能。我们以为自家那几座沙堡，便是宇宙的城墙。"
+“然而知识才是唯一的力量——古今皆然。一个小小的机械装置，便能摧毁你的舰队。一种新的化学配方，便能推翻一切战争的法则。商业亦然。一两个细微的变动，便足以使不列颠沉沦到厄瓜多尔（Ecuador）那般地步，或者把世界财富的钥匙交到中国（China）手里。可我们做梦也想不到这些竟有可能。我们以为自家那几座沙堡，便是宇宙的城墙。”
 
 ===Original===
 I have never had the gift of the gab, but I admire it in others. There is a morbid charm in such talk, a kind of exhilaration of which one is half ashamed. I found myself interested and more than a little impressed.
@@ -824,19 +821,19 @@ I have never had the gift of the gab, but I admire it in others. There is a morb
 “But surely,” I said, “the first thing a discoverer does is to make his discovery public. He wants the honour and glory, and he wants money for it. It becomes part of the world’s knowledge, and everything is readjusted to meet it. That was what happened with electricity. You call our civilisation a machine, but it is something far more flexible. It has the power of adaptation of a living organism.”
 
 ===Chinese===
-"可照理说，"我答道，"一个发现者所做的头一件事，便是把他的发现公之于世。他要的是荣誉与声名，也要借此牟利。于是这发现便成了天下知识的一部分，一切自会随之重新调整以适应它。电的发明便是如此。你把我们的文明称作一架机器，可它远比机器灵活得多。它有着生命体那般自我调适的本领。"
+“可照理说，”我答道，“一个发现者所做的头一件事，便是把他的发现公之于世。他要的是荣誉与声名，也要借此牟利。于是这发现便成了天下知识的一部分，一切自会随之重新调整以适应它。电的发明便是如此。你把我们的文明称作一架机器，可它远比机器灵活得多。它有着生命体那般自我调适的本领。”
 
 ===Original===
 “That might be true if the new knowledge really became the world’s property. But does it? I read now and then in the papers that some eminent scientist has made a great discovery. He reads a paper before some Academy of Science, and there are leading articles on it, and his photograph adorns the magazines. That kind of man is not the danger. He is a bit of the machine, a party to the compact. It is the men who stand outside it that are to be reckoned with, the artists in discovery who will never use their knowledge till they can use it with full effect. Believe me, the biggest brains are without the ring which we call civilisation.”
 
 ===Chinese===
-"这话倘若那新知识真的成了天下的公产，倒也成立。可它果真成了公产么？我不时在报上读到，某位卓越的科学家作出了一项重大发现。他在某个科学院宣读论文，于是报上登出社论，他的玉照也缀满了杂志。这一类人并非祸患。他是机器上的一枚零件，是那桩共谋的一方。真正不可掉以轻心的，是置身其外的人——那些发现之上的艺术家，他们的知识一日不能发挥十足的效用，便一日不肯动用。相信我，最了不起的头脑，都站在我们所谓文明的那道圈外。"
+“这话倘若那新知识真的成了天下的公产，倒也成立。可它果真成了公产么？我不时在报上读到，某位卓越的科学家作出了一项重大发现。他在某个科学院宣读论文，于是报上登出社论，他的玉照也缀满了杂志。这一类人并非祸患。他是机器上的一枚零件，是那桩共谋的一方。真正不可掉以轻心的，是置身其外的人——那些发现之上的艺术家，他们的知识一日不能发挥十足的效用，便一日不肯动用。相信我，最了不起的头脑，都站在我们所谓文明的那道圈外。”
 
 ===Original===
 Then his voice seemed to hesitate. “You may hear people say that submarines have done away with the battleship, and that aircraft have annulled the mastery of the sea. That is what our pessimists say. But do you imagine that the clumsy submarine or the fragile aeroplane is really the last word of science?”
 
 ===Chinese===
-随后他的声音似有迟疑。"你也许听人说过，潜水艇已经叫战舰过时，飞行器也已经废除了制海权。这是咱们那些悲观论者的话。可你难道以为，笨拙的潜水艇、脆弱的飞机，当真便是科学的尽头了么？"
+随后他的声音似有迟疑。“你也许听人说过，潜水艇已经叫战舰过时，飞行器也已经废除了制海权。这是咱们那些悲观论者的话。可你难道以为，笨拙的潜水艇、脆弱的飞机，当真便是科学的尽头了么？”
 
 ===Original===
 “No doubt they will develop,” I said, “but by that time the power of the defence will have advanced also.”
@@ -844,9 +841,9 @@ Then his voice seemed to hesitate. “You may hear people say that submarines ha
 He shook his head. “It is not so. Even now the knowledge which makes possible great engines of destruction is far beyond the capacity of any defence. You see only the productions of second-rate folk who are in a hurry to get wealth and fame. The true knowledge, the deadly knowledge, is still kept secret. But, believe me, my friend, it is there.”
 
 ===Chinese===
-"它们无疑还会发展，"我说，"可到那时，防御一方的力量也必已随之精进。"
+“它们无疑还会发展，”我说，“可到那时，防御一方的力量也必已随之精进。”
 
-他摇了摇头。"并非如此。即便此时此刻，那足以造就巨大毁灭器具的知识，早已远远超乎任何防御所能应付的范围。你所见的，不过是些急于求名求利的二三流人物的产物。真正致命的知识——那要命的知识——至今仍被秘而不宣。可是相信我，朋友，它确确实实存在着。"
+他摇了摇头。“并非如此。即便此时此刻，那足以造就巨大毁灭器具的知识，早已远远超乎任何防御所能应付的范围。你所见的，不过是些急于求名求利的二三流人物的产物。真正致命的知识——那要命的知识——至今仍被秘而不宣。可是相信我，朋友，它确确实实存在着。”
 
 ===Original===
 He paused for a second, and I saw the faint outline of the smoke from his cigar against the background of the dark. Then he quoted me one or two cases, slowly, as if in some doubt about the wisdom of his words.
@@ -866,19 +863,19 @@ At last I found my voice.
 ===Chinese===
 我终于找回了自己的声音。
 
-"你所描绘的，是一种登峰造极的无政府状态，可它到底毫无进展。那些穷凶极恶的头脑，其动机究竟何在？"
+“你所描绘的，是一种登峰造极的无政府状态，可它到底毫无进展。那些穷凶极恶的头脑，其动机究竟何在？”
 
 ===Original===
 He laughed. “How should I be able to tell you? I am a humble inquirer, and in my researches I come on curious bits of fact. But I cannot pry into motives. I only know of the existence of great extra-social intelligences. Let us say that they distrust the machine. They may be idealists and desire to make a new world, or they may simply be artists, loving for its own sake the pursuit of truth. If I were to hazard a guess, I should say that it took both types to bring about results, for the second find the knowledge and the first the will to use it.”
 
 ===Chinese===
-他笑了。"我怎么可能告诉你呢？我不过是个谦卑的探索者，在研究之中偶然撞见几桩离奇的事实碎片罢了。可动机之事，我无从窥探。我所知的，唯有那些超乎社会之外的大智大慧的存在。姑且说，它们不信任这架机器吧。它们也许是理想主义者，一心要造出一个新世界；也许不过是艺术家，纯然为追求真理本身而乐此不疲。若硬要让我猜上一猜，我以为非得这两类人合力，方能有所成就——因为后者觅得知识，前者则有运用它的意志。"
+他笑了。“我怎么可能告诉你呢？我不过是个谦卑的探索者，在研究之中偶然撞见几桩离奇的事实碎片罢了。可动机之事，我无从窥探。我所知的，唯有那些超乎社会之外的大智大慧的存在。姑且说，它们不信任这架机器吧。它们也许是理想主义者，一心要造出一个新世界；也许不过是艺术家，纯然为追求真理本身而乐此不疲。若硬要让我猜上一猜，我以为非得这两类人合力，方能有所成就——因为后者觅得知识，前者则有运用它的意志。”
 
 ===Original===
 A recollection came back to me. It was of a hot upland meadow in Tyrol, where among acres of flowers and beside a leaping stream I was breakfasting after a morning spent in climbing the white crags. I had picked up a German on the way, a small man of the Professor class, who did me the honour to share my sandwiches. He conversed fluently, but quaintly in English, and he was, I remember, a Nietzschean, and a hot rebel against the established order. “The pity,” he cried, “is that the reformers do not know, and those who know are too idle to reform. Some day there will come the marriage of knowledge and will, and then the world will march.”
 
 ===Chinese===
-一桩往事浮上心头。那是在蒂罗尔（Tyrol）一片炎热的山地草甸上，我在花海之间、一道欢腾的溪流旁吃早饭，刚消磨了一个早晨去攀登那些白色的峭壁。路上我结识了一个德国人，一个教授模样的矮小男子，承蒙他赏脸，与我共享了三明治。他英语说得流利而古怪，我记得，他是个尼采派（Nietzschean），对既定的秩序满腔愤懑、激烈反叛。"可悲的是，"他嚷道，"改革者一无所知，而有所知的人又太懒，不肯去改革。总有一天，知识与意志会结成连理，到那时，世界便会大步前行。"
+一桩往事浮上心头。那是在蒂罗尔（Tyrol）一片炎热的山地草甸上，我在花海之间、一道欢腾的溪流旁吃早饭，刚消磨了一个早晨去攀登那些白色的峭壁。路上我结识了一个德国人，一个教授模样的矮小男子，承蒙他赏脸，与我共享了三明治。他英语说得流利而古怪，我记得，他是个尼采派（Nietzschean），对既定的秩序满腔愤懑、激烈反叛。“可悲的是，”他嚷道，“改革者一无所知，而有所知的人又太懒，不肯去改革。总有一天，知识与意志会结成连理，到那时，世界便会大步前行。”
 
 ===Original===
 “You draw an awful picture,” I said. “But if those extra-social brains are so potent, why after all do they effect so little? A dull police-officer, with the machine behind him, can afford to laugh at most experiments in anarchy.”
@@ -886,9 +883,9 @@ A recollection came back to me. It was of a hot upland meadow in Tyrol, where am
 “True,” he said, “and civilisation will win until its enemies learn from it the importance of the machine. The compact must endure until there is a counter-compact. Consider the ways of that form of foolishness which today we call nihilism or anarchy. A few illiterate bandits in a Paris slum defy the world, and in a week they are in jail. Half a dozen crazy Russian *intellectuels* in Geneva conspire to upset the Romanovs and are hunted down by the police of Europe. All the Governments and their not very intelligent police forces join hands, and hey, presto! there is an end of the conspirators. For civilisation knows how to use such powers as it has, while the immense potentiality of the unlicensed is dissipated in vapour. Civilisation wins because it is a worldwide league; its enemies fail because they are parochial. But supposing﻿—”
 
 ===Chinese===
-"你描绘的图景实在骇人，"我说。"可那些超乎社会之外的头脑若当真如此厉害，到头来为何成效竟这般寥寥？一个迟钝的警官，背后有整部机器撑腰，也尽可对大多数无政府主义的试验一笑置之。"
+“你描绘的图景实在骇人，”我说。“可那些超乎社会之外的头脑若当真如此厉害，到头来为何成效竟这般寥寥？一个迟钝的警官，背后有整部机器撑腰，也尽可对大多数无政府主义的试验一笑置之。”
 
-"不错，"他说，"而且文明一路都会赢，直到它的敌人也向它学到了机器的重要性为止。这桩默契必定延续下去，直到出现一桩与之抗衡的反默契。且看我们今日称之为虚无主义或无政府主义的那种愚蠢行径的做派：巴黎（Paris）贫民窟里几个目不识丁的匪徒公然向天下叫板，不出一个礼拜便尽数入狱；日内瓦（Geneva）半打疯狂的俄国知识分子（intellectuels）密谋推翻罗曼诺夫王朝（the Romanovs），便遭全欧警察合力追缉。各国政府连同它们那些不大高明的警察携手合力，嘿，变！密谋者便就此了账。因为文明懂得如何运用自家拥有的力量，而那些不受约束之辈的巨大潜能，却在水汽般消散。文明之所以得胜，因其是一个世界范围的联盟；它的敌人之所以一败涂地，因其格局狭隘。然而假使——"
+“不错，”他说，“而且文明一路都会赢，直到它的敌人也向它学到了机器的重要性为止。这桩默契必定延续下去，直到出现一桩与之抗衡的反默契。且看我们今日称之为虚无主义或无政府主义的那种愚蠢行径的做派：巴黎（Paris）贫民窟里几个目不识丁的匪徒公然向天下叫板，不出一个礼拜便尽数入狱；日内瓦（Geneva）半打疯狂的俄国知识分子（intellectuels）密谋推翻罗曼诺夫王朝（the Romanovs），便遭全欧警察合力追缉。各国政府连同它们那些不大高明的警察携手合力，嘿，变！密谋者便就此了账。因为文明懂得如何运用自家拥有的力量，而那些不受约束之辈的巨大潜能，却如水汽般消散。文明之所以得胜，因其是一个世界范围的联盟；它的敌人之所以一败涂地，因其格局狭隘。然而假使——”
 
 ===Original===
 Again he stopped and rose from his chair. He found a switch and flooded the room with light. I glanced up blinking to see my host smiling down on me, a most benevolent and courteous old gentleman. He had resumed his tinted glasses.
@@ -898,7 +895,7 @@ Again he stopped and rose from his chair. He found a switch and flooded the room
 ===Chinese===
 他又一次停下，从椅中站起。他寻到开关，把满屋子照得通亮。我眨着眼抬头一看，只见主人正含笑俯视着我，是一位再慈祥、再谦和不过的老绅士。他又戴上了那副有色眼镜。
 
-"恕罪，"他说，"把你撂在黑暗里，又叫你听我那些阴郁的预言，实在失礼。一个闭门索居的人，往往容易忘了待客之道。"
+“恕罪，”他说，“把你撂在黑暗里，又叫你听我那些阴郁的预言，实在失礼。一个闭门索居的人，往往容易忘了待客之道。”
 
 ===Original===
 He handed the cigar-box to me, and pointed to a table where whisky and mineral waters had been set out.
@@ -908,13 +905,13 @@ He handed the cigar-box to me, and pointed to a table where whisky and mineral w
 ===Chinese===
 他把雪茄匣递给我，又指了指一张桌子，上头早已摆好了威士忌和矿泉水。
 
-"我想听听你那些预言的下文，"我说。"你方才正说到——？"
+“我想听听你那些预言的下文，”我说。“你方才正说到——？”
 
 ===Original===
 “I said﻿—supposing anarchy learned from civilisation and became international. Oh, I don’t mean the bands of advertising donkeys who call themselves International Unions of Workers and suchlike rubbish. I mean if the real brain-stuff of the world were internationalised. Suppose that the links in the cordon of civilisation were neutralised by other links in a far more potent chain. The earth is seething with incoherent power and unorganised intelligence. Have you ever reflected on the case of China? There you have millions of quick brains stifled in trumpery crafts. They have no direction, no driving power, so the sum of their efforts is futile, and the world laughs at China. Europe throws her a million or two on loan now and then, and she cynically responds by begging the prayers of Christendom. And yet, I say, supposing﻿—”
 
 ===Chinese===
-"我说——假使无政府主义也向文明学乖了，变成了国际性的呢。哦，我指的并非那些自封为什么'国际工人联合会'之类名目、四处招摇的蠢驴。我指的是，倘若世上真正的人才，也实现了国际化呢？假定文明那道封锁线上的各个环节，被另一条远为强大的锁链上的环节一一抵消了呢？这大地正涌动着支离破碎的力量与一盘散沙的才智。你可曾深思过中国的情形？那里有千千万万机敏的头脑，却埋没在种种无足轻重的营生里。他们既无方向，又无驱动的力量，所以他们的努力加在一起也是徒劳，于是天下人都来耻笑中国。欧洲不时借给她一两百万款项，她倒好，冷冷地回敬一句，求全天下的基督徒为她祷告。然而我还是要说，假使——"
+“我说——假使无政府主义也向文明学乖了，变成了国际性的呢。哦，我指的并非那些自封为什么‘国际工人联合会’之类名目、四处招摇的蠢驴。我指的是，倘若世上真正的人才，也实现了国际化呢？假定文明那道封锁线上的各个环节，被另一条远为强大的锁链上的环节一一抵消了呢？这大地正涌动着支离破碎的力量与一盘散沙的才智。你可曾深思过中国的情形？那里有千千万万机敏的头脑，却埋没在种种无足轻重的营生里。他们既无方向，又无驱动的力量，所以他们的努力加在一起也是徒劳，于是天下人都来耻笑中国。欧洲不时借给她一两百万款项，她倒好，冷冷地回敬一句，求全天下的基督徒为她祷告。然而我还是要说，假使——”
 
 ===Original===
 “It’s a horrible idea,” I said, “and, thank God, I don’t believe it possible. Mere destruction is too barren a creed to inspire a new Napoleon, and you can do with nothing short of one.”
@@ -922,9 +919,9 @@ He handed the cigar-box to me, and pointed to a table where whisky and mineral w
 “It would scarcely be destruction,” he replied gently. “Let us call it iconoclasm, the swallowing of formulas, which has always had its full retinue of idealists. And you do not want a Napoleon. All that is needed is direction, which could be given by men of far lower gifts than a Bonaparte. In a word, you want a powerhouse, and then the age of miracles will begin.”
 
 ===Chinese===
-"这念头太可怕了，"我说，"感谢上帝，我绝不信它有实现的可能。纯粹的破坏这门教义太过贫瘠，激不起一个新的拿破仑（Napoleon）；而少了这样一号人物，你什么也干不成。"
+“这念头太可怕了，”我说，“感谢上帝，我绝不信它有实现的可能。纯粹的破坏这门教义太过贫瘠，激不起一个新的拿破仑（Napoleon）；而少了这样一号人物，你什么也干不成。”
 
-"这算不得破坏，"他温和地答道。"我们姑且称之为偶像破坏，是对一切陈规旧范的吞噬——这门主张从来都不乏满朝满堂的理想主义者相随。你也无须一个拿破仑。所需的不过是方向而已，而给出方向的，可以是些禀赋远逊于波拿巴（Bonaparte）的人物。一言以蔽之，你要的只是一座动力室（powerhouse），届时奇迹的时代便会开端。"
+“这算不得破坏，”他温和地答道。“我们姑且称之为偶像破坏，是对一切陈规旧范的吞噬——这门主张从来都不乏满朝满堂的理想主义者相随。你也无须一个拿破仑。所需的不过是方向而已，而给出方向的，可以是些禀赋远逊于波拿巴（Bonaparte）的人物。一言以蔽之，你要的只是一座动力室（powerhouse），届时奇迹的时代便会开端。”
 
 ===Original===
 I got up, for the hour was late, and I had had enough of this viewy talk. My host was smiling, and I think that smile was the thing I really disliked about him. It was too﻿—what shall I say?﻿—superior and Olympian.
@@ -934,10 +931,7 @@ As he led me into the hall he apologised for indulging his whims. “But you, as
 ===Chinese===
 我站起身来，时辰已晚，这种好高骛远的空谈我也听够了。主人脸上挂着笑，我想，那笑容才是我真正厌恶他之处。那笑容太——怎么说呢？——太超然、太奥林波斯诸神般高高在上了。
 
-他把我领进门厅时，为自己纵情于自家这些怪念头而致歉。"不过你身为律师，理当欢迎这个念头。倘若我的胡思乱想里有哪怕一星半点的真实，你的担子可就比你以为的重得多了。你并非在替一桩轻松的案子辩护，而是在一场胜负未分的角力里厮杀。这话该能激起你的职业自尊才是……"
-
----
-
+他把我领进门厅时，为自己纵情于自家这些怪念头而致歉。“不过你身为律师，理当欢迎这个念头。倘若我的胡思乱想里有哪怕一星半点的真实，你的担子可就比你以为的重得多了。你并非在替一桩轻松的案子辩护，而是在一场胜负未分的角力里厮杀。这话该能激起你的职业自尊才是……”
 ===Original===
 By all the rules I should have been sleepy, for it was past midnight, and I had had a long day in the open air. But that wretched talk had unsettled me, and I could not get my mind off it. I have reproduced very crudely the substance of my host’s conversation, but no words of mine could do justice to his eery persuasiveness. There was a kind of magnetism in the man, a sense of vast powers and banked-up fires, which would have given weight to the tritest platitudes. I had a horrible feeling that he was trying to convince me, to fascinate me, to prepare the ground for some proposal. Again and again I told myself it was crazy nonsense, the heated dream of a visionary, but again and again I came back to some details which had a horrid air of reality. If the man was a romancer he had an uncommon gift of realism.
 
@@ -954,7 +948,7 @@ I flung open my bedroom window and let in the soft air of the June night and the
 But always that phrase of his, the “Powerhouse,” kept recurring. You know how twisted your thoughts get during a wakeful night, and long before I fell asleep towards morning I had worked myself up into a very complete dislike of that bland and smiling gentleman, my host. Suddenly it occurred to me that I did not know his name, and that set me off on another train of reflection.
 
 ===Chinese===
-可他那个词——"动力室"——却不住地在脑中回响。你大概也知道，失眠的夜里人的念头会怎样拧成怪相；在天将破晓我终于入睡之前，我已把自己鼓捣得对那位和颜悦色、笑容可掬的主人——我的主人——厌恶到了十分。忽然我想到，我竟不知他的姓名，这一来，我的思绪又拐上了另一条岔道。
+可他那个词——“动力室”——却不住地在脑中回响。你大概也知道，失眠的夜里人的念头会怎样拧成怪相；在天将破晓我终于入睡之前，我已把自己鼓捣得对那位和颜悦色、笑容可掬的主人——我的主人——厌恶到了十分。忽然我想到，我竟不知他的姓名，这一来，我的思绪又拐上了另一条岔道。
 
 ===Original===
 I did not wait to be called, but rose about seven, dressed, and went downstairs. I heard the sound of a car on the gravel of the drive, and to my delight saw that Stagg had arrived. I wanted to get away from the house as soon as possible, and I had no desire to meet its master again in this world.
@@ -972,9 +966,9 @@ The grim housekeeper, who answered my summons, received my explanation in silenc
 ===Chinese===
 那位神情严厉的女管家应声而来，对我的解释默然领受。早餐二十分钟后便好；八点是拉姆利先生用早餐的时辰。
 
-"安德鲁·拉姆利（Andrew Lumley）先生？"我一怔，问道。
+“安德鲁·拉姆利（Andrew Lumley）先生？”我一怔，问道。
 
-"安德鲁·拉姆利先生。"她说。
+“安德鲁·拉姆利先生。”她说。
 
 ===Original===
 So that was my host’s name. I sat down at a bureau in the hall and did a wildly foolish thing.
@@ -984,13 +978,13 @@ I wrote a letter, beginning “Dear Mr. Lumley,” thanking him for his kindnes
 ===Chinese===
 原来这便是主人的姓名。我在门厅一张写字台前坐下，干了一件荒唐透顶的事。
 
-我写了一封信，起首"亲爱的拉姆利先生"，感谢他的款待，并解释我何以要早早告辞。我说，我务必在正午之前赶回伦敦。接着我又添上一句："但愿昨夜我便知道您是谁，因为我想您认识我的一位老友——查尔斯·皮特-赫伦。"
+我写了一封信，起首“亲爱的拉姆利先生”，感谢他的款待，并解释我何以要早早告辞。我说，我务必在正午之前赶回伦敦。接着我又添上一句：“但愿昨夜我便知道您是谁，因为我想您认识我的一位老友——查尔斯·皮特-赫伦。”
 
 ===Original===
 Breakfastless I joined Stagg in the car, and soon we were swinging down from the uplands to the shallow vale of the Wey. My thoughts were very little on my new toy or on the midsummer beauties of Surrey. The friend of Pitt-Heron, who knew about his going to Bokhara, was the maniac who dreamed of the “Powerhouse.” There were going to be dark scenes in the drama before it was played out.
 
 ===Chinese===
-我连早饭也没吃，便上了车与斯塔格会合，不多时我们便从高地一路下坡，驶入韦河（the Wey）那片浅浅的河谷。我的心思几乎不在那件新玩具上，也无心顾及萨里（Surrey）仲夏的种种胜景。皮特-赫伦那位知晓他远赴布哈拉（Bokhara）之行的好友，竟就是那个做着"动力室"之梦的疯子。这出戏在落幕之前，注定还要有重重阴森的场面。
+我连早饭也没吃，便上了车与斯塔格会合，不多时我们便从高地一路下坡，驶入韦河（the Wey）那片浅浅的河谷。我的心思几乎不在那件新玩具上，也无心顾及萨里（Surrey）仲夏的种种胜景。皮特-赫伦那位知晓他远赴布哈拉（Bokhara）之行的好友，竟就是那个做着“动力室”之梦的疯子。这出戏在落幕之前，注定还要有重重阴森的场面。
 
 ## IV / IV
 
@@ -1113,9 +1107,6 @@ That night I went carefully over every item in the evidence to try and decide on
 
 ===Chinese===
 那天夜里，我把凭证的每一条都仔细过了一遍，好决定下一步该怎么走。我必须更多地摸清我的敌人们。拉姆利这一头，我十分肯定他会让我无从下手；可我想，对付那位“超级管家”，我或许还能多几分胜算。事实证明，我几乎立刻就摸到了他的踪迹。
-
----
-
 ===Original===
 Next day I was in a case at the Old Bailey. It was an important prosecution for fraud, and I appeared, with two leaders, for the Bank concerned. The amazing and almost incredible thing about this story of mine is the way clues kept rolling in unsolicited, and I was to get another from this dull prosecution. I suppose that the explanation is that the world is full of clues to everything, and that, if a man’s mind is sharp-set on any quest, he happens to notice and take advantage of what otherwise he would miss.
 
@@ -1192,7 +1183,7 @@ The clerk had given me the name of the office to whose address he had written to
 I rang up the partner whom I knew and told him a very plausible story of having a message for one of Mr. Pavia’s servants, and asked him if he were in touch with them and could forward letters. He made me hold the line, and then came back and told me that he had forwarded letters for Tuke, the butler, and one Routh who was a groom or footman. Tuke had gone abroad to join his master and he did not know his address. But he advised me to write to the White Lodge.
 
 ===Chinese===
-我给认识的那位合伙人打了个电话，编了一套十分入情入理的话，说我有一桩口信要转给帕维亚先生手下一个仆人，便问他是否与那些仆人有联络、能否代为转信。他让我别挂线，过了一会儿回来告诉我，说他确实替一位名叫图克的管家、还有一个叫劳思的马夫（或是一名男仆）转转过信件。图克已经出国去侍奉主人了，他不知道图克的下落。不过他劝我不妨写信到白屋（the White Lodge）去。
+我给认识的那位合伙人打了个电话，编了一套十分入情入理的话，说我有一桩口信要转给帕维亚先生手下一个仆人，便问他是否与那些仆人有联络、能否代为转信。他让我别挂线，过了一会儿回来告诉我，说他确实替一位名叫图克的管家、还有一个叫劳思的马夫（或是一名男仆）转过信件。图克已经出国去侍奉主人了，他不知道图克的下落。不过他劝我不妨写信到白屋（the White Lodge）去。
 
 ===Original===
 I thanked him and rang off. That was settled anyhow. Tuke’s real name was Routh, and it was Tuke who had gone to Bokhara.
@@ -1204,7 +1195,7 @@ I thanked him and rang off. That was settled anyhow. Tuke’s real name was Rout
 My next step was to ring up Macgillivray at Scotland Yard and get an appointment in half an hour’s time. Macgillivray had been at the Bar—I had read in his chambers—and was now one of the heads of the Criminal Investigation Department. I was about to ask him for information which he was in no way bound to give me, but I presumed on our old acquaintance.
 
 ===Chinese===
-我的下一步，便是给苏格兰场（Scotland Yard）的麦克吉利夫雷（Macgillivray）挂个电话，约他半小时后见一面。麦克吉利夫雷曾是律师界（the Bar）中人——我曾在他的事务所里做过见习生——如今是刑事调查局的几位主管之一。我要向他打听的消息，他全然没有义务奉告，可我只好倚老卖老，借我们那点旧交情了。
+我的下一步，便是给苏格兰场（Scotland Yard）的麦克吉利夫雷（Macgillivray）挂个电话，约他半小时后见一面。麦克吉利夫雷曾是律师界（the Bar）中人——我曾在他的事务所里做过见习生——如今是刑事调查局的几位主管之一。我要向他打听的消息，他全然没有义务奉告，可我只好仗着我们那点旧交情了。
 
 ===Original===
 I asked him first whether he had ever heard of a secret organisation which went under the name of the Powerhouse. He laughed out loud at my question.
@@ -1233,9 +1224,6 @@ Macgillivray promised to make certain inquiries, and I walked home in a state of
 
 ===Chinese===
 麦克吉利夫雷答应去查问一番，我便踏着一种扬眉吐气的心情走回了家。如今我确切地知道是谁去了布哈拉，也对这位旅人的过往有所了解。一个名誉扫地的天才，正是拉姆利那些图谋最合适的人选——这种人巴不得跳出常规的藩篱，去使唤自己的脑力。在这突厥斯坦（Turkestan）某处的荒原上，这位昔日的工会干事正在追寻皮特-赫伦的下落。我想，图克先生这种人，下手未必会有多少顾忌。
-
----
-
 ===Original===
 I dined at the club and left early. Going home, I had an impression that I was being shadowed.
 
@@ -1276,7 +1264,7 @@ Next day the sense of espionage increased. I was in the habit of walking down to
 I walked up Park Lane, for it seemed to me that by taking the Tube at the Marble Arch Station I could bring matters to the proof. I have a knack of observing small irrelevant details, and I happened to have noticed that a certain carriage in the train which left Marble Arch about 9:30 stopped exactly opposite the exit at the Chancery Lane Station, and by hurrying up the passage one could just catch the lift which served an earlier train and so reach the street before any of the other travellers.
 
 ===Chinese===
-我沿着公园巷（Park Lane）走去，因为我心想，在大理石拱门站（Marble Arch Station）搭地铁，便可把事情验证个明白。我有个记取细枝末节的本事，而我又恰好留意到：约莫 9:30 从大理石拱门开出的一班列车里，某一节车厢正好停在大法官巷站（Chancery Lane Station）的出口对面，只要在过道里加快脚步，便能刚好赶上一部为一班更早列车服务的电梯，从而抢在其他所有旅客之前到达地面。
+我沿着公园巷（Park Lane）走去，因为我心想，在大理石拱门站（Marble Arch Station）搭地铁，便可把事情验证个明白。我有个记取细枝末节的本事，而我又恰好留意到：约莫九点半从大理石拱门开出的一班列车里，某一节车厢正好停在大法官巷站（Chancery Lane Station）的出口对面，只要在过道里加快脚步，便能刚好赶上一部为一班更早列车服务的电梯，从而抢在其他所有旅客之前到达地面。
 
 ===Original===
 I performed this manoeuvre with success, caught the early lift, reached the street and took cover behind a pillar-box from which I could watch the exit of passengers from the stairs. I judged that my tracker, if he missed me below, would run up the stairs rather than wait for the lift. Sure enough, a breathless gentleman appeared, who scanned the street eagerly, and then turned to the lift to watch the emerging passengers. It was clear that the espionage was no figment of my brain.
@@ -1348,7 +1336,7 @@ With an ingenuous countenance I explained that he had been at Oxford with me and
 ===Chinese===
 他戴着那副有色眼镜，打趣似的端详着我的脸。
 
-“我要到格罗夫纳街（Grosvenor Place）去拜访一个人，”他说，“便也斗胆请你赏光同行，聊作回报。这么说，你认识我那位年轻朋友皮特-赫伦？”
+“我要到格罗夫纳坊（Grosvenor Place）去拜访一个人，”他说，“便也斗胆请你赏光同行，聊作回报。这么说，你认识我那位年轻朋友皮特-赫伦？”
 
 我一脸坦然地解释说，他跟我是牛津（Oxford）的同学，我们还有共同的朋友。
 
@@ -1360,9 +1348,7 @@ With an ingenuous countenance I explained that he had been at Oxford with me and
 ===Chinese===
 “一个才华横溢的年轻人，”拉姆利说。“跟你一样，他偶尔也来为老朽的孤寂解解闷。那么，他跟你提起过我？”
 
-“提过，”我说，厚着脸皮撒了个谎。“他从前常跟我说起您的收藏。”
-
-（倘若拉姆利与查尔斯相知甚深，他定能当场拆穿我，因为后者即便为了卢浮宫（the Louvre）的全部珍宝，也不肯多过一条马路。）
+“提过，”我说，厚着脸皮撒了个谎。“他从前常跟我说起您的收藏。”（倘若拉姆利与查尔斯相知甚深，他定能当场拆穿我，因为后者即便为了卢浮宫（the Louvre）的全部珍宝，也不肯多过一条马路。）
 
 ===Original===
 “Ah, yes, I have picked up a few things. If ever you should care to see them I should be honoured. You are a connoisseur? Of a sort? You interest me for I should have thought your taste lay in other directions than the dead things of art. Pitt-Heron is no collector. He loves life better than art, as a young man should. A great traveller our friend—the Laurence Oliphant or Richard Burton of our day.”
@@ -1374,7 +1360,7 @@ With an ingenuous countenance I explained that he had been at Oxford with me and
 We stopped at a house in Grosvenor Place, and he relinquished my arm. “Mr. Leithen,” he said, “a word from one who wishes you no ill. You are a friend of Pitt-Heron, but where he goes you cannot follow. Take my advice and keep out of his affairs. You will do no good to him, and you may bring yourself into serious danger. You are a man of sense, a practical man, so I speak to you frankly. But, remember, I do not warn twice.”
 
 ===Chinese===
-我们在格罗夫纳街的一宅门前停下，他松开了我的胳膊。“利思滕先生，”他说，“这是一个对你并无恶意的人的一句话。你是皮特-赫伦的朋友，可他要去的地方，你跟不了。听我一句劝，别再插手他的事。你帮不了他什么，倒可能给自己招来大祸。你是个明白人，一个务实的人，所以我把话跟你挑明了说。不过你记着，我从不警告第二次。”
+我们在格罗夫纳坊的一宅门前停下，他松开了我的胳膊。“利思滕先生，”他说，“这是一个对你并无恶意的人的一句话。你是皮特-赫伦的朋友，可他要去的地方，你跟不了。听我一句劝，别再插手他的事。你帮不了他什么，倒可能给自己招来大祸。你是个明白人，一个务实的人，所以我把话跟你挑明了说。不过你记着，我从不警告第二次。”
 
 ===Original===
 He took off his glasses, and his light, wild eyes looked me straight in the face. All benevolence had gone, and something implacable and deadly burned in them. Before I could say a word in reply he shuffled up the steps of the house and was gone.﻿ ﻿…
@@ -1473,9 +1459,6 @@ Chapman had no objection. I accompanied him to his Bloomsbury lodgings, where he
 “你既这么想，我便信得过你会给我撑腰，”我说。“我要你头一件做的事，就是搬来我公寓住。天知道接下来还会出什么事，两个人总比一个人强。我跟你直说吧，我心里发虚，想有你在我身边。”
 
 查普曼没有异议。我陪他到布卢姆斯伯里（Bloomsbury）的寓所，看着他收拾了一只提包，便一同回到唐街（Down Street）的公寓。他那一副魁梧的身板和那张精明的脸，在我如今深陷其中的那片诡秘黑暗里，着实叫我心安。
-
----
-
 ===Original===
 Thus began my housekeeping with Chapman﻿—one of the queerest episodes in my life. He was the best fellow in the world, but I found that I had misjudged his character. To see him in the House, you would have thought him a piece of granite, with his Yorkshire bluntness and hard, downright, north-country sense. He had all that somewhere inside him, but he was also as romantic as a boy. The new situation delighted him. He was quite clear that it was another case of the strife between Capital and Labour﻿—Tommy and I standing for Labour, though he used to refer to Tommy in public as a “gilded popinjay,” and only a month before had described me in the House as a “viperous lackey of Capitalism.” It was the best kind of strife, in which you had not to meet your adversary with long-winded speeches but might any moment get a chance to pummel him with your fists.
 
@@ -1680,7 +1663,7 @@ I agreed, and sent a message to Chapman at the flat, telling him I would be out 
 ===Chinese===
 第二天我在律师学院区（the Temple）加班到很晚，等我起身回家时已近七点。下午麦克吉利夫雷（Macgillivray）给我打过电话，说想见我，提议在俱乐部共进晚餐，我告诉他我会从事务所直接过去。可刚过六点他又打来电话，另换了一处见面地点。
 
-"我有十分重要的消息要告诉你，想找个清静的地方。有家小店我有时去吃饭——安提阿街（Antioch Street）的拉帕奇尼餐馆（Rapaccini's）。我七点半在那儿等你。"
+“我有十分重要的消息要告诉你，想找个清静的地方。有家小店我有时去吃饭——安提阿街（Antioch Street）的拉帕奇尼餐馆（Rapaccini's）。我七点半在那儿等你。”
 
 我答应了，又给公寓里的查普曼（Chapman）捎了个口信，告诉他我不回去吃晚饭了。那晚是星期三，所以下议院散会得早。他问我在哪儿用餐，我告诉了他，却没有说跟谁一起。听口气他很不痛快，因为他最讨厌一个人孤零零地吃饭。
 
@@ -1710,11 +1693,11 @@ A narrow stairway broke into the wall on the left side of the dining-room. I fol
 ===Chinese===
 店主在餐厅中央迎上我来。他爱怎么自称拉帕奇尼就自称吧，可他分明是个德国人。
 
-"吉尔弗莱（Geelvrai）先生，"他点点头。"他订了一间雅座。请随我来，先生？"
+“吉尔弗莱（Geelvrai）先生，”他点点头。“他订了一间雅座。请随我来，先生？”
 
 餐厅左侧的墙上开着一道窄窄的楼梯。我跟着经理上去，沿一条短短的走廊走到尽头一扇门前。他把我让进一间灯光明亮的小屋，里面摆着一张铺好的两人桌。
 
-"吉尔弗莱先生常来这儿，"经理说。"他会晚些——有时候。一切都预备好了，先生。希望您中意。"
+“吉尔弗莱先生常来这儿，”经理说。“他会晚些——有时候。一切都预备好了，先生。希望您中意。”
 
 ===Original===
 It looked inviting enough, but the air smelt stuffy. Then I saw that, though the night was warm, the window was shut and the curtains drawn. I pulled back the curtains, and, to my surprise, saw that the shutters were closed.
@@ -1726,9 +1709,9 @@ The manager glanced at the window. "I vill send a waiter," he said, and departed
 ===Chinese===
 桌上的摆设倒是颇为诱人，可屋里的空气闻着闷得很。我这才发现，虽说夜里天暖，窗子却关着，窗帘也拉得严严实实。我把窗帘拉开，却诧异地看见百叶窗也是合拢的。
 
-"你得把这些打开，"我说，"不然非把人闷死不可。"
+“你得把这些打开，”我说，“不然非把人闷死不可。”
 
-经理朝窗子瞟了一眼。"我差个侍者来，"说完便出去了。门关上时似乎发出了一声古怪的咔哒响。
+经理朝窗子瞟了一眼。“我差个侍者来，”说完便出去了。门关上时似乎发出了一声古怪的咔哒响。
 
 ===Original===
 I flung myself down in one of the armchairs, for I was feeling pretty tired. The little table beckoned alluringly, for I was also hungry. I remember there was a mass of pink roses on it. A bottle of champagne, with the cork loose, stood in a wine-cooler on the sideboard, and there was an unopened bottle beside it. It seemed to me that Macgillivray, when he dined here, did himself rather well.
@@ -1750,7 +1733,7 @@ There was nothing very remarkable about that, after all, but it gave me a nasty 
 But the door would not open. The handle would not turn. It did not seem to be locked, but rather to have shut with some kind of patent spring. I noticed that the whole thing was a powerful piece of oak, with a heavy framework, very unlike the usual flimsy restaurant doors.
 
 ===Chinese===
-那是种维多利亚中期的小型墙角架——我想人们管它叫"杂物架"——随便哪家供膳公寓里都能见到，上头乱七八糟地堆着照片、珊瑚摆设和"布莱顿留念"。这一只上面立着一张相片，镶着个寒碜的镜框，我觉得自己认得出来。
+那是种维多利亚中期的小型墙角架——我想人们管它叫“杂物架”——随便哪家供膳公寓里都能见到，上头乱七八糟地堆着照片、珊瑚摆设和“布莱顿留念”。这一只上面立着一张相片，镶着个寒碜的镜框，我觉得自己认得出来。
 
 我穿过屋子把它拿起来。照片上是个三十来岁的男人，留着短短的连鬓胡子、一副不齐整的下巴和两撇耷拉的小胡子。这张相片的副本就在麦克吉利夫雷的档案柜里。那是劳思（Routh）先生，那位前工会领袖。
 
@@ -1792,13 +1775,13 @@ Strangely enough, I knew him. His figure was not one that is readily forgotten.
 
 说来也怪，我竟认得他。他那副身形可不是轻易能忘得了的。
 
-"晚上好，多克（Docker）先生，"我说。"来杯香槟？"
+“晚上好，多克（Docker）先生，”我说。“来杯香槟？”
 
 ===Original===
 A year before, on the South Eastern Circuit, I had appeared for the defence in a burglary case. Criminal law was not my province, but now and then I took a case to keep my hand in, for it is the best training in the world for the handling of witnesses. This case had been peculiar. A certain Bill Docker was the accused, a gentleman who bore a bad reputation in the eyes of the police. The evidence against him was strong, but it was more or less tainted, being chiefly that of two former accomplices—a proof that there is small truth in the proverbial honour among thieves. It was an ugly business, and my sympathies were with the accused, for though he may very well have been guilty, yet he had been the victim of a shabby trick. Anyhow, I put my back into the case, and after a hard struggle got a verdict of "Not guilty." Mr. Docker had been kind enough to express his appreciation of my efforts, and to ask, in a hoarse whisper, how I had "squared the old bird," meaning the Judge. He did not understand the subtleties of the English law of evidence.
 
 ===Chinese===
-一年前，在东南巡回法庭上，我曾为一起入室盗窃案担任辩护律师。刑法本非我的本行，可我偶尔也接一桩案子练练手，因为那是世上训练如何对付证人最好的法子。这桩案子颇为特别。被告是一个名叫比尔·多克（Bill Docker）的人，在警方眼里是个声名狼藉的家伙。对他不利的证据很扎实，却多多少少带着污点，因为主要出自两个昔日同伙之口——足见"盗亦有道"那句老话里实在没多少真理。这是桩难看的案子，我的同情心在被告这边，因为纵使他极可能确有其罪，却也是一桩卑劣伎俩的受害者。不管怎样，我全力以赴地办这案子，一番苦战之后争来了一个"无罪"的裁决。多克先生倒是承情，对我的努力颇为感念，还压着嗓子问我究竟怎样"摆平了那老东西"——他指的是法官。他实在不懂英国证据法里的那些微妙之处。
+一年前，在东南巡回法庭上，我曾为一起入室盗窃案担任辩护律师。刑法本非我的本行，可我偶尔也接一桩案子练练手，因为那是世上训练如何对付证人最好的法子。这桩案子颇为特别。被告是一个名叫比尔·多克（Bill Docker）的人，在警方眼里是个声名狼藉的家伙。对他不利的证据很扎实，却多多少少带着污点，因为主要出自两个昔日同伙之口——足见“盗亦有道”那句老话里实在没多少真理。这是桩难看的案子，我的同情心在被告这边，因为纵使他极可能确有其罪，却也是一桩卑劣伎俩的受害者。不管怎样，我全力以赴地办这案子，一番苦战之后争来了一个“无罪”的裁决。多克先生倒是承情，对我的努力颇为感念，还压着嗓子问我究竟怎样“摆平了那老东西”——他指的是法官。他实在不懂英国证据法里的那些微妙之处。
 
 ===Original===
 He shambled into the room, a huge, hulking figure of a man, with the thickness of chest which, under happier circumstances, might have made him a terror in the prize-ring. His features wore a heavy scowl, which slowly cleared to a flicker of recognition.
@@ -1812,11 +1795,11 @@ I pointed to the glass of champagne.
 ===Chinese===
 他拖着脚步走进屋来，是个高大笨重的汉子，胸膛厚实，若是换个好些的处境，凭这副体格在拳台上足以叫人闻风丧胆。他满脸凶相地沉着一副怒容，慢慢地舒展开来，闪过一丝认出人的神色。
 
-"老天爷，是那位律师老兄，"他嘟囔道。
+“老天爷，是那位律师老兄，”他嘟囔道。
 
 我指了指那杯香槟。
 
-"那我就不客气了，"他说。"祝你健康！"他把那杯酒一口吞下，拿袖子一抹嘴。"你自己也来一口吧，老爷，"他又说。"来杯冒泡的，提提神。"
+“那我就不客气了，”他说。“祝你健康！”他把那杯酒一口吞下，拿袖子一抹嘴。“你自己也来一口吧，老爷，”他又说。“来杯冒泡的，提提神。”
 
 ===Original===
 "Well, Mr. Docker," I said, "I hope I see you fit." I was getting wonderfully collected now that the suspense was over.
@@ -1836,21 +1819,21 @@ I pointed to the glass of champagne.
 "My orders hadmit no hexcuse," he said solemnly. "You're a sensible chap, and can see that in a scrap I could down you easy."
 
 ===Chinese===
-"那么，多克先生，"我说，"我看你气色不错。"悬虑一消，我反倒格外镇定起来了。
+“那么，多克先生，”我说，“我看你气色不错。”悬虑一消，我反倒格外镇定起来了。
 
-"还算好，先生。还算好。还能像个正经人那样干一天活。"
+“还算好，先生。还算好。还能像个正经人那样干一天活。”
 
-"那你到这儿来干什么？"
+“那你到这儿来干什么？”
 
-"我手上有点小差事。我有几个朋友想让你在道上消失一阵子，就派我来接你。算你走运，撞上了个老交情。咱们犯不着伤和气，既然彼此都是所谓见过世面的人。"
+“我手上有点小差事。我有几个朋友想让你在道上消失一阵子，就派我来接你。算你走运，撞上了个老交情。咱们犯不着伤和气，既然彼此都是所谓见过世面的人。”
 
-"承蒙夸奖，"我说。"可你打算把我带到哪儿去？"
+“承蒙夸奖，”我说。“可你打算把我带到哪儿去？”
 
-"说不准。是码头区附近的什么名堂。我在屋子后头备了辆汽车。"
+“说不准。是码头区附近的什么名堂。我在屋子后头备了辆汽车。”
 
-"可我要是不想去呢？"
+“可我要是不想去呢？”
 
-"我的命令里头不容许有任何借口，"他一本正经地说。"你是个明白人，看得出来真动起手来，我轻轻松松就能把你放倒。"
+“我的命令里头不容许有任何借口，”他一本正经地说。“你是个明白人，看得出来真动起手来，我轻轻松松就能把你放倒。”
 
 ===Original===
 "Very likely," I said. "But, man, you must be mad to talk like that. Downstairs there is a dining-room fall of people. I have only to lift my voice to bring the police."
@@ -1860,9 +1843,9 @@ I pointed to the glass of champagne.
 Mr. Docker took the bottle from the wine-cooler and filled himself another glass.
 
 ===Chinese===
-"很可能，"我说。"可老兄，你这么说话准是疯了。楼底下有间餐厅坐满了人。我只要嚷一嗓子，就能把警察招来。"
+“很可能，”我说。“可老兄，你这么说话准是疯了。楼底下有间餐厅坐满了人。我只要嚷一嗓子，就能把警察招来。”
 
-"你是个毛孩子，"他鄙夷地说。"楼底下那些老家伙全是一伙的。那不过是骗你上楼的圈套，好叫你不起疑心。你这会儿要是下楼去——反正也不会让你下楼——保管连个鬼影都找不着。我得说，你在梅德斯通（Maidstone）把那个戴假发的老傻瓜哄得服服帖帖的，那副漂亮手段我可见识过，没想到你这人比我想的还软。"
+“你是个毛孩子，”他鄙夷地说。“楼底下那些老家伙全是一伙的。那不过是骗你上楼的圈套，好叫你不起疑心。你这会儿要是下楼去——反正也不会让你下楼——保管连个鬼影都找不着。我得说，你在梅德斯通（Maidstone）把那个戴假发的老傻瓜哄得服服帖帖的，那副漂亮手段我可见识过，没想到你这人比我想的还软。”
 
 多克先生从冰桶里拎出酒瓶，又给自己斟了一杯。
 
@@ -1884,11 +1867,11 @@ I made a great effort to keep my voice even and calm.
 "Well, here's your chance to pay your debts. The men who employ you are my deadly enemies, and want to do me in. I'm not a match for you. You're a stronger fellow and can drag me off and hand me over to them. But if you do I'm done for. Make no mistake about that. I put it to you as a decent fellow. Are you going to go back on the man who has been a good friend to you?"
 
 ===Chinese===
-"多克先生，"我说。"我曾帮过你一个忙。要不是我，你这会儿多半在蹲大牢，而不是像个上等人似的喝香槟。你的同伙对你使了挺下作的招，我正是为这才为你据理力争的。我不把你当作那种会忘恩的朋友。"
+“多克先生，”我说。“我曾帮过你一个忙。要不是我，你这会儿多半在蹲大牢，而不是像个上等人似的喝香槟。你的同伙对你使了挺下作的招，我正是为这才为你据理力争的。我不把你当作那种会忘恩的朋友。”
 
-"我确实不是，"他说。"谁要说比尔·多克会出卖朋友，那他就是个骗子。"
+“我确实不是，”他说。“谁要说比尔·多克会出卖朋友，那他就是个骗子。”
 
-"那好，现在正是你还债的机会。雇你的那些人是我的死敌，想要我的命。我打不过你。你比我壮，大可以把我拖走，交到他们手里。可你若真那么做，我就完了。这点你千万别搞错。我把你当作一个体面人，把话对你挑明了。你当真要出卖那个待你不薄的朋友？"
+“那好，现在正是你还债的机会。雇你的那些人是我的死敌，想要我的命。我打不过你。你比我壮，大可以把我拖走，交到他们手里。可你若真那么做，我就完了。这点你千万别搞错。我把你当作一个体面人，把话对你挑明了。你当真要出卖那个待你不薄的朋友？”
 
 ===Original===
 He shifted from one foot to another with his eyes on the ceiling. He was obviously in difficulties. Then he tried another glass of champagne.
@@ -1904,13 +1887,13 @@ He shivered. "Good Lord, they'd freeze the 'eart out of a bull-pup."
 ===Chinese===
 他把重心从一只脚换到另一只脚，眼睛盯着天花板。他显然左右为难。于是他又端起一杯香槟。
 
-"我不敢哪，老爷。我不敢放你走。我替他们干活的那些主子，看一眼就会抹我的脖子。再说了，放不放都没用。就算我拍拍屁股走人、把你撂下，这宅子里多的是别人能来干这活。你是逃不掉了，老爷。还是看开点，跟我走吧。他们并不想真的伤你。我可以拿《圣经》发誓。不过是叫你安生一阵子，因为你撞破了他们一桩买卖。你只要好好跟他们说话，他们不会动你一根毫毛。痛快点儿，笑呵呵地认了吧——"
+“我不敢哪，老爷。我不敢放你走。我替他们干活的那些主子，看一眼就会抹我的脖子。再说了，放不放都没用。就算我拍拍屁股走人、把你撂下，这宅子里多的是别人能来干这活。你是逃不掉了，老爷。还是看开点，跟我走吧。他们并不想真的伤你。我可以拿《圣经》发誓。不过是叫你安生一阵子，因为你撞破了他们一桩买卖。你只要好好跟他们说话，他们不会动你一根毫毛。痛快点儿，笑呵呵地认了吧——”
 
-"你怕他们，"我说。
+“你怕他们，”我说。
 
-"是。我怕。怕得要死。你要是认得那几位爷，你也得怕。我宁愿在星期六晚上单挑整条拉特巷（Rat Lane）那帮人——你懂我指谁——他们那会儿正出来找茬的时候，也不愿回去跟我的主子们说我临阵脱逃了。"
+“是。我怕。怕得要死。你要是认得那几位爷，你也得怕。我宁愿在星期六晚上单挑整条拉特巷（Rat Lane）那帮人——你懂我指谁——他们那会儿正出来找茬的时候，也不愿回去跟我的主子们说我临阵脱逃了。”
 
-他打了个寒颤。"老天爷，他们能把一条斗牛小狗的心都冻硬了。"
+他打了个寒颤。“老天爷，他们能把一条斗牛小狗的心都冻硬了。”
 
 ===Original===
 "You're afraid," I said slowly. "So you're going to give me up to the men you're afraid of to do as they like with me. I never expected it of you, Bill. I thought you were the kind of lad who would send any gang to the devil before you'd go back on a pal."
@@ -1922,11 +1905,11 @@ Just then a great noise began below. I heard a voice speaking, a loud peremptory
 There could be no mistaking that broad Yorkshire tongue. By some miracle Chapman had followed me and was raising Cain downstairs.
 
 ===Chinese===
-"你怕了，"我缓缓地说。"所以你就打算把我交给你所害怕的那些人，任他们为所欲为。我万万没想到你会这样，比尔。我原以为你是那种汉子，宁可把任何一帮人都打发到魔鬼那儿去，也不肯出卖一个朋友。"
+“你怕了，”我缓缓地说。“所以你就打算把我交给你所害怕的那些人，任他们为所欲为。我万万没想到你会这样，比尔。我原以为你是那种汉子，宁可把任何一帮人都打发到魔鬼那儿去，也不肯出卖一个朋友。”
 
-"别这么说，"他几乎是哀求地说。"你根本不知道我陷进了什么坑里。"他的眼神似乎有些涣散，重重地打了个哈欠。
+“别这么说，”他几乎是哀求地说。“你根本不知道我陷进了什么坑里。”他的眼神似乎有些涣散，重重地打了个哈欠。
 
-就在这时，楼下响起一阵大动静。我听见一个声音在说话，又响又威严。接着有人高喊我的名字："利思滕！利思滕！你在吗？"
+就在这时，楼下响起一阵大动静。我听见一个声音在说话，又响又威严。接着有人高喊我的名字：“利思滕！利思滕！你在吗？”
 
 那浓重的约克郡口音是决不会听错的。不知怎的，查普曼竟一路跟了来，正在楼下大闹天宫。
 
@@ -1946,19 +1929,19 @@ He was like a man far gone in liquor, but three glasses of champagne would never
 "They've doped the wine," I cried. "They put it there for me to drink it and go to sleep."
 
 ===Chinese===
-我的心脏因这骤然的逆转而猛地一跳。"我在这儿！"我高喊。"在楼上。快上来放我出去！"
+我的心脏因这骤然的逆转而猛地一跳。“我在这儿！”我高喊。“在楼上。快上来放我出去！”
 
 随即我带着得胜的微笑转向比尔。
 
-"我的朋友来了，"我说。"你这趟活儿晚了。回去告诉你主子吧。"
+“我的朋友来了，”我说。“你这趟活儿晚了。回去告诉你主子吧。”
 
-他身子直晃，冷不丁朝我扑来。"你跟我走。老天，你以为你得手了。我让你瞧瞧。"
+他身子直晃，冷不丁朝我扑来。“你跟我走。老天，你以为你得手了。我让你瞧瞧。”
 
-他的嗓音渐渐含混，猛地打住了。"我……我这是怎么了？"他喘着气说。"我浑身发飘。我……"
+他的嗓音渐渐含混，猛地打住了。“我……我这是怎么了？”他喘着气说。“我浑身发飘。我……”
 
 他那副模样就像烂醉如泥的人，可三杯香槟决上不了比尔这样一颗脑袋。我明白他是怎么了。他不是喝醉了，而是被下了药。
 
-"他们在酒里下了迷药，"我叫道。"他们把它摆在那儿，就是给我喝了好叫我睡过去的。"
+“他们在酒里下了迷药，”我叫道。“他们把它摆在那儿，就是给我喝了好叫我睡过去的。”
 
 ===Original===
 There is always something which is the last straw to any man. You may insult and outrage him and he will bear it patiently, but touch the quick in his temper and he will turn. Apparently for Bill drugging was the unforgivable sin. His eye lost for a moment its confusion. He squared his shoulders and roared like a bull.
@@ -1972,9 +1955,9 @@ He turned a blazing face on the locked door and hurled his huge weight on it. It
 ===Chinese===
 对任何人来说，总有那么一件事是压垮骆驼的最后一根稻草。你尽可以羞辱他、欺凌他，他会耐心地忍下去，可一旦触动了他脾气的要害，他就会发作。对比尔而言，下药显然是不可饶恕的罪过。他的眼神一时褪去了迷惘。他端起双肩，像公牛一般怒吼起来。
 
-"下了药，老天，"他嚷道。"谁干的？"
+“下了药，老天，”他嚷道。“谁干的？”
 
-"把我关在这屋里的人。撞开那扇门，你就能找到他们。"
+“把我关在这屋里的人。撞开那扇门，你就能找到他们。”
 
 他带着一张暴怒的脸转向那扇紧锁的门，把硕大的身躯狠狠砸了上去。门板嘎吱作响、变了形，可锁和铰链仍顶住了。我看得出睡意正压倒他，他的四肢正在发僵，但他的怒火还足以支撑他再使一把劲。他再度像一头大猫那样蓄满力气，朝那门板扑过去。铰链从门框上撕裂开来，整扇门连框向前栽进走廊，扬起一阵木屑、灰尘和碎石灰的烟雾。
 
@@ -2022,11 +2005,11 @@ I caught his arm and spoke in his ear. "We've got to get out of this at once. Ho
 ===Chinese===
 查普曼涨红了脸，喘得厉害：他的外套从肩头那道缝线处裂开好大一条口子，可他的脸却像孩子一样快活。
 
-我一把抓住他的胳膊，凑到他耳边说。"我们得马上离开这儿。这些警察怎么打点？绝不能有什么调查，也不能见报。你听见没有？"
+我一把抓住他的胳膊，凑到他耳边说。“我们得马上离开这儿。这些警察怎么打点？绝不能有什么调查，也不能见报。你听见没有？”
 
-"包在我身上，"查普曼说。"这两个条子是我的朋友，文斯利代尔（Wensleydale）来的两个好小伙。我来的路上叫他们给我行个方便、跟着我，因为我估摸着兴许用得着。他们来得不算太早、没耽误好戏，我已经把那帮外国佬揍了足足十分钟。看样子你自己也打得挺利索。"
+“包在我身上，”查普曼说。“这两个条子是我的朋友，文斯利代尔（Wensleydale）来的两个好小伙。我来的路上叫他们给我行个方便、跟着我，因为我估摸着兴许用得着。他们来得不算太早、没耽误好戏，我已经把那帮外国佬揍了足足十分钟。看样子你自己也打得挺利索。”
 
-"先回家再说，"我说，因为我开始盘算起更大的事来。
+“先回家再说，”我说，因为我开始盘算起更大的事来。
 
 ===Original===
 I wrote a chit for Macgillivray which I asked one of the constables to take to Scotland Yard. It was to beg that nothing should be done yet in the business of the restaurant, and above all that nothing should get into the papers. Then I asked the other to see us home. It was a queer request for two able-bodied men to make on a summer evening in the busiest part of London, but I was taking no chances. The Powerhouse had declared war on me, and I knew it would be war without quarter.
@@ -2072,7 +2055,7 @@ The explanation was simple. I had mentioned the restaurant in my telephone messa
 ===Chinese===
 我们狠狠灌了一大杯酒，我在扶手椅里伸展开四肢，因为我累得简直像刚打完一场激烈的橄榄球。
 
-"我欠你一份大人情，老兄，"我说。"我看我要加入工党了。你尽管告诉你的伙计们，把他们的督导令给我寄来。你究竟哪根筋搭错了，会跑来找我？"
+“我欠你一份大人情，老兄，”我说。“我看我要加入工党了。你尽管告诉你的伙计们，把他们的督导令给我寄来。你究竟哪根筋搭错了，会跑来找我？”
 
 事情的原委很简单。我在电话口信里提到了那家餐馆，这个名字唤起了查普曼记忆中的一桩旧事。他起初想不起来，可渐渐记起那地方曾在劳思案里出现过。劳思在伦敦的据点，就在安提阿街的那家餐馆。他一想起这事，立刻钻进一辆出租车，在街角下了车，在那儿纯属机缘巧合地遇上了他文斯利代尔的老乡。
 
@@ -2086,13 +2069,13 @@ My spirits could not keep pace with his. The truth is that I was miserably puzzl
 "It's all very well," I said, "but I don't see how this is going to end. We can't keep up the pace long. At this rate it will be only a matter of hours till they get me."
 
 ===Chinese===
-他说他大步迈进那家餐馆，发现里面空无一人，只有一个面目可憎的经理，矢口否认知道我的下落。幸而这时他决定喊我的名字确认一下，于是听见了我的回应。此后他一拳把那经理打翻在地，紧接着便遭到几条汉子的围攻——他把他们叫作"外国渣滓"。他们带着刀子，他却没怎么放在眼里，因为他似乎抡起一张桌子当作撞城锤，留下一地喊疼的胳膊腿。
+他说他大步迈进那家餐馆，发现里面空无一人，只有一个面目可憎的经理，矢口否认知道我的下落。幸而这时他决定喊我的名字确认一下，于是听见了我的回应。此后他一拳把那经理打翻在地，紧接着便遭到几条汉子的围攻——他把他们叫作“外国渣滓”。他们带着刀子，他却没怎么放在眼里，因为他似乎抡起一张桌子当作撞城锤，留下一地喊疼的胳膊腿。
 
-他正处在兴头的顶点。"打从我还是个学生娃起，就没这么痛快过，"他告诉我。"我本来还开始想你那动力室是个银样镴枪头呢，可老天！今晚它可够忙活的。这才叫过日子！"
+他正处在兴头的顶点。“打从我还是个学生娃起，就没这么痛快过，”他告诉我。“我本来还开始想你那动力室是个银样镴枪头呢，可老天！今晚它可够忙活的。这才叫过日子！”
 
 我的兴致却跟不上他。实情是，我苦恼地困惑着——与其说是害怕，不如说是摸不着头脑。我弄不明白这突如其来的穷追猛打。要么是他们知道的远比我以为的多，要么就是我知道的实在太少。
 
-"话是不错，"我说，"可我看不出这事怎么收场。我们撑不了多久的。照这架势，他们逮住我不过是几个钟头的事。"
+“话是不错，”我说，“可我看不出这事怎么收场。我们撑不了多久的。照这架势，他们逮住我不过是几个钟头的事。”
 
 ===Original===
 We pretty well barricaded ourselves in the flat, and, at his earnest request, I restored to Chapman his revolver. Then I got the clue I had been longing for.
@@ -2106,7 +2089,7 @@ It was about eleven o'clock, while we were sitting smoking, when the telephone b
 
 大约十一点钟光景，我们正坐着抽烟，电话铃响了。是费利克斯打来的。
 
-"我有消息给你，"他说。"猎人遇上了猎物，猎人死了一个。另一个做了我们的阶下囚。他已经招供了。"
+“我有消息给你，”他说。“猎人遇上了猎物，猎人死了一个。另一个做了我们的阶下囚。他已经招供了。”
 
 ===Original===
 It had been black murder in intent. The frontier police had shadowed the two men into the cup of a glen where they met Tommy and Pitt-Heron. The four had spoken together for a little, and then Tuke had fired deliberately at Charles and had grazed his ear. Whereupon Tommy had charged him and knocked the pistol from his hand. The assailant had fled, but a long shot from the police on the hillside had toppled him over. Tommy had felled Saronov with his fists, and the man had abjectly surrendered. He had confessed, Felix said, but what the confession was he did not know.
@@ -2122,7 +2105,7 @@ It had been black murder in intent. The frontier police had shadowed the two men
 My nervousness and indecision dropped from me at the news. I had won the first round, and I would win the last, for it suddenly became clear to me that I had now evidence which would blast Lumley. I believed that it would not be hard to prove his identity with Pavia and his receipt of the telegram from Saronov; Tuke was his creature, and Tuke’s murderous mission was his doing. No doubt I knew little and could prove nothing about the big thing, the Powerhouse, but conspiracy to murder is not the lightest of criminal charges. I was beginning to see my way to checkmating my friend, at least so far as Pitt-Heron was concerned. Provided﻿—and it was a pretty big proviso﻿—that he gave me the chance to use my knowledge.
 
 ===Chinese===
-听到这消息，我的紧张与犹豫一下子全消了。我已赢了第一回合，最后一回合我也要赢，因为我忽然看清了：我手里如今握着能把拉姆利打得粉碎的证据。我相信，要证明他与帕维亚（Pavia）是同一人、并曾收到萨罗诺夫（Saronov）发来的电报，并非难事；图克（Tuke）是他的爪牙，图克那桩杀人差事正是他一手促成。那桩大买卖——动力室——我固然所知甚少、什么也证明不了，但阴谋杀人这条罪名，在刑律之中也绝非等闲。我开始看清一条将死我这位「朋友」的路子，至少在皮特-赫伦这桩事上可以做到。前提是——而且这个前提相当要紧——他得给我施展这番见识的机会。
+听到这消息，我的紧张与犹豫一下子全消了。我已赢了第一回合，最后一回合我也要赢，因为我忽然看清了：我手里如今握着能把拉姆利打得粉碎的证据。我相信，要证明他与帕维亚（Pavia）是同一人、并曾收到萨罗诺夫（Saronov）发来的电报，并非难事；图克（Tuke）是他的爪牙，图克那桩杀人差事正是他一手促成。那桩大买卖——动力室——我固然所知甚少、什么也证明不了，但阴谋杀人这条罪名，在刑律之中也绝非等闲。我开始看清一条将死我这位“朋友”的路子，至少在皮特-赫伦这桩事上可以做到。前提是——而且这个前提相当要紧——他得给我施展这番见识的机会。
 
 ===Original===
 That I foresaw, was going to be the difficulty. What I knew now Lumley had known hours before. The reason of the affair at Antioch Street was now only too clear. If he believed that I had damning evidence against him﻿—and there was no doubt he suspected it﻿—then he would do his best to stop my mouth. I must get my statement lodged in the proper quarter at the earliest possible moment.
@@ -2176,7 +2159,7 @@ A young doctor spoke, and said that Mr. Chapman had asked him to tell me what h
 Then he added what drove the blood from my heart. “Mr. Chapman personally wished me to tell you,” he said, “that the letter has gone.” I stammered some reply asking his meaning. “He said he thinks,” I was told, “that, while he was being assisted to his feet, his pocket was picked and a letter taken. He said you would know what he meant.”
 
 ===Chinese===
-接着他加上一句，把我的血都抽凉了。「查普曼先生特意要我转告您，」他说，「信没了。」我结结巴巴地追问究竟。「他说他认为，」我被告知，「在他被人扶起来的时候，有人摸了他的口袋，拿走了一封信。他说您会明白他的意思。」
+接着他加上一句，把我的血都抽凉了。“查普曼先生特意要我转告您，”他说，“信没了。”我结结巴巴地追问究竟。“他说他认为，”我被告知，“在他被人扶起来的时候，有人摸了他的口袋，拿走了一封信。他说您会明白他的意思。”
 
 ===Original===
 I knew only too well what he meant. Lumley had got my statement, and realised precisely how much I knew and what was the weight of evidence against him. Before he had only suspected, now he knew. He must know, too, that there would be a copy somewhere which I would try to deliver. It was going to be harder than I had fancied to get my news to the proper ears, and I had to anticipate the extreme of violence on the part of my opponents.
@@ -2262,17 +2245,17 @@ He looked at me in some surprise. “Why, yes; there is the door into the lane w
 ===Chinese===
 他热络地招呼我，跟着我走进后铺。
 
-「莱维森（Levison）先生，」我说，「你这儿有后门吗？」
+“莱维森（Levison）先生，”我说，“你这儿有后门吗？”
 
-他略带惊讶地望着我。「哦，有啊；有一道门通向那条小巷，从埃奇利街（Edgeley Street）一直通到康诺特马厩巷（Connaught Mews）。」
+他略带惊讶地望着我。“哦，有啊；有一道门通向那条小巷，从埃奇利街（Edgeley Street）一直通到康诺特马厩巷（Connaught Mews）。”
 
-「能让我借用一下吗？外头有位朋友，我想躲他一躲。这种事，你懂的。」
+“能让我借用一下吗？外头有位朋友，我想躲他一躲。这种事，你懂的。”
 
 ===Original===
 He smiled comprehendingly. “Certainly, sir. Come this way,” and he led me through a dark passage hung with dingy Old Masters to a little yard filled with the debris of picture frames. There he unlocked a door in the wall and I found myself in a narrow alley. As I emerged I heard the bell of the shop-door ring. “If anyone inquires, you have not seen me here, remember,” I said, and Mr. Levison nodded. He was an artist in his small way and liked the scent of a mystery.
 
 ===Chinese===
-他会意地一笑。「当然可以，先生。这边走。」他领我穿过一条阴暗的过道，两侧挂着霉旧的古典名作，来到一个堆满画框残骸的小院子。他在墙边打开一道门，我便置身于一条窄巷之中。我刚一现身，就听见店门的铃响了。「要是有人来问，你就说没在这儿见过我，记住了，」我说，莱维森先生点了点头。他好歹也算个艺术家，爱嗅几分神秘的气味。
+他会意地一笑。“当然可以，先生。这边走。”他领我穿过一条阴暗的过道，两侧挂着霉旧的古典名作，来到一个堆满画框残骸的小院子。他在墙边打开一道门，我便置身于一条窄巷之中。我刚一现身，就听见店门的铃响了。“要是有人来问，你就说没在这儿见过我，记住了，”我说，莱维森先生点了点头。他好歹也算个艺术家，爱嗅几分神秘的气味。
 
 ===Original===
 I ran down the lane and by various cross streets made my way into Bayswater. I believed that I had thrown my trackers for the moment off the scent, but I had got to get to the Embassy, and that neighbourhood was sure to be closely watched. I came out on the Bayswater Road pretty far west, and resolved to strike southeast across the Park. My reason was that the neighbourhood of Hyde Park Corner was at that time of day certain to be pretty well crowded, and I felt more security in a throng than in the empty streets of Kensington. Now that I come to think of it, it was a rash thing to do, for since Lumley knew the full extent of my knowledge, he was likely to deal more violently with me than with Chapman, and the seclusion of the Park offered him too good a chance.
@@ -2338,7 +2321,7 @@ But even as I ran I had the sense to think out my movements, and to realise that
 I twisted into the mews behind the north side of the Square, and as I turned I saw two men run up from the Square as if to cut me off. A whistle was blown and more men appeared﻿—one entering from the far end of the mews, one darting from a public-house door, and one sliding down a ladder from a stable-loft. This last was nearest me and tried to trip me, but I rejoice to say that a left-hander on the chin sent him sprawling on the cobbles. I remembered that the Embassy was the fifth house from the end, and feverishly I tried to count the houses by their backs. It is not so easy as it sounds, for the modern London householder studs his back premises with excrescences which seem to melt into his neighbour’s. In the end I had to make a guess at the door, which to my joy was unlocked. I rushed in and banged it behind me. I found myself in a stone passage, with on one side a door opening on a garage. There was a wooden staircase leading to an upper floor, and a glass door in front which opened into a large disused room full of boxes. Beyond were two doors, one of which was locked. The other abutted on a steep iron stairway which obviously led to the lower regions of the house.
 
 ===Chinese===
-我一头拐进广场北侧后面的马厩巷，刚一转身，就看见两个人从广场那头跑上来，像是来截我的。一声哨响，又冒出好几个——一个从巷子远端进来，一个从酒馆门里窜出，还有一个顺着梯子从马厩阁楼滑下来。这最后一个离我最近，想绊倒我，可我很高兴地说，一记左拳砸在他下巴上，把他撂了个四仰八叉、趴在鹅卵石上。我记得大使馆是从巷尾数过来第五栋，便焦灼地凭着房子的背面去数门牌。这事不如听上去那么容易，因为伦敦现今的住户总爱在自家后屋东搭西建出一堆赘瘤般的突出物，看上去与邻居的混作一团。到末了我只好凭猜断定一道门，所幸那门没锁。我冲进去，把门砰地关上。我发现自己置身于一条石板过道，一侧有扇门通向一间车库。前方一扇玻璃门，开进一间堆满箱子的大弃屋。再往后是两道门，一道锁着，另一道接上一架陡峭的铁梯，显然通往宅子的下层。
+我一头拐进广场北侧后面的马厩巷，刚一转身，就看见两个人从广场那头跑上来，像是来截我的。一声哨响，又冒出好几个——一个从巷子远端进来，一个从酒馆门里窜出，还有一个顺着梯子从马厩阁楼滑下来。这最后一个离我最近，想绊倒我，可我很高兴地说，一记左拳砸在他下巴上，把他撂了个四仰八叉、趴在鹅卵石上。我记得大使馆是从巷尾数过来第五栋，便焦灼地凭着房子的背面去数门牌。这事不如听上去那么容易，因为伦敦现今的住户总爱在自家后屋东搭西建出一堆赘瘤般的突出物，看上去与邻居的混作一团。到末了我只好凭猜断定一道门，所幸那门没锁。我冲进去，把门砰地关上。我发现自己置身于一条石板过道，一侧有扇门通向一间车库，另有一道木楼梯通往楼上，前方一扇玻璃门，开进一间堆满箱子的大弃屋。再往后是两道门，一道锁着，另一道接上一架陡峭的铁梯，显然通往宅子的下层。
 
 ===Original===
 I ran down the stair﻿—it was no more than a ladder﻿—crossed a small courtyard, traversed a passage, and burst into the kitchen, where I confronted an astonished white-capped chef in the act of lifting a pot from the fire.
@@ -2358,11 +2341,11 @@ My abject apologies mollified him.
 “It is a grave offence, monsieur,” he said, “an unparalleled offence, to enter my kitchen at this hour. I fear you have irremediably spoiled the new casserole dish that I was endeavouring to compose.”
 
 ===Chinese===
-「先生，」我用法语结结巴巴地说，「冒昧闯入，恳请宽宥。实有不得已的情由，迫使我由这宅子的后门进来。我认识阁下——您的东家——又是费利克斯先生的旧友。万望先生开恩，指引我去费利克斯先生的房间，或者着人带我去见他。」
+“先生，”我用法语结结巴巴地说，“冒昧闯入，恳请宽宥。实有不得已的情由，迫使我由这宅子的后门进来。我认识阁下——您的东家——又是费利克斯先生的旧友。万望先生开恩，指引我去费利克斯先生的房间，或者着人带我去见他。”
 
 我这番低声下气的赔罪消了他的气。
 
-「这是桩大罪，先生，」他说，「在这个时辰闯进我的厨房，罪无可赦。只怕您已无可挽回地糟蹋了我正用心调理的那道新式砂锅。」
+“这是桩大罪，先生，”他说，“在这个时辰闯进我的厨房，罪无可赦。只怕您已无可挽回地糟蹋了我正用心调理的那道新式砂锅。”
 
 ===Original===
 I was ready to go on my knees to the offended artist.
@@ -2374,7 +2357,7 @@ He bowed to me and I bowed to him, and my pardon was assured.
 ===Chinese===
 我几乎要向这位受了冒犯的艺术家跪下了。
 
-「打扰了如此罕见的一门艺术，我实在痛心——这门艺术，我在阁下的餐桌上已屡屡领教。然而我身后有凶险，身前有急务。先生能宽恕我么？情势所迫，有时也只能压过最精微的体面了。」
+“打扰了如此罕见的一门艺术，我实在痛心——这门艺术，我在阁下的餐桌上已屡屡领教。然而我身后有凶险，身前有急务。先生能宽恕我么？情势所迫，有时也只能压过最精微的体面了。”
 
 他向我鞠了一躬，我也向他鞠了一躬，我的罪过便算赦免了。
 
@@ -2388,9 +2371,9 @@ Suddenly a door opened, another than that by which I had entered, and a man appe
 ===Chinese===
 忽然一扇门开了——不是我来时的那扇——走出来一个男人，我当他是个男仆。他正费力地往身上套仆役的号衣，一瞧见我便把它扔下了。我觉得这张脸很眼熟，正是从酒馆里窜出来要截我的那个人。
 
-「喂，阿尔丰斯（Alphonse）先生，」他嚷道，「帮我把这家伙摁住。警察正追他呢。」
+“喂，阿尔丰斯（Alphonse）先生，”他嚷道，“帮我把这家伙摁住。警察正追他呢。”
 
-「你忘了，我的朋友，」我说，「大使馆是享有治外特权的地方，警察进不来。我要被带到阁下面前。」
+“你忘了，我的朋友，”我说，“大使馆是享有治外特权的地方，警察进不来。我要被带到阁下面前。”
 
 ===Original===
 “So that’s yer game,” he shouted. “But two can play at that. ’Ere, give me an ’and, moosoo, and we’ll ’ave him in the street in a jiffy. There’s two ’undred of the best in our pockets if we ’ands ’im over to them as wants ’im.”
@@ -2404,15 +2387,15 @@ The cook looked puzzled and a little frightened.
 “Only what your patron will approve,” I replied in the same tongue. “*Messieurs les assassins* have a grudge against me.”
 
 ===Chinese===
-「原来你打的是这个算盘，」他吼道。「可这一手谁不会使。喂，搭把手，法国佬，咱俩把他弄到街上去，一眨眼的事。把他交给想要他的人，咱们口袋里就能落进两百枚上好的金镑。」
+“原来你打的是这个算盘，”他吼道。“可这一手谁不会使。喂，搭把手，法国佬，咱俩把他弄到街上去，一眨眼的事。把他交给想要他的人，咱们口袋里就能落进两百枚上好的金镑。”
 
 厨子面露困惑，又有些发慌。
 
-「你肯由着他们糟蹋你的厨房么——这还是大使馆的厨房——而未经你应允？」我说。
+“你肯由着他们糟蹋你的厨房么——这还是大使馆的厨房——而未经你应允？”我说。
 
-「您做了什么？」他用法语问。
+“您做了什么？”他用法语问。
 
-「无非是令东家会赞许的事罢了。」我用同样的话答他。「『*Messieurs les assassins*（诸位刺客先生）』跟我有过节。」
+“无非是令东家会赞许的事罢了。”我用同样的话答他。“‘*Messieurs les assassins*（诸位刺客先生）’跟我有过节。”
 
 ===Original===
 He still hesitated, while the young footman advanced on me. He was fingering something in his trousers pocket which I did not like.
@@ -2432,11 +2415,11 @@ What might have happened I do not know, had not the god appeared from the machin
 Hewins bowed, and on his imperturbable face there appeared no sign of surprise. “This way, sir,” was all he said.
 
 ===Chinese===
-后来究竟会怎样，我不得而知，幸而在这节骨眼上，「机械降神」般地现出了大使馆管家休因斯（Hewins）其人。
+后来究竟会怎样，我不得而知，幸而在这节骨眼上，“机械降神”般地现出了大使馆管家休因斯（Hewins）其人。
 
-「休因斯，」我说，「你认得我。我常来此赴宴，你也知道我是费利克斯先生的朋友。我有急事正要见他，因着种种缘故，不得不从阿尔丰斯先生的厨房进来。你这就带我去见费利克斯先生，可好？」
+“休因斯，”我说，“你认得我。我常来此赴宴，你也知道我是费利克斯先生的朋友。我有急事正要见他，因着种种缘故，不得不从阿尔丰斯先生的厨房进来。你这就带我去见费利克斯先生，可好？”
 
-休因斯鞠了一躬，那张波澜不惊的脸上没有半点惊讶之色。「这边走，先生，」他只说了这么一句。
+休因斯鞠了一躬，那张波澜不惊的脸上没有半点惊讶之色。“这边走，先生，”他只说了这么一句。
 
 ===Original===
 As I followed him I saw the footman plucking nervously at the something in his trousers-pocket. Lumley’s agents apparently had not always the courage to follow his instructions to the letter, for I made no doubt that the order had been to take me alive or dead.
@@ -2446,7 +2429,7 @@ I found Felix alone, and flung myself into an armchair. “My dear chap,” I sa
 ===Chinese===
 我跟着他走时，瞥见那男仆正紧张地扯弄着裤兜里那件东西。拉姆利的爪牙看来并非总有胆量把他的吩咐贯彻到底，因为我毫不怀疑，那道命令本是要将我死的活的都拿下。
 
-我见费利克斯独自一人，便一头瘫进一张扶手椅里。「老兄，」我说，「听我一句劝，劝阁下把那个红头发男仆辞了。」
+我见费利克斯独自一人，便一头瘫进一张扶手椅里。“老兄，”我说，“听我一句劝，劝阁下把那个红头发男仆辞了。”
 
 ===Original===
 From that moment I date that sense of mastery over a situation which drives out fear. I had been living for weeks under a dark pall and suddenly the skies had lightened. I had found sanctuary. Whatever happened to me now the worst was past, for I had done my job.
@@ -2456,7 +2439,7 @@ Felix was looking at me curiously, for, jaded, scarlet, dishevelled, I was an od
 ===Chinese===
 正是从那一刻起，我心里生出了那种驾驭全局之感——它能把恐惧驱散。数周以来我一直活在一重阴惨的黑幕之下，忽然间云开雾散。我寻得了避难所。此刻无论我自身再遭什么，最险的关头都已过去，因为我已把该做的做完了。
 
-费利克斯好奇地打量着我，因为以我这疲惫、涨红、蓬头垢面的模样，出现在伦敦的一个下午，实在是个怪人。「你这边的事，看来进展得飞快啊，」他说。
+费利克斯好奇地打量着我，因为以我这疲惫、涨红、蓬头垢面的模样，出现在伦敦的一个下午，实在是个怪人。“你这边的事，看来进展得飞快啊，”他说。
 
 ===Original===
 “They have, but I think the march is over. I want to ask several favours. First, here is a document which sets out certain facts. I shall ring up Macgillivray at Scotland Yard and ask him to come here at 9:30 this evening. When he comes I want you to give him this and ask him to read it at once. He will know how to act on it.”
@@ -2470,27 +2453,27 @@ Felix nodded. “And the next?”
 “Next and last, I want a room with a door which will lock, a hot bath, and something to eat about seven. I might be permitted to taste Monsieur Alphonse’s new casserole dish.”
 
 ===Chinese===
-「是飞快，可我以为这番行军已到头了。我有几件事相求。头一件，这儿有份文书，开列着若干事实。我要给苏格兰场的麦克吉利夫雷打电话，请他今晚九点半到这儿来。他来时，我要你把这交给他，并请他立刻过目。他自然知道该据之如何行事。」
+“是飞快，可我以为这番行军已到头了。我有几件事相求。头一件，这儿有份文书，开列着若干事实。我要给苏格兰场的麦克吉利夫雷打电话，请他今晚九点半到这儿来。他来时，我要你把这交给他，并请他立刻过目。他自然知道该据之如何行事。”
 
-费利克斯点了点头。「下一件呢？」
+费利克斯点了点头。“下一件呢？”
 
-「给我一张电报纸。我要立刻发一封电报，得托个靠得住的人去发。」他递给我一张表格，我便拟了一封发给拉姆利的电报，发往奥尔巴尼公寓（the Albany），说我拟于当晚八点整登门拜访，请他接见。
+“给我一张电报纸。我要立刻发一封电报，得托个靠得住的人去发。”他递给我一张表格，我便拟了一封发给拉姆利的电报，发往奥尔巴尼公寓（the Albany），说我拟于当晚八点整登门拜访，请他接见。
 
-「还有呢？」费利克斯问。
+“还有呢？”费利克斯问。
 
-「最后一桩，也是最后一件：我要一间门能上锁的屋子，一个热水澡，还有七点钟左右的一点吃的。也许可以容我尝一尝阿尔丰斯先生那道新式砂锅。」
+“最后一桩，也是最后一件：我要一间门能上锁的屋子，一个热水澡，还有七点钟左右的一点吃的。也许可以容我尝一尝阿尔丰斯先生那道新式砂锅。”
 
 ===Original===
 I rang up Macgillivray, reminded him of his promise, and told him what awaited him at 9:30. Then I had a wash, and afterwards at my leisure gave Felix a sketch of the day’s doings. I have never felt more completely at my ease, for whatever happened I was certain that I had spoiled Lumley’s game. He would know by now that I had reached the Embassy, and that any further attempts on my life and liberty were futile. My telegram would show him that I was prepared to offer terms, and I would certainly be permitted to reach the Albany unmolested. To the meeting with my adversary I looked forward without qualms, but with the most lively interest. I had my own theories about that distinguished criminal, and I hoped to bring them to the proof.
 
 ===Chinese===
-我给麦克吉利夫雷打了电话，重提他的承诺，告诉他九点半有什么在等着他。然后我洗了一把，接着从容不迫地向费利克斯大略讲了一天的经过。我从未感到如此彻底的从容自在，因为无论事态如何，我确信自己已搅黄了拉姆利的全盘打算。他此刻必已知道我到了大使馆，再要对我不利性命和自由，都是徒劳。我的电报会让他明白，我准备跟他谈条件，而我必能毫发无伤地走到奥尔巴尼公寓。对于与这位对手的会面，我毫无惴惴之心，反倒怀着最强烈的好奇。对于这位显赫的罪犯，我自有我的一套揣度，我希望能把它们拿来验证一番。
+我给麦克吉利夫雷打了电话，重提他的承诺，告诉他九点半有什么在等着他。然后我洗了一把，接着从容不迫地向费利克斯大略讲了一天的经过。我从未感到如此彻底的从容自在，因为无论事态如何，我确信自己已搅黄了拉姆利的全盘打算。他此刻必已知道我到了大使馆，再要危害我的性命和自由，都是徒劳。我的电报会让他明白，我准备跟他谈条件，而我必能毫发无伤地走到奥尔巴尼公寓。对于与这位对手的会面，我毫无惴惴之心，反倒怀着最强烈的好奇。对于这位显赫的罪犯，我自有我的一套揣度，我希望能把它们拿来验证一番。
 
 ===Original===
 Just before seven I had a reply to my wire. Mr. Lumley said he would be delighted to see me. The telegram was directed to me at the Embassy, though I had put no address on the one I sent. Lumley of course knew all my movements. I could picture him sitting in his chair, like some Chief of Staff, receiving every few minutes the reports of his agents. All the same Napoleon had fought his Waterloo.
 
 ===Chinese===
-将到七点时，我收到了电报的回音。拉姆利先生说他很乐意见我。回电是发到大使馆给我的，可我发出的那封上并未写地址。拉姆利自然对我的每一步行踪都了如指掌。我能想象他坐在自己的椅子里，活像某位总参谋长，每隔几分钟便接获一份爪牙的报告。话虽如此，拿破仑到底是打完他的滑铁卢了。
+将到七点时，我收到了电报的回音。拉姆利先生说他很乐意见我。回电是发到大使馆给我的，可我发出的那封上并未写地址。拉姆利自然对我的每一步行踪都了如指掌。我能想象他坐在自己的椅子里，活像某位总参谋长，每隔几分钟便接获一份爪牙的报告。话虽如此，拿破仑终究还是败在他的滑铁卢。
 
 ## VIII / VIII
 
@@ -2526,13 +2509,13 @@ The valet retired and shut the door, and presently from a little inner chamber c
 “And I prefer to see the master rather than the subordinates who have been infesting my life during the past week.”
 
 ===Chinese===
-「晚上好，利思滕先生，」他愉快地说。「既然您把时间定在八点，可否赏光共进晚餐？」
+“晚上好，利思滕先生，”他愉快地说。“既然您把时间定在八点，可否赏光共进晚餐？”
 
-「谢谢，」我答道，「但我已经用过了。我挑了个不便的时辰，不过我的事不必占用太久。」
+“谢谢，”我答道，“但我已经用过了。我挑了个不便的时辰，不过我的事不必占用太久。”
 
-「这样啊，」他说。「无论何时，我都乐意见到您。」
+“这样啊，”他说。“无论何时，我都乐意见到您。”
 
-「而我宁愿见主人，总好过见过去这一周里纠缠着我日子的那些下属。」
+“而我宁愿见主人，总好过见过去这一周里纠缠着我日子的那些下属。”
 
 ===Original===
 We both laughed. “I am afraid you have had some annoyance, Mr. Leithen,” he said. “But remember, I gave you fair warning.”
@@ -2544,13 +2527,13 @@ We both laughed. “I am afraid you have had some annoyance, Mr. Leithen,” he
 “Yes, over,” I said, and took out my watch. “Let us be quite frank with each other, Mr. Lumley. There is really very little time to waste. As you have doubtless read the paper which you stole from my friend this morning you know more or less the extent of my information.”
 
 ===Chinese===
-我们俩都笑了。「恐怕您受了些烦扰，利思滕先生，」他说。「可请记得，我曾给过您明白的告诫。」
+我们俩都笑了。“恐怕您受了些烦扰，利思滕先生，”他说。“可请记得，我曾给过您明白的告诫。”
 
-「不错。而我是来向您回报这份美意的。这场戏的这一幕，无论如何是收场了。」
+“不错。而我是来向您回报这份美意的。这场戏的这一幕，无论如何是收场了。”
 
-「收场了？」他扬起眉毛，问道。
+“收场了？”他扬起眉毛，问道。
 
-「是的，收场了，」我说着，掏出怀表。「我们彼此坦诚些吧，拉姆利先生。实在没有多少时间好虚掷了。今早您从我朋友那里偷走的那份文书，您想必已经读过，那我的情报到了何种地步，您多少也清楚。」
+“是的，收场了，”我说着，掏出怀表。“我们彼此坦诚些吧，拉姆利先生。实在没有多少时间好虚掷了。今早您从我朋友那里偷走的那份文书，您想必已经读过，那我的情报到了何种地步，您多少也清楚。”
 
 ===Original===
 “Let us have frankness by all means. Yes, I have read your paper. A very creditable piece of work, if I may say so. You will rise in your profession, Mr. Leithen. But surely you must realise that it carries you a very little way.”
@@ -2558,9 +2541,9 @@ We both laughed. “I am afraid you have had some annoyance, Mr. Leithen,” he
 “In a sense you are right. I am not in a position to reveal the full extent of your misdeeds. Of the Powerhouse and its doings I can only guess. But Pitt-Heron is on his way home, and he will be carefully safeguarded on that journey. Your creature, Saronov, has confessed. We shall know more very soon, and meantime I have clear evidence which implicates you in a conspiracy to murder.”
 
 ===Chinese===
-「坦诚自然是好事。不错，我读过您那份文书了。可以这样说，这是一份相当见功力的东西。您会在您的本行里步步高升的，利思滕先生。不过您总该明白，它能带您走的路实在不远。」
+“坦诚自然是好事。不错，我读过您那份文书了。可以这样说，这是一份相当见功力的东西。您会在您的本行里步步高升的，利思滕先生。不过您总该明白，它能带您走的路实在不远。”
 
-「在某种意义上您说得对。您全部的罪行如何，我还说不上来。至于动力室（the Powerhouse）及其所作所为，我只能揣度。但皮特-赫伦正在归途之上，这一路上他会受到周密的护卫。您的那条走狗萨罗诺夫（Saronov），已经招供。我们很快便会知道得更多，而眼下，我手里有确凿的证据，将您牵涉进一桩谋杀阴谋。」
+“在某种意义上您说得对。您全部的罪行如何，我还说不上来。至于动力室（the Powerhouse）及其所作所为，我只能揣度。但皮特-赫伦正在归途之上，这一路上他会受到周密的护卫。您的那条走狗萨罗诺夫（Saronov），已经招供。我们很快便会知道得更多，而眼下，我手里有确凿的证据，将您牵涉进一桩谋杀阴谋。”
 
 ===Original===
 He did not answer, but I wished I could see behind his tinted spectacles to the look in his eyes. I think he had not been quite prepared for the line I took.
@@ -2574,9 +2557,9 @@ He laughed.
 ===Chinese===
 他没有答话，但我真希望能看透他那副有色眼镜，看清他眼中的神情。我想，他对我这一手棋，并无十分准备。
 
-「利思滕先生，身为律师，我不必告诉您，」他终于开口道，「在纸面上看似过硬的证据，到了法庭上往往虚弱得很。您不会以为，我会乖乖地为您这些指控认罪吧。正相反，我要用脑力与金钱所能赋予的一切力量来迎战。您是个别出心裁的年轻人，可您还算不上英国律师界（the English Bar）最夺目的那颗明珠。」
+“利思滕先生，身为律师，我不必告诉您，”他终于开口道，“在纸面上看似过硬的证据，到了法庭上往往虚弱得很。您不会以为，我会乖乖地为您这些指控认罪吧。正相反，我要用脑力与金钱所能赋予的一切力量来迎战。您是个别出心裁的年轻人，可您还算不上英国律师界（the English Bar）最夺目的那颗明珠。”
 
-「这一点也不错。我不否认，我的某些证据到了审判时可能被削弱。甚至可以设想，您会因某个技术性的疑点而获判无罪。但您忘了一件事。从您走出法庭的那一天起，您便成了一个受嫌疑的人。全欧洲的警察都会盯上您的行踪。您过去一帆风顺，所为何来？因为您一直置身于嫌疑之上，是一位体面而显赫的绅士，跻身于最好的俱乐部，把我国社会的精华引为相识。如今您将是一名嫌疑犯，一个带着不清白过往的人，一桩桩离奇传说的中心。我把话撂在这儿——在这样的境况下，您还能走多远？」
+“这一点也不错。我不否认，我的某些证据到了审判时可能被削弱。甚至可以设想，您会因某个技术性的疑点而获判无罪。但您忘了一件事。从您走出法庭的那一天起，您便成了一个受嫌疑的人。全欧洲的警察都会盯上您的行踪。您过去一帆风顺，所为何来？因为您一直置身于嫌疑之上，是一位体面而显赫的绅士，跻身于最好的俱乐部，把我国社会的精华引为相识。如今您将是一名嫌疑犯，一个带着不清白过往的人，一桩桩离奇传说的中心。我把话撂在这儿——在这样的境况下，您还能走多远？”
 
 他笑了。
 
@@ -2586,9 +2569,9 @@ He laughed.
 “The talent you mentioned,” I said. “As I read your character—and I think I am right—you are an artist in crime. You are not the common cutthroat who acts out of passion or greed. No, I think you are something subtler than that. You love power, hidden power. You flatter your vanity by despising mankind and making them your tools. You scorn the smattering of inaccuracies which passes for human knowledge, and I will not venture to say you are wrong. Therefore you use your brains to frustrate it. Unhappily the life of millions is built on that smattering, so you are a foe to society. But there would be no flavour in controlling subterranean things if you were yourself a mole working in the dark. To get the full flavour, the irony of it all, you must live in the light. I can imagine you laughing in your soul as you move about our world, praising it with your lips, patting it with your hands, and kicking its props away with your feet. I can see the charm of it. But it is over now.”
 
 ===Chinese===
-「我的朋友，您有描绘人物的天赋。是什么让您以为，我只有活在众人的聚光灯下，才能有所作为？」
+“我的朋友，您有描绘人物的天赋。是什么让您以为，我只有活在众人的聚光灯下，才能有所作为？”
 
-「您方才提到的那份天赋，」我说。「以我读您的品性——而且我想我并未看错——您是一个犯罪艺术家。您不是那种出于激情或贪欲而动手的寻常刺客。不，我想您远比这精微。您钟爱权力，钟爱那种隐而不露的权力。您以蔑视世人、驱使他们为工具，来餍足您的虚荣。您鄙夷那点被当作人类知识、实则错漏百出的一知半解，而我不敢妄言您错了。正因如此，您动用您的头脑去挫败它。不幸的是，千万人的性命正是建筑在这点一知半解之上，所以您是社会的死敌。然而，假如您自己也是一只在黑暗里掘洞的鼹鼠，那么操纵那些隐于地底的事物，便全无滋味可言。要尝尽其中况味、尽揽其中的反讽，您必须活在光天化日之下。我可以想象，您在我们的世界里走动时，灵魂深处正暗自发笑——您用嘴赞美它，用手拍抚它，却用脚踢倒它一根根的支柱。我看得出其中的妙处。但现在，这一切到头了。」
+“您方才提到的那份天赋，”我说。“以我读您的品性——而且我想我并未看错——您是一个犯罪艺术家。您不是那种出于激情或贪欲而动手的寻常刺客。不，我想您远比这精微。您钟爱权力，钟爱那种隐而不露的权力。您以蔑视世人、驱使他们为工具，来餍足您的虚荣。您鄙夷那点被当作人类知识、实则错漏百出的一知半解，而我不敢妄言您错了。正因如此，您动用您的头脑去挫败它。不幸的是，千万人的性命正是建筑在这点一知半解之上，所以您是社会的死敌。然而，假如您自己也是一只在黑暗里掘洞的鼹鼠，那么操纵那些隐于地底的事物，便全无滋味可言。要尝尽其中况味、尽揽其中的反讽，您必须活在光天化日之下。我可以想象，您在我们的世界里走动时，灵魂深处正暗自发笑——您用嘴赞美它，用手拍抚它，却用脚踢倒它一根根的支柱。我看得出其中的妙处。但现在，这一切到头了。”
 
 ===Original===
 “Over?” he asked.
@@ -2602,13 +2585,13 @@ He made a sudden, odd, nervous movement, pushing his glasses close back upon his
 He was holding a cord in his hand with a knob on the end of it. He now touched a button in the knob and there came the faint sound of a bell.
 
 ===Chinese===
-「到头了？」他问。
+“到头了？”他问。
 
-「到头了，」我重复道。「结局来了——彻底的、最终的、不容转圜的结局。」
+“到头了，”我重复道。“结局来了——彻底的、最终的、不容转圜的结局。”
 
 他做了一个突如其来、古怪而紧张的动作，把眼镜死死推紧在眼上。
 
-「那您自己呢？」他声音嘶哑地说。「您以为与我对弈，能不付出惨重的代价吗？」
+“那您自己呢？”他声音嘶哑地说。“您以为与我对弈，能不付出惨重的代价吗？”
 
 他手里攥着一根绳子，绳头有个圆球。此刻他按了一下球上的按钮，传来一声极轻的铃声。
 
@@ -2624,11 +2607,11 @@ He was looking beyond me and the passion—a sudden white-hot passion like an ep
 ===Chinese===
 门就在我身后，他越过我朝门看去。我完全任他宰割，可我纹丝未动。我不知道自己是怎么镇定下来的，但我做到了，而且并不怎么费劲。我继续说下去，心里清楚门已经开了，有人正立在我背后。
 
-「想吓唬我是实在没用的。我很安全，因为与我打交道的是一个聪明人，而不是寻常那等蠢笨的罪犯。您不会为了愚蠢的报复而要我的命。倘若您唤进手下，合力把我掐死，对您又能有半点好处？」
+“想吓唬我是实在没用的。我很安全，因为与我打交道的是一个聪明人，而不是寻常那等蠢笨的罪犯。您不会为了愚蠢的报复而要我的命。倘若您唤进手下，合力把我掐死，对您又能有半点好处？”
 
 他仍越过我望着，那一阵激情——一种骤然升腾、白热如癫痫般的激情——正从他脸上褪去。
 
-「是个误会，詹姆斯（James），」他说。「你可以走了。」
+“是个误会，詹姆斯（James），”他说。“你可以走了。”
 
 ===Original===
 The door closed softly at my back.
@@ -2642,11 +2625,11 @@ He laughed quite like an ordinary mortal. “I am glad this affair is to be cond
 ===Chinese===
 门在我身后轻轻关上了。
 
-「不错，是误会。我对您颇为钦佩，拉姆利先生，实在不愿失望。」
+“不错，是误会。我对您颇为钦佩，拉姆利先生，实在不愿失望。”
 
-他笑了起来，活像个寻常的凡夫俗子。「我很高兴，这件事能在互相尊重的基础上进行。如今这出情节剧的序曲既已奏完，我们便谈正事吧。」
+他笑了起来，活像个寻常的凡夫俗子。“我很高兴，这件事能在互相尊重的基础上进行。如今这出情节剧的序曲既已奏完，我们便谈正事吧。”
 
-「请便，」我说。「我答应过要坦诚相待。好，那就让我把最后几张牌摊在桌上。九点半整，我那份今早被您截去的文书的副本，就会送到苏格兰场（Scotland Yard）。我可以补充一句，那里的长官们都认得我，是依我的建言行事的。他们读到那份文书，便会据此动手。因此您大约还有一个半——或者一个又四分之三——小时来拿定主意。您仍能保住您的自由，但那自由必须在英国之外的地方。」
+“请便，”我说。“我答应过要坦诚相待。好，那就让我把最后几张牌摊在桌上。九点半整，我那份今早被您截去的文书的副本，就会送到苏格兰场（Scotland Yard）。我可以补充一句，那里的长官们都认得我，是依我的建言行事的。他们读到那份文书，便会据此动手。因此您大约还有一个半——或者一个又四分之三——小时来拿定主意。您仍能保住您的自由，但那自由必须在英国之外的地方。”
 
 ===Original===
 He had risen to his feet, and was pacing up and down the room.
@@ -2660,9 +2643,9 @@ He did not answer. He had his arms folded, walking up and down the room, and sud
 ===Chinese===
 他已站起身，在房间里来回踱步。
 
-「劳您驾告诉我一件事，」他说。「您若果真相信我如所言是个危险的罪犯，又如何能在良心上，给我一条逃生的路？将我绳之以法，才是您的职责。」
+“劳您驾告诉我一件事，”他说。“您若果真相信我如所言是个危险的罪犯，又如何能在良心上，给我一条逃生的路？将我绳之以法，才是您的职责。”
 
-「我告诉您缘由，」我说。「我也有一处铠甲上的薄弱环节。您那一处，在于您唯有披着显赫体面的伪装才能成事。这层伪装，无论如何都要从您身上剥下。而我这一处，是皮特-赫伦。我不知道他在您这头陷得有多深，但我多少知道他的弱点，我不愿他的前程毁于一旦，不愿他妻子的心为之破碎。他已得到了教训，此生绝不会向任何一个活人提起您和您的图谋。事实上，只要我能设法做到，他永远不会知道有人也共享着他的秘密。我给您这条生路，所要的代价是——皮特-赫伦的过往，从此永远埋葬。」
+“我告诉您缘由，”我说。“我也有一处铠甲上的薄弱环节。您那一处，在于您唯有披着显赫体面的伪装才能成事。这层伪装，无论如何都要从您身上剥下。而我这一处，是皮特-赫伦。我不知道他在您这头陷得有多深，但我多少知道他的弱点，我不愿他的前程毁于一旦，不愿他妻子的心为之破碎。他已得到了教训，此生绝不会向任何一个活人提起您和您的图谋。事实上，只要我能设法做到，他永远不会知道有人也共享着他的秘密。我给您这条生路，所要的代价是——皮特-赫伦的过往，从此永远埋葬。”
 
 他没有答话。他双臂交抱，在屋里来回踱步，忽然之间仿佛苍老了许多。我竟有一种感觉，仿佛自己面对的是一位极老的人。
 
@@ -2670,7 +2653,7 @@ He did not answer. He had his arms folded, walking up and down the room, and sud
 “Mr. Leithen,” he said at last, “you are bold. You have a frankness which almost amounts to genius. You are wasted in your stupid profession, but your speculative powers are not equal to your other endowments, so you will probably remain in it, deterred by an illogical scruple from following your true bent. Your true métier, believe me, is what shallow people call crime. Speaking ‘without prejudice,’ as the idiot solicitors say, it would appear that we have both weak spots in our cases. Mine, you say, is that I can only work by using the conventions of what we agreed to call the Machine. There may be truth in that. Yours is that you have a friend who lacks your ironclad discretion. You offer a plan which saves both our weaknesses. By the way, what is it?”
 
 ===Chinese===
-「利思滕先生，」他终于开口道，「您很大胆。您有一种近乎天才的坦诚。您在这门愚蠢的本行里是虚耗了，但您的思辨之力不及您的其他禀赋，所以您多半仍会留在其中，被一种不合逻辑的顾忌拦着，不去追随您真正的志向。说真的，您真正的本行（métier），正是浅薄之辈所谓的犯罪。『不抱偏见地讲』——套用那些蠢律师的说法——似乎我们两边的案子都各有软肋。您说我那一处，是我只能借助我们议定称之为『机器』（the Machine）的那套惯例才能行事。这话也许有几分道理。而您那一处，是您有一位缺乏您那般铁一般谨慎的朋友。您提出的方案，恰好保全了我们彼此的弱点。顺便一提，那方案是什么？」
+“利思滕先生，”他终于开口道，“您很大胆。您有一种近乎天才的坦诚。您在这门愚蠢的本行里是虚耗了，但您的思辨之力不及您的其他禀赋，所以您多半仍会留在其中，被一种不合逻辑的顾忌拦着，不去追随您真正的志向。说真的，您真正的本行（métier），正是浅薄之辈所谓的犯罪。‘不抱偏见地讲’——套用那些蠢律师的说法——似乎我们两边的案子都各有软肋。您说我那一处，是我只能借助我们议定称之为‘机器’（the Machine）的那套惯例才能行事。这话也许有几分道理。而您那一处，是您有一位缺乏您那般铁一般谨慎的朋友。您提出的方案，恰好保全了我们彼此的弱点。顺便一提，那方案是什么？”
 
 ===Original===
 I looked at my watch again. “You have ample time to catch the night express to Paris.”
@@ -2680,17 +2663,17 @@ I looked at my watch again. “You have ample time to catch the night express to
 “Then I am afraid there may be trouble with the police between ten and eleven o’clock.”
 
 ===Chinese===
-我又看了一眼怀表。「您有充裕的时间赶上去巴黎的夜班快车。」
+我又看了一眼怀表。“您有充裕的时间赶上去巴黎的夜班快车。”
 
-「要是不去呢？」
+“要是不去呢？”
 
-「那我恐怕，十点到十一点之间，会有警察来找您的麻烦。」
+“那我恐怕，十点到十一点之间，会有警察来找您的麻烦。”
 
 ===Original===
 “Which for all our sakes would be a pity. Do you know you interest me uncommonly, for you confirm the accuracy of my judgment. I have always had a notion that some day I should run across to my sorrow just such a man as you. A man of very great intellectual power I can deal with, for that kind of brain is usually combined with the sort of high-strung imagination on which I can work. The same with your over-imaginative man. Yes Pitt-Heron was of that type. Ordinary brains do not trouble me, for I puzzle them. Now you are a man of good average intelligence. Pray forgive the lukewarmness of the phrase; it is really a high compliment, for I am an austere critic. If you were that and no more you would not have succeeded. But you possess also a quite irrelevant gift of imagination. Not enough to upset your balance, but enough to do what your mere lawyer’s talent could never have done. You have achieved a feat which is given to few—you have partially understood me. Believe me, I rate you high. You are the kind of foursquare being bedded in the concrete of our civilisation, on whom I have always felt I might some day come to grief.… No, no, I am not trying to wheedle you. If I thought I could do that I should be sorry, for my discernment would have been at fault.”
 
 ===Chinese===
-「为了我们双方的缘故，那未免可惜。您可知道，您让我格外感兴趣，因为您印证了我判断的准确。我一直有种预感，以为总有一天会遇见一个像您这样的人，让我栽个跟头。智力极为强大的人，我能应付，因为那种头脑通常伴随着一种高度紧张的想象，而我正可在这上面施展手段。想象力过于丰沛的人，也是如此。不错，皮特-赫伦便是那一类。寻常的头脑奈何不了我，因为我能把他们绕晕。而您呢，是个智力颇佳的中等之人。请原谅这评语听着平淡；这其实是很高的赞美了，因为我是个严苛的评判者。若您仅止于此、别无所长，您是断不能成功的。可您另有一种与正事全然无关的想象天赋。它还不足以打翻您的平衡，却足以做到您那点律师才分永远做不到的事。您成就了一件鲜有人能成就的壮举——您局部的、看懂了我。请相信我，我对您的评价很高。您正是那种四平八稳、深植于我们文明之混凝土中的人物，我始终觉得，自己也许有朝一日会栽在这样的人手里。……不，不，我并非想讨好您。我若以为能讨好得了您，我反而会难过，因为那就说明我的眼力出了差错。」
+“为了我们双方的缘故，那未免可惜。您可知道，您让我格外感兴趣，因为您印证了我判断的准确。我一直有种预感，以为总有一天会遇见一个像您这样的人，让我栽个跟头。智力极为强大的人，我能应付，因为那种头脑通常伴随着一种高度紧张的想象，而我正可在这上面施展手段。想象力过于丰沛的人，也是如此。不错，皮特-赫伦便是那一类。寻常的头脑奈何不了我，因为我能把他们绕晕。而您呢，是个智力颇佳的中等之人。请原谅这评语听着平淡；这其实是很高的赞美了，因为我是个严苛的评判者。若您仅止于此、别无所长，您是断不能成功的。可您另有一种与正事全然无关的想象天赋。它还不足以打翻您的平衡，却足以做到您那点律师才分永远做不到的事。您成就了一件鲜有人能成就的壮举——您已部分地读懂了我。请相信我，我对您的评价很高。您正是那种四平八稳、深植于我们文明之混凝土中的人物，我始终觉得，自己也许有朝一日会栽在这样的人手里。……不，不，我并非想讨好您。我若以为能讨好得了您，我反而会难过，因为那就说明我的眼力出了差错。”
 
 ===Original===
 “I warn you,” I said, “that you are wasting precious time.”
@@ -2702,13 +2685,13 @@ He laughed quite cheerfully.
 “I abominate you and all your works,” I said, “but I admire your courage.”
 
 ===Chinese===
-「我提醒您，」我说，「您正在浪费宝贵的时间。」
+“我提醒您，”我说，“您正在浪费宝贵的时间。”
 
 他十分愉快地笑了。
 
-「我看您是真心替我的利益着想了，」他说。「这真是一场凯旋。您可知道，利思滕先生，您不曾成为我的门徒，纯属命运的一时兴起。假若我们早些相遇、换个情境，我定会把您收伏。正因您骨子里有做门徒的资质，您才得以在与我作对时功成。」
+“我看您是真心替我的利益着想了，”他说。“这真是一场凯旋。您可知道，利思滕先生，您不曾成为我的门徒，纯属命运的一时兴起。假若我们早些相遇、换个情境，我定会把您收伏。正因您骨子里有做门徒的资质，您才得以在与我作对时功成。”
 
-「我痛恨您，也痛恨您一切的所作所为，」我说，「但我钦佩您的胆魄。」
+“我痛恨您，也痛恨您一切的所作所为，”我说，“但我钦佩您的胆魄。”
 
 ===Original===
 He shook his head gently.
@@ -2718,7 +2701,7 @@ He shook his head gently.
 ===Chinese===
 他轻轻摇了摇头。
 
-「这个词用错了。我并不勇敢。所谓勇敢，是说您已经战胜了恐惧，可我从来没有过任何恐惧需要去战胜。请相信我，利思滕先生，我对威胁完全无动于衷。您今夜来到我这里，拿手枪抵着我的脑袋。您给我两条出路，而两条都意味着失败。可您怎么知道，我把它们看作失败呢？人们所谓的不虚此行，我已尽得其乐。自拿破仑以降，再没有人尝过这般的权力。我也许正乐于就此了结。年岁渐长，权力也可能成为重负。我一向对寻常的野心与寻常的情爱看得很淡。在您看来，我说不定把您当作一位恩人呢。」
+“这个词用错了。我并不勇敢。所谓勇敢，是说您已经战胜了恐惧，可我从来没有过任何恐惧需要去战胜。请相信我，利思滕先生，我对威胁完全无动于衷。您今夜来到我这里，拿手枪抵着我的脑袋。您给我两条出路，而两条都意味着失败。可您怎么知道，我把它们看作失败呢？人们所谓的不虚此行，我已尽得其乐。自拿破仑以降，再没有人尝过这般的权力。我也许正乐于就此了结。年岁渐长，权力也可能成为重负。我一向对寻常的野心与寻常的情爱看得很淡。在您看来，我说不定把您当作一位恩人呢。”
 
 ===Original===
 All this talk looks futile when it is written down, but it was skilful enough, for it was taking every atom of exhilaration out of my victory. It was not idle brag. Every syllable rang true, as I knew in my bones. I felt myself in the presence of something enormously big, as if a small barbarian was desecrating the colossal Zeus of Pheidias with a coal hammer. But I also felt it inhuman, and I hated it and I clung to that hatred.
@@ -2732,9 +2715,9 @@ All this talk looks futile when it is written down, but it was skilful enough, f
 He raised a deprecating hand. “I am a sceptic about most things,” he said, “but, believe me, I have my own worship. I venerate the intellect of man. I believe in its undreamed-of possibilities, when it grows free like an oak in the forest and is not dwarfed in a flowerpot. From that allegiance I have never wavered. That is the God I have never forsworn.”
 
 ===Chinese===
-「您无所畏惧，也一无所信，」我说。「老天，您这种人本不该被容许活在世上。」
+“您无所畏惧，也一无所信，”我说。“老天，您这种人本不该被容许活在世上。”
 
-他举起一只手，表示不必如此。「在大多数事情上，我是个怀疑者，」他说，「可是请相信，我有我自己的崇拜。我崇敬人的智识。我相信它那做梦也想不到的种种可能——当它像森林里的橡树一般自由生长，而不是被矮化在一只花盆里。这份忠诚，我从未动摇。这是我所从未背弃的神。」
+他举起一只手，表示不必如此。“在大多数事情上，我是个怀疑者，”他说，“可是请相信，我有我自己的崇拜。我崇敬人的智识。我相信它那做梦也想不到的种种可能——当它像森林里的橡树一般自由生长，而不是被矮化在一只花盆里。这份忠诚，我从未动摇。这是我所从未背弃的神。”
 
 ===Original===
 I took out my watch.
@@ -2748,9 +2731,9 @@ He led me to the door as if he were an ordinary host speeding an ordinary guest.
 ===Chinese===
 我掏出怀表。
 
-「请容我再次提醒您，时辰紧迫。」
+“请容我再次提醒您，时辰紧迫。”
 
-「不错，」他微笑着说，「开往大陆的快车不会等我的告解。您的方案诚然是可行的。也许还有别的、更省事的路子。我还不确定。我得想一想。……利思滕先生，也许您现在先走，会比较妥当。我若采纳您的建议，便有种种事要办。……无论如何，都有许多事要办。……」
+“不错，”他微笑着说，“开往大陆的快车不会等我的告解。您的方案诚然是可行的。也许还有别的、更省事的路子。我还不确定。我得想一想。……利思滕先生，也许您现在先走，会比较妥当。我若采纳您的建议，便有种种事要办。……无论如何，都有许多事要办。……”
 
 他把我送到门口，举止之间，仿佛一位寻常的主人礼送一位寻常的客人。我记得一路上，他还指给我看一套阿尔丁版本书（Aldines），要我留心它们的精美。他十分热忱地与我握手，又谈论了几句天气的晴好。这是我最后一次见到这位不可思议的人物。
 
@@ -2792,7 +2775,7 @@ Mr. Andrew Lumley had died suddenly in the night of heart failure, and the news
 ===Chinese===
 第二天早晨，我在《泰晤士报》（*The Times*）上读到那条消息，我想我并不感到意外。
 
-安德鲁·拉姆利先生于夜间因心力衰竭猝然辞世，而各报这才如梦初醒，发觉我们竟在不知不觉中款待过一位伟人。报上有一篇近两栏长的「社论体」讣闻。他比我以为的还要年长——已近七十——而《泰晤士报》称他为这样一个人：本可在公共生活中随心所欲、成就任何事业，却偏要把本该奉献给国家的，给了寥寥一小圈子朋友。我读到他的机敏与博学、他那令人惊叹的鉴赏力、他的社交天赋和他的个人魅力。据这位作者所言，他是那种有教养的雅士中最完美的典范，是一位贝克福德（Beckford），财富更胜贝克福德，却毫无他的荒唐之处。报上暗示他做过大量不事声张的私人慈善，并表达了某种期望，盼他的收藏至少有一部分能归诸国家。
+安德鲁·拉姆利先生于夜间因心力衰竭猝然辞世，而各报这才如梦初醒，发觉我们竟在不知不觉中款待过一位伟人。报上有一篇近两栏长的“社论体”讣闻。他比我以为的还要年长——已近七十——而《泰晤士报》称他为这样一个人：本可在公共生活中随心所欲、成就任何事业，却偏要把本该奉献给国家的，给了寥寥一小圈子朋友。我读到他的机敏与博学、他那令人惊叹的鉴赏力、他的社交天赋和他的个人魅力。据这位作者所言，他是那种有教养的雅士中最完美的典范，是一位贝克福德（Beckford），财富更胜贝克福德，却毫无他的荒唐之处。报上暗示他做过大量不事声张的私人慈善，并表达了某种期望，盼他的收藏至少有一部分能归诸国家。
 
 ===Original===
 The halfpenny papers said the same thing in their own way. One declared he reminded it of Atticus, another of Maecenas, another of Lord Houghton. There must have been a great run on biographical dictionaries in the various offices. Chapman’s own particular rag said that, although this kind of philanthropist was a dilettante and a back-number, yet Mr. Lumley was a good specimen of the class and had been a true friend to the poor. I thought Chapman would have a fit when he read this. After that he took in the *Morning Post*.
@@ -2827,16 +2810,13 @@ The device was successful. Calling at Portman Square a few days later I learned 
 此事颇费了一番周折，因为我们不能径直把拉姆利的死讯告诉他，否则便等于泄露了我们知道二人之间的关联。我们只能迂回行事。我让费利克斯设法把这条死讯拍发出去，并经特别安排登在一份俄国报纸上，让查尔斯非看见不可。
 
 这条计策奏了效。几天后我去波特曼广场（Portman Square）拜访，从埃塞尔·皮特-赫伦（Ethel Pitt-Heron）那张焕发光彩的脸上，我便得知她的烦恼已经过去了。当天傍晚，汤米发来的一份电报告知我，那两位浪迹天涯的人要回来了。
-
----
-
 ===Original===
 It was the year of the Chilean Arbitration, in which I held a junior brief for the British Government, and that and the late sitting of Parliament kept me in London after the end of the term. I had had a bad reaction from the excitements of the summer, and in these days I was feeling pretty well hipped and overdone. On a hot August afternoon I met Tommy again.
 
 The sun was shining through my Temple chambers, much as it had done when he started. So far as I remember the West Ham brief which had aroused his contempt was still adorning my table. I was very hot and cross and fagged, for I had been engaged in the beastly job of comparing half a dozen maps of a despicable little bit of South American frontier.
 
 ===Chinese===
-那一年正值智利仲裁案（the Chilean Arbitration），我作为英国政府一方的初级律师参与其事，加之议会会期拖长，使得我在学期结束后仍留在伦敦。那个夏天一连串的紧张刺激过后，我陷入了一种糟糕的倦怠反应，那些日子里我只觉烦闷不堪、疲惫至极。在一个炎热的八月午后，我又见到了汤米。
+那一年正值智利仲裁案（the Chilean Arbitration），我作为英国政府一方的初级律师参与其事，加之议会会期拖长，使得我在庭期结束后仍留在伦敦。那个夏天一连串的紧张刺激过后，我陷入了一种糟糕的倦怠反应，那些日子里我只觉烦闷不堪、疲惫至极。在一个炎热的八月午后，我又见到了汤米。
 
 阳光透进我在律师学院区（the Temple）的事务所，一如他动身那日。倘若我没记错，那份曾惹他鄙夷的西汉姆（West Ham）案卷宗，仍堂而皇之地摊在我的桌上。我又热又烦、精疲力竭，因为方才我一直在一桩讨厌的差事里——比对着半打关于南美洲一小段可鄙边境线的地图。
 
@@ -2852,11 +2832,11 @@ Suddenly the door opened, and Tommy, lean and sunburnt, stalked in.
 ===Chinese===
 忽然门开了，汤米迈步走了进来，瘦削，黝黑。
 
-「还在干这老一套苦差，」握过手后他嚷道。「像你这种人，倒让我领教了『永恒』（Eternity）的含义。」
+“还在干这老一套苦差，”握过手后他嚷道。“像你这种人，倒让我领教了‘永恒’（Eternity）的含义。”
 
-「还是那波澜不惊的久坐生涯，」我答道。「除了我的收费价目在涨，什么也不曾发生。我猜，要直到列车员来查票那天，才会有点什么事。我不久就要发福了。」
+“还是那波澜不惊的久坐生涯，”我答道。“除了我的收费价目在涨，什么也不曾发生。我猜，要直到列车员来查票那天，才会有点什么事。我不久就要发福了。”
 
-「我已经看出来了，老兄。你该来点刺激提提神，否则要落下肝病的。来一点惊险刺激，于你大有裨益。」
+“我已经看出来了，老兄。你该来点刺激提提神，否则要落下肝病的。来一点惊险刺激，于你大有裨益。”
 
 ===Original===
 “And you?” I asked. “I congratulate you on your success. I hear you have retrieved Pitt-Heron for his mourning family.”
@@ -2866,11 +2846,11 @@ Tommy’s laughing eyes grew solemn.
 “I have had the time of my life,” he said. “It was like a chapter out of the Arabian Nights with a dash of Fenimore Cooper. I feel as if I had lived years since I left England in May. While you have been sitting among your musty papers we have been riding like moss-troopers and seeing men die. Come and dine tonight and hear about our adventures. I can’t tell you the full story, for I don’t know it, but there is enough to curl your hair.”
 
 ===Chinese===
-「那你呢？」我问。「恭喜你大功告成。我听说你已把皮特-赫伦找回来，交还了他那望眼欲穿的家人。」
+“那你呢？”我问。“恭喜你大功告成。我听说你已把皮特-赫伦找回来，交还了他那望眼欲穿的家人。”
 
 汤米那双含笑的眼睛，忽地庄重起来。
 
-「我这一趟，真是不虚此生，」他说。「简直像《天方夜谭》（Arabian Nights）里的一章，又掺了几分芬尼莫尔·库珀（Fenimore Cooper）的滋味。自五月离英至今，我觉得自己仿佛多活了好些年。当你坐在发霉的故纸堆里时，我们却像边境马贼（moss-troopers）一般纵马驰骋，亲眼看着人死去。今晚来吃饭，听听我们的历险吧。完整的故事我讲不了，因为我也不知道，但光是那一点，就够你头发倒竖的了。」
+“我这一趟，真是不虚此生，”他说。“简直像《天方夜谭》（Arabian Nights）里的一章，又掺了几分芬尼莫尔·库珀（Fenimore Cooper）的滋味。自五月离英至今，我觉得自己仿佛多活了好些年。当你坐在发霉的故纸堆里时，我们却像边境马贼（moss-troopers）一般纵马驰骋，亲眼看着人死去。今晚来吃饭，听听我们的历险吧。完整的故事我讲不了，因为我也不知道，但光是那一点，就够你头发倒竖的了。”
 
 ===Original===
 Then I achieved my first and last score at the expense of Tommy Deloraine.
@@ -2880,4 +2860,4 @@ Then I achieved my first and last score at the expense of Tommy Deloraine.
 ===Chinese===
 于是，我头一回、也是末一回，在汤米·德洛兰身上占了一次上风。
 
-「不，」我说，「该你跟我吃饭，由*我*来讲完整的故事。关于这件事的全部文书，都搁在那边我的保险柜里。」
+“不，”我说，“该你跟我吃饭，由*我*来讲完整的故事。关于这件事的全部文书，都搁在那边我的保险柜里。”

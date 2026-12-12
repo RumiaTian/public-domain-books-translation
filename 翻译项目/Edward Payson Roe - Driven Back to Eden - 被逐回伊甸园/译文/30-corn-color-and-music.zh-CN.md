@@ -8,9 +8,9 @@ With the first days of the month we planted, on a part of the garden slope, wher
 “These several kinds,” I said, “will give us a succession of boiling ears for weeks together. When this planting is up a few inches high, we will make another, for, by so doing, my garden book says we may have this delicious vegetable till frost comes.”
 
 ===Chinese===
-五月初，青草正长得丰茂茁壮，花斑牛（Brindle）被人赶着，沿小道下到溪边那片灌木丛生的草场。在那儿，它自能觅草饮水，一直待到深秋。
+五月初，青草正长得丰茂茁壮，花斑儿被人赶着，沿小道下到溪边那片灌木丛生的草场。在那儿，它自能觅草饮水，一直待到深秋。
 
-进月初头几天，我们就在园子坡地上挑了块土性干爽暖和的地方，种下极早熟的矮生甜玉米，又种了次早熟的「伯尔巨人」（Burr's Mammoth）和「斯托威尔常青」（Stowell's Evergreen）。
+进月初头几天，我们就在园子坡地上挑了块土性干爽暖和的地方，种下极早熟的矮生甜玉米，又种了次早熟的“伯尔巨人”（Burr's Mammoth）和“斯托威尔常青”（Stowell's Evergreen）。
 
 “这几个品种，”我说，“能叫咱们一连几个星期都有嫩玉米穗接连下锅。等这一茬蹿出几英寸高，我们就再种一茬；我那本园艺书上讲，这样办，这美味的吃食就能一直吃到下霜。”
 
@@ -22,9 +22,9 @@ Nor were Mousie's flowering plants forgotten. She had watched over them from the
 “Truly,” I thought, as I looked into her sparkling eyes, “if we can but barely live in the country, I am glad we came.”
 
 ===Chinese===
-一冬天的阅读和打听下来，我拿定主意，豌豆种只买「麦克莱恩宝石」（McLean's Gem）一种。这矮生品种无须搭枝支架，因此省力得多。只要隔十天下一行，一直种到六月底，我们就能吃上甜皱皮种的青豌豆，吃到发腻为止——倘若真有腻的一天。我们还种了早熟矮生黄荚菜豆（wax beans），照书上的指点，覆土只有两英寸深。我另有一桩心愿，想收一大茬利马豆（lima beans），因为书上说，论小块地方的出产，没有几种蔬菜胜得过它。于是默顿（Merton）和我带上斧子和手斧，到林子边一片幼树丛里砍下三十根杆子，把枝条削尽，只留些小杈，好让豆藤攀着借力。杆子削尖之后，牢牢插进园里，纵横相距各四英尺，再绕着每根杆子锄进些细碎腐熟的粪肥，把土搁上一两天，让它变得温暖松软。书上说得明白：土若又冷又湿又板结，豆种便会烂掉，出不得苗。这个月十号天气晴好，大有指望，我便把豆粒长着豆眼——也就是胚——的那一面按进土里，覆土仅一英寸深。傍晚，我们把卷心菜和花椰菜的秧苗移栽到让它们长大成熟的地里。番茄秧比一同在厨房窗台上育出来的伙伴更娇嫩，就移到一处避风的地方，株距四英寸上下；这样往后一两个星期里，夜里可以给它们遮盖，正午的烈日也能稍加遮挡。
+一冬天的阅读和打听下来，我拿定主意，豌豆种只买“麦克莱恩宝石”（McLean's Gem）一种。这矮生品种无须搭枝支架，因此省力得多。只要隔十天下一行，一直种到六月底，我们就能吃上甜皱皮种的青豌豆，吃到发腻为止——倘若真有腻的一天。我们还种了早熟矮生黄荚菜豆（wax beans），照书上的指点，覆土只有两英寸深。我另有一桩心愿，想收一大茬利马豆（lima beans），因为书上说，论小块地方的出产，没有几种蔬菜胜得过它。于是默顿和我带上斧子和手斧，到林子边一片幼树丛里砍下三十根杆子，把枝条削尽，只留些小杈，好让豆藤攀着借力。杆子削尖之后，牢牢插进园里，纵横相距各四英尺，再绕着每根杆子锄进些细碎腐熟的粪肥，把土搁上一两天，让它变得温暖松软。书上说得明白：土若又冷又湿又板结，豆种便会烂掉，出不得苗。这个月十号天气晴好，大有指望，我便把豆粒长着豆眼——也就是胚——的那一面按进土里，覆土仅一英寸深。傍晚，我们把卷心菜和花椰菜的秧苗移栽到让它们长大成熟的地里。番茄秧比一同在厨房窗台上育出来的伙伴更娇嫩，就移到一处避风的地方，株距四英寸上下；这样往后一两个星期里，夜里可以给它们遮盖，正午的烈日也能稍加遮挡。
 
-小耗子（Mousie）的花草也没给忘掉。打从下种起，她就不知疲倦地悉心照看；这会儿我们做好一个花畦，帮这个欢天喜地的孩子把她那些小小的苗苗栽进露天地里，让它们日后在那儿开花。苹果花把空气熏得芬芳；那花朵娇嫩的粉红，也有几分染上了小耗子的脸颊。
+小耗子的花草也没给忘掉。打从下种起，她就不知疲倦地悉心照看；这会儿我们做好一个花畦，帮这个欢天喜地的孩子把她那些小小的苗苗栽进露天地里，让它们日后在那儿开花。苹果花把空气熏得芬芳；那花朵娇嫩的粉红，也有几分染上了小耗子的脸颊。
 
 望着她那双晶亮的眼睛，我暗自想道：“说真的，哪怕在乡下只能勉强糊口，我也庆幸我们来了。”
 
@@ -38,7 +38,7 @@ A furrow was now made of which Mr. Jones himself need not have been ashamed; and
 We kept at work manfully, although the day was warm, and by noon the plot was furrowed one way. After dinner we took an hour's partial rest in shelling our corn and then resumed our work, and in the same manner began furrowing at right angles with the first rows. The hills were thus about four feet apart each way. Merton dropped the corn after we had run half a dozen furrows.
 
 ===Chinese===
-第二天一早，默顿和我开始了一桩大工程——把挨着马铃薯地的另一英亩地种上大田玉米。琼斯先生（Mr. Jones）已经把它耙得相当平整；我有一架轻便犁，用来划出纵横各隔四英尺的犁沟，沟沟相交之处，便是下种的窝。我发觉，任凭怎么赶，咱那匹老枣红马也休想走得笔直；我头几趟犁出的弯弯曲曲，惹得邻居琼斯笑得直不起腰。
+第二天一早，默顿和我开始了一桩大工程——把挨着马铃薯地的另一英亩地种上大田玉米。琼斯先生已经把它耙得相当平整；我有一架轻便犁，用来划出纵横各隔四英尺的犁沟，沟沟相交之处，便是下种的窝。我发觉，任凭怎么赶，咱那匹老枣红马也休想走得笔直；我头几趟犁出的弯弯曲曲，惹得邻居琼斯笑得直不起腰。
 
 “喂，默顿，”我毫不气馁，大声说，“咱们又得搭手干了。去拿根杆子，立在这块地那一头，从草皮边往里量四英尺。对了。这会儿过来，牵住老枣红的笼头，眼睛盯牢那根杆子，牵着它稳稳当当地朝那边走。”
 
@@ -70,9 +70,9 @@ A jubilant shout greeted this proposal, and when it had subsided, Mousie asked, 
 Mr. Jones said, “Yes,” and Merton and Junior were soon busy with their preparations, which were continued until the long twilight deepened into dusk.
 
 ===Chinese===
-我们头几茬种下的马铃薯和早熟菜蔬都已出苗，看着很有指望。于是劳动进入了一个新阶段——中耕培育。新出的一窝窝小鸡接连不断，温妮（Winnie）手底下要照看的小家庭多着呢。尽管事情不少，这个时节却送来一小段喘息的空当，我决意趁一趁。于是一个星期五的晚上，我说：“明天要是天晴，咱们放一天假。到河上钓一天鱼、扬一天帆，你们说怎么样？”
+我们头几茬种下的马铃薯和早熟菜蔬都已出苗，看着很有指望。于是劳动进入了一个新阶段——中耕培育。新出的一窝窝小鸡接连不断，温妮手底下要照看的小家庭多着呢。尽管事情不少，这个时节却送来一小段喘息的空当，我决意趁一趁。于是一个星期五的晚上，我说：“明天要是天晴，咱们放一天假。到河上钓一天鱼、扬一天帆，你们说怎么样？”
 
-这提议引来一片欢腾的呐喊；欢声落定，小耗子问道：“可不可以带小琼斯（Junior）一块儿去？”
+这提议引来一片欢腾的呐喊；欢声落定，小耗子问道：“可不可以带小琼斯一块儿去？”
 
 “当然可以，”我答道，“晚饭后我就过去，跟他父亲问个准话，看他肯不肯。”
 

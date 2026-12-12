@@ -6,15 +6,11 @@ A day of blazing heat changed the season suddenly. Flat threatening sunlight tra
 ===Chinese===
 一个酷热灼人的日子骤然换了季节。平板的、带着威胁意味的日光绕着房子走。那间幽暗的、被太阳晃花眼的、带着花香的候诊室，用它的深扶手椅盛着被街上烤过的病人们。他们中有几个恹恹的。但没有一个在受苦。他们靠远离劳作和污黑的暑气，保住自己的新鲜和不知疲倦；穿着凉爽的衣裳，乘着马车和挂荷兰布帘的双轮马车，在流动的空气里迅速穿行；在昂贵的荫凉里吃冰；在西区房屋清凉的深处受人侍候；生活只被偶尔的牙科打扰。那些精瘦黝黑的病人像蜥蜴，即便在闷热里也活泼、迅捷、生机勃勃。
 
----
-
 ===Original===
 Miriam’s sunless room was cool all day. Through her grey window she could see the sunlight pouring over the jutting windows of Mr. Leyton’s small room and reflected in the grimy sheen of the frosted windows of the den. Her day’s work was unreal, as easy as a dream. All about her were open sunlit days that her summer could not bring, and that yet were hers as she moved amongst them; a leaf dropped in the hall, the sight of a summer dress, summer light coming through wide-open windows took her out into them. Summer would never come again in the old way, but it set her free from cold, and let her move about unhampered in the summers of the past. Summer was happiness.﻿ … Individual things were straws on the stream of summer happiness.
 
 ===Chinese===
 米丽亚姆那间不见太阳的房间整日清凉。透过她灰蒙蒙的窗，她能看见阳光泼在莱顿先生小房间凸出的窗上，又映进里间磨砂窗那污浊的亮玻璃里。她白日的工作不真实，轻易得像一场梦。她四周尽是敞亮的、洒满阳光的日子，是她的夏天带不来的，却在她行走于其间时属于她；门厅里落下一片叶子，瞥见一件夏裙，夏天的光从敞开的窗口照进来，便把她带了出去。夏天再也不会以旧日的方式来临，可它把她从寒冷里放出来，任她在过去的一个个夏天里无碍地走动。夏天就是幸福。……个别的事物，不过是夏日幸福之流上的草梗。
-
----
 
 ===Original===
 At tea time in the den there was a darkening hush. It was like a guest, turning everyone’s attention to itself, abolishing differences, setting free unexpected sympathies. Everyone spoke of the coming storm and looked beautiful in speaking. The day’s work was discussed as if in the presence of an unseen guest.
@@ -22,15 +18,11 @@ At tea time in the den there was a darkening hush. It was like a guest, turning 
 ===Chinese===
 下午茶的时候，里间有一种天色渐暗的静谧。它像一位客人，把每个人的注意力都引向它自身，抹平了种种差别，放出了意想不到的同情。人人都谈着将临的雷雨，谈的时候个个显得美丽。白日的工作被讨论着，仿佛在一位看不见的客人面前。
 
----
-
 ===Original===
 She set out from the house of friends to meet the darkened daylight﻿ … perhaps the sudden tapping of thunder-drops upon her thin blouse. The street was a livid grey, brilliant with hidden sunlight.
 
 ===Chinese===
 她从朋友家出发，迎向那暗下来的天光……也许是雷雨的雨点突然敲上她薄薄的衬衫。街道是一种青灰，藏着不露的阳光把它照得发亮。
-
----
 
 ===Original===
 The present can be judged by the part of the past it brings up. If the present brings up the happiness of the past, the present is happy.
@@ -42,8 +34,6 @@ Purgatory. The waters of Lethe and Eunoe “forgetfulness and sweet memory”; a
 
 炼狱。忘川与欧诺埃之水，“遗忘与甜蜜的记忆”；然后是天堂。天主教徒论赎罪是对的。你若在眼下感到幸福，必有某事正在被赎偿。生命若含着天堂的时刻，你必是在炼狱里，隔望着阿福花之谷（vale of Asphodel）。你不会在地狱。……然而地狱若没有对天堂的知晓，便不成其为地狱。只要进过一次天堂，你就永远逃不掉。可但丁信永远的惩罚。
 
----
-
 ===Original===
 Bathing in the waters of Lethe and Eunoe unworthily is drinking one’s own damnation. But happiness crops up before one can prevent it. Perhaps happiness is one long sin, piling up a bill.﻿ … It is my secret companion. Waiting at the end of every dark passage. I did not make myself. I *can’t* help it.
 
@@ -53,8 +43,6 @@ Brilliant﻿ … *brilliant*; and someone was seeing it. There was no thundersto
 不配而沐于忘川与欧诺埃之水，便是饮下自己的沉沦。可幸福总在人来不及拦阻之前就冒出来。也许幸福是一桩绵长的罪，账单越积越长。……它是我秘密的伴侣。守在每一条黑暗走廊的尽头。我没有造就我自己。我*管不住*它。
 
 辉煌……*辉煌*；而且有人在看着它。没有雷雨，那辉煌的铜灰上没有云，也没有粉红的镶边。她顺着被灼灼绿意夹峙的路走下去。看不见的太阳无处不在。没有空气，没有什么把她的身体同这景致分开。天空灰色的辉煌落在人行道上，落进公园的绿里，在树与树之间造出紫色的影，在更远的绿中造出一片紫雾。高高的房屋立面从灰色里凸出来，一种东方的白，下缘镶着新生的绿的褶边，你望着的时候，它一动不动地抽着芽……地中海的蔚蓝前，白灰泥的房屋，灰色的金合欢树（mimosa），绿羽似的紫藤的淡紫。房屋与公园之间，道路闪着木质的灰、幽暗的、烤透了的灰，镶着人行道无影的石灰。夏天。永恒正在*显形*。……
-
----
 
 ===Original===
 The Euston Road was a narrow hot channel of noise and unbreathable odours, the dusty exhausting cruelty of the London summer, leading on to the feathery green floored woods of Endsleigh Gardens edged by grey house fronts, and ending in the cool stone of St. Pancras Church.
@@ -74,23 +62,17 @@ The pain of trying to get back into the moment of the first vision of spring, th
 
 那种想退回初见春光那一刻的疼痛——在那念头生出之前的完美一刻：春天正在乡间无人看见地进行——已经过去了。那一刻自己回来了……广场里泛起的绿潮，白房子阳台上一圈圈翡翠色镶着粉红天竺葵的涟漪。
 
----
-
 ===Original===
 After dinner Miriam left the dining-room, driven joyfully forth, remaining behind, floating and drifting happily about, united with everyone in the room as her feet carried her step by step without destination, going everywhere, up through the staircase twilight.﻿ …
 
 ===Chinese===
 晚饭后米丽亚姆离开餐室，被欢欣地驱赶向前，又留在身后，快乐地漂浮、游荡，同屋里的每一个人合一，她的脚步载着她一步一步，没有目的地，去往四面八方，向上穿过楼梯间的薄暮。……
 
----
-
 ===Original===
 The drawing-room was filled with saffron light, filtering in through the curtains hanging motionless before the high French windows. Within the air of the room, just inside the faint smell of dusty upholstery was the peace of the new found summer. Mrs. Bailey’s gift. There had been no peace of summer last year in her stifling garret. This year the summer was with her, in the house where she was. Far away within the peace of the room was the evening of a hot summer day at Waldstrasse, the girls sitting about, beautiful featureless forms together forever in the blissful twilight of the cool saal and sitting in its little summer house *Ulrica*, everybody, her dark delicate profile lifted towards the garden, her unconscious pearly beauty grouped against the undisturbing presence of Fraulein Pfaff. Miriam turned to the near window and peered through the thick mesh of the smoke-yellowed lace curtain. Behind it the French window stood ajar. Drawing aside the thick dust-smelling lace she stepped out and drew the door to behind her. There were shabby drawing-room chairs standing in an irregular row on the dirty grey stone, railed by a balustrade of dark maroon painted iron railings almost colourless with black grime. But the elastic outer air was there and away at the end of the street a great gold pink glow stood above and showed through the feathery upper branches of the trees in Endsleigh Gardens. A number of people must have been sitting out before dinner. That was part of their dinnertime happiness. Presently some of them would come back. She scanned the disposition of the chairs. The little comfortable circular velvet chair stood in the middle of the row, conversationally facing the high-backed wicker chair. The other chairs were the small stiff velvet-seated ones. The one at the north end of the balcony could be turned towards the glowing sky with its back to the rest of the balcony. She reached and turned it and sat down. The opposite houses with their balconies on which groups were already forming stood sideways, lost beyond the rim of her glasses. The balcony of the next house was empty; there was nothing between her and the vista of green feathering up into the intense gold-rose glow.﻿ … She could come here every night﻿ … filling her life with green peace; preparing for the stifling heat of the nights in her garret. This year, with dinner in the cool dining-room and the balcony for the evening, the summer would not be so unbearable. She sat still, lifted out into garden freshness.﻿ … Benediction.﻿ … People were stepping out on to the balcony behind her, remarking on the beauty of the evening, their voices new and small in the outer air.﻿ … If she never came out again this summer would be different. It had begun differently. She knew what lay ahead and could be prepared for it.
 
 ===Chinese===
 客厅里充满藏红花色的光，从高大的法式长窗前纹丝不动的窗帘间滤进来。房间内部的空气里，就在坐垫织物那淡淡尘味的内侧，是这份新寻得的夏天的安宁。贝利太太的馈赠。去年，在她那间闷人的阁楼里，不曾有过夏天的安宁。今年，夏天同她在一起，在她所住的这幢房子里。在这房间的安宁深处，远远的，是瓦尔德街（Waldstrasse）一个炎热夏日傍晚，姑娘们围坐着，美丽的、不见眉目的身影，永远聚在那间清凉大厅（Saal）福乐的暮色里，还有坐在它那座小凉亭里的乌尔丽卡（Ulrica），每一个人，她那副深色纤细的侧影朝着花园仰起，她那浑然不觉的珍珠似的美丽，衬在普法夫小姐（Fräulein Pfaff）那不曾惊动人的身影旁边。米丽亚姆转向近处那扇窗，透过烟熏黄了的蕾丝帘厚厚的网眼向外窥望。帘后，法式长窗虚掩着。她拨开那幅厚重的、带着尘味的蕾丝，跨出去，随手把门掩上。几把寒酸的客厅椅歪歪斜斜排成一列，立在肮脏的灰石头上，围着一圈漆成深绛红的铁栏杆，栏杆几乎被黑色的油垢蚀得没了颜色。可外面那有弹性的空气在着，街的尽头远处，一大团金粉色的光悬在上空，透过恩德斯利花园树木羽状的上层枝桠显出来。想必有不少人晚饭前一直坐在这里。那是他们晚餐时光幸福的一部分。待会儿他们中间会有人回来。她打量椅子的布局。那把舒服的圆形天鹅绒小椅排在正中，正好同那把高背藤椅面对面地攀谈。其余的是几把小小的、硬挺的天鹅绒面椅子。北头那一把可以转向烧红的天空，把背留给阳台的其余部分。她伸手把它转过来，坐下。对面一排排房屋连同上面已经聚起人影的阳台侧立着，消失在她镜圈的边缘之外。隔壁房子的阳台空着；她同那片绿之间再无遮拦，绿一路羽状升起，插进浓烈的金玫瑰色光里。……她可以每晚到这里来……用绿色的安宁注满她的生活；为阁楼之夜的闷热作准备。今年，有清凉餐室里的晚饭，有晚间的阳台，夏天不会那么难捱。她静静坐着，被托举进花园般的清新里。……祝福。……有人正步上她身后的阳台，赞叹着这夜晚的美，他们的嗓音在外面的空气里显得又新又小。……哪怕她从此不再出来，这个夏天也将不同以往。它的开场就不同了。她知道前面横着什么，可以有所准备。
-
----
 
 ===Original===
 She would find coolness at the heart of the swelter of London if she could keep a tranquil mind. The coolness at the heart of the central swelter was wonderful life, from moment to moment, pure *life*. To go forward now, from this moment, alive, keeping alive, through the London summer. Even to go away for holidays would be to break up the wonder, to snap the secret clue and lose the secret life.﻿ …
@@ -101,8 +83,6 @@ The rosy gold was deepening and spreading.
 只要她能守住一颗安静的心，她就能在伦敦闷热的中心找到清凉。这大闷热中心的清凉，是奇妙的生命，一刻接一刻，纯粹的*生*。就这样从此刻向前去，活着，保持着活，穿过伦敦的夏天。哪怕出门度假，也会把这奇妙打散，把那条秘密的线索掐断，把那秘密的生命丢失。……
 
 玫瑰金色正在加深、漫延。
-
----
 
 ===Original===
 Miriam found herself rested as if by sleep. It seemed as if she had been sitting in the stillness for a time that was longer than the whole of the working day. To recover like this every day﻿ … to have at the end of every day a cool *solid* clear head and rested limbs and the feeling that the strain of work was so far away that it could never return. The tireless sense of morning and new day that came in moving from part to part of her London evenings, and strongest of all at the end of a long evening, going on from a lecture or a theatre to endless leisure, reading, the happy gaslight over her book under the sloping roof, always left her in the morning unwilling to get up, and made the beginning of the day horrible with languor and breakfast a scramble, taken to the accompaniment of guilty listening for the striking of nine o’clock from St. Pancras church, and the angry sense of Mr. Hancock already arriving cool and grey clad at the morning door of Wimpole Street. Tonight, going strong and steady to her hot room, sleep would be silvery cool. She would wake early and fresh, and surprise them all at Wimpole Street arriving early and serene after a leisurely breakfast.
@@ -118,15 +98,11 @@ The gold was fading, a soft mistiness spreading through the deepening rose, maki
 
 金色在褪，一层软软的朦胧漫过渐深的玫瑰色，把叶簇染得更暗、更不透明。待会儿天空将变成珠母色，浮在一团柔软的黑上面，然后是纯粹的暮灰，勾出伦敦广场树木深色的羽状树梢的轮廓，在灯光下自上而下转成绿色，沉入睡眠，深深吐纳出它的清新，去迎从邻近广场泻过街来的清新。清新会悄悄爬上房屋的外墙，墙的里面已经凉了。只有阁楼里，闷热的一天还留在缓缓冷却的屋顶下面。
 
----
-
 ===Original===
 There was still a pale light flowing into the dusk of the garret. It must be only about nine o’clock﻿ … the gas flared out making a winter brilliance﻿ … Four sermons on Dante.﻿ … Kuenen’s Life of Dante﻿ … Gemma Donati, *Gemma*, busily making puddings in the world lit by the light of the Mystic Rose; swept away by the rush of words﻿ … a stout Italian woman﻿ … *Gem*ma; Bayatrichay﻿ … they were bound to reach music﻿ … a silent Italian woman in a hot kitchen scolding, left out of the mystic rose﻿ … Lourdes﻿ … *Le Nabab﻿ … atroce comédie de bonheur conjugale sans relâche*﻿ … the Frenchman *expressing* what the Englishman only thinks﻿ … “the wife”﻿ … I met my **wife**!﻿ … red nose and check trousers, smoky self-indulgent married man, all the self-indulgent married men in the audience guffawing﻿ … “You must be ready to face being taken for granted, you must hide your troubles, learn to say nothing of your unnoticed exhausting toil, wear a smile above the heart that you believe is breaking; stand steady in face of the shipwreck of all your dreams. Remember that although he does not know it, in spite of all his apparent oblivion and neglect, if you *fail*, his universe *crumbles*”﻿ … men live their childish ignorant lives on a foundation of pain and exhaustion. Down in the fevered life of pain and exhaustion there is a deep certainty. There is no deep certainty in the lives of men. If there were they would not be forever talking with conceited guilty lips as if something were waiting if they stopped, to spring on them from behind.﻿ … The evolution of the Idea of God.﻿ … I have forgotten what that is about﻿ … a picture of a sort of Madonna﻿ … *corn* goddess, with a child and sheaves of corn.﻿ … *The Mechanism of Thought*.﻿ … *Thirty Sane Criticisms*.﻿ … *Critique de la Pensée Moderne; traduit par H. Navray, Mercure de France*.﻿ … How did he begin? Where was he when he came out and began saying everybody was wrong? How did he get to know about it all? She took down a volume unwillingly﻿ … there was something being lost, something waiting within the quiet air of the room that would be gone if she read. It was not too late. Why did men write books? Modern men? The book was open. Her eyes scanned unwillingly. Fabric. How did he find his words. No one had ever said *fabric* about anything. It made the page alive﻿ … a woven carpet, on one side a beautiful glowing pattern, on the other dull stringy harshness﻿ … there is a dangerous *looseness*﻿ … her heart began beating apprehensively. The room was dead about her. She sat down tense, and read the sentence through. There is a dangerous looseness in the fabric of our minds. She imagined the words spoken, looseness was ugly, making the mouth ugly in speech. There is a looseness in the fabric of our minds. That is what he would have said in conversation, looking nowhere and waiting to floor an objection. There is a dangerous, he had written. That introduced another idea. You were not supposed to notice that there were two statements, but to read smoothly on, accepting. It was deliberate. Put in deliberately to frighten you into reading more. Dangerous. The adjective in the sentence, personal, a matter of opinion. People who read the books do not think about *adjectives*. They like them. Conversation is *adjectives*!﻿ … all the worry of conversation is because people use adjectives and rush on.﻿ … But you can’t describe﻿ … but dangerous is not a descriptive adjective﻿ … there is a twisted looseness, that describes﻿ … that is Saxon﻿ … Abendmahl﻿ … dangerous, French﻿ … the Prince of Wales uses the elegant Norman idiom﻿ … dangerous is an idea, the language of ideas. It expresses nothing but an opinion about life﻿ … a threat daring you to disagree. Dangerous to what?﻿ … Man is a badly made machine﻿ … an oculist could improve upon the human eye﻿ … and the mind wrong in some way too﻿ … logic is a cheap arithmetic. *Imagination.* What *is* imagination? Is it his imagination that has found out that mind is loose? Is not imagination mind? It is his imaginative mind. A special kind of mind. But if mind discovers that mind is unreliable, its conclusion is also unreliable. That’s logic﻿ … Barbara. All Mind is unreliable. Man is mind, therefore man is unreliable.﻿ … Then it is useless to try and know anything﻿ … books go on﻿ … he has invented imagination. Images. Fabric. But he did not invent dangerous. That is cheek. By this sin fell the angels. Perhaps he is a fallen angel. I was right when I told Eve I had sold my soul to the devil.﻿ … “Quite a good afterglow” and then wheeling alertly about to capture and restate some thread﻿ … and then later, finding you still looking. “M’yes; a fine﻿ … fuliginous﻿ … *pink*﻿ … God’s had a strawberry ice for supper”﻿ … endless inexhaustible objections﻿ … a cold grim scientific world﻿ … Alma knew it. In that clear bright house with the satisfying furniture﻿ … now let’s all make Buddhas. Let’s see who can make the best Buddha.﻿ … Away from them you could forget; but it was going on all the time﻿ … somehow ahead of everything else that was going on.﻿ … She got up and replaced the book. It was on her shelf; a signed copy; extraordinary. It was an extraordinary privilege. No one else could write books like that; no one else knew so much about everything. Right or wrong it was impossible to give up hearing all he had to say﻿ … and they were kind, alive to one’s life in a way other people were not.﻿ …
 
 ===Chinese===
 还有一缕苍白的光流进阁楼的暮色。该不过九点左右……煤气灯腾地亮起，造出一片冬天的辉煌……关于但丁的四次布道。……库嫩的《但丁传》（Kuenen's Life of Dante）……杰玛·多纳蒂（Gemma Donati），*杰玛*，在那被神秘玫瑰之光照亮的世界里忙着做布丁；被词句的洪流卷走……一个壮实的意大利女人……*杰*玛；贝阿特丽彩（Bayatrichay，把贝阿特丽切 Beatrice 念走了样）……他们注定要抵达音乐……一个沉默的意大利女人在滚烫的厨房里骂着人，被关在神秘玫瑰之外……卢尔德（Lourdes）……《纳巴博》（Le Nabab）……*一场无休无止的婚姻幸福的残忍喜剧*（atroce comédie de bonheur conjugale sans relâche）……法国人把英国人只敢想的东西*说出来*……“我太太”……我遇见了我的**太太**！……红鼻头、格子裤、烟熏火燎、自我放纵的已婚男人，满场自我放纵的已婚男人哄堂大笑……“你必须准备好面对被视作理所当然，你必须藏起你的烦恼，学会绝口不提你那无人看见、耗人心力的操劳，在你相信正在碎裂的心上方戴一副笑容；在你全部梦想的沉船面前站稳。记住，虽然他不知道，尽管他表面上浑然忘却、疏忽怠慢，可你一旦*失守*，他的宇宙就会*崩塌*”……男人们在疼痛与耗竭的地基上，过着他们孩子气的、无知的生活。在疼痛与耗竭那发热的生活深处，有一种深的确信。男人们的生活里没有深的确信。倘若有，他们就不会永远用自负而负罪的嘴唇说个不停，仿佛一停下来就有什么东西等着要从背后扑上来。……《上帝观念的演化》。……我忘了那是讲什么的了……一幅圣母似的画……*谷粒*女神，带着一个孩子和一捆捆麦束。……《思维的机制》（The Mechanism of Thought）。……《三十条清醒的批评》（Thirty Sane Criticisms）。……《现代思想批判》（Critique de la Pensée Moderne），H·纳夫雷（H. Navray）译，《法兰西信使》（Mercure de France）。他是怎么开始的？他出来宣告人人皆错的时候，人在哪儿？这一切他是怎么知道的？她不情愿地抽下一卷……有什么正在失去，有什么在这房间安静的空气里等着，她一读它就会走掉。还不算晚。男人为什么要写书？现代的男人？书摊开着。她的眼睛不情愿地扫过去。织物（Fabric）。他怎么找到他的词的。从来没有人用*织物*说过任何东西。它让书页活了……一块织出的地毯，一面是美丽的、发光的图案，另一面是晦暗、纠缠、粗粝……有一种危险的*松散*……她的心提了起来，隐隐发慌。房间在她四周死了。她绷紧了坐直，把那句话读完。在我们心智的织物里，有一种危险的松散。她想象这句话被说出来的样子，松散是丑的，说出来时嘴也变丑。在我们心智的织物里有一种松散。那是他在谈话里会有的说法，眼睛望着虚空，等着把一条异议驳倒。他写下的却是：有一种危险的。这就引入了另一个想法。你不该注意到这里头有两句陈述，而该顺顺当当读下去，照单全收。这是故意的。故意放进去吓你，好让你往下读。危险的。句子里的这个形容词，个人的，一种意见。读这些书的人不会去想*形容词*。他们喜欢形容词。谈话就是*形容词*！……谈话的一切烦恼，都在于人们用形容词，还一味往前冲。……可你没法描写……可“危险的”不是个描写性的形容词……有一种扭曲的松散，那才描写……那是撒克逊语……Abendmahl（圣餐）……危险的，法语……威尔士亲王用的是优雅的诺曼习语……危险是一个观念，观念的语言。它表达的不过是一种关于人生的意见……一个挑衅，赌你不敢不同意。危险到什么？……人是一台造得很糟的机器……一位眼科医生也能改进人眼……而心智也在某处出了错……逻辑是一门廉价的算术。*想象*。想象*究竟*是什么？是想象力发现了心智是松散的吗？想象力难道不是心智？那是他的想象的心智。一种特别种类的心智。可如果心智发现心智不可靠，它的结论也就不可靠。这就是逻辑……芭芭拉式（Barbara，三段论的经典格式）。一切心智皆不可靠。人即心智，故人不可靠。……那么想认识任何东西都是徒劳……书还在出……他发明了想象力。图像。织物。可“危险的”不是他发明的。这是放肆。天使们正因这罪堕落。也许他是个堕落的天使。我跟伊芙说我把灵魂卖给了魔鬼，那时我没说错。……“晚霞相当不错”，然后机敏地一转身，攫住某条线头重新陈述……再后来，见你还望着。“呣——是的；一场美的……烟煤色的……*粉红*……上帝晚饭吃了份草莓冰”……无休无止、层出不穷的异议……一个冷峻的科学世界……阿尔玛（Alma）早知道。在那座澄亮爽利的房子里，连同那些令人满意的家具……来，我们都来扮佛像。看谁扮得最像佛。……离开了他们，你可以忘记；可它一直在进行……不知怎么总走在别的一切前面。……她起身把书放了回去。它在她书架上；一册签名本；不得了。这是一项不得了的特权。没有别人能写出这样的书；没有别人对一切知道得这么多。无论对错，想不再听他要说的每一句话，都不可能……而他们是好心的，对人的生活有感觉，用一种别人没有的方式。……
-
----
 
 ===Original===
 She strolled to the window, finding renewal in the familiar creaking of her floor in the house, here.﻿ … She went back across the happy creaking and turned out the gas and came again to the window. The sky was dark enough to show a brilliant star; here and there in the darkness of the opposite house fronts was an oblong of golden light. The faint blue light coming up from the street lit up the outer edges of the grey stone windowsills. The air under the wooden roof of the window space was almost as close as it was under the immense height of upper coolness.﻿ … Down at the end of the road were the lamplit green trees; plane-tree shadows on the narrow pavement. She put on her hat in the dark.
@@ -137,8 +113,6 @@ Crossing the roadway to reach the narrow strip of pavement running along under t
 她踱到窗前，在这房子里、在这里，从她地板那熟悉的吱呀声中找到更新。……她踏着那欢快的吱呀声走回去，关了煤气灯，又回到窗前。天黑得足以亮出一颗明亮的星；对面房屋立面的黑暗里，这里那里嵌着一方一方的金色灯光。街上泛上来的微弱蓝光，照亮了灰色石窗台的外棱。窗间凹处木顶棚下的空气，几乎同头顶上浩大高处的清凉一样闷。……路的尽头是灯下的绿树；窄窄人行道上的悬铃木树影。她在黑暗里戴上帽子。
 
 过马路去够树下那条窄窄的人行道时，她看见一个个单独的黑影间隔着立在灯亮的绿前面，便折回宽的人行道。她忘了他们会在那儿。他们立得像哨兵。……他们身后，灯亮的绿灼灼地发着烧。……圣潘克拉斯教堂的影子里还有一些，小小的、黑的，站在一片荒漠里……很快没进那大片影子里，行人飞快地从光到光穿行而过。到了尤斯顿路上，沿街人行道被树荫遮着、被路中央高挑的、罩着罩子的烛杆似的街灯撂在黑暗里，他们走来了，一种外国的步态，匀净而缓慢，波浪般起伏，富于表情，散布在伦敦赶路人那些无形无状、无表情的身形中间。尤斯顿车站高大的石头入口在路对面泛着白。谁都可以走进一座车站。入口之内，铺着砾石的黑暗向两侧敞开。四下和前方一片寂静，沉默的楼房这里那里亮着一扇窗。车站在哪儿？浩大的伦敦的黑暗与寂静，孤零零，被遗弃，像夜里的一处乡野地方，就挨在尤斯顿路的种种喧嚣之外。这里可能发生一桩凶案。一声火车的鸣响，闷闷的，远远的。正前方，迎面而来的庞大楼群的中央，是一道宽阔的、灯光昏黄的石头拱门。一辆双轮马车的辘辘声从那边一块空地上响起。它的灯出现了，摇曳着迅速向前，照亮了拱门。马车辘辘穿过，静得惊人，只剩马具的叮当和皮件的闷响，过去了，马蹄的嘚嘚和车轮飞快的嘶掠又在空地上响开。拱门两侧有小的人行甬道，覆着中央大拱小小分出的弓顶……*橡皮*……铺来消音的……这楼是家旅馆；埃德华兹日光家庭旅馆（Edwards' Daylight Family Hotel）……阔气的人们就宿在拱门正上方，旅行，来伦敦，离开伦敦，想也不想想这片黑暗的秘密近邻。拱门外面展开一方庭院。这甚至还不是车站。前方有条路向左右分开，路上有灯；就在左前方、隔路的地方，一座亮着灯的楼，下层是磨砂窗，还有一面钟……邮局。米丽亚姆推开弹簧门，走进暖黄的煤气灯。长长的柜台边，人们忙着做事，或等着轮到自己，背对着那片积灰的地面，不曾留意那方灰蒙蒙的尘地，和柜台后铁格栅里漏出的灯光落在上面的、奇异的暖光。职员们清新、安详、不慌不忙，造出一种安稳安静的办公日的感觉；深夜里。它把一天转了个圈，清晨和黄昏一并拢进这煤气灯的围合里。她站在柜台边，分享着这份事务感。她可以做一回买一便士邮票的主顾。外面等着她的，是穿过层层黑暗走回去，那条橡皮甬道……认得路。
-
----
 
 ===Original===
 She let herself into the hall with an air of returning from a hurried necessary errand. Beyond the mysterious Bailey curtains partly screening the passage to the front door she saw Dr. Hurd standing at the dining-room door; good night he laughed back into the room and turned, meeting her as she emerged into the light. He paused smiling. Here’s Miss Henderson he said into the room. Miriam was passing the door. Aren’t you coming in he urged smiling. Ho, I’ve just been to the post office said Miriam passing into the room. Ho, isn’t it a perfect evening she announced taking in Dr. Wayneflete standing tall with small bent pale face at the end of the table and the other two rising from their places by the fireside. Dr. Hurd closed the door and came and flopped down in the easy chair in front of the piano. I know you won’t sit here Miss Henderson. No Miss Henderson doesn’t care for cushions murmured Dr. von Heber at her side. Take this chair he pursued and sat near as she sat down in a little stiff chair facing the fireplace, Dr. Winchester subsiding a little behind her on the other side.
@@ -306,7 +280,7 @@ Dr. Wayneflete laughed too﻿ … a small sound drowned by Dr. Hurd’s thwack o
 
 “不尽然。不过我承认，论舒适，你们英国家庭举世无双。世界上没有什么比得上一户真正好的*英国家*。而且不光是舒适这一样。”
 
-“是，不过你听我说，冯·黑贝尔。你们那种漂亮的英式客厅我知道，里头生着旺旺的大炉子好让人围坐——就是你们这儿叫‘ cosy ’的玩意儿——可是老天，他们干吗不把走廊和睡房也暖一暖？”
+“是，不过你听我说，冯·黑贝尔。你们那种漂亮的英式客厅我知道，里头生着旺旺的大炉子好让人围坐——就是你们这儿叫‘cosy’的玩意儿——可是老天，他们干吗不把走廊和睡房也暖一暖？”
 
 “我们不暖，*因为*那不卫生。冷卧室让人结实，而且*睡*得更香。”
 
@@ -648,8 +622,6 @@ In the breaking of the group Dr. von Heber came near with his smile. Dr. Hurd wa
 
 人堆散开的时候，冯·黑贝尔医生带着他的微笑走近了些。赫德医生正大声地伸展着身体，笑着又咳嗽。没有人在听。他们在自己的朋友中间、他的朋友中间、加拿大中间，形单影只又浑然独处。这是美好一天的一个迷人结尾。他轻声说。米丽亚姆笑逐颜开，一言不发。您看见晚霞了吗？她谦卑地问。他的微笑又浮现了。他把她说的话收了进去，微笑却只因为他们正在交谈。她想收回她的话，可话已在唇边，她开口时人已经在往旁边走了。“一场美丽的……烟煤色的……*粉红*——是不是？”
 
----
-
 ===Original===
 “Where is the *harm* child, in your sitting up at a piano, even behind a curtain; in a large room in Gower Street, I can’t imagine why you say **Gower** Street; playing, with the soft pedal either down or *up*, the kind of music that you play so beautifully? Can you see her difficulty Jan?”
 
@@ -712,7 +684,7 @@ Thin hard fingers of women chattering and tweaking.﻿ … They go up sideways, 
 
 “我会满喜欢的，我那一份。”
 
-“喏，这就 surely 是你唯一该操心的了。帘子那边发生什么，跟你半点关系都没有。我想你要是喜欢这份差事，还犹豫就是傻瓜，你说呢，简？”
+“喏，这*当然*是你唯一该操心的了。帘子那边发生什么，跟你半点关系都没有。我想你要是喜欢这份差事，还犹豫就是傻瓜，你说呢，简？”
 
 “从前有个傻瓜，他做了他的祈祷（A fool there was and he made his prayer，吉卜林《吸血鬼》诗句）——是啊，我想拒绝这样一份体面的提议是愚蠢的。”
 
@@ -864,7 +836,7 @@ Thin hard fingers of women chattering and tweaking.﻿ … They go up sideways, 
 
 “得了，米丽亚姆，我看不出一个男人想当西班牙犹太人，有什么好怪的。”
 
-“我当时吃惊得不轻。是贝利太太告诉我的。他在肯辛顿（Kensington）一直见一个犹太姑娘；他给她画了幅像，特别的一幅，给她父亲，收了五几尼；他同她订了婚，因为他以为她有钱，如今发现她没有，该死的，他跟贝利太太说该死的，说他白白无聊了一场。赛季一结束他就要进医院治胃溃疡，然后就销声匿迹。他跟我说过，他同哪个女人说话从不超过两次；但他愿意娶任何一个钱够多的女人。”
+“我当时吃惊得不轻。是贝利太太告诉我的。他在肯辛顿（Kensington）一直见一个犹太姑娘；他给她画了幅像，特别的一幅，给她父亲，收了五几尼；他同她订了婚，因为他以为她有钱，如今发现她没有，该死的，他跟贝利太太说该死的，说他白白无聊了一场。社交季一结束他就要进医院治胃溃疡，然后就销声匿迹。他跟我说过，他同哪个女人说话从不超过两次；但他愿意娶任何一个钱够多的女人。”
 
 ===Original===
 “Wise man.”
@@ -1070,8 +1042,6 @@ The strange silent twilight, the reassuring shyness of all the guests; no attemp
 
 “突然就会写文章了。她遇到些叫通灵学家（occultists）的人，说她这辈子从没这么快活过。”……你们要说什么吗……你们怎么不觉得妙？……
 
----
-
 ===Original===
 Miriam flung down Tansley Street telling her news. Her conflict with the June dust and heat of the Euston Road had made her forget it. Back in her own world it leapt at her from every sunlit paving stone; drawing her on almost at a run. There was enough to carry her leaping steps right down through London, to the edge of some unfamiliar part and back again, but her room called her; she would go in and up to it and come out again.
 
@@ -1082,8 +1052,6 @@ Miriam flung down Tansley Street telling her news. Her conflict with the June du
 
 ……*无望*的不可能……十五镑的*可靠*的巴奇-惠特洛克（Budge-Whitlock）。二十五镑以下你买不到普里姆斯（Primus）。别的那些牌子造出来就不是为了经久；会在你看不见的什么地方内部突然垮掉；正赶在车流中间；那人的新车，在奇普赛德（Cheapside）裂成了*两半*……笑吟吟地，温思罗普（Winthrop）给您带了个话；嗯，严格说来不算。实情是，他想神不知鬼不觉地把钱垫出来；托我来想想办法。您不必犹豫；他有的是闲钱。我来买下这台车，您欠我车钱就是。好心好心的温思罗普，在车间里说话。可——可惜她要想要一台机——机器，就不该让她干等着攒——攒够了钱。……我说亨德森小姐，您这儿有个机会；新车半价出手。不玩虚的。是斯莱特夫人（Lady Slater）的。她动身去印度了。我给您检修。钱随您怎么付，通过她的管家。我劝您拍板。更好的机会您打着灯笼也找不着……坐享莱顿先生没完没了的自行车经的益处……不费事；检修过、靠得住；从虚空里冒出来。
 
----
-
 ===Original===
 … Lifted off the earth, sitting at rest in the moving air, the London air turning into fresh moving air flowing through your head, the green squares and high houses moving, sheering smoothly along, sailing towards you changed, upright and alive, moving by, speaking, telescoping away behind unforgotten, still visible, staying in your forward-looking eyes, being added to in unbroken movement, a whole, moving silently to the sound of firm white tyres circling on smooth wood, echoing through endless future to the riding ring of the little bell, ground easily out by firm new cogs.﻿ … *Country* roads flowing by in sun and shadow; the ring of the bell making the hedges brilliant at empty turnings﻿ … all there in your mind with dew and freshness as you threaded round and round and in and out of the maze of squares in evening light; consuming the evening time but leaving you careless and strong; even with the bad loose hired machine.
 
@@ -1092,9 +1060,7 @@ She let herself in and swept into the dining-room taking in while she said eager
 ===Chinese===
 ……从地上被托起来，安然坐在流动的空气里，伦敦的空气化作清新的、流动的空气流过你的头脑，绿色的广场群和高高的楼房在移动，平滑地剪浪而行，朝你驶来时变了样，端直而鲜活，一一经过，说着话，伸缩着退到身后却不被忘却，仍看得见，留在你前望的眼睛里，在不间断的运动中被添增，成为一个整体，随着坚实的白色轮胎在平滑木路上回旋的声响默默移动，回声穿过无尽的未来，汇入小铃铛的骑行环舞，被崭新的坚实齿轮轻轻碾出。……*乡间*的道路在日影里流过；空荡的拐角上，铃声一响，树篱霎时鲜明……这一切都带着露水和清新在你心里，当你在暮色里绕着广场的迷宫一圈圈、进进出出地穿行；消磨着晚间的时光，却让你无忧而强健；哪怕骑着那辆松垮的租来的破车。
 
-她开门进屋，一阵风似的卷进餐室，一面急急地说着，一面穿过房间：我买了一辆车。伍尔弗汉普顿的亨伯（Wolverhampton Humber）。比斯顿（Beeston）轮胎。B.S.A. 配件。滚珠轴承……医生们围在壁炉架边。他们朝她围拢来。她在向后退；穿过一幕她认得的场景；在梦里。冯·黑贝尔医生欢迎的微笑立在它的尽头。这个时辰他们不可能闲待在这儿，她一面说话一面向自己保证。还没进门她就已经知道他们在，连想都不用想。她坐在他们中间，自信地说着这一幕的台词，他们朝她走来，一幕幕向后展开。医生们同她一起退回去，兄长们，扶持着，跟随者。她的自行车领着路。他们那个明亮的世界为她造了它。
-
----
+她开门进屋，一阵风似的卷进餐室，一面急急地说着，一面穿过房间：我买了一辆车。伍尔弗汉普顿的亨伯（Wolverhampton Humber）。比斯顿（Beeston）轮胎。B.S.A. 配件。滚珠轴承……医生们围在壁炉架边。他们朝她围拢来。她在向后退；穿过一幕她认得的场景；在梦里。冯·黑贝尔医生欢迎的微笑立在它的尽头。这个时辰他们不可能闲待在这儿，她一面说话一面向自己保证。还没进门她就已经知道他们在，连想都不用想。她坐在他们中间，自信地说着这一幕的台词，他们朝她走来，一幕幕向后展开。医生们同她一起退回去，兄长们，扶持着，跟随着。她的自行车领着路。他们那个明亮的世界为她造了它。
 
 ===Original===
 They had seen the English country with her. It was more alive to them. They would remember. Dr. von Heber was taking it in, with his best ruminating smile, as a personal possession; seeing it with English eyes. Her last year’s ride through the counties was shared now. It would go to Canada.

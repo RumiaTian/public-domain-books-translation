@@ -563,7 +563,8 @@ Lakington snorted.
 “It was that damned fool Ivolsky’s own fault,” he snarled; “why didn’t he keep still as he was told to do?”
 
 ===Chinese===
-「那是那个该死的蠢货伊沃尔斯基（Ivolsky）自己的错，」他咆哮道；「叫他一动不动待着，他干什么不动？」
+
+「那是那个该死的蠢货伊沃尔斯基（Ivolsky）自己的错，」他咆哮道；「叫他一动不动待着，他干什么乱动？」
 
 ===Original===
 “Why, indeed?” returned Peterson, his cigar glowing red. “And I’m afraid we shall never know. He is very dead.” He turned towards the house. “That concludes the entertainment, gentlemen, for tonight. I think you can all go to bed.”
@@ -978,7 +979,8 @@ He made the injection, and Hugh watched the millionaire. He was still undecided 
 After a while the American ceased staring vacantly in front of him, and passed his hand dazedly over his forehead. Then he half rose from his chair and stared at the two men sitting facing him. His eyes came round to the girl, and with a groan he sank back again, plucking feebly with his hands at his dressing-gown.
 
 ===Chinese===
-过了一会儿，美国人不再茫然瞪着前方，昏昏沉沉地用手抹了抹额头。随后他从椅子里半支起身，瞪着对坐的两个月人。他的目光转到姑娘身上，一声呻吟，又瘫坐回去，双手无力地揪着晨衣。
+
+过了一会儿，美国人不再茫然瞪着前方，昏昏沉沉地用手抹了抹额头。随后他从椅子里半支起身，瞪着对坐的两个人。他的目光转到姑娘身上，一声呻吟，又瘫坐回去，双手无力地揪着晨衣。
 
 ===Original===
 “Better, Mr. Potts?” said Peterson suavely.

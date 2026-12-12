@@ -22,10 +22,11 @@ The vehicle in itself was in no way remarkable. It was a motor lorry of about fi
 “Ex-officer,” thought Merriman as his gaze passed on to the lorry behind. It was painted a dirty green, and was empty except for a single heavy casting, evidently part of some large and massive machine. On the side of the deck was a brass plate bearing the words in English “The Landes Pit-Prop Syndicate, No. 4.” Merriman was somewhat surprised to see a nameplate in his own language in so unexpected a quarter, but the matter really did not interest him and he soon dismissed it from his mind.
 
 ===Chinese===
+
 他是个相貌讨人喜欢的男人，二十八岁上下，脸剃得干干净净，灰色的眼睛目光坦诚，深色的头发微微打卷，下巴方方正正、线条利落。此番是为生意来到法国。他是伦敦格雷斯丘奇街（Gracechurch Street）爱德华兹—梅里曼酒商行（Edwards & Merriman, Wine Merchants）里资历较浅的合伙人，每年都要到与本行有往来的各家出口商那儿巡访一圈。他已从塞特（Cette）一路跑遍法国南部到了波城，如今正要从波尔多再度东返，前往阿维尼翁（Avignon）附近，这一程走完，他的巡回便告圆满。对他来说，业务的这一部分是桩乐事，一年一度的旅行，他享受得几乎跟度假一般。
 他先前听见的那辆车此刻已经临近，他漫不经心地转过身，看它驶过。他那时并不知道，这个近乎无意识的举动将改变他的一生，而且不止他的一生，还有他当时尚不知道其存在的另外一些人的命运；它将带来悲伤，也带来幸福，带来犯罪，也带来法律的伸张，带来……总而言之一句话，更要紧的是：倘若他当时没有回头，这个故事根本就不会问世。
 这辆车本身毫无出奇之处，是一辆载重约五吨的卡车，笨重的家伙，走得慢吞吞的。梅里曼的注意力起初集中在司机身上。那是个三十岁上下的男人，相貌英俊，五官清瘦端正，生着鹰钩鼻，深色的眼睛透着精明。他虽然穿一身粗糙的工装，可那副仪表、那副姿态里，总有点什么东西，让人觉得他的身份地位要高出这份营生许多。
-“退役军官。”梅里曼心里想着，目光转到后面的车厢上。车身漆成脏兮兮的绿色，车厢空空的，只载着一件沉重的铸件，显然是某台大型机器的部件。车厢侧板上有块黄铜铭牌，用英文写着“The Landes Pit-Prop Syndicate, No. 4”（朗德坑木辛迪加，第 4 号）。在这么个意想不到的地方见到自己母语的铭牌，梅里曼略觉意外，但此事实在引不起他的兴趣，很快便抛在了脑后。
+“退役军官。”梅里曼心里想着，目光转到后面的车厢上。车身漆成脏兮兮的绿色，车厢空空的，只载着一件沉重的铸件，显然是某台大型机器的部件。车厢侧板上有块黄铜铭牌，用英文写着“朗德坑木辛迪加，第 4 号”（The Landes Pit-Prop Syndicate, No. 4）。在这么个意想不到的地方见到自己母语的铭牌，梅里曼略觉意外，但此事实在引不起他的兴趣，很快便抛在了脑后。
 
 ===Original===
 The machine chuffed ponderously past, and Merriman, by now rested, turned to restart his bicycle. But his troubles for the day were not over. On the ground below his tank was a stain, and even as he looked, a drop fell from the carburetor feed pipe, followed by a second and a third.
@@ -109,11 +110,12 @@ Across the clearing, forming its other boundary and the straight side of the D, 
 “Yes. We cut pit-props for the English coal mines. Those are they you see stacked up. As soon as they are drier they will be shipped across. My father joined with some others in putting up the capital, and﻿—voila!” She indicated the clearing and its contents with a comprehensive sweep of her hand.
 
 ===Chinese===
+
 梅里曼不愿显得好打听，得体地应了一声，便把话头转到乡野上，讲起他这一天的骑行。姑娘听得入神，他这才恍然明白：她太寂寞了，能有个人说说话就喜出望外。她确实像是个招人喜爱的姑娘，单纯、自然、友善，而且显然是位淑女。
 不过两人的路很快就走到了头。离树林约四分之一英里，窄道豁然进入一片 D 字形的大空地。这地方显然开辟不久，因为满地密布的树桩，许多桩头的断面还白着。空地靠林子的半圈边上横七竖八地躺着砍倒的树，有的还枝叶完好，有的已被削得只剩又长又直的光杆。两小队工人正在干活，一队伐木，一队打枝。
 空地另一头横着一条河，构成 D 字的直边，从流向看，正是梅里曼方才从公路桥上俯望的那条。河到这里宽了些，好一片开阔的水面，只是受两岸树影的遮蔽，颜色依旧黑黢黢的，引不起人好感。河岸上，正对着这片半圆形空地的中心，有一座建筑，显然便是锯木厂。厂子不大，只有一座狭长的白铁皮棚屋，与河道平行。棚屋前是个小码头，屋后则是一垛垛截成短段的树干，堆放得像是要晾干风置的样子。几条德科维尔（Decauville）轻便铁轨从棚屋四散辐射出去，工人们正用小车把木料运进棚屋。厂里传出圆锯又硬又刺耳的尖啸。
 “锯木厂！”梅里曼多此一举地喊了一声。
-“是啊。我们为英国的煤矿锯坑木，您看见堆着的那些就是。等再干些日子，就装船运过海去。我父亲同几个人合伙出了本钱，于是——瞧(voila)！”她把手一挥，把整片空地和空地上的东西统统揽了进去。
+“是啊。我们为英国的煤矿锯坑木，您看见堆着的那些就是。等再干些日子，就装船运过海去。我父亲同几个人合伙出了本钱，于是——瞧（voilà）！”她把手一挥，把整片空地和空地上的东西统统揽了进去。
 
 ===Original===
 “By Jove! A jolly fine notion, too, I should say. You have everything handy﻿—trees handy, river handy﻿—I suppose from the look of that wharf that seagoing ships can come up?”
@@ -124,10 +126,11 @@ The girl nodded.
 “It’s not palatial, but it’s really wonderfully comfortable,” she explained, “and oh, the fires! I’ve never seen such glorious wood fires as we have. Cuttings, you know. We have more blocks than we know what to do with.”
 
 ===Chinese===
+
 “好家伙！依我看，这主意也妙极了。要什么有什么——树是现成的，河也是现成的——照那码头的样子看，海船能开上来吧？”
 “只能来吃水浅的。不过我们有自己专门建造的机动船，常年跑着，一个来回大约十天。”
 “好家伙！”梅里曼又说了一遍，“真棒！那是你们住的地方吗？”
-他指的是空地边缘一座小丘上的房子，在锯木厂那一头、下游的一侧。那是一座白铁皮房子，粗糙，倒也不显得难受住，只有一层，门前带个游廊。砖砌的烟囱里，一缕细细的青烟懒洋洋地盘旋而上，飘进凝滞的空气里。
+他指的是空地边缘一座小丘上的房子，在锯木厂那一头、下游的一侧。那是一座白铁皮房子，虽然粗陋，看上去倒也舒坦，只有一层，门前带个游廊。砖砌的烟囱里，一缕细细的青烟懒洋洋地盘旋而上，飘进凝滞的空气里。
 姑娘点点头。
 “算不上宫殿，住起来却实在舒服得出奇，”她解释道，“还有啊，那炉火！我从没见过我们家那样旺美的柴火。都是些锯下来的边角料，您知道。木块多得我们都不知道怎么打发才好。”
 
@@ -139,8 +142,9 @@ But as he looked he noticed a detail which settled the matter. The casting was s
 Involuntarily he stopped and stood staring at the number plate, wondering if his recollection of that seen at the bridge could be at fault. He thought not. In fact, he was certain. He recalled the shape of the 4, which had an unusually small hollow in the middle. There was no shadow of doubt of this either. He remained motionless for a few seconds, puzzling over the problem, and was just about to remark on it when the girl broke in hurriedly.
 
 ===Chinese===
+
 “这我想象得出。真希望伦敦也有这份福气。”
-两人不紧不慢地穿过空地，朝锯木厂走去。棚屋背面有一排门，其中一扇门前，车头对着门洞，停着那辆卡车。引擎还转着，司机却不见了，显然是进了屋。两人走近时，梅里曼的目光又一次漫不经意地掠过那辆车。随即他隐隐吃了一惊，就像碰到什么意外而无足轻重的小事时那样。他原以为，停在厂门口的这辆，就是桥上从他身边驶过、又被他追下小路的那辆卡车，可现在他看出来了，不是。他虽是随随便便一瞥，却明明白白记得原先那辆是 4 号；眼前这辆挂着一块一模一样的铭牌，上面写的却是“The Landes Pit-Prop Syndicate, No. 3”（朗德坑木辛迪加，第 3 号）。
+两人不紧不慢地穿过空地，朝锯木厂走去。棚屋背面有一排门，其中一扇门前，车头对着门洞，停着那辆卡车。引擎还转着，司机却不见了，显然是进了屋。两人走近时，梅里曼的目光又一次漫不经意地掠过那辆车。随即他隐隐吃了一惊，就像碰到什么意外而无足轻重的小事时那样。他原以为，停在厂门口的这辆，就是桥上从他身边驶过、又被他追下小路的那辆卡车，可现在他看出来了，不是。他虽是随随便便一瞥，却明明白白记得原先那辆是 4 号；眼前这辆挂着一块一模一样的铭牌，上面写的却是“朗德坑木辛迪加，第 3 号”（The Landes Pit-Prop Syndicate, No. 3）。
 这事本无关紧要，梅里曼却有点儿纳闷，便凑近细看那辆车。这一看，他的诧异有增无减，那点微末的好奇变成了满腹疑云。卡车还是同一辆。至少，车顶上那件铸件还在，跟他先前见到的一模一样。两辆相似的卡车，载着两件一模一样的铸件，用同样的方式摆放，又赶在同一天、同一个地方——这简直不可思议。然而，说不定也真有其事。
 可他再一看，注意到一个细节，事情顿时有了定论。铸件用几根粗陋的短木抵着固定，其中一根裂了口，一片形状古怪的木刺半截插进了螺栓孔里。他这才回想起来——这事早从他记忆里溜走了——卡车在桥上从他身边经过时，他就注意到那片模样怪异的木刺。由此可见，这毫无疑问、千真万确是同一辆车。
 他不由自主地站住，盯着那块号码牌出神，怀疑自己会不会记错了桥上看见的那块。他想不会。实际上，他确信无疑。他还记得那个 4 字的模样，中间的空当小得出奇。这一点也同样毋庸置疑。他一动不动地站了几秒钟，苦苦琢磨这道难题，正待开口提起，姑娘却急忙抢了话头。
@@ -181,10 +185,11 @@ The newcomer honored Merriman with a rapid though searching and suspicious glanc
 “Henri, here, will send a man with a two-liter can to where you have left your machine,” he said, then continued with a suave smile:
 
 ===Chinese===
+
 “说得对，亲爱的。”他转向梅里曼，改用法语：“很乐意给您供油，先生。您要多少？”
 “太感谢了，先生，”梅里曼用英语答道，“我是英国人。您真是太好了，给您添这么多麻烦，实在过意不去。一升油就够我撑到波尔多了，要不稍微多给一点儿，以防万一。”
 “我给您两升。一点儿也不麻烦。”他转过身，用法语急促地对司机说了几句。
-“*Oui, monsieur*（是，先生。）”那人应道，随即走到上司跟前，低声说了句什么。后者微微一怔，一时间面露忧色，但立刻回过神来，朝梅里曼走近。
+“是，先生（*Oui, monsieur*），”那人应道，随即走到上司跟前，低声说了句什么。后者微微一怔，一时间面露忧色，但立刻回过神来，朝梅里曼走近。
 “这位亨利（Henri）会派个人拎着两升装的油罐，送到您留车的地方去。”他说，随即又带着一副圆滑的笑容接着道：
 
 ===Original===
@@ -211,9 +216,10 @@ Merriman shook his head.
 He shook hands, declined Merriman’s request to be allowed to pay for the petrol and, cutting short the other’s thanks with a wave of his arm, turned back to the shed.
 
 ===Chinese===
+
 “看见了，科——”梅里曼顿了一顿，望了望那位姑娘，“——科伯恩小姐已经把你们干的这桩事讲给我听了。依我看，这主意妙极了。”
 “是啊，我看这桩买卖会相当赚钱。您不打算久留吧？”
-“在波尔多待两天，先生，然后就动身东去阿维尼翁（Avignon）。”
+“在波尔多待两天，先生，然后就动身东去阿维尼翁。”
 “说真的，我倒有点儿羡慕您。成天守着这些树干和锯子的噪音，人是会腻的。啊，您的汽油来了。”一名工人提着一只红色的壳牌（Shell）油罐走了过来。“那么，梅里曼先生，祝您旅途愉快。恕我不再远送，我手头真还有一摊子事呢。”他微笑着转向女儿。“玛德琳（Madeleine），你送梅里曼先生到大路上，好不好？”
 他握了握手，谢绝了梅里曼要付汽油钱的请求，又一抬手截住对方的道谢，转身回棚屋去了。
 
@@ -253,7 +259,8 @@ The evening was calm, and the sounds from the street below seemed to float up la
 The talk had turned on foreign travel, and more than one member had related experiences which he had undergone while abroad. Merriman was tired and had been rather silent, but it was suddenly borne in on him that it was his duty, as one of the hosts of the evening, to contribute somewhat more fully towards the conversation. He determined to relate his little adventure at the sawmill of the Pit-Prop Syndicate. He therefore lit a fresh cigar, and began to speak.
 
 ===Chinese===
-六月将尽的一个晴朗夜晚，十点钟左右——上一章所述之事过去约莫六个星期了——梅里曼（Merriman）正和几位年轻人围坐在罗弗俱乐部（Rovers’ Club）吸烟室敞开的窗前，这家俱乐部就开在克兰伯恩街（Cranbourne Street）。他们刚一同用过晚餐，正趁着一档闲空懒懒散散地聊着，过后便要各奔前程：有的赶火车去郊区，有的回城里的寓所，还有的要去寻些更热闹的消遣，好给这个晚上收个尾。罗弗俱乐部设在希波德罗姆剧院（the Hippodrome）附近一幢大楼的四层。会员主要是商界和专业界人士，不过也夹杂着几位下院议员、政界秘书和低级官员——地段虽算不得理想，但会费低廉、菜肴精美，倒也把他们吸引来了。
+
+六月将尽的一个晴朗夜晚，十点钟左右——上一章所述之事过去约莫六个星期了——梅里曼正和几位年轻人围坐在罗弗俱乐部（Rovers’ Club）吸烟室敞开的窗前，这家俱乐部就开在克兰伯恩街（Cranbourne Street）。他们刚一同用过晚餐，正趁着一档闲空懒懒散散地聊着，过后便要各奔前程：有的赶火车去郊区，有的回城里的寓所，还有的要去寻些更热闹的消遣，好给这个晚上收个尾。罗弗俱乐部设在希波德罗姆剧院（the Hippodrome）附近一幢大楼的四层。会员主要是商界和专业界人士，不过也夹杂着几位下院议员、政界秘书和低级官员——地段虽算不得理想，但会费低廉、菜肴精美，倒也把他们吸引来了。
 夜色宁静。楼下街上的声息，懒洋洋地飘进敞开窗前这一小圈人的耳中，恰如他们的烟斗和雪茄吐出的青烟，懒洋洋地飘向头顶的天花板。车辆往来低沉的嗡嗡声，为谈话添了一段悦耳的伴奏，就像轻轻踏住的弱音踏板，为缥缈的风琴乐声铺底托衬。除了凸窗里这六个年轻人，这间屋子再无旁人，只有一名侍者——他刚端上新添的酒水，这会儿正在邻桌上收拾空杯。
 话题转到了异邦游历上，已有不止一位会员讲起自己旅居国外的经历。梅里曼乏了，一直不大作声，可他忽然意识到：自己身为今晚做东者之一，总该多给谈话添些内容才是。他决定讲一讲自己在坑木辛迪加（the Pit-Prop Syndicate）锯木厂的那段小小奇遇。于是他点上一支新雪茄，开了口。
 
@@ -263,7 +270,8 @@ The talk had turned on foreign travel, and more than one member had related expe
 Jelfs was a stockbroker and the professional wit of the party. He was a good soul, but boring. Merriman took no notice of the interruption.
 
 ===Chinese===
-“诸位老兄，有谁熟悉波尔多（Bordeaux）以南那一带？”他问。见无人应声，他便接着说：“我略知一二，因为每年巡回走访葡萄酒出口商，都要打那儿过。今年，在离波尔多约莫半小时车程的地方，出了件挺蹊跷的事。诸位明白，纯粹是桩小事，无关紧要，可它让我犯了琢磨。兴许哪位能给我点拨一二？”
+
+“诸位老兄，有谁熟悉波尔多以南那一带？”他问。见无人应声，他便接着说：“我略知一二，因为每年巡回走访葡萄酒出口商，都要打那儿过。今年，在离波尔多约莫半小时车程的地方，出了件挺蹊跷的事。诸位明白，纯粹是桩小事，无关紧要，可它让我犯了琢磨。兴许哪位能给我点拨一二？”
 “请讲吧，亲爱的先生，说说您那段无关紧要的小故事。”坐在圈子一头的杰尔弗斯（Jelfs）怂恿道，“我们定当给予它理应享有的郑重考量。”
 杰尔弗斯是个证券经纪人，也是这一伙里的职业才子。人是好人，就是无趣。梅里曼没理会这番打岔。
 
@@ -618,10 +626,11 @@ And then there would be Hilliard. Merriman had always enjoyed his company, and h
 However, Hilliard insisted on going to the mill, and he, Merriman, could then pay that call on the Coburns. It would not be polite to be in the neighbourhood and not do so. And it would be impossible to call without asking Miss Coburn to come on the river. As the train rumbled on through the rapidly darkening country Merriman began once again to picture the details of that excursion. No doubt they could have tea on board.﻿ ﻿… He mustn’t forget to buy some decent cakes in Bordeaux.﻿ ﻿… Perhaps she would help him to get it ready while Hilliard steered and pottered over his old engines.﻿ ﻿… He could just imagine her bending over a tea tray, her graceful figure, the little brown tendrils of her hair at the edge of her tam-o’-shanter, her brown eyes flashing up to meet his own.﻿ ﻿…
 
 ===Chinese===
-晚上九点，开往欧洲大陆的船车联运列车驶出查令十字车站（Charing Cross），其时暮色已经四合，西摩·梅里曼（Seymour Merriman）坐在头等车厢的一角。白日里天朗气清、阳光灿烂，看来一段好天气还大有指望。此刻列车隆隆驶过车站尽头的大桥，天空与河流展现出一片绚丽的图景：绯红、粉红与金黄，渐渐晕染，由紫罗兰色、灰色，直到近乎墨黑。透过桥梁钢架的格构，北岸一座座高大的楼宇衬着远处的天光短暂地显出身影，一团团黑沉沉、楼顶锯齿般参差的庞然巨影；随后河过桥尽，近处的屋宇遮断了视野，列车一头扎进南伦敦迷宫般杂芜无际的市井。
+
+晚上九点，开往欧洲大陆的船车联运列车驶出查令十字车站，其时暮色已经四合，西摩·梅里曼坐在头等车厢的一角。白日里天朗气清、阳光灿烂，看来一段好天气还大有指望。此刻列车隆隆驶过车站尽头的大桥，天空与河流展现出一片绚丽的图景：绯红、粉红与金黄，渐渐晕染，由紫罗兰色、灰色，直到近乎墨黑。透过桥梁钢架的格构，北岸一座座高大的楼宇衬着远处的天光短暂地显出身影，一团团黑沉沉、楼顶锯齿般参差的庞然巨影；随后河过桥尽，近处的屋宇遮断了视野，列车一头扎进南伦敦迷宫般杂芜无际的市井。
 这趟旅行最初被提出来时，梅里曼心里那一点小小的、愉快的兴奋，并没有随着念头的新鲜劲儿褪去而消减。打从上学当孩子的时候起，他还从来不曾这样热切地盼望过一个假期。单说乘机动艇出游，便是一桩全新的体验。他从来没有做过任何形式的巡游。最接近的一回，是在诺福克湖区（Norfolk Broads）玩了两天帆船，可他只觉得那玩意儿单调乏味，能结束时倒松了口气。但这一趟，他料想必是另一番光景。他喜欢在国外四处溜达，不是钻在世界大都会的大旅馆里——那种旅馆说到底全世界都如出一辙——而是到能接触地道异国生活的地方去。再说，要领略一个国家，还有什么比乘着机动艇慢慢巡行它的水路更好的法子？梅里曼对前景心满意足。
-再说，还有希利亚德（Hilliard）作伴。梅里曼向来喜欢和他相处，觉得此人是旅途上再理想不过的伙伴。诚然，希利亚德对卡车那桩事犯起了偏执劲儿。梅里曼对此事有那么点兴趣，可若叫他自己，做梦也想不到要回那家锯木厂去查个究竟。但希利亚德似乎兴致极高。他这副态度，无疑有一部分可以归到他天生爱解谜断案上头。也许，他还半信半疑地当真觉着自己那套走私的怪想有些门道，或者至少觉得，万一那*当真*是实情，他就有机会露上一手，干成一桩能让他扬名立万的大事。一个人的本行把心思浸染到何等地步！梅里曼想。眼前这位希利亚德，就因为身在海关（the Customs），念头便全往海关的行当上跑，一碰到弄不明白的事，张口就往走私上头猜。他若当过兵，就会猜是偷运军火；若是个政客，就会猜是往国内夹带无政府主义书刊的门道。唉，他是没见过玛德琳·科伯恩（Madeleine Coburn）！等他见了她，这么荒唐的念头很快就会丢开。说她会掺和这种事，这念头荒唐得连叫人生气都不配。
-话说回来，希利亚德坚持要去锯木厂，那么他梅里曼便可以趁便到科伯恩家拜望。到了那一带而不登门，未免失礼；而登了门，断无不请科伯恩小姐（Miss Coburn）同游河上之理。列车隆隆驶过渐渐暗下去的乡野，梅里曼又开始在心里描画那趟出游的种种细节。到时候自然可以在船上用茶。……他可别忘了在波尔多（Bordeaux）买些像样的点心。……也许她会帮他张罗，而希利亚德在旁边掌舵、摆弄他那些老引擎。……他简直能想见她俯身在茶盘前的模样：窈窕的身段，塔姆帽帽檐边一绺绺褐色的小鬈发，那双褐色的眼睛倏地抬起，与他的目光相遇。……
+再说，还有希利亚德作伴。梅里曼向来喜欢和他相处，觉得此人是旅途上再理想不过的伙伴。诚然，希利亚德对卡车那桩事犯起了偏执劲儿。梅里曼对此事有那么点兴趣，可若叫他自己，做梦也想不到要回那家锯木厂去查个究竟。但希利亚德似乎兴致极高。他这副态度，无疑有一部分可以归到他天生爱解谜断案上头。也许，他还半信半疑地当真觉着自己那套走私的怪想有些门道，或者至少觉得，万一那*当真*是实情，他就有机会露上一手，干成一桩能让他扬名立万的大事。一个人的本行把心思浸染到何等地步！梅里曼想。眼前这位希利亚德，就因为身在海关，念头便全往海关的行当上跑，一碰到弄不明白的事，张口就往走私上头猜。他若当过兵，就会猜是偷运军火；若是个政客，就会猜是往国内夹带无政府主义书刊的门道。唉，他是没见过玛德琳·科伯恩！等他见了她，这么荒唐的念头很快就会丢开。说她会掺和这种事，这念头荒唐得连叫人生气都不配。
+话说回来，希利亚德坚持要去锯木厂，那么他梅里曼便可以趁便到科伯恩家拜望。到了那一带而不登门，未免失礼；而登了门，断无不请科伯恩小姐同游河上之理。列车隆隆驶过渐渐暗下去的乡野，梅里曼又开始在心里描画那趟出游的种种细节。到时候自然可以在船上用茶。……他可别忘了在波尔多买些像样的点心。……也许她会帮他张罗，而希利亚德在旁边掌舵、摆弄他那些老引擎。……他简直能想见她俯身在茶盘前的模样：窈窕的身段，塔姆帽帽檐边一绺绺褐色的小鬈发，那双褐色的眼睛倏地抬起，与他的目光相遇。……
 
 ===Original===
 Dover came unexpectedly soon and Merriman had to postpone the further consideration of his plans until he had gone on board the boat and settled down in a corner of the smoker room. There, however, he fell asleep, not awaking until roused by the bustle of the arrival in Calais.
@@ -724,8 +733,9 @@ Hilliard paused, while Merriman congratulated him on his journey.
 “I know you did, but wait a minute. I got back to the forest again in the shelter of the mill building, and I walked around through the trees and chose a place for what I wanted to do next morning. I had decided to spend the day watching the lorries going to and from the works, and I naturally wished to remain unobserved myself. The wood, as you know, is very open. The trees are thick, but there is very little undergrowth, and it’s nearly impossible to get decent cover. But at last I found a little hollow with a mound between it and the lane and road﻿—just a mere irregularity in the surface like what a Tommy would make when he began to dig himself in. I thought I could lie there unobserved, and see what went on with my glass. I have a very good prism monocular﻿—twenty-five diameter magnification, with a splendid definition. From my hollow I could just see through the trees vehicles passing along the main road, but I had a fairly good view of the lane for at least half its length. The view, of course, was broken by the stems, but still I should be able to tell if any games were tried on. I made some innocent looking markings so as to find the place again, and then went back to the river and so to the bridge and my taxi.”
 
 ===Chinese===
+
 希利亚德顿了顿，梅里曼对他这趟航程称贺了一番。
-“是啊，我们运气不算坏。”他又说了下去，“可这其实并不是我要跟你讲的事。我随身带了钓竿钓具，星期天我雇了辆汽车，沿巴约讷（Bayonne）公路开出城，一直来到你说的那座横跨小河的桥——原来那条河就叫莱斯克河（the Lesque）。我吩咐司机六点回来接我，自己沿着河往下走，做了一番踏勘。厂里歇工，我借着厂房挡住经理住宅的视线，凑到近前，痛痛快快四下里看了一遍，没让人察觉——至少我想是没让人察觉。唔，我得说，那整套营生看上去是真格的。那些截好的树段毫无疑问就是坑木，我愣是找不出一丁点儿可疑的地方来。”
+“是啊，我们运气不算坏。”他又说了下去，“可这其实并不是我要跟你讲的事。我随身带了钓竿钓具，星期天我雇了辆汽车，沿巴约讷公路开出城，一直来到你说的那座横跨小河的桥——原来那条河就叫莱斯克河（the Lesque）。我吩咐司机六点回来接我，自己沿着河往下走，做了一番踏勘。厂里歇工，我借着厂房挡住经理住宅的视线，凑到近前，痛痛快快四下里看了一遍，没让人察觉——至少我想是没让人察觉。唔，我得说，那整套营生看上去是真格的。那些截好的树段毫无疑问就是坑木，我愣是找不出一丁点儿可疑的地方来。”
 “我早说过，这里头不可能真有什么毛病。”梅里曼插嘴道。
 “我知道你说过，可你先容我讲完。我借着厂房的遮蔽退回林子里，在树木间绕行，为第二天早晨要干的事选好了一处地方。我已打定主意，要用一整天的工夫盯住进出厂子的卡车，自然也希望自己别暴露。那片林子你也知道，非常透空。树长得很密，可林下灌木极少，想找个像样的藏身处几乎不可能。但最后我终于找到一小片洼地，它与那条小道和公路之间隔着一道土脊——不过是地面上一点小小的不平，就像英国大兵刚动手挖散兵坑时堆起的那点土。我想，我趴在那儿不至于被发现，还能用望远镜观察动静。我有一具上好的棱镜单筒望远镜——二十五倍放大，成像极为清晰。从我的洼地里，透过树身正好能望见公路上过往的车辆，而对那条小道，至少半段路视野相当不错。视线固然时时被树干截断，可若是有人耍什么花招，我应当看得出来。我做了几处不起眼的记号，好回头再找到这地方，然后回到河边，一路走回桥头，上了我的汽车。”
 
@@ -824,8 +834,9 @@ Hilliard nodded swiftly.
 “I think it is.” Hilliard spoke very quietly. “I think it’s your business and mine﻿—the business of any decent man. There’s a chance that Miss Coburn may be in danger. We should make sure.”
 
 ===Chinese===
+
 “我说不上自己有多想。”
-“咱们俩都想，”希利亚德斩钉截铁地重申，“而且咱们俩都有正当的理由。你听着。先说我的。我在海关总署（Customs Department）做事，调查可疑的进口买卖，本就是我的分内之事。我设法查清有没有走私在进行，难道不算名正言顺？当然名正言顺。再说，梅里曼，我也不能装不知道：这样的案子若由我揭发出来，我这个人就算功成名就了。可你记住，咱们不是存心跟这些人过不去，只是要弄清楚他们是不是在坑害咱们。这道理站得住吧？”
+“咱们俩都想，”希利亚德斩钉截铁地重申，“而且咱们俩都有正当的理由。你听着。先说我的。我在海关总署做事，调查可疑的进口买卖，本就是我的分内之事。我设法查清有没有走私在进行，难道不算名正言顺？当然名正言顺。再说，梅里曼，我也不能装不知道：这样的案子若由我揭发出来，我这个人就算功成名就了。可你记住，咱们不是存心跟这些人过不去，只是要弄清楚他们是不是在坑害咱们。这道理站得住吧？”
 “这么说对你或许成立，可我看不出这事跟我有什么相干。”
 “我看有相干。”希利亚德说得很轻，“我认为这是你的事，也是我的事——是任何一个正派人的事。科伯恩小姐有可能身处险境。咱们应当弄个明白。”
 
@@ -996,9 +1007,10 @@ They crawled away from their point of vantage into the wood, and retracing their
 The front of the wharf, they had seen from the boat, was roughly though strongly made. At the actual edge, there was a row of almost vertical piles, pine trees driven unsquared. Behind these was a second row, inclined inwards. The feet of both rows seemed to be pretty much in the same line, but the tops of the raking row were about six feet behind the others, the arrangement, seen from the side, being like a V of which one leg is vertical. These tops were connected by beams, supporting a timber floor. Behind the raking piles rough tree stems had been laid on the top of each other horizontally to hold back the earth filled behind them. The front was about a hundred feet long, and was set some thirty feet out in the river.
 Parallel to the front and about fifty feet behind it was the wall of the shed. It was pierced by four doors, all of which were closed, but out of each of which ran a line of narrow gauge railway. These lines were continued to the front of the wharf and there connected up by turntables to a cross line, evidently with the idea that a continuous service of loaded trucks could be sent out of one door, discharged, and returned as empties through another. Stacks of pit-props stood ready for loading between the lines.
 ===Chinese===
+
 两人从有利的位置爬下来，退进树林，循原路回到小艇跟前，把它拼装起来，抬到河边。然后划桨逆流而上，到了码头尽头，那儿有一段木台阶直下到水里。他们把系船索拴牢在木架上，上了岸。
 从船上他们已经看出，码头正面造得粗糙却坚固。贴着最外沿，是一排近乎垂直的桩，是未加修整、直接打下去的松木。桩后是第二排，向内倾斜。两排桩的桩脚差不多落在同一条线上，但斜桩的桩顶比直桩的约靠后六英尺，从侧面看，这结构就像一个一条边竖直的 V 字。桩顶之间由横梁连接，托着一层木铺面。斜桩背后横七竖八地水平垒着粗糙的原木，挡住后面回填的泥土。码头正面约有百英尺长，向河中伸出约三十英尺。
-与码头正面平行、相距约五十英尺，是棚屋的山墙。墙上开着四扇门，全都关着，但每扇门里都引出一条窄轨铁路。这些线路一直延到码头前沿，在那里由转车台接上一条横线，用意显然是让装满的斗车能够源源不断地从一扇门推出，卸空之后再从另一扇门空车返回。线路之间堆着一垛垛待装的坑木。
+与码头正面平行、相距约五十英尺，是棚屋的外墙。墙上开着四扇门，全都关着，但每扇门里都引出一条窄轨铁路。这些线路一直延到码头前沿，在那里由转车台接上一条横线，用意显然是让装满的斗车能够源源不断地从一扇门推出，卸空之后再从另一扇门空车返回。线路之间堆着一垛垛待装的坑木。
 
 ===Original===
 “Seems a sound arrangement,” Hilliard commented as they made their inspection.
@@ -1100,8 +1112,9 @@ Mr. Coburn agreed, continuing courteously:
 Hilliard, suspicious and critically observant, wondered if he had not interrupted a second rapid look between father and daughter. He could not be sure, but at all events the girl hastened to second her father’s invitation.
 “I hope you will wait for dinner,” she said. “As he says, we see so few people, and particularly so few English, that it would be doing us a kindness. I’m afraid that’s not very complimentary”﻿—she laughed brightly﻿—“but it’s at least true.”
 ===Chinese===
+
 “无论如何，你们的游历把你们带到我们这一带，我很高兴。我们这儿难得见到客人，偶尔能同家里人以外的人说说自己的母语，是件愉快的事。要是两位不嫌弃便饭，我相信我们父女都会很高兴”——他看了看女儿——“请你们留下来，现在就同我们一起吃顿晚饭。明天你们可以去林子里走走，那森林虽然单调，确实值得一看；要是二位有半分兴趣，我很乐意带你们看看我们那座小厂。不过我先提醒你们，这营生既是我眼下的生意，也是我的癖好，我总容易以为别人对它也同我一样兴致勃勃。你们可千万别让我把你们讲烦了。”
-满腹狐疑、冷眼旁观的希利亚德，捉摸着自己是不是又撞见了父女俩间又一次迅速交换的眼色。他不敢肯定，但不管怎样，姑娘赶忙附和了父亲的邀请。
+满腹狐疑、冷眼旁观的希利亚德，琢磨着自己是不是又撞见了父女俩迅速交换的第二个眼色。他不敢肯定，但不管怎样，姑娘赶忙附和了父亲的邀请。
 “我希望你们留下来吃晚饭，”她说，“正如他说的，我们见到的人太少，尤其少见英国人，你们肯留下来就是帮了我们的忙。这话恐怕不大中听”——她朗声笑了——“但至少是实话。”
 
 ===Original===
@@ -1175,12 +1188,13 @@ Accordingly, when they were smoking their after-breakfast pipes, he broached the
 “If I thought there was anything wrong you know I’d help you,” Merriman returned, somewhat mollified by the other’s attitude. “But I don’t. It is quite absurd to suggest the Coburns are engaged in anything illegal, and if you grant that your whole case falls to the ground.”
 Hilliard saw that for the moment at all events he could get no more. He therefore dropped the subject and they conversed on other topics until it was time to go ashore.
 ===Chinese===
+
 想到这里为止还算顺当，可还有第二个、也更难对付的难题：梅里曼肯不肯同意这个计划，肯不肯出手帮忙？希利亚德心里没底。他的朋友分明已经爱上了这位玛德琳·科伯恩，这是个始料未及的不幸变数。当然，他还可以打“姑娘处境危险、需要人帮”这张牌，可这张牌他已经出过一回，收效令人丧气。不过，除了竭力把梅里曼劝转来，他也想不出别的路数。
 于是，趁早饭后两人抽着烟斗的当口，他把这件事提了出来。可是不出他所料，朋友根本不听这一套。
 “我告诉你，这种事我决不干，”他气冲冲地说，“咱们两个外人闯到这儿，探头探脑地管人家的闲事，人家却报以善意和殷勤，还请咱们参加家庭聚会。天哪，希利亚德，我简直不能相信这话果真是你说的！你总不会是真的相信科伯恩一家在走私白兰地吧？”
 “当然不信，你这个火爆性子，”希利亚德好脾气地答道，“可我确实相信——你也非信不可——这里头有些蹊跷。咱们得弄确实了，它背后并没有什么凶险的勾当。老兄，这个忙你总肯帮的吧？”
 “我要是当真觉得出了岔子，你知道我准会帮你，”梅里曼答道，对方的态度让他消了些气，“可我不这么看。硬说科伯恩一家在干违法的营生，实在荒唐；只要你承认这一点，你那套立论就整个塌台了。”
-希利亚德看得出，至少眼下的再多说也无益，便撂开了这个话头，两人扯起别的，直到该上岸的时候。
+希利亚德看得出，至少眼下再多说也无益，便撂开了这个话头，两人扯起别的，直到该上岸的时候。
 
 ===Original===
 Lunch with their new acquaintances passed pleasantly, and after it the two friends went with Mr. Coburn to see over the works. Hilliard thought it better to explain that they had seen something of them on the previous day, but notwithstanding this assurance Mr. Coburn insisted on their going over the whole place again. He showed them everything in detail, and when the inspection was complete both men felt more than ever convinced that the business was genuine, and that nothing was being carried on other than the ostensible trade. Mr. Coburn, also, gave them his views on the enterprise, and these seemed so eminently reasonable and natural that Hilliard’s suspicions once more became dulled, and he began to wonder if their host’s peculiar manner could not have been due to some cause other than that he had imagined.
@@ -1204,11 +1218,12 @@ They went upstream on the flood tide for some twenty miles, until the forest thi
 As they swung round the bend in sight of the wharf Mr. Coburn made an exclamation.
 “Hallo!” he cried. “There’s the *Girondin*. She has made a good run. We weren’t expecting her for another three or four hours.”
 ===Chinese===
+
 过了一阵，科伯恩小姐来了；福特车开了出来，一行人便动身出游。他们去看了林子里一处树木比锯木厂附近高大得多的地方，度过了一个愉快而无事的下午。晚上照旧是在科伯恩家过的。
 第二天，两位朋友请主人们同乘小艇溯河而上。希利亚德很有手腕地领着经理逐一赏鉴艇上装配的种种“小玩意儿”，梅里曼同科伯恩小姐一起烧茶的梦想也成了现实。这位性情温婉、生着棕色眼睛的姑娘，他见得越多，心里越发倾慕，也越发痛感，没有她的人生正变成一幅可怕的前景，可怕得他不忍细想。
 他们乘涨潮逆流而上走了约莫二十英里，直到森林渐渐稀疏，现出一片片葡萄园。他们在那儿上了岸，直到暮色初临时分才回到林间空地。
 小艇转过河湾、码头在望时，科伯恩先生忽然叫出声来。
-“嘿！”他喊道，“*吉伦丁号*（Girondin）来了。她这一趟跑得真快。我们原来还当她要再过三四个钟头才到呢。”
+“嘿！”他喊道，“*吉伦丁号*来了。她这一趟跑得真快。我们原来还当她要再过三四个钟头才到呢。”
 
 ===Original===
 At the wharf lay a vessel of about 300 tons burden, with bluff, rounded bows sitting high up out of the water, a long, straight waist, and a bridge and cluster of deckhouses at the stern.
@@ -1263,8 +1278,9 @@ He pulled on with swift, silent strokes, and presently the dark mass of the *Gir
 Hilliard’s intention had been to land on the wharf and, crouching behind the props, await events. But now he doubted if he could reach his hiding place without coming within the radius of the lamp and so exposing himself to the view of anyone who might be on the watch on board. He recollected that the port or river side of the ship was in darkness, and he thought it might therefore be better if he could get directly aboard there from the boat.
 Having removed his shoes he rowed gently round the stern and examined the side for a possible way up. The ship being light forward was heavily down in the stern, and he found the lower deck was not more than six or seven feet above water level. It occurred to him that if he could get hold of the mooring rope pawls he might be able to climb aboard. But this after a number of trials he found impossible, as in the absence of someone at the oars to steady the boat, the latter always drifted away from the hull before he could grasp what he wanted.
 ===Chinese===
+
 他迅捷无声地划着桨，不多时，*吉伦丁号*黑黢黢的船影赫然在望。船比码头长，前后各有几英尺探出码头之外。希利亚德把船往岸边拐，想从船壳和河岸之间穿过去，摸到下码头的小台阶。可他绕过船尾时，看见船的右舷亮着灯，便停了桨，一动不动地坐着，悄悄按住水，任船往下游的暗影里漂回去。码头高过他的头顶，探出码头边缘能望见的，只有一垛垛坑木的顶。这些坑木，连同船尾舰桥的一角和那道跳板，都被——他猜想——某座甲板室侧壁上的一盏灯照着。四下里一片沉寂，整个地方像是空无一人。
-希利亚德原先的打算，是登上码头，蜷在坑木后面静候事态。可如今他犯疑了：要摸到那个藏身之处，只怕免不了走进那盏灯的光照范围，从而暴露在船上守望之人的眼里。他记起船的左舷——朝河的一面——黑着，心想与其如此，倒不如索性从船上那一侧直接登船。
+希利亚德原先的打算，是登上码头，蜷在坑木后面静候事态。可如今他犯疑了：要摸到那个藏身之处，只怕免不了走进那盏灯的光照范围，从而暴露在船上守望之人的眼里。他记起船的左舷——朝河的一面——黑着，心想与其如此，倒不如索性从小艇上直接从那一侧登船。
 他脱下鞋，轻轻绕过船尾，察看那一侧有没有可以上船的去处。船头空着，船尾便深深下沉，他发现下层甲板离水面不过六七英尺。他想到，倘若能抓着系缆桩，也许就能攀上船去。可是试了若干回都没成功：没有人替他把着桨稳住小艇，不等他抓住要抓的东西，艇总要先漂离船壳。
 
 ===Original===
@@ -1309,9 +1325,10 @@ They passed round the deckhouse and Hilliard could not hear the reply. When they
 “But we’re getting all we can out of the old hooker as it is,” Bulla objected. “I don’t see how she could do another trip.”
 “Archer suggests a second boat.”
 ===Chinese===
+
 “我看没什么特别的。多半是出门度什么假罢了。”
 两人绕到甲板室那一头去了，回答的话希利亚德没有听见。再绕回来时，开口的是比米什船长。
-“——认为这样差不多能把利润翻上一番，”希利亚德听见他说，“他提议在对岸再设一处货栈，比如斯旺西（Swansea）。有南威尔士（South Wales）煤田摆在那里，这一着看上去就名正言顺了。”
+“——认为这样差不多能把利润翻上一番，”希利亚德听见他说，“他提议在对岸再设一处货栈，比如斯旺西（Swansea）。有南威尔士煤田（South Wales coalfields）摆在那里，这一着看上去就名正言顺了。”
 “可咱们这条老船，眼下的油水已经榨到头了，”布拉反对道，“我看她哪还挤得出一趟来。”
 “阿彻（Archer）提议再添一条船。”
 
@@ -1341,8 +1358,9 @@ Three of the four seats the room contained were now occupied. The captain, engin
 “But you don’t think they smell a rat?”
 “I don’t think so,” he said slowly, “but I’m not at all sure. Merriman, we believe, noticed the number plate that day. I told you, you remember. Henri is sure that he did, and Madeleine thinks so too. It’s just a little queer his coming back. But I’ll swear they’ve seen nothing suspicious this time.”
 ===Chinese===
+
 “他们的底细，你打听到什么了吗？”他问科伯恩先生。
-“也只是从他们自己的言谈里零零碎碎听来的，”经理答道，“我写了信给莫顿（Morton），托他去打听这两个人，不过回信自然还没那么快。照他们自己的说法，其中一个叫西摩·梅里曼，是格雷斯丘奇街爱德华兹—梅里曼酒商行的初级合伙人，就是那个黑皮肤、方脸盘的——从前来过的那一个。另一个叫希利亚德，是个聪明人，在海关总署担任着不错的职位。这条机动艇他置了几年了，看样子从前的假期里也做过同一路的大陆江河之旅。只是梅里曼从前可曾同他结过伴，我就打听不出来了。”
+“也只是从他们自己的言谈里零零碎碎听来的，”经理答道，“我写了信给莫顿（Morton），托他去打听这两个人，不过回信自然还没那么快。照他们自己的说法，其中一个叫西摩·梅里曼，是格雷斯丘奇街爱德华兹—梅里曼酒商行的初级合伙人，就是那个深色头发、方脸盘的——从前来过的那一个。另一个叫希利亚德，是个聪明人，在海关总署担任着不错的职位。这条机动艇他置了几年了，看样子从前的假期里也做过同一路的大陆江河之旅。只是梅里曼从前可曾同他结过伴，我就打听不出来了。”
 “可你不觉得他们嗅出了味儿？”
 “我想还没有，”他慢吞吞地说，“可我全无把握。我们相信，梅里曼那一天注意到了号码牌。我告诉过你们的，记得吧。亨利拿准他看见了，玛德琳也这么想。他这回又回来，多少有点蹊跷。不过我可以起誓，这一回他们什么可疑的东西都没瞧见。”
 
@@ -1444,10 +1462,11 @@ He began by trying to marshal the facts he had already learned. In the first pla
 Next, it seemed likely that the syndicate consisted of at least six persons; Captain Beamish (probably from his personality the leader), Bulla, Coburn, Henri, and the two men to whom reference had been made, Archer, who had suggested forming the depot at Swansea, and Morton, who had been asked to make inquiries as to himself and Merriman. Madeleine Coburn’s name had also been mentioned, and Hilliard wondered whether she could be a member. Like his companion he could not believe that she would be willingly involved, but on the other hand Coburn had stated that she had reported her suspicion that Merriman had noticed the changed number plate. Hilliard could come to no conclusion about her, but it remained clear that there were certainly four members, and probably six or more.
 
 ===Chinese===
-希利亚德（Hilliard）仍然尽量不弄出声响，下到舱里睡下。梅里曼（Merriman）已经睡着，同伴这番悄无声息的举动并没有惊醒他。
+
+希利亚德仍然尽量不弄出声响，下到舱里睡下。梅里曼已经睡着，同伴这番悄无声息的举动并没有惊醒他。
 可希利亚德毫无睡意。他刚经历的那场冒险，还有他作出的发现，让他心潮难平。于是他索性打消睡觉的念头，转而专心思考起眼下的处境来。
 他先试着把已经掌握的事实归拢起来。头一条，也是最要紧的一条：他的怀疑确有根据——这个辛迪加确实在做着某种隐秘而蹊跷的营生。如此说来，他此前的一切作为不仅无可指摘，而且显然也不能就此撒手。要么继续调查下去，要么就把偷听来的内容报告上级。
-其次，这个辛迪加看来至少由六个人组成：比米什船长（Captain Beamish，论气派多半是头目）、布拉（Bulla）、科伯恩（Coburn）、亨利（Henri），另外还有被提到的那两个人——提议在斯旺西（Swansea）设立货栈的阿彻（Archer），以及受托打听他和梅里曼底细的莫顿（Morton）。玛德琳·科伯恩（Madeleine Coburn）的名字也被提到了，希利亚德拿不准她是不是其中一员。和同伴一样，他不相信她会心甘情愿地卷进去；可另一方面，科伯恩分明说过，正是她报告了自己的疑心，说梅里曼注意到了被换过的车牌。关于她，希利亚德得不出结论，但有一点依然清楚：成员肯定有四个，多半是六个，或者更多。
+其次，这个辛迪加看来至少由六个人组成：比米什船长（论气派多半是头目）、布拉、科伯恩、亨利，另外还有被提到的那两个人——提议在斯旺西设立货栈的阿彻，以及受托打听他和梅里曼底细的莫顿。玛德琳·科伯恩的名字也被提到了，希利亚德拿不准她是不是其中一员。和同伴一样，他不相信她会心甘情愿地卷进去；可另一方面，科伯恩分明说过，正是她报告了自己的疑心，说梅里曼注意到了被换过的车牌。关于她，希利亚德得不出结论，但有一点依然清楚：成员肯定有四个，多半是六个，或者更多。
 
 ===Original===
 But if so, it followed that the operations must be on a fairly large scale. Educated men did not take up a risky and presumably illegal enterprise unless the prize was worth having. It was unlikely that £1,000 a year would compensate any one of them for the risk. But that would mean a profit of from £4,000 to £6,000 a year. Hilliard realised that he was here on shaky ground, though the balance of probability was in his favor.
@@ -1468,9 +1487,10 @@ The third point he had thought of before. If brandy were to be smuggled, no bett
 The converse argument was equally inconclusive. What hypothesis other than that of brandy smuggling could meet the facts? Hilliard could not think of any, but he recognised that his failure did not prove that none existed.
 
 ===Chinese===
+
 可还有哪家公司比一个国家更大？又有什么比政府更容易受骗？而骗政府，还有比走私更省事的法子吗？希利亚德明白这仍旧只是推论，但这一层分量终究是有的。
 第二条考虑同样作数不了。就他迄今所知，卷入其中的那些人，无一不是干运输这一行的。那门表面上的买卖——掩护此事的幌子——也是运输业。倘若真在走私白兰地，恰恰就得布置下这样一套门面。事实上，要找出比坑木生意更合适的幌子，倒也难了。
-第三点他先前已经想过。若要走私白兰地，再没有比波尔多（Bordeaux）周边这一带更理想的地点了。白兰地是本地的特产大宗，要在这儿弄到货，说不定比任何别的地方都容易。
+第三点他先前已经想过。若要走私白兰地，再没有比波尔多周边这一带更理想的地点了。白兰地是本地的特产大宗，要在这儿弄到货，说不定比任何别的地方都容易。
 反面的论证同样作数不了。除了白兰地走私，还有什么假设能对上这些事实？希利亚德想不出，可他也明白，自己想不出，并不能证明这样的假设就不存在。
 
 ===Original===
@@ -1480,10 +1500,11 @@ As he pondered over the problem of how this was to be done he became more and mo
 He had suspected before that the Coburns’ hospitality was due to something other than friendliness, and now he was sure of it. No longer had he any doubt that the object was to get him out of the way, to create that very obstacle to investigation which it had created. And here again Miss Coburn had undoubtedly lent herself to the plot.
 
 ===Chinese===
+
 但另一方面，尽管有这许多考虑，他不得不承认：自己没有见过丝毫支持这个理论的迹象，也没有听到过哪句话是非得用这个理论才解释得通的。
 不过，无论他们的目标是什么，他确信辛迪加的成员都是些亡命之徒。他们显然陷得太深，为保住秘密，再犯新罪也不会迟疑。他若想把调查继续下去，就得做到不引起他们的疑心。
-怎样才能做到这一点？他越琢磨，越感到此事棘手。这样的调查，对训练有素的侦探来说尚且不易，对他这样半路出家的外行而言，几乎是全无可能。尤其掣肘的是，他和梅里曼眼下同科伯恩一家过从甚密。比方说，就在当天上午，人家已经安排好一次去波尔多附近古堡的游览。他怎能推辞不去？可若去了，又怎能盯住*吉伦丁号*（Girondin）装货？
-他先前就疑心，科伯恩一家的殷勤款待另有缘故，并非出于友好；如今他确信无疑了。人家的用意就是把他支开，制造出如今果然横在调查路上的那道障碍——这一点他再无怀疑。而这一手，科伯恩小姐（Miss Coburn）无疑也是出了力的。
+怎样才能做到这一点？他越琢磨，越感到此事棘手。这样的调查，对训练有素的侦探来说尚且不易，对他这样半路出家的外行而言，几乎是全无可能。尤其掣肘的是，他和梅里曼眼下同科伯恩一家过从甚密。比方说，就在当天上午，人家已经安排好一次去波尔多附近古堡的游览。他怎能推辞不去？可若去了，又怎能盯住*吉伦丁号*装货？
+他先前就疑心，科伯恩一家的殷勤款待另有缘故，并非出于友好；如今他确信无疑了。人家的用意就是把他支开，制造出如今果然横在调查路上的那道障碍——这一点他再无怀疑。而这一手，科伯恩小姐无疑也是出了力的。
 
 ===Original===
 He was not long in coming to the conclusion that the sooner he and Merriman took leave of the Coburns the better. Besides this question of handicap, he was afraid with so astute a man as Coburn he would sooner or later give himself away.
@@ -1504,10 +1525,11 @@ Hilliard assented carelessly, remarked that if they started the following mornin
 The *Girondin* was loading props as they set out in the Ford car, and the work was still in progress on their return in the late afternoon. Mr. Coburn had excused himself from joining the party on the ground of business, but Captain Beamish had taken his place, and had proved himself a surprisingly entertaining companion. At the old château they had a pleasant alfresco lunch, after which Captain Beamish took a number of photographs of the party with his pocket Kodak.
 
 ===Chinese===
+
 “我也一直在想，咱们是该走了。”他宣布道，这话说得并不合语法。“老是这样受人款待，自己却无以为报，这可说不过去。”
-希利亚德随口应着，顺带说了一句：若是明早动身，下个星期五之前就能赶到里维埃拉（Riviera），说完便撂开了手。直到两人走到科伯恩家门口，他才突然问：“对了，明天走的事，是你对他们说，还是我来说？”
+希利亚德随口应着，顺带说了一句：若是明早动身，下个星期五之前就能赶到里维埃拉，说完便撂开了手。直到两人走到科伯恩家门口，他才突然问：“对了，明天走的事，是你对他们说，还是我来说？”
 “我来说。”梅里曼道。这话正让他松了口气。
-他们乘福特（Ford）车出发时，*吉伦丁号*正在装坑木；到傍晚迟归时，活儿仍在进行。科伯恩先生（Mr. Coburn）借口有事，没有随行，比米什船长顶了缺，而且出人意料地是个有趣的游伴。在那座古堡里，众人吃了顿愉快的露天午餐；饭后，比米什船长还用袖珍柯达（Kodak）给一行人拍了好些合影。
+他们乘福特车出发时，*吉伦丁号*正在装坑木；到傍晚迟归时，活儿仍在进行。科伯恩先生借口有事，没有随行，比米什船长顶了缺，而且出人意料地是个有趣的游伴。在那座古堡里，众人吃了顿愉快的露天午餐；饭后，比米什船长还用袖珍柯达（Kodak）给一行人拍了好些合影。
 
 ===Original===
 Merriman’s announcement of his and Hilliard’s impending departure had been met with a chorus of regrets, but though these sounded hearty enough, Hilliard noticed that no definite invitation to stay longer was given.
@@ -1663,9 +1685,10 @@ Merriman agreed, and they continued discussing the matter in detail, at last dec
 About two that afternoon they swung round the Pointe de Grave into the estuary of the Gironde. The tide, which was then flowing, turned when they were some two-thirds of the way up, and it was well on to seven o’clock when they made fast to the same decaying wharf from which they had set out. Hilliard saw the owner, and arranged with him to let the launch lie at one of his moorings until she should be required. Then the friends went up town, got some dinner, wrote their letters, and took the night train for Paris. Next evening they were in London.
 
 ===Chinese===
+
 “这一层我也想到了，你说的每个字我都同意。”希利亚德热切地答道，“可问题在于，咱们自己也被当成了嫌疑对象。我相信，咱们一离开这地方就会有人盯着；而且我敢说，咱们想打听到任何东西，唯一的指望就是让他们相信咱们的诚意（bona fides）。”
 梅里曼同意了。两人又把这件事细细商量下去，最后决定采纳希利亚德的建议，从这桩神秘买卖的英国一端下手。
-下午两点来钟，他们绕过格拉夫角（Pointe de Grave），转进吉伦特河口（Gironde）。其时正在涨潮；行到约莫三分之二的路程，潮头转了向；等他们把船系上当初出发的那座破败码头，已将近七点。希利亚德寻着码头主人，同他说定，让小艇泊在他的一处系泊桩上，几时要几时来取。随后两位朋友进城吃了饭，写好信，搭上开往巴黎的夜车。第二天晚上，他们已在伦敦了。
+下午两点来钟，他们绕过格拉夫角，转进吉伦特河口。其时正在涨潮；行到约莫三分之二的路程，潮头转了向；等他们把船系上当初出发的那座破败码头，已将近七点。希利亚德寻着码头主人，同他说定，让小艇泊在他的一处系泊桩上，几时要几时来取。随后两位朋友进城吃了饭，写好信，搭上开往巴黎的夜车。第二天晚上，他们已在伦敦了。
 
 ===Original===
 “I say,” Hilliard remarked when later on that same evening they sat in his rooms discussing their plans, “I believe we can find out about the *Girondin* now. My neighbour on the next landing above is a shipping man. He might have a copy of *Lloyd’s Register*. I shall go and ask him.”
@@ -1735,8 +1758,9 @@ This program they would have carried out, but for an unforeseen event. While Hil
 They left King’s Cross by the 5:40 p.m. train, reaching their destination a little before eleven. There they took rooms at the George, a quiet hotel in Baker Street, close to the Paragon Station.
 
 ===Chinese===
+
 他们又商量了一个钟头，总算定下一套方案。第二天上午，希利亚德去自己的事务所见上司，请求延长假期，随后在所里盘桓，尽可能多找几位同事说话，告诉他们：自己曾被召回，如今又用不着了。他的上司不好接近，希利亚德确信这话不会传到上司耳朵里。傍晚，两人便动身去赫尔。
-这套方案本来是能照办的，不料横生一桩意外。希利亚德去事务所那天，梅里曼也趁机到自己的一行去看看，在那里得知：他的合伙人爱德华兹（Edwards）前一天早晨病倒了。看情形并没有什么大碍，爱德华兹指望三四天后就回来上班；可在他回来之前，梅里曼不能不到所里坐镇，他只得打电话把消息告诉希利亚德，心里老大不愿意。不过两人的假期一天也没泡汤。希利亚德碰上一桩意外的好运，正好把这段时间用来上班，把余下的假期推到梅里曼得空的时候再休。就这样，直到比原定晚了六天，两位朋友才打点行装，动身去赫尔。
+这套方案本来是能照办的，不料横生一桩意外。希利亚德去事务所那天，梅里曼也趁机到自己的商行去看看，在那里得知：他的合伙人爱德华兹（Edwards）前一天早晨病倒了。看情形并没有什么大碍，爱德华兹指望三四天后就回来上班；可在他回来之前，梅里曼不能不到所里坐镇，他只得打电话把消息告诉希利亚德，心里老大不愿意。不过两人的假期一天也没泡汤。希利亚德碰上一桩意外的好运，正好把这段时间用来上班，把余下的假期推到梅里曼得空的时候再休。就这样，直到比原定晚了六天，两位朋友才打点行装，动身去赫尔。
 他们从国王十字车站（King's Cross）搭下午 5:40 的火车出发，快到十一点时抵达目的地。他们在乔治旅馆（the George）开了房间——那是贝克街（Baker Street）上一家清静的旅馆，紧挨着帕拉贡车站（Paragon Station）。
 
 ## VII The Ferriby Depot / 七、费里比货栈
@@ -2136,8 +2160,9 @@ Some two hours later Merriman, who had kept awake and on guard only by the most 
 “Absolutely none. Not a single thing came out of that boat but props. I had a splendid view all the time. Except this, Hilliard”﻿—Merriman’s whisper became more intense﻿—“They suspect us and are trying to trace us.”
 “Let them try,” breathed Hilliard. “Here, take this in.”
 ===Chinese===
+
 约莫两个钟头后，梅里曼——全凭一股咬牙的狠劲才醒着守到此刻——听见桶上轻轻一叩，还有一声低低的“嘘”。桶盖缓缓掀开，他总算能直起身来，这份如释重负就别提了；希利亚德正猫着腰等在外面。
-“有什么消息？”后者用极轻的耳声问。
+“有什么消息？”后者用极轻的耳语问。
 “半点也没有。那条船上除了坑木，一件别的东西也没下来。我自始至终看得一清二楚。不过还有这一桩，希利亚德——”梅里曼的耳语愈发急切，“他们疑上咱们了，正在想法子追查。”
 “让他们查去，”希利亚德低低吐出一句。“来，把这个接进去。”
 
@@ -2155,9 +2180,10 @@ He took out the boat about eleven and duly reached the wharf. All was in darknes
 Hilliard was exhausted from the long strain, but with his friend’s help he succeeded in clambering out, having first examined the floor of the barrel to see that nothing had been overlooked, as well as plugging the two holes with corks. They regained the boat in silence, and it was not until they were some distance from the wharf that either spoke.
 “My goodness! Merriman,” Hilliard said at last, “but that was an awful experience! You left the air in that cursed barrel bad, and it got steadily worse until I thought I should have died or had to lift the lid and give the show away. It was just everything I could do to keep going till the ship left.”
 ===Chinese===
+
 十一点上下，他把船划出来，如期到了码头。四下一团漆黑，他摸到桶边，轻轻掀起桶盖。
 希利亚德被这番漫长的煎熬拖得筋疲力尽，但在朋友帮衬下还是爬了出来；出来之前，他先查看了桶底，确认没落下什么东西，又用软木塞把两个窥孔堵上。两人默默回到船上，直到离码头有了好一程水路，才有一人开口。
-“我的老天！梅里曼，”希利亚德终于说道，“那真是一场罪受！你走的时候，那只该死的桶里空气就够糟了，还一坏一坏地下去，到后来我想横竖是个死，不然就得掀开桶盖，把整台戏拆穿了。我拼尽了全身的劲，才算撑到船开走。”
+“我的老天！梅里曼，”希利亚德终于说道，“那真是受大罪了！你走的时候，那只该死的桶里空气就够糟了，还一坏一坏地下去，到后来我想横竖是个死，不然就得掀开桶盖，把整台戏拆穿了。我拼尽了全身的劲，才算撑到船开走。”
 
 ===Original===
 “But did you see anything?” Merriman demanded eagerly.
@@ -2577,7 +2603,8 @@ The next evening the two friends left Hull by a late train, and reaching Leatham
 “We’re certain enough of that,” Leatham went on, “and we’re certain of something else too. I arranged to drop down on the wharf when the discharging was about finished, and I had a chat with the captain; superior chap, that. I told him I was interested in his ship, for it was the largest I have ever seen up at my wharf, and that I had been thinking of getting one something the same built. I asked him if he would let me see over her, and he was most civil and took me over the entire boat. There was no part of her we didn’t examine, and I’m prepared to swear there were no props left on board. So we may take it that whatever else they’re up to, they’re not carrying brandy in faked pit-props. Nor, so far as I can see, in anything else either.”
 The three men smoked in silence for some time and then Hilliard spoke.
 ===Chinese===
-“这一点咱们够确定了，”利瑟姆接着说，“另有一点也一样确定。我安排在卸货快完时踱到码头上去，跟船长聊了聊；是个自视甚高的家伙。我告诉他，我对他的船很感兴趣，因为那是我码头上见过的最大的船，我还说，一直琢磨着造一条大致相仿的。我问他能不能让我上船看看，他客气得很，领我把整条船走了一遍。船上没有一处我们没查到，我敢起誓，船上没剩下一根坑木。所以咱们可以认定：不管他们还搞别的什么名堂，总不是用假坑木运白兰地。而且依我看，用别的什么运也不是。”
+
+“这一点咱们够确定了，”利瑟姆接着说，“另有一点也一样确定。我安排在卸货快完时踱到码头上去，跟船长聊了聊；是个很有派头的家伙。我告诉他，我对他的船很感兴趣，因为那是我码头上见过的最大的船，我还说，一直琢磨着造一条大致相仿的。我问他能不能让我上船看看，他客气得很，领我把整条船走了一遍。船上没有一处我们没查到，我敢起誓，船上没剩下一根坑木。所以咱们可以认定：不管他们还搞别的什么名堂，总不是用假坑木运白兰地。而且依我看，用别的什么运也不是。”
 三人闷头抽了一阵烟，随后希利亚德开了口。
 
 ===Original===
@@ -2998,8 +3025,9 @@ He concluded before trying any new plan to call once again at the clearing, in t
 But his call at the manager’s house was as fruitless on this occasion as on those preceding. The woman from whom he had received the note opened the door and repeated her former statement. Mr. and Miss Coburn were still from home.
 Merriman turned away disconsolately, and walked slowly back across the clearing and down the lane. Though he told himself he had expected nothing from the visit, he was nevertheless bitterly disappointed with its result. And worse than his disappointment was his inability to see his next step, or even to think of any scheme which might lead him to the object of his hopes.
 ===Chinese===
+
 他打定主意，在另试新计之前，先再到林中空地走一趟，指望至少科伯恩先生已经回来。于是第二天下午，他又坐车驶上那条如今已熟稔的路。天气依旧炎热，是那种被树木锁得滞闷、叫人乏力的热。初夏的清新已经消逝：冷杉的绿意深了一层，透出几分秋意将临的气息；沿路边的灌木野花——凡是在松针未覆的斑驳土地上勉强寻得一处立锥之地的——也都显出了熟透的疲态。梅里曼一面寻思着倘若此行再度扑空、自己该当如何，一面目不转睛地望着前方那条笔直的白色路带。他想，玛德琳总不能无限期地漂泊在外；科伯恩先生无论如何总得回来料理他的营生，倘若连从做父亲的那里都探不出女儿行踪的一点端倪，那可就怪了。
-可是这一回登门，同前几回一样徒劳。接过信的那位妇人开了门，把先前的话又复述了一遍：科伯恩先生和小姐仍旧离家未归。
+可是这一回登门，同前几回一样徒劳。递给他信的那位妇人开了门，把先前的话又复述了一遍：科伯恩先生和小姐仍旧离家未归。
 梅里曼怏怏地转身走开，缓步穿过林中空地，沿小径往回走。他虽对自己说，这趟来访本不指望什么，结果却仍旧让他失望到了极点。比失望更糟的是，他看不清下一步迈向何处，甚至连一条能引他通向心中所愿的路数也想不出来。
 
 ===Original===
@@ -3024,8 +3052,9 @@ At first she would not answer, but presently, overcome by his persistence, she b
 At this her eyes dilated with terror.
 “No, no!” she cried again. “He would be in danger. He would try something that might offend the others, and his life might not be safe. I tell you I don’t trust Captain Beamish and Mr. Bulla. I don’t think they would stop at anything to keep their secret. He is trying to get out of it, and he must not be hurried. He will do what he can.”
 ===Chinese===
+
 “至少告诉我一件事，”他终于央求道，“倘若没有这个辛迪加，你肯嫁给我吗？我是说，倘若科伯恩先生没有搅在里头？”
-起先她不肯回答，可不多时，被他的纠缠不过，又哭了出来，承认她唯一回绝的缘由，就是害怕辛迪加的勾当一旦败露、随之而来的耻辱。
+起先她不肯回答，可不多时，被他纠缠不过，又哭了出来，承认她唯一回绝的缘由，就是害怕辛迪加的勾当一旦败露、随之而来的耻辱。
 “那么，”梅里曼斩钉截铁地说，“我现在就同你回去见科伯恩先生，咱们好好商量商量该怎么办。”
 一听这话，她的眼睛惊恐地睁大了。
 “不，不！”她又喊道，“他会身处险境的。他会做出什么开罪旁人的事来，性命说不定都保不住。我告诉你，我信不过比米什船长和布拉先生。为着保住他们的秘密，我看他们什么事都干得出来。他正设法脱身，万万催不得。他能做的，自会去做。”
@@ -3091,9 +3120,10 @@ Merriman was not usually very prompt to meet emergencies. He generally realised 
 “Sorry for startling you. Mr. Coburn. I have been looking for you for some days to discuss a very delicate matter, and I came out late this evening in the hope of attracting your attention after Miss Coburn had retired, so that our chat could be quite confidential. But in the darkness I fell and hurt my knee, and I spent so much time in waiting for it to get better that I was ashamed to go to the house. Imagine my delight when, just as I was turning to leave, I saw you coming down to the shed, and I followed with the object of trying to attract your attention.”
 He hardly expected that Mr. Coburn would have accepted his statement, but whatever the manager believed privately, he gave no sign of suspicion.
 ===Chinese===
+
 “天哪，梅里曼，你可真把我吓了一大跳，”他喊道，明显费着劲想显出打趣的样子，“深更半夜的，你到底在这儿干什么？方才多有得罪，可这地方不得不防。你是知道的，这地区是出了名的盗匪横行之地。”
 梅里曼临机应变向来不算敏捷。任何一个特定场合里该说什么、该做什么，他一般是事后才明白，而那时已经太迟。可这一回，一道真正的灵光闪过，给他指出了一条同时办成三件事的路子：既能解释自己何以在此，又能卸去经理的疑心，说不定还能在玛德琳的事上如愿以偿。他朝对方报以微笑。
-“对不起，吓着您了。科伯恩先生。我有一桩极难启齿的事，找您好几天了。今晚我深夜出来，是盼着等科伯恩小姐歇下之后再引起您的注意，好让咱们的谈话绝无人知。可黑暗里我摔了一跤，伤了膝盖，等它好些等了那么久，实在不好意思再登门。您想我该多么高兴：正要转身离开的时候，恰好看见您朝棚屋走来，我便跟了上来，想设法引起您的注意。”
+“对不起，吓着您了，科伯恩先生。我有一桩极难启齿的事，找您好几天了。今晚我深夜出来，是盼着等科伯恩小姐歇下之后再引起您的注意，好让咱们的谈话绝无人知。可黑暗里我摔了一跤，伤了膝盖，等它好些等了那么久，实在不好意思再登门。您想我该多么高兴：正要转身离开的时候，恰好看见您朝棚屋走来，我便跟了上来，想设法引起您的注意。”
 他并不指望科伯恩先生会全盘相信这套说辞，可无论经理心里作何想法，他脸上没有露出半点疑色。
 
 ===Original===
@@ -3124,8 +3154,9 @@ He spoke at first somewhat formally, but as interest in his subject quickened, h
 Mr. Coburn frowned slightly, but he did not seem surprised, nor did he reply except by a slight bow. Merriman continued:
 “That in itself need not necessarily be of interest to you, but there is more to tell, and it is in this second point that the real importance of my statement lies, and on it hinges everything that I have to say to you. Madeleine, sir, has given me a definite assurance that my love for her is returned.”
 ===Chinese===
+
 起初他说得有些拘谨，可随着谈兴渐浓，语气也慢慢随意起来。
-“我要告诉你的头一件事，”他接着说，“您听来也许不太受用，于我却是几乎性命交关的大事。科伯恩先生，我已经深深地、真心实意地爱上了您的女儿。”
+“我要告诉您的头一件事，”他接着说，“您听来也许不太受用，于我却是几乎性命交关的大事。科伯恩先生，我已经深深地、真心实意地爱上了您的女儿。”
 科伯恩先生微微皱了皱眉，但似乎并不惊讶，也没有答话，只略一欠身。梅里曼接着说：
 “这件事本身未必与您相干，可还有下文；我这番话真正的分量正在第二点上，我要对您说的一切，也系于它。先生，玛德琳已经给了我一个明白的许诺：我对她的爱，得到了回报。”
 
@@ -3276,8 +3307,9 @@ The next night was Friday, and in accordance with the arrangement made with Mr.�
 “I’ve thought this over, Merriman,” he said, and his manner was very different from that of the previous interview, “and I’m bound to say that I’ve realised that, though interested, your action towards me has been correct not to say generous. Now I’ve made up my mind what to do, and I trust you will see your way to fall in with my ideas. There is a meeting of the syndicate on Thursday week. I should have been present in any case, and I have decided that, whatever may be the result, I will tell them I am going to break with them. I will give ill-health as my reason for this step, and fortunately or unfortunately I can do this with truth, as my heart is seriously diseased. I can easily provide the necessary doctor’s certificates. If they accept my resignation, well and good﻿—I will emigrate to my brother in South America, and you and Madeleine can be married. If they decline, well”﻿—Mr. Coburn shrugged his shoulders﻿—“your embarrassment will be otherwise removed.”
 He paused. Merriman would have spoken, but Mr. Coburn held up his hand for silence and went on:
 ===Chinese===
+
 乍看之下，这个说法似乎大有进展，可略再深思，便显出严重的破绽。其一，它解释不了科伯恩的每夜来访：倘若经理在厂里一待几个钟头，倒可能是在开动印机；可一刻钟能干得了什么？再者——这一点似乎足以把这个念头整个否掉——倘若钞票当真产自林中空地，又何必换卡车的车牌？那样它就成了同非法贩运全不相干的一截闲棋。苦苦思索之后，梅里曼只得承认：这又是横在他们面前那一系列无解难题中的一道。
-下一夜便是星期五。依照同科伯恩先生的约订，梅里曼再次前往林中空地，凌晨两点到厂门上应约。科伯恩先生应声开门，锁上门，领他到办公室去。到了那里，他不赘一句虚文。
+下一夜便是星期五。依照同科伯恩先生的约定，梅里曼再次前往林中空地，凌晨两点到厂门上应约。科伯恩先生应声开门，锁上门，领他到办公室去。到了那里，他不赘一句虚文。
 “这事我反复想过了，梅里曼，”他说，神态同上一次会谈已判若两人，“我不得不说，我意识到：尽管你自有利害在其中，你对我的行事却堪称得体，甚至可说宽厚。如今我已拿定主意要怎么做了，也相信你会乐意成全我的安排。下星期四，辛迪加有一次聚会。无论如何我本来就得到场，我已决意，无论结果如何，都要当场宣布同他们决裂。这一步，我将以健康不济为由——幸或不幸，这倒并非虚言，我的心脏确实害了重病。必要的医生证明，我轻而易举就能弄到。他们若接受我的退出，那就再好不过——我就移居南美洲（South America）去投奔我兄弟，你和玛德琳便可以成婚。他们若不答应，唉——”科伯恩先生耸了耸肩——“你的难题自会另有解除之法。”
 他停了停。梅里曼正要开口，科伯恩先生却抬手示意噤声，继续说道：
 
@@ -3413,7 +3445,8 @@ The man shifted nervously from one foot to the other.
 “It was this way, sir,” he began. He spoke earnestly, and to Willis, who was accustomed to sizing up rapidly those with whom he dealt, he seemed a sincere and honest man. “I was driving down Piccadilly from Hyde Park Corner looking out for a fare, and when I gets just by the end of Bond Street two men hails me. One was this here man what’s dead, the other was a big, tall gent. I pulls in to the curb, and they gets in, and the tall gent he says ‘King’s Cross.’ I starts off by Piccadilly Circus and Shaftesbury Avenue, but when I gets into Tottenham Court Road about the corner of Great Russell Street, one of them says through the tube, ‘Let me down here at the corner of Great Russell Street,’ he sez. I pulls over to the curb, and the tall gent he gets out and stands on the curb and speaks in to the other one. ‘Then I shall follow by the three o’clock tomorrow,’ he sez, and he shuts the door and gives me a bob and sez, ‘That’s for yourself,’ he sez, ‘and my friend will square up at the station,’ he sez. I came on here, and when this here man opens the door,” he indicated a porter standing by, “why, the man’s dead. And that’s all I knows about it.”
 The statement was made directly and convincingly, and Willis frowned as he thought that such apparently simple cases proved frequently to be the most baffling in the end. In his slow, careful way he went over in his mind what he had heard, and then began to try for further details.
 ===Chinese===
-“是这么回事儿，长官，”他开了腔。他说得恳切，而在惯于迅速掂量打交道对手的威利斯看来，这人像个诚恳老实的人。“俺正顺着皮卡迪利（Piccadilly）打海德公园角（Hyde Park Corner）那头开车找主顾，刚到邦德街（Bond Street）口子上，就有两位先生招呼俺。一位就是这位死了的，另一位是个高高大大的老爷。俺把车靠到道边，两人上了车，那位高个儿老爷说：‘去国王十字。’俺便打皮卡迪利圆环、沙夫茨伯里大道（Shaftesbury Avenue）那边走，可等俺进了托特纳姆宫路、快到大拉塞尔街（Great Russell Street）拐角的时候，车里有一位冲着话筒说：‘让俺在大拉塞尔街拐角这儿下，’他说。俺把车靠到道边，那高个儿老爷下了车，站在道牙上，冲车里另一位说：‘那我明天就搭三点钟的车跟过去，’他说。说完他关上车门，给了俺一个先令，说：‘这个赏你自个儿，’他说，‘俺这位朋友的账，到车站再清，’他说。俺就把车赶了过来，这位先生把车门一开，”他指了指站在一旁的搬运夫，“嗐，人已经死了。俺晓得的，统共就这么多。”
+
+“是这么回事儿，长官，”他开了腔。他说得恳切，而在惯于迅速掂量打交道对手的威利斯看来，这人像个诚恳老实的人。“俺正顺着皮卡迪利（Piccadilly）打海德公园角（Hyde Park Corner）那头开车找主顾，刚到邦德街（Bond Street）口子上，就有两位先生招呼俺。一位就是这位死了的，另一位是个高高大大的老爷。俺把车靠到道边，两人上了车，那位高个儿老爷说：‘去国王十字。’俺便打皮卡迪利圆环、沙夫茨伯里大道（Shaftesbury Avenue）那边走，可等俺进了托特纳姆宫路、快到大拉塞尔街（Great Russell Street）拐角的时候，车里有一位冲着话筒说：‘让我在大拉塞尔街拐角这儿下，’他说。俺把车靠到道边，那高个儿老爷下了车，站在道牙上，冲车里另一位说：‘那我明天就搭三点钟的车跟过去，’他说。说完他关上车门，给了俺一个先令，说：‘这个赏你自个儿，’他说，‘我这位朋友的账，到车站再清，’他说。俺就把车赶了过来，这位先生把车门一开，”他指了指站在一旁的搬运夫，“嗐，人已经死了。俺晓得的，统共就这么多。”
 这番供述直截了当，说得令人信服，威利斯却皱起了眉头，心想这种表面上简单的案子，到头来往往最是难破。他以他那缓慢而仔细的方式，把听到的话在心里过了一遍，随即开始设法追问细节。
 
 ===Original===
@@ -3766,9 +3799,10 @@ The inquest elicited no further information. Formal evidence of identification w
 Two days later, when the funeral was over, Merriman took Miss Coburn back to her aunt’s at Eastbourne. No word of love passed his lips, but the young girl seemed pleased to have his company, and before parting from her he obtained permission to call on her again. He met the aunt for a few moments, and was somewhat comforted to find her a kind, motherly woman, who was evidently sincerely attached to the now fatherless girl. He had told Madeleine of his interview with her father, and she had not blamed him for his part in the matter, saying that she had believed for some time that a development of the kind was inevitable.
 So, for them, the days began to creep wearily past. Merriman paid as frequent visits to Eastbourne as he dared, and little by little he began to hope that he was making progress in his suit. But try as he would, he could not bring the matter to a head. The girl had evidently had a more severe shock than they had realised at first, and she became listless and difficult to interest in passing events. He saw there was nothing for it but to wait, and he set himself to bide his time with the best patience he could muster.
 ===Chinese===
+
 把她的陈述记录下来之后，威利斯谈到验尸讯问的事，把对梅里曼交代过的证词要点又叮嘱了一遍。随后他讲起那位年轻人的来访，提到他为她悬心挂肚，问她可否把自己的去处告知于他。她感激地应允了。威利斯巴不得她在开庭前心思有所寄托，便好人做到底，替两人安排了一次会面。
 验尸讯问没有问出更多的情况。身份辨认的正式证据提交了，医生们供述死因是一颗子弹，出自一支口径极小的自动手枪，出租车司机和搬运工各自讲了所见经过，陪审团作出了在意料之中的裁决：蓄意谋杀，凶手为一名或数名身份不明之人。探长的种种预防措施都得到了遵守，没有吐出一个字，能向坑木辛迪加的任何成员透露风声，说他们这个组织的底细已遭人怀疑。
-两天以后，丧事办完，梅里曼送科伯恩小姐回伊斯特本姨母家。情爱的话他一句也不曾出口，可年轻的姑娘似乎有他作伴很是欣慰；临别之前，他得了她的允许，日后再来探望。他也同那位姨母会了几分钟面，见她是个和善的、母亲般的女人，显然真心疼爱这个如今没了父亲的外甥女，心里略觉宽慰。他已把自己同她父亲会面的经过告诉了玛德琳，她没有责怪他在此事中扮演的角色，只说她相信已有些时日：这样的变故在所难免。
+两天以后，丧事办完，梅里曼送科伯恩小姐回伊斯特本姨母家。情爱的话他一句也不曾出口，可年轻的姑娘似乎有他作伴很是欣慰；临别之前，他得了她的允许，日后再来探望。他也同那位姨母会了几分钟面，见她是个和善的、母亲般的女人，显然真心疼爱这个如今没了父亲的外甥女，心里略觉宽慰。他已把自己同她父亲会面的经过告诉了玛德琳，她没有责怪他在此事中扮演的角色，只说她早些时候就觉得，这样的变故在所难免。
 就这样，对他们两人来说，日子开始一天天倦怠地爬行过去。梅里曼尽量放胆勤跑伊斯特本，渐渐地，他开始指望自己的追求有了进展。可是无论怎样努力，他总不能把事情推向一个决断。这姑娘受的震荡显然比他们起初意识到的更重，变得无精打采，对身外之事提不起兴致。他明白别无他法，只有等待，于是打定主意，拿出他所能攒聚起的全部耐心，静候自己的时机。
 
 ## XIV A Mystifying Discovery / 十四、一个令人困惑的发现
@@ -3918,9 +3952,10 @@ With what, then, did this second instrument communicate? There were no other wir
 He examined the instrument more closely, and then he saw that it was not of the standard government pattern. It was marked “The A. M. Curtiss Co., Philadelphia, Pa.” It was therefore part of a private installation and, as such, illegal, as the British Government hold the monopoly for all telephones in the country. At least it would be illegal if it were connected up.
 But was it? The wires passed through the back of the cupboard into the wall, and, looking down, Willis saw that one of the wall sheeting boards, reaching from the cupboard to the floor, had at some time been taken out and replaced with screws.
 ===Chinese===
+
 他大惑不解，环顾靠门那面墙。不错，他没有看错：那里也装着一部电话。他走过去，顺着电线的走向看去，见它同那些从铁路对面引到库房来的线连在一起。
 那么，这第二部话机同什么相通呢？再没有别的电线通向库房，他也找不出它能接上去的任何接头。
-他把这部话机细看了一番，才看出它不是政府的标准制式。机上标着“The A. M. Curtiss Co., Philadelphia, Pa.”——A. M. 柯蒂斯公司，宾夕法尼亚州费城。可见它属于一套私人装置，照理便是非法，因为英国的电话业务全由政府垄断。至少，它若接通了线，便是非法。
+他把这部话机细看了一番，才看出它不是政府的标准制式。机上标着“A. M. 柯蒂斯公司，宾夕法尼亚州费城”（The A. M. Curtiss Co., Philadelphia, Pa.）。可见它属于一套私人装置，照理便是非法，因为英国的电话业务全由政府垄断。至少，它若接通了线，便是非法。
 可它接通了吗？电线穿过橱柜后壁钻进墙里；威利斯往下一看，发现从橱柜直到地面的一块墙板，曾经被拆下过，后来用螺丝重新装了上去。
 
 ===Original===
@@ -4253,8 +4288,9 @@ Inspector Willis gasped. He could scarcely believe his ears. So he had been tric
 Inspector Willis swore bitterly as he lay back on the dusty floor and pillowed his head on his hands. And then while he still fumed and fretted, outraged nature asserted herself and he fell asleep.
 He woke, ravenously hungry, as it was getting dusk, and he did not delay long in letting himself out of the house, regaining the lane, and walking to Ferriby Station. An hour later he was dining at his hotel in Hull.
 ===Chinese===
+
 威利斯探长倒抽了一口气。他简直不敢相信自己的耳朵。原来他到底还是被耍了！尽管他布下了周密的岗哨，尽管他自己一刻不停地守望，他还是被耍了。二百五十件非法的什么玩意儿，就在他和他那班人马的鼻子底下，从货栈运进了蒸馏酒厂。他几乎被怒气和惊愕噎住，又听阿彻继续说道：
-“昨天通话之后，我做了一笔走运的买卖，意外弄到七百，都已藏置妥当。你愿意的话，今晚可以多送两百上来。”
+“昨天通话之后，我做了一笔走运的买卖，意外塞出去了七百。你愿意的话，今晚可以多送两百上来。”
 “好。我会的。”本森答道，通话就此结束。
 威利斯探长仰面躺倒在积尘的地板上，双手枕着头，狠狠地咒骂了一场。而他还在那儿又气又恼，被亏待透了的身体天性却自行做主，他睡着了。
 他醒来时天色将暮，饿得发慌。他没有多耽搁便出了那座房子，回到小路上，步行到费里比车站。一个钟头后，他已在赫尔的旅馆里用晚饭了。
@@ -4518,10 +4554,11 @@ Hunt nodded and drew slowly at his pipe.
 Willis nodded, and Hunt resumed.
 “Now, the essence of all fraud is that more stuff goes out of the works than is shown on the returns. That is, of course, another way of saying that stuff is sold upon which duty has not been paid. In the case of a rectifying house, where there is no illicit still, more also comes in than is shown. In the present instance you yourself have shown how the extra brandy enters. Our job is to find out how it leaves.”
 ===Chinese===
+
 两人已在旅馆里包下一间私人起居室，晚饭后便退到那里，商讨起作战方略来。
 谈了一阵之后，威利斯说：“我想请你给我讲讲，这酒类分销的营生是怎么个运转法。这不在我的职责范围，个中细节我不清楚。我要是弄懂了，或许能更好地帮上你。”
 亨特点点头，慢慢吸着烟斗。
-“这件事的原理，”他答道，“够简单的，只是细究起来有点复杂。首先得记住：我们这回打交道的，不是蒸馏酒商，而是精馏商。虽说在老百姓随口的说法里，两种营生都归在“蒸馏酿酒”一个名目底下，实际上两者大有分别。蒸馏酒商当真在自己的厂房里产出酒来，精馏商却不产。精馏商把蒸馏酒商产出的酒贩运进来，再加精炼，或调配作各种指定用途。因此，消费税局当局对两者所需的稽查各不相同。对精馏商，只消把进厂和出厂的酒计量清楚。对处理过程中的损耗作了应有的折算之后，这两个数目若能相抵，便一切无恙。”
+“这件事的原理，”他答道，“够简单的，只是细究起来有点复杂。首先得记住：我们这回打交道的，不是蒸馏酒商，而是精馏商。虽说在老百姓随口的说法里，两种营生都归在‘蒸馏酿酒’一个名目底下，实际上两者大有分别。蒸馏酒商当真在自己的厂房里产出酒来，精馏商却不产。精馏商把蒸馏酒商产出的酒贩运进来，再加精炼，或调配作各种指定用途。因此，消费税局当局对两者所需的稽查各不相同。对精馏商，只消把进厂和出厂的酒计量清楚。对处理过程中的损耗作了应有的折算之后，这两个数目若能相抵，便一切无恙。”
 威利斯点点头，亨特接着说下去。
 “要知道，一切舞弊的实质，就是出厂的酒比申报册上所载的多。这当然也就是换个说法：有未纳税的酒卖掉了。至于精馏作坊，既然没有私设蒸馏器，进厂的酒也必定比申报册所载的多。眼前这桩案子，多出来的白兰地是怎么进来的，你已经亲自查明了。我们的差事，是查出它是怎么出去的。”
 
@@ -4822,7 +4859,8 @@ M. Max paused, and Willis bowed to signify his appreciation of the point.
 
 “My men visit Raymond Fils. They search into everything. They find the law is not broken. All is in order. They are satisfied.”
 ===Chinese===
-“恐怕是帮不上了。不过容我说明，”马克斯先生一边说一边打着手势。“您上回了这里之后，我派了两个人去波尔多。他们做了检查，起初看不出任何可疑之处。等*吉伦丁号*进河，他们决定验证一下您关于装白兰地的设想。夜里他们乘一条小船到码头去。他们把船划进一排排木桩之间。他们找到了您描述过的树干之间的空当。他们知道后面必定有一间地窖。他们埋伏在近旁；他们看见那扇舷窗透出灯光；他们看着管子伸了进去——一切都正如您所说。白兰地在莱斯克河偷偷装船，这是无可置疑的了。”
+
+“恐怕是帮不上了。不过容我说明，”马克斯先生一边说一边打着手势。“您上次来过这里之后，我派了两个人去波尔多。他们做了检查，起初看不出任何可疑之处。等*吉伦丁号*进河，他们决定验证一下您关于装白兰地的设想。夜里他们乘一条小船到码头去。他们把船划进一排排木桩之间。他们找到了您描述过的树干之间的空当。他们知道后面必定有一间地窖。他们埋伏在近旁；他们看见那扇舷窗透出灯光；他们看着管子伸了进去——一切都正如您所说。白兰地在莱斯克河偷偷装船，这是无可置疑的了。”
 
 “这本来就像是最可能的情形，先生，”威利斯评论道。
 
@@ -4830,11 +4868,12 @@ M. Max paused, and Willis bowed to signify his appreciation of the point.
 
 “完全明白，先生。”
 
-“好。我的人于是盯上了卡车。他们从波尔多警方得到协助。他们发现，柴火买卖不过是无足轻重的空架子。”马克斯先生耸了耸肩。“卡车送货的去处有五家商号，五家里头，四家嘛——”他的手势道出了一种言语无从形容的绝望。“给它们送货，不过是个幌子；我的人是这么看的。可第五家商号，是雷蒙父子（Raymond Fils），波尔多数得着的大蒸馏酒厂之一。白兰地就是雷蒙父子发出去的——这个念头自然浮上我人的心头。案子总算走动起来了。”
+“好。我的人于是盯上了卡车。他们从波尔多警方得到协助。他们发现，柴火买卖不过是无足轻重的空架子。”马克斯先生耸了耸肩。“卡车送货的去处有五家商号，五家里头，四家嘛——”他的手势道出了一种言语无从形容的绝望。“给它们送货，不过是个幌子；我的人是这么看的。可第五家商号，是雷蒙父子（Raymond Fils），波尔多数得着的大蒸馏酒厂之一。白兰地就是雷蒙父子发出去的——这个念头自然浮上我的人的心头。案子总算走动起来了。”
 
 马克斯先生顿了顿，威利斯颔首示意，表示领会了这一层。
 
 “我的人去查访了雷蒙父子。他们把一切都查了个遍。他们发现法律并未受到触犯。样样合规。他们满意了。”
+
 ===Original===
 “But, sir, if these people are smuggling brandy into England﻿—” Willis was beginning when the other interrupted him.
 
@@ -4998,15 +5037,17 @@ They turned to the vehicle and examined it eagerly. For some time they could see
 
 The men began measuring and calculating, and they soon found that no less than one hundred and fifty gallons of liquid could be carried therein.
 ===Chinese===
+
 威利斯蹲下去嗅了嗅，又慢慢站起来。
 
 “好家伙，”他说，神色里带出一丝兴奋。“没错，是白兰地。”
 
 “是啊，”对方应道。“太太平平的日子过久了，把咱们那位夜间行动的朋友养大意了。我琢磨，这东西准是从这辆车上漏下来的。”
 
-两人转向那辆车，急切地检查起来。有一阵子看不出任何异样，可它终于露了底。车台竟是双层的！台面底下藏着一个空洞，约六英尺乘九英尺大小，深不少于三英寸。还不止如此。这个空洞向上延伸，一直钻进那只要大得出奇、也宽得出奇的驾驶座底下，只留出一个小小的汽油容器。一句话，整台车的整个顶面，就是一只巨大的秘密液舱。
+两人转向那辆车，急切地检查起来。有一阵子看不出任何异样，可它终于露了底。车台竟是双层的！台面底下藏着一个空洞，约六英尺乘九英尺大小，深不少于三英寸。还不止如此。这个空洞向上延伸，一直钻进那张大得出奇、也宽得出奇的驾驶座底下，只留出一个小小的汽油容器。一句话，整台车的整个顶面，就是一只巨大的秘密液舱。
 
 两人动手又量又算，很快便发现，那里头盛得下的液体不少于一百五十加仑。
+
 ===Original===
 “One hundred and fifty gallons of brandy per trip!” Willis ejaculated. “Lord! It’s no wonder they make it pay.”
 
@@ -5364,7 +5405,8 @@ Madeleine braced herself up.
 “I know you are right, and if there is no other way I shall not hesitate,” she said, but there was a piteous look in her eyes. “And you will help me, Seymour?” She looked appealingly at her companion.
 Merriman demurred on the ground that, even after taking all Willis’s precautions, the girl would still be in danger, but she would not consider that aspect of the question at all, and at last he was overborne. Madeleine with her companion’s help then rewrote the letter in her own phraseology, and addressed it to Captain Beamish, c/o Messrs. The Landes Pit-Prop Syndicate, Ferriby, Hull. Having arranged that he would receive immediate telephonic information of a reply, Willis left the house and was driven back to Brighton. Next morning he returned to London.
 ===Chinese===
-“完全没有的事，”威利斯平静地答道，“你们还没听完我的全盘方案。我的设想是：比米什一接到那封信，就会把它呈给阿彻，两人会商定，必须查明科伯恩小姐到底知道些什么，并在钱的问题上让她安下心来。他们会说：‘想不到她是这种人，可看样子她分明是奔着能捞一把来的。那就每年付她一千两千，算作她父亲那笔所谓股份的利息——这在我们不过是沧海一粟，在她眼里可就成了个大数目——倘若她当真知道些什么，这也正好攥住她，叫她守口如瓶。’然后比米什就会请科伯恩小姐同他见面，多半是在伦敦。她赴约时不会独自一人，而是带着一位亲近的朋友，也许就是您，梅里曼先生——毕竟您到过那片林间空地，对种种情由略知一二。你们要带上武器，此外我还会派苏格兰场的两个人守在近旁听候召唤——譬如，会面若定在一家餐馆，就让他们扮成侍者。科伯恩小姐，在那次会面上，您要以一副全新的面目出场。您要唱一出空城计。您要告诉比米什船长，您知道他在走私白兰地，他出的那点钱根本摆不平这件事；必须当场付清 25,000 英镑，作为令尊在该企业中股份的代价，而且交款的方式要不露一点痕迹，叫人看不出您早已知情。会面的情形我们以后可以细商，但必须安排得让比米什看出，整件事背后有梅里曼先生的手笔。25,000 英镑一到手，那些足以定罪的笔记便交出来。您就解释说：为防不测，您已把它们连同全案的书面陈述，装进一只封好的信封，送交了您的律师，并吩咐他，若当天下午之前不蒙您亲自取回，便将信封拆阅。至于您的顾虑，科伯恩小姐，我完全明白，这对您将是一桩多么别扭难堪的差事。换在寻常情况下，我是绝不会提这个主意的。可是，我请您对付的这伙人，当初把你父亲诱进那辆他们打算就在里面毙掉他的出租汽车时，可曾有过半分迟疑？他们是装出一副友好的面孔，利用他对他们的信任做下的，而且是蓄意为之、冷酷为之。为了替您父亲的在天之灵讨回公道，您不必因为一时的仁心体恤，就对我提议的做法踌躇不前。”
+
+“完全没有的事，”威利斯平静地答道，“你们还没听完我的全盘方案。我的设想是：比米什一接到那封信，就会把它呈给阿彻，两人会商定，必须查明科伯恩小姐到底知道些什么，并在钱的问题上让她安下心来。他们会说：‘想不到她是这种人，可看样子她分明是奔着能捞一把来的。那就每年付她一千两千，算作她父亲那笔所谓股份的利息——这在我们不过是沧海一粟，在她眼里可就成了个大数目——倘若她当真知道些什么，这也正好攥住她，叫她守口如瓶。’然后比米什就会请科伯恩小姐同他见面，多半是在伦敦。她赴约时不会独自一人，而是带着一位亲近的朋友，也许就是您，梅里曼先生——毕竟您到过那片林间空地，对种种情由略知一二。你们要带上武器，此外我还会派苏格兰场的两个人守在近旁听候召唤——譬如，会面若定在一家餐馆，就让他们扮成侍者。科伯恩小姐，在那次会面上，您要以一副全新的面目出场。您要唱一出空城计。您要告诉比米什船长，您知道他在走私白兰地，他出的那点钱根本摆不平这件事；必须当场付清 25,000 英镑，作为令尊在该企业中股份的代价，而且交款的方式要不露一点痕迹，叫人看不出您早已知情。会面的情形我们以后可以细商，但必须安排得让比米什看出，整件事背后有梅里曼先生的手笔。25,000 英镑一到手，那些足以定罪的笔记便交出来。您就解释说：为防不测，您已把它们连同全案的书面陈述，装进一只封好的信封，送交了您的律师，并吩咐他，若当天下午之前不蒙您亲自取回，便将信封拆阅。至于您的顾虑，科伯恩小姐，我完全明白，这对您将是一桩多么别扭难堪的差事。换在寻常情况下，我是绝不会提这个主意的。可是，我请您对付的这伙人，当初把您父亲诱进那辆他们打算就在里面毙掉他的出租汽车时，可曾有过半分迟疑？他们是装出一副友好的面孔，利用他对他们的信任做下的，而且是蓄意为之、冷酷为之。为了替您父亲的在天之灵讨回公道，您不必因为一时的仁心体恤，就对我提议的做法踌躇不前。”
 玛德琳挺直了身子。
 “我知道您是对的，只要别无他路，我就不会迟疑，”她说，可眼里含着一副哀恳的神情。“您会帮着我的吧，西摩？”她向同伴投去求恳的目光。
 梅里曼推托说，即便把威利斯的防范措施一一用上，姑娘仍会身处险境；可她对问题的这一面根本不予考虑，最后他终于被说服了。于是玛德琳在同伴的协助下，用自己的措辞重写了那封信，写明由费里比、赫尔的朗德坑木辛迪加转交比米什船长收。一切安排妥当，只等回信一到，威利斯便会立刻得到电话通知；随后他离开那所宅子，乘车回布莱顿去了。第二天早晨，他返回伦敦。
@@ -5377,9 +5419,10 @@ Willis looked his question.
 “They are selling it round to other houses. They have three men doing nothing else. They go in and buy anything from a bottle up to three or four kegs, and there is always a good reason for the purchase. Usually it is that they represent a publican whose stock is just out, and who wants a quantity to keep him going. But the point is that all the purchases are perfectly in order. They are openly made and the full price is paid. But, following it up, I discovered that there is afterwards a secret rebate. A small percentage of the price is refunded. This pays everyone concerned and ensures secrecy.”
 Willis nodded.
 ===Chinese===
+
 他估计*吉伦丁号*将在下星期五抵达费里比，星期四那天他便回到了赫尔。他不愿被人看见同亨特在一起，因为他料想后者此番的差事，到这时多半已闹得人尽皆知。于是他换了一家旅馆住下，打电话给那位消费税局的官员，约好当晚见面。
 九点前后亨特来了，两人进了威利斯的卧室，探长把自己在波尔多的经过讲了一遍。随后亨特也讲了对方走后自己的发现。
-“你要的东西我终于全弄到手了，”他说，“你还记得吧，咱们俩都看出来，那五家酒馆进的白兰地，多得根本卖不完？嗯，我查出了他们是怎么打发那批余货的。”
+“我要的东西终于全弄到手了，”他说，“你还记得吧，咱们俩都看出来，那五家酒馆进的白兰地，多得根本卖不完？嗯，我查出了他们是怎么打发那批余货的。”
 威利斯的眼光替他问出了这个问题。
 “他们转手卖给别的酒馆。有三个人专干这一件事。他们上门买货，少则一瓶，多则三四小桶，而每一笔买卖总有个说得过去的因由。通常的说法是，他们代表某位存货刚告罄的酒馆老板，要进一批货应急。但妙处在于，所有这些买卖全都规规矩矩：明来明去地成交，十足照价付款。可是顺着往下追查，我发现事后有一笔回扣是私下给的——货款的一小成会退回去。这一手把经手人个个喂饱，也保住了秘密。”
 威利斯点了点头。
@@ -5506,11 +5549,12 @@ Willis remained in the cottage until dark that evening, then, making his way to 
 On Monday he began his shadowing of Archer, lest the latter should go to town that day. But the distiller made no move until the Tuesday, travelling up that morning by the 6:15 from Hull.
 At 12:25 they reached King’s Cross. Archer leisurely left the train, and crossing the platform, stepped into a taxi and was driven away. Willis, in a second taxi, followed about fifty yards behind. The chase led westwards along the Euston Road until, turning to the left down Gower Street, the leading vehicle pulled up at the door of the Gresham Hotel in Bedford Square. Willis’s taxi ran on past the other, and through the backlight the inspector saw Archer alight and pass into the hotel.
 ===Chinese===
+
 威利斯这一回可是大受鼓舞。昨晚的失手，看来不至像他担心的那样严重。尽管出了岔子，他还是摸到了阴谋家们的计划；想到自己的计策运转得如此之妙，想到这伙人正一脚踏进他布好的陷阱，他得意得直乐。就他看来，局面里所有的王牌全攥在他手里；只要出牌谨慎，不但人能到手，定他们罪的证据也必定能到手。
 要探得辛迪加开会的地点，他就得跟阿彻进城，在他办事时盯他的梢。这天是星期六，那位总经理说过要在下星期二动身。从那时到开会还有一个星期，必要部署的时间绰绰有余。
 当晚威利斯在村舍里一直待到天黑，随后摸到费里比车站，回到赫尔。一进城，他头一件事就是给玛德琳去信，请她把比米什的回信转寄到苏格兰场他手中。
 星期一，他就开始盯阿彻的梢，生怕对方当天进城。可那位蒸馏酒商到星期二才动身，那天早晨搭的是赫尔 6 点 15 分的车。
-12 点 25 分，他们抵达国王十字车站。阿彻不慌不忙下了车，穿过站台，钻进一辆出租汽车走了。威利斯坐着第二辆出租车，跟在后面约五十码处。追逐的路线沿尤斯顿路（Euston Road）一路向西，到高尔街（Gower Street）口向左一拐，前车便停在了贝德福德广场（Bedford Square）格雷沙姆旅馆（Gresham Hotel）门前。威利斯的出租车从旁边赶过头里那辆，借着车尾的灯光，探长看见阿彻下车走进了旅馆。
+12 点 25 分，他们抵达国王十字车站。阿彻不慌不忙下了车，穿过站台，钻进一辆出租汽车走了。威利斯坐着第二辆出租车，跟在后面约五十码处。追逐的路线沿尤斯顿路（Euston Road）一路向西，到高尔街（Gower Street）口向左一拐，前车便停在了贝德福德广场（Bedford Square）格雷沙姆旅馆（Gresham Hotel）门前。威利斯的出租车从旁边赶过头里那辆，透过后车窗，探长看见阿彻下车走进了旅馆。
 
 ===Original===
 Stopping at a door in Bloomsbury Street, Willis sat watching. In about five minutes Archer reappeared, and again entering his taxi, was driven off southwards. Willis’s car slid once more in behind the other, and the chase recommenced. They crossed Oxford Street, and passing down Charing Cross Road stopped at a small foreign restaurant in a narrow lane off Cranbourne Street.
@@ -5520,8 +5564,9 @@ This second call lasted longer than the first, and a quarter of an hour had pass
 The manager, who was a sly, evil-looking person seemingly of Eastern blood, began to hedge, but Willis cut him short with scant ceremony.
 “Now look here, my friend,” he said brusquely, “I haven’t time to waste with you. That man that you were talking to is wanted for murder, and what you have to decide is whether you’re going to act with the police or against them. If you give us any trouble you may find yourself in the dock as an accomplice after the fact. In any case it’s not healthy for a man in your position to run up against the police.”
 ===Chinese===
+
 威利斯把车停在布卢姆斯伯里街（Bloomsbury Street）一处门前，坐着守望。约莫五分钟后，阿彻重新露面，又上了那辆出租车，向南驶去。威利斯的车重新滑到前车后面，追逐再开。两车穿过牛津街，沿查令十字路（Charing Cross Road）驶下去，停在克兰伯恩街旁一条窄巷里的一家外国小餐馆门前。
-威利斯的出租车故技重施，停在一家铺子对面，探长从那里能借着尾灯望见前一辆车。他以为需要的情报已经到手，只是还有一层风险：万一在那家小餐馆里订不着合意的房间，阿彻说不定得另找地方。
+威利斯的出租车故技重施，停在一家铺子对面，探长从那里能透过后车窗望见前一辆车。他以为需要的情报已经到手，只是还有一层风险：万一在那家小餐馆里订不着合意的房间，阿彻说不定得另找地方。
 这第二趟停留的工夫比第一趟长，过了一刻钟，那位蒸馏酒商才出来，重新坐进出租车。这一回的追逐很短。到特罗卡德罗（Trocadero），阿彻下了车，打发走出租车，进了那座大楼。威利斯小心地跟进去，正好看见对方拣了张桌子坐下，慢条斯理地拿起菜单。他估计这只猎物至少还会在原地待上半个钟头，便趁人不备溜出餐厅，重新跳上自己的出租车，赶回克兰伯恩街旁那家小餐馆。他把经理请来，拉到一边。
 “我是苏格兰场的威利斯探长，”他说道，语气干脆，同他平日随和的谈吐大异其趣。“你看。”他出示了证件，经理见了，点头哈腰。“方才有位先生来这儿打听房间，我正在盯他的梢。我要知道你们之间谈了些什么。”
 这经理是个狡诈的、面目不善的家伙，看样子带着东方血统，开口便想搪塞，威利斯毫不客气地打断了他。
@@ -5566,8 +5611,9 @@ The manager wrung his hands.
 “It had better,” Willis rejoined, and with a menacing look he strode out of the restaurant.
 “The Gresham Hotel,” he called to his driver, as he reentered his taxi.
 ===Chinese===
+
 经理绞着双手。
-“Ach！”他叫道，“可我的房间（*meine Zimmern*）！我的房间，要统统毁掉的呀！”
+“哎呀（*Ach*）！”他叫道，“可我的房间（*meine Zimmern*）！我的房间，要统统毁掉的呀！”
 “你的房间一点也不会糟，”威利斯宣称，“弄坏的地方我会叫人修好，各样事情我也会付你一笔说得过去的钱。你规规矩矩照办，就吃不了亏；要不然——”他咄咄逼人地瞪着对方的脸——“我的计划若有一丝半点风声漏到那伙人耳朵里——哼，少说要吃十年官司。”
 “一定照办！一切都按您说的办！”
 “最好是这样，”威利斯回了一句，带着一脸威吓，大步走出了餐馆。
@@ -5578,9 +5624,10 @@ His manner to the manageress of the Bedford Square hotel was very different from
 “So far so good,” thought Willis exultingly, as he drove off. “They’re walking into the trap! I shall have them all. I shall have them in a week.”
 At the Yard he dismissed his taxi, and on reaching his room he found the letter he was expecting from Madeleine. It contained that from Beamish, and the latter ran:
 ===Chinese===
+
 他对贝德福德广场这家旅馆女经理的态度，同方才对那德国人的做派判若两人。他自称是苏格兰场的探长，打听阿彻来此的用意。对方毫不迟疑地照实相告：那位蒸馏酒商订了一间私人客厅，为一场事务性会晤，定在下一个星期二上午十一点钟，会晤双方是一位科伯恩小姐、一位梅里曼先生和一位比米什船长。
 “到这一步，一切顺利，”威利斯乘车离去时得意地想道，“他们正往陷阱里走！我要把他们一网打尽。不出一个星期，他们一个也跑不了。”
-到了苏格兰场，他打发走出租车；一进自己的房间，就看见了玛德琳那封他正等着的信息。信里装着比米什的回信，全文如下：
+到了苏格兰场，他打发走出租车；一进自己的房间，就看见了玛德琳那封他正等着的来信。信里装着比米什的回信，全文如下：
 
 ===Original===
 > “Dear Miss Coburn,—I have just received your letter of 25th inst., and I hasten to reply.
@@ -5622,9 +5669,10 @@ As the train ran past the depot at Ferriby, Willis observed that the *Girondin* 
 The 5:03 p.m. ran, with a stop at Goole, to Doncaster, where the through carriage was shunted on to one of the great expresses from the north. More from force of habit than otherwise, Willis put his head out of the window at Goole to watch if anyone should leave Archer’s carriage. But no one did.
 At Doncaster Willis received something of a shock. As his train drew into the station another was just coming out, and he idly ran his eye along the line of coaches. A figure in the corner of a third-class compartment attracted his attention. It seemed vaguely familiar, but it was already out of sight before the inspector realised that it was a likeness to Benson that had struck him. He had not seen the man’s face and at once dismissed the matter from his mind with the careless thought that everyone has his double. A moment later they pulled up at the platform.
 ===Chinese===
+
 阿彻定于 5:03 启程。出于防备，威利斯打算同他一路进伦敦，把他置于监视之下。他仍是一身渔夫装扮，买了自己的票，进了列车尾部，眼睛盯住站台，直到看见阿彻提着手提箱和旅行毯走过。随后他小心地探头张望，看着那人上了挂往国王十字车站的直达车厢。
 列车驶过费里比的货栈时，威利斯注意到*吉伦丁号*不是在卸坑木，而是在装某种桶。上一个星期五他在那一带时就已注意到，有几车皮这样的桶被调进了围场，正由辛迪加的人往下卸。那些桶看上去同装运船上柴油机所用原油的桶一样，而船在装这些未曾倒空的桶——他猜是未曾倒空的——似乎表明码头上的泵送设备出了毛病。
-下午 5:03 的班车中途在古尔停一站，到了唐卡斯特（Doncaster），那节直达车厢被调挂到一列北方开来的特快上。多半是出于习惯，威利斯在古尔把头探出车窗，看有没有人离开阿彻的车厢。但没有人下。
+下午 5:03 的班车中途在古尔停一站，到了唐卡斯特，那节直达车厢被调挂到一列北方开来的特快上。多半是出于习惯，威利斯在古尔把头探出车窗，看有没有人离开阿彻的车厢。但没有人下。
 在唐卡斯特，威利斯吃了一惊。他的列车进站时，另一班列车正开出去，他漫不经心地扫过那一长串车厢。三等车厢角落里的一个人影引起了他的注意。那身影隐隐有些眼熟，可等探长醒悟到打动他的正是那份与本森的相像时，车已驶出了视线。他没有看清那人的脸，随即抱着“人人都有个酷似自己的双影儿”的满不在乎的念头，把这事从心里撂开了。片刻之后，列车停靠在站台上。
 
 ===Original===
@@ -5644,9 +5692,10 @@ Willis slipped into a doorway until he had passed, then hurrying to the booking-
 He bought a timetable and began to study the possibilities. First he made himself clear as to the lie of the land. The main line of the great East Coast route from London to Scotland ran almost due north and south through Doncaster. Eighteen miles to the north was Selby, the next important station. At Selby a line running east and west crossed the other, leading in one direction to Leeds and the west, in the other to Hull.
 About halfway between Selby and Hull, at a place called Staddlethorpe, a line branched off and ran southwesterly through Goole to Doncaster. Selby, Staddlethorpe, and Doncaster therefore formed a railway triangle, one of the sides of which, produced, led to Hull. From this it followed, as indeed the inspector had known, that passengers to and from Hull had two points of connection with the main line, either direct to Selby, or through Goole to Doncaster.
 ===Chinese===
+
 威利斯又等了十五分钟，才见那位蒸馏酒商走出茶点室，慢慢沿站台走回来。威利斯跟在后面，心里已经明白：对方是故意放走自己那班车的，只是他图的是什么，探长无从想象。只见他走向售票处，显然买了一张票，随后又转身沿站台往回走。
 威利斯闪进一处门洞，等他走过去，然后快步来到售票窗口，亮明身份，问方才那位最后来的乘客买的是到哪站的票。得到的回答是“塞尔比”。他退了出来，又是恼火又是纳闷，简直无以言表。阿彻究竟要干什么？
-他买了一份列车时刻表，开始研究各种可能。首先他把这一带的铁路格局弄了个清楚。从伦敦到苏格兰的大东海岸干线，几乎正南正北地穿过唐卡斯特。往北十八英里是塞尔比，即下一个大站。在塞尔比，一条东西走向的线路与干线交叉，一头通往利兹（Leeds）和西部，另一头通往赫尔。
+他买了一份列车时刻表，开始研究各种可能。首先他把这一带的铁路格局弄了个清楚。从伦敦到苏格兰的大东海岸干线，几乎正南正北地穿过唐卡斯特。往北十八英里是塞尔比，即下一个大站。在塞尔比，一条东西走向的线路与干线交叉，一头通往利兹和西部，另一头通往赫尔。
 在塞尔比与赫尔之间的半道上，一个叫斯特拉德尔索普（Staddlethorpe）的地方，有一条线岔出，向西南经古尔通到唐卡斯特。于是塞尔比、斯特拉德尔索普和唐卡斯特构成了一个铁路三角，三角形的一边延长出去，便通到赫尔。由此可知——其实探长本来也知道——往返赫尔的旅客有两处与干线衔接：要么直达塞尔比，要么取道古尔到唐卡斯特。
 
 ===Original===
@@ -5681,7 +5730,8 @@ At Selby the quarry alighted, and passed along the platform towards the booking-
 For a moment the distiller seemed so overwhelmed with surprise as to be incapable of movement, and before he could pull himself together there was a click, and handcuffs gleamed on his wrists. Then his eyes blazed, and with the inarticulate roar of a wild beast he flung himself wildly on Willis, and, manacled as he was, attempted to seize his throat. But the struggle was brief. In a moment the three other men had torn him off, and he stood glaring at his adversary, and uttering savage curses.
 “You look after him, sergeant,” Willis directed a little breathlessly, as he tried to straighten the remnants of his tie. “I must go on to Ferriby.”
 ===Chinese===
-“阿奇博尔德·查尔斯·阿彻（Archibald Charles Archer），”他一字一顿地说，“我是苏格兰场的威利斯探长。我持有对你的逮捕证，罪名是去年 9 月 12 日在伦敦一辆出租汽车里谋杀弗朗西斯·科伯恩。我必须警告你，你所说的任何话都可能被用作呈堂证供。”
+
+“阿奇博尔德·查尔斯·阿彻，”他一字一顿地说，“我是苏格兰场的威利斯探长。我持有对你的逮捕证，罪名是刚过去的 9 月 12 日在伦敦一辆出租汽车里谋杀弗朗西斯·科伯恩。我必须警告你，你所说的任何话都可能被用作呈堂证供。”
 那位蒸馏酒商一时之间似乎惊得整个人瘫住了，动弹不得；不等他定下神来，咔哒一声，手铐已经扣上了他的双腕。随即他双目喷火，发出野兽般含混不清的咆哮，不顾一切地朝威利斯扑去，戴着手铐还想掐住他的喉咙。但这场搏斗为时甚短。转眼间另外三人已把他撕扯开来，他站在那里，怒视着对手，口吐恶毒的咒骂。
 “你把他看管好，巡佐，”威利斯吩咐道，微微有些气喘，一边竭力想把领带剩下的那半截摆正。“我必须赶到费里比去。”
 
@@ -5752,7 +5802,8 @@ The inspector could now see in. Five men were squeezed round the tiny table. Bea
 “Yes,” Fox answered. “He came out sort of stealthy and looked around. I didn’t know who it was then, but I knew no one had any business in the cottage at that hour, so I followed him to Ferriby station. I saw his face by the lamps there.”
 “And you knew him?”
 ===Chinese===
-探长现在能看见里面了。五个人挤在那张小桌四周。比米什和布拉坐在靠他这一侧的一边，正对着他。桌端坐着福克斯。余下两人背朝窗户，探长相信是雷蒙德（Raymond）和亨利。每人面前一大杯威士忌苏打，桌上还摆着一盒雪茄。人人似乎都紧张而亢奋，简直像在承受一种难以负荷的重压，坐立不安，频频看表。谈话显然是硬撑着维持的，为的是免得彻底垮下来。正在说话的是雷蒙德：
+
+探长现在能看见里面了。五个人挤在那张小桌四周。比米什和布拉坐在靠他这一侧的一边，正对着他。桌端坐着福克斯。余下两人背朝窗户，探长相信是雷蒙和亨利。每人面前一大杯威士忌苏打，桌上还摆着一盒雪茄。人人似乎都紧张而亢奋，简直像在承受一种难以负荷的重压，坐立不安，频频看表。谈话显然是硬撑着维持的，为的是免得彻底垮下来。正在说话的是雷蒙：
 “那么你看见他出来了？”他正问着。
 “看见了，”福克斯答道。“他出来时鬼鬼祟祟的，四下张望。当时我不知道是谁，可我知道那个钟点谁也不该到那座村舍里去，就一路跟到了费里比车站。借那儿的灯光，我看清了他的脸。”
 “你认得他？”
@@ -5763,10 +5814,11 @@ The inspector could now see in. Five men were squeezed round the tiny table. Bea
 “Well, naturally I told the chief. He knew who it was.”
 “*Bien!* There is not﻿—how do you say?﻿—flies on Archer, *n’est-ce pas*? And then?”
 ===Chinese===
+
 “不认得，不过我认出他跟那位消费税局稽查员一起在那一带转悠过，我就猜他盯上了什么。”
-“*Oui, oui.*（是，是。）后来呢？”法国人追问道。
+“是，是（*Oui, oui*）。后来呢？”法国人追问道。
 “咳，我自然报告了头儿。他知道那是谁。”
-“*Bien!*（好！）阿彻他——你们英语怎么说？——身上落不住苍蝇，*n’est-ce pas*（不是吗）？后来呢？”
+“好（*Bien!*）！阿彻他——你们英语怎么说？——身上落不住苍蝇，不是吗（*n’est-ce pas*）？后来呢？”
 
 ===Original===
 “The chief guessed who it was from the captain’s description.”
@@ -5787,8 +5839,9 @@ Bulla chuckled fatly.
 “I’ve always thought a lot of Archer,” Beamish remarked, “but I never thought so much of him as that night we drew lots for who should put Coburn out of the way. When he drew the long taper he never as much as turned a hair. That’s the last time we had a full meeting, and we never reckoned that this would be the next.”
 At this moment a train passed going towards Hull.
 ===Chinese===
+
 布拉胖声胖气地笑了笑。
-“正如你说的，”他朝雷蒙德点头道，“阿彻身上落不住苍蝇，嗯？”
+“正如你说的，”他朝雷蒙点头道，“阿彻身上落不住苍蝇，嗯？”
 “我一向很看得起阿彻，”比米什说道，“可从没有像我们抽签决定由谁去把科伯恩干掉的那晚那样看得起他。他抽到那根长纸捻儿时，连眼皮都没眨一下。那是我们最后一次全员聚齐，谁也没想到，再下一次竟会是今夜这般光景。”
 正在这时，一列火车驶过，朝赫尔方向去了。
 
@@ -5799,8 +5852,9 @@ At this moment a train passed going towards Hull.
 The men showed more and more nervousness, but the talk dragged on for some quarter of an hour. Suddenly from the wharf sounded the approaching footsteps of a running man. He crossed the gangway and raced up the ladder to the captain’s cabin. The others sprang to their feet as the door opened and Benson appeared.
 “He hasn’t come!” he cried excitedly. “I watched at the station and he didn’t get out!”
 ===Chinese===
+
 “他坐的就是这班车，”福克斯叫道。“他该快到了。”
-“从车站到这儿要走多久？”雷蒙德问。
+“从车站到这儿要走多久？”雷蒙问。
 “大约一刻钟，”比米什船长答道。“咱们动身，时间是绰绰有余的。”
 众人越发坐立不安，话却拖拖沓沓地又说了一刻钟上下。忽然，码头上传来一个人奔跑而来的脚步声。他跨过跳板，飞奔上梯子，直奔船长舱。门一开，本森出现，其余几人霍地站起。
 “他没到！”他激动地叫道。“我在车站守着，他没下车！”
@@ -5847,17 +5901,19 @@ Suddenly a wild commotion arose on the lower deck. There was a warning shout fro
 For a moment there was silence in the cabin, the men gazing at each other with consternation on their faces. Then Bulla yelled: “Copped, by heck!” and with an agility hardly credible in a man of his years, whipped out a revolver, and sprang out of the cabin. Instantly he was seized by three constables, and the four went swinging and lurching across the deck, Bulla fighting desperately to turn his weapon on his assailants. At the same moment Willis leaped to the door, and with his automatic levelled, shouted, “Hands up, all of you! You are covered from every quarter!”
 Henri and Fox, who were next the door, obeyed as if in a stupor, but Raymond’s hand flew out, and a bullet whistled past the inspector’s head. Instantly Willis fired, and with a scream the Frenchman staggered back.
 ===Chinese===
+
 突然，下层甲板上掀起一阵大乱。比米什发出一声示警的喊叫，随即被捂住；接着是一阵杂沓的脚步、一声枪响，还有激烈扭打的声音。
 舱里一时寂静，众人面面相觑，个个惊惶失色。随后布拉大叫一声：“乖乖，着了道儿了！”便以他这把年纪几乎令人难以置信的敏捷，唰地掏出左轮手枪，冲出舱去。他立刻被三名警员扑住，四个人在甲板上摇晃着、跌撞着扭作一团，布拉拼命想把枪口转向袭击他的人。与此同时，威利斯跃到门口，平端着自动手枪喝道：“全都举起手来！四面八方都有枪口对着你们！”
-亨利和福克斯挨着门边，茫然如梦地照办了；雷蒙德却猛地出手，一颗子弹嗖地擦过探长的头侧。威利斯当即还击，法国人惨叫一声，踉跄后退。
+亨利和福克斯挨着门边，茫然如梦地照办了；雷蒙却猛地出手，一颗子弹嗖地擦过探长的头侧。威利斯当即还击，法国人惨叫一声，踉跄后退。
 
 ===Original===
 It was the work of a few seconds for the remaining constables to dash in under the inspector’s pistol and handcuff the two men in the cabin, and Willis then turned to see how the contests on deck were faring. But these also were over. Both Beamish and Bulla, borne down by the weight of numbers, had been secured.
 The inspector next turned to examine Raymond. His shot had been well aimed. The bullet had entered the base of the man’s right thumb, and passed out through his wrist. His life was not in danger, but it would be many a long day before he would again fire a revolver.
 Four blasts on the *Girondin*’s horn recalled Willis’s car, and when, some three hours later, the last batch of prisoners was safely lodged in the Hull police station, Willis began to feel that the end of his labours was at last coming in sight.
 ===Chinese===
+
 余下的警员趁着探长枪口的掩护冲进舱去，给里面两人铐上手铐，前后不过几秒钟的事。威利斯随即转身去看甲板上的两场搏斗进行得如何。但那两场也已收场。比米什和布拉都已寡不敌众，被制服了。
-探长接着转身查看雷蒙德。他那一枪打得极准。子弹从那人右手拇指根部射入，从手腕穿了出去。性命无碍，只是距他再开左轮枪，还有漫长的时日要熬。
+探长接着转身查看雷蒙。他那一枪打得极准。子弹从那人右手拇指根部射入，从手腕穿了出去。性命无碍，只是距他再开左轮枪，还有漫长的时日要熬。
 *吉伦丁号*的汽笛响了四声，把威利斯的汽车召了回来。约莫三个钟头后，当最后一批囚犯被稳妥地关进赫尔警察局时，威利斯开始觉得，这番辛劳的尽头终于遥遥在望了。
 
 ===Original===
@@ -5865,8 +5921,9 @@ The arrests supplied the inspector with fresh material on which to work. As a re
 It seemed that the original idea of the fraud was Raymond’s. He looked round for a likely English partner, selected Archer, broached the subject to him, and found him willing to go in. Soon, from his dominating personality, Archer became the leader. Details were worked out, and the necessary confederates carefully chosen. Beamish and Bulla went in as partners, the four being bound together by their joint liability. The other three members were tools over whom the quartet had obtained some hold. In Coburn’s case, Archer learned of the defalcations in time to make the erring cashier his victim. He met the deficit in return for a signed confession of guilt and an I.O.U. for a sum that would have enabled the distiller to sell the other up, and ruin his home and his future.
 An incompletely erased address in a pocket diary belonging to Beamish led Willis to a small shop on the south side of London, where he discovered an assistant who had sold a square of black serge to two men, about the time of Coburn’s murder. The salesman remembered the transaction because his customers had been unable to describe what they wanted otherwise than by the word “cloth,” which was not the technical name for any of his commodities. The fabric found in the cab was identical to that on the roll this man stated he had used; moreover, he identified Beamish and Bulla as the purchasers.
 ===Chinese===
+
 这些落网之人为探长提供了可供追查的新材料。经过他对各囚犯以往三年间行踪的细致调查，坑木辛迪加的全部底细被一寸寸揭开，科伯恩谋杀案的种种细节也随之水落石出。
-看来，这场骗局最初的主意出自雷蒙德。他四处物色一个合适的英国合伙人，选中了阿彻，向他挑明了这件事，发现他乐意入伙。不久，凭着那凌驾众人的强势性格，阿彻做了头领。各项细节逐步敲定，必要的同党也经过细心挑选。比米什和布拉以合伙人身份入伙，四人被连带责任捆在一起。其余三名成员则是四人组抓了把柄在手里的工具。至于科伯恩，阿彻及时得知了他的亏空，便让这个失足的出纳做了自己的猎物。他替科伯恩补上亏空，换来一份签字画押的认罪书，和一张数目大得足以让他能把对方逼到变卖家产、毁掉其家庭与前程的借据。
+看来，这场骗局最初的主意出自雷蒙。他四处物色一个合适的英国合伙人，选中了阿彻，向他挑明了这件事，发现他乐意入伙。不久，凭着那凌驾众人的强势性格，阿彻做了头领。各项细节逐步敲定，必要的同党也经过细心挑选。比米什和布拉以合伙人身份入伙，四人被连带责任捆在一起。其余三名成员则是四人组抓了把柄在手里的工具。至于科伯恩，阿彻及时得知了他的亏空，便让这个失足的出纳做了自己的猎物。他替科伯恩补上亏空，换来一份签字画押的认罪书，和一张数目大得足以让他能把对方逼到变卖家产、毁掉其家庭与前程的借据。
 比米什的一本袖珍日记里有个擦得不彻底的地址，把威利斯引到伦敦南部的一家小店。他在那里找到一名店员，此人在科伯恩遇害前后卖过一块黑哔叽给两个男人。那售货员记得这笔买卖，因为两位顾客要买的东西，除了“布”这个字，竟无法说清自己要什么——而“布”并不是他店里任何一样货品的正式名称。在出租汽车里发现的那块料子，同此人声称自己当时裁过料的那匹布上的布料一模一样；不但如此，他还指认买主正是比米什和布拉。
 
 ===Original===

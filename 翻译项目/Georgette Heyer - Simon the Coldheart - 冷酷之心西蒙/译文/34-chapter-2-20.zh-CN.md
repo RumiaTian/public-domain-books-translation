@@ -110,8 +110,6 @@ Henry laughed.
 
 “那我便高兴了，”他说着，挥手叫他退下。
 
----
-
 ===Original===
 
 Ten days later Simon rode into Bayeux, the men of Beauvallet and some of Montlice behind him. As he came through the streets he was lustily cheered, and when he raised his hand in stiff salute, the cheers redoubled, and flowers were flung down before him, and caps tossed high in the air. So he came to Henry’s quarters, and straightway went to where Alan lodged.

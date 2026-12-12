@@ -40,13 +40,12 @@ He had begun to murmur, and the man on duty as night nurse for the ward came and
 “There’s nothing in this family business,” George told him confidentially. “Even George Washington is only something in a book.”
 
 ===Chinese===
+
 他开始喃喃出声，病房里值夜班的男护士走了过来，俯下身。
 
 “你要什么吗？”
 
-“这一家子的事业，里头什么名堂也没有，”乔治推心置腹地告诉他。“连乔治·华盛顿，也不过是书上的一点东西。”
-
----
+“家世门第这一套，里头什么名堂也没有，”乔治推心置腹地告诉他。“连乔治·华盛顿，也不过是书上的一点东西。”
 
 ===Original===
 … Eugene read a report of the accident in the next morning’s paper. He was on the train, having just left for New York, on business, and with less leisure would probably have overlooked the obscure item:
@@ -260,7 +259,8 @@ Eugene looked grave. “Does she mean her name is Belle?”
 “Perhaps,” he suggested, “she means that she was a belle.”
 
 ===Chinese===
-尤神色郑重起来。“她是说，她的名字叫贝尔（Belle）？”
+
+尤金神色郑重起来。“她是说，她的名字叫贝尔（Belle）？”
 
 “还差一点。她的名字长些。”
 
@@ -332,11 +332,12 @@ Mrs. Horner spoke languidly in her own voice: “Did you get anything satisfacto
 He paid her, went to his hotel, and thence to his train for home. Never did he so seem to move through a world of dream-stuff: for he knew that he was not more credulous than other men, and, if he could believe what he had believed, though he had believed it for no longer than a moment or two, what hold had he or any other human being on reality?
 
 ===Chinese===
+
 霍纳太太用她自己那副嗓子，有气无力地说：“你可得到了什么称心的东西？”她问。“我可实在巴望这回不像上一回那样——那回你生气了，就因为他们没能给你弄出点什么来。”
 
 “不，不，”他连忙说。“这一回不一样。有意思得很。”
 
-他付了钱，回到旅馆，又从那里上了回家的火车。他还从来没有像这样，仿佛在一团团梦的材料里穿行：因为他知道自己并不比别人更轻信，而既然他能够相信自己方才相信的事——哪怕信了不过一分一钟——那么，他，或者随便哪个人，对实在又能有什么把抓呢？
+他付了钱，回到旅馆，又从那里上了回家的火车。他还从来没有像这样，仿佛在一团团梦的材料里穿行：因为他知道自己并不比别人更轻信，而既然他能够相信自己方才相信的事——哪怕信了不过一两分钟——那么，他，或者随便哪个人，对实在又能有什么把抓呢？
 
 ===Original===
 His credulity vanished (or so he thought) with his recollection that it was he, and not the alleged “Lopa,” who had suggested the word “amber.” Going over the mortifying, plain facts of his experience, he found that Mrs. Horner, or the subdivision of Mrs. Horner known as “Lopa,” had told him to think of a bell and of a colour, and that being furnished with these scientific data, he had leaped to the conclusion that he spoke with Isabel Amberson!
@@ -346,11 +347,12 @@ For a moment he had believed that Isabel was *there*, believed that she was clos
 And as the train roared through the darkened evening he looked out beyond his window, and saw her as he had seen her on his journey, a few days ago—an ethereal figure flying beside the train, but now it seemed to him that she kept her face toward his window with an infinite wistfulness.
 
 ===Chinese===
+
 他的轻信消散了（他自己以为消散了），因为他想起来：说出“琥珀”这个词的，是他，而不是那位所谓的“洛帕”。把他这段经历的种种难堪而明白的事实盘了一遍，他发现：是霍纳太太，或者是霍纳太太那个名叫“洛帕”的分支，叫他去想一只铃铛和一种颜色；而这些科学资料一经供给，他就一跃跳到了那个结论——他是在同伊莎贝尔·安伯森说话！
 
 有那么一刻，他相信伊莎贝尔*就在那儿*，相信她就在他身边，哀恳着他——哀恳他“要和善”。可随着这份回想，一阵说不出的激动攫住了他。说到底，*她*岂不是当真同他说了话么？倘若他自己的、不为自己所知的意识，把怎样描出那位棕发棕眼的漂亮太太的图样，教给了那位“通灵人”不为自己所知的意识，这幅图样岂不仍是一幅真图样？而真正的伊莎贝尔——哦，她那真正的灵魂！——岂不正是从他自己的、对她的真切记忆里，向他呼唤的么？
 
-火车轰隆隆驶过暗下来的暮色，他望向窗外之外，又看见了她，如同几天前旅途上看见的那样——一个缥缈的身影，飞在火车近旁；只是这一回，在他看来，她的脸一直朝着他的车窗，带着无限的怅惘。
+火车轰隆隆驶过暗下来的暮色，他望向车窗之外，又看见了她，如同几天前旅途上看见的那样——一个缥缈的身影，飞在火车近旁；只是这一回，在他看来，她的脸一直朝着他的车窗，带着无限的怅惘。
 
 ===Original===
 … “To be kind!” If it had been Isabel, was that what she would have said? If she were anywhere, and could come to him through the invisible wall, what would be the first thing she would say to him?
@@ -360,13 +362,12 @@ Ah, well enough, and perhaps bitterly enough, he knew the answer to that questio
 … A redcap at the station, when he arrived, leaped for his bag, abandoning another which the Pullman porter had handed him. “Yessuh, Mist’ Morgan. Yessuh. You’ car waitin’ front the station fer you, Mist’ Morgan, suh!”
 
 ===Chinese===
+
 ……“要和善！”倘若那真是伊莎贝尔，她要说的会就是这个么？倘若她在什么地方，能穿过那道看不见的墙来到他跟前，她头一句话会对他说什么？
 
-啊，这个问题的答案，他知道得再透不过——或许也苦涩得再透不过！“要和善”——对乔吉和善！
+啊，这个问题的答案，他知道得再透不过——或许也苦涩得再透不过！“要和善”——对小乔治和善！
 
 ……他到站的时候，站台上一个红帽子蹿上来抢他的提包，把卧车侍者刚递给他的一只撇下了。“是的，老爷，摩根先生。是的，老爷。您的小车在车站前头候着您呢，摩根先生，老爷！”
-
----
 
 ===Original===
 And people in the crowd about the gates turned to stare, as he passed through, whispering, “*That’s Morgan.*”
@@ -402,6 +403,7 @@ Fanny met him in the upper corridor, and took him to an open door.
 He stopped on the threshold, startled; for, from the waxen face on the pillow, almost it seemed the eyes of Isabel herself were looking at him: never before had the resemblance between mother and son been so strong—and Eugene knew that now he had once seen it thus startlingly, he need divest himself of no bitterness “to be kind” to Georgie.
 
 ===Chinese===
+
 “是的，先生。”
 
 尤金一怔。“想来米纳弗先生的伤必定很重，”他说。
@@ -410,7 +412,7 @@ He stopped on the threshold, startled; for, from the waxen face on the pillow, a
 
 范妮在楼上的走廊里迎着他，把他领到一扇敞开的房门口。
 
-他在门槛上停住了，吃了一惊；枕上那张蜡白的脸抬起来，那双眼睛几乎就像伊莎贝尔本人的眼睛，正望着他：母子之间的相像，从来没有这样强烈过——尤金明白，如今既然这样惊心动魄地看在眼里，他已无须卸下分毫苦涩，就发得出那点“和善”来待乔吉了。
+他在门槛上停住了，吃了一惊；枕上那张蜡白的脸抬起来，那双眼睛几乎就像伊莎贝尔本人的眼睛，正望着他：母子之间的相像，从来没有这样强烈过——尤金明白，如今既然这样惊心动魄地看在眼里，他已无须卸下分毫苦涩，就发得出那点“和善”来待小乔治了。
 
 ===Original===
 George was startled, too. He lifted a white hand in a queer gesture, half forbidding, half imploring, and then let his arm fall back upon the coverlet. “You must have thought my mother wanted you to come,” he said, “so that I could ask you to—to forgive me.”

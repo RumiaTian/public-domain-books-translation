@@ -48,7 +48,7 @@ She was a baby farmer; he had guessed that. He opened another bundle hopefully. 
 
 ===Chinese===
 他猜想警方搜查过这个箱子，箱子里几乎塞满了用带子捆扎的小圆柱形包裹。亚麻布、粗棉布、棉布——把手伸进那堆东西，他的手指碰到了丝绸。这些包裹曾经是白色的，但不断的翻动和灰尘给它们留下了一种难以形容的色泽。他解开一个包裹打开。里面是一件孩子的棉质睡衣、一双小小的羊毛鞋和一条针织小披肩。鞋上别着一张纸片，上面用不识字的手迹写着：“拉尔斯太太（Mrs. Larse）的男孩，10天大，麻疹，9个月。”这就是拉尔斯太太男孩的始与终。“麻疹，9个月”就是他的墓志铭。
-她是个“婴儿农场主”（baby farmer）；他猜到了。他满怀希望地打开另一个包裹。这里面某处应该会有对伊丽莎白的提及。第二个包裹里只有一件粗棉布罩衫和一行手写的题字：“名叫利维（Leavey）的女婴，5天大，百日咳，6周。”他逐一展开这些小小的悲剧，很少有人在末尾没有用简洁的文字注明死亡证明。有些包裹里有两张纸，题字完全相同。他猜想这种重复是由于英格尔索恩太太那马虎随意的“记账”系统。
+她是个代养婴儿的人；他猜到了。他满怀希望地打开另一个包裹。这里面某处应该会有对伊丽莎白的提及。第二个包裹里只有一件粗棉布罩衫和一行手写的题字：“名叫利维（Leavey）的女婴，5天大，百日咳，6周。”他逐一展开这些小小的悲剧，很少有人在末尾没有用简洁的文字注明死亡证明。有些包裹里有两张纸，题字完全相同。他猜想这种重复是由于英格尔索恩太太那马虎随意的“记账”系统。
 
 ===Original===
 He had examined twelve and took out the thirteenth, wondering what potency there was in that lucky or unlucky number. The nightdress he unrolled was of the finest linen, the most expensive of all he had examined. The shawl was of heavy silk, and the microscopic shirt of the most delicate flannel. For some time he could not find the inscription, but eventually it was discovered inside the shawl. Only three words, but they set his heart beating:
@@ -79,7 +79,7 @@ He did not hide his disappointment; he was so full of his discovery that he had 
 公寓的窗户一片漆黑，但他记得他们挂着厚重的天鹅绒窗帘，可能已经拉上了。他按了门铃，等待着。没有回应。他又按了一次。接着，一个男人从附近的门厅出现，朝他踱步而来。
 “你找谁？”他用一种威严的语气问道。彼得猜他是个侦探。
 “我找莫恩小姐（Miss Maughan）。我是道利什（Dawlish）。”
-“哦，道利什，是的。莫恩小姐不在。她在芬奇利（Finchley）科尔德威尔警探（Inspector Coldwell）的家里。公寓里没人。”
+“哦，道利什，是的。莫恩小姐不在。她在芬奇利（Finchley）科尔德威尔探长（Inspector Coldwell）的家里。公寓里没人。”
 他没有掩饰自己的失望；他满脑子都是自己的发现，必须告诉某人。他必须见到她。侦探给了他警探的地址，他穿过查令十字路（Charing Cross Road），打算去地铁站。他走到路对面，接着，某种东西让他回头看了一眼她公寓的窗户。就在那一瞬间，他看到一道快速闪烁的光，仿佛有人打开了一盏手电筒，只亮了一瞬间就立刻熄灭了。
 
 ===Original===

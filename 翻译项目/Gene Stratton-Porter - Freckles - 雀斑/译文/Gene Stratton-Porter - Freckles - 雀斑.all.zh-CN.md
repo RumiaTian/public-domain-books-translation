@@ -352,10 +352,11 @@ Something big, black, and heavy came crashing through the swamp close to him, an
 Sounds that curdled his blood seemed to encompass him, and shapes of terror to draw closer and closer. Fear had so gained the mastery that he did not dare look behind him; and just when he felt that he would fall dead before he ever reached the clearing, came Duncan’s rolling call: “Freckles! Freckles!” A shuddering sob burst in the boy’s dry throat; but he only told Duncan that finding the wire down had caused the delay.
 
 ===Chinese===
+
 仿佛每一棵空心树里都有一只大猫头鹰在鸣叫，每一个树节孔里都有一只小的在尖啸。大牛蛙们鼓噪咆哮，却还不够震耳，盖不住那仿佛从每一丛灌木里传出的三声夜鹰（whip-poor-will）的哀啼。美洲夜鹰（nighthawk）挟着颤巍巍的叫声从他身边扫过，蝙蝠扑打着他的脸。一头游荡的野猫（wildcat）扑空了猎物，恼得尖声长啸。一只离群的狐狸嗥个不停，声声唤着它的伴侣。
 弗雷克尔斯后颈的头发根根倒竖，两条膝盖在身子底下直打晃。他看不清那些叫人胆寒的蛇是否盘在小道上；在这一片鼎沸的喧闹里，也听不出麦克莱恩叮嘱他留心细听的响尾蛇的响环声。他站在那里，吓得一动也不能动。气息从牙缝里嘘嘘地响。汗水顺着脸庞和身子，一道一道往下淌。
 一个又大又黑又沉的物事哗啦啦地穿过沼泽，直冲他身边而来，弗雷克尔斯惊叫一声，撒腿便跑——跑了多远他自己也不知道；直到最后他克制住了自己，才循原路折回。他咬紧牙关，身上的汗也收干了。回到起跑的地方，他转过身，迈着沉稳的步子沿林界线走下去。走了一程，他发觉自己只是在走路罢了，便重又直面那一片恐怖之海。快到圆木路时，每走一步，木棍便敲一敲铁丝，一步一试地探着走。
-令他血液凝冻的声响仿佛四面围拢，恐怖的形影越逼越近。恐惧彻底占了上风，他连头也不敢回；正当他觉得自己还没走到那片垦地就要倒毙的时候，传来了邓肯滚雷般的呼喊：“弗雷克尔斯！弗雷克尔斯！”一阵战栗的呜咽从少年干涩的喉咙里迸了出来；但他只对邓肯说，是发现铁丝倒了，才耽搁了这半天。
+令他血液凝冻的声响仿佛四面围拢，恐怖的形影越逼越近。恐惧彻底占了上风，他连头也不敢回；正当他觉得自己还没走到那片垦地就要倒毙的时候，传来了邓肯滚雷般的呼喊：「弗雷克尔斯！弗雷克尔斯！」一阵战栗的呜咽从少年干涩的喉咙里迸了出来；但他只对邓肯说，是发现铁丝倒了，才耽搁了这半天。
 
 ===Original===
 The next morning he started on time. Day after day, with his heart pounding, he ducked, dodged, ran when he could, and fought when he was brought to bay. If he ever had an idea of giving up, no one knew it; for he clung to his job without the shadow of wavering. All these things, in so far as he guessed them, Duncan, who had been set to watch the first weeks of Freckles’ work, carried to the Boss at the south camp; but the innermost, exquisite torture of the thing the big Scotchman never guessed, and McLean, with his finer perceptions, came only a little closer.
@@ -387,8 +388,9 @@ Then Freckles added to wheat and crumbs, every scrap of refuse food he could fin
 So the winter passed. Every week McLean rode to the Limberlost; never on the same day or at the same hour. Always he found Freckles at his work, faithful and brave, no matter how severe the weather.
 
 ===Chinese===
+
 于是弗雷克尔斯开始施展他的魔法。他清理出一片草甸，一天两次摆下鸟儿的筵席。到十二月中旬，凛冽的冬风已把草丛灌木上的种子大多刮落。雪下了下来，盖住沼泽，吃食又稀少又难寻。鸟儿们等不得弗雷克尔斯转过身去，便扑上来抢他备下的口粮。几个星期之后，它们就朝垦地飞来迎他了。一月里天气最酷烈的那几天，它们每天早晨都飞到半路上来接他，像鸽子似的绕着他扑腾，一路陪到喂食场。没到二月，它们已跟他熟到、也饿到了这个地步：肯落在他头上肩上，那些没正形的松鸦还要来翻他的口袋。
-于是弗雷克尔斯在麦粒和面包屑之外，又添上小木屋里找得到的一切残食。他给他的宠儿们送去苹果皮、芜菁皮、土豆皮、散落的白菜叶和胡萝卜，把带着零星肥肉和筋头巴脑的肉骨头拴在灌木上。一天早晨，他到喂食场到得格外早，看见一只艳丽的红雀和一只兔子并排蹲着，亲亲热合同啃一片白菜叶；这情景顿时让他开了窍：把原先给邓肯的孩子们攒下的坚果敲开来喂松鼠，好把它们也收进自己的家眷。不多久，松鼠们也招之即来了——红的、灰的、黑的；跟着他又满心发起急来：自己竟不认得它们的名字，也不知道它们的习性。
+于是弗雷克尔斯在麦粒和面包屑之外，又添上小木屋里找得到的一切残食。他给他的宠儿们送去苹果皮、芜菁皮、土豆皮、散落的白菜叶和胡萝卜，把带着零星肥肉和筋头巴脑的肉骨头拴在灌木上。一天早晨，他到喂食场到得格外早，看见一只艳丽的红雀和一只兔子并排蹲着，亲亲热热同啃一片白菜叶；这情景顿时让他开了窍：把原先给邓肯的孩子们攒下的坚果敲开来喂松鼠，好把它们也收进自己的家眷。不多久，松鼠们也招之即来了——红的、灰的、黑的；跟着他又满心发起急来：自己竟不认得它们的名字，也不知道它们的习性。
 冬天就这样过去了。麦克莱恩每星期都骑马来林伯洛斯特；日子从不固定，时辰也从不重样。不论天气多么严酷，他回回都看见弗雷克尔斯守在岗位上，尽忠职守，勇敢无畏。
 
 ===Original===
@@ -397,9 +399,10 @@ That winter held the first hours of real happiness in Freckles’ life. He was f
 Mrs. Duncan showed him that individual kindness for which his hungry heart was longing. She had a hot drink ready for him when he came from a freezing day on the trail. She knit him a heavy mitten for his left hand, and devised a way to sew and pad the right sleeve that protected the maimed arm in bitter weather. She patched his clothing﻿—frequently torn by the wire﻿—and saved kitchen scraps for his birds, not because she either knew or cared anything about them, but because she herself was close enough to the swamp to be touched by its utter loneliness. When Duncan laughed at her for this, she retorted: “My God, mannie, if Freckles hadna the birds and the beasts he would be always alone. It was never meant for a human being to be so solitary. He’d get touched in the head if he hadna them to think for and to talk to.”
 
 ===Chinese===
+
 这少年挣下的工钱，是他平生头一笔钱；老板向他讲明，这笔钱可以稳稳当当存在银行里，只消带走一张写明数目的纸片，于是每逢发薪日，他都径直去存上一笔，只留下膳宿衣著刚够用的数目。这笔钱拿来做什么用，他自己也不知道；但只要想到它在那里——它是他的，想什么时候要就什么时候能拿到手——他便觉出一种自由，一种力量。他学着麦克莱恩的样子，买了一本小小的袖珍账簿，挣来的每一美元、花掉的每一分钱，都仔仔细细记上去。他开销既小，老板发给他的工钱又慷慨，那一小笔积蓄长起来之快，真叫人吃惊。
 那个冬天里，有弗雷克尔斯平生最初几小时的真正的幸福。他自由了。他尽忠做着男子汉的活计，无论雨雪冰霜、狂风怒号，一日不歇。他攒下一副了不起的筋骨，自食其力，还有了储蓄。工队里的人和那一带的乡邻个个知道，他受着麦克莱恩的庇护——麦克莱恩是个有势力的人——这就替弗雷克尔斯在许多方面把路铺平了。
-邓肯太太（Mrs. Duncan）对他怀着一种他饥渴的心久所渴慕的、体己的慈爱。他在小道上冻了一整天回来，总有一杯热腾腾的饮料给他备着。她给他左手织了一只厚厚的手闷子，又想出法子把右边袖子缝棉加衬，好教那条残臂在苦寒天气里不受亏。她替他补衣裳——衣裳常叫铁丝刮破——还替他的鸟儿攒下厨房里的下脚；倒不是她认得那些鸟、把它们放在心上，只因她自己离沼泽够近，也叫那份彻骨的孤寂给触着了。邓肯为这个取笑她，她回敬道：“老天爷，老伙计！弗雷克勒斯要是没有这些鸟儿野兽，就得永远孤零零一个人。造化从来不容许一个人这样孤单地活着。要是没有它们给他操心、陪他说话，他脑子是会出毛病的。”
+邓肯太太（Mrs. Duncan）对他怀着一种他饥渴的心久所渴慕的、体己的慈爱。他在小道上冻了一整天回来，总有一杯热腾腾的饮料给他备着。她给他左手织了一只厚厚的手闷子，又想出法子把右边袖子缝棉加衬，好教那条残臂在苦寒天气里不受亏。她替他补衣裳——衣裳常叫铁丝刮破——还替他的鸟儿攒下厨房里的下脚；倒不是她认得那些鸟、把它们放在心上，只因她自己离沼泽够近，也叫那份彻骨的孤寂给触着了。邓肯为这个取笑她，她回敬道：「老天爷，老伙计！弗雷克尔斯要是没有这些鸟儿野兽，就得永远孤零零一个人。造化从来不容许一个人这样孤单地活着。要是没有它们给他操心、陪他说话，他脑子是会出毛病的。」
 
 ===Original===
 “How much answer do ye think he gets to his talkin’, lass?” laughed Duncan.
@@ -408,10 +411,11 @@ Duncan walked away appearing very thoughtful. The next morning he gave an ear fr
 “Me chickens!” he said. “Why didn’t I ever think of that before? Of course they are! They are just little, brightly colored cocks and hens! But ‘wild’ is no good. What would you say to me ‘wild chickens’ being a good deal tamer than yours here in your yard?”
 
 ===Chinese===
-“你看他那些话能得着几分回音，丫头？”邓肯笑道。
-“他得着的回音，能让眼睛亮着，心快活着，还能让两只脚忠心耿耿，走完他给它们安排下的那条崎岖路。”邓肯太太一本正经地答道。
-邓肯走开了，一副若有所思的样子。第二天早晨，他从正剥着喂自家鸡的玉米里抽出一穗，给了弗雷克尔斯，叫他捎去给林伯洛斯特里他那些野鸡。弗雷克勒斯欢畅地笑了。
-“俺的鸡！”他说。“俺以前怎么就没想到呢？可不是嘛！它们可不就是一群花花绿绿的小公鸡小母鸡！不过‘野’字可不对劲儿。俺那些‘野鸡’比你院子里的这些还驯得多，你说这话该怎么说？”
+
+「你看他那些话能得着几分回音，丫头？」邓肯笑道。
+「他得着的回音，能让眼睛亮着，心快活着，还能让两只脚忠心耿耿，走完他给它们安排下的那条崎岖路。」邓肯太太一本正经地答道。
+邓肯走开了，一副若有所思的样子。第二天早晨，他从正剥着喂自家鸡的玉米里抽出一穗，给了弗雷克尔斯，叫他捎去给林伯洛斯特里他那些野鸡。弗雷克尔斯欢畅地笑了。
+「俺的鸡！」他说。「俺以前怎么就没想到呢？可不是嘛！它们可不就是一群花花绿绿的小公鸡小母鸡！不过『野』字可不对劲儿。俺那些『野鸡』比你院子里的这些还驯得多，你说这话该怎么说？」
 
 ===Original===
 “Hoot, lad!” cried Duncan.
@@ -420,10 +424,11 @@ Duncan walked away appearing very thoughtful. The next morning he gave an ear fr
 “I dare you to come see!” retorted Freckles.
 
 ===Chinese===
-“嗬，娃儿！”邓肯叫道。
-“叫你的鸡落到你头上、从你手心里口袋里吃食，”弗雷克尔斯将了他一军。
-“快把你的神仙故事讲给小家伙们听去吧！他们正是一听就信的年纪，”邓肯说。“你编的故事再大也白搭——他们听了，还要嚷嚷着叫你编个更大的。”
-“你敢不敢来看看！”弗雷克尔斯回敬道。
+
+「嗬，娃儿！」邓肯叫道。
+「叫你的鸡落到你头上、从你手心里口袋里吃食，」弗雷克尔斯将了他一军。
+「快把你的神仙故事讲给小家伙们听去吧！他们正是一听就信的年纪，」邓肯说。「你编的故事再大也白搭——他们听了，还要嚷嚷着叫你编个更大的。」
+「你敢不敢来看看！」弗雷克尔斯回敬道。
 
 ===Original===
 “Take ye!” said Duncan. “If ye make juist ane bird licht on your heid or eat frae your hand, ye are free to help yoursel’ to my corncrib and wheat bin the rest of the winter.”
@@ -432,10 +437,11 @@ Freckles sprang in air and howled in glee.
 “I’ll come next Sabbath,” said Duncan. “And I’ll believe the birds of the Limberlost are tame as barnyard fowl when I see it, and no sooner!”
 
 ===Chinese===
-“就这么定！”邓肯说。“只要你叫哪怕一只鸟落到你头顶上，或是从你手里吃食，这个冬天剩下的日子，我的玉米仓和小麦柜，你尽管随便取用。”
+
+「就这么定！」邓肯说。「只要你叫哪怕一只鸟落到你头顶上，或是从你手里吃食，这个冬天剩下的日子，我的玉米仓和小麦柜，你尽管随便取用。」
 弗雷克尔斯一蹦老高，乐得直欢呼。
-“哦，邓肯！你这人可太好说话啦，”他嚷道。“你几时来？”
-“我下个安息日来，”邓肯说。“林伯洛斯特的鸟儿跟场院里的家禽一样驯——这话我得亲眼见了才信，早一天都不成！”
+「哦，邓肯！你这人可太好说话啦，」他嚷道。「你几时来？」
+「我下个安息日来，」邓肯说。「林伯洛斯特的鸟儿跟场院里的家禽一样驯——这话我得亲眼见了才信，早一天都不成！」
 
 ===Original===
 After that Freckles always spoke of the birds as his chickens, and the Duncans followed his example. The very next Sabbath, Duncan, with his wife and children, followed Freckles to the swamp. They saw a sight so wonderful it will keep them talking all the remainder of their lives, and make them unfailing friends of all the birds.
@@ -444,10 +450,11 @@ At their feeding-ground Freckles set down his old pail of scraps and swept the s
 Then Freckles scattered his store. At once the ground resembled the spread mantle of Montezuma, except that this mass of gaily colored feathers was on the backs of living birds. While they feasted, Duncan gripped his wife’s arm and stared in astonishment; for from the bushes and dry grass, with gentle cheeping and queer, throaty chatter, as if to encourage each other, came flocks of quail. Before anyone saw it arrive, a big gray rabbit sat in the midst of the feast, contentedly gnawing a cabbage-leaf.
 
 ===Chinese===
-从此弗雷克尔斯说起那些鸟，总管它们叫“俺的鸡”，邓肯一家也依样跟着叫。就在下一个安息日，邓肯带着妻儿，跟着弗雷克尔斯进了沼泽。他们见着的那一幕实在奇妙，够他们念叨后半辈子，也够叫他们一辈子做众鸟不离不弃的朋友。
+
+从此弗雷克尔斯说起那些鸟，总管它们叫「俺的鸡」，邓肯一家也依样跟着叫。就在下一个安息日，邓肯带着妻儿，跟着弗雷克尔斯进了沼泽。他们见着的那一幕实在奇妙，够他们念叨后半辈子，也够叫他们一辈子做众鸟不离不弃的朋友。
 弗雷克尔斯的鸡早在垦地边上候着他了。它们绕着他的头顶，把霜天的空气裁成一道道绯红、湛蓝与乌黑的弧线圆圈。它们一只只从弗雷克尔斯身边互相追赶着飞开，又一只只贴着他自家掠得那样近，张开的翅膀都扫着他的身子。
 到了喂食场，弗雷克尔斯放下那口盛残食的旧桶，拿一把用树枝现扎的扫帚，扫出小小一块平地。他刚一转身，鸟儿们便围拢到食物上，抢了残食就往最近的灌木丛里叼。几只胆子最大的——一只大乌鸦和两只松鸦——索性落上桶沿，从容大嚼；头顶的小枝上，一只迟迟不敢下场的红雀憋着一肚子火，骂个不休。
-随后弗雷克尔斯撒开他带的口粮。刹那间，地面就像铺开了蒙特祖马（Montezuma）的羽氅，只是这一大片斑斓彩羽，是披在活鸟背上的。众鸟大嚼之际，邓肯紧紧抓住妻子的胳膊，瞪大了眼睛；只见一丛丛灌木和干草里，伴着轻轻的啾鸣和古怪的喉音絮语——仿佛在互相壮胆——走出来一群群鹌鹑。
+随后弗雷克尔斯撒开他带的口粮。刹那间，地面就像铺开了蒙特祖马（Montezuma）的羽氅，只是这一大片斑斓彩羽，是披在活鸟背上的。众鸟大嚼之际，邓肯紧紧抓住妻子的胳膊，瞪大了眼睛；只见一丛丛灌木和干草里，伴着轻轻的啾鸣和古怪的喉音絮语——仿佛在互相壮胆——走出来一群群鹌鹑。还没等谁瞧见它是怎么来的，一只灰色大兔子已坐在筵席当间，心满意足地啃起一片白菜叶来。
 
 ===Original===
 “Weel, I be drawed on!” came Mrs. Duncan’s tense whisper.
@@ -456,10 +463,11 @@ Lastly Freckles removed his cap. He began filling it with handfuls of wheat from
 “Weel, I’m beat,” muttered Duncan, forgetting the silence imposed on his wife. “I’ll hae to give in. ‘Seein’ is believin’.’ A man wad hae to see that to believe it. We mauna let the Boss miss that sight, for it’s a chance will no likely come twice in a life. Everything is snowed under and thae craturs near starved, but trustin’ Freckles that complete they are tamer than our chickens. Look hard, bairns!” he whispered. “Ye winna see the like o’ yon again, while God lets ye live. Notice their color against the ice and snow, and the pretty skippin’ ways of them! And spunky! Weel, I’m heat fair!”
 
 ===Chinese===
-“哎呀，俺可开了眼了！”传来邓肯太太紧绷绷的耳语。
-“嘘——嘘，”邓肯小声止住她。
+
+「哎呀，俺可开了眼了！」传来邓肯太太紧绷绷的耳语。
+「嘘——嘘，」邓肯小声止住她。
 最后，弗雷克尔斯摘下帽子，开始一把一把从口袋里掏出麦粒往帽子里盛。食谷的鸟儿们像一群家鸽，嗡的一声在他四周腾起。它们落上他的手臂和帽子；饥饿当头，什么小心都忘了个干净，一只鲜亮的雄红雀和一只同样花哨的松鸦，竟为他头顶上的一个落点争斗起来。
-“哎呀，俺服了，”邓肯喃喃道，忘了自己方才还嘱咐妻子别出声。“俺只好认输。‘眼见为实。’这样的场面，不亲眼瞧见是断乎不能信的。咱们千万别让老板错过这一景，这样的机缘，一辈子怕也难逢第二回。天底下全叫雪埋了，这些小东西眼看要饿死，可它们信弗雷克尔斯信到这个地步，竟比咱家的鸡还驯。仔细看，娃儿们！”他悄声道。“只要上帝还叫你们活着，这样的景致再也见不着第二回了。瞧它们衬着冰雪的颜色，瞧它们那轻盈蹦跳的身法！还有那股子精气神！哎呀，俺浑身都热了！”
+「哎呀，俺服了，」邓肯喃喃道，忘了自己方才还嘱咐妻子别出声。「俺只好认输。『眼见为实。』这样的场面，不亲眼瞧见是断乎不能信的。咱们千万别让老板错过这一景，这样的机缘，一辈子怕也难逢第二回。天底下全叫雪埋了，这些小东西眼看要饿死，可它们信弗雷克尔斯信到这个地步，竟比咱家的鸡还驯。仔细看，娃儿们！」他悄声道。「只要上帝还叫你们活着，这样的景致再也见不着第二回了。瞧它们衬着冰雪的颜色，瞧它们那轻盈蹦跳的身法！还有那股子精气神！哎呀，俺浑身都热了！」
 
 ===Original===
 Freckles emptied his cap, turned his pockets and scattered his last grain. Then he waved his watching friends goodbye and started down the timberline.
@@ -468,10 +476,11 @@ A week later, Duncan and Freckles arose from breakfast to face the bitterest mor
 “It’s for yours, Freckles,” she said. “I was afeared this cold weather they wadna lay good without a warm bite now and then.”
 
 ===Chinese===
+
 弗雷克尔斯倒空帽子，翻出口袋，撒下最后一把麦粒。然后他朝注视着他的朋友们挥手作别，沿林界线走下去了。
 一星期后，邓肯和弗雷克尔斯用过早饭，起身去迎这个冬天最凛冽的一个早晨。弗雷克尔斯戴暖了帽子、套好手套，走到厨房角落去取他的残食桶，却发现桶顶上搁着一大盘冒着热气的煮麦子。他转过身来望着邓肯太太，满脸放光。
-“这热乎的吃食，您是给俺的鸡备的，还是给您的鸡备的？”他问。
-“是给你的，弗雷克尔斯，”她说。“天这么冷，我生怕它们不时不时吃口热乎的，就下不好蛋了。”
+「这热乎的吃食，您是给俺的鸡备的，还是给您的鸡备的？」他问。
+「是给你的，弗雷克尔斯，」她说。「天这么冷，我生怕它们不时不时吃口热乎的，就下不好蛋了。」
 
 ===Original===
 Duncan laughed as he stepped to the other room for his pipe; but Freckles faced Mrs. Duncan with a trace of every pang of starved mother-hunger he ever had suffered written large on his homely, splotched, narrow features.
@@ -480,10 +489,11 @@ Mrs. Duncan attempted an echo of her husband’s laugh.
 “Lord love the lad!” she exclaimed. “Why, Freckles, are ye no bright enough to learn without being taught by a woman that I am your mither? If a great man like yoursel’ dinna ken that, learn it now and ne’er forget it. Ance a woman is the wife of any man, she becomes wife to all men for having had the wifely experience she kens! Ance a man-child has beaten his way to life under the heart of a woman, she is mither to all men, for the hearts of mithers are everywhere the same. Bless ye, laddie, I am your mither!”
 
 ===Chinese===
+
 邓肯到隔壁屋里去取烟斗，一路笑着；弗雷克尔斯却正对着邓肯太太，他那张相貌平常、又窄又多斑点的脸上，明明白白写着他此生饱尝过的每一阵渴念亲娘的痛楚。
-“啊，俺多想您就是俺的亲娘！”他喊道。
+「啊，俺多想您就是俺的亲娘！」他喊道。
 邓肯太太想跟着丈夫笑一声，却没有笑出来。
-“上帝疼这个孩子！”她脱口喊道。“嗐，弗雷克尔斯，难道你还不够能干、非得一个女人来点破，才知道俺是你娘吗？像你这样一条大汉若还不明白这个，那就趁现在弄明白，一辈子也别忘。一个女人但凡做过哪个男人的妻子，凭着她做妻子的那份阅历，她便成了天下男人的妻子！一个男娃娃但凡在女人的心口底下闯出一条命来，她便是天下男人的娘——因为做娘的心，天底下处处都是一样的。上帝保佑你，孩子，俺就是你的娘！”
+「上帝疼这个孩子！」她脱口喊道。「嗐，弗雷克尔斯，难道你还不够能干、非得一个女人来点破，才知道俺是你娘吗？像你这样一条大汉若还不明白这个，那就趁现在弄明白，一辈子也别忘。一个女人但凡做过哪个男人的妻子，凭着她做妻子的那份阅历，她便成了天下男人的妻子！一个男娃娃但凡在女人的心口底下闯出一条命来，她便是天下男人的娘——因为做娘的心，天底下处处都是一样的。上帝保佑你，孩子，俺就是你的娘！」
 
 ===Original===
 She tucked the coarse scarf she had knit for him closer over his chest and pulled his cap lower over his ears, but Freckles, whipping it off and holding it under his arm, caught her rough, reddened hand and pressed it to his lips in a long kiss. Then he hurried away to hide the happy, embarrassing tears that were coming straight from his swelling heart.
@@ -492,9 +502,10 @@ Mrs. Duncan, sobbing unrestrainedly, swept into the adjoining room and threw he
 Duncan’s arms closed convulsively around his wife. With a big, brown hand he lovingly stroked her rough, sorrel hair.
 
 ===Chinese===
+
 她替他把亲手织的那条粗围巾往胸口掖得更紧，又把他的帽子往下拉了拉，盖住耳朵；弗雷克尔斯却一把将帽子扯下来夹在腋下，捉起她那只粗糙发红的手，久久地按在自己的唇上。随后他急急走开，好去藏起那阵直往上涌的、又欢喜又害臊的眼泪——那是一颗涨满的心里，直截了当涌出来的。
 邓肯太太再也忍不住呜咽，一阵风似的冲进隔壁房间，扑进邓肯怀里。
-“啊，可怜的孩子！”她哭着说。“啊，可怜这渴娘的孩子！他叫俺的心都碎了！”
+「啊，可怜的孩子！」她哭着说。「啊，可怜这渴娘的孩子！他叫俺的心都碎了！」
 邓肯的双臂紧紧搂住妻子。他用一只棕色的大手，怜爱地抚着她那头粗糙的红发。
 
 ===Original===
@@ -505,11 +516,12 @@ Sarah Duncan stood alone in the middle of her two-roomed log cabin and lifted a 
 “Pretty-lookin’ things ye are!” she whispered. “But ye hae juist been kissed. And by such a man! Fine as God ever made at His verra best. Duncan wouldna trade wi’ a king! Na! Nor I wadna trade with a queen wi’ a palace, an’ velvet gowns, an’ diamonds big as hazelnuts, an’ a hundred visitors a day into the bargain. Ye’ve been that honored I’m blest if I can bear to souse ye in dishwater. Still, that kiss winna come off! Naething can take it from me, for it’s mine till I dee. Lord, if I amna proud! Kisses on these old claws! Weel, I be drawed on!”
 
 ===Chinese===
-“莎拉（Sarah），你是个好女人！”他说。“你是个了不得的好女人！你有一种本事，逢到节骨眼上便脱口而出，像主的众先知受了默示一般。这话要是搁到我身上，我也会把我知道的滋味都受一遍，也急着想把话说得妥帖；可是见鬼，我准得结结巴巴、颠三倒四，一句于人有益的话也吐不出来。可你呢，莎拉！你瞧见他的脸了没有，婆娘？你打发他走的时候，他那模样，就像有一道圣洁的白光拂过他身上、落定在他身上了。你叫那孩子走得那份欢天喜地，人间的言语都形容不尽，莎拉。你叫我多么替你骄傲！随你举出哪一位国王来，我也绝不拿你，加上我在林伯洛斯特的那份家业，去同他换。”
+
+「莎拉（Sarah），你是个好女人！」他说。「你是个了不得的好女人！你有一种本事，逢到节骨眼上便脱口而出，像主的众先知受了默示一般。这话要是搁到我身上，我也会把我知道的滋味都受一遍，也急着想把话说得妥帖；可是见鬼，我准得结结巴巴、颠三倒四，一句于人有益的话也吐不出来。可你呢，莎拉！你瞧见他的脸了没有，婆娘？你打发他走的时候，他那模样，就像有一道圣洁的白光拂过他身上、落定在他身上了。你叫那孩子走得那份欢天喜地，人间的言语都形容不尽，莎拉。你叫我多么替你骄傲！随你举出哪一位国王来，我也绝不拿你，加上我在林伯洛斯特的那份家业，去同他换。」
 他松开怀抱，两只沉重的大手各按住她一边肩膀，直直地望进她的眼睛。
-“你是头一流的，莎拉！顶顶好的头一流！”他说。
+「你是头一流的，莎拉！顶顶好的头一流！」他说。
 莎拉·邓肯独自站在她那两间屋的木屋正中，举起一双瘦骨嶙峋、爪子似的手——这双手，叫滚热的水泡得通红，叫寒天冻得皴裂，叫同沼泽淤泥的常年厮打染上道道黑痕，叫炉火烧得结了茧——怔怔地端详着它们。
-“你们这模样儿，可真俊俏！”她悄声道。“可你们方才偏偏叫人亲过了。还是这么一个人亲的！上帝使出他十足的功夫、攒着劲儿造出来的头等人物。邓肯不肯拿你换国王！是不换！俺也不拿你们换王后——哪怕她有宫殿，有天鹅绒的裙子，有榛子那么大的钻石，外带一天一百位客人来道贺。你们享了这样的体面，俺真是舍不得再把你们摁进洗碗水里去。再说，那一吻也洗不掉啦！什么也夺它不走，因为到俺闭眼那天为止，它都是俺的。主啊，瞧俺多风光！这样一双老爪子上，落了吻！哎呀，俺可真是开了眼了！”
+「你们这模样儿，可真俊俏！」她悄声道。「可你们方才偏偏叫人亲过了。还是这么一个人亲的！上帝使出他十足的功夫、攒着劲儿造出来的头等人物。邓肯不肯拿你换国王！是不换！俺也不拿你们换王后——哪怕她有宫殿，有天鹅绒的裙子，有榛子那么大的钻石，外带一天一百位客人来道贺。你们享了这样的体面，俺真是舍不得再把你们摁进洗碗水里去。再说，那一吻也洗不掉啦！什么也夺它不走，因为到俺闭眼那天为止，它都是俺的。主啊，瞧俺多风光！这样一双老爪子上，落了吻！哎呀，俺可真是开了眼了！」
 
 ## III Wherein a feather falls and a soul is born. / ## III 本章一根羽毛落下，一个灵魂降生。
 
@@ -577,11 +589,12 @@ The minutes passed. Freckles’ steady gaze never wavered. Without realizing it,
 Freckles was whispering to himself for fear of disturbing the moth. It began a systematic exercise of raising and lowering its exquisite wings to dry them and to establish circulation. The boy realized that soon it would be able to spread them and sail away. His long-coming soul sent up its first shivering cry.
 
 ===Chinese===
+
 「那里头有个东西想出来哪，」他喃喃道。「不知道俺能不能帮它一把？俺看还是别伸手的好。要是俺没恰好打这儿过，本来也不会有谁来管，俺瞎帮忙，说不定反倒害了它。它是——它是——哎呀，乖乖！它这是在出生哪！」
 
 弗雷克尔斯惊得倒吸一口气。蛾子钻出茧口，摇摇晃晃、扭来扭去地往树上爬。它绕过一根枝子，扒在枝条底下，他看得目瞪口呆，说不出话来。好一个胖嘟嘟的大身子，差不多有他的拇指那么大，白得像雪——弗雷克尔斯生平没见过那样的雪白。额上一道娇嫩的淡紫，脚也是同一种颜色；头上一对羽角，活像两小株麦秆色的蕨草；肩头垂着一对湿漉漉、皱巴巴的翅膀。弗雷克尔斯屏息凝望，看得它们渐渐舒展、垂落、着上颜色，一些小小的椭圆斑纹开始显了出来。
 
-一分一分局过去。弗雷克尔斯凝定的目光一瞬不移。不知不觉间，他已经急切牵挂得浑身发颤。看着眼前这一幕，他屏住气，轻声惊叹：「它要飞了。」早晨的太阳照在蛾子身上，晒干它天鹅绒似的绒毛，暖空气又把它吹得蓬松。长得飞快的翅膀开始透出最娇嫩的绿色，前缘的翅脉泛着淡紫，还有透明的眼形斑纹，镶着红、褐、黑几道细边，拖着两条长长的、脆生生的飘带。
+一分一秒过去。弗雷克尔斯凝定的目光一瞬不移。不知不觉间，他已经急切牵挂得浑身发颤。看着眼前这一幕，他屏住气，轻声惊叹：「它要飞了。」早晨的太阳照在蛾子身上，晒干它天鹅绒似的绒毛，暖空气又把它吹得蓬松。长得飞快的翅膀开始透出最娇嫩的绿色，前缘的翅脉泛着淡紫，还有透明的眼形斑纹，镶着红、褐、黑几道细边，拖着两条长长的、脆生生的飘带。
 
 弗雷克尔斯怕惊动了蛾子，声音低成了自言自语。蛾子开始有板有眼地操练起来，把那对精巧的翅膀一抬一落，好晾干它们，好让血脉通畅。少年明白，用不了多久它就能展开翅膀飞走了。他那姗姗来迟的灵魂，发出了第一声颤巍巍的呼喊。
 
@@ -1036,11 +1049,12 @@ The eldest boy turned a somersault for every extra, while the baby, trying to fo
 
 When Freckles started for the trail next morning, the shining new specimen-box flashed on his back. The black “chicken,” a mere speck in the blue, caught the gleam of it. The folded net hung beside the boy’s hatchet, and the bird book was in the box. He walked the line and tested each section scrupulously, watching every foot of the trail, for he was determined not to slight his work; but if ever a boy “made haste slowly” in a hurry, it was Freckles that morning. When at last he reached the space he had cleared and planted around his case, his heart swelled with the pride of possessing even so much that he could call his own, while his quick eyes feasted on the beauty of it.
 ===Chinese===
+
 每翻出一样新宝贝，弗雷克尔斯都要嚷一声：「快看看这个，怎么样！」
 
 邓肯太太跟着叫：「乖乖，可开了眼了！」
 
-每多出一样，老大就翻一个筋斗；最小的那个学着哥哥的样子，缩成一团朝旁边一扑，正磕在他妈撬箱盖用的斧子上，划破了脚。这一下大家都收敛了，把书搬进屋去。邓肯太太在自己壁橱里腾出一层顶格的架子专放它们，搁得高高的，好动的 小 手指头们再也够不着。
+每多出一样，老大就翻一个筋斗；最小的那个学着哥哥的样子，缩成一团朝旁边一扑，正磕在他妈撬箱盖用的斧子上，划破了脚。这一下大家都收敛了，把书搬进屋去。邓肯太太在自己壁橱里腾出一层顶格的架子专放它们，搁得高高的，好动的小手指头们再也够不着。
 
 第二天早晨弗雷克尔斯动身去小道时，崭新的标本箱在他背上一闪一闪。那只黑色的「鸡」，青天里不过一粒黑点儿，也接住了那一闪光。折拢的网子挂在他那把小斧子旁边，鸟类书就装在箱子里。他沿线巡查，一节一节铁丝都不含糊地试过，眼睛盯着小道的每一尺每一寸，因为他打定主意不肯怠慢差事；可是天底下若有哪个孩子风风火火地「慢慢地赶紧」，那就是这天早晨的弗雷克尔斯。好容易走到他在箱子四周清出来的那片空地，他的心膨胀起来——哪怕只拥有这么一小片能称为自己的东西，也够他骄傲的——而他那双锐利的眼睛，早把这一切的美色饱餐了一顿。
 
@@ -1051,9 +1065,10 @@ To the left he had discovered a queer natural arrangement of the trees, that gre
 
 On either side of the trees that constituted the first arch of this dim vista of the swamp he planted ferns that grew waist-high thus early in the season, and so skilfully the work had been done that not a frond drooped because of the change. Opposite, he cleared a space and made a flower bed. He filled one end with every delicate, lacy vine and fern he could transplant successfully. The body of the bed was a riot of color. Here he set growing dainty blue-eyed-Marys and blue-eyed grass side by side. He planted harebells; violets, blue, white, and yellow; wild geranium, cardinal-flower, columbine, pink snake’s mouth, buttercups, painted trilliums, and orchis. Here were bloodroot, moccasin-flower, hepatica, pitcher-plant, Jack-in-the-pulpit, and every other flower of the Limberlost that was in bloom or bore a bud presaging a flower. Every day saw the addition of new specimens. The place would have driven a botanist wild with envy.
 ===Chinese===
+
 他造出了一间宽敞的屋子，箱子的门正好嵌齐其中一面墙。三面墙上，野玫瑰的佳丽大丛攀上树的低枝。墙体一部分是锦葵，一部分是桤木、山楂、柳树和山茱萸。再往下，粉淡的绵羊月桂（sheep-laurel）和黄色的贯叶连翘（St. John’s wort）填成厚实的一片，菟丝子（dodder）琥珀色的细丝到处缠绕交织。一侧沼泽逼得很近，香蒲（cattails）长得蓬蓬勃勃。香蒲跟前，他移栽了一排凤眼莲，蓝盈盈的花开得纹丝未动；地势再往高里去、当作他的地板的地方，是一排狐火，眼看就要开了。
 
-左边他发现树木有一种古怪的天生排布——棵棵长成巨木，栽在一处渐渐收窄的空间里，于是一道长长的空旷远景一直伸展出去，直到没入沼泽幽暗的深处。稍稍修一修下木，滚走几根枯木，平整平整整地面，铺上苔藓——也就不难明白，弗雷克尔斯为什么给这里起名叫「大教堂」（cathedral）；然而从来没有人教过他，「树林是上帝最初的庙宇」。
+左边他发现树木有一种古怪的天生排布——棵棵长成巨木，栽在一处渐渐收窄的空间里，于是一道长长的空旷远景一直伸展出去，直到没入沼泽幽暗的深处。稍稍修一修下木，滚走几根枯木，平整平整地面，铺上苔藓——也就不难明白，弗雷克尔斯为什么给这里起名叫「大教堂」（cathedral）；然而从来没有人教过他，「树林是上帝最初的庙宇」。
 
 这道沼泽幽深远景的头一道拱门两旁，他种上了蕨，才这么早的时节，已长到齐腰高，移栽的手艺又那么到家，竟没有一片叶子因为挪了窝而打蔫。对面他清出一块地，做了个花圃。一端栽满他移得活的各种纤细、蕾丝似的藤蔓和细蕨。花圃的主体是一团泼泼洒洒的颜色。这儿，娇滴滴的蓝眼玛丽（blue-eyed-Marys）和蓝眼草（blue-eyed grass）并肩生长。他种了风铃草；堇菜，蓝的、白的、黄的；野老鹳草、红花半边莲、耧斗菜、粉红的蛇口兰（pink snake’s mouth）、毛茛、彩绘延龄草（painted trilliums）、红门兰。这儿还有血根草、鹿皮鞋兰、獐耳细辛、瓶子草、讲坛上的杰克（Jack-in-the-pulpit），以及林伯洛斯特其余一切正当花或是含着花苞、眼看要开的花。每天都有新标本添进来。这地方，足能叫一位植物学家妒忌得发狂。
 
@@ -1080,6 +1095,7 @@ Then he took out the bird book, settled comfortably on a bench, and with a deep 
 
 “ ‘Black vulture of the South.’ ”
 ===Chinese===
+
 「『加州大黑秃鹫』，」他念道。
 
 「哼！落基山咱们这一边儿出产的，就够咱们用了。」
@@ -1088,7 +1104,7 @@ Then he took out the bird book, settled comfortably on a bench, and with a deep 
 
 「得，咱们要找的又不是寻常的火鸡。麦克莱恩说的是鸡，他说的话向来作数。」
 
-「『南方的黑秃鹫』。」
+「『南方的黑美洲鹫』。」
 
 ===Original===
 “Here we are arrived at once.”
@@ -1160,13 +1176,14 @@ Through the bushes he caught a glimpse of the oncoming figure. His heart flooded
 
 “Well, it’s good telling if you’re glad to see me,” said Wessner, with something very like a breath of relief. “We been hearing down at the camp you were so mighty touchy you didn’t allow a man within a rod of the line.”
 ===Chinese===
+
 > 「是谁打这儿过，这般欢畅快活，
 
 　在这快活的圣诞节日？」
 
 他那爱尔兰人的急智猛然醒悟到这光景有多可笑，不由得放声大笑，这一笑，心神竟出奇地定了下来。
 
-透过灌木，他望见了来人的身影。他心头涌起一阵欢喜——那是队里的人。他初下圆木路的那个晚上，韦斯纳（Wessner）还和他睡过一铺。队里的人，他数哪 一个也同这个人一样熟。这可不是什么盗木贼。想必是老板差他捎话来了。弗雷克尔斯一跃而起，欢欢喜喜地招呼上去，满脸都是热乎乎的欢迎。
+透过灌木，他望见了来人的身影。他心头涌起一阵欢喜——那是队里的人。他初下圆木路的那个晚上，韦斯纳（Wessner）还和他睡过一铺。队里的人，他数哪一个也同这个人一样熟。这可不是什么盗木贼。想必是老板差他捎话来了。弗雷克尔斯一跃而起，欢欢喜喜地招呼上去，满脸都是热乎乎的欢迎。
 
 「嘿，瞧你这副模样，倒真像见了我有多高兴，」韦斯纳说，口气里透着一点如释重负的味道。「营地那边大伙儿都传呢，说你金贵得不得了，谁走近铁丝线一杆之内都不行。」
 
@@ -1371,9 +1388,10 @@ He glanced vaguely around him until he saw his club, seized and twirled it as a 
 
 “Careful, now” he cautioned, “be careful, Freddy; there’s danger of you hurting me.”
 ===Chinese===
+
 他扑向韦斯纳，把他撞得滚了出去。他捶打那毫不还手的身躯，直打得那人瘫软不动，弗雷克尔斯自己也再没有一丝力气抬起胳膊。这才起身退开，大口喘气。攒足头一口气，他便喊：「暂停！」可韦斯纳那一堆身子纹丝不动。
 
-弗雷克尔斯留意地盯着他看，终于看出他是彻底瘫了。他俯下身，一把攥住他的后颈，把他拽得跪起来。韦斯纳抬起一张挨了打的丧家犬似的脸，生怕再受皮肉之苦，抖着身子放声抽噎起来，泪水在血污和泥垢里冲出一道道细流。
+弗雷克尔斯留意地盯着他看，终于看出他是彻底瘫了。他俯下身，一把攥住他的后颈，把他拽得跪起来。韦斯纳抬起一张挨了打的丧家犬似的脸，生怕再受皮肉之苦，抖着身子放声抽噎起来，泪水在血污和泥垢里冲出一道道细流。弗雷克尔斯退开一步，瞪着韦斯纳；可转瞬间，那副怒容和难看的涨红便从少年脸上褪去了。他轻拭了一下太阳穴上正淌出一道细细血线的伤口，神气地甩了甩头发。他的脸变得像小天使一般天真无邪，嗓音柔得赛过抱窝的鸽子，可眼底却悄悄浮起一股恶作剧似的顽皮神色。
 
 他茫然四顾，找着了他的木棍，便像军乐队指挥似的把它抡了个花，笔直插进泥里，然后踮起脚尖，像被一根线牵着的木偶，一步一步走向韦斯纳。弗雷克尔斯弯下腰，一条胳膊揽住韦斯纳的腰，把他扶了起来。
 
@@ -1695,13 +1713,14 @@ Incredulous, he quavered: “An’﻿—an’ was you looking for me?”
 “I hoped I might find you,” said the Angel. “You see, I didn’t do as I was told, and I’m lost. The Bird Woman said I should wait in the carriage until she came back. She’s been gone hours. It’s a perfect Turkish bath in there, and I’m all lumpy with mosquito bites. Just when I thought that I couldn’t bear it another minute, along came the biggest Papilio Ajax you ever saw. I knew how pleased she’d be, so I ran after it. It flew so slow and so low that I thought a dozen times I had it. Then all at once it went from sight above the trees, and I couldn’t find my way back to save me. I think I’ve walked more than an hour. I have been mired to my knees. A thorn raked my arm until it is bleeding, and I’m so tired and warm.”
 
 ===Chinese===
-“哎呀，叫我找着你了，真叫人欢喜！”
+
+「哎呀，叫我找着你了，真叫人欢喜！」
 
 弗雷克尔斯那颗狂跳的心蹦出了胸膛，咚的一声跌进她脚前的黑色沼泥里；他不明白她怎么可能听不见。他真觉得，她只要低头一看，就能看见它。
 
-他难以置信，声音发颤地问：“俺——俺是说，你方才是在找俺？”
+他难以置信，声音发颤地问：「俺——俺是说，你方才是在找俺？」
 
-“我正巴望着能找着你呢，”天使（the Angel）说。“是这么回事：我没有听话，迷了路。鸟太太（the Bird Woman）叫我坐在马车里等她回来。她一去就是几个钟头。那车里头简直是个十足的土耳其浴室，我浑身叫蚊子咬起了疙瘩。正在我觉得再熬一分钟也熬不住的时候，飞来了一只你从没见过的那么大的阿贾克斯凤蝶（Papilio Ajax）。我知道她见了准会高兴，就追了上去。它飞得又慢又低，有一打那么多次，我都以为捉住它了。谁知它忽然一下蹿到树梢上没了影儿，我说什么也找不着回去的路了。我少说也走了一个多钟头，两腿陷到过膝盖。一根荆棘把我的胳膊划得直流血，我又累又热。”
+「我正巴望着能找着你呢，」天使（the Angel）说。「是这么回事：我没有听话，迷了路。鸟太太（the Bird Woman）叫我坐在马车里等她回来。她一去就是几个钟头。那车里头简直是个十足的土耳其浴室，我浑身叫蚊子咬起了疙瘩。正在我觉得再熬一分钟也熬不住的时候，飞来了一只你从没见过的那么大的阿贾克斯凤蝶（Papilio Ajax）。我知道她见了准会高兴，就追了上去。它飞得又慢又低，有一打那么多次，我都以为捉住它了。谁知它忽然一下蹿到树梢上没了影儿，我说什么也找不着回去的路了。我少说也走了一个多钟头，两腿陷到过膝盖。一根荆棘把我的胳膊划得直流血，我又累又热。」
 
 ===Original===
 She parted the bushes farther. Freckles saw that her blue cotton frock clung to her, limp with perspiration. It was torn across the breast. One sleeve hung open from shoulder to elbow. A thorn had torn her arm until it was covered with blood, and the gnats and mosquitoes were clustering around it. Her feet were in lace hose and low shoes. Freckles gasped. In the Limberlost in low shoes! He caught an armful of moss from his carpet and buried it in the ooze in front of her for a footing.
@@ -1713,13 +1732,14 @@ She smiled on him indulgently.
 “Why?” she inquired.
 
 ===Chinese===
+
 她把灌木丛又拨开了些。弗雷克尔斯看见她那件蓝色棉布裙软塌塌地黏在身上，汗透了；胸前撕开了口子，一只袖子从肩到肘豁开着。荆棘把她的胳膊划得满是血，蚊蚋正围着伤口成团打转。她脚上穿着花边袜子、浅口皮鞋。弗雷克尔斯倒抽了一口冷气。穿着浅口鞋闯进林伯洛斯特！他赶忙从自己的苔藓地毯上搂起满满一抱苔藓，埋进她跟前的泥淖里，给她垫脚。
 
-“快上这边来，到俺看得见你落脚的地方。快，千万快！”他命令道。
+「快上这边来，到俺看得见你落脚的地方。快，千万快！」他命令道。
 
 她宽容地朝他微笑。
 
-“为什么呢？”她问。
+「为什么呢？」她问。
 
 ===Original===
 “Did anybody let you come here and not be telling you of the snakes?” urged Freckles.
@@ -1731,11 +1751,12 @@ She smiled on him indulgently.
 She laughed as if it were a fine joke.
 
 ===Chinese===
-“是谁放你进这儿来，也不跟你说一声这儿有蛇的？”弗雷克尔斯急急追问。
 
-“我们在圆木路上遇见了麦克莱恩先生，他好像确实提起过蛇的事。鸟太太穿上了皮绑腿——她这会儿在里头，准是焖得透透的了！我平生没受过这样的罪，偏偏又没事可干，只有干坐着挨蒸。”
+「是谁放你进这儿来，也不跟你说一声这儿有蛇的？」弗雷克尔斯急急追问。
 
-“你到底肯不肯从那儿出来？”弗雷克尔斯呻吟道。
+「我们在圆木路上遇见了麦克莱恩先生，他好像确实提起过蛇的事。鸟太太穿上了皮绑腿——她这会儿在里头，准是焖得透透的了！我平生没受过这样的罪，偏偏又没事可干，只有干坐着挨蒸。」
+
+「你到底肯不肯从那儿出来？」弗雷克尔斯呻吟道。
 
 她笑起来，好像这是一桩顶有趣的玩笑。
 
@@ -1749,13 +1770,14 @@ Freckles was beginning to feel a wildness in his head. He had derided Wessner at
 “If you were understanding the danger!” he continued desperately.
 
 ===Chinese===
-“俺要是告诉你：就在你脚底下站的那块地方，俺宰过一条盘成一团的响尾蛇，身子跟俺的一般长，跟俺的胳膊一般粗——你兴许就肯挪到俺瞧得见你落脚的地方了，”他一个劲儿地催。
 
-“你这口小土腔说得多可爱呀，”她说。“我父亲是爱尔兰人，一半的血统，照说也够我说上这么一口了。‘也许——俺要是——告诉你，’”她学舌道，把每个字都咬得圆圆满满、清清楚楚。
+「俺要是告诉你：就在你脚底下站的那块地方，俺宰过一条盘成一团的响尾蛇，身子跟俺的一般长，跟俺的胳膊一般粗——你兴许就肯挪到俺瞧得见你落脚的地方了，」他一个劲儿地催。
+
+「你这口小土腔说得多可爱呀，」她说。「我父亲是爱尔兰人，一半的血统，照说也够我说上这么一口了。『也许——俺要是——告诉你，』」她学舌道，把每个字都咬得圆圆满满、清清楚楚。
 
 弗雷克尔斯只觉得脑袋里发起一阵狂乱。昨天这个时辰，他还笑话过韦斯纳（Wessner）来着。此刻，他自己的眼睛却充满了泪水。
 
-“你要是懂得这有多危险就好了！”他绝望地接着说。
+「你要是懂得这有多危险就好了！」他绝望地接着说。
 
 ===Original===
 “Oh, I don’t think there is much!”
@@ -1769,13 +1791,14 @@ She tilted on the morass.
 How the laugh of the young thing rippled!
 
 ===Chinese===
-“嗐，我看没什么大不了的！”
+
+「嗐，我看没什么大不了的！」
 
 她在泥沼上晃了晃身子。
 
-“你在这儿既然杀过一条蛇，附近多半也就这一条了；再说，鸟太太讲过，响尾蛇是个正人君子，动手之前一定先打招呼。我没有听见哪儿响。你听见了吗？”
+「你在这儿既然杀过一条蛇，附近多半也就这一条了；再说，鸟太太讲过，响尾蛇是个正人君子，动手之前一定先打招呼。我没有听见哪儿响。你听见了吗？」
 
-“你就是听见了，也认不得那是什么吧？”弗雷克尔斯问，几乎要沉不住气了。
+「你就是听见了，也认不得那是什么吧？」弗雷克尔斯问，几乎要沉不住气了。
 
 这年轻姑娘的笑声，多么清亮如流！
 
@@ -1789,11 +1812,12 @@ Freckles stood astounded. She did know. She was not in the least afraid. She was
 He waved toward a bench. The Angel came instantly.
 
 ===Chinese===
-“‘我会不会认得？’”她取笑他。“你真该去瞧瞧密歇根（Michigan）的沼泽，那边泥灰挖泥船淘出来的响尾蛇，一倒就是三条四条！”
+
+「『我会不会认得？』」她取笑他。「你真该去瞧瞧密歇根（Michigan）的沼泽，那边泥灰挖泥船淘出来的响尾蛇，一倒就是三条四条！」
 
 弗雷克尔斯呆住了。她真的认得。她一点儿也不害怕。她竟指望响尾蛇守它那一半契约，及时摇响尾巴，好让她来得及躲开。爱尔兰人敬慕女子的品性，胜过一切的，就是胆气。弗雷克尔斯心头又涌起一股崇敬。他换了法子。
 
-“俺本该在前门迎候您，”他说，“可您既然打后门到了，就请进来坐坐，好不好？”
+「俺本该在前门迎候您，」他说，「可您既然打后门到了，就请进来坐坐，好不好？」
 
 他朝一张长凳摆了摆手。天使立刻走了过来。
 
@@ -1807,13 +1831,14 @@ As she moved across his room, Freckles had difficult work to keep from falling o
 “Yis,” said Freckles simply.
 
 ===Chinese===
-“哎呀，多可爱，多凉快！”她喊道。
+
+「哎呀，多可爱，多凉快！」她喊道。
 
 她穿过他的屋子走过去的时候，弗雷克尔斯好不容易才没有跪下去；他的双膝发软，心里又有一股下拜的冲动紧催着他。
 
-“这些都是你一手布置的？”她问。
+「这些都是你一手布置的？」她问。
 
-“是，”弗雷克尔斯简单地说。
+「是，」弗雷克尔斯简单地说。
 
 ===Original===
 “Someone must come with a big canvas and copy each side of it,” she said. “I never saw anything so beautiful! How I wish I might remain here with you! I will, some day, if you will let me; but now, if you can spare the time, will you help me find the carriage? If the Bird Woman comes back and I am gone, she will be almost distracted.”
@@ -1823,11 +1848,12 @@ As she moved across his room, Freckles had difficult work to keep from falling o
 “I think so,” she said. “The man who told the Bird Woman said that was the only place the wires were down. We drove away in, and it was dreadful﻿—over stumps and logs, and we mired to the hubs. I suppose you know, though. I should have stayed in the carriage, but I was so tired. I never dreamed of getting lost. I suspect I will be scolded finely. I go with the Bird Woman half the time during the summer vacations. My father says I learn a lot more than I do at school, and get it straight. I never came within a smell of being lost before. I thought, at first, it was going to be horrid; but since I’ve found you, maybe it will be good fun after all.”
 
 ===Chinese===
-“真该有人带着一幅大画布来，把这儿的每一面都画下来，”她说。“我从没见过这么美的景致！我多想能同你一块儿待在这儿！总有一天我要来的，只要你肯容我；可是眼下，你要是抽得出工夫，肯帮我找找马车吗？鸟太太回来看不见我，她要急疯了。”
 
-“你们是打西边那条道进来的？”弗雷克尔斯问。
+「真该有人带着一幅大画布来，把这儿的每一面都画下来，」她说。「我从没见过这么美的景致！我多想能同你一块儿待在这儿！总有一天我要来的，只要你肯容我；可是眼下，你要是抽得出工夫，肯帮我找找马车吗？鸟太太回来看不见我，她要急疯了。」
 
-“大概是吧，”她说。“给鸟太太指路的人说，只有那一处铁丝网倒了口子。我们赶着车进来，一路真够呛——尽是树桩子木头疙瘩，车轮陷到了毂。这些你想必都知道。我原该待在车里的，可我实在太累了。我怎么也想不到会迷路。我猜回去准得挨一顿好训。暑假里，我多半时候都跟着鸟太太。我父亲说，我学的东西比在学校里多得多，还学的都是真东西。我从前连迷路的边儿都没沾过。起先我还当这回要倒霉透了；可如今找着了你，说不定到头来倒是一桩乐事呢。”
+「你们是打西边那条道进来的？」弗雷克尔斯问。
+
+「大概是吧，」她说。「给鸟太太指路的人说，只有那一处铁丝网倒了口子。我们赶着车进来，一路真够呛——尽是树桩子木头疙瘩，车轮陷到了毂。这些你想必都知道。我原该待在车里的，可我实在太累了。我怎么也想不到会迷路。我猜回去准得挨一顿好训。暑假里，我多半时候都跟着鸟太太。我父亲说，我学的东西比在学校里多得多，还学的都是真东西。我从前连迷路的边儿都没沾过。起先我还当这回要倒霉透了；可如今找着了你，说不定到头来倒是一桩乐事呢。」
 
 ===Original===
 Freckles was amazed to hear himself excusing: “It was so hot in there. You couldn’t be expected to bear it for hours and not be moving. I can take you around the trail almost to where you were. Then you can sit in the carriage, and I will go find the Bird Woman.”
@@ -1839,13 +1865,14 @@ Freckles was amazed to hear himself excusing: “It was so hot in there. You cou
 “Now you’re talking sense!” said the Angel.
 
 ===Chinese===
-弗雷克尔斯听见自己在替她开脱，自己都暗暗吃惊：“那车里实在太闷热了。谁也不能指望你一动不动，在里面熬上几个钟头。俺可以领你顺着小道走，差不多到你原先待的地方。你坐进车里，俺再去找鸟太太。”
 
-“你去才是找死呢！她一待这么久，就是盯上了什么目标。你想想，她一旦盯上了目标，在草窠水里一趴几个钟头，太阳烤着她，虫子在她身上爬，这时候偏偏有人走来，趁她好容易把鸟儿哄到跟前，把它惊飞了——嗐，那她可是真能把人杀了的。要是我热化了，你也不许去找她。她这会儿八成晒起了泡、叫虫子啃了半边了；可她不称心如意，是死也不肯罢手的。”
+弗雷克尔斯听见自己在替她开脱，自己都暗暗吃惊：「那车里实在太闷热了。谁也不能指望你一动不动，在里面熬上几个钟头。俺可以领你顺着小道走，差不多到你原先待的地方。你坐进车里，俺再去找鸟太太。」
 
-“那么，还是照看您稳当些，”弗雷克尔斯提议道。
+「你去才是找死呢！她一待这么久，就是盯上了什么目标。你想想，她一旦盯上了目标，在草窠水里一趴几个钟头，太阳烤着她，虫子在她身上爬，这时候偏偏有人走来，趁她好容易把鸟儿哄到跟前，把它惊飞了——嗐，那她可是真能把人杀了的。要是我热化了，你也不许去找她。她这会儿八成晒起了泡、叫虫子啃了半边了；可她不称心如意，是死也不肯罢手的。」
 
-“这才像句明白话！”天使说。
+「那么，还是照看您稳当些，」弗雷克尔斯提议道。
+
+「这才像句明白话！」天使说。
 
 ===Original===
 “May I try to help your arm?” he asked.
@@ -1859,15 +1886,16 @@ Freckles was amazed to hear himself excusing: “It was so hot in there. You cou
 “His son!” cried Freckles.
 
 ===Chinese===
-“俺可以试试，帮你把胳膊治一治吗？”他问。
 
-“你可知道这伤口有多疼？”她避而不答道。
+「俺可以试试，帮你把胳膊治一治吗？」他问。
 
-“知道一点儿，”弗雷克尔斯说。
+「你可知道这伤口有多疼？」她避而不答道。
 
-“是这样：麦克莱恩先生说，我们多半能在这儿找着他儿子——”
+「知道一点儿，」弗雷克尔斯说。
 
-“他的儿子！”弗雷克尔斯喊道。
+「是这样：麦克莱恩先生说，我们多半能在这儿找着他儿子——」
+
+「他的儿子！」弗雷克尔斯喊道。
 
 ===Original===
 “That’s what he said. And that you would do anything you could for us; and that we could trust you with our lives. But I would have trusted you anyway, if I hadn’t known a thing about you. Say, your father is rampaging proud of you, isn’t he?”
@@ -1881,11 +1909,12 @@ She turned back her sleeve, holding toward Freckles an arm of palest cameo, shap
 Freckles unlocked his case, and taking out some cotton cloth, he tore it in strips. Then he brought a bucket of the cleanest water he could find. She yielded herself to his touch as a baby, and he bathed away the blood and bandaged the ugly, ragged wound. He finished his surgery by lapping the torn sleeve over the cloth and binding it down with a piece of twine, with the Angel’s help about the knots.
 
 ===Chinese===
-“他就是这么说的呀。还说你肯为我们尽心尽力；说我们把性命交给你都使得。可就算我对你一无所知，我也会信你的。嗐，你父亲为你得意得不得了，是不是？”
 
-“俺不知道，”弗雷克尔斯晕晕乎乎地答道。
+「他就是这么说的呀。还说你肯为我们尽心尽力；说我们把性命交给你都使得。可就算我对你一无所知，我也会信你的。嗐，你父亲为你得意得不得了，是不是？」
 
-“嘿，想要靠得住的消息，只管来问我。他为你骄傲得整个人都涨起来了，活像《伊索寓言》里的蛤蟆。你要是也叫胳膊这么疼过，又懂得怎么治，那就发发慈悲，快动手吧！”
+「俺不知道，」弗雷克尔斯晕晕乎乎地答道。
+
+「嘿，想要靠得住的消息，只管来问我。他为你骄傲得整个人都涨起来了，活像《伊索寓言》里的蛤蟆。你要是也叫胳膊这么疼过，又懂得怎么治，那就发发慈悲，快动手吧！」
 
 她挽起袖子，向弗雷克尔斯伸出一条白玉浮雕一般淡莹莹的手臂，那线条精妙之至，没有哪个雕塑家刻得出来。
 
@@ -1903,15 +1932,16 @@ Freckles worked with trembling fingers and a face tense with earnestness.
 “Oh, bother! A little scratch like that!” jeered the Angel. “My blood is perfectly pure. It will heal in three days.”
 
 ===Chinese===
+
 弗雷克尔斯手指发颤地忙活着，脸上绷着一股郑重劲儿。
 
-“这会儿觉着好点儿没有？”他问。
+「这会儿觉着好点儿没有？」他问。
 
-“嗐，这就好啦！”天使喊道。“一点儿也不疼了，真的不疼了。”
+「嗐，这就好啦！」天使喊道。「一点儿也不疼了，真的不疼了。」
 
-“那俺可真高兴，”弗雷克尔斯说。“不过你顶好一进家门，就去找你们的大夫，好生治一治。”
+「那俺可真高兴，」弗雷克尔斯说。「不过你顶好一进家门，就去找你们的大夫，好生治一治。」
 
-“嗐，麻烦什么！就这么挠破一点儿！”天使嗤笑道。“我的血液干净极了。三天准长好。”
+「嗐，麻烦什么！就这么挠破一点儿！」天使嗤笑道。「我的血液干净极了。三天准长好。」
 
 ===Original===
 “It’s cut cruel deep. It might be making a scar,” faltered Freckles, his eyes on the ground. “ ’Twould﻿—’twould be an awful pity. A doctor might know something to prevent it.”
@@ -1925,15 +1955,16 @@ The Angel thought intently, while Freckles still knelt beside her. Suddenly she 
 “Don’t let’s bother about it,” she proposed, with the faintest hint of a confiding gesture toward him. “It won’t make a scar. Why, it couldn’t, when you have dressed it so nicely.”
 
 ===Chinese===
-“这口子伤得狠深。兴许会留疤，”弗雷克尔斯支支吾吾地说，眼睛望着地上。“要是——要是留了疤，那就太可惜了。大夫兴许有法子防止。”
 
-“哎呀，我可从来没想过这个！”天使喊道。
+「这口子伤得狠深。兴许会留疤，」弗雷克尔斯支支吾吾地说，眼睛望着地上。「要是——要是留了疤，那就太可惜了。大夫兴许有法子防止。」
 
-“俺瞧出来你没想了，”弗雷克尔斯轻声说。“这个俺懂得不多，不过多半的姑娘家，好像都会想到的。”
+「哎呀，我可从来没想过这个！」天使喊道。
+
+「俺瞧出来你没想了，」弗雷克尔斯轻声说。「这个俺懂得不多，不过多半的姑娘家，好像都会想到的。」
 
 天使凝神想着，弗雷克尔斯仍跪在她身旁。忽然，她不耐烦地轻轻一甩身子，抬起那双明媚的眼睛，正正望进他的眼睛；那掠过她甜美年轻脸庞的微笑，是弗雷克尔斯生平所见最可爱的东西。
 
-“咱们别为这个操心了，”她提议道，朝他微微做了个几乎看不出的、托付般的姿势。“它不会留疤的。哪里会呢，你包扎得这么好。”
+「咱们别为这个操心了，」她提议道，朝他微微做了个几乎看不出的、托付般的姿势。「它不会留疤的。哪里会呢，你包扎得这么好。」
 
 ===Original===
 The velvety touch of her warm arm was tingling in Freckles’ fingertips. Dainty lace and fine white ribbon peeped through her torn dress. There were beautiful rings on her fingers. Every article she wore was of the finest material and in excellent taste. There was the trembling Limberlost guard in his coarse clothing, with his cotton rags and his old pail of swamp water. Freckles was sufficiently accustomed to contrasts to notice them, and sufficiently fine to be hurt by them always.
@@ -1945,11 +1976,12 @@ He lifted his eyes with a shadowy pain in them to hers, and found them of serene
 In instant alarm for her, Freckles sprang up, grasped the cudgel, and led the way, sharply watching every step. He went as close the log as he felt that he dared, and with a little searching found the carriage. He cleared a path for the Angel, and with a sigh of relief saw her enter it safely. The heat was intense. She pushed the damp hair from her temples.
 
 ===Chinese===
+
 她那条温暖手臂的天鹅绒般的触感，还在弗雷克尔斯的指尖上发麻。精巧的花边和雪白的缎带，从她撕破的裙子里露出来。她的手指上戴着美丽的戒指。她穿戴的每一样东西，都是最上等的料子，品味雅致极了。而这里站着的，是粗布衣裳、攥着棉布条、提着一桶旧沼泽水的、浑身发颤的林伯洛斯特守林人。对这种种悬殊，弗雷克尔斯早已熟悉得一眼便能看出；又偏偏心气细腻，回回都要被它刺痛。
 
 他抬起眼睛，带着隐隐的痛楚望向她的眼睛，却见那双眼睛澄澈无邪，浑然不觉。她方才说的话，句句出自一颗善良无瑕的少女的心。她每个字都是当真的。弗雷克尔斯的灵魂隐隐作痛。他几乎不知道，自己还撑不撑得住站下去。
 
-“咱们得去找马车了，”天使说着站起身。
+「咱们得去找马车了，」天使说着站起身。
 
 弗雷克尔斯霎时为她担起忧来，一跃而起，抓起木棍，在前头引路，死死盯住每一步落脚。他拣着自己敢走的、离那根圆木最近的道走，略找了一阵便寻到了马车。他为天使清出一条路，看她平平安安上了车，才松了一口气。天气热极了。她把湿漉漉的头发从鬓角上掠开。
 
@@ -1965,15 +1997,16 @@ Freckles barely escaped crying aloud for joy.
 “Oh! did you have drinking-water there?” she cried. “I was never so thirsty or so hungry in my life, but I thought I wouldn’t mention it.”
 
 ===Chinese===
-“这真是太委屈你了！”弗雷克尔斯说。“你再也不要上这儿来了。”
 
-“不，我还要来！”天使说。“鸟太太说，这些鸟在窝里要待一个多月，往后七八个星期里，她兴许想每隔几天就拍一张照片呢。”
+「这真是太委屈你了！」弗雷克尔斯说。「你再也不要上这儿来了。」
+
+「不，我还要来！」天使说。「鸟太太说，这些鸟在窝里要待一个多月，往后七八个星期里，她兴许想每隔几天就拍一张照片呢。」
 
 弗雷克尔斯差点没欢呼出声。
 
-“那你往后可千万别再这么折腾自己、折腾你的马，硬从这条路闯进来了，”他说。“俺指给你一条道，打东边小道走，车差不多能赶到窝跟前。你还可以绕到俺屋里去待着，等鸟太太干活。那儿差不多总是凉快的，有舒坦的座位，还有水。”
+「那你往后可千万别再这么折腾自己、折腾你的马，硬从这条路闯进来了，」他说。「俺指给你一条道，打东边小道走，车差不多能赶到窝跟前。你还可以绕到俺屋里去待着，等鸟太太干活。那儿差不多总是凉快的，有舒坦的座位，还有水。」
 
-“哎呀！你那儿有喝的水？”她喊道。“我这辈子从来没这么渴、这么饿过，可我想着还是别提吧。”
+「哎呀！你那儿有喝的水？」她喊道。「我这辈子从来没这么渴、这么饿过，可我想着还是别提吧。」
 
 ===Original===
 “And I had not the wit to be seeing!” wailed Freckles. “I can be getting you a good drink in no time.”
@@ -1987,15 +2020,16 @@ He turned to the trail.
 “I’m knowing yours,” interrupted Freckles.
 
 ===Chinese===
-“俺竟然没长这个心眼儿！”弗雷克尔斯叹道。“俺这就去，一转眼就能给你弄来好水喝。”
+
+「俺竟然没长这个心眼儿！」弗雷克尔斯叹道。「俺这就去，一转眼就能给你弄来好水喝。」
 
 他转身上了小道。
 
-“请等一等，”天使喊道。“你叫什么名字？你去了这会儿，我好想着你呀。”弗雷克尔斯抬起脸——脸上横着那道褐色的裂痕——顽皮地笑了。
+「请等一等，」天使喊道。「你叫什么名字？你去了这会儿，我好想着你呀。」弗雷克尔斯抬起脸——脸上横着那道褐色的雀斑带——顽皮地笑了。
 
-“弗雷克尔斯？”她猜道，笑声串成了一串。“我的名字嘛——”
+「弗雷克尔斯？」她猜道，笑声串成了一串。「我的名字嘛——」
 
-“你的名字俺倒知道，”弗雷克尔斯打断她。
+「你的名字俺倒知道，」弗雷克尔斯打断她。
 
 ===Original===
 “I don’t believe you do. What is it?” asked the girl.
@@ -2009,13 +2043,14 @@ It was Freckles’ turn to laugh. He whipped off his big, floppy straw hat, stoo
 The girl laughed happily.
 
 ===Chinese===
-“我不信你知道。叫什么？”姑娘问。
 
-“你可不许生气？”
+「我不信你知道。叫什么？」姑娘问。
 
-“至少得等我喝上水再说。”
+「你可不许生气？」
 
-这回轮到弗雷克尔斯笑了。他刷地脱下那顶大软边草帽，光着头站在她面前，用他那副嗓子里最甜最甜的声调说：“你呀，除了是沼泽天使（the Swamp Angel），还能是什么呢。”
+「至少得等我喝上水再说。」
+
+这回轮到弗雷克尔斯笑了。他刷地脱下那顶大软边草帽，光着头站在她面前，用他那副嗓子里最甜最甜的声调说：「你呀，除了是沼泽天使（the Swamp Angel），还能是什么呢。」
 
 姑娘快活地笑了。
 
@@ -2031,15 +2066,16 @@ The Angel was on her knees, reaching for the bucket, as he came up.
 “Be drinking slow,” he cautioned her.
 
 ===Chinese===
+
 一出了她的视线，弗雷克尔斯便撒腿跑起来，一步不停，直跑到木屋。邓肯太太给了他一小桶刚从井里打上来的凉水。他右臂弯里挎着桶，左手提着一篮子黄油面包、冷肉、苹果派和腌黄瓜。
 
-“腌黄瓜这东西，多少能败败火，”邓肯太太说。
+「腌黄瓜这东西，多少能败败火，」邓肯太太说。
 
 于是弗雷克尔斯又一路跑了回去。
 
 他赶到的时候，天使正跪着，伸手来够那桶水。
 
-“慢着点儿喝，”他叮嘱她。
+「慢着点儿喝，」他叮嘱她。
 
 ===Original===
 “Oh!” she cried, with a long breath of satisfaction. “It’s so good! You are more than kind to bring it!”
@@ -2053,15 +2089,16 @@ Freckles stood blinking in the dazzling glory of her smile until he scarcely cou
 “Angels don’t go by looks,” laughed the girl. “Your father told us you had been scrapping. But he told us why. I’d gladly wear all your cuts and bruises if I could do anything that would make my father look as peacocky as yours did. He strutted about proper. I never saw anyone look prouder.”
 
 ===Chinese===
-“啊！”她长长地、称心如意地舒了一口气，喊道。“真好喝呀！你把它送来，真是好到不能再好了！”
+
+「啊！」她长长地、称心如意地舒了一口气，喊道。「真好喝呀！你把它送来，真是好到不能再好了！」
 
 弗雷克尔斯站在她那炫目的笑靥的辉光里，直眨眼睛，几乎看不清东西，提不起篮子来。
 
-“天哪！”她喊道。“我看，我还是干脆管你叫‘天使’的好。我的守护天使。”
+「天哪！」她喊道。「我看，我还是干脆管你叫『天使』的好。我的守护天使。」
 
-“是，”弗雷克尔斯说。“这副扮相俺天天都有——就是今天尤其地道！”
+「是，」弗雷克尔斯说。「这副扮相俺天天都有——就是今天尤其地道！」
 
-“天使可不看长相，”姑娘笑道。“你父亲告诉我们，说你跟人打了一架。可他也把缘故说了。只要能做成一件叫我父亲也神气成你父亲那副模样的事，你这一身的口子淤青，我都乐意替你受。他踱来踱去，那副神气摆得十足。我从没见过谁比他更骄傲。”
+「天使可不看长相，」姑娘笑道。「你父亲告诉我们，说你跟人打了一架。可他也把缘故说了。只要能做成一件叫我父亲也神气成你父亲那副模样的事，你这一身的口子淤青，我都乐意替你受。他踱来踱去，那副神气摆得十足。我从没见过谁比他更骄傲。」
 
 ===Original===
 “Did he say he was proud of me?” marveled Freckles.
@@ -2077,17 +2114,18 @@ Freckles stood blinking in the dazzling glory of her smile until he scarcely cou
 “Well, if you knew how hungry I am, you would know how thankful I am, to the dot,” said the Angel.
 
 ===Chinese===
-“他说他为我骄傲？”弗雷克尔斯惊叹道。
 
-“那还用他说，”天使答道。“他浑身上下每一个毛孔，都往外冒着得意呢。好了，你的午饭给我带来了没有？”
+「他说他为我骄傲？」弗雷克尔斯惊叹道。
 
-“俺的午饭两个钟头前就吃过了，”弗雷克尔斯答道。
+「那还用他说，」天使答道。「他浑身上下每一个毛孔，都往外冒着得意呢。好了，你的午饭给我带来了没有？」
 
-“千真万确？”天使打趣道。
+「俺的午饭两个钟头前就吃过了，」弗雷克尔斯答道。
 
-“千真万确！特意给你带来的。”
+「千真万确？」天使打趣道。
 
-“好呀，你要是知道我有多饿，就知道我有多感激了，一分一毫都不掺假，”天使说。
+「千真万确！特意给你带来的。」
+
+「好呀，你要是知道我有多饿，就知道我有多感激了，一分一毫都不掺假，」天使说。
 
 ===Original===
 “Then you be eating,” cried the happy Freckles.
@@ -2099,11 +2137,12 @@ He led the horse to a deep pool that he knew of, and the tortured creature drank
 Freckles had intended leaving before she came, but now he was glad indeed to be there, for a warmer, more worn, and worse bitten creature he never had seen. She was staggering under a load of cameras and paraphernalia. Freckles ran to her aid. He took all he could carry of her load, stowed it in the back of the carriage, and helped her in. The Angel gave her water, knelt and unfastened the leggings, bathed her face, and offered the lunch.
 
 ===Chinese===
-“那你就快吃吧，”快活的弗雷克尔斯喊道。
+
+「那你就快吃吧，」快活的弗雷克尔斯喊道。
 
 天使坐在一只大照相机箱上，把午饭摊在马车座上，分作两半。她把挑得出的最精致的几样，仔仔细细放回篮子里；剩下的自己吃了。弗雷克尔斯又一次看出，她是属于沼泽的：她尽管饿得几乎发慌，吃起东西来，却同他那只黄毛小家伙一样优雅，一抬手一动脚，都从容可爱。他眼巴巴望着她，把他的鸟儿、花儿和书，一样样讲给她听，全然没意识到自己在做什么。
 
-他把马牵到一处他熟识的深水塘边，那匹受足了罪的牲口贪婪地喝起来，一边拿鼻子亲亲热热地蹭他；他则拿青草擦洗它身上被抽起的道道伤痕。忽然，天使喊道：“鸟太太回来了！”
+他把马牵到一处他熟识的深水塘边，那匹受足了罪的牲口贪婪地喝起来，一边拿鼻子亲亲热热地蹭他；他则拿青草擦拭它身上被叮得满是疙瘩的身子。忽然，天使喊道：「鸟太太回来了！」
 
 弗雷克尔斯本打算在她来之前走开的，可这会儿他倒真庆幸自己在这儿——这么热、这么累、叫蚊虫咬得这么惨的人，他生平还没有见过。她叫一大堆照相机和家什压得步子都站不稳。弗雷克尔斯跑上去帮忙，把扛得动的都接了过来，安置到车厢后头，又扶她上车。天使递水给她，跪下去解开她的绑腿，替她擦脸，又把午饭端给她。
 
@@ -2119,15 +2158,16 @@ The Bird Woman finished her lunch, and lay back, almost too tired to speak.
 “The Lord be praised!” muttered Freckles under his breath.
 
 ===Chinese===
+
 弗雷克尔斯把马牵了过来。马具怎么收拾，他没有把握，天使却懂，不多时他们便出了沼泽。他又指点她们怎样从外面绕到那棵鸡树跟前，指了一处更阴凉的地方拴马，还告诉她们，下回来的时候，天使等鸟太太的工夫，怎样才能找到他的屋子。
 
 鸟太太吃罢午饭，往后一靠，累得几乎说不出话来。
 
-“小鸡（Little Chicken）的照片，您拍着了吗？”弗雷克尔斯问。
+「小鸡（Little Chicken）的照片，您拍着了吗？」弗雷克尔斯问。
 
-“拍得很好！”她答道。“它摆姿势摆得可精神了。可它妈妈那儿，我是一点儿辙也没有。它还得先哄熟了才成。”
+「拍得很好！」她答道。「它摆姿势摆得可精神了。可它妈妈那儿，我是一点儿辙也没有。它还得先哄熟了才成。」
 
-“感谢主！”弗雷克尔斯低声咕哝。
+「感谢主！」弗雷克尔斯低声咕哝。
 
 ===Original===
 The Bird Woman began to feel better.
@@ -2141,13 +2181,14 @@ The Bird Woman began to feel better.
 Freckles drew a deep breath.
 
 ===Chinese===
+
 鸟太太渐渐觉得好受了些。
 
-“你怎么管这只秃鹫幼雏叫‘小鸡’呢？”她饶有兴致地朝弗雷克尔斯侧过身来，问道。
+「你怎么管这只秃鹫幼雏叫『小鸡』呢？」她饶有兴致地朝弗雷克尔斯侧过身来，问道。
 
-“这个头是邓肯开的，”弗雷克尔斯说。“您瞧，冬天最冷的那阵子，沼泽里的鸟儿都快饿死了。这地方孤得很，它们就是俺全部的伴儿。俺就渐渐往它们那儿送残食、送粮食。邓肯实在大方，从他自己鸡食里匀出麦子和玉米给俺，还管这些鸟叫俺的沼泽鸡。后来这些黑色的大家伙来了，麦克莱恩先生说，它们跟旧大陆一种叫‘法老之鸡’的鸟是顶近的亲戚，就管俺这些叫‘弗雷克尔斯的鸡’。”
+「这个头是邓肯开的，」弗雷克尔斯说。「您瞧，冬天最冷的那阵子，沼泽里的鸟儿都快饿死了。这地方孤得很，它们就是俺全部的伴儿。俺就渐渐往它们那儿送残食、送粮食。邓肯实在大方，从他自己鸡食里匀出麦子和玉米给俺，还管这些鸟叫俺的沼泽鸡。后来这些黑色的大家伙来了，麦克莱恩先生说，它们跟旧大陆一种叫『法老之鸡』的鸟是顶近的亲戚，就管俺这些叫『弗雷克尔斯的鸡』。」
 
-“好极了！”鸟太太喊道，她那张叫蚊虫咬得紫一块一块的脸，也因兴致亮了起来。“你得时常打点什么野味给它们吃，我来的时候再捎些吃的来。你要是肯帮我把它们养到我这组照片拍完，我每拍成一张研究照，都送你一份，给你装订成册。”
+「好极了！」鸟太太喊道，她那张叫蚊虫咬得紫一块一块的脸，也因兴致亮了起来。「你得时常打点什么野味给它们吃，我来的时候再捎些吃的来。你要是肯帮我把它们养到我这组照片拍完，我每拍成一张研究照，都送你一份，给你装订成册。」
 
 弗雷克尔斯深深吸了一口气。
 
@@ -2163,11 +2204,12 @@ Before they drove away, the Bird Woman thanked him for his kindness to the Angel
 When the Bird Woman and the Angel were on the home road, she told of the little corner of paradise into which she had strayed and of her new name. The Bird Woman looked at the girl and guessed its appropriateness.
 
 ===Chinese===
-“俺一定尽力而为，”他许诺道，而且这话字字出自肺腑深处。
 
-“不知那另一只蛋还孵不孵得出来？”鸟太太寻思道。“怕是孵不出来了。按说今天就该啄壳了。多俊的一颗蛋啊！这蛋也罢，这雏鸟也罢，我从前都不曾见过。在这么偏北的地方，它们是稀罕东西。”
+「俺一定尽力而为，」他许诺道，而且这话字字出自肺腑深处。
 
-“麦克莱恩先生也这么说，”弗雷克尔斯答道。
+「不知那另一只蛋还孵不孵得出来？」鸟太太寻思道。「怕是孵不出来了。按说今天就该啄壳了。多俊的一颗蛋啊！这蛋也罢，这雏鸟也罢，我从前都不曾见过。在这么偏北的地方，它们是稀罕东西。」
+
+「麦克莱恩先生也这么说，」弗雷克尔斯答道。
 
 临驱车上路之前，鸟太太谢谢他对天使和她自己的种种好意。分别时她向他伸出手来，弗雷克尔斯欢喜地意识到，这又是一位他可以去爱的人了。车走之后他想来想去，想不起她们可曾留意过他那只缺了的手；而他生平头一遭，也把它忘了。
 
@@ -2183,9 +2225,10 @@ She did not find it necessary to tell the Angel that for several years she had k
 Freckles turned to the trail, but he stopped at every wild brier to study the pink satin of the petals. She was not of his world, and better than any other he knew it; but she might be his Angel, and he was dreaming of naught but blind, silent worship. He finished the happiest day of his life, and that night he returned to the swamp as if drawn by invisible force. That Wessner would try for his revenge, he knew. That he would be abetted by Black Jack was almost certain, but fear had fled the happy heart of Freckles. He had kept his trust. He had won the respect of the Boss. No one ever could wipe from his heart the flood of holy adoration that had welled with the coming of his Angel. He would do his best, and trust for strength to meet the dark day of reckoning that he knew would come sooner or later. He swung round the trail, briskly tapping the wire, and singing in a voice that scarcely could have been surpassed for sweetness.
 
 ===Chinese===
-“你知道吗，麦克莱恩先生有个儿子？”天使问。“他那一口小小的土腔，还有他把一句话拧来拧去说的样子，多可爱呀！还有，听他管自己父亲叫‘先生’，是不是老派得叫人发笑？”
 
-“这话好得叫人不敢相信，”鸟太太说，先答了后一个问题。“如今这些年轻人，居高临下地管父亲叫‘老爹’‘老爷子’‘老头儿’‘老伙计’，我早听腻了；这孩子那份恭恭敬敬、事事恭顺的态度，我瞧着就像丝绸一样熨帖。这个年轻人身上，必有难得的品性。”
+「你知道吗，麦克莱恩先生有个儿子？」天使问。「他那一口小小的土腔，还有他把一句话拧来拧去说的样子，多可爱呀！还有，听他管自己父亲叫『先生』，是不是老派得叫人发笑？」
+
+「这话好得叫人不敢相信，」鸟太太说，先答了后一个问题。「如今这些年轻人，居高临下地管父亲叫『老爹』『老爷子』『老头儿』『老伙计』，我早听腻了；这孩子那份恭恭敬敬、事事恭顺的态度，我瞧着就像丝绸一样熨帖。这个年轻人身上，必有难得的品性。」
 
 至于那位骄傲地自称弗雷克尔斯父亲的人，她认识他已有好几年，深知他是个单身汉，还是个苏格兰人——这一点，她觉得没有必要告诉天使。鸟太太有一种雅量：只管自己的事，旁的一概不问。
 
@@ -2203,15 +2246,16 @@ Freckles stood combing his fingers through Nellie’s mane, while the dainty cre
 “I’m afraid it’s true, Freckles,” said McLean. “And I’ve decided to double the guard until we come. It will be only a few weeks, now; and I’m so anxious for you that you must not be left alone further. If anything should happen to you, Freckles, it would spoil one of the very dearest plans of my life.”
 
 ===Chinese===
+
 到了林间空地的边上，他走进明亮的月光里——麦克莱恩正骑在他的母马上，等在那儿。弗雷克尔斯急忙赶了过去。
 
-“出了什么事吗？”他急切地问。
+「出了什么事吗？」他急切地问。
 
-“我正要问你呢，”老板说。“我睡觉前顺路到木屋去瞧你一眼，他们说你自己下来了。可不能再这样了，弗雷克尔斯。这沼泽白天就够伤人的，到了夜里，简直是烈性的毒药。”
+「我正要问你呢，」老板说。「我睡觉前顺路到木屋去瞧你一眼，他们说你自己下来了。可不能再这样了，弗雷克尔斯。这沼泽白天就够伤人的，到了夜里，简直是烈性的毒药。」
 
-弗雷克尔斯站在那儿，手指梳着内莉（Nellie）的鬃毛，那匹娇俏的牲口正扭过头来讨他的爱抚。他把帽子往后一推，直望着麦克莱恩的脸。“如今到了‘睁着一只眼睡觉’的时候了，先生。俺指望一两个星期里还出不了事，可这事一定要来，而且快了。俺要是想守住俺答应过您、也答应过俺自己的信誉，在工队回来之前，俺多半就得住在这儿。这一点，您心里一定有数，先生。”
+弗雷克尔斯站在那儿，手指梳着内莉（Nellie）的鬃毛，那匹娇俏的牲口正扭过头来讨他的爱抚。他把帽子往后一推，直望着麦克莱恩的脸。「如今到了『睁着一只眼睡觉』的时候了，先生。俺指望一两个星期里还出不了事，可这事一定要来，而且快了。俺要是想守住俺答应过您、也答应过俺自己的信誉，在工队回来之前，俺多半就得住在这儿。这一点，您心里一定有数，先生。」
 
-“只怕是这样，弗雷克尔斯，”麦克莱恩说。“我已经决定了，在我们回来之前，看守加倍。如今不过是几个星期的事；我实在放心不下你，说什么也不能再让你独自一人待着了。弗雷克尔斯，你要是有个三长两短，我平生一件顶要紧的打算，可就全毁了。”
+「只怕是这样，弗雷克尔斯，」麦克莱恩说。「我已经决定了，在我们回来之前，看守加倍。如今不过是几个星期的事；我实在放心不下你，说什么也不能再让你独自一人待着了。弗雷克尔斯，你要是有个三长两短，我平生一件顶要紧的打算，可就全毁了。」
 
 ===Original===
 Freckles heard with dismay the proposition to place a second guard.
@@ -2225,13 +2269,14 @@ Then the Boss sat brooding.
 Freckles twisted his finger in Nellie’s mane to steady himself.
 
 ===Chinese===
+
 弗雷克尔斯一听要再派一个看守，心里顿时凉了半截。
 
-“啊！不，不，麦克莱恩先生，”他喊道。“说什么也不成！给俺多少钱，俺也不愿身边围个生人，吓俺的鸟儿，踩乱俺的书房，搅了俺的一切规矩！有俺一个看守，尽够您用的了！俺会忠心耿耿！交还这片租林地的时候，一棵树也不会少——拿性命起誓，一棵也不会少！嗐，千万别再派人来，叫大伙儿说俺怂了、讨救兵了。您要真这么办，就是把俺心上那份荣誉给杀了。俺只求再添一支枪。真闹起事来，六发子弹可不多，您也知道，俺装子弹的手脚慢腾腾的。”麦克莱恩把手伸进后裤袋，掏出一支亮闪闪的大左轮手枪递给弗雷克尔斯，弗雷克尔斯把它插到腰间原有那支旁边。
+「啊！不，不，麦克莱恩先生，」他喊道。「说什么也不成！给俺多少钱，俺也不愿身边围个生人，吓俺的鸟儿，踩乱俺的书房，搅了俺的一切规矩！有俺一个看守，尽够您用的了！俺会忠心耿耿！交还这片租林地的时候，一棵树也不会少——拿性命起誓，一棵也不会少！嗐，千万别再派人来，叫大伙儿说俺怂了、讨救兵了。您要真这么办，就是把俺心上那份荣誉给杀了。俺只求再添一支枪。真闹起事来，六发子弹可不多，您也知道，俺装子弹的手脚慢腾腾的。」麦克莱恩把手伸进后裤袋，掏出一支亮闪闪的大左轮手枪递给弗雷克尔斯，弗雷克尔斯把它插到腰间原有那支旁边。
 
 随后，老板坐在马上，默默思量。
 
-“弗雷克尔斯，”他终于开口了，“人灵魂里的木料是什么成色，非得有什么东西深深砍进他身子，把纹理逼出强韧劲儿来，我们才看得出。我的孩子，你身上，正有一件了不得的好家具的坯子；这几个星期，就依你的意思办。往后你若肯跟我走，我打算带你进城，供你读书，你要做我的儿子，孩子——我亲生的儿子！”
+「弗雷克尔斯，」他终于开口了，「人灵魂里的木料是什么成色，非得有什么东西深深砍进他身子，把纹理逼出强韧劲儿来，我们才看得出。我的孩子，你身上，正有一件了不得的好家具的坯子；这几个星期，就依你的意思办。往后你若肯跟我走，我打算带你进城，供你读书，你要做我的儿子，孩子——我亲生的儿子！」
 
 弗雷克尔斯把手指缠进内莉的鬃毛里，好稳住自己。
 
@@ -2245,13 +2290,14 @@ McLean slid his arm around the boy’s shoulder and gathered him close.
 Freckles lifted a white face. “My God, sir!” he whispered. “Oh, my God!”
 
 ===Chinese===
-“可您为什么要这样做呢，先生？”他支吾着问。
+
+「可您为什么要这样做呢，先生？」他支吾着问。
 
 麦克莱恩伸出胳膊搂住少年的肩膀，把他拉近身边。
 
-“因为我爱你，弗雷克尔斯，”他简单地说。
+「因为我爱你，弗雷克尔斯，」他简单地说。
 
-弗雷克尔斯抬起一张煞白的脸。“上帝啊，先生！”他喃喃道。“哦，上帝啊！”
+弗雷克尔斯抬起一张煞白的脸。「上帝啊，先生！」他喃喃道。「哦，上帝啊！」
 
 ===Original===
 McLean tightened his clasp a second longer, then he rode down the trail.
@@ -2261,11 +2307,12 @@ Freckles lifted his hat and faced the sky. The harvest moon looked down, sheetin
 “Thank You for each separate good thing that has come to me,” he said, “and above all for the falling of the feather. For if it didn’t really fall from an angel, its falling brought an Angel, and if it’s in the great heart of you to exercise yourself any further about me, oh, do please to be taking good care of her!”
 
 ===Chinese===
+
 麦克莱恩又紧紧搂了他一秒钟，随后策马顺着小道去了。
 
 弗雷克尔斯举起帽子，仰面朝天。收获月（harvest moon）俯照下来，给沼泽披了一身银辉。林伯洛斯特唱着她的夜歌。沼泽草甸在风里轻轻沙沙作响。夜里有翅膀的生灵擦过他的脸；弗雷克尔斯仍旧仰望着，想参透降临到他身上的这一切。天上给不了他答案。天显得那么遥远、寒冷、湛蓝。还是大地好——大地上花开，天使行走，爱也找得着。但对于上面的那一位，他必须为这些奇迹道谢。他的嘴唇动了动，开始轻声说起话来。
 
-“谢谢您赐给我的每一件好事，”他说，“尤其谢谢那根羽毛的落下。因为哪怕它当真不是从天使身上落下的，它的落下也给我带来了一位天使。您那颗广大的心，倘若还肯再为俺操一份心，哦，千万求您把她好好照看！”
+「谢谢您赐给我的每一件好事，」他说，「尤其谢谢那根羽毛的落下。因为哪怕它当真不是从天使身上落下的，它的落下也给我带来了一位天使。您那颗广大的心，倘若还肯再为俺操一份心，哦，千万求您把她好好照看！」
 
 ## VI Wherein a fight occurs and women shoot straight. / ## VI 本章一场交火发生，女人们弹无虚发。
 
@@ -2282,6 +2329,7 @@ On the line he talked of her incessantly.
 
 Freckles shivered as with a chill. He sent the cudgel whirling skyward, dexterously caught it, and set it spinning.
 ===Chinese===
+
 第二天早晨，弗雷克尔斯喜不自胜，绕着林伯洛斯特巡了一整圈。零星的歌声在他嘴上不断，铁丝线也一路鸣响。他心里涨得太满，喜悦的泪花在眼里闪着光。他竭力让心思在麦克莱恩和天使之间平分。他彻彻底底明白自己已经欠下了老板多深的情，也掂得出昨夜那番表白和许诺有多重的分量。他时时刻刻都在盘算：先把托付的差事交割妥当，再怀着同样的热忱，一头扎进亲爱的老板接下来派给他的无论什么活计里去。他还要有所防备，对付韦斯纳和黑杰克想得出的一切糊弄他的伎俩。他清楚他们手里攥着双份的筹码——他们只要放倒哪怕一棵树，麦克莱恩就要为那场赌注认输赔账。
 
 弗雷克尔斯皱起眉头，想深沉有力地好好想一想，可是每一朵摇曳的野玫瑰里，都有天使在向他招手。他跨过睡蛇溪时，那只金翅雀照旧守在那儿，脆生生地挑衅：*看俺呀？*弗雷克尔斯眼里映出的，却是天使那袅袅摇曳的婀娜身影。一个天使把自己拆散了、撒遍整个沼泽，每拐一步都活生生地把她的影子推到你眼前，叫一个男子汉拿她怎么办？
@@ -2290,10 +2338,9 @@ Freckles shivered as with a chill. He sent the cudgel whirling skyward, dexterou
 
 在线路上，他嘴里不停地说着的都是她。
 
-「你可别以为，」他对金翅雀说，「因为俺天天独自个儿顺着这条线走，往后就老是这样。往后有那么一天，你正荡在这根铁丝上，瞧见俺过来，你就荡啊、蹦啊、卖弄着转身啊，脆生生、泼辣辣地叫一声：『看俺呀？』俺可要答：『看见你？哦，老天爷！是看见她！』你一抬眼，她就在那儿站着。阳光再不算金贵，玫瑰再不算粉嫩，天空再不算碧蓝，因为她呀，是天底下最粉、最蓝、最金贵的宝贝。你要为她嫉妒得把嗓子都喊哑的。锯鸟要把脖子看得脱了节，她还要叫所有的花儿都为她转过脸来。她走到哪儿，事后俺都能回去看她看过的东西，走她走过的路，听草叶把她说过的话悄悄传诵；要是有一处烂泥塘，她那双小脚丫过不去——圣母玛利亚！说不定——说不定她会把她那双好看的胳膊搭上俺的脖子，让俺抱她过去呢！
+「你可别以为，」他对金翅雀说，「因为俺天天独自个儿顺着这条线走，往后就老是这样。往后有那么一天，你正荡在这根铁丝上，瞧见俺过来，你就荡啊、蹦啊、卖弄着转身啊，脆生生、泼辣辣地叫一声：『看俺呀？』俺可要答：『看见你？哦，老天爷！是看见她！』你一抬眼，她就在那儿站着。阳光再不算金贵，玫瑰再不算粉嫩，天空再不算碧蓝，因为她呀，是天底下最粉、最蓝、最金贵的宝贝。你要为她嫉妒得把嗓子都喊哑的。锯鸟要把脖子看得脱了节，她还要叫所有的花儿都为她转过脸来。她走到哪儿，事后俺都能回去看她看过的东西，走她走过的路，听草叶把她说过的话悄悄传诵；要是有一处烂泥塘，她那双小脚丫过不去——圣母玛利亚！说不定——说不定她会把她那双好看的胳膊搭上俺的脖子，让俺抱她过去呢！」
 
 弗雷克尔斯像打了个寒噤似的一激灵。他把木棍抛向空中打着转儿，手疾眼快地一把接住，又让它旋转起来。
-
 
 ===Original===
 “You damned presumptuous fool!” he cried. “The thing for you to be thinking of would be to stretch in the muck for the feet of her to be walking over, and then you could hold yourself holy to be even of that service to her.
@@ -2759,9 +2806,10 @@ When he reached his room, he tenderly laid the hat upon his bookshelf, and to we
 
 With this dire threat, Freckles knelt, as at a wayside spring, and deliberately laid his lips on the footprint. Then he arose, appearing as if he had been drinking at the fountain of gladness.
 ===Chinese===
+
 黑杰克下一步会出什么招，他想象不出，可他必定会有一手什么招，这是确定无疑的。这大恶棍不是肯放弃目的的人，也不是让人一颗子弹扫飞了帽子还能忍气吞声受着的角色。何况韦斯纳还会抱着他那份复仇的心思，像荷兰人认死理那样一根筋到底。
 
-弗雷克尔斯想把前后连贯地想一遍，可小道上天使的脚印还清清楚楚的地方太多了。她在一片烂泥地上踏过一步，留下一个清晰的印痕。下午的太阳把它晒得硬硬实实，马蹄又没有像在旁处那样蹭掉它分毫。弗雷克尔斯站在那里看出了神。他用眼睛爱怜地把量了又把量。她的帽子他不敢冒昧抚一下，正如他不敢碰她本人一样；可这个不一样。小道上的一个脚印，谁找见了、谁想要，自然就归谁。他从铁丝线下弯腰钻进沼泽，稍一寻摸，找到一大块松脱在圆木上的厚树皮，仔细地剥下来，捧出去盖住那个印痕，头一场雨就毁不掉它了。
+弗雷克尔斯想把前后连贯地想一遍，可小道上天使的脚印还清清楚楚的地方太多了。她在一片烂泥地上踏过一步，留下一个清晰的印痕。下午的太阳把它晒得硬硬实实，马蹄又没有像在旁处那样蹭掉它分毫。弗雷克尔斯站在那里看出了神。他用眼睛爱怜地丈量了又丈量。她的帽子他不敢冒昧抚一下，正如他不敢碰她本人一样；可这个不一样。小道上的一个脚印，谁找见了、谁想要，自然就归谁。他从铁丝线下弯腰钻进沼泽，稍一寻摸，找到一大块松脱在圆木上的厚树皮，仔细地剥下来，捧出去盖住那个印痕，头一场雨就毁不掉它了。
 
 回到自己的屋里，他把帽子轻轻安放在书架上；为了磨掉这份手脚没处放的心绪，他跨上自行车，又沿着小道飞驰了一趟。那真像飞一样——这条路几乎全程让他一双脚踩磨得溜光，又让太阳晒得梆硬。到了那块树皮跟前，他远远地绕向一旁，路过时朝它微微一笑。忽然间，他已翻身下车，跪在它旁边。他摘下帽子，轻轻掀起树皮，深情地凝望那个印痕。
 
@@ -2836,7 +2884,8 @@ Freckles smiled. He had a clear idea about the hat being the only one the Angel 
 
 “But in that hour, what if﻿—?”
 ===Chinese===
-弗雷克尔斯微微一笑。天使只有这一顶帽子，这一点他清楚得很。不过，有一件事他觉得该做、也想做，只是拿不定主意。
+
+弗雷克尔斯微微一笑。天使绝不止这一顶帽子，这一点他心里清楚得很。不过，有一件事他觉得该做、也想做，只是拿不定主意。
 
 「你觉得，俺兴许该把它送到她家去？」他说。
 
@@ -2847,7 +2896,6 @@ Freckles smiled. He had a clear idea about the hat being the only one the Angel 
 「跨上你的车，飞轮去呀。一个钟头你准能轻轻松松跑个来回。」
 
 「可这一个钟头里，万一——？」
-
 
 ===Original===
 “Nonsense!” interrupted Sarah Duncan. “Ye’ve watched that timberline until ye’re grown fast to it, lad. Give me your boots and club and I’ll gae walk the south end and watch doon the east and west sides until ye come back.”
@@ -3122,18 +3170,18 @@ She walked to the fountain, and a long row of people stared with all the varying
 
 She laid down her sunshade and gloves. She walked to the end of the counter and turned the full battery of her eyes on the attendant.
 ===Chinese===
+
 弗雷克尔斯去了。再没有别的办法。他扶着自行车，在她身旁沿街走去。一路上她应接不暇，四面八方都是最快活的招呼，来了又去。她走进那家店堂，那派头就像店是她自家的。一名店员匆匆迎上来。
 
 「靠窗有一张空桌子，那儿凉快。我去给您留着。」说完他便往回走。
 
-「请不要费心，」天使说，「我这人是我冷不防拉来的，他正赶时间。我怕咱们一坐下就要耽搁太久，回头他要怪我。」
+「请不要费心，」天使说，「这人是我冷不防拉来的，他正赶时间。我怕咱们一坐下就要耽搁太久，回头他要怪我。」
 
 她走向冷饮柜台，一长列人盯着看，那份无礼和好奇，深浅不一，正是弗雷克尔斯早料到会有的。他偷眼看了看天使。*这会儿*她总该看见了吧？
 
 「老天爷作证！」他低声自语，「他们连她一下也碰不着！」
 
 她放下阳伞和手套，走到柜台尽头，把那双眼睛的全部威力都对准了侍者。
-
 
 ===Original===
 “Please,” she said.
@@ -3200,18 +3248,18 @@ On the street the Angel walked beside Freckles to the first crossing and there s
 
 Freckles turned his wheel into the street. It seemed to him he had poured that delicious icy liquid into every vein in his body instead of his stomach. It even went to his brain.
 ===Chinese===
+
 「那她调不调？」那男人饶有兴味地咧嘴问。
 
 「那还用问！不过她先要弄清楚：他多久没喝东西了，上一回喝的是什么，身上有多热，上一顿饭是什么时候吃的。然后她到这儿来，调一杯带点酸头的汽水，搁一点樱桃、柠檬、葡萄、菠萝，或是别的什么又酸又凉的东西，那一口下去，痛快得空前绝后。我老实相信，她那份*兴致*本身就是这门本事的一半，因为我细细看过，连她的边儿我也挨不上。她在这儿立着一份长账，她父亲按月一结。十份里头有九份，她都散给了别人。自己几乎从不沾唇，偶尔要喝，也总是叫我来调。她呀，就是颗熟透的甜柿子。就连本店那个打杂的小伙计，也肯为她打架。这事一年到头不断，到了冬天，就换成哪个冻僵的可怜虫，让她用热咖啡或热巧克力暖过来。」
 
-「她这回拾着的这个货色，可真稀奇，」另一个人主动搭腔，「爱尔兰人，手规规矩矩不乱伸，腰板直得像根通条，脸上有股子了不起的东西。留意到那顶帽子唰地摘下来、还有他那双眼睛了么？这可是个『肯为她打架』的主儿！不知他是什么人？」
+「她这回拾着的这个货色，可真稀奇，」另一个人主动搭腔，「爱尔兰人，少了一只手，腰板直得像根通条，脸上有股子了不起的东西。留意到那顶帽子唰地摘下来、还有他那双眼睛了么？这可是个『肯为她打架』的主儿！不知他是什么人？」
 
 「我看，」第三个人说，「他就是麦克莱恩的林伯洛斯特守林人。我猜，她是跟鸟太太去沼泽拍照片，就这么认识了他的。我听说，他摆弄鸟儿是个行家，这正对鸟太太的胃口，再合适不过。」
 
 到了街上，天使陪着弗雷克尔斯走到第一个路口，便停住了。「好了，你答应我，骑车骑得快些，把这五分钟赶回来，好不好？」她问，「我有点不放心邓肯太太。」
 
 弗雷克尔斯把车头拐上大街。他觉得，那杯可口的冰饮自己不是喝进了肚里，而是灌进了浑身的每一条血管，连脑子都灌到了。
-
 
 ===Original===
 “Did you insist on fixing that drink because you knew how intoxicating ’twould be?” he asked.
@@ -3418,14 +3466,14 @@ Freckles smiled confusedly at the Angel, who sat on one of his fancy seats, play
 
 “And you can always be proud that you are born an Irishman. My father is Irish, and if you want to see him get up and strut give him a teeny opening to enlarge on his race. He says that if the Irish had decent territory they’d lead the world. He says they’ve always been handicapped by lack of space and of fertile soil. He says if Ireland had been as big and fertile as Indiana, why, England wouldn’t ever have had the upper hand. She’d only be an appendage. Fancy England an appendage! He says Ireland has the finest orators and the keenest statesmen in Europe today, and when England wants to fight, with whom does she fill her trenches? Irishmen, of course! Ireland has the greenest grass and trees, the finest stones and lakes, and they’ve jaunting-cars. I don’t know just exactly what they are, but Ireland has all there are, anyway. They’ve a lot of great actors, and a few singers, and there never was a sweeter poet than one of theirs. You should hear my father recite ‘Dear Harp of My Country.’ He does it this way.”
 ===Chinese===
+
 「嗳，」天使满脸嫌弃地说，「要我说呀，我要是有你那么多值得骄傲的东西，早就昂起头来放声唱啦！」
 
 「俺又有什么可骄傲的，小姐？」弗雷克尔斯客气地问。
 
-「什么？足足一整个世界呢！」天使炸雷似的喊道。「头一件，你把偷树的木贼一直挡在这片租林地外头，加上你父亲对你的那份信任，这就尽够你好好地骄傲了。你连一回也不曾叫他失望，不曾在他信你能做成的事上砸过一回报，这也值得骄傲。人人提起你，话里都带着信任和敬重；你心地多么勇敢、身板多么结实，这也值得骄傲。前几天我听一位大个子男人说，林伯洛斯特里净是讨人厌的东西——全是实打实的凶险，要多不卫生有多不卫生；还说打最早那批移民记事起，这里就是逃亡的、偷窃的、杀人的聚头落脚之地。这沼泽的名号，就来自一个在这儿迷了路、转悠到活活饿死的人。跟我说话的那位说，一个月给他 1000 美元，他也不干你这份差事——其实他说，给多少钱他都不干；可你没误过一天工，没丢过一棵树。骄傲！哼，要我说，你简直该单为这个，昂起头来，规规矩矩地神气活现绕上一大圈才对！」
+「什么？足足一整个世界呢！」天使炸雷似的喊道。「头一件，你把偷树的木贼一直挡在这片租林地外头，加上你父亲对你的那份信任，这就尽够你好好地骄傲了。你连一回也不曾叫他失望，不曾在他信你能做成的事上砸过一回锅，这也值得骄傲。人人提起你，话里都带着信任和敬重；你心地多么勇敢、身板多么结实，这也值得骄傲。前几天我听一位大个子男人说，林伯洛斯特里净是讨人厌的东西——全是实打实的凶险，要多不卫生有多不卫生；还说打最早那批移民记事起，这里就是逃亡的、偷窃的、杀人的聚头落脚之地。这沼泽的名号，就来自一个在这儿迷了路、转悠到活活饿死的人。跟我说话的那位说，一个月给他 1000 美元，他也不干你这份差事——其实他说，给多少钱他都不干；可你没误过一天工，没丢过一棵树。骄傲！哼，要我说，你简直该单为这个，昂起头来，规规矩矩地神气活现绕上一大圈才对！」
 
 「还有呢，你生来就是个爱尔兰人，这你永远可以骄傲。我父亲就是爱尔兰人，你要想看他跳起来昂首阔步，只消给他一丁点儿由头，让他铺陈铺陈他的种族。他说，爱尔兰人要是有块像样的国土，早领着全世界走了。他说，他们从来就是吃了地盘小、沃土少的亏。他说，爱尔兰要是像印第安纳这样大、这样肥，嗳呀，英格兰就永远占不着上风，只配做个附庸。想想看，英格兰做附庸！他说，爱尔兰有当今全欧洲最高明的演说家、最敏锐的政治家；英格兰要打仗，拿谁去填战壕？当然是爱尔兰人！爱尔兰有最绿的草和树，最好的石头和湖，还有双轮侧座马车（jaunting-cars）。那究竟是个什么，我也说不真切，反正天底下有的，全让爱尔兰占了。他们有一大帮了不起的演员，还有几位歌唱家；再没有哪一位诗人的诗，比他们那一位的更甜美了。你真该听听我父亲朗诵《亲爱的祖国之琴》（‘Dear Harp of My Country’）——他是这么朗诵的。」
-
 
 ===Original===
 The Angel arose, made an elaborate old-time bow, and holding up the banjo, recited in clipping feet and meter, with rhythmic swing and a touch of brogue that was simply irresistible:
@@ -4654,9 +4702,10 @@ McLean rode to the Limberlost, and stopping in the shade, sat waiting for Freckl
 Along the north line came Freckles, fairly staggering. When he turned east and reached Sleepy Snake Creek, sliding through the swale as the long black snake for which it was named, he sat on the bridge and closed his burning eyes, but they would not remain shut. As if pulled by wires, the heavy lids flew open, while the outraged nerves and muscles of his body danced, twitched, and tingled.
 
 ===Chinese===
+
 他终于开口：「我想我明白了。不管怎样，我总查得出来。多谢你告诉我。」
 
-「等你亲眼一见，就用不着谁告诉了，」邓肯太太像是预言似的说。「他那张脸焦黄焦黄的没有一点光泽，人瘦削得像笼子里饿坏的鸟儿。」
+「等你亲眼一见，就用不着谁告诉了，」邓肯太太像是预言似的说。「他那张脸蜡黄蜡黄的泛着一层虚汗光，人瘦削得像笼子里饿坏的鸟儿。」
 
 麦克莱恩骑马来到林伯洛斯特，在树荫里勒住马，坐等弗雷克尔斯——照时辰，他这会儿该从租林地的末端经过了。
 
@@ -4708,9 +4757,10 @@ A muskrat waddled down the bank and swam for the swamp, its pointed nose rifflin
 Then, below the turtle-log, a dripping silver-gray head, with shining eyes, was cautiously lifted, and Freckles’ hand slid to his revolver. Higher and higher came the head, a long, heavy, furcoated body arose, now half, now three-fourths from the water. Freckles looked at his shaking hand and doubted, but he gathered his forces, the shot rang, and the otter lay quiet. He hurried down and tried to lift it. He scarcely could muster strength to carry it to the bridge. The consciousness that he really could go no farther with it made Freckles realize the fact that he was close the limit of human endurance. He could bear it little, if any, longer. Every hour the dear face of the Angel wavered before him, and behind it the awful distorted image of Black Jack, as he had sworn to the punishment he would mete out to her. He must either see McLean, or else make a trip to town and find her father. Which should he do? He was almost a stranger, so the Angel’s father might not be impressed with what he said as he would if McLean went to him. Then he remembered that McLean had said he would come that morning. Freckles never had forgotten before. He hurried on the east trail as fast as his tottering legs would carry him.
 
 ===Chinese===
+
 他烦躁地挪动了一下；这一动，蜻蜓们便轻掠着飞散了。生命的嗡嗡声在他紧绷的耳朵里涨起来，轰鸣起来。爬上浮木晒太阳的小龟们扑通扑通、笨手笨脚地扎进水里。桥木的什么地方，一只嗜血的小青蛙尖声叫起来。*杀了他！杀了他！*
 
-弗雷克尔斯咕哝道：「小家伙，那可比黑杰克赌着咒要加到俺身上的还要狠呢。」
+弗雷克尔斯咕哝道：「小家伙，黑杰克赌着咒要加到俺身上的，可比杀了我还要狠呢。」
 
 一只麝鼠摇摇摆摆下了岸，朝沼泽游去，尖尖的鼻子犁开水面，身后拖出一道亮闪闪的水痕。
 
@@ -4796,7 +4846,8 @@ Freckles stepped back, squared his shoulders, and with a royal lift of his head 
 “Yis,” said Freckles simply.
 
 ===Chinese===
-「您在她那间漂亮的小屋里见过她，您忘不了她是怎样为俺求您、恳您的。她碰过俺的身子，那一碰便是祝圣；她把嘴唇印上俺的额头，那一吻便是圣礼。她的高处，谁也不及俺知道得清楚；俺的深处，谁也不及她探得那样近。俺们之间隔着偌大的距离，是没有桥可通的，先生，而这一点，俺比谁都看得清楚：可她到那伙贼中间来找俺的时候，是拿可怕的事在冒险。为了把俺从死亡这么容易的一件事里救出来，她把自己都耗得超出了人能承受的地步！可如今，看看俺，一个男子汉，一条高大结实的汉子，却由她活在那个可怕的毒誓底下——那对她比什么死都更可怕——自己却一根手指也不抬起来救她。俺受不了了，先生。这是在一点儿、一点儿地要俺的命！黑杰克那只手，未必就伤得那么重。随便哪个钟头，他都可能打她背后摸上去！随便哪一分钟，他赌咒要施行的那场可怕的报复，都可能变着法儿落到她头上，而俺竟连她的父亲都还没有警告一声。俺再也不能待在这儿，一个钟头什么也不做了。过去的五个夜晚，俺守在她窗户底下，可还有一整个的白天。她有她自己的马和小马车，爱赶着在城里乡下走，随她的高兴。要是黑杰克害了她，那祸根就是她对俺这份天使般的好心。他正藏在什么地方！他正等着他的机会！他正朝她伸出手去！俺告诉您，俺不能，俺不敢再这样扛下去了！」
+
+「您在她那间漂亮的小屋里见过她，您忘不了她是怎样为俺求您、恳您的。她碰过俺的身子，那一碰便是祝圣；她把嘴唇印上俺的额头，那一吻便是圣礼。她的高处，谁也不及俺知道得清楚；俺的低处，也没有谁比俺自己揣摩得更透。俺们之间隔着偌大的距离，是没有桥可通的，先生，而这一点，俺比谁都看得清楚：可她到那伙贼中间来找俺的时候，是拿可怕的事在冒险。为了把俺从死亡这么容易的一件事里救出来，她把自己都耗得超出了人能承受的地步！可如今，看看俺，一个男子汉，一条高大结实的汉子，却由她活在那个可怕的毒誓底下——那对她比什么死都更可怕——自己却一根手指也不抬起来救她。俺受不了了，先生。这是在一点儿、一点儿地要俺的命！黑杰克那只手，未必就伤得那么重。随便哪个钟头，他都可能打她背后摸上去！随便哪一分钟，他赌咒要施行的那场可怕的报复，都可能变着法儿落到她头上，而俺竟连她的父亲都还没有警告一声。俺再也不能待在这儿，一个钟头什么也不做了。过去的五个夜晚，俺守在她窗户底下，可还有一整个的白天。她有她自己的马和小马车，爱赶着在城里乡下走，随她的高兴。要是黑杰克害了她，那祸根就是她对俺这份天使般的好心。他正藏在什么地方！他正等着他的机会！他正朝她伸出手去！俺告诉您，俺不能，俺不敢再这样扛下去了！」
 
 「弗雷克尔斯，静一静！」麦克莱恩说，他眼里噙着湿意，声音为这一切悲悯得发颤。「相信我，我原先不明白。天使的父亲，我同他熟识。我这就去找他。过去三年里，我一直同他办着生意。我会叫他把话听进去的！你的痛苦，还有天使眼前的真正危险，我这才开始领会。相信我，我担保她昼夜每一个钟头都得到周全的保护，直到杰克被找到、被了结为止。我还进一步答应你：万一我打动不了她的父亲，或是没法叫他明白这危险，我也会在她身边一直安置守卫，直到杰克落网。现在，你去洗个澡，喝点牛奶，上床睡上几个钟头，再重新做我那个勇敢、明朗的好孩子，好不好？」
 
@@ -5224,11 +5275,12 @@ Then he thought of the Angel’s muff and Mrs. Duncan’s hat, and added, “or
 She folded the outer edges of the proof so that it would fit into the book, explaining as she did so its perishable nature in that state. Freckles went hurrying ahead, and they arrived in time to see Mrs. Duncan gazing as if awestruck, and to hear her bewildered “Weel I be drawed on!”
 
 ===Chinese===
+
 远远地，弗雷克尔斯就望见她们来了。天使站在车上挥着帽子。他跃上自行车，一路颠簸震撞，顺着圆木路疾驰迎去。鸟太太勒住马，天使把那一小张印好的纸递给他。弗雷克尔斯把车往树上一靠，伸着急切的手指接过样片。他还从来没见过自己哪只小鸡的写生照呢。他站在那里呆呆端详。待他转过脸来向着众人，那张脸已因喜悦而焕然生光。
 
 「你瞧！」他喊道，随即又凝望起来。「哦，俺的小鸡！」他叫道，「哦，俺那体面的小鸡！俺恨不得把银行里俺的钱全给了你！」
 
-接着他想起天使的毛手笼和邓肯太太的帽子，便补上一句：「——或者说，除了俺另有大用、急等着使的那部分，其余全给。劳驾在小屋前停一会儿，把这个拿给邓肯大妈瞧瞧，你介意不介意？」他问。
+接着他想起天使的皮手筒和邓肯太太的帽子，便补上一句：「——或者说，除了俺另有大用、急等着使的那部分，其余全给。劳驾在小屋前停一会儿，把这个拿给邓肯大妈瞧瞧，你介意不介意？」他问。
 
 「把你口袋里那个小本子给我。」鸟太太说。
 
@@ -5464,13 +5516,14 @@ She swept it with a broom, instead of laying a cloth; took the hatchet and hamme
 She told the cook about camping with her father, and explained that he made his coffee that way. When the steam began to rise from the big boiler, she stuffed the spout tightly with clean marsh-grass, to keep the aroma in, placed the boiler where it would only simmer, and explained why. The influence of the Angel’s visit lingered with the cook through the remainder of his life, while the men prayed for her frequent return.
 
 ===Chinese===
+
 就这样，桩子稍挪了挪，换来的那份舒坦，让他们天天感念天使。到搭寝帐时，他们又来请教她。她讲了讲夜里风的大致走向，指出帐篷最合宜的方位。不知怎么一来，天使已经站上大车，指挥起厨棚的位置和盖法、大锅吊架的架设，还有储藏室的搭建。她监督着把寝帐的地板顺着长向铺，说这样扫起来省事；又提出一个行军床的新摆法，好让每个人都均等地分到一份夜风。她下了大车，爬上刚搭好的饭桌，跟厨子商量炉子、餐桌和炊具怎么安置。
 
 弗雷克尔斯从那棵树那儿回到营地工地时，瞥见她端坐在一只肥皂箱上拣豆子。她朝他喊话，说他们俩被留下吃午饭，而且已经应下了。
 
 豆子在锅里冒起热气时，天使劝厨子下回把豆子头天夜里先泡上，这样煮得快，还不会煮破。她敢肯定家里的大师傅就是这么办的，队里的这位大厨也觉得是个好主意。弗雷克尔斯再看见她时，她正在削土豆。过了一会儿，她又去摆桌子。
 
-她不铺桌布，抄起扫帚把桌面扫净；拿过小斧，把铁皮盘上最深的凹瘪一一敲平；又拿灯心草擦铁皮餐具，差点把指头蹭破了皮。她把盘子等距摆开，叉子勺子挨个放好。厨子扔掉六七个水果罐头盒，她拾起来，把罐盖熔掉——干这活儿险些燎了脸，指头上也当真燎起了泡。然后她用杂货铺包货的马尼拉纸，把这些临时花瓶仔仔细细裹好，拿几茎沼泽草系住。瓶里插满流苏龙胆、蛇鞭菊、紫菀、一枝黄花和蕨草，沿着长桌一字排开。桌子两头的罐子里，一头插的是她的红叶子，另一头插的是那束好看的草穗。两个工人瞧着瞧着，临走时挺胸凸肚、与有荣焉，说她是个「天生的贵妇人」。她笑着抓起一只纸袋，往头上一扣，学厨帽的样子歪歪戴着，怪神气的。接着她磨咖啡，又打了两只鸡蛋搅进去，「因为今儿有客，」她一本正经地向厨子解释。她问那位乐开了花的人，是不是这样煮的最好喝；他说不知道，因为他从来没机会尝过。天使说她的情形一摸一样——她也从来没尝过；比牛奶劲儿大的东西，一律不许她沾。两人便一齐大笑起来。
+她不铺桌布，抄起扫帚把桌面扫净；拿过小斧，把铁皮盘上最深的凹瘪一一敲平；又拿灯心草擦铁皮餐具，差点把指头蹭破了皮。她把盘子等距摆开，叉子勺子挨个放好。厨子扔掉六七个水果罐头盒，她拾起来，把罐盖熔掉——干这活儿险些燎了脸，指头上也当真燎起了泡。然后她用杂货铺包货的马尼拉纸，把这些临时花瓶仔仔细细裹好，拿几茎沼泽草系住。瓶里插满流苏龙胆、蛇鞭菊、紫菀、一枝黄花和蕨草，沿着长桌一字排开。桌子两头的罐子里，一头插的是她的红叶子，另一头插的是那束好看的草穗。两个工人瞧着瞧着，临走时挺胸凸肚、与有荣焉，说她是个「天生的贵妇人」。她笑着抓起一只纸袋，往头上一扣，学厨帽的样子歪歪戴着，怪神气的。接着她磨咖啡，又打了两只鸡蛋搅进去，「因为今儿有客，」她一本正经地向厨子解释。她问那位乐开了花的人，是不是这样煮的最好喝；他说不知道，因为他从来没机会尝过。天使说她的情形一模一样——她也从来没尝过；比牛奶劲儿大的东西，一律不许她沾。两人便一齐大笑起来。
 
 她给厨子讲跟父亲外出野营的事，说明父亲的咖啡就是这么个煮法。大煮锅冒起热气时，她拿干净的沼泽草把壶嘴紧紧塞住，好闷住香味，又把锅挪到只让它文火慢滚的地方，并讲明道理。天使这回造访的影响，在这位厨子心里留了一辈子；工人们则一心盼着她常来。
 
@@ -5734,8 +5787,9 @@ Freckles hesitated.
 “Freckles!” imploringly commanded the Angel, “*You do say it!*”
 “Yis,” gasped Freckles.
 ===Chinese===
+
 她把弗雷克尔斯的手按在自己胸口，俯下身，深深望进他那双遭受重击的眼睛。
-「『天使，俺以名誉向你担保：俺会一直好好地呼吸，绝不停下。』你要答应俺的，就是这句话，」她说。「你说不说？」
+「『天使，俺以名誉向你担保：俺会一直好好地呼吸，绝不停下。』你要答应我的，就是这句话，」她说。「你说不说？」
 弗雷克尔斯迟疑着。
 「弗雷克尔斯！」天使恳切地命令道，「*你一定要说！*」
 「是，」弗雷克尔斯喘息道。
@@ -5984,13 +6038,14 @@ The Angel arose with controlled features. She bathed his face, straightened his 
 She buried her face in the pillow and presently lifted it, transfigured.
 
 ===Chinese===
+
 「要是俺说得出，」弗雷克尔斯痛苦地说。「就是这么一回事。天使是从上头来的，弃儿是从底下来的。您身子齐全，人又生得比谁都美。疼爱的抚育加上金钱能给的东西，您样样都有。俺所有的，比一无所有还要少，俺想俺怕是连出生的权利都没有。这是明摆着的事——反正后来没有人要俺，那么先前自然也没有。这些话，早该有人告诉您了。」
 
 「你要说的要是全是这些，弗雷克尔斯，那我早就知道了，知道了好一阵子了，」天使毫不示弱地说。「麦克莱恩先生告诉了我父亲，父亲又告诉了我。这只会让我更爱你，好把你错过的一切都补给你。」
 
 「那俺就要对您惊奇了，」弗雷克尔斯说，声音里满是敬畏。「您难道看不出，就算您心甘情愿，您父亲也肯把您送来许给俺，论爱，俺也够不着您的脚底板——俺，俺的亲人为了俺大打出手，砍掉俺的手，把俺扔出去挨冻等死！俺，俺没有名字，一半因为俺压根没有*权利*拥有什么名字，一半因为俺不知道它。俺小的时候，还盘算着长大了去找俺的爹娘。如今俺知道了，俺娘抛弃了俺，俺爹没准儿是个贼，八成还是个骗子。可怜俺受的罪、看顾俺的情分，把您的头搅昏了，亲爱的天使，这会儿得由俺来替您想。您就算能忘掉俺丢了的那只手，忘掉俺是在什么地界长大的，忘掉俺连一个能献给您的名字都没有，就算您肯照俺本来的样子收下俺，可有朝一日，跟俺那种人家一个路数的人物，兴许就撞到您头上了。俺从前每天夜里、每天清早，还有一天里多少回，都祷告求能见俺娘一面。如今俺只求快快死了，千万别冒着撞见她的风险。万万使不得的，天使！那是您那可爱的脑袋在发昏。哦，行行好，再亲俺一回，放俺走吧！」
 
-「一分钟也不行！」天使喊道。「你要拿出来的理由要是全是这些，那一分钟也不行。脑子发昏的是你，可这昏是怎么惹上的，我倒全明白。你这一辈子多半关在那座孤儿院里，天天看见的净是被爹娘怠慢、丢下的孩子，自然就认定你自己的爹娘也一样；可是比起这个来，还有多少种情形，发生起来要容易得多呢。成千上万的小两口子渡海到这个国家来安家，身边一个亲眷也没有。芝加哥是个又大又坏的城市，大人走失的法子多得很，又有谁上哪儿去查，他们的小儿女原本是谁家的孩子呢？我父亲一跟我说了你的心事，我就把这桩事翻来覆去地琢磨，我已经拿定了主意：你错了个底朝天。我本想让你父亲或鸟太太趁你出门念书之前跟你谈谈，可照眼下的情形，我想还是我自己来讲吧。这一切在我眼里明明白白。唉，要是我能叫你也看见就好了！」
+「一分钟也不行！」天使喊道。「你要拿出来的理由要是全是这些，那一分钟也不行。脑子发昏的是你，可这昏是怎么惹上的，我倒全明白。你这一辈子多半关在那座孤儿院里，天天看见的净是被爹娘怠慢、丢下的孩子，自然就认定你自己的爹娘也一样；可是比起这个来，还有多少种情形，发生起来要容易得多呢。成千上万的小两口子渡海到这个国家来安家，身边一个亲眷也没有。芝加哥是个又大又坏的城市，大人走失的法子多得很，又有谁上哪儿去查，他们的小儿女原本是谁家的孩子呢？我父亲一跟我说了你的心事，我就把这桩事翻来覆去地琢磨，我已经拿定了主意：你错了个底朝天。我本想让我父亲或鸟太太趁你出门念书之前跟你谈谈，可照眼下的情形，我想还是我自己来讲吧。这一切在我眼里明明白白。唉，要是我能叫你也看见就好了！」
 
 她把脸埋进枕头，片刻之后抬起来，满面生辉，仿佛换了一个人。
 
@@ -6006,13 +6061,14 @@ The Angel deliberately turned back the cover, slipped up the sleeve, and laid he
 “And then, too, if more proof is needed, here it is: Mr. McLean says that you never once have failed in tact and courtesy. He says that you are the most perfect gentleman he ever knew, and he has traveled the world over. How does it happen, Freckles? No one at that Home taught you. Hundreds of men couldn’t be taught, even in a school of etiquette; so it must be instinctive with you. If it is, why, that means that it is born in you, and a direct inheritance from a race of men that have been gentlemen for ages, and couldn’t be anything else.
 
 ===Chinese===
+
 「这下我明白了！」她喊道。「哦，亲爱的！我能讲得明明白白！弗雷克尔斯，你能想象自己看见林伯洛斯特那条老巡林小道吗？咱们顺着它走的时候，你知道有几处地方，丑陋扎人的蓟草长满了小径，你就走在头里，抡着你的棍子把它们拨回去，免得刺扎透我的衣裳。还有几处是亮闪闪的大水潭，开着可爱的雪白百合，你就蹚进水里替我采。哦，亲爱的，你还不明白吗？就是这个呀！风把蓟花的绒絮吹到哪里，哪里就有别的蓟长出来、生出刺来；百合的种籽沉进哪片泥沼，哪里的纯白百合就开出花来。可是弗雷克尔斯，林伯洛斯特里也好，全世界也好，从来就没有一处地方，蓟絮飘过去，会长出白百合来！蓟生蓟，百合生百合。亲爱的弗雷克尔斯，使劲想想吧！你一定看得出来！你是一株百合，彻头彻尾都是。你绝不、绝不可能是从蓟草丛里飘来的。
 
 「你进林伯洛斯特、直面它种种恐怖的勇气是打哪儿来的？是从一位勇敢父亲的血脉里承下来的，亲爱的人。你把一份没几个男人肯接的差事撑了一年多，那股胆气是打哪儿来的？是从一位有胆量的母亲那里得来的，你最勇敢的孩子。你单枪匹马扑向一个块头几乎比你大一倍的人，像恶鬼一样死斗，只因人家影射你弄虚作假、不老实。你母亲或父亲会是撒谎的人吗？瞧你如今，饿成这样、渴成这样，为着爱都快死了。你这一腔爱人的本领是打哪儿来的？总不是从狠心肠、没心肝的人那儿承来的——那种人家才会毁了你的手、存心撇下你去死，这是板上钉钉的事。你有一回跟我讲过，你怎么从响尾蛇嘴里救下你那只大牛蛙。你分明知道那样做，是拿一种惨死去冒险。可你偏要拿『亲生母亲兴许砍了那只手』的念头，折磨自己熬这些苦年头。你不害臊吗，弗雷克尔斯！你娘当年会这样——」
 
 天使不慌不忙地掀开被子，把袖子往上捋起，将嘴唇印在那疤痕上。
 
-「弗雷克尔斯！醒醒！」她喊道，几乎要把他摇醒了。「快醒醒神！做个会思考、会讲道理的男子汉！你思虑得太过度，一辈子又孤单得太久。这一切在我眼里再明白不过。你一定看得出来！这世上，什么生生什么！你总得是你爹娘某种样子的翻版，我敢替他们打包票，一分钟也不含糊！
+「弗雷克尔斯！醒醒！」她喊道，几乎要把他摇醒了。「快醒醒神！做个会思考、会讲道理的男子汉！你思虑得太过度，一辈子又孤单得太久。这一切在我眼里再明白不过。你一定看得出来！这世上，什么生什么！你总得是你爹娘某种样子的翻版，我敢替他们打包票，一分钟也不含糊！
 
 「再说，要是还需要旁证，这儿就有一条：麦克莱恩先生说，你在进退分寸和礼数上从没失过一回手。他说你是他平生所知最完美的绅士，而他可是走遍全世界的人。这是怎么来的，弗雷克尔斯？孤儿院里可没人教过你。成百个男人，就是进了礼仪学校也教不成这样；可见这在你身上是天生。既是天生，嗐，那就意味着它生在你骨头里，是一个世世代代都是绅士、变不成别的什么的名门血裔的直接遗产。
 
@@ -6560,11 +6616,12 @@ That she had good word to give him was his salvation, for despite the heavy plas
 The words seemed to leap from his burning lips. The Angel dropped the bundle on the bed and laid the picture face down across his knees. She gently pushed his head to the pillow and caught his arms in a firm grasp.
 
 ===Chinese===
+
 天使抱着小衣包和相片走进屋来，护士便悄悄退了出去。屋里只剩他们两个的时候，她转过身来向着弗雷克尔斯，看出那危急关头当真到了。
 
 亏得她带来的是好消息，这才救了他——尽管沉重的石膏背甲把他上身箍得动弹不得，他的头还是从枕上抬了起来。两条胳膊都朝她伸了过去。他嘴唇和双颊烧得通红，眼里闪着激动的光。
 
-「天使，」他喘着气说。「哦，天使！你找到它们了吗？它们白吗？那些细小的针脚都在吗？*哦天使！俺的妈妈疼过俺吗？*
+「天使，」他喘着气说。「哦，天使！你找到它们了吗？它们白吗？那些细小的针脚都在吗？*哦天使！俺的妈妈疼过俺吗？*」
 
 这几句话像是从他滚烫的唇上直接蹦出来的。天使把衣包放在床上，把相片面朝下摆在他膝头。她轻轻把他的头按回枕上，双手牢牢攥住他的胳膊。
 
@@ -6578,7 +6635,8 @@ A nervous trembling seized Freckles.
 “I know,” said the Angel firmly. “And Freckles, while you rest and be glad, I want to tell you a story. When you feel stronger we will look at the clothes together. They are here. They are all right. But while I was at the Home getting them, I heard of some people that were hunting a lost boy. I went to see them, and what they told me was all so exactly like what might have happened to you that I must tell you. Then you’ll understand that things could be very different from what you always have tortured yourself with thinking. Are you strong enough to listen? May I tell you?”
 
 ===Chinese===
-「是的，亲爱的心肝，」她用十足的笃定说。「再没有哪件小衣裳比这更白净了。我活到今天，从没见过这样精巧细密的小针脚；至于疼你，天底下没有哪个孩子的妈妈疼他疼得比这更深！
+
+「是的，亲爱的心肝，」她用十足的笃定说。「再没有哪件小衣裳比这更白净了。我活到今天，从没见过这样精巧细密的小针脚；至于疼你，天底下没有哪个孩子的妈妈疼他疼得比这更深！」
 
 一阵紧张的颤抖攫住了弗雷克尔斯。
 
@@ -6628,9 +6686,10 @@ Freckles lay quietly under her touch, but he did not hear a word that she was sa
 “When the younger son found that she had left London, he followed her. When she got here all alone, and afraid, and saw him coming to her, why, she was so glad she up and married him, just like anybody else would have done. He didn’t want her to travel with the troupe, so when they reached Chicago they thought that would be a good place, and they stopped, while he hunted work. It was slow business, because he never had been taught to do a useful thing, and he didn’t even know how to hunt work, least of all to do it when he found it; so pretty soon things were going wrong. But if he couldn’t find work, she could always sing, so she sang at night, and made little things in the daytime. He didn’t like her to sing in public, and he wouldn’t allow her when he could *help* himself; but winter came, it was very cold, and fire was expensive. Rents went up, and they had to move farther out to cheaper and cheaper places; and you were coming﻿—I mean, the boy that is lost was coming﻿—and they were almost distracted. Then the man wrote and told his father all about it; and his father sent the letter back unopened with a line telling him never to write again. When the baby came, there was very little left to pawn for food and a doctor, and nothing at all for a nurse; so an old neighbor woman went in and took care of the young mother and the little baby, because she was so sorry for them. By that time they were away in the suburbs on the top floor of a little wooden house, among a lot of big factories, and it kept growing colder, with less to eat. Then the man grew desperate and he went just to find something to eat and the woman was desperate, too. She got up, left the old woman to take care of her baby, and went into the city to sing for some money. The woman became so cold she put the baby in bed and went home. Then a boiler blew up in a big factory beside the little house and set it on fire. A piece of iron was pitched across and broke through the roof. It came down smash, and cut just one little hand off the poor baby. It screamed and screamed; and the fire kept coming closer and closer.
 
 ===Chinese===
+
 「接着他又打发次子去娶一个乏味闷人、谁也不待见的姑娘，好在另一头再添一大宗田产，这可就不一样了。那是天差地别的不一样，因为长子娶的是自己一辈子倾心的姑娘；哦，弗雷克尔斯，这也难怪，因为我见过她！她是位美人，性子又顶温柔可人。
 
-「可那可怜的次子，他一辈子倾心的是村里牧师的女儿。这也不奇怪，因为她生得还要更美。她唱起歌来同天使一样，却身无分文。她也爱他爱得要死，哪怕他瘦骨嶙峋、满脸雀斑、一头红发——哦不，我不是说那个！他们没说他头发是什么颜色，可他父亲的头发准是红到了顶，因为待他发觉这两个人的事——其实也算不得什么大不了的过犯——*他当场就垮了*！
+「可那可怜的次子，他一辈子倾心的是村里牧师的女儿。这也不奇怪，因为她生得还要更美。她唱起歌来同天使一样，却身无分文。她也爱他爱得要死，哪怕他瘦骨嶙峋、满脸雀斑、一头红发——哦不，我不是说那个！他们没说他头发是什么颜色，可他父亲的头发准是红到了顶，因为待他发觉这两个人的事——其实也算不得什么大不了的过犯——*他当场就发了狂*！
 
 「老头子便去见那姑娘——自然是没有钱的那个漂亮姑娘——他把她说得伤心欲绝，她一气之下逃走了。她去了伦敦，开始学音乐。不久她成了出色的歌唱家，便搭上一个剧团，来到了这个国家。
 
@@ -6896,11 +6955,12 @@ The Angel’s tear-stained face flashed into dazzling beauty. A half-hysterical 
 “Oh, Freckles, forgive me!” she cried. “I’ve been through so much that I’m scarcely myself, or I wouldn’t be here bothering you when you should be sleeping. Of course you couldn’t! I knew it all the time! I was just scared! I was forgetting that you were you! You’re too good a knight to remember a thing like that. Of course you are! And when you don’t remember, why, then it’s the same as if it never happened. I was almost killed because I’d gone and spoiled everything, but now it will be all right. Now you can go on and do things like other men, and I can have some flowers, and letters, and my sweetheart coming, and when you are *sure*, why, then *you* can tell *me* things, can’t you? Oh, Freckles, I’m so glad! Oh, I’m so happy! It’s dear of you not to remember, Freckles; perfectly dear! It’s no wonder I love you so. The wonder would be if I did not. Oh, I should like to know how I’m ever going to make you understand how much I love you!”
 
 ===Chinese===
+
 「可你总有一天会的，」天使说。「你说不定会活到很老很老，到那时候你就会记得了。」
 
 「俺不会！」弗雷克尔斯喊。「你怎么能这么想，天使？」
 
-「你连装出记得的*样子*，都不肯吗？」
+「你连一点记得的*神色*也不会露出来？」
 
 「俺不会！」弗雷克尔斯执意道。「你要是愿意，俺可以起誓。你要不是累得没法把这件事想个周全，你就会看出俺做不到——俺压根儿就是做不到！俺宁可现在就把这一切统统撒手，独自一个走进永恒，从此不见一滴同俺相同的血，不见俺的家，也再不听任何人用俺生下来的名字呼唤俺，也不愿记得任何会叫你伤心的事，天使。俺想你会明白的，这事俺无论如何办不到。」
 
@@ -6992,9 +7052,10 @@ Freckles lifted his right arm.
 “It’s right I should have what me grandmother intinded for me father, and I want it,” said Freckles, “but I’d die before I’d touch a cent of me grandfather’s money!”
 
 ===Chinese===
+
 「再等一分钟，」弗雷克尔斯说。「昨天天使告诉俺，说有两处的钱财要到俺手里来。她说俺奶奶把她全部的家产和房子都留给了俺爸爸，因为她知道他父亲要跟他断绝往来；还说俺叔叔已经替俺留出了俺爸爸在他父亲产业里应得的那一份。
 
-「奶奶因为疼俺爸爸、要他拥有而留给他的，不管数目多少，俺都收下。那本是她从她父亲手里得来的，她愿意给谁就给谁，天经地义。可另一个人的任何东西，俺分文不碰——他明明知道俺爸爸俺妈妈在挨饿受冻、在苦难的火里煎熬，只消一点点，就能让他们的人生变得那么美好，也能免了俺这副残缺的身子﻿——他明明知道俺还活着、流着他的血、在陌生人中间靠施舍过活，还立下遗嘱把俺一笔勾销。这样的钱，俺宁可自己冻死、饿死、烧死，也不碰！要是除去这一份还不够，俺又挣不来足够的钱给天使置办﻿——」
+「奶奶因为疼俺爸爸、要他拥有而留给他的，不管数目多少，俺都收下。那本是她从她父亲手里得来的，她愿意给谁就给谁，天经地义。可另一个人的任何东西，俺分文不碰——他明明知道俺爸爸俺妈妈在挨饿受冻、在苦难的火里煎熬，只消一点点，就能让他们的人生变得那么美好，也能免了俺这副残缺的身子——他明明知道俺还活着、流着他的血、在陌生人中间靠施舍过活，还立下遗嘱把俺一笔勾销。这样的钱，俺宁可自己冻死、饿死、烧死，也不碰！要是除去这一份还不够，俺又挣不来足够的钱给天使置办——」
 
 「我们不是在谈钱！」实业家高声打断。「沾血的钱，我们一分也不要！没有它，我们应有尽有。你若拿得心里不踏实，那就一分一厘都别动。」
 
@@ -7010,9 +7071,10 @@ He started for Chicago, loaded with a big box of goldenrod, asters, fringed gent
 In a few minutes’ talk, while McLean awaited admission to Freckles’ room, his lordship had chatted genially of Freckles’ rapid recovery, of his delight that he was unspotted by his early surroundings, and his desire to visit the Limberlost with Freckles before they sailed; he expressed the hope that he could prevail upon the Angel’s father to place her in his wife’s care and have her education finished in Paris. He said they were anxious to do all they could to help bind Freckles’ arrangements with the Angel, as both he and Lady O’More regarded her as the most promising girl they knew, and one who could be fitted to fill the high position in which Freckles would place her.
 
 ===Chinese===
+
 「好了，」天使说，「我们大家这就回家。我们能为弗雷克尔斯做的都做了。他的亲人在这里，他该认识他们。他们都急着想跟他亲近。我们把他交给他们吧。等他好了，到时候他是去爱尔兰还是回林伯洛斯特，全由他自己挑。我们立刻动身。」
 
-麦克莱恩撑了一个星期，就再也熬不住了。他心里想念弗雷克尔斯，想得发慌。在沼泽那些声响绵绵的长夜里独自省察，他吃惊地发现：过去这一年，他的心一直随着弗雷克尔斯绕着林伯洛斯特打转。他开始后悔不该离开他。说不定这孩子﻿——说到底，本就是他的孩子﻿——正受人冷落呢。哪怕老板是个神经质的老太婆，恐怕也想不出更多可能出岔子的事来了。
+麦克莱恩撑了一个星期，就再也熬不住了。他心里想念弗雷克尔斯，想得发慌。在沼泽那些声响绵绵的长夜里独自省察，他吃惊地发现：过去这一年，他的心一直随着弗雷克尔斯绕着林伯洛斯特打转。他开始后悔不该离开他。说不定这孩子——说到底，本就是他的孩子——正受人冷落呢。哪怕老板是个神经质的老太婆，恐怕也想不出更多可能出岔子的事来了。
 
 他动身去芝加哥，满载着一大箱一枝黄花、紫菀、流苏龙胆和绯红的叶片——都是天使从弗雷克尔斯房里细心搜集的——还有一个小小的细长包裹。一路上，他心里怀着又咬又刺的嫉妒。连对他自己，他都不肯承认，可他实在没法再远离弗雷克尔斯、把他留给奥莫尔勋爵照看了。
 
@@ -7030,6 +7092,7 @@ They had gotten his arms into and his chest covered with a finely embroidered, p
 “Oh Lord, sir, but I’m glad to see you!” cried Freckles, almost rolling from the bed as he reached toward McLean. “Tell me quick, is the Angel well and happy? Can me Little Chicken spread six feet of wing and sail to his mother? How’s me new father, the Bird Woman, Duncans, and Nellie﻿—darling little high-stepping Nellie? Me Aunt Alice is going to choose the hat just as soon as I’m mended enough to be going with her. How are all the gang? Have they found any more good trees? I’ve been thinking a lot, sir. I believe I can find others near that last one. Me Aunt Alice thinks maybe I can, and Uncle Terence says it’s likely. Golly, but they’re nice, ilegant people. I tell you I’m proud to be same blood with them! Come closer, quick! I was going to do this yesterday, and somehow I just felt that you’d surely be coming today and I waited. I’m selecting the Angel’s ring stone. The ring she ordered for me is finished and they sent it to keep me company. See? It’s an emerald﻿—just me color, Lord O’More says.”
 
 ===Chinese===
+
 他吐出的每一个字，在麦克莱恩听来都苦得扎人。没有弗雷克尔斯，沼泽失了滋味；可听着奥莫尔勋爵说话，麦克莱恩却一片热切，只盼自己正身处沼泽腹地。走进弗雷克尔斯的房间，他几乎屏住了呼吸。一切都变了。
 
 弗雷克尔斯躺在窗边，从那里可以顺着密歇根湖（Lake Michigan）的湛蓝，一直望到天际线没入湖中。他看得见大朵柔软的云、白冠的浪、熠熠的帆影，还有喷着汽的轮船，拖着薰衣草色与灰色的滚滚烟旗横过天空。鸥鸟与杓鹬（curlew）在水面上盘旋，翅尖点着浪沫。房间里，凡是品味与金钱所能引进的奢华，应有尽有。
@@ -7038,7 +7101,7 @@ They had gotten his arms into and his chest covered with a finely embroidered, p
 
 她们已给他两臂套上、前胸遮好一件绣工精美的浅蓝绸衬衫，喉头系着柔软的白色领结。在他不在的这段日子里发生的种种变化里，有一桩几乎没被老板留意：弗雷克尔斯如今风采动人，离英俊只差一线——因为他一见两只袖口都翻卷着、右臂露在外面，实在是惊讶得太厉害了。弗雷克尔斯正在使用那条残臂，从前他可是一直藏着它的。
 
-「哎呀老天，先生，可见着您啦！」弗雷克尔斯喊着，朝麦克莱恩探过身去，差点从床上滚下来。「快告诉俺，天使好吧、快活吧？俺的小鸡能展开六英尺的翅膀、飞回它妈妈那儿去了吗？俺的新爸爸、鸟太太、邓肯两口子，还有内莉﻿——迈着小快步的宝贝内莉，都好吗？等俺将养得能陪她出门了，俺的爱丽丝姑妈就带俺去挑帽子。兄弟们全都好吗？又找到好树没有？俺想了好多呢，先生。俺信，在上回那棵树近旁，俺还能找到别的。爱丽丝姑妈说兴许能，特伦斯叔叔也说八成行。乖乖，他们可真是好人、体面人。俺告诉您，和他们流着一样的血，俺骄傲得很！过来点儿，快！俺昨天就打算办这件事了，可不知怎么的，俺就是觉着您今天准来，便等着。俺正在给天使挑戒指上的宝石。她订给俺的那枚戒指做好了，他们送来给俺作伴儿。瞧见没？是颗祖母绿﻿——奥莫尔勋爵说，正配俺的颜色。」
+「哎呀老天，先生，可见着您啦！」弗雷克尔斯喊着，朝麦克莱恩探过身去，差点从床上滚下来。「快告诉俺，天使好吧、快活吧？俺的小鸡能展开六英尺的翅膀、飞回它妈妈那儿去了吗？俺的新爸爸、鸟太太、邓肯两口子，还有内莉——迈着小快步的宝贝内莉，都好吗？等俺将养得能陪她出门了，俺的爱丽丝婶婶就带俺去挑帽子。兄弟们全都好吗？又找到好树没有？俺想了好多呢，先生。俺信，在上回那棵树近旁，俺还能找到别的。爱丽丝婶婶说兴许能，特伦斯叔叔也说八成行。乖乖，他们可真是好人、体面人。俺告诉您，和他们流着一样的血，俺骄傲得很！过来点儿，快！俺昨天就打算办这件事了，可不知怎么的，俺就是觉着您今天准来，便等着。俺正在给天使挑戒指上的宝石。她订给俺的那枚戒指做好了，他们送来给俺作伴儿。瞧见没？是颗祖母绿——奥莫尔勋爵说，正配俺的颜色。」
 
 ===Original===
 Freckles flourished his hand.
@@ -7068,13 +7131,14 @@ McLean’s heart began to thump as a lover’s.
 “In other words, Freckles,” said the Boss in a husky voice, “you don’t want to buy the Angel’s ring with money. You want to give for it your first awful fear of the swamp. You want to pay for it with the loneliness and heart hunger you have suffered there, with last winter’s freezing on the line and this summer’s burning in the sun. You want it to stand to her for every hour in which you risked your life to fulfill your contract honorably. You want the price of that stone to be the fears that have chilled your heart﻿—the sweat and blood of your body.”
 
 ===Chinese===
+
 麦克莱恩的心开始像恋人似的怦怦直跳。
 
 「说吧，弗雷克尔斯。」他鼓励道。
 
-「是这样，」弗雷克尔斯说。「俺告诉他，天使的宝石，俺只出三百美元。俺琢磨着，他替俺存下那么多，天使又为俺做了那么大的事，这个数目在他眼里未免小气。俺知道，他觉得俺该多出得多。可俺觉得，俺非得用俺自个儿挣来的钱买那颗宝石不可；俺攒下的工钱，统共也就这些。皮手筒啦、梳妆台（drexing table）啦、邓肯太太的那些东西啦，用另一笔钱付，俺不介意；往后俺奶奶的钱，只要天使肯要，一分一厘都归她。可这会儿﻿——哦，先生，您难道看不出来，俺非得用在银行里的这笔钱买这颗宝石不可？俺觉得，不这样俺就没法安心。您说，天使是宁愿要俺用自个儿挣的钱买到的最好的宝石呢，还是宁愿要一颗更贵重、却是拿别人的钱付账的？」
+「是这样，」弗雷克尔斯说。「俺告诉他，天使的宝石，俺只出三百美元。俺琢磨着，他替俺存下那么多，天使又为俺做了那么大的事，这个数目在他眼里未免小气。俺知道，他觉得俺该多出得多。可俺觉得，俺非得用俺自个儿挣来的钱买那颗宝石不可；俺攒下的工钱，统共也就这些。皮手筒啦、梳妆台啦、邓肯太太的那些东西啦，用另一笔钱付，俺不介意；往后俺奶奶的钱，只要天使肯要，一分一厘都归她。可这会儿——哦，先生，您难道看不出来，俺非得用在银行里的这笔钱买这颗宝石不可？俺觉得，不这样俺就没法安心。您说，天使是宁愿要俺用自个儿挣的钱买到的最好的宝石呢，还是宁愿要一颗更贵重、却是拿别人的钱付账的？」
 
-「换句话说，弗雷克尔斯，」老板嗓音沙哑地说，「你要的不是拿钱买天使的戒指。你要拿去换它的，是你初进沼泽那第一阵可怕的恐惧。你要用来偿付它的，是你在那里熬过的孤独与心头的饥渴，是去年冬天铁丝网线上的冻馁和今年夏天烈日下的灼烤。你要它向她作证，见证你为了体面地履行契约、甘冒性命之险的每一个钟头。你要那颗宝石的价钱，是那些曾令你心头发冷的恐惧﻿——你身上的汗与血。」
+「换句话说，弗雷克尔斯，」老板嗓音沙哑地说，「你要的不是拿钱买天使的戒指。你要拿去换它的，是你初进沼泽那第一阵可怕的恐惧。你要用来偿付它的，是你在那里熬过的孤独与心头的饥渴，是去年冬天铁丝网线上的冻馁和今年夏天烈日下的灼烤。你要它向她作证，见证你为了体面地履行契约、甘冒性命之险的每一个钟头。你要那颗宝石的价钱，是那些曾令你心头发冷的恐惧——你身上的汗与血。」
 
 ===Original===
 Freckles’ eyes were filled with tears and his face quivering with feeling.
@@ -7136,13 +7200,14 @@ McLean’s eyes traveled to Freckles’ right arm with which he was moving the j
 “Oh, that!” cried Freckles with a laugh. “You’re wanting to know where all the bitterness is gone? Well sir, ’twas carried from me soul, heart, and body on the lips of an Angel. Seems that hurt was necessary in the beginning to make today come true. The wound had always been raw, but the Angel was healing it. If she doesn’t care, I don’t. Me dear new father doesn’t, nor me aunt and uncle, and you never did. Why should I be fretting all me life about what can’t be helped. The real truth is, that since what happened to it last week, I’m so everlastingly proud of it I catch meself sticking it out on display a bit.”
 
 ===Chinese===
+
 「弗雷克尔斯，我能问你一件事吗？」他说。
 
 「嗐，当然行，」弗雷克尔斯说。「您想问什么，件件说给俺听，都是俺的欢喜。」
 
 麦克莱恩的目光落到弗雷克尔斯的右臂上，他正用那条手臂拨动宝石。
 
-「哦，那个呀！」弗雷克尔斯笑着喊道。「您是想知道，那些苦楚都上哪儿去了吧？是这样的，先生：它们让一位天使的嘴唇，从俺的灵魂、心和身体上一并带走了。看来，起初那道伤是必要的，好教今天成真。那伤口原本一直溃着，可天使把它医好了。她不在乎，俺就不在乎。俺亲爱的新爸爸不在乎，姑妈叔叔不在乎，您就更从来没在乎过。没法子的事，俺何必为它愁一辈子呢。实情是，自打上礼拜它经历了那桩事，俺骄傲得没完没了，常常发觉自个儿把它伸出去，显摆一小会儿呢。」
+「哦，那个呀！」弗雷克尔斯笑着喊道。「您是想知道，那些苦楚都上哪儿去了吧？是这样的，先生：它们让一位天使的嘴唇，从俺的灵魂、心和身体上一并带走了。看来，起初那道伤是必要的，好教今天成真。那伤口原本一直溃着，可天使把它医好了。她不在乎，俺就不在乎。俺亲爱的新爸爸不在乎，婶婶叔叔不在乎，您就更从来没在乎过。没法子的事，俺何必为它愁一辈子呢。实情是，自打上礼拜它经历了那桩事，俺骄傲得没完没了，常常发觉自个儿把它伸出去，显摆一小会儿呢。」
 
 ===Original===
 Freckles looked the Boss in the eyes and began to laugh.
@@ -7154,13 +7219,14 @@ Freckles looked the Boss in the eyes and began to laugh.
 McLean reached over and took Freckles’ hand. His voice was shaken with feeling as he replied: “Freckles, you almost hurt me. Will you never learn how much you are to me﻿—how happy you make me in coming to me with anything, no matter what?”
 
 ===Chinese===
+
 弗雷克尔斯直视着老板的眼睛，笑了起来。
 
 「哎呀，谢天谢地！」麦克莱恩说。
 
 「这回轮到俺了，」弗雷克尔斯说。「俺不知道该不该问您，可俺又找不出一条足够分量的理由拦着俺。打从俺得闲把事情理出点头绪，这件事俺每个钟头都搁在心上。俺能问您一个问题吗？」
 
-麦克莱恩俯身过去，握住弗雷克尔斯的手。他答话时，声音激动得发颤：「弗雷克尔斯，你简直要让我难过了。你到底什么时候才能明白，你在我心里有多要紧﻿——不管什么事，只要你拿来对我说，都让我多么欢喜？」
+麦克莱恩俯身过去，握住弗雷克尔斯的手。他答话时，声音激动得发颤：「弗雷克尔斯，你简直要让我难过了。你到底什么时候才能明白，你在我心里有多要紧——不管什么事，只要你拿来对我说，都让我多么欢喜？」
 
 ===Original===
 “Then it’s this,” said Freckles, gripping the hand of McLean strongly. “If this accident, and all that’s come to me since, had never happened, where was it you had planned to send me to school? What was it you meant for me to do?”
@@ -7208,9 +7274,10 @@ Freckles lifted anxious and eager eyes to McLean.
 He abruptly turned, and hurried to the window.
 
 ===Chinese===
+
 「没有，」麦克莱恩说。「怎么会有呢，弗雷克尔斯？没有什么能让我比现在更爱你，你也永远不会做出什么，让我的爱减少一分。」
 
-「荣耀归于上帝！」弗雷克尔斯喊道。「荣耀归于全能的主！快去告诉您母亲，俺这就来！等俺能站起来，俺就把戒指给俺的天使送去，然后俺就去大急流城，照您计划的那样起步，只是俺要自己付自己的账。等俺书念得够多了，俺们大家﻿——天使和她爸爸、鸟太太、您，还有俺﻿——俺们全都要一起去看看俺的房子、俺的亲眷，把那趟旅行也走了。等俺们回来，就把奥莫尔添进伐木公司，乖乖，先生，俺们准叫生意红火得嗡嗡转！哎呀天哪，先生！快别这样！喂，麦克莱恩先生，亲爱的老板，亲爱的爸爸，别这样啊！这是怎么啦？」
+「荣耀归于上帝！」弗雷克尔斯喊道。「荣耀归于全能的主！快去告诉您母亲，俺这就来！等俺能站起来，俺就把戒指给俺的天使送去，然后俺就去大急流城，照您计划的那样起步，只是俺要自己付自己的账。等俺书念得够多了，俺们大家——天使和她爸爸、鸟太太、您，还有俺——俺们全都要一起去看看俺的房子、俺的亲眷，把那趟旅行也走了。等俺们回来，就把奥莫尔添进伐木公司，乖乖，先生，俺们准叫生意红火得嗡嗡转！哎呀天哪，先生！快别这样！喂，麦克莱恩先生，亲爱的老板，亲爱的爸爸，别这样啊！这是怎么啦？」
 
 「没什么，没什么！」麦克莱恩用深沉的男低音嗡声道；「根本没什么！」
 
@@ -7226,11 +7293,12 @@ He abruptly turned, and hurried to the window.
 “I see soft, slow clouds oozing across the blue, me big black chickens hanging up there, and a great feather softly sliding down. I see mighty trees, swinging vines, bright flowers, and always masses of the wild roses, with the wild rose face of me Ladybird looking through. I see the swale rocking, smell the sweetness of the blooming things, and the damp, mucky odor of the swamp; and I hear me birds sing, me squirrels bark, the rattlers hiss, and the step of Wessner or Black Jack coming; and whether it’s the things that I loved or the things that I feared, it’s all a part of the day.
 
 ===Chinese===
+
 「这景色真是壮美，」他说。「今儿早晨，这湖真漂亮。难怪芝加哥人这么为他们城市坐落在湖畔而自豪。可是，弗雷克尔斯，这些打算，奥莫尔勋爵会怎么说呢？」
 
 「俺不知道，」弗雷克尔斯说。「他若在意，俺会伤得很深，因为他待俺好得不能再好，爱丽丝夫人对俺来说，仅次于俺的天使。他让俺感到，俺的血统和族裔成了俺自己的东西。她跟俺一钟头一钟头地讲俺爸爸俺妈妈，讲俺奶奶。她把他们讲得那么真，真到俺可以认领他们，觉得他们是俺的了。若这会伤他们的心，俺非常过意不去，可这没法子更改。谁也别想拿一片大洋的宽度，隔开俺和天使。从这儿到林伯洛斯特，是俺能安生忍受的极限。俺要受教育，然后俺要在这片生养俺的国土上做工、生活，俺爸爸俺妈妈的骨灰就安息在这里。
 
-「俺会高高兴兴去看看爱尔兰，尤其高兴去看看那些与俺沾亲的小个子亲人，可俺绝不会*久留*。俺的心整个儿是天使的，林伯洛斯特每一分钟都在召唤俺。您以为，先生，俺从那扇窗户望出去，看见的是那一湖好水，是不是？俺看见的不是。
+「俺会高高兴兴去看看爱尔兰，尤其高兴去看看那几个与俺沾亲的小娃娃，可俺绝不会*久留*。俺的心整个儿是天使的，林伯洛斯特每一分钟都在召唤俺。您以为，先生，俺从那扇窗户望出去，看见的是那一湖好水，是不是？俺看见的不是。
 
 「俺看见又软又慢的云，从蓝天里渗过去；俺的大黑鸡们挂在上头，一根大羽毛轻轻往下滑。俺看见参天的大树、摇荡的藤蔓、明艳的花，还有一丛又一丛的野玫瑰，俺那小瓢虫带野玫瑰的脸庞正从中望出来。俺看见沼泽草甸在摇曳，闻见花开的甜香和沼泽湿泥的土腥气；俺听见俺的鸟儿歌唱，俺的松鼠吠叫，响尾蛇嘶嘶作响，还有韦斯纳或黑杰克走近的脚步；不管那是俺爱过的，还是俺怕过的，全都是那些时日的一部分。
 

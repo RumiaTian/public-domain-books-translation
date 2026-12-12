@@ -5,8 +5,6 @@
 
 ===Chinese===
 
-数字
-
 ### I / 一
 ===Original===
 

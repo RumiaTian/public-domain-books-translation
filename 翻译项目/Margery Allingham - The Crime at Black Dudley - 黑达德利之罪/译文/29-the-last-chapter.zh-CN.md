@@ -86,7 +86,7 @@ No expression appeared upon the still pale face of the man to whom he had spoken
 
 怀亚特朝椅背上一靠，阖上双眼，那盏甜酒杯轻轻擎在他修长优雅的指间。阿伯肖在椅中转过身子，正对着那沉默的身影。
 
-“怀亚特，”他缓缓地、不动声色地说，“你为什么要刺杀你的叔父？”
+“怀亚特，”他缓缓地、不动声色地说，“你为什么要刺杀你的姑父？”
 
 对方那张沉静的苍白脸孔上不见一丝波澜。有好一阵子，他像是根本没有听见。
 
@@ -154,7 +154,7 @@ He was silent, and Abbershaw, who felt himself drifting further and further out 
 ===Chinese===
 还是怀亚特替他解了围。
 
-“她的艺名叫『乔伊·拉芙』（Joy Love），”他缓缓说道，随后又是一阵沉默。
+“她的艺名叫‘乔伊·拉芙’（Joy Love），”他缓缓说道，随后又是一阵沉默。
 
 阿伯肖依旧一头雾水，张口正要问那个明摆着的问题，对方却打断了他，那语调的深沉与怨愤让医生暗暗吃惊。
 
@@ -184,9 +184,9 @@ Again he hesitated, and Abbershaw was able to see in his face something of what 
 
 他顿了顿，用那双细长的黑眼睛望着阿伯肖，眼里此刻闪动着一种反叛的、近乎狂热的光。
 
-“你们尽管搬出你们现代人那套『柏拉图式门当户对』的讲究，说这荒唐，”他说，“可我爱上一个女人，正如自有人类以来十个男人里有九个干过的那样，而且只要人种延续一天，他们还要一直这样干下去，直到那点原始兽性的影子被文明从我们身上涤荡干净、人类就此告终——我爱她的脸，爱她的仪态，爱她的身体。在我眼里，她满足了我对女性的一切理想。她成了我唯一的目标。我要她，我要娶她。”
+“你们尽管搬出你们现代人那套‘柏拉图式门当户对’的讲究，说这荒唐，”他说，“可我爱上一个女人，正如自有人类以来十个男人里有九个干过的那样，而且只要人种延续一天，他们还要一直这样干下去，直到那点原始兽性的影子被文明从我们身上涤荡干净、人类就此告终——我爱她的脸，爱她的仪态，爱她的身体。在我眼里，她满足了我对女性的一切理想。她成了我唯一的目标。我要她，我要娶她。”
 
-他迟疑了片刻，挑衅似的望着阿伯肖，见对方不作声，便又说了下去。“我查明，她平日里的营生，是在沙夫茨伯里大街后身一家夜总会里当所谓的『伴舞女郎』。我上那儿找她。从主管的经理口中我了解到：半克朗（两先令六便士）跳一支舞，此外再随我高兴添付多少，便可同她爱聊多久聊多久。”
+他迟疑了片刻，挑衅似的望着阿伯肖，见对方不作声，便又说了下去。“我查明，她平日里的营生，是在沙夫茨伯里大街后身一家夜总会里当所谓的‘伴舞女郎’。我上那儿找她。从主管的经理口中我了解到：半克朗（两先令六便士）跳一支舞，此外再随我高兴添付多少，便可同她爱聊多久聊多久。”
 
 他又迟疑起来，阿伯肖从他脸上多少看出了这场幻灭对他说来究竟意味着什么。
 
@@ -206,7 +206,7 @@ He leant forward as he spoke, his eyes fixed on the other man’s face. “Do yo
 
 “她引起了我的兴趣，”他说，“我想研究她。起初我以为她那异乎寻常的心智状态纯属偶然——出身和教养上某种不幸的意外——后来我发现我错了。正是这件事，把我变成了一个格外好斗的社会改革者。你明白我的意思吗，阿伯肖？”
 
-说话间他探身向前，双眼紧盯对方的脸。“你听懂我的话了吗？那姑娘的心智状态并非偶然形成——那是『蓄意』造就的。”
+说话间他探身向前，双眼紧盯对方的脸。“你听懂我的话了吗？那姑娘的心智状态并非偶然形成——那是‘蓄意’造就的。”
 
 ===Original===
 Abbershaw started.
@@ -238,7 +238,7 @@ The little red-haired doctor sat down immediately.
 “I found it all out,” Wyatt repeated. “I shook out the whole terrible story and discovered that the brains of this organization were bought, like everything else. That is to say, they had a special brain to plan the crime that other men would commit. That appalled me. There’s something revolting about mass-production anyway, but when applied to crime it’s ghastly. I felt I’d wasted my life fooling around with books and theories, while all around me, on my very doorstep, these appalling things were happening. I worked it all out up here. It seemed to me that the thing to be done was to get at those brains﻿—to destroy them. Lodging information with the police wouldn’t be enough. What’s the good of sending brains like that to prison for a year or two when at the end of the time they can come back and start afresh? It took me a year to trace those brains and I found them in my own family, though not, thank God, in my own kin﻿ ﻿… my aunt’s husband, Gordon Coombe. I saw that there was no point in simply going down there and blowing his brains out. *He* was only the beginning. There were others, men who could organize the thing, men who could conceive such an abominable idea as the one which turned Dolly Lord into Joy Love, a creature not quite human, not quite animal﻿—a machine, in fact. So I had to go warily. My uncle was in the habit of asking me to take house-parties down to Black Dudley, as you probably know, to cover his interviews with his confederates. I planned what I thought was a perfect killing, and the next time I was asked I chose my house-party carefully and went down there with every intention of putting my scheme into action.”
 
 ===Chinese===
-“我全都查明白了，”怀亚特重复道，“我把这整个可怕的故事抖搂了出来，发现这个组织的脑力也是买来的，一如其他一切那样。也就是说，他们专门供养着一副脑子，专门替旁人谋划那些由旁人动手去干的罪行。这让我胆寒。大规模生产这码事，本身就有点令人作呕，用到了犯罪上更是骇人听闻。我只觉得自己一辈子在书本和理论里瞎打转，全属虚掷，而在我四周，就在我自家门槛外，这些骇人的勾当正在生生不息。我就在这颗脑袋里把一切想了个透。依我看，该做的事就是揪出那些脑子——除掉他们。把情报递到警察手里是不够的。那样的脑子，送进大牢关上一两年，期满之后照样回来重起炉灶，这有什么用处？我花了一年工夫才追到那些脑子的下落，结果发现它们就在我自己家里——不过，感谢上帝，总算不在我的血亲之列……是我叔母的丈夫，戈登·库姆。我明白，单是跑到那儿去一枪崩了他的脑袋，毫无意义。『他』只不过是个开头。还有旁人，有本事组织这整盘营生的男人，想得出那等伤天害理主意的男人——正是那种主意，把多莉·洛德造成了乔伊·拉芙，一个不人不兽的东西——实际上，是一台机器。所以我必须步步谨慎。你们多半也知道，我叔父惯于央我带一拨拨客人下布莱克·达德利去，好遮掩他与同伙的会面。我谋划了一桩我自认天衣无缝的凶杀，待他下一次再开口相邀，我便细细挑定了我的宾客，抱着将计划付诸实行的十足决心下了乡。”
+“我全都查明白了，”怀亚特重复道，“我把这整个可怕的故事抖搂了出来，发现这个组织的脑力也是买来的，一如其他一切那样。也就是说，他们专门供养着一副脑子，专门替旁人谋划那些由旁人动手去干的罪行。这让我胆寒。大规模生产这码事，本身就有点令人作呕，用到了犯罪上更是骇人听闻。我只觉得自己一辈子在书本和理论里瞎打转，全属虚掷，而在我四周，就在我自家门槛外，这些骇人的勾当正在生生不息。我就在这颗脑袋里把一切想了个透。依我看，该做的事就是揪出那些脑子——除掉他们。把情报递到警察手里是不够的。那样的脑子，送进大牢关上一两年，期满之后照样回来重起炉灶，这有什么用处？我花了一年工夫才追到那些脑子的下落，结果发现它们就在我自己家里——不过，感谢上帝，总算不在我的血亲之列……是我姑母的丈夫，戈登·库姆。我明白，单是跑到那儿去一枪崩了他的脑袋，毫无意义。‘他’只不过是个开头。还有旁人，有本事组织这整盘营生的男人，想得出那等伤天害理主意的男人——正是那种主意，把多莉·洛德造成了乔伊·拉芙，一个不人不兽的东西——实际上，是一台机器。所以我必须步步谨慎。你们多半也知道，我姑父惯于央我带一拨拨客人下布莱克·达德利去，好遮掩他与同伙的会面。我谋划了一桩我自认天衣无缝的凶杀，待他下一次再开口相邀，我便细细挑定了我的宾客，抱着将计划付诸实行的十足决心下了乡。”
 
 ===Original===
 “You *chose* your house-party?”
@@ -252,7 +252,7 @@ Abbershaw looked at him curiously as he spoke.
 
 说这话时，阿伯肖好奇地打量着他。
 
-“当然，”怀亚特平静地说，“你们每一位都是我刻意挑定的。你们全都是名声清白无瑕的人。你们当中随便哪一位，都能十拿九稳地把自己洗刷干净。这样一来，嫌疑便必然落到我叔父自家客人中的一人头上——那批人个个都干过不说凶案、也与之不相上下的勾当。直到我们统统沦为阶下囚，我还当坎皮恩是他们一伙的。甚至在那时，直到普伦德比告诉我之前，我一直以为他是安妮·埃奇韦尔带来的。”
+“当然，”怀亚特平静地说，“你们每一位都是我刻意挑定的。你们全都是名声清白无瑕的人。你们当中随便哪一位，都能十拿九稳地把自己洗刷干净。这样一来，嫌疑便必然落到我姑父自家客人中的一人头上——那批人个个都干过不说凶案、也与之不相上下的勾当。直到我们统统沦为阶下囚，我还当坎皮恩是他们一伙的。甚至在那时，直到普伦德比告诉我之前，我一直以为他是安妮·埃奇韦尔带来的。”
 
 ===Original===
 “You ran an extraordinary risk,” said Abbershaw.
@@ -270,7 +270,7 @@ Wyatt shook his head.
 
 怀亚特摇了摇头。
 
-“何以见得？”他说，“我才是我叔父的恩主，而不是他施恩于我。他的死给不了我半点好处，而我本该和你们当中任何一个一样，干干净净不沾嫌疑。当然，”他接着说，“我压根没想到事情会闹到后来那步田地。他们用那般离奇的手段遮掩这桩命案时，谁也不可能比我更吃惊。待我明白他们丢了东西，我就懂了，于是急得要命，生怕他们寻回那件东西——我认定那是我叔父替那伙人下一票大买卖记下的札记。正因如此，我才请你留下来的。”
+“何以见得？”他说，“我才是我姑父的恩主，而不是他施恩于我。他的死给不了我半点好处，而我本该和你们当中任何一个一样，干干净净不沾嫌疑。当然，”他接着说，“我压根没想到事情会闹到后来那步田地。他们用那般离奇的手段遮掩这桩命案时，谁也不可能比我更吃惊。待我明白他们丢了东西，我就懂了，于是急得要命，生怕他们寻回那件东西——我认定那是我姑父替那伙人下一票大买卖记下的札记。正因如此，我才请你留下来的。”
 
 “当然啦，”阿伯肖缓缓地说，“你错了。”
 
@@ -346,7 +346,7 @@ Abbershaw nodded.
 ===Chinese===
 怀亚特继续在屋里踱来踱去。
 
-“我明白了，”他说，“我明白了。可除此之外，它是一桩完美无缺的谋杀。想想看吧——天知道匕首柄上留了多少枚指纹，人人都没动机——人人都可能犯下这桩罪，而照同样的道理，人人都也不可能。不过，它也有叫人心惊肉跳的时刻，”他说着，蓦地停住，“我在黑暗中撞见奥利芬特小姐的那一刻——你晓得，我必须跟着匕首一路传下去，好赶上第一声惊叫时在场。我看见她在窗下停住脚，盯着刀刃瞧，我想直到那时我才意识到上面有血。于是我从她手里接过了它。那是一时冲动的蠢行，而警报果真响起时，那东西正攥在我自己手里。起初我没看透他们意在何处，还生怕自己没能把他杀死干净——虽然下乡之前，我早对着医学图谱把那一击的力道演练周详了。我把匕首带上了我自己房里。顺便说一句，你差一点就撞见我拿着它了。”
+“我明白了，”他说，“我明白了。可除此之外，它是一桩完美无缺的谋杀。想想看吧——天知道匕首柄上留了多少枚指纹，人人都没动机——人人都可能犯下这桩罪，而照同样的道理，人人也都不可能。不过，它也有叫人心惊肉跳的时刻，”他说着，蓦地停住，“我在黑暗中撞见奥利芬特小姐的那一刻——你晓得，我必须跟着匕首一路传下去，好赶上第一声惊叫时在场。我看见她在窗下停住脚，盯着刀刃瞧，我想直到那时我才意识到上面有血。于是我从她手里接过了它。那是一时冲动的蠢行，而警报果真响起时，那东西正攥在我自己手里。起初我没看透他们意在何处，还生怕自己没能把他杀死干净——虽然下乡之前，我早对着医学图谱把那一击的力道演练周详了。我把匕首带上了我自己房里。顺便说一句，你差一点就撞见我拿着它了。”
 
 阿伯肖点了点头。
 
@@ -408,6 +408,7 @@ As the little doctor walked slowly down the staircase to the street his mind was
 And in his thoughts, too, were his own affairs: Meggie, and his love for her, and their marriage.
 
 ===Chinese===
+
 阿伯肖站起身，伸出手去。
 
 “想来你动身之前，我是见不着你了，”他说，“再见了。”
@@ -417,8 +418,6 @@ And in his thoughts, too, were his own affairs: Meggie, and his love for her, an
 小个子医生缓步走下楼梯，来到街上，心里一团乱麻。他意识到一股强烈的如释重负，尽管他最坏的忧惧已成事实。在他脑海深处，那个老问题——法律与秩序对峙是非与公道——又自行拧成了一个再也解不开的死结。怀亚特既是杀人犯，又是殉道者。依他看，普天之下没有谁能在这两者之间下一道裁决。
 
 他的思绪里，也装着他自己的事：梅吉，他对她的爱，还有他们的婚事。
-
----
 
 ===Original===
 As he stepped out into the street, a round moon face, red and hot with righteous indignation loomed down upon him out of the darkness.
@@ -458,4 +457,4 @@ He paused suspiciously. The slightly dazed expression upon the face of the littl
 
 他狐疑地顿住了。车里那个红头发的小个子男人脸上那副微微发怔的神情，突然换成了一副笑容。
 
-“好极了！”他说，语气里的热忱货真价实、不容错认，“真的，真的好极了，警官先生！您不知道这话听起来多么叫人安心。我热切祝愿您旗开得胜。”说罢他便驱车而去，撇下那警察望着他的背影，多少有点怅然地犯着嘀咕：自己记事簿里记下的那一条罪名，是不是当初就该写成『醉酒驾车』才对。
+“好极了！”他说，语气里的热忱货真价实、不容错认，“真的，真的好极了，警官先生！您不知道这话听起来多么叫人安心。我热切祝愿您旗开得胜。”说罢他便驱车而去，撇下那警察望着他的背影，多少有点怅然地犯着嘀咕：自己记事簿里记下的那一条罪名，是不是当初就该写成“醉酒驾车”才对。

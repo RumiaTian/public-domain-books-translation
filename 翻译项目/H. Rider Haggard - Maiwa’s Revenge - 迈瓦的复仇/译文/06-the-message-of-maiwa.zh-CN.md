@@ -8,8 +8,6 @@ On the following evening we once more dined together, and Quatermain, after some
 
 第二天晚上，我们又聚在一处吃饭；夸特梅因让人劝了一阵，终于肯把故事讲下去——因为古德那句话，还哽在他心口。
 
----
-
 ===Original===
 
 “At last,” he went on, “a few minutes before sunset, the task was finished. We had laboured at it all day, stopping only once for dinner, for it is no easy matter to hew out five such tusks as those which now lay before me in a white and gleaming line. It was a dinner worth eating, too, I can tell you, for we dined off the heart of the great one-tusked bull, which was so big that the man whom I sent inside the elephant to look for his heart was forced to remove it in two pieces. We cut it into slices and fried it with fat, and I never tasted heart to equal it, for the meat seemed to melt in one’s mouth. By the way, I examined the jaw of the elephant; it never grew but one tusk; the other had not been broken off, nor was it present in a rudimentary form.
@@ -184,8 +182,6 @@ On the following evening we once more dined together, and Quatermain, after some
 
 “‘我为这个缘故逃，’她答道，一面把那只可怜的小手举向我。‘你听着：我生过一个孩子，万贝是他的父亲。孩子活了十八个月，我爱他。可万贝不爱自己的孩子；他把他们统统杀掉。他怕他们长大了，会杀他这样一个恶人。这一个他本来也要杀，是我求下来这条命。有一天，几个士兵路过茅屋，看见了孩子，向他行礼，称他“不久就要即位的首领”。万贝听见了，登时发了疯。他打了那婴孩，孩子哭了。他便说，该叫孩子哭出个正经缘由来。在他从被害的白人们那里抢来的东西里，有一件捉得住狮子的铁夹。那夹子结实得很，得四个人踩在上头，一边两个，才掰得开。’”
 
----
-
 ===Original===
 
 Here old Quatermain broke off suddenly.
@@ -234,7 +230,7 @@ Here old Quatermain broke off suddenly.
 
 ===Chinese===
 
-“‘再听着，’她继续说道，‘那个白人，万贝克拉尔里的那个囚徒，他待我很好。他爱那个死了的孩子；是的，孩子的父亲下手杀他的时候，他还哭了；他还冒着性命的危险，对万贝、我的丈夫——啊，是啊，我的丈夫！——说出了他是个什么东西！出主意的也是他。他对我说：“去吧，迈瓦，照你族里的规矩，你碰了死人，独自到丛林里去洁净自己。对万贝说，你要照你族里的规矩，独自洁净十五天。然后逃到你父亲纳拉那里去，为了那个死了的孩子，鼓动他向万贝开战。”他就是这么说的，他的话在我听来很有道理。就在我动身去洁净自己的当夜，传来消息，说有个白人在这一带行猎；万贝正醉得发狂，勃然大怒，下令集合一支战队，去杀那白人和他的人，夺取他的财物。于是“打铁人”（埃弗里）把信写在绿叶上，叫我来寻你，把这件事挑明，好让你逃命；你瞧，这件事我办成了，马库马赞，猎手，屠象者。’”
+“‘再听着，’她继续说道，‘那个白人，万贝克拉尔里的那个囚徒，他待我很好。他爱那个死了的孩子；是的，孩子的父亲下手杀他的时候，他还哭了；他还冒着性命的危险，对万贝、我的丈夫——啊，是啊，我的丈夫！——说出了他是个什么东西！出主意的也是他。他对我说：“去吧，迈瓦，照你族里的规矩，你碰了死人，独自到丛林里去洁净自己。对万贝说，你要照你族里的规矩，独自洁净十五天。然后逃到你父亲纳拉那里去，为了那个死了的孩子，鼓动他向万贝开战。”他就是这么说的，他的话在我听来很有道理。就在我动身去洁净自己的当夜，传来消息，说有个白人在这一带行猎；万贝正醉得发狂，勃然大怒，下令集合一支战队，去杀那白人和他的人，夺取他的财物。于是“打铁人”（埃弗里）把信写在绿叶上，叫我来寻你，把这件事挑明，好让你逃命；你瞧，这件事我办成了，马库马赞，猎手，“屠象者”。’”
 
 “‘啊，’我说，‘多谢你。万贝的战队有多少人？’”
 
@@ -262,8 +258,6 @@ I said nothing further, but I smiled, knowing that old Allan could never have re
 
 我没有再说下去，只微微一笑，因为我知道，老艾伦无论落到怎样窘迫的境地，也决计使不出这等伎俩。不过他就是这个脾气：总把自己说成一副狠心肠。
 
----
-
 ===Original===
 
 “Well,” he went on, “at that moment Gobo came up and announced that we were ready to march. ‘I am glad that you are ready,’ I said, ‘because if you don’t march, and march quick, you will never march again, that is all. Wambe has an impi out to kill us, and it will be here presently.’
@@ -274,11 +268,11 @@ I said nothing further, but I smiled, knowing that old Allan could never have re
 
 ===Chinese===
 
-““后来，”他接着讲，“这时戈博走上前来，禀报说我们已收拾停当，可以开拔。‘你们收拾好了，我很高兴，’我说，‘因为你们要是不走，而且快快地走，就再也走不成了，就是这么句话。万贝放出一支战队来杀我们，转眼就到。’”
+“后来，”他接着讲，“这时戈博走上前来，禀报说我们已收拾停当，可以开拔。‘你们收拾好了，我很高兴，’我说，‘因为你们要是不走，而且快快地走，就再也走不成了，就是这么句话。万贝放出一支战队来杀我们，转眼就到。’”
 
-““戈博的脸当场吓成了绿色，两个膝盖捉对儿相磕。‘啊，我说什么来着？’他嚷道。‘命运女神正在万贝的地界里四处游荡。’”
+“戈博的脸当场吓成了绿色，两个膝盖捉对儿相磕。‘啊，我说什么来着？’他嚷道。‘命运女神正在万贝的地界里四处游荡。’”
 
-““好得很；眼下你们只有一件事：走得比它快些。不行，不行，这几支象牙你们休想撂下——告诉你们，我可不同它们分手。’”
+“‘好得很；眼下你们只有一件事：走得比它快些。不行，不行，这几支象牙你们休想撂下——告诉你们，我可不同它们分手。’”
 
 ===Original===
 
@@ -296,9 +290,9 @@ I said nothing further, but I smiled, knowing that old Allan could never have re
 
 “戈博不再言语，慌忙指挥众人上驮，然后问我们该朝哪边跑。”
 
-““啊，”我对迈瓦说，“往哪边走？””
+“‘啊，’我对迈瓦说，‘往哪边走？’”
 
-““‘那边，’她答道，指着约四十英里外插天而立的那道大山梁——它隔开了纳拉与万贝的地界——‘那边，那座小孤峰底下，有一处人过得去的地方，仅此一处。再者，从上面也很容易把它堵死。人若打那里过不得，便须绕大山的孤峰，两天又半天的路。’”
+“‘那边，’她答道，指着约四十英里外插天而立的那道大山梁——它隔开了纳拉与万贝的地界——‘那边，那座小孤峰底下，有一处人过得去的地方，仅此一处。再者，从上面也很容易把它堵死。人若打那里过不得，便须绕大山的孤峰，两天又半天的路。’”
 
 “‘那孤峰离我们多远？’”
 

@@ -56,11 +56,12 @@ Sam decided to make a suggestion. “Look at your brother,” he said to Dan. �
 “Mother sent me to tell you it’s time for you to come in and wash yourself and dress up,” said Harlan. “The mess you’ve got yourself in, it’ll take you till after six o’clock, and we’re supposed to be there then.”
 
 ===Chinese===
+
 五点钟，哈兰从藏书室那扇镶石边的大凸窗里轻轻一跃而下，穿过草坪——西斜的太阳正把草叶镀成金色——在凉亭门口停住脚。他活脱是一幅清凉小绅士的图画，一袭白麻纱无可挑剔：这料子做的上衣和长裤，不见一丝褶皱，不沾一点污渍；漆皮浅口便鞋没有半道裂纹，在短短的青草叶间闪闪发亮；小小的黑缎领带，同他的棕发一样光滑。
 
 凉亭里那两位忙得团团转的合伙人，同这幅完美图景恰成对照。他们浑身上下凡是沾得着的地方全是一片污蓝，手上的活计却不停，表面上全不理会那个冷眼旁观的少年；不过有了一位观众——哪怕这位观众满腹疑心——他们相互商量的架势，说不定反而更加郑重了。科恩少爷肤色黝黑，罗圈腿，以十三岁的年纪说个子偏矮，实际上很乐意同高人一等的哈兰沾上这点边，哪怕沾得再稀薄也乐意。他也乐意同丹搭伙，尽管这算不得多大的体面，因为男孩子的世界里谁都知道，丹乐意同任何人交好（甚至亲密），所以靠他攀不上什么高枝。这种商品只有拒不出售的人手里才有；因此，萨姆·科恩觉得，哈兰·奥利芬特既肯跑来看他们做工，自己身上也就熏染了几分优越。
 
-萨姆决定提个建议。“瞧你哥，”他对丹说，“没准儿他也想入伙呢。他要肯从头干起、卖力气干，咱们可以分他一股。”
+萨姆决定提个建议。“瞧你弟弟，”他对丹说，“没准儿他也想入伙呢。他要肯从头干起、卖力气干，咱们可以分他一股。”
 
 “多谢！”哈兰冷冷地讥刺道，随即对兄弟发话：“你知道现在几点了吗？知道今晚全家该做什么吗？”
 
@@ -80,11 +81,12 @@ Upon this, Dan stopped the operation of the jigsaw and looked at his brother in 
 “I can’t for a while,” Dan returned, beginning his work with the jigsaw again. “I told you we got lots to do before we quit tonight.”
 
 ===Chinese===
+
 “我和萨姆还有几件顶要紧的活儿要收尾，”丹漫不经心地回嘴。“换衣裳洗个澡，我时间富余得很。”
 
 “你富余不了。别跟那小子还有那些脏玩意儿混了，进屋去。”
 
-听到这里，丹停下了线锯，一脸纳闷地望着哥哥。“你管我们的托架和配件叫‘脏玩意儿’，这是什么意思？”他问道。“我看你压根儿没意识到，我和萨姆·科恩这儿开的是一家正经工厂，哈兰。”
+听到这里，丹停下了线锯，一脸纳闷地望着弟弟。“你管我们的托架和配件叫‘脏玩意儿’，这是什么意思？”他问道。“我看你压根儿没意识到，我和萨姆·科恩这儿开的是一家正经工厂，哈兰。”
 
 “还‘工厂’呢？”哈兰说，学的是大人轻蔑时的那种笑法。“行了，把你那破工厂关张，进屋准备去吧。”
 
@@ -104,13 +106,14 @@ There was a frosty sharpness in his way of saying “let this boy go home” tha
 “Yes, it is.”
 
 ===Chinese===
+
 “你别摆弄那把傻里傻气的小锯子了，”哈兰尖声说，他已经开始有些恼了。“你这就给我进屋。”
 
 “不行，哈兰，这会儿还不成。我和萨姆还得——”
 
 “得了吧！”哈兰截住他。“你进屋去，让这小子回家。”
 
-他说“让这小子回家”的那股冷冰冰的腔调，叫丹又一次停下手，挑衅地瞪住哥哥。“哎！”他嚷道。“这院子是我爸妈的，也是你的，你可没资格暗示我的哪个朋友滚回家。”
+他说“让这小子回家”的那股冷冰冰的腔调，叫丹又一次停下手，挑衅地瞪住弟弟。“哎！”他嚷道。“这院子是我爸妈的，也是你的，你可没资格暗示我的哪个朋友滚回家。”
 
 “我没资格？”哈兰故意轻飘飘地挖苦道。“这么说，这是你的朋友喽？”
 
@@ -128,9 +131,10 @@ This proved to be intolerably provocative;—Dan abandoned the jigsaw and steppe
 “You better!” Harlan said, standing his ground, though Dan lifted his hand threateningly. “We don’t want any dirty little Jews on our premises.”
 
 ===Chinese===
+
 “哦，一位*朋友*？”哈兰嘲弄道。“哦，*失敬失敬*！怪我没弄明白！”
 
-这一下实在叫人忍无可忍——丹丢开线锯，跨出凉亭，皱着眉头迎着哥哥站定。“你给我闭嘴，哈兰·奥利芬特，”他说。“这是我和萨姆·科恩的工厂，他在这里有权待着。你少在这儿说三道四。”
+这一下实在叫人忍无可忍——丹丢开线锯，跨出凉亭，皱着眉头迎着弟弟站定。“你给我闭嘴，哈兰·奥利芬特，”他说。“这是我和萨姆·科恩的工厂，他在这里有权待着。你少在这儿说三道四。”
 
 “你才少啰嗦，”哈兰回敬道。“妈教我传的话你照着办，让那个肮脏的小犹太回家去！”
 
@@ -1049,7 +1053,8 @@ Dan laughed, but there came into his eyes a glint of enthusiasm that was wholly 
 “Maybe that’s it,” he laughed. “But I expect it’ll wear off pretty soon if I stay here; and anyhow I am glad to get back. The fact is I’m a lot gladder than I expected to be. The minute I got off the train I had a kind of feeling—a pretty strong feeling—that this is where I honestly belong. It was home, and the people and the streets and the yards and trees and even the air—they all felt homelike to me. And when I went into our good old house—why, I felt as if I hadn’t been in a house, not a real *house*, all the time I was away. But most of all, it’s the people.”
 
 ===Chinese===
-“我就爱听你夸老派的东西，”玛莎·谢尔比狡黠地说，“丹，你准是有什么天大的要紧事要对你说外婆。”
+
+“我就爱听你夸老派的东西，”玛莎·谢尔比狡黠地说，“丹，你准是有什么天大的要紧事要对你外婆说。”
 “为什么？”
 “呃，人不是逢着天大的场面才穿上王袍的吗？还是说你在纽约穿成了习惯，想撂也撂不下了？”
 “兴许就是这么回事，”他笑道，“不过我想，只要我留在这儿，这习惯很快就会褪掉的；反正回来我心里高兴。说实话，比我自己预想的要高兴得多。一下火车我就有一种感觉——一种挺强烈的感觉——觉得这才是我实实在在地该待的地方。这是家，这儿的人、街道、院子、树木，连空气都是——一切在我身上都觉得像家。等我走进咱们那座可爱的老宅——哎哟，我简直觉得出门在外这么些日子，就没进过一座房子，真正的*房子*。可最要紧的，还是人。”
@@ -1148,9 +1153,10 @@ She did not recognize them at first; for, although her eyes “held out,” as s
 Upon the sound of the bell, the old coloured man who had been her servant for thirty years came softly through the hall, but instead of opening the door to the visitor he presented himself before his mistress in the parlour. He was a thin old man of the darkest brown, neat and erect, with a patient expression, a beautifully considerate manner, and a tremulous tenor voice. In addition, his given name was both romantic and religious: Nimbus.
 
 ===Chinese===
+
 不过人到九十二岁，总不能一寸不让；哪怕一位十五岁时挨过拓荒父亲鞭子的老太太，也得稍稍弯一弯腰；萨维奇老太太虽然照旧不肯坐安乐椅，午后也要打个盹儿。她刚起身下楼来到客厅，在大前窗旁坐定，两个年轻人便沿人行道走到了她那道木桩栅栏的北端。
 
-起初她没有认出他们；因为她的眼睛虽如她自己所说还“顶得住”，却顶得不够好，除非人凑到跟前，否则她看到的脸不过是象牙色或粉红色的一团模糊。不过这两个人影引起了她的兴致；他们走得那样慢，交谈的神气之间又有一种亲昵的味道，她猜他们多半是一对恋人。令她意外的是，两人竟在她的大门口停住，却不进来，就在那里又谈了好一阵。随后，两人虽然显出依依不舍的样子，各把对方的两只手握了片刻，那冲动的姿态分明饱含情意；接着，女子的身影匆匆沿街去了，男子的身影则走进大门，朝前门走来。萨维奇老太太认出了孙子，可她的神色和姿态没有丝毫变动，泄露这一刻的相认。
+起初她没有认出他们；因为她的眼睛虽如她自己所说还“顶得住”，却顶得不够好，除非人凑到跟前，否则她看到的脸不过是象牙色或粉红色的一团模糊。不过这两个人影引起了她的兴致；他们走得那样慢，交谈的神气之间又有一种亲昵的味道，她猜他们多半是一对恋人。令她意外的是，两人竟在她的大门口停住，却不进来，就在那里又谈了好一阵。随后，两人虽然显出依依不舍的样子，各把对方的两只手握了片刻，那冲动的姿态分明饱含情意；接着，女子的身影匆匆沿街去了，男子的身影则走进大门，朝前门走来。萨维奇老太太认出了外孙，可她的神色和姿态没有丝毫变动，泄露这一刻的相认。
 
 门铃一响，伺候了她三十年的黑人老仆便轻手轻脚穿过门厅，却不去替来客开门，而是先到客厅里，站到女主人跟前。他是个瘦削的老人，肤色深褐近黑，整洁利落，腰板笔直，神情带着耐性，举止体贴入微，一开口是颤巍巍的男高音。此外，他的教名既浪漫又虔诚：尼姆巴斯（Nimbus）。
 
@@ -1164,7 +1170,8 @@ Upon the sound of the bell, the old coloured man who had been her servant for th
 “Then why did you see fit to mention that it rang?”
 
 ===Chinese===
-“有客人想见您吗，萨维奇太太？”他问道。“门铃响了。”
+
+“您愿意见客吗，萨维奇太太？”他问道。“门铃响了。”
 
 “我听见了。”老太太的回答有点干脆。“你有什么理由认为我听不见自家的门铃？”
 
@@ -1180,9 +1187,10 @@ Upon the sound of the bell, the old coloured man who had been her servant for th
 “Yes’m,” said Nimbus, turning to the door; “I go git him.”
 
 ===Chinese===
+
 “不知道，太太。您的耳朵跟我的一样好使，萨维奇太太。”他道歉似的说，“我不过碰巧说了一声铃响了，没别的意思。要我把客人领进来，还是回一句不在家？”
 
-“是我孙子丹（Dan）。”
+“是我外孙丹（Dan）。”
 
 “好的，太太。”尼姆巴斯转身朝门走去，“我去请他进来。”
 
@@ -1194,11 +1202,12 @@ Receiving this emblem of state with murmurous reverence, he solicitously bore it
 “Grandma,” he said remorsefully, “I’m afraid you feel mighty hurt with me. I know it looked pretty selfish of me not to come home sooner, so we could go ahead and get grandpa’s estate settled up. I expect you think I haven’t been very thoughtful of you, and you certainly have got a right to feel kind of cross with me, but the truth is—”
 
 ===Chinese===
-他走进宽阔的门厅，开门迎候那位站在门外、神情若有所思的年轻人。年轻人同他握手，亲热地招呼他；尼姆巴斯顿时满脸放光，透出说不尽的欢喜和热络。“我的老天爷！”他说，“但愿到您要脱下这身衣裳的时候，我还在跟前伺候，丹少爷。您奶奶见了您回来，准保欢喜得不得了。她这会儿正坐在客厅里等您呢。您行行好，让我替您把这顶绸礼帽、这根金头手杖搁下。……哎呀，瞧这手杖上有多少金子！”
 
-他低声怀着敬意，接过这宗威仪的信物，小心翼翼捧到大理石面桌上；年轻人则走进奶奶等候他的那个房间。她坐在宽窗旁——那是全城第一扇厚玻璃大窗——头戴缀着蕾丝垂片的女帽，身穿深色宽大的长裙，虽说年事极高，却颇有几分惠斯勒（Whistler）笔下《母亲》像的意态。诚然，直到孙子握住她的手、在她身旁坐下之前，她也确乎像画像一样纹丝不动。
+他走进宽阔的门厅，开门迎候那位站在门外、神情若有所思的年轻人。年轻人同他握手，亲热地招呼他；尼姆巴斯顿时满脸放光，透出说不尽的欢喜和热络。“我的老天爷！”他说，“但愿到您要脱下这身衣裳的时候，我还在跟前伺候，丹少爷。您外婆见了您回来，准保欢喜得不得了。她这会儿正坐在客厅里等您呢。您行行好，让我替您把这顶绸礼帽、这根金头手杖搁下。……哎呀，瞧这手杖上有多少金子！”
 
-“奶奶，”他满怀歉疚地说，“我怕您心里把我怪得厉害。我知道，我没早点儿回来把爷爷的遗产料理清楚，这事儿瞧着实在自私。您多半觉得我不够惦记您，您也确实有权生我一点气，可实情是——”
+他低声怀着敬意，接过这宗威仪的信物，小心翼翼捧到大理石面桌上；年轻人则走进外婆等候他的那个房间。她坐在宽窗旁——那是全城第一扇厚玻璃大窗——头戴缀着蕾丝垂片的女帽，身穿深色宽大的长裙，虽说年事极高，却颇有几分惠斯勒（Whistler）笔下《母亲》像的意态。诚然，直到外孙握住她的手、在她身旁坐下之前，她也确乎像画像一样纹丝不动。
+
+“外婆，”他满怀歉疚地说，“我怕您心里把我怪得厉害。我知道，我没早点儿回来把外公的遗产料理清楚，这事儿瞧着实在自私。您多半觉得我不够惦记您，您也确实有权生我一点气，可实情是——”
 
 ===Original===
 “No,” she interrupted quietly. “Your father was too busy to attend to the estate himself, and I didn’t want Harlan because I know he’d spend all his time criticizing; and besides he didn’t offer to do it in the first place, and you did. But your father hired a lawyer for me, and the work’s about finished.”
@@ -1222,11 +1231,12 @@ Receiving this emblem of state with murmurous reverence, he solicitously bore it
 “Did you, grandma?”
 
 ===Chinese===
+
 “哎呀，我的天！”年轻人呻吟似的说，“我只怕您有点儿生我的气，可做梦也没想到您竟会**这么**看我。”
 
 “不，”她说；“你玩得太痛快了，做梦也想不出别人对什么事会是什么感受。你父母倒为你担过些心，你父亲有一两次说要去东部，看看你究竟在干什么。他们怕你放浪起来，我告诉他们，这个不必愁。”
 
-“是吗，奶奶？”
+“是吗，外婆？”
 
 ===Original===
 “Yes. Your running wild would never amount to much; you come of too steady a stock on both sides not to get over it and settle down. No; what I was afraid of is just what I expect has happened.”
@@ -1236,9 +1246,10 @@ Receiving this emblem of state with murmurous reverence, he solicitously bore it
 “No,” she replied; and to his uncomfortable amazement continued grimly: “I expect you’ve fallen in love with some no-account New York girl and want to marry her.”
 
 ===Chinese===
+
 “是啊。你就算放浪，也放浪不到哪儿去；你两边的血统都太稳重，闹够了自然会收心安顿。不；我怕的不是这个，我怕的正是眼下已经发生的事。”
 
-“什么事？”丹宽和地问。“您觉得出了什么事，奶奶？觉得我大手大脚，糟蹋了一大笔钱？”
+“什么事？”丹宽和地问。“您觉得出了什么事，外婆？觉得我大手大脚，糟蹋了一大笔钱？”
 
 “不是。”她答道，跟着冷冷地往下说，叫他不安而吃惊：“我看你是爱上了一个不中用的纽约姑娘，想娶她。”
 
@@ -1250,11 +1261,12 @@ Receiving this emblem of state with murmurous reverence, he solicitously bore it
 She spoke challengingly, with an angry note in the challenge, and Dan’s colour, ruddy after his walk, grew ruddier;—the phrase “no-account New York girl” hurt and offended him, even though his grandmother knew nothing whatever of Lena McMillan. “You’re very much mistaken,” he said gravely.
 
 ===Chinese===
-“奶奶！”
+
+“外婆！”
 
 “我就是这么看的！”老太太一口咬定。“你不就是这么回事吗？”
 
-她的话带着挑衅，挑衅里又含着怒气；丹散步后本就红润的脸膛愈发红了；——“不中用的纽约姑娘”这个说法刺痛了他，也冒犯了他，尽管奶奶对莉娜·麦克米伦（Lena McMillan）其人一无所知。“您大错特错了。”他正色说。
+她的话带着挑衅，挑衅里又含着怒气；丹散步后本就红润的脸膛愈发红了；——“不中用的纽约姑娘”这个说法刺痛了他，也冒犯了他，尽管外婆对莉娜·麦克米伦（Lena McMillan）其人一无所知。“您大错特错了。”他正色说。
 
 ===Original===
 “I hope so,” Mrs. Savage returned. “Who was that you were talking to out at my front gate?”
@@ -1302,9 +1314,10 @@ She spoke challengingly, with an angry note in the challenge, and Dan’s colour
 “But good gracious!” he cried, “who’s talking of my mixing it with a—”
 
 ===Chinese===
+
 “用不着相爱。”萨维奇老太太告诉他。“不相爱，倒过得更和睦。玛莎出身好血统，人也像她的血统。”
 
-“这个国家还有别的‘好血统’呢。”他觉得应该婉言提醒她一句。“纽约也有几个血统相当好的人，您知道吧，奶奶。”
+“这个国家还有别的‘好血统’呢。”他觉得应该婉言提醒她一句。“纽约也有几个血统相当好的人，您知道吧，外婆。”
 
 “也许有几个，”她说；“可不是我们这一类。要造下苦孽，顶稳当的法子就是混杂血统。你是这个国家最好的血统传下来的，哪一天拿它去掺坏血统，你准悔得肠子发青。”
 
@@ -1320,13 +1333,14 @@ She spoke challengingly, with an angry note in the challenge, and Dan’s colour
 “Grandma—”
 
 ===Chinese===
+
 “不用说了。”她气恼地打断他。“那些纽约姑娘是什么路数，我心里有数。”
 
-“可是，奶奶——”
+“可是，外婆——”
 
 “我心里有数。”她一口咬定。“她们除了法语和晚会（soirée），世上什么都不懂；瞧瞧她们那种血统，这有什么稀奇！”
 
-“奶奶——”
+“外婆——”
 
 ===Original===
 “Listen to me,” she bade him sharply. “The best stocks in England were the yeoman stocks; you ought to know that much, yourself, after all these years you’ve spent at school and college. The strongest in mind and body out of the English yeoman stocks came to America; they fought the Indians and the French and the British and got themselves a country of their own. Then, after that, the strongest in mind and body out of those stocks came out here and opened this new country and built it up. All they’ve got left in the East now are the remnants that didn’t have gumption and getup enough to strike out for the new land. The only thing that keeps the East going is the people that emigrate back there from here in the second and third generations. Don’t you mix your stock with any remnants! D’you hear me?”
@@ -1336,11 +1350,12 @@ She spoke challengingly, with an angry note in the challenge, and Dan’s colour
 “I don’t have to see it,” she retorted. “I know history; and besides, I was there with your grandfather in eighteen fifty-nine. We stayed two weeks at the Astor House, and your grandfather was mighty glad to get back here to home cooking. Even then all the smart men in New York came from somewhere else. Outside of them and the politicians, the only New York people you ever hear anything about are the ones that have had just barely gumption enough to be stingy.”
 
 ===Chinese===
+
 “听我说。”她厉声吩咐。“英国最好的血统是自耕农的血统；你念了这么多年书，还上了大学，这一点道理总该自己懂得。英国自耕农血统里身心最健旺的，来到了美洲；他们同印第安人打过，同法国人打过，同英国人也打过，给自己打出了一片国土。随后，那些血统里身心最健旺的，又跑到西部来，开发了这块新国土，把它建立起来。如今东部剩下的，全是些没有魄力、没有闯劲、不敢奔新大陆去的残渣余脉。东部如今还撑得住，就靠第二代第三代又从我们这里迁回去的人。你可别拿自己的血统去掺什么残渣余脉！听见没有？”
 
-“是，太太。”他低声下气地应道。老太太这番关于‘血统’和‘纽约姑娘’的绝顶丧气论，叫他沮丧；她竟还能猜中他久不归家的缘由，更叫他心惊。虽是如此，他还是壮着胆子，气弱弱地又抗议了一句。“我想，您如今要是亲眼看看纽约，奶奶，就不至于认为它是一座全由‘残渣余脉’建起来的城了。”
+“是，太太。”他低声下气地应道。老太太这番关于“血统”和“纽约姑娘”的绝顶丧气论，叫他沮丧；她竟还能猜中他久不归家的缘由，更叫他心惊。虽是如此，他还是壮着胆子，气弱弱地又抗议了一句。“我想，您如今要是亲眼看看纽约，外婆，就不至于认为它是一座全由‘残渣余脉’建起来的城了。”
 
-“不用看。”她反驳道。“我懂历史；再说，一八五九年我同你祖父去过那里，在阿斯特饭店（Astor House）住了两个星期，你祖父回到家里吃上家常饭菜，高兴得不得了。就在那时候，纽约的能人也都是从别处来的。除了他们和政客，你听说得着的纽约本地人，只有那种刚攒够一点点魄力、晓得抠门儿的。”
+“不用看。”她反驳道。“我懂历史；再说，一八五九年我同你外祖父去过那里，在阿斯特饭店（Astor House）住了两个星期，你外祖父回到家里吃上家常饭菜，高兴得不得了。就在那时候，纽约的能人也都是从别处来的。除了他们和政客，你听说得着的纽约本地人，只有那种刚攒够一点点魄力、晓得抠门儿的。”
 
 ===Original===
 “What? Why, grandma—”
@@ -1350,11 +1365,12 @@ She spoke challengingly, with an angry note in the challenge, and Dan’s colour
 “But my goodness, grandma!” the troubled young man exclaimed. “I haven’t said—”
 
 ===Chinese===
-“什么？哎呀，奶奶——”
+
+“什么？哎呀，外婆——”
 
 “他们自己什么也没造出来；他们的魄力，也就刚够攥住留给他们的东西。”她一口咬定。“谁一有了钱，旁人便一拥而上，千方百计从他把钱弄走：劝他散财是一种，做买卖赚他是一种，诓他骗他是一种，干脆偷他也是一种。人人都要钱，弄钱唯一的路子就是从别人手里弄；话虽如此，有钱的下等样式，莫过于继承一笔钱，再一屁股坐在上头；而你好像顶看得起的这些纽约人，会的差不多也就这一样本事！”
 
-“可我的好奶奶！”年轻人心烦意乱地喊道。“我可没说过——”
+“可我的好外婆！”年轻人心烦意乱地喊道。“我可没说过——”
 
 ===Original===
 She cut him off again, for she was far from the conclusion of her discourse; and he got the impression—a correct one—that during his protracted absence she had been bottling within herself the considerable effervescence she now released upon him. She interrupted him with great spirit. “You wait till I’m through, and then you can have your say! I know these New York girls better than you do. You aren’t capable of knowing anything about women anyway, at your age. You’re the kind of young man that idealizes anything that’ll give you half a chance to idealize it. You are! I’ve watched you. What do girls mean to a young man like you? If he doesn’t think they’re good-looking, they don’t mean anything at all to him; it’s just the same as if they weren’t living. But if he thinks some silly little thing is pretty, and she takes special notice of him, that’s enough;—he’s liable to start right in and act like a crazy man over her! She may be the biggest fool, and the meanest one, too, on earth; he thinks she’s got all the goodness and all the wisdom in the universe! You can’t help getting into that state about her; but after you’ve been married awhile the gloss’ll wear off and you’ll begin to notice what you’ve tied yourself up to—to live with till you’re dead!”
@@ -1364,11 +1380,12 @@ She cut him off again, for she was far from the conclusion of her discourse; and
 Again she disregarded him. “*I* know these New York highty-tighties!” she said. “Your grandfather and I went to Saratoga the year after the war, and we spent a month there. We saw a plenty of ’em! They aren’t fit to do anything but flirt and talk French and go to soirées. They’re the most ignorant people I ever met in my life. They’re so ignorant if you asked their opinion of Lalla Rookh they wouldn’t know what you were talking about; but they think you’re funny if you don’t know that some fancy milliner of theirs keeps store on Broadway and not on the Bowery. That’s about the measure of ’em.”
 
 ===Chinese===
+
 她又一次截住他，因为她那篇宏论离收尾还远得很；他也得了个印象——而且猜得一点不错——他久离家门的这些日子里，她心里一直闷着好大一股冒泡的酒气，如今一齐冲着他发散出来了。她劲头十足地打断他。“你等我说完，再让你开口！这些纽约姑娘，我比你懂。凭你这个岁数，你反正也不懂女人。你就是那种小伙子，什么东西只要肯给他一半由头，他都拿去理想化。你就是！我看着你长大，还不知道？姑娘家在一个像你这样的小伙子眼里，算得了什么？他要是嫌人家不漂亮，人家在他眼里就一钱不值，跟没有这个人一样；可他要是觉得哪个傻丫头生得好看，那丫头又对他另眼相看，这就够了；——他保准当场疯魔，闹得跟失心疯一样！那丫头兴许是天底下头一号的傻瓜，还是顶刻薄的傻瓜；他却当她集全宇宙的善良和智慧于一身！你陷进那种境地，自己拔不出来；可等结了婚日子一久，那层光就磨掉了，你就要开始看清，你把自己拴在了什么上头——要跟她过活，一直过到你死！”
 
 “可我还没跟您说——”
 
-她又只当没听见。“这些纽约的傲慢小姐，**我**知道！”她说。“战后那年，我同你祖父去过萨拉托加（Saratoga），在那里住了一个月。这种人我们见得多了！她们除了卖弄风情、讲法语、赶晚会，什么都干不来。她们是我这辈子见过的最无知的人。无知到什么地步？你问她们《拉拉·鲁克》（Lalla Rookh）怎么样，她们不知道你在说什么；可你要是不知道她们哪位讲究的女帽匠在百老汇（Broadway）开店、不在包厘街（the Bowery），她们倒要笑你可笑。她们的本事，大体也就这些。”
+她又只当没听见。“这些纽约的傲慢小姐，**我**知道！”她说。“战后那年，我同你外祖父去过萨拉托加（Saratoga），在那里住了一个月。这种人我们见得多了！她们除了卖弄风情、讲法语、赶晚会，什么都干不来。她们是我这辈子见过的最无知的人。无知到什么地步？你问她们《拉拉·鲁克》（Lalla Rookh）怎么样，她们不知道你在说什么；可你要是不知道她们哪位讲究的女帽匠在百老汇（Broadway）开店、不在包厘街（the Bowery），她们倒要笑你可笑。她们的本事，大体也就这些。”
 
 ===Original===
 “Well, not nowadays, exactly,” her grandson said indulgently. “Some of the ones you saw at Saratoga thirty or forty years ago may have been like that, grandma, but nowadays—”
@@ -1380,11 +1397,12 @@ Again she disregarded him. “*I* know these New York highty-tighties!” she sa
 But the obdurate old lady contradicted him instantly. “It’s not! It isn’t natural for any human being to talk like that! You mustn’t bring one of those girls out here to live, Dan.”
 
 ===Chinese===
-“这个嘛，如今倒不完全是这样了。”孙子宽厚地说。“您三四十年前在萨拉托加见过的那些，兴许是那副样子，奶奶，可如今——”
+
+“这个嘛，如今倒不完全是这样了。”外孙宽厚地说。“您三四十年前在萨拉托加见过的那些，兴许是那副样子，外婆，可如今——”
 
 “如今，”她尖利地抓住这个词，“她们还是老样子。那时候她们哄小伙子，跟如今哄小伙子一模一样。她们叫一个像你这样的小伙子相信她们无所不知，就因为她们长得漂亮，说话又端出哈兰那副做作的腔调。”
 
-“可她们那不是做作，奶奶。她们天生那样。她们向来——”
+“可她们那不是做作，外婆。她们天生那样。她们向来——”
 
 可顽固的老太太立刻顶了回去。“不是天生！人不管是谁，像那样讲话都不是天生的！你可不许把那种姑娘弄到这儿来住，丹。”
 
@@ -1398,7 +1416,8 @@ But the obdurate old lady contradicted him instantly. “It’s not! It isn’t 
 A plaintive frown appeared upon her forehead before she answered. She sighed deeply, as if the increased rapidity of her breathing had made her insecure of continuing to breathe at all; and her frail hands, folded in her lap, moved nervously. “Don’t do it, Dan,” she said. “You ought to wait a few years before you marry, anyway. You’re so young, and one of those New York girls wouldn’t understand things here; she wouldn’t know enough not to feel superior. You’d just make misery for yourself.”
 
 ===Chinese===
-“奶奶——”他声音发虚地开口；“奶奶，我今天来，就是要告诉您——”
+
+“外婆——”他声音发虚地开口；“外婆，我今天来，就是要告诉您——”
 
 “是，我就怕这个。”她说。“我就怕这个。”
 
@@ -1414,11 +1433,12 @@ Mrs. Savage put on the eyeglasses she wore fastened to a thin chain round her ne
 Under these discomfiting circumstances Dan said, as hopefully as he could, “You’ve changed your mind now, haven’t you, grandma?”
 
 ===Chinese===
-听到这里，他反倒自信地笑了。“您不认得我想的那一位。”他说。“我要告诉您的事，您猜着了一点儿，奶奶，可您对她这一枪，准是放空了！我给您看样东西。”他从胸袋里取出一只精美的蓝皮银边扁匣子；打开，递给她。“这是她的照片。我倒想看看，您还觉不觉得**她**就是您方才数落的那种人！”
 
-萨维奇老太太戴上那副用细链子拴在颈间的眼镜，端详莉娜·麦克米伦的照片。她目不转睛地看了足足一分钟，才把照片递还给孙子，摘下眼镜，一言不发，重新把两手叠在膝上，望向窗外。
+听到这里，他反倒自信地笑了。“您不认得我想的那一位。”他说。“我要告诉您的事，您猜着了一点儿，外婆，可您对她这一枪，准是放空了！我给您看样东西。”他从胸袋里取出一只精美的蓝皮银边扁匣子；打开，递给她。“这是她的照片。我倒想看看，您还觉不觉得**她**就是您方才数落的那种人！”
 
-在这叫人狼狈的沉默里，丹尽量怀着希望开口：“您这回改了主意了吧，奶奶？”
+萨维奇老太太戴上那副用细链子拴在颈间的眼镜，端详莉娜·麦克米伦的照片。她目不转睛地看了足足一分钟，才把照片递还给外孙，摘下眼镜，一言不发，重新把两手叠在膝上，望向窗外。
+
+在这叫人狼狈的沉默里，丹尽量怀着希望开口：“您这回改了主意了吧，外婆？”
 
 ===Original===
 “On account of that picture?” she asked, without altering her attitude.
@@ -1474,13 +1494,14 @@ Under these discomfiting circumstances Dan said, as hopefully as he could, “Yo
 “So you’d do it,” she said, “just to please the face in that photograph!”
 
 ===Chinese===
+
 “我想她不会的。”他连忙说。“只要住惯了就不会。您想，这里的事她一点儿也不了解；她从没到过罗切斯特（Rochester）以西，只是**自以为**不会喜欢这儿。我一直在竭力劝她。”
 
 “可你劝不动？”
 
 “哦，我还没死心呢。”他说。“我想到时候——”
 
-“可要是到了‘时候’，她还是不肯呢？”萨维奇太太点破道；“那你就要撇下这个生你养你、你想住下去的地方不住，跑到纽约去过一辈子。是不是这样？”
+“可要是到了‘时候’，她还是不肯呢？”萨维奇老太太点破道；“那你就要撇下这个生你养你、你想住下去的地方不住，跑到纽约去过一辈子。是不是这样？”
 
 “这个，我——”
 
@@ -1496,7 +1517,8 @@ Under these discomfiting circumstances Dan said, as hopefully as he could, “Yo
 “Are they? What do they do that’s important?”
 
 ===Chinese===
-“您不明白，奶奶。”他答道，急忙用手帕抹了抹愁苦的额头。“您想，不光是莉娜自己瞧不上我们这一带。您想，她家里——”
+
+“您不明白，外婆。”他答道，急忙用手帕抹了抹愁苦的额头。“您想，不光是莉娜自己瞧不上我们这一带。您想，她家里——”
 
 “哦！”这位冷面老太太打断他。“她还有个家哪？敢情？”
 
@@ -1514,11 +1536,12 @@ Under these discomfiting circumstances Dan said, as hopefully as he could, “Yo
 “Of course they do,” said Mrs. Savage. “That’s the way those New York people at Saratoga thought about this part of the country. They’re just the same nowadays, I told you; they haven’t got the kind of brains that can learn anything. Does this photograph girl herself talk about what a ‘sacrifice’ it would be for her to live here?”
 
 ===Chinese===
+
 “倒不见得是他们干过什么，”他解释道，“是他们是什么人家。您想，他们是麦克米伦将军（General McMillan）的后代，而且——”
 
 “麦克米伦将军？没听说过。他是什么的将军？纽约民兵？说不定是派西亚斯骑士会（Knights of Pythias）的将军吧？”
 
-“我也说不准。”丹承认，又拿手帕去按额头。“我记得他同独立战争以前的历史沾点儿边。具体是什么我说不上来，反正他们都觉得那相当了不起；您想，在他们眼里，我根本就是个无名之辈，他们自然觉得我相当粗俗。这也不假，比起莉娜来，我**是**粗俗；而且有好一阵子，她家对这门亲事多多少少是反对的。当然喽，他们看待**我**家的那种眼光，比您看待**他们**还要糟，奶奶；她自己就说过，他们一口咬定，她要搬到这个西部来住，得算天大的牺牲。我是说，他们就是这么看的。”
+“我也说不准。”丹承认，又拿手帕去按额头。“我记得他同独立战争以前的历史沾点儿边。具体是什么我说不上来，反正他们都觉得那相当了不起；您想，在他们眼里，我根本就是个无名之辈，他们自然觉得我相当粗俗。这也不假，比起莉娜来，我**是**粗俗；而且有好一阵子，她家对这门亲事多多少少是反对的。当然喽，他们看待**我**家的那种眼光，比您看待**他们**还要糟，外婆；她自己就说过，他们一口咬定，她要搬到这个西部来住，得算天大的牺牲。我是说，他们就是这么看的。”
 
 “他们自然这么看。”萨维奇老太太说。“萨拉托加那些纽约人，当年就是这么看待我们这一带的。如今他们还是老样子，我早告诉过你；他们长的，是那种什么也学不会的脑子。这个照片里的姑娘自己呢？她也说过，她住到这儿来是种‘牺牲’吗？”
 
@@ -1532,13 +1555,14 @@ Under these discomfiting circumstances Dan said, as hopefully as he could, “Yo
 “You’re pretty liable to find out how this photograph girl will help it!” his grandmother prophesied, and promptly checked him as he began to protest against her repeated definition of Lena as “this photograph girl.” She retorted, “Tut, tut!” as a snub to his protest, then inquired: “What business do you expect to go into, if you live in New York?”
 
 ===Chinese===
+
 “莉娜·麦克米伦是个高尚的姑娘。”丹一字一板地对她说。“她很尊重她家里的意愿，再说，她自己也不愿意离开纽约；可我不记得她原原本本用过‘牺牲’这个词。她不那么说。”
 
 “那**你**呢？你那么说吗？你觉得她搬到这儿来住，算得是一种牺牲吗？”
 
 “我？”丹被问到这样的问题，显然吃了一惊。“哎哟，我的天！”他喊道。“我要是觉得算牺牲，还巴巴儿地求她来试吗？只要我能劝得她试一试，我就知道她会喜欢。这儿还能有谁不喜欢的？”
 
-“这个照片里的姑娘帮不帮得你喜欢，你八成儿就要知道了！”他奶奶预言道。他刚要抗议她一口一个“照片里的姑娘”，她立刻止住他，回敬一声“啧，啧！”把他的抗议抢白回去，跟着问道：“你要是住到纽约去，打算进哪一行做事？”
+“这个照片里的姑娘怎么个不肯喜欢法儿，你八成儿就要知道了！”他外婆预言道。他刚要抗议她一口一个“照片里的姑娘”，她立刻止住他，回敬一声“啧，啧！”把他的抗议抢白回去，跟着问道：“你要是住到纽约去，打算进哪一行做事？”
 
 ===Original===
 “I don’t know,” he said gloomily. “I don’t see what I could do there.”
@@ -1550,13 +1574,14 @@ At that he brightened instantly. “Why, I think I’ve got hold of a big idea, 
 “Indeed?” she said. “Yes, you’re at the age when everything looks like a ‘big thing.’ Your grandfather used to talk like that when we were first married.”
 
 ===Chinese===
+
 “不知道。”他闷闷地说。“我看不出我在那儿能干什么。”
 
 “那要是留在这儿呢？你干什么？”
 
-这一来他顿时眉开眼笑。“嘿，我想我抓着了一个大主意，奶奶。去年九月就开始琢磨了，出门在外这一路它一直在心里；——我翻来覆去地盘算，把它盘算成熟了。这事儿既能给我挣一笔顶好的利润，我又觉得，对这座城市也是一件大事业。”
+这一来他顿时眉开眼笑。“嘿，我想我抓着了一个大主意，外婆。去年九月就开始琢磨了，出门在外这一路它一直在心里；——我翻来覆去地盘算，把它盘算成熟了。这事儿既能给我挣一笔顶好的利润，我又觉得，对这座城市也是一件大事业。”
 
-“是吗？”她说。“是啊，你正处在看什么都像‘大事业’的年纪。我们刚成亲那阵子，你祖父也是这么说话的。”
+“是吗？”她说。“是啊，你正处在看什么都像‘大事业’的年纪。我们刚成亲那阵子，你外祖父也是这么说话的。”
 
 ===Original===
 “Well, he was one of this city’s most successful men, wasn’t he? He did do big things, didn’t he?”
@@ -1566,11 +1591,12 @@ At that he brightened instantly. “Why, I think I’ve got hold of a big idea, 
 “It’s the old Ornaby farm, grandma.”
 
 ===Chinese===
+
 “可不是，他是这座城里最有成就的人物之一，对吧？他确实干过大事业，不是吗？”
 
 “那是在早年，他弄得我们受穷的时候。”她说，干笑了一声，干得不能再干。“他也满脑子念头，要投身这桩那桩事业，把这座城市变成大城市，又照你如今这副口吻，给自己挣一份‘顶好的利润’——可他最后发的家，靠的恰恰是不沾大计划。是我拦着他没让他干的那些事，才叫我们宽裕起来，不是他干成的那些。我们省吃俭用，把钱放进稳当的地方，比如第一国民银行的股票。等我走了，到你和哈兰手里，那银行股票千万不能卖，丹。你说的这个‘大主意’，到底是什么？”
 
-“就是奥纳比（Ornaby）那座老农场，奶奶。”
+“就是奥纳比（Ornaby）那座老农场，外婆。”
 
 ===Original===
 “Oh, I see,” she assented with ready satire. “Yes; this photograph girl will make a fine farmer’s wife!”
@@ -1582,13 +1608,14 @@ At that he brightened instantly. “Why, I think I’ve got hold of a big idea, 
 “That’s it, grandma.”
 
 ===Chinese===
+
 “哦，我明白了。”她随口带刺地应道。“是啊；这位照片里的姑娘，做农妇倒再合适不过！”
 
-“她才不做农妇呢。”他好声好气地答道。“那农场正坐落在这座城市非长过去不可的地方。我想拿爷爷留给我的钱把它买下来，然后划成一块块宅地，办成一个新区。”
+“她才不做农妇呢。”他好声好气地答道。“那农场正坐落在这座城市非长过去不可的地方。我想拿外公留给我的钱把它买下来，然后划成一块块宅地，办成一个新区。”
 
 “哦？”她说。“这就是那个‘大主意’，是不是？”
 
-“就是这个，奶奶。”
+“就是这个，外婆。”
 
 ===Original===
 She shook her head in pitying skepticism. “You can’t carry it out. In the first place, the town’ll never grow that far out—”
@@ -1600,11 +1627,12 @@ She shook her head in pitying skepticism. “You can’t carry it out. In the fi
 “I can get the Ornaby farm for seventeen thousand,” he informed her. “That’ll leave eight thousand to clear off the lots and put asphalt streets through and—”
 
 ===Chinese===
+
 她摇摇头，又怜悯又怀疑。“你办不成。头一条，这城怎么也不会朝那么远处长——”
 
 “会的，一定会长过去。”他急切地插嘴。“嘿，最长三年——”
 
-“不，”她说；“长不过去。三年长不过去，三十年也长不过去。再说，你爷爷统共留给你两万五千美元。你最好把钱攥住，别糟蹋了，丹。”
+“不，”她说；“长不过去。三年长不过去，三十年也长不过去。再说，你外公统共留给你两万五千美元。你最好把钱攥住，别糟蹋了，丹。”
 
 “奥纳比那座农场，一万七千就能拿下。”他告诉她。“还剩八千，整平宅地，铺通沥青马路，再——”
 
@@ -1618,13 +1646,14 @@ She shook her head in pitying skepticism. “You can’t carry it out. In the fi
 “Well, then,” Dan said, “I’ll go ahead and get other people. I’m goin’ to do it, grandma, if I have to take an ax and a shovel and a wheelbarrow out there and do it all by myself. I’ve been thinkin’ it over a long time, and I know it’s a big thing.” He laughed a little at his own enthusiasm, but again declared, with earnest determination: “Yes, ma’am! I’m goin’ to build ‘Ornaby Addition.’ ”
 
 ===Chinese===
+
 “铺通沥青马路！”她重复了一遍。“整平了宅地，再登够把一个新区炒热的广告，八千美元你还打算铺几英里沥青马路？”
 
-“这一层，我一直盼着有人搭把手。”他说，脸上的红晕又深了些。“我想兴许能拉哈兰入伙，拿出爷爷留给他的那两万五千。要是他肯——”
+“这一层，我一直盼着有人搭把手。”他说，脸上的红晕又深了些。“我想兴许能拉哈兰入伙，拿出外公留给他的那两万五千。要是他肯——”
 
 “他不会的。哈兰不是肯冒一点险的人。他不会的。”
 
-“那好，”丹说，“我就自己往前闯，去找别人。我干定了，奶奶，哪怕扛一把斧头、一把铁锹、推一辆独轮车到那儿去，一个人也要把它干成。这事我掂量了好久好久，我知道它是一件大事业。”他为自己的满腔热忱有点不好意思，笑了笑，却又斩钉截铁地再宣告一遍：“不错，太太！我要建‘奥纳比新区（Ornaby Addition）’。”
+“那好，”丹说，“我就自己往前闯，去找别人。我干定了，外婆，哪怕扛一把斧头、一把铁锹、推一辆独轮车到那儿去，一个人也要把它干成。这事我掂量了好久好久，我知道它是一件大事业。”他为自己的满腔热忱有点不好意思，笑了笑，却又斩钉截铁地再宣告一遍：“不错，太太！我要建‘奥纳比新区（Ornaby Addition）’。”
 
 ===Original===
 But his grandmother’s compassionate skepticism was not lessened. On the contrary, she asked him quietly: “You’re going to build Ornaby Addition at the same time you expect to be living in New York with this photograph girl for a wife? How do you think you’ll manage it, Dan?”
@@ -1636,13 +1665,14 @@ But his grandmother’s compassionate skepticism was not lessened. On the contra
 “Do I?” he exclaimed, and added radiantly: “ ‘A help?’ Why, grandma, she—she’ll be a great deal more than a help; she’ll be an inspiration! That’s exactly what she’ll be, grandma.”
 
 ===Chinese===
-可他奶奶的怜悯加怀疑，丝毫未减。恰恰相反，她平静地问他：“你打算一边建奥纳比新区，一边住在纽约、娶这位照片里的姑娘做太太？丹，你想过这日子你怎么撑吗？”
+
+可他外婆的怜悯加怀疑，丝毫未减。恰恰相反，她平静地问他：“你打算一边建奥纳比新区，一边住在纽约、娶这位照片里的姑娘做太太？丹，你想过这日子你怎么撑吗？”
 
 “哦，她会来的。”他说。“我知道她会的，只要我让她明白，我这个主意会给我们带来多大的机会。我想起码能劝她来试一试；只要她肯试，事情准顺顺当当。”
 
 “你推着独轮车，在奥纳比的农场上干活的时候，你觉得她会大力帮你，是不是？”
 
-“岂止帮忙！”他喊道，又神采飞扬地补上一句：“‘帮忙’？哎，奶奶，她——她岂止是帮忙，她会是一股灵感！她恰恰就会是这样，奶奶。”
+“岂止帮忙！”他喊道，又神采飞扬地补上一句：“‘帮忙’？哎，外婆，她——她岂止是帮忙，她会是一股灵感！她恰恰就会是这样，外婆。”
 
 ===Original===
 Old Mrs. Savage looked at him fixedly, sighed, and spoke as in a reverie. “Ah, me! How many, many young men I’ve seen believing such things in my long time here! How many, many I’ve seen that were going to do big things, and how many that thought some no-account girl was going to be their inspiration!”
@@ -1654,13 +1684,14 @@ Old Mrs. Savage looked at him fixedly, sighed, and spoke as in a reverie. “Ah,
 “But it *isn’t* the truth,” Dan protested, and in a plaintive agitation he moved toward the door. “I showed you a photograph of the sweetest, noblest, most beautiful woman that’s ever come into my life, and you speak of her as—as—well, as you just did speak of her, grandma! I wouldn’t hurt your feelings for the world, but I—well, you aren’t fair. I don’t want to say any more than that, so I expect I better go.”
 
 ===Chinese===
-老萨维奇太太定定地望着他，叹了口气，说话像在梦呓。“唉，我的老天！我在这世上活了这么久，见过多少多少小伙子信这种话！见过多少多少要干大事业的人，又有多少多少，以为某个不中用的姑娘会做他们的灵感！”
 
-“奶奶！”他气冲冲地喊，从椅子上站了起来。“您没有权利这样说她。”
+萨维奇老太太定定地望着他，叹了口气，说话像在梦呓。“唉，我的老天！我在这世上活了这么久，见过多少多少小伙子信这种话！见过多少多少要干大事业的人，又有多少多少，以为某个不中用的姑娘会做他们的灵感！”
+
+“外婆！”他气冲冲地喊，从椅子上站了起来。“您没有权利这样说她。”
 
 “没有权利？”她平静地说。“是，我看是没有。不知道我这辈子有几百回，被人告诫说我没有权利讲实话。想必是这样的。”
 
-“可那**不是**实话。”丹抗议道，带着一肚子委屈的激动，朝门口挪过去。“我给您看的是我平生遇见的最甜、最高贵、最美的女人的照片，您却把她当成——当成——哼，就当成您方才口里说的那种东西，奶奶！我怎么也不会伤您的心，可是我——唉，您不公平。我不再多说了，我看我还是走吧。”
+“可那**不是**实话。”丹抗议道，带着一肚子委屈的激动，朝门口挪过去。“我给您看的是我平生遇见的最甜、最高贵、最美的女人的照片，您却把她当成——当成——哼，就当成您方才口里说的那种东西，外婆！我怎么也不会伤您的心，可是我——唉，您不公平。我不再多说了，我看我还是走吧。”
 
 ===Original===
 “Wait!” she said sharply; and he halted in the doorway. “You wait a minute, young man. I’m going to say my last say to you, and you better listen!”
@@ -1672,13 +1703,14 @@ Old Mrs. Savage looked at him fixedly, sighed, and spoke as in a reverie. “Ah,
 “But you look so well, grandma; you oughtn’t to talk like that.”
 
 ===Chinese===
+
 “站住！”她厉声说；他在门口停住了。“你等一等，年轻人。我要跟你说最后一番话了，你最好给我听着！”
 
-“是，您要我说，我当然听，奶奶。”他应着，走回屋里，站到她面前。“只是我希望您别再说她的坏话；而且我看，您不该把这才叫作您对我的‘最后一番话’。我知道您不会不跟我说话的。”
+“是，您要我说，我当然听，外婆。”他应着，走回屋里，站到她面前。“只是我希望您别再说她的坏话；而且我看，您不该把这才叫作您对我的‘最后一番话’。我知道您不会不跟我说话的。”
 
 “不会吗？”她问；他忽然觉出她目光里有一种说不出的凄凉，她的头也一直在轻轻地颤。“不会吗？丹，用不了多久，我就要同谁都不再说话了。”
 
-“可您气色这么好，奶奶；您不该这么说话。”
+“可您气色这么好，外婆；您不该这么说话。”
 
 ===Original===
 “Never mind. My talking is about over, but I’m going to tell you something you may remember when I can’t talk any more at all. Your father and mother won’t even try to have any influence with you; they haven’t raised their children the way I did mine. Your father and mother have always been too easygoing with you to really help you by disciplining you when you wanted to do anything wrong, and they’ll both act the gentle fool with you now, just as they always have about everything. They won’t stop you from going ahead with this photograph girl.”
@@ -1690,13 +1722,14 @@ Old Mrs. Savage looked at him fixedly, sighed, and spoke as in a reverie. “Ah,
 “But, grandma—”
 
 ===Chinese===
+
 “不提这个。我的话反正快说完了，可我要嘱咐你一句，等我一句话也说不动的时候，你许还记得。你父亲母亲连管束你的心思都不会费；他们养儿女，从来不是我养我自己儿女的那个养法。你父亲母亲对你一向太随和，你想做错事的时候，他们从不用管束真正帮过你；如今他们两个，也只会对你做温良的好好先生，跟他们往常对什么事一个样。你同这位照片里的姑娘往前走，他们是不会拦你的。”
 
-“不会拦的，”丹温和地说；“什么也拦不住我，奶奶。我告诉过您，她是最出色的、最美的——”
+“不会拦的，”丹温和地说；“什么也拦不住我，外婆。我告诉过您，她是最出色的、最美的——”
 
 “住口！”老太太喝道。“你想想，一个人活到九十二岁，这种千篇一律的酸话听了有多少？你想一想，这种烂调子，叫我硬着头皮听过多少遍？我的老天！”
 
-“可是，奶奶——”
+“可是，外婆——”
 
 ===Original===
 “You listen to *me*!” she said with sudden ferocity. “You don’t know anything about the girl, and you don’t know anything about yourself. At your age you don’t know anything about anything. You don’t even know you don’t know. And another thing you don’t know is, how much you’ve told me about this girl and her family without knowing it.”
@@ -1708,9 +1741,10 @@ Old Mrs. Savage looked at him fixedly, sighed, and spoke as in a reverie. “Ah,
 “Why, aren’t they givin’ me their—their dearest treasure? Doesn’t that show how they—”
 
 ===Chinese===
+
 “你听**我**说！”她突然凶起来。“这个姑娘的事，你一无所知；你自己的事，你也一无所知。在你这个岁数，你对什么都一无所知，你连自己一无所知都不知道。还有一件你不知道的事：关于这姑娘和她家里，你在不知不觉里，已经把多少底细漏给我了。”
 
-“奶奶，我对您说了，他们都是体面人，而且——”
+“外婆，我对您说了，他们都是体面人，而且——”
 
 “体面人！”她苦涩地说。“哦，是啊！那他们是怎么待你的？”
 
@@ -1724,11 +1758,12 @@ Old Mrs. Savage looked at him fixedly, sighed, and spoke as in a reverie. “Ah,
 “You listen! You’re a splendid young man, Dan Oliphant. You’re good-looking; you’re honourable as the daylight; you’re kindhearted, and you’d be just as polite to a nigger or a dog as you would to the President; and anybody can tell all that about you by just looking at you once. But this good-for-nothing girl and her good-for-nothing family have made you feel you weren’t anybody at all, and ought to feel flattered to scrub their doormat! Don’t tell me! They have! And because you let yourself get as soft as a ninny over a silly little pretty face, you truckle to ’em.”
 
 ===Chinese===
+
 “是啊，这不就说明了？”她打断他。“说明在**他们**眼里，她这块宝贝值多少钱！”
 
-“奶奶——”
+“外婆——”
 
-“你听着！丹·奥利芬特，你是个出色的年轻人。你相貌堂堂；你光明磊落得像大白天；你心眼儿好，就是对一个黑鬼或者一条狗，你也会像对总统一样客气；这一切，谁看你一眼都能看出来。可这个一无是处的姑娘和她那一家一无是处的人，弄得你觉得自己什么都不是，给你他家擦一擦门前的垫子，你还当是抬举了你！不用你说！他们就是把你作践了！就因为对一张傻里傻气的小俏脸，你由着自己软成一摊烂泥，你就对他们低三下四。”
+“你听着！丹·奥利芬特，你是个出色的年轻人。你相貌堂堂；你光明磊落得像大白天；你心眼儿好，就是对一个黑鬼或者一条狗，你也会像对总统一样客气；这一切，谁看你一眼都能看出来。可这个一无是处的姑娘和她那一家一无是处的人，弄得你觉得自己什么都不是，给他们家擦一擦门前的垫子，你还当是抬举了你！不用你说！他们就是把你作践了！就因为对一张傻里傻气的小俏脸，你由着自己软成一摊烂泥，你就对他们低三下四。”
 
 ===Original===
 “Grandma!” He laughed despairingly. “I haven’t been truckling to anybody.”
@@ -1740,11 +1775,12 @@ Old Mrs. Savage looked at him fixedly, sighed, and spoke as in a reverie. “Ah,
 “Get rid of her!” she cried. And as the distressed young man went out into the hall she leaned forward in her chair, shaking at him a piteously bent and emaciated forefinger. “You get rid of her, if you don’t want to die in the gutter! Get rid of her!”
 
 ===Chinese===
-“奶奶！”他苦笑起来。“我可没对谁低三下四过。”
+
+“外婆！”他苦笑起来。“我可没对谁低三下四过。”
 
 “你就是低三下四了，她还会叫你低三下四一辈子！”老太太气冲冲地说。“**我**知道那张脸是什么意思。一样的脸我见过一千张！她会使唤你，叫你低声下气，就为让她**使唤**！你要是依了她，住到她那座城里去，她会看不起你。你要是叫她来住到你这座城里，她会恨你。可不管怎样，她总会叫你低三下四。你唯一的活路，就是甩掉她。”
 
-“奶奶，”他绝望地说；“对不起，您这样讲那个最甜、最十全十美、最可爱的人，我听不下去——”
+“外婆，”他绝望地说；“对不起，您这样讲那个最甜、最十全十美、最可爱的人，我听不下去——”
 
 “甩掉她！”她喊道。伤心的年轻人走进门厅的时候，她从椅子里探出身来，朝他摇着一根枯瘦弯曲、可怜巴巴的食指。“你不想死在阴沟里，就甩掉她！甩掉她！”
 
@@ -2243,7 +2279,8 @@ Dan was touched. His father spoke with feeling, and the young man could not trus
 “I hope so, my boy,” Mr. Oliphant returned; and although there was moisture in his own eyes, he had difficulty in restraining, until the front door closed, a tendency to laughter.
 
 ===Chinese===
-“但愿如此，我的孩子，”奥利芬特先生应道；尽管他自己眼里也汪着湿意，从前门关上以前，他却一直好容易才按住了一阵想笑的冲动。
+
+“但愿如此，我的孩子，”奥利芬特先生应道；尽管他自己眼里也汪着湿意，直到前门关上以前，他却一直好容易才按住了一阵想笑的冲动。
 
 ## VI / 六
 
@@ -2279,7 +2316,7 @@ In obedience to a casual wave of Martha’s hand, as she disappeared through a d
 
 ===Chinese===
 
-“要命！”玛莎说。“太深奥了我可不懂，哈兰（Harlan）！咱们还是接着谈可怜的老丹（Dan），谈我听得懂的事吧。进屋来吧，我请你喝茶；本城的男公民当中，你是我认识的唯一爱喝茶的。我该提醒你一声，打那回看完日场（matinée）、你进来陪我喝茶的那天起，爸爸就觉得你这人有点儿古怪。光是看日场，他就觉得够糟的了——爸爸说，老先生让人瞧见看日场，像是破了产、破罐破摔；年轻小伙子让人瞧见看日场，那准是丢了差事，又懒得找新的——而一个男人不光去看日场，过后还喝起茶来，唉，爸爸简直想不透，姓奥利芬特（Oliphant）的人竟会干出这种事！”
+“要命！”玛莎说。“太深奥了我可不懂，哈兰（Harlan）！咱们还是接着谈可怜的老丹（Dan），谈我听得懂的事吧。进屋来吧，我请你喝茶；本城的男公民当中，你是我认识的唯一爱喝茶的。我该提醒你一声，打那回看完日场（matinée）、你进来陪我喝茶的那天起，爸爸就觉得你这人有点儿古怪。光是看日场，他就觉得够糟的了——爸爸说，老先生让人瞧见看日场，像是破了产、破罐破摔；年轻小伙子让人瞧见看日场，那准是丢了差事，又懒得找新的——而一个男人不光去看日场，过后还喝起茶来，唉，爸爸简直想不透，姓奥利芬特（Oliphant）的人竟会干出这种事！他简直想象不出一个大男人除了用来驱寒，怎么会肯喝茶。”
 
 “哦，我明白！”哈兰说。“我明白，对一个离开拓荒的祖宗才三代的人家来说，干这种事真是罪过不小。”
 
@@ -2659,7 +2696,7 @@ She knew, moreover, that Harlan had not far overshot the mark when he intimated 
 
 “问你爸爸去，”哈兰就这么答了，说得平平静静，却带着几分火气；玛莎尖声尖气地说她当然要去问；可这只是嘴上的回敬，她并没有当真的意思，因为她清楚得很，她爸爸会说什么。近来每天晚上，那套话他都翻来覆去地说；她同他之间关于丹·奥利芬特和奥纳比新区的讨论，已经闹到了那种有气无力的尖酸地步——参战的人只要还剩一丝明智，便会退回到一种绝望的沉默里去：那是对对方的神志感到绝望的沉默。玛莎可无意为了听他把自己的话再重复一遍，就把父亲从她这份沉默的重压下释放出来。
 
-况且她也明白，哈兰暗示丹已成了全城的笑柄，并没有大失分寸；说他‘对银行家和生意人发表演说，尤其是对你的父亲’，也算不得怎么过火的夸张。奥纳比新区的热心家在他那个伟大的题目上，确乎添了几分演说家的架势；那些听他演说的银行家和生意人，不但同他们的秘书、职员和速记员一道，把这份笑料传得四处都是，还常常当面笑他、拿他打趣，在他预言将临的辉煌时把他拦腰打断。
+况且她也明白，哈兰暗示丹已成了全城的笑柄，并没有大失分寸；说他“对银行家和生意人发表演说，尤其是对你的父亲”，也算不得怎么过火的夸张。奥纳比新区的热心家在他那个伟大的题目上，确乎添了几分演说家的架势；那些听他演说的银行家和生意人，不但同他们的秘书、职员和速记员一道，把这份笑料传得四处都是，还常常当面笑他、拿他打趣，在他预言将临的辉煌时把他拦腰打断。
 
 “你们瞧着吧！”他会这样回答，自己也笑，只是笑得相当凄然。“你们尽可以坐在那儿把我取笑个够，可是总有一天，你们要巴不得当初插进一手，把这城弄成它*终归*要弄成的那个样子！你们能到手的不光是钱，还有那份得意，还有往后讲给孙子孙女听的谈资。哎呀，诸位先生，十年以后——”于是他便接着给他们描画他的空中楼阁，他们呢，或则吃吃地笑，有时竟闹哄哄地笑成一团。
 
@@ -2699,7 +2736,7 @@ He was a formidable old figure as he sat in his mahogany swivel-chair, which eve
 
 “啥叫‘将来的事实’？将来压根儿没有事实。还没发生的事，你上哪儿弄事实去？事实么，就是要么已经发生了、要么*正在*这会儿发生的东西。”
 
-“不，先生！”丹叫道。“现在不过是几秒的零头，兴许连零头都算不上；过去压根儿算不得时间——它没了；凡是顶得了用的东西，全在将来。将来才是唯一值得人动脑子的。所以我才要您想想您那些电车线路的将来，谢尔比先生。”
+“不，先生！”丹叫道。“现在不过是一秒的零头，兴许连零头都算不上；过去压根儿算不得时间——它没了；凡是顶得了用的东西，全在将来。将来才是唯一值得人动脑子的。所以我才要您想想您那些电车线路的将来，谢尔比先生。”
 
 “哦，你倒是替我想着呢，啊？”老先生冷嘲道。“你当*我*没在想它，所以你第四回绕到这儿来，提我的醒儿？”
 
@@ -2815,7 +2852,7 @@ Dan’s colour heightened, but he laughed and said: “Well, I expect I can stan
 
 ===Chinese===
 
-“可那些他们*会*有的，谢尔比先生。只等人多到叫自来水公司和煤气公司觉得铺管子出去有得赚，他们立刻就有；而只要你肯往外头铺哪怕一条轨道，人*就*够多的了，就能——”
+“可那些他们*会*有的，谢尔比先生。只等人多到叫自来水公司和煤气公司觉得铺管子出去有得赚，他们立刻就有；而只要您肯往外头铺哪怕一条轨道，人*就*够多的了，就能——”
 
 “铺到兰斯·奥纳比的蛤蟆塘去！”老人怒冲冲地打断。“你当我要是把十万美元像掸土似的扔出去，那老猪塘就能进了千年盛世，是不是，年轻人？瞧瞧你背后那扇窗。你看见的顶大的东西是什么？”
 
@@ -3147,13 +3184,14 @@ But Lena did not respond right away. Instead, she allowed a fortnight to elapse,
 “No, you don’t,” he said. “You keep yourself woozy with it. You go on music debauches, Lena. You don’t take it as an art; you take it as an excitement. You keep your emotions frothing with it, and that’s why you can’t get along without it. If you hadn’t been in the habit of getting yourself woozy with music, that Venable affair would never have happened.”
 
 ===Chinese===
+
 “什么！”
 
 “兴许就是，”他一口咬定。“你给自己营造的那个纽约，脚步够轻快的，莉娜。在雪莉饭店（Sherry’s）吃茶，落到你嘴里的可远不止是茶，亲爱的。前几天有位先生对我说，他从来没见过一个人，下午灌得下你那么些本笃会利口酒（Benedictine）还能囫囵着活。除此以外，你的音乐也太多了。”
 
 “你疯了！”莉娜嚷道。“我*就靠*音乐活着！”
 
-“不，你不是，”他说。“你是拿它把自己灌得晕晕乎乎。你是到音乐里去放纵的，莉娜。你不把音乐当艺术；你把它当刺激。你靠它叫自己的感情一个劲儿地起沫，所以离了它就过不下去。你若不是惯于拿音乐把自己灌晕，维纳布尔（Venable）那桩事根本就出不了门。”
+“不，你不是，”他说。“你是拿它把自己灌得晕晕乎乎。你是到音乐里去放纵的，莉娜。你不把音乐当艺术；你把它当刺激。你靠它叫自己的感情一个劲儿地起沫，所以离了它就过不下去。你若不是惯于拿音乐把自己灌晕，维纳布尔（Venable）那桩事根本就不会发生。”
 
 ===Original===
 “George!” she said sharply, and her eyes, already angry, grew more brilliant with increased emotion. “Shame on you!”
@@ -3318,9 +3356,10 @@ Not long ago there was found everywhere in the Midland country a kind of wood th
 “You needn’t push ’em on my account,” Mr. Shelby said, “*I*’m not in any hurry.”
 
 ===Chinese===
+
 不久以前，中西部一带还随处可以见到一种木头，那时候它顶有这地方的特色，如今却几乎绝迹了；这一绝迹，未必不流露着大自然连缀和弦的手法——因为这种木头，已经不像从前那样像中西部了。不过在奥纳比新区（Ornaby Addition）还在胚胎中挣扎的年月，山核桃木依旧漫山遍野地生长，而谢尔比先生（Mr. Shelby）——那木料里的一块坚韧而经年的老料——正端坐办公桌前，抵御着几年来最热的一个夏天。他给自己留了一点宽慰：一把棕榈叶扇；每天下午六点差一刻，他的敞篷马车来接他，他总要让那位年迈的黑人车夫先把车赶出去，沿着安伯森大道（Amberson Boulevard）的雪松木块路面一直走到尽头，然后才回家；可是就在夏季最酷的一轮热浪开头的这一天，他忍着没去兜这一趟风，虽然忍得颇为怄气。
 “今晚咱们得直接回家，吉姆（Jim），”他说，又添了一句，“遭瘟的！”
-“是，老爷，”车夫应道。“太太交代下了，要我尽快把你拉回家去。我跟她说您哪，最好别催得*太*急，要不然两匹好端端的快步马就得死在我手里了。这样的天，马跟人一样会热死，打晌午起一丝儿凉气也没有。照我看哪，这天不是慢慢消停下来——本该消停的——倒是越发热了！”他把一边胖胖的棕色腮帮微微一扯，发出一声算不上人声的音响；两匹马却听得真切，当成了起步的号令。等它们听话地小跑起来，他咯咯直乐；他嘴上抱怨天热，心里其实喜欢；再说他的行头也对付得了这天气：一件没个样子的亚麻布衣裳，一顶草帽，一双便鞋。“听说今儿个有五六个白人当街一倒就断了气，倒在便道正中间，”他说。“照这么下去，天亮之前还得再添几个。你瞧这两匹马，已经汗出如浆、浑身起沫儿了，我还没让它们小跑足一个街口呢！”
+“是，老爷，”车夫应道。“小姐交代下了，要我尽快把您拉回家去。我跟她说您哪，最好别催得*太*急，要不然两匹好端端的快步马就得死在我手里了。这样的天，马跟人一样会热死，打晌午起一丝儿凉气也没有。照我看哪，这天不是慢慢消停下来——本该消停的——倒是越发热了！”他把一边胖胖的棕色腮帮微微一扯，发出一声算不上人声的音响；两匹马却听得真切，当成了起步的号令。等它们听话地小跑起来，他咯咯直乐；他嘴上抱怨天热，心里其实喜欢；再说他的行头也对付得了这天气：一件没个样子的亚麻布衣裳，一顶草帽，一双便鞋。“听说今儿个有五六个白人当街一倒就断了气，倒在便道正中间，”他说。“照这么下去，天亮之前还得再添几个。你瞧这两匹马，已经汗出如浆、浑身起沫儿了，我还没让它们小跑足一个街口呢！”
 “不用为了我赶它们，”谢尔比先生说，“我*可*一点儿也不急。”
 
 ===Original===
@@ -3330,7 +3369,8 @@ The long avenue might well have been mistaken for a colony of invalids and listl
 “Seem like ev’thing wilted down flat,” Mr. Shelby’s fat coachman remarked as they turned into the driveway at home. “Me, I reckon if you’s to take little slim string o’ cobweb up on the roof an’ push ’er off, she’d fall ri’ down on the groun’ same as a flatiron. Look fountain, Mist’ Shelby!” He laughed happily, and waved his whip toward the bronze swan. “That duck, let alone he ain’t got stren’f ’nough to spout, he ain’t but jes’ hodly able to goggle his th’oat little bit.”
 
 ===Chinese===
-“是不急，老爷，”黑人车夫应道，心里不知转着什么得意的念头，笑眯眯的。“我看您也是不急！可太太说了，热也好，不热也好，得想法子尽早把您送到家。”说罢放声大笑起来。
+
+“是不急，老爷，”黑人车夫应道，心里不知转着什么得意的念头，笑眯眯的。“我看您也是不急！可小姐说了，热也好，不热也好，得想法子尽早把您送到家。”说罢放声大笑起来。
 “遭瘟的！”谢尔比先生又说了一遍；车夫觉得好笑的事，只叫主人愈发怄气。毫无疑问，这位老先生恼得不轻，尽管论模样，从头到尾把国民大道（National Avenue）走上一遭，顶凉快的人物也得数他——马车此刻正拐进这条大道。
 这条长街，说它是一处病人和恹恹无力的康复者的聚居地，也没人会疑心认错了。浑身汗湿、有气无力的市民们把外衣搭在裸着的胳膊上，从市中心吃力地往家挪，一路擦着火烧火燎的额头和脖颈；另一些脱了外衣的市民已经到家，在自家游廊或草坪的藤摇椅里瘫成一摊，一边融化一边擦汗；旁边是他们的太太和女儿，穿着最单薄的白衣裳，愁眉苦脸地摇着扇子。东一处西一处，总有一位发福的一家之主站在自家前篱笆旁边，拿浇园的水管往草坪上放出一股细弱温吞的水流，或是洒一洒街面；孩子们热得连缠人都没了力气，蔫蔫地求着替他干这差事。满街浓密的树叶把街道封成一条绿色的隧道，叶片蔫蔫地垂着，在太阳底下泛着金色；那太阳临近落山，却半点没有收敛的意思。空气沉沉地压在人们身上，压得人迈不开步，可要喘气吧，又仿佛根本没有空气；空气纹丝不动，卖爆米花的或是卖冰糕（hokey-pokey）的小贩走过之后撒下的透明纸片，躺在街心和便道上，像一块块铅似的，纹丝不动。
 “瞧着什么玩意儿都蔫塌塌地趴下了，”马车拐进自家的庭前车道时，谢尔比先生的胖车夫说道。“要我说，这会儿你要是拿了根细细的蛛丝站上房顶撒手扔下去，它也会跟熨斗似的直挺挺砸在地上。您瞧那喷泉，谢尔比先生！”他快快活活地笑了，拿鞭子朝那只青铜天鹅一挥。“那只鸭子，喷水就不提了，劲儿是没有的，眼下连喉咙里咕哝那么一小股，也是好不容易才挤出来的。”
@@ -3480,10 +3520,11 @@ But here Martha’s protest was so vehement as to check him. “Everybody *will*
 She caught her breath, staring wide-eyed; and, turning to see what had so decisively fixed her attention, he realized that the clamorous place had become almost silent. Old Mrs. Savage, leaning upon her grandson Harlan’s arm, had entered the room and was on her way to the bride.
 
 ===Chinese===
+
 “嘘！”玛莎厉声喝住他。“叫人听见！”
 “我自己都听不见自己嚷的什么！”他回嘴。“我这辈子没见过这么叽里咕噜的吵嚷场子。我跟你说，她就是搽了漆！她婆婆该把她领到脸盆架跟前，给她好好洗一洗，洗成一个体面女人。奥利芬特家也该明白，容她这样满脸涂漆地满街走，人家会把她当成什么人。她要是*我*的儿媳妇——”
 可玛莎这一回抗议得如此激烈，竟把他截住了。“人家*一定*听得见！住嘴！你往那儿瞧！”
-她倒抽一口气，眼睛瞪得溜圆；他扭头去看是什么东西这样牢牢定住了她的目光，这才发觉，满屋喧嚣已经静了下来。萨维奇老太太（Mrs. Savage）挽着孙子哈兰（Harlan）的胳膊进了客厅，正朝新娘子走去。
+她倒抽一口气，眼睛瞪得溜圆；他扭头去看是什么东西这样牢牢定住了她的目光，这才发觉，满屋喧嚣已经静了下来。萨维奇老太太（Mrs. Savage）挽着外孙哈兰（Harlan）的胳膊进了客厅，正朝新娘子走去。
 
 ===Original===
 The guests made a passage for her, crowding back upon themselves until there was an aisle through which she and Harlan slowly passed. She was in fine gray silk and lace; and her hair, covered only in part by the lace cap, was still browner than it was white. But she could no longer hold herself upright as of yore; a cruel stoop had got into the indomitable back at last, and she was visibly tremulous all over. The emaciation, too, of such great age had come upon her; the last few months had begun the final shrivelling of everything except the self, but in her eyes that ageless self almost flamed;—it had a kind of majesty, for its will alone and no other force could have made the spent body walk. Thus, among these people who had known her all their lives, there was an awe of her, so that they had hushed themselves, silently making room for her to pass; and she was so frail, so nearly gone from life, that to many of them it seemed almost as if a woman already dead walked among them. They perceived that she could never again do what she was doing today, nor could any fail to comprehend in her look her own gaunt recognition that this was the last time she would thus be seen.
@@ -3851,7 +3892,7 @@ At that, Lena struck the pillow again, and then again and again; she beat it wit
 
 “莉娜！楼下的怕是要听见了。”
 
-“*我*管它呢！”她嚷得那么响，楼下班驳暮色里正往大门去的玛莎·谢尔比（Martha Shelby）都停住脚，回过半个身子来；隔着敞开的窗，丹看见了她。“*我*管它呢！”莉娜尖叫道。“我*管*它呢！”
+“*我*管它呢！”她嚷得那么响，楼下斑驳暮色里正往大门去的玛莎·谢尔比（Martha Shelby）都停住脚，回过半个身子来；隔着敞开的窗，丹看见了她。“*我*管它呢！”莉娜尖叫道。“我*管*它呢！”
 
 “唉，天哪！”他哼了一声；玛莎虽然赶紧走了，他却确信她已经听见。
 
@@ -3899,7 +3940,7 @@ But here she startled him; she snatched her hand away and burst into a convulsiv
 
 ===Chinese===
 
-“可是我*办不到*呀，亲爱的，”他解释道。“是这样的，我倒不觉得那真算个诺言，何况眼下根本谈不上了。你想，我们所有的家当全都压在奥纳比新区里，所以——”
+“可是我*办不到*呀，亲爱的，”他解释道。“是这样的，我当时并没意识到那真算个诺言，何况眼下根本谈不上了。你想，我们所有的家当全都压在奥纳比新区里，所以——”
 
 “那就把它卖掉。”
 
@@ -4439,11 +4480,12 @@ The first half of this prediction was amply fulfilled; Lena was indeed warm soon
 > His father and mother aren’t bad, I must say. They’re quite like him, good-looking and full of kindness; his mother is really sweet and I like them both, though I’ll *never* get used to hearing people talk with this terrible Western accent. To a sensitive ear, it’s actual pain. The brother looks rather like Dan, too; but he’s pompous in a dry way and affected. Reads heavy things and seems to me a cold-hearted sort of prig, though he’s always polite. The father and mother read, too. Their idea is Carlyle and Emerson and Thoreau—*you* know the type of mind—and Harlan (the brother) talks about that Englishman, Shaw, who writes the queer plays. They say they have two theatres open in winter, but of course there’s no music here except something they brag about called the “April Festival,” when there’s a week of imported orchestra and some singing. Pleasant for *me*!—one week in the year!—though I suppose *you’ll* think it’s all I should have.
 
 ===Chinese===
+
 > 你从前说过，你想来这里住。你来以前，把《马丁·朱述尔维特》（Martin Chuzzlewit）再读一遍吧。“*伊甸园*！”大名鼎鼎的奥纳比新区就是那副模样！它不算沼泽地，可我看出的分别也就只有这一条。我们在酷热和呛人的尘土里驱车走了好几英里，到了地方却没有东西可看！就是绝对什么都没有！有人东一块西一块地刨了些土，砍掉了很多树；我们待在那儿的时候起来一场旋风加倾盆暴雨，过后他指着从土里戳出来的一根木桩，得意得无以复加，因为桩子上漆着“第四十七街”（“47th St.”）字样！那正是我们开车出林子的时候。他还想在那个凄凉地方满处转悠，看别的木桩和树墩子，可我再受不住了。
 
 > 我们遇上了我生平在外头经历过的最可怕的暴风雨，冰雹砸得那么凶：先前那要命的热已经害我卧床病了一星期，这时又冷得我差点死掉；旋风一过却又热起来——那热不像平常的热；它热得又黏又沉，我没法形容，温度计准是连夜里都停在一百多度（华氏）以上——我们一到家我就只得躺上床，从那时起一直躺到现在——所以才有这枝铅笔——我刚刚逃过一场肺炎的劫！还有，旋风刮着的时候，我正叫闪电——它向来叫我神经上受罪——折磨得真病着，他却开始对我讲，他从前的一个恋人当年在湖上遇暴风雨时表现得多么美妙！这就是他叫我别在乎的高招。当然，他不过想让我开心——可是*真是*的！
 
-> 说句公道话，他的父母人并不坏。他们俩都很像他，模样好看，满怀善意；他母亲确实可亲，两个我都喜欢，只是人们讲话带的这种可怕的西部口音，我*永远*习惯不了。对一只灵敏的耳朵，那是真真切切的疼痛。那位哥哥相貌也颇像丹；可他摆起架子来干巴巴的，还矫揉造作。净读些厚重的大部头，照我看是个心冷、自命不凡的假道学，尽管他倒是一贯彬彬有礼。父母也读书。他们心仪的是卡莱尔（Carlyle）、爱默生（Emerson）和梭罗（Thoreau）——*你*知道那路头脑——哈兰（就是那位哥哥）还谈起那个写怪戏的英国人萧伯纳（Shaw）。他们说这里冬天有两家剧院开演；至于音乐，当然没有，只有一样他们吹嘘的名叫“四月音乐节”（April Festival）的东西，届时有一个星期从外面请来的管弦乐团，再加些演唱。对*我*真是享受！——一年一个星期！——不过我猜，*你*多半会说这也尽够我的了。
+> 说句公道话，他的父母人并不坏。他们俩都很像他，模样好看，满怀善意；他母亲确实可亲，两个我都喜欢，只是人们讲话带的这种可怕的西部口音，我*永远*习惯不了。对一只灵敏的耳朵，那是真真切切的疼痛。那位弟弟相貌也颇像丹；可他摆起架子来干巴巴的，还矫揉造作。净读些厚重的大部头，照我看是个心冷、自命不凡的假道学，尽管他倒是一贯彬彬有礼。父母也读书。他们心仪的是卡莱尔（Carlyle）、爱默生（Emerson）和梭罗（Thoreau）——*你*知道那路头脑——哈兰（就是那位弟弟）还谈起那个写怪戏的英国人萧伯纳（Shaw）。他们说这里冬天有两家剧院开演；至于音乐，当然没有，只有一样他们吹嘘的名叫“四月音乐节”（April Festival）的东西，届时有一个星期从外面请来的管弦乐团，再加些演唱。对*我*真是享受！——一年一个星期！——不过我猜，*你*多半会说这也尽够我的了。
 
 ===Original===
 > They meant to be kind, but they gave me the most fearful “reception.” I never endured such a ghastly ordeal. The weather was over 100 in the shade—and in crowded rooms, well, imagine it! The people were dressed well enough—some of them were rather queer, but so are some at home—but I wish you could have seen the vehicles they drive in and their coachmen! Slouchy darkies in old straw hats with long-tailed horses that get the reins under their tails—and fringed surreys and family carryalls, something like what you’d see out in the country towns in Connecticut. They have phaetons and runabouts and a few respectable traps, but I’ve seen just one good-looking victoria since I came here. They don’t *like* smartness really. I believe they think it’s effeminate!
@@ -4487,11 +4529,12 @@ Mrs. Savage’s window had been a portrait so long that even the school children
 “I suppose it seems funny to you,” she said. “You must wonder why an old woman with nothing to live for would still want to live. I suppose you think it’s because I just want to eat a little more and to lie here listening to that!” With a hand now become the very ghost of a hand, she gestured toward a window where the parted curtains revealed black panes slushed with noisy water by the strong west wind. “How you must wonder!”
 
 ===Chinese===
+
 在街对面那些邻居和来往行人的心目中，那扇宽宽的厚玻璃窗——老太太素来的习惯，是每天午后最后一个钟头坐在它后面——已经渐渐有了肖像上那层罩玻璃的意味。凡长街，乃至许多短街，都有这样的窗子；常常打那条道经过的人，往往会发觉那扇肖像之窗成了自己生活的一部分，哪怕何等轻微；但它很少成为经久的一部分，多半只作为一段飘忽的、令人怅惘的记忆留存。有一阵子，那张沉默的老脸天天嵌在窗框里；也可能是个苍白而惹人怜思的孩子，神情庄重地望着外头那个喧闹的世界。后来忽然有一天，窗子只是窗子，不再是肖像了；过路人每回打那儿经过，心头都要怔忡一霎，不多时，门上的一只花圈便会把他那点隐约不安的疑问解答掉；从此，那扇曾经是肖像的窗子，在他眼里便有些闹鬼的意味了。
 
 萨维奇老太太（Mrs. Savage）那扇窗子做了太久的肖像，连秋天下午打那条道回家的小学生们都察觉玻璃后头空落落的，都惦念画框里少了她；可是节令来了又去，她门上始终不见花圈。她活了那么多年，活得那样实实在在，纵然她愿意，她同人生的分离也断不会是突然的。她不愿意——一个落雨的夜里，她这样告诉哈兰（Harlan）；那晚他带来了她当上曾外祖母的消息，坐在她床边。
 
-“我猜这在您看来一定好笑，”她说。“你一定纳闷，一个活着没什么盼头的老太婆，怎么还想活着。我猜你当是因为我还想再多吃几口，还想躺在这儿听那个！”她抬起一只手——如今已是手的一个幽魂了——朝一扇窗子指了指；帘幔分开处，露出几块黑玻璃，强劲的西风卷着哗哗的雨水泼在上面。“你该多么纳闷啊！”
+“我猜这在你看来一定好笑，”她说。“你一定纳闷，一个活着没什么盼头的老太婆，怎么还想活着。我猜你当是因为我还想再多吃几口，还想躺在这儿听那个！”她抬起一只手——如今已是手的一个幽魂了——朝一扇窗子指了指；帘幔分开处，露出几块黑玻璃，强劲的西风卷着哗哗的雨水泼在上面。“你该多么纳闷啊！”
 
 ===Original===
 “Oh, no,” Harlan said, though she spoke the truth. “I don’t wonder at all, grandma.”
@@ -4545,7 +4588,8 @@ The implication of her tone was grim with conviction—clearly she spoke of a ba
 Harlan protested a little; coming to Lena’s defense at least in this detail. “But I understand that the particular foible of the McMillan family is the magnificence of their stock, as you call it, grandma. It seems they’re so proud of it they don’t think of much else.”
 
 ===Chinese===
-她语调里的意思斩钉截铁，透着凶险——分明是说一个绝成不了器的婴儿——哈兰却从自己觉察的一出小小戏剧里得了点趣味：他的外祖母，艰难地攀住生命这一头的最边上，却预言这个刚从另一头的边缘爬进人生来的新人只有黑漆漆的下场。“外婆，您对那宝宝这么灰心，我心里难受。我自己倒挺高兴当上了舅舅，到现在还没替他的前程发过愁。您不觉得他也有指望吗？”
+
+她语调里的意思斩钉截铁，透着凶险——分明是说一个绝成不了器的婴儿——哈兰却从自己觉察的一出小小戏剧里得了点趣味：他的外祖母，艰难地攀住生命这一头的最边上，却预言这个刚从另一头的边缘爬进人生来的新人只有黑漆漆的下场。“外婆，您对那宝宝这么灰心，我心里难受。我自己倒挺高兴当上了叔叔，到现在还没替他的前程发过愁。您不觉得他也有指望吗？”
 
 “有那样的一双父母，就没有指望，”老太太立刻答道。“丹（Dan）就不该同那个涂脂抹粉的小照片姑娘那样的门第搅在一起。”
 
@@ -4563,11 +4607,12 @@ Again Harlan protested on behalf of his sister-in-law. “Oh, I shouldn’t make
 “It’s so,” the old lady cried as fiercely as her enfeebled voice permitted. “It’s the truth, and you’ll live to see I’m right. I don’t want you to forget then that I told you so. You remember it, Harlan.”
 
 ===Chinese===
+
 “是啊；那向来是门第败光了的招牌。人们*拿*祖上干过的事*当*了不起的大本钱，那从来就说明，他们自己剩的劲头已经不够干成任何事了。我一眼瞧见她的照片，就知道她出身一门不上数的门第；等你母亲给她接风的那一回，全城的人一眼就看出了她是个什么货色。涂着脂粉！*这就*说明问题了！”
 
 哈兰又替他的嫂子抗辩了一句。“哦，这个不必看得太重吧，外婆。偶尔搽一点胭脂——”
 
-“‘偶尔搽一点胭脂！’老太太讥讽地学了一遍舌。‘她那是糊了满脸！不过这倒不打紧，因为女人只要沾了那玩意儿，就是个坏女人，存心要叫男人们知道她是坏女人。’”
+“‘偶尔搽一点胭脂！’”老太太讥讽地学了一遍舌。“她那是糊了满脸！不过这倒不打紧，因为女人只要沾了那玩意儿，就是个坏女人，存心要叫男人们知道她是坏女人。”
 
 “哦，不，不！”
 
@@ -4605,11 +4650,12 @@ The old lady looked at her grandson querulously. “Don’t be so superior, youn
 “You’re right about it this far,” Harlan said. “Dan already thinks the baby’s perfect.”
 
 ===Chinese===
+
 老太太愠怼地望着她的外孙。“别那么自视高人一等，年轻人。你的老毛病一向出在这儿——你以为普天之下只有你一个人十全十美。”他正要抗辩自白，她尖利地止住他，接着说：“不用说了！我现在说的是别的事情。丹的毛病是，他从来没有看清过任何事物的本相，往后也永远不会——活一辈子也不会！他小时候就是那样。我记得有一回，你为了他同一个犹太小男孩做的几副可怜的小托架伤了他的心。他觉得托架十全十美，觉得那个犹太小男孩也十全十美。你把两样都数落了一顿，他哭得直抽抽，只好回家上床去了。”
 
 “是的，”哈兰说着，淡淡一笑；“我记得。他一向是那样。”
 
-“是啊，往后也永远那样。所以他会觉得他这个孩子十全十美，孩子也就休想受到一点管教。我倒想再活二十年，就为看看如今生下来的这些孩子往后要闹出个怎样的烂摊子。他们的父母就没受过多少管教，*他们*更是*一点儿*也别想有，所以他们永远学不会敬重任何东西。只消一点点常识，打头就能看出这孩子将来是什么样。没有管教，不敬重任何东西，又推上那样一个从败光了的门第里出来的母亲，一个脑袋里装不出一句正经主意的父亲，你满可以就这样认定：这孩子到二十岁上准蹲进监狱！”哈兰笑了，老太太自己也发出一声微弱的笑，然而那笑不像是承认自己夸大了什么，倒透着冷冷的煞气。“你等着瞧吧！”
+“是啊，往后也永远那样。所以他会觉得他这个孩子十全十美，孩子也就休想受到一点管教。我倒想再活二十年，就为看看如今生下来的这些孩子往后要闹出个怎样的烂摊子。他们的父母就没受过多少管教，*他们*更是*一点儿*也别想有，所以他们永远学不会敬重任何东西。只消一点点常识，打头就能看出这孩子将来是什么样。没有管教，不敬重任何东西，又摊上那样一个从败光了的门第里出来的母亲，一个脑袋里装不出一句正经主意的父亲，你满可以就这样认定：这孩子到二十岁上准蹲进监狱！”哈兰笑了，老太太自己也发出一声微弱的笑，然而那笑不像是承认自己夸大了什么，倒透着冷冷的煞气。“你等着瞧吧！”
 
 “到这一步您说对了，”哈兰说。“丹已经觉得这宝宝十全十美了。”
 
@@ -4705,11 +4751,12 @@ Faced with this abrupt question, Harlan was somewhat disturbed. “Well, possibl
 “I thought not. And does she like any of you?”
 
 ===Chinese===
+
 “你母亲说，她一待就是好几天，成天关在自己房里。”
 
 “是啊，她有时候犯一阵子郁郁不乐——至少是闷声不响，”哈兰承认。“可她绝非常年到头都那样。她有时候还挺逗趣的，而且看样子她也想着待丹好些。”
 
-“哦，‘看样子想着’？萨维奇老太太学了一遍。*你*倒也‘看样子想着’替她撑腰！你喜欢她吗？”
+“哦，‘看样子想着’？”萨维奇老太太学了一遍。“*你*倒也‘看样子想着’替她撑腰！你喜欢她吗？”
 
 冷不丁被问到这一句，哈兰有些慌乱。“这个，多半谈不上，”他隔了一会儿老实答道。“不，我说不上喜欢她。”
 
@@ -4725,11 +4772,12 @@ Harlan looked a little startled as his grandmother sank back, panting with exhau
 “Of course! Martha could make something out of Dan, and she’s never looked at anybody but him, and she never will. You needn’t expect her to, either, young man.”
 
 ===Chinese===
+
 “这个，她分明挺喜欢母亲——也挺喜欢父亲。”
 
 “那样的*好人*，天下有谁不喜欢？”萨维奇老太太嚷道，激动得像要从床上撑起身来。“你以为这就*算她的长处*？这儿除他们俩而外，她见人恨人、见物恨物，还成天数落丹。这说明她当年认定他有钱，为着钱嫁了他，如今失望了。哼，单就*我*这份产业而论，她还够失望好长一阵子呢！到那时候，她兴许才有脑筋离开他，给他一个机会，去娶他打头本该娶的那个女人。”
 
-外祖母力竭喘息着靠回枕上，哈兰微微吃了一惊；她身内的那股魂灵气太高，火气仍然太旺，剩给它的那副残躯已经盛它不下了。她的自我确实不老，未曾改变，依旧同当年一样颐指气使，只是它借以传话的器具——她那软弱无力的身体——几乎朽坏得不堪使用了。一个古怪的比喻浮上孙子心头：在他看来，她像一个中气十足的人，隔着一台几乎作废的电话机喊话，那电话只能送出最细弱、勉强可闻的声音；他还有一个比方这更古怪的念头：等这台电话彻底坏了、哑了，她还照样隔着它喊吗？他确信，她总会在什么地方喊的。可他嘴里说出的却是相当伤感的一句：“玛莎？我想您指的是玛莎·谢尔比（Martha Shelby）吧？”
+外祖母力竭喘息着靠回枕上，哈兰微微吃了一惊；她身内的那股魂灵气太高，火气仍然太旺，剩给它的那副残躯已经盛它不下了。她的自我确实不老，未曾改变，依旧同当年一样颐指气使，只是它借以传话的器具——她那软弱无力的身体——几乎朽坏得不堪使用了。一个古怪的比喻浮上外孙心头：在他看来，她像一个中气十足的人，隔着一台几乎作废的电话机喊话，那电话只能送出最细弱、勉强可闻的声音；他还有一个比这更古怪的念头：等这台电话彻底坏了、哑了，她还照样隔着它喊吗？他确信，她总会在什么地方喊的。可他嘴里说出的却是相当伤感的一句：“玛莎？我想您指的是玛莎·谢尔比（Martha Shelby）吧？”
 
 “那还用说！玛莎能把丹调理成个人物，她的眼睛除了丹没瞧过别人，往后也不会。你也别指望她会，年轻人。”
 
@@ -4755,11 +4803,12 @@ Downstairs, the elderly negro who had served her so long waited to open the door
 “You ought to brung you’ papa’s an’ mamma’s carri’ge, Mist’ Hollun,” he said. “You goin’ git mighty wet, umbrella or no umbrella.”
 
 ===Chinese===
+
 尽管他俯下身去，她的声音仍几乎听不见，敌不过雨点恶狠狠捶打窗子的声响；床脚那张摆满滋补剂和药品的桌子上方，悬着孤零零一盏绿罩灯泡，在那点光里，她脸色的白同枕头的白几乎分辨不出。她实在近乎一个幽灵了；所以当他握住那只冷手道别时，他觉得，倘若四周真有幽灵出没——比如他的外公——她同他们往还，未必就比同活人往还更费事。与其说她属于这个她还恋恋想多留一时的世界，不如说她早已属于他们的世界。
 
 楼下，伺候了她多年的那位年迈黑人老仆，等着为告辞的客人开门。
 
-“您该坐您爸妈的马车来嘛，哈伦先生，”他说。“这么个下法，甭管带伞不带伞，您都要湿个透。”
+“您该坐您爸妈的马车来嘛，哈兰先生，”他说。“这么个下法，甭管带伞不带伞，您都要湿个透。”
 
 ===Original===
 “No doubt, Nimbus.”
@@ -4773,13 +4822,14 @@ Downstairs, the elderly negro who had served her so long waited to open the door
 “You think so?”
 
 ===Chinese===
+
 “那是一定的，尼姆巴斯（Nimbus）。”
 
 “是啊，老爷，”尼姆巴斯沉吟着说。“您这是要游泳去了。您猜您外婆今儿晚上觉着怎么样啦？”
 
 “我怕她不见得好些。我怕她在世的日子不多了。”
 
-“是吗，老爷？”干瘦的老人自己对自己咯咯笑了两声。“她这不是*已经*在这儿待了有一些天了嘛！她还得再待一小阵子呢，哈伦先生。”
+“是吗，老爷？”干瘦的老人自己对自己咯咯笑了两声。“她这不是*已经*在这儿待了有一些天了嘛！她还得再待一小阵子呢，哈兰先生。”
 
 “你这样想？”
 
@@ -4793,11 +4843,12 @@ Downstairs, the elderly negro who had served her so long waited to open the door
 “What?” Harlan asked, pausing to unfurl the umbrella he had left just outside. “What did you say, Nimbus?”
 
 ===Chinese===
+
 “是啊，老爷，”尼姆巴斯又咯咯笑起来。“什么事儿都是这么个理儿。有的人上您家做客，坐一小会儿，起身要走，抬腿就出了门。有的人呢，坐着坐着坐着，末了起身要走，人却不走，还是一个劲儿地说话、说话、说话。您外婆呀，她一向是后一种。走出那扇大门之前，她还得消磨她自个儿的工夫呢。”
 
 “但愿这样，”哈兰说；尼姆巴斯正替他解开那道老式的黄铜门链。“我真但愿这样。”
 
-“是啊，老爷；她有她自个儿的工夫，”黑人老仆一口咬定；随后开了门，闪在一边，深深躬下身去——这一躬分明叫他称心满意，比所费的力气值当得多。“我猜呐，她会厚待您的，哈伦先生。”
+“是啊，老爷；她有她自个儿的工夫，”黑人老仆一口咬定；随后开了门，闪在一边，深深躬下身去——这一躬分明叫他称心满意，比所费的力气值当得多。“我猜呐，她会厚待您的，哈兰先生。”
 
 “什么？”哈兰问，停下脚去撑他先前搁在门外的那把伞。“你说什么，尼姆巴斯？”
 
@@ -4809,7 +4860,8 @@ Harlan laughed, bade him good night, and strode forward into the gusty water tha
 Harlan had little expectation of any immediate benefit to himself, notwithstanding the lively hints of Nimbus; nor were his hopes greater than his expectations. He had no wish to supplant his brother.
 
 ===Chinese===
-“我是说：她那一大片家产，往后她打算怎么办呐？”尼姆巴斯解释道。“等她预备好了要出去，她走的那扇门是扇大门，可再大，也大不到能把那一大片家产全数背在身上带走——背不动，老爷！我猜呐，那一大片家产里头，有一好大的一片要归了您，哈伦先生。夜安，老爷。”
+
+“我是说：她那一大片家产，往后她打算怎么办呐？”尼姆巴斯解释道。“等她预备好了要出去，她走的那扇门是扇大门，可再大，也大不到能把那一大片家产全数背在身上带走——背不动，老爷！我猜呐，那一大片家产里头，有一好大的一片要归了您，哈兰先生。夜安，老爷。”
 
 哈兰笑了，向他道了夜安，迈开大步闯进那阵穿过黑暗横扫过来的急雨里。出了大门，转身朝家走的时候，他又笑了一回——那位老黑人的见识叫他觉着可乐，那见识所讲的世事本身却无可乐之处。哈兰知道，他从没赢得过外祖母的疼爱；她的心思一向在他哥哥身上，如今她躺在那张再也起不来的床上，想的还是丹。她那份新遗嘱条款如何、实际后果又如何且不管，她已把话说明白：那些条款至少是照着丹的最终好处设下的。
 
@@ -4831,7 +4883,7 @@ Not definitely, or in so many words, but nevertheless in fact, he believed himse
 
 他悻悻地想起一句古老的流俗之见：这类蛰痛，必定只源于不中听的真实。“他难受，因为那是真的”——人们有时这样说，仿佛单是侮辱便决计扎不疼人，仿佛一切无凭无据的指责，落在正直人身上只会不痛不痒。外祖母种种不利的影射之中，哈兰（Harlan）认作或许最贴近真实的那一条，恰恰伤他最浅。他并非全无自省的能力；他看得出，老太太说“别这么自视甚高，年轻人。这向来是你的毛病”的时候，至少是有几分根据的。哈兰愿意承认，自视甚高从来就是他的毛病。
 
-说得不确定，也不曾见诸言辞，然而事实上，他相信自己是高人一等的——甚至高过一切别的人。于是，他和兄弟还小的时候，父亲带他们去看福尔帕夫马戏团（Mr. Forepaugh’s circus），丹（Dan）对一位七英尺半高的巨人了然神往；哈兰却在这位巍巍人物面前冷冷的。真正的巨人从来矮不了九英尺，而这一个，他宣称，不过是“相当蹩脚的货色”。他在这件事上把高人一等的架子摆得十足，逼得丹只好诉诸人身。“哼，反正他也比*你*高，哈兰。”
+说得不确定，也不曾见诸言辞，然而事实上，他相信自己是高人一等的——甚至高过一切别的人。于是，他和兄弟还小的时候，父亲带他们去看福尔帕夫马戏团（Mr. Forepaugh’s circus），丹（Dan）对一位七英尺半高的巨人无比神往；哈兰却在这位巍巍人物面前冷冷的。真正的巨人从来矮不了九英尺，而这一个，他宣称，不过是“相当蹩脚的货色”。他在这件事上把高人一等的架子摆得十足，逼得丹只好诉诸人身。“哼，反正他也比*你*高，哈兰。”
 
 ===Original===
 
@@ -5071,7 +5123,8 @@ The heavy doors leading from the hall into the drawing-room sheltering Mr. Shelb
 Her serious but untroubled look was upon the tray; then she glanced up, saw Harlan, and in surprise uttered a vague sound of exclamation. He went quickly toward her, but before he reached her she nodded to the housemaid in dismissal. “You can go to bed now, Emma.”
 
 ===Chinese===
-开门的是个黑人女仆；听了他的问话，她睡眼惺忪地应道：“是的，太太，她还没睡呢。”哈兰一脚踏进谢尔比家那铺着大理石地面的“前厅”，心头关于玛莎家来客的那点小小疑团便告消散——其中毫无疑问有他哥哥一位。
+
+开门的是个黑人女仆；听了他的问话，她睡眼惺忪地应道：“是的，小姐，她还没睡呢。”哈兰一脚踏进谢尔比家那铺着大理石地面的“前厅”，心头关于玛莎家来客的那点小小疑团便告消散——其中毫无疑问有他哥哥一位。
 
 通往前厅与客厅之间的那几扇厚重的门紧闭着——那间客厅里陈放着谢尔比先生那幅柯罗；但丹的语声听得见，虽则一字一句分辨不出来，他却显然兴致极高，正就着什么题目高谈阔论，仿佛非得重重敲打、细细阐明不可。哈兰上前正要开门进去，却蓦地停住——这当儿，玛莎从前厅另一头露面了。她从宅子后部走来，手里托着一只椭圆的银盘，盘中精致的桌布瓷盏之间，一把尺寸格外宽大的银咖啡壶闪闪发亮。
 
@@ -5085,7 +5138,8 @@ Her serious but untroubled look was upon the tray; then she glanced up, saw Harl
 But Martha interrupted him at once. “You needn’t be,” she said. “There’s nothing the matter.”
 
 ===Chinese===
-“是，太太，谢谢您，”艾玛应道。“我早就想睡了，”她补上一句，人已经不见了。
+
+“是，小姐，谢谢您，”艾玛应道。“我早就想睡了，”她补上一句，人已经不见了。
 
 “我过这边来，是怕你——”哈兰开口道。
 
@@ -5309,9 +5363,10 @@ Dan had been so rapt in his moment of vision, his exultant glimpse of a transcen
 With that, shaking his head and laughing, he brought his cup and saucer to the tray upon the table beside Martha, and turned to her. “Good night, Martha. I guess I talk like a fool, but you know it doesn’t happen every day, my gettin’ to be a father! I want to bring him over to see you the first time they’ll let him outdoors. I want you to be his godmother, Martha. I want you to help bring him up.” She rose, and he took her hand as he said good night again; and then, going toward the door, he added cheerfully, with a complete unconsciousness that there might be thought something a little odd about such a speech: “What I hope most is, I hope he’ll grow up to be like *you*!”
 
 ===Chinese===
+
 他说得这样诚挚热烈，对自己这番话这样深信不疑，以致那当儿连他那位贪杯的堂弟也没有作声，只坐在那儿动情地沉默着，直勾勾地望着他。玛莎呢，眼睑边上忽然沁出一线泪光；哈兰却不像他们那样容易动情。“哎呀呀！”他干巴巴地说。“听了这一阵雄辩，你看我们是不是顶好动身回家了？至少省得再来个虎头蛇尾。”
 
-丹方才正出神在他那一阵灵光里——欢欣鼓舞地瞥见了一个留给他儿子作产业的超凡世界——哥哥这句干巴巴的话搅得他回不过神来；他就像乘热气球的人，猛不丁发觉大地正急急地朝自己迎上来。“什么？”他怔怔地说；随后，第二层的知觉把哈兰的意思给他理清了，他才笑起来。“嗐，是啊，我们自然该走了；不能叫玛莎熬夜，”他说。“哈兰，你总有本事弄得我显得可笑透顶。我看我大概也真是可笑！”
+丹方才正出神在他那一阵灵光里——欢欣鼓舞地瞥见了一个留给他儿子作产业的超凡世界——弟弟这句干巴巴的话搅得他回不过神来；他就像乘热气球的人，猛不丁发觉大地正急急地朝自己迎上来。“什么？”他怔怔地说；随后，第二层的知觉把哈兰的意思给他理清了，他才笑起来。“嗐，是啊，我们自然该走了；不能叫玛莎熬夜，”他说。“哈兰，你总有本事弄得我显得可笑透顶。我看我大概也真是可笑！”
 
 说着，他摇着头，笑着，把杯碟送回玛莎身旁桌上的托盘，转身向她道别。“晚安，玛莎。我猜我这番话说得像个傻瓜，可你知道，我当上爸爸，这可不是天天有的事！等他们头一回放他出门，我要抱他过来看你。我要你做他的教母，玛莎。我要你帮我把他带大。”她站起身来；他握住她的手，又道了一声晚安；随后朝门口走去，欢欢喜喜地又补了一句，全然没想到这样的话在旁人听来也许有点儿不对味儿：“我最盼望的是，盼他长大了像*你*！”
 
@@ -5771,7 +5826,7 @@ He turned to her appealingly. “Look here, Lena; I *did* speak about it to her 
 
 ===Chinese===
 
-莉娜僵直地站在他面前，只有那颤抖又重了几分。“再问我一件事，”她说。“一个年轻的妻子做了母亲，她丈夫在请一个她不喜欢的女人来给孩子当教母之前，可曾问过她一声？”
+莉娜僵直地站在他面前，只有那颤抖又重了几分。“再告诉我一件事，”她说。“一个年轻的妻子做了母亲，她丈夫在请一个她不喜欢的女人来给孩子当教母之前，可曾问过她一声？”
 
 丹站起来，开始在屋里踱步，脸上因预感到的苦恼而涨红了。“哦，天哪！”他呻吟道。“你要反对了。这会儿我看出来了！”
 
@@ -5855,7 +5910,7 @@ She patted his cheek, smiling up at him and resolutely withholding from expressi
 
 ===Chinese===
 
-一刻钟之后，他这副样子还没有变；这时，那扇受了他亏待的门上响起轻轻的叩声。一听见这声音，他连忙起身，应了一声“是，妈妈”，趁着奥利芬特太太（Mrs. Oliphant）悄没声儿地走进来，竭力装出往常那副高兴模样。她笑盈盈的，他也总算挤出了一个笑来回敬，还说她穿玫瑰色的晨袍显得“俊得很”——这句恭维并不夸张。恬静、笃实加上快活的性情，日子久了自会生出美来，哪怕原本没有；而像奥利芬特太太这样一向生得美的，白发不过是添在顶上的最后一份俏丽——十八世纪的太太们给金色或深棕色的鬈发扑粉，有心求取的正是这一份“顶上”的荣光。
+一刻钟之后，他这副样子还没有变；这时，那扇受了委屈的门上响起轻轻的叩声。一听见这声音，他连忙起身，应了一声“是，妈妈”，趁着奥利芬特太太（Mrs. Oliphant）悄没声儿地走进来，竭力装出往常那副高兴模样。她笑盈盈的，他也总算挤出了一个笑来回敬，还说她穿玫瑰色的晨袍显得“俊得很”——这句恭维并不夸张。恬静、笃实加上快活的性情，日子久了自会生出美来，哪怕原本没有；而像奥利芬特太太这样一向生得美的，白发不过是添在顶上的最后一份俏丽——十八世纪的太太们给金色或深棕色的鬈发扑粉，有心求取的正是这一份“顶上”的荣光。
 
 “我就是想溜进来待一小会儿，”她带着歉意说。“我怕你忘了明儿一早还要起身，一头扎进什么心事里去，索性不睡了。”
 
@@ -6301,7 +6356,7 @@ Mr. Oliphant’s throat seemed to trouble him when he came to the next clause, f
 
 萨维奇老太太在城里有名的“手紧”；她少时正赶上“老定居户”的年月，那时候的人不节俭，就连性命也未必保得住；她身后留下的话里，这种品性仿佛还在拼命挣扎，想要比她本人活得更长久。她给三个上了年纪的仆人一人留了一百三十五美元；又给城里每一所“确有价值与成绩的现有慈善机构”留了七百五十美元，至于何谓“价值与成绩”，则由她的两位遗嘱执行人裁定——那就是乔治·罗先生和约翰·P·约翰斯先生这两位稳重殷实的绅士。
 
-念到下一款时，奥利芬特先生的喉咙似乎不大得劲，他念得沙哑低沉，手里的纸页微微发颤。这一款关乎萨维奇老太太“挚爱的好孙儿丹尼尔·奥利芬特”，又小心翼翼地解释了她在财产分配上——那看上去可能有欠公平——所以这样做的种种理由。
+念到下一款时，奥利芬特先生的喉咙似乎不大得劲，他念得沙哑低沉，手里的纸页微微发颤。这一款关乎萨维奇老太太“挚爱的好外孙丹尼尔·奥利芬特”，又小心翼翼地解释了她在财产分配上——那看上去可能有欠公平——所以这样做的种种理由。
 
 ===Original===
 
@@ -6315,11 +6370,11 @@ To Mrs. Oliphant her mother had left the income to be derived from “securities
 
 ===Chinese===
 
-> 鉴于本人上述孙儿丹尼尔不肯采纳阅历较深之人的谠言善策，且尤其在经营其事业与其他事务上，行事径与本人为其福祉所进之忠告相悖——凡此诸事，本人皆曾尽力襄助、予以指点；再者，本人立此条款，绝无贬损或以任何方式指摘其正直与名誉之意，其正直名誉素来无可指摘；然本人不得不断言，彼料理自身事务殊欠审慎，不足以令本人相信：任何巨款或本人遗产之任何部分，一旦交托其手，能不旋踵间耗散净尽、彼亦无利可图。故此，出于对其福祉之顾念，亦为求本人自己心安，并仅作为本人对其真挚慈爱之表记，本人立嘱将三千五百美元遗赠与上述孙儿丹尼尔·奥利芬特，由本人遗嘱执行人于本人丧葬费用、其他正当债务及上述各项遗赠尽数付清之后，从本城第一国民银行本人名下结存余款中，以现金支付。
+> 鉴于本人上述外孙丹尼尔不肯采纳阅历较深之人的谠言善策，且尤其在经营其事业与其他事务上，行事径与本人为其福祉所进之忠告相悖——凡此诸事，本人皆曾尽力襄助、予以指点；再者，本人立此条款，绝无贬损或以任何方式指摘其正直与名誉之意，其正直名誉素来无可指摘；然本人不得不断言，彼料理自身事务殊欠审慎，不足以令本人相信：任何巨款或本人遗产之任何部分，一旦交托其手，能不旋踵间耗散净尽、彼亦无利可图。故此，出于对其福祉之顾念，亦为求本人自己心安，并仅作为本人对其真挚慈爱之表记，本人立嘱将三千五百美元遗赠与上述外孙丹尼尔·奥利芬特，由本人遗嘱执行人于本人丧葬费用、其他正当债务及上述各项遗赠尽数付清之后，从本城第一国民银行本人名下结存余款中，以现金支付。
 
 就在这时，丹坐着的那个角落里传出了那声含义不明的声响——听上去有点像一声轻微的、压抑不住的倒抽气，却又分明不是；单凭那声响本身，也听不出酿成它的是股什么样的情绪。没有人去看丹，他的父亲赶忙接着往下念。
 
-留给奥利芬特太太的，是她母亲“价值二十二万五千美元的证券”所产生的收益，“这些证券以信托形式为她代持”。奥利芬特太太终身享有这笔收益，却不能把它们变卖或送人；不过她可以随意把它们遗赠给她愿意给的任何人。至于遗产的其余部分——也就是远为重大的那部分——则不附任何条件——也没有称他为“挚爱的好孙儿”——尽数留给了她的孙子哈兰，剩余遗产承受人（residuary legatee）。
+留给奥利芬特太太的，是她母亲“价值二十二万五千美元的证券”所产生的收益，“这些证券以信托形式为她代持”。奥利芬特太太终身享有这笔收益，却不能把它们变卖或送人；不过她可以随意把它们遗赠给她愿意给的任何人。至于遗产的其余部分——也就是远为重大的那部分——则不附任何条件——也没有称他为“挚爱的好外孙”——尽数留给了她的外孙哈兰，剩余遗产承受人（residuary legatee）。
 
 “天哪！”哈兰大声说，此外再不解释自己的心情，只是直勾勾地瞪着对面的墙壁。
 
@@ -6499,7 +6554,7 @@ He merged from his deep interior of thought like a man blinking in the sun after
 
 “哦，肯，”他截住话头。“是，你们的话我听见了，只是我在想别的心事。我倒怀疑你们两位是不是真明白外婆打的什么算盘。”
 
-“这看上去再明白不过了，”父亲说。“她向来是个很精明的生意人；她一直深信外公的成功主要靠的是她的主意，我自己也觉得多半是如此——反正很大一部分是——所以她反对丹把外公留给他的钱，外加他能借到手的一切，统统投进这桩地产买卖的时候，她就认定丹该听她的话。他不把她反对的话当回事，硬是干了下去，我怕她心里着实怨恨。这么看来，再清楚不过：她认定，只要给他留下什么值钱的东西，就会统统扔进一桩她认为注定要失败的买卖里去——她怎么也想象不出，这座城市会一直“成长”到那么远的地方——她不愿意自己的钱白白糟蹋掉。所以她留给了你。哈兰，我看这里头没有什么特别费解的地方。”
+“这看上去再明白不过了，”父亲说。“她向来是个很精明的生意人；她一直深信外公的成功主要靠的是她的主意，我自己也觉得多半是如此——反正很大一部分是——所以她反对丹把外公留给他的钱，外加他能借到手的一切，统统投进这桩地产买卖的时候，她就认定丹该听她的话。他不把她反对的话当回事，硬是干了下去，我怕她心里着实怨恨。这么看来，再清楚不过：她认定，只要给他留下什么值钱的东西，就会统统扔进一桩她认为注定要失败的买卖里去——她怎么也想象不出，这座城市会一直‘成长’到那么远的地方——她不愿意自己的钱白白糟蹋掉。所以她留给了你。哈兰，我看这里头没有什么特别费解的地方。”
 
 “是没有，”哈兰附和，可他那一丝干巴巴的笑表明，他在这件事上的真实想法并未出口；“我看也没有。至少，在我这儿没有什么费解的。”他显然没有为这份好运而兴高采烈；他母亲觉得该就此夸他两句。
 
@@ -6769,7 +6824,7 @@ Mrs. Oliphant cried out reproachfully: “Oh, Harlan!” and she would have said
 
 哈兰叹了口气。“不救注定要失败的事，先生。从头到尾，他证明自己拿新区能干出什么名堂的机会，已经够长的了；到今天，他离成功并不比动工那天更近一步。相反，他把钱赔光了，把光阴也赔光了。他干成的事，不过是糟蹋了一个农场。”
 
-“可要是有人帮他一把、帮到实实处，他也不是全然没有可能——”
+“可要是有人帮他一把、帮到实处，他也不是全然没有可能——”
 
 “不，先生，”哈兰一口回绝；“这件事我不信，也永远不会做。我没有想顶替他。外婆为我做的这一切，不是我要来的；为了得到它，为了讨她的喜欢，我不曾出过一分力；况且说实话，她这样做也并非因为喜欢我。可她的确知道我会看好这份钱，至少在这一点上，我要证明她没有看错。为了叫玛莎·谢尔比对我存一分好评，我不会从这笔钱里掏出一个子儿去做姿态。自然喽，如今我这么*有钱*，却什么也不为他做，她只会越发相信她看我是看对了！”他从桌上拿起父亲搁下的那份萨维奇老太太的遗嘱抄本，重新坐下来，预备通读一遍；可是，就在他把那副看书早已离不得的眼镜架端正的时候，他朝父母那边斜睇了一眼，那一瞥里藏着一种旧创的痛楚。“就连为了叫我的父亲母亲多喜欢我一点，我也不会从里面掏一个子儿，”他说。
 
@@ -6795,9 +6850,9 @@ Mrs. Oliphant broke it diffidently. “You don’t think mother ever dreamed tha
 
 “我不是说这个，”奥利芬特太太解释。“我是说——他讲的妈的那番指望，你是听见了的——我是说，他说他以为妈有过那些荒唐念头，什么莉娜会走，还有——还有玛莎·谢尔比——”
 
-“是啊，”奥利芬特太太若有所思地应道。“我不信她会。当然，如今也再没有法子证实了——如今。”
+“不，”她丈夫说。“不；我不这么想。看样子不大可能。我想你母亲不会——”
 
-“是没有法子；不过这多半只是哈兰的想象罢了。他敏感，而敏感向来也就意味着富于想象。我看咱们不必揪着这个不放。”
+“是啊，”奥利芬特太太若有所思地应道。“我不信她会。当然，如今也再没有法子证实了——如今。”
 
 ===Original===
 
@@ -6965,7 +7020,7 @@ He went with them, and then returned to talk some more to the man at whose house
 
 这几位并不是朋友；他们是各自分头上的奥纳比，追逐开始的时候彼此谁也不认识谁；可到这场追逐收场之前，他们彼此已经熟透了。那位气势汹汹的推销员把他们你一句我一句地互相引用，凡他们口风中还不算干脆贬低奥纳比的每一点承认，都被他拿来镀金增光，以致被引用的几位觉得，不开一次当面对证的会简直不行了。他们想偷偷地聚一聚；可不到十分钟，那猎人已经扑到他们头上。
 
-“二位先生，”他开言道，“你们想单独谈谈，我就不打扰了”——跟着便谈了起来，直谈到其中两位回家去了。
+“诸位先生，”他开言道，“你们想单独谈谈，我就不打扰了”——跟着便谈了起来，直谈到其中两位回家去了。
 
 他还陪着那两位走了一程，然后折回来，接着同在自家召集这次会议的那一位又谈了一大阵。
 
@@ -7137,7 +7192,7 @@ And in the kitchen he would discuss the apparition with his fourth wife, the fat
 
 萨维奇老太太（Mrs. Savage）的旧宅，哈兰没有卖掉，而是搬了进去，起居作息同她当年一样一丝不苟，仆人用的还是原班。他把楼上两间卧室打通改成藏书室，楼下一层却什么也没动；那位老太太常常仿佛仍在那里当着家。黄昏时分，尼姆巴斯（Nimbus）还未进“南前客厅”去点台灯——那是老太太午睡之后照例要下楼来的屋子——不难想象她就坐在厚玻璃窗旁那把硬背椅上。尼姆巴斯进来点灯时，自然相信自己看见了她；他常常对着她咕咕哝哝——翻来覆去总是同一个题目。她留给他的一百三十五美元，他是感激的，只是嫌这笔数目太小。
 
-“是的，太太，半点不假，”他对硬背椅上那个人影说。“我诚心诚意谢您，可我这一辈子哪点儿亏待过您？您在纸上把一千零三十五滑成了一百三十五，这一下亏了您多少？*您*自个儿得不着它了，是吧？得不着，对*您*没半点好处，是不是？是的，太太，半点不假！您后悔也白搭。您尽管闹腾去；太晚啦；没谁打算理您这一套！”
+“不，太太，可不是嘛，”他对硬背椅上那个人影说。“我诚心诚意谢您，可我这一辈子哪点儿亏待过您？您在纸上把一千零三十五滑成了一百三十五，这一下亏了您多少？*您*自个儿得不着它了，是吧？得不着，对*您*没半点好处，是不是？绝没有，太太，半点不假！您后悔也白搭。您尽管闹腾去；太晚啦；没谁打算理您这一套！”
 
 到了厨房，他就跟第四任妻子、胖厨娘玛特尔（Myrtle）议论那个幽灵。“瞧着像是她离不开这儿了，”他总这么说。“老样子坐在那儿。在那把硬背椅里坐得笔直。灯点着以前，我看她看得同看你一样清楚。”
 
@@ -7191,9 +7246,9 @@ At this she turned her head and looked at him, for he spoke with a sour signific
 
 ===Chinese===
 
-“说过我什么？”
+“哪方面没变？”
 
-“说你，”他说，又添上一句：“说你的一切！”
+“对我，”他说，又添上一句：“对一切！”
 
 听到这里，她转过头来望着他，因为他说得又酸，又意有所指。“那么，你变了没有，哈兰？”她郑重地问。
 
@@ -7903,7 +7958,7 @@ He lifted his hands, protesting, then dropped them in despair. “So I’ve lost
 
 ===Chinese===
 
-“原来如此，”玛莎说，旧日那股替人抱不平的劲头闪了一下。“博学的哈兰·奥利芬特先生，只消一开口，就能叫一个孤独的女人把意大利文艺复兴给她的全部乐趣毁个干净。”
+“可反过来说，”玛莎说，旧日那股替人抱不平的劲头闪了一下。“博学的哈兰·奥利芬特先生，只消一开口，就能叫一个孤独的女人把意大利文艺复兴给她的全部乐趣毁个干净。”
 他举起双手表示抗议，随即颓然垂下。“这么说，我已经失去它了！”他说。“而且是以那老而又老的方式失去的！”
 “失去什么了？”
 
@@ -7971,13 +8026,14 @@ At this Martha made a good guess. “Dan Oliphant!”
 “Yes, ma’am! And I came within just one o’ throwin’ him out o’ my office! Stood up there and grinned at me in front o’ my own desk and told me what I had to do! What I *had* to do!”
 
 ===Chinese===
+
 “没事！”他凶巴巴地说。“我的写字间跟潮盐有啥相干？你怎么就学不会，叫自个儿的念头跟念头沾点边儿？老天爷！”
 
 “这么说，你今天过得挺美，是吧，爸爸？”
 
 “本来是挺美，”他怒冲冲地答道，“要不是有你一个傻里傻气的朋友！”
 
-“是我该负责的人？”她问道，语气里带着亲切的挖苦；这挖苦把他惹得非要来一出滑稽模仿不可——因为他跟她怄气怄到极处的时候，总爱把她的话学一遍，为给这场滑稽戏添上点睛的一笔，还要捏起一副又尖细又带哭腔的假嗓子，他自己相信，那是他女儿嗓音的一份叫人招架不住的模仿。‘是我该负责的人？’他尖着嗓子学了一遍，这回使的正是这门报复的手艺。“不是；不是你该负责的人！”说到这儿，他索性换上十足的凶相。“遭瘟的家伙！*总得*有人给他负起责来！”
+“是我该负责的人？”她问道，语气里带着亲切的挖苦；这挖苦把他惹得非要来一出滑稽模仿不可——因为他跟她怄气怄到极处的时候，总爱把她的话学一遍，为给这场滑稽戏添上点睛的一笔，还要捏起一副又尖细又带哭腔的假嗓子，他自己相信，那是他女儿嗓音的一份叫人招架不住的模仿。“‘是我该负责的人？’”他尖着嗓子学了一遍，这回使的正是这门报复的手艺。“不是；不是你该负责的人！”说到这儿，他索性换上十足的凶相。“遭瘟的家伙！*总得*有人给他负起责来！”
 
 听到这儿，玛莎一猜就中。“丹·奥利芬特！”
 
@@ -8183,9 +8239,10 @@ The paved street ran between tall woods now; the numbered lots were broad, and t
 Martha looked serious, but said nothing, and he spoke to the chauffeur, who turned westward at the next cross street. At the end of a block it ceased to be a street and became a newly gravelled road, a transformation that interested Harlan. “Funny!” he said. “I was out this way a couple of months ago and this was a dirt road with a good deal of grass on it. Now he’s had it gravelled. It leads over to the west side of his land, where he laid out the site for his factory, years ago. I thought you might like to see that.”
 
 ===Chinese===
+
 此刻铺过的街道正在高高的林木间穿行；编号的地块都很宽绰，车子驶过几块骄傲地标着“已售”的地。随后玛莎注意到其中一块，宽达几百英尺，纵深无限地伸进一片壮丽的山毛榉林。石柱标出入口，门内一条尚未完工的车道，绕过一丛新栽不久的常绿树，隐没不见。“住在这儿多惬意呀！城里的烟越来越重，依我看，人们总有一天非搬到这么远不可。那是谁家的宅子？”
 
-“丹的，”哈兰干笑一声说。“至少他自己说是打算哪天在那儿盖房子。我看莉娜（Lena）才不稀罕呢！我听见她管那儿叫‘天边尽头的荒地’。在我这位弟媳身上，我觉得有趣的一点是：她其实从来没有想要过一处自己的房子。我相信，这么多年她连一回也没提过这样的事，一直照旧跟着父母过；一年又一年过去，她那副不过是暂时流落在此的神气却分毫未改，尽管她至今还管这里叫‘西部’。”
+“丹的，”哈兰干笑一声说。“至少他自己说是打算哪天在那儿盖房子。我看莉娜（Lena）才不稀罕呢！我听见她管那儿叫‘天边尽头的荒地’。在我这位嫂子身上，我觉得有趣的一点是：她其实从来没有想要过一处自己的房子。我相信，这么多年她连一回也没提过这样的事，一直照旧跟着父母过；一年又一年过去，她那副不过是暂时流落在此的神气却分毫未改，尽管她至今还管这里叫‘西部’。”
 
 玛莎神色凝重，却没有作声；他吩咐了司机一声，司机便在下一个横街口向西拐去。驶过一个街区，街到头了，变成一条新铺了砾石的路，这个变化让哈兰来了兴致。“怪了！”他说。“几个月前我打这儿过，这还是条长满青草的土路。如今他叫人铺上砾石了。它通向他地皮的西头，多年前他就把厂址规划在那儿了。我想你也许愿意看看去。”
 
@@ -8261,13 +8318,14 @@ That had been a great railroad-making and railroad-breaking period; the great st
 Gamblers, or destroying angels, or prophets, whatever they were, they went trampling forward in thunder and dust. The great Sheridan, of the Trust Company and the Pump Works, had joined them. Unscrupulous and noisiest of the noisy, he was like a war band drumming and brassily trumpeting with the vanguard. There was Eugene Morgan who had begun building the “Morgan Car” when automobiles were a joke, and now puffed forth from his long lanes of shops black smoke that trailed off unendingly to the horizon that it dimmed. Pendleton, of the new “Pendleton Tractor,” marched with these, and old Sam Kohn and Sol Kohn and Sam Kohn, Junior—the Kohns were tearing down the Amberson Block, the very centre and business temple of the old town, the corner of National Avenue and First Street—and there were the Rosenberg Brothers, apartment builders who would buy and obliterate half a dozen solid old houses at a time. There were the Schmidts, the Reillys, the younger Johnsons, third generation of the old firm of Abner Johnson’s Sons, and there were the Caldinis, the Comiskeys, and the Hensels, as well as all the never-resting optimists who had come to the town from farms and villages to blast it into nothingness and build their own city and build themselves into it.
 
 ===Chinese===
+
 新的挤掉旧的，跟着自己也老了、旧了，又轮到被挤掉，如此无休无止地循环往复——又一个旧秩序在死去。南北战争之后随着国家重新生长起来的那套“新唯物主义”，在一八七三年大恐慌里打了个趔趄，却又缓过气来，继续出格地疯长，如今已经成了一种旧唯物主义。它办成过大事，也办过小事。在小事情里头，它给欧洲供去了一种美国人的漫画典型——“发迹的美国生意人”。欧洲在架子上，把一个瘦长拖沓、下巴蓄着山羊胡、见宫殿就买的“美元万能”吹牛大王——大繁荣时期的扬基佬——摆在了那个身穿刺眼粗花呢、蓄着“连鬓络腮胡”的拳击手模样英国佬的旁边。
 
 那曾是一个大筑铁路又大拆铁路的时代；伟大的钢铁时代；伟大的石油时代；伟大的电气发明时代；伟大的巴纳姆加胡诌的时代（Barnum-and-Bunkum）；“贪腐参议员”的时代；改革的时代；三十层摩天楼的时代。这一切如今都旧了，被一种更新、更炫目的唯物主义杀得溃不成军。旧的唯物主义对年轻人还留着它的管教，表面上还带着几分虔敬的模样；坏孩子有时还挨鞭子，名声最好的人礼拜天不玩任何游戏，上教堂去，仿佛怀着几乎是他们祖辈的信仰，信着上帝和圣经。可是这些人里，好些随着塌下来的房子一同倒了下去；一个新社会从旧的表层之上蜂拥而起，成了主宰。它孳生出来的东西里头，有一种新的批评家，专攻一切信仰，捧出来的不是奥秘，而是对整个造化的全副知识——说穿了，不过是几条一学就会的力学。而这个新社会在参透宇宙的秘密之外，还发现了高尔夫球、共产主义、电影和火鸡舞（turkey trot）；它把伟大的美国鸡尾酒撒遍全世界，废掉了马匹，造出了五十层的高楼。
 
 ……城里这场新的“成长”，起步迟缓，除了少数精力过剩的梦想家，谁也不曾察觉——其中梦游得最执着的一个，就是丹·奥利芬特——可如今这势头一天比一天叫人人看得见，就再没有什么拦得住它了。时艰也好，景气也好，于它全是一样；——它进军，它的首席传令官跟着进军，同他一道在前面呐喊的众人也跟着进军，而那些“保守的老生意人”——谢尔比家、罗家、约翰·P·约翰斯家——只坐在那里摇头，咕哝着：“赌徒！”
 
-赌徒也罢，毁灭天使也罢，先知也罢，随他们是什么，他们踏着雷声与尘土，一路践踏着向前。统着信托公司和泵厂的老谢里登，已经入了他们的伙。他肆无忌惮，又是喧嚣之徒里顶喧嚣的一个，活像一支随先锋队擂鼓进军、把铜号吹得锃亮刺耳的战乐队。有尤金·摩根，早在汽车还当笑话讲的年月就开始造“摩根”汽车，如今从他一长排一长排的车间里喷出黑烟，绵延不断，一直拖到被它熏暗的天边。有造新型“彭德尔顿拖拉机”（Pendleton Tractor）的彭德尔顿，同这班人齐头并进；有老萨姆·科恩、索尔·科恩（Sol Kohn）和小萨姆·科恩——科恩家正在拆安伯森大厦（Amberson Block），那是老城的正中心和商业圣殿，国民大道与第一街（First Street）的街角；还有罗森堡兄弟（Rosenberg Brothers），公寓营造商，一出手就买下半打结结实实的老房子，抹个精光。还有施密特家（the Schmidts）、赖利家（the Reillys）、老字号“艾布纳·约翰逊父子公司”（Abner Johnson’s Sons）第三代的年轻约翰逊们，还有考迪尼家（the Caldinis）、科米斯基家（the Comiskeys）、亨塞尔家（the Hensels），以及所有那些永不停歇的乐观主义者——他们从田庄和村落来到城里，要把这座城炸成一片虚无，造起他们自己的城来，也把他们自己造进城里去。
+赌徒也罢，毁灭天使也罢，先知也罢，随他们是什么，他们踏着雷声与尘土，一路践踏着向前。统着信托公司和泵厂的老谢里登，已经入了他们的伙。他肆无忌惮，又是喧嚣之徒里顶喧嚣的一个，活像一支随先锋队擂鼓进军、把铜号吹得锃亮刺耳的战乐队。有尤金·摩根（Eugene Morgan），早在汽车还当笑话讲的年月就开始造“摩根”（Morgan）汽车，如今从他一长排一长排的车间里喷出黑烟，绵延不断，一直拖到被它熏暗的天边。有造新型“彭德尔顿拖拉机”（Pendleton Tractor）的彭德尔顿，同这班人齐头并进；有老萨姆·科恩、索尔·科恩（Sol Kohn）和小萨姆·科恩——科恩家正在拆安伯森大厦（Amberson Block），那是老城的正中心和商业圣殿，国民大道与第一街（First Street）的街角；还有罗森堡兄弟（Rosenberg Brothers），公寓营造商，一出手就买下半打结结实实的老房子，抹个精光。还有施密特家（the Schmidts）、赖利家（the Reillys）、老字号“艾布纳·约翰逊父子公司”（Abner Johnson’s Sons）第三代的年轻约翰逊们，还有考迪尼家（the Caldinis）、科米斯基家（the Comiskeys）、亨塞尔家（the Hensels），以及所有那些永不停歇的乐观主义者——他们从田庄和村落来到城里，要把这座城炸成一片虚无，造起他们自己的城来，也把他们自己造进城里去。
 
 ===Original===
 In the din of all the tearing down and building up, most of the old family names were not heard, or were heard but obscurely, or perhaps in connection with misfortunes; for many of the old families were vanishing. They and their fathers and grandfathers had slowly made the town; they had always thought of it as their own, and they had expected to sit looking out upon it complacently forever from the plate glass of their big houses on National Avenue and the two other streets parallel to the avenue and nearest it. They had built thick walls round themselves, these “old families,” not only when they built the walls of their houses, but when they built the walls encircling their close association with one another. The growth razed all these walls; the “sets” had resisted the “climbers,” but the defences fell now; and those who had sheltered behind them were dispersed, groping for one another in the smoke.
@@ -8279,9 +8337,10 @@ For, as Martha had felt, these were his great days, and he was in on everything.
 He had become a juggler of money, which poured streaming into one hand as fast as he hurled it aloft with the other. He was one of those men of whom it is said, “Nobody knows what he’s worth. He couldn’t tell you, himself, to save his life!” He was called “rich,” and sometimes he was said to be the richest man in town. He juggled with money, with land, with houses, with skyscrapers, and with factories, keeping them all in the air at once; and his brother said that even so, Dan still “danced the tightrope,” maintaining his balance dangerously during the juggling. Meanwhile, as he balanced and tossed the glittering and ponderous things through the air, the rest of the deafening show went on; the hustling and booming and boosting moving round and round him in clouds of dust to the sound of brass bands, while crowds gazed marvelling up at the juggler, and admired and envied him.
 
 ===Chinese===
+
 在拆了又建、建了又拆的一片喧嚣里，旧家族的姓氏多半听不见了，或者听得隐约，或者听见时已同厄运连在一处；因为许多旧家族正在消散。他们，还有他们的父辈祖辈，慢工细活地造起了这座城；他们一向把它看作自家所有，一心指望从此永远坐在自家大宅的厚玻璃窗后头，扬扬得意地望着它——宅子在国民大道上，也在与大道平行、离它最近的那两条街上。这些“旧家族”在自身四周砌起厚墙——不但在砌自家宅墙的时候，也在砌那圈住他们彼此亲密往来的围墙的时候。“成长”把这些墙统统夷平了；“小圈子”抵挡过“攀高枝的”，可防线如今塌了；躲在墙后的人们风流云散，在烟尘里彼此摸索着寻人。
 
-动手毁国民大道的，正是丹·奥利芬特。走向倾颓的家族里有维特里斯家（Vertrees）；——他们退到了乡间祖产残剩的那一块上，那点产业早已被扩张的城追上，压得只剩半英亩。丹买下国民大道上的老维特里斯公馆（Vertrees Mansion），拆掉，在原址上盖起一座水泥的庞然方盒子，前脸通体镶玻璃——“奥纳比四型，服务精良之车”的销售大楼。这地方正在他外婆故居的街对面，哈兰抗议了很久，嗓门也很大；可丹忙得腾不出整副心思来认真对付弟弟。他心平气和地说，这座新楼至少看上去比那座破破烂烂的包饭公寓强些——他买下的时候，维特里斯公馆已经沦作了包饭公寓；等哈兰火冒三丈，一口咬定谈不上什么改进，丹就坐在那儿，带着一副宽容的神情听着，心里却在算别样事情的账。
+动手毁国民大道的，正是丹·奥利芬特。走向倾颓的家族里有维特里斯家（Vertrees）；——他们退到了乡间祖产残剩的那一块上，那点产业早已被扩张的城追上，压得只剩半英亩。丹买下国民大道上的老维特里斯公馆（Vertrees Mansion），拆掉，在原址上盖起一座水泥的庞然方盒子，前脸通体镶玻璃——“奥纳比四型（Ornaby Four），服务精良之车”的销售大楼。这地方正在他外婆故居的街对面，哈兰抗议了很久，嗓门也很大；可丹忙得腾不出整副心思来认真对付弟弟。他心平气和地说，这座新楼至少看上去比那座破破烂烂的包饭公寓强些——他买下的时候，维特里斯公馆已经沦作了包饭公寓；等哈兰火冒三丈，一口咬定谈不上什么改进，丹就坐在那儿，带着一副宽容的神情听着，心里却在算别样事情的账。
 
 因为，正如玛莎感觉到的，这些是他的伟大岁月，事事都有他的一份。奥纳比伯爵如今封邑不止于奥纳比了；奥纳比和“奥纳比四型”不过是他泊在海上诸支冒险船队中的两支。十来桩新企划同时有他一份，新兴“实业股”的股里也有他一份；发明家和开发家就守在他写字间门口过活。他那些一起奔忙的伙伴虽然个个都把那个说法挂在嘴上，可比他更有资格说“我的城市”的却没有一个。当他以“我最先信奉的就是我自己的城市”开场做起他的吹鼓时，人们听到的是一种宗教的声音。他就是他的城市；他是城市的魂灵，是它首屈一指的领路人，却又是它的奴隶和膜拜者。他提起它来不能不带敬意；而一不叫那鹰发出长啸，他就再也说不下去。
 
@@ -8551,7 +8610,7 @@ George assented placidly. “There was, but it couldn’t be held. Our president
 四月初始的一个暮色时分，他遭遇了这类挫败中的一回：他原以为会见到玛莎独自一人，因为他知道“奥纳比四型”的董事会当晚有会，而乔治·麦克米伦正是董事。天气暖洋洋的，正应了这一季节里常有的错位——有时一个盛夏的日子会漂离自己该停泊的锚地，蛮不讲理地溯流而上，几乎攀到春天的寒凉源头。哈兰到时，玛莎正在游廊上，一手摇着扇子，一面听着麦克米伦先生谈话；而来人偏偏笨拙得很，把期望落空的神色全摆在了脸上。
 “我还当你们今晚有董事会，”他说，这话几乎就顶了他的招呼，人也还没在这不合时令的暖天气搬上游廊来的藤椅里坐下来。“我还当有——”
 乔治心平气和地应道。“本来是有，可开不成了。我们的总经理上另一家他兼任总经理的公司开会去了——布罗德伍德城际铁路公司（the Broadwood Interurban）。我怕它境况不妙：工资开得太高，摩托车和小汽车的竞争又太厉害。但愿丹能把它理顺。”
-“但愿如此，”哈兰说。“我是说，纯粹以他兄长的身份但愿如此。若以一个还在昔日舒适老宅里挣扎度日的活人的身份，我兴许另有一番态度。如今我深居闹市——这是我诸般罪孽里最重的一件的报应——那些长长的布罗德伍德车厢，白天黑夜，每个钟头都在离我藏书室不足一百码的弯道上尖叫。”他叹了口气。“可我又何必白费口舌，还在这里抱怨？一切年复一年，稳稳当当地越来越糟；一个人倘若碰巧喜欢住在他故土的一座城里，那就无处可逃了。我想国民大道——可怜的东西，瞧瞧它那副残骸！——我是说，我想它本来也难逃第五大道的命运；因为同一出凄惨的闹剧正在全国各处上演。我那位显赫的兄弟和他那一路人，把一切安宁的东西和一切洁净的东西都毁掉了——他们先谋杀了英语，如今又谋杀了所有的白色。美，已经死了。”
+“但愿如此，”哈兰说。“我是说，纯粹以他弟弟的身份但愿如此。若以一个还在昔日舒适老宅里挣扎度日的活人的身份，我兴许另有一番态度。如今我深居闹市——这是我诸般罪孽里最重的一件的报应——那些长长的布罗德伍德车厢，白天黑夜，每个钟头都在离我藏书室不足一百码的弯道上尖叫。”他叹了口气。“可我又何必白费口舌，还在这里抱怨？一切年复一年，稳稳当当地越来越糟；一个人倘若碰巧喜欢住在他故土的一座城里，那就无处可逃了。我想国民大道——可怜的东西，瞧瞧它那副残骸！——我是说，我想它本来也难逃第五大道的命运；因为同一出凄惨的闹剧正在全国各处上演。我那位显赫的兄弟和他那一路人，把一切安宁的东西和一切洁净的东西都毁掉了——他们先谋杀了英语，如今又谋杀了所有的白色。美，已经死了。”
 
 ===Original===
 
@@ -8728,7 +8787,7 @@ He paused uncomfortably again, and she inquired: “But won’t that make everyt
 
 ===Chinese===
 
-“哦，会的——过一阵子就好。麻烦在于，我怕它把我们的销路一下子截断了——我是说，暂时截断了。你是明白的，有一大笔钱我们原指望着这当口会源源涌进来——可它不涌了。我倒真没发愁，只是有点担心丹兴许等钱用，因为他那些城际铁路上的事业看来一直——唔，相当冒险。你有一次告诉我，他兄弟形容他的话是‘走钢丝’，从某种意义上说，这话说得也不算太离谱。他当然会闯过去的。”乔治忽然扬起手掌，在身旁的石栏杆上轻轻一击，跳起身来。“天哪！我在干什么，春夜里对着一位太太大谈生意经？我就知道自己老糊涂了！”说着便向台阶走去。
+“哦，会的——过一阵子就好。麻烦在于，我怕它把我们的销路一下子截断了——我是说，暂时截断了。你是明白的，有一大笔钱我们原指望着这当口会源源涌进来——可它不涌了。我倒真没发愁，只是有点担心丹兴许等钱用，因为他那些城际铁路上的事业看来一直——唔，相当冒险。你有一次告诉我，他兄弟形容他的话是‘走钢丝’，从某种意义上说，这话说得也不算太离谱。他当然会闯过去的。”乔治忽然扬起手掌，在身旁的石栏杆上轻轻一击，跳起身来。“天哪！我在干什么，春夜里对着一位女士大谈生意经？我就知道自己老糊涂了！”说着便向台阶走去。
 “等等，”玛莎急忙说。“你不是真的认为——”
 “认为丹·奥利芬特的事业当真陷进了什么危险？不；当然不是；——我也不知道自己怎么就这样顺嘴胡说起来。男人天天都要经过这些小小的风浪；那是他们玩的那场把戏的一部分，他们根本不把它当回事。你尽管放心，*他*是不发愁的。你几时见过他叫这种事绊住过？这一千回他也闯过来了，还是从上头踏过去的。他绝对没事。”
 “你敢肯定？”他走下台阶时，她说。
@@ -9121,11 +9180,12 @@ So, descending early to the dining-room he had a cup of strong coffee, and left 
 He had a hard day of it; the shells of the shellbacks were tough and seasoned casings, tough as old hickory, and about as penetrable to mere argument. The morning began ominously, and the afternoon came to a close, in the office of Sam Kohn, Junior, in something not far from complete disaster; though Sam insisted, when he and Dan were finally left alone together there, that it was not complete.
 
 ===Chinese===
+
 丹尽其所能宽慰了母亲。“只是一阵神经紧张；——想是音乐听得太多了，”他说；随后回到儿子的房门口，见门锁着，亨利同那扇门一样不应声。做父亲的敲了一遍又一遍，却敲得不重，一面要求开门，一面只得到一片深沉的寂静作答。后来，他听见奥利芬特太太缓步上楼，去睡她那耽搁下的觉，便决定先避开她，等自己定一定神；退回自己房里，却发现牙齿在格格打颤。
 
 他脱下冰凉湿透的衣裳；可床铺似乎同衣裳一样凉；于是他起了身，睡衣外面罩上一件晨袍，再度试着入睡。床还是显得凉——凉得他的牙齿兀自直要打颤。然而他对自己说，他“要操心的事，可比着一点儿凉要紧多了”；在寒战与更要紧的心事之间，他睡得断断续续。细雨蒙蒙的早晨来临时，他浑身发热——热过了头——他复又同自己合计了一通这桩身体上的烦扰，以达观的口吻把发烧打发掉，认为它不配劳自己的神。“打过寒战，有点儿热度再自然不过，”他想。“一会儿就会过去的，*这个*日子我还有别的事要想呢！”
 
-于是他一早便下楼到膳厅，喝了一杯浓浓的咖啡，除了厨娘和他的司机，谁也没见就出了门。同儿子的那场谈话，推迟到了晚上；——丹觉得，等他把老甲壳们收拾服帖，又在科恩父子和另外几位的帮衬下，让第一国民银行瞧瞧，‘催逼’他是使不得的，那时候他说起话来才有威严。
+于是他一早便下楼到膳厅，喝了一杯浓浓的咖啡，除了厨娘和他的司机，谁也没见就出了门。同儿子的那场谈话，推迟到了晚上；——丹觉得，等他把老甲壳们收拾服帖，又在科恩父子和另外几位的帮衬下，让第一国民银行瞧瞧，“催逼”他是使不得的，那时候他说起话来才有威严。
 
 这一天他过得够呛；老甲壳们的壳子，是又硬又见惯风霜的旧壳，硬得跟老山核桃木一个样，光凭讲道理，差不多同样啃不动。上午开得便不吉利；下午收场时——在小萨姆·科恩的写字间里——已离全盘皆输相去不远；只不过，等到屋里终于只剩下他和丹两个人，萨姆还一口咬定，说“全盘”二字，倒也未必。
 
@@ -9599,6 +9659,7 @@ When it was gone the old hickory stick was gone, too. He had declined to the las
 The new house was a white house, and it remained almost white; for the smoke reached it but thinly, and in northern Ornaby, where there were other large white houses among the groves Dan Oliphant had preserved, the people struggled successfully to keep the curse under. Shrubberies lived there, not suffocated; it was a place where faces stayed clean, children throve, and lilacs bloomed in transparent air.
 
 ===Chinese===
+
 战争叫国民大道的拆毁停了一停，可没有停多久。在大兵们还乡、国家得以重新迈开它的阔步之前，一丛丛墙厚屋阔的老宅子获准苟存；虽说这苟存是注定了的死期，那些体面老家伙的体面，也已开始显得有几分可笑了——它们满身涂抹着烟雾，被汽车栈库和展销楼、嘈杂的车库和修理铺，以及形形色色的店铺写字间团团围住——然而东一处西一处，依稀还见得出一条体面、宽绰、彬彬有礼的老街的影子——至少，还留下一点叫人想起它的东西：它曾是一座城的荣光。
 
 可是，等到战时“扩张”崩塌之后的大盛世来临，国家重拾撂下的营生，拿出狂暴而鲁莽的气力，重振压抑已久的营造，非但没有回到旧日的阔步，反而迈出一种前所未有的大步，比它从前的任何迈步都雄伟——这时候，老街才真正死绝了，连一丝暗示它当年为何物的痕迹都没有留下，更不必说讲述它高贵的故事了。“老山核桃”谢尔比（Old Hickory Shelby）的宅子是最后拆掉的；他那高高的正门石门脸，是一切遗物中的最后一个。宅子的其余部分已经夷平，连同天鹅喷泉、铸铁栅栏一道装上倾卸大车和收旧货行商的卡车运走了，那门道却获准留在原地，立在游廊的废墟之上；一连几个星期，它背衬落日矗立着，像罗马坎帕尼亚（Roman Campagna）旷野上的一截残迹。可是到头来，它也倒了，正像罗马的残迹终究要倒的那样。
@@ -9606,8 +9667,6 @@ The new house was a white house, and it remained almost white; for the smoke rea
 它一去，那根老山核桃木杖也随之而去了。他到死都不肯做女儿炉边的点缀；而她从来不知道，她丈夫之所以能做那座“新房子”的主人，全亏她父亲坚持要他担任董事的那家银行奉行“稳健方针”。“老山核桃”的心思是他自己的，正如他的做派是他自己的；他知道自己身上有什么，就守在自己心里——这一层，他曾有一两回干干地嘎了一声，告诉过女儿。
 
 那座新房子是座白房子，而且到今天几乎还是白的；因为烟雾到那儿已经稀薄，而在北奥纳比——丹·奥利芬特（Dan Oliphant）保留下来的树丛之间还立着别的一些大白房子——人们成功地抗争着，把那诅咒压在了底下。在那儿，灌木丛是活着的，没有被闷死；那是一处脸庞干净、孩子茁壮、丁香在清透的空气里开花的地方。
-
----
 
 ===Original===
 Martha drove downtown, late one afternoon of a cool day at the end of a green May, to bring her husband home from a directors’ meeting at the bank; for Harlan, in her interest, had inherited his father-in-law’s position; and, as they rolled homeward, checked now and then in the jam of traffic that filled the whole length of National Avenue, she spoke of the prevalence of “Sheridans,” those excellently serviceable cars.
@@ -9621,13 +9680,14 @@ They passed a gas-station, a flamboyantly painted bit of carnival, with an autom
 “Yes, some of it’s pretty ugly.”
 
 ===Chinese===
+
 绿意将尽的五月里一个清凉的日子，天色向晚，玛莎（Martha）驾车进城，去银行接丈夫听完董事会回家；为着她的缘故，哈兰（Harlan）承袭了他岳父在银行里的位置。两口子驶上归途，一路不时被车流堵住——那车流塞满了国民大道的全程——她谈起“谢里登”（Sheridan）牌汽车如何遍地都是：那种顶好用的车。
 
 “可不是嘛！”哈兰说。“那老滑头拿下‘奥纳比四型’之后，要办的无非是把旧离合器装回去，再换个名字。如今全国到处都是。丹要是活着，又撑得住的话，本来能发大财的。”
 
 “我想，那笔财到不了手，他不会太往心里去，”她说。“不过，要是他能知道如今有多少人坐着他造的车，就好了。这个他会乐意知道的。”
 
-他们驶过一座加油站——彩漆艳俗，像一小片露天游乐场——旁边一间汽车栈库和展销厅；再过去是一座公寓楼，围着一个污黑的院子而建，供它的一众邻里栖身。哈兰叹了口气。“真难想象，你我曾在这些东西丛里住过，是不是？”他说。
+他们驶过一座加油站——彩漆艳俗，像一小片露天游乐场——与之为邻的，是一间汽车栈库和展销厅，再过去是一座围着污黑院子而建的公寓楼。哈兰叹了口气。“真难想象，你我曾在这些东西丛里住过，是不是？”他说。
 
 “是啊，有些地方真够丑的。”
 

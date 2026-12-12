@@ -474,13 +474,14 @@ A soft light was pressing against their eyes﻿—growing, growing. They saw now
 “You will if you aren’t little cowards as well as little duffers,” said Richard scornfully. “You go and find him, that’s what you’ve got to do. So long!”
 
 ===Chinese===
+
 「**什么！**」埃德雷德和埃尔弗丽达一齐喊出声来。
 
 「你们的父亲——他还活着——你们不明白吗？你们一直为找宝藏操心，却不为找他操心。」
 
-「爸爸——还活着！」埃尔弗丽达紧紧抱住哥哥。「哦，这不对，把*他*同魔法这些事搅和到一块儿。哦，你们好狠心——我恨你们！我心里明白得很，我再也见不到我的爸爸了。」
+「爸爸——还活着！」埃尔弗丽达紧紧抱住弟弟。「哦，这不对，把*他*同魔法这些事搅和到一块儿。哦，你们好狠心——我恨你们！我心里明白得很，我再也见不到我的爸爸了。」
 
-「只要你们不光是小傻瓜，还是小胆小鬼，就见得着的。」理查德轻蔑地说。「你们这就去找他，这才是你们该做的事。回见！」
+「只要你们别既当小傻瓜又当小胆小鬼，就见得着的。」理查德轻蔑地说。「你们这就去找他，这才是你们该做的事。回见！」
 
 ===Original===
 And with that, before the Mouldiwarp or the nurse could interfere, he had leapt on to the long pearl and ivory minute hand of the clock and said, “Home!” just as duchesses (and other people) do to their coachmen (or footmen).

@@ -918,7 +918,7 @@ Coombe was considerably taken aback by the question and said at once that he kne
 
 ===Chinese===
 
-「可是，」弗伦奇故作惊讶地说，「车出去过，你总该如何道吧？」
+「可是，」弗伦奇故作惊讶地说，「车出去过，你总该知道吧？」
 
 ===Original===
 

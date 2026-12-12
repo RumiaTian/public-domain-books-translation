@@ -36,9 +36,9 @@ George S. Schuyler
 
 > 「有一次我被太阳晒得极黑，欧洲的乡间居民竟也以为我是黑人。我没有受多大的苦，但处境终究令人不快。自那以后我便研究起这个问题，并且确信：多余的色素是可以去除的。倘若诸位对此有兴趣，并相信借助贵会的医生我们能进行必要的实验，我愿意把专利说明书……以及与这项发明相关的一般条款……寄给诸位。费用可以说微不足道。」
 
-我谨向 V. F. 卡弗顿（V. F. Calverton）先生致以诚挚的谢意与感激，感谢他的热切关注与友好鼓励；同时感谢我的妻子约瑟芬·许勒（Josephine Schuyler），她的协作与批评对完成《黑色的终结》（*Black No More*）一书助益良多。
+我谨向 V. F. 卡弗顿（V. F. Calverton）先生致以诚挚的谢意与感激，感谢他的热切关注与友好鼓励；同时感谢我的妻子约瑟芬·舒伊勒（Josephine Schuyler），她的协作与批评对完成《黑色的终结》（*Black No More*）一书助益良多。
 
-乔治·S·许勒（George S. Schuyler）
+乔治·S·舒伊勒（George S. Schuyler）
 
 **纽约市**，1930 年 9 月 1 日
 
@@ -52,11 +52,11 @@ Max Disher stood outside the Honky Tonk Club puffing a panatela and watching the
 A short, plump, cherubic black fellow, resplendent in a narrow-brimmed brown fedora, camel’s hair coat and spats, strolled up and clapped him on the shoulder: “Hello, Max!” greeted the newcomer, extending a hand in a fawn-colored glove, “What’s on your mind?”
 
 ===Chinese===
-马克斯·迪舍尔站在欢乐调俱乐部（Honky Tonk Club）门外，一口一口喷着细长雪茄，望着成群的白人和黑人涌进这家歌舞厅。马克斯个子高挑，衣冠楚楚，一身咖啡棕的皮肤滑溜光洁。他生就的黑种人相貌略带几分魔王似的邪气，举手投足间透着一股倨傲不羁的散漫。帽子歪戴得风流潇洒，浣熊皮大衣底下是一套挑不出毛病的晚礼服。他人年轻，兜里不空，心情却蓝得发愁。那天是 1933 年除夕，可他心里没有半点过节的欢畅。身边连个姑娘都没有，拿什么去凑人群的热闹？他和米妮——他那位「黄得发亮」的时髦姑娘（high yallah）——当天吵翻了，两人之间的一切就此了结。
+马克斯·迪舍尔站在欢乐调俱乐部（Honky Tonk Club）门外，一口一口喷着细长雪茄，望着成群的白人和黑人涌进这家歌舞厅。马克斯个子高挑，衣冠楚楚，一身咖啡棕的皮肤滑溜光洁。他生就的黑种人相貌略带几分魔王似的邪气，举手投足间透着一股倨傲不羁的散漫。帽子歪戴得风流潇洒，浣熊皮大衣底下是一套挑不出毛病的晚礼服。他人年轻，兜里不空，心情却郁闷得要命。那天是 1933 年除夕，可他心里没有半点过节的欢畅。身边连个姑娘都没有，拿什么去凑人群的热闹？他和米妮——他那位「黄得发亮」的时髦姑娘（high yallah）——当天吵翻了，两人之间的一切就此了结。
 
 「女人这东西真是怪，」他暗自琢磨，「尤其是黄皮姑娘。你把月亮摘下来给她，她也不领情。」毛病八成就出在这儿：他给米妮的太多了。在她们身上花太多钱不划算。他刚给她置办了一身新行头，付了一套三居室公寓的房租，她尾巴就翘上了天。就凭自己那点肤色自以为了不起——她的病根儿就在这儿！他从嘴里拿开雪茄，厌恶地啐了一口。
 
-一个矮墩墩、胖乎乎、长着小天使脸的黑人老弟溜溜达达地走了过来，一身行头耀眼得很：窄檐棕色软呢帽、骆驼绒大衣，脚上还罩着鞋罩。他伸手在马克斯肩上拍了一巴掌：「喂，马克斯！」来人伸出一支戴着浅黄褐色手套的手招呼道，「琢磨啥呢？」
+一个矮墩墩、胖乎乎、长着小天使脸的黑人老弟溜溜达达地走了过来，一身行头耀眼得很：窄檐棕色软呢帽、骆驼绒大衣，脚上还罩着鞋罩。他伸手在马克斯肩上拍了一巴掌：「喂，马克斯！」来人伸出一只戴着浅黄褐色手套的手招呼道，「琢磨啥呢？」
 
 ===Original===
 “Everything, Bunny,” answered the debonair Max. “That damn yallah gal o’ mine’s got all upstage and quit.”
@@ -96,7 +96,7 @@ Max Disher and Bunny Brown had been pals ever since the war when they soldiered 
 
 两人晃着手杖，汇入欢乐调俱乐部门口的人流，下到那烟雾缭绕的地下深处。他们跟着一个边舞边上菜的侍者，在桌子迷宫里七弯八绕，挨着舞池坐下。点了姜汁汽水和多多的冰块之后，他们往椅背上一靠，打量起四周的人来。
 
-马克斯·迪舍尔和邦尼·布朗打大战那年起就是铁哥们儿，当年他们同在法国，一起在老第十五团（15th regiment）当兵。马克斯是非美保险公司（Aframerican，作者生造词，即非洲裔美国人）的王牌经纪人之一，邦尼在道格拉斯银行当出纳，两人都是黑人哈莱姆出了名的风流种。他俩有个共同的毛病，而非美小伙子当中这毛病相当流行：偏爱黄皮肤女人。两人都赌咒说，有色人种的绅士要过得快活，三样东西缺一不可：黄钱、黄姑娘、黄出租车。头一样他们搞起来不难，第三样更是伸手就来，可黄姑娘们，他们发现，又轻浮又善变，实在难拴得住。这路姑娘人人抢着要，想不叫情敌把她抢了去，差不多得有百万家财才成。
+马克斯·迪舍尔和邦尼·布朗打大战那年起就是铁哥们儿，当年他们同在法国，一起在老第十五团（15th regiment）当兵。马克斯是非美保险公司（Aframerican，作者生造词，即非洲裔美国人）的王牌经纪人之一，邦尼在道格拉斯银行当出纳，两人都是黑人哈莱姆出了名的风流种。他俩有个共同的毛病，而非美小伙子当中这毛病相当流行：偏爱黄皮肤女人。两人都赌咒说，有色人种的绅士要过得快活，三样东西缺一不可：黄灿灿的钞票、黄姑娘、黄出租车。头一样他们搞起来不难，第三样更是伸手就来，可黄姑娘们，他们发现，又轻浮又善变，实在难拴得住。这路姑娘人人抢着要，想不叫情敌把她抢了去，差不多得有百万家财才成。
 
 ===Original===
 “No more yallah gals for me!” Max announced with finality, sipping his drink. “I’ll grab a black gal first.”
@@ -370,7 +370,7 @@ He rose hurriedly, paid for his breakfast, rushed out of the door, almost ran in
 He tore up the steps two at a time and into the sitting room. It was crowded with white reporters from the daily newspapers and black reporters from the Negro weeklies. In their midst he recognized Dr. Junius Crookman, tall, wiry, ebony black, with a studious and polished manner. Flanking him on either side were Henry (“Hank”) Johnson, the “Numbers” banker and Charlie (“Chuck”) Foster, the realtor, looking very grave, important and possessive in the midst of all the hullabaloo.
 
 ===Chinese===
-就在这时，一个决心猛地攫住了他。他又看了一眼报上的报道。没错，克鲁克曼正下榻在菲莉斯·惠特利酒店。何不去看看这事到底有几成真？何不头一个站出来试试的黑人？当然，这是冒险，可想想吧，三天就能变白！再不用受吉姆·克劳（种族隔离）的气了，再不用挨骂受辱了。当了白人，他哪儿都能去，想当什么人当什么人，想干什么几乎就能干什么，终于是个自由人了……而且八成还能见到那位亚特兰大来的姑娘。多美的前景！
+就在这时，一个决心猛地攫住了他。他又看了一眼报上的报道。没错，克鲁克曼正下榻在菲莉斯·惠特利酒店。何不去看看这事到底有几成真？何不当头一个站出来试试的黑人？当然，这是冒险，可想想吧，三天就能变白！再不用受吉姆·克劳（种族隔离）的气了，再不用挨骂受辱了。当了白人，他哪儿都能去，想当什么人当什么人，想干什么几乎就能干什么，终于是个自由人了……而且八成还能见到那位亚特兰大来的姑娘。多美的前景！
 
 他霍地起身，付了早饭钱，夺门而出，差点撞上一个举着牌子的白人老头——牌子上宣传的是一场黑人兄弟会舞会——然后大步流星，几乎是跑着，奔向菲莉斯·惠特利酒店。
 
@@ -490,7 +490,7 @@ The impatient Max Disher saw him as often as possible and kept track of developm
 At last the sanitarium was ready for business. Huge advertisements appeared in the local Negro weeklies. Black Harlem was on its toes. Curious throngs of Negroes and whites stood in front of the austere six-story building gazing up at its windows.
 
 ===Chinese===
-第二天，各报用长篇大幅刊出了对朱尼厄斯·克鲁克曼医生的访谈，中间穿插着他本人、他的后台老板以及那个被变白了的塞内加尔人的照片。这事成了全城的谈资，很快又成了全国的谈资。关于这项发现的长篇社论连篇累牍，学术团体争相登门请这位黑人生物学家去演讲，杂志社哀求他写稿，可他把一概回绝，拒绝解释自己的疗法。舆论斥责这种态度有失科学家身份，还含沙射影、甚至公然宣称：对黑人，本来就不能指望更多。
+第二天，各报用长篇大幅刊出了对朱尼厄斯·克鲁克曼医生的访谈，中间穿插着他本人、他的后台老板以及那个被变白了的塞内加尔人的照片。这事成了全城的谈资，很快又成了全国的谈资。关于这项发现的长篇社论连篇累牍，学术团体争相登门请这位黑人生物学家去演讲，杂志社哀求他写稿，可他一概回绝，拒绝解释自己的疗法。舆论斥责这种态度有失科学家身份，还含沙射影、甚至公然宣称：对黑人，本来就不能指望更多。
 
 但克鲁克曼对公众的鼓噪置若罔闻，靠合伙人的财力资助，筹划起了把黑人变成白种人这场规模宏大、财源滚滚的实验。
 
@@ -584,7 +584,7 @@ Max Disher, arrayed only in a hospital bathrobe and a pair of slippers, was esco
 He quailed as he saw the formidable apparatus of sparkling nickel. It resembled a cross between a dentist’s chair and an electric chair. Wires and straps, bars and levers protruded from it and a great nickel headpiece, like the helmet of a knight, hung over it. The room had only a skylight and no sound entered it from the outside. Around the walls were cases of instruments and shelves of bottles filled with strangely colored fluids. He gasped with fright and would have made for the door but the two husky attendants held him firmly, stripped off his robe and bound him in the chair. There was no retreat. It was either the beginning or the end.
 
 ===Chinese===
-马克斯·迪舍尔只穿一件病号浴袍、趿一双拖鞋，由两个白大褂护理员一左一右护送到电梯前。他们到六层下了电梯，走到走廊尽头。马克斯又兴奋又紧张，浑身直打颤。万一出了岔子怎么办？万一大夫失了手怎么办？他想起糜鹿会（Elks）每年夏天去熊山的郊游，想起黄得发亮的米妮和她那间花花绿绿的公寓，想起在达荷美赌场跟哈莱姆的棕色美人儿们跳最新舞步的那些快活夜晚，想起拉法耶特剧院里腾跳欢舞的歌舞队，想起在布吉的地下酒吧和欢乐调俱乐部消磨掉的一个个钟头——他犹豫了。随后，他憧憬起自己作为白人的前程——说不定还会成为那位亚特兰大高个儿金发美人的丈夫——于是他下定决心，迈进了那间神秘房间的门。
+马克斯·迪舍尔只穿一件病号浴袍、趿一双拖鞋，由两个白大褂护理员一左一右护送到电梯前。他们到六层下了电梯，走到走廊尽头。马克斯又兴奋又紧张，浑身直打颤。万一出了岔子怎么办？万一大夫失了手怎么办？他想起麋鹿会（Elks）每年夏天去熊山的郊游，想起黄得发亮的米妮和她那间花花绿绿的公寓，想起在达荷美赌场跟哈莱姆的棕色美人儿们跳最新舞步的那些快活夜晚，想起拉法耶特剧院里腾跳欢舞的歌舞队，想起在布吉的地下酒吧和欢乐调俱乐部消磨掉的一个个钟头——他犹豫了。随后，他憧憬起自己作为白人的前程——说不定还会成为那位亚特兰大高个儿金发美人的丈夫——于是他下定决心，迈进了那间神秘房间的门。
 
 看见那台寒光闪闪的镍金属庞然大物，他不由得心里一哆嗦。那玩意儿像是牙科椅和电椅的杂交种，探出电线、皮带、横杠和操纵杆，顶上悬着一个大镍罩，活像骑士的头盔。屋里只有一扇天窗，外面的任何声音都进不来。四壁立着器械柜，架子上的瓶子盛满颜色古怪的药水。他吓得倒抽一口冷气，转身就想往门口冲，却被两个壮实的护理员牢牢按住，扒下浴袍，绑在了椅子上。退路是没有了。不是新生，就是完蛋。
 
@@ -600,7 +600,7 @@ The reflection in the mirror gave him new life and strength. He now stood erect,
 ===Chinese===
 马克斯·迪舍尔由两名护理员一边一个架着，跌跌撞撞、慢腾腾地顺着大厅朝电梯挪去。他只觉得浑身虚软，像被掏空了似的，一个劲儿地恶心；皮肤又干又烫，一阵阵地抽动；五脏六腑火烧火燎地疼。三人缓缓走过走廊时，不时有蓝绿色的光从某扇门里迸射出来——又有病人被送进去了。机器低沉地嗡嗡震颤，一股刺鼻的气味弥漫在空气里。穿制服的护士和护理员们来来回回，脚步匆匆地忙着各自的活计。一切安静、迅捷、高效，而且透着一股邪气。
 
-他真是感激不尽，自己总算熬过了那台可怕机器的苦刑——那玩意儿活脱脱像把电椅。一想起被它钳住的那些钟头，中间还得隔三差五被灌下那些令人作呕的怪药汤，他就不由得浑身一颤。可等到了电梯口，他往镜子里一瞧，不由得又惊又喜：白，可算白成了！那光滑的棕色皮肤不见了。那两片微厚的嘴唇和埃塞俄比亚式的鼻子不见了。那一头卷结的头发也不见了——自从「卷发终结」药水（kink-no-more lotions）问世，把非美同胞（Aframerican）从梳子的暴政和折磨中解救出来以来，他一直精心把它拉直。再不用花钱买增白霜了；再不受歧视了；眼前的路上再没有绊脚石了。他自由了！整个世界尽归他受用，而一身猪肉色的皮肤，就是他「芝麻开门」的秘咒！
+他真是感激不尽，自己总算熬过了那台可怕机器的苦刑——那玩意儿活脱脱像把电椅。一想起被它钳住的那些钟头，中间还得隔三差五被灌下那些令人作呕的怪药汤，他就不由得浑身一颤。可等到了电梯口，他往镜子里一瞧，不由得又惊又喜：白，可算白成了！那光滑的棕色皮肤不见了。那两片微厚的嘴唇和埃塞俄比亚式的鼻子不见了。那一头卷结的头发也不见了——自从「鬈发终结」药水（kink-no-more lotions）问世，把非美同胞（Aframerican）从梳子的暴政和折磨中解救出来以来，他一直精心把它拉直。再不用花钱买增白霜了；再不受歧视了；眼前的路上再没有绊脚石了。他自由了！整个世界尽归他受用，而一身猪肉色的皮肤，就是他「芝麻开门」的秘咒！
 
 镜中的影像给了他新的生命和力气。他如今挺直腰板，不用人搀了，冲那两个高个子的黑人护理员咧嘴一笑。「好啦，伙计们，」他得意洋洋地说，「我这就算齐活了。老克那台机器真是灵验。等我肚子里垫上点东西，就啥事没有了。」
 
@@ -616,7 +616,7 @@ A moment or two later Max found himself the center of a flying wedge of five or 
 
 他正要推开前门，一名警卫有力的胳膊把他拦住了。「等一等，」那人说，「我们帮你从那堆人里挤出去。」
 
-也就一两分钟的工夫，马克斯发现自已处在一支楔形队伍的中心——五六个壮实的特别警员，正从一群攒动的有色人种中间劈开一条路。从疗养院最高一级台阶上望去，只见人群漫过人行道，涌到街心，一直漫过街角。五十名交通警察累得满头大汗，好歹把那些预备就医的人拦在队伍里，别让他们钻到出租车和卡车的轮子底下去。
+也就一两分钟的工夫，马克斯发现自己处在一支楔形队伍的中心——五六个壮实的特别警员，正从一群攒动的有色人种中间劈开一条路。从疗养院最高一级台阶上望去，只见人群漫过人行道，涌到街心，一直漫过街角。五十名交通警察累得满头大汗，好歹把那些预备就医的人拦在队伍里，别让他们钻到出租车和卡车的轮子底下去。
 
 ===Original===
 Finally he reached the curb, exhausted from the jostling and squeezing, only to be set upon by a mob of newspaper photographers and reporters. As the first person to take the treatment, he was naturally the center of attraction for about fifteen of these journalistic gnats. They asked a thousand questions seemingly all at once. What was his name? How did he feel? What was he going to do? Would he marry a white woman? Did he intend to continue living in Harlem?
@@ -728,9 +728,7 @@ They dined and they danced. Then they went to a cabaret, where, amid smoke, nois
 
 他们沐着白花花的光焰，沿百老汇大街走到一家晚宴舞厅。对马克斯来说，这简直如在天堂。以前他也逛过时报广场一带，可从没有过这般彻底自由、笃定踏实的感觉。如今再没有人因为他身边伴着白人姑娘而好奇地打量他了——从前他跟米妮，他那位有八分之一黑人血统（octoroon）的前女友，一道下到这里来的时候，人们可是要瞧的。天哪，真棒！
 
-他们又吃又跳。随后进了一家歌舞场，在烟雾、喧闹和汗味当中，喝着号称威士忌的玩意儿，看半裸的歌舞队卖弄身段。尽管满心欢喜，马克斯却觉得挺乏味。这些白鬼（ofay）的游乐场子总缺点儿什么，或者说，多出了在哈莱姆那些黑白混杂的场子里找不到的什么东西。这里的欢乐和放纵明摆着是硬装出来的。顾客们个个使足了劲儿，向旁人证明自己玩得痛快极了。一切都那么勉强，跟他惯常所熟悉的完全两样。在他看来，黑人要快活得多，玩得也更尽兴，却反倒更有分寸，实际上更雅致。连跳舞都不一样。黑人踩着节拍，准确、从容、仪态自然；而这些笨手笨脚的对儿，一半时候都踏不上点子，卖力得跟在货轮肚子里卸货的码头工一样，吵吵嚷嚷，僵硬难看。他们跳到最好，也不过是做体操，而黑人跳的是万种风情。他感到一阵厌恶、幻灭加怀乡交织的刺痛，好在此念转瞬即逝。他望望对面俏丽的西比尔，再环顾周围其他白人女子——个个漂亮，穿着昂贵的礼服——这一眼便暂时把心里盘踞的那些念头撵跑了。
-
----
+他们又吃又跳。随后进了一家歌舞场，在烟雾、喧闹和汗味当中，喝着号称威士忌的玩意儿，看半裸的歌舞队卖弄身段。尽管满心欢喜，马克斯却觉得挺乏味。这些白鬼（ofay）的游乐场子总缺点儿什么，或者说，多出了在哈莱姆那些黑白混杂的场子里找不到的什么东西。这里的欢乐和放纵明摆着是硬装出来的。顾客们个个使足了劲儿，向旁人证明自己玩得痛快极了。一切都那么勉强，跟他惯常所熟悉的完全两样。在他看来，黑人要快活得多，玩得也更尽兴，却反倒更有分寸，实际上更雅致。连跳舞都不一样。黑人踩着节拍，准确、从容、仪态自然；而这些笨手笨脚的对儿，一半时候都踏不上点子，卖力得跟在货轮肚子里卸货的码头工一样，吵吵嚷嚷，僵硬难看。他们跳到最好，也不过是做体操，而黑人跳的是万种风情。他感到一阵厌恶、幻灭加怀乡交织的刺痛，好在此念转瞬即逝。他望望对面俏丽的西比尔，再环顾周围其他白人女子——其中许多人都很漂亮，穿着昂贵的礼服——这一眼便暂时把心里盘踞的那些念头撵跑了。
 
 ===Original===
 They parted at three o’clock, after she had given him her telephone number. She pecked him lightly on the cheek in payment, doubtless, for a pleasant evening’s entertainment. Somewhat disappointed because she had failed to show any interest in his expressed curiosity about the interior of her apartment, he directed the chauffeur to drive him to Harlem. After all, he argued to himself in defense of his action, he had to get his things.
@@ -772,7 +770,7 @@ Max waited in the cold for about two or three minutes and then the door suddenly
 
 「邦尼·布朗在里头吗？」马克斯没了辙，只好问。
 
-「在，他在里头。你认识他？行，我把他就叫出来，看他认不认得你。」
+「在，他在里头。你认识他？行，我这就把他叫出来，看他认不认得你。」
 
 马克斯在寒风里等了两三分钟，门忽然开了，邦尼·布朗晃晃悠悠地走出来。他就着门顶那只电灯泡的光，眯眼端详马克斯。
 
@@ -967,7 +965,7 @@ Dr. Junius Crookman, looking tired and worn, poured himself another cup of coffe
 
 「就在路上呢，大夫，就在路上。」这位昔日的数字彩票大王答道，「今儿一早俺刚跟那家伙通过话。他说兴许明天就能到货。」
 
-「哼，咱们可真是急需它，」查克·福斯特说。他就坐在约翰逊身旁那张宽大的皮沙发。「照现在这样，生意咱们都已经接不过来了。」
+「哼，咱们可真是急需它，」查克·福斯特说。他就坐在约翰逊身旁那张宽大的皮沙发上。「照现在这样，生意咱们都已经接不过来了。」
 
 「你正在收的那几处新场子怎么样了？」医生问。
 
@@ -1136,7 +1134,7 @@ Strange Negroes from the West and South who had heard the good news were to be s
 
 ---
 ===Chinese===
-一带那些做分期付款生意的家具行和服装行，也开始尝到「黑色终结」公司业绩带来的滋味。收账员纷纷报告说，某些人家连同他们赊购的物件一齐没了踪影，怎么也找不着。据说，许多有色人把自己的家具卖给了旧货铺，揣着货款，一头没进了白人公民的汪洋大海。
+这一带那些做分期付款生意的家具行和服装行，也开始尝到「黑色终结」公司业绩带来的滋味。收账员纷纷报告说，某些人家连同他们赊购的物件一齐没了踪影，怎么也找不着。据说，许多有色人把自己的家具卖给了旧货铺，揣着货款，一头没进了白人公民的汪洋大海。
 
 与此同时，哈莱姆街面上的白人似乎比过去二十年的任何时候都多。其中许多人看上去跟黑人处得再亲热不过，有说有笑，同桌吃饭，同场跳舞，做派毫不「高加索」。这类交往向来只在天黑之后进行，大白天倒难得一见。
 
@@ -1153,7 +1151,7 @@ Where, she wondered, would she get the money. Like most New Yorkers she put up a
 ===Chinese===
 西塞蕾塔·布兰迪什夫人（Madame Sisseretta Blandish）怏怏不乐地坐在她那间陈设华丽的直发店前门旁的扶手椅里，直勾勾地望着来来往往的行人和车流。这两个礼拜，她的日子不好过。出去的多，进来的无。多少年来，她的本行干得顺风顺水，被社区推崇为商界头面人物之一。她经营着一爿兴旺的买卖，专门把黑人拾掇得尽量像白人；凭着这份显赫，她最近第四次当选「美国种族自尊联盟」副主席。她还兼任「社会平等联盟」纽约分会妇女委员会的主任，在本地共和党政治中也占着一把交椅。可这些荣耀几乎带不来一个子儿。它们付不了她的房租，也添置不起她那亚马逊巨人身材所需的宽袍大袖。就在这一天，房东还给她捎来一句丧气话：要么见钱，要么腾房。
 
-到哪儿去弄这笔钱呢？她犯着嘀咕。同大多数纽约人一样，她门面撑得大，后头现钱少，总眼巴巴盼着明天时来运转。靠东借西凑，房租她已经凑齐了三分之二，只要再能「做」上几个卷毛脑袋，就能账目两清；可是整整两个礼拜，几乎没有一位客人迈过她的门槛，只有两三个从下城上来的犹太姑娘照例来拉头发——因为那头发在北欧人的世界里实在经不起检阅。黑人妇女们似乎把她抛弃了。一天又一天，她眼睁睁看着老主顾们脚步匆匆地打门前走过，连朝她这边瞅一眼都不。千真万确，黑人社会里正发生着一场革命。
+到哪儿去弄这笔钱呢？她犯着嘀咕。同大多数纽约人一样，她门面撑得大，后头现钱少，总眼巴巴盼着明天时来运转。靠东借西凑，房租她已经凑齐了三分之二，只要再能「做」上几个卷毛脑袋，就能账目两清；可是整整两个礼拜，几乎没有一位客人迈过她的门槛，只有两三个从下城上来的犹太姑娘照例来拉头发——因为那头发在北欧人的世界里实在经不起检阅。黑人妇女们似乎把她抛弃了。一天又一天，她眼睁睁看着老主顾们脚步匆匆地打门前走过，连朝她这边瞅一眼都不肯。千真万确，黑人社会里正发生着一场革命。
 
 「哎哟，辛普森小姐！」直发师冲着一位走过门前的年轻姑娘喊道。「不打个招呼就走吗？」
 
@@ -1371,7 +1369,7 @@ Matthew went gaily back to his hotel. “Man alive!” he chortled to himself. �
 
 「让俺瞅瞅，」他喃喃地念出声来，「人类学。趁俺还没把这词儿说溜了嘴，先把它弄个门儿清。……哼嗯！哼嗯！……这小子必定满肚子学问。」那条定义他念了两遍也没念懂，便合上词典，推到一边，又从烟砖上切下老大一片嚼烟，往转椅里一靠——动了这番不惯动的脑筋，得歇息歇息了。
 
-马修欢天喜地地回旅馆去。「老天爷！」他暗自乐出了声，「好运气来啦！老麦克斯可压不长久。……请不请俺演讲？嘿，俺可不打算闷着！」一想到马上就能挨近真金白银，他乐得款待了自己一顿昂贵的晚饭，外加一支两毛五的雪茄。饭后他又向旅馆警探——一个土生土长的亚特兰大人——进一步打听吉文斯老头的底细。
+马修欢天喜地地回旅馆去。「老天爷！」他暗自乐出了声，「好运气来啦！老马克斯可压不长久。……请不请俺演讲？嘿，俺可不打算闷着！」一想到马上就能挨近真金白银，他乐得款待了自己一顿昂贵的晚饭，外加一支两毛五的雪茄。饭后他又向旅馆警探——一个土生土长的亚特兰大人——进一步打听吉文斯老头的底细。
 
 ===Original===
 “Oh, he's well heeled—the old crook!” remarked the detective. “Damnify could ever understand how such ignorant people get a-hold of th' money; but there y'are. Owns as pretty a home as you can find around these parts an' damn 'f he ain't stahtin' a new racket.”
@@ -1551,7 +1549,7 @@ Matthew could hardly believe his ears. Givens’s daughter! Incredible! What a c
 
 马修简直不敢相信自己的耳朵。吉文斯的女儿！不可思议！多巧的机缘！多大的福气！想不想见她？他探过身去，吼了一声：「想！」
 
-## V / 第五章
+## V / 五
 
 ===Original===
 A huge silver monoplane glided gracefully to the surface of Mines Field in Los Angeles and came to a pretty stop after a short run. A liveried footman stepped out of the forward compartment armed with a stool which he placed under the rear door. Simultaneously a high-powered foreign car swept up close to the airplane and waited. The rear door of the airplane opened, and to the apparent surprise of the nearby mechanics a tall, black, distinguished-looking Negro stepped out and down to the ground, assisted by the hand of the footman. Behind him came a pale young man and woman, evidently secretaries. The three entered the limousine which rapidly drove off.
@@ -1591,7 +1589,7 @@ They lapsed into silence. Sandol, the erstwhile Senegalese, stepped from the coc
 
 「你怎么知道？」头一个顶了回去，「没准是些让他变白了的黑崽子呢。」
 
-「这话在理，」那位答道，「如今这世道，谁都分不清谁是谁了。要我说，那个北欧骑士团（Knights of Nordica）就该出来管管这事。俩月前我入了他们的伙，可他们除了卖给我一身旧制服、开过两三回会，屁事没干。」
+「这话在理，」那位答道，「如今这世道，谁都分不清谁是谁了。要我说，那个北欧骑士团（Knights of Nordica）就该出来管管这事。俩月前我入了他们的伙，可他们除了卖给我一身破制服、开过两三回会，屁事没干。」
 
 他们不再作声。昔日的塞内加尔人桑多尔（Sandol）咧着嘴从驾驶舱里走出来。「唉，这些美利坚人哪，」他一面喃喃自语，一面检查引擎，把每个部件都细细摸了一遍。
 
@@ -1651,7 +1649,7 @@ They drained their glasses, and returned them to the polished surface of the tab
 ===Chinese===
 「别高兴得太早，」福斯特告诫道，「反对的势力一天比一天凶。这栋楼我多付了七万五千块钱，比它本身值的还多。」
 
-「可房子你不还是到手了嘛，是不是？」约翰逊说，「我一贯那句话：只要手里有钱，在这个爷们儿的国度里啥都能弄到手。事情一紧，就把那本老支票簿掏出来，天下太平。」
+「可房子你不还是到手了嘛，是不是？」约翰逊说，「我一贯那句话：只要手里有钱，在这个白人当家的国家里啥都能弄到手。事情一紧，就把那本老支票簿掏出来，天下太平。」
 
 「乐天派！」福斯特哼了一声。
 
@@ -1751,7 +1749,7 @@ Up from the South they came in increasing droves, besieging the Black-No-More sa
 
 黑人生意挨的闷棍也不轻。既然掏上两个星期的工钱就能把拉直头发、漂白皮肤这两桩事一劳永逸地办妥，谁还费那个劲去搞什么一次性拉发、临时美白？黑人公众这一转念，直接后果就是让生产增白拉发药水的公司几乎破了产。这些公司大半把持在精明的希伯来人手里，但至少有半打是黑人自家的。这行当急速衰落，又大大削减了黑人周报的收入——它们全指望着这类广告糊口。至于拉发这门手艺活儿，原本给成千上万有色妇女提供了饭碗，免得她们回去干洗衣烫衣的营生，如今也萧条到十家铺子有九家挂出了「铺面招租」的牌子。
 
-各黑人区（Black Belt）里那些靠住房隔离才攥得住黑人选票、靠「保护」非法勾当养得脑满肠肥的黑人政客，枉自宣讲什么黑人大团结、种族自豪感和政治解放；可什么也拦不住这场投奔白种人的大出走。政客们阴郁地坐在办公室里盘算：是认输服软、直奔最近的「黑色终结」疗养院呢，还是再撑一阵，指白人出面叫停克鲁克曼医生一伙的营生。后者确实是他们唯一的指望，因为广大黑人同胞正一个钢镚一个钢镚地攒钱，预备换取色彩解放，连赌也不赌了，窑子也不逛了，周六夜里的群架也不打了。往常那些油水来路，就此断绝。黑人政客们当然向他们的白人主子求救，却沮丧地发现：主子们大半已被精明的汉克·约翰逊妥妥帖帖地买通了。
+各黑人区（Black Belt）里那些靠住房隔离才攥得住黑人选票、靠「保护」非法勾当养得脑满肠肥的黑人政客，枉自宣讲什么黑人大团结、种族自豪感和政治解放；可什么也拦不住这场投奔白种人的大出走。政客们阴郁地坐在办公室里盘算：是认输服软、直奔最近的「黑色终结」疗养院呢，还是再撑一阵，指望白人出面叫停克鲁克曼医生一伙的营生。后者确实是他们唯一的指望，因为广大黑人同胞正一个钢镚一个钢镚地攒钱，预备换取色彩解放，连赌也不赌了，窑子也不逛了，周六夜里的群架也不打了。往常那些油水来路，就此断绝。黑人政客们当然向他们的白人主子求救，却沮丧地发现：主子们大半已被精明的汉克·约翰逊妥妥帖帖地买通了。
 
 每一处黑人聚居区那种近乎欧洲的风情——音乐、笑声、欢愉、打趣和无拘无束——一去不返。取而代之的，是战时兵营、新油田或淘金热前夜常见的那股亢奋忙乱、狂野眼神和绷紧的面孔。歌谣与故事里那个乐天知命的黑人永远地消失了，顶替他的是一个神经兮兮、见钱眼开的黑家伙，把钢镚儿往袜筒里塞，急不可耐地攒够付给克鲁克曼医生的那笔钱。
 
@@ -1868,8 +1866,6 @@ This exhibition proved contagious. Rev. Herbert Gronne, face flushed and shoutin
 「我们忠贞奉献的神职人员，」他声若洪钟，「正被逼去干体力活，黑人教会正在迅速消亡。」接着他对「黑色终结」发起了一场暴风骤雨般的痛骂，声称任何能让这家公司关门的手段都值得赞成。他激动起来，唾沫横飞，长臂乱舞，跺脚捶桌，眼珠乱翻，把自己的椅子都带倒了，险些一屁股坐到地毯上，总而言之，把黑人乡野布道牧师的看家把式全使唤了出来。
 
 这场表演证明极富感染力。赫伯特·格罗内牧师满面通红，高喊着「阿门」，从屋子这头正步走到那头；罗伯茨上校活像个醉醺醺的涂黑脸滑稽戏子，前摇后晃拍着巴掌；其余的人也开始哼哼唧唧、长吁短叹。拿破仑·威灵顿·杰克逊博士一见机会来了，便用他那浑厚的女高音唱起一支灵歌。众人立刻跟着唱了起来。连空气都仿佛充满了激情。
-
-## V / 第五章
 
 ===Original===
 Bishop Whooper was about to start up again, when Dr. Beard, who had sat cold and disdainful through this outbreak of revivalism, toying with his gold-rimmed fountain pen and gazing at the exhibition through half-closed eyelids, interrupted in sharp metallic tones.
@@ -2186,11 +2182,11 @@ For over six months the order had been publishing *The Warning*, an eight-page n
 
 As the money flowed in, Matthew's fame as a great organizer spread throughout the Southland, and he suddenly became the most desirable catch in the section. Beautiful women literally threw themselves at his feet, and, as a former Negro and thus well versed in the technique of amour, he availed himself of all offerings that caught his fancy.
 ===Chinese===
-1934 年复活节，两件大事相继发生。头一件，是在北欧骑士团崭新的钢筋混凝土大礼堂里举行的盛大群众集会，为的是双重庆祝：一是这个好斗的秘密社团成立一周年，二是第一百万名会员的诞生。第二件大事，则是海伦·吉文斯与马修·费舍尔——北欧骑士团的至尊吉罗（Grand Exalted Giraw）——的婚礼。
+1934 年复活节，两件大事相继发生。头一件，是在北欧骑士团崭新的钢筋混凝土大礼堂里举行的盛大群众集会，为的是双重庆祝：一是这个好斗的秘密社团成立一周年，二是第一百万名会员的诞生。第二件大事，则是海伦·吉文斯与马修·费舍尔——北欧骑士团的至尊大吉罗（Grand Exalted Giraw）——的婚礼。
 
 吉文斯牧师——社团的帝国大巫师（Imperial Grand Wizard）——从不后悔把费舍尔拉进社团、让他当上自己的左膀右臂。会员人数突飞猛进；尽管大巫师时常挪用公款，金库里的钱还是胀得快要爆开；礼服工场日夜开工；社团的声势越来越浩大，以致吉文斯牧师开始做起美梦，想在白宫里谋个位子，退一步也要在白宫旁边安个差事。
 
-六个多月以来，社团一直在出版《警告报》——一份八个版面的小报，通栏是触目惊心的血红标题，配着画得拙劣的四分之一版漫画，主编正是马修。南方可敬的劳动人民踊跃抢购，一个字一个字地囫囵吞下，句句信以为真。马修用 14 磅大字、清一色的单音节词写社论，把白人至上面临的重重威胁、以及把它碾个稀烂的绝对必要，描绘得毛骨悚然。他手段高明，把教皇、黄祸、外侨入侵、外国纠缠统统同"黑色终结"串成一气，说成是魔鬼的惯技。他写得那么直截了当、义形于色，有时候连他自己都差点信以为真。
+六个多月以来，社团一直在出版《警告报》——一份八个版面的小报，通栏是触目惊心的血红标题，配着画得拙劣的四分之一版漫画，主编正是马修。南方可敬的劳动人民踊跃抢购，一个字一个字地囫囵吞下，句句信以为真。马修用 14 磅大字、清一色的单音节词写社论，把白人至上面临的重重威胁、以及把它碾个稀烂的绝对必要，描绘得毛骨悚然。他手段高明，把教皇、黄祸、外侨入侵、外国纠缠统统同「黑色终结」串成一气，说成是魔鬼的惯技。他写得那么直截了当、义形于色，有时候连他自己都差点信以为真。
 
 随着金钱滚滚而来，马修作为一大组织奇才的名声传遍南方全境，转眼成了这一带人人争抢的头号金龟婿。漂亮女人当真一个个扑倒在他脚下；他呢，身为前黑人，于谈情说爱的门道无所不精，凡入眼的奉献一概照单全收。
 
@@ -2205,7 +2201,7 @@ He always prefaced his proposition by pointing out that the working people were 
 ===Chinese===
 与此同时，他成了吉文斯家的常客，尤其是在他打心眼里厌恶的吉文斯太太出门的时候。打一开始，海伦就对马修另眼相看。她一向渴望身边有个受过教育的男人，一个科学家，一个有文采的男人。在她眼里，马修三者兼备。相识才两天，马修就头一回求婚；她之所以踌躇，只因看不出他究竟有没有几个钱。北欧骑士团的金库越鼓，她对马修越软；等到他能夸口银行里存着一百万美元，她便点头应下了婚事，并在此期间接受了他热烈的拥抱。
 
-于是，在一群身穿长袍的骑士震天的呐喊声里，两人在新礼堂的舞台上结成了神圣姻缘。新婚燕尔，两人都很快活。海伦称心如意地嫁了个如意的丈夫，只遗憾他老跟她所谓的下里巴人厮混；马修则抱得了梦中佳人，十二分满足，只是微微遗憾她那位奇形怪状的老妈还没死，再有几失望——太太愚笨的程度，实在远远超过了她标致的程度。
+于是，在一群身穿长袍的骑士震天的呐喊声里，两人在新礼堂的舞台上结成了神圣姻缘。新婚燕尔，两人都很快活。海伦称心如意地嫁了个如意的丈夫，只遗憾他老跟她所谓的下里巴人厮混；马修则抱得了梦中佳人，十二分满足，只是微微遗憾她那位奇形怪状的老妈还没死，再有几分失望——太太愚笨的程度，实在远远超过了她标致的程度。
 
 马修帮着把北欧骑士团的摊子一支起来、滚滚的进项足以喂饱贪得无厌的吉文斯牧师，便着手琢磨另辟财路的门道。他手中有权，有影响，有名声，打算物尽其用。于是他逐一求得接见，会晤了佐治亚州首府的几位工商界巨头。
 
@@ -2220,13 +2216,13 @@ The great mass of white workers, however, was afraid to organize and fight for m
 
 Despite his increasing wealth (the money came in so fast he could scarcely keep track of it), Matthew maintained close contact with the merchants and manufacturers. He sent out private letters periodically to prominent men in the Southern business world in which he told of the marked psychological change that had come over the working classes of the South since the birth of the K. of N. He told how they had been discontented and on the brink of revolution when his organization rushed in and saved the South. Unionism and such destructive nostrums had been forgotten, he averred, when *The Warning* had revealed the latest danger to the white race. Of course, he always added, such work required large sums of money and contributions from conservative, substantial and public-spirited citizens were ever acceptable. At the end of each letter there appeared a suggestive paragraph pointing out the extent to which the prosperity of the New South was due to its "peculiar institutions" that made the worker race conscious instead of class conscious, and that with the passing of these "peculiar institutions" would also pass prosperity. This reasoning proved very effective, financially speaking.
 ===Chinese===
-接着，他阐明已经寿终正寝的三K党同北欧骑士团的分别。两者固然都热心公共道德、种族纯正，都防备着教皇对美国的入侵威胁；可他这个社团的目光更高远，看清了自己更大的天职：靠稳定劳资关系来永葆南方繁荣。他说，北欧骑士团会员日增，完全压得住一切激进主义；随后又放胆断言，"黑色终结"受着俄国布尔什维克的津贴。诸位先生可肯捐出一小笔款项，助北欧主义者一臂之力？他们肯，而且果真捐了。每逢这条财源的现款一告疲软，马修只消吩咐自己的印刷铺赶印一捆共产主义小册子，派密探们到纱厂工厂四处一撒，捐款立时便见回涨。
+接着，他阐明已经寿终正寝的三K党同北欧骑士团的分别。两者固然都热心公共道德、种族纯正，都防备着教皇对美国的入侵威胁；可他这个社团的目光更高远，看清了自己更大的天职：靠稳定劳资关系来永葆南方繁荣。他说，北欧骑士团会员日增，完全压得住一切激进主义；随后又放胆断言，「黑色终结」受着俄国布尔什维克的津贴。诸位先生可肯捐出一小笔款项，助北欧主义者一臂之力？他们肯，而且果真捐了。每逢这条财源的现款一告疲软，马修只消吩咐自己的印刷铺赶印一捆共产主义小册子，派密探们到纱厂工厂四处一撒，捐款立时便见回涨。
 
-马修这门有利可图的副业，开张得正是时候。城里失业的一抓一大把，工资一削再削，活计越赶越紧。工人中间怨声载道，其中一小撮已经竖起耳朵，愿意听听那半打胆小如鼠的保守工会组织者的说项了——这班人拿着薪水，本说来要把全城组织成工会，至今却寸步未进。有个工会，到头来兴许也不算太坏。
+马修这门有利可图的副业，开张得正是时候。城里失业的一抓一大把，工资一削再削，活计越赶越紧。工人中间怨声载道，其中一小撮已经竖起耳朵，愿意听听那半打胆小如鼠的保守工会组织者的说项了——这班人拿着薪水，本来说要把全城组织成工会，至今却寸步未进。有个工会，到头来兴许也不算太坏。
 
-可是，广大白人工人不敢组织起来为加工资而斗，只因心里扎了根似的害怕黑人抢走他们的差事。他们听说过黑人工人在白人民团的枪口底下夺走白人的活计，不敢去冒那个险。起初读到"黑色终结"公司的种种活动，他们心底还暗暗松了口气，颇近于宽慰；可等北欧骑士团的演说家们和《警告报》的社论开始描绘起大祸临头，他们就把自己的经济疾苦忘了个精光，扯着嗓子喊叫，非要克鲁克曼大夫一伙的性命不可。可不是嘛，他们开始论证：如今谁是谁都认不出来啦！这正是万祸之源。他们的道理是：世道艰难，就因为身边挤满了白皮黑人，抢他们的饭碗，糟蹋他们美国式的生活水准。诚然，他们哪一个也不曾过上过什么美国式的生活水准，可这一层从没在他们任何人脑子里转过。于是他们蜂拥去北欧骑士团的集会，一夜又一夜听得魂儿都出了窍：只在乡下一间屋里的小学堂念完八年级的吉文斯牧师，给他们大讲遗传定律，又口若悬河，痛陈黑娃娃日益迫近的危险。
+可是，广大白人工人不敢组织起来为加工资而斗，只因心里扎了根似的害怕黑人抢走他们的差事。他们听说过黑人工人在白人民团的枪口底下夺走白人的活计，不敢去冒那个险。起初读到「黑色终结」公司的种种活动，他们心底还暗暗松了口气，颇近于宽慰；可等北欧骑士团的演说家们和《警告报》的社论开始描绘起大祸临头，他们就把自己的经济疾苦忘了个精光，扯着嗓子喊叫，非要克鲁克曼大夫一伙的性命不可。可不是嘛，他们开始论证：如今谁是谁都认不出来啦！这正是万祸之源。他们的道理是：世道艰难，就因为身边挤满了白皮黑人，抢他们的饭碗，糟蹋他们美国式的生活水准。诚然，他们哪一个也不曾过上过什么美国式的生活水准，可这一层从没在他们任何人脑子里转过。于是他们蜂拥去北欧骑士团的集会，一夜又一夜听得魂儿都出了窍：只在乡下一间屋里的小学堂念完八年级的吉文斯牧师，给他们大讲遗传定律，又口若悬河，痛陈黑娃娃日益迫近的危险。
 
-尽管家业越滚越大（钱来得太快，他简直来不及记），马修仍同商人厂主们过从甚密。他定期向南方工商界的头面人物发出私信，告知自北欧骑士团（K. of N.）问世以来，南方劳动阶级的心理发生了怎样显著的变化。他说，他们本来如何满腹怨气、革命已到边沿，幸得他的组织火速杀到，救下了南方。他一口保证，《警告报》揭出白人种族面临的最新危险之后，工团主义以及诸如此类的虎狼偏方便被抛到了九霄云外。当然，他照例补上一句：这般事业需款甚巨，保守、殷实、热心公益的公民解囊相助，无任欢迎。每封信的末尾，总缀着一段意味深长的文字，点明新南方的繁荣在多大程度上拜它的"特殊制度"所赐——正是这些制度叫工人有了种族觉悟，而没有阶级觉悟；这些"特殊制度"一旦消亡，繁荣也就随之东流。就进账而论，这套道理实在灵验得很。
+尽管家业越滚越大（钱来得太快，他简直来不及记），马修仍同商人厂主们过从甚密。他定期向南方工商界的头面人物发出私信，告知自北欧骑士团（K. of N.）问世以来，南方劳动阶级的心理发生了怎样显著的变化。他说，他们本来如何满腹怨气、革命已到边沿，幸得他的组织火速杀到，救下了南方。他一口保证，《警告报》揭出白人种族面临的最新危险之后，工团主义以及诸如此类的虎狼偏方便被抛到了九霄云外。当然，他照例补上一句：这般事业需款甚巨，保守、殷实、热心公益的公民解囊相助，无任欢迎。每封信的末尾，总缀着一段意味深长的文字，点明新南方的繁荣在多大程度上拜它的「特殊制度」所赐——正是这些制度叫工人有了种族觉悟，而没有阶级觉悟；这些「特殊制度」一旦消亡，繁荣也就随之东流。就进账而论，这套道理实在灵验得很。
 
 ===Original===
 Matthew's great success as an organizer and his increasing popularity was not viewed by Rev. Givens with equanimity. The former evangelist knew that everybody of intelligence in the upper circles of the order realized that the growth and prosperity of the Knights of Nordica was largely due to the industry, efficiency and intelligence of Matthew. He had been told that many people were saying that Fisher ought to be Imperial Grand Wizard instead of Grand Exalted Giraw.
@@ -2235,11 +2231,11 @@ Givens had the ignorant man's fear and suspicion of anybody who was supposedly m
 
 One morning a week or two after his wedding, Matthew was sitting in his private office, when his secretary announced a caller, one B. Brown. After the usual delay staged for the purpose of impressing all visitors, Matthew ordered him in. A short, plump, well-dressed, soft-spoken man entered and greeted him respectfully. The Grand Exalted Giraw waved to a chair and the stranger sat down. Suddenly, leaning over close to Matthew, he whispered, "Don't recognize me, do you Max?"
 ===Chinese===
-马修当组织家的莫大成功和扶摇直上的声望，吉文斯牧师瞧在眼里，心里可不大是滋味。这位昔日的福音布道者心里明白，社团上层凡有几分头脑的，都看得出北欧骑士团的兴旺发达，大半靠的是马修的勤勉、干练和才智。有人向他通风报信：外头好些人都在讲，该当帝国大巫师的是费舍尔，而不是什么至尊吉罗。
+马修当组织家的莫大成功和扶摇直上的声望，吉文斯牧师瞧在眼里，心里可不大是滋味。这位昔日的福音布道者心里明白，社团上层凡有几分头脑的，都看得出北欧骑士团的兴旺发达，大半靠的是马修的勤勉、干练和才智。有人向他通风报信：外头好些人都在讲，该当帝国大巫师的是费舍尔，而不是什么至尊大吉罗。
 
-吉文斯怀着无知之辈对一切"比自己有学问的人"通有的畏惧和猜疑。他觉得自己那把交椅受了威胁，着实忐忑。他嘴上不提，手上不动，私下却对着老婆长吁短叹、唠叨个没完，烦得她不胜其苦。因此，马修上门求娶海伦时，他真是喜从天降，痛痛快快一口应承。等到婚事落定，他只觉福杯满溢，天边万里无云。北欧骑士团，总归是肥水不流外人田了。
+吉文斯怀着无知之辈对一切「比自己有学问的人」通有的畏惧和猜疑。他觉得自己那把交椅受了威胁，着实忐忑。他嘴上不提，手上不动，私下却对着老婆长吁短叹、唠叨个没完，烦得她不胜其苦。因此，马修上门求娶海伦时，他真是喜从天降，痛痛快快一口应承。等到婚事落定，他只觉福杯满溢，天边万里无云。北欧骑士团，总归是肥水不流外人田了。
 
-婚后一两个礼拜的一个上午，马修正坐在私家办公室里，秘书通报有客来访，来人名叫B·布朗。照例摆足了让访客干等的架子、好叫人人对他肃然起敬之后，马修吩咐请进。进来的是个矮墩墩的胖子，衣冠楚楚，说话轻声细气，恭恭敬敬向他问安。至尊吉罗朝椅子一挥手，来客便坐下了。冷不防，那人俯身凑近马修，悄悄地说："认不出我了吧，马克斯？"
+婚后一两个礼拜的一个上午，马修正坐在私家办公室里，秘书通报有客来访，来人名叫B·布朗。照例摆足了让访客干等的架子、好叫人人对他肃然起敬之后，马修吩咐请进。进来的是个矮墩墩的胖子，衣冠楚楚，说话轻声细气，恭恭敬敬向他问安。至尊大吉罗朝椅子一挥手，来客便坐下了。冷不防，那人俯身凑近马修，悄悄地说：「认不出我了吧，马克斯？」
 
 ===Original===
 The Grand Giraw paled and started. "Who are you?" he whispered hoarsely. How in the devil did this man know him? He peered at him sharply.
@@ -2250,13 +2246,13 @@ The newcomer grinned. "Why it's me, Bunny Brown, you big sap!"
 
 "It aint my brother," said Bunny with his familiar beam.
 ===Chinese===
-大吉罗脸色一白，浑身一震。"你是什么人？"他声音嘶哑地悄声问。这家伙到底是打哪儿认得他的？他狠狠地逼视对方。
+大吉罗脸色一白，浑身一震。「你是什么人？」他声音嘶哑地悄声问。这家伙到底是打哪儿认得他的？他狠狠地逼视对方。
 
-来客咧嘴一笑。"哎呀是我呀，邦尼·布朗，你这大傻瓜！"
+来客咧嘴一笑。「哎呀是我呀，邦尼·布朗，你这大傻瓜！」
 
-"好家伙，一刀宰了我吧！"马修惊叫起来。"乖乖，真是你？"邦尼的黑脸奇迹般地漂白了，如今瞧着比先前越发白胖，越发像个圆脸蛋的胖天使。
+「好家伙，一刀宰了我吧！」马修惊叫起来。「乖乖，真是你？」邦尼的黑脸奇迹般地漂白了，如今瞧着比先前越发白胖，越发像个圆脸蛋的胖天使。
 
-"如假包换，不是我还能是谁。"邦尼照例咧开那张熟悉的笑脸。
+「如假包换，不是我还能是谁。」邦尼照例咧开那张熟悉的笑脸。
 
 ===Original===
 "Bunny, where've you been all this time? Why didn't you come on down here when I wrote you? You must've been in jail."
@@ -2267,13 +2263,13 @@ The newcomer grinned. "Why it's me, Bunny Brown, you big sap!"
 
 "No: Rambling."
 ===Chinese===
-"邦尼，这么久你上哪儿去了？我写信叫你下来，你怎么没来？你准是蹲了班房。"
+「邦尼，这么久你上哪儿去了？我写信叫你下来，你怎么没来？你准是蹲了班房。」
 
-"你真是会读心术！我正是在那儿来着。"这位昔日的银行职员宣称。
+「你真是会读心术！我正是在那儿来着。」这位昔日的银行职员宣称。
 
-"犯了什么事？赌博？"
+「犯了什么事？赌博？」
 
-"不是赌博，是'赌摸'。"
+「不是赌博，是『赌摸』。」
 
 ===Original===
 "What do you mean: Rambling?" asked the puzzled Matthew.
@@ -2284,13 +2280,13 @@ The newcomer grinned. "Why it's me, Bunny Brown, you big sap!"
 
 "She wasn't black," said Bunny.
 ===Chinese===
-"你说的'赌摸'是什么意思？"马修给闹糊涂了。
+「你说的『赌摸』是什么意思？」马修给闹糊涂了。
 
-"就是我说的意思呗，大个子。跟一个有夫之妇到处'摸'来'摸'去。老掉牙的故事：丈夫冷不防回家撞见，我只好敲了他一家伙。防火梯太滑，我一出溜滑了下去。着了地就跑不动，让警察一把薅住。庭上走了运，不然今天也到不了这儿。"
+「就是我说的意思呗，大个子。跟一个有夫之妇到处『摸』来『摸』去。老掉牙的故事：丈夫冷不防回家撞见，我只好敲了他一家伙。防火梯太滑，我一出溜滑了下去。着了地就跑不动，让警察一把薅住。庭上走了运，不然今天也到不了这儿。」
 
-"那女人是白人吗？"至尊吉罗问。
+「那女人是白人吗？」至尊大吉罗问。
 
-"反正她不是黑人。"邦尼说。
+「反正她不是黑人。」邦尼说。
 
 ===Original===
 "It's a good thing you weren't black, too!"
@@ -2301,13 +2297,13 @@ The newcomer grinned. "Why it's me, Bunny Brown, you big sap!"
 
 "Is it likely?"
 ===Chinese===
-"幸好你自己也不是黑的了！"
+「幸好你自己也不是黑的了！」
 
-"咱俩的心思向来走在一条道上。"邦尼评道。
+「咱俩的心思向来走在一条道上。」邦尼评道。
 
-"身上带票子没有？"马修问。
+「身上带票子没有？」马修问。
 
-"你看像有吗？"
+「你看像有吗？」
 
 ===Original===
 "Do you want a job?"
@@ -2318,13 +2314,13 @@ The newcomer grinned. "Why it's me, Bunny Brown, you big sap!"
 
 "Santa Claus! What do I have to do: assassinate the President?"
 ===Chinese===
-"想找份活儿干吗？"
+「想找份活儿干吗？」
 
-"不，我想要的是一份职位。"
+「不，我想要的是一份职位。」
 
-"呃，我想我这儿能给你安顿一个，起薪约莫五千块。"马修说。
+「呃，我想我这儿能给你安顿一个，起薪约莫五千块。」马修说。
 
-"我的圣诞老人呐！那我得干什么——去刺杀总统么？"
+「我的圣诞老人呐！那我得干什么——去刺杀总统么？」
 
 ===Original===
 "No, kidder; just be my right-hand man. You know, follow me through thick and thin."
@@ -2335,13 +2331,13 @@ The newcomer grinned. "Why it's me, Bunny Brown, you big sap!"
 
 "That's your name, aint it?"
 ===Chinese===
-"不，小滑头；只消当我左膀右臂。你知道的，有福同享，有难同当。"
+「不，小滑头；只消当我左膀右臂。你知道的，有福同享，有难同当。」
 
-"行啊，马克斯；不过'难'要是当得太狠，我的'福'可就要先享了。"
+「行啊，马克斯；不过『难』要是当得太狠，我的『福』可就要先享了。」
 
-"看在基督面上，别叫我马克斯。"马修告诫道。
+「看在基督面上，别叫我马克斯。」马修告诫道。
 
-"那不是你的名字吗？"
+「那不是你的名字吗？」
 
 ===Original===
 "No, simp. Them days has gone forever. It's Matthew Fisher now. You go pulling that Max stuff and I'll have to answer more questions than a traffic officer."
@@ -2352,13 +2348,13 @@ The newcomer grinned. "Why it's me, Bunny Brown, you big sap!"
 
 "Say not so! You must have a wad of cash salted away by this time."
 ===Chinese===
-"不，蠢货。那段日子一去不复返啦。本人如今叫马修·费舍尔。你再'马克斯'长'马克斯'短的，我得应对的盘问能比交通警察还多。"
+「不，蠢货。那段日子一去不复返啦。本人如今叫马修·费舍尔。你再『马克斯』长『马克斯』短的，我得应对的盘问能比交通警察还多。」
 
-"想想看，"邦尼沉吟道，"我在报上一直读着你的新闻，可直到上个礼拜天才从照片上认出你来。这门肥缺你干了多久了？"
+「想想看，」邦尼沉吟道，「我在报上一直读着你的新闻，可直到上个礼拜天才从照片上认出你来。这门肥缺你干了多久了？」
 
-"打一开始就在里头。"
+「打一开始就在里头。」
 
-"不至于吧！到这会儿你私藏的现款总得有一大捆了。"
+「不至于吧！到这会儿你私藏的现款总得有一大捆了。」
 
 ===Original===
 "Well, I'm not appealing for charity," Matthew smiled sardonically.
@@ -2369,13 +2365,13 @@ The newcomer grinned. "Why it's me, Bunny Brown, you big sap!"
 
 "What's matter, did you get too old?" chided his friend.
 ===Chinese===
-"哼，我又犯不上求人施舍。"马修皮笑肉不笑。
+「哼，我又犯不上求人施舍。」马修皮笑肉不笑。
 
-"你如今养了几个娘们？"
+「你如今养了几个娘们？」
 
-"就一个，邦尼——正经八百的。"
+「就一个，邦尼——正经八百的。」
 
-"怎么回事，你老得不中用了？"朋友揶揄道。
+「怎么回事，你老得不中用了？」朋友揶揄道。
 
 ===Original===
 "No, I got married."
@@ -2386,13 +2382,13 @@ The newcomer grinned. "Why it's me, Bunny Brown, you big sap!"
 
 "Judas Priest! You got in on the ground floor didn't you?"
 ===Chinese===
-"不，我结婚了。"
+「不，我结婚了。」
 
-"嗐，那还不是一码事。那位不幸的女人是谁？"
+「嗐，那还不是一码事。那位不幸的女人是谁？」
 
-"老吉文斯的千金。"
+「老吉文斯的千金。」
 
-"我的老天爷！你可真是抢了头排、抄了底儿啦！"
+「我的老天爷！你可真是抢了头排、抄了底儿啦！」
 
 ===Original===
 "I didn't miss. Bunny, old scout, she's the same girl that turned me down that night in the Honky Tonk," Matthew told him with satisfaction.
@@ -2403,13 +2399,13 @@ The newcomer grinned. "Why it's me, Bunny Brown, you big sap!"
 
 "Well, you lucky hound! Getting white didn't hurt you none."
 ===Chinese===
-"我这回没打空。邦尼，老伙计，她就是那晚在欢乐调俱乐部把我一口回绝的那位姑娘。"马修满心得意地对他说。
+「我这回没打空。邦尼，老伙计，她就是那晚在欢乐调俱乐部把我一口回绝的那位姑娘。」马修满心得意地对他说。
 
-"哎哟喂，快捂上我的嘴！这简直跟小说似的。"邦尼抿嘴暗笑。
+「哎哟喂，快捂上我的嘴！这简直跟小说似的。」邦尼抿嘴暗笑。
 
-"信不信由你，老爹，真事才合上帝的口味。"马修咧嘴一笑。
+「信不信由你，老爹，真事才合上帝的口味。」马修咧嘴一笑。
 
-"嘿，你这条走运的猎狗！变白可一点没亏待你。"
+「嘿，你这条走运的猎狗！变白可一点没亏待你。」
 
 ===Original===
 "Now listen, Bunny," said Matthew, dropping to a more serious tone, "from now on you're private secretary to the Grand Exalted Giraw; that's me."
@@ -2420,13 +2416,13 @@ The newcomer grinned. "Why it's me, Bunny Brown, you big sap!"
 
 "When do I start to work? Or rather, when do I start drawing money?"
 ===Chinese===
-"听着，邦尼，"马修收起玩笑，换上正经些的口气，"从今往后，你就是至尊吉罗的私人秘书了；也就是我的秘书。"
+「听着，邦尼，」马修收起玩笑，换上正经些的口气，「从今往后，你就是至尊大吉罗的私人秘书了；也就是我的秘书。」
 
-"吉罗是个什么官儿？"
+「吉罗是个什么官儿？」
 
-"这我说不上来；我自己也不明白。你哪天去问吉文斯。这词是他造的，他要是能解释清楚，我输你一千块。"
+「这我说不上来；我自己也不明白。你哪天去问吉文斯。这词是他造的，他要是能解释清楚，我输你一千块。」
 
-"那我什么时候上工？或者说得更确切些，什么时候开领钞票？"
+「那我什么时候上工？或者说得更确切些，什么时候开领钞票？」
 
 ===Original===
 "Right now, Old Timer. Here's a century to get you fixed up. You eat dinner with me tonight and report to me in the morning."
@@ -2437,13 +2433,13 @@ The newcomer grinned. "Why it's me, Bunny Brown, you big sap!"
 
 "Watch me, Mr. Giraw."
 ===Chinese===
-"现在就上，老爷子。给，一张一百的，拿去把自己打点利索。今晚陪我吃饭，明早来报到。"
+「现在就上，老爷子。给，一张一百的，拿去把自己打点利索。今晚陪我吃饭，明早来报到。」
 
-"天上的列祖列宗呐！"邦尼说，"迪克西（南方）准是天堂。"
+「天上的列祖列宗呐！」邦尼说，「迪克西（南方）准是天堂。」
 
-"这帮家伙要是查出你的老底，这儿对你就成了地狱；所以放规矩点，别惹是非。"
+「这帮家伙要是查出你的老底，这儿对你就成了地狱；所以放规矩点，别惹是非。」
 
-"瞧我的吧，吉罗大人。"
+「瞧我的吧，吉罗大人。」
 
 ===Original===
 "Now listen, Bunny. You know Santop Licorice, don't you?"
@@ -2454,13 +2450,13 @@ The newcomer grinned. "Why it's me, Bunny Brown, you big sap!"
 
 "So the old crook sold out the race, did he?" cried the amazed Bunny.
 ===Chinese===
-"再听着，邦尼。你认得桑托普·利科里斯（Santop Licorice）吧？"
+「再听着，邦尼。你认得桑托普·利科里斯（Santop Licorice）吧？」
 
-"谁不认识那头河马？"
+「谁不认识那头河马？」
 
-"呃，打十二月起，他就在咱们的工资单上挂着。他在跟比尔德、胡珀、斯佩林那帮人斗。他当时穷途潦倒，是咱们拉扯了他一把，让他的报纸得以照常出版，诸如此类。"
+「呃，打十二月起，他就在咱们的工资单上挂着。他在跟比尔德、胡珀、斯佩林那帮人斗。他当时穷途潦倒，是咱们拉扯了他一把，让他的报纸得以照常出版，诸如此类。」
 
-"这么说，那老骗子把种族给卖啦？"邦尼大吃一惊，嚷了起来。
+「这么说，那老骗子把种族给卖啦？」邦尼大吃一惊，嚷了起来。
 
 ===Original===
 "Hold that race stuff, you're not a shine anymore. Are you surprised that he sold out? You're actually becoming innocent," said Matthew.
@@ -2471,13 +2467,13 @@ The newcomer grinned. "Why it's me, Bunny Brown, you big sap!"
 
 "Listen here, Boy, this thing is running me nuts. Here you are fighting this Black-No-More, and so is Beard, Whooper, Gronne, Spelling and the rest of the Negro leaders, yet you have Licorice on the payroll to fight the same people that are fighting your enemy. This thing is more complicated than a flapper's past."
 ===Chinese===
-"少跟我提种族不种族的，你已经不是黑炭头了。他出卖种族，你还吃惊？你倒真是越长越天真了。"马修说。
+「少跟我提种族不种族的，你已经不是黑炭头了。他出卖种族，你还吃惊？你倒真是越长越天真了。」马修说。
 
-"那么，那位'非洲海军上将'呢？"邦尼问。
+「那么，那位『非洲海军上将』呢？」邦尼问。
 
-"是这么回事：过一两天，我要你上纽约跑一趟，四下里瞧瞧，看他挂在工资单上究竟还值不值。我有股预感：压根没人在乎他的报纸，也没人在乎他说什么；果真如此，索性把他炒掉，那笔钱我还能派更大的用场。"
+「是这么回事：过一两天，我要你上纽约跑一趟，四下里瞧瞧，看他挂在工资单上究竟还值不值。我有股预感：压根没人在乎他的报纸，也没人在乎他说什么；果真如此，索性把他炒掉，那笔钱我还能派更大的用场。」
 
-"我说老兄，这套把戏把我脑子搅成一锅粥了。你在这儿跟'黑色终结'斗，比尔德、胡珀、格罗恩、斯佩林和其余黑人领袖也在斗；可你偏把利科里斯养在工资单上，让他去斗那些正跟你仇敌作对的人。这里头的门道，比摩登少女的情史还复杂。"
+「我说老兄，这套把戏把我脑子搅成一锅粥了。你在这儿跟『黑色终结』斗，比尔德、胡珀、格罗内、斯佩林和其余黑人领袖也在斗；可你偏把利科里斯养在工资单上，让他去斗那些正跟你仇敌作对的人。这里头的门道，比摩登少女的情史还复杂。」
 
 ===Original===
 "Simple, Bunny, simple. Reason why you can't understand it is because you don't know anything about high strategy."
@@ -2488,13 +2484,13 @@ The newcomer grinned. "Why it's me, Bunny Brown, you big sap!"
 
 "Righto," said his friend.
 ===Chinese===
-"简单，邦尼，简单得很。你所以闹不明白，就因为你对'高阶战略'一窍不通。"
+「简单，邦尼，简单得很。你所以闹不明白，就因为你对『高阶战略』一窍不通。」
 
-"高阶什么？"邦尼问。
+「高阶什么？」邦尼问。
 
-"别管，得空自己查去。那你如今总该想通这个理儿了吧：这帮黑崽子变白变得越快，这门肥缺就垮得越快，对不对？"
+「别管，得空自己查去。那你如今总该想通这个理儿了吧：这帮黑崽子变白变得越快，这门肥缺就垮得越快，对不对？」
 
-"对喽。"他的朋友说。
+「对喽。」他的朋友说。
 
 ===Original===
 "Well, the longer we can make the process, the longer we continue to drag down the jack. Is that clear?"
@@ -2505,13 +2501,13 @@ The newcomer grinned. "Why it's me, Bunny Brown, you big sap!"
 
 "Coming from you, that's no compliment."
 ===Chinese===
-"呃，咱们能把这道工序拖多长，咱们就能把钱往腰包里捞多久。明白了吗？"
+「呃，咱们能把这道工序拖多长，咱们就能把钱往腰包里捞多久。明白了吗？」
 
-"明白得跟春天的天色一样。"
+「明白得跟春天的天色一样。」
 
-"你这一分钟比一分钟开窍啊，老伙计。"马修嘲弄道。
+「你这一分钟比一分钟开窍啊，老伙计。」马修嘲弄道。
 
-"这话打你嘴里出来，可算不得恭维。"
+「这话打你嘴里出来，可算不得恭维。」
 
 ===Original===
 "As I was saying, the longer it takes, the longer we last. It's my business to see that it lasts a long time but neither do I want it to stop because that also would be disastrous."
@@ -2522,13 +2518,13 @@ Bunny nodded: "You're a wise egg!"
 
 "Gee, you've got educated since you've been down here with these crackers."
 ===Chinese===
-"我方才说的是，拖得越久，咱们撑得越久。让这事长长久久是我的本分；可我也不愿它戛然而止——那同样是灭顶之灾。"
+「我方才说的是，拖得越久，咱们撑得越久。让这事长长久久是我的本分；可我也不愿它戛然而止——那同样是灭顶之灾。」
 
-邦尼点点头："你可真是颗聪明蛋！"
+邦尼点点头：「你可真是颗聪明蛋！」
 
-"多谢，那咱俩可就想到一块儿去了。呃，我不愿我这一边占尽上风，把那一边挤得关张，反过来也一样。咱们要的是维持现状。"
+「多谢，那咱俩可就想到一块儿去了。呃，我不愿我这一边占尽上风，把那一边挤得关张，反过来也一样。咱们要的是维持现状。」
 
-"嚯，跟这帮南方白佬混了这些日子，你还真有学问了。"
+「嚯，跟这帮南方白佬混了这些日子，你还真有学问了。」
 
 ===Original===
 "You flatter them, Bunny; run along now. I'll have my car come by your hotel to bring you to dinner."
@@ -2537,11 +2533,11 @@ Bunny nodded: "You're a wise egg!"
 
 "But is it safer?" kidded Matthew, as his friend withdrew.
 ===Chinese===
-"你太抬举他们了，邦尼；去忙你的吧。我派车去你旅馆接你来吃晚饭。"
+「你太抬举他们了，邦尼；去忙你的吧。我派车去你旅馆接你来吃晚饭。」
 
-"多谢抬举，老伙计，可我住的是基督教青年会招待所，便宜。"邦尼笑道。
+「多谢抬举，老伙计，可我住的是基督教青年会招待所，便宜。」邦尼笑道。
 
-"可那儿太平吗？"马修打趣道，目送朋友退出房去。
+「可那儿太平吗？」马修打趣道，目送朋友退出房去。
 
 ===Original===
 Two days later Bunny Brown left for New York on a secret mission. Not only was he to spy on Santop Licorice and see how effective his work was, but he was also to approach Dr. Shakespeare Agamemnon Beard, Dr. Napoleon Wellington Jackson, Rev. Herbert Gronne, Col. Mortimer Roberts, Prof. Charles Spelling, and the other Negro leaders with a view to getting them to speak to white audiences for the benefit of the Knights of Nordica. Matthew already knew that they were in a precarious economic situation since they now had no means of income, both the black masses and the philanthropic whites having deserted them. Their white friends, mostly Northern plutocrats, felt that the race problem was being satisfactorily solved by Black-No-More, Incorporated, and so did the Negroes. Bunny's job was to convince them that it was better to lecture for the K. of N. and grow fat than to fail to get chances to lecture to Negroes who weren't interested in what they said anyhow. The Grand Exalted Giraw had a personal interest in these Negro leaders. He realized that they were too old or too incompetent to make a living except by preaching and writing about the race problem, and since they had lost their influence with the black masses, they might be a novelty to introduce to the K. of N. audiences. He felt that their racial integrity talks would click with the crackers. They knew more about it too than any of his regular speakers, he realized.
@@ -2554,13 +2550,13 @@ He whistled softly and muttered to himself, "Business picks up from now on." He 
 
 ---
 ===Chinese===
-两天后，邦尼·布朗身负秘密使命动身去了纽约。他不但要暗中盯住桑托普·利科里斯，看看他的营生究竟有多少成效，还要去接洽莎士比亚·阿伽门农·比尔德博士、拿破仑·威灵顿·杰克逊博士、赫伯特·格罗恩牧师、莫蒂默·罗伯茨上校、查尔斯·斯佩林教授以及其他黑人领袖，设法请他们面向白人听众发表演说，为北欧骑士团捞取好处。马修早已知道，这班人眼下处境岌岌可危：黑人群众和乐善好施的白人两头都弃他们而去，收入来源断了个干净。他们的白人朋友大都是北方的豪阀，觉得种族问题正由"黑色终结"公司解决得妥妥帖帖；黑人们也作如是想。邦尼的差事，就是要说服他们：与其捞不着机会去向那些压根不听他们废话的黑人演讲，倒不如替北欧骑士团讲讲，养得脑满肠肥。这位至尊吉罗对这班黑人领袖，另有几分切身的盘算。他清楚，这班人除却拿种族问题布道、著文，年岁太大，本事太小，别无糊口之途；而他们既已失了号令黑人群众的号召力，正好当作一件新鲜玩意儿，引荐给北欧骑士团的听众。他寻思，他们那一套"种族纯正"的高论，必能唱进南方白佬的心坎；再说他也明白，论这门学问，他们比他手底下任何一位固定演说员都懂得多。
+两天后，邦尼·布朗身负秘密使命动身去了纽约。他不但要暗中盯住桑托普·利科里斯，看看他的营生究竟有多少成效，还要去接洽莎士比亚·阿伽门农·比尔德博士、拿破仑·威灵顿·杰克逊博士、赫伯特·格罗内牧师、莫蒂默·罗伯茨上校、查尔斯·斯佩林教授以及其他黑人领袖，设法请他们面向白人听众发表演说，为北欧骑士团捞取好处。马修早已知道，这班人眼下处境岌岌可危：黑人群众和乐善好施的白人两头都弃他们而去，收入来源断了个干净。他们的白人朋友大都是北方的豪阀，觉得种族问题正由「黑色终结」公司解决得妥妥帖帖；黑人们也作如是想。邦尼的差事，就是要说服他们：与其捞不着机会去向那些压根不听他们废话的黑人演讲，倒不如替北欧骑士团讲讲，养得脑满肠肥。这位至尊大吉罗对这班黑人领袖，另有几分切身的盘算。他清楚，这班人除却拿种族问题布道、著文，年岁太大，本事太小，别无糊口之途；而他们既已失了号令黑人群众的号召力，正好当作一件新鲜玩意儿，引荐给北欧骑士团的听众。他寻思，他们那一套「种族纯正」的高论，必能唱进南方白佬的心坎；再说他也明白，论这门学问，他们比他手底下任何一位固定演说员都懂得多。
 
 载着邦尼的列车驶进夏洛特车站时，他买了一份晚报。版面上的大标题险些把他震倒在地：
 
 > **豪门白人小姐产下黑婴**
 
-他低低打了个呼哨，喃喃自语："这买卖从今往后要红火喽。"他想到马修的婚事，又打了个呼哨。
+他低低打了个呼哨，喃喃自语：「这买卖从今往后要红火喽。」他想到马修的婚事，又打了个呼哨。
 
 ---
 
@@ -2571,11 +2567,11 @@ The entire nation became alarmed. Hundreds of thousands of people, North and Sou
 
 The holidays of traveling salesmen, business men and fraternal delegates were made less pleasant than of yore. The old orgiastic days in the big cities seemed past for all time. It also suddenly began to dawn upon some men that the pretty young thing they had met at the seashore and wanted to rush to the altar might possibly be a whitened Negress; and young women were almost as suspicious. Rapid-fire courtships and gin marriages declined. Matrimony at last began to be approached with caution. Nothing like this situation had been known since the administration of Grover Cleveland.
 ===Chinese===
-从那时起，日报上频频登出白人妇女生下黑婴的报道。当然，其中有些白人妇女本身就是才变白不久的，可在公众的心目里，这些"刷了黑漆"的小生命，罪责照例一概扣在父亲头上——说得确切些，是扣在丈夫头上。这类案子有增无已，三教九流、各行各业，无一不有。性放纵之泛滥，头一回真真切切地敲打在美国有识之士的心上。医院当局和大夫们对此早有个大谱，只是公众一直蒙在鼓里。
+从那时起，日报上频频登出白人妇女生下黑婴的报道。当然，其中有些白人妇女本身就是才变白不久的，可在公众的心目里，这些「刷了黑漆」的小生命，罪责照例一概扣在父亲头上——说得确切些，是扣在丈夫头上。这类案子有增无已，三教九流、各行各业，无一不有。性放纵之泛滥，头一回真真切切地敲打在美国有识之士的心上。医院当局和大夫们对此早有个大谱，只是公众一直蒙在鼓里。
 
 整个国家慌了神。成千上万的民众，不分南北，一齐涌进北欧骑士团。如假包换的白人吓破了胆，在迪克西尤其如此。明摆着，真高加索人和假高加索人，谁也没法分辨。个个陌生人都叫人疑神疑鬼，这对美国的性道德水准，倒产生了极见疗效的作用。自 1905 年以来，贞操头一回重新成了美德。自从航空事业发达以来激增的搂搂抱抱派对，数量骤减得惊人。姑娘们的道理是：稳妥第一。
 
-旅行推销员、生意人和兄弟会代表们的"寻欢假期"，不似往昔那般受用。大城市里纵欲狂欢的好时光，看来一去永不复返。有些男人也蓦然省悟：自己在海滨结识、恨不得立刻拽上圣坛的那位小可人儿，保不齐是个变白的黑人姑娘；年轻女子们的疑心也几无二致。急管繁弦式的求爱和杜松子酒里泡成的婚姻，双双见少。婚姻大事，终于开始有人小心翼翼地对待了。自格罗弗·克利夫兰当政以来，还不曾见过这等光景。
+旅行推销员、生意人和兄弟会代表们的「寻欢假期」，不似往昔那般受用。大城市里纵欲狂欢的好时光，看来一去永不复返。有些男人也蓦然省悟：自己在海滨结识、恨不得立刻拽上圣坛的那位小可人儿，保不齐是个变白的黑人姑娘；年轻女子们的疑心也几无二致。急管繁弦式的求爱和杜松子酒里泡成的婚姻，双双见少。婚姻大事，终于开始有人小心翼翼地对待了。自格罗弗·克利夫兰当政以来，还不曾见过这等光景。
 
 ===Original===
 Black-No-More, Incorporated, was not slow to seize upon this opportunity to drum up more business. With one hundred sanitariums going full blast from Coast to Coast, it now announced in full page advertisements in the daily press that it was establishing lying-in hospitals in the principal cities where all prospective mothers could come to have their babies, and that whenever a baby was born black or mulatto, it would immediately be given the 24-hour treatment that permanently turned black infants white. The country breathed easier, particularly the four million Negroes who had become free because white.
@@ -2584,11 +2580,11 @@ In a fortnight Bunny Brown returned. Over a quart of passable rye, the two frien
 
 "What about Licorice?" asked Matthew.
 ===Chinese===
-"黑色终结"公司手脚飞快，立刻抓住这个机会大吹大擂地招揽生意。旗下一百家疗养院从东海岸到西海岸开足马力，如今又在日报上以整版广告宣告：公司正在各主要城市设立产科医院，凡准妈妈皆可前来分娩；婴儿不论落地时是黑是混血，一律立即施以 24 小时疗法，教黑肤婴儿永久变白。全国上下呼吸都松快了，尤其是那四百万因变白而获得自由的黑人。
+「黑色终结」公司手脚飞快，立刻抓住这个机会大吹大擂地招揽生意。旗下一百家疗养院从东海岸到西海岸开足马力，如今又在日报上以整版广告宣告：公司正在各主要城市设立产科医院，凡准妈妈皆可前来分娩；婴儿不论落地时是黑是混血，一律立即施以 24 小时疗法，教黑肤婴儿永久变白。全国上下呼吸都松快了，尤其是那四百万因变白而获得自由的黑人。
 
 两星期后，邦尼·布朗回来了。两人就着一夸脱还过得去的裸麦威士忌，合计起他此行的收获。
 
-"利科里斯怎么样？"马修问。
+「利科里斯怎么样？」马修问。
 
 ===Original===
 "Useless. You ought to give him the gate. He's taking your jack but he isn't doing a thing but getting your checks and eating regularly. His followers are scarcer than Jews in the Vatican."
@@ -2599,13 +2595,13 @@ In a fortnight Bunny Brown returned. Over a quart of passable rye, the two frien
 
 "Did you inquire for them around Harlem?"
 ===Chinese===
-"废物一个。你该请他卷铺盖。他吃着你的粮，却屁事不干，光顾着收你的支票、按顿吃饭。他的追随者比梵蒂冈里的犹太人还稀罕。"
+「废物一个。你该请他卷铺盖。他吃着你的粮，却屁事不干，光顾着收你的支票、按顿吃饭。他的追随者比梵蒂冈里的犹太人还稀罕。」
 
-"那么，黑人领袖里头，有谁让你谈上了正事？"
+「那么，黑人领袖里头，有谁让你谈上了正事？」
 
-"一个也没找着。他们的事务所全都大门紧闭，人也从原先住的老地方搬走了。想必是破产了。"
+「一个也没找着。他们的事务所全都大门紧闭，人也从原先住的老地方搬走了。想必是破产了。」
 
-"你在哈莱姆一带打听过他们没有？"
+「你在哈莱姆一带打听过他们没有？」
 
 ===Original===
 "What was the use? All of the Negroes around Harlem nowadays are folks that have just come there to get white; the rest of them left the race a long time ago. Why, Boy, darkies are as hard to find on Lenox Avenue now as they used to be in Tudor City."
@@ -2616,13 +2612,13 @@ In a fortnight Bunny Brown returned. Over a quart of passable rye, the two frien
 
 "Well," said Matthew, "it looks as if old Santop Licorice is the only one of the old gang left."
 ===Chinese===
-"打听有什么用？眼下哈莱姆一带的黑人，全是刚跑来变白的；其余那些人，早就脱离种族啦。哎呀老大，如今黑崽子在莱诺克斯大道上可难找了，就跟从前在都铎城一样难找。"
+「打听有什么用？眼下哈莱姆一带的黑人，全是刚跑来变白的；其余那些人，早就脱离种族啦。哎呀老大，如今黑崽子在莱诺克斯大道上可难找了，就跟从前在都铎城一样难找。」
 
-"黑人报纸呢？还有哪家在出？"
+「黑人报纸呢？还有哪家在出？」
 
-"没啦，都成了明日黄花。黑炭头们忙着变白还忙不过来，哪有闲工夫去读什么私刑、犯罪、债役的消息。"邦尼说。
+「没啦，都成了明日黄花。黑炭头们忙着变白还忙不过来，哪有闲工夫去读什么私刑、犯罪、债役的消息。」邦尼说。
 
-"这么着，"马修说，"老家伙们中间，就剩下老桑托普·利科里斯一个了。"
+「这么着，」马修说，「老家伙们中间，就剩下老桑托普·利科里斯一个了。」
 
 ===Original===
 "Yeah, and he won't be black long, now that you're cutting him off the payroll."
@@ -2633,13 +2629,13 @@ In a fortnight Bunny Brown returned. Over a quart of passable rye, the two frien
 
 "Well, the dime museums haven't closed down, you know," said Matthew.
 ===Chinese===
-"可不，如今你把他从工资单上划掉，他这身黑皮也长不了啦。"
+「可不，如今你把他从工资单上划掉，他这身黑皮也长不了啦。」
 
-"依我看，他留着黑皮肤反倒更能来钱。"
+「依我看，他留着黑皮肤反倒更能来钱。」
 
-"这账你是怎么算的？"邦尼问。
+「这账你是怎么算的？」邦尼问。
 
-"呃，你知道，十美分博物馆（dime museum，猎奇珍品馆）可还没关门呢。"马修说。
+「呃，你知道，十美分博物馆（dime museum，猎奇珍品馆）可还没关门呢。」马修说。
 
 ## VII / 七
 
@@ -2652,8 +2648,8 @@ One June morning in 1934, Grand Exalted Giraw Fisher received a report from one 
 ===Chinese===
 1934 年 6 月的一个早晨，至尊大吉罗费舍尔（Grand Exalted Giraw Fisher）收到他安插在南卡罗来纳州天堂镇（Paradise）的一名密探呈上的报告，上面写道：
 
-> “本地的劳工正在酝酿下周罢工，除非天堂棉纺厂（Paradise Mill）的厂主布利克多夫（Blickdoff）和霍岑博夫（Hortzenboff）给涨工资、缩短工时。这里平均周薪十五块上下，一个工日要干十一个钟头。过去一星期，厂里把活儿催得一天紧过一天，工人们都说这个节奏实在扛不住了。
-> “厂主是两个战后才来本国的德国人。他们雇着一千名工人，天堂镇的房子全归他们所有，各家铺子也都由他们经营。大多数工人都加入了北欧骑士团（Knights of Nordica），想让组织帮他们组建工会。静候指示。”
+> 「本地的劳工正在酝酿下周罢工，除非天堂棉纺厂（Paradise Mill）的厂主布利克多夫（Blickdoff）和霍岑博夫（Hortzenboff）给涨工资、缩短工时。这里平均周薪十五块上下，一个工日要干十一个钟头。过去一星期，厂里把活儿催得一天紧过一天，工人们都说这个节奏实在扛不住了。
+> 「厂主是两个战后才来本国的德国人。他们雇着一千名工人，天堂镇的房子全归他们所有，各家铺子也都由他们经营。大多数工人都加入了北欧骑士团（Knights of Nordica），想让组织帮他们组建工会。静候指示。」
 
 ===Original===
 Matthew turned to Bunny and grinned. “Here’s more money,” he boasted, shaking the letter in his assistant’s face.
@@ -2665,11 +2661,11 @@ Matthew turned to Bunny and grinned. “Here’s more money,” he boasted, shak
 Two hours later Matthew’s plane sat down on the broad, close-clipped lawn in front of the Blickdoff-Hortzenboff cotton mill. Bunny and the Grand Giraw entered the building and walked to the office.
 
 ===Chinese===
-马修（Matthew）转向邦尼，咧嘴一笑。“又来进账啦。”他好不得意，把那封信一直杵到助手脸跟前晃。
+马修（Matthew）转向邦尼，咧嘴一笑。「又来进账啦。」他好不得意，把那封信一直杵到助手脸跟前晃。
 
-“这碍着你什么事了？”那位宝贝问道。
+「这碍着你什么事了？」那位宝贝问道。
 
-“碍着我什么？嘿，好兄弟，你就瞧我的吧。叫拉格尔斯（Ruggles）把飞机准备好，”他下令道，“咱们马上飞过去。”
+「碍着我什么？嘿，好兄弟，你就瞧我的吧。叫拉格尔斯（Ruggles）把飞机准备好，」他下令道，「咱们马上飞过去。」
 
 两个钟头后，马修的飞机降落在布利克多夫—霍岑博夫棉纺厂前那片修剪得平平整整的宽阔草坪上。邦尼和大吉罗走进厂房，径直朝办公室走去。
 
@@ -2683,13 +2679,13 @@ Two hours later Matthew’s plane sat down on the broad, close-clipped lawn in f
 “The Grand Exalted Giraw of the Ancient and Honorable Order of the Knights of Nordica and his secretary,” boomed that gentleman. The awed young lady retired into an inner sanctum.
 
 ===Chinese===
-“二位要见谁？”一个职员问。
+「二位要见谁？」一个职员问。
 
-“布利克多夫先生、霍岑博夫先生，或者两位一起见；最好两位一起。”马修答道。
+「布利克多夫先生、霍岑博夫先生，或者两位一起见；最好两位一起。」马修答道。
 
-“怎么通报二位？”
+「怎么通报二位？」
 
-“古老尊贵的北欧骑士团至尊大吉罗，和他的秘书。”那位先生声如洪钟。小姑娘满脸敬畏，退进了里间密室。
+「古老尊贵的北欧骑士团至尊大吉罗，和他的秘书。」那位先生声如洪钟。小姑娘满脸敬畏，退进了里间密室。
 
 ===Original===
 “That sure is some title,” commented Bunny in an undertone.
@@ -2701,11 +2697,11 @@ The young lady returned and announced that the two owners would be glad to recei
 Hands were shaken, greetings exchanged and then Matthew got right down to business. He had received contributions from these two mill owners so to a certain extent they understood one another.
 
 ===Chinese===
-“这头衔可真够唬人的。”邦尼低声嘀咕。
+「这头衔可真够唬人的。」邦尼低声嘀咕。
 
-“可不是，论这个，吉文斯（Givens）是行家。头衔越长越蠢，乡巴佬们越是吃这一套。”
+「可不是，论这个，吉文斯（Givens）是行家。头衔越长越蠢，乡巴佬们越是吃这一套。」
 
-小姐回来说，两位厂主很高兴接见这位亚特兰大来的显要。邦尼和马修走进了那间标着“私人重地”的办公室。
+小姐回来说，两位厂主很高兴接见这位亚特兰大来的显要。邦尼和马修走进了那间标着「私人重地」的办公室。
 
 握手，寒暄，随后马修直奔正题。这两位厂主都给他捐过款，所以在某种程度上，彼此是心照不宣的。
 
@@ -2721,15 +2717,15 @@ Hands were shaken, greetings exchanged and then Matthew got right down to busine
 “You can’t do the usual thing,” warned Matthew. “Most of these people are members of the Knights of Nordica. They are looking to us for protection and we mean to give it to them.”
 
 ===Chinese===
-“二位先生，”他开口问道，“听说你们的雇工打算下周罢工，可有此事？”
+「二位先生，」他开口问道，「听说你们的雇工打算下周罢工，可有此事？」
 
-“我们确实有所耳闻。”肥胖矮小的布利克多夫呼哧呼哧地说。
+「我们确实有所耳闻。」肥胖矮小的布利克多夫呼哧呼哧地说。
 
-“那你们打算拿它怎么办？”
+「那你们打算拿它怎么办？」
 
-“照老一套办，自然喽。”霍岑博夫答道。这位老兄的模样，活像一只踩着高跷的啤酒桶。
+「照老一套办，自然喽。」霍岑博夫答道。这位老兄的模样，活像一只踩着高跷的啤酒桶。
 
-“老一套可使不得了。”马修提出警告，“这些人多半是北欧骑士团的会员。他们指望着我们出来保护，我们也决意要保护他们。”
+「老一套可使不得了。」马修提出警告，「这些人多半是北欧骑士团的会员。他们指望着我们出来保护，我们也决意要保护他们。」
 
 ===Original===
 “Vy ve t’ought you vas favorable,” exclaimed Blickdoff.
@@ -2745,17 +2741,17 @@ Hands were shaken, greetings exchanged and then Matthew got right down to busine
 “Ten t’ousand dollars?” the two mill men gasped.
 
 ===Chinese===
-“我们原当您是向着我们这边的呀！”布利克多夫嚷起来。
+「我们原当您是向着我们这边的呀！」布利克多夫嚷起来。
 
-“还当您愿意通情达理呢。”霍岑博夫补了一句。
+「还当您愿意通情达理呢。」霍岑博夫补了一句。
 
-“这倒不假。”马修表示同意，“可你们把这帮人榨得太狠了。”
+「这倒不假。」马修表示同意，「可你们把这帮人榨得太狠了。」
 
-“可我们实在没法再多付给他们啦。”矮胖的合伙人抗议道，“那叫我们怎么办嘛？”
+「可我们实在没法再多付给他们啦。」矮胖的合伙人抗议道，「那叫我们怎么办嘛？」
 
-“哦，二位可糊弄不了我，我知道你们正大把大把地捞钱；不过，要是你们觉得这事值一万块，我想我就能把事情摆平。”大吉罗说。
+「哦，二位可糊弄不了我，我知道你们正大把大把地捞钱；不过，要是你们觉得这事值一万块，我想我就能把事情摆平。」大吉罗说。
 
-“一万块？！”两位厂主倒抽一口凉气。
+「一万块？！」两位厂主倒抽一口凉气。
 
 ===Original===
 “You’ve got good ears,” Matthew assured them. “And if you don’t come across I’ll put the whole power of my organization behind your hands. Then it’ll cost you a hundred grand to get back to normal.”
@@ -2769,15 +2765,15 @@ The Germans looked at each other incredulously.
 “Suppose ve refuse?” queried the heavier Teuton.
 
 ===Chinese===
-“二位耳朵尖得很哪。”马修给他们吃定心丸，“要是你们不肯掏钱，我就把我会里的全部力量调去给你们那些工人撑腰。到那时候，想恢复原样，就得花上十万块。”
+「二位耳朵尖得很哪。」马修给他们吃定心丸，「要是你们不肯掏钱，我就把我会里的全部力量调去给你们那些工人撑腰。到那时候，想恢复原样，就得花上十万块。」
 
 两个德国人难以置信地面面相觑。
 
-“你这是在威胁我们吗，费舍尔先生？”布利克多夫哀哀地哼唧。
+「你这是在威胁我们吗，费舍尔先生？」布利克多夫哀哀地哼唧。
 
-“布利克多夫，你琢磨事儿的脑筋开窍得很嘛。”马修不阴不阳地回敬。
+「布利克多夫，你琢磨事儿的脑筋开窍得很嘛。」马修不阴不阳地回敬。
 
-“那要是我们拒绝呢？”块头更大的那位条顿人问道。
+「那要是我们拒绝呢？」块头更大的那位条顿人问道。
 
 ===Original===
 “Yeah, suppose you do. Can’t you imagine what’ll happen when I pull these people off the job?”
@@ -2789,11 +2785,11 @@ The Germans looked at each other incredulously.
 The Germans shrugged their shoulders hopelessly while Matthew and Bunny enjoyed their confusion.
 
 ===Chinese===
-“好啊，那你们就拒绝试试。我把这些人从活儿上通通撤下来，会有什么后果，二位想象得出来吗？”
+「好啊，那你们就拒绝试试。我把这些人从活儿上通通撤下来，会有什么后果，二位想象得出来吗？」
 
-“我们就把民兵调来！”布利克多夫放话威胁。
+「我们就把民兵调来！」布利克多夫放话威胁。
 
-“别逗我笑了。”马修说，“民兵有一半都是我手下会里的人。”
+「别逗我笑了。」马修说，「民兵有一半都是我手下会里的人。」
 
 两个德国人无可奈何地耸耸肩膀，马修和邦尼则满心受用地欣赏着他们的狼狈相。
 
@@ -2809,13 +2805,13 @@ The Germans shrugged their shoulders hopelessly while Matthew and Bunny enjoyed 
 Hortzenboff reached hastily for the big check book and commenced writing. In a moment he handed Matthew the check.
 
 ===Chinese===
-“你刚才是说，要多少来着？”霍岑博夫问。
+「你刚才是说，要多少来着？」霍岑博夫问。
 
-“一万五。”大吉罗答道，朝邦尼递了个眼色。
+「一万五。」大吉罗答道，朝邦尼递了个眼色。
 
-“可你一分钟前还说的是一万呀！”布利克多夫挥舞着双手尖叫起来。
+「可你一分钟前还说的是一万呀！」布利克多夫挥舞着双手尖叫起来。
 
-“哦，现在是一万五了。”马修说，“要是你们小宝贝儿还不赶紧拿定主意，那就要涨到两万喽。”
+「哦，现在是一万五了。」马修说，「要是你们小宝贝儿还不赶紧拿定主意，那就要涨到两万喽。」
 
 霍岑博夫慌忙抓过那本大支票簿，唰唰写了起来。不一会儿，就把支票递给了马修。
 
@@ -2831,15 +2827,15 @@ Hortzenboff reached hastily for the big check book and commenced writing. In a m
 “Now I’ll tell one,” sneered the Grand Giraw, seating himself and taking a handful of cigars out of a box on the desk.
 
 ===Chinese===
-“把这个搭飞机带回亚特兰大去，”马修把支票塞给邦尼，吩咐道，“存进银行。安全第一。”邦尼出去了。
+「把这个搭飞机带回亚特兰大去，」马修把支票塞给邦尼，吩咐道，「存进银行。安全第一。」邦尼出去了。
 
-“你这做派，可不大像信任我们的样子。”布利克多夫控诉说。
+「你这做派，可不大像信任我们的样子。」布利克多夫控诉说。
 
-“我凭什么信你们？”这位前黑人（ex-Negro）回敬道，“我就在这儿多盘桓几天，陪陪你们二位。保不齐你们会改了主意，把那张支票止付了呢。”
+「我凭什么信你们？」这位前黑人（ex-Negro）回敬道，「我就在这儿多盘桓几天，陪陪你们二位。保不齐你们会改了主意，把那张支票止付了呢。」
 
-“我们是老实人呀，费舍尔先生！”霍岑博夫喊道。
+「我们是老实人呀，费舍尔先生！」霍岑博夫喊道。
 
-“哟，这话可真新鲜。”大吉罗冷笑一声，一屁股坐下，从桌上的盒子里抓出一把雪茄。
+「哟，这话可真新鲜。」大吉罗冷笑一声，一屁股坐下，从桌上的盒子里抓出一把雪茄。
 
 ===Original===
 The following evening the drab, skinny, hollow-eyed mill folk trudged to the mass meeting called by Matthew in the only building in Paradise not owned by the company—the Knights of Nordica Hall. They poured into the ramshackle building, seated themselves on the wooden benches and waited for the speaking to begin.
@@ -2867,9 +2863,9 @@ The next day the six men stepped from the train in the little South Carolina tow
 ===Chinese===
 马修讲得慷慨激昂，句句切中要害。他提醒大家：他们是有血有肉的男人女人；他们自由之身、白皮肤、年满二十一岁；他们是合众国的公民；美国既是洛克菲勒的美国，也是他们的美国；身为劳工，他们必须站稳脚跟，捍卫自己的权利；工人得工价是应当的；天底下没有什么比维护白人至上更要紧的了。他还旁敲侧击地说，说不定就在他们中间，就混着几个让「黑色终结」（Black-No-More）变白了的黑人。他一口咬定，这种人当工会会员是块废料，因为他们总免不了露出黑人的本性，一到节骨眼上就开溜。末了，他热切呼吁自由、正义和公道待遇，在雷鸣般的掌声中落了座。主席急于趁热打铁，当即开始征募会员。人们欢天喜地地围拢到讲台前的小桌子旁，报名的报名，交会费的交会费。
 
-主席斯旺森（Swanson）是公认的好斗派头目，对大会的成果乐得合不拢嘴。他按山里人的做派拍着大腿，把嚼着的烟草从右腮挪到左腮，一双淡蓝的眼睛闪闪发亮，“放话”对马修说，这工会要不了多久就能治得天堂棉纺厂的厂主们低头认账。大吉罗深表赞同。
+主席斯旺森（Swanson）是公认的好斗派头目，对大会的成果乐得合不拢嘴。他按山里人的做派拍着大腿，把嚼着的烟草从右腮挪到左腮，一双淡蓝的眼睛闪闪发亮，「放话」对马修说，这工会要不了多久就能治得天堂棉纺厂的厂主们低头认账。大吉罗深表赞同。
 
-两天后，回到亚特兰大的马修在办公室里召见了他那五六名密探。“去天堂镇，施展你们的本事，”他发话道，“给我干得干净利落。”
+两天后，回到亚特兰大的马修在办公室里召见了他那五六名密探。「去天堂镇，施展你们的本事，」他发话道，「给我干得干净利落。」
 
 第二天，这六个人在南卡罗来纳那座小镇下了火车，在当地旅馆订好房间，随即忙活起来。他们放出风声，说自己是北欧骑士团的干事，奉大吉罗之命专程从亚特兰大赶来，保障纱厂工人得到公道待遇。他们挨家走访工人们那些长得一个模样的三间小屋，神神秘秘地咬耳朵。
 
@@ -2885,9 +2881,9 @@ Unfortunately he could not prove to the satisfaction of his fellow workers that 
 ===Chinese===
 不出一两天，风言风语便传开了：激进派的头头斯旺森，其实是个从哥伦比亚（Columbia）来的前黑人。偏巧前几年他真在那座城里住过。于是，当其中一个陌生人当着一群工人的面装傻发问时，他爽爽快快地承认自己在那儿住过。趁斯旺森没留神，发问的人朝在场众人意味深长地递眼色。
 
-这就够了。在头脑简单的工人们看来，斯旺森既然招认了，“他是黑人”的指控便铁证如山。他再召集罢工大会时，除了费舍尔的几个眼线，谁也没来。这条大汉子眼见追随的人不明不白地作鸟兽散，急得几乎要哭出来。等一名密探点破其中原委，他登时火冒三丈。
+这就够了。在头脑简单的工人们看来，斯旺森既然招认了，「他是黑人」的指控便铁证如山。他再召集罢工大会时，除了费舍尔的几个眼线，谁也没来。这条大汉子眼见追随的人不明不白地作鸟兽散，急得几乎要哭出来。等一名密探点破其中原委，他登时火冒三丈。
 
-“俺可不是什么该死的黑鬼，压根儿不是！”他吼道，“俺是白人，俺能证明！”
+「俺可不是什么该死的黑鬼，压根儿不是！」他吼道，「俺是白人，俺能证明！」
 
 可惜的是，他没法把这件事证明到让工友们心服口服的地步。他们铁了心。在街上迎面撞见，谁也不跟他搭腔；他们还到厂里向工头告状，说不愿跟一个黑鬼一起干活。白忙活了一个星期，斯旺森心灰意冷，巴不得收下马修手下一人假装同情塞给他的车马费，离开这是非之地。
 
@@ -2917,11 +2913,11 @@ The representative of the liberal labor organization arrived first and immediate
 ===Chinese===
 自由派工运组织的代表先到了，随即宣布在北欧骑士团会堂——唯一能弄到手的场地——召开大会。结果一个人影都没有。这人百思不得其解。他踱到镇中心的广场上，凑近一小撮闲汉，问是怎么回事。
 
-“你们是从纽约那个啥哈莱姆来的吧？”镇上一个人问。
+「你们是从纽约那个啥哈莱姆来的吧？」镇上一个人问。
 
-“是啊，我就住在哈莱姆。怎么啦？”
+「是啊，我就住在哈莱姆。怎么啦？」
 
-“哼，俺们可不要哪个该死的黑鬼来领头；你要是识相，晓得啥对自个儿有好处，就趁早离开这地方。”那汉子发话了。
+「哼，俺们可不要哪个该死的黑鬼来领头；你要是识相，晓得啥对自个儿有好处，就趁早离开这地方。」那汉子发话了。
 
 ===Original===
 “Where do you get that nigger stuff?” inquired the amazed and insulted organizer. “I’m a white man.”
@@ -2933,9 +2929,9 @@ The organizer, puzzled but helpless, stayed around town for a week and then depa
 The radical labor organizer, refused permission to use the Knights of Nordica Hall because he was a Jew, was prevented from holding a street meeting when someone started a rumor that he believed in dividing up property, nationalizing women, and was in addition an atheist. He freely admitted the first, laughed at the second and proudly proclaimed the third. That was sufficient to inflame the mill hands, although God had been strangely deaf to their prayers, they owned no property to divide and most of their women were so ugly that they need have had no fears that any outsiders would want to nationalize them. The disciple of Lenin and Trotsky vanished down the road with a crowd of emaciated workers at his heels.
 
 ===Chinese===
-“你凭什么拿黑鬼这套血口喷人？”组织者又惊又怒地问道，“我可是白人。”
+「你凭什么拿黑鬼这套血口喷人？」组织者又惊又怒地问道，「我可是白人。」
 
-“在这一带晃悠过的白皮黑鬼，你可不是头一个。”对方回敬道。
+「在这一带晃悠过的白皮黑鬼，你可不是头一个。」对方回敬道。
 
 这位组织者一头雾水又无计可施，在镇上耗了一个星期，只好走人。原来有人先打探清楚这组织者就住在哈莱姆，然后告诉这些头脑简单的乡民：哈莱姆就是纽约的黑人区。在他们眼里，哈莱姆和黑人从此画上了等号，这位工运人士的命数便注定了。
 
@@ -2951,9 +2947,9 @@ The local Baptist preacher, who was very thoughtfully paid by the company with t
 ===Chinese===
 不久，南卡罗来纳的天堂镇又归于安宁有序。听了美国劳工部一位调解员的指点，布利克多夫和霍岑博夫立刻采取措施，好让工人们对薪水、活计和小家乡更加称心满意。他们给雇工修了游泳池、网球场、淋浴室和游乐场，却忘了缩短工时，好让人有工夫享用这些设施。他们还宣布，从今往后每年圣诞节给每个工人发一整天工资的奖金；凡是工龄满十年的员工，每年另享一周假期。这样的员工自然一个也没有，可纱厂工人们还是为自己的胜利乐开了花。
 
-本地那位浸信会牧师，一向受公司“体贴”供养，条件是要他对镇上的事态持一种讲实际的态度。他对自己的羊群说，雇主们找到了一条地地道道基督徒式的、美国式的路子来化解他们同工人之间的纠纷，值得大大夸赞。他还暗示，耶稣若处在同样的位置，多半也会照此办理。
+本地那位浸信会牧师，一向受公司「体贴」供养，条件是要他对镇上的事态持一种讲实际的态度。他对自己的羊群说，雇主们找到了一条地地道道基督徒式的、美国式的路子来化解他们同工人之间的纠纷，值得大大夸赞。他还暗示，耶稣若处在同样的位置，多半也会照此办理。
 
-“要为小事知恩，”他像老牛哞叫似的说道。“上帝行事奥妙莫测，自有奇工要成全。你们必晓得真理，真理必叫你们得以自由。万事的根基是真理。莫让毒蛇之舌吐出的毒液把咱们引入歧途。这里是美利坚，不是俄罗斯。帕特里克·亨利说过‘不自由，毋宁死’，今天，真正热血的百分之百美国公民说的还是这句话。不过，争取自由有正道，也有邪道。你们的雇主走的正是正道。说到底，自由不就是享受生活吗？他们不是已经把带来幸福和消遣的东西都放到你们手边了吗？
+「要为小事知恩，」他像老牛哞叫似的说道。「上帝行事奥妙莫测，自有奇工要成全。你们必晓得真理，真理必叫你们得以自由。万事的根基是真理。莫让毒蛇之舌吐出的毒液把咱们引入歧途。这里是美利坚，不是俄罗斯。帕特里克·亨利说过『不自由，毋宁死』，今天，真正热血的百分之百美国公民说的还是这句话。不过，争取自由有正道，也有邪道。你们的雇主走的正是正道。说到底，自由不就是享受生活吗？他们不是已经把带来幸福和消遣的东西都放到你们手边了吗？
 
 ===Original===
 “Your employers are interested, just as all true Americans are interested, in the welfare of their fellow citizens, their fellow townsmen. Their hearts beat for you. They are always thinking of you. They are always planning ways to make conditions better for you. They are sincerely doing all in their power. They have very heavy responsibilities.
@@ -2965,11 +2961,11 @@ The local Baptist preacher, who was very thoughtfully paid by the company with t
 Despite this inspiring message, it was apparent to everyone that Paradise would never be the same again. Rumors continued to fill the air. People were always asking each other embarrassing questions about birth and blood. Fights became more frequent. Large numbers of the workers, being of Southern birth, were unable to disprove charges of possessing Negro ancestry, and so were forced to leave the vicinity. The mill hands kept so busy talking about Negro blood that no one thought of discussing wages and hours of labor.
 
 ===Chinese===
-> “你们的雇主关心自己同胞、自己同镇乡亲的福祉，跟所有真正的美国人一个样。他们的心为你们而跳动。他们时时刻刻想着你们。他们一直在筹划法子，要把你们的境况变得更好。他们真心实意，竭尽所能。他们肩上的担子重得很哪。
+「你们的雇主关心自己同胞、自己同镇乡亲的福祉，跟所有真正的美国人一个样。他们的心为你们而跳动。他们时时刻刻想着你们。他们一直在筹划法子，要把你们的境况变得更好。他们真心实意，竭尽所能。他们肩上的担子重得很哪。
 
-“所以你们得有耐心。罗马不是一天建成的。日子到了，一切自会好转。基督知道自己做的是什么，他决不容让自己的儿女受苦。
+「所以你们得有耐心。罗马不是一天建成的。日子到了，一切自会好转。基督知道自己做的是什么，他决不容让自己的儿女受苦。
 
-“哦，你们这小信的人哪！别叫心里积存起嫉妒、仇恨和怨毒。别叫头脑让误解勾引了去。让我们照着上帝的意愿去行事、去思想；而最要紧的是，让我们像那边那两位仁厚的好人一样，践行基督徒的宽容。”
+「哦，你们这小信的人哪！别叫心里积存起嫉妒、仇恨和怨毒。别叫头脑让误解勾引了去。让我们照着上帝的意愿去行事、去思想；而最要紧的是，让我们像那边那两位仁厚的好人一样，践行基督徒的宽容。」
 
 尽管有这篇鼓舞人心的训诫，人人都看得出，天堂镇再也回不到从前了。流言继续满天飞。人们见面总要互相盘问出身血统，问得人下不来台。打架斗殴越来越勤。大批工人本是南方土生土长的，洗不清身上带有黑人血统的指控，只好被迫离开这一带。纱厂工人们忙着谈论黑人血统还忙不过来，工资和工时早没人提起了。
 
@@ -2987,15 +2983,15 @@ It had indeed become Matthew’s trade and he was quite adept at it. What had ha
 ===Chinese===
 八月间，布利克多夫和霍岑博夫两位先生到亚特兰大办事，顺路拐进了马修的办公室。
 
-“怎么样，那场罢工啊？”大吉罗问。
+「怎么样，那场罢工啊？」大吉罗问。
 
-“那场罢工！”布利克多夫跟着念叨。“哎呀我的老天爷！那罢工压根儿没闹起来。你到底使了什么手段，你这个坏蛋？”
+「那场罢工！」布利克多夫跟着念叨。「哎呀我的老天爷！那罢工压根儿没闹起来。你到底使了什么手段，你这个坏蛋？」
 
-“这是我的秘密。”马修答道，不无得意。“人各有各的行当嘛，你知道的。”
+「这是我的秘密。」马修答道，不无得意。「人各有各的行当嘛，你知道的。」
 
 这确实已经成了马修的行当，而且他干这一行相当在行。天堂镇上演的戏码，别处也在上演。罢工的传闻从此绝迹。劳工们如今更上心的，是他们自认为——或者是别人告诉他们——更为重大的种族问题。孩子们不得不进厂做工，贴补一家人的工资，这不要紧；他们自己常年病歪歪、死亡率居高不下，也不要紧。文明的根基——白人至上——眼看受到了威胁，这等小事又算得了什么呢？
 
-## VIII / 第八章
+## VIII / 八
 
 ===Original===
 For over two years now had Black-No-More, Incorporated, been carrying on its self-appointed task of turning Negroes into Caucasians. The job was almost complete, except for the black folk in prisons, orphan asylums, insane asylums, homes for the aged, houses of correction and similar institutions. Those who had always maintained that it was impossible to get Negroes together for anything but a revival, a funeral or a frolic, now had to admit that they had cooperated well in getting white. The poor had been helped by the well-to-do, brothers had helped sisters, children had assisted parents. There had been revived some of the same spirit of adventure prevalent in the days of the Underground Railroad. As a result, even in Mississippi, Negroes were quite rare. In the North the only Negroes to be seen were mulatto babies whose mothers, charmed by the beautiful color of their offspring, had defied convention and not turned them white. As there had never been more than two million Negroes in the North, the whitening process had been viewed indifferently by the masses because those who controlled the channels of opinion felt that the country was getting rid of a very vexatious problem at absolutely no cost; but not so in the South.
@@ -3019,7 +3015,7 @@ The deep concern of the Southern Caucasians with chivalry, the protection of whi
 The economic loss to the South by the ethnic migration was considerable. Hundreds of wooden railroad coaches, long since condemned as death traps in all other parts of the country, had to be scrapped by the railroads when there were no longer any Negroes to Jim Crow. Thousands of railroad waiting rooms remained unused because, having been set aside for the use of Negroes, they were generally too dingy and unattractive for white folk or were no longer necessary. Thousands of miles of streets located in the former Black Belts, and thus without sewers or pavement, were having to be improved at the insistent behest of the rapidly increased white population, real and imitation. Real estate owners who had never dreamed of making repairs on their tumbledown property when it was occupied by the docile Negroes, were having to tear down, rebuild and alter to suit white tenants. Shacks and drygoods boxes that had once sufficed as schools for Negro children, had now to be condemned and abandoned as unsuitable for occupation by white youth. Whereas thousands of school teachers had received thirty and forty dollars a month because of their Negro ancestry, the various cities and counties of the Southland were now forced to pay the standard salaries prevailing elsewhere.
 
 ===Chinese===
-这场族群大迁徙给南方造成的经济损失着实可观。几百节木制客车车厢——早在国内其他地方就被判定是死亡陷阱——如今再没有黑人可供他们施行吉姆·克劳（种族隔离），铁路公司只好把她们报废了事。几千间火车站候车室闲置下来：这些屋子本是划给黑人用的，一般又脏又寒碜，白人不屑一顾，要不然就是根本用不着了。位于原黑人区（Black Belt）的成千上万英里街道，向来没有下水道、没有路面铺装，如今白人人口——货真价实的和冒名顶替的都算上——迅速膨胀，逼得当局不得不动手整修。那些收着顺从的黑人房客时做梦也不想着维修破烂房产的业主，如今只好拆的拆、盖的盖、改的改，好合白人房客的心意。从前给黑人孩子当学堂都嫌将就的窝棚和杂货木箱，如今也得判定不堪人居、弃置不用了——总不能叫白人少年委屈在那里面。从前成千上万的小学教师因为有黑人血统，月薪只有三十块、四十块；如今南方各地的城镇县治，都被迫按别处通行的标准发薪水了。
+这场族群大迁徙给南方造成的经济损失着实可观。几百节木制客车车厢——早在国内其他地方就被判定是死亡陷阱——如今再没有黑人可供他们施行吉姆·克劳（种族隔离），铁路公司只好把它们报废了事。几千间火车站候车室闲置下来：这些屋子本是划给黑人用的，一般又脏又寒碜，白人不屑一顾，要不然就是根本用不着了。位于原黑人区（Black Belt）的成千上万英里街道，向来没有下水道、没有路面铺装，如今白人人口——货真价实的和冒名顶替的都算上——迅速膨胀，逼得当局不得不动手整修。那些收着顺从的黑人房客时做梦也不想着维修破烂房产的业主，如今只好拆的拆、盖的盖、改的改，好合白人房客的心意。从前给黑人孩子当学堂都嫌将就的窝棚和杂货木箱，如今也得判定不堪人居、弃置不用了——总不能叫白人少年委屈在那里面。从前成千上万的小学教师因为有黑人血统，月薪只有三十块、四十块；如今南方各地的城镇县治，都被迫按别处通行的标准发薪水了。
 
 ===Original===
 Naturally taxes increased. Chambers of Commerce were now unable to send out attractive advertising to Northern business firms offering no or very low taxation as an inducement to them to move South nor were they able to offer as many cheap building sites. Only through the efforts of the Grand Exalted Giraw of the Knights of Nordica were they still able to point to their large reserves of docile, contented, Anglo-Saxon labor, and who knew how long that condition would last?
@@ -3027,7 +3023,7 @@ Naturally taxes increased. Chambers of Commerce were now unable to send out attr
 Consequently, the upper classes faced the future with some misgivings. As if being deprived of the pleasure of black mistresses were not enough, there was a feeling that there would shortly be widespread revolt against the existing medieval industrial conditions and resultant reduction of profits and dividends. The mill barons viewed with distaste the prospect of having to do away with child labor. Rearing back in their padded swivel chairs, they leaned fat jowls on well-manicured hands and mourned the passing of the halcyon days of yore.
 
 ===Chinese===
-税收自然见涨。商会再也没法子向北方企业寄出诱人的广告，吹嘘此地免税或税负极低，招他们南迁；廉价的建房地皮也拿不出那么多块了。多亏北欧骑士团的大吉罗（Grand Exalted Giraw）卖力，他们还能夸口本地蓄有大批温驯知足的盎格鲁-撒克逊劳工储备——只是这样的好光景还能撑多久，天晓得。
+税收自然见涨。商会再也没法子向北方企业寄出诱人的广告，吹嘘此地免税或税负极低，招他们南迁；廉价的建房地皮也拿不出那么多块了。多亏北欧骑士团的至尊大吉罗（Grand Exalted Giraw）卖力，他们还能夸口本地蓄有大批温驯知足的盎格鲁-撒克逊劳工储备——只是这样的好光景还能撑多久，天晓得。
 
 于是，上层阶级面对前程，心里直打鼓。失了黑人情妇的乐趣犹在其次，更让他们不安的是一种预感：用不了多久，就会有人群起反抗现下这种中世纪式的工业条件，利润和股息势必跟着缩水。纱厂大王们一想到早晚非取缔童工不可，就满心的不痛快。他们朝后靠在软垫转椅里，肥腮帮搁在修剪齐整的手上，哀悼昔日太平岁月的一去不返。
 
@@ -3191,7 +3187,7 @@ Matthew and Bunny retired to the private office of the Grand Exalted Giraw.
 
 「难道不高？」
 
-「这个伤心话题就别提了。」马修央道。「说说不怎么治吧。」
+「这个伤心话题就别提了。」马修央道。「说说怎么治吧。」
 
 ===Original===
 “She don’t have to know that she’s going to one of Crookman’s places, does she?”
@@ -3269,7 +3265,7 @@ Bunny Brown was a man of action. That evening he entered the popular Niggerhead 
 When the music ceased and the dancers returned to their tables, Bunny began to look around. In a far corner he saw a waiter whose face seemed familiar. He waited until the fellow came close when he hailed him. As the waiter bent over to get his order, he studied him closely. He had seen this fellow somewhere before. Who could he be? Suddenly with a start he remembered. It was Dr. Joseph Bonds, former head of the Negro Data League in New York. What had brought him here and to this condition? The last time he had seen Bonds, the fellow was a power in the Negro world, with a country place in Westchester County and a swell apartment in town. It saddened Bunny to think that catastrophe had overtaken such a man. Even getting white, it seemed, hadn’t helped him much. He recalled that Bonds in his heyday had collected from the white philanthropists with the slogan: “Work, Not Charity,” and he smiled as he thought that Bonds would be mighty glad now to get a little charity and not so much work.
 
 ===Chinese===
-曲子一停，跳舞的人各回各桌，邦尼便开始四下打量。在远远一个角落，他看见一个侍者，面相好生眼熟。他一直捱到那家伙走近才招呼他。侍者俯身听他点酒时，他细细端详。这人他从前准在哪儿见过。会是谁呢？猛地他心里一激灵，想起来了。是约瑟夫·邦兹（Joseph Bonds）博士，纽约黑人资料同盟（Negro Data League）的前任头目。是什么把他弄到这儿来，落到这步田地？上回见邦兹的时候，这家伙在黑人世界里还是响当当的人物，在韦斯特切斯特县有座乡间别墅，城里有一套气派的公寓。想到这样一号人物也遭了大难，邦尼心里发沉。看来，就连变白也没帮上他多少忙。他记起邦兹当年走红时，向白人慈善家募捐的口号是「要工作，不要施舍」，如今一想，邦兹只怕巴不得少来点工作、多来点施舍，不由得笑了。
+曲子一停，跳舞的人各回各桌，邦尼便开始四下打量。在远远一个角落，他看见一个侍者，面相好生眼熟。他一直捱到那家伙走近才招呼他。侍者俯身听他点酒时，他细细端详。这人他从前准在哪儿见过。会是谁呢？猛地他心里一激灵，想起来了。是约瑟夫·邦兹（Joseph Bonds）博士，纽约黑人数据同盟（Negro Data League）的前任头目。是什么把他弄到这儿来，落到这步田地？上回见邦兹的时候，这家伙在黑人世界里还是响当当的人物，在韦斯特切斯特县有座乡间别墅，城里有一套气派的公寓。想到这样一号人物也遭了大难，邦尼心里发沉。看来，就连变白也没帮上他多少忙。他记起邦兹当年走红时，向白人慈善家募捐的口号是「要工作，不要施舍」，如今一想，邦兹只怕巴不得少来点工作、多来点施舍，不由得笑了。
 
 ===Original===
 “Would a century note look good to you right now?” he asked the former Negro leader when he returned with his drink.
@@ -3561,17 +3557,17 @@ Joseph Bonds and Santop Licorice, clean shaven and immaculate, followed the Iris
 “What’ll he talk about? Are you going to write it for him?”
 
 ===Chinese===
-几天以后的一个早晨，马修（Matthew）一阵风似的刮进办公室。“邦尼（Bunny），整个计划我都盘算好了。”
+几天以后的一个早晨，马修（Matthew）一阵风似的刮进办公室。「邦尼（Bunny），整个计划我都盘算好了。」
 
-“什么计划盘算好了？”
+「什么计划盘算好了？」
 
-“那桩政治方案。”
+「那桩政治方案。」
 
-“快倒出来。”
+「快倒出来。」
 
-“喏，是这么回事：第一，咱们让吉文斯（Givens）上电台——全国联播，懂吧，每周一次，播上大约两个月。”
+「喏，是这么回事：第一，咱们让吉文斯（Givens）上电台——全国联播，懂吧，每周一次，播上大约两个月。」
 
-“他要讲些什么？讲稿你替他写？”
+「他要讲些什么？讲稿你替他写？」
 
 ===Original===
 “Oh, he knows how to charm the yokels. He’ll appeal to the American people to call upon the Republican administration to close up the sanitariums of Dr. Crookman and deport everybody connected with Black-No-More.”
@@ -3587,17 +3583,17 @@ Joseph Bonds and Santop Licorice, clean shaven and immaculate, followed the Iris
 “But they were practically anti-Catholic in 1928, weren’t they?”
 
 ===Chinese===
-“哦，怎么哄得乡巴佬们心花怒放，他是行家。他会呼吁美国人民敦促共和党政府查封克鲁克曼（Crookman）医生的各家疗养院，把凡是同「黑色终结」（Black-No-More）有牵连的人统统驱逐出境。”
+「哦，怎么哄得乡巴佬们心花怒放，他是行家。他会呼吁美国人民敦促共和党政府查封克鲁克曼（Crookman）医生的各家疗养院，把凡是同「黑色终结」（Black-No-More）有牵连的人统统驱逐出境。」
 
-“公民是驱逐不了的，傻家伙。”邦尼规劝道。
+「公民是驱逐不了的，傻家伙。」邦尼规劝道。
 
-“这可拦不住你照旧鼓吹呀。这就是政治嘛，大人物。”
+「这可拦不住你照旧鼓吹呀。这就是政治嘛，大人物。」
 
-“那么，日程单上还有别的什么？”
+「那么，日程单上还有别的什么？」
 
-“第二：在《警告报》（The Warning）上向共和党人发起口诛笔伐，把他们同教皇、「黑色终结」以及咱们能想得起来的随便什么乌七八糟的东西串在一块儿。”
+「第二：在《警告报》（The Warning）上向共和党人发起口诛笔伐，把他们同教皇、「黑色终结」以及咱们能想得起来的随便什么乌七八糟的东西串在一块儿。」
 
-“可他们在 1928 年那阵子几乎还是反天主教的，不是吗？”
+「可他们在 1928 年那阵子几乎还是反天主教的，不是吗？」
 
 ===Original===
 “Seven years ago, Bunny, seven years ago. How often must I tell you that the people never remember anything? Next we pull the old Write-to-your-Congressman-Write-to-your-Senator stuff. We carry the form letter in *The Warning*, the readers do the rest.”
@@ -3611,15 +3607,15 @@ Joseph Bonds and Santop Licorice, clean shaven and immaculate, followed the Iris
 “Wait’ll I talk it over with the Chief,” said Matthew, rising, “and see how he’s dated up.”
 
 ===Chinese===
-“七年前的事啦，邦尼，七年前。我得跟你讲多少遍，老百姓对什么都不长记性？第三，咱们使出那套老掉牙的把戏——给你选区的众议员写信！给参议员写信！信的格式照登在《警告报》上，剩下的活儿让读者去干。”
+「七年前的事啦，邦尼，七年前。我得跟你讲多少遍，老百姓对什么都不长记性？第三，咱们使出那套老掉牙的把戏——给你选区的众议员写信！给参议员写信！信的格式照登在《警告报》上，剩下的活儿让读者去干。」
 
-“光靠这些玩意儿，可赢不下一场竞选。”邦尼满脸不屑地说，“拿点比这像样的东西来，老兄。”
+「光靠这些玩意儿，可赢不下一场竞选。」邦尼满脸不屑地说，「拿点比这像样的东西来，老兄。」
 
-“嗯，剩下那一步可是个奇招，老伙计。我打算先把它扣在帽子里，往后再说。等我一抖搂出来，老家伙，保准把所有的人震得东倒西歪。”马修神秘地一笑，把浅金色的头发向后捋了捋。
+「嗯，剩下那一步可是个奇招，老伙计。我打算先把它扣在帽子里，往后再说。等我一抖搂出来，老家伙，保准把所有的人震得东倒西歪。」马修神秘地一笑，把浅金色的头发向后捋了捋。
 
-“这套电台把戏啥时候开场？”邦尼打着哈欠问。
+「这套电台把戏啥时候开场？」邦尼打着哈欠问。
 
-“等我先跟大老板合计合计，”马修起身说，“看看他的日程排到了哪儿。”
+「等我先跟大老板合计合计，」马修起身说，「看看他的日程排到了哪儿。」
 
 ===Original===
 The following Thursday evening at 8:15 p.m. millions of people sat before their loud speakers, expectantly awaiting the heralded address to the nation by the Imperial Grand Wizard of the Knights of Nordica. The program started promptly:
@@ -3633,13 +3629,13 @@ The following Thursday evening at 8:15 p.m. millions of people sat before their 
 In two seconds the blare of the jazz orchestra smote the ears of the unseen audience with the weird medley and clash of sound that had passed for music since the days of the Panama-Pacific Exposition. Then the sound died to a whisper and the plaintive voice of America’s premier black-faced troubadour came over the air:
 
 ===Chinese===
-第二个星期四晚上 8 点 15 分，几百万人坐在扬声器前，满怀期待，等着北欧骑士团（Knights of Nordica）帝国大巫师（Imperial Grand Wizard）预告已久的对全国民的演讲。节目准点开始：
+第二个星期四晚上 8 点 15 分，几百万人坐在扬声器前，满怀期待，等着北欧骑士团（Knights of Nordica）帝国大巫师（Imperial Grand Wizard）预告已久的对全国民众的演讲。节目准点开始：
 
-“收音机前的女士们、先生们，晚上好。这里是佐治亚州亚特兰大市 W H A T 电台，莫蒂默·K·香克（Mortimer K. Shanker）为您播报。今晚，我们奉上一档每一位美国公民都会大感兴趣的节目。莫罗尼亚广播公司（Moronia Broadcasting Company）连锁台网的全国联播，正让一亿公民得以聆听有史以来送达美国公众的最重大讯息之一。”
+「收音机前的女士们、先生们，晚上好。这里是佐治亚州亚特兰大市 W H A T 电台，莫蒂默·K·香克（Mortimer K. Shanker）为您播报。今晚，我们奉上一档每一位美国公民都会大感兴趣的节目。莫罗尼亚广播公司（Moronia Broadcasting Company）连锁台网的全国联播，正让一亿公民得以聆听有史以来送达美国公众的最重大讯息之一。」
 
-“不过，在介绍今晚的贵宾演说家之前，我还为各位备了一份小小的彩蛋。百老汇著名歌星兼喜剧演员杰克·阿尔伯特（Jack Albert）先生欣然应允，献唱当前流行歌曲中他最钟爱的一首——《渐渐消失的黑妈妈》。为阿尔伯特先生伴奏的，将是那支无与伦比的音乐天才大聚会——萨米·斯诺特（Sammy Snort）的博加卢萨宝贝（Bogalusa Babies）乐队。……来吧，阿尔，开唱之前，先跟收音机前的女士们先生们讲上一两句。”
+「不过，在介绍今晚的贵宾演说家之前，我还为各位备了一份小小的彩蛋。百老汇著名歌星兼喜剧演员杰克·阿尔伯特（Jack Albert）先生欣然应允，献唱当前流行歌曲中他最钟爱的一首——《渐渐消失的黑妈妈》。为阿尔伯特先生伴奏的，将是那支无与伦比的音乐天才大聚会——萨米·斯诺特（Sammy Snort）的博加卢萨宝贝（Bogalusa Babies）乐队。……来吧，阿尔，开唱之前，先跟收音机前的女士们先生们讲上一两句。」
 
-“哦，诸位好。今晚外头有这么多朋友捧场，真叫人高兴。呃，我是说，我猜外头的朋友准少不了。要知道，我这人就好往自己脸上贴金；再说眼镜也没戴，实在看不大清。不过，这不是重点——照私酒贩子的说法，不是那‘一品脱’。能有机会用我最钟爱的一首歌，来为这样一台节目开场，我高兴得不得了。你们知道，我对这首歌看得极重。我喜欢它，是因为它有感情、有情味。它是有些分量的。它把你带回那些一去不返的美好往昔。词作者是约翰尼·加尔普（Johnny Gulp），谱曲的是日裔著名作曲家福克赖斯·萨基（Forkrise Sake）。还有，正像香克先生方才说的，承伊利诺伊州芝加哥市炮兵咖啡馆（Artillery Café）的盛情，为我校伴奏的是萨米·斯诺特的博加卢萨宝贝乐队。好啦，萨米，开敲！”
+「哦，诸位好。今晚外头有这么多朋友捧场，真叫人高兴。呃，我是说，我猜外头的朋友准少不了。要知道，我这人就好往自己脸上贴金；再说眼镜也没戴，实在看不大清。不过，这不是重点——照私酒贩子的说法，不是那『一品脱』。能有机会用我最钟爱的一首歌，来为这样一台节目开场，我高兴得不得了。你们知道，我对这首歌看得极重。我喜欢它，是因为它有感情、有情味。它是有些分量的。它把你带回那些一去不返的美好往昔。词作者是约翰尼·加尔普（Johnny Gulp），谱曲的是日裔著名作曲家福克赖斯·萨基（Forkrise Sake）。还有，正像香克先生方才说的，承伊利诺伊州芝加哥市炮兵咖啡馆（Artillery Café）的盛情，为我伴奏的是萨米·斯诺特的博加卢萨宝贝乐队。好啦，萨米，开敲！」
 
 两秒钟后，爵士乐队的嘹亮乐声轰然灌进看不见的听众的耳中——那种自巴拿马太平洋博览会年代以来便一直被当作音乐的、光怪陆离的声浪大杂烩。随后乐声低回成一线呢喃，美国首屈一指的黑脸游吟诗人哀婉的嗓音飘过电波：
 
@@ -3679,11 +3675,11 @@ In two seconds the blare of the jazz orchestra smote the ears of the unseen audi
 Rev. Givens, fortified with a slug of corn, advanced nervously to the microphone, fingering his prepared address. He cleared his throat and talked for upwards of an hour during which time he successfully avoided saying anything that was true, the result being that thousands of telegrams and long distance telephone calls of congratulation came in to the studio. In his long address he discussed the foundations of the Republic, anthropology, psychology, miscegenation, cooperation with Christ, getting right with God, curbing Bolshevism, the bane of birth control, the menace of the Modernists, science versus religion, and many other subjects of which he was totally ignorant. The greater part of his time was taken up in a denunciation of Black-No-More, Incorporated, and calling upon the Republican administration of President Harold Goosie to deport the vicious Negroes at the head of it or imprison them in the federal penitentiary. When he had concluded “In the name of our Saviour and Redeemer, Jesus Christ, Amen,” he retired hastily to the washroom to finish his half-pint of corn.
 
 ===Chinese===
-“各位听众，又是莫蒂默·香克为您播报。我知道，诸位都很喜欢阿尔伯特先生声情并茂演绎的《渐渐消失的黑妈妈》。我们会设法在最近再请他回来登台。
+「各位听众，又是莫蒂默·香克为您播报。我知道，诸位都很喜欢阿尔伯特先生声情并茂演绎的《渐渐消失的黑妈妈》。我们会设法在最近再请他回来登台。
 
-“现在，我极为荣幸地向各位介绍一位几乎无须介绍的人物。一位闻名整个文明世界的人物。一位学识渊博、行政干练、富于组织天才的人物。一位几乎全凭一己之力，就把五百万美国人聚拢到本国最伟大社团之一的旗帜之下的人物。收音机前的女士们、先生们，我十分荣幸地介绍北欧骑士团帝国大巫师亨利·吉文斯牧师，他将就一个非常切合时宜的题目——《黑人血统之祸》——向各位发表演说。”
+「现在，我极为荣幸地向各位介绍一位几乎无须介绍的人物。一位闻名整个文明世界的人物。一位学识渊博、行政干练、富于组织天才的人物。一位几乎全凭一己之力，就把五百万美国人聚拢到本国最伟大社团之一的旗帜之下的人物。收音机前的女士们、先生们，我十分荣幸地介绍北欧骑士团帝国大巫师亨利·吉文斯牧师，他将就一个非常切合时宜的题目——《黑人血统之祸》——向各位发表演说。」
 
-吉文斯牧师灌下一大口玉米威士忌壮了壮胆，神经质地凑近话筒，手指捻着那篇准备好的讲稿。他清了清嗓子，一讲就是一个多钟头，其间成功地做到了不吐一句真话，结果是成千上万封贺电和道贺的长途电话涌进了播音室。在这篇长篇演说里，他纵论合众国的立国根基、人类学、心理学、种族通婚、与基督协作、与上帝修好、遏制布尔什维主义、节育之祸、现代派之威胁、科学与宗教之争，还有许多别的一概他一窍不通的题目。他的时间大半花在痛斥「黑色终结」股份公司上，呼吁哈罗德·古西（Harold Goosie）总统的共和党政府把盘踞该公司头目的那帮邪恶黑人统统驱逐出境，或者关进联邦大牢。待他以“以我们的救主、救赎主耶稣基督之名，阿门”收束演讲，他便急忙退进洗手间，把那半品脱玉米威士忌解决干净。
+吉文斯牧师灌下一大口玉米威士忌壮了壮胆，神经质地凑近话筒，手指捻着那篇准备好的讲稿。他清了清嗓子，一讲就是一个多钟头，其间成功地做到了不吐一句真话，结果是成千上万封贺电和道贺的长途电话涌进了播音室。在这篇长篇演说里，他纵论合众国的立国根基、人类学、心理学、种族通婚、与基督协作、与上帝修好、遏制布尔什维主义、节育之祸、现代派之威胁、科学与宗教之争，还有许多别的他一概一窍不通的题目。他的时间大半花在痛斥「黑色终结」股份公司上，呼吁哈罗德·古西（Harold Goosie）总统的共和党政府把盘踞该公司头目的那帮邪恶黑人统统驱逐出境，或者关进联邦大牢。待他以「以我们的救主、救赎主耶稣基督之名，阿门」收束演讲，他便急忙退进洗手间，把那半品脱玉米威士忌解决干净。
 
 ===Original===
 The announcer took Rev. Givens’s place at the microphone:
@@ -3693,7 +3689,7 @@ The announcer took Rev. Givens’s place at the microphone:
 ===Chinese===
 播音员接替吉文斯牧师站到话筒前：
 
-“好了，朋友们，又是莫蒂默·K·香克在佐治亚州亚特兰大市 W H A T 电台为您播报，莫罗尼亚广播公司连锁台网全国联播。各位方才听到的，是北欧骑士团帝国大巫师亨利·吉文斯牧师题为《黑人血统之祸》的一篇学养深厚、振奋人心的演说。今晚一周之后的同一个时间，吉文斯牧师将在本台发表另一场演说。……现在，朋友们，在今晚的节目收尾之前，我们将请著名的戈伊特姐妹（Goyter Sisters）——她们前不久还在《州街滑稽秀》（State Street Follies）登台——献唱一首流行歌曲，歌名叫《老盐罐为啥摇》……”
+「好了，朋友们，又是莫蒂默·K·香克在佐治亚州亚特兰大市 W H A T 电台为您播报，莫罗尼亚广播公司连锁台网全国联播。各位方才听到的，是北欧骑士团帝国大巫师亨利·吉文斯牧师题为《黑人血统之祸》的一篇学养深厚、振奋人心的演说。今晚一周之后的同一个时间，吉文斯牧师将在本台发表另一场演说。……现在，朋友们，在今晚的节目收尾之前，我们将请著名的戈伊特姐妹（Goyter Sisters）——她们前不久还在《州街滑稽秀》（State Street Follies）登台——献唱一首流行歌曲，歌名叫《老盐罐为啥摇》……」
 
 ===Original===
 The agitation of the Knights of Nordica soon brought action from the administration at Washington. About ten days after Rev. Givens had ceased his talks over the radio, President Harold Goosie announced to the assembled newspaper men that he was giving a great deal of study to the questions raised by the Imperial Grand Wizard concerning Black-No-More, Incorporated; that several truckloads of letters condemning the corporation had been received at the White House and were now being answered by a special corps of clerks; that several Senators had talked over the matter with him, and that the country could expect him to take some action within the next fortnight.
@@ -3747,11 +3743,11 @@ The Grand Exalted Giraw was jubilant. Everything, he told Bunny, had gone as he 
 
 至尊大吉罗（Grand Exalted Giraw）乐开了花。他对邦尼说，一切都按照他的计划运转。眼下，他正准备施展下一手把戏。
 
-“什么把戏？”他的助手从早报的连环漫画版上抬起头问。
+「什么把戏？」他的助手从早报的连环漫画版上抬起头问。
 
-“听说过美国盎格鲁-撒克逊协会（Anglo-Saxon Association of America）吗？”马修问道。
+「听说过美国盎格鲁-撒克逊协会（Anglo-Saxon Association of America）吗？」马修问道。
 
-“没听说过，他们靠什么捞钱？”
+「没听说过，他们靠什么捞钱？」
 
 ===Original===
 “It isn’t a graft, you crook. The Anglo-Saxon Association of America is an organization located in Virginia. The headquarters are in Richmond. It’s a group of rich highbrows who can trace their ancestry back almost two hundred years. You see they believe in white supremacy the same as our outfit but they claim that the Anglo-Saxons are the cream of the white race and should maintain the leadership in American social, economic and political life.”
@@ -3763,13 +3759,13 @@ The Grand Exalted Giraw was jubilant. Everything, he told Bunny, had gone as he 
 “That about makes it unanimous,” commented Bunny, biting off the end of a cigar.
 
 ===Chinese===
-“这可不是捞钱的买卖，你这个骗子。美国盎格鲁-撒克逊协会是弗吉尼亚州的一个组织，总部设在里士满。这是一帮有钱的文化贵族，家世能上溯到差不多两百年前。你瞧，他们跟咱们这摊子一样信奉白人至上，可他们声称，盎格鲁-撒克逊人是白人当中的精华，理应在美国的社会、经济和政治生活中执掌领导权。”
+「这可不是捞钱的买卖，你这个骗子。美国盎格鲁-撒克逊协会是弗吉尼亚州的一个组织，总部设在里士满。这是一帮有钱的文化贵族，家世能上溯到差不多两百年前。你瞧，他们跟咱们这摊子一样信奉白人至上，可他们声称，盎格鲁-撒克逊人是白人当中的精华，理应在美国的社会、经济和政治生活中执掌领导权。」
 
-“你这话听着活像个大学教授。”邦尼讥笑道。
+「你这话听着活像个大学教授。」邦尼讥笑道。
 
-“少糟践我，你这个草包。给我听着：这帮家伙自恃清高，不肯同北欧骑士团合流。他们说我们这伙人全是低能儿。”
+「少糟践我，你这个草包。给我听着：这帮家伙自恃清高，不肯同北欧骑士团合流。他们说我们这伙人全是低能儿。」
 
-“那这么说来倒差不多是众口一词啦。”邦尼评论道，一边咬掉一支雪茄的屁股。
+「那这么说来倒差不多是众口一词啦。」邦尼评论道，一边咬掉一支雪茄的屁股。
 
 ===Original===
 “Well, what I’m trying to do now is to bring these two organizations together. We’ve got numbers but not enough money to win an election; they have the jack. If I can get them to see the light we’ll win the next Presidential election hands down.”
@@ -3779,11 +3775,11 @@ The Grand Exalted Giraw was jubilant. Everything, he told Bunny, had gone as he 
 “Over my dead body!” Matthew replied, reaching for his flask. “But seriously, Old Top, if I can succeed in putting this deal over we’ll have the White House in a bag. No fooling!”
 
 ===Chinese===
-“呃，我如今想干的，就是把这两家组织捏合到一块儿。我们有的是人数，可要赢一场选举，钱还不够；他们有的是票子。我要是能让他们开窍，下届总统选举咱们手到擒来。”
+「呃，我如今想干的，就是把这两家组织捏合到一块儿。我们有的是人数，可要赢一场选举，钱还不够；他们有的是票子。我要是能让他们开窍，下届总统选举咱们手到擒来。」
 
-“那我混个什么官？财政部长？”邦尼哈哈大笑。
+「那我混个什么官？财政部长？」邦尼哈哈大笑。
 
-“除非我死了！”马修答道，一边伸手去摸他的随身酒壶。“不过说正经的，老伙计，这桩买卖我要是做成了，白宫就是咱们的囊中之物。不骗你！”
+「除非我死了！」马修答道，一边伸手去摸他的随身酒壶。「不过说正经的，老伙计，这桩买卖我要是做成了，白宫就是咱们的囊中之物。不骗你！」
 
 ===Original===
 “When do we get busy?”
@@ -3795,13 +3791,13 @@ The Grand Exalted Giraw was jubilant. Everything, he told Bunny, had gone as he 
 “Will you never stop kidding?”
 
 ===Chinese===
-“咱们啥时候动手？”
+「咱们啥时候动手？」
 
-“下个星期，美国盎格鲁-撒克逊协会要在里士满开年会。你和我北上走一遭，给他们来一番说辞。兴许把吉文斯也捎上，好壮壮门面。”
+「下个星期，美国盎格鲁-撒克逊协会要在里士满开年会。你和我北上走一遭，给他们来一番说辞。兴许把吉文斯也捎上，好壮壮门面。」
 
-“你该不会是指智力上的分量吧？”
+「你该不会是指智力上的分量吧？」
 
-“你就不能不逗贫嘴吗？”
+「你就不能不逗贫嘴吗？」
 
 ===Original===
 Mr. Arthur Snobbcraft, President of the Anglo-Saxon Association, an F.F.V. and a man suspiciously swarthy for an Anglo-Saxon, had devoted his entire life to fighting for two things: white racial integrity and Anglo-Saxon supremacy. It had been very largely a losing fight. The farther he got from his goal, the more desperate he became. He had been the genius that thought up the numerous racial integrity laws adopted in Virginia and many of the other Southern states. He was strong for sterilization of the unfit: meaning Negroes, aliens, Jews and other riff raff, and he had an abiding hatred of democracy.
@@ -3811,7 +3807,7 @@ Snobbcraft’s pet scheme now was to get a genealogical law passed disfranchisin
 His joy then knew no bounds when he received Matthew’s communication. While he had no love for the Knights of Nordica which, he held, contained just the sort of people he wanted to legislate into impotency, social, economic and physical, he believed he could use them to gain his point. He wired Matthew at once, saying the Association would be delighted to have him address them, as well as the Imperial Grand Wizard.
 
 ===Chinese===
-美国盎格鲁-撒克逊协会会长亚瑟·斯诺布克拉夫特（Arthur Snobbcraft）先生，是弗吉尼亚第一家族（F.F.V.）的一员，一个就盎格鲁-撒克逊人而言肤色黑得可疑的男人。他毕生只为两件事而奋斗：白人种族血统的纯正，以及盎格鲁-撒克逊人的霸主地位。这在很大程度上是一场节节败仗。离目标越远，他就变得越发歇斯底里。弗吉尼亚和南方许多别的州先后通过的那一大堆种族血统纯正法，正是这位天才想出来的。他极力鼓吹对“不适者”施行绝育——所谓不适者，即黑人、外侨、犹太人和其他社会渣滓；他对民主政体怀着经久不消的仇恨。
+美国盎格鲁-撒克逊协会会长亚瑟·斯诺布克拉夫特（Arthur Snobbcraft）先生，是弗吉尼亚第一家族（F.F.V.）的一员，一个就盎格鲁-撒克逊人而言肤色黑得可疑的男人。他毕生只为两件事而奋斗：白人种族血统的纯正，以及盎格鲁-撒克逊人的霸主地位。这在很大程度上是一场节节败仗。离目标越远，他就变得越发歇斯底里。弗吉尼亚和南方许多别的州先后通过的那一大堆种族血统纯正法，正是这位天才想出来的。他极力鼓吹对「不适者」施行绝育——所谓不适者，即黑人、外侨、犹太人和其他社会渣滓；他对民主政体怀着经久不消的仇恨。
 
 斯诺布克拉夫特眼下得意的方案，是推动通过一部家谱法，剥夺所有黑人血统者或血统不明者的公民权。他振振有词：这样的材料是造不出好公民的。他的组织有的是钱，缺的是人气——人数。
 
@@ -3839,9 +3835,9 @@ Givens and Matthew returned to Atlanta in high spirits.
 Back in Richmond Mr. Snobbcraft and his friends were in conference with the statistician of a great New York insurance company. This man, Dr. Samuel Buggerie, was highly respected among members of his profession and well known by the reading public. He was the author of several books and wrote frequently for the heavier periodicals. His well-known work, *The Fluctuation of the Sizes of Left Feet Among the Assyrians During the Ninth Century Before Christ* had been favorably commented upon by several reviewers, one of whom had actually read it. An even more learned work of his was entitled *Putting Wasted Energy to Work*, in which he called attention, by elaborate charts and graphs, to the possibilities of harnessing the power generated by the leaves of trees rubbing together on windy days. In several brilliant monographs he had proved that rich people have smaller families than the poor; that imprisonment does not stop crime; that laborers usually migrate in the wake of high wages. His most recent article in a very intellectual magazine read largely by those who loafed for a living, he had proved statistically that unemployment and poverty are principally a state of mind. This contribution was enthusiastically hailed by scholars and especially by business men as an outstanding contribution to contemporary thought.
 
 ===Chinese===
-“我跟你说，费舍尔老弟，”吉文斯哑着嗓子说，“我们的星运正在扶摇直上。有上帝相助，我看不出我们有什么道理会败。我们必定战胜敌人。胜利已经在望了。”
+「我跟你说，费舍尔老弟，」吉文斯哑着嗓子说，「我们的星运正在扶摇直上。有上帝相助，我看不出我们有什么道理会败。我们必定战胜敌人。胜利已经在望了。」
 
-“瞧上去确是如此。”大吉罗表示赞同。“他们的钱加上咱们的钱，凑出的竞选经费准能压过共和党。”
+「瞧上去确是如此。」大吉罗表示赞同。「他们的钱加上咱们的钱，凑出的竞选经费准能压过共和党。」
 
 在里士满那头，斯诺布克拉夫特先生和他的朋友们正同纽约一家大保险公司的统计师开会密商。此人便是塞缪尔·布热里（Samuel Buggerie）博士，在同行的圈子里备受尊崇，读书界也早闻其名。他著有数部大作，还时常给那些分量厚重的期刊撰稿。他的成名作《公元前九世纪亚述人左脚尺寸的波动》（The Fluctuation of the Sizes of Left Feet Among the Assyrians During the Ninth Century Before Christ）曾得到好几位书评家的嘉评，其中一位还真把书读过了。他还有一部更加高深的著作，题为《把浪费的能量用起来》（Putting Wasted Energy to Work），书中以精巧的图表提请世人注意：刮风天里树叶相互摩擦产生的能量，是可以开发利用的。在几篇才华横溢的专题论文里，他证明了：富人的家庭比穷人的小；监禁挡不住犯罪；劳工通常跟着高工资跑。他最近又在一份主要由靠游手好闲谋生的人士阅读的高深杂志上撰文，用统计数据证明了失业和贫困主要是一种心态。这篇高论受到学者们——尤其是生意人们——的热烈欢呼，被誉为对当代思想的杰出贡献。
 
@@ -3872,13 +3868,13 @@ Hank Johnson, Chuck Foster, Dr. Crookman and Gorman Gay, National Chairman of th
 
 “Yuh sho right, Gay,” Hank remarked. “Dem crackahs mighta put us outa business efen it hadn’ bin fo’ th’ admin’strations suppo’t.”
 ===Chinese===
-汉克·约翰逊、查克·福斯特、克鲁克曼大夫，再加上共和党全国委员会主席戈曼·盖伊（Gorman Gay），正坐在大夫下榻旅馆的套房里，低声交谈。
+汉克·约翰逊、查克·福斯特、克鲁克曼大夫，再加上共和党全国委员会主席戈尔曼·盖伊（Gorman Gay），正坐在大夫下榻旅馆的套房里，低声交谈。
 
 「今年秋天这场选战，筹备起来着实头疼，」盖伊说，「可惜呀，我们那些朋友掏起钱来，不像往常那么慷慨了。」
 
 「总不能抱怨我们吧，啊？」福斯特问。
 
-「不不，」这位政客连忙否认。「过去两年，二位是顶慷慨的。不过话说回来，我们也替你们办过不少事嘛。」
+「不不，」这位政客连忙否认。「过去两年，你们几位是顶慷慨的。不过话说回来，我们也替你们办过不少事嘛。」
 
 「说得一点不差，盖伊，」汉克搭腔。「要不是政府撑腰，那些南方白佬早叫咱们关张大吉了。」
 
@@ -3920,7 +3916,7 @@ Hank Johnson, Chuck Foster, Dr. Crookman and Gorman Gay, National Chairman of th
 
 「产院当然还得接着开，」克鲁克曼答道。「一关门，全国的太太们可就掉进天大的麻烦里了。」
 
-「听我说，」盖伊凑近二人，压低了嗓门。「眼下一仗，会是这个国有史以来打得最凶的一仗。我担心会出暴乱、动枪、死人。那些产院一关门，全国的妇女同胞精神上就要受天大的罪。我们要避免这个，你们也想避免这个。可这些医院时时刻刻都处在危险之中。让政府的武力特别保护着它们，这对二位总该值几个钱吧。」
+「听我说，」盖伊凑近他们，压低了嗓门。「眼下一仗，会是这个国家有史以来打得最凶的一仗。我担心会出暴乱、动枪、死人。那些产院一关门，全国的妇女同胞精神上就要受天大的罪。我们要避免这个，你们也想避免这个。可这些医院时时刻刻都处在危险之中。让政府的武力特别保护着它们，这对诸位总该值几个钱吧。」
 
 「这个你们反正也会做的，是不是，盖伊？」克鲁克曼问。
 
@@ -3935,7 +3931,7 @@ Hank Johnson, Chuck Foster, Dr. Crookman and Gorman Gay, National Chairman of th
 
 “You got it right, Hank,” answered the National Chairman. “It’ll cost that much and maybe more.”
 ===Chinese===
-「这个嘛，做这件事要搭上我们几百万张选票，全国执行委员会的委员们似乎觉得，二位该向竞选基金献上一笔非常慷慨的捐款，好贴补我们要丢的那些票。」
+「这个嘛，做这件事要搭上我们几百万张选票，全国执行委员会的委员们似乎觉得，诸位该向竞选基金献上一笔非常慷慨的捐款，好贴补我们要丢的那些票。」
 
 「多大一笔才算慷慨呢？」克鲁克曼问。
 
@@ -4010,7 +4006,7 @@ Shortly after the keynote speech had been delivered by Senator Kretin, the Anglo
 
 1936 年 7 月 1 日，民主党代表大会在密西西比州杰克逊市开幕。政界那些自作聪明的先生们夸口说，有史以来头一遭，全套程序早已板板六十四地定好，必定顺顺当当、麻麻利利地走完。可惜事与愿违。毒得出奇的日头，加上成山成海兜售的酒水，再搭上在场各路人马利益相左，没多久就吵成了一锅粥。
 
-克雷廷参议员（Kretin）致完基调演说没多久，盎格鲁-撒克逊那帮人就放出了话风：总统候选人，他们要推一位像阿瑟·斯诺布克拉夫特（Snobbcraft）那样声名赫赫的南方人。北欧骑士团则一门心思要提名他们的帝国大巫师吉文斯。党内北方派在党内的决策圈里如今只剩一小撮，还在力挺马萨诸塞州前州长格罗根（Grogan）——此人身为天主教选民联盟的首领，门徒甚众。
+克雷廷参议员（Kretin）致完基调演说没多久，盎格鲁-撒克逊那帮人就放出了话风：总统候选人，他们要推一位像亚瑟·斯诺布克拉夫特（Snobbcraft）那样声名赫赫的南方人。北欧骑士团则一门心思要提名他们的帝国大巫师吉文斯。党内北方派在党内的决策圈里如今只剩一小撮，还在力挺马萨诸塞州前州长格罗根（Grogan）——此人身为天主教选民联盟的首领，门徒甚众。
 
 ===Original===
 Through twenty ballots the voting proceeded, and it remained deadlocked. No faction would yield. Leaders saw that there had to be a compromise. They retired to a suite on the top floor of the Judge Lynch Hotel. There, in their shirt sleeves, with collars open, mint juleps on the table and electric fans stirring up the hot air, they got down to business. Twelve hours later they were still there.
@@ -4023,7 +4019,7 @@ When the clock struck three, Matthew rose and suggested that since the Knights o
 ===Chinese===
 投票一连投了二十轮，还是僵着，哪一派也不肯相让。各派领袖看出非妥协不可，便退到林奇法官旅馆（Judge Lynch Hotel）顶楼的一间套房里。在那里，一个个只穿衬衫、敞着领口，桌上摆着薄荷朱利酒，电扇搅着热风，他们办起正事来。十二个钟头之后，他们还在那儿。
 
-马修蔫了、累了，却毫不松口，为他的主子力撑到底。盎格鲁-撒克逊协会的西米恩·邓普（Simeon Dump）赌咒发誓，绝不撤回阿瑟·斯诺布克拉夫特的名字。党内一位有头有脸的人物约翰·惠弗尔牧师（Whiffle）一杯接一杯地灌酒，不住地拿湿手绢揩他那颗油光锃亮的秃脑袋，咬牙力挺一位贝尔奇主教（Bishop Belch）。纽约来的摩西·列耶夫斯基（Lejewski）则犟头犟脑，非要提名格罗根州长不可。
+马修蔫了、累了，却毫不松口，为他的主子力撑到底。盎格鲁-撒克逊协会的西米恩·邓普（Simeon Dump）赌咒发誓，绝不撤回亚瑟·斯诺布克拉夫特的名字。党内一位有头有脸的人物约翰·惠弗尔牧师（Whiffle）一杯接一杯地灌酒，不住地拿湿手绢揩他那颗油光锃亮的秃脑袋，咬牙力挺一位贝尔奇主教（Bishop Belch）。纽约来的摩西·列耶夫斯基（Lejewski）则犟头犟脑，非要提名格罗根州长不可。
 
 这边厢，代表们逃出那座烤炉般的会堂，有的躺在房里喘气灌酒，有的坐在旅馆大堂里议论僵局，有的开着汽车满街转悠，满有把握地四处寻觅那些据说急不可耐要引诱他们堕入罪孽的销金窟。
 
@@ -4063,7 +4059,7 @@ Orders went out to the delegates. They assembled in the convention hall. The she
 
 到五点钟，他们绝望了、喝高了、也腻歪透了。闷热的房间里一片狼藉：扔掉的硬领，香烟雪茄的烟屁股，火柴棍，堆成山的烟灰缸，还有空酒瓶。马修没怎么喝，只是一口咬定非吉文斯牧师不可。他给那帮烂醉如泥、点头打盹的家伙描画官家肥缺的美妙前景，说他们大有希望染指；跟着突然摊牌：不提名吉文斯，北欧骑士团就退出。这一吓唬果然把大伙惊醒了。他们骂骂咧咧，说这是明火执仗的敲竹杠，可马修铁了心。最后一招，他站起身来，装出要拂袖搅散核心会议的架势。众人好言相劝，到头来还是依了他。
 
-命令传到各代表团。他们重新集合在会堂里。各州羊群的牧羊人鞭子一甩，代表们便照章投票。那天傍晚，消息发往翘首以待的全世界：民主党提名亨利·吉文斯竞选总统，阿瑟·斯诺布克拉夫特竞选副总统。斯诺布克拉夫特先生心里一百个不情愿，可有总比没有强。
+命令传到各代表团。他们重新集合在会堂里。各州羊群的牧羊人鞭子一甩，代表们便照章投票。那天傍晚，消息发往翘首以待的全世界：民主党提名亨利·吉文斯竞选总统，亚瑟·斯诺布克拉夫特竞选副总统。斯诺布克拉夫特先生心里一百个不情愿，可有总比没有强。
 
 ---
 
@@ -4122,7 +4118,7 @@ It was decided that the statistician should get his data in simple form that any
 
 ---
 ===Chinese===
-与此同时，塞缪尔·比热里博士（Buggerie）带着手下调查员，翻查全美国的出生和婚姻档案，进展神速。九月中旬前后，董事会开了一次会，这位博学之士提交了一份阶段性报告。
+与此同时，塞缪尔·布热里博士（Buggerie）带着手下调查员，翻查全美国的出生和婚姻档案，进展神速。九月中旬前后，董事会开了一次会，这位博学之士提交了一份阶段性报告。
 
 「我现在已经拿得出证据了，」肥硕的统计学家得意洋洋，「弗吉尼亚州有一个县，足足四分之一的居民带着非白人血统，不是印第安人就是黑人；我们还能进一步证明，大西洋沿岸所有的印第安人都掺着黑人血。在全国天南地北的好几个县，我们发现相当大比例的居民血统存疑。有理由相信，数不清的人本不该划进白人里头，更不该同盎格鲁-撒克逊人通婚混血。」
 
@@ -4143,7 +4139,7 @@ Finally, emboldened and inflamed by fiery editorials, radio addresses, pamphlets
 
 The nation was shocked as never before. Republican sentiment began to dwindle. The Republican Executive Committee met and discussed ways and means of combating the trend. Gorman Gay was at his wits’ end. Nothing, he thought, could save them except a miracle.
 ===Chinese===
-这个国有史以来，还从没有哪一场竞选打得这样恶毒。一边，是那些狂热地确信自家血统纯属高加索纯种的人；另一边，是那些自知是「不纯」白人、或者有缘由起疑的人。前者多半投民主党，后者多半投共和党。还有一伙人投共和党，是因为他们觉得民主党一旦得胜，说不定又要打一场南北战争。这场竞选煽起的恶斗，连一家人内部也吵翻了天。而这些家庭裂痕的背后，往往潜伏着对一段黑色往事的知情，或者疑心。
+这个国家有史以来，还从没有哪一场竞选打得这样恶毒。一边，是那些狂热地确信自家血统纯属高加索纯种的人；另一边，是那些自知是「不纯」白人、或者有缘由起疑的人。前者多半投民主党，后者多半投共和党。还有一伙人投共和党，是因为他们觉得民主党一旦得胜，说不定又要打一场南北战争。这场竞选煽起的恶斗，连一家人内部也吵翻了天。而这些家庭裂痕的背后，往往潜伏着对一段黑色往事的知情，或者疑心。
 
 选战越打越毒，对克鲁克曼大夫及其营生的声讨也越来越凶。有人发起运动，要关掉他所有的医院。有的主张一劳永逸地查封；有的建议选举期间暂时关门。多数有头脑的人（这样的人并不很多）激烈反对这项提案。
 
@@ -4153,7 +4149,7 @@ The nation was shocked as never before. Republican sentiment began to dwindle. T
 
 到头来，在火辣辣的社论、广播演说、小册子、招贴画和讲坛演说的一路鼓动加煽惑之下，辛辛那提一伙暴徒打着保卫白人女性的旗号，袭击了一家克鲁克曼医院，把好几个女人赶到大街上，放火烧了房子。十二个婴儿活活烧死；另外几个叫母亲们抢出来的，一眼就被人认出是混血儿。报纸把姓名住址统统登了出来。许多女人要么自身、要么因为丈夫，在社会上颇有头脸。
 
-全国从来没这么震惊过。共和党的声势开始往下出溜。共和党执行委员会开会，商讨遏止这股潮流的方略。戈曼·盖伊一筹莫展。他想，除非出奇迹，什么也救不了他们了。
+全国从来没这么震惊过。共和党的声势开始往下出溜。共和党执行委员会开会，商讨遏止这股潮流的方略。戈尔曼·盖伊一筹莫展。他想，除非出奇迹，什么也救不了他们了。
 
 ===Original===
 Two flights below in a spacious office sat two of the Republican campaigners, Walter Williams and Joseph Bonds, busily engaged in leading the other workers (who knew better) to believe that they were earning the ten dollars a day they were receiving. The former had passed for a Negro for years on the strength of a part-Negro grandparent and then gone back to the white race when the National Social Equality League was forced to cease operations at the insistence of both the sheriff and the landlord. Joseph Bonds, former head of the Negro Data League who had once been a Negro but thanks to Dr. Crookman was now Caucasian and proud of it, had but recently returned to the North from Atlanta, accompanied by Santop Licorice. Both Mr. Williams and Mr. Bonds had been unable to stomach the Democratic crowd and so had fallen in with the Republicans, who were as different from them as one billiard ball from another. The two gentlemen were in low tones discussing the dilemma of the Republicans, while rustling papers to appear busy.
@@ -4164,13 +4160,13 @@ Two flights below in a spacious office sat two of the Republican campaigners, Wa
 
 Williams leaned closer to him, lowered his flame-thatched head and then looking to the right and left whispered, “Listen here, do you know where Beard is?”
 ===Chinese===
-隔下两层楼，一间宽敞的办公室里，坐着共和党的两名竞选干将，沃尔特·威廉斯（Williams）和约瑟夫·邦兹（Bonds）。两位正忙着装模作样，领着别的职员（人家心里明白得很）相信自己真值那十块钱一天的工钱。前者凭着一个带黑人血统的祖辈，冒充黑人混了好些年，直到全国社会平等联盟（National Social Equality League）被警长和房东两头逼着关了张，他才回归白人一族。约瑟夫·邦兹从前是黑人资料同盟（Negro Data League）的头头，原本是黑人，托克鲁克曼大夫的福，如今已是高加索人，并且引以为荣；前不久刚带着桑托普·利科里斯从亚特兰大回到北方。威廉斯先生和邦兹先生都咽不下民主党那路人马，便一头扎进了共和党——这党跟他们之间的差别，就好比一颗台球跟另一颗台球的差别。两位先生正低声议论共和党的困境，手底下则把纸张翻得哗哗响，装出一副忙碌的样子。
+隔下两层楼，一间宽敞的办公室里，坐着共和党的两名竞选干将，沃尔特·威廉姆斯（Williams）和约瑟夫·邦兹（Bonds）。两位正忙着装模作样，领着别的职员（人家心里明白得很）相信自己真值那十块钱一天的工钱。前者凭着一个带黑人血统的祖辈，冒充黑人混了好些年，直到全国社会平等同盟（National Social Equality League）被警长和房东两头逼着关了张，他才回归白人一族。约瑟夫·邦兹从前是黑人数据同盟（Negro Data League）的头头，原本是黑人，托克鲁克曼大夫的福，如今已是高加索人，并且引以为荣；前不久刚带着桑托普·利科里斯从亚特兰大回到北方。威廉姆斯先生和邦兹先生都咽不下民主党那路人马，便一头扎进了共和党——这党跟他们之间的差别，就好比一颗台球跟另一颗台球的差别。两位先生正低声议论共和党的困境，手底下则把纸张翻得哗哗响，装出一副忙碌的样子。
 
-「乔，咱们要是能想出个招儿，叫这些民主党人栽个跟头，后半辈子就不用干活啦，」威廉斯说，从嘴角的另一边喷出一口香烟的烟雾。
+「乔，咱们要是能想出个招儿，叫这些民主党人栽个跟头，后半辈子就不用干活啦，」威廉姆斯说，从嘴角的另一边喷出一口香烟的烟雾。
 
 「说得对，沃尔特，可天底下哪有那样的好事。你知道，老盖伊都快疯了。今儿早上进来，门摔得砰砰响，见谁冲谁嚷嚷。」邦兹说。
 
-威廉斯凑得更近，压下他那头火焰似的乱发脑袋，左右张望了一番，低声说：「听着，你知道比尔德这会儿在哪儿吗？」
+威廉姆斯凑得更近，压下他那头火焰似的乱发脑袋，左右张望了一番，低声说：「听着，你知道比尔德这会儿在哪儿吗？」
 
 ===Original===
 “No,” answered Bonds, starting and looking around to see if anyone was listening. “Where is he?”
@@ -4185,7 +4181,7 @@ Williams leaned closer to him, lowered his flame-thatched head and then looking 
 ===Chinese===
 「不知道，」邦兹应声一惊，四下看看有没有人偷听。「他在哪儿？」
 
-「嗐，前两天他给我来了封信。他在里士满，给盎格鲁-撒克逊协会做事，在那个比热里博士手底下搞研究。」
+「嗐，前两天他给我来了封信。他在里士满，给盎格鲁-撒克逊协会做事，在那个布热里博士手底下搞研究。」
 
 「他们知道他是谁吗？」
 
@@ -4208,11 +4204,11 @@ He rose and made for the elevator. Five minutes later he was standing before his
 
 「你怎么赶紧联系上他？写信去？」
 
-「那可万万不能，」威廉斯咕哝道。「这笔差旅费我去找盖伊报。这会儿他什么都信。」
+「那可万万不能，」威廉姆斯咕哝道。「这笔差旅费我去找盖伊报。这会儿他什么都信。」
 
 他起身朝电梯走去。五分钟后，他已经站在他的顶头上司——全国主席的面前了：一位愁眉苦脸、头发灰白的小个子，长着市议员式的将军肚和一张囚犯嘴。
 
-「什么事，威廉斯？」主席劈头便问。
+「什么事，威廉姆斯？」主席劈头便问。
 
 ===Original===
 “I’d like to get expenses to Richmond,” said Williams. “I have a friend down there in Snobbcraft’s office and he might have some dope we can use to our advantage.”
@@ -4225,7 +4221,7 @@ He rose and made for the elevator. Five minutes later he was standing before his
 
 “Neither. He’s a highly trained and competent social student. You couldn’t expect him to be either,” Williams observed. “But I happen to know that he hasn’t got any money to speak of, so for a consideration I’m sure he’ll spill everything he knows, if anything.”
 ===Chinese===
-「我想领一笔去里士满的差费，」威廉斯说。「我有个朋友在那边斯诺布克拉夫特的班子里，他手里兴许有些内幕，能派上咱们的用场。」
+「我想领一笔去里士满的差费，」威廉姆斯说。「我有个朋友在那边斯诺布克拉夫特的班子里，他手里兴许有些内幕，能派上咱们的用场。」
 
 「丑闻？」盖伊先生眼睛一亮。
 
@@ -4233,7 +4229,7 @@ He rose and made for the elevator. Five minutes later he was standing before his
 
 「他是共和党还是民主党？」
 
-「都不是。他是受过严格训练、很有一套的社会研究者，哪一党也指望不上，」威廉斯说。「不过我恰好知道，他穷得叮当响，只要报酬给足，他真知道点什么的话，保管一字不落全倒出来。」
+「都不是。他是受过严格训练、很有一套的社会研究者，哪一党也指望不上，」威廉姆斯说。「不过我恰好知道，他穷得叮当响，只要报酬给足，他真知道点什么的话，保管一字不落全倒出来。」
 
 ===Original===
 “Well, its a gamble,” said Gay, doubtfully, “but any port in a storm.”
@@ -4248,11 +4244,11 @@ Williams left Washington immediately for Richmond. That night he sat in a crampe
 ===Chinese===
 「唔，这是场赌注，」盖伊将信将疑，「不过风暴之中，不择港口嘛。」
 
-威廉斯当即离开华盛顿去了里士满。当天夜里，他坐在这位昔日暗肤色种族卫士那间逼仄的小屋里。
+威廉姆斯当即离开华盛顿去了里士满。当天夜里，他坐在这位昔日暗肤色种族卫士那间逼仄的小屋里。
 
-「比尔德，你在那底下干的什么差事？」威廉斯问，指的是盎格鲁-撒克逊协会的总部。
+「比尔德，你在那底下干的什么差事？」威廉姆斯问，指的是盎格鲁-撒克逊协会的总部。
 
-「哦，我在整理，或者说帮忙整理，比热里那批数据。」
+「哦，我在整理，或者说帮忙整理，布热里那批数据。」
 
 「什么数据？你信里明明说搞研究，如今又说是整理数据。他们收集完了？」
 
@@ -4269,13 +4265,13 @@ Williams left Washington immediately for Richmond. That night he sat in a crampe
 ===Chinese===
 「早完事了，前一阵就收齐了。眼下正把材料调理得容易消化。」
 
-「『容易消化』是什么意思？」威廉斯追问。「你们这帮人到底想查个什么，干吗非得整理得这么好消化？你们平素写东西，不是存心叫老百姓看不懂吗？」
+「『容易消化』是什么意思？」威廉姆斯追问。「你们这帮人到底想查个什么，干吗非得整理得这么好消化？你们平素写东西，不是存心叫老百姓看不懂吗？」
 
-「这回不一样，」比尔德说，嗓门压得几乎成了耳语。「我们立过保密的誓。我们在查全国的家族谱系，老实跟你讲，到眼下为止，挖出来的事实已经够惊人了。等最后散伙——多半在选举以后——我打算拿其中一些情报去卖钱。斯诺布克拉夫特，连比热里在内，都没掂出我们攒下的这些东西有多大的爆性。」他贪婪地眯起那双狐狸眼。
+「这回不一样，」比尔德说，嗓门压得几乎成了耳语。「我们立过保密的誓。我们在查全国的家族谱系，老实跟你讲，到眼下为止，挖出来的事实已经够惊人了。等最后散伙——多半在选举以后——我打算拿其中一些情报去卖钱。斯诺布克拉夫特，连布热里在内，都没掂出我们攒下的这些东西有多大的爆性。」他贪婪地眯起那双狐狸眼。
 
-「他们打算放出其中一些，所以才要弄成你说的那种好消化的样式，是不是这个缘故？」威廉斯紧逼一句。
+「他们打算放出其中一些，所以才要弄成你说的那种好消化的样式，是不是这个缘故？」威廉姆斯紧逼一句。
 
-「一点儿不差，」比尔德拍着他如今刮得干干净净的脸腮。「就在一两天前，我还亲耳听见比热里跟斯诺布克拉夫特为这个吃吃地笑呢。」
+「一点儿不差，」比尔德抚摸着他如今刮得干干净净的脸腮。「就在一两天前，我还亲耳听见布热里跟斯诺布克拉夫特为这个吃吃地笑呢。」
 
 ===Original===
 “Well, there must be a whole lot of it,” insinuated Williams, “if they’ve had all of you fellows working for six months. Where all did you work?”
@@ -4286,11 +4282,11 @@ Williams left Washington immediately for Richmond. That night he sat in a crampe
 
 “Sure. It would take an army to get in that vault.”
 ===Chinese===
-「嗐，那量一定小不了，」威廉斯旁敲侧击，「不然犯得上让你们这帮人足足干上半年。你们都上过哪些地方？」
+「嗐，那量一定小不了，」威廉姆斯旁敲侧击，「不然犯得上让你们这帮人足足干上半年。你们都上过哪些地方？」
 
 「哦，哪儿都去，南方北方都有。我们现在有一整个地下室金库的索引卡片。」
 
-「我想他们看得死死的吧，啊？」威廉斯问。
+「我想他们看得死死的吧，啊？」威廉姆斯问。
 
 「那还用说。想进那间金库，得拉一支队伍来。」
 
@@ -4303,7 +4299,7 @@ Soon afterward Williams left Dr. Beard, took a stroll around the Anglo-Saxon Ass
 ===Chinese===
 「我琢磨，东西没甩出来之前，他们可不想出什么岔子，」这位共和党总部来客说道。
 
-没过多久，威廉斯辞别比尔德博士，绕着盎格鲁-撒克逊协会那座气派堂皇的总部大楼转了一圈，看清楼里楼外守着六七个横眉立目的警卫，随后赶上了回首都的末班车。第二天上午，他同戈曼·盖伊长谈了一气。
+没过多久，威廉姆斯辞别比尔德博士，绕着盎格鲁-撒克逊协会那座气派堂皇的总部大楼转了一圈，看清楼里楼外守着六七个横眉立目的警卫，随后赶上了回首都的末班车。第二天上午，他同戈尔曼·盖伊长谈了一气。
 
 「成了，乔，」后来他路过邦兹的写字桌时，悄悄说了一句。
 
@@ -4323,17 +4319,17 @@ Soon afterward Williams left Dr. Beard, took a stroll around the Anglo-Saxon Ass
 “Not a chance in the world. Then, to make matters worse, she miscalculates. At first she thought she would be confined in December; now she tells me she’s only got about three weeks to go.”
 
 ===Chinese===
-“马特，你这是怎么啦？”距大选还有约摸一个月的一天早晨，邦尼问道。“事情不都顺顺当当的吗？瞧你这副丧气样儿，倒像咱们已经输了选举，没能让那位才华盖世的知识分子亨利·吉文斯（Henry Givens）当上美利坚合众国总统似的。”
+「马特，你这是怎么啦？」距大选还有约摸一个月的一天早晨，邦尼问道。「事情不都顺顺当当的吗？瞧你这副丧气样儿，倒像咱们已经输了选举，没能让那位才华盖世的知识分子亨利·吉文斯（Henry Givens）当上美利坚合众国总统似的。」
 
-“唉，就我而言，输就输了，没什么两样，”马修（Matthew）说，“要是我想不出法子脱身，这摊烂事可就把我黏住了。”
+「唉，就我而言，输就输了，没什么两样，」马修（Matthew）说，「要是我想不出法子脱身，这摊烂事可就把我黏住了。」
 
-“什么烂事？”
+「什么烂事？」
 
-“唉，海伦（Helen）去年冬天又怀上了。我把她送去棕榈滩（Palm Beach）那些度假胜地，心想旅途劳顿加上多活动，兴许能让她像上回那样把胎颠掉。”
+「唉，海伦（Helen）去年冬天又怀上了。我把她送去棕榈滩（Palm Beach）那些度假胜地，心想旅途劳顿加上多活动，兴许能让她像上回那样把胎颠掉。」
 
-“颠掉了吗？”
+「颠掉了吗？」
 
-“门儿都没有。更糟的是，她还算错了日子。起先她估摸着十二月才临盆；如今却告诉我，只剩三个来星期了。”
+「门儿都没有。更糟的是，她还算错了日子。起先她估摸着十二月才临盆；如今却告诉我，只剩三个来星期了。」
 
 ===Original===
 “Say not so!”
@@ -4349,17 +4345,17 @@ Soon afterward Williams left Dr. Beard, took a stroll around the Anglo-Saxon Ass
 “She couldn’t afford not to with her old man the President of the United States.”
 
 ===Chinese===
-“我的爷，不会吧！”
+「我的爷，不会吧！」
 
-“句句属实。”
+「句句属实。」
 
-“嚯，快捂住我的嘴！那你打算咋办？总不能把她送进克鲁克曼（Crookman）开的那号医院吧，这当口太危险了。”
+「嚯，快捂住我的嘴！那你打算咋办？总不能把她送进克鲁克曼（Crookman）开的那号医院吧，这当口太危险了。」
 
-“难就难在这儿。你想，我原算着她要到选举过后一个月才会生，那时一切都消停了，我到时再送她走。”
+「难就难在这儿。你想，我原算着她要到选举过后一个月才会生，那时一切都消停了，我到时再送她走。」
 
-“那她会肯去吗？”
+「那她会肯去吗？」
 
-“她老爹是美利坚合众国总统，她不去还行？”
+「她老爹是美利坚合众国总统，她不去还行？」
 
 ===Original===
 “Well, whaddya gonna do, Big Boy? Think fast! Think fast! Them three weeks will get away from here in no time.”
@@ -4375,17 +4371,17 @@ Soon afterward Williams left Dr. Beard, took a stroll around the Anglo-Saxon Ass
 “Oh, Bunny, I’d hate to leave Helen. She’s really the only woman I ever loved, you know. Course she’s got her prejudices and queer notions like everybody else but she’s really a little queen. She’s been an inspiration to me, too, Bunny. Every time I talk about pulling out of this game when things don’t go just right, she makes me stick it out. I guess I’d have been gone after I cleaned up that first million if it hadn’t been for her.”
 
 ===Chinese===
-“那可怎么办呐，大个子？快想！快想！这三个星期一眨眼就溜过去了。”
+「那可怎么办呐，大个子？快想！快想！这三个星期一眨眼就溜过去了。」
 
-“我能不知道？”
+「我能不知道？」
 
-“要不打掉？”邦尼满怀指望地提议。
+「要不打掉？」邦尼满怀指望地提议。
 
-“没门。一来她身子太弱，二来她脑子里犯了傻，认定那是桩罪过。”
+「没门。一来她身子太弱，二来她脑子里犯了傻，认定那是桩罪过。」
 
-“那照我看，”邦尼说，“你顶好就是先备着，等那孩子一落地就开溜。”
+「那照我看，」邦尼说，「你顶好就是先备着，等那孩子一落地就开溜。」
 
-“唉，邦尼，我真舍不得撇下海伦。你要知道，她实在是我这辈子唯一爱过的女人。当然，她也跟旁人一样有成见、有怪癖，可她实在是个小皇后。她也一直是我的一帖强心剂，邦尼。每回事情不顺、我念叨着要抽身退出这行当，她总逼着我撑下去。要不是她，我捞够头一个一百万的时候就早走了。”
+「唉，邦尼，我真舍不得撇下海伦。你要知道，她实在是我这辈子唯一爱过的女人。当然，她也跟旁人一样有成见、有怪癖，可她实在是个小皇后。她也一直是我的一帖强心剂，邦尼。每回事情不顺、我念叨着要抽身退出这行当，她总逼着我撑下去。要不是她，我捞够头一个一百万的时候就早走了。」
 
 ===Original===
 “You’d have been better off if you had,” Bunny commented.
@@ -4397,13 +4393,13 @@ Soon afterward Williams left Dr. Beard, took a stroll around the Anglo-Saxon Ass
 “Squaws are funny that way,” Bunny continued, philosophically. “Since I’ve been white I’ve found out they’re all the same, white or black. Kipling was right. They’ll fight to get you, fight to keep you and fight you when they catch you playin’ around. But th’ kinda woman that won’t fight for a man ain’t worth havin’.”
 
 ===Chinese===
-“那样你如今日子还好过些哩。”邦尼点评道。
+「那样你如今日子还好过些哩。」邦尼点评道。
 
-“哦，这可说不准。她一心巴望我当上国务卿或是驻英大使什么的；瞧眼下这势头，还真像要成。前提是，我能脱了这身困境。”
+「哦，这可说不准。她一心巴望我当上国务卿或是驻英大使什么的；瞧眼下这势头，还真像要成。前提是，我能脱了这身困境。」
 
-“马特，你要真能脱身，我算服了，准给你脱帽致敬。撇下她偷偷溜号是什么滋味，我也懂。当年我在哈莱姆（Harlem）就有过这么一位娘们儿。我在那家银行的差事，还是打她那儿弄来的。她迷我迷得发狂，老兄，直到逮着我脚踏两条船。随后她就朝我开了枪。
+「马特，你要真能脱身，我算服了，准给你脱帽致敬。撇下她偷偷溜号是什么滋味，我也懂。当年我在哈莱姆（Harlem）就有过这么一位娘们儿。我在那家银行的差事，还是打她那儿弄来的。她迷我迷得发狂，老兄，直到逮着我脚踏两条船。随后她就朝我开了枪。
 
-“娘们儿就是这路古怪脾气，”邦尼一派哲理地续道。“打从我变成白人才看透，天下的女人全一个样，白的黑的不分。吉卜林（Kipling）说得没错。为了到手你，她们肯拼；为了拴住你，她们肯拼；等你偷腥叫她们逮着，她们照样跟你拼。可那种不肯为男人拼一拼的女人，压根不值一要。”
+「娘们儿就是这路古怪脾气，」邦尼一派哲理地续道。「打从我变成白人才看透，天下的女人全一个样，白的黑的不分。吉卜林（Kipling）说得没错。为了到手你，她们肯拼；为了拴住你，她们肯拼；等你偷腥叫她们逮着，她们照样跟你拼。可那种不肯为男人拼一拼的女人，压根不值一要。」
 
 ===Original===
 “So you think I ought to pull out, eh Bunny?” asked the worried Matthew, returning to the subject.
@@ -4417,13 +4413,13 @@ Soon afterward Williams left Dr. Beard, took a stroll around the Anglo-Saxon Ass
 ---
 
 ===Chinese===
-“这么说，你是赞成我开溜喽，邦尼？”发愁的马修把话头拽了回来。
+「这么说，你是赞成我开溜喽，邦尼？」发愁的马修把话头拽了回来。
 
-“依我说呀，是这么个章程：”他那胖乎乎的朋友支招道，“眼瞅着海伦快临盆的时候，能凑多少现钱就凑多少，把飞机也备好。等孩子一落地，就去见她，把一切都和盘托出，提出带她一道走。她不肯，你就拍屁股走人；她肯，那就万事大吉喽。”邦尼意味深长地摊开他那双软乎乎的粉红手掌。
+「依我说呀，是这么个章程：」他那胖乎乎的朋友支招道，「眼瞅着海伦快临盆的时候，能凑多少现钱就凑多少，把飞机也备好。等孩子一落地，就去见她，把一切都和盘托出，提出带她一道走。她不肯，你就拍屁股走人；她肯，那就万事大吉喽。」邦尼意味深长地摊开他那双软乎乎的粉红手掌。
 
-“嗯，这听着倒不赖，邦尼。”
+「嗯，这听着倒不赖，邦尼。」
 
-“这是你的上上之策，大个子，”他的朋友兼秘书说。
+「这是你的上上之策，大个子，」他的朋友兼秘书说。
 
 ---
 
@@ -4439,7 +4435,7 @@ The air was electric with expectancy. People stood around in knots. Small boys s
 ===Chinese===
 距选举还有两天，局势毫无变化。民主党营里欢天喜地，共和党这边愁云惨雾。美国有史以来头一遭，金钱似乎决定不了一场选举的胜负。民主党的宣传家和造势好手把公众的恐惧与偏见撩拨得如此到家，连犹太人和天主教徒里的大多数都摇摆起来，许多人竟转而拥护那位几个月前还把他们骂得狗血淋头的候选人。不过在这一层上，他们也不过是照老章程办事罢了：想当年黑人还满眼可见的岁月里，他们向来就是站在白人至上那一边的。共和党人本想给吉文斯和斯诺布克拉夫特（Snobbcraft）挖点丑闻，却被本党的战略委员会劝住了——委员会生怕开这样一个危险的先例；何况他们自己队伍里，也不乏犯着通奸、酗酒、贪赃案子的政客。
 
-共和党的古西（Goosie）与甘普（Gump）、民主党的吉文斯与斯诺布克拉夫特，都结束了全国巡回，歇下劳碌的腿脚。大大小小的城市乡镇处处游行。二三流演说家从大西洋岸一路拍着讲台拍到太平洋岸，把雇主政党候选人们想象出来的种种美德吹得天花乱坠。克鲁克曼医生的模拟像叫人烧了一百回。好几家产科医院挨了砸。两百名对两位候选人一无所知的公民，为了争辩谁更够格当总统而大打出手，被逮进了局子。
+共和党的古西（Goosie）与冈普（Gump）、民主党的吉文斯与斯诺布克拉夫特，都结束了全国巡回，歇下劳碌的腿脚。大大小小的城市乡镇处处游行。二三流演说家从大西洋岸一路拍着讲台拍到太平洋岸，把雇主政党候选人们想象出来的种种美德吹得天花乱坠。克鲁克曼医生的模拟像叫人烧了一百回。好几家产科医院挨了砸。两百名对两位候选人一无所知的公民，为了争辩谁更够格当总统而大打出手，被逮进了局子。
 
 空气里电一般绷着期待。人们三五成群地扎堆。报童小厮把传单撒上一千万户人家的门阶。警察严阵以待，弹压骚乱——他们自己惹出来的那份除外。
 
@@ -4457,15 +4453,15 @@ Puzzled, Snobbcraft went up to find out what in the world could be the trouble. 
 “Everything! Everything!” shrilled the statistician.
 
 ===Chinese===
-阿瑟·斯诺布克拉夫特满面春风，深信自己不日就要荣任一个配得上弗吉尼亚第一家族（First Families of Virginia，简称 F.F.V.）成员身份的职位，正在他那宫殿般的宅邸里大办选前宴会。主人在宾客中间踱进踱出，笑吟吟地领受他们抢早的道贺。听人开口闭口喊自己“副总统先生”，实在受用。
+亚瑟·斯诺布克拉夫特满面春风，深信自己不日就要荣任一个配得上弗吉尼亚第一家族（First Families of Virginia，简称 F.F.V.）成员身份的职位，正在他那宫殿般的宅邸里大办选前宴会。主人在宾客中间踱进踱出，笑吟吟地领受他们抢早的道贺。听人开口闭口喊自己「副总统先生」，实在受用。
 
-那个高挑个儿的英国管家急急从围着盎格鲁-撒克逊协会会长的人群里挤出来，低声说：“布热里博士（Dr. Buggerie）在楼上书房。他说必须马上见您，说事情非常、非常要紧。”
+那个高挑个儿的英国管家急急从围着盎格鲁-撒克逊协会会长的人群里挤出来，低声说：「布热里博士（Dr. Buggerie）在楼上书房。他说必须马上见您，说事情非常、非常要紧。」
 
 斯诺布克拉夫特满腹狐疑地上了楼，要看看到底能出什么岔子。他进门时，那位大块头统计学家正来回踱步，不住擦汗，眼珠子快瞪出眼眶，一沓打字纸在手里抖个不停。
 
-“出什么事了，布热里？”斯诺布克拉夫特不安地问。
+「出什么事了，布热里？」斯诺布克拉夫特不安地问。
 
-“全完了！全完了！”统计学家尖声嚷道。
+「全完了！全完了！」统计学家尖声嚷道。
 
 ===Original===
 “Be specific, please.”
@@ -4479,15 +4475,15 @@ Puzzled, Snobbcraft went up to find out what in the world could be the trouble. 
 “Why? Get down to brass tacks, man, for God’s sake. You get my goat.”
 
 ===Chinese===
-“请你讲具体些。”
+「请你讲具体些。」
 
-“嗐，”他把那沓纸直摇到斯诺布克拉夫特鼻子底下，“这一堆东西一份也发不得！杀伤力太大！牵连太广！咱们非把它压下来不可，斯诺布克拉夫特。听见没有？决不能让任何人拿到手。”大胖子松软的双下巴激动得直哆嗦。
+「嗐，」他把那沓纸直摇到斯诺布克拉夫特鼻子底下，「这一堆东西一份也发不得！杀伤力太大！牵连太广！咱们非把它压下来不可，斯诺布克拉夫特。听见没有？决不能让任何人拿到手。」大胖子松软的双下巴激动得直哆嗦。
 
-“你这是什么意思？”那位弗吉尼亚贵胄呲着牙低吼。“你莫不是说，那么多钱、那么多心血全打了水漂？”
+「你这是什么意思？」那位弗吉尼亚贵胄呲着牙低吼。「你莫不是说，那么多钱、那么多心血全打了水漂？」
 
-“我就是这个意思，”布热里尖着嗓子说。“发表出去等于集体自杀。”
+「我就是这个意思，」布热里尖着嗓子说。「发表出去等于集体自杀。」
 
-“为什么？老天爷，有话直说，老兄，你急死我了。”
+「为什么？老天爷，有话直说，老兄，你急死我了。」
 
 ===Original===
 “Now listen here, Snobbcraft,” replied the statistician soberly, dropping heavily into a chair. “Sit down and listen to me. I started this investigation on the theory that the data gathered would prove that around twenty million people, mostly of the lower classes were of Negro ancestry, recent and remote, while about half that number would be of uncertain or unknown ancestry.”
@@ -4501,15 +4497,15 @@ Puzzled, Snobbcraft went up to find out what in the world could be the trouble. 
 “But those figures include all classes,” protested the larger man. “Your class as well as the lower classes.”
 
 ===Chinese===
-“那您听着，斯诺布克拉夫特，”统计学家正色答道，一屁股重重坐进椅子。“您坐下听我说。我这番调查，本是基于这么一个设想：搜集来的数据会证明，全国约有两千万人——多属下层阶级——具有或近或远的黑人血统，另有约摸一千万人血统不明或无从查考。”
+「那您听着，斯诺布克拉夫特，」统计学家正色答道，一屁股重重坐进椅子。「您坐下听我说。我这番调查，本是基于这么一个设想：搜集来的数据会证明，全国约有两千万人——多属下层阶级——具有或近或远的黑人血统，另有约摸一千万人血统不明或无从查考。」
 
-“那你查出了什么？”斯诺布克拉夫特不耐烦地追问。
+「那你查出了什么？」斯诺布克拉夫特不耐烦地追问。
 
-“我查出的是，”布热里接着说，“过半的人口，家世往上数到五代就无案可稽了！”
+「我查出的是，」布热里接着说，「过半的人口，家世往上数到五代就无案可稽了！」
 
-“好得很嘛！”斯诺布克拉夫特咯咯直乐。“我一向坚持：这个国家血统高贵的人没几个。”
+「好得很嘛！」斯诺布克拉夫特咯咯直乐。「我一向坚持：这个国家血统高贵的人没几个。」
 
-“可这个数字把各阶级全包了进去，”块头更大的那位抗议道。“您那个阶级也在内，跟下层阶级一样。”
+「可这个数字把各阶级全包了进去，」块头更大的那位抗议道。「您那个阶级也在内，跟下层阶级一样。」
 
 ===Original===
 “Don’t insult me, Buggerie!” shouted the head of the Anglo-Saxons, half rising from his seat on the sofa.
@@ -4525,17 +4521,17 @@ Snobbcraft’s face was working with suppressed rage. He started to rise but rec
 “There was so much of this mixing between whites and blacks of the various classes that very early the colonies took steps to put a halt to it. They managed to prevent intermarriage but they couldn’t stop intermixture. You know the old records don’t lie. They’re right there for everybody to see.　﻿…”
 
 ===Chinese===
-“布热里，你敢羞辱我！”盎格鲁-撒克逊人的头领吼道，从沙发上半个身子都支了起来。
+「布热里，你敢羞辱我！」盎格鲁-撒克逊人的头领吼道，从沙发上半个身子都支了起来。
 
-“冷静！冷静！”布热里激动地喊。“您还没听完呢。”
+「冷静！冷静！」布热里激动地喊。「您还没听完呢。」
 
-“老天在上，还能有什么比这更糟践本州贵族门面的？”斯诺布克拉夫特擦着他那副黢黑而倨傲的脸。
+「老天在上，还能有什么比这更糟践本州贵族门面的？」斯诺布克拉夫特擦着他那副黢黑而倨傲的脸。
 
-“呃，咱们搜集的这些统计资料证明，我们的社会名流——尤其是盎格鲁-撒克逊一脉——大都是当年戴着镣铐贩到这儿来的殖民时代那批人的后裔。他们同奴隶厮混，许多时候一道干活、一道睡觉。他们同黑人通婚杂混，他们的女人则遭主子们恣意玩弄。再说，那时候美国的私生率比如今还要高得多。”
+「呃，咱们搜集的这些统计资料证明，我们的社会名流——尤其是盎格鲁-撒克逊一脉——大都是当年戴着镣铐贩到这儿来的殖民时代那批人的后裔。他们同奴隶厮混，许多时候一道干活、一道睡觉。他们同黑人通婚杂混，他们的女人则遭主子们恣意玩弄。再说，那时候美国的私生率比如今还要高得多。」
 
-斯诺布克拉夫特的脸憋着一腔怒火直抽抽。他起身要发作，转念又坐了回去。“讲下去，”他下令道。
+斯诺布克拉夫特的脸憋着一腔怒火直抽抽。他起身要发作，转念又坐了回去。「讲下去，」他下令道。
 
-“各色人等的白人跟黑人之间，这种混血闹得实在不像话，殖民地当局很早就着手煞车了。他们总算禁住了通婚，却拦不住杂交。您知道，老档案可不撒谎，全都摆在那儿，谁都能去查。……”
+「各色人等的白人跟黑人之间，这种混血闹得实在不像话，殖民地当局很早就着手煞车了。他们总算禁住了通婚，却拦不住杂交。您知道，老档案可不撒谎，全都摆在那儿，谁都能去查。……」
 
 ===Original===
 “A certain percentage of these Negroes,” continued Buggerie, quite at ease now and seemingly enjoying his dissertation, “in time lightened sufficiently to be able to pass for white. They then merged with the general population. Assuming that there were one thousand such cases fifteen generations ago—and we have proof that there were more—their descendants now number close to fifty million souls. Now I maintain that we dare not risk publishing this information. Too many of our very first families are touched right here in Richmond!”
@@ -4549,15 +4545,15 @@ Snobbcraft’s face was working with suppressed rage. He started to rise but rec
 “Plenty,” proceeded the statistician, amiably. “Take your own family, for instance. (Now don’t get mad, Snobbcraft). Take your own family. It is true that your people descended from King Alfred, but he has scores, perhaps hundreds of thousands of descendants. Some are, of course, honored and respected citizens, cultured aristocrats who are a credit to the country; but most of them, my dear, dear Snobbcraft, are in what you call the lower orders: that is to say, laboring people, convicts, prostitutes, and that sort. One of your maternal ancestors in the late seventeenth century was the offspring of an English serving maid and a black slave. This woman in turn had a daughter by the plantation owner. This daughter was married to a former indentured slave. Their children were all white and you are one of their direct descendants!” Buggerie beamed.
 
 ===Chinese===
-“这批黑人当中，”布热里接着说，这会儿神态自若，俨然在享受自己的学术讲演，“有一定比例的人，肤色渐渐浅到可以冒充白人。于是他们便融进了普通人堆里。姑且假定十五代以前有过一千个这样的例子——我们有证据表明远不止此——他们的子孙如今已逼近五千万人。所以依我看，这份情报咱们万万不敢冒险公布。单在里士满，咱们多少个头等名门望族都叫它戳着了！”
+「这批黑人当中，」布热里接着说，这会儿神态自若，俨然在享受自己的学术讲演，「有一定比例的人，肤色渐渐浅到可以冒充白人。于是他们便融进了普通人堆里。姑且假定十五代以前有过一千个这样的例子——我们有证据表明远不止此——他们的子孙如今已逼近五千万人。所以依我看，这份情报咱们万万不敢冒险公布。单在里士满，咱们多少个头等名门望族都叫它戳着了！」
 
-“布热里！”那位弗吉尼亚贵胄倒抽一口凉气。“你疯了吗？”
+「布热里！」那位弗吉尼亚贵胄倒抽一口凉气。「你疯了吗？」
 
-“清醒得很，先生，”那位笨重的胖子略带几分得意地尖声道。“我心里有数。”他眨了眨一只水汪汪的眼睛。
+「清醒得很，先生，」那位笨重的胖子略带几分得意地尖声道。「我心里有数。」他眨了眨一只水汪汪的眼睛。
 
-“那讲下去。还有吗？”
+「那讲下去。还有吗？」
 
-“多着呢，”统计学家和颜悦色地继续说。“就拿您自己家打比方吧。（可别恼火，斯诺布克拉夫特。）就拿您自己家打比方。令族出自阿尔弗雷德大王（King Alfred），这不假；可他开枝散叶，子孙成千累万，兴许几十万。其中固然有受人尊崇的体面公民、为国家增光的斯文贵族；可他们里头的大多数，我亲爱的、亲爱的斯诺布克拉夫特，都在您所谓的下等阶层里：也就是说，做工的、蹲大牢的、操皮肉生意的，诸如此类。十七世纪末，您母系的一位先祖，就是个英国婢女跟一个黑奴生下的孩子。这个女人后来又跟种植园主生了个女儿。这个女儿嫁给了一个卖身契满期的前契约奴。他们的孩子全是白人，而您正是他们的嫡系后裔之一！”布热里满面春风。
+「多着呢，」统计学家和颜悦色地继续说。「就拿您自己家打比方吧。（可别恼火，斯诺布克拉夫特。）就拿您自己家打比方。令族出自阿尔弗雷德大王（King Alfred），这不假；可他开枝散叶，子孙成千累万，兴许几十万。其中固然有受人尊崇的体面公民、为国家增光的斯文贵族；可他们里头的大多数，我亲爱的、亲爱的斯诺布克拉夫特，都在您所谓的下等阶层里：也就是说，做工的、蹲大牢的、操皮肉生意的，诸如此类。十七世纪末，您母系的一位先祖，就是个英国婢女跟一个黑奴生下的孩子。这个女人后来又跟种植园主生了个女儿。这个女儿嫁给了一个卖身契满期的前契约奴。他们的孩子全是白人，而您正是他们的嫡系后裔之一！」布热里满面春风。
 
 ===Original===
 “Stop!” shouted Snobbcraft, the veins standing out on his narrow forehead and his voice trembling with rage. “You can’t sit there and insult my family that way, suh.”
@@ -4571,15 +4567,15 @@ Snobbcraft’s face was working with suppressed rage. He started to rise but rec
 “Givens too?”
 
 ===Chinese===
-“住口！”斯诺布克拉夫特吼道，狭窄的额头上青筋暴起，声音气得直打颤。“你不能坐在那儿这样糟践我的家门，先生。”
+「住口！」斯诺布克拉夫特吼道，狭窄的额头上青筋暴起，声音气得直打颤。「你不能坐在那儿这样糟践我的家门，先生。」
 
-“您瞧，这一嗓子恰恰印证了我方才的话，”大块头不紧不慢地续道。“您听见真话都这么激动，换旁人又会怎样？冲我发火没用。您的祖宗又不是我招来的！再说了，也不是您招来的。您不比我惨，斯诺布克拉夫特。我的曾曾祖父因为还不起债给割了耳朵，后来又因偷窃坐了牢。他的私生女嫁了个参加独立战争的黑人自由民。”布热里摇头晃脑，几乎乐不可支。
+「您瞧，这一嗓子恰恰印证了我方才的话，」大块头不紧不慢地续道。「您听见真话都这么激动，换旁人又会怎样？冲我发火没用。您的祖宗又不是我招来的！再说了，也不是您招来的。您不比我惨，斯诺布克拉夫特。我的曾曾祖父因为还不起债给割了耳朵，后来又因偷窃坐了牢。他的私生女嫁了个参加独立战争的黑人自由民。」布热里摇头晃脑，几乎乐不可支。
 
-“这种事你怎么好意思认？”斯诺布克拉夫特大骇，问道。
+「这种事你怎么好意思认？」斯诺布克拉夫特大骇，问道。
 
-“有什么不好意思的？”布热里反问。“同病相怜的多了。就说吉文斯吧，种族问题和白人至上他狂热得不行，可他从一位混血先祖数下来才隔了四代。”
+「有什么不好意思的？」布热里反问。「同病相怜的多了。就说吉文斯吧，种族问题和白人至上他狂热得不行，可他从一位混血先祖数下来才隔了四代。」
 
-“吉文斯也是？”
+「吉文斯也是？」
 
 ===Original===
 “Yes, and also the proud Senator Kretin. He boasts, you know, of being descended from Pocahontas and Captain John Smith, but so are thousands of Negroes. Incidentally, there hasn’t been an Indian unmixed with Negro on the Atlantic coastal plain for over a century and a half.”
@@ -4593,15 +4589,15 @@ Snobbcraft’s face was working with suppressed rage. He started to rise but rec
 “We must destroy the whole shooting match,” the big man announced as emphatically as possible for one with a soprano voice, “and we’d better do it at once. The sooner we get through with it the better.”
 
 ===Chinese===
-“是啊，还有那位自尊得不得了的克雷廷参议员（Senator Kretin）。您知道，他逢人便夸自己是波卡洪塔斯（Pocahontas）和约翰·史密斯船长（Captain John Smith）的后裔；可有几千黑人也同样是。附带说一句，一个半世纪以来，大西洋沿岸平原上就没出过一个没掺黑人血统的印第安人。”
+「是啊，还有那位自尊得不得了的克雷廷参议员（Senator Kretin）。您知道，他逢人便夸自己是波卡洪塔斯（Pocahontas）和约翰·史密斯船长（Captain John Smith）的后裔；可有几千黑人也同样是。附带说一句，一个半世纪以来，大西洋沿岸平原上就没出过一个没掺黑人血统的印第安人。」
 
-“那马修·费舍尔（Matthew Fisher）呢？”
+「那马修·费舍尔（Matthew Fisher）呢？」
 
-“费舍尔这个人，咱们连一星半点的档案都翻不着——另外约有两千万人也是这等光景。所以，”他戏剧性地压低嗓音，“我有理由怀疑，他就是那种变白了的黑人。”
+「费舍尔这个人，咱们连一星半点的档案都翻不着——另外约有两千万人也是这等光景。所以，」他戏剧性地压低嗓音，「我有理由怀疑，他就是那种变白了的黑人。」
 
-“我竟然把这种人请进家里当贵客款待！”斯诺布克拉夫特喃喃自语。随即又扬声问道：“那，这事儿咱们怎么办？”
+「我竟然把这种人请进家里当贵客款待！」斯诺布克拉夫特喃喃自语。随即又扬声问道：「那，这事儿咱们怎么办？」
 
-“咱们得把整摊东西统统毁掉，”大块头宣布道——就凭一副女高音嗓子，这话说得算尽力洪亮了——“而且顶好立刻就办。了结得越早越好。”
+「咱们得把整摊东西统统毁掉，」大块头宣布道——就凭一副女高音嗓子，这话说得算尽力洪亮了——「而且顶好立刻就办。了结得越早越好。」
 
 ===Original===
 “But I can’t leave my guests,” protested Snobbcraft. Then turning angrily upon his friend, he growled, “Why in the devil didn’t you find all of this out before?”
@@ -4615,15 +4611,15 @@ Snobbcraft’s face was working with suppressed rage. He started to rise but rec
 “All right, then,” snapped the F.F.V., “let’s go and get it over with.”
 
 ===Chinese===
-“可我撇不下满堂宾客呀，”斯诺布克拉夫特抗辩道。跟着他又怒冲冲转向朋友，咕哝着低吼：“你早干什么去了，偏挨到这会儿才查明白？”
+「可我撇不下满堂宾客呀，」斯诺布克拉夫特抗辩道。跟着他又怒冲冲转向朋友，咕哝着低吼：「你早干什么去了，偏挨到这会儿才查明白？」
 
-“这个嘛，”布热里怯生生地说，“我一能查明就查明了。要知道，那些数据总得归置归置、相互印证啊。”
+「这个嘛，」布热里怯生生地说，「我一能查明就查明了。要知道，那些数据总得归置归置、相互印证啊。」
 
-“你倒说说，这更半夜的，那一山纸张咱们怎么个销法？”两人动身下楼时，斯诺布克拉夫特问。
+「你倒说说，这更半夜的，那一山纸张咱们怎么个销法？」两人动身下楼时，斯诺布克拉夫特问。
 
-“叫警卫们来搭把手，”布热里满怀指望地说。“把卡片全塞锅炉里烧掉。”
+「叫警卫们来搭把手，」布热里满怀指望地说。「把卡片全塞锅炉里烧掉。」
 
-“那成，”这位弗吉尼亚贵胄干脆地说。“走，赶紧把它办完。”
+「那成，」这位弗吉尼亚贵胄干脆地说。「走，赶紧把它办完。」
 
 ===Original===
 In five minutes they were speeding down the broad avenue to the headquarters of the Anglo-Saxon Association of America. They parked the car in front of the gate and walked up the cinder road to the front door. It was a balmy, moonlight night, almost as bright as day. They looked around but saw no one.
@@ -4639,11 +4635,11 @@ He unlocked the door, swung it open and they entered. The hall was pitch dark. B
 ===Chinese===
 五分钟后，他们的车子已沿宽阔的大道疾驰，直奔美国盎格鲁-撒克逊协会总部。车停在大门前，两人踏着煤渣路走向正门。夜色和暖，月华如昼。两人四下张望，不见一个人影。
 
-“周围连个警卫的影子都没有，”斯诺布克拉夫特伸长脖子说。“人呢，都跑哪儿去了？”
+「周围连个警卫的影子都没有，」斯诺布克拉夫特伸长脖子说。「人呢，都跑哪儿去了？」
 
-“兴许在屋里，”布热里猜测。“不过我记得，我是吩咐他们绕着房子外头巡逻的。”
+「兴许在屋里，」布热里猜测。「不过我记得，我是吩咐他们绕着房子外头巡逻的。」
 
-“管他呢，咱们进去就是，”斯诺布克拉夫特说。“兴许在楼下。”
+「管他呢，咱们进去就是，」斯诺布克拉夫特说。「兴许在楼下。」
 
 他开开门锁，推门而入。门厅里漆黑一团。两人贴着墙根摸灯的按钮。突然砰的一声响，斯诺布克拉夫特骂出了声。
 
@@ -4659,13 +4655,13 @@ Dr. Buggerie finally found a match, struck it, located the wall button and press
 They had been suddenly set upon, the head watchman explained, about an hour before, just after Dr. Buggerie left, by a crowd of gunmen who had blackjacked them into unconsciousness and carried them into the building. The watchman displayed the lumps on their heads as evidence and looked quite aggrieved. Not one of them could remember what transpired after the sleep-producing buffet.
 
 ===Chinese===
-“怎么回事呀？”吓坏了的布热里带着哭腔，没命地摸火柴。
+「怎么回事呀？」吓坏了的布热里带着哭腔，没命地摸火柴。
 
-“快把那盏该死的灯点上！”斯诺布克拉夫特咆哮道。“我刚绊在一个……人身上。……快点儿行不行？”
+「快把那盏该死的灯点上！」斯诺布克拉夫特咆哮道。「我刚绊在一个……人身上。……快点儿行不行？」
 
 布热里博士总算摸着了一根火柴，擦亮，寻着墙上的按钮按了下去。门厅顿时大放光明。只见六名特别警卫在地上排成一溜，捆得结结实实，嘴里还堵着东西。
 
-“这他妈搞的什么名堂？”斯诺布克拉夫特冲着眼前那几个一声不吭、趴在地上的家伙大吼。布热里赶紧去掏堵嘴的布团。
+「这他妈搞的什么名堂？」斯诺布克拉夫特冲着眼前那几个一声不吭、趴在地上的家伙大吼。布热里赶紧去掏堵嘴的布团。
 
 领头的看守解释说，大约一个钟头以前，就在布热里博士前脚离开之后，一伙枪手突然扑上来，用短棍把他们砸得不省人事，抬进了楼里。看守们指着头上的疙瘩作证，一脸的委屈。那顿催人入睡的闷棍之后出了什么事，没有一个人记得起来。
 
@@ -4681,15 +4677,15 @@ For a second or two they just gazed at each other. Then suddenly Buggerie smiled
 “That stuff won’t do them any good,” he remarked triumphantly.
 
 ===Chinese===
-“保险库！”布热里尖叫。“快去看看保险库！”
+「保险库！」布热里尖叫。「快去看看保险库！」
 
 几个人一齐往楼下冲，布热里呼哧呼哧打头，斯诺布克拉夫特紧随其后，六个头发蓬乱的看守殿后。地下室的灯还亮堂堂地开着。保险库的门大敞着，从合页上耷拉下来。库门前散着一地纸屑杂物。众人围着库口挤作一团，往里探头张望。保险库里空空如也。
 
-“我的天！”斯诺布克拉夫特和布热里不约而同地惊呼，脸色又褪了两分。
+「我的天！」斯诺布克拉夫特和布热里不约而同地惊呼，脸色又褪了两分。
 
 有一两秒钟，两人只是面面相觑。跟着，布热里忽然笑了。
 
-“那堆东西到他们手里也顶不了用，”他得意洋洋地说。
+「那堆东西到他们手里也顶不了用，」他得意洋洋地说。
 
 ===Original===
 “Why not?” demanded Snobbcraft, in his tone a mixture of eagerness, hope and doubt.
@@ -4703,15 +4699,15 @@ Buggerie jumped as if stuck by a pin and looked first into his empty hands, then
 “I—I must have left it in your study,” wept Buggerie, meekly and hopefully. “In fact I think I remember leaving it right there on the table.”
 
 ===Chinese===
-“为什么顶不了用？”斯诺布克拉夫特追问，语气里急切、指望、疑虑搅作一团。
+「为什么顶不了用？」斯诺布克拉夫特追问，语气里急切、指望、疑虑搅作一团。
 
-“嗐，那一大堆卡片，他们要从里头理出个头绪，得花咱们全体职员那么长的工夫；到那时候，您和吉文斯早当选了，谁还敢刊登那种东西，”统计学家解释道。“唯一的摘要在我手里——就是我在府上给您看过的那几页。只要那份文件在我这儿、不在他们那儿，咱们就万无一失！”他咧开大嘴，胖得心花怒放。
+「嗐，那一大堆卡片，他们要从里头理出个头绪，得花咱们全体职员那么长的工夫；到那时候，您和吉文斯早当选了，谁还敢刊登那种东西，」统计学家解释道。「唯一的摘要在我手里——就是我在府上给您看过的那几页。只要那份文件在我这儿、不在他们那儿，咱们就万无一失！」他咧开大嘴，胖得心花怒放。
 
-“这听着还像句话，”斯诺布克拉夫特宽心地舒了口气。“对了，那份摘要呢？”
+「这听着还像句话，」斯诺布克拉夫特宽心地舒了口气。「对了，那份摘要呢？」
 
 布热里像叫针扎了一样蹦起来，先看看自己空空的双手，再摸摸大衣口袋，最后是裤子口袋。他转身冲出去直奔汽车，面色铁青的斯诺布克拉夫特和六个穿制服、顶着乱发肿包的看守紧随其后。车里翻了个底朝天，一无所获，斯诺布克拉夫特高声咒骂布热里的愚蠢。
 
-“我——我准是落在您书房了，”布热里带着哭腔，怯生生又满怀指望地说。“说真的，我记得清清楚楚，就搁在桌上。”
+「我——我准是落在您书房了，」布热里带着哭腔，怯生生又满怀指望地说。「说真的，我记得清清楚楚，就搁在桌上。」
 
 ===Original===
 The enraged Snobbcraft ordered him into the car and they drove off leaving the six uniformed watchmen gaping at the entrance to the grounds, the moonbeams playing through their tousled hair.
@@ -4725,11 +4721,11 @@ Buggerie switched on the light and looked wildly, hopefully around. Simultaneous
 ===Chinese===
 怒不可遏的斯诺布克拉夫特喝令他上车，一行人一溜烟开了，只留下六个穿制服的看守张着嘴愣在庄园门口，月光在他们乱蓬蓬的头发间闪烁。
 
-车轮嘎吱一声刹住，两个人几乎同时跳下车，冲上台阶，进了宅子，穿过一群莫明其妙的宾客，奔上殖民地式的盘旋楼梯，穿过走廊，一头扎进书房。
+车轮嘎吱一声刹住，两个人几乎同时跳下车，冲上台阶，进了宅子，穿过一群莫名其妙的宾客，奔上殖民地式的盘旋楼梯，穿过走廊，一头扎进书房。
 
 布热里啪地打开灯，发狂般满怀指望地四下搜寻。两人同时伸手去抓沙发上那沓白纸。统计学家抢先够着了，如饥似渴、感激涕零地盯住它。跟着，他的眼珠子瞪出了眼眶，手也抖了。
 
-“您瞧！”他悲声尖叫，把那沓纸直塞到斯诺布克拉夫特眼皮底下。
+「您瞧！」他悲声尖叫，把那沓纸直塞到斯诺布克拉夫特眼皮底下。
 
 ===Original===
 All of the sheets were blank except the one on top. On that was scribbled:
@@ -4747,7 +4743,7 @@ All of the sheets were blank except the one on top. On that was scribbled:
 > 祝好梦，小乖乖。
 > G.O.P.（共和党）
 
-“我的上帝！”斯诺布克拉夫特倒抽一口冷气，瘫进了椅子。
+「我的上帝！」斯诺布克拉夫特倒抽一口冷气，瘫进了椅子。
 
 ## XII / 十二
 
@@ -4777,15 +4773,15 @@ He wondered how it would all come out. He hated to leave. He had had such a good
 “Aw, cut th’ comedy,” exclaimed Bunny, reddening and turning his head swiftly away.
 
 ===Chinese===
-“全都安排妥了。”邦尼说，在软垫厚实的扶手椅里挪了挪身子。“飞机全准备好了，油箱加得满满的，拉格尔斯（Ruggles）就在机库里守着。钱都在那只小铁皮箱里：全是千元大钞。”
+「全都安排妥了。」邦尼说，在软垫厚实的扶手椅里挪了挪身子。「飞机全准备好了，油箱加得满满的，拉格尔斯（Ruggles）就在机库里守着。钱都在那只小铁皮箱里：全是千元大钞。」
 
-“你会跟我一块儿走的，对吧，邦尼？”马修问，语气近乎哀求。
+「你会跟我一块儿走的，对吧，邦尼？」马修问，语气近乎哀求。
 
-“我才不待在这儿呢！”他的秘书答道。
+「我才不待在这儿呢！」他的秘书答道。
 
-“天哪，邦尼，你可真够朋友！”马修俯过身去，把手搭在胖乎乎的小个子朋友的膝盖上。“你一向是个难得的好伙计。”
+「天哪，邦尼，你可真够朋友！」马修俯过身去，把手搭在胖乎乎的小个子朋友的膝盖上。「你一向是个难得的好伙计。」
 
-“哎呀，快别演苦情戏啦。”邦尼嚷道，脸一红，赶紧把头扭向一边。
+「哎呀，快别演苦情戏啦。」邦尼嚷道，脸一红，赶紧把头扭向一边。
 
 ===Original===
 Suddenly the telephone rang, loud, clear, staccato. Both men sprang for it, eagerly, open-eyed, apprehensive. Matthew was first.
@@ -4801,13 +4797,13 @@ In the midst of her pain Helen was jubilant. What a present to give her Matthew 
 ===Chinese===
 突然，电话铃响了，响亮、清脆、断断续续。两个人一齐扑上去，急切、瞪圆了眼、心里发虚。马修抢在了前头。
 
-“喂！”他吼道。“什么？……好，我马上上来。”
+「喂！」他吼道。「什么？……好，我马上上来。」
 
-“嗯，事情来了。”他放下听筒，听天由命地宣布。随即又精神一振，夸口道：“是个男孩！”
+「嗯，事情来了。」他放下听筒，听天由命地宣布。随即又精神一振，夸口道：「是个男孩！」
 
 疼痛交加之中，海伦却乐得心花怒放。在他马修平生最大胜利的前夜，送上这样一份礼物，多棒！上帝待她多好，竟这样加倍地降福于她。护士替年轻妈妈拭去眼里喜悦的泪水。
 
-“您可得安安静静的，太太。”她提醒道。
+「您可得安安静静的，太太。」她提醒道。
 
 ===Original===
 Outside in the hall, squirming uneasily on the window seat, was Matthew, his fists clenched, his teeth biting into his thin lower lip. At another window stood Bunny looking vacantly out into the street, feeling useless and out of place in such a situation, and yet convinced that it was his duty to stay here by his best friend during this great crisis.
@@ -4835,15 +4831,15 @@ Helen’s door opened and the physician came out looking quite grave and concern
 “I’m very sorry to have to tell you, Mr. Fisher, that something terrible has happened. Your son is very, very dark. Either you or Mrs. Fisher must possess some Negro blood. It might be called reversion to type if any such thing had ever been proved. Now I want to know what you want done. If you say so I can get rid of this child and it will save everybody concerned a lot of trouble and disgrace. Nobody except the nurse knows anything about this and she’ll keep her mouth shut for a consideration. Of course, it’s all in the day’s work for me, you know. I’ve had plenty of cases like this in Atlanta, even before the disappearance of the Negroes. Come now, what shall I do?” he wailed.
 
 ===Chinese===
-“好家伙！”邦尼嚷道，抹去额头上的汗。“这地方要再不出点动静，我可要从那扇窗户学布罗迪来个跳楼了（do a Brodie）。”
+「好家伙！」邦尼嚷道，抹去额头上的汗。「这地方要再不出点动静，我可要从那扇窗户学布罗迪来个跳楼了（do a Brodie）。」
 
-“要跳咱俩一块儿跳。”马修说。“我从前竟不知道这些大夫办个事要磨蹭这么久，真见鬼。”
+「要跳咱俩一块儿跳。」马修说。「我从前竟不知道这些大夫办个事要磨蹭这么久，真见鬼。」
 
 海伦的房门开了，大夫走出来，一脸凝重忧色。马修一个箭步扑上去。那人把手指竖在唇边，朝走廊对面的房间示意。马修走了进去。
 
-“怎么样？”马修问，心里发虚。
+「怎么样？」马修问，心里发虚。
 
-“费舍尔（Fisher）先生，很遗憾我不得不告诉您，出了一桩糟糕透顶的事。您的儿子黑得非常、非常厉害。不是您就是费舍尔太太，身上必定带有黑人血统。倘若这种事真被证明过，倒可以管它叫返祖现象。现在我要知道的是，您打算怎么办。只要您一句话，我就能把这孩子处理掉，替有关各方省去许许多多麻烦和耻辱。除了护士，没有旁人知道这件事，只要给点好处，她保管守口如瓶。当然了，您知道，这种事对我来说不过是家常便饭。在亚特兰大，这样的案子我经手过不知多少，还是在黑人集体消失之前呢。行了，您倒说说我该怎么办吧？”他哀声催促。
+「费舍尔（Fisher）先生，很遗憾我不得不告诉您，出了一桩糟糕透顶的事。您的儿子黑得非常、非常厉害。不是您就是费舍尔太太，身上必定带有黑人血统。倘若这种事真被证明过，倒可以管它叫返祖现象。现在我要知道的是，您打算怎么办。只要您一句话，我就能把这孩子处理掉，替有关各方省去许许多多麻烦和耻辱。除了护士，没有旁人知道这件事，只要给点好处，她保管守口如瓶。当然了，您知道，这种事对我来说不过是家常便饭。在亚特兰大，这样的案子我经手过不知多少，还是在黑人集体消失之前呢。行了，您倒说说我该怎么办吧？」他哀声催促。
 
 ===Original===
 “Yes,” thought Matthew to himself, “what should he do?” The doctor had suggested an excellent way out of the dilemma. They could just say that the child had died. But what of the future? Must he go on forever in this way? Helen was young and fecund. Surely one couldn’t go on murdering one’s children, especially when one loved and wanted children. Wouldn’t it be better to settle the matter once and for all? Or should he let the doctor murder the boy and then hope for a better situation the next time? An angel of frankness beckoned him to be done with this life of pretense; to take his wife and son and flee far away from everything, but a devil of ambition whispered seductively about wealth, power and prestige.
@@ -4857,15 +4853,15 @@ Matthew opened his mouth to reply when the butler burst into the room waving a n
 “Excuse me, sir,” he blurted, excitedly, “but Mister Brown said to bring this right to you.”
 
 ===Chinese===
-“是啊，”马修心里暗想，“他该怎么办呢？”大夫倒是指点了一条脱身的妙计。对外只说孩子落地就死了便是。可往后呢？难道要永远这样过下去？海伦年轻，又能生养。总不能一个接一个地亲手弄死自己的孩子吧，何况自己疼孩子，还盼着要孩子。何不把这件事一劳永逸地了断掉？还是先让大夫把这男婴弄死，指望下一胎情形好些？一位坦诚的天使朝他招手，劝他结束这种弄虚作假的日子，带上妻子儿子远走高飞，逃离这一切；可一个野心勃勃的魔鬼却在耳畔娇声细语，念叨着财富、权力和名望。
+「是啊，」马修心里暗想，「他该怎么办呢？」大夫倒是指点了一条脱身的妙计。对外只说孩子落地就死了便是。可往后呢？难道要永远这样过下去？海伦年轻，又能生养。总不能一个接一个地亲手弄死自己的孩子吧，何况自己疼孩子，还盼着要孩子。何不把这件事一劳永逸地了断掉？还是先让大夫把这男婴弄死，指望下一胎情形好些？一位坦诚的天使朝他招手，劝他结束这种弄虚作假的日子，带上妻子儿子远走高飞，逃离这一切；可一个野心勃勃的魔鬼却在耳畔娇声细语，念叨着财富、权力和名望。
 
 前后不过几秒钟工夫，过去三年的一幕幕盛景，便在他受尽煎熬的记忆银幕上次第闪过：欢乐调俱乐部那个新年除夕，初次瞥见美艳绝伦的海伦，变白手术的那场磨难，头几天摆脱琐碎羞辱和廉价歧视后的甜蜜日子——想当年身为黑人，这些气他哪天不受个遍——随后是亚特兰大四处寻访海伦，北欧骑士团的草创，接二连三的成功，邦尼的到来，由他一手策划、一手执行的竞选：如今，终局到了。非得是终局不可吗？
 
-“怎么样？”大夫的声音追着问。
+「怎么样？」大夫的声音追着问。
 
 马修张嘴正要回答，男管家挥着一张报纸闯了进来。
 
-“对不起，先生，”他激动地脱口而出，“布朗先生说这报纸得马上送给您。”
+「对不起，先生，」他激动地脱口而出，「布朗先生说这报纸得马上送给您。」
 
 ===Original===
 The lurid headlines seemed to leap from the paper and strike Matthew between the eyes:
@@ -4887,9 +4883,9 @@ Matthew braced up, threw back his shoulders and drew a long, deep breath. It see
 
 马修和大夫并肩站着，屏息噤声地读完那篇长篇报道。邦尼进了门。
 
-“能跟你借一步说话吗，马特（Matt）？”他若无其事地问。马修几乎有些不情愿挪窝，还是跟他到了走廊上。
+「能跟你借一步说话吗，马特（Matt）？」他若无其事地问。马修几乎有些不情愿挪窝，还是跟他到了走廊上。
 
-“沉住气，大个子，”邦尼几乎是乐呵呵地说，“他们还没抓着你什么把柄呢。你一改名，就把他们甩脱了。报上连提都没提你。”
+「沉住气，大个子，」邦尼几乎是乐呵呵地说，「他们还没抓着你什么把柄呢。你一改名，就把他们甩脱了。报上连提都没提你。」
 
 马修顿时来了精神，肩膀一挺，长长地、深深地吸了一口气。就像卸下了压在肩头的千斤大山。信心回来了，他竟咧嘴笑了。他伸手拉过邦尼的手，两人握了握，无声地欢庆。
 
@@ -4905,13 +4901,13 @@ Matthew braced up, threw back his shoulders and drew a long, deep breath. It see
 Sure enough, the little gray-faced, bald-headed man, came leaping up the stairs like a goat, his face haggard, his eyes bulging in mingled rage and terror, his necktie askew. He was waving a newspaper in his hand and opened his mouth without speaking as he shot past them and dashed into Helen’s room. The old fellow was evidently out of his head.
 
 ===Chinese===
-“唉，大夫，”马修说，左眉往上一挑，还是他那副熟悉的靡菲斯特式（Mephistophelian）神情，“这么看来，那套返祖的把戏还真有几分道理。我从前还一直当它全是胡扯呢。唉，就像我一贯说的：这事儿谁也说不准。”
+「唉，大夫，」马修说，左眉往上一挑，还是他那副熟悉的靡菲斯特式（Mephistophelian）神情，「这么看来，那套返祖的把戏还真有几分道理。我从前还一直当它全是胡扯呢。唉，就像我一贯说的：这事儿谁也说不准。」
 
-“是啊，这一例瞧着还挺真章。”大夫表示赞同，目光锐利地瞥了一眼马修那张白净平和的金发面孔。“那么，下一步怎么办？”
+「是啊，这一例瞧着还挺真章。」大夫表示赞同，目光锐利地瞥了一眼马修那张白净平和的金发面孔。「那么，下一步怎么办？」
 
-“我得去见见吉文斯（Givens）。”马修说，两人转身准备出屋。
+「我得去见见吉文斯（Givens）。」马修说，两人转身准备出屋。
 
-“这就来了。”邦尼通报。
+「这就来了。」邦尼通报。
 
 果不其然，那个灰白脸、秃脑门的小个子男人，像山羊似的连蹦带跳蹿上楼梯，面如死灰，两眼暴突，又惊又怒，领带也歪到了一边。他手里挥着一张报纸，嘴巴张着却说不出话，一阵风从他们身边刮过，一头扎进海伦的房间。这老头显然是急昏了头。
 
@@ -4927,11 +4923,11 @@ They followed him into the room in time to see him with his face buried in the c
 ===Chinese===
 两人跟着他进了屋，正瞧见他把脸埋在海伦床上的被子里，而海伦惊骇地瞟着那个六英寸高的大标题。海伦往枕头上一仰，昏死过去，马修抢步冲到她身边。大夫和护士赶忙上前抢救。老头儿跪在地上，嘶哑地抽泣。吉文斯太太出现在门口，看上去老了十五岁。邦尼瞟了马修一眼，马修微微垂下左眼皮，好容易才压住一丝笑意。
 
-“咱们得赶紧脱身！”帝国大巫师（Imperial Grand Wizard）吼道。“咱们必须脱身。哦，太可怕了……这事儿我自己也从来没个准信儿……哦，马修，带我们脱离这步田地，我跟你说。他们差点在办公室把我给围殴了……我前脚从后门溜出去，他们后脚就冲进来了……差不多有一万号人……一分钟也耽搁不得。快，我跟你说！他们会把咱们全都干掉的。”
+「咱们得赶紧脱身！」帝国大巫师（Imperial Grand Wizard）吼道。「咱们必须脱身。哦，太可怕了……这事儿我自己也从来没个准信儿……哦，马修，带我们脱离这步田地，我跟你说。他们差点在办公室把我给围殴了……我前脚从后门溜出去，他们后脚就冲进来了……差不多有一万号人……一分钟也耽搁不得。快，我跟你说！他们会把咱们全都干掉的。」
 
-“一切有我照应，”马修摆出施恩的口吻安抚道。“我不会撇下你们。”随即他迅速转向合伙人，发话道：“邦尼，马上叫两辆车一齐开出来。咱们直奔机场。……布罗克（Brocker）医生，您跟我们一起走，照看海伦和孩子，行不行？咱们现在就得动身。酬金您开价。”
+「一切有我照应，」马修摆出施恩的口吻安抚道。「我不会撇下你们。」随即他迅速转向合伙人，发话道：「邦尼，马上叫两辆车一齐开出来。咱们直奔机场。……布罗克（Brocker）医生，您跟我们一起走，照看海伦和孩子，行不行？咱们现在就得动身。酬金您开价。」
 
-“我当然跟您走，费舍尔先生。”大夫平静地说。“这个时候，我不会丢下费舍尔太太的。”
+「我当然跟您走，费舍尔先生。」大夫平静地说。「这个时候，我不会丢下费舍尔太太的。」
 
 ===Original===
 The nurse had succeeded in bringing Helen to consciousness. She was weeping bitterly, denouncing fate and her father. With that logicality that frequently causes people to accept as truth circumstantial evidence that is not necessarily conclusive, she was assuming that the suspiciously brown color of her newborn son was due to some hidden Negro drop of blood in her veins. She looked up at her husband beseechingly.
@@ -4947,13 +4943,13 @@ He looked down worshipfully at the chubby, ball of brownness in the nurse’s ar
 ===Chinese===
 护士总算把海伦弄醒了。她哭得死去活来，咒骂命运，也咒骂自己的父亲。人常常凭着那么一种逻辑，把未必算得上铁证的间接证据当作事实来接受——她正是如此，认定新生儿子那可疑的棕色，必定是自家血管里潜藏着黑人血脉的点滴所致。她抬起头，哀哀地望着丈夫。
 
-“哦，马修，亲爱的，”她哭喊道，红金色的长发披散在脸庞四周，“这一切都让我难受极了。早知道的话，我死也不会把你拖累进来。也就不会让你蒙受这份耻辱和难堪。哦，马修，宝贝儿，求你原谅我。我爱你，我的丈夫。求你别离开我，求你别离开我！”她伸出手去，一把攥住他外套的后摆，仿佛他马上就要走掉似的。
+「哦，马修，亲爱的，」她哭喊道，红金色的长发披散在脸庞四周，「这一切都让我难受极了。早知道的话，我死也不会把你拖累进来。也就不会让你蒙受这份耻辱和难堪。哦，马修，宝贝儿，求你原谅我。我爱你，我的丈夫。求你别离开我，求你别离开我！」她伸出手去，一把攥住他外套的后摆，仿佛他马上就要走掉似的。
 
-“好了，好了，小乖乖，”马修柔声安慰道，被她的话打动了，“你没有辱没我；你给了我一个漂亮的儿子，是给了我体面。”
+「好了，好了，小乖乖，」马修柔声安慰道，被她的话打动了，「你没有辱没我；你给了我一个漂亮的儿子，是给了我体面。」
 
 他低头虔敬地望着护士怀里那个胖乎乎的棕色小肉团。
 
-“你不用替我担心，海伦。只要你要我，我就一直守着你；没有你，这条命一个子儿也不值。咱们孩子的肤色怪不着你，亲爱的。有罪的是我。”
+「你不用替我担心，海伦。只要你要我，我就一直守着你；没有你，这条命一个子儿也不值。咱们孩子的肤色怪不着你，亲爱的。有罪的是我。」
 
 ===Original===
 Dr. Brocker smiled knowingly, Givens rose up indignantly, Bunny opened his mouth in surprise, Mrs. Givens folded her arms and her mouth changed to a slit and the nurse said “Oh!”
@@ -4965,11 +4961,11 @@ Dr. Brocker smiled knowingly, Givens rose up indignantly, Bunny opened his mouth
 Helen felt a wave of relief go over her. There was no feeling of revulsion at the thought that her husband was a Negro. There once would have been but that was seemingly centuries ago when she had been unaware of her remoter Negro ancestry. She felt proud of her Matthew. She loved him more than ever. They had money and a beautiful, brown baby. What more did they need? To hell with the world! To hell with society! Compared to what she possessed, thought Helen, all talk of race and color was damned foolishness. She would probably have been surprised to learn that countless Americans at that moment were thinking the same thing.
 
 ===Chinese===
-布罗克医生会心一笑，吉文斯愤然立起身来，邦尼吃惊地张大了嘴，吉文斯太太双臂一抱，嘴巴抿成一条细缝，护士则“哦”了一声。
+布罗克医生会心一笑，吉文斯愤然立起身来，邦尼吃惊地张大了嘴，吉文斯太太双臂一抱，嘴巴抿成一条细缝，护士则「哦」了一声。
 
-“你？”海伦惊得叫出声来。
+「你？」海伦惊得叫出声来。
 
-“对，是我。”马修又说了一遍，心头仿佛卸下了千斤重担。接着，他花了几分钟，把自己的秘密向那一小圈目瞪口呆的听众和盘托出。
+「对，是我。」马修又说了一遍，心头仿佛卸下了千斤重担。接着，他花了几分钟，把自己的秘密向那一小圈目瞪口呆的听众和盘托出。
 
 一阵如释重负的暖流传遍海伦全身。想到丈夫是黑人，她心里竟没有一丝反感。搁在从前或许是会有的，可那仿佛已是几个世纪以前的事了，那时她还不晓得自己较远的黑人血统。她为自己的马修感到骄傲。她比以往任何时候都更爱他。他们有钱，又有了一个漂亮的棕色娃娃。还要什么呢？让这个世界见鬼去吧！让上流社会见鬼去吧！海伦心想，比起她所拥有的一切，什么种族不种族、肤色不肤色的空谈，全他妈是蠢话。倘若她知道此时此刻有无数美国人心里转的正是一模一样的念头，她多半会大吃一惊。
 
@@ -4983,13 +4979,13 @@ Helen felt a wave of relief go over her. There was no feeling of revulsion at th
 “Don’t worry, Doc,” said Bunny. “They’ll win all right. And how! Gee whiz! I bet Sherlock Holmes, Nick Carter and all the Pinkertons couldn’t find old Senator Kretin and Arthur Snobbcraft now.”
 
 ===Chinese===
-“嘿，”邦尼咧嘴笑道，“又能痛痛快快承认自己是个黑鬼了，这滋味可真不赖。”
+「嘿，」邦尼咧嘴笑道，「又能痛痛快快承认自己是个黑鬼了，这滋味可真不赖。」
 
-“是啊，邦尼，”吉文斯老头说，“我看咱们如今全是黑鬼了。”
+「是啊，邦尼，」吉文斯老头说，「我看咱们如今全是黑鬼了。」
 
-“是黑人，吉文斯先生，黑人。”布罗克医生走进屋来，纠正道。“我和诸位坐在同一条船上，只不过我那些黑人祖先离现在近得多。我实在盼着共和党赢。”
+「是黑人，吉文斯先生，黑人。」布罗克医生走进屋来，纠正道。「我和诸位坐在同一条船上，只不过我那些黑人祖先离现在近得多。我实在盼着共和党赢。」
 
-“您甭操心，大夫，”邦尼说。“他们准赢。赢得那叫一个漂亮！乖乖！我敢打赌，这会儿就算歇洛克·福尔摩斯、尼克·卡特（Nick Carter）带着平克顿侦探社（Pinkertons）全体人马出马，也休想找到克雷廷老参议员和亚瑟·斯诺布克拉夫特的影儿。”
+「您甭操心，大夫，」邦尼说。「他们准赢。赢得那叫一个漂亮！乖乖！我敢打赌，这会儿就算歇洛克·福尔摩斯、尼克·卡特（Nick Carter）带着平克顿侦探社（Pinkertons）全体人马出马，也休想找到克雷廷老参议员和亚瑟·斯诺布克拉夫特的影儿。」
 
 ===Original===
 “Come on,” shouted the apprehensive Givens, “let’s get out o’ here before that mob comes.”
@@ -5001,11 +4997,11 @@ Helen felt a wave of relief go over her. There was no feeling of revulsion at th
 ---
 
 ===Chinese===
-“快走，”惶惶不安的吉文斯嚷道，“趁那伙暴民还没到，赶紧离开这儿。”
+「快走，」惶惶不安的吉文斯嚷道，「趁那伙暴民还没到，赶紧离开这儿。」
 
-“什么暴民呀，孩子他爸？”吉文斯太太问。
+「什么暴民呀，孩子他爸？」吉文斯太太问。
 
-“你再不麻利点儿，立马就知道了。”她丈夫答道。
+「你再不麻利点儿，立马就知道了。」她丈夫答道。
 
 ---
 
@@ -5023,11 +5019,11 @@ But Givens was greatly depressed, much more so than the others. He had really be
 ===Chinese===
 秋夜清冽的空气里，费舍尔那架大型三引擎飞机疾速飞行，朝西南方向，奔往安全的墨西哥。海伦·费舍尔仰倚在一张宽大舒适的躺椅里，心境平和，与世无争。她近旁的吊床上，躺着她的棕色小儿子——小马修。马修坐在她身边，握着她的手。前头飞行员旁边，邦尼和吉文斯正打着康魁安牌（Conquian）。两人身后坐着护士和布罗克医生，默默望着窗外墨西哥湾沿岸闪闪烁烁的灯火。吉文斯老太太在机尾鼾声大作。
 
-“见鬼！”吉文斯咕哝道，邦尼摊下最后一把成形的牌，连胜了第三局。“真恨咱们撤出亚特兰大的时候没来得及捞点票子。我名下统共只剩五块五毛三分钱。”
+「见鬼！」吉文斯咕哝道，邦尼摊下最后一把成形的牌，连胜了第三局。「真恨咱们撤出亚特兰大的时候没来得及捞点票子。我名下统共只剩五块五毛三分钱。」
 
-“这您就不用愁啦，老前辈，”邦尼大笑。“我看咱们留在库里的钱，可不止一千块。瞧见那边那只铁皮箱了吗？嗐，里头除了票子还是票子。最小的面额也是一千。”
+「这您就不用愁啦，老前辈，」邦尼大笑。「我看咱们留在库里的钱，连一千块都不到。瞧见那边那只铁皮箱了吗？嗐，里头除了票子还是票子。最小的面额也是一千。」
 
-“嘿，好家伙！”帝国大巫师脱口而出。“这小子什么都想得到。”
+「嘿，好家伙！」帝国大巫师脱口而出。「这小子什么都想得到。」
 
 可吉文斯却郁郁寡欢，比谁都消沉。他传道时讲的那些话——白人至上、种族纯正，以及外侨、天主教徒、现代派教徒和犹太人的威胁——他自己原本是真信的。他的偏见，从来都是真心实意的。
 
@@ -5044,7 +5040,7 @@ Matthew glanced over the message and handed it to Givens without comment. It rea
 ===Chinese===
 飞机降落在墨西哥城郊外的瓦尔布埃纳机场（Valbuena Air Field），一个信使给邦尼送来一封电报。
 
-“马特，你能从那儿脱身，真得谢天谢地。”他咧嘴笑着，把电报递给朋友。“瞧瞧我那姑娘怎么说？”
+「马特，你能从那儿脱身，真得谢天谢地。」他咧嘴笑着，把电报递给朋友。「瞧瞧我那姑娘怎么说？」
 
 马修扫了一眼电文，一言不发地递给吉文斯。电报上写道：
 
@@ -5063,15 +5059,15 @@ Matthew glanced over the message and handed it to Givens without comment. It rea
 “She must be the last black gal in the country,” Matthew remarked, glancing enviously at his friend. “How come she didn’t get white, too?”
 
 ===Chinese===
-“这个斯克兰顿娘们儿是谁？”马修压低嗓子问，一面提防似的瞟了妻子一眼。
+「这个斯克兰顿娘们儿是谁？」马修压低嗓子问，一面提防似的瞟了妻子一眼。
 
-“一朵甜滋滋的佐治亚棕妞儿（sweet Georgia brown）！”邦尼眉飞色舞地嚷道。
+「一朵甜滋滋的佐治亚棕妞儿（sweet Georgia brown）！」邦尼眉飞色舞地嚷道。
 
-“不会吧！”马修倒抽一口冷气，难以置信。
+「不会吧！」马修倒抽一口冷气，难以置信。
 
-“她可不是高加索种（白人）哟！”邦尼答道。
+「她可不是高加索种（白人）哟！」邦尼答道。
 
-“她八成是全国最后一个黑人姑娘了。”马修说着，艳羡地瞟了朋友一眼。“她怎么没跟着去变白呢？”
+「她八成是全国最后一个黑人姑娘了。」马修说着，艳羡地瞟了朋友一眼。「她怎么没跟着去变白呢？」
 
 ===Original===
 “Well,” Bunny replied, a slight hint of pride in his voice. “She’s a race patriot. She’s funny that way.”
@@ -5085,17 +5081,17 @@ Old man Givens came over to where they were standing, the telegram in his hand a
 “*Looks* like it’s healthier?” mocked Bunny. “Brother, you know damn *well* it’s healthier!”
 
 ===Chinese===
-“这个嘛，”邦尼答道，话音里透着一丝得意。“她是位种族爱国者。她那人就是那么个怪脾气。”
+「这个嘛，」邦尼答道，话音里透着一丝得意。「她是位种族爱国者。她那人就是那么个怪脾气。」
 
-“嗐，我的老天爷！”马修嚷道，抓了抓脑袋，半信半疑地咧着嘴。“那到底是个*什么样*的*宝贝妞儿*？”
+「嗐，我的老天爷！」马修嚷道，抓了抓脑袋，半信半疑地咧着嘴。「那到底是个*什么样*的*宝贝妞儿*？」
 
 吉文斯老头走到两人站的地方，手里捏着那封电报，脸上如今是一片安详。
 
-“小伙子们，”他宣布道，“眼下瞧着，待在这儿可比回佐治亚那边健康多喽。”
+「小伙子们，」他宣布道，「眼下瞧着，待在这儿可比回佐治亚那边健康多喽。」
 
-“*瞧着*更健康？”邦尼揶揄道。“老兄，你心里*透亮*得很，这分明就是更健康！”
+「*瞧着*更健康？」邦尼揶揄道。「老兄，你心里*透亮*得很，这分明就是更健康！」
 
-## XIII / 第十三章
+## XIII / 十三
 ===Original===
 
 Toward eleven o’clock on the evening before election day, a long, low roadster swept up to the door of a stately country home near Richmond, VA, crunched to a stop, the lights were extinguished and two men, one tall and angular, the other huge and stout, catapulted from the car. Without wasting words, they raced around the house and down a small driveway to a rambling shed in a level field about three hundred yards to the rear. Breathless, they halted before the door and beat upon it excitedly.
@@ -5117,20 +5113,20 @@ As he spoke someone unlocked the door and rolled it aside an inch or two.
 ===Chinese===
 
 大选日前夜，将近十一点钟的时候，一辆低矮修长的跑车驶到弗吉尼亚州里士满附近一座气派庄园的门前，嘎吱一声刹住，车灯随即熄灭，两个男人——一个又高又瘦，一个又壮又肥——从车里一跃而出。二人半句废话也没有，绕过宅子，沿一条小车道直奔屋后约三百码外平地上的一座敞棚。两人气喘吁吁地在门前停住，激动地擂起门来。
-“开门哪，弗雷泽！”斯诺布克拉夫特喝令道，正是他本人。“把门打开。”没有回应，回答他的只有蟋蟀的唧唧声和枝叶的沙沙声。
-“他准是不在。”巴格里博士说着，惊恐地回头望了一眼，用一块湿手帕抹了抹汗涔涔的额头。
-“那个该死的流氓最好给我在！”这位民主党副总统候选人雷霆般吼道，又擂起门来。“两个钟头前我就打电话叫他准备好了。”
+「开门哪，弗雷泽！」斯诺布克拉夫特喝令道，正是他本人。「把门打开。」没有回应，回答他的只有蟋蟀的唧唧声和枝叶的沙沙声。
+「他准是不在。」布热里博士说着，惊恐地回头望了一眼，用一块湿手帕抹了抹汗涔涔的额头。
+「那个该死的流氓最好给我在！」这位民主党副总统候选人雷霆般吼道，又擂起门来。「两个钟头前我就打电话叫他准备好了。」
 正说话间，有人开了锁，把门推开了一两英寸。
-“是斯诺布克拉夫特先生吗？”门里的黑暗中传来一个睡意惺忪的声音。
-“开你那该死的门，蠢货。”斯诺布克拉夫特咆哮道。“我不是吩咐过你，我们一到就得万事俱备吗？你怎么不照吩咐办？”他和巴格里博士帮着把大门推开。弗雷泽啪的一声拉亮电灯，棚里赫然是一架三引擎的大飞机，两边的机翼下各趴着一辆汽车。
-“我——我等您等着等着，就有点儿睡着了，斯诺布克拉夫特先生。”弗雷泽赔不是道，“不过样样都齐备了。”
-“行啦，伙计，”这位盎格鲁-撒克逊协会主席高声道，“那咱们赶紧离开这儿。这是性命交关的事。你本该把飞机拖到外头，发动机也预热好了待命。”
-“是，先生。”那人低眉顺眼地咕哝一声，忙活起来。
-“这帮该死的、愚蠢的白人穷鬼！”斯诺布克拉夫特冲着走开的飞行员的背影恶狠狠地嘟哝。
-“别——别——别去招惹他，”巴格里低声道，“咱们脱身全指望他了。”
-“闭嘴，蠢货！要不是你和你那该死的统计数字，咱们何至于落到这步田地。”
-“还不是你自己要的？”统计学家哭丧着辩白。
-“我可没叫你把那份该死的总结随手一搁，叫谁都拿得着。”斯诺布克拉夫特反唇相讥。“这种蠢事，我闻所未闻。”
+「是斯诺布克拉夫特先生吗？」门里的黑暗中传来一个睡意惺忪的声音。
+「开你那该死的门，蠢货。」斯诺布克拉夫特咆哮道。「我不是吩咐过你，我们一到就得万事俱备吗？你怎么不照吩咐办？」他和布热里博士帮着把大门推开。弗雷泽啪的一声拉亮电灯，棚里赫然是一架三引擎的大飞机，两边的机翼下各趴着一辆汽车。
+「我——我等您等着等着，就有点儿睡着了，斯诺布克拉夫特先生。」弗雷泽赔不是道，「不过样样都齐备了。」
+「行啦，伙计，」这位盎格鲁-撒克逊协会主席高声道，「那咱们赶紧离开这儿。这是性命交关的事。你本该把飞机拖到外头，发动机也预热好了待命。」
+「是，先生。」那人低眉顺眼地咕哝一声，忙活起来。
+「这帮该死的、愚蠢的白人穷鬼！」斯诺布克拉夫特冲着走开的飞行员的背影恶狠狠地嘟哝。
+「别——别——别去招惹他，」布热里低声道，「咱们脱身全指望他了。」
+「闭嘴，蠢货！要不是你和你那该死的统计数字，咱们何至于落到这步田地。」
+「还不是你自己要的？」统计学家哭丧着辩白。
+「我可没叫你把那份该死的总结随手一搁，叫谁都拿得着。」斯诺布克拉夫特反唇相讥。「这种蠢事，我闻所未闻。」
 
 ===Original===
 
@@ -5148,16 +5144,16 @@ Snobbcraft stared incredulously at the man. His rage was so great that he could 
 
 ===Chinese===
 
-巴格里张口欲辩，却终于什么也没说，只是瞪着斯诺布克拉夫特，斯诺布克拉夫特也回瞪着他。两人一副狼狈相。副总统候选人面容憔悴，没戴帽子，没上领子，身上还穿着那件吸烟服。至于那位声名显赫的统计学家——《亚马逊流域希波帕印第安人鹦鹉热发病率及其与美国寿险费率之关系》（*The Incidence of Psittacosis Among the Hiphopa Indians of the Amazon Valley and Its Relation to Life Insurance Rates in the United States*）的作者——此刻没系领带，下身一条帆布马裤，没穿袜子，外面胡乱套着出门时从壁橱里抓来的一件猎装，离体面二字更是十万八千里。他忘了戴那副厚眼镜，鼓出的眼睛又红又泪水汪汪。两人焦躁地来回踱步，一会儿瞅一眼手脚麻利的弗雷泽，一会儿又顺着长长的车道望向灯火通明的城市。
+布热里张口欲辩，却终于什么也没说，只是瞪着斯诺布克拉夫特，斯诺布克拉夫特也回瞪着他。两人一副狼狈相。副总统候选人面容憔悴，没戴帽子，没上领子，身上还穿着那件吸烟服。至于那位声名显赫的统计学家——《亚马逊流域希波帕印第安人鹦鹉热发病率及其与美国寿险费率之关系》（*The Incidence of Psittacosis Among the Hiphopa Indians of the Amazon Valley and Its Relation to Life Insurance Rates in the United States*）的作者——此刻没系领带，下身一条帆布马裤，没穿袜子，外面胡乱套着出门时从壁橱里抓来的一件猎装，离体面二字更是十万八千里。他忘了戴那副厚眼镜，鼓出的眼睛又红又泪水汪汪。两人焦躁地来回踱步，一会儿瞅一眼手脚麻利的弗雷泽，一会儿又顺着长长的车道望向灯火通明的城市。
 他们等了十分钟，弗雷泽把飞机里里外外检视一遍，确认一切无恙。随后两人帮他把这只金属巨鸟推出机棚，推上场地，然后感激不尽地钻进机舱，瘫软在软垫座椅上。
-“哎呀，这下可算松了口气。”笨重的巴格里喘着粗气，抹了把额头。
-“等上了天再松气吧。”斯诺布克拉夫特咕哝道。“今晚那帮暴民闹过之后，什么事都保不齐。我这辈子没受过这等羞辱。一群白人穷鬼涌上我家的台阶，扯着嗓子喊黑鬼。斯文扫地，斯文扫地。”
-“是啊，太吓人了。”巴格里附和道。“幸亏他们没绕到后头您停车的地方，不然咱们想跑也跑不成了。”
-“我早料到会有示威，”斯诺布克拉夫特说，几分往日的笃定又回到了身上，“所以才打电话叫弗雷泽准备。……唉，让人从自己家里这么撵出去，真他妈的丢人！”
+「哎呀，这下可算松了口气。」笨重的布热里喘着粗气，抹了把额头。
+「等上了天再松气吧。」斯诺布克拉夫特咕哝道。「今晚那帮暴民闹过之后，什么事都保不齐。我这辈子没受过这等羞辱。一群白人穷鬼涌上我家的台阶，扯着嗓子喊黑鬼。斯文扫地，斯文扫地。」
+「是啊，太吓人了。」布热里附和道。「幸亏他们没绕到后头您停车的地方，不然咱们想跑也跑不成了。」
+「我早料到会有示威，」斯诺布克拉夫特说，几分往日的笃定又回到了身上，「所以才打电话叫弗雷泽准备。……唉，让人从自己家里这么撵出去，真他妈的丢人！」
 他恶狠狠地瞪着统计学家，统计学家把目光躲开了。
-“一切就绪，先生。”弗雷泽禀道，“咱们上哪儿？”
-“去我在奇瓦瓦的牧场，麻利点。”斯诺布克拉夫特厉声道。
-“可——可是油不够跑那么远啊。”弗雷泽说。“我——我——老板，您可没说要去墨西哥。”
+「一切就绪，先生。」弗雷泽禀道，「咱们上哪儿？」
+「去我在奇瓦瓦的牧场，麻利点。」斯诺布克拉夫特厉声道。
+「可——可是油不够跑那么远啊。」弗雷泽说。「我——我——老板，您可没说要去墨西哥。」
 斯诺布克拉夫特难以置信地瞪着这人，怒火烧得他半晌说不出话。随后他破口大骂，那一连串恶言足以叫海盗船长听得心花怒放，倒霉的飞行员目瞪口呆，进退两难。
 
 ===Original===
@@ -5173,11 +5169,11 @@ Fifteen minutes later two bundles were tossed out of the window of the rear cabi
 ===Chinese===
 
 正骂得酣畅，汽车喇叭声和电笛声撕破了夜空，其间夹杂着喊叫和枪声。机舱里的三个人望见从城里方向驶来一长溜起伏颠簸的车灯，车队眼看就要到斯诺布克拉夫特庄园的大门口了。
-“快，赶紧起飞！”斯诺布克拉夫特喘着气喊。“到前头再想办法弄油。快点！”
-巴格里博士吓得脸色发紫，一言不发，把飞行员推出了机舱。那家伙拔转螺旋桨，翻身跳回舱内，握住操纵杆，庞大的机器便碾着田野冲了出去。
-他们动身得再晚一步就完了。车队已经开上了车道。马达的嗡鸣盖过了逼近人群的声浪，但两个魂飞魄散的人还是望见了几道火光——那是枪声。几辆汽车离开车道，尾随着飞机压过田野，眼看越追越近。斯诺布克拉夫特和巴格里紧张地盯着前方。都快到田野尽头了，飞机还没离地。追兵逼得更近了。又是几道枪火。一颗子弹穿透机舱侧壁，斯诺布克拉夫特和巴格里双双扑倒在地。
+「快，赶紧起飞！」斯诺布克拉夫特喘着气喊。「到前头再想办法弄油。快点！」
+布热里博士吓得脸色发紫，一言不发，把飞行员推出了机舱。那家伙拨转螺旋桨，翻身跳回舱内，握住操纵杆，庞大的机器便碾着田野冲了出去。
+他们动身得再晚一步就完了。车队已经开上了车道。马达的嗡鸣盖过了逼近人群的声浪，但两个魂飞魄散的人还是望见了几道火光——那是枪声。几辆汽车离开车道，尾随着飞机压过田野，眼看越追越近。斯诺布克拉夫特和布热里紧张地盯着前方。都快到田野尽头了，飞机还没离地。追兵逼得更近了。又是几道枪火。一颗子弹穿透机舱侧壁，斯诺布克拉夫特和布热里双双扑倒在地。
 飞机终于升了起来，掠过田野尽头的树梢，开始爬高。两人深深吸了一口宽心的气，起身瘫倒在豪华的软垫座椅上。
-突然，一股恶臭钻进了两位乘客和飞行员的鼻子。飞行员回头投来询问的一瞥；斯诺布克拉夫特和巴格里皱起鼻子、拧起眉头，狐疑地彼此对望。两人在座位上都不自在地扭动起来，指责的脸色渐渐换成了心虚。斯诺布克拉夫特一溜烟退进后舱，统计学家推开几扇窗子，也跟着副总统候选人钻了进去。
+突然，一股恶臭钻进了两位乘客和飞行员的鼻子。飞行员回头投来询问的一瞥；斯诺布克拉夫特和布热里皱起鼻子、拧起眉头，狐疑地彼此对望。两人在座位上都不自在地扭动起来，指责的脸色渐渐换成了心虚。斯诺布克拉夫特一溜烟退进后舱，统计学家推开几扇窗子，也跟着副总统候选人钻了进去。
 十五分钟后，两个包袱从后舱窗口被扔了出来，两位乘客面带愧色、却如释重负地回到座位上。斯诺布克拉夫特换上了弗雷泽的一套棕色粗布工装，他的科学家朋友则把自己塞进了一条白裤子——那原是斯诺布克拉夫特的贴身男仆穿的。弗雷泽回过头看见两人，咧嘴一笑。
 
 ===Original===
@@ -5200,19 +5196,19 @@ As he spoke his left hand encountered something hard in the pocket. It felt like
 ===Chinese===
 
 飞机一小时接一小时地穿夜飞行，以每小时一百英里的速度掠过一座又一座城镇。拂晓时分，正飞临密西西比州默里迪恩上空，发动机开始断火。
-“那儿怎么了？”斯诺布克拉夫特紧张地凑到飞行员耳边问。
-“油快见底了。”弗雷泽沉着脸答道。“咱们很快就得降落。”
-“不，不，千万别降在密西西比！”巴格里喘着气说，惊恐得脸都紫了。“他们要是查出咱们是谁，会把咱们吊死的。”
-“可咱们在天上也撑不了多久了。”飞行员警告道。
+「那儿怎么了？」斯诺布克拉夫特紧张地凑到飞行员耳边问。
+「油快见底了。」弗雷泽沉着脸答道。「咱们很快就得降落。」
+「不，不，千万别降在密西西比！」布热里喘着气说，惊恐得脸都紫了。「他们要是查出咱们是谁，会把咱们吊死的。」
+「可咱们在天上也撑不了多久了。」飞行员警告道。
 斯诺布克拉夫特咬着嘴唇，脑子里飞快盘算。不错，在南方任何地方降落都是冒险，更别提密西西比了，可又有什么法子？发动机断火越来越勤，弗雷泽已经减速省油，他们几乎是在滑翔。飞行员回头询问地望着斯诺布克拉夫特。
-“老天爷，这回可真是进退维谷了。”盎格鲁-撒克逊协会主席说。忽然他灵机一动，脸上放光。“等弗雷泽加油的时候，咱们可以躲到后舱去。”他提议道。
-“要是有人往后舱里瞅呢？”巴格里愁眉苦脸地问，双手插进白裤子的口袋。“这么大的飞机降在庄稼地里，四下里准围满了看稀奇的人。”
+「老天爷，这回可真是进退维谷了。」盎格鲁-撒克逊协会主席说。忽然他灵机一动，脸上放光。「等弗雷泽加油的时候，咱们可以躲到后舱去。」他提议道。
+「要是有人往后舱里瞅呢？」布热里愁眉苦脸地问，双手插进白裤子的口袋。「这么大的飞机降在庄稼地里，四下里准围满了看稀奇的人。」
 说话间，他的左手在口袋里碰着一个硬东西，摸着像是一盒药膏。他好奇地掏出来——是一盒鞋油，八成是那男仆给斯诺布克拉夫特擦皮靴用的。他百无聊赖地看着，正要塞回口袋，忽然灵光一闪。
-“你瞧，斯诺布克拉夫特，”他激动地嚷道，昏花的老眼瞪得比平常更圆。“这东西正合适。”
-“什么意思？”他的朋友端详着那只小铁盒问。
-“是这样，”科学家解释道，“如今货真价实的黑鬼稀罕了，谁也不会想着去为难两个黑鬼，哪怕是在密西西比。他们没准儿倒成了稀罕物。”
-“你葫芦里卖的什么药，伙计？”
-“就是这个：咱们把这黑油抹在头上、脸上、脖子上、手上，就没人会把咱们认成斯诺布克拉夫特和巴格里了。弗雷泽可以告诉打听的人，说咱们是他带出国境的两个黑炭，或者随口编点什么。等咱们加足了油重新起飞，再用汽油把这玩意儿洗掉。”
+「你瞧，斯诺布克拉夫特，」他激动地嚷道，昏花的老眼瞪得比平常更圆。「这东西正合适。」
+「什么意思？」他的朋友端详着那只小铁盒问。
+「是这样，」科学家解释道，「如今货真价实的黑鬼稀罕了，谁也不会想着去为难两个黑鬼，哪怕是在密西西比。他们没准儿倒成了稀罕物。」
+「你葫芦里卖的什么药，伙计？」
+「就是这个：咱们把这黑油抹在头上、脸上、脖子上、手上，就没人会把咱们认成斯诺布克拉夫特和布热里了。弗雷泽可以告诉打听的人，说咱们是他带出国境的两个黑炭，或者随口编点什么。等咱们加足了油重新起飞，再用汽油把这玩意儿洗掉。」
 
 ===Original===
 
@@ -5230,17 +5226,17 @@ This section of the state had been untouched by the troubles through which the r
 
 ===Chinese===
 
-“这是咱们唯一的活路，阿瑟。要是就这么着下去，他们准把咱们弄死。”
+「这是咱们唯一的活路，亚瑟。要是就这么着下去，他们准把咱们弄死。」
 斯诺布克拉夫特咂了咂嘴，把这条计策掂量片刻。他看明白了，这确是瞒过耳目的唯一法子。
-“好吧，”他应道，“那就麻利点。这家伙在天上撑不了多久了。”
+「好吧，」他应道，「那就麻利点。这家伙在天上撑不了多久了。」
 两人起劲地互相往对方头上、脖子上、脸上、胸口、手上、胳膊上涂抹鞋油。不出五分钟，两人已活脱脱像一对唱灵歌的黑大娘。斯诺布克拉夫特匆匆向弗雷泽交代了一番。
 飞机缓缓盘旋着向地面降落。这一带地势微微起伏，找不到像样的降落场。可是事不宜迟，弗雷泽只得尽力而为。大飞机颠过木桩，碾过荒草，直冲一小片树林而去。飞行员急忙向左打舵，结果机头一头扎进沟里。飞机整个翻了个底朝天，一边机翼彻底撞烂，弗雷泽被压在发动机下的残骸中，微弱地呼救了几声，便不动了。
 两个乘客震得晕头转向、青一块紫一块，好歹从机舱窗口爬出来，落到了安全地带。他们愁眉苦脸地站在密西西比的太阳底下，打量着残骸，又疑问地彼此对望。
-“唉，”巴格里博士揉着一边摔得生疼的大屁股，哭丧着说，“这可怎么办？”
-“闭嘴。”斯诺布克拉夫特吼道。“要不是为了你，咱们哪会到这儿来。”
+「唉，」布热里博士揉着一边摔得生疼的大屁股，哭丧着说，「这可怎么办？」
+「闭嘴。」斯诺布克拉夫特吼道。「要不是为了你，咱们哪会到这儿来。」
 ---
 密西西比州的快活山（Happy Hill）上下一片沸腾。几天来，全镇一直在筹备真信仰爱基督教会（True Faith Christ Lovers' Church）的盛大露天奋兴布道会。方圆数英里的信众都将参加定于大选日下午举行的礼拜，人人指望这场礼拜热热闹闹地一直开到深夜。
-这一带没沾上“不再黑公司”的营生给南方其余地方招来的那些乱子。方圆数英里的居民，除了寥寥几户，都是老住户，据任何一位居民的记忆所及——至少能上溯五十年——他们是如假包换的蓝血高加索人。居民们为此自豪。不过他们更自豪的是，快活山是真信仰爱基督教会的老家和发祥地，而这家教会夸下的海口是：它是合众国所有基督教派里最最地道原教旨派的一家。
+这一带没沾上「黑色终结」公司的营生给南方其余地方招来的那些乱子。方圆数英里的居民，除了寥寥几户，都是老住户，据任何一位居民的记忆所及——至少能上溯五十年——他们是如假包换的蓝血高加索人。居民们为此自豪。不过他们更自豪的是，快活山是真信仰爱基督教会的老家和发祥地，而这家教会夸下的海口是：它是合众国所有基督教派里最最地道原教旨派的一家。
 
 ===Original===
 
@@ -5253,7 +5249,7 @@ So the simple country folk had turned to religion with renewed ardor. There were
 ===Chinese===
 
 这个村镇还有可以夸口的：高得离谱的文盲率和私刑纪录——不过这些事难得有人提起，尽管谁也不为之害臊。有些事情，在哪儿都是不证自明的。
-早在合众国仰承朱尼厄斯·克鲁克曼博士好心然而不请自来的效力、把黑人都打发干净之前，快活山不但早已把住在左近的那几个黑人清理了出去，连碰巧打这儿路过的黑人游方客也一个不留。自打南北战争以来——当年高加索居民们高傲勇武的先人曾奋起抵制邦联军队征他们入伍——杂货铺兼邮局的门楣上就钉着一块牌子，上书：“**黑鬼认字快跑。不认字，也照样跑。**”快活山识字的居民有时会站开几步，把牌上的字一个个拼读出来，脸上带着学问人惯有的那股自豪。
+早在合众国仰承朱尼厄斯·克鲁克曼博士好心然而不请自来的效力、把黑人都打发干净之前，快活山不但早已把住在左近的那几个黑人清理了出去，连碰巧打这儿路过的黑人游方客也一个不留。自打南北战争以来——当年高加索居民们高傲勇武的先人曾奋起抵制邦联军队征他们入伍——杂货铺兼邮局的门楣上就钉着一块牌子，上书：「**黑鬼认字快跑。不认字，也照样跑。**」快活山识字的居民有时会站开几步，把牌上的字一个个拼读出来，脸上带着学问人惯有的那股自豪。
 快活山打消黑人游方客借宿念头的法子很简单：那位冒犯人的埃塞俄比亚人，要么吊死，要么枪毙，然后烤熟。杂货铺兼邮局的对面立着一根五英尺来高的粗铁桩，凡是黑人都在那上头烧。桩的一侧有一长溜用锤子凿子敲出来的豁口，每一道豁口记着一个被超度的黑人。这根铁桩是本地一景，本地热心人士常带着情有可原的乡土自豪指给外乡人看。睿智的老头儿们常常一边啐着烟草汁一边说：快活山唯一的黑人问题，就是难得抓着足够多的含的儿孙，好给这地方解解闷。
 黑人统统绝迹的消息——不光是从他们这个州，而是从整个国家——传来时，快活山的居民们自然都真心惋惜。他们眼看着一项古老公例的习俗就此消亡。如今能给他们提神的，只剩下老派宗教，还有大型奋兴布道会之后必然立刻跟进的偷偷摸摸的性狂欢了。
 于是这些淳朴的乡下人带着新的热忱皈依了宗教。县里有好几座教堂：卫理公会的、浸信会的、坎贝尔派的，当然，还有圣滚教的。
@@ -5269,7 +5265,7 @@ No one had any difficulty in understanding the new faith. No music was allowed b
 
 这最后一种，会众其实最多。可人们渴求新东西，嫌那些老教会都太温吞。他们要一种更有劲的信仰，一种配得上烈性玉米烧酒的信仰——这酒人人都在灌，尽管他们个个都是铁杆的禁酒派。
 有社会需求，就会有应运而生的角色，快活山自不例外。几个星期前的一天，镇上来了一位亚历克斯·麦克菲尔牧师（Rev. Alex McPhule），自称是一种新信仰——真信仰——的开山祖师，这信仰能救众人脱离那恶者的诡计。他说，别的教会全砸了；别的教会都软掉了，正跟无神论和现代主义调情——照麦克菲尔牧师的说法，这俩本是同一路货。他告诉他们，某年一个夏天的傍晚，他在默里迪恩因为作孽放荡病倒在床，上帝的一位天使降临，吩咐他改邪归正，到世上去传基督之爱的真信仰。他自然满口应承，于是天使把右掌按在麦克菲尔牧师的额头上，他浑身的病痛苦恼登时一扫而空。
-快活山和左近的居民听得如痴如醉、肃然起敬。这人诚恳，能说会道，而且明摆着是个诺迪克人。他又高又瘦，两条腿微微罗圈，一头蓬乱的红头发，一双狂野的蓝眼睛，瘪脸颊，长下巴，两条猿猴似的长胳膊——他讲道时上下抡将起来，煞是威风。他的故事在乡下人听来头头是道，第一场布道会便人如潮涌，开在离镇约一英里一处风景如画的天然圆形剧场里。
+快活山和左近的居民听得如痴如醉、肃然起敬。这人诚恳，能说会道，而且明摆着是个北欧人。他又高又瘦，两条腿微微罗圈，一头蓬乱的红头发，一双狂野的蓝眼睛，瘪脸颊，长下巴，两条猿猴似的长胳膊——他讲道时上下抡将起来，煞是威风。他的故事在乡下人听来头头是道，第一场布道会便人如潮涌，开在离镇约一英里一处风景如画的天然圆形剧场里。
 新信仰一点也不难懂。除了唱歌和敲木盆底，什么音乐都不许有。没有椅子，人人围成圆圈席地而坐，麦克菲尔牧师居中。这位圣者会即兴起个头唱起来，不一会儿就带着信众跟他唱，一齐左右摇摆。然后他会猛地刹住，来一篇老式的地狱之火加末日诅咒的布道，魔鬼、硫磺、奸淫、朗姆酒，还有各色邪恶，轮番挑大梁。
 
 ===Original===
@@ -5281,9 +5277,9 @@ With all the good fortune that had come to the Rev. McPhule as a result of enga
 
 ===Chinese===
 
-讲到最来劲的地方，他会眼珠上翻望天，嘴角挂沫，手脚并用地满地爬，挨个拥抱会众，尤其是那些胸脯丰满的大娘大婶。这便是众人效仿的信号。姊妹弟兄们又是亲嘴、又是搂抱、又是打滚，嘴里还喊个不停：“基督就是爱！……爱基督！……啊，在耶稣的怀抱里欢畅吧！……啊，耶稣，我的心肝！……天上的父啊！”这类布道会常挑最黑的夜里举行，礼拜场所只靠几支松明子照着，昏昏惨惨。由于这些火把总在搂抱打滚开始时恰到好处地烧完，新信仰很快便兴旺起来。
+讲到最来劲的地方，他会眼珠上翻望天，嘴角挂沫，手脚并用地满地爬，挨个拥抱会众，尤其是那些胸脯丰满的大娘大婶。这便是众人效仿的信号。姊妹弟兄们又是亲嘴、又是搂抱、又是打滚，嘴里还喊个不停：「基督就是爱！……爱基督！……啊，在耶稣的怀抱里欢畅吧！……啊，耶稣，我的心肝！……天上的父啊！」这类布道会常挑最黑的夜里举行，礼拜场所只靠几支松明子照着，昏昏惨惨。由于这些火把总在搂抱打滚开始时恰到好处地烧完，新信仰很快便兴旺起来。
 没过多久，快活山人就觉得，给亚历克斯·麦克菲尔牧师什么好东西都不为过了。家家都为他敞着门。教士老爷们向来格外讨女士们喜欢，他也不例外。男人们下地干活的时候，这位上帝的人便挨家挨户登门，用基督的讯息宽慰女眷。他是个单身汉，这类教牧出诊自然格外频繁。
-亚历克斯·麦克菲尔牧师还在他那间小木屋里单独接见病人、罪人和害神经质的。他在屋里设了一座祭坛，坛面是旧五斗柜上拆下来的白色大理石台面。祭坛四周画着些奇形怪状的人像，一望便知出自这位布道者之手；祭坛后头的墙上挂着一大幅白油布，上面画着一只巨眼。来求解脱的罪人奉命一面认罪许愿，一面死盯着那只眼睛。祭坛上供着一部装订粗陋、约莫三英寸厚的手稿，这便是爱基督会的“圣经”，麦克菲尔牧师声称是奉耶稣基督亲口吩咐写的。登门的多数是中年主妇，还有腺样体肥大、神经兮兮的姑娘。没有一个不满载而归的。
+亚历克斯·麦克菲尔牧师还在他那间小木屋里单独接见病人、罪人和害神经质的。他在屋里设了一座祭坛，坛面是旧五斗柜上拆下来的白色大理石台面。祭坛四周画着些奇形怪状的人像，一望便知出自这位布道者之手；祭坛后头的墙上挂着一大幅白油布，上面画着一只巨眼。来求解脱的罪人奉命一面认罪许愿，一面死盯着那只眼睛。祭坛上供着一部装订粗陋、约莫三英寸厚的手稿，这便是爱基督会的「圣经」，麦克菲尔牧师声称是奉耶稣基督亲口吩咐写的。登门的多数是中年主妇，还有腺样体肥大、神经兮兮的姑娘。没有一个不满载而归的。
 主的事工给麦克菲尔牧师带来这许多鸿运，他仍旧不知足。每回经过一座浸信会、卫理公会或者圣滚教的教堂，嫉妒和野心就在他心里直往上涌。他要全县的人都进他的羊圈。他要把上帝的工干得如此漂亮，叫别的教堂统统歇业。
 
 ===Original===
@@ -5301,8 +5297,8 @@ At last the great day had arrived.
 他知道，要做到这一步，非得有一道上天的神谕不可。唯有那个才镇得住他们。
 他在布道会上开始放风，说将有天兆从天而降，好折服一切心存疑窦的和不信的，比如卫理公会和浸信会的教徒。他的羊群很快盼得神经都绷紧了，可是主不知怎的，迟迟不应允他这位左膀右臂的祷告。
 麦克菲尔牧师纳闷起来：自己到底哪里冒犯了全能的上帝？他在卧房的清静里长久而热切地祷告——没客人的时候——可天兆迟迟不至。这位布道者心想，也许得来一场大动静，比他办的这些布道会更大的动静，才能引得耶稣垂目。后来有一天，有人给他捎来一份《警告报》（*The Warning*），他一读，主意来了。主啊，你要是肯赏我一个黑鬼，好叫我的会众吊死他，那该多好！那才真真是麦克菲尔牧师法力无边的铁证。
-他祷告得愈发虔诚，可非洲后裔一个也没露面。两天后的夜里，他正坐在祭坛前，双手捧着他的“圣经”，一只蝙蝠从窗口飞了进来，绕着屋子疾飞一圈，又飞了出去。麦克菲尔牧师感觉得到它翅膀扇起的风。他直挺挺站起来，水汪汪的蓝眼睛里透着狂气，尖声喊道：“天兆！天兆！哦，荣耀归主！主应了我的祷告！哦，感谢上帝！天兆！天兆！”喊完他天旋地转，眼前发黑，抽搐着栽倒在祭坛上，人事不省。
-第二天，他在快活山四处讲起头天夜里的际遇。他告诉张着嘴发愣的乡亲：主的使者从窗口飞进屋来，落在他的“圣经”上，亲吻他的额头，宣告主必应允他的祷告，降下天兆。为证实此事，麦克菲尔牧师亮出额头上一块红斑——那是他的脑袋磕在大理石坛面上磕出来的，他却说那是主的使者吻过的地方。
+他祷告得愈发虔诚，可非洲后裔一个也没露面。两天后的夜里，他正坐在祭坛前，双手捧着他的「圣经」，一只蝙蝠从窗口飞了进来，绕着屋子疾飞一圈，又飞了出去。麦克菲尔牧师感觉得到它翅膀扇起的风。他直挺挺站起来，水汪汪的蓝眼睛里透着狂气，尖声喊道：「天兆！天兆！哦，荣耀归主！主应了我的祷告！哦，感谢上帝！天兆！天兆！」喊完他天旋地转，眼前发黑，抽搐着栽倒在祭坛上，人事不省。
+第二天，他在快活山四处讲起头天夜里的际遇。他告诉张着嘴发愣的乡亲：主的使者从窗口飞进屋来，落在他的「圣经」上，亲吻他的额头，宣告主必应允他的祷告，降下天兆。为证实此事，麦克菲尔牧师亮出额头上一块红斑——那是他的脑袋磕在大理石坛面上磕出来的，他却说那是主的使者吻过的地方。
 快活山的淳朴百姓，几乎没有例外，都认定麦克菲尔牧师在天上的衙门里说得上话。他们又紧张又巴望，开口闭口全是天兆。人人绷着劲儿等定在大选日的那场大布道会，热切指望主到时候兑现。
 伟大的日子终于到了。
 
@@ -5329,7 +5325,7 @@ Oh, Glory Hallelujah! We must save this race.
 
 四乡的善男信女，骑马的骑马，坐农用大车的坐大车，还有开着一辆辆泥壳斑驳的破福特的，从四面八方涌来。不少人没听说过去这二十四小时里的变故，还停下来给吉文斯和斯诺布克拉夫特投上一票，可大多数人径直涌向那片要讲道的圣林。
 亚历克斯·麦克菲尔牧师望着一圈套一圈仰起来的脸，心里暗自得意。他看得出，他们正渴着要痛饮他的智慧之言，要被提举超升。他满意地注意到，会众里有不少生面孔，这表明他的法力正在见长。他忐忑地抬眼望了望湛蓝的天。天兆会来吗？主会应他的祷告吗？他又默祷了一遍，随即开始办正事。
-他今天好不威风。他裹着一袭白色长袍，左胸口一个大红十字，瞧着竟像古时的一位先知。他在被人挤得密不透风的小圆场里走来走去，前俯后仰，抡着胳膊，摇着脑袋，眼珠乱转，把天使降临的故事第五十遍讲了一遍。此人是天生的戏子，嗓音里自带上帝的仆人、法庭传令官和独立日演说家通用的那种坟头腔。头一排蹲着快活山真信仰唱诗班——八位年轻姑娘，敲木盆的雅布罗老头灰白着脑袋夹在里头。她们隔三差五地呻吟一声、应一声“阿门”、喊一声“是的，主啊”。
+他今天好不威风。他裹着一袭白色长袍，左胸口一个大红十字，瞧着竟像古时的一位先知。他在被人挤得密不透风的小圆场里走来走去，前俯后仰，抡着胳膊，摇着脑袋，眼珠乱转，把天使降临的故事第五十遍讲了一遍。此人是天生的戏子，嗓音里自带上帝的仆人、法庭传令官和独立日演说家通用的那种坟头腔。头一排蹲着快活山真信仰唱诗班——八位年轻姑娘，敲木盆的雅布罗老头灰白着脑袋夹在里头。她们隔三差五地呻吟一声、应一声「阿门」、喊一声「是的，主啊」。
 故事讲完，布道者扯开又嘶又哑的鼻音唱起来：
 
 > 我来到快活山，救你们脱离罪愆，
@@ -5363,16 +5359,16 @@ He will send the Sign.”
 
 雅布罗老头敲着木盆，姊妹们摇来摆去，跟着她们的牧师唱和，会众齐声加入。
 突然，麦克菲尔牧师收住话头，瞪着一排排紧绷绷仰起的脸，朝太阳伸出长长的双臂，喊道：
-“它会来的，我告诉你们。是的，主啊，天兆会来——呃。我知道我的主活着，天兆会来——呃。只要——呃——你们有信心——呃。哦，耶稣——呃。弟兄们，姊妹们——呃。只要有信心——呃——主——呃——就会应允你们的祷告。……哦，基督——呃。哦，小耶稣——呃。……哦，上帝——呃——应允我们的祷告吧。……拯救我们——呃。降下天兆给我们。……”
-会众跟着他喊“降下天兆给我们！”接着他又即兴编起一首圣歌：
+「它会来的，我告诉你们。是的，主啊，天兆会来——呃。我知道我的主活着，天兆会来——呃。只要——呃——你们有信心——呃。哦，耶稣——呃。弟兄们，姊妹们——呃。只要有信心——呃——主——呃——就会应允你们的祷告。……哦，基督——呃。哦，小耶稣——呃。……哦，上帝——呃——应允我们的祷告吧。……拯救我们——呃。降下天兆给我们。……」
+会众跟着他喊「降下天兆给我们！」接着他又即兴编起一首圣歌：
 
-> “他必降下天兆，
+> 「他必降下天兆，
 
 > 哦，他必降下天兆，
 
 > 慈爱的小耶稣基督，
 
-> 他必降下天兆。”
+> 他必降下天兆。」
 
 ===Original===
 
@@ -5390,17 +5386,17 @@ As they started toward the little settlement, they heard shouts and singing on t
 
 ===Chinese===
 
-这节词他唱了一遍又一遍，众人跟着唱，声浪惊天动地。随后麦克菲尔牧师一声刺耳的尖叫，手脚着地，在人堆里窜来窜去，挨个搂过去，嘴里喊着：“基督就是爱！……他要降下天兆！……哦，耶稣！降天兆给我们！”众人的喊声同他的搅作一团，正午的太阳底下，绿墙般的树林里，一场亲嘴搂抱打滚的群戏就此铺开。
+这节词他唱了一遍又一遍，众人跟着唱，声浪惊天动地。随后麦克菲尔牧师一声刺耳的尖叫，手脚着地，在人堆里窜来窜去，挨个搂过去，嘴里喊着：「基督就是爱！……他要降下天兆！……哦，耶稣！降天兆给我们！」众人的喊声同他的搅作一团，正午的太阳底下，绿墙般的树林里，一场亲嘴搂抱打滚的群戏就此铺开。
 ---
-日头快到头顶的时候，阿瑟·斯诺布克拉夫特先生和塞缪尔·巴格里博士，一身不伦不类的衣裳、一脸一身黑，正沿着尘土飞扬的大路跋涉，指望走的方向有个镇子。他们已经走了三个钟头，一路绕着孤零零的农户和小木屋，指望走到个能搭上火车的地方。在摔烂的飞机旁边干转悠了两三个钟头之后，他们才攒够勇气上了大路。忽然，两人从一道路基高处望见好大一片房舍，心头一喜，喜里又掺着惶恐。
-“那儿有个镇子，”斯诺布克拉夫特喊道，“来，把这身该死的玩意儿从脸上洗掉。那儿八成有电报局。”
-“哦，你疯了吧，”巴格里哀求道，“这层黑油一洗，咱们就完了。到这会儿，咱们的事全国都传遍了，密西西比也不例外。就这么进去，装成黑鬼，我敢打赌人家准好好待咱们。咱们又不用久待。咱们的照片贴遍了全国，跑到这种偏执和无知的窝子里顶着白脸露面，那是自己找死。”
-“嗯，兴许你说得对。”斯诺布克拉夫特勉强认了。他巴不得把这层鞋油从皮肤上洗掉。两人一路走来汗如雨下，汗水混着黑油，说不出的难受。
+日头快到头顶的时候，亚瑟·斯诺布克拉夫特先生和塞缪尔·布热里博士，一身不伦不类的衣裳、一脸一身黑，正沿着尘土飞扬的大路跋涉，指望走的方向有个镇子。他们已经走了三个钟头，一路绕着孤零零的农户和小木屋，指望走到个能搭上火车的地方。在摔烂的飞机旁边干转悠了两三个钟头之后，他们才攒够勇气上了大路。忽然，两人从一道路基高处望见好大一片房舍，心头一喜，喜里又掺着惶恐。
+「那儿有个镇子，」斯诺布克拉夫特喊道，「来，把这身该死的玩意儿从脸上洗掉。那儿八成有电报局。」
+「哦，你疯了吧，」布热里哀求道，「这层黑油一洗，咱们就完了。到这会儿，咱们的事全国都传遍了，密西西比也不例外。就这么进去，装成黑鬼，我敢打赌人家准好好待咱们。咱们又不用久待。咱们的照片贴遍了全国，跑到这种偏执和无知的窝子里顶着白脸露面，那是自己找死。」
+「嗯，兴许你说得对。」斯诺布克拉夫特勉强认了。他巴不得把这层鞋油从皮肤上洗掉。两人一路走来汗如雨下，汗水混着黑油，说不出的难受。
 他们刚朝那片小小的聚落走去，忽听得左边传来喊声和歌声。
-“那是什么？”巴格里博士叫道，停下脚步细听。
-“像是在开野营布道会，”斯诺布克拉夫特答道，“但愿是。这帮人保管会好好待咱们。这儿的乡下人有一样好处：个个是货真价实、真心实意的基督徒。”
-“我看往人堆里凑不妥，”统计学家警告道，“人一多，什么事都保不齐。”
-“哦，闭嘴，走吧！”斯诺布克拉夫特喝道。
+「那是什么？」布热里博士叫道，停下脚步细听。
+「像是在开野营布道会，」斯诺布克拉夫特答道，「但愿是。这帮人保管会好好待咱们。这儿的乡下人有一样好处：个个是货真价实、真心实意的基督徒。」
+「我看往人堆里凑不妥，」统计学家警告道，「人一多，什么事都保不齐。」
+「哦，闭嘴，走吧！」斯诺布克拉夫特喝道。
 
 ===Original===
 
@@ -5419,17 +5415,17 @@ The crowd paused. Even Rev. McPhule seemed convinced.
 
 ===Chinese===
 
-“你的话我听得够多了。要不是你，咱们哪来这许多麻烦。统计！呸！”
-两人斜插过田野，朝歌声处走去。不一会儿便到了沟壑边，朝下望见那群会众。几乎同时，面朝这边的几个人瞧见了他们，嚷起来：“天兆！瞧！黑鬼！赞美上帝！天兆！吊死他们！”旁人跟着喊成一片。麦克菲尔牧师撒开一位丰腴的姊妹，瞪圆眼睛，直挺挺站起来。他的祷告应验了！“吊死他们！”他怒吼。
-“咱们最好快离开这儿。”巴格里抖着说。
-“嗯。”斯诺布克拉夫特应道，那群人已经朝他们移动过来。
+「你的话我听得够多了。要不是你，咱们哪来这许多麻烦。统计！呸！」
+两人斜插过田野，朝歌声处走去。不一会儿便到了沟壑边，朝下望见那群会众。几乎同时，面朝这边的几个人瞧见了他们，嚷起来：「天兆！瞧！黑鬼！赞美上帝！天兆！吊死他们！」旁人跟着喊成一片。麦克菲尔牧师撒开一位丰腴的姊妹，瞪圆眼睛，直挺挺站起来。他的祷告应验了！「吊死他们！」他怒吼。
+「咱们最好快离开这儿。」布热里抖着说。
+「嗯。」斯诺布克拉夫特应道，那群人已经朝他们移动过来。
 翻篱笆、钻树丛、跨沟坎，两人一路狂奔，这份不习惯的营生累得他们直喘粗气；麦克菲尔牧师带着他热情高涨的羊群穷追不舍。
-那群人慢慢追近这两位弗吉尼亚贵族。巴格里博士绊了一跤，摊开四肢摔在地上，十几个男女扑到他身上，他朝着撒腿飞奔的斯诺布克拉夫特高声呼救。瘦长的斯诺布克拉夫特兀自奔逃，可麦克菲尔牧师和几个很快就赶上了他。
+那群人慢慢追近这两位弗吉尼亚贵族。布热里博士绊了一跤，摊开四肢摔在地上，十几个男女扑到他身上，他朝着撒腿飞奔的斯诺布克拉夫特高声呼救。瘦长的斯诺布克拉夫特兀自奔逃，可麦克菲尔牧师和几个人很快就赶上了他。
 两人一路抗议着被押往快活山。兴高采烈的村民们在凯旋途中又是掐又是拽，还嬉皮笑脸地捶他们踢他们。他们的苦苦哀求，谁也不睬。快活山等一个可以私刑处置的黑人，等得实在太久了。如今主既然应了祷告，善男信女们还能犹豫吗？
-巴格里哭了，斯诺布克拉夫特许下大笔钱财换他们的自由。钱收下了，也分掉了，人却没放。两人一口咬定自己不是黑人，换来的只是一顿棍棒。
+布热里哭了，斯诺布克拉夫特许下大笔钱财换他们的自由。钱收下了，也分掉了，人却没放。两人一口咬定自己不是黑人，换来的只是一顿棍棒。
 这支欢腾的队伍终于来到快活山杂货铺兼邮局前那根久违了的铁桩跟前。斯诺布克拉夫特先生一望见那根桩子，就猜到了它的用处。必须马上想辙。
-“我们不是黑鬼，”他朝人群喊道，“扒了我们的衣裳瞧瞧。你们亲眼看看。我的上帝！别私刑弄死白人。我们跟你们一样，是白人。”
-“是啊，诸位先生，”巴格里博士哭喊道，“我们真是白人。我们刚在默里迪恩参加化装舞会回来，飞机摔了。你们不能这么干。我跟你们说，我们是白人。”
+「我们不是黑鬼，」他朝人群喊道，「扒了我们的衣裳瞧瞧。你们亲眼看看。我的上帝！别私刑弄死白人。我们跟你们一样，是白人。」
+「是啊，诸位先生，」布热里博士哭喊道，「我们真是白人。我们刚在默里迪恩参加化装舞会回来，飞机摔了。你们不能这么干。我跟你们说，我们是白人。」
 人群迟疑了。连麦克菲尔牧师似乎也被说动了。
 
 ===Original===
@@ -5452,17 +5448,17 @@ The crowd came closer. Buggerie protested that he was really white but it was of
 
 几双急切的手扒掉两人的衣裳，露出底下惨白的皮肤。仇恨登时换成了赔罪。两人被领到杂货铺，获准洗掉鞋油，人群略带失望地围在四周，不知如何是好。他们觉得被坑了。害他们空欢喜一场，总得有人顶罪。他们开始拿眼睛剜麦克菲尔牧师。牧师心虚地四下张望。
 就在这越来越紧的当口，一辆老掉牙的福特突突突开到人群边上，一个小伙子跳下车，挥着一张报纸。
-“瞧这儿！”他嚷道。“查明啦，那帮该死的民主党候选人是黑鬼。瞧：吉文斯和斯诺布克拉夫特。这就是他俩的相片。昨儿夜里他们要不坐飞机跑喽，早叫人吊死了。”男女老少把他围了个水泄不通，听他念民主党正副旗手出逃的新闻。众人面面相觑，对着那两位销声匿迹的候选人一通咒骂。
-洗涮一新、神清气爽的阿瑟·斯诺布克拉夫特先生和塞缪尔·巴格里博士，一人叼着一支五分钱的雪茄（铺子里卖的顶贵的一种），重新在杂货铺廊子上露面。死里逃生，两人大大松了口气。
-“我说什么来着，没人认得出咱们。”斯诺布克拉夫特低声说，口气里带着轻蔑。
-“你们两位到底是什么人？”麦克菲尔牧师冷不丁出现在他们肘边，手里捏着那张报纸。人群屏息看着。
-“呃——呃，我——是——呃——那个，就是说……”斯诺布克拉夫特结巴起来。
-“这不就是你的相片吗？”布道者指着报纸头版的画像，声若洪钟。
-“呃，不是，”斯诺布克拉夫特扯谎，“不过——不过长得是有点像我，是不是？”
-“可不，像得很！”麦克菲尔牧师疾言厉色道，“而且这*就*是你！”
-“不，不，不，那不是我，”盎格鲁-撒克逊协会主席喊道。
-“就是你，”麦克菲尔吼道，人群朝这两个倒霉蛋围拢过来。“照这张报上说的，你就是个黑鬼，报纸可不撒谎。”他转身吩咐信徒：“拿下。跟我料的一样，他们就是黑鬼。主的旨意必得成全。黑鬼还想挂着民主党的名头竞选，成什么话！”
-人群越逼越近。巴格里辩白自己真是白人，全然无用。
+「瞧这儿！」他嚷道。「查明啦，那帮该死的民主党候选人是黑鬼。瞧：吉文斯和斯诺布克拉夫特。这就是他俩的相片。昨儿夜里他们要不坐飞机跑喽，早叫人吊死了。」男女老少把他围了个水泄不通，听他念民主党正副旗手出逃的新闻。众人面面相觑，对着那两位销声匿迹的候选人一通咒骂。
+洗涮一新、神清气爽的亚瑟·斯诺布克拉夫特先生和塞缪尔·布热里博士，一人叼着一支五分钱的雪茄（铺子里卖的顶贵的一种），重新在杂货铺廊子上露面。死里逃生，两人大大松了口气。
+「我说什么来着，没人认得出咱们。」斯诺布克拉夫特低声说，口气里带着轻蔑。
+「你们两位到底是什么人？」麦克菲尔牧师冷不丁出现在他们肘边，手里捏着那张报纸。人群屏息看着。
+「呃——呃，我——是——呃——那个，就是说……」斯诺布克拉夫特结巴起来。
+「这不就是你的相片吗？」布道者指着报纸头版的画像，声若洪钟。
+「呃，不是，」斯诺布克拉夫特扯谎，「不过——不过长得是有点像我，是不是？」
+「可不，像得很！」麦克菲尔牧师疾言厉色道，「而且这*就*是你！」
+「不，不，不，那不是我，」盎格鲁-撒克逊协会主席喊道。
+「就是你，」麦克菲尔吼道，人群朝这两个倒霉蛋围拢过来。「照这张报上说的，你就是个黑鬼，报纸可不撒谎。」他转身吩咐信徒：「拿下。跟我料的一样，他们就是黑鬼。主的旨意必得成全。黑鬼还想挂着民主党的名头竞选，成什么话！」
+人群越逼越近。布热里辩白自己真是白人，全然无用。
 
 ===Original===
 
@@ -5476,7 +5472,7 @@ When all was in readiness, the people fell back and the Rev. McPhule, as master
 人群这下有了充分的由头，正好去干他们起先就想干的事。他们冲两人挥拳头、踢打，撕掉他们那身不伦不类的衣裳，搜他们的口袋，搜出了证明身份的卡片和文书；若不是麦克菲尔牧师沉得住气、临事不乱，真信仰爱基督会的信徒们早把这两个倒霉鬼大卸八块了。布道者拦住性子更躁的几个，坚持仪式要按照祖传的老规矩按部就班。
 于是莽撞的让位给了高明的。两人声嘶力竭地抗议着，被剥得精光，被几个健壮热心的雇农死死按住，在男女们魔鬼似的嚎叫声里，被折刀割掉了耳朵和阳物。这套粗刀手术做完，有个促狭鬼把两人的耳朵缝到了他们背上，然后放他们起身，叫他们跑。两人顾不得剧痛，都急着想抓住这个机会——什么都比这强。他们跌跌撞撞从人群闪开的口子里挤出去，想顺着尘土飞扬的大路逃命，鲜血顺着身子往下淌。才跑出几步，随着这位战斗牧师一声号令，六支左轮手枪一齐炸响，两个弗吉尼亚人在会众的哄堂大笑里一头栽进尘土。
 序幕演罢，两个还没断气的受难者被拾起来，拖到铁桩前，背贴背捆住。小男孩小女孩欢天喜地地拾细刨花、废纸、细枝和小树枝，他们得意的爹娘则搬来木头、木箱、煤油，还有苹果酒桶上拆下来的桶板。柴火在那两个哼哼不已的人四周越堆越高，直到只露出脑袋。
-一切齐备，人们退开，麦克菲尔牧师以司仪的身份点燃了柴堆。烈焰腾起，两个被火燎醒的懵懂人徒劳地挣拽着锁链。巴格里找回了嗓门，火焰舔上他肥厚的肉，他一声惨嚎接一声惨嚎。人群欢喜得又喊又跳，麦克菲尔牧师满面红光。火越烧越旺，把两个受难者整个吞没。柴火噼啪炸响，炙热逼得看客们连连后退。烤肉的香味在清朗的乡间空气里弥漫开来，多少鼻孔心虚地张大。
+一切齐备，人们退开，麦克菲尔牧师以司仪的身份点燃了柴堆。烈焰腾起，两个被火燎醒的懵懂人徒劳地挣拽着锁链。布热里找回了嗓门，火焰舔上他肥厚的肉，他一声惨嚎接一声惨嚎。人群欢喜得又喊又跳，麦克菲尔牧师满面红光。火越烧越旺，把两个受难者整个吞没。柴火噼啪炸响，炙热逼得看客们连连后退。烤肉的香味在清朗的乡间空气里弥漫开来，多少鼻孔心虚地张大。
 
 ===Original===
 
@@ -5490,13 +5486,13 @@ To a society that had been taught to venerate whiteness for over three hundred y
 ===Chinese===
 
 火焰渐渐熄下去，露出一根烧红的铁桩，撑着两具焦黑的躯壳。
-人群里有两三个漂白了皮肤的黑人，想起本族往昔吃过的苦头，本想上去帮那两人一把，可顾惜自家性命，忍住了。饶是这样，有些爱基督的信徒还是狠狠地打量他们，因为比起旁人来，他们瞧这场热闹的神情不够投入。这几个漂白黑人觉出这些疑问的眼光，便放声嚎叫起来，拿棍子戳烧着的尸身，朝尸身扔石头。这一番表演使他们重新讨得了欢心，把“他们不是百分之百美国人”的嫌疑洗刷得干干净净。
+人群里有两三个漂白了皮肤的黑人，想起本族往昔吃过的苦头，本想上去帮那两人一把，可顾惜自家性命，忍住了。饶是这样，有些爱基督的信徒还是狠狠地打量他们，因为比起旁人来，他们瞧这场热闹的神情不够投入。这几个漂白黑人觉出这些疑问的眼光，便放声嚎叫起来，拿棍子戳烧着的尸身，朝尸身扔石头。这一番表演使他们重新讨得了欢心，把「他们不是百分之百美国人」的嫌疑洗刷得干干净净。
 烧烤完毕，余烬凉透，麦克菲尔牧师羊群里胆大的几个冲到铁桩前，在两具尸身上摸索骨骼纪念品，比如食指、脚趾和牙齿。他们的牧师骄傲地看着。这是他毕生宏愿的加冕。明天，全美国每一家报纸都会登他的名字。上帝当真应了他的祷告。他把手插进口袋，摩挲着那张从斯诺布克拉夫特口袋里摸出来的一百美元钞票，再度感谢上苍，幸福到了顶点。
 
 如此这般，循环往复
 
-古西政府任期的最后日子里，美国医务总监朱尼厄斯·克鲁克曼博士发表了一部专著，论真正的白人与经“不再黑”法子变白的白人在皮肤色素上的差异。他在书里宣布——这话让多少美国人目瞪口呆——新造的高加索人几乎无一例外，都比老牌高加索人白上两到三个色度，而全国人口约有六分之一属于前一拨。老牌高加索人从来就算不上真正的白，只是一种浅淡的粉红，往下渐渐淡成沙色和红色。他指出，就连老牌高加索人害了白癜风，皮肤也会白得多。
-对一个三百多年来被教着敬奉白色的社会来说，这道宣告委实炸耳。要是黑人比白人还白，这世界还要成什么世界？上流社会里许多人开始对自己过分苍白的面色侧目而视起来。
+古西政府任期的最后日子里，美国医务总监朱尼厄斯·克鲁克曼博士发表了一部专著，论真正的白人与经「黑色终结」法子变白的白人在皮肤色素上的差异。他在书里宣布——这话让多少美国人目瞪口呆——新造的高加索人几乎无一例外，都比老牌高加索人白上两到三个色度，而全国人口约有六分之一属于前一拨。老牌高加索人从来就算不上真正的白，只是一种浅淡的粉红，往下渐渐淡成沙色和红色。他指出，就连老牌高加索人害了白癜风，皮肤也会白得多。
+对一个三百多年来一直被教导敬奉白色的社会来说，这道宣告委实炸耳。要是黑人比白人还白，这世界还要成什么世界？上流社会里许多人开始对自己过分苍白的面色侧目而视起来。
 
 ===Original===
 
@@ -5507,8 +5503,8 @@ The new Caucasians began to grow self-conscious and resent the curious gazes bes
 ===Chinese===
 
 倘若果真白到了家就是黑人血统的凭据、就是曾经身为贱民一员的印记，那可就得留神了，千万别白得过了头！
-克鲁克曼博士这本惊世骇俗的小册子，惹得全国重新检视起肤色的深浅来。星期天画报增刊上登起连篇累牍的文章，出自一帮对色素一窍不通的蹩脚写手的手笔。面色苍白而又没有蓝眼睛的人，开始被人窃窃私语。幽默周刊纷纷为这个全国人嘴边的话题出了专号。密西西比州的博什参议员眼看又要出来竞选，在《国会议事录》里好几处提起这事，发言当中点缀着阵阵“鼓掌”。一支流行歌曲《比白还白》被全国吹着口哨哼唱。此后几个月，劳工阶级里渐渐生出一种偏见，专拣肤色过分苍白的工友另眼相看。
-新造的高加索人开始心里发毛，恼恨公共场所里投向他们雪白面庞的好奇目光。他们给报纸写去愤怒的信，控诉他们越来越常吃的侮辱和歧视。他们强烈抗议雇主力图少付他们工钱、公共机构的管理人力图把他们隔离起来的做法。一个进见古西总统的代表团严词痛斥了这股社会风气，呼吁政府出面管一管。“打倒白肤色偏见联盟”（Down-With-White-Prejudice-League）由一个叫卡尔·冯·比尔徳的人创立——有人说，此人就是当年以黑人身份执掌全国社会平等联盟的那位比尔德博士。联盟在纽约时报广场一带设了办事处，邮件很快塞满了通稿，力证肤色过分苍白的人同谁都一样好，因此不该受压迫。一位卡滕·普罗德博士著书证明，社会一切传世的贡献都出自那些肤色并非过分苍白的种族，并指出，埃及和克里特文明登峰造极之时，挪威人和别的诺迪克民族还茹毛饮血呢。
+克鲁克曼博士这本惊世骇俗的小册子，惹得全国重新检视起肤色的深浅来。星期天画报增刊上登起连篇累牍的文章，出自一帮对色素一窍不通的蹩脚写手的手笔。面色苍白而又没有蓝眼睛的人，开始被人窃窃私语。幽默周刊纷纷为这个全国人嘴边的话题出了专号。密西西比州的博什参议员眼看又要出来竞选，在《国会议事录》里好几处提起这事，发言当中点缀着阵阵「鼓掌」。一支流行歌曲《比白还白》被全国吹着口哨哼唱。此后几个月，劳工阶级里渐渐生出一种偏见，专拣肤色过分苍白的工友另眼相看。
+新造的高加索人开始心里发毛，恼恨公共场所里投向他们雪白面庞的好奇目光。他们给报纸写去愤怒的信，控诉他们越来越常吃的侮辱和歧视。他们强烈抗议雇主力图少付他们工钱、公共机构的管理人力图把他们隔离起来的做法。一个进见古西总统的代表团严词痛斥了这股社会风气，呼吁政府出面管一管。「打倒白肤色偏见联盟」（Down-With-White-Prejudice-League）由一个叫卡尔·冯·比尔德的人创立——有人说，此人就是当年以黑人身份执掌全国社会平等同盟的那位比尔德博士。联盟在纽约时报广场一带设了办事处，邮件很快塞满了通稿，力证肤色过分苍白的人同谁都一样好，因此不该受压迫。一位卡滕·普罗德博士著书证明，社会一切传世的贡献都出自那些肤色并非过分苍白的种族，并指出，埃及和克里特文明登峰造极之时，挪威人和别的北欧民族还茹毛饮血呢。
 
 ===Original===
 
@@ -5522,11 +5518,11 @@ By the time President-Elect Hornbill was inaugurated, her Egyptienne Stain Shopp
 ===Chinese===
 
 汉登·穆特教授，那位著名的人类学家（他那部论述《阿伊努人中左撇子低能儿性生活》的通俗著作家喻户晓）宣布说，根据他对最苍白公民的长期研究，他确信这些人智力低人一等，他们的孩子在学校里应当同别的孩子隔开。穆特教授的研究结论被奉为权威，因为他足足苦干了三个星期来汇集数据。四个州的议会当即着手审议为苍白儿童另设学校的法案。
-上流社会开始四处寻摸变黑的路数。时新的玩法是到海滨花上几个钟头赤身晒太阳，再带着一身晒得浓浓的棕褐色赶回家来，对着自己黝黑的皮肤顾影自怜，在那些较苍白、因而也较不幸的同类跟前摆谱。美容铺子开始卖起名叫“黑粉”（*Poudre Nègre*）、“埃及粉”（*Poudre le Egyptienne*）和“非洲粉”（*L'Afrique*）的香粉。
-萨里·布兰丁太太（原哈莱姆的西瑟雷塔·布兰迪什夫人）先前在百老汇一家自助食堂的餐台帮工，瞧出机会来了，便着手钻研皮肤染色剂。她告了一星期假，泡在公共图书馆里啃这门学问，回来一看，一个刚打捷克斯洛伐克来的新人占住了她的位子。
+上流社会开始四处寻摸变黑的路数。时新的玩法是到海滨花上几个钟头赤身晒太阳，再带着一身晒得浓浓的棕褐色赶回家来，对着自己黝黑的皮肤顾影自怜，在那些较苍白、因而也较不幸的同类跟前摆谱。美容铺子开始卖起名叫「黑粉」（*Poudre Nègre*）、「埃及粉」（*Poudre le Egyptienne*）和「非洲粉」（*L'Afrique*）的香粉。
+萨里·布兰丁太太（原哈莱姆的西塞蕾塔·布兰迪什夫人）先前在百老汇一家自助食堂的餐台帮工，瞧出机会来了，便着手钻研皮肤染色剂。她告了一星期假，泡在公共图书馆里啃这门学问，回来一看，一个刚打捷克斯洛伐克来的新人占住了她的位子。
 不过布兰丁太太并不气馁。学问已在她手里，不出三四个星期，她就调出了一种能让皮肤染上经久不褪的浅棕色的染剂。这染剂在她年幼的女儿身上试验成功；成功到什么地步呢——小丫头涂上不满一个月，就有一位年轻的百万富翁向她求婚。
-左邻右舍的年轻姑娘人人获赠免费试用。布兰丁太太的染剂大行其道，名声在她那一方越叫越响。她在自家前屋开了间铺子，很快从清早到深夜宾客盈门。这配方注册了专利，取名“布兰丁埃及染肤剂”。
-到当选总统霍恩比尔就职的时候，她的“埃及染肤连锁店”已星罗棋布遍布全国，她还赢了三场专利侵权官司。但凡有头有脸的，人人皮肤都染过。姑娘家要是没染，小伙子躲着走；小伙子要是没染，经济上、社交上都矮人一头。一张白脸变得稀罕得吓人。
+左邻右舍的年轻姑娘人人获赠免费试用。布兰丁太太的染剂大行其道，名声在她那一方越叫越响。她在自家前屋开了间铺子，很快从清早到深夜宾客盈门。这配方注册了专利，取名「布兰丁埃及染肤剂」。
+到当选总统霍恩比尔就职的时候，她的「埃及染肤连锁店」已星罗棋布遍布全国，她还赢了三场专利侵权官司。但凡有头有脸的，人人皮肤都染过。姑娘家要是没染，小伙子躲着走；小伙子要是没染，经济上、社交上都矮人一头。一张白脸变得稀罕得吓人。
 
 ===Original===
 
@@ -5538,6 +5534,6 @@ Dr. Crookman smiled wearily and passed the section to his wife.
 ===Chinese===
 
 整个美国千真万确、满腔热忱地装了一脑袋黑白混血。
-仿冒布兰丁太太发明的东西，像坟地里的野草一样疯长。两年之间，就有十五家公司在制造五花八门的染色剂和人造晒黑膏。到后来，连“祖鲁棕”（Zulu Tan）也在时髦圈里成了风尚，常见一位娇滴滴的小姐在橱窗跟前站定，拿炭往脸上扑。佛罗里达和加利福尼亚那些一心招徕上流社会的高明度假庄主，特地从非洲雇来天生黑肤的泳装女郎，直到白人妇女群起抗议，说这营生危及家庭生活。
-一个星期天的早晨，医务总监克鲁克曼翻着他心爱报纸的画页增刊，看见一张照片：一群快活的美国人，穿着最新式的暴露泳装，陈列在戛纳的沙滩上。他在人群里认出了汉克·约翰逊、查克·福斯特、邦尼·布朗和他那真黑人的妻子、前帝国大巫师吉文斯和吉文斯太太，还有马修和海伦·费希尔。他注意到，他们个个都跟在他们脚边沙坑里玩土的小马修·克鲁克曼·费希尔一样黑。
+仿冒布兰丁太太发明的东西，像坟地里的野草一样疯长。两年之间，就有十五家公司在制造五花八门的染色剂和人造晒黑膏。到后来，连「祖鲁棕」（Zulu Tan）也在时髦圈里成了风尚，常见一位娇滴滴的小姐在橱窗跟前站定，拿炭往脸上扑。佛罗里达和加利福尼亚那些一心招徕上流社会的高明度假庄主，特地从非洲雇来天生黑肤的泳装女郎，直到白人妇女群起抗议，说这营生危及家庭生活。
+一个星期天的早晨，医务总监克鲁克曼翻着他心爱报纸的画页增刊，看见一张照片：一群快活的美国人，穿着最新式的暴露泳装，置身于戛纳的沙滩上。他在人群里认出了汉克·约翰逊、查克·福斯特、邦尼·布朗和他那真黑人的妻子、前帝国大巫师吉文斯和吉文斯太太，还有马修和海伦·费舍尔。他注意到，他们个个都跟在他们脚边沙坑里玩土的小马修·克鲁克曼·费舍尔一样黑。
 克鲁克曼博士疲惫地笑了笑，把画页递给了妻子。

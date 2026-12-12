@@ -98,6 +98,7 @@ At six o’clock the next morning we left for Lerai, servants and baggage and al
 Be sure we had taken possession within the hour.
 
 ===Chinese===
+
 末了：
 
 「把文书备好，」曼塞尔说着陷进一把椅子，掏出钞票。「我先给你三百镑，作购价的定金；埃利斯若照样买下去，这笔钱退还给我。」
@@ -107,8 +108,6 @@ Be sure we had taken possession within the hour.
 第二天清早六点，我们带着仆人、行李，连人带物，坐上那两辆汽车，往勒拉（Lerai）进发。当夜宿在客栈；第二天，邮政局长奉萨尔茨堡方面的指示，把瓦根斯堡的钥匙送来交给我们。
 
 不出一个钟头，我们便已接管了堡子，这还用说么。
-
----
 
 ===Original===
 To pick our quarters was plainly the first thing to do, and, after a short consideration, we decided to use the kitchen and servants’ hall. These were both spacious, and looked not into the courtyard, but on to the woods and meadows towards the great well. They were served by a decent hall, with a house door at either end, and a passage led into the stables by way of a harness-room. All this was very convenient. As well as possessing a certain privacy, the rooms were easy of access and could be approached directly from either side of the mansion: once within the stables, the cars would be under our hand; and, whether they were in the kitchen or in the harness-room, where it was arranged they should sleep, our servants would never be more than a few steps away.
@@ -328,9 +327,10 @@ Hanbury was asleep, Mansel was reading *Lockhart’s Life of Scott*﻿—without
 When I told Mansel, he nodded and said he was glad.
 
 ===Chinese===
-午饭一过，我们在露台上小坐片刻，头顶是菩提树的浓荫。
 
-汉伯里睡着了；曼塞尔在读*洛克哈特的《司各特传》*——他说，出门他从不离它，因为它是人心所能有的最好的东道主——我则懒懒地望着对面的山野，忽见远处有一片雾似的什么东西。我刚留意到，它便没了；我心中一亮：那必是尘土。我立刻起身，抓过望远镜；好在路在何处我早心中有数，正好看见一辆篷车一闪而过，往南去了。
+午饭一过，我们在露台上小坐片刻，头顶是椴树的浓荫。
+
+汉伯里睡着了；曼塞尔在读*洛克哈特的《司各特传》*——他说，出门他从不离它，因为它是人心所能有的最好的东道主——我则懒懒地望着对面的山野，忽见远处有一片雾似的什么东西。我刚留意到，它便没了；我心中一亮：那必是尘土。我立刻起身，抓过望远镜；好在路在何处我早心中有数，正好看见一辆封闭汽车一闪而过，往南去了。
 
 我告诉了曼塞尔；他点点头，说他高兴。
 
@@ -344,11 +344,12 @@ Presently the closed car appeared beyond the river, and when I reported this, Ma
 Then Mansel spoke to us all.
 
 ===Chinese===
+
 「早该来了，」他说。「他们今天再不露面，我心里就要不安稳了。我喜欢对面的人做那种一眼看得穿的事。」
 
 说罢他合上那卷书，叫我等那辆车到了我们初见瓦根斯堡的那处地方便告诉他，随即站起身，倒背着手，昂着头，在院子里踱起步来。
 
-不多时，那辆篷车在河那边出现了；我一报信，曼塞尔便唤齐了仆人，我又推醒汉伯里，把眼下的动静告诉他。
+不多时，那辆封闭汽车在河那边出现了；我一报信，曼塞尔便唤齐了仆人，我又推醒汉伯里，把眼下的动静告诉他。
 
 于是曼塞尔对大伙说话。
 
@@ -402,6 +403,7 @@ When Ellis replied, his voice was shaking, and his speech thick with wrath.
 “Oh, are you my landlord?” said Mansel. “Because, if you are, you can help me to clean out your well. It seems to have been used as a cemetery, and I didn’t come here to get typhoid.”
 
 ===Chinese===
+
 汽车在露台上停稳，我们听见他们下车；可有片刻工夫，他们只在彼此交谈，仿佛没有看见曼塞尔，只当院子里空无一人。
 
 这时：
@@ -412,7 +414,7 @@ When Ellis replied, his voice was shaking, and his speech thick with wrath.
 
 「有的，」他说，「有的。你可以麻利儿从我的地皮上滚蛋。那倒省得我费事赶你。」
 
-「哦，原来你是我的业主？」曼塞尔说。「那正好，你既是我业主，就请你出力，把你这口井给我淘干净。看来它是被人拿当过坟地的，我总不是到这儿来染伤寒的。」
+「哦，原来你是我的业主？」曼塞尔说。「那正好，你既是我业主，就请你出力，把你这口井给我淘干净。看来它是被人当坟地使过的，我总不是到这儿来染伤寒的。」
 
 ===Original===
 Ellis began to rave, but Rose Noble put him aside.
@@ -644,7 +646,8 @@ Mansel had knocked him down, and, pistol in hand, was flat against the trunk of 
 I thought the fellow would have fallen down in a fit, for all the blood in his body seemed to go into his face, which grew more black then red, and he put a hand to his throat as though he were choking.
 
 ===Chinese===
-没等哪个人喊出声、哪支枪打响，曼塞尔已经把他打翻在地，而且手持手枪，紧紧贴着方才罗斯·诺布尔靠着的那棵菩提树的树干。这样快的身手，我从未见过；说实在的，如今回想这一幕，我也不能凭良心说我记得它的细目：我分明在场看着，事情却在我知道它开始之前已经完了；我想在场的各位都同样被抢了先，因为埃利斯狂吼一声、一只手扑向胯间，中间仿佛隔了整整一世。
+
+没等哪个人喊出声、哪支枪打响，曼塞尔已经把他打翻在地，而且手持手枪，紧紧贴着方才罗斯·诺布尔靠着的那棵椴树的树干。这样快的身手，我从未见过；说实在的，如今回想这一幕，我也不能凭良心说我记得它的细目：我分明在场看着，事情却在我知道它开始之前已经完了；我想在场的各位都同样被抢了先，因为埃利斯狂吼一声、一只手扑向胯间，中间仿佛隔了整整一世。
 
 「别犯傻，」曼塞尔说，目光顺着枪管，直射进埃利斯的眼睛。跟着便是：「举起手来。」
 

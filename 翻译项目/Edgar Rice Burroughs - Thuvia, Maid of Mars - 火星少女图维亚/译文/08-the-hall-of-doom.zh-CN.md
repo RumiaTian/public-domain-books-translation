@@ -188,9 +188,10 @@ The girl glanced apprehensively about, first for signs of the return of the bowm
 The wall behind the dais was pierced by two small doorways, hidden by heavy hangings. Thuvia was running quickly towards one of these when she heard the clank of a warrior’s metal at the end of the apartment behind her.
 
 ===Chinese===
+
 图维亚惊呆了。弓手们哪儿去了？他们为何不放箭？这一切究竟是什么意思？
 
-刚才一瞬间，屋里还神秘地挤满武装的人，显然是受召来护卫他们的杰达克；可现在，她的所作所为明明摆在眼前，他们却又同来时一样神秘地消失了，只留她独自伴着他们君主的躯体——她的长剑锋刃，才送进过那躯体的肋间。
+刚才一瞬间，屋里还神秘地挤满武装的人，显然是受召来护卫他们的杰达克；可现在，她的所作所为明明摆在眼前，他们却又同来时一样神秘地消失了，只留她独自伴着他们君主的躯体——她那细长的利刃，才送进过那躯体的肋间。
 
 姑娘惶惶四顾，先看弓手有没有回转的迹象，再找有没有脱身的路。
 
@@ -242,11 +243,12 @@ She held up her crimsoned blade that he might see it.
 “No,” she said, “he did not harm me.”
 
 ===Chinese===
+
 卡托里斯已到她身旁。他目光一扫，厅内景象尽收眼底——瘫在地板上一动不动的杰达克——正朝隐蔽出口奔去的姑娘。
 
 「他伤着你了吗，图维亚？」他问。
 
-她举起染血的剑给他看。
+她举起染血的匕首给他看。
 
 「没有，」她说，「他没有伤我。」
 

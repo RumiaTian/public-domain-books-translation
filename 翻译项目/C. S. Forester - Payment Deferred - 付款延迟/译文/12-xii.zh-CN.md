@@ -1,5 +1,4 @@
-## XII
-
+## XII / XII
 ===Original===
 There is no solitude like that which one can find in a London suburb. It is desolate, appalling. The weeks that passed now found the Marbles lost in this solitude, and over them, like a constant menace, hung the unvoiced menace of a secret shared. The days they spent together in the tawdry rooms downstairs; the nights they spent together in the vast gilt bed in the front bedroom, but for all that they were each of them lonely and frightened. The weight of their secret prevented all conversation save that about the necessary commonplaces of housekeeping, and even this they restricted self-consciously to the uttermost minimum. They did not exchange a dozen words a day; they said nothing, did nothing; they thought about nothing save the one dreadful thing about which they dared not speak. The solitude of the suburbs which they experienced was theirs from choice; they had cut themselves off voluntarily from their neighbours, and the neighbours in turn withdrew from them, sneering to each other about Mrs. Marble’s unhappy new clothes and the gorgeous furniture that they could see through the lower windows at Number 53. But this isolation was hardly new and was easily borne; it was far otherwise with the spiritual separation that encompassed them each individually.
 They were living together alone in the tiny house; they were in each other’s society from choice﻿—they each soon found that they could not bear to have the other for long out of their sight﻿—but not once in weeks did their eyes meet. And never, never did they make any comment on their isolation.
@@ -68,9 +67,10 @@ Winnie sniffed.
 “No right,” she said, “when you’ve given me cold ham three times and pressed beef once in two days? Do you know tomorrow’s Christmas, and I don’t believe you’ve done anything yet towards it? And look at your clothes! It’s worse than the last time I came home. I’m sure that before I went back to school I left you all nicely rigged out. You had such a nice costumes, and﻿—and﻿—” This was a false step, for neither Winnie nor her mother was yet able to bear a reference to poor dead John, for whom Mrs. Marble had bought mourning with Winnie’s help last holiday.
 “Be quiet, do,” said Mrs. Marble, with tears in her eyes.
 ===Chinese===
+
 “这你不用管，”她说。“这是*我*的事，这是*我*的家，你无权过问。”
 温妮嗤了一声。
-“无权过问，”她说，“两天里你就给我吃了三顿冷火腿、一顿压制牛肉？你知道不知道，明天就是圣诞节了，我看你到如今什么都还没操办呢？再瞧瞧你这身衣裳！比我上回回家时还要糟。我敢说，我回学校之前，把你们个个都打扮得漂漂亮亮的。你们那时有那么好的衣裳，还有——还有——”这话可说岔了：一提起可怜的、死去的约翰（John），温妮和母亲如今都还承受不住——上个假期，马布尔太太还在温妮的参谋下为他置办过丧服呢。
+“无权过问，”她说，“两天里你就给我吃了三顿冷火腿、一顿压制牛肉？你知道不知道，明天就是圣诞节了，我看你到如今什么都还没操办呢？再瞧瞧你这身衣裳！比我上回回家时还要糟。我敢说，我回学校之前，把你从头到脚打扮得漂漂亮亮的。你那时有那么好的衣裳，还有——还有——”这话可说岔了：一提起可怜的、死去的约翰（John），温妮和母亲如今都还承受不住——上个假期，马布尔太太还在温妮的参谋下为他置办过丧服呢。
 “别说了，好不好，”马布尔太太说，眼里含着泪水。
 
 ===Original===

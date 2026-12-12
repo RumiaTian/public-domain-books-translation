@@ -84,10 +84,11 @@ Once more the three boys exerted their strength against the pipe and applied pre
 Slowly, the three cadets worked their way through the pile on the deck in front of the hatch opening and then started on the main pile in the opening itself. But as soon as they made a little progress on the main pile, the sand would fall right in again from the open hatch, and after two hours of steady work, the sand in front of the hatch still filled the entire opening. Their work had been all for nothing. They sat down for a rest.
 
 ===Chinese===
+
 “那好，咱们开挖，”汤姆说。他拎起一只空油脂桶，动手往里装沙。
 “你们俩负责装桶，我来倒。”阿斯特罗说。
 “行。”汤姆应了一声，继续用手扒沙。
-“给，用这个，汤姆，”罗杰递过来一只空的火星水容器。
+“给，用这个，汤姆，”罗杰递过来一只空的火星汽水容器。
 三名学员慢慢地对付掉舱门开口前甲板上的那堆沙，接着又去挖开口里的大堆。可大堆刚有一点进展，沙子便又从敞开的舱门里塌落进来。苦干了两个小时，舱门前的沙子依旧堵满整个开口。到头来全白忙一场。三人坐下来歇气。
 
 ===Original===
@@ -199,9 +200,10 @@ They called to Roger through the hose and told him to bring two more emergency l
 Standing on the deck beside his two unit-mates, Roger brushed himself off and smiled. “Well,” he said, “looks like we made it!”
 
 ===Chinese===
+
 “呸——呸——！”汤姆吐着渗进嘴里的沙子。“这罪我可再也不想受第二回了！”他拍打掉身上的沙，举起应急灯把甲板四下照了一圈。“瞧那儿！”他吃惊地说。“咱们要是接着往下挖，非得困在下面——”他顿了顿，瞥了一眼正咧嘴笑的阿斯特罗——“好长好长时间不可！”他把灯光对准从旅客休息舱敞开的舱门里流泻出来的沙。
 “快，”阿斯特罗催促，“把罗杰弄出来！”
-两人隔着软管朝罗杰喊话，叫他再带两盏应急灯和剩下的火星水来。三分钟后，「北极星号」小队又聚在了一起。
+两人隔着软管朝罗杰喊话，叫他再带两盏应急灯和剩下的火星汽水来。三分钟后，「北极星号」小队又聚在了一起。
 罗杰站在甲板上，挨着两位队友，掸掸身上的沙，笑了。“唔，”他说，“看样子，咱们总算出来了！”
 
 ===Original===

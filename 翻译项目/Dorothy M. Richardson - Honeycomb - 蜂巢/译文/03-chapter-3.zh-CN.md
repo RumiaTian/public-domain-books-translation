@@ -26,7 +26,7 @@ At lunch time the door at the far end of the dining-room stood open showing the 
 “Billy-billy,” said Mrs. Corrie, “oh, we’ll have some fun. We’ll *all* play.”
 
 ===Chinese===
-楼下正闹着一种异乎寻常的动静。米丽亚姆站在家庭教室门内听着。乔伊·班克斯（Joey Banks）女低音的笑声一阵阵涌上来，跳舞的脚步声，孩子们喊着一个个名字，科里太太（Mrs. Corrie）用她那含着笑的、飘忽的、白垩似的嗓音跟着复述。乔伊；乔伊准没有在蹦跳。她多半是坐在沙发上看他们，想心事。想想吧，他们居然为人要来这么兴奋。跟随便哪户普通人家一模一样。她走进家庭教室，心里默念着那些名字。“今天梅莉（Mélie）来……明天爸爸（Dad）和斯特普尔-克雷文先生（Mr. Staple-Craven）……礼拜天‘细高个’（the Bean-pole）来”……一个他们顶熟的人。也许是个高个子男人，也许是个高个子女人。……他们把宅子弄成春天，是因为有人要来。来的人会注意到宅子像春天吗？他们会*领会*吗？人们似乎什么都领会不了。他们会居高临下地照看那些花……他们本该欢喜得发狂；手拉着手，围着那些花跳舞。
+楼下正闹着一种异乎寻常的动静。米丽亚姆站在家庭教室门内听着。乔伊·班克斯（Joey Banks）女低音的笑声一阵阵涌上来，跳舞的脚步声，孩子们喊着一个个名字，科里太太（Mrs. Corrie）用她那含着笑的、飘忽的、白垩似的嗓音跟着复述。乔伊；乔伊准没有在蹦跳。她多半是坐在沙发上看他们，想心事。想想吧，他们居然为人要来这么兴奋。跟随便哪户普通人家一模一样。她走进家庭教室，心里默念着那些名字。“今天梅莉（Mélie）来……明天爸爸（Dad）和斯特普尔-克雷文先生（Mr. Staple-Craven）……礼拜天‘细高个’（the Bean-pole）来”……一个他们顶熟的人。也许是个高个子男人，也许是个高个子女人。……他们把宅子弄成春天，是因为有人要来。来的人会注意到宅子像春天吗？他们会*领会*吗？人们似乎什么都领会不了。他们会屈尊垂青那些花……他们本该欢喜得发狂；手拉着手，围着那些花跳舞。
 
 午饭时分，饭厅远端的门敞着，露出蒙着罩子的台球桌长长的身子，再往里，尽头的昏暗里是一座矮墩墩的橡木壁炉台，堆满烟斗和别的小物件。即使天色阴沉，光泻进来也那么亮，荷兰麻布的台罩（holland cover）看上去几乎是白的。那屋里一定有好几扇窗；兴许三扇。能有这么一间屋子，单做台球室，真气派。一间安静的、男人气的屋子，静候着用得着它的时刻，桌子的四个口袋在罩子底下鼓得撩人，矮墩墩、圆滚滚的桌腿粗壮地收成纺锤形，底下是绿玻璃的托座，壁炉近旁露出一张巨大扶手椅的一角，一张沙发的尽头，低低压着桌面的绿罩灯，深色而凌乱的壁炉台，烟草，书，谈话，台球。那里面，春花也已摆好在桌上了。它们会被放到宽阔的深色炉台上的什么地方，多半是搁在不碍事的一角。“我们在家常玩桌上台球，”米丽亚姆随口说，心里却渴望知道，台球室在这个周末里究竟扮演什么角色。
 
@@ -40,7 +40,7 @@ At lunch time the door at the far end of the dining-room stood open showing the 
 “Such a fearful business getting them absolutely taut,” pursued Miriam, feeling how much the cream caramel was enhanced by the sight of the length, beyond the length of the dining-room, of that bright long heavy room. She imagined it lit and people walking about amongst the curious lights and shadows with cues﻿—and cigarettes; quiet intent faces. Englishmen. Did the English invent billiards?
 
 ===Chinese===
-“那真是*天大的*一件烦事，把松紧挡边绷起来，”米丽亚姆挑剔地说，避开西比尔（Sybil）热切的眼睛。
+“那真是*天大的*一件烦事，把衬垫绷带绷起来，”米丽亚姆挑剔地说，避开西比尔（Sybil）热切的眼睛。
 
 “那*一定*烦透了——可家里能打台球，多带劲呀。我简直爱——死——台球了，”乔伊热切地说。
 
@@ -59,8 +59,6 @@ She doesn’t like her, thought Miriam; people being together is awful; like the
 “牙医算得了什么。我还盼着去呢。今晚我就能见到梅莉了。”
 
 她不喜欢她，米丽亚姆想；人与人在一起真是可怕；像家具的吱呀作响。
-
----
 
 ===Original===
 Mélie arrived an hour before dinner time. Miriam heard Mrs. Corrie taking her into the room next to her own with laughter and many phrases. A panting, determined voice, like a voice out of a play, the thick, smooth, rather common voice of a fair-haired middle-aged lady in a play kept saying, “The pores, my dear. I must open my pores after the journey. I’m *choked* with it.”
@@ -205,9 +203,6 @@ As she fluttered the leaves of her Schumann album she saw Mrs. Craven sit back 
 
 “要是我们活得正当，我们就都该唱歌，”克雷文太太说，“这是天性。”
 
-
----
-
 ===Original===
 “You look a duck.”
 
@@ -250,8 +245,6 @@ The table was set with replicas of the little groups of Venetian wine and finger
 
 桌上陈设的，是一组组威尼斯玻璃的酒杯与洗指碗、精细银器和刀叉，同曾伴着米丽亚姆最初“用餐”之感的那几组如出一辙；等她发觉自己坐在科里先生左手边，对面是克雷文太太，乔伊远远在她左手，与克雷文先生遥遥相对，科里太太则远在桌子靠门的那一头——这时她只觉得，这些东西凑在一处，仿佛单单是为男人们备下的。女人们在这里做什么？男人和女人为什么要一同用膳？她本愿意坐在那里看看、听听，可不是来吃饭——不愿让科里先生瞧见自己吃饭。这真稀奇，男人和女人毫无共通之处，却搅作一团。男人们一定厌恶这个。她知道他不会有这类念头。细颈酒瓶一小簇，立在他与桌子中央那一大钵紫焰绯焰的银莲花之间；她的汤上来时，他说一声“来点摩泽尔白葡萄酒（Moselle）”，给她斟上——那样子叫她不由自主地觉得，自己受着欢迎，来分享这盛宴的仪轨。她垂着头坐在那里，被裹护着，桌上人声四起，她什么也没听进去，只听进科里先生那清晰、悦耳、偏狭而略带拖长的音调。她听得见这声音同男人们说话的样子，在赛马场上，在俱乐部里，在俱乐部吸烟室里为不体面的笑话发出富足的、近乎醉意的笑；用膳，谈话，午宴，用膳，谈话，日日谈话——而此刻他坐在那里，奇妙地，给她以安稳。她完完全全地确知，在他面前，任何痛苦、不快或难堪都近不了她的身。可他对她一无所知；比威格森知道的还少得多。
 
----
-
 ===Original===
 Joey felt the same, of course. But Joey was laughing and talking in her deep voice and making eyes. No, it was not the same. Joey was not happy.
 
@@ -288,8 +281,6 @@ Miriam waited eagerly, her eyes on Mr. Craven’s pink face with the grizzled h
 
 米丽亚姆急切地等着，眼睛盯着克雷文先生那张粉红的脸，上上下下衬着灰白的头发和灰白的胡须。他穿起睡衣来一定难看死了，她想，脸腾地红了。“巴洛因（Balloyne），”他正字斟句酌地说，露出红嘴唇和两排齐得反常的牙。……“哦，天哪，他们说的是布洛涅（Bologne）呢。”两个男人同时说着话。“巴洛因完全正确；这才是正确的读法，”克雷文先生大声地、气冲冲地说，嘴唇松松地耷着。克雷文太太仰头望着……像一条悲苦的鱼……望着他涨红的脸。科里太太撒出一串细细的、飘飘忽忽的碎笑。克雷文先生压着火气继续说。米丽亚姆急切地坐直身子，瞥了科里先生一眼。他坐着，嘴角向下撇，眉毛挑起……他的法庭脸。……突然他的脸松开了，那颗孩子气的深棕色脑袋，连同清朗的、若有所思的额头和一双温厚良善的眼睛，转向了她。“咱们问问亨德森小姐。请她做裁判。”
 
----
-
 ===Original===
 Miriam carefully enunciated the word. The blood sang in her ears as everyone looked her way. The furniture and all the room mimicked her. What did it matter, after all, the right pronunciation? It did matter; not that Balone was wrong, but the awfulness of being able to miss the right sound if you had once heard it spoken. There was some awful meaning in the way English people missed the right sound; all the names in India, all the Eastern words. How *could* an English traveller hear hahreem, and speak it hairum, Aswân and say Ass-ou-ann? It made them miss other things and think wrongly about them. “That’s more like it,” she heard Mr. Corrie say. There was sheeny braiding round the edges of his curious little coat. “Got you there, Craven, got you there,” he was saying somewhere in his mind﻿ ﻿… his mind went on by itself repeating things wearily. His small austere face shone a little with dining; the corners of his thin lips slackened. “I can read all your thoughts. None of you can disturb my enjoyment of this excellent dinner; none of you can enhance it”﻿ ﻿… but he was not quite conscious of his thoughts. Why did not the others read them? Perhaps they did. Perhaps they were too much occupied to notice what people were thinking. Perhaps in society people always were. The Staple-Cravens did not notice. But they were neither of them quite sure of themselves. Mrs. Corrie was busy all the time dancing and singing somewhere alone, wistfully. Joey kept throwing her smile at Mr. Corrie﻿—lounging a little, easily, over the table and saying in her mind, “I understand you, the others don’t, I do,” and he smiled at her, broadened the smile that had settled faintly all over his face, now and again in her direction. But she did not understand him. “Divine,” perhaps he was, or could be. But Joey did not know him. She only knew that he had a life of his own and no one else at the table had quite completely. She did not know that with all his worldly happiness and success and self-control he was miserable and lost and needing consolation﻿ ﻿… but neither did he. Perhaps he never would; would not find it out because he had so many thoughts and was always talking. So he thought he liked Joey. Because she smiled and responded. “Jabez Balfour,” he was saying slowly, savouring the words and smiling through his raised wineglass with half closed eyes. That was for Mr. Staple-Craven; there was some exciting secret in it. Presently they would be two men over their wine and nuts. Mr. Staple-Craven took this remark for himself at once, scorning the women with a thick polite insolence. His lips shot out. “Ah,” he said busily, “Jabez Balfour, Jabez Balfour; ah,” he swung from side to side from his waist. “Let me see, Jabez.﻿ ﻿…”
 
@@ -298,14 +289,11 @@ Miriam carefully enunciated the word. The blood sang in her ears as everyone loo
 Jabez Balfour; what a beautiful name. He could not have done anything wrong. There was a soft glare of anger in Mr. Corrie’s eyes; as if he were accusing Mr. Staple-Craven of some crime, or everybody. Perhaps one would hear something about crime; crime. That’s crime﻿—somebody taking down a book and saying triumphantly, “that’s crime,” and people talking excitedly about it, in the warm, at dinners﻿ ﻿… like that moment at Richmond Park, the ragged man with panting mouth, running﻿ ﻿… the quiet grass, the scattered deer, the kindly trees, the gentlemen with triumphant faces, running after him; enough, enough, he had suffered enough﻿ ﻿… his poor face, their dreadful faces. He knew more than they did. Crime could not be allowed. People murdering you in your sleep. But criminals knew that﻿—the running man knew. He was running away from himself. He knew he had spoiled the grass and the trees and the deer. To have stopped him and hidden him and let him get over it. His poor face.﻿ ﻿… The awful moment of standing up trying to say or do something, feeling so weak, trembling at the knees, the man’s figure pelting along in the distance, the two gentlemen passing, their white waistcoats, homes, wives, bathrooms, stuffiness, indigestion.﻿ ﻿…
 
 ===Chinese===
-米丽亚姆一字一顿地发出了那个词的音。众人一齐朝她望来，血在她耳中嗡嗡作响。家具和整个房间都在学她的舌。说到底，读得准不准，究竟有什么要紧？偏偏要紧；倒不在于巴洛恩读错了，而在于：明明听见过正确的音，居然还会错过它——这才可怕。英国人错过正确的读音，这里面有种可怕的含义；印度所有的地名，所有东方的词。一个英国旅行者，怎么会听见了 hahreem，偏说成 hairum；听见了 Aswân，偏念成 Ass-ou-ann？这使他们错过别的东西，并且想错。“这回有点像了，”她听见科里先生说。他那件古怪的小外套边上镶着一圈亮闪闪的绦子。“这回你可栽了，克雷文，栽了，”他心里在某处说着……他的心思自顾自地继续，疲惫地重复着种种事情。他那张小小的、冷峻的脸因酒饭微微发亮；薄嘴唇的嘴角松了下来。“你们的心思我全读得出来。你们谁也搅不了我享受这顿美餐；谁也替它添不了彩”……可他对自己的念头并不全然自觉。为什么别人不来读读它们呢？也许读了。也许他们太忙，顾不上留意旁人在想什么。也许在上流社会里，人们从来如此。斯特普尔-克雷文夫妇没有留意。可他们俩谁对自己都没有十分的把握。科里太太则始终忙着，独自在什么遥远的地方跳着、唱着，一脸怅惘。乔伊一个劲儿朝科里先生送去她的微笑——懒懒地、随意地朝桌面那边倚着，心里说：“我懂你，别人不懂，我懂，”而他也朝她微笑，把已淡淡布满整张脸的笑意扩开，不时朝她那边来一下。可她并不懂他。“神妙”，他也许是，或者可以是。可乔伊并不认识他。她只知道他有一种自己的生活，而桌上别的人，谁都没有完完全全地有过。她不知道，他虽有尘世全部的快活、成功与自制，却痛苦、迷惘、需要安慰……可他自己也不知道。也许永远不会知道；永远不会发现，因为他的念头太多，又总在说话。于是他以为自己喜欢乔伊。因为她微笑，有回应。“贾贝兹·鲍尔弗（Jabez Balfour），”他缓缓地说，咂摸着这几个字，举着酒杯，眯起半闭的眼从杯沿后微笑。这话是说给斯特普尔-克雷文先生听的；里面藏着某种刺激的秘密。转眼他们就要成为守着酒和坚果的两个男人了。斯特普尔-克雷文先生立刻把这句话认领给自己，以一种厚重的、客气的无礼，鄙夷着女人们。他的嘴唇噘了出来。“啊，”他忙忙地说，“贾贝兹·鲍尔弗，贾贝兹·鲍尔弗；啊，”他腰部以上左右摇着。“让我想想，贾贝兹。……”
+米丽亚姆一字一顿地发出了那个词的音。众人一齐朝她望来，血在她耳中嗡嗡作响。家具和整个房间都在学她的舌。说到底，读得准不准，究竟有什么要紧？偏偏要紧；倒不在于巴洛恩读错了，而在于：明明听见过正确的音，居然还会错过它——这才可怕。英国人错过正确的读音，这里面有种可怕的含义；印度所有的地名，所有东方的词。一个英国旅行者，怎么会听见了 hahreem，偏说成 hairum；听见了 Aswân，偏念成 Ass-ou-ann？这使他们错过别的东西，并且想错。“这回有点像了，”她听见科里先生说。他那件古怪的小外套边上镶着一圈亮闪闪的绦子。“这回你可栽了，克雷文，栽了，”他心里在某处说着……他的心思自顾自地继续，疲惫地重复着种种事情。他那张小小的、冷峻的脸因酒饭微微发亮；薄嘴唇的嘴角松了下来。“你们的心思我全读得出来。你们谁也搅不了我享受这顿美餐；谁也替它添不了彩”……可他对自己的念头并不全然自觉。为什么别人不来读读它们呢？也许读了。也许他们太忙，顾不上留意旁人在想什么。也许在上流社会里，人们从来如此。斯特普尔-克雷文夫妇没有留意。可他们俩谁对自己都没有十分的把握。科里太太则始终忙着，独自在什么遥远的地方跳着、唱着，一脸怅惘。乔伊一个劲儿朝科里先生送去她的微笑——懒懒地、随意地朝桌面那边倚着，心里说：“我懂你，别人不懂，我懂，”而他也朝她微笑，把已淡淡布满整张脸的笑意扩开，不时朝她那边来一下。可她并不懂他。“divine（神圣得很）”，他也许是，或者可以是。可乔伊并不认识他。她只知道他有一种自己的生活，而桌上别的人，谁都没有完完全全地有过。她不知道，他虽有尘世全部的快活、成功与自制，却痛苦、迷惘、需要安慰……可他自己也不知道。也许永远不会知道；永远不会发现，因为他的念头太多，又总在说话。于是他以为自己喜欢乔伊。因为她微笑，有回应。“贾贝兹·鲍尔弗（Jabez Balfour），”他缓缓地说，咂摸着这几个字，举着酒杯，眯起半闭的眼从杯沿后微笑。这话是说给斯特普尔-克雷文先生听的；里面藏着某种刺激的秘密。转眼他们就要成为守着酒和坚果的两个男人了。斯特普尔-克雷文先生立刻把这句话认领给自己，以一种厚重的、客气的无礼，鄙夷着女人们。他的嘴唇噘了出来。“啊，”他忙忙地说，“贾贝兹·鲍尔弗，贾贝兹·鲍尔弗；啊，”他腰部以上左右摇着。“让我想想，贾贝兹。……”
 
 “‘解放者’骗局（the Liberator scheme），”科里先生说，兴致勃勃，一只眼睛闪着年轻的光。“这回他们逮住他了；结结实实打了他个措手不及。”
 
 贾贝兹·鲍尔弗；多美的名字。他不可能做过什么坏事。科里先生眼睛里有一层柔和的怒光；仿佛他在指控斯特普尔-克雷文先生犯了什么罪，或指控所有人。也许待会儿能听到点关于罪的事；罪。这就是罪——有人取下一本书，得意洋洋地说，“这就是罪”，人们在暖融融的席面上兴奋地谈论它……像里士满公园（Richmond Park）的那一幕，那个衣衫褴褛、张着嘴喘的男人，奔跑着……安静的草地，散落的鹿，慈和的树木，几张得胜面孔的先生们，在后面追；够了，够了，他受的够多了……他那张可怜的脸，他们那些可怕的脸。他懂得的比他们多。罪是不能容许的。人在睡梦中被人谋杀。可罪犯们知道这个——那个奔跑的人知道。他在逃避他自己。他知道他玷污了草地、树木和鹿。真该拦下他，把他藏起来，让他熬过去。他那张可怜的脸。……那可怕的片刻：站起身来，想说点什么、做点什么，却那么虚弱，膝盖直打颤，那人的身影在远处一路奔逃，两位先生走过去，他们的白背心，家宅，妻子，浴室，窒闷，消化不良。……
-
-
----
 
 ===Original===
 “It comes perfectly into line with Biblical records, my dear Corrie: a single couple, two cells originating the whole creation.”
@@ -328,8 +316,6 @@ Jabez Balfour; what a beautiful name. He could not have done anything wrong. The
 “达尔文立下的最大功绩，”米丽亚姆唐突地说，“是指出了环境在演化各物种中的力量——选择。”
 
 “就是这个，就是这个！”科里太太唱道。“那咱们就把自己一路选——进客厅去吧。”“这下我把男人和女人全得罪了，”米丽亚姆想。
-
----
 
 ===Original===
 Mr. Staple-Craven joined the ladies almost at once. He came in leaving the door open behind him and took a chair in the centre of the fireside circle and sat giving little gasps and sighs of satisfaction, spreading his hands and making little remarks about the colours of the fire, and the shape of the coffee cups. There he was and he would have to be entertained, although he had nothing at all to say and was puzzling about himself and life all the time behind his involuntary movements and polite smiles and gestures. Perhaps he was uneasy because he knew there was someone saying all the time, “You’re a silly pompous old man and you think yourself much cleverer than you are.” But it was not altogether that; he was always uneasy, even when he was alone, unless he was rapidly preparing to go and be with people who did not know what he was. If he had been alone with the other three women he would have forgotten for a while and half-liked, half-despised them for their affability.
@@ -375,8 +361,6 @@ Why can’t they let him alone, Miriam asked herself, and leave him to me, added
 
 他们为什么不能让他清静清静，米丽亚姆问自己；把他留给我，她的心思飞快地补上一句。她坐着，灼灼地瞪视炉火；房间恢复了它那奇异的魔力。
 
----
-
 ===Original===
 “Do you think it is wrong to teach children things you don’t believe yourself?﻿ ﻿…” said Miriam, and her thoughts rushed on. “You’re an unbeliever and I’m an unbeliever and both of us despise the thoughts and opinions of ‘people’; you’re a successful wealthy man and can amuse yourself and forget; I must teach and presently die, teach till I die. It doesn’t matter. I can be happy for a while teaching your children, but you know, knowing me a little what a task that must be; you know I know nothing and that I know that nobody knows anything; comfort me.﻿ ﻿…”
 
@@ -405,9 +389,6 @@ People came in and they both rose. It was over. She sank back miserably into the
 
 有人进来，两人都站起身。结束了。她凄惶地沉回此刻所给与的东西里，带着她的书退进一个灯亮的角落，把自己关进书里的许诺中。
 
-
----
-
 ===Original===
 She sat long that night over her fire dipping into the strange book, reading passages here and there; feeling them come nearer to her than anything she had read before. She knew at once that she did not want to read the book through; that it was what people called a tragedy, that the author had deliberately made it a tragedy; something black and twisted and painful, painful came to her out of every page; but seriously to read it right through and be excited about the tragic story seemed silly and pitiful. The thought of Mrs. Corrie and Joey doing this annoyed her and impatiently she wanted to tell them that there was nothing in it, nothing in the things the author wanted to make them believe; that was fraud, humbug﻿ ﻿… they missed everything. They could not see through it, they read through to the happy ending or the sad ending and took it all seriously.
 
@@ -422,15 +403,11 @@ Why did this strange book come so near, nearer than any others, so that you *fel
 
 为什么这本奇怪的书这样贴近，比任何别的书都贴近，贴得你*感觉得到*那书写，感觉得到那些句子，仿佛是你在亲手写？他是个悲哀的、痛苦的人，全然错了；为种种事情烦恼、悲怆，笃信着悲哀的黑色恐怖。那他为什么还这样贴近？也许因为生活是悲哀的。也许生活真是悲哀的。不；多半还是那书写，那份清澈。要紧的是这个。既然他这样清澈，他本人一定是好的。那么这就危险了，对科里太太和乔伊这样的人是危险的——她们只会留意他说了什么，而不留意他这个人……悲哀也好，欢喜也好，说事情悲哀或欢喜都无关紧要；背后始终另有其物，人心里面另有其物。所以，假装体恤别人才是办不到的。对作者用不着体恤；你只管抵达他，无所谓欢喜，无所谓悲哀；像谈话，又多于谈话。于是，写道德故事的人才那么可怕。他们站在书页背后，用甜腻腻的嗓音向你布道。……班扬（Bunyan）？……不。……他也向自己布道……呼喊出自己的罪。……他并不挡在你和他自己中间，用手指点着一番教训。作者必定要显出自己。反正，他不由得不显出自己。道德作家只会看见弟兄眼中有刺。而你看得见他看见那刺。
 
----
-
 ===Original===
 A long letter to Eve.﻿ ﻿… Eve would think that she was showing off. But she would be excited and interested too, and would think about it a little. If only she could make Eve see what a book was﻿ ﻿… a dance by the author, a song, a prayer, an important sermon, a message. Books were not stories printed on paper, they were people; the real people;﻿ ﻿… “I prefer books to people”﻿ ﻿… “I know now why I prefer books to people.”
 
 ===Chinese===
 给伊芙的一封长信。……伊芙会认为她在炫耀自己。可她也会激动、会感兴趣，也会稍稍想一想。她要是能让伊芙明白书是什么就好了……作者的一场舞，一支歌，一篇祷文，一场重大的布道，一个启示。书不是印在纸上的故事，书是人；真实的人；……“比起人来，我更爱书”……“现在我明白了，为什么比起人来我更爱书。”
-
----
 
 ===Original===
 “… I do wish you’d tell me more about your extraordinary days. You must have extraordinary days. I do. Perhaps everyone has. Only they don’t seem to know it!”
@@ -469,10 +446,10 @@ Perhaps one had not gone far enough with worldliness.﻿ ﻿…
 That was what she had done drifting about in the wood with the actor listening to his pleasant voice. It was an excursion into pure worldliness. He had never thought for a moment in his life of the world as anything than what it appeared to be. He had no suspicion that anyone ever did. He had accepted her as one of the house-party and talked, on and on busily, about his American tour and his hope of a London engagement, getting emphatic about his chance, the chanciness of everything. And she had drifted along, delighting in the pleasant voice sounding through the wood, seeing the wood clear and steady through the pleasant tone, not caring about chance or chanciness but ready to pretend she was interested in them so that the voice might go on; pretending to be interested when he stopped. That was feminine worldliness, pretending to be interested so that pleasant things might go on. Masculine worldliness was refusing to be interested so that it might go on doing things. Feminine worldliness then meant perpetual hard work and cheating and pretence at the door of a hidden garden, a lovely hidden garden. Masculine worldliness meant never being really there; always talking about things that had happened or making plans for things that might happen. There was nothing that could happen that was not in some way the same as anything else. Nobody was ever quite there, realising.
 
 ===Chinese===
-> 「且将美面假面（fair mask）照其所示而受之，
+> “且将美面假面（fair mask）照其所示而受之，
  
 
- 莫强费心，窥看它的底下。」
+ 莫强费心，窥看它的底下。”
 
 她同那演员在林子里漂游、听他愉快的嗓音时，做的正是这个。那是一次深入纯粹尘世生活的游荡。他这辈子从不曾有一刻想过，世界会是它表面之外的任何东西。他一点儿也不疑心竟会有人这样想。他把她当作别庄宾客中的一员，忙忙碌碌、滔滔不绝地谈他的美国巡演、他得到伦敦聘约的希望，谈到他的机会、万事的碰运气，便加重了语气。而她一路漂着，享受那愉快的嗓音在林中回响，透过那愉快的音色，把树林看得清清楚楚、安安稳稳，既不在乎机会也不在乎运气，却随时准备假装自己很有兴趣，好让那嗓音继续下去；他一停，便假装正听得入神。这就是女性的尘世生活：假装感兴趣，好让愉快的事情继续下去。男性的尘世生活则是拒绝感兴趣，好让他继续做他的事。于是，女性的尘世生活意味着在一座隐秘花园的门口——一座可爱的隐秘花园的门口——无休止的苦役、欺骗与假装。男性的尘世生活则意味着永远不曾真正在那里；总是谈论已经发生的事，或者为可能发生的事订计划。凡是可能发生的事，没有一件不是以某种方式同任何别的事一样的。没有人曾经真正在场，真正领会。
 

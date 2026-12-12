@@ -66,13 +66,14 @@ A trim girl in a mob cap brought more candles, and dropped a shy curtsey to the 
 
 My lady’s brother gave his three-cornered hat into his servant’s keeping, and struggled out of his greatcoat. He was much of his sister’s height, a little taller perhaps, and like enough to her in appearance. His hair was of a darker brown, confined demurely at the neck by a black ribbon; and his eyes showed more grey than blue in the candlelight. Young he seemed, for his cheek was innocent of all but the faintest down; but he had a square shoulder, and a good chin, rounded, but purposeful enough. The landlord, following him into the coffee-room, was profuse in apologies and obeisances, for he recognised a member of the Quality. The lady wore a fine silk gown, and Mr. Merriot a modish coat of brown velvet, with gold lacing, and a quantity of Mechlin lace at his throat and wrists. A pretty pair, in all, with the easy ways of the Quality, and a humorous look about the eyes that made them much alike. The landlord began to talk of capons and his best burgundy, and was sent off to produce them.
 ===Chinese===
+
 裙裾窸窣一响。小姐一手搭在仆人肩头，从马车上下来。「咖啡室也行，随便哪间都行，只要让我出得这场湿雨！」她叫道，身后跟着她的护驾骑士，一阵风似的进了客栈。
 
 他们径直走进一间宽绰舒适的屋子。一张桌子已经摆好，壁炉里柴火正旺。一道门通往后头的过道，楼梯就打那儿陡陡地升上去；另一道门开在一侧，通向酒室。
 
 一个戴家常软帽的利落姑娘又送来几支蜡烛，羞怯地朝小姐屈膝行了个礼。「劳驾，小姐，要不要我伺候您把斗篷解下来？小姐您的贴身女仆呢……？」
 
-「唉，那丫头没跟了我来！」凯特小姐哀声道。「把斗篷送到我房里去吧，孩子。好啦！」她把兜帽从头上褪下，解开颈间的系带。斗篷交到女仆手里；小姐身上露出一袭蓝色塔夫绸裙，在宽大的裙撑上铺展开来。她那头浅金色的卷发理作 *en demie toilette*（半盛妆）的式样，不施发粉，间间编着一条蓝缎带，另放两绺卷发垂在肩头。女仆只觉这位小姐俊俏得出奇，又屈了屈膝，这才抱着斗篷退了出去。
+「唉，那丫头没跟了我来！」凯特小姐哀声道。「把斗篷送到我房里去吧，孩子。好啦！」她把兜帽从头上褪下，解开颈间的系带。斗篷交到女仆手里；小姐身上露出一袭蓝色塔夫绸裙，在宽大的裙撑上铺展开来。她那头浅金色的卷发理作 *en demie toilette*（半盛妆）的式样，不施发粉，其间编着一条蓝缎带，另放两绺卷发垂在肩头。女仆只觉这位小姐俊俏得出奇，又屈了屈膝，这才抱着斗篷退了出去。
 
 小姐的弟弟把三角帽交给自家仆人保管，费劲地脱下大衣。他同妹妹身量相仿，兴许还略高些，相貌也与她颇为相像。他的头发是较深的棕色，端端正正用一根黑缎带束在颈后；烛光之下，他的眼睛里灰多过于蓝。他看着年轻，只因脸颊上除了一层淡淡的绒毛再无其他；但他肩膀方正，下巴也不坏，圆圆的，却透着果决。店主跟着他走进咖啡室，赔罪与打躬作揖没个完，因为他认出了这是上流社会的一位人物。小姐穿一身精美的丝绸长裙，梅里奥特（Merriot）先生则是一件时兴的棕色天鹅绒外衣，缀着金线镶边，领口和腕间衬着大量的梅克林花边（Mechlin lace）。总而言之，是漂亮的一对儿，举手投足都带着上流人物的从容自若，眼梢那一点谐谑的神气，使他们像到了一处。店主开口大谈他的阉鸡和顶好的勃艮第酒，随即被打发下去端上来。
 
@@ -344,7 +345,8 @@ John jerked a thumb over his shoulder.
 
 “It is, John,” said Mr. Merriot serenely. “Tell that ostler that I want a horse saddled on the instant. One of our own, if need be. I shall set the dear gentleman after you, John. God speed you.”
 ===Chinese===
-「套上了，随时能走。那几位伙计都在酒室里——经了这场『大火』，他们正烘干衣裳呢。有个马夫守在马头前。」
+
+「套上了，随时能走。那几位伙计都在酒室里——经了这场『大火』，他们都渴坏了。有个马夫守在马头前。」
 
 「我不要那马夫守在那儿。」梅里奥特先生说。「把马车赶过斯蒂尔顿（Stilton），约翰，找个那先生一时半会儿找不着的地方藏起来。」
 
@@ -497,7 +499,8 @@ Mr. Markham seemed undecided. “It’s no business of yours,” he said savage
 
 Mr. Markham said something between his teeth at which mine host cast a horrified glance at Miss Merriot. The lady appeared to be unmoved. “Saddle me a horse at once! Where’s my hat?”
 ===Chinese===
-梅里奥特先生捻鼻烟的动作停住了。「您说什么，先生？」他颇为诧异地问。「一位小姐坐您的驿车走了，还带着我一起？我不明白您的话，先生。那位小姐是谁，她为什么要这样走掉？哎呀，这可失礼得很，我抗议。」
+
+梅里奥特先生捻鼻烟的动作停住了。「您说什么，先生？」他颇为诧异地问。「一位小姐坐您的驿车走了，还说这事里有我一份？我不明白您的话，先生。那位小姐是谁，她为什么要这样走掉？哎呀，这可失礼得很，我抗议。」
 
 马卡姆先生显得举棋不定。「这不关你的事。」他凶狠地说。「可要叫我查出是你干的。——马车往哪边去了？」
 

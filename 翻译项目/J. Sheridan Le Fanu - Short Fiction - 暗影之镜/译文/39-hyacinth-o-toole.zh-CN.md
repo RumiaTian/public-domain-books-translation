@@ -68,7 +68,7 @@ By this time I was running up Grafton Street, and everyone looking after me, som
 It was a little thief that snatched it out at last, as it trailed along the ground, and a devil of a hard pluck it took, and ran away with it and pawned it for a penny.
 
 ===Chinese===
-"你们哪位揍揍它、舔舔它、狠抽它一顿？它*发疯了*！"我高喊。
+"你们哪位打打它、揍揍它、狠抽它一顿？它*发疯了*！"我高喊。
 
 这时我已经沿着格拉夫顿街（Grafton Street）一路狂奔上去，人人都回头瞧我，有的诧异，有的笑，有的吓得不轻。
 
@@ -186,7 +186,7 @@ Unfortunately, my coachman was something the worse for liquor, and delayed me co
 "There's a little hop-o'-my-thumb of a man in the hall, if ye plase, ma'am, that says you asked him to tay; but I think it's what he's a bit of a shop-boy that's come with a bill, and, if you like, I'll put him out by the lug."
 
 ===Chinese===
-不幸的是，我的车夫喝得醉醺醺的，一连三回从御者座上栽下来，把我耽搁得不轻：一回仰面，一回俯面，最后一回是膝盖和胳膊肘齐上。每一回都得有人帮他把车夫座扶上去，他的帽子、马鞭及其他零碎，则由几个素识的、发善心的无赖替他一一捡起送回；而我呢，不得不从那种虔诚的姿势里改换出来，穿着浅口舞鞋和丝袜，在那宽敞的囚笼里直跺脚，跺得领巾几欲崩裂，探出窗外挥拳咒骂，头顶那记"高耸发髻"、那张表情丰富的脸，一齐跟着受罪。终于，经过无数千钧一发的险情，又经过在目标门前那户以上十家和以下十家之间一阵摧心折肠的来回摇摆，我才真正获释，由女仆引路，登上那道狭窄的楼梯——我相信我心跳的咚咚声简直听得见。我听见人们在谈话，西奥多拉的嗓子在里头格外分明。那女仆并没有通报我的姓名，我随即发觉，她并未察觉我跟在她身后上了楼，只听她说道：
+不幸的是，我的车夫喝得醉醺醺的，一连三回从御者座上栽下来，把我耽搁得不轻：一回仰面，一回俯面，最后一回是膝盖和胳膊肘齐上。每一回都得有人把他扶上车夫座，他的帽子、马鞭及其他零碎，则由几个素识的、发善心的无赖替他一一捡起送回；而我呢，不得不从那种虔诚的姿势里改换出来，穿着浅口舞鞋和丝袜，在那宽敞的囚笼里直跺脚，跺得领巾几欲崩裂，探出窗外挥拳咒骂，头顶那记"高耸发髻"、那张表情丰富的脸，一齐跟着受罪。终于，经过无数千钧一发的险情，又经过在目标门前那户以上十家和以下十家之间一阵摧心折肠的来回摇摆，我才真正获释，由女仆引路，登上那道狭窄的楼梯——我相信我心跳的咚咚声简直听得见。我听见人们在谈话，西奥多拉的嗓子在里头格外分明。那女仆并没有通报我的姓名，我随即发觉，她并未察觉我跟在她身后上了楼，只听她说道：
 
 "太太，要是您乐意，门厅里有个大拇指汤姆似的小个子男人，说是您请他来喝茶的；可我看哪，他八成是个送货铺子里的小伙计，来送账单的，您要是愿意，我就揪着他耳朵把他扔出去。"
 
@@ -258,7 +258,7 @@ And with this he made a flourish with his hat, and a bow to Miss Theodora, the l
 "That fellow's disposed to put a quarrel on me," said I to myself; "*let* him; if he don't, maybe *I'll* put one upon *him*."
 
 ===Chinese===
-"好天气啊，先生！好得出奇，奥图尔先生。万事都大吉大利；当然咯，天下之物，未必样样都喜欢这天气一视同仁。这天气若再持续上几日，土豆卖到三个半便士一担，我也不会吃惊！"
+"好天气啊，先生！好得出奇，奥图尔先生。万事都大吉大利；当然咯，天下之物，未必样样都喜欢这天气一视同仁。这天气若再持续上几日，土豆卖到一便士半，我也不会吃惊！"
 
 "*原来如此*，先生！"我说，流露出的惊异过于我真实所感，因为我实在拿不准他报的这个价到底是奇高还是奇低，"先生您打台球么？"
 
@@ -290,7 +290,7 @@ Old Molloy obediently grasped the seals of his huge silver watch, and hauled it,
 
 老莫洛伊乖乖地抓住他那块大银表的表坠，连拽好几把，才把它从表袋深处拖了出来。
 
-"哎呀，马车早该到门口啦，"莫洛伊太太听了报时，用一种急惊风似的口气说道，"你们哪个去摇铃呀，好孩子们。那个贾吉·汉隆又跑哪儿去了？别怕，杜利先生，"她忽然俏皮地对我插了一句，"她绝碰不到您一根指头。叫两辆马车来，贾吉，别磨磨蹭蹭东张西望的——听见没。进去换衣裳去，西奥，乖闺女。"她又冲她那位老帮厨更激烈地喝道，"把你裤衩上的面包渣掸掸，莫洛伊先生，看在体面的份上，把下巴上的黄油揩一揩。"
+"哎呀，马车早该到门口啦，"莫洛伊太太听了报时，用一种急惊风似的口气说道，"你们哪个去摇铃呀，好孩子们。那个贾吉·汉隆又跑哪儿去了？别怕，杜利先生，"她忽然俏皮地对我插了一句，"她绝碰不到您一根指头。叫两辆马车来，贾吉，别磨磨蹭蹭东张西望的——听见没。进去换衣裳去，西奥，乖闺女。"她又冲她那位老伴更激烈地喝道，"把你马裤上的面包渣掸掸，莫洛伊先生，看在体面的份上，把下巴上的黄油揩一揩。"
 
 ===Original===
 So issuing her orders in hot haste, Mrs. Molloy fussed, and wheezed, and bustled about. Mundy was arranging his curls, and smiling blandly at his handsome features in the looking-glass; and Lieutenant Kramm was entertaining old Molloy with terrific anecdotes of his sporting and military life; and The O'Kelly was taking his leave with all the fascination and gallantry that belonged to his courtly manners. From the window I saw him get into a battered gig, and drive off at a hideous pace, pretty much at the mercy of a mad-looking horse, in a westerly direction. That red-faced thief made me very uneasy; and you may be sure it wasn't altogether about his neck I was anxious.
@@ -316,7 +316,7 @@ In a few minutes more we were rolling and rattling away to the theatre. Mrs. Mol
 Here we are now, all in our glory, under the blaze of the lamps. Mrs. Molloy's turban, or, as she persisted in calling that sort of coiffure, to her dying day, her "turbot," was the finest thing in green, yellow, and pink that night in the playhouse, with a big pin—I suppose they were precious stones—stuck in the front of it; her dress was of corresponding magnificence. At that time ladies wore next to no waists at all, and their clothes were made almost as tight as bolster-cases, if you just suppose a bit of string all round tied tight, and as close under the armpits as anatomy would permit. Whatever advantages this style of dress had, I think it was rather trying to persons of Mrs. Molloy's figure, and was calculated, with uncommon candour, to display every pound of flesh she boasted. She had three necklaces on, and a roll of fat for every one, and a pair of Roman-pearl pendants, that were as big as duck-eggs, and kept swinging and knocking on her inflamed shoulders whenever she turned her head. I will say this for Mrs. Molloy, that for her time of life she was as showy and plentiful a figure, and as roomy a woman as you could wish to fill a window with on a Lord Mayor's Day; and this night, in the front row of the box, next his Excellency, she was looking her very best, and, I dare say, a more striking figure than the Lord Lieutenant himself.
 
 ===Chinese===
-此刻我们齐齐到场，满身荣光地置身于灯烛辉煌之中。莫洛伊太太的头巾——她至死都执拗地把那种发饰称为她的"大菱鲆"（turbot）——乃是当晚戏院里绿、黄、粉三色交辉的头一等等货，前面还别着一枚大饰针——我想那上头必是宝石；她的衣裳亦同样奢华。那个年代，太太小姐们几乎不带腰身，衣裳做得紧得近乎装羽毛褥子的套子，您只消设想周身一根绳紧紧勒住，勒到解剖学所允许、紧贴腋下的地步即可。这种式样不论有何等好处，对莫洛伊太太这副身材而言，我以为未免有些苛刻，它公道得毫不留情，把她自夸的每一磅肉都昭示出来。她颈间戴着三串项链，每一串下面都配一圈肉卷；耳垂上挂着一副罗马珍珠耳坠，足有鸭蛋那么大，她一转头，便在那双红肿的肩膀上摇来摆去、砰砰作响。我须得替莫洛伊太太说句公道话：以她这把年纪，她已是您所能指望的、最鲜亮丰腴的身段，最能撑满一扇窗户的阔绰妇人——市长节（Lord Mayor's Day）那日填满一扇窗正合适；而今晚，在紧挨着阁下的那间包厢前排座位上，她正是她最出色的模样，我敢说，比之总督大人本人，她倒更是个引人注目的人物。
+此刻我们齐齐到场，满身荣光地置身于灯烛辉煌之中。莫洛伊太太的头巾——她至死都执拗地把那种发饰称为她的"大菱鲆"（turbot）——乃是当晚戏院里绿、黄、粉三色交辉的头一等货，前面还别着一枚大饰针——我想那上头必是宝石；她的衣裳亦同样奢华。那个年代，太太小姐们几乎不带腰身，衣裳做得紧得近乎装羽毛褥子的套子，您只消设想周身一根绳紧紧勒住，勒到解剖学所允许、紧贴腋下的地步即可。这种式样不论有何等好处，对莫洛伊太太这副身材而言，我以为未免有些苛刻，它公道得毫不留情，把她自夸的每一磅肉都昭示出来。她颈间戴着三串项链，每一串下面都配一圈肉卷；耳垂上挂着一副罗马珍珠耳坠，足有鸭蛋那么大，她一转头，便在那双红肿的肩膀上摇来摆去、砰砰作响。我须得替莫洛伊太太说句公道话：以她这把年纪，她已是您所能指望的、最鲜亮丰腴的身段，最能撑满一扇窗户的阔绰妇人——市长节（Lord Mayor's Day）那日填满一扇窗正合适；而今晚，在紧挨着阁下的那间包厢前排座位上，她正是她最出色的模样，我敢说，比之总督大人本人，她倒更是个引人注目的人物。
 
 ===Original===
 Mrs. Molloy was so anxious to get next the Lord Lieutenant, and her daughter to get as far as possible from Mrs. Molloy that Mundy and I were put side by side in the middle, Miss Theodora on my right, and the old lady on Mundy's left next the viceregal box. I remember the arrangement well, because we were hardly in our places, and I saying something engaging to Miss Theodora Molloy, sitting as I was side by side with my friend the lieutenant, when a fellow in the gallery calls out, "Three cheers for *Mundy* and his man *Friday*," and three cheers followed that made the lustres tremble.
@@ -406,7 +406,7 @@ Tom Barnacle was in the pit, a little way out, and told me next day all he saw; 
 Mrs. Molloy nodded repeatedly to "his Excellency," and smiled affably, assuring him that she was proud to see him there, and that Molloy himself and her daughter being in the next box she did not think it would be manners if someone of the family did not wish his Excellency health, wealth, long life, and prosperity, which she did with a *cead mille failthe* from the heart of a Connaught woman, and the boosom of Ireland.
 
 ===Chinese===
-汤姆·巴纳克尔（Tom Barnacle）那晚在池座里，坐得稍靠外，第二天把他所见的统统告诉了我；综合他所言和莫洛伊太太自述，我可以转述如下：当她的脸探过去时，"阁下"身后随侍的那些 household 成员，脸上都露出相当的惊讶，甚至惊慌；而"阁下"本人则直视前方，仿佛全然不觉他那片天际线上竟如此意外地升起了一轮圆盘。
+汤姆·巴纳克尔（Tom Barnacle）那晚在池座里，坐得稍靠外，第二天把他所见的统统告诉了我；综合他所言和莫洛伊太太自述，我可以转述如下：当她的脸探过去时，"阁下"身后随侍的那些幕僚随从，脸上都露出相当的惊讶，甚至惊慌；而"阁下"本人则直视前方，仿佛全然不觉他那片天际线上竟如此意外地升起了一轮圆盘。
 
 莫洛伊太太连连朝"阁下"点头，和蔼地笑着，向他保证说，能在此见到阁下真是三生有幸；既然莫洛伊本人和她闺女就在隔壁包厢，她以为家里若没一个人前来祝愿阁下健康、富有、长寿、发达，未免有失礼数——她这便做了，带着一个康诺特（Connaught）女人发自肺腑、出自爱尔兰胸怀的一句"十万分欢迎"（céad míle fáilte）。
 
@@ -598,7 +598,7 @@ Mundy was laughing all this time with a "Ha! ha! ha!" and no more disguise than 
 "*Laughing!*" says Mundy. "Ha! ha! ha! phew! I say, where's the good of smothering us? Ha! ha! ha! why, man, I tell you it is—ha! ha! ha!—hys-sis-sis-sisterical—ha! ha! ha! I can't help it, I tell you, I—ha! ha! ha!—have a sort of trembling inside whenever I'm very much moved. Miss Molloy knows all about it. Don't be a fool; I told her long ago. I've had it on parade, and at funerals, and at divine service, by Jove, and I'll not be cross-questioned, nor bamboozled, nor made more nervous by any man living. You believe me, Miss Molloy, and that's all I care about."
 
 ===Chinese===
-"好气力！我给您祝福！圣母作证，这*才叫*唱歌！"我说，兴奋得异乎寻常；我向您保证，我几乎不知自己是头朝上还是脚朝上。"谢谢您！*谢谢！！***多谢！！！***"我越喊越热烈，"上帝保佑您，我心爱的西奥多拉小姐，这真叫人惊叹！"
+"好气力！我给您祝福！圣母作证，这*才叫*唱歌！"我说，兴奋得异乎寻常；我向您保证，我几乎不知自己是头朝上还是脚朝上。"谢谢您！*谢谢！！* **多谢！！！**"我越喊越热烈，"上帝保佑您，我心爱的西奥多拉小姐，这真叫人惊叹！"
 
 蒙迪这会儿却一直"哈！哈！哈！"地大笑，毫不掩饰，犹如瞧马戏里的小丑一般。
 
@@ -632,7 +632,7 @@ We were mortal hungry, and for a time conversation was a little dull; but I had 
 I do assure you it was one delightful round of similar requests and attentions all through the suppertime, and as the glorious girl had a fine appetite, she worked me, in that way, to my heart's content.
 
 ===Chinese===
-我们是怎么一窝蜂涌去吃夜宵的，我已记不真切。我只知道，一回头我已坐在西奥多拉身旁。那的确是极为丰盛的一席晚宴。我记得清清楚楚，不妨说与您听：老莫洛伊面前摆着一整条烤猪腰肉；赛德博瑟姆面前是一大块培根配青菜——您瞧，那一晚我们跟猪较上劲了；莫洛伊太太面前——肥美一如她本人——是一只肥大的烤鹅，一路从康诺特（Connaught）远道而来，可怜见它白跑这一趟，得了什么好处！此外还有牛蹄配牛肚，这道菜老莫洛伊一得机会便沉湎其中，乐而忘返。冷"炮弹果"多得能装满一砌匠的灰斗；带皮与去皮的土豆；一座小山似的薄煎饼，您大可把个孩子放上去安睡；再加一层 stuffing、洋葱与肉汁的浓香弥漫其上——我敢说，那晚便是摄政王（Prince Regent）亲临，也未必有更精致的夜宵。
+我们是怎么一窝蜂涌去吃夜宵的，我已记不真切。我只知道，一回头我已坐在西奥多拉身旁。那的确是极为丰盛的一席晚宴。我记得清清楚楚，不妨说与您听：老莫洛伊面前摆着一整条烤猪腰肉；赛德博瑟姆面前是一大块培根配青菜——您瞧，那一晚我们跟猪较上劲了；莫洛伊太太面前——肥美一如她本人——是一只肥大的烤鹅，一路从康诺特（Connaught）远道而来，可怜见它白跑这一趟，得了什么好处！此外还有牛蹄配牛肚，这道菜老莫洛伊一得机会便沉湎其中，乐而忘返。土豆卷心菜泥（colcannon）多得能装满一砌匠的灰斗；带皮与去皮的土豆；一座小山似的薄煎饼，您大可把个孩子放上去安睡；再加一层酿馅、洋葱与肉汁的浓香弥漫其上——我敢说，那晚便是摄政王（Prince Regent）亲临，也未必有更精致的夜宵。
 
 我们饿得要命，一时间席间的谈话略见沉闷；不过我能时时听见西奥多拉那美妙的嗓音——在众人一片咀嚼、吞咽、牛饮之声的间隙里——把我召唤过去，做些小小的、文雅的伺候；这些伺候，我得说，构成了餐桌之上全部的骑士精神。这一会儿是：
 
@@ -658,7 +658,7 @@ But this was only child's play compared with what followed, when the old lady ca
 
 "赛德博瑟姆（Sidebotham），"中尉纠正道。
 
-"上下颠倒博瑟姆——也罢，随他叫什么吧，那边那位年轻的舰长，咱们在阿斯隆（Athlone）就认识的，冲我比画着想喝一口，都比画半个钟头啦。快着点儿，老爷们，动弹动弹。贾吉，好闺女，把水壶拎来；你手边有两瓶正经货，还有半打漂亮的柠檬。把酒钵*放*到他跟前，贾吉，乖闺女，别把水咕咚咕咚往里灌，倒像你在淹一窝耗子似的。您可知道，倒立先生，上下颠倒先生，就是这么个理儿；您就瞧那只钵——能装七品脱外加一杯；莫洛伊当年就是在这只钵里行的洗礼！"她对赛德博瑟姆煞有介事地点了点头，恰逢莫洛伊往那只圣器里挤了一只柠檬。"您坐着看得一清二楚，回头先生——您贵姓来着？——不打紧，我巴不得这世上没有姓名这种东西，当然啦，教名除外，那是为着宗教的缘故；可我刚说什么来着？对了；他就是在这只钵里受的洗礼！"
+"上下颠倒博瑟姆——也罢，随他叫什么吧，那边那位年轻的上尉，咱们在阿斯隆（Athlone）就认识的，冲我比画着想喝一口，都比画半个钟头啦。快着点儿，老爷们，动弹动弹。贾吉，好闺女，把水壶拎来；你手边有两瓶正经货，还有半打漂亮的柠檬。把酒钵*放*到他跟前，贾吉，乖闺女，别把水咕咚咕咚往里灌，倒像你在淹一窝耗子似的。您可知道，倒立先生，上下颠倒先生，就是这么个理儿；您就瞧那只钵——能装七品脱外加一杯；莫洛伊当年就是在这只钵里行的洗礼！"她对赛德博瑟姆煞有介事地点了点头，恰逢莫洛伊往那只圣器里挤了一只柠檬。"您坐着看得一清二楚，回头先生——您贵姓来着？——不打紧，我巴不得这世上没有姓名这种东西，当然啦，教名除外，那是为着宗教的缘故；可我刚说什么来着？对了；他就是在这只钵里受的洗礼！"
 
 ===Original===
 "Not *ducked* in it?" says Sidebotham.

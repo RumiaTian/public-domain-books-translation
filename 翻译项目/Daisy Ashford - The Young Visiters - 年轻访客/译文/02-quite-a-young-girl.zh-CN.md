@@ -27,8 +27,9 @@ Well said Mr. Salteena peevishly I dont know if I shall like it the bow of the r
 Perhaps my readers will be wondering why Bernard Clark had asked Mr. Salteena to stay with him. He was a lonely man in a remote spot and he liked peaple and partys but he did not know many. What rot muttered Bernard Clark as he read Mr. Salteenas letter. He was rarther a presumshious man.
 
 ===Chinese===
+
 好啊，索尔蒂纳先生说，埃塞尔，我就带你去住些日子，你瞧他居然寄给我一顶大礼帽。于是索先生打开了盒子，只见一顶最气派的大礼帽躺在里面，色泽浓郁可爱，颇像葡萄紫，帽上整整齐齐绕着一圈缎带。
-唔，索尔蒂纳先生气鼓鼓地说，不知道我喜不喜欢它，这缎带蝴蝶结太轻佻了，不合我的年纪。随后他坐下，吃了埃塞尔好心为他剥的鸡蛋。饭毕，他起身迈着胖腿蹬蹬跑上楼，大声吸着鼻子取出吸墨纸，写下了这样一封信
+唔，索尔蒂纳先生气鼓鼓地说，不知道我喜不喜欢它，这缎带蝴蝶结太轻佻了，不合我的年纪。随后他坐下，吃了埃塞尔好心为他剥的鸡蛋。饭毕，他起身准备给伯纳德·克拉克写信，迈着胖腿蹬蹬跑上楼，大声吸着鼻子取出吸墨纸，写下了这样一封信
 
 > 我一定下星期一去你那儿小住，我会带上埃塞尔·蒙蒂丘，平时都叫她蒙小姐（Miss M.）。她非常活泼漂亮。我真盼着和你一起过得快活。我喜欢在园子里刨土，我也偏爱女士们，只要她们可爱，我想这是我的天性。我不算十足的绅士，不过你几乎看不大出来，反正也没法子。我们乘 3 点 15 分的车到。
 > 你的老而珍贵的朋友

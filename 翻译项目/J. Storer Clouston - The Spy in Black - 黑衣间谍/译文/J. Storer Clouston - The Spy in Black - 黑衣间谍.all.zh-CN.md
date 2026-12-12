@@ -12,8 +12,8 @@ When we were fairly on the surface I came on deck and gazed over the dark waters
 那个八月的夜晚，倘若有人一直在守望这片海湾（幸好为我们计，并没有人），那么直到午夜过后一个钟头，他看到的都会是一幅孤寂安宁的景象，仿佛这里是格陵兰的某处小湾。战争简直像在另一颗行星上进行。一弯残月刚刚升起，天空布满云层，唯独头顶正上方有一簇星星在眨眼，夜色朦胧，却并不黑暗。海面之平稳沉静，已是大西洋沿岸所能见到的极致——水面如镜，只有一阵阵轻柔而规律的浪花在海滩上绽开碎裂。海岸呈半环形黑沉沉地耸起，在两翼（尤其在南面）高峻地立成漆黑的峭壁。
 我想那时已有一两只鸟在啼叫，正如稍后那样，但方圆百英里之内没有一点灯火，也没有任何人迹。倘若昔日住在那些岛上的某个维京人重访这片月光下的景象，他绝猜不出自己的老巢有一丝一毫的改变。可要是他稍等片刻，他就会揉着眼睛满心疑惑了。就在两个海岬之间，他会隐约看见那东西：——一个不是鱼的庞然大物从平静的水中升起，随后鬼鬼祟祟地、一点一点地朝南岸潜近。
 等我们完全浮出水面，我走上甲板，越过深色的海水望向更幽暗的海岸，心里怀着——如今我不妨坦白承认——一种颇为古怪的感觉。说实在的，我有些紧张，但我想我没有在维德曼面前露出半点痕迹。
-“可能用得着的东西你都想到了？”他低声问。
-“都想到了，长官，我想是。”我自信地回答。
+「可能用得着的东西你都想到了？」他低声问。
+「都想到了，长官，我想是。」我自信地回答。
 
 ===Original===
 “No need to give you tips!” he said with a laugh.
@@ -23,8 +23,8 @@ Along the middle of the bay ran a beach of sand and pebbles, with dunes and gras
 The tide was just right (we had thought of everything, I must say that), and after a minute or two’s groping along the rocks, we found a capital landing. Wiedermann and I jumped ashore as easily as if it had been a quay, and my bicycle should have been landed without a hitch. How it happened I know not, but just as the sailors were lifting it out, the boat swayed a little and one of the clumsy fellows let his end of it slip. A splash of spray broke over it; a mere nothing, it seemed at the time, and then I had hold of it and we lifted it on to the ledge.
 
 ===Chinese===
-“用不着给你什么叮嘱了！”他笑道。
-我觉得颇受抬举——可我的心跳还是比较平日快了那么一点！
+「用不着给你什么叮嘱了！」他笑道。
+我觉得颇受抬举——可我的心跳还是比平日快了那么一点！
 我们缓缓潜进，越来越近，机器以最轻微的脉动运转着，声息盖不过波浪拍打卵石的声响。一两只看不见的海鸥在头顶盘旋啼叫，除此之外，是一派近乎过分完美的寂静。我禁不住生出一种不快的疑心：有人在监视。有人马上就要发出警报，有人转眼间就要把我的计划搅得一塌糊涂。这纯属胡思乱想，可话又说回来，我从前从没干过间谍这一行——至少，战时没有干过。
 海湾中部是一带沙砾海滩，上方是沙丘和长草的海滨草地，但在南端，深水紧逼岸边，海滩尽头与峭壁起点之间有几道方便落脚的岩台。潜艇尽可能大胆地驶近，随即一刻也不耽搁地放下了小艇。维德曼、我、两名水兵，还有那辆摩托自行车勉强挤了进去，我们小心地朝岩台划去。
 潮水正合适（我必须说，我们把一切都考虑到了），沿着礁石摸索了一两分钟后，我们找到了一处绝佳的登陆点。维德曼和我跳上岸，轻松得就像踏上码头一样，我的自行车本该顺顺当当地卸下。事情怎么发生的我不得而知，但就在水兵们往外抬它的时候，小艇晃了一下，笨手笨脚的家伙中的一个让手里那头滑了出去。一股浪花溅在车上；当时看不过是小事一桩，接着我便抓住了它，我们把它抬上了岩台。
@@ -38,10 +38,10 @@ He gave my hand a hard clasp.
 
 ===Chinese===
 维德曼厉声训斥了那人，但我向他保证没造成什么损害，我们两人合力把车子推过平坦的岩石，拉上那边草坡的坡顶。
-“现在我自己一个人就行了，”我说，“再见，长官！”
+「现在我自己一个人就行了，」我说，「再见，长官！」
 他用力握了握我的手。
-“今晚是星期四，”他说，“星期天、星期一和星期二夜里我们都会回来，记住。
-“但愿英国海军和天气都肯行个方便！”我笑道。
+「今晚是星期四，」他说，「星期天、星期一和星期二夜里我们都会回来，记住。」
+「但愿英国海军和天气都肯行个方便！」我笑道。
 
 ===Original===
 “Do not fear!” said he. “I shall be here, and we shall get you aboard somehow. Come any one of those nights that suits *him*.”
@@ -51,9 +51,9 @@ We saluted, and I started on my way, wheeling my bicycle over the grass. I confe
 So here was I, Conrad von Belke, lieutenant in the German Navy, treading British turf underfoot, cut off from any hope of escape for three full days at least! And it was not ordinary British turf either. I was on the holy of holies, actually landed on those sacred, jealously-guarded islands (which, I presume, I must not even name here), where the Grand Fleet had its lair. As to the mere act of landing, well, you have just seen that there was no insuperable difficulty in stepping ashore from a submarine at certain places, if the conditions were favourable and the moment cunningly chosen; but I proposed to penetrate to the innermost sanctuary, and spend at least three days there﻿—a very different proposition!
 
 ===Chinese===
-“不用怕！”他说，“我会在这儿，无论如何也会把你接上艇。那几个晚上哪一夜方便，就听他的。”
-“听他的？”我笑道，“不如说听天意吧！”
-“总之，”他重复道，“我反正会来。祝你好运！”
+「不用怕！」他说，「我会在这儿，无论如何也会把你接上艇。那几个晚上哪一夜方便，就听他的。」
+「听他的？」我笑道，「不如说听天意吧！」
+「总之，」他重复道，「我反正会来。祝你好运！」
 我们互相敬礼，我推着自行车踏上了路程。不过我承认，没走出几码我就停下来回望。维德曼已从坡顶消失，片刻之后我听见小艇划回去的微弱声响。凭着灰暗的海面，我只能勉强辨认出潜艇的指挥塔和低矮的侧影。海鸥仍在啼叫，但我觉得调子更加阴沉了。
 就这样，我，康拉德·冯·贝尔克，德国海军中尉，脚踏着英国的土地，至少整整三天之内断绝了一切逃走的希望！而且这还不是寻常的英国土地。我置身于至圣所中的至圣之所，实实在在地登上了那座神圣的、被严加防范的岛屿（我想，在这里就连它的名字我也不该提），大舰队就藏身于此。至于单说登陆这个举动嘛，你们方才已经看到，只要条件合适、时机挑选得巧妙，在某些地点从潜艇上跨步上岸并无不可克服的困难；但我打算深入到这座圣所最核心的密处，并在那里至少待上三天——这可完全是另一回事！
 
@@ -64,9 +64,9 @@ My first task was to cover the better part of twenty miles before daybreak and j
 The first thing was to strike this road. Of course I knew the map by heart, and had a copy in my pocket as a precaution that was almost superfluous, but working by map-memory in the dark is not so easy when one is going across country.
 
 ===Chinese===
-选中我来干这差事，有三个理由：一是因为人们认为我在英国人所谓的“紧要关头”是个沉得住气的人；二是因为我讲英语不只是流利，还带着地道的口音和语调——事实上就像个本地人；我相信还有一条，就是他们认为我不算太蠢。你们下面还会听到，本来有一位远比我聪明的人来引导我。他才是这项孤注一掷的行动的头脑，我不过是他的信使和助手。不过，信使也得有相当的素质才行，而这篇自述的主要目的，正是在派我前来的人面前洗清我的名誉，所以我想指出：是他们郑重其事地挑中我来干这差事——不是我自告奋勇——而且我已竭尽全力。
+选中我来干这差事，有三个理由：一是因为人们认为我在英国人所谓的「紧要关头」是个沉得住气的人；二是因为我讲英语不只是流利，还带着地道的口音和语调——事实上就像个本地人；我相信还有一条，就是他们认为我不算太蠢。你们下面还会听到，本来有一位远比我聪明的人来引导我。他才是这项孤注一掷的行动的头脑，我不过是他的信使和助手。不过，信使也得有相当的素质才行，而这篇自述的主要目的，正是在派我前来的人面前洗清我的名誉，所以我想指出：是他们郑重其事地挑中我来干这差事——不是我自告奋勇——而且我已竭尽全力。
 带一辆摩托自行车是我自己的主意，不过这个主意得到了上头的热烈赞同。它有几样显而易见的好处。即便在那些偏僻的岛上，骑摩托车的人在路上也不算稀罕，所以我单单这副模样不会招来怀疑；再者，他们决想不到我这个路数的访客上岸时会配备这样一件东西。此外，我赶路快，万一到了最坏的地步，还有一线甩脱追捕的机会。但有一个理由对我格外有吸引力：我可以在一套摩托车手的罩衫底下穿着海军制服，这样万一被抓住，还可以振振有词地请求免遭间谍的命运；实际上，我对自己说，我并不是间谍——不过是个胆子大的侦察员罢了。英国人是否也这样看我，那是另一个问题！不过，摩托车终究给了我一线机会。
-我的第一桩任务，是在天亮前赶完将近二十英里的路，在这座圣所最核心的密殿里与“他”会合——或者不如说，在它的岸上会合。这差事看起来够简单了；时间充裕，我知道路况良好，那个钟点没有人会走动（无论如何不该有），而接应我安全到达的安排，你们下面会听到，是格外出奇的巧妙。只要一上了坚硬的干道，我实在看不出还有什么能拦得住我。
+我的第一桩任务，是在天亮前赶完将近二十英里的路，在这座圣所最核心的密殿里与「他」会合——或者不如说，在它的岸上会合。这差事看起来够简单了；时间充裕，我知道路况良好，那个钟点没有人会走动（无论如何不该有），而接应我安全到达的安排，你们下面会听到，是格外出奇的巧妙。只要一上了坚硬的干道，我实在看不出还有什么能拦得住我。
 头一件事是找到这条干道。地图当然早已烂熟于胸，口袋里还揣着一份以防万一——这预防措施几乎是多余的——可是在黑暗里凭记忆越野赶路，就没那么容易了。
 
 ===Original===
@@ -89,10 +89,10 @@ I reached the end of this branch, swung round to the right into the highroad pro
 I had cleaned the thing, oiled it, seen that everything was in order; what in heaven’s name could be the matter? And then with a dreadful sensation I remembered that wave of salt water.
 
 ===Chinese===
-“好了，”我对自己说，“出发！”
+「好了，」我对自己说，「出发！」
 于是我出发了，噗噗噗地穿过清凉的夜气，心情空前地轻快。开头那点小麻烦，如今平安过去了，倒显得这桩整个疯狂的冒险行动余下的部分都十分简单了。
 我驶到支线尽头，向右一拐上了正牌的干道，像一阵旋风似的呼啸前进。这时海已经看不见了，但左侧有一面湖泊的微光，近旁是低矮的石墙和影影绰绰的耕地。一座黑黢黢的低矮建筑飞掠而过，接着是一块嶙峋狰狞的立石，然后路面下凹，过了凹处又是一段小小的上坡。正当我冲上这道坡时，心里猛地一沉。噗噗！我的车响亮而断然地叫着，接着便是一阵可怕的停顿。噗！又是一声；随后两三声有气无力的爆炸，再往后就是寂静。我的路走完了；我跨下车，落到了路面上。
-“见鬼！”我喃喃道。
+「见鬼！」我喃喃道。
 我擦洗过这东西，上了油，查验过一切正常；到底见鬼出了什么毛病？接着，我带着一种可怕的感觉，想起了那股咸涩的海水。
 
 ## II Night in the Ruined House / 二 废屋之夜
@@ -121,8 +121,8 @@ My own pocket map of course had no such minute details and I had to work my memo
 第二，把车丢在沟里，靠我这两条腿在天亮前赶完这段路，体力上绝无可能。我这辆车是那种没有脚蹬的新式车，我连用双脚蹭着地面一步步磨着走这种可怕的苦差都无法尝试。所以，今夜无论用什么可想见的办法，我都到不了我的安身之处了。
 另一方面，明晚依然会有人等我，因为我们的计划本就留出了应对意外的余地；所以只要我能把人和车藏过明天白天，一切或许还来得及。因此我必须想出一个藏身的办法。
 逻辑一路把我顺顺当当地送到这里，可现在难处来了——我上哪儿藏呢？这些岛屿，你们知道也罢、不知道也罢，实际上既无树又无篱。荒原和旷地倒很多，但对一个亡命者来说糟糕透顶——尤其是带着一辆摩托车的亡命者。山坡漫长而平缓，完全暴露在外；沟壑和谷地稀稀落落，且更难抵达。岩石间的洞穴和裂隙无疑能找到，但在黑暗里摸索着找，我很可能摔断脖子。想想看，一个推着摩托自行车的人，借着星光找山洞！
-接着，一个天赐的灵感降临了。在艇上，我们当然备有地图，每一座房屋，再小也标了出来，还注明谁住在里面等等。我们办事讲究彻底，尽管有些细节当时未必看得出有什么明显的用处。此刻我为我们这套体系暗暗称颂，因为我猛然在心眼里看见图上标着“倾颓无人居住”字样的一组农舍。可它到底在哪儿呢？
-我自己那张口袋地图当然没有这么细的详情，我只好拼命调动记忆。忽然间，那张图清清楚楚地呈现在我眼前，仿佛它真真切切摆在我眼皮底下，而不是安然躺在大西洋底。“我还有一线机会！”我对自己说。
+接着，一个天赐的灵感降临了。在艇上，我们当然备有地图，每一座房屋，再小也标了出来，还注明谁住在里面等等。我们办事讲究彻底，尽管有些细节当时未必看得出有什么明显的用处。此刻我为我们这套体系暗暗称颂，因为我猛然在心眼里看见图上标着「倾颓无人居住」字样的一组农舍。可它到底在哪儿呢？
+我自己那张口袋地图当然没有这么细的详情，我只好拼命调动记忆。忽然间，那张图清清楚楚地呈现在我眼前，仿佛它真真切切摆在我眼皮底下，而不是安然躺在大西洋底。「我还有一线机会！」我对自己说。
 
 ===Original===
 By the light of my torch I had a careful look at my small map, and then I set forth pushing my lifeless cycle. To get to my refuge I had to turn back and retrace my steps (or perhaps I should rather say my revolutions) part way to the shore till I came to a road branching southwards, roughly parallel to the coast. It ascended continuously and pretty steeply, and I can assure you it was stiff work pushing a motorcycle up that interminable hill, especially when one was clad for warmth and not for exercise. Dimly in the waxing moonlight I could see low farm buildings here and there, but luckily not a light shone nor a dog barked from one of them. Glancing over my shoulder I saw the sea, now quite distinct and with a faint sheen upon its surface, widening and widening as I rose. But I merely glanced at it enviously and concentrated my attention on the task of finding my “ruinous and uninhabited” farm. I twice nearly turned off the road too soon, but I did find it at last﻿—a low tumbledown group of little buildings some two hundred yards or so off the road on the right, or seaward side. Here the cultivated fields stopped, and beyond them the road ascended through barren moorland. My refuge was, in fact, the very last of the farms as one went up the hill. It lay pretty isolated from the others, and there was a track leading to it that enabled me to push my cycle along fairly comfortably.
@@ -132,10 +132,10 @@ Though there was not a sign of life about the place, and not a sound of any kind
 This eloquence pleased my young friend so much that he lit another cigarette.
 
 ===Chinese===
-借着电筒的光，我仔细看了一回小地图，随即推着那辆死气沉沉的车上了路。要去我的避难所，就得折回去，沿来路（或许我该说沿来时的一圈圈轮转）朝海岸方向回走一程，直到碰上一条向南岔出的路，大致与海岸平行。它一路持续上坡，而且相当陡，我可以向你们保证，推着一辆摩托车爬那道没完没了的坡实在够呛，尤其当你一身装束是为御寒而非为运动的时候。借着渐盈的月光，我隐约看见四处低矮的农舍，所幸没有一户亮灯，也没有一声狗吠。回头一瞥，我看见大海——此刻已相当清晰，水面泛着微光——随着我升高而越来越开阔。但我只艳羡地望了它一眼，便专心去找我那座“倾颓无人居住”的农庄。我两次差点过早拐下大路，但终于还是找到了——在大路右侧，也就是临海一侧，离路约两百码的地方，一组塌败的低矮小屋。耕地到此为止，再往前，大路便在荒芜的沼原间攀升而上。我的避难所，实际上是上山路上的最后一座农庄。它与其他农舍相隔颇远，有一条小径通向它，让我推起车来还算顺当。
-“我落脚的地方本可能糟糕得多呢！”我满怀希望地自语道。
+借着电筒的光，我仔细看了一回小地图，随即推着那辆死气沉沉的车上了路。要去我的避难所，就得折回去，沿来路（或许我该说沿来时的一圈圈轮转）朝海岸方向回走一程，直到碰上一条向南岔出的路，大致与海岸平行。它一路持续上坡，而且相当陡，我可以向你们保证，推着一辆摩托车爬那道没完没了的坡实在够呛，尤其当你一身装束是为御寒而非为运动的时候。借着渐盈的月光，我隐约看见四处低矮的农舍，所幸没有一户亮灯，也没有一声狗吠。回头一瞥，我看见大海——此刻已相当清晰，水面泛着微光——随着我升高而越来越开阔。但我只艳羡地望了它一眼，便专心去找我那座「倾颓无人居住」的农庄。我两次差点过早拐下大路，但终于还是找到了——在大路右侧，也就是临海一侧，离路约两百码的地方，一组塌败的低矮小屋。耕地到此为止，再往前，大路便在荒芜的沼原间攀升而上。我的避难所，实际上是上山路上的最后一座农庄。它与其他农舍相隔颇远，有一条小径通向它，让我推起车来还算顺当。
+「我落脚的地方本可能糟糕得多呢！」我满怀希望地自语道。
 尽管这地方没有一丝生命的迹象，也没有任何声响，我在探看这座废弃农庄时依然步步谨慎。直到俯身穿过一扇敞开的门、安全进了其中一座屋子，我才敢用那支电筒。朝四下一照，我发现自己站在一个小而空空荡荡的房间里，它从前也许是客厅，也许是牛棚，什么都有可能，如今却似乎专门奉献给了荨麻的种植。头顶还剩着半边屋顶，在这破破烂烂的一组屋子里，它似乎和其他任何一间一样合用，于是我把车推了进去，踩平一两码见方的荨麻，背靠着墙在地板上坐下。然后我点上一支烟，沉思起来。
-“我年轻的朋友，”我对自己说，“你眼下的处境够尴尬，可是记住，你从前也陷入过尴尬的处境，那时可没有这些足以补偿的好处！让我们来数数这些好处，振作起来。你有幸为祖国建下这样的功勋，单个的德国人少有人能企及——只要这计划成功！倘若失败，你的牺牲也不会无人知晓、无人感念。无论结果如何，你都在责任的天梯上、也许还在名声的天梯上，攀上了一两级。”
+「我年轻的朋友，」我对自己说，「你眼下的处境够尴尬，可是记住，你从前也陷入过尴尬的处境，那时可没有这些足以补偿的好处！让我们来数数这些好处，振作起来。你有幸为祖国建下这样的功勋，单个的德国人少有人能企及——只要这计划成功！倘若失败，你的牺牲也不会无人知晓、无人感念。无论结果如何，你都在责任的天梯上、也许还在名声的天梯上，攀上了一两级。」
 这番雄辩让我那位年轻朋友大为受用，他又点上一支烟。
 
 ===Original===
@@ -145,7 +145,7 @@ When I awoke, it was broad daylight. Looking first through the pane-less window 
 First of all, I had a look round my immediate surroundings. I was well sheltered, as all the walls were standing, and there was most of a roof over my head (the last being a point of some importance in case any aircraft chanced to make a flight in this direction). It is true that the door was gone, but even here I seemed fortunate, for another small building, also dilapidated-looking but in somewhat better condition, stood right opposite the open doorway and hid it completely. This little building still had a dishevelled door which stood closed, and for a moment I half thought of changing my shelter and taking possession of it; and then I decided that where fate had directed my steps, there should I abide.
 
 ===Chinese===
-“再想想，”我接着说，“命运意外送给你一个多么好的机会，正好展示你的机变、你的冷静和你的胆量！若不是那股咸水，你的任务简直就太简单了。你在这桩行动里的份内事，不过是骑摩托车轻松跑两趟，也许再提几条建议、发几条反对意见，多半还会被当作废话搁到一边。如今你总算有真正考验你的东西了！”
+「再想想，」我接着说，「命运意外送给你一个多么好的机会，正好展示你的机变、你的冷静和你的胆量！若不是那股咸水，你的任务简直就太简单了。你在这桩行动里的份内事，不过是骑摩托车轻松跑两趟，也许再提几条建议、发几条反对意见，多半还会被当作废话搁到一边。如今你总算有真正考验你的东西了！」
 这番演说的效果就不那么令人振奋了。事实上，它使我极其严肃地思索起来：这番隐含的、对我克服困难之能力的赞许，我怎样才能最好地予以兑现。天亮之前，我只需安坐不动，可天亮之后呢——怎么办？我沉思了几分钟，随后得出结论：睡上一两个钟头多半能让头脑清新。我知道太阳一出我准会醒，于是合上眼，不多时便沉沉睡去。
 我醒来时已是天光大亮。先从没有窗扇的窗口望出去，又从屋顶的破洞望出去，我看见一个灰白、沉静的早晨，预示着会是晴朗的一天，虽然这于我是利是弊，我还拿不太准。农舍和田野周围似乎还没有人走动，所以在命运逼我摊牌之前，我还有从容斟酌的时间。
 首先，我把近旁的环境查看了一遍。我的藏身处遮蔽良好，四壁俱全，头顶上还剩大半边屋顶（后一点颇为要紧，万一有飞行器碰巧朝这个方向飞来的话）。门确实没了，但就连这一点我似乎也走运：另一座小屋正对着敞开的门口，同样一副破败相，只是状况略好，把门口完全挡住了。那座小屋还有一扇歪斜的门，闭着，一时之间我有点想换个地方，把那一间占为己有；转念又决定，命运既已引我至此，我便在此安身。
@@ -159,7 +159,7 @@ But then I answered back﻿—
 ===Chinese===
 接下来显然该检修摩托车了，我立刻动手，只是脑子里始终没停止盘算。约莫一个钟头工夫，我查明毛病出在汽化器，把它重新修好了，与此同时，我也开始掂量出处境的几分利弊。
 接着我吃了几块三明治，对着小酒壶抿了一口，点上一支烟，把眼下的局面端端正正摆到自己面前。
-“有摩托车，全岛任我驰骋，又有白天可以把岛搜个遍，我肯定能找到一个离好事的邻人们稍远些的藏身处，”我对自己说，“所以动身越早越好。”
+「有摩托车，全岛任我驰骋，又有白天可以把岛搜个遍，我肯定能找到一个离好事的邻人们稍远些的藏身处，」我对自己说，「所以动身越早越好。」
 可随即我又自己反驳道——
 
 ===Original===
@@ -169,8 +169,8 @@ Finally I decided to compromise. I should stay where I was till the hour when al
 From my seat amid the nettles I could see right through the open door, and my eyes all this while were resting on the glimpse of grey building outside. All at once I held my breath, and the hand that was lifting a cigarette to my lips grew rigid. A thin wisp of smoke was rising from the chimney.
 
 ===Chinese===
-“话又说回来，要找到比这更好的地点，也许得花上好几个钟头，而一个人骑着摩托车在乡野间横冲直撞，清早时分绝对比正午或下午更显眼——到了那时，骑摩托车的人已是寻常景物。
-“再说，倘若我当真想离开此地，那也决不能让人瞧见我从一座破屋里推着车钻出来——至少，若我还希望被当作这片风景里一个正常的点缀，就不能。眼下我还有机会不为人察觉地脱身；等到今天晚些时候，还会有这样的机会吗？”
+「话又说回来，要找到比这更好的地点，也许得花上好几个钟头，而一个人骑着摩托车在乡野间横冲直撞，清早时分绝对比正午或下午更显眼——到了那时，骑摩托车的人已是寻常景物。
+「再说，倘若我当真想离开此地，那也决不能让人瞧见我从一座破屋里推着车钻出来——至少，若我还希望被当作这片风景里一个正常的点缀，就不能。眼下我还有机会不为人察觉地脱身；等到今天晚些时候，还会有这样的机会吗？」
 最后我决定折中行事。我就待在原地，等到农户家家吃午饭的时辰。那时我大可指望悄没声息地溜出去，随后再纵横乡野寻找理想的藏身处，不致惹人特别注意。然而这个方案无论有什么可取之处，都注定得不到检验了。
 从荨麻丛中的坐处，我可以径直望穿那扇敞开的门，这一路我的目光始终落在门外隐约可见的那座灰色小屋上。突然间我屏住了呼吸，正把一支烟举向唇边的手僵在了半空。一缕细细的炊烟，正从那烟囱里袅袅升起。
 
@@ -183,10 +183,10 @@ I heard her steps coming towards me, and then her shadow filled the doorway. The
 She did not start. She did not speak. She just stared at me out of as unpleasant-looking a pair of old eyes as I have ever looked into. I suspected at once why the old crone lived here by herself; she did not look as if she would be popular among her neighbours.
 
 ===Chinese===
-“倾颓”，这组农舍确实当之无愧；可“无人居住”——显然不大尽然！我悄悄起身，走向门口，刚到门边，对面那座屋子的门便开始打开。我退后一步，从墙角探望出去，足足等了将近一分钟才有下文。我那位邻居，不管是谁，动作似乎慢得没道理。
+「倾颓」，这组农舍确实当之无愧；可「无人居住」——显然不大尽然！我悄悄起身，走向门口，刚到门边，对面那座屋子的门便开始打开。我退后一步，从墙角探望出去，足足等了将近一分钟才有下文。我那位邻居，不管是谁，动作似乎慢得没道理。
 随后出现了一个非常苍老、佝偻、干瘪的女人，头上裹着灰披肩。她缓缓环顾四周，先看一边，再看另一边，我小心地缩回身子；但即便在缩回时我也知道为时已晚。一缕烟把我们两个都暴露了。这回是我那支烟冒出的一缕青烟，我看得清清楚楚，正从敞开的门口飘出去。
 我听见她的脚步朝我走来，接着她的影子堵满了门口。除了毅然迎上前去，别无他法。
-“早上好！”我和颜悦色地说。
+「早上好！」我和颜悦色地说。
 她没有吃惊。她也没有说话。她只是盯着我瞧，那是我所见过的最难看的一双老眼睛。我立刻就猜到这老太婆为什么独自住在这里了；她那副模样，就不像能在邻居中讨人喜欢的。
 
 ===Original===
@@ -197,11 +197,11 @@ Then at last she spoke, and I thought I had never heard a more sinister remark.
 “Maybe it will be a fine day for some,” she replied.
 
 ===Chinese===
-“我看今天会是个晴天，”我轻快地接着说。
+「我看今天会是个晴天，」我轻快地接着说。
 她只管继续盯着我；倘若说我曾在人的眼睛里见过猜疑，那么我在她眼里看见的就是。
-“您自己怎么看？”我含笑问道。“您比我会看天色，这我毫不怀疑。”
+「您自己怎么看？」我含笑问道。「您比我会看天色，这我毫不怀疑。」
 最后她终于开口了，而我从不曾听过比这更不祥的话。
-“对某些人来说，也许是个晴天。”她答道。
+「对某些人来说，也许是个晴天。」她答道。
 
 ===Original===
 “I hope I may be one of them!” I said as cheerfully as possible.
@@ -211,10 +211,10 @@ It struck me that a word of explanation would be advisable.
 Her baleful gaze turned upon my hapless motorcycle.
 
 ===Chinese===
-“但愿我也算其中一个！”我尽可能快活地说。
+「但愿我也算其中一个！」我尽可能快活地说。
 她一个字也没有回答，而她的沉默把这番不祥的影射补得完完整整。
 我觉得最好还是解释一句。
-“我的车坏了，”我说，“我冒昧把它推进这儿来修。”
+「我的车坏了，」我说，「我冒昧把它推进这儿来修。」
 她那凶狠的目光转到我那倒霉的摩托车上。
 
 ===Original===
@@ -225,11 +225,11 @@ Her baleful gaze turned upon my hapless motorcycle.
 “Then,” said she, “you’ve been here a long while, for there’s been no rain since I wakened up.”
 
 ===Chinese===
-“你干吗非得在这儿头修？”她问道；问得确实在点子上，我不能不承认。
-“这是我找得到的最方便的地方。”我漫不经心地答道。
-“兴许是怕它淋雨？”她提示道。
-“唔，”我承认，“有个屋顶总有几分好处。”
-“那么，”她说，“你在这儿待了好一阵子了，我睡醒到现在可一直没下雨。”
+「你干吗非得在这儿头修？」她问道；问得确实在点子上，我不能不承认。
+「这是我找得到的最方便的地方。」我漫不经心地答道。
+「兴许是怕它淋雨？」她提示道。
+「唔，」我承认，「有个屋顶总有几分好处。」
+「那么，」她说，「你在这儿待了好一阵子了，我睡醒到现在可一直没下雨。」
 
 ===Original===
 “But I didn’t say I came here for shelter,” I said hastily.
@@ -239,11 +239,11 @@ I felt inclined to tell her that she had missed her vocation. What a terrible sp
 “Have it your own way, my good dame!” I said lightly.
 
 ===Chinese===
-“可我没说我是进来躲雨的。”我急忙说。
+「可我没说我是进来躲雨的。」我急忙说。
 她又盯了我片刻。
-“你一会儿这么说，一会儿那么说。”她断言道。
+「你一会儿这么说，一会儿那么说。」她断言道。
 我真想告诉她，她入错了行。她要是当了那种吹胡子瞪眼、盘问不休的律师，会是何等厉害的角色！不过，我认定最稳妥的路数还是快活客气。
-“随您怎么想吧，我这位好心的老太太（dame）！”我轻巧地说。
+「随您怎么想吧，我这位好心的老太太（dame）！」我轻巧地说。
 
 ===Original===
 Her evil eyes transfixed me.
@@ -254,10 +254,10 @@ Her evil eyes transfixed me.
 
 ===Chinese===
 她那双恶狠狠的眼睛把我钉在原地。
-“你是个外国人吧。”她说。
-“外国人！”我喊道，“您怎么会想到这上头？”
-“你用的词怪。”她答道。
-“什么词？”我追问。
+「你是个外国人吧。」她说。
+「外国人！」我喊道，「您怎么会想到这上头？」
+「你用的词怪。」她答道。
+「什么词？」我追问。
 
 ===Original===
 “Dame is the German for an old woman,” said she.
@@ -267,11 +267,11 @@ Again I was answered by a very ominous silence. It occurred to me very forcibly 
 “Well,” I said, “my bicycle is mended now, so I had better be off.”
 
 ===Chinese===
-“Dame 在德国话里就是老女人的意思。”她说。
+「Dame 在德国话里就是老女人的意思。」她说。
 这项惊人的语文学发现，换在别的时候准会逗笑我，可此刻它只是再清楚不过地向我表明，她的心思正往哪儿跑。
-“唔，”我说，“那要是德国话，我只能说，这门可恶的语言我生平还是头一回说出口！”
+「唔，」我说，「那要是德国话，我只能说，这门可恶的语言我生平还是头一回说出口！」
 回答我的又是一阵极不祥的沉默。我痛切地感到，越快离开这一带越好。
-“好了，”我说，“我的车修好了，我该走了。”
+「好了，」我说，「我的车修好了，我该走了。」
 
 ===Original===
 “You had that,” she agreed.
@@ -281,9 +281,9 @@ Instinctively I should liked to have turned uphill and got clear of this distric
 As I sped down that hill and swung round away from the sea at the foot, I did a heap of quick thinking. As things had turned out I dared not make for any place of concealment far off the highroads. Now that there was a probability of the hue and cry being raised, or at least of a lookout being kept for me, the chances of successfully slipping up the valley of some burn without anyone’s notice were enormously decreased. I had but to glance round at the openness of the countryside to realise that. No; on the highroads I could at least run away, but up in the moors I should be a mere trapped rat.
 
 ===Chinese===
-“是该走了。”她表示同意。
-“再见！”我推车出去时喊道，可她一个音节也没有回。
-“命运逼我摊牌，可真是一点工夫也不耽误！”我推着摩托车沿小径向大路走去时自语道。我觉得不回头看更明智，但刚到路边，我从左肩回望了一眼，那老太婆正在穿田过野，步子比我料想的麻利得多，直奔最近的农舍而去。命运这是要狠狠地逼我摊牌了。
+「是该走了。」她表示同意。
+「再见！」我推车出去时喊道，可她一个音节也没有回。
+「命运逼我摊牌，可真是一点工夫也不耽误！」我推着摩托车沿小径向大路走去时自语道。我觉得不回头看更明智，但刚到路边，我从左肩回望了一眼，那老太婆正在穿田过野，步子比我料想的麻利得多，直奔最近的农舍而去。命运这是要狠狠地逼我摊牌了。
 凭本能，我本想立刻转上坡路，马上离开这个地段，但我拿不准车子的脾气，不敢一上来就冒险爬陡坡。于是我全速沿前一晚来的那条路冲下坡去，在与那老太婆相距不远的地方擦过，还注意到不止一个田里的雇工或门口的女人，饶有兴味地盯着这个清早骑车的家伙。等到消息传开，说他从哪儿来、说话里掺和着哪国语言，他们要做的可能就不止是盯着看了。不远的地方就有一处电报局。
 我顺着山坡飞驰而下，在坡底拐弯离开海的方向，一路上飞快地盘算。照眼下的情形，我不敢再去大路以外很远的任何藏身之处了。既然很可能要闹得一片缉捕声，至少也会有人留神提防我，想不声不响地溜进哪条溪谷而不被察觉，把握就大大减小了。只需环顾一下这一带的开阔乡野，就能明白这一点。不；在大路上我至少还能逃跑，可到了荒原里，我就不过是只落了陷阱的老鼠。
 
@@ -295,7 +295,7 @@ Presently a side road opened, leading back towards the coast, and round the corn
 It was then that I fell into the true spirit for such an adventure. Since the chances were everywhere against me *if* my enemies took certain steps, well then, the only thing to do was to hope they did not take them and dismiss that matter from my mind. I was taking the best precautions I could think of, and the cooler I kept and better spirits I was in, the more likely would luck be to follow me. For luck is a discerning lady and likes those who trust her. Accordingly, the sun being now out and the morning beautifully fine, I decided to enjoy the scenery and make the most of a day ashore.
 
 ===Chinese===
-接着我灵机一动，想骑着车在岛上来回兜“之”字，走走停停，逢人便搭句话，留下假线索，好把可能的追兵搅糊涂。可是汽油怎么办？万一真被追起来，每一滴都可能用得着。于是这个方案也被我放弃了。
+接着我灵机一动，想骑着车在岛上来回兜「之」字，走走停停，逢人便搭句话，留下假线索，好把可能的追兵搅糊涂。可是汽油怎么办？万一真被追起来，每一滴都可能用得着。于是这个方案也被我放弃了。
 最后，我定下了一个方案，如今回想，它的胜算确也不亚于我能想到的任何办法。要找我，最不大可能找的地方，就是从我昨夜避难所旁经过的那条路再往前几英里处，方向恰与人们看见我出发的方向相反。我决定绕个弯子，再折回那条路上去。
 到达昨夜出事地点时，我已拿定这个主意。所幸我的车此刻跑得像头鹿，几秒钟便掠上那道小坡，绕着湖疾驰，每分钟都展现出新的景致：圆顶的石楠山冈和宽阔的绿色或褐色谷地。在路上一处冷清的地段，我跳下车，重新研究了地图，然后再度疾驰而去。
 不久，一条岔路出现，折回海岸方向，我拐过弯疾驰而去；可就在那时，我痛切地感到自己这番表演实在全无指望——也就是说，倘若真有人为我发动一场认真而有组织的搜捕。因为路边星罗棋布尽是人家，诚然往往相隔很远，可偏偏家家都把那片开阔乡野尽收眼底。就在我转弯的角上便有一两座屋子，我分明看见一张脸出现在窗口，望着我轰隆隆驶过。这种摩托车闹出的动静，简直像地狱里放出来的！
@@ -309,7 +309,7 @@ Up a long hill my engine gently throbbed, with moorland on either side that seem
 
 ===Chinese===
 第一步是放慢车速，能骑多慢骑多慢，随即我便看出，这样各方面都是最明智的。动静小了，扬尘少了，整个人也远不那么像个稀罕物了。这大大鼓舞了我坚守这个新决定。
-“我一切都托付给运气，她自会指点我！”我对自己说。
+「我一切都托付给运气，她自会指点我！」我对自己说。
 我朝海岸方向驶去，穿过一条宽阔的沼泽谷地，四周人家寥寥，不多时便看见大海在眼前铺展开来，很快踏上了我要找的那条路。在路口，我凭一阵冲动跳下车，驻足眺望四外风景。一片肥沃的谷地从我立足处倾泻而下，直落到海岬之间的小海湾。谷中布满小小的农庄，霎时间，一种非同寻常的安宁与静谧之感攫住了我。这里当真是一个处于战争中的国家吗？海战当真已近在咫尺，在那片闪亮的水面底下，此刻说不定正有一艘潜艇潜行，或一枚脱锚的水雷漂荡？眼前开阔、明丽、安详的气象——大片澄澈的蓝天，云雀在高空歌唱，海鸟在岸边啼叫——像魔杖一样抚慰了我的心绪。我重新跨上车，怀着一种令人惊异的愉快心情继续前行——对一个距被捕只差毫厘、且很可能距受辱而死也只差毫厘的间谍来说。
 发动机轻轻震颤着爬上一道长长的山坡，两侧尽是沼原，看那样子被狂风和海上的浪花蹂躏得连石楠都难以茂盛。我本打算在路边停下歇歇，但看了一眼地图，总的说来，我还是觉得最好再跑出一两英里，把自己和那位眼神凶狠的老太太拉开些距离。到了坡顶，左侧的内陆乡野尽收眼底，一派不见树木的北地风光，青绿与褐色相间，许多湖泊映着日光。比这更无望的藏身之地我从未见过，而我那孤注一掷的决心反倒更坚定了。只能靠运气保护我了。
 
@@ -321,7 +321,7 @@ On the road behind me I did hear sounds several times, which I confess disturbed
 
 ===Chinese===
 我又骑下一道更陡的坡，只是此刻置身于无数小农庄之间，前方又有一个海湾闪着光。那条路几乎笔直地扎向水面，随即猛一拐弯，沿着湾沿而行，向陆一侧只有空荡荡的海滨草地。农庄落在身后，岸边的一座宅邸还在前方不远处，而当我来到一处夹在大路和下方海滩之间的小小石墙围地里时，四下不见一个人影。我跳下车，把它牵过围地放倒在地上，然后背靠着那道乱石矮墙坐下，双脚几乎伸出砾石陡坡的边沿，坡下便是沙滩。
-我只不过刚刚避出视线，可除非有人沿海滩步行，我确乎是看不见了。我强烈地感到，自从把自己交托给运气，我的每一阵冲动都成了神启。倘若由我来搜捕我自己，我会做梦想到去寻找那个神秘的逃亡者吗——在一道三英尺高的墙后，离大路不过二十步，而且完全暴露在一片开阔的滩头前？“不会，”我对自己说，“我肯定不会！”
+我只不过刚刚避出视线，可除非有人沿海滩步行，我确乎是看不见了。我强烈地感到，自从把自己交托给运气，我的每一阵冲动都成了神启。倘若由我来搜捕我自己，我会做梦想到去寻找那个神秘的逃亡者吗——在一道三英尺高的墙后，离大路不过二十步，而且完全暴露在一片开阔的滩头前？「不会，」我对自己说，「我肯定不会！」
 我坐在那里，一个钟头接一个钟头地晒着太阳，虽然衣裳厚重，海上吹来的阵阵清凉微风使我不至于热不可耐。潮水在我到达时还相当高，此时缓缓退下沙滩，但除了海鸥和尖声啼叫的小水鸟的盘旋奔跑，海滩上再无别的动静。整整那段时间，下面没有出现一个人影。平静闪亮的海面一直空空荡荡，只有一回，约莫一刻钟工夫，一艘驱逐舰在远处缓缓驶过。朝海的一面没有一丝危险的迹象，也没有半点可忧之处。
 身后的路上，我确实几次听见声响，我承认，它们对我心境平静的搅扰，远比我打算流露的大。有一回一辆汽车嗡嗡驶过，那声音如此急速而可怕地涨大，要不屏住呼吸，我实在做不到。马车得得的蹄声有两次使我不由自主地寻思，车上是不是坐着两个带卡宾枪的人。但最让我心烦的，也许还是大车那种缓慢而漫长的吱嘎声。它们过一趟竟要那么久！我对大车生出了一种极其强烈的厌恶。
 
@@ -333,7 +333,7 @@ He was a countryman, a small farmer or hired man, I should judge﻿—a broad-fa
 
 ===Chinese===
 我确实引以自许的是，我不曾一次屈从于诱惑，探头望过墙去看路上过的是谁。我甚至连头也不转、不去试图从石缝里窥看，只是像只帽贝一样钉坐不动，直到那些声响完全消逝。我采取的唯一预防措施是，倘若当时恰好在抽烟，就把烟掐灭。
-在这场漫长的日光浴里，我吃掉了大部分剩下的三明治和一两块巧克力，其余的留着应急。终于，随着太阳转移，渐渐下落，直到正照进我的眼睛，我意识到下午已过去大半，希望也越升越高。看来我真要获准在大路二十码之内一直待到天黑了。“到那时就随他们找我吧！”我想。
+在这场漫长的日光浴里，我吃掉了大部分剩下的三明治和一两块巧克力，其余的留着应急。终于，随着太阳转移，渐渐下落，直到正照进我的眼睛，我意识到下午已过去大半，希望也越升越高。看来我真要获准在大路二十码之内一直待到天黑了。「到那时就随他们找我吧！」我想。
 我不认为那阵乐观的劲头使我做出过任何轻率的举动。我知道当时我没有抽烟，其实，那必定只是运气存心向我表明，我不是她唯一宠爱的人。总之，我最初听见脚步声时，它已在离我不到五码的草地上，紧接着一个人从墙角转出来，一眼看见我，猛地僵住了。
 他是个乡下人，依我看是个小自耕农或雇工——宽脸膛，红胡子，阔肩膀，模样挺和善。他想必已沿着路边的草地走了一段路，至于什么缘故让他偏离几码绕到墙角来看看，我至今也没弄明白。也许他本想从那里下海滩去。总之他就站在那里，我们默默对视了片刻，我敢断言，就像他亲口说了那样：那个形迹可疑的骑摩托车者的故事，他已经听说了。
 
@@ -346,10 +346,10 @@ This discouraging manner was very ominous, for the man was as good-natured and a
 He continued to look at me steadily, and made no answer at all this time. Then he turned his back to me very deliberately, lifted his felt hat, and waved it two or three times round his head, evidently to someone in the distance. I saw instantly that mischief was afoot and time precious, yet the fellow was evidently determined and stouthearted, besides being physically very powerful, and it would never do to rouse his suspicions to the pitch of grappling with me. Of course I might use my revolver, but I had no wish to add a civilian’s death to the other charge I might have to face before that sun had set. Suddenly luck served me well again by putting into my head a well-known English cant phrase.
 
 ===Chinese===
-“下午天气真好。”我搭话说，人没有起身，而且我希望，除了结识新相识的愉快之外，没有显出任何激动的迹象。
-“啊。”他说，简短而警惕。
+「下午天气真好。」我搭话说，人没有起身，而且我希望，除了结识新相识的愉快之外，没有显出任何激动的迹象。
+「啊。」他说，简短而警惕。
 这种拒人千里的态度很不祥，因为这个人是我所遇过的脾气最好、模样最和善的家伙之一。
-“看这天色，一时半会儿晴定。”我说。
+「看这天色，一时半会儿晴定。」我说。
 他仍旧目不转睛地打量我，这一回干脆一声不吭。随后他不慌不忙地背过身去，举起毡帽，绕着头顶挥了两三下，显然是冲着远处的什么人。我立刻看出大事不妙，时间宝贵，可这家伙显然又坚决又胆壮，体格还十分强壮，绝不能把他的疑心激到跟我动手的地步。当然，我可以动用手枪，但我无意在那轮太阳落山之前，在我可能要面对的罪名之外，再添上一条平民的死。忽然，运气又帮了我的忙，让我脑子里蹦出一句有名的英语俗语。
 
 ===Original===
@@ -360,11 +360,11 @@ He was utterly taken aback, and looked rather foolish. I sat still and continued
 “I was just waving on a friend,” he explained, and I could detect a note of apology in his voice. For the moment he was completely hoodwinked. How long it would last Heaven knew, but I clearly could not afford to imitate Mr. Asquith, and “wait and see.”
 
 ===Chinese===
-“你常这样发作吗？”我含笑问道。
+「你常这样发作吗？」我含笑问道。
 他又转过身来，茫然瞪着我。我学着他挥帽子的动作，笑了。
-“还是说，这是贵府的家传规矩？”我问。
+「还是说，这是贵府的家传规矩？」我问。
 他整个人愣住了，样子显得相当傻。我坐着不动，继续冲他微笑。接着他自己也咧嘴笑了。
-“我不过是朝一个朋友挥挥手，催他快些。”他解释道，话音里听得出几分歉意。此刻他是完全被蒙住了。这能维持多久只有天知道，但我显然学不起阿斯奎斯先生那套“等着瞧”。
+「我不过是朝一个朋友挥挥手，催他快些。」他解释道，话音里听得出几分歉意。此刻他是完全被蒙住了。这能维持多久只有天知道，但我显然学不起阿斯奎斯先生那套「等着瞧」。
 
 ===Original===
 “Oh,” I said with a laugh, “I see!”
@@ -374,9 +374,9 @@ I never saw a man more obviously divided in mind. Was I the suspicious person he
 I had planted my cycle on the road, and was ready to mount before my friend had made up his mind what to do. Even then his procedure luckily lacked decision.
 
 ===Chinese===
-“哦，”我笑道，“我明白了！”
+「哦，」我笑道，「我明白了！」
 接着我瞥了一眼腕表，喊了一声，一跃而起。
-“天哪，我要迟到了！”我说着，拎起车子轻快地推上大路，一路还亲切地念叨：“日子可不如先前那么长了！”
+「天哪，我要迟到了！」我说着，拎起车子轻快地推上大路，一路还亲切地念叨：「日子可不如先前那么长了！」
 我从没见过一个人如此明显地左右为难。我到底是他起初以为的那个可疑人物？还是一位正派安分的绅士？趁这工夫，我朝大路方向飞快扫了一眼，一眼便足够了。就在我早上下来的那道陡坡脚下，一个人正跨上一辆摩托车。他旁边还站着一两个人——就远距离判断，是乡下人。把事情串起来看，情况很明白：我这位朋友方才正是那一伙里的一个，他们闲聊的那个对象，是一个搜寻我的骑摩托车的人，他竟然停在离我坐处刚过四分之一英里的地方打听消息。他很可能已在那儿待了一些时候，而且几乎可以肯定，若不是这场冤家路窄的倒霉巧遇，他本会径直骑过去，根本疑不到我的存在。
 我已把车撑上大路，还没等我的朋友拿定主意怎么办，就做好了上车的准备。即便那时，幸而他的举动也还犹豫不决。
 
@@ -388,11 +388,11 @@ On I sped, working rapidly up to forty miles an hour, and quite careless now of 
 “I’ll try them!” I said to myself.
 
 ===Chinese===
-“对不起，先生——！”他开口道，朝我迈了一步。
-“晚上见！”我大喊一声，下一瞬发动机已经点着，我已坐上了车座。
-即便如此，我的追兵也已跑出了很大的速度，若不是他停下来向我刚才那位相识打听，他必定能追上我。当时我正拐过一个弯，所以能回头瞥一眼，看清了情形。那个骑车的人正在重新上车，我注意到他穿着十分深色的衣服。那也许是不是制服，说不准，但我觉得就是。无论如何，我对与他结识提不起半点兴致。
+「对不起，先生——！」他开口道，朝我迈了一步。
+「晚上见！」我大喊一声，下一瞬发动机已经点着，我已坐上了车座。
+即便如此，我的追兵也已跑出了很大的速度，若不是他停下来向我刚才那位相识打听，他必定能追上我。当时我正拐过一个弯，所以能回头瞥一眼，看清了情形。那个骑车的人正在重新上车，我注意到他穿着十分深色的衣服。那也许是、也许不是制服，说不准，但我觉得就是。无论如何，我对与他结识提不起半点兴致。
 我一路疾驰，很快加到每小时四十英里，此刻全然顾不上自己会引起什么小小的轰动。我自己心里的轰动已经够多，也就不吝惜给别人一点。公路很快离开海岸，径直折向内陆，不久便沿着一片长长的芦苇水泽的边缘蜿蜒起来，对岸是一道陡岸。这一路蜿蜒给了我几次瞥见追兵的机会，我看自己一点儿也没甩开他；说实在的，他反而在一步步赶上来。
-“那就试试它们吧！”我对自己说。
+「那就试试它们吧！」我对自己说。
 
 ===Original===
 “Them” were nails. Wiedermann had done me no more than justice in assuming I had come well provided against possible contingencies. Each of my side-pockets had a little packet of large-headed, sharp-pointed nails. I had several times thrown them experimentally on the floor of my cabin, and found that a gratifying number lay point upwards. I devoutly prayed they would behave as reasonably now.
@@ -402,7 +402,7 @@ That, in fact, was what he did, for in this open country I was able a few minute
 There was now quite a good chance that I might retain my freedom till night fell, and if I could hold out so long as that﻿—well, we should see what happened then! But what was to be done in the meantime? A strong temptation assailed me, and I yielded to it. I should get as near to my night’s rendezvous as possible, and try to find some secluded spot there. It was not perhaps the very wisest thing to risk being seen there by daylight and bring suspicion on the neighbourhood where I meant to spend two or three days; but you will presently see why I was so strongly tempted. So great, in fact, was the temptation that till I got there I hardly thought of the risk.
 
 ===Chinese===
-“它们”是钉子。维德曼认定我对可能的不测作了充分准备，这倒没有高估我。我两侧的口袋里各有一小包大头尖钉。我曾几次在舱室地板上做过试验，发现相当可观的一部分都是尖头朝上落定的。我虔诚地祈祷它们此刻也这般识趣。
+「它们」是钉子。维德曼认定我对可能的不测作了充分准备，这倒没有高估我。我两侧的口袋里各有一小包大头尖钉。我曾几次在舱室地板上做过试验，发现相当可观的一部分都是尖头朝上落定的。我虔诚地祈祷它们此刻也这般识趣。
 这段路用来施展它们再理想不过——狭窄，既没有一户人家可以救援，也没有一个看客目睹这幕形迹十分可疑的表演。我朝身后撒了一把，在下一个路弯回头查看战果。那人还跑得正欢。我又撒了一把，接着第三把，但此后道路直了一段，直到它向右绕过湖头，我才又看见他。他远远地停在了后面，正在检查轮胎。
 这时影子已渐渐拉长，但要等黑暗真正庇护我，还有几个钟头，这段时间我拿自己怎么办，又往哪里去？从清晨我被发觉，到这个骑车人出现在我原以为他们最后才会搜到的地方，其间隔了那么久，据此判断，岛上的其余地方多半已搜过一遍，喧腾的缉捕声到这时也已平息。所以在一段时间里，我在哪里都该相当安全：直到我的追兵抵达一处电报局，其他探子再被召集派出为止。而且，只要我这人是寻常人的性子，他必定会先浪费大量宝贵时间给轮胎打气、补胎，最后才认栽放弃，步行去电报局。
 事实正是如此，因为在这开阔的乡野，几分钟之后我还能远远望见他停在湖边没动。不过，我虽然相信听凭运气，却喜欢给自己尽可能多的机会。所有电报局的位置我都心中有数，其中一处离他比我乐意的稍近了些。于是又往前半英里，在一处山坡上的僻静地点，我跳下车，手脚并用地爬上路边一根电线杆，随后从口袋里掏出又一个灵机一动的产物。等我再爬下来时，线上已经断了一截。
@@ -427,8 +427,8 @@ I glanced quickly round, and then I realised how wonderfully luck was standing b
 After a few minutes’ laborious dragging of my cycle I found myself in a small depression in the heather, where, by lying down, I could remain quite out of sight unless someone walked right into me﻿—and it seemed improbable that anyone should take such a promenade with the good road so close at hand. By raising myself on my knees I could command the same engrossing view I had seen from the road, only I now also saw something of the country that sloped down to the sea; and with a thrill of exultation I realised that this prospect actually included our rendezvous.
 
 ===Chinese===
-这支大舰队中一个孤零零的庞然大物，正缓缓横越这片闭锁的湾池。与它平行、相隔很远的地方，一条小船在移动，后面匀速跟着一个方形小物，阳光照在那上面，显出红色。突然，那庞然大物喷出一连串长长的亮光。几秒钟内再无别的动静，随后几乎是同时，“轰！轰！轰！”撞进我的耳朵，一道道高高的白色水柱在远处那个红色靶标周围腾起。英国的大舰队正在为“那一天”作准备！
-我一眼就认出了那艘大舰；至少认出它是某四艘之一。有一阵子我竟看它的炮术操演练得入了迷，挪不动步子。我留意到它的炮弹落点如何分布——事实上我留意了好几件事；随后猛然醒悟，再在这条露天的路上耽搁下去，我很有可能背靠一面墙、眼蒙一条手帕。而“我正在欣赏‘某某’号军舰的精彩炮术”这一申辩，多半不会被当作减轻罪行情有可原的理由！
+这支大舰队中一个孤零零的庞然大物，正缓缓横越这片闭锁的湾池。与它平行、相隔很远的地方，一条小船在移动，后面匀速跟着一个方形小物，阳光照在那上面，显出红色。突然，那庞然大物喷出一连串长长的亮光。几秒钟内再无别的动静，随后几乎是同时，「轰！轰！轰！」撞进我的耳朵，一道道高高的白色水柱在远处那个红色靶标周围腾起。英国的大舰队正在为「那一天」作准备！
+我一眼就认出了那艘大舰；至少认出它是某四艘之一。有一阵子我竟看它的炮术操演练得入了迷，挪不动步子。我留意到它的炮弹落点如何分布——事实上我留意了好几件事；随后猛然醒悟，再在这条露天的路上耽搁下去，我很有可能背靠一面墙、眼蒙一条手帕。而「我正在欣赏『某某』号军舰的精彩炮术」这一申辩，多半不会被当作减轻罪行情有可原的理由！
 我飞快环顾四周，这才明白运气正何等奇妙地守护着我。那座山顶上自然没有人家，而两侧下山的路几乎立刻就各拐一个急弯，我立在这座瞭望塔上，完全无人看得见。加之公路穿过一道鞍状的山颈，两旁石楠丛生；转眼间我已把车拖上向陆一侧的路坡，翻过坡沿不见了踪影，就算真有旅人出现也瞧不见。
 吃力地拖了几分钟车之后，我在石楠丛中找到一处小小的洼地。人往里一躺，便可完全避人耳目，除非有人径直撞到我身上——大路就在近旁，谁也不像是会来此散步的。跪起身子，方才在路上看到的那幅摄人心魄的景色便尽收眼底，而且此刻我还望见了向海边倾斜下去的一部分乡野；我心头一阵狂喜，意识到这幅展望里竟真的包括我们的会合点。
 
@@ -442,8 +442,8 @@ So far as I could see I had done nothing yet to draw suspicion to this particula
 ===Chinese===
 我小心翼翼地从那个小洼地的边沿探头张望时，看到的（从顶上数起）是：一大片淡蓝色的天空，贴近地平线处的絮状云朵已染上粉色，那是远远照在我身后的落日返照。接着是北海闪亮的一角；接着是一环绿色的岛屿，在右侧升起为高高的石楠山冈；接着是那片闭锁的水域和灰色的舰船，此刻已模糊难辨；接着是几片向上斜到我卧处的绿色陆地；而在这片田野间，离我不远，是一座灰色老式房屋的陡顶和山墙尖。那是本教区的牧师住宅，和平的职业阐释者与化身——教区牧师——那座安宁的居所；然而说来奇怪，恰恰是那座房子，让我目光贪馋地盯住不放。
 那艘单独的军舰已停止射击，随同它的伙伴们下了锚，舰队已模糊得看不出编成的细节，再没有什么能分散我对那座房子的注意了。我久久地紧紧盯住它，研究它与我这之间的地势，随后往一榻柔软的石楠上躺下，开始思考。
-依我看，我还没有做过什么引人怀疑这处地点的事，因为似乎根本没有人见到过我；但显而易见，明天必将对这个神秘的骑摩托车者展开一场严密紧逼的搜捕。我开始有点后悔剪断了那根电报线，把自己是何等人物张扬得那样明白。事到如今已很清楚，往后好些天里，在这些岛上骑摩托车将是一种不利于健康的消遣。即便在夜里，会有多少只耳朵谛听着我的“噗噗噗”，多少双眼睛扫视着黑暗中的道路？几处布置得当、构造简单的路障——不过是两根立柱架一根横木，每处再站一名哨兵——我还能有什么机会赶回那遥远的海湾，何况我刚刚又是在离它那么近的地方被人看见？
-“不过，”我对自己说，“这想得太远了。把这一窝马蜂招到耳边，不是我的过错。只能怪运气不好，加上一个笨手笨脚的水兵！”
+依我看，我还没有做过什么引人怀疑这处地点的事，因为似乎根本没有人见到过我；但显而易见，明天必将对这个神秘的骑摩托车者展开一场严密紧逼的搜捕。我开始有点后悔剪断了那根电报线，把自己是何等人物张扬得那样明白。事到如今已很清楚，往后好些天里，在这些岛上骑摩托车将是一种不利于健康的消遣。即便在夜里，会有多少只耳朵谛听着我的「噗噗噗」，多少双眼睛扫视着黑暗中的道路？几处布置得当、构造简单的路障——不过是两根立柱架一根横木，每处再站一名哨兵——我还能有什么机会赶回那遥远的海湾，何况我刚刚又是在离它那么近的地方被人看见？
+「不过，」我对自己说，「这想得太远了。把这一窝马蜂招到耳边，不是我的过错。只能怪运气不好，加上一个笨手笨脚的水兵！」
 
 ===Original===
 Just then I heard something approaching on the road below me, and in a minute or two it became unmistakably the sound of a horse and trap. At one place I could catch a glimpse of this road between the hummocks of heather, and I raised myself again and looked out. In a moment the horse and trap appeared and I got a sensation I shall not soon forget. Not that there seemed to the casual passerby anything in the least sensational about this equipage. He would merely have noticed that it contained, besides the driver, a few articles of luggage and a gentleman in a flat-looking felt hat and an overcoat﻿—both of them black. This gentleman was sitting with his back to me (he was in a small wagonette), but I could scarcely doubt who it was. But only arriving tonight!
@@ -456,7 +456,7 @@ The trouble of my discovery and its possible consequences still remained, but I 
 就在那时，我听见下面的路上有什么东西驶近，一两分钟后，那声音已明白无误是马车的动静。有一处地方，我能从石楠丛的土丘间瞥见这段路，我便又撑起身子望出去。马车很快就出现了，我得到一种不会轻易忘却的感觉。倒不是这辆车在过路人眼里有什么丝毫耸动之处。他只会注意到，车上除了赶车的，还有几件行李和一位戴扁平毡帽、穿大衣的先生——两样都是黑色。那位先生背朝我坐着（他坐的是一辆小型四轮马车），可我几乎不会怀疑他是谁。但他竟今晚才到！
 好奇心和焦灼如此吞噬着我，以致我稍稍冒了点险。出了洼地，我手脚并用地匍匐向前，爬到能瞥见通向那座房子的支路的地方，便伏在地上观望。
 那匹马一步一步走下陡坡，我既急切地想看个分明，又意识到自己哪怕片刻离开那处隐蔽的洼地也是孟浪，两下夹攻，度过了很难受的几分钟。这时天光正迅速暗下去，但要看见（或被看见）还是绰绰有余的，我终于又瞥见了那辆马车——恰在我料想的地方拐下了大路。随后我往回爬去，顾不得体面，只求快些。
-正是“他”！而他今晚才到。倘若不是我这桩意外，我会陷入怎样的尴尬境地！我从未如此热诚地感念过谁，除了那个让我的车滑落的笨拙水兵；至于打湿车子的那股咸水，简直像出自奇迹迭现的年代。
+正是「他」！而他今晚才到。倘若不是我这桩意外，我会陷入怎样的尴尬境地！我从未如此热诚地感念过谁，除了那个让我的车滑落的笨拙水兵；至于打湿车子的那股咸水，简直像出自奇迹迭现的年代。
 我被发觉的麻烦及其可能的后果依然存在，但此刻我几乎不去想它了，因为没发生的事已让我感激不尽。随后我又在石楠丛中舒展开身子，拿出全部的耐心，等待夜幕降临。
 
 # Part II — A Few Chapters by the Editor / 第二部分 — 编者的几章
@@ -473,7 +473,7 @@ His little parish church was seldom visited by strangers, and when by any chance
 就在同年七月，亚历山大·伯内特牧师发现自己无意间出了名，颇感窘迫。教区里一群小伙子响应祖国召唤，穿着卡其军装回家作最后的道别，他曾十分热心地容许自己坐在他们中间拍了张合影。况且那张照片拍得极好，他自己的肖像同他每天早晨刮脸时端详的那张脸确实惟妙惟肖，这使他相当满意。但这群人的合影先是在一家地方报纸上登了出来，随后又登上了一家销路确实极广的报纸，这就让他颇为难堪了。因为他是个谦逊、不爱抛头露面的人，再说他也觉得自己本该同样穿上卡其军装。
 这倒不是说伯内特先生真有什么可自责的，他已年过四十，超出兵役年龄好几年了。但他是个无儿无女的鳏夫，已在苏格兰东南部离边境不远处一个人烟稀少的教区待了十五年；自打失去妻子，他心里一直不安生，有点郁结，渴望换个环境、有些新的经历。他就要得着这些了，而尽管他自己毫无所觉，那张合影正是这一切的开端。说实在的，他那场离奇冒险起头的这些琐碎事，要从中嗅出危险，得有一颗与安排它们同样狡诈的头脑。而伯内特先生一点也不狡诈，是个单纯安静的人。外表上他身材偏高，脸刮得干干净净，神情若有所思，头发已开始花白。
 几天后，邮局送来一份报纸。好心的朋友已经寄来过好几份，每份都登着那张合影，所以他拆开这一份时不免叹了口气。然而这份报纸截然不同，没有图片，只是用蓝铅笔标出了某一页，那一页的空白处还有一道蓝铅笔道。他的注意力被引到的，无非是一条通告：迈尔代尔教区的牧师马克斯维尔先生已受任新职，该教区如今出了空缺。
-伯内特先生看了看包纸，姓名地址都是打字机打的，给不出什么线索。他纳闷是谁寄的报纸，随后心思自然转到了那个空缺的教区上。他知道那教区在北方某群岛中，我们不妨称之为“风之群岛”，而且他料想圣俸不会丰厚。话虽如此，那多半还是比他自己的小教区强些，至于那地方偏僻嘛，唔，他就喜欢清静偏远的所在，况且这必定是彻底换个环境。他把这件事搁在心底，若不是第二个星期日出了一桩古怪的情形，它多半也就会一直搁在那里。
+伯内特先生看了看包纸，姓名地址都是打字机打的，给不出什么线索。他纳闷是谁寄的报纸，随后心思自然转到了那个空缺的教区上。他知道那教区在北方某群岛中，我们不妨称之为「风之群岛」，而且他料想圣俸不会丰厚。话虽如此，那多半还是比他自己的小教区强些，至于那地方偏僻嘛，唔，他就喜欢清静偏远的所在，况且这必定是彻底换个环境。他把这件事搁在心底，若不是第二个星期日出了一桩古怪的情形，它多半也就会一直搁在那里。
 他那座小教区教堂很少有生人造访，万一真出现一位，牧师也总能很快察觉。他习惯在第一篇赞美诗的时间里把会众打量一遍，这个安息日，开篇一节还没唱完，他老练的眼睛就已发现一个生人。那似乎是位戴眼镜的和气先生，心境极其虔敬堪称表率。事实上，整场礼拜中，他那副镜片后面的目光几乎没有离开过牧师的脸；而伯内特先生向来讲究给会众十足的分量。
 
 ===Original===
@@ -485,9 +485,9 @@ Mr. Burnett answered that it was famed as a fishing river, at which the strange
 
 ===Chinese===
 那天天气晴好，礼拜结束后，牧师迈着十分悠闲的步子走回牧师住宅，享受一星期阴雨之后的阳光。他走的路要过河，快到桥头时，他看见那个生人正倚在栏杆上，抽着一支雪茄，望着褐色的河水。他身旁的路边停着一辆深绿色的大型旅行车，看样子是这位先生自己开的，因为不见司机的影子。
-“您好，先生！”牧师走近时，那生人和蔼地招呼道。“天气真好！”
+「您好，先生！」牧师走近时，那生人和蔼地招呼道。「天气真好！」
 伯内特先生正乐意听听新鲜的声音，便停下脚步，微笑着附和说今天天气确实好。他此刻看清了，这生人中等身材，留着浓密的淡色髭须，金丝眼镜后面一双乐呵呵的眼睛，面色红润健康；举止更是友好到家。牧师顿时对他有了愉快的好感。
-“这条河里有鳟鱼吗？”生人问道。
+「这条河里有鳟鱼吗？」生人问道。
 伯内特先生回答说这条河素以渔场闻名，生人听了似乎大感兴趣，很是欢喜，又问了好几个关于渔获的问题。随后他略正经了些，说道——
 
 ===Original===
@@ -498,10 +498,10 @@ Though a modest man, Mr. Burnett granted the stranger’s pardon very readily. 
 Again the minister pardoned him without difficulty.
 
 ===Chinese===
-“恕我冒昧，先生，我要为今天一篇极好的布道向您道谢。我碰巧驾车经过，正赶上大家进教堂，就想自己也进去坐坐。可我向您保证，我万万没想到会听到这样一篇出色的讲道。我欣赏极了。”
-伯内特先生虽然谦逊，却毫不迟疑地成全了生人这份“请恕冒昧”。实际上，他对这人的好感又添了几分。
-“听您这么说我很高兴，”他答道，“因为在这样一个偏僻地方，人很容易生锈的。”
-“我完全不同意，先生，”生人起劲地说，“恕我直言。照我的经验——我还可以补一句，这经验相当广——最好的思想都是在偏僻地方做出的。我不说是最炫耀的，您注意，而是最好的！”
+「恕我冒昧，先生，我要为今天一篇极好的布道向您道谢。我碰巧驾车经过，正赶上大家进教堂，就想自己也进去坐坐。可我向您保证，我万万没想到会听到这样一篇出色的讲道。我欣赏极了。」
+伯内特先生虽然谦逊，却毫不迟疑地成全了生人这份「请恕冒昧」。实际上，他对这人的好感又添了几分。
+「听您这么说我很高兴，」他答道，「因为在这样一个偏僻地方，人很容易生锈的。」
+「我完全不同意，先生，」生人起劲地说，「恕我直言。照我的经验——我还可以补一句，这经验相当广——最好的思想都是在偏僻地方做出的。我不说是最炫耀的，您注意，而是最好的！」
 牧师又一次毫不费力地宽恕了他。
 
 ===Original===
@@ -512,10 +512,10 @@ The stranger began to talk about the various charming out-of-the-way places in S
 The minister was so clearly struck by this, and his interest so roused, that the stranger pursued the topic and added a number of enticing details.
 
 ===Chinese===
-“当然，人时不时需要换换空气，这我承认，”生人接着说，“可是，我亲爱的先生，无论您做什么，千万别一头扎进人堆里埋掉自己！”
-这种说法在伯内特先生听来新颖而有趣。他把牧师住宅里等着他的那顿晚饭忘了个精光，生人递上一支看样子很不错的雪茄，他也欣然接受，挨着对方倚在栏杆上。就这样，他望着流淌的河水，一边听一边聊了好一阵。
+「当然，人时不时需要换换空气，这我承认，」生人接着说，「可是，我亲爱的先生，无论您做什么，千万别一头扎进人堆里埋掉自己！」
+这种说法在伯内特先生听来新颖而有趣。他把牧师住宅里等着他的那顿午饭忘了个精光，生人递上一支看样子很不错的雪茄，他也欣然接受，挨着对方倚在栏杆上。就这样，他望着流淌的河水，一边听一边聊了好一阵。
 生人谈起苏格兰各地迷人的偏僻角落。看样子他是苏格兰万事的火热崇拜者，从贝里克到彭特兰海峡，开车也好徒步也好，足迹遍及全境。事实上他连海都渡过了，因为不多时他就滔滔不绝地颂扬起风之群岛来。
-“那是我到过的最惬意的地方，先生！”他热情洋溢地说。“那里的空气里有一种安宁和魅力，同时又有点叫人振奋的东西，我简直形容不出来。在那儿待了一个星期，我觉得身心都焕然一新！”
+「那是我到过的最惬意的地方，先生！」他热情洋溢地说。「那里的空气里有一种安宁和魅力，同时又有点叫人振奋的东西，我简直形容不出来。在那儿待了一个星期，我觉得身心都焕然一新！」
 牧师显然被打动了，兴致也被撩了起来，于是生人抓住这个话题，又添上了好些诱人的细节。
 
 ===Original===
@@ -526,11 +526,11 @@ This struck Mr. Burnett as quite extraordinary.
 “He has just left it,” said Mr. Burnett.
 
 ===Chinese===
-“对了，”他忽又说道，“您可巧认识那边一位同行牧师，叫马克斯维尔的？他的教区是——让我想想——啊，迈尔代尔，就是这个名字。”
+「对了，」他忽又说道，「您可巧认识那边一位同行牧师，叫马克斯维尔的？他的教区是——让我想想——啊，迈尔代尔，就是这个名字。」
 这在伯内特先生看来实在异乎寻常。
-“我同他本人并不相识。”他开口道。
-“非常通情达理的一个人，”生人又冒冒失失地接着说，“他跟我说，他的教区是这凡世上最像天堂的地方！”
-“他刚刚离开了那里。”伯内特先生说。
+「我同他本人并不相识。」他开口道。
+「非常通情达理的一个人，」生人又冒冒失失地接着说，「他跟我说，他的教区是这凡世上最像天堂的地方！」
+「他刚刚离开了那里。」伯内特先生说。
 
 ===Original===
 The stranger seemed surprised and interested.
@@ -541,10 +541,10 @@ Mr. Burnett gazed thoughtfully through the smoke of his cigar into the brown wa
 
 ===Chinese===
 生人显得又惊讶又感兴趣。
-“这对什么人可是个好机会啊！”他喊道。
+「这对什么人可是个好机会啊！」他喊道。
 伯内特先生若有所思，隔着雪茄的烟雾，凝望脚下褐色的河水。
-“我自己也动过换换的念头，”他缓缓地说，“不过当然，就算我申请迈尔代尔，人家也未必挑中我。”
-“苏格兰教会的规矩，是到出缺的教区去讲一次试讲道，对吧？”生人问道。
+「我自己也动过换换的念头，」他缓缓地说，「不过当然，就算我申请迈尔代尔，人家也未必挑中我。」
+「苏格兰教会的规矩，是到出缺的教区去讲一次试讲道，对吧？」生人问道。
 
 ===Original===
 The minister nodded. “A system I disapprove of, I may say,” said he.
@@ -554,11 +554,11 @@ The minister nodded. “A system I disapprove of, I may say,” said he.
 “Yes,” admitted the minister. “But then I understand that those islands are very difficult for a stranger to enter at present. The naval authorities are extremely strict.”
 
 ===Chinese===
-牧师点点头。“可以说，这是个我不赞成的制度。”他说。
-“我完全同意您的看法，”生人深表同感，“不过，既然制度如此，何不碰碰运气呢？您听好，我是作为一个了解那地方、也认识马克斯维尔先生并知道他怎么评价那地方的人说这话的。无论结果如何，您这趟去都够让人眼红的。”
-“路很远啊。”伯内特先生说。
-“他们不给报销路费吗？”
-“给，”牧师承认道，“不过我听说，眼下那些岛对生人很不容易进。海军当局极严。”
+牧师点点头。「可以说，这是个我不赞成的制度。」他说。
+「我完全同意您的看法，」生人深表同感，「不过，既然制度如此，何不碰碰运气呢？您听好，我是作为一个了解那地方、也认识马克斯维尔先生并知道他怎么评价那地方的人说这话的。无论结果如何，您这趟去都够让人眼红的。」
+「路很远啊。」伯内特先生说。
+「他们不给报销路费吗？」
+「给，」牧师承认道，「不过我听说，眼下那些岛对生人很不容易进。海军当局极严。」
 
 ===Original===
 The stranger laughed jovially.
@@ -569,10 +569,10 @@ The stranger laughed again.
 
 ===Chinese===
 生人呵呵一笑。
-“我亲爱的先生，”他叫道，“您能想象堂堂英国海军会挡在苏格兰会众和他们的讲道之间吗！您正是唯一会被放行的那种生人。您只要弄一张护照——就万事俱备了！”
-“护照难弄吗？”
+「我亲爱的先生，」他叫道，「您能想象堂堂英国海军会挡在苏格兰会众和他们的讲道之间吗！您正是唯一会被放行的那种生人。您只要弄一张护照——就万事俱备了！」
+「护照难弄吗？」
 生人又笑了。
-“那一类事我一窍不通，”他说，“我是个兰开夏小子，玩的是机器的嗡嗡声；不过有一句话我敢打包票：您去弄护照，保管毫无困难。”
+「那一类事我一窍不通，」他说，「我是个兰开夏小子，玩的是机器的嗡嗡声；不过有一句话我敢打包票：您去弄护照，保管毫无困难。」
 
 ===Original===
 Mr. Burnett again gazed at the water in silence.
@@ -584,9 +584,9 @@ The Lancashire lad looked almost thunderstruck by this extraordinary disclosure.
 ===Chinese===
 伯内特先生又默然望着河水。
 随后他抬起头，神色郑重地说——
-“我实在得告诉您一件事，先生，一桩非常了不得的巧合。就在几天前，有位不知名的朋友寄给我一份报纸，里面标出的正是这个空缺的通告！”
+「我实在得告诉您一件事，先生，一桩非常了不得的巧合。就在几天前，有位不知名的朋友寄给我一份报纸，里面标出的正是这个空缺的通告！」
 那位兰开夏小子听了这番惊人的披露，几乎目瞪口呆。
-“哎呀，见鬼！”他喊道——又赶忙补上一句，“先生，恕我口出粗言。”
+「哎呀，见鬼！」他喊道——又赶忙补上一句，「先生，恕我口出粗言。」
 
 ===Original===
 “It seems to me to be providential,” said Mr. Burnett in a low and very serious voice.
@@ -595,8 +595,8 @@ At this point the minister became conscious of the distant ringing of a bell, an
 The stranger remained for a few moments still leaning against the parapet. His jovial face had been wreathed in smiles throughout the whole conversation; he still smiled now, but with rather a different expression.
 
 ===Chinese===
-“在我看来，这简直是天意。”伯内特先生低声说道，语气极为郑重。
-生人以同等的郑重宣称，他自己虽算不上什么格外的好人，“天意”这个说法也早已给他强烈的触动。
+「在我看来，这简直是天意。」伯内特先生低声说道，语气极为郑重。
+生人以同等的郑重宣称，他自己虽算不上什么格外的好人，「天意」这个说法也早已给他强烈的触动。
 正说到这里，牧师觉察到远处有铃声响，猛然听出那是自家的午餐铃，正被一只有力的胳膊在前头路上某处使劲摇着。他热诚地同生人握手，感谢他让自己享受了这场十分有趣的谈话，便匆匆赶向他那烤过了头的烤肉去了。
 生人仍旧倚着栏杆站了一会儿。整场谈话里，他那张乐呵呵的脸一直笑意环绕；此刻他还在笑，只是神情已大不相同了。
 
@@ -612,7 +612,7 @@ Though simple, the minister was not without some sad experience of human nature,
 伯内特先生拿主意有些迟缓，可一旦打定主意要做一件事，多半就会办成。一星期到十天的工夫，他已把自己报为迈尔代尔空缺教区的候选人，并安排好在八月的一个星期日登上那里的讲坛。他订好星期四到岛上，在空着的牧师住宅过周末，星期日讲道，星期一或星期二返回。他在爱丁堡的老朋友德拉蒙德先生听说了这个计划，便邀他途中到自己家歇脚：星期二下午到，星期三夜里再乘北上的火车。于是他安排好星期二下午让一辆马车到牧师住宅来，驱车去贝里克赶苏格兰快车，六点一刻进爱丁堡。
 他是个话少的人，何况邻里中也少有可闲谈的，所以就他所知，这些详情只有德拉蒙德一家晓得。只是他牧师住宅里有一位极可宝贵的女仆，在她寻常的美德之外，还添有一份谈天的热忱。
 动身前的那个星期六下午，他散步回来，瞥见一个人影闪进了屋后的小松林。当那位不可多得的玛丽给他端茶进来时，他便问方才来的是谁。
-“嗬，多好的一个后生！”玛丽热切地说。“他当过兵，在蒙斯挂了彩，正走着路去贝里克找活儿干呢。”
+「嗬，多好的一个后生！」玛丽热切地说。「他当过兵，在蒙斯挂了彩，正走着路去贝里克找活儿干呢。」
 牧师虽然单纯，对人性却不无几分辛酸的经验，尤其是那些徒步全国找活儿干的挂彩英雄们的品性。
 
 ===Original===
@@ -623,11 +623,11 @@ The minister shook his head.
 “There was nae secret, was there?” demanded Mary.
 
 ===Chinese===
-“但愿你没给他钱。”他说。
-“他才没讨钱呢！”玛丽嚷道。“嗬，他才不是那路人！多懂礼数的一个小伙子，听您要上哪儿去，可有兴致啦，还问了这问那的。”
+「但愿你没给他钱。」他说。
+「他才没讨钱呢！」玛丽嚷道。「嗬，他才不是那路人！多懂礼数的一个小伙子，听您要上哪儿去，可有兴致啦，还问了这问那的。」
 牧师摇了摇头。
-“我想，你把我几时动身还有这一整套都告诉他了？”
-“这又不是啥秘密，不是吗？”玛丽反问道。
+「我想，你把我几时动身还有这一整套都告诉他了？」
+「这又不是啥秘密，不是吗？」玛丽反问道。
 
 ===Original===
 Mr. Burnett looked at her seriously.
@@ -638,7 +638,7 @@ Tuesday was fine and warm, a perfect day on which to start a journey, and about 
 
 ===Chinese===
 伯内特先生神色郑重地看着她。
-“多半正是这样，”他说，“他不过是想知道当家男人什么时候不在家。记着把门锁好，玛丽，他要是再回来，随他编什么天花乱坠的故事，也别让他进厨房。”
+「多半正是这样，」他说，「他不过是想知道当家男人什么时候不在家。记着把门锁好，玛丽，他要是再回来，随他编什么天花乱坠的故事，也别让他进厨房。」
 他知道玛丽是个相当明白事理的女人，警告过这一番后，便把整件事忘了——直到后来。
 星期二晴暖宜人，是出门旅行的好日子。快到中午，伯内特先生正怀着愉快的期待收拾两只提包，一封电报到了。电文一字不差是这样：——
 > 吾友泰勒今日驾车赴爱丁堡。约六时携行李至牧师宅接你，送至舍下。勿劳回复，料想必合意，我将外出至深夜。德拉蒙德。
@@ -651,10 +651,10 @@ Then with an easy mind, feeling that there was no hurry now, he sat down to his 
 He knew most of the Drummonds’ friends, and yet never before had he heard of an affluent motor-driving Mr. Taylor among them. Still, there was nothing surprising about that, for one may make a new friend any day, and one’s old friends never hear of him for long enough.
 
 ===Chinese===
-“不必回电。”伯内特先生微笑着说。
+「不必回电。」伯内特先生微笑着说。
 计划这样一改，他大为高兴，随即退掉了马车，吩咐玛丽动手烤司康饼和葡萄干蛋糕，备下午茶用。
-“这位泰勒先生动身前肯定要用茶，”他说，“不过他多半不想在上面耽搁太久，不然我们还没到爱丁堡，天早就黑透了。所以把一切都备好，玛丽，只差沏茶那一道。”
-于是他心情闲适，觉得眼下不必着急了，便坐下用了提早的晚饭。吃饭时他把电报又细细看了一遍，就在那时，一两处小小的特别之处引起了他的注意。它们在他看来微不足道，却让他暗自纳罕，独自微笑了片刻。
+「这位泰勒先生动身前肯定要用茶，」他说，「不过他多半不想在上面耽搁太久，不然我们还没到爱丁堡，天早就黑透了。所以把一切都备好，玛丽，只差沏茶那一道。」
+于是他心情闲适，觉得眼下不必着急了，便坐下用了提早的午饭。吃饭时他把电报又细细看了一遍，就在那时，一两处小小的特别之处引起了他的注意。它们在他看来微不足道，却让他暗自纳罕，独自微笑了片刻。
 德拉蒙德家的朋友他大多认识，却从没听说过其中有位开汽车的阔气泰勒先生。不过这也没什么可奇怪的，人哪天都可能交上新朋友，而老朋友们往往好久都听不到此人的消息。
 
 ===Original===
@@ -665,10 +665,10 @@ Particularly curious were the three clauses all devoted to saving Mr. Burnett t
 The afternoon wore on, and as six o’clock drew near, the minister began to look out for Mr. Taylor and his car. But six o’clock passed, and quarter-past six, and still there was no sign of him. The minister began to grow a little worried lest they should have to do most of the journey in the dark, for he was an inexperienced motorist, and such a long drive by night seemed to him a formidable and risky undertaking.
 
 ===Chinese===
-这份电报真正不寻常的地方，在于它的长、它的明白，以及那煞费苦心的“勿劳回复”的叮嘱。
+这份电报真正不寻常的地方，在于它的长、它的明白，以及那煞费苦心的「勿劳回复」的叮嘱。
 罗伯特·德拉蒙德是位可敬的基督徒，但在出手阔绰上从不出名。事实上，他看管起铜子儿来小心得很，在种种精明的防范之中，有一条是能不发电报就不发，实在被逼得没法，也一丝不苟地守着十二个词的限额。因此他的电报素来以简省著称，倒不以明白著称。可这一封，除去地址和署名竟长达三十四个词，半个便士接半个便士毫不在乎地花下去，只为把每个细节说得清清楚楚！
 尤其古怪的是，竟有三个分句全都为了省去伯内特先生回电的麻烦。德拉蒙德先生从前可从没对朋友的荷包表示过这般非同小可的体贴；而人性的一个令人丧气之处就在于：连善良的伯内特先生对此也与其说深受感动，不如说大惑不解。
-“这封电报绝不是罗伯特·德拉蒙德自己起草的，”他断定，“他准是只把要说的话告诉了什么人，由他们自己写出来的。唔，但愿钱也是他们付的，不然罗伯特非气坏不可。”
+「这封电报绝不是罗伯特·德拉蒙德自己起草的，」他断定，「他准是只把要说的话告诉了什么人，由他们自己写出来的。唔，但愿钱也是他们付的，不然罗伯特非气坏不可。」
 下午渐渐过去，快到六点时，牧师开始张望泰勒先生和他的车。可是六点过了，六点一刻也过了，还是不见踪影。牧师有点着急起来，生怕大半路程要在黑天里赶，因为他坐汽车的经验有限，这么长的夜路在他看来是件既吓人又冒险的事。
 
 ===Original===
@@ -681,9 +681,9 @@ He laughed loud and cheerfully, and wrung the minister’s hand like an old frie
 ===Chinese===
 六点半，终于传来汽车的嗡鸣，几分钟后，一辆车身修长、线条前倾的深绿色旅行车冲到了朴素的牧师住宅门前。牧师匆匆出去迎接客人，随即惊愕得愣在原地。泰勒先生不是别人，正是那位兰开夏小子。
 而泰勒先生那边，看上去也几乎同样惊讶。
-“哎呀，活见鬼！”他乐呵呵地叫道，“这可真是天底下最了不得的巧事！我收到罗伯特·德拉蒙德的信，注意到您住的那个地段，就琢磨您会不会就是我遇到的那位牧师；可这实在好得叫人不敢相信！再见到您太高兴啦！”
+「哎呀，活见鬼！」他乐呵呵地叫道，「这可真是天底下最了不得的巧事！我收到罗伯特·德拉蒙德的信，注意到您住的那个地段，就琢磨您会不会就是我遇到的那位牧师；可这实在好得叫人不敢相信！再见到您太高兴啦！」
 他放声畅快地笑着，像老朋友一样紧握牧师的手。伯内特先生虽不那么外露，心里也由衷欢喜，热诚地把客人引进牧师住宅的客厅。
-“希望您动身前能用些茶点？”他问道。
+「希望您动身前能用些茶点？」他问道。
 
 ===Original===
 “Ra‑ther!” cried Mr. Taylor. “I’ve a Lancashire appetite for tea! Ha, ha, ha!”
@@ -693,11 +693,11 @@ At that moment Mr. Burnett remembered that this time he had seen a chauffeur in
 “Hallo! Where are you going?”
 
 ===Chinese===
-“那还用说！”泰勒先生喊道。“我可有兰开夏人的茶量！哈哈，哈哈！”
-“好，我这就叫人端上来。”牧师说着摇了铃，“咱们动身的事，我想也不宜拖得太晚。”
-“一点儿也不用急，我亲爱的伙计，”泰勒先生说着一屁股陷进牧师家里最舒适的那把椅子。“我打算动身前好好大吃一顿！”
+「那还用说！」泰勒先生喊道。「我可有兰开夏人的茶量！哈哈，哈哈！」
+「好，我这就叫人端上来。」牧师说着摇了铃，「咱们动身的事，我想也不宜拖得太晚。」
+「一点儿也不用急，我亲爱的伙计，」泰勒先生说着一屁股陷进牧师家里最舒适的那把椅子。「我打算动身前好好大吃一顿！」
 就在这时，伯内特先生想起这回车里看见了一个司机。他好客地走出房间，朝前门走去。可他刚一转向那边，就听见泰勒先生喊道——
-“喂！您上哪儿去？”
+「喂！您上哪儿去？」
 
 ===Original===
 And the next moment he was after the minister and had him by the arm just as they reached the open front door. Mr. Burnett ever afterwards remembered the curious impression produced on him by the note in Mr. Taylor’s voice, and that hurried grip of the arm. Suspicion, alarm, a note of anger, all seemed to be blended.
@@ -708,8 +708,8 @@ Mr. Taylor, on his part, had recovered his cheerfulness as quickly as he had lo
 
 ===Chinese===
 转眼间他已追上牧师，两人刚到敞开的前门，他就一把抓住了牧师的胳膊。伯内特先生此后一直记得泰勒先生话音里的腔调连同那仓促一抓留给他的古怪印象。猜疑、惊慌、怒气，似乎都搅在了一处。
-“我——我只是想请您的司机进来，到厨房喝杯茶。”局促不安的牧师结结巴巴地说。
-“我亲爱的先生，他不想喝，我已经问过他了！”泰勒先生说。“我向您老实担保，真问过了！”
+「我——我只是想请您的司机进来，到厨房喝杯茶。」局促不安的牧师结结巴巴地说。
+「我亲爱的先生，他不想喝，我已经问过他了！」泰勒先生说。「我向您老实担保，真问过了！」
 伯内特先生满腹狐疑地由他领了回去。他曾瞥见那司机一眼：脸刮得干干净净，穿着体面，仰坐在座位里，帽檐压得极低，虽然只匆匆看了半张脸，那人身上某种说不出的眼熟劲儿已让他心里一动；只是究竟从前见过没有，若没见过又像谁，他全然说不上来。再者，他刚要去看司机，泰勒先生的态度便陡然大变。这一切他怎么也理不出头绪，只是此后好一阵子，心里隐隐存着一种不安。
 而泰勒先生那边，快活的劲头丢得快，恢复得也一样快。
 
@@ -721,10 +721,10 @@ Mr. Taylor laughed pleasantly.
 Mr. Burnett was slow to suspect ill of anyone, but he was just as slow in getting rid of a suspicion. With all his simplicity, he could not but think that Mr. Taylor jumped extraordinarily quickly to conclusions and got excited on smaller provocation than anyone he had ever met. Over his first cup of tea he sat very silent.
 
 ===Chinese===
-“原谅我，亲爱的伯内特先生，”他诚恳地说，话音里却始终带着那股油润的欢快。“我刚才准像个十足的疯子。实话对您说吧，就咱俩私下讲，我刚才可怕地疑心您要给我的好詹姆斯倒威士忌呢！”
-“哦，”牧师说，“那么他——呃——是戒酒的人？”
+「原谅我，亲爱的伯内特先生，」他诚恳地说，话音里却始终带着那股油润的欢快。「我刚才准像个十足的疯子。实话对您说吧，就咱俩私下讲，我刚才可怕地疑心您要给我的好詹姆斯倒威士忌呢！」
+「哦，」牧师说，「那么他——呃——是戒酒的人？」
 泰勒先生愉快地笑了。
-“我巴不得他是呢！小酌一口是他唯一的毛病；哈哈！在路上的时候，我决不容许我的司机沾一滴，伯内特先生——决不，先生！”
+「我巴不得他是呢！小酌一口是他唯一的毛病；哈哈！在路上的时候，我决不容许我的司机沾一滴，伯内特先生——决不，先生！」
 伯内特先生不轻易疑心人坏，可一旦起了疑，也同样不轻易消除。他再单纯，也不得不觉得，泰勒先生下结论快得出奇，起劲的由头比他见过的任何人都小。喝头一杯茶时，他坐得默然无语。
 
 ===Original===
@@ -738,9 +738,9 @@ Mary went back to the kitchen divided between annoyance at the rebuff and wonder
 ===Chinese===
 与此同时，好客的玛丽正饱受失望的煎熬。车里那个制服鲜亮的漂亮人儿，难道不会像他家主人一样要用茶和鸡蛋吗？有一会儿，她端端正正戴好帽子，挂着期待的微笑，坐在厨房里等他进来。可是失望渐渐加深了。她像法官似的把这事掂量了一番。她断定，这明摆着是伯内特先生忘了与这座以及天下每一座牧师住宅相沿的好客传统。接着她又断定，她自己的职责一清二楚。
 她出了后门，绕过房子。汽车停在那里，那个光鲜照人的身影仰靠着座椅，帽子依然压着眼睛，脸又支在手上，她几乎只能看见他的鼻尖。她走到跟前他也没有一丝觉察，直到她确实到了他身边，用又高又钻耳朵的嗓门喊道——
-“你就不要一杯茶，外加一个鸡蛋吗，嗯？”
+「你就不要一杯茶，外加一个鸡蛋吗，嗯？」
 司机吓了一跳，玛丽也吓了一跳。他的脸露出来过一瞬，虽然他很快就用手挡住，那样子却显得相当自然。
-“不用了，谢谢。”他生硬地说，把目光扭向一边。
+「不用了，谢谢。」他生硬地说，把目光扭向一边。
 玛丽回到厨房，一半是碰了钉子的恼火，一半是纳闷。那个穿制服的身影，简直就像是牧师的孪生兄弟。
 
 ## III On the Cliff / 三 崖顶
@@ -753,9 +753,9 @@ Mr. Burnett took the passport out of his pocket and showed it to him. His guest
 
 ===Chinese===
 伯内特先生渐渐恢复了平静。他的客人那么和气友好，对司康饼和葡萄干蛋糕又那样称赏，他开始责备自己太粗鄙，竟容许对这位和气绅士的半点疑心在脑子里存留。还有一小片挥之不去的暗影，他怎么也驱不散，但他凭良心尽了最大的努力。至于泰勒先生，再没有比他更快活、又更体贴的同路人了。牧师旅途上可能用得着的每一件凡世俗事，他似乎都替想到了。
-“护照带着了吗？”他问道。
-“带着呢，”牧师说。“我把它揣在上衣胸袋里，在那里应当安全。”
-“再安全不过的地方了！”泰勒先生诚恳地说。“里面都办妥当了吧，嗯？”
+「护照带着了吗？」他问道。
+「带着呢，」牧师说。「我把它揣在上衣胸袋里，在那里应当安全。」
+「再安全不过的地方了！」泰勒先生诚恳地说。「里面都办妥当了吧，嗯？」
 伯内特先生从口袋里取出护照递给他。客人把上面贴的牧师照片细细端详了一番，把各项细目一一过目，然后宣布一切无误——就他这样一个无知的门外汉所能判断的而言。
 
 ===Original===
@@ -766,7 +766,7 @@ The minister’s rug and umbrella and two leather bags were put into the car, he
 Presently they passed a corner, and the minister looked round uneasily.
 
 ===Chinese===
-“当然，”他说，“我是个生意人，伯内特先生，一样东西办得地不地道我看得出来，虽然当局要些什么、为什么要问这么多细目，我知道的不比您多。我看这都是官样文章。”
+「当然，」他说，「我是个生意人，伯内特先生，一样东西办得地不地道我看得出来，虽然当局要些什么、为什么要问这么多细目，我知道的不比您多。我看这都是官样文章。」
 作为进一步的防范，他建议主人在皮夹子里再塞几封信和一两张付讫的账单，这样万一遇到麻烦，就有现成的办法证明自己的身份。伯内特先生有些诧异，但把对方当作精明的兰开夏小子，相信了他的话，认定这些小小的指点很值得照办。
 这时暮色四合，泰勒先生终于宣称可以上路了。他喝了四杯茶，哪一杯也不曾赶急。一时之间，伯内特先生隐隐怀疑他是不是有什么耽搁动身的缘故，但立刻又为存了这样的念头而自责。说真的，他凭什么这么想呢？暮色落得这么快，前面路又长，耽搁似乎得不到任何好处。
 牧师的毯子、雨伞和两只皮包都放进了车里，他和泰勒先生上了车，终于出发了。伯内特先生又看了那司机一眼，那种说不清的眼熟感觉又萦绕上来；但车一开动，在渐浓的暮色里望着他的背影，便再看不出什么名堂了。
@@ -780,11 +780,11 @@ Mr. Taylor laughed jovially.
 “My good James has his own ideas,” said he. “As a matter of fact, I fancy he knows the coast road and isn’t sure of the other. However, we needn’t worry about that. With a car like this the difference in time will be a flea-bite!”
 
 ===Chinese===
-“你们走的是哪条路？”他问。
-“我们打算接上从贝里克来的沿海公路。”泰勒先生说。
-“那不是绕远了吗？”
+「你们走的是哪条路？」他问。
+「我们打算接上从贝里克来的沿海公路。」泰勒先生说。
+「那不是绕远了吗？」
 泰勒先生呵呵一笑。
-“我那位好詹姆斯自有主意，”他说，“其实呢，我猜他认得沿海的路，另一条倒没把握。不过这个咱们不用操心。有这样一辆车，差的那点工夫不过是跳蚤咬一口！”
+「我那位好詹姆斯自有主意，」他说，「其实呢，我猜他认得沿海的路，另一条倒没把握。不过这个咱们不用操心。有这样一辆车，差的那点工夫不过是跳蚤咬一口！」
 
 ===Original===
 He had provided the minister with another excellent cigar, and smoking in comfort behind a glass windscreen, with the dim country slipping by and the first pale star faintly shining overhead, the pair fell into easy discourse. Mr. Taylor was a remarkably sympathetic talker, the minister found. He kept the conversation entirely on his companion’s affairs, putting innumerable questions as to his habits and way of life, and indeed his whole history, and exhibiting a flattering interest in his answers. Mr. Burnett said to himself at last, with a smile, that this inquiring gentleman would soon know as much about him as he knew himself.
@@ -797,7 +797,7 @@ The chauffeur half-turned round and said in a low voice﻿—
 他又给牧师递上一支上好的雪茄，两人舒舒服服隔着玻璃挡风板抽着烟，朦胧的乡野向后滑去，第一颗苍白的星在头顶隐约闪烁，他们便随意攀谈起来。牧师发现，泰勒先生是位极其善解人意的谈客。他把话题完全放在同伴的事上，就他的习惯、生活方式、乃至全部经历提出了数不清的问题，对他的回答表现出一种叫人受宠若惊的兴趣。伯内特先生最后含笑自忖：这位好问的先生很快就会像他自己一样了解他了。
 有一两回，牧师暗自琢磨他们究竟跑得多快。在他看来，车速似乎并不怎样惊人，但这也许只因为大车跑得太轻巧了。确实，有一回他问了同伴，泰勒先生向他保证，原因正是如此。就这样，他们驶上沿海公路时天已相当黑，一路向北，穿过一片光秃秃没有树木的乡野，天色愈来愈黑，崖沿始终不远，北海在崖外微微发亮。
 他们来到一段紧贴海岸、绝对荒僻的路上，汽车突然停住了。
-“喂！”泰勒先生喊道，“怎么回事？”
+「喂！」泰勒先生喊道，「怎么回事？」
 司机半转过身，低声说——
 
 ===Original===
@@ -808,10 +808,10 @@ The chauffeur pointed to the dark stretch of turf between them and the edge of t
 Mr. Taylor became intensely excited.
 
 ===Chinese===
-“您看见那个亮光了吗，先生？”
-“哪个亮光？”
+「您看见那个亮光了吗，先生？」
+「哪个亮光？」
 司机指了指他们与崖沿之间那片漆黑的草皮地。
-“就在那儿，先生。我看见它亮了一下。我还瞥见有人在动，先生。”
+「就在那儿，先生。我看见它亮了一下。我还瞥见有人在动，先生。」
 泰勒先生大为兴奋。
 
 ===Original===
@@ -822,11 +822,11 @@ Mr. Taylor turned to the minister with an eager, resolute air.
 With that he jumped out and stood by the open door, evidently expecting the minister to follow. For a moment Mr. Burnett hesitated. A vague sense that all was not well suddenly affected him. “Do not go!” something seemed to say to him. And yet as a man and a loyal subject how could he possibly decline to assist in an effort to foil the King’s enemies? Reluctantly he descended from the car, and once he was on the road, Mr. Taylor gave him no time for further debate.
 
 ===Chinese===
-“间谍在打信号！”他喊道。
-“像是这么回事，先生。”司机说。
+「间谍在打信号！」他喊道。
+「像是这么回事，先生。」司机说。
 泰勒先生转向牧师，神情又热切又决断。
-“我们的责任一清二楚，伯内特先生，”他说，“作为乔治国王的忠实臣民——上帝保佑他！——我们非得去查个明白不可！”
-说着他便跳下车，站在敞开的车门旁，显然等着牧师跟上来。伯内特先生迟疑了片刻。一种大不对劲的模糊感觉突然攫住了他。“别去！”有个声音似乎在说。可是，身为男子汉和忠实的臣民，他又怎能拒绝协助挫败国王的敌人呢？他勉勉强强下了车，而一到了路上，泰勒先生便不再给他从容商量的工夫。
+「我们的责任一清二楚，伯内特先生，」他说，「作为乔治国王的忠实臣民——上帝保佑他！——我们非得去查个明白不可！」
+说着他便跳下车，站在敞开的车门旁，显然等着牧师跟上来。伯内特先生迟疑了片刻。一种大不对劲的模糊感觉突然攫住了他。「别去！」有个声音似乎在说。可是，身为男子汉和忠实的臣民，他又怎能拒绝协助挫败国王的敌人呢？他勉勉强强下了车，而一到了路上，泰勒先生便不再给他从容商量的工夫。
 
 ===Original===
 “Come on!” he whispered eagerly; and then turning to the chauffeur, “come along too, James!”
@@ -835,7 +835,7 @@ Mr. Burnett peered hard into the darkness, but he could see absolutely nothing.
 He was looking straight into the chauffeur’s face, and it seemed as though he were looking into his own, distorted by murderous intention. Above it the man’s hand was already raised. It descended, and the minister fell on the turf with a gasp. He knew no more of that night’s adventure.
 
 ===Chinese===
-“来吧！”他急切地低声道；随后又转向司机，“你也来，詹姆斯！”
+「来吧！」他急切地低声道；随后又转向司机，「你也来，詹姆斯！」
 栅栏上近旁有一道门，三个人鱼贯而过，悄然穿过大路与峭壁之间那一小段草地，泰勒先生和牧师走在前面，司机紧跟在他们脚后。汽车一静下来，他们就听得见崖脚海水轻柔的舐岸声，但除了这个和他们的脚踏在短脆草皮上的声音，再没有别的声响。
 伯内特先生竭力朝黑暗里张望，但什么也看不见。突然间他意识到，他们已经离崖边很近了，倘若前面真有人，那人的身影必定会衬在天空上。再往前走不可能有任何用处；那他们为什么还继续前进？想到这里，一种清晰而可怕的危难本能攫住了他。他猛地转过身，发出一声高亢的呼喊。
 他正对着司机的脸望过去，而那张脸，仿佛就是他自己的脸，被杀意扭曲了。那张脸的上方，那人的手已经举起。手落下来，牧师一声抽气，倒在了草皮上。当夜的冒险，他此后便一无所知了。
@@ -863,10 +863,10 @@ On the following morning Mr. Drummond was as usual up betimes. He had retired a
 Vaguely perturbed, Mr. Drummond hurried downstairs, and found in his study a purposeful-looking young man, with the two zigzag stripes on his sleeve of a lieutenant in the Royal Naval Reserve.
 
 ===Chinese===
-“亚历克·伯内特一定是发了一笔财！”他自语道。“六个词——整整三便士——竟浪费在叫我别回电上！好像我会把钱花在这种傻事上似的。我从没见过这样的挥霍！”
+「亚历克·伯内特一定是发了一笔财！」他自语道。「六个词——整整三便士——竟浪费在叫我别回电上！好像我会把钱花在这种傻事上似的。我从没见过这样的挥霍！」
 第二天早晨，德拉蒙德先生照例早早起身。一两年前，他已从一家保险公司的要职上退下来，但勤快的办事习惯依然保留着，夏天每天早晨八点，他准在花园里忙碌。那天还差十分八点，他正在扣马甲的扣子，忽听前门铃响。一两分钟后，女仆来报，说托帕姆先生有要事，想立刻见德拉蒙德先生。
-“托帕姆先生？”他问。
-“是位海军军官，先生。”女仆说。
+「托帕姆先生？」他问。
+「是位海军军官，先生。」女仆说。
 德拉蒙德先生隐隐不安，匆匆下楼，只见书房里站着一个神情干练的年轻人，袖上缀着皇家海军后备队中尉的两道曲折纹章。
 
 ===Original===
@@ -877,11 +877,11 @@ Vaguely perturbed, Mr. Drummond hurried downstairs, and found in his study a pu
 “His wire!” exclaimed Lieutenant Topham. “Did he telegraph to you?”
 
 ===Chinese===
-“德拉蒙德先生？”他问。
-“正是在下。”德拉蒙德先生说，语气坚定而又谨慎。
-“我想，您昨天在等一位伯内特先生来访？”
-“我一直等着他，直到收到他的电报。”
-“他的电报！”托帕姆中尉喊道。“他给您发电报了？”
+「德拉蒙德先生？」他问。
+「正是在下。」德拉蒙德先生说，语气坚定而又谨慎。
+「我想，您昨天在等一位伯内特先生来访？」
+「我一直等着他，直到收到他的电报。」
+「他的电报！」托帕姆中尉喊道。「他给您发电报了？」
 
 ===Original===
 “Yes: he said he couldn’t come.”
@@ -891,11 +891,11 @@ Caution had always been Mr. Drummond’s most valuable asset.
 “Extremely,” said the lieutenant a trifle brusquely.
 
 ===Chinese===
-“是的：他说他来不了。”
-“我可以看看那封电报吗？”
+「是的：他说他来不了。」
+「我可以看看那封电报吗？」
 谨慎向来是德拉蒙德先生最宝贵的资产。
-“事情要紧吗？”他问。
-“极其要紧。”中尉说得有点生硬。
+「事情要紧吗？」他问。
+「极其要紧。」中尉说得有点生硬。
 
 ===Original===
 Mr. Drummond went to his desk and handed him the telegram. He could see Topham’s eyebrows rise as he read it.
@@ -906,10 +906,10 @@ Without waiting for permission, he put it in his pocket, and with a grave air sa
 
 ===Chinese===
 德拉蒙德先生走到书桌前，把电报递给他。他看得见托帕姆读电报时扬起了眉毛。
-“谢谢。”他看完后说。“可以由我留着吗？”
+「谢谢。」他看完后说。「可以由我留着吗？」
 不等许可，他已把它放进口袋，神色凝重地说——
-“恐怕我要带给您一个关于伯内特先生的相当严重的消息。”
-“哎呀！”德拉蒙德先生喊道。“总不会是精神出了毛病吧？他发给我的那封电报可真蹊跷！”
+「恐怕我要带给您一个关于伯内特先生的相当严重的消息。」
+「哎呀！」德拉蒙德先生喊道。「总不会是精神出了毛病吧？他发给我的那封电报可真蹊跷！」
 
 ===Original===
 “He didn’t send you that wire,” said Lieutenant Topham.
@@ -919,11 +919,11 @@ The lieutenant glanced at the door, and added﻿—
 “I think we had better come a little farther away from the door.”
 
 ===Chinese===
-“那封电报不是他发的。”托帕姆中尉说。
-“什么！”德拉蒙德先生惊呼。“真的——您没搞错？那是谁发的？”
-“这正是我们要查明的。”
+「那封电报不是他发的。」托帕姆中尉说。
+「什么！」德拉蒙德先生惊呼。「真的——您没搞错？那是谁发的？」
+「这正是我们要查明的。」
 中尉瞥了一眼房门，又补了一句——
-“我看咱们最好坐得离门远一点。”
+「我看咱们最好坐得离门远一点。」
 
 ===Original===
 They moved to the farther end of the room and sat down.
@@ -934,10 +934,10 @@ Mr. Drummond cried aloud in horror. Topham made a warning gesture.
 
 ===Chinese===
 他们挪到房间另一头坐下。
-“伯内特先生被人砸了头，随后差点淹死。”中尉说。
+「伯内特先生被人砸了头，随后差点淹死。」中尉说。
 德拉蒙德先生惊恐地叫出声来。托帕姆做了个警告的手势。
-“此事目前不可外传。”他压低声音戒备地说。“事实很简单：我指挥一艘巡逻艇，昨夜我们在贝里克郡外海，发现了您的朋友在水里，头上有一处重伤，脚上还绑着一截绳子。”
-“您是说有人想谋害他？”德拉蒙德先生喊道。
+「此事目前不可外传。」他压低声音戒备地说。「事实很简单：我指挥一艘巡逻艇，昨夜我们在贝里克郡外海，发现了您的朋友在水里，头上有一处重伤，脚上还绑着一截绳子。」
+「您是说有人想谋害他？」德拉蒙德先生喊道。
 
 ===Original===
 “It looked rather like it,” said Topham drily.
@@ -947,11 +947,11 @@ Mr. Drummond cried aloud in horror. Topham made a warning gesture.
 “He had no clothes when we found him.”
 
 ===Chinese===
-“看起来很像这么回事。”托帕姆干巴巴地说。
-“而且他还是位牧师！”德拉蒙德先生倒抽一口气。
-“我们后来才发现。”
-“可这从衣服上总该看得出来吧！”
-“我们找到他时，他没穿衣服。”
+「看起来很像这么回事。」托帕姆干巴巴地说。
+「而且他还是位牧师！」德拉蒙德先生倒抽一口气。
+「我们后来才发现。」
+「可这从衣服上总该看得出来吧！」
+「我们找到他时，他没穿衣服。」
 
 ===Original===
 “No clothes on! Then do you mean﻿—”
@@ -961,11 +961,11 @@ Mr. Drummond was a persistent gentleman.
 “No; close under the cliffs.”
 
 ===Chinese===
-“没穿衣服！那您的意思是——”
-“我们径直把他送回了基地，”中尉赶紧接着说，“他终于苏醒过来，能说几句话了。我们这才知道他的姓名，也听说了您。布莱克洛克上校让我跑一趟，通知您他已脱险，同时请您核实他讲的一两处陈述。伯内特先生眼下神志自然还有点恍惚。”
+「没穿衣服！那您的意思是——」
+「我们径直把他送回了基地，」中尉赶紧接着说，「他终于苏醒过来，能说几句话了。我们这才知道他的姓名，也听说了您。布莱克洛克上校让我跑一趟，通知您他已脱险，同时请您核实他讲的一两处陈述。伯内特先生眼下神志自然还有点恍惚。」
 德拉蒙德先生是个不肯罢休的绅士。
-“可您是说，你们在外海上发现他时，他就一丝不挂？”
-“不；就在峭壁底下。”
+「可您是说，你们在外海上发现他时，他就一丝不挂？」
+「不；就在峭壁底下。」
 
 ===Original===
 “Did you see him fall into the water?”
@@ -975,11 +975,11 @@ Mr. Drummond was a persistent gentleman.
 “So would we,” said Topham drily, “and I’d just like to ask you one or two questions, if I may. Mr. Burnett was on his way to the Windy Islands, I believe?”
 
 ===Chinese===
-“你们看见他落水了吗？”
-“我们听见一声喊，不久就把他捞了上来。”中尉答道，德拉蒙德先生觉得，答得颇有几分躲闪。
-“不过，要紧的是他一定会痊愈。您尽管放心，他正得到很好的照看。”
-“这件事我想多知道些。”德拉蒙德先生说，一副非弄清楚不可的神气。
-“我们也想。”托帕姆干巴巴地说，“要是可以的话，我正想问您一两个问题。伯内特先生当时是要去风之群岛，对吧？”
+「你们看见他落水了吗？」
+「我们听见一声喊，不久就把他捞了上来。」中尉答道，德拉蒙德先生觉得，答得颇有几分躲闪。
+「不过，要紧的是他一定会痊愈。您尽管放心，他正得到很好的照看。」
+「这件事我想多知道些。」德拉蒙德先生说，一副非弄清楚不可的神气。
+「我们也想。」托帕姆干巴巴地说，「要是可以的话，我正想问您一两个问题。伯内特先生当时是要去风之群岛，对吧？」
 
 ===Original===
 “He was. He had got all his papers and everything ready to start tonight.”
@@ -989,11 +989,11 @@ Lieutenant Topham nodded in silence. Then he inquired﻿—
 “Do you know a Mr. Taylor?”
 
 ===Chinese===
-“正是。他一切证件都已办妥，只等今夜动身。”
-“这一点您有把握？”
-“他亲笔写信告诉我的。”
+「正是。他一切证件都已办妥，只等今夜动身。」
+「这一点您有把握？」
+「他亲笔写信告诉我的。」
 托帕姆中尉默默点头。随后他问道——
-“您认识一位泰勒先生吗？”
+「您认识一位泰勒先生吗？」
 
 ===Original===
 “Taylor? I know a John Taylor﻿—”
@@ -1003,11 +1003,11 @@ Lieutenant Topham nodded in silence. Then he inquired﻿—
 “Certainly not!” cried Mr. Drummond indignantly. “I never sent a long telegram to anyone in my life. I tell you I don’t know anything about this Mr. Taylor or his motorcar. If Mr. Burnett told you that, he’s lightheaded indeed!”
 
 ===Chinese===
-“泰勒？我认识一个约翰·泰勒——”
-“是从兰开夏来、家里有汽车的那位吗？”
-“不是，”德拉蒙德先生说。“那位我不认识。怎么？”
-“那么，昨天您并没有给伯内特先生发一封长电报，告诉他泰勒先生会开汽车去接他，送他到府上？”
-“当然没有！”德拉蒙德先生愤愤地喊道。“我平生就没给人发过长电报。告诉您，这位泰勒先生和他的汽车，我一无所知。如果这是伯内特先生说的，那他可真是神志不清了！”
+「泰勒？我认识一个约翰·泰勒——」
+「是从兰开夏来、家里有汽车的那位吗？」
+「不是，」德拉蒙德先生说。「那位我不认识。怎么？」
+「那么，昨天您并没有给伯内特先生发一封长电报，告诉他泰勒先生会开汽车去接他，送他到府上？」
+「当然没有！」德拉蒙德先生愤愤地喊道。「我平生就没给人发过长电报。告诉您，这位泰勒先生和他的汽车，我一无所知。如果这是伯内特先生说的，那他可真是神志不清了！」
 
 ===Original===
 “Those are merely the questions Captain Blacklock asked me to put,” said the lieutenant soothingly.
@@ -1017,11 +1017,11 @@ Lieutenant Topham nodded in silence. Then he inquired﻿—
 “Commanders get the courtesy title of Captain,” explained the lieutenant, rising as he spoke. “Thank you very much, Mr. Drummond. There’s only one thing more I’d like to say﻿—”
 
 ===Chinese===
-“那些不过是布莱克洛克上校让我问的问题。”中尉宽慰道。
-“他是基地的指挥官？”德拉蒙德先生追问，口气相当严厉。
-“不是，”托帕姆简短地说，“布莱克洛克中校目前是执行特别任务的军官。”
-“中校！”德拉蒙德先生哼了一声，带着威胁的意味。“可您刚才叫他上校。”
-“中校们照礼俗可以尊称上校。”中尉解释道，一面起身。“多谢您了，德拉蒙德先生。我还有一句话要说——”
+「那些不过是布莱克洛克上校让我问的问题。」中尉宽慰道。
+「他是基地的指挥官？」德拉蒙德先生追问，口气相当严厉。
+「不是，」托帕姆简短地说，「布莱克洛克中校目前是执行特别任务的军官。」
+「中校！」德拉蒙德先生哼了一声，带着威胁的意味。「可您刚才叫他上校。」
+「中校们照礼俗可以尊称上校。」中尉解释道，一面起身。「多谢您了，德拉蒙德先生。我还有一句话要说——」
 
 ===Original===
 “Ay, but there are several things I’d like to say!” said Mr. Drummond very firmly. “I want to know what’s the meaning of this outrage to my friend. What’s your theory?”
@@ -1031,10 +1031,10 @@ Before the war Lieutenant Topham had been an officer in a passenger liner, but h
 The Lieutenant shook his head.
 
 ===Chinese===
-“是吗，可我有好几句要说呢！”德拉蒙德先生斩钉截铁。“我想知道，我朋友遭的这场毒手究竟是什么缘故。你们有什么看法？”
+「是吗，可我有好几句要说呢！」德拉蒙德先生斩钉截铁。「我想知道，我朋友遭的这场毒手究竟是什么缘故。你们有什么看法？」
 战前，托帕姆中尉原是客轮上的军官，但那副地道的海军不动声色的面具，他已经修炼到家了。
-“这事看起来颇为神秘。”他答道——德拉蒙德先生认为，那腔调轻飘飘、心不在焉，实在不合时宜。
-“可你们总该有点想法吧！”
+「这事看起来颇为神秘。」他答道——德拉蒙德先生认为，那腔调轻飘飘、心不在焉，实在不合时宜。
+「可你们总该有点想法吧！」
 中尉摇了摇头。
 
 ===Original===
@@ -1045,11 +1045,11 @@ The Lieutenant shook his head.
 “I have not been consulted on that point.”
 
 ===Chinese===
-“我们多半迟早会查个水落石出。”
-“恐怕多半是迟，少半是早。”德拉蒙德先生严厉地说。“我料想，你们已经报告警方了。”
-“这件事不归我管，德拉蒙德先生。”
-“那归谁管？”
-“这一点还没有人来征询我的意见。”
+「我们多半迟早会查个水落石出。」
+「恐怕多半是迟，少半是早。」德拉蒙德先生严厉地说。「我料想，你们已经报告警方了。」
+「这件事不归我管，德拉蒙德先生。」
+「那归谁管？」
+「这一点还没有人来征询我的意见。」
 
 ===Original===
 Ever since the war broke out Mr. Drummond’s views concerning the Navy had been in a state of painful flux. Sometimes he felt a genuine pride as a taxpayer in having provided himself with such an efficient and heroic service; at other times he sadly suspected that his money had been wasted, and used to urge upon all his acquaintance the strong opinion that the Navy should really “do something”﻿—and be quick about it too!
@@ -1059,11 +1059,11 @@ Lieutenant Topham smiled, but his smile, instead of soothing, merely provoked th
 “Neither you nor Mr. Burnett are accused of sending telegrams. We only know that you received them.”
 
 ===Chinese===
-自开战以来，德拉蒙德先生对海军的看法一直处于一种痛苦的流变之中。有时，作为纳税人，他为自己供养了这样一支高效而英勇的队伍感到由衷自豪；有时又痛心地疑心自己的钱打了水漂，惯于向所有相识力陈一个强烈的见解：海军真该“有所作为”——而且要快！
+自开战以来，德拉蒙德先生对海军的看法一直处于一种痛苦的流变之中。有时，作为纳税人，他为自己供养了这样一支高效而英勇的队伍感到由衷自豪；有时又痛心地疑心自己的钱打了水漂，惯于向所有相识力陈一个强烈的见解：海军真该「有所作为」——而且要快！
 托帕姆中尉让他大为沮丧。这家伙身上似乎缺了一种聪明的热心，缺得出奇。要是纳尔逊，回答会是多么不同啊！
-“好吧，有一件事我非查个水落石出不可。”他斩钉截铁地说。“有人指我给伯内特先生发过一封关于泰勒先生的长电报。我要知道这到底是怎么回事！”
+「好吧，有一件事我非查个水落石出不可。」他斩钉截铁地说。「有人指我给伯内特先生发过一封关于泰勒先生的长电报。我要知道这到底是怎么回事！」
 托帕姆中尉微微一笑，可他这一笑非但没有安抚，反倒激怒了这位愤慨的宅主。
-“并没有人指您或伯内特先生发电报。我们只知道你们收到了电报。”
+「并没有人指您或伯内特先生发电报。我们只知道你们收到了电报。」
 
 ===Original===
 “Then who sent them, I’d like to know?”
@@ -1072,10 +1072,10 @@ The householder looked considerably taken aback. He had anticipated making a ver
 “I﻿—er﻿—of course shall use great discretion﻿—” he began.
 
 ===Chinese===
-“那我倒想知道，是谁发的？”
-“那一点，无疑到时候自会水落石出。我现在必须回去了，德拉蒙德先生；但走之前我得先请您对任何人只字不提此事——无论如何眼下如此。”
+「那我倒想知道，是谁发的？」
+「那一点，无疑到时候自会水落石出。我现在必须回去了，德拉蒙德先生；但走之前我得先请您对任何人只字不提此事——无论如何眼下如此。」
 宅主显得相当错愕。他原指望在朋友们中间掀起一场非常痛快的轰动呢。
-“我——呃——自然会用极大的分寸——”他开口道。
+「我——呃——自然会用极大的分寸——」他开口道。
 
 ===Original===
 Lieutenant Topham shook his head.
@@ -1085,9 +1085,9 @@ Lieutenant Topham shook his head.
 
 ===Chinese===
 托帕姆中尉摇了摇头。
-“上头吩咐我请您谁也别告诉。”
-“当然，德拉蒙德太太——”
-“连德拉蒙德太太也不行。”
+「上头吩咐我请您谁也别告诉。」
+「当然，德拉蒙德太太——」
+「连德拉蒙德太太也不行。」
 
 ===Original===
 “But this is really very high-handed, sir! Mr. Burnett is a very old friend of mine﻿—”
@@ -1096,10 +1096,10 @@ The Lieutenant came a step nearer to him, and said very earnestly and persuasive
 “For Great Britain,” corrected Mr. Drummond, who was a member of a society for propagating bagpipe music and of another for commemorating Bannockburn﻿—“well, yes, if you put it like that﻿—Oh, certainly, certainly. Yes, you can trust me, Mr. Topham. But﻿—er﻿—what am I to say to Mrs. Drummond about your visit?”
 
 ===Chinese===
-“可这也实在太专横了，先生！伯内特先生是我的至交——”
+「可这也实在太专横了，先生！伯内特先生是我的至交——」
 中尉朝他走近一步，说得极其诚恳动人——
-“您有一个机会，德拉蒙德先生，以绝对的沉默为国效劳。为了英格兰，我们信得过您会这样做，对吗？”
-“是为了大不列颠。”德拉蒙德先生纠正道。他是一个推广风笛音乐的协会的会员，又属另一个纪念班诺克本的团体。“唔，好吧，要是您这么说——哦，当然，当然。是的，您信得过我，托帕姆先生。可是——呃——您这次来访，我怎么跟德拉蒙德太太说呢？”
+「您有一个机会，德拉蒙德先生，以绝对的沉默为国效劳。为了英格兰，我们信得过您会这样做，对吗？」
+「是为了大不列颠。」德拉蒙德先生纠正道。他是一个推广风笛音乐的协会的会员，又属另一个纪念班诺克本的团体。「唔，好吧，要是您这么说——哦，当然，当然。是的，您信得过我，托帕姆先生。可是——呃——您这次来访，我怎么跟德拉蒙德太太说呢？」
 
 ===Original===
 “Say that I was sent to ask you to keep your lights obscured,” suggested the lieutenant with a smile.
@@ -1108,9 +1108,9 @@ The Lieutenant came a step nearer to him, and said very earnestly and persuasive
 Mr. Drummond was left in a very divided state of mind regarding the Navy’s competence, Mr. Burnett’s sanity, and his own judgment.
 
 ===Chinese===
-“就说我是奉命来提醒您注意灯光遮蔽的。”中尉含笑建议道。
-“妙极了！”宅主说。“配膳室那扇窗子我警告过她好几回了。这可是一石二鸟！”
-“早安，先生。多谢您了。”中尉说。
+「就说我是奉命来提醒您注意灯光遮蔽的。」中尉含笑建议道。
+「妙极了！」宅主说。「配膳室那扇窗子我警告过她好几回了。这可是一石二鸟！」
+「早安，先生。多谢您了。」中尉说。
 德拉蒙德先生独自留在那里，心绪极为分裂：关于海军的能力，关于伯内特先生的神志，也关于他自己的判断力。
 
 ## V On the Mail Boat / 五 邮船上
@@ -1221,7 +1221,7 @@ He nodded.
 ===Chinese===
 他点了点头。
 
-「是的，相当熟悉——当然，说的是战前的光景。我从前往那儿有过几位好朋友。」
+「是的，相当熟悉——当然，说的是战前的光景。我从前在那儿有过几位好朋友。」
 
 「我也曾有过。」她说。
 
@@ -1253,7 +1253,7 @@ The keen-faced clergyman glanced at her quickly, but said nothing. A minute or t
 
 「反正我做得太少。」她说，声音里突然涌起一阵压住的激动。
 
-那位面容精明的教士迅速看了她一眼，却什么也没说。一两分钟后，他宣称自己还有几封信件要过目，随即带着当初上前搭话时那副说干就干的决断气派离了她。他穿过甲板室的门，她瞥见他的头顺着舱梯下去了。她脸上依旧十分平静，可眼睛里似乎含着一丝这样的意味：绅士们这样快就撤下她的身边，这样的情形她可不常见。
+那位面容精明的教士迅速看了她一眼，却什么也没说。一两分钟后，他宣称自己还有几封信件要过目，随即带着当初上前搭话时那副说干就干的决断气派离了她。他穿过甲板室的门，她瞥见他的头顺着舱梯下去了。她脸上依旧十分平静，可眼睛里似乎含着一丝这样的意味：绅士们这样快就离开她身边，这样的情形她可不常见。
 
 ===Original===
 A few minutes later she went down herself to the ladies’ cabin. Coming out, the foot of the companion was immediately opposite, and beyond stretched the saloon. At the far end of this sat the clergyman, and at the sight of him Miss Holland paused for a moment at the foot of the ladder and looked at him with a face that seemed to show both a little amusement and a little wonder. He sat quite by himself, with a bundle of papers on the table at his elbow. One of these was in his hand, and he was reading it with an air of extraordinary concentration. He had carelessly pushed back his black felt hat, and what arrested her was the odd impression this produced. With his hat thus rakishly tilted, all traces of his clerical profession seemed mysteriously to have vanished. The white dog-collar was there all right, but unaided it seemed singularly incapable of making him into a conventional minister. Miss Holland went up on deck rather thoughtfully. The little mail boat was now far out in the midst of a waste of waters. The ill-omened tideway was on its best behaviour; but even so, there was a constant gentle roll as the oily swell swung in from the Atlantic. Ahead, on the starboard bow, loomed the vast island precipices; astern the long Scottish coast faded into haze. One other vessel alone was to be seen﻿—a long, low, black ship with a single spike of a mast and several squat funnels behind it. An eccentric vessel this seemed; for she first meandered towards the mail boat and then meandered away again, with no visible business on the waters.
@@ -1353,7 +1353,7 @@ The gangway shot aboard, and with a brief handshake the pair parted. A few minut
 
 「我倒要瞅瞅，这两个人打算在那儿站到几时！」这一回他这样说。
 
-峭壁低落下去，豁开一道绿意盈盈的海峡。邮船转进海峡，一路展现出岛内的景色。海峡尽头接着一个安适的小海湾，一座灰色山墙的小镇紧贴着潮水漫淹的边沿，湾当中泊着一群小船。邮船轰隆隆闯进海湾，朝小镇驶去；直到这时，那位得意洋洋的牧师和他美丽的女伴才从船头踱了回来。打趣先生和他的朋友好奇地打量他们俩，却不能不承认，这样一场旷日持久的调情，还很少留下过比这更少的痕迹。两人简直像一对兄妹，神情都那样淡然。
+峭壁低落下去，豁开一道绿意盈盈的海峡。邮船转进海峡，一路展现出岛内的景色。海峡尽头接着一个安适的小海湾，一座灰色山墙的小镇紧贴着潮水漫淹的边沿，湾当中泊着一群小船。邮船轰隆隆闯进海湾，朝小镇驶去；直到这时，那位殷勤的牧师和他美丽的女伴才从船头踱了回来。打趣先生和他的朋友好奇地打量他们俩，却不能不承认，这样一场旷日持久的调情，还很少留下过比这更少的痕迹。两人简直像一对兄妹，神情都那样淡然。
 
 跳板甩搭上船，两人略一握手便分了手。几分钟后，霍兰德小姐受到一位身穿厚重呢大衣的老先生的迎接，而那位牧师则跟着一名搬运工，朝一辆小型旅行马车走去。
 
@@ -2241,7 +2241,7 @@ He nodded.
 
 「记得很清楚。」我说。
 
-「您从来没有见过她们的舰长吧？他名叫阿兴顿。」
+「您从来没有见过她的舰长吧？他名叫阿兴顿。」
 
 「没有，」我说，「英国军官我见得很少。」
 
@@ -2589,7 +2589,7 @@ That night I heard the wind wandering noisily round the old house, and I wakened
 “But are you actually going to do it?”
 
 ===Chinese===
-那天晚上，宅子里只剩我们两个，我到客厅同蒂尔作伴，就英德两国的海军事务长谈了一场。英国海军的事他知道得不如我多，可德国的事他懂得够多，足以做个热心的听众、一个富于启发的谈伴。说实在的，我发觉同他相处甚是愉快。我甚至到后来疑心他出身名门，完全配得上做德国军官的同伴。当然，他那份教养气派也可能得自同我这类人的周旋。至于他的姓名，当然无从作准，因为我不大相信他闯荡了这多年冒险生涯，从头到尾都叫蒂尔。我在这个题目上抛出一两个『试探气球』，可阿道夫·蒂尔存心的时候，比牡蛎还严实。
+那天晚上，宅子里只剩我们两个，我到客厅同蒂尔作伴，就英德两国的海军事务长谈了一场。英国海军的事他知道得不如我多，可德国的事他懂得够多，足以做个热心的听众、一个富于启发的谈伴。说实在的，我发觉同他相处甚是愉快。我甚至到后来疑心他出身名门，完全配得上做德国军官的同伴。当然，他那份教养气派也可能得自同我这类人的周旋。至于他的姓名，当然无从作准，因为我不大相信他闯荡了这多年冒险生涯，从头到尾都叫蒂尔。我在这个题目上抛出一两个「试探气球」，可阿道夫·蒂尔存心的时候，比牡蛎还严实。
 
 那天夜里，我听见风绕着老宅呼啸游荡；早晨醒来，雨正打在窗上。蒂尔进来送早饭时已颇晚，我立刻对他说——
 
@@ -3235,7 +3235,7 @@ Tiel shook his head.
 ===Chinese===
 我禁不住放声大笑，还必须承认，蒂尔也坦然笑了。
 
-我们接下来讨论的、我记得住的又一个问题，关乎我们每个人的眼前利益与身家性命。话题由艾琳的一句话引起（背后叫她艾琳，我是不得已；「伯内特小姐」这称呼蒂尔化装的味儿太重——再说也太太英国气了）。我们正说着英国人，她说——
+我们接下来讨论的、我记得住的又一个问题，关乎我们每个人的眼前利益与身家性命。话题由艾琳的一句话引起（背后叫她艾琳，我是不得已；「伯内特小姐」这称呼蒂尔化装的味儿太重——再说也太英国气了）。我们正说着英国人，她说——
 
 「不过话说回来，他们到底不是个多疑的民族。瞧瞧咱们这一小桌！」
 
@@ -4619,7 +4619,7 @@ He sat down, and we exchanged a few more remarks on the weather and the crops, i
 
 「您是来牧师家小住的？」他一会儿便问道。
 
-「我是来拜访他的。」我含糊其辞地答道，
+「我是来拜访他的。」我含糊其辞地答道。
 
 ===Original===
 “I understand Miss Holland’s here too,” said he, with an extra twinkle in his eye.
@@ -4637,7 +4637,7 @@ I knew, of course, that he must mean Eileen, and I must confess that I was devou
 
 「她在。」我说，「您认识她？」
 
-「认识？她是从我家的家庭教师！她把那样撂下我拔腿就走的事当笑话讲给您听过没有？」
+「认识？她是从前我家的家庭教师！她把那样撂下我拔腿就走的事当笑话讲给您听过没有？」
 
 ===Original===
 It flashed across my mind that it might seem odd if I were to admit that “Miss Holland” had said nothing about this mysterious adventure.
@@ -4781,7 +4781,7 @@ Again I gave it up.
 
 「您是说，」我质问道，「您当真有握霍兰——呃——霍兰德小姐手的习惯？」
 
-「哦，那倒不怕。那套把戏我早玩不动了。只是克雷格太太顶讲究言谈举止、最忌她所谓的『俗气』，这样的玩笑百发百中。拿家庭教师编的谜语，我回回都能逗着她。这会儿正好有一条——漂亮的的家庭女教师像什么——」
+「哦，那倒不怕。那套把戏我早玩不动了。只是克雷格太太顶讲究言谈举止、最忌她所谓的『俗气』，这样的玩笑百发百中。拿家庭教师编的谜语，我回回都能逗着她。这会儿正好有一条——漂亮的家庭女教师像什么——」
 
 ===Original===
 In spite of the need for caution, my impatience was fast overcoming me.
@@ -5107,7 +5107,7 @@ I held my breath and waited for the crack of a pistol-shot, gently withdrawing m
 ===Chinese===
 于是我便坐下写了一两个钟头，免得自己再顺着这事想下去，末了约摸午夜时分，我决意就寝。屋里缺新鲜空气已让我难受了好一阵，我想到一个稳妥办法，能换上一口：把头从敞着的天窗探出去几分钟。橱里一片漆黑，灯光丝毫泄不出去；我搬来一把椅子，站上去朝外望，脑袋从斜斜的石板瓦中间探出，一股清凉美妙的风拂在脸上。
 
-风这样凉，里头分明带着北意，满天简直烧着星斗，更证实了这一点。屋后的杂用房舍、通往大路的道儿、更远处黑黢黢的山影，我都看得到，虽暗，却相当清楚。忽然，我听见后门轻轻开了；先前我还像站在椅子上，此刻更成了一尊雕像。转瞬之间蒂尔的身影出现，一道闪光掠过，我看清他带着手电筒。他慢慢朝大路走去，走到路旁那道分隔田地的矮墙边，墙后随即跳起一个人影，被手电一闪照亮一瞬，又在幽暗里勉强可辨。
+风这样凉，里头分明带着北意，满天简直烧着星斗，更证实了这一点。屋后的杂用房舍、通往大路的道儿、更远处黑黢黢的山影，我都看得到，虽暗，却相当清楚。忽然，我听见后门轻轻开了；先前我在椅子上站得已经够一动不动了，此刻更成了一尊雕像。转瞬之间蒂尔的身影出现，一道闪光掠过，我看清他带着手电筒。他慢慢朝大路走去，走到路旁那道分隔田地的矮墙边，墙后随即跳起一个人影，被手电一闪照亮一瞬，又在幽暗里勉强可辨。
 
 我屏住呼吸，等一声枪响，一面把头悄悄缩回一点，准备冲下楼去加入战团。可除了低低的语声，再无半点动静——那语声又远又轻，他们说什么，我一个音节也捉不住。两三分钟后，我看见蒂尔转身，信步往回走了。可就在那一刻，我的观察中断了，因为我急忙跳下椅子，屏息站着，只等他奔上我房里来。
 
@@ -5159,7 +5159,7 @@ He looked at me for an instant and then smiled.
 ===Chinese===
 他看了我一瞬，随即笑了。
 
-「天哪，在窗后张望的不是你吧？」他问道。
+「天哪，不是你吧？」他问道。
 
 「我！」我叫道。
 
@@ -5283,7 +5283,7 @@ This coolness seemed to me all very well in its proper season, but not at presen
 
 「眼下只怕无事可做。」他说。
 
-这份冷静，在我看来合平时自有它的好处，只是不合当下。
+这份冷静，在我看来在平时自有它的好处，只是不合当下。
 
 ===Original===
 “Yes, there is,” I said urgently. “We might get out of this house and look for some other refuge!”
@@ -5393,7 +5393,7 @@ Nothing will ever efface the memory of the scene that met my eyes. Tiel, Eileen,
 
 我锁上门，又缩了回去，准备焚毁文件；可我在炉火边站了一分钟又一分钟，始终没有脚步声逼近。我轻轻推开门再听，人声依旧。就这样，我磨蹭迟疑了一个多钟头。到这时，进攻多半已经发动，那悬心我再也承受不住，便不管不顾地下楼，大步穿过通道，推开了客厅的门。
 
-没有任何东西能磨掉我眼前那一幕的记忆。蒂尔、艾琳和阿兴顿坐在那里，两个男人人手一杯威士忌苏打，三个人的兴头都高得异乎寻常。是阿兴顿的脸和嗓音，骤然撕去了蒙在我眼前的帷幕。坐在那里的不是我先前来见的那个阴郁乖戾的家伙，而是快活水手的化身。他正举杯到唇边，我进门时听见这样一句——
+没有任何东西能磨掉我眼前那一幕的记忆。蒂尔、艾琳和阿兴顿坐在那里，两个男人人手一杯威士忌苏打，三个人的兴头都高得异乎寻常。是阿兴顿的脸和嗓音，骤然撕去了蒙在我眼前的帷幕。坐在那里的不是我先前见过的那个阴郁乖戾的家伙，而是快活水手的化身。他正举杯到唇边，我进门时听见这样一句——
 
 ===Original===
 “Here’s to you again, Robin!”
@@ -5583,7 +5583,7 @@ Von Belke started violently.
 ===Chinese===
 布莱克洛克装上一斗烟，背倚壁炉站定。如今伪装已全无必要，他这个人便成了一副奇特的混合体：一身装束是牧师，嗓音做派却是精悍的职业水手。
 
-「我先前讲给你们听的，有人冒名顶替、谋害亚历山大·伯内特先生未遂的那段故事，」他开口道，「不过是阿道夫·蒂尔在因弗内斯讲给我听的翻版——顺便说一句，他就是在那儿被捕的。」
+「我先前讲给你听的，有人冒名顶替、谋害亚历山大·伯内特先生未遂的那段故事，」他开口道，「不过是阿道夫·蒂尔在因弗内斯讲给我听的翻版——顺便说一句，他就是在那儿被捕的。」
 
 冯·贝尔克猛地一震。
 
@@ -5689,7 +5689,7 @@ Again he glanced at the girl, and this time she gave a little assenting nod.
 “I do not see exactly why you wished me to return?” said von Belke.
 
 ===Chinese===
-「正是。我头一炮先拿*黑利伯里*号的阿兴顿试你——顺带说一句，我把他说得坏透了，实在冤枉。倘若你碰巧见过他、认得他的脸，我便换下一位上校，直到换到你认不得的为止。好在我们的军事会议上经过如何，不必细表；可眼下要讲到的，是一个相当——」他顿了顿，朝霍兰德小姐瞥了一眼——「嗯，故事里一个相当微妙的关节。我认为，把经过相当完满地讲给你听，对相关的人才是公道。我相信我这样想没有想错：他们正愿意我这样做。」
+「正是。我头一炮先拿「黑利伯里号」的阿兴顿试你——顺带说一句，我把他说得坏透了，实在冤枉。倘若你碰巧见过他、认得他的脸，我便换下一位上校，直到换到你认不得的为止。好在我们的军事会议上经过如何，不必细表；可眼下要讲到的，是一个相当——」他顿了顿，朝霍兰德小姐瞥了一眼——「嗯，故事里一个相当微妙的关节。我认为，把经过相当完满地讲给你听，对相关的人才是公道。我相信我这样想没有想错：他们正愿意我这样做。」
 
 他又望了那姑娘一眼，这一回，她轻轻点头表示同意。
 
@@ -5773,7 +5773,7 @@ The German stared at him.
 
 「真还有再骗我一层的必要么？」他问道。
 
-「我讲的是大实话。」布莱克洛克说，不动声色，「我运气极好，在开往这几座岛的邮船上结识了霍兰德小姐。她正是去拜访克雷格先生——就是您昨天见到的那位睿智绅士——情形同他描述的分毫不差。她一上船我便注意到她了。」他顿了片刻，随即含笑转向艾琳。「有件事我得向您坦白，霍兰德小姐，不妨趁现在卸下这块心事。我的心思，或许很自然，正满是对间谍的念头；待我发现您随身带着一只德国制造的衣箱时，有那么几分钟，我疑心得不轻。现在我一并道歉。」
+「我讲的是大实话。」布莱克洛克说，不动声色，「我运气极好，在开往这几座岛的邮船上结识了霍兰德小姐。她正是去拜访克雷格先生——就是您昨天见到的那位睿智绅士——情形同他描述的分毫不差。她一上船我便注意到她了。」他顿了片刻，随即含笑转向艾琳。「有件事我得向您坦白，霍兰德小姐，不妨趁现在卸下这块心事。我的心思，或许很自然，正满是对间谍的念头；待我发现您随身带着一只德国制造的手提箱时，有那么几分钟，我疑心得不轻。现在我一并道歉。」
 
 ===Original===
 Eileen laughed.
@@ -5895,7 +5895,7 @@ Von Belke seemed to be realising this fact himself, and resenting it.
 “You seem to have amused yourself very much by deceiving me,” he remarked.
 
 ===Chinese===
-中尉似乎连评论都做不出了，皮普斯上校和气地说，
+中尉似乎连评论都做不出了，皮普斯上校和气地说——
 
 「看来你背地里出了不少古怪事呢，贝尔克先生！」
 
@@ -6357,7 +6357,7 @@ In the bitterness of his heart he was conscious that he had rapped out this prop
 
 心底苦涩之中，他分明觉察到，这句请求是用他那最凌厉的后甲板腔调蹦出来的。他本来打算说得何等温柔！然而她还是挽住了他的手臂，确实略带羞怯，不过也难怪，他想。有片刻工夫，他们默默走着，脚步一步一步慢下来；随后他们停住了。这一停，话似乎终于从他嘴里给逼了出来。
 
-「不知可有可能——你看待我，永远只能是一台算计的机器？」他问道。
+「不知可有可能——你看待我，除了算计的机器之外，还能当作别的什么？」他问道。
 
 「我从来没有半点那样看过你！」她喊道。
 

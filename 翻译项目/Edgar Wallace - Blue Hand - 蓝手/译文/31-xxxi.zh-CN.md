@@ -9,7 +9,7 @@ Digby nodded.
 
 ===Chinese===
 迪格比·格罗特乘车回到伦敦，赶回格罗夫纳广场时正好赶上晚饭。他匆匆用了一餐，便上楼回房换衣服。
-他经过尤妮丝住的房间，只见杰克逊正坐在门前一把椅子上。
+他经过尤妮斯住的房间，只见杰克逊正坐在门前一把椅子上。
 「她老实着呢，」那人咧嘴一笑，「窗户全上了窗板、加了挂锁，我也跟她讲明了：她要是不想我来『友好拜访』，就得放规矩些。」
 迪格比点了点头。
 「我母亲呢——那只小盒子你给她了？」
@@ -77,8 +77,6 @@ She had not the remotest idea that he was disposing of her property.
 她压根不知道他正在变卖她的产业。
 「就不能等明早再签吗？」她央求道，「我的手抖得厉害。」
 「现在就签。」他几乎是吼出来的。她从命了。
-
----
 
 ===Original===
 The Northern Land Syndicate was but one branch of a great finance corporation, and had been called into existence to acquire the Danton properties.
@@ -296,4 +294,4 @@ The frown cleared away from his face as he read the telegram for the second time
 
 > 「已以十一万二千镑购得皮亚里戈号（Pealigo）。船正开往埃文茅斯。我携船长乘机回来。九点赴格罗夫纳。」
 
-电报读到第二遍，他脸上的阴云散了；思忖之间，一抹微笑点亮了他那张蜡黄的脸。他想的是尤妮丝。眼下的处境，倒也并非全无补偿。
+电报读到第二遍，他脸上的阴云散了；思忖之间，一抹微笑点亮了他那张蜡黄的脸。他想的是尤妮斯。眼下的处境，倒也并非全无补偿。

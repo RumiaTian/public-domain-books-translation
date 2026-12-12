@@ -284,7 +284,8 @@ He laughed a little.
 
 “Well, you know, one is awfully confident on Monday and full of doubts on Tuesday. That is part of the game; the form of horses is not half as inconsistent as the form of owners. I shall probably meet a man this morning who will tell me that some horse is an absolute certainty for the last race of the day. He will hold me by the buttonhole and he will drum into me the fact that this is the most extraordinarily easy method of picking up money that was ever invented since racing started. When I meet him after the last race he will coolly inform me that he did not back that horse, but had some tip at the last moment from an obscure individual who knew the owner’s aunt’s sister. You mustn’t expect one to be consistent.
 ===Chinese===
-「林肯郡让磅赛（Lincolnshire Handicap），其实谁都不太当回事。」他说，「你瞧，赛季才开头，连赌客们押起钱来都没有几分把握。各马的底细人所知甚少，哪些马正在状态，几乎无从判断。我真心相信『复仇女神』（Nemesis）会赢——可一切都对它不利。
+
+「林肯郡让磅赛（Lincolnshire Handicap），其实谁都不太当回事。」他说，「你瞧，赛季才开头，连赌客们押起钱来都没有几分把握。各马的底细人所知甚少，哪些马正在状态，几乎无从判断。我真心相信『复仇女神』（Nemesis）会赢——可一切都对它不利。」
 
 「你瞧，林肯这场赛，」霍勒斯迟疑地接着说，「向来不是小母马赢的赛，何况它还是匹短跑马。我知道短跑马从前赢过，而且年年都有人信心十足地指望它再赢；可种种平均概率，都不站在『复仇女神』这样的马一边。」
 
@@ -292,7 +293,7 @@ He laughed a little.
 
 他笑了笑。
 
-「唉，你是知道的，人星期一信心百倍，星期二满腹疑云。这也是这一行的常事；马的状态反反复复，还抵不上马主状态的一半。今天上午我说不定就会碰上一位先生，告诉我某匹马在当天最后一场里是板上钉钉。他会揪住我的纽扣眼，向我死灌一通：这是自有赛马以来发明过的天下第一等容易的捡钱法子。等最后一场跑完我再碰见他，他会凉凉地通知我，那匹马他没押，临了倒是听了哪位无名氏的内线消息——那人认识马主姨妈的妹妹。你别指望人前后一致。
+「唉，你是知道的，人星期一信心百倍，星期二满腹疑云。这也是这一行的常事；马的状态反反复复，还抵不上马主状态的一半。今天上午我说不定就会碰上一位先生，告诉我某匹马在当天最后一场里是板上钉钉。他会揪住我的纽扣眼，向我死灌一通：这是自有赛马以来发明过的天下第一等容易的捡钱法子。等最后一场跑完我再碰见他，他会凉凉地通知我，那匹马他没押，临了倒是听了哪位无名氏的内线消息——那人认识马主姨妈的妹妹。你别指望人前后一致。」
 
 ===Original===
 “I still think Nemesis will win,” he went on, “but I am not so confident as I was. The most cocksure of students gets a little glum in the face of the examiner.”
@@ -347,15 +348,16 @@ He was not amused now. He had dropped like a cloak the assumption of that little
 
 Horace shook his head in bewilderment.
 ===Chinese===
+
 伯爵点点头。
 
 他此刻毫无玩笑的意思。那副佞笑的不快嘴脸，像斗篷一样从他身上褪了下去。霍勒斯头一回看出，这是个出奇端正好看的老头儿。嘴角的坚线端端正正，苍白的脸一静下来，竟带着几分哀愁。
 
-「是的，我怕赢不了。」他说。嗓音平平整整，不带他常年摆惯的那股刻薄的愤世味道。「这场比赛，对有些人关系重大。对我，倒无甚要紧。」他说着，嘴角微微一抽。「可是有些人，」他正色接着说，「这场比赛对他们，就是生死之别。」他忽然又回到平常那副突兀的做派。「呃？拿这个当耸人听闻的情节剧台词，够不够味，格雷沙姆先生？」
+「是的，我怕赢不了。」他说。嗓音平平整整，不带他常年摆惯的那股刻薄的愤世味道。
+
+「这场比赛，对有些人关系重大。对我，倒无甚要紧。」他说着，嘴角微微一抽。「可是有些人，」他正色接着说，「这场比赛对他们，就是生死之别。」他忽然又回到平常那副突兀的做派。「呃？拿这个当耸人听闻的情节剧台词，够不够味，格雷沙姆先生？」
 
 霍勒斯困惑地摇头。
-
-「我怕我完全没听懂，弗隆德勋爵。」
 
 ===Original===
 “I’m afraid I don’t follow you at all, Lord Verlond.”
@@ -368,6 +370,9 @@ The old man had puzzled him not a little. He bore, as Horace knew, a reputation 
 
 His treatment of his heir was, of course, inexcusable. The earl himself never excused it; he persistently avoided the subject, and it would be a bold man who would dare to raise so unpleasant a topic against the earl’s wishes.
 ===Chinese===
+
+「我怕我完全没听懂，弗隆德勋爵。」
+
 「那你可以换个法子跟着我。」伯爵干脆地说，「我的车到了。早安。」
 
 霍勒斯望着他走远，随后自往赛马场去。
@@ -375,8 +380,6 @@ His treatment of his heir was, of course, inexcusable. The earl himself never ex
 老头儿让他着实纳闷。此人名声在外，霍勒斯知道，虽说不上臭，至少惹人嫌。据说他长着伦敦最毒的一条舌头。可霍勒斯一路沿河岸走向赛场，细细想来，老头儿说过的话里，伤得着无辜之人的，其实寥寥。他的愤世多半对着本阶级放，他的狠辣最常落在声名狼藉的罪人身上。像艾萨克·特兰伯爵士那样的人，才尝得到他舌头的鞭子。
 
 他对自己继承人的那套做法，当然无可宽宥。伯爵自己也从不宽宥；他一味避开这个话题，谁敢违背伯爵的意思提起这桩不快，那人可得有好大的胆子。
-
-众所周知，他富得流油；霍勒斯·格雷沙姆也有理由庆幸，上苍偏偏也厚赏了他身外之财。否则他的前程就算不上光明。他本人豪富这一点，堵死了一切闲话（而这闲话本是免不了的）——说他觊觎玛丽女勋爵的家财。她究竟继承弗隆德的百万家产，还是两手空空地嫁给他，在他全然无关紧要。
 
 ===Original===
 He was known to be extraordinarily wealthy, and Horace Gresham had reason for congratulating himself that he had been specially blessed with this world’s goods. Otherwise his prospects would not have been of the brightest. That he was himself enormously rich precluded any suggestion (and the suggestion would have been inevitable) that he hunted Lady Mary’s fortune. It was a matter of supreme indifference to himself whether she inherited the Verlond millions or whether she came to him empty-handed.
@@ -389,6 +392,9 @@ Black looked up as the other entered. “Hullo, Ikey,” he said, “come and si
 
 Sir Isaac looked at the menu with some disfavour.
 ===Chinese===
+
+众所周知，他富得流油；霍勒斯·格雷沙姆也有理由庆幸，上苍偏偏也厚赏了他身外之财。否则他的前程就算不上光明。他本人豪富这一点，堵死了一切闲话（而这闲话本是免不了的）——说他觊觎玛丽女勋爵的家财。她究竟继承弗隆德的百万家产，还是两手空空地嫁给他，在他全然无关紧要。
+
 那天在林肯，另有一些人，看局势可没有这般哲人风度。
 
 艾萨克爵士径直驱车到了通往大教堂的那条山坡路上的宅子——布莱克（Black）租下了两天。抵达目的地时，他心情坏得很。布莱克正坐着吃午饭。
@@ -396,8 +402,6 @@ Sir Isaac looked at the menu with some disfavour.
 布莱克见人进来，抬头。「喂，艾基。」他说，「来坐下。」
 
 艾萨克爵士不大满意地看了看菜单。
-
-「谢了。」他没好气地说，「我在车上吃过了。我有话同你说。」
 
 ===Original===
 “Thanks,” he said shortly, “I’ve lunched on the train. I want to talk to you.”
@@ -408,13 +412,14 @@ Sir Isaac looked at the menu with some disfavour.
 
 “I know one thing you won’t be able to do,” said Black coolly, “and that is, come to me. I am in as great straits as you.”
 ===Chinese===
+
+「谢了。」他没好气地说，「我在车上吃过了。我有话同你说。」
+
 「说吧。」布莱克说着，又给自己添了一块炸肉排。他是位好食客——一个能在饭食里品出至味的人。
 
 「我说，布莱克。」艾萨克开口，「事情相当不妙。除非我那匹该死的马今天赢了，否则我真不知道上哪儿弄钱去。」
 
 「有一件事你准干不成。」布莱克冷冷地说，「就是来找我。我的窘迫，不输给你。」
-
-他推开盘子，从口袋里掏出雪茄匣。
 
 ===Original===
 He pushed back his plate and took a cigar-case from his pocket.
@@ -425,13 +430,14 @@ He pushed back his plate and took a cigar-case from his pocket.
 
 Black laughed softly.
 ===Chinese===
+
+他推开盘子，从口袋里掏出雪茄匣。
+
 「你这匹蒂姆博利诺，咱们能有指望赢多少？」
 
 「大约 25,000 镑。」艾萨克爵士愁眉苦脸地说，「这该死的畜生赢不赢，我没底。要是输了，正合我这运气。格雷沙姆那匹马，我心里发怵。」
 
 布莱克轻轻笑了。
-
-「这恐惧倒是新添的。」他说，「我记得从前没听你说过。」
 
 ===Original===
 “That’s a new fear of yours,” he said. “I don’t remember having heard it before.”
@@ -442,13 +448,14 @@ Black laughed softly.
 
 “Got at!” said the other impatiently. “The race will be run in three hours’ time! Where do you get your idea of racing from?” he asked irritably. “You can’t poison horses at three hours’ notice. You can’t even poison them at three days’ notice, unless you’ve got the trainer in with you. And trainers of that kind only live in novels.”
 ===Chinese===
+
+「这恐惧倒是新添的。」他说，「我记得从前没听你说过。」
+
 「这可不是好笑的事。」对方说，「我派了我的驯马师塔布斯（Tubbs）下去看它操练。它快得惊人。唯一的问题，是它撑不撑得住全程。」
 
 「就不能做做它的手脚？」布莱克问。
 
 「做手脚！」对方不耐烦地说，「三个钟头后就要开跑！你这套赛马的概念打哪儿来的？」他气冲冲地问，「三个钟头的预备，你毒不了马。三天的预备你也毒不了，除非驯马师是你一伙的。而那样的驯马师，只活在小说里。」
-
-布莱克正细心地剪着雪茄头。
 
 ===Original===
 Black was carefully cutting the end of his cigar.
@@ -459,10 +466,11 @@ He rang a bell. The servant came in.
 
 “Tell them to bring round the carriage,” he said. He looked at his watch. “I am not particularly keen on racing, but I think I shall enjoy this day in the open. It gives one a chance of thinking.”
 ===Chinese===
+
+布莱克正细心地剪着雪茄头。
+
 「这么说，你那马要是输了，咱们就只好上地狱镇的大街去挂牌了？」他寻思道，「我押它，押的是我的命。」这话他说得咬牙切齿，一字一板。
 
 他按铃。仆人进来。
 
-「叫他们把马车备过来。」他说。他看了看表。
-
-「我对赛马本没什么特别的兴致，不过我想，今天这趟野外消磨，我会喜欢的。这正给人一个动脑子的机会。」
+「叫他们把马车备过来。」他说。他看了看表。「我对赛马本没什么特别的兴致，不过我想，今天这趟野外消磨，我会喜欢的。这正给人一个动脑子的机会。」

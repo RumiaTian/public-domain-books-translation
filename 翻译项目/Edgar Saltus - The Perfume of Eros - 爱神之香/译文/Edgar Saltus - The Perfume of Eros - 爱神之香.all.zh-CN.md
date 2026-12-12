@@ -55,7 +55,7 @@ Again the portière was drawn. A voice announced:
 
 ===Chinese===
 一位年轻女子以地道纽约姑娘那般迷人的仪态走了进来。她高挑、苗条，一张脸是往昔纪念册里才见得着的那种——那些可爱之物，如今正如许许多多别的可爱之物一样，再也见不着了。
-她走向起身相迎的洛夫特斯太太时，浅浅行了個礼。
+她走向起身相迎的洛夫特斯太太时，浅浅行了个礼。
 「西尔维娅，你能来真是太好了。你母亲身体可好？」
 门帷又被拉开。一个声音通报：
 「普莱斯小姐。」
@@ -73,7 +73,7 @@ On the heels of Annandale came a cousin of Miss Waldron, a lawyer by trade, a ma
 洛夫特斯如食人族一般，把这道可口的倩影上上下下打量了一番。他恨不得把它吃了。
 「安南代尔先生。」那声音通报。
 一个高大、金发的男子走了进来，唇上一抹骑兵式的髭，神情和蔼而漫无目的。
-「梅兰希吞·奥尔（Melanchthon Orr）先生。」
+「梅兰希顿·奥尔（Melanchthon Orr）先生。」
 紧随安南代尔之后进来的，是沃尔德伦小姐的一位表兄——以律师为业，一张斗牛犬般的脸，却偏偏生得讨人喜欢。
 
 ===Original===
@@ -94,7 +94,7 @@ Bombarded by sudden questions Orr gazed calmly about.
 “Did she say whom I am to marry?” Fanny Price asked, smiling, as she spoke, at Royal.
 
 ===Chinese===
-「我怎么知道？米兰达告诉我的。通灵师米兰达。这条消息她收了我五块钱。你们若肯补给我，我一点不介意。相反，还求之不得。您瞧，洛夫特斯太太，」奥尔转向女主人补道，「我去她那儿时，碰巧口袋里揣着您今夜这份盛情邀请，她正想要件什么东西来感应，我便把它给了她。她把它贴在额头上，说：『我看见你在一位置高雅致的太太家』——那就是您了，洛夫特斯太太；是的，毫无疑问——『在座有两位年轻小姐，一白一黑，两位先生；其中一位先生永不娶亲，但那位肤色深的年轻小姐两年内出嫁，肤色浅的一年之内。五块钱。谢谢。下一位。』」
+「我怎么知道？米兰达告诉我的。通灵师米兰达。这条消息她收了我五块钱。你们若肯补给我，我一点不介意。相反，还求之不得。您瞧，洛夫特斯太太，」奥尔转向女主人补道，「我去她那儿时，碰巧口袋里揣着您今夜这份盛情邀请，她正想要件什么东西来感应，我便把它给了她。她把它贴在额头上，说：『我看见你在一位雅致的太太家』——那就是您了，洛夫特斯太太；是的，毫无疑问——『在座有两位年轻小姐，一白一黑，两位先生；其中一位先生永不娶亲，但那位肤色深的年轻小姐两年内出嫁，肤色浅的一年之内。五块钱。谢谢。下一位。』」
 「除了说我是『雅致的太太』之外，她没再说我别的？」洛夫特斯太太带着一丝痛苦的笑、声音尖尖地问。
 「她可说我要嫁的是谁？」范妮·普莱斯问，说这话时朝罗伊尔笑着。
 
@@ -107,7 +107,7 @@ Bombarded by sudden questions Orr gazed calmly about.
 Orr raised a finger. “Jest if you will. But beliefs are a great comfort, or would be among people like you who have none except in fashion, and there is the oddity of it, for belief in this sort of thing is very fashionable now, particularly in London. Yes, indeed, Lady Cloden—you remember her, she was Clara Hastings—well, she went to a spook in Tottenham Court Road, and the spook told her that she would have twins. Immediately she had herself insured. In London, you know, you can be insured against anything. The twins appeared and she got £5,000. Belief in this sort of thing is therefore not merely fashionable but convenient.”
 
 ===Chinese===
-「可是，梅兰希吞，你总不至于信这些罢？」西尔维娅正色道。
+「可是，梅兰希顿，你总不至于信这些罢？」西尔维娅正色道。
 「他当然不信。」洛夫特斯叫起来，「他什么都不信。你信么，奥尔？」
 「我信的事情可多了。」这位律师答，「我恰好有三百六十五条信念——一年里每天一条。」
 「那二月二十九日来的时候你怎么办？」范妮说。
@@ -217,7 +217,7 @@ In spite of which or perhaps precisely because of their sheer dissimilarity the 
 The hat was gray. The girl’s dress was gray. The skirt was of the variety known as trotabout. The whole thing was severely plain, yet astonishingly smart. Sylvia was also in street dress. The latter was black.
 
 ===Chinese===
-西尔维娅令人想起古时的画家为某些人物所赋予的那种空灵——他们想让那些人物看上去正从画布上飘入太空。你会觉得她的心灵如卫生的果子般洁净，她的言语如星辰般不会叫人厌倦，她的心，也如她的宅子一般，是个「家」。她令人留步，而范妮引人追逐。
+西尔维娅令人想起古时的画家为某些人物所赋予的那种空灵——他们想让那些人物看上去正从画布上飘入太空。你会觉得她的心灵如鲜润的果子般洁净，她的言语如星辰般不会叫人厌倦，她的心，也如她的宅子一般，是个「家」。她令人留步，而范妮引人追逐。
 尽管如此——或许恰恰因为两人截然不同——这两个姑娘是朋友。可交往会织就神秘的纽带。它把那些否则会拳脚相向的人联结起来。范妮与西尔维娅是一同长大的。少时织就的网仍旧笼着她们，而在这五月里这个特定的正午，她们构成了一幅画面——虽则对照鲜明，却满是韵致。
 「你当真喜欢我这帽子？」
 那帽子是灰的。姑娘的衣裙是灰的。裙子是俗称「闲逛裙」的那一种。整一身极为素净，却惊人地俏挺。西尔维娅也着街装。她那身是黑的。
@@ -247,7 +247,7 @@ They were in the parlor. For in New York there are still parlors. And why not? A
 
 ===Chinese===
 「你应承做我的伴娘，便是给了我我最想要的。」
-「可我穿什么去呢？唉，西尔维娅，我哪弄去？我如今连安奈特（Annette）、或朱丽叶特（Juliette）、或玛格丽特（Marguerite）的店都不敢踏进一步了。有些街我是再也不能去了。我把这话对洛夫特斯说了，他——一副同情得很的模样——说：『啊，是回忆拦着你不成？』『胡说，』我对他说，『是账单。』」
+「可我穿什么去呢？唉，西尔维娅，我哪弄去？我如今连阿内特（Annette）、或朱丽叶特（Juliette）、或玛格丽特（Marguerite）的店都不敢踏进一步了。有些街我是再也不能去了。我把这话对洛夫特斯说了，他——一副同情得很的模样——说：『啊，是回忆拦着你不成？』『胡说，』我对他说，『是账单。』」
 「范妮！你怎么能这样？他没准会替你还的。」
 「他要肯替我欠着就好了！」范妮说着笑起来，拍了拍她那完美的裙摆。
 「可他另有鱼要煎。你知道前几天我看见他——」
@@ -276,7 +276,7 @@ But what Fanny had seen was never told, or at least not then. Annandale was inva
 「她们当然也不去谢里餐厅，」安南代尔说，「那会儿还没谢里餐厅呢。可您为何不愿与我们同去？」
 「谢谢你，阿瑟。这并非因为范妮或西尔维娅需要人照应。只是我像她们这年纪时，这种事会被人看作太俗气。然而那时显得俗的，如今似乎已被接受了。好罢，这下你们可以叫我老古板了。」
 「我能比这说得更妙，」安南代尔说，「我能叫您贵妇人（grande dame）。」
-「可不，」范妮插嘴，「您不觉得，这可比仅仅——咳——「他奶奶的」气派要高明多么？」
+「可不，」范妮插嘴，「您不觉得，这可比仅仅——咳——『他奶奶的』气派要高明多么？」
 
 ===Original===
 “Why, Fanny!” And Mrs. Waldron, at once amused at the jest and startled at the expression, shook her finger at her.
@@ -345,7 +345,7 @@ With superior tact Sylvia intervened. “But what is anarchy, Melanchthon? Socia
 ===Chinese===
 「这个嘛，」一辈子没做过一天活的安南代尔说，「我倒要称之为一种很危险的理论。」
 「不危险的理论，」奥尔反驳，「简直算不得理论。」
-西尔维娅以高超的得体插了进来。「可无政府主义究竟是什么，梅兰希吞？社会主义我懂，可无政府主义——？」
+西尔维娅以高超的得体插了进来。「可无政府主义究竟是什么，梅兰希顿？社会主义我懂，可无政府主义——？」
 「说得俗一点：我喝酒，你付钱。」
 「可我要是无政府主义者呢？」
 「那就是谢里付钱。」
@@ -362,7 +362,7 @@ Orr laughed. “That retainer will never reach me. You would not hurt a fly.”
 ===Chinese===
 「那你为何不让那家伙烂在里头？」安南代尔又快又严厉地问。
 「唉，你知道，我若不弄他出来，别人也会弄，我想，金钱的流通还是直接从他的口袋流进我的口袋为好。」
-「你自己显然没什么蠢偏见，」安南代尔边说边又给自己斟了些威士忌，「西尔维娅，」他续道，「我万一哪天因谋杀受审，就聘梅兰希吞·奥尔。」
+「你自己显然没什么蠢偏见，」安南代尔边说边又给自己斟了些威士忌，「西尔维娅，」他续道，「我万一哪天因谋杀受审，就聘梅兰希顿·奥尔。」
 奥尔笑起来。「那笔聘金永远到不了我手。你连只苍蝇都不肯伤。」
 「我不肯？」安南代尔装出一脸凶相，「你不识得我。我想象得出某种情形下我能蹚着血水走。顺便说一句，我已定了一支左轮手枪。」
 
@@ -506,7 +506,7 @@ In that surprise and bewilderment the neighborhood joined. Scandalized at the sc
 
 ===Chinese===
 玛丽看见那车，猜出了这错，便如小猫般满是顽皮，对这持续不断的滑稽津津乐道。因那些花仍源源不绝地涌进那条寒酸的街。每天，叫科恩先生莫名其妙地吃惊、叫他女儿同样地摸不着头脑的，是一盒光彩照人的玫瑰被送了出来。
-左邻右舍也加入了这场惊奇与困惑。对这桩丑闻深感愤慨的科恩，盘问马夫、盘问司机。他本可省了这番事。随后他到花店去查问。可那里找不到一个人对任何事晓得半点。他早已盘问过丽贝卡。他觉得，任她如何否认，她也必是卷入了什么深不可测的风月案。可丽贝卡——她的商业本能发育得极美——不仅否认，还安抚父亲。她告诉父亲，这些玫瑰值钱。再者，值钱的东西便能卖。于是便卖了。可那车之消失，与它之出现同样地莫明其妙。待它不再来，科恩先生觉得自己遭了劫。他已把那些玫瑰当作了家产。
+左邻右舍也加入了这场惊奇与困惑。对这桩丑闻深感愤慨的科恩，盘问马夫、盘问司机。他本可省了这番事。随后他到花店去查问。可那里找不到一个人对任何事晓得半点。他早已盘问过丽贝卡。他觉得，任她如何否认，她也必是卷入了什么深不可测的风月案。可丽贝卡——她的商业本能发育得极美——不仅否认，还安抚父亲。她告诉父亲，这些玫瑰值钱。再者，值钱的东西便能卖。于是便卖了。可那车之消失，与它之出现同样地莫名其妙。待它不再来，科恩先生觉得自己遭了劫。他已把那些玫瑰当作了家产。
 
 ===Original===
 Marie meanwhile, whom the humor of the situation had amused, ended by worrying over it. She was a good girl, as such conscientious, and it troubled her, at first only a little and then very much, to think that Loftus must believe that she was knowingly accepting his flowers. Moreover, her father had commented upon them; in commenting he had wondered. Marie began to fear that Loftus might discover the mistake and turn in and inundate her. She did not know quite what to do. She thought of writing to him, very distantly, in the third person, or else anonymously. But the letter did not seem to get itself framed. Then, from thinking of that, she fell to thinking of him.
@@ -618,8 +618,7 @@ Suddenly the hansom tacked, veered and landed him at the ex-first lady’s door.
 忽然马车一拐、一转，便把他送到了昔日首席女伶的门前。
 「*Bonjour, mon beau seigneur*（日安，我英俊的老爷），」他不久走进她的窟穴时，这女人开口道，「那小丫头不会耽搁的。」
 「然后呢？」
-「放心。我还有别的猫要鞭。」
-（译注：法文「别的猫要鞭」意为「另有要事」。）
+「放心。我还有别的猫要鞭。」（译注：法文「别的猫要鞭」意为「另有要事」。）
 
 ===Original===
 Mme. Machin was hatted and gloved. Loftus stuck his hand in his pocket. Mme. Machin was too genteel to notice. From the pocket he drew a roll of yellow bills. Mme. Machin affected entire unconcern. The bills he put in her paw. Mme. Machin was so entirely unconscious of the liberty that she turned to the mantel, picked up a bag of bead, opened it, took from it a little puff with which she dusted her nose. Then the puff went back into the bag. With it went the bills.
@@ -668,7 +667,7 @@ Then it seemed to her that the room was turning around, that the walls had reced
 「你不肯么？」他坚持。
 「我不该。」她终于说。
 「可为什么？」
-姑娘用阳伞拨弄着地毯。「因为这不合宜。我不该合宜。」可随即，她一阵痉挛般地吸了口气，补道，「然而我肯。」
+姑娘用阳伞拨弄着地毯。「因为这不对。我这样做是不对的。」可随即，她一阵痉挛般地吸了口气，补道，「然而我肯。」
 随即她只觉屋子在打转、墙壁在退去、四围一片空白。他的唇已压上她的唇。在那接触里，一切都消失了，唯独剩下对某种如此锥心、如此新鲜之物的觉知——为平息那喜悦所带来的痛，她挣扎着想脱身。
 
 ===Original===
@@ -786,7 +785,7 @@ Gay Street knew Marie no more. Twenty-second Street made her acquaintance. There
 These quarters, convenient for him, to her were temporary. She regarded them as a tent on the road to the slopes. Even in that light they were attractive. Though small, they were fastidiously furnished and formed what agents call a “bijou.” Loftus, who had whims which the girl thought poetic, preferred “aviary.” He preferred, too, that she should change her name. Durand seemed to him extremely plebeian. Mentally he cast about. Leroy suggested itself. It had in it an echo of France and also of old New York. As such it appealed to him and, therefore, to her. There and then Marie became known as Miss Leroy and, incidentally, very busy.
 
 ===Chinese===
-盖伊街再不识玛丽了。第二十二街与她结了识。在那里，阿伦德尔公寓——一幢就在格拉默西公园拐角处的公寓楼——洛夫特斯为她觅了下处。
+盖伊街再不识玛丽了。第二十二街（Twenty-second Street）与她结了识。在那里，阿伦德尔公寓（Arundel）——一幢就在格拉默西公园拐角处的公寓楼——洛夫特斯为她觅了下处。
 这处下处，于他方便，于她则只是暂栖。她把它看作通往那片斜坡路上的一顶帐篷。即便如此看，它也颇为动人。屋子虽小，陈设却考究至极，凑成中介人所称的「小珍品」。洛夫特斯有些怪念头，姑娘以为那是诗意，他倒更爱叫它「鸟舍」。他也更愿她改个名字。杜朗这姓在他看来太鄙俗。他心里盘算。勒鲁瓦（Leroy）自行浮现。它带有法国的回响，也带有旧纽约的回响。这样它合他意，因而也合她意。就在那儿、就在那时，玛丽以勒鲁瓦小姐之名行世，顺带也忙得不可开交。
 
 ===Original===
@@ -794,7 +793,7 @@ Every day Annette, Juliette and Marguerite had frocks for her to try on. There w
 In the flowers there were thorns, of course. Marie worried about many things, yet mainly because Mrs. Loftus had not yet “seen and learned to love her.” Against that, though, there were difficulties. At first Mrs. Loftus had a dreadful cold. Then she had gone out of town to recuperate. This was very unfortunate, but like the quarters, only temporary. Loftus assured her of that. What he said was gospel.
 
 ===Chinese===
-每天安奈特、朱丽叶特与玛格丽特都有衣裙送来给她试。与衣裙相配的帽子也有。内衣也要挑，那料子轻如月光，细布薄得能从一枚戒指中穿过。此外还有坦博里尼先生（Signor Tambourini），负责教她如何驾驭自己的嗓音；还有梅尼蒙当男爵（Baron Mesnilmontant），负责教她如何驾驭一匹马。她想出门时，只消打个电话，五分钟内门口便有一辆维多利亚式马车候着。那位曾搅得科恩先生不得安宁的花商，每隔一日便为她的起居室送花来。
+每天阿内特、朱丽叶特与玛格丽特都有衣裙送来给她试。与衣裙相配的帽子也有。内衣也要挑，那料子轻如月光，细布薄得能从一枚戒指中穿过。此外还有坦布里尼先生（Signor Tambourini），负责教她如何驾驭自己的嗓音；还有梅尼蒙当男爵（Baron Mesnilmontant），负责教她如何驾驭一匹马。她想出门时，只消打个电话，五分钟内门口便有一辆维多利亚式马车候着。那位曾搅得科恩先生不得安宁的花商，每隔一日便为她的起居室送花来。
 花中自有刺，这是自然。玛丽为许多事发愁，可主要还是因为洛夫特斯太太至今尚未「认识她、爱上她」。不过此事也有难处。起初洛夫特斯太太患了重感冒。随后她又出城养病去了。这实在不幸，可如同那下处一样，只是暂时的。洛夫特斯如此向她保证。他所说的话便是福音。
 
 ===Original===
@@ -850,7 +849,7 @@ The dinner, perfect in itself, was perfectly served. The appointments were super
 During the preliminary courses stocks were the sole topic. There was a boom on in the Street. Everybody was making money, including Marie, for whom Loftus had bought a few hundred A.O.T.
 
 ===Chinese===
-晚宴本身尽善尽美，侍应也无可挑剔。陈设上乘，餐桌令人悦目。洛夫特斯做事，要么不做，做便做得漂亮。玛丽身着帕坎（Paquin）的一袭新作——由安奈特从海外购来——观之赏心悦目。她右边坐着奥尔，左边是安南代尔。他们与洛夫特斯之间，另有六七位男士。众人皆端庄有礼、举止得体。除开没有女宾、以及另有一桩之外，毫无迹象表明他们不是在某个时髦的年轻已婚妇人家中。所说的话，没有一句不能在舞厅里高声嚷出。所含的暗示，没有一丝不是极为得体的。唯有在这一层上，这顿晚宴才与你在纽约上层圈子里可能赴的任何一场不同。
+晚宴本身尽善尽美，侍应也无可挑剔。陈设上乘，餐桌令人悦目。洛夫特斯做事，要么不做，做便做得漂亮。玛丽身着帕坎（Paquin）的一袭新作——由阿内特从海外购来——观之赏心悦目。她右边坐着奥尔，左边是安南代尔。他们与洛夫特斯之间，另有六七位男士。众人皆端庄有礼、举止得体。除开没有女宾、以及另有一桩之外，毫无迹象表明他们不是在某个时髦的年轻已婚妇人家中。所说的话，没有一句不能在舞厅里高声嚷出。所含的暗示，没有一丝不是极为得体的。唯有在这一层上，这顿晚宴才与你在纽约上层圈子里可能赴的任何一场不同。
 头几道菜上时，股票是唯一的话题。华尔街正逢涨潮。人人都在赚钱，玛丽也包括在内——洛夫特斯替她买了几百股 A.O.T.。
 
 ===Original===
@@ -1055,7 +1054,7 @@ Annandale shook his head. He stood up and stalked about. Orr eyed him. He saw he
 “Yes, she left for Newport today. If I were you I would not attempt to follow. But I will write. I will tell her what you say, and I will tell you her reply.”
 
 ===Chinese===
-「噢，我体谅你的处境，」奥尔说，「在我看来，犯罪的本质在于动机。可话说回来，你瞧，我是个男人。女子则不同，我这位表妹更与大多数女子都不同。她的见解极严。即便不提这个，对任何体面的姑娘而言，一个醉醺醺的男人都不叫人愉快。可你也知道，这不仅仅是那一桩事的问题。这是婚姻的问题。婚姻一般意味着孩子。父亲的罪是要报应到他们身上的。难便难在这里。西尔维娅，我毫不怀疑，终会原谅你；可她若嫁了你、她的孩子又承了你那些罪，她便永远不会原谅自己。这一点我想你能明白。无论如何，眼下与她争辩是徒劳的。再者，她已离城。」
+「噢，我体谅你的处境，」奥尔说，「在我看来，犯罪的本质在于意图。可话说回来，你瞧，我是个男人。女子则不同，我这位表妹更与大多数女子都不同。她的见解极严。即便不提这个，对任何体面的姑娘而言，一个醉醺醺的男人都不叫人愉快。可你也知道，这不仅仅是那一桩事的问题。这是婚姻的问题。婚姻一般意味着孩子。父亲的罪是要报应到他们身上的。难便难在这里。西尔维娅，我毫不怀疑，终会原谅你；可她若嫁了你、她的孩子又承了你那些罪，她便永远不会原谅自己。这一点我想你能明白。无论如何，眼下与她争辩是徒劳的。再者，她已离城。」
 「离城？」
 「是，她今日动身去了纽波特（Newport）。若我是你，我不会追去。但我会写信。我会把你的话告诉她，再把她的回话告诉你。」
 
@@ -1068,7 +1067,7 @@ Orr tapped at his foot with his stick. “I may be in error,” he said, “but 
 
 ===Chinese===
 奥尔站起身。他一站，安南代尔便坐下。他爱西尔维娅·沃尔德伦，全心全意、独一无二地爱。他也曾觉得她爱他。可在奥尔说话的当儿，他对自己说，她的爱已经止了。若还有半分情，她便不会走。可这是他的错。是他把那份情惊得烟消云散。想到此处，他觉得苦不堪言。他所感的，也写在了脸上。
-奥尔看出他的颓丧。「安南代尔，」他说，「我几乎不以为此刻对你说「尘世之事无一要紧」能给你什么安慰，可你若让这念头渗入你，终究也许会有用的。顺便问一句，你新换了个人，是罢？」
+奥尔看出他的颓丧。「安南代尔，」他说，「我几乎不以为此刻对你说『尘世之事无一要紧』能给你什么安慰，可你若让这念头渗入你，终究也许会有用的。顺便问一句，你新换了个人，是罢？」
 在安南代尔扑腾其间的这片残骸里，这个问题像根绳子；他一把抓住，游了上来。
 「谁？哈里斯？是，我原来那个可怜虫被车轧了，死在救护车上。」
 奥尔用手杖敲敲自己的脚。「也许我看错了，」他说，「可我觉得从前见过他。」
@@ -1121,7 +1120,7 @@ After the dip, other diversions. Primarily flirtations on the lawns; later, polo
 八月来临、乌合之众随之而来之前，纳拉甘西特是迷人的。一英里空荡的旅馆，一片细如脂粉的沙滩，一片起伏荡漾的蓝色天堂般的荒漠，还有那饱含臭氧与欲望的空气。
 八月里旅馆爆满。那片沙滩成了舞台。每日都上演一出芭蕾。群舞的姑娘是世上最美的姑娘——巴尔的摩（Baltimore）来的、费城（Philadelphia）来的、四海来的姑娘，眼里带着西方，唇上说「饮我」。
 正午时分，从更衣室的后台，双十佳人飘然而下，在竖琴的嗡鸣里把大海拥入怀中，在铜管的笑声里迎浪而前，又在号角声中重新浮现。
-洗浴之后，另有消遣。先是草坪上的调情；随后是乡村俱乐部（Country Club）的马球；夜里是舞厅里的舞蹈，赌场（Casino）回廊里更多的调情，以及下面露台上的夜宵。
+洗浴之后，另有消遣。先是草坪上的调情；随后是乡村俱乐部（Country Club）的马球；夜里是舞厅里的舞蹈，卡西诺（Casino）回廊里更多的调情，以及下面露台上的夜宵。
 
 ===Original===
 The terrace resembles, or, more exactly, on this particular summer did resemble, a roof garden on the ground floor. From a kiosk a band of Hungarians distributed selections of popular rot, sometimes their own delirious czardas. There, circled by variegated lights, fanned by the violins, girls and men sat beneath the high, wide, flowerful umbrellas of Japan.
@@ -1139,7 +1138,7 @@ In these uncertainties he loitered, annoyed but sober. Since the visit from Orr 
 
 ===Chinese===
 然而尚无任何信号。取而代之的，是时髦倒影的一股涌入。这股涌入叫安南代尔直骂娘。他恨被人瞧见郁郁地踱来踱去。他更恨自己婚约破裂一事被人议论。沙滩上那出芭蕾惹恼他。他对自己说，他走错了门。一日他想，不如去加拿大找朋友。次日他想，不如去找那些出了国的朋友。又过了一日他想，也许还是会有信号的。
-在这些不定里他游荡着，烦躁却清醒。自奥尔那次来访之后，他未再沾一滴酒。后来，事情偏偏如此凑巧，一天傍晚他顺脚进了赌场的一场舞会。空气里弥漫着疯狂。海的气息、洗浴的提神、秋分圆月的凝视，都叫人上头、搅动人心、激动脉搏，其方式真可谓薄伽丘式（Boccaccian）。
+在这些不定里他游荡着，烦躁却清醒。自奥尔那次来访之后，他未再沾一滴酒。后来，事情偏偏如此凑巧，一天傍晚他顺脚进了卡西诺的一场舞会。空气里弥漫着疯狂。海的气息、洗浴的提神、秋分圆月的凝视，都叫人上头、搅动人心、激动脉搏，其方式真可谓薄伽丘式（Boccaccian）。
 
 ===Original===
 Madness is contagious. It seemed particularly catching that night. The hall was filled, the gallery flushed. On a stage, at the end of the ballroom, musicians were tossing out in trailing rhythm the sorcery of “Il Bacio,” the invitation of the Cent Vierges, the muffled riot of El Capitan.
@@ -1204,14 +1203,14 @@ Fanny laughed. “Drink delights you not; no, nor woman either.”
 But now the man appeared with the squash. Fanny looked at it. “Only two raspberries,” she cried. “And such little ones.”
 
 ===Chinese===
-「可不是。你和西尔维娅彼此全不相宜。她是世上最好、最亲爱的姑娘。可是——服务员来了。你叫他去给我拿一杯柠檬苏打来好么？」
+「可不是。你和西尔维娅彼此全不相宜。她是世上最好、最亲爱的姑娘。可是——服务员来了。你叫他去给我拿一杯柠檬汽水来好么？」
 安南代尔下了单。
 「加覆盆子的。」范妮朝那退去的背影叫道。「你什么也不要？」
 安南代尔在深深的沮丧里摇摇头。
 范妮笑了。「酒不能悦你；唉，女人也不能。」
 「你瞧——」
 「是、是、是。我当然瞧见了。可你为何瞧不见呢？为何你瞧不见，你和西尔维娅相处得来的指望，跟你们各说各话差不了多少？分手是注定要来的。」
-可这时那人端来了苏打。范妮看着它。「才两颗覆盆子，」她叫道，「还这么小。」
+可这时那人端来了柠檬汽水。范妮看着它。「才两颗覆盆子，」她叫道，「还这么小。」
 
 ===Original===
 “Bring a dish of them,” said Annandale. “I suppose,” he resumed as the waiter again retreated, “I suppose she will find somebody with whom she can hit it off.”
@@ -1228,7 +1227,7 @@ Fanny did not answer. She was drinking the squash. When she put it down she put 
 「来一碟。」安南代尔说。「我想，」服务员再退去时他续道，「我想她会找到一个相处得来的人的。」
 「自然。有我，还有别的姑娘。可男人会少。会是上了年纪的，我想，而且我想，也会温驯得任她摆在手心里。」
 「那么你觉得我已经出局了？」
-范妮没答。她正喝着苏打。放下杯子，她也把这一话题放下了。它叫她腻烦。
+范妮没答。她正喝着柠檬汽水。放下杯子，她也把这一话题放下了。它叫她腻烦。
 「你要在这儿久留么？」她问。方才安南代尔还在犹豫。可此刻他主意已定。或者说，他以为已定。
 「不。我明日便走。」
 「去哪儿？」
@@ -1265,7 +1264,7 @@ A fortnight had gone, two weeks of dressing and undressing, of dinners, dances a
 But now, though the mornings were as mellow and the afternoons as green, though in the air the same madness subsisted and the nights were as languid as before, verandas were emptying, there were wide spaces where once were thick crowds. The end of the season had come.
 
 ===Chinese===
-从卡西诺（Casino）的后廊，一道窄梯通向一座塔楼。某日下午，安南代尔便是沿着这道梯，邀请范妮·普莱斯上去的。
+从卡西诺的后廊，一道窄梯通向一座塔楼。某日下午，安南代尔便是沿着这道梯，邀请范妮·普莱斯上去的。
 
 两个星期过去了——两周的更衣与卸妆，晚宴、舞会与海水浴交相轮转；一连串醇厚的清晨；悠长、葱郁的午后；被骤然冒出的星辰刺破的暮霭；还有被月亮照亮的夜晚——那月光描摹着海洋，穿透暗影，在矮树丛间撒下斑驳的银点。
 
@@ -1279,7 +1278,7 @@ For awhile the hope had persisted, as the light of a candle persists. Then it ha
 Aided by another light, Annandale had begun to discern his way. He should, of course, have remained in darkness. To darkness, were this fiction, he would be condemned. But this is not fiction. The drama with which these pages deal is documented from life. It was Fanny who held the light.
 
 ===Chinese===
-在这一切的流转之中，安南代尔已把北部林区抛在脑后；他也打消了出洋远行的念头。连同这两者一并抛开的，还有西尔维娅会向他发出回头的暗号那一丝指望。
+在这一切的流转之中，安南代尔已把北林抛在脑后；他也打消了出洋远行的念头。连同这两者一并抛开的，还有西尔维娅会向他发出回头的暗号那一丝指望。
 
 这指望曾持续过一段时日，像烛光那样执拗。随后它渐弱、摇曳、沉了下去。指望向来如此。不过有时它会被一把掐灭。你于是坠入黑暗。可透过那黑暗，偶尔会有另一盏灯举起来。它或许并非为你而举，却也许能让你看见些什么。
 
@@ -1295,7 +1294,7 @@ The censorious allege that this is all wrong. It may be that they are right. But
 ===Chinese===
 过去这一个月里，他几乎无时无刻不待在她身边。一盏灯竟能由另一盏替代——这个事实起初并未进入他的意识。不久，这种替代竟能如此轻而易举地完成，反倒叫他大为迷惑。他对这种事毫无准备。他原本已安排自己去做一个阴郁、失意的人。他不断对自己说，倘若西尔维娅不曾离弃他，他必会对她忠贞一生。可她到底离弃了他，而她的抽身离去使生活变得如此空旷，以至于连他自己都未察觉，造化便已动手填满那片它所厌恶的真空。
 
-在这件事上，造化得到了极大的助力。范妮·普莱斯是个极为动人的姑娘。对一个被爱之法庭逐出、因而也意兴阑珊的男人而言，一位袖珍维纳斯（pocket Venus）的陪伴是大有裨补的。不仅止于此，它还能使人复原。它驱散愁绪。它另立一座新的法庭，随之而来的，是它自有的一套新律法。
+在这件事上，造化得到了极大的助力。范妮·普莱斯是个极为动人的姑娘。对一个被爱之法庭逐出、因而也意兴阑珊的男人而言，一位掌上维纳斯的陪伴是大有裨补的。不仅止于此，它还能使人复原。它驱散愁绪。它另立一座新的法庭，随之而来的，是它自有的一套新律法。
 
 好发议论的人指斥这全然不对。也许他们是对的。可造化并不好发议论。造化甚至连道德都谈不上。她没有是非的标准，没有善恶的典则。她所有的只是她自己的路。圣徒或许能抗拒她。安南代尔则差得远。他不过是个凡人，一个受过罚的人，而且自以为是受了不当之罚——为那本可宽宥之事。不公使人蒙羞。圣徒或许甘愿受辱，可凡人只会愤懑。
 
@@ -1435,7 +1434,7 @@ To the levity of that Annandale found no immediate reply. Yet presently, with an
 “Yes, for a year, I believe.”
 
 ===Chinese===
-听了这番宏图，范妮笑了起来。「我们俩倒要做一对『基督教奋进会』（Christian Endeavorers）的会员了，是不是？」
+听了这番宏图，范妮笑了起来。「我们俩倒要做一对『基督教奋进会会员』（Christian Endeavorers）了，是不是？」
 
 对这份轻佻，安南代尔一时找不出话来回。然而过了一会儿，他抛出一句——其不着边际是表面多过实质：「他出国去了，你是知道的。」
 
@@ -1529,7 +1528,7 @@ Mrs. Price in common with many others had heard of Marie Leroy. But though other
 
 「跟那个东西一起？」
 
-普莱斯太太和许多人一样，听说过玛丽·勒鲁瓦（Marie Leroy）。旁人听见了未必上心，普莱斯太太却把它视作对个人的冒犯。
+普莱斯太太和许多人一样，听说过玛丽·勒鲁瓦。旁人听见了未必上心，普莱斯太太却把它视作对个人的冒犯。
 
 「那就是你的不是了，」她咬牙道，「你想要他的话，本可以要到手的。别跟我分辩。他爱慕你。我看得出来。」
 
@@ -1543,7 +1542,7 @@ Fanny was looking at the ocean. A white sail was fainting in the distance. Like 
 Then presently mother and daughter passed into an adjoining corridor where they had rooms.
 
 ===Chinese===
-范妮正望着大海。远处一面白帆正一点点淡去。像它一样，她曾抱有的一个指望也在消逝。她看着它远去。它原是那样美好、那样珍贵，比她所见过的任何指望都更珍贵、更美好。可它正在远去。它已触它不到，如今也看不见了。她无法再向它招手。
+范妮正望着大海。远处一面白帆正一点点淡去。像它一样，她曾抱有的一个指望也在消逝。她看着它远去。它原是那样美好、那样珍贵，比她所见过的任何指望都更珍贵、更美好。可它正在远去。它已触不可及，如今也看不见了。她无法再向它招手。
 
 「你盯着看什么？」普莱斯太太问。
 
@@ -1563,7 +1562,7 @@ The morning itself was of the quality which Lowell has catalogued as from the Gu
 ===Chinese===
 那天晚上范妮没有露面。安南代尔四处转悠找她，徒劳无功。可第二天清晨，他在海滩上撞见了她。
 
-沙滩仍像粉末一般细软。几日前，若想在那上面觅得一处容身之所，你怕是要一直走到海里去。如今，孩子们在沙里堆起小丘、挖出小坑。在他们附近，几簇上了年纪的人在那里闲荡。然而曾在那儿翩翩起舞的舞女们，正像候鸟般纷纷离去。面朝海滩的大旅店罗金厄姆（Rockingham）已经关门歇业。那娇艳的「二十芳龄」正在收拾她的衣箱。
+沙滩仍像粉末一般细软。几日前，若想在那上面觅得一处容身之所，你怕是要一直走到海里去。如今，孩子们在沙里堆起小丘、挖出小坑。在他们附近，几簇上了年纪的人在那里闲荡。然而曾在那儿翩翩起舞的舞女们，正像候鸟般纷纷离去。面朝海滩的大旅店罗金厄姆（Rockingham）已经关门歇业。那娇艳的「双十佳人」正在收拾她的衣箱。
 
 这早晨本身，正属洛厄尔（Lowell）所归类的「自墨西哥湾漂流而来」的那种天气。空气里带着一缕抚慰。范妮穿一件淡粉彩颜色的衣裙，戴一顶宽檐帽，帽上重复着那一抹颜色，她的眼睛蓝得像海，且比海更蓝——这一切为清晨平添了几分风韵。
 
@@ -1957,9 +1956,9 @@ The account, very inexact as such accounts always are, was also highly colored, 
 ===Chinese===
 一旦确确实实认识到这一点，便仿佛有一条蒙眼布从她眼前落下。随即，在她那柔嫩的良知里，她看见了自己——骄傲得可憎，一个没有心的姑娘，而他，毫无疑问，摆脱了她倒是件幸事。
 
-正是在这一觉来的过程中，纳拉甘西特码头（Narragansett Pier）的那场大火发生了。西尔维娅读到了消息。她也读到了那个被她辞退的人所表现的若干英勇事迹。
+正是在这一觉醒来的过程中，纳拉甘西特码头（Narragansett Pier）的那场大火发生了。西尔维娅读到了消息。她也读到了那个被她辞退的人所表现的若干英勇事迹。
 
-那篇报道，正如这类报道向来那样，极不准确，而且渲染得花团锦簇，为了凑篇幅而注的水，远比那点版面所值的多。若非你知根知底，你定会想当然地认为，安南代尔的英勇足可与温泉关的列奥尼达（Leonidas at Thermopylae）比肩，甚至不亚于圣胡安（San Juan）的罗斯福（Roosevelt）。它确实叫你心潮澎湃。
+那篇报道，正如这类报道向来那样，极不准确，而且渲染得花团锦簇，为了凑篇幅而注的水，远比那点版面所值的多。若非你知根知底，你定会想当然地认为，安南代尔的英勇足可与温泉关的列奥尼达（Leonidas at Thermopylae）比肩，甚至不亚于圣胡安的罗斯福（Roosevelt at San Juan）。它确实叫你心潮澎湃。
 
 ===Original===
 It stirred Sylvia. The paper fell from her. But the past returned. At once it seemed to her that it might be mended and the old days renewed. The hero of whom the paper told she knew now that she had wholly loved, and she knew, too, that wholly she still loved him.
@@ -2016,7 +2015,7 @@ Marie, too, had improved. In face and figure beauty had developed. Her manner wa
 
 玛丽的嗓音响起来，清亮而流畅，把音符撒满整间屋子，让它们充盈其间，使空气都蓄满了旋律；继而，像一支歌队没入墓穴，它在一组组渐弱的和弦里沉下去，沉下去，缓缓地消散了。
 
-那 *segreto*（秘密）呀！幸福的秘密，如今比从前——比她在那位前首席女伶（ex-first lady）门下初攻这份乐谱那时——还要渺远了。可她的嗓音倒是长进了。它更饱满、更洪亮、更丰盈了。
+那 *segreto*（秘密）呀！幸福的秘密，如今比从前——比她在那位昔日首席女伶门下初攻这份乐谱那时——还要渺远了。可她的嗓音倒是长进了。它更饱满、更洪亮、更丰盈了。
 
 玛丽本人也长进了。面庞与身段都生出了美。她的举止更从容，眼神更凝重，笑容少了些。花苞绽放了。
 
@@ -2026,9 +2025,9 @@ In the process a year had gone. From high Norman downs she had watched the summe
 A year had gone. But there are years that count double. There are others so vast that in them you may have evolved a world, seen it glow and subside. The solitudes of space appal. The solitudes of the heart may be as endless as they. In those where Marie loitered a world had had its birth and subsidence, a world with gem-like hopes for stars, a world lighted by a sun so eager that its rays had made her blind. There had been aspirations, gorgeous and tangental as comets are. There had been the colorless ether of which dreams are made. For cosmic matter there was love. A year had gone. In it, these wonders had formed and fled.
 
 ===Chinese===
-在这过程里，一年过去了。她曾从诺曼底（Norman）的高地凝望夏日逝去。秋天在香榭丽舍（Elysian Fields）与她相遇。在那里，豺狼般的冬天逼近过来。寒冬第一口咬下，便是一次逃往勒阿弗尔（Havre）的奔波，随之是返回纽约。如今又是春天了。从阿伦德尔（Arundel）公寓敞开的窗子涌进来城市的嗡鸣，以及随之而来的、五月里那种种幽微的诱惑。
+在这过程里，一年过去了。她曾从诺曼底（Norman）的高地凝望夏日逝去。秋天在香榭丽舍（Elysian Fields）与她相遇。在那里，豺狼般的冬天逼近过来。寒冬第一口咬下，便是一次逃往勒阿弗尔（Havre）的奔波，随之是返回纽约。如今又是春天了。从阿伦德尔公寓敞开的窗子涌进来城市的嗡鸣，以及随之而来的、五月里那种种幽微的诱惑。
 
-一年过去了。可有些年份是要按双倍来算的。还有些年份如此浩瀚，在里头你简直可以演化出一个世界，眼看它发光、又眼看它沉寂。太空的寂寥令人胆寒。人心的寂寥，也可以与它一般无边无际。在玛丽所踯躅的寂寥里，便有一个世界诞生过、又沉寂过——一个以宝石般的希冀作星辰的世界，一个被一颗如此炽烈的太阳照亮的世界，那太阳的光芒烈得刺瞎了她的眼。那里有过种种渴望，绚烂而横逸，一如彗星。那里有过构成梦境的那种无色的以太。而作为这宇宙的质料的，是爱。一年过去了。在这些奇迹里，它们成形了，又遁走了。
+一年过去了。可有些年份是要按双倍来算的。还有些年份如此浩瀚，在里头你简直可以演化出一个世界，眼看它发光、又眼看它沉寂。太空的寂寥令人胆寒。人心的寂寥，也可以与它一般无边无际。在玛丽所踯躅的寂寥里，便有一个世界诞生过、又沉寂过——一个以宝石般的希冀作星辰的世界，一个被一颗如此炽烈的太阳照亮的世界，那太阳的光芒烈得刺瞎了她的眼。那里有过种种渴望，绚烂而横逸，一如彗星。那里有过构成梦境的那种无色的以太。而作为这宇宙的质料的，是爱。一年过去了。在这一年里，这些奇迹成形了，又遁走了。
 
 ===Original===
 Marie got from the piano. It had no secret to tell. But there was another which the year had revealed, a secret which, at first opaque and obscure, little by little had taken shape and changed from an impossibility into a monstrous fact. Marie had begun by disavowing it. She had disowned it, would have none of it. But disavowals cease. In certain conditions we get used to monsters. The soul makes itself at home with what it must. The monster to which Marie was accustoming herself was the knowledge that her lover had lied.
@@ -2038,7 +2037,7 @@ In departing with him from the den of the ex-first lady it was not merely with f
 ===Chinese===
 玛丽从钢琴前起身。它没有什么秘密可告诉她。然而这一年却揭示了另一个秘密——一个起初晦暗、模糊的秘密，渐渐地，它显出了轮廓，从一桩不可能之事，变成了一桩骇人的事实。玛丽起初是拒不承认的。她否认它、摈弃它、不愿与它有任何瓜葛。可否认终有尽头。在某些境况里，人是会习惯怪物的。灵魂总能在它不得不承受的东西里安顿下来。玛丽正在让自己习惯的那头怪物，便是——她明白她的情人撒了谎。
 
-当初随他从前首席女伶的巢穴出走时，她不仅是怀着信仰与信赖，更是怀着绝对的笃定：婚姻即便推迟，也不过是延宕；至多一星期、一个月，她便会成为他的妻子。
+当初随他从昔日首席女伶的巢穴出走时，她不仅是怀着信仰与信赖，更是怀着绝对的笃定：婚姻即便推迟，也不过是延宕；至多一星期、一个月，她便会成为他的妻子。
 
 ===Original===
 On the way she had stopped and wired to Gay Street, telling her father not to worry, that she had gone to be married, that she would write to him soon.
@@ -2046,9 +2045,9 @@ On the way she had stopped and wired to Gay Street, telling her father not to wo
 Whether he had worried she could only surmise. But soon she had written, enclosing a photograph of Loftus, one which she had colored, an excellent likeness that displayed his chiseled features, wonderful eyes and thin, black mustache with a perfection of precision that was lifelike. Above it she wrote: “Marie’s Husband.” It would please her father, she was sure, and in the letter she told him prettily, in a little, cajoling way which he loved, that while, for the moment, he must not know where she was, yet shortly she was planning to come and surprise him—to surprise him more than he could ever imagine, and show him that he could be very, very proud of her, but prouder still, much, much prouder of the man she had married.
 
 ===Chinese===
-半路上，她停了下来，给盖伊街（Gay Street）发了封电报，告诉父亲不必挂念，说她去结婚了，说很快就会写信给他。
+半路上，她停了下来，给盖伊街发了封电报，告诉父亲不必挂念，说她去结婚了，说很快就会写信给他。
 
-他究竟有没有挂念，她只能揣测。但她很快便写了信，信里附了一张洛夫特斯的照片——一张她亲手上了色的照片，一张极传神的肖像，把他那如雕如刻的五官、那双妙不可言的眼睛、那两撇细细的黑胡髭，精确到了栩栩如生的地步。她在照片上方写道：「玛丽的丈夫。」她确信这会令父亲欢喜；信里她又娇嗔地——用他素来所爱的小小哄骗口吻——告诉他，眼下他还不能知道她在何处，但不久她便打算回来给他一个惊喜——一个他万万想象不到的惊喜，让他晓得他可以为她、为她骄傲得不得了，但更要紧的是，为她所嫁的那个人骄傲得更加、更加不得了。
+他究竟有没有挂念，她只能揣测。但她很快便写了信，信里附了一张洛夫特斯的照片——一张她亲手上了色的照片，一张极传神的肖像，把他那如雕如刻的五官、那双妙不可言的眼睛、那两撇细细的黑胡髭，精确到了栩栩如生的地步。她在照片上方写道：「玛丽的丈夫。」她确信这会令父亲欢喜；信里她又娇嗔地——用他素来所爱的小小哄骗口吻——告诉他，眼下他还不能知道她在何处，但不久她便打算回来给他一个惊喜——一个他万万想象不到的惊喜，让他晓得他可以为她骄傲得不得了，但更要紧的是，为她所嫁的那个人骄傲得更加、更加不得了。
 
 ===Original===
 The plan, delightful to her, first the illness of her lover’s mother, then the lady’s absence from town, prevented her from at once effecting. Then, greatly to her uneasiness, she found that the plan must be yet further delayed. Mrs. Loftus had gone to her manor on the Hudson, where, her son declared, he could not take Marie “like that.” Financially it was stupid to rush things. Gradually his mother must be prepared. Moreover, as preparation could be decently managed only in town, to which she would not now return until autumn, it would be a good idea to run over to Europe.
@@ -2056,7 +2055,7 @@ The plan, delightful to her, first the illness of her lover’s mother, then the
 So spoke Royal Loftus. It was all false as an obituary. Financially he was entirely independent of his mother, who, at the time, was not at her manor, but just around the corner and never better in her life. But Marie, wholly infatuated, quite willing to believe that the moon was made of green cheese if only he took the trouble to so inform her, accepted it all for gospel.
 
 ===Chinese===
-这个计划令她满心欢喜，可先是她情人母亲的病、继而那位夫人离开了城里，使她无法立刻成行。随后，令她大为不安的是，她发现这计划还得再往后推。洛夫特斯太太已去了哈德逊河畔（Hudson）的庄园，据她儿子说，他没法「就这样」把玛丽带去。从钱财上讲，操之过急是愚蠢的。他母亲总得慢慢有所准备。况且，准备工作只有 在城里 才办得体面，而她如今不到秋天不会回城，所以，不如趁机到欧洲去转一圈。
+这个计划令她满心欢喜，可先是她情人母亲的病、继而那位夫人离开了城里，使她无法立刻成行。随后，令她大为不安的是，她发现这计划还得再往后推。洛夫特斯太太已去了哈德逊河畔（Hudson）的庄园，据她儿子说，他没法「就这样」把玛丽带去。从钱财上讲，操之过急是愚蠢的。他母亲总得慢慢有所准备。况且，准备工作只有在城里才办得体面，而她如今不到秋天不会回城，所以，不如趁机到欧洲去转一圈。
 
 罗伊尔·洛夫特斯便是这么说的。这一切，虚假得像一则讣告。钱财上，他对母亲完全独立；至于他母亲，当时并不在庄园，而就在街角附近，身体之好前所未有。可玛丽已痴迷到极点，只要他肯费心告诉她月亮是绿奶酪做的，她也欣然相信——她把这一切都奉为福音。
 
@@ -2122,7 +2121,7 @@ Loftus stared at her. He did not understand. Yet then, neither did she.
 
 「哎呀，」她接着说，「您不是跟我说过，他要娶一位肤色黝黑的 young lady（年轻女士）吗？」
 
-「是啊，」洛夫特斯一边说，一边摸索着一支烟，「可我也跟你说过，别用那个说法。要说 girl（姑娘），或者 young woman（年轻女子）。要想文绉绉的，就说 young gentlewoman（年轻淑女），可千万别说 young lady。不过你说得对。安南代尔本是要娶一位沃尔德伦小姐（Miss Waldron）的，可她甩了他，他便娶了别人。」
+「是啊，」洛夫特斯一边说，一边摸索着一支烟，「可我也跟你说过，别用那个说法。要说 girl（姑娘），或者 young woman（年轻女子）。要想文绉绉的，就说 young gentlewoman（年轻淑女），可千万别说 young lady。不过你说得对。安南代尔本是要娶一位沃尔德伦小姐的，可她甩了他，他便娶了别人。」
 
 ===Original===
 To Marie all this was inexplicable. She did not understand how a man thrown over by one girl could so speedily marry another. She did not understand, either, what Loftus could be doing with her. To her mind driving presupposed an intimacy which acquaintance might explain but did not excuse. The matter perplexed her, and not unnaturally. It is only through our own heart that it is possible to attempt to read the heart of another. In her heart Marie knew that nothing earthly could induce her to appear as intimate with a man as Loftus had with that woman. Yet, though she knew that, she knew also that many of her views, like many of her expressions, were not in tune with the tone of the set in which Loftus moved.
@@ -2178,7 +2177,7 @@ The number of stupid people who at this time stalked the streets unchecked was p
 ===Chinese===
 有位哲人曾指出：在某些时期，会有许许多多的蠢人手里攥着大把愚蠢的钱。这种可以名之为「泛滥」的状况，随后会被另一种名为「恐慌」的状况所接替。
 
-这个时期，在街头大摇大摆地晃来晃去的蠢人，数目之巨，堪称奇观。安南代尔便是其中之一。他名下的并非寒酸的年入两万五千，而是五万，此外还有更多要来。这虽然差强人意，却算不上显赫——「显赫」一词是按普莱斯太太的用法而言。但总算足以把他从她先前所归的那一栏「穷光蛋动物园」里挪出来。这一点既已确凿，普莱斯太太便把其余的异议揣进口袋，让了步。纳拉甘西特那几场风波之后，整整两个月，她出席了女儿与他的婚礼。不久，安南代尔在格拉默西公园（Gramercy Park）租下一幢宅子。
+这个时期，在街头大摇大摆地晃来晃去的蠢人，数目之巨，堪称奇观。安南代尔便是其中之一。他名下的并非寒酸的年入两万五千，而是五万，此外还有更多要来。这虽然差强人意，却算不上显赫——「显赫」一词是按普莱斯太太的用法而言。但总算足以把他从她先前所归的那一栏「穷光蛋动物园」里挪出来。这一点既已确凿，普莱斯太太便把其余的异议揣进口袋，让了步。纳拉甘西特那几场风波之后，整整两个月，她出席了女儿与他的婚礼。不久，安南代尔在格拉默西公园租下一幢宅子。
 
 ===Original===
 This house, leased fully furnished from November to June, Fanny selected. She liked the neighborhood. Annandale, whose bachelor quarters had, of course, been given up, liked it too. It was convenient. He had got an idea that he ought to have something to do. The something which he hit on consisted in going downtown every day and standing, in a broker’s office, over a ticker. Such were the quantities of stupid money afloat that the ticker was very loquacious. It talked and talked, generally in jumps. As it jumped Annandale bought. As it continued to jump, he made. Whereupon he regarded himself as a born financier. It was an illusion which that year very many men shared.
@@ -2188,7 +2187,7 @@ But the illusion was agreeable to him. It was equally so to Fanny. It took him o
 ===Chinese===
 这幢宅子，从十一月到六月连家具一并出租，是范妮挑的。她喜欢这一带。安南代尔——他单身时的住所自然早已退了——也喜欢这一带。这里方便。他起了一个念头，觉得自己该有点正经事做。他所想到的那桩正经事，便是每日下城去，在一家经纪人事务所里，站在一台股票行情机（ticker）前。其时市面上愚蠢的钱泛滥成灾，那台行情机叽叽呱呱说个不停。它说着说着，通常一蹦一跳地往上蹿。它一蹿，安南代尔便买进。它再蹿，他便赚了。于是他便把自己看成一个天生的金融家。这一年，抱同样幻觉的人多得很。
 
-可这幻觉于他是惬意的。于范妮也一样。它把他支开了，还催生出种种美梦。他谈起四马大马车（drag），谈起游艇。靠年入五万，这些是办不到的。可安南代尔既认定自己是天生的金融家，便也认定它们化作现实之日为时不远。在此期间，范妮则坐在自家马车里，向阿内特（Annette）、朱丽叶特（Juliette）以及其余那些店家，随心所欲地发号施令。
+可这幻觉于他是惬意的。于范妮也一样。它把他支开了，还催生出种种美梦。他谈起四马大马车（drag），谈起游艇。靠年入五万，这些是办不到的。可安南代尔既认定自己是天生的金融家，便也认定它们化作现实之日为时不远。在此期间，范妮则坐在自家马车里，向阿内特、朱丽叶特以及其余那些店家，随心所欲地发号施令。
 
 ===Original===
 It was in this carriage that Marie had seen her with Loftus. Others also saw her. Fanny being a little more than a bride and Loftus a good deal more than a beau, the spectacle caused comment. There were, though, other things that the future had in charge which were to cause more. But among those who beheld the particular spectacle was Fanny’s husband.
@@ -2502,7 +2501,7 @@ At first, in the old days, when he met her in the ex-first lady’s den, it had 
 ===Chinese===
 玛丽坐在阿伦德尔公寓自己的起居室里。将近午夜了。几小时前她便已用过晚餐。自那以后，她便从一个房间踱到另一个房间，从一张椅子挪到另一张椅子，揣测洛夫特斯今夜来不来。他有时来。更多时候不来。她事先无从知晓。一切全凭他高兴。这份悬而未决向来折磨她。可今夜尤其叫人虚弱难支。她已到了忍耐的尽头。她再也熬不下去了。她必须穿过那些门——穿过它们，否则便倒下去，倒向何方她不知道，但总要到某处去、到某个境地，在那里，纵使生命舍她而去，至少那一场屈辱可以就此了断。
 
-起初，在旧日里，当他在前首席女伶的巢穴中与她相会时，她觉得没有了他的生命是不完整的。后来她又觉得，有了他，生命便会饱满到指尖。紧接着便是一长串接踵而至的幻灭。在巴黎，他极大地伤了她。在那里，经过一连串那样的事——单独看都不足道，攒到一处却重如山岳——她被迫考量的，已不是自己对她的爱，而是他对她的那份爱的性质。他身上有一种叫人困惑的缄默，有她触不到的深处。有时，他的沉默像是出了什么事的人的沉默，像是受着某种拘束、某种重压、或某种留下了痕迹的久病所折磨的人的沉默。另一些时候，这种沉默又激怒了她，使她觉得自己像一架钢琴，一曲弹罢，琴盖便被合上。她似乎只是一种消遣，仅此而已；一件他偶尔拾起来的玩具，可拾起它也只是因为它就在脚下。然而即便那时，她也并不十分不幸。即便那时，她仍有信。她仍旧信他。希望尚未离去。
+起初，在旧日里，当他在昔日首席女伶的巢穴中与她相会时，她觉得没有了他的生命是不完整的。后来她又觉得，有了他，生命便会饱满到指尖。紧接着便是一长串接踵而至的幻灭。在巴黎，他极大地伤了她。在那里，经过一连串那样的事——单独看都不足道，攒到一处却重如山岳——她被迫考量的，已不是她对他的爱，而是他对她的那份爱的性质。他身上有一种叫人困惑的缄默，有她触不到的深处。有时，他的沉默像是出了什么事的人的沉默，像是受着某种拘束、某种重压、或某种留下了痕迹的久病所折磨的人的沉默。另一些时候，这种沉默又激怒了她，使她觉得自己像一架钢琴，一曲弹罢，琴盖便被合上。她似乎只是一种消遣，仅此而已；一件他偶尔拾起来的玩具，可拾起它也只是因为它就在脚下。然而即便那时，她也并不十分不幸。即便那时，她仍有信。她仍旧信他。希望尚未离去。
 
 ===Original===
 Hope has its braveries. Its outposts patrol our lives. Until death annihilates it and us, always beyond is a sentry. The sentry which she still discerned was the promise he had made. Latterly it had not been much of a sentry. It had far more resembled a straw. But it was all she had. She had clung to it. Hope indeed has its braveries, but it has its cowardices as well.
@@ -2512,7 +2511,7 @@ This hope, ultimate and forlorn, she knew now was craven, mated to her degradati
 ===Chinese===
 希望自有它的英勇之处。它的前哨在我们的一生中巡逻。在死亡将它与我们一同消灭之前，再远的地方也总有一名哨兵。她仍依稀辨认得出的那名哨兵，便是他所许下的诺言。近来它已不大像一名哨兵了。它倒更像一根稻草。可她所有的也仅止于此。她死死攀着它。希望诚然有它的英勇，却也自有它的怯懦。
 
-这最后的、无依的希望，她如今明白是怯懦的——与她的屈辱相伴，从她的羞耻里生出来。它若要成真，便一刻也不能再拖。她已到了门前。她必须穿过。这一点她已拿定主意。洛夫特斯来时，她便要这样告诉他。她要告诉他，她愿为他做工、为他为奴、用她的爱将他层层裹住、把她的心给他当枕头。纵使他那点可怜的钱赔光了，于她又算得了什么，于他又怎会算得了什么？她可以凭歌喉唱出他的富裕——退一步至少唱出他的安适。坦布里尼（Tambourini）——她前不久还在他门下受教——曾不只一次地、出于客套地，而是一而再再而三地告诉她，她的喉咙里藏着一座金的火山。他以意大利人的夸张，唤她帕斯塔（Pasta）、阿尔博尼（Alboni）、玛莉布兰（Malibran），预言她必将取得她们那般的辉煌。只要洛夫特斯肯还她一个名正言顺的身份，那些辉煌便都属于他。可她一面这样告诉自己，一面也告诉自己：这样的辉煌，他宁愿避之不及。然而这个机会，他总该有。他若拒绝，她便走。而他会不会拒绝，她几乎毫无悬念。可这个机会他总该有——是的，哪怕她事先便知道，他必会以他惯有的那一套客气——一种她早已学会痛恨的客气——原物奉还。她能想见他的样子。她能想见他那一抹漫不经心的笑。那一抹笑，她也早已学会痛恨了。她始终爱他爱得发狂，可有时候她也恨他恨到要死。
+这最后的、无依的希望，她如今明白是怯懦的——与她的屈辱相伴，从她的羞耻里生出来。它若要成真，便一刻也不能再拖。她已到了门前。她必须穿过。这一点她已拿定主意。洛夫特斯来时，她便要这样告诉他。她要告诉他，她愿为他做工、为他为奴、用她的爱将他层层裹住、把她的心给他当枕头。纵使他那点可怜的钱赔光了，于她又算得了什么，于他又怎会算得了什么？她可以凭歌喉唱出他的富裕——退一步至少唱出他的安适。坦布里尼——她前不久还在他门下受教——曾并非仅仅出于客套地说过一次，而是一而再再而三地告诉她，她的喉咙里藏着一座金的火山。他以意大利人的夸张，唤她帕斯塔（Pasta）、阿尔博尼（Alboni）、玛莉布兰（Malibran），预言她必将取得她们那般的辉煌。只要洛夫特斯肯还她一个名正言顺的身份，那些辉煌便都属于他。可她一面这样告诉自己，一面也告诉自己：这样的辉煌，他宁愿避之不及。然而这个机会，他总该有。他若拒绝，她便走。而他会不会拒绝，她几乎毫无悬念。可这个机会他总该有——是的，哪怕她事先便知道，他必会以他惯有的那一套客气——一种她早已学会痛恨的客气——原物奉还。她能想见他的样子。她能想见他那一抹漫不经心的笑。那一抹笑，她也早已学会痛恨了。她始终爱他爱得发狂，可有时候她也恨他恨到要死。
 
 ===Original===
 From Loftus for a moment her thoughts veered to Tambourini. The week previous suddenly, without warning, he had told her torrentially that he adored her. He was a good teacher. Yet, of course, after that she had been obliged to let him go.
@@ -2524,7 +2523,7 @@ At the conclusion of the operation he looked at her. Her dress was canary. From 
 ===Chinese===
 一时之间，她的心思从洛夫特斯转向了坦布里尼。上星期，他突如其来、毫无预兆地，如洪水般向她倾泻而出，说他爱慕她。他是个好老师。当然，自那之后，她便不得不辞了他。
 
-可此刻她的思绪被打断了。坐在桌前的她猛地一惊，头倏地缩起来，那姿态恰似受惊的鹿。门外的锁眼里传来了转动钥匙的声响，继而在门厅里，她捕捉到情人那几不可闻的脚步声。他一进门，她便从座上站起。洛夫特斯戴着手套和帽子。他把帽子摘下，搁在桌上，又从口袋里摸出一支雪茄，凑到那儿一盏灯的玻璃罩前点着了。
+可此刻她的思绪被打断了。坐在桌前的她猛地一惊，头倏地缩起来，那姿态恰似受惊的鹿。门外的锁眼里传来了转动钥匙的声响，继而在门厅里，她捕捉到情人那几不可闻的脚步声。他一进门，她便从座上站起。洛夫特斯戴着帽子。他把帽子摘下，搁在桌上，又从口袋里摸出一支雪茄，凑到那儿一盏灯的玻璃罩前点着了。
 
 这套动作做完，他看向她。她穿一件 Canary 黄的衣裙。短短的宽松袖口垂着蕾丝，颈间也镶着一道同样的蕾丝。蕾丝上别着一颗黄色蓝宝石（sapphire）。他看着她时，她也看着他。
 
@@ -2646,7 +2645,7 @@ Yet, however lightly he affected to speak, the action annoyed him. Like all men 
 
 可无论他装得多轻描淡写，这一举动到底惹恼了他。和所有家底殷实的人一样，他手紧。在他看来，白白损失这么一笔简直是可恶。他站起身，走到窗前往下张望。他看不见那名片夹，而他很想下楼去找。可此刻玛丽拦着他。
 
-「就是一万二乘一百万，」她叫道，「我也照样扔！哦，罗伊尔，」她喊，「难道你不知道，我要的不是你的钱；难道你不知道，我要的是你？」
+「就是一千二百万的十二倍，」她叫道，「我也照样扔！哦，罗伊尔，」她喊，「难道你不知道，我要的不是你的钱；难道你不知道，我要的是你？」
 
 ===Original===
 Loftus did know, but he did not care. The flinging away of the money was all he could think of. It was an act which he could not properly qualify as plebeian, but which seemed to him crazily courtesanesque. He returned to the table and picked up his hat. “I am going,” he announced.
@@ -2748,7 +2747,7 @@ In Fanny’s drawing-room the next evening, at six minutes after eight, Loftus a
 Loftus moved forward to where Sylvia and Fanny sat. Fanny gave him a finger; Sylvia, a little distant nod. She was dressed in white. About her neck was a string of pearls. Fanny was in a frock of tender asparagus green fluttered with lace, very cool to the eye and cut rather low.
 
 ===Chinese===
-次日傍晚，八点零六分，洛夫特斯出现在范妮的客厅里。他虽算得准时，却已有人先到了。范妮与西尔维娅·沃尔德伦同坐在一张沙发上。另一张沙发上坐着沃尔德伦太太和梅兰希顿·奥尔（Melanchthon Orr）。安南代尔——他似乎瘦了一圈——正站在屋子正中。
+次日傍晚，八点零六分，洛夫特斯出现在范妮的客厅里。他虽算得准时，却已有人先到了。范妮与西尔维娅·沃尔德伦同坐在一张沙发上。另一张沙发上坐着沃尔德伦太太和梅兰希顿·奥尔。安南代尔——他似乎瘦了一圈——正站在屋子正中。
 
 「你怎么样？」洛夫特斯一进门，他便问。
 
@@ -2782,7 +2781,7 @@ For the time being the subject was abandoned, but presently when at table all we
 
 「你再见下一次，怕要等上一代人，」奥尔从屋子那一头喊过来。
 
-屋子尽头，哈里斯（Harris）现身了——他原是安南代尔的贴身男仆，如今已升任管家——一脸矜持而肃穆，默不作声地通报开饭。
+屋子尽头，哈里斯现身了——他原是安南代尔的贴身男仆，如今已升任管家——一脸矜持而肃穆，默不作声地通报开饭。
 
 这话题暂且搁下，可不久众人入席后，又续了上来。
 
@@ -2984,7 +2983,7 @@ Annandale strangled an oath. He glared at Fanny, glared at the man, glared at th
 ===Chinese===
 安南代尔伸手在额上抹了一把。他一点也不明白这都是怎么回事。忽然，酒意揭开了一幕——那些不知不觉间积攒下的事一齐涌了上来：范妮与洛夫特斯的种种、她日益疏远的冷淡、他无时不在的形影。这些事化作一幅幅画面，他看见了，看着看着便烧了起来。他当即从座上跃起——与其说是回应她，不如说是回应那些画面——朝一架陈设架（étagère）狠狠擂了一拳，带着酒意的狠毒嚷道：「我要毙了他！我要毙了罗伊尔·洛夫特斯这条狗！」
 
-「老爷恕罪。」从客厅侧门那儿，哈里斯现身了，手里端着一只托盘。「一串项链，老爷。掉在餐厅西尔维娅小姐座位底下的桌子下面。」
+「先生恕罪。」从客厅侧门那儿，哈里斯现身了，手里端着一只托盘。「一串项链，先生。掉在餐厅沃尔德伦小姐座位底下的桌子下面。」
 
 安南代尔把一句咒骂生生咽了回去。他瞪范妮，瞪那仆人，瞪那串珍珠，抓过珍珠塞进口袋，朝哈里斯挥了挥手，大步跨出屋子，上楼，又下楼，出了大门，把门砰地一带——那响声里既有连发的枪响，也有连篇的咒骂。
 
@@ -3024,7 +3023,7 @@ As the door closed the light revealed to Sylvia what Orr in the semi-obscurity o
 ===Chinese===
 这是十恶不赦的——他断定。
 
-他把手伸进口袋，指尖触到一串珍珠。这并非他要找的东西。况且他早把它们忘了。可既摸到了，他便觉得应当立刻送还。绕过公园，他拐进欧文广场（Irving Place），在西尔维娅门前按了铃。
+他把手伸进口袋，指尖触到一串珍珠。这并非他要找的东西。况且他早把它们忘了。可既摸到了，他便觉得应当立刻送还。绕过公园，他拐进欧文广场，在西尔维娅门前按了铃。
 
 那里，门没有像往常那样——即便是短暂的——迟一迟才开，而是一下子便开了。奥尔正从里头出来。再里面的门厅里，站着西尔维娅。奥尔看看安南代尔，不知他到底来干什么。可安南代尔擦身而过。奥尔继续往外走。安南代尔进了门厅。
 
@@ -3091,7 +3090,7 @@ Orr was leaving his office. It was four o’clock. He was on his way home. But t
 ===Chinese===
 「谋杀！」
 
-次日，穿过浓雾弥漫的街道，报童们正起劲地吆喝着这个词，仿佛它是什么赏心乐事。为更添诱惑，他们嚷道：「就发生在格拉默西公园（Gramercy Park）！」
+次日，穿过浓雾弥漫的街道，报童们正起劲地吆喝着这个词，仿佛它是什么赏心乐事。为更添诱惑，他们嚷道：「就发生在格拉默西公园！」
 
 奥尔正离开事务所。四点钟。他正要回家。可那地名绊住了他。格拉默西公园里出谋杀案，是一桩新鲜事，凡是知道那一带何等端肃的人，都难以轻易抗拒。他买了一份号外。掏一个便士，铅字赫然印着这几个字。紧接着是寥寥几行细节，用的墨水，自然是红的。那些字眼一跳进眼里，他心里便一个趔趄。别的买报人却正津津有味地消化着这消息。一桩地道的老式罪案，何其罕见！况且，在所有罪案里，格拉默西公园的谋杀案又是最罕见的。再者，倘若遇害的偏偏又是一位时髦人物，那一个铜板还能再图什么呢？
 
@@ -3255,7 +3254,7 @@ Annandale put down the glass. He was quite flushed. “But,” he exclaimed, “
 
 安南代尔放下了杯子。他满脸通红。「可是，」他叫道，「她并不怀疑我！」
 
-「当然不。恰恰相反。可是，这一事实提供了一个动机，再配上你也许放过的什么狠话，倘若别无线索，便能构成一桩表面证据，往轻里说——你看是不是——也会很棘手。」
+「当然不。恰恰相反。可是，这一事实提供了一个动机，再配上你也许放过的什么狠话，倘若别无线索，便能构成一桩表面证据案件（prima facie case），往轻里说——你看是不是——也会很棘手。」
 
 「棘手得要命！」安南代尔木然嘟囔。随即又举杯，抛出一句：「可这都是胡说八道！你们大伙儿从这里散了不久，我便去了你表妹那儿——」
 
@@ -3485,7 +3484,7 @@ Mr. Peacock was a florid man with the face of a cupid, the guile of a fox and th
 
 警方当时对那仆人的兴趣，和公众对那姑娘的兴趣一般大。后者临走时颇有先见之明地把前者留了下来，于是从前者口中，相关和不相关的消息都套了出来。
 
-例如，地区助理检察官皮科克先生便从布兰奇口中得知：她的女主人晚餐爱吃甜面包配酸模，间或来一道巧克力舒芙蕾。
+例如，地区助理检察官皮科克先生便从布兰奇口中得知：她的女主人晚餐爱吃小牛胸腺配酸模，间或来一道巧克力舒芙蕾。
 
 皮科克先生是个面色红润的人，长着一张丘比特的脸、一只狐狸的狡黠、一副食人魔的嗓门。「那个我不感兴趣，」他对她说。
 
@@ -3675,7 +3674,7 @@ Mr. Digby was a small man with a big beard, very well dressed, remarkably civil.
 ===Chinese===
 献出这条线索的是哈里斯。在一名记者的引导下，他被领进了《纪事报》编辑部，那位年轻先生把他移交给了主编，那神情仿佛这条线索是他自己的一般。
 
-「这位是，迪格比先生，一位知道是谁打死洛夫特斯的人。」
+「这位是，迪格比先生（Mr. Digby），一位知道是谁打死洛夫特斯的人。」
 
 迪格比先生是个小个子、大胡子、衣冠楚楚、彬彬有礼的人。
 
@@ -3703,7 +3702,7 @@ Mr. Digby smiled. He did not believe it. But it stirred him pleasurably. The Chr
 “To Mrs. Annandale, sir.”
 
 ===Chinese===
-迪格比先生笑了。他并不信。但这事让他乐不可支。《纪事报》代表人民。安南代尔代表掠夺成性的富人。况且，洛夫特斯正是在安南代尔家门前被发现的。他立刻看见了独家、号外、大字标题。也看见了可能的诽谤官司。与此同时，他一眼已把哈里森看了个透。
+迪格比先生笑了。他并不信。但这事让他乐不可支。《纪事报》代表人民。安南代尔代表掠夺成性的富人。况且，洛夫特斯正是在安南代尔家门前被发现的。他立刻看见了独家、号外、大字标题。也看见了可能的诽谤官司。与此同时，他一眼已把哈里斯看了个透。
 
 「你受雇于他？」
 
@@ -3791,7 +3790,7 @@ The theories and clues in the now celebrated case Orr related to Sylvia one afte
 “Suicide,” Orr had replied, “is assassination driven in. It is the crisis of a preexisting condition, a condition wholly pathological, one which remorse may complicate but which it cannot directly induce. There was nothing whatever the matter with Loftus. He may have been sinful, as you express it, but he was sound. Besides, the man had no more conscience than a tomcat.”
 
 ===Chinese===
-奥尔把如今这桩名案的种种说法与线索，经由不同渠道一一传到西尔维娅耳中。关于玛丽·勒鲁瓦的故事，她侧着脸听完，不发一语。拦路强人说她斥之不理。荒谬。可自杀说却打动了她。即便在她看来，它也不合逻辑。洛夫特斯这人太轻佻、太彻头彻尾地无所谓，叫人难以置信。但从另一方面讲，它把整件事一笔勾销了。况且，她对奥尔说，自杀岂不正是罪孽一生的罪孽结局吗？「谁知道，」她问，「他最后一夜独自在公园里时，可曾猛然间生过什么悔恨？」
+奥尔把如今这桩名案的种种说法与线索，经由不同渠道一一传到西尔维娅耳中。关于玛丽·勒鲁瓦的故事，她侧着脸听完，不发一语。拦路强人说她置之不理。荒谬。可自杀说却打动了她。即便在她看来，它也不合逻辑。洛夫特斯这人太轻佻、太彻头彻尾地无所谓，叫人难以置信。但从另一方面讲，它把整件事一笔勾销了。况且，她对奥尔说，自杀岂不正是罪孽一生的罪孽结局吗？「谁知道，」她问，「他最后一夜独自在公园里时，可曾猛然间生过什么悔恨？」
 
 「自杀，」奥尔回答，「不过是向内刺的谋杀。它是一种早已存在的病状的危机——一种彻头彻尾的病理状态，悔恨或可使之复杂，却不能直接引发它。洛夫特斯哪儿也没什么毛病。他也许如你所言是有罪的，但他康健得很。再说，这人的良心，比一只公猫多不到哪儿去。」
 
@@ -3919,7 +3918,7 @@ Orr looked about for a cendrier; finding one he put his cigarette in it. “You 
 
 「那为何不去问米兰达？」
 
-奥尔四下里找一只 cendrier（烟灰缸）；找着了一只，便把烟搁了进去。「你是说那位灵媒。你可知道，我倒愿意立刻去问，要不是她或别的什么鬼魂，得过好久——也许是好几年——才能把洛夫特斯招上来。一个人被这样猝不及防地掐灭，他是那样惊骇、那样糊涂，要好一阵子才能把神志收拢得足以答复这边的任何讯息。它竟如此，未免令人厌烦。灵界需要改造一番。可事实就是如此。对了，今年夏天你打算去哪儿？」
+奥尔四下里找一只 cendrier（烟灰缸）；找着了一只，便把烟搁了进去。「你是说那位灵媒。你可知道，我倒愿意立刻去问，要不是她或别的什么通灵师，得过好久——也许是好几年——才能把洛夫特斯招上来。一个人被这样猝不及防地掐灭，他是那样惊骇、那样糊涂，要好一阵子才能把神志收拢得足以答复这边的任何讯息。它竟如此，未免令人厌烦。灵界需要改造一番。可事实就是如此。对了，今年夏天你打算去哪儿？」
 
 ===Original===
 Sylvia made a gesture. She did not know. It was then June. Fashion had fled. Fifth Avenue was empty. The town was an oven. In that oven the girl would have preferred to remain. But at the preference her mother had rebelled. Against Newport Sylvia had rebelled also. She was in no mood for its gaiety. Finally a little place on Long Island suggested itself. Ultimately there they went.
@@ -4172,7 +4171,7 @@ By turn Orr took them in hand. With some he was curiously perfunctory. Of the ca
 
 「你在哪儿找到他的？」
 
-「莱克星顿大道和二十三街的交口，先生。」
+「列克星敦大道和二十三街的交口，先生。」
 
 「你立刻就找到他了吗？」
 
@@ -4258,7 +4257,7 @@ Orr pounded on the table in front of him. “Your name! Your name! I want your n
 
 「理查德·哈里斯，先生。」
 
-奥尔在面前的桌上擂了一拳。「你的名字！你的名字！我要的是你的名字，不要你像其余那些垃圾一样瞎编。你进过几回监狱？你曾在金卡丁公爵夫人（Duchess of Kincardine）手下、伯克利广场（Berkeley Square）的山街（Hill Street）做事。你从那儿卷款潜逃后，警察是在哪儿抓住你的？回答我。」
+奥尔在面前的桌上擂了一拳。「你的名字！你的名字！我要的是你的名字，不要你像其余那些垃圾一样瞎编。你进过几回监狱？你曾在金卡丁公爵夫人（Duchess of Kincardine）手下、伯克利广场（Berkeley Square）的山街（Hill Street）做事。你从那儿潜逃后，警察是在哪儿抓住你的？回答我。」
 
 ===Original===
 From behind the rail objections exploded like shell. But through the running fire of them Orr held his own, sandbagging the man with one charge after another, charge of theft, charge of forgery, but particularly of boasting the week before, in a Sixth Avenue saloon where grooms and footmen congregate, that he could testify to anything that he was paid for.
@@ -4717,7 +4716,7 @@ About them reporters circled. The foreman was relating that they had been practi
 
 记者们围着他们打转。首席陪审员正在讲述：他们其实几乎一致主张定罪，可有一个人——第十二位——固执地坚持证据之薄弱，使他们最终随他投票无罪。
 
-「可他在哪儿？」首席陪审员打断自己的话问道，「第十二位陪审员在哪儿？迪朗（Durand）在哪儿？」
+「可他在哪儿？」首席陪审员打断自己的话问道，「第十二位陪审员在哪儿？杜朗在哪儿？」
 
 ===Original===
 Then only was it seen that he was still in the box, crouching there, his face ashen where it was not violet, a hand held to his side.
@@ -4751,11 +4750,11 @@ Slowly, laboriously, painfully at that, Durand from a pocket drew a picture.
 
 「他在说胡话，」那记者叫道。
 
-「我杀了他，」迪朗重复。
+「我杀了他，」杜朗重复。
 
 「杀了谁？又是为何？」皮科克略略俯身，不由自主被打动了，探问道。
 
-慢慢地、费力地、痛楚地，迪朗从一只口袋里掏出一张照片。
+慢慢地、费力地、痛楚地，杜朗从一只口袋里掏出一张照片。
 
 ===Original===
 “Curse him,” he muttered. “There he is. He disgraced my perle, my daughter Marie, but she wrote me where to find him and I did; I found him in the park and I shot him there, through the head, through the h-head,” he stammered and clutched at his heart.
@@ -4769,7 +4768,7 @@ Peacock wheeled. “Loftus,” he cried. Instantly to question further, he turne
 But even as he turned he saw that the trial was over. Spasmodically the man’s mouth had twitched, his head had fallen; before a higher court he had gone.
 
 ===Chinese===
-「该死的他，」他喃喃道，「就在这里。他辱了我的珍珠（perle）、我的女儿玛丽，可她写信告诉我去哪儿找他，我便找了；我在公园里找到他，我就在那里开枪打了他，打穿他的头，打穿他的——头，」他结巴着，一手抓向自己的心口。
+「诅咒他，」他喃喃道，「就在这里。他辱了我的珍珠（perle）、我的女儿玛丽，可她写信告诉我去哪儿找他，我便找了；我在公园里找到他，我就在那里开枪打了他，打穿他的头，打穿他的——头，」他结巴着，一手抓向自己的心口。
 
 照片从他手里滑落。奥尔挨得更近，俯身拾起，一看之下，愈发惊奇地瞪大了眼。那是一张上了色的照片，显示出他所认识的某人的面容——如雕如刻的五官、妙不可言的眼睛、两撇细细的黑胡髭。照片上方写着：「玛丽的丈夫。」
 
@@ -4841,7 +4840,7 @@ On the stage a festival was in progress, a festival for ear and eye, the apogee 
 “Celeste Aïda!” he sang, and it was celestial. Then at once Amneris, enacted by a debutante, appeared and the house was treated to what it had not had since Scalchi was in her prime, a voice with a conservatory in the upper register, a cavern in the lower and, strewn between, rich loops of light, of opals, flowers, kisses and stars.
 
 ===Chinese===
-台上正进行着一场盛宴——耳与眼的盛宴，意大利艺术的极顶，一出新排的《阿依达》（Aïda）。四分之一个世纪多以前，这部歌剧在开罗首演时，曾有一番比它、或比任何别的歌剧此后所经历的都更铺张的盛饰相配。可即便彼时，也难想象会有更好的阵容。男高音还未唱完开场的那首小咏叹调（romanza），全院已被他攫住。他相貌英俊——正如男高音所该是——身材敦实——正如男高音所正是——他叫人想起复活的、归来的马里奥（Mario）。
+台上正进行着一场盛宴——耳与眼的盛宴，意大利艺术的极顶，一出新排的《阿依达》。四分之一个世纪多以前，这部歌剧在开罗首演时，曾有一番比它、或比任何别的歌剧此后所经历的都更铺张的盛饰相配。可即便彼时，也难想象会有更好的阵容。男高音还未唱完开场的那首小咏叹调（romanza），全院已被他攫住。他相貌英俊——正如男高音所该是——身材敦实——正如男高音所正是——他叫人想起复活的、归来的马里奥（Mario）。
 
 「圣洁的阿依达（Celeste Aïda）！」他唱道，而那的确是圣洁的。紧接着阿姆内丽丝（Amneris）登场——由一位新秀扮演——全场得以领受自斯卡尔基（Scalchi）全盛以来再未有过的一份好东西：一副在高音区有如温室、在低音区有如洞穴的嗓音，其间撒满了光的丰盈回环、欧泊、花朵、亲吻与星辰。
 

@@ -140,7 +140,7 @@ Dr. Ringwood agreed with a faint smile.
 ===Chinese===
 克林顿爵士站起身来，做了个手势，请医生安坐原处。
 
-“当然喽，医生，”他指出，“您这段叙述里有相当一部分，就像是“士兵的话”（What the Soldier Said）——那不是第一手证据。我们还须亲自从给您消息的人那里再采一遍：马克菲尔德医生，还有隔壁那位女仆。那不过是例行公事；自然，绝不意味着我们有半分不信。”
+“当然喽，医生，”他指出，“您这段叙述里有相当一部分，就像是‘士兵的话’（What the Soldier Said）——那不是第一手证据。我们还须亲自从给您消息的人那里再采一遍：马克菲尔德医生，还有隔壁那位女仆。那不过是例行公事；自然，绝不意味着我们有半分不信。”
 
 林伍德医生含着一丝浅笑表示同意。
 
@@ -180,7 +180,7 @@ Flamborough’s grin showed that the Chief Constable’s shot had gone home with
 
 弗拉姆伯勒咧嘴一笑，可见郡警察局长这一箭正中鹄的，却没伤着他的情面。
 
-“是，先生。”‘手枪*一支或多支*，未寻获。’我这就记下来。”
+“是，先生。‘手枪*一支或多支*，未寻获。’我这就记下来。”
 
 ===Original===
 He went down on hands and knees to examine the carpet.

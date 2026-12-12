@@ -77,9 +77,10 @@ God’s love is not only unchangeable, but *unfailing*. In Isaiah 49:15–16 we 
 Now the strongest human love that we know of is a mother’s love. Many things will separate a man from his wife. A father may turn his back on his child; brothers and sisters may become inveterate enemies; husbands may desert their wives; wives, their husbands. But a mother’s love endures through all. In good repute, in bad repute, in the face of the world’s condemnation, a mother loves on, and hopes that her child may turn from his evil ways and repent. She remembers the infant smiles, the merry laugh of childhood, the promise of youth; and she can never be brought to think him unworthy. Death cannot quench a mother’s love; it is stronger than death.
 
 ===Chinese===
+
 要叫一个罪人相信神这永不改变的爱，实在很难。一个人远离了神，便以为神恨他。我们必须把罪与罪人分开来看。神爱罪人；但祂恨罪。祂恨罪，是因为罪损伤了人的生命。正因为神爱罪人，祂才恨罪。
 
-神的爱不仅不改变，而且是*不衰竭*的。以赛亚书 49:15–16 记着：「妇人焉能忘记她吃奶的婴孩，不怜恤她所生的儿子？即或有忘记的，我却不忘记你。看哪，我将你铭刻在我掌上。」
+神的爱不仅不改变，而且是*不衰竭*的。以赛亚书 49:15–16 记着：「妇人焉能忘记她吃奶的婴孩，不怜恤她所生的儿子？即或有忘记的，我却不忘记你。看哪，我将你铭刻在我掌上；你的墙垣常在我眼前。」
 
 我们所知人间最强的爱，是*母爱*。许多事能把夫妻分开；父亲也许背弃孩子；兄弟姐妹也许成为死敌；丈夫也许抛弃妻子；妻子也许抛弃丈夫。但母爱能熬过这一切。无论声名好坏，无论世人如何定罪，母亲照旧爱下去，盼着孩子终有一天改邪归正、悔悟回头。她记得婴孩时的笑、童年时的欢声、年少时的指望；她永不能被说服去认为他不配。死亡也熄不灭母爱；它比死亡更强。
 
@@ -139,7 +140,8 @@ If you ask me why God should love us, I cannot tell. I suppose it is because He 
 I can imagine some saying to themselves, “Yes, we believe that God loves us, if we love Him; we believe that God loves the pure and the holy.” Let me say, my friend, not only does God love the pure and the holy: He also loves the ungodly. “God commendeth His love toward us, in that, while we were yet sinners, Christ died for us” (Romans 5:8). God sent him to die for the sins of the whole world. If you belong to the world, then you have part and lot in this love that has been exhibited in the cross of Christ.
 
 ===Chinese===
-「因我们还软弱的时候，基督就按所定的日期为罪人死」（罗马书 5:6）。这还不足以叫你信祂爱你吗？祂若不爱你，便不会为你死。你的心竟硬到能够挺身抗拒祂的爱，践踏它、鄙弃它吗？你*能*这样；但这要付上你的危险。
+
+「因我们还软弱的时候，基督就按所定的日期为罪人死」（罗马书 5:6）。这还不足以叫你信祂爱你吗？祂若不爱你，便不会为你死。你的心竟硬到能够挺身抗拒祂的爱，践踏它、鄙弃它吗？你*能*这样；但这危险由你自己承担。
 
 我能想象有人心里说：「是啊，我们相信神爱我们——只要我们先爱祂；我们相信神爱那清洁圣洁的人。」容我说，朋友，神不仅爱那清洁圣洁的：祂也爱那不虔不敬的人。「惟有基督在我们还作罪人的时候为我们死，神的爱就在此向我们显明了」（罗马书 5:8）。神差祂来，是为全世界的罪而死。你既属于这世界，便在这份借着基督十字架所显明的爱里有分。
 

@@ -106,7 +106,7 @@ She tried now to explain the meaning of the figure Roelf had moulded so masterfu
 “What *dom* talk!” interrupted the late widow. “A river can’t see. Anybody knows that.”
 
 ===Chinese===
-「这是什么*dom*（荷兰语：傻）话！」新近守寡的普尔老太太打断她。「河又不会看。谁不知道这个。」
+「这是什么*dom*（荷兰语：傻）话！」昔日的帕伦贝格寡妇打断她。「河又不会看。谁不知道这个。」
 
 ===Original===
 At seventeen Dirk and Selina talked of the year to come. He was going to a university. But to what university? And what did he want to study? We-e-ll, hard to say. Kind of a general course, wasn’t there? Some languages﻿—little French or something﻿—and political economy, and some literature and maybe history.

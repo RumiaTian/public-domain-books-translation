@@ -142,9 +142,8 @@ The Lensman demonstrated and the reporter went on:
 “If I did have, do you think I’d be standing here talking to you?”
 
 ===Chinese===
-「倘若有的话，你以为我还会站在这儿跟你闲磕牙？」
 
----
+「倘若有的话，你以为我还会站在这儿跟你闲磕牙？」
 
 ===Original===
 First Lensman Samms sat in his private quarters and thought.

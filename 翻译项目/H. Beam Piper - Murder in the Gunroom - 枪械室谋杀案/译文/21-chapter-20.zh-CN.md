@@ -394,7 +394,7 @@ A lance of yellow fire jumped out of the shadows of the stairway, and there was 
 He managed, somehow, to get down the steep spiral. The little .25 Webley & Scott was lying on the bottom step; he pushed it aside with his foot, and cautioned Varcek, who was following, to avoid it. Ritter, still looking like the Perfect Butler in spite of the .380 Beretta in his hand, was standing in the hall doorway. On the floor, midway between the stairway and the door, lay Fred Dunmore. His tan coat and vest were turning dark in several places, and Rand’s own Detective Special was lying a few inches from his left hand.
 
 ===Chinese===
-他好歹设法下了那道陡峭的螺旋楼梯。那支小小的 .25 韦伯利—斯科特躺在最底一级台阶上；他用脚把它拨到一边，又提醒跟在后面的瓦尔切克留神避开。里特手里握着一支 .380 贝雷塔，模样却依旧是那位完美管家，正立在通走廊的门洞里。地板上，在楼梯与门洞的正中间，躺着弗雷德·邓莫尔。他的驼色外衣和马甲有好几处正洇成深色，兰德本人的那支警探特型，就躺在他左手边几英寸外。
+他好歹设法下了那道陡峭的螺旋楼梯。那支小小的 .25 韦伯利—斯科特躺在最底一级台阶上；他用脚把它拨到一边，又提醒跟在后面的瓦尔切克留神避开。里特手里握着一支 .380 伯莱塔，模样却依旧是那位完美管家，正立在通走廊的门洞里。地板上，在楼梯与门洞的正中间，躺着弗雷德·邓莫尔。他的驼色外衣和马甲有好几处正洇成深色，兰德本人的那支警探特型，就躺在他左手边几英寸外。
 
 ===Original===
 “He came in here and shut the door,” Ritter reported. “I couldn’t follow him in, so I took a plant in the hall. When I heard you blasting upstairs, I came in, just in time to see him coming down. You winged him in the right shoulder; he’d dropped the .25, and he had your gat in his left hand. When he saw mine, he threw one at me and missed; I gave him three back for it. See result on floor.”
@@ -424,7 +424,7 @@ He managed, somehow, to get down the steep spiral. The little .25 Webley & Scot
 Varcek regarded the dead man with more distaste than surprise. Evidently his experiences in Hitler’s Europe had left him with few illusions about the sanctity of human life or the extent of human perfidy. Ritter holstered the Beretta and got out a cigarette.
 
 ===Chinese===
-瓦尔切克打量着死人，嫌恶多于惊讶。显然，他在希特勒治下的欧洲的种种经历，早叫他不再对生命的神圣、对人能无耻到什么地步，抱多少幻想。里特把贝雷塔插回枪套，摸出一支烟。
+瓦尔切克打量着死人，嫌恶多于惊讶。显然，他在希特勒治下的欧洲的种种经历，早叫他不再对生命的神圣、对人能无耻到什么地步，抱多少幻想。里特把伯莱塔插回枪套，摸出一支烟。
 
 ===Original===
 “I hope you didn’t leave your lighter upstairs,” he told Rand.

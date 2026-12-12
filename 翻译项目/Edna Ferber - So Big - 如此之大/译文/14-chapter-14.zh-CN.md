@@ -94,7 +94,7 @@ He didn’t think he’d be home next week. One of the fellows he’d met at the
 “That’ll be lovely!” Selina exclaimed, after an almost unnoticeable moment of silence﻿—silence with panic in it. “I’ll try not to fuss and be worried like an old hen every minute of the time I think you’re on the water.﻿ ﻿… Now do go on, Sobig. First fruit with mayonnaise, h’m? What kind of soup?”
 
 ===Chinese===
-「那太好了！」塞莉娜叫道，此前有一段几乎察觉不到的沉默——藏着恐慌的沉默。「我会尽量不咋咋呼呼，不学老母鸡，一想到你在水上就一分钟一揪心。……接着讲呀，「这么大」。先上的水果浇蛋黄酱，嗯？汤是什么汤？」
+「那太好了！」塞莉娜叫道，此前有一段几乎察觉不到的沉默——藏着恐慌的沉默。「我会尽量不咋咋呼呼，不学老母鸡，一想到你在水上就一分钟一揪心。……接着讲呀，『这么大』。先上的水果浇蛋黄酱，嗯？汤是什么汤？」
 
 ===Original===
 He was not a naturally talkative person. There was nothing surly about his silence. It was a taciturn streak inherited from his Dutch ancestry. This time, though, he was more voluble than usual. “Paula﻿ ﻿…” came again and again into his conversation. “Paula﻿ ﻿… Paula﻿ ﻿…” and again “… Paula.” He did not seem conscious of the repetition, but Selina’s quick ear caught it.
@@ -148,7 +148,7 @@ He looked at his mother’s hands that were busy with some sewing. The stuff on 
 She put down her work hastily, yet quietly, so that the sudden rush of happy grateful tears in her eyes should not sully the pink satin ribbon. She was flushed, like a girl. “Do you, Sobig?” she said.
 
 ===Chinese===
-她赶忙放下针线，却放得轻轻的，生怕眼里猛然涌上的、快乐感激的泪珠弄脏了那截粉红缎带。她脸红了，像个小姑娘。「是吗，「这么大」？」她说。
+她赶忙放下针线，却放得轻轻的，生怕眼里猛然涌上的、快乐感激的泪珠弄脏了那截粉红缎带。她脸红了，像个小姑娘。「是吗，『这么大』？」她说。
 
 ===Original===
 After a moment she took up her sewing again. Her face looked young, eager, fresh, like the face of the girl who had found cabbages so beautiful that night when she bounced along the rutty Halsted road with Klaas Pool, many years ago. It came into her face, that look, when she was happy, exhilarated, excited. That was why those who loved her and brought that look into her face thought her beautiful, while those who did not love her never saw the look and consequently considered her a plain woman.
@@ -304,7 +304,7 @@ She took off the felt hat and tossed it over to the old couch by the window; smo
 “You know, Sobig, this is what they call a paying farm﻿—as vegetable farms go. We’re out of debt, the land’s in good shape, the crop promises well if we don’t have another rainy cold spring like last year’s. But no truck garden is going to make its owner rich these days, with labour so high and the market what it is, and the expense of hauling and all. Any truck farmer who comes out even thinks he’s come out ahead.”
 
 ===Chinese===
-「你是知道的，「这么大」，咱们这农场，人家管它叫赚钱的农场——在菜园行里来说。咱们的债还清了，地力养得好，只要别再碰上去年那样阴雨寒冷的春天，收成有望。可如今工钱这么贵，行市又是那样，加上运货的花销种种，哪个菜园也发不了财。做菜农的能不亏本，就觉得自己是赚了。」
+「你是知道的，『这么大』，咱们这农场，人家管它叫赚钱的农场——在菜园行里来说。咱们的债还清了，地力养得好，只要别再碰上去年那样阴雨寒冷的春天，收成有望。可如今工钱这么贵，行市又是那样，加上运货的花销种种，哪个菜园也发不了财。做菜农的能不亏本，就觉得自己是赚了。」
 
 ===Original===
 “I know it.” Rather miserably.
@@ -346,7 +346,7 @@ Selina laughed, flushed a little.
 The following autumn saw him a student of architecture at Cornell. He worked hard, studied even during his vacations. He would come home to the heat and humidity of the Illinois summers and spend hours each day in his own room that he had fitted up with a long work table and a drawing board. His T-square was at hand; two triangles﻿—a 45 and a 60; his compass; a pair of dividers. Selina sometimes stood behind him watching him as he carefully worked on the tracing paper. His contempt for the local architecture was now complete. Especially did he hold forth on the subject of the apartment-houses that were mushrooming on every street in Chicago from Hyde Park on the south to Evanston on the north. Chicago was very elegant in speaking of these; never called them “flats”; always apartments. In front of each of these (there were usually six to a building), was stuck a little glass-enclosed cubicle known as a sun-parlour. In these (sometimes you heard them spoken of, grandly, as solariums) Chicago dwellers took refuge from the leaden skies, the heavy lake atmosphere, the gray mist and fog and smoke that so frequently swathed the city in gloom. They were done in yellow or rose cretonnes. Silk lamp shades glowed therein, and flower-laden boxes. In these frank little boxes Chicago read its paper, sewed, played bridge, even ate its breakfast. It never pulled down the shades.
 
 ===Chinese===
-第二年秋天，他进了康奈尔学建筑。他功课拼命，连假期也用功。伊利诺伊的夏天又热又潮，他回了家，每天在自己房里一待几个钟头——屋里备了一张长工作台和一块绘图板。丁字尺在手边；两块三角板——一块 45 度的，一块 60 度的；圆规；一副分规。塞莉娜有时站在他身后，看他小心翼翼地在描图纸上画。他对本地建筑的鄙夷如今臻于完备。他尤其爱就公寓楼大发议论——那种楼在芝加哥条条街上雨后春笋般冒出来，南起城南的海德公园，北到城北的埃文斯顿。芝加哥人说起这些楼来口气十分文雅；从不叫它们「flats（普通楼房套间）」，一律称 apartments（公寓）。每套公寓（一栋楼通常六套）前面，都戳着一个玻璃小隔间，名曰日光廊。芝加哥的住户们躲进这里，躲避铅灰色的天、湖上湿重的空气、还有那常常把全城裹进阴晦里去的灰雾与烟。小间里张的是黄色或玫瑰色的印花装饰布。绸灯罩在里面发亮，还有鲜花满栽的箱子。芝加哥就在这些坦坦荡荡的小玻璃匣子里读报、做针线、打桥牌，甚至吃早饭。窗帘是从来不拉的。
+第二年秋天，他进了康奈尔学建筑。他功课拼命，连假期也用功。伊利诺伊的夏天又热又潮，他回了家，每天在自己房里一待几个钟头——屋里备了一张长工作台和一块绘图板。丁字尺在手边；两块三角板——一块 45 度的，一块 60 度的；圆规；一副分规。塞莉娜有时站在他身后，看他小心翼翼地在描图纸上画。他对本地建筑的鄙夷如今臻于完备。他尤其爱就公寓楼大发议论——那种楼在芝加哥条条街上雨后春笋般冒出来，南起城南的海德公园，北到城北的埃文斯顿。芝加哥人说起这些楼来口气十分文雅；从不叫它们「套间」（flats），一律称「公寓」（apartments）。每套公寓（一栋楼通常六套）前面，都戳着一个玻璃小隔间，名曰日光廊。芝加哥的住户们躲进这里（有时也能听见人们郑重其事地称它们为「日光室」〔solariums〕），躲避铅灰色的天、湖上湿重的空气、还有那常常把全城裹进阴晦里去的灰雾与烟。小间里张的是黄色或玫瑰色的印花装饰布。绸灯罩在里面发亮，还有鲜花满栽的箱子。芝加哥就在这些坦坦荡荡的小玻璃匣子里读报、做针线、打桥牌，甚至吃早饭。窗帘是从来不拉的。
 
 ===Original===
 “Terrible!” Dirk fumed. “Not only are they hideous in themselves, stuck on the front of those houses like three pairs of spectacles; but the lack of decent privacy! They do everything but bathe in ’em. Have they never heard the advice given people who live in glass houses!”
@@ -658,7 +658,7 @@ Dirk had not seen her in months. She telephoned him unexpectedly one Friday afte
 “Oh, good enough. There’s very little building going on, you know.”
 
 ===Chinese===
-「哦，还过得去。眼下载不了多少房子，你知道的。」
+「哦，还过得去。眼下盖不了多少房子，你知道的。」
 
 ===Original===
 “Will you come?”

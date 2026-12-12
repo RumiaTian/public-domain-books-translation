@@ -1,4 +1,4 @@
-## VI Collapse of the Romance / 六、罗曼史的崩塌
+## VI Collapse of the Romance / 第六章 罗曼史的崩塌
 
 ===Original===
 “B m—B m—B m—N—N—N—Oh! where are you, N? Where is the little girl at B m—B m—B m?”
@@ -94,9 +94,10 @@ Miss Kling undoubtedly would have been shocked at being thus addressed even on t
 Pondering over what he had hinted about leaving permanently, in the leisure usually devoted to chatting with him, but which that day she hardly knew how to fill, Nattie wondered if, should they ever come face to face, they would feel like the old friends they were, or if the nearness would bring a constraint now unknown? Yet she was fain to confess she would like to see him and ascertain the personal appearance of one who occupied so much of her thoughts. But how strange it would be, if, after all their friendly talks and gay confidences, he should pass out of the way that was both their ways now, and they never know anything more about each other than that one was C and one was N! something not impossible either, or even improbable; for fate is a sort of switchboard, and a slight move will switch two lives onto wires far asunder, even as the moving of a peg or two will alter everything on the board that shows its power so little.
 
 ===Chinese===
+
 若是被一个陌生人这样称呼——哪怕只是在电线路上——克林小姐准会大为骇然；那固然是个人，虽说看不见。可纳蒂习惯了距离所默许的放任，明智也罢不明智也罢，从不觉得有必要去约束这份亲昵。
 
-本该用来与他闲谈的那些闲暇，这天她竟不知如何打发，只得在心里反复咀嚼他关于永久离去的暗示。纳蒂不禁琢磨：倘若两人真有面对面的一天，他们还会像如今这样的老朋友一般自在吗，还是这份贴近反而会带来一种如今还无从知晓的拘谨？然而她也只得承认，她确实想见见他，想亲眼看看这个占了她这么多心思的人究竟生得何等模样。可再往深处想，又是多么奇怪啊——倘若两人经过这么多友好的交谈、这么多快意的知心话之后，他却退出了这条如今属于他们两人共同的道路，从此除了一个是 C、一个是 N，彼此再无更多的了解，那该多怪！而这事非但并非绝无可能，甚至都算不上多不可能；因为命运就好比一座配线盘，轻轻一拨，便能将两条人生接入相隔天涯的电线，恰如挪动一两枚插栓，便能改变盘面上的一切，而这座几乎显不出自身力量的盘面。
+本该用来与他闲谈的那些闲暇，这天她竟不知如何打发，只得在心里反复咀嚼他关于永久离去的暗示。纳蒂不禁琢磨：倘若两人真有面对面的一天，他们还会像如今这样的老朋友一般自在吗，还是这份贴近反而会带来一种如今还无从知晓的拘谨？然而她也只得承认，她确实想见见他，想亲眼看看这个占了她这么多心思的人究竟生得何等模样。可再往深处想，又是多么奇怪啊——倘若两人经过这么多友好的交谈、这么多快意的知心话之后，他却退出了这条如今属于他们两人共同的道路，从此除了一个是 C、一个是 N，彼此再无更多的了解，那该多怪！而这事非但并非绝无可能，甚至都算不上多不可能；因为命运就好比一座配线盘，轻轻一拨，便能将两条人生接入相隔天涯的电线，恰如挪动一两枚插栓，便能改变那座几乎不露声色的配线盘上的一切。
 
 ===Original===
 With such thoughts in her mind, Nattie was rather among the shadows that day, and presented no laughing face to the curious passersby, much to that opposite clerk’s relief, who came to the conclusion that she had once more recovered her senses.
@@ -240,13 +241,14 @@ As she made no reply to his last observation, her visitor, glancing at her as if
 “I believe you thought I was one of those slim fellows whose bones rattle when they walk, didn’t you? I am no such a fellow, you see. But you ain’t a bit as I imagined. May I be a plug3 forever if you are!”
 
 ===Chinese===
+
 见她对最后这番话毫无回应，来客瞧了瞧她，似乎被她的举止弄得有些摸不着头脑，便继续说道——
 
 「聊了这么多回，没想到你竟会这么害臊。*我*可不会，」——这事儿实在不必特意说明。「到这会儿，咱们总该是挺要好的朋友了吧。哎，我长得跟你原先料想的一样不一样？」说着，他像是好意让她看得更真切些，把帽子往后一推——这番好意全属多余，因为纳蒂早已把他看得够多、多得不能再多了。
 
 「不——不太一样！」她发着懵，结结巴巴地说。
 
-「我看你八成以为我是那种瘦得走路骨头都哗啦作响的家伙，是不是？您瞧，我可不是那号人。不过你也跟我想的一点都不一样。你要真长成我想的那样，我情愿一辈子当个『废物报务员』3！」
+「我看你八成以为我是那种瘦得走路骨头都哗啦作响的家伙，是不是？您瞧，我可不是那号人。不过你也跟我想的一点都不一样。你要真长成我想的那样，我情愿一辈子当个『电木疙瘩』3！」
 
 ===Original===
 Nattie was too wretched, too unable even yet to realize that her C and this odious creature were one and the same, to ask, as he evidently expected natural curiosity would induce her to do, in what way she so differed from the person of his imagination.
@@ -256,9 +258,10 @@ Nattie was too wretched, too unable even yet to realize that her C and this odio
 At these words, that explained the previous incomprehensible difference between the distant C and present person, the realization of the companionship, the romance, the friendship gone to wreck on this reef of musk and bear’s-grease came over Nattie with a rush, and for a moment so affected her that she could hardly restrain her tears. And yet, after all, was not C, *her* C, the C whom she knew by his conversation only—“picked out of books!”—an unreal, intangible being, and not this so different person who claimed his identity?
 
 ===Chinese===
+
 纳蒂太难过了，也实在还无法接受她的 C 与这个可憎的家伙竟是同一人，以致没有问出——他显然以为天生的好奇心会促使她发问——她究竟哪里与他想象中的模样如此不同。
 
-「你可全然超出我的盘算了，」白等她发问不成，他又自顾自说了下去，语气像是在恭维，「只是你比我想的还害臊些，咱们可是点了那么些划、聊了那么些天呢。不过嘛，在电线路上聊总比当面开口容易，对不对？家伙只要抄起一本书或一张报纸，挑些现成话头出来照着发，压根儿不用自己动脑子！」
+「你可全然超出我的盘算了，」白等她发问不成，他又自顾自说了下去，语气像是在恭维，「只是你比我想的还害臊些，咱们可是点了那么些划、聊了那么些天呢。不过嘛，在电线路上聊总比当面开口容易，对不对？人只要抄起一本书或一张报纸，挑些现成话头出来照着发，压根儿不用自己动脑子！」
 
 这番话道破了先前那个遥不可及的 C 与眼前此人之间莫名差异的缘由，纳蒂猛然醒悟：那段相伴、那段罗曼史、那段友谊，就此在这座麝香与熊脂油堆成的礁石上撞得粉碎。一时间她心神激荡，几乎遏制不住泪水。然而说到底，C——*她的* C——那个她仅凭言谈相识的 C，那些话既然全是「从书里挑出来的！」——岂不正是个虚幻缥缈的存在，而根本不是眼前这个冒他之名、却如此不同的人？
 

@@ -96,17 +96,18 @@ He began to revise this opinion immediately on turning in at Kay’s gate. He ha
 He began to move towards the spot where Fenn lay crouching behind a bush. Mr. Mulholland followed, mildly amused. They were a dozen yards away when Fenn, debating in his mind whether it would not be better﻿—as it would certainly be more dignified﻿—for him to rise and deliver himself up to justice instead of waiting to be discovered wallowing in the damp grass behind a laurel bush, was aware of something soft and furry pressing against his knuckles. A soft purring sound reached his ears.
 
 ===Chinese===
+
 「那是什么？」一个声音说。说话的是凯先生。
 
-「什么是什么？」第二个声音答道，他听出是穆赫兰先生的。
+「什么是什么？」第二个声音答道，他听出是马尔霍兰先生的。
 
 「你没听见响动？」
 
-「『我听见海水拍打着礁石，』」穆赫兰先生诗意盎然地答道。
+「『我听见海水拍打着礁石，』」马尔霍兰先生诗意盎然地答道。
 
-「就在那边，」凯先生执意道，「我肯定听见了什么——绝对肯定，穆赫兰。何况学校宿舍刚遭过贼——」
+「就在那边，」凯先生执意道，「我肯定听见了什么——绝对肯定，马尔霍兰。何况学校宿舍刚遭过贼——」
 
-他朝芬恩趴着的那丛灌木后头挪过去。穆赫兰先生跟着，觉得颇有几分好玩。两人还差十几码时，芬恩正心里掂量：与其等着被发现趴在月桂丛后湿漉漉的草里，是不是不如自己站起来投案自首——那样肯定更体面些——忽觉指节上挨了一团毛茸茸软乎乎的东西。一阵轻柔的呼噜声传入耳中。
+他朝芬恩趴着的那丛灌木后头挪过去。马尔霍兰先生跟着，觉得颇有几分好玩。两人还差十几码时，芬恩正心里掂量：与其等着被发现趴在月桂丛后湿漉漉的草里，是不是不如自己站起来投案自首——那样肯定更体面些——忽觉指节上挨了一团毛茸茸软乎乎的东西。一阵轻柔的呼噜声传入耳中。
 
 ===Original===
 He knew at once who it was﻿—Thomas Edward, the matron’s cat, ever a staunch friend of his. Many a time had they taken tea together in his study in happier days. The friendly animal had sought him out in his hiding-place, and was evidently trying to intimate that the best thing they could do now would be to make a regular night of it.
@@ -148,6 +149,7 @@ chanted Mr. Mulholland, who was in poetical vein after the theatre.
 “Excellent. Good night, Mulholland.”
 
 ===Chinese===
+
 「『哎呀妈，
 						
 					那是什么呀？
@@ -156,13 +158,13 @@ chanted Mr. Mulholland, who was in poetical vein after the theatre.
 						
 					原来是猫哇，』」
 
-穆赫兰先生吟诵道——看罢戏，他正诗兴大发。
+马尔霍兰先生吟诵道——看罢戏，他正诗兴大发。
 
 「是只猫！」凯先生喘着气说。
 
 「我也正这么想。好一副肺活量！咱们再不当心，皇家防止虐待动物协会（R.S.P.C.A.）就要找上门了。协会总部，不管设在哪儿，这动静他们必定听见了。好了，您这番猎猛兽的热忱既已满足，又不打算追那位歌唱家钻树篱，我就告辞了。晚安。戏不错吧？」
 
-「好戏。晚安，穆赫兰。」
+「好戏。晚安，马尔霍兰。」
 
 ===Original===
 “By the way, I wonder if the man who wrote it is a relation of our Fenn. It may be his brother﻿—I believe he writes. You probably remember him when he was here. He was before my time. Talking of Fenn, how do you find the new arrangement answer? Is Kennedy an improvement?”
@@ -178,6 +180,7 @@ chanted Mr. Mulholland, who was in poetical vein after the theatre.
 “My dear Mulholland, if the head of a house is efficient, fights should be impossible. Even when he is not present, his influence, his prestige, so to speak, should be sufficient to restrain the boys under him.”
 
 ===Chinese===
+
 「对了，不知写这戏的人是不是咱们芬恩的亲戚。没准是他哥哥——我记得他是动笔杆子的。他在这儿的时候您多半还记得。那就比我早了。说起芬恩，您觉得新安排效果如何？肯尼迪算改善吗？」
 
 「肯尼迪嘛，」凯先生说，「我认为是个好心的孩子。相当好心。但依我看缺乏才干。低年级生闹事，我好几次不得不训诫他。有一回我亲眼撞见两个男孩在低年级活动室里打架。我为此大为光火。」
@@ -188,7 +191,7 @@ chanted Mr. Mulholland, who was in poetical vein after the theatre.
 
 「那这场架就怪不着他了吧。」
 
-「亲爱的穆赫兰，舍长若真得力，打架根本就该无从发生。哪怕他不在场，他的影响、他的威望，可以说，也足以约束住他手下的男孩。」
+「亲爱的马尔霍兰，舍长若真得力，打架根本就该无从发生。哪怕他不在场，他的影响、他的威望，可以说，也足以约束住他手下的男孩。」
 
 ===Original===
 Mr. Mulholland whistled softly.
@@ -202,7 +205,8 @@ Mr. Mulholland whistled softly.
 And Fenn heard his footsteps crunch the gravel as he walked away. A minute later the front door shut, and there was a rattle. Mr. Kay had put the chain up and retired for the night.
 
 ===Chinese===
-穆赫兰先生轻轻吹了声口哨。
+
+马尔霍兰先生轻轻吹了声口哨。
 
 「原来这就是您心目中舍长该有的样子，是吗？好啊，我知道有一位正合您的意。可惜，他绝无可能来埃克尔顿上学。」
 

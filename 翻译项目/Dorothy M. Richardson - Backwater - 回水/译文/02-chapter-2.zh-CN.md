@@ -76,8 +76,6 @@ Eve’s large soft mouth pursed a little, and Miriam watched steadily until dimp
 
 “嗯——然后卡伐蒂娜。”米丽亚姆喃喃地说，像半睡着似的，整个人转向花园，伊芙去收琴谱了。
 
----
-
 ===Original===
 She seemed to grow larger and stronger and easier as the thoughtful chords came musing out into the night and hovered amongst the dark trees. She found herself drawing easy breaths and relaxing completely against the support of the hard friendly sofa. How quietly everyone was listening.﻿ …
 
@@ -87,8 +85,6 @@ After a while, everything was dissolved, past and future and present and she was
 沉思的和弦一路冥想着流进夜里、盘桓在黑树之间，她仿佛随之变得更大、更强壮、更舒展了。她发觉自己呼吸匀畅，整个人松弛下来，靠在那坚硬而友善的沙发支撑上。大家听得多么安静啊。……
 
 过了一会儿，一切都溶化了，过去、未来和现在，她只剩下一只耳朵，专注地听那潜进花园里去的冥想和声。
-
----
 
 ===Original===
 When the last gently strung notes had ceased she turned from her window and found Harriett’s near eye fixed upon her, the eyebrow travelling slowly up the forehead.
@@ -124,15 +120,11 @@ As she gazed at the broad white forehead, the fine gold down covering the cheeks
 
 她凝望着那宽阔白皙的额头，覆在双颊和上唇的细细金色绒毛，描摹着那沉甸甸的下巴和坚定大嘴的轮廓，还有那条沉稳的手臂——它正以大提琴般丰厚的音符扫出那支抒情曲虔诚的主题——米丽亚姆漂到了幸福的极点。
 
----
-
 ===Original===
 … Tomorrow the room would be lit and decked and clear. Amongst the crowd of guests, he would come across the room, walking in his way.﻿ … She smiled to herself. He would come “sloping in” in his way, like a shadow, not looking at anyone. His strange friend would be with him. There would be introductions and greetings. Then he would dance with her silently and not looking at her, as if they were strangers, and then be dancing with someone else … with smiling, mocking, tender brown eyes and talking and answering and all the time looking about the room. And then again with her, cool and silent and not looking. And presently she would tell him about going away to Banbury Park.
 
 ===Chinese===
 ……明天，这房间就会点起灯、装点一新、清清爽爽。在一屋子宾客中间，他会以他特有的步子穿过房间走来。……她独自微笑。他会以他的样子“溜着边儿进来”，像一道影子，不看任何人。他那位古怪的朋友会跟他一起来。会有一番介绍和寒暄。然后他会一言不发地同她跳舞，不看她，仿佛他们是陌生人，接着又同别的什么人跳……带着微笑的、嘲弄的、温柔的棕色眼睛，说着话、应答着，眼睛却一直扫视全屋。然后又回到她这里，冷冷的、默默的、不看她。过一会儿她就要告诉他，自己要去班伯里公园了。
-
----
 
 ===Original===
 Perhaps he would look wretched and miserable again as he had done when they were alone by the piano the Sunday before she went to Germany.﻿ … “Play ‘Abide with me,’ Miriam; play ‘Abide with me.’﻿”﻿ …
@@ -144,23 +136,17 @@ Tomorrow there would be another moment like that. He would say her name suddenly
 
 明天会有另一个这样的时刻。他会突然说出她的名字，像上礼拜在巴宾顿家的舞会上那样，声音极低，半侧过身朝向她。这一次她会准备好，说出他的名字，动起来，而不是变成石头。音乐充满信心地向她担保了那个时刻。
 
----
-
 ===Original===
 She lay looking quietly into his imagined face till the room had gone. Then the face grew dim and far off and at last receded altogether into darkness. That darkness was dreadful. It was his own life. She would never know it. However well they got to know each other they would always be strangers. Probably he never thought about her when he was alone. Only of Shakespeare and politics. What would he think if he knew she thought of him? But he thought of her when he saw her. That was utterly certain; the one thing certain in the world.﻿ … That day, coming along Putney Hill with mother, tired and dull and trying to keep her temper, passing his house, seeing him standing at his window, alone and pale and serious. The sudden lightening of his face surprised her again, violently, as she recalled it. It had lit up the whole world from end to end. He did not know that he had looked like that. She had turned swiftly from the sudden knowledge coming like a blow on her heart, that one day he would kiss her. Not for years and years. But one day he would bend his head. She wrenched herself from the thought, but it was too late. She thanked heaven she had looked; she wished she had not; the kiss had come; she would forget it; it had not touched her, it was like the breath of the summer. Everything had wavered; her feet had not felt the pavement. She remembered walking on, exulting with hanging head, cringing close to the ivy which hung from the top of the garden wall, sorry and pitiful towards her mother, and everyone who would never stand first with Ted.
 
 ===Chinese===
 她躺着，静静望进他想象中的脸，直到房间消失。然后那张脸暗下去、远起来，终于整个退进黑暗里。那黑暗是可怕的。那是他自己的生活。她永远不会知道它。无论他们彼此了解得多深，他们将永远是陌生人。他独自一人时多半从来不想她。只想莎士比亚和政治。倘若他知道她想他，他会怎么想？可他见到她时是想她的。这一点千真万确；世上唯一确凿的事。……那一天，同妈妈沿着帕特尼山走来，又累又乏，竭力忍着性子，经过他的家，看见他站在窗前，独自一人，苍白而严肃。回忆起来，他脸上骤然一亮，又一次猛烈地震惊了她。那一亮把整个世界从头到尾都照亮了。他自己不知道自己那一刻是什么样子。她猛地转过脸去，躲开那像一记打击般落在心上的突然的知——总有一天他会吻她。不是许多许多年以后。可总有一天他会低下头来。她从这念头里硬生生挣脱出来，可太迟了。她谢天谢地自己看了那一眼；她但愿没看；那个吻已经来了；她会忘掉它；它没有碰到她，它像夏天的一息。一切都晃动过；她的脚没有踩到石板路。她记得自己一路走了下去，垂着头，扬扬得意，紧紧偎着从花园墙头垂下来的常春藤，心里对妈妈、对所有永远不会排在特德之先的人们，满怀歉意与怜悯。
 
----
-
 ===Original===
 … There were girls who let themselves be kissed for fun.﻿ … Playing “Kiss in the Ring,” being kissed by someone they did not mean to always be with, all their life … how sad and dreadful. Why did it not break their hearts?
 
 ===Chinese===
 ……有的姑娘让人家为了取乐吻她们。……玩“环吻游戏”（Kiss in the Ring），被一个并不打算终身相守的人吻着，一辈子……多么悲哀，多么可怕。为什么她们的心竟不碎呢？
-
----
 
 ===Original===
 Meg Wedderburn was smiling on her hearthrug, being thanked and praised. Her brown violin hung amongst the folds of her skirt.
@@ -175,8 +161,6 @@ Meg was there, away from her own home, happy with them, the front door shut, the
 “人们*确实*喜欢我们。”米丽亚姆冥想着，听着全家人声音里那种特有的温情。
 
 梅格在这儿，离开了自己的家，同他们在一起快活，大门关着，他们的花园和房子四面围着她，她那古怪的行李搁在楼上一间空屋里。好梅格。……
-
----
 
 ===Original===
 After breakfast the next morning Miriam sat in a low carpet chair at a window in the long bedroom she shared with Harriett. It was a morning of blazing sunlight and bright blue. She had just come up through the cool house from a rose-gathering tour of the garden with Harriett. A little bunch of pink anemones she had picked for herself were set in a tumbler on the wash-hand-stand.
@@ -204,15 +188,11 @@ The cool air flowed in garden-scented. She held the cigarette between two finger
 
 清凉的空气带着花园的香味流进来。她两指夹着烟。火柴嘶的一声燃起，她小心地把火举在窗台下面，火苗朝她这边淌过来，她点着了烟纸。她把烟举到唇边，轻轻朝外、朝下往烟丝里吹气。火苗扭了扭，灭了，烟纸焦了一圈。她气恼地又划一根火柴，催着自己吸，把烟凑在火苗里，小口小口喘息着吸。烟点着了。她吹灭火柴，看烟头。它整个红透了，一缕细细的烟螺旋着升上她的脸。她赶紧又把嘴唇凑上去，小口小口地吸，每吸一口都把嘴张得大大的，把烟侧着拿开。每吸一口，烟头就重新亮一次。烟纸匀匀地燃尽，一小片一小片的烟灰落在她身上。
 
----
-
 ===Original===
 A third of the whole length was consumed. Her nostrils breathed in smoke, and as she tasted the burnt flavour the sweetness of the unpolluted air all around her was a new thing. The acrid tang in her nostrils intoxicated her. She drew more boldly. There was smoke in her mouth. She opened it quickly, sharply exhaling a yellow cloud oddly different from the grey spirals wreathing their way from the end of the cigarette. She went on drawing in mouthful after mouthful of smoke, expelling each quickly with widely-opened lips, turning to look at the well-known room through the yellow haze and again at the sky, which drew nearer as she puffed at it. The sight of the treetops scrolled with her little clouds brought her a sense of power. She had chosen to smoke and she was smoking, and the morning world gleamed back at her.﻿ …
 
 ===Chinese===
 整支烟烧掉了三分之一。她的鼻孔吸进烟气，尝到焦味的同时，四围未受污染的空气的甜美成了一样新东西。鼻孔里那股辛辣的气味使她陶然。她吸得更大胆了。嘴里有了烟。她很快张开嘴，猛地呼出一团黄云，同烟头袅袅盘旋而上的灰螺旋奇怪地不一样。她一口接一口地吸满嘴的烟，每吸一口就张开嘴很快吐掉，转头隔着黄色的薄雾看看这间熟识的房间，再看看天空——她朝天喷烟，天就朝她凑近。树梢卷着她小小的烟云，这景象给她一种权力的感觉。她自己选择了抽烟，她正在抽，而早晨的世界朝她熠熠回望。……
-
----
 
 ===Original===
 The morning gleamed. She would choose her fate. It should be amongst green trees and sunshine. That daunted lump who had accepted the post at Banbury Park had nothing to do with her. Morning gladness flooded her, and her gladness of the thought of the evening to come quickened as it had done last night into certainty.
@@ -247,8 +227,6 @@ Hanging from the window Miriam made a trumpet of her hands.
 米丽亚姆从窗口探出身子，双手拢成喇叭。
 
 “有什么东西被风吹进来了！”
-
----
 
 ===Original===
 All preparations for the evening were made and the younger members of the household were having a late tea in the breakfast-room. “We’ve done the alcoves,” said Sarah explosively, “in case it rains.”
@@ -296,7 +274,7 @@ Miriam and Harriett dragged themselves up to see. Nan bridled and swayed from li
 
 “天竺葵！嗯。你的品味好极了。效果妙透了。鲜红配雪白。干净。接着说，楠。”
 
-“*要命*，”楠接着说。“汤姆（Tom）早饭时嘴里塞得*满满*的甜面包，还说什么‘要下雨’——咕哝着说的，你知道，嘴里*塞*得满满的。‘不要紧，汤米（Tommy），’埃拉（Ella）以*最快*的口快说，‘他们肯定备好了凹室。’‘嗯哼，’汤米咕哝，装作不在乎。*淘气*的汤米，淘气，*淘气*的汤米！”
+“*要命*，”楠接着说。“汤姆（Tom）早饭时嘴里塞得*满满*的小牛胸腺（sweetbread），还说什么‘要下雨’——咕哝着说的，你知道，嘴里*塞*得满满的。‘不要紧，汤米（Tommy），’埃拉（Ella）以*最快*的口快说，‘他们肯定备好了凹室。’‘嗯哼，’汤米咕哝，装作不在乎。*淘气*的汤米，淘气，*淘气*的汤米！”
 
 “还有蛋糕剩吗？”米丽亚姆叹着气问，重新伏回她的花瓣堆里，盼着楠的声音说下去。
 
@@ -373,8 +351,6 @@ Miriam subsided once more amongst the rose petals.
 “你嚼得多吓人啊。”哈丽特说着，捏了捏米丽亚姆的鼻子。
 
 “咱们更衣去吧。”米丽亚姆说着从桌上滚下来。
-
----
 
 ===Original===
 “How many times has she met him?” asked Miriam as they went through the hall.
@@ -508,7 +484,7 @@ Eve giggled triumphantly.
 
 哈丽特推开磨砂玻璃窗，一点微光进来。
 
-“地板上丢着一只靴子，你的旧祖鲁帽（Zulu hat）挂在挂钩上。盆没事，就是一股烟油子臭味，冲极了。是爸爸那根旧羽毛。”
+“地板上丢着一双靴子，你的旧祖鲁帽（Zulu hat）挂在挂钩上。盆没事，就是一股烟油子臭味，冲极了。是爸爸那根旧羽毛。”
 
 “那不要紧。先生们不会介意的。我的旧帽子就搁那儿吧。外面有十个挂钩，还有整块搁板，门厅衣帽架上几乎没挂什么。就这样。别把窗压得太死，把报纸剪坏了。行了。走吧。”
 
@@ -547,8 +523,6 @@ Eve giggled triumphantly.
 “哦，好吧，我们不谈了。我们去盘你的发髻。”
 
 “我就简简单单拧几个转儿，兴许再戴个发饰。”
-
----
 
 ===Original===
 Miriam reached the conservatory from the garden door and set about opening the lid of the grand piano. She could see at the far end of the almost empty drawing-room a little ruddy thickset bearded man with a roll of music under his arm talking to her mother. He was standing very near to her, surrounding her with his eager presence. “Mother’s wonderful,” thought Miriam, with a moment’s adoration for Mrs. Henderson’s softly-smiling girlish tremulousness. Listening to the man’s hilarious expostulating narrative voice she fumbled hastily for her waltz amongst the scattered piles of music on the lid of the piano.
@@ -606,8 +580,6 @@ Nan Babington was backing slowly up and down the room supported by the outstretc
 
 “琴盖要不要掀起来？”
 
----
-
 ===Original===
 Miriam’s rhythmic clangour doubled its resonance in the tiled conservatory as the great lid of the piano went up.
 
@@ -656,7 +628,7 @@ She felt all at once that the air seemed cold. It was not like a summer night. H
 
 她忽然觉得空气似乎冷了。不像一个夏夜。蕨草摆得多糟啊。几乎全堆在钢琴后面尽头的花架上；从客厅里望过去看不见多少。她的肌肉不知怎么正僵进一种不对的情绪里。过一会儿她就要弹坏了。她望着人影一圈圈掠过帘子的豁口，放慢了一点。厅里人似乎相当满了。
 
-“就是这调子——完美，米姆。”哈丽特的舞伴擦身而过时向她打信号。她守住这新鲜的节奏，转入一支她烂熟于心的温柔的旧华尔兹，把自己整个交给琴。她不必再看那些脚了。她可以一直弹下去。她知道自己并不全是为跳舞的人弹。她是弹给两位听者。可他们要是来了，她就弹不成那支曲子了。他们会迟到。可他们此刻本该到了。他们在哪儿？在喝咖啡？在跳舞？她惊惶地朝厅里一瞥，正碰上贝文·西摩冷冷的眼睛。她不再看了。配那支迷蒙旧曲的正当情绪来了又去，抓不住。他们怎么还不来？再过一会儿她就要又冷又恶心，这一晚就完了。她继续弹，回想着她那位准姐夫眼里友善的挑战——他正神情庄重地同庄重的哈丽特跳着——怕她……在纪念册里写：
+“就是这调子——完美，米姆。”哈丽特的舞伴擦身而过时向她打信号。她守住这新鲜的节奏，转入一支她烂熟于心的温柔的旧华尔兹，把自己整个交给琴。她不必再看那些脚了。她可以一直弹下去。她知道自己并不全是为跳舞的人弹。她是弹给两位听者。可他们要是来了，她就弹不成那支曲子了。他们会迟到。可他们此刻本该到了。他们在哪儿？在喝咖啡？在跳舞？她惊惶地朝厅里一瞥，正碰上贝文·西摩冷冷的眼睛。她不再看了。配那支迷蒙旧曲的正当情绪来了又去，抓不住。他们怎么还不来？再过一会儿她就要又冷又恶心，这一晚就完了。她继续弹，回想着她那位准妹夫眼里友善的挑战——他正神情庄重地同庄重的哈丽特跳着——怕她……在纪念册里写：
 
 > “她是他的生命，
  
@@ -675,8 +647,6 @@ Someone held back the near curtain. A voice said quietly, “Here she is.”
 ……冷冷的、静静的小哈丽特。她的华尔兹已放得又软又低，舞者们都被压静了。只有汤米·巴宾顿的声音还在那一小群人里穿来穿去。
 
 有人撩开近处的帘子。一个声音静静地说：“她来了。”
-
----
 
 ===Original===
 Ted’s low, faintly-mocking voice filled the conservatory.
@@ -700,8 +670,6 @@ At the end of her playing she stood up faintly dizzy, and held out towards Max S
 
 一曲终了，她微微晕眩地站起来，朝马克斯·索南海姆那熟悉的陌生伸出手去——那双手盛满幸福，因特德碰过她手臂的触感而悸动着。那双陌生的手飞快地紧握住她的手，稳住了她，帘子荡开，一群跳舞的人拥了进来。
 
----
-
 ===Original===
 “Don’t tell N. B. we’ve scrubbed the coffin, Miriorama﻿—she’ll sit there all the evening.”
 
@@ -720,9 +688,9 @@ Max crunched silently along a little apart from her, singing to himself.
 ===Chinese===
 “别告诉 N.B. 我们把‘棺材’（coffin，园里那张座椅的诨名）刷洗过了，米里奥拉玛（Miriorama）——那她就要一晚上都坐那儿了。”
 
-“那是我姐姐和我未来的姐夫。”米丽亚姆对马克斯·索南海姆说——哈丽特和杰拉尔德（Gerald）正跑下台阶，奔进黑黑的花园。
+“那是我妹妹和我未来的妹夫。”米丽亚姆对马克斯·索南海姆说——哈丽特和杰拉尔德（Gerald）正跑下台阶，奔进黑黑的花园。
 
-“你的姐姐和姐夫。”他若有所思地应道。
+“你的妹妹和妹夫。”他若有所思地应道。
 
 他站在她身旁、花园台阶的顶上，凝望花园深处，显然没留意身边喧闹的过客。他们若再在那儿站下去，一直没跳舞的特德就要凑过来了。她不要那样。她同特德的那支舞要往后放放。下一支她自己弹，然后或许再同马克斯跳一次。再从他强劲摆动的臂弯里那陌生的安稳中，她会迎上特德的眼睛——望着，等着。她必须再同马克斯跳一次。她从前从来没有真正跳过舞。最后她会走到特德身边，把她舞蹈的魂灵传给他。可还不是时候。
 
@@ -731,8 +699,6 @@ Max crunched silently along a little apart from her, singing to himself.
 他跟上来，两人默默地绕过屋侧，穿过厨房小院，走进空无一人的车道。她仿佛看见前草坪上有人，便走得快了些，哼着小调，沿车道往前去。
 
 马克斯在离她一点的地方默默踏着碎石走，自顾自唱着。
-
----
 
 ===Original===
 Both sides of the front gate were bolted back and their footsteps carried them straight out on to the asphalted avenue extending right and left, a dim tunnel of greenery, scarcely lit by the lamps out in the roadway. With a sudden sense of daring, Miriam determined to assume the deserted avenue as part of the garden.
@@ -824,8 +790,6 @@ She and Ted would walk along through the darkness and it would shout to them. Da
 
 “明天一早我就出国。”
 
----
-
 ===Original===
 “Hullo!”
 
@@ -859,8 +823,6 @@ Several couples were whirling gravely about. Amongst them she noted Bevan Seymou
 “我们出去吧。”她听见他说，脚步被引着跨过线脚，胳膊还留在他臂弯里。玛格丽特·韦德伯恩正弹着琴，带着她那多情的笑迎向她。她身侧的幽暗里、罩纱烛台再过去一点，站着特德，正预备翻谱，空着的那只手扶着一株高棕榈的树干。他们经过时，他放下手转过身，几乎同米丽亚姆撞个满怀。“下一支跟我跳。”他利利索索地低声说。“能带我看看你的棺材吗？”走到花园台阶时马克斯问。
 
 “就在菜园过去、最顶头的地方。”
-
----
 
 ===Original===
 “There are raspberry canes all along here, on both sides﻿—trailing all over the place; the gardener puts up stakes and things but they manage to trail all over the place.”
@@ -960,7 +922,7 @@ Max laughed; a deep gurgling laugh that echoed back from the wall in front of th
 
 “是一只翻扣过来的育苗箱。四周都是草。不知潮不潮。”米丽亚姆说，忽然被一阵莫名的不确定攫住。
 
-“哦，我们坐下吧，不会潮的。你那位未来的姐夫可没把墙上的常春藤也刷一刷。”他们在那宽宽的矮座上坐下时他接着说，“它会糟蹋你的衬衫的。”
+“哦，我们坐下吧，不会潮的。你那位未来的妹夫可没把墙上的常春藤也刷一刷。”他们在那宽宽的矮座上坐下时他接着说，“它会糟蹋你的衬衫的。”
 
 ===Original===
 Miriam leaned uncomfortably against the intervening arm.

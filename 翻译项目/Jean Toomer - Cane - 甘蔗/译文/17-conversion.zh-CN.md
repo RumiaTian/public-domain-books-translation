@@ -24,6 +24,7 @@ African Guardian of Souls,
 
  Shouts hosanna.
 ===Chinese===
+
 非洲的灵魂守护神，
  
 
@@ -33,7 +34,7 @@ African Guardian of Souls,
  大啖一种陌生的木薯，
  
 
- 屈从于一些新词，和一个软弱的“帕拉布拉”（palabra），
+ 屈从于一些新词，和一个软弱的「帕拉布拉」（palabra），
  
 
  出自一位白脸讥诮的神——

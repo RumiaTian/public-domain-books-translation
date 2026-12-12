@@ -50,11 +50,12 @@ Admission to the turret was gained from a secondary hall, which cut the servants
 All this Hanbury showed us by the light of a torch.
 
 ===Chinese===
+
 吃罢早饭，曼塞尔请汉伯里去换卡森，叫我去顶贝尔的班，好教那两位下来吃口东西。半个钟头之后，贝尔已回到那控扼着庭院的哨位，汉伯里便请曼塞尔和我到楼梯角楼去，卡森正在那里守望。
 
 角楼的入口开在一座次要的厅堂里，这座厅堂把仆役的下房同宅子的其余部分隔开：同厨房、仆役厅一样，城堡其余的部分焚为焦土时，角楼分明幸免于难，因为它显然年代久远、砌筑又极坚牢：我猜想近世以来，它一直充作正屋的备用楼梯，因为此外别无楼梯，墙上至今还挂着近代的油灯；可它又黑又险，是能把人脖子摔断的地方，当年不得不走它的仆役，一定怨苦连天。楼梯盘旋而上，宽二英尺六英寸：梯级的立面很高，踏面在最宽的地方也不见得宽：踏面自然是楔形的，一路渐削，削到没有。不过扶手的地方倒不缺——外壁上凿着一道又精又深的槽，随楼梯一同上去。墙、梯级乃至一切，都光滑异常，曾经有过石头上少见的极好抛光。
 
-这一切，汉伯里就着火把的光指给我们看。
+这一切，汉伯里就着手电筒的光指给我们看。
 
 ===Original===
 “And now,” said he, “here is a curious thing.”
@@ -92,13 +93,14 @@ At the top of the third rise, that is to say, two inches below the landing, were
 “*By Jove*,” cried Mansel. “*An oubliette.*”
 
 ===Chinese===
+
 「还有，」他接着说，「看这扶手。」
 
 随后他指给我们：扶手到平台起头的地方便断了，到平台完的地方又立刻续上。
 
 「末了，」汉伯里说，「看这一级的立面。」
 
-说罢，他跨进厅堂，把火把放低。
+说罢，他跨进厅堂，把手电筒放低。
 
 第三级的立面顶上——就是说，平台之下两英寸——石上凿着两道小槽。
 
@@ -348,9 +350,10 @@ That the thieves were drawing no water delighted us all, for nothing could have 
 It was then arranged that he and I and Carson should go out on patrol, while Rowley watched the courtyard, and Hanbury and Bell covered our advance from the other side of the house.
 
 ===Chinese===
+
 「可见，」汉伯里说，「店主并不在他们一伙。他若在，早把底细告诉他们了。」
 
-「也未必尽然，」曼塞尔说，「他们不听他的话，是百不有一；可更可能的，是他自己闭着嘴。他并不想帮罗斯·诺布尔得财宝。帮他得了，他领什么赏？哼，多半是他们索性把他撇在井底。这一点他明白得很。所以我才极盼他们把他强拉了来。那既免得他闲着淘气，他帮他们的那点忙，成事几何，坏事也几何。」
+「也未必尽然，」曼塞尔说，「他们十有八九不会听他的；可更可能的，是他自己闭着嘴。他并不想帮罗斯·诺布尔得财宝。帮他得了，他领什么赏？哼，多半是他们索性把他撇在井底。这一点他明白得很。所以我才极盼他们把他强拉了来。那既免得他闲着淘气，他帮他们的那点忙，成事几何，坏事也几何。」
 
 于是议定：他同我和卡森出去巡哨，罗利守望庭院，汉伯里和贝尔从宅子那一面掩护我们推进。
 
@@ -428,13 +431,14 @@ At first I could smell no smoke, but after a moment or two a whiff came to my no
 The first thing I saw was that we were at the end of the covert through which we had crawled and that the fir stood clear, on the edge of the little dip where we were to join Carson. Beyond lay the meadow. In this, twenty paces away, stood a little, curved breastwork composed of flat, loose stones such as go to the making of piled walls, and built to shelter a sentry from every side but the south. This little sconce was occupied, for the smoke we had smelt was floating over its parapet, and the crown of a soft, felt hat was just to be seen. Whoever was there was plainly taking his ease and was sitting down on the ground, with his back to the wall.
 
 ===Chinese===
+
 「我闻见烟丝味了，」他贴着气说。
 
 我们离那棵枞树还有十步；若不是灌木挡着，我们本可以一路畅通地跑到它跟前：为了把卷尺从灌木中间穿过去，曼塞尔显出了无穷的耐性；因为不难想见，这是一桩磨人的差事，要做得没有一点声响，更须许多琐屑的工夫。
 
 起初我闻不见烟；可过了一两分钟，一股烟味钻进鼻子，我立刻断定它来自南面。我把这话告诉了曼塞尔，他随即向前去，嘱我留在原地。他走到超出我半个身位的地方停下；等了好久，才打手势叫我过去。我依言过去，伏在他身旁，他便轻轻地叫我拨开草。
 
-我头一眼看见的，是我们已到了一路爬来的树丛的尽头，枞树孤零零立在小小洼地的边上——我们要同卡森会合的地方就在那洼地。再过去便是草地。草地上，二十步开外，立着一弯小小的胸墙，用的是垒墙那种扁而松的石头，修来四面遮蔽哨兵，独独南面不设。这座小碉堡里有人：因为我们闻见的那股烟正从墙头飘过，一顶软毡帽的帽顶也隐隐可见。那里面的人分明十分自在，背靠着墙坐在地上。
+我头一眼看见的，是我们已到了一路爬来的树丛的尽头，枞树孤零零立在小小洼地的边上——我们要同卡森会合的地方就在那洼地。再过去便是草地。草地上，二十步开外，立着一弯小小的胸墙，用的是垒墙那种扁而松的石头，修来四面遮蔽哨兵，独独南面不设。这座小碉堡里有人：因为我们闻见的那股烟正从护墙上飘过，一顶软毡帽的帽顶也隐隐可见。那里面的人分明十分自在，背靠着墙坐在地上。
 
 ===Original===
 In the distance, about the well, Rose Noble was directing the building of a kind of redoubt, in the shape of a wall of flat stones piled one upon the other and packed together with earth. These were brought up from the combe, from some wall or cabin, I suppose, which we had not observed, and were borne on a sort of hurdle by a bearer at either end. The sun was hot, and I did not envy them their labour; and, indeed, it was very clear that they did not like it themselves, for they staggered under their loads, like drunken men, and finally discharged them with the slovenly recklessness of one who is past caring.
@@ -444,9 +448,10 @@ Some sort of system was observed, for the two that had brought up the stones pac
 Perhaps, for us, the most engaging sight was that of the landlord of the inn, his wrist fastened by a cord to that of Punter, taking his turn with the latter of bringing up stones on the hurdle and packing them into place. A more dejected-looking workman I never have seen, and I imagine he was cursing the treasure and the well and Wagensburg from the bottom of his heart.
 
 ===Chinese===
-远处，井的四周，罗斯·诺布尔正督着修一座壁垒模样的东西：一道墙，扁石一块摞一块，拿泥土挤紧。石头是从山谷里运上来的——想是取自哪面墙或哪间小屋，我们没有留意到——由一种抬架（hurdle）抬着，两端各有一名抬夫。日头正毒，我不羡慕他们这份劳役；而且，说实话，他们自己也分明不喜欢：石头压得他们东倒西歪，像醉汉一样，末了把担子卸下，漫不经心，一副全然不顾的死相。
 
-他们多少还守着点章法：运石头的两个把运到的码放进位置，其余的便满心不愿地下谷去再搬：可是石头既短，砌墙的人又懒——那份懒相看着真教人发笑——墙便起得极慢；罗斯·诺布尔对这等三心二意急得跳脚，我一点也不奇怪。他说的话我听不见，可他手势里的轻蔑和愤懑，一目了然。
+远处，井的四周，罗斯·诺布尔正督着修一座壁垒模样的东西：一道墙，扁石一块摞一块，拿泥土挤紧。石头是从谷地里运上来的——想是取自哪面墙或哪间小屋，我们没有留意到——由一种抬架（hurdle）抬着，两端各有一名抬夫。日头正毒，我不羡慕他们这份劳役；而且，说实话，他们自己也分明不喜欢：石头压得他们东倒西歪，像醉汉一样，末了把担子卸下，漫不经心，一副全然不顾的死相。
+
+他们多少还守着点章法：运石头的两个把运到的码放进位置，其余的便满心不愿地下谷地去再搬：可是石头既短，砌墙的人又懒——那份懒相看着真教人发笑——墙便起得极慢；罗斯·诺布尔对这等三心二意急得跳脚，我一点也不奇怪。他说的话我听不见，可他手势里的轻蔑和愤懑，一目了然。
 
 在我们眼里，最有趣的场面多半要算客栈的店主：他的手腕拿一根绳拴在潘特的手腕上，同潘特轮班，用抬架往高处运石、码放进位置。这样一副倒霉相的工人，我平生未见；我想他从心底里正把财宝、井和瓦根斯堡咒了个遍。
 
@@ -486,9 +491,10 @@ As soon as Mansel was back, he spoke in my ear.
 I nodded.
 
 ===Chinese===
+
 曼塞尔一回来，便凑着我耳朵说话。
 
-「我想，咱们必须设法把从树丛到井的距离拿到手。也许用不着；可现在不取，我怕往后就再也取不成了。若不是我料错，他们不但在修一个藏身处：*他们在修自己往后的家*：等他们住了进去，再去勘测罗斯·诺布尔安乐窝的墙根，这个念头我提不起半点兴致。现在把他们赶出草地毫无用处：他们必定逃进壁垒；可一得了庇护，他们便站住脚；到那时，纵然不伤我们，却看得见我们做工。那就是致命的了。唯一的办法，是把他们引进山谷。所以请你就此回去，把汉伯里带来。两人一同离开宅子，务必叫贝尔或者罗利把梯子收得望不见。随后往山谷去，偏西走，远远避开草地，绕过哨峰。先找见他们囤石的场子，再设法摸清他们汽车的所在。然后拿两个主意——第一，什么虚招最能把他们引进山谷；第二，你同汉伯里如何退回宅子。两个主意拿定，候一个合适的时机，然后做戏。开枪，发动汽车，喊叫——你估量怎么好便怎么办。若办得到，我想汽车是万无一失的引子。他们一起身，你们便立时隐得无影无踪。看老天面上，千万别冒险：不值得。卡森和我，一分半钟尽够了。我说这一篇，都明白了么？」
+「我想，咱们必须设法把从树丛到井的距离拿到手。也许用不着；可现在不取，我怕往后就再也取不成了。若不是我料错，他们不但在修一个藏身处：*他们在修自己往后的家*：等他们住了进去，再去勘测罗斯·诺布尔安乐窝的墙根，这个念头我提不起半点兴致。现在把他们赶出草地毫无用处：他们必定逃进掩体；可一得了庇护，他们便站住脚；到那时，纵然不伤我们，却看得见我们做工。那就是致命的了。唯一的办法，是把他们引进谷地。所以请你就此回去，把汉伯里带来。两人一同离开宅子，务必叫贝尔或者罗利把梯子收得望不见。随后往谷地去，偏西走，远远避开草地，绕过哨峰。先找见他们囤石的场子，再设法摸清他们汽车的所在。然后拿两个主意——第一，什么虚招最能把他们引进谷地；第二，你同汉伯里如何退回宅子。两个主意拿定，候一个合适的时机，然后做戏。开枪，发动汽车，喊叫——你估量怎么好便怎么办。若办得到，我想汽车是万无一失的引子。他们一起身，你们便立时隐得无影无踪。看老天面上，千万别冒险：不值得。卡森和我，一分半钟尽够了。我说这一篇，都明白了么？」
 
 我点了点头。
 
@@ -528,7 +534,8 @@ The plan was simple enough, and, I think, sound: in fact, as I shall presently s
 ---
 
 ===Chinese===
-依我们记忆里的山谷，总有一刻：潘特爬上坡顶，望得见罗斯·诺布尔，汽车却还在他眼里。那一刻，我们便扑向汽车。我去发动发动机，装出无心似的按响电喇叭；汉伯里去毁她的油箱。喊声必然四起；一听见，我们便乱枪齐发，我沿土路往上跑，汉伯里往下跑。一出了视线，便钻进树林，各回城堡：我打小教堂那条路，汉伯里腿脚快，循我们来的那条线。
+
+依我们记忆里的谷地，总有一刻：潘特爬上坡顶，望得见罗斯·诺布尔，汽车却还在他眼里。那一刻，我们便扑向汽车。我去发动发动机，装出无心似的按响电喇叭；汉伯里去毁她的油箱。喊声必然四起；一听见，我们便乱枪齐发，我沿土路往上跑，汉伯里往下跑。一出了视线，便钻进树林，各回城堡：我打小教堂那条路，汉伯里腿脚快，循我们来的那条线。
 
 计划本极简单，我想也很稳妥：事实上——我随即就要交代——它达到了目的：但达到这目的，却付了一笔我们没有预算的代价。因为我刚按过喇叭、发动了发动机，正望着潘特在坡顶上的疯狂，两只手忽然扼住我的咽喉，掐得那样凶，我出不来气，更遑论出声。自然，我拼命挣斗，可背后那人又壮，又占着便宜。他的拇指死死抵住我的后颈，我的脖子夹在他手里，同在虎钳里没有两样；这样的把柄一旦到手，不许我离开司机座，对他易如反掌。仿佛过了很久，我才听见喊声四起，随后是一声枪响。声音发闷，又模糊，因为血在我脑袋里咚咚地擂，我知道自己正失去知觉。随后又有喊声，嘈杂而遥远；我还在捉摸它们是什么意思，知觉便离了我。
 
@@ -544,9 +551,10 @@ I must have lain unconscious a long time, for the sun had just gone down.
 “What do you know?” said Rose Noble.
 
 ===Chinese===
+
 「你都知道些什么？」罗斯·诺布尔说。
 
-我坐在地上，背靠着封闭汽车的近侧前轮。毂盖硌得我疼痛难当，可这一点我毫无办法：我被捆在辐条上，动弹不得。罗斯·诺布尔坐在几英尺外的一只箱子上；埃利斯在我正对面，倚着一道门口的门框——身后是一堵高高的石墙——嘴里叼着一支雪茄。有一两分钟，我辨不出身在何处：随后我看清了，汽车已挪到牛栏那一面，牛栏如今隔在它与山谷之间，凡在土路以北的人，一概望它不见。
+我坐在地上，背靠着封闭汽车的近侧前轮。毂盖硌得我疼痛难当，可这一点我毫无办法：我被捆在辐条上，动弹不得。罗斯·诺布尔坐在几英尺外的一只箱子上；埃利斯在我正对面，倚着一道门口的门框——身后是一堵高高的石墙——嘴里叼着一支雪茄。有一两分钟，我辨不出身在何处：随后我看清了，汽车已挪到牛栏那一面，牛栏如今隔在它与谷地之间，凡在土路以北的人，一概望它不见。
 
 我想必是昏迷了很久，因为日头刚刚落下。
 
@@ -958,13 +966,14 @@ He stepped out of sight of the doorway behind the car, with me in his wake. Then
 ---
 
 ===Chinese===
+
 「走得动么？」曼塞尔贴着气问。
 
 「走得动，」我说。这时绳已经断开，我浑身发抖。
 
 「跟我来。」
 
-他绕到汽车背后，走出门槛的视线，我跟在他身后。随后他伸手架住我的胳膊，我们跑了起来。跑出一百码，他停下来，把乔布的裤子从他腿上剥了下来。随后我们穿过土路，直奔山谷。上到半坡，曼塞尔拔出手枪，背朝牛栏立定，朝天连开四枪。
+他绕到汽车背后，走出门槛的视线，我跟在他身后。随后他伸手架住我的胳膊，我们跑了起来。跑出一百码，他停下来，把乔布的裤子从他腿上剥了下来。随后我们穿过土路，直奔谷地。上到半坡，曼塞尔拔出手枪，背朝牛栏立定，朝天连开四枪。
 
 「这是集合号，」他解释道，「现在你回宅子去。庭院的门开着。劳驾给泰斯特一点水，告诉他一刻钟之后我就回来。」
 
@@ -1028,11 +1037,12 @@ And there, whilst we ate our supper, Mansel told me his tale.
 “I measured the distance,” he said, “from the second nail to the well. I made sure we should rouse friend Ellis behind the breastwork, but Carson had him covered, so I counted him out. The distance was one hundred and eleven yards. I sank the three buckets and I cut the two pulleys adrift and let them fall. Then, for the first time, I glanced at the sconce. *It was empty*, except for a hat on the top of a stick. By the side of the stick was a brazier, made out of a tin, and a handful of tobacco on some charcoal was smouldering gently. Not a very elaborate device, but, as no doubt Rose Noble surmised, quite good enough to fool me.
 
 ===Chinese===
+
 说罢，我们撇下她，任她怔怔地立在店门口；不多时赶上了前面的车，不出一个钟头，到了菲拉赫。
 
 到了那里，我们吃着晚饭，曼塞尔把他的经历讲给我听。
 
-「我把距离量了，」他说，「从第二枚钉子到那口井。我满以为会把壁垒后面的埃利斯老兄惊动起来，可卡森的枪一直指着他，我便把他不算在数里。距离是一百一十一码。我把三只吊桶沉了底，又把两只滑轮割脱了绳，任它们坠落。随后，我才头一回朝那座小碉堡望了一眼。*里面是空的*，只有一顶帽子，扣在一根棍子的头上。棍子旁边搁着一只炭盆，是拿铁皮罐改的，一撮烟丝撒在几块炭上，正徐徐地燃着。家什谈不上精巧，可是，想必罗斯·诺布尔也料到了，骗我，尽够了。」
+「我把距离量了，」他说，「从第二枚钉子到那口井。我满以为会把胸墙后面的埃利斯老兄惊动起来，可卡森的枪一直指着他，我便把他不算在数里。距离是一百一十一码。我把三只吊桶沉了底，又把两只滑轮割脱了绳，任它们坠落。随后，我才头一回朝那座小碉堡望了一眼。*里面是空的*，只有一顶帽子，扣在一根棍子的头上。棍子旁边搁着一只炭盆，是拿铁皮罐改的，一撮烟丝撒在几块炭上，正徐徐地燃着。家什谈不上精巧，可是，想必罗斯·诺布尔也料到了，骗我，尽够了。」
 
 ===Original===
 “I confess that I felt humiliated, but I was much more alarmed. I had sent you down to play with an empty car﻿—not to take tea with Ellis, who, you were sure, was asleep a quarter of a mile away.
@@ -1042,11 +1052,12 @@ And there, whilst we ate our supper, Mansel told me his tale.
 “It was clear that nothing could be usefully done towards your rescue until the sun was down and you had regained consciousness: so I left Carson to watch and returned for reinforcements. Hanbury, of course, believed you halfway to the shrine. While I was gone, Job and Punter were posted on either side of the combe. The landlord was tied to a tree﻿—I suppose, for the night. Job went to sleep, of course: and, for the second time, Carson laid him out. It was then that I had the idea of assuming his personality. I pretended a wound, of course, to cover my limp: to tire and crawl in was the corollary of the wound. But I never hoped to find you without the byre.”
 
 ===Chinese===
+
 「我承认，我觉得脸上无光；可我更怕。我原是打发你下去同一辆空车周旋的——不是去陪埃利斯喝茶，而照你们的算计，他正在四分之一英里外酣睡呢。」
 
-「我赶到树林边上——山谷右侧——恰好望见汽车正倒退着没入牛栏后面。你躺在地上——叫我大放宽心的是，看来不过失了知觉，因为埃利斯正把你的手腕反剪在背后捆着。随后他和邦奇把你抬起来，拖到牛栏后面。我看出那牛栏是开过枪眼的。」
+「我赶到树林边上——谷地右侧——恰好望见汽车正倒退着没入牛栏后面。你躺在地上——叫我大放宽心的是，看来不过失了知觉，因为埃利斯正把你的手腕反剪在背后捆着。随后他和邦奇把你抬起来，拖到牛栏后面。我看出那牛栏是开过枪眼的。」
 
-「一望便知，太阳不落、你不醒转，营救你便无从着手：我便留卡森守望，自己回去搬兵。汉伯里自然当你已走到小教堂半路。我不在的工夫，乔布和潘特分守山谷两侧。店主拴在一棵树上——想是要拴一夜。乔布自然睡着了：于是卡森把他第二次撂倒。正是在那时，我起了顶替他这人的主意。我自然装了伤，好遮掩我的跛：累乏了爬着进来，是那伤势的当然结果。可我从来没指望，能在牛栏外面找着你。」
+「一望便知，太阳不落、你不醒转，营救你便无从着手：我便留卡森守望，自己回去搬兵。汉伯里自然当你已走到小教堂半路。我不在的工夫，乔布和潘特分守谷地两侧。店主拴在一棵树上——想是要拴一夜。乔布自然睡着了：于是卡森把他第二次撂倒。正是在那时，我起了顶替他这人的主意。我自然装了伤，好遮掩我的跛：累乏了爬着进来，是那伤势的当然结果。可我从来没指望，能在牛栏外面找着你。」
 
 ===Original===
 When I tried to say I was grateful, he would have none of my thanks.

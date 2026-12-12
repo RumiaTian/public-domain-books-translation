@@ -12,7 +12,7 @@ In order to explain Walter Johnson’s testimony and his state of mind, I must c
 “He don’t scare you?” There was just a touch of ridicule in Bud’s voice. He knew Walter, and he had not counted amiss when he used this little goad to prick a skin so sensitive. “Brother Sodom” was the nickname given by scoffers to the preacher—Mr. Soden—whose manner of preaching had so aroused Bud’s combativeness, and whose saddle-stirrups Bud had helped to amputate. For reasons of his own, Bud thought best to subject young Johnson to the heat of Mr. Soden’s furnace.
 
 ===Chinese===
-要解释沃尔特·约翰逊的证词和他的心境，我得把读者往回带将近一个礼拜。地点是斯莫尔医生的诊所。那天晚上，巴德和沃尔特·约翰逊正谈着体己话，从同伴嘴里套出来的东西，比那位精巧而软弱的年轻人原本打算吐露的还多。他心惊胆战地四下张望。
+要解释沃尔特·约翰逊的证词和他的心境，我得把读者往回带将近一个礼拜。地点是斯莫尔大夫的诊所。那天晚上，巴德和沃尔特·约翰逊正谈着体己话，从同伴嘴里套出来的东西，比那位精巧而软弱的年轻人原本打算吐露的还多。他心惊胆战地四下张望。
 
 「你瞧，」沃尔特说，「要是斯莫尔知道我把这个告诉了你，哪天夜里就会有人赏我一颗枪子儿。可等你入了会，就没事了。有时候我真想退出来。不过你也知道，斯莫尔是这么一号人：他能看穿你，能隔着门看人。」说到这里他打了个寒噤，声音低成了耳语。巴德却镇定得很；想来正是巴德这份沉着的镇定，才叫见个影子就哆嗦的沃尔特跑来向他讨同情，把一桩亏心事的秘密倒了出来。
 
@@ -44,6 +44,6 @@ Bud had not counted amiss when he thought that Mr. Soden’s preaching would be 
 And now let us return to the trial, where Ralph sits waiting the testimony of Walter Johnson, which is to prove his statement false.
 
 ===Chinese===
-巴德料定索登先生的讲道准能挑动沃尔特这么个胆小鬼，果然一点没算错。印象深到这般地步，约翰逊竟恳求巴德陪他回诊所去。他觉得难受，生怕自己活不到天亮。他非要巴德陪他一整夜不可。这个嘛，明斯满口答应，到早晨，吓破了胆的沃尔特该说的，他已经全听完了。
+巴德料定索登先生的讲道准能挑动沃尔特这么个胆小鬼，果然一点没算错。印象深到这般地步，约翰逊竟恳求巴德陪他回诊所去。他觉得难受，生怕自己活不到天亮。他非要巴德陪他一整夜不可。这个嘛，米恩斯满口答应，到早晨，吓破了胆的沃尔特该说的，他已经全听完了。
 
 现在让我们回到法庭上去吧——拉尔夫正坐在那里，等着沃尔特·约翰逊的证词，等着它来证明他的话是假话。

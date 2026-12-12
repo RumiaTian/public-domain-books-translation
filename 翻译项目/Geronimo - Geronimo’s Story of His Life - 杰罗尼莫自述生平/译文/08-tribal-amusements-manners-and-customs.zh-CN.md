@@ -76,7 +76,7 @@ It required more skill to hunt the deer than any other animal. We never tried to
 In the forests and along the streams were many wild turkeys. These we would drive to the plains, then slowly ride up toward them until they were almost tired out. When they began to drop and hide we would ride in upon them and by swinging from the side of our horses, catch them. If one started to fly we would ride swiftly under him and kill him with a short stick, or hunting club. In this way we could usually get as many wild turkeys as we could carry home on a horse.
 
 ===Chinese===
-森林里和溪流边有许多野火鸡。我们把它们往平原上赶，然后骑马缓缓地逼过去，直到它们几乎跑不动。等它们开始伏地躲藏，我们便策马冲上前去，侧身悬在马旁，把它们捉住。若有哪只要飞，我们就疾驰到它下方，用短棍或猎棒把它打死。这样，我们往往能猎到满满一马驮也载得动的野火鸡。
+森林里和溪流边有许多野火鸡。我们把它们往平原上赶，然后骑马缓缓地逼过去，直到它们几乎跑不动。等它们开始伏地躲藏，我们便策马冲上前去，侧身悬在马旁，把它们捉住。若有哪只要飞，我们就疾驰到它下方，用短棍或猎棒把它打死。这样，我们往往能猎到足够一匹马驮回家的野火鸡。
 
 ===Original===
 There were many rabbits in our range, and we also hunted them on horseback. Our horses were trained to follow the rabbit at full speed, and as they approached them we would swing from one side of the horse and strike the rabbit with our hunting club. If he was too far away we would throw the stick and kill him. This was great sport when we were boys, but as warriors we seldom hunted small game.

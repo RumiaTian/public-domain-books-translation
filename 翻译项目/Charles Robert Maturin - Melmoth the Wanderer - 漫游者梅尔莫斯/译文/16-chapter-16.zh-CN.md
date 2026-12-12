@@ -7,16 +7,18 @@ Più non ho la dolce speranza.
 
 Seven mornings and evenings Immalee paced the sands of her lonely isle, without seeing the stranger. She had still his promise to console her, that they should meet in the world of suffering; and this she repeated to herself as if it was full of hope and consolation. In this interval she tried to educate herself for her introduction into this world, and it was beautiful to see her attempting, from vegetable and animal analogies, to form some image of the incomprehensible destiny of man. In the shade she watched the withering flower.﻿—“The blood that ran red through its veins yesterday is purple today, and will be black and dry tomorrow,” she said; “but it feels no pain﻿—it dies patiently﻿—and the ranunculus and tulip near it are untouched by grief for their companion, or their colours would not be so resplendent. But can it be thus in the world that thinks? Could I see *him* wither and die, without withering and dying along with him. Oh no! when that flower fades, I will be the dew that falls over him!”
 ===Chinese===
+
 我不再抱有那甜美的希望。
 
-> 《狄多》
+——《狄多》
 
-连续七个清晨与黄昏，伊玛莉在荒岛的沙滩上徘徊，却始终未见那陌生人的踪影。唯有他临别时那句「我们将在受苦的世界里重逢」的许诺宽慰着她；她一遍遍对自己默念着这句话，仿佛其中满载着希望与慰藉。在这段日子里，她试着为自己步入那个世界作些准备；看她试着从草木鸟兽的比拟中去勾勒人类那不可思议的命运，那情景真美得动人。在树荫底下，她凝望着一朵正在枯萎的花。——「昨日在它脉络里流淌的鲜红血液，今日已成深紫，明日便要干枯发黑了，」她自言自语道，「可它并不觉得痛——它静静地死去——而它身旁的毛茛与郁金香也丝毫不为同伴哀伤，否则它们的色泽岂会依然如此鲜艳？但在那个会思想的世界里，难道也是这般模样么？我怎能眼看着*他*枯萎死去，自己却不跟着一同枯萎死去呢？啊，绝不！当那朵花凋零之时，我愿化作落他身上的露水！」
+连续七个清晨与黄昏，伊玛莉在荒岛的沙滩上徘徊，却始终未见那陌生人的踪影。唯有他临别时那句「我们将在受苦的世界里重逢」的许诺宽慰着她；她一遍遍对自己默念着这句话，仿佛其中满载着希望与慰藉。在这段日子里，她试着为自己步入那个世界作些准备；看她试着从草木鸟兽的比拟中去勾勒人类那不可思议的命运，那情景真美得动人。在树荫底下，她凝望着一朵正在枯萎的花。——「昨日在它脉络里流淌的鲜红血液，今日已成深紫，明日便要干枯发黑了，」她自言自语道，「可它并不觉得痛——它静静地死去——而它身旁的毛茛与郁金香也丝毫不为同伴哀伤，否则它们的色泽岂会依然如此鲜艳？但在那个会思想的世界里，难道也是这般模样么？我怎能眼看着他枯萎死去，自己却不跟着一同枯萎死去呢？啊，绝不！当那朵花凋零之时，我愿化作落在他身上的露水！」
 
 ===Original===
 She attempted to enlarge her comprehension, by observing the animal world. A young loxia had fallen dead from its pendent nest; and Immalee, looking into the aperture which that intelligent bird forms at the lower extremity of the nest to secure it from birds of prey, perceived the old ones with fireflies in their small beaks, their young one lying dead before them. At this sight Immalee burst into tears.﻿—“Ah! you cannot weep,” she said, “what an advantage I have over you! You eat, though your young one, your own one, is dead; but could I ever drink of the milk of the cocoa, if *he* could no longer taste it? I begin to comprehend what he said﻿—to think, then, is to suffer﻿—and a world of thought must be a world of pain! But how delicious are these tears! Formerly I wept for pleasure﻿—but there is a pain sweeter than pleasure, that I never felt till I beheld *him*. Oh! who would not think, to have the joy of tears?”
 ===Chinese===
-她又试图借着观察飞禽走兽来拓宽自己的领悟。一只年幼的交嘴雀从悬垂的巢里跌落下来死了；伊玛莉凑近那种灵巧小鸟为防猛禽而在巢穴底端筑出的小孔往里瞧，只见两只老鸟小小喙里还衔着萤火虫，它们的雏鸟却已僵死在面前。见此情景，伊玛莉顿时泪如雨下。——「啊！你们不会哭，」她说，「我比你们强得多呢！你们自己的骨肉死了，你们却照样吃食；可若是*他*再也尝不着椰奶的滋味，我又怎能喝得下去呢？我开始明白他说的意思了——原来思想便是受苦——而一个思想的世界，必然是一个痛苦的世界！可这眼泪又是何等甘美啊！从前我曾因欢喜而落泪——如今却有一种比欢喜更甜美的痛，直到我遇见*他*才头一回尝到。啊！为了享有这流泪的欢欣，谁不愿去思想呢？」
+
+她又试图借着观察飞禽走兽来拓宽自己的领悟。一只年幼的交嘴雀从悬垂的巢里跌落下来死了；伊玛莉凑近那种灵巧小鸟为防猛禽而在巢穴底端筑出的小孔往里瞧，只见两只老鸟小小喙里还衔着萤火虫，它们的雏鸟却已僵死在面前。见此情景，伊玛莉顿时泪如雨下。——「啊！你们不会哭，」她说，「我比你们强得多呢！你们自己的骨肉死了，你们却照样吃食；可若是他再也尝不着椰奶的滋味，我又怎能喝得下去呢？我开始明白他说的意思了——原来思想便是受苦——而一个思想的世界，必然是一个痛苦的世界！可这眼泪又是何等甘美啊！从前我曾因欢喜而落泪——如今却有一种比欢喜更甜美的痛，直到我遇见他才头一回尝到。啊！为了享有这流泪的欢欣，谁不愿去思想呢？」
 
 ===Original===
 But Immalee did not occupy this interval solely in reflection; a new anxiety began to agitate her; and in the intervals of her meditation and her tears, she searched with avidity for the most glowing and fantastically wreathed shells to deck her arms and hair with. She changed her drapery of flowers every day, and never thought them fresh after the first hour; then she filled her largest shells with the most limpid water, and her hollow coconuts with the most delicious figs, interspersed with roses, and arranged them picturesquely on the stone bench of the ruined pagoda. The time, however, passed over without the arrival of the stranger, and Immalee, on visiting her fairy banquet the next day, wept over the withered fruit, but dried her eyes, and hastened to replace them.
@@ -53,9 +55,10 @@ The stranger again directed the telescope towards the shore of India, from which
 
 “Oh yes!” said Immalee, with submissive anxiety, as the world of sense rapidly lost ground in her imagination against the newfound world of mind﻿—“yes﻿—let me think.”
 ===Chinese===
+
 说话间，他从背心里取出一只圆筒，叫她凑到眼前去看。印度少女依言照办；可才望了一瞬，便脱口惊呼：「我在那里了！——还是他们到这里来了？」随即便狂喜得跌坐在地上。转瞬她又一跃而起，急切地抓起望远镜，却偏了方向，镜筒里只映出一片大海，她顿时凄然喊道：「没了！——没了——那整个美丽的世界只活了一瞬间便死了——凡我所爱的东西都死得这样快——我最心爱的玫瑰，寿数还不及我冷落的花朵的一半——自从头一回见你，你一别便是七轮明月，而那个美丽的世界竟只活了一瞬。」
 
-陌生人再次将望远镜对准相距不远的印度海岸，伊玛莉又惊喜交加地叫道：「又活过来了，比先前更美了！——全是活生生的、会思想的东西！——连他们*走路的样子都在思想*。没有哑口无言的鱼，没有无知无觉的树，只有奇伟的岩石，他们得意地仰望着它们，仿佛那是他们亲手造就的杰作。美丽的岩石啊！我多爱你们那笔直如削的峭壁，还有顶端雕镂得如花似锦的纹饰！啊，但愿你们周遭能长满鲜花，飞鸟能绕着你们翩跹，那我便连平日看日落的那片礁石也不如爱你们了！啊，那该是一个怎样的世界啊，没有一样是天然的，却样样都那样美！——这必定全都是思想的造化。只是，怎么*每样东西都这么小*呢！——思想本该把一切造得更宏大——*思想本该是一位神明*。不过，」她随即灵机一动，带着自责的谦逊补充道，「兴许我想错了。有时我原以为一伸手就能摸到棕榈树的树梢，可等我走了许久许久走到树下，就算我再高出十倍，也够不着它最低的一片叶子。兴许等我走近了，你那个美丽的世界也会变得更高大吧。」
+陌生人再次将望远镜对准相距不远的印度海岸，伊玛莉又惊喜交加地叫道：「又活过来了，比先前更美了！——全是活生生的、会思想的东西！——连他们走路的样子都在思想。没有哑口无言的鱼，没有无知无觉的树，只有奇伟的岩石，他们得意地仰望着它们，仿佛那是他们亲手造就的杰作。美丽的岩石啊！我多爱你们那笔直如削的峭壁，还有顶端雕镂得如花似锦的纹饰！啊，但愿你们周遭能长满鲜花，飞鸟能绕着你们翩跹，那我便连平日看日落的那片礁石也不如爱你们了！啊，那该是一个怎样的世界啊，没有一样是天然的，却样样都那样美！——这必定全都是思想的造化。只是，怎么每样东西都这么小呢！——思想本该把一切造得更宏大——思想本该是一位神明。不过，」她随即灵机一动，带着自责的谦逊补充道，「兴许我想错了。有时我原以为一伸手就能摸到棕榈树的树梢，可等我走了许久许久走到树下，就算我再高出十倍，也够不着它最低的一片叶子。兴许等我走近了，你那个美丽的世界也会变得更高大吧。」
 
 「且慢，伊玛莉，」陌生人从她手中接过望远镜，「要想领略这番景象，你得先明白它。」
 
@@ -68,11 +71,12 @@ The stranger again directed the telescope towards the shore of India, from which
 
 Immalee interrupted with an air of distraction﻿—“Hold! too many thoughts will kill me﻿—let me pause. I have seen the shower that came to refresh the rose-tree beat it to the earth.” After an effort of solemn recollection, she added, “The voice of dreams told me something like that before I was born, but it is so long ago﻿—sometimes I have had thoughts within me like that voice. I have thought I loved the things around me too much, and that I should love things *beyond* me﻿—flowers that could not fade, and a sun that never sets. I could have sprung, like a bird into the air, after such a thought﻿—but there was no one to show me that path upward.” And the young enthusiast lifted towards heaven eyes in which trembled the tears of ecstatic imaginings, and then turned their mute pleadings on the stranger.
 ===Chinese===
+
 「伊玛莉，你有宗教信仰么？」访客问道，一阵难以言喻的痛楚令他苍白的额头越发惨白。伊玛莉极善体察并怜惜旁人肉体的痛楚，听见这话便飞奔而去，转瞬拿了一片榕树叶回来，替他拭去青白额角上的冷汗；随后在他脚边坐下，摆出全神贯注、虚心求教的模样，重复道：「『宗教』！那是什么？是一个新念头么？」
 
 「那是意识到世间存在一位至高者，凌驾于一切世界及其中居民之上，因为他是万物的造物主，也将是万物的审判者——一位我们肉眼看不见、却虽不可见而必须信其权能与临在的存在——一位无处不在却不可见，时刻作为却从未移动，垂听万物却从不为人所闻的存在。」
 
-伊玛莉神色迷乱地打断了他：「住口！太多念头会要了我的命的——让我歇一歇。我见过本是来滋润玫瑰树的骤雨，反倒把花枝打伏在地。」她庄重地凝神追忆了片刻，接着说道，「在我出生之前，梦里的声音曾对我说过类似的话，只是那太久远了——有时我心里也曾浮起过像那声音一样的念头。我曾觉得自己太爱身边的事物了，我应当去爱*超越*我的事物——永不凋谢的花朵，永不西沉的太阳。每次起这样的念头，我真恨不得像飞鸟一样振翅直上九霄——只是无人为我指明那条向上的路。」这位年轻的痴想者仰起脸望向苍穹，眼中盈满狂喜幻想的泪水，随后将那无声恳求的目光转向陌生人。
+伊玛莉神色迷乱地打断了他：「住口！太多念头会要了我的命的——让我歇一歇。我见过本是来滋润玫瑰树的骤雨，反倒把花枝打伏在地。」她庄重地凝神追忆了片刻，接着说道，「在我出生之前，梦里的声音曾对我说过类似的话，只是那太久远了——有时我心里也曾浮起过像那声音一样的念头。我曾觉得自己太爱身边的事物了，我应当去爱超越我的事物——永不凋谢的花朵，永不西沉的太阳。每次起这样的念头，我真恨不得像飞鸟一样振翅直上九霄——只是无人为我指明那条向上的路。」这位年轻的痴想者仰起脸望向苍穹，眼中盈满狂喜幻想的泪水，随后将那无声恳求的目光转向陌生人。
 
 ===Original===
 “It is right,” he continued, “not only to have thoughts of this Being, but to express them by some outward acts. The inhabitants of the world you are about to see, call this, ‘worship’﻿—and they have adopted (a Satanic smile curled his lip as he spoke) very different modes; so different, that, in fact, there is but one point in which they all agree﻿—that of making their religion a torment;﻿—the religion of some prompting them to torture themselves, and the religion of some prompting them to torture others. Though, as I observed, they all agree in this important point, yet unhappily they differ so much about the mode, that there has been much disturbance about it in the world that thinks.”
@@ -89,9 +93,10 @@ Immalee interrupted with an air of distraction﻿—“Hold! too many thoughts w
 
 “Those whom you are about to see,” said the stranger, offering her the telescope, “are as remote in their forms of worship as smiles from tears; but they are not, like you, equally happy in both.”
 ===Chinese===
+
 「人不仅应当心存对这位至高者的念想，」他继续说道，「还应当借由某种外在的举止将它表露出来。你即将见到的那个世界里的居民，把这称作『敬拜』——而他们采纳了（他说话时唇角勾起一抹撒旦式的冷笑）截然不同的方式；不同到如此地步，以至于事实上他们只在唯一一点上达成了一致——那便是把宗教变成一场折磨；——有些人的宗教驱使他们折磨自己，有些人的宗教则驱使他们折磨旁人。尽管如我所言，他们在这一要紧关头上全都一致，可不幸的是在具体方式上却分歧极大，以至于那个会思想的世界里为此闹出了不少风波。」
 
-「在那个*会思想*的世界里！」伊玛莉重复道，「不可能！他们定然明白，分歧绝不会讨那位独一之神的欢心。」
+「在那个会思想的世界里！」伊玛莉重复道，「不可能！他们定然明白，分歧绝不会讨那位独一之神的欢心。」
 
 「那么你可曾用过什么方式来表达你对这位至高者的念想——也就是敬拜他呢？」陌生人问。
 
@@ -150,7 +155,8 @@ Close to this fearful scene, came on a pageant, whose splendour made a brilliant
 
 The procession went on, amid that mixture of rites that characterizes idolatry in all countries﻿—half resplendent, half horrible﻿—appealing to nature while they rebel against her﻿—mingling flowers with blood, and casting alternately a screaming infant, or a garland of roses, beneath the car of the idol.
 ===Chinese===
-紧挨着这幅可怖的景象，一支仪仗队伍缓缓驶来；它的华丽排场，与四周那副肉体与心智生机枯萎败坏的凄惨荒凉形成了绚烂而骇人的对照，那盛大仪仗高耸着、闪烁着、颤巍巍地碾过荒原。一座与其说是凯旋战车、不如说是移动宫殿的庞然巨构，托着神龛里的札格纳特神像，由上千名祭司、献祭者、婆罗门、苦行僧及众人合力拉着向前。尽管人力浩大，发力却参差不齐，整座巨构时不时摇晃欲坠；这般集摇摇欲坠与金碧辉煌、集颤巍衰朽与可怖荣耀于一身的奇观，恰恰如实映照出偶像崇拜外强中干、华而不实的本质。队伍在荒凉中闪耀、在死亡中凯旋向前，一路上时不时有人群冲上前去，扑倒在巨车的轮子底下，转瞬被碾作齑粉，巨车则头也不回地碾过；——另一些人「照着他们的规矩用刀枪割刺自己」，自愧不配死在神像车轮之下，便试图用鲜血染红车辙以求神明垂怜；——他们的亲友眼见汩汩鲜血染红神车与车行之路，竟欢呼喝彩起来，盼着从这番自愿献祭中分沾几分福泽，其狂热——或许也连同其道理——丝毫不亚于天主教信徒仰赖圣布鲁诺（St. Bruno）的苦修、圣露西娅（St. Lucia）的剜目，或圣乌苏拉（St. Ursula）与一万一千名童贞女的殉道——其实照词义解来，那不过是一名唤作「乌恩德西米拉」（Undecimilla）的女子殉道，却被天主教传奇硬生生读成了「一万一千」（*Undecim Mille*）。
+
+紧挨着这幅可怖的景象，一支仪仗队伍缓缓驶来；它的华丽排场，与四周那副肉体与心智生机枯萎败坏的凄惨荒凉形成了绚烂而骇人的对照，那盛大仪仗高耸着、闪烁着、颤巍巍地碾过荒原。一座与其说是凯旋战车、不如说是移动宫殿的庞然巨构，托着神龛里的札格纳特神像，由上千名祭司、献祭者、婆罗门、苦行僧及众人合力拉着向前。尽管人力浩大，发力却参差不齐，整座巨构时不时摇晃欲坠；这般集摇摇欲坠与金碧辉煌、集颤巍衰朽与可怖荣耀于一身的奇观，恰恰如实映照出偶像崇拜外强中干、华而不实的本质。队伍在荒凉中闪耀、在死亡中凯旋向前，一路上时不时有人群冲上前去，扑倒在巨车的轮子底下，转瞬被碾作齑粉，巨车则头也不回地碾过；——另一些人「照着他们的规矩用刀枪割刺自己」，自愧不配死在神像车轮之下，便试图用鲜血染红车辙以求神明垂怜；——他们的亲友眼见汩汩鲜血染红神车与车行之路，竟欢呼喝彩起来，盼着从这番自愿献祭中分沾几分福泽，其狂热——或许也连同其道理——丝毫不亚于天主教信徒仰赖圣布鲁诺（St. Bruno）的苦修、圣露西娅（St. Lucia）的剜目，或圣乌苏拉（St. Ursula）与一万一千名童贞女的殉道——其实照词义解来，那不过是一名唤作「乌恩德西米拉」（Undecimilla）的女子殉道，却被天主教传奇硬生生读成了「一万一千」（Undecim Mille）。
 
 仪仗队继续前行，沿途掺杂着古今一切偶像崇拜共通的混杂仪轨——半是绚烂，半是可怖——口口声声呼求自然却又背叛自然——将鲜花与鲜血拌在一处，轮番把啼哭的婴孩与玫瑰花环抛进神像的车轮底下。
 
@@ -191,6 +197,7 @@ A group of stately Turks were approaching the mosque, at the call of the muezzin
 
 “*That* religion,” replied the stranger, “is not very favourable to those beings, of whom you are the loveliest; it teaches that men shall have different companions in the world of souls; nor does it clearly intimate that women shall ever arrive there. Hence you may see some of these excluded beings wandering amid those stones that designate the place of their dead, repeating prayers for the dead whom they dare not hope to join; and others, who are old and indigent, seated at the doors of the mosque, reading aloud passages from a book lying on their knees (which they call the Koran), with the hope of soliciting alms, not of exciting devotion.”
 ===Chinese===
+
 「再看一次，」陌生人说，「并非所有宗教的仪轨都这般血腥。」她再次举目望去，只见一座土耳其清真寺巍然耸立，尽显穆罕默德教义初传印度教徒之地时的堂皇气象。它高耸着鎏金穹顶、雕花宣礼塔与新月尖顶，极尽东方建筑装饰想象之能事——既轻盈又繁复，既华丽又飘逸，仿佛将全部巧思都挥洒在了心爱的杰作上。
 
 宣礼员（muezzin）的呼唤声中，一群气宇轩昂的土耳其人正走向清真寺。寺周既无大树，也无灌木；它既不向自然借半分树荫，也不借半分点缀；它毫无那种柔和渐变的色调与光影——正是那等色调与光影，将上帝的造物与人类的匠心融为一体以颂扬造物主，并召唤艺事的宏伟创造与自然的天然秀美共赞两者的作者；它孤傲矗立，成为强健双手与高傲心灵独立不倚的造物与象征，恰如眼下前来礼拜的这群人的气派。他们轮廓分明、深沉庄重的面容，威严的衣袍与高大的身躯，与路旁蹲坐着吃一碗糙米的几个可怜印度土人那愚昧的神情、蜷缩的姿态和半裸的邋遢模样形成了鲜明的对比。伊玛莉怀着敬畏与好感望着那些气度不凡的土耳其人，几乎以为他们所信奉的宗教兴许真有些可取之处。谁知就在踏进清真寺门前，他们竟一脚踢开那些毫无冒犯之意、吓得浑身发抖的印度人，朝他们啐唾沫；还用弯刀刀背抽打他们，骂他们是拜偶像的狗，奉真主与先知之名诅咒他们。伊玛莉虽听不见那些咒骂，却被这一幕激得又惊又怒，急忙问他缘故。
@@ -199,7 +206,7 @@ A group of stately Turks were approaching the mosque, at the call of the muezzin
 
 「唉！」伊玛莉哭着说，「他们的宗教既然教人憎恨，这难道不恰恰证明他们的宗教是最坏的么？可是为什么，」她话锋一转，因方才的惊惧而泛红的脸庞上闪烁着奇异而灵动的好奇光芒，「为什么我在他们中间看不见几个装束不同、被你称作女人的更可爱的生灵呢？她们为什么不一起敬拜？莫非她们自己另有一门更温和的宗教么？」
 
-「*那个*宗教，」陌生人答道，「对你们这类——而你正是其中最美的——生灵可并不怎么厚道；它宣称男人在灵魂世界里另有伴侣，也从未明言女人果真能去到那里。因此你能看见，有些被拒之门外的女人徘徊在标示亡者坟茔的石碑间，替那些她们不敢指望团聚的亡灵诵念祷词；另一些年老贫苦的女人，则坐在清真寺门口，高声念着放在膝上的那部书（他们称作《古兰经》）里的章节，指望的不过是讨几文施舍，而非激发什么虔诚。」
+「那个宗教，」陌生人答道，「对你们这类——而你正是其中最美的——生灵可并不怎么厚道；它宣称男人在灵魂世界里另有伴侣，也从未明言女人果真能去到那里。因此你能看见，有些被拒之门外的女人徘徊在标示亡者坟茔的石碑间，替那些她们不敢指望团聚的亡灵诵念祷词；另一些年老贫苦的女人，则坐在清真寺门口，高声念着放在膝上的那部书（他们称作《古兰经》）里的章节，指望的不过是讨几文施舍，而非激发什么虔诚。」
 
 ===Original===
 At these desolating words, Immalee, who had in vain looked to any of these systems for that hope or solace which her pure spirit and vivid imagination alike thirsted for, felt a recoiling of the soul unutterable at religion thus painted to her, and exhibiting only a frightful picture of blood and cruelty, of the inversion of every principle of nature, and the disruption of every tie of the heart.

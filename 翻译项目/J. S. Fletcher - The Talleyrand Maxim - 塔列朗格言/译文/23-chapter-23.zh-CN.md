@@ -82,7 +82,7 @@ Eldrick’s intense curiosity in what was rapidly becoming a fascinating mystery
 “He mentioned them readily enough,” replied the solicitor. “But to go on—Parrawhite mentioned to him, November 23rd last, that he wanted to go to America at once, Murgatroyd told him about bookings. Parrawhite called very early next morning, paid for his passage under the name of Parsons, and went off—en route for Liverpool, of course. So—there you are!”
 
 ===Chinese===
-“日子他张口就来，”这位事务律师答道。“接着往下讲——去年11月23日，帕拉怀特向他提起，说自己想即刻动身去美国，默加特罗伊德给他讲了订票的章程。第二天一清早，帕拉怀特就上了门，用帕森斯的名字付清了船钱，随后便动身了——照自然是取道奔利物浦去的。所以——就是这么回事！”
+“日子他张口就来，”这位事务律师答道。“接着往下讲——去年11月23日，帕拉怀特向他提起，说自己想即刻动身去美国，默加特罗伊德给他讲了订票的章程。第二天一清早，帕拉怀特就上了门，用帕森斯的名字付清了船钱，随后便动身了——自然是取道奔利物浦去的。所以——就是这么回事！”
 
 ===Original===
 “That’s all Murgatroyd could tell?” inquired Byner.

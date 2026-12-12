@@ -1,4 +1,4 @@
-## XXI The Worth of a Name / 第二十一章 名字的价值
+## XXI The Worth of a Name / 第二十二章 名字的价值
 
 ===Original===
 The great house in Park Lane was brilliantly lighted up, and passersby asked themselves what distinguished company Lord Ravenspur was entertaining tonight. Inside the house the master of it all was counting the moments till he should be alone. He was only giving an informal dinner, but the guests numbered upwards of thirty all the same. And now they were disported all over the house. Ravenspur sat in the great hall, with its mosaic floor and wonderful marble pillars. It was one of the show places of London, the envy of many whose means were greater than Ravenspur’s. The veiled lights shone through palm and fern. The sultry evening seemed to be rendered cooler by the murmur of the fountains. It was possible to sit there and see the fish darting hither and thither, so that the effect of being somewhat far away in the seclusion of the woods was complete. A tall, fair woman, marvellously attired, was languidly singing the praises of the place to her host.
@@ -59,6 +59,7 @@ Vera did not appear to be listening. Her beautiful face had a grave look upon it
 
 ===Chinese===
 “瞧你这副郑重其事的模样，”拉文斯珀含笑道，“要是你愿意，我们就到书房去，我还可以抽支雪茄，听听你的高论。来吧。”
+
 ===Original===
 It was cosy enough in the library, and much more inviting of confidences than the stately splendour of the pillared hall. Ravenspur threw himself back in an armchair and lighted a cigar. Then he signified to Vera to proceed. Her lips were trembling now. Something bright and diamond-like twinkled under her lashes.
 
@@ -118,6 +119,7 @@ It was cosy enough in the library, and much more inviting of confidences than th
 
 ===Chinese===
 “哦，您真是叫我太为难了，”薇拉喊道，“可我的路已经清清楚楚。哪怕冒惹您不快的风险，我也不能再留在这里了。现在我就言归正传。临走之前，我要您告诉我，我是谁，我的父母又是谁。”
+
 ===Original===
 “Yes; I think you have a right to know that,” Ravenspur said thoughtfully; “but, if you don’t mind, we will not go into that tonight. It is too late, and the story is too long. Believe me, you will be the happier for asking no questions. There is a dark tragedy behind your young life which is now forgotten, and I am perfectly sure you would bitterly regret it if you stirred the scandal up again. ‘Let sleeping dogs lie,’ Vera. Be content to know that you are of good family, and leave the rest alone.”
 
@@ -140,7 +142,8 @@ The girl’s face grew a shade paler. Her eyes had a suggestion of pain in them 
 Ravenspur was silent for a moment. He had forgotten the little scene which he had witnessed some time ago between Vera and Walter Lance. So that was why she was going. She had given her heart to Walter, and only too late she had discovered that a marriage between them was out of the question.
 
 ===Chinese===
-拉文斯珀一时默然。他这才想起前些日子自己撞见的那一幕——薇拉与沃尔特·兰斯之间那小小的场景。原来她要走，是为了这个缘故。她已把一颗心交给了沃尔特，只是发现得太晚，他们两人之间的婚事根本无从谈起。
+
+拉文斯珀一时默然。他方才倒忘了前些日子自己撞见的那一幕——薇拉与沃尔特·兰斯之间那小小的场景。原来她要走，是为了这个缘故。她已把一颗心交给了沃尔特，只是发现得太晚，他们两人之间的婚事根本无从谈起。
 
 ===Original===
 The same subject was uppermost in Vera’s mind. They were both looking at the same thing from a different point of view; and it seemed to Vera that if Ravenspur’s words meant anything, it meant that she was not even entitled to the name she bore. Every drop of blood appeared to have left her heart. She stood there, white and breathless. Yet, amidst all her storm of thoughts, one dominant idea possessed her. The time had come to strike now. There must be no further delay. She must leave the house. She must go out into the world to get her own living. She would stay here no longer under these shameful conditions.

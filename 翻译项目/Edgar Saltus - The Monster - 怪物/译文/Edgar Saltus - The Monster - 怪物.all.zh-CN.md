@@ -19,10 +19,10 @@ He smiled too.
 On the door came a tap, rapid and assured. A page entered, the preoccupation of the tip in his face, in his hand a platter of letters.
 The man, taking the letters, dismissed him.
 ===Chinese===
-“这么说来，”她开了口，随即顿住。一个微笑替她补全了这句话。
+「这么说来，」她开了口，随即顿住。一个微笑替她补全了这句话。
 他也微笑。
-“是啊，蕾拉，谁都看得出来：无论我把你搂得多紧，也永远搂不够。”
-“我也是！被你搂一辈子都愿意。”
+「是啊，蕾拉，谁都看得出来：无论我把你搂得多紧，也永远搂不够。」
+「我也是！被你搂一辈子都愿意。」
 门上响起一记敲击，急促而笃定。一个小听差走了进来，满脸心思都悬在赏钱上，手里托着一盘信件。
 男人接过信，把他打发走了。
 
@@ -34,12 +34,12 @@ He looked at his watch. “The launch from the yacht will be here shortly.”
 “Only what?”
 “I am in love with you, not with hotels.”
 ===Chinese===
-“奥格斯顿小姐，”他接着念，“你父亲寄来的，这家伙。这是他最后一次那样称呼你了。奥格斯顿小姐，”他又念了一遍，“我看是西尔弗斯泰尔斯家的。格里安·弗普兰克。给我只有一封。”
-他看了看表。“艇上的小艇一会儿就到。”
-“我们什么时候动身？”
-“随你喜欢。马克萨斯群岛（the Marquesas）跑不了。博拉博拉岛（Bora-Bora）也一样，我们几时到，它几时都是老样子。只是——”
-“只是什么？”
-“我爱上的是你，不是旅馆。”
+「奥格斯顿小姐，」他接着念，「你父亲寄来的，这家伙。这是他最后一次那样称呼你了。奥格斯顿小姐，」他又念了一遍，「我看是西尔弗斯泰尔斯家的。格里安·弗普兰克。给我只有一封。」
+他看了看表。「艇上的小艇一会儿就到。」
+「我们什么时候动身？」
+「随你喜欢。马克萨斯群岛（the Marquesas）跑不了。博拉博拉岛（Bora-Bora）也一样，我们几时到，它几时都是老样子。只是——」
+「只是什么？」
+「我爱上的是你，不是旅馆。」
 
 ===Original===
 “Let us go then. There will be a moon tonight?”
@@ -49,12 +49,12 @@ In pronouncing the *u* in his name her mouth made the sketch of a kiss.
 “You would not wish it to?” he asked.
 “When I die, perhaps, and even then only to be continued hereafter. Heaven would not be heaven without you.”
 ===Chinese===
-“那我们走吧。今晚会有月亮吧？”
-“一轮新月，一个蜜月，一个开了头的蜜月。”
-“格里安！说得好像它会有完似的！”
+「那我们走吧。今晚会有月亮吧？」
+「一轮新月，一个蜜月，一个开了头的蜜月。」
+「格里安！说得好像它会有完似的！」
 念他名字里那个 *u* 音时，她的唇形勾出一个吻的轮廓。
-“你不愿它有完？”他问。
-“等我死的时候吧，也许；即便那时，也只是换个地方续下去。没有你，天堂也不成其为天堂。”
+「你不愿它有完？」他问。
+「等我死的时候吧，也许；即便那时，也只是换个地方续下去。没有你，天堂也不成其为天堂。」
 
 ===Original===
 She spoke slowly, with little pauses, in a manner that differed from his own mode of speech, which was quick and forceful.
@@ -67,9 +67,9 @@ Verplank, with a gesture that was familiar to him, closed and opened a hand.
 她说话缓慢，带着小小的停顿，与他的说话方式迥异——他语速快，斩钉截铁。
 弗普兰克转向那封写给他、此刻仍拿在他手里的信。他不曾拆开，便把它撕成长长的细条。从印戳他知道，那不过是无关紧要的函件；然而在此刻，这一举动仿佛是对她那句话的回答，足以表明除她之外，他对万事万物、对一切人等何等全然漠然。事后，她怀着一种绵延无尽的悔恨，只愿他当时对她那些信也如法炮制。
 不过她当时满心欢喜，笑了。
-“格里安，你确实爱我，可我不免想问：你爱我爱得可有我爱你那样绝对？”
+「格里安，你确实爱我，可我不免想问：你爱我爱得可有我爱你那样绝对？」
 弗普兰克做了一个他惯常的手势，一只手握拢又张开。
-“我不知道。但我想你爱我不会比我爱你更彻底，我却确实知道：于我，你是独一无二的那一个。”
+「我不知道。但我想你爱我不会比我爱你更彻底，我却确实知道：于我，你是独一无二的那一个。」
 
 ===Original===
 Leilah moved to where he stood.
@@ -80,11 +80,11 @@ Leilah moved to where he stood.
 “Yes, lilies, plenty of lilies; and pineapples; and the sound of your voice.”
 ===Chinese===
 蕾拉走到他站的地方。
-“格里安，你于我也是。你是唯一的。”她又凑近了些，抬起双手，搭上他的肩头。“告诉我，你要离开很久吗？”
-“一两个钟头。对了，你愿意在晚饭前动身吗？”
-“愿意。”
-“那我们就在船上用晚餐。有什么你特别想要的吗？”
-“有，百合，好多好多的百合；还有菠萝；还有你说话的声音。”
+「格里安，你于我也是。你是唯一的。」她又凑近了些，抬起双手，搭上他的肩头。「告诉我，你要离开很久吗？」
+「一两个钟头。对了，你愿意在晚饭前动身吗？」
+「愿意。」
+「那我们就在船上用晚餐。有什么你特别想要的吗？」
+「有，百合，好多好多的百合；还有菠萝；还有你说话的声音。」
 
 ===Original===
 Lifting her hands from his shoulders to his face, she drew it to her own. Their lips met longly. With the savour of her about him, Verplank passed out.
@@ -112,8 +112,8 @@ She had been seated, bathing her head with cologne. Now fear, helplessness, the 
 最终，当她已不知自己是谁；当她只意识到一个客观的自我正在黑暗中与无形与虚空搏斗；当生命与光明随之归来时，她已倒在地板上，那怪物正俯身窥视着她。
 她不认它，否认它。可她身旁的地板上正摊着那几封信。那是它的巢穴。它是从信里窜出来的，还将永远从信里窜出来窥伺她，用那双摧心蚀骨的眼睛逼她发疯，除非——
 她撑起双手双膝，又从跪姿站起。摔得浑身作痛，头也突突直跳。想到嗅盐、或是她备着的一点古龙水兴许管用，她便到隔壁房间取了来。她发觉用处不大，不过渐渐地理智清楚些了，不多时，她已在思量那个隐然浮现的可能。
-在某些境况下，灵魂是会习惯怪物的。它总得与不得不相处的东西处得像在自己家里。她的灵魂，她想，或许也能。可这念头刚起，她就知道自己永远不能。她知道，即便她能在白昼侥幸对这东西视而不见，一到夜里它也会爬到她跟前，坐在她身边，扯她的衣袖，把她弄醒，喊道：“看着我！”
-它会冲她喊，直到她冲它喊出来。那时，它必然把她杀死。
+在某些境况下，灵魂是会习惯怪物的。它总得与不得不相处的东西处得像在自己家里。她的灵魂，她想，或许也能。可这念头刚起，她就知道自己永远不能。她知道，即便她能在白昼侥幸对这东西视而不见，一到夜里它也会爬到她跟前，坐在她身边，扯她的衣袖，把她弄醒，喊道：「看着我！」
+它会冲她喊，直到她冲他喊出来。那时，它必然把她杀死。
 她原本坐着，用古龙水浸着额头。此刻，恐惧与无助，以及对二者的自觉，一并攫住了她。它们驱策她行动。她站起身，环视房间。满室花影天光，房间一言不发。外面是海。海在召唤她。它告诉她，乘一叶划艇便可随波漂去，就此失踪；它告诉她，当夜她可以从游艇上一跃而下。蓝色的浩渺，高高的白浪，细细的紫红涟漪，都在殷勤相邀。
 
 ===Original===
@@ -129,7 +129,7 @@ Trembling still, she got up, went to the telephone, and attempted to speak. At f
 她朝窗外望去。下方，临海的地方，一辆汽车正驶过。那嗡嗡声提示着她，出走的念头油然而生——逃往某个足以吞没她的去处，如波涛一样确凿。她迟疑地思量着。可再没有别的了。况且，要走就得立刻走。
 她转过身，穿过房间，俯身拾起信件，在桌前坐下。她把信装进另一只信封，封面写上弗普兰克收。写他名字时她的手抖着，墨水在纸上滴落点点。她想吸干墨迹，反而抹成一团污渍。
 她仍在发抖，起身走到电话机前，想要开口。起初她撑不住，说不出话，便靠在墙上。做这样一件事，看来不可能是她做得出来的。可她明白，她必须。终于，她奋力开了口。
-“下一班火车几点离开圣迭戈（San Diego）？等一下。叫我的仆人来见我；我的仆人，对，还有——还有叫一辆汽车。”
+「下一班火车几点离开圣迭戈（San Diego）？等一下。叫我的仆人来见我；我的仆人，对，还有——还有叫一辆汽车。」
 
 ===Original===
 Again she leaned against the wall. The room had become intolerable. Into the languors of the air a suffocation had entered, and it was unconsciously, in a condition semi-somnambulistic that she found herself considering the pink of the ceiling, then the rose-leaves woven in the green of the carpet, the dull red of the table-cover, the darker red of a tassel, the tall vase that stood on the table and in which were taller lilies.
@@ -155,11 +155,11 @@ Verplank, who had turned on his heel, turned back.
 “What?”
 ===Chinese===
 他没有留意。他唯一留意到的是蕾拉不在了。她在楼下，他对自己说。于是，恰如她方才唤来仆人那样，他也唤来了自己的。
-“罗伯茨（Roberts），”他随即对一名男仆说，“去找弗普兰克夫人。然后把我的东西收拾齐。我们即刻动身。”
+「罗伯茨（Roberts），」他随即对一名男仆说，「去找弗普兰克夫人。然后把我的东西收拾齐。我们即刻动身。」
 男仆打量了主人片刻，随即客气而木然地说：
-“弗普兰克夫人已经走了，先生。”
+「弗普兰克夫人已经走了，先生。」
 弗普兰克本已转身要走，闻言又转了回来。
-“什么？”
+「什么？」
 
 ===Original===
 “The hotel is full of it, sir. When I found that Mrs. Verplank was leaving, I﻿—”
@@ -169,12 +169,12 @@ Then, for a moment, the master considered the man. At the simple statement his m
 But Leilah was still too near, her caresses were too recent for him to be able to realise that she had actually gone, and the fact that he could not realise it disclosed itself in those words which all have uttered, all at least before whom the inexplicable has sprung:
 “It is impossible!”
 ===Chinese===
-“旅馆里都在传这件事，先生。我发现弗普兰克夫人要走的时候，我——”
-“什么！”弗普兰克又惊又怒，重复了一遍。
-“弗普兰克夫人乘的是特快列车，先生。是办事员告诉我的。”
+「旅馆里都在传这件事，先生。我发现弗普兰克夫人要走的时候，我——」
+「什么！」弗普兰克又惊又怒，重复了一遍。
+「弗普兰克夫人乘的是特快列车，先生。是办事员告诉我的。」
 这回轮到主人打量男仆片刻。这句平平淡淡的话，已让他的头脑变成风暴中的海。一阵旋风把他的思绪抛来掷去。
 可蕾拉还太切近，她的爱抚还太新鲜，他无法意识到她真的走了。这份无法意识，泄在了那句话里——人人说过的那句话，至少，凡有不可思议之事当面跳出的，人人都说过：
-“这不可能！”
+「这不可能！」
 
 ===Original===
 “Yes, sir, it does seem most unusual.”
@@ -184,7 +184,7 @@ But there are certain hypotheses which certain intellects decline to stomach. Ye
 The latter, Effingham Verplank, had been a great catch, and a great beau. His charm had been myrrh and cassia﻿—and nightshade, as well﻿—to many women, among others to an aunt of Leilah, Hilda Hemingway, whose husband had called him out, called him abroad, rather, where the too charming Verplank waited until Hemingway fired, and then shot in the air. He considered that the gentlemanly thing to do. He was, perhaps, correct. But perhaps, too, it was hardly worth while to go abroad to do it. Yet, however that may be, the attitude of the injured husband, while no doubt equally correct, was less debonair. He obtained a divorce.
 The matter created an enormous scandal, in the sedater days when New York society was a small and early family party and scandals were passing rare. But, like everything else, it was forgotten, even, and perhaps particularly by the parties directly concerned. Hemingway married again; the precarious Hilda married also; the too charming Verplank vacated the planet, and his widow went a great deal into the world.
 ===Chinese===
-“是的，先生，这看上去确实很不寻常。”
+「是的，先生，这看上去确实很不寻常。」
 弗普兰克这话说给自己的成分多于说给男仆。他怔立片刻，沉溺于人类最徒劳的一桩营生里：解一个谜，而这谜唯一的俄狄浦斯（Oedipus）是时间。
 刹那间，一切想得到的缘由都在他眼前舞过，又纷纷消散。他告诉自己，蕾拉的失踪也许是一场捉迷藏，很快便会收场。可他清楚她决不会闹这种孩子气。随即他断定是仆人弄错了，她此刻正在艇上。若不然，那她显然是疯了，再不然——
 但总有些假说，是某些头脑拒绝下咽的。然而，她父亲的那封信重回心头，他倒真的思量起一种可能：她也许是因他独身岁月里的某个秘密而走的。任何事都可能被歪曲。这些秘密本身并不怎么阴暗，可经她父亲一一道出，便可能被渲染得形同地狱；而由这个男人来做，不但是再合适不过的人选，他也有这样做的动机。他向来敌视弗普兰克，这位被撇下的新郎当时感到，这份敌意不是冲他来的，而是冲他父亲去的。
@@ -204,7 +204,7 @@ Matlack Ogston ignored Verplank’s letter as invariably he had ignored Verplank
 母亲去世时，蕾拉还在育婴室的年纪。父亲此后把她丢给仆人和家庭女教师，她难得见他一面。偶尔见到，他也全然当她不存在。这是他的一贯做派。对那位要命的弗普兰克的儿子，他也同样全然视若无睹。
 作为补偿——也可能是为了添乱——那男孩的母亲对蕾拉始终报以那种甜美的嘉许微笑，那微笑曾取悦过整个世界——也就是说，整个世界，唯独除外那些不在她的世界里的。蒙她取悦的有阿灵顿家（Arlington）的两位小姐，一对美人，姐姐维奥莱特是蕾拉最亲密的朋友。
 那是在纽波特，在维奥莱特与西尔弗斯泰尔斯的婚礼上——那年轻英国人从欧洲一路追随她而来，婚后又立刻带她回了欧洲；正是在那场典礼上，蕾拉做伴娘，弗普兰克做傧相，正是在那时，两人都察觉了同一个心愿。他们觉得彼此生来就是要相爱的，要爱到永远，永远。永远！——在这个万物必有尽、且真有尽的世界里。可那份热切已攫住了他们。蕾拉给父亲写信。弗普兰克也给他写了信。
-马特拉克·奥格斯顿对弗普兰克的信置之不理，一如既往地无视弗普兰克其人。女儿的信他当即退回，信面上潦草地涂着一个字。那个字是“不”。
+马特拉克·奥格斯顿对弗普兰克的信置之不理，一如既往地无视弗普兰克其人。女儿的信他当即退回，信面上潦草地涂着一个字。那个字是「不」。
 
 ===Original===
 Interests more commonplace had meanwhile transported Verplank from Newport to San Francisco. Informed of the veto, which to Leilah was an incentive and to him an affront, he had wired her to meet him at Coronado, this resort in Southern California which together they had been preparing to leave.
@@ -219,7 +219,7 @@ In that query was the riddle which impotently Verplank was trying to solve. With
 这还是不到一个钟头之前的事。此刻，那个世界像个肥皂泡，倏地破了。
 可是，为什么？
 这个问题里，正是那道弗普兰克正徒劳求解的谜。他猛地抓住一个可能的答案，转向仆人：
-“罗伯茨，去叫一辆汽车。要是弗普兰克夫人不在艇上，我就包一列专车，追上去。”
+「罗伯茨，去叫一辆汽车。要是弗普兰克夫人不在艇上，我就包一列专车，追上去。」
 
 ===Original===
 “Yes, sir. Shall you wish me to go with you?”
@@ -227,8 +227,8 @@ In that query was the riddle which impotently Verplank was trying to solve. With
 ---
 But Leilah did not return. Nor did the special, in which Verplank followed, overtake her. The first intelligence of her that reached him was the announcement of her engagement to another man.
 ===Chinese===
-“是，先生。您要我跟您去吗？”
-“不，你留在这儿，等我的消息。弗普兰克夫人随时可能回来。”
+「是，先生。您要我跟您去吗？」
+「不，你留在这儿，等我的消息。弗普兰克夫人随时可能回来。」
 ---
 然而蕾拉没有回来。弗普兰克乘专车追去，也没能追上她。他得到关于她的第一个消息，是她与另一个男人订婚的公告。
 
@@ -425,7 +425,7 @@ Delicately Aurelia raised a fork. “I shall have my own affairs to attend to.�
 Buttercups stabbed at his plate. “I, too, may have business of my own.”
 
 ===Chinese===
-「那个讨厌的德·弗雷努婆娘在跟你调情呢，欧防风（Parsnips，意为「欧防风」）。别不承认。我不怪她。你长得太俊了。等我们结了婚——要是真结得成的话——我要你戴上面纱。除了封闭的马车，你哪儿也不许去。对，还得派个高大肥胖、身强力壮的女人看着你。」
+「那个讨厌的德·弗雷努瓦婆娘在跟你调情呢，欧防风（Parsnips）。别不承认。我不怪她。你长得太俊了。等我们结了婚——要是真结得成的话——我要你戴上面纱。除了封闭的马车，你哪儿也不许去。对，还得派个高大肥胖、身强力壮的女人看着你。」
 那青年一脸福相地端详她。「这件事你来干不行吗？」
 奥蕾莉亚优雅地举起叉子。「我自有我的事要操心。」她小口啃了一下。「眼下手里就已经有几桩了。」
 巴特卡普斯戳着自己的盘子。「我，说不定也有自己的生意。」
@@ -586,7 +586,7 @@ She had cited the book at the dinner table but, at the time, distracted by Marie
 「斯宾塞-普尔先生和夫人（Spencer-Poole）！」
 「你是说，」蕾拉答道，「我是不是天主教徒？不是，我是圣公会教徒。不过我的见解，恐怕并不正统。我已经走到这一步：完全信 the Vidya 了。」
 晚餐桌上她引过这本书，但当时坦皮斯特被玛丽·德·弗雷努瓦分了神，没有听见；此刻他一听便叫了起来。
-「the Vidya！什么不好是！怎么不是《奥义书》（the Upanishads）？」
+「the Vidya！什么不好信！怎么不信《奥义书》（the Upanishads）？」
 
 ===Original===
 A servant announced:
@@ -768,7 +768,7 @@ Then at once to Barouffski, to Mustim Pasha, to the Helley-Quetgens, to others t
 ===Chinese===
 「啊，可是你要知道，」奥蕾莉亚懒懒地插嘴，「天真少女我当腻了。天真少女理应处在不停的惊奇之中，那太累人了。」
 尽管如此，她仍拖着巴特卡普斯，挪到一个角落里，法尔内塞随即也跟了过去。
-于是，年轻的男爵夫人立刻向巴罗夫斯基、向穆斯提姆帕夏、向埃利-凯特根一家、向站在近旁的其他人，讲起一小段闲话，一则片刻之前才有人捎给她的传闻：故事的女主角是当红的某位高等交际花，男主角据报信人所说则是个无名氏；一桩当着全巴黎——准确地说，当着那天碰巧在赛马场的全巴黎——犯下的暴行；一出趣剧：女主角突然冲上大看台前的*pelouse*（内场草坪），用阳伞往男主角头上敲了一记，正要敲第二记时，男主角伸出双臂钳住她的双臂，在满场喝彩声中，隔着面纱吻了她，就此防止了第二记殴打；随后他放开那位女士，举帽为礼，扬长而去。
+于是，年轻的男爵夫人立刻向巴罗夫斯基、向穆斯提姆·帕夏、向埃利-凯特根一家、向站在近旁的其他人，讲起一小段闲话，一则片刻之前才有人捎给她的传闻：故事的女主角是当红的某位高等交际花，男主角据报信人所说则是个无名氏；一桩当着全巴黎——准确地说，当着那天碰巧在赛马场的全巴黎——犯下的暴行；一出趣剧：女主角突然冲上大看台前的*pelouse*（内场草坪），用阳伞往男主角头上敲了一记，正要敲第二记时，男主角伸出双臂钳住她的双臂，在满场喝彩声中，隔着面纱吻了她，就此防止了第二记殴打；随后他放开那位女士，举帽为礼，扬长而去。
 
 ===Original===
 “Was it you, Barouffski?” Mme. de Fresnoy, the narrative at an end, inquired. “Was it?”
@@ -841,7 +841,7 @@ The information, tolerably consoling, was placed before her by a young Jew who, 
 
 Leilah, repelled yet beguiled, succumbed. The Jew was retained and in a wretched inn her things were unpacked. At once a rain of days began, long, loveless days in which she tried to starve her thoughts into submission and bear the cross that had been brought.
 ===Chinese===
-与此同时，在洛杉矶被引错了方向的弗普兰克到了旧金山。他在那里得知，当天早晨最后一刻，有三名女子登上了开往萨摩亚的邮船；又得知这几名女子中居中的那个身影，投出的——或似乎投出的——正是蕾拉的侧影。于是他电召自己的游艇，扬帆追赶。不料酒生意外，邮船先他抵达萨摩亚。等弗普兰克赶到，船已开走。他继续追赶，驶入南方海域。在那里，误会终被揭穿，希望一时间弃他而去，他在墨尔本登岸，殊不知内华达那座刀法至为精妙的法院，正把他从妻子身上截除下去。
+与此同时，在洛杉矶被引错了方向的弗普兰克到了旧金山。他在那里得知，当天早晨最后一刻，有三名女子登上了开往萨摩亚的邮船；又得知这几名女子中居中的那个身影，投出的——或似乎投出的——正是蕾拉的侧影。于是他电召自己的游艇，扬帆追赶。不料陡生意外，邮船先他抵达萨摩亚。等弗普兰克赶到，船已开走。他继续追赶，驶入南方海域。在那里，误会终被揭穿，希望一时间弃他而去，他在墨尔本登岸，殊不知内华达那座刀法至为精妙的法院，正把他从妻子身上截除下去。
 
 在此等大事上，内华达的法律规定：手术双方之一须在本州居住满六个月。但在州府卡森城——这座硬是把新英格兰村庄的清教面貌叠加在马来港口的恶习之上的城市——蕾拉却得知，如此严苛的法令，并非为她这样的人生而设。
 
@@ -1261,7 +1261,7 @@ Verplank, seating himself, answered:
 ===Chinese===
 在随之而来的寂静里，弗普兰克挪到维奥莱特坐的地方。
 她微笑着，一言不发，把手伸给他，指了指身边的一个座位。随后，她举起一把折扇，悄声道：
-「魔王！你干了什么？你从哪儿冒出来的？来巴黎多久了？」
+「恶魔！你干了什么？你从哪儿冒出来的？来巴黎多久了？」
 弗普兰克落了座，答道：
 
 ===Original===
@@ -1271,7 +1271,7 @@ From behind the fan, Violet asked:
 Verplank folded his gloved hands. “That is what I am here to find out.”
 
 ===Chinese===
-「今天早上到的。我怎么就成了魔王？」
+「今天早上到的。我怎么就成了恶魔？」
 维奥莱特从扇子后面问：
 「你对蕾拉做了什么？她为什么离开你？」
 弗普兰克把戴着手套的双手交叠起来。「这正是我来这里要查明的。」
@@ -1285,7 +1285,7 @@ Violet Silverstairs furled her fan, looked at him, looked away, looked about the
 ===Chinese===
 「你是要告诉我，你居然不知道！」
 「我一点头绪也没有——除非是因为那位『某某伯爵』。」
-维奥莱特·西尔弗斯泰尔斯收拢折扇，看看他，又把目光移开，环顾整个房间。房间一头，她丈夫由德·茹瓦耶兹、坦皮斯特、德·弗雷努瓦和其余众人陪着刚刚进来；另一头，那位罗马尼亚人君临一切。在一位伴奏者*en sourdine*（弱音衬托）的支持下，他把音响聚拢又驱散，凝集出一阵阵音符的闪电，闪电后面落下回声的阵雨。片刻之后，他重拾一段搁下的节拍，抚弄出一段广板，甜美无限，在终曲的慵懒中沉沉晕去。随即，在一阵「好」的低语、戴手套的双掌的掌声和一声「Bis!」（再来一遍）中，他把琴和弓高举过头，向公爵夫人深深折腰，长发像一面纱幕垂落在身前。
+维奥莱特·西尔弗斯泰尔斯收拢折扇，看看他，又把目光移开，环顾整个房间。房间一头，她丈夫由德·茹瓦耶兹、坦皮斯特、德·弗雷努瓦和其余众人陪着刚刚进来；另一头，那位罗马尼亚人君临一切。在一位伴奏者*en sourdine*（弱音衬托）的支持下，他把音响聚拢又驱散，凝集出一阵阵音符的闪电，闪电后面落下回声的阵雨。片刻之后，他重拾一段搁下的节拍，抚弄出一段广板，甜美无限，在终曲的慵懒中沉沉晕去。随即，在一阵「好」的低语、戴手套的双掌的掌声和一声「再来一遍！」（Bis!）中，他把琴和弓高举过头，向公爵夫人深深折腰，长发像一面纱幕垂落在身前。
 「他也许还会再演奏，」维奥莱特说。「我想跟你谈谈。我们去隔壁房间吧。」
 
 ===Original===
@@ -1344,7 +1344,7 @@ The Silverstairs and Verplank approached. Meanwhile, from the diva’s mouth, no
 
 ===Chinese===
 「我很乐意，」弗普兰克答道。他转向西尔弗斯泰尔斯。「我住在里兹（the Ritz）。明天中午到那儿来找我，有空吗？让我带你去哪儿吃顿午饭。」
-西尔弗斯泰尔斯夫人笑了，用了一句美国黑人的俗话：「你可别拿火鸡哄我。」「得啦！」弗普兰克正要抗议，她叫道。「反正我也去不成。」
+西尔弗斯泰尔斯夫人笑了，用了一句美国黑人的俗话：「你可没提请我吃火鸡呀。」弗普兰克正要抗议，她叫道：「得啦！反正我也去不成。」
 从那边沙龙里传来一个女人的嗓音，清亮而丰润，用一副妖冶的女低音，演唱着一首爱与激情的歌。
 西尔弗斯泰尔斯夫妇和弗普兰克走近前去。与此同时，从那位名伶的口中，音符像着火的蛇一样窜出。热忱步步高涨，咏叹调层层展开，一路攀升，拖曳着诸如*amore*、*speranza*、*morir*（爱、希望、死亡）这样的词。一阵残暴的气息掠过。空气变得充盈着种种气味，女人的香水和男人的欲望在其中交混。咏叹调还在攀升，它给空气着了色，像一盏魔术灯，投射出种种欢愉的幻象，帝王的、太古的，沿着闪闪发光的音阶冉冉上升。
 
@@ -1380,7 +1380,7 @@ The two men were lunching at Voisin’s.
 The charming resort which, since the passing of Véry, of Véfour and the Maison Dorée, has become the ultimate refuge of the high gastronomic muse of Savarin and of Brisse was, on this forenoon, filled with its usual clientele:﻿—old men with pink cheeks, young women with ravishing hats, cosmopolitan sportsmen, ladies of both worlds, assortments of what Paris calls High Life and pronounces Hig Leaf.
 Without, a fog draped the windows, blurred the movement of the street, transforming it into a cinematograph of misty silhouettes. But within, the brilliant damask, the glittering service, the studied excellence of everything, produced an atmosphere of wealth and ease.
 ===Chinese===
-“我们这样的人太多了。”第二天，弗普兰克发觉自己对西尔弗斯泰尔斯这样说。
+「我们这样的人太多了。」第二天，弗普兰克发觉自己对西尔弗斯泰尔斯这样说。
 两人正在瓦赞餐厅（Voisin’s）用午餐。
 自从韦里（Véry）、韦富尔（Véfour）和金屋餐厅（Maison Dorée）相继谢幕之后，这家迷人的去处便成了萨瓦兰（Savarin）与布里斯（Brisse）那崇高的美食缪斯的最后庇护所。这个上午，店里照例坐满了它的老主顾：——粉颊的老头儿，帽子摄人心魄的年轻女人，世界主义的运动家，两个世界里的太太们，还有巴黎人所谓的 High Life（上流社会）、念出来却成了 Hig Leaf 的那一路人物。
 外面，雾气蒙住窗子，把街上的动静晕成一片，化作一台放映着雾影幢幢人形的电影机。里面，鲜亮的锦缎、熠熠的银器、处处刻意经营的精美，营造出一种富足而安适的气氛。
@@ -1394,10 +1394,10 @@ The suggestion, penetrating the earl’s placidity, punctured it. He threw back 
 Silverstairs puffed at his cigar. His placidity now was reforming itself.
 ===Chinese===
 西尔弗斯泰尔斯灌下一杯夏布利（Chablis），若有所思地点起一支雪茄。可沉思本非他的长项。他是这个姓氏的第二十代传人，高壮结实，稻草色头发，蓝眼睛，砖红色的皮肤，一副憨直平和的相貌。此刻他心里正回味着艾西斯河（the Isis）上的旧事，以及当年在河上同驳船夫的几场交手。
-“要知道，”他终于开口，“我要是你，就径直走上去，一拳把他撂倒。”
-弗普兰克点头。“说得是。可要是抢走的是你老婆，就不一样了。”
-这话刺穿了伯爵的平和，把那层平和捅了个窟窿。他猛地仰起头。“老天！他要是敢，我就杀了他。”
-“瞧见没有！”
+「要知道，」他终于开口，「我要是你，就径直走上去，一拳把他撂倒。」
+弗普兰克点头。「说得是。可要是抢走的是你老婆，就不一样了。」
+这话刺穿了伯爵的平和，把那层平和捅了个窟窿。他猛地仰起头。「老天！他要是敢，我就杀了他。」
+「瞧见没有！」
 西尔弗斯泰尔斯抽着雪茄。他的平和此刻正重新聚拢成形。
 
 ===Original===
@@ -1408,12 +1408,12 @@ Silverstairs filled his mouth with smoke. Longly, with an air of considering the
 “What can I do?” Verplank with an uplift of the chin repeated. “Why, if only for the manner in which he acted last night﻿—”
 “I know,” Silverstairs interrupted. “The missis told me. He behaved like a fidgety Frenchman. I grant you that. But there were no words, nothing that you could put a finger on.”
 ===Chinese===
-“是，”他答道，“可话又说回来，他得到你那位，是在她离婚之后。为这个你不能约他决斗。”
-“饶是这样，我们中间总是多出了一个人。”
+「是，」他答道，「可话又说回来，他得到你那位，是在她离婚之后。为这个你不能约他决斗。」
+「饶是这样，我们中间总是多出了一个人。」
 西尔弗斯泰尔斯含了满口的烟，慢条斯理、一副权衡局势的样子把它吐出来。然后他说：
-“这就是我所谓的该死的尴尬。可你究竟能怎么办呢？”
-“我能怎么办？”弗普兰克扬了扬下巴，重复道。“嗨，单凭他昨晚的做派——”
-“我知道，”西尔弗斯泰尔斯打断他，“我太太跟我说了。他表现得像个坐立不安的法国人。这个我认。可没说破一个字，没有什么你能指得出来的。”
+「这就是我所谓的该死的尴尬。可你究竟能怎么办呢？」
+「我能怎么办？」弗普兰克扬了扬下巴，重复道。「嗨，单凭他昨晚的做派——」
+「我知道，」西尔弗斯泰尔斯打断他，「我太太跟我说了。他表现得像个坐立不安的法国人。这个我认。可没说破一个字，没有什么你能指得出来的。」
 
 ===Original===
 Through an adjacent door a man strolled in. He had his hat on and in one gloved hand he held a thin umbrella of which the handle was studded with gold nails. With the other hand he smoothed a black moustache. Through a monocle he was surveying the room. He looked careless and cynical.
@@ -1424,11 +1424,11 @@ The latter raised his hat to Verplank, confided it to the maître d’hôtel, ga
 “Thanks,” he said in an interval of these operations. “I see you have breakfasted. If you don’t mind my eating while you smoke﻿—”
 ===Chinese===
 一扇侧门里踱进来一个男人。他戴着帽子，一只戴手套的手里拈一把细伞，伞柄上钉着金钉；另一只手捻着黑髭。他透过单片眼镜扫视餐厅，一副漫不经心、玩世不恭的样子。
-一名 maître d’hôtel（侍者领班）恭敬地上前招呼他。他不理那人，朝西尔弗斯泰尔斯挥了挥伞。
-西尔弗斯泰尔斯挥手作答，转向弗普兰克。“是德·弗雷努瓦。他能让咱们把是非摆正。请他过来坐吧。”
+一名侍者领班（maître d’hôtel）恭敬地上前招呼他。他不理那人，朝西尔弗斯泰尔斯挥了挥伞。
+西尔弗斯泰尔斯挥手作答，转向弗普兰克。「是德·弗雷努瓦。他能让咱们把是非摆正。请他过来坐吧。」
 他起身迎接这位巴黎人，请他入座，把弗普兰克介绍给他，说话用的是法语，口音直白得近乎野蛮，德·弗雷努瓦似乎还听得津津有味。
 后者向弗普兰克举了举帽，把帽子托付给侍者领班，伞也一并交了，另一名侍者则为他拉过一把椅子。
-“多谢，”他在这一连串动作的间隙说，“看得出二位已经用过了。你们抽烟、我吃东西，不介意吧——”
+「多谢，」他在这一连串动作的间隙说，「看得出二位已经用过了。你们抽烟、我吃东西，不介意吧——」
 
 ===Original===
 Seating himself he turned to the waiter, a man short and stout, completely bald, with large dyed whiskers and an air of repressed satisfaction.
@@ -1439,11 +1439,11 @@ Again the waiter bowed. But behind the oleaginousness of his speech a severity h
 But now, in fluent French, Verplank was addressing de Fresnoy. “Silverstairs and I have been having an argument. In your quality of Parisian, will you tell us whether a man can have another out for looking impertinently at him?”
 ===Chinese===
 他落了座，转向那侍者——一个矮胖汉子，头全秃了，两颊蓄着染黑的大连鬓胡，一副按捺着的得意。
-“听着，莱奥波德（Léopold），把我的话记牢。第一，别打算告诉我该吃什么。听见没有？好！再听着。一打奥斯滕德牡蛎（Ostendes），一份煎蛋卷，一只梨。别的不要。一星面包屑也不要。对，再来点瓦尔泉水（Eau de Vals）。*Allez!*（快去！）
-莱奥波德躬身。“遵命，男爵先生。能侍奉男爵先生、上男爵先生屈尊愿意想用的东西，是在下的荣幸。”
+「听着，莱奥波德（Léopold），把我的话记牢。第一，别打算告诉我该吃什么。听见没有？好！再听着。一打奥斯滕德牡蛎（Ostendes），一份煎蛋卷，一只梨。别的不要。一星面包屑也不要。对，再来点瓦尔泉水（Eau de Vals）。*Allez!*（快去！）」
+莱奥波德躬身。「遵命，男爵先生。能侍奉男爵先生、上男爵先生屈尊愿意想用的东西，是在下的荣幸。」
 侍者又躬了一躬。可在那套油滑的客气话背后透出一种严峻，暗示在这片美食家的禁苑里，这样的点法实在有失身份。
-“这两位先生呢？”他又补一句，眼睛从弗普兰克移到西尔弗斯泰尔斯，“咖啡？利口酒？”
-这时弗普兰克已用流利的法语对德·弗雷努瓦说起话来。“西尔弗斯泰尔斯和我正争一件事。以您巴黎人的资格，可否告诉我们：一个人因别人无礼地盯着他看，就能约人决斗吗？”
+「这两位先生呢？」他又补一句，眼睛从弗普兰克移到西尔弗斯泰尔斯，「咖啡？利口酒？」
+这时弗普兰克已用流利的法语对德·弗雷努瓦说起话来。「西尔弗斯泰尔斯和我正争一件事。以您巴黎人的资格，可否告诉我们：一个人因别人无礼地盯着他看，就能约人决斗吗？」
 
 ===Original===
 De Fresnoy adjusted his collar, patted his neckcloth. “But certainly, most assuredly. To look impertinently at a man constitutes an attack on his self esteem, which in itself is an integral part of his moral wealth. To omit to return a man’s bow, to neglect to take his proffered hand, to regard him in an offensive manner, are one and all so many assaults on his dignity.”
@@ -1453,12 +1453,12 @@ De Fresnoy, as he spoke, made a gesture, a wide movement of the arm which indica
 “It is Barouffski,” Silverstairs, with some idea that de Fresnoy might be aware of the anterior complication, threw out.
 “Barouffski!” de Fresnoy repeated, his head held appreciatively a little to one side. “In a bout he is very clever. Barring d’Arcy, Helley-Quetgen”﻿—and myself he was about to add, but throwing the veil he desisted﻿—“I don’t know his equal. How he is on the field, personally I cannot say. But there, the absence of buttons, the absence of masks, the inevitable emotion, the sight of the other man, the consciousness of an injury to be maintained or avenged, the consciousness too of the definite character of any thrust you may give and particularly of any thrust you may receive, these things have such an effect that often the cleverest acts like a fool. On the boards, fencing is an exercise, it is an amusement. On the field, it is another man’s blood﻿—or yours. Though, after all, one is rarely killed except by one’s seconds.”
 ===Chinese===
-德·弗雷努瓦正了正衣领，拍了拍领巾。“当然可以，千真万确。无礼地打量一个人，即是对他自尊心的攻击，而自尊心本身乃是他精神财富不可分割的一部分。不回人家的招呼，不接人家伸来的手，以冒犯的姿态注视人家——桩桩件件，都是对他尊严的侵犯。”
-弗普兰克对这套道理颇为受用，笑了。“多谢。我的尊严受了侵犯，正不知如何回敬这位冒犯者。”
-“这事简单得就像说一声‘日安’。您只消选出两位代表，让他们去与对方接洽。若他拒绝让他的朋友与您的朋友见面，或者事后既不肯道歉又不肯应战，他就在法外了。”
+德·弗雷努瓦正了正衣领，拍了拍领巾。「当然可以，千真万确。无礼地打量一个人，即是对他自尊心的攻击，而自尊心本身乃是他精神财富不可分割的一部分。不回人家的招呼，不接人家伸来的手，以冒犯的姿态注视人家——桩桩件件，都是对他尊严的侵犯。」
+弗普兰克对这套道理颇为受用，笑了。「多谢。我的尊严受了侵犯，正不知如何回敬这位冒犯者。」
+「这事简单得就像说一声『日安』。您只消选出两位代表，让他们去与对方接洽。若他拒绝让他的朋友与您的朋友见面，或者事后既不肯道歉又不肯应战，他就在法外了。」
 德·弗雷努瓦说着做了个手势，手臂大大地一挥，划出——或意在划出——这世界的最远边界。
-“是巴罗夫斯基。”西尔弗斯泰尔斯说道，心想德·弗雷努瓦兴许知道先前的那段过节。
-“巴罗夫斯基！”德·弗雷努瓦重复道，脑袋赏识地微微一偏。“论交锋，他非常厉害。除去达尔西（d’Arcy）、埃利-凯特根（Helley-Quetgen）”——“还有我”他差点补上一句，但话到嘴边又咽了回去——“我不知道谁堪与他匹敌。至于真到了场上如何，我个人无从说起。不过嘛，没有护胸钮，没有面罩，那份免不了的情绪，看得见对手这个人，意识到有一笔屈辱要撑住、要雪耻，还意识到你刺出的每一剑、尤其是你挨的每一剑都有着定生死的分量——这些凑在一起，效力之大，往往最灵巧的人也会打得像个笨蛋。在剑台上，击剑是一项运动、一种消遣。到了场上，那就是另一个人的血——或者你的血。不过说到底，能杀死一个人的，很少是别人，多半是他自己的证人。
+「是巴罗夫斯基。」西尔弗斯泰尔斯说道，心想德·弗雷努瓦兴许知道先前的那段过节。
+「巴罗夫斯基！」德·弗雷努瓦重复道，脑袋赏识地微微一偏。「论交锋，他非常厉害。除去达尔西（d’Arcy）、埃利-凯特根（Helley-Quetgen）」——「还有我」他差点补上一句，但话到嘴边又咽了回去——「我不知道谁堪与他匹敌。至于真到了场上如何，我个人无从说起。不过嘛，没有护胸钮，没有面罩，那份免不了的情绪，看得见对手这个人，意识到有一笔屈辱要撑住、要雪耻，还意识到你刺出的每一剑、尤其是你挨的每一剑都有着定生死的分量——这些凑在一起，效力之大，往往最灵巧的人也会打得像个笨蛋。在剑台上，击剑是一项运动、一种消遣。到了场上，那就是另一个人的血——或者你的血。不过说到底，能杀死一个人的，很少是别人，多半是他自己的证人。」
 
 ===Original===
 He turned to Verplank. “You fence? Or is it that you shoot?”
@@ -1468,12 +1468,12 @@ De Fresnoy turned again to Verplank. “You should demand pistols then. Barouffs
 “I suppose I may count on Silverstairs for one﻿—”
 The young earl nodded. “That’s of course, and perhaps you, de Fresnoy, will act with me.”
 ===Chinese===
-他转向弗普兰克。“您使剑？还是使枪？”
-弗普兰克往椅背上一靠。“哦，我想我还能放响一杆枪。”
-西尔弗斯泰尔斯大笑。“瞧你说的！你也太谦虚了一半。”他看向德·弗雷努瓦。“弗普兰克可是美国数得着的神枪手之一。”
-德·弗雷努瓦又转向弗普兰克。“那您就该要求用手枪。巴罗夫斯基出剑漂亮，可到了二十步开外，他就不那么有把握了。您的证人选好了吗？”
-“我想西尔弗斯泰尔斯可以算一个——”
-年轻的伯爵点头。“这是当然的。也许您，德·弗雷努瓦，愿意同我一起出面。”
+他转向弗普兰克。「您使剑？还是使枪？」
+弗普兰克往椅背上一靠。「哦，我想我还能放响一杆枪。」
+西尔弗斯泰尔斯大笑。「瞧你说的！你也太谦虚了一半。」他看向德·弗雷努瓦。「弗普兰克可是美国数得着的神枪手之一。」
+德·弗雷努瓦又转向弗普兰克。「那您就该要求用手枪。巴罗夫斯基出剑漂亮，可到了二十步开外，他就不那么有把握了。您的证人选好了吗？」
+「我想西尔弗斯泰尔斯可以算一个——」
+年轻的伯爵点头。「这是当然的。也许您，德·弗雷努瓦，愿意同我一起出面。」
 
 ===Original===
 The Parisian smoothed his moustache. “I shall be much honoured. In that case, however, as necessary preliminary, I shall have to ask to be made acquainted with all the circumstances.”
@@ -1483,12 +1483,12 @@ Verplank, who had been looking out of the window, leaned forward. “The circums
 De Fresnoy, considering him over an oyster, said:
 “You were at the Joyeuses then?”
 ===Chinese===
-巴黎人捻了捻髭。“那将是我莫大的荣幸。不过那样的话，作为必要的预备手续，我就不得不请二位把全部情由讲给我听了。”
+巴黎人捻了捻髭。「那将是我莫大的荣幸。不过那样的话，作为必要的预备手续，我就不得不请二位把全部情由讲给我听了。」
 这时莱奥波德端着一盘牡蛎上来了，壳绿得像死水上的浮沫，他带着无限的温柔，仿佛捧的是个婴孩，把它安放在德·弗雷努瓦面前。
 他不慌不忙地吃了起来。
-弗普兰克本来一直望着窗外，这时俯身向前。“情由简单得像福音书一样。昨晚我正要同巴罗夫斯卡夫人说话，他插到我们中间，用我刚才描述的那种眼神打量我。”
+弗普兰克本来一直望着窗外，这时俯身向前。「情由简单得像福音书一样。昨晚我正要同巴罗夫斯卡夫人说话，他插到我们中间，用我刚才描述的那种眼神打量我。」
 德·弗雷努瓦就着一只牡蛎打量他，说：
-“那么说，您当时在茹瓦耶兹家？”
+「那么说，您当时在茹瓦耶兹家？」
 
 ===Original===
 Verplank nodded.
@@ -1499,11 +1499,11 @@ With an idea of making it all very clear, Silverstairs put an oar in: “Madame 
 De Fresnoy bent a little. It may be that because of Silverstairs’ ultra English accent he had not understood. “Pardon?”
 ===Chinese===
 弗普兰克点头。
-“在那儿，巴罗夫斯基不容您同他妻子说话？”
-“是。”
-德·弗雷努瓦咽下牡蛎。“那样的话，他得罪的就不止是您，还有德·茹瓦耶兹夫人。头一个咽不下这口气的就该是公爵。”
-西尔弗斯泰尔斯想把事情说个明白，插了一杠子：“要知道，巴罗夫斯卡夫人从前是弗普兰克夫人。”
-德·弗雷努瓦微微一躬。也许是西尔弗斯泰尔斯那口过分英国腔的法语他没听懂。“请您再说一遍？”
+「在那儿，巴罗夫斯基不容您同他妻子说话？」
+「是。」
+德·弗雷努瓦咽下牡蛎。「那样的话，他得罪的就不止是您，还有德·茹瓦耶兹夫人。头一个咽不下这口气的就该是公爵。」
+西尔弗斯泰尔斯想把事情说个明白，插了一杠子：「要知道，巴罗夫斯卡夫人从前是弗普兰克夫人。」
+德·弗雷努瓦微微一躬。也许是西尔弗斯泰尔斯那口过分英国腔的法语他没听懂。「请您再说一遍？」
 
 ===Original===
 But here Verplank intervened. “This lady had been divorced from me before she married Barouffski.”
@@ -1513,12 +1513,12 @@ Verplank helped him out. “You are thinking perhaps that there may have been ci
 Pontifically, in his deepest note, Silverstairs threw out: “In the States they give you a divorce for a Yes or a No.”
 “For married people,” de Fresnoy remarked, yet so pleasantly that the sarcasm was lost, “America is the coming country.”
 ===Chinese===
-弗普兰克这时插了进来。“这位夫人同我离了婚之后，才嫁的巴罗夫斯基。”
+弗普兰克这时插了进来。「这位夫人同我离了婚之后，才嫁的巴罗夫斯基。」
 德·弗雷努瓦又就着另一只牡蛎转向他。即便心里有什么惊讶，他也太有教养，不肯流露。
-“啊，是这样！”他答道。他看上去还想添一句什么，可又忍住了，顿在那里。
-弗普兰克替他把话接了过去。“您也许在想，当年或许有什么情由，使我们不便再续来往。我尽可以向您保证，并没有那样的事；我也无意拿私事搅扰您，但我同样可以保证，直到今天我也不明白那场离婚究竟为的是什么。这位夫人对我没有任何一桩不满，我对她也绝无一丝怨怼。”
-西尔弗斯泰尔斯一副主教做派，压着最低的嗓音抛出一句：“在美国，一句‘是’一句‘不’就能给你办出离婚来。”
-“对于结了婚的人，”德·弗雷努瓦说——说得那样和悦，讥讽竟被磨掉了，“美国是未来之国。”
+「啊，是这样！」他答道。他看上去还想添一句什么，可又忍住了，顿在那里。
+弗普兰克替他把话接了过去。「您也许在想，当年或许有什么情由，使我们不便再续来往。我尽可以向您保证，并没有那样的事；我也无意拿私事搅扰您，但我同样可以保证，直到今天我也不明白那场离婚究竟为的是什么。这位夫人对我没有任何一桩不满，我对她也绝无一丝怨怼。」
+西尔弗斯泰尔斯一副主教做派，压着最低的嗓音抛出一句：「在美国，一句『是』一句『不』就能给你办出离婚来。」
+「对于结了婚的人，」德·弗雷努瓦说——说得那样和悦，讥讽竟被磨掉了，「美国是未来之国。」
 
 ===Original===
 As he spoke, the fat waiter, after supervising the removal of the first dish, produced, with the air of a conjurer, another. It was an omelette, golden without, frothy within.
@@ -1529,10 +1529,10 @@ Slowly de Fresnoy attacked the food. After a mouthful he said to Silverstairs:
 After another mouthful he said to Verplank:
 ===Chinese===
 说话间，那胖侍者督着撤下第一道菜，又变戏法似的端上另一道。是一份煎蛋卷，外皮金黄，里面松泡。
-德·弗雷努瓦抬眼。“梨取消了。改给我拿纸和墨水来。”
-“遵命，男爵先生。”
+德·弗雷努瓦抬眼。「梨取消了。改给我拿纸和墨水来。」
+「遵命，男爵先生。」
 德·弗雷努瓦慢慢对食物开刀。吃了一口后，他对西尔弗斯泰尔斯说：
-“等纸墨到了，我们就可以给巴罗夫斯基发封信。他若有什么解释，尽可以提出来。否则——预备，开战！”
+「等纸墨到了，我们就可以给巴罗夫斯基发封信。他若有什么解释，尽可以提出来。否则——预备，开战！」
 又吃了一口，他对弗普兰克说：
 
 ===Original===
@@ -1543,12 +1543,12 @@ Gravely, as though he were receiving valuable information de Fresnoy bowed. “S
 He pushed aside his plate. “Well, then, Léopold, am I to sit here the entire day?”
 Serviceably, a *buvard* in his hand, the waiter approached. “I have subventioned a new pen for the use of monsieur le baron.”
 ===Chinese===
-“您从前决斗过？”
-“我没有这个机会。”
-“我也没有，”西尔弗斯泰尔斯插嘴，“在英国这是违法的。”
-德·弗雷努瓦郑重地躬了躬身，仿佛领受了宝贵的信息。“这里也违法。但在我辈中间，主宰事情的是习俗，不是法律。体面人为一场公平的决斗打官司，没有哪个陪审团会定他的罪。何况决斗在我们的血里。它不会像骑士精神那样消亡。只要还有法国男人——和法国女人，它就会延续下去。不过，我说骑士精神已经消亡，这话错了。就在上上个星期，我的一位表亲，一位当真迷人的青年，娶了一个怪物。”
-他推开盘子。“喂，莱奥波德，要我在这儿坐一整天吗？”
-侍者殷勤地凑上前来，手里拿着 *buvard*（吸墨纸）。“我为男爵先生弄来了一支新笔。”
+「您从前决斗过？」
+「我没有这个机会。」
+「我也没有，」西尔弗斯泰尔斯插嘴，「在英国这是违法的。」
+德·弗雷努瓦郑重地躬了躬身，仿佛领受了宝贵的信息。「这里也违法。但在我辈中间，主宰事情的是习俗，不是法律。体面人为一场公平的决斗打官司，没有哪个陪审团会定他的罪。何况决斗在我们的血里。它不会像骑士精神那样消亡。只要还有法国男人——和法国女人，它就会延续下去。不过，我说骑士精神已经消亡，这话错了。就在上上个星期，我的一位表亲，一位当真迷人的青年，娶了一个怪物。」
+他推开盘子。「喂，莱奥波德，要我在这儿坐一整天吗？」
+侍者殷勤地凑上前来，手里拿着吸墨纸（*buvard*）。「我为男爵先生弄来了一支新笔。」
 
 ===Original===
 “There, Léopold, your sins are remitted. See at once if the chasseur is free.”
@@ -1557,9 +1557,9 @@ He looked at Verplank. “Will you pardon me if I ask how your name is spelled?�
 Verplank, getting at his case, extracted a card.
 De Fresnoy glanced at it. Then, taking that new pen, he read, as he wrote, aloud.
 ===Chinese===
-“好，莱奥波德，你的罪赦免了。快去看看那位 chasseur（门房侍者）得不得空。”
-德·弗雷努瓦看向西尔弗斯泰尔斯。“承你们允许，我以我们双方的名义来写。”
-他又看向弗普兰克。“恕我冒昧，您的名字怎么拼？”
+「好，莱奥波德，你的罪赦免了。快去看看那位门房侍者（chasseur）得不得空。」
+德·弗雷努瓦看向西尔弗斯泰尔斯。「承你们允许，我以我们双方的名义来写。」
+他又看向弗普兰克。「恕我冒昧，您的名字怎么拼？」
 弗普兰克摸出名片盒，抽出一张名片。
 德·弗雷努瓦扫了一眼，随后提起那支新笔，一边写一边念出声来。
 
@@ -1572,7 +1572,7 @@ De Fresnoy glanced at it. Then, taking that new pen, he read, as he wrote, aloud
 
 ===Chinese===
 
-> 先生：M. 弗普兰克已委托西尔弗斯泰尔斯伯爵与鄙人，就昨日晚间在王后大道（Avenue Cours la Reine）发生的一桩事件，与您的两位友人达成谅解。
+> 先生：弗普兰克先生已委托西尔弗斯泰尔斯伯爵与鄙人，就昨日晚间在王后大道（Avenue Cours la Reine）发生的一桩事件，与您的两位友人达成谅解。
 > 倘蒙您尽快约请一位友人为双方指定会面、共商其事，西尔弗斯泰尔斯伯爵与鄙人将不胜感激。
 > 先生，请接受鄙人崇高敬意的表白。
 > 德·弗雷努瓦男爵（Baron de Fresnoy）
@@ -1586,7 +1586,7 @@ Verplank, emptying a glass of Chablis, looked out of the window. A panorama was 
 The panorama faded. A picture had appeared. Before the window, arrested by a congestion of traffic, a motor was stopping. In it and the mist was Leilah.
 Verplank sprang to his feet. With the idea of going out to her there and forcing an explanation, he looked about for his hat.
 ===Chinese===
-他望向西尔弗斯泰尔斯。“这样写合您意吗？好！我们把它送到小俱乐部（the Little Club），回信就留在那里，今天就能有答复。*En attendant*（在此期间），我还有几件事等着我。”
+他望向西尔弗斯泰尔斯。「这样写合您意吗？好！我们把它送到小俱乐部（the Little Club），回信就留在那里，今天就能有答复。*En attendant*（在此期间），我还有几件事等着我。」
 他下巴一扬，唤来侍者。
 接着是一出小小的过场戏：账单呈上，金币在瓷碟上叮当一响，找头随手一拢，小费少得可怜，帽子再度现身，侍者们躬身送客，颈项纷纷伸长，然后德·弗雷努瓦告辞而去，臂下夹着伞，齿间咬着雪茄。
 弗普兰克干了杯中的夏布利，望向窗外。一幅全景画正在成形。他看见科罗纳多的那个房间，蕾拉向他诉说着她的爱；他短暂的外出；他撕心裂肺的归来；随后是寻她的追踪，追遍了半个地球——离婚没能叫它收场，她再嫁也没能把它拦住，若不是他终于找到了她，能叫它停下的只有他的死、她的死，或那不肯罢休的「为什么」的缘由。而这「为什么」的障碍——或者说它的化身——便是巴罗夫斯基。弗普兰克看见自己站在某个地方，巴罗夫斯基立在他面前。一声口令，报数的呼号，一声爆响，巴罗夫斯基转身、摇晃、倒下。
@@ -1601,19 +1601,19 @@ But now, the congestion relieved, the motor shot on. Verplank had the spectacle 
 “Will I what?”
 ===Chinese===
 西尔弗斯泰尔斯也站了起来。他没有看见。他也在找自己的帽子。他心平气和地说：
-“我约了一个叫坦皮斯特（Tempest）的家伙。你跟我一起去吗？”
+「我约了一个叫坦皮斯特（Tempest）的家伙。你跟我一起去吗？」
 可就在这时，车流疏开，汽车一窜而去。弗普兰克眼睁睁看着一张脸，霎时消失在雾里，消失在未来里。
-“去不去？”西尔弗斯泰尔斯又问。
-“去干什么？”
+「去不去？」西尔弗斯泰尔斯又问。
+「去干什么？」
 
 ===Original===
 “I have to see a man about a horse. He lives just off the Bois de Boulogne, in the Rue de la Pompe. Will you come up there with me?”
 “Yes, if you will go on foot. In that case I’ll leave you there and walk back. I need the exercise. I feel like what you described as a fidgety Frenchman.”
 Silverstairs pulled at his moustache. “It’s no end of a walk. But no matter, I’ll go with you.”
 ===Chinese===
-“我要去见一个人，为一匹马的事。他就住在布洛涅森林（Bois de Boulogne）边上，蓬佩街（Rue de la Pompe）。你陪我走一趟吗？”
-“好，要是你肯走路去。那样我把你送到那儿就自己走回来。我正需要走走。我觉得自己就像你刚才说的那种坐立不安的法国人了。”
-西尔弗斯泰尔斯捻着髭。“这一路可不近。不过没关系，我陪你走。”
+「我要去见一个人，为一匹马的事。他就住在布洛涅森林（Bois de Boulogne）边上，蓬佩街（Rue de la Pompe）。你陪我走一趟吗？」
+「好，要是你肯走路去。那样我把你送到那儿就自己走回来。我正需要走走。我觉得自己就像你刚才说的那种坐立不安的法国人了。」
+西尔弗斯泰尔斯捻着髭。「这一路可不近。不过没关系，我陪你走。」
 
 ## VI / 六
 
@@ -1668,7 +1668,7 @@ In its place was a smile, constant, equivocal, ambiguous, a smile such as the co
 
 与她的套间相邻有一道供仆人用的楼梯，但因它方便，她偶尔也走。它直通饭厅，从那里她可以下到花园里去。
 
-这楼梯还有一大好处：让她避开正楼梯的风险。正楼梯是巴罗夫斯基用的，而进一步的相识已让她见到他不戴面具的样子——确切说，是不戴其中一副面具的样子；他本是演员一流，面具多得很，只是最好的那一副——假装高贵傲骨、假托名门 parage（法语：门第）的那副——已经卸下了。
+这楼梯还有一大好处：让她避开正楼梯的风险。正楼梯是巴罗夫斯基用的，而进一步的相识已让她见到他不戴面具的样子——确切说，是不戴其中一副面具的样子；他本是演员一流，面具多得很，只是最好的那一副——假装高贵傲骨、假托高贵门第（*parage*）的那副——已经卸下了。
 
 取而代之的是一抹微笑，恒常、暧昧、含混，一种自知沉沦者才会露出的微笑。它让蕾拉起一阵阵细小的寒栗。她怕那微笑，怕那个人，两样都怕；更糟的是，她本能地怕，却不知为何。这人和气、勤快、殷勤。他的假面（domino）戴得或许并非无可挑剔，却自有刺客的漂亮风度——时候一到，他会给你一刀，是的一定会的，但动手之际，他更要求你欣赏刀柄上的雕花。刀还藏着。但蕾拉感觉得到它在。他知道它在。偶尔，他还用指尖试试刀尖。
 
@@ -1738,7 +1738,7 @@ Then, the solace of it still upon her, suddenly she saw by what the prayer had b
 
 随后，那份慰藉犹在身上，她忽然看清了这祷告由何而起。这意识搅乱了心绪；不多时，她便在思绪那忧郁的低语中告诉自己：要熄灭那个欲望，她就得进入法身（Dharmakaya）——那个此世万物俱遭遗忘的神秘境地。
 
-「此世！」她发觉自己反复念着这个词。因为《奥义书》的一段文字随即涌上心头，让她想起：此世者，Myalba（缪亚尔巴）也——那是地狱，一切地狱中最宏大的地狱，而且对这一演化期里的众生而言，是唯一实有的地狱。
+「此世！」她发觉自己反复念着这个词。因为《奥义书》的一段文字随即涌上心头，让她想起：此世者，缪亚尔巴（Myalba）也——那是地狱，一切地狱中最宏大的地狱，而且对这一演化期里的众生而言，是唯一实有的地狱。
 
 ## VII / 七
 
@@ -1749,11 +1749,11 @@ Before landscapes of silk, in the delight of new modes, customers were sunning t
 But, for the moment, the fitting was delayed. The première was elsewhere occupied. When presently she appeared she excitedly exclaimed:
 “I hope I have not detained madame. I am desolated if I have. But! But! If madame knew! One is literally torn to pieces! All day long it is nothing but Ernestine that dress! Ernestine, that robe! Ernestine, that costume! Ernestine this! Ernestine that! Truly madame, there are moments when I say I die! I go crazy!”
 ===Chinese===
-这些事发生的第二天早晨，蕾拉觉得浑身没力气，应付不了自己约下的那些约会。可无论感觉如何，她向来是照计划行事的。这一回，老天惩罚了她。在赴第一个约会的路上，一阵不适袭来，裹住她，捶打她；虽说它渐渐退了，等汽车在康朋街（Rue Cambon）一家 modiste（女帽时装店）门前停下时，她仍觉着它还在。
-“巴罗夫斯卡伯爵夫人（madame la comtesse Barouffska）试衣！”一个身穿黑衣、金发白皙的年轻姑娘当即以权威的口吻通报。
+这些事发生的第二天早晨，蕾拉觉得浑身没力气，应付不了自己约下的那些约会。可无论感觉如何，她向来是照计划行事的。这一回，老天惩罚了她。在赴第一个约会的路上，一阵不适袭来，裹住她，捶打她；虽说它渐渐退了，等汽车在康朋街（Rue Cambon）一家女帽时装店（modiste）门前停下时，她仍觉着它还在。
+「巴罗夫斯卡伯爵夫人（madame la comtesse Barouffska）试衣！」一个身穿黑衣、金发白皙的年轻姑娘当即以权威的口吻通报。
 主顾们正在一匹匹丝绸的风景前，沉浸在新款式的喜悦里晒着暖。通报声起，她们纷纷转头，蕾拉则由迎上来的另一位姑娘引着，穿过这间施了魔法的工坊，走进旁边的一间屋。
 不过试衣暂时耽搁了。首席裁缝（la première）在别处忙着。不多时她露面了，激动地嚷道：
-“但愿没有让夫人久等。若是让夫人等了，我真是过意不去。可是！可是！夫人哪里知道！人家简直要被撕成碎片了！成天到晚，不是『欧内斯蒂娜（Ernestine），这件连衣裙！』就是『欧内斯蒂娜，那件长袍！欧内斯蒂娜，那套行头！欧内斯蒂娜这！欧内斯蒂娜那！』说真的夫人，有好几个瞬间我都觉得自己要死了！要疯了！”
+「但愿没有让夫人久等。若是让夫人等了，我真是过意不去。可是！可是！夫人哪里知道！人家简直要被撕成碎片了！成天到晚，不是『欧内斯蒂娜（Ernestine），这件连衣裙！』就是『欧内斯蒂娜，那件长袍！欧内斯蒂娜，那套行头！欧内斯蒂娜这！欧内斯蒂娜那！』说真的夫人，有好几个瞬间我都觉得自己要死了！要疯了！」
 
 ===Original===
 Abruptly dropping her voice, she added: “But pardon, I monologue.”
@@ -1763,9 +1763,9 @@ The gown, a work of the best Parisian art, suggested something of the immaterial
 Leilah looked at it, wondering the while where she would wear it, whether indeed she would wear it at all. Then, before a sheet that had been placed on the floor and on which the assistant arranged the gown in a circle she proceeded to undress.
 To the amateur in feminine beauty, there are few spectacles more attractive than that of an attractive woman clothed in lingerie and a hat. This spectacle Leilah presented.
 ===Chinese===
-她陡然压低嗓音，补了一句：“不过恕罪，我一个人唱起独角戏来了。”
+她陡然压低嗓音，补了一句：「不过恕罪，我一个人唱起独角戏来了。」
 随即，她指着一名助手捧来的连身裙，又嚷道：
-“夫人穿上它，一定美得迷人。”
+「夫人穿上它，一定美得迷人。」
 那件连身裙是巴黎顶级手艺的作品，隐隐透着一缕月光般的非物质之美；那助手——一个面色疲倦、眼圈发黑的姑娘——把它举起来供人细看时，裙上泛起微光。
 蕾拉看着它，一边思忖自己会到哪里去穿它，究竟还会不会穿它。随后，在铺于地板的一幅布单前——助手已把裙子在布单上摊成一圈——她动手宽衣。
 在女性之美的鉴赏家看来，少有比一个美丽女人只着衬裙、头戴帽子更好看的景致了。蕾拉此刻呈现的正是这幅景致。
@@ -1778,12 +1778,12 @@ The girl with the tired face undid the corset and pulled at the strings. But she
 Leilah gasped, turned, sat down and fell forward. The première hurried to her. She had fainted.
 “The smelling salts!” the première cried. “The smelling salts! Cognac! Get some cognac!”
 ===Chinese===
-首席裁缝见了赞叹出声。“伯爵夫人的身段真是天仙一般。可是！可是！是谁给您束的腰？”
-“我今天早晨不大舒服，”蕾拉答道，“吩咐了我的女仆们别束得太紧。不过我想，您还可以再收我一英寸左右。”
-“玛格丽特（Marguerite），”首席裁缝说，“把系带再收紧一点。”
+首席裁缝见了赞叹出声。「伯爵夫人的身段真是天仙一般。可是！可是！是谁给您束的腰？」
+「我今天早晨不大舒服，」蕾拉答道，「吩咐了我的女仆们别束得太紧。不过我想，您还可以再收我一英寸左右。」
+「玛格丽特（Marguerite），」首席裁缝说，「把系带再收紧一点。」
 那个倦容的姑娘解开胸衣，去拉系带。可她拉得笨拙，也许太猛了。
 蕾拉倒抽一口气，转过身，坐下，向前栽倒。首席裁缝急忙扑过去。她晕过去了。
-“嗅盐！”首席裁缝喊道，“嗅盐！白兰地！去拿白兰地！”
+「嗅盐！」首席裁缝喊道，「嗅盐！白兰地！去拿白兰地！」
 
 ===Original===
 With one hand she was supporting Leilah, with the other she gesticulated at Marguerite who, hurriedly from the mantel, fetched a vinaigrette which Ernestine then took and sniffed at.
@@ -1793,12 +1793,12 @@ For Leilah now had opened her eyes. Wearily she looked about, straightened herse
 “I must have fainted.”
 “It is nothing madame,” Ernestine anxiously protested. “Truly nothing and yet so modish. Yesterday the Princesse de Solférino fainted. The day before it was the turn of the young Duchesse de Malakoff. Such a good augury for these ladies! Like them madame is perhaps﻿—”
 ===Chinese===
-她一手扶着蕾拉，一手朝玛格丽特比划；玛格丽特慌忙从壁炉架上取来一只香盐瓶，欧内斯蒂娜接过去给她嗅。
-“她缓过来了。”助手说。
-欧内斯蒂娜晃着香盐瓶。“谢天谢地！”
+她一手扶着蕾拉，一手朝玛格丽特比划；玛格丽特慌忙从壁炉架上取来一只香盐瓶，欧内斯蒂娜接过去自己嗅了嗅。
+「她缓过来了。」助手说。
+欧内斯蒂娜晃着香盐瓶。「谢天谢地！」
 蕾拉这时睁开了眼。她倦倦地环顾四周，坐直身子，叹了口气。
-“我大概是晕过去了。”
-“没什么，夫人，”欧内斯蒂娜急切地分辩，“真的没什么，而且多时髦呀。昨天索尔费里诺王妃（Princesse de Solférino）晕倒了。前天轮到年轻的马拉科夫公爵夫人（Duchesse de Malakoff）。对这几位夫人是多好的兆头！夫人或许也和她们一样——”
+「我大概是晕过去了。」
+「没什么，夫人，」欧内斯蒂娜急切地分辩，「真的没什么，而且多时髦呀。昨天索尔费里诺王妃（Princesse de Solférino）晕倒了。前天轮到年轻的马拉科夫公爵夫人（Duchesse de Malakoff）。对这几位夫人是多好的兆头！夫人或许也和她们一样——」
 
 ===Original===
 But Leilah now was making an effort to rise.
@@ -1810,9 +1810,9 @@ She hesitated. Visibly the vision evoked, confused. Yet, after a second’s paus
 ===Chinese===
 可蕾拉这时正挣着要起身。
 欧内斯蒂娜放下香盐瓶，上前搀她。
-“夫人也许想把试衣改期。是吧，是不是？免得更累着夫人。明天——不，明天很抱歉，下午我有三个预约，上午还要赶纽约的史密斯小姐（Miss Smith）的嫁妆，她要嫁一位英国勋爵。玛格丽特！”她打断自己，喊道，“夫人的那套行头！”
+「夫人也许想把试衣改期。是吧，是不是？免得更累着夫人。明天——不，明天很抱歉，下午我有三个预约，上午还要赶纽约的史密斯小姐（Miss Smith）的嫁妆，她要嫁一位英国勋爵。玛格丽特！」她打断自己，喊道，「夫人的那套行头！」
 接着，助手也来搀蕾拉，首席裁缝若有所思地续道：
-“我听说纽约的年轻小姐个个都爱勋爵。可是——”
+「我听说纽约的年轻小姐个个都爱勋爵。可是——」
 她迟疑了。那唤起的幻象显然令她犯糊涂。不过，顿了一秒之后，她回过神来，接着说：
 
 ===Original===
@@ -1823,11 +1823,11 @@ Considering Leilah, she concluded:
 Of it all, Leilah heard but that. “Yes,” she answered, “another day.”
 Then, presently, after more attentions, the première accompanied her to the door.
 ===Chinese===
-“也许并不是每个纽约小姐都有一位勋爵可爱。也许是许多位爱着同一位勋爵。”
-她得体地微笑。“那他可真受用！”
+「也许并不是每个纽约小姐都有一位勋爵可爱。也许是许多位爱着同一位勋爵。」
+她得体地微笑。「那他可真受用！」
 她端详着蕾拉，作结道：
-“不过改天吧——”
-这一整篇话里，蕾拉只听进了这一句。“好，”她答道，“改天。”
+「不过改天吧——」
+这一整篇话里，蕾拉只听进了这一句。「好，」她答道，「改天。」
 随后，又殷勤照应了一阵，首席裁缝把她送到门口。
 
 ===Original===
@@ -1838,7 +1838,7 @@ The congestion relieved, the motor shot on. Leilah leaned back. It was not so lo
 “In this life ye shall have tribulation,” the Christ had said, and truly said, and as she rememorated the significant menace, she wondered whether for such as she, tribulation ended here. But her creed assured her. From the Vidya she had acquired faith in fate, the belief rather that we make our own destiny, that it is by our own hands that our lives are cast in places pleasant or the reverse, that our conduct in one life creates the conditions of our existence in another, that anything experienced now is the effect of a cause set going in the past, that happiness is the recompense of beneficence, deformity the result of cruelty, melancholy the penalty of evil thoughts. But whether retribution pursued its victim into future planes or abandoned them when they died, depended, she also believed, on how they faced it here, and it was in this idea that, during the unended sorrow, she had found the strength to bear its coils.
 The motor stopped. She told the groom to wait. Presently she was among the subdued tints and harmonised furnishings of the drawing room of her friend.
 ===Chinese===
-“弗朗索瓦一世街（Rue François Premier）。”蕾拉告诉司机。
+「弗朗索瓦一世街（Rue François Premier）。」蕾拉告诉司机。
 汽车蹿了出去。不多时被堵塞的车流截住，停在一扇窗前——窗后坐着的正是弗普兰克和西尔弗斯泰尔斯。
 蕾拉没有察觉他们在场，只望着街上那浑浊的映画：此刻街上满是或鄙俗、或乖戾、或淡漠、或坦荡荡寻欢的脸；走过一个个工人、闲人、女店员、流浪汉的身影；熙熙攘攘的巴黎人群——她相信，这里面没有一个灵魂像她自己的这样苦。
 车流疏开，汽车又蹿了出去。蕾拉靠上椅背。就在不久之前，她还在从纽约去科罗纳多的路上。那时她是幸福的，幸福得那样圆满，把她举进了爱与人生所能容纳的至高的狂喜。不过是不久之前——只隔了短短六个月，只隔了那一场尚无尽头、短暂的永恒的悲伤——那欢乐注定的刑罚。
@@ -1854,11 +1854,11 @@ At the shot Leilah attempted to smile, and though she failed, it was not because
 “Come to luncheon and you will precious soon find out. I had some eggs for you, eggs *à l’Aurore Boréale*. I had a sweetbread. I had﻿—I have forgotten what else. Now I have nothing. Everything is spoiled.”
 ===Chinese===
 维奥莱特·西尔弗斯泰尔斯当即以清亮的嗓音、闪亮的眼睛盯住她，瞄准，开火。
-“你撒谎！”
+「你撒谎！」
 枪声响处，蕾拉试图微笑；虽说没笑成，倒不是她觉得这个词里有什么可责备之处，而是因为近来她压根就笑不出来了。
-“你撒谎，”维奥莱特重复，“而且，你迟到了。”
-“我知道我迟到了，很抱歉，”蕾拉一面脱手套一面答道，“可我怎么就撒谎了？”
-“留下吃午饭，你很快就会明白的。我给你备了鸡蛋，*à l’Aurore Boréale*（「北极光」风味）的鸡蛋。还备了牛胸腺。还有——别的我忘了。现在我什么都没有了。全都糟蹋了。”
+「你撒谎，」维奥莱特重复，「而且，你迟到了。」
+「我知道我迟到了，很抱歉，」蕾拉一面脱手套一面答道，「可我怎么就撒谎了？」
+「留下吃午饭，你很快就会明白的。我给你备了鸡蛋，*à l’Aurore Boréale*（『北极光』风味）的鸡蛋。还备了牛胸腺。还有——别的我忘了。现在我什么都没有了。全都糟蹋了。」
 
 ===Original===
 Violet Silverstairs was perhaps imaginative. There were eggs, very good eggs too, though whether prepared in the Aurora Borealis fashion is perhaps beside the issue. Moreover there was a sweetbread, one that had been germinated on salt meadows and which was not spoiled in the least. In addition there were the other things which she had forgotten and all of them appetising in the extreme. It was an excellent luncheon, perfectly served in a beautiful room. But it was a luncheon for Sybarites, not for the suffering. After the first morsel Leilah was unable to eat.
@@ -1869,10 +1869,10 @@ Violet laughed. “Have you more than one? But it was just through him that your
 It was at this juncture that Leilah found herself unable to eat. Instantly her mind shot back. She was at Coronado again, in the sunshine and frippery of her sitting room. She could see Verplank as he left it, see the letters that had been brought, see herself as she opened one of them, that one which with its enclosures she had redirected and left for him. The possibility never before conjectured, that he had not received it girdled her with a zone of ice. For a moment she looked fixedly at one of the windows through which the pale daylight fell. In the beautiful room, companioned by her nearest friend, she felt that sense of utter loneliness which in the great crises of life is experienced by all. Yet was it true?
 ===Chinese===
 维奥莱特·西尔弗斯泰尔斯也许想象力太丰富。鸡蛋是有的，还是顶好的鸡蛋，至于是否照北极光的法子做的，恐怕无关宏旨。牛胸腺也有，那是盐泽牧场上长成的，一点没糟蹋。此外还有那些她忘了的东西，样样都开胃到了极点。那是一顿极好的午餐，在一间美丽的房间里伺候得妥妥帖帖。可那是给锡巴里斯人（Sybarites，奢靡成性的享乐之徒）备的午餐，不是给受苦人的。头一口下去，蕾拉就吃不动了。
-“西尔弗斯泰尔斯呢？”那一口咽下去后，她问。
-“跟你前夫在一起。”
-蕾拉放下叉子。“跟格里安？”
-维奥莱特笑了。“难道你不止一个前夫？可你的谎恰恰就是从他嘴里露的馅。昨晚他指着钟声、经书和蜡烛对我起誓，说你从来没告诉过他，你为什么拔腿就走。”
+「西尔弗斯泰尔斯呢？」那一口咽下去后，她问。
+「跟你前夫在一起。」
+蕾拉放下叉子。「跟格里安？」
+维奥莱特笑了。「难道你不止一个前夫？可你的谎恰恰就是从他嘴里露的馅。昨晚他指着钟声、经书和蜡烛对我起誓，说你从来没告诉过他，你为什么拔腿就走。」
 正是在这个当口，蕾拉发觉自己一口也咽不下去了。她的思绪霎时倒卷回去。她又回到了科罗纳多，坐在那间洒满阳光、摆满小玩意的起居室里。她看见弗普兰克走出去的样子，看见送来的那些信，看见自己拆开其中一封——就是那一封，她连同里面的附件重新封好、留给了他的那一封。他从没收到它——这个她从未设想过的可能，像一条冰带把她箍住了。有一瞬，她死死盯着透进苍白天光的一扇窗。在这间美丽的屋子里，最亲密的朋友相伴在侧，她却感到了那种彻底的孤独——人生的大危机里人人都会尝到的那种。可这是真的吗？
 
 ===Original===
@@ -1883,11 +1883,11 @@ Violet, who had been watching her, said:
 “Why don’t you tell me?”
 Leilah taking up her fork again, tried for countenance sake, to affect to eat. The effort was beyond her. She put it down.
 ===Chinese===
-“维奥莱特！”她喊道，“你在说笑。”
-可这位夫人打定主意此时不问就再没机会了，斜着眼瞅她。“我没说笑，他也没有。”
+「维奥莱特！」她喊道，「你在说笑。」
+可这位夫人打定主意此时不问就再没机会了，斜着眼瞅她。「我没说笑，他也没有。」
 这话一出，蕾拉只觉那条冰带的寒颤传遍全身。她看出，自己定下的计划必须放弃了。倘若弗普兰克不知道她为什么离开他，那他不问明白是决不会离开巴黎的。而他一直以来是怎么想的，往后又会怎么想——她痛苦地思量着。
 一直在盯着她看的维奥莱特说：
-“你为什么不告诉我？”
+「你为什么不告诉我？」
 蕾拉重新拿起叉子，为了体面，装着吃。这份力气她拿不出。她又放下了。
 
 ===Original===
@@ -1898,12 +1898,12 @@ The lady spoke better than she knew. Matters were complicated though how profoun
 “Of course,” Violet, in her bell-like voice, threw out, “after running away, getting a divorce and marrying another man, I can fancy that you don’t much want to see him. But, really, you owe it to yourself to give the reason, particularly as it is he who is to blame.”
 At this, Leilah, who had been looking down into her prison, looked up. “I never said so.”
 ===Chinese===
-“我说不出口。”她终于答道。
+「我说不出口。」她终于答道。
 维奥莱特那只亮眼睛仍斜着，几乎要眨一下。
-“是啊，这话你先前就说过了。可你明白的，对不对，不管你说不说得出口，你总得说给他听；处在这个境地，由我替你去说，岂不是最好？当然啦，你要是当初听了我的劝、没嫁给巴罗夫斯基，我就会说，你自己去跟他摊牌。可你这场婚事似乎并没把事情弄简单——依我看，如今是搅得相当彻底了。”
+「是啊，这话你先前就说过了。可你明白的，对不对，不管你说不说得出口，你总得说给他听；处在这个境地，由我替你去说，岂不是最好？当然啦，你要是当初听了我的劝、没嫁给巴罗夫斯基，我就会说，你自己去跟他摊牌。可你这场婚事似乎并没把事情弄简单——依我看，如今是搅得相当彻底了。」
 这位夫人是无心之言却道着了实处。事情确实复杂，只是她不知道有多深；蕾拉也不知道，本已曲折的局面，还会变得更加盘根错节，如迷宫一般。
-“当然啦，”维奥莱特用她铃铛似的嗓音抛出一句，“又是出走，又是离婚，又嫁了别人，我料想你不太想见他。可是说真的，你欠自己一个交代，总得把缘由说出口——何况错的是他。”
-听了这话，一直低头望着自己这座牢狱的蕾拉抬起了眼。“我从没这么说过。”
+「当然啦，」维奥莱特用她铃铛似的嗓音抛出一句，「又是出走，又是离婚，又嫁了别人，我料想你不太想见他。可是说真的，你欠自己一个交代，总得把缘由说出口——何况错的是他。」
+听了这话，一直低头望着自己这座牢狱的蕾拉抬起了眼。「我从没这么说过。」
 
 ===Original===
 “No, but was it necessary? Even nowadays, even in the States, a woman does not cut and run because butter won’t melt in her husband’s mouth. She does so because she has, or thinks she has, a grievance and the man, if he is a man, ought to be given an opportunity to apologise, however imaginary the grievance may be.”
@@ -1913,12 +1913,12 @@ Leilah made another futile effort with her fork. Absently she answered:
 “I don’t believe he knew who he was.”
 “You don’t! After his telling him! But, apropos, what became of d’Arcy? I thought you and he were safely tucked away in a corner, otherwise never in the world would I have marched your Number One up to your Number Two.”
 ===Chinese===
-“是没说过，可这还用说吗？即便在今天，即便在美国，也没有哪个女人会因为丈夫装得一脸无辜就卷铺盖出走。她出走，是因为她受了委屈，或者自认为受了委屈；而那男人，只要他还算个男人，就该给他一个道歉的机会——不管那委屈有多么子虚乌有。”
-蕾拉摇头。“这里头没有什么道歉可言。”
-维奥莱特笑了。“我要是也这么干了，说的就会是一模一样的话。接下来就该轮到西尔弗斯泰尔斯跪下来求我听他道一次歉——当然啦，前提是这中间我没把另一个男人接上手；真要是那样，我笃信他会拧断我的脖子。不过这种事你不必怕弗普兰克。他看上去一心只想拧巴罗夫斯基的脖子。”
+「是没说过，可这还用说吗？即便在今天，即便在美国，也没有哪个女人会因为丈夫装得一脸无辜就卷铺盖出走。她出走，是因为她受了委屈，或者自认为受了委屈；而那男人，只要他还算个男人，就该给他一个道歉的机会——不管那委屈有多么子虚乌有。」
+蕾拉摇头。「这里头没有什么道歉可言。」
+维奥莱特笑了。「我要是也这么干了，说的就会是一模一样的话。接下来就该轮到西尔弗斯泰尔斯跪下来求我听他道一次歉——当然啦，前提是这中间我没把另一个男人接上手；真要是那样，我笃信他会拧断我的脖子。不过这种事你不必怕弗普兰克。他看上去一心只想拧巴罗夫斯基的脖子。」
 蕾拉又徒劳地动了动叉子。她心不在焉地答道：
-“我不信他知道那人是谁。”
-“你不信！人家都当面告诉他了！对了，说句闲话，达尔西（d’Arcy）后来怎么样了？我原以为你和他稳稳当当缩在哪个角落里呢，不然我打死也不会把你的「一号」径直领到你的「二号」跟前去。”
+「我不信他知道那人是谁。」
+「你不信！人家都当面告诉他了！对了，说句闲话，达尔西（d’Arcy）后来怎么样了？我原以为你和他稳稳当当缩在哪个角落里呢，不然我打死也不会把你的『一号』径直领到你的『二号』跟前去。」
 
 ===Original===
 “D’Arcy!” Leilah repeated. She had barely heard. She scarcely knew what she was saying, still less what was being said.
@@ -1928,12 +1928,12 @@ Leilah, her thoughts afar, made no reply.
 From afar the question floated, descended, trod among the tender places of Leilah’s soul. At the pain of it she winced. “God help me, I do not know.”
 Violet, cocking an eye again, insinuated: “Let me take a hand.” She paused, then, for clincher, threw out: “He dines here tomorrow.”
 ===Chinese===
-“达尔西！”蕾拉重复道。她几乎没有听。她几乎不知道自己在说什么，更不知道人家在说什么。
-“是啊，le beau d’Arcy（美男子达尔西）。玛丽·德·弗雷努瓦（Marie de Fresnoy）告诉我，前两天在赛马会上，他要付钱给一个野丫头买一朵花，那丫头却说：『我宁愿你亲我一下。』你想想！她还告诉我，有个男人明明有充分的做丈夫的理由想杀他，却吓得一句话不敢说。据说他是个神枪手。可据说你那位漂亮的巴罗夫斯基也是此地数一数二的剑客。弗普兰克最好当心点。不过话再说回来，我们的夏布利·穆托纳（Chablis Moutonne）——你打算怎么办？”
+「达尔西！」蕾拉重复道。她几乎没有听。她几乎不知道自己在说什么，更不知道人家在说什么。
+「是啊，美男子达尔西（*le beau d’Arcy*）。玛丽·德·弗雷努瓦（Marie de Fresnoy）告诉我，前两天在赛马会上，他要付钱给一个野丫头买一朵花，那丫头却说：『我宁愿你亲我一下。』你想想！她还告诉我，有个男人明明有充分的做丈夫的理由想杀他，却吓得一句话不敢说。据说他是个神枪手。可据说你那位漂亮的巴罗夫斯基也是此地数一数二的剑客。弗普兰克最好当心点。不过话再说回来，我们的夏布利·穆托纳（Chablis Moutonne）——你打算怎么办？」
 蕾拉思绪在远处，没有作答。
-“你打算怎么办？”维奥莱特又问。
-那问话从远处飘来，落下来，踩进蕾拉灵魂的柔软处。她疼得一缩。“上帝帮帮我，我不知道。”
-维奥莱特又斜起眼睛，委婉地进言：“让我来插一手。”她顿了顿，随后抛出一句定乾坤的话：“他明天来这儿吃晚饭。”
+「你打算怎么办？」维奥莱特又问。
+那问话从远处飘来，落下来，踩进蕾拉灵魂的柔软处。她疼得一缩。「上帝帮帮我，我不知道。」
+维奥莱特又斜起眼睛，委婉地进言：「让我来插一手。」她顿了顿，随后抛出一句定乾坤的话：「他明天来这儿吃晚饭。」
 
 ===Original===
 “Here!” Leilah exclaimed, half rising, fearful now that at any moment he might appear. “Here! With you?”
@@ -1943,10 +1943,10 @@ But now, Leilah, who a moment before had half risen, stood up. “Violet, I am n
 She would have said yes to anything. Hurriedly she got away.
 Without the motor waited.
 ===Chinese===
-“这儿！”蕾拉惊呼，半站起身，此刻生怕他随时会出现。“这儿！跟你们？”
-维奥莱特点头。“是啊，为什么不？我要是没法替你办告解，兴许能替他办。至少我可以试试。我想这么做，你也怪不得我。你在蜜月里抛下了他。你不肯告诉我为什么，他又说他不知道。可他必定在犯疑。他必定早就断定你是为了这个、那个或别的什么离开他的。我就想弄清他的这个、那个和别的什么都是些什么，然后自己挑一个。他确实说过是因为巴罗夫斯基。可那全是鬼话。你到这儿之前根本没见过巴罗夫斯基。另有隐情，我要弄清那隐情是什么。不，你怪不得我。这是自我保全的本能。再不把这事挖到根儿上，我就要疯了。”
-一声清脆如乐的笑，给这位夫人的絮叨收了尾。她要去疯，正如她要跳窗，一样都没想过。可她想知道，这不过是人之常情。
-可就在这时，方才半起身的蕾拉站了起来。“维奥莱特，我不舒服，你得让我走。好，”这位夫人插话说她明天不妨到蓬佩街（Rue de la Pompe）去一趟，她应了一声，“好，好。”
+「这儿！」蕾拉惊呼，半站起身，此刻生怕他随时会出现。「这儿！跟你们？」
+维奥莱特点头。「是啊，为什么不？我要是没法替你办告解，兴许能替他办。至少我可以试试。我想这么做，你也怪不得我。你在蜜月里抛下了他。你不肯告诉我为什么，他又说他不知道。可他必定在犯疑。他必定早就断定你是为了这个、那个或别的什么离开他的。我就想弄清他的这个、那个和别的什么都是些什么，然后自己挑一个。他确实说过是因为巴罗夫斯基。可那全是鬼话。你到这儿之前根本没见过巴罗夫斯基。另有隐情，我要弄清那隐情是什么。不，你怪不得我。这是自我保全的本能。再不把这事挖到根儿上，我就要疯了。」
+一声清脆如乐的笑，给这位夫人的絮叨收了尾。她压根没想过要发疯，就跟没想过要跳窗一样。可她想知道，这不过是人之常情。
+可就在这时，方才半起身的蕾拉站了起来。「维奥莱特，我不舒服，你得让我走。好，」这位夫人插话说她明天不妨到蓬佩街（Rue de la Pompe）去一趟，她应了一声，「好，好。」
 叫她说什么都行。她匆匆脱了身。
 外面，汽车候着。
 
@@ -1958,12 +1958,12 @@ The query, which kept repeating itself, tortured her and on that torture was sup
 At the autosuggestion, her thoughts fluttered, scattered, grouped, then suddenly regrouping, produced a name. Beneath her breath she uttered it.
 “Barouffski!”
 ===Chinese===
-“回家。”她对司机说。
+「回家。」她对司机说。
 片刻之前，她还自认为是天下最苦的人。可地狱无论多深，总有更深的一层。在苦难之上再加上不确定，其总和便是悲伤乘以无穷。那个地狱、那份悲伤，是她的——或者说，似乎是她的。她不知道去哪里、做什么、向谁求助。
 那个可怜的出走计划又回来了。她又把它推开。如今她不能用它了。况且，她对自己负有一份责任，对弗普兰克也负有一份。那封信是以什么方式没能到他手里，她无从想象；可它没到他手里这个事实，双重地伤了她——为她自己伤，也为他伤。信若到了，两人都不至于落到这一步。可它没到，从那以后，他必定把她想成什么样了？什么样！
 这个问题反复自问，折磨着她；在这折磨之上，又叠着一个悬而未决的难题：如何让他知道真相。见他，她做不到。写信，她力不能及。因为有些事笔不该写，正如有些事口不该讲。然而她知道，真相必须传到他那里，而传得最好的路子——她想——莫过于当初那封信所自出的那条渠道：一个对他们两人都无所谓、或者干脆怀有敌意的源头。
 这个自我暗示之下，她的思绪扑动、散开、聚拢，随后猛地重新列队，给出了一个名字。她低声吐出它。
-“巴罗夫斯基！”
+「巴罗夫斯基！」
 
 ===Original===
 It was not in provision of this that she had married him. At the time no such possibility had even impossibly loomed. But she had married him precisely as she had obtained a divorce, in order to barricade the future from the past; in order also for the fleshpots which she craved﻿—peace and security. She had not had much of either. None the less, the primary object which she had sought had, in its accomplishment, persisted. He was a barricade. He was her official and paid protector.
@@ -1989,8 +1989,8 @@ On alighting at the perron, Leilah had as always to endure the ceremonial of two
 Leilah passed on and up. For a moment, in the hall above, she hesitated. Then, pushing a portière aside, she entered a salon, went to the window, and looked out. Crossing the court was Verplank.
 ===Chinese===
 蕾拉在门廊台阶下车，照例得经受两名男仆殷勤搀扶的仪节。
-“埃马纽埃尔（Emmanuel），”她对其中一个说，“巴罗夫斯基先生在家吗？”
-“不在，伯爵夫人。”
+「埃马纽埃尔（Emmanuel），」她对其中一个说，「巴罗夫斯基先生在家吗？」
+「不在，伯爵夫人。」
 蕾拉径自往里走，上了楼。片刻，她在楼上厅堂里犹豫。随后，她掀开一道门帘，走进一间客厅，走到窗前望出去。正穿过院子的，是弗普兰克。
 
 ===Original===
@@ -2003,10 +2003,10 @@ With that air domestics have when tidying something objectionable, the footman r
 ===Chinese===
 恐惧，以及对这恐惧的恐惧——孩子被追赶时知道的那种被扼住喉咙的感觉——裹住了她。她想吩咐仆人，就说她出门了、病了、谁也不见，一面转过身。入口近旁一张桌上摆着一套塞夫勒（Sèvres）瓷器。它那柔嫩的色泽在天花板上重复着。脚下是打过蜡、擦得锃亮的地板，一面镜子。她在光溜溜的木地板上滑了一下，踉跄，稳住，到了门边。
 弗普兰克已经进来了。她听得见他。他不是在求见，是在勒令见她。命令的调门陡然升高。
-“告诉你们夫人，我在这儿。”
+「告诉你们夫人，我在这儿。」
 即便那时，想着兴许还能闭门不见，蕾拉退回房里。她心里正拼凑一句话，埃马纽埃尔进来了。
 带着仆人们收拾什么碍眼东西时惯有的神情，那男仆把弗普兰克的命令改装了一遍：
-“有一位先生问，伯爵夫人是否见客？”
+「有一位先生问，伯爵夫人是否见客？」
 
 ===Original===
 “Tell him﻿—”
@@ -2016,10 +2016,10 @@ Retreating yet farther, her eyes on the foe, Leilah stared at him, and, as she r
 Beyond, from the church, came the music of an organ. A requiem was being held. Leilah felt as though it were her own.
 Verplank, his hands clenched, the look of an executioner about him, threw at her:
 ===Chinese===
-“告诉他——”
+「告诉他——」
 可这句还没成形的吩咐终究没有说完。弗普兰克把那人拨到一边，大步走了进来。
 蕾拉在他面前节节后退，朝埃马纽埃尔摆手；仆人带着一副受了人身冒犯的神气退出房间——此刻屋里已充满了开战的震颤。
-她退得更远，眼睛盯着这仇敌；她退，弗普兰克也盯着，往前逼。他的盯视里满是滔滔的威胁，她想：“他会杀了我的。”这念头一起，死亡那张解脱的面孔便出现在她面前——那张神秘的、安慰人的脸，只向独自抵达人间苦难最深处的人显现。
+她退得更远，眼睛盯着这仇敌；她退，弗普兰克也盯着，往前逼。他的盯视里满是滔滔的威胁，她想：「他会杀了我的。」这念头一起，死亡那张解脱的面孔便出现在她面前——那张神秘的、安慰人的脸，只向独自抵达人间苦难最深处的人显现。
 外面，从教堂传来管风琴的乐声。一场安魂弥撒正在进行。蕾拉觉得那仿佛是给她自己做的。
 弗普兰克双手攥紧，周身一副刽子手的神气，向她抛来：
 
@@ -2031,12 +2031,12 @@ Neither heard it. At the menace of the man, Leilah shrank, and in an effort at d
 Angrily he tossed his head.
 “I received none, nor did I need any to tell me that there are women on the street, others in jail, that are less vile than you.”
 ===Chinese===
-“六个月来我一直在找你。我来，就是要你告诉我，我凭什么要找。”
-“*Dies irae, dies illa*（震怒之日，那一天），”一个女人的嗓音以清亮的女低音，出色地响起。
+「六个月来我一直在找你。我来，就是要你告诉我，我凭什么要找。」
+「*Dies irae, dies illa*（震怒之日，那一天），」一个女人的嗓音以清亮的女低音，出色地响起。
 两人都没有听见。在那男人的威逼下，蕾拉瑟缩着，试图防卫，可怜地喊道：
-“格里安！我给你留了一封信。”
+「格里安！我给你留了一封信。」
 他愤然一甩头。
-“我一封也没收到，也不需要谁来告诉我：街上的暗娼，牢里的女犯，都比你干净。”
+「我一封也没收到，也不需要谁来告诉我：街上的暗娼，牢里的女犯，都比你干净。」
 
 ===Original===
 “*Teste David cum Sibylla*,” clearly and beautifully the voice resumed.
@@ -2046,12 +2046,12 @@ With whips in his words, he added:
 At the lash of the outrage, Leilah, joining her hands, held them to him. “Gulian! You are killing me!”
 “It is what you deserve. There are no penalties now for such turpitudes as yours. But, when there were, women like you were beaten with rods, they were lapidated, stoned to death, and death was too good for them; they should have been made to go about, as they afterward were, as you should be, in a yellow wig, in a yellow gown, that even children might point and cry: ‘Shame!’ ”
 ===Chinese===
-“*Teste David cum Sibylla*（大卫与西比拉可为见证），”那嗓音清美地续道。
-“格里安！”蕾拉又喊。
+「*Teste David cum Sibylla*（大卫与西比拉可为见证），」那嗓音清美地续道。
+「格里安！」蕾拉又喊。
 他的话里带着鞭子，又添一句：
-“就是娼妇也做不出比你更下作的行事。”
-这一记凌辱的鞭子抽下来，蕾拉合起双手，向他伸过去。“格里安！你在杀我！”
-“这是你应得的。如今对你这等的丑行再没有刑罚了。可从前有的时候，你这样的女人是要挨鞭笞的，是要被绑去受石刑、被石头砸死的，而且死刑对她们都嫌太便宜；本该让她们——后来也确实让了——像你该受的那样，戴着黄色假发、穿着黄裙子游街，好连小孩子都能指着她喊：‘可耻！’”
+「就是娼妇也做不出比你更下作的行事。」
+这一记凌辱的鞭子抽下来，蕾拉合起双手，向他伸过去。「格里安！你在杀我！」
+「这是你应得的。如今对你这等的丑行再没有刑罚了。可从前有的时候，你这样的女人是要挨鞭笞的，是要被绑去受石刑、被石头砸死的，而且死刑对她们都嫌太便宜；本该让她们——后来也确实让了——像你该受的那样，戴着黄色假发、穿着黄裙子游街，好连小孩子都能指着她喊：『可耻！』」
 
 ===Original===
 The words, which he tore from his mouth, he hurled at her. She cowered before them. On a chair nearby she had put her bag. Her wrap had fallen from her. In the church now the hymn had ceased. The ringing of the Elevation was beginning.
@@ -2062,11 +2062,11 @@ Her hands, still joined, were still extended, and in her face was an expression 
 “I do know. I know you and your lies, and the infamy of them too well. At Coronado﻿—”
 ===Chinese===
 这些话他从嘴里撕下来，掷到她身上。她在话前蜷缩。近旁一张椅子上放着她的小提包。她的披肩从身上滑落了。教堂里的圣咏这时已停。举扬圣体的铃声正开始鸣响。
-“格里安！好像『可耻』没有冲我喊过似的！格里安，我挨过鞭笞，挨过石头。我若还活着，只为求你一点怜悯。”
+「格里安！好像『可耻』没有冲我喊过似的！格里安，我挨过鞭笞，挨过石头。我若还活着，只为求你一点怜悯。」
 她的双手仍合着、仍伸着，脸上是一副彻底绝望的神情。可这副殉道者的姿态在他看来是虚伪中最可憎的，于是他带着续了新的怒气，又鞭了她一记。
-“怜悯？是啊，你要怜悯——你，对我的背信里那样残忍的你。一个扫烟囱的都比你知廉耻，一个洗碗工都比你有心肝。我把我的信托、我的爱、我的名誉放进你手里，而你这个要怜悯的人，把它们拖进了泥里。”
-“格里安！”此刻她心里升起那股不可战胜的、对公道的需要——它驱策最弱者起而抗议冤屈的暴虐。“格里安！等你知道了！”
-“我知道。我太知道你、太知道你的谎、也太知道那些谎的下作了。在科罗纳多——”
+「怜悯？是啊，你要怜悯——你，对我的背信里那样残忍的你。一个扫烟囱的都比你知廉耻，一个洗碗工都比你有心肝。我把我的信托、我的爱、我的名誉放进你手里，而你这个要怜悯的人，把它们拖进了泥里。」
+「格里安！」此刻她心里升起那股不可战胜的、对公道的需要——它驱策最弱者起而抗议冤屈的暴虐。「格里安！等你知道了！」
+「我知道。我太知道你、太知道你的谎、也太知道那些谎的下作了。在科罗纳多——」
 
 ===Original===
 “Gulian! You are not killing me merely, you torture my very soul.”
@@ -2076,11 +2076,11 @@ The brutality of the arraignment shook her. She leaned against the chair for sup
 “Gulian, if only you knew! If only you had had that letter! Had it reached you, you would know that there was no deceit, that I left you for your sake as well as my own. Gulian, if I had not gone you would have seen and made me tell you, and then it may be you would have taken me and thrown me with you from the yacht.”
 There were tears in her words. With one hand she held to the chair, the other she raised to her head. It pained her. She felt bruised and looked it.
 ===Chinese===
-“格里安！你不只是在杀我，你在拷问我的灵魂。”
+「格里安！你不只是在杀我，你在拷问我的灵魂。」
 他冷笑。
-“是吗？真是吗！不，你可真抬举自己。这是我想做的，可连这个你也骗了我。有灵魂的女人做不出这种没有灵魂的事。”
+「是吗？真是吗！不，你可真抬举自己。这是我想做的，可连这个你也骗了我。有灵魂的女人做不出这种没有灵魂的事。」
 这番控诉的残暴震得她发颤。她靠住椅子支撑着。她感到无望、无助、无防，可正是那股对公道的需要仍在驱策她，使她再度抗辩。
-“格里安，你要是知道就好了！你要是收到那封信就好了！它若到了你手里，你就会知道这里没有欺骗，知道我离开你，既为我自己，也为你自己。格里安，我若不走，你就会看出来、逼我说出来，那时说不定你会拉着我和你一起从游艇上跳进海里。”
+「格里安，你要是知道就好了！你要是收到那封信就好了！它若到了你手里，你就会知道这里没有欺骗，知道我离开你，既为我自己，也为你自己。格里安，我若不走，你就会看出来、逼我说出来，那时说不定你会拉着我和你一起从游艇上跳进海里。」
 她的话里带着泪。一只手扶着椅子，另一只手举到头上。头在痛。她觉得自己遍体鳞伤，看上去也确实如此。
 
 ===Original===
@@ -2108,10 +2108,10 @@ He moved back.
 ===Chinese===
 外面，一个歌者的嗓音倚着管风琴的琶音，像一根金线笔直攀升。它低下去，又扬起来。不多时，在一个音上，仿佛骤然绷断，它停了。管风琴继续着。它重续那支颂歌，铺出一段缓缓上升的音阶，仿佛沿着永恒那没有尽头的台阶，向上、向前，托举着死者的灵魂。
 蕾拉但愿那是自己的灵魂。她凄然续道：
-“上帝知道，那样倒好。什么都比你现在这样对我说话强。”
+「上帝知道，那样倒好。什么都比你现在这样对我说话强。」
 世上有一种叫人心软的无辜，一种解除武装的诚恳，一种能直面一切证据的坦白；弗普兰克本打算用他认定她全然应得的轻蔑把这女人压垮，却不由自主地被她话中那显而易见的真挚、还有那显而易见的凄楚打动了。
 他退了一步。
-“你是说，我会逼你说出来？”
+「你是说，我会逼你说出来？」
 
 ===Original===
 “Yes. Yes. You would have.”
@@ -2121,12 +2121,12 @@ Leilah, still holding one hand to her head, raised the other from the chair, and
 Before replying, she looked away.
 “What I hid from you rather than repeat.”
 ===Chinese===
-“会。会。你会的。”
-“可逼你说什么？”
+「会。会。你会的。」
+「可逼你说什么？」
 蕾拉仍把一只手按在头上，另一只手从椅子上抬起，做了个手势——轻微，却荒凉。
-“是什么？”他问。
+「是什么？」他问。
 回答之前，她把目光移开。
-“那件事我宁可瞒着你，也不愿重述。”
+「那件事我宁可瞒着你，也不愿重述。」
 
 ===Original===
 “But repeat what?”
@@ -2136,12 +2136,12 @@ Her face still turned from him, she answered:
 But Leilah would not or could not speak. Her mouth contracted as though she were choking, and she put a hand to her throat.
 “Tell me,” he insisted.
 ===Chinese===
-“可重述什么？”
+「可重述什么？」
 她仍把脸背着他，答道：
-“一件事，我的——一样奥格斯顿先生（Mr. Ogston）寄给我的东西。”
-“奥格斯顿先生！”弗普兰克失声。这称呼的正式程度令他骇然。“你是说你父亲？他寄给你什么？”
+「一件事，我的——一样奥格斯顿先生（Mr. Ogston）寄给我的东西。」
+「奥格斯顿先生！」弗普兰克失声。这称呼的正式程度令他骇然。「你是说你父亲？他寄给你什么？」
 可蕾拉不肯说，也说不出。她的嘴抽紧，仿佛透不过气，一只手按住喉咙。
-“告诉我。”他坚持。
+「告诉我。」他坚持。
 
 ===Original===
 She turned, and beseechingly she looked at him.
@@ -2152,11 +2152,11 @@ At that Verplank moved nearer, and so dominatingly that again she extended her h
 “Yes, you.”
 ===Chinese===
 她转过身，哀恳地望着他。
-“格里安，我说不出口。”
+「格里安，我说不出口。」
 这话一出，弗普兰克逼近过来，那样咄咄逼人，她又伸出了双手。
-“格里安，我会找别人告诉你。我本就打算这样。相信我，这样更好。”
-“与我有关？”
-“是，与你。”
+「格里安，我会找别人告诉你。我本就打算这样。相信我，这样更好。」
+「与我有关？」
+「是，与你。」
 
 ===Original===
 “And you?”
@@ -2166,12 +2166,12 @@ At that Verplank moved nearer, and so dominatingly that again she extended her h
 But Verplank, his jaw ominously square, confronted her.
 “I say you shall.”
 ===Chinese===
-“也与你？”
-“是，与我们两个。”
-“那你就得告诉我，现在就告诉我。听见没有？”
-“格里安！”她喊。她把合着的双手举向他。“格里安！”
+「也与你？」
+「是，与我们两个。」
+「那你就得告诉我，现在就告诉我。听见没有？」
+「格里安！」她喊。她把合着的双手举向他。「格里安！」
 可弗普兰克下颌绷成不祥的方角，与她对面而立。
-“我说了，你就得说。”
+「我说了，你就得说。」
 
 ===Original===
 “Don’t look at me then,” she pleaded. “Bend your head, bend it lower. One second, then I will. One second﻿—one. Ah, God! I cannot.”
@@ -2181,12 +2181,12 @@ Verplank, who at her bidding had stooped, straightened himself, and caught at he
 “Your mother loved my father!”
 “Gulian, I am his daughter.”
 ===Chinese===
-“那你就别看着我，”她哀求，“低下头，再低些。一秒钟，然后我就说。一秒钟——就一。啊，上帝！我说不出口。”
+「那你就别看着我，」她哀求，「低下头，再低些。一秒钟，然后我就说。一秒钟——就一。啊，上帝！我说不出口。」
 依着她的话俯下头去的弗普兰克直起身，一把抓住她。
-“我说了，你就得说。”
-“格里安，等一下。给我一刻。现在再低下头。一刻，格里安；你的父亲，你的父亲——我的母亲爱过他。”
-“你的母亲爱过我的父亲！”
-“格里安，我是他的女儿。”
+「我说了，你就得说。」
+「格里安，等一下。给我一刻。现在再低下头。一刻，格里安；你的父亲，你的父亲——我的母亲爱过他。」
+「你的母亲爱过我的父亲！」
+「格里安，我是他的女儿。」
 
 ===Original===
 “You are what?”
@@ -2196,11 +2196,11 @@ Savagely he turned to her.
 “And you believe this?”
 Leilah, her head bowed, her face covered, shook with sobs.
 ===Chinese===
-“你是什么？”
-“我是你的妹妹。”
+「你是什么？」
+「我是你的妹妹。」
 她低声说出这话，双手掩面。弗普兰克一个激灵，再度直起身，抬起手臂，做了一个大大的、原始的、荒唐而又人性的手势，朝空处击去。
 他狂暴地转向她。
-“而这个你信？”
+「而这个你信？」
 蕾拉低着头，掩着脸，抽泣得直颤。
 
 ===Original===
@@ -2211,11 +2211,11 @@ A fresh access seized her. He could not see her tears, he heard them.
 “And it was for this you got a divorce?”
 On the chair beside her was her bag. She felt in it, and got out a handkerchief.
 ===Chinese===
-“你信这个？”他重复。
-“有几封信，”她讷讷地说，“三封信。谁读了都不能不——不能不——”
-“你就为这个离开我？”
+「你信这个？」他重复。
+「有几封信，」她讷讷地说，「三封信。谁读了都不能不——不能不——」
+「你就为这个离开我？」
 新一阵恸哭攫住了她。他看不见她的泪，却听得见。
-“你就为这个办了离婚？”
+「你就为这个办了离婚？」
 她身旁的椅子上放着提包。她伸手进去，摸出一方手帕。
 
 ===Original===
@@ -2226,11 +2226,11 @@ Impotently he stamped a foot. He was furious still. But his anger had deflected.
 “Rubbish! That’s what your barriers are.”
 Leilah, wiping her eyes, turned from him. The barriers, however fragile, were not rubbish to her.
 ===Chinese===
-“你就为这个嫁了那个下流胚？”
+「你就为这个嫁了那个下流胚？」
 她举着那方细麻纱帕，贴着一张湿而苍白的脸，带着无穷的迟疑，慢慢转向他。
-“我以为你会忘掉。我以为你会另娶。我以为你会幸福。我多盼着你会。可我离开你、离婚、再嫁，这些事没有一件是冲着幸福去的。它们原是要在我们中间充当壁垒。”
+「我以为你会忘掉。我以为你会另娶。我以为你会幸福。我多盼着你会。可我离开你、离婚、再嫁，这些事没有一件是冲着幸福去的。它们原是要在我们中间充当壁垒。」
 他颓然跺了跺脚。他还在盛怒之中，可怒火已经偏转。他恼的与其说是她，不如说是这个局面。
-“胡扯！你的壁垒就是这么回事。”
+「胡扯！你的壁垒就是这么回事。」
 蕾拉拭着眼睛，把脸从他那边转开。那壁垒，再怎么脆弱，对她可不是胡扯。
 
 ===Original===
@@ -2242,11 +2242,11 @@ Verplank moved back.
 “Go! Go where?”
 ===Chinese===
 他怒气不减地继续：
-“至于巴罗夫斯基——”
+「至于巴罗夫斯基——」
 可蕾拉又转向他，打断道：
-“格里安，让我告诉你。昨天夜里我打定主意，要托人求你看在我的份上走开。格里安，我以为你会的；可我也下了决心，你若不走，我就走。”
+「格里安，让我告诉你。昨天夜里我打定主意，要托人求你看在我的份上走开。格里安，我以为你会的；可我也下了决心，你若不走，我就走。」
 弗普兰克退了一步。
-“走！走去哪儿？”
+「走！走去哪儿？」
 
 ===Original===
 “Ah! God knows! Anywhere. Wherever I could hide myself. Wherever I could hide my love for you.”
@@ -2256,12 +2256,12 @@ Her eyes had been raised to his. At the confession they lowered of themselves. T
 In miserable protest, she half raised a hand.
 “Gulian, when I read those letters my youth died in me. Never since they reached me have I had the heart to smile. If you had seen them you would have felt the truth in every line.”
 ===Chinese===
-“啊！上帝知道！哪儿都行。随便哪个我能藏住自己的地方。随便哪个我能藏住我对你的爱的地方。”
+「啊！上帝知道！哪儿都行。随便哪个我能藏住自己的地方。随便哪个我能藏住我对你的爱的地方。」
 她的眼睛原是抬着望他的。这句自白出口，眼睛自己垂了下去。随后她重又直视他的脸。
-“格里安，冲我喊『可耻』的正是它。用比你说的那些更苦的鞭子抽我的，正是它。你说壁垒算不了什么。格里安，你错了。于我，它们是永恒的。”
-“是啊，”他愤然反唇相讥，“是啊，倘若你这套话是真的。可它不是。这是彻头彻尾的胡说。”
+「格里安，冲我喊『可耻』的正是它。用比你说的那些更苦的鞭子抽我的，正是它。你说壁垒算不了什么。格里安，你错了。于我，它们是永恒的。」
+「是啊，」他愤然反唇相讥，「是啊，倘若你这套话是真的。可它不是。这是彻头彻尾的胡说。」
 她惨然抗议似的半举起一只手。
-“格里安，读那些信的时候，我的青春就在我心里死了。从它们到我手里那天起，我再没心思笑过。你若见过它们，你会觉出每一行里的真实。”
+「格里安，读那些信的时候，我的青春就在我心里死了。从它们到我手里那天起，我再没心思笑过。你若见过它们，你会觉出每一行里的真实。」
 
 ===Original===
 “I would have felt nothing of the kind; the fact that you still care for me ought to show you that they are false.”
@@ -2271,11 +2271,11 @@ She was making an effort to answer. He stopped her.
 “Listen to this. If you can’t act, I shall. My mother is in London. Tomorrow she is to be here. Probably she can tell me the truth. If not, I will go to the States. There I will see your father. When I return it will be with proofs. I will bring them if I have to drag that old scoundrel with me.”
 He paused. Though angry still, her story had pacified him. He felt it to be false, none the less she had believed it and the fact that she had, absolved her of much that she had done. However she had erred, she had at least tried to do right. He closed and opened a hand, looked at it and from it looked at her.
 ===Chinese===
-“我什么也觉不出；你如今还惦着我，这一点本该让你明白那些信是假的。”
-“格里安，我也想这样想；可想的时候我就觉得，我是在替自己求情。”
-“那么，看在上帝份上，别再求情了，行动起来！看看你自己，看看我！我们就算来自两个星球，也不能更不相像了。”
+「我什么也觉不出；你如今还惦着我，这一点本该让你明白那些信是假的。」
+「格里安，我也想这样想；可想的时候我就觉得，我是在替自己求情。」
+「那么，看在上帝份上，别再求情了，行动起来！看看你自己，看看我！我们就算来自两个星球，也不能更不相像了。」
 她正要勉力作答。他止住了她。
-“听好。你若不动手，我就动手。我母亲在伦敦。明天她就到这儿。多半她能告诉我真相。若不能，我就回美国去。我要去见你父亲。等我回来，手里就会带着证据。哪怕得把那老恶棍亲手拖来，我也会把证据带来。”
+「听好。你若不动手，我就动手。我母亲在伦敦。明天她就到这儿。多半她能告诉我真相。若不能，我就回美国去。我要去见你父亲。等我回来，手里就会带着证据。哪怕得把那老恶棍亲手拖来，我也会把证据带来。」
 他顿住。怒气虽在，她这套话已让他平静了些。他觉得那是假的，可她信了；而她信了这一事实，便为她所做的许多事开了脱。无论她怎么错，她至少努力想做对的。他一只手握拢又张开，看看它，又从它看到她。
 
 ===Original===
@@ -2286,12 +2286,12 @@ She caught at a straw. Usually, between four and seven, Barouffski was tabled at
 “Come at five.”
 Verplank, appeased, nodded. “Very good, at five then.”
 ===Chinese===
-“可我先得见我母亲。不管怎样，我明天会来。对，就这么办。我为什么不能来。为什么不能？”
+「可我先得见我母亲。不管怎样，我明天会来。对，就这么办。我为什么不能来。为什么不能？」
 蕾拉没有回答。她不信他会来：除了给他们两人再添一层新的苦痛，他没有来的理由。她讲给他听、而他疑信参半地听下的那个恐怖，于她是福音——一卷恶的福音，是的，却仍是一卷真的。况且他若真来——他反正说了要来——兴许会撞见巴罗夫斯基，她惊恐地预见到拳脚，随后是一场决斗——她还不知道，那决斗当时已迫在眉睫。
-“为什么不能？”弗普兰克重复，一面用狐疑的目光在她身上搜来索去，仿佛窥破了她的盘算，并为之心生不快。
+「为什么不能？」弗普兰克重复，一面用狐疑的目光在她身上搜来索去，仿佛窥破了她的盘算，并为之心生不快。
 她抓住了一根稻草。往常，四点到七点，巴罗夫斯基总坐在巴卡拉（baccarat）赌桌前，赌的是她的钱。她递出了这根稻草。
-“五点来吧。”
-弗普兰克消了气，点头。“很好，那就五点。”
+「五点来吧。」
+弗普兰克消了气，点头。「很好，那就五点。」
 
 ===Original===
 But at once she realised that other safeguards were needful. She hesitated, looked about her, looked at Verplank, gave him his hat, motioned to him. Then, preceding him, she passed into an adjoining salon, entered the dining room and moved from it to the garden below.
@@ -2305,7 +2305,7 @@ For a second he considered her. Her face was as a book in which he could read th
 他半是懵懂地跟了去。
 空气载着芬芳，被教堂的乐声搅动；那群狗一看见他，便挟着威胁猛冲过来，绷紧锁链，恶狠狠地吠成一片。
 弗普兰克淡淡地扫了它们一眼，又看向更远处那扇门——蕾拉正引他往那儿去。
-两人到了门边，她推开它，说：“明天从这边进来，好吗？”
+两人到了门边，她推开它，说：「明天从这边进来，好吗？」
 有几秒他端详她。她的脸像一本书，缘由他一读便知。念及种种，尤其是那场决斗，这一切在他看来未免太孩子气。
 
 ===Original===
@@ -2316,9 +2316,9 @@ Again he nodded. In a moment he had gone.
 Leilah, closing the gate behind him watched him go. It was, she felt, her last earthly sight of him. There would be no going away together. He would never come back. Never. His mother, if she knew the truth, could only substantiate it. If she did not, another would. Helplessly she held at the gate. A vagrant passed, she did not see. A hawker called, she did not hear. She was not only helpless, she was hopeless. She wished that death really were, that it could beneficently come, take her, shroud her in blankness, in endless oblivion of what was and of what might have been. Long since the dogs, mollified by Verplank’s exit, had ceased to bark. Shrilly now from the church came boys’ fresh voices. The music of them stirred her a little and she turned.
 Before her, framed in a window of the dining room, Barouffski stood. At sight of him she started. Amiably he smiled. When she looked again he had vanished.
 ===Chinese===
-可他把帽子扣回头上，冷硬地点头。“在那之前，我倒隐隐觉得，我们中间或许要出一笔亏空。”
+可他把帽子扣回头上，冷硬地点头。「在那之前，我倒隐隐觉得，我们中间或许要出一笔亏空。」
 这个说法——本身也许过于确切了——让她受不住，这一点在她眼睛里显了出来。
-他不理会她们眼中的诘问，又点了点头。“我从这边来，只为让我们能一起从另一边离开。”
+他不理会她眼中的诘问，又点了点头。「我从这边来，只为让我们能一起从另一边离开。」
 他再点点头。转眼人已走了。
 蕾拉在他身后关上大门，望着他走远。这是她在这世上见他的最后一面，她感觉到了。不会再有双双出走。他再也不会回来。永远不会。他母亲若知道真相，只能证实它；若不知道，另一个人也会知道。她无望地扶着门。一个流浪汉走过，她没有看见。一个小贩叫卖，她没有听见。她不只是无助，她是无望。她但愿死亡真的存在，能仁慈地来，带她走，把她裹进一片空无，裹进对已然的和本可然的万事的无尽遗忘。狗早在弗普兰克出去时就安静了。此刻，教堂里尖亮地响起男童们清新的嗓音。那乐声轻轻搅动了她，她转过身。
 她面前，饭厅的一扇窗框里，站着巴罗夫斯基。一见他她一惊。他和蔼地笑。她再看时，他已不见了。
@@ -2332,11 +2332,11 @@ He was quite near her now and, with his head held a trifle to one side he was re
 Without looking at him, Leilah shook her head. “Nothing. Nothing at least that I did not know.”
 ===Chinese===
 可不多时，在下面门道里，他仍笑着，重新现身。
-“多美的一天，是不是？”他油滑地搓着手。“家里来了客人吧，*cara mia*（亲爱的）？”
-他一面说一面向她走来，温文尔雅地续道！“他们都说些什么来着？”
+「多美的一天，是不是？」他油滑地搓着手。「家里来了客人吧，*cara mia*（亲爱的）？」
+他一面说一面向她走来，温文尔雅地续道：「他们都说些什么来着？」
 他已离她很近，头微微偏向一侧，用一种宠溺的温存打量她，像打量一个孩子。
-“他们没跟你说什么新鲜的吧，*cara mia*？”
-蕾拉不看他，摇了摇头。“没什么。至少没有一件是我本来不知道的。”
+「他们没跟你说什么新鲜的吧，*cara mia*？」
+蕾拉不看他，摇了摇头。「没什么。至少没有一件是我本来不知道的。」
 
 ===Original===
 Smiling still, indulgent as before, Barouffski plucked at his pointed beard. “And what is that, *cara mia*?”
@@ -2346,12 +2346,12 @@ Barouffski’s smile broadened. “Bah! They exaggerated, *cara mia*. It is the 
 He was still smiling, but the smile wholly muscular, was one in which the eyes have no part. The “visitors” whom he affected to ridicule, alarmed him. They were, he knew, quite capable of taking Leilah away. Her presence or absence was quite one to him. Only if she departed, so would her purse.
 “Will you not?” he repeated.
 ===Chinese===
-巴罗夫斯基仍笑着，仍那样宠溺，捻着他的尖胡须。“那是些什么呢，*cara mia*？”
+巴罗夫斯基仍笑着，仍那样宠溺，捻着他的尖胡须。「那是些什么呢，*cara mia*？」
 她远远地、用一个没有颜色的声音，仿佛根本不是对他说、只是对自己说，答道：
-“我是世上最苦的女人。”
-巴罗夫斯基的笑意宽了。“呸！他们夸大其词了，*cara mia*。世道就是这样。*Mon Dieu, à qui se fier?*（我的天，还能信谁呢？）您根本不是他们说的那种人。您是——该怎么说呢——也许有点欠审慎。就是这么回事，有点欠审慎。”他指着长凳。“您不坐坐吗？”
+「我是世上最苦的女人。」
+巴罗夫斯基的笑意宽了。「呸！他们夸大其词了，*cara mia*。世道就是这样。*Mon Dieu, à qui se fier?*（我的天，还能信谁呢？）您根本不是他们说的那种人。您是——该怎么说呢——也许有点欠审慎。就是这么回事，有点欠审慎。」他指着长凳。「您不坐坐吗？」
 他还在微笑，可那笑纯然是肌肉的事，眼睛在里面没有份。他佯作讥嘲的那些「访客」令他惊慌。他知道，他们完全有可能把蕾拉带走。她在与不在，对他本无二致。只是她若走，她的钱袋也会跟着走。
-“您不坐吗？”他重复。
+「您不坐吗？」他重复。
 
 ===Original===
 “I am going in.”
@@ -2361,12 +2361,12 @@ At this Leilah, who had passed him, turned.
 “You see, *cara mia*, supposing I had visitors. Supposing rather I had a visitor. We are only supposing, are we not? *Bon!* Supposing this visitor happened to be what we call an *ancienne*, an old flame, an inamorata of mine. Supposing that were so. Do you know what you could do?”
 “No,” Leilah from over her shoulder answered. “Nor do I care.”
 ===Chinese===
-“我进去了。”
-“当然，*cara mia*。悉听尊便。不过——”
+「我进去了。」
+「当然，*cara mia*。悉听尊便。不过——」
 这话让已经走过他的蕾拉转过身。
-“嗯，什么？”
-“您瞧，*cara mia*，假设我有了访客。不如说，假设我有一位访客。我们只是假设，对不对？*Bon!*（好！）假设这位访客碰巧是我们所谓的 *ancienne*（旧相好）、一段旧情、我从前的一位恋人。假设如此。您知道您能做什么吗？”
-“不知道，”蕾拉越过肩头答道。“也不想知道。”
+「嗯，什么？」
+「您瞧，*cara mia*，假设我有了访客。不如说，假设我有一位访客。我们只是假设，对不对？*Bon!*（好！）假设这位访客碰巧是我们所谓的 *ancienne*（旧相好）、一段旧情、我从前的一位恋人。假设如此。您知道您能做什么吗？」
+「不知道，」蕾拉越过肩头答道。「也不想知道。」
 
 ===Original===
 “Forgive me, *cara mia*. You mean that you do not care to be informed. Yet you should know, for you could if you wished have me fined. Yes, that is what you could do. You could have me fined.
@@ -2376,12 +2376,12 @@ But Leilah now was approaching the entrance.
 As he spoke, he bowed. “*Bon, à ce soir*, *cara mia*. And a last word. If I may advise, do not be led into indiscretions.”
 “Do not,” he repeated, while shrilly from the adjacent church came the voices of boys chanting the final phrase of the Pater Noster:
 ===Chinese===
-“恕我直言，*cara mia*。您是说您不想听人告知。可您应该知道，因为只要您愿意，您可以让我吃罚金。对，那就是您能做的。您可以让我吃罚金。
-“可我呢，”他续道，“您知道在同样的情形下，我能做什么吗？不如说，您知道法律说我可以做什么吗？您知道吗，*cara mia*？知道吗？说真的，您应该知道。”
+「恕我直言，*cara mia*。您是说您不想听人告知。可您应该知道，因为只要您愿意，您可以让我吃罚金。对，那就是您能做的。您可以让我吃罚金。」
+「可我呢，」他续道，「您知道在同样的情形下，我能做什么吗？不如说，您知道法律说我可以做什么吗？您知道吗，*cara mia*？知道吗？说真的，您应该知道。」
 可蕾拉这时已快走到入口。
-“怎么！”巴罗夫斯基叫道，“您不感兴趣？您真要走？”
-他一面说一面躬身。“*Bon, à ce soir*（好，晚上见），*cara mia*。还有一句最后的话。恕我进言，别被引入轻率之举。”
-“别，”他重复道。与此同时，毗邻教堂里尖亮地传来男童们诵念《天主经》（Pater Noster）末句的嗓音：
+「怎么！」巴罗夫斯基叫道，「您不感兴趣？您真要走？」
+他一面说一面躬身。「*Bon, à ce soir*（好，晚上见），*cara mia*。还有一句最后的话。恕我进言，别被引入轻率之举。」
+「别，」他重复道。与此同时，毗邻教堂里尖亮地传来男童们诵念《天主经》（Pater Noster）末句的嗓音：
 
 ===Original===
 “*Sed libera nos a malo.*”
@@ -2389,10 +2389,10 @@ As he spoke, he bowed. “*Bon, à ce soir*, *cara mia*. And a last word. If I m
 But Leilah now had entered the house.
 “Otherwise,” he continued to himself and moving to the kennels, patted the dogs, “otherwise a sojourn in Poland may improve you.”
 ===Chinese===
-“*Sed libera nos a malo*（但救我们免于凶恶）。”
-“正是这句，”他冲着蕾拉离去的背影喊，“不如求告，让你们得脱于它们。否则——”
+「*Sed libera nos a malo*（但救我们免于凶恶）。」
+「正是这句，」他冲着蕾拉离去的背影喊，「不如求告，让你们得脱于它们。否则——」
 可蕾拉已经进了屋。
-“否则，”他自顾自继续说，一面走向狗舍拍拍那些狗，“否则，去波兰小住一阵，兴许能把您调理好。”
+「否则，」他自顾自继续说，一面走向狗舍拍拍那些狗，「否则，去波兰小住一阵，兴许能把您调理好。」
 
 ## IX / 九
 
@@ -2785,7 +2785,7 @@ Frostily this ingénue considered the youth. “Parsnips, don’t look at me in 
 
 「奥蕾莉亚，」这可怜虫可怜巴巴地插嘴，「你说『咱们结婚』，从来不肯漏掉一句『倘若真结得成』！」
 
-那是要教你别事事想当然。我从前订过婚——往后保不住还会再订。
+「那是要教你别事事想当然。我从前订过婚——往后保不住还会再订。」
 
 「订、订过！」慌了神的巴特卡普斯结巴起来。「再、再订！」
 
@@ -2946,7 +2946,7 @@ Save Barouffski, no one noticed. For a moment his eyes shifted absently. It was 
 ===Chinese===
 弗普兰克俯下身，翻起裤脚。方才他还在琢磨进攻的路数，尤其是一记格挡之后的直刺反还；他弹身站直，仿佛正把这一刺递出去。
 
-可这时德·弗雷努瓦走过来了。西尔弗斯泰尔斯让到一旁，蒂什凯维奇——一个高瘦个子、鹰钩鼻、隐约带几分学究气的人——和帕伦西亚也聚了过来；后者两道浓黑的眉毛连成一线，蓄着一部黑胡子，活像扮成俱乐部绅士的弗拉·迪亚沃洛（Fra Diavolo，传说中的义大利大盗）。
+可这时德·弗雷努瓦走过来了。西尔弗斯泰尔斯让到一旁，蒂什凯维奇——一个高瘦个子、鹰钩鼻、隐约带几分学究气的人——和帕伦西亚也聚了过来；后者两道浓黑的眉毛连成一线，蓄着一部黑胡子，活像扮成俱乐部绅士的弗拉·迪亚沃洛（Fra Diavolo，传说中的意大利大盗）。
 
 德·弗雷努瓦从一只绿长袋里取出一对花剑，剑柄朝前，递给弗普兰克。弗普兰克握住一支，为试剑性——或试自己的腕性——朝空气抽了一鞭。这动作显出臂膀的柔韧、肌肉的松快，那二头肌的隆起，唯有锻炼才能养成。
 
@@ -3516,7 +3516,7 @@ But at the suggestion which was a command she undid the lace, loosened the cloak
 
 「不是那个缘故。」
 
-「那就是为离婚！可你同那具阴沉的活尸的婚姻，不见得比我同你的哪个女仆更实在。那份判决出了内华达便毫无效力。不过也不必费事去撤它，跟我走，让这条蜥蜴另娶一个去。」
+「那就是为离婚！可你同那个阴沉的下流胚的婚姻，不见得比我同你的哪个女仆更实在。那份判决出了内华达便毫无效力。不过也不必费事去撤它，跟我走，让这条蜥蜴另娶一个去。」
 
 「格里安，是，可眼下你总看得出，这不可能。」
 
@@ -3722,7 +3722,7 @@ He paused and awkwardly added:
 ===Chinese===
 「还用起誓吗？」
 
-他还在瞪。真相当头一击，像化学沉淀一样在我们身上、在我们里面起作用，正把他向她的清白、连同它自己的清白，一一披露出来。
+他还在瞪。真相当头一击，像化学沉淀一样在我们身上、在我们里面起作用，正向他披露出她的清白，连同真相自身的清白。
 
 「还用吗？」她重复。
 
@@ -3949,7 +3949,7 @@ Quicker than she, he caught and tossed her spinning on the sofa. Then, running t
 
 “Emmanuel! The dogs!”
 ===Chinese===
-「我早该如何道了，」她对自己说；一意识到他方才一直在偷听，她也随即意识到：这倒是个再好不过的机会，正好提她心里盘算的那桩交易。
+「我早该知道了，」她对自己说；一意识到他方才一直在偷听，她也随即意识到：这倒是个再好不过的机会，正好提她心里盘算的那桩交易。
 
 这些念头在他现身的一刹那间闪过，一时却被定住。她转身时看见的只是那个男人。此刻朝她扑来的却是一个生物，脸上的表情毒恶到这般地步，她本能地想求援，起了唤弗普兰克的念头，重又转向挂毯。
 
@@ -4090,7 +4090,7 @@ Without, her motor waited. She told the groom to have it follow her. The air tem
 
 ===Chinese===
 这个计划让弗普兰克称心。他立刻同意了。他告诉她第二天就来。
-等他来了，她补充道：「今晚我去歌剧院；埃利-凯特根一家邀请了我。这是我看这个世界的最后一眼。」
+他既应承下来，她又补充道：「今晚我去歌剧院；埃利-凯特根一家邀请了我。这是我看这个世界的最后一眼。」
 随后不久，出逃的各项安排都已办妥，她离开了旅馆。
 门外，她的汽车等着。她让司机开着车跟在她后面。天气诱人，虽然天色阴沉沉的。她想起加利福尼亚的烈日，想起纽约热切的闪烁。她不知道他们会不会回到那里去。也许，她对自己说，我们终究会见到博拉博拉岛（Bora-Bora）。
 
@@ -4125,7 +4125,7 @@ Leilah’s motor flew off and she sank back, wondering at herself, wondering rat
 Barouffski had a different interpretation. At the Joyeuses he had seen Leilah and d’Arcy together. Now, here they were again. The circumstance, of which the fortuitousness was unknown to him, irritated him for that very cause. But he could imagine and did. At once it was clear to him that the brute was after the blue eyes of her bankbook. The deduction, however erroneous, was easy. He was viewing the matter, not, as he fancied, from d’Arcy’s standpoint, but from his own. In spite of which, or rather precisely on that account, he told himself that d’Arcy was a damned scoundrel. The humour of this quite escaped him. But that perhaps was in the order of things.
 
 ===Chinese===
-他立刻又把帽子摘了下来，笔直地脱开头顶，高高举在空中。一辆漂亮的布劳厄姆马车（brougham）飞驰而过，维奥莱特·西尔弗斯泰尔斯正从车里用明亮的眼睛张望。
+他立刻又把帽子摘了下来，笔直地脱开头顶，高高举在空中。一辆漂亮的布鲁厄姆马车（brougham）飞驰而过，维奥莱特·西尔弗斯泰尔斯正从车里用明亮的眼睛张望。
 碰巧，巴罗夫斯基也在那时经过，无人注意，却注意着一切。
 蕾拉的汽车飞驰而去，她向后靠坐，为自己纳罕，更确切地说，是为究竟是什么恶毒而不洁的影响，竟能促使她邀请这个男人而纳罕——她厌恶他，正如——尽管有一种相反的理论——正经女人厌恶他这一类型的男人那样。虽然当时她不明白是什么在驱使她，事后她却觉得，那想必就是命运。
 巴罗夫斯基另有一番解释。在茹瓦耶兹家他见过蕾拉和达尔西在一起。现在，他们又在这里。这一情况——他并不知道其偶然性——恰恰因其偶然而激怒了他。但他能够想象，也确实想象了。他立刻明白了：那头畜生盯上的是她那本银行存折的蓝眼睛。这推断虽然错误，却来得容易。他看待这件事，并非如他自己所想，是从达尔西的立场，而是从他自己的立场。尽管如此，或者毋宁说正因如此，他告诉自己：达尔西是个该死的恶棍。这其中的幽默他全然没有领会。但那或许也是事物之常理。
@@ -4284,7 +4284,7 @@ Beyond, Leilah appeared, d’Arcy on one side, Barouffski on the other. Her face
 
 ===Chinese===
 柱子之间，一堆一堆的人闲立着，彼此打量，带着宽容，带着淡漠，有时带着一种在他们四周划出隔离地带的高傲；女人们摆出唯有女人才能摆出的那种姿态——不仅置身人群之外，而且浑然不觉人群存在的姿态。
-在中央，奥隆娜夫人，一位意大利王妃，唇上有一点浅浅的胡髭，家谱可以上溯到埃拉加巴卢斯（Heliogabalus）那超尼禄时代的岁月，站在那里又说又笑，咬着舌头向每个人道着*Bonthoirs*（「日安」的嗲音）。
+在中央，奥隆娜夫人，一位意大利王妃，唇上有一点浅浅的胡髭，家谱可以上溯到埃拉加巴卢斯（Heliogabalus）那超尼禄时代的岁月，站在那里又说又笑，咬着舌头向每个人道着*Bonthoirs*（「晚安」的嗲音）。
 另一位王妃，俄国人祖巴罗夫夫人，身边伴着一个年轻姑娘，一队金发巨人护卫着，走了过去，向左点头，向右点头，行礼的姿势机械，却有君王气派。
 再过去，蕾拉出现了，一侧是达尔西，另一侧是巴罗夫斯基。她的脸平日苍白，此刻泛着红晕；她的神态平日低回，此刻活泼。她在笑，笑声不高，却引人注目。
 
@@ -4330,7 +4330,7 @@ For the Barouffski party, these latter had turned two tables into one, at which 
 In the rising storm of the music, Leilah turned to d’Arcy. What she was saying the others could not hear and all, save Silverstairs, who was munching a hors d’oeuvre, addressed themselves to Violet.
 Presently, in a lull of the gale, Tempest would have tried to talk to this woman who, in abandoning her Madonna air had now the merit of suggesting both the Chimera and the Sphinx, but something in her attitude to d’Arcy prevented. It was not, to employ a vulgarism, that she was making eyes at the man, but she was obviously permitting him to make eyes at her.
 ===Chinese===
-在玻璃门前——一名 chasseur（门房侍者）拉开门——巴罗夫斯基停下脚，对那人说了一句，吩咐了一件事。其余的人由一位侍者领班引着走向餐桌，还没落座，一个坐在高账台（宛如讲坛）后的胖女人先就银器和台布的使用向他们收了费。
+在玻璃门前——一名门房侍者（chasseur）拉开门——巴罗夫斯基停下脚，对那人说了一句，吩咐了一件事。其余的人由一位侍者领班引着走向餐桌，还没落座，一个坐在高账台（宛如讲坛）后的胖女人先就银器和台布的使用向他们收了费。
 再里面，一队穿猩红衣裳的波希米亚乐师，用紧张而肮脏的手指，放出一阵一阵音符的旋风。空气里满是震颤，被小提琴的狂热烧得发烫，滴着花香、勃艮第酒的醇味、香槟、烟草和菜肴的气味。
 邻桌坐着暗娼与外国人、交际花与俱乐部男士，还有几粒「脂粉场」的精华、异域客与顶时髦的人物；传菜小工和侍者在领班们的调遣下，以同样的恭敬和殷勤伺候着他们。
 为巴罗夫斯基这一伙人，侍者们把两张桌子拼成了一张：维奥莱特·西尔弗斯泰尔斯坐一头，蕾拉坐另一头。维奥莱特右手是巴罗夫斯基，左手是坦皮斯特；蕾拉左手是西尔弗斯泰尔斯，右手是达尔西——一个够自然、其余纯属偶然的座次，坦皮斯特挨着达尔西，巴罗夫斯基与西尔弗斯泰尔斯对面。
@@ -4349,7 +4349,7 @@ Silverstairs, tugging at his moustache, laughed inanely and addressing himself t
 蕾拉自己也什么都没吃。可香槟一上来她就喝了，此后一直喝着；在她的举止里、在她持身的姿态里、在她嗓音的抑扬里，渗进了一丝交际花避之不及的「过火」。正是这个打消了坦皮斯特的念头。况且她还一直在笑——这让维奥莱特吃惊：自蕾拉到巴黎，除了方才在圆厅里那一小会儿，她从没见她笑过。
 此刻她头向后仰，眼睛半阖，用那样一种眼神酬答着达尔西——女人用这种眼神，显得不只是在与男人交谈时倾听，简直是在畅饮他的话语，连他这个人本身也在畅饮。这于他或许受用，却太着痕迹，有失品味。旁人都看在眼里，但如这种场合的惯例，都只当没看见。
 巴罗夫斯基意识到了这印象，也意识到下午的种种印象，俯身向前，用法语说：
-“可是，亲爱的！您什么都没吃！”
+「可是，亲爱的！您什么都没吃！」
 西尔弗斯泰尔斯捻着髭，傻笑了一声，冲着蕾拉和达尔西两个人插进一句：
 
 ===Original===
@@ -4360,11 +4360,11 @@ Barouffski, still leaning forward, continued:
 “I pray you take a bit of the chaudfroid.”
 With a movement of impatience, yet otherwise ignoring him completely, Leilah turned again to d’Arcy.
 ===Chinese===
-“要是这是私房话——”
-“胡说些什么！”蕾拉回敬。
-“我正要说，”西尔弗斯泰尔斯续道，“要是是私房话，我倒想听听。要是不是，那就算了。”
+「要是这是私房话——」
+「胡说些什么！」蕾拉回敬。
+「我正要说，」西尔弗斯泰尔斯续道，「要是是私房话，我倒想听听。要是不是，那就算了。」
 巴罗夫斯基仍俯着身，继续：
-“求您尝一点肖弗鲁瓦。”
+「求您尝一点肖弗鲁瓦。」
 蕾拉不耐烦地一动，除此之外全然当他不存在，重又转向达尔西。
 
 ===Original===
@@ -4376,11 +4376,11 @@ Barouffski’s smile evaporated. A man with no sense of honour and some sense of
 “Then do me the favour not to drink any more.”
 ===Chinese===
 巴罗夫斯基可没心情被人无视。下午撞见达尔西，此人不请自来地现身歌剧院（the Opéra），他对蕾拉的态度，她对他的态度，两人身上似乎都在暗示的种种风险；更要紧的是他自己处境的岌岌可危——那份把自己装成另一个人的持续用力，那份对无处不在的危险的自觉，那份不得不用镇定盖住恼怒、用打趣盖住焦灼的义务——这一切，连同它们的紧张，烧得他又热又怒。那一刻他觉得自己像个恶鬼，看上去也像。只一刻。他立刻反应过来，抿紧嘴唇，再张开，唤出他那暧昧的笑，喊道：
-“要是肖弗鲁瓦引不起您的兴致，不妨试试慕斯？”
+「要是肖弗鲁瓦引不起您的兴致，不妨试试慕斯？」
 蕾拉正把一杯酒举向唇边。她隔着杯沿看他，那样子就当他是个仆人似的，说：
-“劳驾，管好你自己的事。”
+「劳驾，管好你自己的事。」
 巴罗夫斯基的笑蒸发了。一个没有荣誉感、尚有些幽默感的人，只要沉得住气，是可以走得很远的。这个道理巴罗夫斯基懂，却忘了。他用一种在蓬佩街他通常要避免的权威口气，怒冲冲地答道：
-“那就劳驾，别再喝了。”
+「那就劳驾，别再喝了。」
 
 ===Original===
 Leilah, the glass at her lips, paused, looked over it again, and very gently, almost sweetly, with the pretty air of a spoiled child, nodded at him.
@@ -4391,11 +4391,11 @@ Instantly Violet intervened. “Leilah! Behave yourself!”
 “But with delight,” d’Arcy was saying.
 ===Chinese===
 蕾拉酒杯还在唇边，顿了顿，又隔着杯沿看他，然后极温柔地、几乎是甜腻地，带着受宠孩子的娇态，朝他点了点头。
-“就抿一小口。”
+「就抿一小口。」
 她用嘴唇碰了碰杯子，在那里停了一瞬，随后把杯子递向达尔西，娇慵地说：
-“Beau sire（美爵爷），剩下的您替我喝了？”
-维奥莱特立刻出面。“蕾拉！放规矩点！”
-“不胜荣幸。”达尔西正说着。
+「Beau sire（美爵爷），剩下的您替我喝了？」
+维奥莱特立刻出面。「蕾拉！放规矩点！」
+「不胜荣幸。」达尔西正说着。
 
 ===Original===
 From Leilah’s extended hand he took the glass, raised it, drained it, put it down, looked at her.
@@ -4407,9 +4407,9 @@ She glanced about her. At her elbow an omnibus, a lad undersized but stout, stoo
 ===Chinese===
 他从蕾拉伸着的手里接过杯子，举起，一饮而尽，放下，看着她。
 巴罗夫斯基正看着他。他平静地、不动声色地问：
-“我的这杯，您也喝吗？”
+「我的这杯，您也喝吗？」
 说话间他半站起来，一手抓起自己的酒杯，做了一个连他自己做出的一瞬就已后悔的手势——一个被他自己无力抗拒的震颤所煽起的手势——把满满一杯酒泼向了他。
-“巴罗夫斯基！”维奥莱特愤然喝道。
+「巴罗夫斯基！」维奥莱特愤然喝道。
 她环顾四周。她肘边，一个矮胖的传菜小工张着嘴呆立。再那边，波希米亚乐师们正掀起风暴。邻桌上坐着暗娼和南美人。他们没有留意。这一桌上，坦皮斯特龇着牙，端详着这位主人。西尔弗斯泰尔斯捻着髭，端详着蕾拉。蕾拉本人正望着——好一副什么样的眼神啊！——巴罗夫斯基。可谁也没有说话。一道魔咒仿佛罩住了所有人。想找件事、说句话把咒破掉，维奥莱特转向达尔西。
 
 ===Original===
@@ -4421,11 +4421,11 @@ In a moment, after another bow, circular this time, a bow which while managing t
 “He looks like Keats,” said Silverstairs animated by an unconscious desire to second his wife and break the spell which still persisted. Ordinarily he would have taken her and gone. The assault had been as much of an affront to her as it had been to d’Arcy. But to have left the table would have been a reproof to Leilah, whom, in the ridiculous way in which society is organized, he was unable to disassociate from Barouffski.
 ===Chinese===
 他正用一方绣着冠纹的手帕，细致地擦着脸，随后又去揩衬衫。
-他停下手里的事，抬起头笑了。“Oh, la, la（哎哟哟）！待在家里能躲开多少危险啊！这就是餐馆生活的意外！”
-他又笑。这一笑使他脸上菲狄亚斯式（Pheidian）的美变得有人气，也走了形。他向蕾拉鞠躬，向维奥莱特鞠躬，又冲全体补了一句：
-“Mesdames（夫人们），我这副样子见不得人了。千罪万罪。容我告退？”
+他停下手里的事，抬起头笑了。「Oh, la, la（哎哟哟）！待在家里能躲开多少危险啊！这就是餐馆生活的意外！」
+他又笑。这一笑使他脸上菲狄亚斯式（Pheidian）的端严之美添了几分人情味，却也失了形。他向蕾拉鞠躬，向维奥莱特鞠躬，又冲全体补了一句：
+「Mesdames（夫人们），我这副样子见不得人了。千罪万罪。容我告退？」
 转眼间，他又鞠了一躬——这一回是环形的，一躬绕过全桌，独独设法绕开了巴罗夫斯基——人已去了。
-“他长得像济慈（Keats）。”西尔弗斯泰尔斯说，浑然不觉自己是在给太太帮腔，想破掉那仍未散去的魔咒。换在平时，他早带她走了。那一泼对她是冒犯，正如对达尔西是冒犯一样。可离席便等于责备蕾拉，而按社会那套可笑的组织法，他又没法把蕾拉同巴罗夫斯基拆开。
+「他长得像济慈（Keats）。」西尔弗斯泰尔斯说，浑然不觉自己是在给太太帮腔，想破掉那仍未散去的魔咒。换在平时，他早带她走了。那一泼对她是冒犯，正如对达尔西是冒犯一样。可离席便等于责备蕾拉，而按社会那套可笑的组织法，他又没法把蕾拉同巴罗夫斯基拆开。
 
 ===Original===
 “Keats!” Tempest, coming to his aid, exclaimed. “I’ll lay a guinea you would not know his picture if you saw it.”
@@ -4435,11 +4435,11 @@ Amiably Silverstairs tugged at his moustache. “Well, perhaps not. What I meant
 Tempest nodded. “You’re entirely welcome.”
 He turned to Violet. She was looking at Leilah who was looking at Barouffski. The latter was looking at the fingers of his right hand against which his thumb passed and repassed mechanically. But now, aroused from his reflections by the entire cessation of talk, he glanced about him, summoned a waiter, settled the score. The Bohemians who momentarily had been silent, abruptly striped the air with spangles from their bows.
 ===Chinese===
-“济慈！”坦皮斯特赶来给他搭把手，叫道。“我赌一几尼，你见了济慈的画像也认不出来。”
-西尔弗斯泰尔斯和气地捻着髭。“唔，也许认不出。我的意思是，他长得像位诗人。”
-“这我可不赞同，”坦皮斯特反驳。“第一，根本就没有诗人。再说，晚近统共出过两位——雨果（Hugo），长得像菜贩子；斯温伯恩（Swinburne），长得像书店伙计。何况我讨厌诗人，虽然正如谁在哪儿说过的，不会写诗这件事，很难算得上一项特殊的才能。不，达尔西长得不像诗人，他像诗人的造物。”
-“恕我冒昧，”西尔弗斯泰尔斯装出谦卑的样子，插话。“多谢指教。”
-坦皮斯特点头。“不必客气。”
+「济慈！」坦皮斯特赶来给他搭把手，叫道。「我赌一几尼，你见了济慈的画像也认不出来。」
+西尔弗斯泰尔斯和气地捻着髭。「唔，也许认不出。我的意思是，他长得像位诗人。」
+「这我可不赞同，」坦皮斯特反驳。「第一，根本就没有诗人。再说，晚近统共出过两位——雨果（Hugo），长得像菜贩子；斯温伯恩（Swinburne），长得像书店伙计。何况我讨厌诗人，虽然正如谁在哪儿说过的，不会写诗这件事，很难算得上一项特殊的才能。不，达尔西长得不像诗人，他像诗人的造物。」
+「恕我冒昧，」西尔弗斯泰尔斯装出谦卑的样子，插话。「多谢指教。」
+坦皮斯特点头。「不必客气。」
 他转向维奥莱特。她正望着蕾拉，蕾拉正望着巴罗夫斯基。后者则望着自己右手的指头，拇指在上面机械地来回摩挲。可这时，四下里彻底的静默把他从沉思中惊醒，他环顾一眼，唤来侍者，结了账。方才静了一刻的波希米亚乐师，倏地又在琴弓起落间撒出金粉，给空气抽出一道道纹。
 
 ===Original===
@@ -4452,7 +4452,7 @@ Barouffski tried to smile but the unconcealed candour of her abhorrence made his
 ===Chinese===
 维奥莱特和蕾拉站起身，重新披上披肩，走了出去。男人们扣着外衣、戴着手套，跟在后面。
 门口是热切的司机们。其中一位向蕾拉碰了碰帽檐，维奥莱特转向她。
-“亲爱的，这么一个愉快的夜晚，我实在没法谢你。不过我明天要来看你。那桩事还没跟你算完；更何况，如今我又给它添了作料。”
+「亲爱的，这么一个愉快的夜晚，我实在没法谢你。不过我明天要来看你。那桩事还没跟你算完；更何况，如今我又给它添了作料。」
 西尔弗斯泰尔斯和坦皮斯特跟在她身后，她朝她的布鲁厄姆马车（brougham）走去。蕾拉钻进了汽车。
 汽车门边站着巴罗夫斯基。他举了举帽。蕾拉看着他。她想，她已与这世界诀别过了，而这便是与他的诀别。那景象令她如此作呕，她几乎呕出来，她心里的恶心，全写在了脸上。
 巴罗夫斯基试图笑一笑，可她那毫不掩饰的、坦率的憎恶令他的嘴角直抽。不过这时汽车发动了。它嗡嗡地驶远，他紧了紧外衣，竖起领子，双手深深插进衣袋。他心里泛起了那种古怪的感觉——家常的说法里，把它归给有人正从你的坟头走过。
@@ -4478,7 +4478,7 @@ In what manner the affair in the restaurant had terminated, she had no one to in
 The entire episode was shameful. But though provoked by her she had not premeditated it. In offering d’Arcy her glass, she had wished solely to display her independence. Subsequently, in going over the matter, she had realised that the wish, while human, had not been nice. Then, a bit conscience-stricken, she had wondered how she could have behaved as she had.
 
 ===Chinese===
-「我说这很好。可还有更好的。谁都别放在心上。就说西尔弗斯泰尔斯吧——」说到这个名字，这位女士唤起一个猫一般、柴郡猫一般的微笑——「他原以为我会做个又乖又听话的小媳妇。结果呢，是他做了个又乖又听话的大丈夫。」她满心自得地露出舌尖，舔了舔嘴唇。「咱们女人吃亏就吃亏在这上头，是不是？不过原谅我，亲爱的，『咱们』也许说大了。恐怕你把事情弄得相当糟。现在你打算怎么办？」
+「我说这很好。可还有更好的。谁都别放在心上。就说西尔弗斯泰尔斯吧——」说到这个名字，这位女士唤起一个猫一般、柴郡猫一般的微笑——「他原以为我会做个又乖又听话的小媳妇。结果呢，是他做了个又乖又听话的大丈夫。」她满心自得地露出舌尖，舔了舔嘴唇。「这还得看咱们，是不是？不过原谅我，亲爱的，『咱们』也许说大了。恐怕你把事情弄得相当糟。现在你打算怎么办？」
 蕾拉没有回答，把目光移开了。夜里她几乎没有合眼。餐馆里的那场事端、先前种种、前因的纠葛、后续的发展，这些东西，像帕亚尔餐厅里的那些波希米亚人一样，向她轮番猛攻，侵袭她的纤维，扭绞她的神经，把她房间的黑暗划出一道道条纹——全是她人生悲剧的种种变奏。
 餐馆里那场事端是如何收场的，没有人来告诉她，但她不难想象：达尔西和巴罗夫斯基不久会找个地方打一架，或者装装打架的样子，然后回来，不好不坏，但荣誉得到了满足，名字也见了报。
 整个事件是可耻的。虽然是她招惹的，她却并非蓄意。把酒杯递给达尔西时，她一心只想显示自己的独立。事后回想此事，她意识到那个愿望虽属人之常情，却并不光彩。于是她有点良心不安，纳闷自己怎么会那样行事。
@@ -4492,7 +4492,7 @@ At the apperception of that, the curious lines which occur in the *Book of Dzyan
 ===Chinese===
 「我是不假思索做的，」是她当下找的借口。但她告诉自己，这不是真话。自决斗、那一记耳光和随后的噩梦以来，某个这样的愿望一直在她心里发酵。这愿望本身合理，在她却未经推理，于是持续不散——正如在某些天性里愿望会持续不散——直到，按照一种不断重现的念头的规律，人被它浸透到如此地步，以致只要给一个冲动，给比冲动更少的东西，给一次振动，某种或许全然是气氛性的东西，那个念头便突然凝固成一个行为——高尚的、堕落的或仅仅平庸的行为，视促成它的影响而定——但无论其性质如何，这行为到那时已成必然，甚至不由自主，因为它在意识中的不断重现，已经耗尽了在它与另一个行为之间进行选择的能力。
 蕾拉想到过这一层，为了寻安慰，又摸索出另一个借口。正如东方人会说：「我的身子累了。」「我的身子饿了。」蕾拉于是断定：「是我的神经干的。」
-但这诡辩让她不快。她知道自己评判并定罪了巴罗夫斯基，她也知道自己无权做其中任何一样。这人显然是个下流坯、恶棍、畜生，然而即便他是这些东西，再加上更坏更多的，他在她眼里之所以如此，也仅仅因为她的意识演化到了比他更高的地步。从另一个角度看，她也许只比他少可责一分，甚至可能同样卑劣。何况，据《奥义书》所说，她的这个意识与他的那个意识本是一体。两者来自同一个源头。两者终将回到那源头去。他们将在那里融合，一如他们原本在那里曾经合一。
+但这诡辩让她不快。她知道自己评判并定罪了巴罗夫斯基，她也知道自己无权做其中任何一样。这人显然是个下流胚、恶棍、畜生，然而即便他是这些东西，再加上更坏更多的，他在她眼里之所以如此，也仅仅因为她的意识演化到了比他更高的地步。从另一个角度看，她也许只比他少可责一分，甚至可能同样卑劣。何况，据《奥义书》所说，她的这个意识与他的那个意识本是一体。两者来自同一个源头。两者终将回到那源头去。他们将在那里融合，一如他们原本在那里曾经合一。
 领会到这一点时，《德赞之书》（*Book of Dzyan*）里那几行奇特的文字自行浮现出来：
 
 ===Original===
@@ -4508,7 +4508,7 @@ On the table before her was a treatise on the Paramitas﻿—which are The Bless
 > 「火焰对火花说：『我已以你为衣裳，你是我的形象、我的身躯，直到那一天——你将重新成为我，成为他人，成为你自己，也成为我。』」
 
 在这寓言那透彻的美里，蕾拉对自己说：她、巴罗夫斯基、弗普兰克、西尔弗斯泰尔斯夫妇、埃利-凯特根一家、她认识的每一个人、她不认识的每一个人、一切充塞太空者，都是同一团火焰的火花——他们先前从那火焰中迸出，终将回到那火焰中去。她觉得，若要信点什么，就必须信这个。但她也觉得，尽管她信了它，她同时相信：就目前而言，有些火花分开比合一好，正如也有些火花合一比分开好。
-她面前的桌上摊着一篇论「波罗蜜多」（Paramitas，即「诸福祉」）的文章。她望着它，知道自己所做的已是错，将要做的是恶。但她也觉得自己无可奈何。无论代价如何，与巴罗夫斯基共同生活已不可能。无论惩罚如何，不与弗普兰克共同生活也已不可能。此刻在她看来，高踞的命运仿佛把她安放在一个圈子里，除了死亡之门或再犯罪的门，她无路可逃。想到这里，她对巴罗夫斯基起了疑想，正如弗普兰克在茹瓦耶兹家发作之后她对他起过的那样。她纳闷，是否在某个前世她伤害过巴罗夫斯基，是否正因如此，她才被引导着给了他现在伤害她的权力。也许是这样，她对自己说，若是这样，她就该忍受。可她怎么知道是这样呢？然而即便是这样、即便事实向她挑明，甚至再加一层——即便比任何惩罚都更刺骨的惩罚的确定性在她眼里动摇——她仍旧忍受不了。
+她面前的桌上摊着一篇论「波罗蜜多」（Paramitas，即「诸福祉」）的文章。她望着它，知道自己所做的已是错，将要做的是恶。但她也觉得自己无可奈何。无论代价如何，与巴罗夫斯基共同生活已不可能。无论惩罚如何，不与弗普兰克共同生活也已不可能。此刻在她看来，高踞的命运仿佛把她安放在一个圈子里，除了死亡之门或再犯罪的门，她无路可逃。想到这里，她对巴罗夫斯基起了疑想，正如弗普兰克在茹瓦耶兹家发作之后她对他起过的那样。她纳闷，是否在某个前世她伤害过巴罗夫斯基，是否正因如此，她才被引导着给了他现在伤害她的权力。也许是这样，她对自己说，若是这样，她就该忍受。可她怎么知道是这样呢？然而即便是这样、即便事实向她挑明，甚至再加一层——即便比任何惩罚都更刺骨的惩罚明明白白摆在她眼前威吓她——她仍旧忍受不了。
 「可我应当忍受，」她发觉自己在说。
 
 ===Original===
@@ -4555,7 +4555,7 @@ Here were heights﻿—or depths﻿—where Violet could not follow. With a smil
 
 ===Chinese===
 「就算有，」蕾拉竭力招架这一击，答道，「至少不是证人。」
-维奥莱特中肯地点点头。「那就来找我这儿。离婚是发明的婆婆。你要是没有证人，我会找到别的。我的专长，就是在东西丢失之前把它们找到。」
+维奥莱特中肯地点点头。「那就来我这儿。离婚是发明的婆婆。你要是没有证人，我会找到别的。我的专长，就是在东西丢失之前把它们找到。」
 这一方案很不合蕾拉的路数。她又招架了一次。「昨夜——怎样的一夜啊！——我梦见自己与死者共宴。那么安宁。我要的就是那个。是安宁，我生命的每一根纤维都在渴求安宁。」
 这是些高处——或者深处——维奥莱特跟不上去了。她微笑着换了帆向。
 
@@ -4844,7 +4844,7 @@ But that was a bit too strong. Violet laughed.
 “I mean,” Leilah, with heightening fervour, replied, “that I have looked upon my prison as a cross. It is not a cross, it is a boon﻿—one of which I have not been worthy. For I forgot that any sorrow should be welcomed. I forgot that it has been sent to make us nobler than we are. But my sorrows I have not welcomed. I have rebelled against them. I shall rebel no more. They were my masters. They shall be my servants now.”
 
 ===Chinese===
-「可我当时没有看明白，」蕾拉继续道。「不，不是那件事，」她插话解释，「是我忘了：这座监狱，我受过的一切苦，我将受的一切苦，都是我欠业主们（Lords of Karma，业之王）的债。」
+「可我当时没有看明白，」蕾拉继续道。「不，不是那件事，」她插话解释，「是我忘了：这座监狱，我受过的一切苦，我将受的一切苦，都是我欠业之诸尊（Lords of Karma）的债。」
 可这就有点过火了。维奥莱特笑了。
 「你的意思是『鬼话之主』（Lords of Gammon）吧。」
 「我的意思是，」蕾拉答道，热忱愈发高涨，「我一直把我的监狱看作一副十字架。它不是十字架，它是一件恩赐——一件我不配领受的恩赐。因为我忘了，任何忧愁都应受到欢迎。我忘了，忧愁之降临，本是为使我们变得比现在更高尚。可我的忧愁，我从未欢迎过。我一直反抗它们。我再也不反抗了。它们曾是我的主人。从今往后，它们要做我的仆人。」
@@ -5039,7 +5039,7 @@ She turned, clutching for support at the velvet of a curtain, overwhelmed at the
 ===Chinese===
 她心想，这是佯装，是演给看台的花招，或许是演给她看的。可这时那老人和他的同事已经俯在他身上。他们身后，帕伦西亚、蒂什凯维奇和拿伞的男人也探着身子。巴罗夫斯基的外套和马甲被解开，衬衫被撕开。
 蕾拉听着那些术语——对她而言毫无意义的术语。她看见俯身的人们直起身来。她看见其余的人摘下帽子。见到这个意味深长的动作，她明白花园再度被侵入了，这一次，闯进来的是死亡。
-她转过身，抓住一幅天鹅线窗帘支撑自己，被这个认知压倒了：她的监狱塌了，狱卒没有了。
+她转过身，抓住一幅天鹅绒窗帘支撑自己，被这个认知压倒了：她的监狱塌了，狱卒没有了。
 
 ===Original===
 It had been her destiny to have sorrow spring into her life, fell her, make her its own, and to what end? Tearfully she had put that query to walls as callous as fate. Tearfully she had come to believe that she was damned in this existence for sins committed in another. It is this life that is hell she had told herself. But now, abruptly, the malediction was lifted. Still in hell, she was at the portals, the gates were open, she was free!

@@ -88,7 +88,7 @@ Louis turned to Grandpa, whom he found dozing. The hills were coming together; a
 Grandpa was an incorrigible tease. With inward chuckle, with sweet, succulent sinfulness, he gazed his fill upon a crestfallen face, knowing the while how quickly and how well he could restore its color; then, having gloated long enough, he, as always, relented﻿—but slowly, for effect, he began: “Louis, what good does the study of your stupid geography do you? Suppose you *can* bound all the states, you haven’t an idea of what the states are. You see a crooked black line on your map and it is marked such or such a river; what do you know about that river? Have your teachers ever told you anything of value about a river? Any river? Have they ever told you that there are rivers and rivers each with its special character? Have they ever given you a word-picture of a river, so that you might at least summon up an image of it, however short of reality? They have not. They can not. They are not inspired. They are victims of routine, wearied on the daily treadmill until they can no longer see into the heart of a child. Now, I have watched you since you were a babe in arms, and I have mostly let you alone for fear of meddling with nature’s work; for you were started right by my daughter, the mother who carried you and yearned for you. She is sound to the core. She alone of my children might fittingly wear the red cap of liberty. Yet you do not know your own mother. *I* know *you*. I know your abominable selfishness﻿—come from your father; and your generosity and courage﻿—come from my proud daughter. You have a God-given eye and a dull heart. You are at one and the same time incredibly industrious and practical, and a dreamer of morbid dreams, of mystic dreams, sometimes clean, brilliant dreams, but these are too rare.
 
 ===Chinese===
-外祖父是个无可救药的促狭鬼。他心里咯咯直笑，怀着一种甜滋滋、水淋淋的罪愆，把一张垂头丧气的脸看了个够，同时心里有数：只要他愿意，多快好省地便能把血色召回到那张脸上去；随后，把这份得意受用够了，他照例软下心来——不过慢慢地，为的是效果——他开口了：「路易斯，研习你那本愚蠢的地理书，于你有什么益处？就算你*能*画出所有各州的边界，你也全然不知各州究竟是什么。你在地图上看见一条弯弯曲曲的黑线，标注着某某河；对那条河，你知道些什么？你的老师们可曾就一条河、任何一条河，讲过一句有价值的话？他们可曾告诉过你，河与河各有不同，每一条都有它独特的品格？他们可曾给你描画过一条河的文字图像，好让你至少能唤起它的一个影像，哪怕远远不及真实？他们没有。他们也不能。他们没有灵感。他们是例行公事的牺牲品，在日复一日的踏车上磨得疲惫不堪，直到再也看不进一个孩子的心。我呢，打你还在襁褓里就一直看着你，而且多半放任你自流，唯恐搅扰了天性自己的功课；因为你起头起得端正——是我女儿，那个怀了你、盼望着你的母亲，把你带好的。她通体健全。我的儿女里，唯独她配得上戴自由的红帽（red cap of liberty）。可你并不认识你自己的母亲。*我*可认识*你*。我认得你那可憎的自私——得自你父亲；也认得你的慷慨与勇气——得自我那骄傲的女儿。你有一双上帝赋予的眼睛，和一颗迟钝的心。你同时是不可思议地勤勉而务实，又是一个做着病态之梦、神秘之梦的梦者——偶尔也做些干净明亮的梦，可惜太少了。
+外祖父是个无可救药的促狭鬼。他心里咯咯直笑，怀着一种甜滋滋、水淋淋的罪愆，把一张垂头丧气的脸看了个够，同时心里有数：只要他愿意，多快好省地便能把血色召回到那张脸上去；随后，把这份得意受用够了，他照例软下心来——不过慢慢地，为的是效果——他开口了：「路易斯，研习你那本愚蠢的地理书，于你有什么益处？就算你*能*画出所有各州的边界，你也全然不知各州究竟是什么。你在地图上看见一条弯弯曲曲的黑线，标注着某某河；对那条河，你知道些什么？你的老师们可曾就一条河、任何一条河，讲过一句有价值的话？他们可曾告诉过你，河与河各有不同，每一条都有它独特的品格？他们可曾给你描画过一条河的文字图像，好让你至少能唤起它的一个影像，哪怕远远不及真实？他们没有。他们也不能。他们没有灵感。他们是例行公事的牺牲品，在日复一日的踏车上磨得疲惫不堪，直到再也看不进一个孩子的心。我呢，打你还在襁褓里就一直看着你，而且多半放任你自流，唯恐搅扰了天性自己的功课；因为你起头起得端正——是我女儿，那个怀了你、盼望着你的母亲，把你带好的。她通体健全。我的儿女里，唯独她配得上戴自由的红帽（red cap of liberty）。可你并不认识你自己的母亲。*我*可认识*你*。我认得你那可憎的自私——得自你父亲；也认得你的慷慨与勇气——得自我那骄傲的女儿。你有一双上帝赋予的眼睛，和一颗迟钝的心。你同时是不可思议地勤勉而务实，又是一个做着病态之梦、神秘之梦的梦者——偶尔也做些干净明亮的梦，可惜太少了。」
 
 ===Original===
 “What you have said, from time to time, concerning man’s power to do, has astounded and frightened me, coming from you. *That idea* you never got from any of us. *There* shines the light of the seer, of the prophet, leading where?﻿—to salvation or destruction? I dare not think how that flame may grow into conflagration, or mellow into a world-glow of wisdom. But I know, worst of all, that adolescence is at hand; that you are in grave danger of a shakeup. Hard work and clear straight thinking may pull you through; that is my sincere hope. I regret, now, having spoken harshly: I did not intend to, but one thought led to another as a river flows. Now let us return to earth and I will tell you about the Hudson.”
@@ -107,8 +107,6 @@ They soon arived at Utica; and Grandpa, who had begun to feel the fatigue of the
 
 ===Chinese===
 不久他们便到了尤蒂卡；外祖父已开始觉出旅途的劳顿，宣布两人当晚在此过夜，好教明日精神焕发。路易斯仍安顿不下来，趁着黄昏出去遛了一大圈。尤蒂卡没有给他留下什么印象。这座城显得沉滞而昏昏欲睡，散发出一种年深日久、安之若素的自得之气——只是其种类与质地，与新英格兰的那一套不同。他就这样信步走着；心思回到外祖父和他那番异乎寻常的长篇独白上；而且，自从他开始想这一类念头以来，他头一次问自己：外祖父的背后，究竟藏着什么？
-
----
 
 ===Original===
 The Black River at that time flowed irregularly northward, as presumably it does today. Originating in hills not far northeast of Utica, it finally, after much argument with the lay of the land, debouched into Lake Ontario, not far beyond Watertown. About midway in its course it picked up the Moose River, and a short distance beyond their junction broke into a rough and tumble waterfall of perhaps forty feet descent, beyond which, its surface at first much ruffled, it went smoothly on its way as far as the eye could comfortably follow. The water-tumult was named Lyons Falls. Near the falls, on a narrow flat, close to the west bank of the river, sat dismally, in true American style, in the prevailing genius of ugliness, a hamlet or village, also called Lyons Falls. It was occupied at the time by what were then known as human beings and was the terminus of a canal, already in decay, that had somehow found its way from the city of Rome. At a level higher than the village flat, ran, substantially north and south, a railway, named, if memory serves, the Rome, Carthage & Watertown. During what time the village had served as the terminus of the railway, it flourished; when the line moved on, the village drooped and withered into what has eminently been set forth as a state of innocuous desuetude. At the station was a dirt road at right angles to the railroad, that quickly fell around a curve down to the village. To the westward, however, it ran straight as a section line over the hills and vanished.
@@ -156,7 +154,7 @@ The three walked leisurely up the road, to the white house with green blinds whe
 As the trio mounted the steps leading to the veranda, Louis in his rough and ready way casually noticed, not far from the doorway, a young lady reclining in an easy chair, quietly rocking, deeply absorbed in a book. Scarcely had he entered the open door but she had affirmed: “I’m going like that boy.”
 
 ===Chinese===
-三人登上通向游廊的台阶时，路易斯以他那毛毛躁躁、随随便便的做派，顺带瞥见门边不远处一位年轻小姐斜倚在安乐椅里，轻轻地摇着，整个人浸在一本书里。他前脚刚跨进敞开的门，她便已然断言：「我要像那个男孩一样向前走去。」
+三人登上通向游廊的台阶时，路易斯以他那毛毛躁躁、随随便便的做派，顺带瞥见门边不远处一位年轻小姐斜倚在安乐椅里，轻轻地摇着，整个人浸在一本书里。他前脚刚跨进敞开的门，她便已然断言：「我会喜欢那个男孩的。」
 
 ===Original===
 Within the “spare room” of the house, Grandpa folded his daughter in fervent arms, kissed her with the profound affection of an ageing father, and wept. Auntie did not weep; she amiably returned her father’s greeting, and said something in very pure French that seemed to satisfy. Louis went through the performance, awkwardly, and as hastily as possible. Auntie gave him the dry kiss of superculture and assured him in very pure English of her gratification at his arrival within her home.
@@ -188,7 +186,7 @@ And Louis, taken thus unawares, and thus caressed with words, dared at last to l
 
 「十四。」
 
-「哦，这个我知道。我问过你姨妈了。可这不是妙极了吗，十四和十八；十四和十八！——想想看，我为你死过一遭，又为你还了魂！
+「哦，这个我知道。我问过你姨妈了。可这不是妙极了吗，十四和十八；十四和十八！——想想看，我为你死过一遭，又为你还了魂！」
 
 ===Original===
 “Tomorrow we’ll go to church. The new minister’s a rather nice chap. I like to hear him pray, he’s so genteel about it; and he’s sound in doctrine, so your auntie says, and you know she’s a blue Presbyterian.” And Minnie immediately took Louis under her wing.
@@ -273,8 +271,6 @@ An aching in her guarded heart was soothed by him; and he became for her a luxur
 明妮既世故又不世故。面对自然，她如梦如幻；可一涉及到人，她便成了一架活的显微镜，那颗锋利的头脑里空无幻象，因为她真正的世界是人的世界——她就活在那里——正如路易斯的世界一直是一片辽阔的旷野——一个浪漫的世界。因此，她对路易斯永远温存，尽管她拎着他晃来晃去，活像拎着一只玩具气球。
 
 她那颗设防的心里的一处隐痛，被他熨平了；他成了她的一件奢侈品——一样能暂且留驻、化作珍贵记忆的事物。就这样，明妮让满空气都是笑声，都是温文尔雅的欢愉——同时把蜂蜜一滴一滴地喂过去——只为在一张人脸上，看见崇拜之光那稀有、珍贵而醉人的模样。
-
----
 
 ===Original===
 So came a day when Minnie, on the pulpit, talked of things pertaining to herself. Among other words she said the young men of her set were grossly stupid; incapable of thought above the level of the sty. Their outlook upon life she said was vapid, coarse and vain. That they held women to be property, their appendage, their vehicle of display. They were all rich, she said, and this made matters worse. To be anchored to such brutes, scarcely decent in their evening clothes, she said, was horror. She would be owned, she said, by no man rich or poor. She must be free, she said; free as air. Knowing all this now, she had marked her course in life, and she said that never would she marry﻿—the risk of sorrow was too great. All this she said as lightly as a swallow on the wing.

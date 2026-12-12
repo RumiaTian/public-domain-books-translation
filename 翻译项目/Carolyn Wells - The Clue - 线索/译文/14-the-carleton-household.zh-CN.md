@@ -32,7 +32,8 @@ But it troubled them; for Schuyler well knew that honor, expediency, and good ju
 And, whether or not with an ulterior motive, she had made no claim on him from the first. She had admitted her love for him, but in the same breath had avowed her appreciation of its hopelessness. Even if he hinted at a possible transfer of his allegiance, she had hushed him at once, saying it was impossible for him to do otherwise than to be true to his troth, and that he must forget her, as she should﻿—try to﻿—forget him.
 
 ===Chinese===
-可她千算万算，偏偏漏算了那个促狭的‘浪漫小鬼’——它搅乱起人的心来，是从不先问一声‘可否’的。
+
+可她千算万算，偏偏漏算了那个促狭的“浪漫小鬼”——它搅乱起人的心来，是从不先问一声“可否”的。
 
 一半缘于她自身娇俏可人的风致，一半缘于她同马德琳的雍容华贵恰成对照，多萝西·伯特就这样悄悄潜入了斯凯勒·卡尔顿的心，当初两人竟都不曾察觉；等到发觉这桩出人意料的事实，他们又并未像理所应当的那样惊惶失措。
 
@@ -106,9 +107,10 @@ Then Kitty’s phrase of “a clinging rosebud” came to his mind, and he reali
 The words fairly burned into Fessenden’s brain. The sudden thought set his mind whirling. *Could* she? Why, no, of course not! Absurd! Yes, but *could* she? What? That child? That baby-girl? Those tiny, rose-leaf hands! Yes, but *could* she?
 
 ===Chinese===
+
 “一个聪明过人的年轻女子，若装出一副全然不中用的样子，”他想，“背后必定藏着不便明说的目的。”想到基蒂·弗伦奇虽聪明得无可否认，却从不摆出天真少女的做派来遮掩，他心里掠过一阵莫名的小小快意。
 
-接着，基蒂那句‘缠人的玫瑰花蕾’浮上他的心头，他这才发觉，这话用来形容多萝西·伯特再贴切不过。那双楚楚动人的眼睛，那张哀恳似的弯弯小嘴，足以诱使爱她的男人去干几乎任何胆大妄为的事。
+接着，基蒂那句“缠人的玫瑰花蕾”浮上他的心头，他这才发觉，这话用来形容多萝西·伯特再贴切不过。那双楚楚动人的眼睛，那张哀恳似的弯弯小嘴，足以诱使爱她的男人去干几乎任何胆大妄为的事。
 
 “连谋杀也肯？”这念头电光石火般掠过脑际，他不由得悚然一缩。老斯凯勒或许会被弄得忘了自己的誓约；或许抵不住那种种幽微的魅力，硬不起心肠；或许会把名誉与信义一概抛向九霄云外；可是那桩可怕的罪行，他必定是决计、决计干不出来的，纵然是为了爱这位生着天使面孔的海妖。
 

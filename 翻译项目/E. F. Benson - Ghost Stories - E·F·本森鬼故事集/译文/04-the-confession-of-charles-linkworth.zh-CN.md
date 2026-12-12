@@ -18,7 +18,7 @@ For a while he behaved with the composure and astuteness which most criminals po
 At that point his astuteness and composure failed him. He opened a deposit account at a local bank with four more fifty-pound notes, instead of being patient, and increasing his balance at the savings bank pound by pound, and he got uneasy about that which he had buried deep enough for security in the back garden. Thinking to render himself safer in this regard, he ordered a cartload of slag and stone fragments and with the help of his lodger employed the summer evenings when work was over, in building a sort of rockery over the spot. Then came the chance circumstance which really set match to this dangerous train. There was a fire in the lost luggage office at King’s Cross Station (from which he ought to have claimed his mother’s property) and one of the two boxes was partially burned. The company was liable for compensation, and his mother’s name on her linen, and a letter with the Sheffield address on it, led to the arrival of a purely official and formal notice, stating that the company were prepared to consider claims. It was directed to Mrs. Linkworth, and Charles Linkworth’s wife received and read it.
 
 ===Chinese===
-妻子回家之前，他接下去所做的一步，既合乎逻辑，又做得滴水不漏。他把母亲的遗物尽数收拾妥当，亲自送往车站，眼见着它们由客车运往伦敦；当晚他便邀了几个朋友进来吃夜宵，把母亲离去一事告诉了他们。他（这也是合乎逻辑的，且与众人大概早已风闻的情形相符）并未佯装惋惜，只说他母子俩从来就不大合得来，她这一去，于一家清静安稳倒是有益。妻子归来，他又把同样的一套话原原本本、一字不差地对她说了一遍，只是另添了一句，说那场口角闹得很凶，母亲连地址都没留下便走了。这一层又是想得极周全的：如此便断了妻子给她去信的念想。她似乎完完全全信了他的话：说起来也确实没什么可疑可疑之处。
+妻子回家之前，他接下去所做的一步，既合乎逻辑，又做得滴水不漏。他把母亲的遗物尽数收拾妥当，亲自送往车站，眼见着它们由客车运往伦敦；当晚他便邀了几个朋友进来吃夜宵，把母亲离去一事告诉了他们。他（这也是合乎逻辑的，且与众人大概早已风闻的情形相符）并未佯装惋惜，只说他母子俩从来就不大合得来，她这一去，于一家清静安稳倒是有益。妻子归来，他又把同样的一套话原原本本、一字不差地对她说了一遍，只是另添了一句，说那场口角闹得很凶，母亲连地址都没留下便走了。这一层又是想得极周全的：如此便断了妻子给她去信的念想。她似乎完完全全信了他的话：说起来也确实没什么奇怪可疑之处。
 
 有一阵子，他的从容与精明——大多数罪犯在某一道关口之前都具备这两样本事，而一旦过了那道关口却不复有之，这往往便是他们败露的根由——倒都还撑得住。比如，他并未立刻去清偿债务，而是在家中收了一个年轻人做房客，让他住进母亲的房间；又辞退了店里的伙计，全由自己一个人招呼生意。这般做派给人一股节俭之感，同时他又公开说起近来生意如何红火；足足过了一个月，他才去兑现他从母亲房里一只锁着的抽屉里搜出的那些钞票。其时他兑换了两张五十镑的票子，把欠账还清。
 
@@ -386,8 +386,6 @@ Twice it seemed that the man tried to speak and could not. At the third attempt 
 
 「是了。嗯，我想这下不会再有骚动了。顺便，请你把道金斯先生家里的住址给我。」
 
----
-
 ===Original===
 This was given him, and Dr. Teesdale proceeded to write to the chaplain, asking him to dine with him on the following night. But suddenly he found that he could not write at his accustomed desk, with the telephone standing close to him, and he went upstairs to the drawing-room which he seldom used, except when he entertained his friends. There he recaptured the serenity of his nerves, and could control his hand. The note simply asked Mr. Dawkins to dine with him next night, when he wished to tell him a very strange history and ask his help. “Even if you have any other engagement,” he concluded, “I seriously request you to give it up. Tonight, I did the same. I should bitterly have regretted it if I had not.”
 
@@ -410,7 +408,7 @@ The chaplain did not laugh. He pushed back his chair, looking annoyed.
 ===Chinese===
 住址给了他，蒂斯代尔医生便着手给牧师写信，请他次日夜间来便饭。可他忽然发觉，自己竟无法在惯用的书桌上、在那部电话近旁落笔，便上楼到楼上的客厅里去——那间屋子他平日少用，除非待客方才一坐。在那里，他这才重又稳住了神经，手腕也听使唤了。短笺上只请道金斯先生次日前来共进晚餐，他有一桩极其离奇的事要相告，并求他帮一个忙。「即便你有别的约，」他结尾写道，「我也郑重地求你推了它。今夜我便推了我的约。倘若没有推，我便要懊悔不尽了。」
 
-次日夜间，两人依约在医生的餐室里入了席，待到仆人撤去杯盘，只剩下雪茄与咖啡相伴之时，医生开了口。
+次日夜间，两人依约在医生的餐室里入了席，待到仆人撤去杯盘，只剩下香烟与咖啡相伴之时，医生开了口。
 
 「我亲爱的道金斯，」他说，「待你听见我要告诉你的事，可千万别以为我疯了。」
 

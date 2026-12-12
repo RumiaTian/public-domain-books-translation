@@ -206,7 +206,8 @@ But Claire had made a difference. There was no question of that. In the first pl
 She developed this theme today, not only on the stairs leading to the grillroom, but even after they had seated themselves at their table. It was a relief to Bill when the arrival of the waiter with food caused a break in the conversation and enabled him adroitly to change the subject.
 
 ===Chinese===
-直到六个月前他同克莱尔·芬威克订婚为止，他对自己的境遇从无可挑剔之处。他不是那种把光阴虚掷在无谓懊悔上的人。他的嗜好简单。只要供得起一两个高尔夫俱乐部的会费，还能余下一点，应付那些小额借贷——在他周旋的众多圈子里，人缘好的代价便是免不了有人开口——他就心满意足了。而这桩小小的志向，是由一群他惯称作“体面老纨绔”的人替他实现的：他们安排他当上了圣詹姆斯街（St James's Street）那家贵族气派、门槛极高的布朗氏俱乐部（Brown's）的秘书，年薪四百镑。有这笔进项，外加伦敦顶尖俱乐部之一的免费住宿、一副好身板、一路看跌的高尔夫差点，外加三教九流的一帮朋友，比尔觉得，若还不幸福知足，简直于理不合。
+
+直到六个月前他同克莱尔·芬威克订婚为止，他对自己的境遇从无可挑剔之处。他不是那种把光阴虚掷在无谓懊悔上的人。他的嗜好简单。只要供得起一两个高尔夫俱乐部的会费，还能余下一点，应付那些小额借贷——在他周旋的众多圈子里，人缘好的代价便是免不了有人开口——他就心满意足了。而这桩小小的志向，是由一群他惯称作“体面老纨绔”的人替他实现的：他们安排他当上了圣詹姆斯街（St. James’s Street）那家贵族气派、门槛极高的布朗氏俱乐部（Brown’s）的秘书，年薪四百镑。有这笔进项，外加伦敦顶尖俱乐部之一的免费住宿、一副好身板、一路看跌的高尔夫差点，外加三教九流的一帮朋友，比尔觉得，若还不幸福知足，简直于理不合。
 
 可是克莱尔改变了这一切，这毋庸置疑。首先，她坚决不肯靠一年四百镑嫁给他。一年四百镑，她嗤之以鼻。听她的口气，你还当她打从摇篮里起，就被教养着把一年四百镑当零钱看，赏赏门房、付付车资也就散尽了。单凭这一条，就够叫比尔心里起疑：一个明白人真正需要的钱，自己是不是当真有了；而克莱尔还着意让这点疑心生根发芽——两人相会时，她的谈话几乎完全围绕“钱”这一宏大主题展开，下设几个小分支：“怎么弄到它”“你怎么还不去弄”，以及“弄不到真烦死了”。
 
@@ -504,7 +505,8 @@ Claire bit her lip.
 “But, darling, how could I? Planting Breitstein on the club would have been nothing compared with sowing these horrors about London. I couldn’t go about the place sticking my pals with a car which, I give you my honest word, was stuck together with chewing gum and tied up with string.”
 
 ===Chinese===
-“真叫人憋气！”她发作了，“我刚同朋友们说，我和达利什勋爵订了婚，她们大为倾倒，想当然以为你必定家财万贯。如今我却得再三向她们解释：咱们迟迟结不了婚，是因为结不起。我惨得同可怜的波莉·戴维斯（Polly Davis）差不多了——她当年同我一样在‘天堂圆舞曲’（Heavenly Waltz Company）剧团，后来嫁给了那位韦瑟比勋爵。有头衔的男人却没有钱，天下没有这样的道理。这把整件事都弄成了一场闹剧。
+
+“真叫人憋气！”她发作了，“我刚同朋友们说，我和达利什勋爵订了婚，她们大为倾倒，想当然以为你必定家财万贯。如今我却得再三向她们解释：咱们迟迟结不了婚，是因为结不起。我惨得同可怜的波莉·戴维斯（Polly Davis）差不多了——她当年同我一样在“天堂圆舞曲”（Heavenly Waltz Company）剧团，后来嫁给了那位韦瑟比勋爵。有头衔的男人却没有钱，天下没有这样的道理。这把整件事都弄成了一场闹剧。
 
 “我若是处在你的位置，如今早就试过一百样了，可你总有哪个蠢理由挡着。就说那辆什么来着的汽车，你当初怎么就不肯接下代理？”
 
@@ -854,7 +856,8 @@ The omnibus rolled on. It passed through Piccadilly, full of opulent-looking peo
 Claire hated West Kensington. She hated it with the bitter hate of one who had read society novels, and yearned for Grosvenor Square and butlers and a general atmosphere of soft cushions and pink-shaded lights and maids to do one’s hair. She hated the cheap furniture of the little parlor, the penetrating contralto of the cook singing hymns in the kitchen, and the ubiquitousness of her small brother, who seemed sometimes to her excited imagination to pervade the flat like a species of poison gas. He was only ten, and small for his age, yet he appeared to have the power of being in two rooms at the same time while making a nerve-racking noise in another. After ten years of little Percy’s acquaintance, the only thing which Claire found herself able to detect as a positive merit in him was the fact that he was not twins.
 
 ===Chinese===
-六月的一个晴天，一辆西行的公共汽车上，克莱尔·芬威克（Claire Fenwick）坐着暗暗生气。她气坏了。她不过问了达利什勋爵（Lord Dawlish）一个问题，他凭什么鼻孔朝天，哼出一句“Noblesse oblige”（Noblesse oblige），倒好像她撺掇他去犯什么罪似的？惹火她的正是他说话那股居高临下的做派，仿佛他是哪路高出一等的人物，受着一套她这种人无权领教的章程管束。如今这年头，她出的主意人人都照办，摆出一副惊骇的面孔、念叨一句“Noblesse oblige？”又顶什么用？
+
+六月的一个晴天，一辆西行的公共汽车上，克莱尔·芬威克（Claire Fenwick）坐着暗暗生气。她气坏了。她不过问了达利什勋爵（Lord Dawlish）一个问题，他凭什么鼻孔朝天，哼出一句“Noblesse oblige”，倒好像她撺掇他去犯什么罪似的？惹火她的正是他说话那股居高临下的做派，仿佛他是哪路高出一等的人物，受着一套她这种人无权领教的章程管束。如今这年头，她出的主意人人都照办，摆出一副惊骇的面孔、念叨一句“Noblesse oblige？”又顶什么用？
 
 公共汽车辘辘前行，穿过皮卡迪利（Piccadilly），车上尽是雇得起出租车、置得起私家车的富贵模样的人物。到斯隆街（Sloane Street）街口，它停了老大一会儿，够克莱尔把那一带望不到头的称心宅邸尽收眼底——里头连一套五个房间的公寓都没有。随后车子拐上去往肯辛顿花园（Kensington Gardens）的方向，车轮每转一圈，便离文明更远一分，离伦敦的哈莱姆（Harlem）更近一寸——那是一片片化外的黑暗之域，体体面面的穷人在那里一层压一层地叠居着。
 
@@ -922,13 +925,14 @@ A sigh greeted this remark. This did not mean that it had hurt or displeased Mrs
 “I’m going to hurry,” said Claire, clenching her fists as two simultaneous bursts of song, in different keys and varying tempos, proceeded from the dining room and kitchen. A girl has to be in a sunnier mood than she was to bear up without wincing under the infliction of a duet consisting of “Rock of Ages” and “Waiting for the Robert E. Lee.” Assuredly Claire proposed to hurry. She meant to get her packing done in record time and escape from this place. She went into her bedroom and began to throw things untidily into her trunk. She had put the letter in her pocket against a more favorable time for perusal. A glance had told her that it was from her friend Polly, Countess of Wetherby, that Polly Davis of whom she had spoken to Lord Dawlish. Polly Davis, now married for better or for worse to that curious invertebrate person, Algie Wetherby, was the only real friend Claire had made on the stage. A sort of shivering gentility had kept her aloof from the rest of her fellow workers, but it took more than a shivering gentility to stave off Polly. Besides, Polly was an American, and even when the American girl is vulgar she is so with a difference. Polly had never jarred upon Claire. She was a friendly, kindly, goodhearted creature, with the face and figure of a Greek goddess and the mental outlook of Broadway and Forty-second Street, who had taken a violent fancy to Claire which no haughtiness could have chilled.
 
 ===Chinese===
+
 “你赶哪一班火车？”
 
 “三点一刻那班。”
 
 “那你得赶紧了。”
 
-“我自然会赶紧。”克莱尔说，拳头攥得紧紧的——此刻餐室和厨房正同时爆发出歌声，调门各异，节拍两样。一个姑娘得有比她此刻晴朗得多心绪，才扛得住《万古磐石》（Rock of Ages）与《等待罗伯特·李号》（Waiting for the Robert E. Lee）联袂逼来的二重奏而不皱一皱眉。克莱尔确乎打算抓紧。她要以破纪录的速度收拾停当，逃出这地方。她走进卧室，动手把衣物乱七八糟地往衣箱里扔。那封信她已揣进衣袋，留待更相宜的时候细读。方才一瞥她就认出，信是好友韦瑟比伯爵夫人波莉（Polly, Countess of Wetherby）写来的——正是她对达利什勋爵讲起的那个波莉·戴维斯（Polly Davis）。波莉·戴维斯，如今不论祸福已嫁给了阿尔吉·韦瑟比（Algie Wetherby）那个古怪的软体动物似的人物，是克莱尔在戏行里结下的唯一的真朋友。某种瑟瑟发抖的体面架子原使她同其余同行疏远相隔；可要挡开波莉，光凭这点架子万万不够。何况波莉是美国人，美国姑娘即便俗气，也俗得别具一格。波莉从不叫克莱尔觉得刺耳。她为人友善、厚道、心肠热，有着希腊女神的脸蛋和身段，头脑里装的却是百老汇（Broadway）和四十二街（Forty-second Street）那一套；她一眼看中了克莱尔，任你怎样倨傲也凉不了这份热乎劲儿。
+“我自然会赶紧。”克莱尔说，拳头攥得紧紧的——此刻餐室和厨房正同时爆发出歌声，调门各异，节拍两样。一个姑娘得有比她此刻晴朗得多的心绪，才扛得住《万古磐石》（Rock of Ages）与《等待罗伯特·李号》（Waiting for the Robert E. Lee）联袂逼来的二重奏而不皱一皱眉。克莱尔确乎打算抓紧。她要以破纪录的速度收拾停当，逃出这地方。她走进卧室，动手把衣物乱七八糟地往衣箱里扔。那封信她已揣进衣袋，留待更相宜的时候细读。方才一瞥她就认出，信是好友韦瑟比伯爵夫人波莉（Polly, Countess of Wetherby）写来的——正是她对达利什勋爵讲起的那个波莉·戴维斯（Polly Davis）。波莉·戴维斯，如今不论祸福已嫁给了阿尔吉·韦瑟比（Algie Wetherby）那个古怪的软体动物似的人物，是克莱尔在戏行里结下的唯一的真朋友。某种瑟瑟发抖的体面架子原使她同其余同行疏远相隔；可要挡开波莉，光凭这点架子万万不够。何况波莉是美国人，美国姑娘即便俗气，也俗得别具一格。波莉从不叫克莱尔觉得刺耳。她为人友善、厚道、心肠热，有着希腊女神的脸蛋和身段，头脑里装的却是百老汇（Broadway）和四十二街（Forty-second Street）那一套；她一眼看中了克莱尔，任你怎样倨傲也凉不了这份热乎劲儿。
 
 ===Original===
 Claire had passed through the various stages of intimacy with her, until on the occasion of Polly’s marriage she had acted as her bridesmaid.
@@ -1266,11 +1270,12 @@ Lord Dawlish found speech:
 
 “He didn’t seem, on second thoughts, to feel that this was quite such a brainy scheme as he had at first, and it wasn’t long before he came trotting back to tear up this second will and switch back to the first one﻿—the one leaving the money to the niece. That restoration to sanity lasted till about a month ago, when he broke loose once more and paid his final visit here to will you the contents of his stocking. This morning I see he’s dead after a short illness, so you collect. Congratulations!”
 ===Chinese===
+
 “他活着的至亲，似乎只有一个侄儿一个侄女。侄儿两年前就出了局：他的婶母——也就是老纳特科姆的妻子，已同老纳特科姆离了婚——把自己的钱留给了他。这一着似乎叫老家伙对侄儿寒了心，因为在我见过的他头一份遗嘱里——你记得我说过见过三份——整份家产归了侄女，侄儿只得一百美元。好，到这里为止，老纳特科姆的行事还没有什么出奇的地方。可是等着瞧！
 
 “那份遗嘱立过六个月，他又上这儿来立了一份。这一份照旧给侄儿一百美元，侄女却分文皆无。为什么，我不知道。遗嘱里没有说她在这六个月里干过什么开罪他的事，也没有遗嘱里常见的那种恶毒的挖苦，比如：‘今遗赠我独生子约翰一先令六便士。这下他该后悔娶了那个厨娘了吧。’依我看，他改遗嘱——同他把钱留给你那一回一样——纯粹出于一时心血来潮。反正遗嘱他改了。他把整份家产留下来，资助那班人正在奔走的运动：让犹太人重返巴勒斯坦。
 
-“再往深处一想，他似乎又觉得这主意不像起初想的那么高明了，没多久便小跑着回来，撕掉这第二份遗嘱，改回第一份——留钱给侄女的那一份。这一次神志复原，撑到大约一个月前，他又挣脱了缰绳，最后一次光临此地，把他袜筒里的家当遗嘱给了你。今天早上我见报，他缠绵数日，已经故去。所以，你都明白了。恭喜恭喜！”
+“再往深处一想，他似乎又觉得这主意不像起初想的那么高明了，没多久便小跑着回来，撕掉这第二份遗嘱，改回第一份——留钱给侄女的那一份。这一次神志复原，撑到大约一个月前，他又挣脱了缰绳，最后一次光临此地，把他袜筒里的家当遗嘱给了你。今天早上我见报，他缠绵数日，已经故去。所以，这笔钱就归你领了。恭喜恭喜！”
 
 ===Original===
 Lord Dawlish had listened to this speech in perfect silence. He now rose and began to pace the room. He looked warm and uncomfortable. His demeanor, in fact, was by no means the accepted demeanor of the lucky heir.
@@ -1465,11 +1470,12 @@ He was guarded in his letter. He mentioned no definite figures. He wrote that Ir
 
 The addressing of the letter called for thought. She would have left Southampton with the rest of the company before it could arrive. Where was it that she said they were going next week? Portsmouth, that was it. He addressed the letter Care of The Girl and the Artist Company, to the King’s Theater, Portsmouth.
 ===Chinese===
-一个接到通知便当即决断、抛下故土去异邦小住的人，光阴必然被五花八门的营生占满；直到第二天下午，在利物浦（Liverpool）港的船上，比尔才腾出工夫给克莱尔·芬威克（Claire Fenwick）写信，把她遭逢的变故告诉了她。他订的是利物浦开出的那班船的票，舍南安普顿（Southampton）启航的那班而不取，因为他拿不准克莱尔会怎样看待他突然决意远赴美国这件事。说不定她会讥笑这个计划，或者加以斥责；他宁可不见她一面就走。如今从杰里·尼科尔斯那里听到了这桩惊人的消息，他倒庆幸自己先前的做法了。原先那个计划，克莱尔无论作何感想都还无妨；至于他要去找伊丽莎白·博伊德、打算同她分那份遗产的打算，她会作何感想，那是半点疑问也没有的。
+
+一个接到通知便当即决断、抛下故土去异邦小住的人，光阴必然被五花八门的营生占满；直到第二天下午，在利物浦（Liverpool）港的船上，比尔才腾出工夫给克莱尔·芬威克（Claire Fenwick）写信，把自己遭逢的变故告诉了她。他订的是利物浦开出的那班船的票，舍南安普顿（Southampton）启航的那班而不取，因为他拿不准克莱尔会怎样看待他突然决意远赴美国这件事。说不定她会讥笑这个计划，或者加以斥责；他宁可不见她一面就走。如今从杰里·尼科尔斯那里听到了这桩惊人的消息，他倒庆幸自己先前的做法了。原先那个计划，克莱尔无论作何感想都还无妨；至于他要去找伊丽莎白·博伊德、打算同她分那份遗产的打算，她会作何感想，那是半点疑问也没有的。
 
 信他写得含而不露，没有提到确切的数目。他写道，他们俩谈论过多少回的艾拉·纳特科姆，出人意料地在遗嘱里留给他一大笔钱；随后又宽慰自己的良心：五百万美元的一半，无可否认是一大笔钱。
 
-信封上怎么写，颇费斟酌。信寄到之前，她早该随全团人马离开了南安普顿。她说过来着，他们下个星期去哪儿？朴次茅斯（Portsmouth），正是。他把信写给《姑娘与艺术家》剧团收转，寄朴次茅斯国王剧院（King’s Theater）。
+信封上怎么写，颇费斟酌。信寄到之前，她早该随全团人马离开了南安普顿。她说过来着，他们下个星期去哪儿？朴茨茅斯（Portsmouth），正是。他把信写给《姑娘与艺术家》剧团收转，寄朴茨茅斯国王剧院（King’s Theater）。
 
 ## V / 第五章
 
@@ -1483,9 +1489,10 @@ This is one of those broad statements that invite challenge. Elizabeth Boyd woul
 Again referring to the *Encyclopedia*, we find the words: “Before undertaking the management of a modern apiary, the beekeeper should possess a certain amount of aptitude for the pursuit.” This was possibly the trouble with Elizabeth’s venture, considered from a commercial point of view. She loved bees, but she was not an expert on them. She had started her apiary with a small capital, a dollar book of practical hints, and a secondhand queen, principally because she was in need of some occupation that would enable her to live in the country. It was the unfortunate condition of Claude Nutcombe which made life in the country a necessity. At that time he was spending the remains of the money left him by his aunt, and Elizabeth had hardly settled down at Brookport and got her venture under way when she found herself obliged to provide for Nutty a combination of home and sanatorium. It had been the poor lad’s mistaken view that he could drink up all the alcoholic liquor in America.
 
 ===Chinese===
-长岛（Long Island）的布鲁克波特（Brookport）村，是个消夏的地方。它和滋扰全村的蚊子一样，全靠避暑客养活——那是一族吃苦耐劳的人马，每年一度，为期三个月，甘愿舍弃纽约宽敞公寓的舒适清凉，跑到大南湾（Great South Bay）沿岸一间间闷热的小屋里去受煎熬。艾拉·纳特科姆（Ira Nutcombe）先生去世的当口，村里一年到头住着的，只有屠户、杂货商、药铺伙计和村镇惯见的其余动物群，再有就是伊丽莎白·博伊德（Elizabeth Boyd）小姐——她租下本地人唤作“弗拉克家”（Flack's）的那座东倒西歪的农场，靠养蜂勉强糊口，日子过得朝不保夕。
 
-倘若你取下那部《不列颠百科全书》（Encyclopedia Britannica）——第三卷，Aus 至 Bis——你会查到，蜜蜂是“动物学上膜翅目（Hymenoptera）中一个庞大的自然科，其特征在于许多毛作羽状，足的基节硕大……并且生有一条为吮吸液体食物而发育的舌”。说来有趣，最后这条特征，伊丽莎白的弟弟克劳德·纳特科姆·博伊德（Claude Nutcombe Boyd）也与蜜蜂共有：在相当长的一段时期里——直到他的钱花光为止——液体食物几乎是他唯一的给养。不过这些都属题外话。我们还不至势利到因为一只蜜蜂攀得上膜翅目的亲，便高看它一眼或低看它一眼；也不至失礼到笑话它脚生得大。这篇文章里真正有意思的话在后头，那里说：“养蜂业在美国极为兴旺。”
+长岛（Long Island）的布鲁克波特（Brookport）村，是个消夏的地方。它和滋扰全村的蚊子一样，全靠避暑客养活——那是一族吃苦耐劳的人马，每年一度，为期三个月，甘愿舍弃纽约宽敞公寓的舒适清凉，跑到大南湾（Great South Bay）沿岸一间间闷热的小屋里去受煎熬。艾拉·纳特科姆（Ira Nutcombe）先生去世的当口，村里一年到头住着的，只有屠户、杂货商、药铺伙计和村镇惯见的其余动物群，再有就是伊丽莎白·博伊德（Elizabeth Boyd）小姐——她租下本地人唤作“弗拉克家”（Flack’s）的那座东倒西歪的农场，靠养蜂勉强糊口，日子过得朝不保夕。
+
+倘若你取下那部《不列颠百科全书》（Encyclopedia Britannica）——第三卷，“Aus”至“Bis”——你会查到，蜜蜂是“动物学上膜翅目（Hymenoptera）中一个庞大的自然科，其特征在于许多毛作羽状，足的基节硕大……并且生有一条为吮吸液体食物而发育的舌”。说来有趣，最后这条特征，伊丽莎白的弟弟克劳德·纳特科姆·博伊德（Claude Nutcombe Boyd）也与蜜蜂共有：在相当长的一段时期里——直到他的钱花光为止——液体食物几乎是他唯一的给养。不过这些都属题外话。我们还不至势利到因为一只蜜蜂攀得上膜翅目的亲，便高看它一眼或低看它一眼；也不至失礼到笑话它脚生得大。这篇文章里真正有意思的话在后头，那里说：“养蜂业在美国极为兴旺。”
 
 这属于那种一出口就招人驳难的笼统话。伊丽莎白·博伊德就会驳它。她兴旺得实在有限。她千辛万苦才勉强做到不欠账，如此而已。
 
@@ -1737,7 +1744,8 @@ Elizabeth returned to her room to dress. She was conscious of a feeling that not
 While these thoughts were passing through her mind she happened to glance out of the window. Nutty was shambling through the garden with his pail, a bowed, shuffling pillar of gloom. As Elizabeth watched he dropped the pail and lashed the air violently for a while. From her knowledge of bees﻿—“It is necessary to remember that bees resent outside interference and will resolutely defend themselves,” *Encyc. Brit.*, Vol. III, **Aus** to **Bis**﻿—Elizabeth deduced that one of her little pets was annoying him. This episode concluded, Nutty resumed his pail and the journey, and at this moment there appeared over the hedge the face of Mr. John Prescott, a neighbor. Mr. Prescott, who had dismounted from a bicycle, called to Nutty and waved something in the air. To a stranger the performance would have been obscure, but Elizabeth understood it. Mr. Prescott was intimating that he had been down to the post office for his own mail and, as was his neighborly custom on these occasions, had brought back also letters for Flacks’.
 
 ===Chinese===
-“谢天谢地，这种日子长不了了。艾拉叔叔去世快两个星期了。律师事务所的信，现在随时都该到了。今儿早上没准就有一封。”
+
+“谢天谢地，这种日子长不了了。艾拉舅舅去世快两个星期了。律师事务所的信，现在随时都该到了。今儿早上没准就有一封。”
 
 “你当真觉得他会把钱留给咱们？”
 
@@ -1745,7 +1753,7 @@ While these thoughts were passing through her mind she happened to glance out of
 
 伊丽莎白回房更衣去了。她心里萦绕着一种感觉：这世上没有一件事是十全十美的。有大笔的钱自然是美事，她脑子里正盘着一个需要大本钱的计划；可她遗憾的是，这笔钱只能从叔叔的死里来——那位叔叔，尽管为人有点拒人千里，她向来是喜欢的。她还遗憾的是，一大笔钱偏偏挑中纳蒂眼下这个关口降临，正当简朴的生活似乎有希望把他重新收拾拢来的时候。纳蒂的为人她知道得太透，不会料不到他在骤然重新有钱之后，大概会做出什么样的事来。
 
-这些念头在她心里来来去去，她恰巧朝窗外瞥了一眼。纳蒂提着桶，正一步一蹭地穿过园子，是一座佝偻着、蹭着走的阴郁之柱。伊丽莎白正看着，只见他把桶一撂，对着空气猛挥猛打了一阵。凭着对蜜蜂的了解——《不列颠百科全书》第三卷，Aus 至 Bis：“须切记，蜜蜂憎恶外来干扰，必毅然自卫。”——伊丽莎白推断，是她那些小宝贝里头有一只正在招惹他。这段插曲终了，纳蒂重新提起桶赶路；正在此时，篱笆上头探出一张脸来，是邻居约翰·普雷斯科特（John Prescott）先生。普雷斯科特先生已经下了自行车，朝纳蒂喊了一声，一面把什么东西在空中挥动。换了陌生人，这场哑剧准看得莫名其妙，伊丽莎白却一看就懂：普雷斯科特先生是在示意，他方才下到邮局取了自己的邮件，并且照他逢此场合的睦邻惯例，也捎回了弗拉克家的信件。
+这些念头在她心里来来去去，她恰巧朝窗外瞥了一眼。纳蒂提着桶，正一步一蹭地穿过园子，是一座佝偻着、蹭着走的阴郁之柱。伊丽莎白正看着，只见他把桶一撂，对着空气猛挥猛打了一阵。凭着对蜜蜂的了解——《不列颠百科全书》第三卷，“Aus”至“Bis”：“须切记，蜜蜂憎恶外来干扰，必毅然自卫。”——伊丽莎白推断，是她那些小宝贝里头有一只正在招惹他。这段插曲终了，纳蒂重新提起桶赶路；正在此时，篱笆上头探出一张脸来，是邻居约翰·普雷斯科特（John Prescott）先生。普雷斯科特先生已经下了自行车，朝纳蒂喊了一声，一面把什么东西在空中挥动。换了陌生人，这场哑剧准看得莫名其妙，伊丽莎白却一看就懂：普雷斯科特先生是在示意，他方才下到邮局取了自己的邮件，并且照他逢此场合的睦邻惯例，也捎回了弗拉克家的信件。
 
 ===Original===
 Nutty foregathered with Mr. Prescott and took the letters from him. Mr. Prescott disappeared. Nutty selected one of the letters and opened it. Then, having stood perfectly still for some moments, he suddenly turned and began to run toward the house.
@@ -1759,6 +1767,7 @@ He was thrusting a sheet of paper at her, a sheet of paper that bore the supersc
 “Uncle Ira﻿—” Nutty choked. “A hundred dollars! He’s left me a hundred dollars, and all the rest to a﻿—to a man named Dawlish!”
 
 ===Chinese===
+
 纳蒂同普雷斯科特先生会合，从他手里接过信件。普雷斯科特先生不见了。纳蒂拣出一封信，拆开。随后，他一动不动地站了片刻，忽然转过身，朝着房子一路奔跑起来。
 
 她的哥哥平素赶路，做派是懒洋洋地信步闲逛，如今竟然当真跑了起来，单凭这一节，就足够告诉伊丽莎白：纳蒂方才读的那封信，出自伦敦的律师事务所。别的什么信件，也决计不能像通了电流一般，把他激得这样生龙活虎。信里是好消息还是坏消息，隔着那么远，无从判断。可是待她走到屋外，纳蒂正好冲到跟前，她从他脸上看出了：驱使他狂奔的，是痛苦，不是喜悦。他喘着粗气，嘴里咕咕哝哝地冒出一串听不清的字。那双小眼睛疯狂地闪着光。
@@ -1767,7 +1776,7 @@ He was thrusting a sheet of paper at her, a sheet of paper that bore the supersc
 
 他把一页纸直往她手里塞，那页纸上印着尼科尔斯、尼科尔斯、尼科尔斯与尼科尔斯律师事务所（Nichols, Nichols, Nichols and Nichols）的抬头，附着一个伦敦地址。
 
-“艾拉叔叔——”纳蒂哽住了，“一百美元！他留给我一百美元，其余的全给了一个——一个姓达利什的人！”
+“艾拉舅舅——”纳蒂哽住了，“一百美元！他留给我一百美元，其余的全给了一个——一个姓达利什的人！”
 
 ===Original===
 In silence Elizabeth took the letter. It was even as he had said. A few moments before Elizabeth had been regretting the imminent descent of wealth upon her brother. Now she was inconsistent enough to boil with rage at the shattering blow which had befallen him. That she, too, had lost her inheritance hardly occurred to her. Her thoughts were all for Nutty. It did not need the sight of him, gasping and gurgling before her, to tell her how overwhelming was his disappointment.
@@ -1779,9 +1788,10 @@ She had never hated anyone in her life before, but as she stood there at that mo
 Nutty got the water. Life is like that. There is nothing clean cut about it, no sense of form. Instead of being permitted to concentrate his attention on his tragedy, Nutty had to trudge three-quarters of a mile in a hot sun, conciliate a temperamental bull terrier, and trudge back again carrying a heavy pail. It was as if one of the heroes of Greek drama, in the middle of his big scene, had been asked to run round the corner to a delicatessen store.
 
 ===Chinese===
+
 伊丽莎白默默接过信。果然同他说的一字不差。片刻之前，伊丽莎白还在惋惜财富即将降到哥哥头上；此刻她全然不顾前后矛盾，为这桩砸到他身上的灭顶大祸，气得满腔怒火直往上冒。她自己同样失掉了遗产，这一层她几乎全没想到。她的心思全在纳蒂身上。不必看他这副在她面前又喘又噎的模样，她也知道他的失望有多沉重。
 
-对已故的纳特科姆先生动怒是无用的。这个靶子太虚了。再说，他已经死了。她怒火的全副洪流，掉过头来，倾泻到那篡夺者的身上——这位达利什勋爵。她把他想象成一个奸诈的冒险家，一个卑劣的猎财者。也不知为了什么缘故，她把他想象成一个阴险的人物：蓄着黑髭，脸孔瘦削如鹰隼，眼神叫人发怵。会把利爪扎进可怜的艾拉叔叔肉里的，正是这路人。
+对已故的纳特科姆先生动怒是无用的。这个靶子太虚了。再说，他已经死了。她怒火的全副洪流，掉过头来，倾泻到那篡夺者的身上——这位达利什勋爵。她把他想象成一个奸诈的冒险家，一个卑劣的猎财者。也不知为了什么缘故，她把他想象成一个阴险的人物：蓄着黑髭，脸孔瘦削如鹰隼，眼神叫人发怵。会把利爪扎进可怜的艾拉舅舅肉里的，正是这路人。
 
 她有生以来从没恨过什么人，可她站在那里的这一刻，只觉得自己对威廉·达利什勋爵（William, Lord Dawlish）厌恶到了极点、痛恨到了极点——而那位达利什，那个不走运的、一片好心的比尔（Bill），不过几个钟头之前，才踏上美国的土地，满心想四处打探打探，看看能不能从中安排点什么。
 
@@ -1795,7 +1805,8 @@ Back at the farm Elizabeth cooked breakfast and awaited her brother’s return w
 There was a weary step outside. Nutty entered, slopping water. One glance at his face was enough to tell Elizabeth that she had formed a too conservative estimate of his probable gloom. Without a word he coiled his long form in a chair. There was silence in the stricken house.
 
 ===Chinese===
-这番运动并没有起到定神的作用。打击来得太突然，太势不可当。纳蒂的理智——姑且算他有那么一点——在宝座上摇摇晃晃。达利什勋爵是谁？这个圆滑的骗子，究竟做了什么，讨得了艾拉叔叔的欢心？他使的什么阴险手段、耍的什么魔鬼般的狡计，才钻营进老头儿的恩宠里去的？当纳蒂还能大致连贯地思考的时候，折磨着他心头的，便是这些问题。
+
+这番运动并没有起到定神的作用。打击来得太突然，太势不可当。纳蒂的理智——姑且算他有那么一点——在宝座上摇摇晃晃。达利什勋爵是谁？这个圆滑的骗子，究竟做了什么，讨得了艾拉舅舅的欢心？他使的什么阴险手段、耍的什么魔鬼般的狡计，才钻营进老头儿的恩宠里去的？当纳蒂还能大致连贯地思考的时候，折磨着他心头的，便是这些问题。
 
 回到农场，伊丽莎白做好早饭，一颗心直往下沉着，等哥哥回来。她是个心软的姑娘，一见人受苦就难受；她也明白，纳蒂决不是那种把愁苦藏在勇敢欢颜背后的人。她的心为纳蒂淌着血。
 
@@ -2207,6 +2218,7 @@ Looking back on the evening later and reviewing its leading features, Lord Dawli
 “… I feel a hundred. I feel as if I had been away a million years﻿ ﻿…”
 
 ===Chinese===
+
 事后回想这一晚，检点它的诸般要目，达利什勋爵得出结论：爽快姑娘给他的头一记冲击，他始终没有完全缓过劲来。他自始至终有一种梦游似的感觉，仿佛从自身之外的什么地方注视着自己。从这第四维空间里的某座指挥塔上，他看见自己在吃烤龙虾、喝香槟，听见自己在谈话中承担了应有的份额；可他的动作大半是机械的。这地方样样都在合谋麻痹他的官能。他过惯了伦敦餐馆里较为安静的气氛，被这片喧嚣震得发懵。那还是夜总会尚未像瘟疫一般蔓延到伦敦的年代，他还没有学到今日伦敦人烂熟于心的那条道理：只要放任不管，六七个一本正经的塞内冈比亚（Senegambian）人守着几把班卓琴和一两面鼓，能弄出的响动实际上是没有底的。他隐约听得见一些片断的谈话。
 
 “……这是千真万确的。我在百老汇上上下下打听了两天，一个熟人也没碰上。后来我想起一个名叫盖茨的朋友。他也走了。好在还有查默斯……”
@@ -2216,8 +2228,6 @@ Looking back on the evening later and reviewing its leading features, Lord Dawli
 “……那边那个姑娘是谁？我好像在哪儿见过她。”
 
 “……我觉得自己有一百岁了。我觉得仿佛已经离开了一百万年……”
-
----
 
 ===Original===
 “… So the end of it was that next night, when the number came on, I walked straight up and﻿ ﻿…”
@@ -2275,13 +2285,12 @@ Miss Daisy Leonard was still demure, but as she had just slipped a piece of ice 
 Perhaps the most remarkable phenomenon of the evening, as it advanced, was the change it wrought in Lord Dawlish’s attitude toward this same Good Sport. He was not conscious of the beginning of the change; he awoke to the realization of it suddenly. At the beginning of supper his views on her had been definite and clear. When they had first been introduced to each other he had had a stunned feeling that this sort of thing ought not to be allowed at large, and his battered brain had instinctively recalled that line of Tennyson: “The curse is come upon me.” But now, warmed with food and drink and smoking an excellent cigar, he found that a gentler, more charitable mood had descended upon him.
 
 ===Chinese===
+
 时间过去了。从外面旁观的达利什勋爵觉得，场面正热闹起来。他似乎觉出狂欢的节奏在加快，添了几分放纵。纳蒂渐渐神采焕发。他一派缅怀旧日好时光的神气，像个在熟识的场景里重演逝去青春之乐的人。那股因连月提桶挑水、拿拖把擦地、为躲兴奋的蜜蜂而蹦得像只爆竹所生出的受足了惩戒的忧郁，已经被灯光、音乐和美酒涤荡干净了。他正讲一桩长长的轶事，边讲边笑，顺手朝旁边的侍者丢一块面包皮，同时还在给自己的杯子续酒。这些事要一齐做到并不容易；纳蒂样样做得像模像样，足证他正在缓过劲来。
 
 黛西·伦纳德小姐依然娴静，不过她刚把一块冰塞进了纳蒂的后脖颈，可以想见她已经放开手脚，把任何可能妨碍她尽兴的羞怯或腼腆都克服掉了。至于那位爽快姑娘，她比先前更庞大、更金光、更奔放，而且正在管什么人叫“比尔”。
 
 随着夜宵渐深，当晚顶顶可观的现象，兴许是它对达利什勋爵就这位爽快姑娘所持态度的改变。转变并非自起头就有觉察；他是猛然惊觉的。夜宵开头，他对她的看法明确而清晰。两人初见介绍之时，他只觉天旋地转，认定这等事物不该放任在外乱跑，他挨了重击的脑子本能地浮起丁尼生（Tennyson）的诗句：“诅咒已降临我身。”可如今，饭暖了身，酒热了肠，嘴上又叼着一支上好雪茄，他发觉一种较温柔、较宽厚的情绪已经降临到自己身上。
-
----
 
 ===Original===
 He argued with himself in extenuation of the girl’s peculiar idiosyncrasies. Was it, he asked himself, altogether her fault that she was so massive and spoke as if she were addressing an open-air convention in a strong gale? Perhaps it was hereditary. Perhaps her father had been a circus giant and her mother the strong woman of the troupe. And for the unrestraint of her manner defective training in early girlhood would account. He began to regard her with a quiet, kindly commiseration, which in its turn changed into a sort of brotherly affection. He discovered that he liked her. He liked her very much. She was so big and jolly and robust, and spoke in such a clear, full voice. He was glad that she was patting his hand. He was glad that he had asked her to call him Bill. He was glad﻿—for it showed that he had won her confidence﻿—that she had twice told him the rather long story of how badly the stage director had treated her by leaving her out of the Bully, Bully Summer Time number.
@@ -2327,11 +2336,12 @@ Bill wavered. The music had started again now, one of those twentieth-century er
 His companion rose as if impelled by powerful machinery. She said she was crazy about dancing. Bill should not have danced. He was an estimable young man, honest, amiable, with high ideals. He had played an excellent game of football at the university; his golf handicap was plus two; and he was no mean performer with the gloves. But we all of us have our limitations, and Bill had his. He was not a good dancer. He was energetic, but he required more elbow room than the ordinary dancing floor provides. As a dancer, in fact, he closely resembled a Newfoundland puppy trying to run across a field.
 
 ===Chinese===
+
 比尔动摇了。这时音乐又奏响了，正是那路二十世纪的声音爆发：起头像一列火车钻进隧道，接着像一阵阵听得见的电击，激得人两只脚在桌子底下打起拍子，脊梁骨给一种陌生的狂喜酥麻穿透。他浑身的每一滴血都朝他喊：“跳！”他再也抵抗不住了。
 
 “我们跳一支？”他说。
 
-他的舞伴霍然起身，仿佛受什么强力机械的驱动。她说她迷死了跳舞。比尔本不该跳舞的。他是个可敬的年轻人，诚实，和气，理想崇高。在大学里他的橄榄球打得很出色；高尔夫差点到了“加二”；戴上拳套也非等闲之辈。可我们人人都有短处，比尔也有他的：他不是个好的舞者。他劲头十足，需要的回旋余地却超出寻常舞池所能供给。事实上，作为舞者，他活像一只企图跑过一片田野的纽芬兰幼犬。
+他的舞伴霍然起身，仿佛受什么强力机械的驱动。她说她迷死了跳舞。比尔本不该跳舞的。他是个可敬的年轻人，诚实，和气，理想崇高。在大学里他的橄榄球打得很出色；高尔夫差点到了“正二”；戴上拳套也非等闲之辈。可我们人人都有短处，比尔也有他的：他不是个好的舞者。他劲头十足，需要的回旋余地却超出寻常舞池所能供给。事实上，作为舞者，他活像一只企图跑过一片田野的纽芬兰幼犬。
 
 ===Original===
 It takes a good deal to daunt the New York dancing man, but the invasion of the floor by Bill and the Good Sport undoubtedly caused a profound and even painful sensation. Linked together they formed a living projectile which might well have intimidated the bravest. Nutty was their first victim. They caught him in midstep﻿—one of those fancy steps which he was just beginning to exhume from the cobwebbed recesses of his memory﻿—and swept him away. After which they descended irresistibly upon a stout gentleman of middle age, chiefly conspicuous for the glittering diamonds which he wore and the stoical manner in which he danced to and fro on one spot of not more than a few inches in size in the exact center of the room. He had apparently staked out a claim to this small spot, a claim which the other dancers had decided to respect; but Bill and the Good Sport, coming up from behind, had him two yards away from it at the first impact. Then, scattering apologies broadcast like a medieval monarch distributing largesse, Bill whirled his partner round by sheer muscular force and began what he intended to be a movement toward the farther corner, skirting the edge of the floor. It was his simple belief that there was more safety there than in the middle.
@@ -2341,7 +2351,8 @@ He had not reckoned with Heinrich Joerg. Indeed he was not aware of Heinrich Joe
 He should not have come out on the dancing floor. In another moment he was admitting that himself. For just as he was lowering his tray and bending over the table in the pursuance of his professional duties, along came Bill at his customary high rate of speed, propelling his partner before him, and for the first time since he left home Heinrich was conscious of a regret that he had done so. There are worse things than military service.
 
 ===Chinese===
-要叫纽约的跳舞行家却步，本来得费老大劲，可比尔和爽快姑娘进场这一遭，无疑造成了深刻乃至惨痛的轰动。两人挽作一体，构成一枚活体炮弹，胆气再壮的人也要心惊。纳蒂是头一个牺牲者。他们在他换步的中途撞上他——那是他刚开始从记忆结满蛛网的角落里刨出来的一种花式步法——把他一裹而走。随后他们无可抗拒地扑向一位体格壮实的中年绅士，此人最惹眼的，一是浑身上下钻石生光，二是他跳舞的架势：在正屋子正中央一块不过几英寸见方的地方原地来回踏动，一副四大皆空的气度。他显然早已插标圈占了这一小方地盘，其余舞客也决议尊重这一圈占；可比尔和爽快姑娘从背后上来，头一下冲撞就把他拱出了两码开外。随后，比尔像中世纪君主散施赏赐一般，把道歉四下抛撒，凭着一身蛮力抡着舞伴转了个圈，开始向远处的墙角移动——照他的算盘，要贴着舞池边缘挪过去。他朴素的信念是，那边总比中央安全些。
+
+要叫纽约的跳舞行家却步，本来得费老大劲，可比尔和爽快姑娘进场这一遭，无疑造成了深刻乃至惨痛的轰动。两人挽作一体，构成一枚活体炮弹，胆气再壮的人也要心惊。纳蒂是头一个牺牲者。他们在他换步的中途撞上他——那是他刚开始从记忆结满蛛网的角落里刨出来的一种花式步法——把他一裹而走。随后他们无可抗拒地扑向一位体格壮实的中年绅士，此人最惹眼的，一是浑身上下钻石生光，二是他跳舞的架势：在屋子正中央一块不过几英寸见方的地方原地来回踏动，一副四大皆空的气度。他显然早已插标圈占了这一小方地盘，其余舞客也决议尊重这一圈占；可比尔和爽快姑娘从背后上来，头一下冲撞就把他拱出了两码开外。随后，比尔像中世纪君主散施赏赐一般，把道歉四下抛撒，凭着一身蛮力抡着舞伴转了个圈，开始向远处的墙角移动——照他的算盘，要贴着舞池边缘挪过去。他朴素的信念是，那边总比中央安全些。
 
 他没有把海因里希·约尔格（Heinrich Joerg）算在内。说实在的，他根本不知道海因里希·约尔格的存在。可命运不久就要把他们捏到一处，后果深远。海因里希·约尔格大约三年前离开祖国（the Fatherland），存心审慎，为的是逃避兵役。在收留他的国度里经历了几番浮沉——说来会极其有趣，但只能留待更相宜的机会——他谋得了一个有用而报酬不恶的差事，在里格尔海默餐厅当差。说白了，他是个侍者。此刻他走进故事，端着一只托盘，满满盛着杯子、刀、叉，还有小碟上的一小块一小块黄油。他正给一批新到的客人摆台，为了腾出施展的空间，他离开桌子那边拥挤的过道，绕到了舞池边上。
 
@@ -2371,8 +2382,8 @@ Of Claire’s movements between the time when she secured her ticket at the Whit
 
 ===Chinese===
 
-达利什勋爵（Lord Dawlish）没有察觉克莱尔·芬威克（Claire Fenwick）也在里格尔海默餐厅（Riegelheimer's），缘由有二。这家餐厅开在一幢十层大楼的地窖里，店东为了不让整座建筑塌进顾客的汤里，不得不立起几根粗大的柱子撑住天花板。其中一根，恰好横在纳蒂（Nutty）为他的晚餐聚会定下的那张桌子，同克莱尔与她的朋友韦瑟比伯爵夫人（Lady Wetherby）、以及她同船结识的达德利·皮克林（Dudley Pickering）先生所坐的那张桌子之间。这便是比尔（Bill）从自己座位上望不见克莱尔的缘故；至于他离席起舞之后仍旧没望见她，则是因为他绝非那种一边跳一边四下轻飘飘张望的舞客。比尔跳舞，便是全心全意地跳舞。
-倘若他知道克莱尔那晚就在里格尔海默，他准会惊得目瞪口呆。可话说回来，她既身为韦瑟比伯爵夫人的客人，若不在那里，反倒叫人称奇。你漂洋过海三千英里，来叨光一位朋友的款待，而这位朋友在一家走红餐馆里跳近乎希腊风的舞蹈，那么你起码也该走进这家餐馆，观赏观赏她的步法。克莱尔是同波莉·韦瑟比（Polly Wetherby）和达德利·皮克林先生一道到的，那当口，纳蒂的愁云惨雾正迅速消融，他刚吩咐侍者去开第二瓶酒。
+达利什勋爵（Lord Dawlish）没有察觉克莱尔·芬威克（Claire Fenwick）也在里格尔海默餐厅（Riegelheimer’s），缘由有二。这家餐厅开在一幢十层大楼的地窖里，店东为了不让整座建筑塌进顾客的汤里，不得不立起几根粗大的柱子撑住天花板。其中一根，恰好横在纳蒂（Nutty）为他的晚餐聚会定下的那张桌子，同克莱尔与她的朋友韦瑟比夫人（Lady Wetherby）、以及她同船结识的达德利·皮克林（Dudley Pickering）先生所坐的那张桌子之间。这便是比尔（Bill）从自己座位上望不见克莱尔的缘故；至于他离席起舞之后仍旧没望见她，则是因为他绝非那种一边跳一边四下轻飘飘张望的舞客。比尔跳舞，便是全心全意地跳舞。
+倘若他知道克莱尔那晚就在里格尔海默，他准会惊得目瞪口呆。可话说回来，她既身为韦瑟比夫人的客人，若不在那里，反倒叫人称奇。你漂洋过海三千英里，来叨光一位朋友的款待，而这位朋友在一家走红餐馆里跳近乎希腊风的舞蹈，那么你起码也该走进这家餐馆，观赏观赏她的步法。克莱尔是同波莉·韦瑟比（Polly Wetherby）和达德利·皮克林先生一道到的，那当口，纳蒂的愁云惨雾正迅速消融，他刚吩咐侍者去开第二瓶酒。
 至于克莱尔在南安普顿（Southampton）白星航运公司（White Star）办事处订下船票之后，直到踏进里格尔海默餐厅大门之前这一段行止，无须细录。她经历的无非是远洋旅客的老一套：吃饭，读书，就寝。此行唯一值得一提的大事，是她同达德利·皮克林先生的过从甚密。
 
 ===Original===
@@ -2393,7 +2404,7 @@ The presence of Lady Wetherby acted as a temporary check on the development of t
 ===Chinese===
 
 在克莱尔眼里，汽车不过是一种亮闪闪、带软垫座位的物件，谁若运气好，认识一位车主，便可坐上去兜一圈。她无意深究这门学问。达德利·皮克林对汽车的态度却截然两样，更近乎外科医生对待人体。在他看来，汽车是用来解剖的东西：内里值得探察，谈起来令人着迷。他展示“皮克林巨人”内部机件的那副样子，几乎近于有伤风化。他把它的要害器官一一袒露，还就着它们开讲。一辆本分守礼的汽车素来藏而不露的种种部件，他也说得口无遮拦。克莱尔听得满面春色，兴趣装得十足，心里却直犯嘀咕：不论多少钱，可值得终身受用这一套？她踏进里格尔海默餐厅时，仍旧存着这份踌躇；皮克林先生的事定不下来，颇叫她心绪不宁——因为女人个个识得出、读得懂的那些微妙征兆告诉她：这位先生拿一个星期的机械谈资铺好了路，眼看就要满溢出来，要谈更高一层的事情了。她拿得稳，一得机会，他便要求婚。
-韦瑟比伯爵夫人在场，暂时拖住了局势的进展。可他们落座没多久，餐馆的灯忽然暗了下来，屋顶近处亮起一道彩色追光，乐队的小提琴里流出古典音乐。你一听便知是古典的，因为弹班卓琴的乐师们都靠回椅背、嚼起了口香糖；在纽约的餐馆里，能叫班卓琴手住手的，唯有死亡，或是古典节目。稀稀落落一阵掌声，韦瑟比伯爵夫人除下了凉鞋。
+韦瑟比夫人在场，暂时拖住了局势的进展。可他们落座没多久，餐馆的灯忽然暗了下来，屋顶近处亮起一道彩色追光，乐队的小提琴里流出古典音乐。你一听便知是古典的，因为弹班卓琴的乐师们都靠回椅背、嚼起了口香糖；在纽约的餐馆里，能叫班卓琴手住手的，唯有死亡，或是古典节目。稀稀落落一阵掌声，韦瑟比夫人除下了凉鞋。
 
 ===Original===
 
@@ -2404,8 +2415,8 @@ As a matter of fact, Lady Wetherby did not. Perhaps it was the association of id
 ===Chinese===
 
 “这个嘛，”她向克莱尔解释，“就到了我露绝活的时候了。瞧着。舞步是我自己编的。古典范儿。名叫《普绪克之梦》（Dream of Psyche）。”
-像克莱尔这样深知她为人的，很难把波莉·韦瑟比同任何古典的东西联系到一处。当年在英国巡回演出，两人同在《天堂圆舞曲》（The Heavenly Waltz）二号班子里搭伙，波莉的出名，主要靠一肚皮逗笑的段子，还靠一副差不多可称天才的斗嘴功夫——专跟好斗的女房东们过招。此番重逢，相隔不到一年，克莱尔发觉她一点没变。就在音乐响起前一刻，这位素来热心体育赛事的韦瑟比伯爵夫人，还在慷慨激昂地为一种主张辩护——照她看来，唱反调的尽是几家日报上一撮蠢头蠢脑的笨蛋——即：田纳西“山猫”（the Tennessee Bearcat）虽在十个回合的赛程里常被花哨的对手抢去风头，可只要能把那位最扎眼的宿敌诱进拳台打满四十五回合，明日的轻量级世界拳王便非他莫属。克莱尔不禁纳闷：她这位朋友究竟要怎样甩脱这副心绪，好说变就变，当场献演一场艺术性的《普绪克之梦》。
-实际上，韦瑟比伯爵夫人并没有甩脱。也许是联想在作怪，可克莱尔觉得，她这位朋友以舞蹈诠释的《普绪克之梦》，与其说像普绪克之梦，远不如说像田纳西“山猫”的一场愁梦——他盘算着怎样说动轻量级拳王同他见个输赢，想着想着睡着了，便做下这一场噩梦。表演愈往下走，克莱尔愈加相信：这些舞步，确乎出自波莉·韦瑟比的手笔。
+像克莱尔这样深知她为人的，很难把波莉·韦瑟比同任何古典的东西联系到一处。当年在英国巡回演出，两人同在《天堂圆舞曲》（The Heavenly Waltz）二号班子里搭伙，波莉的出名，主要靠一肚皮逗笑的段子，还靠一副差不多可称天才的斗嘴功夫——专跟好斗的女房东们过招。此番重逢，相隔不到一年，克莱尔发觉她一点没变。就在音乐响起前一刻，这位素来热心体育赛事的韦瑟比夫人，还在慷慨激昂地为一种主张辩护——照她看来，唱反调的尽是几家日报上一撮蠢头蠢脑的笨蛋——即：田纳西“山猫”（the Tennessee Bearcat）虽在十个回合的赛程里常被花哨的对手抢去风头，可只要能把那位最扎眼的宿敌诱进拳台打满四十五回合，明日的轻量级世界拳王便非他莫属。克莱尔不禁纳闷：她这位朋友究竟要怎样甩脱这副心绪，好说变就变，当场献演一场艺术性的《普绪克之梦》。
+实际上，韦瑟比夫人并没有甩脱。也许是联想在作怪，可克莱尔觉得，她这位朋友以舞蹈诠释的《普绪克之梦》，与其说像普绪克之梦，远不如说像田纳西“山猫”的一场愁梦——他盘算着怎样说动轻量级拳王同他见个输赢，想着想着睡着了，便做下这一场噩梦。表演愈往下走，克莱尔愈加相信：这些舞步，确乎出自波莉·韦瑟比的手笔。
 
 ===Original===
 
@@ -2414,7 +2425,7 @@ It was halfway through the exhibition, when you could smell the sawdust and hear
 
 ===Chinese===
 
-这场《普绪克之梦》，性质凶悍。与其说是跳舞，不如说是练空拳。开场倒还温和，配着乐队的拨奏——普绪克在训练营里。渐慢——普绪克在击打沙袋。渐弱——普绪克在推药球。急板——普绪克在练跑步。强音——决战之夜。随后，场面步步推向高潮。小提琴演奏得卖命到骨头缝里，钢琴在施暴者的捶击下乱蹦，韦瑟比伯爵夫人闪躲、侧步、突进、腾跃，双臂挥动的姿势或许当真合乎古典希腊风，可在外行眼里，倒更像埃贝茨球场（Ebbet's Field）露天拳赛打到最后一回合。
+这场《普绪克之梦》，性质凶悍。与其说是跳舞，不如说是练空拳。开场倒还温和，配着乐队的拨奏——普绪克在训练营里。渐慢——普绪克在击打沙袋。渐弱——普绪克在推药球。急板——普绪克在练跑步。强音——决战之夜。随后，场面步步推向高潮。小提琴演奏得卖命到骨头缝里，钢琴在施暴者的捶击下乱蹦，韦瑟比夫人闪躲、侧步、突进、腾跃，双臂挥动的姿势或许当真合乎古典希腊风，可在外行眼里，倒更像埃贝茨球场（Ebbet’s Field）露天拳赛打到最后一回合。
 演出进行到一半——那当口你仿佛已闻得见场里的木屑气味，听得见助手们在围绳底下高声支招——生平从未见识过这等奇观的克莱尔，正看得目眩神迷，忽然醒悟到：达德利·皮克林是在向她求婚。这份洞察非靠女人的直觉不可，因为皮克林先生语无伦次。他不直奔主题。他东拉西扯。可克莱尔明白了，并且察觉这件事来得猝然，她还没准备好。要不了多久，她总得给个或这样或那样的答复；而她到底打算给什么答复，心里还没拿定主意。
 
 ===Original===
@@ -2425,7 +2436,7 @@ The spell was broken. Mr. Pickering sank back in his chair in a punctured manne
 
 ===Chinese===
 
-就在他仍在题目边上绕圈子、还没游荡到他真正想说的话头时，音乐停了，掌声再度爆发，韦瑟比伯爵夫人回到桌边，好似一个回合终了、寻回自己场角的拳手。她满面红光，气喘吁吁。
+就在他仍在题目边上绕圈子、还没游荡到他真正想说的话头时，音乐停了，掌声再度爆发，韦瑟比夫人回到桌边，好似一个回合终了、寻回自己场角的拳手。她满面红光，气喘吁吁。
 “这个他们还付我钱呢！”她乐呵呵地说，“你说可笑不可笑！”
 咒语破了。皮克林先生像一只被戳破的气球，蔫蔫地缩回椅子里。克莱尔对朋友的谈兴只报以单音节，得以分出心思，去盘算这桩要紧的皮克林公案上，自己究竟处在什么位置。她知道，他必得一有机会便卷土重来；下一回，她非把态度明明白白定在一头不可。
 
@@ -2437,7 +2448,7 @@ Lady Wetherby, having got the Dance of Psyche out of her system and replaced it 
 
 ===Chinese===
 
-韦瑟比伯爵夫人跳完《普绪克之梦》，发散了个干净，换上一杯冰咖啡，便来了谈兴。
+韦瑟比夫人跳完《普绪克之梦》，发散了个干净，换上一杯冰咖啡，便来了谈兴。
 “今晚阿尔吉来过电话，克莱尔。”
 “是吗？”
 
@@ -2484,8 +2495,8 @@ Lady Wetherby watched him as he bustled across the room.
 ===Chinese===
 
 “有位先生想请您听电话。”
-“哦，对。韦瑟比伯爵夫人，我正等一个长途电话，留了话说我在这儿。失陪一下？”
-韦瑟比伯爵夫人望着他匆匆忙忙穿过店堂。
+“哦，对。韦瑟比夫人，我正等一个长途电话，留了话说我在这儿。失陪一下？”
+韦瑟比夫人望着他匆匆忙忙穿过店堂。
 “你觉得他这个人怎么样，克莱尔？”
 “皮克林先生吗？我觉得他很好。”
 
@@ -2499,7 +2510,7 @@ Lady Wetherby watched him as he bustled across the room.
 
 “他仰慕你仰慕得疯了。我就盼着这样。所以当初我才要你跟他同一条船过来。”
 “波莉！我可没想到你竟是这样工于心计的人。”
-“我真心乐意看你俩成一桩好事，”韦瑟比伯爵夫人恳切地接着说，“他也许算不上你说的那种活宝，可他是个顶好的人，再说三千万帮得上忙，是不是？那三千万你可别不当回事，克莱尔！”
+“我真心乐意看你俩成一桩好事，”韦瑟比夫人恳切地接着说，“他也许算不上你说的那种活宝，可他是个顶好的人，再说三千万帮得上忙，是不是？那三千万你可别不当回事，克莱尔！”
 
 ===Original===
 
@@ -2523,9 +2534,9 @@ Claire looked up. A dapper, trim little man of about forty was threading his way
 
 ===Chinese===
 
-克莱尔抬起头。一个衣着利落、整洁干练的小个子男人，年纪四十上下，正穿行在桌子中间朝他们走来。克莱尔有一年没见韦瑟比伯爵（Lord Wetherby）了，可她一眼便认出了他。他一张风吹日晒的红脸膛，鬓边依稀有连鬓胡子的痕迹，一双小眼睛眼圈泛粉，配着沙色的眉毛，沙色的头发梳理得溜光水滑；下巴剃得干干净净，叫人难以相信那里头也曾长过毛发。他的晚礼服每个细节都无可挑剔，周身却隐隐透出一股马厩气。他是那种英国贵族：眼看着就要沦为马倌了，全凭一身锃亮的洁净和衣裳的极端合体，才算逃出了马倌的行当。他走到桌边，不等相请，便在空椅子上坐了下来。
+克莱尔抬起头。一个衣着利落、整洁干练的小个子男人，年纪四十上下，正穿行在桌子中间朝他们走来。克莱尔有一年没见韦瑟比勋爵（Lord Wetherby）了，可她一眼便认出了他。他一张风吹日晒的红脸膛，鬓边依稀有连鬓胡子的痕迹，一双小眼睛眼圈泛粉，配着沙色的眉毛，沙色的头发梳理得溜光水滑；下巴剃得干干净净，叫人难以相信那里头也曾长过毛发。他的晚礼服每个细节都无可挑剔，周身却隐隐透出一股马厩气。他是那种英国贵族：眼看着就要沦为马倌了，全凭一身锃亮的洁净和衣裳的极端合体，才算逃出了马倌的行当。他走到桌边，不等相请，便在空椅子上坐了下来。
 “波琳！”他哀伤地说。
-“阿尔吉，”韦瑟比伯爵夫人绷紧了声音说，“我不知道你上这儿来做什么，也记不得请过你坐下、把胳膊肘支到桌上；可我要先说一句：别管我叫波琳。我叫波莉。你一说‘波琳’，那个腔调，就像在念一句上等人骂人的粗话，听得我只想尖叫。趁你在这儿，怎么不同克莱尔问声好？你该记得她，她是我的伴娘。”
+“阿尔吉，”韦瑟比夫人绷紧了声音说，“我不知道你上这儿来做什么，也记不得请过你坐下、把胳膊肘支到桌上；可我要先说一句：别管我叫波琳。我叫波莉。你一说‘波琳’，那个腔调，就像在念一句上等人骂人的粗话，听得我只想尖叫。趁你在这儿，怎么不同克莱尔问声好？你该记得她，她是我的伴娘。”
 
 ===Original===
 
@@ -2539,11 +2550,11 @@ Claire looked up. A dapper, trim little man of about forty was threading his way
 ===Chinese===
 
 “你好，芬威克小姐？我当然记得你，记得清清楚楚。很高兴又见到你。”
-“好了，阿尔吉，什么事？你上这儿来做什么？”韦瑟比伯爵迟疑地看了看克莱尔。“哦，不要紧，”韦瑟比伯爵夫人说，“这件事克莱尔全知道——我告诉她了。”
+“好了，阿尔吉，什么事？你上这儿来做什么？”韦瑟比勋爵迟疑地看了看克莱尔。“哦，不要紧，”韦瑟比夫人说，“这件事克莱尔全知道——我告诉她了。”
 “啊！那么，既然芬威克小姐已经听说过我们那点小口角——”
 “别叫它小口角。那是一场大干仗！”
 “亲爱的！不至于吧！”
-“大干仗！”韦瑟比伯爵夫人斩钉截铁地重复道，“一场货真价实的大打出手，谢尔曼（Sherman）将军说的那种仗，还是你先挑起来的。你要是觉得管它叫小口角就能蒙混过去，那你不妨再猜一回！”
+“大干仗！”韦瑟比夫人斩钉截铁地重复道，“一场货真价实的大打出手，谢尔曼（Sherman）将军说的那种仗，还是你先挑起来的。你要是觉得管它叫小口角就能蒙混过去，那你不妨再猜一回！”
 
 ===Original===
 
@@ -2572,12 +2583,12 @@ Lady Wetherby turned to Claire.
 
 ===Chinese===
 
-韦瑟比伯爵夫人转向克莱尔。
+韦瑟比夫人转向克莱尔。
 “克莱尔，我要你听听阿尔吉这套话。你听见他这一嘴艺术场子的行话了吧？一年以前，画笔哪头是哪头他都分不清。他都不知道自己还有神经。那时候你就是把艺术家脾气盛在盘子里端给他，边上还配一撮西洋菜，他也认不出来。可如今，只因为在华盛顿广场（Washington Square）有了一间画室，他就觉得自己有资格当一种不沾毒品的瘾君子了：你冷不丁同他讲话，他就暴跳如雷，满屋子乱窜，拿茶匙打蛇，俨然自己就是米开朗琪罗（Michelangelo）！”
 “亲爱的，你这可冤枉我了。不错，作为艺术家，我是大器晚成——可我们何必争吵？倘若这有助于为彼此重归于好铺平道路，我愿意为打了克拉伦斯一事道歉。这总算是息事宁人的态度吧，芬威克小姐？”
 “很是。”
 “芬威克小姐认为我的态度是息事宁人的，亲爱的。”
-“总算是一点表示。”韦瑟比伯爵夫人勉强承认。
+“总算是一点表示。”韦瑟比夫人勉强承认。
 
 ===Original===
 
@@ -2588,9 +2599,9 @@ Lady Wetherby looked despairingly at Claire.
 
 ===Chinese===
 
-韦瑟比伯爵把达德利·皮克林撂下没喝的那杯高杯酒一饮而尽，仿佛从中汲取了力气，因为他的调子如今硬了起来。
+韦瑟比勋爵把达德利·皮克林撂下没喝的那杯高杯酒一饮而尽，仿佛从中汲取了力气，因为他的调子如今硬了起来。
 “不过，虽说我对自己一时的失态深表遗憾，但在克拉伦斯根本不宜待在家中这一立场上，我绝无后退的余地。”
-韦瑟比伯爵夫人绝望地看了看克莱尔。
+韦瑟比夫人绝望地看了看克莱尔。
 “我头一回听见阿尔吉讲话，克莱尔，是在纽马基特（Newmarket），五月里一个下午三点钟那场赛马。他扒在栏杆上，喊得跟印第安人似的，喊的是：‘加油呀，你这个家伙，加油。老天爷在上，布里克巴特（Brickbat）闲庭信步，赢定了！’如今他倒拽起‘根本立场、绝无后退’这一套了！唉，谁叫他那时还不是艺术家呢！”
 
 ===Original===
@@ -2622,7 +2633,7 @@ Lord Wetherby sighed.
 “休想！”
 “这总不算过分的要求吧，波莉。”
 “我不干！”
-韦瑟比伯爵叹了口气。
+韦瑟比勋爵叹了口气。
 “当初我把你领到圣坛前，”他埋怨道，“你许诺过爱我、敬我、顺从我。我当时就琢磨，那不过是句摆排场的空话！”
 
 ===Original===
@@ -2636,9 +2647,9 @@ This excursion into reminiscence appeared to embarrass Lord Wetherby. He indicat
 
 ===Chinese===
 
-韦瑟比伯爵夫人的态度解了冻。她和软下来。
+韦瑟比夫人的态度解了冻。她和软下来。
 “你这么讲话，阿尔吉，我倒觉得你终究还有救。想当年那些好日子，你来找我借半个克朗押一匹马的时候，就是这么讲话的！你——”
-这一趟怀旧之旅似乎窘住了韦瑟比伯爵。他做了个手势，指了指克莱尔。
+这一趟怀旧之旅似乎窘住了韦瑟比勋爵。他做了个手势，指了指克莱尔。
 “亲爱的！”他不以为然地说，“芬威克小姐！”
 “嗐，克莱尔是我的老朋友。吓不着她的。咱们的事她全知道。”
 “尽管如此——”
@@ -2671,7 +2682,7 @@ There was a pause.
 ===Chinese===
 
 一时无话。
-“要说克拉伦斯，我自己也不见得有多迷他。”韦瑟比伯爵夫人有气无力地说。
+“要说克拉伦斯，我自己也不见得有多迷他。”韦瑟比夫人有气无力地说。
 “我的心肝！”
 “等等。我可没说我要把他打发走。”
 
@@ -2685,7 +2696,7 @@ Lady Wetherby’s hesitation lasted but a moment.
 ===Chinese===
 
 “可你会的，是不是？”
-韦瑟比伯爵夫人的犹豫只持续了一瞬。
+韦瑟比夫人的犹豫只持续了一瞬。
 “好吧，阿尔吉。明天我就把他送到布朗克斯动物园（Bronx Zoo）去。”
 “我的宝贝心肝！”
 
@@ -2699,8 +2710,8 @@ A hand, reaching under the table, enveloped Claire’s in a loving clasp. From t
 
 ===Chinese===
 
-一只手从桌子底下伸过来，把克莱尔的手一把握住，情意绵绵。从韦瑟比伯爵脸上的神情看，她估摸他是在错觉之下，只道这番温存是给了自己的妻子。
-“你知道，阿尔吉，亲爱的，”韦瑟比伯爵夫人彻底心软了，“你的嗓音里一带上那种渴念的调调，我就瘫了，被数满十秒，乖乖认输。”
+一只手从桌子底下伸过来，把克莱尔的手一把握住，情意绵绵。从韦瑟比勋爵脸上的神情看，她估摸他是在错觉之下，只道这番温存是给了自己的妻子。
+“你知道，阿尔吉，亲爱的，”韦瑟比夫人彻底心软了，“你的嗓音里一带上那种渴念的调调，我就瘫了，被数满十秒，乖乖认输。”
 “我的甜心，方才看你跳那支《叫什么倒霉名字来着之梦》，我差点儿按捺不住，冲进场子里搂住你。”
 “阿尔吉！”
 “波莉！”
@@ -2714,10 +2725,10 @@ His remarks were cut short by a crash at the other end of the room. There was sh
 
 ===Chinese===
 
-“劳驾，韦瑟比伯爵，能不能请你放开我的手？”克莱尔说。这套甜腻腻的你来我往，已开始叫她腻味得发慌。
-韦瑟比伯爵一时颇为慌乱，但他定了定神，摆出一副堂而皇之的架子来遮羞——这副架子同他那身马厩气的外表，实在难以调和。
+“劳驾，韦瑟比勋爵，能不能请你放开我的手？”克莱尔说。这套甜腻腻的你来我往，已开始叫她腻味得发慌。
+韦瑟比勋爵一时颇为慌乱，但他定了定神，摆出一副堂而皇之的架子来遮羞——这副架子同他那身马厩气的外表，实在难以调和。
 “婚姻生活，芬威克小姐，”他说，“你日后自会有亲身领教的一天，它永远必须是一连串彼此的妥协、愉快的互谅互让。爱情之灯——”
-他的宏论被店堂另一头一声巨响打断了。一声尖叫，玻璃迸碎。满店霎时乱作一团，闹声尖利。众人不约而同跳起身来。韦瑟比伯爵夫人泼翻了她的冰咖啡；韦瑟比伯爵失手摔了那盏爱情之灯。出事的场所与他们这边隔着一根柱子；克莱尔离那根柱子最近，头一个看清了发生了什么事。
+他的宏论被店堂另一头一声巨响打断了。一声尖叫，玻璃迸碎。满店霎时乱作一团，闹声尖利。众人不约而同跳起身来。韦瑟比夫人泼翻了她的冰咖啡；韦瑟比勋爵失手摔了那盏爱情之灯。出事的场所与他们这边隔着一根柱子；克莱尔离那根柱子最近，头一个看清了发生了什么事。
 
 ===Original===
 
@@ -2729,7 +2740,7 @@ From Bill Claire’s eyes traveled to his partner and took in with one swift fem
 
 一个大块头男人搂着一个大块头姑娘跳舞，看来是一头撞上了一个小个子侍者，把侍者、他的托盘、连同托盘里的东西统统撞翻。这出戏的各位登场人物，此刻正纷纷从废墟里把自己分拣出来。那男人背朝着她；克莱尔觉得那个背影有点眼熟。随即他转过身来，她认出了达利什勋爵。
 她怔在原地。头一刻，惊讶是她唯一的情绪。比尔怎么会到了美国？随即，别的感触同惊讶掺到了一处。事实是，达利什勋爵的模样出奇地落魄。跳舞这场不惯的劳作叫他满脸通红、头发蓬乱，领子上也浸出一圈潮乎乎的凌乱。他还没有察觉左肩上粘着一小块黄油；这一细节自然无助于冲淡他那副浪荡子的仪表。
-克莱尔的目光从比尔移到他的舞伴身上，以女人家敏捷的一瞥，把她那一身丰盈繁茂的金黄尽收眼底。无可否认，带着几分成见看去，这位“爽快姑娘”（the Good Sport）同滑稽杂耍秀的海报实在相去不远。克莱尔回到自己的座位。韦瑟比伯爵夫妇继续交谈；她听凭他们自己谈去，不加援手。
+克莱尔的目光从比尔移到他的舞伴身上，以女人家敏捷的一瞥，把她那一身丰盈繁茂的金黄尽收眼底。无可否认，带着几分成见看去，这位“爽快姑娘”（the Good Sport）同滑稽杂耍秀的海报实在相去不远。克莱尔回到自己的座位。韦瑟比勋爵夫妇继续交谈；她听凭他们自己谈去，不加援手。
 
 ===Original===
 
@@ -2755,7 +2766,7 @@ The Good Sport lived round the corner, and only required Lord Dawlish’s escort
 
 ===Chinese===
 
-对纳蒂·博伊德（Nutty Boyd）来说，这一晚过得着实痛快。姐姐伊丽莎白（Elizabeth）人在农庄，正为游荡在外的弟弟的下落黯然悬想——这幅景象即便偶尔掠过他的心头，他也断然不许它搅了自己取乐的兴致。把里格尔海默餐厅（Riegelheimer’s）所能供应的乐子榨取一空之后，一行人移师“空中嬉戏”（Frolics in the Air）；腻味了“空中嬉戏”，又转赴皮尔餐厅（Peale’s）；在这一处处场面上，他始终兴高采烈。只是偶尔，一个念头浮上来搅得他心烦：这样的日子长不了——既然舅舅艾拉（Ira）骗了他，他早晚得打回他来的那个地方去。每逢这种时候，他便郁郁地沉默下来；不过很快就能缓过神，重又做起东道，拿出那份乐呵呵绝无吝啬气的做派——往日里，百老汇的马蟥们正是为此个个把他引为知己。
+对纳蒂·博伊德（Nutty Boyd）来说，这一晚过得着实痛快。姐姐伊丽莎白（Elizabeth）人在农庄，正为游荡在外的弟弟的下落黯然悬想——这幅景象即便偶尔掠过他的心头，他也断然不许它搅了自己取乐的兴致。把里格尔海默餐厅（Riegelheimer’s）所能供应的乐子榨取一空之后，一行人移师“空中嬉戏”（Frolics in the Air）；腻味了“空中嬉戏”，又转赴皮尔餐厅（Peale’s）；在这一处处场面上，他始终兴高采烈。只是偶尔，一个念头浮上来搅得他心烦：这样的日子长不了——既然艾拉舅舅（Ira）骗了他，他早晚得打回他来的那个地方去。每逢这种时候，他便郁郁地沉默下来；不过很快就能缓过神，重又做起东道，拿出那份乐呵呵绝无吝啬气的做派——往日里，百老汇的马蟥们正是为此个个把他引为知己。
 
 在这么一座通宵餐馆遍地皆是的城市里，这类聚会居然还会散场，个中缘故谁也说不上来；不过慈悲的老天爷自会操心，关照它们散掉。正当达利什勋爵（Lord Dawlish）盘算着要同纳蒂和他的两位女伴共度永恒之际，散场的时刻到了。伦纳德小姐（Miss Leonard）说她累了。她的朋友说，天刚擦黑就打道回府，实在说不过去；不过既然散场已是大势所趋，想必也没有别的法子。比尔困得一句话也说不出来。
 
@@ -2987,7 +2998,7 @@ She raised her eyebrows, as a faint moan of protest came from beneath the sheets
 
 纳蒂渐渐觉得，可怜相这条路看来也有点砸锅。万般无奈，他退守到沉默里去。他扭着身子往被单底下能钻多深钻多深，呼吸放得又轻又委屈。伊丽莎白接着把话头提了起来。
 
-“纳蒂，”她说，“这许多年来，我一直强压着‘你是个十足的白痴’这个判断。我强迫自己违背更靠得住的见识，努力把你当个神志健全的人看，如今我认输了。我不能相信你还要对自己的行为负责。你别以为，就为你偷偷溜去纽约这一桩，我就要把你数落个底朝天。你连一封三十美分的电报都舍不得打给我，让我知道你在哪儿——就连这一条我也不打算说你。这些都懂。舅舅艾拉没把钱留给你，你失望了，我猜这一手就是你的排遣法子。你要是只顾自己跑出去，回来再添上一场头痛，我会把你当回头的浪子那样接待。可有些事就太不像话了，领回来一个素不相识的生人，住期还没有个准谱，便是其中之一。查默斯（Chalmers）先生本人，我倒没有什么好说的。我还没来得及多打听他，只知道他是个英国人；不过看上去倒还体面。就凭他是你的朋友这一层，这也多半算得上是个奇迹了。”
+“纳蒂，”她说，“这许多年来，我一直强压着‘你是个十足的白痴’这个判断。我强迫自己违背更靠得住的见识，努力把你当个神志健全的人看，如今我认输了。我不能相信你还要对自己的行为负责。你别以为，就为你偷偷溜去纽约这一桩，我就要把你数落个底朝天。你连一封三十美分的电报都舍不得打给我，让我知道你在哪儿——就连这一条我也不打算说你。这些都懂。艾拉舅舅没把钱留给你，你失望了，我猜这一手就是你的排遣法子。你要是只顾自己跑出去，回来再添上一场头痛，我会把你当回头的浪子那样接待。可有些事就太不像话了，领回来一个素不相识的生人，住期还没有个准谱，便是其中之一。查默斯（Chalmers）先生本人，我倒没有什么好说的。我还没来得及多打听他，只知道他是个英国人；不过看上去倒还体面。就凭他是你的朋友这一层，这也多半算得上是个奇迹了。”
 
 她扬了扬眉毛，因为被单底下发出了一声微微的呻吟，算是抗议。
 
@@ -3457,7 +3468,7 @@ She looked at Bill for sympathy, and was touched to see that he was crimson with
 
 ===Chinese===
 
-“他怎么得手的，我不知道，”她接着说，“他准是使尽了手脚、机关算尽，因为舅舅艾拉可不是那种任人摆布的软面团。他倔得很。可不管怎么说，这位达利什勋爵居然就办成了；这还不算，”——想起旧事，她两眼冒火——“他还厚着脸皮托律师写信给我，要把一半分给我。我猜他是想安抚他自己的良心。我自然拒了。”
+“他怎么得手的，我不知道，”她接着说，“他准是使尽了手脚、机关算尽，因为艾拉舅舅可不是那种任人摆布的软面团。他倔得很。可不管怎么说，这位达利什勋爵居然就办成了；这还不算，”——想起旧事，她两眼冒火——“他还厚着脸皮托律师写信给我，要把一半分给我。我猜他是想安抚他自己的良心。我自然拒了。”
 
 “可——可是——可是为什么呢？”
 
@@ -3599,7 +3610,8 @@ Claire was piqued. She was in the position of a hostess who has swept and garnis
 Dudley Pickering was not a self-starter in the motordrome of love. He needed cranking. He was that most unpromising of matrimonial material, a shy man with a cautious disposition. If he overcame his shyness caution applied the foot brake. If he succeeded in forgetting caution shyness shut off the gas. At Riegelheimer’s some miracle had made him not only reckless but unselfconscious. Possibly the Dream of Psyche had gone to his head. At any rate he had been on the very verge of proposing to Claire when the interruption had occurred, and in bed that night, reviewing the affair, he had been appalled at the narrowness of his escape from taking a definite step. Except in the way of business he was a man who hated definite steps. He never accepted even a dinner invitation without subsequent doubts and remorse. The consequence was that in the days that followed the Riegelheimer episode, what Lord Wetherby would have called the lamp of love burned rather low in Mr. Pickering, as if the acetylene were running out. He still admired Claire intensely and experienced disturbing emotions when he beheld her perfect tonneau and wonderful headlights; but he regarded her with a cautious fear. Although he sometimes dreamed sentimentally of marriage in the abstract, of actual marriage, of marriage with a flesh and blood individual, of marriage that involved clergymen and Voices that Breathe O’er Eden and giggling bridesmaids and cake, Dudley Pickering was afraid with a terror that woke him sweating in the night. His shyness shrank from the ceremony, his caution jibbed at the mysteries of married life. So his attitude toward Claire, the only girl who had succeeded in bewitching him into the opening words of an actual proposal, was a little less cordial and affectionate than if she had been a rival automobile manufacturer.
 
 ===Chinese===
-在爱情的赛车场上，达德利·皮克林可不是自带起动器的车型：他得靠人摇柄来发动。他是婚配原料里最没指望的一等货色：一个性情谨慎的腼腆人。腼腆刚被克服，谨慎便踩下脚刹；谨慎刚被忘掉，腼腆又关死油门。在里格尔海默餐厅那一夜，不知哪路神迹显灵，竟弄得他不但鲁莽放胆，而且浑忘了自我。兴许是《普绪克之梦》（Dream of Psyche）冲昏了他的头脑。反正，打断发生的那一刻，他已站到了向克莱尔开口求婚的悬崖边上；当夜躺在床上把这事细细一回味，他惊出一身冷汗——自己方才离迈出那“明确一步”，只差了一根头发丝。除了生意场上，他是个恨透“明确一步”的人。哪怕应承一顿晚饭的邀请，事后也少不得疑虑丛生、追悔莫及。结果是，里格尔海默风波之后的那些天里，用韦瑟比伯爵（Lord Wetherby）的话说，皮克林先生心里那盏爱神的灯烧得相当低迷，仿佛电石气快耗尽了。他依旧热烈地爱慕着克莱尔，一端详她那无可挑剔的车厢后座和美妙出奇的车前灯，心头便涌起撩乱的情思；可他望她的目光里，总带着一层小心翼翼的畏怯。虽然他有时也伤感情地憧憬婚姻——抽象的婚姻、实在的婚姻、同一位有血有肉之人的婚姻、牵扯到牧师、《伊甸园上飘过的声音》（The Voice that Breathed O’er Eden）、咯咯发笑的伴娘和大蛋糕的婚姻——达德利·皮克林却怕得厉害，那种恐怖能在半夜把他吓醒，一身冷汗。那套仪式叫他的腼腆望而却步，婚后生活的重重玄机叫他的谨慎像马儿一样突然停蹄。于是，对待克莱尔——这位唯一成功迷得他吐出实打实求婚开头话的姑娘——他的态度竟不及对待一位竞争的汽车制造商来得亲切热络。
+
+在爱情的赛车场上，达德利·皮克林可不是自带起动器的车型：他得靠人摇柄来发动。他是婚配原料里最没指望的一等货色：一个性情谨慎的腼腆人。腼腆刚被克服，谨慎便踩下脚刹；谨慎刚被忘掉，腼腆又关死油门。在里格尔海默餐厅那一夜，不知哪路神迹显灵，竟弄得他不但鲁莽放胆，而且浑忘了自我。兴许是《普绪克之梦》（Dream of Psyche）冲昏了他的头脑。反正，打断发生的那一刻，他已站到了向克莱尔开口求婚的悬崖边上；当夜躺在床上把这事细细一回味，他惊出一身冷汗——自己方才离迈出那“明确一步”，只差了一根头发丝。除了生意场上，他是个恨透“明确一步”的人。哪怕应承一顿晚饭的邀请，事后也少不得疑虑丛生、追悔莫及。结果是，里格尔海默风波之后的那些天里，用韦瑟比勋爵（Lord Wetherby）的话说，皮克林先生心里那盏爱神的灯烧得相当低迷，仿佛电石气快耗尽了。他依旧热烈地爱慕着克莱尔，一端详她那无可挑剔的车厢后座和美妙出奇的车前灯，心头便涌起撩乱的情思；可他望她的目光里，总带着一层小心翼翼的畏怯。虽然他有时也伤感情地憧憬婚姻——抽象的婚姻、实在的婚姻、同一位有血有肉之人的婚姻、牵扯到牧师、《伊甸园上飘过的声音》（The Voice that Breathed O’er Eden）、咯咯发笑的伴娘和大蛋糕的婚姻——达德利·皮克林却怕得厉害，那种恐怖能在半夜把他吓醒，一身冷汗。那套仪式叫他的腼腆望而却步，婚后生活的重重玄机叫他的谨慎像马儿一样突然停蹄。于是，对待克莱尔——这位唯一成功迷得他吐出实打实求婚开头话的姑娘——他的态度竟不及对待一位竞争的汽车制造商来得亲切热络。
 
 ===Original===
 Matters were in this state when Lady Wetherby, who having danced classical dances for three months without a break required a rest, shifted her camp to the house which she had rented for the summer at Brookport, Long Island, taking with her Algie, her husband, the monkey Eustace, and Claire and Mr. Pickering, her guests. The house was a large one, capable of receiving a big party, but she did not wish to entertain on an ambitious scale. The only other guest she proposed to put up was Roscoe Sherriff, her press agent, who was to come down as soon as he could get away from his metropolitan duties.
@@ -3607,9 +3619,10 @@ Matters were in this state when Lady Wetherby, who having danced classical dance
 It was a pleasant and romantic place, the estate which Lady Wetherby had rented. Standing on a hill the house looked down through green trees on the gleaming waters of the bay. Smooth lawns and shady walks it had, and rustic seats beneath spreading cedars. Yet for all its effect on Dudley Pickering it might have been a gas works. He roamed the smooth lawns with Claire, and sat with her on the rustic benches and talked guardedly of lubricating oil. There were moments when Claire was almost impelled to forfeit whatever chance she might have had of becoming mistress of thirty million dollars and a nourishing business for the satisfaction of administering just one wholehearted slap on his round and thinly covered head.
 
 ===Chinese===
+
 事情正僵在这个地步，韦瑟比夫人（Lady Wetherby）——她一连三个月不间断地跳古典舞，需要歇一口气了——把营盘挪到了她在长岛（Long Island）布鲁克波特（Brookport）租下避暑的那幢房子，随行带着她的丈夫阿尔吉（Algie）、猴子尤斯塔斯（Eustace），以及两位客人克莱尔和皮克林先生。房子很大，容得下满满一群宾客，可她并不想大张旗鼓地待客。她打算留宿的另一位客人只有罗斯科·谢里夫（Roscoe Sherriff），她的宣传经纪人——只等他在城里的差事一脱开身，便动身下来。
 
-韦瑟比夫人租下的这处庄园，是个宜人而浪漫的所在。房子坐落山冈，透过葱茏的绿树，俯瞰着湾中粼粼的水光。这里有望不平整的草坪、成荫的小径，还有枝柯铺展的雪松底下粗木搭就的座椅。然而就它在达德利·皮克林身上起的作用而论，这儿简直可以是一座煤气厂。他同克莱尔在平滑的草坪上溜达，同她并肩坐在粗木长椅上，小心翼翼地谈着润滑油。有好些时候，克莱尔几乎按捺不住，宁肯舍弃做三千万美元的女主人、经营一份兴旺产业的一切机会，也想换取痛痛快快朝他那颗滚圆而头发稀薄的脑袋上，结结实实扇上一记耳光的快意。
+韦瑟比夫人租下的这处庄园，是个宜人而浪漫的所在。房子坐落山冈，透过葱茏的绿树，俯瞰着湾中粼粼的水光。这里有平滑的草坪、成荫的小径，还有枝柯铺展的雪松底下粗木搭就的座椅。然而就它在达德利·皮克林身上起的作用而论，这儿简直可以是一座煤气厂。他同克莱尔在平滑的草坪上溜达，同她并肩坐在粗木长椅上，小心翼翼地谈着润滑油。有好些时候，克莱尔几乎按捺不住，宁肯舍弃做三千万美元的女主人、经营一份兴旺产业的一切机会，也想换取痛痛快快朝他那颗滚圆而头发稀薄的脑袋上，结结实实扇上一记耳光的快意。
 
 ===Original===
 And then Roscoe Sherriff came down, and Dudley Pickering, who for days had been using all his resolution to struggle against the siren, suddenly found that there was no siren to struggle against. No sooner had the press agent appeared than Claire deserted him shamelessly and absolutely. She walked with Roscoe Sherriff. Mr. Pickering experienced the discomfiting emotions of the man who pushes violently against an abruptly yielding door, or treads heavily on the top stair where there is no top stair. He was shaken, and the clamlike stolidity which he had assumed as protection gave way.
@@ -3631,7 +3644,8 @@ Gloom had settled upon Dudley Pickering and he smoked sadly. All rather stout au
 Claire dropped into the seat beside him. From the drawing room came the soft tinkle of a piano. The sound blended harmoniously with the quiet peace of the night. Mr. Pickering let his cigar go out and clutched the sides of his chair.
 
 ===Chinese===
-夜幕降下布鲁克波特。猴子尤斯塔斯睡进了他的小床；韦瑟比伯爵在吸烟室里。那天是星期日，安息的日子。晚饭已经吃过，聚会众人其余都聚在客厅里，唯有皮克林先生例外，他正在游廊上抽雪茄。一轮满月，把长岛变作了仙境。
+
+夜幕降下布鲁克波特。猴子尤斯塔斯睡进了他的小床；韦瑟比勋爵在吸烟室里。那天是星期日，安息的日子。晚饭已经吃过，聚会众人其余都聚在客厅里，唯有皮克林先生例外，他正在游廊上抽雪茄。一轮满月，把长岛变作了仙境。
 
 阴郁罩定了达德利·皮克林，他闷闷地抽着雪茄。月圆时分，凡是体格稍稍发福的汽车制造商都要伤感。月亮叫他们觉得孤独。月亮搅得他们心头荡起爱的念头。婚姻于他们失了可怖，他们怅然神往，想着从背后钩住哪位美人儿，给她买帽子戴。皮克林先生正沉在这种心境里，忽见游廊的幽暗深处，一个白色的身影轻轻朝这边移了过来。
 
@@ -4203,11 +4217,11 @@ But of the other members of the party, Dudley Pickering was unhappy because he f
 
 ===Chinese===
 
-韦瑟比伯爵夫人坐在自己房里写信。宅子里其余各人各干各的营生。罗斯科·谢里夫满宅子逡巡，肚里盘算着一出出的宣传战役。达德利·皮克林同克莱尔在园中散步。紧挨大路的林子里有间小棚屋，被韦瑟比伯爵改成了临时画室，他正在里面画一幅画，打算题名《天真》（Innocence），画的是他在华盛顿广场偶然发现的一个意大利小孩。人们领韦瑟比伯爵夫人去看过那幅画，她说，比起画家自己选定的题目，《黑手会最新入会者》（The Black Hand’s Newest Recruit）这个名称更像样。
+韦瑟比夫人坐在自己房里写信。宅子里其余各人各干各的营生。罗斯科·谢里夫满宅子逡巡，肚里盘算着一出出的宣传战役。达德利·皮克林同克莱尔在园中散步。紧挨大路的林子里有间小棚屋，被韦瑟比勋爵改成了临时画室，他正在里面画一幅画，打算题名《天真》（Innocence），画的是他在华盛顿广场偶然发现的一个意大利小孩。人们领韦瑟比夫人去看过那幅画，她说，比起画家自己选定的题目，《黑手会最新入会者》（The Black Hand’s Newest Recruit）这个名称更像样。
 
-有一件事值得记下：满宅上下，唯一当得起快活二字来形容的，只有韦瑟比伯爵夫人。叫韦瑟比伯爵夫人快活，本不怎么费事。好天气、好饭菜，再加上同古典舞一刀两断——有这三样，她便别无所求。再说，克莱尔订了婚，她也欢喜得很。她压根不知道世上还有个达利什勋爵，因此在眼里，这是青春爱恋的美梦一场真情流露。她喜欢达德利·皮克林，又一向疼爱克莱尔。一想到牵线搭桥的是自己，她心里便美滋滋的。
+有一件事值得记下：满宅上下，唯一当得起快活二字来形容的，只有韦瑟比夫人。叫韦瑟比夫人快活，本不怎么费事。好天气、好饭菜，再加上同古典舞一刀两断——有这三样，她便别无所求。再说，克莱尔订了婚，她也欢喜得很。她压根不知道世上还有个达利什勋爵，因此在眼里，这是青春爱恋的美梦一场真情流露。她喜欢达德利·皮克林，又一向疼爱克莱尔。一想到牵线搭桥的是自己，她心里便美滋滋的。
 
-不过同行诸人里，达德利·皮克林闷闷不乐，是怕窃贼眼看要来洗劫这所房子；罗斯科·谢里夫闷闷不乐，是怕他们不来；克莱尔闷闷不乐，是因为订婚的消息一传开，人人似乎都存心把她单独留给皮克林先生，而这位先生毫不掺水的陪伴，天长日久是要叫人生腻的。韦瑟比伯爵也闷闷不乐，因为他发觉那只猴尤斯塔斯叫他艺术家的神经永无宁日。把他逼到林中那间棚屋去的，正是尤斯塔斯。在宅子里作画，他本可以舒坦得多，可尤斯塔斯养成了个习惯，老爱蹑手蹑脚蹭到他跟前，扯他的裤腿；耳根底下闹着这种事，艺术家是断然拿不出看家本领的。
+不过同行诸人里，达德利·皮克林闷闷不乐，是怕窃贼眼看要来洗劫这所房子；罗斯科·谢里夫闷闷不乐，是怕他们不来；克莱尔闷闷不乐，是因为订婚的消息一传开，人人似乎都存心把她单独留给皮克林先生，而这位先生毫不掺水的陪伴，天长日久是要叫人生腻的。韦瑟比勋爵也闷闷不乐，因为他发觉那只猴尤斯塔斯叫他艺术家的神经永无宁日。把他逼到林中那间棚屋去的，正是尤斯塔斯。在宅子里作画，他本可以舒坦得多，可尤斯塔斯养成了个习惯，老爱蹑手蹑脚蹭到他跟前，扯他的裤腿；耳根底下闹着这种事，艺术家是断然拿不出看家本领的。
 
 ===Original===
 
@@ -4223,13 +4237,13 @@ Lady Wetherby turned. The butler was looking even more than usually disapproving
 
 ===Chinese===
 
-韦瑟比伯爵夫人埋头写她的信。她不爱好写信，信债一任其积攒；此刻正干劲十足、尽心竭力地清偿，不防男管家伦奇走了进来，把她打断了。
+韦瑟比夫人埋头写她的信。她不爱好写信，信债一任其积攒；此刻正干劲十足、尽心竭力地清偿，不防男管家伦奇走了进来，把她打断了。
 
-伦奇是应韦瑟比伯爵之请专程从英国进口来的；伯爵说过，宅子里有个男管家走来走去，可以安他的神，免他害思乡病。打那以后，伦奇便好比一根头发吊在这户人家门下，一副随时都要递辞呈的样子。他这份差事里头，看不入眼的事情实在太多。他未曾就此发布过正式文告，可韦瑟比伯爵夫人心里明白，他看不惯她跳古典舞。他上一份差事伺候的是韦弗尼老公爵夫人（Dowager Duchess of Waveney），那位以政治沙龙闻名的女主人；就算撇开她那副丰腴体态天生与此事无缘不谈，她也宁可一死，断不肯在一爿公开的餐馆里赤脚起舞。伦奇还不惯美国。这一层，他一踏上这片国土便亮了相。他瞅了美国一眼，主意就此打定——看不惯。
+伦奇是应韦瑟比勋爵之请专程从英国进口来的；伯爵说过，宅子里有个男管家走来走去，可以安他的神，免他害思乡病。打那以后，伦奇便好比一根头发吊在这户人家门下，一副随时都要递辞呈的样子。他这份差事里头，看不入眼的事情实在太多。他未曾就此发布过正式文告，可韦瑟比夫人心里明白，他看不惯她跳古典舞。他上一份差事伺候的是韦弗尼老公爵夫人（Dowager Duchess of Waveney），那位以政治沙龙闻名的女主人；就算撇开她那副丰腴体态天生与此事无缘不谈，她也宁可一死，断不肯在一爿公开的餐馆里赤脚起舞。伦奇还不惯美国。这一层，他一踏上这片国土便亮了相。他瞅了美国一眼，主意就此打定——看不惯。
 
 “恕我禀告，太太！”
 
-韦瑟比伯爵夫人转过身来。男管家脸上那副不以为然比平日更重几分，而且那份不以为然不妨说是已经结晶成形，仿佛寻到了一个比赤脚舞或美利坚合众国都更具体、更确切的靶子。
+韦瑟比夫人转过身来。男管家脸上那副不以为然比平日更重几分，而且那份不以为然不妨说是已经结晶成形，仿佛寻到了一个比赤脚舞或美利坚合众国都更具体、更确切的靶子。
 
 “恕我禀告，太太——那位哈猴（hape，伦奇对 ape 一词的滑稽讹音）！”
 
@@ -4251,11 +4265,11 @@ It has been well said that in this world there is always something. A moment bef
 
 “那位哈猴行事蹊跷得很，太太，”伦奇冷冰冰地说。
 
-有句老话说得好：这世上总有事儿等着你。方才前一分钟，韦瑟比伯爵夫人还心满意足，眼前天地间连一丝愁影都没有。她竟指望这种光景长驻，未免天真；须知人生是什么？无非一连串的急转弯，命运攥着一条填塞起来的鳗鱼皮，守在每一个弯口后头等着我们。男管家那副做派里有点什么——一种幸灾乐祸的阴郁，正打他周身往外辐射——告诉夫人，眼下她已经撞上其中一个弯口了。
+有句老话说得好：这世上总有事儿等着你。方才前一分钟，韦瑟比夫人还心满意足，眼前天地间连一丝愁影都没有。她竟指望这种光景长驻，未免天真；须知人生是什么？无非一连串的急转弯，命运攥着一条填塞起来的鳗鱼皮，守在每一个弯口后头等着我们。男管家那副做派里有点什么——一种幸灾乐祸的阴郁，正打他周身往外辐射——告诉夫人，眼下她已经撞上其中一个弯口了。
 
 “那位哈猴蹲在厨房水槽上，太太，拿刚下的鸡蛋掷帮厨女仆，厨娘要小的上来请示示下。”
 
-“什么！”韦瑟比伯爵夫人慌得站起身。“他干吗要这么着？”她有气无力地问。
+“什么！”韦瑟比夫人慌得站起身。“他干吗要这么着？”她有气无力地问。
 
 ===Original===
 
@@ -4275,11 +4289,11 @@ Lady Wetherby’s mental eye attempted to produce a picture of the scene, but fa
 
 “掷鸡蛋！”
 
-一见韦瑟比伯爵夫人愁苦的模样，男管家那副森严的矜持松动了几分。他屈尊纡贵，提供了一条线索。
+一见韦瑟比夫人愁苦的模样，男管家那副森严的矜持松动了几分。他屈尊纡贵，提供了一条线索。
 
 “照厨娘告诉我的话，太太，这畜生似乎嫌那只猫不够热络，动了肝火。那位哈猴有心爱抚那只猫，猫却挠了它一下，疑心它的 bona fides（诚意）来着，”伦奇说。他目光呆滞地细察着天花板。“于是乎，”他接着道，“它揪住她的尾巴，使了好大的劲儿把她掼了出去，随后挪窝上了水槽，开始朝帮厨女仆扔鸡蛋。”
 
-韦瑟比伯爵夫人调动心灵的眼睛，试图把这一幕想出来，没有想成。
+韦瑟比夫人调动心灵的眼睛，试图把这一幕想出来，没有想成。
 
 ===Original===
 
@@ -4301,7 +4315,7 @@ Her first glance, however, at the actual theater of war, gave her the impression
 
 “我看这是应当的，太太。帮厨女仆已经歇斯底里大发作了。”
 
-韦瑟比伯爵夫人领头往厨房去。她对尤斯塔斯满腔怒火。这等事情，正是阿尔吉最能拿去大做无穷文章的题目。这叫她在阿尔吉跟前矮了一头。眼下只有一条路——必须把这事捂住。
+韦瑟比夫人领头往厨房去。她对尤斯塔斯满腔怒火。这等事情，正是阿尔吉最能拿去大做无穷文章的题目。这叫她在阿尔吉跟前矮了一头。眼下只有一条路——必须把这事捂住。
 
 可头一眼望见这片真正的战区，她便觉得，事情早已越过了捂得住的阶段。一片黄色的荒芜笼罩着厨房。与其说这是一间厨房，不如说这是一张摊鸡蛋。鸡蛋满屋都是，从地板直到天花板。她踩着满地渗汁的碎蛋壳铺成的地毯，咯吱咯吱走了进去。
 
@@ -4323,7 +4337,7 @@ The sincerity of his enthusiasm did not touch Lady Wetherby. She had but a moder
 
 “可倒好，头一出戏，”打杂伙计满腔热忱地说，“俺们那位勇士猴就开始热身了。太太，他那个打法，就跟在世界职业棒球大赛（World’s Series）头一场里投球似的。老天，你真该瞧瞧他那记快球！沃尔特·约翰逊（Walter Johnson）也没他这两下子！”
 
-他这一片热忱虽出自真心，却打动不了韦瑟比伯爵夫人。对这项国技，她素来只有几分淡泊的情分。
+他这一片热忱虽出自真心，却打动不了韦瑟比夫人。对这项国技，她素来只有几分淡泊的情分。
 
 ===Original===
 
@@ -4359,7 +4373,7 @@ The odd-job man came out of his trance. A sudden realization came upon him that 
 
 ===Chinese===
 
-韦瑟比伯爵夫人猛地转向他。眼前这局面恼人处千头万绪，最恼人的就得数他这副置身事外的姿态。她每周出工钱雇这个人，为的就是让他打零活。捉拿尤斯塔斯，本质上正是一桩零活。可他偏不动手，只在旁边荡来荡去，那副神情，活像一个付了半块钱门票、又买了一袋花生的看客，如今再没什么可干，只消袖手旁观、自得其乐便是。
+韦瑟比夫人猛地转向他。眼前这局面恼人处千头万绪，最恼人的就得数他这副置身事外的姿态。她每周出工钱雇这个人，为的就是让他打零活。捉拿尤斯塔斯，本质上正是一桩零活。可他偏不动手，只在旁边荡来荡去，那副神情，活像一个付了半块钱门票、又买了一袋花生的看客，如今再没什么可干，只消袖手旁观、自得其乐便是。
 
 “你怎么不去逮他？”她嚷道。“你就不能干点什么？”
 
@@ -4379,7 +4393,7 @@ Wrench was more farseeing.
 
 这下人人都有了主意。厨娘主张淹死。客厅女仆赞成拿扫帚把儿敲打囚犯。伦奇不以为然地瞅着那团挣扎的围裙，提起皮克林先生当天上午买了一支左轮手枪。
 
-“把他关进煤窖，”韦瑟比伯爵夫人说。
+“把他关进煤窖，”韦瑟比夫人说。
 
 伦奇想得更为长远。
 
@@ -4401,9 +4415,9 @@ The odd-job man departed, bearing his heaving bag at arm’s length. The cook an
 
 “拿煤球他能投出一场好球呢，太太，”他说，语气近乎怅惘。
 
-“那就把他关进汽车房，”韦瑟比伯爵夫人说。
+“那就把他关进汽车房，”韦瑟比夫人说。
 
-打杂伙计拎着那只一起一伏挣动的口袋，伸直了胳膊走了。厨娘和客厅女仆转而去抚慰帮厨女仆、替她治伤。伦奇擦银器去了，韦瑟比伯爵夫人回去接着写信。这一伙人里头，最后一个恢复正常的是那只猫。一个钟头之后，她才从烟囱里下来，满身烟灰，索要恢复元气的补品。
+打杂伙计拎着那只一起一伏挣动的口袋，伸直了胳膊走了。厨娘和客厅女仆转而去抚慰帮厨女仆、替她治伤。伦奇擦银器去了，韦瑟比夫人回去接着写信。这一伙人里头，最后一个恢复正常的是那只猫。一个钟头之后，她才从烟囱里下来，满身烟灰，索要恢复元气的补品。
 
 ===Original===
 
@@ -4419,7 +4433,7 @@ The press agent looked up hopefully. He had been wearing a rather preoccupied ai
 
 ===Chinese===
 
-韦瑟比伯爵夫人把信写完了。几封信都写得短，因为尤斯塔斯这场叛乱搅乱了她的文思。她走进客厅，见罗斯科·谢里夫正在钢琴上随手乱弹。
+韦瑟比夫人把信写完了。几封信都写得短，因为尤斯塔斯这场叛乱搅乱了她的文思。她走进客厅，见罗斯科·谢里夫正在钢琴上随手乱弹。
 
 “尤斯塔斯大闹了一场，”她说。
 
@@ -4459,13 +4473,13 @@ He lapsed into a somber silence.
 
 ===Chinese===
 
-门开了，韦瑟比伯爵走了进来。他满面倦色，往一把椅子里一沉，叹了口气。
+门开了，韦瑟比勋爵走了进来。他满面倦色，往一把椅子里一沉，叹了口气。
 
 “我抓不住它，”他说，“它躲着我。”
 
 随即陷入一片阴沉的静默。
 
-“那我来当这个冤大头，”韦瑟比伯爵夫人小心翼翼地说，“你抓不住的是什么？”
+“那我来当这个冤大头，”韦瑟比夫人小心翼翼地说，“你抓不住的是什么？”
 
 “那种神情——我想画进去的那种神情，我那幅《天真》里那孩子的眼神。”
 
@@ -4483,9 +4497,9 @@ Lord Wetherby shook his head.
 
 “可你已经画出来了呀。”
 
-韦瑟比伯爵摇了摇头。
+韦瑟比勋爵摇了摇头。
 
-“反正我看画的时候是有的，”韦瑟比伯爵夫人不肯松口，“你画的这孩子刚加入黑手会。他爸有门路，把候补名单上排着的老资格一概压下去，他小小年纪便被火速拉进了会。这小家伙自然要干出一件事来，好不辜负大家对他的推选，而且要快。你恰恰逮住了这么个当口：他望见街上过来一位老先生，意识到自己只消悄悄摸过去，把小刀子往上一捅——”
+“反正我看画的时候是有的，”韦瑟比夫人不肯松口，“你画的这孩子刚加入黑手会。他爸有门路，把候补名单上排着的老资格一概压下去，他小小年纪便被火速拉进了会。这小家伙自然要干出一件事来，好不辜负大家对他的推选，而且要快。你恰恰逮住了这么个当口：他望见街上过来一位老先生，意识到自己只消悄悄摸过去，把小刀子往上一捅——”
 
 “亲爱的波莉。批评我欢迎，可这也简直是——”
 
@@ -4503,11 +4517,11 @@ Lord Wetherby shook his head.
 
 ===Chinese===
 
-韦瑟比伯爵夫人爱怜地抚了抚他的西装袖子。
+韦瑟比夫人爱怜地抚了抚他的西装袖子。
 
 “别往心里去，阿尔吉。我不过逗你玩呢，宝贝。你拿给我看的时候，我觉得那幅画进行得挺好。我这就再去瞧它一眼。”
 
-韦瑟比伯爵摇了摇头。
+韦瑟比勋爵摇了摇头。
 
 “我该有个模特。没有模特，艺术家没法如实地映照自然。你要肯把那孩子请到这儿来就好了。”
 
@@ -4547,7 +4561,7 @@ Roscoe Sherriff pondered.
 
 ===Chinese===
 
-韦瑟比伯爵惊叫了一声。
+韦瑟比勋爵惊叫了一声。
 
 “这下子总该——”
 
@@ -4571,11 +4585,11 @@ Lord Wetherby reasserted himself.
 
 ===Chinese===
 
-韦瑟比伯爵重又振作起来。
+韦瑟比勋爵重又振作起来。
 
 “既然这畜生已经成了公害——”
 
-“它才不是什么公害，”韦瑟比伯爵夫人说，“他不过是今天有点心烦意乱。”
+“它才不是什么公害，”韦瑟比夫人说，“他不过是今天有点心烦意乱。”
 
 “波琳，你的意思是，出了这档子事，你还不肯打发他走？”
 
@@ -4593,9 +4607,9 @@ He brooded. Lady Wetherby turned to Claire.
 
 ===Chinese===
 
-“很好，”韦瑟比伯爵说，平静得结了冰，“我把话放在这儿：它若敢袭击我，我必自卫。”
+“很好，”韦瑟比勋爵说，平静得结了冰，“我把话放在这儿：它若敢袭击我，我必自卫。”
 
-他闷闷地寻思。韦瑟比伯爵夫人转向克莱尔。
+他闷闷地寻思。韦瑟比夫人转向克莱尔。
 
 “后来呢？汽车房的门你关上了没有？”
 
@@ -4641,7 +4655,7 @@ He hurried to the telephone, but it was some little time before he could use it.
 
 一阵痉挛的战栗，激得皮克林先生那肥胖的身躯猛地一挺。
 
-“‘疯猴肆虐长岛。一人毙命！’”罗斯科·谢里夫神往地喃喃念道。“皮克林，你可觉得有点刺痛——皮底下火烧火燎的滋味？韦瑟比伯爵夫人，我看我得给几家报馆挂电话了。咱们手上出了大新闻。”
+“‘疯猴肆虐长岛。一人毙命！’”罗斯科·谢里夫神往地喃喃念道。“皮克林，你可觉得有点刺痛——皮底下火烧火燎的滋味？韦瑟比夫人，我看我得给几家报馆挂电话了。咱们手上出了大新闻。”
 
 他急匆匆奔向电话机，可一时半会儿还轮不上他用。达德利·皮克林正占着线，郑重其事地同本地大夫通话。
 
@@ -6399,7 +6413,7 @@ He believed almost with devoutness in the plot which he had detected for the spo
 
 而如今——迟到了三十来年——童年到底找上了他。他在卧室里端详那把左轮手枪时，一阵阵狂野而陌生的情绪在胸中翻涌。他自己并未察觉：这些正是本该在三十年前来到他身上、撺掇他冲进花园里去猎印第安人的那路情绪。一种因久废不用几乎要萎缩掉的想象力，如今把他牢牢攥在手心，正如当年他把“皮克林巨人”牢牢攥在手心。
 
-他几乎怀着虔敬之心，笃信自己侦破的那桩图谋洗劫韦瑟比伯爵避暑宅邸的阴谋，并认定这桩阴谋的主发条，非达利什勋爵莫属。必须承认，种种情形也凑到一处，着实替他这份信念添了柴火。他身临其境的这股气氛若还不算凶险，那“凶险”二字便再无意义可言。
+他几乎怀着虔敬之心，笃信自己侦破的那桩图谋洗劫韦瑟比勋爵避暑宅邸的阴谋，并认定这桩阴谋的主发条，非达利什勋爵莫属。必须承认，种种情形也凑到一处，着实替他这份信念添了柴火。他身临其境的这股气氛若还不算凶险，那“凶险”二字便再无意义可言。
 
 ===Original===
 
@@ -6543,7 +6557,7 @@ James, the cat, meanwhile, hurt at the manner in which his friendly move had bee
 
 可他没有工夫捉摸。机会就在眼前，是他此生唯一一次得窥那座棚屋、探明其中神秘内容的机会。他曾亲眼见那姑娘开了锁。几步路就到。缺的只是胆量。皮克林先生奋力一搏，总算把胆量弄到了手。他从灌木中暴起，一溜小跑奔到棚屋门前，拉开门朝里望去。就在这一刻，有个东西碰了他的腿。
 
-在恰当的时机、怀着恰当的心境，人能做出令人惊叹叹服的斯多噶式坚忍。皮克林先生绝非孱弱之辈。有一回他的汽车翻进了沟里，他守着一条断了的手臂等救援，足足等了二十分钟，自始至终没哼一声。可眼前这一回，情形不同。他的心思没有调校到应付这桩变故的档位上。有些时候，碰一碰一个人的腿是不合时宜的。此刻之于皮克林先生，正是这种不合时宜的时候。他无声地腾身跃起，整个身心像遭了天崩地裂，被生生撕作两半。
+在恰当的时机、怀着恰当的心境，人能做出令人惊叹钦服的斯多噶式坚忍。皮克林先生绝非孱弱之辈。有一回他的汽车翻进了沟里，他守着一条断了的手臂等救援，足足等了二十分钟，自始至终没哼一声。可眼前这一回，情形不同。他的心思没有调校到应付这桩变故的档位上。有些时候，碰一碰一个人的腿是不合时宜的。此刻之于皮克林先生，正是这种不合时宜的时候。他无声地腾身跃起，整个身心像遭了天崩地裂，被生生撕作两半。
 
 他手里一直攥着那把左轮手枪，用以防备无名的恐怖；跃起之际，他扣动了扳机。随后，凭着一股自动自发的求生本能，他又窜回灌木丛，一路披枝斩叶往外拱，直到离险境有了安全的距离。
 
@@ -7349,6 +7363,7 @@ Too late she realized what she had said, and the construction that an intelligen
 “I see.”
 
 ===Chinese===
+
 一阵大大的如释重负漫过了比尔。尽管本能在替他掌舵，他其实一直摇摆不定。这会儿他明白了。线索找着了。
 
 “这么说，我的信你收到了？”
@@ -7357,7 +7372,7 @@ Too late she realized what she had said, and the construction that an intelligen
 
 等她醒悟自己说了什么，已经迟了——一个机灵的男人会从中听出话外之音。转而一想，比尔不是机灵的男人。她飞快地瞟了他一眼。看样子他丝毫没有起疑。
 
-“信一路转了好几道手，”她赶忙接下去。“朴次茅斯（Portsmouth）剧院的人把它寄给伦敦的办事处，伦敦又寄回家去，我妈妈再转寄给我。”
+“信一路转了好几道手，”她赶忙接下去。“朴茨茅斯（Portsmouth）剧院的人把它寄给伦敦的办事处，伦敦又寄回家去，我妈妈再转寄给我。”
 
 “原来如此。”
 
@@ -7493,9 +7508,10 @@ Bill looked at her steadily.
 “But she doesn’t know that I am Lord Dawlish. I came to America under another name. She knows me as Chalmers.”
 
 ===Chinese===
+
 “你大错特错了。她不知道我是谁。”
 
-“不知道你是谁？什么意思？她舅舅把钱留给了你，到这会儿她总该如何道了。”
+“不知道你是谁？什么意思？她舅舅把钱留给了你，到这会儿她总该知道了。”
 
 “可她不知道我就是达利什勋爵。我到美国来用的是另一个名字。她认得的我，姓查默斯。”
 
@@ -7569,9 +7585,10 @@ She swung round.
 He could hear her laughing as she went down the road.
 
 ===Chinese===
+
 克莱尔的两眼霍地亮了。她开口的声音高了上去。
 
-“比尔，你是个孩子，一个十足道的孩子！她图的当然是你的钱。你真有那么一瞬当真以为，你这位宝贝伊丽莎白·博伊德和她哥哥，会不像我一样明明白白知道你其实就是达利什勋爵？我一向就说，你这人天生一副轻信的脾气！你还对我说，她哥哥是碰巧遇上你的。碰巧！还请你到这儿来。那还用问，准是他干的！他懂行得很！如今你又要娶这姑娘，好教他们到头来把那笔钱弄到手！妙极了！哦，比尔，你真是个了不起、了不起的角色。你这份天真，真叫人心疼。”
+“比尔，你是个孩子，一个十足的孩子！她图的当然是你的钱。你真有那么一瞬当真以为，你这位宝贝伊丽莎白·博伊德和她哥哥，会不像我一样明明白白知道你其实就是达利什勋爵？我一向就说，你这人天生一副轻信的脾气！你还对我说，她哥哥是碰巧遇上你的。碰巧！还请你到这儿来。那还用问，准是他干的！他懂行得很！如今你又要娶这姑娘，好教他们到头来把那笔钱弄到手！妙极了！哦，比尔，你真是个了不起、了不起的角色。你这份天真，真叫人心疼。”
 
 她猛地转身。
 
@@ -8165,7 +8182,8 @@ Bill met her eyes.
 “Nutty told me two or three days ago.” Her voice shook and a flush came into her face. “You probably won’t believe it, but the news made absolutely no difference to me one way or the other. I had always imagined Lord Dawlish as a treacherous, adventurous sort of man, because I couldn’t see how a man who was not like that could have persuaded Uncle Ira to leave him his money. But after knowing you even for this short time, I knew you were quite the opposite of that, and I remembered that the first thing you had done on coming into the money had been to offer me half, so the information that you were the Lord Dawlish whom I had been hating did not affect me. And the fact that you were rich and I was poor did not affect me either. I loved you, and that was all I cared about. If all this had not happened everything would have been all right. But, you see, nine-tenths of what that girl said to you was so perfectly true that it is humanly impossible for you not to believe the other tenth, which wasn’t. And then, to clinch it, you hear Nutty consoling me. That brings me back to Nutty.”
 
 ===Chinese===
-“纳蒂两三天前告诉我的。”她的声音发颤，脸上涌起一阵红晕。“你多半不会相信，可这个消息不论真假，对我没有半点影响。我从前一直把达利什勋爵想象成一种奸诈冒险之徒，因为我想不明白，一个人若不是那路人，怎么能让舅舅艾拉把遗产留给他。可是同你相识虽然才这么些日子，我已经知道你恰是那路人的反面，我还记得你一得到那笔钱，头一件事就是提出分我一半，所以，得知你就是我一直恨着的那个达利什勋爵，这消息并不动我心。至于你有钱我没钱，同样不在话下。我爱你，我所计较的只有这个。倘若这些事都没有出，一切本来好好的。可是你要明白，那姑娘对你说的十成里有九成千真万确，叫你没法不信剩下那一成不真的。跟着，为了钉牢这一注，你又听见纳蒂在安慰我。这就又绕回纳蒂身上了。”
+
+“纳蒂两三天前告诉我的。”她的声音发颤，脸上涌起一阵红晕。“你多半不会相信，可这个消息不论真假，对我没有半点影响。我从前一直把达利什勋爵想象成一种奸诈冒险之徒，因为我想不明白，一个人若不是那路人，怎么能让艾拉舅舅把遗产留给他。可是同你相识虽然才这么些日子，我已经知道你恰是那路人的反面，我还记得你一得到那笔钱，头一件事就是提出分我一半，所以，得知你就是我一直恨着的那个达利什勋爵，这消息并不动我心。至于你有钱我没钱，同样不在话下。我爱你，我所计较的只有这个。倘若这些事都没有出，一切本来好好的。可是你要明白，那姑娘对你说的十成里有九成千真万确，叫你没法不信剩下那一成不真的。跟着，为了钉牢这一注，你又听见纳蒂在安慰我。这就又绕回纳蒂身上了。”
 
 ===Original===
 “I﻿—”
@@ -8405,9 +8423,10 @@ He stared at her.
 “I will tell you what would happen to me if I didn’t send you away. Remember I heard what that girl was saying last night. Remember that you hated the thought of depriving me of Uncle Ira’s money so much that your first act was to try to get me to accept half of it. The quixotic thing is the first that it occurs to you to do, because you’re like that, because you’re the straightest, whitest man I’ve ever known or shall know. Could anything be more likely, looking at it as I should later on, than that you should have hit on the idea of marrying me as the only way of undoing the wrong you thought you had done me? I’ve been foolish about obligations all my life. I’ve a sort of morbid pride that hates the thought of owing anything to anybody, of getting anything that I have not earned. By and by, if I were to marry you, a little rotten speck of doubt would begin to eat its way farther and farther into me. It would be the same with you. We should react on each other. We should be watching each other, testing each other, trying each other out all the time. It would be horrible, horrible!”
 
 ===Chinese===
+
 “为什么荒唐？你得照我往后会有的眼光看——等我心里头那个此刻还告诉我这话荒唐的东西死了以后看。就在这会儿，就在我们俩这么说着话的当口，有一种比道理更强的东西告诉我，你是真心爱我的。可你难道不明白，这东西撑不久？它像一支蜡烛，点在礁石上，四面潮水正围拢上来。眼下它烧得正旺，我们还能借它的光看清真相。可潮水会把它淹灭，到那时我们再没有一点光可借。疑心与猜忌那片黑沉沉的大海，正悄悄漫上来，要吞掉我们心里的那点直觉的火星。”
 
-“我来告诉你，若是我不送你走，往后在我身上会出什么事。别忘了，昨儿夜里那姑娘的话我全听见了。别忘了，你一想到要夺走我舅舅艾拉的钱就难受不堪，所以你的头一件事就是劝我把那一半收下。堂吉诃德式的义举总是头一个跳进你的脑子，因为你就是那种人，因为你是我认识过的、往后要认识的人里头最方正、最清白的一个。照我往后的眼光看，还有什么比这更顺理成章：你会想到娶我，把它当成弥补你自以为亏欠了我的唯一办法。欠人什么这种事，我一辈子都犯傻。我有一种病态的自尊心，见不得欠谁一丝一毫，见不得收下不是自己挣来的东西。渐渐地，倘若我嫁了你，一星霉烂的疑斑就会开始在我心里越蛀越深。你那头也一样。我们会互相牵动。我们会时时刻刻彼此窥察，彼此试探，彼此考校。那可就可怕了，可怕极了！”
+“我来告诉你，若是我不送你走，往后在我身上会出什么事。别忘了，昨儿夜里那姑娘的话我全听见了。别忘了，你一想到要夺走我艾拉舅舅的钱就难受不堪，所以你的头一件事就是劝我把那一半收下。堂吉诃德式的义举总是头一个跳进你的脑子，因为你就是那种人，因为你是我认识过的、往后要认识的人里头最方正、最清白的一个。照我往后的眼光看，还有什么比这更顺理成章：你会想到娶我，把它当成弥补你自以为亏欠了我的唯一办法。欠人什么这种事，我一辈子都犯傻。我有一种病态的自尊心，见不得欠谁一丝一毫，见不得收下不是自己挣来的东西。渐渐地，倘若我嫁了你，一星霉烂的疑斑就会开始在我心里越蛀越深。你那头也一样。我们会互相牵动。我们会时时刻刻彼此窥察，彼此试探，彼此考校。那可就可怕了，可怕极了！”
 
 ===Original===
 He started to speak, then, borne down by the hopelessness of it, stopped. Elizabeth stood up. They did not look at each other. He strapped the suitcase and picked it up. The end of all things was at hand.
@@ -8797,11 +8816,12 @@ The name struck Elizabeth as familiar. But he had gone on to identify himself be
 “Oh, yes,” said Elizabeth, and was about to invite him to pass the barrier when he began to speak again.
 
 ===Chinese===
+
 “我姓尼科尔斯——杰里·尼科尔斯（Jerry Nichols）。想必你还记得，一两个礼拜前接到过我一封信？”
 
 这姓氏伊丽莎白听着耳熟。可还没等她在心里对上号，他已经自报了家门。
 
-“律师，你要知道。写过一封信给你，说你舅舅艾拉·纳特科姆（Uncle Ira Nutcombe）把钱全数留给了达利什勋爵（Lord Dawlish）。”
+“律师，你要知道。写过一封信给你，说你艾拉舅舅·纳特科姆（Uncle Ira Nutcombe）把钱全数留给了达利什勋爵（Lord Dawlish）。”
 
 “哦，不错，”伊丽莎白说。她正要请他进来，越过这道栅栏，他却又开了口。
 
@@ -9311,9 +9331,10 @@ The stout lady ceased to listen. They had lowered their voices and she was hard 
 “Jerry Nichols! How on earth﻿—Oh, I remember. He wrote to you, didn’t he?”
 
 ===Chinese===
+
 “尼科尔斯？”
 
-“杰·尼科尔斯。他说他认识你。他说，舅舅艾拉（Uncle Ira）把钱留给你的事，他早就告诉过你了。”
+“杰·尼科尔斯。他说他认识你。他说，艾拉舅舅（Uncle Ira）把钱留给你的事，他早就告诉过你了。”
 
 “杰里·尼科尔斯（Jerry Nichols）！这怎么可能——哦，我想起来了。他给你写过信，是不是？”
 
@@ -9327,11 +9348,12 @@ The stout lady ceased to listen. They had lowered their voices and she was hard 
 Their eyes met.
 
 ===Chinese===
+
 “写过。就在今天早上，你前脚刚出门，他后脚就到了。”
 
 “杰里·尼科尔斯登门了？”
 
-“来告诉我，舅舅艾拉临终之前又立了一份新遗嘱，把钱留给了我。”
+“来告诉我，艾拉舅舅临终之前又立了一份新遗嘱，把钱留给了我。”
 
 两人的目光碰在了一处。
 

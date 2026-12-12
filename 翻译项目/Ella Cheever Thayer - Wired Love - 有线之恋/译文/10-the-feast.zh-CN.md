@@ -1,4 +1,4 @@
-## VIII The Feast / 盛宴
+## VIII The Feast / 第八章 盛宴
 
 ===Original===
 Pondering discontentedly over the perplexities of life, a habit she had allowed herself to indulge in quite frequently of late, one day not long after the final exit of the once interesting but now obnoxious C, Nattie suddenly became aware of a pair of merry brown eyes, belonging to a fine-looking young gentleman, observing her critically, and with apparently no intention of discontinuing their scrutiny. At which, in her present state of temper, Nattie turned very red and very angry. “I am not on exhibition,” she thought, indignantly, and rising majestically, went towards him with the curt inquiry,
@@ -52,9 +52,10 @@ Nattie colored a little as she replied, discontentedly, “Oh, it isn’t *that*
 Cyn looked at her scrutinizingly, as she asked, “But in what particular way are you ambitious? to be rich, or what?”
 
 ===Chinese===
-「这样可不行，亲爱的。」听纳蒂讲完她与那位年轻绅士的小小历险，辛评论道。「你知道吗，打从「C」闯进你的生活、横插一道之后，你的心情就一直糟糕透顶。」
 
-纳蒂微微红了脸，不服气地答道：「哦，可不是*那么*回事，我向你保证；实情是，我这人心气高，辛。想是当初对「C」太着迷，一时把它忘了；可我没法满足于只是日复一日、按着老一套的规矩苦干下去，此外再无所图。」
+「这样可不行，亲爱的。」听纳蒂讲完她与那位年轻绅士的小小历险，辛评论道。「你知道吗，打从『C』闯进你的生活、横插一道之后，你的心情就一直糟糕透顶。」
+
+纳蒂微微红了脸，不服气地答道：「哦，可不是*那么*回事，我向你保证；实情是，我这人心气高，辛。想是当初对『C』太着迷，一时把它忘了；可我没法满足于只是日复一日、按着老一套的规矩苦干下去，此外再无所图。」
 
 辛审视地打量着她，问道：「可你的心气高在哪个方向呢？想发财，还是别的？」
 
@@ -244,9 +245,10 @@ She might, however, have spared herself any uneasiness, for this always the most
 “I thought it might come handy,” laughed Cyn. “We will make a potato holder of it for the time. ‘To what base uses may we come at last?’﻿—Why﻿—” in a tone of surprise, “here is the Duchess!”
 
 ===Chinese===
+
 「你去得好久！」辛进门时，纳蒂抬起头来说道，她双颊通红，鼻子上还装点着一道黑灰。「见着什么人了吗？」
 
-「就碰见昆比，他拦住我，问哪天晚上能不能带个朋友来拜访。」辛答道，一面亮出水果，又掏出那只肥皂盒。
+「就碰见昆比，他拦住我，问哪天晚上能不能带个朋友来拜访。」辛答道，一面亮出大果盘，又掏出那只肥皂盒。
 
 「我的天哪！」纳蒂说，显得相当惊骇，「它也太大了吧？还有，你带这肥皂盒回来做什么？」
 

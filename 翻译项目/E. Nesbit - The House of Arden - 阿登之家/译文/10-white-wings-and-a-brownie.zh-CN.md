@@ -360,11 +360,12 @@ They crept down the corkscrew stairs, and through a heavy door that opened under
 “And welcome,” said the man simply; “but go not beyond the twelve acre, for fear of rough folk and Egyptians. And go not far. But breakfast will have a strong voice to call you back.”
 
 ===Chinese===
+
 「你们起得可早。」他说，手上继续往头盔上蹭沙子。
 
 「今天天儿真好。」埃尔弗丽达说。「我们可以出去吗？」
 
-「去呗，尽管去。」那人说得干脆，「可别走出十二英亩那块地，怕遇上歹人和吉普赛人。也别走远。早饭自有副大嗓门，会把你们喊回来的。」
+「去呗，尽管去。」那人说得干脆，「可别走出十二英亩那块地，怕遇上歹人和吉卜赛人。也别走远。早饭自有副大嗓门，会把你们喊回来的。」
 
 ===Original===
 They went out, and instead of stepping straight on to the turf of the downs, their stout shoes struck echoing notes from the wooden planks of a bridge.

@@ -10,7 +10,7 @@ Mr. Tilly during this had experienced one moment’s excruciating pain, resembli
 提利先生（Mr. Tilly）只来得及转上那么一转的念头——他正迈着轻快的碎步穿过海德公园角（Hyde Park Corner）那油腻的木块路面，脚下一滑，摔了下去，抬头便瞧见那辆庞大的牵引机，带槽的沉重车轮高高耸立在他头顶。
 「哎呀！哎呀！」他气鼓鼓地说，「这回准要把我碾成一张薄饼了，我也去不成坎伯巴奇太太（Mrs. Cumberbatch）的降神会啦！真气人！啊——哟！」
 话音未落，他那可怕预感的前半截便彻彻底底应了验。沉重的车轮自头至脚碾过他全身，把他平平整整地压成了一张饼。接着那司机（为时已晚地）倒了车，又从他身上碾过一遍，最后慌了手脚，尖声吹响汽笛，停了下来。在街角值勤的警察一见这场惨祸，险些晕过去，但不久便定下神来，足够支撑着拦住来往车辆，跑上前去看究竟还能怎么办。提利先生这会儿已是彻底「完蛋」，唯一能做的，就是让那歇斯底里的司机把车挪开。随后医院里叫来了救护车，提利先生的遗骸——极费力地从路面上揭了下来（因为已被牢牢地嵌进了地里）——被恭恭敬敬地抬进了太平间。……
-这工夫里，提利先生只经历了一瞬钻心的剧痛，仿佛最厉害的神经痛，那是车轮碾过他脑袋的时候；可他几乎还没回过神来，那痛已过去了，他发觉自己仍有些晕头转向，飘飘忽忽地——是飘着还是站着，他也说不清——在马路正中央。他的神志一刻不曾中断；他清清楚楚记得自己滑了一跤，心里纳闷自己究竟是怎么逃过一劫的。他看见被拦下的车辆、那位面无人色的警察正向那语无伦次的司机出着主意，而他得到了一个极令人费解的印象：那台牵引机似乎整个儿与他搅在了一起。他感到周围满是通红的煤块、沸腾的水和铆钉，却全无烫着、烧着或被拘束的感觉。恰恰相反，他舒坦极了，怀着一种最愉快的轻灵与自在之感。随后那牵引机突突地喷起气来，车轮转了起来，紧接着，他大为惊骇地看见了自己那副被碾碎的遗骸，薄脆如一块饼干，摊在路面上。他凭着身上的衣裳——那是当天早上头一回穿上的——和一只幸免于难漆皮靴，把它认了个确凿。
+这工夫里，提利先生只经历了一瞬钻心的剧痛，仿佛最厉害的神经痛，那是车轮碾过他脑袋的时候；可他几乎还没回过神来，那痛已过去了，他发觉自己仍有些晕头转向，飘飘忽忽地——是飘着还是站着，他也说不清——在马路正中央。他的神志一刻不曾中断；他清清楚楚记得自己滑了一跤，心里纳闷自己究竟是怎么逃过一劫的。他看见被拦下的车辆、那位面无人色的警察正向那语无伦次的司机出着主意，而他得到了一个极令人费解的印象：那台牵引机似乎整个儿与他搅在了一起。他感到周围满是通红的煤块、沸腾的水和铆钉，却全无烫着、烧着或被拘束的感觉。恰恰相反，他舒坦极了，怀着一种最愉快的轻灵与自在之感。随后那牵引机突突地喷起气来，车轮转了起来，紧接着，他大为惊骇地看见了自己那副被碾碎的遗骸，薄脆如一块饼干，摊在路面上。他凭着身上的衣裳——那是当天早上头一回穿上的——和一只幸免于难的漆皮靴，把它认了个确凿。
 
 ===Original===
 “But what on earth has happened?” he said. “Here am I, and yet that poor pressed flower of arms and legs is me—or rather I—also. And how terribly upset the driver looks. Why, I do believe that I’ve been run over! It did hurt for a moment, now I come to think of it.… My good man, where are you shoving to? Don’t you see me?”
@@ -100,7 +100,7 @@ He knew the house well, and went straight to the drawing-room, which was the sce
 
 ===Chinese===
 忽然间提利先生想到，比起这样费尽九牛二虎之力、却只能给客厅女佣留下这么一丁点他在场的暗示，他完全可以做些更有意义的事；而灵媒坎伯巴奇太太家的降神会，必能给他提供方便得多的机会，让他重新与尘世相通。他又朝桌子砰砰拍了两下，心念一转，要到一英里开外的坎伯巴奇太太家去——塔尔顿被那敲击声吓得发出一声低低的尖叫，他几乎还没听见，便已置身于西诺福克街（West Norfolk Street）上了。
-这宅子他熟得很，便径直走进客厅——这里便是他常常热切出席的降神会的所在。坎伯巴奇太太生着一张长长的勺子脸，已把百叶窗一一拉下，满室一团漆黑，只有壁炉架上、纽曼枢机（Cardinal Newman）那张着色照片前那一盏夜灯，罩在红宝石色的玻璃灯罩下，微微闪着一星光。围桌而坐的有艾达·索尔斯比小姐、梅里奥特先生夫妇（Mr. and Mrs. Meriott，他俩每星期至少付两个几尼两次，以便向他们的灵界向导阿比贝尔（Abibel）请教，并领受关于他们消化不良和投资方面的玄秘忠告），还有约翰·普莱斯爵士（Sir John Plaice）——此公对查访自己前世身为迦勒底祭司的种种详情兴致勃勃——这就凑成了一个圆。他的那位向导，曾向他揭示其祭司生涯的那位，被俏皮地唤作梅斯波特（Mespot）。自然，还有许多别的亡灵会造访他们，因为索尔斯比小姐的灵界家眷里向导不下三位：萨菲尔（Sapphire）、塞米拉米斯（Semiramis）和香蔷薇威廉（Sweet William），而拿破仑（Napoleon）和柏拉图（Plato）也是座中常客。纽曼枢机亦极得人心，他们用齐声合唱《仁慈之光，请引领》（*Lead, Kindly Light*）来招他前来：这一招他几乎从无招架之力。……
+这宅子他熟得很，便径直走进客厅——这里便是他常常热切出席的降神会的所在。坎伯巴奇太太生着一张长长的勺子脸，已把百叶窗一一拉下，满室一团漆黑，只有壁炉架上、纽曼枢机（Cardinal Newman）那张着色照片前那一盏夜灯，罩在红宝石色的玻璃灯罩下，微微闪着一星光。围桌而坐的有艾达·索尔斯比小姐、梅里奥特先生夫妇（Mr. and Mrs. Meriott，他俩每星期至少付两次几尼，以便向他们的灵界向导阿比贝尔（Abibel）请教，并领受关于他们消化不良和投资方面的玄秘忠告），还有约翰·普莱斯爵士（Sir John Plaice）——此公对查访自己前世身为迦勒底祭司的种种详情兴致勃勃——这就凑成了一个圆。他的那位向导，曾向他揭示其祭司生涯的那位，被俏皮地唤作梅斯波特（Mespot）。自然，还有许多别的亡灵会造访他们，因为索尔斯比小姐的灵界家眷里向导不下三位：萨菲尔（Sapphire）、塞米拉米斯（Semiramis）和香蔷薇威廉（Sweet William），而拿破仑（Napoleon）和柏拉图（Plato）也是座中常客。纽曼枢机亦极得人心，他们用齐声合唱《仁慈之光，请引领》（*Lead, Kindly Light*）来招他前来：这一招他几乎从无招架之力。……
 
 ===Original===
 Mr. Tilly observed with pleasure that there was a vacant seat by the table which no doubt had been placed there for him. As he entered, Mrs. Cumberbatch peered at her watch.
@@ -301,8 +301,6 @@ He dropped his card of admittance to the séance on the table and heard murmurs 
 「哦，您可别见怪，提利先生，」她说，「那不过是一句套话。可您就要离开我们了。连一次显形的时间都没有了么？对大多数求证者而言，显形可比什么都更有说服力。」
 「一次也没有，」他说，「您不晓得，就是借您的口说话、就是变变星星，都已叫我喘不过气来了。可我一找到什么能传给诸位的新东西，便会回来的。我尽去重复那些什么忙呀、幸福呀的陈词滥调，又有什么用？这些他们早已听得够多了。再说，我还得去瞧瞧那是不是真的呢。再见：别再使假了。」
 他把那张降神会的入场券丢在桌上，飘然离去之际，听见一片激动的低语。
-
----
 
 ===Original===
 The news of the wonderful star, and the presence of Mr. Tilly at the séance within half an hour of his death, which at the time was unknown to any of the sitters, spread swiftly through spiritualistic circles. The Psychical Research Society sent investigators to take independent evidence from all those present, but were inclined to attribute the occurrence to a subtle mixture of thought-transference and unconscious visual impression, when they heard that Miss Soulsby had, a few minutes previously, seen a news-board in the street outside recording the accident at Hyde Park Corner. This explanation was rather elaborate, for it postulated that Miss Soulsby, thinking of Mr. Tilly’s non-arrival, had combined that with the accident at Hyde Park Corner, and had probably (though unconsciously) seen the name of the victim on another news-board and had transferred the whole by telepathy to the mind of the medium. As for the star on the ceiling, though they could not account for it, they certainly found remains of phosphorescent paint on the panels of the wall above the chimneypiece, and came to the conclusion that the star had been produced by some similar contrivance. So they rejected the whole thing, which was a pity, since, for once, the phenomena were absolutely genuine.

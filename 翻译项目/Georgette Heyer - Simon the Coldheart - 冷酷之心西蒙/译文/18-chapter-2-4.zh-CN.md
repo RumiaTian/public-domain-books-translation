@@ -378,7 +378,7 @@ Simon shot him that rapier-glance, and despite his effrontery, the Frenchman inv
 
 法国人笑了。
 
-“哦——？”他优雅地举起玫瑰。“一个人对——姑且算他五十人？”
+“哦——？”他优雅地举起玫瑰。“一个人对——姑且算他一百人？”
 
 西蒙剑锋似的一眼射向他。任他脸皮再厚，法国人也不由自主地退了半步。
 
@@ -522,9 +522,9 @@ Simon looked down into the proud face that defied him so bravely.
 “Those six children, madame, my captain holds in safe custody,” he said. “Ye shall see them die.”
 
 ===Chinese===
-伯爵夫人僵坐不动，一双黑眸毫不退让地迎住西蒙。
+伯爵夫人僵坐不动，一双黑眸毫不退让地迎住西蒙。骑士手里的玫瑰落了地。他脸色灰败，说话的声音都发了虚。
 
-骑士手里的玫瑰落了地。他脸色灰败，说话的声音都发了虚。
+“英国老爷，英国老爷！哪有对贵妇动粗的道理。”
 
 “可母夜叉是要烧死的，”西蒙厉声道，“找不着毫发无伤的艾伦爵士，我就烧了这亚马逊悍女。”
 

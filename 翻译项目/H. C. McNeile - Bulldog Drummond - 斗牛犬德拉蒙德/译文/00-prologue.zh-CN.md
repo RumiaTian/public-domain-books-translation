@@ -328,13 +328,14 @@ Once again the Count nodded his head; then he turned to the two Germans.
 “And now﻿—they have beaten you.” The Count smiled slightly. “Let us admit that the war was the act of a fool if you like, but as men of business we can only deal with the result﻿ ﻿… the result, gentlemen, as it concerns us. Both you gentlemen are sufficiently patriotic to resent the presence of that army at Cologne I have no doubt. And you, Mr. Hocking, have no love on personal grounds for the English.﻿ ﻿… But I am not proposing to appeal to financiers of your reputation on such grounds as those to support my scheme.﻿ ﻿… It is enough that your personal predilections run with and not against what I am about to put before you﻿—the defeat of England﻿ ﻿… a defeat more utter and complete than if she had lost the war.﻿ ﻿…”
 
 ===Chinese===
+
 伯爵再度点头；随后转向两位德国人。
 
 「如今两位先生必须承认，你们的计划多少落了空。英国军队占领科隆，这可不在你们原本的方案之内……」
 
 「打仗是蠢货干的事，」斯坦内曼先生咬牙切齿地说。「再和平上几年，我们本可以把那群猪猡收拾了……」
 
-「而如今——是他们把你们收拾了。」伯爵微微一笑。「如果你们愿意，我们不妨承认战争是蠢货干的事；但作为生意人，我们只能就结果论事……就与我们攸关的结果论事，诸位。两位先生爱国心足够热切，对那支军队进驻科隆心怀愤懑，这我毫不怀疑。而您，霍金先生，出于私人缘由，对英国人也并无好感……不过，我并不打算拿这样的理由，去恳请两位这般声望的金融家支持我的计划……只要诸位个人的好恶，与我即将奉告之事顺而不逆，这就够了——那就是英格兰的失败……一场比她真打了败仗还要彻底、还要干净的失败……」
+「而如今——是他们把你们收拾了。」伯爵微微一笑。「如果你们愿意，我们不妨承认战争是蠢货干的事；但作为生意人，我们只能就结果论事……就与我们攸关的结果论事，诸位。两位先生爱国心足够热切，对那支军队进驻科隆心怀愤懑，这我毫不怀疑。而您，霍金先生，出于私人缘由，对英国人也并无好感……不过，我并不打算拿这样的理由，去恳请诸位这般声望的金融家支持我的计划……只要诸位个人的好恶，与我即将奉告之事顺而不逆，这就够了——那就是英格兰的失败……一场比她真打了败仗还要彻底、还要干净的失败……」
 
 ===Original===
 His voice sank a little, and instinctively his three listeners drew closer.

@@ -28,7 +28,7 @@ I noticed that she had sometimes other letters to post, but that the posting of 
 Then there was her ring, of which she was as conscious as if it rather than she was what came gaily down the street. She felt it through her glove to make sure that it was still there. She took off the glove and raised the ring to her lips, though I doubt not it was the cheapest trinket. She viewed it from afar by stretching out her hand; she stooped to see how it looked near the ground; she considered its effect on the right of her and on the left of her and through one eye at a time. Even when you saw that she had made up her mind to think hard of something else, the little silly would take another look.
 
 ===Chinese===
-还有她的戒指。她对那枚戒指的在意程度，仿佛不是她本人而是戒指在街上快活地走路。她隔着抚摸它，确认它还在。她摘下手套，把戒指举到唇边——尽管我敢打赌那是最便宜的小首饰。她伸出手臂从远处端详它；弯下腰看它贴近地面是什么效果；从右边看看，从左边看看，再用一只眼睛单独审视它的样子。哪怕你明明看到她已经打定主意去想点别的事情了，这个小傻瓜还是忍不住再看上一眼。
+还有她的戒指。她对那枚戒指的在意程度，仿佛不是她本人而是戒指在街上快活地走路。她隔着手套摸了摸它，确认它还在。她摘下手套，把戒指举到唇边——尽管我敢打赌那是最便宜的小首饰。她伸出手臂从远处端详它；弯下腰看它贴近地面是什么效果；从右边看看，从左边看看，再用一只眼睛单独审视它的样子。哪怕你明明看到她已经打定主意去想点别的事情了，这个小傻瓜还是忍不住再看上一眼。
 
 ===Original===
 I give anyone three chances to guess why Mary was so happy.
@@ -40,7 +40,7 @@ I give anyone three chances to guess why Mary was so happy.
 No and no and no. The reason was simply this, that a lout of a young man loved her. And so, instead of crying because she was the merest nobody, she must, forsooth, sail jauntily down Pall Mall, very trim as to her tackle and ticketed with the insufferable air of an engaged woman. At first her complacency disturbed me, but gradually it became part of my life at two o'clock with the coffee, the cigarette, and the liqueur. Now comes the tragedy.
 
 ===Chinese===
-不、不、不。原因很简单：一个粗里粗气的年轻男人爱上了她。所以，她非但没有因为自己不过是个无名小卒而哭泣，反倒趾高气扬地沿帕尔马尔街（Pall Mall）走过去，穿戴齐整，浑身散发着未婚女人那种叫人受不了的得意劲儿。起初她的自满让我心烦，但渐渐地，它成了我下午两点喝咖啡、抽香烟、品利口酒生活的一部分。现在，悲剧来了。
+不、不、不。原因很简单：一个粗里粗气的年轻男人爱上了她。所以，她非但没有因为自己不过是个无名小卒而哭泣，反倒趾高气扬地沿帕尔马尔街（Pall Mall）走过去，穿戴齐整，浑身散发着订了婚的女人那种叫人受不了的得意劲儿。起初她的自满让我心烦，但渐渐地，它成了我下午两点喝咖啡、抽香烟、品利口酒生活的一部分。现在，悲剧来了。
 
 ===Original===
 Thursday is her great day. She has from two to three every Thursday for her very own; just think of it: this girl, who is probably paid several pounds a year, gets a whole hour to herself once a week. And what does she with it? Attend classes for making her a more accomplished person? Not she. This is what she does: sets sail for Pall Mall, wearing all her pretty things, including the blue feathers, and with such a sparkle of expectation on her face that I stir my coffee quite fiercely. On ordinary days she at least tries to look demure, but on a Thursday she has had the assurance to use the glass door of the club as a mirror in which to see how she likes her engaging trifle of a figure today.
@@ -166,7 +166,7 @@ She was crying outright, and he was holding both her hands. It was a disgraceful
 As I sat there watching that old play David plucked my sleeve to ask what I was looking at so deedily; and when I told him he ran eagerly to the window, but he reached it just too late to see the lady who was to become his mother. What I told him of her doings, however, interested him greatly; and he intimated rather shyly that he was acquainted with the man who said, "*Haw-haw-haw.*" On the other hand, he irritated me by betraying an idiotic interest in the two children, whom he seemed to regard as the hero and heroine of the story. What were their names? How old were they? Had they both hoops? Were they iron hoops, or just wooden hoops? Who gave them their hoops?
 
 ===Chinese===
-我坐在那里看着那出老戏时，大卫拽着我的袖子，问我看得那么入神在看什么；我告诉他后，他急切地跑到窗边，可他到得太晚，没能看到那位即将成为他母亲的女士。不过，我对她行踪的讲述让他很感兴趣；他羞涩地表示他认识那个说"哈—哈—哈"的人。另一方面，他对那两个孩子流露出一种愚蠢的兴趣，这让我十分恼火——他似乎把他们当成了故事的男女主角。他们叫什么名字？多大了？都有铁圈吗？是铁圈还是木圈？谁给他们的铁圈？
+我坐在那里看着那出老戏时，大卫拽着我的袖子，问我看得那么入神在看什么；我告诉他后，他急切地跑到窗边，可他到得太晚，没能看到那位即将成为他母亲的女士。不过，我对她行踪的讲述让他很感兴趣；他羞涩地表示他认识那个说"哈哈哈"的人。另一方面，他对那两个孩子流露出一种愚蠢的兴趣，这让我十分恼火——他似乎把他们当成了故事的男女主角。他们叫什么名字？多大了？都有铁圈吗？是铁圈还是木圈？谁给他们的铁圈？
 
 ===Original===
 "You don't seem to understand, my boy," I said tartly, "that had I not dropped that letter, there would never have been a little boy called David A——." But instead of being appalled by this he asked, sparkling, whether I meant that he would still be a bird flying about in the Kensington Gardens.
@@ -184,7 +184,7 @@ David knows that all children in our part of London were once birds in the Kensi
 Children in the bird stage are difficult to catch. David knows that many people have none, and his delight on a summer afternoon is to go with me to some spot in the Gardens where these unfortunates may be seen trying to catch one with small pieces of cake.
 
 ===Chinese===
-鸟儿阶段的孩子很难捉到。大卫知道很多人捉不到鸟儿，他在一个夏日午后最大的乐趣，就是带我去花园里某个地方，看那些不幸的人试图用小块蛋糕捉鸟。
+鸟儿阶段的孩子很难捉到。大卫知道很多人一个孩子也没有，他在一个夏日午后最大的乐趣，就是带我去花园里某个地方，看那些不幸的人试图用小块蛋糕捉鸟。
 
 ===Original===
 That the birds know what would happen if they were caught, and are even a little undecided about which is the better life, is obvious to every student of them. Thus, if you leave your empty perambulator under the trees and watch from a distance, you will see the birds boarding it and hopping about from pillow to blanket in a twitter of excitement; they are trying to find out how babyhood would suit them.

@@ -27,7 +27,7 @@ Among the young men assembled at the University of Prague, in the year 159‒, w
 “It is always herself, her very self.”
 
 ===Chinese===
-"我说，洛特臣，"一个名叫里希特（Richter）的同学说道——他们正坐在一家惯常光顾的酒窖里，隔着桌子开口，"你可知道，这位海因里希·赫伦拉亨（Heinrich Höllenrachen）说，他今早竟以肉眼看见了——你猜是谁？——莉莉丝（Lilith）。"
+"我说，洛特臣，"一个名叫里希特（Richter）的同学说道——他们正坐在一家惯常光顾的酒窖里，隔着桌子开口，"你可知道，这位海因里希·赫伦拉肯（Heinrich Höllenrachen）说，他今早竟以肉眼看见了——你猜是谁？——莉莉丝（Lilith）。"
 "亚当的原配夫人？"洛特臣问，竭力装出一副漫不经心的样子，脸上却像少女一般飞起了红晕。
 "少来打哈哈！"里希特说，"你的脸可比你的舌头诚实，它招出了你无法否认的事——你愿拿自己得救的那点指望（虽则微乎其微，却是你的全部家当）去换莉莉丝的一瞥。是不是这样呢，洛特臣？"
 "见鬼去吧！"洛特臣对这位促狭鬼只回了这一句；但他转向海因里希——同学们因其下颌宽得出奇而给他起了上文那个绰号（Höllenrachen，意为"地狱之口"）——尽量在好奇的神情之下掩住自己的急切与艳羡，说道——
@@ -44,7 +44,7 @@ Among the young men assembled at the University of Prague, in the year 159‒, w
 "你到底去不去见鬼？"洛特臣以一连串滑稽渐强的声调回敬道；对方只以一笑作答。
 "没有人会认不出她来的。"海因里希说。
 "那么她真是那么相像么？"
-"她总是她自己，千真万确的他自己。"
+"她总是她自己，千真万确的她自己。"
 
 ===Original===
 A fresh flask of wine, turning out to be not up to the mark, brought the current of conversation against itself; not much to the dissatisfaction of Lottchen, who had already resolved to be in the churchyard of St. Stephen’s at sundown the following day, in the hope that he too might be favoured with a vision of Lilith.
@@ -140,7 +140,7 @@ Karl soon began to see that communication, other than of the eyes, was all but h
 The first day he dined alone in the studio, waited upon by an old woman; the next he was admitted to the family table, with Teufelsbürst and Lilith. The room offered a strange contrast to the study. As far as handicraft, directed by a sumptuous taste, could construct a house-paradise, this was one. But it seemed rather a paradise of demons; for the walls were covered with Teufelsbürst’s paintings. During the dinner, Lilith’s gaze scarcely met that of Wolkenlicht; and once or twice, when their eyes did meet, her glance was so perfectly unconcerned, that Karl wished he might look at her forever without the fear of her looking at him again. She seemed like one whose love had rushed out glowing with seraphic fire, to be frozen to death in a more than wintry cold: she now walked lonely without her love. In the evenings, he was expected to continue his drawing by lamplight; and at night he was conducted by Teufelsbürst to his chamber. Not once did he allow him to proceed thither alone, and not once did he leave him there without locking and bolting the door on the outside. But he felt nothing except the coldness of Lilith.
 
 ===Chinese===
-头一天，他独自在画室里用餐，由一个老妇人伺候；次日他便被允许上自家的饭桌，与托伊费尔斯比尔斯特和莉莉丝同席。这屋子与画室形成一种奇异的对照。但凡精巧的手艺在一派富丽趣味指引之下所能营造的家中乐园，这间便是了。然而它更像一个群魔的乐园；因为四面墙上挂满了托伊费尔斯比尔斯特的画。席间，莉莉丝的目光几乎不曾与沃尔肯利希特的相遇；有那么一两次他们的目光碰在一处，她那一瞥又是那样全然漠然，以至于卡尔宁愿永生永世这样看着她、再不必担心她会回看自己一眼。她仿佛是这样一个人：她的爱曾炽燃着炽天使之火奔涌而出，却在一场比严冬更冷的风中冻死；如今她孤身踽行，已没有了自己的爱。到了傍晚，他要奉命在灯下继续作画；到了夜里，则由托伊费尔斯比尔斯特亲自送他回房。他没有一次容他独自走过去，也没有一次不在外头把门落锁加闩。然而除了莉莉丝的冷淡之外，他什么也觉不出来。
+头一天，他独自在画室里用餐，由一个老妇人伺候；次日他便被允许上画师家的饭桌，与托伊费尔斯比尔斯特和莉莉丝同席。这屋子与画室形成一种奇异的对照。但凡精巧的手艺在一派富丽趣味指引之下所能营造的家中乐园，这间便是了。然而它更像一个群魔的乐园；因为四面墙上挂满了托伊费尔斯比尔斯特的画。席间，莉莉丝的目光几乎不曾与沃尔肯利希特的相遇；有那么一两次他们的目光碰在一处，她那一瞥又是那样全然漠然，以至于卡尔宁愿永生永世这样看着她、再不必担心她会回看自己一眼。她仿佛是这样一个人：她的爱曾炽燃着炽天使之火奔涌而出，却在一场比严冬更冷的风中冻死；如今她孤身踽行，已没有了自己的爱。到了傍晚，他要奉命在灯下继续作画；到了夜里，则由托伊费尔斯比尔斯特亲自送他回房。他没有一次容他独自走过去，也没有一次不在外头把门落锁加闩。然而除了莉莉丝的冷淡之外，他什么也觉不出来。
 
 ===Original===
 Day after day she sat to her father, in every variety of costume that could best show the variety of her beauty. How much greater that beauty might be, if it ever blossomed into a beauty of soul, Wolkenlicht never imagined; for he soon loved her enough to attribute to her all the possibilities of her face as actual possessions of her being. To account for everything that seemed to contradict this perfection, his brain was prolific in inventions; till he was compelled at last to see that she was in the condition of a rosebud, which, on the point of blossoming, had been chilled into a changeless bud by the cold of an untimely frost. For one day, after the father and daughter had become a little more accustomed to his silent presence, a conversation began between them, which went on until he saw that Teufelsbürst believed in nothing except his art. How much of his feeling for that could be dignified by the name of belief, seeing its objects were such as they were, might have been questioned. It seemed to Wolkenlicht to amount only to this: that, amidst a thousand distastes, it was a pleasant thing to reproduce on the canvas the forms he beheld around him, modifying them to express the prevailing feelings of his own mind.
@@ -417,7 +417,7 @@ In a closet in the room hung a number of costumes, which Lilith had at different
 “I have killed her! I have killed her!”
 
 ===Chinese===
-屋里一间壁橱里挂着若干套衣裳，是莉莉丝在不同的时候为父亲穿戴过的。其中有一大幅白色的织物，她很容易地把它裹成了裹尸布的样子。借助几支粉笔，她不久便把自己弄得足够怕人，随后把灯放在屏风背后的地板上，又拿一张椅子倒扣其上，使灯光任何一面都透不出来，便再次等候那吸血鬼。她也没有等多久。不久她便听见一扇门动了一下——那声响她几乎认不出来——紧接着画室的门开了。她的心可怕地怦怦直跳，却不是怕那当真是个吸血鬼，而是怀着一份那是卡尔的盼望。能再见他一面，那将是太大的欢喜。她岂不要把她从前所有的冷淡都补偿给他吗！可他如今还会在乎她吗？也许他那颗渴望她这样一颗硬心的人，早已被治愈了。她偷觑了一眼。正是他，千真万确，模样一如既往地俊美。他正举着灯，看他最后那桩"杰作"，而他脸上的神情——哪怕是在端详她的手笔之时——已足以让她知道，他仍爱着她。若不是看见了这一点，她是不敢从藏身处现身的。她提灯在手，登上椅子，从屏风顶上探过头去，让灯光从下面照亮她的脸。随后她弄出一点轻微的声响来引起卡尔的注意。他抬起眼，显然吃了一惊，看见莉莉丝的脸悬在半空：他发出一声压抑的喊叫，扑通跪倒，双臂向她伸去，呻吟着——
+屋里一间壁橱里挂着若干套衣裳，是莉莉丝在不同的时候为父亲穿戴过的。其中有一大幅白色的织物，她很容易地把它裹成了裹尸布的样子。借助几支粉笔，她不久便把自己弄得足够怕人，随后把灯放在屏风背后的地板上，又拿一张椅子倒扣其上，使灯光任何一面都透不出来，便再次等候那吸血鬼。她也没有等多久。不久她便听见一扇门动了一下——那声响她几乎认不出来——紧接着画室的门开了。她的心可怕地怦怦直跳，却不是怕那当真是个吸血鬼，而是怀着一份那是卡尔的盼望。能再见他一面，那将是太大的欢喜。她岂不要把她从前所有的冷淡都补偿给他吗！可他如今还会在乎她吗？也许他对她这样一颗硬心的渴望，早已被彻底治愈了。她偷觑了一眼。正是他，千真万确，模样一如既往地俊美。他正举着灯，看她最后那桩"杰作"，而他脸上的神情——哪怕是在端详她的手笔之时——已足以让她知道，他仍爱着她。若不是看见了这一点，她是不敢从藏身处现身的。她提灯在手，登上椅子，从屏风顶上探过头去，让灯光从下面照亮她的脸。随后她弄出一点轻微的声响来引起卡尔的注意。他抬起眼，显然吃了一惊，看见莉莉丝的脸悬在半空：他发出一声压抑的喊叫，扑通跪倒，双臂向她伸去，呻吟着——
 "我害死了她！我害死了她！"
 
 ===Original===
@@ -440,7 +440,7 @@ Lilith had no idea how far her father had wronged Karl, and though, from thinkin
 The first thing they did was to go to the cellar where the plaster mass lay, Karl carrying with him a great axe used for cleaving wood. Lilith shuddered when she saw it, stained as it was with the wine Heinrich had spilt over it, and almost believed herself the midnight companion of a vampire after all, visiting with him the terrible corpse in which he lived all day. But Karl soon reassured her; and a few good blows of the axe revealed a very different core to that which Teufelsbürst supposed to be in it. Karl broke it into pieces, and with Lilith’s help, who insisted on carrying her share, the whole was soon at the bottom of the Moldau and every trace of its ever having existed removed. Before morning, too, the form of Lilith had dawned anew in every picture. There was no time to restore to its former condition the one Karl had first altered; for in it the changes were all that they seemed; nor indeed was he capable of restoring it in the master’s style; but they put it quite out of the way, and hoped that sufficient time might elapse before the painter thought of it again.
 
 ===Chinese===
-他们所做的头一件事，便是下到那块石膏模躺着的地窖去——卡尔随身带了一把劈柴用的大斧。莉莉丝一见之下便战栗起来，那斧上还沾着海因里希泼上去的酒渍，她几乎要相信自己到底还是做了吸血鬼的午夜同伙，随他一同来看望他白日里所寄居的那具可怖的尸首。可卡尔很快便安抚了她；几记利斧下去，露出了与托伊费尔斯比尔斯特所以为的大不相同的一颗"心"。卡尔把它砸成碎片，莉莉丝坚持要分担一半的分量，在他的帮助下，整块不久便沉到了莫尔道河的河底，它曾经存在过的一切痕迹都随之而去。天亮之前，莉莉丝的身影又在每一幅画里重新浮现。只是那幅头一个被卡尔改动的画，已来不及恢复原状；因为在那幅画上，那些改动都是货真价实的；何况他本也无能以师父的笔法把它复原；可他们把它彻底藏了起来，只盼在画师再度想起它之前，能过去足够长的时日。
+他们所做的头一件事，便是下到那块石膏模躺着的地窖去——卡尔随身带了一把劈柴用的大斧。莉莉丝一见之下便战栗起来，上面还沾着海因里希泼上去的酒渍，她几乎要相信自己到底还是做了吸血鬼的午夜同伙，随他一同来看望他白日里所寄居的那具可怖的尸首。可卡尔很快便安抚了她；几记利斧下去，露出了与托伊费尔斯比尔斯特所以为的大不相同的一颗"心"。卡尔把它砸成碎片，莉莉丝坚持要分担一半的分量，在她的帮助下，整块不久便沉到了莫尔道河的河底，它曾经存在过的一切痕迹都随之而去。天亮之前，莉莉丝的身影又在每一幅画里重新浮现。只是那幅头一个被卡尔改动的画，已来不及恢复原状；因为在那幅画上，那些改动都是货真价实的；何况他本也无能以师父的笔法把它复原；可他们把它彻底藏了起来，只盼在画师再度想起它之前，能过去足够长的时日。
 
 ===Original===
 When they had done, and Lilith, for all his entreaties, would remain with him no longer, Karl took his former clothes with him, and having spent the rest of the night in his old room, dressed in them in the morning. When Teufelsbürst entered his studio next day, there sat Karl, as if nothing had happened, finishing the drawing on which he had been at work when the fit of insensibility came upon him. The painter started, stared, rubbed his eyes, thought it was another spectral illusion, and was on the point of yielding to his terror, when Karl rose, and approached him with a smile. The healthy, sunshiny countenance of Karl, let him be ghost or goblin, could not fail to produce somewhat of a tranquillising effect on Teufelsbürst. He took his offered hand mechanically, his countenance utterly vacant with idiotic bewilderment. Karl said﻿—
@@ -455,7 +455,7 @@ He sat down at once, taking no notice of his master’s behaviour, and went on w
 “Karl Wolkenlicht, I should like to paint you.”
 
 ===Chinese===
-他立刻坐下，对师父的种种神态不置一词，继续画他的画。托伊费尔斯比尔斯特一动不动地瞪了他几分钟，忽然转身出去了房间。卡尔听见他匆匆下到地窖楼梯。片刻之后他又上来。卡尔偷觑了他一眼。他还站在原地，无疑比先前更满腹惶惑，可他的脸也再表不出更多的东西来了。他终于走到自己的画架前坐下，长叹一声，仿佛松了口气。可他虽坐在画架前，那一整天却一笔也未画；卡尔每鼓起勇气偷瞄一眼，都见他还在瞪着自己。他发觉自己的画都已被恢复原状，这无疑也促使他得出了与其余事实相同的结论——无论那结论究竟是什么——多半是：自己一直被某种邪门的力量所戏弄，且足有大半个星期之久，完全中了邪。莉莉丝早已关照过那老妇人——她在老妇人面前是说一不二的；而那两人脸上都看不出一丝一毫那种似乎正慢慢把他自己的脑子烧成玻璃的惊愕，他便终于彻底满意地认定：除了他自己内心之外，处处一切早都好好的；而他这一结论，在不止一层意义上，倒也并不算错。可待到一切又恢复旧日的常规之后，便显而易见：他向来沉浸其中的那一路艺术，已不再能引起他的兴致。那场震动主要作用于他那被如此全神投入的那部分心神之上。他往往一坐几个钟头无所事事，仿佛沉入深思。——几个星期过去了，毫无变化，莉莉丝和卡尔都为他忧心忡忡。卡尔对他悉心照料；那老人——他如今看上去比从前苍老了许多——也顺从地接受着他的侍奉，一如接受莉莉丝的侍奉。终于，某一日清晨，他以一种缓慢而若有所思的声调说道——
+他立刻坐下，对师父的种种神态不置一词，继续画他的画。托伊费尔斯比尔斯特一动不动地瞪了他几分钟，忽然转身走出了房间。卡尔听见他匆匆下到地窖楼梯。片刻之后他又上来。卡尔偷觑了他一眼。他还站在原地，无疑比先前更满腹惶惑，可他的脸也再表不出更多的东西来了。他终于走到自己的画架前坐下，长叹一声，仿佛松了口气。可他虽坐在画架前，那一整天却一笔也未画；卡尔每鼓起勇气偷瞄一眼，都见他还在瞪着自己。他发觉自己的画都已被恢复原状，这无疑也促使他得出了与其余事实相同的结论——无论那结论究竟是什么——多半是：自己一直被某种邪门的力量所戏弄，且足有大半个星期之久，完全中了邪。莉莉丝早已关照过那老妇人——她在老妇人面前是说一不二的；而那两人脸上都看不出一丝一毫那种似乎正慢慢把他自己的脑子烧成玻璃的惊愕，他便终于彻底满意地认定：除了他自己内心之外，处处一切早都好好的；而他这一结论，在不止一层意义上，倒也并不算错。可待到一切又恢复旧日的常规之后，便显而易见：他向来沉浸其中的那一路艺术，已不再能引起他的兴致。那场震动主要作用于他那被如此全神投入的那部分心神之上。他往往一坐几个钟头无所事事，仿佛沉入深思。——几个星期过去了，毫无变化，莉莉丝和卡尔都为他忧心忡忡。卡尔对他悉心照料；那老人——他如今看上去比从前苍老了许多——也顺从地接受着他的侍奉，一如接受莉莉丝的侍奉。终于，某一日清晨，他以一种缓慢而若有所思的声调说道——
 "卡尔·沃尔肯利希特，我想画你。"
 
 ===Original===

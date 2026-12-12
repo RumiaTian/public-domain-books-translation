@@ -24,11 +24,13 @@ Cum mihi non tantum furesque feraeque suëtae,
 
 “On that condition,” said Aliaga, “in God’s name, brother, proceed. And look you handle the matter discreetly, as you have said.”
 ===Chinese===
-令我忧心劳神的，倒还不止是惯常在此出没滋扰的盗贼与野兽，
-更可怕的是那些凭着咒语与毒药
+
+令我忧心劳神的，倒还不止是惯常出没的
+盗贼与野兽，在此滋扰生事；
+更可怕的是那些凭着咒语与毒药，
 惑乱人心之辈。
 
-> 贺拉斯
+——贺拉斯
 
 「我真是想不明白，」次日唐·阿利亚加一边继续赶路一边在心里嘀咕，「——我真是想不明白这人怎么硬要赖上来与我同行，拿些跟我半点相干都没有的故事来折磨我——那些故事跟我八竿子打不着，就跟《熙德之歌》差不多，兴许还像《龙塞斯瓦莱斯谣曲》一样全是杜撰——可今天他又在我身旁并辔骑了整整一天，仿佛为了弥补先前那股不请自来、讨人嫌的多嘴劲儿，竟一口气连半个字也没吐。」
 
@@ -79,9 +81,10 @@ He paused, but Aliaga, chilled with horror, was unable to answer him but by a fe
 
 “If it has,” resumed the stranger, “lose not a moment to save your daughter!” and, clapping spurs to his mule, he disappeared through a narrow passage among the rocks, apparently never intended to be trod by earthly traveller. Aliaga was not a man susceptible of strong impressions from nature; but, if he had been, the scene amid which this mysterious warning was uttered would have powerfully ministered to its effect. The time was evening﻿—a grey and misty twilight hung over every object;﻿—the way lay through a rocky road, that wound among mountains, or rather stony hills, bleak and bare as those which the weary traveller through the western isle sees rising amid the moors, to which they form a contrast without giving a relief. Heavy rains had made deep gullies amid the hills, and here and there a mountain-stream brawled amid its stony channel, like a proud and noisy upstart, while the vast chasms that had been the beds of torrents which once swept through them in thunder, now stood gaping and ghastly like the deserted abodes of ruined nobility. Not a sound broke on the stillness, except the monotonous echo of the hoofs of the mules answered from the hollows of the hill, and the screams of the birds, which, after a few short circles in the damp and cloudy air, fled back to their retreats amid the cliffs.
 ===Chinese===
+
 听到这几个字，阿利亚加猛地瞪圆了眼睛，神色惨白得有几分吓人。他想打断陌生人却张不开嘴——只能倒吸一口凉气，咬紧牙关。
 
-「后来我又听说，」陌生人说道，「那家人回了西班牙——那位异域孤岛的娇美居民如今竟成了你们马德里骑士们——普拉多大道（Prado）上的纨绔闲汉们——你们那些*逐欢浪子*——那些——我还该用什么轻蔑的名号称呼他们才好呢？——成了他们追捧的偶像。不过听我说——此刻正有一双眼睛死死盯住了她，那目光的魔力比传说中蛇眼的蛊惑还要致命！——此刻正有一条手臂伸向她要将她攫住，凡落入那掌心的人性无不枯萎凋零！——那条手臂此刻恰好略微松弛了片刻——它的筋脉在怜悯与惊骇中微微战栗——它暂时放开了猎物一瞬——它甚至正在招手唤她的父亲去救她！——唐·弗朗西斯科，您现在听明白我的意思了么？——这个故事对您可算切身、可还提得起您的兴致么？」
+「后来我又听说，」陌生人说道，「那家人回了西班牙——那位异域孤岛的娇美居民如今竟成了你们马德里骑士们——普拉多大道（Prado）上的纨绔闲汉们——你们那些逐欢浪子——那些——我还该用什么轻蔑的名号称呼他们才好呢？——成了他们追捧的偶像。不过听我说——此刻正有一双眼睛死死盯住了她，那目光的魔力比传说中蛇眼的蛊惑还要致命！——此刻正有一条手臂伸向她要将她攫住，凡落入那掌心的人性无不枯萎凋零！——那条手臂此刻恰好略微松弛了片刻——它的筋脉在怜悯与惊骇中微微战栗——它暂时放开了猎物一瞬——它甚至正在招手唤她的父亲去救她！——唐·弗朗西斯科，您现在听明白我的意思了么？——这个故事对您可算切身、可还提得起您的兴致么？」
 
 他顿住话头，可阿利亚加早已吓得遍体生寒，只能发出一声微弱的惊呼，半句也答不上来。
 

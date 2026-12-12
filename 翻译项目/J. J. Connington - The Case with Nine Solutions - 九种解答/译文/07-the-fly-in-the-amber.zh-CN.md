@@ -281,7 +281,7 @@ Flamborough produced the fly-in-amber holder as he spoke and laid it on the tabl
 ===Chinese===
 “那么这只烟嘴，会不会碰巧是他的？”
 
-弗拉姆伯勒斯说着话，掏出那只琥珀里嵌着苍蝇的烟嘴，放在桌上。与此同时，他瞟了一眼马克菲尔德的脸，吃惊地看见那上面的表情倏地一变：先是掠过一丝惊愕，随即又是一阵像是慌乱的神色；接着，几乎转眼之间，他便镇定下来，只有眼睛里还留着一抹淡淡的疑虑。
+弗拉姆伯勒说着话，掏出那只琥珀里嵌着苍蝇的烟嘴，放在桌上。与此同时，他瞟了一眼马克菲尔德的脸，吃惊地看见那上面的表情倏地一变：先是掠过一丝惊愕，随即又是一阵像是慌乱的神色；接着，几乎转眼之间，他便镇定下来，只有眼睛里还留着一抹淡淡的疑虑。
 
 “不，这不是年轻的哈森丁的烟嘴，”他答道。
 
@@ -402,7 +402,7 @@ Flamborough shot a glance at Markfield’s downcast face. It was pretty obvious 
 ===Chinese===
 弗拉姆伯勒飞快地瞥了一眼马克菲尔德阴沉下来的脸。此刻被包庇的是谁，已相当明显；探长也记起，方才问到西尔弗代尔家里的风波时，马克菲尔德是怎样闪转腾挪的。
 
-“把当时的情形原原本本讲给我们听，”弗拉姆伯勒斯鼓动着机械工。
+“把当时的情形原原本本讲给我们听，”弗拉姆伯勒鼓动着机械工。
 
 ===Original===
 “Dr. Silverdale came to me one morning with some bits of stuff in his hand—amber-looking, same as this holder. He told me he’d been manufacturing some new stuff—a condensate like Bakelite. He wanted me to see if it could be filed and turned and so on. I remember his showing me the fly, there. He’d put it into the stuff as a joke—a fly to prove that the thing was genuine amber, and take people in when he showed the stuff to them. The condensate stuff was in sticks, two of them, about six inches long by an inch thick, so he suggested that I’d better make two cigarette-holders and see if the thing would stand being worked on a lathe without splitting or cracking. So I made the two holders for him. I remember the trouble I had to steer clear of the fly while I was shaping the thing.”
@@ -866,7 +866,7 @@ Flamborough did not speak to Sir Clinton until they had put the length of a corr
 
 “I shan’t frighten him,” Flamborough assured him, as they approached Markfield’s room.
 ===Chinese===
-“我会拿这项分析的交接安排做由头。倒不是说明马克菲尔德的结果到手后，我会多看重，先生。他先前给我们的那番证词，在我心里落了个坏印象。人命案里，不该只为袒护朋友就含糊其词。没有这种事，我们的麻烦也够多了。”
+“我会拿这项分析的交接安排做由头。倒不是说马克菲尔德的结果到手后，我会多看重，先生。他先前给我们的那番证词，在我心里落了个坏印象。人命案里，不该只为袒护朋友就含糊其词。没有这种事，我们的麻烦也够多了。”
 
 “那么，对付他要讲点手法，探长，不然他也许要犯倔。他若拿‘我不记得了’之类做挡箭牌，您就从他嘴里问不出什么了。”克林顿爵士评道。
 
@@ -879,7 +879,7 @@ As they entered, Markfield looked up in surprise at seeing them once more.
 ===Chinese===
 两人进门时，马克菲尔德抬起头，惊讶地发现他们竟又来了。
 
-“我恰好想起，忘了安排把那些东西移交给你化验的事，”弗拉姆伯勒斯说着迎上前去。“自然是装在密封的罐子里；我想亲手交到你本人手上。我想，无论在这里还是在你府上，总归找得着你吧？”
+“我恰好想起，忘了安排把那些东西移交给你化验的事，”弗拉姆伯勒说着迎上前去。“自然是装在密封的罐子里；我想亲手交到你本人手上。我想，无论在这里还是在你府上，总归找得着你吧？”
 
 ===Original===
 “You’d better come here. My housekeeper’s away just now nursing some relation who’s down with flu, and my house is empty except when I happen to be at home myself. You’ll find me here between nine in the morning and six at night—except for lunchtime, of course. I generally clear out of here at six and dine down town.”
@@ -998,6 +998,6 @@ Inspector Flamborough closed his notebook and took his leave, followed by Sir Cl
 
 “There are two sexes, of course,” Sir Clinton admitted with equal gravity. “And inquisitiveness is supposed to be more strongly developed in the female than in the male. The next thing will be to consider whether Mr. Justice shouldn’t be rechristened Justitia. One ought to take all possibilities into account.”
 ===Chinese===
-“就是那位偷窥的汤姆（Peeping Tom），名字会不会其实叫托马西娜，”弗拉姆伯勒斯郑重其事地宣布道。
+“就是那位偷窥的汤姆（Peeping Tom），名字会不会其实叫托马西娜，”弗拉姆伯勒郑重其事地宣布道。
 
-“人分两种性别，这当然，”克林顿爵士以同样的郑重承认道。“而且据说，好奇心在女性身上，比在男性身上发达得更强。接下来就该考虑，那位‘正义’先生是不是该改名叫尤斯提提亚（Justitia）。一切可能性都该想到才是。”
+“人分两种性别，这当然，”克林顿爵士以同样的郑重承认道。“而且据说，好奇心在女性身上，比在男性身上发达得更强。接下来就该考虑，那位‘正义’是不是该改名叫尤斯提提亚（Justitia）。一切可能性都该想到才是。”

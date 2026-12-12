@@ -62,15 +62,11 @@ It was already late, and I rose.
 
 「那咱们赶紧带他去一桩罪案的现场吧，」我说，「至于我自己，我要赶紧去睡眠的现场。」
 
----
-
 ===Original===
 Outside the threatening promise of the barometer was already finding fulfilment, and a cold ugly wind was complaining among the pines, and hooting round the peaks, and snow had begun to fall. The night was thickly overcast, and it seemed as if uneasy presences were going to and fro in the darkness. But there was no use in ill augury, and certainly if we were to be housebound for a few days I was lucky in having so commodious a lodging. I had plenty to occupy myself with indoors, though I should vastly have preferred to be engaged outside, and in the immediate present how good it was to lie free in a proper bed after a cramped night in the train.
 
 ===Chinese===
 外面，气压计那威胁性的预言已在应验了，一阵阴冷可憎的风在松林间呜咽，在山峰周围呼号，雪已经开始落下。夜空浓云密布，仿佛有什么不安的存在在黑暗中来回游荡。但恶兆于事无补，况且就算我们要被风雪困在屋里几日，我有这么一处宽敞的住处，也算是幸运。屋里有的是事可做，尽管我更愿意在户外活动；而眼下，在火车上一夜蜷缩之后，能舒舒坦坦地躺在一张像样的床上，是多么惬意。
-
----
 
 ===Original===
 I was half-undressed when there came a tap at my door, and the waiter who had served us at dinner came in carrying a bottle of whisky. He was a tall young fellow, and though I had not noticed him at dinner, I saw at once now, as he stood in the glare of the electric light, what Harry had meant when he said he was sure he was a sensitive. There is no mistaking that look: it is exhibited in a peculiar “in-looking” of the eye. Those eyes, one knows, see further than the surface.…
@@ -108,7 +104,7 @@ He took up the bottle again.
 
 「二十三号？」他说。
 
-接着他朝那张另一张床瞥了一眼。
+接着他朝另一张床瞥了一眼。
 
 「啊，想必是给另一位先生的，」他说。
 
@@ -122,15 +118,11 @@ He took up the bottle again.
 
 「我以为二十三号房点了一瓶威士忌，」他重复道，「晚安，先生，对不起。」
 
----
-
 ===Original===
 I got into bed, extinguished the light, and feeling very sleepy and heavy with the oppression, no doubt, of the snow that was coming, expected to fall asleep at once. Instead my mind would not quite go to roost, but kept sleepily stumbling about among the little events of the day, as some tired pedestrian in the dark stumbles over stones instead of lifting his feet. And as I got sleepier it seemed to me that my mind kept moving in a tiny little circle. At one moment it drowsily recollected how I had thought I had heard movement inside my room, at the next it remembered my dream of some figure going stealthily about and stropping a razor, at a third it wondered why this Swiss waiter with the eyes of a “sensitive” thought that number twenty-three had ordered a bottle of whisky. But at the time I made no guess as to any coherence between these little isolated facts; I only dwelt on them with drowsy persistence. Then a fourth fact came to join the sleepy circle, and I wondered why I had felt a repugnance against using the other bed. But there was no explanation of this forthcoming, either, and the outlines of thought grew more blurred and hazy, until I lost consciousness altogether.
 
 ===Chinese===
 我上了床，熄了灯，觉得十分困倦、身子发沉——无疑是即将到来的大雪压着的——便指望立刻睡着。谁知我的脑子却不肯安歇，只是困顿地在白天那些琐事间跌跌撞撞，像一个疲惫的夜行人在黑暗里绊着石头、却不肯抬起脚来。我越睡越困，脑子似乎在一个极小的圈子里打转。这一刻它迷迷糊糊地回想我怎样以为听见了房里的响动，下一刻它记起我梦见一个身影蹑手蹑脚地走来走去、磨着剃刀，再一刻它又琢磨这个长着一双「敏感者」眼睛的瑞士侍者为什么会以为二十三号房点了一瓶威士忌。可当时我并未猜度这些零散的小事之间有什么关联；我只是困顿地、执拗地想着它们。接着第四件事也来加入了这个困倦的圆圈，我琢磨我为什么会对使用另一张床感到一种厌恶。可这事同样没有现成的答案，思绪的轮廓越来越模糊、越来越朦胧，直到我完全失去意识。
-
----
 
 ===Original===
 Next morning began the series of awful days, sleet and snow falling relentlessly with gusts of chilly wind, making any out-of-door amusement next to impossible. The snow was too soft for toboganning, it balled on the skies, and as for the rink it was but a series of pools of slushy snow. This in itself, of course, was quite enough to account for any ordinary depression and heaviness of spirit, but all the time I felt there was something more than that to which I owed the utter blackness that hung over those days. I was beset too by fear that at first was only vague, but which gradually became more definite, until it resolved itself into a fear of number twenty-three and in particular a terror of the other bed. I had no notion why or how I was afraid of it, the thing was perfectly causeless, but the shape and the outline of it grew slowly clearer, as detail after detail of ordinary life, each minute and trivial in itself, carved and moulded this fear, till it became definite. Yet the whole thing was so causeless and childish that I could speak to no one of it; I could but assure myself that it was all a figment of nerves disordered by this unseemly weather.
@@ -146,7 +138,7 @@ It happened also from time to time that I wanted something brought me, or wanted
 ===Chinese===
 至于细节，倒是有的是。有一次我从一种窒息的噩梦中醒来，起初动弹不得，惊恐万分，以为自己正睡在另一张床上。也不止一次，我在被叫醒之前醒来，下床去看清晨的天色，却怀着一种可怖的不安，看见另一张床上的被褥奇怪地凌乱了，仿佛有人在那儿睡过，事后又把它抹平，却没有抹得很好，没能掩盖住有人住过的痕迹。于是有一天夜里，我算是给那位闯入者设了个陷阱，其真正的目的是安抚我自己的神经（因为我还在对自己说我什么也不怕），我把床单仔细地掖好，把枕头压在上面。可到了早上，仿佛我的干预并不合那位住客的口味，被褥比往常更加不耐烦地凌乱着，而枕头上有一个圆圆的、相当深的凹痕，就像我们每天早上在自己床上能看到的那种凹痕。然而白天里这些事并不叫我害怕，而是在夜里上床的时候，一想到还会有进一步的变故，我便浑身发颤。
 
-也时不时有这样的事：我要人给我送点东西来，或者要找我的仆人。有那么三四次，应铃而来的是那位「敏感者」——我们这么叫他——但我注意到，敏感者从不进房间。他只把门开一条缝来听我的吩咐，回头又把门开一条缝来告诉我，我的靴子之类的东西已经放在门口了。有一次我让他进来，却看见他在胸前画了个十字，面如冰霜般的恐惧，踏进了房间，这一幕不知怎的并不能叫我安心。也有两次他在晚上跑来，我压根儿没按铃——就像头一晚他来时那样——把门开一条缝说我的威士忌在外面。可这个可怜虫在我出去告诉他我并没有点威士忌时，一脸的茫然，我便没有追问下去。他连声赔不是；他以为二十三号房点了一瓶威士忌。全是他弄错了——我不会被收费的；想必是另一位先生点的。又赔一次不是；他想起并没有什么另一位先生，那张另一张床是空着的。
+也时不时有这样的事：我要人给我送点东西来，或者要找我的仆人。有那么三四次，应铃而来的是那位「敏感者」——我们这么叫他——但我注意到，敏感者从不进房间。他只把门开一条缝来听我的吩咐，回头又把门开一条缝来告诉我，我的靴子之类的东西已经放在门口了。有一次我让他进来，却看见他在胸前画了个十字，面如冰霜般的恐惧，踏进了房间，这一幕不知怎的并不能叫我安心。也有两次他在晚上跑来，我压根儿没按铃——就像头一晚他来时那样——把门开一条缝说我的威士忌在外面。可这个可怜虫在我出去告诉他我并没有点威士忌时，一脸的茫然，我便没有追问下去。他连声赔不是；他以为二十三号房点了一瓶威士忌。全是他弄错了——我不会被收费的；想必是另一位先生点的。又赔一次不是；他想起并没有什么另一位先生，另一张床是空着的。
 
 ===Original===
 It was on the night when this happened for the second time that I definitely began to wish that I too was quite certain that the other bed was unoccupied. The ten days of snow and sleet were at an end, and tonight the moon once more, grown from a mere slip to a shining shield, swung serenely among the stars. But though at dinner everyone exhibited an extraordinary change of spirit, with the rising of the barometer and the discharge of this huge snowfall, the intolerable gloom which had been mine so long but deepened and blackened. The fear was to me now like some statue, nearly finished, modelled by the carving hands of these details, and though it still stood below its moistened sheet, any moment, I felt, the sheet might be twitched away, and I be confronted with it. Twice that evening I had started to go to the bureau, to ask to have a bed made up for me, anywhere, in the billiard-room or the smoking-room, since the hotel was full, but the intolerable childishness of the proceeding revolted me. What was I afraid of? A dream of my own, a mere nightmare? Some fortuitous disarrangement of bed-linen? The fact that a Swiss waiter made mistakes about bottles of whisky? It was an impossible cowardice.
@@ -156,9 +148,9 @@ But equally impossible that night were billiards or bridge, or any form of diver
 The electric light was burning brightly, and there seemed to me to be a curious stain, as of a shadow, on the lower part of the pillow and the top of the sheet, definite and suggestive, and for a moment I stood there again throttled by a nameless terror. Then taking my courage in my hands I went closer and looked at it. Then I touched it; the sheet, where the stain or shadow was, seemed damp to the hand, so also was the pillow. And then I remembered; I had thrown some wet clothes on the bed before dinner. No doubt that was the reason. And fortified by this extremely simple dissipation of my fear, I sat down and began on my proofs. But my fear had been this, that the stain had not in that first moment looked like the mere greyness of water-moistened linen.
 
 ===Chinese===
-正是在这事第二次发生的那天夜里，我明确地开始希望，我自己也能确信那张另一张床是空着的。十天的风雪已经结束，今夜月亮重又——从一弯细月长成一面光华灿烂的圆盾——安详地在群星间摆动。可尽管晚餐时人人都因气压计的回升、这场大雪的卸下而表现出异乎寻常的精神焕发，我那许久以来的难堪的阴郁却只是愈发深重、愈发漆黑。那恐惧于我如今已像一尊几近完成的塑像，由这些细节的雕刻之手所塑造，虽说它仍罩在那块湿布之下，可我觉得，那块布随时可能被一把掀开，让我与它直面相对。那天傍晚我已有两次起身想下楼去柜台，求他们给我随便在哪儿铺一张床——台球室也好，吸烟室也好，因为酒店已经客满——但这举动不可容忍的孩子气叫我反感。我怕的是什么？我自己做的一个梦，一个噩梦而已？被褥偶然的凌乱？一个瑞士侍者在威士忌酒瓶上犯了错？这是不可容忍的懦弱。
+正是在这事第二次发生的那天夜里，我明确地开始希望，我自己也能确信另一张床是空着的。十天的风雪已经结束，今夜月亮重又——从一弯细月长成一面光华灿烂的圆盾——安详地在群星间摆动。可尽管晚餐时人人都因气压计的回升、这场大雪的卸下而表现出异乎寻常的精神焕发，我那许久以来的难堪的阴郁却只是愈发深重、愈发漆黑。那恐惧于我如今已像一尊几近完成的塑像，由这些细节的雕刻之手所塑造，虽说它仍罩在那块湿布之下，可我觉得，那块布随时可能被一把掀开，让我与它直面相对。那天傍晚我已有两次起身想下楼去柜台，求他们给我随便在哪儿铺一张床——台球室也好，吸烟室也好，因为酒店已经客满——但这举动不可容忍的孩子气叫我反感。我怕的是什么？我自己做的一个梦，一个噩梦而已？被褥偶然的凌乱？一个瑞士侍者在威士忌酒瓶上犯了错？这是不可容忍的懦弱。
 
-可那天夜里，打台球或打桥牌，或任何形式的消遣，也同样不可能。我唯一的救赎似乎在于埋头苦干，于是晚餐后不久我便回到自己房间（好做我第一次真正对抗恐惧的还击），稳稳当当地坐下来，要校对几个钟头的校样——这是一桩卑微而单调的活计，却是必需的，而且要占去全部的注意力。但首先我把房间里里外外仔细看了一遍，好叫自己安心，只见一切都既现代又结实：墙上贴着明亮的雏菊图案的壁纸，地上镶着拼花地板，热水管在角落里自顾自地咕噜咕噜轻笑，我的被褥已经为过夜掀开了，那张另一张床——
+可那天夜里，打台球或打桥牌，或任何形式的消遣，也同样不可能。我唯一的救赎似乎在于埋头苦干，于是晚餐后不久我便回到自己房间（好做我第一次真正对抗恐惧的还击），稳稳当当地坐下来，要校对几个钟头的校样——这是一桩卑微而单调的活计，却是必需的，而且要占去全部的注意力。但首先我把房间里里外外仔细看了一遍，好叫自己安心，只见一切都既现代又结实：墙上贴着明亮的雏菊图案的壁纸，地上镶着拼花地板，热水管在角落里自顾自地咕噜咕噜轻笑，我的被褥已经为过夜掀开了，另一张床——
 
 电灯亮得刺眼，我觉得那枕头的下半部分和床单的上端似乎有一处奇特的污渍，像是影子，轮廓分明又耐人寻味，一时间我又一次站在那里，被一种无名的恐惧扼住了喉咙。随后我鼓起勇气，走上前去仔细看。我又伸手去摸；床单上有那污渍或影子的地方，摸着是潮的，枕头也是如此。于是我想起来了：晚饭前我把几件湿衣服扔在了这张床上。无疑便是这个缘故。这一极其简单的对恐惧的消解让我壮了胆，便坐下来开始看校样。可我方才那一瞬间之所以害怕，是因为那污渍看起来并不像是被水浸湿的亚麻布那种发灰的样子。
 
@@ -186,7 +178,7 @@ I closed my door quietly, as one does at night when the house is silent, and sat
 So far I had read when without warning the electric light went out, and I was left in, what seemed for the moment, absolute darkness. And again I knew I was not alone, and I knew now who it was who was with me in the room.
 
 ===Chinese===
-现在，为安慰那些容易害怕的读者，我可以立刻声明，我丝毫算不上勇敢，可那种恐惧——老天知道——虽是实实在在的，却又如此有趣，以至于好奇心压过了它。我在那张另一张床边站了一会儿，半有意识地擦了擦刚才摸过那污渍的手，因为那触感——尽管我一直对自己说那不过是我放在那儿的湿大衣上化了的雪——是不舒服的、不洁的。除此之外我别无感觉，因为在未知与或许可怕的事物面前，好奇心——我们所具有的最强烈的本能之一——占了上风。于是，我颇有些急切地想回自己的房间，便跑下楼去拿那包纸。柜台那儿还亮着灯，那位敏感者，我猜是值夜班，正坐在那儿打盹。我进去并没有惊动他，因为我穿着无声的毡底拖鞋，一眼便看见我要找的那包纸，便拿了它，仍旧没把他弄醒。这不知怎的给了我几分胆量。不管怎么说，那敏感者能在他的硬椅子上睡着；那张空床上的住客今夜并没有在召唤他。
+现在，为安慰那些容易害怕的读者，我可以立刻声明，我丝毫算不上勇敢，可那种恐惧——老天知道——虽是实实在在的，却又如此有趣，以至于好奇心压过了它。我在另一张床边站了一会儿，半有意识地擦了擦刚才摸过那污渍的手，因为那触感——尽管我一直对自己说那不过是我放在那儿的湿大衣上化了的雪——是不舒服的、不洁的。除此之外我别无感觉，因为在未知与或许可怕的事物面前，好奇心——我们所具有的最强烈的本能之一——占了上风。于是，我颇有些急切地想回自己的房间，便跑下楼去拿那包纸。柜台那儿还亮着灯，那位敏感者，我猜是值夜班，正坐在那儿打盹。我进去并没有惊动他，因为我穿着无声的毡底拖鞋，一眼便看见我要找的那包纸，便拿了它，仍旧没把他弄醒。这不知怎的给了我几分胆量。不管怎么说，那敏感者能在他的硬椅子上睡着；那张空床上的住客今夜并没有在召唤他。
 
 我轻轻带上门——夜里万籁俱寂时人都是这样关门的——便立刻坐下，拆开那包纸，要了结我的工作。那包纸用一张旧报纸裹着，我正对付着捆它的最后一截绳子，有几个字眼忽然攫住了我的视线。报纸顶上的日期也攫住了我的视线，一个将近一年前的日期，或者，说准确些，是五十一个星期前的日期。那是一份美国报纸，它所记载的是这桩事：
 
@@ -216,15 +208,11 @@ The impotent paralysis of cold terror was still on me. Once I tried to speak and
 
 「看在上帝的份上进来吧；我和它单独在一起。」
 
----
-
 ===Original===
 There was the click of a turned door-handle, and as suddenly as it had gone out a few seconds before, the electric light came back again, and the room was in full illumination. I saw a face peer round the corner of the door, but it was at another face I looked, the face of a man sallow and shrunken, who lay in the other bed, staring at me with glazed eyes. He lay high in bed, and his throat was cut from ear to ear; and the lower part of the pillow was soaked in blood, and the sheet streamed with it.
 
 ===Chinese===
-门把手一拧，咔嗒一响，电灯像几秒钟前熄灭时那样突如其来地又亮了起来，满室通明。我看见一张脸从门角后面探出来张望，可我看的是另一张脸——一个蜡黄、干瘪的男人的脸，他躺在那张另一张床上，瞪着呆滞的双眼盯着我。他在床上高高地躺着，喉咙从耳到耳被割开了；枕头的下半截浸透了血，床单也淌满了血。
-
----
+门把手一拧，咔嗒一响，电灯像几秒钟前熄灭时那样突如其来地又亮了起来，满室通明。我看见一张脸从门角后面探出来张望，可我看的是另一张脸——一个蜡黄、干瘪的男人的脸，他躺在另一张床上，瞪着呆滞的双眼盯着我。他在床上高高地躺着，喉咙从耳到耳被割开了；枕头的下半截浸透了血，床单也淌满了血。
 
 ===Original===
 Then suddenly that hideous vision vanished, and there was only a sleepy-eyed waiter looking into the room. But below the sleepiness terror was awake, and his voice shook when he spoke.

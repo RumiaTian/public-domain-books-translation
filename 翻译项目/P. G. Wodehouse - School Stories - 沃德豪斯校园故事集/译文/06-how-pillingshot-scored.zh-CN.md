@@ -234,7 +234,8 @@ Pillingshot had just finished toasting the muffins, when the door opened, and Ve
 “Take a seat,” said Scott. “I attribute my entire success in life to the fact that I never find it too hot to eat muffins. Do you know Pillingshot? One of the hottest fieldsmen in the School. At least, he was just now. He’s probably cooled off since then. Venables—Pillingshot, and vice versa. Buck up with the tea, Pillingshot. What, ready? Good man. Now we might almost begin.”
 
 ===Chinese===
-皮林肖特刚把松饼烤好，门开了，米尔维尔家（Merevale's）的维纳布尔斯（Venables）踱了进来。
+
+皮林肖特刚把松饼烤好，门开了，梅雷维尔家（Merevale's）的维纳布尔斯（Venables）踱了进来。
 
 「我想我听见你提过今天下午吃茶点来着，斯科特，」维纳布尔斯说。「我抱着撞撞运气的念头进来瞧瞧。我的老天，老兄！居然在这个时节吃松饼！你可知道阴凉处温度计标着几度？」
 
@@ -278,11 +279,10 @@ Then Pillingshot had an idea—a great, luminous idea.
 “Rather *not*,” said Pillingshot. “Not much.”
 
 ===Chinese===
+
 「行啊，」维纳布尔斯说，「我看不出你有什么去不得的道理。我们得赶车站 8 点 14 分那班火车。你可别误了车什么的。」
 
 「万万*不*会，」皮林肖特说。「半点儿也不会。」
-
----
 
 ===Original===
 On Saturday morning, at exactly 9:15, Mr. Mellish distributed the Livy papers. When he arrived at Pillingshot’s seat and found it empty, an expression passed over his face like unto that of the baffled villain in transpontine melodrama.

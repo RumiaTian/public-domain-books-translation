@@ -40,7 +40,7 @@ And so Old Robert sipped the burned ale of his own experimenting and smiled into
 Even his aged mother, Gwenliana, here beside him, shivering to the fire as though the very wind sounds about the house called in the cold to her, was not so judged incompetent. In the cottages there was a little fear of her and a great respect. Any day when she sat in the garden holding her necromantic court, you might see some farm lad blushing and hugging his hat across his chest while he listened to Gwenliana’s magic. For many years, now, she had been practicing the second sight and taking pride in it. And though the family knew her prophecies to be whole guesses whose shrewdness grew less sharp with her years, they listened to her with respect, and simulated awe, and asked of her the location of lost things. When, after one of her mystic recitations, the scissors were not discovered under the second board of the shed floor, they pretended to find them there anyway, for, had she lost the robe of augury, there would have remained only a little wrinkled old woman soon to die.
 
 ===Chinese===
-就连他年迈的母亲格温莉安娜（Gwenliana），此刻坐在他身旁，对着炉火瑟缩发抖，仿佛屋外风声中裹挟的寒意正冲着她喊——也未被视作无能之辈。乡间的茅屋里，人们对她既有些惧怕，又满含敬意。不论哪一天，只要她坐在园中开设她那招魂问卜的"法庭"，你总能看见某个农庄小子涨红了脸，把帽子紧紧抱在胸前，听格温莉安娜施术作法。多年以来，她一直修习着"第二视觉"（second sight）并以此为傲。尽管一家人心里清楚，她的预言全凭臆测，而其精明又随着年岁一年年钝拙下去，他们仍带着敬意听她说话，佯装敬畏，并向她求问失物落在何处。当她在一次神乎其神的诵念之后，剪刀并没有在棚屋地板第二块板下被找到时，他们照样装作在那儿找着了——因为，一旦她褪去了占卜的法袍，剩下的便只是一个满脸皱纹、行将就木的小老太婆罢了。
+就连他年迈的母亲格温莉安娜（Gwenliana），此刻坐在他身旁，对着炉火瑟缩发抖，仿佛屋外风声中裹挟的寒意正冲着她喊——也未被视作无能之辈。乡间的茅屋里，人们对她既有些惧怕，又满含敬意。不论哪一天，只要她坐在园中开设她那招魂问卜的“法庭”，你总能看见某个农庄小子涨红了脸，把帽子紧紧抱在胸前，听格温莉安娜施术作法。多年以来，她一直修习着“第二视觉”（second sight）并以此为傲。尽管一家人心里清楚，她的预言全凭臆测，而其精明又随着年岁一年年钝拙下去，他们仍带着敬意听她说话，佯装敬畏，并向她求问失物落在何处。当她在一次神乎其神的诵念之后，剪刀并没有在棚屋地板第二块板下被找到时，他们照样装作在那儿找着了——因为，一旦她褪去了占卜的法袍，剩下的便只是一个满脸皱纹、行将就木的小老太婆罢了。
 
 ===Original===
 This play of claque to a simpleton was a harsh tax on the convictions of Mother Morgan. It outraged her nature, for she was one who had, apparently, come into the world to be a scourge to all foolishness. Such matters as had so obviously no connection either with the church or with the prices of things were plainly nonsense.
@@ -50,7 +50,7 @@ Old Robert had loved his wife so well and so long that he could think sharp thin
 ===Chinese===
 给一个老糊涂捧场作托，这对摩根母亲（Mother Morgan）的信念是一笔沉重的捐税。这等事戕害她的天性，因为她这个人，看样子是生来就要做一切蠢事的鞭笞者的。凡是与教堂或物价明显毫无干系的事，一概都是胡说八道。
 
-老罗伯特爱妻子爱得如此之深、如此之久，以至于他能想她那些刻薄事，而这些念头丝毫伤不了他的情分。今天下午她回到家，为了一双本就不想要的鞋的价钱大发雷霆，他那时便思忖："她这一生就像一本挤满惊天大事的书。每一天，她都要攀上某桩了不起的高潮之巅——而那高潮无非关乎纽扣，或邻居家的婚事。我想，当真正的悲剧降临到她头上时，她会看不见的，被她那一带蚂蚁堆挡住了视线。或许这也是一种福气，"他想，随即又想——"我倒要看看，她会把国王驾崩和丢了一头红毛猪崽哪件事看得更重。"
+老罗伯特爱妻子爱得如此之深、如此之久，以至于他能想她那些刻薄事，而这些念头丝毫伤不了他的情分。今天下午她回到家，为了一双本就不想要的鞋的价钱大发雷霆，他那时便思忖：“她这一生就像一本挤满惊天大事的书。每一天，她都要攀上某桩了不起的高潮之巅——而那高潮无非关乎纽扣，或邻居家的婚事。我想，当真正的悲剧降临到她头上时，她会看不见的，被她那一带蚂蚁堆挡住了视线。或许这也是一种福气，”他想，随即又想——“我倒要看看，她会把国王驾崩和丢了一头红毛猪崽哪件事看得更重。”
 
 ===Original===
 Mother Morgan was too busy with the day itself to be bothered with the foolishness of abstractions. Someone in the family had to be practical or the thatch would blow away—and what could you expect of a pack of dreamers like Robert and Gwenliana and her son Henry? She loved her husband with a queer mixture of pity and contempt born of his failings and his goodness.
@@ -64,7 +64,7 @@ She had fed them and trimmed the lamp. Breakfast was on the fire. Now she search
 
 至于她的儿子、年轻的亨利，她简直当作神明来敬奉——当然，她绝不能信他会知道哪怕一星半点什么东西对他有益、什么有益他的健康。而这一家人全都爱摩根母亲、怕她、又总是碍她的事。
 
-她已经喂饱了众人，又剪过灯芯。早饭挂在炉火上。此刻她四处找着什么活计来缝补，仿佛她不是一有什么破绽就立刻补上似的。在她这般搜罗忙碌的当口，她忽然顿住，犀利地瞥了年轻的亨利一眼。那是种又严厉又疼爱的目光，分明在说："我说，他那样趴在地上，该不会要着凉吧。"亨利扭动了一下身子，心里犯嘀咕：今天下午自己又有哪桩事忘了做。可她立刻抄起一块抹布去掸灰了，孩子这才放了心。
+她已经喂饱了众人，又剪过灯芯。早饭挂在炉火上。此刻她四处找着什么活计来缝补，仿佛她不是一有什么破绽就立刻补上似的。在她这般搜罗忙碌的当口，她忽然顿住，犀利地瞥了年轻的亨利一眼。那是种又严厉又疼爱的目光，分明在说：“我说，他那样趴在地上，该不会要着凉吧。”亨利扭动了一下身子，心里犯嘀咕：今天下午自己又有哪桩事忘了做。可她立刻抄起一块抹布去掸灰了，孩子这才放了心。
 
 ===Original===
 He lay propped on one elbow and stared past the fire into his thoughts. The long gray afternoon, piercing to this mysterious night, had called up strong yearnings in him, the seeds of which were planted months before. It was a desire for a thing he could not name. Perhaps the same force moved him which collected the birds into exploring parties and made the animals nervously sniff upwind for the scent of winter.
@@ -78,9 +78,9 @@ Henry, if you considered his face, drew from his parents almost equally. His che
 ===Chinese===
 他一手撑着身子侧卧着，目光越过炉火，凝视进自己的思绪里。漫长的灰色午后，一路刺透进这神秘的夜晚，在他心中唤起了一股强烈的向往——那向往的种子，几个月前就埋下了。那是对一种他叫不出名字的东西的渴求。驱动他的，或许正是那同一股力量：它把鸟儿集合为一支支探险队，又让走兽们紧张地逆风嗅探冬日的气息。
 
-这天夜里，年轻的亨利意识到：自己已经乏味地活了十五年，竟没干成过一桩像样的大事。倘若他母亲知道他这心思，准会说："他在长个儿呢。"
+这天夜里，年轻的亨利意识到：自己已经乏味地活了十五年，竟没干成过一桩像样的大事。倘若他母亲知道他这心思，准会说：“他在长个儿呢。”
 
-而他父亲会跟着她附和一句："是啊，这孩子在长大。"但这两个人的"长大"，彼此谁也不懂对方是什么意思。
+而他父亲会跟着她附和一句：“是啊，这孩子在长大。”但这两个人的“长大”，彼此谁也不懂对方是什么意思。
 
 亨利这张脸，细看之下，几乎从他双亲那里各承其半。他的颧骨又高又硬，下巴结实，上唇短而薄，像他母亲。但那感性丰润的下唇、那挺拔的鼻梁、那双眺望着梦境的眼睛，又都是老罗伯特的相貌；那一头浓密粗硬、紧贴头皮盘成黑弹簧似的头发，也是他的。只是罗伯特那张脸上满是彻底的优柔寡断，而亨利脸上却有满满当当的果决——只要他能找到一件值得他下决断的事。火前坐着这么三个人：罗伯特、格温莉安娜和年轻的亨利——他们的目光都越过四壁，望见无形无体的东西——望进夜色里去寻那些鬼魂。
 
@@ -98,7 +98,7 @@ Such was her method. She poked a large fire to make it smaller, and, when it die
 
 屋里很静，只有炉火毕剥的声响，和茅草被风掀动的窸窣声。炉膛上一根木柴裂了开来，缝隙里蹿出一缕细细的火苗，绕着那口黑铁水壶蜷卷，像一朵火焰的花。这时母亲一阵风似的扑到壁炉前。
 
-"罗伯特，你就从来没留神过这炉火。你该时不时拿拨火棍捅一捅它。"
+“罗伯特，你就从来没留神过这炉火。你该时不时拿拨火棍捅一捅它。”
 
 她的法子就是这样。她把一大炉火捅得小下去，等火快灭了，她又猛烈地搅动余烬，好把火苗重新救回来。
 
@@ -120,17 +120,17 @@ A look of complete relief came into the face of the wayfarer. He might have been
 ===Chinese===
 大路上传来一阵隐隐的脚步声——那声响可能是风，也可能是那些看不见的行走之物。脚步声越来越响，然后在门前停了下来，接着是一阵怯生生的叩门声。
 
-"进来！"罗伯特喊了一声。门轻轻地开了，一个佝偻而衰弱的男人站在那里，背靠着漆黑的夜被火光照见，一双眼睛像微弱的火苗。他在门槛上迟疑了一下，仿佛拿不定主意，但片刻之后便走进了屋，用一种古怪、嘎嘎作响的声音问道：
+“进来！”罗伯特喊了一声。门轻轻地开了，一个佝偻而衰弱的男人站在那里，背靠着漆黑的夜被火光照见，一双眼睛像微弱的火苗。他在门槛上迟疑了一下，仿佛拿不定主意，但片刻之后便走进了屋，用一种古怪、嘎嘎作响的声音问道：
 
-"你该还认得我吧，罗伯特·摩根？你认不认得这个在外头漂了这么久的人？"他的话里带着恳求。
+“你该还认得我吧，罗伯特·摩根？你认不认得这个在外头漂了这么久的人？”他的话里带着恳求。
 
 罗伯特在那张干瘪的脸上搜寻着。
 
-"认得你？"他说，"我倒想不——慢着！——是达菲德（Dafydd）吗？我们家那个几年前出海去了的小长工达菲德？"
+“认得你？”他说，“我倒想不——慢着！——是达菲德（Dafydd）吗？我们家那个几年前出海去了的小长工达菲德？”
 
 那行路人的脸上浮现出彻底释然的神色。他方才仿佛是对罗伯特·摩根使了一道精微而惶恐的试探。这时他轻声笑了起来。
 
-"是达菲德，没错，发财了——还冷得慌。"他末了那句话带着一种眷恋的怅惘，像一阵反复发作的疼痛。
+“是达菲德，没错，发财了——还冷得慌。”他末了那句话带着一种眷恋的怅惘，像一阵反复发作的疼痛。
 
 ===Original===
 Dafydd was gray-white and toughened like a dry hide. The skin of his face was stiff and thick so that he seemed to change expression with slow, conscious effort.
@@ -146,13 +146,13 @@ Young Henry had risen, and now he cried:
 ===Chinese===
 达菲德灰白发青，皮肉粗砺得像一张干硬的生皮。他脸上的皮肤又僵又厚，以至于他像是得费一番缓慢而刻意的气力，才能换一个表情。
 
-"我冷，罗伯特，"他那古怪干涩的声音又响起来，"我好像再也没法暖和过来了。可不管怎么说，我发财了，"——仿佛他巴望着这两件事能彼此抵消——"跟那个他们叫作大个子皮埃尔（Pierre le Grand）的人一块儿发的财。"
+“我冷，罗伯特，”他那古怪干涩的声音又响起来，“我好像再也没法暖和过来了。可不管怎么说，我发财了，”——仿佛他巴望着这两件事能彼此抵消——“跟那个他们叫作大个子皮埃尔（Pierre le Grand）的人一块儿发的财。”
 
 年轻的亨利已经站起身来，这时他嚷道：
 
-"你到底上哪儿去了，伙计——哪儿？"
+“你到底上哪儿去了，伙计——哪儿？”
 
-"哪儿？嗨，我出海去了西印度群岛（the Indies），我就在那儿；去过戈阿夫（Goaves），去过托尔图加（Tortuga）——那意思就是海龟——还去了牙买加（Jamaica），钻进伊斯帕尼奥拉（Hispaniola）的密林里猎牛。那些地方我全到过。"
+“哪儿？嗨，我出海去了西印度群岛（the Indies），我就在那儿；去过戈阿夫（Goaves），去过托尔图加（Tortuga）——那意思就是海龟——还去了牙买加（Jamaica），钻进伊斯帕尼奥拉（Hispaniola）的密林里猎牛。那些地方我全到过。”
 
 ===Original===
 “You’ll be sitting down, Dafydd,” Mother Morgan interrupted. She spoke as though he had never been away. “I’ll about getting something warm to drink. Will you look how Henry gobbles you with his eyes, Dafydd? Like as not he’ll be wanting to go to the Indies, too.” To her, the words were a pleasant idiocy.
@@ -166,7 +166,7 @@ Old Robert watched the door close behind his wife, then settled himself with tur
 “Now, Dafydd,” he said, and peered smiling into the fire, while Henry, kneeling on the floor, gazed with awe at this mortal who held the very distances in his palm.
 
 ===Chinese===
-"你坐下吧，达菲德，"摩根母亲打断他。她说起话来就仿佛他从未离开过似的，"我去给你们弄点热乎的喝的。你瞧亨利那双眼睛，恨不能一口把你吞了，达菲德？弄不好他也想去西印度群岛呢。"在她听来，这话不过是一句顺口的傻话。
+“你坐下吧，达菲德，”摩根母亲打断他。她说起话来就仿佛他从未离开过似的，“我去给你们弄点热乎的喝的。你瞧亨利那双眼睛，恨不能一口把你吞了，达菲德？弄不好他也想去西印度群岛呢。”在她听来，这话不过是一句顺口的傻话。
 
 达菲德沉默着，可他看上去正强忍着一股想说话的冲动。摩根母亲叫他害怕，一如他还是个黄毛小长工时那样怕她。老罗伯特看出了他的局促，母亲似乎也察觉了——她把一杯冒着热气的饮料塞进他手里，便离开了房间。
 
@@ -174,7 +174,7 @@ Old Robert watched the door close behind his wife, then settled himself with tur
 
 老罗伯特望着门在妻子身后合上，然后像一条狗找窝那样，转了几下身子，安顿下来。
 
-"好了，达菲德，"他说着，含笑向炉火里窥去，而亨利跪在地上，满怀敬畏地望着这个把万里之遥都攥在掌心里的凡人。
+“好了，达菲德，”他说着，含笑向炉火里窥去，而亨利跪在地上，满怀敬畏地望着这个把万里之遥都攥在掌心里的凡人。
 
 ===Original===
 “Well, Robert—it’s about the green jungle I wanted to tell and the brown Indians that live in it, and about him they call Pierre le Grand. But, Robert, there’s something gone out of me like a little winking light. I used to lie on the deck of ships at night and think and think how I’d talk and boast when only I came home again—but it’s more like a child, I am, come home to cry. Can you understand that, Robert? Can you understand that at all?” He was leaning forward eagerly.
@@ -184,11 +184,11 @@ Old Robert watched the door close behind his wife, then settled himself with tur
 “Some we pushed into the sea with their breast plates shining and shimmering as they went down—grand Spanish soldiers and bubbles coming out of their mouths. You can see deep into the water there.” Dafydd ceased and looked at the floor.
 
 ===Chinese===
-"哎，罗伯特——我本想跟你讲讲那片绿色的丛林，讲讲住在里头的棕色印第安人，还有那个他们叫作大个子皮埃尔的人。可是，罗伯特，我身上有个什么东西已经熄了，像一盏一眨一眨的小灯。我过去常在夜里躺在甲板上，一遍又一遍地想：等我哪天回到家，要怎么夸口、怎么吹牛——可我现在倒更像个孩子，回到家来哭鼻子。你能明白这个吗，罗伯特？你到底能不能明白？"他急切地把身子探向前。
+“哎，罗伯特——我本想跟你讲讲那片绿色的丛林，讲讲住在里头的棕色印第安人，还有那个他们叫作大个子皮埃尔的人。可是，罗伯特，我身上有个什么东西已经熄了，像一盏一眨一眨的小灯。我过去常在夜里躺在甲板上，一遍又一遍地想：等我哪天回到家，要怎么夸口、怎么吹牛——可我现在倒更像个孩子，回到家来哭鼻子。你能明白这个吗，罗伯特？你到底能不能明白？”他急切地把身子探向前。
 
-"我跟你说。我们夺了那种他们叫做西班牙大帆船（galleon）的高大板船——而我们手里只有手枪，还有他们用来在丛林里开路的那种长刀。我们一共二十四个人——才二十四个人，还衣衫褴褛——可是，罗伯特，我们就用那些长刀，干下了骇人的勾当。一个当过长工的人干出这种事来，再去回想它们，实在不是滋味。有一位挺体面的船长——我们在杀他之前，先把他拇指朝上吊了起来。我也不知道我们为什么这么干；我动手了，可我不知道为什么。有人说他是该死的天主教徒（Papist），可话说回来，我想大个子皮埃尔自己也是。
+“我跟你说。我们夺了那种他们叫做西班牙大帆船（galleon）的高大板船——而我们手里只有手枪，还有他们用来在丛林里开路的那种长刀。我们一共二十四个人——才二十四个人，还衣衫褴褛——可是，罗伯特，我们就用那些长刀，干下了骇人的勾当。一个当过长工的人干出这种事来，再去回想它们，实在不是滋味。有一位挺体面的船长——我们在杀他之前，先把他拇指朝上吊了起来。我也不知道我们为什么这么干；我动手了，可我不知道为什么。有人说他是该死的天主教徒（Papist），可话说回来，我想大个子皮埃尔自己也是。
 
-"我们把他们有些人推进海里，胸甲沉下去时闪闪发亮、波光粼粼——堂堂的西班牙兵，嘴里直冒气泡。在那儿的水里，你能望进去很深。"达菲德住了口，低头看地板。
+“我们把他们有些人推进海里，胸甲沉下去时闪闪发亮、波光粼粼——堂堂的西班牙兵，嘴里直冒气泡。在那儿的水里，你能望进去很深。”达菲德住了口，低头看地板。
 
 ===Original===
 “You see, I don’t want to be hurting you with these things, Robert, but it’s like something alive hidden in my chest under my ribs, and it’s biting and scratching to get out of me. I’m rich of the venturing sure, but most times that doesn’t seem enough; I’m richer, maybe, than your own brother, Sir Edward.”
@@ -204,17 +204,17 @@ Robert was smiling with tightened lips. Now and then his eyes wandered to the bo
 “It was only a little scratch of an arrow—you could hardly see it; but it’ll be killing me before years, I guess. There’s other things in me, Robert. Even the humans are poisonous, and a song the sailors sing about that.”
 
 ===Chinese===
-"你明白，罗伯特，我并不想拿这些事来刺痛你，可它就像个活的东西，藏在我胸口肋骨底下，又咬又抓地要钻出来。我这趟闯荡是赚了钱，这没错，可大多数时候，光有钱好像还不够；我也许比你那位亲兄弟爱德华·摩根爵士（Sir Edward）还阔气。"
+“你明白，罗伯特，我并不想拿这些事来刺痛你，可它就像个活的东西，藏在我胸口肋骨底下，又咬又抓地要钻出来。我这趟闯荡是赚了钱，这没错，可大多数时候，光有钱好像还不够；我也许比你那位亲兄弟爱德华·摩根爵士（Sir Edward）还阔气。”
 
 罗伯特紧抿着嘴唇微笑。他的目光偶尔溜到那跪在炉前的孩子身上。亨利全身紧绷地听着，贪婪地吞咽着这些话。罗伯特开口时，避开了达菲德的眼睛。
 
-"是你的灵魂在压着你，"他说，"你明天一早最好找牧师谈一谈——谈什么，我可不知道。"
+“是你的灵魂在压着你，”他说，“你明天一早最好找牧师谈一谈——谈什么，我可不知道。”
 
-"不，不；根本不是我的灵魂，"达菲德急忙接下去，"那灵魂，人一到西印度群岛头一件事就漏光了，只在原来待的地方留下一种干瘪、萎缩的感觉。根本不是我的灵魂；是我身上的毒，在我血里，在我脑子里。罗伯特，它正把我像只陈年橘子那样干瘪下去。那些爬的东西，夜里飞到你火堆旁来的小飞兽，还有那些硕大惨白的花，全都带毒。它们对一个汉子能做出可怕的事来。这会儿我血管里流的血，就像一根根冷针在滑动，尽管我面前烧着好端端的一炉火。这一切——全都——都因为丛林那阴湿的呼吸。你没法在里面睡，没法在里面躺，没法在里面活——它总要朝着你呼吸，把你一点点耗干。
+“不，不；根本不是我的灵魂，”达菲德急忙接下去，“那灵魂，人一到西印度群岛头一件事就漏光了，只在原来待的地方留下一种干瘪、萎缩的感觉。根本不是我的灵魂；是我身上的毒，在我血里，在我脑子里。罗伯特，它正把我像只陈年橘子那样干瘪下去。那些爬的东西，夜里飞到你火堆旁来的小飞兽，还有那些硕大惨白的花，全都带毒。它们对一个汉子能做出可怕的事来。这会儿我血管里流的血，就像一根根冷针在滑动，尽管我面前烧着好端端的一炉火。这一切——全都——都因为丛林那阴湿的呼吸。你没法在里面睡，没法在里面躺，没法在里面活——它总要朝着你呼吸，把你一点点耗干。
 
-"还有那些棕色印第安人——嗳，你瞧！"他捋起袖子，罗伯特嫌恶地挥手，示意他把胳膊上那溃烂着的、惨白骇人的东西遮起来。
+“还有那些棕色印第安人——嗳，你瞧！”他捋起袖子，罗伯特嫌恶地挥手，示意他把胳膊上那溃烂着的、惨白骇人的东西遮起来。
 
-"那不过是一支箭擦的一道小口子——你几乎都看不见；可我估摸，不出几年它就要了我的命。我身上还有别的名堂呢，罗伯特。连那儿的人都是带毒的，水手们还编了支歌来唱这件事。"
+“那不过是一支箭擦的一道小口子——你几乎都看不见；可我估摸，不出几年它就要了我的命。我身上还有别的名堂呢，罗伯特。连那儿的人都是带毒的，水手们还编了支歌来唱这件事。”
 
 ===Original===
 Now young Henry started up excitedly.
@@ -230,13 +230,13 @@ Now young Henry started up excitedly.
 ===Chinese===
 这时年轻的亨利激动地一跃而起。
 
-"可那些印第安人，"他嚷道，"那些印第安人和他们的箭！跟我讲讲他们！他们常打仗吗？他们长什么样？"
+“可那些印第安人，”他嚷道，“那些印第安人和他们的箭！跟我讲讲他们！他们常打仗吗？他们长什么样？”
 
-"打仗？"达菲德说，"嗯，他们总是打仗；为打仗里头那股子乐子打。他们不打西班牙人的时候，就自相残杀。他们身段柔韧得像蛇，又快又静，棕褐得像雪貂；还没等你来得及放一枪，他们就能钻得无影无踪，简直邪门。
+“打仗？”达菲德说，“嗯，他们总是打仗；为打仗里头那股子乐子打。他们不打西班牙人的时候，就自相残杀。他们身段柔韧得像蛇，又快又静，棕褐得像雪貂；还没等你来得及放一枪，他们就能钻得无影无踪，简直邪门。
 
-"可他们是个又勇猛又强壮的民族，怕的只有两样东西——狗和奴役。"达菲德整个人沉进了他的故事里。"哎，孩子，你能想得到吗——要是有个人在一场小冲突里被活捉了，他们会怎么整治他？他们拿丛林里那种长刺，从他头顶插到脚趾，每一根刺的粗头都团着一团像羊毛似的绒絮。然后那可怜的俘虏站在一圈赤身裸体的野人中间，他们点燃那些绒絮。哪个印第安人要是被这样当火把烧着的时候不开口唱歌，就要挨咒骂，被唤作懦夫。你说，你能想象哪个白人也能一边被烧、一边唱着歌吗？
+“可他们是个又勇猛又强壮的民族，怕的只有两样东西——狗和奴役。”达菲德整个人沉进了他的故事里。“哎，孩子，你能想得到吗——要是有个人在一场小冲突里被活捉了，他们会怎么整治他？他们拿丛林里那种长刺，从他头顶插到脚趾，每一根刺的粗头都团着一团像羊毛似的绒絮。然后那可怜的俘虏站在一圈赤身裸体的野人中间，他们点燃那些绒絮。哪个印第安人要是被这样当火把烧着的时候不开口唱歌，就要挨咒骂，被唤作懦夫。你说，你能想象哪个白人也能一边被烧、一边唱着歌吗？
 
-"不过他们怕狗，因为西班牙人抓壮丁下矿做奴隶时，放巨型獒犬来猎捕他们；奴役在他们眼里也是骇人的事。被锁链一个挨一个地拴着，送进潮湿的泥土底下，年复一年，年压着年，直到染上湿热的疟疾死掉——他们宁可去那燃烧的刺下唱歌，死在火焰里。"
+“不过他们怕狗，因为西班牙人抓壮丁下矿做奴隶时，放巨型獒犬来猎捕他们；奴役在他们眼里也是骇人的事。被锁链一个挨一个地拴着，送进潮湿的泥土底下，年复一年，年压着年，直到染上湿热的疟疾死掉——他们宁可去那燃烧的刺下唱歌，死在火焰里。”
 
 ===Original===
 He paused and stretched his thin hands into the fireplace until they were nearly touching the blaze. The light which had come into his eyes as he talked died out again.
@@ -248,9 +248,9 @@ He paused and stretched his thin hands into the fireplace until they were nearly
 ===Chinese===
 他停了下来，把那双瘦手伸进壁炉里，几乎触到火苗。他说话时眼里亮起的那点光，又重新灭了下去。
 
-"唉，我累了，罗伯特——累极了，"他叹息道，"但在睡前我还有一件事想跟你说。说出来也许能让我好受些，也许我能把它讲出口，然后这一个晚上就把它忘了。我必须回到那鬼地方去。我再也离不开那丛林了，因为它那滚烫的气息已经缠上了我。在这儿，在我出生的地方，我直打哆嗦、冻得发僵。不出一个月我就会死的。这道我玩耍过、长大过、劳作过的山谷，已经把我当作一件肮脏、滚烫的东西驱逐出去了。它用寒冷来清洗自己，把我洗掉。
+“唉，我累了，罗伯特——累极了，”他叹息道，“但在睡前我还有一件事想跟你说。说出来也许能让我好受些，也许我能把它讲出口，然后这一个晚上就把它忘了。我必须回到那鬼地方去。我再也离不开那丛林了，因为它那滚烫的气息已经缠上了我。在这儿，在我出生的地方，我直打哆嗦、冻得发僵。不出一个月我就会死的。这道我玩耍过、长大过、劳作过的山谷，已经把我当作一件肮脏、滚烫的东西驱逐出去了。它用寒冷来清洗自己，把我洗掉。
 
-"现在，你能不能给我一个睡的地方，盖上厚厚的被子，让我这可怜的血还流得动；到早晨我就又上路了。"他停住话头，脸因为疼痛抽动了一下。"我从前是那么喜欢冬天啊。"
+“现在，你能不能给我一个睡的地方，盖上厚厚的被子，让我这可怜的血还流得动；到早晨我就又上路了。”他停住话头，脸因为疼痛抽动了一下。“我从前是那么喜欢冬天啊。”
 
 ===Original===
 Old Robert helped him from the room with a hand under his arm, then came and sat again by the fire. He looked at the boy who lay unmoving on the floor.
@@ -272,19 +272,19 @@ Young Henry considered long.
 ===Chinese===
 老罗伯特伸手在他腋下搀着他送出了房间，然后回来，又坐在炉火旁。他看着那个一动不动躺在地上的孩子。
 
-"你这会儿在想什么呀，儿子？"过了一会儿，他极轻声地问。亨利这才把目光从火光那头的国度里收回来。
+“你这会儿在想什么呀，儿子？”过了一会儿，他极轻声地问。亨利这才把目光从火光那头的国度里收回来。
 
-"我在想，我不久就要走了，父亲。"
+“我在想，我不久就要走了，父亲。”
 
-"我知道，亨利。这一整年漫长的日子，我都看着它在你身上生长，像一棵壮实的树——伦敦也好，几内亚也好，牙买加也好。这本是十五岁的年纪，又正当血气方刚、对新事物的热望缠着你。从前我也见过这道山谷越缩越小，直到最后，我想，它把我闷得有点透不过气来。可是儿子，你不怕那些刀、那些毒药，还有那些印第安人吗？这些东西不叫你害怕吗？"
+“我知道，亨利。这一整年漫长的日子，我都看着它在你身上生长，像一棵壮实的树——伦敦也好，几内亚也好，牙买加也好。这本是十五岁的年纪，又正当血气方刚、对新事物的热望缠着你。从前我也见过这道山谷越缩越小，直到最后，我想，它把我闷得有点透不过气来。可是儿子，你不怕那些刀、那些毒药，还有那些印第安人吗？这些东西不叫你害怕吗？”
 
-"不——怕，"亨利慢吞吞地说。
+“不——怕，”亨利慢吞吞地说。
 
-"当然不怕——又怎么会怕呢？这些字眼对你压根儿没有任何意义。可是达菲德的哀伤，他的伤痛，他那一身病恹恹的可怜身板——这些你不怕吗？你愿意揣着这样一颗心，压得沉甸甸地在世上走来走去吗？"
+“当然不怕——又怎么会怕呢？这些字眼对你压根儿没有任何意义。可是达菲德的哀伤，他的伤痛，他那一身病恹恹的可怜身板——这些你不怕吗？你愿意揣着这样一颗心，压得沉甸甸地在世上走来走去吗？”
 
 年轻的亨利想了很久。
 
-"我不会变成他那样的，"他终于说，"我会常常回来，为了我血脉的缘故。"
+“我不会变成他那样的，”他终于说，“我会常常回来，为了我血脉的缘故。”
 
 ===Original===
 His father went on smiling valiantly.
@@ -308,21 +308,21 @@ Old Robert sat dreaming in his chair after the boy had gone.
 ===Chinese===
 他父亲强作欢颜地继续笑着。
 
-"你什么时候动身，亨利？你走了，这儿就冷清了。"
+“你什么时候动身，亨利？你走了，这儿就冷清了。”
 
-"嗐，我嘛，现在就走，能走多早就多早，"亨利说；这一刻倒像他是长辈，罗伯特是个小孩子。
+“嗐，我嘛，现在就走，能走多早就多早，”亨利说；这一刻倒像他是长辈，罗伯特是个小孩子。
 
-"亨利，你走之前能不能替我做两件事？今晚你能不能想想——因为你，我将熬过多少个长长的不眠之夜，我那些日子又将多么失落。还有，你能不能记着，你母亲会为你的贴身衣裤、为你灵魂信仰的状况牵肠挂肚多少时辰。这是头一件事，亨利；第二件呢，你明天能不能上峭壁顶上去找老梅林（Merlin），把你就要动身的事告诉他，听听他说些什么？他比你、比我都高明得多。他修习着一种法术，说不定能帮上你。你肯做这两件事吗，儿子？"
+“亨利，你走之前能不能替我做两件事？今晚你能不能想想——因为你，我将熬过多少个长长的不眠之夜，我那些日子又将多么失落。还有，你能不能记着，你母亲会为你的贴身衣裤、为你灵魂信仰的状况牵肠挂肚多少时辰。这是头一件事，亨利；第二件呢，你明天能不能上崩顶上去找老默林（Merlin），把你就要动身的事告诉他，听听他说些什么？他比你、比我都高明得多。他修习着一种法术，说不定能帮上你。你肯做这两件事吗，儿子？”
 
 亨利变得非常难过。
 
-"我愿意留下来，父亲，可是你知道——"
+“我愿意留下来，父亲，可是你知道——”
 
-"是啊，孩子。"罗伯特点头。"我之所以伤心，正因为我知道。我没法生你的气，也没法拦着你不让走，因为我懂。我倒希望能拦下你、抽你一顿鞭子，假装这样就是帮了你。可是去睡吧，亨利，等灯熄了，黑暗围拢上来，你再想啊想啊。"
+“是啊，孩子。”罗伯特点头。“我之所以伤心，正因为我知道。我没法生你的气，也没法拦着你不让走，因为我懂。我倒希望能拦下你、抽你一顿鞭子，假装这样就是帮了你。可是去睡吧，亨利，等灯熄了，黑暗围拢上来，你再想啊想啊。”
 
 孩子走了以后，老罗伯特坐在椅子里出神。
 
-"像我这样的男人，为什么还想要儿子呢？"他纳闷，"想必是因为，在他们那可怜的、被打垮了的灵魂里，他们盼着这些新的人——这些流着他们血的人——能去做那些他们自己不够强壮、不够聪明、也不够勇敢去做的事。这倒像是另一次和生命博弈的机会；像是赌桌上运气输光之后，又拿到一袋新的筹码。也许这孩子正在做的，正是我多年前要是够勇敢就会去做的事。是啊，我想是这道山谷把我闷住了，而我很高兴，我这个儿子居然能翻过群山、大步走遍天下。只是——他不在身边，这儿会寂寞得——很哪。"
+“像我这样的男人，为什么还想要儿子呢？”他纳闷，“想必是因为，在他们那可怜的、被打垮了的灵魂里，他们盼着这些新的人——这些流着他们血的人——能去做那些他们自己不够强壮、不够聪明、也不够勇敢去做的事。这倒像是另一次和生命博弈的机会；像是赌桌上运气输光之后，又拿到一袋新的筹码。也许这孩子正在做的，正是我多年前要是够勇敢就会去做的事。是啊，我想是这道山谷把我闷住了，而我很高兴，我这个儿子居然能翻过群山、大步走遍天下。只是——他不在身边，这儿会寂寞得——很哪。”
 
 ### II / II
 
@@ -340,13 +340,13 @@ She stopped her work to stare at him. “The Indies! But, Robert! Oh, nonsense!�
 ===Chinese===
 第二天上午，老罗伯特很晚才从他的玫瑰园里进来，站在妻子正在扫地的屋里。她不以为然地盯着他手上那层肥沃的泥土。
 
-"他这就要走了，孩子他娘，"罗伯特紧张地说。
+“他这就要走了，孩子他娘，”罗伯特紧张地说。
 
-"谁要走，上哪儿去？"她说话又干脆又利落，手里的活计不停；那把迅捷、爱刨根问底的扫帚，把角落和地板缝里的灰尘一路撵出来，一团一团地赶到明处。
+“谁要走，上哪儿去？”她说话又干脆又利落，手里的活计不停；那把迅捷、爱刨根问底的扫帚，把角落和地板缝里的灰尘一路撵出来，一团一团地赶到明处。
 
-"嗐，亨利呀。他这就要去西印度群岛了。"
+“嗐，亨利呀。他这就要去西印度群岛了。”
 
-她停下活计，瞪着他。"西印度群岛！可是，罗伯特！嗐，胡说八道！"她说完，手里的扫帚挥得更急了。
+她停下活计，瞪着他。“西印度群岛！可是，罗伯特！嗐，胡说八道！”她说完，手里的扫帚挥得更急了。
 
 ===Original===
 “I’ve seen it for long and long growing in him,” Robert went on. “Then Dafydd came with his tales. Henry told me last night that he must go.”
@@ -358,13 +358,13 @@ She stopped her work to stare at him. “The Indies! But, Robert! Oh, nonsense!�
 “But he may not go! He may not!”
 
 ===Chinese===
-"我看着这心思在他心里长了很久、很久，"罗伯特接着说，"后来达菲德带着那些故事来了。亨利昨晚告诉我，他非走不可。"
+“我看着这心思在他心里长了很久、很久，”罗伯特接着说，“后来达菲德带着那些故事来了。亨利昨晚告诉我，他非走不可。”
 
-"他还是个孩子，"摩根母亲厉声道，"他不能去西印度群岛。"
+“他还是个孩子，”摩根母亲厉声道，“他不能去西印度群岛。”
 
-"就在不久前达菲德动身那会儿，这孩子的眼里就有一种渴望，那种渴望永远也填不满——就算他真到了西印度群岛也填不满。孩子他娘，你没注意到吗，他的眼睛总望过群山之外，望向他想要的某个东西？"
+“就在不久前达菲德动身那会儿，这孩子的眼里就有一种渴望，那种渴望永远也填不满——就算他真到了西印度群岛也填不满。孩子他娘，你没注意到吗，他的眼睛总望过群山之外，望向他想要的某个东西？”
 
-"可他不能走！不能！"
+“可他不能走！不能！”
 
 ===Original===
 “Ah, there is no use in it, Mother. A great gulf lies between my son and me, but none at all between me and my son. If I did not know the lean hunger of him so well I might forbid his venturing, and he would run away with anger in his heart for he cannot understand the hunger that’s in me for his staying. It would come to the same thing, anyway.” Robert gathered conviction.
@@ -372,9 +372,9 @@ She stopped her work to stare at him. “The Indies! But, Robert! Oh, nonsense!�
 “There’s a cruel difference between my son and me. I’ve seen it in the years of his growing. For whereas he runs about sticking his finger into pot after pot of cold porridge, grandly confident that each one will prove the pottage of his dreaming, I may not open any kettle, for I believe all porridge to be cold. And so—I imagine great dishes of purple porridge, drenched with dragon’s milk, sugared with a sweetness only to be envisioned. He tests his dreams Mother, and I—God help me!—am afraid to.”
 
 ===Chinese===
-"唉，说这些也没用，孩子他娘。我儿子和我之间隔着一道巨大的鸿沟，可我和我儿子之间却一道也没有。要不是我太清楚他那种干瘦的饥渴，我也许会拦着他不去闯荡，而他便会揣着一腔怒气跑掉——因为他无法理解我盼他留下来的那份饥渴。可到头来结果还不是一样。"罗伯特越说越笃定。
+“唉，说这些也没用，孩子他娘。我儿子和我之间隔着一道巨大的鸿沟，可我和我儿子之间却一道也没有。要不是我太清楚他那种干瘦的饥渴，我也许会拦着他不去闯荡，而他便会揣着一腔怒气跑掉——因为他无法理解我盼他留下来的那份饥渴。可到头来结果还不是一样。”罗伯特越说越笃定。
 
-"我儿子和我之间有一桩残酷的差别。在他一年年长大的这些年里，我看得分明。因为，当他到处乱跑，把手指头伸进一锅又一锅凉粥里，煞有介事地相信每一锅都会是他梦里那一锅时，我却一口锅也不敢揭开——因为我深信所有的粥都是凉的。于是——我便想象出一盘盘紫色的大粥，浇上龙的乳汁，撒上一种只有凭想象才能尝到的甜味。他去试探他的梦，孩子他娘，而我——老天救我吧！——却不敢。"
+“我儿子和我之间有一桩残酷的差别。在他一年年长大的这些年里，我看得分明。因为，当他到处乱跑，把手指头伸进一锅又一锅凉粥里，煞有介事地相信每一锅都会是他梦里那一锅时，我却一口锅也不敢揭开——因为我深信所有的粥都是凉的。于是——我便想象出一盘盘紫色的大粥，浇上龙的乳汁，撒上一种只有凭想象才能尝到的甜味。他去试探他的梦，孩子他娘，而我——老天救我吧！——却不敢。”
 
 ===Original===
 She was becoming impatient with his talking.
@@ -386,9 +386,9 @@ She was becoming impatient with his talking.
 ===Chinese===
 她对他这套喋喋不休渐渐不耐烦起来。
 
-"罗伯特，"她几乎是恼怒地嚷起来，"每逢咱们头上压着什么凶兆啦、急难啦、伤心事啦的时候，你就钻进一堆空话里躲起来。你还有没有点做父亲的责任！这孩子太小了。海那边尽是些可怕的地方，再说冬天也正朝咱们扑过来。他要是染上一场冬天的咳嗽，准得把命送了。你又不是不知道，他脚上一沾湿就要闹病。我说，他不能离开这个农庄——连伦敦都不能去——倘若你说的那双眼睛，真在他脑袋上挨饿的话。
+“罗伯特，”她几乎是恼怒地嚷起来，“每逢咱们头上压着什么凶兆啦、急难啦、伤心事啦的时候，你就钻进一堆空话里躲起来。你还有没有点做父亲的责任！这孩子太小了。海那边尽是些可怕的地方，再说冬天也正朝咱们扑过来。他要是染上一场冬天的咳嗽，准得把命送了。你又不是不知道，他脚上一沾湿就要闹病。我说，他不能离开这个农庄——连伦敦都不能去——倘若你说的那双眼睛，真在他脑袋上挨饿的话。
 
-"你又怎么能知道他会跟什么样的人厮混在一起，听他们胡说八道、学些邪门歪道。我清楚这世上的罪恶。牧师不是几乎每个安息日都提起吗——他把那些叫作'陷阱和网罗'，你听见没有？它们也就是这样。可你倒好，站在这儿，满不在乎地扯什么紫色麦粥的浑话，明明你该做点什么才是。你必须拦下他。"
+“你又怎么能知道他会跟什么样的人厮混在一起，听他们胡说八道、学些邪门歪道。我清楚这世上的罪恶。牧师不是几乎每个安息日都提起吗——他把那些叫作‘陷阱和网罗’，你听见没有？它们也就是这样。可你倒好，站在这儿，满不在乎地扯什么紫色麦粥的浑话，明明你该做点什么才是。你必须拦下他。”
 
 ===Original===
 But Robert answered her impatiently.
@@ -404,16 +404,13 @@ Mother Morgan said, “Nonsense!” and went back to her work. She would dissolv
 ===Chinese===
 可罗伯特不耐烦地回敬她。
 
-"在你眼里，他不过是个还得逼着每晚祷告、下地还得套件外衣的小娃娃。你可没像我那样，摸到他那副钢打一般精光的本性。是啊，在你看来，他下巴那样又快又硬地一绷，不过是个犟孩子一时的拗劲。可我清楚；我毫不乐意地告诉你：咱们这个儿子将来会是个了不起的人物，因为——唉——因为他并不怎么聪明。他一次只看得见一个欲望。我说他试探自己的梦；他会用他那股子不屈不挠的意志之箭，把每一个梦都射杀掉。这孩子要射什么靶，就能射中什么靶；因为他脑子里容不下任何旁人的念头、任何旁人的道理，只有他自己的。我为他将来的伟大而难过，是因为梅林曾说起过的一件事。孩子他娘，你得看看他那花岗岩似的下巴颏，还有他那个一咬紧腮帮子就能把脸颊肌肉绷得鼓起来的本事。"
+“在你眼里，他不过是个还得逼着每晚祷告、下地还得套件外衣的小娃娃。你可没像我那样，摸到他那副钢打一般精光的本性。是啊，在你看来，他下巴那样又快又硬地一绷，不过是个犟孩子一时的拗劲。可我清楚；我毫不乐意地告诉你：咱们这个儿子将来会是个了不起的人物，因为——唉——因为他并不怎么聪明。他一次只看得见一个欲望。我说他试探自己的梦；他会用他那股子不屈不挠的意志之箭，把每一个梦都射杀掉。这孩子要射什么靶，就能射中什么靶；因为他脑子里容不下任何旁人的念头、任何旁人的道理，只有他自己的。我为他将来的伟大而难过，是因为默林曾说起过的一件事。孩子他娘，你得看看他那花岗岩似的下巴颏，还有他那个一咬紧腮帮子就能把脸颊肌肉绷得鼓起来的本事。”
 
-"他不能走，"她斩钉截铁地说，把嘴唇紧紧抿成一条线。
+“他不能走，”她斩钉截铁地说，把嘴唇紧紧抿成一条线。
 
-"你瞧，孩子他娘，"罗伯特接着说，"你自己倒有点像亨利——你从来不承认除了你自己的想法之外，还有别的念头存在。可我还是不会拦他走，因为我不能让他怀里揣着面包和奶酪、心里揣着一腔受了委屈的冤屈，偷偷摸进那孤零零的黑夜里去。我准他走。不仅如此，他要愿意，我还帮他走。那么，要是我错看了我这儿子，他就会灰溜溜地溜回来，提心吊胆地盼着谁也别提他那桩怯懦的事。"
+“你瞧，孩子他娘，”罗伯特接着说，“你自己倒有点像亨利——你从来不承认除了你自己的想法之外，还有别的念头存在。可我还是不会拦他走，因为我不能让他怀里揣着面包和奶酪、心里揣着一腔受了委屈的冤屈，偷偷摸进那孤零零的黑夜里去。我准他走。不仅如此，他要愿意，我还帮他走。那么，要是我错看了我这儿子，他就会灰溜溜地溜回来，提心吊胆地盼着谁也别提他那桩怯懦的事。”
 
-摩根母亲说了一句"胡说！"便回去干活了。她要靠不信来把这件事化掉。唉，她用那份将信将疑，把千万件事都打发进了忘川！多年来，她总是用常识结成的重甲方阵去击溃罗伯特那些狂放的念头；她那支队伍一冲进去，就把他淹没。每次他都疲惫地退下来，坐着微笑一阵。这一回，也必定像别的事一样，他会重新恢复理智的。
-
----
-
+摩根母亲说了一句“胡说！”便回去干活了。她要靠不信来把这件事化掉。唉，她用那份将信将疑，把千万件事都打发进了忘川！多年来，她总是用常识结成的重甲方阵去击溃罗伯特那些狂放的念头；她那支队伍一冲进去，就把他淹没。每次他都疲惫地退下来，坐着微笑一阵。这一回，也必定像别的事一样，他会重新恢复理智的。
 ===Original===
 Robert was working the soil about the roots of a rose bush with his strong brown hands. His fingers lifted the black loam and then patted it gently back into place. Now and again he stroked the gray trunk of the bush with the touch of great love. It was as though he smoothed the covers over one about to sleep and touched its arm to be reassured of its safety.
 
@@ -444,23 +441,23 @@ Old Robert’s hands slipped away slowly to the ground and lay, half-open, on th
 
 这天光线还算明朗，因为冬日稍稍往回挪了一寸，把它的一个人质交还给了人世——一个小小的、冷冰冰的太阳。年轻的亨利走过来，站在墙边一棵榆树旁——那棵树被风啃啮得蓬乱、光秃、憔悴。
 
-"我请你想想的事，你想了吗？"罗伯特平静地说。
+“我请你想想的事，你想了吗？”罗伯特平静地说。
 
 亨利一惊。他没想到这个跪着、仿佛在膜拜大地的人竟已察觉了他；然而他到这儿来，本就是来被人察觉的。
 
-"想了，父亲，"他说，"我怎么能不想呢？"
+“想了，父亲，”他说，“我怎么能不想呢？”
 
-"那它把你拴在这儿了吗？你还留下来吗？"
+“那它把你拴在这儿了吗？你还留下来吗？”
 
-"不留，父亲；我不能留。"他被父亲的忧伤染得也忧伤起来。他觉得自己又卑鄙又下作，竟成了这忧伤的因由——可那要走的饥渴仍在心头啃噬。
+“不留，父亲；我不能留。”他被父亲的忧伤染得也忧伤起来。他觉得自己又卑鄙又下作，竟成了这忧伤的因由——可那要走的饥渴仍在心头啃噬。
 
-"那么，你肯不肯走上峭壁顶去，跟梅林谈一谈？"罗伯特恳求道，"你肯不肯仔仔细细地听他说？"
+“那么，你肯不肯走上崩顶去，跟默林谈一谈？”罗伯特恳求道，“你肯不肯仔仔细细地听他说？”
 
-"我这就去。"
+“我这就去。”
 
-"可是亨利，这半天都过去一多半了，路又远。还是等明天吧。"
+“可是亨利，这半天都过去一多半了，路又远。还是等明天吧。”
 
-"我明天就得动身了，父亲。"
+“我明天就得动身了，父亲。”
 
 老罗伯特的两只手慢慢地滑落到地上，半张着，摊在玫瑰根部的黑土上。
 
@@ -476,13 +473,13 @@ The Crag-top house was round like a low gray tower with windows letting sight on
 Merlin was old now; his hair and long, straight beard were white and soft as spring clouds. There was much about him of an ancient Druid priest with clear, farseeing eyes which watched the stars.
 
 ===Chinese===
-年轻的亨利很快便离开大路，爬上一条宽阔的小径，那小径直冲峭壁顶，再翻过荒莽的群山。从山下能望见它一路蜿蜒，直到没入那道巨大的裂口。小径的最高处住着梅林；倘若农庄的孩子们以为他好欺负，在他难得下山的几回里，本可以嘲弄他、拿石头砸他。可梅林是个在自己周身聚起了一大群小传说的人。早已认定，廷威斯·泰格仙灵（Tylwyth Teg，威尔士的善灵）听他差遣，用无声的翅膀在空中替他传递口信。孩子们窃窃私语，说他结识了几只斑纹鼬鼠，一旦他需要，那鼬鼠便会替他报仇。还有呢，他养着一条红耳朵的狗。这些可都是了不得的事，梅林绝非那些没学全护身符咒的孩子能随便招惹的人。
+年轻的亨利很快便离开大路，爬上一条宽阔的小径，那小径直冲崩顶，再翻过荒莽的群山。从山下能望见它一路蜿蜒，直到没入那道巨大的裂口。小径的最高处住着默林；倘若农庄的孩子们以为他好欺负，在他难得下山的几回里，本可以嘲弄他、拿石头砸他。可默林是个在自己周身聚起了一大群小传说的人。早已认定，廷威斯·泰格仙灵（Tylwyth Teg，威尔士的善灵）听他差遣，用无声的翅膀在空中替他传递口信。孩子们窃窃私语，说他结识了几只斑纹鼬鼠，一旦他需要，那鼬鼠便会替他报仇。还有呢，他养着一条红耳朵的狗。这些可都是了不得的事，默林绝非那些没学全护身符咒的孩子能随便招惹的人。
 
-老人们说，梅林从前曾是一位出色的诗人，本可以成为更了不起的人。他们会轻声唱起《普莱思哀歌》或《长矛之歌》来作证。他几次夺得过威尔士诗歌大会（Eisteddfod）的头奖，要不是一位里斯家族（House of Rhys）的竞逐者出来与他争锋，他早就被选为首席吟游诗人了。后来，没人知道是为什么——那时梅林还是个年轻人——他把自己的歌关进了峭壁顶上的石屋，把它严严实实地囚在那里，自己却一年老似一年——而那些唱过他的歌的人，要么忘了那些歌，要么死了。
+老人们说，默林从前曾是一位出色的诗人，本可以成为更了不起的人。他们会轻声唱起《普莱思哀歌》或《长矛之歌》来作证。他几次夺得过威尔士诗歌大会（Eisteddfod）的头奖，要不是一位里斯家族（House of Rhys）的竞逐者出来与他争锋，他早就被选为首席吟游诗人了。后来，没人知道是为什么——那时默林还是个年轻人——他把自己的歌关进了崩顶上的石屋，把它严严实实地囚在那里，自己却一年老似一年——而那些唱过他的歌的人，要么忘了那些歌，要么死了。
 
-峭壁顶上的屋子是圆的，像一座低矮的灰色塔楼，开着窗，能望见山谷，也能望见群山。有人说，它是几百年前一个被围困的巨人建造的，好把他的处女们在这种境地时藏起来；可也有人说，是哈罗德国王（King Harold）在黑斯廷斯（Hastings）一役后逃到此处，余生里只用他那一只眼睛，一刻不停地张望、窥探，顺着山谷、越过群山，等着诺曼人（Normans）打过来。
+崩顶上的屋子是圆的，像一座低矮的灰色塔楼，开着窗，能望见山谷，也能望见群山。有人说，它是几百年前一个被围困的巨人建造的，好把他的处女们在这种境地时藏起来；可也有人说，是哈罗德国王（King Harold）在黑斯廷斯（Hastings）一役后逃到此处，余生里只用他那一只眼睛，一刻不停地张望、窥探，顺着山谷、越过群山，等着诺曼人（Normans）打过来。
 
-梅林如今老了；他的头发和又长又直的胡须白而柔软，如春天的云。他周身有几分古德鲁伊祭司的气质，一双清亮的、能望得很远的眼睛，观看着星辰。
+默林如今老了；他的头发和又长又直的胡须白而柔软，如春天的云。他周身有几分古德鲁伊祭司的气质，一双清亮的、能望得很远的眼睛，观看着星辰。
 
 ===Original===
 The pathway narrowed on young Henry as he climbed.
@@ -506,7 +503,7 @@ There was no desire in him for a state or a condition, no picture in his mind of
 
 这会儿，另一侧也合上了一座山，只给天空留下一道宽阔的裂罅。一股猛烈而稳定的风从碧蓝的天穹倾泻下来，朝山谷尖啸而去。再往上，散落的岩石越来越大，越来越黑、越来越骇人——像蜷伏在路上守卫的东西。
 
-亨利不知疲倦地往上爬。老梅林能告诉他什么呢，又或者，能给他什么呢？一剂让皮肤坚韧、刀箭不入的药膏？某种护身符？几句能护他不受魔鬼那许多小爪牙侵害的咒语？可这一回是梅林说话，他听着；而梅林说的话，说不定能治好年轻的亨利那身向往，把他永远留在坎布里亚（Cambria）。那可不行，因为有些异域的力量，一些叫不出名字的、外邦的鬼魂，正隔着那片神秘的大海呼唤他、向他招手。
+亨利不知疲倦地往上爬。老默林能告诉他什么呢，又或者，能给他什么呢？一剂让皮肤坚韧、刀箭不入的药膏？某种护身符？几句能护他不受魔鬼那许多小爪牙侵害的咒语？可这一回是默林说话，他听着；而默林说的话，说不定能治好年轻的亨利那身向往，把他永远留在坎布里亚（Cambria）。那可不行，因为有些异域的力量，一些叫不出名字的、外邦的鬼魂，正隔着那片神秘的大海呼唤他、向他招手。
 
 他并不渴望某种地位或境遇，脑海里也画不出追随这向往之后自己该成为什么模样；他心里有的，只是一团灼烧，和一股压倒一切的意志——要追随那颗最早升起的星，向外、再向外，远行不止。
 
@@ -528,21 +525,21 @@ The great hound nuzzled Henry as he entered so that he drew away in fright, for 
 “My father said I was to come here and tell you of my going and listen to your speech. My father thinks your speech may keep me here.”
 
 ===Chinese===
-小径在一块整石的顶上断了头，那石顶半圆，像帽子的冠；而在这隆起的最高处，便是梅林那低矮的圆屋，全用不规则粗石拼成，顶上覆着一个像烛剪一般的圆锥屋顶。
+小径在一块整石的顶上断了头，那石顶半圆，像帽子的冠；而在这隆起的最高处，便是默林那低矮的圆屋，全用不规则粗石拼成，顶上覆着一个像烛剪一般的圆锥屋顶。
 
 他还来不及叩门，那老人已在门口迎着他了。
 
-"先生，我是年轻的亨利·摩根（Henry Morgan），我要离开这儿，出海去西印度群岛。"
+“先生，我是年轻的亨利·摩根（Henry Morgan），我要离开这儿，出海去西印度群岛。”
 
-"当真？你要去吗？进来，跟我谈谈这件事，好吗？"那嗓音清澈、低沉而动听，像一阵年轻的风在春日的果园里低吟。其中有着歌唱的乐音，那种一个人动手干活时静静哼出的歌；而在底下，半听半想象之间，又铮铮地响着一种像是轻轻拨过便任其颤动的竖琴弦的余韵。
+“当真？你要去吗？进来，跟我谈谈这件事，好吗？”那嗓音清澈、低沉而动听，像一阵年轻的风在春日的果园里低吟。其中有着歌唱的乐音，那种一个人动手干活时静静哼出的歌；而在底下，半听半想象之间，又铮铮地响着一种像是轻轻拨过便任其颤动的竖琴弦的余韵。
 
 唯一的这一间屋子，地上铺着厚厚的黑毡，墙上挂着竖琴和矛头，竖琴和矛头，一路挂了一圈；小小的威尔士竖琴，和不列颠人那青铜叶片似的大矛，错落地贴着未加修整的石壁。这些之下，是那几扇望得见四方的窗子，从那里你能望见三道山谷和一大家子巍峨的群山；再往下，是一张贴墙绕屋一圈的长凳。屋子中央有一张桌子，堆满了破破烂烂的书，旁边是一只铜火盆，架在一具黑铁的希腊三足架上。
 
 他一进门，那条大猎犬就用鼻子拱他，吓得他直往后缩——因为在蓝色的天穹之下，难道还有比一条红耳朵的狗哪怕只看你一眼更致命的东西吗？
 
-"你要去西印度群岛。坐这儿吧，孩子。瞧！这会儿你还能望着你家乡的山谷，免得它像阿瓦隆（Avalon）似的飞走了。"竖琴接住了他的声调，嗡嗡地回应出一缕幽微的共鸣。
+“你要去西印度群岛。坐这儿吧，孩子。瞧！这会儿你还能望着你家乡的山谷，免得它像阿瓦隆（Avalon）似的飞走了。”竖琴接住了他的声调，嗡嗡地回应出一缕幽微的共鸣。
 
-"我父亲叫我来这儿，把我将走的事告诉你，听你说话。我父亲觉得，你的话兴许能把我留下来。"
+“我父亲叫我来这儿，把我将走的事告诉你，听你说话。我父亲觉得，你的话兴许能把我留下来。”
 
 ===Original===
 “Going to the Indies,” Merlin repeated. “Will you be seeing Elizabeth before you go and making grand promises to flutter the heart of her and strangle the breath in her, after you’re gone, from thinking of the things you will bring back to her?”
@@ -554,13 +551,13 @@ Henry blushed deeply. “Who told you I thought at all of the little rat?” he 
 “Must you leave your father, boy—and he so sure alone in the valley of men who are not like him? Yes, I think that you must go. The plans of boys are serious things and unchangeable. But what can I say to you to keep you here, young Henry? Your father sends me a task difficult to fulfill.
 
 ===Chinese===
-"去西印度群岛，"梅林重复了一遍，"你走之前，去不去见伊丽莎白（Elizabeth）一面，对她许下些冠冕堂皇的诺言，好叫她的心怦怦直跳，又好叫她等你走后，一想到你要带回来的那些东西，就喘不上气来？"
+“去西印度群岛，”默林重复了一遍，“你走之前，去不去见伊丽莎白（Elizabeth）一面，对她许下些冠冕堂皇的诺言，好叫她的心怦怦直跳，又好叫她等你走后，一想到你要带回来的那些东西，就喘不上气来？”
 
-亨利涨红了脸。"谁跟你说我心里惦记那个小鬼头的？"他嚷道，"谁说我把她放在心上了？"
+亨利涨红了脸。“谁跟你说我心里惦记那个小鬼头的？”他嚷道，“谁说我把她放在心上了？”
 
-"嗳，风悄悄传了些话过来，"梅林说，"再说了，你这会儿说话的脸颊、你这副虚张声势的样子，也都透露了些口风。我看你该去跟伊丽莎白说，而不是跟我说。你父亲本该想到这一层的。"他的声音低了下去。等他再开口，带着一种哀伤的恳切。
+“嗳，风悄悄传了些话过来，”默林说，“再说了，你这会儿说话的脸颊、你这副虚张声势的样子，也都透露了些口风。我看你该去跟伊丽莎白说，而不是跟我说。你父亲本该想到这一层的。”他的声音低了下去。等他再开口，带着一种哀伤的恳切。
 
-"你非得离开你父亲吗，孩子——而在这一山谷里、满是不像他的人中间，他是那样孤立无援？是的，我想你是非走不可。男孩子的心思是郑重其事、不可更改的。可是年轻的亨利，我又能对你说些什么，好把你留下来呢？你父亲交给我一桩难办的差事。
+“你非得离开你父亲吗，孩子——而在这一山谷里、满是不像他的人中间，他是那样孤立无援？是的，我想你是非走不可。男孩子的心思是郑重其事、不可更改的。可是年轻的亨利，我又能对你说些什么，好把你留下来呢？你父亲交给我一桩难办的差事。
 
 ===Original===
 “I went out on a tall Spanish ship a thousand years ago—it must be more than that, or perhaps I did not go at all and only dreamed it. We came at last on these green Indies, and they were lovely but unchanging. Their cycle is a green monotony. If you go there you must give up the year; must lose the pang of utter dread in the deep winter with its boding that the world has fled solar fealty to go careening into lonely space so that Spring may never come again. And you must lose that wild, excited quickening when the sun turns back, the joy of it flooding over you like the surge of a warm wave and choking you with pleasure and relief. No change there; none at all. Past and future mingle in an odious, eternal now.”
@@ -570,11 +567,11 @@ Henry blushed deeply. “Who told you I thought at all of the little rat?” he 
 “True enough, blind boy; and I see that we are talking of different things.” Merlin looked out of his windows to the mountains and the valleys, and a great love for the land shone in his eyes; but when he turned back to the boy there was the look of pain in his face. His voice took on the cadence of a song.
 
 ===Chinese===
-"一千年前，我也乘一艘高大的西班牙船出海去过——想必还不止一千年，又或许我压根儿没去过，只是梦见了这一切。我们终于来到了这些绿色的印度群岛，它们很美，却一成不变。它们的循环是一种绿色的单调。你若去到那里，就得放弃四季的更替；就得失去深冬里那种彻骨的惶恐——那种惶恐伴着一种不祥的预感，仿佛世界背弃了对太阳的效忠，正一路歪斜地栽进孤寂的太空，于是春天再也不会来了。你还得失去太阳回转时那股狂乱而兴奋的萌动，那种喜悦像一道暖浪涌过你全身，让你又被快慰、又觉如释重负，几乎喘不过气来。那里没有变化；一点也没有。过去和未来混作一团，凝成一个可厌的、永恒的'现在'。"
+“一千年前，我也乘一艘高大的西班牙船出海去过——想必还不止一千年，又或许我压根儿没去过，只是梦见了这一切。我们终于来到了这些绿色的西印度群岛，它们很美，却一成不变。它们的循环是一种绿色的单调。你若去到那里，就得放弃四季的更替；就得失去深冬里那种彻骨的惶恐——那种惶恐伴着一种不祥的预感，仿佛世界背弃了对太阳的效忠，正一路歪斜地栽进孤寂的太空，于是春天再也不会来了。你还得失去太阳回转时那股狂乱而兴奋的萌动，那种喜悦像一道暖浪涌过你全身，让你又被快慰、又觉如释重负，几乎喘不过气来。那里没有变化；一点也没有。过去和未来混作一团，凝成一个可厌的、永恒的‘现在’。”
 
-"可这儿也没有变化呀，"年轻的亨利插嘴道，"年复一年，庄稼种下去，新生的牛犊被它母亲舔着；年复一年，杀一头猪，把腿肉熏起来。春天准会来，可什么事也不发生。"
+“可这儿也没有变化呀，”年轻的亨利插嘴道，“年复一年，庄稼种下去，新生的牛犊被它母亲舔着；年复一年，杀一头猪，把腿肉熏起来。春天准会来，可什么事也不发生。”
 
-"一点不错，瞎孩子；我看出来我们说的不是一回事。"梅林从他那些窗子望向群山和山谷，对这片土地的一片深情在他眼里闪闪发亮；可等他转回身来看着孩子，脸上却浮起痛苦的神色。他的声音带上了歌唱般的抑扬。
+“一点不错，瞎孩子；我看出来我们说的不是一回事。”默林从他那些窗子望向群山和山谷，对这片土地的一片深情在他眼里闪闪发亮；可等他转回身来看着孩子，脸上却浮起痛苦的神色。他的声音带上了歌唱般的抑扬。
 
 ===Original===
 “I will plead with you for this dear Cambria where time is piled mountain high and crumbling, ancient days about its base,” he cried passionately. “Have you lost your love of wild Cambria that you would leave it when the blood of your thousand ancestors has gone soaking into the soil to keep it Cambria for always? Have you forgotten that you are of the Trojan race? Ah, but they wandered too, didn’t they, when Pergamus fell in?”
@@ -586,13 +583,13 @@ Henry said, “I have lost no love, sir, but my dream is over the sea that I do 
 “In these wild, black hills there are a million mysteries. Have you found out the Chair of Arthur or the meaning of the circling stones? Have you heard the voices that cry out triumph in the night, and the hunters of souls with their screaming horns and their packs of blue hounds who rush into the villages on the storm?”
 
 ===Chinese===
-"我要为这片亲爱的坎布里亚向你求情——在这里，时间堆得像山一样高，又纷纷剥落，古老的岁月碎在它的山脚，"他激昂地喊道，"莫非你丧失了对这蛮荒坎布里亚的热爱，竟要离开它，而你一千个祖先的血早已渗进这片泥土，好让它世世代代都做坎布里亚？莫非你忘了自己是特洛伊（Trojan）一族？嗳，可他们当年也流浪过呀，不是吗，当珀伽摩斯（Pergamus）城墙倾塌的时候？"
+“我要为这片亲爱的坎布里亚向你求情——在这里，时间堆得像山一样高，又纷纷剥落，古老的岁月碎在它的山脚，”他激昂地喊道，“莫非你丧失了对这蛮荒坎布里亚的热爱，竟要离开它，而你一千个祖先的血早已渗进这片泥土，好让它世世代代都做坎布里亚？莫非你忘了自己是特洛伊（Trojan）一族？嗳，可他们当年也流浪过呀，不是吗，当珀伽摩斯（Pergamus）城墙倾塌的时候？”
 
-亨利说："我并没有丧失什么热爱，先生，可我的梦在大海那头，在我不认识的地方。坎布里亚，我太熟了。"
+亨利说：“我并没有丧失什么热爱，先生，可我的梦在大海那头，在我不认识的地方。坎布里亚，我太熟了。”
 
-"可是孩子，伟大的亚瑟（Arthur）就住在这里，他曾把军旗插到罗马（Rome），又扬帆远航，长生不死地驶向亲爱的阿瓦隆。而阿瓦隆本身就在我们海岸外某个地方，在那些沉没的城市之上；它在那里无尽地漂浮着。亨利，你难道没有听见他们——所有那些善良、勇敢、爱争吵、又无能的男人们的鬼魂——卢·劳·吉弗斯（Llew Llaw Giffes）、贝勒里乌斯（Belerius）、亚瑟、卡德瓦洛（Cadwallo）和布鲁特（Brute）？他们像云一样走过这片土地，在高处守护着它。西印度群岛没有鬼魂，也没有廷威斯·泰格仙灵。
+“可是孩子，伟大的亚瑟（Arthur）就住在这里，他曾把军旗插到罗马（Rome），又扬帆远航，长生不死地驶向亲爱的阿瓦隆。而阿瓦隆本身就在我们海岸外某个地方，在那些沉没的城市之上；它在那里无尽地漂浮着。亨利，你难道没有听见他们——所有那些善良、勇敢、爱争吵、又无能的男人们的鬼魂——卢·劳·吉弗斯（Llew Llaw Giffes）、贝勒里乌斯（Belerius）、亚瑟、卡德瓦洛（Cadwallo）和布鲁特（Brute）？他们像云一样走过这片土地，在高处守护着它。西印度群岛没有鬼魂，也没有廷威斯·泰格仙灵。
 
-"在这些蛮荒、黝黑的群山里，藏着上百万个秘密。你可曾探明亚瑟之椅的下落，或那些环形石阵的含义？你可曾在夜里听见过那些高呼凯旋的声音，还有那些猎魂人——他们吹着尖啸的号角，领着一群群蓝色的猎犬，乘着暴风雨冲进村庄？"
+“在这些蛮荒、黝黑的群山里，藏着上百万个秘密。你可曾探明亚瑟之椅的下落，或那些环形石阵的含义？你可曾在夜里听见过那些高呼凯旋的声音，还有那些猎魂人——他们吹着尖啸的号角，领着一群群蓝色的猎犬，乘着暴风雨冲进村庄？”
 
 ===Original===
 “I have heard them,” said Henry, shuddering. He glanced shyly at the dog asleep on the floor and spoke in a lower tone. “The Curate says these things are lies. He says the Red Book is a book for little children before the fire and a shame for men and big boys to be believing in. He told us at church school these were lying tales, and unchristian. Arthur was an unimportant chieftain, he said, and Merlin, whose name you bear, a figment of the mad brain of Geoffrey of Monmouth. He spoke ill of the Tylwyth Teg and of the corpse-candles, and of such as his Honor, your dog, here.”
@@ -602,11 +599,11 @@ Henry said, “I have lost no love, sir, but my dream is over the sea that I do 
 Henry studied the floor with drawn brows. At last he said, “There is so much bother about me. I cannot seem to talk of this thing, Merlin. I will come back. Surely I will when this burning for new things is quenched. But don’t you see that I must go, for it seems that I am cut in half and only one part of me here. The other piece is over the sea, calling and calling me to come and be whole. I love Cambria, and I will come back when I am whole again.”
 
 ===Chinese===
-"我听见过，"亨利打着寒颤说。他怯生生地瞟了一眼睡在地板上的狗，放低了声音。"牧师说这些都是谎话。他说那部红皮书（Red Book）不过是给炉前的小孩子看的书，大男人、大孩子若信了它，是桩丢人的事。他在主日学校里告诉我们，这些都是骗人的故事，而且不合基督教的道理。他说亚瑟不过是个无足轻重的酋长，而你承袭了他名字的这位梅林，也不过是蒙茅斯的杰弗里（Geoffrey of Monmouth）那颗疯癫头脑里凭空捏造出来的东西。他还把廷威斯·泰格仙灵、尸烛，还有像这位'阁下'——您这条狗——之类的，都给贬损了一通。"
+“我听见过，”亨利打着寒颤说。他怯生生地瞟了一眼睡在地板上的狗，放低了声音。“牧师说这些都是谎话。他说那部红皮书（Red Book）不过是给炉前的小孩子看的书，大男人、大孩子若信了它，是桩丢人的事。他在主日学校里告诉我们，这些都是骗人的故事，而且不合基督教的道理。他说亚瑟不过是个无足轻重的酋长，而你承袭了他名字的这位默林，也不过是蒙茅斯的杰弗里（Geoffrey of Monmouth）那颗疯癫头脑里凭空捏造出来的东西。他还把廷威斯·泰格仙灵、尸烛，还有像这位‘阁下’——您这条狗——之类的，都给贬损了一通。”
 
-"噢，这蠢货！"梅林厌恶地喊道，"这蠢货竟把这些东西拆毁！他倒是另拿一个故事献给世人——由十二位合作者编出来的，在某些事情上信念还颇为潦草。孩子，你为什么非走不可？你难道看不见，坎布里亚的敌人如今已不再用剑作战，而是用一条条尖尖的小舌头？"竖琴唱出了他的问话，随后慢慢停止了颤动，圆屋里归于寂静。
+“噢，这蠢货！”默林厌恶地喊道，“这蠢货竟把这些东西拆毁！他倒是另拿一个故事献给世人——由十二位合作者编出来的，在某些事情上信念还颇为潦草。孩子，你为什么非走不可？你难道看不见，坎布里亚的敌人如今已不再用剑作战，而是用一条条尖尖的小舌头？”竖琴唱出了他的问话，随后慢慢停止了颤动，圆屋里归于寂静。
 
-亨利皱着眉头盯着地板看。他终于说："为我操心的人太多了。这件事我好像说不清楚，梅林。我会回来的。等这股对新事物的灼烧平息下去，我一定回来。可你难道看不出我非走不可吗？因为我仿佛被劈成了两半，只有一半在这儿。另一半在大海那头，一声声叫我过去，好叫我重新完整。我爱坎布里亚，等我再完整了，我就回来。"
+亨利皱着眉头盯着地板看。他终于说：“为我操心的人太多了。这件事我好像说不清楚，默林。我会回来的。等这股对新事物的灼烧平息下去，我一定回来。可你难道看不出我非走不可吗？因为我仿佛被劈成了两半，只有一半在这儿。另一半在大海那头，一声声叫我过去，好叫我重新完整。我爱坎布里亚，等我再完整了，我就回来。”
 
 ===Original===
 Merlin searched the boy’s face closely. Sadly he looked up at his harps. “I think I understand,” he said softly. “You are a little boy. You want the moon to drink from as a golden cup; and so, it is very likely that you will become a great man—if only you remain a little child. All the world’s great have been little boys who wanted the moon; running and climbing, they sometimes caught a firefly. But if one grow to a man’s mind, that mind must see that it cannot have the moon and would not want it if it could—and so, it catches no fireflies.”
@@ -618,13 +615,13 @@ Merlin searched the boy’s face closely. Sadly he looked up at his harps. “I 
 “You will come to your greatness, and it may be in time you will be alone in your greatness and no friend anywhere; only those who hold you in respect or fear or awe. I am sorry for you, boy with the straight, clear eyes which look upward longingly. I am sorry for you, and—Mother Heaven! how I envy you.”
 
 ===Chinese===
-梅林细细端详着孩子的脸。他悲伤地抬头望了望他的竖琴。"我想我明白了，"他轻声说，"你还是个孩子。你想把月亮当作一只金杯，从中饮酒；正因如此，你极有可能成为一个了不起的人——只要你始终还是个孩子。世上一切伟人，当年都是想要月亮的孩子；他们奔跑、攀爬，有时只捉到一只萤火虫。可一个人若长成了一颗男人的心，那颗心便必定看得出：它得不到月亮，而且就算得到、也不想要了——于是，它连一只萤火虫也捉不到。"
+默林细细端详着孩子的脸。他悲伤地抬头望了望他的竖琴。“我想我明白了，”他轻声说，“你还是个孩子。你想把月亮当作一只金杯，从中饮酒；正因如此，你极有可能成为一个了不起的人——只要你始终还是个孩子。世上一切伟人，当年都是想要月亮的孩子；他们奔跑、攀爬，有时只捉到一只萤火虫。可一个人若长成了一颗男人的心，那颗心便必定看得出：它得不到月亮，而且就算得到、也不想要了——于是，它连一只萤火虫也捉不到。”
 
-"可您难道从来没想要过月亮吗？"亨利问，嗓音被屋里的寂静压得低低的。
+“可您难道从来没想要过月亮吗？”亨利问，嗓音被屋里的寂静压得低低的。
 
-"我想要过。在一切欲望之上，我最想要它。我伸手去够它，后来——后来我就长成了一个男子汉，一个失败者。不过，失败者也有一样好处：人们知道他失败了，便对他又怜悯、又和气、又温柔。他和整个世界站在一边；和自己的同胞之间有一座沟通的桥；有平庸这块布匹裹身。可那个伸手去够月亮、却只捉到一只萤火虫、把它捂在手心里的人，却是加倍的孤独；只有他能认清自己真正的失败，认清自己的卑琐、怯懦和逃避。
+“我想要过。在一切欲望之上，我最想要它。我伸手去够它，后来——后来我就长成了一个男子汉，一个失败者。不过，失败者也有一样好处：人们知道他失败了，便对他又怜悯、又和气、又温柔。他和整个世界站在一边；和自己的同胞之间有一座沟通的桥；有平庸这块布匹裹身。可那个伸手去够月亮、却只捉到一只萤火虫、把它捂在手心里的人，却是加倍的孤独；只有他能认清自己真正的失败，认清自己的卑琐、怯懦和逃避。
 
-"你会走向你的伟大的，到时候，你也许会在你的伟大里形单影只，到处没有一个朋友；只有那些敬重你、惧怕你、或者对你心怀敬畏的人。我为你难过，孩子——你那双笔直、清澈、渴盼地仰望的眼睛。我为你难过，而且——圣母天哪！——我是多么羡慕你。"
+“你会走向你的伟大的，到时候，你也许会在你的伟大里形单影只，到处没有一个朋友；只有那些敬重你、惧怕你、或者对你心怀敬畏的人。我为你难过，孩子——你那双笔直、清澈、渴盼地仰望的眼睛。我为你难过，而且——圣母天哪！——我是多么羡慕你。”
 
 ===Original===
 Dusk was stealing into the mountain creases, filling them with purple mist. The sun cut itself on a sharp hill and bled into the valleys. Long shadows of the peaks crept out into the fields like stalking gray cats. When Merlin spoke, it was with a little laugh.
@@ -644,19 +641,19 @@ Henry looked back once as the black silhouette of the house sank behind the crag
 The boy quickened his steps down the path. All below was a black lake; and the farm lights stars’ reflections in its deep. The wind had died, leaving a thick silence on the hills. Everywhere the sad, soundless ghosts flitted about their haunting. Henry walked carefully, his eyes on the path which glimmered pale blue before him.
 
 ===Chinese===
-暮色正悄悄潜进群山的褶皱，把它们填满紫色的雾。太阳在一座尖锐的山岭上割破了自己，流着血淌进山谷。群峰长长的影子像潜行的灰色猫一样爬进了田野。梅林再开口时，带着轻轻的一笑。
+暮色正悄悄潜进群山的褶皱，把它们填满紫色的雾。太阳在一座尖锐的山岭上割破了自己，流着血淌进山谷。群峰长长的影子像潜行的灰色猫一样爬进了田野。默林再开口时，带着轻轻的一笑。
 
-"别太把我的话放在心上，"他说，"因为我自己也一点都不敢肯定它们。梦，你可以凭一种我们称之为'自相矛盾'的品性去辨认——可你又能怎样给闪电归类呢？"这会儿夜色正迅速合拢，亨利一下子跳了起来。
+“别太把我的话放在心上，”他说，“因为我自己也一点都不敢肯定它们。梦，你可以凭一种我们称之为‘自相矛盾’的品性去辨认——可你又能怎样给闪电归类呢？”这会儿夜色正迅速合拢，亨利一下子跳了起来。
 
-"哎呀，我非走不可了！天黑了！"
+“哎呀，我非走不可了！天黑了！”
 
-"是啊，你该走了，可别太拿我的话当真。我也许是想拿这些话在你面前显摆一番。老年人一旦开始不信赖那些说出口的话，就需要某种无声的奉承。你只要记住，梅林跟你谈过话。要是你在哪儿碰见威尔士人在唱我很久以前作的那些歌，就告诉他们你认识我；告诉他们我是个长着蓝色翅膀的光辉生灵。我不想被遗忘，亨利。对一个老人来说，比死亡更大的恐怖——就是被遗忘。"
+“是啊，你该走了，可别太拿我的话当真。我也许是想拿这些话在你面前显摆一番。老年人一旦开始不信赖那些说出口的话，就需要某种无声的奉承。你只要记住，默林跟你谈过话。要是你在哪儿碰见威尔士人在唱我很久以前作的那些歌，就告诉他们你认识我；告诉他们我是个长着蓝色翅膀的光辉生灵。我不想被遗忘，亨利。对一个老人来说，比死亡更大的恐怖——就是被遗忘。”
 
-亨利说："我现在非走不可了；天真的黑了。谢谢您，先生，谢谢您告诉我这些事，可是您瞧，我非得出海去西印度群岛不可。"
+亨利说：“我现在非走不可了；天真的黑了。谢谢您，先生，谢谢您告诉我这些事，可是您瞧，我非得出海去西印度群岛不可。”
 
-梅林轻轻笑了。"你当然非去不可，亨利。记得捉一只大大的萤火虫，好吗。再见，孩子。"
+默林轻轻笑了。“你当然非去不可，亨利。记得捉一只大大的萤火虫，好吗。再见，孩子。”
 
-当那座屋子的黑色剪影沉到峭壁肩后时，亨利回头望了一眼，可窗后并没有闪过任何灯光。老梅林坐在那儿向他的竖琴恳求着什么，而它们却嘲弄地回响着他。
+当那座屋子的黑色剪影沉到峭壁肩后时，亨利回头望了一眼，可窗后并没有闪过任何灯光。老默林坐在那儿向他的竖琴恳求着什么，而它们却嘲弄地回响着他。
 
 孩子加快脚步下了山径。下面的一切都是一片黑色的湖；农家的灯火，是它深处的星星倒影。风已停了，在山间留下一层厚厚的寂静。到处都有哀伤的、无声的鬼魂在它们出没的地方飘过。亨利小心翼翼地走着，眼睛盯着小径——那小径在他前方泛着幽幽的蓝光。
 
@@ -672,7 +669,7 @@ A year before, Elizabeth had been a pretty child who whispered to the other girl
 Then there was her body—different somehow from his, and capable, it was whispered, of strange pleasures and alchemies. Even this flowering body she kept a secret thing. A time ago they had gone together to swim in the river, and she had been unconscious of it; but now she covered herself carefully from him and appeared stricken with the thought that he might see. Her new character frightened and embarrassed Henry.
 
 ===Chinese===
-在那条漆黑的山径上，亨利的思绪又回到了梅林最先说的那番话。他出海南要不要去见伊丽莎白一面？他并不喜欢她；有时他以为自己对她生出了恨意，便把这份恨意揣着、暖着，谁知暖着暖着，竟又变成了想见她的欲望。
+在那条漆黑的山径上，亨利的思绪又回到了默林最先说的那番话。他出海前要不要去见伊丽莎白一面？他并不喜欢她；有时他以为自己对她生出了恨意，便把这份恨意揣着、暖着，谁知暖着暖着，竟又变成了想见她的欲望。
 
 她是个神秘的东西。所有的女孩和女人，都藏着某种她们从不提起的东西。他母亲有关于饼干的一堆骇人的秘密，有时还会无缘无故地哭。女人——某些女人——身体里还过着另一种生活，那种生活和她们外头的生活并行，却从不相交。
 
@@ -694,7 +691,7 @@ Footsteps were coming down the path behind him, loud clashes in the quiet night,
 
 他想，也许临走前他是想见见她的。这一年她身上有一种奇怪的力量，一种既吸引又排斥的力量，把他的欲望像一株风中的芦苇般摇来摆去。别的男孩也许会在夜里去找她、吻她，事先还把自己的这趟壮举吹嘘一番；可话又说回来，别的男孩不会做他那样的梦，也不会像他有时那样，把她想成一个可憎的东西。他身上一定有什么不对劲的地方，因为他根本分不清欲望和厌恶。再说，她那么容易就能叫他下不来台。
 
-不，当然，他不会去找她。梅林是从哪儿——任何人又是从哪儿——得出他把她放在心上的念头的，她不过是一个穷佃户的女儿？根本不值得费神！
+不，当然，他不会去找她。默林是从哪儿——任何人又是从哪儿——得出他把她放在心上的念头的，她不过是一个穷佃户的女儿？根本不值得费神！
 
 有脚步声从他身后的小径上下来，在这寂静的夜里响如重锤，不多时一个敏捷瘦削的身影便赶上了他。
 
@@ -710,15 +707,15 @@ Footsteps were coming down the path behind him, loud clashes in the quiet night,
 “ ‘Why are you making no more songs?’ I said to him in a tone like that. ‘Why are you making no more songs?’ ‘I have grown to be a man,’ he answered, ‘and there be no songs in a man. Only children make songs—children and idiots.’ Pest on him! It’s an idiot himself, is the thought is on me. But what did he say to you, the old whitebeard?”
 
 ===Chinese===
-"该是威廉（William）吧？"亨利客气地问，那筑路工在路当中停下，把鹤嘴锄从一只肩换到另一只肩上。
+“该是威廉（William）吧？”亨利客气地问，那筑路工在路当中停下，把鹤嘴锄从一只肩换到另一只肩上。
 
-"正是威廉没错。天都黑了，你在路上干什么？"
+“正是威廉没错。天都黑了，你在路上干什么？”
 
-"我去看梅林了，听他说话。"
+“我去看默林了，听他说话。”
 
-"呸，去他的！他如今一天到晚就干这个。从前他也作过歌——又好又甜的歌，我要是愿意，能给你背上一段——可如今他蹲在那峭壁顶上，活像一只换了毛的老鹰。有一回我从那儿路过，还当面对他说过这事，这一点他能替我作证。我这个人，心里一有想法，可不是个闷着不吭声的。
+“呸，去他的！他如今一天到晚就干这个。从前他也作过歌——又好又甜的歌，我要是愿意，能给你背上一段——可如今他蹲在那崩顶上，活像一只换了毛的老鹰。有一回我从那儿路过，还当面对他说过这事，这一点他能替我作证。我这个人，心里一有想法，可不是个闷着不吭声的。
 
-"'你怎么不再作歌了？'我就那样用那种口气对他说。'你怎么不再作歌了？''我已经长成个男人了，'他答，'男人身上没有歌。只有小孩子才作歌——小孩子和傻子。'呸，去他的！我心里想，他自己才是个傻子呢。可那白胡子老头跟你说了些什么？"
+“‘你怎么不再作歌了？’我就那样用那种口气对他说。‘你怎么不再作歌了？’‘我已经长成个男人了，’他答，‘男人身上没有歌。只有小孩子才作歌——小孩子和傻子。’呸，去他的！我心里想，他自己才是个傻子呢。可那白胡子老头跟你说了些什么？”
 
 ===Original===
 “Why, you see, I’m going to the Indies and—”
@@ -732,15 +729,15 @@ Footsteps were coming down the path behind him, loud clashes in the quiet night,
 “Indies.” The road-mender sighed with longing. Then he spat in the trail. “Ah, well—I’ll stake it’s all thieves there, too.”
 
 ===Chinese===
-"嗐，您瞧，我要去西印度群岛，所以——"
+“嗐，您瞧，我要去西印度群岛，所以——”
 
-"西印度群岛，是吗？嗳，罢了——我有一回上过伦敦。伦敦的人全是贼，一帮子脏贼。有个人摆着块板，上面有些扁平的小木棍。'试试你的眼力吗，朋友？'他说，'哪根棍子底下有黑记？''那根，'我说；果真就是。可下一回——嗳，罢了，他也是贼；全是贼。
+“西印度群岛，是吗？嗳，罢了——我有一回上过伦敦。伦敦的人全是贼，一帮子脏贼。有个人摆着块板，上面有些扁平的小木棍。‘试试你的眼力吗，朋友？’他说，‘哪根棍子底下有黑记？’‘那根，’我说；果真就是。可下一回——嗳，罢了，他也是贼；全是贼。
 
-"伦敦那地方的人哪，什么也不干，成天坐着马车兜圈子，从这条街窜到那条街，彼此点头哈腰地鞠躬，而老实人却在田里、矿里把一辈子汗水流干，好让他们在那儿鞠躬。我说，肥的、软的差事都让强盗占了，我和你又有什么机会？你能告诉我，伦敦一个鸡蛋卖那种贼价钱是多少钱吗？"
+“伦敦那地方的人哪，什么也不干，成天坐着马车兜圈子，从这条街窜到那条街，彼此点头哈腰地鞠躬，而老实人却在田里、矿里把一辈子汗水流干，好让他们在那儿鞠躬。我说，肥的、软的差事都让强盗占了，我和你又有什么机会？你能告诉我，伦敦一个鸡蛋卖那种贼价钱是多少钱吗？”
 
-"我现在得走这条路了，"亨利说，"我得回家了。"
+“我现在得走这条路了，”亨利说，“我得回家了。”
 
-"西印度群岛。"那筑路工向往地叹了口气。然后他朝路当中吐了口唾沫。"嗳，罢了——我敢打赌，那儿也全是贼。"
+“西印度群岛。”那筑路工向往地叹了口气。然后他朝路当中吐了口唾沫。“嗳，罢了——我敢打赌，那儿也全是贼。”
 
 ===Original===
 The night was very black when Henry came at last to the poor hut where Elizabeth lived. There was a fire in the middle of the floor, he knew, and the smoke drifted up and tried to get out at a small hole in the thatch. The house had no flooring, but only rushes strewn on the packed ground, and when the family slept they wrapped themselves in sheepskins and lay in a circle with their feet to the fire.
@@ -774,19 +771,19 @@ Hurt pride chased incredulity from her face, and that, too, passed, leaving only
 ===Chinese===
 孩子进屋时，老罗伯特满怀希望地抬起头，随即那希望又熄了，他赶紧转过身去对着炉火。可摩根母亲从座位上一跃而起，气冲冲地朝亨利走过去。
 
-"这算什么糊涂事？你要去西印度群岛！"她质问道。
+“这算什么糊涂事？你要去西印度群岛！”她质问道。
 
-"可是，母亲，我非走不可；真的非走不可——父亲是懂的。您难道听不见西印度群岛在怎么叫我吗？"
+“可是，母亲，我非走不可；真的非走不可——父亲是懂的。您难道听不见西印度群岛在怎么叫我吗？”
 
-"我才听不见！这全是邪门的胡话。你还是个小孩子，根本不能让你离开家门。再说，你父亲也要告诉你，这事儿不成。"
+“我才听不见！这全是邪门的胡话。你还是个小孩子，根本不能让你离开家门。再说，你父亲也要告诉你，这事儿不成。”
 
-孩子那结实下巴像岩石一样绷紧，腮帮子上的肌肉也鼓了起来。忽然，他眼里闪过一道怒火。
+孩子那结实的下巴像岩石一样绷紧，腮帮子上的肌肉也鼓了起来。忽然，他眼里闪过一道怒火。
 
-"那么，母亲，既然您不肯明白，我就告诉您：我明天就走——不管你们谁拦我。"
+“那么，母亲，既然您不肯明白，我就告诉您：我明天就走——不管你们谁拦我。”
 
 受伤的自尊把她脸上的将信将疑赶走了，那一重神色也过去了，只留下痛。她在那令人发懵的伤害面前瑟缩了一下。而亨利，看见自己的话造成了什么，便赶紧走向她。
 
-"对不起，母亲——真对不起；可您为什么就不能像父亲那样让我走呢？我不想伤您的心，可我非走不可。您难道看不见吗？"他伸出胳膊搂住她，可她不肯看他。她的眼睛茫然地直瞪着前方。
+“对不起，母亲——真对不起；可您为什么就不能像父亲那样让我走呢？我不想伤您的心，可我非走不可。您难道看不见吗？”他伸出胳膊搂住她，可她不肯看他。她的眼睛茫然地直瞪着前方。
 
 ===Original===
 She was so sure that her view was right. Throughout her life she had insulted and browbeaten and scolded her family, and they had known her little tyranny to be the outcropping of her love for them. But now that one of them, and he the child, had used the tone she spoke with every hour, it made a grim hurt that might never be quite healed again.
@@ -802,13 +799,13 @@ Henry’s mind flashed quickly to Elizabeth. “He talked of things that are not
 ===Chinese===
 她对自己的看法是那样笃定。她这一辈子都在呵斥、欺压、数落她的家人，而他们也明白，她那点小小的专横，正是她爱他们的表露。可如今，他们中的一个——而且还是那个孩子——竟用了她每时每刻说话的口气，这就造成了一道严峻的伤害，恐怕永远也无法彻底愈合了。
 
-"你跟梅林谈过了？他跟你说了些什么？"罗伯特在炉边问。
+“你跟默林谈过了？他跟你说了些什么？”罗伯特在炉边问。
 
-亨利的思绪一下子闪到伊丽莎白身上。"他说了些我并不信的东西，"他说。
+亨利的思绪一下子闪到伊丽莎白身上。“他说了些我并不信的东西，”他说。
 
-"嗳——本来也不过是碰碰运气，"罗伯特喃喃道，"你可把你母亲伤得不轻啊，孩子，"他接着说，"我从没见过她那样——那样不吭声。"随后罗伯特挺直了身子，声音也变得坚定起来。
+“嗳——本来也不过是碰碰运气，”罗伯特喃喃道，“你可把你母亲伤得不轻啊，孩子，”他接着说，“我从没见过她那样——那样不吭声。”随后罗伯特挺直了身子，声音也变得坚定起来。
 
-"我这儿有五英镑给你，儿子。这点钱不算多；我想我可以再多给你一点，但也无济于事。这儿还有一封信，把你举荐给我兄弟爱德华·摩根爵士。他在国王被害之前就出去了，不知为什么——也许因为他为人安静——老克伦威尔（Cromwell）竟让他留了下来。等你到了牙买加，他若还在那儿，你就把这封信递上去；可他这个人又冷淡、又生分，极以自己那些阔交情为傲，对一个穷亲戚说不定会有几分恼火。所以这封信能不能派上用场，我也说不准。除非你能对一个长着我这副模样、只是脑袋上顶着银剑和羽毛大摇大摆走来走去的人，看不出半点滑稽来，他才会不讨厌你。我有一回笑了一下，打那以后，他跟我就没再亲近过。可这封信你还是收着，就算在你叔叔那儿不顶用，在别的人面前也许能帮你。"
+“我这儿有五英镑给你，儿子。这点钱不算多；我想我可以再多给你一点，但也无济于事。这儿还有一封信，把你举荐给我兄弟爱德华·摩根爵士。他在国王被害之前就出去了，不知为什么——也许因为他为人安静——老克伦威尔（Cromwell）竟让他留了下来。等你到了牙买加，他若还在那儿，你就把这封信递上去；可他这个人又冷淡、又生分，极以自己那些阔交情为傲，对一个穷亲戚说不定会有几分恼火。所以这封信能不能派上用场，我也说不准。除非你能对一个长着我这副模样、只是脑袋上顶着银剑和羽毛大摇大摆走来走去的人，看不出半点滑稽来，他才会不讨厌你。我有一回笑了一下，打那以后，他跟我就没再亲近过。可这封信你还是收着，就算在你叔叔那儿不顶用，在别的人面前也许能帮你。”
 
 ===Original===
 He looked at his wife sitting huddled in the shadow. “Will we not have supper, Mother?”
@@ -820,7 +817,7 @@ It is a cruel thing to lose a son for whom you have lived continuously. Somehow,
 Her mind which had been always a scalpel of reality, her imagination which dealt purely with the present outsides of things, went fondling back to the baby who had crawled and stumbled and learned to talk. She forgot that he was going away at all, so deeply was she laved in a reverie of the silver past.
 
 ===Chinese===
-他看了看蜷缩在阴影里坐着的妻子。"咱们不吃饭了吗，孩子他娘？"
+他看了看蜷缩在阴影里坐着的妻子。“咱们不吃饭了吗，孩子他娘？”
 
 她没有一点动静表示听见了，罗伯特便亲自去把锅里的饭菜舀出来，端到桌上。
 
@@ -833,9 +830,6 @@ He was being baptized in a long white dress. All the water of baptism collected 
 
 ===Chinese===
 他正穿着一件长长的白裙子受洗。所有洗礼的水汇成一大滴，顺着他那圆鼓鼓的鼻子滚下来，而她，出于对整洁的那份执着，掏出手帕把它擦掉了，接着又犯起愁来：是不是该再洗一遍。年轻的牧师正满头大汗，被自己的词儿噎得直喘。他新近才到这个教区，再说不过是个本地小子罢了。她想，把这么重要的一桩事交给他，他实在也太年轻了点。说不定不灵。他也许会把词儿的顺序念错，或者出点什么岔子。再者——罗伯特又把他的马甲扣得一塌糊涂。他这一辈子也没法把正确的扣子扣进正确的扣眼里去，怎么也救不了他。这让他整个人歪扭着，像是被拧到了一边。她得在教堂里的人注意到之前，赶紧去跟罗伯特说一说他的马甲。这种小事最容易招人嚼舌头。可她这一走，能信得过这个傻乎乎的年轻牧师，不让孩子从他手里掉下来吗？
-
----
-
 ===Original===
 Supper was over, and aged Gwenliana rose from the table to struggle back to her seat before the fire. Quietly she was slipping back into her friendly future.
 
@@ -860,21 +854,21 @@ Henry went to her and sat at her feet while she talked. There is truly a spell i
 ===Chinese===
 晚饭吃完了，年迈的格温莉安娜从桌边起身，挣扎着回到她炉前的位子上。她正悄然滑回她那个亲切的未来里去。
 
-"你明天早上几点动身？"罗伯特问。
+“你明天早上几点动身？”罗伯特问。
 
-"嗐，我想，大概七点吧，父亲。"亨利尽力装得若无其事。
+“嗐，我想，大概七点吧，父亲。”亨利尽力装得若无其事。
 
 那老婆婆在半途上停了停，锐利地看了他一眼。
 
-"亨利这要去哪儿啊？"她问。
+“亨利这要去哪儿啊？”她问。
 
-"嗐，您不知道吗？亨利明天早上就要离开我们了。他要去西印度群岛。"
+“嗐，您不知道吗？亨利明天早上就要离开我们了。他要去西印度群岛。”
 
-"不回来了吗？"她焦急地问。
+“不回来了吗？”她焦急地问。
 
-"至少这一时不回来。那儿远着呢。"
+“至少这一时不回来。那儿远着呢。”
 
-"哎呀，可是——那我得把他的前途铺在他面前了，我非得这么做——像一本翻开的书那些白页一样铺在他面前，"她欢欣喜跃地喊道，"我得把他的将来、将来里的事，都告诉他。孩子，让我好好看看你。"
+“哎呀，可是——那我得把他的前途铺在他面前了，我非得这么做——像一本翻开的书那些白页一样铺在他面前，”她欢欣喜跃地喊道，“我得把他的将来、将来里的事，都告诉他。孩子，让我好好看看你。”
 
 亨利走到她跟前，坐在她脚边，听她说话。古老的坎姆里克语里，确实藏着一种魔力。那是一种天生用来预言的语言。
 
@@ -888,13 +882,13 @@ She leaned back in her chair and closed her eyes, but if one had looked closely 
 “And thou—often has Annwn set its fanged maw to entrap the little pinch of life thou carryest about, but thou hast made thy path to go around its snaring. A thousand centuries hast thou lived since earth and sea struggled in thy generation, and a thousand eons shalt thou carry about the little pinch of life that was given thee, so only thou shelterest it from Annwn, the Chaos.”
 
 ===Chinese===
-"当然啦，"格温莉安娜说，"我要是今天早知道这事，就该去弄一副新宰的羊的肩胛骨来。那是一种比随口占卜更古远、也更受人看重的法子。而且我如今又老又僵又瘸，再也没法四处走动，去会那些在大路上游荡的鬼魂了。要是没有那本事走到闲荡的死者中间去听他们的心思，占卜出来的就要差上一截。可我还是要给你一整段人生，孙子，给你一个我盘算过的最美好的将来。"
+“当然啦，”格温莉安娜说，“我要是今天早知道这事，就该去弄一副新宰的羊的肩胛骨来。那是一种比随口占卜更古远、也更受人看重的法子。而且我如今又老又僵又瘸，再也没法四处走动，去会那些在大路上游荡的鬼魂了。要是没有那本事走到闲荡的死者中间去听他们的心思，占卜出来的就要差上一截。可我还是要给你一整段人生，孙子，给你一个我盘算过的最美好的将来。”
 
 她往椅背上一靠，闭上了眼睛，可要是有人凑近了看，便能看见它们在眼皮底下闪着光，正从那里窥视着孩子那板着的脸。她入定般地坐了很久，仿佛她那颗老迈的脑子正在梳理过去的乱麻，好理出一段笔直、能说出口的将来。终于她开了口，用的是那种专门留给可怖之事的、低沉、沙哑、吟诵般的嗓音。
 
-"这是出自阿布莱德（Abred）的传说，那时大地与水还在交战。而从它们相撞的冲击里，诞生了一缕小小的、挣扎着的生命，要一路向上蠕动，穿过重重圆环，通往圭恩维德（Gwynfyd）——那光辉的纯净。世界的历史、世界穿越虚空的旅程，都写在那最初的、笨拙的血肉里。
+“这是出自阿布莱德（Abred）的传说，那时大地与水还在交战。而从它们相撞的冲击里，诞生了一缕小小的、挣扎着的生命，要一路向上蠕动，穿过重重圆环，通往圭恩维德（Gwynfyd）——那光辉的纯净。世界的历史、世界穿越虚空的旅程，都写在那最初的、笨拙的血肉里。
 
-"而你呀——安温（Annwn）常常张开它那长着獠牙的大口，想吞掉你随身带着的那一小撮生命，可你总绕开它的罗网，另辟一条路走。自打大地与海洋在你降生时交锋以来，你已经活过了一千个世纪，而你还要把赐给你的那一小撮生命随身携带上一万个纪元——只要你护住它，不让它落进安温、那混沌之手。"
+“而你呀——安温（Annwn）常常张开它那长着獠牙的大口，想吞掉你随身带着的那一小撮生命，可你总绕开它的罗网，另辟一条路走。自打大地与海洋在你降生时交锋以来，你已经活过了一千个世纪，而你还要把赐给你的那一小撮生命随身携带上一千个纪元——只要你护住它，不让它落进安温、那混沌之手。”
 
 ===Original===
 Always she began her prophecies thus. It was a thing taught her by a wandering bard, to whom it had come, from bard to bard, back and back to the white Druids. Gwenliana paused to let her words find footing in the boy’s brain. She continued:
@@ -908,11 +902,11 @@ Always she began her prophecies thus. It was a thing taught her by a wandering b
 ===Chinese===
 她每回开始预言，都是这样开头的。这是一位云游的吟游诗人教给她的，而那诗人又是从一位又一位吟游诗人那里传下来的，一路传回去，直到那些白袍的德鲁伊。格温莉安娜停了停，好让她的话在孩子脑子里站住脚。她接着说：
 
-"这是你这一趟现世漂泊的传说。你将成为神的一道巨大光辉，传讲上帝的事。"她那双藏着的眼睛看见孩子的脸沉了下去，露出失望，便急忙喊道：
+“这是你这一趟现世漂泊的传说。你将成为神的一道巨大光辉，传讲上帝的事。”她那双藏着的眼睛看见孩子的脸沉了下去，露出失望，便急忙喊道：
 
-"且慢！我说得太靠前了。你将经历战斗和流血，剑要做你的第一任新娘。"亨利的脸为之一亮，露出喜色。"你名字的耳语，将成为召集天下勇士的一道号令。你将攻陷异教徒的城池，夺走他劫掠来的赃物。恐怖将像一只尖啸的鹰，飞在世人盾牌的上空，走在你前头。"这会儿她明白，自己的预言算是说成功了，可她赶紧往更大的荣耀上说去。
+“且慢！我说得太靠前了。你将经历战斗和流血，剑要做你的第一任新娘。”亨利的脸为之一亮，露出喜色。“你名字的耳语，将成为召集天下勇士的一道号令。你将攻陷异教徒的城池，夺走他劫掠来的赃物。恐怖将像一只尖啸的鹰，飞在世人盾牌的上空，走在你前头。”这会儿她明白，自己的预言算是说成功了，可她赶紧往更大的荣耀上说去。
 
-"海岛和大陆的治权都将归于你，你将为它们带来公正与和平。到末了，等你腰间束满了荣誉与名望，你将娶一位灵魂洁白、出身高贵的少女——一个出身好人家、又有钱的姑娘，"她说完。她睁开眼，四下里扫了一圈，等着众人称许。
+“海岛和大陆的治权都将归于你，你将为它们带来公正与和平。到末了，等你腰间束满了荣誉与名望，你将娶一位灵魂洁白、出身高贵的少女——一个出身好人家、又有钱的姑娘，”她说完。她睁开眼，四下里扫了一圈，等着众人称许。
 
 ===Original===
 “I could have done better with a sheep’s shoulder,” she said plaintively, “or if I could be walking about on the high-road now and then; but age robs you of your little pleasures and leaves you with only a cold, quiet waiting.”
@@ -922,11 +916,11 @@ Always she began her prophecies thus. It was a thing taught her by a wandering b
 “Well, then—if you think it was really good!” said Gwenliana happily. “It did seem to me that the air was propitious and my eyes clear tonight. Still, I should have liked a sheep’s shoulder.” She closed her eyes contentedly and went to dozing.
 
 ===Chinese===
-"我要是有副羊肩胛骨，能占得更好些，"她委屈地说，"或者要是我还能时不时上大路上走走也行；可人一老，就把你那些小小的乐事都夺了去，只给你留下一份冷清、安静的等候。"
+“我要是有副羊肩胛骨，能占得更好些，”她委屈地说，“或者要是我还能时不时上大路上走走也行；可人一老，就把你那些小小的乐事都夺了去，只给你留下一份冷清、安静的等候。”
 
-"嗳，得了，娘，这预言占得好，"老罗伯特说，"跟我听您占过的任何一个一样好。我看您正是到了您那通灵之术的顶峰。您把我那点害怕也驱走了，让我对亨利这趟出门放了心。如今我只为我的孩子将来要成为的人物而骄傲。只但愿他不必非得杀人。"
+“嗳，得了，娘，这预言占得好，”老罗伯特说，“跟我听您占过的任何一个一样好。我看您正是到了您那通灵之术的顶峰。您把我那点害怕也驱走了，让我对亨利这趟出门放了心。如今我只为我的孩子将来要成为的人物而骄傲。只但愿他不必非得杀人。”
 
-"那么，当真——您觉得它真占得好！"格温莉安娜高兴地说，"我也觉着今儿这空气挺吉利，我这双眼也挺清亮。不过嘛，我还是该弄副羊肩胛骨的。"她心满意足地闭上眼，打起盹来。
+“那么，当真——你觉得它真占得好！”格温莉安娜高兴地说，“我也觉着今儿这空气挺吉利，我这双眼也挺清亮。不过嘛，我还是该弄副羊肩胛骨的。”她心满意足地闭上眼，打起盹来。
 
 ### VI / VI
 
@@ -950,19 +944,19 @@ She did not weep nor move nor even seem to breathe. “Oh, my wife—Elizabeth�
 ===Chinese===
 老罗伯特一整夜在床上不安地翻来覆去，他妻子在他身边一动不动地躺着。最后，当窗外的黑暗正泛成银灰色时，她悄悄起了身。
 
-"怎么？您没睡着吗，孩子他娘？您上哪儿去？"
+“怎么？你没睡着吗，孩子他娘？你上哪儿去？”
 
-"我现在去亨利那儿。我得跟他说说话。说不定他会听我的。"她只出去了一会儿，就回来了，把头靠在罗伯特胳膊上。
+“我现在去亨利那儿。我得跟他说说话。说不定他会听我的。”她只出去了一会儿，就回来了，把头靠在罗伯特胳膊上。
 
-"亨利走了，"她说，整个身子微微一僵。
+“亨利走了，”她说，整个身子微微一僵。
 
-"走了？可他怎么能这样？这算是他头一回怯懦了，孩子他娘。他不敢跟我们告别。可我并不为他的怯懦难过，因为这怯懦里藏着他那份不舍的笃定。他受不了把自己心里的那点感觉，用言语听出来。
+“走了？可他怎么能这样？这算是他头一回怯懦了，孩子他娘。他不敢跟我们告别。可我并不为他的怯懦难过，因为这怯懦里藏着他那份不舍的笃定。他受不了把自己心里的那点感觉，用言语听出来。
 
-"嗐，孩子他娘！"她的沉默和冷淡把他吓了一跳。"他会回到我们身边来的，孩子他娘，用不了多久；也许等春草冒头的时候。他一定会回到我们身边来。我发誓。你难道不信吗？他不过是走开一个礼拜——几天罢了。嗳，相信我！
+“嗐，孩子他娘！”她的沉默和冷淡把他吓了一跳。“他会回到我们身边来的，孩子他娘，用不了多久；也许等春草冒头的时候。他一定会回到我们身边来。我发誓。你难道不信吗？他不过是走开一个礼拜——几天罢了。嗳，相信我！
 
-"那些年月确确实实是从我们这儿溜走了，亲爱的，可如今我们又像从前那样了——你还记得吗？——只是更亲近了——比过去所有的一切都更亲近。我们手里攥着过去的那些小小画面、他玩过的那些东西，富得很。只要还有一口气在，它们就永远不会离开我们。"
+“那些年月确确实实是从我们这儿溜走了，亲爱的，可如今我们又像从前那样了——你还记得吗？——只是更亲近了——比过去所有的一切都更亲近。我们手里攥着过去的那些小小画面、他玩过的那些东西，富得很。只要还有一口气在，它们就永远不会离开我们。”
 
-她没有哭，没有动，甚至像是不曾呼吸。"嗳，我的妻——伊丽莎白——你说一句，你信他会回来，很快——很快——趁你还没怎么想他的时候，"他发狂似地喊道，"别那样一声不响、失了魂地躺在那儿。等春天来的时候，他就会回到这儿来的。你一定要信，亲爱的——我的亲爱的。"他用他那双又大又温柔的手指，极轻地抚摸着身边那片纹丝不动的脸颊。
+她没有哭，没有动，甚至像是不曾呼吸。“嗳，我的妻——伊丽莎白——你说一句，你信他会回来，很快——很快——趁你还没怎么想他的时候，”他发狂似地喊道，“别那样一声不响、失了魂地躺在那儿。等春天来的时候，他就会回到这儿来的。你一定要信，亲爱的——我的亲爱的。”他用他那双又大又温柔的手指，极轻地抚摸着身边那片纹丝不动的脸颊。
 
 ### VII / VII
 
@@ -978,7 +972,7 @@ By sunup there were new miles behind him. As the yellow ball slid from behind th
 ===Chinese===
 他在熹微的晨光里从屋里溜了出来，迈开轻快的步子，踏上了通往加的夫（Cardiff）的大路。他心里揣着一团冰凉的、受了惊的东西，还犯着嘀咕：自己到底想不想走。在他想来，那点恐惧一直在跟他讲理：要是他等着道别，他就再也走不出这座石屋了——哪怕是为了西印度群岛也走不出去了。
 
-天色正泛灰，他经过那些他曾在上面翻滚嬉戏的牧场，经过那座采石场——那儿有个山洞，他和伙伴们曾在里面演那好玩的强盗游戏，每次亨利都众望所归地扮"狂野浪子"（the Wild Wag）——廷姆·肖恩·卡蒂（Twym Shone Catti）。
+天色正泛灰，他经过那些他曾在上面翻滚嬉戏的牧场，经过那座采石场——那儿有个山洞，他和伙伴们曾在里面演那好玩的强盗游戏，每次亨利都众望所归地扮“狂野浪子”（the Wild Wag）——廷姆·肖恩·卡蒂（Twym Shone Catti）。
 
 群山清清楚楚地立在他面前，像纸板剪出来的一样，山脊上镶着一道银边。一缕黎明的风从坡上吹下来，又清新又带着香气，裹着湿润泥土和落叶那股浓郁的气味。他经过时，马儿冲他尖声嘶鸣，然后又凑近来，用柔软的鼻子轻轻触碰他；而在半明半暗里啄食着迟归夜虫的鸟群，见他走近，便惊叫着扑棱棱飞起，像是在抗议。
 
@@ -992,7 +986,7 @@ The land changed. He was coming out of the mountains to a broad, unbounded count
 Midday came, and a long, clear afternoon, and still he trudged on. There was a new odor in the air, the sweet, compelling breath of the sea. He wanted to break into a run toward it like a thirsty horse. In the late afternoon an army of black clouds drew over the sky. A wind rushed out with snow in its breath, and the grasses bowed before it.
 
 ===Chinese===
-他穿过一座座他叫不出名字的村落；那些友好的小聚落，挤着一间间粗陋的棚屋，人们像看陌生人一样盯着他。这对年轻的亨利是桩快活的事。从前总都是他盯着那些身为陌生人的别人，想象他们的目的地，想象打发他们上路的、那种诱人的神秘。陌生人这个名字，让他们成了胸怀大志的了不起的人物。如今轮到他当陌生人了，被人打量、被人带着几分敬意地琢磨。他恨不得大喊一声："我正要去西印度群岛！"好把他们那一双双发愣的眼睛撑大，好抬高他们的敬意。他想，这帮蠢货、没脊梁骨的东西，既没有梦，也没有离开他们那潮湿、矮墩墩的棚屋的意志。
+他穿过一座座他叫不出名字的村落；那些友好的小聚落，挤着一间间粗陋的棚屋，人们像看陌生人一样盯着他。这对年轻的亨利是桩快活的事。从前总都是他盯着那些身为陌生人的别人，想象他们的目的地，想象打发他们上路的、那种诱人的神秘。陌生人这个名字，让他们成了胸怀大志的了不起的人物。如今轮到他当陌生人了，被人打量、被人带着几分敬意地琢磨。他恨不得大喊一声：“我正要去西印度群岛！”好把他们那一双双发愣的眼睛撑大，好抬高他们的敬意。他想，这帮蠢货、没脊梁骨的东西，既没有梦，也没有离开他们那潮湿、矮墩墩的棚屋的意志。
 
 地貌变了。他正走出山区，来到一片辽阔无垠的乡野，有些小小的起伏，也有些平地。他看见一些巨大的地洞，像是硕大无朋的地鼠掏出来的，脏兮兮的黑汉子背着一袋袋煤从洞里钻出来。矿工们把袋子倒在地面的一堆上，然后又走回那些地洞里去。他注意到，他们走路时都弓着背，仿佛那沉重的袋子还压在他们身上似的。
 
@@ -1007,9 +1001,6 @@ At length, when his hands were blue and his face raw with the wild sleet, he cra
 他仍旧顶着越聚越浓的风暴往前走，直到风暴武装上了冰霰，恶狠狠地扎他的脸，直到寒气刺透了他的外套。大路两旁偶尔有些房子，可亨利哪一家也不肯进去歇脚吃饭。他不清楚这地方的风俗，也不清楚东西的价钱，等他终于到了加的夫，那五英镑必须分毫不动。
 
 最后，当他的双手冻得发青，脸被那狂暴的冰霰刮得生疼时，他钻进了一座孤零零的石砌谷仓，里头堆满了夏天留下的干草。那里头暖和，在耳边呼啸了一路的风声过后，又格外安静。干草是甜的，蜜都干在它的茎秆里了。亨利钻进那张柔软的草床，睡了过去。
-
----
-
 ===Original===
 It was dark night when he awakened. Half-dreaming, he remembered where he was, and at once the thoughts which he had shut from him the day before thronged back with clamoring, strident voices.
 
@@ -1024,13 +1015,13 @@ A sad, slow voice broke in. “Think of your mother, Henry. She was sitting stra
 ===Chinese===
 他醒来时已是黑夜。半梦半醒间，他想起了自己在哪儿，于是头一天被他强行推开的那种种念头，立刻又吵吵嚷嚷、尖声尖气地涌了回来。
 
-"你是个傻瓜，"其中一个说，"想想那间大屋子，那些长矛，那炉明亮的火！它们这会儿都在哪儿？嗳，你再也见不着它们了。它们像梦里的东西一样没了影，你甚至连梦都跑到哪儿去了都不知道。你是个傻瓜！"
+“你是个傻瓜，”其中一个说，“想想那间大屋子，那些长矛，那炉明亮的火！它们这会儿都在哪儿？嗳，你再也见不着它们了。它们像梦里的东西一样没了影，你甚至连梦跑到哪儿去了都不知道。你是个傻瓜！”
 
-"不，不；听我说！想想我！你为什么不等伊丽莎白？你是不是害怕了？没错，你害怕了。这小子是个懦夫，弟兄们。他怕一个黄头发的小丫头——一个佃户的女儿。"
+“不，不；听我说！想想我！你为什么不等伊丽莎白？你是不是害怕了？没错，你害怕了。这小子是个懦夫，弟兄们。他怕一个黄头发的小丫头——一个佃户的女儿。”
 
-一个哀伤、缓慢的声音插进来。"想想你母亲吧，亨利。你最后见她时，她正笔直、一动不动地坐着。可你没有走到她身边。你走的时候只在门口望了她一眼。说不定她已经死在她那张椅子里了，眼里还留着那种受了伤的神色。你怎么知道呢？还有罗伯特，你亲生父亲——你现在想想他吧——孤零零的，又悲伤，又茫然。这都是你造的孽，亨利；因为你一心要去西印度群岛，你就没有替任何人想过。"
+一个哀伤、缓慢的声音插进来。“想想你母亲吧，亨利。你最后见她时，她正笔直、一动不动地坐着。可你没有走到她身边。你走的时候只在门口望了她一眼。说不定她已经死在她那张椅子里了，眼里还留着那种受了伤的神色。你怎么知道呢？还有罗伯特，你亲生父亲——你现在想想他吧——孤零零的，又悲伤，又茫然。这都是你造的孽，亨利；因为你一心要去西印度群岛，你就没有替任何人想过。”
 
-"那你又懂得什么将来呢？"一个细微、怯懦的声音问，"将来会很冷，说不定你会冻死。要不就是哪个陌生人为了你那点钱杀了你，虽然那点钱少得可怜。这种事是发生过的。从前总有个人照看你，看着你别受委屈。嗳，你会挨饿！你会冻死！你会送命！我敢肯定！"
+“那你又懂得什么将来呢？”一个细微、怯懦的声音问，“将来会很冷，说不定你会冻死。要不就是哪个陌生人为了你那点钱杀了你，虽然那点钱少得可怜。这种事是发生过的。从前总有个人照看你，看着你别受委屈。嗳，你会挨饿！你会冻死！你会送命！我敢肯定！”
 
 ===Original===
 Then the noises of the barn edged in among his tormentors. The storm was past, but a breeze sighed around corners with infinite, ghostly sadness. Now and again it voiced a little wail of sorrow. There was a creaking in the hay as though every straw squirmed and tried to move stealthily. Bats flitted about in the dark gnashing their tiny teeth, and the mice were screaming horribly. Bats and mice seemed to be glaring at him from obscurity with small, mean eyes.
@@ -1056,7 +1047,7 @@ When the Armada fell before the English and the angry sea, Spain was terrified a
 And Britain thrust her hand into the Caribbean; a few islands came under her power﻿—Jamaica, Barbados. Now the products of the home island could be sold in colonies. It added prestige to a little country to have colonies, provided they were strongly populated; and England began to populate her new possessions.
 
 ===Chinese===
-一个多世纪以来，西班牙和葡萄牙在教皇的许可下瓜分了新世界，巡弋着自己的领地以防外人染指，而英国只能在一旁焦躁地看着。对于被大海囚禁的英格兰而言，这是一桩苦事。但德雷克终于冲破了这道屏障，驾着他的小船「金鹿号」（Golden Hind）驶过那片禁海。西班牙那些红色的大船起初只把德雷克当作一只嗡嗡作响、惹人厌烦的小毒虫，随手便可拍死；可当这只虫子掏空了他们浮动的城堡、烧毁了一两座城镇、甚至在横穿地峡的神圣运宝路上设下陷阱时，他们不得不改了看法。这虫子是只大胡蜂，是蝎子，是蝰蛇，是蛟龙。他们给他取名「龙」（El Draque），于是一种对英国人的恐惧在新世界蔓延开来。
+一个多世纪以来，西班牙和葡萄牙在教皇的许可下瓜分了新世界，巡弋着自己的领地以防外人染指，而英国只能在一旁焦躁地看着。对于被大海囚禁的英格兰而言，这是一桩苦事。但德雷克终于冲破了这道屏障，驾着他的小船“金鹿号”（Golden Hind）驶过那片禁海。西班牙那些红色的大船起初只把德雷克当作一只嗡嗡作响、惹人厌烦的小毒虫，随手便可拍死；可当这只虫子掏空了他们浮动的城堡、烧毁了一两座城镇、甚至在横穿地峡的神圣运宝路上设下陷阱时，他们不得不改了看法。这虫子是只大胡蜂，是蝎子，是蝰蛇，是蛟龙。他们给他取名“龙”（El Draque），于是一种对英国人的恐惧在新世界蔓延开来。
 
 当无敌舰队在英格兰人和怒海面前覆灭时，西班牙被一股从如此弹丸小岛上散发出的新力量吓坏了。一想到那些雕饰华美的战船沉入海底、或是在爱尔兰海岸被撕成碎片，便令人黯然。
 
@@ -1074,7 +1065,7 @@ And rows of coffee and oranges and cane and cocoa grew and ever spread out on th
 England was becoming a sea power with her governors and palaces and clerks in the New World, and ships of manufactured things were sailing out of Liverpool and Bristol in ever increasing numbers.
 
 ===Chinese===
-次子们、败家子、倾家荡产的绅士们扬帆驶向印度群岛（the Indies）。这倒是个甩掉危险人物的好法子。国王只消在印度群岛赐他一块地，再表示希望他住到自己的领地上去、为英国王室的利益耕种那片沃土便罢。
+次子们、败家子、倾家荡产的绅士们扬帆驶向西印度群岛（the Indies）。这倒是个甩掉危险人物的好法子。国王只消在西印度群岛赐他一块地，再表示希望他住到自己的领地上去、为英国王室的利益耕种那片沃土便罢。
 
 那些驶离港口的船上挤满了殖民者：赌徒、掮客、皮条客、异端教徒、教皇派——人人都想占有土地，却没人肯耕种。葡萄牙和荷兰的贩奴船从非洲搬运黑色肉体，却怎么也赶不上那些吵嚷着要人手的人日益增长的需求。
 
@@ -1120,9 +1111,9 @@ There were a great many people in the room sitting at the long tables or leaning
 Young Henry lost himself in the lovely clamor of the room. He was hearing new speech and seeing new sights: the earrings of the Genoese; the short knife-like swords of the Dutch; the colors of faces from beet red to wind-bitten brown. All day he might have stood there with no knowledge in him of the passing of time.
 
 ===Chinese===
-他终于来到一家热闹的客栈。客栈叫「三狗」，招牌上的三只狗画得倒很像三只受惊的单峰骆驼。亨利走进去，只见一间大屋子里挤满了人。他向一个系着围裙的胖男人打听能否吃顿早餐。
+他终于来到一家热闹的客栈。客栈叫“三狗”，招牌上的三只狗画得倒很像三只受惊的单峰骆驼。亨利走进去，只见一间大屋子里挤满了人。他向一个系着围裙的胖男人打听能否吃顿早餐。
 
-「你有钱吗？」店老板疑心地问。
+“你有钱吗？”店老板疑心地问。
 
 亨利让光照见手心里一枚金币；仿佛他施了个权力的符咒，那围裙立刻躬身哈腰，轻轻地挽住他的胳膊。亨利点了早餐，便站着打量起这客栈来。
 
@@ -1170,39 +1161,39 @@ And the sailor laughed heartily.
 ===Chinese===
 一只大手搭上了他的胳膊肘，那是一只布满老茧、如戴手套般的手；亨利低头看见一张爱尔兰水手宽阔、憨厚的脸。
 
-「坐下吧，小伙子，跟科克（Cork）来的、一个叫蒂姆（Tim）的老实水手坐一块儿？」他一边说，一边猛地往邻座那人身上挤，把那人挤得歪向一旁，在长凳尽头给这男孩腾出一条窄缝。要说粗鲁的温柔，再没有哪个民族比得上爱尔兰人。而亨利坐下时，并不知道这个科克来的水手早已瞧见了他的金币。
+“坐下吧，小伙子，跟科克（Cork）来的、一个叫蒂姆（Tim）的老实水手坐一块儿？”他一边说，一边猛地往邻座那人身上挤，把那人挤得歪向一旁，在长凳尽头给这男孩腾出一条窄缝。要说粗鲁的温柔，再没有哪个民族比得上爱尔兰人。而亨利坐下时，并不知道这个科克来的水手早已瞧见了他的金币。
 
-「谢谢你，」他说，「你们这是要往哪儿开船？」
+“谢谢你，”他说，“你们这是要往哪儿开船？”
 
-「啊！船到哪儿我就跟着到哪儿，」蒂姆答道，「我是科克来的老实水手，没别的毛病，就是口袋里从没见过一个子儿的亮光。这会儿我正犯愁呢，这顿丰盛的早餐该怎么付账，我一个子儿都没有，」他慢条斯理、一字一顿地说。
+“啊！船到哪儿我就跟着到哪儿，”蒂姆答道，“我是科克来的老实水手，没别的毛病，就是口袋里从没见过一个子儿的亮光。这会儿我正犯愁呢，这顿丰盛的早餐该怎么付账，我一个子儿都没有，”他慢条斯理、一字一顿地说。
 
-「哎，要是你没钱，我来请你吃——只要你给我讲讲大海和船的事。」
+“哎，要是你没钱，我来请你吃——只要你给我讲讲大海和船的事。”
 
-「我就知道你是个体面人，」蒂姆嚷道，「我一眼瞧见你就知道，你那么和气——先来一小杯开个头？」他不等亨利应允就嚷着要了酒，酒来了，他把那棕色的酒液举到眼前端详。
+“我就知道你是个体面人，”蒂姆嚷道，“我一眼瞧见你就知道，你那么和气——先来一小杯开个头？”他不等亨利应允就嚷着要了酒，酒来了，他把那棕色的酒液举到眼前端详。
 
-「爱尔兰人管它叫『uisquebaugh』，意思是生命之水；英国人叫它『威士忌』——不过是水罢了。嘿！要是水都有这么醇厚的酒体和正经的暖意，我就不当水手，改去游泳啦！」他放声大笑，把杯子一仰而尽。
+“爱尔兰人管它叫‘uisquebaugh’，意思是生命之水；英国人叫它‘威士忌’——不过是水罢了。嘿！要是水都有这么醇厚的酒体和正经的暖意，我就不当水手，改去游泳啦！”他放声大笑，把杯子一仰而尽。
 
-「我要去印度群岛，」亨利说，想引他回头谈海上的事。
+“我要去西印度群岛，”亨利说，想引他回头谈海上的事。
 
-「印度群岛？嘿，我也是，明儿一早就走，去巴巴多斯，船上装着刀子、镰刀和给种植园的布料。那是条好船——布里斯托尔的船——可船长是个硬心肠的人，满脑子的宗教，是从普利茅斯的殖民地来的。他冲你吼地狱的烈火，还管那叫祷告和忏悔，可我琢磨着，那一切燃烧里头有他的快活呢。要是随了他，咱们都得痛痛快快地烧上一场。我搞不懂他那门宗教，里头一句圣母颂都没有，那还算什么宗教呢？」
+“西印度群岛？嘿，我也是，明儿一早就走，去巴巴多斯，船上装着刀子、镰刀和给种植园的布料。那是条好船——布里斯托尔的船——可船长是个硬心肠的人，满脑子的宗教，是从普利茅斯的殖民地来的。他冲你吼地狱的烈火，还管那叫祷告和忏悔，可我琢磨着，那一切燃烧里头有他的快活呢。要是随了他，咱们都得痛痛快快地烧上一场。我搞不懂他那门宗教，里头一句圣母颂都没有，那还算什么宗教呢？”
 
-「你看——你看，我能不能——能不能跟你们同船去？」亨利哽咽着问。
+“你看——你看，我能不能——能不能跟你们同船去？”亨利哽咽着问。
 
 蒂姆那双憨厚的眼睛垂下了眼睑。
 
-「要是你有十英镑就好了，」他慢吞吞地说，随即看见男孩脸上的悲色，又改口，「我是说，五英镑——」
+“要是你有十英镑就好了，”他慢吞吞地说，随即看见男孩脸上的悲色，又改口，“我是说，五英镑——”
 
-「我手头有四英镑出头。」亨利伤心地插嘴。
+“我手头有四英镑出头。”亨利伤心地插嘴。
 
-「嗯，四英镑也许也成。你把那四英镑给我，我去跟船长说说。他人不坏，处熟了就知道，只是古怪、信教信得紧。哎，别那样看着我。你跟我来吧。我总不至于骗走一个请我吃早餐的孩子的四英镑。」他脸上绽开一个大大的笑容。
+“嗯，四英镑也许也成。你把那四英镑给我，我去跟船长说说。他人不坏，处熟了就知道，只是古怪、信教信得紧。哎，别那样看着我。你跟我来吧。我总不至于骗走一个请我吃早餐的孩子的四英镑。”他脸上绽开一个大大的笑容。
 
-「来，」他说，「咱们喝一杯，庆你能跟咱们一块儿上『布里斯托尔女郎号』（Bristol Girl）。我要我的生命之水，你要你的上好葡萄酒！」这时早餐端上来了，两人便大吃起来。吃了几口，亨利说：
+“来，”他说，“咱们喝一杯，庆你能跟咱们一块儿上‘布里斯托尔女郎号’（Bristol Girl）。我要我的生命之水，你要你的上好葡萄酒！”这时早餐端上来了，两人便大吃起来。吃了几口，亨利说：
 
-「我叫亨利·摩根。你除了蒂姆，还叫什么名字？」
+“我叫亨利·摩根。你除了蒂姆，还叫什么名字？”
 
 那水手由衷地笑了。
 
-「嘿，除了蒂姆，我要是还有个名字，你准能在科克哪个车辙里找着它踢来踢去。我爹娘没等着告诉我我的名字。可蒂姆这名字不用给就落到了我身上。蒂姆是一种不要钱的名字，你只管拿来用，没人过问，就像那些异端教徒在街上撒的小纸片，撒完就溜，生怕被人瞧见跟那些纸片在一起。你可以把蒂姆当空气一样呼吸，没人会来揪住你。」
+“嘿，除了蒂姆，我要是还有个名字，你准能在科克哪个车辙里找着它踢来踢去。我爹娘没等着告诉我我的名字。可蒂姆这名字不用给就落到了我身上。蒂姆是一种不要钱的名字，你只管拿来用，没人过问，就像那些异端教徒在街上撒的小纸片，撒完就溜，生怕被人瞧见跟那些纸片在一起。你可以把蒂姆当空气一样呼吸，没人会来揪住你。”
 
 ===Original===
 Breakfast over, they went into the street, busy with the trade of carters and orange boys and peddling old women. The town was crying its thousand wares, and it seemed that delicate things from the far, unearthly corners of the world had been brought by the ships and dumped like clods on the dusty counters of Cardiff: lemons; cases of coffee and tea and cocoa; bright Eastern rugs; and the weird medicines of India to make you see things that are not, and to feel pleasures that fly away again. Standing in the streets were barrels and earthen jugs of wine from the banks of the Loire and the Peruvian slopes.
@@ -1240,35 +1231,35 @@ The hungry master appraised Henry, running his eyes from the sturdy legs to the 
 ===Chinese===
 吃完早餐，他们走到街上，街上满是赶车的、卖橘子的男孩和兜售货物的老妇人的喧嚷。镇子叫卖着上千种货物，仿佛世上那些遥远、非人间的角落的精致物什都被船运了来，像土块一样堆在加的夫积着灰的柜台上：柠檬；一箱箱的咖啡、茶叶和可可；鲜亮的东方地毯；还有印度那些古怪的药，能让你看见不存在的东西，尝到转瞬即逝的欢愉。街头立着一桶桶、一坛坛的酒，来自卢瓦尔河两岸和秘鲁的山坡。
 
-他们又回到码头，回到那些美丽的船边。柏油、晒焦的麻绳的气味和海水的清甜，随着水面上的风扑面而来。终于，在那排船的尽头，亨利看见一艘黑色的大船，船头用金字漆着「布里斯托尔女郎号」。在这海上的尤物面前，整个镇子和所有那些扁平的废船都显得丑陋而寒碜。她那流畅的曲线和浑然天成的稳健，是叫人倒吸一口凉气、心生欢喜的补剂。崭新的白帆挂在横桁上，像一个个细长的蚕茧，甲板上是新刷的黄油漆。她停在那儿，随着缓缓的涌浪轻轻起伏，像是急不可耐地要朝你想象的任何一片土地飞去。她是港里那些暗褐色小船当中的一位示巴女王。
+他们又回到码头，回到那些美丽的船边。柏油、晒焦的麻绳的气味和海水的清甜，随着水面上的风扑面而来。终于，在那排船的尽头，亨利看见一艘黑色的大船，船头用金字漆着“布里斯托尔女郎号”。在这海上的尤物面前，整个镇子和所有那些扁平的废船都显得丑陋而寒碜。她那流畅的曲线和浑然天成的稳健，是叫人倒吸一口凉气、心生欢喜的补剂。崭新的白帆挂在横桁上，像一个个细长的蚕茧，甲板上是新刷的黄油漆。她停在那儿，随着缓缓的涌浪轻轻起伏，像是急不可耐地要朝你想象的任何一片土地飞去。她是港里那些暗褐色小船当中的一位示巴女王。
 
-「啊，真是艘气派的船——漂亮的船，」亨利惊呼，看呆了。
+“啊，真是艘气派的船——漂亮的船，”亨利惊呼，看呆了。
 
-蒂姆很得意。「你只管上船来，看看那船上的装备——全是新的。我去跟船长说说你的事。」
+蒂姆很得意。“你只管上船来，看看那船上的装备——全是新的。我去跟船长说说你的事。”
 
 亨利站在船中部，那个大块头水手走向船尾，在一具穿旧制服的、瘦骨嶙峋的人面前摘下帽子。
 
-「我这儿有个小子，」他说——亨利听不见——「一心想去印度群岛的小子，我想您也许乐意带上他，先生。」
+“我这儿有个小子，”他说——亨利听不见——“一心想去西印度群岛的小子，我想您也许乐意带上他，先生。”
 
 面有饥色的船长皱起眉瞪着他。
 
-「他壮实吗？到了岛上能派上用场吗，水手长？这帮人太多不到一个月就死了，下一趟又得费事。」
+“他壮实吗？到了岛上能派上用场吗，水手长？这帮人太多不到一个月就死了，下一趟又得费事。”
 
-「他就在那儿，在我身后，先生。您自己瞧，站在那儿——而且筋骨结实、身板紧凑着呢。」
+“他就在那儿，在我身后，先生。您自己瞧，站在那儿——而且筋骨结实、身板紧凑着呢。”
 
 那面有饥色的船长上下打量亨利，目光从结实的腿扫到饱满的胸膛，越来越满意。
 
-「他确实是个壮实的小子；这活儿干得不错，蒂姆。你可以拿到一笔酒钱，海上还能多一份朗姆酒的配给。可他知道这桩安排吗？」
+“他确实是个壮实的小子；这活儿干得不错，蒂姆。你可以拿到一笔酒钱，海上还能多一份朗姆酒的配给。可他知道这桩安排吗？”
 
-「一点儿也不知道。」
+“一点儿也不知道。”
 
-「那好，别告诉他。让他到厨房去干活。他会以为自己是在做工抵船钱。省得他嚎丧搅了不当班的人。等他到了那儿再说。」船长微微一笑，从蒂姆身边踱开。
+“那好，别告诉他。让他到厨房去干活。他会以为自己是在做工抵船钱。省得他嚎丧搅了不当班的人。等他到了那儿再说。”船长微微一笑，从蒂姆身边踱开。
 
-「你可以跟咱们同船走了，」水手喊道，亨利欢喜得动弹不得。「不过，」蒂姆又一本正经地说，「四英镑不够付船钱的。你得到厨房里干点活，咱们才好开船。」
+“你可以跟咱们同船走了，”水手喊道，亨利欢喜得动弹不得。“不过，”蒂姆又一本正经地说，“四英镑不够付船钱的。你得到厨房里干点活，咱们才好开船。”
 
-「什么都行，」亨利说，「只要能跟你们走，什么都行。」
+“什么都行，”亨利说，“只要能跟你们走，什么都行。”
 
-「那咱们上岸去，为这趟美妙、自由的航行干一杯；我要我的生命之水，你要你那上好的葡萄酒。」
+“那咱们上岸去，为这趟美妙、自由的航行干一杯；我要我的生命之水，你要你那上好的葡萄酒。”
 
 ===Original===
 They sat in a dusty shop whose walls were lined with bottles of all shapes and volumes, little pudgy flasks to giant demijohns. After a time they sang together, beating out the measures with their hands and smiling foolishly at each other. But at length the warm wine of Oporto filled the boy with a pleasant sadness. He felt that there were tears coming to his eyes, and he was rather glad of it. It would show Tim that he had his sorrows﻿—that he was not just a feather-head boy with a craving to go to the Indies. He would reveal his depths.
@@ -1278,11 +1269,11 @@ They sat in a dusty shop whose walls were lined with bottles of all shapes and v
 "I know," said Tim softly. "I know it's a sad thing to a man to be leaving a girl and running off to sea. Haven't I left hundreds of them﻿—and all beautiful? But here's another cup to you, boy. Wine is better to a woman than all the sweet pastes of France, and a man drinking it. Wine makes every woman lovely. Ah! if the homely ones would only put out a little font of wine in the doors of their houses like the holy water to a church, there would be more marriage in the towns. A man would never know the lack they had for looks. But have another cup of the grand wine, sad boy, and it may be a princess, and you leaving her behind you."
 
 ===Chinese===
-他们坐在一间积尘的小店里，四壁摆满了各式各样、大大小小的瓶子，从矮胖的小壶到巨大的细颈坛应有尽有。过了一会儿，两人一起唱起歌来，用手拍着节拍，傻呵呵地相视而笑。但渐渐地，温热的波特酒使这男孩生出一种愉悦的忧伤。他觉得眼泪要涌上眼眶，倒还挺高兴的。这样就能让蒂姆知道他也有自己的伤心事——他不是个只想着去印度群岛的轻浮小子。他要显露自己的深沉。
+他们坐在一间积尘的小店里，四壁摆满了各式各样、大大小小的瓶子，从矮胖的小壶到巨大的细颈坛应有尽有。过了一会儿，两人一起唱起歌来，用手拍着节拍，傻呵呵地相视而笑。但渐渐地，温热的波特酒使这男孩生出一种愉悦的忧伤。他觉得眼泪要涌上眼眶，倒还挺高兴的。这样就能让蒂姆知道他也有自己的伤心事——他不是个只想着去西印度群岛的轻浮小子。他要显露自己的深沉。
 
-「你知道吗，蒂姆，」他说，「我离开了一个姑娘，她叫伊丽莎白（Elizabeth）。她的头发是金色的——像晨光一样的金色。我走的前一夜，我唤她，她在黑暗中来到我身边；黑暗像帐篷一样笼罩着我们，又冷。她哭啊哭，求我留下，哪怕我跟她说那些好东西、小饰物、绸缎，说我过些时候就带回来给她。她怎么也劝不住，一想到她为我的离去而在那儿哭，我心里就难受。」热泪盈上了他的眼眶。
+“你知道吗，蒂姆，”他说，“我离开了一个姑娘，她叫伊丽莎白（Elizabeth）。她的头发是金色的——像晨光一样的金色。我走的前一夜，我唤她，她在黑暗中来到我身边；黑暗像帐篷一样笼罩着我们，又冷。她哭啊哭，求我留下，哪怕我跟她说那些好东西、小饰物、绸缎，说我过些时候就带回来给她。她怎么也劝不住，一想到她为我的离去而在那儿哭，我心里就难受。”热泪盈上了他的眼眶。
 
-「我知道，」蒂姆轻声说，「我知道男人丢下一个姑娘、跑去当水手是件伤心事。我丢下的姑娘少说也有几百个——个个都美。可来，再为你干一杯，孩子。酒比法兰西所有的甜点心都更待见女人，只要有个男人喝着它。酒能让每个女人都变美。啊！要是那些其貌不扬的女人肯在自家门口摆上一小坛酒，像教堂里的圣水一样，城里的婚事就该多起来了。男人就永远察觉不出她们长相上的欠缺。再来一杯好酒，伤心的孩子，你离开的说不定还是位公主呢。」
+“我知道，”蒂姆轻声说，“我知道男人丢下一个姑娘、跑去当水手是件伤心事。我丢下的姑娘少说也有几百个——个个都美。可来，再为你干一杯，孩子。酒比法兰西所有的甜点心都更待见女人，只要有个男人喝着它。酒能让每个女人都变美。啊！要是那些其貌不扬的女人肯在自家门口摆上一小坛酒，像教堂里的圣水一样，城里的婚事就该多起来了。男人就永远察觉不出她们长相上的欠缺。再来一杯好酒，伤心的孩子，你离开的说不定还是位公主呢。”
 
 ### II / II
 
@@ -1298,15 +1289,15 @@ Porlock they passed on the port side, and Illfracombe, and many vague villages t
 The sea rose up and snarled at them, while the ship ran before the crying dogs of the wind like a strong, confident stag, ran bravely under courses and spritsail. The wind howled out of Winter's home in the north, and the *Bristol Girl* mocked it across its face to the southwest. It was cold; the freezing shrouds twanged in the wind like great harp strings plucked by a demented giant, and the yards groaned their complaint to the tugging sails.
 
 ===Chinese===
-他们启程前往印度群岛——那美好的、遥远的、男孩们的梦境栖居的印度群岛。清晨硕大的太阳挣扎在灰色的薄雾里，甲板上水手们如同一窝被捣毁的蜂巢里愤怒的蜂群。短促的命令声里，水手们攀上桅索，沿横桁挪动身子。绕着绞盘的一圈人唱起绞盘号子，铁锚从海中升起，像棕色、滴水的飞蛾般贴附在船舷上。
+他们启程前往西印度群岛——那美好的、遥远的、男孩们的梦境栖居的西印度群岛。清晨硕大的太阳挣扎在灰色的薄雾里，甲板上水手们如同一窝被捣毁的蜂巢里愤怒的蜂群。短促的命令声里，水手们攀上桅索，沿横桁挪动身子。绕着绞盘的一圈人唱起绞盘号子，铁锚从海中升起，像棕色、滴水的飞蛾般贴附在船舷上。
 
-出发去印度群岛了——洁白的船帆懂得这事，它们扬开、如丝绸般轻柔地鼓满；黑色的船也懂得，它在一股清新的晨风前、顺着退去的潮水傲然前行。「布里斯托尔女郎号」小心翼翼地穿过林立的船桅，驶下长长的水道。
+出发去西印度群岛了——洁白的船帆懂得这事，它们扬开、如丝绸般轻柔地鼓满；黑色的船也懂得，它在一股清新的晨风前、顺着退去的潮水傲然前行。“布里斯托尔女郎号”小心翼翼地穿过林立的船桅，驶下长长的水道。
 
 薄雾慢慢融进了天空。坎布里亚的海岸先是变蓝，而后越来越淡，终于像沙漠里一个疯狂的幻象般消融在笔直的地平线中。黑色的群山化作一片云，又化作一缕淡淡的烟，接着坎布里亚便消失了，仿佛从未存在过。
 
 他们从左舷经过波洛克、伊尔弗勒科姆，经过许多蜷缩在德文郡褶皱里的模糊村落。甜美、和煦的风把他们送过斯特拉顿和卡默尔福德。康沃尔一里格接一里格（league）地从他们身后滑落。然后是地角（Land's End），不列颠下巴那尖尖的一端；待他们转向南方，冬天终于来了。
 
-大海掀起浪头，朝他们咆哮，而船在风的狂吠猎犬之前奔逃，像一头强壮、自信的雄鹿，在主帆和斜桁帆下勇猛地奔逃。风从冬天在北方的老巢里呼啸而出，「布里斯托尔女郎号」却迎着它的脸，朝西南方嘲弄它。天冷极了；冻僵的桅索在风中铮铮作响，像个疯癫的巨人拨弄着巨大的竖琴弦，横桁则向着拉扯的船帆哀哀地抱怨。
+大海掀起浪头，朝他们咆哮，而船在风的狂吠猎犬之前奔逃，像一头强壮、自信的雄鹿，在主帆和斜桁帆下勇猛地奔逃。风从冬天在北方的老巢里呼啸而出，“布里斯托尔女郎号”却迎着它的脸，朝西南方嘲弄它。天冷极了；冻僵的桅索在风中铮铮作响，像个疯癫的巨人拨弄着巨大的竖琴弦，横桁则向着拉扯的船帆哀哀地抱怨。
 
 ===Original===
 Four wild days the persistent storm chased them out to sea with the ship in joy at the struggle. The seamen gathered in the forecastle to boast of her fleetness and the tight shape of her. And in this time Henry exulted like a young god. The wind's frenzy was his frenzy. He would stand on the deck, braced against a mast, face into the wind, cutting it with his chin as the prow cut the water, and a chanting exultation filled his chest to bursting﻿—joy like a pain. The cold wiped off the lenses of his eyes so that he saw more clearly into the drawn distance lying in a circle around him. Here was the old desire surfeited with a new; for the winds brought longing to have sweeping wings and the whole, endless sky for scope. The ship was a rocking, quaking prison for him who would fly ahead and up. Ah! to be a god and ride on the storm! not under it. Here was the intoxication of the winds, a desire which satisfied desire while it led his yearning onward. He cried for the shoulders of omnipotence, and the elements blew into his muscles a new strength.
@@ -1326,13 +1317,13 @@ Sunday came, a day of sullen fear and foreboding on the *Bristol Girl*. Henry fi
 
 然后，正如岁末的魔鬼仆从们猛扑过来那样迅疾，他们又悄悄溜走，留下了一片清明、洁净的大海。船扬满帆，行在永恒的信风之前。那是一股来自天庭的清新、和煦的风，是航海之神专为高大的帆船吐出的气息。他们身上一切紧绷都消失了；水手们在甲板上嬉戏，像一群野性强健的孩子——因为信风里有年轻的快乐。
 
-星期天来了，在「布里斯托尔女郎号」上，这是一个阴郁、恐惧、充满不祥预感的日子。亨利做完厨房的活计，走上甲板。一个上了年纪的水手坐在舱盖上，编结着一个长插接。他的手指工作时仿佛各自都是一个灵巧的心智，因为它们的主人从不看它们。相反，他那双小小的蓝眼睛，按照水手眼睛惯有的样子，望向了万事万物的尽头之外。
+星期天来了，在“布里斯托尔女郎号”上，这是一个阴郁、恐惧、充满不祥预感的日子。亨利做完厨房的活计，走上甲板。一个上了年纪的水手坐在舱盖上，编结着一个长插接。他的手指工作时仿佛各自都是一个灵巧的心智，因为它们的主人从不看它们。相反，他那双小小的蓝眼睛，按照水手眼睛惯有的样子，望向了万事万物的尽头之外。
 
-「这么说，你想知道绳索的奥秘？」他说，目光不离地平线，「嗯，你只管看着就行。我干这活儿干得太久了，老脑筋已经忘了怎么干；只有手指还记得。我要是一边想一边干，反倒乱套了。你想当个水手，将来攀上桅杆去吗？」
+“这么说，你想知道绳索的奥秘？”他说，目光不离地平线，“嗯，你只管看着就行。我干这活儿干得太久了，老脑筋已经忘了怎么干；只有手指还记得。我要是一边想一边干，反倒乱套了。你想当个水手，将来攀上桅杆去吗？”
 
-「哎，我想啊，要是我能学会门道的话。」亨利说。
+“哎，我想啊，要是我能学会门道的话。”亨利说。
 
-「学门道倒也不难。你得先学会忍受那些岸上人听都没听过的苦。这是头一桩。那苦得很，可一旦入了行，就再也离不开了。我这把老骨头十几年了，一直想靠岸，想搁在前头有炉火的地方停一停。我想歇下来想想事儿，然后死。可没用。每次我都发觉自己跑断了腿，去上这一条或那一条船。」
+“学门道倒也不难。你得先学会忍受那些岸上人听都没听过的苦。这是头一桩。那苦得很，可一旦入了行，就再也离不开了。我这把老骨头十几年了，一直想靠岸，想搁在前头有炉火的地方停一停。我想歇下来想想事儿，然后死。可没用。每次我都发觉自己跑断了腿，去上这一条或那一条船。”
 
 ===Original===
 He was interrupted by a vicious ringing of the ship's bell.
@@ -1356,21 +1347,21 @@ The Bo's'n, Tim, had come up with his last words, and now he took Henry's arm pr
 ===Chinese===
 他的话被一阵凶狠的船铃声打断了。
 
-「来，」他说，「船长要给咱们讲滚烫的故事了。」
+“来，”他说，“船长要给咱们讲滚烫的故事了。”
 
 那副骷髅面孔的船长手持他的上帝，站在船员面前。众人恐惧地望着他，像小鸟盯着逼近的蛇，因为他的信仰就在他眼里，狂怒的话语从他那两片薄唇间落下。
 
-「上帝只用他那摧毁万力的名号轻轻触了你们一下，」他嚷道，「他只让你们瞧了瞧他小指头的力气，好让你们在上地狱烈火中嚎叫之前忏悔。在那可怕的风里聆听主的名号，忏悔你们的淫行和渎神吧！啊！他连你们脑子里的邪念都要惩办。
+“上帝只用他那摧毁万力的名号轻轻触了你们一下，”他嚷道，“他只让你们瞧了瞧他小指头的力气，好让你们在地狱烈火中嚎叫之前忏悔。在那可怕的风里聆听主的名号，忏悔你们的淫行和渎神吧！啊！他连你们脑子里的邪念都要惩办。
 
-「大海里有一则寓言，本该像一只冰冷的手扼住你们的喉咙，用那恐怖使你们窒息。可如今风暴过去了，你们却把它忘了。你们快快活活，心里没有一丝悔意。但要从主的这一课里汲取教训。忏悔吧！忏悔吧！否则烈怒将毁灭你们。」
+“大海里有一则寓言，本该像一只冰冷的手扼住你们的喉咙，用那恐怖使你们窒息。可如今风暴过去了，你们却把它忘了。你们快快活活，心里没有一丝悔意。但要从主的这一课里汲取教训。忏悔吧！忏悔吧！否则烈怒将毁灭你们。”
 
 他疯狂地挥舞双臂，讲起那些可怜、孤独的死者，如何为区区人类的过失而受苦、燃烧；末了他把众人吓得四散而去。
 
-「不是那样的，」老水手激烈地对亨利说，「别信他那套疯话。是谁造了那场风暴——上帝也好，魔鬼也罢——造它本是为它自己，并从中取乐。一个能把风抡得如此之狠的存在，才不会去操心一片在无垠里漂着的小木片。我知道我就不会，我要是那个上帝或魔鬼的话。」
+“不是那样的，”老水手激烈地对亨利说，“别信他那套疯话。是谁造了那场风暴——上帝也好，魔鬼也罢——造它本是为它自己，并从中取乐。一个能把风抡得如此之狠的存在，才不会去操心一片在无垠里漂着的小木片。我知道我就不会，我要是那个上帝或魔鬼的话。”
 
 水手长蒂姆，在他最后几句话时走了过来，此刻护住般地挽住了亨利的胳膊。
 
-「你说得对，」他说，「可千万别让他知道你说了这种话、甚至听了这种话，不然他就要拿绳头给你演示上帝的大能了。他跟他的上帝合伙整起你来可够你受的，何况你不过是个在厨房里刷锅的小子。」
+“你说得对，”他说，“可千万别让他知道你说了这种话、甚至听了这种话，不然他就要拿绳头给你演示上帝的大能了。他跟他的上帝合伙整起你来可够你受的，何况你不过是个在厨房里刷锅的小子。”
 
 ===Original===
 The trade wind blew on unceasingly, and, when his scouring and peeling were done, Henry talked with the men while he laid hand to the ropes and went aloft and learned the names and workings of the ship's gear. The sailors found him a quiet, courteous boy with a way of looking at them as though their speech were a great gift and they wise, kind men to be giving it to him; and so they taught him what they could, for very plainly this boy was born to the sea. He learned the short and long haul chanteys, the one quick and nervous and the other a slow, swinging rhythm. He sang with them the songs of death and mutiny and blood in the sea. To his lips came the peculiar, clean swearing of sailors; phrases of filth and blasphemy and horror, washed white by their utter lack of meaning in his mouth.
@@ -1380,7 +1371,7 @@ And in the nights he lay back quietly while the men talked of wonders seen and i
 ===Chinese===
 信风不停地吹着，等亨利擦洗削皮的活计干完，他便一边和众人在一块儿搭手拉绳、攀上桅杆，一边学着船上索具的名称和门道。水手们发现这是个沉静、有礼的男孩，他看他们的神情，仿佛他们的话是件了不起的礼物，而他们是肯把礼物赐给他的智者、善人；于是他们尽其所能地教他，因为很显然这男孩是生来要归于大海的。他学会了短拉和长拉的号子，一种急促、神经质，另一种缓慢、摇摆。他跟着他们唱那些关于死亡、哗变和海上血腥的歌。一些水手特有的、利落的脏话也到了他嘴边；那些肮脏、渎神、骇人的词句，因在他嘴里全无意义，倒被洗得白净了。
 
-夜里，他静静躺着，听众人讲那些见过的和想象出的奇事：长达一里的巨蟒，缠住船、绞碎它、吞下它；还有大得背上长着树木、溪流和整座村落的巨龟，五百年才沉一次。摇曳的灯下，他们讲芬兰人怎样为复仇吹起致命的风暴；讲海鼠如何游到船边、啃穿船板把船弄沉。他们颤声说，谁要是一眼瞧见那可怕的、黏糊糊的克拉肯，便再也回不到陆地，因为诅咒落到了他身上。他们的话里还有海龙卷，还有在海里哞哞叫、像陆地上的牛一样哺育小牛的海牛；以及永无止境地在大洋上航行、寻找一个失落港口的鬼船，它们的索具由白骨森森的水手操纵。亨利躺在那儿，屏息以他那急切贪婪的心去捕捉他们的每一个字。
+夜里，他静静躺着，听众人讲那些见过的和想象出的奇事：长达一英里的巨蟒，缠住船、绞碎它、吞下它；还有大得背上长着树木、溪流和整座村落的巨龟，五百年才沉一次。摇曳的灯下，他们讲芬兰人怎样为复仇吹起致命的风暴；讲海鼠如何游到船边、啃穿船板把船弄沉。他们颤声说，谁要是一眼瞧见那可怕的、黏糊糊的克拉肯，便再也回不到陆地，因为诅咒落到了他身上。他们的话里还有海龙卷，还有在海里哞哞叫、像陆地上的牛一样哺育小牛的海牛；以及永无止境地在大洋上航行、寻找一个失落港口的鬼船，它们的索具由白骨森森的水手操纵。亨利躺在那儿，屏息以他那急切贪婪的心去捕捉他们的每一个字。
 
 ===Original===
 "On such a night," Tim stretched himself and said, "I know nothing of your big snakes at all, nor have I seen the kraken, God save me! But I've a bit of a tale myself if you'll be listening.
@@ -1410,34 +1401,31 @@ And in the nights he lay back quietly while the men talked of wonders seen and i
 "Well, three of us came floating ashore on an extra spar, and two of them crazed﻿—poor souls﻿—and wild like cats. I never did be hearing whether any others were saved or not, but I'm thinking not. And that's the nearest I've ever seen with my eyes the things you do be talking of. But they say on clear nights in the Indian Ocean you can be seeing the poor murdered Hindu ghosts chasing the dead da Gama about in the sky. And I have heard that these same Hindus are a very unfruitful people to pick out, and you going in for murder."
 
 ===Chinese===
-「这样的夜里，」蒂姆伸了个懒腰，说，「你们那些大蛇我是一概不知，那克拉肯我也没见过，老天保佑！不过我自己倒有段小故事，你们要是肯听的话。
+“这样的夜里，”蒂姆伸了个懒腰，说，“你们那些大蛇我是一概不知，那克拉肯我也没见过，老天保佑！不过我自己倒有段小故事，你们要是肯听的话。
 
-「那会儿我跟这儿这位一样，还是个毛小子，在一条自由船上当差，那船在洋面上东游西荡，这儿捡一点、那儿捞一点——有时弄几个黑奴，有时从一条西班牙船上撸一只金戒指，那船还招架不了——能捞什么就捞什么。我们的船长是选出来的，什么文书也没有，可旗子倒是各式各样的都有，看情形挂在驾驶台上。我们要是能从望远镜里挑出一条军舰来，那就撒腿跑呗。
+“那会儿我跟这儿这位一样，还是个毛小子，在一条自由船上当差，那船在洋面上东游西荡，这儿捡一点、那儿捞一点——有时弄几个黑奴，有时从一条西班牙船上撸一只金戒指，那船还招架不了——能捞什么就捞什么。我们的船长是选出来的，什么文书也没有，可旗子倒是各式各样的都有，看情形挂在驾驶台上。我们要是能从望远镜里挑出一条军舰来，那就撒腿跑呗。
 
-「咳，反正，我跟你们说，一天早上右舷出现一条小帆船，我们润好帆要追上去；还真追上了。是条西班牙船，里头没多少东西，只有盐和生皮。可我们把舱房一翻，里头有个高挑、挺拔的女人，一头黑发，雪白的长额头，还有我这辈子见过的最纤细的手指。我们就把她带上船，别的没要。船长要把那女人领到后甲板上去，跟在他身边，这时水手长走上前来。
+“咳，反正，我跟你们说，一天早上右舷出现一条小帆船，我们润好帆要追上去；还真追上了。是条西班牙船，里头没多少东西，只有盐和生皮。可我们把舱房一翻，里头有个高挑、挺拔的女人，一头黑发，雪白的长额头，还有我这辈子见过的最纤细的手指。我们就把她带上船，别的没要。船长要把那女人领到后甲板上去，跟在他身边，这时水手长走上前来。
 
-「『我们是一群自由人，』他说，『你是选出来的船长。我们也要那女人，』他说，『我们要是得不到，马上就得闹哗变。』船长皱着眉头四下扫视，可一船的人也皱着眉瞪回去；于是他耸耸肩，笑了——笑得阴险。
+“‘我们是一群自由人，’他说，‘你是选出来的船长。我们也要那女人，’他说，‘我们要是得不到，马上就得闹哗变。’船长皱着眉头四下扫视，可一船的人也皱着眉瞪回去；于是他耸耸肩，笑了——笑得阴险。
 
-「『你们怎么个定法？』他问，心想为这女人少不得要大干一架。可水手长从兜里摸出几颗骰子，往甲板上一撒。
+“‘你们怎么个定法？’他问，心想为这女人少不得要大干一架。可水手长从兜里摸出几颗骰子，往甲板上一撒。
 
-「『用这个！』他说，一眨眼全船每一个人都跪下去抢骰子。我呢，我却在那儿把那女人看了个仔细。我自个儿琢磨：『这可是个狠角色的女人，没准儿会做出狠毒的事来伤她恨的人。不成，小子，』我说，『你最好别上这场局。』
+“‘用这个！’他说，一眨眼全船每一个人都跪下去抢骰子。我呢，我却在那儿把那女人看了个仔细。我自个儿琢磨：‘这可是个狠角色的女人，没准儿会做出狠毒的事来伤她恨的人。不成，小子，’我说，‘你最好别上这场局。’
 
-「可就在那当口，那黑发的女人奔向船舷，从弹架上抓起一颗实心弹，抱在怀里，翻身跳进了海。就这么完了！我们跑到船舷去看——可只有几个气泡冒上来。
+“可就在那当口，那黑发的女人奔向船舷，从弹架上抓起一颗实心弹，抱在怀里，翻身跳进了海。就这么完了！我们跑到船舷去看——可只有几个气泡冒上来。
 
-「后来，过了两夜，值后更的人跑进前甲板舱，头发都竖起来了。『有个白东西，在我们后面游，』他说，『模样像那个跳海的女人。』
+“后来，过了两夜，值后更的人跑进前甲板舱，头发都竖起来了。‘有个白东西，在我们后面游，’他说，‘模样像那个跳海的女人。’
 
-「我们当然跑去趴在船尾栏杆上看，我什么也没瞧见；可旁人说有个东西，伸着白白长长的手，来够我们的尾柱，不是在游，就是拖着跟在我们后头，像船是块磁石、它是一片铁似的。你们想吧，那晚哪还有什么觉睡。睡着了的，梦里也又哭又叫；这梦里的哭叫意味着什么，我就不必告诉你们了。
+“我们当然跑去趴在船尾栏杆上看，我什么也没瞧见；可旁人说有个东西，伸着白白长长的手，来够我们的尾柱，不是在游，就是拖着跟在我们后头，像船是块磁石、它是一片铁似的。你们想吧，那晚哪还有什么觉睡。睡着了的，梦里也又哭又叫；这梦里的哭叫意味着什么，我就不必告诉你们了。
 
-「第二天夜里，水手长从舱底钻上来，像疯了一样尖叫，头发全白了。我们按住他、哄了他好一会儿，他才终于能压着嗓子说出话来。
+“第二天夜里，水手长从舱底钻上来，像疯了一样尖叫，头发全白了。我们按住他、哄了他好一会儿，他才终于能压着嗓子说出话来。
 
-「『我看见了！哦，我的老天，我看见了！有两条白白、软软的长带子，长着细长的手指——它们从船帮穿进来，开始像撕纸一样把船板往下撕。哦，我的老天！救救我！』
+“‘我看见了！哦，我的老天，我看见了！有两条白白、软软的长带子，长着细长的手指——它们从船帮穿进来，开始像撕纸一样把船板往下撕。哦，我的老天！救救我！’
 
-「接着我们就觉得船一歪，开始往下沉。
+“接着我们就觉得船一歪，开始往下沉。
 
-「后来，我们三个靠着一根多余的圆木漂上了岸，其中两个已经疯了——可怜的人——野得像猫。别的有没有人得救，我再没听人说起过，我想是没有。这就是我这双眼睛见过的、最接近你们说的那些玩意儿的事儿了。不过据说在印度洋晴朗的夜里，能瞧见那些被谋害的印度教徒的鬼魂在天上追着死去的达·伽马跑。我还听说，这些印度教徒可不是什么好下手的主儿，你要是想干谋杀这行的话。」
-
----
-
+“后来，我们三个靠着一根多余的圆木漂上了岸，其中两个已经疯了——可怜的人——野得像猫。别的有没有人得救，我再没听人说起过，我想是没有。这就是我这双眼睛见过的、最接近你们说的那些玩意儿的事儿了。不过据说在印度洋晴朗的夜里，能瞧见那些被谋害的印度教徒的鬼魂在天上追着死去的达·伽马跑。我还听说，这些印度教徒可不是什么好下手的主儿，你要是想干谋杀这行的话。”
 ===Original===
 From the first day, the cook had taken it upon himself to instruct young Henry. The man seemed to crave to give information. It was a wistful instruction, as though he feared every minute to be contradicted. He was a gray man, the cook, with sad brown eyes like a dog's eyes. There was something of a priest about him, and something of a dull lecturer, and something of a thug. His speech had the university in it, and his unclean habits the black, bitter alleys of London. He was gentle and kind and stealthily insincere. No one would ever give him a chance to prove himself trustworthy, because the whisper seemed to come from him that if it were in the least worthwhile he would be treacherous.
 
@@ -1450,7 +1438,7 @@ Now they had sailed into a warm sea, and a warm wind drove them on. Henry and th
 
 如今他们已驶进一片温暖的海，暖风推着他们前进。亨利和厨子会倚着船舷，看鲨鱼三角形的鳍在他们船尾的航迹间来回切割、等待残羹。他们看见一簇簇棕色的小团水草漂过，还有在船头尖上悠闲、笔直游着的领航鱼。有一次，厨子指着那些长着细长翅膀、棕色的鸟，它们跟随着船；悬停、盘旋、俯冲、摇曳，永远在飞，从不歇息。
 
-「瞧这些不得安生的家伙，」那人说，「它们真像寻寻觅觅的灵魂，有人说它们是淹死的水手的灵魂，是罪孽深重得一年到头不得安息的灵魂。还有人赌咒说，这些鸟把蛋下在浮巢里，那巢筑在失事船只的船板上；更有人说它们压根儿不筑巢，而是从浪尖的白沫里一出生便已长成，旋即开始它们一生的飞翔。哎！这些不得安息的生灵。」
+“瞧这些不得安生的家伙，”那人说，“它们真像寻寻觅觅的灵魂，有人说它们是淹死的水手的灵魂，是罪孽深重得一年到头不得安息的灵魂。还有人赌咒说，这些鸟把蛋下在浮巢里，那巢筑在失事船只的船板上；更有人说它们压根儿不筑巢，而是从浪尖的白沫里一出生便已长成，旋即开始它们一生的飞翔。哎！这些不得安息的生灵。”
 
 ===Original===
 The ship started a school of fliers that skipped along the wave tops like shining silver coins.
@@ -1468,15 +1456,15 @@ The sun had rushed below the water as they spoke. Far off, one black cloud whipp
 ===Chinese===
 船惊起了一群飞鱼，它们沿着浪尖跳跃，像一枚枚闪亮的银币。
 
-「这些是沉在海里的鬼魂或财宝，」厨子接着说，「是那些招凶的东西，祖母绿、钻石和黄金；人们为它们犯下的罪孽粘附其上，使它们在海上游荡作祟。哎！一个水手要是不肯为这编出个了不起的故事来，那才怪呢。」
+“这些是沉在海里的鬼魂或财宝，”厨子接着说，“是那些招凶的东西，祖母绿、钻石和黄金；人们为它们犯下的罪孽粘附其上，使它们在海上游荡作祟。哎！一个水手要是不肯为这编出个了不起的故事来，那才怪呢。”
 
-亨利指着一只睡在海面上的大龟。「那海龟又有什么故事呢？」他问。
+亨利指着一只睡在海面上的大龟。“那海龟又有什么故事呢？”他问。
 
-「没有；只是吃食罢了。一个人不大可能为他吃的东西编出浪漫故事来。这些东西离他太近了，浪漫早被榨干了。可这些畜生倒是救过不少船的命，也使一些本该在废船甲板上化作白骨的人长出了肉。海龟的肉又甜又好。有时海盗弄不到野牛肉，就给船上备足这些，照样开船。」
+“没有；只是吃食罢了。一个人不大可能为他吃的东西编出浪漫故事来。这些东西离他太近了，浪漫早被榨干了。可这些畜生倒是救过不少船的命，也使一些本该在废船甲板上化作白骨的人长出了肉。海龟的肉又甜又好。有时海盗弄不到野牛肉，就给船上备足这些，照样开船。”
 
 他们说话时，太阳已一头扎进了水里。远处，一朵乌云抽出一道又一道耀眼的闪电，可除了那一处，整个天空都是丝绒般的蓝黑色，撒满了密密麻麻的星。
 
-「你答应过要跟我讲讲那些海盗的，」亨利央求道，「你管他们叫海岸兄弟会（the Brethren of the Coast）。告诉我，你跟他们一起出过海吗？」
+“你答应过要跟我讲讲那些海盗的，”亨利央求道，“你管他们叫海岸兄弟会（the Brethren of the Coast）。告诉我，你跟他们一起出过海吗？”
 
 ===Original===
 The cook shifted uneasily. "There's peace between Spain and England," he said. "I would not be breaking the King's peace. No, I never sailed with them; no. But I have heard things which may be true. I have heard that the buccaneers are great fools. They plunder rich prizes and then throw their gains to the tavern hosts and brothel keepers of Tortuga and Goaves, like children throwing sand from them when they are tired of playing. Oh! great fools, I think."
@@ -1508,36 +1496,33 @@ The cook shifted uneasily. "There's peace between Spain and England," he said. "
 "Still," said Henry with a grown finality, "still, I think it could be done, so only a man thought about it and considered it."
 
 ===Chinese===
-厨子不安地挪动了一下。「西班牙和英格兰之间正处在和平时期，」他说，「我可不敢破坏国王的太平。不，我没跟他们出过海；没有。不过我听来的一些事或许是真的。我听说那些海盗都是大傻瓜。他们劫了富厚的猎物，转眼就把到手的钱财撒给托尔图加（Tortuga）和戈阿夫（Goaves）的酒馆老板和妓院老鸨，像小孩子玩腻了把沙子从身上掸掉一样。哦！大傻瓜，我看。」
+厨子不安地挪动了一下。“西班牙和英格兰之间正处在和平时期，”他说，“我可不敢破坏国王的太平。不，我没跟他们出过海；没有。不过我听来的一些事或许是真的。我听说那些海盗都是大傻瓜。他们劫了富厚的猎物，转眼就把到手的钱财撒给托尔图加（Tortuga）和戈阿夫（Goaves）的酒馆老板和妓院老鸨，像小孩子玩腻了把沙子从身上掸掉一样。哦！大傻瓜，我看。”
 
-「可他们里头就没人攻下一座城吗？」亨利问。
+“可他们里头就没人攻下一座城吗？”亨利问。
 
-「一两个村子落到了他们手里，可攻城这种事，他们没有领头的人。」
+“一两个村子落到了他们手里，可攻城这种事，他们没有领头的人。”
 
-「要是一座大城、有金库的那种呢？」亨利追问。
+“要是一座大城、有金库的那种呢？”亨利追问。
 
-「没有，他们从没干成过。他们都是孩子，我告诉你——强壮、勇敢的孩子。」
+“没有，他们从没干成过。他们都是孩子，我告诉你——强壮、勇敢的孩子。”
 
-「难道就不能有个肯动脑筋、精心谋划的人，攻下一座西班牙城吗？」
+“难道就不能有个肯动脑筋、精心谋划的人，攻下一座西班牙城吗？”
 
-「嚯！」厨子笑了，「怎么，你要去当海盗？」
+“嚯！”厨子笑了，“怎么，你要去当海盗？”
 
-「可要是有个人精心谋划呢？」
+“可要是有个人精心谋划呢？”
 
-「嘿，要是真有这么个海盗，能谋划——不管精心不精心——那也许办得到；可没有这样的海盗。他们是一帮小孩子，打仗能像地狱一样拼命，死也死得漂亮——可都是蠢货。他们会为了一杯酒把一条船凿沉，明明可以把船卖掉。」
+“嘿，要是真有这么个海盗，能谋划——不管精心不精心——那也许办得到；可没有这样的海盗。他们是一帮小孩子，打仗能像地狱一样拼命，死也死得漂亮——可都是蠢货。他们会为了一杯酒把一条船凿沉，明明可以把船卖掉。”
 
-「要是有个人周密地盘算、权衡他的胜算和他手下的人，他也许能——」
+“要是有个人周密地盘算、权衡他的胜算和他手下的人，他也许能——”
 
-「嗯，我想他也许能。」
+“嗯，我想他也许能。”
 
-「从前有个叫大个子皮埃尔（Pierre le Grand）的，可不是蠢货。」
+“从前有个叫大个子皮埃尔（Pierre le Grand）的，可不是蠢货。”
 
-「啊，可皮埃尔劫了一条富船就跑回法兰西去了！他是个亡命的赌徒，不是个明白人。说不定哪天他还会回到海岸上来，把一切都输光，连脑袋也搭上。」
+“啊，可皮埃尔劫了一条富船就跑回法兰西去了！他是个亡命的赌徒，不是个明白人。说不定哪天他还会回到海岸上来，把一切都输光，连脑袋也搭上。”
 
-「话虽如此，」亨利用一种大人般的、一锤定音的口气说，「话虽如此，我觉得这事能办成，只要有人肯去想、肯去盘算。」
-
----
-
+“话虽如此，”亨利用一种大人般的、一锤定音的口气说，“话虽如此，我觉得这事能办成，只要有人肯去想、肯去盘算。”
 ===Original===
 In a few days they were coming close to land. One morning the pale ghost of a mountain was sitting on the edge of the circle. Logs and branches of trees went floating by now and again, and land birds flew out to them and rested in the rigging.
 
@@ -1580,15 +1565,15 @@ The captain was shouting, "Galley boy! Oh, galley boy! Morgan! Aft!"
 
 蒂姆站在近旁，神情沮丧而悲伤。终于他走过来，站到亨利面前。
 
-「伤害一个请我吃早餐的好小伙子，我心里难过啊，」他说，「难过得睡不着觉。」
+“伤害一个请我吃早餐的好小伙子，我心里难过啊，”他说，“难过得睡不着觉。”
 
-「可你并没有伤害我呀，」亨利嚷道，「你把我带到了印度群岛，我一直那么想到这里来。」
+“可你并没有伤害我呀，”亨利嚷道，“你把我带到了西印度群岛，我一直那么想到这里来。”
 
-「唉！」蒂姆悲伤地说，「要是我像船长那样有个信仰，我就可以说一句『这是上帝的旨意』——然后把这事忘个干净。要是我有买卖、有地位，我也可以讲讲人总得活下去的道理。可我压根儿没什么信仰，只在风暴里才念一句圣母颂或一句《求主垂怜》（miserere domine）；至于地位，嘿，我不过是科克来的穷水手，伤害一个请我吃早餐、而且举目无亲的小子，我心里难过啊。」他正望着一只驶近的长独木舟，六个健壮的加勒比人（Caribs）在划桨。船尾坐着一个矮小、神经质的英国人，这人的脸这么多年来非但没晒黑，反而越来越红，红到那些细小的血管仿佛就在皮肤外面奔流。这小个子男人那双暗淡的眼睛里，透着永远犹疑不决、困惑不已的光。他的独木舟撞上船舷，他慢慢爬上船，径直走向船长。
+“唉！”蒂姆悲伤地说，“要是我像船长那样有个信仰，我就可以说一句‘这是上帝的旨意’——然后把这事忘个干净。要是我有买卖、有地位，我也可以讲讲人总得活下去的道理。可我压根儿没什么信仰，只在风暴里才念一句圣母颂或一句《求主垂怜》（miserere domine）；至于地位，嘿，我不过是科克来的穷水手，伤害一个请我吃早餐、而且举目无亲的小子，我心里难过啊。”他正望着一只驶近的长独木舟，六个健壮的加勒比人（Caribs）在划桨。船尾坐着一个矮小、神经质的英国人，这人的脸这么多年来非但没晒黑，反而越来越红，红到那些细小的血管仿佛就在皮肤外面奔流。这小个子男人那双暗淡的眼睛里，透着永远犹疑不决、困惑不已的光。他的独木舟撞上船舷，他慢慢爬上船，径直走向船长。
 
-「就是这些人了，」蒂姆嚷道，「你不会太记恨我吧，会吗，亨利——瞧我心里多难过？」
+“就是这些人了，”蒂姆嚷道，“你不会太记恨我吧，会吗，亨利——瞧我心里多难过？”
 
-船长正喊着：「厨房小子！喂，厨房小子！摩根！到船尾来！」
+船长正喊着：“厨房小子！喂，厨房小子！摩根！到船尾来！”
 
 ===Original===
 Henry went back to where the Englishman and the captain were standing. He was amazed when the little colonist gingerly felt his arms and shoulders.
@@ -1616,23 +1601,23 @@ And Henry, as he climbed over the side ahead of his new master, felt nothing at 
 ===Chinese===
 亨利走到那英国人和船长站的地方。那小个子殖民者小心翼翼地捏了捏他的胳膊和肩膀，令他大吃一惊。
 
-「我可以给十镑。」他对船长说。
+“我可以给十镑。”他对船长说。
 
-「十二！」船长厉声道。
+“十二！”船长厉声道。
 
-「可你真觉得他值那么多吗？你也看到了，我不是个有钱人，我刚才想十镑——」
+“可你真觉得他值那么多吗？你也看到了，我不是个有钱人，我刚才想十镑——”
 
-「好吧，十一镑卖给你，可老天在上，他不止值这点。瞧他这身筋骨，这副宽肩膀。他不会像那么多小子一样送命。不，先生，他不止值这点，不过十一镑就十一镑吧。」
+“好吧，十一镑卖给你，可老天在上，他不止值这点。瞧他这身筋骨，这副宽肩膀。他不会像那么多小子一样送命。不，先生，他不止值这点，不过十一镑就十一镑吧。”
 
-「好吧，你要是真这么觉得，」那种植园主迟疑地说；他开始从口袋里掏钱，那钱和一团乱线头、几截粉笔、一小截羽毛笔、一把断钥匙搅在一起。
+“好吧，你要是真这么觉得，”那种植园主迟疑地说；他开始从口袋里掏钱，那钱和一团乱线头、几截粉笔、一小截羽毛笔、一把断钥匙搅在一起。
 
-船长从兜里掏出一张纸给这男孩看——一份为期五年的劳役契约，「亨利·摩根」的名字工整地填在里面，底下盖着英国官印。
+船长从兜里掏出一张纸给这男孩看——一份为期五年的劳役契约，“亨利·摩根”的名字工整地填在里面，底下盖着英国官印。
 
-「可我不想被卖掉，」亨利嚷道，「我不是来被卖掉的。我要去发财，去当水手。」
+“可我不想被卖掉，”亨利嚷道，“我不是来被卖掉的。我要去发财，去当水手。”
 
-「你会的，」船长和蔼地回答，仿佛是在恩准，「五年之后。现在跟这位先生走吧，别嚎丧了。你以为我能光靠运送那些想去印度群岛的小子来开这条船吗？你干你的活，信你的上帝，说不定这是你的大好机缘呢。对一颗敏锐而谦卑的灵魂来说，磨砺从不白费。」他把亨利温言推着，让他沿甲板走在自己前头。
+“你会的，”船长和蔼地回答，仿佛是在恩准，“五年之后。现在跟这位先生走吧，别嚎丧了。你以为我能光靠运送那些想去西印度群岛的小子来开这条船吗？你干你的活，信你的上帝，说不定这是你的大好机缘呢。对一颗敏锐而谦卑的灵魂来说，磨砺从不白费。”他把亨利温言推着，让他沿甲板走在自己前头。
 
-男孩终于找回了声音。「蒂姆，」他喊，「蒂姆。他们要卖了我，蒂姆。哦，蒂姆，到我身边来！」可没有回答。蒂姆听见了，正在吊床里抽泣，像一个小小的、挨了打的孩子。
+男孩终于找回了声音。“蒂姆，”他喊，“蒂姆。他们要卖了我，蒂姆。哦，蒂姆，到我身边来！”可没有回答。蒂姆听见了，正在吊床里抽泣，像一个小小的、挨了打的孩子。
 
 而亨利爬过船舷、走在他新主人前头时，什么感觉也没有。除了喉头一阵轻轻的发紧，他心里没有一丝锐利的痛楚——只有一种沉甸甸、湿漉漉的麻木。
 
@@ -1676,19 +1661,19 @@ And so he had grown wistfully old, on the island. His library was the finest in 
 
 詹姆斯·弗劳尔是在这样一种氛围里长大的——
 
-「我得去我出版商那儿了，海伦！」
+“我得去我出版商那儿了，海伦！”
 
-「可是威廉，今早我梳头的时候，一个辉煌的念头忽然撞进我脑海——这么个构想！这一定是从上帝那儿来的。我想我该用对句来写。哦！太辉煌了！而且正好跟你那些关于谦卑的精妙之语相得益彰。」
+“可是威廉，今早我梳头的时候，一个辉煌的念头忽然撞进我脑海——这么个构想！这一定是从上帝那儿来的。我想我该用对句来写。哦！太辉煌了！而且正好跟你那些关于谦卑的精妙之语相得益彰。”
 
-「哎，好吧；我得去我出版商那儿了，看看那些布道文卖得怎么样。我送了一本给大主教，他没准儿已经在跟人提起这事了。要真有这种事，那准能掀起一股大卖呢。」
+“哎，好吧；我得去我出版商那儿了，看看那些布道文卖得怎么样。我送了一本给大主教，他没准儿已经在跟人提起这事了。要真有这种事，那准能掀起一股大卖呢。”
 
 是啊，他们都是有思想的人，常常为这个迟钝的儿子摇头。他曾对他们心怀敬畏，被他们的伟大吓到，又为自己羞惭。于是，在他很小的时候，他就下定决心要拥有思想。他读书读得惊人地多。詹姆斯国王的《为巫术辩护》到了他手里，他便着手要证明它是对的。他借助古老的咒语和一种黑色的药水——那药水里含着好些污秽的配料和大量的印度大麻酊——试着从自家屋顶上飞起来。直到他两条摔断的腿在愈合期间，他才读到了斯科特的《巫术的发现》。
 
-笛卡尔的体系在学者中引起一阵骚动，詹姆斯·弗劳尔也决心要把全部哲学归结为一个基本公设。他在身边摊开纸和一排好笔，却怎么也找不到他的公设。「我思故我在，」他说，「至少，我想我在。」可这绕成了一个圈，把他带到哪儿也没去成。后来他加入了新创立的培根学派。他坚持不懈地做实验，烧了手指，试着让三叶草和大小麦杂交，拔掉无数昆虫的腿，拼命想发现点什么——几乎什么都行；可他什么也没发现。由于他从一位叔父那儿继承了一笔不算丰厚的收入，他的实验五花八门、规模不小。
+笛卡尔的体系在学者中引起一阵骚动，詹姆斯·弗劳尔也决心要把全部哲学归结为一个基本公设。他在身边摊开纸和一排好笔，却怎么也找不到他的公设。“我思故我在，”他说，“至少，我想我在。”可这绕成了一个圈，把他带到哪儿也没去成。后来他加入了新创立的培根学派。他坚持不懈地做实验，烧了手指，试着让三叶草和大麦杂交，拔掉无数昆虫的腿，拼命想发现点什么——几乎什么都行；可他什么也没发现。由于他从一位叔父那儿继承了一笔不算丰厚的收入，他的实验五花八门、规模不小。
 
-一个狂热的分离派教徒写过一本激烈的书，用的是最讲究的科学笔法——《酒精的作用：短暂与持久》。这部著作落到了詹姆斯·弗劳尔手里，一天傍晚他动身去验证其中一些较为离奇的理论。就在他这番考察的中途，归纳法的精神抛弃了他，他毫无缘由、也毫无预兆地，用一盆盆栽袭击了国王陛下的一名卫兵。他若知道就好了——这是他一生中唯一一次自发的思想。这事由一位与他母亲有亲戚关系的会吏长给压了下来。詹姆斯·弗劳尔那点小小的家产投到了巴巴多斯的一座种植园上，他也被打发到那儿去住。显然，他与正统信仰和五音步诗格格格不入。
+一个狂热的分离派教徒写过一本激烈的书，用的是最讲究的科学笔法——《酒精的作用：短暂与持久》。这部著作落到了詹姆斯·弗劳尔手里，一天傍晚他动身去验证其中一些较为离奇的理论。就在他这番考察的中途，归纳法的精神抛弃了他，他毫无缘由、也毫无预兆地，用一盆盆栽袭击了国王陛下的一名卫兵。他若知道就好了——这是他一生中唯一一次自发的思想。这事由一位与他母亲有亲戚关系的会吏长给压了下来。詹姆斯·弗劳尔那点小小的家产投到了巴巴多斯的一座种植园上，他也被打发到那儿去住。显然，他与正统信仰和五音步诗格格不入。
 
-就这样，他在岛上哀怜地老去了。他的藏书楼是整个印度群岛最好的，就知识面而言，他是附近最有学问的人。可他的学问拼不成一幅完整的图景。他学了却没吸收，记住了却没消化。他的头脑是一堆悲凉、互不相干的事实与理论的杂物。在他的脑子里，如同在他的书架上，凯撒的《高卢战记》与德谟克利特以及一篇论自然发生的论文并肩而立。曾经高喊着要做创造者的詹姆斯·弗劳尔，成了一个沉静、和蔼的小绅士，多少有些无能，又很不顶事。到了晚年，他开始把信念错当成思想。一个人只要把任何一种主张嚷得够响，就能吓住詹姆斯·弗劳尔，因为他对自个儿说：「瞧，这又是一个得天独厚的人，掌握着那种我全然没有的火。」
+就这样，他在岛上哀怜地老去了。他的藏书楼是整个西印度群岛最好的，就知识面而言，他是附近最有学问的人。可他的学问拼不成一幅完整的图景。他学了却没吸收，记住了却没消化。他的头脑是一堆悲凉、互不相干的事实与理论的杂物。在他的脑子里，如同在他的书架上，凯撒的《高卢战记》与德谟克利特以及一篇论自然发生的论文并肩而立。曾经高喊着要做创造者的詹姆斯·弗劳尔，成了一个沉静、和蔼的小绅士，多少有些无能，又很不顶事。到了晚年，他开始把信念错当成思想。一个人只要把任何一种主张嚷得够响，就能吓住詹姆斯·弗劳尔，因为他对自个儿说：“瞧，这又是一个得天独厚的人，掌握着那种我全然没有的火。”
 
 ### IV / IV
 
@@ -1710,9 +1695,9 @@ James Flower brought Henry to the shore, and something in the boy's silent miser
 
 詹姆斯·弗劳尔把亨利带到岸边，男孩那沉默的苦楚里有某种东西触动了这种植园主。从前他从没把他的奴隶当成过人。他向来盲目地遵从老加图那些精明的训诫来对待奴隶。可眼前这一个，分明是个人，说不定还是位绅士。这男孩哭着说他不想当奴隶。别的人上岸时就认清了自己的命，露出一脸阴沉的怨愤，那股怨愤非得在十字架上被打出去不可。
 
-「别这么伤心，孩子，」种植园主说，「你这么小就来到岛上，还太嫩。过几年你就会长成一个男人，结结实实的。」
+“别这么伤心，孩子，”种植园主说，“你这么小就来到岛上，还太嫩。过几年你就会长成一个男人，结结实实的。”
 
-「可我本该去当海盗的，」亨利木然地说，「我是出海来发财、来闯名头的。我要是个在地里刨食的奴隶，这些事还怎么干得成？」
+“可我本该去当海盗的，”亨利木然地说，“我是出海来发财、来闯名头的。我要是个在地里刨食的奴隶，这些事还怎么干得成？”
 
 ===Original===
 "I do not intend that you shall toil in the fields. I wanted you﻿—I wanted a boy to be about the house now I am growing old. I wanted a﻿—a kind of companion who would talk with me and hear me talk. The other planters come to the house and drink my wine, but when they leave I think they laugh at me and laugh at my books﻿—my lovely books. And so you will sit with me in the evenings, perhaps, and we will talk of the things in books. Your father was a gentleman, I think. You have the look.
@@ -1730,9 +1715,9 @@ When it was all over, and the black victim hung limply by his crooked neck, the 
 Henry's breath still came in little miserable chokes.
 
 ===Chinese===
-「我没打算让你下地干活。我要你——我老了，想留个小子在屋子里使唤。我想要个——一个伴儿，能跟我说话、也听我说话。别的种植园主到我这儿来喝我的酒，可他们一走，我琢磨着他们就笑话我、笑话我的书——我那些可爱的书。所以也许你能在晚上陪着我坐坐，咱们聊聊书里的事。我想你父亲是位绅士吧。你有那个样子。
+“我没打算让你下地干活。我要你——我老了，想留个小子在屋子里使唤。我想要个——一个伴儿，能跟我说话、也听我说话。别的种植园主到我这儿来喝我的酒，可他们一走，我琢磨着他们就笑话我、笑话我的书——我那些可爱的书。所以也许你能在晚上陪着我坐坐，咱们聊聊书里的事。我想你父亲是位绅士吧。你有那个样子。
 
-「现在，今天，」詹姆斯·弗劳尔和缓地接着说，「我们要绞死一个人，你和我得赶紧去。我不大清楚那家伙干了什么，反正够得上绞刑了。那个人怎么说来着——哦！他叫什么来着？反正我读到过——『酷刑的主要价值，在于那些可能轮到同样下场的人身上。』是的，我想隔三差五绞死一个人是好事。这费钱，可对旁人的安分守己大有好处。不过这些事都是我的监工张罗的。你知道吗，我觉得他还真挺乐在其中。」
+“现在，今天，”詹姆斯·弗劳尔和缓地接着说，“我们要绞死一个人，你和我得赶紧去。我不大清楚那家伙干了什么，反正够得上绞刑了。那个人怎么说来着——哦！他叫什么来着？反正我读到过——‘酷刑的主要价值，在于那些可能轮到同样下场的人身上。’是的，我想隔三差五绞死一个人是好事。这费钱，可对旁人的安分守己大有好处。不过这些事都是我的监工张罗的。你知道吗，我觉得他还真挺乐在其中。”
 
 他领着男孩来到一圈茅草泥屋前，屋子挨得很紧，每扇门都开向一片类似广场的空地。在广场中央，像一个狰狞的偶像似的，竖着一座黑色木头做的高大绞架，用油擦得锃亮，在日光下泛着幽光。它的位置摆得巧妙，每个奴隶从自己窝棚里往外看，都躲不开这也许就是他结局的黑色恐怖。这是监工的手笔。他亲手把那黑木擦到发光。他惯常站在那儿端详它，头歪向一边，像一个艺术家端详自己刚完成的新作。
 
@@ -1740,7 +1725,7 @@ Henry's breath still came in little miserable chokes.
 
 等一切结束，那黑色的受难者歪着脖子软软地挂在那里，种植园主低头一看，见亨利正紧张地哭着。
 
-「我知道头一回不好受，」他轻声说，「我第一次看见的时候，好久都睡不着觉。可过不了多久，等你看过五个——十个——一打——这样死去的人，你就会毫无感觉了，就像对待一只被拧断了脖子、扑腾乱动的鸡一样不起念头。」
+“我知道头一回不好受，”他轻声说，“我第一次看见的时候，好久都睡不着觉。可过不了多久，等你看过五个——十个——一打——这样死去的人，你就会毫无感觉了，就像对待一只被拧断了脖子、扑腾乱动的鸡一样不起念头。”
 
 亨利的呼吸仍是一阵阵地哽咽。
 
@@ -1748,7 +1733,7 @@ Henry's breath still came in little miserable chokes.
 "I can show you in the works of Holmaron on the practices of the Inquisition, a dissertation on this very thing you feel. 'The first time one sees human suffering,' he says, 'it is an unnatural thing, because, within one's experience, placid, comfortable people are the rule. But, after a number of such experiences, the sight of torture becomes a normal thing, and normal humans come to relish it to various extents.' Remind me to show you the passage sometime; though I must say I have never come to relish the matter."
 
 ===Chinese===
-「我可以在霍尔马隆论述宗教裁判所行事的那部著作里，给你找出一段论文，谈的正是你此刻这种感觉。『人初次目睹同类受苦，』他说，『是一件不自然的事，因为在人的经验里，安详、舒适之人才是常态。可经过若干次这样的经历之后，目睹酷刑便成了一件寻常之事，而寻常之人也会在某种程度上开始以此为乐。』哪天提醒我把那段指给你看；不过我得说，我自己可从没学会以此为乐。」
+“我可以在霍尔马隆论述宗教裁判所行事的那部著作里，给你找出一段论文，谈的正是你此刻这种感觉。‘人初次目睹同类受苦，’他说，‘是一件不自然的事，因为在人的经验里，安详、舒适之人才是常态。可经过若干次这样的经历之后，目睹酷刑便成了一件寻常之事，而寻常之人也会在某种程度上开始以此为乐。’哪天提醒我把那段指给你看；不过我得说，我自己可从没学会以此为乐。”
 
 ===Original===
 ---
@@ -1792,37 +1777,37 @@ One evening, after Henry had been there a year, he gained the paramount respect 
 
 在往后的几个月里的晚上，两人坐在游廊幽黑的深处，詹姆斯·弗劳尔把他那些互不相干的知识倾进年轻亨利·摩根的耳朵。男孩听得入迷，因为种植园主时常讲起古代的战争及其打法。
 
-「这些事都在沿墙那些书里吗？」一天夜里亨利问。
+“这些事都在沿墙那些书里吗？”一天夜里亨利问。
 
-「这些全有，而且，哦！还有成千上万别的事。」
+“这些全有，而且，哦！还有成千上万别的事。”
 
-过了一阵，亨利恳求道：「先生，您愿意教我那些书所用的语言吗？那里头一定有我想亲自读读的东西。」
+过了一阵，亨利恳求道：“先生，您愿意教我那些书所用的语言吗？那里头一定有我想亲自读读的东西。”
 
 詹姆斯·弗劳尔欢喜极了。在教这男孩他所读过的东西时，他获得了前所未有的满足。他对这个年轻的奴隶满心温热。
 
-「拉丁文和希腊文！」他热情地嚷道，「你跟我学；你要是愿意，希伯来文也成。」
+“拉丁文和希腊文！”他热情地嚷道，“你跟我学；你要是愿意，希伯来文也成。”
 
-「我要读关于战争和航海的书，」年轻的亨利说，「我要读您说的那些古时的战争，因为总有一天我要去当海盗，攻下一座西班牙城。」
+“我要读关于战争和航海的书，”年轻的亨利说，“我要读您说的那些古时的战争，因为总有一天我要去当海盗，攻下一座西班牙城。”
 
 在随后的几个月里，因为一心想读那些书，他学语言学得飞快。詹姆斯·弗劳尔比从前更深地扎进了他的卷帙之中，因为当老师这桩新差事对他而言是无比珍贵的体验。
 
 过不多久，他便会说：
 
-「亨利，你去叫监工把海滩上的糖蜜收拢一下好吗？有条船来收购。」再后来，
+“亨利，你去叫监工把海滩上的糖蜜收拢一下好吗？有条船来收购。”再后来，
 
-「亨利，今天有什么我该做的吗？」
+“亨利，今天有什么我该做的吗？”
 
-「嗯，先生，下面来了条大船，从尼德兰来的。我们急缺镰刀。加勒比人把旧的差不多偷光了，拿去做刀剑。先生，总有一天我们要跟那些加勒比人闹出乱子。」
+“嗯，先生，下面来了条大船，从尼德兰来的。我们急缺镰刀。加勒比人把旧的差不多偷光了，拿去做刀剑。先生，总有一天我们要跟那些加勒比人闹出乱子。”
 
-「好吧，镰刀的事你盯着点，亨利？我讨厌在这太阳底下挪窝。还有，那些印第安人要是偷东西，就罚他们。这事也一并办了，好吗？」
+“好吧，镰刀的事你盯着点，亨利？我讨厌在这太阳底下挪窝。还有，那些印第安人要是偷东西，就罚他们。这事也一并办了，好吗？”
 
 一点一点地，亨利把种植园的管理大权揽到了自己身上。
 
 一天傍晚，亨利到这里满一年之后，他赢得了詹姆斯·弗劳尔至高的敬重；那是一种近乎怅惘的敬重，他并未因此损失半分爱。
 
-「您琢磨过那些古时的战争吗？」亨利问，「我一直在读亚历山大、色诺芬和凯撒的战争。我心里冒出一个念头：战斗和战术——也就是成功的战术——无非是一种被神化了的诡计。兵力当然要紧，兵器当然也要紧；可战争真正是赢在那个人手里的——他往后一坐，像个打牌作弊的人，用自己的诡计把敌人搅得晕头转向。先生，您琢磨过这个吗？谁要是能猜透寻常将军的心思，就像我能猜透奴隶们的心思那样，谁就能打胜仗。这样的人只消避开别人指望他做的那些事就行了。先生，这不就是战术的奥秘吗？」
+“您琢磨过那些古时的战争吗？”亨利问，“我一直在读亚历山大、色诺芬和凯撒的战争。我心里冒出一个念头：战斗和战术——也就是成功的战术——无非是一种被神化了的诡计。兵力当然要紧，兵器当然也要紧；可战争真正是赢在那个人手里的——他往后一坐，像个打牌作弊的人，用自己的诡计把敌人搅得晕头转向。先生，您琢磨过这个吗？谁要是能猜透寻常将军的心思，就像我能猜透奴隶们的心思那样，谁就能打胜仗。这样的人只消避开别人指望他做的那些事就行了。先生，这不就是战术的奥秘吗？”
 
-「我倒没往这方面想过。」詹姆斯·弗劳尔说，带着一丝嫉妒。他对有思想之人的那种敬畏，此刻投向了亨利。但种植园主也大感安慰地告诉自己：说到底，唤醒这些思想的，是他这个老师嘛。
+“我倒没往这方面想过。”詹姆斯·弗劳尔说，带着一丝嫉妒。他对有思想之人的那种敬畏，此刻投向了亨利。但种植园主也大感安慰地告诉自己：说到底，唤醒这些思想的，是他这个老师嘛。
 
 ===Original===
 ---
@@ -1854,7 +1839,7 @@ Henry was forcing money out of the ground, and from it was adding to his hoard i
 
 亨利来了两年之后，那监工刑满获释了。他发现自己的自由对那颗早已习惯被外力管束的脑子来说，是一剂太猛的药。那根弦断了，狂怒涌进他心里，他沿路喊着、打着每一个过路人。到了夜里，他的癫狂变得可怕而暴烈。他在自己的绞架下在地上打滚，嘴里吐着带血的泡沫，奴隶们恐惧地看着。终于他爬起来，头发散乱，眼里是疯子的、烈火般的目光。他抓起一支火把冲进了田里。亨利·摩根在他冲进密密的甘蔗行时，一枪把他打死了。
 
-「谁有我更懂这儿的活儿，您又能更信得过谁呢，先生？」年轻的亨利问种植园主，「我在书里学到的、还有我留心观察到的，能让这座种植园的出产翻上一百倍。」
+“谁有我更懂这儿的活儿，您又能更信得过谁呢，先生？”年轻的亨利问种植园主，“我在书里学到的、还有我留心观察到的，能让这座种植园的出产翻上一百倍。”
 
 于是他成了远不止监工的人。
 
@@ -1862,7 +1847,7 @@ Henry was forcing money out of the ground, and from it was adding to his hoard i
 
 亨利在和奴隶打交道中学到了许多。他知道绝不能让他们看穿他在想什么，因为一旦那样，他们就以某种说不清道不明的方式抓住了他的把柄，难以摆脱。他必须对下面的人冷淡、疏远、刻薄。除了少数例外，他们会把刻薄当作他高人一等的标志。人们总相信他看起来的样子，而他几乎能装成任何样子。
 
-一个人若是穿得鲜亮，所有人都当他有钱有势，待他也便恭恭敬敬。当他说话像是有意为之时，几乎所有人都当他真是有意为之时。而他所学的诸课之中最重要的一课是——假如他一连九笔交易都干干净净、账目严明，那么第十次他尽可以想偷多少偷多少，谁也想不到怀疑他，只要他先前那九次足够强硬地让所有人都看在眼里。
+一个人若是穿得鲜亮，所有人都当他有钱有势，待他也便恭恭敬敬。当他说话像是有意为之时，几乎所有人都当他真是有意为之。而他所学的诸课之中最重要的一课是——假如他一连九笔交易都干干净净、账目严明，那么第十次他尽可以想偷多少偷多少，谁也想不到怀疑他，只要他先前那九次足够强硬地让所有人都看在眼里。
 
 床下箱子里越堆越高的一摞金币，充分证明了这最后一课的道理。而他身体力行着自己所有的教诲。他从不给任何人留下哪怕一丝把柄，也不让人窥见他的动机、手段、本事和短处。既然大多数人自己都不相信自己，他们便也不会相信一个他们看穿与自己无二的人。
 
@@ -1900,27 +1885,27 @@ James Flower raised his eyes from his book and laid his head back in the chair.
 "What will be seven hundred pounds? You seem not to pay attention as you used, Henry. Do listen to this paragraph; it is both entertaining and instructive﻿—"
 
 ===Chinese===
-亨利已服了三年役，虽说才十八岁，却已长得壮实。他那头乌黑的鬈发似乎贴得更紧了，而他的嘴，因为常年和奴隶打交道，比从前更加坚毅。他环顾四周，知道自己该知足了，可他的眼睛始终没改掉那个毛病——总望向远方之外、望过眼前的边界。一种挥之不去的、咄咄逼人的心愿，像一条细细的红线，穿过他醒时和梦里。他必须回到大海和船上去。大海是他的母亲、他的情人，是那位可以发号施令而发现他早已整装待发、随时听命的女神。要知道，他的姓氏，用古不列颠语来说，正意味着「居于海上之人」。是的，此刻船正残忍地呼唤着他。他的心随每一艘驶过的商船出航，离他而去。
+亨利已服了三年役，虽说才十八岁，却已长得壮实。他那头乌黑的鬈发似乎贴得更紧了，而他的嘴，因为常年和奴隶打交道，比从前更加坚毅。他环顾四周，知道自己该知足了，可他的眼睛始终没改掉那个毛病——总望向远方之外、望过眼前的边界。一种挥之不去的、咄咄逼人的心愿，像一条细细的红线，穿过他醒时和梦里。他必须回到大海和船上去。大海是他的母亲、他的情人，是那位可以发号施令而发现他早已整装待发、随时听命的女神。要知道，他的姓氏，用古不列颠语来说，正意味着“居于海上之人”。是的，此刻船正残忍地呼唤着他。他的心随每一艘驶过的商船出航，离他而去。
 
 在大宅子里，他研读了书里所能找到的一切航海术，又驾着种植园那条小单桅快船在近海巡游。可他觉得这不过是孩子气的玩意儿，并不能让他成为一名内行的水手。他必须如饥似渴地学，因为不久的将来他就要去当海盗、攻下一座西班牙城。这是他全部欲望的银色宝座。
 
 于是，一天傍晚——
 
-「有件事我想跟您说说，先生。」
+“有件事我想跟您说说，先生。”
 
 詹姆斯·弗劳尔从书上抬起眼，把头靠回椅背。
 
-「要是我们有条船把我们的物产运到牙买加，」亨利接着说，「就能省下一大笔运费。那条船的本钱，很快就会被赚回来的利润抵消掉。再说，我们还可以用比商船更低的价钱，替别的种植园运货。」
+“要是我们有条船把我们的物产运到牙买加，”亨利接着说，“就能省下一大笔运费。那条船的本钱，很快就会被赚回来的利润抵消掉。再说，我们还可以用比商船更低的价钱，替别的种植园运货。”
 
-「可上哪儿弄这么一条船呢？」詹姆斯·弗劳尔问。
+“可上哪儿弄这么一条船呢？”詹姆斯·弗劳尔问。
 
-「眼下港里就有一条，双桅的，而且——」
+“眼下港里就有一条，双桅的，而且——”
 
-「那就买下来；买下来，这事你去办。这些事你比我在行。对了，这儿有一段关于月球居民的有趣推测。『他们也许与人类截然不同，』」他念道，「『他们的脖子很可能——』」
+“那就买下来；买下来，这事你去办。这些事你比我在行。对了，这儿有一段关于月球居民的有趣推测。‘他们也许与人类截然不同，’”他念道，“‘他们的脖子很可能——’”
 
-「这要七百镑，先生。」
+“这要七百镑，先生。”
 
-「什么要七百镑？亨利，你好像不如从前专心了。你听听这一段；既有趣又有教益——」
+“什么要七百镑？亨利，你好像不如从前专心了。你听听这一段；既有趣又有教益——”
 
 ===Original===
 ---
@@ -1940,15 +1925,15 @@ Henry went to the brown women and the black in the slave huts, striving to dull 
 ===Chinese===
 ---
 
-亨利把船倾侧过来检修，刮净、刷上漆之后，给她取名「伊丽莎白号」（Elizabeth），下了海。他身上有一种骑马人所说的「手感」——一种对他这条船脾性的亲切体会。航海的规则他当然得学；可甚至在那之前，这条船的某种灵性就已悄悄钻进了他的灵魂，他身上的一部分也回到了她那里。那是一种坚定的爱，一种对大海的、沉稳的理解。凭甲板的悸动和舵柄的顺滑触感，他本能地就知道能把船头压到多近的风向。他就像一个男人，把头枕在情人的胸膛上，从她的呼吸里读出她情欲的涨落。
+亨利把船倾侧过来检修，刮净、刷上漆之后，给她取名“伊丽莎白号”（Elizabeth），下了海。他身上有一种骑马人所说的“手感”——一种对他这条船脾性的亲切体会。航海的规则他当然得学；可甚至在那之前，这条船的某种灵性就已悄悄钻进了他的灵魂，他身上的一部分也回到了她那里。那是一种坚定的爱，一种对大海的、沉稳的理解。凭甲板的悸动和舵柄的顺滑触感，他本能地就知道能把船头压到多近的风向。他就像一个男人，把头枕在情人的胸膛上，从她的呼吸里读出她情欲的涨落。
 
-此刻他本可以从巴巴多斯逃走，驾着结实的「伊丽莎白号」去劫掠，可他没必要。他的积蓄还不够多，他也还太年轻；况且，他对詹姆斯·弗劳尔还怀着一种古怪的、羞于启齿的爱。
+此刻他本可以从巴巴多斯逃走，驾着结实的“伊丽莎白号”去劫掠，可他没必要。他的积蓄还不够多，他也还太年轻；况且，他对詹姆斯·弗劳尔还怀着一种古怪的、羞于启齿的爱。
 
 亨利暂且满足了些时日。所有男人都有的、程度不一的欲念——有的沉迷于纸牌的闪烁，有的沉迷于酒，有的沉迷于女人的身体——这种欲念也在亨利·摩根身上，却被甲板的俯仰颠簸和帆布的啪啪作响所满足。从漆黑、可怖的天空里吹来的风，对他是一杯酒，一次挑战，一记热烈的抚爱。
 
 他载着收成驶往牙买加（Jamaica），在群岛间来回穿梭。种植园的收益节节攀升，亨利那箱金币越来越沉。
 
-可过了几个月，一种沉闷、折磨人的渴望攫住了他。那是那个小男孩的渴望，死灰复燃，愈发强烈。「伊丽莎白号」喂饱了他旧的欲念，却又留下一个新的。他以为是劫掠在召唤他：丝绸和黄金那些美丽的东西，以及人们的景仰，他的心比以往更热切地扑在这些上面。
+可过了几个月，一种沉闷、折磨人的渴望攫住了他。那是那个小男孩的渴望，死灰复燃，愈发强烈。“伊丽莎白号”喂饱了他旧的欲念，却又留下一个新的。他以为是劫掠在召唤他：丝绸和黄金那些美丽的东西，以及人们的景仰，他的心比以往更热切地扑在这些上面。
 
 亨利到奴隶棚屋里去找那些棕色和黑色的女人，想在他无法餍足的时候至少钝化那饥渴；她们母牛般温顺、被动地接纳他，巴望着讨他欢心。她们指望靠他的垂青多得些吃食，或得到一壶朗姆酒作赏赐。每一次，他离开时都满心厌恶，又带着一点怜悯，怜悯她们那种卑微而满怀希望的卖身。
 
@@ -1986,13 +1971,13 @@ As the year went on, the soil of her love thrust up strong vines of choking fear
 ===Chinese===
 他闷闷不乐时——
 
-「你爱波莱特吗？」她会问，「你爱波莱特吗？你真的、真的爱波莱特吗？」
+“你爱波莱特吗？”她会问，“你爱波莱特吗？你真的、真的爱波莱特吗？”
 
-「哎，当然，我爱波莱特。一个男人怎么能见到波莱特、亲爱的波莱特——怎么能碰到甜美的波莱特的嘴唇——而不爱她呢？」可他的眼睛却溜向下方的大海，沿着那弯弯曲曲的海岸寻啊、寻啊。
+“哎，当然，我爱波莱特。一个男人怎么能见到波莱特、亲爱的波莱特——怎么能碰到甜美的波莱特的嘴唇——而不爱她呢？”可他的眼睛却溜向下方的大海，沿着那弯弯曲曲的海岸寻啊、寻啊。
 
-「可你真的、真的爱波莱特吗？来，亲亲你的波莱特的小胸脯。」
+“可你真的、真的爱波莱特吗？来，亲亲你的波莱特的小胸脯。”
 
-「是的，我真的爱波莱特。瞧！我亲了，咒语就成了。现在安静一会儿吧。你听青蛙的鼓噪。我纳闷树上那只长胡子老猴子受了什么惊；也许是哪个奴隶出来偷果子。」可他的眼睛又不安地飘向了大海。
+“是的，我真的爱波莱特。瞧！我亲了，咒语就成了。现在安静一会儿吧。你听青蛙的鼓噪。我纳闷树上那只长胡子老猴子受了什么惊；也许是哪个奴隶出来偷果子。”可他的眼睛又不安地飘向了大海。
 
 随着这一年过去，她爱情的土壤里抽出了强韧的、令人窒息的恐惧之藤。她知道，等他最终抛弃她，她将比孤单还要糟。她也许会被迫跪在田垄里，像别的女人一样用手指在作物旁刨土。然后，有朝一日，她会被领到一个肌肉强健的黑人大汉的棚屋里，他在野兽般的攫取中揉碎她那小小的金色身躯，让她怀上一个黑孩子——一个结实、强壮的黑孩子，长大后能在烈日下苦干受累。岛上所有别的女奴隶都遭过这样的事。她那半颗苍老的心一想到这个就发抖，而那颗苍老的心也深知，亨利终有一天会离开她。
 
@@ -2028,13 +2013,13 @@ While Henry was away a trading ship came into port, and Paulette went to the bea
 
 亨利不在时，一艘商船进了港，波莱特到海滩上去看那船运来什么货，看那些被风吹得黝黑的水手上岸。其中一个，一个高大、魁梧的爱尔兰人，灌饱了黑朗姆酒，把她追到一堆箱子前堵住了。她虽强壮灵巧，拼命挣扎想脱身，可他尽管身子直晃，还是把她紧紧攥住。
 
-「我抓到一个小仙女来给我补鞋啦，」他笑道，凑近端详她的脸，「可不，真是个仙女。」接着他看出她又小巧又极美，便压低嗓子，温存地说起话来。
+“我抓到一个小仙女来给我补鞋啦，”他笑道，凑近端详她的脸，“可不，真是个仙女。”接着他看出她又小巧又极美，便压低嗓子，温存地说起话来。
 
-「你是个可爱的仙女——比我这两只眼睛见过的都可爱。我想，像你这么个苗条的小人儿，会不会把我这么个又大又丑的蠢汉放在心上呢？跟我走吧，嫁给我，水手能给你的东西，你样样都有。」
+“你是个可爱的仙女——比我这两只眼睛见过的都可爱。我想，像你这么个苗条的小人儿，会不会把我这么个又大又丑的蠢汉放在心上呢？跟我走吧，嫁给我，水手能给你的东西，你样样都有。”
 
-「不！」她喊，「不！」从他臂下溜走，跑开了。那水手坐在沙地里，呆呆地望着前方。
+“不！”她喊，“不！”从他臂下溜走，跑开了。那水手坐在沙地里，呆呆地望着前方。
 
-「是个梦，」他低语，「不过是精灵送来的一个梦罢了。哪有这种好事落到一个穷水手头上。没有；落到水手头上的，只有些目光尖刻、硬邦邦的俏婆娘，说着『来呀！先付钱，我的心肝。』」
+“是个梦，”他低语，“不过是精灵送来的一个梦罢了。哪有这种好事落到一个穷水手头上。没有；落到水手头上的，只有些目光尖刻、硬邦邦的俏婆娘，说着‘来呀！先付钱，我的心肝。’”
 
 ===Original===
 But now Paulette had found the way to make Henry marry her. She would contrive to get drunkenness on him, would trap him with wine, and there would be a priest nearby to come at her hushed call. Oh, surely, stranger things had been!
@@ -2062,21 +2047,21 @@ Another and another and another; then his arms fell away from her and his hands 
 
 她在他从海上归来的头一晚就布下了陷阱——一大壶盛满秘鲁葡萄酒的石壶，还有一个被偷来的硬币买通的神父，在树影里候着。亨利累极了。他这趟出航人手不足，自己都亲自动手帮着驾船。那间爬满藤蔓的小屋对他是个惬意、安适的所在。一轮圆满的白月把银色的光斑洒进下方的大海，又在地面上铺开一条条紫色的光带。一阵小小的丛林微风在棕榈间轻唱。
 
-她端来酒，给他斟满一杯。「你爱波莱特吗？」
+她端来酒，给他斟满一杯。“你爱波莱特吗？”
 
-「啊，是的！老天在上，我爱波莱特；亲爱的、甜美的波莱特。」又一杯，她还是锲而不舍——「你真的那么爱波莱特吗？」
+“啊，是的！老天在上，我爱波莱特；亲爱的、甜美的波莱特。”又一杯，她还是锲而不舍——“你真的那么爱波莱特吗？”
 
-「波莱特是一颗小星星，用一根银链挂在我胸前。」
+“波莱特是一颗小星星，用一根银链挂在我胸前。”
 
 又一杯。
 
-「除了你的波莱特，你不爱别的人吗？」
+“除了你的波莱特，你不爱别的人吗？”
 
-「我是满心渴望地来找波莱特的；在大海上，思念一直陪着我航行。」他的双臂紧紧搂住她那小小的、金色的腰。
+“我是满心渴望地来找波莱特的；在大海上，思念一直陪着我航行。”他的双臂紧紧搂住她那小小的、金色的腰。
 
 又一杯、又一杯、又一杯；然后他的双臂松开了她，两手攥紧。姑娘恐惧地喊道：
 
-「哦！你爱波莱特吗？」因为亨利变得阴沉、古怪而冷漠了。
+“哦！你爱波莱特吗？”因为亨利变得阴沉、古怪而冷漠了。
 
 ===Original===
 "I shall tell you of an old time," he said hoarsely. "I was a little boy, a joyous little boy, yet old enough to love. There was a girl﻿—and she was named Elizabeth﻿—the daughter of a wealthy squire. Ah! she was lovely as this night about us, quiet and lovely as that slender palm tree under the moon. I loved her with that love a man may exercise but once. Even our hearts seemed to go hand in hand. How I remember the brave plans we told﻿—she and I, there, sitting on a hillside in the night. We were to live in a great house and have dear children growing up about us. You can never know such love, Paulette.
@@ -2098,23 +2083,23 @@ Paulette was puzzled.
 "Hush!" he cried furiously. "Hush! or I box your mouth and have you whipped on the cross. You speak of things beyond you. What can you know of love that lies without your fleshly juggling?"
 
 ===Chinese===
-「我给你讲讲从前的事吧，」他哑着嗓子说，「那时我是个小男孩，一个快乐的小男孩，却已到了懂得爱的年纪。有个姑娘——她叫伊丽莎白——一个富裕乡绅的女儿。啊！她像我们眼前的这个夜晚一样可爱，像月光下那棵纤细的棕榈树一样沉静而可爱。我用那种一个男人一生只能付出一次的爱去爱她。我们的心仿佛都手牵着手。我至今记得我们说过的那些豪情万丈的计划——她和我，坐在夜里的山坡上。我们要住在一所大宅子里，身边有可爱的孩子长大成人。你永远体会不到那样的爱，波莱特。
+“我给你讲讲从前的事吧，”他哑着嗓子说，“那时我是个小男孩，一个快乐的小男孩，却已到了懂得爱的年纪。有个姑娘——她叫伊丽莎白——一个富裕乡绅的女儿。啊！她像我们眼前的这个夜晚一样可爱，像月光下那棵纤细的棕榈树一样沉静而可爱。我用那种一个男人一生只能付出一次的爱去爱她。我们的心仿佛都手牵着手。我至今记得我们说过的那些豪情万丈的计划——她和我，坐在夜里的山坡上。我们要住在一所大宅子里，身边有可爱的孩子长大成人。你永远体会不到那样的爱，波莱特。
 
-「唉！可这没能长久。众神出于嫉妒杀死了幸福。凡是好的东西都不能长久。一伙杂种水手在乡间流窜，把我掳走——一个小男孩，被卖到印度群岛当奴隶。失去伊丽莎白是一件痛心的事——岁月也无法忘却的痛心之事。」他在她身旁轻轻地啜泣起来。
+“唉！可这没能长久。众神出于嫉妒杀死了幸福。凡是好的东西都不能长久。一伙杂种水手在乡间流窜，把我掳走——一个小男孩，被卖到西印度群岛当奴隶。失去伊丽莎白是一件痛心的事——岁月也无法忘却的痛心之事。”他在她身旁轻轻地啜泣起来。
 
 波莱特被他这变化弄糊涂了。她抚摸他的头发和眼睛，直到他的呼吸渐渐平稳下来。然后她又开了口，带着近乎无可奈何的耐心，像一个老师盘问一个迟钝的孩子。
 
-「可是——你爱波莱特吗？」
+“可是——你爱波莱特吗？”
 
 他跳起来，瞪着她。
 
-「你？爱你？嘿，你不过是只小畜生！一只漂亮的小金畜生，没错，可不过是一具肉身——仅此而已。难道仅仅因为一位神身形巨大，人就该去崇拜他？或者仅仅因为一片土地幅员辽阔而别无长处，就该去珍爱它？或者仅仅因为一个女人的全部疆域就是她的肉身，就该去爱她？啊，波莱特！你压根儿没有灵魂！伊丽莎白有一颗洁白的、长着翅膀的灵魂。我爱你——是的——用你有待被爱之处——那肉身——来爱。可伊丽莎白——我是用我的灵魂爱伊丽莎白的。」
+“你？爱你？嘿，你不过是只小畜生！一只漂亮的小金畜生，没错，可不过是一具肉身——仅此而已。难道仅仅因为一位神身形巨大，人就该去崇拜他？或者仅仅因为一片土地幅员辽阔而别无长处，就该去珍爱它？或者仅仅因为一个女人的全部疆域就是她的肉身，就该去爱她？啊，波莱特！你压根儿没有灵魂！伊丽莎白有一颗洁白的、长着翅膀的灵魂。我爱你——是的——用你有待被爱之处——那肉身——来爱。可伊丽莎白——我是用我的灵魂爱伊丽莎白的。”
 
 波莱特困惑了。
 
-「这灵魂是什么？」她问，「要是我没有，我又怎么能弄到一个？还有，你这灵魂在哪儿，我怎么从没见过它、听过它？要是它看不见、听不见、摸不着，你怎么知道她有这灵魂？」
+“这灵魂是什么？”她问，“要是我没有，我又怎么能弄到一个？还有，你这灵魂在哪儿，我怎么从没见过它、听过它？要是它看不见、听不见、摸不着，你怎么知道她有这灵魂？”
 
-「住嘴！」他怒吼，「住嘴！不然我扇你的嘴，让人把你绑到十字架上鞭打。你说的是你够不着的东西。那超乎你肉身把戏之外的爱你又能懂什么？」
+“住嘴！”他怒吼，“住嘴！不然我扇你的嘴，让人把你绑到十字架上鞭打。你说的是你够不着的东西。那超乎你肉身把戏之外的爱你又能懂什么？”
 
 ### VI / VI
 
@@ -2144,25 +2129,25 @@ James Flower slumped forward in his chair.
 ===Chinese===
 圣诞节来到了炎热的热带，这是亨利服役的第四个圣诞节。詹姆斯·弗劳尔给他带来一个小盒子，用彩色的绳子扎着。
 
-「这是节令的礼物，」他说，亨利解着包裹时，他眼里闪烁着喜悦的光。盒子里是一只小小的柚木盒，里面，在那猩红丝绸的衬里上，躺着他奴隶生涯的、被撕碎的纸片。亨利把那些碎纸从盒里拿出来，凝视着，然后不稳地笑了一声，把头埋进了双手。
+“这是节令的礼物，”他说，亨利解着包裹时，他眼里闪烁着喜悦的光。盒子里是一只小小的柚木盒，里面，在那猩红丝绸的衬里上，躺着他奴隶生涯的、被撕碎的纸片。亨利把那些碎纸从盒里拿出来，凝视着，然后不稳地笑了一声，把头埋进了双手。
 
-「现在你不再是仆人了，而是我的儿子，」种植园主说，「现在你是我的儿子，我教过你种种奇奇怪怪的学问——我还要教你更多，多得多的。我们要永远住在这里，晚上一起聊天。」
+“现在你不再是仆人了，而是我的儿子，”种植园主说，“现在你是我的儿子，我教过你种种奇奇怪怪的学问——我还要教你更多，多得多的。我们要永远住在这里，晚上一起聊天。”
 
 亨利抬起头来。
 
-「哦！可我不能，不能留下。我必须出海当海盗去。」
+“哦！可我不能，不能留下。我必须出海当海盗去。”
 
-「你——你不能留下？可是，亨利，我把我们一辈子的日子都盘算好了。你总不能把我一个人撇在这儿。」
+“你——你不能留下？可是，亨利，我把我们一辈子的日子都盘算好了。你总不能把我一个人撇在这儿。”
 
-「先生，」亨利说，「我必须出海当海盗去。嘿，这些年我心里一直就这一个目标。我非走不可，先生。」
+“先生，”亨利说，“我必须出海当海盗去。嘿，这些年我心里一直就这一个目标。我非走不可，先生。”
 
-「可是，亨利，亲爱的亨利，你可以得到我一半的种植园，等我死了全归你——只要你肯留下来陪我。」
+“可是，亨利，亲爱的亨利，你可以得到我一半的种植园，等我死了全归你——只要你肯留下来陪我。”
 
-「那不行，」年轻的亨利喊道，「我必须出去闯出个名头来。老天没让我做个种植园主。先生，我脑子里有一些盘算，想来想去已经盘算得滴水不漏了。什么都不能来打搅它们。」
+“那不行，”年轻的亨利喊道，“我必须出去闯出个名头来。老天没让我做个种植园主。先生，我脑子里有一些盘算，想来想去已经盘算得滴水不漏了。什么都不能来打搅它们。”
 
 詹姆斯·弗劳尔颓然向前瘫在椅子里。
 
-「没有你，这儿会很冷清的。我都不知道没你我该怎么办。」
+“没有你，这儿会很冷清的。我都不知道没你我该怎么办。”
 
 ===Original===
 Henry's mind carried him back to that old time, with Robert smiling into the fire and saying these same words﻿—"It will be so lonely here without you, son." He wondered if his mother still sat coldly upright and silent. Surely she would have got over it. People always got over the things they feared so much. And then he thought of small Paulette who would be crying with terror in her hut when he told her.
@@ -2188,27 +2173,27 @@ Now Henry was dipped in a kind of shame, for in the box under his bed there glis
 "No," he said, "no; I have more payment in your teaching and in the father you have been to me than money could ever equal." Now he was going, Henry knew that he had grown to love this red-faced, wistful man.
 
 ===Chinese===
-亨利的思绪飘回了从前那个时候，老罗伯特对着炉火微笑，说着同样的话——「没有你，这儿会很冷清的，孩子。」他不知道母亲是否仍冷冷地、直挺挺地坐着，一声不吭。她总该已经熬过来了吧。人们总能熬过他们那么害怕的事。接着他想到了小波莱特，等他告诉她，她会在棚屋里吓得直哭。
+亨利的思绪飘回了从前那个时候，老罗伯特对着炉火微笑，说着同样的话——“没有你，这儿会很冷清的，孩子。”他不知道母亲是否仍冷冷地、直挺挺地坐着，一声不吭。她总该已经熬过来了吧。人们总能熬过他们那么害怕的事。接着他想到了小波莱特，等他告诉她，她会在棚屋里吓得直哭。
 
-「有个小侍女，」他说，「小波莱特。我一直护着她。要是我曾让您高兴过，您肯不肯替我做这些事？永远、永远让她留在屋里，绝不要把她发配到田里，不要鞭打她，不要让她跟任何黑人生孩子。您一定替我做这些事吗？」
+“有个小侍女，”他说，“小波莱特。我一直护着她。要是我曾让您高兴过，您肯不肯替我做这些事？永远、永远让她留在屋里，绝不要把她发配到田里，不要鞭打她，不要让她跟任何黑人生孩子。您一定替我做这些事吗？”
 
-「我当然会。」詹姆斯·弗劳尔说，「啊，有你在这儿真好，亨利——晚上能听到你的声音真好。如今晚上我该怎么办？没人能替代你，因为你实实在在就是我的儿子。没有你，这儿会很冷清的，孩子。」
+“我当然会。”詹姆斯·弗劳尔说，“啊，有你在这儿真好，亨利——晚上能听到你的声音真好。如今晚上我该怎么办？没人能替代你，因为你实实在在就是我的儿子。没有你，这儿会很冷清的，孩子。”
 
-亨利说：「我为您效的这些劳，已从您这些晚上灌进我耳朵的知识里，得到了远超其值的回报。我也会想念您的，先生，想得没法说。可您难道不明白吗？我必须出海当海盗、攻下一座西班牙城，因为我心里有个念头：要是有个人精心谋划、权衡他的胜算和他手下的人，这事就大有可为。我研习过古代的战争，我必须为自己挣一个名头、一笔财富。等到我赢得了众人的景仰，也许我会回到您这儿来，先生，我们又可以坐下来，在晚上聊天。您会记住我对波莱特的托付吧？」
+亨利说：“我为您效的这些劳，已从您这些晚上灌进我耳朵的知识里，得到了远超其值的回报。我也会想念您的，先生，想得没法说。可您难道不明白吗？我必须出海当海盗、攻下一座西班牙城，因为我心里有个念头：要是有个人精心谋划、权衡他的胜算和他手下的人，这事就大有可为。我研习过古代的战争，我必须为自己挣一个名头、一笔财富。等到我赢得了众人的景仰，也许我会回到您这儿来，先生，我们又可以坐下来，在晚上聊天。您会记住我对波莱特的托付吧？”
 
-「波莱特是谁？」种植园主问。
+“波莱特是谁？”种植园主问。
 
-「哎，就是我说的那个侍女呀。千万别让她跟奴隶混在一起，因为我喜欢她。」
+“哎，就是我说的那个侍女呀。千万别让她跟奴隶混在一起，因为我喜欢她。”
 
-「啊，对了！我想起来了！那你现在要去哪儿，亨利？」
+“啊，对了！我想起来了！那你现在要去哪儿，亨利？”
 
-「去牙买加。我叔叔爱德华爵士（Sir Edward）长久以来一直是皇家港的副总督。可我从未见过他——嗯，因为我是个契约仆役，而他是位绅士。我父亲多年前给过我一封写给他的信。也许他会帮我买条船，好去劫掠。」
+“去牙买加。我叔叔爱德华爵士（Sir Edward）长久以来一直是皇家港的副总督。可我从未见过他——嗯，因为我是个契约仆役，而他是位绅士。我父亲多年前给过我一封写给他的信。也许他会帮我买条船，好去劫掠。”
 
-「我愿意帮你买条船。你一直待我很好。」种植园主满怀希望地说。
+“我愿意帮你买条船。你一直待我很好。”种植园主满怀希望地说。
 
 这时亨利陷入了一种羞愧之中，因为床下的箱子里，一摞金币正闪闪发光——足有一千多镑。
 
-「不，」他说，「不；您对我的教导、您待我如父，这些用钱是永远抵不过的。」如今要走了，亨利才明白，他早已爱上了这个红脸的、怅惘的男人。
+“不，”他说，“不；您对我的教导、您待我如父，这些用钱是永远抵不过的。”如今要走了，亨利才明白，他早已爱上了这个红脸的、怅惘的男人。
 
 ===Original===
 ---
@@ -2242,27 +2227,27 @@ Strong, glistening blacks pulled at the oars of the canoe, and it went skimming 
 
 结实、油光发亮的黑人划着独木舟的桨，小舟向一艘抛锚的船飞掠而去——那是一艘受荷兰国会之命、从几内亚运送黑奴到各岛的船。詹姆斯·弗劳尔坐在独木舟船尾，涨红了脸，一言不发。可当他们靠近船舷时，他抬起头，恳切地对亨利说起话来。
 
-「书架上有许多你还没读过的书。」
+“书架上有许多你还没读过的书。”
 
-「总有一天我会回来读的。」
+“总有一天我会回来读的。”
 
-「我心里有许多事还没告诉过你，孩子。」
+“我心里有许多事还没告诉过你，孩子。”
 
-「等我赢得了众人的景仰，我就回到你身边，你再讲给我听。」
+“等我赢得了众人的景仰，我就回到您身边，您再讲给我听。”
 
-「你发誓？」
+“你发誓？”
 
-「嗯——我发誓。」
+“嗯——我发誓。”
 
-「那你要花多久才能做成这些事，亨利？」
+“那你要花多久才能做成这些事，亨利？”
 
-「我说不准；一年——或者十年——或者二十年。我必须挣一个令人钦佩的名头。」亨利正爬过船舷。
+“我说不准；一年——或者十年——或者二十年。我必须挣一个令人钦佩的名头。”亨利正爬过船舷。
 
-「晚上我会很孤单的，孩子。」
+“晚上我会很孤单的，孩子。”
 
-「我也会的，先生。瞧！开船了！再见了，先生。你会记得波莱特吧？」
+“我也会的，先生。瞧！开船了！再见了，先生。您会记得波莱特吧？”
 
-「波莱特？——波莱特？——啊，对了；我记得。」
+“波莱特？——波莱特？——啊，对了；我记得。”
 
 ### VII / VII
 
@@ -2294,27 +2279,27 @@ The man cowered and almost dropped his weapon. "Yes, sir. I'll send your word, s
 ===Chinese===
 亨利·摩根来到英国人的城镇皇家港，把行李撂在海滩上，便去找他叔叔。
 
-「你知道我在哪儿能找到副总督吗？」他在街上问。
+“你知道我在哪儿能找到副总督吗？”他在街上问。
 
-「他的府邸就在那边，年轻人，谁知道他在不在里头。」
+“他的府邸就在那边，年轻人，谁知道他在不在里头。”
 
-他的府邸——这就像一位英国绅士在远离故土的地方当上了官。就像罗伯特·摩根所描述过的那个人。他的信都是署着「副总督府邸」的日期。亨利找到了那府邸，一栋低矮、肮脏的房子，墙是刷了白灰的泥墙，屋顶是粗制滥造的红瓦。门口站着一个花里胡哨的戟兵，把他那把又大又无用的兵器笔直地举在身前，与此同时，面对着一群敌军苍蝇，他还要强撑出一副受罪的庄重来。
+他的府邸——这就像一位英国绅士在远离故土的地方当上了官。就像罗伯特·摩根所描述过的那个人。他的信都是署着“副总督府邸”的日期。亨利找到了那府邸，一栋低矮、肮脏的房子，墙是刷了白灰的泥墙，屋顶是粗制滥造的红瓦。门口站着一个花里胡哨的戟兵，把他那把又大又无用的兵器笔直地举在身前，与此同时，面对着一群敌军苍蝇，他还要强撑出一副受罪的庄重来。
 
 亨利走近时，那柄戟横到了路上。
 
-「我要找爱德华·摩根爵士。」
+“我要找爱德华·摩根爵士。”
 
-「您找阁下有什么事？」
+“您找阁下有什么事？”
 
-「嘿，您瞧，先生，他是我叔叔，我想跟他说说话。」
+“嘿，您瞧，先生，他是我叔叔，我想跟他说说话。”
 
 那士兵疑心地皱起眉，把戟攥得更紧。这时亨利想起了他在种植园里学到的本事。也许这个人，别看他穿着红外衣，骨子里跟奴隶也差不了多少。
 
-「滚开，你这该死的小杂种，」他喝道，「滚开，不然我让人绞死你。」
+“滚开，你这该死的小杂种，”他喝道，“滚开，不然我让人绞死你。”
 
-那人缩了缩，差点把兵器掉在地上。「是，先生。我这就给您通报，先生。」他吹了一声小小的银哨，等一个穿绿花边号衣的仆人来到门前，他说：
+那人缩了缩，差点把兵器掉在地上。“是，先生。我这就给您通报，先生。”他吹了一声小小的银哨，等一个穿绿花边号衣的仆人来到门前，他说：
 
-「一位年轻绅士求见阁下。」
+“一位年轻绅士求见阁下。”
 
 ===Original===
 Henry was led into a little room made dark with thick, gray hangings edged with dull gold. There were three dim portraits on the walls, in black frames; two cavaliers in plumed hats, holding their swords horizontally so they looked like stiff, slender tails, and a pretty lady with powdered hair and a silken gown which left her shoulders and half her breasts uncovered.
@@ -2370,31 +2355,31 @@ It was difficult to broach speech into this field of almost sneering courtesy. H
 ===Chinese===
 他叔叔一直定定地看着他，等着亨利先开口。
 
-「我是亨利·摩根，先生——罗伯特的儿子。」他直截了当地开了头。
+“我是亨利·摩根，先生——罗伯特的儿子。”他直截了当地开了头。
 
-「我看得出来。有几分相像——一点隐约的相似。我能为你做点什么？」
+“我看得出来。有几分相像——一点隐约的相似。我能为你做点什么？”
 
-「嘿，我——我不知道。我是来拜见您，告诉您我这个人还存在。」
+“嘿，我——我不知道。我是来拜见您，告诉您我这个人还存在。”
 
-「你真好——啊——真好。」
+“你真好——啊——真好。”
 
 要在这片近乎讥诮的客套里插进话去，实在不容易。亨利问：
 
-「我出来这长长的五年里，您可曾听到过关于我父母的任何一点消息？」
+“我出来这长长的五年里，您可曾听到过关于我父母的任何一点消息？”
 
-「五年！你都干了些什么，请问？」
+“五年！你都干了些什么，请问？”
 
-「我是个契约仆役，先生。可我父母呢？」
+“我是个契约仆役，先生。可我父母呢？”
 
-「你母亲去世了。」
+“你母亲去世了。”
 
-「我母亲去世了，」亨利轻声重复。他不知道她是不是在他走后不久就死了。他对此并不怎么难过，可这话听来是如此重大、如此决绝的事。这是一件再也不会重现之事的终结。「我母亲去世了，」他喃喃道，「那我父亲呢？」
+“我母亲去世了，”亨利轻声重复。他不知道她是不是在他走后不久就死了。他对此并不怎么难过，可这话听来是如此重大、如此决绝的事。这是一件再也不会重现之事的终结。“我母亲去世了，”他喃喃道，“那我父亲呢？”
 
-「我听说你父亲在他的玫瑰园里做些古怪的事。赖斯乡绅写信告诉我的。他把盛开的玫瑰花摘下来，像受了什么惊吓似的抛向空中。地上落满了花瓣，邻居们围在一旁嘲笑他。罗伯特向来不正常；说实在的，他从来就神智不大清楚，要不然他在詹姆斯一世手下本可以大有前途。就拿我来说，我一直觉得他迟早要闹出什么丢脸的事。凡是值得敬畏的东西他一概不敬。他为什么非得当着众人嘲弄的面干这种事呢？这给他——啊——亲戚们招来耻笑。」
+“我听说你父亲在他的玫瑰园里做些古怪的事。赖斯乡绅写信告诉我的。他把盛开的玫瑰花摘下来，像受了什么惊吓似的抛向空中。地上落满了花瓣，邻居们围在一旁嘲笑他。罗伯特向来不正常；说实在的，他从来就神智不大清楚，要不然他在詹姆斯一世手下本可以大有前途。就拿我来说，我一直觉得他迟早要闹出什么丢脸的事。凡是值得敬畏的东西他一概不敬。他为什么非得当着众人嘲弄的面干这种事呢？这给他——啊——亲戚们招来耻笑。”
 
-「叔叔，您觉得他真的疯了吗？」
+“叔叔，您觉得他真的疯了吗？”
 
-「我不知道，」爱德华爵士说，带着一点不耐烦又补了一句，「我不过是引用赖斯乡绅信里的话。我的职位不容许我有工夫作无谓的揣测——也不容许我有多少工夫闲聊，」他话里有话地说。
+“我不知道，”爱德华爵士说，带着一点不耐烦又补了一句，“我不过是引用赖斯乡绅信里的话。我的职位不容许我有工夫作无谓的揣测——也不容许我有多少工夫闲聊，”他话里有话地说。
 
 ===Original===
 The methodic twanging of the harp had ceased, and now the curtain of the door was thrust aside and a slender girl entered the room. It was difficult to see her in this dark place. It was plain she was not beautiful, but rather proudly pretty. She was softly dressed and her face was pale. Even her hair was pale fragile gold. Altogether she seemed a wan, tired echo of Sir Edward.
@@ -2415,25 +2400,24 @@ Henry gripped his resolve, though he was afraid of this man.
 
 "I ask you, my uncle, to add to my thousand pounds enough so that I may buy a fitted ship and gather the free, brave spirits about me to do my will. If you will place another thousand pounds in my hands, I swear to make you richer than you are."
 
-===Chinese---
 ===Chinese===
 那一阵有板有眼的竖琴铮铮声停了，接着门帷幔被掀开，一个纤瘦的姑娘走进屋来。在这昏暗的地方很难看清她。显然她并不算美，而是一种带着矜持的俏丽。她穿着柔软的衣裳，脸色苍白。连她的头发也是苍白、脆弱的金色。总的看来，她像是爱德华爵士的一个憔悴、疲倦的回声。
 
 那姑娘见到亨利在这儿，吃了一惊，而他发觉自己有点怕她，就像他渐渐害怕爱德华爵士一样。她看着亨利，仿佛他是一道倒胃口的菜，要不是碍于严格的礼数，她早把他从自己面前推开了。
 
-「你表亲亨利，」爱德华爵士简短地说；又说，「我那没娘的女儿，伊丽莎白（Elizabeth）。」然后，神经质地，仿佛这种接触不可能带来任何好处：「亲爱的，你再去多练一会儿琴好不好？」
+“你表亲亨利，”爱德华爵士简短地说；又说，“我那没娘的女儿，伊丽莎白（Elizabeth）。”然后，神经质地，仿佛这种接触不可能带来任何好处：“亲爱的，你再去多练一会儿琴好不好？”
 
 她向亨利微微一屈膝，用跟她父亲一样的嗓音招呼了他。
 
-「您好。是的，先生，我想我还是去练琴的好。最后那一首很难，可是很美。」说完她消失在帷幔后头，那里又传来缓慢、准确的拨琴声。
+“您好。是的，先生，我想我还是去练琴的好。最后那一首很难，可是很美。”说完她消失在帷幔后头，那里又传来缓慢、准确的拨琴声。
 
 亨利攥紧了自己的决心，尽管他怕这个男人。
 
-「有件事我想说说，先生。我要去当海盗，叔叔——在海上，驾一条带炮的大船。等我掳获了猎物，一批人聚到我名下，我就要去攻占一座西班牙城，劫掠、勒索。我是个好水手，叔叔。我想在哪片海上我都能导航；我也有本事精心谋划我的战局。我读过很多关于古时战争的书。海盗从未成为我打算让他们成为的那种力量。嘿，亲爱的叔叔，我能把他们编成陆军和海军。假以时日，我要统领整个海岸的自由兄弟会，让它成为一支不可小觑的武装力量。
+“有件事我想说说，先生。我要去当海盗，叔叔——在海上，驾一条带炮的大船。等我掳获了猎物，一批人聚到我名下，我就要去攻占一座西班牙城，劫掠、勒索。我是个好水手，叔叔。我想在哪片海上我都能导航；我也有本事精心谋划我的战局。我读过很多关于古时战争的书。海盗从未成为我打算让他们成为的那种力量。嘿，亲爱的叔叔，我能把他们编成陆军和海军。假以时日，我要统领整个海岸的自由兄弟会，让它成为一支不可小觑的武装力量。
 
-「这些事，我在漫长的为奴岁月里都盘算过了。我心里有一股呐喊，要做这些事。我想我一切梦想的终点，是一个响亮的名头和一笔巨大的财富。我了解自己的本事。我二十岁；我在海上待过好几年；我有一千镑。现在肯帮我的人——肯跟我合伙的人——我会让他发财。我如此确信我能做成这些事——如此确信。
+“这些事，我在漫长的为奴岁月里都盘算过了。我心里有一股呐喊，要做这些事。我想我一切梦想的终点，是一个响亮的名头和一笔巨大的财富。我了解自己的本事。我二十岁；我在海上待过好几年；我有一千镑。现在肯帮我的人——肯跟我合伙的人——我会让他发财。我如此确信我能做成这些事——如此确信。
 
-「叔叔，我求您，在我的那一千镑之外，再添上足够的钱，好让我买一条装备齐全的船，把那些自由、勇敢的人聚到我身边，听我差遣。您要是肯再拿一千镑交到我手里，我发誓让您比现在更富。」
+“叔叔，我求您，在我的那一千镑之外，再添上足够的钱，好让我买一条装备齐全的船，把那些自由、勇敢的人聚到我身边，听我差遣。您要是肯再拿一千镑交到我手里，我发誓让您比现在更富。”
 
 ===Original===
 The harp was no longer sounding. At the beginning of the boy's outburst, Sir Edward had held up his hand as though to stop him, but the words plunged on. And when the harp had been silenced, Sir Edward looked uneasily toward the door. Now he seemed to bring his interest back to Henry.
@@ -2459,21 +2443,21 @@ He was bitter against these proud relatives who seemed to edge away from him as 
 ===Chinese===
 竖琴声不再响了。在男孩这番爆发的开头，爱德华爵士曾抬手像是要制止他，可那些话还是一股脑地涌了出来。竖琴停下之后，爱德华爵士不安地朝门口望了望。此刻他似乎把心思重新拉回到亨利身上。
 
-「我没有钱拿来冒险，投到没把握的买卖里，」他厉声说，「我也没有工夫再谈了。总督马上要来跟我商议公事。不过我得说，你是个莽撞、胡来的小子，你那些行当迟早要把自己送上绞架。你父亲跟你一样，只不过他胡来的是脑子。
+“我没有钱拿来冒险，投到没把握的买卖里，”他厉声说，“我也没有工夫再谈了。总督马上要来跟我商议公事。不过我得说，你是个莽撞、胡来的小子，你那些行当迟早要把自己送上绞架。你父亲跟你一样，只不过他胡来的是脑子。
 
-「而且我必须告诉你，西班牙和英格兰之间目前是和平的；虽说关系不怎么样，可毕竟是和平。你要是出去劫掠，我有责任看着你受罚，尽管我会为此难过。圆颅党人已经不在台上，克伦威尔睁一只眼闭一只眼的那些胡作非为，如今都被人盯得紧紧的。记住我的话，我可不想绞死我的外甥。现在我当真得跟你道别了。」
+“而且我必须告诉你，西班牙和英格兰之间目前是和平的；虽说关系不怎么样，可毕竟是和平。你要是出去劫掠，我有责任看着你受罚，尽管我会为此难过。圆颅党人已经不在台上，克伦威尔睁一只眼闭一只眼的那些胡作非为，如今都被人盯得紧紧的。记住我的话，我可不想绞死我的侄子。现在我当真得跟你道别了。”
 
 愤懑的泪水涌上了亨利的眼睛。
 
-「谢谢你来看我，」他叔叔说，「再见。」说完他穿过帷幔门走了。
+“谢谢你来看我，”他叔叔说，“再见。”说完他穿过帷幔门走了。
 
 到了街上，亨利闷闷不乐地走着。他看见表妹就在前面不远处，一个高个子黑人随从跟着她。他故意走得很慢，好让她把自己落下，可那姑娘也磨磨蹭蹭地不走。
 
-「说不定她想跟我说话，」亨利心想，便加快脚步追上她。他难以置信地看清了那间昏暗屋子所遮掩的真相。她不过是个小姑娘，顶多不超过十四岁。伊丽莎白在他走到身边时抬起头来。
+“说不定她想跟我说话，”亨利心想，便加快脚步追上她。他难以置信地看清了那间昏暗屋子所遮掩的真相。她不过是个小姑娘，顶多不超过十四岁。伊丽莎白在他走到身边时抬起头来。
 
-「你觉得在印度群岛这儿有什么有趣的事可做吗？」亨利问。
+“你觉得在西印度群岛这儿有什么有趣的事可做吗？”亨利问。
 
-「多多少少总有几样吧，」她答道，「你也知道，我们到这儿好些时候了。」她用她那柄小阳伞碰了碰她奴隶的胳膊，拐进一条横街，丢下年轻的亨利望着她的背影。
+“多多少少总有几样吧，”她答道，“你也知道，我们到这儿好些时候了。”她用她那柄小阳伞碰了碰她奴隶的胳膊，拐进一条横街，丢下年轻的亨利望着她的背影。
 
 他心里恨恨的，恨这些高傲的亲戚，他们似乎都像躲什么脏东西似的躲着他。他又不能说他们蠢，因为他们给他的印象太深了。他们成功地让他觉得自己孤单、无助，而且嫩得很。
 
@@ -2507,13 +2491,13 @@ Young Henry sought to pass them in his misery.
 
 年轻的亨利满心凄苦，想从他们中间穿过去。
 
-「来，为我的健康干一杯，年轻人。」
+“来，为我的健康干一杯，年轻人。”
 
-「我不想喝。」亨利说。
+“我不想喝。”亨利说。
 
-「你不想喝？」那大汉被这新情况弄得不知所措。随即他又恢复了怒气。
+“你不想喝？”那大汉被这新情况弄得不知所措。随即他又恢复了怒气。
 
-「老天为证！道斯船长（Captain Dawes），就是一星期前的今天截获运补给船『圣血号』（Sangre de Cristo）的那位，请你喝酒，你就得喝。」那阴沉着脸的人逼上前来，接着猛地从腰间抽出一把大手枪，晃晃悠悠地指着亨利的胸口。
+“老天为证！道斯船长（Captain Dawes），就是一星期前的今天截获运补给船‘圣血号’（Sangre de Cristo）的那位，请你喝酒，你就得喝。”那阴沉着脸的人逼上前来，接着猛地从腰间抽出一把大手枪，晃晃悠悠地指着亨利的胸口。
 
 ===Original===
 The boy eyed the pistol.
@@ -2547,31 +2531,31 @@ Henry walked onward in despair. In the harbor a number of ships were lying at an
 ===Chinese===
 那男孩瞅着那手枪。
 
-「我为您的健康干杯。」他说。他喝酒的当口，一个念头冒了出来。「让我单独跟您说几句话，道斯船长，先生，」他把那海盗拽到酒馆门口。「关于您下一趟出海——」他开了个头。
+“我为您的健康干杯。”他说。他喝酒的当口，一个念头冒了出来。“让我单独跟您说几句话，道斯船长，先生，”他把那海盗拽到酒馆门口。“关于您下一趟出海——”他开了个头。
 
-「下一趟出海见鬼去吧！」船长吼道，「我刚弄到手一桩好买卖，不是吗？我有钱了，不是吗？那你瞎嚷嚷下一趟出海是干什么？等这笔钱花光了、伤养好了再说。等我把皇家港的酒喝得一滴不剩，你再来谈下一趟出海。」他冲回街上的人群里。「弟兄们！」他嚷，「弟兄们，你们好几个钟头没为我的健康干杯了。来，一块儿喊一嗓子，然后咱们唱歌！」
+“下一趟出海见鬼去吧！”船长吼道，“我刚弄到手一桩好买卖，不是吗？我有钱了，不是吗？那你瞎嚷嚷下一趟出海是干什么？等这笔钱花光了、伤养好了再说。等我把皇家港的酒喝得一滴不剩，你再来谈下一趟出海。”他冲回街上的人群里。“弟兄们！”他嚷，“弟兄们，你们好几个钟头没为我的健康干杯了。来，一块儿喊一嗓子，然后咱们唱歌！”
 
 亨利绝望地继续往前走。港湾里停着几艘船。他走到一个坐在沙地里的水手跟前。
 
-「那条船挺快。」他说，借此搭上话。
+“那条船挺快。”他说，借此搭上话。
 
-「嗯，还过得去。」
+“嗯，还过得去。”
 
-「这镇上有什么了不得的海盗吗？」亨利问。
+“这镇上有什么了不得的海盗吗？”亨利问。
 
-「除了那个道斯，没别人，可他不过是只嗷嗷叫的老鼠。他截了一条装着补给开往坎佩切（Campeche）的小船，就那点动静，你还以为他抢回来的是巴拿马（Panama）呢。」
+“除了那个道斯，没别人，可他不过是只嗷嗷叫的老鼠。他截了一条装着补给开往坎佩切（Campeche）的小船，就那点动静，你还以为他抢回来的是巴拿马（Panama）呢。”
 
-「可再没别人了吗？」
+“可再没别人了吗？”
 
-「嗯，有个他们叫格里波（Grippo）的，可他只劫那些不设防的船。格里波怕自己的影子。对，他就在港里，没抢到东西，我猜是赊着账喝黑朗姆呢。」
+“嗯，有个他们叫格里波（Grippo）的，可他只劫那些不设防的船。格里波怕自己的影子。对，他就在港里，没抢到东西，我猜是赊着账喝黑朗姆呢。”
 
-「他的船是哪条？」亨利问。
+“他的船是哪条？”亨利问。
 
-「嘿，就是那条。他们管它叫『加尼米德号』（Ganymede）。听人说格里波是在圣马洛偷来的，趁那条船的船员喝醉了。他和另外九个人把那些醉得直挺挺的可怜虫掀到海里，开着船逃到印度群岛来了。是，它是条好船，可格里波不是当船长的料。奇就奇在他到现在还没把它撞沉。瞧瞧曼斯维尔德（Mansveldt）；那才叫船长——真正的船长。可曼斯维尔德在托尔图加。」
+“嘿，就是那条。他们管它叫‘加尼米德号’（Ganymede）。听人说格里波是在圣马洛偷来的，趁那条船的船员喝醉了。他和另外九个人把那些醉得直挺挺的可怜虫掀到海里，开着船逃到西印度群岛来了。是，它是条好船，可格里波不是当船长的料。奇就奇在他到现在还没把它撞沉。瞧瞧曼斯维尔德（Mansveldt）；那才叫船长——真正的船长。可曼斯维尔德在托尔图加。”
 
-「是条又好又快的船，」亨利评论道，「虽说它还能再多吃点帆也无妨。它的炮怎么样？」
+“是条又好又快的船，”亨利评论道，“虽说它还能再多吃点帆也无妨。它的炮怎么样？”
 
-「要我说，它的炮反倒多了点。」
+“要我说，它的炮反倒多了点。”
 
 ===Original===
 And on that night, Henry found the buccaneer drinking in a hovel on the beach. The man was nearly black; two fat wrinkles cut each cheek as though a silken cord were pulled tight against the flesh until it disappeared. His eyes darted here and there like sentries before a camp of little fears.
@@ -2599,25 +2583,25 @@ Grippo still looked into his empty cup, but suddenly he was filled with exciteme
 ===Chinese===
 那天夜里，亨利在海滩上一间窝棚里找到了那个正喝着酒的海盗。那人黑得几乎不像话；两道胖嘟嘟的褶子切过他每边脸颊，仿佛有一根丝绳紧绷着贴在肉上，绷到看不见为止。他的眼睛东瞟西瞟，像一群驻扎在恐惧小营帐前的哨兵。
 
-「你就是人家叫的格里波吗？」亨利问。
+“你就是人家叫的格里波吗？”亨利问。
 
-「我没抢过东西，」那人往后一缩，嚷道，「我不抢东西。你没什么能抓着我的把柄。」当年在圣马洛（Saint Malo），他就被人这样搭过话，随后他们把他绑在十字架上鞭打，打得他身上豁开了一百张耷拉着的嘴，每一张都笑出血来。从那以后，格里波一见任何像权威的东西就怕。
+“我没抢过东西，”那人往后一缩，嚷道，“我不抢东西。你没什么能抓着我的把柄。”当年在圣马洛（Saint Malo），他就被人这样搭过话，随后他们把他绑在十字架上鞭打，打得他身上豁开了一百张耷拉着的嘴，每一张都笑出血来。从那以后，格里波一见任何像权威的东西就怕。
 
-「你是谁？」他问。
+“你是谁？”他问。
 
-「我想，我是要来让你发财的，格里波。」亨利胸有成竹地说。他知道怎么拿捏这个人，因为他跟种植园上那许多奴隶是一个路数——又怕，又或许贪。「格里波，要是你有五百英镑，你要拿来干什么？」
+“我想，我是要来让你发财的，格里波。”亨利胸有成竹地说。他知道怎么拿捏这个人，因为他跟种植园上那许多奴隶是一个路数——又怕，又或许贪。“格里波，要是你有五百英镑，你要拿来干什么？”
 
-那黑人舔了舔嘴唇，瞥了一眼面前那只空杯子。「我得为这笔钱做什么？」他压低嗓子问。
+那黑人舔了舔嘴唇，瞥了一眼面前那只空杯子。“我得为这笔钱做什么？”他压低嗓子问。
 
-「你把『加尼米德号』的船长之位卖给我。」
+“你把‘加尼米德号’的船长之位卖给我。”
 
 这会儿格里波警觉起来。
 
-「『加尼米德号』值钱得多，」他坚决地说。「可我并不想买这条船——只想买船长之位。听着，格里波！我跟你这么定：我给你五百镑，换『加尼米德号』一半的权益，外加全部的指挥权。然后我们就出海。我想，只要船上没人和我捣乱，我就知道怎么去赢取战利品。格里波，我会给你立一张字据，写明这个意思。要是我指挥『加尼米德号』，哪一次行动失了手，那整条船就还给你，那五百镑也归你。」
+“‘加尼米德号’值钱得多，”他坚决地说。“可我并不想买这条船——只想买船长之位。听着，格里波！我跟你这么定：我给你五百镑，换‘加尼米德号’一半的权益，外加全部的指挥权。然后我们就出海。我想，只要船上没人和我捣乱，我就知道怎么去赢取战利品。格里波，我会给你立一张字据，写明这个意思。要是我指挥‘加尼米德号’，哪一次行动失了手，那整条船就还给你，那五百镑也归你。”
 
 格里波还是盯着他的空杯子，可突然间他激动起来。
 
-「给我钱，」他喊，「快！把钱给我。」然后——「奥洛托！奥洛托！拿白葡萄酒来——白葡萄酒——看在基督的份上。」
+“给我钱，”他喊，“快！把钱给我。”然后——“奥洛托！奥洛托！拿白葡萄酒来——白葡萄酒——看在基督的份上。”
 
 ## III / III
 
@@ -2631,7 +2615,7 @@ There were many glittering reputations along the coast of Darien and among the g
 The Free Brotherhood had grown to be a terrible thing since Pierre le Grand and a little band of hunters slipped out of the woods of Hispaniola and captured the Vice-Admiral of the plate fleet from a canoe. France and Britain and Holland had seen in these islands a good hermitage for their criminals, and for years they had unloaded worthless human freight on the Indies. There was a time in those old nations when anyone who could not give a good, virtuous account of himself was crammed into a ship and sent off to be a bond-servant to any man who would pay a small sum for him. And when their time was up, these people stole guns and warred on Spain. It was not strange, for Spain was Catholic and rich, while Huguenots and Lutherans and Church of England men were poor and out at heel. They fought a holy war. Spain had locked up the treasures of the world. If poor, ruined beggars could be reaching a coin through the keyhole, who was the worse for it? Who minded except Spain? Surely England and France and Holland took little heed of it. Sometimes they provided the pirates with commissions against Aragon and Castile, so that you might come on a man who, ten years before, had been sent out in a prison ship, carrying the style of “Captain by the grace of the King.”
 
 ===Chinese===
-自从大个子皮埃尔（Pierre le Grand）带着一小队猎人潜出伊斯帕尼奥拉（Hispaniola）的密林、从一只独木舟上俘获了银船队的副司令以来，自由兄弟会已壮大成一股骇人的势力。法兰西、不列颠与荷兰都把这些岛屿视作流放本国罪犯的现成隐修之地，多年来一直把一文不值的人货卸到印度群岛。在那些古老的国家里，曾有过这样一段时日：凡是说不出自己清白德行来历的人，都被塞进船舱，以一笔小钱卖给任何人充当契约仆役。待到契约期满，这些人便偷来火枪，与西班牙开战。这并不奇怪，因为西班牙人既信天主教又富甲一方，而胡格诺派、路德派与英国国教徒却贫穷落魄、鞋破跟穿。他们打的是一场圣战。西班牙把世间的财宝尽数锁了起来，若是穷苦潦倒的乞丐能从锁孔里摸出一枚钱币，又有谁因此受损？除了西班牙，谁会在意？英格兰、法兰西与荷兰对此当然不闻不问。他们有时还发给海盗私掠特许状（commission），命其劫掠阿拉贡与卡斯蒂利亚。于是你或许会撞见这样一个人——十年前他被押上囚船流放至此，如今却顶着「蒙国王恩典的船长」的头衔。
+自从大个子皮埃尔（Pierre le Grand）带着一小队猎人潜出伊斯帕尼奥拉（Hispaniola）的密林、从一只独木舟上俘获了银船队的副司令以来，自由兄弟会已壮大成一股骇人的势力。法兰西、不列颠与荷兰都把这些岛屿视作流放本国罪犯的现成隐修之地，多年来一直把一文不值的人货卸到西印度群岛。在那些古老的国家里，曾有过这样一段时日：凡是说不出自己清白德行来历的人，都被塞进船舱，以一笔小钱卖给任何人充当契约仆役。待到契约期满，这些人便偷来火枪，与西班牙开战。这并不奇怪，因为西班牙人既信天主教又富甲一方，而胡格诺派、路德派与英国国教徒却贫穷落魄、鞋破跟穿。他们打的是一场圣战。西班牙把世间的财宝尽数锁了起来，若是穷苦潦倒的乞丐能从锁孔里摸出一枚钱币，又有谁因此受损？除了西班牙，谁会在意？英格兰、法兰西与荷兰对此当然不闻不问。他们有时还发给海盗私掠特许状（commission），命其劫掠阿拉贡与卡斯蒂利亚。于是你或许会撞见这样一个人——十年前他被押上囚船流放至此，如今却顶着“蒙国王恩典的船长”的头衔。
 
 ===Original===
 France had the good of her wayward children at heart, for she sent out twelve hundred women to Tortuga to be the wives of buccaneers. The whole twelve hundred turned to a business more profitable than wifehood immediately they landed, but France could not help that.
@@ -2643,7 +2627,7 @@ France had the good of her wayward children at heart, for she sent out twelve hu
 They had got their name, these buccaneers, of a time when they were nothing more than cattle-hunters. There was a way of smoking meat by burning small bits of fat and flesh in the fire. This made the meat more savory than usual. It was called the “boucan” process, and from it the pirates were named.
 
 ===Chinese===
-这些海盗（buccaneer）的名号，得自他们当年不过是些猎牛之人的时代。那时有种熏肉的法子：把一小块一小块的油脂与碎肉投进火里焚烧来烟熏。这样熏出的肉比寻常的更可口。这法子叫作「布干」（boucan）熏制法，海盗们的名号便由此而来。
+这些海盗（buccaneer）的名号，得自他们当年不过是些猎牛之人的时代。那时有种熏肉的法子：把一小块一小块的油脂与碎肉投进火里焚烧来烟熏。这样熏出的肉比寻常的更可口。这法子叫作“布干”（boucan）熏制法，海盗们的名号便由此而来。
 
 ===Original===
 But after a time these hunters came out of the woods in little, careful groups; then bands formed, and then whole fleets of eight or ten vessels. And finally thousands assembled in Tortuga, and from that spot of safety buzzed about the flanks of Spain.
@@ -2703,7 +2687,7 @@ But L’Ollonais was not content with murdering the Spanish men. He went into th
 The Indians of Darien were different; fierce, and fearless, and unrelenting. The Spaniards called them “bravos” and swore that they were untamable. They had been friends of the pirates because they so hated Spain, but L’Ollonais robbed them and murdered the tribesmen. These Indians waited many years for their vengeance, and at last they caught L’Ollonais when his ship had wrecked on the shores of their country. They built a fire and danced for hours, and then they burned the Frenchman’s body bit by bit before his eyes, a finger and a pinch of flesh at a time.
 
 ===Chinese===
-达连的印第安人却不同：凶猛、无畏、毫不留情。西班牙人唤他们作「布拉沃斯」（bravos，意为「猛汉」），发誓说他们永不可驯服。他们原本因为同样痛恨西班牙而与海盗为友，可洛洛诺瓦却抢劫他们、屠杀他们的族人。这些印第安人苦等多年图谋复仇，终于在洛洛诺瓦的船于他们的海岸失事后逮住了他。他们生起一堆火，跳了几个钟头的舞，然后当着这个法国人的面，把他的身体一寸一寸地烧掉——一次烧一根手指、一小撮肉。
+达连的印第安人却不同：凶猛、无畏、毫不留情。西班牙人唤他们作“布拉沃斯”（bravos，意为“猛汉”），发誓说他们永不可驯服。他们原本因为同样痛恨西班牙而与海盗为友，可洛洛诺瓦却抢劫他们、屠杀他们的族人。这些印第安人苦等多年图谋复仇，终于在洛洛诺瓦的船于他们的海岸失事后逮住了他。他们生起一堆火，跳了几个钟头的舞，然后当着这个法国人的面，把他的身体一寸一寸地烧掉——一次烧一根手指、一小撮肉。
 
 ===Original===
 A lean French gentleman came into a tavern at Tortuga one night, and when they asked his name, seized a large rum keg and hurled it from him.
@@ -2715,7 +2699,7 @@ A lean French gentleman came into a tavern at Tortuga one night, and when they a
 “Bras de Fer,” he said, and no one ever questioned him farther. It was never known whether his name was hidden for a shame or a sorrow or a hatred, but all the Coast came to know of him as a great, brave captain.
 
 ===Chinese===
-「铁臂（Bras de Fer），」他说，自此再没人追问下去。他那名字究竟是为遮一段耻辱、一桩哀痛，还是一份仇恨，始终无人知晓，但整条海岸渐渐都知道了他是一位伟大而英勇的船长。
+“铁臂（Bras de Fer），”他说，自此再没人追问下去。他那名字究竟是为遮一段耻辱、一桩哀痛，还是一份仇恨，始终无人知晓，但整条海岸渐渐都知道了他是一位伟大而英勇的船长。
 
 ===Original===
 These were men who made phrases to be repeated.
@@ -2727,7 +2711,7 @@ These were men who made phrases to be repeated.
 “No prey, no pay,” the Exterminator had bawled, and now everyone was saying it. When Captain Lawrence, in a small boat, was assailed by two Spanish frigates, he said to his men, “You have too much experience not to be sensible of your danger, and too much courage to fear it.” This was a fine saying, and on the strength of it his followers captured the two Spanish ships and took them home to Goaves.
 
 ===Chinese===
-「无猎物，无报酬，」灭绝者号船长（the Exterminator）曾这样吼过，如今人人都挂在嘴边。劳伦斯船长（Captain Lawrence）乘一条小船遭到两艘西班牙护卫舰围攻时，对部下说：「你们的经验太丰富，不会感觉不到其中的危险；可你们的勇气也太足，绝不会为此畏惧。」这是一句妙语，凭这句话撑腰，他的部下竟俘获了那两艘西班牙船，把它们带回戈阿夫（Goaves）。
+“无猎物，无报酬，”“灭绝者”（the Exterminator）曾这样吼过，如今人人都挂在嘴边。劳伦斯船长（Captain Lawrence）乘一条小船遭到两艘西班牙护卫舰围攻时，对部下说：“你们的经验太丰富，不会感觉不到其中的危险；可你们的勇气也太足，绝不会为此畏惧。”这是一句妙语，凭这句话撑腰，他的部下竟俘获了那两艘西班牙船，把它们带回戈阿夫（Goaves）。
 
 ===Original===
 Not all were cruel or even violent men. Some had a curious streak of piety. There was Captain Watling who made it a point to hold divine service every Sabbath, with the whole crew standing uncovered. Daniel once shot a sailor for an irreverence. These buccaneers prayed loudly before battle, and, if they were successful, half of them trooped off to a captured cathedral to sing the Te Deum, while the other half plundered the prize.
@@ -2763,7 +2747,7 @@ These were the men Henry Morgan had set about to lead. And, confidently, he saw 
 Mansveldt was living and Bras de Fer was an old man when Henry Morgan went sailing with black Grippo in the *Ganymede*.
 
 ===Chinese===
-亨利·摩根随同黝黑的格里波（Grippo）驾着「加尼米德号」（Ganymede）出海时，曼斯维尔德尚在人世，铁臂已是个老人了。
+亨利·摩根随同黝黑的格里波（Grippo）驾着“加尼米德号”（Ganymede）出海时，曼斯维尔德尚在人世，铁臂已是个老人了。
 
 ### I / I
 
@@ -2771,7 +2755,7 @@ Mansveldt was living and Bras de Fer was an old man when Henry Morgan went saili
 There was excitement and curiosity in Port Royal when Morgan was fitting out the *Ganymede* for sea. Strange stores and unusual weapons were going into her hold. Drawn on by the quiet confidence of this young man, many sailors volunteered for his crew. The captain found five gunners of reputation in the port and signed them to go with him. When the *Ganymede* dropped her sails and slipped from the harbor, a crowd of idlers stood on the beach and watched her go.
 
 ===Chinese===
-摩根在皇家港（Port Royal）为「加尼米德号」装配出海之际，港口里一片兴奋与好奇。一批批奇异的给养与不同寻常的兵器正被运进底舱。被这个年轻人沉静的自信所吸引，许多水手自愿报名加入他的船员。船长又在港中物色到五位颇有名望的炮手，签下他们随行。当「加尼米德号」落帆驶离港口时，一群闲人站在海滩上目送她远去。
+摩根在皇家港（Port Royal）为“加尼米德号”装配出海之际，港口里一片兴奋与好奇。一批批奇异的给养与不同寻常的兵器正被运进底舱。被这个年轻人沉静的自信所吸引，许多水手自愿报名加入他的船员。船长又在港中物色到五位颇有名望的炮手，签下他们随行。当“加尼米德号”落帆驶离港口时，一群闲人站在海滩上目送她远去。
 
 ===Original===
 They cruised to the coast of Darien looking for prey, but the sea appeared to be swept clean of Spanish craft. One morning, near the port of Cartagena, they sighted the tall red hull of a trading ship. Captain Morgan hid his men. No soul was allowed to show himself. Even the steersman worked in a tiny house, while a dummy wheel swung idly on the deck. Then down on the Spanish boat they bore, and the Spanish crew was overwhelmed. Here came a boat and no man working her. It smacked of witchcraft, or of one of those nameless tragedies of the sea the sailors talked about. Perhaps a plague had killed all the crew, and they could take and sell this ship. But when they were close, three masked guns spouted flame; they fired only at one spot, and when they had done, the rudder of the Spanish ship hung in splinters and she floundered about in no control. Then Captain Morgan, hanging aft, out of range of her broadside, poured shot into her hull until the flag fluttered down. It was the first prize of his planning.
@@ -2807,13 +2791,13 @@ Mansveldt was in Tortuga when Henry Morgan came, and his little eyes glittered a
 “I did it, sir, with my planning. Many nights have I considered how to do these things. I work with surprise, sir, when other men use only force.”
 
 ===Chinese===
-「你就是那个在港里连夺四艘战利船的摩根船长？」
+“你就是那个在港里连夺四艘战利船的摩根船长？”
 
-「是的，先生，正是在下。」
+“是的，先生，正是在下。”
 
-「你是怎么做到这件事的？西班牙船只武装精良，警惕性也高。」
+“你是怎么做到这件事的？西班牙船只武装精良，警惕性也高。”
 
-「靠的是谋划，先生。不知有多少个夜晚我在思量该怎样做成这些事。别人只用蛮力，先生，而我用的是出其不意。」
+“靠的是谋划，先生。不知有多少个夜晚我在思量该怎样做成这些事。别人只用蛮力，先生，而我用的是出其不意。”
 
 ===Original===
 Mansveldt regarded him with admiration.
@@ -2823,7 +2807,7 @@ Mansveldt regarded him with admiration.
 ===Chinese===
 曼斯维尔德满含钦佩地打量着他。
 
-「我正在装备一支远征军，去夺取圣凯瑟琳岛，」他说，「随后我要建立一个海盗共和国，让他们怀着爱国之心去作战。你愿不愿意做这支远征军的副司令？我在识人方面还算小有名气。」
+“我正在装备一支远征军，去夺取圣凯瑟琳岛，”他说，“随后我要建立一个海盗共和国，让他们怀着爱国之心去作战。你愿不愿意做这支远征军的副司令？我在识人方面还算小有名气。”
 
 ===Original===
 The name of Mansveldt was mighty on the seas, and Henry flushed with pleasure.
@@ -2833,7 +2817,7 @@ The name of Mansveldt was mighty on the seas, and Henry flushed with pleasure.
 ===Chinese===
 曼斯维尔德的威名在海上一时无两，亨利高兴得涨红了脸。
 
-「我愿意，先生，」他脱口而出。
+“我愿意，先生，”他脱口而出。
 
 ===Original===
 The fleet sailed out, and Captain Morgan was Vice-Admiral. There was a fine assault; the ships threw in their ragged hordes and slaughter walked on the walls. The island could not withstand the fierceness of the attack, and finally the fortress fell. Then the Dutch admiral drew up his government and left Henry Morgan in command while he went out to scour the world for recruits. He and his ship were lost and never heard from again. It was said the Spaniards strangled him in Cuba.
@@ -2871,7 +2855,7 @@ Ten years of fighting and plundering and burning, and he was thirty. His graying
 He had gone out with Grippo in the *Ganymede*, assured that when his guns roared into a Spanish hull, when he stood embattled on a Spanish deck with cries and clash of iron weapons about him, there would come that flaming happiness his heart desired. These things he had experienced, and there was not even content. The nameless craving in him grew and flexed its claws against his heart. He had thought the adulation of the Brotherhood might salve the wound of his desire; that when the pirates saw the results of his planning and marveled at them, he would be pleased and flattered. And this thing happened. The men fairly fawned on him, and he found that he despised them for it and considered them fools to be taken with such simple things.
 
 ===Chinese===
-当初他与格里波驾着「加尼米德号」出海时，曾笃信当他的炮火轰进西班牙船身、当他立于西班牙甲板鏖战之中、四周尽是呐喊与铁器交锋之声时，他内心所渴求的那炽烈的幸福便会降临。这一切他都亲身经历了，可其中连一丝满足都没有。他体内那无名的饥渴愈发壮大，把利爪抵着他的心口伸缩挠抓。他曾以为兄弟会的奉承或许能抚平他欲望的伤口；曾以为当海盗们看见他谋划的成果而惊叹不已时，他会欣然自得、受人逢迎。而这件事果然发生了。众人几乎是在对他摇尾乞怜，他发现自己因此反倒鄙视起他们来，觉得他们全是些被区区琐事就轻易打动的蠢货。
+当初他与格里波驾着“加尼米德号”出海时，曾笃信当他的炮火轰进西班牙船身、当他立于西班牙甲板鏖战之中、四周尽是呐喊与铁器交锋之声时，他内心所渴求的那炽烈的幸福便会降临。这一切他都亲身经历了，可其中连一丝满足都没有。他体内那无名的饥渴愈发壮大，把利爪抵着他的心口伸缩挠抓。他曾以为兄弟会的奉承或许能抚平他欲望的伤口；曾以为当海盗们看见他谋划的成果而惊叹不已时，他会欣然自得、受人逢迎。而这件事果然发生了。众人几乎是在对他摇尾乞怜，他发现自己因此反倒鄙视起他们来，觉得他们全是些被区区琐事就轻易打动的蠢货。
 
 ===Original===
 Henry had grown lonely in his glory. Old Merlin had spoken truth so long ago, for Captain Morgan had come to his success, and he was alone in his success, with no friend anywhere. The craving of his heart must lie crouched within him. All his fears and sorrows and conceits, his failures and little weaknesses, must be concealed. These, his followers, had gathered to the cry of his success; they would leave him at the first small sign of weakness.
@@ -2887,7 +2871,7 @@ While he was engaged in winning plunder, a little rumor had come stealthily acro
 ===Chinese===
 正当他忙于夺取战利品之际，一则小小的传闻已悄然越过地峡，飘过诸岛，又偷偷溜上了船。人们捕捉到那个低语的名字，便屏息细听。
 
-「巴拿马（Panama）有一个女子，她美如太阳。巴拿马人唤她作红圣女。所有的男人都向她跪拜。」那低语如是说。这声音愈传愈广，直到酒馆里的人们都举杯祝红圣女健康。年轻的水手在二更班（dog watch）里悄声谈论她。「金杯（the Cup of Gold）里有一位女子，所有男人都拜倒在她脚下，如同异教徒朝太阳跪拜。」他们在戈阿夫的街头轻声谈论她。没有人见过她；没有人说得出她脸颊的颜色或她头发的色泽。然而不出几年，这片广袤蛮荒的大陆上每个男人都为红圣女举过杯，都梦见她；许多人还向红圣女（La Santa Roja）祈祷。对每个男人而言，她成了心头追寻的目标，承载着某个留在欧洲海滩上的美貌少女的影像，任凭岁月为她添上辉煌的色彩。而巴拿马，对每个男人而言便是欲望之巢。这是一桩奇事。时日一久，但凡众人聚谈，没有一次能不提红圣女便收场。她已成了粗豪海盗们心头一种奇异的谵妄，一个供他们膜拜的新圣女。许多人说她是下凡重临人间的圣母马利亚，还把她的名字加进了自己的祷词。
+“巴拿马（Panama）有一个女子，她美如太阳。巴拿马人唤她作红圣女。所有的男人都向她跪拜。”那低语如是说。这声音愈传愈广，直到酒馆里的人们都举杯祝红圣女健康。年轻的水手在二更班（dog watch）里悄声谈论她。“金杯（the Cup of Gold）里有一位女子，所有男人都拜倒在她脚下，如同异教徒朝太阳跪拜。”他们在戈阿夫的街头轻声谈论她。没有人见过她；没有人说得出她脸颊的颜色或她头发的色泽。然而不出几年，这片广袤蛮荒的大陆上每个男人都为红圣女举过杯，都梦见她；许多人还向红圣女（La Santa Roja）祈祷。对每个男人而言，她成了心头追寻的目标，承载着某个留在欧洲海滩上的美貌少女的影像，任凭岁月为她添上辉煌的色彩。而巴拿马，对每个男人而言便是欲望之巢。这是一桩奇事。时日一久，但凡众人聚谈，没有一次能不提红圣女便收场。她已成了粗豪海盗们心头一种奇异的谵妄，一个供他们膜拜的新圣女。许多人说她是下凡重临人间的圣母马利亚，还把她的名字加进了自己的祷词。
 
 ===Original===
 Now, when Captain Morgan had taken Puerto Bello, the Governor of Panama was filled with admiration and wonder that such a ragged band of ill-ordered men, and without uniforms, could capture such a city. He sent a messenger asking for a small sample of the weapons which had made this thing possible. Captain Morgan took the runner to a small room that had escaped the general fire.
@@ -2901,9 +2885,9 @@ Now, when Captain Morgan had taken Puerto Bello, the Governor of Panama was fill
 “I have not seen her, no; but I have heard of her. The young men put only the Blessed Virgin before her in their worship. It is said that she is lovely as the sun.”
 
 ===Chinese===
-「你见过巴拿马那个被唤作红圣女的女子吗？」他问。
+“你见过巴拿马那个被唤作红圣女的女子吗？”他问。
 
-「我没见过她，先生；不过我听说过她。年轻人敬奉她，只把圣母放在她前面。据说她美如太阳。」
+“我没见过她，先生；不过我听说过她。年轻人敬奉她，只把圣母放在她前面。据说她美如太阳。”
 
 ===Original===
 “What is her name besides La Santa Roja?”
@@ -2911,9 +2895,9 @@ Now, when Captain Morgan had taken Puerto Bello, the Governor of Panama was fill
 “I do not know. I have only heard that she is lovely as the sun. They tell in Panama that she came from Cordova and has been to Paris. It is said her family is noble. They tell how she rides great horses, sitting astride, in a meadow guarded with a thick hedge. It is said that in her hand a rapier is a living thing, and that she can fence more skillfully than any man. These things she does in secret that no one may see the crime against her modesty.”
 
 ===Chinese===
-「除了红圣女，她叫什么名字？」
+“除了红圣女，她叫什么名字？”
 
-「我不知道。我只听说她美如太阳。巴拿马人讲她来自科尔多瓦（Cordova），还去过巴黎（Paris）。据说她出身贵族。他们说她骑高头大马，跨骑着在四周围着密密篱笆的草地上奔驰。据说一柄细剑在她手里便成了活物，她的剑术比任何男人都精妙。这些事她都背着人偷偷做，免得有人看见她这般触犯妇德之罪。」
+“我不知道。我只听说她美如太阳。巴拿马人讲她来自科尔多瓦（Cordova），还去过巴黎（Paris）。据说她出身贵族。他们说她骑高头大马，跨骑着在四周围着密密篱笆的草地上奔驰。据说一柄细剑在她手里便成了活物，她的剑术比任何男人都精妙。这些事她都背着人偷偷做，免得有人看见她这般触犯妇德之罪。”
 
 ===Original===
 “Ah, well!” said Captain Morgan, “if she be beautiful enough what need has she of modesty. This modesty is only a kind of beauty patch which is put on when there are visitors—an enthralling gesture. I should like to see her ride. And do you know nothing more of her?”
@@ -2921,9 +2905,9 @@ Now, when Captain Morgan had taken Puerto Bello, the Governor of Panama was fill
 “Only what they say in the taverns, sir—that she has stolen worship from the Blessed Saints.”
 
 ===Chinese===
-「哈，也罢！」摩根船长说，「她若足够美丽，又何须什么妇德。这种妇德不过是做客时才贴上的一种美人斑——一个撩人的姿态。我倒想看看她骑马的样子。此外你当真对她一无所知了？」
+“哈，也罢！”摩根船长说，“她若足够美丽，又何须什么妇德。这种妇德不过是做客时才贴上的一种美人斑——一个撩人的姿态。我倒想看看她骑马的样子。此外你当真对她一无所知了？”
 
-「只剩酒馆里人们说的那些了，先生——说她把众圣徒该受的礼拜都夺走了。」
+“只剩酒馆里人们说的那些了，先生——说她把众圣徒该受的礼拜都夺走了。”
 
 ===Original===
 Captain Morgan dreamed long in his chair while the runner waited silently. At last Henry shook his head, as though to disengage it of cloying thoughts. He drew a pistol from his belt and gave it to the messenger.
@@ -2935,9 +2919,9 @@ Captain Morgan dreamed long in his chair while the runner waited silently. At la
 ===Chinese===
 摩根船长在椅中神游良久，那信差在一旁静默候着。末了亨利摇了摇头，仿佛要甩开那些缠人的念头。他从腰间抽出一把手枪，递给信差。
 
-「把这个带给唐·胡安·佩雷斯·德·古兹曼（Don Juan Perez de Guzman），就说这是我们用来把贝略港夷为平地的兵器样品。可我其余的兵器，是我部下坚毅的心。这一样我不送他，但我会带一大批给他。再告诉他，把这把手枪保管一年，到时候我亲自到巴拿马，从他手中把它取回。你听明白了吗？」
+“把这个带给唐·胡安·佩雷斯·德·古兹曼（Don Juan Perez de Guzman），就说这是我们用来把贝略港夷为平地的兵器样品。可我其余的兵器，是我部下坚毅的心。这一样我不送他，但我会带一大批给他。再告诉他，把这把手枪保管一年，到时候我亲自到巴拿马，从他手中把它取回。你听明白了吗？”
 
-「明白了，先生。」
+“明白了，先生。”
 
 ===Original===
 And in a few days the runner came again, bringing the pistol back, and a large square emerald set in a ring.
@@ -2953,20 +2937,20 @@ And in a few days the runner came again, bringing the pistol back, and a large s
 ===Chinese===
 几天之后，那信差又来了，把手枪带了回来，外加一枚嵌在戒指上的大方块祖母绿。
 
-「我家主人恳请您收下这枚宝石，作为他敬意的信物。他恳请您不必劳神亲临巴拿马，因为到那时，他的职责便会压倒他的钦佩，迫不得已把您吊死在树上。」
+“我家主人恳请您收下这枚宝石，作为他敬意的信物。他恳请您不必劳神亲临巴拿马，因为到那时，他的职责便会压倒他的钦佩，迫不得已把您吊死在树上。”
 
-「这是一则好口信，」船长说，「一则又好又硬气的口信。我倒愿意和唐·胡安会一会面，哪怕只是剑锋相向。已经很久没有人敢与我抗衡了。你可又打听到红圣女更多的消息？」
+“这是一则好口信，”船长说，“一则又好又硬气的口信。我倒愿意和唐·胡安会一会面，哪怕只是剑锋相向。已经很久没有人敢与我抗衡了。你可又打听到红圣女更多的消息？”
 
-「只剩街谈巷议里说的那些了，先生。我专为您的缘故细细打听了一番。有人告诉我，她在街上戴着一层厚面纱，不让任何人看见她的容貌。有人揣测她这样做，是怕遇见她的穷苦男子会为她殉情自尽。我能打听到的就这些了。您还有什么口信要传吗，先生？」
+“只剩街谈巷议里说的那些了，先生。我专为您的缘故细细打听了一番。有人告诉我，她在街上戴着一层厚面纱，不让任何人看见她的容貌。有人揣测她这样做，是怕遇见她的穷苦男子会为她殉情自尽。我能打听到的就这些了。您还有什么口信要传吗，先生？”
 
-「只重复一句：一年之内，我要亲赴金杯。」
+“只重复一句：一年之内，我要亲赴金杯。”
 ### III / III
 
 ===Original===
 Through all his life his will had been like an iron weathervane, steadfastly pointing, always, but never long in one direction. The Indies and the sea and pillage and glory all seemed to have failed him. He had touched all things and watched them pale and shrivel at his touch. And he was lonely. His men regarded him with respect and sullen awe. They were afraid of him, and this state did not feed his vanity as once it had.
 
 ===Chinese===
-他这一生的意志，一直像一只铁制风信鸡，始终坚定地指着某个方向——却从未在同一个方向停留太久。印度群岛、大海、劫掠与荣耀，似乎都叫他失望了。他样样都曾触及，又眼睁睁看着它们在自己触手下黯然失色、枯萎凋零。他是孤独的。部下们敬重他，带着阴沉的敬畏。他们畏惧他，可这种畏惧已不像从前那样能滋养他的虚荣了。
+他这一生的意志，一直像一只铁制风信鸡，始终坚定地指着某个方向——却从未在同一个方向停留太久。西印度群岛、大海、劫掠与荣耀，似乎都叫他失望了。他样样都曾触及，又眼睁睁看着它们在自己触手下黯然失色、枯萎凋零。他是孤独的。部下们敬重他，带着阴沉的敬畏。他们畏惧他，可这种畏惧已不像从前那样能滋养他的虚荣了。
 
 ===Original===
 He wondered if he might not make a friend among his followers, but the time he had dwelt alone in the castle of himself had been so long that this thought filled him with a curious, boyish embarrassment. Who among his followers might be his friend? He considered them, remembering their sullen scowls, their gleaming, avaricious eyes at the division of spoil. He felt nothing but contempt for them.
@@ -2990,7 +2974,7 @@ And this young man answered his orders with a smile at Captain Morgan. There was
 “I wonder if this Coeur de Gris would be my friend,” mused Henry Morgan. “It is said that he has left a trail of broken hearts from Cuba to Saint Kit’s, and somehow, for this, I fear him a little.”
 
 ===Chinese===
-「不知这柯尔·德·格里愿不愿意做我的朋友，」亨利·摩根暗自思忖，「据说从古巴到圣基茨岛（Saint Kit’s），他留下了一串心碎的女子。不知怎的，正因这一点，我对他还有几分忌惮。」
+“不知这柯尔·德·格里愿不愿意做我的朋友，”亨利·摩根暗自思忖，“据说从古巴到圣基茨岛（Saint Kit’s），他留下了一串心碎的女子。不知怎的，正因这一点，我对他还有几分忌惮。”
 
 ===Original===
 Captain Morgan sent for the young man, and when he was come, found difficulty in speaking to him.
@@ -3012,19 +2996,19 @@ The young man was overwhelmed by any show of warmth from this captain.
 ===Chinese===
 摩根船长派人把年轻人请来，等他到了跟前，却又不知该如何开口。
 
-「呃——你近来可好，柯尔·德·格里？」
+“呃——你近来可好，柯尔·德·格里？”
 
 这年轻人被船长任何一丝温情的表现都弄得受宠若惊。
 
-「啊，先生，我很好。您有什么吩咐吗？」
+“啊，先生，我很好。您有什么吩咐吗？”
 
-「吩咐？没有；我——我想和你聊聊——就这样。」
+“吩咐？没有；我——我想和你聊聊——就这样。”
 
-「和我聊聊，先生？聊些什么呢？」
+“和我聊聊，先生？聊些什么呢？”
 
-「嗯——你那据说多不胜数的小情人，可都安好？」船长强作轻松，颇有些别扭地问。
+“嗯——你那据说多不胜数的小情人，可都安好？”船长强作轻松，颇有些别扭地问。
 
-「传言对我可比老天爷对我仁慈多了，先生。」
+“传言对我可比老天爷对我仁慈多了，先生。”
 
 ===Original===
 Henry Morgan plunged to his purpose.
@@ -3036,39 +3020,39 @@ Henry Morgan plunged to his purpose.
 ===Chinese===
 亨利·摩根索性直奔主题。
 
-「听我说，柯尔·德·格里！你就不能想象我也需要一个朋友吗？你就不能把我当作一个孤独的人来想吗？你瞧瞧，我的追随者个个都怕我。他们来找我只为领命，却从不来和我闲话片刻光阴。我知道这是我一手造成的。从前必须如此，因为我得先立起威信，才能号令出服从。可如今有些时候，我真想把心里的话对人说说，谈点战争与劫掠以外的东西。整整十年，我像一头沉默的狼蹂躏着大海，而四海之内我再无一友。
+“听我说，柯尔·德·格里！你就不能想象我也需要一个朋友吗？你就不能把我当作一个孤独的人来想吗？你瞧瞧，我的追随者个个都怕我。他们来找我只为领命，却从不来和我闲话片刻光阴。我知道这是我一手造成的。从前必须如此，因为我得先立起威信，才能号令出服从。可如今有些时候，我真想把心里的话对人说说，谈点战争与劫掠以外的东西。整整十年，我像一头沉默的狼蹂躏着大海，而四海之内我再无一友。
 
-「我选中你做我的朋友：其一，因为我喜欢你；其二，因为你在世上并无一物会让我起意去偷。这样你就可以毫无忌惮地喜欢我。我的部下疑心我疑得真叫奇怪。我每一次出航都把账目算得清清楚楚，可我若拿他们当朋友说句话，他们便会绞尽脑汁去揣测我又在打什么主意。你愿意做我的朋友吗，柯尔·德·格里？」
+“我选中你做我的朋友：其一，因为我喜欢你；其二，因为你在世上并无一物会让我起意去偷。这样你就可以毫无忌惮地喜欢我。我的部下疑心我疑得真叫奇怪。我每一次出航都把账目算得清清楚楚，可我若拿他们当朋友说句话，他们便会绞尽脑汁去揣测我又在打什么主意。你愿意做我的朋友吗，柯尔·德·格里？”
 
 ===Original===
 “Why, certainly, I will, my Captain, and had I known of such a thing in your mind, I would have been for long. How may I serve you, Sir?”
 
 ===Chinese===
-「啊，当然愿意，我的船长，早知您心里有这念头，我早就做了。我能为您效什么劳吗，先生？」
+“啊，当然愿意，我的船长，早知您心里有这念头，我早就做了。我能为您效什么劳吗，先生？”
 
 ===Original===
 “Oh, just by talking with me now and then, and by trusting me a little. I have no motive save my loneliness. But you speak and act like a gentleman, Coeur de Gris. May I ask of your family? or do you draw this name about you like a cape, as so many do here on the Main?”
 
 ===Chinese===
-「噢，不过是时常和我说说话，再稍稍信我一点。我别无他图，只因寂寞。可你言谈举止都像个世家子弟，柯尔·德·格里。我能问问你的家世吗？还是说你这名字不过像件斗篷一样披在身上遮掩自己，正如大陆上许多人所做的那样？」
+“噢，不过是时常和我说说话，再稍稍信我一点。我别无他图，只因寂寞。可你言谈举止都像个世家子弟，柯尔·德·格里。我能问问你的家世吗？还是说你这名字不过像件斗篷一样披在身上遮掩自己，正如大陆上许多人所做的那样？”
 
 ===Original===
 “It is very simple to tell you of my family. It is said that my father was the great Bras de Fer, and who he was no one ever knew. The people gave me my name, remembering his. My mother is one of the free women of Goaves. She was sixteen when I was born. Hers was a very ancient family, but Huguenot in worship. Their holdings were destroyed in the murders of St. Bartholomew. Thus it came about that they were penniless when my mother was born. And she was picked up by the watch in Paris streets one day and sent to Goaves with a shipload of women vagrants. Bras de Fer found her soon afterwards.”
 
 ===Chinese===
-「我的家世说起来很简单。据说家父就是那位大名鼎鼎的铁臂，至于他究竟是谁，从无人知晓。众人念着他的名号，便给了我这个名字。家母是戈阿夫的一名自由之身的女子。她生我时年方十六。她出身一个极为古老的世家，却信奉胡格诺派。他们家的产业在圣巴托洛缪（St. Bartholomew）大屠杀中被毁于一旦。于是到了家母出生时，他们已一贫如洗。有一天她在巴黎街头被巡夜的捕快抓住，和满满一船流浪女子一道被发配到了戈阿夫。不久铁臂便遇到了她。」
+“我的家世说起来很简单。据说家父就是那位大名鼎鼎的铁臂，至于他究竟是谁，从无人知晓。众人念着他的名号，便给了我这个名字。家母是戈阿夫的一名自由之身的女子。她生我时年方十六。她出身一个极为古老的世家，却信奉胡格诺派。他们家的产业在圣巴托洛缪（St. Bartholomew）大屠杀中被毁于一旦。于是到了家母出生时，他们已一贫如洗。有一天她在巴黎街头被巡夜的捕快抓住，和满满一船流浪女子一道被发配到了戈阿夫。不久铁臂便遇到了她。”
 
 ===Original===
 “But you say she is a free woman,” said Henry Morgan, scandalized at this young man’s apparent lack of shame. “Surely she has given up this—this practice, now you are successful on the sea. You are taking home enough for both of you, and more.”
 
 ===Chinese===
-「可你说她是自由之身的女子，」亨利·摩根说，对这年轻人竟似毫无羞耻之色大为骇然，「如今你已在海上功成名就，她想必早不干这——这营生了吧。你带回家的钱养活你们两个绰绰有余，还多的是。」
+“可你说她是自由之身的女子，”亨利·摩根说，对这年轻人竟似毫无羞耻之色大为骇然，“如今你已在海上功成名就，她想必早不干这——这营生了吧。你带回家的钱养活你们两个绰绰有余，还多的是。”
 
 ===Original===
 “I know I am, but she continues. I do not mention it, for why should I interfere with what she considers a serious work. She is proud of her position, proud that her callers are the best people in the port. And it pleases her that, although she is nearly forty, she can more than compete with the young, unseasoned squabs who come in every year. Why should I change the gentle course of her ways, even if I could? No, she is a dear, lovely woman, and she has been a good mother to me. Her only fault is that she is filled with over-many little scruples. She nags at me when I am at home, and cries so when I leave. She is dreadfully afraid that I may find some woman who may do me harm.”
 
 ===Chinese===
-「我知道我带得够多，可她照旧干着。我从不提这事，因为我有什么资格去干涉她所认定的正经事业呢。她以自己的地位为荣，以登门的人都是港中头面人物为荣。她也颇为得意：虽说已近四十，那些年年新来的嫩雏儿根本不是她的对手。我凭什么要改变她那温柔从容的做派呢，就算我能改变？不，她是个可爱迷人的女子，对我一直是个好母亲。她唯一的毛病，就是小顾虑实在太多。我在家时她对我唠叨个没完，我临走她又哭得一塌糊涂。她生怕我会遇上某个对我有害的女子。」
+“我知道我带得够多，可她照旧干着。我从不提这事，因为我有什么资格去干涉她所认定的正经事业呢。她以自己的地位为荣，以登门的人都是港中头面人物为荣。她也颇为得意：虽说已近四十，那些年年新来的嫩雏儿根本不是她的对手。我凭什么要改变她那温柔从容的做派呢，就算我能改变？不，她是个可爱迷人的女子，对我一直是个好母亲。她唯一的毛病，就是小顾虑实在太多。我在家时她对我唠叨个没完，我临走她又哭得一塌糊涂。她生怕我会遇上某个对我有害的女子。”
 
 ===Original===
 “That is strange, is it not?—considering her life,” said Henry Morgan.
@@ -3076,9 +3060,9 @@ Henry Morgan plunged to his purpose.
 “Why is it strange? Must they have a different brain in that ancient profession? No, sir; I assure you that her life is immaculate—prayers thrice a day, and there is no finer house in all Goaves than hers. Why, sir, when last I went there, I took with me a scarf which fell to my lot in the division, a glorious thing of gossamer and gold. She would not have it. It belonged about the neck of some woman who put her faith in the Romish church, she said, and it would not be decent for a good Huguenot to wear it. Ah! she worries so about me when I am off to sea. She is terribly afraid I may be hurt, but far more afraid of the tainting of my soul. Such is all my knowledge of my family, sir.”
 
 ===Chinese===
-「这不是很奇怪吗？——想想她的营生。」亨利·摩根说。
+“这不是很奇怪吗？——想想她的营生。”亨利·摩根说。
 
-「有什么奇怪的？干那一行古老营生的人难道就长着另一种脑子？不，先生；我向您保证，她的生活清白无瑕——一日三次祷告，整个戈阿夫再没有比她那所宅子更体面的了。嘿，先生，上回我去她那儿，带了一条分赃时分到我名下的围巾，那是一件轻纱织金、华美无比的好东西。她却死活不肯收。她说这玩意儿只配戴在某个信罗马公教（Romish church）的女子的脖子上，一个虔诚的胡格诺教徒戴上它可不体面。唉！我一出海她就挂念得要命。她生怕我受了伤，可更怕我的灵魂受了玷污。这就是我对家世所知的全部了，先生。」
+“有什么奇怪的？干那一行古老营生的人难道就长着另一种脑子？不，先生；我向您保证，她的生活清白无瑕——一日三次祷告，整个戈阿夫再没有比她那所宅子更体面的了。嘿，先生，上回我去她那儿，带了一条分赃时分到我名下的围巾，那是一件轻纱织金、华美无比的好东西。她却死活不肯收。她说这玩意儿只配戴在某个信罗马公教（Romish church）的女子的脖子上，一个虔诚的胡格诺教徒戴上它可不体面。唉！我一出海她就挂念得要命。她生怕我受了伤，可更怕我的灵魂受了玷污。这就是我对家世所知的全部了，先生。”
 
 ===Original===
 Captain Morgan had stepped to a cupboard and brought out some queer little jugs with wine of Peru. There were two necks on each jug, and when the wine was poured out from one, a sweet, whistling sound came from the other.
@@ -3090,9 +3074,9 @@ Captain Morgan had stepped to a cupboard and brought out some queer little jugs 
 ===Chinese===
 摩根船长走到一只橱柜前，取出几只古怪的小酒壶，里面装着秘鲁的葡萄酒。每只壶都有两个壶嘴，从一个里倒出酒来，另一个便会发出一声悦耳的哨鸣。
 
-「这是我从一艘西班牙船上得来的，」他说，「你愿不愿意和我共饮一杯，柯尔·德·格里？」
+“这是我从一艘西班牙船上得来的，”他说，“你愿不愿意和我共饮一杯，柯尔·德·格里？”
 
-「不胜荣幸，先生。」
+“不胜荣幸，先生。”
 
 ===Original===
 They sat a long time sipping the wine, then Captain Morgan spoke dreamily.
@@ -3102,7 +3086,7 @@ They sat a long time sipping the wine, then Captain Morgan spoke dreamily.
 ===Chinese===
 两人对酌良久，摩根船长这才如梦似幻地开口。
 
-「我想，柯尔·德·格里，有朝一日你也会被那红圣女击中神魂的，到那时巴拿马那群蜜蜂就会嗡嗡地扑到我们头上来。我毫不怀疑，她被护卫得一定如当年的海伦（Helen）一般森严。你听说过红圣女吧？」
+“我想，柯尔·德·格里，有朝一日你也会被那红圣女击中神魂的，到那时巴拿马那群蜜蜂就会嗡嗡地扑到我们头上来。我毫不怀疑，她被护卫得一定如当年的海伦（Helen）一般森严。你听说过红圣女吧？”
 
 ===Original===
 The young man’s eyes were glowing with the wine.
@@ -3114,9 +3098,9 @@ The young man’s eyes were glowing with the wine.
 ===Chinese===
 这年轻人的双眼已被酒意映得发亮。
 
-「听说过她！」他轻声说，「先生，我梦见过她，在睡梦里唤过她的名字。谁没有呢？天下这一方天地里，有谁没听说过她，可又有谁对她当真知道一星半点？这真是一桩奇事——这个女子名号里所藏的魔力。红圣女！红圣女！这名字能在每一个男人心头勾起欲望——不是那种切实可行的欲望，而是那种「倘若我生得英俊、倘若我是个亲王」式的欲望。年轻人们做着种种狂妄的计划；有的打算乔装潜入巴拿马，有的打算用大量火药把它炸上天。他们白日里幻想着把红圣女掳走。先生，我曾听见一个浑身溃烂的水手在夜里喃喃自语：『要不是这病缠着我，我也要为红圣女去闯荡一番的。』
+“听说过她！”他轻声说，“先生，我梦见过她，在睡梦里唤过她的名字。谁没有呢？天下这一方天地里，有谁没听说过她，可又有谁对她当真知道一星半点？这真是一桩奇事——这个女子名号里所藏的魔力。红圣女！红圣女！这名字能在每一个男人心头勾起欲望——不是那种切实可行的欲望，而是那种‘倘若我生得英俊、倘若我是个亲王’式的欲望。年轻人们做着种种狂妄的计划；有的打算乔装潜入巴拿马，有的打算用大量火药把它炸上天。他们白日里幻想着把红圣女掳走。先生，我曾听见一个浑身溃烂的水手在夜里喃喃自语：‘要不是这病缠着我，我也要为红圣女去闯荡一番的。’
 
-「我母亲在戈阿夫那里左也担忧、右也担忧，生怕我哪天发了疯奔向她。这个陌生的女子把她吓坏了。『别靠近她，我的儿，』她说，『这女人是邪祟；她是魔鬼；况且她八成还是个天主教徒。』可据我们所知，从没有人见过她。我们甚至不能肯定金杯里真有这么一个叫红圣女的女子存在。唉！她用梦境——用相思的梦境——铺满了整片大海。先生，我一直在想，或许有朝一日，金杯会因她而重蹈特洛伊城（Troy）的覆辙。」
+“我母亲在戈阿夫那里左也担忧、右也担忧，生怕我哪天发了疯奔向她。这个陌生的女子把她吓坏了。‘别靠近她，我的儿，’她说，‘这女人是邪祟；她是魔鬼；况且她八成还是个天主教徒。’可据我们所知，从没有人见过她。我们甚至不能肯定金杯里真有这么一个叫红圣女的女子存在。唉！她用梦境——用相思的梦境——铺满了整片大海。先生，我一直在想，或许有朝一日，金杯会因她而重蹈特洛伊城（Troy）的覆辙。”
 
 ===Original===
 Henry Morgan had filled the glasses again and again. He was slumped forward in his chair, and a little crooked smile was on his mouth.
@@ -3128,9 +3112,9 @@ Henry Morgan had filled the glasses again and again. He was slumped forward in h
 ===Chinese===
 亨利·摩根已把杯子斟了一遍又一遍。他瘫坐在椅中前倾着身子，嘴角挂着一丝微微歪斜的笑。
 
-「不错，」他口齿有些含混地说，「她于诸国的太平、于人心头的安宁，都是一种威胁。这事当然荒唐透顶。她多半是个泼辣的悍妇，她那光鲜的姿色全是传说虚构出来的。可这样的传说又是怎么起的头呢？祝你康健，柯尔·德·格里。你会真心实意地做我的好朋友吧？」
+“不错，”他口齿有些含混地说，“她于诸国的太平、于人心头的安宁，都是一种威胁。这事当然荒唐透顶。她多半是个泼辣的悍妇，她那光鲜的姿色全是传说虚构出来的。可这样的传说又是怎么起的头呢？祝你康健，柯尔·德·格里。你会真心实意地做我的好朋友吧？”
 
-「我会的，我的船长。」
+“我会的，我的船长。”
 
 ===Original===
 And again they sat silently, drinking the rich wine.
@@ -3144,11 +3128,11 @@ And again they sat silently, drinking the rich wine.
 ===Chinese===
 两人又默默坐着，饮着那醇厚的葡萄酒。
 
-「可女人身上系着太多的苦痛，」亨利·摩根开口道，仿佛他刚刚才说完一句话似的，「她们像是揣着一个漏了底的包裹，一路把痛苦带到处都是。人家说你常常恋爱，柯尔·德·格里。你就没觉出她们所携的苦痛吗？」
+“可女人身上系着太多的苦痛，”亨利·摩根开口道，仿佛他刚刚才说完一句话似的，“她们像是揣着一个漏了底的包裹，一路把痛苦带到处都是。人家说你常常恋爱，柯尔·德·格里。你就没觉出她们所携的苦痛吗？”
 
-「没有，先生，我想我未曾觉出。我当然也被悔恨与小哀愁袭击过——人人皆然；可我在女人身上，大多只寻到过欢愉。」
+“没有，先生，我想我未曾觉出。我当然也被悔恨与小哀愁袭击过——人人皆然；可我在女人身上，大多只寻到过欢愉。”
 
-「啊，你真走运，」船长说，「你满身都是福气，竟不曾尝过那种苦痛。我自己的命便是被爱毒害的。我现在过的这种日子，是失恋逼着我走上来的。」
+“啊，你真走运，”船长说，“你满身都是福气，竟不曾尝过那种苦痛。我自己的命便是被爱毒害的。我现在过的这种日子，是失恋逼着我走上来的。”
 
 ===Original===
 “Why, how was that, sir? Surely, I had not thought that you—”
@@ -3170,23 +3154,23 @@ Henry Morgan looked down at the floor.
 “No, my friend—I never did.”
 
 ===Chinese===
-「怎么，那又是怎么回事，先生？我万没想到您竟——」
+“怎么，那又是怎么回事，先生？我万没想到您竟——”
 
-「我知道；我知道自己一定变了许多，连你一想到我竟会恋爱都会忍不住笑一笑。如今的我，怕是连一个伯爵千金的青睐都挣不到了。」
+“我知道；我知道自己一定变了许多，连你一想到我竟会恋爱都会忍不住笑一笑。如今的我，怕是连一个伯爵千金的青睐都挣不到了。”
 
-「一位伯爵千金，先生？」
+“一位伯爵千金，先生？”
 
-「是的，一位伯爵的女儿。我们爱得太完美——太炽烈了。有一次她到玫瑰园里来找我，伏在我怀中直到夜色褪尽。我满心想着带她私奔到某个崭新可爱的国度，把她的头衔沉在我们身后的大海里。也许到了今日，我正安然地住在弗吉尼亚（Virginia），脚边围着一堆小小的欢喜。」
+“是的，一位伯爵的女儿。我们爱得太完美——太炽烈了。有一次她到玫瑰园里来找我，伏在我怀中直到夜色褪尽。我满心想着带她私奔到某个崭新可爱的国度，把她的头衔沉在我们身后的大海里。也许到了今日，我正安然地住在弗吉尼亚（Virginia），脚边围着一堆小小的欢喜。”
 
-「太可惜了，先生。」柯尔·德·格里是真心为这个人难过。
+“太可惜了，先生。”柯尔·德·格里是真心为这个人难过。
 
-「唉，也罢；她父亲风闻了此事。一个漆黑的夜里，我的双臂被反绑在身侧，而她——哦，亲爱的伊丽莎白（Elizabeth）！——被从我怀里硬生生拽走了。他们把我五花大绑塞上一条船，卖到了巴巴多斯（Barbados）。柯尔·德·格里，你难道看不出，我心头那不得安宁的苦涩吗？这些年来，无论我漂泊何方，她的容颜都一路追随。我总觉得我后来本该再有所举动——可她父亲是个权势赫赫的大人。」
+“唉，也罢；她父亲风闻了此事。一个漆黑的夜里，我的双臂被反绑在身侧，而她——哦，亲爱的伊丽莎白（Elizabeth）！——被从我怀里硬生生拽走了。他们把我五花大绑塞上一条船，卖到了巴巴多斯（Barbados）。柯尔·德·格里，你难道看不出，我心头那不得安宁的苦涩吗？这些年来，无论我漂泊何方，她的容颜都一路追随。我总觉得我后来本该再有所举动——可她父亲是个权势赫赫的大人。”
 
-「那么您坐牢期满之后，可曾回去找过她？」
+“那么您坐牢期满之后，可曾回去找过她？”
 
 亨利·摩根垂眼望着地板。
 
-「没有，我的朋友——我从未回去过。」
+“没有，我的朋友——我从未回去过。”
 
 ### IV / IV
 
@@ -3198,7 +3182,7 @@ The legend of the Red Saint grew in his brain like a powerful vine, and a voice 
 ===Chinese===
 红圣女的传说在他脑中像一株疯长的藤蔓般滋长起来，一个声音从西方飘来，哄骗着他，嘲弄着他，讥诮着他，诱哄着亨利·摩根。他忘却了大海，也忘却了那无所事事地停泊着的船。海盗们因长久的无所事事已囊空如洗。他们瘫在甲板上，咒骂他们的船长是个做白日梦的傻瓜。他疯狂地与那梦境合拢的罗网搏斗，与那个声音争辩。
 
-「愿上帝诅咒红圣女，把整个世界播撒得一片疯癫。她叫杀人不眨眼的暴徒也像害了相思的狗一样对着月亮狂吠。她这徒然的欲望快把我逼疯了。我必须做点什么——做点什么——来镇住这个我从未谋面的女人那挥之不去的缠扰。我必须除掉这个幽灵。唉，痴心妄想夺取金杯，真是愚不可及。看来我的欲望便是死亡。」
+“愿上帝诅咒红圣女，把整个世界播撒得一片疯癫。她叫杀人不眨眼的暴徒也像害了相思的狗一样对着月亮狂吠。她这徒然的欲望快把我逼疯了。我必须做点什么——做点什么——来镇住这个我从未谋面的女人那挥之不去的缠扰。我必须除掉这个幽灵。唉，痴心妄想夺取金杯，真是愚不可及。看来我的欲望便是死亡。”
 
 ===Original===
 And he remembered the hunger which had drawn him from Cambria, for it was duplicated and strengthened now. His thoughts were driving sleep away. When drowsiness crept in on the heels of exhaustion, La Santa Roja came in, too.
@@ -3212,11 +3196,11 @@ And he remembered the hunger which had drawn him from Cambria, for it was duplic
 ===Chinese===
 他想起了当年把他从坎布里亚（Cambria）拽出来的那股饥渴，因为它如今又重现了，而且愈发猛烈。他的念头把睡意驱赶得无影无踪。当困倦随着疲惫袭来，红圣女也随之而入。
 
-「我要拿下马拉开波，」他绝望地喊道，「我要把这情欲溺死在一碗恐怖里。我要劫掠马拉开波，把它撕成碎片，让它流着血瘫在沙地上。」
+“我要拿下马拉开波，”他绝望地喊道，“我要把这情欲溺死在一碗恐怖里。我要劫掠马拉开波，把它撕成碎片，让它流着血瘫在沙地上。”
 
 （金杯里有一位女子，人们因她那不可名状的美貌而膜拜她。）
 
-「到瓦卡岛（Isle de la Vaca）集结去！把四海上真心实意的好汉都召集来！我们去发财！」
+“到瓦卡岛（Isle de la Vaca）集结去！把四海上真心实意的好汉都召集来！我们去发财！”
 
 ===Original===
 His ships flew out to the bay of Maracaibo and the town was frantic in defense.
@@ -3226,7 +3210,7 @@ His ships flew out to the bay of Maracaibo and the town was frantic in defense.
 ===Chinese===
 他的舰队飞驶向马拉开波湾，那座城池慌乱地拼死防守。
 
-「冲进这瓶状港湾！对，顶着炮火冲！」
+“冲进这瓶状港湾！对，顶着炮火冲！”
 
 ===Original===
 Cannon balls cried through the air and struck up clouds of dirt from the walls, but the defense held ground.
@@ -3236,7 +3220,7 @@ Cannon balls cried through the air and struck up clouds of dirt from the walls, 
 ===Chinese===
 炮弹尖啸着划破长空，从城墙上炸起一团团烟尘，可守军寸土不让。
 
-「攻不下来？那就强攻！」
+“攻不下来？那就强攻！”
 
 ===Original===
 Powder pots flew over the walls, tearing and maiming the defenders in their burst.
@@ -3246,7 +3230,7 @@ Powder pots flew over the walls, tearing and maiming the defenders in their burs
 ===Chinese===
 火药罐飞过墙头，在爆炸中把守军撕得血肉模糊。
 
-「这群豺狼是什么人？」他们喊道，「啊，弟兄们！我们必须战至最后一人！我们绝不乞求怜悯，弟兄们。若我们倒下，我们亲爱的城池——」
+“这群豺狼是什么人？”他们喊道，“啊，弟兄们！我们必须战至最后一人！我们绝不乞求怜悯，弟兄们。若我们倒下，我们亲爱的城池——”
 
 ===Original===
 Ladders rose against the fort, and a wave of roaring men swarmed over the walls.
@@ -3262,13 +3246,13 @@ Ladders rose against the fort, and a wave of roaring men swarmed over the walls.
 ===Chinese===
 云梯竖上了堡垒，一浪怒吼着的人潮蜂拥翻过城墙。
 
-「啊，圣洛伦佐（San Lorenzo）！藏藏我们吧！把我们带走吧！这不是人，是魔鬼。听我说！听我说！饶命啊！啊，耶稣！您如今在哪里？」
+“啊，圣洛伦佐（San Lorenzo）！藏藏我们吧！把我们带走吧！这不是人，是魔鬼。听我说！听我说！饶命啊！啊，耶稣！您如今在哪里？”
 
-「把城墙推倒！别让两块石头还摞在一起！」
+“把城墙推倒！别让两块石头还摞在一起！”
 
 （金杯里有一位女子，她美如太阳。）
 
-「不留活口！杀光这些西班牙老鼠！把他们统统杀光！」
+“不留活口！杀光这些西班牙老鼠！把他们统统杀光！”
 
 ===Original===
 And Maracaibo lay pleading at his feet. Doors were torn from the houses, and the rooms gutted of every movable thing. They herded the women to a church and locked them in. Then the prisoners were brought to Henry Morgan.
@@ -3284,13 +3268,13 @@ And Maracaibo lay pleading at his feet. Doors were torn from the houses, and the
 ===Chinese===
 于是马拉开波匍匐在他脚下哀求。屋门被从门框上扯下来，房间里的每一样能搬走的东西都被搜刮一空。他们把妇女们驱赶进一座教堂里锁起来。然后俘虏们被押到亨利·摩根跟前。
 
-「这位是个老头儿，先生。我们断定他有钱财，可他把东西藏了起来，我们怎么也找不着。」
+“这位是个老头儿，先生。我们断定他有钱财，可他把东西藏了起来，我们怎么也找不着。”
 
-「那就把他的脚架到火上烤！——嗨，这老东西真是死硬！把他的胳膊折断！——他还不招？拿绳索勒住他的太阳穴！——哎，杀了他！杀了他别让他再嚎了——说不定他本就没钱——」
+“那就把他的脚架到火上烤！——嗨，这老东西真是死硬！把他的胳膊折断！——他还不招？拿绳索勒住他的太阳穴！——哎，杀了他！杀了他别让他再嚎了——说不定他本就没钱——”
 
 （巴拿马有一位女子——）
 
-「每一粒金子都刮出来没有？让全城缴赎金！受完了苦，总该发财了。」
+“每一粒金子都刮出来没有？让全城缴赎金！受完了苦，总该发财了。”
 
 ===Original===
 A fleet of Spanish ships came sailing to the rescue.
@@ -3302,7 +3286,7 @@ A fleet of Spanish ships came sailing to the rescue.
 ===Chinese===
 一支西班牙舰队驶来救援。
 
-「西班牙舰队来了？我们迎战！不，不；能脱身的话我们就跑。咱们的船身被金子的重量压得在水里走不动了。把俘虏都杀掉！」
+“西班牙舰队来了？我们迎战！不，不；能脱身的话我们就跑。咱们的船身被金子的重量压得在水里走不动了。把俘虏都杀掉！”
 
 （——她美如太阳。）
 
@@ -3316,7 +3300,7 @@ And Captain Morgan sailed from broken Maracaibo. Two hundred and fifty thousand 
 ===Chinese===
 摩根船长驶离了破碎的马拉开波。他船上有二十五万枚八里亚尔银币（pieces of eight），还有一卷卷丝绸料子、一块块银板和一袋袋香料。有大教堂里抢来的金质神像，有缀满珍珠绣花的事神法衣。而那座城池已是一片被火舌舔过的废墟。
 
-「我们比预期的还要富有。等我们回去，托尔图加要欢腾了。人人都成了英雄！咱们要好好疯闹一场。」
+“我们比预期的还要富有。等我们回去，托尔图加要欢腾了。人人都成了英雄！咱们要好好疯闹一场。”
 
 （红圣女就在巴拿马。）
 
@@ -3332,15 +3316,15 @@ And Captain Morgan sailed from broken Maracaibo. Two hundred and fifty thousand 
 “It is a great honor, sir. I will pay you, surely, with my fidelity. My mother will be very pleased.”
 
 ===Chinese===
-「啊，上帝！既然非去不可，那就去吧。可我怕我是去送死。这是一桩可怕的事啊。倘若这就是我的欲望，那我就非去不可，纵然赴死。」他把年轻的柯尔·德·格里唤到跟前。
+“啊，上帝！既然非去不可，那就去吧。可我怕我是去送死。这是一桩可怕的事啊。倘若这就是我的欲望，那我就非去不可，纵然赴死。”他把年轻的柯尔·德·格里唤到跟前。
 
-「这一仗里你立了大功，我的朋友。」
+“这一仗里你立了大功，我的朋友。”
 
-「我不过是做了分内之事，先生。」
+“我不过是做了分内之事，先生。”
 
-「可你打得漂亮极了。接舷交战时我瞧见你了。如今我任命你为我的陆军中尉，我的副指挥。你勇敢、你机敏，而且你是我的朋友。我能信任你——可我手下这些人里，若论值得为辜负这份信任而冒险的，又有谁当得起呢？」
+“可你打得漂亮极了。接舷交战时我瞧见你了。如今我任命你为我的陆军中尉，我的副指挥。你勇敢、你机敏，而且你是我的朋友。我能信任你——可我手下这些人里，若论值得为辜负这份信任而冒险的，又有谁当得起呢？”
 
-「这是莫大的荣耀，先生。我必以我的忠心来回报您。我母亲一定会非常高兴。」
+“这是莫大的荣耀，先生。我必以我的忠心来回报您。我母亲一定会非常高兴。”
 
 ===Original===
 “Yes,” said Captain Morgan; “you are a young fool, and that is a virtue in this business as long as one has a leader. Now the men are straining to get back that they may spend their money. If it were possible they would be pushing the ships to hurry them. What will you do with your money, Coeur de Gris?”
@@ -3354,15 +3338,15 @@ And Captain Morgan sailed from broken Maracaibo. Two hundred and fifty thousand 
 “I will take Panama—even the Cup of Gold.”
 
 ===Chinese===
-「不错，」摩根船长说，「你是个年轻的傻瓜，而在这行当里，只要头上还有一个首领领着，这傻瓜气便是美德。如今弟兄们恨不得立刻回去把钱花掉。要是可能的话，他们恨不得亲手推着船快走。你打算拿你的钱怎么办，柯尔·德·格里？」
+“不错，”摩根船长说，“你是个年轻的傻瓜，而在这行当里，只要头上还有一个首领领着，这傻瓜气便是美德。如今弟兄们恨不得立刻回去把钱花掉。要是可能的话，他们恨不得亲手推着船快走。你打算拿你的钱怎么办，柯尔·德·格里？”
 
-「嘿，我会寄一半给我母亲。剩下的一半我还要再分作两份。一份存起来，另一份嘛，我打算拿去醉上几天，也许一个礼拜。打完仗之后痛饮一场，真是惬意。」
+“嘿，我会寄一半给我母亲。剩下的一半我还要再分作两份。一份存起来，另一份嘛，我打算拿去醉上几天，也许一个礼拜。打完仗之后痛饮一场，真是惬意。”
 
-「醉酒于我从来不是乐事，」船长说，「它只会叫我格外悲伤。可我脑子里正转着一个新主意。柯尔·德·格里，西半球最富庶的城池是哪一座？有哪个地方连兄弟会最轻微的一指头都未曾沾染过？我们大家都能在哪里发大财？」
+“醉酒于我从来不是乐事，”船长说，“它只会叫我格外悲伤。可我脑子里正转着一个新主意。柯尔·德·格里，西半球最富庶的城池是哪一座？有哪个地方连兄弟会最轻微的一指头都未曾沾染过？我们大家都能在哪里发大财？”
 
-「可是，先生，您不是在想——您总不会当真以为有可能攻下——」
+“可是，先生，您不是在想——您总不会当真以为有可能攻下——”
 
-「我要拿下巴拿马——拿下那座金杯。」
+“我要拿下巴拿马——拿下那座金杯。”
 
 ===Original===
 “How may you do this thing? The city is strongly guarded with walls and troops, and the way across the isthmus is nigh impassable but for the burro trail. How will you do this thing?”
@@ -3380,19 +3364,19 @@ Now Coeur de Gris was smiling quietly.
 “It would be no evil thing to grow richer. I am tired of plundering. I would rest securely.”
 
 ===Chinese===
-「您怎么做到这件事？那座城有城墙和重兵把守，而穿越地峡的路除了驴子走的小径之外几乎无路可通。您要怎样做成这件事？」
+“您怎么做到这件事？那座城有城墙和重兵把守，而穿越地峡的路除了驴子走的小径之外几乎无路可通。您要怎样做成这件事？”
 
-「我必须拿下巴拿马。我必须夺取金杯。」船长的下颚凶狠地绷紧了。
+“我必须拿下巴拿马。我必须夺取金杯。”船长的下颚凶狠地绷紧了。
 
 此时柯尔·德·格里正静静地微笑着。
 
-「你冲我笑什么？」摩根船长质问。「我在想我不久前随口说的一句话——巴拿马怕是要重蹈特洛伊城的覆辙。」
+“你冲我笑什么？”摩根船长质问。“我在想我不久前随口说的一句话——巴拿马怕是要重蹈特洛伊城的覆辙。”
 
-「啊！原来你心里惦记着这个无名的女子。把她忘了吧！也许世上根本没有这么个女子。」
+“啊！原来你心里惦记着这个无名的女子。把她忘了吧！也许世上根本没有这么个女子。”
 
-「可是先生，光凭上回这一票，我们已经够富了。」
+“可是先生，光凭上回这一票，我们已经够富了。”
 
-「更富一些也不算坏事。我厌倦了劫掠。我想安稳地歇一歇。」
+“更富一些也不算坏事。我厌倦了劫掠。我想安稳地歇一歇。”
 
 ===Original===
 Coeur de Gris hesitated a time, while his eyes were covered with a soft veil.
@@ -3404,9 +3388,9 @@ Coeur de Gris hesitated a time, while his eyes were covered with a soft veil.
 ===Chinese===
 柯尔·德·格里迟疑了一阵，眼中似蒙上一层柔纱。
 
-「我在想，先生，等我们到了巴拿马，为了红圣女，每个人都会跟自己的伙伴撕破脸皮的。」
+“我在想，先生，等我们到了巴拿马，为了红圣女，每个人都会跟自己的伙伴撕破脸皮的。”
 
-「哦，你尽可放心，我自会管束住我的弟兄——严加管束——哪怕为此得绞死他们一半。不久前我传话到巴拿马说我要去，可那不过是一句玩笑。如今我倒想知道，他们是不是一直在加筑防御。也许他们也当那只是句玩笑。去吧，柯尔·德·格里，此事不可对任何人提起。我任命你做我的使节。让弟兄们把金子都挥霍掉。怂恿他们赌钱——就在这儿——现在——在这船上。到酒馆里给他们做个样子——做个出手阔绰的样子。这样他们就不得不跟我出航了。这一回我必须有一支大军，我的朋友，即便如此，我们也可能全体殒命。或许那正是人生最大的乐事——拿性命去冒险。把我的差事办好，柯尔·德·格里，将来有一天你或许会富得超出你的想象。」
+“哦，你尽可放心，我自会管束住我的弟兄——严加管束——哪怕为此得绞死他们一半。不久前我传话到巴拿马说我要去，可那不过是一句玩笑。如今我倒想知道，他们是不是一直在加筑防御。也许他们也当那只是句玩笑。去吧，柯尔·德·格里，此事不可对任何人提起。我任命你做我的使节。让弟兄们把金子都挥霍掉。怂恿他们赌钱——就在这儿——现在——在这船上。到酒馆里给他们做个样子——做个出手阔绰的样子。这样他们就不得不跟我出航了。这一回我必须有一支大军，我的朋友，即便如此，我们也可能全体殒命。或许那正是人生最大的乐事——拿性命去冒险。把我的差事办好，柯尔·德·格里，将来有一天你或许会富得超出你的想象。”
 
 ===Original===
 Young Coeur de Gris stood musing by the mast.
@@ -3416,7 +3400,7 @@ Young Coeur de Gris stood musing by the mast.
 ===Chinese===
 年轻的柯尔·德·格里站在桅杆旁出神。
 
-「我们的船长，我们那位冷若冰霜的船长，竟也被这庞大而朦胧的传闻咬住了。这格局何其古怪！仿佛红圣女是从我怀里被人偷走了一般。我的梦被人侵犯了。我纳闷，等众人知道之后，是否每个男人都会怀着这种痛失所爱的感觉——是否都会因为船长偷走了他心头的欲望而恨他。」
+“我们的船长，我们那位冷若冰霜的船长，竟也被这庞大而朦胧的传闻咬住了。这格局何其古怪！仿佛红圣女是从我怀里被人偷走了一般。我的梦被人侵犯了。我纳闷，等众人知道之后，是否每个男人都会怀着这种痛失所爱的感觉——是否都会因为船长偷走了他心头的欲望而恨他。”
 
 ### V / V
 
@@ -3432,9 +3416,9 @@ His men sadly bore him to Port Royal.
 ===Chinese===
 爱德华·摩根爵士（Sir Edward Morgan）率军进攻圣尤斯特歇斯（St. Eustatius），酣战正炽之际，一个精瘦的棕色印第安人悄悄摸上来，将一柄长刀捅进了他的肚子。这位副总督把双唇抿成一条又直又硬的线，颓然瘫倒在地。
 
-「我这条白裤子要毁了，」他想，「这恶魔为什么偏偏挑这种时候下手，我们正打得顺风顺水呢。我本该得到陛下亲口嘉奖的，如今我却要不在人世去领那份恩典了。天哪！他竟挑了这么个要命的地方！」紧接着，这出悲剧的全部分量才落在他心头。
+“我这条白裤子要毁了，”他想，“这恶魔为什么偏偏挑这种时候下手，我们正打得顺风顺水呢。我本该得到陛下亲口嘉奖的，如今我却要不在人世去领那份恩典了。天哪！他竟挑了这么个要命的地方！”紧接着，这出悲剧的全部分量才落在他心头。
 
-「一把寻常的刀子，」他喃喃道，「还捅在肚子上。我本宁愿挨一位同等级别手中的剑——可偏偏是刀子——还是捅在肚子上！我身上沾了这么多血和泥，一定狼狈极了。我还直不起身来！基督啊！这恶棍竟戳中了我这么敏感的地方。」
+“一把寻常的刀子，”他喃喃道，“还捅在肚子上。我本宁愿挨一位同等级别手中的剑——可偏偏是刀子——还是捅在肚子上！我身上沾了这么多血和泥，一定狼狈极了。我还直不起身来！基督啊！这恶棍竟戳中了我这么敏感的地方。”
 
 部下们满怀悲恸地把他抬回了皇家港。
 
@@ -3442,7 +3426,7 @@ His men sadly bore him to Port Royal.
 “It was unavoidable,” he told the Governor; “slipped up on me with a knife and stabbed me in the stomach. Such a little devil he couldn’t reach any higher, I suppose. Report the affair to the Crown, will you, Sir? And please do not mention the knife—or the stomach. And now will you leave me with my daughter? I shall be dying soon.”
 
 ===Chinese===
-「这事无可避免，」他对总督说，「他偷偷摸到我身边，拿刀子捅了我肚子一下。那么个小鬼，估计也只够得着这么高。请把这事儿上报朝廷，好吗，先生？不过请千万别提那把刀子——也别提肚子。现在，能让我和女儿单独待会儿吗？我快不行了。」
+“这事无可避免，”他对总督说，“他偷偷摸到我身边，拿刀子捅了我肚子一下。那么个小鬼，估计也只够得着这么高。请把这事儿上报朝廷，好吗，先生？不过请千万别提那把刀子——也别提肚子。现在，能让我和女儿单独待会儿吗？我快不行了。”
 
 ===Original===
 Elizabeth stood over him in a darkened room.
@@ -3458,13 +3442,13 @@ Elizabeth stood over him in a darkened room.
 ===Chinese===
 伊丽莎白（Elizabeth）在一间昏暗的房间里俯身看着他。
 
-「您伤得重吗，父亲？」
+“您伤得重吗，父亲？”
 
-「是的，很重。我不久就要死了。」
+“是的，很重。我不久就要死了。”
 
-「胡说，爸爸；您不过是想吓唬我才开玩笑的。」
+“胡说，爸爸；您不过是想吓唬我才开玩笑的。”
 
-「伊丽莎白，这话听来像胡说吗——你几曾听我说过笑话？我有几句话要交代，时日已不多了。你以后怎么办？钱已所剩无几。自从国王上回暗示全朝认捐一笔借款，我们一直靠我的薪俸度日。」
+“伊丽莎白，这话听来像胡说吗——你几曾听我说过笑话？我有几句话要交代，时日已不多了。你以后怎么办？钱已所剩无几。自从国王上回暗示全朝认捐一笔借款，我们一直靠我的薪俸度日。”
 
 ===Original===
 “But what are you talking about, papa! You cannot die and leave me here alone and lost in the colonies. You cannot, cannot do it!”
@@ -3474,11 +3458,11 @@ Elizabeth stood over him in a darkened room.
 “I will not believe it. I simply will not believe it. You cannot die!”
 
 ===Chinese===
-「可您在说什么呀，爸爸！您不能丢下我，让我一个人孤苦伶仃地流落在这殖民地里。您不能，绝不能这样做！」
+“可您在说什么呀，爸爸！您不能丢下我，让我一个人孤苦伶仃地流落在这殖民地里。您不能，绝不能这样做！”
 
-「不管我能不能，我反正是快死了。趁我们还能谈，咱们就把这事商量妥当吧。也许你那位靠打劫闯出名头的表兄会愿意照应你，伊丽莎白。我一想到这个就心痛——可是——可是——人总得活下去——非常必要。况且，他终归是你的表兄。」
+“不管我能不能，我反正是快死了。趁我们还能谈，咱们就把这事商量妥当吧。也许你那位靠打劫闯出名头的表兄会愿意照应你，伊丽莎白。我一想到这个就心痛——可是——可是——人总得活下去——非常必要。况且，他终归是你的表兄。”
 
-「我不信。我简直不信。您不能死！」
+“我不信。我简直不信。您不能死！”
 
 ===Original===
 “You must stay with the Governor until you can meet your cousin. Tell him the exact standing of the matter; no fawning—but do not be too proud. Remember he is your own blood cousin, even though he is a robber.” His heavy breathing filled the room. Elizabeth had begun to cry softly, like a child who cannot quite tell whether or not it is hurt. Finally words were forced from Sir Edward’s lips.
@@ -3486,9 +3470,9 @@ Elizabeth stood over him in a darkened room.
 “I have heard that you can tell a gentleman by the way he dies—but I should like to groan. Robert would have groaned if he had wished. Of course, Robert was queer—but then—he was my own brother—he would have shrieked if he had felt like it. Elizabeth, will you—please—leave the room. I am sorry—but I must groan. Never speak of it—Elizabeth—you promise—never—never to speak of it?”
 
 ===Chinese===
-「你暂时就跟着总督住，直到能见到你表兄为止。把事情的确切情形如实告诉他；不必谄媚——可也别太高傲。记住他终归是你血肉相连的表兄，纵然他是个强盗。」他沉重的呼吸声充斥着整个房间。伊丽莎白已开始轻声啜泣，像一个吃不准自己到底疼不疼的孩子。最后，爱德华爵士终于把话硬逼出了嘴唇。
+“你暂时就跟着总督住，直到能见到你表兄为止。把事情的确切情形如实告诉他；不必谄媚——可也别太高傲。记住他终归是你血肉相连的表兄，纵然他是个强盗。”他沉重的呼吸声充斥着整个房间。伊丽莎白已开始轻声啜泣，像一个吃不准自己到底疼不疼的孩子。最后，爱德华爵士终于把话硬逼出了嘴唇。
 
-「我听说，看一个人死的样子，就能看出他是不是绅士——可我很想哼唤一声。罗伯特要哼便哼了。当然，罗伯特脾气古怪——可话说回来——他是我一母同胞的兄弟——他要觉得难受，叫也叫了。伊丽莎白，你能不能——劳驾——先出去一会儿。对不住——可我得哼唤一声。这事绝不能对人提——伊丽莎白——你答应我——绝不——绝不对人提，好吗？」
+“我听说，看一个人死的样子，就能看出他是不是绅士——可我很想呻吟一声。罗伯特要呻吟便呻吟了。当然，罗伯特脾气古怪——可话说回来——他是我一母同胞的兄弟——他要觉得难受，叫也叫了。伊丽莎白，你能不能——劳驾——先出去一会儿。对不住——可我得呻吟一声。这事绝不能对人提——伊丽莎白——你答应我——绝不——绝不对人提，好吗？”
 
 ===Original===
 And when she came again, Sir Edward Morgan was dead.
@@ -3502,7 +3486,7 @@ And when she came again, Sir Edward Morgan was dead.
 Spring had come to Cambria, welling up out of the Indies and out of the hot, dry heart of Africa, and this the fifteenth Spring since Henry went away. Old Robert liked to think, and then came curiously to believe, that his son sent the Spring to Cambria out of the tropic places. There was a green fur climbing up the hills, and the trees were testing new, fragile leaves in the winds.
 
 ===Chinese===
-春天来到了坎布里亚（Cambria），它从印度群岛涌起，从非洲炎热干燥的心脏涌起，而这是亨利离去后的第十五个春天。老罗伯特（Old Robert）先是乐于去想，继而又古怪地信以为真：是他的儿子从那些热带地方把春天送回了坎布里亚。一层绿色的绒毛正攀上山岗，树木正在风里试探着新抽出的一片片娇嫩叶子。
+春天来到了坎布里亚（Cambria），它从西印度群岛涌起，从非洲炎热干燥的心脏涌起，而这是亨利离去后的第十五个春天。老罗伯特（Old Robert）先是乐于去想，继而又古怪地信以为真：是他的儿子从那些热带地方把春天送回了坎布里亚。一层绿色的绒毛正攀上山岗，树木正在风里试探着新抽出的一片片娇嫩叶子。
 
 ===Original===
 Old Robert’s face had grown more set. Around his mouth lived less a smile and more a grimace, as though some ancient, anguished smile had frozen there. Ah! the years had been lonely, barren things, with nothing left in their arms for him. He knew the meaning, now, of Gwenliana’s words—that age brought nothing with it save a cold, restless waiting; a dull expectancy of a state that might not be imagined with any assurance. Perhaps he waited for the time when Henry would come to him again. But that could scarcely be so. He was not at all sure that he wanted to see Henry any more. It would be disturbing. When one is old, one hates disturbing things.
@@ -3514,13 +3498,13 @@ Old Robert’s face had grown more set. Around his mouth lived less a smile and 
 For a long time he had wondered, “What is Henry doing now? what seeing now?” And then the boy had faded slightly, had come to be like people in old books—not quite real, yet real enough to be remembered. But Robert thought often of this abstract person, his son, of whom he heard wavering rumors now and again.
 
 ===Chinese===
-很长一段时间里他总在琢磨：「亨利这会儿在做什么？这会儿在瞧见些什么？」可后来那少年的形象便渐渐淡了，变得像旧书里的人物——不那么真切了，却仍真切得能被人记起。但罗伯特时常想起这个抽象的人——他的儿子，关于他时不时会传来些含糊的传言。
+很长一段时间里他总在琢磨：“亨利这会儿在做什么？这会儿在瞧见些什么？”可后来那少年的形象便渐渐淡了，变得像旧书里的人物——不那么真切了，却仍真切得能被人记起。但罗伯特时常想起这个抽象的人——他的儿子，关于他时不时会传来些含糊的传言。
 
 ===Original===
 With waking on the fine morning of the Spring, Robert had said, “I will climb up to see Merlin today. Strange how that old man lives under the growing pressure of his years. There must be more than a hundred of them now. His body is a thin wisp—nothing more than a suggestion that here was once a body. But William says, if you can be picking thought out of William’s speaking, that his voice is golden and strong as always, and that he still talks tremendous nonsense that would not be tolerated at London. It is amazing how this road-mender has his whole life curled like a kitten around four days in London. But I must be going to Merlin. It is not likely that I shall go again.”
 
 ===Chinese===
-在这个春日美好的清晨醒来，罗伯特便说：「今天我要爬上去看看默林（Merlin）。奇怪，这老头怎么在岁月愈积愈重的压力下还活得下去。他如今少说也有一百多岁了。他的身子瘦成了一缕——只像是表示这儿曾经有过一具身躯罢了。可威廉（William）说——要是你能从威廉的话里头挑拣出点意思来的话——他的嗓音还像往常一样洪亮有力，还在说着伦敦容不下的滔滔胡话。这位修路工竟把自己一生的日子像只小猫似的蜷在伦敦的那四天上，真是不可思议。可我非去看默林不可了。我大概不会再去了。」
+在这个春日美好的清晨醒来，罗伯特便说：“今天我要爬上去看看默林（Merlin）。奇怪，这老头怎么在岁月愈积愈重的压力下还活得下去。他如今少说也有一百多岁了。他的身子瘦成了一缕——只像是表示这儿曾经有过一具身躯罢了。可威廉（William）说——要是你能从威廉的话里头挑拣出点意思来的话——他的嗓音还像往常一样洪亮有力，还在说着伦敦容不下的滔滔胡话。这位修路工竟把自己一生的日子像只小猫似的蜷在伦敦的那四天上，真是不可思议。可我非去看默林不可了。我大概不会再去了。”
 
 ===Original===
 The steep, rocky path was a thing of torture to him; more a cruel thing because of his memory of lithe, powerful legs, and lungs as tireless as bellows. Once he had led all comers in the mountain race, but now he climbed a bit, then rested on a stone, and climbed again—up and up into the cleft and over the rock shoulder. It was noon when he came at last to Crag-top.
@@ -3540,9 +3524,9 @@ Merlin met him at the door before he had time to knock, and Merlin had no more c
 “But it’s an old man who climbs to you now, Merlin. The trail is a beast enemy to wrestle with. You seem no older. I wonder when you will come to die. Do not your years sometimes argue that question with you?”
 
 ===Chinese===
-「罗伯特，自从你爬上这条路来看我，已经过去很久了；自我顺着它走下去，也过去很久了。」竖琴则唱着「下去，下去」。他说着琴弦的语言，琴弦便如群山高处的弥撒中一支远方的歌咏队般应和着。
+“罗伯特，自从你爬上这条路来看我，已经过去很久了；自我顺着它走下去，也过去很久了。”竖琴则唱着“下去，下去”。他说着琴弦的语言，琴弦便如群山高处的弥撒中一支远方的歌咏队般应和着。
 
-「可如今爬上来的，是个老头子了，默林。这山道简直是一头与人搏斗的野兽冤家。你倒是一点不见老。我纳闷你什么时候才会死。你的年岁有时可曾拿这个问题来跟你争辩？」
+“可如今爬上来的，是个老头子了，默林。这山道简直是一头与人搏斗的野兽冤家。你倒是一点不见老。我纳闷你什么时候才会死。你的年岁有时可曾拿这个问题来跟你争辩？”
 
 ===Original===
 “Why, to speak truthfully, Robert, I have taken it in my mind several times—but always there were too many things to think about. I could not take the time to die. If I did, I might not be able to think ever again.
@@ -3550,9 +3534,9 @@ Merlin met him at the door before he had time to knock, and Merlin had no more c
 “For up here, Robert, that furtive hope the valley men call faith becomes a questionable thing. Oh, without doubt, if there were a great many about me, and they all intoning endlessly the chant, ‘There is a wise, kind God; surely we shall go on living after death,’ then I might be preparing for the coming life. But here, alone, halfway up the sky, I am afraid that death would interrupt my musing. The mountains are a kind of poultice for a man’s abstract pain. Among them he laughs—oh, far more often than he cries.”
 
 ===Chinese===
-「怎么，说实话，罗伯特，我已经动过几次这念头了——可总是要想的事太多。我抽不出空来死。我要是死了，也许就再也想不了事情了。
+“怎么，说实话，罗伯特，我已经动过几次这念头了——可总是要想的事太多。我抽不出空来死。我要是死了，也许就再也想不了事情了。
 
-「因为在这儿，在这么高的地方，山谷里的人所称之信仰的那种鬼鬼祟祟的希望，便成了件可疑的东西。哦，毋庸置疑，倘若我身边有许许多多人，而他们都无休止地齐声吟诵着『有一位仁慈智慧的上帝；我们死后必定还会活下去』这支圣歌，那么我也许会为来世做些准备。可在这儿，独自一人，身在半天之上，我只怕死亡会打断我的玄想。群山对一个人抽象的苦痛，好比一帖敷药。在群山之间，人欢笑——哦，远比哭泣的次数多。」
+“因为在这儿，在这么高的地方，山谷里的人所称之信仰的那种鬼鬼祟祟的希望，便成了件可疑的东西。哦，毋庸置疑，倘若我身边有许许多多人，而他们都无休止地齐声吟诵着‘有一位仁慈智慧的上帝；我们死后必定还会活下去’这支圣歌，那么我也许会为来世做些准备。可在这儿，独自一人，身在半天之上，我只怕死亡会打断我的玄想。群山对一个人抽象的苦痛，好比一帖敷药。在群山之间，人欢笑——哦，远比哭泣的次数多。”
 
 ===Original===
 “You know,” said Robert, “my mother, the old Gwenliana, made a last, curious prophecy before she died. ‘This night the world ends,’ she said, ‘and there will be no more earth to walk upon.’”
@@ -3562,17 +3546,17 @@ Merlin met him at the door before he had time to knock, and Merlin had no more c
 “But enough of these foreboding things. There is no laughter in them. You, Robert, have been too long in the valley of men. Your lips laugh, but there is no amusement in your heart. I think you place your lips so, like twigs over a trap, to conceal your pain from God. Once you tried to laugh with all your soul, but you did not make the satirist’s concession—that of buying with a little amusement at yourself the privilege of laughing a great deal at others.”
 
 ===Chinese===
-「你知道吗，」罗伯特说，「我母亲，老格温莉安娜，临终前下了一个古怪的预言。她说：『今夜世界便要终结，此后再没有可走的土地了。』」
+“你知道吗，”罗伯特说，“我母亲，老格温莉安娜，临终前下了一个古怪的预言。她说：‘今夜世界便要终结，此后再没有可走的土地了。’”
 
-「罗伯特，我想她说的是真话。我想她临终的话是真理，不管她其余的预言如何。这个啃噬人的念头有时会来造访，正因如此我才怕死——怕得要命。倘若我活着便能给你以生命，给田野和树木、给整个绵长的翠绿世界以新鲜的存在，那么像抹去一幅粉笔画一般把它们统统抹掉，便是一桩不可言说的恶行。我万万不能——至少现在不能。
+“罗伯特，我想她说的是真话。我想她临终的话是真理，不管她其余的预言如何。这个啃噬人的念头有时会来造访，正因如此我才怕死——怕得要命。倘若我活着便能给你以生命，给田野和树木、给整个绵长的翠绿世界以新鲜的存在，那么像抹去一幅粉笔画一般把它们统统抹掉，便是一桩不可言说的恶行。我万万不能——至少现在不能。
 
-「不说这些不祥的事了。其中毫无欢笑可言。你呀，罗伯特，在人类的山谷里待得太久了。你的嘴唇在笑，可你心里没有半点欢趣。我想你是把嘴唇这样摆着，像陷阱上面盖着的细枝，好把你的苦痛藏起来不让上帝看见。你曾经试着用整个灵魂去笑，可你没有做讽刺家那种让步——拿对自己的一点自嘲，换得大量嘲笑别人的特权。」
+“不说这些不祥的事了。其中毫无欢笑可言。你呀，罗伯特，在人类的山谷里待得太久了。你的嘴唇在笑，可你心里没有半点欢趣。我想你是把嘴唇这样摆着，像陷阱上面盖着的细枝，好把你的苦痛藏起来不让上帝看见。你曾经试着用整个灵魂去笑，可你没有做讽刺家那种让步——拿对自己的一点自嘲，换得大量嘲笑别人的特权。”
 
 ===Original===
 “I know that I am defeated, Merlin, and there seems to be no help for it. Victory, or luck, or whatever you wish to call it, appears to lie hidden in a chosen few as babies’ teeth hide under the gums. Of late years this God has a hard, calculating game with me. There have been moments when I thought he cheated.”
 
 ===Chinese===
-「我知道我败了，默林，而且似乎无可救药。胜利也好，运气也好，随你怎么叫它，仿佛只暗藏在少数几个天选之人身上，就像婴儿的牙齿藏在牙床底下。这些年来，这位上帝跟我下的是一局冷酷而精于算计的棋。有些时候，我甚至觉得他作弊。」
+“我知道我败了，默林，而且似乎无可救药。胜利也好，运气也好，随你怎么叫它，仿佛只暗藏在少数几个天选之人身上，就像婴儿的牙齿藏在牙床底下。这些年来，这位上帝跟我下的是一局冷酷而精于算计的棋。有些时候，我甚至觉得他作弊。”
 
 ===Original===
 Merlin spoke slowly:
@@ -3582,13 +3566,13 @@ Merlin spoke slowly:
 ===Chinese===
 默林缓缓说道：
 
-「我曾经和一个长着山羊蹄子的可爱小神对弈，那一局棋正是我来此地的缘由。不过后来，我作了那重大的让步，用哀伤的笑签了降书。罗伯特，我不是好久以前就听说你神志有些涣散了吗？威廉显然顺道来过，告诉我你疯了。你是不是在你的玫瑰园里做了些要不得的事？」
+“我曾经和一个长着山羊蹄子的可爱小神对弈，那一局棋正是我来此地的缘由。不过后来，我作了那重大的让步，用哀伤的笑签了降书。罗伯特，我不是好久以前就听说你神志有些涣散了吗？威廉显然顺道来过，告诉我你疯了。你是不是在你的玫瑰园里做了些要不得的事？”
 
 ===Original===
 Robert smiled bitterly. “That was one of this God’s tricks,” he said. “I will tell you how it was. One day, when I was pulling the dead leaves from my roses, it came upon me to make a symbol. This is no unusual thing. How often do men stand on hill tops with their arms outstretched, how often kneel in prayer and cross themselves. I pulled a bloom and threw it into the air, and the petals showered down about me. It seemed that this act gathered up and told the whole story of my life in a gesture. Then the loveliness of white petals on black earth absorbed me, and I forgot my symbol. I threw another and another, until the ground was snowed with rose leaves. Suddenly I looked up and saw a dozen men standing about laughing at me. They had come by from church. ‘Hee!’ they said, ‘Robert has lost his mind. Hee! his sense is slipping out of him. Ho! he is a child again, throwing rose petals.’ It seemed a crazed God who could allow this thing.”
 
 ===Chinese===
-罗伯特苦涩地笑了笑。「那正是这位上帝的把戏之一，」他说，「我告诉你事情是怎样的。有一天，我正从玫瑰上摘除枯叶，忽然动了做个象征的念头。这原不是什么稀罕事。人们有多少次站在山顶上张开双臂，有多少次跪下来祷告、在自己胸前画十字。我摘下一朵花抛向空中，花瓣便如雨点般洒落在我四周。这一举仿佛用一个姿态就把我一生的全部故事聚拢起来、讲述尽了。随后，白花瓣落在黑土地上的那番美景把我整个吸住了，我便忘了我的象征。我又抛了一朵，又抛一朵，直到地上落满了玫瑰花瓣，像覆了一层雪。猛然间我一抬头，看见十来个人围着我大笑。他们是从教堂做完礼拜路过。『嘻！』他们说，『罗伯特疯了。嘻！他的神智一点点溜走了。嗬！他又成了个孩子，抛玫瑰花瓣玩呢。』能容许这种事发生的上帝，想必是个疯子。」
+罗伯特苦涩地笑了笑。“那正是这位上帝的把戏之一，”他说，“我告诉你事情是怎样的。有一天，我正从玫瑰上摘除枯叶，忽然动了做个象征的念头。这原不是什么稀罕事。人们有多少次站在山顶上张开双臂，有多少次跪下来祷告、在自己胸前画十字。我摘下一朵花抛向空中，花瓣便如雨点般洒落在我四周。这一举仿佛用一个姿态就把我一生的全部故事聚拢起来、讲述尽了。随后，白花瓣落在黑土地上的那番美景把我整个吸住了，我便忘了我的象征。我又抛了一朵，又抛一朵，直到地上落满了玫瑰花瓣，像覆了一层雪。猛然间我一抬头，看见十来个人围着我大笑。他们是从教堂做完礼拜路过。‘嘻！’他们说，‘罗伯特疯了。嘻！他的神智一点点溜走了。嗬！他又成了个孩子，抛玫瑰花瓣玩呢。’能容许这种事发生的上帝，想必是个疯子。”
 
 ===Original===
 Merlin was shaking with a silent glee.
@@ -3600,15 +3584,15 @@ Merlin was shaking with a silent glee.
 ===Chinese===
 默林乐得无声地抖了起来。
 
-「噢，罗伯特！罗伯特！世人抵御你的时候，你何必非要怪罪他们呢？我想在你眼里，上帝和世人原是一回事。倘若底下山谷里有十个人喜欢地上落着玫瑰花瓣的景致，那你不过是个非常古怪的人，有趣，多少算个稀罕物。他们会在礼拜天下午带陌生人到你家来，把你当稀奇展示。可既然一个都没有，你自然就成了个必须关起来或者绞死的过激分子。判定一个人疯癫，实在是把他的心智绞死了。只要有人在他耳语说他脑子走了神，那么从此他再说什么都不会对任何人有分量了，除了当作笑料。
+“噢，罗伯特！罗伯特！世人抵御你的时候，你何必非要怪罪他们呢？我想在你眼里，上帝和世人原是一回事。倘若底下山谷里有十个人喜欢地上落着玫瑰花瓣的景致，那你不过是个非常古怪的人，有趣，多少算个稀罕物。他们会在礼拜天下午带陌生人到你家来，把你当稀奇展示。可既然一个都没有，你自然就成了个必须关起来或者绞死的过激分子。判定一个人疯癫，实在是把他的心智绞死了。只要有人私下耳语说他脑子走了神，那么从此他再说什么都不会对任何人有分量了，除了当作笑料。
 
-「你难道看不出吗，罗伯特？人们曾被他们不理解的观念和器物伤害、困陷、折磨过太多次，以至于他们渐渐相信，凡是不为他们所理解的事物都是恶毒而邪恶的——是任何人都该一脚踩死、毁掉的东西。他们这样做，无非是在保护自己，抵御那些从小事长成的骇人伤害。」
+“你难道看不出吗，罗伯特？人们曾被他们不理解的观念和器物伤害、困陷、折磨过太多次，以至于他们渐渐相信，凡是不为他们所理解的事物都是恶毒而邪恶的——是任何人都该一脚踩死、毁掉的东西。他们这样做，无非是在保护自己，抵御那些从小事长成的骇人伤害。”
 
 ===Original===
 “I know,” said Robert; “I know all that, and I do not cry out against it. My great complaint is that the only possession I carry about with me is a bag of losses. I am the owner solely of the memory of things I used to have. Perhaps it is well—for I seem to love them more now that I have them not. But I cannot understand how this fortune may be born hidden in a chosen few. My own son assaults and keeps each one of his desires, if the winds tell truth.”
 
 ===Chinese===
-「我知道，」罗伯特说，「这一切我都知道，我也不为此叫屈。我最大的怨言是：我随身携带的唯一家产，就是一袋损失。我所拥有的，仅仅是我曾经拥有之物的记忆罢了。这也许也不错——因为我如今失去它们了，反倒似乎更爱它们。可我怎么也想不通，这好运怎么就会天生藏在少数几个人身上。我自己那个儿子，倘若风传不假的话，却是在逐一攻取、逐一保有着他每一个欲望。」
+“我知道，”罗伯特说，“这一切我都知道，我也不为此叫屈。我最大的怨言是：我随身携带的唯一家产，就是一袋损失。我所拥有的，仅仅是我曾经拥有之物的记忆罢了。这也许也不错——因为我如今失去它们了，反倒似乎更爱它们。可我怎么也想不通，这好运怎么就会天生藏在少数几个人身上。我自己那个儿子，倘若风传不假的话，却是在逐一攻取、逐一保有着他每一个欲望。”
 
 ===Original===
 “You had a son, Robert; I remember now. I think I prophesied that he would rule some world or other if he did not grow up.”
@@ -3616,9 +3600,9 @@ Merlin was shaking with a silent glee.
 “And so he does. News of him comes out of the south on a light, inaccurate wind. Rumor has wings like bats. It is said that he rules a wild race of pirates; that he has captured towns and pillaged cities. The English are elated, and call him a hero and a patriotic man—and so do I, sometimes. But I fear if I were a Spaniard, he would be only a successful robber. I have heard—though I do not believe it; I do not want to believe it—that he has tortured prisoners.”
 
 ===Chinese===
-「你有个儿子来着，罗伯特；我想起来了。我记得我预言过，他要是不长大的话，迟早会统治某个世界的。」
+“你有个儿子来着，罗伯特；我想起来了。我记得我预言过，他要是不长大的话，迟早会统治某个世界的。”
 
-「他果然做到了。关于他的消息，乘着一缕轻飘飘、不大可靠的风从南方吹来。传言长着蝙蝠一样的翅膀。据说他统治着一群野蛮的海盗；据说他攻下了城镇、洗劫了城池。英国人洋洋得意，称他为英雄、为爱国志士——有时我也这样。可我恐怕，我要是个西班牙人，他不过就是个得手的强盗罢了。我还听说——尽管我不信；我也不愿信——他酷刑拷打俘虏。」
+“他果然做到了。关于他的消息，乘着一缕轻飘飘、不大可靠的风从南方吹来。传言长着蝙蝠一样的翅膀。据说他统治着一群野蛮的海盗；据说他攻下了城镇、洗劫了城池。英国人洋洋得意，称他为英雄、为爱国志士——有时我也这样。可我恐怕，我要是个西班牙人，他不过就是个得手的强盗罢了。我还听说——尽管我不信；我也不愿信——他酷刑拷打俘虏。”
 
 ===Original===
 “So,” Merlin mused, “he has come to be the great man he thought he wanted to be. If this is true, then he is not a man. He is still a little boy and wants the moon. I suppose he is rather unhappy about it. Those who say children are happy, forget their childhood. I wonder how long he can stave off manhood.
@@ -3628,11 +3612,11 @@ Merlin was shaking with a silent glee.
 “What makes boys grow to men?” Robert asked. “What circumstance rots out their wing roots?”
 
 ===Chinese===
-「原来如此，」默林沉吟道，「他成了他自以为想成为的那种大人物了。倘若这是真的，那他就还不是个男子汉。他还是个小男孩，还想要天上的月亮。我料想他为此相当不快活。那些说孩子是快乐的人，都忘了自己的童年。我纳闷他还能把成年推迟多久。
+“原来如此，”默林沉吟道，“他成了他自以为想成为的那种大人物了。倘若这是真的，那他就还不是个男子汉。他还是个小男孩，还想要天上的月亮。我料想他为此相当不快活。那些说孩子是快乐的人，都忘了自己的童年。我纳闷他还能把成年推迟多久。
 
-「罗伯特，你可曾见过那种生来就长着翅膀的黑色大蚂蚁？它们飞上一两天，便脱了翅膀，跌落在地，从此一辈子爬行度日。我纳闷你儿子什么时候才会脱掉他的翅膀。罗伯特，这岂不古怪吗——在人类当中，这种爬行竟备受推崇——孩子们竟会去扯掉自己的翅膀，好尽情享受这种堂而皇之的爬行？」
+“罗伯特，你可曾见过那种生来就长着翅膀的黑色大蚂蚁？它们飞上一两天，便脱了翅膀，跌落在地，从此一辈子爬行度日。我纳闷你儿子什么时候才会脱掉他的翅膀。罗伯特，这岂不古怪吗——在人类当中，这种爬行竟备受推崇——孩子们竟会去扯掉自己的翅膀，好尽情享受这种堂而皇之的爬行？”
 
-「是什么使男孩长成男子汉的？」罗伯特问，「又是什么情形腐蚀掉他们翅膀的根基？」
+“是什么使男孩长成男子汉的？”罗伯特问，“又是什么情形腐蚀掉他们翅膀的根基？”
 
 ===Original===
 “Why, a great many never have wings, and some tear them off for themselves; some are sudden things and others very tedious. I do not know them all, but mine was ridicule—a kind of self-ridicule. I loved a small girl in the valley, and I suppose she was beautiful. I hope I was handsome. I made a song for her and called her the Bride of Orpheus. I rather fancied myself Orpheus, then. But she considered marriage with a deity as some manner of a crime against nature. She lectured me. Every man, so she said, owed it to something or other—his family or his community or himself, I forget just what—to make a success of himself. She was vague as to the nature of success, but she made it very plain that song was not a structure of success. And deities she abhorred, especially pagan deities. There was a man with lands and houses who was reassuringly human. Even in my old age I think spitefully that he was deplorably human. So they were married, and ridicule gnawed off my wings.
@@ -3640,9 +3624,9 @@ Merlin was shaking with a silent glee.
 “I paraded murder and suicide and fields of glory through my mind to fight this little paining ridicule. In my shame, I thought to lock up my songs from the world, so that never again might people hear them. The world did not even know when I was gone. No little groups of people came to plead with me to return—and I had promised the ridicule they would. My bitten wings dropped; I was a man and did not want the moon. And when I tried to sing again, my voice had grown husky like a drover’s voice, and my songs were thick with forethoughts and plannings.”
 
 ===Chinese===
-「怎么说呢，许许多多的人压根儿就没长过翅膀，还有些人自己把它们扯掉；有的是一刹那的事，有的则拖得很漫长。我不能一一尽知，但我那一次是嘲笑——一种自我嘲笑。我爱过山谷里的一个小姑娘，我想她是很美的。但愿我当时也算英俊。我给她作了一支歌，唤她作俄耳甫斯的新娘（Bride of Orpheus）。那时我颇为自得地把自己当作俄耳甫斯（Orpheus）。可她觉得嫁给一位神祇，是某种违背天性的罪行。她训了我一顿。她说，每个男人，都欠着这个那个——他的家族、他的乡邻，或是他自己，我记不清究竟是哪个——一份情分，要把自己造就成一个成功者。至于成功的内涵，她说得含含糊糊，可她把话说得很明白：唱歌可不是成功的根基。而神祇是她所深恶痛绝的，尤其是异教的神祇。倒是有一个有田有宅的汉子，叫人放心地通人情。即便到了我这把年纪，我仍要刻薄地想：他通人情通得叫人可叹。于是他俩结了婚，而嘲笑把我的翅膀啃掉了。
+“怎么说呢，许许多多的人压根儿就没长过翅膀，还有些人自己把它们扯掉；有的是一刹那的事，有的则拖得很漫长。我不能一一尽知，但我那一次是嘲笑——一种自我嘲笑。我爱过山谷里的一个小姑娘，我想她是很美的。但愿我当时也算英俊。我给她作了一支歌，唤她作俄耳甫斯的新娘（Bride of Orpheus）。那时我颇为自得地把自己当作俄耳甫斯（Orpheus）。可她觉得嫁给一位神祇，是某种违背天性的罪行。她训了我一顿。她说，每个男人，都欠着这个那个——他的家族、他的乡邻，或是他自己，我记不清究竟是哪个——一份情分，要把自己造就成一个成功者。至于成功的内涵，她说得含含糊糊，可她把话说得很明白：唱歌可不是成功的根基。而神祇是她所深恶痛绝的，尤其是异教的神祇。倒是有一个有田有宅的汉子，叫人放心地通人情。即便到了我这把年纪，我仍要刻薄地想：他通人情通得叫人可叹。于是他俩结了婚，而嘲笑把我的翅膀啃掉了。
 
-「我在脑海里搬演出凶杀、自尽与一片片荣耀的沙场，想以此来对抗这点小小的、刺痛人的嘲笑。羞惭之下，我打算把我的歌锁起来不让世人听见，好让人们从此再也听不见它们。世人甚至不知道我已经离去。没有一小群一小群的人来恳求我回去——而我曾向嘲笑保证过他们会的。我被啃咬过的翅膀脱落了；我成了个男子汉，不再想要天上的月亮。等我再想唱歌时，我的嗓音已变得沙哑，像赶牲口人的喉咙，而我的歌里塞满了先见与筹谋。」
+“我在脑海里搬演出凶杀、自尽与一片片荣耀的沙场，想以此来对抗这点小小的、刺痛人的嘲笑。羞惭之下，我打算把我的歌锁起来不让世人听见，好让人们从此再也听不见它们。世人甚至不知道我已经离去。没有一小群一小群的人来恳求我回去——而我曾向嘲笑保证过他们会的。我被啃咬过的翅膀脱落了；我成了个男子汉，不再想要天上的月亮。等我再想唱歌时，我的嗓音已变得沙哑，像赶牲口人的喉咙，而我的歌里塞满了先见与筹谋。”
 
 ===Original===
 “I wonder how I grew,” Robert said. “I do not remember. Perhaps my youth went out of me sticking to coins—or perhaps it lives in those lands I used to dream of. But is swimming in his dreams, and sometimes I am very jealous of him.
@@ -3650,15 +3634,15 @@ Merlin was shaking with a silent glee.
 “Do you know, Merlin, there is a thing which has appeared strange to me. My mother, Gwenliana, thought she had the second sight, and we humored her because she took such joy of it. And on the night that Henry went away, she cast a picture of his life. Merlin, nearly all her words have come to be the truth. Can these thoughts have come on her like a series of bright paintings? It is a strange, unlikely thing.”
 
 ===Chinese===
-「我纳闷我是怎么长大的，」罗伯特说，「我记不得了。也许我的青春是粘在一枚枚钱币上从我身上流走的——又或许它仍活在我从前梦想的那些土地上。可他正在他的梦里遨游，有时我嫉妒他嫉妒得要命。
+“我纳闷我是怎么长大的，”罗伯特说，“我记不得了。也许我的青春是粘在一枚枚钱币上从我身上流走的——又或许它仍活在我从前梦想的那些土地上。可他正在他的梦里遨游，有时我嫉妒他嫉妒得要命。
 
-「你知道吗，默林，有一件事我一直觉得蹊跷。我母亲格温莉安娜，自以为有第二视觉（second sight），我们也都顺着她，因为她从中得到那么大的乐趣。就在亨利离家的那天夜里，她描画了他一生的图景。默林，她的话如今几乎全都成了真。这些念头难道会像一连串明亮的画儿那样降临到她头上？这真是件古怪而难以置信的事。」
+“你知道吗，默林，有一件事我一直觉得蹊跷。我母亲格温莉安娜，自以为有第二视觉（second sight），我们也都顺着她，因为她从中得到那么大的乐趣。就在亨利离家的那天夜里，她描画了他一生的图景。默林，她的话如今几乎全都成了真。这些念头难道会像一连串明亮的画儿那样降临到她头上？这真是件古怪而难以置信的事。”
 
 ===Original===
 “Perhaps she read his desire, Robert, and sensed the strength of his desire. I taught old Gwenliana many things which had to do with magic; she was very apt at reading signs—and faces.”
 
 ===Chinese===
-「也许她读出了他的欲望，罗伯特，也觉察出了他欲望的力量。我教过老格温莉安娜许多与巫术有关的东西；她极善于解读征兆——也善于解读面相。」
+“也许她读出了他的欲望，罗伯特，也觉察出了他欲望的力量。我教过老格温莉安娜许多与巫术有关的东西；她极善于解读征兆——也善于解读面相。”
 
 ===Original===
 Old Robert rose to stretch himself. “Ah, well—I must be going now. It takes a weary time for such an aged man to be getting down the path. It will be night when I am home again. Here is William coming with his pick which was an appendage born to him. I will be going down a bit in his company and learning the way of things at London. You must love words, Merlin, to be making so many of them; and I must love pain, to be engendering it against myself.
@@ -3666,9 +3650,9 @@ Old Robert rose to stretch himself. “Ah, well—I must be going now. It takes 
 “And, Merlin, I think you are a trickster and a fraud; every time I have gone away from you it has been with the conviction that you have said mighty things, yet, on thinking, I could never recall any of them. I think you work a subtle conjuring with the soft voice of you, and your harps.”
 
 ===Chinese===
-老罗伯特起身伸展了一下。「唉，也罢——我该走了。这么一个老头子下这条山路，得费好些功夫。等我到家，怕天都黑了。威廉拿着他那把镐来了，那镐简直像是他天生带着的一截肢体。我要随他走一段，顺便打听打听伦敦的事。默林，你一定很爱言辞，才会造出这么多来；我也一定很爱苦痛，才会这样给自己招来苦痛。
+老罗伯特起身伸展了一下。“唉，也罢——我该走了。这么一个老头子下这条山路，得费好些功夫。等我到家，怕天都黑了。威廉拿着他那把镐来了，那镐简直像是他天生带着的一截肢体。我要随他走一段，顺便打听打听伦敦的事。默林，你一定很爱言辞，才会造出这么多来；我也一定很爱苦痛，才会这样给自己招来苦痛。
 
-「还有，默林，我觉得你是个变戏法的骗子；每次我从你这儿离开，都深信你说了些了不起的话，可一旦细想，我却一句也回忆不起来。我觉得你是用你那轻柔的嗓音、和你的竖琴，变着一种微妙的戏法。」
+“还有，默林，我觉得你是个变戏法的骗子；每次我从你这儿离开，都深信你说了些了不起的话，可一旦细想，我却一句也回忆不起来。我觉得你是用你那轻柔的嗓音、和你的竖琴，变着一种微妙的戏法。”
 
 ===Original===
 And as he went down the path, the hanging harps crooned after him the Sorcerer’s Farewell.
@@ -3700,7 +3684,7 @@ Pizarro sailed to the southward with horses and armored men, and the powerful In
 A hundred captains led little bands of soldiers to the east and southeast where the fierce Indians of Darien lived in trees and caves. Here the Spanish men found nose rings and anklets and god-sticks and eagle quills filled with gold. Everything was dumped into sacks and carried on mule-back to Panama. When all the graves had been robbed of golden ornaments, even the wild Indians dug in the earth by authority of the whips.
 
 ===Chinese===
-佩德拉里亚斯（Pedrarias）把渔网带到了北方，网住了古老玛雅（Mayan）族的诸城。凭着这番捕捞，他能把那些奇形怪状的蛇、骇人的神像和细小的雕虫，通通赤金的，运回巴拿马。等到再没有饰物可搜刮，等到那些神庙都成了空荡荡的石匣子，佩德拉里亚斯便把西班牙的网罩到人身上，用鞭子把他们赶进矿里去。
+佩德拉里亚斯（Pedrarias）把渔网带到了北方，网住了古老玛雅（Mayan）族的诸城。凭着这番捕捞，他能把那些奇形怪状的蛇、骇人的神像和细小的雕虫，全都是金的，运回巴拿马。等到再没有饰物可搜刮，等到那些神庙都成了空荡荡的石匣子，佩德拉里亚斯便把西班牙的网罩到人身上，用鞭子把他们赶进矿里去。
 
 皮萨罗（Pizarro）带着马匹和披甲的人驶向南方，强大的印加（Inca）帝国便覆灭在他脚下。他杀掉那里的统治者，把生命的血肉从政权的骨架上一寸寸撕下来。于是钻石、神庙墙上的金板、太阳的金徽、典礼用的金盾，都被一船船运往巴拿马。而皮萨罗也用鞭子把那些被击碎的印加人赶进了矿井。
 
@@ -3742,7 +3726,7 @@ One whole section of the city was crowded with the houses and stables and barrac
 ===Chinese===
 巴拿马是一座美丽的城。两千座高大的雪松木宅邸排列在它的主街两侧，离市中心更远处是五千座较小的民居，供文书、信使和国王雇佣的士兵居住。城郊则簇拥着无数茅草棚屋，那是奴隶们的栖身之所。城中心有六座教堂、两座修道院和一座高耸的大教堂，全都备着成套的金质法器和缀满珠宝的法衣。已经有两位圣徒在巴拿马度过了他们的一生并死于斯——也许算不上顶级的大圣徒，但地位也够显要，足以让他们的遗骨价值连城。
 
-城中有一整片区域，挤满了国王的宅邸、马厩和营房。这里存放着这片土地全部出产的十分之一，等着下一支银船队（plate fleet）到来，届时便用驴子驮着越过地峡，装运上船。巴拿马在供养整个西班牙王国——为国王的新宫殿和战争买单。因为国库里有了这样充裕的现银，国王便赐予巴拿马一席尊荣。它有了一个骄傲的名号：巴拿马至贵至忠之城（The Very Noble and Very Loyal City of Panama）。它的品级被抬到与科尔多瓦（Cordova）和塞维利亚（Seville）比肩，因为它的官员们颈上不也佩戴着金质的职衔链吗？国王还赐给这座城市一面辉煌的纹章——左边是金地上的一副牛轭和一面盾，右边是两艘轻型帆船和一握灰色的箭。最上方是那颗发现之星的北极星，而西班牙双王之国的雄狮与城堡则环绕着盾牌。巴拿马确确实实是世上最伟大的城市之一。
+城中有一整片区域，挤满了国王的宅邸、马厩和营房。这里存放着这片土地全部出产的十分之一，等着下一支银船队（plate fleet）到来，届时便用驴子驮着越过地峡，装运上船。巴拿马在供养整个西班牙王国——为国王的新宫殿和战争买单。因为国库里有了这样充裕的现银，国王便赐予巴拿马一席尊荣。它有了一个骄傲的名号：巴拿马至贵至忠之城（The Very Noble and Very Loyal City of Panama）。它的品级被抬到与科尔多瓦（Cordova）和塞维利亚（Seville）比肩，因为它的官员们颈上不也佩戴着金质的职衔链吗？国王还赐给这座城市一面辉煌的纹章——左边是金地上的一副牛轭和一面盾，右边是两艘轻型帆船和一握灰色的箭。最上方是那探索的北极星，而西班牙双王之国的雄狮与城堡则环绕着盾牌。巴拿马确确实实是世上最伟大的城市之一。
 
 ===Original===
 The center of the Cup of Gold was a broad, paved plaza with a raised stand in the middle where music was played in the evening. While it played, the people strolled about, proving their positions by those to whom they spoke; the merchant aristocracy was very tender in its pride. A man might argue over the price of flour like a Jew in the daytime, but at night, in the Plaza, he bowed stiffly to acquaintances not so rich as he, and imperceptibly fawned on those richer.
@@ -3752,7 +3736,7 @@ They had grown soft in their security. The city was considered impregnable. On o
 ===Chinese===
 金杯的中心是一片宽阔的铺石广场，当中有一座高起的乐台，入夜便奏起乐来。乐曲奏响时，人们在广场上踱来踱去，凭着与自己说话的人来印证自己的地位；商人贵族们的骄傲是极其娇嫩的。一个人白天可能像个犹太人那样为一袋面粉的价钱锱铢必较，可一到了夜里，在广场上，他便板着脸向那些不如他阔的熟人颔首致意，又不易察觉地向那些比他阔的人谄媚。
 
-他们在安逸里养软了筋骨。这座城被认为是坚不可摧的。它的一面有大海庇护，再说南边的海洋上本也没有外邦的船只；靠陆地的一面有城墙和一片辽阔的沼泽，危急时可以放水淹没，使整座城变成一座名副其实的岛屿。再者，一支进攻的军队要大举逼近，必得一路砍着穿过地峡的丛林，必得蜿蜒穿过那些狭窄的山口，而那些山口只需一小股人马便能轻易守住。没有人觉得，哪个神志正常的领袖竟敢梦想征服巴拿马。于是，当坎佩切（Campeche）、贝略港（Puerto Bello）和马拉开波（Maracaibo）相继落入海盗之手时，金杯的商人们只是耸耸肩，照旧做他们的营生。当然，这是不幸的；自己的同胞竟被人这样糟蹋、劫掠，确实令人悲伤——可他们又能指望什么呢？他们的城市所在的那片大洋不对。巴拿马除了同情，大可不必把这些动乱放在心上。上帝是仁慈的，至于生意嘛——唉，糟透了；钱再也没有了，那些农户把东西攥得像贼一样紧。
+他们在安逸里养软了筋骨。这座城被认为是坚不可摧的。它的一面有大海庇护，再说南边的海洋上本也没有外邦的船只；靠陆地的一面有城墙和一片辽阔的沼泽，危急时可以放水淹没，使整座城变成一座名副其实的岛屿。再者，一支进攻的军队要大举逼近，必得一路砍着穿过地峡的丛林，必得蜿蜒穿过那些狭窄的山口，而那些山口只需一小股人马便能轻易守住。没有人觉得，哪个神志正常的领袖竟敢梦想征服巴拿马。于是，当坎佩切（Campeche）、贝略港（Puerto Bello）和马拉开波（Maracaibo）相继落入海盗之手时，金杯的商人们只是耸耸肩，照旧做他们的营生。当然，这是不幸的；自己的同胞竟被人这样糟蹋、劫掠，确实令人悲伤——可他们又能指望什么呢？他们的城所在的那片洋不对。巴拿马除了同情，大可不必把这些动乱放在心上。上帝是仁慈的，至于生意嘛——唉，糟透了；钱再也没有了，那些农户把东西攥得像贼一样紧。
 
 ===Original===
 Don Juan Perez de Guzman was Governor of the Cup of Gold﻿—a quiet nobleman whose life was devoted to being a complete gentleman and nothing else. He drilled his little army, changed his uniforms, and looked with care to the marriages of his relatives. He had been a soldier all his life﻿—not a good campaigner, perhaps, but an extremely gallant officer. The communications he wrote to his subordinates were magnificent. His wording of a demand for surrender by an Indian village was above reproach. The people loved their Governor. He dressed so well; he was so proud, yet condescending. They cheered him daily as he clattered down the street with a troop of horse behind him. If there were any apprehension of attack, surely the gallant figure of Don Juan would reassure the people. His were the noblest blood and the richest warehouses in the city.
@@ -3763,9 +3747,6 @@ Thus they lived happily in Panama, going to the green country places when the ho
 唐·胡安·佩雷斯·德·古兹曼（Don Juan Perez de Guzman）是金杯的总督——一位安静的贵族，他的一生都致力于做一个彻头彻尾的绅士，别无其他。他操练他那支小小的军队，更换他的制服，并悉心安排亲眷们的婚事。他当了一辈子兵——也许算不上出色的征战之将，却是个极有骑士风度的军官。他写给下属的文书辞藻华美。他起草的那份勒令某个印第安村落投降的通牒，更是无可指摘。百姓爱戴他们的总督。他衣着考究；他是那样骄傲，却又那样礼贤下士、平易近人。每天他嗒嗒地策马沿街而过、身后跟着一队骑兵时，人们都向他欢呼。倘若对袭击有任何忧惧，唐·胡安那英武的身影也定能叫百姓安心。全城最高贵的血统和最殷实的仓库，都归他所有。
 
 他们就这样在巴拿马幸福地过活，酷暑天里便去青翠的乡间别墅避暑，雨季一到便回到城里的舞会和宴席中去。当亨利·摩根决意要毁灭它时，这便是金杯的模样。
-
----
-
 ===Original===
 One day the news crept into Panama that the terrible Morgan was coming in conquest. At first there was amused unbelief, but when more messengers came in, the city roused itself to frantic activity. The people rushed to the churches, confessed, kissed relics, and rushed home again. Hundreds of priests marched in procession bearing the Host through the streets. The dark brotherhood fiercely whipped themselves and dragged the heavy cross about for everyone to see. The broken walls went unmended; the rusty cannons were not replaced. Don Juan heard mass after mass, spoke to the frenzied people, and suggested a procession of all the priests in the city.
 
@@ -3854,7 +3835,7 @@ Balboa would have strengthened the walls and flooded the approach. Pizarro’s a
 Don Juan had reviewed his troops; that, to his mind, was all any general could do. The uniforms were proof against criticism, and his soldiers would have come with credit through any parade ground in Europe. Meanwhile, another mass would not hurt matters.
 
 ===Chinese===
-总督调出了他的士兵——两千名国王的御林军——检阅了一番，然后又回去跪在大教堂里了。唐·胡安并非害怕打仗，而是像一位审慎的将军那样，在加强第二道防线。再者说，花了他那么多钱——跟他付弥撒的钱一样多的事，总该有点用处。
+总督调出了他的士兵——两千名国王的御林军——检阅了一番，然后又回去跪在大教堂里了。唐·胡安并非害怕打仗，而是像一位审慎的将军那样，在加强第二道防线。再者说，凡是与他付过的弥撒一样贵的事，总该有点效用。
 
 起初悄悄蔓延的谣言，长成了一头巨怪。瑟瑟发抖的市民开始把家里的银餐具埋进地下。教士们把圣杯和烛台扔进蓄水池里保全，把更珍贵的圣物砌进了地下的暗道。
 
@@ -3886,7 +3867,7 @@ Among the major ships were tall frigates and galleons which had been captured in
 ===Chinese===
 至于人呢——全都是托尔图加那帮咋咋呼呼的兄弟会；戈阿夫（Goaves）那些老练的海盗；法兰西人、荷兰人、英格兰人、葡萄牙人——全天下被放逐的、枕戈待旦的亡命之徒。一舟舟从西班牙人手中逃脱的奴隶也划着桨来了，是被对主人鲜血的渴望吸引到这趟远征里来的。这些奴隶里有加勒比人（Caribs）、黑人和发着烧的白人。一小股一小股的猎人出现在丛林岛屿的滩头，登船驶往托尔图加南岸。
 
-那些大船中间，有高耸的快速帆船和昔日战事中缴获的西班牙大帆船（galleon）。启航之时，摩根船长麾下已有三十七艘船，水手和船上童子之外，还有两千名战斗人员。在那一片樯橹之间，停着三艘来自新英格兰（New England）的纤细、干净的单桅快船。它们不是来打仗的，而是来做买卖的——以火药换战利品，以威士忌换黄金。火药和威士忌，是两大利器的进攻武器。再说，这些普利茅斯人还会买下那些没用的旧船，图的是船上的铁件和缆绳。
+那些大船中间，有高耸的快速帆船和昔日战事中缴获的西班牙大帆船（galleon）。启航之时，摩根船长麾下已有三十七艘船，水手和船上童子之外，还有两千名战斗人员。在那一片樯橹之间，停着三艘来自新英格兰（New England）的纤细、干净的单桅快船。它们不是来打仗的，而是来做买卖的——以火药换战利品，以威士忌换黄金。火药和威士忌是两种进攻的利器。再说，这些普利茅斯人还会买下那些没用的旧船，图的是船上的铁件和缆绳。
 
 ===Original===
 Captain Morgan had sent hunters into the woods to shoot cattle, and ships to the mainland to steal grain. When all returned, there was food on hand for a voyage.
@@ -4066,7 +4047,7 @@ The Burgundian seemed trying to get through the wall, but he did manage a nod.
 ===Chinese===
 “唉，天下哪里还有比公众舆论更盲目、更愚蠢的力量呢！这一回，它生出了两条人命和一场流放。公众舆论这头九头蛇——你们自己想想它都干了些什么！它逼着埃米尔向他的三个朋友挑战。即便到了那时，一切本也可能在那一吻、那一抱里了结——‘我的名誉又完整了，亲爱的朋友’——要不是埃米尔有那个可悲的习惯，总爱把他的细剑剑尖留在腐烂的肉里的话。两个人死了，我丢了一条胳膊。
 
-“如今，这公众舆论又来了，像一头莽撞而有力的公牛。它既逼出了决斗，便又把胜者逼出了法兰西。这便是埃米尔，在我身旁——情人、剑客、艺术家、地主。公众舆论——可我仇恨这股力量，倒扯远了。我想告诉诸位的是：埃米尔不求任何关照，也不求任何宽待。我知道，看起来仿佛有一群饥饿的蚂蚁一直在蚕食他的精神；可只要把巨大的美放在他面前，让红圣女映进他那双眼睛，你们就会看见，也会记住我此刻说的话。他沉静；他精微；他是艺术家。在别的男人高喊’阳刚！力量！强暴！‘的地方——埃米尔口袋里揣着一颗玫瑰色的珍珠，当作春药。”
+“如今，这公众舆论又来了，像一头莽撞而有力的公牛。它既逼出了决斗，便又把胜者逼出了法兰西。这便是埃米尔，在我身旁——情人、剑客、艺术家、地主。公众舆论——可我仇恨这股力量，倒扯远了。我想告诉诸位的是：埃米尔不求任何关照，也不求任何宽待。我知道，看起来仿佛有一群饥饿的蚂蚁一直在蚕食他的精神；可只要把巨大的美放在他面前，让红圣女映进他那双眼睛，你们就会看见，也会记住我此刻说的话。他沉静；他精微；他是艺术家。在别的男人高喊‘阳刚！力量！强暴！’的地方——埃米尔口袋里揣着一颗玫瑰色的珍珠，当作春药。”
 
 ### II / II
 
@@ -4078,7 +4059,7 @@ The heavy, square barges were poled along by Caribs and Cimarones, joyfully fier
 ===Chinese===
 一支平底船组成的船队正漂浮在查格雷斯河上，每一条船都载着自由兄弟会（the Free Brotherhood）的人，吃水几乎到了浮力的极限。船上有法兰西人，戴着条纹睡帽，穿着宽松肥大的裤子；这些法兰西人当年从圣马洛（St. Malo）或加来（Calais）出海，如今已没有祖国可以驶回了。一些驳船里坐满了伦敦佬（Cockney），多半是些脏兮兮的汉子，牙齿发黑，一副小偷小摸的神气。还有来自荷兰的沉默阴郁的“泽罗弗”海盗（Zeerover），笨拙地坐在自己的船里，用饕餮者那种浑浊的目光，沿着查格雷斯河的水道一路打量。
 
-那些沉重方正的驳船，由加勒比人和西马龙人（Cimarones，逃亡黑奴）撑篙推进——他们是些快活得凶悍的人，如此热爱战争，以至于只要赏赐是鲜血，就能说服他们俯下光滑棕色的肩膀来卖苦力。这支海盗游行队伍里，有一段全是由刚从西班牙奴役下逃出来的黑人组成的。他们系着红色的弹药带，斜挎过赤裸的胸口，像一道道伤口。他们的首领是个壮得像头鹿的大汉，一张脸活像一头凶恶的黑色驼鹿，浑身上下什么也没穿，只系着一条宽阔的黄腰带、戴着一顶阔边帽，帽上的羽毛软软地垂下来，卷在他那油光发亮的黑下巴底下。
+那些沉重方正的驳船，由加勒比人和西马龙人（Cimarones，逃亡黑奴）撑篙推进——他们是些快活得凶悍的人，如此热爱战争，以至于只要赏赐是鲜血，就能说服他们俯下光滑棕色的肩膀来卖苦力。这支海盗游行队伍里，有一段全是由刚从西班牙奴役下逃出来的黑人组成的。他们系着红色的弹药带，斜挎过赤裸的胸口，像一道道伤口。他们的首领是个体格魁梧的黑人大汉，一张脸活像一头凶恶的黑色驼鹿，浑身上下什么也没穿，只系着一条宽阔的黄腰带、戴着一顶阔边帽，帽上的羽毛软软地垂下来，卷在他那油光发亮的黑下巴底下。
 
 ===Original===
 The boats, in a long line, edged up the stream. The English shouted tuneless chanteys, swaying their bodies to preserve the rhythm; the French sang softly of the little loves they might have had; and the Cimarones and blacks chattered their endless monologues directed at no one in particular.
@@ -4358,7 +4339,7 @@ A hoarse cheer arose. The French kissed their hands to Henry Morgan; the Caribs 
 ===Chinese===
 最后，因为他太了解他们了，他高举起了他们虚荣的大旗。
 
-“参加今日这一战的人，名字将登上历史的阶梯。这不是什么打劫，而是光荣的战争。你们想象一下，托尔图加的人指着你说道：‘那个人参加过巴拿马那一仗。那个人是个英雄，还发了财。‘你们再想想，等你们回了家，戈阿夫的女人们会怎样追着你们跑。你们面前就是那金杯。你们要逃跑吗？今天会有许多人死在战场上，可剩下的人，将把黄金的巴拿马揣在口袋里带回家去。”
+“参加今日这一战的人，名字将登上历史的阶梯。这不是什么打劫，而是光荣的战争。你们想象一下，托尔图加的人指着你说道：‘那个人参加过巴拿马那一仗。那个人是个英雄，还发了财。’你们再想想，等你们回了家，戈阿夫的女人们会怎样追着你们跑。你们面前就是那金杯。你们要逃跑吗？今天会有许多人死在战场上，可剩下的人，将把黄金的巴拿马揣在口袋里带回家去。”
 
 一声粗哑的欢呼响了起来。法兰西人朝亨利·摩根飞吻；加勒比人叽里呱啦地翻着白眼。那群饕餮的荷兰“泽罗弗”海盗，木然地望着那座白色的城。
 
@@ -4418,7 +4399,7 @@ In the horror of the stampede the buccaneers had charged. Now they dashed into t
 ===Chinese===
 公牛们缓缓地朝海盗那粗糙的阵线小跑过去。忽然，那两百名神枪手单膝跪下，开火了——开得飞快，像猎人打猎似的。在那奔来的兽群面前，仿佛竖起了一堵踢腾、嚎叫的墙。牛群里那些没被打残的，在原地顿住，嗅了嗅血腥，乱挤一气，随即惊恐万状地掉头朝西班牙自家的阵线踩了回去。那军官说得不错。它们跑过的地方，除了扣子、破兵器和血淋淋的草皮，什么也没剩下。
 
-趁着牛群惊踩的混乱，海盗们冲了上去。此刻他们冲进了牛群撕开的那道口子，把被劈成两半的守军往左右驱赶。有几声喊杀，可这些是大陆上的正规兵。他们看不懂这种打法。这帮可怕的流浪汉一边笑，一边两手齐下地杀人。西班牙人支撑了一会儿，可后来，他们那身漂亮的红制服底下，心都碎了，于是掉头跑进丛林里躲起来。一小股一小股的海盗追上去，把那些累瘫在地的挨个捅死。不多时，守军便溃散了。有的爬上树，藏进树叶里；有的迷失在山里，再也没人找到。金杯就这样无助地摊在亨利·摩根面前。
+趁着牛群惊蹿的混乱，海盗们冲了上去。此刻他们冲进了牛群撕开的那道口子，把被劈成两半的守军往左右驱赶。有几声喊杀，可这些是大陆上的正规兵。他们看不懂这种打法。这帮可怕的流浪汉一边笑，一边两手齐下地杀人。西班牙人支撑了一会儿，可后来，他们那身漂亮的红制服底下，心都碎了，于是掉头跑进丛林里躲起来。一小股一小股的海盗追上去，把那些累瘫在地的挨个捅死。不多时，守军便溃散了。有的爬上树，藏进树叶里；有的迷失在山里，再也没人找到。金杯就这样无助地摊在亨利·摩根面前。
 
 ===Original===
 A crowd of shouting men poured through the undefended gate and up the broad street. At crossing alleys, part of the line changed its course, like a river flowing backwards into its tributaries. Now and then a party would detach itself from the main body and move on one of the imposing houses. There would be kicks on the door, a rush, and the door would fold inward like the cover of an enormous book. The men would crowd through the entrance﻿—cries and a scream or two. An old woman leaned from a window and looked with curiosity at the invaders. Then disappointment showed in her face.
@@ -4726,7 +4707,7 @@ She was silent. Henry looked at the floor. His amazement had raised a fog of dul
 “I wanted force﻿—blind, unreasoning force﻿—and love not for my soul or for some imagined beauty of my mind, but for the white fetish of my body. I do not want softness. I am soft. My husband uses scented lotions on his hands before he touches me, and his fingers are like thick, damp snails. I want the crush of hard muscles, the delicious pain of little hurts.”
 
 ===Chinese===
-“我听说你、听说你在海上那样横冲直撞的时候，不知怎的，就把你当成了这个摇摆不定的世间唯一的现实主义者。我梦想过，有朝一日你会来到我面前，带着一股超凡的、无声的情欲，以蛮力强占我的身子。我渴望一种无言的、无理可讲的粗暴。每当丈夫把我当众炫耀时，正是这一份长久的念想撑着我。他并不爱我。他沾沾自喜于’我爱他’这一念头。这念头在他自己眼里给了他重要性和魅力——而这两样本都不属于他。他会带我走过街头，他的眼睛在说：‘瞧我娶了个什么样的女人！寻常男人娶不到这样的女人；不过话又说回来，我也不是寻常男人。‘他怕我——一个小男人，却怕我。他会说：‘亲爱的，蒙你允准，我要行使一回做丈夫的特权了。‘唉，我是多么瞧不起他！
+“我听说你、听说你在海上那样横冲直撞的时候，不知怎的，就把你当成了这个摇摆不定的世间唯一的现实主义者。我梦想过，有朝一日你会来到我面前，带着一股超凡的、无声的情欲，以蛮力强占我的身子。我渴望一种无言的、无理可讲的粗暴。每当丈夫把我当众炫耀时，正是这一份长久的念想撑着我。他并不爱我。他沾沾自喜于‘我爱他’这一念头。这念头在他自己眼里给了他重要性和魅力——而这两样本都不属于他。他会带我走过街头，他的眼睛在说：‘瞧我娶了个什么样的女人！寻常男人娶不到这样的女人；不过话又说回来，我也不是寻常男人。’他怕我——一个小男人，却怕我。他会说：‘亲爱的，蒙你允准，我要行使一回做丈夫的特权了。’唉，我是多么瞧不起他！
 
 “我要的是力量——盲目的、不讲道理的力量——要的是爱，不是爱我的灵魂，也不是爱我臆想中的心灵之美，而是爱我这具雪白的肉身的偶像。我不要温存。我就是温存。我丈夫碰我之前，要在手上抹香喷喷的润肤液，他的手指像又粗又湿的蜗牛。我要的是坚硬肌肉的挤压，是那一点点小伤痛里甜美的疼。”
 
@@ -4822,7 +4803,7 @@ Now from the little prison across the garden came a shrill voice praying to the 
 The mad, endless rosary cankered in Henry’s brain. At last he seized his rapier and his hat and ran from the hall into the street. Behind him the treasure lay smiling under the slanting sun.
 
 ===Chinese===
-他慢慢走回议事厅里自己的椅子。他心里充满了某种为身为男人而感到的羞耻。仿佛她当着他束手无策的面，从他剑鞘里拔出他的细剑，拿它划花了他的脸。她不费吹灰之力便打败了他。此刻他一想到手下们发现他这桩窘事时那阵哄笑，便不寒而栗。他一转身就会有人窃笑。他经过时，一伙一伙的海盗会突然噤声，等他走过去，便爆发出尖利的笑声。这种藏在暗处的讥嘲，对亨利·摩根是骇人的。他的种种仇恨开始抬起头来；恨的不是伊索贝尔，而是那些会笑话他的自家弟兄；是那些会在酒馆里把这事当故事讲的托尔图加人；是整个印度群岛沿岸。
+他慢慢走回议事厅里自己的椅子。他心里充满了某种为身为男人而感到的羞耻。仿佛她当着他束手无策的面，从他剑鞘里拔出他的细剑，拿它划花了他的脸。她不费吹灰之力便打败了他。此刻他一想到手下们发现他这桩窘事时那阵哄笑，便不寒而栗。他一转身就会有人窃笑。他经过时，一伙一伙的海盗会突然噤声，等他走过去，便爆发出尖利的笑声。这种藏在暗处的讥嘲，对亨利·摩根是骇人的。他的种种仇恨开始抬起头来；恨的不是伊索贝尔，而是那些会笑话他的自家弟兄；是那些会在酒馆里把这事当故事讲的托尔图加人；是整个西印度群岛沿岸。
 
 这时，花园那头的小囚室里，传来一个尖厉的女声在向圣母祷告。那穿透一切的声音，给整座总督府注满了炽热而不和谐的聒噪。亨利·摩根竖起因羞耻而分外敏锐的耳朵，在那些字句和声调里搜寻嘲弄——可没有嘲弄。一遍又一遍，一声尖厉的《圣母经》（Ave Maria）；那是一个又怕又求的罪人的声调——求你为我们祈求（Ora pro nobis）。一个破碎的世界，一座金城的黑色骨架——求你为我们祈求。完全没有嘲弄，只有心碎的忏悔，在那串滴答落下的念珠上念着自己可怜的见证。一个尖厉的女声，穿透、纠缠——仿佛在挖一处巨大的、无可救药的罪。她说过，那是诚实的罪。“我在我的人格里一直是诚实的，而这对灵魂是一句黑色的谎言。原谅我的肉身它的人性吧。原谅我的头脑它知道自己的局限吧。宽恕我的灵魂吧，它在这短短一刻竟被锚定在这两者之上。求你为我们祈求。”
 
@@ -5302,7 +5283,7 @@ Now a gray twilight was in the Hall of Audience. All through the day Henry Morga
 ===Chinese===
 亨利·摩根独自坐在议事厅里。舞会那哭嚎似的乐声，他几乎听不见。一整天里，一小股一小股的人不断走进来，捧着些挖出来的、或用铁钩从蓄水池里钩出来的、姗姗来迟的财宝。有个老妇人吞下了一颗钻石好保全它，可搜查的人连这个也掘了出来。
 
-此刻议事厅里是一片灰蒙蒙的暮色。亨利·摩根在高背椅里坐了一整天，这一天改变了他。他那双曾经眺望过一个鲜活地平线的、窥探的眼睛，此刻转向了内里。他一直在端详自己，困惑地端详着亨利·摩根。在他这一生、这许多冒险的年月里，他总是那样全心全意地相信自己的目的——不管那个目的在当时是什么——以至于他几乎没怎么去想过这件事。可今天他审视了自己，而在灰蒙蒙的暮色里，他对亨利·摩根这个人这一眼看得困惑。亨利·摩根似乎并不值得，甚至并不重要。那些他像一只循着气味猎犬般一路追逐过大地的欲望和野心，如今他向内看自己时，竟是些寒碜的东西。一种如暮色般的惊奇，在议事厅里环绕着他。
+此刻议事厅里是一片灰蒙蒙的暮色。亨利·摩根在高背椅里坐了一整天，这一天改变了他。他那双曾经眺望过一个鲜活地平线的、窥探的眼睛，此刻转向了内里。他一直在端详自己，困惑地端详着亨利·摩根。在他这一生、这许多冒险的年月里，他总是那样全心全意地相信自己的目的——不管那个目的在当时是什么——以至于他几乎没怎么去想过这件事。可今天他审视了自己，而在灰蒙蒙的暮色里，他望着亨利·摩根这个人，心里满是困惑。亨利·摩根似乎并不值得，甚至并不重要。那些他像一只循着气味猎犬般一路追逐过大地的欲望和野心，如今他向内看自己时，竟是些寒碜的东西。一种如暮色般的惊奇，在议事厅里环绕着他。
 
 ===Original===
 As he sat in the half dark, the wrinkled duenna crept in and stood before him. Her voice was like the crumpling of paper.
@@ -5372,7 +5353,7 @@ She looked sharply into his face. Henry’s mouth was pinched as though in pain.
 ===Chinese===
 “事情是这样的，你瞧，”她开口道，“我生在这里，在巴拿马，可我还是个小孩子的时候，父母就把我送去了西班牙。我住在科尔多瓦的一座修道院里。我穿灰色的衣裳，在轮到我崇拜的那些夜晚，躺在圣母像前守夜。有时本该祷告，我却睡着了。我为那份懈怠受过苦。我在那儿住了几年之后，匪徒袭击了我父亲在巴拿马的种植园，杀光了我全家。我只剩下一个老祖父。我孤身一人，我悲伤。有一阵子，我没再睡在圣母像前的地板上。
 
-“我长美了，这个我知道，因为有一回一位来视察学校的主教看了我一眼，他嘴唇发颤，我吻他戒指的时候，他手上粗大的青筋都暴了起来。他说：‘愿平安与你同在，我的女儿。你有什么想单独向我告解的吗？’
+“我长美了，这个我知道，因为有一回一位来视察学校的红衣主教看了我一眼，他嘴唇发颤，我吻他戒指的时候，他手上粗大的青筋都暴了起来。他说：‘愿平安与你同在，我的女儿。你有什么想单独向我告解的吗？’
 
 ===Original===
 “I heard the cry of the water sellers over the wall, and I heard the scuffle of a quarrel. Once two men fought with swords in sight of me, where I stood on a stick and looked over the wall. And one night a young man brought a girl to the shadow of the gate and lay with her there within two paces of me. I heard them whisper together, she protesting her fears, and he reassuring her. I fingered my gray gown and wondered whether this boy would plead with me if he knew me. When I spoke to one of the sisters about this night she said, ‘it is wicked to hear such things, and more wicked to think of them. You must do penance for your curious ears. What gate did you say?’
@@ -5478,7 +5459,7 @@ She smiled and raised her eyes to the holy picture on the wall. “Peace go with
 
 “我这会儿就在试着做这一类事呢，”他说，“再说谎似乎也不值得了，这只不过是青春已死的又一个证据。可是，再会了，伊索贝尔。但愿我现在还能像昨天自以为的那样爱你。回到你丈夫那双喷了香的手里去吧。”
 
-她微笑了，抬眼望向墙上的圣像。“愿平安与你同在，亲爱的傻瓜，”她低语道，“啊，我也失去了我的青春。我老了——老了——因为我已不能用’你错过了什么’的念头来宽慰自己了。”
+她微笑了，抬眼望向墙上的圣像。“愿平安与你同在，亲爱的傻瓜，”她低语道，“啊，我也失去了我的青春。我老了——老了——因为我已不能用‘你错过了什么’的念头来宽慰自己了。”
 
 ### VII / VII
 
@@ -5508,7 +5489,7 @@ Then he went to the bags to count the ransom. He made little towers of shining c
 
 “好。好。”亨利朝一个手下示意。“让这些人吃喝。要客气，拿你们的命来爱惜这份客气。”
 
-然后他走到那些袋子前点赎金。他把闪亮的硬币码成一座座小塔，在地板上挪来挪去。钱是亮的，他想。再没有比这更讨人喜欢的形状了。方形的不行，椭圆的也不行。而且钱真的比钱本身更值钱。他推倒一座塔，又码起来。钱是那样地确定无疑。人预先就知道它一动起来会做什么；至少，他一直能知道到一个地步。越过那个地步它做出什么事来都无所谓了。人可以拿钱买酒。人就有了酒。至于那商人的伙计会不会为这同一批钱币杀了自家主人，那是倒霉；也许是命运，或类似命运的东西，可人照样有他的酒喝。
+然后他走到那些袋子前点赎金。他把闪亮的硬币码成一座座小塔，在地板上挪来挪去。钱是亮的，他想。再没有比这更讨人喜欢的形状了。方形的不行，椭圆的也不行。而且钱真的比钱本身更值钱。他推倒一座塔，又码起来。钱是那样地确定无疑。人预先就知道它一动起来会做什么；至少，他能料到一定的地步。越过那个地步它做出什么事来都无所谓了。人可以拿钱买酒。人就有了酒。至于那商人的伙计会不会为这同一批钱币杀了自家主人，那是倒霉；也许是命运，或类似命运的东西，可人照样有他的酒喝。
 
 ===Original===
 And all this pile of golden vessels, these crosses and candlesticks and pearl vestments, would be money like this. These bars of gold and silver would be cut into round flakes and each flake stamped with a picture. The picture would be more than a picture. Like the kiss of a saint, it would endow the flake with power; the picture would give it a character and a curious, compelling soul. He flung the coins into a heap and patiently set about to rebuild them. Enough towers for Jerusalem!
@@ -5664,9 +5645,9 @@ Captain Morgan went back to the treasure. He sat on the floor and took the coins
 
 “可这笔金子也有别人的一份，”他脑子里的一部分争辩道。
 
-“不，我亲爱的良心；现在演戏演到头了。我戴上了新眼镜；不如说，是有人把它锁在我头上了，我必须按我透过这副新镜片所看到的世界来安排我的人生。我看到，诚实——公开的诚实——可以是一架通向更高、更值钱的犯罪的梯子；诚实可以是更精微的伪装的手段。不；这些人没有他们能强制执行的权利。这些人当年对别人的权利太慷慨了，不值得给予体恤。”他在这念头上跌了一跤，随即又高兴起来。“他们偷，那么他们偷来的赃物也要被偷走。
+“不，我亲爱的良心；现在演戏演到头了。我戴上了新眼镜；不如说，是有人把它锁在我头上了，我必须按我透过这副新镜片所看到的世界来安排我的人生。我看到，诚实——公开的诚实——可以是一架通向更高、更值钱的犯罪的梯子；诚实可以是更精微的伪装的手段。不；这些人没有他们能强制执行的权利。这些人当年对别人的权利太慷慨了，不值得给予体恤。”他快活地撞上了这个念头。“他们偷，那么他们偷来的赃物也要被偷走。
 
-“可我说过我已了结了逃避和麻醉良心。如今我同’对’有什么相干——又同理智、同逻辑、同良心有什么相干？我要这笔钱。我要安稳和舒适，而把这两样弄到手的权柄，就在我两手之间。这也许不是青春的理想，可我想，它一向是这世界自开天辟地以来的做法。也许幸好如此，这世界不是由青春来运转的。再说，”他说，“这帮蠢货本就不配有其中的一星半点。等我们回了家，他们准会把它全扔进妓院里去。”
+“可我说过我已了结了逃避和麻醉良心。如今我同‘对’有什么相干——又同理智、同逻辑、同良心有什么相干？我要这笔钱。我要安稳和舒适，而把这两样弄到手的权柄，就在我两手之间。这也许不是青春的理想，可我想，它一向是这世界自开天辟地以来的做法。也许幸好如此，这世界不是由青春来运转的。再说，”他说，“这帮蠢货本就不配有其中的一星半点。等我们回了家，他们准会把它全扔进妓院里去。”
 
 ### VIII / VIII
 
@@ -5838,7 +5819,7 @@ Elizabeth mused: “I only saw him once, for a moment, and then I don’t think 
 
 伊丽莎白沉吟道：“我只见过他一次，就那么一会儿工夫，那时我还觉得自己并不大喜欢他。他当时又兴奋又涨红了脸。可他十分有礼，又很温存。我想他是想跟我交好的，可我父亲——你是知道父亲那个脾气的。也许他会是个好丈夫呢，”她说。
 
-“亲爱的，只要照看得妥帖，天下哪个男人做不成一桩好姻缘呢。”
+“亲爱的，只要照看得妥帖，天下哪个男人做不成一个好丈夫呢。”
 
 “是啊，这也许是条最好的出路了。我早厌倦了为着自己的穷而被人怜悯。可他如今这般风光，您想他会看得上我吗？他也许骄傲得不肯娶一个一文不名的表妹吧。”
 
@@ -5862,7 +5843,7 @@ The next morning Lady Moddyford brought them together, and, as soon as she grace
 
 “可您不是说过这两首曲子很悦耳吗；是您自己说的。况且我不是也读到过，音乐能抚慰男人，抚慰到他们几乎受不了的地步吗？”
 
-“那好，亲爱的；你定要弹就弹给他听吧。说不定他——可弹给他听吧。这种禀赋也许是会传家的——我是指对音乐的爱好。当然，你是晓得的，你得仰慕他，同时又要对他心存几分畏惧。要让他觉得你是个可怜、无助的小人儿，被一群老虎团团围困。可这事儿你得自己拿主意怎么安排。你有一桩现成的便利：打一开始你就可以求他庇护。”她叹了一口气，“真不知道没有了‘庇护’我们可怎么好。我都不知道查尔斯爵士当年什么时候才开得了口向我求婚。那亲爱的起初吓坏了。有一日下午我们坐在一条长凳上，我着实是把四下的景致搜了个遍，想找点什么东西来吓我一跳。我们怕是坐了足有三个钟头，才有一条小水蛇顺着小径溜达过来，把我吓得扑进了他的怀里。可不，我想不出没有‘庇护’我们还怎么办。查尔斯爵士这会儿还叫个下人成天在花园里找蛇呢。可您晓得吗，我一向是喜欢蛇的。我做小姑娘时还养过三条蛇当宠物呢。”
+“那好，亲爱的；你定要弹就弹给他听吧。说不定他——可弹给他听吧。这种禀赋也许是会传家的——我是指对音乐的爱好。当然，你是晓得的，你得仰慕他，同时又要对他心存几分畏惧。要让他觉得你是个可怜、无助的小人儿，被一群老虎团团围困。可这事儿你得自己拿主意怎么安排。你有一桩现成的便利：打一开始你就可以求他庇护。”她叹了一口气，“真不知道没有了‘庇护’我们可怎么好。我都不知道查尔斯爵士当年什么时候才开得了口向我求婚。那亲爱的起初吓坏了。有一日下午我们坐在一条长凳上，我着实是把四下的景致搜了个遍，想找点什么东西来吓我一跳。我们怕是坐了足有三个钟头，才有一条小水蛇顺着小径溜达过来，把我吓得扑进了他的怀里。可不，我想不出没有‘庇护’我们还怎么办。查尔斯爵士这会儿还叫个下人成天在花园里找蛇呢。可你晓得吗，我一向是喜欢蛇的。我做小姑娘时还养过三条蛇当宠物呢。”
 
 次日清晨，莫迪福德夫人把他们引到一处，又极得体地尽快抽身走开，留下他们单独相对。
 
@@ -6026,11 +6007,11 @@ They sat silently after her outburst, but at length she looked pleadingly into h
 
 “父亲的死，对我是一记重创，”她说，眼里又涌上了泪。“被撇下孤零零一个人，几乎再没有——没有亲戚朋友，这滋味真可怕。当然啦，莫迪福德夫妇待我好极了，可他们到底不是自己人。唉，天哪！我一直这么孤单。亨利表兄，您来了我真高兴，哪怕只为我们流着同一脉血。”她眼里泪光莹莹，下唇剧烈地颤抖着。
 
-“可您不能再哭了，”亨利柔声劝道。“您再也用不着犯愁了，伊丽莎白。我来了，就是要替您把肩上的难处卸下来。我会帮衬您、照应您，伊丽莎白。我真不知您是怎么熬过落到您头上的那场悲痛的。苦难如此拽扯您的心神，您还能昂着头，真是勇敢。”
+“可你不能再哭了，”亨利柔声劝道。“你再也用不着犯愁了，伊丽莎白。我来了，就是要替你把肩上的难处卸下来。我会帮衬你、照应你，伊丽莎白。我真不知你是怎么熬过落到你头上的那场悲痛的。苦难如此拽扯你的心神，你还能昂着头，真是勇敢。”
 
 “我有我的音乐，”她说。“悲痛太苦的时候，我便能躲进我的音乐里去。”
 
-“可如今，伊丽莎白，您连这也用不着了。等我回英国时，您跟我一道去；有我在，您一辈子都舒舒坦坦、安安稳稳的。”
+“可如今，伊丽莎白，你连这也用不着了。等我回英国时，你跟我一道去；有我在，你一辈子都舒舒坦坦、安安稳稳的。”
 
 ===Original===
 She had sprung away from him.
@@ -6058,7 +6039,7 @@ She had sprung away from him.
 
 “说到底，又有何不可呢？”亨利想，“她生得漂亮；她的家世我信得过；况且，她倒正是我口中那套‘安稳’的一个象征。她若做了我的妻子，我便可保自己永远做不出什么出格的事来。我倒当真开始想要安稳了。再者，”他心里的念头收了尾，“我实在不忍让她这样受苦。”
 
-“哦，我当然是指成亲。不然您以为我指的是什么？我只是这事上笨手笨脚、粗里粗气的。我惊着了您，也伤着了您。可是，亲爱的伊丽莎白，这既非罪孽也非犯法。表兄妹成亲的多的是。而且我们彼此知根知底，本是一家人。您得嫁给我，伊丽莎白。我是真心爱您的，伊丽莎白。”
+“哦，我当然是指成亲。不然你以为我指的是什么？我只是这事上笨手笨脚、粗里粗气的。我惊着了你，也伤着了你。可是，亲爱的伊丽莎白，这既非罪孽也非犯法。表兄妹成亲的多的是。而且我们彼此知根知底，本是一家人。你得嫁给我，伊丽莎白。我是真心爱你的，伊丽莎白。”
 
 “哦！”她结结巴巴地说。“哦——哦！我一时想不明白。我是说，我——我不舒服；我是说——我头晕。您这人做事太突然了，亨利——太出乎意料了。哦，求您放我走吧。我得跟莫迪福德夫人商量商量。她自会知道该怎么说。”
 ### II / II
@@ -6085,7 +6066,7 @@ King Charles the Second and John Evelyn were sitting in a tiny library. A bright
 
 “嗯，两千镑——”约翰·伊夫林喃喃道。“想必有些商人，会因他这爵士头衔而感恩戴德吧。”
 
-“问题不在这儿，约翰。我本可以要上二十倍的。他从巴拿马弄走了将近一百万呢。”
+“问题不在这儿，约翰。我本可以要上两万镑的。他从巴拿马弄走了将近一百万呢。”
 
 “啊，是啊；两千镑——”
 
@@ -6203,9 +6184,9 @@ The King leaned forward in his chair. “Which did you take? Tell me quickly.”
 
 “我生在威尔士的群山之间。我的父亲是个绅士。有一年夏天，那时我还是个少年，一位法兰西的小公主来到我们山间避暑调养。她只带了寥寥几个随从，因她天性活泼好动、又聪慧，便得了几分自由。一天早晨，我撞见她独自在河里沐浴。她赤裸着身子，毫无羞怯。不到一个钟头——她那个种族的热血便是这般滚烫——她已躺在我的怀中。陛下，在我一生的漂泊里，在我所见的美貌女子、所攻下的城镇之中，再没有什么欢乐，比得上那个欢愉的夏日。只要她能溜出来，我们便像小小的神祇一样，在山间一同嬉戏。可这还不够。我们想要成婚。她宁愿抛弃自己的身份，我们要去美洲某处安身。”
 
-“后来秋天来了。一天她说：『他们预备把我带走了，可我不去。』第二天她没有来找我。夜里我走到她窗下，她丢给我一张小纸条：『我被关起来了。他们抽打了我。』”
+“后来秋天来了。一天她说：‘他们预备把我带走了，可我不去。’第二天她没有来找我。夜里我走到她窗下，她丢给我一张小纸条：‘我被关起来了。他们抽打了我。’”
 
-“我回了家。我还能怎样？我打不过他们——那些看守她的强壮兵丁。那天深夜很晚的时候，门外响起急促的捶门声和喊叫：『哪儿请得到大夫？快！小公主服毒了！』”
+“我回了家。我还能怎样？我打不过他们——那些看守她的强壮兵丁。那天深夜很晚的时候，门外响起急促的捶门声和喊叫：‘哪儿请得到大夫？快！小公主服毒了！’”
 
 ===Original===
 Henry lifted his eyes. The King was smiling ironically. John Evelyn drummed the table with his fingers.
@@ -6375,7 +6356,7 @@ They led the man to his imprisonment. Now the guards brought in a thin, pasty wo
 
 “我跟他们说了。”
 
-“说『大人』，”狱卒在一旁提点。
+“说‘大人’，”狱卒在一旁提点。
 
 “大人。”
 
@@ -6383,7 +6364,7 @@ They led the man to his imprisonment. Now the guards brought in a thin, pasty wo
 
 “我想要它们。”
 
-“说『大人』。”
+“说‘大人’。”
 
 “大人。”
 
@@ -6437,7 +6418,7 @@ Sir Henry glanced quickly at the prisoners. One was a rotund little man with eye
 
 “啊！我明白了。必须把她关起来。快把她带走。”
 
-那妇人犟声犺气地哭了起来。
+那妇人赌气地哭了起来。
 
 亨利·摩根爵士把额头抵在双手上。接下来的几个囚徒，他连头都没抬。
 
@@ -6523,11 +6504,11 @@ Sir Henry laughed. “That is more or less true. It is not my fault, but it is t
 
 “您是这样的变了，先生。从前您清楚自己在做什么。您对自个儿拿得准。”
 
-“正是如此，”另一个插话道。“如今您不知道了——您对自个儿再也拿不准了。从前您是一个人。一个人，是信得过的。可如今您是好几条命了。我们若信了您当中的一条，就得提心吊胆地防着另外几条。”
+“正是如此，”另一个插话道。“如今您不知道了——您对自个儿再也拿不准了。从前您是一个人。一个人，是信得过的。可如今您是好几个人了。我们若信了您当中的一个，就得提心吊胆地防着另外几个。”
 
 亨利·摩根爵士笑了起来。“这话多少是真的。这不是我的过错，可它确实是真的。文明会把一个人格剖成几瓣，谁不肯被剖，谁就得沉下去。”
 
-“多亏了咱们的『母亲』，我们早把文明忘光了，”安托万（Antoine）狠狠地嘟囔道。
+“多亏了咱们的‘母亲’，我们早把文明忘光了，”安托万（Antoine）狠狠地嘟囔道。
 
 “真可惜，要把你们绞死。”
 
@@ -6551,7 +6532,7 @@ Sir Henry laughed. “That is more or less true. It is not my fault, but it is t
 
 “可您对朋友的职责呢，先生——对那些与您并肩执戈、与您血肉相连的人……”
 
-“听着，另一位勃艮第人；世上有两种职责，你若还记得你的法兰西，便该晓得这个。你方才说的是其中一种，而且是较弱的一种。另一种，那桩了不得的大职责——那桩不容人视而不见的职责——大可称之为『体统之责』。我绞死你们，并非因为你们是海盗，而是因为别人指望我绞死海盗。我为你们难过。我倒想往你们牢房的口袋里各塞一把锯子，可我不能。只要我照着别人指望我做的去做，我便能保住这法官的位子。一旦我变了——无论为了什么由头——我自己说不定就要被绞死。”
+“听着，另一位勃艮第人；世上有两种职责，你若还记得你的法兰西，便该晓得这个。你方才说的是其中一种，而且是较弱的一种。另一种，那桩了不得的大职责——那桩不容人视而不见的职责——大可称之为‘体统之责’。我绞死你们，并非因为你们是海盗，而是因为别人指望我绞死海盗。我为你们难过。我倒想让你们口袋里各揣一把锯子回牢房去，可我不能。只要我照着别人指望我做的去做，我便能保住这法官的位子。一旦我变了——无论为了什么由头——我自己说不定就要被绞死。”
 
 “是这样，先生。我记得。”他转向他那惊恐得直发抖的同伴。“你瞧，事情就是这样，埃米尔。他不愿把这话说给我们听，因为这叫他心痛。也许他正用这种法子，为某件他做过或没做到的事在惩罚自己。也许他想起了查格雷斯（Chagres），埃米尔。”
 
@@ -6593,7 +6574,7 @@ The Burgundians were whispering together.
 After they had been led out, Sir Henry sat at his bench and stared at the pearl. Then he put it in his pocket and walked into the street.
 
 ===Chinese===
-“啊，又来了那个『绞死』。我们打算什么时候受绞？什么时候都行，先生。我们不愿劳您费神，可您若执意如此——只要有那么一个闲着的人和一根闲着的绳子，什么时候都成。”安托万走近桌前。“埃米尔想献上最后一句恭维。这是一份送给尊夫人的礼物——单是它那一段来历，便足以叫它身价不菲。埃米尔把这份礼物一直珍藏到末了，靠着这件法宝，他收获了一场丰收——它当真是一件法宝，先生，千真万确。可埃米尔觉着，它当值的时日该到头了，先生。他相信，只要用上这个法子，他便能叫那从这件宝贝里源源涌出的一连串事件，就此打住。而不幸的是，埃米尔往后再也用不着它了。埃米尔亲吻摩根夫人的手——献上他的敬意与庄重的问候。”他把一颗玫瑰色的珍珠丢在桌上，随即迅速转身走开。
+“啊，又来了那个‘绞死’。我们打算什么时候受绞？什么时候都行，先生。我们不愿劳您费神，可您若执意如此——只要有那么一个闲着的人和一根闲着的绳子，什么时候都成。”安托万走近桌前。“埃米尔想献上最后一句恭维。这是一份送给尊夫人的礼物——单是它那一段来历，便足以叫它身价不菲。埃米尔把这份礼物一直珍藏到末了，靠着这件法宝，他收获了一场丰收——它当真是一件法宝，先生，千真万确。可埃米尔觉着，它当值的时日该到头了，先生。他相信，只要用上这个法子，他便能叫那从这件宝贝里源源涌出的一连串事件，就此打住。而不幸的是，埃米尔往后再也用不着它了。埃米尔亲吻摩根夫人的手——献上他的敬意与庄重的问候。”他把一颗玫瑰色的珍珠丢在桌上，随即迅速转身走开。
 
 两人被押出去之后，亨利·摩根爵士坐在席上，凝视着那颗珍珠。然后他把它揣进口袋，走上了街头。
 
@@ -6706,7 +6687,7 @@ Sir Henry was staring at the ceiling. For an hour he had been puzzled with this 
 “Yes, he will die unless God intervenes. Only God can be sure of his patients.”
 
 ===Chinese===
-亨利·摩根爵士躺在一张硕大无朋的床上；那床宽阔得不得了，被底下的他的身躯，仿佛一条白雪覆盖的山脉，隔开两片辽阔的平原。四壁之上，他那些祖先亮闪闪的眼睛正端详着他。他们脸上挂着一种窃笑，分明在说：“啊，不错！是位爵士，这当然——可你那爵士头衔是怎么买来的，我们心里有数。”屋里的空气又沉、又稠、又热。一个人行将就木的屋子里，那空气向来是这个样子的。
+亨利·摩根爵士躺在一张硕大无朋的床上；那床宽阔得不得了，他在被子底下的身躯，仿佛一条白雪覆盖的山脉，隔开两片辽阔的平原。四壁之上，他那些祖先亮闪闪的眼睛正端详着他。他们脸上挂着一种窃笑，分明在说：“啊，不错！是位爵士，这当然——可你那爵士头衔是怎么买来的，我们心里有数。”屋里的空气又沉、又稠、又热。一个人行将就木的屋子里，那空气向来是这个样子的。
 
 亨利·摩根爵士正盯着天花板看。整整一个钟头，他都对这神秘的天花板感到困惑。它中间竟没有任何支撑。它为什么不塌下来呢？时候已经不早了。他身边的人都默不作声，蹑手蹑脚地走动，装作鬼魂的样子——他想。他们是在设法叫他相信，他已经死了。他闭上眼睛。他太疲倦、或太无所谓了，连睁都懒得睁着。他听见大夫走进来，又感觉到大夫在诊他的脉。随后，那洪亮而笃定的嗓音轰然响起：
 
@@ -6778,11 +6759,11 @@ Henry felt the warm fingers of the Vicar creep to his wrist and begin a stroking
 The Vicar was embarrassed. “Well, Panama was a patriotic conquest. The King approved. Besides, the people were Papists.”
 
 ===Chinese===
-忽然间，亨利记起了童年里的一个时刻。他正被一阵耳痛折磨着，母亲把他抱在怀里。她用指尖轻轻摩挲他的手腕。“这都是无稽之谈，”她正说着。他记得她说话的语气。“这都是无稽之谈。上帝即是爱。他不会让小男孩受苦的。现在跟着我念——『耶和华是我的牧者。我必不至缺乏。』”那口吻，仿佛她在喂他服一剂药。换一种场合，她也会用同样的口吻吩咐：“来，把这药油喝了！”
+忽然间，亨利记起了童年里的一个时刻。他正被一阵耳痛折磨着，母亲把他抱在怀里。她用指尖轻轻摩挲他的手腕。“这都是无稽之谈，”她正说着。他记得她说话的语气。“这都是无稽之谈。上帝即是爱。他不会让小男孩受苦的。现在跟着我念——‘耶和华是我的牧者。我必不至缺乏。’”那口吻，仿佛她在喂他服一剂药。换一种场合，她也会用同样的口吻吩咐：“来，把这药油喝了！”
 
 亨利觉出牧师温热的手指攀上他的手腕，开始一种摩挲的动作。
 
-“『耶和华是我的牧者。我必不至缺乏，’”亨利睡意朦胧地拖长声调念着，“『他使我躺卧在青草地上——’”那摩挲还在继续，却粗暴了些。牧师的声音变得愈发洪亮、威严起来。仿佛教会经过多年耐心的等候，到底把亨利·摩根攥进了手心。那声音里有一种近乎得意洋洋的东西。
+“‘耶和华是我的牧者。我必不至缺乏，’”亨利睡意朦胧地拖长声调念着，“‘他使我躺卧在青草地上——’”那摩挲还在继续，却粗暴了些。牧师的声音变得愈发洪亮、威严起来。仿佛教会经过多年耐心的等候，到底把亨利·摩根攥进了手心。那声音里有一种近乎得意洋洋的东西。
 
 “你可曾忏悔你的罪，亨利·摩根爵士？”
 
@@ -6810,7 +6791,7 @@ He realized, then, that he had not been talking at all. It was difficult to talk
 
 这时他才意识到，自己其实压根儿没开口。说话是困难的。他的舌头已变得慵懒而迟钝。“不曾，”他说，“我记不大清它们了。”
 
-“你须得在你心里搜寻贪婪、淫欲与怨恨。你须得把邪恶心从你心里驱逐出去。”
+“你须得在你心里搜寻贪婪、淫欲与怨恨。你须得把邪恶从你心里驱逐出去。”
 
 “可是，先生，我不记得自己曾有过哪一回是存心作恶的。我做过一些事后看来邪恶的事，可我做它们的时候，心里总还惦着某个相当不坏的目的。”他又一次意识到，自己其实并没有真在说话。
 
@@ -6840,7 +6821,7 @@ He heard the Vicar’s voice again; but, though the warm hand still stroked his 
 
 “您宁愿做个异端而死吗，亨利·摩根爵士？您不怕死吗？”
 
-“我太疲倦了，先生，或者太懒了，懒得去考虑什么异端不异端的问题。而我也并不怕死。我见过许多暴力，凡我钦佩的人，没有一个怕死的，怕的不过是『死的过程』罢了。您瞧，先生，死是一桩关乎心智的事，而『死的过程』则是纯粹的痛。而我这场死，就目下而言，倒是十分惬意的。不，先生；我连『死的过程』也不怕。它很舒适，要是能让我独自待着，它还会很安静。这感觉，仿佛我在一场巨大的劳顿之后，即将睡去。”
+“我太疲倦了，先生，或者太懒了，懒得去考虑什么异端不异端的问题。而我也并不怕死。我见过许多暴力，凡我钦佩的人，没有一个怕死的，怕的不过是‘死的过程’罢了。您瞧，先生，死是一桩关乎心智的事，而‘死的过程’则是纯粹的痛。而我这场死，就目下而言，倒是十分惬意的。不，先生；我连‘死的过程’也不怕。它很舒适，要是能让我独自待着，它还会很安静。这感觉，仿佛我在一场巨大的劳顿之后，即将睡去。”
 
 他又听见了牧师的声音；可那声音，尽管那只温热的手仍在摩挲他的手腕，却来自极遥远的地方。
 
@@ -6880,7 +6861,7 @@ Slowly the knowledge grew in him that these were his deeds and his thoughts whic
 
 一个低低的、甜美的音调正流进他的意识；那是一个颤动的、丰厚的管风琴般的乐音，充盈着他，仿佛从他的脑中流出，灌满他的全身，又从他身上汹涌着漫向整个世界。他略带诧异地看见，屋子已经不见了。他正躺在一处不可测度的幽暗岩洞里，洞两侧立着一排排又粗又矮的柱子，由某种碧绿、闪烁的晶石凝成。他仍保持着半卧的姿势，而那长长的岩洞正从他身旁滑过。倏忽之间，滑动停住了。他被一些古怪的存在物围住——它们生着孩童般的身躯，鼓胀而沉重的脑袋，却没有脸。它们本该长着脸的那块皮肉，是浑然一体、毫无缝隙的。这些存在物正用干涩、粗嘎的嗓音交谈、喋喋不休。亨利纳闷：没有嘴，它们怎能说话。
 
-渐渐地，他心里生出一种认识：这些，便是他的所作所为、他的种种念头，与死亡兄弟一同活在这世上。它们每一个，从降生的一刻起，便立刻跑去与死亡兄弟同住。待他认出它们的身份，那些没有脸的小生灵便纷纷扭过身来，密密匝匝地簇拥到他的卧榻前。
+渐渐地，他心里生出一种认识：这些，便是他的所作所为、他的种种念头，正与死亡兄弟一同活着。它们每一个，从降生的一刻起，便立刻跑去与死亡兄弟同住。待他认出它们的身份，那些没有脸的小生灵便纷纷扭过身来，密密匝匝地簇拥到他的卧榻前。
 
 ===Original===
 “Why did you do me?” one cried.

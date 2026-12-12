@@ -294,9 +294,10 @@ This reference to the tall and stately mistress of the house raised a general la
 “Nonsense, Madeleine! I’m only joking. Of course I’ll go to the hotel. Only too glad to accommodate Miss Morton. Forget it, girl; I assure you I don’t mind a bit. I’ll pack up a few traps after dinner and skip down to the picturesque, if rather ostentatious, Mapleton Inn.”
 
 ===Chinese===
+
 随后两人便踱到茶几旁马德琳的座处。她正读着一封刚送到的电报，笑着向汤姆解释说，这封信要给他添点小小的麻烦。
 
-“莫顿小姐（Miss Morton）到底还是决定来参加婚礼了，”她说，“她先前写信告诉我说不来了，看样子又变了主意。我知道，这要求听着实在荒唐，可这么大一所房子，除了你住的那间，再没有多余的房间给她了。你想呀，一间卧室做了‘礼品间’，一间明天要留给斯凯勒，伴娘们又占了一间，除了我们自家的屋子，再加上宾客们已经住下的，就再没有了。我真不愿开这个口，汤姆，可你能不能搬去旅馆住？”
+“莫顿小姐（Miss Morton）到底还是决定来参加婚礼了，”她说，“她先前写信告诉我说不来了，看样子又变了主意。我知道，这要求听着实在荒唐，可这么大一所房子，除了你住的那间，再没有多余的房间给她了。你想呀，一间卧室做了‘存放贺礼的屋子’，一间明天要留给斯凯勒，伴娘们又占了一间，除了我们自家的屋子，再加上宾客们已经住下的，就再没有了。我真不愿开这个口，汤姆，可你能不能搬去旅馆住？”
 
 “没问题，亲爱的玛迪；乐意效劳。只可惜啊，你自主张罗待客的最后一天，偏要把我扫地出门。明天那位气派十足的大领主就要成为这里的主人了，我那怯生生的小马德琳，可就再不能自己说了算喽。”
 
@@ -450,11 +451,12 @@ As Fessenden watched Madeleine, she changed swiftly from a perturbed, troubled g
 “I didn’t come exactly out of kindness,” said Miss Morton, “but because I desired to come. I hope you are quite well. Will you give me some tea?”
 
 ===Chinese===
+
 “您认识多萝西·伯特（Dorothy Burt）吗？”马德琳终于脱口而出，仿佛这话是被硬生生从她嘴里挤出来的。
 
 “不认识，”费森登愕然道，“这个名字我从来没有听见过。她是谁？”
 
-“嘘！她什么也不是——比什么都不是还不如。往后别再向我提起她——对任何人也别提。啊，莫顿小姐来了。”
+“嘘！她谁也不是——连无名小卒都算不上。往后别再向我提起她——对任何人也别提。啊，莫顿小姐来了。”
 
 费森登眼看着马德琳霎时间换了一个人：方才还是心绪烦乱的姑娘，转眼已是谦和有礼、圆熟周到的女主人。
 
@@ -656,11 +658,12 @@ Cicely, as if impelled by an unseen force, slowly turned and followed Marie’s 
 
 What they saw was Madeleine Van Norman, seated in a chair at the library table. Her right arm was on the table, and her head, which had fallen to one side, was supported by her right shoulder. Her eyes were partly closed, and her lips were parted, and the position of the rigid figure left no need for further evidence that this was not a natural sleep.
 ===Chinese===
+
 有那么一瞬，西塞莉直勾勾地瞪着这个男人。两人四目相接，目光仿佛凝在了一处，都一动不动地站着，如中了定身咒一般。
 
 这一僵局被玛丽打破了——这位马德琳的法国贴身女仆披着一件匆匆套上的晨衣，一路奔下楼来。
 
-“Mon Dieu!”她叫道，“Ou est Mademoiselle?”
+“Mon Dieu！（天哪！）”她叫道，“Où est Mademoiselle？（小姐在哪儿？）”
 
 卡尔顿猛然一惊，从西塞莉身上转过脸来，脸上仍是那副茫然的神情，朝书房宽敞的门口摆了摆手，示意玛丽过去。那姑娘朝门槛才跨出一步，便一声尖叫，顿住脚，再也不敢向前。
 
@@ -835,6 +838,7 @@ Miss Morton handed the paper to the housekeeper without a word, while the doctor
 
 “I did,” said Schuyler Carleton, stepping forward. His face was almost as white as the dead girl’s, and he was scarcely able to make his voice heard. “I came in with a latchkey, and found her here, just as you see her now.”
 ===Chinese===
+
 “让我瞧瞧，”马卡姆太太说，语气坚决，却又不免带着怯意。“比起一位外人来，我总该比谁都更熟悉马德琳的字迹。”
 
 莫顿小姐一言不发，把纸条递给管家；医生等在一旁，暗自纳罕，这两位妇人之间怎么仿佛如此隔膜不睦。
@@ -843,7 +847,7 @@ Miss Morton handed the paper to the housekeeper without a word, while the doctor
 
 “那么我想，她是自杀的了，可怜的姑娘，”医生说。“她想必真是绝望到了极点，因为能把钢刃刺得这样深，那用力是相当猛的。是谁最先在这里发现她的？”
 
-“是我，”斯凯勒·卡尔顿应道，跨步上前。他的脸色几乎同那死去的姑娘一样惨白，勉强才把声音发出来。“我用自备的钥匙开了门进来，就发现她在这儿，正像您现在看到的这样。”
+“是我，”斯凯勒·卡尔顿应道，跨步上前。他的脸色几乎同那死去的姑娘一样惨白，勉强才把声音发出来。“我用弹簧锁钥匙开了门进来，就发现她在这儿，正像您现在看到的这样。”
 
 ===Original===
 As Carleton spoke Cicely Dupuy stared at him with that curious expression that seemed to show something more than grief and horror. Her emotional bewilderment was not surprising in view of the awful situation, but her look was a strange one, and for some reason it greatly disconcerted the man.
@@ -1149,11 +1153,12 @@ Mr. Hunt chose to take a seat in the hall, just outside the library door, and t
 And now Doctor Hills had occasion to add another puzzling condition to those that had already confronted him.
 
 ===Chinese===
+
 “这个防备很明智，马卡姆太太，”希尔斯医生说，“那么你为什么离开岗位呢，伙计？”
 
 “管家把出的事告诉了我，我想楼下或许用得着我。下来问询之前，我已托管家代为看守那间屋子。”
 
-“你想得很周到。”希尔斯医生点头称许道，“虽说多半用不着，今夜过去之前，也难说有没有借重你的地方。我正等着县医生伦纳德过来，他不来，我什么都不能做。眼下楼上那间屋子想必看守妥当，你不如就在这儿坐下等几分钟。”
+“你想得很周到。”希尔斯医生点头称许道，“虽说多半用不着，今夜过去之前，也难说有没有借重你的地方。我正等着县医生——伦纳德医生过来，他不来，我什么都不能做。眼下楼上那间屋子想必看守妥当，你不如就在这儿坐下等几分钟。”
 
 亨特先生却在门厅里拣了个座，正对着书房门外坐下了，于是又给这群静静等候的人平添了一分肃穆的气象。
 
@@ -1307,13 +1312,14 @@ At these thoughts Kitty’s tears began to flow afresh, and Molly, who was alrea
 “There, there,” said Mrs. Markham, gently patting Molly’s shoulder. “Don’t cry so, dearie. It can’t do any good, and you’ll just make yourself ill.”
 
 ===Chinese===
+
 莫顿小姐径直回自己房里，掩上了房门——这正合她的脾性。马卡姆太太却去了基蒂·弗伦奇住的屋子。莫莉·加德纳也在那儿；两个姑娘披着和服式晨衣，脸色煞白，眼里噙着泪，干坐着等候那间她们已被屏退在外的屋子里再传出什么消息。
 
 马卡姆太太把伦纳德医生的话转述给她们，基蒂却按捺不住，冲口嚷道：“马德琳绝不是自杀，绝不是！我知道她以前常拿那把匕首说这种话，可她从来不是当真的；再说，她无论如何也不可能在婚礼前夜干出这种事来。我告诉你，她不是自杀！准是哪个进来偷贺礼的讨厌强盗，把她杀了。”
 
 “基蒂，亲爱的，我倒宁愿真是这样，”马卡姆太太轻抚着激动不已的姑娘的额头，说道，“可这不可能。咱们家防贼的锁啊闩啊结实得很，哈里斯又为了咱们的安全处处严加提防。”
 
-“我不管！玛迪绝不是自杀。她不会干这种事，我太了解她了。哦，天哪！这下婚礼根本办不成了！一想到那间装点起来的屋子，还有咱们原本要给新娘布置的香闺，多可怕呀！”
+“我不管！玛迪绝不是自杀。她不会干这种事，我太了解她了。哦，天哪！这下婚礼根本办不成了！一想到那间装点起来的屋子，还有咱们原本要给新娘布置的花亭，多可怕呀！”
 
 想到这些，基蒂的眼泪重新涌了出来；莫莉本已哭得浑身发软，也跟着再度落下泪来。
 
@@ -1419,11 +1425,12 @@ This was not entirely ingenuous, for wise little Kitty quite understood her own 
 “Yes, I know it,” asserted Kitty, with a wag of her wise little head. “I tried to persuade her that no clinging rosebud could rival a tall, proud lily, but she thoroughly believed there was someone else.”
 
 ===Chinese===
+
 “你要知道，”她接着说，像是自言自语，“大家对雍容华贵的玛迪都有几分怕。她太华贵、太有女王气派了。你简直没法想象，自己能把这样的她搂在怀里疼爱！”
 
 “那还用说！”莫莉嚷道，“我只能想象自己朝她深深打躬，要不就是毕恭毕敬地吻她的手。”
 
-“对，我就是这个意思。唉，卡尔顿先生对那种拘拘束束、端着架子的相处厌倦了——至少，她认为他厌倦了。究竟怎样我自然说不上来，只是她一心认定，他另有了心上人——是个缠人依人的‘玫瑰花蕾’一路的姑娘。”
+“对，我就是这个意思。唉，卡尔顿先生对那种拘拘束束、端着架子的相处厌倦了——至少，她认为他厌倦了。究竟怎样我自然说不上来，只是她一心认定，他另有了心上人——是个‘缠人的玫瑰花蕾’一路的姑娘。”
 
 “这事你可知道？”马卡姆太太问，“我是说，你可知道玛迪是这样想的？”
 
@@ -1803,11 +1810,12 @@ Kitty thanked him with a smile, but before she could speak, Miss Morton came int
 “Murdered!” exclaimed Kitty. “I knew it! I knew she was! Who killed her?”
 
 ===Chinese===
+
 费森登露出他那种持重的微笑，只说：“这话听上去，可着手的东西不多；然而比起最扎眼的线索和证据来，我倒往往更信得过女人的直觉。”
 
 基蒂含笑向他道谢，可还没等她开口，莫顿小姐走进了房间。
 
-“真是糟透了，”这位太太劈头就说，还是那副风风火火的做派，“他们到底还是要把验尸官请来！伦纳德医生已经打发人去请了，他随时会到。可怕不可怕？要开验尸审讯了，这宅子要挤满各色人等了！”
+“真是糟透了，”这位女士劈头就说，还是那副风风火火的做派，“他们到底还是要把验尸官请来！伦纳德医生已经打发人去请了，他随时会到。可怕不可怕？要开验尸审讯了，这宅子要挤满各色人等了！”
 
 “为什么要验尸审讯？”基蒂猛地转过身，一把抓住莫顿小姐的双肘，质问道。
 
@@ -1829,6 +1837,7 @@ Kitty thanked him with a smile, but before she could speak, Miss Morton came int
 “Then, why didn’t he catch the burglar?” demanded Kitty, grasping Miss Morton’s arm, as if that lady had information that must be dragged from her by force.
 
 ===Chinese===
+
 “天哪！我不知道。”莫顿小姐叫道，被基蒂的激烈劲儿吓了一跳。“验尸官来，为的就是查明这个。”
 
 “可您心里疑心是谁干的？您总该有些想法吧！”
@@ -1839,7 +1848,7 @@ Kitty thanked him with a smile, but before she could speak, Miss Morton came int
 
 “你这孩子，说起来就没个完！谁也偷不走那些贺礼，宅里自始至终有个警察守着呢。”
 
-“那么他为什么不抓住那窃贼？”基蒂追问，一把攥住莫顿小姐的胳膊，仿佛这位太太肚里藏着什么消息，非用武力逼出来不可。
+“那么他为什么不抓住那窃贼？”基蒂追问，一把攥住莫顿小姐的胳膊，仿佛这位女士肚里藏着什么消息，非用武力逼出来不可。
 
 ===Original===
 Feeling interested in getting at the facts in the case, and thinking that he could learn little from these two excited women, Rob Fessenden turned into the hall just in time to meet Doctor Hills, who was coming from the library.
@@ -1855,7 +1864,8 @@ Instinctively, Doctor Hills liked this young man. His frank manner and pleasant,
 Neither then nor at any time, neither to Doctor Leonard himself nor to anyone else, did Doctor Hills ever mention the difference of opinion which the two men had held for so long the night before, nor did he tell how he had proved his own theory so positively that Doctor Leonard had been obliged to confess himself wrong. It was not in Doctor Hills’ nature to say “I told you so,” and, fully appreciating this, Doctor Leonard said nothing either, but threw himself into the case heart and soul in his endeavors to seek truth and justice.
 
 ===Chinese===
-罗布·费森登正有心探明案中实情，又觉得从这两位激动的女士口中间不出什么名堂，便转身进了门厅，恰好迎面碰上从书房出来的希尔斯医生。
+
+罗布·费森登正有心探明案中实情，又觉得从这两位激动的女士口中问不出什么名堂，便转身进了门厅，恰好迎面碰上从书房出来的希尔斯医生。
 
 “请容我自我引见。”他说，“我是纽约来的罗伯特·费森登，当律师的，原定在婚礼上担任伴郎。您是希尔斯医生，这个我知道。我想对您说：倘若一名业余侦探的尽心竭力，在此案中对您还有所补益，悉听您的驱策。卡尔顿先生是我的至交老友，他此刻如何牵动我的心，无须我来多说。”
 
@@ -1865,7 +1875,7 @@ Neither then nor at any time, neither to Doctor Leonard himself nor to anyone el
 
 “当然可以，我这就带您进去。在里头的是伦纳德医生，他是县医生。此人做派虽嫌粗率，却是个忠厚的老人家，凡是认定是本分的事，无不毅然去做。”
 
-无论当时，还是此后任何时候；无论对伦纳德医生本人，还是对任何旁人——希尔斯医生都绝口不提两人昨夜那场相持许久的意见分歧，也从不讲他如何把自己的见解证实得铁案如山，逼得伦纳德医生不得不自认其非。希尔斯医生天生说不出“我不是早说过么”这样的话；伦纳德医生对此心领神会，也同样一字不提，只把全副身心扑在案子上，务求查明真相、伸张公道。
+无论当时，还是此后任何时候，无论对伦纳德医生本人，还是对任何旁人——希尔斯医生都绝口不提两人昨夜那场相持许久的意见分歧，也从不讲他如何把自己的见解证实得铁案如山，逼得伦纳德医生不得不自认其非。希尔斯医生天生说不出“我不是早说过么”这样的话；伦纳德医生对此心领神会，也同样一字不提，只把全副身心扑在案子上，务求查明真相、伸张公道。
 
 ===Original===
 Fessenden and Doctor Hills entered the library, where everything was much as it had been the night before. At one time the doctors had been about to move the body to a couch, and to remove the disfigured gown, but after Doctor Leonard had been persuaded to agree with Doctor Hills’ view of the case, they had left everything untouched until the coroner should come.
@@ -2165,9 +2175,10 @@ Even with no previous reason to imagine that Carleton did not love Madeleine, th
 Doctor Hills spoke next.
 
 ===Chinese===
+
 “我听说，”验尸官说道，他的声音在满屋突如其来的寂静中显得格外清朗，“字条上的那个首字母指的是斯凯勒·卡尔顿先生。因此我必须问一问卡尔顿先生，他能否解释字条为何提及他自己。”
 
-“我不能，”斯凯勒·卡尔顿说。全靠室内一片死寂，他那压得极低的声音才让人听清。“范·诺曼小姐是我的未婚妻。我们原定今天成婚。我想，这两件事实足已证明我们之间互有爱意。这张字条，在我看来无从索解。”
+“我不能，”斯凯勒·卡尔顿说。全靠室内一片死寂，他那压得极低的声音才让人听清。“范·诺曼小姐是我的未婚妻。我们原定今天成婚。我想，这两件事实足以证明我们之间互有爱意。这张字条，在我看来无从索解。”
 
 汤姆·威拉德望着说话的人，一脸坦率的难以置信；事实上，大多数听者的脸上都写着怀疑。
 
@@ -2292,11 +2303,12 @@ Coroner Benson looked at the young man curiously. Knowing him to be a stranger i
 
 Fessenden’s words caused a decided stir among his hearers, including the coroner and the two doctors.
 ===Chinese===
-验尸官本森好奇地打量着这个年轻人。他知道此人是宅中的生客，原没指望能从他那里得到什么消息。
+
+本森验尸官好奇地打量着这个年轻人。他知道此人是宅中的生客，原没指望能从他那里得到什么消息。
 
 “尊姓大名？”他平静地问道。
 
-“我叫罗伯特·费森登，纽约人，职业是律师。我昨天来梅普尔顿，是为了在卡尔顿先生的婚礼上担任伴郎。今天早上我到这里来时，并不知道夜里出了什么事；同宅中几位成员谈过之后，我觉得有几点甚为蹊跷，忍不住想查究一番。我相信自己并没有显得多事唐突，不过我承认，我天生有点侦探的直觉。您手里拿着的那张字条，有几处特别的地方，我想提请您注意。
+“我叫罗伯特·费森登，纽约人，职业是律师。我昨天来梅普尔顿，是为了在卡尔顿先生的婚礼上担任伴郎。今天早上我到这里来时，并不知道夜里出了什么事；同宅中几位成员谈过之后，我觉得有几点甚为蹊跷，忍不住想查究一番。我相信自己并没有显得多事唐突，不过我承认，我天生有点侦探的直觉。您手里拿着的那张字条，有几处特别的地方，我想提请您注意。”
 
 费森登这话令在场的人——包括验尸官和两位医生在内——明显地起了一阵骚动。
 
@@ -2496,13 +2508,14 @@ At his question she became greatly embarrassed. She blushed and looked down, and
 
 “Afraid that they would think somebody killed Miss Van Norman, instead of that she killed herself, as she did.”
 ===Chinese===
-“可你为什么不主动说出来？你总该如何道这事非同小可。”验尸官说这话时已近乎愠怒。的确，杜皮伊小姐隐瞒了重要的消息。
+
+“可你为什么不主动说出来？你总该知道这事非同小可。”验尸官说这话时已近乎愠怒。的确，杜皮伊小姐隐瞒了重要的消息。
 
 被他这一问，她大为狼狈。她红着脸垂下头去，随即又强自摆回那副倔强的神气，没好气地迸出一句：“我害怕。”
 
 “怕什么？”
 
-“怕人家以为是别人杀了范·诺曼小姐，而不像实情那样是她自杀的。”
+“怕人家以为是别人杀了范·诺曼小姐，而不是像实情那样，认定她是自杀。”
 
 ===Original===
 “How do you know she did?”
@@ -3041,7 +3054,8 @@ Cicely pondered a moment, then she said, “I have nothing to conceal, I will te
 “But he thought she had, and he thought that paper proved it.”
 
 ===Chinese===
-“您字条上的那个 S. 指的是谁。”
+
+“您字条上的那个 S. 指的是谁？”
 
 “这个我至死也不会说。”她话音里的决绝使验尸官明白，在这一节上再强逼也是徒劳，于是他接着问下去。
 
@@ -3289,11 +3303,12 @@ This seemed indeed plausible, and the most casual observer would know that Miss 
 “Will you tell us why Miss Van Norman chose to leave you so large a bequest, when she had known you so slightly?” asked Mr. Benson.
 
 ===Chinese===
+
 “然而，昨晚惨案发生之际，您立刻摆出了宅子女主人的架势。您向仆人发号施令，执掌起管理的缰绳，仿佛早已料到这座宅子终将归您所有。”
 
 莫顿小姐登时面如土色。要是有人存心这么想，她那模样就像谎话被当场拆穿。她环顾四周，只见基蒂·弗伦奇和女仆玛丽的眼睛都紧紧盯在自己身上。这似乎叫她心慌意乱，她用断断续续、发颤的声音——近于一种哀鸣——说道：
 
-“我若是那样做了，也纯粹出于一片想帮忙的心意。马卡姆太太方才受的那场惊吓太重，整个人都垮了，实在发不出号施令。我若是那样做了，也只是存心想尽一份力罢了。”
+“我若是那样做了，也纯粹出于一片想帮忙的心意。马卡姆太太方才受的那场惊吓太重，整个人都垮了，实在无法发号施令。我若是那样做了，也只是存心想尽一份力罢了。”
 
 这话听来确也近情近理；而最漫不经心的旁观者也看得出，莫顿小姐这份“帮忙”，只有用颐指气使、独断专行的方式才行得通。
 
@@ -3391,7 +3406,7 @@ Tom’s voice broke at this point, and, feeling that his story was finished, Mr.
 
 说到此处，汤姆的声音哽住了。本森先生觉得他的话已讲完，便体贴地不再问他什么。
 
-## XI “I Decline to Say” / 十一　「我拒绝回答」
+## XI “I Decline to Say” / 十一　“我拒绝回答”
 
 ===Original===
 Schuyler Carleton was questioned next When Mr. Benson asked him to tell his story, he hesitated and finally said that he would prefer to have the coroner ask direct questions, which he would answer.
@@ -3852,9 +3867,10 @@ Fessenden looked at her thoughtfully. “I think that Hunt man testified accurat
 “Miss French, you have a logical mind, and I think you’d make a clever little detective. But you have overlooked the possibility that she was killed by someone in the house.”
 
 ===Chinese===
+
 “这话不假；可他们两个都是火爆性子。至少马德琳是。她轻易不动怒，可一旦当真发作起来，便快如闪电。卡尔顿先生动怒的模样我没见过，可我知道他也会发火，玛迪亲口同我说过。”
 “不过依我看，一刻钟终究太短，吵不出一桩致命的口角来。倘若真是卡尔顿杀的她，那他便是专为这件事而来，乃是蓄谋而为。”
-“你为什么偏要说‘倘若’是他杀的？已经证明，她不是自杀；已经证明，没有弹簧锁钥匙谁也进不了这宅子；也已经证明，案发就在十点半到十一点之间那一小时里。那么，凶手就非卡尔顿先生莫属。”
+“你为什么偏要说‘倘若’是他杀的？已经证明，她不是自杀；已经证明，没有弹簧锁钥匙谁也进不了这宅子；也已经证明，案发就在十点半到十一点半之间那一小时里。那么，凶手就非卡尔顿先生莫属。”
 “弗伦奇小姐，你的头脑条理分明，我看你准能当个机灵的小侦探。只是你漏想了一种可能：她兴许是被宅中之人所杀。”
 
 ===Original===
@@ -3918,12 +3934,13 @@ It pleased Kitty greatly to imagine she was really helping Fessenden, and she we
 “Oh, yes; she was like a beautiful Amazon. Well, she either had reason to think, or she imagined, that Schuyler pretended to love her, and was really in love with some dear little clinging rosebud.”
 
 ===Chinese===
+
 基蒂一想到自己果真在给费森登帮忙，心里说不出的欢喜，便滔滔不绝地讲下去：
 “嗳，你是知道的，玛迪心里不快活——这咱们都知道——而根子总是或多或少牵在斯凯勒身上。可婚事照样要办。只是玛迪有时会带着那么一副怅然的神情问我：男人是不是更喜欢娇小娇憨的姑娘，而不喜欢她那样高大骄傲的？”
 “那么你呢，身为一个娇小娇憨的姑娘，就答了声是？”
 “别失礼。”基蒂说着，朝他飞快地嫣然一笑。“我这份娇憨全在名字上，人是一点儿也沾不上的。再说，我也并不娇小！”
 “同范·诺曼小姐那一类型一比，你就算娇小了。”
-“哦，那是自然；她就像一位美丽的亚马逊女杰。总之，她要么有根有据地疑心，要么就是自家臆想，认定斯凯勒对她的爱全是装出来的，心里真正恋着的是哪个娇小可人、缠人依人的玫瑰花蕾。”
+“哦，那是自然；她就像一位美丽的亚马逊女杰。总之，她要么有根有据地疑心，要么就是自家臆想，认定斯凯勒对她的爱全是装出来的，心里真正恋着的是哪个娇小可人、缠人的玫瑰花蕾。”
 
 ===Original===
 “Clinging rosebud! What an absurd expression! And yet﻿—by Jove!﻿—it just fits her! And Miss Van Norman said to me﻿—oh, I say, Miss French, don’t you know who the rosebud is?”
@@ -3995,8 +4012,9 @@ Fessenden thought.
 “Did she say that! Then, of course, it was only so that Schuyler should never see the Burt girl again. Poor, dear Maddy; she was so proud, and so self-contained. But how she must have suffered! You see, she knew Schuyler admired her, and respected her and all that, and she must have thought that, once removed from the presence of the rosebud girl, he would forget her.”
 
 ===Chinese===
+
 “她说了什么？”
-“说来像是辜负人家的私房话，其实不然，因为我们必须查明这话究竟有无深意。她当时心绪激荡地对我说：‘你认识多萝西·伯特吗？’那时候我还没见过伯特小姐，连听也没听说过她，便答道：‘不认识；她是谁？’‘谁也不是，’范·诺曼小姐说，‘比谁也不是还不如！往后别再向我提起她！’她的声气，比她的言语更见出悲戚，甚至愠怒，这个话头自然就此撂下了。可这不正说明，她为那姑娘悬着心么——即便算不上真正的妒忌？”
+“说来像是辜负人家的私房话，其实不然，因为我们必须查明这话究竟有无深意。她当时心绪激荡地对我说：‘你认识多萝西·伯特吗？’那时候我还没见过伯特小姐，连听也没听说过她，便答道：‘不认识；她是谁？’‘谁也不是，’范·诺曼小姐说，‘连无名小卒都算不上！往后别再向我提起她！’她的声气，比她的言语更见出悲戚，甚至愠怒，这个话头自然就此撂下了。可这不正说明，她为那姑娘悬着心么——即便算不上真正的妒忌？”
 “当然说明，”基蒂说，“我知道，一直折磨着马德琳的正是这个人。唉，这一切多么可怕啊！”
 “还有一层，”费森登说，语气里仍带着追忆，“范·诺曼小姐说过，婚礼一完她就要立刻离开梅普尔顿，从此再不回来。”
 “她真说过这话！那么不用说，那无非是要斯凯勒从此再见不着那位伯特姑娘。可怜的、亲爱的玛迪；她那么高傲，又那么矜持自守。可她心里得熬得多苦啊！你是知道的，她明白斯凯勒敬慕她、敬重她等等；可她一定在想，只要叫他远离了那位玫瑰花蕾姑娘，他就会把她忘掉了。”
@@ -4372,7 +4390,8 @@ But it troubled them; for Schuyler well knew that honor, expediency, and good ju
 And, whether or not with an ulterior motive, she had made no claim on him from the first. She had admitted her love for him, but in the same breath had avowed her appreciation of its hopelessness. Even if he hinted at a possible transfer of his allegiance, she had hushed him at once, saying it was impossible for him to do otherwise than to be true to his troth, and that he must forget her, as she should﻿—try to﻿—forget him.
 
 ===Chinese===
-可她千算万算，偏偏漏算了那个促狭的‘浪漫小鬼’——它搅乱起人的心来，是从不先问一声‘可否’的。
+
+可她千算万算，偏偏漏算了那个促狭的“浪漫小鬼”——它搅乱起人的心来，是从不先问一声“可否”的。
 
 一半缘于她自身娇俏可人的风致，一半缘于她同马德琳的雍容华贵恰成对照，多萝西·伯特就这样悄悄潜入了斯凯勒·卡尔顿的心，当初两人竟都不曾察觉；等到发觉这桩出人意料的事实，他们又并未像理所应当的那样惊惶失措。
 
@@ -4446,9 +4465,10 @@ Then Kitty’s phrase of “a clinging rosebud” came to his mind, and he reali
 The words fairly burned into Fessenden’s brain. The sudden thought set his mind whirling. *Could* she? Why, no, of course not! Absurd! Yes, but *could* she? What? That child? That baby-girl? Those tiny, rose-leaf hands! Yes, but *could* she?
 
 ===Chinese===
+
 “一个聪明过人的年轻女子，若装出一副全然不中用的样子，”他想，“背后必定藏着不便明说的目的。”想到基蒂·弗伦奇虽聪明得无可否认，却从不摆出天真少女的做派来遮掩，他心里掠过一阵莫名的小小快意。
 
-接着，基蒂那句‘缠人的玫瑰花蕾’浮上他的心头，他这才发觉，这话用来形容多萝西·伯特再贴切不过。那双楚楚动人的眼睛，那张哀恳似的弯弯小嘴，足以诱使爱她的男人去干几乎任何胆大妄为的事。
+接着，基蒂那句“缠人的玫瑰花蕾”浮上他的心头，他这才发觉，这话用来形容多萝西·伯特再贴切不过。那双楚楚动人的眼睛，那张哀恳似的弯弯小嘴，足以诱使爱她的男人去干几乎任何胆大妄为的事。
 
 “连谋杀也肯？”这念头电光石火般掠过脑际，他不由得悚然一缩。老斯凯勒或许会被弄得忘了自己的誓约；或许抵不住那种种幽微的魅力，硬不起心肠；或许会把名誉与信义一概抛向九霄云外；可是那桩可怕的罪行，他必定是决计、决计干不出来的，纵然是为了爱这位生着天使面孔的海妖。
 
@@ -4734,7 +4754,8 @@ Apparently undesirous of pursuing the gracious course he recommended, Miss Morto
 “Yes, she is,” agreed Mrs. Markham, in her serene way. “But I’m used to queer people. Richard Van Norman used to give way to the most violent bursts of temper I ever saw. Maddy and Tom are just like him. They would both fly into furious rages, though I must say they didn’t do it often, and never unless for some deep reason.”
 
 ===Chinese===
-“一点儿也不沾亲。她是理查德·范·诺曼的旧情人，那是好多年、好多年、好多年以前的事了。两人闹了一场别扭，从此谁也没有成家。当然，他一分家财也没有留给她。可就在不久之前——她叔叔去世很久之后——马德琳从几封旧信里得知了这段旧情。她那时便打定主意要寻访这位莫顿小姐，也当真寻着了，两人还通了好一阵子的信。她这次是来参加婚礼的，马德琳本有意留她小住，还打算她临走时送她一笔钱作礼。与此同时，马德琳立下了遗嘱——这事我也是今天才知道——把这座宅子和她自己所有的钱都留给了莫顿小姐。这我并不诧异，因为汤姆·威拉德家境殷实，而又没有别的继承人；我知道马德琳心里觉得，叔叔的家财理当分出一部分，用来周济他年轻时爱过的那个女子。”
+
+“一点儿也不沾亲。她是理查德·范·诺曼的旧情人，那是好多年、好多年、好多年以前的事了。两人闹了一场别扭，从此谁也没有成家。当然，他一分家财也没有留给她。可就在不久之前——她叔父去世很久之后——马德琳从几封旧信里得知了这段旧情。她那时便打定主意要寻访这位莫顿小姐，也当真寻着了，两人还通了好一阵子的信。她这次是来参加婚礼的，马德琳本有意留她小住，还打算她临走时送她一笔钱作礼。与此同时，马德琳立下了遗嘱——这事我也是今天才知道——把这座宅子和她自己所有的钱都留给了莫顿小姐。这我并不诧异，因为汤姆·威拉德家境殷实，而又没有别的继承人；我知道马德琳心里觉得，叔父的家财理当分出一部分，用来周济他年轻时爱过的那个女子。”
 
 “这么说，莫顿小姐这一层便解释明白了。”费森登说，“可这女人多么古怪啊！”
 
@@ -4862,9 +4883,10 @@ And then, to his intense satisfaction, Kitty French came into the room.
 “Ah, yes, mademoiselle; but *too* good. Miss Morton has been too kind, too sweet, to Marie! It is that which troubles me.”
 
 ===Chinese===
+
 “当然可以。”费森登说。他看得出玛丽心绪激荡，却是一片至诚。“你想说什么，就讲给我们听吧。别害怕。”
 
-“我是害怕，”玛丽说，“可我害怕的只有一个人。是那位莫顿小姐——那位外来的太太。”
+“我是害怕，”玛丽说，“可我害怕的只有一个人。是那位莫顿小姐——那位外来的女士。”
 
 “莫顿小姐？”基蒂诧异地说，“她不会伤害你的；她待你一直很好啊。”
 
@@ -4932,11 +4954,12 @@ Then Marie went uninterruptedly on.
 “This is a grave charge you bring against the lady, Marie,” said Fessenden.
 
 ===Chinese===
+
 于是玛丽便一气讲了下去。
 
-“她站到书桌跟前，先生；她急切切地翻寻文件，读了几张，又撂开几张。后来她寻着了几份，见了面上顿露满意之色，慌忙揣进了口袋。莫顿小姐是位长裙上还缝着口袋的太太。于是，把文件揣进了口袋，莫顿小姐便四下里仔细张望，自以为无人瞧见，蹑手蹑脚、悄悄地溜回了自己房里。在那里——先生，我只得凑到锁孔上偷看——她在壁炉里生起火来，把那些文件烧了。是我亲眼看见的。我本来决计不会说出去，因为那不干我的事，只是我为杜皮伊小姐害怕。如今满宅风言风语，都说她晓得有关范·诺曼小姐之死的秘密。啊，谁要想知道秘密，就该去盘问莫顿小姐。”
+“她站到书桌跟前，先生；她急切切地翻寻文件，读了几张，又撂开几张。后来她寻着了几份，见了面上顿露满意之色，慌忙揣进了口袋。莫顿小姐是位长裙上还缝着口袋的女士。于是，把文件揣进了口袋，莫顿小姐便四下里仔细张望，自以为无人瞧见，蹑手蹑脚、悄悄地溜回了自己房里。在那里——先生，我只得凑到锁孔上偷看——她在壁炉里生起火来，把那些文件烧了。是我亲眼看见的。我本来决计不会说出去，因为那不干我的事，只是我为杜皮伊小姐害怕。如今满宅风言风语，都说她晓得有关范·诺曼小姐之死的秘密。啊，谁要想知道秘密，就该去盘问莫顿小姐。”
 
-“玛丽，你对这位太太提出的，可是桩严重的指控。”费森登说。
+“玛丽，你对这位女士提出的，可是桩严重的指控。”费森登说。
 
 ===Original===
 “Yes, monsieur, but it is true.”
@@ -5775,11 +5798,12 @@ So gentle and sweet was she, that many a questioner would have dismissed her the
 “Tell us, please, Miss Burt, what you know of Mr. Carleton’s actions on the night of Miss Van Norman’s death.”
 
 ===Chinese===
+
 伯特小姐微微蹙起那对好看的眉毛，想了一想。
 
 “不知道，”她静静地答道，“我确实什么都不知道。”
 
-她这般温柔甜美，换个别个问官，当场就会把她打发过去；可本森先生指望至少捞到一星半点同斯凯勒·卡尔顿古怪行止有关的证据，便接着盘问下去。
+她这般温柔甜美，换个问官，当场就会把她打发过去；可本森先生指望至少捞到一星半点同斯凯勒·卡尔顿古怪行止有关的证据，便接着盘问下去。
 
 “伯特小姐，请你告诉我们，范·诺曼小姐身亡的那天夜里，卡尔顿先生的一举一动，你都知道些什么？”
 
@@ -6091,11 +6115,12 @@ Kitty agreed that this was a baffling situation.
 Rob put his useless clue back into his pocket with a sigh. “I’m going to give it up,” he said, “and go back to New York. I’ve stayed here in Mapleton over a week now, hoping I could be of some help to poor old Carleton; but I can’t﻿—and yet I *know* he’s innocent! Fairbanks, the detective on the case, is pleasant to work with, and I like him; but if he can’t find out anything, of course I needn’t hope to. I’d stay on, though, if I thought Carleton cared to have me. But I’m not sure he does, so I’m going back home. When are you going to New York, Kitty?”
 
 ===Chinese===
+
 “那个香口珠，或者你们管它叫什么的玩意儿，怎么样了？”她说。
 
 “当作线索，它顶不了什么用，”罗布怏怏地答道，“我拿给几个仆人看过，他们都说从来没见过这种东西。哈里斯很有把握，说来过这宅子的男宾谁也不兴用这个。前几天我装作随口一问，向卡尔顿讨一个，他说他没有，从来也没有过。另找个机会我又向威拉德讨，他也是一样的说法。准是装潢工人里头哪个掉的；那伙人瞧着满身法国气，我听说法国人就嗜好这一类小物件。”罗布一面说着，一面从口袋里掏出那颗小小的银珠，就着眼前端详。“再说，就算它真是属于哪个人的，也说明不了什么。我当时把它拾起来，只因它是客厅里唯一一件拿得动的东西。”
 
-罗布叹了口气，把这枚无用的线索放回口袋。“我打算撒手不管了，”他说，“回纽约去。我在梅普尔顿滞留至今已有一个多星期，一心盼着能帮上可怜的老卡尔顿一把；可是帮不上——然而我心里明白他是清白的！费尔班克斯，承办此案的那位侦探，同他共事倒也愉快，我也喜欢他；可他既然查不出任何名堂，我自然不必指望自己能查出来。不过，只要卡尔顿愿意我留下，我是愿意留下的。可我不敢肯定他愿意，所以我要回家了。基蒂，你几时去纽约？”
+罗布叹了口气，把这枚无用的线索放回口袋。“我打算撒手不管了，”他说，“回纽约去。我在梅普尔顿滞留至今已有一个多星期，一心盼着能帮上可怜的老卡尔顿一把；可是帮不上——然而我心里明白他是清白的！费尔班克斯（Fairbanks），承办此案的那位侦探，同他共事倒也愉快，我也喜欢他；可他既然查不出任何名堂，我自然不必指望自己能查出来。不过，只要卡尔顿愿意我留下，我是愿意留下的。可我不敢肯定他愿意，所以我要回家了。基蒂，你几时去纽约？”
 
 ===Original===
 But the girl did not answer his question. “Rob,” she said, for the intimacy between these two young people had reached the stage of first names, “I have an inspiration.”
@@ -6315,11 +6340,12 @@ Schuyler Carleton blushed. It was not the shame of a guilty man, but the embarra
 “Of course I will tell you,” he said after a moment. “I went there on an errand which I wished to keep entirely secret. There is a foolish superstition in our family that has been observed for many generations. An old reliquary which was blessed by some ancient Pope has been handed down from father to son for many generations. The superstition is that unless this ancient trinket hangs over the head of a bridegroom on his wedding day, ill fortune will follow him through life. It is part of the superstition that the reliquary must be put in place secretly, and especially without the knowledge of the bride, else its charm is broken. The whole notion is foolishness, but as my wedding was an ill-starred one, anyway, I hoped to gain happiness, if possible, by this means. Of course, I don’t think I really had any faith in the thing, but it is such an old tradition in the family that it never occurred to me not to follow it. My mother gave me the reliquary, after my father’s death, telling me the history of it. I had it with me when I was at the house in the afternoon, and I hoped to find an opportunity to fasten it up in that floral bower, unobserved. But the workmen were busy there when I came away, and I knew there would be many people about the next morning; so I decided to return late at night to do my errand. I had no thought of seeing Madeleine. There were no bright lights in the house, and the drawing-room itself was dark save for what light came in from the hall. I did go into the house, I suppose, at about quarter after eleven. I didn’t note the time, but I dare say Mr. Hunt was correct. Without glancing toward the library then, I went at once to the drawing-room and hid the reliquary among the garlands that formed the top of that bower. As I stood there, I thought over what I was about to do the next day. It seemed to me that I was doing right, and I vowed to myself to be a true and loving husband to my chosen wife. I stood there some time, thinking, and then turned to go away. As I left the room I noticed a low light in the library, and it occurred to me that if anyone should be in there it would be wiser to make my presence known. So I crossed the hall and went into the library. The rest you know. The sudden shock of seeing Madeleine as she was, just as I had come from what was to have been our bridal bower, nearly unhinged my mind. I picked up the dagger, I turned on lights and rang bells, not knowing what I did. Now I have told you the truth, and if my demeanor has seemed strange, can you wonder at it in a man who experienced what I did, and then is suspected of being the criminal?”
 
 ===Chinese===
+
 “别去管它们在你眼里像什么，老兄；在我看来它们并不是那么回事。现在我要动手办事了。第一件，方才说过了，你得对我坦白。你走进书房之前，在范·诺曼宅子里做的是什么？”
 
 斯凯勒·卡尔顿红了脸。那不是有罪之人良心上的羞惭，而是一个私衷被人窥破之人的窘迫。
 
-“我自然愿意告诉你，”他停了停才说，“我去那里，是为办一桩我想守口如瓶的事。我们家有一桩愚妄的迷信，已经奉行了许多代。有一只古老的圣物盒，受过某一位古代教皇的祝圣，由父传子，一代一代传了许多世。迷信的说法是，新郎成婚那天，头上若不悬挂这件古老的物件，一生都要厄运缠身。这迷信还有一层讲究：圣物盒必须悄悄安放，尤其不能让新娘知道，否则灵验便破了。整套想法愚不可及，可我的婚礼横竖已是不祥之局，我便指望借这个法子，若能求得几分幸福也好。当然，我想我其实并不真信这一套，可这是家里相沿已深的旧传统，我压根儿没想到过可以不遵。父亲故去之后，母亲把圣物盒交到我手里，给我讲了它的来历。下午在那宅子里的时候，我随身带着它，本想找个无人瞧见的机会，把它系到那座花亭的顶上去。可我离开时，工匠们正在那儿忙活，我又料定第二天一早必定人多手杂，便决定深夜再回去办这桩事。我没有想过要见马德琳。宅子里没有亮灯，客厅本身也一片漆黑，只有从大厅透进来的光。我想，我进宅子大约在十一点一刻。我没有留意时辰，不过亨特先生说的想必不差。我当时没有朝书房望一眼，径直走进客厅，把圣物盒藏进了花亭顶上那一圈花环当中。站在那儿的时候，我把明天要行的事在心里过了一遍。我觉得自己做的是对的，便暗暗立誓，要对我选定的妻子做一个忠实而深情的丈夫。我在那儿站了好一阵子，想着心事，然后转身要走。出屋的时候，我瞥见书房里有一点幽暗的灯光，心想倘若里面有人，还是让人知道我在场为妥。于是我穿过大厅，走进了书房。往后的事你都知道了。我刚离开那座本该作我们新婚花亭的地方，就看见马德琳那副模样，这猝然一击几乎叫我神志失常。我抓起那把匕首，开灯，按铃，自己做了些什么全然不知。如今实话已经都对你说了。我这举止若是显得古怪，那么，一个先遭了我那番经历、随即又被当作凶手怀疑的人，他的言行难道还值得大惊小怪么？”
+“我自然愿意告诉你，”他停了停才说，“我去那里，是为办一桩我想守口如瓶的事。我们家有一桩愚妄的迷信，已经奉行了许多代。有一只古老的圣物盒（reliquary），受过某一位古代教皇的祝圣，由父传子，一代一代传了许多世。迷信的说法是，新郎成婚那天，头上若不悬挂这件古老的物件，一生都要厄运缠身。这迷信还有一层讲究：圣物盒必须悄悄安放，尤其不能让新娘知道，否则灵验便破了。整套想法愚不可及，可我的婚礼横竖已是不祥之局，我便指望借这个法子，若能求得几分幸福也好。当然，我想我其实并不真信这一套，可这是家里相沿已深的旧传统，我压根儿没想到过可以不遵。父亲故去之后，母亲把圣物盒交到我手里，给我讲了它的来历。下午在那宅子里的时候，我随身带着它，本想找个无人瞧见的机会，把它系到那座花亭的顶上去。可我离开时，工匠们正在那儿忙活，我又料定第二天一早必定人多手杂，便决定深夜再回去办这桩事。我没有想过要见马德琳。宅子里没有亮灯，客厅本身也一片漆黑，只有从大厅透进来的光。我想，我进宅子大约在十一点一刻。我没有留意时辰，不过亨特先生说的想必不差。我当时没有朝书房望一眼，径直走进客厅，把圣物盒藏进了花亭顶上那一圈花环当中。站在那儿的时候，我把明天要行的事在心里过了一遍。我觉得自己做的是对的，便暗暗立誓，要对我选定的妻子做一个忠实而深情的丈夫。我在那儿站了好一阵子，想着心事，然后转身要走。出屋的时候，我瞥见书房里有一点幽暗的灯光，心想倘若里面有人，还是让人知道我在场为妥。于是我穿过大厅，走进了书房。往后的事你都知道了。我刚离开那座本该作我们新婚花亭的地方，就看见马德琳那副模样，这猝然一击几乎叫我神志失常。我抓起那把匕首，开灯，按铃，自己做了些什么全然不知。如今实话已经都对你说了。我这举止若是显得古怪，那么，一个先遭了我那番经历、随即又被当作凶手怀疑的人，他的言行难道还值得大惊小怪么？”
 
 ===Original===
 “Indeed, no,” said Fessenden, grasping his friend’s hand in sincere sympathy. “It was a terrible experience, and the injustice of the suspicion resting on you makes it a hundredfold more horrible.”
@@ -6375,7 +6401,7 @@ It was, therefore, greatly to his satisfaction when Carleton himself led up to i
 
 “这我倒赞成；不过就我对范·诺曼小姐性情的点滴了解来判断，她是个极易被刺恼、回敬起来也快的人。”
 
-“是啊，她就是那样；我们俩都太容易动气，不过说到底，病根还在我们之间没有真心相托。唉，那天我回到家，一肚子气，方才已经说了。多萝西却是那样——那样不同于马德琳，那样温柔可亲，没有半点斗嘴怄气，也没有半句讥诮，我头一回觉得，自己似乎不该娶一个我不爱的女人。吃晚饭的时候，还有入夜那一阵，这念头一直在我心里盘旋。后来你同母亲离开了，我请多萝西到花园里去散一小会儿步。起初她不肯——我想这孩子是有点怕我会说出什么来——可我心里翻江倒海，一个字也没有露。不过我明白，她知道我爱她，也知道——她也中意我。我从前就疑心她有情意，却从没有哪一刻像这样确凿——这层自知，彻底把我击垮了。我唐突而近乎冷淡地道了晚安，便走进书房，独自把这场心里的仗打完。末了我认定，我的本分在马德琳身上。我承认，我一度发疯似的想去见她，哪怕到了那最后一刻，也求她解除我的婚约；转念又想，那会掀起多大的风波，于是我知道，即便多萝西同我两人一同受苦，事情如何了结，仍是马德琳的权利。主意既定，我便去实行先前的心愿，带着那只圣物盒（reliquary）到范·诺曼家去。那时天已经很晚，我原不指望见到马德琳，可是——罗布，这就是我的招认——一路走去，我心里仍存着一缕侥幸：倘若真见到马德琳，我就把实话告诉她，任凭她大发慈悲还我自由。也正是这一点负疚的心事——我这桩可耻的软弱——加深了我见到她横在书房里那副情形时的惊骇与恐怖。我读了那张可怕的字条——当时我自然认定她是自寻短见，又害怕她之所以如此，是因为看穿了我的虚伪与负心。这叫我觉得自己简直就是杀害她的凶手，同亲手捅下那一刀没有两样。”
+“是啊，她就是那样；我们俩都太容易动气，不过说到底，病根还在我们之间没有真心相托。唉，那天我回到家，一肚子气，方才已经说了。多萝西却是那样——那样不同于马德琳，那样温柔可亲，没有半点斗嘴怄气，也没有半句讥诮，我头一回觉得，自己似乎不该娶一个我不爱的女人。吃晚饭的时候，还有入夜那一阵，这念头一直在我心里盘旋。后来你同母亲离开了，我请多萝西到花园里去散一小会儿步。起初她不肯——我想这孩子是有点怕我会说出什么来——可我心里翻江倒海，一个字也没有露。不过我明白，她知道我爱她，也知道——她也中意我。我从前就疑心她有情意，却从没有哪一刻像这样确凿——这层自知，彻底把我击垮了。我唐突而近乎冷淡地道了晚安，便走进书房，独自把这场心里的仗打完。末了我认定，我的本分在马德琳身上。我承认，我一度发疯似的想去见她，哪怕到了那最后一刻，也求她解除我的婚约；转念又想，那会掀起多大的风波，于是我知道，即便多萝西同我两人一同受苦，事情如何了结，仍是马德琳的权利。主意既定，我便去实行先前的心愿，带着那只圣物盒到范·诺曼家去。那时天已经很晚，我原不指望见到马德琳，可是——罗布，这就是我的招认——一路走去，我心里仍存着一缕侥幸：倘若真见到马德琳，我就把实话告诉她，任凭她大发慈悲还我自由。也正是这一点负疚的心事——我这桩可耻的软弱——加深了我见到她横在书房里那副情形时的惊骇与恐怖。我读了那张可怕的字条——当时我自然认定她是自寻短见，又害怕她之所以如此，是因为看穿了我的虚伪与负心。这叫我觉得自己简直就是杀害她的凶手，同亲手捅下那一刀没有两样。”
 
 ===Original===
 
@@ -6545,7 +6571,7 @@ Fessenden sat thinking for a long time. Surely these two men were just and even 
 
 “荒唐！绝不会有的事。嗐，我同那姑娘简直没说过几句话。”
 
-“这不要紧——事实摆在那儿。你明白的，那张字条就是她写的，上面说自己爱着 S.，而 S. 不爱她。那个首字母指的正是你。西塞莉既有这一段痴情无望的系恋，自然就对马德琳心怀妒忌——或者说得更确切些，是心怀怨羡。我同杜皮伊小姐谈过一次话，她泄露给自己的底细，比她自己以为的多得多；我从她没说的话里——倒不是从她说了的话里——探出来的一桩事实，便是她对你那份毫无指望的痴迷。”
+“这不要紧——事实摆在那儿。你明白的，那张字条就是她写的，上面说自己爱着 S.，而 S. 不爱她。那个首字母指的正是你。西塞莉既有这一段痴情无望的系恋，自然就对马德琳心怀妒忌——或者说得更确切些，是心怀怨羡。我同杜皮伊小姐谈过一次话，她泄露给我的底细，比她自己以为的多得多；我从她没说的话里——倒不是从她说了的话里——探出来的一桩事实，便是她对你那份毫无指望的痴迷。”
 
 “这叫人难以相信，不过你既然说确有其事，回想起来，倒有几桩小事似乎可资印证。可我怎么也不能设想，这会逼出那样绝望的结果来。”
 
@@ -6631,7 +6657,7 @@ Remembering the girl’s attitude toward Carleton, Rob could not wonder at this,
 
 ===Chinese===
 
-“这话越说越深，已经超出咱们力所能及了，”罗布说着，倏地叹了口气。“我想我有责任把这些报告给验尸官，还有费尔班克斯侦探（Detective Fairbanks），这案子官面上归他管。我原当自己喜欢侦探这一行，其实不然。它把人引向的结论太可怕了。卡尔顿，你陪我走一趟好不好？我这就去见本森先生。”
+“这话越说越深，已经超出咱们力所能及了，”罗布说着，倏地叹了口气。“我想我有责任把这些报告给验尸官，还有费尔班克斯侦探，这案子官面上归他管。我原当自己喜欢侦探这一行，其实不然。它把人引向的结论太可怕了。卡尔顿，你陪我走一趟好不好？我这就去见本森先生。”
 
 “不，我看你独自去更妥当。要记得我实际上已是个被控告的人，我的话没有多大分量。何况你是律师，把这些情由公布出来，既是你的权利，也是你的本分。只是，若非万不得已，我不愿出面指证杜皮伊小姐。”
 
@@ -6664,7 +6690,8 @@ All things concerned seemed to have taken on a new interest, and Mr. Fairbanks 
 “Of course, though,” said Mr. Fairbanks thoughtfully, “you must realize that to a disinterested observer this affair of Mr. Carleton and Miss Burt does not help to turn suspicion away from him.”
 
 ===Chinese===
-“可我不明白，”他抱怨道，“卡尔顿先生何苦那样傻，把圣物匣（reliquary）那桩事瞒起来。他当时为什么不立刻解释清楚？”
+
+“可我不明白，”他抱怨道，“卡尔顿先生何苦那样傻，把圣物盒那桩事瞒起来。他当时为什么不立刻解释清楚？”
 
 “卡尔顿是个性格奇特的人，”罗布说，“他对自己的私事讳莫如深，敏感得躲躲闪闪；又因自己清白，起初压根不怕怀疑会落到自己头上，也就觉得没有理由去讲那桩在旁人眼里不过是愚昧迷信的事。倘若真被推上法庭，他无疑会把这件事和盘托出。他反正是个怪人：极其内敛，敏感得近乎反常，天性又不坦率。可一旦洗脱了嫌疑，他就会好接近些，说不定还能在我们的追查中助一臂之力。”
 
@@ -6910,7 +6937,8 @@ He thought it over, and decided on a radical course of action.
 Instead of alighting there himself, he wrote a telegram which he had despatched from the way station to Miss Kitty French, and which ran:
 
 ===Chinese===
-可他要在中央车站迎候她的计划，被一桩意外搅了：他坐的这趟车因一处轴箱发热而误点，他得知自己到达纽约时，杜皮伊小姐早已先到了。
+
+可他要在大中央车站迎候她的计划，被一桩意外搅了：他坐的这趟车因一处轴箱发热而误点，他得知自己到达纽约时，杜皮伊小姐早已先到了。
 
 从途中某站折返原路，倒也行得通，可罗布不愿事情没办成便回梅普尔顿去。
 
@@ -7262,7 +7290,8 @@ When Fessenden returned to the Van Norman house, several people were awaiting hi
 “Well?” said Kitty impatiently.
 
 ===Chinese===
-费森登回到范·诺曼宅时，几个人正在书房里等他。莫顿小姐和基蒂·弗伦奇在那儿，验尸官本森和侦探费尔班克斯也在。
+
+费森登回到范·诺曼宅时，几个人正在书房里等他。莫顿小姐和基蒂·弗伦奇在那儿，本森验尸官和费尔班克斯侦探也在。
 
 “没赶得上吗？”罗布进屋时，基蒂问道。
 
@@ -7330,11 +7359,12 @@ Rob felt flattered that Mr. Fairbanks classed him with himself, and felt anxiou
 There was a silence, but nearly everyone in the room was thinking that surely this was the time for Tom Willard to make use of his lately inherited Van Norman money.
 
 ===Chinese===
+
 “是拿不出，”费尔班克斯先生说，“不过我这一边，可不甘心就让这案子到此为止。我想提议：我们去请一位鼎鼎大名的侦探来；凭他的经验和本事，去查明费森登先生同我力所不及的真相。”
 
 费尔班克斯先生把自己同他并称，罗布听来不免有几分受用；同时他也切盼雇请更能手的侦探这一提议能够付诸实行。
 
-“可是，”验尸官本森提出异议，“聘一位声望高的侦探，得花相当大的一笔钱，我拿不准我有权限批准这件事。”
+“可是，”本森验尸官提出异议，“聘一位声望高的侦探，得花相当大的一笔钱，我拿不准我有权限批准这件事。”
 
 屋里静了一阵，可在座的人心里几乎都在想：如今正该是汤姆·威拉德动用他新近继承的范·诺曼钱财的时候了。
 
@@ -7348,7 +7378,8 @@ At this a murmur of approval went round the room. All his hearers were at their 
 It was Carleton who suggested Fleming Stone. He did not know the man personally, but he had read and heard of the wonderful work he had done in celebrated cases all over the country.
 
 ===Chinese===
-威拉德也没有怠慢。他虽未显得过分热心，话却说得分明：验尸官本森或是费尔班克斯先生，若肯延聘他们所能物色到的最好的侦探，并容他承担随之而来的一切费用，他将是十分乐意的。
+
+威拉德也没有怠慢。他虽未显得过分热心，话却说得分明：本森验尸官或是费尔班克斯先生，若肯延聘他们所能物色到的最好的侦探，并容他承担随之而来的一切费用，他将是十分乐意的。
 
 这话一出，满屋响起一片赞许的低语。听他说话的人个个正为下一步束手无策，如今有机会把一位真正的大侦探请来办这案子，自然再欢迎不过。
 
@@ -7496,7 +7527,7 @@ Fessenden and Kitty found Miss Morton in the library, and, as they had decided b
 
 费森登同基蒂在书房里找到了莫顿小姐，两人照着事先的商定，开门见山，直奔正题。
 
-“莫顿小姐，”费森登开了口，“我想以私人身份再多盘问几句，赶在弗莱明·斯通（Fleming Stone）先生到来之前。请您费心回答几个问题，帮我一点忙，想来您不会不肯吧。”
+“莫顿小姐，”费森登开了口，“我想以私人身份再多盘问几句，赶在弗莱明·斯通先生到来之前。请您费心回答几个问题，帮我一点忙，想来您不会不肯吧。”
 
 “问吧，”莫顿小姐说，板着脸，倒并无恶意。
 
@@ -7662,7 +7693,7 @@ Dorothy Burt replied to the questions as frankly as they were put.
 
 问的人问得怎样直率，多萝西·伯特也就答得怎样直率。
 
-“费森登先生，要向您解释明白，”她说，“我得先告诉您：早在范·诺曼小姐还是他名分已定的未婚妻时，我就爱着卡尔顿先生了。这话我直截了当地对您说，一来因为它本来就是简简单单的实话，二来卡尔顿先生也嘱咐过我，您若问起，就这样告诉您。知道了这一层，您也许要吃惊：我听说范·诺曼小姐死讯的时候，我——”她抬起那双美得惊人的眼睛，直直地望着罗布——“我还当她是死在斯凯勒手里的。是啊，您大可以惊讶地望着我——我知道，我竟想他干得出那种事来，实在罪过，可是——我确实这么想过。要知道，我爱他——我也知道他爱我。他从没对我说过，连一句有负范·诺曼小姐的话也不曾露过——可我就是知道。成婚前夜的那个傍晚，就在这座玫瑰园里，我们一同在这里散步；我从他没有说出的话里——而不是他说出的话里——知道了他爱的是我，不是她。他丢下三言两语冷冰冰的话便走了，那话把他的真情形遮得严严实实，这我心里清楚得很；那一夜我再没有见到他。他先前倒是对我说过，他要到范·诺曼小姐家去；所以，等我听说那桩——那桩惨案——我由不得想，他是一时受不住什么可怕之极的冲动。哦，我不是在为自己对他那份错误的臆想辩解；我只是招认，我确实那么想过。”
+“费森登先生，要向您解释明白，”她说，“我得先告诉您：早在范·诺曼小姐还是他名分已定的未婚妻时，我就爱着卡尔顿先生了。这话我直截了当地对您说，一来因为它本来就是简简单单的实话，二来卡尔顿先生也嘱咐过我，您若问起，就这样告诉您。知道了这一层，您也许要吃惊：我听说范·诺曼小姐死讯的时候，我——”她抬起那双美得惊人的眼睛，直直地望着罗布——“我还当她是死在斯凯勒手里的。是啊，您大可以惊讶地望着我——我知道，我竟想他干得出那种事来，实在罪过，可是——我确实这么想过。要知道，我爱他——我也知道他爱我。他从没对我说过，连一句有负范·诺曼小姐的话也不曾露过——可我就是知道。成婚前夜的那个傍晚，就在这座玫瑰园里，我们一同在这里散步；我从他没有说出的话里——而不是他说出的话里——知道了他爱的是我，不是她。他丢下三言两语冷冰冰的话便走了，那话把他的真实心意遮得严严实实，这我心里清楚得很；那一夜我再没有见到他。他先前倒是对我说过，他要到范·诺曼小姐家去；所以，等我听说那桩——那桩惨案——我由不得想，他是一时受不住什么可怕之极的冲动。哦，我不是在为自己对他那份错误的臆想辩解；我只是招认，我确实那么想过。”
 
 ===Original===
 
@@ -7760,7 +7791,7 @@ When Fleming Stone, then, asked Coroner Benson to give him the main facts, it se
 
 费森登和斯凯勒·卡尔顿同众人一道用了晚餐，本森先生和费尔班克斯先生来得晚些；此刻这一群人只等斯通先生示下，便要开始陈述案情。
 
-于是，当弗莱明·斯通请验尸官本森先生把主要事实讲给他听时，这位大侦探的工作，看上去是真要开始了。
+于是，当弗莱明·斯通请本森验尸官把主要事实讲给他听时，这位大侦探的工作，看上去是真要开始了。
 
 ===Original===
 
@@ -7900,7 +7931,7 @@ The hearth and the whole fireplace were tiled, and in the floor tiling, under th
 
 “哪儿？”基蒂喊了一声，抢步上前；其余的人虽没把好奇心说出口，也都屏着气，等斯通的下一句话。
 
-炉床连同整个壁炉都铺着瓷砖；铺地的瓷砖之间，柴架底下，嵌着一块长方形的铁板，铁板开着一个椭圆形的口子，上一面铁盖盖着。铁盖装了铰链，可以掀起来向后翻倒，好把炉灰扫进滑槽里去。铁板与炉床平齐，用水泥砌进砖石里，铁盖嵌进边框，严丝合缝，几乎看不出一丝接缝来。
+炉床连同整个壁炉都铺着瓷砖；铺地的瓷砖之间，柴架底下，嵌着一块长方形的铁板，铁板开着一个椭圆形的口子，上面盖着一面铁盖。铁盖装了铰链，可以掀起来向后翻倒，好把炉灰扫进滑槽里去。铁板与炉床平齐，用水泥砌进砖石里，铁盖嵌进边框，严丝合缝，几乎看不出一丝接缝来。
 
 ===Original===
 
@@ -8182,7 +8213,7 @@ Soon after Fleming Stone rose to go. “Thank you very much,” he said politely
 
 不多时，弗莱明·斯通便起身告辞。“多谢您了，”他客客气气地说，“谢谢您这半个钟头。对了，顺便问一句，您这儿有香口珠吗？我这儿一颗也没带；抽过烟，您知道的，回女眷那边之前——”
 
-“懂，懂，我知道；不巧我手边没有。您稍等，我记得特里普那儿有。”
+“懂，懂，我知道；不巧我手边没有。您稍等，我记得特里普（Tripp）那儿有。”
 
 ===Original===
 
@@ -8268,8 +8299,6 @@ However, the interview was financially successful to Tripp, and after Mr. Stone
 
 不过这一遭见面对特里普的钱袋大有斩获；斯通先生走后，他一连翻了几个跟斗，算是对这位侦探先生表示满意。
 
----
-
 ===Original===
 
 After dinner that evening the group of the night before reassembled in the library.
@@ -8300,7 +8329,7 @@ After waiting a moment longer and hearing no objection raised, Fleming Stone pro
 
 ===Chinese===
 
-“我受验尸官本森先生之聘来到此地，为的是查明——倘若是可能的话——马德琳·范·诺曼小姐的凶手究竟是谁。凭我找到的若干确凿证据，凭我交谈过的若干可靠证人，凭我发现的若干实证，凶手是谁、罪行是怎样犯下的，我已了然于胸，绝无半点疑义。是在场的诸位都愿意让我此刻就公布我的发现呢，还是宁可我只讲给验尸官本森先生一个人听？”
+“我受本森验尸官之聘来到此地，为的是查明——倘若是可能的话——马德琳·范·诺曼小姐的凶手究竟是谁。凭我找到的若干确凿证据，凭我交谈过的若干可靠证人，凭我发现的若干实证，凶手是谁、罪行是怎样犯下的，我已了然于胸，绝无半点疑义。是在场的诸位都愿意让我此刻就公布我的发现呢，还是宁可我只讲给本森验尸官一个人听？”
 
 好几分钟没有人作声。末了，验尸官说道：“倘若在座无人表示反对，斯通先生，您就请在此地、在此刻，把您所知道的讲给我们听吧。”
 
@@ -8346,7 +8375,7 @@ Then turning and meeting Tom’s intent gaze, Fleming Stone addressed himself di
 
 满屋一阵骚动，斯凯勒·卡尔顿抢步上前，预备必要时搭一把手。可这个人并没有昏过去；他抬起惨白的脸，挺起肩膀，攥紧两拳，又把目光钉在弗莱明·斯通的眼睛上，用一种破釜沉舟的声音说：“讲下去。”
 
-“我不能不讲下去，”斯通温和地说，“我知道，诸位每一位心里都在想：威拉德先生那样的体重和腰身，要钻过壁炉里那个看上去很小的口子，简直是荒唐。可这是能够解释的。不懂门道的人，自然觉得这等事断无可能——事实上，对他也确实不可能。唯有懂得门道的人才做得来。有些行当里的人，比如工程师和司炉工，就常常不得不从同样小的洞口里挤过去。标准的锅炉人孔是椭圆的，尺寸十英寸乘十五英寸；大储罐上有许多人孔，纵横尺寸还要更小。前些时候，我曾就这个问题访问过一位工程师。他体重二百一十五磅，胸围四十二英寸。他告诉我，比起另一个体重只有一百六十磅的工人，他反倒能钻过小得多的人孔，缘故无他，只在于他懂得方法。这靠的是对大肌群的一套运使，外加一套固定的操作次序。不过眼下，方法并不打紧。事实摆在那里，任何一位工程师都能为之作证。我今天查明了，威拉德先生如今是、或者曾经是一名熟练的工程师，多年以来就在梅普尔顿本地一家大工厂里担任这个职位。至于那个致命之夜威拉德先生为何在这座宅子里，费森登先生发现的一条小小的线索，给了我们确凿无疑的证明。费森登先生第二天早晨在客厅的地板上捡到一粒香口珠。我查明，这种东西在梅普尔顿绝非人人常用；而且，眼下在场的诸位先生，没有一位有含用它的习惯。我还查明，那天夜里威拉德先生离开这里回旅馆之后，偶然在他住的那间屋里发现一小瓶这种东西。我推想，他随手抓了几粒放进口袋，从灰渣滑槽里奋力挤上来的时候，有一粒落在了地毯上。威拉德先生在梅普尔顿旅馆住的屋子在二楼，窗子开在游廊顶上，那廊顶坡度平缓，几乎斜到地面。这便给他提供了一条进出两便的现成门路；况且那天晚上十点半以后，威拉德先生拿不出不在场的证明，时间上尽容得他到这里来一趟再折回去，赶在人所共知的卡尔顿先生到达的时刻之前。”
+“我不能不讲下去，”斯通温和地说，“我知道，诸位每一位心里都在想：威拉德先生那样的体重和腰身，要钻过壁炉里那个看上去很小的口子，简直是荒唐。可这是能够解释的。不懂门道的人，自然觉得这等事断无可能——事实上，对他也确实不可能。唯有懂得门道的人才做得来。有些行当里的人，比如工程师和司炉工，就常常不得不从同样小的洞口里挤过去。标准的锅炉人孔是椭圆的，尺寸十英寸乘十五英寸；大储罐上有许多人孔，纵横尺寸还要更小。前些时候，我曾就这个问题访问过一位工程师。他体重二百一十五磅，胸围四十二英寸。他告诉我，比起另一个体重只有一百六十磅的工人，他反倒能钻过小得多的人孔，缘故无他，只在于他懂得方法。这靠的是对大肌群的一套运使，外加一套固定的操作次序。不过眼下，方法并不打紧。事实摆在那里，任何一位工程师都能为之作证。我今天查明了，威拉德先生如今是、或者曾经是一名熟练的工程师，多年以来就在梅普尔顿本地一家大工厂里担任这个职位。至于威拉德先生在那个致命之夜确曾身在这座宅子里，费森登先生发现的一条小小的线索，给了我们确凿无疑的证明。费森登先生第二天早晨在客厅的地板上捡到一粒香口珠。我查明，这种东西在梅普尔顿绝非人人常用；而且，眼下在场的诸位先生，没有一位有含用它的习惯。我还查明，那天夜里威拉德先生离开这里回旅馆之后，偶然在他住的那间屋里发现一小瓶这种东西。我推想，他随手抓了几粒放进口袋，从灰渣滑槽里奋力挤上来的时候，有一粒落在了地毯上。威拉德先生在梅普尔顿旅馆住的屋子在二楼，窗子开在游廊顶上，那廊顶坡度平缓，几乎斜到地面。这便给他提供了一条进出两便的现成门路；况且那天晚上十点半以后，威拉德先生拿不出不在场的证明，时间上尽容得他到这里来一趟再折回去，赶在人所共知的卡尔顿先生到达的时刻之前。”
 
 说着，他转过身来，正迎上汤姆凝望的目光。弗莱明·斯通径直对他开口了：“你为什么下决心杀死你的表妹，我不知道；可人确实是你杀的。”
 

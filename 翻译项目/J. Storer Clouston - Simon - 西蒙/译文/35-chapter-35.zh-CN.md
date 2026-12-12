@@ -68,7 +68,7 @@ A steady breeze was now blowing and the trees were sighing continuously. The sky
 Backwards and forwards paced the lawyer, and backwards and forwards again, but for the space of nearly an hour from his first coming out, that was everything that happened; and then at last came a tapping of the bowl and more sparks flying abroad in the wind. The procession was resumed, Simon in front, the apelike form behind; but with a greater space between them this time as the night was clearer, and now they were heading for the house. The lawyer’s steps crunched lightly on the gravel again, the front door opened and closed, and Carrington was alone in the garden.
 
 ===Chinese===
-有一阵子，卡林顿惊愕得呆立在那里，如遭石化；随后，他极其小心、全然无声地从树间挪出来，上了草皮，立时趴伏下去，手脚着地。倘若有谁在场看见，那么在接下来的五分钟里，便会目睹一支缓缓行进的两名怪旅：前头一个敦实的汉子抽着烟斗，后面跟着个什么玩意儿，活像一头大猩猩，蹑手蹑脚地跟踪着他。这一行沿着林带边缘一路迤逦，几乎到了园门跟前；随即拐了个直角，沿着花园与大路之间那道围墙边的树行列进；待到了拉塔先生地界的另一角，又拐了一个直角。西蒙此刻已走在一条僻静的小径上，两侧都是灌木；他没有继续巡行，却在小径尽头转过身，又缓缓踱了回来。一见这情形，他身后那只猿猴便蹲进一株月桂树的影子里，守候起来。
+有一阵子，卡林顿惊愕得呆立在那里，如遭石化；随后，他极其小心、全然无声地从树间挪出来，上了草皮，立时趴伏下去，手脚着地。倘若有谁在场看见，那么在接下来的五分钟里，便会目睹一支由两人组成的古怪队列缓缓行进：前头一个敦实的汉子抽着烟斗，后面跟着个什么玩意儿，活像一头大猩猩，蹑手蹑脚地跟踪着他。这一行沿着林带边缘一路迤逦，几乎到了园门跟前；随即拐了个直角，沿着花园与大路之间那道围墙边的树行列进；待到了拉塔先生地界的另一角，又拐了一个直角。西蒙此刻已走在一条僻静的小径上，两侧都是灌木；他没有继续巡行，却在小径尽头转过身，又缓缓踱了回来。一见这情形，他身后那只猿猴便蹲进一株月桂树的影子里，守候起来。
 
 这时一阵劲风正稳定地吹着，树木叹息个不停。天空也同时放晴，星星越出来越多，多到灌木后那个人的眼睛能从径头到径尾一路追随那个走动的人。风吹得那斗烟烧得飞快，不多时一阵火星纷落，表明它正被磕空；过了一两分钟，又是一根火柴闪亮，第二斗烟隐隐地红了。
 

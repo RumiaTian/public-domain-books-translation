@@ -104,9 +104,10 @@ The detective laughed, and pointed to a board on which names were printed.
 At that moment the unmistakable sounds of girlish laughter came down the staircase. Two girls seemed to be laughing﻿—presently masculine laughter mingled with the lighter feminine.
 
 ===Chinese===
+
 侦探笑了起来，指了指一块印着姓名的牌子。
 
-“眼下我们什么都还不知道，先生，”他说，“只知道布雷顿先生在四楼。由此我断定，他吃完饭还没多大工夫。”
+“眼下我们什么都还不知道，先生，”他说，“只知道布雷顿先生在四楼。由此我断定，他吃完出师宴取得执业资格也没多久。”
 
 “哦，他年轻——相当年轻，”斯帕戈说，“依我看他二十四岁上下。我跟他只是——”
 

@@ -313,11 +313,11 @@ IV
 
 “There were fish in the rivers of Eirè, there were animals in her coverts. Wild and shy and monstrous creatures ranged in her plains and forests. Creatures that one could see through and walk through. Long we lived in ease, and we saw new animals grow﻿—the bear, the wolf, the badger, the deer, and the boar.
 ===Chinese===
-“他乘船来到爱尔兰。随他同来的有二十四名男子、二十四名女子。但在那之前，从没有人到过爱尔兰；在世界的西部，还没有一个人类居住或走动。我们从海上朝爱尔兰驶近时，那片国土望去就像一座没有尽头的森林。目光所及，无论朝哪个方向，全是树；树间传出飞鸟不歇的歌唱。阳光温暖而绚美，照临整个大地，使得我们那看腻了海的眼睛、听怕了风的耳朵，只觉得仿佛正驶向乐园。
+“他乘船来到爱尔兰。随他同来的有二十四名男子、二十四名女子。但在那之前，从没有人到过爱尔兰；在世界的西部，还没有一个人类居住或走动。我们从海上朝爱尔兰驶近时，那片国土望去就像一座没有尽头的森林。目光所及，无论朝哪个方向，全是树；树间传出飞鸟不歇的歌唱。阳光温暖而绚美，照临整个大地，使得我们那看腻了海的眼睛、听怕了风的耳朵，只觉得仿佛正驶向乐园。”
 
-“我们上了岸，听见水声隆隆，幽幽地穿过森林的黑暗。循着水声，我们来到一片林间空地，那里阳光照临，土地温热；帕索隆便带着他的二十四对男女在那里歇脚，造起一座城，立起一份生计。
+“我们上了岸，听见水声隆隆，幽幽地穿过森林的黑暗。循着水声，我们来到一片林间空地，那里阳光照临，土地温热；帕索隆便带着他的二十四对男女在那里歇脚，造起一座城，立起一份生计。”
 
-“埃雷（Eirè）的河里有鱼，林莽里有兽。野的、怯的、怪模怪样的生灵，在她的平原和森林间游荡。有些生灵，人能看穿它们，也能从它们身体里走过去。我们长长久久过着安逸的日子，眼见新的兽类渐渐长成——熊、狼、獾、鹿，还有野猪。
+“埃雷（Eirè）的河里有鱼，林莽里有兽。野的、怯的、怪模怪样的生灵，在她的平原和森林间游荡。有些生灵，人能看穿它们，也能从它们身体里走过去。我们长长久久过着安逸的日子，眼见新的兽类渐渐长成——熊、狼、獾、鹿，还有野猪。”
 
 ===Original===
 “Partholon’s people increased until from twenty-four couples there came five thousand people, who lived in amity and contentment although they had no wits.”
@@ -364,7 +364,7 @@ V
 
 “讲下去，亲爱的，”芬尼安喃喃道。
 
-“我孤身一人，”图安说，“我孤身一人到这般地步：连我自己的影子都叫我害怕。我孤身一人到这般地步：一只飞鸟掠空的声响，或是一根露水浸透的枝条吱呀一响，都能把我抽赶进藏身之地，像受惊的兔子窜回洞里。
+“我孤身一人，”图安说，“我孤身一人到这般地步：连我自己的影子都叫我害怕。我孤身一人到这般地步：一只飞鸟掠空的声响，或是一根露水浸透的枝条吱呀一响，都能把我抽赶进藏身之地，像受惊的兔子窜回洞里。”
 
 ===Original===
 “The creatures of the forest scented me and knew I was alone. They stole with silken pad behind my back and snarled when I faced them; the long, grey wolves with hanging tongues and staring eyes chased me to my cleft rock; there was no creature so weak but it might hunt me, there was no creature so timid but it might outface me. And so I lived for two tens of years and two years, until I knew all that a beast surmises and had forgotten all that a man had known.
@@ -373,7 +373,7 @@ V
 
 “Tell on, my beloved,” said Finnian, “you shall rest in God, dear heart.”
 ===Chinese===
-“林中的生灵嗅出了我，知道我孤身一人。它们踏着丝绒般的脚掌从我背后潜行，等我转身面对，便龇牙低吼；灰色的长狼垂着舌头、瞪着眼睛，把我一路追到我的石缝岩前；再弱小的生灵也能猎逐我，再胆怯的生灵也能把我吓退。就这样，我活了二十年又两年，直到我通晓了一头野兽所能通晓的一切，忘却了一个人曾经知晓的一切。
+“林中的生灵嗅出了我，知道我孤身一人。它们踏着丝绒般的脚掌从我背后潜行，等我转身面对，便龇牙低吼；灰色的长狼垂着舌头、瞪着眼睛，把我一路追到我的石缝岩前；再弱小的生灵也能猎逐我，再胆怯的生灵也能把我吓退。就这样，我活了二十年又两年，直到我通晓了一头野兽所能通晓的一切，忘却了一个人曾经知晓的一切。”
 
 “我能像任何野兽一样悄没声儿地垫步潜行；我能不知疲倦地奔跑。我能像伏在叶丛间的野猫一样无形、一样沉得住气；我能在睡梦里嗅出危险，用清醒的利爪向它扑去；我会吠、会吼、会龇牙相击、会撕会扯。”
 
@@ -390,17 +390,17 @@ V
 
 “这事我听说过，”芬尼安说。
 
-“我望见那支大船队绕过陆地时，欢喜得心直跳。我沿着陡削的悬崖一路追随，像头野山羊从一块岩石蹦上另一块岩石，而船只抢风换向、来回摆荡，寻着港口。就在那里，我俯身到一处水潭边饮水，在寒冽的水里看见了我自己。
+“我望见那支大船队绕过陆地时，欢喜得心直跳。我沿着陡削的悬崖一路追随，像头野山羊从一块岩石蹦上另一块岩石，而船只抢风换向、来回摆荡，寻着港口。就在那里，我俯身到一处水潭边饮水，在寒冽的水里看见了我自己。”
 
 ===Original===
 “I saw that I was hairy and tufty and bristled as a savage boar; that I was lean as a stripped bush; that I was greyer than a badger; withered and wrinkled like an empty sack; naked as a fish; wretched as a starving crow in winter; and on my fingers and toes there were great curving claws, so that I looked like nothing that was known, like nothing that was animal or divine. And I sat by the pool weeping my loneliness and wildness and my stern old age; and I could do no more than cry and lament between the earth and the sky, while the beasts that tracked me listened from behind the trees, or crouched among bushes to stare at me from their drowsy covert.
 ===Chinese===
-“我看见自己毛发披离、乱簇簇地倒竖，像一头蛮荒野猪；瘦得像株剥光了叶子的灌木；灰得赛过獾皮；干瘪多皱，像条空口袋；赤条条像条鱼；凄惨得像严冬里一只饿鸦；手指脚趾上生着弯弯的大爪，以至于我看上去不像任何已知之物，不像任何走兽，也不像任何神明。我坐在潭边，哭我的孤零，我的野性，我那严酷的暮年；我别无他能，只能立在天地之间啼哭哀号；而追踪我的野兽们在树后谛听，或是伏在灌木丛里，从它们惺忪的藏身处瞪视着我。
+“我看见自己毛发披离、乱簇簇地倒竖，像一头蛮荒野猪；瘦得像株剥光了叶子的灌木；灰得赛过獾皮；干瘪多皱，像条空口袋；赤条条像条鱼；凄惨得像严冬里一只饿鸦；手指脚趾上生着弯弯的大爪，以至于我看上去不像任何已知之物，不像任何走兽，也不像任何神明。我坐在潭边，哭我的孤零，我的野性，我那严酷的暮年；我别无他能，只能立在天地之间啼哭哀号；而追踪我的野兽们在树后谛听，或是伏在灌木丛里，从它们惺忪的藏身处瞪视着我。”
 
 ===Original===
 “A storm arose, and when I looked again from my tall cliff I saw that great fleet rolling as in a giant’s hand. At times they were pitched against the sky and staggered aloft, spinning gustily there like windblown leaves. Then they were hurled from these dizzy tops to the flat, moaning gulf, to the glassy, inky horror that swirled and whirled between ten waves. At times a wave leaped howling under a ship, and with a buffet dashed it into air, and chased it upwards with thunder stroke on stroke, and followed again, close as a chasing wolf, trying with hammering on hammering to beat in the wide-wombed bottom and suck out the frightened lives through one black gape. A wave fell on a ship and sunk it down with a thrust, stern as though a whole sky had tumbled at it, and the barque did not cease to go down until it crashed and sank in the sand at the bottom of the sea.
 ===Chinese===
-“风暴起来了。当我再从高崖上望去，只见那支大船队像被攥在巨人掌心里似的翻滚。它们时而被抛上天穹，在高处踉跄摇晃，像风卷的落叶似的打转；时而又从那令人目眩的绝顶被掷下去，落向平坦的、呻吟的海渊，落向那琉璃般乌黑的恐怖——它正在十重巨浪之间回旋翻搅。时而一浪嘶吼着从船底窜起，一记猛击把船拍上半空，又以雷霆之势一击连着一击向上追赶，然后再逼近，紧得像追猎的狼，一锤又一锤，要把那阔腹的船底砸穿，从一个黑洞洞的裂口把那些吓破胆的性命吸出去。一浪砸落在一条船上，狠狠一杵便将它压沉，森然如同整片天穹塌落其上；那条船一路下沉，直到撞进海底的沙里，才算了结。
+“风暴起来了。当我再从高崖上望去，只见那支大船队像被攥在巨人掌心里似的翻滚。它们时而被抛上天穹，在高处踉跄摇晃，像风卷的落叶似的打转；时而又从那令人目眩的绝顶被掷下去，落向平坦的、呻吟的海渊，落向那琉璃般乌黑的恐怖——它正在十重巨浪之间回旋翻搅。时而一浪嘶吼着从船底窜起，一记猛击把船拍上半空，又以雷霆之势一击连着一击向上追赶，然后再逼近，紧得像追猎的狼，一锤又一锤，要把那阔腹的船底砸穿，从一个黑洞洞的裂口把那些吓破胆的性命吸出去。一浪砸落在一条船上，狠狠一杵便将它压沉，森然如同整片天穹塌落其上；那条船一路下沉，直到撞进海底的沙里，才算了结。”
 
 ===Original===
 “The night came, and with it a thousand darknesses fell from the screeching sky. Not a round-eyed creature of the night might pierce an inch of that multiplied gloom. Not a creature dared creep or stand. For a great wind strode the world lashing its league-long whips in cracks of thunder, and singing to itself, now in a worldwide yell, now in an ear-dizzying hum and buzz; or with a long snarl and whine it hovered over the world searching for life to destroy.
@@ -409,9 +409,9 @@ V
 
 “Around me the trees were dragged from earth with dying groans; they leaped into the air and flew like birds. Great waves whizzed from the sea: spinning across the cliffs and hurtling to the earth in monstrous clots of foam; the very rocks came trundling and sidling and grinding among the trees; and in that rage, and in that horror of blackness I fell asleep, or I was beaten into slumber.”
 ===Chinese===
-“黑夜降临，千重黑暗随之从尖啸的天穹跌落。夜里圆眼的生灵，没有一只真能看穿那千层幽晦一寸。没有一只生灵敢爬，敢站。因为一阵巨风阔步踏过世界，甩动它数里格长的长鞭，鞭鞭炸出惊雷，且行且歌，忽而化作席卷寰宇的长嚎，忽而化作震得人耳发昏的嗡嗡营营；时而又拖长一声狺狺哀嗥，在世界之上盘旋，搜寻可供毁灭的生灵。
+“黑夜降临，千重黑暗随之从尖啸的天穹跌落。夜里圆眼的生灵，没有一只真能看穿那千层幽晦一寸。没有一只生灵敢爬，敢站。因为一阵巨风阔步踏过世界，甩动它数里格长的长鞭，鞭鞭炸出惊雷，且行且歌，忽而化作席卷寰宇的长嚎，忽而化作震得人耳发昏的嗡嗡营营；时而又拖长一声狺狺哀嗥，在世界之上盘旋，搜寻可供毁灭的生灵。”
 
-“时而，从那呜咽狂吠的海的黑暗里，传来一个声音——细得像从千万里之外抽来，却又清晰得如同贴着耳朵道出的一句密语——我便知道，那是一个溺水的人在呼喊他的上帝，他挣扎着，被浪头打成了一片寂静；那是一个嘴唇发青的女人在呼喊她的男人，她的头发绕着眉际乱抽，整个人像陀螺似的打转。
+“时而，从那呜咽狂吠的海的黑暗里，传来一个声音——细得像从千万里之外抽来，却又清晰得如同贴着耳朵道出的一句密语——我便知道，那是一个溺水的人在呼喊他的上帝，他挣扎着，被浪头打成了一片寂静；那是一个嘴唇发青的女人在呼喊她的男人，她的头发绕着眉际乱抽，整个人像陀螺似的打转。”
 
 “我四周的树木被连根从大地里拔出，发出垂死的呻吟；它们跃入空中，像鸟一样飞走了。巨浪从海上呼啸而来：旋过悬崖，化作大团大团狰狞的泡沫砸向大地；连岩石也滚着、蹭着、侧滑着，在林木间吱嘎碾磨；就在那样一场狂怒里，在那样一片黑暗的恐怖里，我睡着了——或者说，被打进了睡眠。”
 
@@ -424,27 +424,27 @@ VI
 ===Chinese===
 VI
 
-“在那里我做了个梦，梦里我看见自己变作一头牡鹿；梦里我感到一颗新的心脏在我体内搏动；梦里我弓起脖颈，绷紧了我雄健的四肢。
+“在那里我做了个梦，梦里我看见自己变作一头牡鹿；梦里我感到一颗新的心脏在我体内搏动；梦里我弓起脖颈，绷紧了我雄健的四肢。”
 
-“我从梦中醒来，我已成了我梦见的那个。
+“我从梦中醒来，我已成了我梦见的那个。”
 
 ===Original===
 “I stood a while stamping upon a rock, with my bristling head swung high, breathing through wide nostrils all the savour of the world. For I had come marvellously from decrepitude to strength. I had writhed from the bonds of age and was young again. I smelled the turf and knew for the first time how sweet that smelled. And like lightning my moving nose sniffed all things to my heart and separated them into knowledge.
 
 “Long I stood there, ringing my iron hoof on stone, and learning all things through my nose. Each breeze that came from the right hand or the left brought me a tale. A wind carried me the tang of wolf, and against that smell I stared and stamped. And on a wind there came the scent of my own kind, and at that I belled. Oh, loud and clear and sweet was the voice of the great stag. With what ease my lovely note went lilting. With what joy I heard the answering call. With what delight I bounded, bounded, bounded; light as a bird’s plume, powerful as a storm, untiring as the sea.
 ===Chinese===
-“我在一块岩石上立了片刻，蹄子踏得岩石橐橐作响，鬃毛戟张的头颅高高扬起，用张开的鼻孔呼吸世间百味。因为我竟奇迹般地从老朽回到了强壮。我从老年的束缚里挣脱出来，重新年轻了。我嗅那草皮，头一回知道它闻着这样香甜。我那灵动的鼻子快如闪电，把万物一一嗅进我的心，又把它们分辨成知识。
+“我在一块岩石上立了片刻，蹄子踏得岩石橐橐作响，鬃毛戟张的头颅高高扬起，用张开的鼻孔呼吸世间百味。因为我竟奇迹般地从老朽回到了强壮。我从老年的束缚里挣脱出来，重新年轻了。我嗅那草皮，头一回知道它闻着这样香甜。我那灵动的鼻子快如闪电，把万物一一嗅进我的心，又把它们分辨成知识。”
 
-“我久久立在那里，铁蹄在石上敲出声声清响，用我的鼻子修习万物。从右手边或左手边吹来的每一缕风，都给我捎来一个故事。一阵风送来狼的腥膻，我便对着那气味瞪眼踏蹄。又一阵风送来我同类的气息，我便引颈长鸣。啊，大牡鹿的嗓音多么嘹亮、清越、甜美。我那可爱的鸣声，起伏流转何等轻盈。听到应和的呼声时，我何等欢喜。我何等快乐地蹦跳、蹦跳、蹦跳；轻如一羽鸟毛，壮如一场风暴，不倦如大海。
+“我久久立在那里，铁蹄在石上敲出声声清响，用我的鼻子修习万物。从右手边或左手边吹来的每一缕风，都给我捎来一个故事。一阵风送来狼的腥膻，我便对着那气味瞪眼踏蹄。又一阵风送来我同类的气息，我便引颈长鸣。啊，大牡鹿的嗓音多么嘹亮、清越、甜美。我那可爱的鸣声，起伏流转何等轻盈。听到应和的呼声时，我何等欢喜。我何等快乐地蹦跳、蹦跳、蹦跳；轻如一羽鸟毛，壮如一场风暴，不倦如大海。”
 
 ===Original===
 “Here now was ease in ten-yard springings, with a swinging head, with the rise and fall of a swallow, with the curve and flow and urge of an otter of the sea. What a tingle dwelt about my heart! What a thrill spun to the lofty points of my antlers! How the world was new! How the sun was new! How the wind caressed me!
 
 “With unswerving forehead and steady eye I met all that came. The old, lone wolf leaped sideways, snarling, and slunk away. The lumbering bear swung his head of hesitations and thought again; he trotted his small red eye away with him to a nearby brake. The stags of my race fled from my rocky forehead, or were pushed back and back until their legs broke under them and I trampled them to death. I was the beloved, the well known, the leader of the herds of Ireland.
 ===Chinese===
-“此刻是何等轻快：十码一纵的腾跃，摇曳的头颅，燕子般的起落，海獭般的曲线、奔流与冲动。我心口四周住着怎样的酥麻！怎样的战栗直旋上我鹿角的高顶！世界何其簇新！太阳何其簇新！风抚爱我何等温柔！
+“此刻是何等轻快：十码一纵的腾跃，摇曳的头颅，燕子般的起落，海獭般的曲线、奔流与冲动。我心口四周住着怎样的酥麻！怎样的战栗直旋上我鹿角的高顶！世界何其簇新！太阳何其簇新！风抚爱我何等温柔！”
 
-“我以毫不闪避的额头和沉着的眼睛，迎战一切来者。那头年迈的独狼侧身一跃，狺狺低吼着，缩起身子溜了。笨重的熊摆着它那颗满是犹疑的头颅，重新想了想，便带着它那只小小的红眼睛小跑而去，躲进近旁的树丛。我族中的牡鹿，见了我那岩石般的额头纷纷奔逃，或被我一步一步顶退，直到腿在身子底下折断，被我踏死。我是被爱戴的，是众所周知的，是爱尔兰鹿群的首领。
+“我以毫不闪避的额头和沉着的眼睛，迎战一切来者。那头年迈的独狼侧身一跃，狺狺低吼着，缩起身子溜了。笨重的熊摆着它那颗满是犹疑的头颅，重新想了想，便带着它那只小小的红眼睛小跑而去，躲进近旁的树丛。我族中的牡鹿，见了我那岩石般的额头纷纷奔逃，或被我一步一步顶退，直到腿在身子底下折断，被我踏死。我是被爱戴的，是众所周知的，是爱尔兰鹿群的首领。”
 
 ===Original===
 “And at times I came back from my boundings about Eirè, for the strings of my heart were drawn to Ulster; and, standing away, my wide nose took the air, while I knew with joy, with terror, that men were blown on the wind. A proud head hung to the turf then, and the tears of memory rolled from a large, bright eye.
@@ -455,13 +455,13 @@ VI
 
 “Old age came on me there. Among these bones weariness crept into my limbs. My head grew heavy, my eyes dim, my knees jerked and trembled, and there the wolves dared chase me.
 ===Chinese===
-“有时，我在埃雷四野蹦跳够了便回来，因为我心上的弦牵向阿尔斯特；我远远立定，张开的大鼻子承着风，怀着欢喜，也怀着恐怖，知道人的气息正随风飘来。于是那颗高傲的头颅垂到了草皮上，记忆的泪水从一只大而明亮的眼睛里滚落。
+“有时，我在埃雷四野蹦跳够了便回来，因为我心上的弦牵向阿尔斯特；我远远立定，张开的大鼻子承着风，怀着欢喜，也怀着恐怖，知道人的气息正随风飘来。于是那颗高傲的头颅垂到了草皮上，记忆的泪水从一只大而明亮的眼睛里滚落。”
 
-“有时我轻手轻脚挨近，立在密叶之间，或伏在高高的长草里，凝望着人，凝望着哀伤。因为内美德和四对男女从那场凶暴的风暴里得了活命，我看着他们滋生繁衍，直到四千对男女在阳光下过活、欢笑、纵情喧闹——内美德的族人心智虽小，活力却大。他们是凶悍的战士和猎人。
+“有时我轻手轻脚挨近，立在密叶之间，或伏在高高的长草里，凝望着人，凝望着哀伤。因为内美德和四对男女从那场凶暴的风暴里得了活命，我看着他们滋生繁衍，直到四千对男女在阳光下过活、欢笑、纵情喧闹——内美德的族人心智虽小，活力却大。他们是凶悍的战士和猎人。”
 
-“可是有一回，我受不住那记忆的煎熬，又来了——这些人竟全都无影无踪：认得他们的地方一片死寂：在他们曾经走动的土地上，除了在太阳下白花花闪亮的骸骨，什么也没有留下。
+“可是有一回，我受不住那记忆的煎熬，又来了——这些人竟全都无影无踪：认得他们的地方一片死寂：在他们曾经走动的土地上，除了在太阳下白花花闪亮的骸骨，什么也没有留下。”
 
-“老年在那里追上了我。在那片骸骨之间，疲惫悄悄爬进我的四肢。我的头沉重了，眼睛昏花了，膝盖抽颤了；就在那里，狼群竟敢追起我来。
+“老年在那里追上了我。在那片骸骨之间，疲惫悄悄爬进我的四肢。我的头沉重了，眼睛昏花了，膝盖抽颤了；就在那里，狼群竟敢追起我来。”
 
 ===Original===
 “I went again to the cave that had been my home when I was an old man.
@@ -472,11 +472,11 @@ VI
 
 “ ‘Tomorrow,’ they said, ‘we will tear out your throat, and gnaw on your living haunch.’ ”
 ===Chinese===
-“我又回到那座山洞——从前我做人做到老年时的家。
+“我又回到那座山洞——从前我做人做到老年时的家。”
 
-“有一天，我悄悄出洞想抢一口草吃，因为我被狼群围得死死的。它们猛扑上来，我险些没能脱身。它们蹲在洞外，瞪着我。
+“有一天，我悄悄出洞想抢一口草吃，因为我被狼群围得死死的。它们猛扑上来，我险些没能脱身。它们蹲在洞外，瞪着我。”
 
-“我懂它们的话。它们彼此说什么、对我说什么，我全知道。可我的额头上还留着一记冲撞，蹄下还留着一记致命的踏踩。它们不敢进洞来。
+“我懂它们的话。它们彼此说什么、对我说什么，我全知道。可我的额头上还留着一记冲撞，蹄下还留着一记致命的踏踩。它们不敢进洞来。”
 
 “‘明天，’它们说，‘我们要撕开你的喉咙，啃你活生生的后腿。’”
 
@@ -493,13 +493,13 @@ VII
 ===Chinese===
 VII
 
-“于是我的灵魂升到了劫数（Doom）的高度；凡可能临到我身上的，我都存心受了，也都点头应承了。
+“于是我的灵魂升到了劫数（Doom）的高度；凡可能临到我身上的，我都存心受了，也都点头应承了。”
 
-“‘明天，’我说，‘我要走到你们中间去，去死。’听了这话，狼群欢畅地、饥饿地、迫不及待地嗥叫起来。
+“‘明天，’我说，‘我要走到你们中间去，去死。’听了这话，狼群欢畅地、饥饿地、迫不及待地嗥叫起来。”
 
-“我睡去，梦里看见自己变作一头野猪；梦里感到一颗新的心脏在我体内搏动；梦里我伸展雄健的脖颈，绷紧急切的四肢。我从梦中醒来，我已成了我梦见的那个。
+“我睡去，梦里看见自己变作一头野猪；梦里感到一颗新的心脏在我体内搏动；梦里我伸展雄健的脖颈，绷紧急切的四肢。我从梦中醒来，我已成了我梦见的那个。”
 
-“黑夜耗尽，黑暗掀起，白昼来临；洞外，狼群向我呼唤：
+“黑夜耗尽，黑暗掀起，白昼来临；洞外，狼群向我呼唤：”
 
 ===Original===
 “ ‘Come out, O Skinny Stag. Come out and die.’
@@ -508,11 +508,11 @@ VII
 
 “I took the lordship of the boars of Ireland.
 ===Chinese===
-“‘出来吧，啊，瘦骨伶仃的鹿。出来受死。’
+“‘出来吧，啊，瘦骨伶仃的鹿。出来受死。’”
 
-“而我，怀着一颗欢喜的心，从洞口探出一撮黑鬃；它们一见那蠕动的长鼻、那对弯弯的獠牙、那只凶红的眼睛，狼群便嗥叫着奔逃，你绊我倒，吓得发了狂；我在它们身后追赶——论扑跳是一头野猫，论力气是一个巨人，论凶悍是一个恶魔；一份健旺不饶人的生命的癫狂与狂喜；一个杀戮者，一个斗士，一头不容挑衅的野猪。
+“而我，怀着一颗欢喜的心，从洞口探出一撮黑鬃；它们一见那蠕动的长鼻、那对弯弯的獠牙、那只凶红的眼睛，狼群便嗥叫着奔逃，你绊我倒，吓得发了狂；我在它们身后追赶——论扑跳是一头野猫，论力气是一个巨人，论凶悍是一个恶魔；一份健旺不饶人的生命的癫狂与狂喜；一个杀戮者，一个斗士，一头不容挑衅的野猪。”
 
-“我夺得了爱尔兰野猪的霸主之位。
+“我夺得了爱尔兰野猪的霸主之位。”
 
 ===Original===
 “Wherever I looked among my tribes I saw love and obedience: whenever I appeared among the strangers they fled away. And the wolves feared me then, and the great, grim bear went bounding on heavy paws. I charged him at the head of my troop and rolled him over and over; but it is not easy to kill the bear, so deeply is his life packed under that stinking pelt. He picked himself up and ran, and was knocked down, and ran again blindly, butting into trees and stones. Not a claw did the big bear flash, not a tooth did he show, as he ran whimpering like a baby, or as he stood with my nose rammed against his mouth, snarling up into his nostrils.
@@ -523,11 +523,11 @@ VII
 
 “When the people of Partholon were gathered in counsel my voice was heard; it was sweet to all who heard it, and the words I spoke were wise. The eyes of women brightened and softened when they looked at me. They loved to hear him when he sang who now wanders in the forest with a tusky herd.”
 ===Chinese===
-“在我自己的族群中，我目光所及，皆是爱戴与服从；每逢我在生族之间现身，它们望风而逃。从此狼怕了我；那头魁伟狰狞的熊迈着沉重的脚掌蹦跳着躲开。我统领着我的队伍向它冲杀，把它翻滚了一遭又一遭；可熊是不容易杀死的，它的性命在那张恶臭的皮底下塞得太深。它爬起来就跑，被撞倒，又盲目地再跑，一头撞在树干和石头上。那大熊呜呜咽咽跑得像个小娃娃时，或是它站着不动、我的鼻子顶住它的嘴、朝它鼻孔里咆哮时，它一爪也没亮，一牙也没露。
+“在我自己的族群中，我目光所及，皆是爱戴与服从；每逢我在生族之间现身，它们望风而逃。从此狼怕了我；那头魁伟狰狞的熊迈着沉重的脚掌蹦跳着躲开。我统领着我的队伍向它冲杀，把它翻滚了一遭又一遭；可熊是不容易杀死的，它的性命在那张恶臭的皮底下塞得太深。它爬起来就跑，被撞倒，又盲目地再跑，一头撞在树干和石头上。那大熊呜呜咽咽跑得像个小娃娃时，或是它站着不动、我的鼻子顶住它的嘴、朝它鼻孔里咆哮时，它一爪也没亮，一牙也没露。”
 
-“我向一切会动的东西挑战。只除了一种生灵。因为人类又来到了爱尔兰。斯塔里亚特（Stariath）之子塞米昂（Semion）带着他的族人来了——多姆南（Domnann）人、菲尔·博尔格（Fir Bolg）人和加利乌因（Galiuin）人，都是他们的后裔。这一种，我不追；他们追我时，我便逃。
+“我向一切会动的东西挑战。只除了一种生灵。因为人类又来到了爱尔兰。斯塔里亚特（Stariath）之子塞米昂（Semion）带着他的族人来了——多姆南（Domnann）人、菲尔·博尔格（Fir Bolg）人和加利乌因（Galiuin）人，都是他们的后裔。这一种，我不追；他们追我时，我便逃。”
 
-“我常常身不由己，被那颗满怀记忆的心牵着，去看他们在田间走动做活；我辛酸地对自己的心说：
+“我常常身不由己，被那颗满怀记忆的心牵着，去看他们在田间走动做活；我辛酸地对自己的心说：”
 
 “当帕索隆的族人聚议之时，众人听得到我的声音；凡听见的人无不觉其悦耳，我讲的话句句是智慧。女人们望着我时，眼睛会发亮，会变得温柔。她们爱听他唱歌——而如今，他正带着一群长獠牙的猪猡在林中流浪。”
 
@@ -540,34 +540,34 @@ VIII
 ===Chinese===
 VIII
 
-“老年又一次追上了我。疲惫潜入我的四肢，痛楚昏昏沉沉地渗进我的心神。我回到我阿尔斯特的山洞，做了我的梦，变作了一头鹰。
+“老年又一次追上了我。疲惫潜入我的四肢，痛楚昏昏沉沉地渗进我的心神。我回到我阿尔斯特的山洞，做了我的梦，变作了一头鹰。”
 
-“我离开了地面。甘美的空气是我的王国，我明亮的眼睛一览百里。我高翔，我俯冲；我悬停不动，像一块有生命的石头，停在深渊之上；我活在欢乐里，睡在安宁里，生命的甜美，我饱尝了个够。
+“我离开了地面。甘美的空气是我的王国，我明亮的眼睛一览百里。我高翔，我俯冲；我悬停不动，像一块有生命的石头，停在深渊之上；我活在欢乐里，睡在安宁里，生命的甜美，我饱尝了个够。”
 
 ===Original===
 “During that time Beothach, the son of Iarbonel the Prophet, came to Ireland with his people, and there was a great battle between his men and the children of Semion. Long I hung over that combat, seeing every spear that hurtled, every stone that whizzed from a sling, every sword that flashed up and down, and the endless glittering of the shields. And at the end I saw that the victory was with Iarbonel. And from his people the Tuatha Dè and the Andè came, although their origin is forgotten, and learned people, because of their excellent wisdom and intelligence, say that they came from heaven.
 
 “These are the people of Faery. All these are the gods.
 ===Chinese===
-“在那段日子里，先知亚博内尔（Iarbonel）之子贝奥塔赫（Beothach）带着他的族人来到爱尔兰，他的人与塞米昂的子孙之间打了一场大仗。我久久悬在那场厮杀之上，看每一杆掷出的长枪、每一块从投石索里嗖嗖飞出的石子、每一柄上下翻闪的剑，还有盾牌无穷无尽的闪光。到最后，我看见胜利归了亚博内尔。从他族人中，衍生出达南神族（Tuatha Dè）与安德神族（Andè）——虽说他们的来历已被忘却，博学之士因其智慧卓绝、明察非凡，便说他们来自天国。
+“在那段日子里，先知亚博内尔（Iarbonel）之子贝奥塔赫（Beothach）带着他的族人来到爱尔兰，他的人与塞米昂的子孙之间打了一场大仗。我久久悬在那场厮杀之上，看每一杆掷出的长枪、每一块从投石索里嗖嗖飞出的石子、每一柄上下翻闪的剑，还有盾牌无穷无尽的闪光。到最后，我看见胜利归了亚博内尔。从他族人中，衍生出达南神族（Tuatha Dè）与安德神族（Andè）——虽说他们的来历已被忘却，博学之士因其智慧卓绝、明察非凡，便说他们来自天国。”
 
-“这些便是仙灵之族（Faery）的子民。这些全是神明。
+“这些便是仙灵之族（Faery）的子民。这些全是神明。”
 
 ===Original===
 “For long, long years I was a hawk. I knew every hill and stream; every field and glen of Ireland. I knew the shape of cliffs and coasts, and how all places looked under the sun or moon. And I was still a hawk when the sons of Mil drove the Tuatha Dè Danann under the ground, and held Ireland against arms or wizardry; and this was the coming of men and the beginning of genealogies.
 
 “Then I grew old, and in my Ulster cave close to the sea I dreamed my dream, and in it I became a salmon. The green tides of ocean rose over me and my dream, so that I drowned in the sea and did not die, for I awoke in deep waters, and I was that which I dreamed.
 ===Chinese===
-“长长久久，多少年月我是一头鹰。我认得每一座山丘、每一条溪流；爱尔兰的每一块田、每一道谷。我知道悬崖和海岸的形状，知道所有地方在日头下或月亮下是什么模样。当米尔（Mil）之子们把达南神族驱入地下，凭着武力与法术守住爱尔兰时，我依然是一头鹰；这便是人类的到来，这便是世系谱牒的发端。
+“长长久久，多少年月我是一头鹰。我认得每一座山丘、每一条溪流；爱尔兰的每一块田、每一道谷。我知道悬崖和海岸的形状，知道所有地方在日头下或月亮下是什么模样。当米尔（Mil）之子们把达南神族驱入地下，凭着武力与法术守住爱尔兰时，我依然是一头鹰；这便是人类的到来，这便是世系谱牒的发端。”
 
-“后来我老了，在我那座临海的阿尔斯特山洞里，我做了我的梦，梦里我变作一条鲑鱼。海洋的绿色潮水漫过了我和我的梦，于是我在海里溺死了，却没有死——因为我在深水里醒来，我已成了我梦见的那个。
+“后来我老了，在我那座临海的阿尔斯特山洞里，我做了我的梦，梦里我变作一条鲑鱼。海洋的绿色潮水漫过了我和我的梦，于是我在海里溺死了，却没有死——因为我在深水里醒来，我已成了我梦见的那个。”
 
 ===Original===
 “I had been a man, a stag, a boar, a bird, and now I was a fish. In all my changes I had joy and fullness of life. But in the water joy lay deeper, life pulsed deeper. For on land or air there is always something excessive and hindering; as arms that swing at the sides of a man, and which the mind must remember. The stag has legs to be tucked away for sleep, and untucked for movement; and the bird has wings that must be folded and pecked and cared for. But the fish has but one piece from his nose to his tail. He is complete, single and unencumbered. He turns in one turn, and goes up and down and round in one sole movement.
 
 “How I flew through the soft element: how I joyed in the country where there is no harshness: in the element which upholds and gives way; which caresses and lets go, and will not let you fall. For man may stumble in a furrow; the stag tumble from a cliff; the hawk, wing-weary and beaten, with darkness around him and the storm behind, may dash his brains against a tree. But the home of the salmon is his delight, and the sea guards all her creatures.”
 ===Chinese===
-“我做过人，做过牡鹿，做过野猪，做过飞鸟，如今我做了一条鱼。在我的一切变形里，我都有生命的喜悦与充盈。但在水里，喜悦沉得更深，生命搏动得更深。因为在陆上或空中，总有一样多余而碍事的东西；好比垂在人两侧、荡来荡去的那两条手臂，心思总得惦记着它们。牡鹿有四条腿，睡时得收起，动时得放开；飞鸟有翅膀，得收拢、得啄理、得照看。可鱼从鼻尖到尾梢浑然一件。它完整，单纯，无所拖累。它转身只消一转；一起、一落、一绕，全在独一的动作里。
+“我做过人，做过牡鹿，做过野猪，做过飞鸟，如今我做了一条鱼。在我的一切变形里，我都有生命的喜悦与充盈。但在水里，喜悦沉得更深，生命搏动得更深。因为在陆上或空中，总有一样多余而碍事的东西；好比垂在人两侧、荡来荡去的那两条手臂，心思总得惦记着它们。牡鹿有四条腿，睡时得收起，动时得放开；飞鸟有翅膀，得收拢、得啄理、得照看。可鱼从鼻尖到尾梢浑然一件。它完整，单纯，无所拖累。它转身只消一转；一起、一落、一绕，全在独一的动作里。”
 
 “我在那柔软的元素里飞得何等畅快：我在那没有粗粝的国度里何等欢喜：这元素托住你，又给你让路；它抚爱你，又放开手，却绝不容你跌落。因为人会在犁沟里绊倒；牡鹿会从崖头栽下去；鹰呢，翅翼困乏、饱受摧折，四围是黑暗，身后是风暴，会一头把脑子撞碎在树上。可鲑鱼的家园便是它的至乐，大海守护着她全部的孩儿。”
 
@@ -580,9 +580,9 @@ IX
 ===Chinese===
 IX
 
-“我成了鲑鱼之王，率领我的万千族众，巡行在世界的潮汐之上。我身下是碧绿与深紫的远方：头顶是碧绿与金黄的日照之域。在这一带水域，我穿行于一个琥珀的世界，我自身便是琥珀与赤金；在那一带，在澄澈湛蓝的闪光里，我屈身游动，点亮如一枚活宝石：而在又一处，穿过嵌满银纹的乌木色幽暗，我穿射生辉，是海上的奇观。
+“我成了鲑鱼之王，率领我的万千族众，巡行在世界的潮汐之上。我身下是碧绿与深紫的远方；头顶是碧绿与金黄的日照之域。在这一带水域，我穿行于一个琥珀的世界，我自身便是琥珀与赤金；在那一带，在澄澈湛蓝的闪光里，我屈身游动，点亮如一枚活宝石；而在又一处，穿过嵌满银纹的乌木色幽暗，我穿射生辉，是海上的奇观。”
 
-“我见过远海的巨怪成群隆隆滚过；见过那直到尾梢都长着牙的长而柔韧的凶物；也见过更深处——幽暗一层沉入一层的地方——大片大片青灰的盘结，卷了又舒，舒了又卷，坠入大海的陡坡与深渊，连鲑鱼也到不了那里。
+“我见过远海的巨怪成群隆隆滚过；见过那直到尾梢都长着牙的长而柔韧的凶物；也见过更深处——幽暗一层沉入一层的地方——大片大片青灰的盘结，卷了又舒，舒了又卷，坠入大海的陡坡与深渊，连鲑鱼也到不了那里。”
 
 ===Original===
 “I knew the sea. I knew the secret caves where ocean roars to ocean; the floods that are icy cold, from which the nose of a salmon leaps back as at a sting; and the warm streams in which we rocked and dozed and were carried forward without motion. I swam on the outermost rim of the great world, where nothing was but the sea and the sky and the salmon; where even the wind was silent, and the water was clear as clean grey rock.
@@ -591,11 +591,11 @@ IX
 
 “I fought my way to Ulster from the sea.
 ===Chinese===
-“我认得海。我认得那些秘密的洞窟，大洋在那里朝大洋咆哮；认得那些冰寒的洪流，鲑鱼的鼻子一碰便像被蜇了似的缩回；也认得那些暖流，我们在里面摇荡、打盹，一步不动却被载着前行。我游到过大世界最外缘的边上，那里除了海、天空和鲑鱼，一无所有；那里连风都是寂静的，水清澈得如同干净的灰岩。
+“我认得海。我认得那些秘密的洞窟，大洋在那里朝大洋咆哮；认得那些冰寒的洪流，鲑鱼的鼻子一碰便像被蜇了似的缩回；也认得那些暖流，我们在里面摇荡、打盹，一步不动却被载着前行。我游到过大世界最外缘的边上，那里除了海、天空和鲑鱼，一无所有；那里连风都是寂静的，水清澈得如同干净的灰岩。”
 
-“后来，在远离陆地的大海中央，我想起了阿尔斯特，一阵突发的、按捺不住的剧痛攫住了我：我必须回去。我掉转身，昼夜不歇地游着，不知疲倦，满心欢腾；可恐怖也在我体内醒了，一个低语传遍我的周身：我必须抵达爱尔兰，否则就死。
+“后来，在远离陆地的大海中央，我想起了阿尔斯特，一阵突发的、按捺不住的剧痛攫住了我：我必须回去。我掉转身，昼夜不歇地游着，不知疲倦，满心欢腾；可恐怖也在我体内醒了，一个低语传遍我的周身：我必须抵达爱尔兰，否则就死。”
 
-“我从海里一路奋战，游向阿尔斯特。
+“我从海里一路奋战，游向阿尔斯特。”
 
 ===Original===
 “Ah, how that end of the journey was hard! A sickness was racking in every one of my bones, a languor and weariness creeping through my every fibre and muscle. The waves held me back and held me back; the soft waters seemed to have grown hard; and it was as though I were urging through a rock as I strained towards Ulster from the sea.
@@ -604,9 +604,9 @@ IX
 
 “Only the unconquerable heart of the salmon could brave that end of toil. The sound of the rivers of Ireland racing down to the sea came to me in the last numb effort: the love of Ireland bore me up: the gods of the rivers trod to me in the white-curled breakers, so that I left the sea at long, long last; and I lay in sweet water in the curve of a crannied rock, exhausted, three parts dead, triumphant.”
 ===Chinese===
-“啊，那旅程的末段是何等艰难！一种病痛在我每一根骨头里剜绞，一种酸软与疲惫爬过我每一缕纤维与肌肉。波浪一阻再阻地拦我；柔软的水仿佛变硬了；我从海里奋力扑向阿尔斯特，就像在一块岩石里开路。
+“啊，那旅程的末段是何等艰难！一种病痛在我每一根骨头里剜绞，一种酸软与疲惫爬过我每一缕纤维与肌肉。波浪一阻再阻地拦我；柔软的水仿佛变硬了；我从海里奋力扑向阿尔斯特，就像在一块岩石里开路。”
 
-“我累成了那样！我本可以松开浑身筋骨，任自己被卷走；本可以睡去，任自己漂走、飘走，荡在那些背离了陆地、正向远方湛蓝的海水涌动、堆高、奔腾而去的灰绿色巨浪上。
+“我累成了那样！我本可以松开浑身筋骨，任自己被卷走；本可以睡去，任自己漂走、飘走，荡在那些背离了陆地、正向远方湛蓝的海水涌动、堆高、奔腾而去的灰绿色巨浪上。”
 
 “唯有鲑鱼那颗不可征服的心，才当得起那场劳顿的尽头。在最后麻木的挣动里，爱尔兰的江河奔向大海的喧声传到了我这里：对爱尔兰的爱把我托起：诸河之神踏着白沫翻卷的碎浪向我走来——于是，到最后最后，我终于离开了海；我卧在一道罅隙岩弯里的清水中，力竭了，死掉了三分，凯旋了。”
 
@@ -619,9 +619,9 @@ X
 ===Chinese===
 X
 
-“欢愉与力量又回到我身上；如今我遍历所有的内陆水路——爱尔兰的大湖，和她湍急的褐色河流。
+“欢愉与力量又回到我身上；如今我遍历所有的内陆水路——爱尔兰的大湖，和她湍急的褐色河流。”
 
-“卧在一寸深的水下晒太阳，是何等快活；或是躲在背阴的石沿下，看那些小生灵在涟漪的顶面上闪电般掠过，又是何等快活。我看见蜻蜓闪烁、疾冲、回旋，那份悬停、那份速度，任何别的有翅生灵都不识得：我看见鹰悬停、凝望、俯冲：它落得像一块坠石，却捉不住鲑鱼之王：我看见冷眼的猫沿着与水面齐平的枝条伸展身子，一心想钩起、叼起河里的生灵。我也看见了人。
+“卧在一寸深的水下晒太阳，是何等快活；或是躲在背阴的石沿下，看那些小生灵在涟漪的顶面上闪电般掠过，又是何等快活。我看见蜻蜓闪烁、疾冲、回旋，那份悬停、那份速度，任何别的有翅生灵都不识得：我看见鹰悬停、凝望、俯冲：它落得像一块坠石，却捉不住鲑鱼之王：我看见冷眼的猫沿着与水面齐平的枝条伸展身子，一心想钩起、叼起河里的生灵。我也看见了人。”
 
 ===Original===
 “They saw me also. They came to know me and look for me. They lay in wait at the waterfalls up which I leaped like a silver flash. They held out nets for me; they hid traps under leaves; they made cords of the colour of water, of the colour of weeds﻿—but this salmon had a nose that knew how a weed felt and how a string﻿—they drifted meat on a sightless string, but I knew of the hook; they thrust spears at me, and threw lances which they drew back again with a cord.
@@ -630,9 +630,9 @@ X
 
 “Every beast pursued me in the waters and along the banks; the barking, black-skinned otter came after me in lust and gust and swirl; the wild cat fished for me; the hawk and the steep-winged, spear-beaked birds dived down on me, and men crept on me with nets the width of a river, so that I got no rest. My life became a ceaseless scurry and wound and escape, a burden and anguish of watchfulness﻿—and then I was caught.”
 ===Chinese===
-“他们也看见了我。他们渐渐认得我，寻起我来。他们埋伏在我如一道银光跃上的瀑布脚下。他们朝我张网；在叶子底下藏陷阱；他们造出水色、草色的绳线——可这条鲑鱼有一只鼻子，摸得出水草是什么手感、绳线是什么手感——他们在看不见的线上漂肉饵，我却知道钩在哪里；他们朝我戳鱼叉，掷标枪，再用一根绳把标枪拽回去。
+“他们也看见了我。他们渐渐认得我，寻起我来。他们埋伏在我如一道银光跃上的瀑布脚下。他们朝我张网；在叶子底下藏陷阱；他们造出水色、草色的绳线——可这条鲑鱼有一只鼻子，摸得出水草是什么手感、绳线是什么手感——他们在看不见的线上漂肉饵，我却知道钩在哪里；他们朝我戳鱼叉，掷标枪，再用一根绳把标枪拽回去。”
 
-“我从人手里受了许多伤，落了许多悲怆的疤。
+“我从人手里受了许多伤，落了许多悲怆的疤。”
 
 “水里的、岸上的，每一种兽都追猎我；那黑皮肤的、吠叫的水獭，乘着情欲、狂风和漩涡向我追来；野猫钓我；鹰和那些翅翼尖削、长喙如矛的飞鸟向我俯冲；人类拿着一条河那么宽的网悄悄逼近——我得不到一刻安歇。我的生命变成了一场无休止的奔逃、创伤与脱险，一副警醒的重担与苦刑——后来，我被捉住了。”
 
@@ -647,20 +647,20 @@ XI
 ===Chinese===
 XI
 
-“阿尔斯特王凯里尔的渔夫，用网捉住了我。啊，他见到我时，那是多么幸福的一个人！他看见网里这条大鲑鱼，欢喜得喊出了声。
+“阿尔斯特王凯里尔的渔夫，用网捉住了我。啊，他见到我时，那是多么幸福的一个人！他看见网里这条大鲑鱼，欢喜得喊出了声。”
 
-“他小心翼翼收网时，我还在水里。他把网拖向岸边时，我还在水里。我的鼻子一触到空气，便像触到火似的猛然缩回；我拼尽全力朝网底扎下去，还紧紧攀着水，爱着水，一想到必须离开那片可爱便怕得发了狂。可网兜住了我，我被提了上来。
+“他小心翼翼收网时，我还在水里。他把网拖向岸边时，我还在水里。我的鼻子一触到空气，便像触到火似的猛然缩回；我拼尽全力朝网底扎下去，还紧紧攀着水，爱着水，一想到必须离开那片可爱便怕得发了狂。可网兜住了我，我被提了上来。”
 
-“‘安静些，河流之王，’渔夫说，‘降服于劫数吧，’他说。
+“‘安静些，河流之王，’渔夫说，‘降服于劫数吧，’他说。”
 
 ===Original===
 “I was in air, and it was as though I were in fire. The air pressed on me like a fiery mountain. It beat on my scales and scorched them. It rushed down my throat and scalded me. It weighed on me and squeezed me, so that my eyes felt as though they must burst from my head, my head as though it would leap from my body, and my body as though it would swell and expand and fly in a thousand pieces.
 
 “The light blinded me, the heat tormented me, the dry air made me shrivel and gasp; and, as he lay on the grass, the great salmon whirled his desperate nose once more to the river, and leaped, leaped, leaped, even under the mountain of air. He could leap upwards, but not forwards, and yet he leaped, for in each rise he could see the twinkling waves, the rippling and curling waters.
 ===Chinese===
-“我到了空气里，那就像落进了火里。空气压在我身上，像一座烈火的山。它捶打我的鳞片，把它们烤焦。它灌进我的喉咙，把我烫伤。它压着我，挤着我，挤得我的眼睛像要从头颅里迸出来，我的头像要从身子上跳出去，我的身体像要胀开、涨裂、炸成千百块飞散。
+“我到了空气里，那就像落进了火里。空气压在我身上，像一座烈火的山。它捶打我的鳞片，把它们烤焦。它灌进我的喉咙，把我烫伤。它压着我，挤着我，挤得我的眼睛像要从头颅里迸出来，我的头像要从身子上跳出去，我的身体像要胀开、涨裂、炸成千百块飞散。”
 
-“光叫我目盲，热叫我受刑，干燥的空气叫我干缩、叫我喘息；大鲑鱼卧在草地上，又把那绝望的鼻子朝河转过去，跳啊，跳啊，跳啊，哪怕顶着空气的大山。它只能向上跳，不能向前跳，可它还是跳，因为每回腾起，它都望得见闪烁的波浪，望得见涟漪卷动的流水。
+“光叫我目盲，热叫我受刑，干燥的空气叫我干缩、叫我喘息；大鲑鱼卧在草地上，又把那绝望的鼻子朝河转过去，跳啊，跳啊，跳啊，哪怕顶着空气的大山。它只能向上跳，不能向前跳，可它还是跳，因为每回腾起，它都望得见闪烁的波浪，望得见涟漪卷动的流水。”
 
 ===Original===
 “ ‘Be at ease, O King,’ said the fisherman. ‘Be at rest, my beloved. Let go the stream. Let the oozy marge be forgotten, and the sandy bed where the shades dance all in green and gloom, and the brown flood sings along.’
@@ -671,15 +671,13 @@ XI
 
 “And now,” said Finnian, “you will be born again, for I shall baptize you into the family of the Living God.”
 ===Chinese===
-“‘安歇吧，啊，王，’渔夫说，‘安息吧，我亲爱的。放开那条溪流吧。忘掉那泥泞的水边，忘掉那沙质的河床——幽影们就在那一片翠绿与幽暗里舞蹈，褐色的洪流一路歌唱。’
+“‘安歇吧，啊，王，’渔夫说，‘安息吧，我亲爱的。放开那条溪流吧。忘掉那泥泞的水边，忘掉那沙质的河床——幽影们就在那一片翠绿与幽暗里舞蹈，褐色的洪流一路歌唱。’”
 
-“他抱着我往王宫去，一路唱了一支河流的歌，一支劫数的歌，一支赞颂众水之王的歌。
+“他抱着我往王宫去，一路唱了一支河流的歌，一支劫数的歌，一支赞颂众水之王的歌。”
 
 “王后一见我便想要我。我被架上火烤了，她把我吃了下去。过了一段时日，她把我生了下来，我做了她的儿子、凯里尔王的儿子。我记得温暖、黑暗、动荡，和看不见的声息。从我在烤架上的那一刻起，到我出生的那一刻止，其间种种，我都记得。这些事，我一件也不曾忘。”
 
 “而如今，”芬尼安说，“你要再一次出生了，因为我将为你施洗，使你进入永生上帝的家族。”
-
----
 
 ===Original===
 So far the story of Tuan, the son of Cairill.
@@ -689,4 +687,3 @@ No man knows if he died in those distant ages when Finnian was Abbot of Moville,
 凯里尔之子图安的故事，讲到此处为止。
 
 没有人知道，他究竟死在了那些遥远的岁月里——芬尼安做莫维尔修道院院长的年代，还是至今仍守着他阿尔斯特的堡垒，观看着万事万物，又为了上帝的荣耀、爱尔兰的光荣，把它们一一铭记在心。
-

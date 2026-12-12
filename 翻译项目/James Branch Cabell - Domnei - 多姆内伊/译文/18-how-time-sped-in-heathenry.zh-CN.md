@@ -16,8 +16,6 @@ Meanwhile his other wives peered from screened alcoves at these two and duly hat
 他有他的理论、他的狡黠，以及首要的对她美貌的鉴赏力，充作他的帮凶。她有她的回忆和她洁白的心。两人便这样披挂上阵，彼此决斗。
 与此同时，他的其余妻妾从遮着帷屏的内室里窥望这两人，恰如其分地恨着梅莉森特。卡利斯提翁——总督的正妻、他长子的生母——谋害梅莉森特性命，前后不下三次；而三次德米特里奥斯都应梅莉森特之恳求，饶过了这个女人。因为梅莉森特（她既爱着佩里翁）能够懂得：逼得这个达契亚（Dacian）悍妇铤而走险的，是对德米特里奥斯的爱，而非对她的恨。
 
----
-
 ===Original===
 Then one day about noon Demetrios came unheralded into Melicent’s resplendent prison. Through an aisle of painted pillars he came to her, striding with unwonted quickness, glittering as he moved. His robe this day was scarlet, the colour he chiefly affected. Gold glowed upon his forehead, gold dangled from his ears, and about his throat was a broad collar of gold and rubies. At his side was a cross-handled sword, in a scabbard of blue leather, curiously ornamented.
 “Give thanks, my wife,” Demetrios said, “that you are beautiful. For beauty was ever the spur of valour.” Then quickly, joyously, he told her of how a fleet equipped by the King of Cyprus had been despatched against the province of Demetrios, and of how among the invaders were Perion of the Forest and his Free Companions. “Ey, yes, my porter has returned. I ride instantly for the coast to greet him with appropriate welcome. I pray heaven it is no sluggard or weakling that is come out against me.”
@@ -51,8 +49,6 @@ He snarled, rage choking him, flung the sword at her feet and quitted her withou
 梅莉森特素来极有耐心，可是对这一类话，看来却少得出奇。「我想你是在说蠢话，大人。况且，撇开其他不谈，事情明摆着：你自己已承认佩里翁是更高明的剑客，因为不先有妖法帮衬，你便不敢与他照面。」
 「好啊，好啊！」德米特里奥斯用一种磨着牙般的低语说道，「你以为我及不上这个长腿的家伙！他若在我手里，你立刻就会改了想法。等我赤手空拳结果了他，你就得改了想法。哦，很快，你就会改想法了。」
 他怒声咆哮，怒火噎住了喉咙，把剑摔在她脚边，不辞而去。他驰出纳库梅拉三英里，才放声笑起来。他看明白了：梅莉森特至少还敬畏妖法；她正是耍弄他这暴躁的虚荣心，才把弗朗贝尔热从他手中骗了出去。她的机敏倒叫他欢喜。
-
----
 
 ===Original===
 Demetrios did not laugh when he found the Christian fleet had been ingloriously repulsed at sea by the Emir of Arsuf, and had never effected a landing. Demetrios picked a quarrel with the victorious admiral and killed the marplot in a public duel, but that was inadequate comfort.

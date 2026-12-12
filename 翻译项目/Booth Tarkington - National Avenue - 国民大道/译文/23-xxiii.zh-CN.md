@@ -96,9 +96,10 @@ The paved street ran between tall woods now; the numbered lots were broad, and t
 Martha looked serious, but said nothing, and he spoke to the chauffeur, who turned westward at the next cross street. At the end of a block it ceased to be a street and became a newly gravelled road, a transformation that interested Harlan. “Funny!” he said. “I was out this way a couple of months ago and this was a dirt road with a good deal of grass on it. Now he’s had it gravelled. It leads over to the west side of his land, where he laid out the site for his factory, years ago. I thought you might like to see that.”
 
 ===Chinese===
+
 此刻铺过的街道正在高高的林木间穿行；编号的地块都很宽绰，车子驶过几块骄傲地标着“已售”的地。随后玛莎注意到其中一块，宽达几百英尺，纵深无限地伸进一片壮丽的山毛榉林。石柱标出入口，门内一条尚未完工的车道，绕过一丛新栽不久的常绿树，隐没不见。“住在这儿多惬意呀！城里的烟越来越重，依我看，人们总有一天非搬到这么远不可。那是谁家的宅子？”
 
-“丹的，”哈兰干笑一声说。“至少他自己说是打算哪天在那儿盖房子。我看莉娜（Lena）才不稀罕呢！我听见她管那儿叫‘天边尽头的荒地’。在我这位弟媳身上，我觉得有趣的一点是：她其实从来没有想要过一处自己的房子。我相信，这么多年她连一回也没提过这样的事，一直照旧跟着父母过；一年又一年过去，她那副不过是暂时流落在此的神气却分毫未改，尽管她至今还管这里叫‘西部’。”
+“丹的，”哈兰干笑一声说。“至少他自己说是打算哪天在那儿盖房子。我看莉娜（Lena）才不稀罕呢！我听见她管那儿叫‘天边尽头的荒地’。在我这位嫂子身上，我觉得有趣的一点是：她其实从来没有想要过一处自己的房子。我相信，这么多年她连一回也没提过这样的事，一直照旧跟着父母过；一年又一年过去，她那副不过是暂时流落在此的神气却分毫未改，尽管她至今还管这里叫‘西部’。”
 
 玛莎神色凝重，却没有作声；他吩咐了司机一声，司机便在下一个横街口向西拐去。驶过一个街区，街到头了，变成一条新铺了砾石的路，这个变化让哈兰来了兴致。“怪了！”他说。“几个月前我打这儿过，这还是条长满青草的土路。如今他叫人铺上砾石了。它通向他地皮的西头，多年前他就把厂址规划在那儿了。我想你也许愿意看看去。”
 

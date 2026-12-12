@@ -22,7 +22,7 @@ Pizarro sailed to the southward with horses and armored men, and the powerful In
 A hundred captains led little bands of soldiers to the east and southeast where the fierce Indians of Darien lived in trees and caves. Here the Spanish men found nose rings and anklets and god-sticks and eagle quills filled with gold. Everything was dumped into sacks and carried on mule-back to Panama. When all the graves had been robbed of golden ornaments, even the wild Indians dug in the earth by authority of the whips.
 
 ===Chinese===
-佩德拉里亚斯（Pedrarias）把渔网带到了北方，网住了古老玛雅（Mayan）族的诸城。凭着这番捕捞，他能把那些奇形怪状的蛇、骇人的神像和细小的雕虫，通通赤金的，运回巴拿马。等到再没有饰物可搜刮，等到那些神庙都成了空荡荡的石匣子，佩德拉里亚斯便把西班牙的网罩到人身上，用鞭子把他们赶进矿里去。
+佩德拉里亚斯（Pedrarias）把渔网带到了北方，网住了古老玛雅（Mayan）族的诸城。凭着这番捕捞，他能把那些奇形怪状的蛇、骇人的神像和细小的雕虫，全都是金的，运回巴拿马。等到再没有饰物可搜刮，等到那些神庙都成了空荡荡的石匣子，佩德拉里亚斯便把西班牙的网罩到人身上，用鞭子把他们赶进矿里去。
 
 皮萨罗（Pizarro）带着马匹和披甲的人驶向南方，强大的印加（Inca）帝国便覆灭在他脚下。他杀掉那里的统治者，把生命的血肉从政权的骨架上一寸寸撕下来。于是钻石、神庙墙上的金板、太阳的金徽、典礼用的金盾，都被一船船运往巴拿马。而皮萨罗也用鞭子把那些被击碎的印加人赶进了矿井。
 
@@ -64,7 +64,7 @@ One whole section of the city was crowded with the houses and stables and barrac
 ===Chinese===
 巴拿马是一座美丽的城。两千座高大的雪松木宅邸排列在它的主街两侧，离市中心更远处是五千座较小的民居，供文书、信使和国王雇佣的士兵居住。城郊则簇拥着无数茅草棚屋，那是奴隶们的栖身之所。城中心有六座教堂、两座修道院和一座高耸的大教堂，全都备着成套的金质法器和缀满珠宝的法衣。已经有两位圣徒在巴拿马度过了他们的一生并死于斯——也许算不上顶级的大圣徒，但地位也够显要，足以让他们的遗骨价值连城。
 
-城中有一整片区域，挤满了国王的宅邸、马厩和营房。这里存放着这片土地全部出产的十分之一，等着下一支银船队（plate fleet）到来，届时便用驴子驮着越过地峡，装运上船。巴拿马在供养整个西班牙王国——为国王的新宫殿和战争买单。因为国库里有了这样充裕的现银，国王便赐予巴拿马一席尊荣。它有了一个骄傲的名号：巴拿马至贵至忠之城（The Very Noble and Very Loyal City of Panama）。它的品级被抬到与科尔多瓦（Cordova）和塞维利亚（Seville）比肩，因为它的官员们颈上不也佩戴着金质的职衔链吗？国王还赐给这座城市一面辉煌的纹章——左边是金地上的一副牛轭和一面盾，右边是两艘轻型帆船和一握灰色的箭。最上方是那颗发现之星的北极星，而西班牙双王之国的雄狮与城堡则环绕着盾牌。巴拿马确确实实是世上最伟大的城市之一。
+城中有一整片区域，挤满了国王的宅邸、马厩和营房。这里存放着这片土地全部出产的十分之一，等着下一支银船队（plate fleet）到来，届时便用驴子驮着越过地峡，装运上船。巴拿马在供养整个西班牙王国——为国王的新宫殿和战争买单。因为国库里有了这样充裕的现银，国王便赐予巴拿马一席尊荣。它有了一个骄傲的名号：巴拿马至贵至忠之城（The Very Noble and Very Loyal City of Panama）。它的品级被抬到与科尔多瓦（Cordova）和塞维利亚（Seville）比肩，因为它的官员们颈上不也佩戴着金质的职衔链吗？国王还赐给这座城市一面辉煌的纹章——左边是金地上的一副牛轭和一面盾，右边是两艘轻型帆船和一握灰色的箭。最上方是那探索的北极星，而西班牙双王之国的雄狮与城堡则环绕着盾牌。巴拿马确确实实是世上最伟大的城市之一。
 
 ===Original===
 The center of the Cup of Gold was a broad, paved plaza with a raised stand in the middle where music was played in the evening. While it played, the people strolled about, proving their positions by those to whom they spoke; the merchant aristocracy was very tender in its pride. A man might argue over the price of flour like a Jew in the daytime, but at night, in the Plaza, he bowed stiffly to acquaintances not so rich as he, and imperceptibly fawned on those richer.
@@ -74,7 +74,7 @@ They had grown soft in their security. The city was considered impregnable. On o
 ===Chinese===
 金杯的中心是一片宽阔的铺石广场，当中有一座高起的乐台，入夜便奏起乐来。乐曲奏响时，人们在广场上踱来踱去，凭着与自己说话的人来印证自己的地位；商人贵族们的骄傲是极其娇嫩的。一个人白天可能像个犹太人那样为一袋面粉的价钱锱铢必较，可一到了夜里，在广场上，他便板着脸向那些不如他阔的熟人颔首致意，又不易察觉地向那些比他阔的人谄媚。
 
-他们在安逸里养软了筋骨。这座城被认为是坚不可摧的。它的一面有大海庇护，再说南边的海洋上本也没有外邦的船只；靠陆地的一面有城墙和一片辽阔的沼泽，危急时可以放水淹没，使整座城变成一座名副其实的岛屿。再者，一支进攻的军队要大举逼近，必得一路砍着穿过地峡的丛林，必得蜿蜒穿过那些狭窄的山口，而那些山口只需一小股人马便能轻易守住。没有人觉得，哪个神志正常的领袖竟敢梦想征服巴拿马。于是，当坎佩切（Campeche）、贝略港（Puerto Bello）和马拉开波（Maracaibo）相继落入海盗之手时，金杯的商人们只是耸耸肩，照旧做他们的营生。当然，这是不幸的；自己的同胞竟被人这样糟蹋、劫掠，确实令人悲伤——可他们又能指望什么呢？他们的城市所在的那片大洋不对。巴拿马除了同情，大可不必把这些动乱放在心上。上帝是仁慈的，至于生意嘛——唉，糟透了；钱再也没有了，那些农户把东西攥得像贼一样紧。
+他们在安逸里养软了筋骨。这座城被认为是坚不可摧的。它的一面有大海庇护，再说南边的海洋上本也没有外邦的船只；靠陆地的一面有城墙和一片辽阔的沼泽，危急时可以放水淹没，使整座城变成一座名副其实的岛屿。再者，一支进攻的军队要大举逼近，必得一路砍着穿过地峡的丛林，必得蜿蜒穿过那些狭窄的山口，而那些山口只需一小股人马便能轻易守住。没有人觉得，哪个神志正常的领袖竟敢梦想征服巴拿马。于是，当坎佩切（Campeche）、贝略港（Puerto Bello）和马拉开波（Maracaibo）相继落入海盗之手时，金杯的商人们只是耸耸肩，照旧做他们的营生。当然，这是不幸的；自己的同胞竟被人这样糟蹋、劫掠，确实令人悲伤——可他们又能指望什么呢？他们的城所在的那片洋不对。巴拿马除了同情，大可不必把这些动乱放在心上。上帝是仁慈的，至于生意嘛——唉，糟透了；钱再也没有了，那些农户把东西攥得像贼一样紧。
 
 ===Original===
 Don Juan Perez de Guzman was Governor of the Cup of Gold﻿—a quiet nobleman whose life was devoted to being a complete gentleman and nothing else. He drilled his little army, changed his uniforms, and looked with care to the marriages of his relatives. He had been a soldier all his life﻿—not a good campaigner, perhaps, but an extremely gallant officer. The communications he wrote to his subordinates were magnificent. His wording of a demand for surrender by an Indian village was above reproach. The people loved their Governor. He dressed so well; he was so proud, yet condescending. They cheered him daily as he clattered down the street with a troop of horse behind him. If there were any apprehension of attack, surely the gallant figure of Don Juan would reassure the people. His were the noblest blood and the richest warehouses in the city.
@@ -85,9 +85,6 @@ Thus they lived happily in Panama, going to the green country places when the ho
 唐·胡安·佩雷斯·德·古兹曼（Don Juan Perez de Guzman）是金杯的总督——一位安静的贵族，他的一生都致力于做一个彻头彻尾的绅士，别无其他。他操练他那支小小的军队，更换他的制服，并悉心安排亲眷们的婚事。他当了一辈子兵——也许算不上出色的征战之将，却是个极有骑士风度的军官。他写给下属的文书辞藻华美。他起草的那份勒令某个印第安村落投降的通牒，更是无可指摘。百姓爱戴他们的总督。他衣着考究；他是那样骄傲，却又那样礼贤下士、平易近人。每天他嗒嗒地策马沿街而过、身后跟着一队骑兵时，人们都向他欢呼。倘若对袭击有任何忧惧，唐·胡安那英武的身影也定能叫百姓安心。全城最高贵的血统和最殷实的仓库，都归他所有。
 
 他们就这样在巴拿马幸福地过活，酷暑天里便去青翠的乡间别墅避暑，雨季一到便回到城里的舞会和宴席中去。当亨利·摩根决意要毁灭它时，这便是金杯的模样。
-
----
-
 ===Original===
 One day the news crept into Panama that the terrible Morgan was coming in conquest. At first there was amused unbelief, but when more messengers came in, the city roused itself to frantic activity. The people rushed to the churches, confessed, kissed relics, and rushed home again. Hundreds of priests marched in procession bearing the Host through the streets. The dark brotherhood fiercely whipped themselves and dragged the heavy cross about for everyone to see. The broken walls went unmended; the rusty cannons were not replaced. Don Juan heard mass after mass, spoke to the frenzied people, and suggested a procession of all the priests in the city.
 
@@ -176,7 +173,7 @@ Balboa would have strengthened the walls and flooded the approach. Pizarro’s a
 Don Juan had reviewed his troops; that, to his mind, was all any general could do. The uniforms were proof against criticism, and his soldiers would have come with credit through any parade ground in Europe. Meanwhile, another mass would not hurt matters.
 
 ===Chinese===
-总督调出了他的士兵——两千名国王的御林军——检阅了一番，然后又回去跪在大教堂里了。唐·胡安并非害怕打仗，而是像一位审慎的将军那样，在加强第二道防线。再者说，花了他那么多钱——跟他付弥撒的钱一样多的事，总该有点用处。
+总督调出了他的士兵——两千名国王的御林军——检阅了一番，然后又回去跪在大教堂里了。唐·胡安并非害怕打仗，而是像一位审慎的将军那样，在加强第二道防线。再者说，凡是与他付过的弥撒一样贵的事，总该有点效用。
 
 起初悄悄蔓延的谣言，长成了一头巨怪。瑟瑟发抖的市民开始把家里的银餐具埋进地下。教士们把圣杯和烛台扔进蓄水池里保全，把更珍贵的圣物砌进了地下的暗道。
 
@@ -208,7 +205,7 @@ Among the major ships were tall frigates and galleons which had been captured in
 ===Chinese===
 至于人呢——全都是托尔图加那帮咋咋呼呼的兄弟会；戈阿夫（Goaves）那些老练的海盗；法兰西人、荷兰人、英格兰人、葡萄牙人——全天下被放逐的、枕戈待旦的亡命之徒。一舟舟从西班牙人手中逃脱的奴隶也划着桨来了，是被对主人鲜血的渴望吸引到这趟远征里来的。这些奴隶里有加勒比人（Caribs）、黑人和发着烧的白人。一小股一小股的猎人出现在丛林岛屿的滩头，登船驶往托尔图加南岸。
 
-那些大船中间，有高耸的快速帆船和昔日战事中缴获的西班牙大帆船（galleon）。启航之时，摩根船长麾下已有三十七艘船，水手和船上童子之外，还有两千名战斗人员。在那一片樯橹之间，停着三艘来自新英格兰（New England）的纤细、干净的单桅快船。它们不是来打仗的，而是来做买卖的——以火药换战利品，以威士忌换黄金。火药和威士忌，是两大利器的进攻武器。再说，这些普利茅斯人还会买下那些没用的旧船，图的是船上的铁件和缆绳。
+那些大船中间，有高耸的快速帆船和昔日战事中缴获的西班牙大帆船（galleon）。启航之时，摩根船长麾下已有三十七艘船，水手和船上童子之外，还有两千名战斗人员。在那一片樯橹之间，停着三艘来自新英格兰（New England）的纤细、干净的单桅快船。它们不是来打仗的，而是来做买卖的——以火药换战利品，以威士忌换黄金。火药和威士忌是两种进攻的利器。再说，这些普利茅斯人还会买下那些没用的旧船，图的是船上的铁件和缆绳。
 
 ===Original===
 Captain Morgan had sent hunters into the woods to shoot cattle, and ships to the mainland to steal grain. When all returned, there was food on hand for a voyage.
@@ -388,7 +385,7 @@ The Burgundian seemed trying to get through the wall, but he did manage a nod.
 ===Chinese===
 “唉，天下哪里还有比公众舆论更盲目、更愚蠢的力量呢！这一回，它生出了两条人命和一场流放。公众舆论这头九头蛇——你们自己想想它都干了些什么！它逼着埃米尔向他的三个朋友挑战。即便到了那时，一切本也可能在那一吻、那一抱里了结——‘我的名誉又完整了，亲爱的朋友’——要不是埃米尔有那个可悲的习惯，总爱把他的细剑剑尖留在腐烂的肉里的话。两个人死了，我丢了一条胳膊。
 
-“如今，这公众舆论又来了，像一头莽撞而有力的公牛。它既逼出了决斗，便又把胜者逼出了法兰西。这便是埃米尔，在我身旁——情人、剑客、艺术家、地主。公众舆论——可我仇恨这股力量，倒扯远了。我想告诉诸位的是：埃米尔不求任何关照，也不求任何宽待。我知道，看起来仿佛有一群饥饿的蚂蚁一直在蚕食他的精神；可只要把巨大的美放在他面前，让红圣女映进他那双眼睛，你们就会看见，也会记住我此刻说的话。他沉静；他精微；他是艺术家。在别的男人高喊’阳刚！力量！强暴！‘的地方——埃米尔口袋里揣着一颗玫瑰色的珍珠，当作春药。”
+“如今，这公众舆论又来了，像一头莽撞而有力的公牛。它既逼出了决斗，便又把胜者逼出了法兰西。这便是埃米尔，在我身旁——情人、剑客、艺术家、地主。公众舆论——可我仇恨这股力量，倒扯远了。我想告诉诸位的是：埃米尔不求任何关照，也不求任何宽待。我知道，看起来仿佛有一群饥饿的蚂蚁一直在蚕食他的精神；可只要把巨大的美放在他面前，让红圣女映进他那双眼睛，你们就会看见，也会记住我此刻说的话。他沉静；他精微；他是艺术家。在别的男人高喊‘阳刚！力量！强暴！’的地方——埃米尔口袋里揣着一颗玫瑰色的珍珠，当作春药。”
 
 ### II / II
 
@@ -400,7 +397,7 @@ The heavy, square barges were poled along by Caribs and Cimarones, joyfully fier
 ===Chinese===
 一支平底船组成的船队正漂浮在查格雷斯河上，每一条船都载着自由兄弟会（the Free Brotherhood）的人，吃水几乎到了浮力的极限。船上有法兰西人，戴着条纹睡帽，穿着宽松肥大的裤子；这些法兰西人当年从圣马洛（St. Malo）或加来（Calais）出海，如今已没有祖国可以驶回了。一些驳船里坐满了伦敦佬（Cockney），多半是些脏兮兮的汉子，牙齿发黑，一副小偷小摸的神气。还有来自荷兰的沉默阴郁的“泽罗弗”海盗（Zeerover），笨拙地坐在自己的船里，用饕餮者那种浑浊的目光，沿着查格雷斯河的水道一路打量。
 
-那些沉重方正的驳船，由加勒比人和西马龙人（Cimarones，逃亡黑奴）撑篙推进——他们是些快活得凶悍的人，如此热爱战争，以至于只要赏赐是鲜血，就能说服他们俯下光滑棕色的肩膀来卖苦力。这支海盗游行队伍里，有一段全是由刚从西班牙奴役下逃出来的黑人组成的。他们系着红色的弹药带，斜挎过赤裸的胸口，像一道道伤口。他们的首领是个壮得像头鹿的大汉，一张脸活像一头凶恶的黑色驼鹿，浑身上下什么也没穿，只系着一条宽阔的黄腰带、戴着一顶阔边帽，帽上的羽毛软软地垂下来，卷在他那油光发亮的黑下巴底下。
+那些沉重方正的驳船，由加勒比人和西马龙人（Cimarones，逃亡黑奴）撑篙推进——他们是些快活得凶悍的人，如此热爱战争，以至于只要赏赐是鲜血，就能说服他们俯下光滑棕色的肩膀来卖苦力。这支海盗游行队伍里，有一段全是由刚从西班牙奴役下逃出来的黑人组成的。他们系着红色的弹药带，斜挎过赤裸的胸口，像一道道伤口。他们的首领是个体格魁梧的黑人大汉，一张脸活像一头凶恶的黑色驼鹿，浑身上下什么也没穿，只系着一条宽阔的黄腰带、戴着一顶阔边帽，帽上的羽毛软软地垂下来，卷在他那油光发亮的黑下巴底下。
 
 ===Original===
 The boats, in a long line, edged up the stream. The English shouted tuneless chanteys, swaying their bodies to preserve the rhythm; the French sang softly of the little loves they might have had; and the Cimarones and blacks chattered their endless monologues directed at no one in particular.
@@ -680,7 +677,7 @@ A hoarse cheer arose. The French kissed their hands to Henry Morgan; the Caribs 
 ===Chinese===
 最后，因为他太了解他们了，他高举起了他们虚荣的大旗。
 
-“参加今日这一战的人，名字将登上历史的阶梯。这不是什么打劫，而是光荣的战争。你们想象一下，托尔图加的人指着你说道：‘那个人参加过巴拿马那一仗。那个人是个英雄，还发了财。‘你们再想想，等你们回了家，戈阿夫的女人们会怎样追着你们跑。你们面前就是那金杯。你们要逃跑吗？今天会有许多人死在战场上，可剩下的人，将把黄金的巴拿马揣在口袋里带回家去。”
+“参加今日这一战的人，名字将登上历史的阶梯。这不是什么打劫，而是光荣的战争。你们想象一下，托尔图加的人指着你说道：‘那个人参加过巴拿马那一仗。那个人是个英雄，还发了财。’你们再想想，等你们回了家，戈阿夫的女人们会怎样追着你们跑。你们面前就是那金杯。你们要逃跑吗？今天会有许多人死在战场上，可剩下的人，将把黄金的巴拿马揣在口袋里带回家去。”
 
 一声粗哑的欢呼响了起来。法兰西人朝亨利·摩根飞吻；加勒比人叽里呱啦地翻着白眼。那群饕餮的荷兰“泽罗弗”海盗，木然地望着那座白色的城。
 
@@ -740,7 +737,7 @@ In the horror of the stampede the buccaneers had charged. Now they dashed into t
 ===Chinese===
 公牛们缓缓地朝海盗那粗糙的阵线小跑过去。忽然，那两百名神枪手单膝跪下，开火了——开得飞快，像猎人打猎似的。在那奔来的兽群面前，仿佛竖起了一堵踢腾、嚎叫的墙。牛群里那些没被打残的，在原地顿住，嗅了嗅血腥，乱挤一气，随即惊恐万状地掉头朝西班牙自家的阵线踩了回去。那军官说得不错。它们跑过的地方，除了扣子、破兵器和血淋淋的草皮，什么也没剩下。
 
-趁着牛群惊踩的混乱，海盗们冲了上去。此刻他们冲进了牛群撕开的那道口子，把被劈成两半的守军往左右驱赶。有几声喊杀，可这些是大陆上的正规兵。他们看不懂这种打法。这帮可怕的流浪汉一边笑，一边两手齐下地杀人。西班牙人支撑了一会儿，可后来，他们那身漂亮的红制服底下，心都碎了，于是掉头跑进丛林里躲起来。一小股一小股的海盗追上去，把那些累瘫在地的挨个捅死。不多时，守军便溃散了。有的爬上树，藏进树叶里；有的迷失在山里，再也没人找到。金杯就这样无助地摊在亨利·摩根面前。
+趁着牛群惊蹿的混乱，海盗们冲了上去。此刻他们冲进了牛群撕开的那道口子，把被劈成两半的守军往左右驱赶。有几声喊杀，可这些是大陆上的正规兵。他们看不懂这种打法。这帮可怕的流浪汉一边笑，一边两手齐下地杀人。西班牙人支撑了一会儿，可后来，他们那身漂亮的红制服底下，心都碎了，于是掉头跑进丛林里躲起来。一小股一小股的海盗追上去，把那些累瘫在地的挨个捅死。不多时，守军便溃散了。有的爬上树，藏进树叶里；有的迷失在山里，再也没人找到。金杯就这样无助地摊在亨利·摩根面前。
 
 ===Original===
 A crowd of shouting men poured through the undefended gate and up the broad street. At crossing alleys, part of the line changed its course, like a river flowing backwards into its tributaries. Now and then a party would detach itself from the main body and move on one of the imposing houses. There would be kicks on the door, a rush, and the door would fold inward like the cover of an enormous book. The men would crowd through the entrance﻿—cries and a scream or two. An old woman leaned from a window and looked with curiosity at the invaders. Then disappointment showed in her face.
@@ -1048,7 +1045,7 @@ She was silent. Henry looked at the floor. His amazement had raised a fog of dul
 “I wanted force﻿—blind, unreasoning force﻿—and love not for my soul or for some imagined beauty of my mind, but for the white fetish of my body. I do not want softness. I am soft. My husband uses scented lotions on his hands before he touches me, and his fingers are like thick, damp snails. I want the crush of hard muscles, the delicious pain of little hurts.”
 
 ===Chinese===
-“我听说你、听说你在海上那样横冲直撞的时候，不知怎的，就把你当成了这个摇摆不定的世间唯一的现实主义者。我梦想过，有朝一日你会来到我面前，带着一股超凡的、无声的情欲，以蛮力强占我的身子。我渴望一种无言的、无理可讲的粗暴。每当丈夫把我当众炫耀时，正是这一份长久的念想撑着我。他并不爱我。他沾沾自喜于’我爱他’这一念头。这念头在他自己眼里给了他重要性和魅力——而这两样本都不属于他。他会带我走过街头，他的眼睛在说：‘瞧我娶了个什么样的女人！寻常男人娶不到这样的女人；不过话又说回来，我也不是寻常男人。‘他怕我——一个小男人，却怕我。他会说：‘亲爱的，蒙你允准，我要行使一回做丈夫的特权了。‘唉，我是多么瞧不起他！
+“我听说你、听说你在海上那样横冲直撞的时候，不知怎的，就把你当成了这个摇摆不定的世间唯一的现实主义者。我梦想过，有朝一日你会来到我面前，带着一股超凡的、无声的情欲，以蛮力强占我的身子。我渴望一种无言的、无理可讲的粗暴。每当丈夫把我当众炫耀时，正是这一份长久的念想撑着我。他并不爱我。他沾沾自喜于‘我爱他’这一念头。这念头在他自己眼里给了他重要性和魅力——而这两样本都不属于他。他会带我走过街头，他的眼睛在说：‘瞧我娶了个什么样的女人！寻常男人娶不到这样的女人；不过话又说回来，我也不是寻常男人。’他怕我——一个小男人，却怕我。他会说：‘亲爱的，蒙你允准，我要行使一回做丈夫的特权了。’唉，我是多么瞧不起他！
 
 “我要的是力量——盲目的、不讲道理的力量——要的是爱，不是爱我的灵魂，也不是爱我臆想中的心灵之美，而是爱我这具雪白的肉身的偶像。我不要温存。我就是温存。我丈夫碰我之前，要在手上抹香喷喷的润肤液，他的手指像又粗又湿的蜗牛。我要的是坚硬肌肉的挤压，是那一点点小伤痛里甜美的疼。”
 
@@ -1144,7 +1141,7 @@ Now from the little prison across the garden came a shrill voice praying to the 
 The mad, endless rosary cankered in Henry’s brain. At last he seized his rapier and his hat and ran from the hall into the street. Behind him the treasure lay smiling under the slanting sun.
 
 ===Chinese===
-他慢慢走回议事厅里自己的椅子。他心里充满了某种为身为男人而感到的羞耻。仿佛她当着他束手无策的面，从他剑鞘里拔出他的细剑，拿它划花了他的脸。她不费吹灰之力便打败了他。此刻他一想到手下们发现他这桩窘事时那阵哄笑，便不寒而栗。他一转身就会有人窃笑。他经过时，一伙一伙的海盗会突然噤声，等他走过去，便爆发出尖利的笑声。这种藏在暗处的讥嘲，对亨利·摩根是骇人的。他的种种仇恨开始抬起头来；恨的不是伊索贝尔，而是那些会笑话他的自家弟兄；是那些会在酒馆里把这事当故事讲的托尔图加人；是整个印度群岛沿岸。
+他慢慢走回议事厅里自己的椅子。他心里充满了某种为身为男人而感到的羞耻。仿佛她当着他束手无策的面，从他剑鞘里拔出他的细剑，拿它划花了他的脸。她不费吹灰之力便打败了他。此刻他一想到手下们发现他这桩窘事时那阵哄笑，便不寒而栗。他一转身就会有人窃笑。他经过时，一伙一伙的海盗会突然噤声，等他走过去，便爆发出尖利的笑声。这种藏在暗处的讥嘲，对亨利·摩根是骇人的。他的种种仇恨开始抬起头来；恨的不是伊索贝尔，而是那些会笑话他的自家弟兄；是那些会在酒馆里把这事当故事讲的托尔图加人；是整个西印度群岛沿岸。
 
 这时，花园那头的小囚室里，传来一个尖厉的女声在向圣母祷告。那穿透一切的声音，给整座总督府注满了炽热而不和谐的聒噪。亨利·摩根竖起因羞耻而分外敏锐的耳朵，在那些字句和声调里搜寻嘲弄——可没有嘲弄。一遍又一遍，一声尖厉的《圣母经》（Ave Maria）；那是一个又怕又求的罪人的声调——求你为我们祈求（Ora pro nobis）。一个破碎的世界，一座金城的黑色骨架——求你为我们祈求。完全没有嘲弄，只有心碎的忏悔，在那串滴答落下的念珠上念着自己可怜的见证。一个尖厉的女声，穿透、纠缠——仿佛在挖一处巨大的、无可救药的罪。她说过，那是诚实的罪。“我在我的人格里一直是诚实的，而这对灵魂是一句黑色的谎言。原谅我的肉身它的人性吧。原谅我的头脑它知道自己的局限吧。宽恕我的灵魂吧，它在这短短一刻竟被锚定在这两者之上。求你为我们祈求。”
 
@@ -1624,7 +1621,7 @@ Now a gray twilight was in the Hall of Audience. All through the day Henry Morga
 ===Chinese===
 亨利·摩根独自坐在议事厅里。舞会那哭嚎似的乐声，他几乎听不见。一整天里，一小股一小股的人不断走进来，捧着些挖出来的、或用铁钩从蓄水池里钩出来的、姗姗来迟的财宝。有个老妇人吞下了一颗钻石好保全它，可搜查的人连这个也掘了出来。
 
-此刻议事厅里是一片灰蒙蒙的暮色。亨利·摩根在高背椅里坐了一整天，这一天改变了他。他那双曾经眺望过一个鲜活地平线的、窥探的眼睛，此刻转向了内里。他一直在端详自己，困惑地端详着亨利·摩根。在他这一生、这许多冒险的年月里，他总是那样全心全意地相信自己的目的——不管那个目的在当时是什么——以至于他几乎没怎么去想过这件事。可今天他审视了自己，而在灰蒙蒙的暮色里，他对亨利·摩根这个人这一眼看得困惑。亨利·摩根似乎并不值得，甚至并不重要。那些他像一只循着气味猎犬般一路追逐过大地的欲望和野心，如今他向内看自己时，竟是些寒碜的东西。一种如暮色般的惊奇，在议事厅里环绕着他。
+此刻议事厅里是一片灰蒙蒙的暮色。亨利·摩根在高背椅里坐了一整天，这一天改变了他。他那双曾经眺望过一个鲜活地平线的、窥探的眼睛，此刻转向了内里。他一直在端详自己，困惑地端详着亨利·摩根。在他这一生、这许多冒险的年月里，他总是那样全心全意地相信自己的目的——不管那个目的在当时是什么——以至于他几乎没怎么去想过这件事。可今天他审视了自己，而在灰蒙蒙的暮色里，他望着亨利·摩根这个人，心里满是困惑。亨利·摩根似乎并不值得，甚至并不重要。那些他像一只循着气味猎犬般一路追逐过大地的欲望和野心，如今他向内看自己时，竟是些寒碜的东西。一种如暮色般的惊奇，在议事厅里环绕着他。
 
 ===Original===
 As he sat in the half dark, the wrinkled duenna crept in and stood before him. Her voice was like the crumpling of paper.
@@ -1694,7 +1691,7 @@ She looked sharply into his face. Henry’s mouth was pinched as though in pain.
 ===Chinese===
 “事情是这样的，你瞧，”她开口道，“我生在这里，在巴拿马，可我还是个小孩子的时候，父母就把我送去了西班牙。我住在科尔多瓦的一座修道院里。我穿灰色的衣裳，在轮到我崇拜的那些夜晚，躺在圣母像前守夜。有时本该祷告，我却睡着了。我为那份懈怠受过苦。我在那儿住了几年之后，匪徒袭击了我父亲在巴拿马的种植园，杀光了我全家。我只剩下一个老祖父。我孤身一人，我悲伤。有一阵子，我没再睡在圣母像前的地板上。
 
-“我长美了，这个我知道，因为有一回一位来视察学校的主教看了我一眼，他嘴唇发颤，我吻他戒指的时候，他手上粗大的青筋都暴了起来。他说：‘愿平安与你同在，我的女儿。你有什么想单独向我告解的吗？’
+“我长美了，这个我知道，因为有一回一位来视察学校的红衣主教看了我一眼，他嘴唇发颤，我吻他戒指的时候，他手上粗大的青筋都暴了起来。他说：‘愿平安与你同在，我的女儿。你有什么想单独向我告解的吗？’
 
 ===Original===
 “I heard the cry of the water sellers over the wall, and I heard the scuffle of a quarrel. Once two men fought with swords in sight of me, where I stood on a stick and looked over the wall. And one night a young man brought a girl to the shadow of the gate and lay with her there within two paces of me. I heard them whisper together, she protesting her fears, and he reassuring her. I fingered my gray gown and wondered whether this boy would plead with me if he knew me. When I spoke to one of the sisters about this night she said, ‘it is wicked to hear such things, and more wicked to think of them. You must do penance for your curious ears. What gate did you say?’
@@ -1800,7 +1797,7 @@ She smiled and raised her eyes to the holy picture on the wall. “Peace go with
 
 “我这会儿就在试着做这一类事呢，”他说，“再说谎似乎也不值得了，这只不过是青春已死的又一个证据。可是，再会了，伊索贝尔。但愿我现在还能像昨天自以为的那样爱你。回到你丈夫那双喷了香的手里去吧。”
 
-她微笑了，抬眼望向墙上的圣像。“愿平安与你同在，亲爱的傻瓜，”她低语道，“啊，我也失去了我的青春。我老了——老了——因为我已不能用’你错过了什么’的念头来宽慰自己了。”
+她微笑了，抬眼望向墙上的圣像。“愿平安与你同在，亲爱的傻瓜，”她低语道，“啊，我也失去了我的青春。我老了——老了——因为我已不能用‘你错过了什么’的念头来宽慰自己了。”
 
 ### VII / VII
 
@@ -1830,7 +1827,7 @@ Then he went to the bags to count the ransom. He made little towers of shining c
 
 “好。好。”亨利朝一个手下示意。“让这些人吃喝。要客气，拿你们的命来爱惜这份客气。”
 
-然后他走到那些袋子前点赎金。他把闪亮的硬币码成一座座小塔，在地板上挪来挪去。钱是亮的，他想。再没有比这更讨人喜欢的形状了。方形的不行，椭圆的也不行。而且钱真的比钱本身更值钱。他推倒一座塔，又码起来。钱是那样地确定无疑。人预先就知道它一动起来会做什么；至少，他一直能知道到一个地步。越过那个地步它做出什么事来都无所谓了。人可以拿钱买酒。人就有了酒。至于那商人的伙计会不会为这同一批钱币杀了自家主人，那是倒霉；也许是命运，或类似命运的东西，可人照样有他的酒喝。
+然后他走到那些袋子前点赎金。他把闪亮的硬币码成一座座小塔，在地板上挪来挪去。钱是亮的，他想。再没有比这更讨人喜欢的形状了。方形的不行，椭圆的也不行。而且钱真的比钱本身更值钱。他推倒一座塔，又码起来。钱是那样地确定无疑。人预先就知道它一动起来会做什么；至少，他能料到一定的地步。越过那个地步它做出什么事来都无所谓了。人可以拿钱买酒。人就有了酒。至于那商人的伙计会不会为这同一批钱币杀了自家主人，那是倒霉；也许是命运，或类似命运的东西，可人照样有他的酒喝。
 
 ===Original===
 And all this pile of golden vessels, these crosses and candlesticks and pearl vestments, would be money like this. These bars of gold and silver would be cut into round flakes and each flake stamped with a picture. The picture would be more than a picture. Like the kiss of a saint, it would endow the flake with power; the picture would give it a character and a curious, compelling soul. He flung the coins into a heap and patiently set about to rebuild them. Enough towers for Jerusalem!
@@ -1986,9 +1983,9 @@ Captain Morgan went back to the treasure. He sat on the floor and took the coins
 
 “可这笔金子也有别人的一份，”他脑子里的一部分争辩道。
 
-“不，我亲爱的良心；现在演戏演到头了。我戴上了新眼镜；不如说，是有人把它锁在我头上了，我必须按我透过这副新镜片所看到的世界来安排我的人生。我看到，诚实——公开的诚实——可以是一架通向更高、更值钱的犯罪的梯子；诚实可以是更精微的伪装的手段。不；这些人没有他们能强制执行的权利。这些人当年对别人的权利太慷慨了，不值得给予体恤。”他在这念头上跌了一跤，随即又高兴起来。“他们偷，那么他们偷来的赃物也要被偷走。
+“不，我亲爱的良心；现在演戏演到头了。我戴上了新眼镜；不如说，是有人把它锁在我头上了，我必须按我透过这副新镜片所看到的世界来安排我的人生。我看到，诚实——公开的诚实——可以是一架通向更高、更值钱的犯罪的梯子；诚实可以是更精微的伪装的手段。不；这些人没有他们能强制执行的权利。这些人当年对别人的权利太慷慨了，不值得给予体恤。”他快活地撞上了这个念头。“他们偷，那么他们偷来的赃物也要被偷走。
 
-“可我说过我已了结了逃避和麻醉良心。如今我同’对’有什么相干——又同理智、同逻辑、同良心有什么相干？我要这笔钱。我要安稳和舒适，而把这两样弄到手的权柄，就在我两手之间。这也许不是青春的理想，可我想，它一向是这世界自开天辟地以来的做法。也许幸好如此，这世界不是由青春来运转的。再说，”他说，“这帮蠢货本就不配有其中的一星半点。等我们回了家，他们准会把它全扔进妓院里去。”
+“可我说过我已了结了逃避和麻醉良心。如今我同‘对’有什么相干——又同理智、同逻辑、同良心有什么相干？我要这笔钱。我要安稳和舒适，而把这两样弄到手的权柄，就在我两手之间。这也许不是青春的理想，可我想，它一向是这世界自开天辟地以来的做法。也许幸好如此，这世界不是由青春来运转的。再说，”他说，“这帮蠢货本就不配有其中的一星半点。等我们回了家，他们准会把它全扔进妓院里去。”
 
 ### VIII / VIII
 

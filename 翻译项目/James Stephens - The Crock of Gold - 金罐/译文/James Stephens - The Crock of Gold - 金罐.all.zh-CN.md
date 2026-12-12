@@ -8,9 +8,9 @@ In the centre of the pine wood called Coilla Doraca there lived not long ago two
 In due process of time two children were born of these marriages. They were born on the same day and in the same hour, and they were only different in this, that one of them was a boy and the other one was a girl. Nobody was able to tell how this had happened, and, for the first time in their lives, the Philosophers were forced to admire an event which they had been unable to prognosticate; but having proved by many different methods that the children were really children, that what must be must be, that a fact cannot be controverted, and that what has happened once may happen twice, they described the occurrence as extraordinary but not unnatural, and submitted peacefully to a Providence even wiser than they were.
 
 ===Chinese===
-不久以前，在名为科拉多拉卡（Coilla Doraca）的松林正中央，住着两位哲学家（Philosopher）。除了那条卧在格林卡格尼（Glyn Cagny）水潭里的鲑鱼，他们比世上一切生灵都更聪明——岸边的榛树把知识的坚果落进潭中，那鲑鱼吃的就是这果子。它自然是万千生灵中最深邃的，而两位哲学家的智慧仅次于它。他们的面容宛如羊皮纸做成，指甲缝里浸着墨迹；无论什么难题提交到他们面前——哪怕是女人提的——他们都能当即解决。邓戈尔坦的灰衣女人（the Grey Woman of Dun Gortin）与伊尼斯马格拉的瘦女人（the Thin Woman of Inis Magrath）曾向他们提出那三个从来无人能答的问题，他们竟答了出来。两人便是这样赢得了这两位女人的仇怨——这可比天使的友谊贵重得多。灰衣女人与瘦女人被「居然被答了上来」这件事气得七窍生烟，索性嫁给了两位哲学家，好能在床上掐他们；怎奈哲学家的皮实在太厚，被掐了也浑然不觉。他们以万般温存回报女人的暴怒，害得这两个恶毒的造物险些恼恨而死。有一回，她们在狂怒之极处、被丈夫亲吻过之后，一口气把构成她们全部智慧的一千四百条咒骂倾吐出来；两位哲学家把这些一一记下，从此变得比先前更加聪明了。
+不久以前，在名为科拉多拉卡（Coilla Doraca）的松林正中央，住着两位哲学家（Philosopher）。除了那条卧在格林卡格尼（Glyn Cagny）水潭里的鲑鱼，他们比世上一切生灵都更聪明——岸边的榛树把知识的坚果落进潭中，那鲑鱼吃的就是这果子。它自然是万千生灵中最深邃的，而两位哲学家的智慧仅次于它。他们的面容宛如羊皮纸做成，指甲缝里浸着墨迹；无论什么难题提交到他们面前——哪怕是女人提的——他们都能当即解决。邓戈尔坦的灰衣女人（the Grey Woman of Dun Gortin）与伊尼斯马格拉的瘦女人（the Thin Woman of Inis Magrath）曾向他们提出那三个从来无人能答的问题，他们竟答了出来。两人便是这样赢得了这两位女人的仇怨——这可比天使的友谊贵重得多。灰衣女人与瘦女人被“居然被答了上来”这件事气得七窍生烟，索性嫁给了两位哲学家，好能在床上掐他们；怎奈哲学家的皮实在太厚，被掐了也浑然不觉。他们以万般温存回报女人的暴怒，害得这两个恶毒的造物险些恼恨而死。有一回，她们在狂怒之极处、被丈夫亲吻过之后，一口气把构成她们全部智慧的一千四百条咒骂倾吐出来；两位哲学家把这些一一记下，从此变得比先前更加聪明了。
 
-随着时日推移，这两桩婚姻各生下一个孩子。两个孩子在同一天、同一时辰降生，唯一的分别在于：一个是男孩，一个是女孩。谁也说不清这是怎么发生的，两位哲学家生平头一遭，不得不叹服一件自己未能预言的事；不过，他们用许多不同的方法证明了孩子确是孩子、该来的终归要来、事实无从驳倒、发生过一次的事可能发生第二次，便把这件事定性为「非同寻常，却非悖乎自然」，并安然顺从了那比他们更智慧的上天。
+随着时日推移，这两桩婚姻各生下一个孩子。两个孩子在同一天、同一时辰降生，唯一的分别在于：一个是男孩，一个是女孩。谁也说不清这是怎么发生的，两位哲学家生平头一遭，不得不叹服一件自己未能预言的事；不过，他们用许多不同的方法证明了孩子确是孩子、该来的终归要来、事实无从驳倒、发生过一次的事可能发生第二次，便把这件事定性为“非同寻常，却非悖乎自然”，并安然顺从了那比他们更智慧的上天。
 
 ===Original===
 The Philosopher who had the boy was very pleased because, he said, there were too many women in the world, and the Philosopher who had the girl was very pleased also because, he said, you cannot have too much of a good thing: the Grey Woman and the Thin Woman, however, were not in the least softened by maternity﻿—they said that they had not bargained for it, that the children were gotten under false pretences, that they were respectable married women, and that, as a protest against their wrongs, they would not cook any more food for the Philosophers. This was pleasant news for their husbands, who disliked the women's cooking very much, but they did not say so, for the women would certainly have insisted on their rights to cook had they imagined their husbands disliked the results: therefore, the Philosophers besought their wives every day to cook one of their lovely dinners again, and this the women always refused to do.
@@ -36,7 +36,7 @@ They lived for many years in the deep seclusion of the pine wood wherein a perpe
 At a short distance from their home there was a clearing in the wood about ten feet square; through this clearing, as through a funnel, the sun for a few hours in the summertime blazed down. It was the boy who first discovered the strange radiant shaft in the wood. One day he had been sent out to collect pine cones for the fire. As these were gathered daily the supply immediately near the house was scanty, therefore he had, while searching for more, wandered further from his home than usual. The first sight of the extraordinary blaze astonished him. He had never seen anything like it before, and the steady, unwinking glare aroused his fear and curiosity equally. Curiosity will conquer fear even more than bravery will; indeed, it has led many people into dangers which mere physical courage would shudder away from, for hunger and love and curiosity are the great impelling forces of life. When the little boy found that the light did not move he drew closer to it, and at last, emboldened by curiosity, he stepped right into it and found that it was not a thing at all. The instant that he stepped into the light he found it was hot, and this so frightened him that he jumped out of it again and ran behind a tree. Then he jumped into it for a moment and out of it again, and for nearly half an hour he played a splendid game of tip and tig with the sunlight. At last he grew quite bold and stood in it and found that it did not burn him at all, but he did not like to remain in it, fearing that he might be cooked. When he went home with the pine cones he said nothing to the Grey Woman of Dun Gortin or to the Thin Woman of Inis Magrath or to the two Philosophers, but he told the little girl all about it when they went to bed, and every day afterwards they used to go and play with the sunlight, and the rabbits and the squirrels would follow them there and join in their games with twice the interest they had shown before.
 
 ===Chinese===
-离家不远处的林中有一片空地，约莫十英尺见方；夏天里，太阳便有几个钟头透过这片空地，像穿过漏斗一般直泻而下。头一个发现林中这道奇异光柱的正是男孩。有一天，他被派出去拾松果当柴烧。松果天天要拾，屋舍近旁早已稀少，因此他为了多找一些，走得比往常更远了。那奇异的火光一入眼，他惊呆了。他从没见过这样的东西，那稳定而不闪烁的强光在他心中唤起了均等的恐惧与好奇。好奇心征服恐惧，比勇敢更加有效；确实，它曾把许多人引进单凭血气之勇都要战栗退避的危险之中，因为饥饿、爱与好奇，正是人生的几大驱动力。小男孩见那光并不移动，便一步步凑近，终于被好奇心壮了胆，一步跨了进去，发现它压根儿不是一件「东西」。跨进光里的那一瞬，他发觉它是烫的，吓得立刻跳了出来，躲到一棵树后。随后他又跳进去待一瞬，再跳出来，就这样同阳光玩了将近半个钟头一场妙极了的「你捉我逃」。末了他胆子大了，站到光里，发觉它根本不烫人；但他还是不愿久留，唯恐自己被烤熟了。他抱着松果回家后，对邓戈尔坦的灰衣女人、伊尼斯马格拉的瘦女人和两位哲学家都只字未提，只在睡觉时把这一切讲给了小女孩听。从那以后，他们天天去同阳光玩耍，兔子松鼠也尾随而至，加入游戏，兴致比从前足足高了一倍。
+离家不远处的林中有一片空地，约莫十英尺见方；夏天里，太阳便有几个钟头透过这片空地，像穿过漏斗一般直泻而下。头一个发现林中这道奇异光柱的正是男孩。有一天，他被派出去拾松果当柴烧。松果天天要拾，屋舍近旁早已稀少，因此他为了多找一些，走得比往常更远了。那奇异的火光一入眼，他惊呆了。他从没见过这样的东西，那稳定而不闪烁的强光在他心中唤起了均等的恐惧与好奇。好奇心征服恐惧，比勇敢更加有效；确实，它曾把许多人引进单凭血气之勇都要战栗退避的危险之中，因为饥饿、爱与好奇，正是人生的几大驱动力。小男孩见那光并不移动，便一步步凑近，终于被好奇心壮了胆，一步跨了进去，发现它压根儿不是一件“东西”。跨进光里的那一瞬，他发觉它是烫的，吓得立刻跳了出来，躲到一棵树后。随后他又跳进去待一瞬，再跳出来，就这样同阳光玩了将近半个钟头一场妙极了的“你捉我逃”。末了他胆子大了，站到光里，发觉它根本不烫人；但他还是不愿久留，唯恐自己被烤熟了。他抱着松果回家后，对邓戈尔坦的灰衣女人、伊尼斯马格拉的瘦女人和两位哲学家都只字未提，只在睡觉时把这一切讲给了小女孩听。从那以后，他们天天去同阳光玩耍，兔子松鼠也尾随而至，加入游戏，兴致比从前足足高了一倍。
 
 ### II / 第二章
 
@@ -122,11 +122,11 @@ To this the Philosopher replied:
 “I have attained to all the wisdom which I am fitted to bear. In the space of one week no new truth has come to me. All that I have read lately I knew before; all that I have thought has been but a recapitulation of old and wearisome ideas. There is no longer an horizon before my eyes. Space has narrowed to the petty dimensions of my thumb. Time is the tick of a clock. Good and evil are two peas in the one pod. My wife’s face is the same forever. I want to play with the children, and yet I do not want to. Your conversation with me, brother, is like the droning of a bee in a dark cell. The pine trees take root and grow and die.﻿—It’s all bosh. Goodbye.”
 
 ===Chinese===
-另一位哲学家点着烟斗，温和地答道：「兄弟，一切德性中最大的是好奇，一切欲望的尽头是智慧；那么请告诉我们，你是循着怎样的阶梯，登上这项可嘉的决心的。」
+另一位哲学家点着烟斗，温和地答道：“兄弟，一切德性中最大的是好奇，一切欲望的尽头是智慧；那么请告诉我们，你是循着怎样的阶梯，登上这项可嘉的决心的。”
 
 那位哲学家答道：
 
-「我承受得起的智慧已经全部到手。一个星期过去，没有一条新的真理来到我这里。近来读的一切，我先前早已知道；近来想的一切，不过是陈旧乏味的念头翻来覆去。我眼前再没有地平线。空间缩成了我拇指盖的尺寸。时间不过是时钟的滴答。善与恶是同一只豆荚里的两颗豆。我妻子的脸永远是一个模样。我想同孩子们玩，可我又不想同他们玩。兄弟，你同我的谈话，像暗巢里一只蜜蜂的嗡嗡。松树扎根、生长、死去。——全都是胡说。再见。」
+“我承受得起的智慧已经全部到手。一个星期过去，没有一条新的真理来到我这里。近来读的一切，我先前早已知道；近来想的一切，不过是陈旧乏味的念头翻来覆去。我眼前再没有地平线。空间缩成了我拇指盖的尺寸。时间不过是时钟的滴答。善与恶是同一只豆荚里的两颗豆。我妻子的脸永远是一个模样。我想同孩子们玩，可我又不想同他们玩。兄弟，你同我的谈话，像暗巢里一只蜜蜂的嗡嗡。松树扎根、生长、死去。——全都是胡说。再见。”
 
 ===Original===
 His friend replied:
@@ -138,9 +138,9 @@ His friend replied:
 ===Chinese===
 他的朋友答道：
 
-「兄弟，这些思考分量很重，我分明看出，你停下的时辰到了。我或许可以指出——并非要驳你的见解，只是想把这场有趣的谈话续下去——世上还有几样学问你没有消化：你还不大会敲铃鼓，不大会对妻子体贴，也不大会清早头一个起身去做早饭。你可学会了像我这样抽劲大的烟？你能在月光下同希神族的女人跳舞吗？只懂得万事底下的道理是不够的。兄弟，我忽然想到，智慧未必是一切的终点。善良与仁厚，说不定还在智慧之上。最后的终点，难道不可能是快活、音乐和一场欢乐的舞蹈吗？智慧是万物中最古老的东西。智慧只有脑袋，没有心。看哪，兄弟，你正被你自己脑袋的重量压垮。你还年幼，却已死于高龄。」
+“兄弟，这些思考分量很重，我分明看出，你停下的时辰到了。我或许可以指出——并非要驳你的见解，只是想把这场有趣的谈话续下去——世上还有几样学问你没有消化：你还不大会敲铃鼓，不大会对妻子体贴，也不大会清早头一个起身去做早饭。你可学会了像我这样抽劲大的烟？你能在月光下同希神族的女人跳舞吗？只懂得万事底下的道理是不够的。兄弟，我忽然想到，智慧未必是一切的终点。善良与仁厚，说不定还在智慧之上。最后的终点，难道不可能是快活、音乐和一场欢乐的舞蹈吗？智慧是万物中最古老的东西。智慧只有脑袋，没有心。看哪，兄弟，你正被你自己脑袋的重量压垮。你还年幼，却已死于高龄。”
 
-「兄弟，」另一位哲学家答道，「你的声音也像暗巢里一只蜜蜂的嗡嗡。倘若我临到末路，竟落到敲铃鼓、在月光下追着老妖婆跑、灰蒙蒙的清早给你做早饭的地步，那我的确该死了。再会了，兄弟。」
+“兄弟，”另一位哲学家答道，“你的声音也像暗巢里一只蜜蜂的嗡嗡。倘若我临到末路，竟落到敲铃鼓、在月光下追着老妖婆跑、灰蒙蒙的清早给你做早饭的地步，那我的确该死了。再会了，兄弟。”
 
 ===Original===
 So saying, the Philosopher arose and removed all the furniture to the sides of the room so that there was a clear space left in the centre. He then took off his boots and his coat, and standing on his toes he commenced to gyrate with extraordinary rapidity. In a few moments his movements became steady and swift, and a sound came from him like the humming of a swift saw; this sound grew deeper and deeper, and at last continuous, so that the room was filled with a thrilling noise. In a quarter of an hour the movement began to noticeably slacken. In another three minutes it was quite slow. In two more minutes he grew visible again as a body, and then he wobbled to and fro, and at last dropped in a heap on the floor. He was quite dead, and on his face was an expression of serene beatitude.
@@ -150,7 +150,7 @@ So saying, the Philosopher arose and removed all the furniture to the sides of t
 ===Chinese===
 说完，哲学家站起身，把家具统统挪到屋子四壁，当中腾出一块空地。接着他脱掉靴子和外衣，踮起脚尖，开始以惊人的速度旋转。片刻之间，他的动作又稳又快，身上发出一种像快锯锯木般的嗡嗡声；这声音越来越低沉，终于连成一片，满屋都是震颤的鸣响。一刻钟后，转动开始明显迟缓下来。又过三分钟，已经十分缓慢。再过两分钟，他又渐渐显出身形，随即摇摇晃晃，来回摆了几摆，末了瘫作一堆倒在地板上。他死透了，脸上带着一片安详的至福。
 
-「愿上帝与你同在，兄弟。」剩下的那位哲学家说。他点着烟斗，把目光聚在鼻尖上，开始深深冥想那句格言：善即一切，还是一切即善。再过一刻，他就要把屋子、众人和尸首统统忘掉了，偏偏邓戈尔坦的灰衣女人一声求教，打破了他的冥想——问她接下来该怎么办。哲学家费了些力气，才把眼睛从鼻子上、心思从格言上扯开。
+“愿上帝与你同在，兄弟。”剩下的那位哲学家说。他点着烟斗，把目光聚在鼻尖上，开始深深冥想那句格言：善即一切，还是一切即善。再过一刻，他就要把屋子、众人和尸首统统忘掉了，偏偏邓戈尔坦的灰衣女人一声求教，打破了他的冥想——问她接下来该怎么办。哲学家费了些力气，才把眼睛从鼻子上、心思从格言上扯开。
 
 ===Original===
 “Chaos,” said he, “is the first condition. Order is the first law. Continuity is the first reflection. Quietude is the first happiness. Our brother is dead﻿—bury him.” So saying, he returned his eyes to his nose, and his mind to his maxim, and lapsed to a profound reflection wherein nothing sat perched on insubstantiality, and the Spirit of Artifice goggled at the puzzle.
@@ -184,7 +184,7 @@ Who will gather pine cones now when the fire is going down, or call my name in t
 Now I am desolate indeed. I have no knowledge, I have no husband, I have no more to say.
 
 ===Chinese===
-「混沌，」他说，「是第一个条件。秩序，是第一条法则。绵延，是第一重思虑。安宁，是第一桩幸福。我们的兄弟死了——把他埋了吧。」说完，他把眼睛还给了鼻子，把心思还给了格言，沉入一片幽深的冥想——在那里，虚无栖在虚无之上，机巧之灵（the Spirit of Artifice）瞪着眼瞧这道难题。
+“混沌，”他说，“是第一个条件。秩序，是第一条法则。绵延，是第一重思虑。安宁，是第一桩幸福。我们的兄弟死了——把他埋了吧。”说完，他把眼睛还给了鼻子，把心思还给了格言，沉入一片幽深的冥想——在那里，虚无栖在虚无之上，机巧之灵（the Spirit of Artifice）瞪着眼瞧这道难题。
 
 邓戈尔坦的灰衣女人从鼻烟盒里捻了一撮鼻烟，对着亡夫唱起哀歌（keen）：
 
@@ -236,25 +236,25 @@ The Thin Woman of Inis Magrath smacked the children and put them to bed, next sh
 “The toxin generates the antitoxin. The end lies concealed in the beginning. All bodies grow around a skeleton. Life is a petticoat about death. I will not go to bed.”
 
 ===Chinese===
-「要是我还有更好的词儿，一定让给你，」她客客气气地对伊尼斯马格拉的瘦女人说。
+“要是我还有更好的词儿，一定让给你，”她客客气气地对伊尼斯马格拉的瘦女人说。
 
-「多谢，」瘦女人说，「唱得真好。现在轮到我了吗？我丈夫正在冥想，咱们没准能吵着他。」
+“多谢，”瘦女人说，“唱得真好。现在轮到我了吗？我丈夫正在冥想，咱们没准能吵着他。”
 
-「不必费心，」那一位答道，「我已过了寻乐的年纪，再说，我是个体面女人。」
+“不必费心，”那一位答道，“我已过了寻乐的年纪，再说，我是个体面女人。”
 
-「这话说得半点不假。」
+“这话说得半点不假。”
 
-「我一向在恰当的时候做恰当的事。」
+“我一向在恰当的时候做恰当的事。”
 
-「天底下我是最后一个不肯认这句话的人，」这一句答得热热乎乎。
+“天底下我是最后一个不肯认这句话的人，”这一句答得热热乎乎。
 
-「那就好。」灰衣女人说着，动手脱起靴子。她站到屋子中央，脚尖点地，稳住了身子。
+“那就好。”灰衣女人说着，动手脱起靴子。她站到屋子中央，脚尖点地，稳住了身子。
 
-「您真是个正派体面的太太，」伊尼斯马格拉的瘦女人说。于是灰衣女人开始旋转，越转越快，直到整个人化作一团狂热的旋涡。三刻钟后（她身子骨极硬朗），她开始慢下来，显出身形，晃了几晃，倒在亡夫身旁，脸上的至福几乎盖过了他。
+“您真是个正派体面的太太，”伊尼斯马格拉的瘦女人说。于是灰衣女人开始旋转，越转越快，直到整个人化作一团狂热的旋涡。三刻钟后（她身子骨极硬朗），她开始慢下来，显出身形，晃了几晃，倒在亡夫身旁，脸上的至福几乎盖过了他。
 
 伊尼斯马格拉的瘦女人掴了孩子们几巴掌，打发他们上床睡觉；随后她把两具尸首埋在炉石底下；然后又费了些力气，把丈夫从冥想里拽了出来。等他能应付寻常事态了，她便把方才发生的一切细说了一遍，还说这桩惨痛的丧事全得怪他一个人。他答道：
 
-「毒自生解毒之物。终点藏在起点之中。一切躯壳都围着骨架生长。生命是罩在死亡外面的一条衬裙。我不要上床。」
+“毒自生解毒之物。终点藏在起点之中。一切躯壳都围着骨架生长。生命是罩在死亡外面的一条衬裙。我不要上床。”
 
 ### III / 第三章
 
@@ -276,21 +276,21 @@ Meehawl MacMurrachu crooked his thumb at space﻿—
 “He might, indeed,” said the Philosopher gravely.
 
 ===Chinese===
-这桩伤心事发生的第二天，邻家的小农米霍尔·麦克穆拉赫（Meehawl MacMurrachu）蹙着眉头，从松树间走来。到了小屋门口，他说了句「愿上帝保佑这一家子」，便径直走了进去。
+这桩伤心事发生的第二天，邻家的小农米霍尔·麦克穆拉赫（Meehawl MacMurrachu）蹙着眉头，从松树间走来。到了小屋门口，他说了句“愿上帝保佑这一家子”，便径直走了进去。
 
 哲学家从唇边取下烟斗——
 
-「愿上帝也与您同在。」他说着，把烟斗又叼了回去。
+“愿上帝也与您同在。”他说着，把烟斗又叼了回去。
 
 米霍尔·麦克穆拉赫朝空中勾了勾大拇指——
 
-「那一位呢？」他问。
+“那一位呢？”他问。
 
-「唉！」哲学家说。
+“唉！”哲学家说。
 
-「兴许在外头？」
+“兴许在外头？”
 
-「兴许真在外头。」哲学家一本正经地说。
+“兴许真在外头。”哲学家一本正经地说。
 
 ===Original===
 “Well, it doesn’t matter,” said the visitor, “for you have enough knowledge by yourself to stock a shop. The reason I came here today was to ask your honoured advice about my wife’s washing board. She only has it a couple of years, and the last time she used it was when she washed out my Sunday shirt and her black skirt with the red things on it﻿—you know the one?”
@@ -312,23 +312,23 @@ Meehawl MacMurrachu crooked his thumb at space﻿—
 “I am,” said Meehawl MacMurrachu.
 
 ===Chinese===
-「唉，那也不要紧，」来客说，「您一个人的学问就够摆满一间铺子了。我今天来，是想就我老婆的洗衣板讨您的高见。那板子她才用了两年，末一回使它，是洗我做礼拜穿的衬衫和她那条带红玩意儿的黑裙子——您知道那条吧？」
+“唉，那也不要紧，”来客说，“您一个人的学问就够摆满一间铺子了。我今天来，是想就我老婆的洗衣板讨您的高见。那板子她才用了两年，末一回使它，是洗我做礼拜穿的衬衫和她那条带红玩意儿的黑裙子——您知道那条吧？”
 
-「不知道。」哲学家说。
+“不知道。”哲学家说。
 
-「唉，反正洗衣板没了。我老婆说，不是仙灵拿走了，就是贝茜·汉尼根（Bessie Hannigan）拿走了——您认得贝茜·汉尼根吧？她胡子长得像山羊，还有条瘸腿！」
+“唉，反正洗衣板没了。我老婆说，不是仙灵拿走了，就是贝茜·汉尼根（Bessie Hannigan）拿走了——您认得贝茜·汉尼根吧？她胡子长得像山羊，还有条瘸腿！”
 
-「不认得。」哲学家说。
+“不认得。”哲学家说。
 
-「不碍事，」米霍尔·麦克穆拉赫说，「反正不是她拿的。昨天我老婆把她约了出去，缠着她说了两个钟头话，我趁这工夫把她那间小破屋里里外外翻了个遍——洗衣板不在那儿。」
+“不碍事，”米霍尔·麦克穆拉赫说，“反正不是她拿的。昨天我老婆把她约了出去，缠着她说了两个钟头话，我趁这工夫把她那间小破屋里里外外翻了个遍——洗衣板不在那儿。”
 
-「本来也不会在。」哲学家说。
+“本来也不会在。”哲学家说。
 
-「那么老爷兴许能告诉人它在哪儿？」
+“那么老爷兴许能告诉人它在哪儿？”
 
-「兴许能。」哲学家说，「您听着呢吗？」
+“兴许能。”哲学家说，“您听着呢吗？”
 
-「听着呢。」米霍尔·麦克穆拉赫说。
+“听着呢。”米霍尔·麦克穆拉赫说。
 
 ===Original===
 The Philosopher drew his chair closer to the visitor until their knees were jammed together. He laid both his hands on Meehawl MacMurrachu’s knees﻿—
@@ -354,23 +354,23 @@ The Philosopher drew his chair closer to the visitor until their knees were jamm
 ===Chinese===
 哲学家把椅子朝客人拉近，直到两人膝盖顶在一起。他把两只手都搭在米霍尔·麦克穆拉赫的膝盖上——
 
-「洗涤是一种非同小可的风俗，」他说。「人来到世上要洗一回，离开世上也要洗一回；头一回我们尝不着甜头，末一回也占不着便宜。」
+“洗涤是一种非同小可的风俗，”他说。“人来到世上要洗一回，离开世上也要洗一回；头一回我们尝不着甜头，末一回也占不着便宜。”
 
-「您说得对，先生。」米霍尔·麦克穆拉赫说。
+“您说得对，先生。”米霍尔·麦克穆拉赫说。
 
-「许多人认为，在这两回之外再添的洗刷，不过是习惯使然。可习惯呢，是动作的绵延，是顶顶可憎的东西，极难摆脱。传票到不了的地方，谚语能跑到；我们先人的蠢事，比我们后代的福祉更要紧。」
+“许多人认为，在这两回之外再添的洗刷，不过是习惯使然。可习惯呢，是动作的绵延，是顶顶可憎的东西，极难摆脱。传票到不了的地方，谚语能跑到；我们先人的蠢事，比我们后代的福祉更要紧。”
 
-「这话我一个字也驳不了，先生。」米霍尔·麦克穆拉赫说。
+“这话我一个字也驳不了，先生。”米霍尔·麦克穆拉赫说。
 
-「猫是一个有哲学头脑、爱思索的种族，可它们既不承认水的功效，也不承认肥皂的功效，而大家通常又公认它们是爱干净的族类。凡规则皆有例外，我就认得一只猫，贪恋水，天天洗澡：那是个悖逆常理的畜生，末了死于眩晕病。孩子差不多跟猫一样聪明。不错，他们用水的方式五花八门，比方说毁掉一块桌布或一条围嘴；我还见他们用肥皂给梯子上油，干这营生的时候，显出对此物的特性极有研究。」
+“猫是一个有哲学头脑、爱思索的种族，可它们既不承认水的功效，也不承认肥皂的功效，而大家通常又公认它们是爱干净的族类。凡规则皆有例外，我就认得一只猫，贪恋水，天天洗澡：那是个悖逆常理的畜生，末了死于眩晕病。孩子差不多跟猫一样聪明。不错，他们用水的方式五花八门，比方说毁掉一块桌布或一条围嘴；我还见他们用肥皂给梯子上油，干这营生的时候，显出对此物的特性极有研究。”
 
-「可不是嘛，他们凭什么不这样？」米霍尔·麦克穆拉赫说。「您有火柴吗，先生？」
+“可不是嘛，他们凭什么不这样？”米霍尔·麦克穆拉赫说。“您有火柴吗，先生？”
 
-「没有。」哲学家说。「再说麻雀，那是个极其伶俐、讲道理的族类。它们用水解渴，可身上脏了，就打个沙浴，立刻干干净净。当然，人们常见鸟儿在水里，但它们是去捉鱼，不是去洗澡。我常想，鱼是个肮脏、狡猾又愚钝的民族——这是它们泡在水里的时间太长的缘故；据人观察，鱼一离水便立刻断气，纯粹是逃出那场旷日持久的洗涤，乐极而亡。」
+“没有。”哲学家说。“再说麻雀，那是个极其伶俐、讲道理的族类。它们用水解渴，可身上脏了，就打个沙浴，立刻干干净净。当然，人们常见鸟儿在水里，但它们是去捉鱼，不是去洗澡。我常想，鱼是个肮脏、狡猾又愚钝的民族——这是它们泡在水里的时间太长的缘故；据人观察，鱼一离水便立刻断气，纯粹是逃出那场旷日持久的洗涤，乐极而亡。”
 
-「这事我亲眼见过。」米霍尔说。「先生，波丁·麦克洛克林（Paudeen MacLoughlin）在警察帽子里捉到一条鱼的事，您听说过吗？」
+“这事我亲眼见过。”米霍尔说。“先生，波丁·麦克洛克林（Paudeen MacLoughlin）在警察帽子里捉到一条鱼的事，您听说过吗？”
 
-「没听说过。」哲学家说。「头一个洗澡的人，八成是个想廉价出名的家伙。什么蠢货都会洗澡，可凡是智者都知道，这活儿大可不必，因为大自然很快就会把他还原成一种天然、健康的脏。所以，我们该追求的不是如何把自己洗干净，而是如何修成一种更独特、更辉煌的脏；说不定积年累月的尘垢，凭着寻常的地质压力，会与人皮合为一体，从此连衣裳都省了——」
+“没听说过。”哲学家说。“头一个洗澡的人，八成是个想廉价出名的家伙。什么蠢货都会洗澡，可凡是智者都知道，这活儿大可不必，因为大自然很快就会把他还原成一种天然、健康的脏。所以，我们该追求的不是如何把自己洗干净，而是如何修成一种更独特、更辉煌的脏；说不定积年累月的尘垢，凭着寻常的地质压力，会与人皮合为一体，从此连衣裳都省了——”
 
 ===Original===
 “About that washboard,” said Meehawl, “I was just going to say﻿—”
@@ -392,23 +392,23 @@ The Philosopher drew his chair closer to the visitor until their knees were jamm
 “It looks that way,” said Meehawl.
 
 ===Chinese===
-「说起那块洗衣板，」米霍尔说，「我正想讲——」
+“说起那块洗衣板，”米霍尔说，“我正想讲——”
 
-「不忙。」哲学家说。「水在它恰当的位置上，我承认是必需的。拿来行船，它几乎无可比拟（不过您要明白，我并不完全赞成船，船总爱制造并延续国际间的猎奇，还捎带各纬度的小害虫）。拿来做灭火的东西、沏茶，或是冬天泼一道滑冰的坡子，它都有用；可一到白铁盆里，它那副样子就寒碜得叫人嫌弃。——现在说你妻子的洗衣板——」
+“不忙。”哲学家说。“水在它恰当的位置上，我承认是必需的。拿来行船，它几乎无可比拟（不过您要明白，我并不完全赞成船，船总爱制造并延续国际间的猎奇，还捎带各纬度的小害虫）。拿来做灭火的东西、沏茶，或是冬天泼一道滑冰的坡子，它都有用；可一到白铁盆里，它那副样子就寒碜得叫人嫌弃。——现在说你妻子的洗衣板——”
 
-「托您的福，老爷。」米霍尔说。
+“托您的福，老爷。”米霍尔说。
 
-「你妻子说，拿走它的要么是仙灵，要么是一个长山羊腿的女人。」
+“你妻子说，拿走它的要么是仙灵，要么是一个长山羊腿的女人。”
 
-「那是她的胡子。」米霍尔说。
+“那是她的胡子。”米霍尔说。
 
-「胡子是瘸的。」哲学家严厉地说。
+“胡子是瘸的。”哲学家严厉地说。
 
-「随您说，先生，那东西到底哪儿有毛病，我这会儿也说不准了。」
+“随您说，先生，那东西到底哪儿有毛病，我这会儿也说不准了。”
 
-「你说了，这个有毛病的女人没拿你妻子的洗衣板。那么剩下的结论就是：仙灵拿的。」
+“你说了，这个有毛病的女人没拿你妻子的洗衣板。那么剩下的结论就是：仙灵拿的。”
 
-「瞧着是这么回事。」米霍尔说。
+“瞧着是这么回事。”米霍尔说。
 
 ===Original===
 “There are six clans of fairies living in this neighbourhood; but the process of elimination, which has shaped the world to a globe, the ant to its environment, and man to the captaincy of the vertebrates, will not fail in this instance either.”
@@ -432,25 +432,25 @@ The Philosopher drew his chair closer to the visitor until their knees were jamm
 “Never,” said Meehawl. “By the pipers,” he added, “that old skinny cat of mine caught a bird on the roof yesterday.”
 
 ===Chinese===
-「这一带住着六个仙灵氏族。不过淘汰法既然把世界琢磨成了个圆球，把蚂蚁琢磨得合于环境，把人琢磨成了脊椎动物的统领，在这桩案子上它也不会失手。」
+“这一带住着六个仙灵氏族。不过淘汰法既然把世界琢磨成了个圆球，把蚂蚁琢磨得合于环境，把人琢磨成了脊椎动物的统领，在这桩案子上它也不会失手。”
 
-「今年黄蜂多得这么邪乎，您见过这阵势吗？」米霍尔说。「老天，随你往哪儿一坐，裤子保准——」
+“今年黄蜂多得这么邪乎，您见过这阵势吗？”米霍尔说。“老天，随你往哪儿一坐，裤子保准——”
 
-「没见过。」哲学家说。「上星期二你可曾在外头搁过一盆牛奶？」
+“没见过。”哲学家说。“上星期二你可曾在外头搁过一盆牛奶？”
 
-「搁过，怎么没有。」
+“搁过，怎么没有。”
 
-「路上碰见旋风卷尘，你可曾脱帽？」
+“路上碰见旋风卷尘，你可曾脱帽？”
 
-「这个我断不敢疏忽。」米霍尔说。
+“这个我断不敢疏忽。”米霍尔说。
 
-「近来可曾砍过山楂丛？」
+“近来可曾砍过山楂丛？”
 
-「我宁可把自己眼珠子剜出来，」米霍尔说，「像洛坎·奥努阿兰（Lorcan O'Nualain）的驴那样翻着白眼满街走：真宁可这样。先生，您见过他那头驴吗？它——」
+“我宁可把自己眼珠子剜出来，”米霍尔说，“像洛坎·奥努阿兰（Lorcan O'Nualain）的驴那样翻着白眼满街走：真宁可这样。先生，您见过他那头驴吗？它——”
 
-「没见过。」哲学家说。「你可曾弄死过一只知更鸟？」
+“没见过。”哲学家说。“你可曾弄死过一只知更鸟？”
 
-「从来没有。」米霍尔说。「凭吹笛的老爷们起誓，」他又添了一句，「我家那只干瘦的老猫，昨儿在房顶上逮着了一只鸟。」
+“从来没有。”米霍尔说。“凭吹笛的老爷们起誓，”他又添了一句，“我家那只干瘦的老猫，昨儿在房顶上逮着了一只鸟。”
 
 ===Original===
 “Hah!” cried the Philosopher, moving, if it were possible, even closer to his client, “now we have it. It is the Leprecauns of Gort na Cloca Mora took your washboard. Go to the Gort at once. There is a hole under a tree in the southeast of the field. Try what you will find in that hole.”
@@ -466,15 +466,15 @@ So Meehawl MacMurrachu went away and did as he had been bidden, and underneath t
 By reason of this incident the fame of the Philosopher became even greater than it had been before, and also by reason of it many singular events were to happen with which you shall duly become acquainted.
 
 ===Chinese===
-「哈！」哲学家喊道，朝他的主顾凑得更近了——倘若还能再近的话。「这就对上了。是戈特纳克洛卡莫拉（Gort na Cloca Mora）的矮妖（Leprecaun）拿走了你的洗衣板。马上去那片戈特。田的东南角有棵树，树下有个洞。去洞里瞧瞧能捞出什么。」
+“哈！”哲学家喊道，朝他的主顾凑得更近了——倘若还能再近的话。“这就对上了。是戈特纳克洛卡莫拉（Gort na Cloca Mora）的矮妖（Leprecaun）拿走了你的洗衣板。马上去那片戈特。田的东南角有棵树，树下有个洞。去洞里瞧瞧能捞出什么。”
 
-「我这就去。」米霍尔说。「您可曾——」
+“我这就去。”米霍尔说。“您可曾——”
 
-「不曾。」哲学家说。
+“不曾。”哲学家说。
 
 于是米霍尔·麦克穆拉赫走了，依言而行，在戈特纳克洛卡莫拉的树下，他找到了一小罐金子。
 
-「这罐子能换好些洗衣板呢。」他说。
+“这罐子能换好些洗衣板呢。”他说。
 
 经此一事，哲学家的名声比先前更加响亮；也正是因为这件事，后来接连发生了许多奇事——那些事，您往后自会一一知道。
 
@@ -494,7 +494,7 @@ As her husband was away in a distant part of the wood nothing further could be d
 ===Chinese===
 偏巧，戈特纳克洛卡莫拉的矮妖们并不感激哲学家把米霍尔·麦克穆拉赫支到他们田里去。他们偷米霍尔的家当，本是理直气壮，因为他们的鸟分明是被米霍尔的猫弄死的。如今他们不但正当的报复落了空，连那罐花了全族几千年才攒下的金子也被人偷走了。矮妖没了金罐，就好比玫瑰没了香气，鸟儿没了翅膀，里子没了面子。他们认为哲学家亏待了他们，此举既促狭又不睦邻；在财宝与尊严两桩损失得到充分赔偿之前，他们一族与松林里那座小屋之间，除了敌对再没有别的关系可谈。再者，他们的处境还苦在复杂：对这个新仇家，他们没法组织一场直截了当的私人寻衅，因为伊尼斯马格拉的瘦女人必定护着她的丈夫。她是克罗根康盖尔（Croghan Conghaile）希神族的人，爱尔兰每一座仙灵堡里都有她的亲戚，紧邻各族的堡寨和要塞里也遍布他们的势力。他们自然可以召开一次希奥格（Sheog）、矮妖与克卢里肯（Cluricaun）的特别大会，向克罗根康盖尔的希神族提出控诉、索赔，但那一族必定一口回绝一切责任，理由是闯祸的并非本族姐妹，而是哲学家本人，与伊尼斯马格拉的瘦女人无干。虽然如此，他们又咽不下这口气；正义既然够不着，怒火里反而添了狠劲。
 
-他们派了一个代表去见伊尼斯马格拉的瘦女人，其余的夜夜聚在米霍尔·麦克穆拉赫的住处四周，想夺回那罐财宝——尽管他们心里很清楚毫无指望。他们发现，米霍尔极懂「地上人」（Earth Folk）的规矩，把金罐埋在了一丛山楂底下，如此一来，罐子便处于天下所有仙灵的庇护之下——矮妖自己也不例外；不等凡人的手把它从那里挪走，他们就得尊重那处藏宝之地，甚至还得用血担保它的安全。
+他们派了一个代表去见伊尼斯马格拉的瘦女人，其余的夜夜聚在米霍尔·麦克穆拉赫的住处四周，想夺回那罐财宝——尽管他们心里很清楚毫无指望。他们发现，米霍尔极懂“地上人”（Earth Folk）的规矩，把金罐埋在了一丛山楂底下，如此一来，罐子便处于天下所有仙灵的庇护之下——矮妖自己也不例外；不等凡人的手把它从那里挪走，他们就得尊重那处藏宝之地，甚至还得用血担保它的安全。
 
 他们叫米霍尔害了一场邪门的风湿，又叫他老婆染上同样凶险的坐骨神经痛，可两人的呻吟并没让他们痛快多久。
 
@@ -514,15 +514,15 @@ As her husband was away in a distant part of the wood nothing further could be d
 “I do not,” said the Philosopher, “and notwithstanding the innumerable centuries which have elapsed since that first sleeper (probably with extreme difficulty) sank into his religious trance, we can today sleep through a religious ceremony with an ease which would have been a source of wealth and fame to that prehistoric worshipper and his acolytes.”
 
 ===Chinese===
-「婆娘，」哲学家说，「你该上床了。」
+“婆娘，”哲学家说，“你该上床了。”
 
-「我该不该，还要你说？」瘦女人道。「叫你知道，我爱几时睡就几时睡，爱几时起就几时起，不用问你，也不用问任何人。」
+“我该不该，还要你说？”瘦女人道。“叫你知道，我爱几时睡就几时睡，爱几时起就几时起，不用问你，也不用问任何人。”
 
-「这话不对。」哲学家说。「困意来了，由不得你爱不爱；醒来的时候，也没人征求你的准许。睡眠同唱歌、跳舞、音乐、演戏等许多风俗一样，是作为宗教仪式的一部分渐渐讨得大众欢心的。天下再没有比教堂里更容易睡着的地方了。」
+“这话不对。”哲学家说。“困意来了，由不得你爱不爱；醒来的时候，也没人征求你的准许。睡眠同唱歌、跳舞、音乐、演戏等许多风俗一样，是作为宗教仪式的一部分渐渐讨得大众欢心的。天下再没有比教堂里更容易睡着的地方了。”
 
-「你可知道，」瘦女人说，「今天来了个矮妖？」
+“你可知道，”瘦女人说，“今天来了个矮妖？”
 
-「不知道。」哲学家说。「自从头一个睡觉的人（多半费了老大的劲）沉入他的宗教迷狂，无数个世纪过去了；如今我们能安然睡过一场宗教仪式，那份从容，要是搁在那位史前信徒和他的辅祭手里，早成了财富和名声的源头。」
+“不知道。”哲学家说。“自从头一个睡觉的人（多半费了老大的劲）沉入他的宗教迷狂，无数个世纪过去了；如今我们能安然睡过一场宗教仪式，那份从容，要是搁在那位史前信徒和他的辅祭手里，早成了财富和名声的源头。”
 
 ===Original===
 “Are you going to listen to what I am telling you about the Leprecaun?” said the Thin Woman.
@@ -534,13 +534,13 @@ As her husband was away in a distant part of the wood nothing further could be d
 “I will not,” said the Philosopher. “In certain ways sleep is useful. It is an excellent way of listening to an opera or seeing pictures on a bioscope. As a medium for daydreams I know of nothing that can equal it. As an accomplishment it is graceful, but as a means of spending a night it is intolerably ridiculous. If you were going to say anything, my love, please say it now, but you should always remember to think before you speak. A woman should be seen seldom but never heard. Quietness is the beginning of virtue. To be silent is to be beautiful. Stars do not make a noise. Children should always be in bed. These are serious truths, which cannot be controverted; therefore, silence is fitting as regards them.”
 
 ===Chinese===
-「我跟你讲矮妖的事，你到底听不听？」瘦女人说。
+“我跟你讲矮妖的事，你到底听不听？”瘦女人说。
 
-「不听。」哲学家说。「有人说，我们夜里睡觉，是因为天太黑，干不成别的；可猫头鹰——一族令人肃然起敬的智者——偏不在夜里睡。蝙蝠也是个头脑极清爽的种族；它们专在大天白日里睡，而且睡得别有风致：用脚趾抓住树枝，倒挂着头——这个姿势我以为妙极了，因为倒悬之下血往头上涌，必能催出睡意和某种心智上的浑噩，那种浑噩不睡便得炸开。」
+“不听。”哲学家说。“有人说，我们夜里睡觉，是因为天太黑，干不成别的；可猫头鹰——一族令人肃然起敬的智者——偏不在夜里睡。蝙蝠也是个头脑极清爽的种族；它们专在大天白日里睡，而且睡得别有风致：用脚趾抓住树枝，倒挂着头——这个姿势我以为妙极了，因为倒悬之下血往头上涌，必能催出睡意和某种心智上的浑噩，那种浑噩不睡便得炸开。”
 
-「你的话还有个完没有？」瘦女人激愤地喊道。
+“你的话还有个完没有？”瘦女人激愤地喊道。
 
-「没有。」哲学家说。「睡从某些方面看确有用处。听歌剧、看影戏（bioscope），靠它再好不过；做白日梦的媒质，我知道再没有比它更妙的。作为一门才艺，它优雅；可当作消磨一夜的手段，它可笑得叫人无法容忍。亲爱的，你要是有话，这就请讲，但须记着，开口之前先想想。女人宜少见，不宜多听。安静是德行之始。沉默即是美。星星不喧哗。孩子应该总在床上。这些都是郑重的真理，无从驳倒；因此，关于它们，以沉默为宜。」
+“没有。”哲学家说。“睡从某些方面看确有用处。听歌剧、看影戏（bioscope），靠它再好不过；做白日梦的媒质，我知道再没有比它更妙的。作为一门才艺，它优雅；可当作消磨一夜的手段，它可笑得叫人无法容忍。亲爱的，你要是有话，这就请讲，但须记着，开口之前先想想。女人宜少见，不宜多听。安静是德行之始。沉默即是美。星星不喧哗。孩子应该总在床上。这些都是郑重的真理，无从驳倒；因此，关于它们，以沉默为宜。”
 
 ===Original===
 “Your stirabout is on the hob,” said the Thin Woman. “You can get it for yourself. I would not move the breadth of my nail if you were dying of hunger. I hope there’s lumps in it. A Leprecaun from Gort na Cloca Mora was here today. They’ll give it to you for robbing their pot of gold. You old thief, you! you lob-eared, crock-kneed fat-eye!”
@@ -550,11 +550,11 @@ The Thin Woman whizzed suddenly from where she stood and leaped into bed. From b
 “Finality is death. Perfection is finality. Nothing is perfect. There are lumps in it,” said the Philosopher.
 
 ===Chinese===
-「你的燕麦糊在炉架上，」瘦女人说。「自己拿去。你就是饿死，我也懒得动一根指甲盖。我巴不得里头结满疙瘩。今天来了个戈特纳克洛卡莫拉的矮妖。你抢了他们的金罐，他们要给你颜色瞧。你这老贼！你这招风耳、罗圈腿、肿泡眼的老东西！」
+“你的燕麦糊在炉架上，”瘦女人说。“自己拿去。你就是饿死，我也懒得动一根指甲盖。我巴不得里头结满疙瘩。今天来了个戈特纳克洛卡莫拉的矮妖。你抢了他们的金罐，他们要给你颜色瞧。你这老贼！你这招风耳、罗圈腿、肿泡眼的老东西！”
 
 瘦女人从原地嗖地蹿起来，一头扎进床上，从毯子底下冲她丈夫射出一只气得发亮的眼。她想一下子叫他风湿、牙痛、锁口风齐发。她若肯把心思只聚在其中一样上，兴许真能如愿叫丈夫吃些苦头，可她偏做不到。
 
-「终结即死亡。圆满即终结。万物无圆满。里头是有疙瘩。」哲学家说。
+“终结即死亡。圆满即终结。万物无圆满。里头是有疙瘩。”哲学家说。
 
 ### V / 第五章
 
@@ -578,19 +578,19 @@ When the Leprecaun came through the pine wood on the following day he met two ch
 ===Chinese===
 第二天，矮妖穿过松林，在离小屋不远的地方遇见了两个孩子。他把张开的右手举过头顶（这是仙灵和盖尔人通行的敬礼），本想径直走过去，一个念头却让他停住了脚。他在两个孩子面前坐下，盯着他们瞧了半天，他们也回盯着他瞧。末了他对男孩说：
 
-「你叫什么名字，小儿子（a vic vig O）？」
+“你叫什么名字，小儿子（a vic vig O）？”
 
-「谢默斯·贝格（Seumas Beg），先生。」男孩答道。
+“谢默斯·贝格（Seumas Beg），先生。”男孩答道。
 
-「这名字小小的。」矮妖说。
+“这名字小小的。”矮妖说。
 
-「这是我娘叫我的名字，先生。」男孩回道。
+“这是我娘叫我的名字，先生。”男孩回道。
 
-「那你爹叫你什么？」矮妖接着问。
+“那你爹叫你什么？”矮妖接着问。
 
-「谢默斯·罗根·梅尔杜因·奥卡瓦尔·麦克安德罗伊德（Seumas Roghan Maelduin O'Carbhail Mac an Droid）。」
+“谢默斯·罗根·梅尔杜因·奥卡瓦尔·麦克安德罗伊德（Seumas Roghan Maelduin O'Carbhail Mac an Droid）。”
 
-「这名字大大的。」矮妖说着，转向小女孩。「你叫什么名字，小姑娘（a cailin vig O）？」
+“这名字大大的。”矮妖说着，转向小女孩。“你叫什么名字，小姑娘（a cailin vig O）？”
 
 ===Original===
 “Brigid Beg, sir.”
@@ -612,21 +612,21 @@ And then the Leprecaun went back the way he had come. As he went he made little 
 So they did that.
 
 ===Chinese===
-「布里吉德·贝格（Brigid Beg），先生。」
+“布里吉德·贝格（Brigid Beg），先生。”
 
-「那你爹叫你什么？」
+“那你爹叫你什么？”
 
-「我爹从来不叫我，先生。」
+“我爹从来不叫我，先生。”
 
-「好啊，谢默辛（Seumaseen）、布里狄恩（Breedeen），你们是两个好孩子，我很喜欢你们。愿你们康健，直到我下回再来看你们。」
+“好啊，谢默辛（Seumaseen）、布里狄恩（Breedeen），你们是两个好孩子，我很喜欢你们。愿你们康健，直到我下回再来看你们。”
 
 说完，矮妖便从来路回去了。他一边走一边蹦着小跳、掰着手指，有时还一条腿蹭另一条腿。
 
-「这矮妖真好。」谢默斯说。
+“这矮妖真好。”谢默斯说。
 
-「我也喜欢他。」布里吉德说。
+“我也喜欢他。”布里吉德说。
 
-「听着，」谢默斯说，「我来当矮妖，你来当那两个孩子，我来问你们我们的名字。」
+“听着，”谢默斯说，“我来当矮妖，你来当那两个孩子，我来问你们我们的名字。”
 
 于是他们就这么玩了。
 
@@ -656,25 +656,25 @@ His sister smoothed out her dress shyly. “My name, sir, is Brigid Beg,” said
 ===Chinese===
 第二天，矮妖又来了。他在孩子们身边坐下，跟先前一样，先沉默了一小会儿。
 
-「您不打算问问我们的名字吗，先生？」谢默斯说。
+“您不打算问问我们的名字吗，先生？”谢默斯说。
 
-他的妹妹羞答答地抚平了裙子。「先生，我叫布里吉德·贝格。」她说。
+他的妹妹羞答答地抚平了裙子。“先生，我叫布里吉德·贝格。”她说。
 
-「你们玩过抓子儿（Jackstones）吗？」矮妖问。
+“你们玩过抓子儿（Jackstones）吗？”矮妖问。
 
-「没玩过，先生。」谢默斯答道。
+“没玩过，先生。”谢默斯答道。
 
-「我来教你们怎么玩抓子儿。」矮妖说着，捡起几个松果，就把这游戏教给了孩子们。
+“我来教你们怎么玩抓子儿。”矮妖说着，捡起几个松果，就把这游戏教给了孩子们。
 
-「你们玩过『台筐球』（Ball in the Decker）吗？」
+“你们玩过‘台筐球’（Ball in the Decker）吗？”
 
-「没玩过，先生。」谢默斯说。
+“没玩过，先生。”谢默斯说。
 
-「你们玩过『我能打个钉，叮呀当呀啷当奥；我能打个钉，叮呀当呀啷』吗？」
+“你们玩过‘我能打个钉，叮呀当呀啷当奥；我能打个钉，叮呀当呀啷’吗？”
 
-「没玩过，先生。」谢默斯答道。
+“没玩过，先生。”谢默斯答道。
 
-「那是个好玩意儿，」矮妖说，「『背上戴帽』（Cap-on-the-back）也好玩，还有『山羊尾巴上二十四码』（Twenty-four yards on the billy goat's tail）、『造城』（Towns）、『救援』（Relievo）、『跳山羊』（Leapfrog）。这些游戏我一并教你们，」矮妖说，「我再教你们玩『刀子戏』（Knifey）、『洞与弹珠』（Hole-and-taw）、还有『长角人对强盗』（Horneys and Robbers）。」
+“那是个好玩意儿，”矮妖说，“‘背上戴帽’（Cap-on-the-back）也好玩，还有‘山羊尾巴上二十四码’（Twenty-four yards on the billy goat's tail）、‘造城’（Towns）、‘救援’（Relievo）、‘跳山羊’（Leapfrog）。这些游戏我一并教你们，”矮妖说，“我再教你们玩‘刀子戏’（Knifey）、‘洞与弹珠’（Hole-and-taw）、还有‘长角人对强盗’（Horneys and Robbers）。”
 
 ===Original===
 “Leapfrog is the best one to start with, so I’ll teach it to you at once. Let you bend down like this, Breedeen, and you bend down like that a good distance away, Seumas. Now I jump over Breedeen’s back, and then I run and jump over Seumaseen’s back like this, and then I run ahead again and I bend down. Now, Breedeen, you jump over your brother, and then you jump over me, and run a good bit on and bend down again. Now, Seumas, it’s your turn; you jump over me and then over your sister, and then you run on and bend down again and I jump.”
@@ -686,13 +686,13 @@ His sister smoothed out her dress shyly. “My name, sir, is Brigid Beg,” said
 “I can jump better than Brigid already,” replied Seumas, “and I’ll jump as well as you do when I get more practice﻿—keep in your head, sir.”
 
 ===Chinese===
-「跳山羊最适合入门，这就教给你们。布里狄恩，你照这样弯下腰去；谢默辛，你在离她远远的地方照那样弯下腰。我先跳过布里狄恩的背，再跑过去像这样跳过谢默辛的背，然后又跑到前头弯下腰。好了，布里狄恩，你跳过你哥哥，再跳过我，往前跑上一截再弯下腰。谢默斯，轮到你了；你跳过我，再跳过你妹妹，然后往前跑，再弯下腰，我来跳。」
+“跳山羊最适合入门，这就教给你们。布里狄恩，你照这样弯下腰去；谢默辛，你在离她远远的地方照那样弯下腰。我先跳过布里狄恩的背，再跑过去像这样跳过谢默辛的背，然后又跑到前头弯下腰。好了，布里狄恩，你跳过你哥哥，再跳过我，往前跑上一截再弯下腰。谢默斯，轮到你了；你跳过我，再跳过你妹妹，然后往前跑，再弯下腰，我来跳。”
 
-「这游戏真棒，先生。」谢默斯说。
+“这游戏真棒，先生。”谢默斯说。
 
-「是棒，小儿子——头收低。」矮妖说。「这一跳跳得好，这一跳谁也比不过，谢默斯。」
+“是棒，小儿子——头收低。”矮妖说。“这一跳跳得好，这一跳谁也比不过，谢默斯。”
 
-「我已经跳得比布里吉德好了，」谢默斯答道，「等再多练练，我能跳得跟您一样好——头收低，先生。」
+“我已经跳得比布里吉德好了，”谢默斯答道，“等再多练练，我能跳得跟您一样好——头收低，先生。”
 
 ===Original===
 Almost without noticing it they had passed through the edge of the wood, and were playing into a rough field which was cumbered with big, grey rocks. It was the very last field in sight, and behind it the rough, heather-packed mountain sloped distantly away to the skyline. There was a raggedy blackberry hedge all round the field, and there were long, tough, haggard-looking plants growing in clumps here and there. Near a corner of this field there was a broad, low tree, and as they played they came near and nearer to it. The Leprecaun gave a back very close to the tree. Seumas ran and jumped and slid down a hole at the side of the tree. Then Brigid ran and jumped and slid down the same hole.
@@ -704,7 +704,7 @@ The Leprecaun cracked his fingers and rubbed one leg against the other, and then
 ===Chinese===
 不知不觉间，他们已经出了林子边，玩进了一片荒草地，地里横七竖八堆着灰色的巨岩。这是视线里最远的一片田，田后是嶙峋的石楠山，层层叠叠地向天边斜退下去。田的四周围着一道参差的黑莓树篱，这里一丛那里一簇，长着瘦长坚韧、蓬头垢面的草木。靠近田角有一棵矮胖的大树，他们玩着玩着，越离它越近。矮妖弯腰作背，正贴着那棵树。谢默斯跑过来一跳，顺着树边的洞滑了下去。接着布里吉德也跑过来一跳，顺着同一个洞滑了下去。
 
-「哎呀！」布里吉德只来得及说这一声，人已经一闪不见了。
+“哎呀！”布里吉德只来得及说这一声，人已经一闪不见了。
 
 矮妖掰了掰手指，一条腿蹭了蹭另一条腿，也一头扎进洞里，不见了踪影。
 
@@ -734,15 +734,15 @@ The Philosopher gazed at her for a moment.
 ===Chinese===
 瘦女人扑到他跟前——
 
-「当家的，」她说，「戈特纳克洛卡莫拉的矮妖把咱们的孩子拐走了。」
+“当家的，”她说，“戈特纳克洛卡莫拉的矮妖把咱们的孩子拐走了。”
 
 哲学家凝视了她片刻。
 
-「绑架，」他说，「几百年来一直是仙灵、吉卜赛人和东方强盗们爱操的营生。寻常的做法是把人掳走，扣押着索要赎金。赎金不到，便从肉票身上割下一只耳朵或一根手指，送去给相关的人，并附话：若不尽快妥当料理，一星期后胳膊或大腿跟着就来。」
+“绑架，”他说，“几百年来一直是仙灵、吉卜赛人和东方强盗们爱操的营生。寻常的做法是把人掳走，扣押着索要赎金。赎金不到，便从肉票身上割下一只耳朵或一根手指，送去给相关的人，并附话：若不尽快妥当料理，一星期后胳膊或大腿跟着就来。”
 
-「你可明白，」瘦女人激愤地说，「被拐走的是你亲生的孩子？」
+“你可明白，”瘦女人激愤地说，“被拐走的是你亲生的孩子？”
 
-「不明白。」哲学家说。「不过仙灵一族很少走这条路子：他们掳人通常不为赎金，而是出于偷窃的癖好，或另有幽微难明的、也许自有其功用的缘由；肉票被扣在他们的堡寨里，天长日久，忘了自己的来历，便成了仙灵之邦安分的顺民。绑架这营生，可绝不仅限于人类或仙灵。」
+“不明白。”哲学家说。“不过仙灵一族很少走这条路子：他们掳人通常不为赎金，而是出于偷窃的癖好，或另有幽微难明的、也许自有其功用的缘由；肉票被扣在他们的堡寨里，天长日久，忘了自己的来历，便成了仙灵之邦安分的顺民。绑架这营生，可绝不仅限于人类或仙灵。”
 
 ===Original===
 “Monster,” said the Thin Woman in a deep voice, “will you listen to me?”
@@ -762,19 +762,19 @@ The Philosopher gazed at her for a moment.
 That night the Philosopher was afflicted with the most extraordinary attack of rheumatism he had ever known, nor did he get any ease until the grey morning wearied his lady into a reluctant slumber.
 
 ===Chinese===
-「怪物，」瘦女人压低了声音，「你听不听我说？」
+“怪物，”瘦女人压低了声音，“你听不听我说？”
 
-「不听。」哲学家说。「许多食虫动物也行这风俗。譬如蚂蚁，是个体面的种族，生活在井然有序的社群里。他们已修成了一种极其繁复、极其人巧的文明，常远赴他乡从事殖民或别的远征，满载蚜虫等牲口归来；这些俘虏从此便做了共和国的仆役和家畜。既然他们既不杀俘虏、也不吃俘虏，这营生便只能称作绑架。蜜蜂也可作如是观——一个吃苦耐劳、勤勉肯干的种族，住在极难建造的六边形巢房里。人们观察到，她们有时自家没了蜂后，便从势弱的邻邦掳来一个，供自己驱使，既不害臊，也不留情，更不知悔。」
+“不听。”哲学家说。“许多食虫动物也行这风俗。譬如蚂蚁，是个体面的种族，生活在井然有序的社群里。他们已修成了一种极其繁复、极其人巧的文明，常远赴他乡从事殖民或别的远征，满载蚜虫等牲口归来；这些俘虏从此便做了共和国的仆役和家畜。既然他们既不杀俘虏、也不吃俘虏，这营生便只能称作绑架。蜜蜂也可作如是观——一个吃苦耐劳、勤勉肯干的种族，住在极难建造的六边形巢房里。人们观察到，她们有时自家没了蜂后，便从势弱的邻邦掳来一个，供自己驱使，既不害臊，也不留情，更不知悔。”
 
-「你到底明不明白？」瘦女人尖叫道。
+“你到底明不明白？”瘦女人尖叫道。
 
-「不明白。」哲学家说。「据传亚热带的猿猴也拐孩子，而且据说待孩子极其温柔：椰子、山药、大蕉，还有赤道一带的种种吃食，全都慷慨至极地分享；抱着娇嫩的俘虏从一棵树送到另一棵树（树与树、树与地，常常都隔着老远），一路小心呵护，慈爱备至。」
+“不明白。”哲学家说。“据传亚热带的猿猴也拐孩子，而且据说待孩子极其温柔：椰子、山药、大蕉，还有赤道一带的种种吃食，全都慷慨至极地分享；抱着娇嫩的俘虏从一棵树送到另一棵树（树与树、树与地，常常都隔着老远），一路小心呵护，慈爱备至。”
 
-「我上床了，」瘦女人说，「你的燕麦糊在炉架上。」
+“我上床了，”瘦女人说，“你的燕麦糊在炉架上。”
 
-「里头有疙瘩吗，亲爱的？」哲学家问。
+“里头有疙瘩吗，亲爱的？”哲学家问。
 
-「但愿有。」瘦女人答着，一头跳上了床。
+“但愿有。”瘦女人答着，一头跳上了床。
 
 那天夜里，哲学家害上了平生最离奇的一场风湿，直到灰蒙蒙的清晨熬得他的太太困极睡去，他才得了片刻安宁。
 
@@ -812,31 +812,31 @@ The Thin Woman of Inis Magrath slept very late that morning, but when she did aw
 ===Chinese===
 那天早晨，伊尼斯马格拉的瘦女人一觉睡到很晚才醒，可一醒来，心头火急火燎，连早饭都等不得细吃。一放下饭碗，她就戴上软帽、披上披肩，穿过松林，朝戈特纳克洛卡莫拉的方向去了。不多时她到了那片石块累累的田里，走到东南角的大树前，捡起一块小石头，咚咚地敲起树干来。她敲得别有章法：先两下，再三下，再一下。洞里传上来一个声音。
 
-「请问是哪一位？」那声音问。
+“请问是哪一位？”那声音问。
 
-「伊尼斯马格拉的班纳·德罗伊德（Ban na Droid），你清楚得很。」她答道。
+“伊尼斯马格拉的班纳·德罗伊德（Ban na Droid），你清楚得很。”她答道。
 
-「我这就上来，贵妇人。」那声音说。转眼间，矮妖从洞里跳了出来。
+“我这就上来，贵妇人。”那声音说。转眼间，矮妖从洞里跳了出来。
 
-「谢默斯和布里吉德·贝格在哪儿？」瘦女人厉声问。
+“谢默斯和布里吉德·贝格在哪儿？”瘦女人厉声问。
 
-「我怎么知道他们在哪儿？」矮妖答道，「这会儿他们不正该在家里吗？」
+“我怎么知道他们在哪儿？”矮妖答道，“这会儿他们不正该在家里吗？”
 
-「要是他们在家里，我才不来这儿找。」她回道，「我认定人在你手里。」
+“要是他们在家里，我才不来这儿找。”她回道，“我认定人在你手里。”
 
-「那就搜我。」矮妖说着，敞开了马甲。
+“那就搜我。”矮妖说着，敞开了马甲。
 
-「他们就在下头你的小房子里，」瘦女人怒道，「你越早放他们上来，对你和你那五个兄弟就越有好处。」
+“他们就在下头你的小房子里，”瘦女人怒道，“你越早放他们上来，对你和你那五个兄弟就越有好处。”
 
-「贵妇人，」矮妖说，「您可以自己下到我们的小房子里瞧瞧。这话再公道没有了。」
+“贵妇人，”矮妖说，“您可以自己下到我们的小房子里瞧瞧。这话再公道没有了。”
 
-「我钻不下去，」她说，「我块头太大。」
+“我钻不下去，”她说，“我块头太大。”
 
-「您知道把自己变小的法子。」矮妖答道。
+“您知道把自己变小的法子。”矮妖答道。
 
-「可我要是变不回来呢？」瘦女人说，「到那时你和你的脏兄弟们还不是想怎么着就怎么着。你要是不放孩子们上来，」她接着说，「我就唤克罗根康盖尔的希神族来对付你。伊利安纳格拉斯（Oilean na Glas）的克卢里肯偷了女王的娃娃，落了个什么下场，你是知道的——落到你头上，只会更惨。今夜月亮升起前，孩子们要是还没回到我屋里，我就去找我娘家的人。这话你原样告诉你那五个丑兄弟。愿你康健。」她补了一句，大步走了。
+“可我要是变不回来呢？”瘦女人说，“到那时你和你的脏兄弟们还不是想怎么着就怎么着。你要是不放孩子们上来，”她接着说，“我就唤克罗根康盖尔的希神族来对付你。伊利安纳格拉斯（Oilean na Glas）的克卢里肯偷了女王的娃娃，落了个什么下场，你是知道的——落到你头上，只会更惨。今夜月亮升起前，孩子们要是还没回到我屋里，我就去找我娘家的人。这话你原样告诉你那五个丑兄弟。愿你康健。”她补了一句，大步走了。
 
-「愿您也康健，贵妇人。」矮妖说着，单腿立着，直到她走出了视线，才又滑进洞里去。
+“愿您也康健，贵妇人。”矮妖说着，单腿立着，直到她走出了视线，才又滑进洞里去。
 
 ===Original===
 When the Thin Woman was going back through the pine wood she saw Meehawl MacMurrachu travelling in the same direction and his brows were in a tangle of perplexity.
@@ -862,23 +862,23 @@ After a few minutes the Thin Woman spoke again.
 ===Chinese===
 瘦女人往回走，穿过松林时，瞧见米霍尔·麦克穆拉赫也朝这个方向走来，眉头拧着一团乱麻。
 
-「愿上帝与你同在，米霍尔·麦克穆拉赫。」她说。
+“愿上帝与你同在，米霍尔·麦克穆拉赫。”她说。
 
-「愿上帝和圣母与您同在，太太。」他答道，「我今天愁得很。」
+“愿上帝和圣母与您同在，太太。”他答道，“我今天愁得很。”
 
-「你怎么就不该愁呢？」瘦女人说。
+“你怎么就不该愁呢？”瘦女人说。
 
-「我来是想跟您当家的商量一件特别的事。」
+“我来是想跟您当家的商量一件特别的事。”
 
-「要论说话，米霍尔，你可来对门了。」
+“要论说话，米霍尔，你可来对门了。”
 
-「他可真是个了不起的人物，没错。」米霍尔说。
+“他可真是个了不起的人物，没错。”米霍尔说。
 
 过了几分钟，瘦女人又开口了。
 
-「打这儿我就闻得见他烟斗的味儿。你这会儿就进去吧，我在外头待一阵，你们俩说话的声音会叫我头疼。」
+“打这儿我就闻得见他烟斗的味儿。你这会儿就进去吧，我在外头待一阵，你们俩说话的声音会叫我头疼。”
 
-「您乐意怎么着就怎么着，太太。」她的同伴说着，走进了小屋。
+“您乐意怎么着就怎么着，太太。”她的同伴说着，走进了小屋。
 
 ===Original===
 Meehawl MacMurrachu had good reason to be perplexed. He was the father of one child only, and she was the most beautiful girl in the whole world. The pity of it was that no one at all knew she was beautiful, and she did not even know it herself. At times when she bathed in the eddy of a mountain stream and saw her reflection looking up from the placid water she thought that she looked very nice, and then a great sadness would come upon her, for what is the use of looking nice if there is no one to see one’s beauty? Beauty, also, is usefulness. The arts as well as the crafts, the graces equally with the utilities must stand up in the marketplace and be judged by the gombeen men.
@@ -902,7 +902,7 @@ Indeed, everything in her quiet world loved this girl: but very slowly there was
 One morning she lay among the long, warm grasses. She watched a bird who soared and sang for a little time, and then it sped swiftly away down the steep air and out of sight in the blue distance. Even when it was gone the song seemed to ring in her ears. It seemed to linger with her as a faint, sweet echo, coming fitfully, with little pauses as though a wind disturbed it, and careless, distant eddies. After a few moments she knew it was not a bird. No bird’s song had that consecutive melody, for their themes are as careless as their wings. She sat up and looked about her, but there was nothing in sight: the mountains sloped gently above her and away to the clear sky; around her the scattered clumps of heather were drowsing in the sunlight; far below she could see her father’s house, a little grey patch near some trees﻿—and then the music stopped and left her wondering.
 
 ===Chinese===
-一天早晨，她躺在长长的、暖烘烘的草里。她望着一头鸟儿，盘旋着唱了一会儿，随即顺着陡直的气流急掠而下，在碧蓝的远处没了影。鸟儿去了，歌声却还像在她耳边回响，像一缕淡淡的、甜甜的回音伴着她，断断续续，时时歇一歇，仿佛有风搅扰它，还有那漫不经心的、远远的旋涡。过了一会儿她明白过来，这不是鸟。没有哪只鸟的歌唱得出那样连绵的曲调，鸟的主题跟它们的翅膀一样漫不经心。她坐起身四下张望，什么也看不见：山峦在她头顶温柔地斜上去，融进晴空；四下里一丛丛石楠在阳光里打盹；远远的下方，她看得见父亲的屋子，树旁一小块灰斑——这时音乐停了，留下她怔怔地出神。
+一天早晨，她躺在长长的、暖烘烘的草里。她望着一只鸟儿，盘旋着唱了一会儿，随即顺着陡直的气流急掠而下，在碧蓝的远处没了影。鸟儿去了，歌声却还像在她耳边回响，像一缕淡淡的、甜甜的回音伴着她，断断续续，时时歇一歇，仿佛有风搅扰它，还有那漫不经心的、远远的旋涡。过了一会儿她明白过来，这不是鸟。没有哪只鸟的歌唱得出那样连绵的曲调，鸟的主题跟它们的翅膀一样漫不经心。她坐起身四下张望，什么也看不见：山峦在她头顶温柔地斜上去，融进晴空；四下里一丛丛石楠在阳光里打盹；远远的下方，她看得见父亲的屋子，树旁一小块灰斑——这时音乐停了，留下她怔怔地出神。
 
 ===Original===
 She could not find her goats anywhere although for a long time she searched. They came to her at last of their own accord from behind a fold in the hills, and they were more wildly excited than she had ever seen them before. Even the cows forsook their solemnity and broke into awkward gambols around her. As she walked home that evening a strange elation taught her feet to dance. Hither and thither she flitted in front of the beasts and behind them. Her feet tripped to a wayward measure. There was a tune in her ears and she danced to it, throwing her arms out and above her head and swaying and bending as she went. The full freedom of her body was hers now: the lightness and poise and certainty of her limbs delighted her, and the strength that did not tire delighted her also. The evening was full of peace and quietude, the mellow, dusky sunlight made a path for her feet, and everywhere through the wide fields birds were flashing and singing, and she sang with them a song that had no words and wanted none.
@@ -964,23 +964,23 @@ After a few moments of this silence he placed the reed to his lips and played a 
 ===Chinese===
 这样沉默了片刻，他把笛子举到唇边，吹了一支哀婉的小调，然后用一个古怪的嗓音对她说话——那声音像一阵风，从遥远的地方吹来。
 
-「你叫什么名字，牧羊女（Shepherd Girl）？」他说。
+“你叫什么名字，牧羊女（Shepherd Girl）？”他说。
 
-「卡蒂琳，英金·尼·麦克穆拉赫（Caitilin, Ingin Ni Murrachu）。」她低声说。
+“卡蒂琳，英金·尼·麦克穆拉赫（Caitilin, Ingin Ni Murrachu）。”她低声说。
 
-「麦克穆拉赫的女儿，」他说，「我来自一个很远的地方，那里有高山。在那地方跟着羊群走的男人和姑娘们都认得我、爱我，因为我是牧人之主（Master of the Shepherds）。阳光里我到他们当中去，他们就唱啊跳啊，欢喜得很；可在这个地方，没有人对我行过一点敬礼。牧人听见我的笛声在牧场上响，撒腿就跑；姑娘们见我在草地上跳舞，吓得尖叫。在这个陌生的国度，我非常孤单。你呢，虽然和着我的笛声跳了舞，也拿手挡住脸不看我，不行一点敬礼。」
+“麦克穆拉赫的女儿，”他说，“我来自一个很远的地方，那里有高山。在那地方跟着羊群走的男人和姑娘们都认得我、爱我，因为我是牧人之主（Master of the Shepherds）。阳光里我到他们当中去，他们就唱啊跳啊，欢喜得很；可在这个地方，没有人对我行过一点敬礼。牧人听见我的笛声在牧场上响，撒腿就跑；姑娘们见我在草地上跳舞，吓得尖叫。在这个陌生的国度，我非常孤单。你呢，虽然和着我的笛声跳了舞，也拿手挡住脸不看我，不行一点敬礼。”
 
-「只要是对的，您说什么我都照做。」她说。
+“只要是对的，您说什么我都照做。”她说。
 
-「你不该因为一件事是对的才去做，而该因为那是你的心愿。『对』是一个词，『错』是一个词，可太阳清早照耀，露水黄昏降落，从不想到这些毫无意思的词。蜜蜂飞向花朵，种子出门远游，快快活活。那是对吗，牧羊女？——也是错。我到你这里来，因为蜜蜂到花那里去——这是错！可我若不到你这里来，还能到谁那里去？没有对，也没有错，只有诸神的意愿。」
+“你不该因为一件事是对的才去做，而该因为那是你的心愿。‘对’是一个词，‘错’是一个词，可太阳清早照耀，露水黄昏降落，从不想到这些毫无意思的词。蜜蜂飞向花朵，种子出门远游，快快活活。那是对吗，牧羊女？——也是错。我到你这里来，因为蜜蜂到花那里去——这是错！可我若不到你这里来，还能到谁那里去？没有对，也没有错，只有诸神的意愿。”
 
-「我怕您。」姑娘说。
+“我怕您。”姑娘说。
 
-「你怕我，因为我的腿毛茸茸的，像山羊的腿。好好看看它们吧，姑娘，要知道它们当真是兽的腿，这样你就再不会害怕了。你难道不爱兽吗？你实在应该爱它们，因为它们或温顺或凶猛地向你渴慕，盼你的手落在它们头上，像我一样。我若不是生就这副模样，我就不会来找你，因为我用不着你。人既是一尊神，又是一头兽。他的头向往星辰，他的脚却安于田间的草丛；哪一天他抛弃了他脚下站立的那头兽，世上便不会再有男人，不会再有女人，不朽的诸神就会把这个世界像一口烟似地吹散。」
+“你怕我，因为我的腿毛茸茸的，像山羊的腿。好好看看它们吧，姑娘，要知道它们当真是兽的腿，这样你就再不会害怕了。你难道不爱兽吗？你实在应该爱它们，因为它们或温顺或凶猛地向你渴慕，盼你的手落在它们头上，像我一样。我若不是生就这副模样，我就不会来找你，因为我用不着你。人既是一尊神，又是一头兽。他的头向往星辰，他的脚却安于田间的草丛；哪一天他抛弃了他脚下站立的那头兽，世上便不会再有男人，不会再有女人，不朽的诸神就会把这个世界像一口烟似地吹散。”
 
-「我不知道您要我做什么。」姑娘说。
+“我不知道您要我做什么。”姑娘说。
 
-「我要你想要我。我要你忘掉对与错；要你像兽一样快活，像花儿鸟儿一样无忧无虑。要你活到你天性的深处，如同活到它的高处。高处确实有星星，它们要给你做额上的花环。可深处与高处一般高。深处深得奇妙，最深的深处最为丰饶。那里也有星星，比高天上的更亮。高处的名字叫智慧，深处的名字叫爱。你若不深深地、无所畏惧地扎下去，它们怎能相遇、怎能结果？智慧是灵魂，是灵魂的翅膀；爱是那头向下走的毛茸茸的兽。它英武地潜下去，潜到思想之下、智慧之外，再升起来，升得同它当初沉下去的一样高。智慧正直而洁净，爱却不洁而神圣。我歌颂那头兽，歌颂那场沉潜：歌颂大不洁在火中洗净自己：歌颂那不在尺度、坚冰或头脑里出生、而在脚、热血和狂怒的脉搏里出生的思想。生命的冠冕并不藏在太阳里：智慧的诸神把它深深埋下，埋在深思者找不着、善良者也找不着的地方：唯有快活的人、冒险的人、不管不顾一头扎下去的人，会把它捧回来给智者瞧，叫他们大吃一惊。万物都在光里给人看见——容易看见的东西，我们怎么珍视得了？可藏起来的珍宝，会因我们的寻找而愈加贵重：因我们的悲伤而愈加美丽：因我们的渴求而愈加高贵。跟我走吧，牧羊女，穿过田野去，我们无忧无虑、快快活活，让思想自己来找我们——找是思想的本分，它急着找到我们，比我们急着被找到还急。」
+“我要你想要我。我要你忘掉对与错；要你像兽一样快活，像花儿鸟儿一样无忧无虑。要你活到你天性的深处，如同活到它的高处。高处确实有星星，它们要给你做额上的花环。可深处与高处一般高。深处深得奇妙，最深的深处最为丰饶。那里也有星星，比高天上的更亮。高处的名字叫智慧，深处的名字叫爱。你若不深深地、无所畏惧地扎下去，它们怎能相遇、怎能结果？智慧是灵魂，是灵魂的翅膀；爱是那头向下走的毛茸茸的兽。它英武地潜下去，潜到思想之下、智慧之外，再升起来，升得同它当初沉下去的一样高。智慧正直而洁净，爱却不洁而神圣。我歌颂那头兽，歌颂那场沉潜：歌颂大不洁在火中洗净自己：歌颂那不在尺度、坚冰或头脑里出生、而在脚、热血和狂怒的脉搏里出生的思想。生命的冠冕并不藏在太阳里：智慧的诸神把它深深埋下，埋在深思者找不着、善良者也找不着的地方：唯有快活的人、冒险的人、不管不顾一头扎下去的人，会把它捧回来给智者瞧，叫他们大吃一惊。万物都在光里给人看见——容易看见的东西，我们怎么珍视得了？可藏起来的珍宝，会因我们的寻找而愈加贵重：因我们的悲伤而愈加美丽：因我们的渴求而愈加高贵。跟我走吧，牧羊女，穿过田野去，我们无忧无虑、快快活活，让思想自己来找我们——找是思想的本分，它急着找到我们，比我们急着被找到还急。”
 
 ===Original===
 So Caitilin Ni Murrachu arose and went with him through the fields, and she did not go with him because of love, nor because his words had been understood by her, but only because he was naked and unashamed.
@@ -1014,19 +1014,19 @@ He left the Thin Woman of Inis Magrath taking snuff under a pine tree and went i
 
 他把伊尼斯马格拉的瘦女人留在松树下吸鼻烟，自己进了屋。
 
-进门时他说：「愿上帝保佑这一家子。」
+进门时他说：“愿上帝保佑这一家子。”
 
-「愿上帝也与您同在，米霍尔·麦克穆拉赫。」哲学家说。
+“愿上帝也与您同在，米霍尔·麦克穆拉赫。”哲学家说。
 
-「我今天愁得厉害，先生，」米霍尔说，「您肯给我出个主意，我就感恩不尽了。」
+“我今天愁得厉害，先生，”米霍尔说，“您肯给我出个主意，我就感恩不尽了。”
 
-「这个给得。」哲学家答道。
+“这个给得。”哲学家答道。
 
-「天底下再没有比您老更行的了，这点小事也不劳您费神。您给的那洗衣板的主意，真是个了不得的主意。我先前没来谢您，不是不想来，是叫戈特纳克洛卡莫拉的矮妖们害的那场恶风湿折腾得抬手动不得脚——叫他们八辈子倒霉！我给拧得七扭八歪，您只要瞧我一眼，眼睛都要看斜了；我受的那份疼，准得吓您一跳。」
+“天底下再没有比您老更行的了，这点小事也不劳您费神。您给的那洗衣板的主意，真是个了不得的主意。我先前没来谢您，不是不想来，是叫戈特纳克洛卡莫拉的矮妖们害的那场恶风湿折腾得抬手动不得脚——叫他们八辈子倒霉！我给拧得七扭八歪，您只要瞧我一眼，眼睛都要看斜了；我受的那份疼，准得吓您一跳。”
 
-「吓不着。」哲学家说。
+“吓不着。”哲学家说。
 
-「不碍事。」米霍尔说。「我为的是我家小女儿卡蒂琳。三天来，我连她的一点影儿都没见着。我老婆起先说，是仙灵把她带走了；后来又说，是跟一个带着乐器的走乡艺人跑了；再后来又说，兴许丫头直挺挺躺在哪条沟底，眼睛睁得老大，夜里瞪着月亮，白天瞪着太阳，一直瞪到乌鸦把她找见。」
+“不碍事。”米霍尔说。“我为的是我家小女儿卡蒂琳。三天来，我连她的一点影儿都没见着。我老婆起先说，是仙灵把她带走了；后来又说，是跟一个带着乐器的走乡艺人跑了；再后来又说，兴许丫头直挺挺躺在哪条沟底，眼睛睁得老大，夜里瞪着月亮，白天瞪着太阳，一直瞪到乌鸦把她找见。”
 
 ===Original===
 The Philosopher drew his chair closer to Meehawl.
@@ -1054,25 +1054,25 @@ The Philosopher drew his chair closer to Meehawl.
 ===Chinese===
 哲学家把椅子朝米霍尔拉近了些。
 
-「女儿这东西，」他说，「自打设立以来，就是父母操心的一大根源。女子心性的轻浮，在还没活到学会遮掩毛病和弱点的年纪的人身上，表现得再明白不过；所以冒失事儿从年轻姑娘身上支棱出来，就像枝条从灌木上支棱出来一样。」
+“女儿这东西，”他说，“自打设立以来，就是父母操心的一大根源。女子心性的轻浮，在还没活到学会遮掩毛病和弱点的年纪的人身上，表现得再明白不过；所以冒失事儿从年轻姑娘身上支棱出来，就像枝条从灌木上支棱出来一样。”
 
-「谁要驳这一句——」米霍尔说。
+“谁要驳这一句——”米霍尔说。
 
-「不过女孩儿家自有大自然的特准。她们出生的数量大大超过男孩，多得惊人，照此说来，不妨承认她们对男性占着优势；但少数永远统治多数，这条久经证明的法则，可以宽宽我们的心，不然那恐惧可要叫人受不了。」
+“不过女孩儿家自有大自然的特准。她们出生的数量大大超过男孩，多得惊人，照此说来，不妨承认她们对男性占着优势；但少数永远统治多数，这条久经证明的法则，可以宽宽我们的心，不然那恐惧可要叫人受不了。”
 
-「这话不假。」米霍尔说。「先生您留意过没有，一窝小狗崽——」
+“这话不假。”米霍尔说。“先生您留意过没有，一窝小狗崽——”
 
-「没留意过。」哲学家说。「说来奇怪，某些行当和职业，总爱沿母系传下去。蜜蜂和蚂蚁中间，为王这门职业永远是女性的；酒馆老板也是母传女。你一定留意过，每个酒馆老板都有三个魅力非凡的女儿。缺了这些迹象，我们对这种人卖的酒就该斜着眼瞧，料定他的酒里掺水超了份——因为他的长女既已坏掉，他的诚实还怎么保全？」
+“没留意过。”哲学家说。“说来奇怪，某些行当和职业，总爱沿母系传下去。蜜蜂和蚂蚁中间，为王这门职业永远是女性的；酒馆老板也是母传女。你一定留意过，每个酒馆老板都有三个魅力非凡的女儿。缺了这些迹象，我们对这种人卖的酒就该斜着眼瞧，料定他的酒里掺水超了份——因为他的长女既已坏掉，他的诚实还怎么保全？”
 
-「这得聪明脑袋才答得上。」米霍尔说。
+“这得聪明脑袋才答得上。”米霍尔说。
 
-「用不着。」哲学家说。「放眼自然界，雌性趋于多配。」
+“用不着。”哲学家说。“放眼自然界，雌性趋于多配。”
 
-「要是我那苦命的丫头真挺在沟里——」米霍尔说。
+“要是我那苦命的丫头真挺在沟里——”米霍尔说。
 
-「不要紧。」哲学家说。「许多种族都曾想法子给这种女性的增殖设限。某些东方民族把神的名号加给鳄鱼、毒蛇和林中猛虎，再拿多余的女儿去喂它们。在中国，这类牺牲同样被辩护为体面而合算的做法。但大体而论，如果女儿非裁减不可，比起东方那种宗教歇斯底里的折衷，我更赞成你这种『丢失』的法子。」
+“不要紧。”哲学家说。“许多种族都曾想法子给这种女性的增殖设限。某些东方民族把神的名号加给鳄鱼、毒蛇和林中猛虎，再拿多余的女儿去喂它们。在中国，这类牺牲同样被辩护为体面而合算的做法。但大体而论，如果女儿非裁减不可，比起东方那种宗教歇斯底里的折衷，我更赞成你这种‘丢失’的法子。”
 
-「我向您起誓，先生，」米霍尔说，「您说的这些我压根儿一点不懂。」
+“我向您起誓，先生，”米霍尔说，“您说的这些我压根儿一点不懂。”
 
 ===Original===
 “That,” said the Philosopher, “may be accounted for in three ways﻿—firstly, there is a lack of cerebral continuity: that is, faulty attention; secondly, it might be due to a local peculiarity in the conformation of the skull, or, perhaps, a superficial instead of a deep indenting of the cerebral coil; and thirdly﻿—”
@@ -1098,27 +1098,27 @@ The Philosopher drew his chair closer to Meehawl.
 “I know,” said the Philosopher. “Did you happen to look at your goats?”
 
 ===Chinese===
-「这个嘛，」哲学家说，「可以有三层解释——第一，脑子的连贯性欠佳：也就是注意力有毛病；第二，可能是头颅构造上有一处局部特点，或者，脑回压得浅了，没压到深处；第三——」
+“这个嘛，”哲学家说，“可以有三层解释——第一，脑子的连贯性欠佳：也就是注意力有毛病；第二，可能是头颅构造上有一处局部特点，或者，脑回压得浅了，没压到深处；第三——”
 
-「先生您听说过那个人没有，」米霍尔说，「头皮叫枪崩掉了，他们把白铁盘子的底焊在他脑壳顶上，隔着盘子都听得见他脑子在里头嘀嗒嘀嗒地走，活脱脱一只沃特伯里怀表（Waterbury watch）？」
+“先生您听说过那个人没有，”米霍尔说，“头皮叫枪崩掉了，他们把白铁盘子的底焊在他脑壳顶上，隔着盘子都听得见他脑子在里头嘀嗒嘀嗒地走，活脱脱一只沃特伯里怀表（Waterbury watch）？”
 
-「没听说过。」哲学家说。「第三，可能——」
+“没听说过。”哲学家说。“第三，可能——”
 
-「是我女儿的事啊，卡蒂琳，先生。」米霍尔可怜巴巴地说。「兴许她正躺在哪条沟底，乌鸦在啄她的眼睛。」
+“是我女儿的事啊，卡蒂琳，先生。”米霍尔可怜巴巴地说。“兴许她正躺在哪条沟底，乌鸦在啄她的眼睛。”
 
-「她死于什么病？」哲学家问。
+“她死于什么病？”哲学家问。
 
-「我老婆不过是说，兴许她死了；又说，兴许叫仙灵带走了；还说，兴许跟那个带乐器的走乡人跑了。她说那是架六角手风琴（concertina），可依我自己想，他拿的是支笛子。」
+“我老婆不过是说，兴许她死了；又说，兴许叫仙灵带走了；还说，兴许跟那个带乐器的走乡人跑了。她说那是架六角手风琴（concertina），可依我自己想，他拿的是支笛子。”
 
-「那走乡的是什么人？」
+“那走乡的是什么人？”
 
-「我从没见过他，」米霍尔说，「不过有一天我往山上走了几竿远，听见他在吹——那音乐又细又尖，像是从锡哨里吹出来的。我到处找他，可连他一根毫毛也没瞧见。」
+“我从没见过他，”米霍尔说，“不过有一天我往山上走了几竿远，听见他在吹——那音乐又细又尖，像是从锡哨里吹出来的。我到处找他，可连他一根毫毛也没瞧见。”
 
-「嗯？」哲学家说。
+“嗯？”哲学家说。
 
-「我到处找——」米霍尔说。
+“我到处找——”米霍尔说。
 
-「我知道。」哲学家说。「你可曾碰巧看看你的山羊？」
+“我知道。”哲学家说。“你可曾碰巧看看你的山羊？”
 
 ===Original===
 “I couldn’t well help doing that,” said Meehawl.
@@ -1150,33 +1150,33 @@ The Philosopher continued﻿—
 “Not an idea in the world.”
 
 ===Chinese===
-「这个不看也难。」米霍尔说。
+“这个不看也难。”米霍尔说。
 
-「它们在干什么？」哲学家急切地问。
+“它们在干什么？”哲学家急切地问。
 
-「它们在田里你撞我我撞你，又用后腿直立起来，蹦跶得那叫一个欢，瞧着它们那副走相，我笑得肚子都疼了。」
+“它们在田里你撞我我撞你，又用后腿直立起来，蹦跶得那叫一个欢，瞧着它们那副走相，我笑得肚子都疼了。”
 
-「这可非常有意思。」哲学家说。
+“这可非常有意思。”哲学家说。
 
-「您这话当真？」米霍尔说。
+“您这话当真？”米霍尔说。
 
-「当真。」哲学家说，「缘故是这样的——世上大多数种族，早晚都曾——」
+“当真。”哲学家说，“缘故是这样的——世上大多数种族，早晚都曾——”
 
-「是我家小女儿卡蒂琳的事啊，先生。」米霍尔说。
+“是我家小女儿卡蒂琳的事啊，先生。”米霍尔说。
 
-「我正料理着呢。」哲学家答道。
+“我正料理着呢。”哲学家答道。
 
-「多谢您费心。」米霍尔回道。
+“多谢您费心。”米霍尔回道。
 
 哲学家接着说——
 
-「世上大多数种族，早晚都曾蒙这位神祇光临，他的名号是『伟大的潘神』（Great God Pan）；可没有任何记载说他到过爱尔兰，而且至少在有史可查的年代里，他从没在这片海岸上落过脚。他在埃及、波斯和希腊住过许多许多年；他的帝国虽说号称遍及寰宇，这份普世的统治权却从来有人争夺，往后也永远有人争夺；不过，无论他的疆土被削得多么小，他永远不缺一个王国——在那里，他行使王权，子民欢欣鼓舞、如痴如狂地拥戴他。」
+“世上大多数种族，早晚都曾蒙这位神祇光临，他的名号是‘伟大的潘神’（Great God Pan）；可没有任何记载说他到过爱尔兰，而且至少在有史可查的年代里，他从没在这片海岸上落过脚。他在埃及、波斯和希腊住过许多许多年；他的帝国虽说号称遍及寰宇，这份普世的统治权却从来有人争夺，往后也永远有人争夺；不过，无论他的疆土被削得多么小，他永远不缺一个王国——在那里，他行使王权，子民欢欣鼓舞、如痴如狂地拥戴他。”
 
-「他是老一辈的神仙吗，先生？」米霍尔问。
+“他是老一辈的神仙吗，先生？”米霍尔问。
 
-「正是。」哲学家答道，「他到这地方来，可没安着好心。他为什么偏偏掳走你女儿，你可有半点头绪？」
+“正是。”哲学家答道，“他到这地方来，可没安着好心。他为什么偏偏掳走你女儿，你可有半点头绪？”
 
-「半点也没有。」
+“半点也没有。”
 
 ===Original===
 “Is your daughter beautiful?”
@@ -1202,27 +1202,27 @@ The Philosopher continued﻿—
 “I’ll find him, sure enough,” replied the Philosopher.
 
 ===Chinese===
-「你女儿生得美吗？」
+“你女儿生得美吗？”
 
-「这我说不上，我从来没往那上头看过她。不过她挤奶是把好手，力气赛得过男人。一袋面粉她夹在胳膊底下就走，比我还轻巧；话虽如此，她是个胆小的生灵。」
+“这我说不上，我从来没往那上头看过她。不过她挤奶是把好手，力气赛得过男人。一袋面粉她夹在胳膊底下就走，比我还轻巧；话虽如此，她是个胆小的生灵。”
 
-「不管缘故是什么，人准在他手里；我还有一想：指他找到这姑娘的，多半是戈特的矮妖。自从他们的鸟被弄死，他们跟你结了仇，这你知道吧？」
+“不管缘故是什么，人准在他手里；我还有一想：指他找到这姑娘的，多半是戈特的矮妖。自从他们的鸟被弄死，他们跟你结了仇，这你知道吧？”
 
-「忘不了的，他们还日夜拿苦刑拧我呢。」
+“忘不了的，他们还日夜拿苦刑拧我呢。”
 
-「你可以放心，」哲学家说，「他只要还在什么地方，那地方准是戈特纳克洛卡莫拉；他人生地不熟，没人指点就没处可去，而矮妖们从太古以来就认得这一乡的每一个窟窿每一个角落。我倒想亲自上去跟他谈谈，可半点用也不会有；你去，也一样白搭。他对一切成年人都有法力，叫他中招的人，不是跑去灌得烂醉，就是见一个爱一个，还要动手动脚，干出些我不便对你细说的事来。唯有小孩子能靠近他，因为孩子不到怀春的年纪，他使不上法力；一到年纪，他照旧对他们行使君权。我打算叫我家两个孩子给他捎句话，就说他这事办得不体面，要是他不放过那姑娘、不回他自己的国家去，我们就去请安格斯·奥格（Angus Óg）。」
+“你可以放心，”哲学家说，“他只要还在什么地方，那地方准是戈特纳克洛卡莫拉；他人生地不熟，没人指点就没处可去，而矮妖们从太古以来就认得这一乡的每一个窟窿每一个角落。我倒想亲自上去跟他谈谈，可半点用也不会有；你去，也一样白搭。他对一切成年人都有法力，叫他中招的人，不是跑去灌得烂醉，就是见一个爱一个，还要动手动脚，干出些我不便对你细说的事来。唯有小孩子能靠近他，因为孩子不到怀春的年纪，他使不上法力；一到年纪，他照旧对他们行使君权。我打算叫我家两个孩子给他捎句话，就说他这事办得不体面，要是他不放过那姑娘、不回他自己的国家去，我们就去请安格斯·奥格（Angus Óg）。”
 
-「我想，他三下五除二就能把他收拾了。」
+“我想，他三下五除二就能把他收拾了。”
 
-「多半能；可他也可能把姑娘据为己有，这同是一样。」
+“多半能；可他也可能把姑娘据为己有，这同是一样。”
 
-「唉，那也比落在那一位手里强，他到底是自家的神，相识的魔鬼总强过不相识的魔鬼。」
+“唉，那也比落在那一位手里强，他到底是自家的神，相识的魔鬼总强过不相识的魔鬼。”
 
-「安格斯·奥格是一位神。」哲学家正色道。
+“安格斯·奥格是一位神。”哲学家正色道。
 
-「这我知道，先生，」米霍尔回道，「不过是我嘴上的一个说法。可老爷您怎么寻得着安格斯呢？我听说他一百年没露过面了，只有一夜里，他在基尔马肖格（Kilmasheogue）山上跟一个人说了半个钟头的话。」
+“这我知道，先生，”米霍尔回道，“不过是我嘴上的一个说法。可老爷您怎么寻得着安格斯呢？我听说他一百年没露过面了，只有一夜里，他在基尔马肖格（Kilmasheogue）山上跟一个人说了半个钟头的话。”
 
-「我自然寻得着他。」哲学家答道。
+“我自然寻得着他。”哲学家答道。
 
 ===Original===
 “I’ll warrant you will,” replied Meehawl heartily as he stood up. “Long life and good health to your honour,” said he as he turned away.
@@ -1238,17 +1238,17 @@ The Philosopher lit his pipe.
 “I know well enough,” replied Meehawl.
 
 ===Chinese===
-「这话我信得过。」米霍尔起身，诚诚恳恳地答道。「愿老爷长寿康健。」他转身走时说。
+“这话我信得过。”米霍尔起身，诚诚恳恳地答道。“愿老爷长寿康健。”他转身走时说。
 
 哲学家点着了烟斗。
 
-「人家容我们活多久，我们就活多久；我们得到的是我们配得到的健康。」他说。「你这句祝辞里含着对死亡的看法，那看法不哲学。一切合乎逻辑的递进，我们都得默许。对立面的融合即是圆满。生命奔向死亡，如奔向归宿；走向下一程阅历的时候，我们对必然之事，要么满不在乎，要么怀着一腔端正诚实的好奇，去看看那未定之事。」
+“人家容我们活多久，我们就活多久；我们得到的是我们配得到的健康。”他说。“你这句祝辞里含着对死亡的看法，那看法不哲学。一切合乎逻辑的递进，我们都得默许。对立面的融合即是圆满。生命奔向死亡，如奔向归宿；走向下一程阅历的时候，我们对必然之事，要么满不在乎，要么怀着一腔端正诚实的好奇，去看看那未定之事。”
 
-「死掉了没什么乐子，先生。」米霍尔说。
+“死掉了没什么乐子，先生。”米霍尔说。
 
-「你怎么知道？」哲学家说。
+“你怎么知道？”哲学家说。
 
-「我知道得清楚着呢。」米霍尔回答。
+“我知道得清楚着呢。”米霍尔回答。
 
 ### VIII / 第八章
 
@@ -1280,21 +1280,21 @@ The Leprecaun took four knitting needles and a ball of green wool from the top o
 ===Chinese===
 孩子们滑下来得太突然，差点儿把礼貌忘了；可谢默斯·贝格一发觉自己当真是在一间屋子里，立刻摘下帽子，站起身来。
 
-「愿上帝保佑这一家子。」他说。
+“愿上帝保佑这一家子。”他说。
 
 带他们来的那个矮妖把布里吉德从地上扶起来——她还惊得钉在那儿呢。
 
-「坐到那截小树根上吧，我心肝儿，」他说，「你可以给我们织袜子。」
+“坐到那截小树根上吧，我心肝儿，”他说，“你可以给我们织袜子。”
 
-「好的，先生。」布里吉德乖乖地应道。
+“好的，先生。”布里吉德乖乖地应道。
 
 矮妖从一条横着的高树根顶上取来四根织针和一团绿毛线。要够着那地方，他得翻过一条根、绕过三条根、再爬上两条根；他做得那样轻巧，仿佛一点不费事。他把针和毛线交给布里吉德·贝格。
 
-「袜跟怎么收，你会吗，布里吉德·贝格？」他问。
+“袜跟怎么收，你会吗，布里吉德·贝格？”他问。
 
-「不会，先生。」布里吉德说。
+“不会，先生。”布里吉德说。
 
-「不碍事，织到那儿我教你。」
+“不碍事，织到那儿我教你。”
 
 ===Original===
 The other six Leprecauns had ceased work and were looking at the children. Seumas turned to them.
@@ -1316,19 +1316,19 @@ The boy did so, and the Leprecaun took the measure of his foot with a wooden rul
 ===Chinese===
 另外六个矮妖都停了活计，望着两个孩子。谢默斯朝他们转过身。
 
-「愿上帝赐福这活计。」他客客气气地说。
+“愿上帝赐福这活计。”他客客气气地说。
 
 一个矮妖开了口，他脸是灰色的、皱巴巴，下巴底下老远才有一圈稀稀的灰胡子茬。
 
-「过来这边，谢默斯·贝格，」他说，「我给你量一量，做双鞋。把脚搁到那截树根上。」
+“过来这边，谢默斯·贝格，”他说，“我给你量一量，做双鞋。把脚搁到那截树根上。”
 
 男孩照办了，矮妖用一根木尺量了他的脚。
 
-「好了，布里吉德·贝格，把你的脚给我瞧瞧。」他又量了她。「明儿早上鞋就做好了。」
+“好了，布里吉德·贝格，把你的脚给我瞧瞧。”他又量了她。“明儿早上鞋就做好了。”
 
-「先生，你们除了做鞋，就不干点别的吗？」谢默斯问。
+“先生，你们除了做鞋，就不干点别的吗？”谢默斯问。
 
-「不干，」矮妖答道，「除非要添新衣裳了，那才不得不自己做；可做鞋以外的活计，每花一分钟我们都心疼，因为做鞋才是矮妖的正经营生。夜里我们到乡间各处钻进人家的屋子，从他们的钱上剪下小小一角；这样一点一点，就攒起一罐金子。因为，你瞧，矮妖非得有一罐金子不可，万一叫人捉住了，好拿它赎身。可这事难得发生，因为叫人捉住是天大的丢脸事；再说我们在这树根中间闪转腾挪，练了这么久，脱身容易得很。当然喽，偶尔也有被抓住的时候；可人是笨蛋，我们回回逃出来，赎金一个子儿也不用付。我们穿绿衣裳，因为那是草和叶子的颜色；我们往灌木底下一坐，或往草里一躺，他们打旁边走过去，瞧也瞧不见。」
+“不干，”矮妖答道，“除非要添新衣裳了，那才不得不自己做；可做鞋以外的活计，每花一分钟我们都心疼，因为做鞋才是矮妖的正经营生。夜里我们到乡间各处钻进人家的屋子，从他们的钱上剪下小小一角；这样一点一点，就攒起一罐金子。因为，你瞧，矮妖非得有一罐金子不可，万一叫人捉住了，好拿它赎身。可这事难得发生，因为叫人捉住是天大的丢脸事；再说我们在这树根中间闪转腾挪，练了这么久，脱身容易得很。当然喽，偶尔也有被抓住的时候；可人是笨蛋，我们回回逃出来，赎金一个子儿也不用付。我们穿绿衣裳，因为那是草和叶子的颜色；我们往灌木底下一坐，或往草里一躺，他们打旁边走过去，瞧也瞧不见。”
 
 ===Original===
 “Will you let me see your crock of gold?” said Seumas.
@@ -1344,15 +1344,15 @@ The Leprecaun looked at him fixedly for a moment.
 While the children were eating the Leprecauns asked them many questions﻿—
 
 ===Chinese===
-「能让我看看你们的金罐吗？」谢默斯说。
+“能让我看看你们的金罐吗？”谢默斯说。
 
 矮妖定定地看了他一会儿。
 
-「你爱吃烤饼（griddle bread）泡牛奶吗？」他说。
+“你爱吃烤饼（griddle bread）泡牛奶吗？”他说。
 
-「爱吃得很。」谢默斯答道。
+“爱吃得很。”谢默斯答道。
 
-「那你最好吃一点。」矮妖从架子上拿了一块烤饼，又倒满两碟牛奶。
+“那你最好吃一点。”矮妖从架子上拿了一块烤饼，又倒满两碟牛奶。
 
 孩子们吃着，矮妖们问长问短——
 
@@ -1382,29 +1382,29 @@ Brigid answered this time because her brother’s mouth was full.
 “Why wouldn’t you?” said the Leprecaun.
 
 ===Chinese===
-「早上你们几点起床？」
+“早上你们几点起床？”
 
-「七点。」谢默斯答。
+“七点。”谢默斯答。
 
-「早饭吃什么？」
+“早饭吃什么？”
 
-「燕麦糊和牛奶。」他答。
+“燕麦糊和牛奶。”他答。
 
-「是好东西。」矮妖说。「午饭吃什么？」
+“是好东西。”矮妖说。“午饭吃什么？”
 
-「土豆和牛奶。」谢默斯说。
+“土豆和牛奶。”谢默斯说。
 
-「一点也不赖。」矮妖说。「晚饭吃什么？」
+“一点也不赖。”矮妖说。“晚饭吃什么？”
 
 这回轮到布里吉德回答，因为她哥哥嘴里塞得满满的。
 
-「面包和牛奶，先生。」她说。
+“面包和牛奶，先生。”她说。
 
-「再好不过了。」矮妖说。
+“再好不过了。”矮妖说。
 
-「然后我们就上床睡觉。」布里吉德接着说。
+“然后我们就上床睡觉。”布里吉德接着说。
 
-「怎么不上呢？」矮妖说。
+“怎么不上呢？”矮妖说。
 
 ===Original===
 It was at this point the Thin Woman of Inis Magrath knocked on the tree trunk and demanded that the children should be returned to her.
@@ -1434,23 +1434,23 @@ When they went into the house the Thin Woman of Inis Magrath was very glad to se
 
 她走后，矮妖们合议了一番，议定实在开罪不起瘦女人和克罗根康盖尔的希神族，便同两个孩子握了手，道了别。当初把他们引出来的那个矮妖又把他们送了回去，临别时恳请孩子们高兴了就来戈特纳克洛卡莫拉玩。
 
-「给朋友的烤饼或土豆饼总有一块，牛奶总有一小木杯（noggin）。」他说。
+“给朋友的烤饼或土豆饼总有一块，牛奶总有一小木杯（noggin）。”他说。
 
-「您太好了，先生。」谢默斯答道，他妹妹也说了同样的话。
+“您太好了，先生。”谢默斯答道，他妹妹也说了同样的话。
 
 矮妖往回走，两人站着望他的背影。
 
-「你记得吗，」谢默斯说，「上回他在这儿，又是蹦又是晃腿的那个样子？」
+“你记得吗，”谢默斯说，“上回他在这儿，又是蹦又是晃腿的那个样子？”
 
-「记得清楚。」布里吉德答。
+“记得清楚。”布里吉德答。
 
-「可这一回，他既不蹦，也不来那么一下。」谢默斯说。
+“可这一回，他既不蹦，也不来那么一下。”谢默斯说。
 
-「他今晚不痛快。」布里吉德说，「可我喜欢他。」
+“他今晚不痛快。”布里吉德说，“可我喜欢他。”
 
-「我也是。」谢默斯说。
+“我也是。”谢默斯说。
 
-他们进屋时，伊尼斯马格拉的瘦女人见了他们高兴得很，烤了一块加醋栗的饼，还给他们两人燕麦糊和土豆吃；哲学家呢，压根儿没觉出他们出门去过。他末了发表意见说：「多话是坏智慧；女人总在瞎咋呼；孩子该喂饱，但不该喂肥；床么，本来就是拿来睡的。」瘦女人回敬说：「他是个没心肝的凶老头；她不明白当初嫁他图什么；他比她大三倍年纪；她受的这份罪，说出去没人肯信。」
+他们进屋时，伊尼斯马格拉的瘦女人见了他们高兴得很，烤了一块加醋栗的饼，还给他们两人燕麦糊和土豆吃；哲学家呢，压根儿没觉出他们出门去过。他末了发表意见说：“多话是坏智慧；女人总在瞎咋呼；孩子该喂饱，但不该喂肥；床么，本来就是拿来睡的。”瘦女人回敬说：“他是个没心肝的凶老头；她不明白当初嫁他图什么；他比她大三倍年纪；她受的这份罪，说出去没人肯信。”
 
 ### IX / 第九章
 
@@ -1462,7 +1462,7 @@ When they reached the clearing in the pine wood, through which the sun was blazi
 ===Chinese===
 依照与米霍尔·麦克穆拉赫的约定，哲学家打发孩子们去寻找潘。他就该如何拜见这位林中神祇，对他们作了最详尽的叮嘱；随后，孩子们又领受了伊尼斯马格拉的瘦女人的一番训诫，便于清晨动身了。
 
-他们走到松林中那片空地时，太阳正烈烈地照透林间，他们便坐下歇了一会儿。鸟儿们不断地顺着这条绿叶的光柱俯冲下来，又一头扎进幽暗的树林。这些鸟嘴里总叼着东西：这只叼着一条虫、一只蜗牛或一只蚱蜢，那只叼着一小片从羊身上撕下的羊毛、一块碎布或一截干草；它们把这些东西放到某个地方之后，又顺着光柱飞上去，再寻别的东西往家叼。一看见孩子们，每只鸟都摆动翅膀，发出各自的叫声。它们说「呱」「唧」「啾」「啧」「啥」「哔」；有一只孩子们顶喜欢的，总说「嘀嘀嘀嘀嘀」。孩子们喜欢它，就因为它行事全凭一时兴起。他们从不知道它下一刻要飞向哪里，也不信它自己知道。它一会儿向前一会儿向后，一会儿向上一会儿向下，一会儿横着一会儿斜着——可以说全在一口气里。它这样飞，是因为它好奇各处正发生着什么事；而各处总有事情在发生，所以它连最短的一段直线也飞不成。它还是只胆小的鸟，总疑心有人要从灌木后头、墙后头或树后头朝它扔石头，这些臆想出来的危险，使它的飞行愈发任性、愈发没个定准。它从来不照自己的意思飞，只照上天指引的方向飞，因此日子过得倒一点也不坏。
+他们走到松林中那片空地时，太阳正烈烈地照透林间，他们便坐下歇了一会儿。鸟儿们不断地顺着这条绿叶的光柱俯冲下来，又一头扎进幽暗的树林。这些鸟嘴里总叼着东西：这只叼着一条虫、一只蜗牛或一只蚱蜢，那只叼着一小片从羊身上撕下的羊毛、一块碎布或一截干草；它们把这些东西放到某个地方之后，又顺着光柱飞上去，再寻别的东西往家叼。一看见孩子们，每只鸟都摆动翅膀，发出各自的叫声。它们说“呱”“唧”“啾”“啧”“啥”“哔”；有一只孩子们顶喜欢的，总说“嘀嘀嘀嘀嘀”。孩子们喜欢它，就因为它行事全凭一时兴起。他们从不知道它下一刻要飞向哪里，也不信它自己知道。它一会儿向前一会儿向后，一会儿向上一会儿向下，一会儿横着一会儿斜着——可以说全在一口气里。它这样飞，是因为它好奇各处正发生着什么事；而各处总有事情在发生，所以它连最短的一段直线也飞不成。它还是只胆小的鸟，总疑心有人要从灌木后头、墙后头或树后头朝它扔石头，这些臆想出来的危险，使它的飞行愈发任性、愈发没个定准。它从来不照自己的意思飞，只照上天指引的方向飞，因此日子过得倒一点也不坏。
 
 ===Original===
 The children knew each of the birds by their sounds, and always said these words to them when they came near. For a little time they had difficulty in saying the right word to the right bird, and sometimes said “chip” when the salutation should have been “tut.” The birds always resented this, and would scold them angrily, but after a little practice they never made any mistakes at all. There was one bird, a big, black fellow, who loved to be talked to. He used to sit on the ground beside the children, and say “caw” as long as they would repeat it after him. He often wasted a whole morning in talk, but none of the other birds remained for more than a few minutes at a time. They were always busy in the morning, but in the evening they had more leisure, and would stay and chat as long as the children wanted them. The awkward thing was that in the evening all the birds wanted to talk at the same moment, so that the youngsters never knew which of them to answer. Seumas Beg got out of that difficulty for a while by learning to whistle their notes, but, even so, they spoke with such rapidity that he could not by any means keep pace with them. Brigid could only whistle one note; it was a little flat “whoo” sound, which the birds all laughed at, and after a few trials she refused to whistle any more.
@@ -1470,7 +1470,7 @@ The children knew each of the birds by their sounds, and always said these words
 While they were sitting two rabbits came to play about in the brush. They ran round and round in a circle, and all their movements were very quick and twisty. Sometimes they jumped over each other six or seven times in succession, and every now and then they sat upright on their hind legs, and washed their faces with their paws. At other times they picked up a blade of grass, which they ate with great deliberation, pretending all the time that it was a complicated banquet of cabbage leaves and lettuce.
 
 ===Chinese===
-孩子们凭叫声认得每一只鸟，鸟儿们靠近时，他们总对它们说这些话。起初有一阵子，他们难得把话对到该对的鸟身上——有时明明该道「啧」，却说成了「唧」。鸟儿们对这种事很不乐意，会气冲冲地数落他们；但稍加练习之后，他们就再没出过一丁点错。有一只鸟，是个黑黑的大块头，最爱有人跟它说话。它惯常蹲在孩子们身边的地上，只要他们肯跟着学，它就一个劲儿地说「呱」。它常常为一番闲谈耗掉整整一个上午，别的鸟却谁也不肯一次多待几分钟。早晨它们总是忙碌，到了傍晚便闲了些，孩子们想聊多久，它们就陪多久。难办的是，傍晚时分所有的鸟都想同时开口，小家伙们简直不知道该应哪一只的好。有一阵子，谢默斯·贝格学会了用口哨吹它们的音调，总算把这个难处应付了过去；可即便如此，它们说得太快，他怎么也跟不上。布里吉德只会吹一个音，是个扁扁的「呼」声，鸟儿们全笑话它，试了几回之后，她便再也不肯吹了。
+孩子们凭叫声认得每一只鸟，鸟儿们靠近时，他们总对它们说这些话。起初有一阵子，他们难得把话对到该对的鸟身上——有时明明该道“啧”，却说成了“唧”。鸟儿们对这种事很不乐意，会气冲冲地数落他们；但稍加练习之后，他们就再没出过一丁点错。有一只鸟，是个黑黑的大块头，最爱有人跟它说话。它惯常蹲在孩子们身边的地上，只要他们肯跟着学，它就一个劲儿地说“呱”。它常常为一番闲谈耗掉整整一个上午，别的鸟却谁也不肯一次多待几分钟。早晨它们总是忙碌，到了傍晚便闲了些，孩子们想聊多久，它们就陪多久。难办的是，傍晚时分所有的鸟都想同时开口，小家伙们简直不知道该应哪一只的好。有一阵子，谢默斯·贝格学会了用口哨吹它们的音调，总算把这个难处应付了过去；可即便如此，它们说得太快，他怎么也跟不上。布里吉德只会吹一个音，是个扁扁的“呼”声，鸟儿们全笑话它，试了几回之后，她便再也不肯吹了。
 
 他们坐着的时候，来了两只兔子，在灌木丛边玩耍。它们绕着圈儿跑，动作又快又迂回。有时它们接连互相跳过对方六七回，不时又后腿立起坐直，用前爪洗脸。还有的时候，它们叼起一片草叶，慢条斯理地嚼着，只当那是一席白菜叶和莴苣摆下的盛筵。
 
@@ -1508,15 +1508,15 @@ Pan, who had been lying on a couch of dried grass, sat up and bent an equally ch
 ===Chinese===
 卡蒂琳一眼认出了他们，迎上前来欢迎。
 
-「哟，谢默斯·贝格，」她责备地喊道，「你的脚怎么弄得这么脏。为什么不走长草的地方？还有你，布里吉德，手弄成这副样子，真该害臊。马上过来。」
+“哟，谢默斯·贝格，”她责备地喊道，“你的脚怎么弄得这么脏。为什么不走长草的地方？还有你，布里吉德，手弄成这副样子，真该害臊。马上过来。”
 
 每个孩子都知道，世上一切成年女性都有权给孩子们洗脸、给他们吃的——大人就是为这个造出来的。因此谢默斯·贝格和布里吉德·贝格乖乖听从了卡蒂琳即刻着手准备的搓洗。洗净之后，她指着洞壁旁两块平整的石头，叫他们坐下乖乖待着。孩子们照办了，把眼睛盯着潘，带着好脾气的孩子对生人惯有的那种快活的郑重与好奇。
 
 潘本来躺在一张干草铺就的榻上，这时坐起身，同样快活地打量起孩子们。
 
-「牧羊女，」他说，「这两个孩子是谁？」
+“牧羊女，”他说，“这两个孩子是谁？”
 
-「他们是科拉多拉卡那几位哲学家的孩子；邓戈尔坦的灰衣女人和伊尼斯马格拉的瘦女人是他们的母亲。他们是好孩子，可怜的孩子，上帝保佑他们。」
+“他们是科拉多拉卡那两位哲学家的孩子；邓戈尔坦的灰衣女人和伊尼斯马格拉的瘦女人是他们的母亲。他们是好孩子，可怜的孩子，上帝保佑他们。”
 
 ===Original===
 “What have they come here for?”
@@ -1528,13 +1528,13 @@ Pan looked at them smilingly.
 “What have you come here for, little children?” said he.
 
 ===Chinese===
-「他们来这儿做什么？」
+“他们来这儿做什么？”
 
-「这你得问他们自己。」
+“这你得问他们自己。”
 
 潘笑吟吟地看着他们。
 
-「小朋友们，你们来这儿做什么呀？」他说。
+“小朋友们，你们来这儿做什么呀？”他说。
 
 ===Original===
 The children questioned one another with their eyes to see which of them would reply, and then Seumas Beg answered:
@@ -1548,11 +1548,11 @@ Brigid Beg turned to Caitilin—
 ===Chinese===
 孩子们用眼睛互相探问，看该由谁来回答，随后谢默斯·贝格开了口：
 
-「先生，是我父亲叫我来见您的，还说，您把卡蒂琳·尼·麦克穆拉赫扣在这儿、不让她回自己的家，可不是在做好事。」
+“先生，是我父亲叫我来见您的，还说，您把卡蒂琳·尼·麦克穆拉赫扣在这儿、不让她回自己的家，可不是在做好事。”
 
 布里吉德·贝格转向卡蒂琳——
 
-「你父亲来找过我父亲，他说他根本不知道你如今怎么样了，说不定你正直挺挺躺在沟里，让黑乌鸦啄你的肉呢。」
+“你父亲来找过我父亲，他说他根本不知道你如今怎么样了，说不定你正直挺挺躺在沟里，让黑乌鸦啄你的肉呢。”
 
 ===Original===
 “And what,” said Pan, “did your father say to that?”
@@ -1566,15 +1566,15 @@ Brigid Beg thought for a moment. “I don’t know, sir,” she replied.
 “He doesn’t mind us at all,” broke in Seumas Beg, “and so we don’t know whether we love him or not.”
 
 ===Chinese===
-「那么，」潘说，「你父亲听了怎么说？」
+“那么，”潘说，“你父亲听了怎么说？”
 
-「他叫我们来请她回家去。」
+“他叫我们来请她回家去。”
 
-「小朋友，你爱你的父亲吗？」潘说。
+“小朋友，你爱你的父亲吗？”潘说。
 
-布里吉德·贝格想了一想。「我不知道，先生。」她答道。
+布里吉德·贝格想了一想。“我不知道，先生。”她答道。
 
-「他压根儿不理会我们，」谢默斯·贝格插嘴道，「所以我们不知道爱不爱他。」
+“他压根儿不理会我们，”谢默斯·贝格插嘴道，“所以我们不知道爱不爱他。”
 
 ===Original===
 “I like Caitilin,” said Brigid, “and I like you.”
@@ -1586,13 +1586,13 @@ Brigid Beg thought for a moment. “I don’t know, sir,” she replied.
 So the two children went over to Pan and sat down one each side of him, and he put his arms about them. “Daughter of Murrachu,” said he, “is there no food in the house for guests?”
 
 ===Chinese===
-「我喜欢卡蒂琳，」布里吉德说，「也喜欢你。」
+“我喜欢卡蒂琳，”布里吉德说，“也喜欢你。”
 
-「我也喜欢。」谢默斯说。
+“我也喜欢。”谢默斯说。
 
-「我也喜欢你们，小朋友们，」潘说，「过来坐到我身边来，咱们说说话。」
+“我也喜欢你们，小朋友们，”潘说，“过来坐到我身边来，咱们说说话。”
 
-于是两个孩子走到潘身边，在他两旁坐下，他伸臂搂住他们。「麦克穆拉赫的女儿，」他说，「家里没有款待客人的吃食吗？」
+于是两个孩子走到潘身边，在他两旁坐下，他伸臂搂住他们。“麦克穆拉赫的女儿，”他说，“家里没有款待客人的吃食吗？”
 
 ===Original===
 “There is a cake of bread, a little goat’s milk and some cheese,” she replied, and she set about getting these things.
@@ -1606,15 +1606,15 @@ So the two children went over to Pan and sat down one each side of him, and he p
 “So do I,” said Pan. “All good people like eating. Every person who is hungry is a good person, and every person who is not hungry is a bad person. It is better to be hungry than rich.”
 
 ===Chinese===
-「有一块面包、一点羊奶，还有些奶酪。」她答道，随即动手去取这些东西。
+“有一块面包、一点羊奶，还有些奶酪。”她答道，随即动手去取这些东西。
 
-「我从没吃过奶酪，」谢默斯说，「好吃吗？」
+“我从没吃过奶酪，”谢默斯说，“好吃吗？”
 
-「当然好吃，」潘答道，「羊奶做的奶酪味道很冲。住在露天里的人吃了正好，住在屋子里的人吃了却不行，因为那种人没有任何胃口。他们是些可怜的家伙，我不喜欢。」
+“当然好吃，”潘答道，“羊奶做的奶酪味道很冲。住在露天里的人吃了正好，住在屋子里的人吃了却不行，因为那种人没有任何胃口。他们是些可怜的家伙，我不喜欢。”
 
-「我喜欢吃东西。」谢默斯说。
+“我喜欢吃东西。”谢默斯说。
 
-「我也喜欢，」潘说，「凡是好人都喜欢吃。肚子饿的人个个是好人，不饿的人个个是坏人。挨饿胜过富有。」
+“我也喜欢，”潘说，“凡是好人都喜欢吃。肚子饿的人个个是好人，不饿的人个个是坏人。挨饿胜过富有。”
 
 ===Original===
 Caitilin having supplied the children with food, seated herself in front of them. “I don’t think that is right,” said she. “I have always been hungry, and it was never good.”
@@ -1624,17 +1624,17 @@ Caitilin having supplied the children with food, seated herself in front of them
 “One has to be poor to be hungry,” replied Caitilin. “My father is poor and gets no good of it but to work from morning to night and never to stop doing that.”
 
 ===Chinese===
-卡蒂琳把吃食安顿给孩子们，在他们面前坐下。「我看这话说得不对，」她说，「我一直都在挨饿，可从来没有什么好处。」
+卡蒂琳把吃食安顿给孩子们，在他们面前坐下。“我看这话说得不对，”她说，“我一直都在挨饿，可从来没有什么好处。”
 
-「你要是一直都吃得饱饱的，就更不会喜欢了，」他答道，「因为人饿着的时候才是活着的，不饿的时候只是半活着。」
+“你要是一直都吃得饱饱的，就更不会喜欢了，”他答道，“因为人饿着的时候才是活着的，不饿的时候只是半活着。”
 
-「人得先穷，才会挨饿，」卡蒂琳答道，「我父亲就穷，可穷没给他半点好处，只叫他从早干到黑，一刻也不得停。」
+“人得先穷，才会挨饿，”卡蒂琳答道，“我父亲就穷，可穷没给他半点好处，只叫他从早干到黑，一刻也不得停。”
 
 ===Original===
 “It is bad for a wise person to be poor,” said Pan, “and it is bad for a fool to be rich. A rich fool will think of nothing else at first but to find a dark house wherein to hide away, and there he will satisfy his hunger, and he will continue to do that until his hunger is dead and he is no better than dead but a wise person who is rich will carefully preserve his appetite. All people who have been rich for a long time, or who are rich from birth, live a great deal outside of their houses, and so they are always hungry and healthy.”
 
 ===Chinese===
-「聪明人受穷是坏事，蠢人发财也是坏事。」潘说，「发了财的蠢人起初一心只想寻一所黑黢黢的房子把自己藏起来，在那儿填饱他的肚子，并且就这样一直下去，直到他的饥饿死去，他自己也活得同死人无异；发了财的聪明人却会小心翼翼地保住自己的胃口。凡是富了很久的人，或是生来就富的人，大半光阴都在自家宅子外头过活，所以他们总是又饿又健康。」
+“聪明人受穷是坏事，蠢人发财也是坏事。”潘说，“发了财的蠢人起初一心只想寻一所黑黢黢的房子把自己藏起来，在那儿填饱他的肚子，并且就这样一直下去，直到他的饥饿死去，他自己也活得同死人无异；发了财的聪明人却会小心翼翼地保住自己的胃口。凡是富了很久的人，或是生来就富的人，大半光阴都在自家宅子外头过活，所以他们总是又饿又健康。”
 
 ===Original===
 “Poor people have no time to be wise,” said Caitilin.
@@ -1648,15 +1648,15 @@ Caitilin having supplied the children with food, seated herself in front of them
 “Because he is always talking,” replied Seumas.
 
 ===Chinese===
-「穷人可没有功夫做聪明人。」卡蒂琳说。
+“穷人可没有工夫做聪明人。”卡蒂琳说。
 
-「他们有功夫挨饿，」潘说，「我对他们的要求仅此而已。」
+“他们有工夫挨饿，”潘说，“我对他们的要求仅此而已。”
 
-「我父亲就非常聪明。」谢默斯·贝格说。
+“我父亲就非常聪明。”谢默斯·贝格说。
 
-「小家伙，这你怎么知道的？」潘说。
+“小家伙，这你怎么知道的？”潘说。
 
-「因为他老是说话。」谢默斯答道。
+“因为他老是说话。”谢默斯答道。
 
 ===Original===
 “Do you always listen, my dear?”
@@ -1670,15 +1670,15 @@ Caitilin having supplied the children with food, seated herself in front of them
 “It is clever of you also, my darling. Do you go to sleep when your mother talks?”
 
 ===Chinese===
-「那你老是听着吗，亲爱的？」
+“那你老是听着吗，亲爱的？”
 
-「不，先生，」谢默斯说，「他一说话我就睡觉。」
+“不，先生，”谢默斯说，“他一说话我就睡觉。”
 
-「你这样做可真聪明。」潘说。
+“你这样做可真聪明。”潘说。
 
-「我也睡觉。」布里吉德说。
+“我也睡觉。”布里吉德说。
 
-「你也很聪明，小宝贝。你们母亲说话的时候，你也睡吗？」
+“你也很聪明，小宝贝。你们母亲说话的时候，你也睡吗？”
 
 ===Original===
 “Oh, no,” she answered. “If we went to sleep then our mother would pinch us and say that we were a bad breed.”
@@ -1690,13 +1690,13 @@ The boy thought for a moment and replied:
 “I don’t know, sir.”
 
 ===Chinese===
-「啊，那可不，」她答道，「那时候我们要是睡了，母亲就会拧我们，说我们是坏种。」
+“啊，那可不，”她答道，“那时候我们要是睡了，母亲就会拧我们，说我们是坏种。”
 
-「我看你们的母亲是聪明的。」潘说，「谢默斯·贝格，这世界上你最喜欢什么？」
+“我看你们的母亲是聪明的。”潘说，“谢默斯·贝格，这世界上你最喜欢什么？”
 
 男孩想了一会儿，答道：
 
-「我不知道，先生。」
+“我不知道，先生。”
 
 ===Original===
 Pan also thought for a little time.
@@ -1710,11 +1710,11 @@ Caitilin’s eyes were fixed on his.
 ===Chinese===
 潘也想了一小会儿。
 
-「我也不知道自己最喜欢什么，」他说，「牧羊女，这世界上你最喜欢什么？」
+“我也不知道自己最喜欢什么，”他说，“牧羊女，这世界上你最喜欢什么？”
 
 卡蒂琳的眼睛定定地望着他的眼睛。
 
-「我还不知道。」她缓缓地答道。
+“我还不知道。”她缓缓地答道。
 
 ===Original===
 “May the gods keep you safe from that knowledge,” said Pan gravely.
@@ -1726,13 +1726,13 @@ Caitilin’s eyes were fixed on his.
 “What is the beginning of wisdom?”
 
 ===Chinese===
-「愿众神保佑你，别让你知道那个。」潘正色道。
+“愿众神保佑你，别让你知道那个。”潘正色道。
 
-「你为什么这么说？」她答道，「人总得把样样事情都弄明白。一件事弄明白了，我们才知道它是好是坏。」
+“你为什么这么说？”她答道，“人总得把样样事情都弄明白。一件事弄明白了，我们才知道它是好是坏。”
 
-「那是知识的开端，」潘说，「却不是智慧的开端。」
+“那是知识的开端，”潘说，“却不是智慧的开端。”
 
-「什么是智慧的开端？」
+“什么是智慧的开端？”
 
 ===Original===
 “It is carelessness,” replied Pan.
@@ -1746,15 +1746,15 @@ Caitilin’s eyes were fixed on his.
 “I do not know, I do not know,” said he sharply. “I am tired of talking,” and, so saying, he turned his face away from them and lay down on the couch.
 
 ===Chinese===
-「是漫不经心。」潘答道。
+“是漫不经心。”潘答道。
 
-「那智慧的尽头又是什么？」她问。
+“那智慧的尽头又是什么？”她问。
 
-「我不知道。」他略停了停，答道。
+“我不知道。”他略停了停，答道。
 
-「是更深的漫不经心吗？」她又问。
+“是更深的漫不经心吗？”她又问。
 
-「我不知道，我不知道。」他没好气地说道，「我说累了。」说着，他把脸从他们那边转开，在榻上躺下了。
+“我不知道，我不知道。”他没好气地说道，“我说累了。”说着，他把脸从他们那边转开，在榻上躺下了。
 
 ===Original===
 Caitilin in great concern hurried the children to the door of the cave and kissed them goodbye.
@@ -1768,11 +1768,11 @@ Caitilin in great concern hurried the children to the door of the cave and kisse
 ===Chinese===
 卡蒂琳满心忧虑，急忙把孩子们送到洞口，吻别了他们。
 
-「潘病了。」男孩一本正经地说。
+“潘病了。”男孩一本正经地说。
 
-「我盼他快点好起来。」女孩低声说。
+“我盼他快点好起来。”女孩低声说。
 
-「会的，会的。」卡蒂琳说，随即快步跑回她的主人身边。
+“会的，会的。”卡蒂琳说，随即快步跑回她的主人身边。
 
 ## Book II / 第二部　哲学家的旅程（The Philosopher's Journey）
 
@@ -1798,7 +1798,7 @@ The Thin Woman baked the cakes, and put them in a bag, and early on the followin
 When he came to the edge of the pine wood he halted for a few moments, not being quite certain of his bearings, and then went forward again in the direction of Gort na Cloca Mora. It came into his mind as he crossed the Gort that he ought to call on the Leprecauns and have a talk with them, but a remembrance of Meehawl MacMurrachu and the troubles under which he laboured (all directly to be traced to the Leprecauns) hardened his heart against his neighbours, so that he passed by the yew tree without any stay. In a short time he came to the rough, heather-clumped field wherein the children had found Pan, and as he was proceeding up the hill, he saw Caitilin Ni Murrachu walking a little way in front with a small vessel in her hand. The she-goat which she had just milked was bending again to the herbage, and as Caitilin trod lightly in front of him the Philosopher closed his eyes in virtuous anger and opened them again in a not unnatural curiosity, for the girl had no clothes on. He watched her going behind the brush and disappearing in the cleft of the rock, and his anger, both with her and Pan, mastering him he forsook the path of prudence which soared to the mountain top, and followed that leading to the cave. The sound of his feet brought Caitilin out hastily, but he pushed her by with a harsh word. “Hussy,” said he, and he went into the cave where Pan was.
 
 ===Chinese===
-走到松林边上，他停了片刻，一时拿不准方向，随后又朝戈特纳克洛卡莫拉的方向走去。穿过那片戈特时，他忽然想起应当去拜访一下矮妖们，同他们谈谈；可一想起米霍尔·麦克穆拉赫和他正陷其中的祸事（件件都能直接追到矮妖们头上），他对邻人们的心便硬了起来，于是从紫杉树旁径直走过，没有停留。不多时，他来到孩子们寻见潘的那片石楠丛生的野田。他正往山上走，看见卡蒂琳·尼·麦克穆拉赫走在前面不远的地方，手里拿着一只小罐。她刚挤过奶的那只母羊又低头啃起草来。卡蒂琳轻盈地走在他前面，哲学家出于道义的愤怒闭上了眼睛，又出于并不奇怪的好奇睁了开来——因为那姑娘身上一丝不挂。他望着她走到灌木后面，消失在岩石的裂口里；他对她、也对潘的怒火压倒了他，于是他撇下那条通往山顶的谨慎之路，改走通往山洞的那条。他的脚步声让卡蒂琳慌忙迎了出来，他却一句话把她推搡过去。「贱丫头。」他说着，径直走进潘所在的洞里。
+走到松林边上，他停了片刻，一时拿不准方向，随后又朝戈特纳克洛卡莫拉的方向走去。穿过那片戈特时，他忽然想起应当去拜访一下矮妖们，同他们谈谈；可一想起米霍尔·麦克穆拉赫和他正陷其中的祸事（件件都能直接追到矮妖们头上），他对邻人们的心便硬了起来，于是从紫杉树旁径直走过，没有停留。不多时，他来到孩子们寻见潘的那片石楠丛生的野田。他正往山上走，看见卡蒂琳·尼·麦克穆拉赫走在前面不远的地方，手里拿着一只小罐。她刚挤过奶的那只母羊又低头啃起草来。卡蒂琳轻盈地走在他前面，哲学家出于道义的愤怒闭上了眼睛，又出于并不奇怪的好奇睁了开来——因为那姑娘身上一丝不挂。他望着她走到灌木后面，消失在岩石的裂口里；他对她、也对潘的怒火压倒了他，于是他撇下那条通往山顶的谨慎之路，改走通往山洞的那条。他的脚步声让卡蒂琳慌忙迎了出来，他却一句话把她推搡过去。“贱丫头。”他说着，径直走进潘所在的洞里。
 
 ===Original===
 As he went in he already repented of his harshness and said—
@@ -1810,9 +1810,9 @@ As he went in he already repented of his harshness and said—
 ===Chinese===
 一进门他就为自己的粗暴后悔了，说道——
 
-「人体是血肉与筋腱的聚合，包在一副居中的骨骼结构之外。衣物的用途，首要在于保护这具机体免受风雨寒冷；倘若不顾这一根本前提，把它当作道德的旗帜，便是危险的事。一个人若不愿受这样的保护，谁又会去指责这份体面的自由呢？体面不在衣着，而在心念。道德是行为。德性是思想——」
+“人体是血肉与筋腱的聚合，包在一副居中的骨骼结构之外。衣物的用途，首要在于保护这具机体免受风雨寒冷；倘若不顾这一根本前提，把它当作道德的旗帜，便是危险的事。一个人若不愿受这样的保护，谁又会去指责这份体面的自由呢？体面不在衣着，而在心念。道德是行为。德性是思想——”
 
-「我常常想，」他继续对潘说——这时他已面对着潘了——「衣着对心念的影响必定十分可观，而且必定是一种收敛的、而非舒展的影响，或者甚至是一种强化内敛、压制张扬的影响。有了衣着，整个环境立刻就变了样。空气本是我们天然的媒介，如今却只能以衰减的、吝啬的方式滤到我们身上，这怎么也比不上丰沛的、不间断的自然元素直接抚拂来得有益。于是自然生出一个问题：衣着当真如我们所以为的那样，是大自然闻所未闻的吗？若把它看作抵御严酷气候的防护手段，我们会发现许多生物都出于自身内在的冲动，长出了某种外在的甲装，那便可以视为它们本分的衣着。熊、猫、狗、鼠、绵羊与河狸都裹在毛、发、皮、绒或裘里，因此决不能说这些生物是赤裸的。螃蟹、蟑螂、蜗牛和鸟蛤周身布置了一层硬壳的衣甲，除非诉诸强力，简直发现不了它们原本的赤裸；别的生物也都同样为自己备下了某种覆盖。可见衣着不是技艺，而是本能。人生而赤裸，衣裳并非从体内、从自己身上生长出来，而是从各处遥远的、碰运气的来源搜集而来——这一事实并不构成任何理由，能把这种必需唤作体面的本能。这些，你定会承认，都是分量沉重的思考，值得我们在进入道德与非道德行为这个广大而多刺的论题之前好好掂量。那么，什么是德性？」——
+“我常常想，”他继续对潘说——这时他已面对着潘了——“衣着对心念的影响必定十分可观，而且必定是一种收敛的、而非舒展的影响，或者甚至是一种强化内敛、压制张扬的影响。有了衣着，整个环境立刻就变了样。空气本是我们天然的媒介，如今却只能以衰减的、吝啬的方式滤到我们身上，这怎么也比不上丰沛的、不间断的自然元素直接抚拂来得有益。于是自然生出一个问题：衣着当真如我们所以为的那样，是大自然闻所未闻的吗？若把它看作抵御严酷气候的防护手段，我们会发现许多生物都出于自身内在的冲动，长出了某种外在的甲装，那便可以视为它们本分的衣着。熊、猫、狗、鼠、绵羊与河狸都裹在毛、发、皮、绒或裘里，因此决不能说这些生物是赤裸的。螃蟹、蟑螂、蜗牛和鸟蛤周身布置了一层硬壳的衣甲，除非诉诸强力，简直发现不了它们原本的赤裸；别的生物也都同样为自己备下了某种覆盖。可见衣着不是技艺，而是本能。人生而赤裸，衣裳并非从体内、从自己身上生长出来，而是从各处遥远的、碰运气的来源搜集而来——这一事实并不构成任何理由，能把这种必需唤作体面的本能。这些，你定会承认，都是分量沉重的思考，值得我们在进入道德与非道德行为这个广大而多刺的论题之前好好掂量。那么，什么是德性？”——
 
 ===Original===
 Pan, who had listened with great courtesy to these remarks, here broke in on the Philosopher.
@@ -1828,13 +1828,13 @@ The Philosopher held the statement for a moment on his forefinger.
 ===Chinese===
 潘极有礼貌地听完了这些议论，这时打断了哲学家。
 
-「德性，」他说，「就是做愉快的事情。」
+“德性，”他说，“就是做愉快的事情。”
 
 哲学家把这句话在食指上托了片刻。
 
-「那么，」他说，「什么是罪恶呢？」
+“那么，”他说，“什么是罪恶呢？”
 
-「疏于做愉快的事情，」潘说，「便是罪恶。」
+“疏于做愉快的事情，”潘说，“便是罪恶。”
 
 ===Original===
 “If this be so,” the other commented, “philosophy has up to the present been on the wrong track.”
@@ -1846,13 +1846,13 @@ The Philosopher held the statement for a moment on his forefinger.
 “It has not animated them,” replied Pan; “it has hypnotised them so that they have conceived virtue as repression and self-sacrifice as an honourable thing instead of the suicide which it is.”
 
 ===Chinese===
-「倘若当真如此，」对方评道，「那么哲学直至今日都是走上了岔路。」
+“倘若当真如此，”对方评道，“那么哲学直至今日都是走上了岔路。”
 
-「正是如此，」潘说，「哲学是一种不道德的行当，因为它提出了一套无人能行的行为标准；这套标准纵然行得通，也会导向那桩大罪——不结果实。」
+“正是如此，”潘说，“哲学是一种不道德的行当，因为它提出了一套无人能行的行为标准；这套标准纵然行得通，也会导向那桩大罪——不结果实。”
 
-「德性的观念，」哲学家带着几分愤慨说，「曾激励过世上最高贵的那些心智。」
+“德性的观念，”哲学家带着几分愤慨说，“曾激励过世上最高贵的那些心智。”
 
-「那不是激励，」潘答道，「那是催眠。他们被催眠了，才把德性构想成压抑，把自我牺牲当作光荣的事——殊不知那分明是自杀。」
+“那不是激励，”潘答道，“那是催眠。他们被催眠了，才把德性构想成压抑，把自我牺牲当作光荣的事——殊不知那分明是自杀。”
 
 ===Original===
 “Indeed,” said the Philosopher; “this is very interesting, and if it is true the whole conduct of life will have to be very much simplified.”
@@ -1864,13 +1864,13 @@ The Philosopher held the statement for a moment on his forefinger.
 “Why do you say ‘but’?” replied Pan.
 
 ===Chinese===
-「的确，」哲学家说，「这很有意思。倘若这是真的，整个人生的经营之道都得大大简化了。」
+“的确，”哲学家说，“这很有意思。倘若这是真的，整个人生的经营之道都得大大简化了。”
 
-「人生本来就很简单，」潘说，「无非是生下来，死去，中间这段时光里吃喝、跳舞、唱歌、结婚、生孩子。」
+“人生本来就很简单，”潘说，“无非是生下来，死去，中间这段时光里吃喝、跳舞、唱歌、结婚、生孩子。”
 
-「可这纯粹是唯物主义。」哲学家喊道。
+“可这纯粹是唯物主义。”哲学家喊道。
 
-「你为什么要说『可是』呢？」潘答道。
+“你为什么要说‘可是’呢？”潘答道。
 
 ===Original===
 “It is sheer, unredeemed animalism,” continued his visitor.
@@ -1882,13 +1882,13 @@ The Philosopher held the statement for a moment on his forefinger.
 “What can be sensed requires no proof.”
 
 ===Chinese===
-「这是彻头彻尾、无可救药的兽性主义。」来客继续说道。
+“这是彻头彻尾、无可救药的兽性主义。”来客继续说道。
 
-「你爱叫它什么，它就是什么。」潘答道。
+“你爱叫它什么，它就是什么。”潘答道。
 
-「你什么也没有证明。」哲学家嚷道。
+“你什么也没有证明。”哲学家嚷道。
 
-「能被感知的东西，无需证明。」
+“能被感知的东西，无需证明。”
 
 ===Original===
 “You leave out the new thing,” said the Philosopher. “You leave out brains. I believe in mind above matter. Thought above emotion. Spirit above flesh.”
@@ -1900,11 +1900,11 @@ The Philosopher ran to the opening of the passage and thrust Caitilin aside. “
 As he went up the rugged path he could hear the pipes of Pan, calling and sobbing and making high merriment on the air.
 
 ===Chinese===
-「你漏掉了那个新东西，」哲学家说，「你漏掉了头脑。我相信心智高于物质，思想高于情感，灵魂高于肉体。」
+“你漏掉了那个新东西，”哲学家说，“你漏掉了头脑。我相信心智高于物质，思想高于情感，灵魂高于肉体。”
 
-「你当然是信的。」潘说着，伸手去拿他的燕麦笛。
+“你当然是信的。”潘说着，伸手去拿他的燕麦笛。
 
-哲学家奔到通道口，把卡蒂琳推到一边。「贱丫头。」他冲她狠狠地说，随即窜了出去。
+哲学家奔到通道口，把卡蒂琳推到一边。“贱丫头。”他冲她狠狠地说，随即窜了出去。
 
 他顺着崎岖的小路上山时，还听得见潘的笛声，在空中呼唤、呜咽，又扬起高高的欢腾。
 
@@ -1922,15 +1922,15 @@ The idea horrified him: he saw civilisation building its temples over a volcano 
 “A puff,” said he, “and it is gone. Beneath all is chaos and red anarchy, over all a devouring and insistent appetite. Our eyes tell us what to think about, and our wisdom is no more than a catalogue of sensual stimuli.”
 
 ===Chinese===
-「她不配被搭救，」哲学家说，「可我偏要救她。说实在的，」过了一会儿他又想道，「她并不想被搭救，正*因此*，我更要救她。」
+“她不配被搭救，”哲学家说，“可我偏要救她。说实在的，”过了一会儿他又想道，“她并不想被搭救，正*因此*，我更要救她。”
 
 顺着路走下去时，她那窈窕的身影浮现在他眼前，美得像一尊古代雕像一样简洁。他气冲冲地朝这幻影摇头，它却不肯散去。他试着把心思凝在一条深邃的哲学格言上，可她那扰人的形象偏偏横在他与思想之间，把后者涂抹得干干净净——格言出口才一分钟，他就想不起方才说的是什么了。这种心境如此罕见，把他自己也弄糊涂了。
 
-「难道心智就这样不稳，」他说，「单凭一个身形，一具会动的几何构图，就能把它从根基上撼动？」
+“难道心智就这样不稳，”他说，“单凭一个身形，一具会动的几何构图，就能把它从根基上撼动？”
 
 这念头叫他心惊：他看见文明把庙宇盖在一座火山上……
 
-「一口气，」他说，「就把它吹没了。底下是混沌与赤色的无序，上头是饕餮般纠缠不休的胃口。我们的眼睛吩咐我们该想什么，我们的智慧不过是一份感官刺激的清单。」
+“一口气，”他说，“就把它吹没了。底下是混沌与赤色的无序，上头是饕餮般纠缠不休的胃口。我们的眼睛吩咐我们该想什么，我们的智慧不过是一份感官刺激的清单。”
 
 ===Original===
 He would have been in a state of deep dejection were it not that through his perturbation there bubbled a stream of such amazing well-being as he had not felt since childhood. Years had toppled from his shoulders. He left one pound of solid matter behind at every stride. His very skin grew flexuous, and he found a pleasure in taking long steps such as he could not have accounted for by thought. Indeed, thought was the one thing he felt unequal to, and it was not precisely that he could not think but that he did not want to. All the importance and authority of his mind seemed to have faded away, and the activity which had once belonged to that organ was now transferred to his eyes. He saw, amazedly, the sunshine bathing the hills and the valleys. A bird in the hedge held him—beak, head, eyes, legs, and the wings that tapered widely at angles to the wind. For the first time in his life he really saw a bird, and one minute after it had flown away he could have reproduced its strident note. With every step along the curving road the landscape was changing. He saw and noted it almost in an ecstasy. A sharp hill jutted out into the road, it dissolved into a sloping meadow, rolled down into a valley and then climbed easily and peacefully into a hill again. On this side a clump of trees nodded together in the friendliest fashion. Yonder a solitary tree, well-grown and clean, was contented with its own bright company. A bush crouched tightly on the ground as though, at a word, it would scamper from its place and chase rabbits across the sward with shouts and laughter. Great spaces of sunshine were everywhere, and everywhere there were deep wells of shadow; and the one did not seem more beautiful than the other. That sunshine! Oh, the glory of it, the goodness and bravery of it, how broadly and grandly it shone, without stint, without care; he saw its measureless generosity and gloried in it as though himself had been the flinger of that largesse. And was he not? Did the sunlight not stream from his head and life from his fingertips? Surely the well-being that was in him did bubble out to an activity beyond the universe. Thought! Oh! the petty thing! but motion! emotion! these were the realities. To feel, to do, to stride forward in elation chanting a paean of triumphant life!
@@ -1938,7 +1938,7 @@ He would have been in a state of deep dejection were it not that through his per
 After a time he felt hungry, and thrusting his hand into his wallet he broke off a piece of one of his cakes and looked about for a place where he might happily eat it. By the side of the road there was a well; just a little corner filled with water. Over it was a rough stone coping, and around, hugging it on three sides almost from sight, were thick, quiet bushes. He would not have noticed the well at all but for a thin stream, the breadth of two hands, which tiptoed away from it through a field. By this well he sat down and scooped the water in his hand and it tasted good.
 
 ===Chinese===
-若不是在这番纷乱底下一直冒着一般自童年以来从未有过的奇异的身心舒泰，他早该陷入深深的沮丧了。岁月从他的肩头纷纷跌落。他每跨一步，就在身后甩下一磅沉重的物质。连他的皮肤都变得柔韧起来，他迈开大步时竟感到一种快乐，是思想无从解释的那种快乐。的确，思想正是他自觉无力应付的一样东西；倒不是说他不能想，而是他不想想。他的心智原先具有的那一切重要与威严仿佛都消退了，那个器官一度专司的活动，如今都转移到他的眼睛上。他惊讶地看见阳光浴着群山与河谷。树篱间的一只鸟就勾住了他——喙、头、眼睛、腿，还有迎着风斜斜张开去的双翼。他有生以来第一次真正看见了一只鸟；它飞走一分钟之后，他还能学出它那尖利的叫声。顺着蜿蜒的路每走一步，风景都在变换。他几乎是心醉神迷地看着它、记着它。一座陡峭的山嘴探进路里，随即化作一面斜坡草场，滚落进一道山谷，又从容安详地重新爬成一座山。这一边，一丛树木以最亲热的姿态一齐点头。那边一棵孤树，长得端正干净，独与自己明亮的身影为伴，也自满足。一丛灌木紧紧伏在地上，仿佛只要一声令下，就会窜出原地，喊叫着笑着追兔子跑过草地。到处是大片大片的阳光，到处是深深的光影之井；而这一者并不比那一者更美。那阳光！啊，它的荣光，它的善意与豪勇，它照得多阔、多堂皇，不吝惜，也无牵挂；他看见它那无量的慷慨，为之欢欣，仿佛那场挥霍正是他自己撒出去的。难道不是吗？阳光难道不是从他头顶倾泻、生命难道不是从他指尖流出？千真万确，他身内的舒泰正汩汩冒出，涌成一股超出宇宙的活动。思想！嗐，那点小东西！而运动！情感！这些才是实在。去感受，去做，欢欣鼓舞地大步向前，唱一支得胜生命的凯歌！
+若不是在这番纷乱底下一直冒着一股自童年以来从未有过的奇异的身心舒泰，他早该陷入深深的沮丧了。岁月从他的肩头纷纷跌落。他每跨一步，就在身后甩下一磅沉重的物质。连他的皮肤都变得柔韧起来，他迈开大步时竟感到一种快乐，是思想无从解释的那种快乐。的确，思想正是他自觉无力应付的一样东西；倒不是说他不能想，而是他不想想。他的心智原先具有的那一切重要与威严仿佛都消退了，那个器官一度专司的活动，如今都转移到他的眼睛上。他惊讶地看见阳光浴着群山与河谷。树篱间的一只鸟就勾住了他——喙、头、眼睛、腿，还有迎着风斜斜张开去的双翼。他有生以来第一次真正看见了一只鸟；它飞走一分钟之后，他还能学出它那尖利的叫声。顺着蜿蜒的路每走一步，风景都在变换。他几乎是心醉神迷地看着它、记着它。一座陡峭的山嘴探进路里，随即化作一面斜坡草场，滚落进一道山谷，又从容安详地重新爬成一座山。这一边，一丛树木以最亲热的姿态一齐点头。那边一棵孤树，长得端正干净，独与自己明亮的身影为伴，也自满足。一丛灌木紧紧伏在地上，仿佛只要一声令下，就会窜出原地，喊叫着笑着追兔子跑过草地。到处是大片大片的阳光，到处是深深的光影之井；而这一者并不比那一者更美。那阳光！啊，它的荣光，它的善意与豪勇，它照得多阔、多堂皇，不吝惜，也无牵挂；他看见它那无量的慷慨，为之欢欣，仿佛那场挥霍正是他自己撒出去的。难道不是吗？阳光难道不是从他头顶倾泻、生命难道不是从他指尖流出？千真万确，他身内的舒泰正汩汩冒出，涌成一股超出宇宙的活动。思想！嗐，那点小东西！而运动！情感！这些才是实在。去感受，去做，欢欣鼓舞地大步向前，唱一支得胜生命的凯歌！
 
 走了一阵他饿了，便把手伸进褡裢，掰下一块饼，四下张望找个能快活吃饼的地方。路边有一眼井；不过是小小一汪水。井口圈着粗糙的石沿，四周浓密安静的灌木几乎从三面把它抱了个严实。若不是有一股两掌宽的细流踮着脚尖从井里穿过田野溜走，他根本不会留意这眼井。他在井边坐下，掬水来喝，水很甘甜。
 
@@ -1966,23 +1966,23 @@ The Philosopher cracked a large piece off his cake and gave it to her and she at
 ===Chinese===
 他正吃着饼，一阵声响从远处传到耳边。不多时，一个女人提着打水的罐子顺小路走来。她是个高大标致的女人，走路的模样像是一生没有遭过灾难、也没有过疑惧。她看见哲学家坐在井边，惊讶地顿了一顿，随即带着和气的微笑走上前来。
 
-「先生，您好。」她说。
+“先生，您好。”她说。
 
-「您也好，太太，」哲学家答道，「坐到我旁边来，尝尝我的饼。」
+“您也好，太太，”哲学家答道，“坐到我旁边来，尝尝我的饼。”
 
-「那有什么不肯的。」女人说着，当真在他身边坐下了。
+“那有什么不肯的。”女人说着，当真在他身边坐下了。
 
 哲学家从饼上掰下一大块给她，她吃了一些。
 
-「这饼上有股味道，」她说，「谁做的？」
+“这饼上有股味道，”她说，“谁做的？”
 
-「我妻子做的。」他答道。
+“我妻子做的。”他答道。
 
-「哎呀，」她打量着他说，「您知道吗，您一点也不像个结了婚的男人。」
+“哎呀，”她打量着他说，“您知道吗，您一点也不像个结了婚的男人。”
 
-「不像吗？」哲学家说。
+“不像吗？”哲学家说。
 
-「一点也不像。结了婚的男人看着舒坦、安顿；说得明白点，他看着像个成品。单身汉呢，看着没着没落、滑稽，老想着东跑西逛看热闹。随便挑哪一天，我都分得出结了婚的和没结婚的。」
+“一点也不像。结了婚的男人看着舒坦、安顿；说得明白点，他看着像个成品。单身汉呢，看着没着没落、滑稽，老想着东跑西逛看热闹。随便挑哪一天，我都分得出结了婚的和没结婚的。”
 
 ===Original===
 “How would you know that?” said the Philosopher.
@@ -2008,27 +2008,27 @@ The Philosopher cracked a large piece off his cake and gave it to her and she at
 “I never had more than one.”
 
 ===Chinese===
-「您怎么分得出呢？」哲学家说。
+“您怎么分得出呢？”哲学家说。
 
-「容易，」她点点头说，「看他们瞧女人的眼神就知道了。结了婚的男人瞧你，安安静静的，好像你的底细他全知道；他跟女人相处一点不生分。单身汉呢，很尖地瞧你一眼，赶紧挪开，又瞟回来，叫你一看就知道他在琢磨你，却不知道你怎么琢磨他；所以他们身上总有一股生分劲儿，女人们爱的就是这个。」
+“容易，”她点点头说，“看他们瞧女人的眼神就知道了。结了婚的男人瞧你，安安静静的，好像你的底细他全知道；他跟女人相处一点不生分。单身汉呢，很尖地瞧你一眼，赶紧挪开，又瞟回来，叫你一看就知道他在琢磨你，却不知道你怎么琢磨他；所以他们身上总有一股生分劲儿，女人们爱的就是这个。”
 
-「哎呀！」哲学家吃惊地说，「女人竟更喜欢单身汉，不喜欢结了婚的男人？」
+“哎呀！”哲学家吃惊地说，“女人竟更喜欢单身汉，不喜欢结了婚的男人？”
 
-「那当然，」她爽快地答道，「路这边要是站着个结了婚的，那边站着个单身汉，女人连这边看都不会看一眼。」
+“那当然，”她爽快地答道，“路这边要是站着个结了婚的，那边站着个单身汉，女人连这边看都不会看一眼。”
 
-「这，」哲学家恳切地说，「非常有意思。」
+“这，”哲学家恳切地说，“非常有意思。”
 
-「更怪的是，」她接着说，「我顺着路刚走过来，一眼看见您，就对自己说：这是个单身汉。——您结婚多少年啦？」
+“更怪的是，”她接着说，“我顺着路刚走过来，一眼看见您，就对自己说：这是个单身汉。——您结婚多少年啦？”
 
-「不知道，」哲学家说，「总有十年了吧。」
+“不知道，”哲学家说，“总有十年了吧。”
 
-「那您有几个孩子呢，先生？」
+“那您有几个孩子呢，先生？”
 
-「两个，」他答道，随即又改口，「不对，我只有一个。」
+“两个，”他答道，随即又改口，“不对，我只有一个。”
 
-「另一个死了吗？」
+“另一个死了吗？”
 
-「我从来就只有一个。」
+“我从来就只有一个。”
 
 ===Original===
 “Ten years married and only one child,” said she. “Why, man dear, you’re not a married man. What were you doing at all, at all! I wouldn’t like to be telling you the children I have living and dead. But what I say is that married or not you’re a bachelor man. I knew it the minute I looked at you. What sort of a woman is herself?”
@@ -2068,39 +2068,39 @@ The woman turned round on him and each of her eyes was as big as a plate.
 After a moment’s hesitation the Philosopher took his own path across the hill.
 
 ===Chinese===
-「结了十年婚，就一个孩子，」她说，「哎呀亲爱的，您可不算个结了婚的男人。您这些年到底是干什么的呀！我那些孩子，活的死的一大串，我都不好意思跟您数。可我还是要说，不管结没结婚，您就是个单身汉。我瞧您一眼就知道了。——您家里那位是个什么样的女人？」
+“结了十年婚，就一个孩子，”她说，“哎呀亲爱的，您可不算个结了婚的男人。您这些年到底是干什么的呀！我那些孩子，活的死的一大串，我都不好意思跟您数。可我还是要说，不管结没结婚，您就是个单身汉。我瞧您一眼就知道了。——您家里那位是个什么样的女人？”
 
-「是个瘦精精的女人。」哲学家咬着饼说。
+“是个瘦精精的女人。”哲学家咬着饼说。
 
-「是吗？」
+“是吗？”
 
-「还有，」哲学家接着说，「我之所以跟您说话，就因为您是个胖女人。」
+“还有，”哲学家接着说，“我之所以跟您说话，就因为您是个胖女人。”
 
-「我不胖。」她气冲冲地回道。
+“我不胖。”她气冲冲地回道。
 
-「您就是胖，」哲学家一口咬定，「我就是为这个喜欢您。」
+“您就是胖，”哲学家一口咬定，“我就是为这个喜欢您。”
 
-「哦，您要是这个意思……」她嗤嗤笑了。
+“哦，您要是这个意思……”她嗤嗤笑了。
 
-「我看，」他接着说，爱慕地望着她，「女人就该胖。」
+“我看，”他接着说，爱慕地望着她，“女人就该胖。”
 
-「跟您说真话，」她起劲地说，「我自己也这么想。我见过的瘦女人，没一个不酸；见过的胖男人，没一个不傻。女人要胖，男人要瘦；这是天性。」
+“跟您说真话，”她起劲地说，“我自己也这么想。我见过的瘦女人，没一个不酸；见过的胖男人，没一个不傻。女人要胖，男人要瘦；这是天性。”
 
-「正是。」他说着，凑过去亲了亲她的眼睛。
+“正是。”他说着，凑过去亲了亲她的眼睛。
 
-「哟，你这个坏东西！」女人说着，伸手去推他。
+“哟，你这个坏东西！”女人说着，伸手去推他。
 
 哲学家窘迫地缩了回来。
 
-「原谅我，」他开口道，「倘若我惊扰了您的贞操——」
+“原谅我，”他开口道，“倘若我惊扰了您的贞操——”
 
-「这可是结了婚的男人说的话，」她说着赶忙站起身来，「这下我可认清您了；不过您骨子里还是有很多单身汉的气，上帝保佑您！我要回家了。」说着，她把罐子浸到井里打了水，转身走了。
+“这可是结了婚的男人说的话，”她说着赶忙站起身来，“这下我可认清您了；不过您骨子里还是有很多单身汉的气，上帝保佑您！我要回家了。”说着，她把罐子浸到井里打了水，转身走了。
 
-「也许，」哲学家说，「我该等您丈夫回来，请他原谅我对不起他的地方。」
+“也许，”哲学家说，“我该等您丈夫回来，请他原谅我对不起他的地方。”
 
 那女人猛地回过身来，两只眼睛瞪得像盘子一样大。
 
-「你说什么？」她说，「你敢跟着我，我就放狗咬你；我说到做到。」她气势汹汹地大步往家去了。
+“你说什么？”她说，“你敢跟着我，我就放狗咬你；我说到做到。”她气势汹汹地大步往家去了。
 
 哲学家迟疑了片刻，取自己的路翻山去了。
 
@@ -2154,33 +2154,33 @@ There was a little house on one side of the road, and when the old woman saw thi
 ===Chinese===
 哲学家很快追上了她。
 
-「您好，太太。」他说。
+“您好，太太。”他说。
 
 可她没听见：她似乎正专心听着靴子里的石子给她的疼痛。
 
-「您好，太太。」哲学家又说了一遍。
+“您好，太太。”哲学家又说了一遍。
 
 这一回她听见了，慢慢转过那双昏花的老眼望着他，答道——
 
-「也祝您好，先生。」她说。哲学家觉得她那张老脸十分和善。
+“也祝您好，先生。”她说。哲学家觉得她那张老脸十分和善。
 
-「您这是怎么了，太太？」他说。
+“您这是怎么了，太太？”他说。
 
-「是我的靴子，先生，」她答道，「里头全是石子，弄得我几乎走不动路，上帝救我！」
+“是我的靴子，先生，”她答道，“里头全是石子，弄得我几乎走不动路，上帝救我！”
 
-「那为什么不把石子倒出来呢？」
+“那为什么不把石子倒出来呢？”
 
-「哎，说真的，我懒得弄了，先生，靴子上窟窿太多，倒净了不出两步又灌进来，老太婆哪能时时刻刻折腾，上帝可怜她吧！」
+“哎，说真的，我懒得弄了，先生，靴子上窟窿太多，倒净了不出两步又灌进来，老太婆哪能时时刻刻折腾，上帝可怜她吧！”
 
 路边有一座小房子，老妇人望见这地方，精神略略一振。
 
-「您知道这房子里住的是谁吗？」哲学家说。
+“您知道这房子里住的是谁吗？”哲学家说。
 
-「不知道，」她答道，「不过这房子可真体面，窗子擦得干干净净，门上还装着亮闪闪的门环，烟囱里冒着烟——不知我开口讨杯茶喝，那位太太肯不肯给——一个拄着棍子走路的穷老婆子！兴许还能讨着一点肉，或者一个鸡蛋。……」
+“不知道，”她答道，“不过这房子可真体面，窗子擦得干干净净，门上还装着亮闪闪的门环，烟囱里冒着烟——不知我开口讨杯茶喝，那位太太肯不肯给——一个拄着棍子走路的穷老婆子！兴许还能讨着一点肉，或者一个鸡蛋。……”
 
-「您可以问问看。」哲学家温和地提了一句。
+“您可以问问看。”哲学家温和地提了一句。
 
-「兴许我真去问呢。」她说着，就在那房子外头的路边坐了下来，哲学家也坐下了。
+“兴许我真去问呢。”她说着，就在那房子外头的路边坐了下来，哲学家也坐下了。
 
 ===Original===
 A little puppy dog came from behind the house and approached them cautiously. Its intentions were friendly but it had already found that amicable advances are sometimes indifferently received, for, as it drew near, it wagged its dubious tail and rolled humbly on the ground. But very soon the dog discovered that here there was no evil, for it trotted over to the old woman, and without any more preparation jumped into her lap.
@@ -2216,25 +2216,25 @@ The Philosopher also arose; he was very indignant but did not know what to do. A
 
 老妇人朝狗咧嘴笑了——
 
-「啊，你这个小东西！」她把手指递给它咬。小狗欢喜地啃着她那根瘦骨嶙峋的手指，随后又对她胸前一飘一飘的破布条发起了一场假打仗，又吠又呜地闹得欢天喜地，老妇人则一路抚它抱它。
+“啊，你这个小东西！”她把手指递给它咬。小狗欢喜地啃着她那根瘦骨嶙峋的手指，随后又对她胸前一飘一飘的破布条发起了一场假打仗，又吠又呜地闹得欢天喜地，老妇人则一路抚它抱它。
 
 对面的屋门倏地开了，出来一个脸冻得铁青的女人。
 
-「把那狗放下来。」她说。
+“把那狗放下来。”她说。
 
 老妇人朝她谦卑地赔笑。
 
-「真的，太太，我不会伤着这小狗的，这小东西！」
+“真的，太太，我不会伤着这小狗的，这小东西！”
 
-「把狗放下，」那女人说，「该干什么干什么去——你们这号人就该抓起来。」
+“把狗放下，”那女人说，“该干什么干什么去——你们这号人就该抓起来。”
 
 一个只穿衬衫的男人出现在她身后，老妇人冲他笑得愈发谦卑。
 
-「让我在这儿坐一会儿，逗逗这小狗吧，先生，」她说，「路上实在太冷清了——」
+“让我在这儿坐一会儿，逗逗这小狗吧，先生，”她说，“路上实在太冷清了——”
 
 那男人大步逼近，一把攥住小狗的颈皮。小狗吊在他的拇指与食指之间，尾巴夹在两腿中间，眼睛惊愕地斜吊向一边。
 
-「快滚，你这老货！」男人声音凶得吓人。
+“快滚，你这老货！”男人声音凶得吓人。
 
 老妇人只得又痛苦地站起身来，她顺着尘土飞扬的路一瘸一拐地走着，哭了起来。
 
@@ -2246,7 +2246,7 @@ The Philosopher also arose; he was very indignant but did not know what to do. A
 The old woman turned up a little rambling road and went on still talking to herself, and the Philosopher watched her go up that road for a long time. He was very glad she had gone away, and as he tramped forward he banished her sad image so that in a little time he was happy again. The sun was still shining, the birds were flying on every side, and the wide hillside above him smiled gaily.
 
 ===Chinese===
-「啊，上帝可怜我，」她说，「一个拄棍子的老太婆，全世界连个落脚的地方都没有，连个邻人都没有。……我多想喝杯茶啊，真的。我求上帝给我一杯茶喝吧。……我坐在自家的小房子里，桌上铺着白桌布，碟子里是黄油，茶杯里是酽酽的红茶；我往里兑着奶油，也许还嘱咐孩子们别糟蹋糖，这些小东西！他说他今天得去割大草地，或者说红母牛要下犊了，可怜的家伙！还说男孩子们要是都上学去了，萝卜地谁去薅草——我坐着喝我那杯酽茶，告诉他那只爱到处乱窜的老母鸡这会儿在哪儿下蛋。……啊，上帝可怜我！一个老东西拄着棍子在路上挪。我真想再当一回年轻姑娘，真的；他来向我求爱，说我真是个顶可人的小姑娘，说这世上唯有我爱他，他才能快活、才能安心。——啊，他是个多好的人啊，真的，那么和气、那么正派。……索卡·赖利（Sorca Reilly）想把他从我身边抢走，凯特·芬尼根（Kate Finnegan）那双泼辣的眼睛还在礼拜堂里追着他瞟；他就说，跟我一比，她们不过是两只老母羊。……后来我们成了亲，我跟着我的男人回了自家的小屋——啊，上帝可怜我！他吻我，笑闹，他那疯劲儿吓得我心里乱跳。啊，那个好心的男人，眼睛那么温柔，嗓音那么好听，会逗趣、爱笑，把我看得比整个世界还重——真的，真的。……夜里邻人们进门来，围着火坐下，彼此把世界翻来覆去地数落，谈论法兰西、俄罗斯和那些别的怪地方；他像个有学问的人似的把话头撑起来，大伙儿都听他说，彼此点着头，惊叹他的学问：有时候呢，是邻居们唱歌，或者他叫我唱《库林》（the Coulin），他为我骄傲……再后来，一场风寒落在胸口，他就这么撇下我死了。……啊，上帝可怜我，一个孤零零的老东西拄着棍子，太阳照进她的眼睛，她口渴——我真想喝杯茶，真的。我求上帝给我一杯茶、一点肉吧……或者，一个鸡蛋也好。一只新鲜鸡蛋，要那只花斑母鸡下的——就是从前尽给我惹麻烦的那只，这个家伙！……我养过十六只母鸡，只只都是下蛋的好手，真的。……这世界真古怪，真的，古怪得很——多少事情毫无来由地就发生了。……啊，上帝可怜我！我真希望靴子里没有石子，真的；我求上帝给我一杯茶、一只新鲜鸡蛋。啊，荣耀归于主，我这两条老腿一天比一天乏了，真的。想当年——他还在的时候——我能整日在屋里屋外忙个不停，收拾屋子，喂猪喂鸡，到了夜里还能跳半宿的舞，真的：他还为我骄傲呢。……」
+“啊，上帝可怜我，”她说，“一个拄棍子的老太婆，全世界连个落脚的地方都没有，连个邻人都没有。……我多想喝杯茶啊，真的。我求上帝给我一杯茶喝吧。……我坐在自家的小房子里，桌上铺着白桌布，碟子里是黄油，茶杯里是酽酽的红茶；我往里兑着奶油，也许还嘱咐孩子们别糟蹋糖，这些小东西！他说他今天得去割大草地，或者说红母牛要下犊了，可怜的家伙！还说男孩子们要是都上学去了，萝卜地谁去薅草——我坐着喝我那杯酽茶，告诉他那只爱到处乱窜的老母鸡这会儿在哪儿下蛋。……啊，上帝可怜我！一个老东西拄着棍子在路上挪。我真想再当一回年轻姑娘，真的；他来向我求爱，说我真是个顶可人的小姑娘，说这世上唯有我爱他，他才能快活、才能安心。——啊，他是个多好的人啊，真的，那么和气、那么正派。……索卡·赖利（Sorca Reilly）想把他从我身边抢走，凯特·芬尼根（Kate Finnegan）那双泼辣的眼睛还在礼拜堂里追着他瞟；他就说，跟我一比，她们不过是两只老母羊。……后来我们成了亲，我跟着我的男人回了自家的小屋——啊，上帝可怜我！他吻我，笑闹，他那疯劲儿吓得我心里乱跳。啊，那个好心的男人，眼睛那么温柔，嗓音那么好听，会逗趣、爱笑，把我看得比整个世界还重——真的，真的。……夜里邻人们进门来，围着火坐下，彼此把世界翻来覆去地数落，谈论法兰西、俄罗斯和那些别的怪地方；他像个有学问的人似的把话头撑起来，大伙儿都听他说，彼此点着头，惊叹他的学问：有时候呢，是邻居们唱歌，或者他叫我唱《库林》（the Coulin），他为我骄傲……再后来，一场风寒落在胸口，他就这么撇下我死了。……啊，上帝可怜我，一个孤零零的老东西拄着棍子，太阳照进她的眼睛，她口渴——我真想喝杯茶，真的。我求上帝给我一杯茶、一点肉吧……或者，一个鸡蛋也好。一只新鲜鸡蛋，要那只花斑母鸡下的——就是从前尽给我惹麻烦的那只，这个家伙！……我养过十六只母鸡，只只都是下蛋的好手，真的。……这世界真古怪，真的，古怪得很——多少事情毫无来由地就发生了。……啊，上帝可怜我！我真希望靴子里没有石子，真的；我求上帝给我一杯茶、一只新鲜鸡蛋。啊，荣耀归于主，我这两条老腿一天比一天乏了，真的。想当年——他还在的时候——我能整日在屋里屋外忙个不停，收拾屋子，喂猪喂鸡，到了夜里还能跳半宿的舞，真的：他还为我骄傲呢。……”
 
 老妇人拐上一条弯弯曲曲的小路，嘴里仍旧念叨着走远了。哲学家久久望着她走上那条路的背影。她走了，他很欢喜；他一路跋涉，把她的愁容赶出脑海，不多时便又快活起来。太阳还照着，鸟儿四面飞着，头顶宽阔的山坡欢快地微笑。
 
@@ -2266,19 +2266,19 @@ The Philosopher saluted this cavalcade.
 The ass, however, did not say a thing. As the word “whoh” had not entered into the conversation he knew it was none of his business, and so he turned to the right on the new path and continued his journey.
 
 ===Chinese===
-一条狭窄的小路与他走的路成直角相交。走近时，他听见一群人的喧嚷与骚动：杂沓的脚步，车轮的滚动与吱呀，还有那不见疲倦的长长的嗡嗡人语。几分钟后他走到这条小路口，看见一头驴拉着一辆堆满锅锅罐罐的车，车旁走着两男一女。男人和女人高声交谈，简直算得上激烈；驴子则不用任何人帮衬指点，自己顺着路拉车。有路，它就顺着走；到了岔路口，它就往右转；人喊一声「吁」，它就停下；喊「退」，它就倒退；喊「驾」，它就接着走。这就是生活；谁若质问它，谁就要挨棍子、挨靴子、挨石头；谁若只管往前走，就什么事也没有——那就是幸福。
+一条狭窄的小路与他走的路成直角相交。走近时，他听见一群人的喧嚷与骚动：杂沓的脚步，车轮的滚动与吱呀，还有那不见疲倦的长长的嗡嗡人语。几分钟后他走到这条小路口，看见一头驴拉着一辆堆满锅锅罐罐的车，车旁走着两男一女。男人和女人高声交谈，简直算得上激烈；驴子则不用任何人帮衬指点，自己顺着路拉车。有路，它就顺着走；到了岔路口，它就往右转；人喊一声“吁”，它就停下；喊“退”，它就倒退；喊“驾”，它就接着走。这就是生活；谁若质问它，谁就要挨棍子、挨靴子、挨石头；谁若只管往前走，就什么事也没有——那就是幸福。
 
 哲学家向这行人马致意。
 
-「愿上帝与你们同在。」他说。
+“愿上帝与你们同在。”他说。
 
-「愿上帝和圣母与您同在。」第一个男人说。
+“愿上帝和圣母与您同在。”第一个男人说。
 
-「愿上帝、圣母和帕特里克与您同在。」第二个男人说。
+“愿上帝、圣母和帕特里克与您同在。”第二个男人说。
 
-「愿上帝、圣母、帕特里克，还有布里吉德与您同在。」女人说。
+“愿上帝、圣母、帕特里克，还有布里吉德与您同在。”女人说。
 
-驴子却一言不发。谈话里没有出现「吁」这个字，它便知道这事与它无干，于是朝新路右边一转，继续赶它的路去了。
+驴子却一言不发。谈话里没有出现“吁”这个字，它便知道这事与它无干，于是朝新路右边一转，继续赶它的路去了。
 
 ===Original===
 “Where are you going to, stranger,” said the first man.
@@ -2304,27 +2304,27 @@ There was silence for a few minutes, and they all stepped onwards behind the ass
 “No,” said the Philosopher, “it isn’t that way you’d go visiting a god. What you do is, you go out from your house and walk straight away in any direction with your shadow behind you so long as it is towards a mountain, for the gods will not stay in a valley or a level plain, but only in high places; and then, if the god wants you to see him, you will go to his rath as direct as if you knew where it was, for he will be leading you with an airy thread reaching from his own place to wherever you are, and if he doesn’t want to see you, you will never find out where he is, not if you were to walk for a year or twenty years.”
 
 ===Chinese===
-「您上哪儿去，外乡人？」第一个男人说。
+“您上哪儿去，外乡人？”第一个男人说。
 
-「我去拜访安格斯·奥格。」哲学家答道。
+“我去拜访安格斯·奥格。”哲学家答道。
 
 那男人飞快地瞟了他一眼。
 
-「嗬，」他说，「这可是我一辈子听过的最古怪的事。听着，」他招呼另外两个，「这个人要找安格斯·奥格。」
+“嗬，”他说，“这可是我一辈子听过的最古怪的事。听着，”他招呼另外两个，“这个人要找安格斯·奥格。”
 
 另一个男人和女人凑了过来。
 
-「您找安格斯·奥格想做什么呢，蜜糖先生（Mister Honey）？」女人说。
+“您找安格斯·奥格想做什么呢，蜜糖先生（Mister Honey）？”女人说。
 
-「哦，」哲学家答道，「是件特别的事，一桩家务。」
+“哦，”哲学家答道，“是件特别的事，一桩家务。”
 
 沉默了几分钟，众人跟在驴车后面一齐往前走。
 
-「您怎么知道该上哪儿找他呢？」第一个男人又说，「莫非您在一本旧书或一块刻石上抄下了他住的地方？」
+“您怎么知道该上哪儿找他呢？”第一个男人又说，“莫非您在一本旧书或一块刻石上抄下了他住的地方？”
 
-「还是您在泥炭沼里捡到了阿默金（Amergin）或奥西安（Ossian）的手杖，上上下下写满了符记？」第二个男人说。
+“还是您在泥炭沼里捡到了阿默金（Amergin）或奥西安（Ossian）的手杖，上上下下写满了符记？”第二个男人说。
 
-「不是，」哲学家说，「拜访神可不是这么个走法。你只消走出家门，让影子拖在身后，朝着山，随便哪个方向一直走；因为神不肯住在山谷或平川，只肯住在高处。然后，倘若那位神愿意见你，你自会径直走到他的古堡（rath），仿佛你原本就知道它在哪儿——因为他会用一根虚无缥缈的线，从他的居处一路牵到你脚下，引着你走；倘若他不愿见你，你就永远打听不出他住在哪儿，哪怕走上一年，走上二十年。」
+“不是，”哲学家说，“拜访神可不是这么个走法。你只消走出家门，让影子拖在身后，朝着山，随便哪个方向一直走；因为神不肯住在山谷或平川，只肯住在高处。然后，倘若那位神愿意见你，你自会径直走到他的古堡（rath），仿佛你原本就知道它在哪儿——因为他会用一根虚无缥缈的线，从他的居处一路牵到你脚下，引着你走；倘若他不愿见你，你就永远打听不出他住在哪儿，哪怕走上一年，走上二十年。”
 
 ===Original===
 “How do you know he wants to see you?” said the second man.
@@ -2348,25 +2348,25 @@ There was silence for a few minutes, and they all stepped onwards behind the ass
 “Why not,” said the Philosopher, and he divided the cake.
 
 ===Chinese===
-「那您怎么知道他愿意见您呢？」第二个男人说。
+“那您怎么知道他愿意见您呢？”第二个男人说。
 
-「他为什么不愿意呢？」哲学家说。
+“他为什么不愿意呢？”哲学家说。
 
-「兴许，蜜糖先生，」女人说，「您是位圣洁的人，神见了就喜欢。」
+“兴许，蜜糖先生，”女人说，“您是位圣洁的人，神见了就喜欢。”
 
-「我为什么要是那种人？」哲学家说，「神喜欢一个人，不管他圣洁不圣洁，只要他正派就行。」
+“我为什么要是那种人？”哲学家说，“神喜欢一个人，不管他圣洁不圣洁，只要他正派就行。”
 
-「哈，那这种人可多了去了，」第一个男人说，「您袋子里碰巧装着什么呀，外乡人？」
+“哈，那这种人可多了去了，”第一个男人说，“您袋子里碰巧装着什么呀，外乡人？”
 
-「没什么，」哲学家答道，「一块半饼，是为我上路烙的。」
+“没什么，”哲学家答道，“一块半饼，是为我上路烙的。”
 
-「给我一块尝尝吧，蜜糖先生，」女人说，「我爱尝每个人的饼。」
+“给我一块尝尝吧，蜜糖先生，”女人说，“我爱尝每个人的饼。”
 
-「给，别客气。」哲学家说。
+“给，别客气。”哲学家说。
 
-「干脆趁便给我们每人一块吧，」第二个男人说，「这世上的饿又不是全叫您一个人占了。」
+“干脆趁便给我们每人一块吧，”第二个男人说，“这世上的饿又不是全叫那女人一个人占了。”
 
-「有什么不可。」哲学家说着，把饼分了。
+“有什么不可。”哲学家说着，把饼分了。
 
 ===Original===
 “There’s a sup of water up yonder,” said the first man, “and it will do to moisten the cake—Whoh, you devil,” he roared at the ass, and the ass stood stock still on the minute.
@@ -2402,35 +2402,35 @@ There was a thin fringe of grass along the road near a wall, and towards this th
 The first man came back with the can of water and they sat down on the grass and ate the cake and drank the water. All the time the woman kept her eyes fixed on the Philosopher.
 
 ===Chinese===
-「上头那儿有一口水，正好润润饼——吁，你这个魔鬼。」第一个男人朝驴子吼了一声，驴子应声站定，一秒不差。
+“上头那儿有一口水，正好润润饼——吁，你这个魔鬼。”第一个男人朝驴子吼了一声，驴子应声站定，一秒不差。
 
 路边靠墙的地方有一线细草，驴子开始极其斯文地朝那边蹭。
 
-「退，你这畜生。」男人喝道，驴子立刻照退，可退的路数偏偏让它又贴近了草边。第一个男人从车上取出一只铁皮罐，翻过矮墙去打水。走之前他照着驴鼻子踢了三脚，驴子一声不吭，只是接着再退——这一退可好，四蹄正正退到了草上；等男人翻过墙去，驴子便埋头吃起草来。草地上有一只蜘蛛蹲在一块晒热的石头上。它身子小，腿脚张得开，什么也没干。
+“退，你这畜生。”男人喝道，驴子立刻照退，可退的路数偏偏让它又贴近了草边。第一个男人从车上取出一只铁皮罐，翻过矮墙去打水。走之前他照着驴鼻子踢了三脚，驴子一声不吭，只是接着再退——这一退可好，四蹄正正退到了草上；等男人翻过墙去，驴子便埋头吃起草来。草地上有一只蜘蛛蹲在一块晒热的石头上。它身子小，腿脚张得开，什么也没干。
 
-「可有人踢过你的鼻子？」驴子问它。
+“可有人踢过你的鼻子？”驴子问它。
 
-「可不有嘛，」蜘蛛说，「你和你们这一路的，不是踩我就是压我，再不然拿车轮从我身上碾过去。」
+“可不有嘛，”蜘蛛说，“你和你们这一路的，不是踩我就是压我，再不然拿车轮从我身上碾过去。”
 
-「那你干嘛不待在墙上？」驴子说。
+“那你干嘛不待在墙上？”驴子说。
 
-「嗐，我老婆在那儿呢。」蜘蛛答道。
+“嗐，我老婆在那儿呢。”蜘蛛答道。
 
-「那有什么不好？」驴子说。
+“那有什么不好？”驴子说。
 
-「她会吃了我，」蜘蛛说，「再说墙上的竞争也可怕，苍蝇一季比一季精、一季比一季胆小。——你自己可有老婆？」
+“她会吃了我，”蜘蛛说，“再说墙上的竞争也可怕，苍蝇一季比一季精、一季比一季胆小。——你自己可有老婆？”
 
-「没有，」驴子说，「倒真想有一个。」
+“没有，”驴子说，“倒真想有一个。”
 
-「起先一阵子你喜欢老婆，」蜘蛛说，「往后就恨她。」
+“起先一阵子你喜欢老婆，”蜘蛛说，“往后就恨她。”
 
-「只要有起先那一阵子，往后那一阵子我认赌服输。」驴子答道。
+“只要有起先那一阵子，往后那一阵子我认赌服输。”驴子答道。
 
-「这是单身汉的口气，」蜘蛛说，「话虽如此，我们还是离不开她们。」说着，它一齐挪动所有的腿，朝墙的方向去了。「人只能死一回。」它说。
+“这是单身汉的口气，”蜘蛛说，“话虽如此，我们还是离不开她们。”说着，它一齐挪动所有的腿，朝墙的方向去了。“人只能死一回。”它说。
 
-「你老婆要是头驴，她就不会吃你了。」驴子说。
+“你老婆要是头驴，她就不会吃你了。”驴子说。
 
-「那她就会干别的了。」蜘蛛答道，爬上了墙头。
+“那她就会干别的了。”蜘蛛答道，爬上了墙头。
 
 第一个男人提着一罐水回来了，他们在草地上坐下，吃饼喝水。那女人自始至终眼睛都盯在哲学家身上。
 
@@ -2490,59 +2490,59 @@ The first man stood up.
 “The night will be coming on soon,” said he, “and we had better be walking on if we want to get a good place to sleep. Yep, you devil,” he roared at the ass, and the ass began to move almost before he lifted his head from the grass. The two men walked one on either side of the cart, and the woman and the Philosopher walked behind at the tailboard.
 
 ===Chinese===
-「蜜糖先生，」她说，「我觉得您来得正是时候。」
+“蜜糖先生，”她说，“我觉得您来得正是时候。”
 
 另外两个男人直起身子，彼此对望一眼，随即又同样专注地望着那女人。
 
-「您为什么这么说？」哲学家问。
+“您为什么这么说？”哲学家问。
 
-「我们路上正吵着一桩天大的争执，就算从现在吵到审判日，也吵不出个完。」
+“我们路上正吵着一桩天大的争执，就算从现在吵到审判日，也吵不出个完。”
 
-「那一定是场大争执。是关于先定的宿命，还是意识从何而来？」
+“那一定是场大争执。是关于先定的宿命，还是意识从何而来？”
 
-「都不是；是这两个男人哪一个该娶我。」
+“都不是；是这两个男人哪一个该娶我。”
 
-「这算不得大争执。」哲学家说。
+“这算不得大争执。”哲学家说。
 
-「怎么不算，」女人说，「七天六夜，我们没谈过别的；这要不是大争执，我倒想知道什么是。」
+“怎么不算，”女人说，“七天六夜，我们没谈过别的；这要不是大争执，我倒想知道什么是。”
 
-「那为难在哪儿呢，太太？」哲学家说。
+“那为难在哪儿呢，太太？”哲学家说。
 
-「为难就为难在，」她答道，「这两个男人我拿不定主意要哪一个：这个我喜欢得跟那个一样多，又更多一点；要这个我跟要那个一样甘愿，还更甘愿一点。」
+“为难就为难在，”她答道，“这两个男人我拿不定主意要哪一个：这个我喜欢得跟那个一样多，又更多一点；要这个我跟要那个一样甘愿，还更甘愿一点。”
 
-「这案子难办。」哲学家说。
+“这案子难办。”哲学家说。
 
-「是难办，」女人说，「我为这个又愁又苦。」
+“是难办，”女人说，“我为这个又愁又苦。”
 
-「那您方才为什么说我来得正是时候？」
+“那您方才为什么说我来得正是时候？”
 
-「因为呀，蜜糖先生，一个女人面前要是只有两个男人好挑，她就没了主张：两个男人处着处着总变得跟兄弟似的，你都分不清谁是谁；两个男人之间的分别，比两只野兔之间的还小。可要是面前有三个男人好挑，那就半点也不难了。所以我说，今夜我要嫁的就是您，别人一概不要——你们两个男人给我安安静静坐好，我把要说的话说了，事情就这么定了。」
+“因为呀，蜜糖先生，一个女人面前要是只有两个男人好挑，她就没了主张：两个男人处着处着总变得跟兄弟似的，你都分不清谁是谁；两个男人之间的分别，比两只野兔之间的还小。可要是面前有三个男人好挑，那就半点也不难了。所以我说，今夜我要嫁的就是您，别人一概不要——你们两个男人给我安安静静坐好，我把要说的话说了，事情就这么定了。”
 
-「我向你担保，」第一个男人说，「这事能了结，我跟你们一样高兴。」
+“我向你担保，”第一个男人说，“这事能了结，我跟你们一样高兴。”
 
-「我可被这场争论折磨惨了，」第二个男人说，「翻来覆去，没完没了；你呢，除了『也许肯也许不肯』『这也对那也对』『凭啥给他不凭啥给我』，一句囫囵话都说不出来——今夜我可算能睡个觉了。」
+“我可被这场争论折磨惨了，”第二个男人说，“翻来覆去，没完没了；你呢，除了‘也许肯也许不肯’‘这也对那也对’‘凭啥给他不凭啥给我’，一句囫囵话都说不出来——今夜我可算能睡个觉了。”
 
 哲学家慌了神。
 
-「您不能嫁给我，太太，」他说，「因为我已经有妻子了。」
+“您不能嫁给我，太太，”他说，“因为我已经有妻子了。”
 
 女人气冲冲地朝他转过身来。
 
-「这会儿你别跟我辩，」她说，「我不吃这一套。」
+“这会儿你别跟我辩，”她说，“我不吃这一套。”
 
 第一个男人凶狠地瞪着哲学家，然后朝同伴递了个眼色。
 
-「给这家伙下巴一拳。」他说。
+“给这家伙下巴一拳。”他说。
 
 第二个男人正要动手，女人怒气冲冲地拦在中间。
 
-「把你们的手收好，」她说，「不然有你们好看的。我自己丈夫我自己护得住。」她凑近前来，坐在哲学家和两个男人中间。
+“把你们的手收好，”她说，“不然有你们好看的。我自己丈夫我自己护得住。”她凑近前来，坐在哲学家和两个男人中间。
 
 就在那一刻，哲学家手里的饼彻底没了滋味，他把剩下的收进褡裢。众人默默坐着，各看各的脚尖，各按各的天性出神。哲学家那颗近一日来黯然失色的心智，微微一动，来应付这新的处境，却没想出什么名堂。他心头一阵扑腾，骇人，却并不难受。穿过惊惶，一股期待正在升腾，把他的脉搏催得飞快。血流得那样急，上百种印象那样快地被看见、被记下，大脑表层的活动那样剧烈，以致他没有意识到自己已经不能思考——他只是在看，在感觉。
 
 第一个男人站起身。
 
-「天快黑了，」他说，「想找个好地方过夜，就得赶紧走。——驾，你这个魔鬼。」他朝驴子吼道，驴子还没把头从草里抬起来，就几乎先动了身。两个男人一左一右走在车旁，女人和哲学家跟在车尾板后面走。
+“天快黑了，”他说，“想找个好地方过夜，就得赶紧走。——驾，你这个魔鬼。”他朝驴子吼道，驴子还没把头从草里抬起来，就几乎先动了身。两个男人一左一右走在车旁，女人和哲学家跟在车尾板后面走。
 
 ===Original===
 “If you were feeling tired, or anything like that, Mister Honey,” said the woman, “you could climb up into the little cart, and nobody would say a word to you, for I can see that you are not used to travelling.”
@@ -2564,23 +2564,23 @@ The first man stood up.
 “And what would you call wisdom?”
 
 ===Chinese===
-「您要是走乏了，或是怎么的，蜜糖先生，」女人说，「可以爬到小车上去，没人会说您一个字的。我看得出来，您不惯出门。」
+“您要是走乏了，或是怎么的，蜜糖先生，”女人说，“可以爬到小车上去，没人会说您一个字的。我看得出来，您不惯出门。”
 
-「实在不惯，太太，」他答道，「这是我头一回出门远行；要不是为了安格斯·奥格，我这辈子绝不把脚迈出自家门槛一步。」
+“实在不惯，太太，”他答道，“这是我头一回出门远行；要不是为了安格斯·奥格，我这辈子绝不把脚迈出自家门槛一步。”
 
-「把安格斯·奥格忘了吧，亲爱的，」她答道，「咱们这号人跟一位神有什么可说的。他兴许一咒就把咱们咒进地底，或者像一把稻草似的把咱们烧成灰。听我的话，知足吧；这世上要是有个无所不知的女人，那就是我本人。您把您的难处告诉我，我告诉您该怎么办，保准跟安格斯本人说的一样好，兴许还好些。」
+“把安格斯·奥格忘了吧，亲爱的，”她答道，“咱们这号人跟一位神有什么可说的。他兴许一咒就把咱们咒进地底，或者像一把稻草似的把咱们烧成灰。听我的话，知足吧；这世上要是有个无所不知的女人，那就是我本人。您把您的难处告诉我，我告诉您该怎么办，保准跟安格斯本人说的一样好，兴许还好些。”
 
-「这非常有意思，」哲学家说，「您最懂哪一类事情？」
+“这非常有意思，”哲学家说，“您最懂哪一类事情？”
 
-「您去问驴子旁边那两个男人好了，他们能给您数出多少桩他们一筹莫展、而我把事情办成的事。没路可走的时候，我给他们指出路；世上断了粮的时候，我给他们弄到吃的；他们输到精光的时候，我往他们手里塞先令。他们就是为了这个才想娶我。」
+“您去问驴子旁边那两个男人好了，他们能给您数出多少桩他们一筹莫展、而我把事情办成的事。没路可走的时候，我给他们指出路；世上断了粮的时候，我给他们弄到吃的；他们输到精光的时候，我往他们手里塞先令。他们就是为了这个才想娶我。”
 
-「您管这个叫智慧？」哲学家说。
+“您管这个叫智慧？”哲学家说。
 
-「怎么不叫？」她说，「走遍天下心不发慌，到了饿的时候不挨饿，这不是智慧是什么？」
+“怎么不叫？”她说，“走遍天下心不发慌，到了饿的时候不挨饿，这不是智慧是什么？”
 
-「我想是吧，」他答道，「只是我自己从没这么想过。」
+“我想是吧，”他答道，“只是我自己从没这么想过。”
 
-「那您管什么叫智慧？」
+“那您管什么叫智慧？”
 
 ===Original===
 “I couldn’t rightly say now,” he replied, “but I think it was not to mind about the world, and not to care whether you were hungry or not, and not to live in the world at all but only in your own head, for the world is a tyrannous place. You have to raise yourself above things instead of letting things raise themselves above you. We must not be slaves to each other, and we must not be slaves to our necessities either. That is the problem of existence. There is no dignity in life at all if hunger can shout ‘stop’ at every turn of the road and the day’s journey is measured by the distance between one sleep and the next sleep. Life is all slavery, and Nature is driving us with the whips of appetite and weariness; but when a slave rebels he ceases to be a slave, and when we are too hungry to live we can die and have our laugh. I believe that Nature is just as alive as we are, and that she is as much frightened of us as we are of her, and, mind you this, mankind has declared war against Nature and we will win. She does not understand yet that her geologic periods won’t do any longer, and that while she is pattering along the line of least resistance we are going to travel fast and far until we find her, and then, being a female, she is bound to give in when she is challenged.”
@@ -2588,9 +2588,9 @@ The first man stood up.
 “It’s good talk,” said the woman, “but it’s foolishness. Women never give in unless they get what they want, and where’s the harm to them then? You have to live in the world, my dear, whether you like it or not, and, believe me now, that there isn’t any wisdom but to keep clear of the hunger, for if that gets near enough it will make a hare of you. Sure, listen to reason now like a good man. What is Nature at all but a word that learned men have made to talk about. There’s clay and gods and men, and they are good friends enough.”
 
 ===Chinese===
-「我说不很准，」他答道，「但我想，智慧是不把世界放在心上，饿不饿全不在意；压根儿不住在世界里，只住在自己的头脑里——因为世界是个霸道的地方。你得把自己抬到事情之上，而不能让事情把你压在底下。我们既不能互为奴仆，也不能做自身必需品的奴仆。这就是存在的问题。倘若饿每到路口都能喊一声『停』，一天的旅程只能用一觉到下一觉的距离来量，人生便毫无尊严可言。生活全是奴役，自然正用食欲与疲倦的鞭子赶我们；可奴隶一反叛，就不再是奴隶；当我们饿得活不下去时，我们可以死去，笑上一场。我相信自然同我们一样是活的，她怕我们，正如我们怕她；记住我这句话：人类已经向自然宣战，我们必胜。她还不明白，她的地质纪年再也行不通了；她还在阻力最小的线上磨蹭，我们却要疾行远征，直到把她找出来；而她既是女的，一旦被挑战，就注定要认输。」
+“我说不很准，”他答道，“但我想，智慧是不把世界放在心上，饿不饿全不在意；压根儿不住在世界里，只住在自己的头脑里——因为世界是个霸道的地方。你得把自己抬到事情之上，而不能让事情把你压在底下。我们既不能互为奴仆，也不能做自身必需品的奴仆。这就是存在的问题。倘若饿每到路口都能喊一声‘停’，一天的旅程只能用一觉到下一觉的距离来量，人生便毫无尊严可言。生活全是奴役，自然正用食欲与疲倦的鞭子赶我们；可奴隶一反叛，就不再是奴隶；当我们饿得活不下去时，我们可以死去，笑上一场。我相信自然同我们一样是活的，她怕我们，正如我们怕她；记住我这句话：人类已经向自然宣战，我们必胜。她还不明白，她的地质纪年再也行不通了；她还在阻力最小的线上磨蹭，我们却要疾行远征，直到把她找出来；而她既是女的，一旦被挑战，就注定要认输。”
 
-「话说得好，」女人说，「可惜是糊涂话。女人除非得到了她想要的，否则决不认输——那对她又有什么坏处呢？您反正得住在这个世界上，亲爱的，不管您乐意不乐意；相信我的话，世上没有什么智慧，比躲开饥饿更要紧，因为饥饿一旦凑得够近，能把您变成一只野兔。听劝吧，做个好汉子。什么自然不自然，不过是读书人造出来空谈的一个词儿。世上有泥土，有神，有人，他们本来是顶要好的朋友。」
+“话说得好，”女人说，“可惜是糊涂话。女人除非得到了她想要的，否则决不认输——那对她又有什么坏处呢？您反正得住在这个世界上，亲爱的，不管您乐意不乐意；相信我的话，世上没有什么智慧，比躲开饥饿更要紧，因为饥饿一旦凑得够近，能把您变成一只野兔。听劝吧，做个好汉子。什么自然不自然，不过是读书人造出来空谈的一个词儿。世上有泥土，有神，有人，他们本来是顶要好的朋友。”
 
 ===Original===
 The sun had long since gone down, and the grey evening was bowing over the land, hiding the mountain peaks, and putting a shadow round the scattered bushes and the wide clumps of heather.
@@ -2608,9 +2608,9 @@ There was no moon that night, and no stars, so that just beyond the fire there w
 ===Chinese===
 太阳早已落山，灰色的黄昏正俯身压向大地，藏起山峰，给散落的灌木和一丛丛宽阔的石楠都镶上一圈暗影。
 
-「这儿上头有个地方可以过夜，」她说，「路拐过去有家私酒馆（shebeen），想要什么有什么。」
+“这儿上头有个地方可以过夜，”她说，“路拐过去有家私酒馆（shebeen），想要什么有什么。”
 
-一声「吁」，驴子停了下来，一个男人动手给它卸套。卸完了，那人又踢了它两脚：「滚吧，你这魔鬼，自己找吃的去。」他吼道。驴子小跑几步走开，四处寻摸，寻到一片草。它吃了草，吃够了，便回来卧在一堵墙下。它朝着一个方向望了很久，终于垂下头睡着了。睡着的时候，它一只耳朵竖着、一只耳朵耷拉着，约莫这样过了二十分钟，然后换过来：先前竖着的耷拉下去，先前耷拉着的竖起来，一整夜就这么换个不停。它要是真有什么可丢的，倒也难怪它站岗放哨；可它在这世上除了一张皮一副骨头之外一无所有，谁肯费神去偷呢。
+一声“吁”，驴子停了下来，一个男人动手给它卸套。卸完了，那人又踢了它两脚：“滚吧，你这魔鬼，自己找吃的去。”他吼道。驴子小跑几步走开，四处寻摸，寻到一片草。它吃了草，吃够了，便回来卧在一堵墙下。它朝着一个方向望了很久，终于垂下头睡着了。睡着的时候，它一只耳朵竖着、一只耳朵耷拉着，约莫这样过了二十分钟，然后换过来：先前竖着的耷拉下去，先前耷拉着的竖起来，一整夜就这么换个不停。它要是真有什么可丢的，倒也难怪它站岗放哨；可它在这世上除了一张皮一副骨头之外一无所有，谁肯费神去偷呢。
 
 一个男人从车上取下一只长瓶，拎着它往路上头去了。另一个男人搬出一只浑身凿着豁口的铁皮桶。他又取出几块泥炭和几截木柴，放进桶里，不多几分钟就生起一炉极好的火。一锅水坐上去烧，女人切下一大块咸肉放进锅里。她在车里一处地方存着八个鸡蛋、一块扁面包、一些煮过的冷土豆，便把围裙铺在地上，把这些东西一样样摆好。
 
@@ -2632,15 +2632,15 @@ There was no moon that night, and no stars, so that just beyond the fire there w
 In order to take off his boots the Philosopher had to stand up, for in the cart they were too cramped for freedom. He moved backwards a space from the fire and took off his boots. He could see the woman stretching sacks and clothes inside the cart, and the two men smoking quietly and handing the big bottle from one to the other. Then in his stockinged feet he stepped a little farther from the fire, and, after another look, he turned and walked quietly away into the blackness. In a few minutes he heard a shout from behind him, and then a number of shouts and then these died away into a plaintive murmur of voices, and next he was alone in the greatest darkness he had ever known.
 
 ===Chinese===
-「我一直纳闷，」第一个男人说，「是什么念头让您想起来嫁这个人，不嫁我或者我伙计——我们俩年轻力壮，他可上了年纪啦，上帝可怜他！」
+“我一直纳闷，”第一个男人说，“是什么念头让您想起来嫁这个人，不嫁我或者我伙计——我们俩年轻力壮，他可上了年纪啦，上帝可怜他！”
 
-「可不是嘛，」第二个男人说，「他灰得跟獾子似的，骨头缝里都没二两肉。」
+“可不是嘛，”第二个男人说，“他灰得跟獾子似的，骨头缝里都没二两肉。”
 
-「你们有权这么问，」她说，「我告诉你们我为什么不嫁你们俩任何一个。你们不过是两个流浪的补锅匠，从一处流浪到另一处，高雅的事一样不懂；他自己呢，走在路上寻找离奇崇高的奇遇——这样的男人，哪怕年纪再大一倍，女人也愿意嫁。你们俩哪一个，曾经在大白天出门去找一位神，连自己会怎么样、会走到哪儿去都不放在心上？」
+“你们有权这么问，”她说，“我告诉你们我为什么不嫁你们俩任何一个。你们不过是两个流浪的补锅匠，从一处流浪到另一处，高雅的事一样不懂；他自己呢，走在路上寻找离奇崇高的奇遇——这样的男人，哪怕年纪再大一倍，女人也愿意嫁。你们俩哪一个，曾经在大白天出门去找一位神，连自己会怎么样、会走到哪儿去都不放在心上？”
 
-「我一直在想，」第二个男人说，「你不去招惹神，神也不来招惹你。他们自家把该做的做对就是了，费不了什么事；像我们这号人，哪来的资格去掺和他们那些高高在上的事？」
+“我一直在想，”第二个男人说，“你不去招惹神，神也不来招惹你。他们自家把该做的做对就是了，费不了什么事；像我们这号人，哪来的资格去掺和他们那些高高在上的事？”
 
-「我早看出你是个胆小鬼，」她说，「现在更证明了。」她又转向哲学家——「脱了靴子吧，蜜糖先生，好歇得舒坦，我去车里给您铺个软和的铺。」
+“我早看出你是个胆小鬼，”她说，“现在更证明了。”她又转向哲学家——“脱了靴子吧，蜜糖先生，好歇得舒坦，我去车里给您铺个软和的铺。”
 
 哲学家脱靴子得起身站着——坐在车斗里太局促，施展不开。他离火堆退开几步，脱下靴子。他看见女人在车里铺展麻袋和衣裳，两个男人静静地抽烟，把大瓶子递来递去。随后他穿着袜子，又悄悄离火堆远了一点，再望了一眼，便转身悄悄走进黑夜里去了。几分钟后，他听见身后一声呼喊，接着是好多声呼喊，再后来喊声低落成一片哀哀的人语，然后，他独自置身于生平所知最深沉的黑暗里。
 
@@ -2652,7 +2652,11 @@ The hill began to grow more steep and rocks were lying everywhere in his path. H
 At last, and at a great distance, he saw a flickering, waving light, and he went towards this through drifts of heather, and over piled rocks and sodden bogland. When he came to the light he saw it was a torch of thick branches, the flame whereof blew hither and thither on the wind. The torch was fastened against a great cliff of granite by an iron band. At one side there was a dark opening in the rock, so he said: “I will go in there and sleep until the morning comes,” and he went in. At a very short distance the cleft turned again to the right, and here there was another torch fixed. When he turned this corner he stood for an instant in speechless astonishment, and then he covered his face and bowed down upon the ground.
 
 ===Chinese===
-他穿上靴子，继续前行。他全然不知路在哪里，每一步都可能跌进一丛石楠或一片带刺的荆豆。地面坑洼难测，忽而土墩、忽而深洼；四处还有浸透水的烂泥塘，他一脚脚陷进这些冰冷的废墟里，没到脚踝。天地都不复
+他穿上靴子，继续前行。他全然不知路在哪里，每一步都可能跌进一丛石楠或一片带刺的荆豆。地面坑洼难测，忽而土墩、忽而深洼；四处还有浸透水的烂泥塘，他一脚脚陷进这些冰冷的泥淖里，没到脚踝。天地都不复存在，只剩下一片漆黑的虚空、一阵细风，以及一股凶猛的死寂，仿佛在他前行时侧耳谛听着他。那死寂之中，随时可能猝然轰响出一阵雷鸣般的狂笑，旋即又戛然而止，留他惊骇地僵立在盲目的空无里。
+
+山势愈发陡峭，路上随处横卧着岩石。他眼前连一寸也看不清，只得像个苦苦踉跄前行的盲人一样伸出双手摸索。过了一阵，他又冷又乏，几乎筋疲力尽，却哪儿也不敢坐下；黑夜如此浓重，令他害怕，那铺天盖地、诡谲莫测的死寂，也同样令他害怕。
+
+终于，在极远处，他看见一团摇曳晃动的光亮，便穿过丛丛石楠，越过乱石堆与湿透的沼泽，朝着那光走去。走近那光时，他看清那是一支用粗树枝扎成的火把，火焰在风中东摇西晃。火把用铁箍固定在一面高耸的花岗岩峭壁上。岩壁一侧有一处黝黑的裂隙洞口，于是他说：“我要进那里去睡到天亮，”便走了进去。没走多远，岩隙又向右拐去，这里又固定着一支火把。当他转过这道拐角时，他目瞪口呆地僵立了片刻，随即捂住面孔，俯伏在地。
 
 ## Book III / 第三部　两位神祇（The Two Gods）
 
@@ -2662,7 +2666,7 @@ At last, and at a great distance, he saw a flickering, waving light, and he went
 Caitilin Ni Murrachu was sitting alone in the little cave behind Gort na Cloca Mora. Her companion had gone out as was his custom to walk in the sunny morning and to sound his pipe in desolate, green spaces whence, perhaps, the wanderer of his desire might hear the guiding sweetness. As she sat she was thinking. The last few days had awakened her body, and had also awakened her mind, for with the one awakening comes the other. The despondency which had touched her previously when tending her father’s cattle came to her again, but recognizably now. She knew the thing which the wind had whispered in the sloping field and for which she had no name—it was Happiness. Faintly she shadowed it forth, but yet she could not see it. It was only a pearl-pale wraith, almost formless, too tenuous to be touched by her hands, and too aloof to be spoken to. Pan had told her that he was the giver of happiness, but he had given her only unrest and fever and a longing which could not be satisfied. Again there was a want, and she could not formulate, or even realize it with any closeness. Her newborn Thought had promised everything, even as Pan, and it had given—she could not say that it had given her nothing or anything. Its limits were too quickly divinable. She had found the Tree of Knowledge, but about on every side a great wall soared blackly enclosing her in from the Tree of Life—a wall which her thought was unable to surmount even while instinct urged that it must topple before her advance; but instinct may not advance when thought has schooled it in the science of unbelief; and this wall will not be conquered until Thought and Instinct are wed, and the first son of that bridal will be called The Scaler of the Wall.
 
 ===Chinese===
-卡蒂琳·尼·麦克穆拉赫独自坐在戈特纳克洛卡莫拉后头的小山洞里。她的同伴照习惯出门去了，在晴朗的早晨散步，在荒凉苍翠的空谷里吹响他的笛子——好教他盼望的那个游荡者，或许能听见那引路的甜美笛音。她坐着，想着心事。过去几日唤醒了她的身体，也唤醒了她的心智——一种觉醒总是伴着另一种降临。先前替父亲放牛时掠过她心头的那种沮丧，又回来了，只是如今她认得它了。她知道了风在斜坡田野里低语的那件东西，那件她一直叫不出名字的东西——那是幸福。她隐约描出它的轮廓，却仍旧看不见它。它只是一个珠灰色的幽灵，几乎无形，稀薄得她的手触不到，缥缈得无法同它说话。潘告诉过她，他是幸福的赐予者，可他给她的只有不宁、燥热，和一种无法餍足的渴望。如今又生出一种匮乏，她说不清它，甚至无法贴近地觉知它。她新生的思想许诺了一切，正如潘一样；而它给了她——她说不上它什么也没给，还是给了什么。它的界限一望便知。她找到了知识之树，可四周围耸起一堵黑色的高墙，把她隔在生命之树外面——她的思想翻不过这堵墙，尽管本能催促说：她一往前走，墙必倒塌；可当思想已经把不信的科学教给了本能，本能就再不能往前走了；这堵墙要到思想与本能成婚之日才会被攻破，那场婚礼的头生子，名字要叫做「越墙者」（The Scaler of the Wall）。
+卡蒂琳·尼·麦克穆拉赫独自坐在戈特纳克洛卡莫拉后头的小山洞里。她的同伴照习惯出门去了，在晴朗的早晨散步，在荒凉苍翠的空谷里吹响他的笛子——好教他盼望的那个游荡者，或许能听见那引路的甜美笛音。她坐着，想着心事。过去几日唤醒了她的身体，也唤醒了她的心智——一种觉醒总是伴着另一种降临。先前替父亲放牛时掠过她心头的那种沮丧，又回来了，只是如今她认得它了。她知道了风在斜坡田野里低语的那件东西，那件她一直叫不出名字的东西——那是幸福。她隐约描出它的轮廓，却仍旧看不见它。它只是一个珠灰色的幽灵，几乎无形，稀薄得她的手触不到，缥缈得无法同它说话。潘告诉过她，他是幸福的赐予者，可他给她的只有不宁、燥热，和一种无法餍足的渴望。如今又生出一种匮乏，她说不清它，甚至无法贴近地觉知它。她新生的思想许诺了一切，正如潘一样；而它给了她——她说不上它什么也没给，还是给了什么。它的界限一望便知。她找到了知识之树，可四周围耸起一堵黑色的高墙，把她隔在生命之树外面——她的思想翻不过这堵墙，尽管本能催促说：她一往前走，墙必倒塌；可当思想已经把不信的科学教给了本能，本能就再不能往前走了；这堵墙要到思想与本能成婚之日才会被攻破，那场婚礼的头生子，名字要叫做“越墙者”（The Scaler of the Wall）。
 
 ===Original===
 So, after the quiet weariness of ignorance, the unquiet weariness of thought had fallen upon her. That travail of mind which, through countless generations, has throed to the birth of an ecstasy, the prophecy which humanity has sworn must be fulfilled, seeing through whatever mists and doubtings the vision of a gaiety wherein the innocence of the morning will not any longer be strange to our maturity.
@@ -2690,11 +2694,11 @@ The god was slender and as swift as a wind. His hair swung about his face like g
 
 那位神祇身形修长，迅疾如风。他的头发像金色的花朵一样在脸旁摆动。他的眼睛温润而顾盼生辉，唇边噙着恬静的甜笑。他头顶永远飞旋着一环鸣啭的鸟儿，他一开口，声音便从一个甜美的中心甜甜地流出来。
 
-「祝你安康，麦克穆拉赫的女儿。」他说着坐下了。
+“祝你安康，麦克穆拉赫的女儿。”他说着坐下了。
 
-「我不认得您，先生。」吓坏了的姑娘低声说。
+“我不认得您，先生。”吓坏了的姑娘低声说。
 
-「我不让自己被认得，谁也认不得我，」他答道，「麦克穆拉赫的女儿，我名叫无穷之喜乐，我也名叫爱。」
+“我不让自己被认得，谁也认不得我，”他答道，“麦克穆拉赫的女儿，我名叫无穷之喜乐，我也名叫爱。”
 
 ===Original===
 The girl gazed doubtfully from one to the other.
@@ -2712,11 +2716,11 @@ Angus Óg looked for the first time at Pan.
 
 潘从笛子上抬起眼来。
 
-「我也名叫爱，」他温和地说，「我也名叫喜乐。」
+“我也名叫爱，”他温和地说，“我也名叫喜乐。”
 
 安格斯·奥格第一次正眼看了看潘。
 
-「葡藤的歌者（Singer of the Vine），」他说，「我知道你的名字——它们是欲望、燥热、色欲和死亡。你为什么离开自己的地界，来窥探我的牧场和我安静的田地？」
+“葡藤的歌者（Singer of the Vine），”他说，“我知道你的名字——它们是欲望、燥热、色欲和死亡。你为什么离开自己的地界，来窥探我的牧场和我安静的田地？”
 
 ===Original===
 Pan replied mildly.
@@ -2732,11 +2736,11 @@ Angus Óg lifted his hand and from without there came again the triumphant music
 ===Chinese===
 潘温和地答道：
 
-「可朽的神明们循不朽的意志而行，所以，我在这里。」
+“可朽的神明们循不朽的意志而行，所以，我在这里。”
 
-「我也在这里。」安格斯说。
+“我也在这里。”安格斯说。
 
-「给我一个兆示，」潘说，「表明我必须走。」
+“给我一个兆示，”潘说，“表明我必须走。”
 
 安格斯·奥格举起手，洞外又传来鸟儿们得胜的音乐。
 
@@ -2754,17 +2758,17 @@ But Pan only said, “Can a spear divine the Eternal Will?” and Angus Óg put 
 “The girl will choose between us, for the Divine Mood shines in the heart of man.”
 
 ===Chinese===
-「这就是兆示，」他说，「达娜（Dana）在空中说话的声音。」说着，他向伟大的母亲俯身行礼。
+“这就是兆示，”他说，“达娜（Dana）在空中说话的声音。”说着，他向伟大的母亲俯身行礼。
 
 潘举起手，远处传来牛的哞鸣和山羊细细的叫声。
 
-「这就是兆示，」他说，「得墨忒耳（Demeter）从大地说话的声音。」他也向世界的母亲深深躬身。
+“这就是兆示，”他说，“得墨忒耳（Demeter）从大地说话的声音。”他也向世界的母亲深深躬身。
 
 安格斯·奥格又举起手，他手中出现了一支长矛，明亮而狰狞。
 
-潘却只说：「长矛难道能占卜永恒的意志吗？」安格斯·奥格便把兵器放到一边，说道：
+潘却只说：“长矛难道能占卜永恒的意志吗？”安格斯·奥格便把兵器放到一边，说道：
 
-「这姑娘将在我们之间抉择，因为神圣的心境在人的心里发光。」
+“这姑娘将在我们之间抉择，因为神圣的心境在人的心里发光。”
 
 ===Original===
 Then Caitilin Ni Murrachu came forward and sat between the gods, but Pan stretched out his hand and drew her to him, so that she sat resting against his shoulder and his arm was about her body.
@@ -2778,11 +2782,11 @@ Then Caitilin Ni Murrachu came forward and sat between the gods, but Pan stretch
 ===Chinese===
 于是卡蒂琳·尼·麦克穆拉赫走上前，在两位神祇中间坐下；潘却伸出手把她拉到自己身边，让她倚着他的肩膀坐着，手臂环着她的身子。
 
-「我们对这姑娘说实话吧。」安格斯·奥格说。
+“我们对这姑娘说实话吧。”安格斯·奥格说。
 
-「神明还能说别的吗？」潘说着，欢畅地笑了。
+“神明还能说别的吗？”潘说着，欢畅地笑了。
 
-「这正是你我之间的分别，」安格斯·奥格答道，「让她来裁断。」
+“这正是你我之间的分别，”安格斯·奥格答道，“让她来裁断。”
 
 ===Original===
 “Shepherd Girl,” said Pan, pressing her with his arm, “you will judge between us. Do you know what is the greatest thing in the world?—because it is of that you will have to judge.”
@@ -2796,15 +2800,15 @@ Then Caitilin Ni Murrachu came forward and sat between the gods, but Pan stretch
 “The greatest thing in the world,” said Angus Óg, “is the Divine Imagination.”
 
 ===Chinese===
-「牧羊女，」潘用臂膀紧了紧她，「你来裁断我们之间的争执。你可知道世上最伟大的东西是什么？——因为你要裁断的正是这个。」
+“牧羊女，”潘用臂膀紧了紧她，“你来裁断我们之间的争执。你可知道世上最伟大的东西是什么？——因为你要裁断的正是这个。”
 
-「我听说过，」姑娘答道，「有两样东西被称作最伟大的。你，」她转向潘，接着说，「说那是饥饿；很久以前，我父亲说，常识是世上最伟大的东西。」
+“我听说过，”姑娘答道，“有两样东西被称作最伟大的。你，”她转向潘，接着说，“说那是饥饿；很久以前，我父亲说，常识是世上最伟大的东西。”
 
-「我还没有告诉你，」安格斯·奥格说，「我认为世上最伟大的东西是什么。」
+“我还没有告诉你，”安格斯·奥格说，“我认为世上最伟大的东西是什么。”
 
-「你有权发言。」潘说。
+“你有权发言。”潘说。
 
-「世上最伟大的东西，」安格斯·奥格说，「是神圣的想象力（the Divine Imagination）。」
+“世上最伟大的东西，”安格斯·奥格说，“是神圣的想象力（the Divine Imagination）。”
 
 ===Original===
 “Now,” said Pan, “we know all the greatest things and we can talk of them.”
@@ -2818,13 +2822,13 @@ So Caitilin Ni Murrachu thought for a few moments and then replied timidly.
 Hearing this they sat in silence for a little time, and then Angus Óg spoke again—
 
 ===Chinese===
-「好了，」潘说，「所有的最伟大的东西我们都知道了，可以谈论它们了。」
+“好了，”潘说，“所有的最伟大的东西我们都知道了，可以谈论它们了。”
 
-「麦克穆拉赫的女儿，」安格斯·奥格接着说，「已经告诉了我们你怎么想、她父亲怎么想，可她还没告诉我们她自己怎么想。告诉我们，卡蒂琳·尼·麦克穆拉赫，你认为世上最伟大的东西是什么。」
+“麦克穆拉赫的女儿，”安格斯·奥格接着说，“已经告诉了我们你怎么想、她父亲怎么想，可她还没告诉我们她自己怎么想。告诉我们，卡蒂琳·尼·麦克穆拉赫，你认为世上最伟大的东西是什么。”
 
 于是卡蒂琳·尼·麦克穆拉赫想了几想，然后怯怯地答道：
 
-「我认为，幸福是世上最伟大的东西。」她说。
+“我认为，幸福是世上最伟大的东西。”她说。
 
 听了这话，他们默然坐了片刻，随后安格斯·奥格又开口了——
 
@@ -2832,7 +2836,7 @@ Hearing this they sat in silence for a little time, and then Angus Óg spoke aga
 “The Divine Imagination may only be known through the thoughts of His creatures. A man has said Commonsense and a woman has said Happiness are the greatest things in the world. These things are male and female, for Commonsense is Thought and Happiness is Emotion, and until they embrace in Love the will of Immensity cannot be fruitful. For, behold, there has been no marriage of humanity since time began. Men have but coupled with their own shadows. The desire that sprang from their heads they pursued, and no man has yet known the love of a woman. And women have mated with the shadows of their own hearts, thinking fondly that the arms of men were about them. I saw my son dancing with an Idea, and I said to him, ‘With what do you dance, my son?’ and he replied, ‘I make merry with the wife of my affection,’ and truly she was shaped as a woman is shaped, but it was an Idea he danced with and not a woman. And presently he went away to his labours, and then his Idea arose and her humanity came upon her so that she was clothed with beauty and terror, and she went apart and danced with the servant of my son, and there was great joy of that dancing—for a person in the wrong place is an Idea and not a person. Man is Thought and woman is Intuition, and they have never mated. There is a gulf between them and it is called Fear, and what they fear is, that their strengths shall be taken from them and they may no longer be tyrants. The Eternal has made love blind, for it is not by science, but by intuition alone, that he may come to his beloved: but desire, which is science, has many eyes and sees so vastly that he passes his love in the press, saying there is no love, and he propagates miserably on his own delusions. The fingertips are guided by God, but the devil looks through the eyes of all creatures so that they may wander in the errors of reason and justify themselves of their wanderings. The desire of a man shall be Beauty, but he has fashioned a slave in his mind and called it Virtue. The desire of a woman shall be Wisdom, but she has formed a beast in her blood and called it Courage: but the real virtue is courage, and the real courage is liberty, and the real liberty is wisdom, and Wisdom is the son of Thought and Intuition; and his names also are Innocence and Adoration and Happiness.”
 
 ===Chinese===
-「神圣的想象力，唯有透过他造物的思想才能被认识。一个男人说了常识，一个女人说了幸福，说它们是世上最伟大的东西。这两样东西，一男一女：因为常识是思想，幸福是情感；要等到它们在爱中相拥，浩瀚的意志才能结出果实。看哪，自时间之始，人类就未曾有过真正的婚配。男人不过与他们自己的影子交合。他们追逐从自己头脑里生出的欲望，还没有一个男人认识过女人的爱。女人们也与她们自己心头的影子相配，痴痴以为男人的手臂正搂着她们。我看见我的儿子与一个观念共舞，我问他：『我的儿，你与什么共舞？』他答道：『我与我的爱妻同乐。』她的身段果真像女人的身段，可与他共舞的是一个观念，不是女人。不久他出门去做他的工，他的观念便站起来，人性临到她身上，她披上了美与可畏，走开去与我儿子的仆人共舞，那场舞蹈有莫大的欢喜——因为一个人放错了地方，就只是一个观念，不再是人。男人是思想，女人是直觉，他们从未真正相配。他们之间隔着一道鸿沟，名叫恐惧；他们所怕的，是自己的力量被夺去，再不能做暴君。永恒者把爱造成盲的，因为唯有凭直觉、不凭科学，他才能走到挚爱跟前；而欲望，它就是科学，它有无数只眼睛，看得那样辽阔，以致在人群里与自己的爱擦肩而过，口里还说世上没有爱，然后在自家的错觉里凄惨地繁衍。指尖由上帝引路，魔鬼却从一切造物的眼睛里向外窥望，好让他们在理性的错误里流浪，并为自己的流浪辩护。男人的欲望本应是美，他却在自己头脑里造出一个奴隶，称它为德性。女人的欲望本应是智慧，她却在自己的血液里养出一头野兽，称它为勇气：可真正的德性是勇气，真正的勇气是自由，真正的自由是智慧；智慧是思想与直觉之子，他的名字也是无辜、崇敬与幸福。」
+“神圣的想象力，唯有透过他造物的思想才能被认识。一个男人说了常识，一个女人说了幸福，说它们是世上最伟大的东西。这两样东西，一男一女：因为常识是思想，幸福是情感；要等到它们在爱中相拥，浩瀚的意志才能结出果实。看哪，自时间之始，人类就未曾有过真正的婚配。男人不过与他们自己的影子交合。他们追逐从自己头脑里生出的欲望，还没有一个男人认识过女人的爱。女人们也与她们自己心头的影子相配，痴痴以为男人的手臂正搂着她们。我看见我的儿子与一个观念共舞，我问他：‘我的儿，你与什么共舞？’他答道：‘我与我的爱妻同乐。’她的身段果真像女人的身段，可与他共舞的是一个观念，不是女人。不久他出门去做他的工，他的观念便站起来，人性临到她身上，她披上了美与可畏，走开去与我儿子的仆人共舞，那场舞蹈有莫大的欢喜——因为一个人放错了地方，就只是一个观念，不再是人。男人是思想，女人是直觉，他们从未真正相配。他们之间隔着一道鸿沟，名叫恐惧；他们所怕的，是自己的力量被夺去，再不能做暴君。永恒者把爱造成盲的，因为唯有凭直觉、不凭科学，他才能走到挚爱跟前；而欲望，它就是科学，它有无数只眼睛，看得那样辽阔，以致在人群里与自己的爱擦肩而过，口里还说世上没有爱，然后在自家的错觉里凄惨地繁衍。指尖由上帝引路，魔鬼却从一切造物的眼睛里向外窥望，好让他们在理性的错误里流浪，并为自己的流浪辩护。男人的欲望本应是美，他却在自己头脑里造出一个奴隶，称它为德性。女人的欲望本应是智慧，她却在自己的血液里养出一头野兽，称它为勇气：可真正的德性是勇气，真正的勇气是自由，真正的自由是智慧；智慧是思想与直觉之子，他的名字也是无辜、崇敬与幸福。”
 
 ===Original===
 When Angus Óg had said these words he ceased, and for a time there was silence in the little cave. Caitilin had covered her face with her hands and would not look at him, but Pan drew the girl closer to his side and peered sideways, laughing at Angus.
@@ -2848,19 +2852,19 @@ Caitilin then looked at the god in great distress.
 ===Chinese===
 安格斯·奥格说完这些话就停住了，小山洞里一时寂静。卡蒂琳双手掩面，不肯看他；潘却把姑娘往身边搂得更紧，斜着眼笑望安格斯。
 
-「姑娘裁断我们的时刻到了吗？」他说。
+“姑娘裁断我们的时刻到了吗？”他说。
 
-「麦克穆拉赫的女儿，」安格斯·奥格说，「你肯跟我离开这个地方吗？」
+“麦克穆拉赫的女儿，”安格斯·奥格说，“你肯跟我离开这个地方吗？”
 
 卡蒂琳十分惶惑地望着那位神。
 
-「我不知道该怎么办，」她说，「你们为什么都要我？我已经把自己给了潘，他的手臂正搂着我。」
+“我不知道该怎么办，”她说，“你们为什么都要我？我已经把自己给了潘，他的手臂正搂着我。”
 
 ===Original===
 “I want you,” said Angus Óg, “because the world has forgotten me. In all my nation there is no remembrance of me. I, wandering on the hills of my country, am lonely indeed. I am the desolate god forbidden to utter my happy laughter. I hide the silver of my speech and the gold of my merriment. I live in the holes of the rocks and the dark caves of the sea. I weep in the morning because I may not laugh, and in the evening I go abroad and am not happy. Where I have kissed a bird has flown; where I have trod a flower has sprung. But Thought has snared my birds in his nets and sold them in the marketplaces. Who will deliver me from Thought, from the base holiness of Intellect, the maker of chains and traps? Who will save me from the holy impurity of Emotion, whose daughters are Envy and Jealousy and Hatred, who plucks my flowers to ornament her lusts and my little leaves to shrivel on the breasts of infamy? Lo, I am sealed in the caves of nonentity until the head and the heart shall come together in fruitfulness, until Thought has wept for Love, and Emotion has purified herself to meet her lover. Tir-na-nÓg is the heart of a man and the head of a woman. Widely they are separated. Self-centred they stand, and between them the seas of space are flooding desolately. No voice can shout across those shores. No eye can bridge them, nor any desire bring them together until the blind god shall find them on the wavering stream—not as an arrow searches straightly from a bow, but gently, imperceptibly as a feather on the wind reaches the ground on a hundred starts; not with the compass and the chart, but by the breath of the Almighty which blows from all quarters without care and without ceasing. Night and day it urges from the outside to the inside. It gathers ever to the centre. From the far without to the deep within, trembling from the body to the soul until the head of a woman and the heart of a man are filled with the Divine Imagination. Hymen, Hymenaea! I sing to the ears that are stopped, the eyes that are sealed, and the minds that do not labour. Sweetly I sing on the hillside. The blind shall look within and not without; the deaf shall hearken to the murmur of their own veins, and be enchanted with the wisdom of sweetness; the thoughtless shall think without effort as the lightning flashes, that the hand of Innocence may reach to the stars, that the feet of Adoration may dance to the Father of Joy, and the laugh of Happiness be answered by the Voice of Benediction.”
 
 ===Chinese===
-「我要你，」安格斯·奥格说，「因为这世界已经把我忘了。在我的族人里，没有人再记得我。我，在我祖国的山丘间游荡，实在孤独。我是那凄凉的神，被禁止发出幸福的笑声。我藏起我言语的银子和我欢乐的金子。我住在岩穴里，住在大海幽暗的洞窟里。清晨我哭泣，因为不许我笑；傍晚我出来游走，并不快乐。我吻过的地方，有鸟儿飞起；我踏过的地方，有花朵迸出。可思想用他的网捉走了我的鸟，拿到市集上去卖。谁能救我脱离思想，脱离理智那卑贱的神圣——那锁链与陷阱的制造者？谁能救我脱离情感那神圣的不洁——她的女儿们是嫉妒、猜忌与憎恨，她摘我的花去装点她的淫欲，摘我的小叶去在耻辱的胸前枯萎？看哪，我被封在虚无的洞窟里，直到头脑与心灵在丰饶中相逢，直到思想为爱哭泣，直到情感洁净了自己去迎她的爱人。提尔纳诺格（Tir-na-nÓg）是男人的心、女人的头。它们相隔万里。它们各自以自己为中心矗立着，中间是太空的海洋凄凉地泛滥。没有声音能喊过那些海岸。没有眼睛能跨越它们，也没有欲望能把它们聚拢——直到盲神在摇荡的水流上找到它们：不像箭从弓上笔直地搜寻，而像风中的一片羽毛，凭着上百次的起落，轻轻地、无声无息地落到地面；不凭罗盘与海图，只凭全能者的呼吸——那气息从四方吹来，无牵无挂，无休无止。它日夜从外催向内。它永远向中心汇聚。从遥远的体外到幽深的内里，从身体颤到灵魂，直到女人的头与男人的心都盛满了神圣的想象力。许门啊，许门埃（Hymen, Hymenaea）！我对堵塞的耳朵唱，对封闭的眼睛唱，对不肯用功的心智唱。我在山坡上甜甜地唱。盲者将向内看，不再向外看；聋者将谛听自己血脉的低语，为甜美的智慧所迷醉；不思想的人将不费力气地思想，如电光一闪，好教无辜的手伸向星辰，教崇敬的脚向喜乐之父起舞，教幸福的笑声得到祝福之声的回答。」
+“我要你，”安格斯·奥格说，“因为这世界已经把我忘了。在我的族人里，没有人再记得我。我，在我祖国的山丘间游荡，实在孤独。我是那凄凉的神，被禁止发出幸福的笑声。我藏起我言语的银子和我欢乐的金子。我住在岩穴里，住在大海幽暗的洞窟里。清晨我哭泣，因为不许我笑；傍晚我出来游走，并不快乐。我吻过的地方，有鸟儿飞起；我踏过的地方，有花朵迸出。可思想用他的网捉走了我的鸟，拿到市集上去卖。谁能救我脱离思想，脱离理智那卑贱的神圣——那锁链与陷阱的制造者？谁能救我脱离情感那神圣的不洁——她的女儿们是嫉妒、猜忌与憎恨，她摘我的花去装点她的淫欲，摘我的小叶去在耻辱的胸前枯萎？看哪，我被封在虚无的洞窟里，直到头脑与心灵在丰饶中相逢，直到思想为爱哭泣，直到情感洁净了自己去迎她的爱人。提尔纳诺格（Tir-na-nÓg）是男人的心、女人的头。它们相隔万里。它们各自以自己为中心矗立着，中间是太空的海洋凄凉地泛滥。没有声音能喊过那些海岸。没有眼睛能跨越它们，也没有欲望能把它们聚拢——直到盲神在摇荡的水流上找到它们：不像箭从弓上笔直地搜寻，而像风中的一片羽毛，凭着上百次的起落，轻轻地、无声无息地落到地面；不凭罗盘与海图，只凭全能者的呼吸——那气息从四方吹来，无牵无挂，无休无止。它日夜从外催向内。它永远向中心汇聚。从遥远的体外到幽深的内里，从身体颤到灵魂，直到女人的头与男人的心都盛满了神圣的想象力。许门啊，许门埃（Hymen, Hymenaea）！我对堵塞的耳朵唱，对封闭的眼睛唱，对不肯用功的心智唱。我在山坡上甜甜地唱。盲者将向内看，不再向外看；聋者将谛听自己血脉的低语，为甜美的智慧所迷醉；不思想的人将不费力气地思想，如电光一闪，好教无辜的手伸向星辰，教崇敬的脚向喜乐之父起舞，教幸福的笑声得到祝福之声的回答。”
 
 ===Original===
 Thus Angus Óg sang in the cave, and ere he had ceased Caitilin Ni Murrachu withdrew herself from the arms of her desires. But so strong was the hold of Pan upon her that when she was free her body bore the marks of his grip, and many days passed away before these marks faded.
@@ -2876,7 +2880,7 @@ And in a little time Caitilin Ni Murrachu went with her companion across the bro
 
 随后潘默然起身，手里拿着他的双管笛。姑娘哭了，恳求他留下来，做她的兄长，做她所爱之人的兄长。潘却笑着说：
 
-「你所爱的，是我的父亲，也是我的儿子。他是昨天，又是明天。他是下磨扇与上磨扇，我被碾磨在中间，直到我再度跪拜在我所来自的那宝座之前。」说着，他极尽温柔地拥抱了安格斯·奥格，上路去了——走向安静的田野，走过山峦的坡面，走向空间蓝色的远方之外。
+“你所爱的，是我的父亲，也是我的儿子。他是昨天，又是明天。他是下磨扇与上磨扇，我被碾磨在中间，直到我再度跪拜在我所来自的那宝座之前。”说着，他极尽温柔地拥抱了安格斯·奥格，上路去了——走向安静的田野，走过山峦的坡面，走向空间蓝色的远方之外。
 
 不多时，卡蒂琳·尼·麦克穆拉赫便与她的同伴翻过了山脊。她跟他走，不是因为她懂了他的话，也不是因为他赤身露体而无羞，只因为他对她的需要极大；因此她爱他，在路上扶住他的脚，唯恐他跌倒。
 
@@ -2894,19 +2898,19 @@ Which is, the Earth or the creatures that move upon it, the more important? This
 One of the great troubles of life is that Reason has taken charge of the administration of Justice, and by mere identification it has achieved the crown and sceptre of its master. But the imperceptible usurpation was recorded, and discriminating minds understand the chasm which still divides the pretender Law from the exiled King. In a like manner, and with feigned humility, the Cold Demon advanced to serve Religion, and by guile and violence usurped her throne; but the pure in heart still fly from the spectre Theology to dance in ecstasy before the starry and eternal goddess. Statecraft, also, that tender Shepherd of the Flocks, has been despoiled of his crook and bell, and wanders in unknown desolation while, beneath the banner of Politics, Reason sits howling over an intellectual chaos.
 
 ===Chinese===
-人生的一大祸患，在于理性篡掌了司法的行政，仅凭一次冒认，它就拿到了主人的冠冕与权杖。可那场不易察觉的篡位早被记录在案，目光敏锐的心智都明白：僭称的「法律」与遭放逐的「国王」之间，至今横着一道鸿沟。同样的手法，又伴着假意的谦卑，「寒冷的魔鬼」（the Cold Demon）趋前伺奉宗教，靠欺诈与强暴篡了她的王位；可心地纯洁的人依旧逃离「神学」这个幽灵，在群星闪烁的永恒女神面前狂喜起舞。还有治国之术，那位羊群的温良牧人，也被夺走了曲柄杖与铃铛，在无人知晓的荒凉里流浪；而在「政治」的旗帜底下，理性正对着一堆理智的乱墟嚎叫。
+人生的一大祸患，在于理性篡掌了司法的行政，仅凭一次冒认，它就拿到了主人的冠冕与权杖。可那场不易察觉的篡位早被记录在案，目光敏锐的心智都明白：僭称的“法律”与遭放逐的“国王”之间，至今横着一道鸿沟。同样的手法，又伴着假意的谦卑，“寒冷的魔鬼”（the Cold Demon）趋前伺奉宗教，靠欺诈与强暴篡了她的王位；可心地纯洁的人依旧逃离“神学”这个幽灵，在群星闪烁的永恒女神面前狂喜起舞。还有治国之术，那位羊群的温良牧人，也被夺走了曲柄杖与铃铛，在无人知晓的荒凉里流浪；而在“政治”的旗帜底下，理性正对着一堆理智的乱墟嚎叫。
 
 ===Original===
 Justice is the maintaining of equilibrium. The blood of Cain must cry, not from the lips of the Avenger, but from the aggrieved Earth herself who demands that atonement shall be made for a disturbance of her consciousness. All justice is, therefore, readjustment. A thwarted consciousness has every right to clamour for assistance, but not for punishment. This latter can only be sought by timorous and egotistic Intellect, which sees the Earth from which it has emerged and into which it must return again in its own despite, and so, being self-centred and envious and a renegade from life, Reason is more cruelly unjust, and more timorous than any other manifestation of the divinely erratic energy—erratic, because, as has been said, “the crooked roads are the roads of genius.” Nature grants to all her creatures an unrestricted liberty, quickened by competitive appetite, to succeed or to fail; save only to Reason, her Demon of Order, which can do neither, and whose wings she has clipped for some reason with which I am not yet acquainted. It may be that an unrestricted mentality would endanger her own intuitive perceptions by shackling all her other organs of perception, or annoy her by vexatious efforts at creative rivalry.
 
 ===Chinese===
-公义就是维持平衡。该隐的血必得哀告——不是从复仇者口中，而是从受害的大地自己口中，她要求为自己意识的扰动得到补偿。所以一切公义都是重新调平。受挫的意识完全有权呼求援助，却无权呼求惩罚。惩罚只能是那怯懦而自私的理智去寻求的东西：理智看见自己从中涌出、又必得违背本愿返回的大地，于是它自我中心、满怀嫉妒、叛离了生命，比神圣而任性的能量任何别的显现都更残酷地不公，也更怯懦——说是任性，因为正如那句话所说：「曲折之路，才是天才之路。」自然赋予她的一切造物一种不受约束的自由，由竞争的食欲催动着，去成功或去失败；唯独对理智，她的秩序之魔，她不肯给：理智既不能成功也不能失败，它的翅膀还被她剪去了，缘由何在，我还不得而知。也许，一种不受约束的心智会锁住她其他一切知觉的器官，从而危及她自己的直觉；也许，它还会以恼人的创造性竞争来搅扰她。
+公义就是维持平衡。该隐的血必得哀告——不是从复仇者口中，而是从受害的大地自己口中，她要求为自己意识的扰动得到补偿。所以一切公义都是重新调平。受挫的意识完全有权呼求援助，却无权呼求惩罚。惩罚只能是那怯懦而自私的理智去寻求的东西：理智看见自己从中涌出、又必得违背本愿返回的大地，于是它自我中心、满怀嫉妒、叛离了生命，比神圣而任性的能量任何别的显现都更残酷地不公，也更怯懦——说是任性，因为正如那句话所说：“曲折之路，才是天才之路。”自然赋予她的一切造物一种不受约束的自由，由竞争的食欲催动着，去成功或去失败；唯独对理智，她的秩序之魔，她不肯给：理智既不能成功也不能失败，它的翅膀还被她剪去了，缘由何在，我还不得而知。也许，一种不受约束的心智会锁住她其他一切知觉的器官，从而危及她自己的直觉；也许，它还会以恼人的创造性竞争来搅扰她。
 
 ===Original===
 It will, therefore, be understood that when the Leprecauns of Gort na Cloca Mora acted in the manner about to be recorded, they were not prompted by any lewd passion for revenge, but were merely striving to reconstruct a rhythm which was their very existence, and which must have been of direct importance to the Earth. Revenge is the vilest passion known to life. It has made Law possible, and by doing so it gave to Intellect the first grip at that universal dominion which is its ambition. A Leprecaun is of more value to the Earth than is a Prime Minister or a stockbroker, because a Leprecaun dances and makes merry, while a Prime Minister knows nothing of these natural virtues—consequently, an injury done to a Leprecaun afflicts the Earth with misery, and justice is, for these reasons, an imperative and momentous necessity.
 
 ===Chinese===
-因此可以明白：戈特纳克洛卡莫拉的矮妖们做出下面将要记下的那些行径时，并不是被什么下贱的复仇欲所驱使，而只是竭力想重建一种节奏——那节奏就是他们的存在本身，而且必定与大地有直接的利害。复仇是生命所知的最卑贱的情欲。它使「法律」成为可能，并由此给了理智第一把抓手，去攫取它觊觎的普世统治。对大地而言，一个矮妖比一位首相或一个股票经纪人更有价值，因为矮妖会跳舞、会作乐，而首相对这些天然的美德一无所知——因此，加于矮妖的伤害必使大地陷于悲苦；正因如此，公义才是紧迫而重大的必需。
+因此可以明白：戈特纳克洛卡莫拉的矮妖们做出下面将要记下的那些行径时，并不是被什么下贱的复仇欲所驱使，而只是竭力想重建一种节奏——那节奏就是他们的存在本身，而且必定与大地有直接的利害。复仇是生命所知的最卑贱的情欲。它使“法律”成为可能，并由此给了理智第一把抓手，去攫取它觊觎的普世统治。对大地而言，一个矮妖比一位首相或一个股票经纪人更有价值，因为矮妖会跳舞、会作乐，而首相对这些天然的美德一无所知——因此，加于矮妖的伤害必使大地陷于悲苦；正因如此，公义才是紧迫而重大的必需。
 
 ===Original===
 A community of Leprecauns without a crock of gold is a blighted and merriless community, and they are certainly justified in seeking sympathy and assistance for the recovery of so essential a treasure. But the steps whereby the Leprecauns of Gort na Cloca Mora sought to regain their property must forever brand their memory with a certain odium. It should be remembered in their favour that they were cunningly and cruelly encompassed. Not only was their gold stolen, but it was buried in such a position as placed it under the protection of their own communal honour, and the household of their enemy was secured against their active and righteous malice, because the Thin Woman of Inis Magrath belonged to the most powerful Shee of Ireland. It is in circumstances such as these that dangerous alliances are made, and, for the first time in history, the elemental beings invoked bourgeois assistance.
@@ -2942,13 +2946,13 @@ The place where he sat was a raised bank under a hedge, and this place directly 
 “All men are brothers, and it may be that these people are as hungry as I am.”
 
 ===Chinese===
-与安格斯·奥格会面之后，哲学家领受了神的祝福，踏上了归家的路程。走出山洞时，他既不知道自己身在何处，也不知道该向右还是向左。他唯一的向导之念是：来时是上山，那么回家就凭相反的方向，必是下山。于是他把脸朝向山下，起劲地走去。上山路他踏得雄健，下山路他走得心醉。他把嗓音抛给每一阵过路的风。他从遗忘之井里重新拾回了童年爱过的闪亮的字句和快活的调子，一路走着，放声唱个不停。太阳还没有升起，但远处，一片安静的亮光正悄悄爬上天空。天色却已近大亮，夜影只剩薄薄一层轻纱，一片沉静不动的安宁，从灰色的天空笼到低语的大地。鸟儿已开始蠢动，却还不曾歌唱。不时有一只孤鸟振翅划过寒气；但多半的鸟儿还在摇曳的巢里、在蕨丛下、在丛生的草窠里挤得更紧。这边一声细弱的啁啾，响起又止。稍远处一个惺忪的声音叫了声「唧唧」，又缩回翅膀的暖意里。连蚱蜢也缄默着。夜里巡游的生灵已经回到巢穴，正收拾各自的门庭；属于白昼的那些，则把安逸再搂紧一分钟。随后，第一道平直的光束像一位温柔的天使，踏上山顶。那纤细的光辉亮起来，渐渐强了。灰纱褪尽了。鸟儿从巢里一跃而起。蚱蜢醒来，霎时忙碌。叫声唤着叫声，没有停歇；不时有一支歌颤响几个开阔的瞬间。但多半还是叽叽喳喳——它们腾起、俯冲、掠过，只只都急着赶自己的早饭。
+与安格斯·奥格会面之后，哲学家领受了神的祝福，踏上了归家的路程。走出山洞时，他既不知道自己身在何处，也不知道该向右还是向左。他唯一的向导之念是：来时是上山，那么回家就凭相反的方向，必是下山。于是他把脸朝向山下，起劲地走去。上山路他踏得雄健，下山路他走得心醉。他把嗓音抛给每一阵过路的风。他从遗忘之井里重新拾回了童年爱过的闪亮的字句和快活的调子，一路走着，放声唱个不停。太阳还没有升起，但远处，一片安静的亮光正悄悄爬上天空。天色却已近大亮，夜影只剩薄薄一层轻纱，一片沉静不动的安宁，从灰色的天空笼到低语的大地。鸟儿已开始蠢动，却还不曾歌唱。不时有一只孤鸟振翅划过寒气；但多半的鸟儿还在摇曳的巢里、在蕨丛下、在丛生的草窠里挤得更紧。这边一声细弱的啁啾，响起又止。稍远处一个惺忪的声音叫了声“唧唧”，又缩回翅膀的暖意里。连蚱蜢也缄默着。夜里巡游的生灵已经回到巢穴，正收拾各自的门庭；属于白昼的那些，则把安逸再搂紧一分钟。随后，第一道平直的光束像一位温柔的天使，踏上山顶。那纤细的光辉亮起来，渐渐强了。灰纱褪尽了。鸟儿从巢里一跃而起。蚱蜢醒来，霎时忙碌。叫声唤着叫声，没有停歇；不时有一支歌颤响几个开阔的瞬间。但多半还是叽叽喳喳——它们腾起、俯冲、掠过，只只都急着赶自己的早饭。
 
 哲学家把手伸进褡裢，摸到饼最后的一点碎块；手一触到食物，一阵狂烈的饥饿便攫住了他，他当场坐下，准备开吃。
 
 他坐的地方是树篱下一道高起的土坡，正对着一扇通向大片田野的笨重木门。哲学家坐定后，抬眼透过大门望见一小队人走近了。四男三女，每人都提着一只铁皮桶。哲学家叹了口气，把饼放回褡裢，说道：
 
-「四海之内皆兄弟，说不定这些人跟我一样饿呢。」
+“四海之内皆兄弟，说不定这些人跟我一样饿呢。”
 
 ===Original===
 In a short time the strangers came near. The foremost of them was a huge man who was bearded to the eyelids and who moved like a strong wind. He opened the gate by removing a piece of wood wherewith it was jammed, and he and his companions passed through, whereupon he closed the gate and secured it. To this man, as being the eldest, the Philosopher approached.
@@ -2978,25 +2982,25 @@ He opened the parcel and handed the larger part of its contents to the Philosoph
 ===Chinese===
 不多时，那些陌生人走近了。走在最前的是个大个子，胡子一直长到眼皮边，走动起来像一阵劲风。他抽掉抵住门的木条，推开大门，和同伴们走了进去，随后又把门关好拴牢。哲学家朝这人走去，因为他是长者。
 
-「我正要用早饭，」他说，「你们要是饿了，也许愿意跟我一起吃。」
+“我正要用早饭，”他说，“你们要是饿了，也许愿意跟我一起吃。”
 
-「有什么不愿意的，」那人说，「拒绝好意邀请的人是条狗。这是我的三个儿子、三个女儿，我们都很感激您。」
+“有什么不愿意的，”那人说，“拒绝好意邀请的人是条狗。这是我的三个儿子、三个女儿，我们都很感激您。”
 
 说着，他在土坡上坐下，同伴们把铁皮桶放在身后，也一一坐下了。哲学家把饼分成八份，每人分了一份。
 
-「就这么一点，很抱歉。」他说。
+“就这么一点，很抱歉。”他说。
 
-「礼物，」大胡子说，「永远不嫌小。」他斯斯文文地分三口吃完了自己那份——其实他一口就能吞下；他的儿女们也都把各自的一份吃得很仔细。
+“礼物，”大胡子说，“永远不嫌小。”他斯斯文文地分三口吃完了自己那份——其实他一口就能吞下；他的儿女们也都把各自的一份吃得很仔细。
 
-「这饼又好又顶饱，」他吃完说道，「烙得好，分得也好。不过，」他接着说，「我正有个难处，先生，兴许您能给我出个主意？」
+“这饼又好又顶饱，”他吃完说道，“烙得好，分得也好。不过，”他接着说，“我正有个难处，先生，兴许您能给我出个主意？”
 
-「你有什么难处？」哲学家说。
+“你有什么难处？”哲学家说。
 
-「是这样，」那人说，「每天早晨我们出去挤奶，孩子们他们的娘都给每人包一份吃食，好让我们想不饿就不饿。可如今跟您吃了顿好早饭，随身带的这些吃食可怎么处置？带回去还给家里的主妇，她要不高兴的；把吃食扔了，又是罪过。要是这不至于怠慢了您这顿早饭，这几个小子丫头也许能把它们吃掉——您知道的，年轻人不管已经吃了多少，总能再添一口。」
+“是这样，”那人说，“每天早晨我们出去挤奶，孩子们他们的娘都给每人包一份吃食，好让我们想不饿就不饿。可如今跟您吃了顿好早饭，随身带的这些吃食可怎么处置？带回去还给家里的主妇，她要不高兴的；把吃食扔了，又是罪过。要是这不至于怠慢了您这顿早饭，这几个小子丫头也许能把它们吃掉——您知道的，年轻人不管已经吃了多少，总能再添一口。”
 
-「吃了总比糟蹋了好。」哲学家幽幽地说。
+“吃了总比糟蹋了好。”哲学家幽幽地说。
 
-年轻人们从口袋里掏出大包大包的食物，打了开来。大胡子说：「我自己也有一小份，您若肯帮我把它吃了，也不算浪费。」他掏出他那份——比谁的都大一倍。
+年轻人们从口袋里掏出大包大包的食物，打了开来。大胡子说：“我自己也有一小份，您若肯帮我把它吃了，也不算浪费。”他掏出他那份——比谁的都大一倍。
 
 他打开包，把大的一半递给哲学家；又把一只铁皮罐伸进一只奶桶里舀满，也搁在哲学家手边。霎时间，众人都风卷残云地吃了起来。
 
@@ -3022,19 +3026,19 @@ So the Philosopher shook him by the hand, and he shook the hands of his sons and
 ===Chinese===
 饭罢，哲学家装上烟斗，大胡子和他的三个儿子也各装了一斗。
 
-「先生，」大胡子说，「我很想请教，您怎么这么一大清早就在外头赶路？这个时辰，除了太阳、鸟儿，还有我们这些跟牛打交道的人，没有谁会动身。」
+“先生，”大胡子说，“我很想请教，您怎么这么一大清早就在外头赶路？这个时辰，除了太阳、鸟儿，还有我们这些跟牛打交道的人，没有谁会动身。”
 
-「我乐意奉告，」哲学家说，「只要您肯告诉我您的名字。」
+“我乐意奉告，”哲学家说，“只要您肯告诉我您的名字。”
 
-「我的名字，」大胡子说，「叫麦克·库尔（Mac Cúl）。」
+“我的名字，”大胡子说，“叫麦克·库尔（Mac Cúl）。”
 
-「昨夜，」哲学家说，「我从爱林沉睡者之洞（the Caves of the Sleepers of Erinn）安格斯·奥格的居所回来时，受托向一位名叫麦克·库尔的人传话——马群在睡梦里踏了蹄，沉睡者们翻了身。」
+“昨夜，”哲学家说，“我从爱林沉睡者之洞（the Caves of the Sleepers of Erinn）安格斯·奥格的居所回来时，受托向一位名叫麦克·库尔的人传话——马群在睡梦里踏了蹄，沉睡者们翻了身。”
 
-「先生，」大胡子说，「您的话像音乐一样在我心里震颤，可我的头脑听不懂它们。」
+“先生，”大胡子说，“您的话像音乐一样在我心里震颤，可我的头脑听不懂它们。”
 
-「我已学到，」哲学家说，「心没有听过的，头脑什么也听不见；心今天知道的，头脑明天就会明白。」
+“我已学到，”哲学家说，“心没有听过的，头脑什么也听不见；心今天知道的，头脑明天就会明白。”
 
-「全世界的鸟都在我灵魂里歌唱，」大胡子说，「我祝福您，因为您使我充满了希望和骄傲。」
+“全世界的鸟都在我灵魂里歌唱，”大胡子说，“我祝福您，因为您使我充满了希望和骄傲。”
 
 于是哲学家同他握手，又同他的儿女们握手——他们在父亲温和的吩咐下向哲学家躬身行礼。走出一段路，他回头再望，看见那一家人还站在他离开他们的地方，大胡子正站在大路当中拥抱着他的孩子们。
 
@@ -3058,15 +3062,15 @@ The girl turned her pale face and stared at him.
 
 哲学家走了很久，觉得有些乏了，便在一棵大树的荫下坐下来歇息。近旁有一座粗糙石头砌的房子。很多年前它是一座城堡，即便如今，虽经岁月与灾殃的缝补，它的正面仍旧好战而阴沉。他坐着的时候，一个年轻女子沿路走来，站住恳切地凝望着这座房子。她的头发黑得像夜，平滑得像止水，可她的脸那样风暴似地向前逼来，连她安静的姿势里也没有一丝安静。过了片刻，哲学家对她开了口。
 
-「姑娘，」他说，「你为什么这样恳切地望着这座房子？」
+“姑娘，”他说，“你为什么这样恳切地望着这座房子？”
 
 姑娘转过来她苍白的脸，盯着他看。
 
-「我没留意您坐在树下。」她说着，慢慢走上前来。
+“我没留意您坐在树下。”她说着，慢慢走上前来。
 
-「坐到我身边来，」哲学家说，「咱们聊聊。你若有什么烦恼，说给我听，也许说着说着，最沉的那一块就化掉了。」
+“坐到我身边来，”哲学家说，“咱们聊聊。你若有什么烦恼，说给我听，也许说着说着，最沉的那一块就化掉了。”
 
-「我很愿意坐在您身边。」姑娘说着坐下了。
+“我很愿意坐在您身边。”姑娘说着坐下了。
 
 ===Original===
 “It is good to talk trouble over,” he continued. “Do you know that talk is a real thing? There is more power in speech than many people conceive. Thoughts come from God, they are born through the marriage of the head and the lungs. The head moulds the thought into the form of words, then it is borne and sounded on the air which has been already in the secret kingdoms of the body, which goes in bearing life and come out freighted with wisdom. For this reason a lie is very terrible, because it is turning mighty and incomprehensible things to base uses, and is burdening the life-giving element with a foul return for its goodness; but those who speak the truth and whose words are the symbols of wisdom and beauty, these purify the whole world and daunt contagion. The only trouble the body can know is disease. All other miseries come from the brain, and, as these belong to thought, they can be driven out by their master as unruly and unpleasant vagabonds; for a mental trouble should be spoken to, confronted, reprimanded and so dismissed. The brain cannot afford to harbour any but pleasant and eager citizens who will do their part in making laughter and holiness for the world, for that is the duty of thought.”
@@ -3076,11 +3080,11 @@ While the Philosopher spoke the girl had been regarding him steadfastly.
 “Sir,” said she, “we tell our hearts to a young man and our heads to an old man, and when the heart is a fool the head is bound to be a liar. I can tell you the things I know, but how will I tell you the things I feel when I myself do not understand them? If I say these words to you ‘I love a man’ I do not say anything at all, and you do not hear one of the words which my heart is repeating over and over to itself in the silence of my body. Young people are fools in their heads and old people are fools in their hearts, and they can only look at each other and pass by in wonder.”
 
 ===Chinese===
-「把烦恼谈出来是好事，」他接着说，「你可知道，谈话是一件实在的东西？言语里的力量，比许多人想的要大。思想来自上帝，它们诞生于头脑与肺腑的婚配。头脑把思想塑成字句的形状，随后它便承载着、鸣响在空气上——那空气早已到过身体内里的秘密王国，进去时载着生命，出来时满载智慧。因此谎言极其可怕，因为那是把强大而不可解的东西拿去作卑贱的用途，是以污秽回报那赋予生命的元素的善意；可那些讲真话的人，他们的话是智慧与美的象征，他们能净化整个世界，震慑疫疠。身体唯一能有的烦恼是疾病。其余一切苦楚都来自头脑；这些既属于思想，就能被它们的主人像驱逐不守法度的讨厌游民一样驱逐出去；因为心里的烦恼就该对它说话、与它对质、申斥它，然后打发它走。头脑供养不起别的房客，只供养快活而热忱的公民——他们要为世界制造欢笑与神圣尽力，因为那正是思想的职分。」
+“把烦恼谈出来是好事，”他接着说，“你可知道，谈话是一件实在的东西？言语里的力量，比许多人想的要大。思想来自上帝，它们诞生于头脑与肺腑的婚配。头脑把思想塑成字句的形状，随后它便承载着、鸣响在空气上——那空气早已到过身体内里的秘密王国，进去时载着生命，出来时满载智慧。因此谎言极其可怕，因为那是把强大而不可解的东西拿去作卑贱的用途，是以污秽回报那赋予生命的元素的善意；可那些讲真话的人，他们的话是智慧与美的象征，他们能净化整个世界，震慑疫疠。身体唯一能有的烦恼是疾病。其余一切苦楚都来自头脑；这些既属于思想，就能被它们的主人像驱逐不守法度的讨厌游民一样驱逐出去；因为心里的烦恼就该对它说话、与它对质、申斥它，然后打发它走。头脑供养不起别的房客，只供养快活而热忱的公民——他们要为世界制造欢笑与神圣尽力，因为那正是思想的职分。”
 
 哲学家说话的时候，姑娘一直目不转睛地端详着他。
 
-「先生，」她说，「我们把心事讲给年轻男人，把头脑的事讲给年老人；心里糊涂的时候，头脑必得撒谎。我能把我知道的事告诉您，可我连自己都不懂那些我感觉着的事，又怎么告诉您？倘若我对您说『我爱一个男人』，我等于什么也没说；我的心在我身体的静默里一遍又一遍念着的那句话，您一个字也没听见。年轻人头脑是傻子，老年人心里是傻子，他们只能彼此望一望，惊奇怪异地错身而过。」
+“先生，”她说，“我们把心事讲给年轻男人，把头脑的事讲给年老人；心里糊涂的时候，头脑必得撒谎。我能把我知道的事告诉您，可我连自己都不懂那些我感觉着的事，又怎么告诉您？倘若我对您说‘我爱一个男人’，我等于什么也没说；我的心在我身体的静默里一遍又一遍念着的那句话，您一个字也没听见。年轻人头脑是傻子，老年人心里是傻子，他们只能彼此望一望，惊奇怪异地错身而过。”
 
 ===Original===
 “You are wrong,” said the Philosopher. “An old person can take your hand like this and say, ‘May every good thing come to you, my daughter.’ For all trouble there is sympathy, and for love there is memory, and these are the head and the heart talking to each other in quiet friendship. What the heart knows today the head will understand tomorrow, and as the head must be the scholar of the heart it is necessary that our hearts be purified and free from every false thing, else we are tainted beyond personal redemption.”
@@ -3104,25 +3108,25 @@ The girl laughed, and suddenly her pale face became rosy as the dawn and as radi
 “You are wrong,” she whispered, “because he does love me; but he does not know it yet. He is young and full of fury, and has no time to look at women, but he looked at me. My heart knows it and my head knows it, but I am impatient and yearn for him to look at me again. His heart will remember me tomorrow, and he will come searching for me with prayers and tears, with shouts and threats. I will be very hard to find tomorrow when he holds out his arms to the air and the sky, and is astonished and frightened to find me nowhere. I will hide from him tomorrow, and frown at him when he speaks, and turn aside when he follows me: until the day after tomorrow when he will frighten me with his anger, and hold me with his furious hands, and make me look at him.”
 
 ===Chinese===
-「你错了，」哲学家说，「上了年纪的人可以像这样拉住你的手，说：『愿一切好事都降临你，我的女儿。』一切烦恼都有同情来抚慰，一切爱都有记忆来存留；这便是头脑与心在安静的情谊里彼此交谈。心今天知道的，头脑明天就会明白；头脑既然要做心的学生，我们的心就必须纯净、不受一点虚假的玷染，否则我们便败坏得连自己也救赎不得。」
+“你错了，”哲学家说，“上了年纪的人可以像这样拉住你的手，说：‘愿一切好事都降临你，我的女儿。’一切烦恼都有同情来抚慰，一切爱都有记忆来存留；这便是头脑与心在安静的情谊里彼此交谈。心今天知道的，头脑明天就会明白；头脑既然要做心的学生，我们的心就必须纯净、不受一点虚假的玷染，否则我们便败坏得连自己也救赎不得。”
 
-「先生，」姑娘说，「我知道有两件大傻事——那就是爱与言语：这两样东西一旦给了出去，就再也收不回来；领受的人不见得更富，给出的人却变得又穷又窘。我把我的爱给了一个不想要它的男人。我把爱告诉了他，他却只朝我抬了抬眼皮；这就是我的烦恼。」
+“先生，”姑娘说，“我知道有两件大傻事——那就是爱与言语：这两样东西一旦给了出去，就再也收不回来；领受的人不见得更富，给出的人却变得又穷又窘。我把我的爱给了一个不想要它的男人。我把爱告诉了他，他却只朝我抬了抬眼皮；这就是我的烦恼。”
 
 有那么一刻，哲学家遭了击打似的默默坐着，望着地面。他奇怪地不愿意去看姑娘，尽管觉出她的眼睛定定地盯着自己。可过了一会儿，他还是看了看她，又开口了。
 
-「把礼物送给不知感激的人，既无从辩解，也不必哀伤。你的爱若是高贵的，你为什么作践它？它若是下贱的，那男人拒绝它就拒绝对了。」
+“把礼物送给不知感激的人，既无从辩解，也不必哀伤。你的爱若是高贵的，你为什么作践它？它若是下贱的，那男人拒绝它就拒绝对了。”
 
-「我们爱，就像风吹。」她答道。
+“我们爱，就像风吹。”她答道。
 
-「有一样东西，」哲学家说，「它既是世上最大的，又是世上最小的。」
+“有一样东西，”哲学家说，“它既是世上最大的，又是世上最小的。”
 
-「是什么？」姑娘说。
+“是什么？”姑娘说。
 
-「是骄傲，」他答道，「它住在一座空屋子里。从来不曾被心造访过的头脑，就是骄傲栖身的屋子。亲爱的，你是在错处，并不在爱里。把骄傲那个恶棍赶出去，往头发上插一朵花，重新大大方方地走路吧。」
+“是骄傲，”他答道，“它住在一座空屋子里。从来不曾被心造访过的头脑，就是骄傲栖身的屋子。亲爱的，你是在错处，并不在爱里。把骄傲那个恶棍赶出去，往头发上插一朵花，重新大大方方地走路吧。”
 
 姑娘笑了，她苍白的脸霎时红得像朝霞，亮得、美得像一朵云。她俯身向前，周身漾着暖意与美。
 
-「你错了，」她低声说，「因为他确实爱我；只是他自己还不知道。他年轻，一腔火气，没工夫看女人，可他看了我。我的心知道，我的头也知道；可我不耐烦，巴望他再看我一眼。他的心明天会记起我，他会带着祷告和眼泪、叫喊和威吓来寻我。明天，等他朝空中、朝天上张开手臂，惊惶地发现哪里也找不到我，那时我偏要难找得很。明天我要躲开他，他一说话我就皱眉，他一跟着我我就转身走开——直到后天，他会用他的怒气吓我，用他狂暴的双手抓住我，逼我看他。」
+“你错了，”她低声说，“因为他确实爱我；只是他自己还不知道。他年轻，一腔火气，没工夫看女人，可他看了我。我的心知道，我的头也知道；可我不耐烦，巴望他再看我一眼。他的心明天会记起我，他会带着祷告和眼泪、叫喊和威吓来寻我。明天，等他朝空中、朝天上张开手臂，惊惶地发现哪里也找不到我，那时我偏要难找得很。明天我要躲开他，他一说话我就皱眉，他一跟着我我就转身走开——直到后天，他会用他的怒气吓我，用他狂暴的双手抓住我，逼我看他。”
 
 ===Original===
 Saying this the girl arose and prepared to go away.
@@ -3150,25 +3154,25 @@ The young man spun around from where he stood, and was by the Philosopher’s si
 ===Chinese===
 说完这话，姑娘站起身，准备离去。
 
-「他就在那座房子里，」她说，「说什么也不能让他看见我在这儿。」
+“他就在那座房子里，”她说，“说什么也不能让他看见我在这儿。”
 
-「你把我全部的时间都耽误了。」哲学家微笑着说。
+“你把我全部的时间都耽误了。”哲学家微笑着说。
 
-「时间不干这个还干什么？」姑娘说着，吻了哲学家，顺着路飞快地跑走了。
+“时间不干这个还干什么？”姑娘说着，吻了哲学家，顺着路飞快地跑走了。
 
 她走了没几分钟，一个男子从那座灰房子里出来，快步穿过草地。走到隔开田野与大路的树篱前，他把双臂往空中一扬，往下一摆，跃过树篱跳到路上。他是个矮小结实的黑发青年，动作又快又突然，仿佛同一瞬里眼睛顾到了四面八方，脚下却又狂暴地只朝自己的方向奔去。
 
 哲学家温和地同他搭话。
 
-「跳得好。」他说。
+“跳得好。”他说。
 
 青年人在原地一个旋转，转眼已到了哲学家身边。
 
-「这对别人来说是跳得好，」他说，「对我只是小小一跳。您满身尘土，先生；您今天一定走了很远的路。」
+“这对别人来说是跳得好，”他说，“对我只是小小一跳。您满身尘土，先生；您今天一定走了很远的路。”
 
-「很远，」哲学家答道，「在这儿坐下吧，朋友，陪我待一会儿。」
+“很远，”哲学家答道，“在这儿坐下吧，朋友，陪我待一会儿。”
 
-「我不喜欢坐下，」青年人说，「但我从不拒绝请求，也从不拒绝友谊。」说着，他一屁股躺在草地上。
+“我不喜欢坐下，”青年人说，“但我从不拒绝请求，也从不拒绝友谊。”说着，他一屁股躺在草地上。
 
 ===Original===
 “Do you work in that big house?” said the Philosopher.
@@ -3210,43 +3214,43 @@ The young man leaped from the grass.
 “If you listen to your heart,” said the Philosopher, “you will learn every good thing, for the heart is the fountain of wisdom tossing its thoughts up to the brain which gives them form,”—and, so saying, he saluted the youth and went again on his way by the curving road.
 
 ===Chinese===
-「你在那座大房子里做事？」哲学家问。
+“你在那座大房子里做事？”哲学家问。
 
-「是，」他答道，「我替一个肥胖快活的男人驯猎犬，那人满肚子笑，也满肚子无礼。」
+“是，”他答道，“我替一个肥胖快活的男人驯猎犬，那人满肚子笑，也满肚子无礼。”
 
-「我看你不喜欢你的主人。」
+“我看你不喜欢你的主人。”
 
-「请相信，先生，我不喜欢任何主人；对这一个，我是恨。我到他手下做了一个礼拜，他没有一次把我当朋友看上一眼。就在今天，在犬舍里，他从我身边走过，就当我是棵树、是块石头。我差点跳起来掐住他的喉咙，对他说：『畜生，你不同你的同类打招呼吗？』可我只是望着他走远，放他去了——掐死一个胖子，终究是件不愉快的事。」
+“请相信，先生，我不喜欢任何主人；对这一个，我是恨。我到他手下做了一个礼拜，他没有一次把我当朋友看上一眼。就在今天，在犬舍里，他从我身边走过，就当我是棵树、是块石头。我差点跳起来掐住他的喉咙，对他说：‘畜生，你不同你的同类打招呼吗？’可我只是望着他走远，放他去了——掐死一个胖子，终究是件不愉快的事。”
 
-「既然不喜欢主人，何不另找一份差事？」哲学家说。
+“既然不喜欢主人，何不另找一份差事？”哲学家说。
 
-「我正想着呢。我也在想要不要杀了他，还是娶了他的女儿。她本想学她父亲那样从我身边走过，可我不能让女人这样待我：谁都不能。」
+“我正想着呢。我也在想要不要杀了他，还是娶了他的女儿。她本想学她父亲那样从我身边走过，可我不能让女人这样待我：谁都不能。”
 
-「你对她做了什么？」哲学家问。
+“你对她做了什么？”哲学家问。
 
 青年人嘿嘿一笑——
 
-「头一回，我没有看她；第二回她走近我，我把眼光放到别处；第三天，她先开了口，她站着说话，我却越过她的肩膀望向远处。她说她祝我在新家快活，说这话时还把嗓音放得好听；我谢了她，漫不经心地转身走了。」
+“头一回，我没有看她；第二回她走近我，我把眼光放到别处；第三天，她先开了口，她站着说话，我却越过她的肩膀望向远处。她说她祝我在新家快活，说这话时还把嗓音放得好听；我谢了她，漫不经心地转身走了。”
 
-「那姑娘美吗？」哲学家问。
+“那姑娘美吗？”哲学家问。
 
-「不知道，」他答道，「我还没有看过她，虽然现在我到处都看见她。我想，她是个要是娶了她就会惹我恼火的女人。」
+“不知道，”他答道，“我还没有看过她，虽然现在我到处都看见她。我想，她是个要是娶了她就会惹我恼火的女人。”
 
-「你既然没见过她，怎么会这么想？」
+“你既然没见过她，怎么会这么想？”
 
-「她有一双怯生生的脚，」青年人说，「我看了它们一眼，它们就害怕了。——您从哪里来的，先生？」
+“她有一双怯生生的脚，”青年人说，“我看了它们一眼，它们就害怕了。——您从哪里来的，先生？”
 
-「我乐意奉告，」哲学家说，「只要你肯告诉我你的名字。」
+“我乐意奉告，”哲学家说，“只要你肯告诉我你的名字。”
 
-「这好说，」他答道，「我叫麦克库兰（MacCulain）。」
+“这好说，”他答道，“我叫麦克库兰（MacCulain）。”
 
-「昨夜，」哲学家说，「我从爱林沉睡者之洞安格斯·奥格的居所回来时，受托向一位名叫麦克库兰的人传话：马查的灰马（the Grey of Macha）在睡梦里嘶鸣，拉埃格（Laeg）的剑在他翻身时当啷落地。」
+“昨夜，”哲学家说，“我从爱林沉睡者之洞安格斯·奥格的居所回来时，受托向一位名叫麦克库兰的人传话：马查的灰马（the Grey of Macha）在睡梦里嘶鸣，拉埃格（Laeg）的剑在他翻身时当啷落地。”
 
 青年人从草地上跳了起来。
 
-「先生，」他声音发紧地说，「我不懂您的话，可它们使我心里的一只鸟又叫又跳。」
+“先生，”他声音发紧地说，“我不懂您的话，可它们使我心里的一只鸟又叫又跳。”
 
-「你若肯听你的心，」哲学家说，「你就会学到一切好的东西，因为心是智慧的泉，把它的思想抛给头脑，头脑再给它们形状。」说着，他向青年人致意，顺着弯曲的路又上路了。
+“你若肯听你的心，”哲学家说，“你就会学到一切好的东西，因为心是智慧的泉，把它的思想抛给头脑，头脑再给它们形状。”说着，他向青年人致意，顺着弯曲的路又上路了。
 
 ===Original===
 Now the day had advanced, noon was long past, and the strong sunlight blazed ceaselessly on the world. His path was still on the high mountains, running on for a short distance and twisting perpetually to the right hand and to the left. One might scarcely call it a path, it grew so narrow. Sometimes, indeed, it almost ceased to be a path, for the grass had stolen forward inch by inch to cover up the tracks of man. There were no hedges but rough, tumbled ground only, which was patched by trailing bushes and stretched away in mounds and hummocks beyond the far horizon. There was a deep silence everywhere, not painful, for where the sun shines there is no sorrow: the only sound to be heard was the swish of long grasses against his feet as he trod, and the buzz of an occasional bee that came and was gone in an instant.
@@ -3284,35 +3288,35 @@ The Philosopher instantly sat down, and the boy handed him the parcel. He opened
 ===Chinese===
 这时天已大进，正午早过，强烈的阳光不停地炙照着世界。他的路仍在高山上，短短地伸出去一段，又不停向左向右拧转。那简直算不上是路，它窄得厉害。有时它实在几乎不成其为路了，因为青草一寸一寸地悄悄漫上来，要盖住人的足迹。没有树篱，只有高低翻腾的荒地，匍匐的灌木一簇簇补缀其间，土墩土丘连绵起伏，一直铺到远远的天边。到处是一片深深的寂静，却并不苦楚，因为有太阳的地方就没有哀愁：唯一听得见的，是他行走时长草扫过脚面的沙沙声，和偶尔一只蜜蜂嗡的一声来了又没了。
 
-哲学家饿得很了，四下张望有什么可吃的。「我要是头山羊或者母牛，」他说，「就能吃这草，吃了还长膘。我要是头驴，就能啃遍地都是的硬蓟草；我要是只鸟，就能啄食到处蠢动的无数毛虫和爬虫。可是人守着满地的充裕也不能吃，因为他离开了自然，靠狡诈扭曲的思想过活。」
+哲学家饿得很了，四下张望有什么可吃的。“我要是头山羊或者母牛，”他说，“就能吃这草，吃了还长膘。我要是头驴，就能啃遍地都是的硬蓟草；我要是只鸟，就能啄食到处蠢动的无数毛虫和爬虫。可是人守着满地的充裕也不能吃，因为他离开了自然，靠狡诈扭曲的思想过活。”
 
 正这样说着，他碰巧从地上抬起眼来，远远望见一个孤零零的身影，忽而隐入起伏的地面，忽而又在另一处冒出来。那身影的行动那样古怪、那样没个定准，哲学家费了好大劲才盯住它；实在说，若不是那一位恰好朝他这个方向来，他根本跟不住。走近了他才看清，那是个年少的孩子，正朝着四面八方随处乱跳地舞蹈。一座长满灌木的土墩把他遮了一瞬，下一瞬，两人已面对面站着，彼此对望。静了片刻，那孩子——他约莫十二岁，美得像清晨一样——向哲学家行了礼。
 
-「您迷路了吗，先生？」他说。
+“您迷路了吗，先生？”他说。
 
-「天下的路，」哲学家答道，「都在地上，所以人永远不会迷路——只是我把午饭丢了。」
+“天下的路，”哲学家答道，“都在地上，所以人永远不会迷路——只是我把午饭丢了。”
 
 孩子笑了起来。
 
-「你笑什么，我的孩子？」哲学家说。
+“你笑什么，我的孩子？”哲学家说。
 
-「因为，」他答道，「我正是给您送午饭来的。我还纳闷今天是什么把我引到这个方向来了，我平常更爱往东边走。」
+“因为，”他答道，“我正是给您送午饭来的。我还纳闷今天是什么把我引到这个方向来了，我平常更爱往东边走。”
 
-「你带着我的午饭？」哲学家急切地说。
+“你带着我的午饭？”哲学家急切地说。
 
-「带着呢，」孩子说，「我在家吃了自己的午饭，把您的午饭装进了口袋。我想，」他解释道，「要是走远了，说不定会饿。」
+“带着呢，”孩子说，“我在家吃了自己的午饭，把您的午饭装进了口袋。我想，”他解释道，“要是走远了，说不定会饿。”
 
-「是神指引了你。」哲学家说。
+“是神指引了你。”哲学家说。
 
-「他们常常这样。」孩子说着，从口袋里掏出一个小包。
+“他们常常这样。”孩子说着，从口袋里掏出一个小包。
 
 哲学家当场坐下，孩子把小包递给他。他打开一看，是面包和奶酪。
 
-「这是顿好饭。」他说着吃了起来。
+“这是顿好饭。”他说着吃了起来。
 
-「你也来一块吧，我的孩子？」
+“你也来一块吧，我的孩子？”
 
-「我想要一小块。」孩子说。他在哲学家面前坐下，两人快快活活地一起吃了。
+“我想要一小块。”孩子说。他在哲学家面前坐下，两人快快活活地一起吃了。
 
 ===Original===
 When they had finished the Philosopher praised the gods, and then said, more to himself than to the boy:
@@ -3372,57 +3376,57 @@ The Philosopher continued:
 ===Chinese===
 吃完，哲学家赞美了众神，随后与其说对孩子、不如说对自己说道：
 
-「要是再有一小口水喝，我就别无所求了。」
+“要是再有一小口水喝，我就别无所求了。”
 
-「离这儿四步有一条溪，」同伴说，「我用帽子给你舀水来。」他一跃而去。
+“离这儿四步有一条溪，”同伴说，“我用帽子给你舀水来。”他一跃而去。
 
 不多时他捧着帽子小心翼翼地回来了，哲学家接过来，喝了那水。
 
-「这世上我再无所求了，」他说，「只想同你说说话。太阳照着，风很和畅，草也柔软。再坐到我身边来一会儿吧。」
+“这世上我再无所求了，”他说，“只想同你说说话。太阳照着，风很和畅，草也柔软。再坐到我身边来一会儿吧。”
 
 于是孩子坐下，哲学家点起烟斗。
 
-「你住得远吗？」他说。
+“你住得远吗？”他说。
 
-「不远，」孩子说，「您要是有一棵树那么高，从这儿就望得见我母亲的房子；就算站在地上，您也看得见那边有一缕烟的影子，飘在我们小屋的上头。」
+“不远，”孩子说，“您要是有一棵树那么高，从这儿就望得见我母亲的房子；就算站在地上，您也看得见那边有一缕烟的影子，飘在我们小屋的上头。”
 
 哲学家望了望，可什么也看不见。
 
-「我的眼睛不如你的好，」他说，「因为我老了。」
+“我的眼睛不如你的好，”他说，“因为我老了。”
 
-「老了是什么滋味？」孩子问。
+“老了是什么滋味？”孩子问。
 
-「觉得僵了。」哲学家说。
+“觉得僵了。”哲学家说。
 
-「就这些？」孩子说。
+“就这些？”孩子说。
 
-「不知道，」哲学家默了片刻答道，「你能告诉我，年轻看上去是什么样子吗？」
+“不知道，”哲学家默了片刻答道，“你能告诉我，年轻看上去是什么样子吗？”
 
-「怎么不能。」孩子说。随后一丝困惑掠过他的脸，他接着说：「我想我说不上来。」
+“怎么不能。”孩子说。随后一丝困惑掠过他的脸，他接着说：“我想我说不上来。”
 
-「年轻人，」哲学家说，「不知道老是什么；老年人，忘了年轻是什么。等你开始变老，要常常深念你的青春，因为没有记忆的老年是一场虚掷的人生，而值得记起的，只有我们的童年。我来讲讲老和年轻的几样分别，然后你可以问我问题，咱们把这桩事的两面都弄清楚。第一，老年人比孩子疲得快。」
+“年轻人，”哲学家说，“不知道老是什么；老年人，忘了年轻是什么。等你开始变老，要常常深念你的青春，因为没有记忆的老年是一场虚掷的人生，而值得记起的，只有我们的童年。我来讲讲老和年轻的几样分别，然后你可以问我问题，咱们把这桩事的两面都弄清楚。第一，老年人比孩子疲得快。”
 
 孩子想了一会儿，答道：
 
-「这不算大分别，孩子也确实很累的。」
+“这不算大分别，孩子也确实很累的。”
 
 哲学家接着说：
 
-「老年人不像孩子那样常常想吃。」
+“老年人不像孩子那样常常想吃。”
 
-「这也不算大分别，」孩子答道，「因为两个都吃。告诉我大的分别。」
+“这也不算大分别，”孩子答道，“因为两个都吃。告诉我大的分别。”
 
-「我不知道，我的孩子；可我一向觉得有个大分别。也许，是老年人记得许多孩子连猜也猜不着的事。」
+“我不知道，我的孩子；可我一向觉得有个大分别。也许，是老年人记得许多孩子连猜也猜不着的事。”
 
-「可两个都有记忆，」孩子笑着说，「所以不算大分别。」
+“可两个都有记忆，”孩子笑着说，“所以不算大分别。”
 
-「这话对，」哲学家说，「也许终究没有那么多分别。告诉我你做的事，咱们看看我还能不能做。」
+“这话对，”哲学家说，“也许终究没有那么多分别。告诉我你做的事，咱们看看我还能不能做。”
 
-「可我不知道我做什么。」他答道。
+“可我不知道我做什么。”他答道。
 
-「你做的事你一定知道，」哲学家说，「只是未必知道怎么把它们排个次序。凡属考核，大麻烦就在于不知从哪儿开头；可万事总有两处可以着手——就是开头和结尾。从这两点上随便哪一点，都能望见全程。那咱们就从你今天早晨做的事开头。」
+“你做的事你一定知道，”哲学家说，“只是未必知道怎么把它们排个次序。凡属考核，大麻烦就在于不知从哪儿开头；可万事总有两处可以着手——就是开头和结尾。从这两点上随便哪一点，都能望见全程。那咱们就从你今天早晨做的事开头。”
 
-「这样我很满意。」孩子说。
+“这样我很满意。”孩子说。
 
 ===Original===
 The Philosopher then continued:
@@ -3480,55 +3484,55 @@ The boy regarded him steadfastly.
 ===Chinese===
 哲学家接着说：
 
-「今天早晨你醒来出了门，头一件事做的是什么？」
+“今天早晨你醒来出了门，头一件事做的是什么？”
 
 孩子想了想——
 
-「我出了门，然后捡起一块石头，使劲往田里扔，扔得越远越好。」
+“我出了门，然后捡起一块石头，使劲往田里扔，扔得越远越好。”
 
-「然后呢？」哲学家说。
+“然后呢？”哲学家说。
 
-「然后我就追那块石头，看能不能赶在它落地前追上它。」
+“然后我就追那块石头，看能不能赶在它落地前追上它。”
 
-「唔。」哲学家说。
+“唔。”哲学家说。
 
-「我跑得太快，一个跟头栽进草里。」
+“我跑得太快，一个跟头栽进草里。”
 
-「那之后你做了什么？」
+“那之后你做了什么？”
 
-「我就躺在摔倒的地方，双手拔了一把一把的草，扔在自己背上。」
+“我就躺在摔倒的地方，双手拔了一把一把的草，扔在自己背上。”
 
-「然后你起来了吗？」
+“然后你起来了吗？”
 
-「没有，我把脸埋进草里，嘴贴着地喊了好一阵，然后坐起来，很久很久没动。」
+“没有，我把脸埋进草里，嘴贴着地喊了好一阵，然后坐起来，很久很久没动。”
 
-「你在想事情？」哲学家说。
+“你在想事情？”哲学家说。
 
-「没有，我什么也没想，什么也没做。」
+“没有，我什么也没想，什么也没做。”
 
-「你做这些事是为什么？」哲学家说。
+“你做这些事是为什么？”哲学家说。
 
-「什么也不为。」孩子说。
+“什么也不为。”孩子说。
 
-「这就对啦，」哲学家得意地说，「这就是老年和年轻的分别。孩子做事什么也不为，老年人做事总要有个为什么。我疑心，我们是不是就因为凡事都要个为什么、不凭本能，才变老的？」
+“这就对啦，”哲学家得意地说，“这就是老年和年轻的分别。孩子做事什么也不为，老年人做事总要有个为什么。我疑心，我们是不是就因为凡事都要个为什么、不凭本能，才变老的？”
 
-「不知道，」孩子说，「样样都会老的。——您今天走了很远吗，先生？」
+“不知道，”孩子说，“样样都会老的。——您今天走了很远吗，先生？”
 
-「你告诉我你的名字，我就告诉你。」
+“你告诉我你的名字，我就告诉你。”
 
-「我的名字，」孩子说，「叫麦克库辛（MacCushin）。」
+“我的名字，”孩子说，“叫麦克库辛（MacCushin）。”
 
-「昨夜，」哲学家说，「我从沉睡者之洞安格斯·奥格的居所回来时，受托向一位名叫麦克库辛的人传话：安格斯·奥格和他的妻子卡蒂琳将得一个儿子，爱林的沉睡者们已在睡梦里翻了身。」
+“昨夜，”哲学家说，“我从沉睡者之洞安格斯·奥格的居所回来时，受托向一位名叫麦克库辛的人传话：安格斯·奥格和他的妻子卡蒂琳将得一个儿子，爱林的沉睡者们已在睡梦里翻了身。”
 
 孩子定定地望着他。
 
-「我知道，」他说，「安格斯·奥格为什么给我送这个口信。他要我给爱林的人民作一首诗，好教沉睡者们起身时，迎接他们的是朋友。」
+“我知道，”他说，“安格斯·奥格为什么给我送这个口信。他要我给爱林的人民作一首诗，好教沉睡者们起身时，迎接他们的是朋友。”
 
-「沉睡者们已经起身了，」哲学家说，「他们就在我们四下里。他们如今正走着路，只是忘了自己的名字和名字的含义。你要把他们的名字和他们的世系告诉他们，因为我已经老了，我的事做完了。」
+“沉睡者们已经起身了，”哲学家说，“他们就在我们四下里。他们如今正走着路，只是忘了自己的名字和名字的含义。你要把他们的名字和他们的世系告诉他们，因为我已经老了，我的事做完了。”
 
-「有一天我要作一首诗，」孩子说，「人人听见了都要欢呼。」
+“有一天我要作一首诗，”孩子说，“人人听见了都要欢呼。”
 
-「上帝与你同在，我的孩子。」哲学家说着，拥抱了孩子，继续赶路。
+“上帝与你同在，我的孩子。”哲学家说着，拥抱了孩子，继续赶路。
 
 ===Original===
 About half an hour’s easy travelling brought him to a point from which he could see far down below to the pine trees of Coille Doraca. The shadowy evening had crept over the world ere he reached the wood, and when he entered the little house the darkness had already descended.
@@ -3546,7 +3550,7 @@ But while the Philosopher was embracing Seumas and Brigid Beg, the door was sudd
 
 伊尼斯马格拉的瘦女人在门口迎住他，正要为他的久出恶语相加，哲学家却带着久违的温柔吻了她，对她说话又是那样温和，先使惊异锁住了她的舌头，随后又使欢喜把它放开，朝一个久已生疏的方向滔滔而去。
 
-「妻子，」哲学家说，「又见到你善良的脸，我说不出有多么欢喜。」
+“妻子，”哲学家说，“又见到你善良的脸，我说不出有多么欢喜。”
 
 瘦女人起初答不上这句话，只以难以置信的麻利坐上一锅燕麦糊、烙起一张饼、又试着烤土豆。过了一会儿她放声哭了，宣告这世界上再没有人比得上她丈夫的俊美和良善，又说自己是个有罪的人，配不上众神的恩慈，也配不上这样的伴侣。
 
@@ -3698,7 +3702,7 @@ A big black carthorse was lying in the middle of the road having a gentle sleep,
 ===Chinese===
 “我不认得，”一个声音说，“我是卡文郡（Cavan）人。”
 
-“罗斯康芒（Roscommon）才是我的家乡，”另一个说，“真希望这会儿人已经在那儿了，可不是嘛。”
+“罗斯康芒郡（Roscommon）才是我的家乡，”另一个说，“真希望这会儿人已经在那儿了，可不是嘛。”
 
 “好了，只要一直往前走，总能走到个地方，都迈开步子。那个人你抓好了没有，肖恩？”
 
@@ -3772,7 +3776,7 @@ After a few minutes of silence the Philosopher began to speak.
 
 “都不是，”哲学家说。“倘若犯罪是警察进化的先决条件，那么我要指出，寒鸦正是一个极其善偷的氏族——它们比乌鸫略大一点，会从羊背上偷羊毛来铺垫鸟巢；此外还有记载说，它们曾私吞过一先令的铜币，把赃物藏得那样巧妙，至今无人寻回——”
 
-“我自己就养过一只寒鸦，”其中一个警察说。是从一个拎着篮子上门的女人手里花四便士买来的。有一天我妈下床，一脚踩在它背上。我用一枚三便士硬币把它的舌头豁开，好教它开口说话，可它替我一个字也没说过，一个字也没有。它惯会蹦来蹦去装作一条腿瘸，回头就偷你的袜子。”
+“我自己就养过一只寒鸦，”其中一个警察说，“是从一个拎着篮子上门的女人手里花四便士买来的。有一天我妈下床，一脚踩在它背上。我用一枚三便士硬币把它的舌头豁开，好教它开口说话，可它替我一个字也没说过，一个字也没有。它惯会蹦来蹦去装作一条腿瘸，回头就偷你的袜子。”
 
 “闭嘴！”警长吼道。
 
@@ -4364,7 +4368,7 @@ The other men also gathered eagerly around, shouting threats and commands at the
 
 “少撒谎，”肖恩吼道。“快说实话，不然有你好受的。”
 
-“我真没钱，”矮妖说，“因为山上的米霍尔·麦克穆拉赫前些日子把我们的金罐偷走了，埋在一丛荆棘底下。你们要是不信，我可以带你们到那地方去。”
+“我真没钱，”矮妖说，“因为山上的米霍尔·麦克穆拉赫前些日子把我们的金罐偷走了，埋在一丛山楂底下。你们要是不信，我可以带你们到那地方去。”
 
 “很好，”肖恩说。“那就跟我走，你敢扭一下我就敲你；听见没有？”
 
@@ -4464,7 +4468,7 @@ There came a gasp from the darkness.
 By reason of the many years which he had spent in the gloomy pine wood, the Philosopher could see a little in the darkness, and when he found there was no longer any hold on his coat he continued his journey quietly, marching along with his head sunken on his breast in a deep abstraction. He was meditating on the word “Me,” and endeavouring to pursue it through all its changes and adventures. The fact of “me-ness” was one which startled him. He was amazed at his own being. He knew that the hand which he held up and pinched with another hand was not him and the endeavour to find out what was him was one which had frequently exercised his leisure. He had not gone far when there came a tug at his sleeve and looking down he found one of the Leprecauns of the Gort trotting by his side.
 
 ===Chinese===
-由于在幽暗的松林里消磨了这么多年月，哲学家在黑暗中还能看见一点东西；发现外套上再也无人拉扯之后，他便安安静静地继续赶路，头垂在胸前，深深出神地走着。他正琢磨着「我」这个字眼，试图追踪它的一切变化与际遇。「我性」这一事实令他惊愕。他为自己的存在而惊讶。他知道，他举起并用另一只手去掐的那只手并不是他，而探明什么才是「他」，这件功课早已屡屡占用他的闲暇。他没走出多远，袖子就被拽了一下，低头一看，一个戈特的矮妖正小跑着跟在他身边。
+由于在幽暗的松林里消磨了这么多年月，哲学家在黑暗中还能看见一点东西；发现外套上再也无人拉扯之后，他便安安静静地继续赶路，头垂在胸前，深深出神地走着。他正琢磨着“我”这个字眼，试图追踪它的一切变化与际遇。“我性”这一事实令他惊愕。他为自己的存在而惊讶。他知道，他举起并用另一只手去掐的那只手并不是他，而探明什么才是“他”，这件功课早已屡屡占用他的闲暇。他没走出多远，袖子就被拽了一下，低头一看，一个戈特的矮妖正小跑着跟在他身边。
 
 ===Original===
 “Noble Sir,” said the Leprecaun, “you are terrible hard to get into conversation with. I have been talking to you for the last long time and you won’t listen.”
@@ -4736,7 +4740,7 @@ It was with a great start that he heard a voice speaking from the silence—a ha
 ===Chinese===
 寂静中忽然响起一个说话的声音，他吓了一大跳——那声音沙哑，却又有教养，可他想象不出说话的是哪一位同伴。他眼前浮现出那人被黑暗的思想囚禁折磨的情景：他想躲开自己的鬼影和黏腻的仇敌，又怕被深渊的魔鬼淹没、最终被它附体，便不由自主地逼着自己开了口。那声音起先说的是人生的奇异和人同人之间的残忍——句子断断续续，夹杂着自怜自励的古怪字眼，随后话头渐渐连贯，一个故事便在这黑暗的牢房里生长起来——
 
-“我认得一个人，”那声音说，“他是个文书。他每周挣三十先令，五年来上班一天也没缺过。他是个精打细算的人，可是拖着老婆和四个孩子的人，每周三十先令实在剩不下几个钱。房租高昂，老婆孩子要吃饭，还得添置靴子衣裳，所以每到周末，那人的三十先令总是花得精光。可他们总算凑合着过下去了——男人、妻子和四个孩子有吃有穿、还能上学，那男人常常纳闷，这么一点钱怎么竟能办成这么多事；缘故在于他的妻子也是个会过日子的女人……后来那人病了。穷人病不起，有家室的人又丢不得工作。病了也只得病着；可活计照旧得去干，因为他若待在家里，谁来挣工钱养活一家？而他回去上班时，又可能发现已经没有他的活儿可干了。这人病倒了，却一点没改变他的生活方式：照旧同一时辰起床，照旧去公司，勉勉强强挨过一天，不叫东家察觉。他不知道自己害的是什么病：只知道自己是病了。有时他脑袋里一阵急促的刺痛，有时又是漫长的几个钟头的萎顿，连换个姿势、提一支笔都几乎耐不住。他动笔写信，开头写 “Dear Sir”（敬启者）的头一个字母 D，下笔缓慢而精确得痛苦，上下的笔画描了又描、描了又粗，写到要撇下这个字母去写下一个时竟会犯难；下一个字母他拿细如发丝的笔画搭起来，写第三个时已经怀着恨意。一个词的结尾，在那人看来就像一桩事件的收场——它是一桩惊人的、孤立的、独自为政的东西，同世上任何旁的东西都不相干；而动笔写一个新词时，为了保住它的独立性，他仿佛非得换一种笔迹来写不可。他会耸着肩坐在那里，笔搁在纸上，瞪着一个字母看到自己几乎入了迷，随后猛然醒悟，一阵恐惧袭来，逼得他疯子似的赶起活来，免得耽误了公事。这一天显得那么长。它在一副锈得几乎转不动的铰链上滚着。每个钟头都像一只灌满了沉重空气的大圆球，嗡嗡营营，一直响进永恒里去。在那人看来，尤其是他那只手想要歇息。不用它干活就是一种奢侈。把它平摊在一页纸上，让笔斜倚在指边，看它渐渐睡去，那滋味真好——那人觉得，想睡的似乎是他的手，不是他自己；可笔一滑，它总又醒过来。他身体里什么地方有个本能，不许笔滑落，于是笔每动一下，他的手便醒一回，恹恹地重新干起活来。夜里回到家，他立刻躺倒，一连几个钟头瞪着墙上一只苍蝇，或天花板上的一道裂缝。妻子同他说话，他听着像隔了老远传来的，他木木地回答，仿佛隔着一层云。他只求别来打扰，容他瞪着墙上的苍蝇，或天花板上的裂缝。
+“我认得一个人，”那声音说，“他是个文书。他每周挣三十先令，五年来上班一天也没缺过。他是个精打细算的人，可是拖着老婆和四个孩子的人，每周三十先令实在剩不下几个钱。房租高昂，老婆孩子要吃饭，还得添置靴子衣裳，所以每到周末，那人的三十先令总是花得精光。可他们总算凑合着过下去了——男人、妻子和四个孩子有吃有穿、还能上学，那男人常常纳闷，这么一点钱怎么竟能办成这么多事；缘故在于他的妻子也是个会过日子的女人……后来那人病了。穷人病不起，有家室的人又丢不得工作。病了也只得病着；可活计照旧得去干，因为他若待在家里，谁来挣工钱养活一家？而他回去上班时，又可能发现已经没有他的活儿可干了。这人病倒了，却一点没改变他的生活方式：照旧同一时辰起床，照旧去公司，勉勉强强挨过一天，不叫东家察觉。他不知道自己害的是什么病：只知道自己是病了。有时他脑袋里一阵急促的刺痛，有时又是漫长的几个钟头的萎顿，连换个姿势、提一支笔都几乎耐不住。他动笔写信，开头写“敬启者”（Dear Sir）的头一个字母 D，下笔缓慢而精确得痛苦，上下的笔画描了又描、描了又粗，写到要撇下这个字母去写下一个时竟会犯难；下一个字母他拿细如发丝的笔画搭起来，写第三个时已经怀着恨意。一个词的结尾，在那人看来就像一桩事件的收场——它是一桩惊人的、孤立的、独自为政的东西，同世上任何旁的东西都不相干；而动笔写一个新词时，为了保住它的独立性，他仿佛非得换一种笔迹来写不可。他会耸着肩坐在那里，笔搁在纸上，瞪着一个字母看到自己几乎入了迷，随后猛然醒悟，一阵恐惧袭来，逼得他疯子似的赶起活来，免得耽误了公事。这一天显得那么长。它在一副锈得几乎转不动的铰链上滚着。每个钟头都像一只灌满了沉重空气的大圆球，嗡嗡营营，一直响进永恒里去。在那人看来，尤其是他那只手想要歇息。不用它干活就是一种奢侈。把它平摊在一页纸上，让笔斜倚在指边，看它渐渐睡去，那滋味真好——那人觉得，想睡的似乎是他的手，不是他自己；可笔一滑，它总又醒过来。他身体里什么地方有个本能，不许笔滑落，于是笔每动一下，他的手便醒一回，恹恹地重新干起活来。夜里回到家，他立刻躺倒，一连几个钟头瞪着墙上一只苍蝇，或天花板上的一道裂缝。妻子同他说话，他听着像隔了老远传来的，他木木地回答，仿佛隔着一层云。他只求别来打扰，容他瞪着墙上的苍蝇，或天花板上的裂缝。”
 
 ===Original===
 “One morning he found that he couldn’t get up, or rather, that he didn’t want to get up. When his wife called him he made no reply, and she seemed to call him every ten seconds—the words, ‘get up, get up,’ were crackling all round him; they were bursting like bombs on the right hand and on the left of him: they were scattering from above and all around him, bursting upwards from the floor, swirling, swaying, and jostling each other. Then the sounds ceased, and one voice only said to him ‘You are late!’ He saw these words like a blur hanging in the air, just beyond his eyelids, and he stared at the blur until he fell asleep.”
@@ -4754,9 +4758,9 @@ The voice in the cell ceased speaking for a few minutes, and then it went on aga
 “There was a flurry in his head when he went to his office. He didn’t know what his employer would say for stopping away. He might blame him for being sick—he wondered would his employer pay him for the weeks he was absent. When he stood at the door he was frightened. Suddenly the thought of his master’s eye grew terrible to him: it was a steady, cold, glassy eye; but he opened the door and went in. His master was there with another man and he tried to say ‘Good morning, sir,’ in a natural and calm voice; but he knew that the strange man had been engaged instead of himself, and this knowledge posted itself between his tongue and his thought. He heard himself stammering, he felt that his whole bearing had become drooping and abject. His master was talking swiftly and the other man was looking at him in an embarrassed, stealthy, and pleading manner: his eyes seemed to be apologising for having supplanted him—so he mumbled ‘Good day, sir,’ and stumbled out.
 
 ===Chinese===
-“一连三个星期，那人没有下过床——他恍恍惚惚地苟活着，处在一种迷离之境，里面巨大的形体缓缓移动，庞大的字眼永远在轻轻擂鼓。等他重新留意起四周，家里的样样东西都变了。多半的家具，那些来之不易的家什，都不见了。他走到哪里都缺一样东西——椅子、一面镜子、一张桌子：眼光落到哪里，哪里就缺着什么；楼下更糟——那儿已经空空如也。妻子把全部家具都卖掉了，去付诊金、药钱、饭钱和房租。她也变了：好气色从她脸上褪尽了；她瘦削、颧骨尖耸、愁苦——可是一想到他快要回去上班，她便觉着安慰。
+“一连三个星期，那人没有下过床——他恍恍惚惚地苟活着，处在一种迷离之境，里面巨大的形体缓缓移动，庞大的字眼永远在轻轻擂鼓。等他重新留意起四周，家里的样样东西都变了。多半的家具，那些来之不易的家什，都不见了。他走到哪里都缺一样东西——椅子、一面镜子、一张桌子：眼光落到哪里，哪里就缺着什么；楼下更糟——那儿已经空空如也。妻子把全部家具都卖掉了，去付诊金、药钱、饭钱和房租。她也变了：好气色从她脸上褪尽了；她瘦削、颧骨尖耸、愁苦——可是一想到他快要回去上班，她便觉着安慰。”
 
-“他去公司时，脑子里一阵慌乱。他不知道东家会怎么说他旷工的事。也许要怪他生病——他盘算着，东家肯不肯把缺勤那几周的工钱付给他。站到门口时，他害怕起来。突然，想到东家的那只眼睛，变得可怕起来：那是一只固定的、冷冰冰、玻璃似的眼睛；可他还是开了门走进去。东家正和另一个男人在里面，他竭力想用自然而平静的声音说一声‘早上好，先生’；可他已经明白，那个陌生的男人是顶替他雇来的，这个明白横在他的舌头和思想之间。他听见自己结结巴巴，觉得自己整个人的姿态都变得萎靡而卑微。东家飞快地说着话，另一个男人则用一种尴尬的、躲闪的、恳求的样子望着他：他那双眼睛仿佛在为顶掉了他的位置而道歉——于是他含混地咕哝了一声‘日安，先生’，踉跄着退了出来。
+“他去公司时，脑子里一阵慌乱。他不知道东家会怎么说他旷工的事。也许要怪他生病——他盘算着，东家肯不肯把缺勤那几周的工钱付给他。站到门口时，他害怕起来。突然，想到东家的那只眼睛，变得可怕起来：那是一只固定的、冷冰冰、玻璃似的眼睛；可他还是开了门走进去。东家正和另一个男人在里面，他竭力想用自然而平静的声音说一声‘早上好，先生’；可他已经明白，那个陌生的男人是顶替他雇来的，这个明白横在他的舌头和思想之间。他听见自己结结巴巴，觉得自己整个人的姿态都变得萎靡而卑微。东家飞快地说着话，另一个男人则用一种尴尬的、躲闪的、恳求的样子望着他：他那双眼睛仿佛在为顶掉了他的位置而道歉——于是他含混地咕哝了一声‘日安，先生’，踉跄着退了出来。”
 
 ===Original===
 “When he got outside he could not think where to go. After a while he went in the direction of the little park in the centre of the city. It was quite near and he sat down on an iron bench facing a pond. There were children walking up and down by the water giving pieces of bread to the swans. Now and again a labouring man or a messenger went by quickly; now and again a middleaged, slovenly-dressed man drooped past aimlessly: sometimes a tattered, self-intent woman with a badgered face flopped by him. When he looked at these dull people the thought came to him that they were not walking there at all; they were trailing through hell, and their desperate eyes saw none but devils around them. He saw himself joining these battered strollers… and he could not think what he would tell his wife when he went home. He rehearsed to himself the terms of his dismissal a hundred times. How his master looked, what he had said: and then the fine, ironical things he had said to his master. He sat in the park all day, and when evening fell he went home at his accustomed hour.
@@ -4764,9 +4768,9 @@ The voice in the cell ceased speaking for a few minutes, and then it went on aga
 “His wife asked him questions as to how he had got on, and wanted to know was there any chance of being paid for the weeks of absence; the man answered her volubly, ate his supper and went to bed: but he did not tell his wife that he had been dismissed and that there would be no money at the end of the week. He tried to tell her, but when he met her eye he found that he could not say the words—he was afraid of the look that might come into her face when she heard it—she, standing terrified in those dismantled rooms…!
 
 ===Chinese===
-“到了外面，他想不出该往哪儿去。过了一阵，他朝市中心的小公园走去。路很近，他在一张铁长椅上坐下，面对着一方池塘。孩子们在水边走来走去，把面包屑喂给天鹅。时而有个卖力气的或送信的匆匆走过；时而有个中年、衣冠不整的男人漫无目的地颓然走过；有时一个衣衫褴褛、心事重重、满脸困顿的女人扑踏着从他身边走过。他望着这些黯淡的人，忽然想到，他们根本不是在散步；他们是在地狱里跋涉，他们那绝望的眼睛四周只看得见魔鬼。他看见自己也汇入了这批伤痕累累的游荡者……而他想不到回家该对妻子怎么说。他把被辞退的情节在心里排演了一百遍。东家的脸色如何，他说了什么话：还有他自己对东家说出的那些漂亮的挖苦话。他在公园里坐了一整天，暮色四合时，他按惯常的时辰回了家。
+“到了外面，他想不出该往哪儿去。过了一阵，他朝市中心的小公园走去。路很近，他在一张铁长椅上坐下，面对着一方池塘。孩子们在水边走来走去，把面包屑喂给天鹅。时而有个卖力气的或送信的匆匆走过；时而有个中年、衣冠不整的男人漫无目的地颓然走过；有时一个衣衫褴褛、心事重重、满脸困顿的女人扑踏着从他身边走过。他望着这些黯淡的人，忽然想到，他们根本不是在散步；他们是在地狱里跋涉，他们那绝望的眼睛四周只看得见魔鬼。他看见自己也汇入了这批伤痕累累的游荡者……而他想不到回家该对妻子怎么说。他把被辞退的情节在心里排演了一百遍。东家的脸色如何，他说了什么话：还有他自己对东家说出的那些漂亮的挖苦话。他在公园里坐了一整天，暮色四合时，他按惯常的时辰回了家。”
 
-“妻子追问他这一趟的情形，想知道缺勤那几周的工钱还有没有指望；那男人滔滔不绝地应付她，吃了晚饭便上床睡觉：可他没有告诉妻子，自己已经被辞退，周末不会再有一分钱了。他想告诉她来着，可一对上她的眼睛，那些话就说不出口——他害怕话一出口她脸上会出现的神色——她，战战兢兢地站在那些被搬空的屋子里……！
+“妻子追问他这一趟的情形，想知道缺勤那几周的工钱还有没有指望；那男人滔滔不绝地应付她，吃了晚饭便上床睡觉：可他没有告诉妻子，自己已经被辞退，周末不会再有一分钱了。他想告诉她来着，可一对上她的眼睛，那些话就说不出口——他害怕话一出口她脸上会出现的神色——她，战战兢兢地站在那些被搬空的屋子里……！”
 
 ===Original===
 “In the morning he ate his breakfast and went out again—to work, his wife thought. She bid him ask the master about the three weeks’ wages, or to try and get an advance on the present week’s wages, for they were hardly put to it to buy food. He said he would do his best, but he went straight to the park and sat looking at the pond, looking at the passersby and dreaming. In the middle of the day he started up in a panic and went about the city asking for work in offices, shops, warehouses, everywhere, but he could not get any. He trailed back heavy-footed again to the park and sat down.
@@ -4774,9 +4778,9 @@ The voice in the cell ceased speaking for a few minutes, and then it went on aga
 “He told his wife more lies about his work that night and what his master had said when he asked for an advance. He couldn’t bear the children to touch him. After a little time he sneaked away to his bed.
 
 ===Chinese===
-“早晨他吃了早饭，又出了门——妻子以为是去上工。她叮嘱他去向东家问问那三周的工钱，或者想法子预支这一周的工钱，因为他们连买吃食的钱都紧巴巴了。他说一定尽力，可他径直去了公园，坐着看池塘，看过往的行人，做他的梦。到了晌午，他惊慌地跳起来，跑遍全城，在写字间、铺子、货栈，到处找活儿干，可哪儿也找不到。他又拖着沉重的脚步蹒跚着回到公园坐下。
+“早晨他吃了早饭，又出了门——妻子以为是去上工。她叮嘱他去向东家问问那三周的工钱，或者想法子预支这一周的工钱，因为他们连买吃食的钱都紧巴巴了。他说一定尽力，可他径直去了公园，坐着看池塘，看过往的行人，做他的梦。到了晌午，他惊慌地跳起来，跑遍全城，在写字间、铺子、货栈，到处找活儿干，可哪儿也找不到。他又拖着沉重的脚步蹒跚着回到公园坐下。”
 
-“那天夜里，关于活计和预支工钱时东家的答复，他又对妻子撒了几回谎。孩子们一碰他，他就受不住。过了不大工夫，他悄悄溜到自己床上去了。
+“那天夜里，关于活计和预支工钱时东家的答复，他又对妻子撒了几回谎。孩子们一碰他，他就受不住。过了不大工夫，他悄悄溜到自己床上去了。”
 
 ===Original===
 “A week went that way. He didn’t look for work any more. He sat in the park, dreaming, with his head bowed into his hands. The next day would be the day he should have been paid his wages. The next day! What would his wife say when he told her he had no money? She would stare at him and flush and say—‘Didn’t you go out every day to work?’—How would he tell her then so that she could understand quickly and spare him words?
@@ -4788,9 +4792,9 @@ The voice in the cell ceased speaking for a few minutes, and then it went on aga
 The voice ceased speaking and silence swung down again upon the little cell. The Philosopher had been listening intently to this story, and after a few minutes he spoke—
 
 ===Chinese===
-“一星期就这样过去了。他不再找活儿了。他坐在公园里做梦，头埋在两手之间。明天就是该发工钱的日子了。明天！他告诉妻子自己没有钱时，她会说什么？她会瞪着他，涨红了脸说——‘你不是天天都出门上工去了吗？’——到那时，他要怎么说，才能让她一下子明白，省得再多费口舌？
+“一星期就这样过去了。他不再找活儿了。他坐在公园里做梦，头埋在两手之间。明天就是该发工钱的日子了。明天！他告诉妻子自己没有钱时，她会说什么？她会瞪着他，涨红了脸说——‘你不是天天都出门上工去了吗？’——到那时，他要怎么说，才能让她一下子明白，省得再多费口舌？”
 
-“早晨来了，那人闷声不响地吃了早饭。面包上没有黄油，妻子似乎在为这个向他道歉。她说：‘从明天起，咱们就能重新宽裕起来了，’他恶声恶气地抢白她，她还当是因为他不得不吃干面包的缘故。
+“早晨来了，那人闷声不响地吃了早饭。面包上没有黄油，妻子似乎在为这个向他道歉。她说：‘从明天起，咱们就能重新宽裕起来了，’他恶声恶气地抢白她，她还当是因为他不得不吃干面包的缘故。”
 
 “他去了公园，在那里一坐几个钟头。不时站起来走进旁边一条街，可每过半个钟头左右，总又回来。傍晚六点是他回家的时辰。六点到了，他没有动，仍坐在池塘对面，头埋在臂弯里。七点过去了。九点，铃响了，人人都得离园。他也走了。他站在园门外，朝这边望望，朝那边望望。他该往哪边走呢？条条路对他都是一样的，于是他终于转过身，朝着随便什么地方走去。那天夜里他没有回家。他再也没有回过家。此后在茫茫人世上，再没有谁听说过他。”
 
@@ -4818,19 +4822,19 @@ Another, a different, querulous kind of voice came from the silence—
 ===Chinese===
 又一个声音从寂静中响起，那是另一种腔调，絮絮叨叨的——
 
-“我要是知道哪儿有个受人欢迎的地方，我立马就去了，可我不知道这么个地方，往后也永远不会知道，因为我这把年纪的人对谁还有用呢？我也是个贼。我偷的头一样东西是人家小院里的一只母鸡。我在沟里烤了吃了，接着又偷了一只吃了，打那以后，凡是沾手的我都偷。我估摸着，只要活着我就要偷下去，到头来死在猎队后头的沟里。从前，就在不久以前，那时谁要是跟我说我会去偷东西，哪怕是为了饿肚子去偷，我都会觉得受了侮辱：可如今这又算得了什么呢？我当贼的缘故，是因为我不知不觉就老了。旁人看见了，我自己却没有。我琢磨，年纪这东西上人身上来得那么缓，所以很少被察觉。脸上一旦有了皱纹，我们已经记不起它们没有的时候了：我们把种种小小的毛病都归到久坐不动的生活上去，再说秃头的年轻人你也见得多了。一个人要是没有机会对谁报年纪，自己又从不去想它，那他青年和老年之间隔着十年，自己也看不出，因为我们过的是缓慢而安静的日子，年月一年一年挨着过去，事事都是一个样，从没有什么来给它们做个记号。
+“我要是知道哪儿有个受人欢迎的地方，我立马就去了，可我不知道这么个地方，往后也永远不会知道，因为我这把年纪的人对谁还有用呢？我也是个贼。我偷的头一样东西是人家小院里的一只母鸡。我在沟里烤了吃了，接着又偷了一只吃了，打那以后，凡是沾手的我都偷。我估摸着，只要活着我就要偷下去，到头来死在猎队后头的沟里。从前，就在不久以前，那时谁要是跟我说我会去偷东西，哪怕是为了饿肚子去偷，我都会觉得受了侮辱：可如今这又算得了什么呢？我当贼的缘故，是因为我不知不觉就老了。旁人看见了，我自己却没有。我琢磨，年纪这东西上人身上来得那么缓，所以很少被察觉。脸上一旦有了皱纹，我们已经记不起它们没有的时候了：我们把种种小小的毛病都归到久坐不动的生活上去，再说秃头的年轻人你也见得多了。一个人要是没有机会对谁报年纪，自己又从不去想它，那他青年和老年之间隔着十年，自己也看不出，因为我们过的是缓慢而安静的日子，年月一年一年挨着过去，事事都是一个样，从没有什么来给它们做个记号。”
 
 ===Original===
 “I lodged in a house for a great many years, and a little girl grew up there, the daughter of my landlady. She used to slide down the bannisters very well, and she used to play the piano very badly. These two things worried me many a time. She used to bring me my meals in the morning and the evening, and often enough she’d stop to talk with me while I was eating. She was a very chatty girl and I was a talkative person myself. When she was about eighteen years of age I got so used to her that if her mother came with the food I would be worried for the rest of the day. Her face was as bright as a sunbeam, and her lazy, careless ways, big, free movements, and girlish chatter were pleasant to a man whose loneliness was only beginning to be apparent to him through her company. I’ve thought of it often since, and I suppose that’s how it began. She used to listen to all my opinions and she’d agree with them because she had none of her own yet. She was a good girl, but lazy in her mind and body; childish, in fact. Her talk was as involved as her actions: she always seemed to be sliding down mental bannisters; she thought in kinks and spoke in spasms, hopped mentally from one subject to another without the slightest difficulty, and could use a lot of language in saying nothing at all. I could see all that at the time, but I suppose I was too pleased with my own sharp business brains, and sick enough, although I did not know it, of my sharp-brained, business companions—dear Lord! I remember them well. It’s easy enough to have brains as they call it, but it is not so easy to have a little gaiety or carelessness or childishness or whatever it was she had. It is good, too, to feel superior to someone, even a girl.
 
 ===Chinese===
-“我在一户人家里住了许多年，房东家的小女儿就在那儿长大。她滑楼梯扶手滑得极好，弹钢琴弹得极糟。这两件事不知让我烦过多少回。早晚都是她给我送饭，常常我吃着，她就停下来陪我说话。她是个顶爱说话的姑娘，我自己又是个话多的人。到她十八岁上下，我被她惯得那样厉害，倘若哪天换了她母亲送饭来，我一整天都要心神不宁。她的脸亮得像一线阳光，她那懒散随意的做派、大方自在的动作、女孩子的叽叽喳喳，对一个正靠她的陪伴才初次看清自己孤独的人，是很受用的。这事我后来常想，我估摸事情就是这么开头的。她惯于听我发表各种见解，而且样样都赞同，因为她自己还没有见解。她是个好姑娘，只是脑子和身子都懒；说到底还是孩子气。她说话同她做事一样缠夹：她仿佛永远在往一道心里的扶手上出溜；她的念头打着弯，说话一惊一乍，心思从一件事跳到另一件事毫不费劲，说一大篇话可以什么也没说。这些我当时都看得见，可我估摸着，我太得意于自己那副精明的生意人头脑了，也实在受够了我那些精明的生意伙伴——虽说我当时并不知道——老天爷！他们我记得清清楚楚。有他们所谓的头脑并不难，难的是有她身上那一点快活、那一点满不在乎、那一点孩子气，随便叫它什么吧。比人高出一头的感觉也是好的，哪怕高的只是个姑娘。
+“我在一户人家里住了许多年，房东家的小女儿就在那儿长大。她滑楼梯扶手滑得极好，弹钢琴弹得极糟。这两件事不知让我烦过多少回。早晚都是她给我送饭，常常我吃着，她就停下来陪我说话。她是个顶爱说话的姑娘，我自己又是个话多的人。到她十八岁上下，我被她惯得那样厉害，倘若哪天换了她母亲送饭来，我一整天都要心神不宁。她的脸亮得像一线阳光，她那懒散随意的做派、大方自在的动作、女孩子的叽叽喳喳，对一个正靠她的陪伴才初次看清自己孤独的人，是很受用的。这事我后来常想，我估摸事情就是这么开头的。她惯于听我发表各种见解，而且样样都赞同，因为她自己还没有见解。她是个好姑娘，只是脑子和身子都懒；说到底还是孩子气。她说话同她做事一样缠夹：她仿佛永远在往一道心里的扶手上出溜；她的念头打着弯，说话一惊一乍，心思从一件事跳到另一件事毫不费劲，说一大篇话可以什么也没说。这些我当时都看得见，可我估摸着，我太得意于自己那副精明的生意人头脑了，也实在受够了我那些精明的生意伙伴——虽说我当时并不知道——老天爷！他们我记得清清楚楚。有他们所谓的头脑并不难，难的是有她身上那一点快活、那一点满不在乎、那一点孩子气，随便叫它什么吧。比人高出一头的感觉也是好的，哪怕高的只是个姑娘。”
 
 ===Original===
 “One day this thought came to me—‘It is time that I settled down.’ I don’t know where the idea came from; one hears it often enough and it always seems to apply to someone else, but I don’t know what brought it to roost with me. I was foolish, too: I bought ties and differently shaped collars, and took to creasing my trousers by folding them under the bed and lying on them all night—It never struck me that I was more than three times her age. I brought home sweets for her and she was delighted. She said she adored sweets, and she used to insist on my eating some of them with her; she liked to compare notes as to how they tasted while eating them. I used to get a toothache from them, but I bore with it although at that time I hated toothache almost as much as I hated sweets. Then I asked her to come out with me for a walk. She was willing enough and it was a novel experience for me. Indeed, it was rather exciting. We went out together often after that, and sometimes we’d meet people I knew, young men from my office or from other offices. I used to be shy when some of these people winked at me as they saluted. It was pleasant, too, telling the girl who they were, their business and their salaries: for there was little I didn’t know. I used to tell her of my own position in the office and what the chief said to me through the day. Sometimes we talked of the things that had appeared in the evening papers. A murder perhaps, some phase of a divorce case, the speech a political person had made, or the price of stock. She was interested in anything so long as it was talk. And her own share in the conversation was good to hear. Every lady that passed us had a hat that stirred her to the top of rapture or the other pinnacle of disgust. She told me what ladies were frights and what were ducks. Under her scampering tongue I began to learn something of humanity, even though she saw most people as delightfully funny clowns or superb, majestical princes, but I noticed that she never said a bad word of a man, although many of the men she looked after were ordinary enough. Until I went walking with her I never knew what a shop window was. A jeweller’s window especially: there were curious things in it. She told me how a tiara should be worn, and a pendant, and she explained the kind of studs I should wear myself; they were made of gold and had red stones in them; she showed me the ropes of pearl or diamonds that she thought would look pretty on herself: and one day she said that she liked me very much. I was pleased and excited that day, but I was a business man and I said very little in reply. I never liked a pig in a poke.
 
 ===Chinese===
-“一天，我心里冒出这么个念头——‘该安顿下来了。’这念头是打哪儿来的，我不知道；这种话人听得多了，听着总像是在说别人，可我不知道它怎么偏偏落到我头上住了窝。我人也蠢：买了领带和各式形状的领子，还学会把裤子叠好压在床垫底下，整夜躺在上面把它压出裤线来——我压根儿没想过，我的年纪是她的三倍还多。我给她带糖果回家，她高兴极了。她说她顶喜欢糖果，还总拉着我陪她一起吃；她爱一边吃一边比较味道。我常被糖吃出牙疼来，可我忍了，虽然那时候我恨牙疼差不多同恨糖果一样。后来我约她跟我一起出去散步。她相当乐意，这对我来说也是桩新鲜事。说实话，还挺叫人兴奋。打那以后我们常一起出门，有时会碰到我认识的人，我们公司的或别家公司的年轻人。这些人里有的向我行礼时朝我挤眼睛，我总要难为情。跟她讲讲这些人是谁、做什么营生、挣多少钱，也是乐事：因为几乎没有我不知道的。我惯于对她讲我在公司里的地位，讲主任白天对我说了些什么。有时我们聊聊晚报上登的事。也许是一桩凶杀案，离婚案的某个枝节，某位政客的演说，或者股票的行情。只要是有话可说，她对什么都感兴趣。她在谈话里的那一份也好听。走过的每一位太太，那顶帽子不是让她欢喜到顶点，就是让她厌恶到绝顶。她告诉我哪些太太是丑八怪，哪些是俏佳人。在她那蹦蹦跳跳的舌头底下，我开始懂了一点人情，虽说她看人多半不是顶好笑的小丑，就是气派非凡的王子；可我注意到，她从不说男人的坏话，尽管她打量过的许多男人平平无奇。跟她一起散步之前，我从来不知道橱窗是什么东西。珠宝店的橱窗尤其：里面净是稀奇玩意儿。她告诉我头冠该怎样戴，坠子该怎样配，还讲解我本人该用哪种袖扣；那是金的，镶着红石头；她指给我看那些她觉得戴在自己身上会好看的珍珠链子或钻石链子：有一天，她说她非常喜欢我。那天我又欢喜又激动，可我是个生意人，回答得极少。我从不买没看过的货。
+“一天，我心里冒出这么个念头——‘该安顿下来了。’这念头是打哪儿来的，我不知道；这种话人听得多了，听着总像是在说别人，可我不知道它怎么偏偏落到我头上住了窝。我人也蠢：买了领带和各式形状的领子，还学会把裤子叠好压在床垫底下，整夜躺在上面把它压出裤线来——我压根儿没想过，我的年纪是她的三倍还多。我给她带糖果回家，她高兴极了。她说她顶喜欢糖果，还总拉着我陪她一起吃；她爱一边吃一边比较味道。我常被糖吃出牙疼来，可我忍了，虽然那时候我恨牙疼差不多同恨糖果一样。后来我约她跟我一起出去散步。她相当乐意，这对我来说也是桩新鲜事。说实话，还挺叫人兴奋。打那以后我们常一起出门，有时会碰到我认识的人，我们公司的或别家公司的年轻人。这些人里有的向我行礼时朝我挤眼睛，我总要难为情。跟她讲讲这些人是谁、做什么营生、挣多少钱，也是乐事：因为几乎没有我不知道的。我惯于对她讲我在公司里的地位，讲主任白天对我说了些什么。有时我们聊聊晚报上登的事。也许是一桩凶杀案，离婚案的某个枝节，某位政客的演说，或者股票的行情。只要是有话可说，她对什么都感兴趣。她在谈话里的那一份也好听。走过的每一位太太，那顶帽子不是让她欢喜到顶点，就是让她厌恶到绝顶。她告诉我哪些太太是丑八怪，哪些是俏佳人。在她那蹦蹦跳跳的舌头底下，我开始懂了一点人情，虽说她看人多半不是顶好笑的小丑，就是气派非凡的王子；可我注意到，她从不说男人的坏话，尽管她打量过的许多男人平平无奇。跟她一起散步之前，我从来不知道橱窗是什么东西。珠宝店的橱窗尤其：里面净是稀奇玩意儿。她告诉我头冠该怎样戴，坠子该怎样配，还讲解我本人该用哪种袖扣；那是金的，镶着红石头；她指给我看那些她觉得戴在自己身上会好看的珍珠链子或钻石链子：有一天，她说她非常喜欢我。那天我又欢喜又激动，可我是个生意人，回答得极少。我从不买没看过的货。”
 
 ===Original===
 “She used to go out two nights in the week, Monday and Thursday, dressed in her best clothes. I didn’t know where she went, and I didn’t ask—I thought she visited an acquaintance, a girl friend or some such. The time went by and I made up my mind to ask her to marry me. I had watched her long enough and she was always kind and bright. I liked the way she smiled, and I liked her obedient, mannerly bearing. There was something else I liked, which I did not recognise then, something surrounding all her movements, a graciousness, a spaciousness: I did not analyse it; but I know now that it was her youth. I remember that when we were out together she walked slowly, but in the house she would leap up and down the stairs—she moved furiously, but I didn’t.
@@ -4838,15 +4842,15 @@ Another, a different, querulous kind of voice came from the silence—
 “One evening she dressed to go out as usual, and she called at my door to know had I everything I wanted. I said I had something to tell her when she came home, something important. She promised to come in early to hear it, and I laughed at her and she laughed back and went sliding down the bannisters. I don’t think I have had any reason to laugh since that night. A letter came for me after she had gone, and I knew by the shape and the handwriting that it was from the office. It puzzled me to think why I should be written to. I didn’t like opening it somehow.… It was my dismissal on account of advancing age, and it hoped for my future welfare politely enough. It was signed by the Senior. I didn’t grip it at first, and then I thought it was a hoax. For a long time I sat in my room with an empty mind. I was watching my mind: there were immense distances in it that drowsed and buzzed; large, soft movements seemed to be made in my mind, and although I was looking at the letter in my hand I was really trying to focus those great, swinging spaces in my brain, and my ears were listening for a movement of some kind. I can see back to that time plainly. I went walking up and down the room. There was a dull, subterranean anger in me. I remember muttering once or twice, ‘Shameful!’ and again I said, ‘Ridiculous!’ At the idea of age I looked at my face in the glass, but I was looking at my mind, and it seemed to go grey, there was a heaviness there also. I seemed to be peering from beneath a weight at something strange. I had a feeling that I had let go a grip which I had held tightly for a long time, and I had a feeling that the letting go was a grave disaster… that strange face in the glass! how wrinkled it was! there were only a few hairs on the head and they were grey ones. There was a constant twitching of the lips and the eyes were deep-set, little and dull. I left the glass and sat down by the window, looking out. I saw nothing in the street: I just looked into a blackness. My mind was as blank as the night and as soundless. There was a swirl outside the window, rain tossed by the wind; without noticing, I saw it, and my brain swung with the rain until it heaved in circles, and then a feeling of faintness awakened me to myself. I did not allow my mind to think, but now and again a word swooped from immense distances through my brain, swinging like a comet across a sky and jarring terribly when it struck: ‘Sacked’ was one word, ‘Old’ was another word.
 
 ===Chinese===
-“她每周有两个晚上出门，星期一和星期四，穿她最好的衣裳。我不知道她去哪儿，也没问——我以为她走访熟人，女朋友之类。日子过去，我打定主意向她求婚。我看她看得够久了，她总是那么和气、那么鲜亮。我喜欢她微笑的样子，喜欢她那听话、有礼的神态。还有一样我也喜欢，当时却认不出来，那是笼罩着她一举一动的一种东西，一种优雅，一种开阔：我没有去细想；可我现在知道了，那是她的青春。我记得我们一起出门时她走得慢悠悠的，可在屋里她会满楼梯蹦上蹦下——她动得飞快，我可不。
+“她每周有两个晚上出门，星期一和星期四，穿她最好的衣裳。我不知道她去哪儿，也没问——我以为她走访熟人，女朋友之类。日子过去，我打定主意向她求婚。我看她看得够久了，她总是那么和气、那么鲜亮。我喜欢她微笑的样子，喜欢她那听话、有礼的神态。还有一样我也喜欢，当时却认不出来，那是笼罩着她一举一动的一种东西，一种优雅，一种开阔：我没有去细想；可我现在知道了，那是她的青春。我记得我们一起出门时她走得慢悠悠的，可在屋里她会满楼梯蹦上蹦下——她动得飞快，我可不。”
 
-“一天傍晚，她像往常一样穿戴整齐要出门，到我门口问一声我还缺什么不缺。我说等她回来我有话要讲，要紧的话。她答应早些回来听，我笑话她，她也回笑我，随即顺着楼梯扶手滑了下去。打那天夜里起，我想我再没有为什么事笑过。她走后来了一封信，从信封的形状和笔迹我认出是公司来的。我想不明白为什么要写信给我，不知怎么也不想拆。……信上把我辞退了，理由是年事日高，还相当客气地祝愿我日后安好。落款是主管。起初我没抓住这层意思，随后又当它是个恶作剧。我在房间里枯坐了许久，脑子里空空的。我在看着自己的头脑：里面有大片大片的旷野，昏昏沉沉，嗡嗡作响；脑子里似乎有巨大的、绵软的动作在移动，我手里虽然捏着那封信，眼睛其实是在对焦脑中那些晃荡的大空场，耳朵在等某种动静。那时的光景我至今看得清清楚楚。我在屋里走来走去。我心里有一股沉闷的、地底下的怒火。我记得自己咕哝过一两回‘可耻！’又说过‘荒唐！’想到年纪，我照了照镜子里的这张脸，可我看的其实是我的头脑，它仿佛在变灰，那里头还有一股沉重。我像是正从一件重物底下窥看一样奇怪的东西。我有一种感觉：我松开了一只攥了许久的手，而这松手是一场大祸……镜子里那张奇怪的脸！皱纹何其多！头上只剩几根头发，还都是灰白的。嘴唇不住地抽动，眼睛深陷，又小又呆滞。我离开镜子，坐到窗边，朝外望。街上我什么也没看见：我只是望进一片漆黑。我的心同夜一样空白，一样无声。窗外一阵翻搅，是被风卷着的雨；我不觉看了它一眼，脑子便跟着雨晃荡起来，晃得直打转，随后一阵晕眩把我晃醒。我不许自己想事，可隔不了一会儿，就有一个词从极远极远的地方扑过我的脑子，像彗星扫过天空，落地时震得可怕：‘辞退’是一个词，‘老了’是另一个词。
+“一天傍晚，她像往常一样穿戴整齐要出门，到我门口问一声我还缺什么不缺。我说等她回来我有话要讲，要紧的话。她答应早些回来听，我笑话她，她也回笑我，随即顺着楼梯扶手滑了下去。打那天夜里起，我想我再没有为什么事笑过。她走后来了一封信，从信封的形状和笔迹我认出是公司来的。我想不明白为什么要写信给我，不知怎么也不想拆。……信上把我辞退了，理由是年事日高，还相当客气地祝愿我日后安好。落款是主管。起初我没抓住这层意思，随后又当它是个恶作剧。我在房间里枯坐了许久，脑子里空空的。我在看着自己的头脑：里面有大片大片的旷野，昏昏沉沉，嗡嗡作响；脑子里似乎有巨大的、绵软的动作在移动，我手里虽然捏着那封信，眼睛其实是在对焦脑中那些晃荡的大空场，耳朵在等某种动静。那时的光景我至今看得清清楚楚。我在屋里走来走去。我心里有一股沉闷的、地底下的怒火。我记得自己咕哝过一两回‘可耻！’又说过‘荒唐！’想到年纪，我照了照镜子里的这张脸，可我看的其实是我的头脑，它仿佛在变灰，那里头还有一股沉重。我像是正从一件重物底下窥看一样奇怪的东西。我有一种感觉：我松开了一只攥了许久的手，而这松手是一场大祸……镜子里那张奇怪的脸！皱纹何其多！头上只剩几根头发，还都是灰白的。嘴唇不住地抽动，眼睛深陷，又小又呆滞。我离开镜子，坐到窗边，朝外望。街上我什么也没看见：我只是望进一片漆黑。我的心同夜一样空白，一样无声。窗外一阵翻搅，是被风卷着的雨；我不觉看了它一眼，脑子便跟着雨晃荡起来，晃得直打转，随后一阵晕眩把我晃醒。我不许自己想事，可隔不了一会儿，就有一个词从极远极远的地方扑过我的脑子，像彗星扫过天空，落地时震得可怕：‘辞退’是一个词，‘老了’是另一个词。”
 
 ===Original===
 “I don’t know how long I sat watching the flight of these dreadful words and listening to their clanking impact, but a movement in the street aroused me. Two people, the girl and a young, slender man, were coming slowly up to the house. The rain was falling heavily, but they did not seem to mind it. There was a big puddle of water close to the kerb, and the girl, stepping daintily as a cat, went round this, but the young man stood for a moment beyond it. He raised both arms, clenched his fists, swung them, and jumped over the puddle. Then he and the girl stood looking at the water, apparently measuring the jump. I could see them plainly by a street lamp. They were bidding each other goodbye. The girl put her hand to his neck and settled the collar of his coat, and while her hand rested on him the young man suddenly and violently flung his arms about her and hugged her; then they kissed and moved apart. The man walked to the rain puddle and stood there with his face turned back laughing at her, and then he jumped straight into the middle of the puddle and began to dance up and down in it, the muddy water splashing up to his knees. She ran over to him crying ‘Stop, silly!’ When she came into the house, I bolted my door and I gave no answer to her knock.
 
 ===Chinese===
-“我坐着看这些可怕的字眼飞掠，听它们哐啷落地，不知坐了多久，街上一个动静惊醒了我。两个人，那姑娘和一个年轻瘦长的男人，正慢慢朝房子走来。雨下得很大，他们却满不在乎。路缘边有一大汪积水，姑娘像猫一样踮着脚尖绕了过去，那年轻人在水洼这边站了片刻。他举起双臂，攥紧拳头，抡了抡，跳过了水洼。然后他和姑娘站着端详那汪水，像在丈量这一跳。借着街灯，我看他们看得清清楚楚。他们在互相道别。姑娘把手伸到他颈边，替他理好外衣领子，她的手还搭在他身上，那年轻人突然猛烈地张开双臂抱住她，紧紧搂了她；随后他们接了吻，各自分开。那男人走到水洼边，回过头朝她笑着站定，然后径直跳进水洼正中央，在里头蹦上蹦下地跳起舞来，泥水溅到了膝盖。她朝他跑过去，喊着‘别闹啦，傻瓜！’她进屋来的时候，我闩上了自己的房门，她来敲门，我没有应声。
+“我坐着看这些可怕的字眼飞掠，听它们哐啷落地，不知坐了多久，街上一个动静惊醒了我。两个人，那姑娘和一个年轻瘦长的男人，正慢慢朝房子走来。雨下得很大，他们却满不在乎。路缘边有一大汪积水，姑娘像猫一样踮着脚尖绕了过去，那年轻人在水洼这边站了片刻。他举起双臂，攥紧拳头，抡了抡，跳过了水洼。然后他和姑娘站着端详那汪水，像在丈量这一跳。借着街灯，我看他们看得清清楚楚。他们在互相道别。姑娘把手伸到他颈边，替他理好外衣领子，她的手还搭在他身上，那年轻人突然猛烈地张开双臂抱住她，紧紧搂了她；随后他们接了吻，各自分开。那男人走到水洼边，回过头朝她笑着站定，然后径直跳进水洼正中央，在里头蹦上蹦下地跳起舞来，泥水溅到了膝盖。她朝他跑过去，喊着‘别闹啦，傻瓜！’她进屋来的时候，我闩上了自己的房门，她来敲门，我没有应声。”
 
 ===Original===
 “In a few months the money I had saved was spent. I couldn’t get any work, I was too old; they put it that they wanted a younger man. I couldn’t pay my rent. I went out into the world again, like a baby, an old baby in a new world. I stole food, food, food anywhere and everywhere. At first I was always caught. Often I was sent to gaol; sometimes I was let go; sometimes I was kicked; but I learned to live like a wolf at last. I am not often caught now when I steal food. But there is something happening every day, whether it is going to gaol or planning how to steal a hen or a loaf of bread. I find that it is a good life, much better than the one I lived for nearly sixty years, and I have time to think over every sort of thing.…”
@@ -4872,7 +4876,7 @@ This done she set about baking the three cakes against her journey to Angus Óg.
 ===Chinese===
 伊尼斯马格拉的瘦女人动怒的本事没有边际。她不是那类气量有限的造物——被一阵狂怒扫荡干净，风头过后便心平气和、满脸堆笑。她能把怒气贮藏进那些向每个灵魂敞开的永恒洞窟里；那些洞窟盛满狂暴与暴烈，直到有朝一日可以改贮智慧与爱；因为在生命的创始里，爱是万物的起点和终点。起初，爱像个欢笑的孩子，来在心的岩石与沙砾间细作劳碌，开出第一批通往内在的、永无尽头的大路；随后，它一日的工做完了，爱便飞走，被人遗忘。接踵而来的是仇恨的烈风，像巨人和地精一般在惊人的瓦砾间劳作，凿开岩石，铲平那些向内飞升的路；可等到那工程完结，爱将重新焕发光彩地归来，永远住在人的心里——那颗心就是永恒。
 
-瘦女人要着手用愤怒去救赎丈夫，先得行一场称作「宽恕敌人」的献祭来净化自己；她这么做了：她拥抱了戈特的矮妖们，当着太阳和风的面，赦免了他们对她丈夫犯下的罪。如此她才得以放开手脚，把恶意对准惩罚之邦，而宽恕那些个人——他们不过是顺从了地狱般环境的重压才行事，那重压便是罪。
+瘦女人要着手用愤怒去救赎丈夫，先得行一场称作“宽恕敌人”的献祭来净化自己；她这么做了：她拥抱了戈特的矮妖们，当着太阳和风的面，赦免了他们对她丈夫犯下的罪。如此她才得以放开手脚，把恶意对准惩罚之邦，而宽恕那些个人——他们不过是顺从了地狱般环境的重压才行事，那重压便是罪。
 
 这些办完，她着手烤三张饼，为她去安格斯·奥格那里的旅程做准备。
 
@@ -4884,13 +4888,13 @@ At first their movements were very careful, for they could not be quite sure tha
 ===Chinese===
 她烤饼的当儿，孩子们，谢默斯和布里吉德·贝格，溜进树林，去互相说说话，对这桩非同寻常的事惊叹一番。
 
-起初他们的举动小心翼翼，因为说不准警察们是真走了，还是埋伏在暗处，等着扑上来把他们抓去关起来。「谋杀」这个词他们几乎从没听过，它本就生僻，又因为父亲同这个词沾了边，愈发显得古怪。这是个可怕的字眼，父亲那难以想象的牵连又把这份可怕放大了。他做了什么？他的举动和习惯他们熟悉得几乎平常无奇，然而这里头有一件黑暗的事，他是其中的一方，它像闪电一样在他们面前一掠而过，可怕而抓不住。他们明白这事同另外那一对父母有关——他们的尸身就是从灶台石底下刨出来的——可他们知道哲学家在那件事里什么也没做；于是他们只觉得，谋杀是一桩可怕的、玄秘的事，全然超出他们心灵的视野。
+起初他们的举动小心翼翼，因为说不准警察们是真走了，还是埋伏在暗处，等着扑上来把他们抓去关起来。“谋杀”这个词他们几乎从没听过，它本就生僻，又因为父亲同这个词沾了边，愈发显得古怪。这是个可怕的字眼，父亲那难以想象的牵连又把这份可怕放大了。他做了什么？他的举动和习惯他们熟悉得几乎平常无奇，然而这里头有一件黑暗的事，他是其中的一方，它像闪电一样在他们面前一掠而过，可怕而抓不住。他们明白这事同另外那一对父母有关——他们的尸身就是从灶台石底下刨出来的——可他们知道哲学家在那件事里什么也没做；于是他们只觉得，谋杀是一桩可怕的、玄秘的事，全然超出他们心灵的视野。
 
 ===Original===
 No one jumped out on them from behind the trees, so in a little time their confidence returned and they walked less carefully. When they reached the edge of the pine wood the brilliant sunshine invited them to go farther, and after a little hesitation they did so. The good spaces and the sweet air dissipated their melancholy thoughts, and very soon they were racing each other to this point and to that. Their wayward flights had carried them in the direction of Meehawl MacMurrachu’s cottage, and here, breathlessly, they threw themselves under a small tree to rest. It was a thorn bush, and as they sat beneath it the cessation of movement gave them opportunity to again consider the terrible position of their father. With children thought cannot be separated from action for very long. They think as much with their hands as with their heads. They have to do the thing they speak of in order to visualise the idea, and, consequently, Seumas Beg was soon reconstructing the earlier visit of the policemen to their house in grand pantomime. The ground beneath the thorn bush became the hearthstone of their cottage; he and Brigid became four policemen, and in a moment he was digging furiously with a broad piece of wood to find the two hidden bodies. He had digged for only a few minutes when the piece of wood struck against something hard. A very little time sufficed to throw the soil off this, and their delight was great when they unearthed a beautiful little earthen crock filled to the brim with shining, yellow dust. When they lifted this they were astonished at its great weight. They played for a long time with it, letting the heavy, yellow shower slip through their fingers and watching it glisten in the sunshine. After they tired of this they decided to bring the crock home, but by the time they reached the Gort na Cloca Mora they were so tired that they could not carry it any farther, and they decided to leave it with their friends the Leprecauns. Seumas Beg gave the taps on the tree trunk which they had learned, and in a moment the Leprecaun whom they knew came up.
 
 ===Chinese===
-没有人从树后朝他们扑出来，不多时他们的胆气回来了，脚步也不那么小心了。走到松林边上，明晃晃的阳光邀他们再往前去，略一踌躇，他们照办了。开阔的天地和甜美的空气驱散了心头的愁绪，很快他们就你追我赶，跑东跑西。他们信脚乱飞，一路朝米霍尔·麦克穆拉赫的茅屋方向去了；到了那里，他们气喘吁吁，瘫倒在一棵小树下歇息。那是一丛荆棘，坐在树底下，动作一停，他们又想起父亲的可怕处境来。小孩子家的思想同行动分不开多久，他们用手思考同用脑袋思考一样多，非把说到的事做出来，才能看清那个念头。于是谢默斯·贝格很快便用一场盛大的哑剧，重演起警察先前到访他们家的那一幕。荆棘丛底下的地面成了他们小屋的灶台石；他和布里吉德扮作四个警察，转眼间他正抡着一块宽木板拼命地刨，要把那两具藏着的尸身挖出来。他刨了没几分钟，木板磕在什么硬东西上。不多一会儿土就扒开了，他们刨出一只漂亮的小陶罐，满满当当盛着发亮的黄色粉末，两人的欢喜可想而知。把它抬起来时，那沉甸甸的分量叫他们吃了一惊。他们玩了它好久，让那沉甸甸的黄色流沙从指缝里漏下去，看它在阳光里闪闪发亮。玩腻了，他们决定把罐子搬回家，可走到戈特纳克洛卡莫拉，他们已经累得再抱不动了，便决定把它寄放在朋友矮妖们那里。谢默斯·贝格敲响了他们学会的那几下树干，转眼间他们认得的那个矮妖就上来了。
+没有人从树后朝他们扑出来，不多时他们的胆气回来了，脚步也不那么小心了。走到松林边上，明晃晃的阳光邀他们再往前去，略一踌躇，他们照办了。开阔的天地和甜美的空气驱散了心头的愁绪，很快他们就你追我赶，跑东跑西。他们信脚乱飞，一路朝米霍尔·麦克穆拉赫的茅屋方向去了；到了那里，他们气喘吁吁，瘫倒在一棵小树下歇息。那是一丛山楂，坐在树底下，动作一停，他们又想起父亲的可怕处境来。小孩子家的思想同行动分不开多久，他们用手思考同用脑袋思考一样多，非把说到的事做出来，才能看清那个念头。于是谢默斯·贝格很快便用一场盛大的哑剧，重演起警察先前到访他们家的那一幕。山楂丛底下的地面成了他们小屋的灶台石；他和布里吉德扮作四个警察，转眼间他正抡着一块宽木板拼命地刨，要把那两具藏着的尸身挖出来。他刨了没几分钟，木板磕在什么硬东西上。不多一会儿土就扒开了，他们刨出一只漂亮的小陶罐，满满当当盛着发亮的黄色粉末，两人的欢喜可想而知。把它抬起来时，那沉甸甸的分量叫他们吃了一惊。他们玩了它好久，让那沉甸甸的黄色流沙从指缝里漏下去，看它在阳光里闪闪发亮。玩腻了，他们决定把罐子搬回家，可走到戈特纳克洛卡莫拉，他们已经累得再抱不动了，便决定把它寄放在朋友矮妖们那里。谢默斯·贝格敲响了他们学会的那几下树干，转眼间他们认得的那个矮妖就上来了。
 
 ===Original===
 “We have brought this, sir,” said Seumas. But he got no further, for the instant the Leprecaun saw the crock he threw his arms around it and wept in so loud a voice that his comrades swarmed up to see what had happened to him, and they added their laughter and tears to his, to which chorus the children subjoined their sympathetic clamour, so that a noise of great complexity rang through all the Gort.
@@ -4930,7 +4934,7 @@ While they rested the Thin Woman advised the children on many important matters.
 She taught that a man must hate all women before he is able to love a woman, but that he is at liberty, or rather he is under express command, to love all men because they are of his kind. Women also should love all other women as themselves, and they should hate all men but one man only, and him they should seek to turn into a woman, because women, by the order of their beings, must be either tyrants or slaves, and it is better they should be tyrants than slaves. She explained that between men and women there exists a state of unremitting warfare, and that the endeavour of each sex is to bring the other to subjection; but that women are possessed by a demon called Pity which severely handicaps their battle and perpetually gives victory to the male, who is thus constantly rescued on the very ridges of defeat. She said to Seumas that his fatal day would dawn when he loved a woman, because he would sacrifice his destiny to her caprice, and she begged him for love of her to beware of all that twisty sex. To Brigid she revealed that a woman’s terrible day is upon her when she knows that a man loves her, for a man in love submits only to a woman, a partial, individual and temporary submission, but a woman who is loved surrenders more fully to the very god of love himself, and so she becomes a slave, and is not alone deprived of her personal liberty, but is even infected in her mental processes by this crafty obsession. The fates work for man, and therefore, she averred, woman must be victorious, for those who dare to war against the gods are already assured of victory: this being the law of life, that only the weak shall conquer. The limit of strength is petrifaction and immobility, but there is no limit to weakness, and cunning or fluidity is its counsellor. For these reasons, and in order that life might not cease, women should seek to turn their husbands into women; then they would be tyrants and their husbands would be slaves, and life would be renewed for a further period.
 
 ===Chinese===
-她教导说：男人必得先恨尽天下女人，才能去爱一个女人；但他尽可以——不，他是奉了明令——去爱所有的男人，因为男人是他的同类。女人也当爱一切别的女人如同爱自己；她们当恨所有的男人，只除一个男人，而且该设法把这一个也改造成女人；因为女人照她们天性的次序，不做暴君就得做奴隶，而做暴君总比做奴隶强。她讲解说，男女之间存在一场不停歇的战争，双方都力求降服对方；可女人身上缠着一个叫「怜悯」的恶魔，这恶魔大大拖累她们的战事，屡屡把胜利拱手让给男人，使男人在败局的山脊上屡屡获救。她对谢默斯说，他的凶日会在他爱上一个女人那天破晓，因为他将把自己的命运牺牲给她的任性；她求他看在她的爱的分上，提防那整个拧巴的性别。她对布里吉德透露：女人的凶日临头，是在她知道有个男人爱她的那一刻；因为恋爱中的男人只对一个女人屈服，那是一种局部的、个别的、暂时的屈服；而被爱的女人却把自己更彻底地交给了爱神本尊，于是她成了奴隶，不但丧失人身自由，连她的思维都要染上这门狡黠执念的病。命运为男人效力，因此，她断言，女人必得胜利，因为凡敢同诸神开战的，胜利已在握——这便是生命的法则：唯弱者制胜。强到尽头是僵化与不动，弱却没有尽头，机巧与流动是它的军师。为着这些缘故，也为着生命不至于断绝，女人应设法把丈夫改造成女人；那时她们做暴君，丈夫做奴隶，生命便又续上一程。
+她教导说：男人必得先恨尽天下女人，才能去爱一个女人；但他尽可以——不，他是奉了明令——去爱所有的男人，因为男人是他的同类。女人也当爱一切别的女人如同爱自己；她们当恨所有的男人，只除一个男人，而且该设法把这一个也改造成女人；因为女人照她们天性的次序，不做暴君就得做奴隶，而做暴君总比做奴隶强。她讲解说，男女之间存在一场不停歇的战争，双方都力求降服对方；可女人身上缠着一个叫“怜悯”的恶魔，这恶魔大大拖累她们的战事，屡屡把胜利拱手让给男人，使男人在败局的山脊上屡屡获救。她对谢默斯说，他的凶日会在他爱上一个女人那天破晓，因为他将把自己的命运牺牲给她的任性；她求他看在她的爱的分上，提防那整个拧巴的性别。她对布里吉德透露：女人的凶日临头，是在她知道有个男人爱她的那一刻；因为恋爱中的男人只对一个女人屈服，那是一种局部的、个别的、暂时的屈服；而被爱的女人却把自己更彻底地交给了爱神本尊，于是她成了奴隶，不但丧失人身自由，连她的思维都要染上这门狡黠执念的病。命运为男人效力，因此，她断言，女人必得胜利，因为凡敢同诸神开战的，胜利已在握——这便是生命的法则：唯弱者制胜。强到尽头是僵化与不动，弱却没有尽头，机巧与流动是它的军师。为着这些缘故，也为着生命不至于断绝，女人应设法把丈夫改造成女人；那时她们做暴君，丈夫做奴隶，生命便又续上一程。
 
 ===Original===
 As the Thin Woman proceeded with this lesson it became at last so extremely complicated that she was brought to a stand by the knots, so she decided to resume their journey and disentangle her argument when the weather became cooler.
@@ -5050,7 +5054,7 @@ So they became cows and ate a few blades of grass, but they found that when they
 
 “咱们做牛吧，”谢默斯答道，“那样兴许就知道了。”
 
-于是他们做了牛，吃了几片草叶，可他们发觉，做牛的时候，除了「哞」什么也不想说；他们便断定，牛除了「哞」也不想说别的，进而又饶有兴致地想到：兴许旁的话本来也不值一说。
+于是他们做了牛，吃了几片草叶，可他们发觉，做牛的时候，除了“哞”什么也不想说；他们便断定，牛除了“哞”也不想说别的，进而又饶有兴致地想到：兴许旁的话本来也不值一说。
 
 ===Original===
 A long, thin, yellow-coloured fly was going in that direction on a journey, and he stopped to rest himself on the cow’s nose.
@@ -5122,7 +5126,7 @@ As the travellers walked on, their eyes, flinching from the darkness, rested joy
 “It is not known,” said she, “that the fairies seldom dance for joy, but for sadness that they have been expelled from the sweet dawn, and therefore their midnight revels are only ceremonies to remind them of their happy state in the morning of the world before thoughtful curiosity and self-righteous moralities drove them from the kind face of the sun to the dark exile of midnight. It is strange that we may not be angry while looking on the moon. Indeed, no mere appetite or passion of any kind dare become imperative in the presence of the Shining One; and this, in a more limited degree, is true also of every form of beauty; for there is something in an absolute beauty to chide away the desires of materiality and yet to dissolve the spirit in ecstasies of fear and sadness. Beauty has no liking for Thought, but will send terror and sorrow on those who look upon her with intelligent eyes. We may neither be angry nor gay in the presence of the moon, nor may we dare to think in her bailiwick, or the Jealous One will surely afflict us. I think that she is not benevolent but malign, and that her mildness is a cloak for many shy infamies. I think that beauty tends to become frightful as it becomes perfect, and that, if we could see it comprehendingly, the extreme of beauty is a desolating hideousness, and that the name of ultimate, absolute beauty is Madness. Therefore men should seek loveliness rather than beauty, and so they would always have a friend to go beside them, to understand and to comfort them, for that is the business of loveliness: but the business of beauty—there is no person at all knows what that is. Beauty is the extreme which has not yet swung to and become merged in its opposite. The poets have sung of this beauty and the philosophers have prophesied of it, thinking that the beauty which passes all understanding is also the peace which passeth understanding; but I think that whatever passes understanding, which is imagination, is terrible, standing aloof from humanity and from kindness, and that this is the sin against the Holy Ghost, the great Artist. An isolated perfection is a symbol of terror and pride, and it is followed only by the head of man, but the heart winces from it aghast, cleaving to that loveliness which is modesty and righteousness. Every extreme is bad, in order that it may swing to and fertilize its equally horrible opposite.”
 
 ===Chinese===
-“世人不知道，”她说，“仙灵们很少为欢乐而舞，他们是为悲伤而舞——悲伤自己被逐出了甜美的黎明；所以他们午夜的欢宴不过是仪式，提醒他们记起在世界之晨的幸福光景，那时多思的好奇和自义的道德还没把他们从太阳的慈脸上赶到午夜的黑暗流放地。望月时人竟发不出怒，这很奇怪。确实，在『光辉者』面前，任何单纯的食欲或情欲都不敢称王；这一点，在较窄的程度上，对一切形式的美都成立；因为绝对的美里有种东西，能呵退物质的欲望，却又让精神消融于恐惧与忧伤的狂喜。美不喜欢思想，却要把恐怖与哀愁降给那些用智识的眼睛看她的人。在月亮面前，我们不能怒，也不能欢，在她的辖境里我们更不敢思想，不然『嫉妒者』必定降罚于我们。我想她并不仁慈，而是恶毒，她的温婉是一袭斗篷，底下遮着许多羞怯的恶行。我想，美越趋完美便越趋骇人，倘若我们能全面地看见它，美的极致便是一种荒凉的狰狞，而那至终的、绝对的美，名字叫疯狂。所以人应该求可爱而不是求美，那样他就永远有个朋友走在身边，懂得他、安慰他，因为那正是可爱的本务：而美的本务——压根儿没有人知道那是什么。美是尚未摆荡过去、尚未并入其对立面的那个极端。诗人们歌颂过这种美，哲学家们预言过它，以为那超越一切理解的美也就是超越理解的安宁；可我想，凡是超越理解的，也就是想象，都是可怕的，它远离人群与仁慈，而这便是得罪圣灵——那位伟大的艺术家——的罪。一种孤立的完美是恐怖与骄傲的象征，跟从它的只有人的头颅，心却畏缩着避开它，惊骇地依偎那谦逊而正义的可爱。一切极端都是坏的，为的是好摆荡过去，给它同样可怕的对立面授粉。”
+“世人不知道，”她说，“仙灵们很少为欢乐而舞，他们是为悲伤而舞——悲伤自己被逐出了甜美的黎明；所以他们午夜的欢宴不过是仪式，提醒他们记起在世界之晨的幸福光景，那时多思的好奇和自义的道德还没把他们从太阳的慈脸上赶到午夜的黑暗流放地。望月时人竟发不出怒，这很奇怪。确实，在‘光辉者’面前，任何单纯的食欲或情欲都不敢称王；这一点，在较窄的程度上，对一切形式的美都成立；因为绝对的美里有种东西，能呵退物质的欲望，却又让精神消融于恐惧与忧伤的狂喜。美不喜欢思想，却要把恐怖与哀愁降给那些用智识的眼睛看她的人。在月亮面前，我们不能怒，也不能欢，在她的辖境里我们更不敢思想，不然‘嫉妒者’必定降罚于我们。我想她并不仁慈，而是恶毒，她的温婉是一袭斗篷，底下遮着许多羞怯的恶行。我想，美越趋完美便越趋骇人，倘若我们能全面地看见它，美的极致便是一种荒凉的狰狞，而那至终的、绝对的美，名字叫疯狂。所以人应该求可爱而不是求美，那样他就永远有个朋友走在身边，懂得他、安慰他，因为那正是可爱的本务：而美的本务——压根儿没有人知道那是什么。美是尚未摆荡过去、尚未并入其对立面的那个极端。诗人们歌颂过这种美，哲学家们预言过它，以为那超越一切理解的美也就是超越理解的安宁；可我想，凡是超越理解的，也就是想象，都是可怕的，它远离人群与仁慈，而这便是得罪圣灵——那位伟大的艺术家——的罪。一种孤立的完美是恐怖与骄傲的象征，跟从它的只有人的头颅，心却畏缩着避开它，惊骇地依偎那谦逊而正义的可爱。一切极端都是坏的，为的是好摆荡过去，给它同样可怕的对立面授粉。”
 
 ===Original===
 Thus, speaking more to herself than to the children, the Thin Woman beguiled the way. The moon had brightened as she spoke, and on either side of the path, wherever there was a tree or a rise in the ground, a black shadow was crouching tensely watchful, seeming as if it might spring into terrible life at a bound. Of these shadows the children became so fearful that the Thin Woman forsook the path and adventured on the open hillside, so that in a short time the road was left behind and around them stretched the quiet slopes in the full shining of the moon.
@@ -5200,7 +5204,7 @@ During this conversation the other great figures had leaned forward listening in
 
 “既然，”她答道，“你们是绝对者，超乎一切小器之上，就不能也超乎我之上，容我安安静静赶我去达格达的路吗！”
 
-“我们是一切人性所欲的，”他说，“我们也欲一切人性。或小或大，没有一样东西遭我们不朽的胃口嫌弃。就连绝对者，越过『欲望』也不合法；欲望是上帝鲜活的气息，在他的造物里吐纳，任何完美都框不住它，也压不倒它。”
+“我们是一切人性所欲的，”他说，“我们也欲一切人性。或小或大，没有一样东西遭我们不朽的胃口嫌弃。就连绝对者，越过‘欲望’也不合法；欲望是上帝鲜活的气息，在他的造物里吐纳，任何完美都框不住它，也压不倒它。”
 
 这场对话里，另外两个巨大的身影一直前倾着身子凝神细听，一言不发。瘦女人觉得出，孩子们像两只吓坏了的小鸟，紧紧地、悄悄地贴在她两侧。
 
@@ -5354,9 +5358,9 @@ There came Bove Derg, the Fiery, seldom seen, and his harper the son of Trogáin
 And one came also to whom the hosts shouted with mighty love, even the Serene One, Dana, the Mother of the gods, steadfast forever. Her breath is on the morning, her smile is summer. From her hand the birds of the air take their food. The mild ox is her friend, and the wolf trots by her friendly side; at her voice the daisy peeps from her cave and the nettle couches his lance. The rose arrays herself in innocence, scattering abroad her sweetness with the dew, and the oak tree laughs to her in the air. Thou beautiful! the lambs follow thy footsteps, they crop thy bounty in the meadows and are not thwarted: the weary men cling to thy bosom everlasting. Through thee all actions and the deeds of men, through thee all voices come to us, even the Divine Promise and the breath of the Almighty from afar laden with goodness.
 
 ===Chinese===
-来了博夫·德格，「炽烈者」，难得一见，还有他的竖琴手特罗甘之子，那琴音能医病，能让愁苦的心欢畅；来了罗奇·马克·埃拉坦；来了达格达·莫尔，群星之父，和他的女儿，从克鲁阿坎山洞来的那一位；来了拉格里的克雷德·马克·艾德，和大诗人奥拉夫之子卡斯·科拉赫；马纳南·马克·利尔从他浩瀚的水域赶来，喊声比风还大，带着他的女儿们——克莉奥娜、艾薇和金发的伊坦；来了科尔、克赫特和马克·格雷纳——犁、榛子与太阳——带着他们的妻子，她们的名字没有被人忘却：班芭、福德娜和爱琳，荣光的名字。充满神秘智慧的长手卢格也没有缺席，他的父亲已向图兰之子们报了痛快的仇——这些人和他们的族众。
+来了博夫·德格，“炽烈者”，难得一见，还有他的竖琴手特罗甘之子，那琴音能医病，能让愁苦的心欢畅；来了罗奇·马克·埃拉坦；来了达格达·莫尔，群星之父，和他的女儿，从克鲁阿坎山洞来的那一位；来了拉格里的克雷德·马克·艾德，和大诗人奥拉夫之子卡斯·科拉赫；马纳南·马克·利尔从他浩瀚的水域赶来，喊声比风还大，带着他的女儿们——克莉奥娜、艾薇和金发的伊坦；来了科尔、克赫特和马克·格雷纳——犁、榛子与太阳——带着他们的妻子，她们的名字没有被人忘却：班芭、福德娜和爱琳，荣光的名字。充满神秘智慧的长手卢格也没有缺席，他曾为父亲向图兰之子们报了惨痛的仇——这些人和他们的族众。
 
-还来了一位，众族众怀着大爱向他欢呼，就是那安详者，达娜，众神之母，永远坚定。她的呼吸在清晨，她的微笑是夏天。空中的飞鸟从她手里得食。温驯的牛是她的朋友，狼也小跑在她友好的身旁；她一开口，雏菊便从洞穴里探头，荨麻便收起它的长枪。玫瑰穿起她的纯真，随露水四散她的芬芳，橡树在空中向她欢笑。美丽的你啊！羊羔跟从你的脚步，在草地上啃食你的恩赐，不受拦阻；疲乏的人依偎你永恒的胸怀。藉着你，人间一切行动一切作为来到我们这里；藉着你，一切声音来到我们这里，那神圣的许诺，和那自远方载满恩慈而来的全能者的气息。
+还来了一位，众族怀着大爱向她欢呼，就是那安详者，达娜，众神之母，永远坚定。她的呼吸在清晨，她的微笑是夏天。空中的飞鸟从她手里得食。温驯的牛是她的朋友，狼也小跑在她友好的身旁；她一开口，雏菊便从洞穴里探头，荨麻便收起它的长枪。玫瑰穿起她的纯真，随露水四散她的芬芳，橡树在空中向她欢笑。美丽的你啊！羊羔跟从你的脚步，在草地上啃食你的恩赐，不受拦阻；疲乏的人依偎你永恒的胸怀。藉着你，人间一切行动一切作为来到我们这里；藉着你，一切声音来到我们这里，那神圣的许诺，和那自远方载满恩慈而来的全能者的气息。
 
 ===Original===
 With wonder, with delight, the daughter of Murrachu watched the hosting of the Shee. Sometimes her eyes were dazzled as a jewelled forehead blazed in the sun, or a shoulder-torque of broad gold flamed like a torch. On fair hair and dark the sun gleamed: white arms tossed and glanced a moment and sank and reappeared. The eyes of those who did not hesitate nor compute looked into her eyes, not appraising, not questioning, but mild and unafraid. The voices of free people spoke in her ears and the laughter of happy hearts, unthoughtful of sin or shame, released from the hard bondage of selfhood. For these people, though many, were one. Each spoke to the other as to himself, without reservation or subterfuge. They moved freely each in his personal whim, and they moved also with the unity of one being: for when they shouted to the Mother of the gods they shouted with one voice, and they bowed to her as one man bows. Through the many minds there went also one mind, correcting, commanding, so that in a moment the interchangeable and fluid became locked, and organic with a simultaneous understanding, a collective action—which was freedom.

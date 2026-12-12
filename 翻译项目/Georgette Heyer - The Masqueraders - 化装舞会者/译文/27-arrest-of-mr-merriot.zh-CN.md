@@ -12,15 +12,16 @@ It cost her something to stand out so resolutely against him; for all her calm s
 She stood still before him, a slim figure in dove-gray velvet, one hand fingering the black ribbon that held her quizzing-glass, and her tranquil eyes resting on his face. Even though he was angry with her for her obstinacy he could find it in him to admire the firm set of her mouth, and the clean-cut determination of her chin. She had spirit, this girl, in the man’s clothes, and with the man’s brain. Ay, and she had courage too, and a calmness of demeanour that pleased. No hysterics there; no sentimentalism; no wavering that one could see. Bravery! He warmed to the thought of it. She made nothing of this masquerade; she had faith in herself, and for all the restfulness that characterized her, that slow speech, and the slow smile she had, the wits of her were quick, and marvellously resourceful. She would fleece the wolf at cards, flash a sword out on a party of Mohocks, and stand by with a cool head while her brother fought a grim duel. She could even contemplate a duel on her own account without outward flinching.
 
 ===Chinese===
+
 洛斯托夫特夫人（My Lady Lowestoft）说话算话：她把宾客们径直载到里士满（Richmond）的宅子里，为免有人觉得这般避居形迹可疑，还在那儿大张旗鼓办了一场盛大的舞会。伦敦全城人士悉数到场，连巴勒姆勋爵（Lord Barham）也来了——他一身银色织锦，华彩逼人得叫人睁不开眼，神情又慈和得不得了。安东尼·范肖爵士（Sir Anthony Fanshawe）也在场。他同梅里奥特小姐（Miss Merriot）跳了好几支舞，莫利纽克斯先生（Mr. Molyneux）便倾向于认为，这一向是良缘天成的路数。与他持同见的人着实不少：普鲁登丝（Prudence）就对罗宾（Robin）说，自己都快生出妒意了。
 
-当晚她同那位魁梧的绅士小小地角力了一场意志：他既已允诺去探望妹妹，便想带普鲁登丝同去。她却死活不肯；她自己也是有些主意的，那一声「不」字出口，能斩钉截铁得很。
+当晚她同那位大块头绅士小小地角力了一场意志：他既已允诺去探望妹妹，便想带普鲁登丝同去。她却死活不肯；她自己也是有些主意的，那一声「不」字出口，能斩钉截铁得很。
 
 说实在的，她并不怎么愿意以眼下这副装束去拜见恩德比夫人（Lady Enderby）。安东尼爵士多少猜到了几分，便把他妹妹描画得叫人安心。他说，她是个随和通透的人，全不把世俗成规放在眼里。可普鲁登丝仍执意回绝。随安东尼爵士下汉普郡（Hampshire），便意味着她须当即嫁给他；她想先看看那位老先生的诉求有何结果。对安东尼爵士，得防着他自己这一层。
 
 这样决绝地与他相抗，她不是不付代价的；她表面上镇定，心里却烦乱难安，待安东尼爵士不再相逼，她眼中不觉露出怅惘之色。他脸上那副神情，她从前见过一两回；她记得打一开始自己还对罗宾说过，决不愿与这个人作对。可不是么，千真万确，他是个难以抗衡的人。但人终归有自己的骄傲。老天，一份情爱若竟巴望看着这位绅士被拽下来，娶个女冒险家回家，那这份情爱也未免太廉价了。他那位妹妹对他的婚事，多半还打着些他不知情的算盘。巴勒姆勋爵的女儿倒还过得去；一个冒名顶替者的女儿，那可就大大不妙了。
 
-她静静立在他面前，一身鸽灰色天鹅绒，身形颀长，一手摩挲着悬单片眼镜的黑缎带，一双沉静的眼睛凝在他脸上。纵然他正为她的执拗着恼，也仍不禁暗自赏识她那抿得坚决的唇，和下颌透出的干净利落的决断。这姑娘有胆魄，穿着男人的衣裳，配着男人的头脑。是啊，她还有勇气，还有一副令人惬意的沉静气度。没有歇斯底里，没有伤感滥情，也瞧不见半分摇摆。勇敢！想到这个，他心头便热了起来。这场化装戏她全没放在心上；她对自己有信心，而且别看她一派闲适作派——说话慢条斯理，笑容也是缓缓绽开——她的头脑却快得很，且足智多谋得惊人。她能在牌桌上把那匹狼剪个精光，能拔剑扑向一伙摩霍克匪徒（Mohocks），还能在兄长拼一场恶斗时在一旁沉着照应。乃至自己身涉决斗，她也能面不改色，从容掂量。
+她静静立在他面前，一身鸽灰色天鹅绒，身形颀长，一手摩挲着悬单片眼镜的黑缎带，一双沉静的眼睛凝在他脸上。纵然他正为她的执拗着恼，也仍不禁暗自赏识她那抿得坚决的唇，和下颌透出的干净利落的决断。这姑娘有胆魄，穿着男人的衣裳，配着男人的头脑。是啊，她还有勇气，还有一副令人惬意的沉静气度。没有歇斯底里，没有伤感滥情，也瞧不见半分摇摆。勇敢！想到这个，他心头便热了起来。这场化装戏她全没放在心上；她对自己有信心，而且别看她一派闲适作派——说话慢条斯理，笑容也是缓缓绽开——她的头脑却快得很，且足智多谋得惊人。她能在牌桌上把那匹狼剪个精光，能拔剑扑向一伙摩霍克匪徒（Mohocks），还能在弟弟拼一场恶斗时在一旁沉着照应。乃至自己身涉决斗，她也能面不改色，从容掂量。
 
 ===Original===
 Involuntarily Sir Anthony’s face softened. “My dear, I hate to leave you here,” he said.
@@ -36,6 +37,7 @@ There was a momentary tightening of the mouth. “If that tiresome old gentleman
 Came the deep twinkle. “Oh, I know, sir! You would say to the devil with him. We often do.”
 
 ===Chinese===
+
 安东尼爵士的脸不由得柔和下来。「亲爱的，我舍不得把你留在这儿。」他说。
 
 笑意悄悄爬回那双灰眼睛里。「我还当你在生我的气呢，托尼（Tony）。」
@@ -46,7 +48,7 @@ Came the deep twinkle. “Oh, I know, sir! You would say to the devil with him. 
 
 他的唇倏地一抿。「倘若那个恼人的老先生不是你父亲，普鲁——」
 
-他眼底深处又漾起那点亮光。「哦，我知道，爵士！您是想说，让他见鬼去吧。我们父女俩常这么说。」
+她眼底深处又漾起那点亮光。「哦，我知道，爵士！您是想说，让他见鬼去吧。我们姐弟俩常这么说。」
 
 ===Original===
 He laughed. “You’re a disrespectful couple. I believe I’ll postpone my visit to Hampshire.”
@@ -62,7 +64,8 @@ He laughed. “You’re a disrespectful couple. I believe I’ll postpone my vis
 She had few feminine evasions at her command, few subtleties. “To say truth, sir, you shake my resolution.”
 
 ===Chinese===
-他笑了。「你们这对父女，可真没大没小。我看，我还是把汉普郡之行往后挪一挪吧。」
+
+他笑了。「你们这对姐弟，可真没大没小。我看，我还是把汉普郡之行往后挪一挪吧。」
 
 「托尼，你若想讨我欢心，就照原定的计划动身。」
 

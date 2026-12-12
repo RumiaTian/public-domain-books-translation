@@ -754,6 +754,7 @@ Still silence. Mrs. Waddington was convinced. She crossed the threshold and sta
 It was the smell of soup.
 
 ===Chinese===
+
 回应她的唯有更深的沉默。沃丁顿夫人使出了终极一招。
 
 “我想把那张十美元钞票还给你。”
@@ -761,8 +762,6 @@ It was the smell of soup.
 仍是沉默。沃丁顿夫人这才信了。她跨过门槛，开始沿着墙壁摸索电灯开关。就在这时，有什么东西穿过悸动的黑暗向她袭来。
 
 那是汤的气味。
-
----
 
 ===Original===
 Mrs. Waddington stiffened like a pointing dog. Although when sitting in the vestibule of the Ritz-Carlton with Lord Hunstanton she had apparently been impervious to the fragrant scents which had so deeply affected his lordship, she was human. It was long past the hour at which she usually dined, and in the matter of sustenance she was a woman of regular habits. Already, while standing on the roof, she had been aware of certain pangs, and now she realised beyond all possibility of doubt that she was hungry. She quivered from head to foot. The smell of that soup seemed to call to the deeps of her being like the voice of an old, old love.
@@ -892,11 +891,12 @@ This sight gave her pause. In fact, to be accurate, it froze her stiff. Nor was 
 The instinct for self-preservation not only sharpens the wits, but at the same time dulls the moral sensibility. It was so with Mrs. Waddington now. Her quickened intelligence perceived in a flash that if she climbed in through the window outside which she was now standing she would be safe from scrutiny: and her blunted moral sense refused to consider the fact that such an action﻿—amounting, as it did, to what her policeman playmate had called breaking and entering﻿—would be most reprehensible. Besides, she had broken and entered one apartment already that night, and the appetite grows by what it feeds on. Some ten seconds later, therefore, Mrs. Waddington was once more groping through the darkness of somebody else’s dwelling-place.
 
 ===Chinese===
-沃丁顿夫人扑向防火梯之际，若说有什么方针或行动计划，那便只是一条笼统的愿望：等那位法律的代表停止喷嚏、睁开眼睛、开始环顾四周搜寻袭击者的时候，自己离他越远越好。
 
-她知道，防火梯这东西，只要一路走下去，终究能走到地面：于是她决定顺着这架梯子下到安全地带。直到下到第九层，她朝脚下一望，才发现这架防火梯的终点并不是她以为的某条后巷，而是一家餐馆灯火通明的露天场子，半数的桌子已经客满。
+沃丁顿夫人扑向防火梯之际，若说有什么方针或行动计划，那便只是一条笼统的愿望：等那位法律的代表停止喷嚏、睁开眼睛、开始环顾四周搜寻袭击者的时候，自己离他越远越好。她知道，防火梯这东西，只要一路走下去，终究能走到地面：于是她决定顺着这架梯子下到安全地带。直到下到第九层，她朝脚下一望，才发现这架防火梯的终点并不是她以为的某条后巷，而是一家餐馆灯火通明的露天场子，半数的桌子已经客满。
 
 这景象叫她踌躇了。说得准确些，是把她冻僵在原地。她的惊惶也并非没有道理。本编年史的读者诸君之中，但凡曾把胡椒扬上警察的脸、再顺着防火梯飘然遁走者，都明白防火梯这种东西，若论藏身之处，有个毛病：暴露在众目睽睽之下，叫人如芒在背。沃丁顿夫人暗想，那警察随时可能走到屋顶边缘向下张望；而要骗得他以为自己不过是一只垃圾桶或一瓶牛奶，她自知，凭她那点演技是万万办不到的。
+
+自保的本能非但能使头脑敏锐，同时也会让道德感变得迟钝。此刻的沃丁顿夫人正是如此。她那灵敏起来的头脑电光石火般看透：只要从她此刻站着的那扇窗外爬进去，便可免受审视之苦；而她那迟钝下去的道德感，则拒绝去想这样一个事实：此举既已够上她那位警察玩伴口中的“破窗侵入”，实在应当受到最严厉的责备。何况今天夜里她已经破窗闯过一套公寓了，而这类胃口，向来是越吃越大的。于是，不过十来秒钟之后，沃丁顿夫人再度在别人宅邸的黑暗中摸索起来了。
 
 ===Original===
 A well-defined scent of grease, damp towels and old cabbages told her that the room through which she was creeping was a kitchen: but the blackness was so uniform that she could see nothing of her surroundings. The only thing she was able to say definitely of this kitchen at the moment was that it contained a broom. This she knew because she had just stepped on the end of it and the handle had shot up and struck her very painfully on the forehead.
@@ -908,13 +908,14 @@ She had not intended to express any verbal comment on the incident, for those wh
 “Who are you?” said an unpleasant, guttural voice.
 
 ===Chinese===
-自保的本能非但能使头脑敏锐，同时也会让道德感变得迟钝。此刻的沃丁顿夫人正是如此。她那灵敏起来的头脑电光石火般看透：只要从她此刻站着的那扇窗外爬进去，便可免受审视之苦；而她那迟钝下去的道德感，则拒绝去想这样一个事实：此举既已够上她那位警察玩伴口中的“破窗侵入”，实在应当受到最严厉的责备。何况今天夜里她已经破窗闯过一套公寓了，而这类胃口，向来是越吃越大的。于是，不过十来秒钟之后，沃丁顿夫人再度在别人宅邸的黑暗中摸索起来了。
 
 一股油污、潮抹布和陈年圆白菜浓烈分明的气味告诉她，她正匍匐其中的这间屋子是间厨房：可黑暗均匀而纯粹，四周的物件她什么也看不见。此刻关于这间厨房，她唯一能够确切断言的，就是屋里有一把扫帚。这一点她之所以知道，是因为她刚刚踩上了帚梢，帚柄倏地弹起，结结实实敲在她脑门上，疼得钻心。
 
 “哎哟！”沃丁顿夫人叫出了声。
 
 她原不打算对这桩意外发表任何口头评论，因为深更半夜匍匐穿行于别人厨房的人，务须噤声戒备：可那猝然的剧痛太过尖利，她实在按捺不住。更叫她惊骇的是，她发现这声叫喊竟有了听众。黑暗中传来一阵怪响，好似拔瓶塞一般，接着有谁开了口。
+
+“你是谁？”一个令人不快的、粗嘎的嗓音说。
 
 ===Original===
 Mrs. Waddington stopped, paralysed. She would not, in the circumstances, have heard with any real pleasure the most musical of speech: but a soft, sympathetic utterance would undoubtedly have afflicted her with a shade less of anguish and alarm. This voice was the voice of one without human pity; a grating, malevolent voice; a voice that set Mrs. Waddington thinking quiveringly in headlines:
@@ -926,13 +927,14 @@ Mrs. Waddington stopped, paralysed. She would not, in the circumstances, have h
 “**Body Dismembered Beneath Sink.**”
 
 ===Chinese===
-“你是谁？”一个令人不快的、粗嘎的嗓音说。
 
 沃丁顿夫人钉在原地，动弹不得。处在此情此景，纵然是世间最悦耳的言语，她听着也决计谈不上愉快；不过一句轻柔的、满怀抚慰意味的话，无疑会让她的痛苦与惊惶稍稍减淡一分。而这嗓音里没有半点人间恻隐；它粗粝而刻毒；它叫沃丁顿夫人浑身发颤，脑子里打出的尽是新闻标题：
 
 “**社交名媛陈尸厨房。**”
 
 “你是谁？”
+
+“**尸身水槽之下遭肢解。**”
 
 ===Original===
 “Who are you?”
@@ -946,7 +948,6 @@ Mrs. Waddington gulped.
 “I am Mrs. Sigsbee H. Waddington,” she faltered. And it would have amazed Sigsbee H., had he heard her, to discover that it was possible for her to speak with such a winning meekness.
 
 ===Chinese===
-“**尸身水槽之下遭肢解。**”
 
 “你是谁？”
 
@@ -955,6 +956,8 @@ Mrs. Waddington gulped.
 “你是谁？”
 
 沃丁顿夫人喉咙里咯噔一声。
+
+“我是西格斯比·H·沃丁顿夫人，”她结结巴巴地说。西格斯比·H倘若听见，定会大为惊异：原来她也能用这般温婉驯顺的腔调说话。
 
 ===Original===
 “Who are you?”
@@ -966,7 +969,8 @@ Mrs. Waddington gulped.
 Annoyance began to compete with Mrs. Waddington’s terror. Deaf persons had always irritated her, for like so many women of an impatient and masterful turn of mind she was of opinion that they could hear perfectly well if they took the trouble. She raised her voice and answered with a certain stiffness.
 
 ===Chinese===
-“我是西格斯比·H·沃丁顿夫人，”她结结巴巴地说。西格斯比·H倘若听见，定会大为惊异：原来她也能用这般温婉驯顺的腔调说话。
+
+“你是谁？”
 
 “西格斯比·H·沃丁顿夫人，宅邸在东七十九街，还有长岛的亨普斯特德。我方才的行止显然有失常态，对此我不能不道歉，我……”
 
@@ -1110,13 +1114,12 @@ Mr. Biffen uttered an exclamation. He had apparently looked at his watch and be
 Mr. Biffen left the room. There followed a confused noise﻿—apparently from his bedroom, in which he seemed to be searching for something. Then the front door slammed, and quiet descended upon the apartment.
 
 ===Chinese===
+
 “那个回头再谈。”
 
 “遵命，先生。”
 
 比芬先生出了房。随之而来的是一阵杂沓的声响——似乎出自他的卧室，他像是在里头翻寻什么东西。接着前门砰然关上，整套公寓沉入了寂静。
-
----
 
 ===Original===
 Mrs. Waddington continued to crouch behind her chesterfield. There had been a moment, immediately after the departure of Mr. Biffen, when she had half risen with the intention of confronting her traitorous butler and informing him that he had ceased to be in her employment. But second thoughts had held her back. Gratifying as it would undoubtedly be to pop her head up over the back of the sofa and watch the man cower beneath her eye, the situation, she realised, was too complicated to permit such a procedure. She remained where she was, and whiled away the time by trying out methods to relieve the cramp from which her lower limbs had already begun to suffer.

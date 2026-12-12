@@ -128,7 +128,7 @@ It was a long time before they left the pleasaunce, and then they went slowly, S
 ===Chinese===
 “不必，我要是真走遍天涯，你也只会躺在我的臂弯里，玛戈（Margot）。你再也休想从我身边逃开。”
 
-“你那有力的臂膀……！”她喃喃道。“就像你把我从拉乌尔（Raoul）的宫邸里劫出来时那样。严厉无情的征服者！西蒙，*我的主上与我的君侯*（mon maître et mon seigneur）！”
+“你那有力的臂膀……！”她喃喃道。“就像你把我从拉乌尔（Raoul）的宫邸里劫出来时那样。严厉无情的征服者！西蒙，我的主上与我的君侯（mon maître et mon seigneur）！”
 
 好久之后两人才离开游憩园，走得很慢：西蒙的手臂环着夫人的腰，她的头向后倚在他肩上，手握在他的掌心里。
 
@@ -224,7 +224,7 @@ Simon smiled.
 “My King hath made me lieutenant of the troops he leaves in Normandy, Margot. Thou wilt never be rid of me again, but when he returns from his campaign I will show him a gentle, docile English wife.”
 
 ===Chinese===
-“父亲大人既肯这样骂你，那他便是真心疼你了。”
+“老爷既肯这样骂你，那他便是真心疼你了。”
 
 “唉，他嘴里就没一句我的好话，只顾冲我吼，直到我回敬他说，他这名号起错了，该叫‘公牛’才是，不兴叫‘狮子’。真正的狮子只有一个。”她把他的手拉到自己颊边。“你的国王会让你留在我身边么？你不会再出征了吧？”
 
@@ -248,7 +248,7 @@ They had come now to the castle, and went into the great hall, hand in hand. Geo
 “So there thou art!” he roared. “First it is Geoffrey and his Jeanne, kissing and fondling until I am made sick by the sight of it, and now thee, thou good-for-naught, and Margaret, the graceless lass! Hadst thou no more sense than to thrust thy head into the halter, thou silly lad? Let me get hold on thy hand, I say!” He wrung it vigorously, his little blue eyes twinkling ferociously. “Always thou must conquer! I could weep when I think how none hath ever withstood thee! Small wonder is it that thou art a conceited coxcomb. Margot, thou rogue, come to me!” He embraced her noisily, shaking her to and fro. “What did I tell thee? Did I not say that my lion-cub would master thee? I warrant he will tame thy hot blood, saucy maid!” He rounded on Simon again, smiting him fondly on the shoulder. “Now I do say that if she sticks the dagger into thee, it will be but thy just deserts, lad! We will see what a slip of a girl may do to thee! Oh, thou art well-matched! A pair of fools, by my troth!”
 
 ===Chinese===
-“好啊，你总算来了！”他吼道。“先是杰弗力和他的让娜，又亲又搂，看得我大倒胃口；如今又添上你这没出息的玩意儿，还有玛格丽特这个没规没矩的丫头！你这傻小子，难道就不长点脑子，偏要把脑袋往笼头里钻？把手伸过来，听见没有！”他攥住那只手使劲摇撼，一双蓝色的小眼睛凶巴巴地直闪。“你偏是什么都要赢！一想到从没有人能挡得住你，我简直要落泪了！难怪你成了个自负的纨绔子（coxcomb）。玛戈，你这小淘气，过来我这边！”他咋咋呼呼地搂住她，前后直摇。“我当初怎么说的？我不是说过，我这只小狮子（lion-cub）早晚收服得了你？我担保，他准能驯服你那身火性子，辣丫头！”他又转过身来对着西蒙，亲热地在他肩上擂了一拳。“我说，往后她要是把匕首捅了你，那也是你罪有应得，小子！咱们走着瞧，看一个小丫头片子能把你怎么样！哦，你们俩真是天造地设！凭真心起誓（by my troth），一对傻瓜！”
+“好啊，你总算来了！”他吼道。“先是杰弗里和他的让娜，又亲又搂，看得我大倒胃口；如今又添上你这没出息的玩意儿，还有玛格丽特这个没规没矩的丫头！你这傻小子，难道就不长点脑子，偏要把脑袋往笼头里钻？把手伸过来，听见没有！”他攥住那只手使劲摇撼，一双蓝色的小眼睛凶巴巴地直闪。“你偏是什么都要赢！一想到从没有人能挡得住你，我简直要落泪了！难怪你成了个自负的纨绔子（coxcomb）。玛戈，你这小淘气，过来我这边！”他咋咋呼呼地搂住她，前后直摇。“我当初怎么说的？我不是说过，我这只小狮子（lion-cub）早晚收服得了你？我担保，他准能驯服你那身火性子，辣丫头！”他又转过身来对着西蒙，亲热地在他肩上擂了一拳。“我说，往后她要是把匕首捅了你，那也是你罪有应得，小子！咱们走着瞧，看一个小丫头片子能把你怎么样！哦，你们俩真是天造地设！凭真心起誓（by my troth），一对傻瓜！”
 
 ===Original===
 “Shouting and blustering again!” Margaret said severely. “Thy gout will plague thee more than ever, and that will be *thy* just deserts!”
@@ -258,7 +258,7 @@ Fulk laughed delightedly, never so pleased as when Margaret chided him.
 “Oh, she will school thee, Simon! Never was there so determined a lass! God’s Body, I never thought to get me a daughter so much after mine own heart!”
 
 ===Chinese===
-“又在大呼小叫、吹胡子瞪眼了！”玛格丽特正色道。“你的痛风会比你从前犯得更凶，那才是*你*罪有应得！”
+“又在大呼小叫、吹胡子瞪眼了！”玛格丽特正色道。“你的痛风会比你从前犯得更凶，那才是你罪有应得！”
 
 富尔克乐呵呵放声大笑——玛格丽特抢白他的时候，正是他最高兴的时候。
 

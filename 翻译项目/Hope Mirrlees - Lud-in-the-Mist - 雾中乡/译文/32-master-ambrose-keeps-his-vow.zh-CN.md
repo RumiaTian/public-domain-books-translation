@@ -96,13 +96,11 @@ His two most ardent supporters were Sebastian Thug and the disreputable Bawdy Be
 Only a few months ago what would he have said if someone had told him the day would come when he, Ambrose Honeysuckle, would turn demagogue, and, assisted by a rough sailor and a woman of the town, would be exhorting the citizens of Lud-in-the-Mist to throw wide their gates and welcome in the Fairies!
 
 ===Chinese===
-散会之后，他在集市上向惊恐的民众发表讲话。结果是：入夜之前，他已使惶乱的人群安静下来，并说服了市民们——除了埃比尼泽·普里姆（Ebeneezor Prim）那类旧式体面的楷模之外——以平静的听任，接受未来可能降临的一切。
+散会之后，他在集市上向惊恐的民众发表讲话。结果是：入夜之前，他已使惶乱的人群安静下来，并说服了市民们——除了埃比尼泽·普里姆那类旧式体面的楷模之外——以平静的听任，接受未来可能降临的一切。
 
 他最热烈的两名拥护者，是塞巴斯蒂安·萨格和声名不堪的浪荡贝丝。
 
 就在几个月前，倘若有人告诉他，终有一天，他安布罗斯·哈尼萨克会摇身变成煽动家，在一个粗野水手和一个市井女人的帮衬下，劝说雾中路德的市民们敞开城门、迎接仙灵——他会作何感想！
-
----
 
 ===Original===
 So, instead of repairing its walls and testing its cannon and laying in provision against a siege, Lud-in-the-Mist hoisted its flags and festooned its windows with wreaths of Duke Aubrey’s ivy, and flung the west gate wide open; and a throng of silent, expectant people lined the streets and waited.
@@ -127,8 +125,6 @@ And bringing up the rear on a great white charger was﻿﻿—Master Nathaniel C
 在身披锁子甲的死者的行军方阵后面，走着三位巨人般的老人，雪白的长须垂到腰带之下。他们僵直的长袍上用黄金与宝石绣着奇异的纹章，身后牵着一匹匹驮骡，驮着黄金打造的箱子。等待的人群中流传开一阵低语：这些不是别人，正是那以香脂为食的日月祭司。
 
 而在队伍末尾，骑着一匹高大白色战马的——正是纳撒尼尔·尚特克利尔，拉努尔夫策马伴在他身旁。
-
----
 
 ===Original===
 The accounts of what took place immediately after the entry of the fairy army read more like legends than history. It would seem that the trees broke into leaf and the masts of all the ships in the bay into blossom; that day and night the cocks crowed without ceasing; that violets and anemones sprang up through the snow in the streets, and that mothers embraced their dead sons, and maids their sweethearts drowned at sea.

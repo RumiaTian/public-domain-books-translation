@@ -8,9 +8,9 @@ Ross said sullenly, “Okay, okay.” He glowered out of the car window and spat
 And what would Helena and Bernie be thinking now? He hadn’t had a chance to whisper to them; they’d been just waking when the doctor dragged him out. Ross put that problem out of his mind; there were problems enough right on hand.
 
 ===Chinese===
-医生带着虚弱的挑衅说：“你当我是谁？琼斯吗？我*不得不*把你的朋友们留下。让那帮流氓准我带上*你*，就已经够费劲的了。别忘了，我又不是什么奇迹工匠。”
+医生带着虚弱的挑衅说：「你当我是谁？琼斯吗？我*不得不*把你的朋友们留下。让那帮流氓准我带上*你*，就已经够费劲的了。别忘了，我又不是什么奇迹工匠。」
 
-罗斯闷闷地说：“行，行。”他怒视着车窗外，吐掉一根从嘴边须圈里松脱出来的红色发丝。假胡子的麻烦在于痒，比真货还难受，比罗斯经历过的任何折磨都难受。但至少罗斯在外表上、隔着老远，还算够格当一个琼斯人，经得起别人随意一瞥。
+罗斯闷闷地说：「行，行。」他怒视着车窗外，吐掉一根从嘴边须圈里松脱出来的红色发丝。假胡子的麻烦在于痒，比真货还难受，比罗斯经历过的任何折磨都难受。但至少罗斯在外表上、隔着老远，还算够格当一个琼斯人，经得起别人随意一瞥。
 
 海伦娜和伯尼这会儿会怎么想？他没来得及跟他们咬耳朵；医生把他拖出去时，他们才刚醒。罗斯把这个问题撇到脑后；眼前的问题已经够多了。
 
@@ -31,20 +31,20 @@ The doctor spat contemptuously out the window and roared past. Ross said, “Hey
 “Oh, relax,” said the doctor. “That’s just the Cultureniks. Nobody pays any attention to *them*.”
 
 ===Chinese===
-他小心翼翼地摸了摸红色假发，看戴正了没有。医生似乎一眼都没离开路面，却开口了：“别碰它。人民警察头一个找的就是那种人——一看就不确定自己头发还在不在脑袋上的人。它掉不下来。”
+他小心翼翼地摸了摸红色假发，看戴正了没有。医生似乎一眼都没离开路面，却开口了：「别碰它。人民警察头一个找的就是那种人——一看就不确定自己头发还在不在脑袋上的人。它掉不下来。」
 
-“嗯哼，”罗斯说。路面似乎越来越糟；他们已经好几英里没见过一户人家了。他们转过一道车辙纵横的弯，前面立着一块牌子。
+「嗯哼，」罗斯说。路面似乎越来越糟；他们已经好几英里没见过一户人家了。他们转过一道车辙纵横的弯，前面立着一块牌子。
 
 > 停！
 > 前方为禁区
 > 警告：此路已布雷
 > 禁止通行！请绕行
-> “越界者无需另行警告，就地枪决。”第 404–5 号法令
-> 人民文化与团结人民委员部。
+> 「越界者无需另行警告，就地枪决。」第 404–5 号法令
+> 文化与团结人民委员部。
 
-医生轻蔑地朝窗外啐了一口，轰着油门冲了过去。罗斯喊：“喂！”
+医生轻蔑地朝窗外啐了一口，轰着油门冲了过去。罗斯喊：「喂！」
 
-“哦，放轻松，”医生说。“那不过是文化佬（Cultureniks）的把戏。没人把他们*当回事*。”
+「哦，放轻松，」医生说。「那不过是文化佬（Cultureniks）的把戏。没人把他们*当回事*。」
 
 ===Original===
 Ross swallowed and sat as lightly as possible on the green leather cushion of the car. By the time they had gone a quarter of a mile, he began to feel a little reassured that the doctor knew what he was talking about. Then the doctor swerved sharply to miss a rusted hulk and almost skidded off the road. He swore and manhandled the wheel until they were back on the straightaway.
@@ -60,13 +60,13 @@ Ross squawked, “But you said—”
 ===Chinese===
 罗斯咽了口唾沫，在车的绿皮座椅上尽量坐得轻一点。开出四分之一英里后，他开始稍稍安心，觉得医生说的话有谱。紧接着医生猛打方向盘躲开一个锈蚀的残骸，差点滑出路去。他咒骂着死命扳方向盘，直到车子回到直道上。
 
-罗斯嘴唇发白，问：“那是什么？”
+罗斯嘴唇发白，问：「那是什么？」
 
-“汽车，”医生咕哝道。“压了地雷。蠢货！”
+「汽车，」医生咕哝道。「压了地雷。蠢货！」
 
-罗斯尖声叫起来：“可你刚才不是说——”
+罗斯尖声叫起来：「可你刚才不是说——」
 
-“闭嘴，”医生紧张地命令道。“那是几个礼拜前的事了；他们还没来得及布新雷。”顿了顿。“我希望。”
+「闭嘴，」医生紧张地命令道。「那是几个礼拜前的事了；他们还没来得及布新雷。」顿了顿。「我希望。」
 
 ===Original===
 The car roared on. Ross closed his eyes, limply abandoning himself to what was in store. But if it was bad to see what was going on, the roaring, swerving, jolting race was ten times worse with his eyes closed. He opened them again in time to see another sign flash past, gone before he could read it.
@@ -82,13 +82,13 @@ The car roared on. Ross closed his eyes, limply abandoning himself to what was i
 ===Chinese===
 车轰鸣着往前冲。罗斯闭上眼睛，软软地听天由命。可要是眼睁睁看着这一切已经够糟，那么闭上眼睛再经历这场轰鸣着、甩着尾、颠簸着的狂飙，还要糟上十倍。他又睁开眼，正好看见又一块牌子一闪而过，没等看清就没了。
 
-“那是什么？”他追问。
+「那是什么？」他追问。
 
-“有什么区别？”医生咕哝道。“想回去吗？”
+「有什么区别？」医生咕哝道。「想回去吗？」
 
-“呃，不想——”罗斯想了一会儿。“不过，咱们非得开这么快吗？”
+「呃，不想——」罗斯想了一会儿。「不过，咱们非得开这么快吗？」
 
-“想赶到那儿就得这样。十英里前咱们穿过了人民警察的一块雷达屏；这会儿他们准追上来了。”
+「想赶到那儿就得这样。十英里前咱们穿过了人民警察的一块雷达屏；这会儿他们准追上来了。」
 
 ===Original===
 “Oh, I see,” Ross said weakly. “Look, Doc, tell me one thing—why do they make this place so hard to get to?”
@@ -104,17 +104,17 @@ The car roared on. Ross closed his eyes, limply abandoning himself to what was i
 “Because they didn’t, that’s why. Shut up! Expect me to tell you why the Peepeece do anything? They don’t know themselves. It isn’t Jonesly to destroy, I guess.”
 
 ===Chinese===
-“哦，明白了，”罗斯有气无力地说。“我说，医生，告诉我一件事——他们干吗把这地方弄得这么难进？”
+「哦，明白了，」罗斯有气无力地说。「我说，医生，告诉我一件事——他们干吗把这地方弄得这么难进？」
 
-“禁忌区，”医生简短地说。“不许进。”
+「禁忌区，」医生简短地说。「不许进。」
 
-“为什么不许？”
+「为什么不许？」
 
-“因为就是不许。不想让人翻那些老记录。”
+「因为就是不许。不想让人翻那些老记录。」
 
-“那干吗不干脆把老记录放进安全的地方——或者干脆烧了拉倒？”
+「那干吗不干脆把老记录放进安全的地方——或者干脆烧了拉倒？」
 
-“因为他们没烧，就这么回事。闭嘴！你还指望我告诉你人民警察干事的理由？他们自己都不知道。破坏大概不符合琼斯之道。”
+「因为他们没烧，就这么回事。闭嘴！你还指望我告诉你人民警察干事的理由？他们自己都不知道。破坏大概不符合琼斯之道。」
 
 ===Original===
 Ross shut up. He leaned against the window, letting the air rush over his head. They were moving through forest, purplish squatty trees with long, rustling leaves. The sky overhead was crisp and cool looking; it was still early morning. Ross exhaled a long breath. Back on Halsey’s Planet he would be getting up about now, rising out of a soft, warm bed, taking his leisurely time about breakfast, climbing into a comfortable car to make his way to the spaceport where he was safe, respected, and at home … Damn Haarland!
@@ -149,20 +149,20 @@ Surprisingly, the doctor glanced at him and laughed with a note of respect. He t
 Ross found that he was able to smile. There was a point, he realized with astonishment, where courage came easily; it was the only thing left. He sat up straighter and breathed the air more deeply. Then it happened.
 
 ===Chinese===
-> “工人、农民、琼斯们，全体注意——”
-> “特此布告，昭告四方——”
-> “警告再三仍不退避——”
-> “**这个**送你们下地狱见阎王！”
+> 「工人、农民、琼斯们，全体注意——」
+> 「特此布告，昭告四方——」
+> 「警告再三仍不退避——」
+> 「**这个**送你们下地狱见阎王！」
 
-“趴下！”医生大吼，缩在座位里，单手操纵着横冲直撞的汽车。罗斯一惊，跟着照做，但在这之前他已看清“**这个**”是什么：一门架在最后一块牌子后面几码处的雷达自动速射炮。炮口发出断续的咆哮，金属弹雨噼里啪啦打在车的装甲侧板上。这一梭子打完，医生立刻又坐直了；显然只有一轮扫射可怕。“哈，哈，”他冲那些不在场的造炮人嘲弄道。“蹩脚的五十毫米炮，连罐头盒都打不穿！”
+「趴下！」医生大吼，缩在座位里，单手操纵着横冲直撞的汽车。罗斯一惊，跟着照做，但在这之前他已看清「**这个**」是什么：一门架在最后一块牌子后面几码处的雷达自动速射炮。炮口发出断续的咆哮，金属弹雨噼里啪啦打在车的装甲侧板上。这一梭子打完，医生立刻又坐直了；显然只有一轮扫射可怕。「哈，哈，」他冲那些不在场的造炮人嘲弄道。「蹩脚的五十毫米炮，连罐头盒都打不穿！」
 
 罗斯喘着气直起身，正好赶上看到这一串牌子的最后一块：
 
-> “奉人民民主艺术与科学委员会令，轻武器处。”
+> 「奉人民民主艺术与科学委员会令，轻武器处。」
 
-他没好气地说：“他们连首诗都写不规范。你注意到第一行和第三行的韵脚了吗？”
+他没好气地说：「他们连首诗都写不规范。你注意到第一行和第三行的韵脚了吗？」
 
-出乎意料，医生瞥了他一眼，笑声里带着几分敬意。他从方向盘上腾出一只手，拍拍罗斯的肩膀。“你迟早会成为一个像样的琼斯人，我的孩子，”他保证道。“别为这些玩意儿操心；我跟你说过这地方是禁区。这些东西不值得费神。”
+出乎意料，医生瞥了他一眼，笑声里带着几分敬意。他从方向盘上腾出一只手，拍拍罗斯的肩膀。「你迟早会成为一个像样的琼斯人，我的孩子，」他保证道。「别为这些玩意儿操心；我跟你说过这地方是禁区。这些东西不值得费神。」
 
 罗斯发现自己居然还笑得出来。他惊讶地意识到，有那么一个临界点，到了那里勇气唾手可得；因为那是仅剩的东西了。他坐得更直，更深地呼吸空气。接着，事情就来了。
 
@@ -198,13 +198,13 @@ The doctor fanned himself and blew. “That’s it,” he said, looking around c
 Ross said wearily, “Yes, mighty funny! Look, Doc, why don’t you sort of wander around by yourself for a while? That big thing up ahead is the museum you were talking about, isn’t it?”
 
 ===Chinese===
-“那玩意儿，”医生说，“就值得费神了。”他示意罗斯别出声，竖起耳朵。远处是不是有轰鸣声，像另一辆车沿着他们走过的路追来？罗斯不确定；但医生的表情让他信了。“人民警察，”他简短地说。“从这儿起就得靠腿了。他们不会追过这里；但咱们得躲开视线。过了这儿，他们要是看见我们，凭琼斯真会*开枪*！”
+「那玩意儿，」医生说，「就值得费神了。」他示意罗斯别出声，竖起耳朵。远处是不是有轰鸣声，像另一辆车沿着他们走过的路追来？罗斯不确定；但医生的表情让他信了。「人民警察，」他简短地说。「从这儿起就得靠腿了。他们不会追过这里；但咱们得躲开视线。过了这儿，他们要是看见我们，凭琼斯真会*开枪*！」
 
-罗斯难以置信地瞪着。“这就是地球？”他问。
+罗斯难以置信地瞪着。「这就是地球？」他问。
 
-医生给自己扇着风，喘着气。“就是这儿，”他说，一边好奇地四下张望。“听说过好多次了，可我从来没来过，”他解释道。“长得够怪的，是不是？”他用胳膊肘捅捅罗斯，指给他们身旁路上一座破碎的混凝土建筑。“瞧见那座收费站了吗？”他狡黠地耳语。“八个面！”
+医生给自己扇着风，喘着气。「就是这儿，」他说，一边好奇地四下张望。「听说过好多次了，可我从来没来过，」他解释道。「长得够怪的，是不是？」他用胳膊肘捅捅罗斯，指给他们身旁路上一座破碎的混凝土建筑。「瞧见那座收费站了吗？」他狡黠地耳语。「八个面！」
 
-罗斯疲惫地说：“是啊，怪透了！我说，医生，你何不自己一个人溜达一会儿？前面那座大家伙就是你说的那座博物馆，对吧？”
+罗斯疲惫地说：「是啊，怪透了！我说，医生，你何不自己一个人溜达一会儿？前面那座大家伙就是你说的那座博物馆，对吧？」
 
 ===Original===
 The doctor squinted. His eyes were unnaturally bright, and his breathing was fast, but he was making an attempt to seem casual in the presence of these manifold obscenities of design. He licked his lips. “Round pillars,” he marveled. “Why, yes, I think that’s the museum. You go on up there, like you say. I’ll, uh, sort of see what there is to see. Jones, yes!” He staggered off, staring from ribald curbing to scatological wall in an orgy of prurience.
@@ -218,13 +218,13 @@ On its moldering double doors was a large lead seal. He read: “Surplus Informa
 Ross invoked the forcer of the door. If *he* could do it …
 
 ===Chinese===
-医生眯起眼。他的眼睛亮得反常，呼吸急促，但面对这满目设计上的淫词秽形，他还是竭力装出一副若无其事的样子。他舔舔嘴唇。“圆柱子，”他惊叹道。“哎呀，没错，我看那就是博物馆。你照你说的自己上去吧。我呢，呃，随便转转，看看有什么可看的。琼斯啊，真是！”他摇摇晃晃地走开了，从下流的路缘石一路看到淫秽的墙面，沉溺在一场眼福的狂欢之中。
+医生眯起眼。他的眼睛亮得反常，呼吸急促，但面对这满目设计上的淫词秽形，他还是竭力装出一副若无其事的样子。他舔舔嘴唇。「圆柱子，」他惊叹道。「哎呀，没错，我看那就是博物馆。你照你说的自己上去吧。我呢，呃，随便转转，看看有什么可看的。琼斯啊，真是！」他摇摇晃晃地走开了，从下流的路缘石一路看到淫秽的墙面，沉溺在一场眼福的狂欢之中。
 
-罗斯叹了口气，穿过荒无人烟、杂草丛生的街道，走向那座石头建筑——它开裂的门楣上仅存一个词：“地球”（Earth）。这全不对头，他几乎可以肯定；地球*必须*是一颗行星，而不是一座城。可话又说回来……
+罗斯叹了口气，穿过荒无人烟、杂草丛生的街道，走向那座石头建筑——它开裂的门楣上仅存一个词：「地球」（Earth）。这全不对头，他几乎可以肯定；地球*必须*是一颗行星，而不是一座城。可话又说回来……
 
 博物馆里必定有答案。
 
-它霉朽的双扇门上贴着一大枚铅封。他念道：“冗余信息存放处。未经授权人员禁止入内。”但铅封已被人撬开过；一扇门吱呀作响地虚掩着。
+它霉朽的双扇门上贴着一大枚铅封。他念道：「冗余信息存放处。未经授权人员禁止入内。」但铅封已被人撬开过；一扇门吱呀作响地虚掩着。
 
 罗斯暗暗祈求那位撬门先行者的保佑。既然*他*能进去……
 
@@ -246,7 +246,7 @@ And then, prying into the museum, Ross found the era during which agreement had 
 
 一间屋一间屋探过去，他慢慢意识到，自己正在一层一层剥开历史。第一层是那条布满陷阱的路，漫不经心地设计出来，保证光凭好奇心就会知难而退。其实并没有真正拒绝入内，因为几乎不可能有人会想来看看这地方。
 
-再一层，是铅封和那些机关。更早的时期。曾经有人说过：“这段公案已了。这段历史已定。我们已达成一致。只有危险分子或轻浮的好事之徒，才会想去翻这些死灰。”
+再一层，是铅封和那些机关。更早的时期。曾经有人说过：「这段公案已了。这段历史已定。我们已达成一致。只有危险分子或轻浮的好事之徒，才会想去翻这些死灰。」
 
 再往里，翻检博物馆，罗斯找到了达成一致的那个年代——那时还需要坚持、论证、劝说。
 
@@ -264,7 +264,7 @@ Subdivisions of the open shelves held works on Geographical Jonesology (the dist
 Ross went looking for a lower layer of history and found it in a bale of crumbling pamphlets. “Comrades, We Must Now Proceed to Consolidate Our Victory”; “Ultra-Jonesism, an Infantile Political Disorder”; “On the Fallacy of ‘Jonesism in One Country.’ ” These Ross devoured. They added up to the tale of a savage political battle among the victors of a greater war. Clemency was advocated and condemned; extermination of the opposition was casually mentioned; the Cultural Faction and the Biological Faction had obviously been long locked in a death struggle. Across the face of each pamphlet stood a similar logotype: the formula. It was enigmatically mentioned in one pamphlet, which almost incomprehensibly advanced the claims of the Biological faction to supremacy among the Joneses United: “Let us never forget, comrades, that the initiation of the great struggle was not caused by our will or by the will of our sincere and valiant opponents, the Culturists. The inexorable law of nature, LT=LOe−T⁄2N, was the begetter of that holocaust from which our planet has emerged purified—”
 
 ===Chinese===
-罗斯去寻找更深一层的历史，在一捆破脆的小册子里找到了。《同志们，我们现在必须着手巩固我们的胜利》；《超琼斯主义：一种政治幼稚病》；《论“一国琼斯主义”之谬误》。这些罗斯都狼吞虎咽地读了。它们合起来讲的是一场更大战争的胜利者之间残酷的政治搏杀。有人鼓吹宽赦，有人痛斥宽赦；消灭反对派被轻描淡写地顺口提起；文化派与生物派显然早已陷入一场你死我活的缠斗。每本小册子的封面上都印着同一个标识：那个公式。有一本册子语焉不详地提到它，又近乎莫名其妙地鼓吹起生物派在联合琼斯人中的霸权：“同志们，让我们永远不要忘记，伟大斗争的发端，既非出于我们的意志，也非出于我们真诚而英勇的对手——文化派——的意志。自然界的无情节律，LT=LOe−T⁄2N，才是那场浩劫的始作俑者，我们的行星正是从那场浩劫中得到了净化——”
+罗斯去寻找更深一层的历史，在一捆破脆的小册子里找到了。《同志们，我们现在必须着手巩固我们的胜利》；《超琼斯主义：一种政治幼稚病》；《论「一国琼斯主义」之谬误》。这些罗斯都狼吞虎咽地读了。它们合起来讲的是一场更大战争的胜利者之间残酷的政治搏杀。有人鼓吹宽赦，有人痛斥宽赦；消灭反对派被轻描淡写地顺口提起；文化派与生物派显然早已陷入一场你死我活的缠斗。每本小册子的封面上都印着同一个标识：那个公式。有一本册子语焉不详地提到它，又近乎莫名其妙地鼓吹起生物派在联合琼斯人中的霸权：「同志们，让我们永远不要忘记，伟大斗争的发端，既非出于我们的意志，也非出于我们真诚而英勇的对手——文化派——的意志。自然界的无情节律，LT=LOe−T⁄2N，才是那场浩劫的始作俑者，我们的行星正是从那场浩劫中得到了净化——」
 
 ===Original===
 Was it now?
@@ -294,9 +294,9 @@ The simplest statement of the problem they found was in the paper-backed “Why 
 “How did the Joneses get that way? Many of you were too young when this long war began to be aware of the facts. Since then, wartime disruption of education and normal communications facilities has left you in the dark. This is the authoritative statement in simple language that explains why we fight.
 
 ===Chinese===
-“什么是琼斯人？”小册子自问自答道。“琼斯人不过是人，同你我一样。听到琼斯人超自然、杀不死的谣言，一笑置之即可。这些谣言之所以产生，是因为琼斯人与琼斯人之间出奇地相像。在遭遇战里一枪打穿一个琼斯人，却看见另一个站起来端着刺刀朝你扑来，这种经历令人胆寒；在混战之中，就好像死掉的琼斯人又爬起来进攻了。但事实并非如此。绝不让谣言不受驳斥地流传，也绝不漏报惯造谣言者。
+「什么是琼斯人？」小册子自问自答道。「琼斯人不过是人，同你我一样。听到琼斯人超自然、杀不死的谣言，一笑置之即可。这些谣言之所以产生，是因为琼斯人与琼斯人之间出奇地相像。在遭遇战里一枪打穿一个琼斯人，却看见另一个站起来端着刺刀朝你扑来，这种经历令人胆寒；在混战之中，就好像死掉的琼斯人又爬起来进攻了。但事实并非如此。绝不让谣言不受驳斥地流传，也绝不漏报惯造谣言者。
 
-“琼斯人怎么会变成这样？这场漫长的战争开始时，你们许多人年纪太小，还不知情。此后，战乱对教育和正常通讯设施的破坏，让你们一直蒙在鼓里。以下就是用浅显语言写成的权威声明，解释我们为何而战。
+「琼斯人怎么会变成这样？这场漫长的战争开始时，你们许多人年纪太小，还不知情。此后，战乱对教育和正常通讯设施的破坏，让你们一直蒙在鼓里。以下就是用浅显语言写成的权威声明，解释我们为何而战。
 
 ===Original===
 “This planet was colonized, presumably from the quasi-legendary planet Earth. (The famous Earth Archives Building, incidentally, is supposed to derive its puzzling name from this fact.) It is presumed that the number of colonists was originally small, probably in the hundreds. Though the number of human beings on the planet increased enormously as the generations passed, genetically the population remained small. The same ones (heredity units) were combined and reshuffled in varying combinations, but no new ones were added. Now, it is a law of genetics that in small populations, variations tend to smooth out and every member of the population tends to become like every other member. So-called unfixed genes are lost as the generations pass; the end product of this process would theoretically be a population in which every member had exactly the same genes as every other member. This is a practical impossibility, but the Joneses whom we fight are a tragic demonstration of the fact that the process need not be pushed to its ultimate extreme to dislocate the life of a planet and cause endless misery to its dwellers.
@@ -304,9 +304,9 @@ The simplest statement of the problem they found was in the paper-backed “Why 
 “From our very earliest records there have been Joneses. It is theorized that this gangling redheaded type was well represented aboard the original colonizing ship, but some experts believe one Jones type and the workings of chance would be sufficient to produce the unhappy situation of type-dominance.
 
 ===Chinese===
-“本行星是殖民开拓出来的，据信来自半传说的行星地球。（顺带一提，著名的地球档案馆那座建筑令人费解的名字，据说就源于这一事实。）可以推定，殖民者的数量起初很少，大约几百人。尽管世代更迭，行星上的人口大为增加，但从遗传学上说，这个种群始终很小。同样的那些遗传单位被翻来覆去地组合、再组合，却没有新的加入。而遗传学有一条定律：在小种群里，变异会趋于抹平，每个成员都趋于变得和其他成员一个样。所谓未固定的基因，随着世代流逝而丢失；这一过程的终点产物，在理论上是一个人人基因完全相同的种群。这在实际上不可能，但我们与之作战的琼斯人却悲惨地证明：这一过程不必推到终极极致，就足以搞乱一颗行星的生活，给它的居民带来无穷的苦难。
+「本行星是殖民开拓出来的，据信来自半传说的行星地球。（顺带一提，著名的地球档案馆那座建筑令人费解的名字，据说就源于这一事实。）可以推定，殖民者的数量起初很少，大约几百人。尽管世代更迭，行星上的人口大为增加，但从遗传学上说，这个种群始终很小。同样的那些遗传单位被翻来覆去地组合、再组合，却没有新的加入。而遗传学有一条定律：在小种群里，变异会趋于抹平，每个成员都趋于变得和其他成员一个样。所谓未固定的基因，随着世代流逝而丢失；这一过程的终点产物，在理论上是一个人人基因完全相同的种群。这在实际上不可能，但我们与之作战的琼斯人却悲惨地证明：这一过程不必推到终极极致，就足以搞乱一颗行星的生活，给它的居民带来无穷的苦难。
 
-“从我们最早的记录起，就有琼斯人。有一种理论认为，这种瘦长红发的类型在最初那艘殖民船上为数不少；但也有一些专家相信，只要有一个琼斯型，加上偶然性的作用，就足以造成这种类型占统治地位的不幸局面。
+「从我们最早的记录起，就有琼斯人。有一种理论认为，这种瘦长红发的类型在最初那艘殖民船上为数不少；但也有一些专家相信，只要有一个琼斯型，加上偶然性的作用，就足以造成这种类型占统治地位的不幸局面。
 
 ===Original===
 “Some twenty-five years ago Joneses were everywhere among us and not, as now, withdrawn to South Continent and organized into a ruthless aggressor nation. They made up about thirty percent of the population and had become a closely knit organization devoted to mutual help. They held the balance of political power in every election from the municipal to the planetary level and virtually monopolized production and finance. There were fanatics and rabble-rousers among them who readily exploited a rising tide of discontent over a series of curbing laws, finally pushed through by a planetary majority, united at last in self-defense against the rapacity and ruthless self-interest of the Joneses.
@@ -314,9 +314,9 @@ The simplest statement of the problem they found was in the paper-backed “Why 
 “The Joneses withdrew en masse to South Continent. Some sincerely wished them well; others scoffed at the secession as a sulky and childish gesture. Only a handful of citizens guessed the terrible truth, and were laughed at for their pains. Five years after their withdrawal the Joneses returned across the Vandemeer Peninsula and the war had begun.
 
 ===Chinese===
-“大约二十五年前，琼斯人还遍布我们中间，而不像现在这样退守南大陆、组织成一个冷酷的侵略国家。他们约占总人口的百分之三十，已结成一个致力于互助的紧密组织。从市政选举到全星选举，他们掌握着每一次选举的政治天平，实际上垄断了生产与金融。他们中间有狂热分子和煽动家，轻易地利用了民众对一系列限制法案日益高涨的不满——那些法案最终由全星多数通过，这多数人终于在自卫中团结起来，反抗琼斯人的贪婪与无情的自私。
+「大约二十五年前，琼斯人还遍布我们中间，而不像现在这样退守南大陆、组织成一个冷酷的侵略国家。他们约占总人口的百分之三十，已结成一个致力于互助的紧密组织。从市政选举到全星选举，他们掌握着每一次选举的政治天平，实际上垄断了生产与金融。他们中间有狂热分子和煽动家，轻易地利用了民众对一系列限制法案日益高涨的不满——那些法案最终由全星多数通过，这多数人终于在自卫中团结起来，反抗琼斯人的贪婪与无情的自私。
 
-“琼斯人集体迁往南大陆。有人真诚地祝他们好运；也有人嘲笑这场分离是赌气的孩子气举动。只有寥寥几个公民猜到了可怕的真相，还为此白白被人笑话。撤退五年之后，琼斯人越过范德米尔半岛打了回来，战争开始了。
+「琼斯人集体迁往南大陆。有人真诚地祝他们好运；也有人嘲笑这场分离是赌气的孩子气举动。只有寥寥几个公民猜到了可怕的真相，还为此白白被人笑话。撤退五年之后，琼斯人越过范德米尔半岛打了回来，战争开始了。
 
 ===Original===
 “A final word. There has been much loose talk among the troops about the slogan of the Joneses, which goes LT = L0e−T / 2N. Some uninformed people actually believe it is an invocation which gives the Joneses supernatural power and invulnerability. It is not. It is merely an ancient and well-known formula in genetics which quantitatively describes the loss of unfixed genes from a population. By mouthing this formula, the Joneses are simply expressing in a compact way their ruthless determination that all genes except theirs shall disappear from the planet and the Joneses alone survive. In the formula LT means the number of genes after the lapse of T years, L0 means the original number of genes, e means the base of the natural system of logarithms and N means number of generations.”
@@ -324,9 +324,9 @@ The simplest statement of the problem they found was in the paper-backed “Why 
 The surgeon said slowly and with wonder: “So *that* was my God!” He stretched out his hands before him. The fingers were rock-steady.
 
 ===Chinese===
-“最后说一句。军中流传着不少关于琼斯人口号的闲话，那口号是 LT = L0e−T / 2N。一些不明真相的人竟然相信，这是一句咒语，赋予琼斯人超自然的力量和刀枪不入之身。并非如此。它不过是遗传学里一个古老而著名的公式，定量地描述一个种群中未固定基因的流失。琼斯人把这句公式挂在嘴上，不过是把他们冷酷的决心压缩成一句话：除他们的基因外，一切基因都应从这颗行星上消失，唯有琼斯人存活。公式中，LT 表示经过 T 年后基因的数目，L0 表示基因的初始数目，e 表示自然对数系的底，N 表示世代数。”
+「最后说一句。军中流传着不少关于琼斯人口号的闲话，那口号是 LT = L0e−T / 2N。一些不明真相的人竟然相信，这是一句咒语，赋予琼斯人超自然的力量和刀枪不入之身。并非如此。它不过是遗传学里一个古老而著名的公式，定量地描述一个种群中未固定基因的流失。琼斯人把这句公式挂在嘴上，不过是把他们冷酷的决心压缩成一句话：除他们的基因外，一切基因都应从这颗行星上消失，唯有琼斯人存活。公式中，LT 表示经过 T 年后基因的数目，L0 表示基因的初始数目，e 表示自然对数系的底，N 表示世代数。」
 
-医生缓缓地、满怀惊叹地说：“原来*那*就是我的神！”他把双手伸到面前。手指稳如磐石。
+医生缓缓地、满怀惊叹地说：「原来*那*就是我的神！」他把双手伸到面前。手指稳如磐石。
 
 ===Original===
 Ross left him and paced the corridor uneasily. Fine. Now he knew. Lost genes in genetically small populations. On Halsey’s Planet, some fertility gene, no doubt. On Azor, a male-sex-linked gene that provides men with the backbone required to come out ahead in the incessant war of the genders? Bernie was a gutless character. Here, all too many genes determining somatotype. On the planets that had dropped out of communication, who knew? Scientific-thought genes? Sex-drive-determining genes?
@@ -364,7 +364,7 @@ The answer was: on their bellies. They trudged through the forest for hours, ski
 
 这么说。排除不可能的，剩下的无论多么难以置信，都是真相。那么，他的计算里确实有个错。而一劳永逸验证这一点的办法，就是回到星舰上去。
 
-罗斯转身回到藏书室。“医生，”他喊道，“咱们怎么出去？”
+罗斯转身回到藏书室。「医生，」他喊道，「咱们怎么出去？」
 
 答案是：用肚皮贴地。他们在森林里跋涉了几个钟头，绕着路走，每当可疑的声响警告附近可能有人，就躲起来。人民警察知道他们在林子里；这一点毫无疑问。而一走出禁忌区，他们就得匍匐爬行。
 
@@ -384,21 +384,19 @@ Ross nodded invisibly in the dark. He had a thought, and suppressed it. But it w
 No, there wasn’t any doubt of it. Things were definitely looking up!
 
 ===Chinese===
-过了天黑很久，罗斯和医生才带着一身划伤和酸痛，赶到琼斯公路畔的小村琼西村（Jonesie-on-the-Pike）。借着村里唯一一扇透着人气的窗户的光，医生看了罗斯一眼，吓了一跳，打了个寒战。“你在这儿等着，”他命令道。“躲到灌木底下去——你的胡子蹭掉了。”
+过了天黑很久，罗斯和医生才带着一身划伤和酸痛，赶到琼斯公路畔的小村琼西村（Jonesie-on-the-Pike）。借着村里唯一一扇透着人气的窗户的光，医生看了罗斯一眼，吓了一跳，打了个寒战。「你在这儿等着，」他命令道。「躲到灌木底下去——你的胡子蹭掉了。」
 
 罗斯看着医生敲门，被让了进去。接下来的谈话他听不见，但他看见医生的手伸进口袋，然后握住门口那个人影的手。这才是全银河通用的语言，罗斯明白；他只希望屋主是个诚实的人——也就是说，收了贿赂就真办事的人，而不是转头向人民警察告发他们。毫无疑问，他们的体貌特征早就广播出去了；进来那段路上一定布满了电视扫描器。
 
-门又开了，医生轻快地走出来。他大步走到街上，沿路走出十来步，等罗斯跟上来。“成了，”医生低声说。“半小时后有车来接咱们，就在前面四分之一英里左右的路上。走吧。”
+门又开了，医生轻快地走出来。他大步走到街上，沿路走出十来步，等罗斯跟上来。「成了，」医生低声说。「半小时后有车来接咱们，就在前面四分之一英里左右的路上。走吧。」
 
-“跟你说话的那个人怎么办？”罗斯问。“他不会告发我们吗？”
+「跟你说话的那个人怎么办？」罗斯问。「他不会告发我们吗？」
 
-医生轻笑。“我用私藏请他喝了口琼斯汁，”他说。“不会的，他谁也不会告发，至少醒过来之前不会。”
+医生轻笑。「我用私藏请他喝了口琼斯汁，」他说。「不会的，他谁也不会告发，至少醒过来之前不会。」
 
 罗斯在黑暗里点了点头，谁也看不见。他冒出一个念头，把它压了下去。可它不肯老实。他小心翼翼地再让它从潜意识里渗上来，翻来覆去从每个角度审视。
 
 不，毫无疑问。情况分明在好转！
-
----
 
 ===Original===
 Ben Jones roared, “Just what the hell do you think you’re doing, Doc?”
@@ -412,15 +410,15 @@ The doctor didn’t change his mild expression. He took a short, unhurried step 
 Ben Jones reeled back from the slap, his mouth open, hand to his face. “Hey!” he squawked.
 
 ===Chinese===
-本·琼斯吼道：“你到底他妈的在干什么，医生？”
+本·琼斯吼道：「你到底他妈的在干什么，医生？」
 
-医生把罗斯推进门，转身面对另一个琼斯。他温和地问：“什么？”
+医生把罗斯推进门，转身面对另一个琼斯。他温和地问：「什么？」
 
-“你听见了！”本·琼斯叫嚣道。“我放你带这一个出去，说不定就已经是错了。可我凭琼斯绝不容你把三个都带出这儿。你到底想搞什么名堂？”
+「你听见了！」本·琼斯叫嚣道。「我放你带这一个出去，说不定就已经是错了。可我凭琼斯绝不容你把三个都带出这儿。你到底想搞什么名堂？」
 
 医生脸上的温和纹丝不变。他从容不迫地向前迈了一小步。*啪。*
 
-本·琼斯被这一巴掌打得踉跄后退，张着嘴，手捂着脸。“喂！”他尖叫。
+本·琼斯被这一巴掌打得踉跄后退，张着嘴，手捂着脸。「喂！」他尖叫。
 
 ===Original===
 The doctor said levelly, “I’m telling you this just one time, Ben. *Don’t cross me.* You’ve got the guns, but I’ve got these.” He held up his spread hands. “You can shoot me, I won’t deny that. But you can’t make me do your dirty work for you. From now on things go my way—with these three people, with my own life, with the bootleg plastic surgery we do to keep you in armored cars. Or else there won’t *be* any plastic surgery.”
@@ -434,15 +432,15 @@ The other two Joneses in the room shuffled and looked uncomfortable. One of them
 The look that Ben Jones gave him was pure poison, but the man stood up to it, and in a minute Ben Jones looked away. “Sure,” he said distantly. “You go right ahead, Doc. We’ll talk this over again later on, when we’ve all had a chance to cool off.”
 
 ===Chinese===
-医生平声说：“这话我只跟你说一遍，本。*别跟我作对。*你们有枪，可我有这个。”他举起张开的双手。“你可以毙了我，这我不否认。可你没法逼我替你们干脏活。从今往后，事情得按我的方式办——对这三个人，对我自己的命，对咱们为让你坐上装甲车而偷偷干的那种黑市整形。不然的话，就*别想再有*什么整形了。”
+医生平声说：「这话我只跟你说一遍，本。*别跟我作对。*你们有枪，可我有这个。」他举起张开的双手。「你可以毙了我，这我不否认。可你没法逼我替你们干脏活。从今往后，事情得按我的方式办——对这三个人，对我自己的命，对咱们为让你坐上装甲车而偷偷干的那种黑市整形。不然的话，就*别想再有*什么整形了。」
 
-本·琼斯咽了口唾沫，罗斯看得出这人在天人交战。过了一会儿他说：“犯不上动气嘛，医生。咱们不是一直处得挺好？只是，也许你没意识到这三个有多危险——”
+本·琼斯咽了口唾沫，罗斯看得出这人在天人交战。过了一会儿他说：「犯不上动气嘛，医生。咱们不是一直处得挺好？只是，也许你没意识到这三个有多危险——」
 
-“闭嘴，”医生说。“对吧，伙计们？”
+「闭嘴，」医生说。「对吧，伙计们？」
 
-屋里另外两个琼斯挪着脚，面有难色。其中一个说：“别发火，本，可这事儿看起来还真像他说得对。你来之前我们跟医生小小谈了谈。账是算得通的，你不得不服。活是他干的；咱们就该让他也有点发言权。”
+屋里另外两个琼斯挪着脚，面有难色。其中一个说：「别发火，本，可这事儿看起来还真像他说得对。你来之前我们跟医生小小谈了谈。账是算得通的，你不得不服。活是他干的；咱们就该让他也有点发言权。」
 
-本·琼斯投给他的目光淬满了毒，可那人扛住了，一分钟后本·琼斯移开了眼。“行啊，”他冷冷地说。“你尽管去，医生。这事咱们回头再谈，等大家都有机会消消气。”
+本·琼斯投给他的目光淬满了毒，可那人扛住了，一分钟后本·琼斯移开了眼。「行啊，」他冷冷地说。「你尽管去，医生。这事咱们回头再谈，等大家都有机会消消气。」
 
 ===Original===
 The doctor nodded coldly and followed Ross out. Helena and Bernie, suitably Jonesified for the occasion, were already in the car; Ross and the doctor jumped in with them, and they drove away. Now that the strain was relaxed a bit the doctor was panting, but there was a grin on his lips. “Son-of-a-Jones,” he said happily, “I’ve been waiting five years for this day!”
@@ -458,19 +456,17 @@ Ross’s eyes widened. “Not even you, Doc?”
 “Sure,” said Ross confidently. “And Doc—welcome to our party.”
 
 ===Chinese===
-医生冷冷点头，跟着罗斯出去了。海伦娜和伯尼已按场合做了得体的琼斯化打扮，正在车里等着；罗斯和医生跳进去，车开走了。弦一松下来，医生便喘个不停，嘴角却挂着笑。“琼斯娘的，”他快活地说，“这一天我等了五年！”
+医生冷冷点头，跟着罗斯出去了。海伦娜和伯尼已按场合做了得体的琼斯化打扮，正在车里等着；罗斯和医生跳进去，车开走了。弦一松下来，医生便喘个不停，嘴角却挂着笑。「琼斯娘的，」他快活地说，「这一天我等了五年！」
 
-罗斯问：“没事吧？他们不会追来？”
+罗斯问：「没事吧？他们不会追来？」
 
-“不会，本·琼斯不会。他有自己的办事路数。不过，要是我们蠢到再回那儿去——趁我不在，他有机会跟其他人嘀咕过之后——那就是另一回事了。可我们不回去。”
+「不会，本·琼斯不会。他有自己的办事路数。不过，要是我们蠢到再回那儿去——趁我不在，他有机会跟其他人嘀咕过之后——那就是另一回事了。可我们不回去。」
 
-罗斯瞪大眼睛。“连你也不回去，医生？”
+罗斯瞪大眼睛。「连你也不回去，医生？」
 
-“尤其是我。”医生专心开车。过了一会儿：“要是我把你们送到接头点，从那儿你们找得到自己的船吗？”他问。
+「尤其是我。」医生专心开车。过了一会儿：「要是我把你们送到接头点，从那儿你们找得到自己的船吗？」他问。
 
-“找得到，”罗斯信心十足。“还有，医生——欢迎入伙。”
-
----
+「找得到，」罗斯信心十足。「还有，医生——欢迎入伙。」
 
 ===Original===
 Space had never looked better.
@@ -488,7 +484,7 @@ He threw his pencil across the room and swore. “I don’t get it,” he compla
 
 可他交叉核对星图后发现，它几乎朝着完全相反的方向去了，去了琼斯星。
 
-他把铅笔摔过整个舱房，咒骂起来。“我搞不懂，”他抱怨道。
+他把铅笔摔过整个舱房，咒骂起来。「我搞不懂，」他抱怨道。
 
 ===Original===
 “It’s probably broken, Ross,” Helena told him seriously. “You know how machines are. They’re *always* doing something funny just when you least expect it.”
@@ -508,21 +504,21 @@ Ross gritted his teeth and doggedly started all over again with the computations
 “My goodness, Ross don’t *yell* at me! There was that silly light flashing all the time. It was driving me out of my *mind*. Well, I knew *perfectly* well that I wasn’t going to get anywhere if it was going to act like *that*, so I just—”
 
 ===Chinese===
-“它多半是坏了吧，罗斯，”海伦娜一本正经地告诉他。“机器就是那样。*偏偏*在你最想不到的时候，干出点什么滑稽事来。”
+「它多半是坏了吧，罗斯，」海伦娜一本正经地告诉他。「机器就是那样。*偏偏*在你最想不到的时候，干出点什么滑稽事来。」
 
 罗斯把回嘴的话狠狠咬碎在牙关里。伯尼也贡献了他的只言片语，连萨姆·琼斯医生——他的种族连太空飞行的记忆都已失落——也提了一条建议。罗斯把他们统统骂了一遍，然后又腾出时间骂了操舵板、骂了星舰、骂了哈兰德、骂了韦斯利，最要命的是骂了他自己。
 
-海伦娜示威似的转过背去。她对伯尼说：“瞧罗斯那副样子，有时候你真会以为，全世界*就他一个人*摆弄过这玩意儿。天哪，我*早就知道*那块破板子*靠不住*！我自己不是也跟它打过一模一样的交道吗？”
+海伦娜示威似的转过背去。她对伯尼说：「瞧罗斯那副样子，有时候你真会以为，全世界*就他一个人*摆弄过这玩意儿。天哪，我*早就知道*那块破板子*靠不住*！我自己不是也跟它打过一模一样的交道吗？」
 
 罗斯咬紧牙关，倔着头把去地球的计算从头再来了一遍。然后，他慢慢地愣住了。
 
-“海伦娜，”他悄声说。“你打过什么交道？”
+「海伦娜，」他悄声说。「你打过什么交道？」
 
-“就是现在这个呀！你*不记得*了吗，罗斯？你和伯尼蹲班房、我不得不去救你们那回？”
+「就是现在这个呀！你*不记得*了吗，罗斯？你和伯尼蹲班房、我不得不去救你们那回？」
 
-“出了什么事？”罗斯喊道。
+「出了什么事？」罗斯喊道。
 
-“天哪，罗斯，别冲我*嚷嚷*！那个小灯一直闪呀闪的，快把我逼*疯*了。后来嘛，我*完全*明白，它要是老*那么*闹腾，我哪儿也到不了，所以我就——”
+「天哪，罗斯，别冲我*嚷嚷*！那个小灯一直闪呀闪的，快把我逼*疯*了。后来嘛，我*完全*明白，它要是老*那么*闹腾，我哪儿也到不了，所以我就——」
 
 ===Original===
 Ross, eyes glazed, robotlike, lifted the cover off the main Wesley unit. Down at the socket of the alarm signal, shorting out two delicately machined helices that were a basic part of the Wesley drive, wedged between an eccentric vernier screw and a curious crystalline lattice, was—the hairpin.
@@ -544,16 +540,16 @@ She got only icy stares. After a while she sulkily began setting up the Wesley b
 ===Chinese===
 罗斯目光发直，机器人似的掀开了韦斯利主机组的外盖。在警报信号的插座那儿，把韦斯利驱动基础部件的两只精密加工的螺旋线圈短接起来、楔在一颗偏心微调螺丝和一格古怪的晶格之间的，是——那只发夹。
 
-他把它拈出来，难以置信地瞪着。“手册上写着，‘任何低于 C-十二级的技术员，一律不得对韦斯利驱动装置的任何部分作任何改动。’她不喜欢警报响。于是她把它修好了。用一只发夹。”
+他把它拈出来，难以置信地瞪着。「手册上写着，『任何低于 C-十二级的技术员，一律不得对韦斯利驱动装置的任何部分作任何改动。』她不喜欢警报响。于是她把它修好了。用一只发夹。」
 
-海伦娜咯咯笑着向伯尼求援。“他是不是能笑*死人*？”她问。
+海伦娜咯咯笑着向伯尼求援。「他是不是能笑*死人*？」她问。
 
-罗斯双目无光，双手抽搐。“杀人，”他咕哝着，朝海伦娜逼近。“杀人，杀人，杀人——”
+罗斯双目无光，双手抽搐。「杀人，」他咕哝着，朝海伦娜逼近。「杀人，杀人，杀人——」
 
-“救命啊！”她尖叫。
+「救命啊！」她尖叫。
 
 两个男人借助琼斯医生药袋里的一针剂，总算把罗斯制住了。
 
-海伦娜眼泪汪汪，努力向其他人解释：“根本就*毫无*缘由嘛——”
+海伦娜眼泪汪汪，努力向其他人解释：「根本就*毫无*缘由嘛——」
 
 她只换来一片冰冷的瞪视。过了一会儿，她赌着气开始为跃迁地球设定韦斯利操舵板。

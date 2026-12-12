@@ -14,7 +14,7 @@ Dick nodded.
 “No other signs of violence. No blood on the floor,” mused Sneed, and stared up at the open skylight. “I’m too fat to go up there. See what you can find.”
 
 ===Chinese===
-“那扇门上有血迹，你注意到了吗？就在下面靠底的地方。”斯尼德说着，把手电顺着门板一路照过去。“还有指纹，相当清楚！不管来的是谁，他曾把手伸到门底下，想把门从铰链上抬起来——你瞧这指纹的大小！这就是那位拜访过你的先生，马丁！
+“那扇门上有血迹，你注意到了吗？就在下面靠底的地方。”斯尼德说着，把手电顺着门板一路照过去。“还有指纹，相当清楚！不管来的是谁，他曾把手伸到门底下，想把门从铰链上抬起来——你瞧这指纹的大小！这就是那位拜访过你的先生，马丁！”
 
 迪克点了点头。
 

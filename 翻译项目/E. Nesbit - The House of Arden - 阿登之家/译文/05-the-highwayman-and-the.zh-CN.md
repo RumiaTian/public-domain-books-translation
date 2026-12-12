@@ -41,6 +41,7 @@ And as they sat there it came over Elfrida suddenly how good a place it was and 
  Mouldiwarp, come out of the mould.”
 
 ===Chinese===
+
 早饭吃过，他们走到外头那片草地上；城堡颓败的墙垣灰扑扑、庄严严地四面耸起，墙缝里长出桂竹香和柳穿鱼。他们在圆脸蛋、白褶边的雏菊中间坐下，互相讲着各自想了些什么——或者自以为想了些什么——在他们回到人人惧怕波尼的那些年月里的时候。
 
 城堡的草皮绿得很，雏菊白得很，太阳照在万物上，一片堂堂的金黄。
@@ -50,7 +51,7 @@ And as they sat there it came over Elfrida suddenly how good a place it was and 
 > 「阿登，阿登，阿登，
 > 草地、城堡和花园；
 > 雏菊、青草、金黄的桂竹香——
-> 穆迪沃普，快从泥土里出来吧。
+> 穆迪沃普，快从泥土里出来吧。」
 
 ===Original===
 “That’s more like poetry, that is,” said the Mouldiwarp, sitting on the green grass between the children; “more lik’n anything I’ve heard ye say yet﻿—so ’tis. An’ now den, what is it for you dis fine day an’ all?”
@@ -117,6 +118,7 @@ The daisies marched very steadily, like little people who knew their business ve
 It was. On the pure green face of the lawn was an enormous circle marked by a thick line of closely packed white daisies. Within it were the figures that are on the face of a clock﻿—all twelve of them. The hands were of white daisies, too, both the minute hand and the hand that marks the hours, and between the VI and the centre was a smaller circle, also white and of daisies﻿—round which they could see a second hand move﻿—a white second hand formed of daisies wheeling with a precision that would have made the haughtiest general in the land shed tears of pure admiration.
 
 ===Chinese===
+
 「它们*到底*要干什么？」埃德雷德问，不过埃尔弗丽达自然答不上来。
 
 雏菊们行进得非常稳当，像一伙儿深知自己差事的小人儿。它们集结成团，一团团又汇成大军。平滑草地的某些地段上，某些连队停下来，就地站定了。
@@ -125,7 +127,7 @@ It was. On the pure green face of the lawn was an enormous circle marked by a th
 
 「可不是摆图样嘛！」埃尔弗丽达喊道。「看哪！看哪！是钟。」
 
-正是。纯净的绿草面上，一个巨大的圆圈由密密排成一粗线的白雏菊标了出来。圈里是钟面上该有的数字——整整十二个。指针也是白雏菊做的，分针一根，报时的一根；在VI与钟心之间还有一个小些的圆圈，也是白的，也是雏菊的——他们看得见一根秒针绕着它转——一根由雏菊组成、转动得分毫不差的白色秒针，那份精确劲儿，足以叫全国最傲慢的将军也洒下纯粹出于敬仰的泪水。
+正是。纯净的绿草面上，一个巨大的圆圈由密密排成一粗线的白雏菊标了出来。圈里是钟面上该有的数字——整整十二个。指针也是白雏菊做的，分针一根，报时的一根；在六点钟（VI）与钟心之间还有一个小些的圆圈，也是白的，也是雏菊的——他们看得见一根秒针绕着它转——一根由雏菊组成、转动得分毫不差的白色秒针，那份精确劲儿，足以叫全国最傲慢的将军也洒下纯粹出于敬仰的泪水。
 
 ===Original===
 With one accord the two children blundered down the dark, dusty, cobwebby, twisty stairs of the gate tower and rushed across the lawn. In the very centre of the clock-face sat the Mouldiwarp, looking conscious and a little conceited.

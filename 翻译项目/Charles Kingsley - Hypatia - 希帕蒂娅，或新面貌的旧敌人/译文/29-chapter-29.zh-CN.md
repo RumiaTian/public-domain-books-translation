@@ -10,11 +10,12 @@ Philammon saw Raphael rush across the street into the Museum gardens. His last w
 There Philammon awaited a full half-hour. It seemed to him hours, days, years. And yet Raphael did not return: and yet no guards appeared. Was the strange Jew a traitor? Impossible!—his face had shown a desperate earnestness of terror as intense as Philammon’s own.… Yet why did he not return?
 
 ===Chinese===
+
 这么说，阿玛尔（the Amal）带来的消息竟是真的？
 
 菲拉蒙（Philammon）眼看着拉斐尔·阿本-以斯拉（Raphael Aben-Ezra）冲过街心，奔进博物院（Museum）的园林。他临走时留下的话，是命菲拉蒙原地等候；少年听从了他。放拉斐尔出门的黑皮肤看门人带着几分倨傲告诉他：自家女主人谁也不见，任何口信也不收。可菲拉蒙心意已决：他抱怨日头毒辣，悄悄躲到一道扶壁背后，蜷身坐在石板地上，蓄势待发，只待最后一拼。那奴隶瞠目看着他：可他早已见惯了哲学家们种种古怪的行径；便谢过众神，庆幸自己不曾投生到这一种身份里，退回他那看门的小屋，把整件事忘到脑后。
 
-菲拉蒙就在那里足足候了一个半钟头。在他心目中，那仿佛是几个时辰、几日、几年。可拉斐尔仍不回来：也没有卫兵出现。那个奇怪的犹太人莫非是个奸细？绝不可能！——他脸上那一副拼命般的、极其恳切的恐惧之色，与菲拉蒙自己心头之惧同样深切。……可他为何还不回来？
+菲拉蒙就在那里足足候了半个钟头。在他心目中，那仿佛是几个钟头、几日、几年。可拉斐尔仍不回来：也没有卫兵出现。那个奇怪的犹太人莫非是个奸细？绝不可能！——他脸上那一副拼命般的、极其恳切的恐惧之色，与菲拉蒙自己心头之惧同样深切。……可他为何还不回来？
 
 ===Original===
 Perhaps he had found out that the streets were clear; their mutual fears groundless.… What meant that black knot of men some two hundred yards off, hanging about the mouth of the side street, just opposite the door which led to her lecture-room? He moved to watch them: they had vanished. He lay down again and waited.… There they were again. It was a suspicious post. That street ran along the back of the Caesareum, a favourite haunt of monks, communicating by innumerable entries and back buildings with the great Church itself.… And yet, why should there not be a knot of monks there? What more common in every street of Alexandria? He tried to laugh away his own fears. And yet they ripened, by the very intensity of thinking on them, into certainty. He knew that something terrible was at hand. More than once he looked out from his hiding-place—the knot of men were still there;… it seemed to have increased, to draw nearer. If they found him, what would they not suspect? What did he care? He would die for her, if it came to that—not that it could come to that: but still he must speak to her—he must warn her. Passenger after passenger, carriage after carriage passed along the street: student after student entered the lecture-room; but he never saw them, not though they passed him close. The sun rose higher and higher, and turned his whole blaze upon the corner where Philammon crouched, till the pavement scorched like hot iron, and his eyes were dazzled by the blinding glare: but he never heeded it. His whole heart, and sense, and sight, were riveted upon that well-known door, expecting it to open.…
@@ -80,7 +81,8 @@ And he struggled in vain to pierce the dense mass of Parabolani and monks, who, 
 Yes. On into the church itself! Into the cool dim shadow, with its fretted pillars, and lowering domes, and candles, and incense, and blazing altar, and great pictures looking from the walls athwart the gorgeous gloom. And right in front, above the altar, the colossal Christ watching unmoved from off the wall, His right hand raised to give a blessing—or a curse?
 
 ===Chinese===
-他拼命想挤进那抚慰弟兄会（parabolani）的修士与修士所结成的人墙——他们与鱼妇和码头工人混作一处，围着他们的猎物又跳又喊：可徒劳无功。然而他所做不到的，另一个比他更弱小的人却做到了——正是那小个子看门人。他不知从何处、不知怎样，竟如从地底钻出一般，狂暴地跃起在人丛最稠密处，操着刀子、牙齿和指甲，像一只狠毒的野猫，朝他心目中的偶像一路撕扑过去。唉！他自己反倒被掀翻在地，从台阶上滚了下去，半死不活地躺在那里痛苦地哭泣；而菲拉蒙已趁势从他身边跃起，冲进了教堂。
+
+他拼命想挤进那抚慰弟兄会（Parabolani）与修士所结成的人墙——他们与鱼妇和码头工人混作一处，围着他们的猎物又跳又喊：可徒劳无功。然而他所做不到的，另一个比他更弱小的人却做到了——正是那小个子看门人。他不知从何处、不知怎样，竟如从地底钻出一般，狂暴地跃起在人丛最稠密处，操着刀子、牙齿和指甲，像一只狠毒的野猫，朝他心目中的偶像一路撕扑过去。唉！他自己反倒被掀翻在地，从台阶上滚了下去，半死不活地躺在那里痛苦地哭泣；而菲拉蒙已趁势从他身边跃起，冲进了教堂。
 
 是的。一直冲进教堂里头去！冲进那清凉昏暗的阴影里，那里有雕花的支柱、低垂的穹顶、摇曳的烛光、袅袅的香烟、烈焰熊熊的祭坛，还有从墙上透过那富丽的昏暗俯视下来的巨幅圣像。而在正前方、祭坛上方，那尊巨大的基督像从墙上冷然俯视，一动不动，祂的右手举起，正要降福——还是降祸？
 
@@ -102,9 +104,10 @@ It was over. The shrieks had died away into moans; the moans to silence. How lon
 “To the Cinaron! Burn the bones to ashes! Scatter them into the sea!” And the mob poured past him again.…
 
 ===Chinese===
+
 他被挤在一根柱子上，在那稠密的人丛中动弹不得，只能用双手紧捂双耳。可他捂不住那一声声惨叫！它们何时才会了结？发慈悲的上帝啊，他们究竟在干什么？把她撕成碎片么？是的，而且比那更甚。然而惨叫仍在继续，那尊伟大的基督也仍以那双沉静、令人难以忍受的眼睛俯视着菲拉蒙，不肯转脸而去。在祂的头顶，那道虹彩里写着：「我昨日、今日、直到永远，都是一样的！」菲拉蒙啊，与祂昔日在那犹太地（Judea）时一样么？那么，这些人又是谁，他们又在谁的圣殿里？他双手掩面，恨不得死去。
 
-结束了。惨叫已衰弱为呻吟；呻吟归于寂静。他在那里已经多久？一个时辰，还是一个永恒？谢天谢地，这事总算过去了！为她着想是解脱了——可他们呢？可他们无暇及此，因为穹顶之下又升起了一阵新的呼喊。
+结束了。惨叫已衰弱为呻吟；呻吟归于寂静。他在那里已经多久？一个钟头，还是一个永恒？谢天谢地，这事总算过去了！为她着想是解脱了——可他们呢？可他们无暇及此，因为穹顶之下又升起了一阵新的呼喊。
 
 「到西纳隆（Cinaron）去！把骨头烧成灰！撒到海里去！」那群暴民又从他身边涌过。……
 
@@ -166,7 +169,8 @@ Philammon looked up, but could not speak.
 “Then arise, and flee for your life into the farthest corner of the desert, ere the doom of Sodom and Gomorrha fall upon this accursed city. Have you father, mother, brother, sister—ay, cat, dog, or bird for which you care, within its walls?”
 
 ===Chinese===
-有时，痛苦的极其深重反倒是一种恩赐，它仁慈地将我们击晕过去，使我们再不能用思虑来折磨自己。菲拉蒙此刻正是如此。他坐在那里，自己也坐了多久也不知道。
+
+有时，痛苦的极其深重反倒是一种恩赐，它仁慈地将我们击晕过去，使我们再不能用思虑来折磨自己。菲拉蒙此刻正是如此。他坐在那里，自己也不知坐了多久。
 
 「她与众神同在了。」欧代蒙终于说道。
 
@@ -208,7 +212,8 @@ He sprang from the steps of the Caesareum, and turned up the street of the Museu
 Alas again! the whole of the dock-quarter was up and out. Every street poured its tide of furious fanatics into the main river; and ere he could reach Pelagia’s house the sun was set, and close behind him, echoed by ten thousand voices, was the cry of “Down with all heathens! Root out all Arian Goths! Down with idolatrous wantons! Down with Pelagia Aphrodite!”
 
 ===Chinese===
-他从凯撒里乌姆的台阶上一跃而起，转入了博物院那条街。唉！那已是一片人头攒动、怒吼如海的汪洋！他们正在劫掠提昂的宅子——那装满了多少记忆的宅子！那可怜的老人或许也已遭了毒手！可是——他的妹妹！他必须救她同逃。他便转进一条横街，想设法挤向前去。
+
+他从凯撒里乌姆的台阶上一跃而起，转入了博物院那条街。唉！那已是一片人头攒动、怒吼如海的汪洋！他们正在劫掠提昂的宅子——那装满了多少记忆的宅子！那可怜的老人或许也已遭了毒手！可是——他的姐姐！他必须救她同逃。他便转进一条横街，想设法挤向前去。
 
 再一声唉！整个码头区的人都倾巢而出。每一条街都把自己那一股狂怒的狂热之徒倾入那主流之中；未等他赶到佩拉吉娅的宅子，日头已经落山，紧贴在他身后，由一万个声音齐声呼应的，是那呼喊：「打倒一切异教徒！铲除一切阿里乌派（Arian）的哥特人（Goth）！打倒拜偶像的淫妇！打倒佩拉吉娅·阿佛洛狄忒（Pelagia Aphrodite）！」
 
@@ -266,6 +271,7 @@ But Pelagia only recoiled.
 “I have thought of them this day: and I do not believe you! No—I do not! God is not so cruel as you say! And if He were:—to lose my love, that is hell! Let me burn hereafter, if I do but keep him now!”
 
 ===Chinese===
+
 他追上去：可那老妖婆激切之情把她推拥向前，竟有年轻迈纳德斯（Maenad）一般的力气和脚力。菲拉蒙有一度几乎要从她身边越过。可他记起自己不识路径，便只紧紧跟在后面，让这逃亡者给他领路。
 
 一阶又一阶，他向上追，直到她忽然闪进一扇房门。菲拉蒙顿住。在他头顶几步之上，楼梯口露出了一片露天的夜空。那么他们已经接近屋顶了！又过片刻，那妖婆又从房里蹿出，转身仍要往上逃。菲拉蒙一把抓住她的胳膊，把她摔回那间空房，把她关在门里；便纵身几跃上了屋顶，与佩拉吉娅迎面相遇。
@@ -276,7 +282,7 @@ But Pelagia only recoiled.
 
 「不，不，」她低声答道，「我不能，我不能——他已经全原谅我了，全都原谅了！我是永远属于他的了！此刻他正身陷险境，他也许会受伤——啊，天哪！难道你要我做下这等下贱的事，在他危难之际抛弃他么？」
 
-「佩拉吉娅，佩拉吉娅，亲爱的妹妹！」菲拉蒙以哀痛欲绝的声音喊道，「想想罪的刑罚！想想地狱的痛苦！」
+「佩拉吉娅，佩拉吉娅，亲爱的姐姐！」菲拉蒙以哀痛欲绝的声音喊道，「想想罪的刑罚！想想地狱的痛苦！」
 
 「今天我想过这些了：而我不信你那一套！不——我不信！上帝并不像你说的那样残忍！纵然祂果真如此：——失去我所爱，那才是地狱！日后的火烧由它去罢，只要我此刻还能留住他！」
 
@@ -300,23 +306,24 @@ Pelagia was silent.
 Pelagia sprang towards her lover: Philammon caught her by the arm for one last despairing appeal: and in a moment, neither knew how, the Goth and the Greek were locked in deadly struggle, while Pelagia stood in silent horror, knowing that a call for help would bring instant death to her brother.
 
 ===Chinese===
+
 菲拉蒙呆立着，浑身发抖。他早年一切疑虑如一道电光闪过心头——那是在神庙洞穴之中，他曾看见那些浓妆艳抹的妇人在那里纵酒作乐，他为之战栗，问自己：她们要这样永远永远地燃烧下去么？
 
 「来！」他再一次喘着气说；他扑倒在她膝前，狂乱地恳求着，把一连串的吻落在她手上：全是徒然。
 
 「这是干什么？」一个声音如雷般喝道；不是米利暗的，而是阿玛尔的。他手无寸铁，却径直朝菲拉蒙扑来。
 
-「不要伤他！」佩拉吉娅尖叫道，「他是我哥哥——我曾跟你说起的那个哥哥！」
+「不要伤他！」佩拉吉娅尖叫道，「他是我弟弟——我曾跟你说起的那个弟弟！」
 
 「他来这里干什么？」阿玛尔喝道，他当即猜中了真相。
 
 佩拉吉娅默然不语。
 
-「我要把我这位信基督的妹妹，从一个阿里乌派异端的罪污拥抱中救出来；我非救她不可，否则便死！」
+「我要把我这位信基督的姐姐，从一个阿里乌派异端的罪污拥抱中救出来；我非救她不可，否则便死！」
 
 「阿里乌派？」阿玛尔笑道，「你不如干脆说异教徒，把实话讲出来罢，年轻的傻瓜！佩拉吉娅，你愿意跟他走么，到那沙堆里去做修女？」
 
-佩拉吉娅朝她的情人扑过去：菲拉蒙抓住她的胳膊，作最后一次绝望的央求：刹那之间，谁也说不清是怎么回事，那哥特人和那希腊人已扭作一团，拼起命来；佩拉吉娅默默惊恐地站着——她知道，只要她一喊救命，便要立刻断送她哥哥的性命。
+佩拉吉娅朝她的情人扑过去：菲拉蒙抓住她的胳膊，作最后一次绝望的央求：刹那之间，谁也说不清是怎么回事，那哥特人和那希腊人已扭作一团，拼起命来；佩拉吉娅默默惊恐地站着——她知道，只要她一喊救命，便要立刻断送她弟弟的性命。
 
 ===Original===
 It was over in a few seconds. The Goth lifted Philammon like a baby in his arms, and bearing him to the parapet, attempted to hurl him into the canal below. But the active Greek had wound himself like a snake around him, and held him by the throat with the strength of despair. Twice they rolled and tottered on the parapet; and twice recoiled. A third fearful lunge—the earthen wall gave way; and down to the dark depths, locked in each other’s arms, fell Goth and Greek.
@@ -348,9 +355,10 @@ He alone suspected that Philammon had been there; and shuddering at the thought 
 But all knew that Pelagia had been on the tower; all had seen the Amal go up thither. Where were they now? And why was the little postern gate found open, and shut only just in time to prevent the entrance of the mob?
 
 ===Chinese===
+
 五分钟之后，菲拉蒙浑身湿透、青肿、淌着血，正沿着小巷尽头的水边石阶爬上来。一个妇人从那扇小角门里冲出，站在河岸的边上，双手紧握，向运河里凝望。明月正照在她脸上。那是佩拉吉娅。她看见了他，认出了他，便向后退。
 
-「妹妹！——我的妹妹！原谅我！」
+「姐姐！——我的姐姐！原谅我！」
 
 「杀人凶手！」她尖叫一声，把他伸出的双手一掌打开，发狂般顺着过道奔了上去。
 
@@ -526,9 +534,10 @@ The mob had weltered and howled ineffectually around the house for some half-hou
 And then began a murder grim and great. From three different doors issued a line of Goths, whose helmets and mail-shirts made them invulnerable to the clumsy weapons of the mob, and began hewing their way right through the living mass, helpless from their close-packed array. True, they were but as one to ten; but what are ten curs before one lion?… And the moon rose higher and higher, staring down ghastly and unmoved upon that doomed court of the furies, and still the bills and swords hewed on and on, and the Goths drew the corpses, as they found room, towards a dark pile in the midst, where old Wulf sat upon a heap of slain, singing the praises of the Amal and the glories of Valhalla, while the shrieks of his lute rose shrill above the shrieks of the flying and the wounded, and its wild waltz-time danced and rollicked on swifter and swifter as the old singer maddened, in awful mockery of the terror and agony around.
 
 ===Chinese===
+
 那群暴民围着这座宅子徒劳地咆哮鼓噪了约莫半个钟头。可那高耸的院墙——临街的一面只在高层开着几扇窄窗——使这宅子成了一座攻不破的堡垒。忽然，那两扇铁门朝里拉开，向最前排的人显出了那座庭院：在月光下空荡荡、死寂、白惨惨地泛着光。他们一时倒退了几步，怀着一种朦胧的恐怖，唯恐有诈：可后面的人潮仍把他们向前挤压，于是那些杀害希帕蒂娅的凶手便一涌而入，直到院子里挤满了一群窒息的可怜虫，徒然地、狂怒地朝墙和柱子挤压。这时，从两侧拱廊之下，各冲出一队高大甲胄之士，把后续挤入者顶了回去；铁门顺着滑轨再度合拢——亚历山大城的那群野兽，到底落入了陷阱。
 
-于是开始了一场森严浩大的屠杀。从三道不同的门里，鱼贯走出一列列哥特人，他们的头盔和锁子甲使暴民手中笨拙的器械伤不得他们分毫，他们便在这挤作一团、无从施展的人肉之中一路砍杀过去。他们人数诚然不过一以当十；可十只癞皮狗在一头雄狮面前又算得了什么？……月轮愈升愈高，惨白而冷漠地俯视着那座厄运临头的复仇者之庭，阔剑与长刀仍在一路一路砍将下去；哥特人一有空隙便把尸首拖向中央那堆黑黝黝的尸山——老沃尔夫就坐在那一堆被杀之人上头，高唱着阿玛尔的功绩和瓦尔哈拉的荣光；他的琴声其声高亢，盖过了奔逃者和受伤者的惨叫，那狂野的圆舞曲节拍愈跳愈急，那老歌手自己也渐唱渐狂，以一种可怖的戏谑，嘲笑着四围的恐怖与苦痛。
+于是开始了一场森严浩大的屠杀。从三道不同的门里，鱼贯走出一列列哥特人，他们的头盔和锁子甲使暴民手中笨拙的器械伤不得他们分毫，他们便在这挤作一团、无从施展的人肉之中一路砍杀过去。他们人数诚然不过一以当十；可十只癞皮狗在一头雄狮面前又算得了什么？……月轮愈升愈高，惨白而冷漠地俯视着那座厄运临头的复仇者之庭，阔剑与长刀仍在一路一路砍将下去；哥特人一有空隙便把尸首拖向中央那堆黑黝黝的尸山——老沃尔夫就坐在那一堆被杀之人上头，高唱着阿玛尔的功绩和瓦尔哈拉的荣光；他的琴声高亢刺耳，盖过了奔逃者和受伤者的惨叫，那狂野的圆舞曲节拍愈跳愈急，那老歌手自己也渐唱渐狂，以一种可怖的戏谑，嘲笑着四围的恐怖与苦痛。
 
 ===Original===
 And so, by men and purposes which recked not of her, as is the wont of Providence, was the blood of Hypatia avenged in part that night. In part only. For Peter the Reader, and his especial associates, were safe in sanctuary at the Caesareum, clinging to the altar. Terrified at the storm which they had raised, and fearing the consequences of an attack upon the palace, they had left the mob to run riot at its will; and escaped the swords of the Goths to be reserved for the more awful punishment of impunity.

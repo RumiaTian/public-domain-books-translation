@@ -242,7 +242,7 @@ The boys looked round with less enthusiasm. “Number nine is the first with a c
 “Which the greens at the shops,” their hostess explained, “are by no means dependable upon. Here you has them on the premises, *and* of the best.”
 
 ===Chinese===
-「诸位先生，咱这里有的是*一间*房。」笑容满面的房东太太说。「还是间可人儿的房！多 snug 的一间小背阴屋——」
+「诸位先生，咱这里有的是*一间*房。」笑容满面的房东太太说。「还是间可人儿的房！多舒适的一间小背阴屋——」
 
 「我们看看吧。」巴尔布斯阴郁地说，一面随她进去。「我早料到会是这样！每家一间房！想来是看不到风景的？」
 
@@ -400,7 +400,7 @@ Clara was her niece, and full twenty years her junior; in fact, she was still at
 
 「我们优秀的女学监也不赞成双关语。」克拉拉说。「不过比一比倒可以，要是您愿意。让我自己挑火车，」她心里飞快地算了一下，补充道，「我保证遇到的火车比你多整整一半。」
 
-「除非你数得公道。」疯癫数学直截了当地打断。「记住，我们只数*路上*遇到的火车。你出发时同时出发的那班不能数，你到达时同时到达的那班也不能数。」
+「只要你数得公道，可不是这样。」疯癫数学直截了当地打断。「记住，我们只数*路上*遇到的火车。你出发时同时出发的那班不能数，你到达时同时到达的那班也不能数。」
 
 「那也只差*一*班车而已。」克拉拉说，这时她们转身进了车站。「可我从前没独自旅行过。下车时没人扶我。不过不要紧。比吧。」
 
@@ -660,7 +660,7 @@ Clara sighed. “Not *always*,” she reluctantly admitted. “And I can’t mak
 
 「我取了一个极端情形。」对方含泪答道。「我们优秀的女学监总说：『有疑而难决时，孩子们，就取极端情形。』我当时*确实*有疑。」
 
-「那法子回灵吗？」姨母问。
+「那法子回回灵吗？」姨母问。
 
 克拉拉叹了口气。「也*不是*回回都灵。」她勉勉强强地承认。「我也想不明白为什么。有一天她在训那些小女孩——她们喝茶时吵得要命，你知道——『闹得越响，果酱越少，反过来（vice versa）也一样。』我想她们准不懂『反过来』是什么意思：就给她们解释了。我说：『要是你们闹出无限的声响，就一点果酱也得不到：要是一点声响也不闹，就能得到无限多的果酱。』可我们优秀的女学监说这个例子不好。*为什么*不好呢？」她哀怨地加了一句。
 
@@ -758,7 +758,7 @@ But Clara was quite reckless. “I don’t care who it’s by!” she cried. “
 
 「说话当心，宝贝！」姨母插嘴道。「这可是皇家院士画的！」
 
-可克拉拉全豁出去了。「我才不管是画的！」她喊道。「我偏要给它打三个坏分！」
+可克拉拉全豁出去了。「我才不管是谁画的！」她喊道。「我偏要给它打三个坏分！」
 
 ===Original===
 Aunt and niece soon drifted away from each other in the crowd, and for the next half-hour Clara was hard at work, putting in marks and rubbing them out again, and hunting up and down for suitable pictures. This she found the hardest part of all. “I *can’t* find the one I want!” she exclaimed at last, almost crying with vexation.
@@ -788,7 +788,7 @@ Once more the sisters exchanged looks of alarm, and one of them whispered someth
 
 「会不会是一头大象，比如说？」另一位姐妹提示道。她们此刻还望得见《布朗中尉》。
 
-「我真不知道！」克拉拉冲口而出。「要知道，画的是什么*根本*不要紧，只要画得好就行！」
+「我真不知道！」克拉拉冲口而出。「要知道，画的是什么*根本*不要紧，只要选题好就行！」
 
 姐妹俩又一次惊慌地交换眼色，其中一个对另一个耳语了几句，克拉拉只听清了「疯」一个字。
 
@@ -1144,7 +1144,7 @@ Out came the ivory tablets once more. “What was it, then?” said her aunt.
 ===Chinese===
 「一杯柠檬水，一块三明治，一块饼干——哎呀我的天！」可怜的克拉拉喊道，那背诵史书般的庄重口吻陡然变成一声痛苦的哀号。
 
-「牙疼？」姨母一面平静地记下各项，一面说。两位姐妹立刻打开手袋，掏出两种不同的神经痛药，一个上面都标着「无与伦比」。
+「牙疼？」姨母一面平静地记下各项，一面说。两位姐妹立刻打开手袋，掏出两种不同的神经痛药，每种上面都标着「无与伦比」。
 
 「不是那个！」可怜的克拉拉说。「多谢二位。只是我*想不起来*付了多少钱！」
 
@@ -1254,7 +1254,7 @@ The Governor shook his head. “The Commander has been transferring them in vain
 
 「那我看这事能办成。」诺曼说。
 
-总督摇头。「总司令白搬了四个月。」他说。「还有什么指望？光辉殿下已经下令加拨一万头猪——」
+总督摇头。「总司令白搬了四个月。」他说。「还有什么指望？光辉殿下已经下令加拨一万根……——」
 
 「这些猪好像并不喜欢被搬来搬去。」老人急忙插话。他不喜欢竹子这个话题。
 
@@ -1408,7 +1408,7 @@ The boys did *not* know the proverb, but they accepted it in perfect good faith,
 
 「首尾相接吗？」休问。
 
-「*不*首尾相接，年轻人。就在快要接上之前，它拐个弯，沿着头一段的外侧再绕花园一圈，然后再在那圈里面又绕一圈，一圈圈盘旋而入，每一圈都贴着上一圈，直到把整个花园的地面全部占满为止。」
+「*不*首尾相接，年轻人。就在快要接上之前，它拐个弯，沿着头一段的内侧再绕花园一圈，然后再在那圈里面又绕一圈，一圈圈盘旋而入，每一圈都贴着上一圈，直到把整个花园的地面全部占满为止。」
 
 ===Original===
 “Like a serpent with corners?” said Lambert.
@@ -1508,7 +1508,7 @@ Clara did not see her way out of it. Logic had never been her forte.
 “Give her a Chelsea bun, Miss! That’s what most young ladies likes best!” The voice was rich and musical, and the speaker dexterously whipped back the snowy cloth that covered his basket, and disclosed a tempting array of the familiar square buns, joined together in rows, richly egged and browned, and glistening in the sun.
 
 ===Chinese===
-「回到算术上来。」疯癫数学（Mad Mathesis）重新开了口——这位古怪的老太太从不肯放过任何把外甥女逼进一场计算的机会——「你猜，有多大比例的人必定四样俱全损——腿、胳膊、眼睛、耳朵？」
+「回到算术上来。」疯癫数学（Mad Mathesis）重新开了口——这位古怪的老太太从不肯放过任何把外甥女逼进一场计算的机会——「你猜，有多大比例的人必定四样俱损——腿、胳膊、眼睛、耳朵？」
 
 「我*怎么*知道呀？」吓坏了的姑娘倒抽一口气。她太清楚接下来是什么了。
 
@@ -1532,7 +1532,7 @@ Clara sighed, and there was a hungry look in her eyes as she watched the basket 
 
 克拉拉叹了口气，望着篮子在远处越缩越小，眼里透着一副馋相：但她还是乖乖听着那位毫不留情的老太太的话——后者已经扳着手指头，把数据一一数了出来。
 
-「就说有 70％ 的人瞎了一只眼——75％ 聋了一只耳——80％ 断了一条胳膊——85％ 少了一条腿——这就齐了。好了，亲爱的，*至少*有多大比例的人必定四样俱全损？」
+「就说有 70％ 的人瞎了一只眼——75％ 聋了一只耳——80％ 断了一条胳膊——85％ 少了一条腿——这就齐了。好了，亲爱的，*至少*有多大比例的人必定四样俱损？」
 
 ===Original===
 No more conversation occurred﻿—unless a smothered exclamation of “Piping hot!” which escaped from Clara’s lips as the basket vanished round a corner could be counted as such﻿—until they reached the old Chelsea mansion, where Clara’s father was then staying, with his three sons and their old tutor.
@@ -1620,7 +1620,7 @@ Her father sat at the head of the table, and mutely signed to the ladies to take
 “Sister, daughter, sons﻿—and Balbus﻿—,” the old man began, so nervously, that Balbus put in a gentle “Hear, hear!” while Hugh drummed on the table with his fists. This disconcerted the unpractised orator. “Sister﻿—” he began again, then paused a moment, moved the bag to the other side, and went on with a rush, “I mean﻿—this being﻿—a critical occasion﻿—more or less﻿—being the year when one of my sons comes of age﻿—” he paused again in some confusion, having evidently got into the middle of his speech sooner than he intended: but it was too late to go back. “Hear, hear!” cried Balbus. “Quite so,” said the old gentleman, recovering his self-possession a little: “when first I began this annual custom﻿—my friend Balbus will correct me if I am wrong﻿—” (Hugh whispered “with a strap!” but nobody heard him except Lambert, who only frowned and shook his head at him) “﻿—this annual custom of giving each of my sons as many guineas as would represent his age﻿—it was a critical time﻿—so Balbus informed me﻿—as the ages of two of you were together equal to that of the third﻿—so on that occasion I made a speech﻿—” He paused so long that Balbus thought it well to come to the rescue with the words “It was a most﻿—” but the old man checked him with a warning look: “yes, made a speech,” he repeated. “A few years after that, Balbus pointed out﻿—I say pointed out﻿—” (“Hear, hear”! cried Balbus. “Quite so,” said the grateful old man.) “﻿—that it was *another* critical occasion. The ages of two of you were together *double* that of the third. So I made another speech﻿—another speech. And now again it’s a critical occasion﻿—so Balbus says﻿—and I am making﻿—” (Here Mad Mathesis pointedly referred to her watch) “all the haste I can!” the old man cried, with wonderful presence of mind. “Indeed, sister, I’m coming to the point now! The number of years that have passed since that first occasion is just two-thirds of the number of guineas I then gave you. Now, my boys, calculate your ages from the data, and you shall have the money!”
 
 ===Chinese===
-「妹妹，女儿，儿子们——还有巴尔布斯——」老人开口了，紧张得很，巴尔布斯便温声捧了一句「说得好，说得好」，休则用双拳在桌上敲起了鼓点。这下子把这位缺乏演练的演说家敲慌了神。「妹妹——」他重新起头，顿了一顿，把袋子挪到另一边，又一口气冲下去，「我是说——眼下这个——紧要关头——或多或少——正赶上我哪个儿子成年的一年——」他又窘迫地停住，显然比原计划提前闯进了演说的中段：可是回头已经来不及了。「说得好，说得好！」巴尔布斯喊道。「正是如此。」老绅士稍稍恢复了一点镇定：「当年我初次立下这个一年一度的惯例——倘若我说错了，我的朋友巴尔布斯会纠正我——」（休低声接了半句「用皮带抽！」幸好除了兰伯特谁也没听见，而兰伯特只朝他皱眉摇头）「——这个一年一度的惯例：给我每个儿子若干几尼，数目恰等于他的岁数——那年正是紧要关头——巴尔布斯这么告诉我的——因为你们中有两个的年龄加起来恰等于第三个的——所以在那个场合我发表了一篇演说——」他停顿得太久，巴尔布斯觉得该救个场，刚说了个「那真是一篇最——」，老人一个警告的眼色止住了他：「对，发表了一篇演说。」他重复道。「又过了几年，巴尔布斯指了出来——我说，指了出来——」（「说得好，说得好！」巴尔布斯喊道。「正是如此。」感激的老先生说。）「——说那*又*是一个紧要关头。你们中有两个的年龄加起来恰是第三个的*两倍*。于是我又发表了一篇演说——又一篇演说。而如今又到了紧要关头——巴尔布斯这么说——而我正在——」（这时疯癫数学意味深长地看了看表）「竭尽全力地快说！」老人喊道，镇定得惊人。「真的，妹妹，我这就说到正题了！自那头一个场合以来逝去的年数，恰好是我当年给你的几尼数的三分之二。好了，孩子们，根据这些数据算出你们的年龄，钱就是你们的了！」
+「妹妹，女儿，儿子们——还有巴尔布斯——」老人开口了，紧张得很，巴尔布斯便温声捧了一句「说得好，说得好」，休则用双拳在桌上敲起了鼓点。这下子把这位缺乏演练的演说家敲慌了神。「妹妹——」他重新起头，顿了一顿，把袋子挪到另一边，又一口气冲下去，「我是说——眼下这个——紧要关头——或多或少——正赶上我哪个儿子成年的一年——」他又窘迫地停住，显然比原计划提前闯进了演说的中段：可是回头已经来不及了。「说得好，说得好！」巴尔布斯喊道。「正是如此。」老绅士稍稍恢复了一点镇定：「当年我初次立下这个一年一度的惯例——倘若我说错了，我的朋友巴尔布斯会纠正我——」（休低声接了半句「用皮带抽！」幸好除了兰伯特谁也没听见，而兰伯特只朝他皱眉摇头）「——这个一年一度的惯例：给我每个儿子若干几尼，数目恰等于他的岁数——那年正是紧要关头——巴尔布斯这么告诉我的——因为你们中有两个的年龄加起来恰等于第三个的——所以在那个场合我发表了一篇演说——」他停顿得太久，巴尔布斯觉得该救个场，刚说了个「那真是一篇最——」，老人一个警告的眼色止住了他：「对，发表了一篇演说。」他重复道。「又过了几年，巴尔布斯指了出来——我说，指了出来——」（「说得好，说得好！」巴尔布斯喊道。「正是如此。」感激的老先生说。）「——说那*又*是一个紧要关头。你们中有两个的年龄加起来恰是第三个的*两倍*。于是我又发表了一篇演说——又一篇演说。而如今又到了紧要关头——巴尔布斯这么说——而我正在——」（这时疯癫数学意味深长地看了看表）「竭尽全力地快说！」老人喊道，镇定得惊人。「真的，妹妹，我这就说到正题了！自那头一个场合以来逝去的年数，恰好是我当年给你们的几尼数的三分之二。好了，孩子们，根据这些数据算出你们的年龄，钱就是你们的了！」
 
 ===Original===
 “But we *know* our ages!” cried Hugh.
@@ -1723,8 +1723,6 @@ And now “descend, ye classic Nine!” who have solved the whole problem, and l
 
 ===Chinese===
 现在，「降临吧，你们古典的九位！」——你们已解出全部问题，且容我为你们唱一支赞歌。你们的大名是：**快活人**（Blithe）、**E. W.**、**L. B.**、**马尔伯勒男孩**（A Marlborough Boy）、**O. V. L.**、**帕特尼步行者**（Putney Walker）、**罗丝**（Rose）、**海风**（Sea Breeze）、**单纯苏珊**（Simple Susan）和**摇钱树**（Money Spinner）。（后两位合交一份答案，我算作一人。）**罗丝**与**单纯苏珊**一伙并未真的言明山顶是在 6 点到 7 点之间某刻到达的，但他们显然领会了「一英里上山又下山，与两英里平路所花时间相同」这一事实，故我判为「正确」。**马尔伯勒男孩**与**帕特尼步行者**理应特别褒奖，因为在全部解法中唯有他们两位的代数解看出此题归结为*一个不定方程*。**E. W.** 指控老骑士不实——这可是严重的指控，须知他正是骑士精神的典范！她说「按照所给数据，到达山顶的时刻对总距离提不出任何线索。它并不能让我们把路上平路与山路的多少精确到一英寸」。「美丽的姑娘，」老骑士答道，「——倘若我猜得不错，你的名字缩写意为 Early Womanhood（青春年华）——请想一想，『能让』这个词是你说的，可不是我说的。我只是把到达山顶的时刻，作为*继续交谈的条件*提了出来。倘若*如今*你还不肯承认我是个热爱真理的人，那我就要断言：你那缩写代表的是 Envenomed Wickedness（刻毒的邪恶）！」
-
----
 
 ===Original===
 **Blithe** has made so ingenious an addition to the problem, and **Simple Susan** and **Co.** have solved it in such tuneful verse, that I record both their answers in full. I have altered a word or two in **Blithe’s**﻿—which I trust she will excuse; it did not seem quite clear as it stood.
@@ -1949,7 +1947,7 @@ Of the nine who send right answers, **Sea-Breeze** is the very faintest breath t
 ===Chinese===
 收到十份答案。其中一份错误，出自**大雪花莲**（Galanthus Nivalis Major），她坚持要请*两位*客人，其中一位是总督的*妻子的兄弟的父亲*。她若是改取其*姐妹的丈夫的父亲*，便会发现客人完全可以缩减为*一位*。
 
-九份正确答案的作者中，**海风**（Sea-Breeze）是有史以来顶着这个名字的最微弱的一缕气息！她只是轻描淡写地说，总督的叔伯可以通过「相互联姻」同时满足全部条件！「西海之风啊，」你可谓死里逃生！能榜上有名就该谢天谢地了！**沼泽橡木**（Bog-Oak）与**未来布拉德肖**（Bradshaw of the Future）采用的家谱需要 16 个人而非 14 个，因为请的是总督*父亲的姐妹的丈夫*，而不是*父亲的妻子的兄弟*。我不认为需要 14 人的解法逊于只需 14 人的那一种。**卡伊乌斯**（Caius）与**瓦伦丁**（Valentine）应获特别一提，因为唯有他们两位附上了家谱。
+九份正确答案的作者中，**海风**（Sea-Breeze）是有史以来顶着这个名字的最微弱的一缕气息！她只是轻描淡写地说，总督的叔伯可以通过「相互联姻」同时满足全部条件！「西海之风啊，」你可谓死里逃生！能榜上有名就该谢天谢地了！**沼泽橡木**（Bog-Oak）与**未来布拉德肖**（Bradshaw of the Future）采用的家谱需要 16 个人而非 14 个，因为请的是总督*父亲的姐妹的丈夫*，而不是*父亲的妻子的兄弟*。我不认为这种解法比只需 14 人的那一种更好。**卡伊乌斯**（Caius）与**瓦伦丁**（Valentine）应获特别一提，因为唯有他们两位附上了家谱。
 
 #### §2: The Lodgings / §2 住所
 
@@ -2005,7 +2003,7 @@ Of the five who are wholly right, I think **Bradshaw Of the Future**, **Caius**,
 A remonstrance has reached me from **Scrutator** on the subject of **Knot I**, which he declares was “no problem at all.” “Two questions,” he says, “are put. To solve one there is no data: the other answers itself.” As to the first point, **Scrutator** is mistaken; there *are* (not “is”) data sufficient to answer the question. As to the other, it is interesting to know that the question “answers itself,” and I am sure it does the question great credit: still I fear I cannot enter it on the list of winners, as this competition is only open to human beings.
 
 ===Chinese===
-**审察者**（Scrutator）就**乱结一**向我提出抗议，宣称它「根本算不上什么问题」。「题目里摆着两问，」他说，「解第一问缺少数据：第二问不答自明。」关于第一点，**审察者**错了；数据是有的（英文里该说 there *are*，不是 there “is”），而且足以解出答案。至于第二点，得知这道题「不答自明」着实有趣，我相信这给这道题增光不少：只可惜我还是不能把它列入获胜者名单，因为本次竞赛只对人类开放。
+**审察者**（Scrutator）就**乱结一**向我提出抗议，宣称它「根本算不上什么问题」。「题目里摆着两问，」他说，「解第一问缺少数据：第二问不答自明。」关于第一点，**审察者**错了；数据是有的（英文里该说 there *are*，不是 there「is」），而且足以解出答案。至于第二点，得知这道题「不答自明」着实有趣，我相信这给这道题增光不少：只可惜我还是不能把它列入获胜者名单，因为本次竞赛只对人类开放。
 
 ### Answers to Knot III / 乱结三题解
 
@@ -2451,7 +2449,6 @@ The authors of the 26 “accidental” solutions differ only in the number of st
  
 
  两人都是乖巧之人，都有高贵的名声。」
-（中古英语原文照录）
 
 ===Original===
 **Balbus** lays it down as a general principle that “in order to ascertain the cost of any one luncheon, it must come to the same amount upon two different assumptions.” (*Query.* Should not “it” be “we”? Otherwise the *luncheon* is represented as wishing to ascertain its own cost!) He then makes two assumptions﻿—one, that sandwiches cost nothing; the other, that biscuits cost nothing, (either arrangement would lead to the shop being inconveniently crowded!)﻿—and brings out the unknown luncheons as 8d. and 19d., on each assumption. He then concludes that this agreement of results “shows that the answers are correct.” Now I propose to disprove his general law by simply giving *one* instance of its failing. One instance is quite enough. In logical language, in order to disprove a “universal affirmative,” it is enough to prove its contradictory, which is a “particular negative.” (I must pause for a digression on Logic, and especially on Ladies’ Logic. The universal affirmative “everybody says he’s a duck” is crushed instantly by proving the particular negative “Peter says he’s a goose,” which is equivalent to “Peter does *not* say he’s a duck.” And the universal negative “nobody calls on her” is well met by the particular affirmative “*I* called yesterday.” In short, either of two contradictories disproves the other: and the moral is that, since a particular proposition is much more easily proved than a universal one, it is the wisest course, in arguing with a Lady, to limit one’s *own* assertions to “particulars,” and leave *her* to prove the “universal” contradictory, if she can. You will thus generally secure a *logical* victory: a *practical* victory is not to be hoped for, since she can always fall back upon the crushing remark “*that* has nothing to do with it!”﻿—a move for which Man has not yet discovered any satisfactory answer. Now let us return to **Balbus**.) Here is my “particular negative,” on which to test his rule. Suppose the two recorded luncheons to have been “2 buns, one queen-cake, 2 sausage-rolls, and a bottle of Zoëdone: total, one-and-ninepence,” and “one bun, 2 queen-cakes, a sausage-roll, and a bottle of Zoëdone: total, one-and-fourpence.” And suppose Clara’s unknown luncheon to have been “3 buns, one queen-cake, one sausage-roll, and 2 bottles of Zoëdone:” while the two little sisters had been indulging in “8 buns, 4 queen-cakes, 2 sausage-rolls, and 6 bottles of Zoëdone.” (Poor souls, how thirsty they must have been!) If **Balbus** will kindly try this by his principle of “two assumptions,” first assuming that a bun is 1d. and a queen-cake 2d., and then that a bun is 3d. and a queen-cake 3d., he will bring out the other two luncheons, on each assumption, as “one-and-ninepence” and “four-and-ten-pence” respectively, which harmony of results, he will say, “shows that the answers are correct.” And yet, as a matter of fact, the buns were 2d. each, the queen-cakes 3d., the sausage-rolls 6d., and the Zoëdone 2d. a bottle: so that Clara’s third luncheon had cost one-and-sevenpence, and her thirsty friends had spent four-and-fourpence!
@@ -2493,7 +2490,7 @@ In Knot VI, the first Problem was of course a mere *jeu de mots*, whose presence
 ===Chinese===
 我收到几封关于乱结二与乱结六的来信，使我觉得有必要再作一点解释。
 
-乱结二里，我的本意是房屋编号从正方形的一角起算，参赛者中即使不是全体、也是大多数照此假定。然而**特洛亚努斯**（Trojanus）说「既然毫无说明，不妨假定街道从正方形每边正中进入，那么编号可以从一处街口开始。」可是前一种 surely 不是更自然些吗？
+乱结二里，我的本意是房屋编号从正方形的一角起算，参赛者中即使不是全体、也是大多数照此假定。然而**特洛亚努斯**（Trojanus）说「既然毫无说明，不妨假定街道从正方形每边正中进入，那么编号可以从一处街口开始。」可是前一种难道不是更自然些吗？
 
 乱结六的第一题当然只是一道*文字游戏*（jeu de mots），在一系列以怡情而非授课为宗旨的题目里，我以为它情有可原：但它还是没有躲过两位通信者的冷嘲热讽，他们似乎认为阿波罗有义务让弓弦永远绷紧。两位都没有猜中：这正见得人性的本相。就在几天前——确切说，是 9 月 31 日——我遇到老友布朗，把刚听来的一个谜语说给他猜。布朗那巨人般的头脑大发力，猜中了。「对了！」我说。「啊，」他说，「很妙——很妙。这可不是人人想得出来的答案。实在很妙。」再走几步，我碰上史密斯，把同一个谜语说给他。他皱着眉想了一分钟，认输了。我怯生生地把答案吐出来。「蹩脚透顶，先生！」史密斯哼了一声，转身就走。「蹩脚透顶！真亏你好意思拿这种货色来卖弄！」然而史密斯的头脑，倘若可能的话，比布朗的还要巨人一等。
 
@@ -2573,7 +2570,7 @@ I beg to thank **G. B.** for the offer of a puzzle﻿—which, however, is too l
 
 ---
 
-*解答.*﻿——此题只有两位通信者留意到。**巴尔布斯**说「它 certainly 无法用数学求解，我也看不出任何咬文嚼字的诡辩能解开它。」**Nolens Volens**（愿不愿都得干）则让光辉殿下把绕行的方向颠倒过来；即便如此，也不得不补上一句「那些猪必须抱在她前头走」！
+*解答.*﻿——此题只有两位通信者留意到。**巴尔布斯**说「它断然无法用数学求解，我也看不出任何咬文嚼字的诡辩能解开它。」**Nolens Volens**（愿不愿都得干）则让光辉殿下把绕行的方向颠倒过来；即便如此，也不得不补上一句「那些猪必须抱在她前头走」！
 
 #### §2: The Grurmstipths / §2 格鲁姆斯特普斯人
 
@@ -2649,7 +2646,7 @@ Three answers have been received﻿—but only two seem to me worthy of honours.
 
 收到三份答案——但依我看只有两份配得荣誉。
 
-**鼓膜**说，关于棍子的那段话「不过是个障眼法，老答案正好用得上：solvitur ambulando（走着走着便解决了）——或者不如说，mergendo（泡着泡着便解决了）」。我信托**鼓膜**不会亲自试验，去顶替巴尔布斯论文里那个人的位置！他准得淹死。
+**鼓膜**说，关于棍子的那段话「不过是个障眼法，老答案正好用得上：solvitur ambulando（走着走着便解决了）——或者不如说，mergendo（泡着泡着便解决了）」。我相信**鼓膜**不会亲自试验，去顶替巴尔布斯论文里那个人的位置！他准得淹死。
 
 **老科尔王**正确地指出，2、1 等这一列数是递缩的等比级数；**维迪克斯**则正确地认出，这谬误正是「阿基里斯与龟」那一个。
 
@@ -2719,7 +2716,7 @@ Of the seven who are right, **Dinah Mite**, **Janet**, **Magpie**, and **Taffy**
 Nineteen answers have been received. One is “5,” but, as no working is given with it, it must, in accordance with the rule, remain “a deed without a name.” **Janet** makes it “35 and ²⁄₁₀ths.” I am sorry she has misunderstood the question, and has supposed that those who had lost an ear were 75 percent *of those who had lost an eye*; and so on. Of course, on this supposition, the percentages must all be multiplied together. This she has done correctly, but I can give her no honours, as I do not think the question will fairly bear her interpretation. **Three Score and Ten** makes it “19 and ²⁄₈ths.” Her solution has given me﻿—I will not say “many anxious days and sleepless nights,” for I wish to be strictly truthful, but﻿—some trouble in making any sense at all of it. She makes the number of “pensioners wounded once” to be 310 (“percent,” I suppose!): dividing by 4, she gets 77 and a half as “average percentage:” again dividing by 4, she gets 19 and ²⁄₈ths as “percentage wounded four times.” Does she suppose wounds of different kinds to “absorb” each other, so to speak? Then, no doubt, the data are equivalent to 77 pensioners with one wound each, and a half-pensioner with a half-wound. And does she then suppose these concentrated wounds to be *transferable*, so that ²⁄₄ths of these unfortunates can obtain perfect health by handing over their wounds to the remaining ¼th? Granting these suppositions, her answer is right; or rather, *if* the question had been “A road is covered with one inch of gravel, along 77 and a half percent of it. How much of it could be covered 4 inches deep with the same material?” her answer *would* have been right. But alas, that *wasn’t* the question! **Delta** makes some most amazing assumptions: “let every one who has not lost an eye have lost an ear,” “let every one who has not lost both eyes and ears have lost an arm.” Her ideas of a battlefield are grim indeed. Fancy a warrior who would continue fighting after losing both eyes, both ears, and both arms! This is a case which she (or “it?”) evidently considers *possible*.
 
 ===Chinese===
-*题.*﻿——若 70％ 的人瞎了一只眼、75％ 的人聋了一只耳、80％ 的人断了一条胳膊、85％ 的人少了一条腿：问*至少*有多大百分比的人四样俱全损？
+*题.*﻿——若 70％ 的人瞎了一只眼、75％ 的人聋了一只耳、80％ 的人断了一条胳膊、85％ 的人少了一条腿：问*至少*有多大百分比的人四样俱损？
 
 *答.*﻿——百分之十。
 
@@ -2795,7 +2792,7 @@ Of the more honourable, **Delta** attempts a novelty﻿—to discover *which* so
 The solution sent in by **C. R.** is, like that of **Simple Susan**, partly tentative, and so does not rise higher than being Clumsily Right.
 
 ===Chinese===
-更荣誉一些的人里，**德尔塔**试图创新——用消元法判定成年的是*哪一个*儿子：它先后假定成年的居中者、幼者；两种情形下都*貌似*导出了荒谬。不过，既然证明中含着下面这段代数，「63 = 7x + 4y；∴ ，」我相信它该承认这证明*不甚*彻底。它的其余工作做得不错。**喜鹊**则暴露了她那一族可悲的习性——凡途中撞见的结论一律据为己有，全然不顾自己在逻辑上有没有*严格*的权利。设 A、B、C 为起初三年龄，D 为自那时起流逝的年数，她（正确地）求得三个方程：2A = B，C = B + A，D = 2B。接着她说「设 A = 1，则 B = 2，C = 3，D = 4。所以 A、B、C、D 需要四个数，使它们彼此之比为 1:2:3:4。」正是在这个「所以」里，我看出了这只鸟的不老实。结论*确实*成立，但那只是因为这几个方程是「齐次的」（即每项各含一个「未知数」）——这个事实我强烈怀疑她不曾领会——恕我失言，是不曾「爪握」。倘若我布下这个小陷阱：「A + 1 = B，B + 1 = C；设 A = 1，则 B = 2，C = 3。*所以* A、B、C 需要三个数，使它们彼此之比为 1:2:3」，哦**喜鹊**，你难道不会像鸽子一样和和气气地扑进坑里去吗？**单纯苏珊**对我可一点也不单纯。查明起初三年龄之比为 3:2:1 后，她说「那么，既然它们之和的三分之二，加上其中一个年龄，= 21，三者之和便不能超过 30，因而最大的一个不能超过 15。」我猜她（心目中）的论证大致如此：——「和的三分之二，加一个年龄，= 21；∴ 和，加一个年龄的三个半，= 31 又 ½。而一个年龄的三个半不能小于 1 又 ½（由此我看出，**单纯苏珊**是无论如何不肯把几尼金币送给新生婴儿的！）故三者之和不能超过 30。」这手活儿巧妙，但她此后的证明（正如她坦白承认的）「笨拙而迂回」。她找出 5 组可能的年龄，再逐一排除其中 4 组。倘若可能的不是 5 组，而是 500 万组呢？**单纯苏珊**会不会勇敢地叫人买来必需的一加仑墨水、一令纸？
+更荣誉一些的人里，**德尔塔**试图创新——用消元法判定成年的是*哪一个*儿子：它先后假定成年的是居中者、幼者；两种情形下都*貌似*导出了荒谬。不过，既然证明中含着下面这段代数，「63 = 7x + 4y；∴ ，」我相信它该承认这证明*不甚*彻底。它的其余工作做得不错。**喜鹊**则暴露了她那一族可悲的习性——凡途中撞见的结论一律据为己有，全然不顾自己在逻辑上有没有*严格*的权利。设 A、B、C 为起初三年龄，D 为自那时起流逝的年数，她（正确地）求得三个方程：2A = B，C = B + A，D = 2B。接着她说「设 A = 1，则 B = 2，C = 3，D = 4。所以 A、B、C、D 需要四个数，使它们彼此之比为 1:2:3:4。」正是在这个「所以」里，我看出了这只鸟的不老实。结论*确实*成立，但那只是因为这几个方程是「齐次的」（即每项各含一个「未知数」）——这个事实我强烈怀疑她不曾领会——恕我失言，是不曾「爪握」。倘若我布下这个小陷阱：「A + 1 = B，B + 1 = C；设 A = 1，则 B = 2，C = 3。*所以* A、B、C 需要三个数，使它们彼此之比为 1:2:3」，哦**喜鹊**，你难道不会像鸽子一样和和气气地扑进坑里去吗？**单纯苏珊**对我可一点也不单纯。查明起初三年龄之比为 3:2:1 后，她说「那么，既然它们之和的三分之二，加上其中一个年龄，= 21，三者之和便不能超过 30，因而最大的一个不能超过 15。」我猜她（心目中）的论证大致如此：——「和的三分之二，加一个年龄，= 21；∴ 和，加一个年龄的二分之三，= 31 又 ½。而一个年龄的二分之三不能小于 1 又 ½（由此我看出，**单纯苏珊**是无论如何不肯把几尼金币送给新生婴儿的！）故三者之和不能超过 30。」这手活儿巧妙，但她此后的证明（正如她坦白承认的）「笨拙而迂回」。她找出 5 组可能的年龄，再逐一排除其中 4 组。倘若可能的不是 5 组，而是 500 万组呢？**单纯苏珊**会不会勇敢地叫人买来必需的一加仑墨水、一令纸？
 
 **C. R.** 交来的解法与**单纯苏珊**的相仿，一半靠试探，因而高不过「笨拙地对了」一级。
 
@@ -2835,6 +2832,6 @@ I take this opportunity of thanking those who have sent, along with their answer
 3. A diagram of the square and its doors.
 
 ===Chinese===
-1. 「切尔西甜包」的记分。
+1. 「切尔西甜包」的乐谱。
 2. 晚宴家谱示意图。
 3. 正方形及其门户示意图。

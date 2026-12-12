@@ -310,7 +310,8 @@ Rodney Maxwell laughed. “You know the old Tenth Army Headquarters, over back o
 The skid at which he had pointed was loaded with cases of M504 submachine guns. Even used, one was worth fifty sols. Allowing for packing weight, his father was selling those tommy guns for less than a good café on Terra got for one drink of Poictesme brandy.
 
 ===Chinese===
-“这些东西你打算往哪儿卖？”他指着一架驶过的滑板问。“如今普瓦特斯姆满地散落的作战装备，够给每一个男女老少名下各装备一支私人军队了。”
+
+“这些东西你打算往哪儿卖？”他指着一架驶过的滑板问。“如今普瓦特斯姆满地散落的作战装备，够给普瓦特斯姆的男女老少每人装备一支私人军队了。”
 
 “斯托里森德航天港。货船船长们买下来，倒手卖到几颗大战前夜才开拓、还没来得及工业化的行星上去。每吨我能净落两百索尔上下。”
 
@@ -378,9 +379,10 @@ That set them all off. He was still holding his drink; he downed it in one gulp,
 Well, neither did one blast everybody’s hopes with half a dozen words, and that was what he was trying to force himself to do. He wanted to blurt out the one quick sentence and get it over with, but the words wouldn’t come out of his throat. He lowered the second drink by half; the brandy was beginning to warm him and dissolve the cold lump in his stomach. Have to go easy, though. He wasn’t used to this kind of drinking, and he wanted to stay sober enough to talk sense until he’d told them what he had to.
 
 ===Chinese===
+
 “哦，行了，”福齐打断道，“今天不谈这个；咱们自家孩子刚回家，还要告诉我们怎么解决所有难题呢。”
 
-“是啊，康恩。”那是律师摩根·加特沃思。“你真打听到了默林在哪儿，对不对？”
+“是啊，康恩。”那是律师摩根·加特沃思。“你真打听到了默林（Merlin）在哪儿，对不对？”
 
 这一句把满屋子人的兴致全点着了。他手里还端着酒，便一口闷了下去，几乎没尝出味道，又把杯子递给汤姆·布兰温续满，却瞥见父亲皱起了眉头。在库尔特·福齐的办公室里，喝酒向来是不兴一口闷的。
 
@@ -628,11 +630,12 @@ He realized, suddenly, that his father had known, or suspected that all along. H
 There’d been a girl in his third-year biophysics class; he’d found out that she was a great-granddaughter of Force General Travis. It had taken him until his senior midterm vacation to wangle an invitation to the dome-house on Luna. After that, it had been easy. As soon as Foxx Travis had learned that one of his great-granddaughter’s guests was from Poictesme, he had insisted on talking to him.
 
 ===Chinese===
+
 “你还跟他谈过了？”
 
 “谈了。”
 
-三年级上生物物理课时，班里有位姑娘；他打听到，她是武装部队将军特拉维斯的曾孙女。一直挨到毕业学年的期中假，他才设法弄到一张去月球那座穹顶宅邸的请柬。打那以后，一切水到渠成。福克斯·特拉维斯一听说曾孙女的客人里有位普瓦特斯姆来的小伙子，便执意要跟他一谈。
+三年级上生物物理课时，班里有位姑娘；他打听到，她是第三武装部队司令特拉维斯的曾孙女。一直挨到毕业学年的期中假，他才设法弄到一张去月球那座穹顶宅邸的请柬。打那以后，一切水到渠成。福克斯·特拉维斯一听说曾孙女的客人里有位普瓦特斯姆来的小伙子，便执意要跟他一谈。
 
 ===Original===
 “What did he tell you?”
@@ -726,7 +729,8 @@ Just from letters. Wade Lucas was from Baldur; he’d gone off-planet as soon as
 “Why, I didn’t say a word﻿﻿﻿…”
 
 ===Chinese===
-“我一直就是这么劝她的。康恩，我注意到，库尔特·福齐开始盘算到伽马星系（Gamma System）要走多久的时候，你立刻接过话头，起劲地兜售起飞船来。你是不是想着，只要把他们引到那上头，就能让他们把默林撇到脑后？”
+
+“我一直就是这么劝她的。康恩，我注意到，库尔特·福齐开始盘算到伽马星系要走多久的时候，你立刻接过话头，起劲地兜售起飞船来。你是不是想着，只要把他们引到那上头，就能让他们把默林撇到脑后？”
 
 “福齐楼上办公室里那帮人？尼福尔海姆（Nifflheim）在上，才不会呢！他们找不着默林，到死不肯罢休。可飞船的事，我是当真的。我心里冒出了个念头。还是你给我的启发——你和克莱姆·扎雷夫。”
 
@@ -740,7 +744,8 @@ Just from letters. Wade Lucas was from Baldur; he’d gone off-planet as soon as
 Conn puffed slowly at the cigar. Why couldn’t they grow tobacco like this on Terra? Soil chemicals, he supposed; that wasn’t his subject.
 
 ===Chinese===
-“就在楼下发货场，上楼之前。你在谈军火弹药的买卖，每吨净赚两百索尔；克莱姆念叨起大丰收，那口气倒像丰收成灾比闹一场绿死病（Green Death）还要命。咱们要是有一条超空间飞船（hypership），想想看能干出什么名堂。霍斯（Hoth）、马勒博尔杰（Malebolge）或是伊尔敏苏尔（Irminsul）上的垦荒移民，肯为一支好步枪配一千发子弹掏多少钱？为保住自己的命又肯掏多少？——说到底是一码事。你可知道，在地球，十五毫升一小杯的普瓦特斯姆白兰地卖什么价？一索尔，还是联邦的硬通钱。我不否认，养一条超空间飞船的花费高得能下尼福尔海姆；可你瞧瞧那些不定期货船的船长们在斯托里森德付出的价钱，跟他们装到手的货色，中间差着多大一截。”
+
+“就在楼下发货场，上楼之前。你在谈军火弹药的买卖，每吨净赚两百索尔；克莱姆念叨起大丰收，那口气倒像丰收成灾比闹一场绿死病（Green Death）还要命。咱们要是有一条超空间飞船，想想看能干出什么名堂。霍斯（Hoth）、马勒博尔杰（Malebolge）或是伊尔敏苏尔（Irminsul）上的垦荒移民，肯为一支好步枪配一千发子弹掏多少钱？为保住自己的命又肯掏多少？——说到底是一码事。你可知道，在地球，十五毫升一小杯的普瓦特斯姆白兰地卖什么价？一索尔，还是联邦的硬通钱。我不否认，养一条超空间飞船的花费高得能下尼福尔海姆；可你瞧瞧那些不定期货船的船长们在斯托里森德付出的价钱，跟他们装到手的货色，中间差着多大一截。”
 
 “这笔账我端详了可不是一年两年了。咱们要是能有自己的几条船，这些种植园主或许就会去开垦新地，而不是一季一季地砍种植面积；这颗行星上说不定也能重新流通起值钱的钱。儿子，你这是个好点子。不过这里头也许有个门道，你还没想到。”
 
@@ -754,9 +759,10 @@ Conn puffed slowly at the cigar. Why couldn’t they grow tobacco like this on T
 “You know what it’ll cost? If you go ahead with it, I’m in it with you, make no mistake about that. But you and I will be the only two people on Poictesme who can be trusted with the truth. We’ll have to lie to everybody else, with every word we speak. We’ll have to lie to Flora, and we’ll have to lie to your mother. Your mother most of all. She believes in absolutes. Lying is absolutely wrong, no matter whom it helps; telling the truth is absolutely right, no matter how much damage it does or how many hearts it breaks. You think this is going to be worth a price like that?”
 
 ===Chinese===
+
 “这套计划单靠它本身的卖点推不动。这帮人绝不会为造超空间飞船动一根手指头。除了默林，他们对一切都断了指望。”
 
-“嗯，这办得到。我甚至能让他们相信，默林是一座太空站，就悬在科什切伊（Koshchei）近旁的轨道上。这个我有把握。”
+“嗯，这办得到。我甚至能让他们相信，默林是一座太空站，就悬在科什切伊近旁的轨道上。这个我有把握。”
 
 “你可知道这要付出什么代价？你若执意干下去，我跟你一起干，这一点你尽管放心。可从今往后，全普瓦特斯姆配知道真相的，就只有你我两个人。对其余所有人，我们开口说的每一个字都得是谎话。我们得骗弗洛拉，得骗你母亲。你母亲最难过关。她信的是绝对道理：说谎绝对不对，不管它帮了谁；讲真话绝对正确，哪怕它闯多大的祸、碎多少人的心。你觉得，这事值当付出这样的代价吗？”
 
@@ -768,11 +774,12 @@ His father took a cigar from his mouth. For a moment, he sat staring silently.
 “Great Ghu!” Rodney Maxwell turned. “I wonder how that sneaked up on me; I honestly never realized﻿﻿﻿… Yes, Conn. This is a cause worth lying for.” He looked at his watch. “We ought to be starting for Senta’s, but let’s take a few minutes and talk this over. How are you going to get it started?”
 
 ===Chinese===
+
 “那你呢？”他逼问了一句，随即抬手指向那条断壁残垣、满地狼藉的林荫大道。“看看吧。就当你从没见过这地方，这还是头一遭睁眼瞧它。然后再告诉我，值还是不值。”
 
 父亲从嘴上拿开雪茄。有那么一会儿，他坐在那里，默默凝视。
 
-“伟大的古！”罗德尼·麦克斯韦尔转过身来。“真想不到这破败是什么时候爬上我眼皮的；说实在的，我压根儿没察觉……没错，康恩。这是一桩值得为之撒谎的事业。”他看了看表。“咱们该动身去森塔餐馆（Senta’s）了，不过先花几分钟把这事合计合计。你打算怎么起头？”
+“伟大的古！”罗德尼·麦克斯韦尔转过身来。“真想不到这破败是什么时候爬上我眼皮的；说实在的，我压根儿没察觉……没错，康恩。这是一桩值得为之撒谎的事业。”他看了看表。“咱们该动身去森塔餐馆了，不过先花几分钟把这事合计合计。你打算怎么起头？”
 
 ===Original===
 “Well, convince them that I can find Merlin and that they can’t find it without me. I think I’ve done that already. Then convince them that we’ll have to have a ship to get to Koshchei, and﻿—”
@@ -870,9 +877,10 @@ His father and mother and Flora were at the table, and the serving-robot was flo
 “Oh, everybody around town; Kurt and the Judge and Klem, and Lester Dawes. All that crowd.”
 
 ===Chinese===
+
 “开会？”弗洛拉问，“开什么会？”
 
-“哦，还没来得及跟你说，”罗德尼·麦克斯韦尔说。“康恩这次带回来一大批资料，是补给仓库和那类东西的位置。一份了不得的清单，全是至今没人发现的东西。光靠我们俩根本忙不过来，所以打算组建一家公司来干。头一条就得要大批人手，也能给流民镇（Tramptowners）的一些人解决饭碗。”
+“哦，还没来得及跟你说，”罗德尼·麦克斯韦尔说。“康恩这次带回来一大批资料，是补给仓库和那类东西的位置。一份了不得的清单，全是至今没人发现的东西。光靠我们俩根本忙不过来，所以打算组建一家公司来干。头一条就得要大批人手，也能给流民镇的一些人解决饭碗。”
 
 “那可不是个小打小闹的买卖，”母亲将信将疑地说。“你以前从没干过这种事。”
 
@@ -916,13 +924,14 @@ Flora looked at him in shocked surprise. “You don’t mean to tell me you beli
 It kept on like that. Conn and his father tried several times to change the subject; each time Flora ignored the effort and returned to her diatribe. Finally, she put her plate and cup on the robot’s tray and got to her feet.
 
 ===Chinese===
+
 “当然信。你以为一场仗怎么能在将近一千光年的周长上打？光凭脑子根本办不到。他们非有计算机不可，而用来汇总一切、制定总体战略计划的计算机，准是台非同小可的家伙。嗨，只要让我看一眼那东西的操作台，要我拿什么换都行。”
 
 “可那不过是个荒唐的传说，从来就没有什么默林。难怪你查不着，你找的东西压根不存在，跟那些老家伙一个样——整天坐着喝白兰地，痴等默林将来给他们造福，自己却什么正事也不干。”
 
 “哦，弗洛拉，他们这回可要干点正事了，”父亲对她说。“等我们把公司张罗起来——”
 
-“你们会挖出一大堆卖不出去的破烂，就像你一直从第十集团军（Tenth Army）弄回来的那些玩意儿一样；然后你们就会跟其余那些人一样，疯疯癫癫地去追什么默林。哼，也许这比干坐在库尔特·福齐的办公室里空谈要强那么一点，也就强那么一点。”
+“你们会挖出一大堆卖不出去的破烂，就像你一直从第十集团军弄回来的那些玩意儿一样；然后你们就会跟其余那些人一样，疯疯癫癫地去追什么默林。哼，也许这比干坐在库尔特·福齐的办公室里空谈要强那么一点，也就强那么一点。”
 
 就这样僵持下去。康恩和父亲几次想把话头岔开，弗洛拉每次都置之不理，接着数落。最后，她把盘子和杯子放到机器人的托盘上，站起身来。
 
@@ -954,13 +963,14 @@ Somehow the breakfast wasn’t quite as good as he’d thought it was at first. 
 “Why, of course.” He was mildly surprised at how sincerely and straightforwardly he said it. “I don’t know where it is, but it’s somewhere on Poictesme, or in the Alpha System.”
 
 ===Chinese===
+
 “康恩，”父亲出去以后，她对他说。“你不该把弗洛拉挑成那样。”
 
 “不是我挑起来的，弗洛拉自带启动马达。她不信默林，那是她的事。可这儿很多人信，我就是要帮他们去找。当初大家不就为这个凑钱送我上地球念书的吗？还记得吧？”
 
 “记得，我知道。”她的声音沉重，满是愁苦。“康恩，你真相信有那么一个……那个东西？”她问。
 
-“那当然。”他自己都有点意外，这话答得竟如此诚恳、如此干脆。“我不知道它在哪儿，但它就在普瓦特斯姆的某处，要不就在阿尔法星系（Alpha System）里。”
+“那当然。”他自己都有点意外，这话答得竟如此诚恳、如此干脆。“我不知道它在哪儿，但它就在普瓦特斯姆的某处，要不就在阿尔法星系里。”
 
 ===Original===
 “Well, do you think it would be a good thing to find it?”
@@ -972,13 +982,14 @@ That surprised him. Everybody knew it would be, and his mother didn’t share hi
 “Well, of course it’s soulless. It’s a machine, isn’t it? An aircar’s soulless, but you’re not afraid to ride in one.”
 
 ===Chinese===
+
 “那，你觉得把它找出来是件好事吗？”
 
 这一问倒叫他吃了一惊。人人都知道那是好事，而母亲并不像父亲那样看待“人人都知道”的事。这种天经地义的前提，轮不到她来质疑。
 
 “它叫我害怕，”她接着说。“我连想都不愿想。一种没有灵魂的智慧，在我看来透着邪性。”
 
-“它当然没有灵魂。它是台机器，不是吗？反重力飞车也没有灵魂，你坐进去可从来没怕过。”
+“它当然没有灵魂。它是台机器，不是吗？飞行车也没有灵魂，你坐进去可从来没怕过。”
 
 ===Original===
 “But this is different. A machine that can think. Conn, people weren’t meant to make machines like that, wiser than they are.”
@@ -1024,7 +1035,8 @@ His mother was silent. The soulless machine that had been clearing the table flo
 His mother went toward the rear of the house—more soulless machines, like the housecleaning-robot, and the laundry-robot, to look after. He went into his father’s office and found the cigar humidor, just where it had been when he’d stolen cigars out of it six years ago and thought his father never suspected what he was doing.
 
 ===Chinese===
-“是这样的，他是从巴尔德（Baldur）来的。当时人在斯托里森德，想找个地方开业行医，听说你父亲在什么地方找到了一批医疗设备，就跑来看看能不能买下。你父亲和勒迪法官还有福齐先生劝他就在这儿开诊所。后来他就跟弗洛拉认识了……”她不安地问：“你觉得他这个人怎么样，康恩？”
+
+“是这样的，他是从巴尔德来的。当时人在斯托里森德，想找个地方开业行医，听说你父亲在什么地方找到了一批医疗设备，就跑来看看能不能买下。你父亲和勒迪法官还有福齐先生劝他就在这儿开诊所。后来他就跟弗洛拉认识了……”她不安地问：“你觉得他这个人怎么样，康恩？”
 
 “看着是个规矩本分的家伙，我想我会喜欢他的。”韦德·卢卡斯这样的丈夫，对弗洛拉或许是桩好事。“今天上午我抽空过去一趟。”
 
@@ -1038,11 +1050,12 @@ He found the file his father kept up-to-date on salvage sites found and register
 He went to the house-defense arms closet and found a 10 mm Navy pistol, and a belt and spare clips. Making sure that the pistol and magazines were loaded, he buckled it on. He debated getting a vehicle out of the hangar on the landing stage, decided against it, and started downtown on foot.
 
 ===Chinese===
+
 话说回来，这种烟叶为什么不出口？它比地球上产的任何烟草都好——好吧，至少别有风味，就像普瓦特斯姆白兰地不同于地球的波本威士忌、巴尔德的蜂蜜朗姆酒一样。这种东西才是星际贸易里随时随地都卖得掉的：独一无二的奢侈品。大宗粮食、普通布匹、金属制品，哪儿都能生产，迟早也都会有人生产。战前那一场萧条的根子就在这里：顾客全都自己动手生产了。这事得跟父亲好好谈谈。他真后悔在大学里没腾出工夫修几门经济学。
 
-他翻出父亲随时更新的档案，记着那些已经发现并向斯托里森德产权申报局（Claims Office）登记过的打捞点。他带回来的坐标里，有几处已经被人找到；但叫他宽心的是，地下的武装部队司令部备用总部没人动过，东边巴拉瑟姆（Barathrum）岛洲上的航天港也没人发现。那就好。
+他翻出父亲随时更新的档案，记着那些已经发现并向斯托里森德产权申报局（Claims Office）登记过的打捞点。他带回来的坐标里，有几处已经被人找到；但叫他宽心的是，地下的武装部队司令部备用总部没人动过，东边巴拉瑟姆岛洲上的航天港也没人发现。那就好。
 
-他走到家用自卫武器柜前，找出一把 10 毫米海军手枪，配上皮带和备用弹匣。确认枪膛和弹匣都压满了子弹，他把枪带系上。他一度想去停机坪的机库里开辆载具，转念作罢，迈开腿徒步进城。
+他走到家用自卫武器柜前，找出一把 10 毫米海军手枪，配上皮带和备用弹匣。确认枪膛和弹匣都压满了子弹，他把枪带系上。他一度想去降落台的机库里开辆载具，转念作罢，迈开腿徒步进城。
 
 ===Original===
 One of the first people he met was Len Yeniguchi, the tailor. He would be at the meeting that afternoon. He managed, while talking, to comment on the cut of Conn’s suit, and finger the material.
@@ -1072,13 +1085,14 @@ Yes, now that Tom mentioned it, he did. He and Fred had gone to school together 
 “What’s going on?” he asked. “The System States Alliance in business again?”
 
 ===Chinese===
+
 再往前走，他看见一辆战斗车停在街心。车身绿色，镶黑边，用黑漆印着字：戈登谷地民卫队（Gordon Valley Home Guard）。汤姆·布兰温站在车旁，正跟一个穿绿色制服的年轻人说话。
 
 “你好啊，康恩。”这位镇警长瞧了瞧他的腰间，咧嘴一笑。“瞧你今天早上衣冠齐全。昨天你可真是有伤风化……你认识弗雷德·卡尔斯基吧？”
 
 认识，经汤姆一提，他想起来了。他和弗雷德同在利奇菲尔德学院上过学。可自从上一回见面，六年过去，两人都变了不少。他开始觉得，利奇菲尔德唯一让他感到陌生的，就是他自己的同龄人。两人握了握手，康恩打量着那辆战斗车和弗雷德·卡尔斯基的制服。
 
-“这是要干什么？”他问。“星系邦联同盟（System States Alliance）又开张了？”
+“这是要干什么？”他问。“星系邦联同盟又开张了？”
 
 ===Original===
 Karski laughed. “Oh, that’s the Colonel’s idea. Green and black were his colors in the War, and he’s in command of the regiment.”
@@ -1196,9 +1210,10 @@ Lucas nodded. “A bankrupt government, an unemployment rate that rises every ye
 “I’ll bet you don’t!” Lucas said vehemently. That was the same thing Flora had said.
 
 ===Chinese===
+
 “去。公司组起来以后，你们究竟打算干什么？”
 
-“是这样，我带回来的资料里，有一大批尚未发现的装备和物资，都是第三武装部队（Third Force）留下的……”他滔滔不绝讲了好一阵，始终只谈四平八稳的大概。“这摊子太大，光我和父亲接不下来，何况从道义上讲，我们也得接纳那些凑钱送我上地球念书的人。你该会有兴趣。我知道有六座满员满储的医院，当初是为星系邦联从太空进袭时收治伤亡准备的。里面会有些什么，你比我更能想象。”
+“是这样，我带回来的资料里，有一大批尚未发现的装备和物资，都是第三武装部队留下的……”他滔滔不绝讲了好一阵，始终只谈四平八稳的大概。“这摊子太大，光我和父亲接不下来，何况从道义上讲，我们也得接纳那些凑钱送我上地球念书的人。你该会有兴趣。我知道有六座满员满储的医院，当初是为星系邦联从太空进袭时收治伤亡准备的。里面会有些什么，你比我更能想象。”
 
 “是啊。各类医疗物资如今越来越难找。不过你听着，你总不会由着这些人把工夫白费在去找那台所谓的计算机、那个他们叫做默林的东西上吧？”
 
@@ -1258,7 +1273,8 @@ If either of them took the chair, the other would resent it. Conn got to his fee
 “Somebody will have to preside,” he said, loudly enough to cut through the babble at the long table. “Would you take the chair, Judge Ledue?”
 
 ===Chinese===
-会议在学院里举行；康恩和父亲赶到时，发现上城着陆场底下的中央大厅里人头攒动。库尔特·福齐和凯尔顿教授自封为一个接待委员会。弗朗兹·维尔特林带着他那台录音录像机，十分惹眼；扎雷夫上校拄着那根银头剑杖。汤姆·布兰温穿着一身难得上身的礼服。韦德·卢卡斯夹在一群商人中间，正争得面红耳赤。酒厂主洛伦佐·梅纳德斯、银行家莱斯特·道斯和律师摩根·加特沃思，在同勒迪法官交谈。人数约有前一天下午福齐办公室里那一场的四倍。
+
+会议在学院里举行；康恩和父亲赶到时，发现上城降落台底下的中央大厅里人头攒动。库尔特·福齐和凯尔顿教授自封为一个接待委员会。弗朗兹·维尔特林带着他那台录音录像机，十分惹眼；扎雷夫上校拄着那根银头剑杖。汤姆·布兰温穿着一身难得上身的礼服。韦德·卢卡斯夹在一群商人中间，正争得面红耳赤。酒厂主洛伦佐·梅纳德斯、银行家莱斯特·道斯和律师摩根·加特沃思，在同勒迪法官交谈。人数约有前一天下午福齐办公室里那一场的四倍。
 
 最后，众人被引着进了间教师会议室；屋里摆着一张长桌，一端又横着一张短桌，成个T字形。福齐和凯尔顿把大家往那里让。两个人都打算主持：凯尔顿是因为学院是他的；福齐则是自认依职权当仁不让——他既是市长，又是以地方贤达为本业的人物——更何况他早已把默林视为自己的私人项目。等其余人等都落了座，这两位互不相让的准主席依然站着。福齐在说：“咱们该宣布开会了；会议得按章程办。”凯尔顿在说：“诸位，诸位；请静一静听我说。”
 
@@ -1612,7 +1628,8 @@ The car Rodney Maxwell got out of the hangar the next morning wasn’t the one h
 The armor was only a couple of micromicrons thick, but it would stop anything. It was collapsed matter, the electron shells of the atoms collapsed upon the nuclei, the atoms in actual contact. That plating made eighth-inch sheet steel as heavy as twelve-inch armor plate, and in texture and shielding properties, lead was like sponge by comparison.
 
 ===Chinese===
-第二天早晨，罗德尼·麦克斯韦尔（Rodney Maxwell）从机库里开出来的那辆车，已不是他和康恩（Conn）去开会坐的那辆；而是他前一天中午从第十集团军司令部（Tenth Army H.Q.）飞回来的那一架。陆军侦察用车，细长如针，全封闭，看上去与其说是车，不如说是一枚导弹，装甲是炫目的虹彩坍缩素（collapsium）。住在这普瓦特斯姆（Poictesme），倒也不无好处；这样的车，在地球（Terra）上得是个百万富翁才养得起。
+
+第二天早晨，罗德尼·麦克斯韦尔从机库里开出来的那辆车，已不是他和康恩去开会坐的那辆；而是他前一天中午从第十集团军司令部飞回来的那一架。陆军侦察用车，细长如针，全封闭，看上去与其说是车，不如说是一枚导弹，装甲是炫目的虹彩坍缩素（collapsium）。住在这普瓦特斯姆，倒也不无好处；这样的车，在地球上得是个百万富翁才养得起。
 
 “真不赖，”康恩说。“打哪儿挖来的？”
 
@@ -1636,15 +1653,16 @@ The price had begun to rise; even so, he was afraid that what they had paid so f
 A distillery, bigger than the Menardes plant, long closed and now half roofless and crumbling. Rows of warehouses, empty after the War until taken over by homeless vagrants. Jerry-built shanties with rattletrap aircars grounded around them. Tramptown, a festering sore on the south side of Litchfield.
 
 ===Chinese===
+
 两人钻进车去，罗德尼·麦克斯韦尔啪地打开充当舷窗的屏幕。父亲启动升力引擎时，康恩往后一靠，望着车顶那面屏幕里的车底下方景象。
 
 “还觉得这价钱出得值吗，儿子？”父亲问。
 
-代价已经开始上涨；即便如此，他仍担心目前为止付出的只是首期款。昨晚的晚餐。显然同韦德·卢卡斯（Wade Lucas）谈过话的弗洛拉（Flora），冲他们高声数落；母亲含泪离席而去。车身升起时，他伸手打开并调好了俯视电视屏。
+代价已经开始上涨；即便如此，他仍担心目前为止付出的只是首期款。昨晚的晚餐。显然同韦德·卢卡斯谈过话的弗洛拉，冲他们高声数落；母亲含泪离席而去。车身升起时，他伸手打开并调好了俯视电视屏。
 
 “盯着那个看，爸爸，”他说。“咱们花钱，就是为了甩掉这个。”
 
-一座酿酒厂，比梅纳德斯的厂子还大，早就关了张，如今屋顶塌了半边、墙体剥落。一排排仓库，战后一直空着，直到被无家可归的流浪汉占据。偷工减料的棚屋，四周停满破烂飞行车。流民镇（Tramptown），利奇菲尔德南侧一块溃烂流脓的疮疤。
+一座酿酒厂，比梅纳德斯的厂子还大，早就关了张，如今屋顶塌了半边、墙体剥落。一排排仓库，战后一直空着，直到被无家可归的流浪汉占据。偷工减料的棚屋，四周停满破烂飞行车。流民镇，利奇菲尔德南侧一块溃烂流脓的疮疤。
 
 ===Original===
 “If we put this over,” he continued, “all those tramps will have steady work and good homes. We can have a park there, with fountains that’ll work. Maybe even Flora and Mother will think we’ve done something worth doing.”
@@ -1658,9 +1676,10 @@ There were ruinous buildings on it: barracks and storehouses and offices, an air
 “Look over there, on the slope below it; there’s one entrance to the shelters.” There was a clearing among the evergreens, half a mile from the buildings, and raw earth, and a couple of big scows grounded near. “They bulldozed rock and earth over the end of the tunnel. Then, there’s another one down on that bench, a couple of hundred feet below the edge of the plateau. They blasted rock down over that. The main entrance is a vertical shaft under that pre-stressed concrete dome. That was chapel, auditorium, or something. They just covered it with sheet metal and poured a foot of concrete on top.”
 
 ===Chinese===
+
 “咱们要是把这事办成，”他接着说，“那些流浪工就都有稳定的活计和像样的家了。那儿还能辟出一座公园，装上真能喷水的喷泉。说不定连弗洛拉和妈妈都会觉得，咱们干的是件值得干的事。”
 
-“不过这当口的日子怕是不好受，可你要是受得了，我就受得了。”罗德尼·麦克斯韦尔关掉俯视屏，换上朝前的那面。“瞧见那边那个粉红小点了？锯齿山（Snagtooth）东面的日出；第十集团军就在它后头。来，看看这空速表说的是实话，还是光会吹牛。”
+“不过这当口的日子怕是不好受，可你要是受得了，我就受得了。”罗德尼·麦克斯韦尔关掉俯视屏，换上朝前的那面。“瞧见那边那个粉红小点了？锯齿山东面的日出；第十集团军就在它后头。来，看看这空速表说的是实话，还是光会吹牛。”
 
 骤然的加速把他们压进椅背。表盘刻度飞快上蹿；那座沐着粉光的尖峰在电视屏里飞快变大。空速表没吹牛，反倒谦虚了；这车的速度超出了仪表所能记录的极限。离利奇菲尔德两分半钟，他们开始减速，缓缓绕着锯齿山回旋，俯瞰一座倾斜的高台地，西侧是近千英尺的绝壁直落。
 
@@ -1680,7 +1699,8 @@ When Conn asked Anse what was the matter with the bank, he said: “For the bird
 That was something else the Maxwell Plan would have to take care of. Gresham’s Law was running hog-wild on Poictesme. A Planetary Government sol was worth about ten centisols, Federation, and aside from deposit boxes, woolen socks under the mattress, and tin cans buried in the corner of the cellar, Federation currency was nonexistent.
 
 ===Chinese===
-两人从断顶残墙上空飘然而下，降落在主行政楼与办公平房之间、飞艇码头背后那片场地上。他料想，这里从前是片草坪。后来成了丛林。如今是一处踩踏得精光、垃圾遍地的工场院。人们三三两两从行政楼里出来，点着烟斗和纸烟；个个穿着崭新却沾满劳作污渍的步兵作战服。人人都挥手高喊问好；有一个年纪与康恩相仿的走了过来。下车的时候，康恩先看出他长得像银行家莱斯特·道斯（Lester Dawes），随即才认出这是安斯·道斯（Anse Dawes）——六年前他最要好的朋友之一。两人握手，互相捶背。
+
+两人从断顶残墙上空飘然而下，降落在主行政楼与办公平房之间、飞艇码头背后那片场地上。他料想，这里从前是片草坪。后来成了丛林。如今是一处踩踏得精光、垃圾遍地的工场院。人们三三两两从行政楼里出来，点着烟斗和纸烟；个个穿着崭新却沾满劳作污渍的步兵作战服。人人都挥手高喊问好；有一个年纪与康恩相仿的走了过来。下车的时候，康恩先看出他长得像银行家莱斯特·道斯，随即才认出这是安斯·道斯（Anse Dawes）——六年前他最要好的朋友之一。两人握手，互相捶背。
 
 “嘿，你气色真不赖，康恩！”人人都这么对他说；他很快就要信以为真了。“可惜没能去赴宴，这儿总得有人看家坐镇，我和杰里·里瓦斯（Jerry Rivas）抽牌赌的，杰里赢了。”
 
@@ -1688,7 +1708,7 @@ That was something else the Maxwell Plan would have to take care of. Gresham’s
 
 康恩问安斯，银行那边到底出了什么毛病，他说：“烂透了；数这帮咱们当钱使的玩意儿，还不如数卫生纸来劲。有过之无不及。卫生纸好歹还能派点用场，这种票子又太挺括。咱们这儿挖出来的一些东西兴许也值不了几个钱，可至少是真家伙。”
 
-这是麦克斯韦尔计划（Maxwell Plan）又得料理的一件事。格雷欣法则（Gresham’s Law）在普瓦特斯姆撒着欢儿地横行。一索尔（sol）行星政府币大约只合十个联邦分索尔（centisol）；除了保管箱、压在褥子底下的羊毛袜、埋在地窖角落里的铁皮罐，联邦货币简直绝了迹。
+这是麦克斯韦尔计划（Maxwell Plan）又得料理的一件事。格雷欣法则（Gresham’s Law）在普瓦特斯姆撒着欢儿地横行。一索尔行星政府币大约只合十个联邦分索尔；除了保管箱、压在褥子底下的羊毛袜、埋在地窖角落里的铁皮罐，联邦货币简直绝了迹。
 
 ===Original===
 “Had breakfast yet?” Rodney Maxwell asked.
@@ -1724,11 +1744,12 @@ More storerooms on the level above, reached by returning to the vehicle hangar a
 “The C.O. here must have had squirrel blood,” Anse said. “I think when the evacuation orders came through he just gathered up everything there was topside and crammed it down here, any old way. Honest to Ghu, this place was packed solid when we found it. Nobody’d believe it.”
 
 ===Chinese===
+
 这东西能卖个好价钱。说不定能卖到它实值的十分之一。至少，不必再论吨甩卖了。
 
 隧道尽头是一间巨大的厅室，方圆几百英尺，高五十英尺。中间一条宽通道；两侧塞满了反重力装备。架着 90 毫米长管炮的坦克。战斗车。小型汽艇。空中骑兵单座机一排接着一排，蛋形的小玩意儿，刚够一个人坐进去，前面四联装机枪，后面火焰喷射器。防辐射装甲救护车；洗消车；机动修理车间；机动炊事车。运兵车、吉普、参谋用车；挖掘机、操纵机、升降机。全都等待了四十年，只等那从未落下的炸弹停止坠落的时刻一到，便倾巢而出。
 
-他们驾着吉普沿更里面的走廊飘行，下来一间间屋子查看。发电厂里已经开工；一伙人正在一个瘦削年轻人的带领下，用维修机器人把一罐罐活性钚从反应堆里取出来——安斯介绍说他叫穆罕默德·松井（Mohammed Matsui）。修理车间。洗衣房。储藏室。厨房，有些已被拆空，少数还完好如初。一所医院。卫兵室和拘留所。
+他们驾着吉普沿更里面的走廊飘行，下来一间间屋子查看。动力站里已经开工；一伙人正在一个瘦削年轻人的带领下，用维修机器人把一罐罐活性钚从反应堆里取出来——安斯介绍说他叫穆罕默德·松井（Mohammed Matsui）。修理车间。洗衣房。储藏室。厨房，有些已被拆空，少数还完好如初。一所医院。卫兵室和拘留所。
 
 上一层还有更多储藏室，得回到车辆机库，再升到一处上层入口才进得去。这会儿，那上面也已有人手在干活，反重力滑板空着进、满载出。
 
@@ -1768,9 +1789,10 @@ When they got back to the Administration Building on top, they found Rodney Maxw
 “We’re going to have to get a ship. I mean a contragravity ship, a freighter; first, to move this stuff out of here, and then to move the stuff out of Force Command. And we want it mounted with heavy armament, too. We not only want a freighter, we want a fighting ship.”
 
 ===Chinese===
-“还要从利奇菲尔德再弄一百五十个人、十艘农场货驳来，”父亲说。“戴夫·麦凯德（Dave McCade）从咱们的场子里出来，汤姆·布兰温（Tom Brangwyn）也派一名副手来帮着管束他们。这帮人得盯紧了；全是流民镇的流氓，可眼下也就能招到这样的。这地方必须赶紧清空。离榨酒季结束只剩约莫两个星期，之后我们就要开始下一个行动。康恩，最底下一层那些工程装备，你都看见了？”
 
-“看见了。我想其中许多就该留在这儿——挖掘机、推土机、操纵机等等。可以直接调往武装部队司令部（Force Command）。爆破炸药咱们备得怎么样？”
+“还要从利奇菲尔德再弄一百五十个人、十艘农场货驳来，”父亲说。“戴夫·麦凯德（Dave McCade）从咱们的场子里出来，汤姆·布兰温也派一名副手来帮着管束他们。这帮人得盯紧了；全是流民镇的流氓，可眼下也就能招到这样的。这地方必须赶紧清空。离榨酒季结束只剩约莫两个星期，之后我们就要开始下一个行动。康恩，最底下一层那些工程装备，你都看见了？”
+
+“看见了。我想其中许多就该留在这儿——挖掘机、推土机、操纵机等等。可以直接调往武装部队司令部。爆破炸药咱们备得怎么样？”
 
 “你点名字，我们有货。灾变炸药（Cataclysmite）、FJ-7，要什么有什么。”
 
@@ -1832,17 +1854,18 @@ His father was back, two days later, to report:
 “You have a very distinguished position; you are a non-office-holding stockholder. The only other one is Judge Ledue; as a member of the judiciary, he did not feel it proper to accept official position in a private corporation. Tom Brangwyn’s Chief of Company Police; Klem Zareff is Commander of the Company Guards. And we have a law firm in Storisende lined up to handle our charter application. Sterber, Flynn & Chen-Wong. Sterber’s married to Jake Vyckhoven’s sister, Flynn’s son is married to the daughter of the Secretary of the Treasury, and Chen-Wong is a nephew of the Chief Justice. All of them are directly descended from members of Genji Gartner’s original crew.”
 
 ===Chinese===
+
 两天后，父亲回来了，前来报告：
 
-“班子搭起来了。库尔特·福齐（Kurt Fawzi）当总裁，这自然不用说，他可美坏了。这也省得他去闯祸。多尔夫·凯尔顿（Dolf Kellton）任秘书；他在学院有一班办事人马，还能征调学生来帮忙。他正从高年级生和研究生里组织一支研究队，去斯托里森德（Storisende）的行星图书馆（Planetary Library）干活。那里存着大量第三武装部队（Third Force）的旧档案；他没准能翻出点有用的东西。当然，莱斯特·道斯任司库。”
+“班子搭起来了。库尔特·福齐当总裁，这自然不用说，他可美坏了。这也省得他去闯祸。多尔夫·凯尔顿任秘书；他在学院有一班办事人马，还能征调学生来帮忙。他正从高年级生和研究生里组织一支研究队，去斯托里森德的行星图书馆（Planetary Library）干活。那里存着大量第三武装部队的旧档案；他没准能翻出点有用的东西。当然，莱斯特·道斯任司库。”
 
 “那你呢？”
 
-“主管行动的副总裁。昨儿一整天，我互捧拉票、亲吻娃娃、散雪茄，就为谋来这个位子。”
+“主管运营的副总裁。昨儿一整天，我互捧拉票、亲吻娃娃、散雪茄，就为谋来这个位子。”
 
 “那我是什么，这问题要是问得的话？”
 
-“你有个非常尊贵的职位：无职务股东。另一位和你一样，是勒迪法官（Judge Ledue）；身为司法界人士，他觉得在一家私营公司里兼任职务有失体统。汤姆·布兰温出任公司警察局长；克莱姆·扎雷夫（Klem Zareff）任护卫队指挥官。斯托里森德还有一家律师事务所接洽妥当，替我们办特许状申请。斯特伯、弗林和陈旺律师事务所（Sterber, Flynn & Chen-Wong）。斯特伯娶了杰克·维克霍芬（Jake Vyckhoven）的妹妹，弗林的儿子娶了财政部长的千金，陈旺又是大法官的侄子。这几位全是源氏·加特纳（Genji Gartner）最初那批船员的嫡系后代。”
+“你有个非常尊贵的职位：不任公职的股东。另一位和你一样，是勒迪法官；身为司法界人士，他觉得在一家私营公司里兼任职务有失体统。汤姆·布兰温出任公司警队队长；克莱姆·扎雷夫任护卫队指挥官。斯托里森德还有一家律师事务所接洽妥当，替我们办特许状申请。斯特伯、弗林和陈旺律师事务所（Sterber, Flynn & Chen-Wong）。斯特伯娶了杰克·维克霍芬的妹妹，弗林的儿子娶了财政部长的千金，陈旺又是大法官的侄子。这几位全是源氏·加特纳最初那批船员的嫡系后代。”
 
 ===Original===
 “You don’t anticipate any trouble about getting the charter?”
@@ -1870,11 +1893,12 @@ In the middle of his assurances about the harmlessness of Merlin, the houseclean
 “Oscar! You stop that!” his mother yelled.
 
 ===Chinese===
-三天后，康恩搭了一趟货运驳回到利奇菲尔德。从空中望下去，他看得见高园台地（High Garden Terrace）上空浮着一层篝火烟霭，一伙人正在干活。林荫大道（the Mall）和两侧沿街还有更多人在忙碌。他从房子下方的场院往上走——货驳正在那儿卸货——见母亲在客厅里，一只眼看着屏幕上的戏，另一只眼盯着一台没有魂灵的机器：那玩意儿像辆缩微的反重力坦克，一边用吸尘口在地毯上来回巡行，一边抡着旋转掸帚朝家具搂打。见到儿子她很高兴，随即就面露愁容。
+
+三天后，康恩搭了一趟货运驳回到利奇菲尔德。从空中望下去，他看得见高园台地上空浮着一层篝火烟霭，一伙人正在干活。林荫大道和两侧沿街还有更多人在忙碌。他从房子下方的场院往上走——货驳正在那儿卸货——见母亲在客厅里，一只眼看着屏幕上的戏，另一只眼盯着一台没有魂灵的机器：那玩意儿像辆缩微的反重力坦克，一边用吸尘口在地毯上来回巡行，一边抡着旋转掸帚朝家具搂打。见到儿子她很高兴，随即就面露愁容。
 
 “康恩，等弗洛拉回来，你不会跟她拌嘴吧？”
 
-“只在自卫的时候。”这话说岔了。他改口道：“不；我跟她一句嘴都不会拌，”接着又引了韦德·卢卡斯（Wade Lucas）转述的托马斯·潘恩（Thomas Paine）。随后他只得一再向母亲担保，默林确有其物；又担保说，就算真叫他找着了，它也不会跑出来伤着谁。
+“只在自卫的时候。”这话说岔了。他改口道：“不；我跟她一句嘴都不会拌，”接着又引了韦德·卢卡斯转述的托马斯·潘恩。随后他只得一再向母亲担保，默林确有其物；又担保说，就算真叫他找着了，它也不会跑出来伤着谁。
 
 他正担保到默林如何无害的当口，那台清扫机器人开始把桌面上的东西一件件往地上碰。
 
@@ -1892,13 +1916,14 @@ He landed on the top of the Airlines Building and rode a lift down to the office
 “No, Leo, I don’t know when,” Fawzi was saying, “but don’t you worry. You just have space for it, and we’ll fill it up. And don’t ask me what sort of stuff. You know what a salvage operation’s like; you just haul out the stuff as you come to it.”
 
 ===Chinese===
+
 奥斯卡聋得像块石头，照碰不误。康恩喊母亲快用控制器；她这才想起自己有一个，像块老式怀表，拴着链子挂在脖子上，总算叫机器人停了下来。
 
 难怪她怕默林。
 
 他趁这岔子脱身上自己房间换了衣服，随后上了机库，取出一架空中骑兵单座机。高园台地上约有五十人在干活，修枝剪叶、平整草坪。林荫大道上架着一台大玻璃化机（vitrifier）——在五百英尺高处他都感觉得到它的热气——噗噗喷气、哐当作响，浇注着熔岩般的新路面。那些宁芙、萨提尔、树灵、农牧神和半人马雕像，基座全都重新砌过了，又喷砂除得干干净净。
 
-他降落在航空大楼（Airlines Building）楼顶，乘升降机下到那间办公室——库尔特·福齐在那儿疏于打理着他的航运代理、经纪买卖和利奇菲尔德城务。午后常客已经开始聚拢——二手车行老板雷蒙德·菲奇（Raymond Fitch）、洛伦佐·梅纳德斯（Lorenzo Menardes）、勒迪法官、汤姆·布兰温、克莱姆·扎雷夫。福齐正在屏幕上，同一个沙色头发的人谈仓储设施；那人身上的西装，看上去不像哪一料联邦武装部队的布做的。他们提到的地址都在斯托里森德。
+他降落在航空大楼楼顶，乘升降机下到那间办公室——库尔特·福齐在那儿疏于打理着他的航运代理、经纪买卖和利奇菲尔德城务。午后常客已经开始聚拢——二手车行老板雷蒙德·菲奇（Raymond Fitch）、洛伦佐·梅纳德斯、勒迪法官、汤姆·布兰温、克莱姆·扎雷夫。福齐正在屏幕上，同一个沙色头发的人谈仓储设施；那人身上的西装，看上去不像哪一料联邦武装部队的布做的。他们提到的地址都在斯托里森德。
 
 “不，利奥（Leo），我说不准什么时候，”福齐在说，“不过你甭担心。你只管把库房腾出来，我们给你装满。也别问我是什么货。打捞行动什么样你知道；碰到什么运什么。”
 
@@ -1914,13 +1939,14 @@ Fawzi turned away from the screen. “Well, Conn, we’re in,” he said. “The
 “How much will it cost us?”
 
 ===Chinese===
+
 汤姆·布兰温歪在一张深椅里，抬起头来。
 
 “你好啊，康恩。咱们正热闹呢。今天早上又有两百个流浪工搭女伯爵号进来，自己驾车来的还有多少，只有古知道。他们好像都觉得，既然有人有活干，就该人人有活干，有几个已经口出恶声了。”
 
 “工地上还能再要几个。你星期四送出去的那批干得还行——自从他们发现咱们不吃胡闹那一套之后。”
 
-福齐从屏幕前转过身来。“好啦，康恩，咱们成了，”他说。“特许状今天早上批下来了；咱们现在是利奇菲尔德勘探打捞公司（Litchfield Exploration & Salvage, Ltd.）了。莱斯特·道斯还给咱们找到了一艘反重力飞船。”
+福齐从屏幕前转过身来。“好啦，康恩，咱们成了，”他说。“特许状今天早上批下来了；咱们现在是利奇菲尔德勘探打捞公司了。莱斯特·道斯还给咱们找到了一艘反重力飞船。”
 
 “得花咱们多少钱？”
 
@@ -1936,9 +1962,10 @@ Conn nodded. He’d seen them before he had gone away, and from the *City of Asg
 Fawzi looked at him in surprise. “It would only be in the way and add weight. We want her for a cargo ship, don’t we?”
 
 ===Chinese===
+
 福齐笑起来。“康恩，这下要乐死你！她一个分索尔都不要咱们掏。斯托里森德老西端船坞后面封存船列（Mothball Row）里那些旧船，你知道吧？”
 
-康恩点头。他离开之前见过它们，坐阿斯加德城号（City of Asgard）进港时也从空中见过——一大批旧陆军运输舰，蒙着细棉布，喷着防护塑膜（protectoplast）。行星政府（Planetary Government）战后接了手，然后就忘了。
+康恩点头。他离开之前见过它们，坐阿斯加德城号进港时也从空中见过——一大批旧陆军运输舰，蒙着细棉布，喷着防护塑膜（protectoplast）。行星政府战后接了手，然后就忘了。
 
 “这个嘛，莱斯特正按老的《878号商业企业鼓励法》（878 Commercial Enterprise Encouragement Act）给咱们弄其中的一艘。那是艘陆军作战货船，团属弹药船。当然，她身上还带着武备；得花钱才能拆掉。”
 
@@ -1958,13 +1985,14 @@ Fawzi was horrified. “Why, that’s more firepower than the whole Air Patrol. 
 “They’re giving her to us, aren’t they?” Menardes asked.
 
 ===Chinese===
+
 “她生来就是干这个的。什么武备？”
 
 福齐不知道。克莱姆·扎雷夫知道。
 
 “四门 115 毫米线膛炮，船首船尾各两门。舯部一对升推式导弹发射器。副炮是一批 70 毫米炮和 50 毫米自动炮。这一级我熟；我们俘获过几艘。好船。”
 
-福齐吓了一跳。“哎呀，这火力比整个空中巡逻队（Air Patrol）还猛。听我说，政府不会乐意咱们手里有这种东西。”
+福齐吓了一跳。“哎呀，这火力比整个空中巡逻队还猛。听我说，政府不会乐意咱们手里有这种东西。”
 
 “船不是他们给的吗？”梅纳德斯问。
 
@@ -2002,9 +2030,10 @@ Fawzi had. He stopped arguing about armament. Instead, he began worrying about h
 “Of course we do. You’d be surprised how much labor we’re going to need, and how hard up we’re going to be for capable supervisors. This thing’s a training program, Kurt, and we’ll need every man we train on it.”
 
 ===Chinese===
+
 “可是，罗德，”福齐加入通话抗议道，“咱们可不想挑起战争啊。”
 
-“是不想。咱们要的是置身战争之外。靠缴自己的械可办不到这个。我们是要把那条船开进荒原（Badlands）去。还记得吗？”罗德尼·麦克斯韦尔说。“布莱基·佩拉莱斯（Blackie Perales）这名字，没听说过？”
+“是不想。咱们要的是置身战争之外。靠缴自己的械可办不到这个。我们是要把那条船开进荒原去。还记得吗？”罗德尼·麦克斯韦尔说。“布莱基·佩拉莱斯这名字，没听说过？”
 
 福齐听说过。他不再争武备的事了，转而操心起市政大扫除花掉利奇菲尔德多少钱来。
 
@@ -2024,11 +2053,12 @@ Franz Veltrin came in, shortly after Rodney Maxwell was off the screen. He dropp
 “They just put two and two together and threw seven,” Conn said. “A *Herald-Guardian* ship-news reporter interviewed me when I got in, and found out I’d been studying cybernetics and computer theory on Terra. What did you tell them?”
 
 ===Chinese===
-“可这开销跟尼福尔海姆（Nifflheim）似的没个底，罗德。咱们要把这座城市搞破产了。”
+
+“可这开销跟尼福尔海姆似的没个底，罗德。咱们要把这座城市搞破产了。”
 
 “你是说，比眼下还糟？哎，甭担心，库尔特。等找到默林，一切都会好起来。”
 
-罗德尼·麦克斯韦尔从屏幕上消失后不久，弗朗兹·维尔特林（Franz Veltrin）走了进来。他把影像摄影机和录音机往桌上一撂，枪带搁在上面，端起白兰地一饮而尽，喉间咕咚作响，像槽头饮水的渴马一般痛快。然后他用责问的目光扫了众人一圈。
+罗德尼·麦克斯韦尔从屏幕上消失后不久，弗朗兹·维尔特林走了进来。他把影像摄影机和录音机往桌上一撂，枪带搁在上面，端起白兰地一饮而尽，喉间咕咚作响，像槽头饮水的渴马一般痛快。然后他用责问的目光扫了众人一圈。
 
 “有人走漏了风声！”他宣称。“今天这颗行星上所有的新闻社都追到我的屏幕上；全都想要这儿正在发生的事的独家。他们听说咱们知道默林在哪儿；说是康恩·麦克斯韦尔在地球上探明的。”
 
@@ -2046,13 +2076,14 @@ Everybody thought that was a wonderful idea, except Klem Zareff, and he waited u
 “Conn, I know this Lucas is going to marry your sister,” he began, “but how much do you know about him?”
 
 ===Chinese===
+
 “一概否认。默林的事咱们一无所知。他们自然不信我。明天有一帮人要上这儿来。咱们跟他们说什么？大伙儿的口径得一致。”
 
 “我嘛，”勒迪法官说，“是不接受采访的。他们不走，我就出城。”
 
 “你们干吗不把他们支到韦德·卢卡斯那儿去？”康恩问。“凡是要否认的，他都会替你们否认。”
 
-人人都觉得这主意妙极了，只有克莱姆·扎雷夫除外。他一直等到康恩准备动身，陪他一同乘梯上了起降台。
+人人都觉得这主意妙极了，只有克莱姆·扎雷夫除外。他一直等到康恩准备动身，陪他一同乘梯上了降落台。
 
 “康恩，我知道这个卢卡斯要娶你妹妹，”他开口道，“可你对他了解多少？”
 
@@ -2068,11 +2099,12 @@ Everybody thought that was a wonderful idea, except Klem Zareff, and he waited u
 “Pretty big thing to mislay.”
 
 ===Chinese===
+
 “不多。人看着挺正派。那次会议上他说的话，我不往心里去。换了我从外星来，恐怕也不会信默林。”
 
-“哈！那他信不信默林？”
+“哈！可他当真不信默林吗？”
 
-“嘴上说信。”
+“听他那口气像是不信。”
 
 “你猜我怎么想？”克莱姆·扎雷夫把嗓音压成耳语。“我看他是个联邦间谍！我看是联邦把默林弄丢了。所以他们才老没回来取。”
 
@@ -2132,7 +2164,8 @@ That was from a poem, too.
 ---
 
 ===Chinese===
-“嗯哼。我看真坐到克莱姆的位子上，我也会有他那么疯，”罗德尼·麦克斯韦尔说。“前一分钟，他老婆和两个孩子还在阿斯莫代（Ashmodai）的金德堡（Kindelburg）家里；后一分钟，金德堡就成了一摊放射性熔渣。”
+
+“嗯哼。我看真坐到克莱姆的位子上，我也会有他那么疯，”罗德尼·麦克斯韦尔说。“前一分钟，他老婆和两个孩子还在阿斯莫代的金德堡（Kindelburg）家里；后一分钟，金德堡就成了一摊放射性熔渣。”
 
 “那是 51 年的事吧？我在书上读到过，”康恩说。“一场名垂青史的大捷。”
 
@@ -2147,11 +2180,12 @@ A week later, the ship arrived from Storisende; a hundred and sixty feet, three 
 
 They christened her the *Lester Dawes*, because Dawes had secured her and because the name began with the initials of Litchfield Exploration & Salvage. From then on, it was a race to see whether the Tenth Army attack-shelters would be emptied before the wine was all pressed, or vice versa.
 ===Chinese===
-第二天一大早，罗德尼·麦克斯韦尔飞往斯托里森德。康恩搭一艘空载货驳回到第十集团军，一头扎进把囤储物资和装备搬出地下掩体的活计。又有流浪农工到来，得先敲打得服服帖帖，再教会干活。与此同时，利奇菲尔德源源不断地涌入找活干的人，身后还跟着一拨打手、骗子和帮派混混。克莱姆·扎雷夫把自家的瓜全都榨完之后，也来到第十集团军，从各工组里挑出五十个最好的人手，开始按士兵的规格操练他们，为下一步行动担任守卫。他教的持枪操典、队列和敬礼，自然全套都是星系邦联同盟（System States Alliance）的。
+
+第二天一大早，罗德尼·麦克斯韦尔飞往斯托里森德。康恩搭一艘空载货驳回到第十集团军，一头扎进把囤储物资和装备搬出地下掩体的活计。又有流浪农工到来，得先敲打得服服帖帖，再教会干活。与此同时，利奇菲尔德源源不断地涌入找活干的人，身后还跟着一拨打手、骗子和帮派混混。克莱姆·扎雷夫把自家的瓜全都榨完之后，也来到第十集团军，从各工组里挑出五十个最好的人手，开始按士兵的规格操练他们，为下一步行动担任守卫。他教的持枪操典、队列和敬礼，自然全套都是星系邦联同盟的。
 
 一个星期后，船从斯托里森德到了：全长一百六十英尺，三千吨，小到能泊进一艘超空间运输舰（hyperspace transport）的腹舱，又快到能把一船弹药送到前线的部队、卸完货、赶在敌人校射锁定之前再度脱离，而且武装齐备，足以打退任何陆军航空队的作战飞行器。耽搁的工夫全花在招募高级船员和水手上。船长和轮机长是失业的航运业高级职员，炮手是前联邦炮兵军官，至于水手，看上去比大多数海盗还像海盗。
 
-他们给她命名莱斯特·道斯号（Lester Dawes）：一来船是道斯弄到手的，二来“莱斯特”一词打头的三个字母，恰好是利奇菲尔德勘探打捞公司（Litchfield Exploration & Salvage）的首字母缩写。从那以后，便是一场竞速：看是第十集团军的地下攻击掩体先被搬空，还是酒先榨完——必居其一。
+他们给她命名莱斯特·道斯号（Lester Dawes）：一来船是道斯弄到手的，二来“莱斯特”一词打头的三个字母，恰好是利奇菲尔德勘探打捞公司的首字母缩写。从那以后，便是一场竞速：看是第十集团军的地下攻击掩体先被搬空，还是酒先榨完——必居其一。
 
 ## VII / 第七章
 
@@ -2165,11 +2199,12 @@ The mesa-top came suddenly to life, just as the sun edged up out of the east. Co
 The ship settled quickly and daintily, while Conn and Anse and Rodney Maxwell sat in the car and watched. Immediately, she began opening like a beetle bursting from its shell, large sections of armor swinging outward. Except for the bridge and the gun turrets, almost the whole ship could be opened; she had been designed to land in the middle of a battle and deliver ammunition when seconds could mean the difference between life and death. Jeeps and lifters and manipulators and things floated out of her. Scows began landing and unloading prefab-hut elements. A water tank landed, and the cook-shed began going up beside it; a lorry came in with scanning and probing equipment, and a couple of men jumped off and huddled over a photoprint copy of one of Conn’s maps.
 
 ===Chinese===
+
 五十二年前，他们来到荒原里的这座平顶山（mesa），在山顶挖出一个直径一千英尺、深逾五百英尺的大坑，又在坑里建起一座与第三舰队-陆军部队司令部总部一模一样的复本。一旁竖起一口直径一百英尺、形似烟囱的竖井，又凿出一条隧道，穿过坚岩，通到半英里外一处峡谷的谷首。随后，他们把整个工程统统埋掉。十二年后，战争结束，他们封死两处入口，扬长而去，弃之不顾。
 
 每年冬天有一个月，寒雨自东而来，抽打着这片荒漠；一年里其余的日子，风卷流沙，把它刮了又刮。铁丝草发芽，荆棘丛生长；大自然这位伪装大师，为掩藏这座被遗忘的司令部做完了最后一道工序。小兽在它身上窜来窜去，模样同兔子差不离；更大的、依稀像狐狸的家伙在后面追猎它们。被追捕的人也来过，飞车贴着地皮掠行。没有谁想到过，脚底下藏着什么。
 
-太阳刚从东边探出边缘，平顶山山顶便骤然活了过来。康恩、他父亲和安斯·道斯最先到达，坐的是几天前他们用来侦察、拍摄场址的那辆侦察车（recon-car）。他们在千英尺高度盘旋，发射一枚烟幕弹，然后降落在康恩地图所标竖井上口附近。其余的随后跟进：先是几辆缓缓盘旋、扫视地面的战斗车，接着是架着大炮、满载装备的莱斯特·道斯号（Lester Dawes），再后面是一长串小艇、货驳、反重力重型工程设备和装满工人与警卫的运兵车，两翼由空中骑兵（air cavalry）掩护——其余船只降落时，他们在上空盘旋，随后散开，巡遍方圆五十英里。偶尔响起一阵机枪的点射，要么是有人看见地面上有什么像是该打的东西，要么纯粹是因为，这么好的早晨，就该弄出点响动来。
+太阳刚从东边探出边缘，平顶山山顶便骤然活了过来。康恩、他父亲和安斯·道斯最先到达，坐的是几天前他们用来侦察、拍摄场址的那辆侦察车（recon-car）。他们在千英尺高度盘旋，发射一枚烟幕弹，然后降落在康恩地图所标竖井上口附近。其余的随后跟进：先是几辆缓缓盘旋、扫视地面的战斗车，接着是架着大炮、满载装备的莱斯特·道斯号，再后面是一长串小艇、货驳、反重力重型工程设备和装满工人与警卫的运兵车，两翼由空中骑兵（air cavalry）掩护——其余船只降落时，他们在上空盘旋，随后散开，巡遍方圆五十英里。偶尔响起一阵机枪的点射，要么是有人看见地面上有什么像是该打的东西，要么纯粹是因为，这么好的早晨，就该弄出点响动来。
 
 飞船落得又快又轻巧，康恩、安斯和罗德尼·麦克斯韦尔坐在车里看着。她随即开始开壳，像一只甲虫从壳里迸出来，大块大块的装甲向外旋开。除了舰桥和炮塔，整艘船几乎处处可以开启；她当初的设计，就是要在战斗正酣时降下船来，赶在分秒定生死的关头把弹药送到。吉普车、升降机、操纵机（manipulator）之类的玩意儿从她肚子里飘了出来。货驳开始降落，卸下预制棚屋的构件。一座水柜落了地，炊事棚紧挨着它张了起来；一辆载着扫描和探测设备的卡车开了进来，两个人跳下车，凑在一幅康恩地图的影印件上嘀咕。
 
@@ -2183,13 +2218,14 @@ The canyon was long enough and wide enough for the *Lester Dawes* to land in it;
 The earth and rock at the top of the tunnel entrance fell away, revealing the vitrified stone lintel; everybody cheered and dug harder. More aircars arrived, getting in each other’s and everybody else’s way. Raymond Fitch, Lester Dawes, Lorenzo Menardes and Morgan Gatworth. Dolf Kellton, playing hookey from school. Kurt Fawzi; he landed in the canyon and watched every shovelful of rock lifted, as though trying to help with mental force. Tom Brangwyn, with a score of the Home Guard to reinforce the Company Police. Klem Zareff called in his air cavalry to help control the sightseers. Nobody was making trouble; they were just getting in the way.
 
 ===Chinese===
+
 康恩把车重新升起，滑行了半英里，来到平顶山裂口的开端处。那儿已经停着六台张着铁爪的操纵机，还有两台巨型动力挖掘机。杰里·里瓦斯和库尔特·福齐雇来的一位工程师从一辆吉普车上下来，正对着地图的另一幅影印件察看。里瓦斯指着峡谷谷首，那里有一大块岩体滑塌了下来。
 
 “就是那儿；他们当年打眼放炮的痕迹还看得出来。”
 
 这条峡谷又长又宽，莱斯特·道斯号可以直接降在里面，从隧道口直接装货。操纵机开始进场，跟大块的岩石角力，把它们拖走或搬开。动力挖掘机呼哧、叮当、轰隆地干了起来，尘土腾起粗粗一柱。上午十点来钟，几艘在利奇菲尔德充当校车的运兵车载着更多工人到了。一辆车身漆着**《斯托里森德先驱卫报》（Storisende Herald-Guardian）**字样的卡车开了进来，悬停在峡谷上空，开始传送视听影像。更多新闻界人士相继露面。
 
-隧道口顶上的土石垮落下来，露出玻璃化（vitrified）的石过梁；人人欢呼，挖得越发卖力。更多飞车赶到，你挡我的道，我挡所有人的道。雷蒙德·菲奇（Raymond Fitch）来了，莱斯特·道斯来了，洛伦佐·梅纳德斯和摩根·加特沃思也来了。多尔夫·凯尔顿也来了——从学院里偷空溜的号。库尔特·福齐；他降落在峡谷里，一铲一铲地盯着岩石吊起，仿佛想凭意念搭把手。汤姆·布兰温，带着二十名民卫队，来给公司警队（Company Police）增援。克莱姆·扎雷夫把他的空中骑兵召来，帮着看住看热闹的人。没人闹事；他们只是碍手碍脚。
+隧道口顶上的土石垮落下来，露出玻璃化（vitrified）的石过梁；人人欢呼，挖得越发卖力。更多飞车赶到，你挡我的道，我挡所有人的道。雷蒙德·菲奇来了，莱斯特·道斯来了，洛伦佐·梅纳德斯和摩根·加特沃思也来了。多尔夫·凯尔顿也来了——从学院里偷空溜的号。库尔特·福齐；他降落在峡谷里，一铲一铲地盯着岩石吊起，仿佛想凭意念搭把手。汤姆·布兰温，带着二十名民卫队，来给公司警队（Company Police）增援。克莱姆·扎雷夫把他的空中骑兵召来，帮着看住看热闹的人。没人闹事；他们只是碍手碍脚。
 
 ===Original===
 At eleven, Rodney Maxwell went aboard the *Lester Dawes* to use the radio and telescreen equipment. By then, two time zones west in Storisende, the Claims Office was opening; he filed preliminary claim to an underground installation with at least two entrances in uninhabited country, and claimed a ten-mile radius around it. By that time, the gang working on top had uncovered a vitrified slab over the hundred-foot circle of the vertical shaft and were cracking it with explosives. According to the scanners, it was full of loose rubble for a hundred feet down. Below that, the microrays hit something impenetrable.
@@ -2263,9 +2299,10 @@ His father swore disgustedly, repeating it to Zareff outside. Conn could hear th
 “Bring the gang in; it’s safe as far as we’ve gotten,” his father said. “We’ll just have to string wires out.”
 
 ===Chinese===
+
 “可这才半英里的岩石；这套电台的功率绰绰有余。隔着锯齿山都发得出去。”
 
-“它穿不透坍缩素（collapsium）。”
+“它穿不透坍缩素。”
 
 父亲厌恶地骂了一声，把这话复述给外面的扎雷夫。无线电里，康恩听见那位老军人也回了一句差不多的话。其实这事儿，他们起初就该人人料到。第三武装部队统帅部既然打算躲在这地方捱过一场核轰炸，自然会把这里造得什么都挡得住。
 
@@ -2281,11 +2318,12 @@ The power plant was at the extreme bottom; Matsui began looking it over at once.
 “Where do you suppose it is?” Kurt Fawzi was asking. “Up at the very top, I suppose. Let’s go up and work down; I can’t wait till we’ve found it.”
 
 ===Chinese===
-康恩打着手电，找到了室内照明的电源机组；头顶上所有的灯都接在同一个机组上——假如“接线”这个词，也配用来形容贴在墙上、罩着绝缘漆的金箔电路的话。至于通风风扇那类大件，就得找到中央电站才行。他在大屋里四下查看，翻了翻沿墙排开的一些壁柜。防辐射服。工具。枪械和弹药。急救包。应急口粮。所有车辆都蒙着一层泛着微光的坍缩素甲。
+
+康恩打着手电，找到了室内照明的电源机组；头顶上所有的灯都接在同一个机组上——假如“接线”这个词，也配用来形容贴在墙上、罩着绝缘漆的金箔电路的话。至于通风风扇那类大件，就得找到中央动力站才行。他在大屋里四下查看，翻了翻沿墙排开的一些壁柜。防辐射服。工具。枪械和弹药。急救包。应急口粮。所有车辆都蒙着一层泛着微光的坍缩素甲。
 
 人群开始涌进来：挑出来做首批探察作业的工班，多半是罗德尼·麦克斯韦尔手下的老手；招来的工程师们；穆罕默德·松井——他带着自己的一班人马，正是他在第十集团军拆转换炉用的那一班；股东和公司要员们；新闻记者。还有汤姆·布兰温的警察拦也拦不住、一齐涌进来的各色人等。
 
-电站位于最底层；松井当即着手查验。它上面是各项保障设施——空气与水的再生厂、自流井的水泵、污水处理装置。再往上是修理飞船，还有一间实验室，再上面是洗衣房和厨房。
+动力站位于最底层；松井当即着手查验。它上面是各项保障设施——空气与水的再生厂、自流井的水泵、污水处理装置。再往上是修理飞船，还有一间实验室，再上面是洗衣房和厨房。
 
 “你猜它会在哪儿？”库尔特·福齐一遍遍地问。“依我看，就在最顶上。咱们从上头往下找吧；找到它之前，我可等不及。”
 
@@ -2375,7 +2413,8 @@ The camp they had set up on top of the mesa was used, that night, only by Klem Z
 The next day they found the relay station which rebroadcast signals from the buried aerial﻿—or wouldn’t one say, sub-terrial?﻿—on top of the mesa. As Conn had expected, it was on top of a high butte three and a half miles to the south; it had been so skillfully camouflaged that none of the outlaw bands who roamed the Badlands had found it. After that, Force Command Duplicate was in communication with the rest of Poictesme.
 
 ===Chinese===
-在他们回到横向坑道通进去的下层之前，松井和他手下那帮人已经让发电厂运转了起来；通风机的风扇低声嗡鸣，不论按下哪一颗启动按钮，自动扶梯便开始移动。他们把水泵开了起来，把制氧机开了起来，把污水处理系统也开了起来。在通信中心查验完毕、中继站找到之前，他们放了一条电缆出去，接到降落在峡谷里的莱斯特·道斯号上，用她那套荧屏与无线电设备。赶在斯托里森德产权申报局关门之前，罗德尼·麦克斯韦尔已经把基地内部的录像画面传了过去，外加一段足以办成最终申报的描述。他们还收到了斯托里森德各家报纸的电传打印稿。头一篇报道登在《斯托里森德先驱卫报》的号外上，标题是**默林找到了**！那多半就是当初他们头一回见到人事档案机时抢先溜掉的那位记者。康恩不知道他那份差事还在不在。后来出的一个版次纠正了这一说法，却满是关于发现经过的夸张之谈。有没有默林且不论，武装部队司令部备用总部（Force Command Duplicate）总归是第三武装部队离开三星系统以来最大的一笔无主财产发现。
+
+在他们回到横向坑道通进去的下层之前，松井和他手下那帮人已经让动力站运转了起来；通风机的风扇低声嗡鸣，不论按下哪一颗启动按钮，自动扶梯便开始移动。他们把水泵开了起来，把制氧机开了起来，把污水处理系统也开了起来。在通信中心查验完毕、中继站找到之前，他们放了一条电缆出去，接到降落在峡谷里的莱斯特·道斯号上，用她那套荧屏与无线电设备。赶在斯托里森德产权申报局关门之前，罗德尼·麦克斯韦尔已经把基地内部的录像画面传了过去，外加一段足以办成最终申报的描述。他们还收到了斯托里森德各家报纸的电传打印稿。头一篇报道登在《斯托里森德先驱卫报》的号外上，标题是**默林找到了**！那多半就是当初他们头一回见到人事档案机时抢先溜掉的那位记者。康恩不知道他那份差事还在不在。后来出的一个版次纠正了这一说法，却满是关于发现经过的夸张之谈。有没有默林且不论，武装部队司令部备用总部（Force Command Duplicate）总归是第三武装部队离开三星系统以来最大的一笔无主财产发现。
 
 他们在平顶山顶上扎下的营地，那一夜只有克莱姆·扎雷夫的卫队使用。其余的人都待在里面，饿了就吃冷食，实在熬不住睁不开眼了，便和衣睡在成堆的毯子上，或者上到上面的兵营寝室里去歇息。
 
@@ -2545,9 +2584,10 @@ Public demands were growing that the Planetary Government do something about the
 And, of course, the market boom was still on. The newscasts were full of that, too. He had started worrying about *if* a bust came; now he was worrying about what would happen *when* it did. Another good reason for wanting to get to Koshchei and getting a hypership built; when the bust came, he and his father would want one, very badly.
 
 ===Chinese===
+
 克莱姆·扎雷夫的巡逻队开始撞上更大的匪帮——那是几股合并的结果。匪帮同勘探队交火，勘探队彼此之间也大打出手。这类消息有许多都上了新闻广播。有一仗，是两家正式注册领照的勘探公司打起来的，足足打了三天，伤亡名单相当可观。
 
-公众的呼声越来越高，要行星政府对局面采取些行动；政府则在琢磨该做什么，或者该怎么做。议会上响起了愤怒的质询。最后，政府从封存船列（Mothball Row）里拖出了两艘武装船——一艘与莱斯特·道斯号同型的武装货船，还有一艘大型突击运输舰——开始设法让它们重新服役。
+公众的呼声越来越高，要行星政府对局面采取些行动；政府则在琢磨该做什么，或者该怎么做。议会上响起了愤怒的质询。最后，政府从封存船列里拖出了两艘武装船——一艘与莱斯特·道斯号同型的武装货船，还有一艘大型突击运输舰——开始设法让它们重新服役。
 
 当然，市场景气还在继续。新闻广播里也满是这一套。他起初担心的是崩盘*会不会*来；如今他担心的是崩盘*来时*会发生什么。想到科什切伊去、把一艘超空间飞船造出来，这又是一个好理由：真到崩盘那天，他和父亲会极需一艘那样的船，非常非常需要。
 
@@ -2577,7 +2617,8 @@ He’d heard about that; somebody had launched a missile from the ground, and th
 That had been outlaws; they had been annihilated by something calling itself Seekers for Merlin, Ltd., whose stock was still skyrocketing on the Exchange. He mentioned that.
 
 ===Chinese===
-这事他已经听说了；有人从地面上发射了一枚导弹，狼人号用一枚反导弹把它在半路引爆。八成是哪家正经勘探公司，把 L. E. & S. 的船错当成海盗船了。
+
+这事他已经听说了；有人从地面上发射了一枚导弹，狼人号用一枚反制导弹把它在半路引爆。八成是哪家正经勘探公司，把 L. E. & S. 的船错当成海盗船了。
 
 “还有，前天魔鬼猪圈（Devil’s Pigpen）下面打了一仗。”
 
@@ -2625,9 +2666,10 @@ Somebody behind him was saying that it would be a nice place to be air-wrecked. 
 “We’re picking up radiation,” Fred Karski said. “Way above normal count. I hope the place isn’t hot.”
 
 ===Chinese===
-巴拉瑟姆（Barathrum）是一片阴森可怖的土地，一片赤裸的黑与灰。光秃的石脊与峭壁拔地而起，黑色的熔岩流宛如冰川，在群岩间盘绕穿行。大地被断层与裂隙劈得四分五裂，又满身疙瘩似地顶着一个个火山灰锥。除了在崖壁间筑巢的海鸟，以及随风从大陆飘来的种子扎根的几小片稀薄绿意，此地一如远古那次剧变将它从海中拱出时一般，全无生机。巴拉瑟姆是一座死去的炼狱，连受罚的亡魂都不肯栖身；相形之下，荒原（Badlands）倒显得葱茏肥沃了。
 
-四艘船越过白色碎浪线——那是海与陆的分界——炮艇小妖精号（Goblin）一马当先，姊妹艇吸血鬼号（Vampire）与龙号（Dragon）分居左右、稍稍落后，莱斯特·道斯号（Lester Dawes）则缀在后方数英里处。弗雷德·卡尔斯基（Fred Karski）掌着小妖精号的操纵装置；康恩（Conn）坐在他身旁，紧盯前方的电视屏（teleview screen），目光在屏幕与地图之间来回移动。
+巴拉瑟姆是一片阴森可怖的土地，一片赤裸的黑与灰。光秃的石脊与峭壁拔地而起，黑色的熔岩流宛如冰川，在群岩间盘绕穿行。大地被断层与裂隙劈得四分五裂，又满身疙瘩似地顶着一个个火山灰锥。除了在崖壁间筑巢的海鸟，以及随风从大陆飘来的种子扎根的几小片稀薄绿意，此地一如远古那次剧变将它从海中拱出时一般，全无生机。巴拉瑟姆是一座死去的炼狱，连受罚的亡魂都不肯栖身；相形之下，荒原倒显得葱茏肥沃了。
+
+四艘船越过白色碎浪线——那是海与陆的分界——炮艇小妖精号一马当先，姊妹艇吸血鬼号与龙号分居左右、稍稍落后，莱斯特·道斯号则缀在后方数英里处。弗雷德·卡尔斯基掌着小妖精号的操纵装置；康恩坐在他身旁，紧盯前方的电视屏（teleview screen），目光在屏幕与地图之间来回移动。
 
 身后有人在说，要是在这儿遭空难迫降，这地方倒不坏。另一个人叫他别拿这种事开玩笑。无线电里传来父亲的问话：“能看见它了吗？”
 
@@ -2647,11 +2689,12 @@ Fred Karski whistled shrilly into his radio phone. “Attention everybody! Gener
 “Well, now, wait a minute, young fellow,” Poole began to argue. “You don’t know﻿—”
 
 ===Chinese===
-“我们这边也接收到了，”罗德尼·麦克斯韦尔（Rodney Maxwell）说，“看样子是动力辐射，那儿准有什么东西在运转。”
 
-都过了四十年，这话听着不大可能。他俯身去看全向盖革计数器（omnigeiger），随即吹了声口哨。倘若那只是停机动力机组的正常泄漏，那这些机组的数量，足够供起十个利奇菲尔德（Litchfield）规模的城镇。
+“我们这边也接收到了，”罗德尼·麦克斯韦尔说，“看样子是动力辐射，那儿准有什么东西在运转。”
 
-“那儿有东西在运转。”他说完，才醒悟这意味着什么。有人抢在他们前头到了航天港。多半是武装部队司令部（Force Command）启用之后新组建的某家公司。这会儿他满心懊悔，悔不该让人劝住，没先来这一趟。好一帮“年长英明”的脑袋！
+都过了四十年，这话听着不大可能。他俯身去看全向盖革计数器（omnigeiger），随即吹了声口哨。倘若那只是停机动力机组的正常泄漏，那这些机组的数量，足够供起十个利奇菲尔德规模的城镇。
+
+“那儿有东西在运转。”他说完，才醒悟这意味着什么。有人抢在他们前头到了航天港。多半是武装部队司令部启用之后新组建的某家公司。这会儿他满心懊悔，悔不该让人劝住，没先来这一趟。好一帮“年长英明”的脑袋！
 
 弗雷德·卡尔斯基对着无线电话尖声打了个呼哨。“全体注意！全员戒备。准备战斗；准备立即采取规避动作。我们必须假定航天港已被占据，占据者即为敌方。普尔舰长（Captain Poole），请你在船上做好准备。降下速度和高度，立刻备妥火炮和导弹。”
 
@@ -2667,11 +2710,12 @@ The *Lester Dawes* began dropping to the rear and going down toward the ground. 
 “That’s occupied,” the old soldier replied. “Mass-energy converter going. Now, Fred, don’t start any shooting unless you have to, but don’t get yourself blown to M.C. waiting on them to fire the first shot.”
 
 ===Chinese===
+
 “是啊，我不了解。而且等咱们弄明白之后，我也想让咱们全都还活着。”卡尔斯基答道。
 
 背景里有罗德尼·麦克斯韦尔的声音说了句什么，听不真切。普尔没好气地说：“行，好吧，既然你这么想……”
 
-莱斯特·道斯号开始落到队尾，朝地面降了下去。康恩回到电视屏前，恰好看见死火山那截锥形的山体从地平线上升起，把四周的一切都衬成了侏儒。弗雷德·卡尔斯基正在同留守武装部队司令部的克莱姆·扎雷夫（Klem Zareff）上校通话，报着辐射读数。
+莱斯特·道斯号开始落到队尾，朝地面降了下去。康恩回到电视屏前，恰好看见死火山那截锥形的山体从地平线上升起，把四周的一切都衬成了侏儒。弗雷德·卡尔斯基正在同留守武装部队司令部的克莱姆·扎雷夫上校通话，报着辐射读数。
 
 “那儿有人占了，”老军人答道，“质能转换炉在转。听着，弗雷德，能不开火就别开火；可也别傻等着人家先开第一枪，把自己炸个粉碎。”
 
@@ -2705,15 +2749,16 @@ Klem Zareff, on the radio, was demanding to know who’d launched that.
 “We did, sir; *Dragon*,” Stefan Jorisson was replying. “We had to get rid of it. We took a hit. Gun turret’s smashed, Milt Hennant’s dead, and Abe Samuels probably will be before I’m done talking, and if we get this crate down in one piece, it’ll do for a miracle till a real one happens.”
 
 ===Chinese===
-康恩站起身，双臂死死抱住一根立柱。弗雷德的手猛地一拧操纵把手；小妖精号螺旋着向上蹿去。在后视屏里，康恩看见一团粉红色的火球在遥远的下方绽开。声音和冲击波都没能追上他们；小妖精号跑在了前头。龙号与吸血鬼号正朝相反方向盘旋退避。无线电里嚷成一片，有几句话勉强还算能上得了台面。大陆那座平顶山（mesa）顶上的指挥所，锣声当当敲了起来。
 
-“都给我住口！”克莱姆·扎雷夫在咆哮，“还有，从那儿退开。退后三四英里；靠得太近，他们敢用热核武器。到那些山脊后面隐蔽起来，叫他们探测不到你们。然后咱们再来琢磨，这见鬼的下一步究竟怎么办。”
+康恩站起身，双臂死死抱住一根立柱。弗雷德的手猛地一拧操纵把手；小妖精号螺旋着向上蹿去。在后视屏里，康恩看见一团粉红色的火球在遥远的下方绽开。声音和冲击波都没能追上他们；小妖精号跑在了前头。龙号与吸血鬼号正朝相反方向盘旋退避。无线电里嚷成一片，有几句话勉强还算能上得了台面。大陆那座平顶山顶上的指挥所，锣声当当敲了起来。
+
+“都给我住口！”克莱姆·扎雷夫在咆哮，“还有，从那儿退开。退后三四英里；保持足够近，叫他们不敢动用热核武器。到那些山脊后面隐蔽起来，叫他们探测不到你们。然后咱们再来琢磨，这见鬼的下一步究竟怎么办。”
 
 这话在理。康恩想，趁这工夫，也该把这场乱仗由谁指挥给定下来。他看了看后视屏和侧视屏，立即隐蔽的念头便愈发在理。又有两个火球绽开，其中一个离龙号近得吓人。山顶上也有火炮开火，口径不小，炮弹在近处炸裂。他看见一发炮弹正落在敌方一处炮位上，另一发落在近旁——他猜是莱斯特·道斯号的115毫米炮。他仍旧死抱着立柱，小妖精号笔直向上蹿；他正等着看天空转黑、星星出来，炮艇却已改平，重新盘旋而降。只见山坡上腾起一根噼啪缠绕着闪电的烟尘巨柱，顶端鼓成一朵蘑菇。
 
 克莱姆·扎雷夫在无线电里喝问，那是谁放出去的。
 
-“是我们，长官；龙号，”斯特凡·约里松（Stefan Jorisson）答道，“我们不得不把它打出去。我们挨了一记。炮塔被砸烂了，米尔特·亨南特（Milt Hennant）阵亡，等我这话说完，艾贝·塞缪尔斯（Abe Samuels）多半也保不住了。要是能把这条破船囫囵着开下去，那就姑且算个神迹，顶到真神迹出现为止。”
+“是我们，长官；龙号，”斯特凡·约里松答道，“我们不得不把它打出去。我们挨了一记。炮塔被砸烂了，米尔特·亨南特（Milt Hennant）阵亡，等我这话说完，艾贝·塞缪尔斯（Abe Samuels）多半也保不住了。要是能把这条破船囫囵着开下去，那就姑且算个神迹，顶到真神迹出现为止。”
 
 ===Original===
 “Well, be careful how you shoot those things off,” his father implored, from the *Lester Dawes*. “Get one inside the crater and we won’t have any spaceport.”
@@ -2725,11 +2770,12 @@ When Conn and Fred left the *Goblin* and boarded the ship, they found Rodney Max
 “Fred, how are you and Charley fixed for counter-missiles?” Zareff was asking. “Get loaded up with them off the ship, as many as you can carry. Charley, you go up on top of this ridge above, and take cover where you can watch the mountain. Transmit what you see back to the ship. Fred, you take a position about a quarter way around from where you are now. Don’t let them send anything over, but don’t start anything yourselves. I’m coming out with everything I can gather up here; I’ll be along myself in a couple of hours, and the rest will be stringing in after me. In the meantime, Rodney, you’re in command.”
 
 ===Chinese===
+
 “唉，你可得看准了再放那些玩意儿，”父亲在莱斯特·道斯号上恳求道，“落一枚进火山口，咱们的航天港就全完了。”
 
-莱斯特·道斯号消失在离火山数英里的一道山脉后面。龙号仍在空中，明显伤了元气，一瘸一拐地跟上去；吸血鬼号掩护撤退，那门90毫米单炮急速射击，战果可疑，一面抛出反制导弹。她与山脉之间又绽开一团火球。随后，龙号也退到了莱斯特·道斯号的安全处，她便掉头就跑，小妖精号紧随其后。快近山脉时，一个形似侦察车（recon-car）的东西、个头约莫一半，迎面与他们错身而过。待他们俯冲进山脉另一侧的深壑，火山那边又爆响了一枚核弹。
+莱斯特·道斯号消失在离火山数英里的一道山脉后面。龙号仍在空中，明显伤了元气，一瘸一拐地跟上去；吸血鬼号掩护撤退，那门90毫米单炮急速射击，战果可疑，一面抛出反制导弹。她与山脉之间又绽开一团火球。随后，龙号也退到了莱斯特·道斯号的安全处，她便掉头就跑，小妖精号紧随其后。快近山脉时，一个形似侦察车的东西、个头约莫一半，迎面与他们错身而过。待他们俯冲进山脉另一侧的深壑，火山那边又爆响了一枚核弹。
 
-康恩和弗雷德离开小妖精号、登上大船时，看见罗德尼·麦克斯韦尔、普尔舰长和另外两三个人正在舰桥上。查利·加特沃思（Charley Gatworth）——吸血鬼号艇长，摩根·加特沃思（Morgan Gatworth）之子——也在场；克莱姆·扎雷夫也在，显现在一块屏幕里。另一块屏幕接的是吸血鬼号上的摄像头（pickup），画面里龙号侧翻在地，炮塔压塌，主炮的炮口制退器（muzzle-brake）没了，炮身上翘弯折。莱斯特·道斯号的两辆卡车停在她近旁；康恩注视间，一具裹着毯子的遗体，接着又一具，从瘫痪的炮艇上缓缓放了下来。
+康恩和弗雷德离开小妖精号、登上大船时，看见罗德尼·麦克斯韦尔、普尔舰长和另外两三个人正在舰桥上。查利·加特沃思（Charley Gatworth）——吸血鬼号艇长，摩根·加特沃思之子——也在场；克莱姆·扎雷夫也在，显现在一块屏幕里。另一块屏幕接的是吸血鬼号上的摄像头（pickup），画面里龙号侧翻在地，炮塔压塌，主炮的炮口制退器（muzzle-brake）没了，炮身上翘弯折。莱斯特·道斯号的两辆卡车停在她近旁；康恩注视间，一具裹着毯子的遗体，接着又一具，从瘫痪的炮艇上缓缓放了下来。
 
 “弗雷德，你和查利的反制导弹储备怎么样？”扎雷夫在问，“上大船去装满，能带多少带多少。查利，你上头顶这道山脊，找个能盯住那座山的位置隐蔽。看见什么就发回船上来。弗雷德，你沿火山绕过四分之一圈，占个位置。别放他们任何东西过来，可你们自己也别先动手。我正把这边能搜罗的全部带出来，两个钟头内亲自赶到，其余人马陆续跟进。这期间，罗德尼，由你指挥。”
 
@@ -2765,9 +2811,10 @@ With a dozen ships the size of the *Lester Dawes*, about five thousand men, and 
 There was another way in. He had known about it from the beginning, and he was trying desperately to think of a way not to utilize it. It was a tunnel two miles long, running into some of the bottom workshops and storerooms back of the ship berths from a big blowhole or small crater at the foot of the mountain. According to the fifty-year-old plans, it was big enough to take a gunboat in, and on paper it looked like a royal highway straight to the heart of the enemy’s stronghold.
 
 ===Chinese===
+
 他们把米尔特·亨南特的遗体抬上船，还有艾贝·塞缪尔斯——浑身缠满绷带，让麻醉针剂固定得动弹不得。龙号六人艇员里另有几人负伤。艇长约里松一条裤腿豁到了腰带，右大腿上了夹板、缠着绷带；他接手了莱斯特·道斯号的导弹操控，这活计坐在一处便能应付。弗雷德·卡尔斯基和查利·加特沃思登上各自的艇，升空而去。
 
-好一阵子，什么也没发生。康恩取出火山航天港的图纸和周边地区的摄影地图（photomap）。主要入口，即航天港的正门，就是死火山的火山口本身。口缘外侧环布着发射场和炮位；据他手头的资料，有些火炮口径大至250毫米。要操炮就得有人手——那儿有多少亡命徒，是个要搭上许多条命才能回答的问题。船坞与工场设在火山口底那一层，藏于一个个洞穴之中，天然的和人工开凿的都有，一直深入大山的腹地。有两条廊道，一上一下，贴着火山口内壁近顶处绕行整整一圈；由廊道分出的通道，通向外面各处火炮和导弹阵地。
+好一阵子，什么也没发生。康恩取出火山航天港的图纸和周边地区的摄影地图（photomap）。主要入口，即航天港的正门，就是死火山的火山口本身。口缘外侧环布着发射场和炮位；据他手头的资料，有些火炮口径大至250毫米。要操炮就得有人手——那儿有多少亡命徒，是个要搭上许多条命才能回答的问题。船坞与工场设在火山口底那一层，藏于一个个洞穴之中，天然的和人工开凿的都有，一直深入大山的腹地。有两条环廊，一上一下，贴着火山口内壁近顶处绕行整整一圈；由环廊分出的通道，通向外面各处火炮和导弹阵地。
 
 若有十二艘莱斯特·道斯号那般规模的船，五千来号人，再添一位不把伤亡这类小事放在心上的指挥官，他们半小时便能拿下此地。凭他们现有的家当，从顶上打进去，想都不必想。
 
@@ -2805,13 +2852,14 @@ It was almost a miracle, the way the tottering old man Conn had seen on the dock
 The rest of the reinforcements arrived slowly, sending missiles and counter-missiles out ahead of them. Zareff began worrying about the supply; the enemy didn’t seem to be running short. By 1300﻿—Conn noted the time incredulously; the battle seemed to have been going on forever, instead of just four hours﻿—the *Lester Dawes* had moved halfway around the volcano and was almost due west of it, and the eight gunboats were spaced all around the perimeter. Then one stopped transmitting; in the other screens, there was a rising fireball where she had been. The radio was loud with verbal reports.
 
 ===Chinese===
-他们接通了一块屏幕，接到他的后视摄像头。扎雷夫带着十二辆侦察车，有些由机器人控制（robo-control）；六艘炮艇紧随，再往后，一直排到天边——飞行艇（airboat）、运兵车、货驳。他们在扎雷夫的前视屏里看得见敌方导弹逼近；反制导弹截下了大半，另外折损了两辆无人侦察车。有几枚导弹越过山脊顶时，又被莱斯特·道斯号击落。随后扎雷夫的车盘旋进场，从大船敞开的一处货舱门驶入。扎雷夫和安斯·道斯（Anse Dawes）下了车。
+
+他们接通了一块屏幕，接到他的后视摄像头。扎雷夫带着十二辆侦察车，有些由机器人控制（robo-control）；六艘炮艇紧随，再往后，一直排到天边——飞行艇（airboat）、运兵车、货驳。他们在扎雷夫的前视屏里看得见敌方导弹逼近；反制导弹截下了大半，另外折损了两辆无人侦察车。有几枚导弹越过山脊顶时，又被莱斯特·道斯号击落。随后扎雷夫的车盘旋进场，从大船敞开的一处货舱门驶入。扎雷夫和安斯·道斯下了车。
 
 “炮艇只落后半个钟头，”扎雷夫说，“给他们接上几块屏幕，安斯；密码组合你清楚。现在瞧瞧，咱们在这儿摊上了个什么烂摊子。”
 
-康恩从地球（Terra）归来那天，在利奇菲尔德码头上见到的那个踉踉跄跄的老人，如今竟像返老还童一般，这几乎是奇迹。
+康恩从地球归来那天，在利奇菲尔德码头上见到的那个踉踉跄跄的老人，如今竟像返老还童一般，这几乎是奇迹。
 
-其余增援姗姗赶到，一路把导弹和反制导弹朝前打出去。扎雷夫开始为补给发愁；敌人那边却不见短缺。到1300时——康恩难以置信地记下这个时间；这场仗仿佛已经打了一辈子，而不是仅仅四个钟头——莱斯特·道斯号已绕行至火山的半圈位置，几乎正在正西方，八艘炮艇沿周界四下疏开。接着，一艘停止了发信；在其余屏幕里，她原先所在之处腾起一团火球。无线电里满是声嘶的口头战报。
+其余增援姗姗赶到，一路把导弹和反制导弹朝前打出去。扎雷夫开始为补给发愁；敌人那边却不见短缺。到了下午一点——康恩难以置信地记下这个时间；这场仗仿佛已经打了一辈子，而不是仅仅四个钟头——莱斯特·道斯号已绕行至火山的半圈位置，几乎正在正西方，八艘炮艇沿周界四下疏开。接着，一艘停止了发信；在其余屏幕里，她原先所在之处腾起一团火球。无线电里满是声嘶的口头战报。
 
 ===Original===
 “*Poltergeist*,” Zareff said, naming half a dozen names. One or two of them had been schoolmates of Conn’s at the Academy; he knew how he’d feel about it later, but now it simply didn’t register.
@@ -2847,9 +2895,10 @@ Klem Zareff looked at it. He didn’t like it any better than Conn had. He studi
 “You know, it’s possible they don’t know that thing exists,” he said, without too much conviction. “You’ll be betting the lives of at least twenty men; fewer than that couldn’t accomplish anything.”
 
 ===Chinese===
+
 “咱们需要政府帮忙，就跟需要花斑热（polka-dot fever）一样，”罗德尼·麦克斯韦尔说，“他们一插手，航天港就得划到他们名下，这一仗咱们就白打了。”
 
-好，那就这么定了。航天港是麦克斯韦尔计划（Maxwell Plan）的命脉。他已经送掉了七条人命——八条，倘若那辆载着艾贝·塞缪尔斯驰往利奇菲尔德医院的侦察车没能及时赶到的话——那就得靠他来保证，这些人没有白白去死。他把摄影地图和航天港图纸在海图桌上摊开。
+好，那就这么定了。航天港是麦克斯韦尔计划的命脉。他已经送掉了七条人命——八条，倘若那辆载着艾贝·塞缪尔斯驰往利奇菲尔德医院的侦察车没能及时赶到的话——那就得靠他来保证，这些人没有白白去死。他把摄影地图和航天港图纸在海图桌上摊开。
 
 “看这个。”他说。
 
@@ -2949,7 +2998,7 @@ That meant nothing; none of them had been near a news-screen lately.
 
 “你们是什么人？”灰胡子高个子问，“你们可不是这儿这帮家伙一伙的。”
 
-“利奇菲尔德勘探打捞公司（Litchfield Exploration & Salvage）；我是康恩·麦克斯韦尔。”
+“利奇菲尔德勘探打捞公司；我是康恩·麦克斯韦尔。”
 
 这名字毫无作用；他们最近谁也没挨过新闻屏。
 
@@ -3249,9 +3298,9 @@ In the communication screen, somebody was yelling, “Give them another one for 
 
 “好；跟我来。”他对着车际无线电说，驾着吉普缓缓升上竖井。
 
-窥探者蹿出竖井，上到一条凿进实心山岩的环廊：高五十英尺，宽一百五十英尺，外侧有一道矮护墙，墙外便是深达一英里的火山口。看得见几辆停着的飞行车和卡车；井口右侧百十来英尺处，还停着一艘中型飞行艇（airboat）。十几二十个人围在它旁边，还有一架装满弹药的升降机（lifter）。瞧着跟随便哪伙流浪农工没什么两样。冷不丁，其中一个看见了窥探者，哇的一声怪叫，抡起步枪就打。西尔维把它缩回竖井；她父亲和轮机长把两台炸弹机器人送上环廊。右边那台直扑飞行艇；康恩在它的屏幕上看到的最后画面，是一张脸——蓄着胡须、一脸凶相、惊恐得五官扭曲——正从飞行艇的驾驶窗里望出来。接着画面熄灭，头顶传来一声轰响。另一侧，几个人朝另一台机器人的摄像头直射；那台也熄了，跟着又是第二声爆炸。
+窥探者蹿出竖井，上到一条凿进实心山岩的环廊：高五十英尺，宽一百五十英尺，外侧有一道矮护墙，墙外便是深达一英里的火山口。看得见几辆停着的飞行车和卡车；井口右侧百十来英尺处，还停着一艘中型飞行艇。十几二十个人围在它旁边，还有一架装满弹药的升降机（lifter）。瞧着跟随便哪伙流浪农工没什么两样。冷不丁，其中一个看见了窥探者，哇的一声怪叫，抡起步枪就打。西尔维把它缩回竖井；她父亲和轮机长把两台炸弹机器人送上环廊。右边那台直扑飞行艇；康恩在它的屏幕上看到的最后画面，是一张脸——蓄着胡须、一脸凶相、惊恐得五官扭曲——正从飞行艇的驾驶窗里望出来。接着画面熄灭，头顶传来一声轰响。另一侧，几个人朝另一台机器人的摄像头直射；那台也熄了，跟着又是第二声爆炸。
 
-通信屏里，有人在喊：“给米尔特·亨南特（Milt Hennant）再送一个过去！”父亲则在催他趁对方缓不过神，赶紧突进去。
+通信屏里，有人在喊：“给米尔特·亨南特再送一个过去！”父亲则在催他趁对方缓不过神，赶紧突进去。
 
 ===Original===
 
@@ -3305,7 +3354,7 @@ He looked around quickly, to make sure none of the liberated prisoners except Ja
 
 忽然，前面的家伙们从路障后面跳起来，朝他直冲过来。增援到了，这就要反扑了。他的步枪空了；拔出手枪撂倒一个，紧接着才看清，他们是举着双手在喊饶命。这可是新鲜事。
 
-他飞快地环顾一圈，确认获释俘虏里除了雅克蒙父女没有旁人在场，才叫自己两个手下过来帮忙。正给海盗解枪带、摘子弹带的时候，又有更多的海盗举着双手过来，被一辆战斗车赶着，汤姆·布兰温在车上用两挺 12 毫米机枪罩住他们。在他带着突击队进隧道之前，汤姆可一直没露面；他连公司警队（Company Police）队长也到了巴拉瑟姆都不知道。
+他飞快地环顾一圈，确认获释俘虏里除了雅克蒙父女没有旁人在场，才叫自己两个手下过来帮忙。正给海盗解枪带、摘子弹带的时候，又有更多的海盗举着双手过来，被一辆战斗车赶着，汤姆·布兰温在车上用两挺 12 毫米机枪罩住他们。在他带着突击队进隧道之前，汤姆可一直没露面；他连公司警队队长也到了巴拉瑟姆都不知道。
 
 “哟，见到你真高兴，”他招呼道，“你们怎么打进来的？”
 
@@ -3463,9 +3512,10 @@ The Transcontinent & Overseas people arrived at Barathrum Spaceport the next mo
 “Well, understand,” one of the engineers said, “they were converting her into an interplanetary ship. It wouldn’t cost much to finish the job.”
 
 ===Chinese===
+
 “是你帮着这帮海盗把她糟蹋成这样的？”
 
-“我要是不帮，他们就割了我的喉咙，再找别人替他们干。我这副喉咙，对我比对这条船对你们金贵得多；我可找不着谁肯再给我造一条。”
+“我要是不帮，他们就割了我的喉咙，再找别人替他们干。我这副喉咙对我来说，比这条船对你们金贵得多；我可找不着谁肯再给我造一条。”
 
 “呃，有句话得说明白，”一名工程师说，“他们当时是在把她改装成一艘行星际飞船。把剩下的活儿干完，花不了多少钱。”
 
@@ -3505,9 +3555,10 @@ The third day after the battle, Conn and his father and Sylvie and her father fl
 He was even more surprised and gratified that Flora made friends with Sylvie immediately. His mother, however, regarded the engineer’s daughter with badly concealed hostility, and seemed to doubt that Sylvie was the kind of girl she wanted her son getting involved with. Outwardly, of course, she was quite gracious.
 
 ===Chinese===
+
 谈判到此便没了下文。午后刚过一半，律所资历最浅的合伙人卢瑟·陈旺（Luther Chen-Wong）带着自家两名工程师从斯托里森德赶到。记者们开始陆续涌来；双方都急着想让他们离船远一点。应付记者的差事由康恩一手包办，西尔维从旁协助——她从自己所谓的“赃物窖”（loot-cellar）里又翻出一套愈发漂亮的行头。记者们把大把的胶片都耗在了她身上。福齐家那伙“办公室帮”也从武装部队司令部赶了来，恶声恶气地批评说，这座航天港抵不上夺取它搭进去的人命和装备。布兰温和扎雷夫随他们一道回了武装部队司令部。一艘行星空中巡逻队（Planetary Air Patrol）的飞船赶到，把被俘的海盗运走了。获释的囚徒们则被空运回利奇菲尔德。
 
-战斗过后第三天，康恩和父亲、西尔维同她父亲，一道飞回了利奇菲尔德。让康恩意外的是，弗洛拉热络地迎接了他，韦德·卢卡斯则相当生硬地向他道了贺。也许汤姆·布兰温说得没错；过去四五年卢卡斯不在普瓦特斯姆，不知道光景已经糟到了什么地步。他母亲那副神情，倒好像巴拉瑟姆一役是他单枪匹马打赢的。
+战斗过后第三天，康恩和父亲、西尔维同她父亲，一道飞回了利奇菲尔德。让康恩意外的是，弗洛拉热络地迎接了他，韦德·卢卡斯则相当生硬地向他道了贺。也许汤姆·布兰温说得没错；过去四五年他自己不在普瓦特斯姆，不知道光景已经糟到了什么地步。他母亲那副神情，倒好像巴拉瑟姆一役是他单枪匹马打赢的。
 
 更让他意外而欣慰的是，弗洛拉跟西尔维立刻就好得像多年老友。他母亲看那位工程师的女儿，眼里却藏着掩饰不住的敌意，似乎疑心西尔维算不得她乐意让儿子沾上的那类姑娘。当然，面子上她还是相当客气的。
 
@@ -3631,6 +3682,7 @@ Conn shook his head. His father continued:
 “That’s right. Just like in L. E. & S.”
 
 ===Chinese===
+
 康恩摇了摇头。父亲接着说：
 
 “名叫杰思罗·萨斯特拉曼（Jethro Sastraman）。让他去演《圣诞颂歌》里的斯克鲁奇，连妆都不用化。打从大学毕业，他就没再冒出过一个新念头，而那还是战争没打完的时候。‘荒谬绝伦；纯粹是异想天开、不切实际。’”父亲学着他的腔调说。“幸好，大股东里的大多数可不这么看；他们最后硬是逼他点了头。新公司定名阿尔法-行星际公司（Alpha-Interplanetary），特许状申请已经递上去，几乎会自动批下来。”
@@ -3639,7 +3691,7 @@ Conn shook his head. His father continued:
 
 “你认识他。有这么号人物，叫罗德尼·麦克斯韦尔。伊夫出任主管运营的副总裁；明天或者后天，他就带着我们招揽的一班技师飞巴拉瑟姆。跨大陆-海外航运公司把克莱德·尼科尔斯和麦克·维巴特，还有他们船厂的一大帮工人拨给我们。我留在斯托里森德；我们在这儿开一间办事处。到下星期这时候，咱们人人都得恨不得自己生下来就是五胞胎。”
 
-“那么我想，康恩·麦克斯韦尔，就会是一位不担任任何职务、却举足轻重的股东了？”
+“那么我想，康恩·麦克斯韦尔，就会是一位不任公职、却有分量的股东了？”
 
 “一点不错。就跟在利奇菲尔德勘探打捞公司里一样。”
 
@@ -3657,7 +3709,7 @@ It didn’t take Conn long to appreciate the problems involved in the conversion
 
 ===Chinese===
 
-他到达时，看见杰里·里瓦斯、安斯·道斯和二十来名工人正在给航天港做勘察和资产清点。尼科尔斯船长，还有哈丽雅特·巴恩号上四名曾随他在海盗营中一同被囚的原班船员，留了下来照看飞船。弗雷德·卡尔斯基则带着一艘武装快艇（gun-cutter）和两艘轻型飞行艇，维持着例行的警戒。康恩到达的时候，他们全都已经听说了阿尔法-行星际公司（Alpha-Interplanetary）成立的消息。
+他到达时，看见杰里·里瓦斯、安斯·道斯和二十来名工人正在给航天港做勘察和资产清点。尼科尔斯船长，还有哈丽雅特·巴恩号上四名曾随他在海盗营中一同被囚的原班船员，留了下来照看飞船。弗雷德·卡尔斯基则带着一艘武装快艇（gun-cutter）和两艘轻型飞行艇，维持着例行的警戒。康恩到达的时候，他们全都已经听说了阿尔法-行星际公司成立的消息。
 
 第二天，伊夫·雅克蒙也到了，随行的有麦克·维巴特、一队跨大陆-海外航运公司（T. & O.）船厂的工匠，还有他在斯托里森德一带招募的十几名工程师和营造人员。此后几天，工人又陆续来了一批，其中好些人先前就在佩拉莱斯匪帮（the Perales gang）的奴役下干过这条船的活。
 
@@ -3701,7 +3753,7 @@ Rodney Maxwell flew in from Storisende; he was accompanied by Wade Lucas, who sh
 
 “杰里·里瓦斯能不能借给我们用一阵子？”罗德尼·麦克斯韦尔问。
 
-“这个嘛，去问伊夫·雅克蒙，他是主管业务的副总经理。我虽不任公职，好歹也是个有分量的股东，照我看没问题。他如今也不过四处跑动，哪儿缺人手就搭把手罢了。”
+“这个嘛，去问伊夫·雅克蒙，他是主管运营的副总裁。我虽不任公职，好歹也是个有分量的股东，照我看没问题。他如今也不过四处跑动，哪儿缺人手就搭把手罢了。”
 
 “我们想让他去主持开办你跟我们提过的那几家医院。韦德和我正在组建一家新公司，大陆医疗物资有限公司（Mainland Medical Materials, Ltd.），给利奇菲尔德勘探打捞公司当经纪人，把医疗物资脱手出去。公司里没有一个人知道那些东西该往哪儿卖、能要个什么价。”
 
@@ -3835,7 +3887,7 @@ Men went to Koshchei; they worked out of doors in oxygen helmets, and lived in a
 
 加特纳阿尔法星的这第四颗行星，比普瓦特斯姆还要古老；地质学家声称，它是这个星系里除太阳之外最古老的东西，而天体物理学家们则远远不能相信它不是俘获来的——在三颗恒星彼此挨得近得多的年代，它多半是从贝塔星系或伽马星系掳来的。它的成形温度，肯定比雅尼科、普瓦特斯姆、尔根或霍文迪尔高得多。十亿多年里，它一直熔融滚烫，较轻的元素大多随原生大气以气体形式散失，几乎没剩下什么去结成轻岩石壳。留存下来的，是一颗近乎纯铁的内核，和一层以高品位铁矿石为主的地幔。
 
-它冷却时走过的，是任何一颗地球尺度的行星都走过的老路。地表开始凝固之后，气体——多半是二氧化碳和水汽——升腾上来，形成次生大气；水汽结成一包裹星的云层，凝成雨落下，落地又立刻化作蒸汽升回去。太阳辐射和大气中的放电把其中一部分分解成氧和氢；氢大多逸散进了太空。最后，地表进一步冷却，雨水终于不再化汽。
+它冷却时走过的，是任何一颗地球尺度的行星都走过的老路。地表开始凝固之后，气体——多半是二氧化碳和水汽——升腾上来，形成次生大气；水汽结成一层包裹行星的云层，凝成雨落下，落地又立刻化作蒸汽升回去。太阳辐射和大气中的放电把其中一部分分解成氧和氢；氢大多逸散进了太空。最后，地表进一步冷却，雨水终于不再化汽。
 
 整颗行星开始生锈。此后十亿年上下，它一直慢慢地锈着，游离氧几乎全部锁进了氧化铁里。大气几乎是纯粹的二氧化碳。倘若科什切伊上哪怕出现过生命，情形都会两样，可显然，该凑到一块儿的那些氨基酸始终没凑到一块儿。普瓦特斯姆开拓之后，有人试过往那里移种植物，全都失败了。
 
@@ -3857,7 +3909,7 @@ A farm-tramp down in the tobacco country to the south, evidently ignorant that t
 
 还有挑选船员的事。作为所有相关公司里不任公职、却有分量的股东，康恩·麦克斯韦尔自然是他们的代表，同时兼任领航员（astrogator）。克莱德·尼科尔斯在大气层内任船长，进了太空充任大副。麦克·维巴特任何时候都是轮机长。伊夫·雅克蒙是尼科尔斯手下的大副，出了大气层便是船长。他们有三名真正跑过太空的船员，名叫罗德尔、尤茨科和奥基夫——六个月前他们的船升空时，这三位闹酒闯祸，进了斯托里森德的监牢。其余人等——杰里·里瓦斯、安斯·道斯、查利·加特沃思、穆罕默德·松井，外加另外四名工程师：拉德维克森、戈麦斯、卡兰贾和雷蒂夫——此行一律按普通宇航员编入名册，着陆之后的勘探活儿多半要靠他们来干。
 
-操纵系统装好了；两种姿态下都能操作。引擎吊进去安放就位。康恩造完了机器人领航仪（robo-pilot）和领航计算机，监督着装上船。空气和水的循环系统装了进去。坍缩素装甲覆上了船身。新闻屏幕里，他们看到斯托里森德那条飞船离完工还远没到一半，四周黑压压拥着一大群重型起重机械和反重力工程机械，旁边一组着陆架正在搭设——第二条船将来就架在上面造。
+操纵系统装好了；两种姿态下都能操作。引擎吊进去安放就位。康恩造完了机器人领航仪（robo-pilot）和领航计算机，监督着装上船。空气和水的循环系统装了进去。坍缩素装甲覆上了船身。新闻屏幕里，他们看到斯托里森德那条飞船离完工还远没到一半，四周黑压压拥着一大群重型起重机械和反重力工程机械，旁边一组停船架正在搭设——第二条船将来就架在上面造。
 
 一艘不定线的超空间货船降落斯托里森德——安德罗墨达号（Andromeda），五个月前从地球启程，载着一批日用百货。罗德尼·麦克斯韦尔和韦德·卢卡斯已经凑起一批药品和医院设备，盘算着能有赚头地出手。他们开始同这条超空间船的船东兼船长讨价还价。
 
@@ -4001,13 +4053,13 @@ Some of his companions were looking at him curiously. A little later, Piet Ludvy
 
 父亲从斯托里森德的办公室上了屏幕。那时候，飞船与普瓦特斯姆之间的通信，已有30秒的时滞。
 
-“我的私家侦探把安德罗墨达号（Andromeda）的去向打听到了，”他说。“她是去伽马星系（Gamma System）的潘奴热（Panurge）。随船带着两个计算机人员，一个是他们从证券交易所（Stock Exchange）雇来的，另一个几乎是硬从政府手里绑来的。包租这条船的人里头，有几位出自同一家族——大战那阵子，那家人正对潘奴热上一座正子设备厂怀有兴趣。”
+“我的私家侦探把安德罗墨达号的去向打听到了，”他说。“她是去伽马星系的潘奴热。随船带着两个计算机人员，一个是他们从证券交易所（Stock Exchange）雇来的，另一个几乎是硬从政府手里绑来的。包租这条船的人里头，有几位出自同一家族——大战那阵子，那家人正对潘奴热上一座正子设备厂怀有兴趣。”
 
 “那就好办了；这桩事咱们不必再操心。他们不过是又去猎默林罢了。”
 
 有几个同伴正用诧异的眼光打量他。过了一小会儿，电磁学工程师皮特·拉德维克森（Piet Ludvyckson）开了口：“康恩，我还当你们要找的就是默林。”
 
-“上科什切伊找的可不是默林。我们要找的，是能拿来造超空间飞船（hypership）的东西。这会儿就算默林能揣进我的裤后袋，我也情愿拿它换一艘像阿斯加德城号（City of Asgard）或奈费尔提蒂城号（City of Nefertiti）那样的好船，外带再贴上一桶白兰地、一盒雪茄。有了自己的船，这两样我们都能大批地卖，卖的还不是斯托里森德航天港那个价钱。”
+“上科什切伊找的可不是默林。我们要找的，是能拿来造超空间飞船的东西。这会儿就算默林能揣进我的裤后袋，我也情愿拿它换一艘像阿斯加德城号或奈费尔提蒂城号那样的好船，外带再贴上一桶白兰地、一盒雪茄。有了自己的船，这两样我们都能大批地卖，卖的还不是斯托里森德航天港那个价钱。”
 
 “可你不觉得默林要紧吗？”无意中听见这话的查利·加特沃思问道。
 
@@ -4055,7 +4107,7 @@ The mushroom-topped tower rose from the middle of a circular building piled leve
 
 下方，随着他收小速度和高度，露天矿坑的斑斑疤痕映入眼帘，阳光在光亮的金属和装甲玻璃屋顶上闪烁，核熔炉竖着钝锥形的烟囱，还有扭曲的熔渣流，一如巴拉瑟姆远古的熔岩流。他暗自盘算：只要能同斯托里森德接通屏幕、把产权申报办下来，这一切的每一寸里，他都是个有分量而不任公职的股东。
 
-一座高塔从卡彭特港正中拔地而起，顶着玻璃穹顶的蘑菇形塔头。那该是电视广播站（telecast station）；行政楼群就在它正下方、环着塔基。他缓缓从城市上空进场，掠过一座航天港：空置的降落坑绕着交通管制大楼围成内外两圈，再往外是飞艇码头和仓库。更多的钢厂。工厂，要么是半球穹顶，要么是圆顶的长条厂房。造船工场和船坞；大抵空空荡荡，只在几处，立着星际飞船的停船架（landing-stand），宛如八足十足的蜘蛛，一等就是四十年，等着船壳来安身。几副球形的船体骨架，少数几副还蒙着些外壳。直到贴近飞过，他才意识到它们有多庞大。还有成堆的材料——钢板、甲板材、大梁——连同反重力升降机（contragravity lifter）和施工机械，统统撂在再没完工的工地上，光亮的不锈金属，让四十年的雨水和风卷的红尘蚀得黯淡无光。这里的人想必一直干到了最后一刻；随后，等别处的撤离一完，他们便丢下手头的活计，挤进几艘造好了的船，升空而去。
+一座高塔从卡彭特港正中拔地而起，顶着玻璃穹顶的蘑菇形塔头。那该是电视广播站（telecast station）；行政楼群就在它正下方、环着塔基。他缓缓从城市上空进场，掠过一座航天港：空置的降落坑绕着交通管制大楼围成内外两圈，再往外是飞艇码头和仓库。更多的钢厂。工厂，要么是半球穹顶，要么是圆顶的长条厂房。造船工场和船坞；大抵空空荡荡，只在几处，立着星际飞船的停船架（landing-stand），宛如长着八条腿、十条腿的蜘蛛，一等就是四十年，等着船壳来安身。几副球形的船体骨架，少数几副还蒙着些外壳。直到贴近飞过，他才意识到它们有多庞大。还有成堆的材料——钢板、甲板材、大梁——连同反重力升降机和施工机械，统统撂在再没完工的工地上，光亮的不锈金属，让四十年的雨水和风卷的红尘蚀得黯淡无光。这里的人想必一直干到了最后一刻；随后，等别处的撤离一完，他们便丢下手头的活计，挤进几艘造好了的船，升空而去。
 
 蘑菇顶高塔矗立在一座环形大楼的正中，大楼一层叠着一层，直径将近半英里。他绕着它盘旋，看见一处飞艇码头，便呼叫哈丽雅特·巴恩号；雅克蒙则同驾驶操纵机艇的杰里·里瓦斯通话。里瓦斯飞来，与他们在空中会合；他们悬停在码头上空，待船进港时助她下落，把她轻轻推进泊位。
 
@@ -4237,7 +4289,7 @@ Coming in, the first day, Conn had seen an almost completed hypership bulking ab
 
 “那就好办。眼下就先申报你们占着的这栋楼，外加惯常的十英里半径，跟武装部队司令部那边一个章程。公司一拿到特许状，马上申报整处地方；这期间，凡拍得到画面的，都发回来。”
 
-打那以后，他们设了正规的无线电加视屏值班。查利·加特沃思和皮特·拉德维克森（Piet Ludvyckson）两人都在攻读领航学，指望等有了真正的飞船好考星际军官的资格，便自告奋勇把这差事揽了下来——值班正给他们留出大把用功的时间。杰里·里瓦斯和安斯·道斯拉上找得到的每一个人手，搞起了系统排查。头一样先找吃的：行政楼层三家餐馆的储藏间里，找出的食物足够他们这伙人讲究地吃上一年；主储藏库里的存货，够供养一支大军。他们甚至找着一排排冷藏柜和冷冻柜，装满肉和蔬菜，过了四十年居然还新鲜。人人都觉得惊奇，因为动力装置早就断电多年了。后来才有人注意到，柜体通体包着坍缩素。凡是挡得住宇宙射线的东西，做隔热材料都是十成十的高效。
+打那以后，他们设了正规的无线电加视屏值班。查利·加特沃思和皮特·拉德维克森两人都在攻读领航学，指望等有了真正的飞船好考星际军官的资格，便自告奋勇把这差事揽了下来——值班正给他们留出大把用功的时间。杰里·里瓦斯和安斯·道斯拉上找得到的每一个人手，搞起了系统排查。头一样先找吃的：行政楼层三家餐馆的储藏间里，找出的食物足够他们这伙人讲究地吃上一年；主储藏库里的存货，够供养一支大军。他们甚至找着一排排冷藏柜和冷冻柜，装满肉和蔬菜，过了四十年居然还新鲜。人人都觉得惊奇，因为动力装置早就断电多年了。后来才有人注意到，柜体通体包着坍缩素。凡是挡得住宇宙射线的东西，做隔热材料都是十成十的高效。
 
 落地头一天，康恩远远就望见一艘近乎完工的超空间飞船，巍巍然压过卡彭特港的穹顶和屋脊。这会儿，他又从中枢塔顶摄像头传回的画面里看到了它。一行人刚在上层行政公寓里安顿舒服，他就同伊夫·雅克蒙、麦克·维巴特，还有营造工程师沙尔克·雷蒂夫（Schalk Retief）一道，在一座机库里找了辆飞行车，凑近去看了个仔细。
 
@@ -4391,7 +4443,7 @@ Matsui nodded and set off on foot along the broad aisle in the middle. Conn look
 
 同几乎处处一样，动力弹筒厂气密封严，自备氧气发生器。空气分析仪报告氧气不足以维持生命。这好理解：厂里多的是炉子，断电时分明还烧得正旺，炉子冷下来之前把氧气耗了个精光。一下飞行车，他们就戴上了氧气装备。
 
-“我回后头看看动力厂去。”松井说。“这儿别处什么样，它也该差不多，反应堆一点，立马就能开动。但愿这地方人人都把东西留成这样。”
+“我回后头看看动力站去。”松井说。“这儿别处什么样，它也该差不多，反应堆一点，立马就能开动。但愿这地方人人都把东西留成这样。”
 
 “呃，样样都得查一遍，确认总电源切断时没有开着没关的。”康恩说。“我们没给你放行之前，后头什么也别动。”
 
@@ -4431,7 +4483,7 @@ He was interrupted by a shout, almost a shriek, from somewhere. It sounded like 
 
 两人正查看控制台，康恩腰上的无线电嗡嗡响了。他把插头接进头盔。是穆罕默德·松井。
 
-“后头有一座大动力厂。”工程师说。“正在正中。它只给面前这一片供电。两侧翼楼里必定各还有一座，一座管同位素厂，一座管弹壳厂。我这就去看。不过主厂房的机械全都断了电。有四个大闸，一条生产线一个——”
+“后头有一座大动力站。”工程师说。“正在正中。它只给面前这一片供电。两侧翼楼里必定各还有一座，一座管同位素厂，一座管弹壳厂。我这就去看。不过主厂房的机械全都断了电。有四个大闸，一条生产线一个——”
 
 话没说完，不知哪里炸出一声喊，差不多是尖叫了。听着像杰里·里瓦斯。片刻之后，里瓦斯大喊起来：
 
@@ -4477,7 +4529,7 @@ When the screens came on, he looked around from one to another. The two supervis
 
 “不顶事。再拉一个。”
 
-松井还在后头动力厂里，直想知道出了什么岔子。尼科尔斯船长的咒骂停了——还是祷告停了？——开口道：“哗变，就是这回事！机器人反水啦！”
+松井还在后头动力站里，直想知道出了什么岔子。尼科尔斯船长的咒骂停了——还是祷告停了？——开口道：“哗变，就是这回事！机器人反水啦！”
 
 他知道出了什么事，或者说差不多有九成把握。不知怎的，一道无线电脉冲从控制塔里发了出去。某个他们没查到的东西，原本就开着没关。机器人自带的动力单元漏出的那一点点电，恰好够让接收器四十年来一直保持活性。监工机器人醒了过来，又把其余的统统唤醒。一旦开动，再切控制塔的电也关不掉了。
 
@@ -4549,7 +4601,7 @@ Soulless intelligences, indeed! Then it occurred to him that for the past howeve
 
 “哈姆（Ham），你在哪儿？还活着没有？”
 
-“我还在后头动力厂。”松井没好气地说。“这儿有个大家伙绕着圈儿；我一露头，它就朝我扑。我原不知道机器人还会袭击人。”
+“我还在后头动力站。”松井没好气地说。“这儿有个大家伙绕着圈儿；我一露头，它就朝我扑。我原不知道机器人还会袭击人。”
 
 “它们不袭击人。它只是把你当成了又一堆叫它收走的垃圾。”
 
@@ -4591,11 +4643,11 @@ Of course! There were always repair-robots at a power plant, to go into places n
 
 ===Chinese===
 
-他们望不见动力厂的拱门，连困住松井的那台机器人也望不见；但几分钟后，只见它挟着满满一大钢丝筐破箱烂盒腾空而去，直奔那扇始终不肯为群机开启的大门，汇入那团彼此相斥的机器人蜂群。康恩、安斯和杰里朝厂房后部跑，克莱德·尼科尔斯从一堆电线轴后头蹿出来，与他们会合。刚好抢在那具劫走飞行车的棺材形家伙过来查看之前，他们赶到了。
+他们望不见动力站的拱门，连困住松井的那台机器人也望不见；但几分钟后，只见它挟着满满一大钢丝筐破箱烂盒腾空而去，直奔那扇始终不肯为群机开启的大门，汇入那团彼此相斥的机器人蜂群。康恩、安斯和杰里朝厂房后部跑，克莱德·尼科尔斯从一堆电线轴后头蹿出来，与他们会合。刚好抢在那具劫走飞行车的棺材形家伙过来查看之前，他们赶到了。
 
-“后头那一带你们可得当心。”松井对他们说，众人正往动力厂那处暂时的安全地界走。“反应堆检修机器人全在那儿；可别下一个把*它们*也惹翻了。”
+“后头那一带你们可得当心。”松井对他们说，众人正往动力站那处暂时的安全地界走。“反应堆检修机器人全在那儿；可别下一个把*它们*也惹翻了。”
 
-还有一层！动力厂里照例都有检修机器人，专进人进去就没命的地方。它们在坍缩素屏蔽层后头，先前是不会被激活的。
+还有一层！动力站里照例都有检修机器人，专进人进去就没命的地方。它们在坍缩素屏蔽层后头，先前是不会被激活的。
 
 “看看去。都是哪一路的？”
 
@@ -4611,11 +4663,11 @@ First one, and then the other of the labor-boss robots were captured. They were 
 
 ===Chinese===
 
-松井开了门，众人进到动力厂里。康恩和松井接通维护电源，激活了那两台监工；监工又唤醒各自手下的工人。要把它们全部弄出坍缩素墙圈着的动力厂区，可是件细巧活；每台工人都得由松井操控厂内的监工逐一引渡出来。它们在反应堆和转换炉里干活贴得极近，所以没有装防撞斥退装置；而由于一直在人的贴身监督下作业，它们全都装着视听拾像器。在坍缩素外面架起够用的视屏，也费了些工夫。
+松井开了门，众人进到动力站里。康恩和松井接通维护电源，激活了那两台监工；监工又唤醒各自手下的工人。要把它们全部弄出坍缩素墙圈着的动力站区，可是件细巧活；每台工人都得由松井操控厂内的监工逐一引渡出来。它们在反应堆和转换炉里干活贴得极近，所以没有装防撞斥退装置；而由于一直在人的贴身监督下作业，它们全都装着视听拾像器。在坍缩素外面架起够用的视屏，也费了些工夫。
 
 终于，万事俱备。他们那两台监工升上天花板，一台由康恩操控，一台归松井。那些更大些的蛋形车间作业监工，仍在沿不规则的轨道游弋；工人里还收得到指令的，仍在努力照办，其余的则挤成一群，堵在厂房另一头。
 
-先是那台工头机器人就擒，跟着另一台也落了网。到此为止，它们那点勉强称得上“才智”的家底也折腾光了。它们过不惯没有指令的日子，一直在大把乱发号令。这会儿，它们停了下来，随即开始沿着受控的小圈子打转；还听得进它们话的工人机器人，一台台被按到地上关了电。剩下门口那一大群。归动力厂监工直接节制的工作机器人追了过去，扭住它们，拖拽到安斯、杰里·里瓦斯和尼科尔斯船长跟前，好让他们动手逐一关闭。
+先是那台工头机器人就擒，跟着另一台也落了网。到此为止，它们那点勉强称得上“才智”的家底也折腾光了。它们过不惯没有指令的日子，一直在大把乱发号令。这会儿，它们停了下来，随即开始沿着受控的小圈子打转；还听得进它们话的工人机器人，一台台被按到地上关了电。剩下门口那一大群。归动力站监工直接节制的工作机器人追了过去，扭住它们，拖拽到安斯、杰里·里瓦斯和尼科尔斯船长跟前，好让他们动手逐一关闭。
 
 ===Original===
 
@@ -4779,9 +4831,10 @@ President Vyckhoven managed to get hold of him and Yves Jacquemont afterward, an
 “Mr. Fawzi is looking for Merlin here on Poictesme. If anybody finds it, that’s where it’ll be found. I’m interested in getting business started again. If Merlin is found, it would help, of course.” He shrugged.
 
 ===Chinese===
+
 “你们当真有理由认为默林可能在科什切伊上？”行星总统问。
 
-“伟大的古，没有！我们找的不是默林，总统先生。我们找的是一艘超空间飞船。而且我们已经有一条了。取名叫乌洛波洛斯二号（Ouroboros II）。两千五百英尺的大家伙。我们指望几个月内就能送她上天。这对恢复全行星的繁荣会有多大作用，想必不用我向您多讲了。”
+“伟大的古，没有！我们找的不是默林，总统先生。我们找的是一艘超空间飞船。而且我们已经有一条了。取名叫乌洛波洛斯二号。两千五百英尺的大家伙。我们指望几个月内就能送她上天。这对恢复全行星的繁荣会有多大作用，想必不用我向您多讲了。”
 
 “那倒自然；一条我们自己的超空间飞船。可是……”他的目光从一个人脸上移到另一张脸上。“可我一直以为……就是说，库尔特·福齐先生说……”
 
@@ -4833,7 +4886,8 @@ Somehow, he was acting as though he were making an arrest. That might have been 
 “It’s a dreadful thing to have to say,” Fawzi replied, “but you tell me what Conn Maxwell or Rodney Maxwell are doing to help find it.”
 
 ===Chinese===
-“没错；三星系统-星际航天公司（Trisystem & Interstellar Spacelines）。”
+
+“没错；三星系统-星际航天公司。”
 
 “星际！”库尔特·福齐几乎嚎了起来。“伟大的古！如今跑一趟科什切伊还不算完，他要一路跑出三星系统去了。这正是我们想谈的；你们爷俩搅进去的这摊荒唐事。默林就在普瓦特斯姆，就在武装部队司令部。要不是你父亲把我们顶用的那批人全挖走了，什么杰里·里瓦斯啦、安斯·道斯啦，我们早就找到它了。我看你们爷俩压根儿就满不在乎我们到底还找不找得到默林！”
 
@@ -4909,9 +4963,10 @@ As if absolute justice wasn’t the last thing anybody in his right senses would
 ---
 
 ===Chinese===
+
 “库尔特，依我看，康恩有权得到一句道歉，”勒迪法官裁断道。“我们离找到默林还有多远，我不知道；可我们今天还能有这点找到它的指望，全亏了他。”
 
-“康恩，对不住，”福齐说。“我有几句话本不该那么说。可我们全都绷得太紧了；麻烦实在太多……康恩，它就在武装部队司令部那儿；我知道它在那儿。我们把那地方翻了个底朝天。四个角上都下了探井；扫描器用过了，回声测探的炮也放过了。什么都没有。司令部通向外面的其他坑道，我们找遍了；一条也没有。可它准在附近什么地方。它就非在那儿不可！”
+“康恩，对不住，”福齐说。“我有几句话本不该那么说。可我们全都绷得太紧了；麻烦实在太多……康恩，它就在武装部队司令部那儿；我知道它在那儿。我们把那地方翻了个底朝天。四个角上都下了探井；扫描器用过了，回声爆破也放过了。什么都没有。司令部通向外面的其他坑道，我们找遍了；一条也没有。可它准在附近什么地方。它就非在那儿不可！”
 
 “说不定我跟你们上武装部队司令部走一趟，能看出些你们看漏的地方。要是看不出，我就再去科什切伊给你们东拼西凑弄些家伙回来。深部矿脉扫描器（deep-vein scanner）那一类，矿上都有。”
 
@@ -5105,9 +5160,10 @@ Trisystem & Interstellar Spacelines was chartered; the lawyers reported having 
 “That is precisely Jake Vyckhoven’s idea,” his father replied. “I told you he was afraid of Merlin. He’s getting more afraid of it every day.”
 
 ===Chinese===
+
 他们找到一具三百英尺长的球形骨架，多半是一艘大型超空间飞船的核心构件，便断定它够大，正合所需。全殖民地的人手一齐扑了上去。雅克蒙带着几名制图员把图纸规格赶制出来，晒印件雪片般涌出。炼钢厂一头吞矿石，一头吐钢材。一大群反重力大型机械，有的自动操纵、有的有人驾驶，密密匝匝围住那具骨架船壳，活像筑巢的黄蜂。
 
-三星系统-星际航天公司（Trisystem & Interstellar Spacelines）领到了特许状；律师们回报说，这回从政府那里碰到的阻力比平常又多了一点点。而那项把默林收归国有的法案，本已在委员会里死掉，如今被人救活，正在议会的会场上激辩。政府当局眼下也出面支持。
+三星系统-星际航天公司领到了特许状；律师们回报说，这回从政府那里碰到的阻力比平常又多了一点点。而那项把默林收归国有的法案，本已在委员会里死掉，如今被人救活，正在议会的会场上激辩。政府当局眼下也出面支持。
 
 “他们是全疯了吗？”听到这消息，康恩很想知道个究竟。“这法案一通过，就再没人肯去找默林了——谁都知道，一找到政府就会一把抢走。”
 
@@ -5147,7 +5203,8 @@ Jerry Rivas had found a contragravity craft which seemed to have been used by so
 Conn loaded his whole computer-theory class onto a freight-scow and took them there. By the time he landed, his father was screening him from Storisende.
 
 ===Chinese===
-头脑清醒的人——倘若他们还算清醒的话——正忙得脚不点地。他们在装配一套阿博特升推引擎（Abbott lift-and-drive engines）；康恩的计算机课在估算完工船只的质量，以及克服引力、让它从科什切伊到普瓦特斯姆一路恒定加速所需的能量。他们正连试带错——错占大头——学着怎么造一套拟重力引擎（pseudograv engines）。此外还有数不清的别样物事，他们一样样拼装；这一切都是绝好的练手，好等到动工建造乌洛波洛斯二号（Ouroboros II）的那一天。
+
+头脑清醒的人——倘若他们还算清醒的话——正忙得脚不点地。他们在装配一套阿博特升推引擎（Abbott lift-and-drive engines）；康恩的计算机课在估算完工船只的质量，以及克服引力、让它从科什切伊到普瓦特斯姆一路恒定加速所需的能量。他们正连试带错——错占大头——学着怎么造一套拟重力引擎（pseudograv engines）。此外还有数不清的别样物事，他们一样样拼装；这一切都是绝好的练手，好等到动工建造乌洛波洛斯二号的那一天。
 
 杰里·里瓦斯找到了一条反重力载具，看着像哪位大人物出门公干、下视察用的座驾；他凑起一班子在卡彭特港不算急缺的非专才，动身环航这颗行星。结果与预想恰好倒了过来。他找到一座大铀矿，带一座同位素分离厂（isotope-separation plant）和一整排钚增殖堆（plutonium-breeders）；这意味着穆罕默德·松井和另外六名核动力方面的人手只得再登上一条船，火速追过去，看他究竟找着了什么。他们脚跟还没站稳，里瓦斯又起飞了，这回发现的是一座铜矿，外加一大片冶炼和加工厂群。这又从卡彭特港抽走了好几位专家——或多少说得过去的替角。跟着，他找到了一整座城市，那里除了计算机、机器人控制装置和诸如此类的物件，什么都不出产。
 
@@ -5675,13 +5732,14 @@ The voyage back to Poictesme was a needed rest. He felt refreshed when he got of
 “How’d you get that?”
 
 ===Chinese===
+
 “伟大的古，你该不是开始觉得默林是魔鬼，要不就是弗兰肯斯坦的怪物（Frankenstein’s Monster）了吧？”
 
 “没准儿是样同样糟糕的东西。也许还要糟。福克斯·特拉维斯那样的人，若不是负有什么压倒一切的道义责任，我想他不至于撒谎。”
 
 “再说，给咱们使大部分绊子的是谁，咱们心里也有数了，”卢卡斯补了一句。
 
-“一点不错，”罗德尼·麦克斯韦尔说，“咱们心里有数。总有一天，我会亲自去请克莱姆·扎雷夫来踹我一脚屁股。请的就是萨姆·默奇森，地球联邦的部长-将军。”
+“一点不错，”罗德尼·麦克斯韦尔说，“咱们心里有数。总有一天，我会亲自去请克莱姆·扎雷夫来踹我一脚屁股。就是萨姆·默奇森，地球联邦的部长-将军。”
 
 “这你是怎么打听到的？”
 
@@ -5827,13 +5885,14 @@ Jacquemont looked at him, silent again for longer than the usual five and a half
 ---
 
 ===Chinese===
+
 “我明白了，康恩。咱们不把那些家伙装进船里；咱们围着它们造一条船。不，那些东西全都可以敞露着在太空里拖运。太空站上、小行星上，五花八门的地方都在用这类设备。只不过，乌洛波洛斯号只好先停工了。”
 
 “让乌洛波洛斯号等等吧。咱们这就去把默林挖出来，往后人人有钱又快活，从此永远过着幸福的日子。”
 
 雅克蒙望着他，又沉默了一阵，比平常那五分半钟还久。
 
-“这话你说得都快一本正经了。”毕竟，雅克蒙还没被准许知晓关于默林的可怕真相，可他跟他女儿一样，私下里也没少猜。“这套默林的说法，你自己信几成，我倒想知道。”
+“这话你说得都快一本正经了。”毕竟，雅克蒙还没被准许知晓关于默林的骇人真相，可他跟他女儿一样，私下里也没少猜。“这套默林的说法，你自己信几成，我倒想知道。”
 
 “我也想知道，伊夫。也许等把这东西打开了，我就知道了。”
 
@@ -5920,9 +5979,10 @@ When Sylvie returned from Storisende, she had Flora with her. Conn’s sister gr
 
 “Your girlfriend,” Flora said. “She came to the house and practically forced me into a car and flew me into Storisende, and then made me keep quiet and listen while Wade told me the truth.”
 ===Chinese===
-西尔维（Sylvie）从斯托里森德（Storisende）回来时，把弗洛拉（Flora）也带了回来。康恩（Conn）的妹妹局促地同他打了招呼；西尔维领着她俩挤出人群，一直走到挖掘场边上。
 
-“去吧，弗洛拉，”她催促道，“去跟康恩和好。总不会比跟韦德（Wade）和好那回更难。”
+西尔维从斯托里森德回来时，把弗洛拉也带了回来。康恩的妹妹局促地同他打了招呼；西尔维领着他俩挤出人群，一直走到挖掘场边上。
+
+“去吧，弗洛拉，”她催促道，“去跟康恩和好。总不会比跟韦德和好那回更难。”
 
 “对了，那后来是怎么和好的？”康恩问。
 
@@ -5935,9 +5995,10 @@ When Sylvie returned from Storisende, she had Flora with her. Conn’s sister gr
 
 So the fountains weren’t dusty any more.
 ===Chinese===
+
 “在韦德把话挑明之前，我自己也不敢说就摸准了实情，”西尔维承认，“不过心里早有了七八分底。”
 
-“我一直讨厌默林（Merlin）那套玩意儿，”弗洛拉脱口而出。“福齐（Kurt Fawzi）办公室里那帮老头子，成天做着美梦，幻想默林将要带来种种好处，可周围的一切都在土崩瓦解，人人一年比一年穷，他们却什么都不干，什么都不干！你快回家的时候，我满心以为你会告诉他们：根本没有默林，都自个儿动起来，干点正经事吧。可你没有，而我也看不出你究竟想干什么。后来韦德又加入了你和父亲，我就想，他要么是在帮你撮弄一场什么骗局，要么就是自己也信起默林来了。其实打一开始我就该看穿你的用意——至少，从你劝他们清理市容、修好扶梯、让喷泉重新喷水那会儿起。”
+“我一直讨厌默林那套玩意儿，”弗洛拉脱口而出。“福齐办公室里那帮老头子，成天做着美梦，幻想默林将要带来种种好处，可周围的一切都在土崩瓦解，人人一年比一年穷，他们却什么都不干，什么都不干！你快回家的时候，我满心以为你会告诉他们：根本没有默林，都自个儿动起来，干点正经事吧。可你没有，而我也看不出你究竟想干什么。后来韦德又加入了你和父亲，我就想，他要么是在帮你撮弄一场什么骗局，要么就是自己也信起默林来了。其实打一开始我就该看穿你的用意——至少，从你劝他们清理市容、修好扶梯、让喷泉重新喷水那会儿起。”
 
 这么说，喷泉不再蒙尘了。
 
@@ -5971,11 +6032,12 @@ Flora looked distressed. “She goes around wringing her hands. Honestly. I neve
 
 ---
 ===Chinese===
+
 “起头是这样的。那你觉得眼前这一大摊子又是为了什么？”他问，朝挖掘场那边扬了扬下巴——两台巨型采矿机正在那里对着岩层又钻又爆又砸，轰个不停。
 
 “总不至于是为了哄库尔特·福齐那伙人开心吧。只是这么着，我看简直是白白糟蹋工夫。”
 
-“只怕不是糟蹋。只怕默林，或者什么同样要命的东西，就埋在下面。所以我此刻人在这里，不在科什切伊（Koshchei）。我就等他们把它挖出来的时候，拦住福齐这类人，别拿它干出蠢事。”
+“只怕不是糟蹋。只怕默林，或者什么同样要命的东西，就埋在下面。所以我此刻人在这里，不在科什切伊。我就等他们把它挖出来的时候，拦住福齐这类人，别拿它干出蠢事。”
 
 “可就是不可能有默林嘛！”
 
@@ -5992,11 +6054,12 @@ Finally, the whole top of the hundred-foot collapsium-covered structure was unco
 
 A dozen and a half of them were gathered in the room that had become their meeting-place, after dinner. They were all too tired to start the cutting that night, and at the same time excited and anxious. They talked in disconnected snatches, and then somebody put on one of the telecast screens. A music program was just ending; there was a brief silence, and then a commentator appeared, identifying his news-service. He spoke rapidly and breathlessly, his professional gravity cracking all over.
 ===Chinese===
+
 个头大小的问题搅得他心神不宁。那座鼓形上层结构，连他们在此地找到的那台人事档案机（personnel-record machine）都装不下，更装不下斯托里森德证券交易所里的那些计算机。它也许是一台情报评估机（intelligence-evaluator），也许是一台敌方意图预测机（enemy-intentions predictor），可即便按这个标准衡量，它也嫌小。它会是某种类似计算机的东西；他能推到这一步，也就到头了。而它也可能是某种全然超出他想象力的东西。
 
-在他心底，疑团越积越深：卡尔·莱贝特（Carl Leibert）分明知道那东西是什么。而且他越来越确信，这位自封的布道者，自己从前见过。
+在他心底，疑团越积越深：卡尔·莱贝特分明知道那东西是什么。而且他越来越确信，这位自封的布道者，自己从前见过。
 
-终于，那座一百英尺高、覆着坍缩素（collapsium）装甲的结构体整个顶端都见了天光，挖掘场也平出了足够的宽度，摆得下坍缩素切割机（collapsium-cutter）那一大套庞然装备。他们把“那玩意儿”（The Thing）重新架上反重力（contragravity），降落到安装位置；跟着便开始一件一件地卸下反应堆、转换炉和其余部件。到末了，一切布置停当。
+终于，那座直径一百英尺、覆着坍缩素装甲的结构体整个顶端都见了天光，挖掘场也平出了足够的宽度，摆得下坍缩素切割机那一大套庞然装备。他们把“那玩意儿”重新架上反重力，降落到安装位置；跟着便开始一件一件地卸下反应堆、转换炉和其余部件。到末了，一切布置停当。
 
 晚饭过后，他们当中十八个人聚进那间已经算是议事厅的屋子里。那一晚，人人都累得开不了工，却又兴奋又焦心。大家东一句西一句地搭着话，后来有人打开了其中一台电视屏。一档音乐节目正收到末尾；短暂的静默之后，一位新闻评论员上了屏幕，报出所属新闻社的名号。他播得又快又喘，那副职业性的庄重腔调已然四处绽裂。
 
@@ -6009,9 +6072,10 @@ A dozen and a half of them were gathered in the room that had become their meeti
 
 For an instant, Conn felt the room around him whirling dizzily, and then he caught hold of himself. Everybody else was shouting in sudden consternation, and then everybody was hushing everybody else and making twice as much noise. The screen flickered; the commentator vanished, and instead, seated in the deep-cushioned chair, was the thin and frail old man with whom Conn had talked two years before, and through an open segment of the dome-roof behind him the full Earth shone, the continents of the Western Hemisphere plainly distinguishable. A young woman in starchy nurse’s white bent forward solicitously from beside the chair, handing him a small beaker from which he sipped some stimulant. He looked much as he had when Conn had talked to him. But there was something missing﻿ ﻿…
 ===Chinese===
-“从阿顿（Aton）驶来的超空间飞船阿斯加德城号（City of Asgard），刚刚进入电视广播接收范围，”他开口道，“我们收到一篇寰宇新闻社（Interworld News Service）的独家报道，由泛联邦航天公司（Pan-Federation Spacelines）的麦哲伦号（Magellanic）飞船日前从地球（Terra）捎抵阿顿。”
 
-“第三武装部队（Third Force）的计算机‘默林’重受关注的消息，经奥丁（Odin）传抵地球，本台订播的寰宇新闻社即派代表，采访了退役第三武装部队司令（Force-General）福克斯·特拉维斯（Foxx Travis）——他如今寓居月球（Luna），已届一百一十四岁高龄。战争期间在此统率第三舰队-陆军部队（Third Fleet-Army Force）的特拉维斯将军断然否认，说从来不存在任何这类超级计算机。”
+“从阿顿（Aton）驶来的超空间飞船阿斯加德城号（City of Asgard），刚刚进入电视广播接收范围，”他开口道，“我们收到一篇寰宇新闻社（Interworld News Service）的独家报道，由泛联邦航天公司（Pan-Federation Spacelines）的麦哲伦号（Magellanic）飞船日前从地球捎抵阿顿。”
+
+“第三武装部队的计算机‘默林’重受关注的消息，经奥丁传抵地球，本台订播的寰宇新闻社即派代表，采访了退役第三武装部队司令福克斯·特拉维斯——他如今寓居月球，已届一百一十四岁高龄。战争期间在此统率第三舰队-陆军部队的特拉维斯将军断然否认，说从来不存在任何这类超级计算机。”
 
 “现在，请看我们在月球录下的特拉维斯将军访谈实录……”
 
@@ -6028,7 +6092,8 @@ The rest was lost in a new outburst of shouting: General Travis, in the screen, 
 
 “Hah, who’s a liar now?” Klem Zareff shouted. “Dolf, what did your people find in the Library?”
 ===Chinese===
-哦，对了。那位七十来岁、还算后生的——“麦克·尚利（Mike Shanlee）……我在普瓦特斯姆时的副官……如今他倒当起我的看护人来了……”他没有露面，而他本该在场。就在这一刻，康恩明白了：那个自称布道者、名叫卡尔·莱贝特的人，自己是在什么时候、什么地方见过的。
+
+哦，对了。那位七十来岁、还算后生的——“麦克·尚利……我在普瓦特斯姆时的副官……如今他倒当起我的看护人来了……”他没有露面，而他本该在场。就在这一刻，康恩明白了：那个自称布道者、名叫卡尔·莱贝特的人，自己是在什么时候、什么地方见过的。
 
 “先生们，此事绝无半点真实可言，”特拉维斯在说。“从来就没有过这样一台计算机。我倒巴不得有过；那战争本可以提前好几年结束。我们自然用过各类计算机，但全是各商业机构通用的常规型号……”
 
@@ -6036,7 +6101,7 @@ The rest was lost in a new outburst of shouting: General Travis, in the screen, 
 
 “说实在话，我很吃惊，”特拉维斯接着说。“小麦克斯韦尔两年前就在这间屋里同我谈过；我当时就告诉他，根本没有这回事。如今他回到普瓦特斯姆，逢人便说有这回事，那他就是在撒谎，在利用人们的轻信。从来就不存在什么‘默林计划’……”
 
-“哈，这会儿是谁在撒谎？”克莱姆·扎雷夫（Klem Zareff）嚷道。“多尔夫（Dolf），你的人在图书馆里翻出了什么？”
+“哈，这会儿是谁在撒谎？”克莱姆·扎雷夫嚷道。“多尔夫，你的人在图书馆里翻出了什么？”
 
 ===Original===
 “Why, that’s right!” Professor Kellton exclaimed. “My students did find a dozen references to Project Merlin. He couldn’t be ignorant of anything like that.”
@@ -6049,13 +6114,14 @@ The rest was lost in a new outburst of shouting: General Travis, in the screen, 
 
 “Because I never believed anything he told me. You were in Kurt Fawzi’s office the day I came home; you know how shocked everybody was when I told you I hadn’t been able to learn anything positive. Why should I repeat his lies and discourage everybody that much more? Why, he’d deny there was a Merlin if he was sitting on top of it,” Conn declared. “He wants the credit for winning the War, not for letting Merlin win it for him.”
 ===Chinese===
+
 “对呀，可不是！”凯尔顿教授大声说。“我的学生们确实找到过十几处提到‘默林计划’的记载。这种事他不可能不知道。”
 
 “这个年轻人一直在骗我们！”那个大胡子老头嚷道，手指直直戳向康恩。“他让人空抱幻想；他让我们把信心押在一个骗局上。天哪，他是人类历史上最邪恶的妖魔！”
 
 “好，谢谢您，特拉维斯将军，”屏幕喇叭里又传出另一个声音。那是满屋唯一冷静的嗓音。“将军，这份声明精彩之至。它应当……”
 
-“康恩，你没跟我们说过你见过特拉维斯将军，”摩根·加特沃思（Morgan Gatworth）说。“为什么不告诉我们？”
+“康恩，你没跟我们说过你见过特拉维斯将军，”摩根·加特沃思说。“为什么不告诉我们？”
 
 “因为我压根不信他讲的任何话。我到家那天，你就在库尔特·福齐的办公室里；你知道，当我说出自己没能打听到任何准信的时候，大伙儿有多受震动。我何必再把他的谎话学一遍，叫大家多泄一层气？哼，就算他坐在默林顶上，他也会咬定没有默林，”康恩朗声道。“他要的是打赢那场战争的功劳，可不是让默林替他打赢的功劳。”
 
@@ -6070,6 +6136,7 @@ He turned and started for the door.
 
 “Stop him, Tom!” Conn said, and Tom Brangwyn put himself in front of the older man, gripping his right arm. Shanlee tried, briefly, to resist.
 ===Chinese===
+
 “这事怪不着康恩，”克莱姆·扎雷夫说。“他要是那时候就这么讲，我们有些人没准儿真会信。”
 
 “再看看我们挖出了什么，”库尔特·福齐补上一句，指指天花板。“上头那个，到底是不是默林？”
@@ -6078,7 +6145,7 @@ He turned and started for the door.
 
 他转身朝门口走去。
 
-“拦住他，汤姆！”康恩说。汤姆·布兰温（Tom Brangwyn）随即抢身挡到那年长者面前，攥住他的右臂。尚利挣了一下，没能挣脱。
+“拦住他，汤姆！”康恩说。汤姆·布兰温随即抢身挡到那年长者面前，攥住他的右臂。尚利挣了一下，没能挣脱。
 
 ===Original===
 “Seems to me you lost faith in Merlin awfully quick,” the former town marshal of Litchfield said. “You knew there was a Merlin all along, and you never wanted us to find it.”
@@ -6089,9 +6156,10 @@ Franz Veltrin, who had been “Leibert’s” most enthusiastic adherent, had al
 
 It took almost a minute before they stopped yelling for an explanation and allowed him to make one. He caught Klem Zareff’s comment: “Must be pretty hot, if they have to send a general to handle it.”
 ===Chinese===
-“依我看，你那点对默林的信心，丢得未免太快了，”这位利奇菲尔德（Litchfield）旧任市警察局长说。“你从头到尾都知道有默林，可从来不肯让我们找到它。”
 
-弗朗兹·维尔特林（Franz Veltrin）原是“莱贝特”最热忱的信众，此刻也突然变了卦，冲着那位默林先知（Prophet of Merlin）破口大骂。
+“依我看，你那点对默林的信心，丢得未免太快了，”这位利奇菲尔德旧任市警察局长说。“你从头到尾都知道有默林，可从来不肯让我们找到它。”
+
+弗朗兹·维尔特林原是“莱贝特”最热忱的信众，此刻也突然变了卦，冲着那位默林先知（Prophet of Merlin）破口大骂。
 
 “住口，弗朗兹；他不过是在尽他的职分，”康恩说。“是不是，尚利将军？”
 
@@ -6106,9 +6174,10 @@ He went to the communication screen and punched out a combination. A girl appear
 
 “Just a sec, Mr. Maxwell.” She spoke quickly into a handphone. The screen flickered, and she was replaced by a hard-faced young man in dark clothes.
 ===Chinese===
-“我确实同特拉维斯谈过。他给我的那套说法，跟刚才访谈里重复的一字不差，”康恩说，字字句句都拣着道儿走，在事实与虚构之间拿捏分寸。“我回蒙得维的亚（Montevideo）之后，他和他这位副官准是怕我没信那套话——我也确实没信。到我快毕业时，我得到一份留校任教的聘约；那是收买我，把我留在地球，别回普瓦特斯姆。我辞了聘约，搭米扎尔号（Mizar）回家，特拉维斯就派尚利跟了来。那把胡子准是他一路出来留的，那头齐肩的女式短发也是。我估摸他一落地就跟默奇森（Murchison）接上了头。等一下。”
 
-他走到通信视屏前，按出一组号码。一个姑娘应声出现，拉着调门念道：“巴顿-马萨拉（Barton-Massarra），调查与护卫。”
+“我确实同特拉维斯谈过。他给我的那套说法，跟刚才访谈里重复的一字不差，”康恩说，字字句句都拣着道儿走，在事实与虚构之间拿捏分寸。“我回蒙得维的亚之后，他和他这位副官准是怕我没信那套话——我也确实没信。到我快毕业时，我得到一份留校任教的聘约；那是收买我，把我留在地球，别回普瓦特斯姆。我辞了聘约，搭米扎尔号回家，特拉维斯就派尚利跟了来。那把胡子准是他一路出来留的，那头齐肩的女式短发也是。我估摸他一落地就跟默奇森接上了头。等一下。”
+
+他走到通信视屏前，按出一组号码。一个姑娘应声出现，拉着调门念道：“巴顿-马萨拉，调查与护卫。”
 
 “我是康恩·麦克斯韦尔。我们给过你们一份音像资料，拍的是个白胡子男人，化名卡尔·莱贝特，”他起头道。
 
@@ -6125,11 +6194,12 @@ Bedlam broke out suddenly. Shanlee, who had been standing passively, his right a
 
 “Everything’s under control, thank you.”
 ===Chinese===
+
 “您好，麦克斯韦尔先生；我是乔·马萨拉（Joe Massarra）。莱贝特的事，我们眼下还没有眉目。”
 
-“安德罗墨达号（Andromeda）的高级船员，有没有联系得上的？让他们看看那份音像资料。我敢打赌，那把胡子就是他在从地球出来的船上留起来的。”
+“安德罗墨达号的高级船员，有没有联系得上的？让他们看看那份音像资料。我敢打赌，那把胡子就是他在从地球出来的船上留起来的。”
 
-满屋霎时炸了锅。尚利原本一直被动地站着，右臂松松地让汤姆·布兰温攥着，这会儿左脚跟猛跺布兰温的脚面，左掌根又朝他下巴底下狠狠磕去。他挣出手臂，直奔门口。西尔维·雅克蒙（Sylvie Jacquemont）抄起一把椅子贴着地板掷出去，正砸在逃奔那人的脚踝上，把他撂倒。五六个人一拥而上压住他，布兰温扯着嗓子喊，叫他们先别掐死他，得留他答几句话。
+满屋霎时炸了锅。尚利原本一直被动地站着，右臂松松地让汤姆·布兰温攥着，这会儿左脚跟猛跺布兰温的脚面，左掌根又朝他下巴底下狠狠磕去。他挣出手臂，直奔门口。西尔维·雅克蒙抄起一把椅子贴着地板掷出去，正砸在逃奔那人的脚踝上，把他撂倒。五六个人一拥而上压住他，布兰温扯着嗓子喊，叫他们先别掐死他，得留他答几句话。
 
 “喂，那边出了什么事？”视屏里侦探社的人问。“要支援吗？我们马上派车。”
 
@@ -6144,11 +6214,12 @@ That was the line he was going to take with everybody. As soon as he had Massarr
 
 “How close are you to digging that thing out?” his father asked as soon as he appeared.
 ===Chinese===
+
 马萨拉迟疑了片刻。“几分钟前电视广播里那份声明，到底有什么内情？”他问。
 
-“特拉维斯不想让我们找到默林。你刚听到的那番话，就出自他安插在武装部队司令部（Force Command）的眼线。等腾出工夫，我们会审他。可你方才在《先驱卫报》新闻广播里听到的那份声明，没有一个字是真的。默林确有其物，而且已经叫我们找到了。最多三十个钟头，我们就会把它打开。”
+“特拉维斯不想让我们找到默林。你刚听到的那番话，就出自他安插在武装部队司令部的眼线。等腾出工夫，我们会审他。可你方才在《先驱卫报》新闻广播里听到的那份声明，没有一个字是真的。默林确有其物，而且已经叫我们找到了。最多三十个钟头，我们就会把它打开。”
 
-这就是他预备对所有人咬定的口径。刚把马萨拉从视屏上切掉，他就去按父亲设在行星际大楼（Interplanetary Building）的私人视屏的号码。五分钟长得没完没了，罗德尼·麦克斯韦尔（Rodney Maxwell）才终于露面。他听得见克莱姆·扎雷夫冲着一部内部通信视屏吼着下令——全员出动，一切进入战备；卫兵即刻到办公室来。
+这就是他预备对所有人咬定的口径。刚把马萨拉从视屏上切掉，他就去按父亲设在行星际大楼的私人视屏的号码。五分钟长得没完没了，罗德尼·麦克斯韦尔才终于露面。他听得见克莱姆·扎雷夫冲着一部内部通信视屏吼着下令——全员出动，一切进入战备；卫兵即刻到办公室来。
 
 “你们离把那东西挖出来还有多远？”他父亲一露面就问。
 
@@ -6163,11 +6234,12 @@ That was the line he was going to take with everybody. As soon as he had Massarr
 
 “You’ll do a lot of good in jail, or on the end of a rope.”
 ===Chinese===
+
 “已经挖到跟前了；随时可以开始切坍缩素。”
 
 “十分钟前就该开切了，”他父亲对他说。“打开它之前，你哪儿也别去，就守在武装部队司令部。克莱姆手上能投入防守的人和车有多少？过两个钟头，你得一齐用上。这会儿这边的人全吓懵了；不出一个钟头他们就会醒过神来，而且一醒过来就要动手。”
 
-“你最好到这边来。”他转过身，看见杰里·里瓦斯（Jerry Rivas）正帮着把尚利按在椅子里，便朝他喊：“杰里！把工人们集合起来。立刻开始割罐子。”他转回来对着父亲。“克莱姆刚下令他的人马全体出动。你到底来不来？”
+“你最好到这边来。”他转过身，看见杰里·里瓦斯正帮着把尚利按在椅子里，便朝他喊：“杰里！把工人们集合起来。立刻开始割罐子。”他转回来对着父亲。“克莱姆刚下令他的人马全体出动。你到底来不来？”
 
 “来不了。再过一个钟头上下，这边的一切就要轰的一声炸开。我得守在这儿，抢接几块碎片。”
 
@@ -6219,9 +6291,10 @@ They came crowding out and manned lifters; they got the heavy collapsium-cutter 
 Conn would have liked to stay outside; he could not. Too many things were happening in too many places, and it was all coming in by screen. Rioting had broken out in Storisende and in a dozen other places. He saw, on a news-screen, a mob raging in front of the Executive Palace; yellow-shirted Cybernarchists were battling with city police and Planetary troops, Armageddonists and Human Supremacy Leaguers were fighting both and one another. Above all the confused noise of shouting and shooting, an amplifier was braying: “*It’s a lie! It’s a lie! Merlin has been found!*” Newsmen began arriving﻿—Zareff’s men had orders to pass them through the cordon that had been put up around Force Command﻿—and they took up his time. It was worth it, though. They could tell him what was going on.
 
 ===Chinese===
+
 克莱姆·扎雷夫手下的卫队队员都是雇佣兵。一年多一点以前，他们充其量不过是一群无家可归的流浪汉，其中还不乏亡命徒。如今他们是军人了，吃得饱、穿得暖，有营房、有装备，饷银优厚而且按时发放。他们手里攥着一份好差事；为了保住它，他们乐意打仗——有默林也好，没默林也好。康恩把他们留给了他们的指挥官。他确实把工人们召集起来简短训了几句，但那其实并无必要。他们同样有一份好差事，而且大多数人都明白，自己是在朝着更好的日子干。他们同样靠得住。
-他们蜂拥而出，各自登上升降机；把那台沉重的坍缩素切割机（collapsium-cutter）挪到位，又在切割头四周放下屏蔽。从那以后，能干活的只剩四个人，各自待在各自屏蔽严实的操纵舱里。尽管实际作业之处罩着屏蔽，那一片五彩光焰依旧慑人心魄；仿佛置身于一场北极光的正中央。那束微小的旋转宇宙射线碾磨坍缩素的地方究竟在发生什么，根本无从想象。
-康恩本想留在外面；他不能。太多地方同时出了太多事，全都通过屏幕涌进来。斯托里森德和另外十几处地方爆发了骚乱。他从一块新闻屏上看到，一群暴徒正在行政宫前肆虐；身穿黄衫的机治派（Cybernarchists）同市警察和行星政府军大打出手，哈米吉多顿派（Armageddonists）和人类至上同盟的人则既跟这两方斗，彼此之间也斗。在喊杀声与枪声的一片嘈杂之上，一只扩音喇叭正在厉声嘶吼：“那是谎话！那是谎话！默林找到了！”新闻记者陆续赶到——扎雷夫的人奉命放行，让他们穿过环绕武装部队司令部设下的警戒线——他们占去了他不少工夫。不过这值得。他们能告诉他外面的事态。
+他们蜂拥而出，各自登上升降机；把那台沉重的坍缩素切割机挪到位，又在切割头四周放下屏蔽。从那以后，能干活的只剩四个人，各自待在各自屏蔽严实的操纵舱里。尽管实际作业之处罩着屏蔽，那一片五彩光焰依旧慑人心魄；仿佛置身于一场北极光的正中央。那束微小的旋转宇宙射线碾磨坍缩素的地方究竟在发生什么，根本无从想象。
+康恩本想留在外面；他不能。太多地方同时出了太多事，全都通过屏幕涌进来。斯托里森德和另外十几处地方爆发了骚乱。他从一块新闻屏上看到，一群暴徒正在行政宫前肆虐；身穿黄衫的机治派同市警察和行星政府军大打出手，哈米吉多顿派和人类至上同盟的人则既跟这两方斗，彼此之间也斗。在喊杀声与枪声的一片嘈杂之上，一只扩音喇叭正在厉声嘶吼：“那是谎话！那是谎话！默林找到了！”新闻记者陆续赶到——扎雷夫的人奉命放行，让他们穿过环绕武装部队司令部设下的警戒线——他们占去了他不少工夫。不过这值得。他们能告诉他外面的事态。
 
 ===Original===
 J. Fitzwilliam Sterber called. Rodney Maxwell had been arrested, on a farrago of fraud charges﻿—“I don’t know who he’s supposed to have defrauded; the Planetary Government is the sole complainant”﻿—and bail was being illegally denied. Sterber’s lawyerly soul was outraged, but he was grimly elated. “You wait till things quiet down a little. We’re going to start a false-arrest suit﻿—”
@@ -6229,7 +6302,8 @@ J. Fitzwilliam Sterber called. Rodney Maxwell had been arrested, on a farrago of
 “It’s going to be bad. But don’t worry; your father must have foreseen something like this. He gave me instructions, and instructed a few more people.” He named some of the Trisystem Investments people and some of the bankers. “We’re going to try to brace the market as long as we can. Nobody who keeps his head is going to lose anything in the long run.”
 
 ===Chinese===
-杰·菲茨威廉·斯特伯（J. Fitzwilliam Sterber）打来了电话。罗德尼·麦克斯韦尔被捕了，罪名是一大堆乱七八糟的诈骗——“我都不知道说他是骗了谁；原告只有行星政府一家”——而且保释正遭到非法拒绝。斯特伯那颗当律师的心既愤懑，又暗暗兴奋。“你等着瞧，等风头稍稍过去。我们要提起一桩非法拘捕诉讼——”
+
+杰·菲茨威廉·斯特伯打来了电话。罗德尼·麦克斯韦尔被捕了，罪名是一大堆乱七八糟的诈骗——“我都不知道说他是骗了谁；原告只有行星政府一家”——而且保释正遭到非法拒绝。斯特伯那颗当律师的心既愤懑，又暗暗兴奋。“你等着瞧，等风头稍稍过去。我们要提起一桩非法拘捕诉讼——”
 “那得你们活得到那一天再说。”斯特伯显然没想过这一层。“你看证券交易所一开盘会出什么事？”
 “会很糟。不过别担心；你父亲一定早料到会有类似的事。他给了我指示，也交代了另外几个人。”他报出三星系统投资有限公司的几位人士和一些银行家的名字。“我们要尽量撑住市场，能撑多久撑多久。只要不乱了方寸，长远看谁也不会吃亏。”
 
@@ -6239,7 +6313,8 @@ Luther Chen-Wong called from Port Carpenter, on Koshchei. He and Clyde Nichols a
 “Well, we are just before finding Merlin, here. I hope we find it before things get too bad.” He told Luther the situation of the moment. “Have you people started on another hypership yet?”
 
 ===Chinese===
-卢瑟·陈旺从科什切伊的卡彭特港打来电话。自伊夫·雅克蒙驾驶乌洛波洛斯二号（Ouroboros II）进入太空以来，加上康恩不在的这段日子，一直是他和克莱德·尼科尔斯，还有一位名叫西蒙·麦夸特（Simon Macquarte）的年轻数学教授，在打理那个殖民点。
+
+卢瑟·陈旺从科什切伊的卡彭特港打来电话。自伊夫·雅克蒙驾驶乌洛波洛斯二号进入太空以来，加上康恩不在的这段日子，一直是他和克莱德·尼科尔斯，还有一位名叫西蒙·麦夸特（Simon Macquarte）的年轻数学教授，在打理那个殖民点。
 “唉，他们还是找上你们了。”他说。显然他也琢磨出了搜寻默林这桩事的底细。“这事我们该怎么办？”
 “这个嘛，我们这边马上就要找到默林了。但愿能在局面糟得一发不可收拾之前找到它。”他把眼下的情势对卢瑟讲了一遍。“你们那边动工造另一艘超空间飞船了吗？”
 
@@ -6297,11 +6372,12 @@ Shanlee woke instantly; he sat up and swung his legs over the edge of the cot.
 “We’ll get anything we want out of you,” Conn told him. “You know what a mind-probe is? You should; your accomplices used one on my father’s secretary. She’s a hopeless imbecile now. You’ll be, too, when we’re through with you. But before then, you’ll have given us everything you know.”
 
 ===Chinese===
+
 尚利除了一件浴衣什么也没穿，正躺在一张行军床上，睡得安稳；扎雷夫手下三个人坐在椅子上，一眨不眨地盯住他。
 “行了；你们可以走了。”康恩对他们说。“他交给我们照看。”
 尚利立刻就醒了；他坐起身，把两腿甩到床沿外。
 “你们已经知道我的姓名和军衔。”他说，嗓音不再发颤。“我的军籍编号是——”他背出一长串数字。“除此之外，你们休想再从我嘴里掏出半个字。”
-“我们想从你嘴里掏什么，就能掏出什么。”康恩对他说。“你知道心灵探针（mind-probe）是什么吗？你该知道；你的同伙就用过一台对付我父亲的秘书。她如今已经成了个无可救药的白痴。等我们收拾完你，你也会一样。不过在那之前，你会把你所知道的一切统统交代出来。”
+“我们想从你嘴里掏什么，就能掏出什么。”康恩对他说。“你知道心灵探针是什么吗？你该知道；你的同伙就用过一台对付我父亲的秘书。她如今已经成了个无可救药的白痴。等我们收拾完你，你也会一样。不过在那之前，你会把你所知道的一切统统交代出来。”
 
 ===Original===
 Kellton began to protest. “Conn, you can’t do a thing like that!”
@@ -6311,11 +6387,12 @@ Kellton began to protest. “Conn, you can’t do a thing like that!”
 “Out of the Chief of Intelligence’s office, here in his headquarters. I should imagine it was to be used in interrogating Alliance prisoners, during the War. I think Colonel Zareff would enjoy helping to use it on you. He used to be an Alliance officer.”
 
 ===Chinese===
+
 凯尔顿开始抗议。“康恩，这种事可做不得！”
 “心灵探针完全非法；这可是死罪！”勒迪惊呼道。“康恩，我不许你……”
 “法官，别逼我叫那些警卫把你们请出去。”康恩说。
 “你不必再虚张声势了。”尚利对他说。“你又能从哪儿弄到心灵探针？”
-“就从情报主任（Chief of Intelligence）的办公室里拿，就在这座司令部里。我琢磨那东西当年是战时用来审讯同盟军战俘的。扎雷夫上校想必很乐意帮你用上一用。他从前就是同盟军军官。”
+“就从情报主任（Chief of Intelligence）的办公室里拿，就在这座司令部里。我琢磨那东西当年是战时用来审讯同盟军战俘的。扎雷夫上校想必很乐意帮着在你身上用上一用。他从前就是同盟军军官。”
 
 ===Original===
 Shanlee was silent. Conn sat down in one of the chairs, at the small table.
@@ -6407,11 +6484,12 @@ Shanlee nodded. “So we ran another computation; we added the data of publicati
 “We’d built it; we’d worked with it. It was part of us, and we were part of it. We couldn’t. Besides, there was a chance that it might survive the Federation; when a new civilization arose, it would be useful. We just sealed it. There were fewer than a hundred of us who knew about it. We all took an oath of secrecy. We spent the rest of our lives trying to suppress any mention of Merlin or the Merlin Project. You have no idea how shocked both General Travis and I were when you told us that the story was still current here on Poictesme. And when we found that you’d been getting into the records of the Third Force, I took the next ship I could, a miserable little freighter, and when I landed and found out what was happening, I contacted Murchison and scared the life out of him with stories about a secessionist conspiracy. All this Armageddonist, Human Supremacy, Merlin-is-the-Devil, stuff that’s been going on was started by Murchison. And he succeeded in scaring Vyckhoven with the Cybernarchists, too.”
 
 ===Chinese===
+
 “我们可不愿出那样的事！”汤姆·布兰温说，声音里带着惊惶。
 “那就把所有的人撤出去，把这地方炸掉，默林一并炸掉。”尚利说。
 “不行！我们绝不干那种事！”福齐吼道。“谁敢试一试，我就毙了谁！”
 “你们当年为什么不把默林炸掉？”康恩问。
-“那是我们造的东西；我们同它一起工作过。它是我们的一部分，我们也是它的一部分。我们下不去手。何况，它也有可能比联邦活得更久；等新文明兴起，它会派上用场。我们只是把它封存起来。知道这件事的，不到一百人。我们全体立誓保密。余下的岁月里，我们都在竭力压制一切提到默林或默林计划的言论。当你告诉我们，默林的传说在普瓦特斯姆这里仍在流传时，我和特拉维斯将军有多么震惊，你根本无从想象。而等到发现你们一直在翻查第三武装部队（Third Force）的档案，我便搭上了能搭上的下一班船——一艘寒碜的小货船——落地一弄清这里正在发生什么事，就联络了默奇森，拿一套分离主义阴谋的说辞把他吓得半死。眼下闹腾的这一切——哈米吉多顿派呀、人类至上同盟呀、默林即魔鬼呀——都是默奇森煽动起来的。他还拿机治派把维克霍芬也吓住了。”
+“那是我们造的东西；我们同它一起工作过。它是我们的一部分，我们也是它的一部分。我们下不去手。何况，它也有可能比联邦活得更久；等新文明兴起，它会派上用场。我们只是把它封存起来。知道这件事的，不到一百人。我们全体立誓保密。余下的岁月里，我们都在竭力压制一切提到默林或默林计划的言论。当你告诉我们，默林的传说在普瓦特斯姆这里仍在流传时，我和特拉维斯将军有多么震惊，你根本无从想象。而等到发现你们一直在翻查第三武装部队的档案，我便搭上了能搭上的下一班船——一艘寒碜的小货船——落地一弄清这里正在发生什么事，就联络了默奇森，拿一套分离主义阴谋的说辞把他吓得半死。眼下闹腾的这一切——哈米吉多顿派呀、人类至上同盟呀、默林即魔鬼呀——都是默奇森煽动起来的。他还拿机治派把维克霍芬也吓住了。”
 
 ===Original===
 “This computation on the future of the Federation is still in the back-work file?” Conn asked.
@@ -6421,9 +6499,10 @@ Shanlee nodded. “We were criminally reckless; I can see that, now. Let me beg,
 “I would like something to smoke, and some clothes,” General Shanlee said. “And a shave and a haircut.”
 
 ===Chinese===
+
 “那份关于联邦前途的运算，还存在后台运算档案（back-work file）里？”康恩问。
 尚利点点头。“我们当时是犯罪一般的轻率妄为；如今我看明白了。容我再一次恳求：把整套东西销毁掉吧。”
-“这事我们得自己内部商量。”勒迪法官说。“在场的我们五个人，不能僭越地替所有人作主。当然，我们不得不继续关押你；希望你能理解，我们不能接受你的名誉担保获释。”
+“这事我们得自己内部商量。”勒迪法官说。“在场的我们五个人，不能僭越地替所有人作主。当然，我们不得不继续关押你；希望你能理解，我们不能接受你的誓约保证（parole）。”
 “这段时日里，你有什么想要的东西吗？”康恩问。
 “我想要点抽的东西，再添几件衣服。”尚利将军说。“还要修个面，理个发。”
 
@@ -6719,13 +6798,14 @@ Rodney Maxwell was disappointed. “I know this stuff looks awfully complex, but
 They all gave the same view, with minor differences﻿—long corridors, ten feet wide, between solid banks of steel cabinets on either side. Conn explained where they were, and added:
 
 ===Chinese===
+
 他们顺洞口放下一架梯子，鱼贯而下——康恩和他父亲、库尔特·福齐、杰里·里瓦斯，随后是尚利和他的两名卫兵，再后面是其余诸人——直到二十来人挤满洞底的房间。手电照亮这座圆形舱室：顶到天花板的金属柜，成排缀满按钮和刻度盘的控制板，硕大的键盘。是尚利找到了电灯开关，把灯打开。
 
 “电从下面的中央动力站引来，”他说，“主电缆伪装成接地插座（grounding-outlet）。看来，当年你们送电的时候，这东西若是正开着，就得有大量的电力平白不知去向了。”
 
 罗德尼·麦克斯韦尔大失所望。“我知道这堆东西看着已经够复杂，可我原以为规模还要更大些。”
 
-“哦，这个我还没来得及跟你讲。这里只是操作端，”康恩说，接着问尚利有没有检视屏（inspection-screen）。尚利一指，他便一一戴上。“真正的计算机在那边。”
+“哦，这个我还没来得及跟你讲。这里只是操作端，”康恩说，接着问尚利有没有检视屏（inspection-screen）。尚利一指，他便一一打开。“真正的计算机在那边。”
 
 几面屏里映出的景象别无二致，只有细微的差别——一条条十英尺宽的长廊，两侧是厚实的钢柜阵列。康恩说明了这些场所的位置，又补上一句：
 
@@ -6767,11 +6847,12 @@ They had finally found Merlin; now they must lose it. They were trying to reconc
 Shanlee looked at him in surprise. “Why, now that you mention it, neither do I,” he admitted. “We just didn’t.”
 
 ===Chinese===
-尚利深信默林定会判自己死刑，便具结立下誓约保证（parole）；众人也就接受了。新闻记者获准进入圆形操作室，还被鼓励把一切拍发出去、撰文介绍。随后升降机的控制装置重新装好，顶盖复原，进出该室的通道只剩楼下的办公室。办公室门口则始终有扎雷夫的士兵或布兰温的警察把守。
+
+尚利深信默林定会判自己死刑，便具结立下誓约保证；众人也就接受了。新闻记者获准进入圆形操作室，还被鼓励把一切拍发出去、撰文介绍。随后升降机的控制装置重新装好，顶盖复原，进出该室的通道只剩楼下的办公室。办公室门口则始终有扎雷夫的士兵或布兰温的警察把守。
 
 能够得知全部实情的，只有二十来人。多半还是一年半以前康恩归来那天下午聚在福齐办公室里的那批老人。另外几个不得不托付信任的——安斯·道斯、杰里·里瓦斯，以及康恩在科什切伊训练出的五名计算机人员。康恩坚持让西尔维·雅克蒙也加入了修订版“关于默林的骇人真相”。他们有大把时间泡在一处，多半待在特拉维斯的办公室里，一个个垂头丧气。
 
-他们终于找到了默林；如今却必须失去它。他们努力说服自己，想从这份成就里寻些安慰——尽管它空无一物。他们看不到出路。倘若默林说默林必须毁掉，那就这么办。默林是不会错的。康恩打心底憎恶毁掉那台机器的念头，倒不是因为它是一尊不出错的圣谕，而是因为它是他钻研多年的那门科学登峰造极的杰作。对他而言，毁掉它是比拜默林教徒眼中的渎神更甚的亵渎。而罗德尼·麦克斯韦尔盘算的则是公开之后的后果。比起特拉维斯声明掀起的波澜，那不过是小巫见大巫。
+他们终于找到了默林；如今却必须失去它。他们努力说服自己，想从这份成就里寻些安慰——尽管它空无一物。他们看不到出路。倘若默林说默林必须毁掉，那就这么办。默林是不会错的。康恩打心底憎恶毁掉那台机器的念头，倒不是因为它是一尊不出错的圣谕，而是因为它是他钻研多年的那门科学登峰造极的杰作。对他而言，毁掉它是比拜默林教徒眼中的渎神更甚的亵渎。而罗德尼·麦克斯韦尔盘算的则是公开之后的后果。比起那后果，特拉维斯声明掀起的波澜不过是小巫见大巫。
 
 “你们知道吗，毁掉默林的事咱们可以瞒下来，”康恩说，“下面动力站那边要费些手脚，但我们可以让所有电路过载，把全部器件一次烧尽。”他转向尚利，“我真不明白，你们当初怎么就没想到这一层。”
 
@@ -6899,6 +6980,7 @@ In the uproar his words released, Rodney Maxwell got to his feet and came quickl
 “We’ll go right away; take a recon-car. General, will you explain things till I get back? Sylvie, do you want to come with us?”
 
 ===Chinese===
+
 “陪审团达成裁决了吗？”他问，借着法庭上的那套程式，强撑着自己的镇定。
 
 “是的，法官大人。我们裁定被告默林，所控罪名不成立。”
@@ -6907,7 +6989,7 @@ In the uproar his words released, Rodney Maxwell got to his feet and came quickl
 
 “弗洛拉刚才来过电话。你妈妈醒过来了；她正问起我们呢。弗洛拉说她看上去完全正常。”
 
-“我们马上动身；开侦察车去。将军，我回来之前，劳你把事情向大家解释一下，好吗？西尔维，你要不要同我们一起去？”
+“我们马上动身；开侦察车去。将军，我回来之前，劳您把事情向大家解释一下，好吗？西尔维，你要不要同我们一起去？”
 
 ## XXII / 第二十二章
 

@@ -36,8 +36,9 @@ The Earl soon got tired of his sickly daughters and his wife had a savage temper
 So now my readers we will say farewell to the characters in this book.
 
 ===Chinese===
+
 伯纳德·克拉克是我们的朋友里最幸福的一个，他至死不渝地爱着埃塞尔，埃塞尔也至死不渝地爱着他，他们还有一栋漂亮的房子。
 
-伯爵很快就对两个病秧秧的女儿腻烦了，加上妻子脾气火爆，他便想同她离婚再作打算，但几番尝试之后作罢了，决意把这事当作一种苦修奉献上去。
+伯爵很快就对两个病恹恹的女儿腻烦了，加上妻子脾气火爆，他便想同她离婚再作打算，但几番尝试之后便打消了这个主意，决意把这事当作一种苦修奉献上去。
 
 那么至此，各位读者，我们就要向书中的人物们道别了。

@@ -14,14 +14,9 @@ Thus is this quene in pleasaunce and in loye.”
 ===Chinese===
 1422年9月29日
 
-（中古英语，乔叟《特洛伊罗斯与克丽西达》）
-“Anoon her herte hath pitee of his wo,
-And with that pitee, love com in also;
-Thus is this quene in pleasaunce and in loye.”
-（意译）
-「她的心随即怜悯他的悲苦，
-而随着怜悯，爱也悄然潜入；
-这位王后便这样沉浸在欢愉与喜悦之中。」
+「*Anoon her herte hath pitee of his wo,*（中古英语，乔叟《特洛伊罗斯与克丽西达》：她的心随即怜悯他的悲苦，）
+*And with that pitee, love com in also;*（而随着怜悯，爱也悄然潜入；）
+*Thus is this quene in pleasaunce and in loye.*」（这位王后便这样沉浸在欢愉与喜悦之中。）
 
 ===Original===
 Meanwhile had old Dome Sylvia returned contentedly to the helpmate whom she had accepted under compulsion, and who had made her a fair husband, as husbands go. It is duly recorded, indeed, on their shared tomb, that their forty years of married life were of continuous felicity, and set a pattern to all Norfolk. The more prosaic verbal tradition is that Lady Vernon retained Sir Robert well in hand by pointing out, at judicious intervals, that she had only herself to blame for having married such a selfish person in preference to a hero of the age and an ornament of the loftiest circles.
@@ -35,7 +30,7 @@ I find, on consultation of the Allonby records, that Sylvia Vernon died of a qui
 
 ### I / I
 
-Gruntings at Aeaea / 埃埃亚岛上的哼哼声
+#### Gruntings at Aeaea / 埃埃亚岛上的哼哼声
 
 ===Original===
 It was on a clear September day that the Marquis of Falmouth set out for France. John of Bedford had summoned him posthaste when Henry V was stricken at Senlis with what bid fair to prove a mortal distemper; for the marquis was Bedford’s comrade-in-arms, veteran of Shrewsbury, Agincourt and other martial disputations, and the Duke-Regent suspected that, to hold France in case of the King’s death, he would presently need all the help he could muster.
@@ -81,7 +76,7 @@ Afterward Mistress Vernon turned on her heel and left Master Darke. In his fluen
 
 ### II / II
 
-Comes One with Moly / 携摩吕草者来
+#### Comes One with Moly / 携摩吕草者来
 
 ===Original===
 Adelais came into the walled garden of Winstead, aflame now with autumnal scarlet and gold. She seated herself upon a semicircular marble bench, and laughed for no apparent reason, and contentedly waited what Dame Luck might send.
@@ -164,7 +159,7 @@ Sweet Adelais.”
 古人的赞美便尽归你一身——
 你这美人，本该赢得
 所罗门的雅歌，
-只要那位睿智的犹地阿君王
+只要那位睿智的犹地亚君王
 曾一睹这天恩所赐
 人间至美之物。
 
@@ -220,7 +215,7 @@ Adelais laughed yet again and doubted if the disease were incurable. But Fulke d
 
 阿德莱丝又笑了，怀疑这病未必不可救治。可富尔克·达尔奈在她身旁坐下，条分缕析地论证：就他而言，此病永远无药可医。
 
-「因为，千真万确，」他说，「远在月亮尚未造出的年代就住着的古斯基泰人，惯用在耳后放血的法子治这病；可是小姐，令兄不许我沾任何刀子。又有医生埃利安断言，此病可用埃格尼亚草医治；可小姐，令兄不许我到田野里去找这种草。再说希腊——嗳，小姐，到了希腊，我这病轻易就能治好！因为希腊有那块留卡塔岩（Leucata Petra），情人从上一跃而下便可痊愈；有库齐科斯人的井，情人饮了井水便可痊愈；还有塞姆诺斯河，情人在河里洗个澡便可痊愈：可令兄不许我去希腊。小姐，您这位兄长实在狠心；整整漫长的七年哪，他把我圈在这里，像笼中的椋鸟。」
+「因为，千真万确，」他说，「远在月亮尚未造出的年代就住着的古斯基泰人，惯用在耳后放血的法子治这病；可是小姐，令兄不许我沾任何刀子。又有医生埃利安断言，此病可用埃格尼亚草医治；可小姐，令兄不许我到田野里去找这种草。再说希腊——嗳，小姐，到了希腊，我这病轻易就能治好！因为希腊有那块留卡塔岩（Leucata Petra），情人从上一跃而下便可痊愈；有库齐科斯人的井，情人饮了井水便可痊愈；还有塞勒姆诺斯河，情人在河里洗个澡便可痊愈：可令兄不许我去希腊。小姐，您这位兄长实在狠心；整整漫长的七年哪，他把我圈在这里，像笼中的椋鸟。」
 
 ===Original===
 And Fulke d’Arnaye shook his head at her reproachfully.
@@ -363,7 +358,7 @@ Sweet Adelais.”
 
 ### III / III
 
-Roger is Explicit / 罗杰把话挑明
+#### Roger is Explicit / 罗杰把话挑明
 
 ===Original===
 Into the midst of the Michaelmas festivities at Halvergate that night, burst a mud-splattered fellow in search of Sir Hugh Vernon. Roger Darke brought him to the knight. The fellow then related that he came from Simeon de Beck, the master of Castle Rising, with tidings that a strange boat, French-rigged, was hovering about the north coast. Let Sir Hugh have a care of his prisoner.
@@ -496,7 +491,7 @@ Sweet Adelais.”
 
 ### IV / IV
 
-Honor Brings a Padlock / 荣誉带来一把挂锁
+#### Honor Brings a Padlock / 荣誉带来一把挂锁
 
 ===Original===
 Adelais sprang to her feet. “A miracle!” she cried, her voice shaking. “Fulke, Fulke! to me, Fulke!”
@@ -683,7 +678,7 @@ Sweet Adelais”
 
 ### V / V
 
-“Thalatta!” / 「塔拉塔！」
+#### “Thalatta!” / 「塔拉塔！」
 
 ===Original===
 When they had crossed the Bure, they had come into the open country—a great plain, gray in the moonlight, that descended, hillock by hillock, toward the shores of the North Sea. On the right the dimpling lustre of tumbling waters stretched to a dubious skyline, unbroken save for the sail of the French boat, moored near the ruins of the old Roman station, Garianonum, and showing white against the unresting sea, like a naked arm; to the left the lights of Filby flashed their unblinking, cordial radiance.

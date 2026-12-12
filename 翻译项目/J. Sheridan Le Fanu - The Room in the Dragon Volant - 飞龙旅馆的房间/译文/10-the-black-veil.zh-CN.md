@@ -102,9 +102,10 @@ This arrangement was very convenient so far as getting in again was concerned. B
 I had at this time remarkably long and clear sight, and if I had been impatient before, guess what my feelings were when I saw an open carriage pass along the narrow strip of roadway left open at the other side, a barouche in which I was certain I recognized the veiled Countess and her husband. This carriage had been brought to a walk by a cart which occupied the whole breadth of the narrow way, and was moving with the customary tardiness of such vehicles.
 
 ===Chinese===
+
 就再上车而言，这安排倒是方便之至。可是上了车，又怎么走得动呢？前头是马车，后头也是马车，外头还足足排着四行各式各样的马车。
 
-我那时候目力极佳，望得又远又清。先前我已经等得心焦，此刻又望见一辆敞篷马车沿着另一侧仅存的一条窄道驶来——那是一辆四轮马车（barouche），我认定车里坐的正是那位戴黑纱的伯爵夫人和她的丈夫——你可想而知我心里是什么滋味。那辆车被一辆大车逼得只能缓步而行，那大车占尽了窄道的全部宽度，正以这类车辆素来那副慢吞吞的劲儿挪动着。
+我那时候目力极佳，望得又远又清。先前我已经等得心焦，此刻又望见一辆敞篷车沿着另一侧仅存的一条窄道驶来——那是一辆四轮敞篷马车（barouche），我认定车里坐的正是那位戴黑纱的伯爵夫人和她的丈夫——你可想而知我心里是什么滋味。那辆车被一辆大车逼得只能缓步而行，那大车占尽了窄道的全部宽度，正以这类车辆素来那副慢吞吞的劲儿挪动着。
 
 ===Original===
 I should have done more wisely if I had jumped down on the *trottoir*, and run round the block of carriages in front of the barouche. But, unfortunately, I was more of a Murat than a Moltke, and preferred a direct charge upon my object to relying on *tactique*. I dashed across the back seat of a carriage which was next mine, I don’t know how; tumbled through a sort of gig, in which an old gentleman and a dog were dozing; stepped with an incoherent apology over the side of an open carriage, in which were four gentlemen engaged in a hot dispute; tripped at the far side in getting out, and fell flat across the backs of a pair of horses, who instantly began plunging and threw me head foremost in the dust.

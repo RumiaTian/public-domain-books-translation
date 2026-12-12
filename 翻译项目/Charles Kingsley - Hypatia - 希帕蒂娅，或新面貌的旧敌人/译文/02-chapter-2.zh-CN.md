@@ -22,7 +22,8 @@ She has lifted her eyes off her manuscript; she is looking out with kindling cou
 “Ay. To believe in the old creeds, while everyone else is dropping away from them.﻿ ﻿… To believe in spite of disappointments.﻿ ﻿… To hope against hope.﻿ ﻿… To show oneself superior to the herd, by seeing boundless depths of living glory in myths which have become dark and dead to them.﻿ ﻿… To struggle to the last against the new and vulgar superstitions of a rotting age, for the faith of my forefathers, for the old gods, the old heroes, the old sages who gauged the mysteries of heaven and earth﻿—and perhaps to conquer﻿—at least to have my reward! To be welcomed into the celestial ranks of the heroic﻿—to rise to the immortal gods, to the ineffable powers, onward, upward ever, through ages and through eternities, till I find my home at last, and vanish in the glory of the Nameless and the Absolute One!﻿ ﻿…”
 
 ===Chinese===
-她已从手稿上抬起眼；她容光焕发，望着博物院那些花园；她那成熟的、卷曲的希腊式的唇——那种嘴唇如今我们再也见不到了，哪怕在她自家的妻妹之中也见不到——微微张开。她在对自己说话。听！
+
+她已从手稿上抬起眼；她容光焕发，望着博物院那些花园；她那成熟的、卷曲的希腊式的唇——那种嘴唇如今我们再也见不到了，哪怕在她自家的女眷之中也见不到——微微张开。她在对自己说话。听！
 
 「是的。那里的雕像已经残破了。那些图书馆已被劫掠了。那些凉亭已沉默了。那些神谕已喑哑了。然而——谁说英雄与贤哲的古老信仰已经死了？美是永远不会死的。众神若已弃绝他们的神谕，却并未弃绝那些向往他们的灵魂。他们若已不再引导万邦，却并未停止对他们自己的选民说话。他们若已抛弃了庸众，却并未抛弃希帕蒂娅（Hypatia）。
 
@@ -64,9 +65,10 @@ She sighed. “How do you know that they have not come to you, as Critias and Al
 And her voice took a tone which made it somewhat uncertain whether, in spite of all the lofty impassibility which she felt bound to possess, she did not hate Pelagia with a most human and mundane hatred.
 
 ===Chinese===
+
 「奴隶的食物！」他答道，「也罢，我吃，且为吃而惭愧。慢着，我告诉过你没有？今早数学馆里新来了六个学生。它在长！在蔓延！我们终会得胜！」
 
-她叹了口气。「你怎么知道他们不是像克里提亚斯（Critias）和阿尔基比亚德斯（Alcibiades）去找苏格拉底（Socrates）那样，来找你学的不过是世俗的、政治的德行罢了？奇怪！人竟甘愿匍匐着、做人，而他们本可以升登到神的品级！唉，我的父亲！那才是我最痛心的事！眼见那些上午在讲堂里装作把我每一句话当作神谕来敬奉的人，下午就围在佩拉吉娅（Pelagia）的步辇四周厮混；到了夜里——因为我知道他们这样做的——又是骰子，又是酒，还有更糟的。帕拉斯（Pallas）竟日日被维纳斯·潘德莫斯（Venus Pandemos）打败！佩拉吉娅的权势竟比我大！倒不是说这样一个人会搅扰我：我希望没有受造之物能动摇我的平静；可我若肯俯身去恨——我便会恨她——恨她。」
+她叹了口气。「你怎么知道他们不是像克里提亚斯（Critias）和亚西比德（Alcibiades）去找苏格拉底（Socrates）那样，来找你学的不过是世俗的、政治的德行罢了？奇怪！人竟甘愿匍匐着、做人，而他们本可以升登到神的品级！唉，我的父亲！那才是我最痛心的事！眼见那些上午在讲堂里装作把我每一句话当作神谕来敬奉的人，下午就围在佩拉吉娅（Pelagia）的步辇四周厮混；到了夜里——因为我知道他们这样做的——又是骰子，又是酒，还有更糟的。帕拉斯（Pallas）竟日日被维纳斯·潘德莫斯（Venus Pandemos）打败！佩拉吉娅的权势竟比我大！倒不是说这样一个人会搅扰我：我希望没有受造之物能动摇我的平静；可我若肯俯身去恨——我便会恨她——恨她。」
 
 她的声音里带上了一种调子，使人不能十分确定：尽管她自觉必须拥有那一切崇高的不动心，她到底是不是怀着一种极人性、极世俗的仇恨，恨着佩拉吉娅。
 
@@ -120,9 +122,10 @@ Hypatia shook her head sadly.
 “Whom do you mean?” asked Hypatia, in a tone most unphilosophically eager.
 
 ===Chinese===
+
 希帕蒂娅悲伤地摇头。
 
-「啊，男孩子终归是男孩子。……这点我也自认有份。*Video meliora proboque, deteriora sequor.*（我见善而赞之，却从恶而行之。）你不可对我们太苛刻。……无论私下里我们听不听你的话，公开场合我们是听的；你既已被我们拥为亚历山大城的女王，总得容你的廷臣与扈从沾几分支那廷臣的放浪。如今别叹气，否则我要伤心欲绝了。无论如何，你最厉害的那个情敌已投荒野去了，跑到大瀑布（the cataracts）之上，去找天上众神的城池了。」
+「啊，男孩子终归是男孩子。……这点我也自认有份。*Video meliora proboque, deteriora sequor.*（我见善而赞之，却从恶而行之。）你不可对我们太苛刻。……无论私下里我们听不听你的话，公开场合我们是听的；你既已被我们拥为亚历山大城的女王，总得容你的廷臣与扈从沾几分宫廷的放浪。如今别叹气，否则我要伤心欲绝了。无论如何，你最厉害的那个情敌已投荒野去了，跑到大瀑布（the cataracts）之上，去找天上众神的城池了。」
 
 「你指谁？」希帕蒂娅问道，语气热切得毫无哲学家的风度。
 
@@ -150,9 +153,10 @@ Hypatia shook her head sadly.
 “Cyril.”
 
 ===Chinese===
+
 「什么！」希帕蒂娅问，「阁下竟纡尊降贵，与那样的野人交谈？」
 
-「说实话，他身边有四十来个壮健的同乡，对一个为难的总督本会是个麻烦；况且与这些哥特人（Goths）保持和好，向来是上策。说真的，自罗马（Rome）被攻陷、雅典（Athens）像蜂巢被群蜂清光之后，事态渐见严峻。至于那头大畜生本人，在他那一路倒也颇有身分——自夸是某个食人神祇的后裔——当真几乎不肯屈尊与一个区区罗马总督交谈，直到他那位忠贞而倾慕的新娘替我说情。不过，那家伙倒懂得讲究吃喝，于是我们以豪饮来庆贺我们的新盟约——可这事我不该跟你说。总之，我把他们打发走了；我把所听过的那些地理谎言，还有更多新编的，都引了一通；大大激起了他们那趟傻瓜差使的热忱，便又打发他们上路。如此，金星已落，帕拉斯之星升起。所以告诉我——我该拿那位圣火爆（Saint Firebrand）怎么办？」
+「说实话，他身边有四十来个壮健的同乡，对一个为难的总督本会是个麻烦；况且与这些哥特人（Goths）保持和好，向来是上策。说真的，自罗马（Rome）被攻陷、雅典（Athens）像蜂巢被群蜂清光之后，事态渐见严峻。至于那头大畜生本人，在他那一路倒也颇有身分——自夸是某个食人神祇的后裔——当真几乎不肯屈尊与一个区区罗马总督交谈，直到他那位忠贞而倾慕的新娘替我说情。不过，那家伙倒懂得讲究吃喝，于是我们以豪饮来庆贺我们的新盟约——可这事我不该跟你说。总之，我把他们打发走了；我把所听过的那些地理谎言，还有更多新编的，都引了一通；大大激起了他们那趟傻瓜差使的热忱，便又打发他们上路。如此，金星已落，帕拉斯之星升起。所以告诉我——我该拿那位圣火棒（Saint Firebrand）怎么办？」
 
 「区利罗（Cyril）？」
 
@@ -204,9 +208,10 @@ Hypatia sighed. “Ah, that your excellency but saw the great duel which depends
 “That it never will be, as long as Hypatia lives to illuminate the earth; and, as far as I am concerned, I promise you a clear stage and﻿—a great deal of favour; as is proved by my visiting you publicly at this moment, before I have given audience to one of the four hundred bores, great and small, who are waiting in the tribunal to torment me. Do help me and advise me. What am I to do?”
 
 ===Chinese===
-「有何不可？在这个皇帝和执政官们爬到一个帐篷匠和一个渔夫的坟前去、亲吻那些最卑贱奴隶的霉骨的时代——如人常说、说得好的那样——有何不可？在一个所奉之神乃是被钉十字架的木匠之子的民族中间，有何不可？学问、威权、古风、门第、品级，那藉着世代累积的智慧而日渐长成的帝国体制——我说，这一切，为什么该能在片刻之间，护住你的性命，使你免于任何一个乞丐的暴怒？那乞丐相信神的儿子为他死，正如为你死一样，又相信在他那位出身寒微、目不识丁的神祇眼中，他纵不凌驾于你之上，也与你平等！1」
 
-「我最雄辩的哲人，这些也许——也或许是——全都千真万确。我完全承认，这种新——我是说天主教信仰——之中，确有这等极大的实际不便；可这世间本就处处不便。智者并不因其信条难堪便与之龃龉，一如他不会因指头痛便怨怼手指：他无可奈何，只好向坏局作最好的安排。只告诉我如何维持太平就是。」
+「有何不可？在这个皇帝和执政官们爬到一个帐篷匠和一个渔夫的坟前去、亲吻那些最卑贱奴隶的霉骨的时代——如人常说、说得好的那样——有何不可？在一个所奉之神乃是被钉十字架的木匠之子的民族中间，有何不可？学问、威权、古风、门第、品级，那藉着世代累积的智慧而日渐长成的帝国体制——我说，这一切，为什么该能在片刻之间，护住你的性命，使你免于任何一个乞丐的暴怒？那乞丐相信神的儿子为他死，正如为你死一样，又相信在他那位出身寒微、目不识丁的神祇眼中，他纵不凌驾于你之上，也与你平等！」
+
+「我最雄辩的哲人，这些也许——也或许是——全都千真万确。我完全承认，这种新——我是说大公教会信仰——之中，确有这等极大的实际不便；可这世间本就处处不便。智者并不因其信条难堪便与之龃龉，一如他不会因指头痛便怨怼手指：他无可奈何，只好向坏局作最好的安排。只告诉我如何维持太平就是。」
 
 「任由哲学毁灭吗？」
 
@@ -276,9 +281,10 @@ Hypatia sighed. “Ah, that your excellency but saw the great duel which depends
 So the prefect departed; and passing through the outer hall, which was already crowded with Hypatia’s aristocratic pupils and visitors, bowed his way out past them and regained his chariot, chuckling over the rebuff which he intended to administer to Cyril, and comforting himself with the only text of Scripture of the inspiration of which he was thoroughly convinced﻿—“Sufficient for the day is the evil thereof.”
 
 ===Chinese===
+
 「那么告诉他——而且只以口头——既然他送来的情报来自他的私人见闻，与作为主教的他是无关的，而与作为法官的你才是有关的，那么只有当他以私人身份、在你的法庭上正式呈报之时，你方能加以考量。」
 
-「妙极！外交家之女王，兼哲学家之女王！我去遵命。啊！你为何不是普尔凯丽娅（Pulcheria）？不，否则亚历山大城就黯淡了，而俄瑞斯忒斯（Orestes）便错过了亲吻那只手的无上之乐——那只手，帕拉斯造你之时，必是从阿芙洛狄忒（Aphrodite）的工坊里借来的。」
+「妙极！外交家之女王，兼哲学家之女王！我去遵命。啊！你为何不是普尔凯丽娅（Pulcheria）？不，否则亚历山大城就黯淡了，而俄瑞斯忒斯（Orestes）便错过了亲吻那只手的无上之乐——那只手，帕拉斯造你之时，必是从阿佛洛狄忒（Aphrodite）的工坊里借来的。」
 
 「记着，你是一个基督徒，」希帕蒂娅半带笑意地答道。
 
@@ -364,11 +370,12 @@ The man addressed came slowly forward with an ostentatiously low salutation, whi
 “Laziest of men!﻿—and I must answer Cyril this very day.”
 
 ===Chinese===
+
 「怎么——为什么不呢？我衷心巴望这是真的，并且总的看来，很可能正是如此。」
 
 「凭那不朽的——圣人们！老兄，你不是当真的吧？」
 
-「四大天使保佑！这不干我的事。我所说的只是：我族人和世上其余的人一样，都是大傻瓜；据我所知所关切的，他们确有这样的打算。他们当然不会成功；这便是你唯一要操心的事。可你若以为值得费这番周折——我倒不以为然——我不日要为别的事去会堂一趟，那时我会问问几位拉比。」
+「四位天使绝不许！这不干我的事。我所说的只是：我族人和世上其余的人一样，都是大傻瓜；据我所知所关切的，他们确有这样的打算。他们当然不会成功；这便是你唯一要操心的事。可你若以为值得费这番周折——我倒不以为然——我不日要为别的事去会堂一趟，那时我会问问几位拉比。」
 
 「最懒的人！——而我今日之内就要答复区利罗。」
 
@@ -442,13 +449,14 @@ Cyril made no answer; and Peter went on﻿—“Where it ought to be, my father�
 “They might come to us for want of better amusement﻿ ﻿… devil and all. Well﻿—if I could get a fair hold of the two first, I would take the third into the bargain, and see what could be done with him. But never, while these lecture-rooms last﻿—these Egyptian chambers of imagery﻿—these theatres of Satan, where the devil transforms himself into an angel of light, and apes Christian virtue, and bedizens his ministers like ministers of righteousness, as long as that lecture-room stands and the great and the powerful flock to it, to learn excuses for their own tyrannies and atheisms, so long will the kingdom of God be trampled under foot in Alexandria; so long will the princes of this world, with their gladiators, and parasites, and moneylenders, be masters here, and not the bishops and priests of the living God.”
 
 ===Chinese===
+
 区利罗没有回答；彼得便接着说——「该聚的地方，我的父——就在你那塞拉匹斯神庙（Serapeium）门前的台阶上？」
 
 「世界、肉体、魔鬼都认得自己人，彼得：只要他们有自己的地方可去，我们便不能指望他们到我们这里来。」
 
 「可要是把他们自己的地方拿掉呢？」
 
-「他们或许会因没有更好的消遣而到我们这里来……连魔鬼也一并来。也罢——我若能稳稳抓住那前两样，第三样我也就一并收下，看看能把它怎样对付。可断断不能——只要这些讲堂还在——这些埃及的偶像之室——这些撒旦的戏台，魔鬼在那里化作光明的天使，仿效基督徒的德行，把他的仆从打扮得像公义的使徒——只要那座讲堂还在，只要那些权贵豪强还蜂拥而至，去学怎样为他们自己的暴虐与无神寻借口，那么神的国在亚历山大城就一日被践踏于脚下；这世上的君王，连同他们的剑客、食客、放贷者，便一日在此作主，而不是永生神的主教和祭司。」
+「他们或许会因没有更好的消遣而到我们这里来……连魔鬼也一并来。也罢——我若能稳稳抓住那前两样，第三样我也就一并收下，看看能把它怎样对付。可断断不能——只要这些讲堂还在——这些埃及的偶像之室——这些撒但的戏台，魔鬼在那里化作光明的天使，仿效基督徒的德行，把他的仆从打扮得像公义的使徒——只要那座讲堂还在，只要那些权贵豪强还蜂拥而至，去学怎样为他们自己的暴虐与无神寻借口，那么神的国在亚历山大城就一日被践踏于脚下；这世上的君王，连同他们的剑客、食客、放贷者，便一日在此作主，而不是永生神的主教和祭司。」
 
 ===Original===
 It was now Peter’s turn to be silent; and as the two, with their little knot of district-visitors behind them, walk moodily along the great esplanade which overlooked the harbour, and then vanish suddenly up some dingy alley into the crowded misery of the sailors’ quarter, we will leave them to go about their errand of mercy, and, like fashionable people, keep to the grand parade, and listen again to our two fashionable friends in the carved and gilded curricle with four white blood-horses.
@@ -538,9 +546,10 @@ Orestes, after looking vainly round the room for a place to escape, had quietly 
 “Oh, you Jews!” quoth he, trying to laugh off matters. “The same incarnate fiends that Titus found you!”
 
 ===Chinese===
+
 「我们走着瞧！」俄瑞斯忒斯叫道，「来人，奴才！」他大声鼓掌。
 
-「阁下请息怒，」拉斐尔起身道，「门已锁了；窗上有纱帘；这柄匕首是淬了毒的。我若有个三长两短，你便得罪了所有的犹太放贷人，不出三日便要在极大的痛苦中死去，错过了与老米利暗的约会，失去了你最称意的伴侣，还使你本人的财务和总督府的财务，都陷入相当可观的窘境。何不坐下来，像一个真正的希帕蒂娅门生那样，以哲人的心境，听我把话讲完，又何必强人所难，要一个把实情真不知道的人说出来呢。」
+「阁下请息怒，」拉斐尔起身道，「门已锁了；窗上有纱帘；这柄匕首是淬了毒的。我若有个三长两短，你便得罪了所有的犹太放贷人，不出三日便要在极大的痛苦中死去，错过了与老米利暗的约会，失去了你最称意的伴侣，还使你本人的财务和总督府的财务，都陷入相当可观的窘境。何不坐下来，像一个真正的希帕蒂娅门生那样，以哲人的心境，听我把话讲完，又何必强人所难，要一个真不知道实情的人说出来呢。」
 
 俄瑞斯忒斯徒然四下张望，想找个脱身之处，已悄然又缩回到他的椅子里；待奴才们敲门时，他已恢复了相当的哲学风度，所要的不是拷问手，而是一名侍童和酒。
 
@@ -592,9 +601,10 @@ Orestes sat buried in deep thought.
 “What, is it not enough to be Count of Africa?”
 
 ===Chinese===
+
 「我当然是。如今，这样探得真相的法子，难道不比派两个脏兮兮的黑人去又捏又拽我、逼得我以不说一句真话为荣，要容易得多、惬意得多么？伽倪墨得斯（Ganymede）拿酒来了，正好给你压压神经，又灌你一肚子预言的神气。……祝那位善谋的女神康健，大人。这是何等的美酒！」
 
-「地道的叙利亚酒——火与蜜；到下个酿酒节就满十四年了，我的拉斐尔。出去，希波克里丝玛（Hypocorisma）！看看他没在偷听。这无赖的小子！两年前我被人诓了，花了两千金币买下他，只因他生得俊俏——他们说他才刚过十三岁——从此他便是我这一生的祸害，如今已开始要找剃头匠了。说罢，那位伯爵在做什么梦？」
+「地道的叙利亚酒——火与蜜；到下个酿酒节就满十四年了，我的拉斐尔。出去，许珀科里斯玛（Hypocorisma）！看看他没在偷听。这无赖的小子！两年前我被人诓了，花了两千金币买下他，只因他生得俊俏——他们说他才刚过十三岁——从此他便是我这一生的祸害，如今已开始要找剃头匠了。说罢，那位伯爵在做什么梦？」
 
 「梦见他杀死斯提里科（Stilicho）的赏钱。」
 

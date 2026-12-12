@@ -34,7 +34,7 @@ When they yield to a squall in a gaunt and naked submission, their tallness is b
 No doubt a fair amount of climbing up iron ladders can be achieved by an active man in a ship's engine-room, but I remember moments when even to my supple limbs and pride of nimbleness the sailing-ship's machinery seemed to reach up to the very stars.
 
 ===Chinese===
-诚然，在机舱里一个灵活的人可以攀爬相当多的铁梯，但我记得有些时刻，即便以我柔软的四肢和敏捷的自负，帆船的那套"机械装置"仿佛直抵星辰。
+诚然，在机舱里一个灵活的人可以攀爬相当多的铁梯，但我记得有些时刻，即便以我柔软的四肢和敏捷的自负，帆船的那套“机械装置”仿佛直抵星辰。
 
 ===Original===
 For machinery it is, doing its work in perfect silence and with a motionless grace, that seems to hide a capricious and not always governable power, taking nothing away from the material stores of the earth. Not for it the unerring precision of steel moved by white steam and living by red fire and fed with black coal. The other seems to draw its strength from the very soul of the world, its formidable ally, held to obedience by the frailest bonds, like a fierce ghost captured in a snare of something even finer than spun spun. For what is the array of the strongest ropes, the tallest spars and the stoutest canvas against the mighty breath of the infinite, but thistle stalks, cobwebs and gossamer?

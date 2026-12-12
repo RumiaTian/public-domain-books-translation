@@ -1,4 +1,4 @@
-## XVIII
+## XVIII / 第十八章
 
 ===Original===
 Whether it was that my fancies pursued me to the inn, or that Vane-Cartwright’s words had unconsciously impressed me, I took and have retained a great dislike to the gentleman who was just arriving at the inn. He came, as he said, for dry-fly fishing, but his accent and his looks showed him to be native to a land where dry-fly fishing is, I believe, not practised. He was near me and about me several times in the course of that day, and though he molested me in no way, my dislike deepened. It was now near midday and I contemplated taking no further step till evening, so I had plenty of time for thought, and I needed it. It may be imagined that I was in a state of some tension. I had rested little since I left Vane-Cartwright’s hotel at Florence, and on arriving at the inn I had news which increased my agitation. My wife had telegraphed to my home saying she had gone for a day or two to the Hôtel de Brunswick, saying also, that I must pay no attention to any wire, purporting to be from her, which did not contain the word “Fidele.” Evidently there was someone in Florence whom she suspected would send false messages. I conjectured that Vane-Cartwright had an understanding with the Mafia, and had obtained through them the services of some villain. Well, here was a wire: “Regret to acquaint respected sir, Mrs. Driver suddenly unwell.﻿—Direttore Hôtel Brunswick.”
@@ -106,9 +106,9 @@ I let go my hold on the bridge and threw my head back, and the stick crashed idl
 ===Chinese===
 我抬眼一瞥，那乡下老汉正居高临下站在我们跟前，高举着一根粗大的棍子——我觉得它同韦恩-卡特赖特早上拿着的那根颇为相像。我看见的、想到的，就这么多。
 
-结结实实挨上那么一下，我不昏死过去，也得脑浆迸裂。无论是缠上拦鳗栅，还是被水流径直卷到鱼房底下、再冲进水潭，那一棍只要打在它瞄准的地方，我们俩的性命便都没了指望。
+结结实实挨上那么一下，我不昏死过去，也得脑浆迸裂。无论是缠上拦鳗栅，还是被水流径直卷到鱼屋底下、再冲进水潭，那一棍只要打在它瞄准的地方，我们俩的性命便都没了指望。
 
-我松开抓桥的手，把头猛地往后一仰，那棍子便落了空，砰地砸在岸边的砖上。我想趁没入水前深深吸足一口气，却咽下了一大口可怕的河水。不知是运气，还是我拼死的一挣，把我们引进了我本要择定的那座桥拱。一座桥拱下面，旧拦鳗栅还安在。我不知道它的构造，也不知道它上方的活板门有没有扣死，但要从那条道活着过去，希望渺茫。另一座桥拱下面——这是我当天早上探明的——格栅早已拆除，湍急的水流正卷着我们顺那条拱道冲去，只要半路上不被呛死，便是生路。水流虽然一泻直下，我却觉得这段水路何其漫长。我感觉得到头顶砖拱上那层黏滑的积苔蹭过；嘴虽被压在水下，鼻孔却有一瞬浮出了水面。随后我们钻到了鱼房的地板底下，我的头一抬，抢到一口空气，可脑袋撞上了地板的一根搁栅，水流又裹着我向前冲，我身不由己地从一根搁栅又一根搁栅下面频频潜没。我们冲进了水潭，被漩涡的泡沫与回流吸了下去。我睁开眼，透过一团团巨大的绿色水球，望得见火光。我浮上了水面；我喘着大气划水；我又沉了下去；我力气耗尽了。我的脚碰上了卵石：我正站在浅水里。我仍抱着那具身子。她是不是已经没了气息？再跨三步，我就能把她送上岸。不成，我的脚步陷进了约莫两英尺深的、稀烂如流质的泥里。从泥里拖出脚步的这点额外的吃力，恰恰把我仅剩的一口气耗了个干净。我向前扑倒在岸边的芦苇菖蒲之间，使出最后一番努力，把她的身子推到我身前；随后我毫无办法地躺在她身旁，喘得怕人。这时来了一个男人，跳进水潭边泥沼似的浅滩，站到我们跟前。那个凶险的乡下老汉——我毫不怀疑是他；可我也毫不在意了。不，那是姑娘的父亲。
+我松开抓桥的手，把头猛地往后一仰，那棍子便落了空，砰地砸在岸边的砖上。我想趁没入水前深深吸足一口气，却咽下了一大口可怕的河水。不知是运气，还是我拼死的一挣，把我们引进了我本要择定的那座桥拱。一座桥拱下面，旧拦鳗栅还安在。我不知道它的构造，也不知道它上方的活板门有没有扣死，但要从那条道活着过去，希望渺茫。另一座桥拱下面——这是我当天早上探明的——格栅早已拆除，湍急的水流正卷着我们顺那条拱道冲去，只要半路上不被呛死，便是生路。水流虽然一泻直下，我却觉得这段水路何其漫长。我感觉得到头顶砖拱上那层黏滑的积苔蹭过；嘴虽被压在水下，鼻孔却有一瞬浮出了水面。随后我们钻到了鱼屋的地板底下，我的头一抬，抢到一口空气，可脑袋撞上了地板的一根搁栅，水流又裹着我向前冲，我身不由己地从一根搁栅又一根搁栅下面频频潜没。我们冲进了水潭，被漩涡的泡沫与回流吸了下去。我睁开眼，透过一团团巨大的绿色水球，望得见火光。我浮上了水面；我喘着大气划水；我又沉了下去；我力气耗尽了。我的脚碰上了卵石：我正站在浅水里。我仍抱着那具身子。她是不是已经没了气息？再跨三步，我就能把她送上岸。不成，我的脚步陷进了约莫两英尺深的、稀烂如流质的泥里。从泥里拖出脚步的这点额外的吃力，恰恰把我仅剩的一口气耗了个干净。我向前扑倒在岸边的芦苇菖蒲之间，使出最后一番努力，把她的身子推到我身前；随后我毫无办法地躺在她身旁，喘得怕人。这时来了一个男人，跳进水潭边泥沼似的浅滩，站到我们跟前。那个凶险的乡下老汉——我毫不怀疑是他；可我也毫不在意了。不，那是姑娘的父亲。
 
 ===Original===
 In the morning, shooting down that same dark cool avenue of sweet water, and swept without an effort far out into the swirling reed-fringed pool, I could not have imagined how hardly and how ill I was to pass that way again with a living or lifeless burden.

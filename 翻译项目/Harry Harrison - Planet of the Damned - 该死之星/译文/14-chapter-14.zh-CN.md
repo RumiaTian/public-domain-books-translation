@@ -1,4 +1,4 @@
-## XIV
+## XIV / 第十四章
 
 ===Original===
 Life was ended. Brion’s mind contained nothing but despair and the pain of irretrievable loss. If his brain had been completely the master of his body he would have died there, for at that moment there was no will to live. Unaware of this, his heart continued to beat and the regular motion of his lungs drew in the dreadful sweetness of the smoke-tainted air. With automatic directness his body lived on.

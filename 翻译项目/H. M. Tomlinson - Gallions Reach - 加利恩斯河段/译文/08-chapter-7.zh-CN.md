@@ -166,9 +166,10 @@ After they had solemnly considered the prospect of a world of intangibilities in
 “None of that, now. Of course it is. No good trying to pretend I don’t know the ace of trumps when there’s a name to it. Doctor, you can count money, which is treasure, and what more do you want?”
 
 ===Chinese===
+
 众人郑重其事地悬想了一阵那样一幅前景——一个无形之物的世界，名字与兆象在喑哑而眩晕的流变中互相易位，名字与含义在每一个旁观者眼里各不相同——随后贝内特开了口。
 
-「好好好，算你有理，大夫。我不争了。可是感谢上帝，有一样有名字的东西是实打实的——钱。这个你否认不了。你把这个留给我，其余那些词儿，随你们管它们叫什么，都归你。比寻常的租船合同更叫我心里痒痒的航程，只有书里写的那种，金银岛式的狂欢。那种航程，我会像头一回领到软枕的小舱童那样，欢天喜地签约上船。
+「好好好，算你有理，大夫。我不争了。可是感谢上帝，有一样有名字的东西是实打实的——钱。这个你否认不了。你把这个留给我，其余那些词儿，随你们管它们叫什么，都归你。比寻常的租船合同更叫我心里痒痒的航程，只有书里写的那种，金银岛式的狂欢。那种航程，我会像头一回领到软枕的小舱童那样，欢天喜地签约上船。」
 
 「可要是财宝同钱不是一回事呢……」船医开了腔。
 
@@ -248,10 +249,11 @@ Colet protested the simplicity of the task, if he could be trusted with it. His 
 “It’s very good of you. And I can’t make any return. Sure you’ve the time for it? My ship is at Woolwich buoys. There will be a launch at the dockhead in half an hour. That would put you aboard, if you care to go. Could you wait aboard for me? If you would tell Mr. Sinclair, the chief officer, that you are a friend of mine, and that I shall be aboard pretty soon after lunch—! My name is Hale.”
 
 ===Chinese===
+
 「不是素不相识。」吉米说。「我是说，我认得她。我也有一尊——曾经有过一尊——同这尊挺相像。看管好这么一件好东西，不费什么事。当然，要是帮得上忙的话。您的船离这儿远吗？」
 
 「那我真要感激不尽了，先生，实在话。汽船牵牛星号。可您果真能办到吗？这东西我到手才三天，在莱姆豪斯（Limehouse）一家当铺里。我实在抵抗不了它。如今又突然把我调上这条船，一时半会儿还见不着家呢。」
 
 科利特连声申说这差事再简单不过，只要肯放心交给他。他也没有多少要紧事要赶。
 
-「您真是太好了。我也无以为报。您真有这工夫吗？我的船泊在伍利奇（Woolwich）的浮筒。半小时后码头头上有一班交通艇。您若愿意，它就能送您上船。您能替我在船上等一等吗？麻烦您告诉大副辛克莱（Sinclair）先生，说您是我的朋友，说我午后不久便回船——！我姓黑尔（Hale）。」
+「您真是太好了。我也无以为报。您真有这工夫吗？我的船泊在伍利奇（Woolwich）的浮筒。半小时后码头头上有一班交通艇。您若愿意，它就能送您上船。您能替我在船上等一等吗？麻烦您告诉大副辛克莱尔（Sinclair）先生，说您是我的朋友，说我午后不久便回船——！我姓黑尔（Hale）。」

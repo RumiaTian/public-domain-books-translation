@@ -19,11 +19,11 @@ To this strange speech I had nothing to say.
 To this I had no answer ready; but by way of saying something, I offered to kill him on the spot.
 
 ===Chinese===
-“人心里想望的东西，我样样都有了，”首席赤贫者有一回对我说。“你看我，阿塔莫尔，瞧瞧我站在这里的这副样子：我有贫穷、腌臜、寒冷、无尽的黑暗，有杀人的特权，有近在眼前的死亡，还有米斯塔·科塞克的万无一失——这些我全有了，可是，阿塔莫尔，说到底，我并不快活。”
+「人心里想望的东西，我样样都有了，」首席赤贫者有一回对我说。「你看我，阿塔莫尔，瞧瞧我站在这里的这副样子：我有贫穷、腌臜、寒冷、无尽的黑暗，有杀人的特权，有近在眼前的死亡，还有米斯塔·科塞克的万无一失——这些我全有了，可是，阿塔莫尔，说到底，我并不快活。」
 
 对这番怪话，我无话可答。
 
-“是啊，”首席赤贫者接着说，语调郁郁若有所思，“二十个季度了，我在此地做科塞金人的首领。我的洞窟是全国最冷、最腌臜、最黑的。我的衣裳是最粗的破布。我同所有的亲友都分离了。我害过许多病。我受着最严密的拘禁。死亡、黑暗、贫穷、匮乏——世人最宝爱渴慕的一切——我都饱享到了餍足；可是，当我回首把一生的约姆逐一数过，要看看究竟有多少个约姆里我尝到过快活，我发现统统加起来，恰恰只有七个！唉，阿塔莫尔，人生之虚妄，这是何等的一则注脚啊！”
+「是啊，」首席赤贫者接着说，语调郁郁若有所思，「二十个季度了，我在此地做科塞金人的首领。我的洞窟是全国最冷、最腌臜、最黑的。我的衣裳是最粗的破布。我同所有的亲友都分离了。我害过许多病。我受着最严密的拘禁。死亡、黑暗、贫穷、匮乏——世人最宝爱渴慕的一切——我都饱享到了餍足；可是，当我回首把一生的约姆逐一数过，要看看究竟有多少个约姆里我尝到过快活，我发现统统加起来，恰恰只有七个！唉，阿塔莫尔，人生之虚妄，这是何等的一则注脚啊！」
 
 这话我一时也无从答起；但为了不至于哑口无言，我便提出，不妨当场就把他杀死。
 
@@ -39,13 +39,13 @@ The Chief Pauper stared at me in horror.
 I turned away in despair.
 
 ===Chinese===
-“不，不，阿塔莫尔，”他说，带着凄凉的微笑，“不要引诱我。由我独自去同诱惑搏斗，不要想法子叫我在职分上动摇。是啊，阿塔莫尔，你在我身上看见的，是野心之愚的一个凄凉的榜样；因为我从这高高的地位俯望下来时常常想，说到底，安分守着生来所处的卑微境地，倒也罢了；因为倘若把底细揭穿，只怕那班富贵华美之人——阿通们和美勒克们——中间，真正的快活也一样的多。”
+「不，不，阿塔莫尔，」他说，带着凄凉的微笑，「不要引诱我。由我独自去同诱惑搏斗，不要想法子叫我在职分上动摇。是啊，阿塔莫尔，你在我身上看见的，是野心之愚的一个凄凉的榜样；因为我从这高高的地位俯望下来时常常想，说到底，安分守着生来所处的卑微境地，倒也罢了；因为倘若把底细揭穿，只怕那班富贵华美之人——阿通们和美勒克们——中间，真正的快活也一样的多。」
 
 这一回，我趁首席赤贫者心肠较软，便恳切地苦苦哀求他救阿尔玛的性命，或者至少减轻她的苦难。唉！他偏偏不肯通融。这就像基督教世界里某个疯癫的囚徒，向某位心慈的典狱长苦苦哀告，求他把某个狱友处死，或者至少把他的监禁弄得更严些。
 
 首席赤贫者骇然瞪着我。
 
-“你真是个奇怪的人，阿塔莫尔，”他温和地说，“有时我觉得你疯了。我只能说，这样的请求，在我看来可怕得无以复加。对温良贤淑的阿尔玛施加这样的糟践与残忍，是伤天害理，万世不能；不，她如今享有的那些福分，我们一样也不容她缺少。”
+「你真是个奇怪的人，阿塔莫尔，」他温和地说，「有时我觉得你疯了。我只能说，这样的请求，在我看来可怕得无以复加。对温良贤淑的阿尔玛施加这样的糟践与残忍，是伤天害理，万世不能；不，她如今享有的那些福分，我们一样也不容她缺少。」
 
 我绝望地掉过身去。
 
@@ -63,17 +63,17 @@ At length one *jom* the Chief Pauper came to me with a smile and said,
 “Yes,” said he. “Almah has given notice to us. She has announced her intention of giving you up, and separating from you. With us the woman always gives the announcement in such cases. We have fixed the ceremony for the third *jom* from this, and I hope you will not think it too soon.”
 
 ===Chinese===
-末了，有一个约姆，首席赤贫者含着笑到我这里来，说道，
+末了，有一个约姆，首席赤贫者含着笑到我这里来，说道：
 
-“阿塔莫尔，在这大喜的日子里，请容我向你道贺。”
+「阿塔莫尔，在这大喜的日子里，请容我向你道贺。」
 
-“你这话是什么意思？”我问。
+「你这话是什么意思？」我问。
 
-“你的分离仪式就要举行了。”
+「你的分离仪式就要举行了。」
 
-“分离！”我重复了一遍。
+「分离！」我重复了一遍。
 
-“是啊，”他说，“阿尔玛已经知会了我们。她宣布有意舍掉你，同你分离。在我们这里，这类事总由女方出面宣告。仪式已定在即日起第三个约姆举行，望你不要嫌太仓促。”
+「是啊，」他说，「阿尔玛已经知会了我们。她宣布有意舍掉你，同你分离。在我们这里，这类事总由女方出面宣告。仪式已定在即日起第三个约姆举行，望你不要嫌太仓促。」
 
 ===Original===
 This strange intelligence moved me greatly. I did not like the idea of a ceremony of separation; but behind this there rose the prospect of seeing Almah, and I felt convinced that she had devised this as a mode of holding communication with me, or at least of seeing me again. The thought of Layelah was the only thing that interfered with this belief, for it might be her doings after all; yet the fact remained that I was to see Almah, and in this I rejoiced with exceeding great joy.
@@ -99,15 +99,15 @@ I pressed her closer in my arms.
 We were now interrupted.
 
 ===Chinese===
-“这件事是我做的，”阿尔玛低声说，“为的是见你，为的是救你。”
+「这件事是我做的，」阿尔玛低声说，「为的是见你，为的是救你。」
 
-“救我！”我重复道。
+「救我！」我重复道。
 
-“是啊，”她说，“我见到莱拉了。她告诉我，救你的机会唯有这一个，再无别路。我决意试上一试。一想到你在献祭上——为了对我的爱而赴死——我就受不住；因为为救你，我是甘愿赴死的，阿塔莫尔。”
+「是啊，」她说，「我见到莱拉了。她告诉我，救你的机会唯有这一个，再无别路。我决意试上一试。一想到你在献祭上——为了对我的爱而赴死——我就受不住；因为为救你，我是甘愿赴死的，阿塔莫尔。」
 
 我把她搂得更紧了些。
 
-“唉，阿尔玛，”我说，“为救你，我也是甘愿赴死的！这仪式若能救你，我便把它行完，无论等着我的命运是什么，我都领受。”
+「唉，阿尔玛，」我说，「为救你，我也是甘愿赴死的！这仪式若能救你，我便把它行完，无论等着我的命运是什么，我都领受。」
 
 这时我们被人打断了。
 
@@ -133,7 +133,7 @@ At length the chant ceased. The nightmare hag looked fixedly at us, and spoke th
 
 末了诵唱止息。梦魇老妪定定地望着我们，说出下面这些话：
 
-“你们最后一回的相拥，已经拥过了。从此你们的爱情里再没有哀伤。如今你们可以快活了——永远地离散，并且确知永恒分离的至福。黑暗既胜于光明，死亡既胜于生命，愿你们也由此悟得：分离胜于结合。”
+「你们最后一回的相拥，已经拥过了。从此你们的爱情里再没有哀伤。如今你们可以快活了——永远地离散，并且确知永恒分离的至福。黑暗既胜于光明，死亡既胜于生命，愿你们也由此悟得：分离胜于结合。」
 
 ===Original===
 She now gave a blow with her club at the lamp, which broke it to atoms and extinguished the flame. She continued:
@@ -147,11 +147,11 @@ I was right. The ceremony was over. We had to part, and we parted with tears of 
 ===Chinese===
 说着她抡起棍棒朝灯打去，把灯击得粉碎，火焰应声而灭。她接着说道：
 
-“凶险的光既被蒙福的黑暗接替，愿你们也见结合之光随之熄灭，没入分离的蒙福黑暗。”
+「凶险的光既被蒙福的黑暗接替，愿你们也见结合之光随之熄灭，没入分离的蒙福黑暗。」
 
 于是，在深深的黑暗中，我们相拥而立；四周，从老妪们那可怕的一圈里，又起了另一支诵唱，同前一支一样粗厉乖刺；可是它同前一支一样，至少还能教我们多厮守片刻。为此，它听来竟比最甜美的音乐还甜美；也因此，当那可憎的聒噪终于停歇时，我心头一阵剧痛，因为我知道，如今我必须永远舍掉阿尔玛了。
 
-我所料不差。仪式完了。我们必须分手，我们便含着绝望的泪分了手。我被人带走，走时听得见阿尔玛的呜咽。我挣脱出来，想回去再拥她一抱；可是黑暗里寻她不见，只听见她的呜咽已在更远处，可见她也在被人带走了。我在身后呼喊她，
+我所料不差。仪式完了。我们必须分手，我们便含着绝望的泪分了手。我被人带走，走时听得见阿尔玛的呜咽。我挣脱出来，想回去再拥她一抱；可是黑暗里寻她不见，只听见她的呜咽已在更远处，可见她也在被人带走了。我在身后呼喊她：
 
 ===Original===
 “Farewell, Almah!”
@@ -163,11 +163,11 @@ Her reply came back broken with sobs.
 I was once more led away, and again traversed the dark passages, and again came back to my den, which now seemed dark with the blackness of despair.
 
 ===Chinese===
-“别了，阿尔玛！”
+「别了，阿尔玛！」
 
 她回答的声音传来，泣不成声。
 
-“永别了，阿塔莫尔！”
+「永别了，阿塔莫尔！」
 
 我再度被带走，重新穿过那些黑暗的通道，回到我的巢穴；此刻它似乎黑得同绝望一个颜色了。
 
@@ -183,7 +183,7 @@ On the following *jom* I determined to ask the Chief Pauper himself directly; an
 
 到了下一个约姆，我决计直接去问首席赤贫者本人；于是略作了几句引子之后，我便开门见山地问道：
 
-“我们的分离仪式，会不会对我们的献祭有什么影响？”
+「我们的分离仪式，会不会对我们的献祭有什么影响？」
 
 ===Original===
 “What?” he asked, with a puzzled expression.
@@ -197,15 +197,15 @@ Upon this I once more repeated it.
 “How can that be?” said he at length; “how can the ceremony of separation have any effect upon your sacrifice? The ceremony of separation stands by itself as the sign and symbol of an additional blessing. This new happiness of separation is a great favor, and will make you the object of new envy and admiration; for few have been so fortunate as you in all the history of the Kosekin. But you are the favorite of the Kosekin now, and there is nothing that they will not do for you.”
 
 ===Chinese===
-“什么？”他问，一脸茫然。
+「什么？」他问，一脸茫然。
 
 我把问题重复了一遍。
 
-“我不明白。”他说，仍是满脸茫然。
+「我不明白。」他说，仍是满脸茫然。
 
 于是我又重复了一遍。
 
-“那怎么可能呢？”他终于说道；“分离仪式怎么能对你们的献祭有什么影响？分离仪式自成一事，是一项额外福分的表记与象征。这份分离的新幸福是莫大的恩宠，将使你成为新的艳羡与钦仰之的；因为在科塞金人的全部历史上，像你这般有福的寥寥无几。如今你是科塞金人的宠儿，只要是他们力所能及的，没有一样不肯为你做。”
+「那怎么可能呢？」他终于说道；「分离仪式怎么能对你们的献祭有什么影响？分离仪式自成一事，是一项额外福分的表记与象征。这份分离的新幸福是莫大的恩宠，将使你成为新的艳羡与钦仰之的；因为在科塞金人的全部历史上，像你这般有福的寥寥无几。如今你是科塞金人的宠儿，只要是他们力所能及的，没有一样不肯为你做。」
 
 ===Original===
 “But we were separate before,” said I, indignantly.
@@ -217,11 +217,11 @@ Upon this I once more repeated it.
 At this question the Chief Pauper looked at me with one of those hungry glances of his, which showed how he thirsted for my blood, and he smiled the smile of an evil fiend.
 
 ===Chinese===
-“可是我们本来就分开着呀。”我愤然说。
+「可是我们本来就分开着呀。」我愤然说。
 
-“那是实情，”他说，“就事实而言是如此；可这仪式使你们的分离成为合法之事，赋予它法律与宗教的庄严认可。在科塞金人中间，非到分离仪式公开行过，一个人不得算是已分离的人。”
+「那是实情，」他说，「就事实而言是如此；可这仪式使你们的分离成为合法之事，赋予它法律与宗教的庄严认可。在科塞金人中间，非到分离仪式公开行过，一个人不得算是已分离的人。」
 
-“我原以为，”我说，“我们是因为是情人，才被拣选同受献祭的；如今你们既不再把我们看作情人了，为什么还要献祭我们？”
+「我原以为，」我说，「我们是因为是情人，才被拣选同受献祭的；如今你们既不再把我们看作情人了，为什么还要献祭我们？」
 
 听了这一问，首席赤贫者拿他那饿狼般的一眼望着我——那一眼流露出他如何渴着我的血——并且咧开嘴，笑出一个邪恶魔鬼的笑。
 
@@ -239,15 +239,15 @@ At this question the Chief Pauper looked at me with one of those hungry glances 
 At this I groaned aloud and turned away in despair.
 
 ===Chinese===
-“我们为什么献祭你们，阿塔莫尔？”他答道，“嗨，因为我们敬重你们两位，深爱你们两位，爱得急切，恨不得把至大的福分赐给你们，只要我们力所能及，没有一样舍不得给的。”
+「我们为什么献祭你们，阿塔莫尔？」他答道，「嗨，因为我们敬重你们两位，深爱你们两位，爱得急切，恨不得把至大的福分赐给你们，只要我们力所能及，没有一样舍不得给的。」
 
-“你是说，我们两个都要献祭？”我倒抽一口气。
+「你是说，我们两个都要献祭？」我倒抽一口气。
 
-“当然。”
+「当然。」
 
-“什么！阿尔玛也是？”
+「什么！阿尔玛也是？」
 
-“自然是。这样亲爱的一个孩子，我们何忍那样狠心，剥夺她这么大的恩惠呢？”
+「自然是。这样亲爱的一个孩子，我们何忍那样狠心，剥夺她这么大的恩惠呢？」
 
 听得这话，我不禁出声呻吟，绝望地掉过身去。
 

@@ -12,11 +12,11 @@ The Governor-General rose slowly and descended from the dais, advancing to withi
 ===Chinese===
 总督希德尼·哈灵顿（Governor-General Sidney Harrington）坐在谒见厅（Audience Hall）高台的软垫长椅上，左右是冯·施利希滕（von Schlichten）和埃里克·布朗特（Eric Blount）。即便坐在那样的高座上，他看上去也谈不上有什么王者气派——一张常年跑野外的红润脸膛，一蓬参差斑白的小胡子，一件沾满烟斗灰的旧花呢外套，活脱脱就是冯·施利希滕少年时在阿根廷左近那一打乡下绅士邻居中的随便哪一个。不过话说回来，在地球人（Terran）眼里，乌勒尔的任何一位国王，瞧着都像动物园蜥蜴馆里产下的怪胎；哈灵顿会给乌勒尔人（Ulleran）留下个什么印象，实在难以悬揣。
 
-他从外套口袋里掏出那副假腭连舌响器——官方定名「乌勒尔语发音器」（enunciator, Ulleran），俗名就叫土佬语发声器（geek-speaker）——塞进嘴里。冯·施利希滕和布朗特也各自装上，哈灵顿用脚尖踩下地板上的按钮。片刻之后，大厅另一端的两扇大门滑开，孔克鲁克（Konkrook）的显贵们在十二名公司土著军官和一队克拉冈来复枪团（Kragan Rifles）卫兵的随护下走了进来。仪仗队分作两列前进；两列之间，一名赤身露体、重装荷械的土著迈步而行，用全部四只手在身前竖捧着一支华丽的礼矛，矛刃足有三英尺长。那是孔克鲁克的国矛（Spear of State），代表贾伊卡克（Jaikark）王亲临在场。矛后昂首阔步跟着古古尔克（Gurgurk）——相当于孔克鲁克的首相，或者说大维齐尔；他头戴金盔，身上罩着一件金线编成的、状如网眼背心的物件，佩一柄双手长剑、两把专为六指、每指四节的手掌打造的地球自动手枪，外加一对成对的匕首。他早已过了乌勒尔人的盛年——看那口磨损的蛋白石牙齿、皮肤的颜色，还有石英斑点中偏红的色调，约莫七十到八十岁了。未成年的乌勒尔人该是很浅的灰色，腋下发白，石英斑点从白到淡黄不等。古古尔克身后那队贵族的肤色则铺满整个色谱：从一位近乎牡蛎灰的少年亲王，到老格罗格林克（Ghroghrank）——基加克（Keegark）驻节大使，他比古古尔克更黑，红斑也更密。他们个个携带的铁器家伙都跟这位首相不相上下——手枪清一色是地球货，刀剑匕首则多半产自地球本土，或者出自沃隆德（Volund）上地球人经营的钢铁厂。
+他从外套口袋里掏出那副假腭连舌响器——官方定名“乌勒尔语发音器”（enunciator, Ulleran），俗名就叫土佬语发声器（geek-speaker）——塞进嘴里。冯·施利希滕和布朗特也各自装上，哈灵顿用脚尖踩下地板上的按钮。片刻之后，大厅另一端的两扇大门滑开，孔克鲁克（Konkrook）的显贵们在十二名公司土著军官和一队克拉冈来复枪团（Kragan Rifles）卫兵的随护下走了进来。仪仗队分作两列前进；两列之间，一名赤身露体、重装荷械的土著迈步而行，用全部四只手在身前竖捧着一支华丽的礼矛，矛刃足有三英尺长。那是孔克鲁克的国矛（Spear of State），代表贾伊卡克（Jaikark）王亲临在场。矛后昂首阔步跟着古古尔克（Gurgurk）——相当于孔克鲁克的首相，或者说大维齐尔；他头戴金盔，身上罩着一件金线编成的、状如网眼背心的物件，佩一柄双手长剑、两把专为六指、每指四节的手掌打造的地球自动手枪，外加一对成对的匕首。他早已过了乌勒尔人的盛年——看那口磨损的蛋白石牙齿、皮肤的颜色，还有石英斑点中偏红的色调，约莫七十到八十岁了。未成年的乌勒尔人该是很浅的灰色，腋下发白，石英斑点从白到淡黄不等。古古尔克身后那队贵族的肤色则铺满整个色谱：从一位近乎牡蛎灰的少年亲王，到老格罗格林克（Ghroghrank）——基加克（Keegark）驻节大使，他比古古尔克更黑，红斑也更密。他们个个携带的铁器家伙都跟这位首相不相上下——手枪清一色是地球货，刀剑匕首则多半产自地球本土，或者出自沃隆德（Volund）上地球人经营的钢铁厂。
 
 四名奴隶抬着一口用木杠架起、镶嵌华美的箱子走在队尾。执矛人行至大厅正中站定，把那杆礼矛往地上重重一顿。古古尔克上前，在矛后偏左两步处停住；其余贵族在后面约十步处排成两道弧线，其间推推搡搡，为位次先后低声争执，指间拨弄兵刃的声息隐约可闻。唯有格罗格林克和另一名贵族例外——他俩走上前来，在古古尔克身旁站定。冯·施利希滕透过单片眼镜没好气地打量着这一干人等。这么看，席德·哈灵顿倒说不定真有几分王者气象。
 
-总督缓缓起身，走下高台，行进到距国矛十步之内；冯·施利希滕和布朗特随行在侧。冯·施利希滕用眼角余光留意着两名挎五十弹匣自动步枪的克拉冈雇佣兵，看他们不动声色地移到有利位置——必要时可从那里向来客倾泻弹雨，而不致危及地球人。
+总督缓缓起身，走下高台，行进到距国矛十步之内；冯·施利希滕和布朗特随行在侧。冯·施利希滕用眼角余光留意着两名挎五十发弹匣自动步枪的克拉冈雇佣兵，看他们不动声色地移到有利位置——必要时可从那里向来客倾泻弹雨，而不致危及地球人。
 
 ===Original===
 "Welcome, Gurgurk," Harrington gibbered through his false palate. "The Company is honored by this visit."
@@ -28,11 +28,11 @@ The Governor-General rose slowly and descended from the dais, advancing to withi
 More protocol about welcoming Gorkrink. Then Gurgurk cleared his throat with a series of barking sounds.
 
 ===Chinese===
-"欢迎，古古尔克，"哈灵顿含着假腭叽里咕噜地说。"贵客到此，公司深感荣幸。"
+“欢迎，古古尔克，”哈灵顿含着假腭叽里咕噜地说。“贵客到此，公司深感荣幸。”
 
-"我奉我家王主——至高无上、不可名状的陛下，孔克鲁克及孔克地峡全境之主贾伊卡克十七世——之名而来，"古古尔克尖声咔嗒地说道。"我有幸偕格罗格林克大人同来，他是基加克奥格齐尔德（Orgzild）王驻我家王主宫廷的大使。"
+“我奉我家王主——至高无上、不可名状的陛下，孔克鲁克及孔克地峡全境之主贾伊卡克十七世——之名而来，”古古尔克尖声咔嗒地说道。“我有幸偕格罗格林克大人同来，他是基加克奥格齐尔德（Orgzild）王驻我家王主宫廷的大使。”
 
-格罗格林克在受到得体的欢迎之后说道："而我，有幸由戈克林克（Gorkrink）亲王陪同——他是我主上、皇家帝国至尊奥格齐尔德王陛下派来的特使，此刻正在贵城接收那批动力金属（power-metal）；承蒙公司俯允我家王主购进此物，实属无上荣光。"
+格罗格林克在受到得体的欢迎之后说道：“而我，有幸由戈克林克（Gorkrink）亲王陪同——他是我主上、皇家帝国至尊奥格齐尔德王陛下派来的特使，此刻正在贵城接收那批动力金属（power-metal）；承蒙公司俯允我家王主购进此物，实属无上荣光。”
 
 接着又是欢迎戈克林克的一番仪节。然后，古古尔克发出一连串犬吠似的声响，清了清喉咙。
 
@@ -46,13 +46,13 @@ If he weren't doped to the ears, von Schlichten substituted mentally. There was 
 "Within minutes, Your Excellency," von Schlichten replied gravely. "Their promptness, valor, and efficiency were most exemplary."
 
 ===Chinese===
-"我家王主、至高无上不可名状的陛下，正因哀恸而卧不能起，"他庄严地宣告。"若非悲痛如此压倒一切，陛下必当亲身圣驾前来，一抒他的痛心与羞愧——公司的子民，竟在王城街头横遭袭击、身陷险境。"
+“我家王主、至高无上不可名状的陛下，正因哀恸而卧不能起，”他庄严地宣告。“若非悲痛如此压倒一切，陛下必当亲身圣驾前来，一抒他的痛心与羞愧——公司的子民，竟在王城街头横遭袭击、身陷险境。”
 
 他要不是磕药磕到了耳朵根上——冯·施利希滕在心里替他把话改了。当地有一种土产药物，对服用者兼有哈希什、海洛因和育亨宾（yohimbine）三者的复合效力；贾伊卡克和满朝亲贵个个都是瘾君子。那场暴乱，他八成压根就没听说过。
 
-"至高无上不可名状的陛下麾下的士兵极其迅速地赶来援助公司部队，是不是啊，冯·施利希滕将军？"哈灵顿问。
+“至高无上不可名状的陛下麾下的士兵极其迅速地赶来援助公司部队，是不是啊，冯·施利希滕将军？”哈灵顿问。
 
-"几分钟之内就赶到了，总督阁下，"冯·施利希滕郑重答道。"他们的迅捷、骁勇与干练，堪为楷模。"
+“几分钟之内就赶到了，总督阁下，”冯·施利希滕郑重答道。“他们的迅捷、骁勇与干练，堪为楷模。”
 
 ===Original===
 Gurgurk spoke at length, expressing himself as delighted, on behalf of his royal master, at hearing such high praise from so distinguished a soldier. Eric Blount then contributed a short speech, beseeching the gods that the deep and beautiful friendship existing between the Chartered Uller Company and His Sublime etcetera would continue unimpaired, and that His Sublime etcetera would enjoy long life and peaceful reign, managing, by a trick of Konkrookan grammar, to imply that the second would be conditional upon the first. The Keegarkan Ambassador then spoke his piece, expressing on behalf of King Orgzild the deepest regret that the people of the Company should be so molested, and managing to hint that things like that simply didn't happen at Keegark.
@@ -82,13 +82,13 @@ They walked back from the door, whence they had escorted the delegation, and sto
 "Wait a moment," von Schlichten told the sergeant. Then he disgorged and pouched his geek-speaker. "See that head, there?" he asked, rolling it over with his toe. "I killed that geek, myself, with my pistol, while Them and Hid were getting Ferriera into the car. Miss Quinton killed that one with the bolo; see where she chopped him on the back of the neck? The cut that took off the head was a little low, and missed it. And Hid O'Leary stuck a knife in that one." He walked around the rug, turning heads over with his foot. "This was cut-rate head-payment; they just slashed off two-dozen heads at the scene of the riot. I don't like this butchery of worn-out slaves and petty thieves any better than anybody else, but this I don't like either. Six months ago, Gurgurk wouldn't have tried to pull anything like this. Now he's laughing up his nonexistent sleeve at us."
 
 ===Chinese===
-古古尔克又发表了一通长篇演说，身后众贵族低声应和，此起彼落——这是标准程序，还配有一句现成的俏皮话，叫「土佬合唱团」（geek chorus，戏仿「希腊合唱队」）——随后席德·哈灵顿致答辞。冯·施利希滕直挺挺地站着熬完全套冗文缛节，一直等到它终于收场。
+古古尔克又发表了一通长篇演说，身后众贵族低声应和，此起彼落——这是标准程序，还配有一句现成的俏皮话，叫“土佬合唱团”（geek chorus，戏仿“希腊合唱队”）——随后席德·哈灵顿致答辞。冯·施利希滕直挺挺地站着熬完全套冗文缛节，一直等到它终于收场。
 
 他们从大门那边踱了回来——方才就是在门口送走代表团的——站定脚，俯视地毯上那些蜥蜴般的头颅。哈灵顿提高嗓门，唤来一名克拉冈中士，此公四条手臂上都漆着军衔角标。
 
-"把这堆臭烂货抬出去，塞进焚化炉，"他下令道。"你们谁要是觉得自己能把这块地毯和这口箱子拾掇干净，尽管拿去好了。"
+“把这堆臭烂货抬出去，塞进焚化炉，”他下令道。“你们谁要是觉得自己能把这块地毯和这口箱子拾掇干净，尽管拿去好了。”
 
-"且慢，"冯·施利希滕对中士说。随即他吐出土佬语发声器，装回袋里。"看见那颗脑袋没有？"他用脚尖把一颗头翻过来。"那个土佬是我亲自动用手枪打死的，当时地米（Them）和希德（Hid）正把费雷拉往车上抬。那颗是昆顿小姐（Miss Quinton）用波洛砍刀（bolo）砍的；看见她劈在他后颈上的那一刀没有？后来割下头颅的那一刀低了那么一点，没落在同一个地方。还有那颗，是希德·奥利里（Hid O'Leary）捅了一刀的。"他绕着地毯走，用脚把头颅一颗颗翻看过去。"这是打折的头颅赔付；他们不过是暴乱现场胡乱剁了两打脑袋交差。拿超龄奴隶和小毛贼开刀的这番屠戮，我不比任何人看得惯；可如今这一手，我同样看不惯。半年之前，古古尔克绝不敢来这一套。如今他正躲在那并不存在的袖管里，冲我们窃笑呢。"
+“且慢，”冯·施利希滕对中士说。随即他吐出土佬语发声器，装回袋里。“看见那颗脑袋没有？”他用脚尖把一颗头翻过来。“那个土佬是我亲自动用手枪打死的，当时地米（Them）和希德（Hid）正把费雷拉往车上抬。那颗是昆顿小姐（Miss Quinton）用波洛砍刀（bolo）砍的；看见她劈在他后颈上的那一刀没有？后来割下头颅的那一刀低了那么一点，没落在同一个地方。还有那颗，是希德·奥利里（Hid O'Leary）捅了一刀的。”他绕着地毯走，用脚把头颅一颗颗翻看过去。“这是打折的头颅赔付；他们不过是暴乱现场胡乱剁了两打脑袋交差。拿超龄奴隶和小毛贼开刀的这番屠戮，我不比任何人看得惯；可如今这一手，我同样看不惯。半年之前，古古尔克绝不敢来这一套。如今他正躲在那并不存在的袖管里，冲我们窃笑呢。”
 
 ===Original===
 "That's what I've been preaching, all along," Eric Blount took up after him. "These geeks need having the fear of Terra thrown into them."
@@ -100,13 +100,13 @@ They walked back from the door, whence they had escorted the delegation, and sto
 "My God!" Harrington exploded. "Don't let me hear that kind of talk again! We're not conquistadores; we're employees of a business concern, here to make money honestly, by exchanging goods and services with these people. …"
 
 ===Chinese===
-"这话我一直都在讲，"埃里克·布朗特接过话头。"这帮土佬，就得把对地球的恐惧狠狠打进他们骨头里去。"
+“这话我一直都在讲，”埃里克·布朗特接过话头。“这帮土佬，就得把对地球的恐惧狠狠打进他们骨头里去。”
 
-"哦，胡扯，埃里克；你跟这儿的卡洛斯（Carlos）一样不成器！"哈灵顿啧啧连声。"再往下说，你就要主张咱们该废黜贾伊卡克、自己接管全局了。"
+“哦，胡扯，埃里克；你跟这儿的卡洛斯（Carlos）一样不成器！”哈灵顿啧啧连声。“再往下说，你就要主张咱们该废黜贾伊卡克、自己接管全局了。”
 
-"哦？这个主意又有什么不好？"冯·施利希滕诘问。"你当我们办不到？咱们的克拉冈人冲贾伊卡克那支军队，就像快中子穿过厕纸。"
+“哦？这个主意又有什么不好？”冯·施利希滕诘问。“你当我们办不到？咱们的克拉冈人冲贾伊卡克那支军队，就像快中子穿过厕纸。”
 
-"我的天！"哈灵顿炸了。"这种话别让我再听见一遍！咱们不是征服者（conquistadores）；咱们是一家商号的雇员，到这儿来，是要靠同这些人交换货物与劳务、老老实实挣钱来的。……"
+“我的天！”哈灵顿炸了。“这种话别让我再听见一遍！咱们不是征服者（conquistadores）；咱们是一家商号的雇员，到这儿来，是要靠同这些人交换货物与劳务、老老实实挣钱来的。……”
 
 ===Original===
 He turned and walked away, out of the Audience Hall, leaving von Schlichten and Blount to watch the removal of the geek-heads.
@@ -120,11 +120,11 @@ Von Schlichten nodded seriously. "Did you notice the green specks in the hide of
 ===Chinese===
 他一转身走了出去，出了谒见厅，撇下冯·施利希滕和布朗特看着人把那些土佬头颅抬走。
 
-"你知道，我方才有点过头了，"冯·施利希滕坦白道。"或者说，是太快了。总得先把他渐渐调适得能接受那个念头才行。"
+“你知道，我方才有点过头了，”冯·施利希滕坦白道。“或者说，是太快了。总得先把他渐渐调适得能接受那个念头才行。”
 
-"可咱们也慢不得，"布朗特答道。"要是等他回心转意，那就跟等他退休没什么两样。那可就等得太久了。"
+“可咱们也慢不得，”布朗特答道。“要是等他回心转意，那就跟等他退休没什么两样。那可就等得太久了。”
 
-冯·施利希滕郑重地点了点头。"你注意到那位戈克林克亲王皮上的绿斑没有？"他问。"他刚从尼福尔海姆回来。我想，不是搭「比勒陀利亚」号（Pretoria）来的。多半是三个月前，乘「堪培拉」号（Canberra）来的。"
+冯·施利希滕郑重地点了点头。“你注意到那位戈克林克亲王皮上的绿斑没有？”他问。“他刚从尼福尔海姆回来。我想，不是搭「比勒陀利亚」号（Pretoria）来的。多半是三个月前，乘「堪培拉」号（Canberra）来的。”
 
 ===Original===
 "And he's here to get that plutonium, and ship it to Keegark on the *Oom Paul Kruger*," Blount considered. "I wonder just what he learned, on Niflheim."
@@ -136,10 +136,10 @@ Von Schlichten nodded seriously. "Did you notice the green specks in the hide of
 "Well, let's go have a drink," von Schlichten suggested, consulting his watch. "About time for a cocktail."
 
 ===Chinese===
-"而他到这儿来，就是为了取那批钚，再用「奥姆·保罗·克鲁格」号（Oom Paul Kruger）运去基加克，"布朗特思忖道。"真不知道他在尼福尔海姆究竟学到了些什么。"
+“而他到这儿来，就是为了取那批钚，再用「奥姆·保罗·克鲁格」号（Oom Paul Kruger）运去基加克，”布朗特思忖道。“真不知道他在尼福尔海姆究竟学到了些什么。”
 
-"我倒想知道基加克那边眼下在搞什么名堂，"冯·施利希滕说。"奥格齐尔德拉起了一道地道的第一世纪款式的铁幕。你知道，过去三个月里，我们最得力的四名土著情报员在基加克遇害，另有六名干脆在那里失踪了。"
+“我倒想知道基加克那边眼下在搞什么名堂，”冯·施利希滕说。“奥格齐尔德拉起了一道地道的第一世纪款式的铁幕。你知道，过去三个月里，我们最得力的四名土著情报员在基加克遇害，另有六名干脆在那里失踪了。”
 
-"过几天我自己就要过去一趟，找奥格齐尔德谈那桩太空港交易，"布朗特说。"我会同亨德里克·勒莫因（Hendrik Lemoyne）和麦金农（MacKinnon）谈谈。我也要亲自打探打探，看能摸出点什么来。"
+“过几天我自己就要过去一趟，找奥格齐尔德谈那桩太空港交易，”布朗特说。“我会同亨德里克·勒莫因（Hendrik Lemoyne）和麦金农（MacKinnon）谈谈。我也要亲自打探打探，看能摸出点什么来。”
 
-"走吧，去喝一杯，"冯·施利希滕看了看表，提议道。"差不多是喝一杯鸡尾酒的时候了。"
+“走吧，去喝一杯，”冯·施利希滕看了看表，提议道。“差不多是喝一杯鸡尾酒的时候了。”

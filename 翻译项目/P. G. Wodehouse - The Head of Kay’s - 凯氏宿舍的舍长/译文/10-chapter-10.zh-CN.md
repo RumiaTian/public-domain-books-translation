@@ -10,9 +10,10 @@ He did not quite know what to say or do with regard to his new housemaster at th
 Kennedy sat down, and began to toy diffidently with a sausage, remembering, as he did so, certain diatribes of Fenn’s against the food at Kay’s. As he became more intimate with the sausage, he admitted to himself that Fenn had had reason. Mr. Kay meanwhile pounded away in moody silence at a plate of kidneys and bacon. It was one of the many grievances which gave the Kayite material for conversation that Mr. Kay had not the courage of his opinions in the matter of food. He insisted that he fed his house luxuriously, but he refused to brave the mysteries of its bill of fare himself.
 
 ===Chinese===
+
 第二天早晨的早餐，是寝室那场磨炼的重演。肯尼迪走到自己位于凯先生右手边的位子上，觉得人人都在看他——事实上也确是人人都在看他。他头一回懂得了「万目所注」这个说法的含义。他生性谦逊，只觉得这处境实实在在是一场考验。
 
-在这新舍长的地盘上与他头一回相见，该说什么做什么，他有点儿拿不准。「欢迎登船，先生」这句妙语在他脑中闪过一瞬，又被他放弃了。偏巧局面更尴尬：凯先生起初根本没留意他，正忙着呵斥餐桌另一头一个撒野的跑腿生——那小子的「战绩」，是灵巧地朝同伴肋下捅了一肘，叫他泼掉了半杯咖啡。肯尼迪不知道是该一言不发地坐下，还是该站着等凯先生腾出工夫来照应他。若是坐下倒还好些；凯先生那句招呼姗姗来迟，实在不等也罢。
+在这新舍监的地盘上与他头一回相见，该说什么做什么，他有点儿拿不准。「欢迎登船，先生」这句妙语在他脑中闪过一瞬，又被他放弃了。偏巧局面更尴尬：凯先生起初根本没留意他，正忙着呵斥餐桌另一头一个撒野的跑腿生——那小子的「战绩」，是灵巧地朝同伴肋下捅了一肘，叫他泼掉了半杯咖啡。肯尼迪不知道是该一言不发地坐下，还是该站着等凯先生腾出工夫来照应他。若是坐下倒还好些；凯先生那句招呼姗姗来迟，实在不等也罢。
 
 「坐下，肯尼迪。」他不耐烦地说——空着肚子训人，总能叫他火气上来。「坐下，坐下。」
 

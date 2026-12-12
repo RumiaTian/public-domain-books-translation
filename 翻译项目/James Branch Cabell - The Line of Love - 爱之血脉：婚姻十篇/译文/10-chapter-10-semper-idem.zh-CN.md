@@ -18,23 +18,15 @@ Then let us all ring fancy’s knell.”
 ===Chinese===
 1905 年——1919 年
 
-（英语，莎士比亚《威尼斯商人》）
-“Tell me where is fancy bred
-Or in the heart or in the head?
-How begot, how nourished?
+「*Tell me where is fancy bred*（英语，莎士比亚《威尼斯商人》：告诉我，这痴情生养于何方？）
+*Or in the heart or in the head?*（是在头脑里，还是在心房？）
+*How begot, how nourished?*（它如何孕育，又如何滋养？）
 ⋮
-Then let us all ring fancy’s knell.”
-（意译）
-告诉我，这痴情生养于何方？
-是在头脑里，还是在心房？
-它如何孕育，又如何滋养？
-⋮
-那么，且让我们众人一齐，
-为这痴情敲响丧钟。
+*Then let us all ring fancy’s knell.*（那么，且让我们众人一齐，为这痴情敲响丧钟。）」
 
 ### I / I
 
-Which Baulks at an Estranging Sea / 望隔绝之海而却步
+#### Which Baulks at an Estranging Sea / 望隔绝之海而却步
 
 ===Original===
 Here, then, let us end the lovers’ comedy, after a good precedent, with supper as the denouement. *Chacun ira souper: la comédie ne peut pas mieux finir.*
@@ -62,7 +54,7 @@ So I desist to follow the line of love across the Atlantic; and, for the while a
 
 ### II / II
 
-Which Defers to Various Illusions / 曲从种种幻念
+#### Which Defers to Various Illusions / 曲从种种幻念
 
 ===Original===
 I have bound up my gleanings from the fields of old years into a modest sheaf; and if it be so fortunate as to please you, my dear Mrs. Grundy—if it so come about that your ladyship be moved in time to desire another sheaf such as this—why, assuredly, my surprise will be untempered with obduracy. The legends of Allonby have been but lightly touched upon: and apart from the *Aventures d’Adhelmar*, Nicolas de Caen is thus far represented in English only by the *Roi Atnaury* (which, to be sure, is Nicolas’ masterpiece) and the mutilated *Dizain des Reines* and the fragmentary *Roman de Lusignan*.

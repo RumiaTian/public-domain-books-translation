@@ -20,7 +20,7 @@ On the stage a festival was in progress, a festival for ear and eye, the apogee 
 “Celeste Aïda!” he sang, and it was celestial. Then at once Amneris, enacted by a debutante, appeared and the house was treated to what it had not had since Scalchi was in her prime, a voice with a conservatory in the upper register, a cavern in the lower and, strewn between, rich loops of light, of opals, flowers, kisses and stars.
 
 ===Chinese===
-台上正进行着一场盛宴——耳与眼的盛宴，意大利艺术的极顶，一出新排的《阿依达》（Aïda）。四分之一个世纪多以前，这部歌剧在开罗首演时，曾有一番比它、或比任何别的歌剧此后所经历的都更铺张的盛饰相配。可即便彼时，也难想象会有更好的阵容。男高音还未唱完开场的那首小咏叹调（romanza），全院已被他攫住。他相貌英俊——正如男高音所该是——身材敦实——正如男高音所正是——他叫人想起复活的、归来的马里奥（Mario）。
+台上正进行着一场盛宴——耳与眼的盛宴，意大利艺术的极顶，一出新排的《阿依达》。四分之一个世纪多以前，这部歌剧在开罗首演时，曾有一番比它、或比任何别的歌剧此后所经历的都更铺张的盛饰相配。可即便彼时，也难想象会有更好的阵容。男高音还未唱完开场的那首小咏叹调（romanza），全院已被他攫住。他相貌英俊——正如男高音所该是——身材敦实——正如男高音所正是——他叫人想起复活的、归来的马里奥（Mario）。
 
 「圣洁的阿依达（Celeste Aïda）！」他唱道，而那的确是圣洁的。紧接着阿姆内丽丝（Amneris）登场——由一位新秀扮演——全场得以领受自斯卡尔基（Scalchi）全盛以来再未有过的一份好东西：一副在高音区有如温室、在低音区有如洞穴的嗓音，其间撒满了光的丰盈回环、欧泊、花朵、亲吻与星辰。
 

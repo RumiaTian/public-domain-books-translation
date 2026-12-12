@@ -10,13 +10,14 @@ At the saloon mess-table the guardians of the ship were allusive about her welfa
 “I’ll see this man,” announced Hale, hastily rising while still the boding symptoms of another exemplary case were unfulfilled. Gillespie shook his paw in appreciative warning over sin.
 
 ===Chinese===
+
 在餐厅的餐桌上，这条船的诸位守护人正旁敲侧击地谈着她的安危。一股洋流的流向一直不顺；她落在估算船位之后七海里。天上的种种征象，引得众人毕恭毕敬地谈起阿拉伯湾（Arabian Gulf）的习性。有人简短地朝气压计指了一指；科利特一面再拿一块吐司，一面暗自忖度，它这一卦占得并不欢喜。高压汽缸犯上了从填料缝里漏气的毛病，喘个不停。「伙计，那可是白白作践力气。」还有，一名甲板水手病倒了。有人提说，多半是热病。
 
 「要不然，是鹿特丹（Rotterdam）沾来的，」辛克莱尔直白地点了一句。
 
 「哎，这股热是会把它逼出来的，」吉莱斯皮应道，一本正经得有滋有味。接着他从自己与罪恶长久厮熟攒下的库存里，亮出几桩骇人的实例。他又从容不迫地铺陈起一个个佐证的案例，离题离得津津有味。
 
-「我去看看这个人，」黑尔说着匆匆起身，这时另一桩示范病例的种种凶兆还没发落完。吉莱斯皮伸手握住他的爪子摇了摇，就着罪恶这桩事，一半赞许，一半儆戒。
+「我去看看这个人，」黑尔说着匆匆起身，这时另一桩示范病例的种种凶兆还没发落完。吉莱斯皮摇了摇自己那只大手，就着罪恶这桩事，一半赞许，一半儆戒。
 
 ===Original===
 Colet accompanied the captain on his way to the forecastle, and he noticed, because the master paused to inspect them, that the fore-hatches were laced over with cordage. The master disappeared within the dark aperture of the forecastle. Colet mounted the ladder to its deck. That was a noble outlook at the beginning of the day. It was dry and red-crusted, weather-stained, isolated as a vantage exposed to an immensity of light. It was solitude. It might have been as old as the sea itself, by the look of it. It was hoar with salt.
@@ -56,11 +57,12 @@ It was making her roll. But it was very agreeable. It shook off the weight of th
 Colet made a dramatic appeal to the listening and jealous gods to forget his childish indiscretion. It was only his ignorance. It was born of his trust in his company. He reposed in the faith that the *Altair* was a sound old dear.
 
 ===Chinese===
+
 横浪果真晃得她直摇。可这非常惬意。它抖落了暑热的分量。自打启航以来，这还是头一片配得上『活泼』二字的海面。眼看着甲板渐湿，在一个拐角被一大口欢腾的盐水兜头截住，倒像是动真格的了。喂，辛克莱尔！两人在机舱口遇上时，科利特说起这桩新鲜事。他轻描淡写地说着，抹去眼里的飞沫。辛克莱尔露出有趣的神色，可他的目光在别处。他们驻脚的当口，不得不抓住铁件稳住身子。出乎科利特意料，船的这些动作竟令人振奋。它们把他从一个老旧的思绪重心上挪移了出来。船体左右补偿的节律，是从容而坚实的勇气的量度。
 
 「我说不准，」科利特沉吟道，「可是有一回，就那么一回，我想我会乐意看看这一切不是儿戏的时候，是什么光景。」
 
-「儿戏？」水手嚷道。「儿戏？这话要是出自身人嘴里，我准得叫他别犯傻。」
+「儿戏？」水手嚷道。「儿戏？这话要是出自旁人嘴里，我准得叫他别犯傻。」
 
 科利特朝那些谛听着的、善妒的众神发去一通做戏般的呼吁，求他们忘掉他这孩子气的轻率。那不过是他的无知。那是打他对同船伙伴的信赖里生出来的。他安然信奉着：『牵牛星号』是条结实的老宝贝。
 
@@ -76,7 +78,8 @@ It was all right, though the draught which was upset by the rocking of the ship 
 Night fell; the day was abolished abruptly. There were brief up-glarings of a desperate sun taken by an insurrection of darkness. He was put down. The authority of day was overturned. The ship alone of all the world below held with startled emphasis the memory of a brightness extinguished. For a few moments there was the pale wraith of a deck, vertiginous in its slant, with its fixtures bleak and exposed; and then the only lights were the stars concentrated low in patch of southern sky. In the south, the stars were the lights of a city without a name where there could be no land. They could see the frenzied glittering of its lamps. For the show of that city behaved only as would an hallucination in a region that was enthralled by the powers of darkness. Now its level was below them, and now it soared towards the meridian.
 
 ===Chinese===
-辛克莱尔咧嘴一笑。「老头子早饭上咕哝的话，你怕是没听真切？」他捅了捅同伴的肋骨。「你有长进啦，我的小子。就是太自信了点儿，没别的。等你做了水手，听见谁像你方才那样讲话，你都要在胸口画个十字。」
+
+辛克莱尔咧嘴一笑。「老头子早饭上咕哝的话，你怕是没听真切？」他捅了捅同伴的肋骨。「你有长进啦，老弟。就是太自信了点儿，没别的。等你做了水手，听见谁像你方才那样讲话，你都要在胸口画个十字。」
 
 「这我信。船长早饭上说的是什么来着？」
 

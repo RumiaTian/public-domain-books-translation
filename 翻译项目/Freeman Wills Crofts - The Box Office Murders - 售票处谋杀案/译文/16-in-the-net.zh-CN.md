@@ -1,4 +1,4 @@
-## XVI In the Net / 十六 落入网中
+## XVI In the Net / XVI 落入网中
 
 ===Original===
 French’s conversation with Molly Moran had given that young lady very seriously to think. From the beginning she had realized that the undertaking in which she was assisting was unlawful, if not actually criminal. She was not making a bid for French’s sympathy when she told him that since she had become involved she had been miserable and in terror. This was the literal truth. Continually she had felt as if she were living on the edge of a volcano which might break out and overwhelm her at any moment. Visions of dismissal, of imprisonment, of ruin were constantly before her and in spite of the money she was earning she would have been thankful if she could have given up the whole thing and removed its evil shadow from her life.
@@ -149,8 +149,6 @@ The voice suddenly trailed away into silence, as a sickening blow crashed down o
 「请稍候片刻，莫兰小姐，马上就来伺候您，」他拿起话筒，连声致歉。跟着他开了口。「詹金斯（Jenkins）……是詹金斯吗？……哦，詹金斯，你把上个月给哈格雷夫斯先生（Mr. Hargreaves）做的那面奖盾取出来。我已经把它卖给了奥特韦（Otway）家的人，如今只消把题字改一改就是。你不妨——」
 
 话音突然低了下去，归于沉寂——一记令人作呕的重击，砰然砸在莫莉的头上。她倒抽了一口气，眼前金星乱迸；跟着，巨大的黑暗仿佛化作浪涛，从她四周滚滚涌起，她觉得自己不住地往下沉、沉、沉，沉进了不省人事的黑渊里。
-
----
 
 ===Original===
 Aeons of time passed, and then slowly sensation began to return to Molly Moran. First she realized only pain, indefinite but terrible pain. Then this seemed to localize in her head and to pass from there down through her whole body. Still she was in darkness, still a roaring sounded in her ears, but gradually she became conscious of movement. The place that she was in was shaking. At first she knew it only as something which added to her misery, but as she slowly regained her senses she realized where she was.

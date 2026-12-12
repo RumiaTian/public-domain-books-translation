@@ -509,7 +509,8 @@ Which, incidentally, was no more than the truth.
 “Look, oh! sahibs, look; but do not touch. See that to your vision the box is empty.﻿ ﻿…” He waited motionless, while the guests thronged round, with expressions of amazement; and Hugh, safe from view in the thick, sweet-smelling smoke, came even nearer in his excitement.
 
 ===Chinese===
-「看哪，啊！诸位老爷，看啊；只是莫碰。看清了：在你们眼里，匣子是空的。……”他一动不动地等着；宾客们满脸惊愕，团团围拢过来；而休藏在又浓又香的烟雾里，稳不会被看见，兴奋之下又凑近了些。
+
+「看哪，啊！诸位老爷，看啊；只是莫碰。看清了：在你们眼里，匣子是空的。……」他一动不动地等着；宾客们满脸惊愕，团团围拢过来；而休藏在又浓又香的烟雾里，稳不会被看见，兴奋之下又凑近了些。
 
 ===Original===
 “It is enough,” cried the Indian suddenly. “Shut the box, your Grace, and lock it as before. Now place it on the table whence it came. Is it there?”
@@ -852,7 +853,8 @@ The next moment he had disappeared down the ladder, and the three remaining watc
 “I drove you back from Laidley Towers tonight,” said Hugh with a slight smile. “The proper man was foolish and had to be killed.” He advanced a few steps into the room, and the other shrank back. “You look frightened, Henry. Can it be that the young swine’s wits are, after all, better than yours?”
 
 ===Chinese===
-「今晚从莱德利塔楼送你回来的，是我。」休带着一丝笑意说。「正牌那位不识相，只好杀了。」他朝屋里跨进几步；对方节节后退。「你看上去吓坏了，亨利。莫非那头小蠢猪的心智，到底还是比较的高明？」
+
+「今晚从莱德利塔楼送你回来的，是我。」休带着一丝笑意说。「正牌那位不识相，只好杀了。」他朝屋里跨进几步；对方节节后退。「你看上去吓坏了，亨利。莫非那头小蠢猪的心智，到底还是比你的高明？」
 
 ===Original===
 “What do you want?” gasped Lakington, through dry lips.

@@ -18,4 +18,4 @@ The concealment of the authorship, if a *secret de Polichinelle* can be said to 
 ===Original===
 *Fanny's First Play* was performed for the first time at the Little Theatre in the Adelphi, London, on the afternoon of Wednesday, April 19th 1911.
 ===Chinese===
-《范妮的第一出戏》于 1911 年 4 月 19 日星期三下午，在伦敦河岸区的小剧院（Little Theatre in the Adelphi）首演。
+《范妮的第一出戏》于 1911 年 4 月 19 日星期三下午，在伦敦河岸区小剧院（Little Theatre in the Adelphi）首演。

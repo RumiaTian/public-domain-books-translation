@@ -33,7 +33,7 @@ He winced a little.
 
 他微微瑟缩了一下。
 
-“罢了，汝真严苛！这句经文该这么读：再没有别的，比贫穷逼人作可笑的窘态，更叫贫穷难挨的了。……*Quam quod ridiculos esse.*〔拉丁文残句：……莫过于令人显得可笑〕……
+“罢了，汝真严苛！这句经文该这么读：再没有别的，比贫穷逼人作可笑的窘态，更叫贫穷难挨的了。……*Quam quod ridiculos esse.*〔拉丁文残句：……莫过于令人显得可笑〕……”
 
 “是了，先生，汝到底比我更有学问，”她淡淡地说。她朝邻门挪了一步，他却拦在她面前，举起那双瘦手。
 
@@ -86,9 +86,6 @@ She gave him indifferently her cheek to kiss.
 她淡漠地递过脸颊，由他一吻。
 
 “发发慈悲，带我到个能歇脚的地方去吧，”她说，“我一条胳膊带着伤。”
-
-
----
 
 ===Original===
 He uttered her panegyric, after a model of Tibullus, to the Lady Rochford and the seven maids of honour under that lady’s charge. He was set upon Katharine’s enjoyment, and he invented a lie that the King had commanded a dress to be found for her to attend at the revels that night. The maids were already dressing themselves. Two of them were fairheaded, and four neither fair nor dark; but one was dark as night, and dressed all in black with a white coif, so that she resembled a magpie. Some were curling each other’s hair and others tightening stay-laces with little wheels set in their companions’ backs. Their bare shoulders were blue with the cold of the great room, and their dresses lay in heaps upon sheets that were spread about the clean floor﻿—brocades sewn with pearls, velvets that were inlaid with filagree work, indoor furs and coifs of fine lawn that were delicately edged with black thread.

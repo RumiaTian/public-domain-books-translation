@@ -56,7 +56,7 @@ Wyatt had managed it, and she was in the house.
 
 连他自己都暗自又惊又惑——他坠入了情网。
 
-他一眼便认出了这些症状，也不打算自欺欺人，而是拿出惯常的井井有条与彻底周全，着手用人类已知的仅有的两种法子之一，来根除这段扰人的情绪——要么幻灭，要么结婚。正因如此，当怀亚特·皮特里（Wyatt Petrie）恳请他到乡下叔父家参加一场周末聚会、并许诺玛格丽特·奥利芬特（Margaret Oliphant）也将出席时，他便被说动应承了下来。
+他一眼便认出了这些症状，也不打算自欺欺人，而是拿出惯常的井井有条与彻底周全，着手用人类已知的仅有的两种法子之一，来根除这段扰人的情绪——要么幻灭，要么结婚。正因如此，当怀亚特·皮特里（Wyatt Petrie）恳请他到乡下姑父家参加一场周末聚会、并许诺玛格丽特·奥利芬特（Margaret Oliphant）也将出席时，他便被说动应承了下来。
 
 怀亚特把这事办成了，她此刻就在宅中。
 
@@ -134,7 +134,7 @@ Abbershaw regarded him thoughtfully and, to a certain degree, affectionately. He
 ===Chinese===
 怀亚特·皮特里看上去正是他实际所是的那种人——一位新型学者。他的衣着带着一丝刻意为之的凌乱，棕色头发也不像宾客们的那样服帖光洁，但他显然是个有学养、极考究的人：他脸上的每一道阴影、衣服上的每一条褶痕，都以一种微妙而难以言传的方式昭示着这一点。
 
-阿伯肖若有所思地打量着他，并且在某种程度上怀着好感。他对怀亚特怀有的，正是一位一流学者对隔行同侪素有的那种钦佩。他懒懒地回顾起此人的履历：一所名牌公学的校长，牛津古典学一等荣誉，一位颇有公认地位的小诗人，而最重要的，是个好人。阿伯肖知道他很有钱，但他趣味简朴，乐善好施。他是个心里有股热望的人，一个把人生——连同它的种种难题与种种乐趣——都极其当回事的人。就阿伯肖所知，他从未流露过对女人有丝毫兴趣，既不泛泛留情，也无意于哪一位。一个月前，阿伯肖还会像钦佩他的其他品质一样为此钦佩他。而今天，有梅吉坐在身旁，他说不准自己是不是已经在可怜他了。
+阿伯肖若有所思地打量着他，并且在某种程度上怀着好感。他对怀亚特怀有的，正是一位一流学者对隔行同侪素有的那种钦佩。他懒懒地回顾起此人的履历：一所名牌公学的首席男生，牛津古典学一等荣誉，一位颇有公认地位的小诗人，而最重要的，是个好人。阿伯肖知道他很有钱，但他趣味简朴，乐善好施。他是个心里有股热望的人，一个把人生——连同它的种种难题与种种乐趣——都极其当回事的人。就阿伯肖所知，他从未流露过对女人有丝毫兴趣，既不泛泛留情，也无意于哪一位。一个月前，阿伯肖还会像钦佩他的其他品质一样为此钦佩他。而今天，有梅吉坐在身旁，他说不准自己是不是已经在可怜他了。
 
 ===Original===
 From the nephew, his glance passed slowly round to the uncle, Colonel Gordon Coombe, host of the weekend.
@@ -144,7 +144,7 @@ He sat at the head of the table, and Abbershaw glanced curiously at this old inv
 He was a little man who sat huddled in his high-backed chair as if his backbone was not strong enough to support his frame upright. His crop of faded yellow hair was now almost white, and stood up like a hedge above a narrow forehead. But by far the most striking thing about him was the flesh-coloured plate with which clever doctors had repaired a war-mutilated face which must otherwise have been a horror too terrible to think upon. From where he sat, perhaps some fourteen feet away, Abbershaw could only just detect it, so skilfully was it fashioned. It was shaped roughly like a one-sided half-mask and covered almost all the top right-hand side of his face, and through it the Colonel’s grey-green eyes peered out shrewd and interested at the tableful of chattering young people.
 
 ===Chinese===
-从侄子身上，他的目光缓缓移向叔父——本次周末聚会的主人戈登·库姆上校（Colonel Gordon Coombe）。
+从侄子身上，他的目光缓缓移向姑父——本次周末聚会的主人戈登·库姆上校（Colonel Gordon Coombe）。
 
 上校坐在餐桌主位，阿伯肖好奇地打量着这位老病翁：他如此喜爱与年轻人为伴，以至于每年至少六次要说服侄子带上一屋子青年下到这座阴郁的老宅来。
 

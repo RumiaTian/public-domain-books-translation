@@ -33,6 +33,8 @@ The next day a very troublesome situation was created by the indisposition of so
 
 第二天，几名艇员闹病，造成了很麻烦的局面。他们显然是长途航行神经紧张，做了噩梦。有几个显得昏昏沉沉、呆头呆脑；确信他们不是装病之后，我免了他们的值更。海面浪大，我们下潜到波浪够不着麻烦的深处。在这里我们相对平静，只是有一股向南的海流叫人纳闷，海洋图上查不出它来。病号们的呻吟实在烦人；但既然不至于瓦解其余艇员的士气，我们也没有采取非常手段。我们的计划是守在原地，拦截情报里提到的那班客轮《达契亚号》——情报来自纽约的特工。
 
+---
+
 ===Original===
 
 In the early evening we rose to the surface, and found the sea less heavy. The smoke of a battleship was on the northern horizon, but our distance and ability to submerge made us safe. What worried us more was the talk of Boatswain Müller, which grew wilder as night came on. He was in a detestably childish state, and babbled of some illusion of dead bodies drifting past the undersea portholes; bodies which looked at him intensely, and which he recognised in spite of bloating as having seen dying during some of our victorious German exploits. And he said that the young man we had found and tossed overboard was their leader. This was very gruesome and abnormal, so we confined Müller in irons and had him soundly whipped. The men were not pleased at his punishment, but discipline was necessary. We also denied the request of a delegation headed by Seaman Zimmer, that the curious carved ivory head be cast into the sea.
@@ -48,6 +50,8 @@ In the week that followed we were all very nervous, watching for the *Dacia*. Th
 傍晚我们浮出水面，海浪小了些。北面地平线上有一艘战舰的烟，但距离加上下潜的本领，我们万无一失。更搅扰我们的是水手长米勒的话，入夜愈说愈疯。他处在一种可憎的孩童状态里，喋喋不休地讲一个幻觉：死人从海底的舷窗外漂过去；那些脸死死地盯着他，虽然泡得发胀，他还是认得，都是我们德意志几场胜利的伟业里、他亲眼看着死去的人。他还说，我们捞到又抛下海的年轻人，是他们的头领。这话阴惨得不正常，我们给米勒上了镣，狠狠鞭了一顿。士兵们对他的受罚不满，可纪律是必需的。水兵齐默尔带头的一个代表团请求把那颗古怪的象牙雕头抛进海里，我们也驳回了。
 
 6月20日，前一天病倒的水兵伯姆和施密特疯狂地发起疯来。我很遗憾我们的军官编制里没有军医，因为德意志的生命是宝贵的；可这两个人不断呓语一个可怕的诅咒，最是败坏军纪，只好采取断然步骤。艇员们阴沉沉地接受了这件事，米勒倒似乎安静了，此后再没给我们添麻烦。傍晚我们放了他，他默默当差去了。
+
+---
 
 随后的一个星期，我们人人都紧张地守望《达契亚号》。米勒和齐默尔的失踪更添了这种紧张——无疑是缠着他们的恐惧逼他们自尽的，虽然跳海的动作没人看见。摆脱了米勒我倒乐意，因为他连沉默都带坏艇员的情绪。如今人人都显得沉默，仿佛抱着一个共同的恐惧。许多人病着，可谁也不闹。克伦策少尉被这种紧张磨得烦躁，一点小事就动气——比如围着U-29愈聚愈多的海豚群，比如那股图上没有的南向海流愈来愈急。
 
@@ -213,7 +217,7 @@ I must be careful how I record my awaking today, for I am unstrung, and much hal
 
 ===Chinese===
 
-今天醒来的情形，我下笔必须小心，因为我精神溃散，幻觉同事实必然掺在一处。就心理学而论，我的病例最是有趣，可惜不能由一位胜任的德意志权威作科学的观察。睁开眼，我的头一个感觉是一股压倒一切的、要去凿岩神庙的欲望；这欲望一分一秒地涨，我却凭某种朝反向使劲的恐惧，自动地抗拒着它。随后来的是光明——死电池的黑暗——之中一点光的印象：透过朝神庙的那扇舷窗，我仿佛看见水里有一种磷光的光晕。这勾起了我的好奇，因为我知道没有哪种深海生物发得出这样的光。可还没等我查，第三种印象来了，它的无理性叫我不敢相信自己感官记录的任何东西。那是一种听觉的错觉：一阵有节奏的、旋律的声音，像一支粗野而美妙的颂歌或合唱，从外面穿透U-29绝对隔音的艇壳传进来。确信了自己心理和神经的失律，我划亮几根火柴，灌下一大剂溴化钠溶液，它似乎镇住了我，把那声音的错觉驱散了。可磷光还在；压住一股要凑到舷窗前找光源的孩子气的冲动，很费了我一番劲。那光真实得可怕，借着它我很快辨出了四周熟悉的物件，也辨出了那只溴化钠空杯——它如今的位置，我先前并没有看见过。这后一种情况叫我沉思，我穿过舱室，摸了摸杯子。它果然在我仿佛看见的地方。这下我知道了：这光要么是真的，要么是一场牢固和连贯得驱不散的幻觉的一部分；于是我放弃抵抗，登上指挥塔去找那发光的东西。它会不会当真是另一条潜艇，给出获救的可能？
+今天醒来的情形，我下笔必须小心，因为我精神溃散，幻觉同事实必然掺在一处。就心理学而论，我的病例最是有趣，可惜不能由一位胜任的德意志权威作科学的观察。睁开眼，我的头一个感觉是一股压倒一切的、要去凿岩神庙的欲望；这欲望一分一秒地涨，我却凭某种朝反向使劲的恐惧，自动地抗拒着它。随后来的是死电池的黑暗之中一点光的印象：透过朝神庙的那扇舷窗，我仿佛看见水里有一种磷光的光晕。这勾起了我的好奇，因为我知道没有哪种深海生物发得出这样的光。可还没等我查，第三种印象来了，它的无理性叫我不敢相信自己感官记录的任何东西。那是一种听觉的错觉：一阵有节奏的、旋律的声音，像一支粗野而美妙的颂歌或合唱，从外面穿透U-29绝对隔音的艇壳传进来。确信了自己心理和神经的失律，我划亮几根火柴，灌下一大剂溴化钠溶液，它似乎镇住了我，把那声音的错觉驱散了。可磷光还在；压住一股要凑到舷窗前找光源的孩子气的冲动，很费了我一番劲。那光真实得可怕，借着它我很快辨出了四周熟悉的物件，也辨出了那只溴化钠空杯——它如今的位置，我先前并没有看见过。这后一种情况叫我沉思，我穿过舱室，摸了摸杯子。它果然在我仿佛看见的地方。这下我知道了：这光要么是真的，要么是一场牢固和连贯得驱不散的幻觉的一部分；于是我放弃抵抗，登上指挥塔去找那发光的东西。它会不会当真是另一条潜艇，给出获救的可能？
 
 ===Original===
 

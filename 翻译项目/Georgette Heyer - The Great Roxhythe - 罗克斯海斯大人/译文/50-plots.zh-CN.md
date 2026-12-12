@@ -23,9 +23,6 @@ Roxhythe smiled.
 “由它去！眼下都好着呢。”
 
 “陛下，眼下固然无恙，可只要罗素勋爵、埃塞克斯勋爵同西德尼（Sydney）一日逍遥在外，祸端便要一日不停地酝酿。”
-
----
-
 ===Original===
 
 Charles waved his hand impatiently.
@@ -53,9 +50,6 @@ Charles waved his hand impatiently.
 “巧了，臣也腻透了，所以臣要设法做个了断。”
 
 “达维，你可真够玄乎的！莫不是在耍什么深藏不露的把戏？”
-
----
-
 ===Original===
 
 “I am amusing myself, Sir.”
@@ -79,9 +73,6 @@ Charles, lolling on a couch, stretched out his long legs, yawning.
 “陛下，肯听臣一言么？”
 
 查理歪在长榻上，伸出两条长腿，打着呵欠。
-
----
-
 ===Original===
 
 “Roxhythe, you have become as secret as the grave! What now?”
@@ -109,9 +100,6 @@ The sleepy eyes opened.
 “那些阴谋的线头，臣正一一收到自己手里。”
 
 “可你就一点儿也不肯告诉我？”
-
----
-
 ===Original===
 
 “Not yet, Sir. I must first enmesh my victims.”
@@ -139,9 +127,6 @@ Thus it came about that the King and his brother drove quietly past Mr. Rumbald
 “好吧，大卫。悉听尊便。”
 
 于是，便有了这样一幕：国王同他弟弟的马车，比约定之期早了两天，悄没声地驶过了霍兹登（Hoddesdon）朗博尔德（Rumbald）先生宅前。这位朗博尔德先生早同一个名叫古德纳夫（Goodenough）的并另外几路人约好，要伏到马车经过时将它截停、结果了车中之人的性命，这一来恼得理直气壮。他眼睁睁望着马车驶了过去，可宅中只他孤身一人，同党们要次日才到，单凭他一个，实在不敢动手。
-
----
-
 ===Original===
 
 Meanwhile, my Lord Roxhythe visited His Grace of Monmouth who was living in seclusion.
@@ -169,9 +154,6 @@ Monmouth drew him to a chair.
 “我先前一直在纽马克特，先生，未能早些过来。”
 
 蒙茅斯拉他到一张椅子跟前。
-
----
-
 ===Original===
 
 “Sit down, my lord! sit down! I think you know Mr. Ferguson?”
@@ -199,9 +181,6 @@ Roxhythe glanced round the room.
 罗克斯海斯环视室内。
 
 “怎么不见罗素勋爵？”
-
----
-
 ===Original===
 
 “He is away from town,” answered Grey, one of Monmouth’s staunchest adherents. “He works to raise the West Country.”
@@ -229,9 +208,6 @@ Mr. Trenchard, rough and ready, uplifted his voice.
 特伦查德先生（Mr. Trenchard）是个粗豪爽利的人物，当即扯开了嗓门。
 
 “他成不了事。汤顿（Taunton）那边，我一声招呼就能起事。”
-
----
-
 ===Original===
 
 Monmouth smiled.
@@ -259,9 +235,6 @@ Roxhythe bit back a smile.
 “咱们得有耐性，”蒙茅斯含含糊糊地说。
 
 “耐性济得什么事！等得越久，咱们失掉的越多！”
-
----
-
 ===Original===
 
 Someone argued this hotly. Others joined in.
@@ -289,9 +262,6 @@ Someone argued this hotly. Others joined in.
 “格雷勋爵说得对！”弗格森直起身子。“咱们必须直捣首脑！”
 
 “说得是，”西德尼先生插进来。“那位公爵得死。”
-
----
-
 ===Original===
 
 “How?” interposed Roxhythe. His soft voice easily made itself heard above the bickering at one end of the room.
@@ -319,9 +289,6 @@ Monmouth expostulated.
 “可以趁他从剧院出来，半路截住他。”
 
 蒙茅斯忙不迭地劝阻。
-
----
-
 ===Original===
 
 “Gentlemen, gentlemen! I’ll have no murder.”
@@ -349,9 +316,6 @@ Sydney shot him a warning glance. But Roxhythe was not attending; he was holding
 “咱们要的还不止那位公爵。”
 
 西德尼朝他掷去一记警示的眼色。可罗克斯海斯并未留意；他正同格雷勋爵懒洋洋地争辩着什么。
-
----
-
 ===Original===
 
 “I’m with you there. While the King lives we shall have trouble.”
@@ -379,9 +343,6 @@ Sydney frowned.
 “倘若蒙茅斯碍事……”他留了一个停顿。“你们看他这个人怎样？”说着把头微微一偏，朝罗克斯海斯那边示意。
 
 西德尼皱起眉头。
-
----
-
 ===Original===
 
 “Untrustworthy. Too secret. But His Grace is blind to it.”
@@ -409,9 +370,6 @@ Sydney frowned.
 “他能助咱们掀翻白厅的卫队。里头有个自己人，总是便宜的。”
 
 “话虽如此，他却不肯干的。杀了查理这一步，他打死也不会跨过去。”
-
----
-
 ===Original===
 
 “He need not know. He is agog for the Duke to be disposed of.”
@@ -439,9 +397,6 @@ Grey shrugged and said nothing. Armstrong glanced at Roxhythe.
 “诸位，近来有一桩阴谋正在酝酿，要趁国王陛下同约克公爵自纽马克特归途上加以谋害，这话已传到我耳中！”
 
 格雷耸耸肩，不置一词。阿姆斯特朗瞟了罗克斯海斯一眼。
-
----
-
 ===Original===
 
 “My lord, did this come within your ken?”
@@ -469,9 +424,6 @@ Monmouth shrugged peevishly.
 “殿下这话，莫不是暗示咱们中间有人预闻其事？”
 
 蒙茅斯怏怏地耸了耸肩。
-
----
-
 ===Original===
 
 “I know that Wildman was, so why not more of you? I will not countenance it!”
@@ -499,9 +451,6 @@ There was an uncomfortable silence.
 “那咱们怕是要干坐上好一阵子了！”特伦查德先生恶声恶气地说。“这般举棋不定，要把事业断送干净。”
 
 “我要是不曾失掉沙夫茨伯里就好了，”公爵哀哀地说。
-
----
-
 ===Original===
 
 “He acted the coward’s part! We were well rid of him!” snapped Trenchard.
@@ -529,9 +478,6 @@ There was an uncomfortable silence.
 “这一层我方才就看出来了，先生，”罗克斯海斯淡淡地说。“他可曾在过这儿？”
 
 “难得。”蒙茅斯沮丧了片刻。“不过我琢磨着，他心下是极向着咱们这边的，”他续道，语气明快了些。
-
----
-
 ===Original===
 
 Trenchard snorted.
@@ -559,9 +505,6 @@ Armstrong joined in.
 阿姆斯特朗也搅了进来。
 
 “西德尼，你这话侮辱人！咱们只有等，‘或许’自会变成‘一定’。”
-
----
-
 ===Original===
 
 “Ay!” Mr. Sydney sneered. “Next century!”
@@ -589,9 +532,6 @@ Sydney thumped the table.
 “再等下去，就要把一切都等垮了！哦，好啊，托马斯爵士！真是高见！”
 
 “你这是存心撩拨我么，先生？”阿姆斯特朗的手按上了剑柄。
-
----
-
 ===Original===
 
 “Gentlemen, gentlemen!” implored Monmouth. “I must beg you to be silent.”
@@ -619,9 +559,6 @@ Lord Grey arose.
 “西德尼先生，你太过分了！我是畏缩的人么？你的主张又蠢又欠思量！”
 
 “说给男子汉听的！”弗格森叫道。
-
----
-
 ===Original===
 
 “Ay, meant for men!” said Sydney. “All you and Sir Thomas do, Grey, is to counsel inaction! What good is there in that?”
@@ -649,9 +586,6 @@ Lord Grey arose.
 “西德尼先生侮辱了我，先生！”
 
 “西德尼说得半点不差！你们摇摆不定、迟疑不决，连出手一击的胆量都没有！”
-
----
-
 ===Original===
 
 “You had best guard your tongue, Mr. Ferguson!”
@@ -679,9 +613,6 @@ Roxhythe indicated a chair.
 “有劳。到此为止了。”那平静而倨傲的声音穿透了喧嚣。屋中霎时静了下来。众人的目光一齐转向蒙茅斯身旁那个颀长优雅的身影——他一手高高抬起。
 
 罗克斯海斯指了指一把椅子。
-
----
-
 ===Original===
 
 “Mr. Sydney, resume your seat.”
@@ -709,9 +640,6 @@ The cold voice grew yet more gentle.
 “西德尼先生？”
 
 “我——我受不了这种——口气——冲着我来……”西德尼先生满肚子火，坐下了。
-
----
-
 ===Original===
 
 Roxhythe turned to Grey.
@@ -739,9 +667,6 @@ The smile crept down to Roxhythe’s lips.
 “先生这是存心要惹我动怒么？”
 
 那笑意慢慢爬上了罗克斯海斯的唇边。
-
----
-
 ===Original===
 
 “You would do well to sit down, Mr. Ferguson,” said my lord softly.
@@ -768,10 +693,7 @@ Ferguson flung over to the window.
 
 “罗克斯海斯勋爵的忠诚，咱们又凭什么担保呢？”西德尼讥诮道。
 
-“谁侮辱罗克斯海斯，便是侮辱我！”蒙茅斯急了。*Mort de ma vie*！真要了我的命！咱们这是沦落到什么地步了？西德尼先生，你给我住口！
-
----
-
+“谁侮辱罗克斯海斯，便是侮辱我！”蒙茅斯急了。“*Mort de ma vie*！真要了我的命！咱们这是沦落到什么地步了？西德尼先生，你给我住口！”
 ===Original===
 
 “What advice has Roxhythe ever given?” answered Sydney, waxing hotter. “What has he done to help us?”
@@ -799,9 +721,6 @@ Mr. Sydney said nothing further. Roxhythe turned to Monmouth.
 “从未听说我干过这种事，”爵爷含笑。
 
 西德尼先生不再多话。罗克斯海斯转向蒙茅斯。
-
----
-
 ===Original===
 
 “Your Grace, I do counsel you to await Lord Russell his return. Be sure of your supporters; do nothing rashly. When the time comes, strike firm and true; above all, strike home. But do not endanger success by precipitous action. Permit me to take my leave.”
@@ -825,9 +744,6 @@ Roxhythe bowed and walked out.
 罗克斯海斯躬身一礼，走了出去。
 
 “我佩服罗克斯海斯，”格雷说。“他至少是有脑子的。”
-
----
-
 ===Original===
 
 Late that evening, Colonel Rumsey presented himself at Bevan House. He was taken to Roxhythe’s private room.
@@ -855,9 +771,6 @@ Rumsey chose the most uncomfortable chair in the room, and sat gingerly on the e
 “吵了，爵爷。他们为您是否忠诚争了起来。格雷袒护您；阿姆斯特朗自然认定您可靠。可西德尼和弗格森信不过您。”
 
 “这毫不打紧。我已摸到了足够的把柄，能把他们一个一个都送上绞架。”
-
----
-
 ===Original===
 
 Rumsey looked at him uneasily.
@@ -885,9 +798,6 @@ Rumsey twisted his fingers.
 “爵爷，揭发这桩阴谋的事，您自己去做吧！别叫我去！”
 
 “我可没有求你，”爵爷甜津津地说。
-
----
-
 ===Original===
 
 “You have me in a vice!” Rumsey flung out his hands.
@@ -915,9 +825,6 @@ Rumsey was white to the lips. Roxhythe fascinated him as a cat fascinates a mous
 “凡谋害圣躬之人，我决不施什么慈悲，”爵爷说。他的声音像冰；却是包着一团火的冰。“倘依着我的性子，就该把你吊起来——哼，再肢解成四块。不过，就当你听命的报酬，我把这条命发还给你——虽则它原本也不值几何。”
 
 伦姆西嘴唇都白了。罗克斯海斯慑住了他，一如猫慑住了老鼠。他的眼睛离不开那张倨傲的脸。
-
----
-
 ===Original===
 
 “My lord,” he stammered. “Have pity! To turn informer! I﻿—” He broke off hopelessly. Roxhythe was smiling. “I am afraid!” he cried desperately.
@@ -945,9 +852,6 @@ Rumsey passed his tongue between his dry lips.
 伦姆西用舌头润了润发干的嘴唇。
 
 “那我不抖搂呢？我听话呢？”
-
----
-
 ===Original===
 
 “Have I not said? I give you your life.”
@@ -975,9 +879,6 @@ Rumsey passed his tongue between his dry lips.
 “自然。”
 
 “你这——你这——魔鬼！”伦姆西几近歇斯底里。
-
----
-
 ===Original===
 
 “I should advise you to be more civil,” said Roxhythe. “I am not the man to be rude to.”

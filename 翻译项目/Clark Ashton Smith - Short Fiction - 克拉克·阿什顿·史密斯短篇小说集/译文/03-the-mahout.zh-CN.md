@@ -22,9 +22,10 @@ Hawley gave a second exclamation as he met the mahout’s gaze and stared at the
 “I could swear that I have seen that man before,” said Hawley, at his cousin’s interrogatory expression. “It was near Agra, about six years ago, when I was out riding one afternoon. My horse, a nervous, high-strung Waler, bolted at the sight of an umbrella which someone had left by the roadside. It was impossible to stop him, indeed, I had all I could to keep on. Suddenly, the Hindu we have just passed, or his double, stepped out into the road and grabbed the bridle. He was carried quite a distance, but managed to keep his grip, and the Waler finally condescended to stop. After receiving my thanks with a dignified depredation of the service he had done me, the Hindu disappeared, and I have not seen him since.”
 
 ===Chinese===
+
 与那象夫目光一接，霍利又惊呼一声，遂定睛将那人细细打量。那印度人投来一道深沉难测的目光，旋即别转头去，巨象继续前行。
 
-“我可以发誓，那人我从前必定见过。”见堂兄一脸探询之色，霍利说道，“那是大约六年以前、阿格拉近郊的事。某日午后我外出骑马，座下是一匹沃勒马（Waler），生性敏感、神经过敏、极易受惊，因瞧见路边有人遗落了一把阳伞，便受惊狂奔起来。那马根本勒之不住，说实话，我能不摔下马背已是拼尽全力了。忽然，方才我们擦身而过的那个印度人——要么便是一个与他生得一模一样的人——步出路面，一把攥住了马缰。他连拖带拽被带出去好一程，却死死抓住不放，那沃勒马总算肯屈尊停下脚步。听我道谢之时，他神态端重，将这一桩义举视若不足挂齿；其后便飘然而逝，自此我再未见过他。”
+“我可以发誓，那人我从前必定见过。”见堂兄一脸探询之色，霍利说道，“那是大约六年以前、阿格拉近郊的事。某日午后我外出骑马，座下是一匹沃勒马（Waler），生性敏感、神经紧绷、极易受惊，因瞧见路边有人遗落了一把阳伞，便受惊狂奔起来。那马根本勒之不住，说实话，我能不摔下马背已是拼尽全力了。忽然，方才我们擦身而过的那个印度人——要么便是一个与他生得一模一样的人——步出路面，一把攥住了马缰。他连拖带拽被带出去好一程，却死死抓住不放，那沃勒马总算肯屈尊停下脚步。听我道谢之时，他神态端重，将这一桩义举视若不足挂齿；其后便飘然而逝，自此我再未见过他。”
 
 ===Original===
 “It is scarcely probable, though, that this mahout is the same,” Hawhey resumed, after a pause. “My rescuer was dressed as a high-caste, and it is not conceivable that such a one would turn elephant driver.”
@@ -68,7 +69,8 @@ The scene in the jungle recurred to Hawley many times, probably because of the r
 At the time of Hawley’s visit, great preparations were being made for the marriage of the Maharaja of Jizapur, Krishna Singh, to the daughter of the neighboring sovereign. There was to be much feasting, firing of guns, and a gorgeous procession. All the Rajahs, Ranas, and Thakurs, etc., for a radius of at least hundred miles, were to be present. The spectacle, indeed, was one of the inducements that had drawn Hawley down into Central India.
 
 ===Chinese===
-霍利造访之时，正值吉扎普尔大君克里希纳·辛格（Krishna Singh）迎娶邻邦君主之女，盛大婚礼的筹备正紧锣密鼓地进行。届时将有连日的盛宴、隆隆的礼炮，以及一场穷极奢华的仪仗巡行。方圆百里之内的王公、拉纳、塔库尔诸般贵族，悉数将莅临与会。说起来，这番盛景，正是吸引霍利南下中印度的由头之一。
+
+霍利造访之时，正值吉扎普尔大君克里希纳·辛格（Krishna Singh）迎娶邻邦君主之女，盛大婚礼的筹备正紧锣密鼓地进行。届时将有连日的盛宴、隆隆的礼炮，以及一场穷极奢华的仪仗巡行。方圆百英里之内的王公、拉纳、塔库尔诸般贵族，悉数将莅临与会。说起来，这番盛景，正是吸引霍利南下中印度的由头之一。
 
 ===Original===
 After two weeks of unprecedented activity and excitement in the city of Jizapur, the great day came, with incessant thunder of guns from the Maharajab’s palace during all the forenoon, as the royalty of Central Indian arrived with its hordes of picturesque, tattered, dirty retainers and soldiery. Each king or dignitary was punctiliously saluted according to his rank, which in India is determined by the number of guns that may be fired in his honor.
@@ -106,7 +108,8 @@ Perhaps fifty yards separated the two when something happened to bring both proc
 As he reached with his trunk for the dummy seated on his back, so Raja reached into the howdah and grasped Krishna Singh about the waist. In an instant the astonished, terror-stricken Maharaja was dangling in midair where the elephant held him poised a moment. Then, in spite of the shouts, commands, and blows of his mahout, Raja began to swing Krishna Singh to and fro, slowly at first, but with a gradually increasing speed. It was like watching a gigantic pendulum. The fascinated crowd gazed in a sudden and tense silence for what seemed to them hours, though they were really only seconds, before the elephant, with a last vicious upward impetus of his helpless victim, reeased his hold. Krishna Singh soared skyward, a blot of gold and red against the intense, stark, blazing azure of the Indian sky. To the horror-stricken onlookers he seemed to hang there for hours, before he began to fall back from the height to which the giant elephant had tossed him as one would toss a tennis-ball. Hawley turned away, unable to look any longer, and in an instant heard the hollow, lifeless thud as the body struck the ground.
 
 ===Chinese===
-正如它曾以长鼻探向背上的草人那样，拉贾此番将长鼻探入象舆，一把攫住了克里希纳·辛格的腰身。刹那之间，那位惊骇欲绝、魂飞魄散的大君已被悬于半空，巨象将他定格在那里、悬了一瞬。而后，任凭那象夫怎样呼喝、下令、捶击，拉贾全然不理，开始将克里希纳·辛格来来回回地摆荡起来——起初徐缓，继而愈摆愈急。直如看着一具硕大无朋的钟摆。那群如着魔般的看客骤然陷入一种紧绷的死寂，凝目而视——于他们恍若数小时之久，实则不过数秒——直到巨象将他那无力挣扎的牺牲品作最后狠狠一向上一送，松开了长鼻。克里希纳·辛格被抛向九霄，在印度穹苍那浓烈、酷厉、如焚的湛蓝之中，化作一抹金红相间的色斑。在那群骇然失色的观者眼中，他仿佛就那样悬在天上、历历数小时之久，方才从巨象将他抛起的高度——恍若人抛网球一般抛起的高度——朝下跌落。霍利别过头去，再不忍卒睹，旋即便听见那沉闷、了无生气的“砰”然一声——身躯着地。
+
+正如它曾以长鼻探向背上的草人那样，拉贾此番将长鼻探入象舆，一把攫住了克里希纳·辛格的腰身。刹那之间，那位惊骇欲绝、魂飞魄散的大君已被悬于半空，巨象将他定格在那里、悬了一瞬。而后，任凭那象夫怎样呼喝、下令、捶击，拉贾全然不理，开始将克里希纳·辛格来来回回地摆荡起来——起初徐缓，继而愈摆愈急。直如看着一具硕大无朋的钟摆。那群如着魔般的看客骤然陷入一种紧绷的死寂，凝目而视——于他们恍若数小时之久，实则不过数秒——直到巨象将他那无力挣扎的牺牲品最后狠狠向上一送，松开了长鼻。克里希纳·辛格被抛向九霄，在印度穹苍那浓烈、酷厉、如焚的湛蓝之中，化作一抹金红相间的色斑。在那群骇然失色的观者眼中，他仿佛就那样悬在天上、历历数小时之久，方才从巨象将他抛起的高度——恍若人抛网球一般抛起的高度——朝下跌落。霍利别过头去，再不忍卒睹，旋即便听见那沉闷、了无生气的砰然一声——身躯着地。
 
 ===Original===
 The sound broke the spell of horror and amazement that had held the crowd, and a confused babble arose, interspersed with a few wails and cries. One sharp shriek came from the curtained howdah of the bride. The Maharaja’s body guard at once galloped forward and formed a ring about the body. The crowd, to whom the elephant had gone “musth,” or mad, began to retreat and disperse.

@@ -46,7 +46,7 @@ She came back a little after five, refreshed and soothed.
 Joanna was bitter. “Or next eternity? Sylvia, I wonder if I’m not a darn fool!” She walked upstairs trailing her long brown cape after her.
 
 ===Chinese===
-「没有电话，」西尔维娅告诉她，「倒是来了张便条。她有什么说的，小乔？」她走过来，从姐姐臂后探头看信。
+「没有电话，」西尔维娅告诉她，「倒是来了张便条。她有什么说的，小乔？」她走过来，从妹妹臂后探头看信。
 
 「万分抱歉，今晚不能见你了。」那位鼎鼎大名的名角（artiste）写道，「我有位老朋友多半要来，这个晚上必须给它空出来。不过我仍会设法安排你来访——恐怕赶不上这个月了，但二月里一定。」末了她照例缀上一句全无意义的「祝好」。
 

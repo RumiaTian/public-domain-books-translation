@@ -42,6 +42,7 @@ The monk and the nun forgot their beads,
 
 Monçada here concluded the tale of the Indian﻿—the victim of Melmoth’s passion, no less than of his destiny, both alike unhallowed and unutterable. And he announced his intention of disclosing to him the fates of the other victims, whose skeletons were preserved in the vault of the Jew Adonijah in Madrid. He added, that the circumstances relating to them, were of a character still darker and more awful than those he had recited, as they were the result of impressions made on masculine minds, without any excitement but that of looking into futurity. He mentioned, too, that the circumstances of his residence in the house of the Jew, his escape from it, and the reasons of his subsequent arrival in Ireland, were scarcely less extraordinary than anything he had hitherto related. Young Melmoth (whose name perhaps the reader has forgot), did “seriously incline” to the purpose of having his dangerous curiosity further gratified, nor was he perhaps altogether without the wild hope of seeing the original of that portrait he had destroyed, burst from the walls and take up the fearful tale himself.
 ===Chinese===
+
 丧钟洪亮鸣响，神父们虔诚诵祷，
 蜡烛通宵明亮燃烧，
 身为修士的儿子与身为修女的女儿，
@@ -61,7 +62,7 @@ Monçada here concluded the tale of the Indian﻿—the victim of Melmoth’s pa
 天上诸位圣徒无一遗漏，
 全被他们呼求来搭救自己！
 
-> 骚塞
+——骚塞
 
 蒙卡达讲到这里，便结束了那位印度少女的故事——她既沦为梅尔莫斯宿命的牺牲品，也同样沦为他情欲的牺牲品，而这两者皆同样渎神且难以言状。随即他又表示，自己打算把其余几名牺牲品的结局一并相告——他们的骸骨至今仍保存在马德里犹太人亚多尼雅的地窖里。他补充说，与那些人有关的遭遇甚至比方才讲过的还要阴暗可怖，因为那都是些在毫无旁骛、唯独渴求窥探未来的心境下烙印在男子心智上的惨事。他还提起，自己在那犹太人宅邸寄居的始末、如何从那里逃脱，以及后来缘何辗转来到爱尔兰，其离奇曲折程度亦绝不亚于此前讲过的任何一桩。年轻的梅尔莫斯（读者诸君兴许早已忘了他的名字）听得「兴致盎然、倾耳静听」，一心盼着进一步满足自己那危险的好奇心；兴许他心里还暗自抱着一线狂想，盼着自己亲手毁掉的那幅画像本尊真能破墙而出，亲自接过话头往下讲那可怕的故事。
 
@@ -120,11 +121,12 @@ They kept silence till the morning was dawning, and a faint light streamed throu
 
 “No one has ever exchanged destinies with Melmoth the Wanderer. *I have traversed the world in the search, and no one, to gain that world, would lose his own soul!*﻿—Not Stanton in his cell﻿—nor you, Monçada, in the prison of the Inquisition﻿—nor Walberg, who saw his children perishing with want﻿—nor﻿—another”﻿—
 ===Chinese===
-三人就这样一直沉默到黎明破晓，一丝微弱的晨光从紧闭的百叶窗缝里透了进来。这时漫游者抬起沉重的眼皮，定睛望向梅尔莫斯。「你的先祖回家了，」他说道，「他的漫游到头了！——世人关于我的种种传闻与笃信，于我如今已毫无干系。我宿命的秘密归我自己一人守着。哪怕恐惧所杜撰、轻信所深信的关于我的一切全是真的，归根结底又能怎样呢？无非是倘若我的罪孽超越了凡人，我的刑罚亦必超越凡人罢了。我在人世间固然是个令人闻风丧胆的恐怖之物，却从未加害于世人。除非本人自愿，否则无人能染指我的宿命——*而从来无人自愿*——除非亲身参与，否则无人会被卷入那可怖的刑罚。唯有我一人独受此罚。既然是我伸手摘食了禁树之果，我岂不已被逐出上帝的面前与乐园的疆域，永世放逐在荒芜与诅咒的世界里流浪了么？
 
-「世间盛传，我曾从灵魂的宿敌那里求得一段超越凡人寿限的存续——求得一种无阻无碍穿越万里空间、如思绪般瞬息抵达天涯海角的法力——能迎着狂风暴雨而毫无*指望*暴雷将我劈死，能穿透重重地牢，任何铁闩在我一触之下皆如麻絮般灰飞烟灭。人们又说，赐予我这般法力，是为了教我得以在苦命人走投无路的绝境中用获救与豁免的许诺去诱惑他们，条件便是让他们与我交换处境。倘若此言非虚，那它恰恰印证了那位我不敢直呼其圣名者亲口吐露、并得普天之下每一颗人心回响的一句真理：
+三人就这样一直沉默到黎明破晓，一丝微弱的晨光从紧闭的百叶窗缝里透了进来。这时漫游者抬起沉重的眼皮，定睛望向梅尔莫斯。「你的先祖回家了，」他说道，「他的漫游到头了！——世人关于我的种种传闻与笃信，于我如今已毫无干系。我宿命的秘密归我自己一人守着。哪怕恐惧所杜撰、轻信所深信的关于我的一切全是真的，归根结底又能怎样呢？无非是倘若我的罪孽超越了凡人，我的刑罚亦必超越凡人罢了。我在人世间固然是个令人闻风丧胆的恐怖之物，却从未加害于世人。除非本人自愿，否则无人能染指我的宿命——而从来无人自愿——除非亲身参与，否则无人会被卷入那可怖的刑罚。唯有我一人独受此罚。既然是我伸手摘食了禁树之果，我岂不已被逐出上帝的面前与乐园的疆域，永世放逐在荒芜与诅咒的世界里流浪了么？
 
-「世上从未有人与漫游者梅尔莫斯交换过宿命。*我踏遍寰宇苦苦寻觅，却无一人肯为了赚得全世界而赔上自己的灵魂！*——无论囚室里的斯坦顿——还是宗教裁判所大牢里的你，蒙卡达——还是眼睁睁看着儿女饿死的沃尔伯格——还是——另一个人」——
+「世间盛传，我曾从灵魂的宿敌那里求得一段超越凡人寿限的存续——求得一种无阻无碍穿越万里空间、如思绪般瞬息抵达天涯海角的法力——能迎着狂风暴雨而毫无指望暴雷将我劈死，能穿透重重地牢，任何铁闩在我一触之下皆如麻絮般灰飞烟灭。人们又说，赐予我这般法力，是为了教我得以在苦命人走投无路的绝境中用获救与豁免的许诺去诱惑他们，条件便是让他们与我交换处境。倘若此言非虚，那它恰恰印证了那位我不敢直呼其圣名者亲口吐露、并得普天之下每一颗人心回响的一句真理：
+
+「世上从未有人与漫游者梅尔莫斯交换过宿命。我踏遍寰宇苦苦寻觅，却无一人肯为了赚得全世界而赔上自己的灵魂！——无论囚室里的斯坦顿——还是宗教裁判所大牢里的你，蒙卡达——还是眼睁睁看着儿女饿死的沃尔伯格——还是——另一个人」——
 
 ===Original===
 He paused, and though on the verge of his dark and doubtful voyage, he seemed to cast one look of bitter and retrospective anguish on the receding shore of life, and see, through the mists of memory, one form that stood there to bid him farewell. He rose﻿—“Let me, if possible, obtain an hour’s repose. Aye, repose﻿—sleep!” he repeated, answering the silent astonishment of his hearers’ looks, “my existence is still human!”﻿—and a ghastly and derisive smile wandered over his features for the last time, as he spoke. How often had that smile frozen the blood of his victims! Melmoth and Monçada quitted the apartment; and the Wanderer, sinking back in his chair, slept profoundly. He slept, but what were the visions of his last earthly slumber?

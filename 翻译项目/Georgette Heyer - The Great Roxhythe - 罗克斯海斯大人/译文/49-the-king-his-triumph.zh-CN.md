@@ -23,9 +23,6 @@ Unaccustomed tears came to her eyes.
 “我亲爱的。……”
 
 她眼里涌起了少有的泪水。
-
----
-
 ===Original===
 
 “They won’t let him die! Oh, they cannot!”
@@ -45,9 +42,6 @@ Lady Frances pulled her hands away.
 弗朗西丝夫人把手抽了回去。
 
 “太可怕了！太狠心了！他压根儿就没动过——谋逆的念头！他人那么好——那么——”她说不下去了。
-
----
-
 ===Original===
 
 Montgomery watched her pitifully.
@@ -67,9 +61,6 @@ Montgomery watched her pitifully.
 “他们总不能当真相信——他犯了——这等骇人的罪名！”
 
 “他们并不信。可民情汹汹，势不可当。那位勋爵申辩得极好，却是无济于事。法官们佯装信了塔伯维尔（Tuberville）的谎言。塔伯维尔起誓说，斯塔福德（Stafford）五年前曾雇他行刺国王。”
-
----
-
 ===Original===
 
 Lady Frances tried to check her tears.
@@ -89,9 +80,6 @@ She twisted her hands.
 “我亲爱的，除了自私自利，国王身上的东西我早就一概不指望了。”
 
 她绞着双手。
-
----
-
 ===Original===
 
 “It is death?”
@@ -111,9 +99,6 @@ She shuddered.
 她浑身一颤。
 
 “他——那么大的年纪了！他们总不会——把他绞死——而且——哦，太可怕了！”
-
----
-
 ===Original===
 
 “It is believed that the King will refuse his consent to that. We can only hope for decapitation.”
@@ -133,9 +118,6 @@ Lady Frances turned away, biting her lip.
 “我跟他再熟不过！爸爸——是他——最亲厚的朋友之一。我——哦，这英格兰满地都是狠心——和下作！”
 
 “咱们当真是落到好田地了，”蒙哥马利叹道。“这等明摆着的谎言竟这样囫囵吞下，我从没听说过。整桩事都丢尽了脸面。国王在场，朴茨茅斯公爵夫人也在场。依我看，殿下原本大可以举止更体面些。”
-
----
-
 ===Original===
 
 “I daresay.” Lady Frances picked up Christopher’s letter. Her voice still trembled.
@@ -155,9 +137,6 @@ Lady Frances turned away, biting her lip.
 “趁这摊乱子还没闹到不可收拾他就走了，我倒觉得庆幸，”蒙哥马利道。“不知罗克斯海斯在这上头扮的什么角色？”
 
 “我宁可——不知道，”他的夫人道。
-
----
-
 ===Original===
 
 Bit by bit Shaftesbury’s adherents fell away from him. Roxhythe still ostensibly helped on his cause, but the Earl neither trusted nor mistrusted him. He believed that Roxhythe wanted the Exclusion but he knew that he had intrigued with the Orangist faction. The Cause was practically hopeless now, for the execution of Stafford had somewhat appalled the mob. Monmouth still blazed through England, and James clamoured for his arrest. It was Roxhythe who counselled the King to hold his hand.
@@ -173,9 +152,6 @@ Then came the Exclusion Bill again, and the King moved at last.
 沙夫茨伯里窥出民情渐趋平复，便想重煽天主教阴谋的恐怖。罗克斯海斯撺掇他放手去干，心里明白这么一来，会有更多的议员归向王权。
 
 排斥法案卷土重来，国王终于出手了。
-
----
-
 ===Original===
 
 “David,” he said, “I shall now prorogue Parliament.”
@@ -200,12 +176,9 @@ Then came the Exclusion Bill again, and the King moved at last.
 
 “琢磨陛下的态度。陛下不肯听蒙茅斯那套主张，他们为此称颂您。他们从中看出您对令弟的一片公心。”
 
-“您怎么知道的，大卫？凭我的灵魂起誓，您真是高妙绝伦！”
+“你怎么知道的，大卫？凭我的灵魂起誓，你真是高妙绝伦！”
 
 “千真万确。这几个月臣经手的事，比臣原以为一辈子能经手的还要多。臣还是酒肆和民众集会的常客呢。顶顶有趣。”
-
----
-
 ===Original===
 
 “No one suspects you?”
@@ -218,16 +191,13 @@ Then came the Exclusion Bill again, and the King moved at last.
 
 ===Chinese===
 
-“没人疑心您？”
+“没人疑心你？”
 
 “恰恰相反，人人都在疑心臣。桑德兰猜到臣把他的两面手法密告了陛下；哈利法克斯再不肯同臣往来；埃塞克斯警告沙夫茨伯里，叫他不许跟臣沾手。臣的日子差不多到头了，可臣知道的已尽够。沙夫茨伯里的败亡指日可待，余下的只消一网收尽便是。只有一个人还信臣。”
 
 “是谁？”
 
 “蒙茅斯。”
-
----
-
 ===Original===
 
 The King recoiled a little.
@@ -247,9 +217,6 @@ The King recoiled a little.
 “正是，陛下。不过借着他，臣才好捉住其余那些人。”
 
 “我——不能——相信他是存心跟我作对！”
-
----
-
 ===Original===
 
 Roxhythe looked down at his hands for a moment.
@@ -269,9 +236,6 @@ Roxhythe looked down at his hands for a moment.
 “你说这话是宽我的心，”查理答道。“大卫，我不瞒你，单是这一桩，比旁的什么都更伤我。”
 
 “臣再说一遍，陛下：他性子软。又太年轻。”
-
----
-
 ===Original===
 
 “Yes,” assented Charles. “He is young, of course.﻿ ﻿…” He sighed. “Well, David, repinings will not help me. I am minded to appeal to the nation.”
@@ -287,9 +251,6 @@ Roxhythe looked down at his hands for a moment.
 “一纸宣言。……嗯，臣想国民会支持您。”
 
 “我也这么想，”国王点头道，神色开朗了些。
-
----
-
 ===Original===
 
 He was right. The Declaration was the one thing needed to seal the change in the people’s temper. The country was plunged into a sea of loyalty, and Shaftesbury, almost despairing, withdrew to his house in Aldersgate Street, where he proceeded to gather round him certain citizens of London who, he boasted, would rise at a moment’s notice.
@@ -309,9 +270,6 @@ When William at length left England he had extracted a promise from the King tha
 威廉仍旧神神秘秘，可他舅父猜得出他的意图。他要拉英格兰同他结盟对抗法兰西。他要查理召开一届新议会。逗留伦敦期间，他频频造访蒙茅斯公爵及其党众。查理闻此扬了扬眉，向罗克斯海斯坦言，若能偷觑一眼这外甥的心思，他情愿出大价钱。
 
 待到威廉终于离开英格兰，他已从国王那里讨得一句许诺：倘若路易再度进犯低地国家（the Low Countries），便召开新议会。
-
----
-
 ===Original===
 
 “Sir,” said Bentinck. “Does Your Highness trust His Majesty at last?”
@@ -331,9 +289,6 @@ When William at length left England he had extracted a promise from the King tha
 “陛下，”罗克斯海斯道，“路易那边怎么说？”
 
 “我亲爱的大卫，”查理答道，“莫非我是傻子？巴里永先生那边，我已安抚停当。路易打算攻打卢森堡（Luxembourg）。”
-
----
-
 ===Original===
 
 “Ah! And you?”
@@ -353,9 +308,6 @@ When William at length left England he had extracted a promise from the King tha
 “明白了，”罗克斯海斯道。“价钱出到哪个数儿？”
 
 “他小气得很。区区一百万里弗尔（livres）罢了，”查理叹道。“我得再把詹姆斯召回来了。他在苏格兰闹得未免有些过头了。”
-
----
-
 ===Original===
 
 Meanwhile Roxhythe was sowing hesitancy in Monmouth’s mind. The Young Duke was planning a rising all over the country, but Roxhythe, by some miraculous means or other, kept him uncertain, not daring to move boldly in any one direction, ever procrastinating, and ploughing through what seemed to him a bog of insurmountable difficulties.
@@ -371,9 +323,6 @@ He was suffering from an internal disease, and that, coupled with the many worri
 沙夫茨伯里早已绝望，又怕叫公爵那颗摇摆不定的心给出卖，发觉自己手底下那班英勇的伦敦市民委实指望不上，遂心气溃败，撂下了这场挣扎。他有理由相信自己会再度被捕，而且这一次，不会再放出来。他惧怕罗克斯海斯，虽则手里并无这位爵爷两面三刀的凭据。肉身已病，心气更病，他匆匆离了伦敦，于 1682 年 11 月中旬抵达荷兰。
 
 他身患内症，加之重重忧思缠头，催速了他的死期。抵阿姆斯特丹不过数周，他便死了，心碎神伤，自知一败涂地。
-
----
-
 ===Original===
 
 “So I win,” remarked the King.

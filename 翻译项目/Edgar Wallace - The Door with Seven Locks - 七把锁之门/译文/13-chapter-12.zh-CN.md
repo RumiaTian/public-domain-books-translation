@@ -287,7 +287,7 @@ He covered his face with his hand, trying to concentrate his thoughts.
 
 “Have you ever seen this wandering Selford?”
 ===Chinese===
-塞尔福德勋爵不在期间，宅子交给一个看管人照管。哈夫洛克先生告诉我，咱们这位亲眷恨透了那地方，若不是产业限定继承，他早把它卖掉了。
+“塞尔福德勋爵不在期间，宅子交给一个看管人照管。哈夫洛克先生告诉我，咱们这位亲眷恨透了那地方，若不是产业限定继承，他早把它卖掉了。”
 
 他用手掩住脸，竭力收拢自己的思绪。
 

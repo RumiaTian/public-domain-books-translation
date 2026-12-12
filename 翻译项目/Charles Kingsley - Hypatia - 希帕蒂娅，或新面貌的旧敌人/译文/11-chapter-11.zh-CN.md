@@ -58,9 +58,10 @@ Pambo laid his hand again tenderly on the weeper's shoulder.
 "Why then am I tormented by these nightly visions?"
 
 ===Chinese===
+
 「我两样都没有，庞波。」
 
-「这你可别太肯定。你之所以追悔过去，岂不正是因为你仍然倚仗着自己——那过去向你显明，你并不是你所乐于引以自矝的那个样子么？」
+「这你可别太肯定。你之所以追悔过去，岂不正是因为你仍然倚仗着自己——那过去向你显明，你并不是你所乐于引以自矜的那个样子么？」
 
 「庞波，我的朋友，」阿尔塞尼乌斯（Arsenius）肃然说道，「我愿把一切都告诉你。我的罪还没有过去；因为我的学生霍诺留（Honorius）还活着，罗马的软弱与苦难也便活在他里面。我的罪已经过去？若已经过去，为何我夜复一夜地看见那一队控诉的鬼魂在我眼前升起——阵亡者的亡灵、寡妇与孤儿、落在蛮族手中惨叫的献身于主的童女——他们站在我床边呼喊：『你若尽了你的本分，我们何至于此！上帝交托给你的那皇家的重任，如今安在？』……」老人把脸埋进双手之间，痛哭失声。
 
@@ -122,6 +123,7 @@ Arsenius looked up at him inquiringly. Pambo smiled.
 As he spoke, a long arrow of level light flashed down the gorge from crag to crag, awakening every crack and slab to vividness and life. The great crimson sun rose swiftly through the dim night-mist of the desert, and as he poured his glory down the glen, the haze rose in threads and plumes, and vanished, leaving the stream to sparkle round the rocks, like the living, twinkling eye of the whole scene. Swallows flashed by hundreds out of the cliffs, and began their air-dance for the day; the jerboa hopped stealthily homeward on his stilts from his stolen meal in the monastery garden; the brown sand-lizards underneath the stones opened one eyelid each, and having satisfied themselves that it was day, dragged their bloated bodies and whip-like tails out into the most burning patch of gravel which they could find, and nestling together as a further protection against cold, fell fast asleep again; the buzzard, who considered himself lord of the valley, awoke with a long querulous bark, and rising aloft in two or three vast rings, to stretch himself after his night's sleep, hung motionless, watching every lark which chirruped on the cliffs; while from the far-off Nile below, the awakening croak of pelicans, the clang of geese, the whistle of the godwit and curlew, came ringing up the windings of the glen; and last of all the voices of the monks rose chanting a morning hymn to some wild Eastern air; and a new day had begun in Seetis, like those which went before, and those which were to follow after, week after week, year after year, of toil and prayer as quiet as its sleep.
 
 ===Chinese===
+
 「你又是怎么看出那人落到这步田地的呢？」
 
 「我看他成了一个越来越有学问的神学家，对正统的字句越来越热心；却越来越少爱心、少怜悯——越来越少信靠上帝，对自己对弟兄也少有盼望的念头——直到他似乎已用那只能滋生纷争的争辩，把自己整个灵魂都搅得晦暗了，全然忘记了那一本书里所写的信息，而蒙福的圣安东尼只消有那一本书便已心满意足。」
@@ -130,7 +132,7 @@ As he spoke, a long arrow of level light flashed down the gorge from crag to cra
 
 「看哪，」老院长伸手指着东方的沙漠说，「你自己像智者一样判断罢！」
 
-正说着，一道长长的、平射的光箭从崖到崖闪过峡谷，把每一道裂缝、每一块石板都唤醒得鲜亮生动起来。那一轮硕大的殷红太阳，迅速穿透沙漠上朦胧的夜雾升起；当它把荣耀倾泻进峡谷时，薄霭化作一丝一缕、如羽如缕地升起、消散，留下溪水在岩石间闪烁，像整个景象那只活生生、亮晶晶的眼睛。成百上千只燕子从崖壁间闪射而出，开始它们一日里的空中舞蹈；跳鼠踩着高跷般的长腿，从修院园子里偷吃饱了，蹑手蹑脚地往家跳；石头底下褐色的沙蜥各睁开一只眼皮，确信了果真是白天，便拖着它们鼓胀的身子与鞭子似的长尾，爬出来找一块最烫的碎石地，再挤作一团进一步御寒，复又沉沉睡去；自命为这山谷之主的鹞子，发出一声长长的、抱怨似的叫声醒来，在空中绕着两三个硕大的圆圈升上去，把睡了一夜的筋骨伸一伸，便悬在那里一动不动，监视着崖上每一只啁啾的云雀；而下方远处尼罗河（Nile）上，鹈鹕初醒的嘎嘎声、雁群的鸣叫、塍鹬与杓鹬的啭啼，顺着峡谷的蜿蜒一路响上来；末了是修士们的声音，和着某支粗犷的东方调子，唱起晨歌升了上来；塞提斯（Seetis）新的一日便这样开始了，一如它之前的日子，一如它之后还将继续的日子，一周接一周，一年接一年，劳作与祈祷都和它的睡眠一般安静。
+正说着，一道长长的、平射的光箭从崖到崖闪过峡谷，把每一道裂缝、每一块石板都唤醒得鲜亮生动起来。那一轮硕大的殷红太阳，迅速穿透沙漠上朦胧的夜雾升起；当它把荣耀倾泻进峡谷时，薄霭化作一丝一缕、如羽如缕地升起、消散，留下溪水在岩石间闪烁，像整个景象那只活生生、亮晶晶的眼睛。成百上千只燕子从崖壁间闪射而出，开始它们一日里的空中舞蹈；跳鼠踩着高跷般的长腿，从修院园子里偷吃饱了，蹑手蹑脚地往家跳；石头底下褐色的沙蜥各睁开一只眼皮，确信了果真是白天，便拖着它们鼓胀的身子与鞭子似的长尾，爬出来找一块最烫的碎石地，再挤作一团进一步御寒，复又沉沉睡去；自命为这山谷之主的鹞子，发出一声长长的、抱怨似的叫声醒来，在空中绕着两三个硕大的圆圈升上去，把睡了一夜的筋骨伸一伸，便悬在那里一动不动，监视着崖上每一只啁啾的云雀；而下方远处尼罗河（Nile）上，鹈鹕初醒的嘎嘎声、雁群的鸣叫、塍鹬与杓鹬的啭啼，顺着峡谷的蜿蜒一路响上来；末了是修士们的声音，和着某支粗犷的东方调子，唱起晨歌升了上来；塞提斯（Scetis）新的一日便这样开始了，一如它之前的日子，一如它之后还将继续的日子，一周接一周，一年接一年，劳作与祈祷都和它的睡眠一般安静。
 
 ===Original===
 "What does that teach thee, Aufugus, my friend?"
@@ -152,7 +154,8 @@ Arsenius was silent.
 "I may speak as a philosopher, or as a heathen, for aught I know: yet it seems to me that, as they say, the half loaf is better than none; that the wise man will make the best of what he has, and throw away no lesson because the book is somewhat torn and soiled. The earth teaches me thus far already. Shall I shut my eyes to those invisible things of God which are clearly manifested by the things which are made, because some day they will be more clearly manifested than now? But as for more abstraction, are we so worldly here in Scetis?"
 
 ===Chinese===
-「你说这话，倒更像一个哲学家，而不像一个悔罪的天主教徒。至于我，我觉得自己反倒要更多地、而不是更少地向内看。比我在此地所能达到的更深一层的自省、更彻底的与世隔绝，才是我所渴慕的。我渴求——宽恕我，我的朋友——我一日比一日更渴求那独居的生活。这地已因人的罪受了咒诅：在我看来，我们越少看见它越好。」
+
+「你说这话，倒更像一个哲学家，而不像一个悔罪的大公教会信徒。至于我，我觉得自己反倒要更多地、而不是更少地向内看。比我在此地所能达到的更深一层的自省、更彻底的与世隔绝，才是我所渴慕的。我渴求——宽恕我，我的朋友——我一日比一日更渴求那独居的生活。这地已因人的罪受了咒诅：在我看来，我们越少看见它越好。」
 
 「我也许像个哲学家，或者像个异教徒（heathen）说话，也未可知：可在我看来，正如俗话所说，半块面包总比没有强；智者总能把自己所有的加以善用，不会因为书页有些破损污渍，就把一整本书的教益都抛弃。这地到目前为止，已给了我这样的教益。难道因为那些上帝无形之事，有朝一日要比现在显明得更清楚，我就要闭上眼，不去看那些由受造之物已经清楚显明了的么？至于更要与世隔绝——我们在塞提斯此地，果真那么沾染世俗么？」
 
@@ -368,6 +371,7 @@ The two old men looked at each other with blank and horror-stricken faces.
 "Oh, my friends, my friends," cried Arsenius, "why revile each other without cause? I, I only am to blame. I advised you, Pambo!—I sent him—I ought to have known—what was I doing, old worldling that I am, to thrust the poor innocent forth into the temptations of Babylon? This comes of all my schemings and my plottings! And now his blood will be on my head—as if I had not sins enough to bear already, I must go and add this over and above all, to sell my own Joseph, the son of my old age, to the Midianites! Here, I will go with you—now—at once—I will not rest till I find hint, clasp his knees till he pities my gray hairs! Let Heraclian and Orestes go their way for aught I care—I will find him, I say. O Absalom, my son! would to God I had died for thee, my son! my son!"
 
 ===Chinese===
+
 「你说的是哪一位？」
 
 「菲拉蒙（Philammon），我们那属灵的儿子啊，三个月前我们把他送到你那里去的，」庞波说。「到这时候，想必已飞黄腾达了罢？」
@@ -386,4 +390,4 @@ The two old men looked at each other with blank and horror-stricken faces.
 
 「是了，」彼得霍地起身，怒冲冲地说，「这便是世俗的公道了！怪我，怪宗主教，怪这个怪那个，独独不怪那罪人。仿佛一颗滚烫的脑袋、一颗更滚烫的心，还不足以解释这一切似的！仿佛从前从来不曾有过年轻傻瓜被一张姣好的面孔所蛊惑似的！」
 
-「噢，我的朋友们，我的朋友们，」阿尔塞尼乌斯喊道，「何必平白无故地彼此相骂呢？我，只有我才是该受责备的。是我给你出主意的，庞波！——是我送他去的——我早该如何道——我这个老于世故的人，到底在做什么，竟把那可怜的清白少年，推进巴比伦（Babylon）的种种试探里去？这便是我一切筹谋、一切算计的下场！如今他的血要归到我头上了——仿佛我本来要担的罪还不够多似的，我又非得在这之上再加一桩，亲手把我自己的约瑟——我老来所得的儿子——卖给米甸人（Midianites）不可！来，我这就随你们去——此刻——马上——找不到他我绝不歇息，我要抱住他的膝盖，直到他可怜我这一头白发！赫拉克利安也好，俄瑞斯忒斯也好，随他们去罢，我全不在乎——我说，我要找到他。噢，押沙龙（Absalom），我的儿啊！恨不得我替你死了，我的儿啊！我的儿啊！」
+「噢，我的朋友们，我的朋友们，」阿尔塞尼乌斯喊道，「何必平白无故地彼此相骂呢？我，只有我才是该受责备的。是我给你出主意的，庞波！——是我送他去的——我早该知道——我这个老于世故的人，到底在做什么，竟把那可怜的清白少年，推进巴比伦（Babylon）的种种试探里去？这便是我一切筹谋、一切算计的下场！如今他的血要归到我头上了——仿佛我本来要担的罪还不够多似的，我又非得在这之上再加一桩，亲手把我自己的约瑟——我老来所得的儿子——卖给米甸人（Midianites）不可！来，我这就随你们去——此刻——马上——找不到他我绝不歇息，我要抱住他的膝盖，直到他可怜我这一头白发！赫拉克利安也好，俄瑞斯忒斯也好，随他们去罢，我全不在乎——我说，我要找到他。噢，押沙龙（Absalom），我的儿啊！恨不得我替你死了，我的儿啊！我的儿啊！」

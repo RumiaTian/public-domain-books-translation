@@ -1,4 +1,4 @@
-## II Arrival of a Large Gentleman / II 大个子绅士驾到
+## II Arrival of a Large Gentleman / II 大块头绅士驾到
 
 ===Original===
 Brother and sister went back into the coffee-room. As they entered by one door a little figure tiptoed in at the other, and stood poised on one toe as if for flight. “Has he gone?” breathed Miss Letitia.
@@ -152,9 +152,10 @@ Mr. Merriot stood by her chair, and took snuff. The door opened to admit a larg
 
 “Oh, are you jealous?” he retorted.
 ===Chinese===
+
 梅里奥特小姐朝她哥哥抛去一个滑稽的眼色。「这下您的愿望可算成真了，孩子。咱们个个都等得心急呢，莱蒂。」
 
-梅里奥特先生站在她椅子旁边，嗅了一撮鼻烟。房门开了，进来一位大个子绅士，步态极为从容。
+梅里奥特先生站在她椅子旁边，嗅了一撮鼻烟。房门开了，进来一位大块头绅士，步态极为从容。
 
 「老天，好一尊庞然大物！」梅里奥特小姐说，这话只说给她哥哥的耳朵听。
 
@@ -167,11 +168,12 @@ The large gentleman paused on the threshold and put up his quizzing-glass, throu
 
 “La, my dear, how can you say so?” marvelled Miss Merriot, seeing the large gentleman’s grey eyes calm and bored. She rose with an air, and swept a curtsey. The gentleman must not be allowed to dominate the room thus. It seemed he had the way of it. “Make your leg, child,” she threw over her shoulder at Peter. “We are under observation.”
 ===Chinese===
-大个子绅士在门槛上站定，举起单片眼镜，透过镜片不动声色地把房间环视了一遍。他确实是个大块头绅士，肩膀魁伟，一条腿也漂亮。他往屋里一站，简直要把整个房间都占满了；他分明自有一股威仪，也自有一种气性。他戴一顶素棕色的系带假发，帽子挟在腋下，大衣褶缝间露出半截剑柄，手里则拄着一根手杖。
+
+大块头绅士在门槛上站定，举起单片眼镜，透过镜片不动声色地把房间环视了一遍。他确实是个大块头绅士，肩膀魁伟，一条腿也漂亮。他往屋里一站，简直要把整个房间都占满了；他分明自有一股威仪，也自有一种气性。他戴一顶素棕色的系带假发，帽子挟在腋下，大衣褶缝间露出半截剑柄，手里则拄着一根手杖。
 
 「这位绅士像是动气了。」梅里奥特先生喃喃道，眼睛瞧着来客嘴角和方正下颌上的那几道纹路。
 
-「嗳呀，亲爱的，你怎么能这么说？」梅里奥特小姐惊叹道，她分明看见大个子绅士那双灰眼睛又平静又倦怠。她仪态万方地起身，深深行了一个屈膝礼。总不能任由这位绅士这般镇住全场吧。他瞧上去还真有这份本事。「行个礼吧，孩子。」她扭头朝彼得抛下一句，「人家正打量着咱们呢。」
+「嗳呀，亲爱的，你怎么能这么说？」梅里奥特小姐惊叹道，她分明看见大块头绅士那双灰眼睛又平静又倦怠。她仪态万方地起身，深深行了一个屈膝礼。总不能任由这位绅士这般镇住全场吧。他瞧上去还真有这份本事。「行个礼吧，孩子。」她扭头朝彼得抛下一句，「人家正打量着咱们呢。」
 
 ===Original===
 The sternness about Sir Anthony’s mouth vanished. He smiled and showed a row of very even white teeth. He bowed with easy grace. “Madam, your most obedient! Sir, yours!”
@@ -220,9 +222,10 @@ Mr. Merriot looked down at his sister something quizzically. “My dear, I ecli
 
 Mr. Merriot looked meditatively at that square handsome face. “I wonder why?” he said, for he knew his John.
 ===Chinese===
+
 格雷森小姐忘了端矜持。「托尼，那可太精彩了！他的剑转眼间就出了鞘，我还当他要把那个讨厌的马卡姆扎个透心凉呢，可就在刺激得没法形容的当口，剑尖仿佛一道闪光向上撩起，剑柄正正磕在马卡姆的下巴上。」她攥起一只小拳头，朝自己俏丽的下巴比划了一下。「他像块石头似的直挺挺栽了下去。」她煞有介事地收了尾。她的目光落到炉边的梅里奥特小姐身上。「梅里奥特小姐也出色极了，托尼，她还假装晕倒在马卡姆怀里呢。」
 
-梅里奥特先生颇为揶揄地低头看了看自己的妹妹。「亲爱的，我把你比下去啦。」他喃喃道。他又转向安东尼爵士。「我们就这样悼念那位去了的求婚人。对了，你在哪儿找到我家约翰（John）的？」他开始斟酒，把其中一杯递给大个子绅士。
+梅里奥特先生颇为揶揄地低头看了看自己的妹妹。「亲爱的，我把你比下去啦。」他喃喃道。他又转向安东尼爵士。「我们就这样悼念那位去了的求婚人。对了，你在哪儿找到我家约翰（John）的？」他开始斟酒，把其中一杯递给大块头绅士。
 
 「在斯蒂尔顿（Stilton）。」安东尼爵士答道，「就在我见到我那位朋友马卡姆先生之前。他正忙着把一辆马车和几匹马藏起来，那——呃——引起了我的疑心。我略加劝诱，他便向我吐露了实情。」
 
@@ -239,9 +242,10 @@ There came a laugh from Miss Merriot. “I begin to have a kindness for the larg
 
 “I am almost persuaded that he did,” said Sir Anthony.
 ===Chinese===
+
 一个格外动人的笑意在安东尼爵士脸上一掠而过。「想必是拜我风度的魅力所赐，先生。」他说。
 
-梅里奥特小姐发出一阵笑。「我开始对这位大个子绅士生出好感来了。」她对满屋子的人说道，「这么说，您还见到了那位亲爱透顶的马卡姆先生喽，先生？」
+梅里奥特小姐发出一阵笑。「我开始对这位大块头绅士生出好感来了。」她对满屋子的人说道，「这么说，您还见到了那位亲爱透顶的马卡姆先生喽，先生？」
 
 「算不上，小姐。我倒情愿说，我是看见那位亲爱透顶的马卡姆先生裹在一团——泥浆里，从我身边一掠而过的。」
 
@@ -258,11 +262,12 @@ Miss Merriot looked at Miss Grayson. “Why, child, I like the large gentleman, 
 
 “So far I have not had the time, madam, but I have reason to hope the landlord is preparing dinner for me at this moment.”
 ===Chinese===
+
 「那依我看，他是不打算回来喽？」梅里奥特小姐心照不宣地挑起一道眉。
 
 「我看是不会回来了，小姐。」安东尼爵士心平气和地说。
 
-梅里奥特小姐看向格雷森小姐。「嗳，孩子，说真的，我喜欢上这位大个子绅士了。」她说，「请问，先生，您用晚饭了吗？」
+梅里奥特小姐看向格雷森小姐。「嗳，孩子，说真的，我喜欢上这位大块头绅士了。」她说，「请问，先生，您用晚饭了吗？」
 
 「到眼下还没腾出工夫呢，小姐，不过我有理由指望，店主这会儿正在替我备晚饭。」
 

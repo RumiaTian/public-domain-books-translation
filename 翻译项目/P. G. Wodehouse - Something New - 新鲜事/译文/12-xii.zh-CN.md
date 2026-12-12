@@ -10,7 +10,8 @@ The Earl of Emsworth sat by the sick bed and regarded the Honorable Freddie almo
 “I have been thinking it over, my boy, and perhaps I have been a little hard on you. When your ankle is better I have decided to renew your allowance; and you may return to London, as you do not seem happy in the country. Though how any reasonable being can prefer﻿—”
 
 ===Chinese===
-埃姆斯沃思伯爵坐在病床边，望着尊贵的弗雷迪，目光几乎称得上温柔。
+
+埃姆斯沃思伯爵坐在病床边，望着弗雷迪少爷，目光几乎称得上温柔。
 
 「我怕是，弗雷迪，我亲爱的孩子，这一回叫你受了大大的惊吓。」
 
@@ -26,7 +27,8 @@ The Honorable Freddie started, popeyed, to a sitting posture.
 His father nodded.
 
 ===Chinese===
-尊贵的弗雷迪一惊，眼珠子瞪得溜圆，一骨碌坐起身来。
+
+弗雷迪少爷一惊，眼珠子瞪得溜圆，一骨碌坐起身来。
 
 「我的老天！真格的？」
 
@@ -42,10 +44,11 @@ He eyed his offspring wistfully.
 “Gov’nor,” said the Honorable Freddie firmly, “I’ll have a jolly good stab at it!”
 
 ===Chinese===
+
 「我说，老爸，你可真是个头等的大好人！真真是，你知道！你对乡下那份心思，我全明白——那些可爱的老鸟儿啊、老树啊，还有把那些该死的鼻涕虫从小天竺葵上撵下去啊，诸如此类；可不知怎么，这一套始终就没照样打动过我。大概我天生就是这路料。我喜欢柏油大街、人堆儿、躲出租汽车、上俱乐部会老兄们，再顺脚溜进帝国剧场（the Empire）耗上半个钟头，等等等等。还有，领零用钱这事，有那么股说不出的劲儿——我说不上来……总归是叫你挺起胸膛，觉得自己是个人物。我不知道怎么谢你才好，老爸！你——你真是个顶呱呱的痛快人！这是你这辈子办过的最漂亮的一桩事。我觉得自己像匹两岁口的小马。都不记得几时这么提气过了。我——我——真的，你知道，老爸，我真是感激得没治了。」
 
 「正是，」埃姆斯沃思勋爵说。「啊——不错。不过，弗雷迪，我的孩子，」他又添了一句，语调不无凄楚，「还有最后一件小事。你看，你是不是能够——费上一把劲——看在我的份上——这回努力别把自己变成——变成一个该死的大傻瓜？」
 
 他眼巴巴地望着自己的骨血。
 
-「老爸，」尊贵的弗雷迪斩钉截铁地说，「我保管痛痛快快地搏它一把！」
+「老爸，」弗雷迪少爷斩钉截铁地说，「我保管痛痛快快地搏它一把！」

@@ -8,7 +8,7 @@ He read it aloud to Lord Culvers from its first to its last word. It commenced w
 ===Chinese===
 那天英国邮班送到时，给克莱夫带来了那封朱莉叶耗费了许多时日写就的信。
 
-他从头到尾把它念给卡尔弗斯勋爵听。信以一段恳切的——几乎可以说是令人心碎的——请求开场，求克莱夫竭尽全力劝说卡尔弗斯勋爵借助警方之力，上天入地也要把她亲爱的妹妹找到。此刻，唯恐妹妹命运不测的恐怖解开了她的口，她把自己全部的猜测与忧虑和盘托出，接着又交代了她在这件事里已经扮演过的角色。
+他从头到尾把它念给卡尔弗斯勋爵听。信以一段恳切的——几乎可以说是令人心碎的——请求开场，求克莱夫竭尽全力劝说卡尔弗斯勋爵借助警方之力，上天入地也要把她亲爱的姐姐找到。此刻，唯恐姐姐命运不测的恐怖解开了她的口，她把自己全部的猜测与忧虑和盘托出，接着又交代了她在这件事里已经扮演过的角色。
 
 ===Original===
 > “My impression, at first,” she wrote, “was, that Ida and Sefton had had some desperate quarrel on their way to the churchyard, and that Ida had made the visit to mother’s grave an excuse for escaping from him. I fancied that she had gone to the house of some people whom she had met in Florence, and whose exact address I did not know. I thought that possibly she was corresponding—circuitously, not giving her address—with Sefton, trying to make him come to terms—that is to say, trying to make him consent to her living apart from him, provided she handed over to him a large portion of her fortune. I fancied she would not write to father, for fear he should interfere, and insist on her giving in; but I expected a line from her at any moment, telling me what part I was to take in the matter. When none came, I concluded that she was afraid to write for fear Peggy or father might get hold of her letter, and so trace her out. Then there occurred to me a safe way in which we might carry on our correspondence—a way, indeed, which we had planned together in the old days, when we found out how fond Peggy was of peeping into our letters. You know our dear old Goody lives in a cottage overgrown with a big yellow rose. She hates Peggy like poison, and would lay down her life for Ida and me. More than once we have had our letters addressed to us at the cottage under cover to Goody.
@@ -21,7 +21,7 @@ He read it aloud to Lord Culvers from its first to its last word. It commenced w
 
 ===Chinese===
 > 「我起初的猜想，」她写道，「是艾达和塞夫顿在去墓园的路上闹了一场不得了的争吵，艾达便借上母亲坟前之机脱身逃开。我猜想她投奔了在佛罗伦萨认识的某户人家，那家的确切地址我并不知道。我想，她或许在跟塞夫顿通信——绕着弯子，不留地址——设法逼他谈妥条件——也就是说，设法让他答应让她与他分居，条件是她把自己财产的一大部分转交给他。我料想她不会写信给父亲，怕他出面干涉，逼她让步；可我时时刻刻都在盼她的短笺，告诉我这件事我该怎么办。短笺迟迟不来，我便断定她是不敢写信，生怕佩吉或父亲截住信，顺藤摸瓜找到她。于是我想起了一个我们通信的安全法子——其实是我们从前一起筹划好的老法子，那时候我们发现了佩吉多么爱偷看我们的信。你知道，我们亲爱的古迪住在一座爬满大黄蔷薇的小屋里。她对佩吉恨之入骨，为了艾达和我，连性命都肯豁出去。我们不止一次把信寄到那座小屋，托古迪转交。
-> 「两年前艾达去比亚里茨的时候，我们约定了一个信号，好让她知道我们回到了迪林，她就可以把信写到古迪的小屋给我。那信号就是：凡我寄出的信、报纸封皮，或者随便什么我想寄的东西，一律用祖母的印章封缄。那枚印章我素来收在写字台里，随身携带。那是一枚紫水晶，刻着一朵玫瑰，四周环着一句铭文：『*Sub signo et sub rosa*』（凭此记号，且守秘密）。落到要用这种计策的地步实在可悲，可你是知道的，我们姐妹俩从来躲不开佩吉那双窥探的眼睛。我见过她把我的吸墨纸拿到镜子跟前，照着读出我写了什么、写给了谁。于是这时我想到：既然我没法给艾达寄一封用祖母印章封缄的信，那不如把印章的铭文登成广告，登在所有的报纸上，准能叫她看见，告诉她我们已回到迪林，告诉她可以照旧把任何想说的话写信托古迪转给我。这则广告是亚瑟·格林德应我的请求登的——你也许见过了——登在英国和欧陆所有的主要报纸上。然而直到如今，还没有一封信托古迪转到我手上。我滞留在此，只盼能等到一封，可希望正在一点一点地离我而去。如今我确信，我那套推断从头到尾全错了；至于艾达的下落，塞夫顿和我一样两眼一抹黑。我亲爱的妹妹如今究竟怎样了，我满心恐惧，满心焦虑。
+> 「两年前艾达去比亚里茨的时候，我们约定了一个信号，好让她知道我们回到了迪林，她就可以把信写到古迪的小屋给我。那信号就是：凡我寄出的信、报纸封皮，或者随便什么我想寄的东西，一律用祖母的印章封缄。那枚印章我素来收在写字台里，随身携带。那是一枚紫水晶，刻着一朵玫瑰，四周环着一句铭文：『*Sub signo et sub rosa*』（凭此记号，且守秘密）。落到要用这种计策的地步实在可悲，可你是知道的，我们姐妹俩从来躲不开佩吉那双窥探的眼睛。我见过她把我的吸墨纸拿到镜子跟前，照着读出我写了什么、写给了谁。于是这时我想到：既然我没法给艾达寄一封用祖母印章封缄的信，那不如把印章的铭文登成广告，登在所有的报纸上，准能叫她看见，告诉她我们已回到迪林，告诉她可以照旧把任何想说的话写信托古迪转给我。这则广告是亚瑟·格林德应我的请求登的——你也许见过了——登在英国和欧陆所有的主要报纸上。然而直到如今，还没有一封信托古迪转到我手上。我滞留在此，只盼能等到一封，可希望正在一点一点地离我而去。如今我确信，我那套推断从头到尾全错了；至于艾达的下落，塞夫顿和我一样两眼一抹黑。我亲爱的姐姐如今究竟怎样了，我满心恐惧，满心焦虑。
 > 「啊，克莱夫，亲爱的、亲爱的克莱夫，我求你，我恳求你，别再让我父亲把这件事压下去了！我恳求你，不给他片刻安生，直到他借助警方之力，想尽一切办法，了结这场可怕的悬心。
 > 「只要你肯为我做成这件事，我将对你感激不尽，永世不忘。但凡力所能及，无论什么我都愿意做，只求你幸福。我愿意——我还能说什么呢——即刻解除你我之间的婚约。我保证，无论如何、在任何情形之下都决不做你的妻子；我将永远是
 > 「你挚爱而感激不尽的朋友，

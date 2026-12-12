@@ -7,8 +7,9 @@ Moya had absorbed just as much of life as she thought was necessary to her comfo
 Practical as she was, she had a guilty secret, not only a very dear one, to be hugged tight to her heart, but one which evoked the unusual emotion of profound disapproval in the more ordered compartments of her mind. Moya was a dreamer, a cold-blooded romanticist who had wonderful adventures with wonderful people whenever she walked or rode abroad. In the privacy of her big limousine, she would be absorbed in events of her own creation, wholly monopolised by men and women who bore no likeness to and had no relation with any person in her somewhat extensive list of acquaintances. She would often find herself in situations so absurdly impossible that even the penny novelette reader would have rejected them with the scorn which their crudity deserved. She did not dream of living people, the mere mental suggestion﻿—for the roving mind has a trick of taking charge at times﻿—that any of her visionary heroes had his prototype in flesh and blood ensured the ejection of the offending dream-man and the substitution of another, more wildly improbable but at the same time more unlikely to challenge relationship with anybody in the material world.
 
 ===Chinese===
+
 从来没有一个男人懂得女人，道理很简单：女人这东西，连她的同性都看不懂。倘若不然，倘若她能被自己的姐妹解释明白，那你放心，她的姐妹们准会抢着把她的一切，一五一十地讲给她碰见的头一个男人听。
-莫亚·费尔顿小姐得天独厚，才貌与精明兼而有之。她衣着入时，谈吐得体，仪容出众。她是纽纳姆学院的出品——这所学府十有八九向社会输送这样一种生物：比女人少了点女人味，比巴布多了点书卷气。这种生物满腹经纶，多年来靠一本教科书同生活搏斗。有的能一路撑到底，非常自信，笃信自己从印刷品上采撷来的种种事实，打定主意绝不放弃她那些机械的事实和机器造出来的价值观。有的则被日常接触生活真相带来的人性化影响所感化，长成社会里一个有用而可爱的一员。
+莫亚·费尔顿小姐得天独厚，才貌与精明兼而有之。她衣着入时，谈吐得体，仪容出众。她是纽纳姆学院的出品——这所学府十有八九向社会输送这样一种生物：比女人少了点女人味，比巴布（babu）多了点书卷气。这种生物满腹经纶，多年来靠一本教科书同生活搏斗。有的能一路撑到底，非常自信，笃信自己从印刷品上采撷来的种种事实，打定主意绝不放弃她那些机械的事实和机器造出来的价值观。有的则被日常接触生活真相带来的人性化影响所感化，长成社会里一个有用而可爱的一员。
 莫亚吸收的生活知识，恰够她过舒坦日子。她没学到那门以愉快的牺牲为表现的最高课程，但她是个极讨人喜欢的人，从不空谈生物学意义上的公道，也从不把讲堂里贩来的蹩脚哲学冒充己见四处散播。因此，她还叫人受得了。再者——这一点上她的本能帮了她——她意识到纽纳姆把自己造就得只配做个按时做礼拜的女学究，于是她让自己的教养从言谈举止里自然透出，而不是挂在嘴上宣讲。
 她固然务实，却藏着一桩心虚的秘密——这秘密不仅珍贵，要紧紧搂在心口，而且在她头脑里那些井井有条的格子间里，激起一种罕见的心绪：深切的自我不以为然。莫亚是个梦想家，一个冷血的浪漫派；每逢出门散步或乘车兜风，她总要同些了不起的人物经历些了不起的奇遇。躲在她那辆大轿车的私密天地里，她会沉浸在自己编造的种种情事之中，被一群男女完全霸占——这些人与她那份颇不算小的熟人名单上的任何人都毫无相似、毫无瓜葛。她常常陷入荒唐得无以复加的境地，连读一便士廉价小说的读者都会嗤之以鼻——那份粗劣本该落得这个下场。她从不梦见活人——因为那颗东游西荡的脑子有时会擅自做主——只要心里稍稍起个念头，觉得哪位虚构的英雄在血肉之躯里有原型，那位犯事的梦中人立刻就被逐出去，换上另一个：更加异想天开，同时也更不可能同物质世界里的什么人攀上关系。
 
@@ -271,10 +272,11 @@ He turned the gilt-edged leaves until he came to two pages covered with his fine
 “You will get some idea of the work involved in the running of a special train,” he said; “here are the times. There is the driver’s name, the fireman’s name, the assistant fireman’s name, the names of the two guards.”
 
 ===Chinese===
+
 他从口袋里掏出一个笔记本。
 “我给您看看，公主殿下。”他郑重地说。
 他翻着烫金边的纸页，翻到写满娟秀小字的两页。
-“您由此可以看出，开一列专列车要费多少事。”他说，“这儿是时刻。这儿有司机姓名、司炉姓名、副司炉姓名，还有两个乘警的名字。”
+“您由此可以看出，开一趟专列要费多少事。”他说，“这儿是时刻。这儿有司机姓名、司炉姓名、副司炉姓名，还有两个乘警的名字。”
 
 ===Original===
 She looked at the book.

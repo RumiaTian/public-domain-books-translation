@@ -1,11 +1,11 @@
-## XIII / XIII / 第十三章
+## XIII / 第十三章
 ===Original===
 
 Dick Cavendish went out for a walk. It was a little chilly after the beautiful day; there was rain in the air, and neither moon nor stars, which in the country, where there are no means of artificial lighting, makes it unpleasant for walking. He went right into the big clump of laurels, and speared himself on the prickles of the old hawthorn before he emerged from the Rectory gates. After that it was easier. Many of the cottage people were indeed going to bed, but by the light which remained in a window here and there he was able to preserve himself from accident as he strolled along. Two or three dogs, sworn enemies to innovation, scented him, and protested at their loudest against the novelty, not to say wickedness, of a passenger at that hour of the night. It was, perhaps, to them what Lizzie Hampson’s independence was to Mrs. Wilberforce﻿—a sign of the times. He made his way along, stumbling here and there, sending into the still air the odour of his cigar, towards the spot where the window of the little shop shone in the distance like a low, dim, somewhat smoky star, the rays of which shaped themselves slightly iridescent against the thick damp atmosphere of the night. Cavendish went up to this dull shining, and stared through the window for a moment through the sticks of barley sugar and boxes of mustard and biscuits. He did not know there was any special significance in the sight of Lizzie Hampson seated there within the counter, demurely sewing, and apparently unconscious of any spectators, but it was enough to have startled any of the neighbours who were aware of Lizzie’s ways. The old grandmother had gone to see her daughter in the village, who was ill; but in such cases it was Lizzie’s way to leave the door of the room in which she sat open, and to give a very contemptuous attention to the tinkle of the little bell attached to the door which announced a customer. Now, however, she sat in the shop, ready to supply anything that might be wanted. Dick strolled past quietly, and went a little way on beyond, but then he came back. He did not linger at the window, as one of Lizzie’s admirers might have done. He passed it twice; then, with a somewhat anxious gaze round him, went in. He asked for matches, with a glance at the open door of the room behind.
 
 ===Chinese===
 
-迪克·卡文迪什出门散步。晴了一天，入夜微寒；空气里有雨意，无月亦无星——在乡下，没有人工照明，这样的夜晚走起路来并不舒服。他一头扎进那丛大月桂，出牧师宅大门前，先叫老山楂的刺扎了自己几下。此后便好走了。村舍人家多半已经就寝，可凭着一扇两扇窗里残留的灯火，他一路溜达，尚能免于事故。两三条狗——创新的死敌——嗅出了他，放开嗓门，抗议这个时辰还有行人的新奇，乃至邪恶。在它们眼里，这兴许同莉齐·汉普森的自行其是在威尔伯福斯太太眼里一样——是时世的征兆。他一路趔趄前行，把雪茄的气味送进静止的空气，朝那个方向走去——小铺的窗在远处发亮，像一颗低垂、昏暗、微带烟气的星，光芒在夜里湿浓的大气里微微量出虹彩。卡文迪什走到这团暗亮跟前，隔着大麦糖棒、芥末盒和饼干盒，朝窗里凝望了片刻。莉齐·汉普森坐在柜台里面，端庄地做着针线，浑然不觉有旁观者——他并不知道这景象有什么特别深意；可任何一个了解莉齐做派的邻人，见了都会吃惊。老祖母到村里看她那病着的女儿去了；每逢这种时候，莉齐的做派是把房门敞着，对门铃那声报客的叮当，只报以极轻藐的一顾。此刻她却坐在铺子里，什么需要都备得齐齐的。迪克悄悄走过，往前去了一段，又折了回来。他没有在窗前流连，不像莉齐哪个爱慕者会做的那样。他从窗前走过两回；随后，略带不安地四顾一眼，进去了。他买了一盒火柴，眼角扫了扫后面那间敞着门的屋子。
+迪克·卡文迪什出门散步。晴了一天，入夜微寒；空气里有雨意，无月亦无星——在乡下，没有人工照明，这样的夜晚走起路来并不舒服。他一头扎进那丛大月桂，出牧师宅大门前，先叫老山楂的刺扎了自己几下。此后便好走了。村舍人家多半已经就寝，可凭着一扇两扇窗里残留的灯火，他一路溜达，尚能免于事故。两三条狗——创新的死敌——嗅出了他，放开嗓门，抗议这个时辰还有行人的新奇，乃至邪恶。在它们眼里，这兴许同莉齐·汉普森的自行其是在威尔伯福斯太太眼里一样——是时世的征兆。他一路趔趄前行，把雪茄的气味送进静止的空气，朝那个方向走去——小铺的窗在远处发亮，像一颗低垂、昏暗、微带烟气的星，光芒在夜里湿浓的大气里微微晕出虹彩。卡文迪什走到这团暗亮跟前，隔着大麦糖棒、芥末盒和饼干盒，朝窗里凝望了片刻。莉齐·汉普森坐在柜台里面，端庄地做着针线，浑然不觉有旁观者——他并不知道这景象有什么特别深意；可任何一个了解莉齐做派的邻人，见了都会吃惊。老祖母到村里看她那病着的女儿去了；每逢这种时候，莉齐的做派是把房门敞着，对门铃那声报客的叮当，只报以极轻藐的一顾。此刻她却坐在铺子里，什么需要都备得齐齐的。迪克悄悄走过，往前去了一段，又折了回来。他没有在窗前流连，不像莉齐哪个爱慕者会做的那样。他从窗前走过两回；随后，略带不安地四顾一眼，进去了。他买了一盒火柴，眼角扫了扫后面那间敞着门的屋子。
 
 ===Original===
 
@@ -64,7 +64,7 @@ Here, breathing the same air, seeing the same sights, within reach! He went a li
 “可怜的姑娘！”他说。这三个字，以及说这三个字的声调，把莉齐唇边那句急冲冲的气话堵了回去。她晃了一晃，随即定住。
 “请拿好您的火柴，先生。您这样的先生，照例是不进奶奶这铺子的：我们这儿，小事情看得重。不像我们在——在那一边的时候。”
 他笑了，笑里带着一种凶狠的嘲弄，冒犯了姑娘。“这么说——人家还当我是追你来的呢。”
-她把火柴隔着柜台掃给他。“这儿同那儿，兴许大不相同；可绅士若是绅士，走到哪儿都该有礼。”
+她把火柴隔着柜台扔给他。“这儿同那儿，兴许大不相同；可绅士若是绅士，走到哪儿都该有礼。”
 “你说得很对，”迪克回过神来，“我方才说话像个傻子。随你怎么说，这样的生活结局是困苦；只要我力所能及，我不愿见她落入匮乏。”
 “哦！”莉齐怒不可遏，一顿脚。“匮乏你自己受去吧！你比她倒更像要挨匮乏的。我只要一举手就能给你看看——我只要让你瞧一眼——”说到这里她顿住，结巴起来，涨红了脸，撞上他的眼睛。他没有再问下去。她红，他白。两人的目光交换了一封急电，莉齐的不肯说与他的不敢问，在其中全不作数。他把手里那枚六便士放到柜台上，走进夜色里，心头一片哑然的慌乱，仿佛挨了一击。
 在这里，呼吸着同一片空气，望着同一些景象，近在咫尺！他在黑暗里再往前走了一段，不知去哪儿，也不在乎，被这不曾提防的震荡弄得晕头转向；忽然，黑暗中现出一排亮着的窗，仿佛悬在高空——榆庐的窗，探出在高高的园墙之上。他机械地朝那宅子走去，直到肩膀蹭上砖墙才停住，就在白天他走过时看见莉齐出来的那个地方附近。灯光在一扇扇窗间移动；宅子里仿佛满是活动与生气；墙内有谈笑的声音。
@@ -99,7 +99,7 @@ Dick was not so jolly as usual, in the hour of smoke and converse which ensued. 
 
 ===Chinese===
 
-只消这几个字从脑中一过，她便走进了她的想象，跨过他幻想的门檻，那份真实感之强，几乎等于她推开了他的门，走进他正安然脱靴换衣的房间——他表面上正要下楼去书房陪牧师。他见过许许多多姑娘，比查蒂更美、更聪明、各方面更出众。他甚至不曾察觉自己格外留意过她；可她就在那儿，带着她的那种神气——不是对他而发，却多半、多少因他而起——那种意外之喜的神气。是因他而起吗？不；只因愁闷之中有人要来吃饭罢了。呸！他对自己说，把脱下的靴子往地上一摄——年轻人成家学规矩之前都这么吵闹，隔壁正收拾就寝的威尔伯福斯太太听见，心里这样默默评点。
+只消这几个字从脑中一过，她便走进了他的想象，跨过他幻想的门槛，那份真实感之强，几乎等于她推开了他的门，走进他正安然脱靴换衣的房间——他表面上正要下楼去书房陪牧师。他见过许许多多姑娘，比查蒂更美、更聪明、各方面更出众。他甚至不曾察觉自己格外留意过她；可她就在那儿，带着她的那种神气——不是对他而发，却多半、多少因他而起——那种意外之喜的神气。是因他而起吗？不；只因愁闷之中有人要来吃饭罢了。呸！他对自己说，把脱下的靴子往地上一扔——年轻人成家学规矩之前都这么吵闹，隔壁正收拾就寝的威尔伯福斯太太听见，心里这样默默评点。
 随后的吸烟长谈里，迪克不如往常快活。这本是牧师最钟爱的时辰：敞开胸怀的时辰，交心的时辰，由他向年轻朋友断言的时辰——身边有位好妻子、儿绕膝下的人生，实在远胜过俱乐部和剧院——虽说偶或也有一瞬的惋惜掠过心头，还有一种强烈的愿望：巴望多几个像样的邻居，凑一桌惠斯特。迪克惯于取笑牧师的自我庆贺与惋惜，今晚他却几乎一句玩笑也没开。三四次，他坠入那种沉思式的、或者说别的什么式的沉默——烟气缭绕中这沉默不但被容许，甚至其味无穷：两个男人什么也不说地交着心，不交换一个念头地做着最好的伴。可在一阵格外长的停顿中间，他忽然在椅子里直挺挺坐起，说：“恐怕我明天就得走了，”夺走了牧师的呼吸。
 “明天走！老天爷，为什么偏要明天走？”威尔伯福斯先生叫道。
 
@@ -128,12 +128,12 @@ Cavendish replied by a peal of laughter so violent as almost to look hysterical.
 “是这样，”迪克说。“我出去了一趟，路过——路过邮局，在那儿得了消息——得了，别那样凶巴巴地瞪我。我得了消息，就这么回事，这消息让我觉得，还是趁早离开这儿为妙。”
 “你若想故弄玄虚，卡文迪什——”牧师慢慢磕着烟斗灰说。
 “我不想故弄玄虚，”迪克说；随即又补一句，“我若想，自然也是出于不得已。有时候，一个人缠在一桩秘事里，他不能揭破——为着——为着旁人的缘故。”
-“啊！”威尔伯福斯先生说。他极从容地重新装上烟斗，脸色极凝重。随后灵光一闪，他叫道：“我毫不怀疑，是你叔叔那些佃户的事。他催你去榆庐呢。”
+“啊！”威尔伯福斯先生说。他极从容地重新装上烟斗，脸色极凝重。随后灵光一闪，他叫道：“我毫不怀疑，是你舅舅那些佃户的事。他催你去榆庐呢。”
 “好吧，你既猜中，差不多就是它，”卡文迪什说。“我的使命完成不了，而我宁可不向他解释——”
 “为什么不向他解释？我一向盘算着，你会向他解释，叫他采取行动，好叫我们摆脱这么一批同我们——同我们全然格格不入的人！”牧师愤然叫道。
 “你瞧，”迪克说，“要把人从宅子里弄出去，不是件容易事。这我懂点法律。而且老头儿若知道了，会急得不可开交。我不想叫他烦心，明白吗？所以我最好说，我走得很仓促，没工夫登门。”
-“嗯，一来，听你这么说，我倒有点高兴，”牧师说；“因为起先，听你起话头的样子，我还当是你那位一向口碑极好的叔叔本人，不知怎么缠了进去——”
-卡文迪什报以一阵大笑，笑得几乎像歇斯底里。他笑得眼泪顺着頬颊淌。“可怜的老叔，”他说——“可怜的老家伙！
+“嗯，一来，听你这么说，我倒有点高兴，”牧师说；“因为起先，听你起话头的样子，我还当是你那位一向口碑极好的舅舅本人，不知怎么缠了进去——”
+卡文迪什报以一阵大笑，笑得几乎像歇斯底里。他笑得眼泪顺着脸颊淌。“可怜的老舅，”他说——“可怜的老家伙！
 
 ===Original===
 
@@ -148,9 +148,9 @@ After a long and blameless life to be suspected, and that by a clergyman!”
 ===Chinese===
 
 清清白白一辈子，临了遭人疑心，还是叫一位牧师疑心！”
-“卡文迪什，”牧师严正地说，“你太过分了；你拿最神圣的事开心。倘若我一瞬间当真往那上头想过一丝——那也全怪你。不过，”他补一句，“有一件事是定的：沃伦德太太既发了请，你就不能走，总得赴了沃伦庄那顿饭再走。她那样的处境，人须加倍仔细；她既是看在西奥份上、也看在你这位朋友份上才勉力为之——”
+“卡文迪什，”牧师严正地说，“你太过分了；你拿最神圣的事开心。倘若我一瞬间当真往那上头想过一丝——那也全怪你。不过，”他补一句，“有一件事是定的：沃伦德太太既发了请，你就不能走，总得赴了沃伦那顿饭再走。她那样的处境，人须加倍仔细；她既是看在西奥份上、也看在你这位朋友份上才勉力为之——”
 “哦，她是勉力为之！我倒没想到这个。”
 “你若这样急，埃米莉明早可以去问，明天对他们合不合适；多留一天总不打紧吧，我想。我真不懂，这事你怎么会有这般微妙的顾虑。”
 “哦，我就这样，”迪克轻快地说。“我对什么事都极微妙，只是你们似乎没看出来。”
 “巴望你对什么事都能正经一点，”牧师叹道。“万物并非都是造来供你取笑的，迪克，虽然你似乎这样想。”
-“这也是万物的一种用处，不比别的差，”迪克说。可随后他上楼时，手中蜡烛照亮了——在这座安宁沉睡的宅子的黑暗中央——一张脸，那张脸上显露的，怎么看也不是拿一切取笑的兴致。尽管如此，他已许诺留下赴沃伦庄那顿饭——那顿饭要费沃伦德太太一番勉力。它也许要费他的，还不止一番勉力呢，他对自己说。
+“这也是万物的一种用处，不比别的差，”迪克说。可随后他上楼时，手中蜡烛照亮了——在这座安宁沉睡的宅子的黑暗中央——一张脸，那张脸上显露的，怎么看也不是拿一切取笑的兴致。尽管如此，他已许诺留下赴沃伦那顿饭——那顿饭要费沃伦德太太一番勉力。它也许要费他的，还不止一番勉力呢，他对自己说。

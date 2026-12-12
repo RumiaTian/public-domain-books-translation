@@ -12,7 +12,8 @@ Well dress in your best he muttered.
 Ethel skipped into her bedroom and arrayd herself in a grass green muslin of decent cut a lace scarf long faun colored kid gloves and a muslin hat to correspond. She carried a parasole in one hand also a green silk bag containing a few stray hair pins a clean handkerchief five shillings and a pot of ruge in case. She looked a dainty vishen with her fair hair waving in the breeze and Bernard bit his lips rarther hard for he could hardly contain himself and felt he must marry Ethel soon. He looked a handsome sight himself in some exquisite white trousers with a silk shirt and a pale blue blazer belt and cap. He wore this in honour of the earl who had been to Cambridge in his youth and so had Bernard Clark.
 
 ===Chinese===
-大约一星期之后，伯纳德·克拉克（Bernard Clark）说道，我说埃塞尔（Ethel），我们不妨去拜访一下我的朋友克林查姆伯爵（Earl of Clincham）。
+
+大约一星期之后，伯纳德·克拉克说道，我说埃塞尔，我们不妨去拜访一下我的朋友克林查姆伯爵。
 
 哦好啊，去呀，埃塞尔嚷道，她对任何新奇的冒险都跃跃欲试，我巴不得见见那位大人呢。
 
@@ -20,7 +21,7 @@ Ethel skipped into her bedroom and arrayd herself in a grass green muslin of dec
 
 那就穿上你最好的衣裳吧，他咕哝道。
 
-埃塞尔蹦蹦跳跳地进了卧室，把自己打扮起来：一件剪裁得体的草绿色细麻纱裙、一条蕾丝披巾、长长的浅黄褐色小山羊皮手套，还有一顶相配的细麻纱帽。她一手拿着阳伞，还挎着一只绿色丝绸提包，里面装着几枚散落的发夹、一块干净手帕、五先令，另有一盒胭脂以备不时之需。她的金发在微风中飘拂，看上去真像个娇美的小仙子，伯纳德把嘴唇咬得相当用力，因为他几乎按捺不住自己，觉得必须赶紧娶埃塞尔为妻。他自己也显得仪表堂堂，穿一条精美的白裤子，着一件丝绸衬衫，系一条浅蓝色腰带，戴一顶浅蓝色便帽。他这样穿戴是为了向伯爵致敬，伯爵年轻时上过剑桥，伯纳德·克拉克也是。
+埃塞尔蹦蹦跳跳地进了卧室，把自己打扮起来：一件剪裁得体的草绿色细麻纱裙、一条蕾丝披巾、长长的浅黄褐色小山羊皮手套，还有一顶相配的细麻纱帽。她一手拿着阳伞，还挎着一只绿色丝绸提包，里面装着几枚散落的发夹、一块干净手帕、五先令，另有一盒胭脂以备不时之需。她的金发在微风中飘拂，看上去真像个娇美的小仙子，伯纳德把嘴唇咬得相当用力，因为他几乎按捺不住自己，觉得必须赶紧娶埃塞尔为妻。他自己也显得仪表堂堂，穿一条精美的白裤子，着一件丝绸衬衫，穿一件浅蓝色西装夹克、系同色腰带、戴同色便帽。他这样穿戴是为了向伯爵致敬，伯爵年轻时上过剑桥，伯纳德·克拉克也是。
 
 ===Original===
 At last they found themselves in the entrance hall of the Crystale palace and speedily made their way to the privite compartments. Edward Procurio was walking up and down the passage looking dark and mystearious as usual.
@@ -36,7 +37,8 @@ Oh yes he is in responded Procurio and to the best of my belief giving a party.
 Indeed ejaculated Bernard we have come in the nick of time Ethel he added. Yes said Ethel in an excited tone.
 
 ===Chinese===
-不久他们便来到了水晶宫（Crystale Palace）的门厅，快步朝私家套房走去。爱德华·普罗库里奥（Edward Procurio）正在走廊里踱来踱去，像往常一样面色阴沉、神秘兮兮。
+
+不久他们便来到了水晶宫的门厅，快步朝私家套房走去。爱德华·普罗库里奥正在走廊里踱来踱去，像往常一样面色阴沉、神秘兮兮。
 
 伯爵大人在家吗，伯纳德·克拉克快活地喊道。
 
@@ -62,9 +64,10 @@ Fairly so so responded the Earl do you live in London he added in a loud tone as
 Well no I dont said Ethel my home is really in Northumberland but I am at present stopping with Mr. Clark at the Gaierty Hotel she continud in a somewhat showing off tone.
 
 ===Chinese===
+
 接着他们按响了门铃，门一下子开了。屋里传出阵阵笑声和滑稽歌曲的声音，转眼间他们已置身于挤满人的客厅。满屋子全是各路名流，一位胖乎乎的、面色和善的公爵夫人正唱着一支欢快的歌，引得众人乐不可支。伯爵一见两位新客，便大步迎上前来。喂，伯纳德老伙计，他喊道，真是荣幸，你又带了谁来呀，他瞥了埃塞尔一眼，补充道。
 
-哦，这位是蒙蒂丘小姐（Miss Monticue），伯纳德说，要不要我来介绍一下——
+哦，这位是蒙蒂丘小姐，伯纳德说，要不要我来介绍一下——
 
 有劳了，伯爵用和蔼可亲的口气说道，伯纳德赶紧行了引见之礼。埃塞尔开始了一番妙趣横生的交谈，伯纳德则踱了开去，看看能否在人群里找到什么朋友。
 
@@ -72,7 +75,7 @@ Well no I dont said Ethel my home is really in Northumberland but I am at presen
 
 还算过得去吧，伯爵答道，你住在伦敦吗，他又提高嗓门补了一句，因为这时有人正在钢琴上弹一首很难的曲子。
 
-这个嘛，不，埃塞尔说，我的家其实是在诺森伯兰（Northumberland），不过眼下我正跟克拉克先生一起住在盖尔蒂饭店（Gaierty Hotel），她用几分炫耀的口气继续说道。
+这个嘛，不，埃塞尔说，我的家其实是在诺森伯兰（Northumberland），不过眼下我正跟克拉克先生一起住在盖尔蒂饭店，她用几分炫耀的口气继续说道。
 
 ===Original===
 Oh I see said the earl well shall I introduce you to a few of my friends.
@@ -88,15 +91,16 @@ Hush cried the Earl it is a title bestowd recently by my friend the Prince of Wa
 Yes indeed murmered Mr. Salteena deeply flabbergasted by the ready wit of the earl.
 
 ===Chinese===
+
 哦，原来如此，伯爵说，那要不要我引你去见见我的几位朋友。
 
 哦拜托了，埃塞尔说着，娇俏地朝鼻子吹了口气。
 
 伯爵消失在闹哄哄的人群里，不一会儿领着一位中年绅士回来了。这位是海索普斯勋爵（Lord Hyssops），他说，我的朋友蒙蒂丘小姐，他和蔼地补充道。
 
-埃塞尔的脸变成了暗黄色。海索普斯勋爵，她声音微弱地说，这不是索尔蒂纳先生（Mr. Salteena）吗，我很熟悉他呀。
+埃塞尔的脸变成了暗黄色。海索普斯勋爵，她声音微弱地说，这不是索尔蒂纳先生吗，我很熟悉他呀。
 
-嘘，伯爵喊道，这个封号是前不久我朋友威尔士亲王（Prince of Wales）赐的。
+嘘，伯爵喊道，这个封号是前不久我朋友威尔士亲王赐的。
 
 是啊，正是，索尔蒂纳先生喃喃道，被伯爵的机敏彻底镇住了。
 
@@ -182,7 +186,8 @@ Be a man said Ethel in a gentle whisper and I shall always think of you in a war
 Well half a loaf is better than no bread responded Mr. Salteena in a gloomy voice and just then the earl reappeard with a very brisk lady in a tight silk dress whose name was called Lady Gay Finchling and her husband was a General but had been dead a few years. So this is Miss Monticue she began in a rarther high voice. Oh yes said Ethel and Mr. Salteena wiped the foaming dew from his forehead. Little did Lady Gay Finchling guess she had just disturbed a proposal of marrage.
 
 ===Chinese===
-这简直是酷刑啊，索尔蒂纳先生喊道，一把抓住桌子，没有你，我的一生就只剩酸葡萄和尘土了。
+
+这简直是酷刑啊，索尔蒂纳先生喊道，一把抓住桌子，没有你，我的一生就只剩酸葡萄与灰烬了。
 
 拿出点男子气概来，埃塞尔温柔地低声说，我会永远怀着温暖的心情怀想起你的。
 
@@ -198,13 +203,14 @@ Most cried Ethel I suppose you often come she added in a tone of envy to Lady Ga
 Pretty often said Lady G. F. well goodbye as I see you are in a hurry to be off and she dashed off towards the refreshment place.
 
 ===Chinese===
+
 伯爵不时插进来说上几句，盖伊·芬奇林夫人又讲了几个颇为风趣的段子给宴会助兴。这时伯纳德·克拉克走了过来，说他们该告辞了。
 
 那么，再见了，克林查姆，他说，我得说这场宴会我尽兴极了，我看堪称一道上等的回锅菜，你说呢，埃塞尔。
 
 可不是嘛，埃塞尔喊道，想必您常来吧，她又朝盖伊·芬奇林夫人补了一句，语气里带着羡慕。
 
-常来常来，盖·芬夫人（Lady G. F.）说，那么再见了，瞧你们急着要走，说罢她一阵风似的朝茶点部奔去了。
+常来常来，盖·芬夫人说，那么再见了，瞧你们急着要走，说罢她一阵风似的朝茶点部奔去了。
 
 ===Original===
 Goodbye Ethel said poor Mr. Salteena in a spasam and he seized hold of her hand you will one day rue your wicked words farewell he repeated emphatically.
@@ -216,7 +222,8 @@ Please dont mention it cried the earl well goodbye Bernard he added I shall look
 Yes do muttered Bernard always welcome Clincham old boy he added placing his blue crickit cap on his head and so saying he and Ethel left the gay scene and once more oozed fourth into the streets of London.
 
 ===Chinese===
-再见了，埃塞尔，可怜的索尔蒂纳先生说着，浑身一阵痉挛，一把抓住她的手，终有一天你会为你这些狠心话后悔的，永别了，他又郑重其事地重了一遍。
+
+再见了，埃塞尔，可怜的索尔蒂纳先生说着，浑身一阵痉挛，一把抓住她的手，终有一天你会为你这些狠心话后悔的，永别了，他又郑重其事地重复了一遍。
 
 哦，好吧，再见，埃塞尔心不在焉地说，随后转向伯爵道，我今晚玩得痛快极了，谢谢您。
 

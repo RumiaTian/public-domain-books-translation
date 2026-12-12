@@ -22,7 +22,7 @@ I was growing abstracted, when my wife remarked, “Robert, will you deign to co
 
 凡靠自己的双手直接从大自然取得食物、摆上自家饭桌的人，都该有一股劲头，把一切做到最好。许多农家的饭食粗劣单调，那是脑筋迟钝、墨守成规的结果。只要我们照着这条真理行事——丰富而有益健康的饮食能养血健脑，进而塑造品格——就会有更硬朗的男子、更贤淑的女子成长起来。
 
-我正想得出神，妻子开了口：“罗伯特（Robert），可否请你屈尊从遥远的思绪里回来，吃点米饭布丁？”
+我正想得出神，妻子开了口：“罗伯特，可否请你屈尊从遥远的思绪里回来，吃点米饭布丁？”
 
 ===Original===
 “You may all fare the better for my thoughts,” I replied.
@@ -34,9 +34,9 @@ Very soon we were all at the brush pile, which towered above our heads, and I sa
 ===Chinese===
 “我的这些念头，说不定倒叫大家有口福呢，”我回答。
 
-可孩子们早就在以火车飞驰的速度狼吞虎咽地对付布丁了，我看得出，光想不干的时刻已经过去，该动起来了。温妮（Winnie）和鲍勃西（Bobsey）巴不得我立刻点火，我却说：“不行，得等妈妈和小耗子（Mousie）准备好出来才行。你们俩留下，帮着把桌子收拾干净。等一切就绪，这把火就由你们俩来点。”
+可孩子们早就在以火车飞驰的速度狼吞虎咽地对付布丁了，我看得出，光想不干的时刻已经过去，该动起来了。温妮和鲍勃西巴不得我立刻点火，我却说：“不行，得等妈妈和小耗子准备好出来才行。你们俩留下，帮着把桌子收拾干净。等一切就绪，这把火就由你们俩来点。”
 
-一转眼，我们全家都到了柴草堆前，它堆得比人还高。我说：“默顿（Merton），咱们爬上去把它踩瓷实一点，火烧起来才旺，现在这样太松了。我们踩的这工夫，温妮和鲍勃西去捡干草和枯草，那样的草见火就着。好了，现在风往哪边刮？”
+一转眼，我们全家都到了柴草堆前，它堆得比人还高。我说：“默顿，咱们爬上去把它踩瓷实一点，火烧起来才旺，现在这样太松了。我们踩的这工夫，温妮和鲍勃西去捡干草和枯草，那样的草见火就着。好了，现在风往哪边刮？”
 
 ===Original===
 “There isn’t any wind, papa,” Merton replied.
@@ -64,7 +64,7 @@ Little hands that trembled with eagerness soon held lighted matches to the dry g
 When the pile sank down into glowing embers, I turned to Bobsey, and added: “I have let you light a fire under my direction. Never think of doing anything of the kind without my permission, for if you do, you will certainly sit in a chair, facing the wall, all day long, with nothing to cheer you but bread and water and a sound whipping. There is one thing which you children must learn from the start, and that is, you can’t play with fire except under my eyes.”
 
 ===Chinese===
-一双双小手兴奋得直发颤，很快就把点着的火柴凑向干草；阳光下闪起一朵黄色的火苗，接着腾起烈焰，响起噼啪的爆裂声，火舌贪婪地往上蹿，越蹿越高，连同四周盘旋的烟柱，汇成一场冲天大火——这要是在夜里，准会惊动四乡。孩子们起初又敬又畏地瞪眼看着，一边感到热浪渐盛，一步步往后退。我们的火堆像座烽火台，把小琼斯（Junior）也引来了，他翻过一道道篱笆，蹦蹦跳跳地朝我们奔来；不多会儿，他就和默顿较上了劲，看谁敢朝火冲得最近又不被燎着。我很快制止了这把戏。
+一双双小手兴奋得直发颤，很快就把点着的火柴凑向干草；阳光下闪起一朵黄色的火苗，接着腾起烈焰，响起噼啪的爆裂声，火舌贪婪地往上蹿，越蹿越高，连同四周盘旋的烟柱，汇成一场冲天大火——这要是在夜里，准会惊动四乡。孩子们起初又敬又畏地瞪眼看着，一边感到热浪渐盛，一步步往后退。我们的火堆像座烽火台，把小琼斯也引来了，他翻过一道道篱笆，蹦蹦跳跳地朝我们奔来；不多会儿，他就和默顿较上了劲，看谁敢朝火冲得最近又不被燎着。我很快制止了这把戏。
 
 “默顿，有需要的时候再拿出你的胆量来，”我说。“鲁莽逞能不是勇敢，是愚蠢，往往叫人付出高昂的代价。”
 
@@ -92,7 +92,7 @@ We followed Mr. Jones for a few turns around the garden, I inhaling the fresh wh
 Our neighbor soon paused and resumed: “I guess I’ll give you a hint that’ll add bushels of pertaters to yer crop. After I’ve plowed the garden, I’ll furrow out deep a lot of rows, three feet apart. Let Merton take a hoe and scrape up the fine old manure in the barnyard. Don’t use any other kind. Then sprinkle it thickly in the furrows, and draw your hoe through ’em to mix the fertilizer well with the soil. Drop your seed then, eight inches apart in the row, and cover with four inches of dirt. One can’t do this very handy by the acre, but I’ve known such treatment to double the crop and size of the pertaters in a garden or small patch.”
 
 ===Chinese===
-第二天一大早，琼斯（Jones）先生就赶着他那几匹壮实的牲口来了，每道犁沟来回犁上两遍，把犁头一直压到犁梁没进土里。“像这样把土翻得又深又松，”他说，“天旱就不必怕，除非旱得邪乎、没完没了。嘿，老天在上，达勒姆（Durham）先生，这一带有些庄稼人，刨地比老母鸡刨食深不了多少，却成天为旱灾唉声叹气。要是我能把犁压下去十八英寸，生长季节又有工夫勤翻动表土，就是旱上一个月我也不怕。”
+第二天一大早，琼斯先生就赶着他那几匹壮实的牲口来了，每道犁沟来回犁上两遍，把犁头一直压到犁梁没进土里。“像这样把土翻得又深又松，”他说，“天旱就不必怕，除非旱得邪乎、没完没了。嘿，老天在上，达勒姆先生，这一带有些庄稼人，刨地比老母鸡刨食深不了多少，却成天为旱灾唉声叹气。要是我能把犁压下去十八英寸，生长季节又有工夫勤翻动表土，就是旱上一个月我也不怕。”
 
 我们跟着琼斯先生绕着园子转了几圈，我惬意地闻着泥土那清新宜人的气息，默顿和两个小的则一路捡蚯蚓。
 

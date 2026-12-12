@@ -131,6 +131,7 @@ Meanwhile, unconscious of this sudden solicitude for his health, Hugh Drummond w
  btained.
 > am C. Potts.
 ===Chinese===
+
 > …全瘫痪
 
  …不列颠的贸易
@@ -147,7 +148,7 @@ Meanwhile, unconscious of this sudden solicitude for his health, Hugh Drummond w
 
  …现正于
 
- …棋之兰普—
+ …爵夫人之兰普—
 
  …不加盘问
 
@@ -354,9 +355,9 @@ There was something so incredibly menacing in the soft, quiet voice, that Drummo
 And then suddenly from the room outside which Denny was dusting there came a low moaning and an incoherent babble. A quick frown passed over Drummond’s face, and Peterson regarded him thoughtfully.
 “An invalid in the house?” he remarked. “How inconvenient for you!” He laid his hand for a moment on the soldier’s arm. “I sadly fear you’re going to make a fool of yourself. And it will be such a pity.” He turned towards the stairs. “Don’t bother, please; I can find my own way out.”
 ===Chinese===
-就在这时，丹尼掸灰的那间屋子外头，忽然传出一阵低低的呻吟和语无伦次的含混唠叨。德拉蒙德眉头倏地一皱，彼得森若有所思地端详着他。
-「府上养着病人？」他说。「多有不便吧！」他的手在军人臂上按了一按。「我很为您担忧，您这是要自讨苦吃了。多可惜啊。」他转身朝楼梯走去。「不劳费心，请留步；出口我自己认得。」
 
+就在这时，丹尼在门外掸灰的那间屋子里，忽然传出一阵低低的呻吟和语无伦次的含混唠叨。德拉蒙德眉头倏地一皱，彼得森若有所思地端详着他。
+「府上养着病人？」他说。「多有不便吧！」他的手在军人臂上按了一按。「我很为您担忧，您这是要自讨苦吃了。多可惜啊。」他转身朝楼梯走去。「不劳费心，请留步；出口我自己认得。」
 
 ### III / 三
 ===Original===
@@ -492,9 +493,10 @@ As soon as Darrell had gone, Drummond again rang the bell for his servant.
 “Your wife﻿—she has a sister or something, hasn’t she, knocking about somewhere?”
 “She ’as a palsied cousin in Camberwell, sir,” remarked James with justifiable pride.
 ===Chinese===
+
 「明白，先生。」詹姆斯脚跟咔的一声利落碰响，立正站好。
 「你太太——她有个姐妹什么的吧，在哪儿晃悠着？」
-「她有个瘫了表亲在坎伯韦尔（Camberwell），先生。」詹姆斯言之成理地自豪道。
+「她有个瘫了的表亲在坎伯韦尔（Camberwell），先生。」詹姆斯言之成理地自豪道。
 
 ===Original===
 “Magnificent,” murmured Hugh. “She will dally until eventide with her palsied cousin﻿—if she can bear it﻿—and then she must go by Underground to Ealing, where she will take a ticket to Goring. I don’t think there will be any chance of her being followed﻿—you’ll have drawn them off. When she gets to Goring I want the cottage got ready at once, for two visitors.” He paused and lit a cigarette. “Above all, James﻿—mum’s the word. As I told you a little while ago, the game has begun. Now just repeat what I’ve told you.”

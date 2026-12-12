@@ -208,7 +208,7 @@ John Quincy gazed about the big public room. It was a scene of confusion, spatte
 “Freshening things up a bit,” Egan answered. “You know, we’re in society now.” He laughed. “Yes, sir, the old Reef and Palm has been standing here a long time without so much as a glance from the better element of Honolulu. But now they know I’m related to the British Admiralty, they’ve suddenly discovered it’s a quaint and interesting place. They’re dropping in for tea. Just fancy. But that’s Honolulu.”
 
 ===Chinese===
-「哦，我想我们还是沿用伊根这个姓吧，」那人答道，「那另一个姓，我多少有些生疏了。温特斯利普先生，见到您真高兴。卡丽马上就下来。」
+「哦，我想我们还是沿用伊根这个姓吧，」那人答道，「那另一个姓，我多少有些生疏了。温特斯利普先生，见到您真高兴。卡莉马上就下来。」
 约翰·昆西环视这间宽大的公共客厅。一片忙乱景象：溅满漆点的梯子，一桶桶油漆，一卷卷新墙纸。「这是干什么呢？」他问。
 「把屋里翻新翻新，」伊根答道，「您知道的，我们如今跻身社交界了。」他哈哈一笑。「可不是嘛，先生，『礁石棕榈』这爿老店在这儿立了这么多年，檀香山的上流人物连正眼都没瞧过它一回。可如今他们知道了我同英国海军部沾亲，忽然又发现这是个古雅有趣的地方。他们要顺道来喝茶了。您想想吧。可这就是檀香山。」
 
@@ -218,7 +218,7 @@ John Quincy gazed about the big public room. It was a scene of confusion, spatte
 
 ===Chinese===
 「波士顿也一样。」约翰·昆西向他保证。
-「是啊——而多年前我逃离英国要躲开的，恰恰就是这种事。我真想叫他们统统见鬼去——可还有卡丽呢。女人家对这类事的感受，总归有些不一样。有这些贵妇人向她青眼相加，多少能暖暖她的心。而且她们还真的笑脸相待——您知道吗，他们居然连我表兄乔治因制造一种格外灵光的肥皂而受封爵士的事，都给刨出来了。」他做了个苦脸。「这本是我绝不会自己提起的——依我看，这是一桩家丑。可社交界的是非标准古怪得很。再说，也不该苛待可怜的老乔治。正如阿瑟所说，造肥皂是桩干净的好消遣。」
+「是啊——而多年前我逃离英国要躲开的，恰恰就是这种事。我真想叫他们统统见鬼去——可还有卡莉呢。女人家对这类事的感受，总归有些不一样。有这些贵妇人向她青眼相加，多少能暖暖她的心。而且她们还真的笑脸相待——您知道吗，他们居然连我表兄乔治因制造一种格外灵光的肥皂而受封爵士的事，都给刨出来了。」他做了个苦脸。「这本是我绝不会自己提起的——依我看，这是一桩家丑。可社交界的是非标准古怪得很。再说，也不该苛待可怜的老乔治。正如阿瑟所说，造肥皂是桩干净的好消遣。」
 
 ===Original===
 “Is your brother still with you?”
@@ -226,7 +226,7 @@ John Quincy gazed about the big public room. It was a scene of confusion, spatte
 
 ===Chinese===
 「令兄还同您在一起吗？」
-「不在了。他回范宁群岛收尾他那桩差事去了。等他回来，我就送卡丽去英国长住。是的，没错——是*我*送她去，」他赶忙补了一句，「这些翻修费也是我出。您瞧，我已经在那可怜的、摇摇欲坠的『礁石棕榈』原有的一道按揭之上，又添上了第二道按揭。这又是我同英国海军部新攀的亲、同那桩可笑的老肥皂营生沾光的一桩结果。卡丽这不就来了。」
+「不在了。他回范宁群岛收尾他那桩差事去了。等他回来，我就送卡莉去英国长住。是的，没错——是*我*送她去，」他赶忙补了一句，「这些翻修费也是我出。您瞧，我已经在那可怜的、摇摇欲坠的『礁石棕榈』原有的一道按揭之上，又添上了第二道按揭。这又是我同英国海军部新攀的亲、同那桩可笑的老肥皂营生沾光的一桩结果。卡莉这不就来了。」
 
 ===Original===
 John Quincy turned. And he was glad he had, for he would not willingly have missed the picture of Carlota on the stairs. Carlota in an evening gown of some shimmering material, her dark hair dressed in a new and amazingly effective way, her white shoulders gleaming, her eyes happy at last. As she came quickly toward him he caught his breath, never had he seen her look so beautiful. She must have heard his voice in the office, he reflected, and with surprising speed arrayed herself thus to greet him. He was deeply grateful as he took her hand.
@@ -245,8 +245,8 @@ A step sounded behind him. He turned, and there stood one of those ubiquitous na
 
 ===Chinese===
 身后响起一阵脚步。他转过身，那儿站着又一个无处不在的海军小伙子——高挑个儿，金发的美少年，手里拿着军帽，笑得摄人心魄。
-「你好，约翰尼。」卡洛塔说。「波士顿来的温特斯利普先生，这位是布思中尉，弗吉尼亚州里士本人。」
-「你好。」小伙子点点头，眼睛没离开姑娘的脸。这位温特斯利普不过是客人中的一个，全然无足轻重——中尉的心思显然如此。「都准备好了吗，卡丽？车在外面。」
+「你好，约翰尼。」卡洛塔说。「波士顿来的温特斯利普先生，这位是布思中尉，弗吉尼亚州里士满人。」
+「你好。」小伙子点点头，眼睛没离开姑娘的脸。这位温特斯利普不过是客人中的一个，全然无足轻重——中尉的心思显然如此。「都准备好了吗，卡莉？车在外面。」
 
 ===Original===
 “I’m frightfully sorry, Mr. Winterslip,” said the girl, “but we’re off to the dance. This weekend belongs to the navy, you know. You’ll come again, won’t you?”
@@ -267,7 +267,7 @@ She smiled at him and fled with Johnnie at her side. Looking after them, John Qu
 ===Chinese===
 「真遗憾她非走不可。」伊根语气和善地说。
 「嗨，没什么。」约翰·昆西向他保证。「这位布思中尉，是府上的老朋友？」
-「不是。不过是卡丽在旧金山舞会上认识的一个小伙子。坐下来陪我抽支烟，如何？」
+「不是。不过是卡莉在旧金山舞会上认识的一个小伙子。坐下来陪我抽支烟，如何？」
 「改日吧，谢谢。」约翰·昆西倦倦地说，「我得赶紧回宅子里去。」
 
 ===Original===
@@ -290,7 +290,7 @@ The telephone rang. None of the servants appeared to answer it, so John Quincy w
 “By bank of stream. I will await. Goodbye.”
 
 ===Chinese===
-「我是陈查理。」一个声音说。「是您吗，温特斯利普先生？好。大事即将很快发生。请尽快到河街（River Street）927 号刘因（Liu Yin）的药料杂货大铺来见我。这地方您 savvy（懂）吗？」
+「我是陈查理。」一个声音说。「是您吗，温特斯利普先生？好。大事即将很快发生。请尽快到河街（River Street）927 号刘因（Liu Yin）的药料杂货大铺来见我。这地方您萨维（savvy，洋泾浜语「懂」）吗？」
 「我会找到的。」约翰·昆西喜出望外地喊道。
 「在溪岸边。我恭候。再见。」
 
@@ -334,7 +334,7 @@ For he knew now that Charlie Chan had not called him on the telephone. It came t
 
 ===Chinese===
 「是吗？」约翰·昆西应道。他扫了一眼这间恶臭的小屋。后面有一道门，一道关着的门。他又看了看那红头发大汉。他琢磨起自己怎么才能从这儿脱身。
-因为他现在明白了，打电话召他来的并不是陈查理。他迟迟才醒悟，那声音根本就不是陈查理的。「这地方您 savvy 吗？」那声音曾这样问。那是模仿陈查理腔调的一次笨拙尝试，可陈查理是研习英语的人；他的字句都是从诗人那里艰难地拖曳而来；他措辞谨慎，绝不用任何沾着「洋泾浜」味儿的词。不，侦探没有来过电话；他此刻多半正俯身在自家棋盘上，而约翰·昆西却被关在河区边缘的一间小屋里，同他关在一起的，是个知情狞笑的彪形水手。
+因为他现在明白了，打电话召他来的并不是陈查理。他迟迟才醒悟，那声音根本就不是陈查理的。「这地方您萨维（savvy）吗？」那声音曾这样问。那是模仿陈查理腔调的一次笨拙尝试，可陈查理是研习英语的人；他的字句都是从诗人那里艰难地拖曳而来；他措辞谨慎，绝不用任何沾着「洋泾浜」味儿的词。不，侦探没有来过电话；他此刻多半正俯身在自家棋盘上，而约翰·昆西却被关在河区边缘的一间小屋里，同他关在一起的，是个知情狞笑的彪形水手。
 
 ===Original===
 The old Chinaman returned with two small glasses into which the liquor had already been poured. He set them on the table. The red-haired man lifted one of them. “Your health, sir,” he said.
@@ -456,7 +456,7 @@ As he walked down the deserted street on his way to the corner to wait for his t
 John Quincy turned. A young man rushed up, a lean young man in a cap.
 
 ===Chinese===
-回到静静的城里，他昂首而行，满心都是战斗的欢愉。趁着还没忘，他踱进电报局。他发出的电报，是拍给怀俄明牧场上的阿加莎·帕克的。电文只有一句：「旧金山，否则免谈。」
+回到静静的城里，他昂首而行，满心都是战斗的欢愉。趁着还没忘，他踱进电报局。他发出的电报，是拍给怀俄明牧场上的阿加莎·帕克的。电文只有一句：「要么旧金山，要么作罢。」
 沿着空无一人的街道走向街角去等电车时，他又听见身后响起急促的脚步声。这回又是谁？他浑身酸痛，疲乏不堪，一个晚上打一场架已经够受的了。他加快脚步。那脚步也加快了。他走得更快。追赶的人也一样。唉，也罢，索性停下身来照面。
 约翰·昆西回过身。一个年轻人奔上前来，是个戴便帽的瘦削青年。
 

@@ -246,6 +246,7 @@ So Elfrida sat down on the minute hand, and instantly it began to move round﻿�
 But there was no one to answer her, for the Mouldiwarp was gone. And the white pigeons’ feathers were in heaps on the floor. She saw them, as she stood up. And there wasn’t any clock-face any more.
 
 ===Chinese===
+
 「天下的白色东西都听我的。」它说。「来，坐到分针上去，一眨眼你就到啦。」
 
 「到哪儿？」埃尔弗丽达问着，从椅子上下来。
@@ -257,8 +258,6 @@ But there was no one to answer her, for the Mouldiwarp was gone. And the white p
 「我明白了。」她一脸高明地说，「它果真能倒着走，对吧？」
 
 可是没有人回答她，因为白鼹穆迪沃普已经走了。白鸽的羽毛一堆一堆地落在地板上。她站起来的时候看见了。钟面也不复存在了。
-
----
 
 ===Original===
 Edred soon got tired of *Red Cotton Nightcap Country*, which really is not half such good fun as it sounds, even for grownups, and he tried several other books. But reading did not seem amusing, somehow. And the house was so much too quiet, and the clock outside ticked so much too loud﻿—and Elfrida was shut up, and there were bars to the windows, and the door was locked. He walked about, and sat in each of the chairs in turn, but no one of them was comfortable. And his thoughts were not comfortable either. Suppose no one ever came to let them out! Supposing the years rolled on and found him still a prisoner, when he was a white-haired old man, like people in the Bastille, or in Iron Masks? His eyes filled with tears at the thought. Fortunately it did not occur to him that unless someone came pretty soon he would be unlikely to live to a great age, since people cannot live long without eating. If he had thought of this he would have been even more unhappy than he was﻿—and he was quite unhappy enough. Then he began to wonder if “anything had happened” to Elfrida. She was dreadfully quiet inside there behind the panel. He wished he had not quarrelled with her. Everything was very miserable. He went to the window and looked out, as Elfrida had done, to see if he could see a red dress or a violet dress coming over the downs. But there was nothing. And the time got longer and longer, drawing itself out like a putty snake, when you rub it between your warm hands﻿—and at last, what with misery, and having cried a good deal, and its being long past teatime, he fell asleep on the window-seat.
@@ -300,6 +299,7 @@ She was as much excited as the children over the secret panel, and after tea (wh
 And though Edred and Aunt Edith searched every corner of the secret hiding-place they never found that key.
 
 ===Chinese===
+
 「好了，别犯傻啦，小傻瓜。」伊迪丝姑姑说。「要是想不出别的法子弄你出来，我就跑去喊个锁匠来。可是你瞧，我从车站上来的时候，在小路正当间儿捡到了什么。」
 
 那是一把钥匙。钥匙上拴着一张象牙牌子，牌子上写着几个字：「客厅门，阿登。」
@@ -310,7 +310,7 @@ And though Edred and Aunt Edith searched every corner of the secret hiding-place
 
 然后他们俩搬来厨房的梯凳，找到了暗簧，打开暗板，把满身灰尘的埃尔弗丽达弄了出来。接着伊迪丝姑姑生了厨房的火，烧上水壶；他们吃了茶点——人人都实在饿坏了。伊迪丝姑姑还带来了茶点吃的小蛋糕，上面挂着粉红的糖霜，里头软软的，夹着杏子酱。她是来住过星期日的。
 
-她同孩子们一样，对那暗板兴奋得很。吃过茶点（这时候埃德雷德已把艾米丽（Emily）从车站那趟白跑的差事上叫了回来——她还在那儿没头没脑地找那个包裹呢），姑母带着侄女侄子，把秘密楼梯和密室彻底探了一遍。
+她同孩子们一样，对那暗板兴奋得很。吃过茶点（这时候埃德雷德已把埃米莉从车站那趟白跑的差事上叫了回来——她还在那儿没头没脑地找那个包裹呢），姑母带着侄女侄子，把秘密楼梯和密室彻底探了一遍。
 
 「好多的鸽子毛呀，真了不起！」伊迪丝姑姑说，「准是一年一年堆积下来的。」
 
@@ -454,6 +454,7 @@ At the gate Edred paused. “I’ll make it up now if you like,” he said. “I
 “Yes,” said Edred; “so let’s call it Pax and not waste any *more* time.”
 
 ===Chinese===
+
 「她是真走掉啦。」埃德雷德说，「这下咱们永远别想知道了。偏偏在她正要说地方的时候。我真是觉得，这蠢得没边儿了。」
 
 「蠢得没边儿的是*你*。」埃尔弗丽达气冲冲地说。「你干吗偏要去问她那些蠢衣裳的事？坏就坏在*那上头*。要不是你拿衣裳的事占了她工夫，这会儿她早把地方告诉我们了。好像*衣裳*顶要紧似的！老天爷，我真希望你*偶尔*也试着装出一点脑子来。」
@@ -468,7 +469,7 @@ At the gate Edred paused. “I’ll make it up now if you like,” he said. “I
 
 埃德雷德没有吵。他用靴子踢起尘土，两人阴沉着脸，一声不响地回城堡去了。
 
-到了大门口，埃德雷德站住了。「你要愿意，我现在就跟她和好。」他说。「我也是刚想到——说不定三天是从吵架*收场*算起的呢。」
+到了大门口，埃德雷德站住了。「你要愿意，我现在就跟你和好。」他说。「我也是刚想到——说不定三天是从吵架*收场*算起的呢。」
 
 「我明白了。」埃尔弗丽达说，「那么咱们越拖着不收场——」
 

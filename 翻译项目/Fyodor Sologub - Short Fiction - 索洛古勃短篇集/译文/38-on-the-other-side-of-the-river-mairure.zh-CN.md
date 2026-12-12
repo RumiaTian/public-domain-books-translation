@@ -5,11 +5,6 @@
 
 ===Chinese===
 
-迈鲁雷河彼岸
-
-### I / 一
-
-### I / 
 ===Original===
 
 The two weeks spent by my brother Sin and myself in the magnificent capital, a vicious if splendid city, passed by as quickly and confusedly as the story of a dream. It was astonishing and bewildering to us, this proud imperial city full of human ingenuity and enticement, and we felt far from it, not only because our native villages were far away, but because our morals and customs were further still removed. Alack, too late I learned that the town was not simply wonderful, glorious, noisy, populous, but also fearsone and terrible to the young untried heart fresh with the innocence of the country. It was my fate to endure incomparable temptation and mortification. But my young brother! Ah, that I had never brought him with me to this place!
@@ -50,11 +45,11 @@ That roar, in the quiet of our village nights, had often broken on our hearts te
 
 ===Chinese===
 
-我们先逛了一片几乎望不到边的园子，看见种种奇禽，全关在笼里。有硕大无朋的鸟，巨翅一展，爪子能抓起肥羊；也有几乎没有翅膀的鸟，羽色却美得出奇，叫我们想起在迈鲁雷河沙里捾到的发光的石头；有鸣声婉转、叫我们心醉的鸟，甚至还有会讲本地话的鸟——讲得不很好，却响亮清楚。
-在巨大的水槽里，我们看见了海与河的奇观。在兽笼和玻璃房里，我们看见了毒媳和巨大的眼镜蛇——它们狂怒地张着大口，吐出骇人的信子，叫我们不寒而栗。在它们眼前我们发怆，有一瞬简直钉在地上。据说它们的毒牙和毒囊都拔了，不然，凭蛇眼的魔力，看的人还许被勾去死呢。
+我们先逛了一片几乎望不到边的园子，看见种种奇禽，全关在笼里。有硕大无朋的鸟，巨翅一展，爪子能抓起肥羊；也有几乎没有翅膀的鸟，羽色却美得出奇，叫我们想起在迈鲁雷河沙里捡到的发光的石头；有鸣声婉转、叫我们心醉的鸟，甚至还有会讲本地话的鸟——讲得不很好，却响亮清楚。
+在巨大的水槽里，我们看见了海与河的奇观。在兽笼和玻璃房里，我们看见了毒蛇和巨大的眼镜蛇——它们狂怒地张着大口，吐出骇人的信子，叫我们不寒而栗。在它们眼前我们发怵，有一瞬简直钉在地上。据说它们的毒牙和毒囊都拔了，不然，凭蛇眼的魔力，看的人还许被勾去死呢。
 我们又看了数不清的兽，凶的驯的都有：双峰骆驼，犀牛，河马，长着可怕爪子的、没听说过的兽，鼻子像蛇一样的怪物。
 弟弟辛看了兴高采烈。我呢，被这许多纷繁的印象和情绪、呛人的气味和骇人的声响搅得，越看越糊涂。
-「这就带你们去看一头真正称王的兽，」我们的朋友萨鲁末了说；他还没来得及说出它的名字，我已经被一种说不清的情绪压倒，听见一声吼，叫我扑倒在地。兽苑里千百种啼叫混杂的声音中，莫地腾起一声威胁的吼——迈鲁雷河彼岸林中居住者的声音。
+「这就带你们去看一头真正称王的兽，」我们的朋友萨鲁末了说；他还没来得及说出它的名字，我已经被一种说不清的情绪压倒，听见一声吼，叫我扑倒在地。兽苑里千百种啼叫混杂的声音中，蓦地腾起一声威胁的吼——迈鲁雷河彼岸林中居住者的声音。
 在故乡静静的夜里，那吼声多少回砸在我们心头，告诉我们林中的那位又渴想要一个祭品了；看哪，如今我们在大皇帝的兽苑里听见了它。我伏在地上，等他拣选，心里满是恐惧。我同生命道了别——从前从来没有听得这样近过。
 
 ===Original===

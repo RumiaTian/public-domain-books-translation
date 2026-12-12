@@ -1,4 +1,4 @@
-## Complete List of English Gypsy Words Scattered Through Lavengro and Romany Rye / 《拉文罗》与《罗姆老爷》中散见的英格兰吉普赛语词汇总表
+## Complete List of English Gypsy Words Scattered Through Lavengro and Romany Rye / 《拉文格罗》与《罗姆老爷》中散见的英格兰吉普赛语词汇总表
 ===Original===
 
 Common European Gypsy forms are in parenthesis.
@@ -149,7 +149,7 @@ Chabó的复数。
 （匈牙利语），吉普赛人——*tsigáñ*。
 （匈牙利语，*dörŏg*，雷；*dörgeni*，打雷），打雷了。
 （*Dikava*），看见。
-（*Deniló*或*diniló*），儍瓜。
+（*Deniló*或*diniló*），傻瓜。
 （*Divés*），日子。
 （*lovó*之误）。
 [名词]（斯拉夫语），精魂，灵魂，占卜之灵，魔，鬼。俄语*dux*。
@@ -352,7 +352,7 @@ gorgio的阴性，非吉普赛女子。
 面包。
 （*Manush*），人。
 （*merel*之误）：*merava*、*meresa*、*merela*——他死。
-（*Mukava*），放，让；*mek lis*，掠下它。
+（*Mukava*），放，让；*mek lis*，撂下它。
 我们。
 （*Mensa*），同我们。
 （*Merava*），死。
@@ -538,7 +538,7 @@ ní，吉普赛。
 打铁的，匠。
 （手稿作*sorlo*），早晨；早（？）
 什么样的人？谁？
-儍子。
+傻子。
 （*Isi*），是。
 （*Isán*），你是。
 （源自*sheró*，头），头人，首领。

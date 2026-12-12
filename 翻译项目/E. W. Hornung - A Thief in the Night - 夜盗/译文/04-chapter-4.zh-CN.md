@@ -496,7 +496,7 @@ We rallied round him in a seemly silence. I thought our scribe would put in his 
 “You may say it was a rum place to keep ’em,” continued Lord Thornaby. “But where would you gentlemen stable your white elephants? And these were elephants as white as snow; by Jove, I’ll job them for the future!”
 
 ===Chinese===
-「你们尽可以笑话，搁那地方也真怪，」索恩比勋爵接着说。「可诸位先生，你们会把自家的白象安置在哪儿呢？何况这是白得像雪的白象；老天在上，往后我可要好好摆布它们了！」
+「你们尽可以笑话，搁那地方也真怪，」索恩比勋爵接着说。「可诸位先生，你们会把自家的白象安置在哪儿呢？何况这是白得像雪的白象；老天在上，往后需要时我就去租！」
 
 ===Original===
 And he made merrier over his loss than any of us could have imagined the minute before; but the reason dawned on me a little later, when we all trooped downstairs, leaving the police in possession of the theatre of crime. Lord Thornaby linked arms with Raffles as he led the way. His step was lighter, his gayety no longer sardonic; his very looks had improved. And I divined the load that had been lifted from the hospitable heart of our host.

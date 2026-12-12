@@ -8,7 +8,7 @@ The first authentic trace of Filmer on the page of history is a document in whic
 ===Chinese===
 说到底，征服飞行是千千万万人共同的事业——这个人提出一个设想，那个人做了一次实验，直到最后，只需一次强有力的智慧努力，便可大功告成。然而公众那种不讲情面的偏颇判断，却要从这千千万万人中独独挑出一个人、而且是一个从未飞上过天的人，奉为发现者，正如他们曾把瓦特（Watt）奉为蒸汽的发现者，把史蒂文森（Stephenson）奉为蒸汽机的发明者一样。诚然，在所有被尊崇的名字里，没有一个像可怜的菲尔默（Filmer）那样，所受的尊崇如此荒诞、又如此悲惨——这个怯懦而富有智识的生灵，解开了世世代代以来令世人困惑、乃至略带恐惧的那个难题；这个按下了那枚按钮的人，从此改变了和平与战争，几乎改变了人类生活与幸福的一切境况。科学家的渺小与其科学的伟大之间的反差，这一再令人惊叹的现象，从未有过如此惊人的例证。关于菲尔默的许多事情，如今是、将来也必定依然是晦暗不明的——菲尔默这样的人引不来鲍斯韦尔（Boswell）为之立传——但基本事实和结局却是足够清楚的，还有书信、笔记和零星的提及，可以把全貌拼凑起来。把这一件与那一件拼合在一起，所能复原的关于菲尔默生死的故事，便是如下这一篇。
 
-菲尔默在历史篇章上留下的第一道确凿痕迹，是一份申请书——他以此请求获准成为南肯辛顿（South Kensington）政府实验室物理学科的付费生。他在文中自称是多佛（Dover）一位"军用靴匠"（用俗话来说就是"修鞋匠"）的儿子，并开列了各项考试证明，表明自己在化学和数学方面造诣颇高。他带着几分有失体面的口气，力图以自陈贫寒、境遇不利来为自己的这些才学增色，又把实验室写作他雄心的"牢狱"（gaol）——这一笔误，倒恰好印证了他自称一心潜心于精密科学的说法。这份文件上有批注，表明菲尔默获准得到了这个令人垂青的机会；但直到不久以前，他在这一政府机构里究竟有何成就，却找不到任何痕迹。
+菲尔默在历史篇章上留下的第一道确凿痕迹，是一份申请书——他以此请求获准成为南肯辛顿（South Kensington）政府实验室物理学科领津贴的公费生。他在文中自称是多佛（Dover）一位"军用靴匠"（用俗话来说就是"修鞋匠"）的儿子，并开列了各项考试证明，表明自己在化学和数学方面造诣颇高。他带着几分有失体面的口气，力图以自陈贫寒、境遇不利来为自己的这些才学增色，又把实验室写作他雄心的"牢狱"（gaol）——这一笔误，倒恰好印证了他自称一心潜心于精密科学的说法。这份文件上有批注，表明菲尔默获准得到了这个令人垂青的机会；但直到不久以前，他在这一政府机构里究竟有何成就，却找不到任何痕迹。
 
 ===Original===
 It has now, however, been shown that in spite of his professed zeal for research, Filmer, before he had held this scholarship a year, was tempted, by the possibility of a small increase in his immediate income, to abandon it in order to become one of the ninepence-an-hour computers employed by a well-known Professor in his vicarious conduct of those extensive researches of his in solar physics—researches which are still a matter of perplexity to astronomers. Afterwards, for the space of seven years, save for the pass lists of the London University, in which he is seen to climb slowly to a double first class B. Sc., in mathematics and chemistry, there is no evidence of how Filmer passed his life. No one knows how or where he lived, though it seems highly probable that he continued to support himself by teaching while he prosecuted the studies necessary for this distinction. And then, oddly enough, one finds him mentioned in the correspondence of Arthur Hicks, the poet.
@@ -216,7 +216,7 @@ It came to Filmer that he was the most isolated person in the world.
 
 "一种怪怪的感觉。"菲尔默想继续往前走，可班赫斯特纹丝不动。"我也说不清。也许一会儿就好了。要是不好的话——也许……麦克安德鲁——"
 
-你"不大*舒服*"？班赫斯特说着，盯着他苍白的脸。
+"你不大*舒服*？"班赫斯特说着，盯着他苍白的脸。
 
 "亲爱的！"班赫斯特夫人赶上他们时，他喊道，"菲尔默说他不大*舒服*。"
 

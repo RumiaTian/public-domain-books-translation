@@ -84,10 +84,6 @@ A remote music resounded in his ears, and cloying perfumes were about him. Turni
 
 「我终于来到你这里，正如我来到一切人那里，」她答道，「在我合宜的时辰。」于是埃塔尔（Ettarre）的双手——珠光闪烁、半掩在宝石之下的双手——伸向他的手，伸向那双如此欣然地迎向她的手；宇宙便仿佛围拢过来把他包住，恰似一只手合拢。
 
----
-
-			
-
 ===Original===
 
 Was it as death she came to him in this dream?﻿—as death made manifest as man’s liberation from much vain toil? Kennaston, at least, preferred to think his dreams were not degenerating into such hackneyed crude misleading allegories. Or perhaps it was as ghost of the dead woman he had loved she came, now that he was age-stricken and nearing death, for in this one dream alone he had seemed to be an old man.

@@ -1,4 +1,4 @@
-## XIV The Property Adjoining / 十四 毗邻的产业
+## XIV The Property Adjoining / XIV 毗邻的产业
 
 ===Original===
 The two men halted when they had relocked the door behind them, looking around and listening.
@@ -86,7 +86,7 @@ The entrance stood beside a shop, and when French read its signboard he felt ama
 ===Chinese===
 两人照这个办法办了。确信没有留下任何来过的痕迹之后，他们锁上汽车房，把那枚铜板从大门底下推了出去，然后翻墙回去，先回到营造商的场院，再回到泰特巷。接着，他们绕过街区，走到平行的那条街上——金雀花街（Killowen Street）——开始寻找像是入口的门道。这样的门道有好几处，可在第三处，他们找到了那枚铜板，知道目的地到了。
 
-入口紧挨着一家店铺。弗伦奇读着招牌，不禁又惊又疑。上面写着：「西奥博尔德-格鲁金公司。精制银器。」
+入口紧挨着一家店铺。弗伦奇读着招牌，不禁又惊又疑。上面写着：「西奥博尔德-格鲁金公司。银器制作工匠。」
 
 「老天爷！难道他们当真是在铸假币？」他愕然低语。倘若如此，皇家造币厂那份报告又怎么说？那份报告几乎等于确凿证明假币并没有在流通。可如今这里至少摆着极具暗示性的证据，表明假币正在流通！他照例把那句包罗万象的咒骂骂了一遍，却几乎没能像往常那样消心头之火。
 
@@ -114,7 +114,7 @@ Scarcely had French returned to the Yard when the blow fell. As he sat down at h
 ===Chinese===
 他一直在忙着与本案有关的例行公事。他先打电话给约克路警区的探长，索要有关西奥博尔德-格鲁金公司及其经营的一切可得资料。随后他前往皇家造币厂，报告自己的发现，并尽量委婉地问了一句：他们对半克朗所作的判断，会不会出了差错。
 
-接待他的是一位资历极深的警官，回答斩钉截铁。绝不可能出错。检验结果绝对确凿。管它有没有银器作坊，他送去的那批银币是如假包换的真币。
+接待他的是一位资历极深的官员，回答斩钉截铁。绝不可能出错。检验结果绝对确凿。管它有没有银器作坊，他送去的那批银币是如假包换的真币。
 
 弗伦奇刚回到苏格兰场，当头一棒就落了下来。他刚在办公桌前坐下，电话铃响了。
 
@@ -130,7 +130,7 @@ Nelson Street! Of course, the proprietor of Molly Moran’s boarding house.
 ===Chinese===
 「是弗伦奇探长吗？」一个女人的声音问道，弗伦奇依稀记得这嗓音，却一时想不起是谁。「我是克鲁斯太太（Mrs. Creuse），纳尔逊街 27 号。」
 
-纳尔逊街！当然，是莫莉·莫兰那家包饭公寓的老板娘。
+纳尔逊街！当然，是莫莉·莫兰那家寄宿公寓的老板娘。
 
 「是的，克鲁斯太太。我是弗伦奇探长。有什么事我能效劳吗？」
 
@@ -162,7 +162,7 @@ His first step was to hurry to Chief Inspector Mitchell’s room, tell him the n
 
 每逢危急关头，弗伦奇总能当机立断。他只耽搁了打电话给万花筒电影院、核实老板娘那番话的工夫，便干了起来。有那么约莫三十秒钟，他一动不动地坐着，两眼发直地盯着办公桌上打磨得光亮的木面，脑子里飞快地盘算着该采取哪些措施。随后，他从容不迫、却又一刻不耽误地开始把计划付诸实施。
 
-他做的第一件事，是赶到米切尔探长的房间，把消息告诉他，并大致说明自己应付局面的方案。弗伦奇手里已经握有对团伙三名已查明成员的逮捕令，但现在他还要搜查令：搜韦兰的住宅和事务所，也要搜银器作坊——西奥博尔德-格鲁金公司的 premises。对他提出的全部方案，米切尔都表示同意。
+他做的第一件事，是赶到米切尔探长的房间，把消息告诉他，并大致说明自己应付局面的方案。弗伦奇手里已经握有对团伙三名已查明成员的逮捕令，但现在他还要搜查令：搜韦兰的住宅和事务所，也要搜银器作坊——西奥博尔德-格鲁金公司的厂房。对他提出的全部方案，米切尔都表示同意。
 
 ===Original===
 French next summoned a number of men to his room.
@@ -186,7 +186,7 @@ Again the men nodded, and French went on with his directions.
 “You, Carter, will take two men and bring in Curtice Welland. Here is a warrant which I have had ready for some time. Here is his description and the places, so far as we know, where he is likely to be found. I leave all the details to you. But no bungling! Bring him in, and quickly.”
 
 ===Chinese===
-「据我得到的报告，昨天早上，她照平常的时间离开纳尔逊街的包饭公寓，从此音讯全无。要是这伙人已经把她抓到了手，你们都明白，咱们是一分钟也耽误不得的。」
+「据我得到的报告，昨天早上，她照平常的时间离开纳尔逊街的寄宿公寓，从此音讯全无。要是这伙人已经把她抓到了手，你们都明白，咱们是一分钟也耽误不得的。」
 
 众人又点了点头，弗伦奇继续下达指令。
 
@@ -208,7 +208,7 @@ Harvey disappeared in his turn, and French resumed.
 
 哈维也相继离去，弗伦奇接着说。
 
-「你，皮克福德，去查那家包饭公寓。地址和详情都在这儿。用不着我多提醒。你知道该怎么办。」
+「你，皮克福德，去查那家寄宿公寓。地址和详情都在这儿。用不着我多提醒。你知道该怎么办。」
 
 ===Original===
 So the wheels of the ponderous machine of the C.I.D. began to creak and relentlessly the great trap was set. In addition to Carter and his helpers, men were sent to watch all the places which Welland was known to frequent: his house, his office, the garage, his golf club. Inquiries were to be made from his housekeeper, the other occupiers of the office buildings, the staff in the coachbuilder’s yard and the secretary and other members of the golf club. The three other girls known to be in the clutches of the gang were to be shadowed and any member of the gang seen approaching them was instantly to be secured. Men were despatched to each of the six banks at which Style had lodged half crowns, in case he should be seized with a desire to withdraw his money. The last inquiry French reserved for himself. “Ormsby,” he concluded, “you and I will go and have a look round that silversmiths’ yard. I’ve got a search warrant, but I’ll not use it if I can avoid it. Better get a couple of men to watch the door while we’re inside.”
@@ -272,7 +272,7 @@ The man from the gas oven turned off a tap and slowly approached.
 “Blowed if I could tell. ’E ain’t never asked me ’ome to dinner.”
 
 ===Chinese===
-「我可以等，不着急。」弗伦奇掏出烟盒递过去。「你那位老板，我好像认得，」他闲聊似的接着说，「可我竟把他的名字忘了，真见鬼。他是个中等偏瘦的个子，脸色发白，蓄着一小撮淡色髭须，是不是？眼睛有点外凸？」
+「我可以等，不着急。」弗伦奇掏出烟盒递过去。「你那位老板，我好像认得，」他闲聊似的接着说，「可我竟把他的名字忘了，真见鬼。他是个中等偏瘦的个子，脸色发白，蓄着一小撮淡色髭须，是不是？目光有点直勾勾的？」
 
 「正是他，先生。您学得真是像极了。他姓韦兰，人家都叫他韦兰先生，柯蒂斯·韦兰先生。」
 

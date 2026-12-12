@@ -76,7 +76,7 @@ Sometimes the smoke of forest fires blurs them until they gleam like opals in a 
 
 ===Chinese===
 朝北和朝西望去，你便能望见它们——梦一般的群山在珍珠色与灰色的流云之间浮入天际。它们最早接住日出的一抹微光，最久留住落日的最后一缕颜色。它们是孪生的双峰，把一对峰顶举在加拿大最美丽的城市上空，在整个英帝国以“温哥华双狮”（The Lions of Vancouver）之名而著称。
-有时林火的烟把它们模糊成紫色空气中闪烁的蛋白石，美得言语无法描画。有时斜飞的雨把雾的纱巾披挂在峰顶，峰线渐隐成朦胧的轮廓，消融着，消融着，永远消融进远方。但一年中的大多数日子，太阳用一圈金色环拥这对双璧。月亮用一道银瀑冲洗它们。城里被雨幕罩住的时候，太阳常把它们肩头的积雪染成深橙；但无论晴光还是阴影，它们都岿然不动，向西微笑着俯瞰永不安宁的太平洋，向东俯瞰卡皮拉诺峡谷（Capilano Canyon）的壮美。但印第安诸部族并不以“双狮”称这两座峰。连那位脚步不久前才走进极乐猎场的酋长，也从未听说过这个名字，直到一个恍惚的八月天，我们一同沿着通往峡谷的小径前行时，我对他提起。他对这名字似乎颇为惊讶，我便讲了它得名的缘由，问他可还记得特拉法加广场（Trafalgar Square）上兰西尔（Landseer）雕塑的那对石狮。是的，他记得那两座辉煌的雕塑，他敏锐的眼睛立刻看出了这相似之处。这好像让他很高兴，他清朗的脸上浮起了对遥远旧伦敦的喧嚣萦回的记忆。但“血脉的召唤”更强，很快他便讲起关于这两座峰的印第安传说——我有理由相信，这传说对千万个天天望着双狮峰、却不像印第安人那样爱着它们、也不知道“双姐妹”之秘密的白人来说，是绝对陌生的。这传说从他的唇间流出，用的是他古雅而破碎的英语——那英语从印第安人口中说出时，才最是悦耳动听。他那些无可摹仿的手势，有力、优雅而透彻，像一只配得恰到好处的画框，围拢着一幅精美的画；他沉思的眼睛，就是这幅画悬于其中的光线。“几千年以前，”他开始讲道，“这里还没有这对孪生的峰，像哨兵一样守卫着这日落之滨的门户。它们是在最初的创世之后很久才被安放到那里去的，那时萨加利·泰伊（Sagalie Tyee）（1）塑造了群山，为鲑鱼洄游的大河描画了河道——那是因为祂对祂的印第安儿女的慈爱，和祂对他们所需的深谋。在那些岁月里，太平洋沿岸有许多强大的印第安部族——在大山里，在大弗雷泽河的岸边和源头。印第安的律法统治着大地。印第安的习俗风行。印第安的信仰受人敬奉。那是传说的创造时代，大事迭出，成就了我们今日讲给儿女们的传统。这些传统里最伟大的，也许就是‘双姐妹’的故事，因为我们称她们为‘酋长之女’，我们今日享有的、并已享有无数个月圆月缺的大和平，正归功于她们。沿海诸部族有一个古老的风俗：当我们的女儿从童年跨进妇人的大千世界时，这一时刻必得成为一场极盛的欢庆。一个终有一日可能孕育男婴、孕育战士、孕育勇士的人，在多数国度都备受礼遇；而对我们这些日落之地的部族，她受到的尊崇高于一切人。做父母的照例要大摆波特拉奇宴（potlatch），设下连绵多日的盛宴。整个部族和周围的部族都受邀赴宴。不仅如此，有时一位大泰伊为女儿庆贺，远在海岸上游的、来自遥远北方的、来自内陆的、来自海岛的、来自卡里布（Cariboo）地方的部族，都会被邀作盛宴的宾客。在这欢庆的日子里，姑娘被安置在高座上，一个尊崇的位置，因为她岂不正是待嫁之身？而嫁娶岂不意味着为人之母？为人之母岂不意味着一个更广大的国族——勇敢的儿子们和温柔的女儿们，而他们又将在轮到他们时，赐给我们他们的儿女？
+有时林火的烟把它们模糊成紫色空气中闪烁的蛋白石，美得言语无法描画。有时斜飞的雨把雾的纱巾披挂在峰顶，峰线渐隐成朦胧的轮廓，消融着，消融着，永远消融进远方。但一年中的大多数日子，太阳用一圈金色环拥这对双璧。月亮用一道银瀑冲洗它们。城里被雨幕罩住的时候，太阳常把它们肩头的积雪染成深橙；但无论晴光还是阴影，它们都岿然不动，向西微笑着俯瞰永不安宁的太平洋，向东俯瞰卡皮拉诺峡谷（Capilano Canyon）的壮美。但印第安诸部族并不以“双狮”称这两座峰。连那位脚步不久前才走进极乐猎场的酋长，也从未听说过这个名字，直到一个恍惚的八月天，我们一同沿着通往峡谷的小径前行时，我对他提起。他对这名字似乎颇为惊讶，我便讲了它得名的缘由，问他可还记得特拉法加广场（Trafalgar Square）上兰西尔（Landseer）雕塑的那对石狮。是的，他记得那两座辉煌的雕塑，他敏锐的眼睛立刻看出了这相似之处。这好像让他很高兴，他清朗的脸上浮起了对遥远旧伦敦的喧嚣萦回的记忆。但“血脉的召唤”更强，很快他便讲起关于这两座峰的印第安传说——我有理由相信，这传说对千万个天天望着双狮峰、却不像印第安人那样爱着它们、也不知道“双姐妹山”之秘密的白人来说，是绝对陌生的。这传说从他的唇间流出，用的是他古雅而破碎的英语——那英语从印第安人口中说出时，才最是悦耳动听。他那些无可摹仿的手势，有力、优雅而透彻，像一只配得恰到好处的画框，围拢着一幅精美的画；他沉思的眼睛，就是这幅画悬于其中的光线。“几千年以前，”他开始讲道，“这里还没有这对孪生的峰，像哨兵一样守卫着这日落之滨的门户。它们是在最初的创世之后很久才被安放到那里去的，那时萨加利·泰伊（Sagalie Tyee）（1）塑造了群山，为鲑鱼洄游的大河描画了河道——那是因为祂对祂的印第安儿女的慈爱，和祂对他们所需的深谋。在那些岁月里，太平洋沿岸有许多强大的印第安部族——在大山里，在大弗雷泽河的岸边和源头。印第安的律法统治着大地。印第安的习俗风行。印第安的信仰受人敬奉。那是传说的创造时代，大事迭出，成就了我们今日讲给儿女们的传统。这些传统里最伟大的，也许就是‘双姐妹山’的故事，因为我们称她们为‘酋长之女’，我们今日享有的、并已享有无数个月圆月缺的大和平，正归功于她们。沿海诸部族有一个古老的风俗：当我们的女儿从童年跨进妇人的大千世界时，这一时刻必得成为一场极盛的欢庆。一个终有一日可能孕育男婴、孕育战士、孕育勇士的人，在多数国度都备受礼遇；而对我们这些日落之地的部族，她受到的尊崇高于一切人。做父母的照例要大摆波特拉奇宴（potlatch），设下连绵多日的盛宴。整个部族和周围的部族都受邀赴宴。不仅如此，有时一位大泰伊为女儿庆贺，远在海岸上游的、来自遥远北方的、来自内陆的、来自海岛的、来自卡里布（Cariboo）地方的部族，都会被邀作盛宴的宾客。在这欢庆的日子里，姑娘被安置在高座上，一个尊崇的位置，因为她岂不正是待嫁之身？而嫁娶岂不意味着为人之母？为人之母岂不意味着一个更广大的国族——勇敢的儿子们和温柔的女儿们，而他们又将在轮到他们时，赐给我们他们的儿女？
 “但那是几千年以前，一位大泰伊有两个女儿，同在一个春天长成了妇人，那时第一拨大鲑汛正挤满河道，奥拉利（ollallie）浆果丛开满了沉沉的花。这两个女儿年轻、可爱，而且哦！非常美丽。她们的父亲，那位大泰伊，筹备一场沿海从未见过的盛宴。要一天又一天地欢庆，人们将从许多里格之外赶来，给姑娘们带来礼物，也从酋长那里收下贵重的赠礼；只要欢舞的脚还能跳、欢畅的唇还能笑、宾客的口还能享用酋长的鱼、野味和奥拉利莓，盛情便将一直延续。
 “这桩喜事唯一的阴影是战争，因为大泰伊的部族正与上海岸的印第安人交战——他们住在北方，住在白人称为鲁珀特王子港（Prince Rupert）的地方附近。巨大的战舟沿着整条海岸游弋，战团来回划桨，战歌打破夜的寂静，仇恨、复仇、倾轧、恐怖像大地表面的疮一样处处溃烂。但大泰伊打了几星期的仗之后，转身对战役与流血一笑置之；他每战皆胜，尽可以暂且撇下干戈一星期，为女儿们设宴，绝不容任何敌人插在他与他族规家法之间。于是他对敌人的战号侮慢地置若罔闻；对侵入他自己海岸水域的桨痕傲然不理，并且像一位大泰伊所当为的那样，筹备盛情款待他的族人，以荣耀他的女儿们。
 
@@ -87,7 +87,7 @@ Sometimes the smoke of forest fires blurs them until they gleam like opals in a 
 “ ‘Some day, oh! our father, we may mother a man-child, who may grow to be just such a powerful Tyee as you are, and for this honour that may some day be ours we have come to crave a favour of you﻿—you, Oh! our father.’
 
 ===Chinese===
-"但大宴之前七天，这两个少女手牵着手来到他面前。
+“但大宴之前七天，这两个少女手牵着手来到他面前。
 “‘哦！我们的父亲，’她们说，‘我们可以说话吗？’
 “‘说吧，我的女儿们，我这两位长着四月的眼、六月的心的姑娘’”（若按印第安人更确切的说法，应是早春的眼、初夏的心）。
 “‘终有一天，哦！我们的父亲，我们或许会孕育一个男婴，他或许会长成一位和您一样威严的泰伊；为了这份也许终将属于我们的荣耀，我们来向您恳求一个恩典——您，哦！我们的父亲。’
@@ -99,7 +99,7 @@ Sometimes the smoke of forest fires blurs them until they gleam like opals in a 
 “ ‘So we would desire it,’ they answered.
 
 ===Chinese===
-"‘在这庆典上，你们心里想要什么恩典都是你们的权利，’他和蔼地答道，手指托起她们少女的下巴。‘恩典在你们开口之前就已经属于你们了，我的女儿们。’
+“‘在这庆典上，你们心里想要什么恩典都是你们的权利，’他和蔼地答道，手指托起她们少女的下巴。‘恩典在你们开口之前就已经属于你们了，我的女儿们。’
 “‘为了我们，您可愿意邀请北方那个敌对的大部族——您与之交战的部族——来赴我们的盛宴？’她们毫无惧色地问。
 “‘请他们来赴和平的宴、敬重妇人的宴？’他难以置信地喊道。
 “‘我们正希望如此。’她们答道。
@@ -112,7 +112,7 @@ Sometimes the smoke of forest fires blurs them until they gleam like opals in a 
 This is the Indian legend of “The Lions of Vancouver” as I had it from one who will tell me no more the traditions of his people.
 
 ===Chinese===
-"‘那就这样吧。’他宣布道。‘今日我什么也不能拒绝你们；将来有一天，你们或许会生下儿子，为你们所求的这和平祝福，也为赐下这和平的母亲的父亲祝福。’随后他转向部族所有的年轻人，命令道：‘日落时分，在沿岸所有的岬角上点燃火——迎客之火。驾起你们的独木舟，面向北方，迎接敌人，告诉他们：我，卡皮拉诺人的泰伊，请求——不，命令——他们来与我共赴盛宴，荣耀我的两个女儿。’北方诸部族接到这邀请，便纷纷沿海岸南下，来赴这大和平之宴。他们带来了他们的女人和孩子；带来了野味和鱼、金子和白石珠子、篮子和雕花的木勺、以及精美的织毯，陈放在他们如今承认的君主、大泰伊的脚下。而他也回赠了一场唯有传说的规模可与比拟的波特拉奇宴。长长的、欢欣的白日，长长的、行乐的夜晚，舞蹈与营火，丰盛的食物。战舟卸下了致命的兵器，装满了每日捕获的鲑鱼。敌对的战歌止息了，取而代之的，是舞步的轻软的踏响、妇人的歌声、两个至今犹为宿敌的强大部族的孩子们的游戏——因为他们之间已缔结了一个伟大而长存的兄弟之盟——他们的战歌永远终结了。
+“‘那就这样吧。’他宣布道。‘今日我什么也不能拒绝你们；将来有一天，你们或许会生下儿子，为你们所求的这和平祝福，也为赐下这和平的母亲的父亲祝福。’随后他转向部族所有的年轻人，命令道：‘日落时分，在沿岸所有的岬角上点燃火——迎客之火。驾起你们的独木舟，面向北方，迎接敌人，告诉他们：我，卡皮拉诺人的泰伊，请求——不，命令——他们来与我共赴盛宴，荣耀我的两个女儿。’北方诸部族接到这邀请，便纷纷沿海岸南下，来赴这大和平之宴。他们带来了他们的女人和孩子；带来了野味和鱼、金子和白石珠子、篮子和雕花的木勺、以及精美的织毯，陈放在他们如今承认的君主、大泰伊的脚下。而他也回赠了一场唯有传说的规模可与比拟的波特拉奇宴。长长的、欢欣的白日，长长的、行乐的夜晚，舞蹈与营火，丰盛的食物。战舟卸下了致命的兵器，装满了每日捕获的鲑鱼。敌对的战歌止息了，取而代之的，是舞步的轻软的踏响、妇人的歌声、两个至今犹为宿敌的强大部族的孩子们的游戏——因为他们之间已缔结了一个伟大而长存的兄弟之盟——他们的战歌永远终结了。
 “于是萨加利·泰伊向祂的印第安儿女们微笑：‘我要让这两位明眸的少女不朽。’祂说。祂用掌心捧起酋长的两个女儿，把她们永远安放在高处，因为她们诞下了两个子嗣——和平与兄弟之情——如今各自都是统治这片土地的大泰伊。
 “在山的峰顶上，人们还能望见酋长女儿们的身影，裹在四季的太阳、白雪与星辰里；她们已在这高处伫立了几千年，还将伫立未来几千年，守卫着太平洋沿岸的和平与卡皮拉诺峡谷的宁静。”
 ---
@@ -128,7 +128,7 @@ I saw it first in the slanting light of a redly setting August sun; the little t
 My old *tillicum* lifted his paddle-blade to point towards it. “You know the story?” he asked. I shook my head (experience has taught me his love of silent replies, his moods of legend-telling). For a time we paddled slowly; the rock detached itself from its background of forest and shore, and it stood forth like a sentinel﻿—erect, enduring, eternal.
 
 ===Chinese===
-独一无二，与四周景物截然两样，与其说是自然的奇想，不如说更近乎人手的工艺——它在峡口（the Narrows）的入口处巍然耸立，是一根对称匀停的实心灰岩石柱。视野之内没有相似的地貌，事实上，沿岸上下多少天的桨程之内也没有。在环抱温哥华的种种奇观美景之中——山岳之奇，蹲踞的狮、沉思的河狸，豁开的峡谷，参天的冷杉与雪松——斯夸石（Siwash Rock）都卓然独立、个性分明，仿佛是从另一个天球上落下来的。
+独一无二，与四周景物截然两样，与其说是自然的奇想，不如说更近乎人手的工艺——它在海峡口（the Narrows）的入口处巍然耸立，是一根对称匀停的实心灰岩石柱。视野之内没有相似的地貌，事实上，沿岸上下多少天的桨程之内也没有。在环抱温哥华的种种奇观美景之中——山岳之奇，蹲踞的狮、沉思的河狸，豁开的峡谷，参天的冷杉与雪松——斯夸石（Siwash Rock）都卓然独立、个性分明，仿佛是从另一个天球上落下来的。
 
 我第一次见到它，是在八月一轮红日西斜的余光里；石顶上那一小簇绿灌木，衬着海天的猩红，黑成一团剪影；它那灰色巨石的底座，闪亮如燃烧的、磨光的花岗岩。
 
@@ -198,9 +198,9 @@ As he swam joyously to and fro, a canoe bearing four men headed up the Narrows. 
 “But you shall cease!” they commanded. “We are the men2 of the Sagalie Tyee,3 and we command you ashore out of our way!” (I find in all these Coast Indian legends that the Deity is represented by four men, usually paddling an immense canoe.)
 
 ===Chinese===
-于是那两个人跃入峡口的水中，这时灰色的黎明正爬上东方的天空，整座森林正苏醒进一个崭新欢快的日子。过了一会儿，他带她上了岸，她微笑着悄悄躲进巨树之下。“我必须独自待着，”她说，“但日出时到我这儿来：那时你看见的我，就不会是独自一人了。”他也笑了，返身跃入海中。在他的为父之时即将来临的这个时辰，他必须游，游，游。律法要求他必须洁净，一尘不染地洁净，这样，他的孩子睁开眼睛看这世界时，才有机会把自己的一生活得洁净。他若不一小时又一小时地游下去，他的孩子就要降生给一个不洁的父亲。他必须给孩子一个人生的机运；他绝不能让自己在孩子降生时的不洁拖累孩子。这是部族的律法——以己身代求洁净的律法。
+于是那两个人跃入海峡口的水中，这时灰色的黎明正爬上东方的天空，整座森林正苏醒进一个崭新欢快的日子。过了一会儿，他带她上了岸，她微笑着悄悄躲进巨树之下。“我必须独自待着，”她说，“但日出时到我这儿来：那时你看见的我，就不会是独自一人了。”他也笑了，返身跃入海中。在他的为父之时即将来临的这个时辰，他必须游，游，游。律法要求他必须洁净，一尘不染地洁净，这样，他的孩子睁开眼睛看这世界时，才有机会把自己的一生活得洁净。他若不一小时又一小时地游下去，他的孩子就要降生给一个不洁的父亲。他必须给孩子一个人生的机运；他绝不能让自己在孩子降生时的不洁拖累孩子。这是部族的律法——以己身代求洁净的律法。
 
-他正欢快地来回泅游，一只载着四个男人的独木舟朝峡口上游驶来。这几个人身量魁伟如巨人，他们的桨叶每一落，都搅起巨大的漩涡，翻腾如滚沸的潮水。
+他正欢快地来回泅游，一只载着四个男人的独木舟朝海峡口上游驶来。这几个人身量魁伟如巨人，他们的桨叶每一落，都搅起巨大的漩涡，翻腾如滚沸的潮水。
 
 “让开我们的水道！”他们看见他那棕铜色矫健的身躯随着漂亮的划势一起一伏，便喊道。他冲他们笑了——尽管他们是巨人——回答说，他们一声令下，也不能叫他停止泅游。
 
@@ -222,7 +222,7 @@ The four men were astounded. They consulted together, lighted their pipes, and s
 
 “为了我即将出生的孩子的洁净与纯洁，我什么都敢。我甚至敢面对萨加利·泰伊祂自己；但我的孩子，必须生进一个无瑕的生命。”
 
-四个男人惊愕了。他们彼此相商，点起烟斗，坐下来议事。他们这些萨加利·泰伊的人们，从不曾遭人违抗。如今，为了一个未出世的婴孩，他们被无视、被违抗、几乎被轻慢。那具矫健的棕铜色身体，仍在清凉的水中嬉游；迷信的说法是，他们的独木舟、甚至他们的桨叶，只要碰上一个人的身体，他们神奇的法力便会失掉。俊美的少年酋长径直泅在他们的水道上。他们不敢撞翻他；撞了，他们就会沦得和寻常人一样。他们还在计议，森林中飘出一缕微弱的、奇异的、令人无法抗拒的声音。他们侧耳去听，少年酋长也停桨聆听。那微弱的声音又一次漂过水面。那是一个小小的、小小的婴孩的啼哭。于是四人中掌舵的那一位——他们中间最强壮、最高大的——站起身来，挺直了身子，向初升的太阳张开双臂，吟唱起来；唱的不是对少年酋长抗命的诅咒，而是一个长生不死、永离死亡的许诺。
+四个男人惊愕了。他们彼此相商，点起烟斗，坐下来议事。他们这些萨加利·泰伊的人们，从不曾遭人违抗。如今，为了一个未出世的婴孩，他们被无视、被违抗、几乎被轻慢。那具矫健的棕铜色身体，仍在清凉的水中嬉游；迷信的说法是，他们的独木舟、甚至他们的桨叶，只要碰上一个人的身体，他们神奇的法力便会失掉。俊美的少年酋长径直泅在他们的水道上。他们不敢撞翻他；撞了，他们就会沦得和寻常人一样。他们还在计议，森林中飘出一缕微弱的、奇异的、令人无法抗拒的声音。他们侧耳去听，少年酋长也止住划水聆听。那微弱的声音又一次漂过水面。那是一个小小的、小小的婴孩的啼哭。于是四人中掌舵的那一位——他们中间最强壮、最高大的——站起身来，挺直了身子，向初升的太阳张开双臂，吟唱起来；唱的不是对少年酋长抗命的诅咒，而是一个长生不死、永离死亡的许诺。
 
 ===Original===
 “Because you have defied all things that come in your path we promise this to you,” he chanted; “you have defied what interferes with your child’s chance for a clean life, you have lived as you wish your son to live, you have defied us when we would have stopped your swimming and hampered your child’s future. You have placed that child’s future before all things, and for this the Sagalie Tyee commands us to make you forever a pattern for your tribe. You shall never die, but you shall stand through all the thousands of years to come, where all eyes can see you. You shall live, live, live as an indestructible monument to Clean Fatherhood.”
@@ -236,7 +236,7 @@ Then the four men said, “His wife and child must ever be near him; they shall 
 
 四个男人举起桨，俊美的少年酋长向岸边游去；当他的双足触到海陆相接的那条线时，他化成了石头。
 
-随后四个男人说：“他的妻子和孩子必须永远在他近旁；他们也不得死去，而要活着。”于是他们也被化成了石头。你若深入斯夸石附近林间的洼地，会找到一块大岩石，旁边偎着一块小的。那就是北方来的腼腆的小新娘，身边躺着她出生才一个时辰的婴儿。而从世界的尽头，船只日日轰鸣着、扬着帆驶上峡口。从遥远的跨太平洋诸港，从冰封的北方，从南十字（Southern Cross）照耀的诸陆，它们来来往往，驶过这块活着的岩石——早在它们的船壳成形之前，它就在那里了；当它们的名字都被遗忘，当它们的水手与船长走完自己漫长最后的航程，当它们的货物朽烂、它们的主人无人再记得，它仍将在那里。但那根高高的灰色石柱依旧会立着——一座丰碑，纪念一个人对尚未降生的世代的忠贞——并将长存，自永恒以至永恒。
+随后四个男人说：“他的妻子和孩子必须永远在他近旁；他们也不得死去，而要活着。”于是他们也被化成了石头。你若深入斯夸石附近林间的洼地，会找到一块大岩石，旁边偎着一块小的。那就是北方来的腼腆的小新娘，身边躺着她出生才一个时辰的婴儿。而从世界的尽头，船只日日轰鸣着、扬着帆驶上海峡口。从遥远的跨太平洋诸港，从冰封的北方，从南十字（Southern Cross）照耀的诸陆，它们来来往往，驶过这块活着的岩石——早在它们的船壳成形之前，它就在那里了；当它们的名字都被遗忘，当它们的水手与船长走完自己漫长最后的航程，当它们的货物朽烂、它们的主人无人再记得，它仍将在那里。但那根高高的灰色石柱依旧会立着——一座丰碑，纪念一个人对尚未降生的世代的忠贞——并将长存，自永恒以至永恒。
 
 ## The Recluse / 隐士
 
@@ -364,7 +364,7 @@ He leaned a little backward against a giant boulder, clasping his thin, brown ha
 “Meanwhile, far up the Capilano the banished chief had built his solitary home; for who can tell what fatal trick of sound, what current of air, what faltering note in the voice of the medicine-man had deceived his alert Indian ears? But some unhappy fate had led him to understand that his solitude must be of ten years’ duration, not ten days, and he had accepted the mandate with the heroism of a stoic. For if he had refused to do so his belief was that, although the threatened disaster would be spared him, the evil would fall upon his tribe. Thus was one more added to the long list of self-forgetting souls whose creed has been, ‘It is fitting that one should suffer for the people.’ It was the world-old heroism of vicarious sacrifice.
 
 ===Chinese===
-“‘他死了。’母亲对着她两个男孩婴孩的耳朵哭道。‘他斗不过那逼来的凶邪；它比他强——他，那么强壮、那么骄傲、那么勇敢的人。’
+“‘他死了。’母亲对着她两个男婴的耳朵哭道。‘他斗不过那逼来的凶邪；它比他强——他，那么强壮、那么骄傲、那么勇敢的人。’
 
 “‘他死了。’部族的男人们和女人们应声说。‘我们强壮勇敢的酋长，他死了。’他们就这样哀悼了长长的一年，可歌哭只添新悲；他没有回到他们中间。
 
@@ -396,7 +396,7 @@ He leaned a little backward against a giant boulder, clasping his thin, brown ha
 “But some strange filial intuition told the boys that their sire would some day return. Often they voiced this feeling to their mother, but she would only weep and say that not even the witchcraft of the great medicine-man could bring him to them. But when they were ten years old the two children came to their mother, hand within hand. They were armed with their little hunting-knives, their salmon-spears, their tiny bows and arrows.
 
 ===Chinese===
-“他听见雷鸟翅膀最后的一拍在岩壑间缓缓地、轻轻地、轻轻地消逝，便知道那鸟也在死去，因为它的灵魂正在离开它那庞大的黑躯体，不多时那灵魂便显现于天空。他望得见它在他头顶弯成弓形，随后才启程踏上通往幸福猎场（Happy Hunting Grounds）的迢迢长路，因为雷鸟的灵魂是一道绚烂的半圆虹彩，从一座峰顶跨到另一座峰顶。于是他抬起头来，因为他知道，这正是那年迈的巫医叮嘱他等候的征兆——他漫长放逐已经终结的征兆。
+“他听见雷鸟翅膀最后的一拍在岩壑间缓缓地、轻轻地、轻轻地消逝，便知道那鸟也在死去，因为它的灵魂正在离开它那庞大的黑躯体，不多时那灵魂便显现于天空。他望得见它在他头顶弯成弓形，随后才启程踏上通往极乐猎场的迢迢长路，因为雷鸟的灵魂是一道绚烂的半圆虹彩，从一座峰顶跨到另一座峰顶。于是他抬起头来，因为他知道，这正是那年迈的巫医叮嘱他等候的征兆——他漫长放逐已经终结的征兆。
 
 “而在这许多年里，在下面的潮水之乡，两个棕色小脸的双生子总在孩子气地问：‘我们的父亲在哪里？为什么别的男孩有父亲，我们却没有？’得到的只有那句重复了千百遍的回答：‘你们的父亲不在了。你们的父亲，那位大酋长，死了。’
 
@@ -464,7 +464,7 @@ As she beached, I greeted her with extended eager hands to assist her ashore, fo
 
 ===Chinese===
 鲑汛盛极一时，红鲑的季节差不多结束了。正因为如此，我一再纳闷，我的老朋友克鲁奇曼（klootchman，“女人”）为什么没有出现在捕鱼船队里。她是个不知疲倦的劳作女人，捕鱼的本事足以与丈夫匹敌，一年到头，她念叨的几乎只有即将到来的鱼汛。可偏偏这个季节，她没有在同伴中间露面。船队和罐头厂都不知道她的消息；我问她的族人，他们只回一句没头没尾的话：“她今年不来。”
-可是在一个赤褐色的九月午后，我找到了她。我沿着小径从斯坦利公园的天鹅湖湾懒懒地荡到环着海峡口的岸边，看见她那条优美的、船首高高的独木舟正朝滩头驶来——那是教会区来的蒂利卡姆们最爱靠岸的地方。她的独木舟像一叶梦中之舟，水面极静，四下里悬着一层蓝色的薄霭，像一幅芬芳的面纱，因为卢卢岛（Lulu Island）上的泥炭已经闷烧了好几天，那辛辣的气味和蓝灰的烟霭，把海、岸和天空都变成了一个梦的世界。
+可是在一个赤褐色的九月午后，我找到了她。我沿着小径从斯坦利公园的天鹅湖湾懒懒地荡到环着海峡口的岸边，看见她那条优美的、船首高高的独木舟正朝滩头驶来——那是米逊（Mission）来的蒂利卡姆们最爱靠岸的地方。她的独木舟像一叶梦中之舟，水面极静，四下里悬着一层蓝色的薄霭，像一幅芬芳的面纱，因为卢卢岛（Lulu Island）上的泥炭已经闷烧了好几天，那辛辣的气味和蓝灰的烟霭，把海、岸和天空都变成了一个梦的世界。
 我赶紧沿岸奔上去，用奇努克语向她招呼；她一听见我的声音，便把桨直直举过头顶——印第安人问候的信号。
 她靠岸时，我伸出急切的手迎她上岸，因为克鲁奇曼渐渐上年纪了；虽说她顶着潮水划起桨来，还像个十几岁的少年。
 
@@ -525,7 +525,7 @@ Dear old klootchman! I knew by the dusk in her eyes that she was back in her Lan
 ===Chinese===
 “可族人听说了他的选择，勃然大怒。他们围住他，围成愤慨的一圈。‘你是女人的奴隶，’他们宣称，‘如今你又想让自己做一个女婴的奴隶。我们要一个继承人——一个男娃，将来做我们的大泰伊。等你老了、倦于部族事务了，等你因为血已老而稀、裹着毯子坐在盛夏的太阳里时，一个女娃能帮你什么、帮我们什么？到那时，谁来做我们的大泰伊？’
 “他站在那威胁的一圈中央，双臂环抱，下巴扬起，眼睛硬得像燧石。他的声音冷得像石头，答道：
-“‘她或许会给你这样一个男娃；果真如此，那孩子就是你们的；他将属于你们，不属于我；他将成为族人的所有。但若生的是女娃，她就属于我——她将是我的人。你们不能把她从我身边夺走，像当年把我从我母亲身边夺走、逼我为了部族的事务忘掉我年迈的父亲那样；她属于我，将做我孙儿的母亲，她的丈夫将是我的儿子。’
+“‘她或许会给你们这样一个男娃；果真如此，那孩子就是你们的；他将属于你们，不属于我；他将成为族人的所有。但若生的是女娃，她就属于我——她将是我的人。你们不能把她从我身边夺走，像当年把我从我母亲身边夺走、逼我为了部族的事务忘掉我年迈的父亲那样；她属于我，将做我孙儿的母亲，她的丈夫将是我的儿子。’
 “‘你根本不顾你部族的好处，只顾你自己的心愿和欲望，’他们反叛道。‘倘若鲑汛来得小，我们就没有吃的；倘若没有男娃，我们就没有大泰伊来教我们如何向别的部族讨吃的，我们就得挨饿。’
 
 ===Original===
@@ -547,7 +547,7 @@ Dear old klootchman! I knew by the dusk in her eyes that she was back in her Lan
 “That spring, people from a score of tribes came up to the Fraser for the salmon-run. They came great distances﻿—from the mountains, the lakes, the far-off dry lands, but not one fish entered the vast rivers of the Pacific Coast. The people had made their choice. They had forgotten the honour that a mother-child would have brought them. They were bereft of their food. They were stricken with poverty. Through the long winter that followed they endured hunger and starvation. Since then our tribe has always welcomed girl-children﻿—we want no more lost runs.”
 
 ===Chinese===
-"‘让鲑鱼去吧，’众人喊道，‘给我们一个未来的大泰伊。给我们男娃。’
+“‘让鲑鱼去吧，’众人喊道，‘给我们一个未来的大泰伊。给我们男娃。’
 “于是孩子生下来，是个男娃。
 “‘灾祸要落在你们头上了，’大泰伊哀叹道。‘你们轻贱了做母亲的女人。你们将遭受灾殃、饥馑、饥饿与贫困，哦！愚昧的族人。你们竟不知道一个女娃有多了不起？’
 “那年春天，二十来个部族的人来到弗雷泽河赶鲑汛。他们远道而来——从山里、湖边、遥远的旱地，可太平洋沿岸的大河里一条鱼也没有进来。族人做出了他们的选择。他们忘掉了女婴本会带给他们的荣耀。他们被夺去了食物。他们陷于贫困。在随之而来的漫长冬季里，他们忍饥挨饿。自那以后，我们部族一直欢迎女婴——我们不要再有失落的鲑汛。”
@@ -671,7 +671,7 @@ He laughed﻿—that irresistible, though silent, David Warfield laugh of his th
 He ceased speaking with that far-off cadence in his voice with which he always ended a legend, and for a long time we both sat in silence listening to the rains that were still beating against the window.
 
 ===Chinese===
-"可是一天清晨日出时分，远远的南方，一个小点浮在水面上；正午，它大了些；傍晚，它更大了。月亮升起来，在月光的魔力之下，船尾的男人看清了那是一小块陆地。他整夜守着它变大，破晓时分，怀着欣喜的眼睛望见了贝克山的峰顶。他砍断缆绳，用他年轻有力的双手抓起桨，向南驶去。他们登岸时，水面已退到半山腰。孩子们被抱出船来；美丽的年轻母亲和魁伟的年轻勇士转过身，四目相对，双手相握——相视而笑。
+“可是一天清晨日出时分，远远的南方，一个小点浮在水面上；正午，它大了些；傍晚，它更大了。月亮升起来，在月光的魔力之下，船尾的男人看清了那是一小块陆地。他整夜守着它变大，破晓时分，怀着欣喜的眼睛望见了贝克山的峰顶。他砍断缆绳，用他年轻有力的双手抓起桨，向南驶去。他们登岸时，水面已退到半山腰。孩子们被抱出船来；美丽的年轻母亲和魁伟的年轻勇士转过身，四目相对，双手相握——相视而笑。
 “在贝克山与弗雷泽河之间那片辽阔的土地上，他们扎下新营，盖起新的棚屋；孩子们在那里长大、兴旺、生活、相爱，大地由他们重新住满了人。
 “斯阔米什人说，在贝克山半山通向峰顶处的一道巨大裂隙里，至今还看得见一艘巨大独木舟的轮廓；不过我自己从来没有见过。”
 他停了口，声音里带着他讲完传说时总有的那种悠远余韵；我们俩久久对坐无言，听着仍敲打着窗子的雨声。
@@ -750,7 +750,7 @@ He glanced up quickly, and with one of his all too few radiant smiles, he laughe
 “‘Let him go!’ cried the tribespeople. ‘This unclean monster can only be overcome by cleanliness, this creature of greed can only be overthrown by generosity. Let him go!’ The chiefs and the medicine-men listened, then consented. ‘Go,’ they commanded, ‘and fight this thing with your strongest weapons—cleanliness and generosity.’
 
 ===Chinese===
-“于是萨加利·泰伊（Sagalie Tyee）从天空发话了，说：‘沙克沙克，你把自己变成了一个可憎的东西；你不肯听饥饿者的哀号，不肯听老人病人的呼唤；你不肯分享你的财物；你自绝于你的部族，违背了你族人的古法。现在我要把你变成一个为万人所厌所恨的东西，白人红人一概如此。你将有两颗头，因为你的贪婪有两张咬人的嘴。一张咬穷人，一张咬你自己的黑心；这两张嘴里的獠牙都是毒——毒死饥饿者的毒，毒死你自己的男子气的毒。你那颗黑心将在你秽躯的正中央跳动，刺穿它的人，将把贪婪之病从他的族人中间永远除灭。’第二天早晨，太阳升上北汊（North Arm）时，族人看见一条巨硕的海蛇横卧在水面上。一颗狰狞的头搁在布罗克顿角（Brockton Point）的峭壁上，另一颗搁在米申（Mission）以下、北温哥华西缘的一群礁石上。哪天你若有兴致去那里，我可以指给你看一块巨石上那颗头枕出的凹坑。族人都吓呆了。他们厌恶这怪物，憎恨它，惧怕它。它日复一日卧在那里，两颗怪头昂出水面，一英里长的身子堵死了海峡口（the Narrows）的一切入口、北汊的一切出口。酋长们聚议，巫医们又跳又唱，可咸水蛇纹丝不动。它动不得，因为它是如今统治着白人世界之物的可憎图腾——贪婪，以及对奇奇敏的爱。谁也永远挪不走白人心里的奇奇敏之爱，谁也永远不能让他把一切分给穷人。酋长和巫医们使尽了浑身解数之后，咸水蛇仍旧横卧水上；这时，一个十六岁的俊美少年走向他们，提起萨加利·泰伊的话：‘刺穿怪物心脏的人，将把贪婪之病从他的族人中间永远除灭。’
+“于是萨加利·泰伊（Sagalie Tyee）从天空发话了，说：‘沙克沙克，你把自己变成了一个可憎的东西；你不肯听饥饿者的哀号，不肯听老人病人的呼唤；你不肯分享你的财物；你自绝于你的部族，违背了你族人的古法。现在我要把你变成一个为万人所厌所恨的东西，白人红人一概如此。你将有两颗头，因为你的贪婪有两张咬人的嘴。一张咬穷人，一张咬你自己的黑心；这两张嘴里的獠牙都是毒——毒死饥饿者的毒，毒死你自己的男子气的毒。你那颗黑心将在你秽躯的正中央跳动，刺穿它的人，将把贪婪之病从他的族人中间永远除灭。’第二天早晨，太阳升上北汊（North Arm）时，族人看见一条巨硕的海蛇横卧在水面上。一颗狰狞的头搁在布罗克顿角（Brockton Point）的峭壁上，另一颗搁在米逊（Mission）以下、北温哥华西缘的一群礁石上。哪天你若有兴致去那里，我可以指给你看一块巨石上那颗头枕出的凹坑。族人都吓呆了。他们厌恶这怪物，憎恨它，惧怕它。它日复一日卧在那里，两颗怪头昂出水面，一英里长的身子堵死了海峡口（the Narrows）的一切入口、北汊的一切出口。酋长们聚议，巫医们又跳又唱，可咸水蛇纹丝不动。它动不得，因为它是如今统治着白人世界之物的可憎图腾——贪婪，以及对奇奇敏的爱。谁也永远挪不走白人心里的奇奇敏之爱，谁也永远不能让他把一切分给穷人。酋长和巫医们使尽了浑身解数之后，咸水蛇仍旧横卧水上；这时，一个十六岁的俊美少年走向他们，提起萨加利·泰伊的话：‘刺穿怪物心脏的人，将把贪婪之病从他的族人中间永远除灭。’
 
 “‘让我去试着找到这颗黑心，哦！我部族的伟人们，’他喊道。‘让我向这怪物开战；让我试着把这场瘟疫从我的人民中间除掉。’
 
@@ -776,7 +776,7 @@ He glanced up quickly, and with one of his all too few radiant smiles, he laughe
 
 “‘你的床每天早晨都会有新皮子。’他的母亲简单地说。
 
-“于是特纳斯·泰伊脱去衣裳，只系一条插着猎刀的鹿皮腰带，把他柔韧年轻的身体掷入大海。可是四天期满，他没有回来。有时族人能望见他远远游在水道中央，竭力寻找那条蛇的正中心——它那颗邪恶自私的心就卧在那里；到第五天早晨，他们看见他从海里升起，登上布罗克顿角之巅，张开双臂迎接朝阳。一是几个星期、几个月过去，特纳斯·泰伊仍旧每天游水，搜寻那颗贪婪之心；每天早晨，日出照在他纤细年轻的古铜色身体上闪着光，他站在布罗克顿角的尖顶上张开双臂，迎接将至的白昼，然后从峰顶一跃入海。
+“于是特纳斯·泰伊脱去衣裳，只系一条插着猎刀的鹿皮腰带，把他柔韧年轻的身体掷入大海。可是四天期满，他没有回来。有时族人能望见他远远游在水道中央，竭力寻找那条蛇的正中心——它那颗邪恶自私的心就卧在那里；到第五天早晨，他们看见他从海里升起，登上布罗克顿角之巅，张开双臂迎接朝阳。一连几个星期、几个月过去，特纳斯·泰伊仍旧每天游水，搜寻那颗贪婪之心；每天早晨，日出照在他纤细年轻的古铜色身体上闪着光，他站在布罗克顿角的尖顶上张开双臂，迎接将至的白昼，然后从峰顶一跃入海。
 
 “而在北岸他的家中，他母亲每天清晨为他的床铺上新皮子。季节流转；夏去冬来，冬去夏来。可是过了四年，特纳斯·泰伊才找到大咸水蛇的中心，把猎刀刺进它那颗黑心。它在垂死的痛楚里翻滚着穿过海峡口，在水面上留下一道黑迹。它庞大的身躯开始缩小、干缩；它变得侏儒般矮小、枯萎，最后只剩脊背上累累的骨头；那些骨头被海水漂得雪白、了无生气，不久便沉入离陆地边缘好几里格远的海底。而当特纳斯·泰伊游向家门，他洁净年轻的身体穿过蛇留下的黑迹时，那水变得清澈、碧蓝、闪闪发亮。他连咸水蛇的遗痕也降伏了。
 
@@ -854,7 +854,7 @@ There was a long silence between us after that. I had learned to love silences w
 “Then he came down from the summit of Grouse Mountain. Still chanting his medicine-songs, he entered his canoe and paddled through the colours of the setting sun far up the North Arm. When night fell he came to an island with misty shores of great grey rock; on its summit tall pines and firs encircled like a king’s crown. As he neared it he felt all his strength, his courage, his fearlessness, leaving him; he could see these things drift from him on to the island. They were as the clouds that rest on the mountains, grey-white and half transparent. Weak as a woman, he paddled back to the Indian village; he told them to go and search for the Island, where they would find all his courage, his fearlessness and his strength, living, living forever. He slept then, but﻿—in the morning he did not awake. Since then our young men and our old have searched for the Island. It is there somewhere, up some lost channel, but we cannot find it. When we do, we will get back all the courage and bravery we had before the white man came, for the great medicine-man said those things never die﻿—they live for one’s children and grandchildren.”
 
 ===Chinese===
-"那是一百多年前的事了。那时，温哥华这座大城还只是萨加利·泰伊（Sagalie Tyee）（9）的一个梦。那梦还没有来到白人那里；只有一位伟大的印第安巫医知道，有朝一日，白人的大营地将躺在假溪与内湾之间。这个梦缠住了他；日夜都来——当他在族人中间欢笑宴饮时，或当他独自在森林里吟着古怪的歌、敲着空心的鼓、摇着木制的巫铃以获取更大的法力、为族人中医治病危的人时。这个梦追了他许多年。他变成了很老很老的人，却始终听得见那些声音，洪亮而有力，一如它们最初在他年轻时向他说话时那样；它们说：‘在两条窄窄的咸水之间，白人将扎营，成百成百的，成千成千的。印第安人将学会他们的方式，将像他们那样生活，将变得和他们一样。再没有盛大的战舞，再不与别的强大部族交战；印第安人将仿佛失掉了全部的血性、全部的胆气、全部的自信。’他恨那些声音，恨那个梦；但他全部的法力、全部的大巫术，都驱不走它们。他是整个北太平洋沿岸最强壮的人。他高大魁伟，肌肉如同勒卢（Leloo，林狼）扑杀猎物时那般强健。他能许多天不进饮食；他能搏斗最大的山狮；他能掀翻最凶的灰熊；他能顶着最狂的风划桨，乘上最高的浪。他能迎击敌人，只身屠灭整个部族。他的力气、胆气、法力、英勇，皆是巨人之属。他不知恐惧为何物；海里、森林里，地上、天上，没有什么能征服他。他无所畏惧，无所畏惧。只有这缠人的白人营地将至的梦，他驱不走；那是他一生中唯一想除灭而未能除灭的东西。它把他从宴饮中赶出来，从水边营地里那些快活的棚屋、篝火、歌舞与故事中赶出来——那里鲑鱼成群，鹿下山来饮山溪的水。他离开印第安人的村落，一路吟着他狂野的歌走了。他向上穿过巨林，穿过无路的深苔与缠结的藤蔓，登上白人称之为松鸡山（Grouse Mountain）的山顶。他在那里扎营许多天。不吃食物，不喝水，只是坐着，在黑暗的时辰里、在白昼里，唱着他的巫歌。在他面前——远远地在他脚下——躺着两条咸水之间那窄窄的一条土地。随后，萨加利·泰伊赐给了他望进遥远未来的目力。他望过一百年，就像望过你们称作内湾的水面一样；他看见高大的棚屋紧挨着建起，成百上千——石头和木头的棚屋，还有笔直的长道把它们分隔。他看见这些道上挤满了白人；他听见白人桨落水面的声音，因为那声音不像印第安人那样无声；他看见白人的商栈，看见渔网，听见他们说话。随后那景象像它来时一样渐渐隐去。那条窄窄的土地又是他自己的森林了。
+“那是一百多年前的事了。那时，温哥华这座大城还只是萨加利·泰伊（Sagalie Tyee）（9）的一个梦。那梦还没有来到白人那里；只有一位伟大的印第安巫医知道，有朝一日，白人的大营地将躺在假溪与内湾之间。这个梦缠住了他；日夜都来——当他在族人中间欢笑宴饮时，或当他独自在森林里吟着古怪的歌、敲着空心的鼓、摇着木制的巫铃以获取更大的法力、为族人中医治病危的人时。这个梦追了他许多年。他变成了很老很老的人，却始终听得见那些声音，洪亮而有力，一如它们最初在他年轻时向他说话时那样；它们说：‘在两条窄窄的咸水之间，白人将扎营，成百成百的，成千成千的。印第安人将学会他们的方式，将像他们那样生活，将变得和他们一样。再没有盛大的战舞，再不与别的强大部族交战；印第安人将仿佛失掉了全部的血性、全部的胆气、全部的自信。’他恨那些声音，恨那个梦；但他全部的法力、全部的大巫术，都驱不走它们。他是整个北太平洋沿岸最强壮的人。他高大魁伟，肌肉如同勒卢（Leloo，林狼）扑杀猎物时那般强健。他能许多天不进饮食；他能搏斗最大的山狮；他能掀翻最凶的灰熊；他能顶着最狂的风划桨，乘上最高的浪。他能迎击敌人，只身屠灭整个部族。他的力气、胆气、法力、英勇，皆是巨人之属。他不知恐惧为何物；海里、森林里，地上、天上，没有什么能征服他。他无所畏惧，无所畏惧。只有这缠人的白人营地将至的梦，他驱不走；那是他一生中唯一想除灭而未能除灭的东西。它把他从宴饮中赶出来，从水边营地里那些快活的棚屋、篝火、歌舞与故事中赶出来——那里鲑鱼成群，鹿下山来饮山溪的水。他离开印第安人的村落，一路吟着他狂野的歌走了。他向上穿过巨林，穿过无路的深苔与缠结的藤蔓，登上白人称之为松鸡山（Grouse Mountain）的山顶。他在那里扎营许多天。不吃食物，不喝水，只是坐着，在黑暗的时辰里、在白昼里，唱着他的巫歌。在他面前——远远地在他脚下——躺着两条咸水之间那窄窄的一条土地。随后，萨加利·泰伊赐给了他望进遥远未来的目力。他望过一百年，就像望过你们称作内湾的水面一样；他看见高大的棚屋紧挨着建起，成百上千——石头和木头的棚屋，还有笔直的长道把它们分隔。他看见这些道上挤满了白人；他听见白人桨落水面的声音，因为那声音不像印第安人那样无声；他看见白人的商栈，看见渔网，听见他们说话。随后那景象像它来时一样渐渐隐去。那条窄窄的土地又是他自己的森林了。
 “‘我老了，’他在为族人的忧伤与苦恼中呼喊道。‘我老了，哦，萨加利·泰伊！我很快就要死去，到我父辈的极乐猎场去了。别让我的力气随我一同死去。让我的胆气、我的英勇、我的无畏永远活着。为我的族人保住它们，好让他们坚强得足以忍受白人的统治。为他们保住我活的力气；把它藏起来，让白人永远找不到、看不见它。’
 “随后他从松鸡山顶下来。他一边吟着巫歌，一边上了独木舟，穿过落日的色彩，远远划上北汊。夜幕降临时，他来到一座岛前——雾蒙蒙的岸是巨大的灰色岩石；岛顶上高高的松与杉围成一圈，像一顶王冠。驶近时，他觉得他全部的力气、胆气、无畏正在离他而去；他能看见这些东西从他自己身上漂到岛上。它们像栖在山头的云，灰白色，半透明。他虚弱得像个女人，划回印第安人的村落；他让他们去寻找那座岛，在那里他们会找到他全部的胆气、无畏和力气，活着，永远活着。然后他睡下了，可是——早晨他没有醒来。从那时起，我们的年轻人和老人就一直在寻找那座岛。它就在某处，在某条失落的水道上，但我们找不到。找到的那一天，我们将收回白人来以前我们曾有过的全部胆量和英勇，因为那位大巫医说过，这些东西永不死——它们为人的儿孙活着。”
 
@@ -866,7 +866,7 @@ His voice ceased. My whole heart went out to him in his longing for the lost isl
 他的声音停了。我整个的心都随他一同渴望着那座失落的岛。我想起我所知道的他拥有的那份辉煌的勇气，便这样答道：“可你说这座岛的影子曾落在你身上；不是吗，蒂利卡姆？”
 “是啊，”他半带哀伤地说。“但只是影子而已。”
 
-## Point Grey / 灰岬
+## Point Grey / 灰角
 
 ===Original===
 “Have you ever sailed around Point Grey?” asked a young Squamish *tillicum* of mine who often comes to see me, to share a cup of tea and a taste of *muck-a-muck* that otherwise I should eat in solitude.
@@ -874,7 +874,7 @@ His voice ceased. My whole heart went out to him in his longing for the lost isl
 “Some day, perhaps next summer, I’ll take you there in a sailboat, and show you the big rock at the southwest of the Point. It is a strange rock; we Indian people call it Homolsom.”
 
 ===Chinese===
-“你坐船绕灰岬（Point Grey）航行过吗？”我的一位斯阔米什年轻蒂利卡姆（tillicum，“朋友”）问道。他常来看我，共享一杯茶、尝一点穆卡穆克（muck-a-muck，“吃食”）——不然这些吃食我就得独自一人享用了。
+“你坐船绕灰角（Point Grey）航行过吗？”我的一位斯阔米什年轻蒂利卡姆（tillicum，“朋友”）问道。他常来看我，共享一杯茶、尝一点穆卡穆克（muck-a-muck，“吃食”）——不然这些吃食我就得独自一人享用了。
 “没有，”我承认，我未曾有此荣幸，因为我对英吉利湾变幻莫测的水域了解得还不够，不敢驾着我那条单薄的小独木舟绕它的岬头冒险。
 “哪天，也许明年夏天吧，我带你坐帆船去那儿，让你看看岬角西南边的那块巨岩。那是一块奇岩；我们印第安人叫它霍姆尔索姆（Homolsom）。”
 
@@ -905,7 +905,7 @@ I suggested more tea, and, as he sipped it, he told me the legend that few of th
 
 ===Chinese===
 “‘这下，’西风之神说，‘我可以显显我的伟大了。我要刮起一场风暴，让这些人上不了我的海岸。他们休想安然航行在我的海洋、海湾和水道上。我要把他们撞得粉碎，把他们的身躯送进大海深处，我要取萨加利·泰伊而代之，做全世界的统治者。’于是西风之神刮起了他的风暴。浪掀起山一样高，海沿着海岸抽打、轰鸣。他巨息的吼声听得见在从林间巨树上扭断巨大的枝干，在峡谷间呼啸而下，沿着海岸一连数里格散播着死亡与毁灭。可是载着四人的独木舟，在沸腾海洋的每一个浪峰与浪谷间都端然直行。没有任何卷曲的浪冠或阴沉的深渊能撞毁那条有魔力的船，因为它承载的那些心里盛满了对人类的仁善，而仁善是不死的。
-“那里当时全是岩石和密林，渺无人烟；只有野兽和海鸟到那里躲避西风的肆虐；他却阴沉沉地发怒把它们赶走，在这条狭长的土地上筑起他对抗四人的最后防线。白人把这地方叫做灰岬，但印第安人至今还叫它‘西风战场’。他如今把全部伟力都用来对付那条逼近的独木舟；他把飓风扫向嶙峋的石脊；他使海浪以狂暴之怒沿着狭窄的隘地拍打、回旋；可那条独木舟越来越近、越来越近，像那些海岸一样不可战胜，比死亡本身还要坚强。船头一触到陆地，四人便站起身来，命令西风停止他的战吼；他虽然曾经那般强大，此刻他的声音却颤抖着、呜咽着，弱成一阵柔风，又低作一缕耳语，随后消散于极度的寂静之中。
+“那里当时全是岩石和密林，渺无人烟；只有野兽和海鸟到那里躲避西风的肆虐；他却阴沉沉地发怒把它们赶走，在这条狭长的土地上筑起他对抗四人的最后防线。白人把这地方叫做灰角，但印第安人至今还叫它‘西风战场’。他如今把全部伟力都用来对付那条逼近的独木舟；他把飓风扫向嶙峋的石脊；他使海浪以狂暴之怒沿着狭窄的隘地拍打、回旋；可那条独木舟越来越近、越来越近，像那些海岸一样不可战胜，比死亡本身还要坚强。船头一触到陆地，四人便站起身来，命令西风停止他的战吼；他虽然曾经那般强大，此刻他的声音却颤抖着、呜咽着，弱成一阵柔风，又低作一缕耳语，随后消散于极度的寂静之中。
 “‘哦，你这心肠狠毒的恶神，’四人喊道，‘你身为神祇太过强大，连萨加利·泰伊也无法将你永远抹除；但你要活下去，从今往后要服务于人类，而不是与人为难。你将就地化作石头，只有人们愿意时才可起身。你的生命从今以后要为人类的福祉而在：当渔人的帆僵卧、他的棚屋远在数里格之外时，你要张满他的帆，把他的船吹得畅行无阻，朝他想要的任何方向。你将立在你现在的地方，历经未来千千万万年；凡以桨刃触你的人，都将如愿得到一阵送他回家的风。’”
 
 ===Original===
@@ -916,7 +916,7 @@ My young *tillicum* had finished his tradition, and his great, solemn eyes regar
 ===Chinese===
 我这位年轻蒂利卡姆讲完了他的古传，他那双大而庄重的眼睛半带怅惘地望着我。
 “真希望你能去看看霍姆尔索姆岩，”他说。“因为那就是他——从前西风的泰伊。”
-“你在灰岬附近遭遇过无风吗？”我文不对题地问。
+“你在灰角附近遭遇过无风吗？”我文不对题地问。
 
 ===Original===
 “Often,” he replied. “But I paddle up to the rock and touch it with the tip of my paddle-blade, and, no matter which way I want to go, the wind will blow free for me, if I wait a little while.”
@@ -938,11 +938,11 @@ But the most haunting of all the melodies is the warbling laughter of the Tulame
 As your horses plod up and up the almost perpendicular trail that leads out of the Nicola Valley to the summit, a paradise of beauty outspreads at your feet; the colour is indescribable in words, the atmosphere thrills you. Youth and the pulse of rioting blood are yours again, until, as you near the heights, you become strangely calmed by the voiceless silence of it all﻿—a silence so holy that it seems the whole world about you is swinging its censer before an altar in some dim remote cathedral! The choir-voices of the Tulameen are yet very far away across the summit, but the heights of the Nicola are the silent prayer that holds the human soul before the first great chords swell down from the organ-loft. In this first long climb up miles and miles of trail, even the staccato of the drivers’ long blacksnake whip is hushed. He lets his animals pick their own surefooted way, but once across the summit he gathers the reins in his steely fingers, gives a low, quick whistle, the whiplash curls about the ears of the leaders and the plunge down the dip of the mountain begins. Every foot of the way is done at a gallop. The coach rocks and swings as it dashes through a trail rough-hewn from the heart of the forest; at times the angles are so abrupt that you cannot see the heads of the leaders as they swing around the grey crags that almost scrape the tires on the left, while within a foot of the rim of the trail the right wheels whirl along the edge of a yawning canyon. The rhythm of the hoof-beats, the recurrent low whistle and crack of the whiplash, the occasional rattle of pebbles showering down to the depths, loosened by rioting wheels, have broken the sacred silence. Yet, above all those nearby sounds, there seems to be an indistinct murmur, which grows sweeter, more musical, as you gain the base of the mountains, where it rises above all harsher notes. It is the voice of the restless Tulameen as it dances and laughs through the rocky throat of the canyon, three hundred feet below. Then, following the song, comes a glimpse of the river itself﻿—white-garmented in the film of its countless rapids, its showers of waterfalls. It is as beautiful to look at as to listen to, and it is here, where the trail winds about and above it for leagues, that the Indians say it caught the spirit of the maiden that is still interlaced in its loveliness.
 
 ===Chinese===
-你可曾在“干旱带”（Dry Belt）的谷地里“度假”过？可曾一天又一天坐进一辆摇摇摆摆的驿车，跟在四驾马车后头，当“卷毛”（Curly）或“尼古拉·内德”（Nicola Ned）执起缰绳，赶着他那些机灵的领马和辕马，驰下那些骇人的山道——山道像赤褐色的蛛网丝缕，蜿蜒穿过奥卡纳根（Okanagan）、尼古拉（Nicola）与西米卡米恩（Similkameen）地方的千山万壑？若是到过，你便听过斯库卡姆查克（Skookum Chuck）的召唤——讲契努克语（Chinook）的人这样称呼那些欢腾翻滚的溪流；它们一路唱着穿过峡谷，歌声那样甜美、那样执拗，多少个月圆月缺之后，仍在你聆听过的耳中萦回，而在未来所有的岁月里，你都将听见那些山间河流的声音，唤你归来。
+你可曾在“干旱带”（Dry Belt）的谷地里“度假”过？可曾一天又一天坐进一辆摇摇摆摆的驿车，跟在四驾马车后头，当“卷毛”（Curly）或“尼古拉·内德”（Nicola Ned）执起缰绳，赶着他那些机灵的领马和辕马，驰下那些骇人的山道——山道像赤褐色的蛛网丝缕，蜿蜒穿过奥卡纳根（Okanagan）、尼古拉（Nicola）与西米卡米恩（Similkameen）地方的千山万壑？若是到过，你便听过斯库卡姆查克（Skookum Chuck）的召唤——讲奇努克语（Chinook）的人这样称呼那些欢腾翻滚的溪流；它们一路唱着穿过峡谷，歌声那样甜美、那样执拗，多少个月圆月缺之后，仍在你聆听过的耳中萦回，而在未来所有的岁月里，你都将听见那些山间河流的声音，唤你归来。
 
 但一切旋律中最萦回不去的，是图拉米恩（Tulameen）啭鸣般的笑声；它那细腻的音调，远比尼亚加拉（Niagara）喉音般的雷霆更有力量、传得更远。正因如此，尼古拉地方的印第安人至今仍守着他们古老的故事：图拉米恩河载着一个少女的灵魂，缠结在它蜿蜒河道的美妙奇景里；这灵魂永远无法挣脱峡谷、升上高处、随它的同伴们同赴极乐猎场（Happy Hunting Grounds），却甘愿把它的笑声、它的呜咽、它寂寞的低语、它对伴侣更寂寞的呼唤，交织进那永远歌唱在西部星辰之下的水声的野乐里。
 
-当你的马一步一步登上那条从尼古拉谷通往山巅的近乎垂直的小径，一片美的天堂便在你脚下铺展开来；那颜色非言语所能形容，那空气令你震颤。青春与奔涌血脉的搏动重又归于你，直到临近高处，那万籁俱寂的无声奇异地使你平静下来——那静默如此神圣，仿佛你四周的整个世界，正在某座幽暗邈远的大教堂里，向一座祭坛摇动香炉！图拉米恩的唱诗之声还在山巅那一边的远处，而尼古拉高地的静默，是管风琴楼廊里最初的宏大和弦涌下来之前，把人的灵魂捧持住的无声祷告。在这头一段攀上数里又数里山径的长途中，连车夫那根长黑蛇鞭爆豆般的脆响也屏息了。他由着他的牲口自己拣稳当的路走；可一旦翻过山巅，他便把缰绳收进钢铁般的手指，低低地、急促地打一声呼哨，鞭梢在领马的耳际一卷，俯冲下山便开始了。这一路的每一尺都在疾驰。驿车摇晃着、摆荡着，冲过一条从森林腹地粗凿出来的山径；有时弯角陡得叫你根本看不见领马的头——正当它们绕过左边几乎擦着车胎的灰色峭岩，右轮离山径边缘不到一尺，贴着一道豁开的峡谷边沿飞旋。蹄声的节律，鞭梢一声接一声的低哨与脆响，被狂奔的车轮震松、阵雨般泻入深谷的碎石偶尔一响，早已打破了那神圣的静默。然而在这一切近旁的声响之上，仿佛还有一缕依稀的低吟，随着你下到山麓，愈来愈甜、愈来愈入乐，到了那里，它便升盖过一切更粗粝的音响。那是永不安分的图拉米恩的声音，在三百尺之下，在峡谷岩石的喉管里舞蹈、欢笑。随后，循着歌声，河流本身也映入眼帘——它通身裹着无数急滩与道道飞瀑织成的白纱。它看起来的美，不亚于它听起来的美；而正是在这里，在山径绕着它、在它上方蜿蜒许多里格的地方，印第安人说，它捉住了那至今仍交织在它秀美之中的少女的灵魂。
+当你的马一步一步登上那条从尼古拉谷通往山巅的近乎垂直的小径，一片美的天堂便在你脚下铺展开来；那颜色非言语所能形容，那空气令你震颤。青春与奔涌血脉的搏动重又归于你，直到临近高处，那万籁俱寂的无声奇异地使你平静下来——那静默如此神圣，仿佛你四周的整个世界，正在某座幽暗邈远的大教堂里，向一座祭坛摇动香炉！图拉米恩的唱诗之声还在山巅那一边的远处，而尼古拉高地的静默，是管风琴楼廊里最初的宏大和弦涌下来之前，把人的灵魂捧持住的无声祷告。在这头一段攀上一英里又一英里山径的长途中，连车夫那根长黑蛇鞭爆豆般的脆响也屏息了。他由着他的牲口自己拣稳当的路走；可一旦翻过山巅，他便把缰绳收进钢铁般的手指，低低地、急促地打一声呼哨，鞭梢在领马的耳际一卷，俯冲下山便开始了。这一路的每一英尺都在疾驰。驿车摇晃着、摆荡着，冲过一条从森林腹地粗凿出来的山径；有时弯角陡得叫你根本看不见领马的头——正当它们绕过左边几乎擦着车胎的灰色峭岩，右轮离山径边缘不到一英尺，贴着一道豁开的峡谷边沿飞旋。蹄声的节律，鞭梢一声接一声的低哨与脆响，被狂奔的车轮震松、阵雨般泻入深谷的碎石偶尔一响，早已打破了那神圣的静默。然而在这一切近旁的声响之上，仿佛还有一缕依稀的低吟，随着你下到山麓，愈来愈甜、愈来愈入乐，到了那里，它便升盖过一切更粗粝的音响。那是永不安分的图拉米恩的声音，在三百英尺之下，在峡谷岩石的喉管里舞蹈、欢笑。随后，循着歌声，河流本身也映入眼帘——它通身裹着无数急滩与道道飞瀑织成的白纱。它看起来的美，不亚于它听起来的美；而正是在这里，在山径绕着它、在它上方蜿蜒许多里格的地方，印第安人说，它捉住了那至今仍交织在它秀美之中的少女的灵魂。
 
 ===Original===
 It was in one of the terrible battles that raged between the valley tribes before the white man’s footprints were seen along these trails. None can now tell the cause of this warfare, but the supposition is that it was merely for tribal supremacy﻿—that primeval instinct that assails the savage in both man and beast, that drives the hill-men to bloodshed and the leaders of buffalo herds to conflict. It is the greed to rule; the one barbarous instinct that civilization has never yet been able to eradicate from armed nations. This war of the tribes of the valley lands was of years in duration; men fought, and women mourned, and children wept, as all have done since time began. It seemed an unequal battle, for the old, experienced, war-tried chief and his two astute sons were pitted against a single young Tulameen brave. Both factors had their loyal followers, both were indomitable as to courage and bravery, both were determined and ambitious, both were skilled fighters.
@@ -1131,7 +1131,7 @@ I did not answer, only looked across the pulsing waters toward the Grey Archway,
 “But the laws of the great Haida tribe prevailed. Its wise men said, ‘Give the girl to the greatest man, give her to the most powerful, the richest. The man of magic must have his choice.’
 
 ===Chinese===
-"亚达是海达（Haida）部族最可爱的女儿。从各岛、从大陆、从上游斯基纳（Skeena）地方来的年轻勇士，都盼着把她带回他们遥远的棚屋，但他们总是独自归去。她是所有海岛少女中最被人渴望的一位：美丽、勇敢、娴静，是她母亲的亲生女儿。
+“亚达是海达（Haida）部族最可爱的女儿。从各岛、从大陆、从上游斯基纳（Skeena）地方来的年轻勇士，都盼着把她带回他们遥远的棚屋，但他们总是独自归去。她是所有海岛少女中最被人渴望的一位：美丽、勇敢、娴静，是她母亲的亲生女儿。
 “可是有一位大人物，一位非常大的人物——一个巫医，有本事，有权势，有影响，老了，老得可怜，而且非常、非常富有；他说：‘亚达该做我的妻子。’还有一个年轻的渔夫，英俊、忠诚、孩子气、贫穷，哦！穷极了，却又年轻得光芒四射；他也说：‘亚达该做我的妻子。’
 “可亚达的母亲坐在一旁，思量着、梦想着，做母亲的总是这样。她自言自语：‘大巫医有权势，有巨富，有神奇的魔法，为什么不把她给他？可乌尔卡（Ulka）有那颗少年的心、少年的俊美；他很勇敢，很强壮，为什么不把她给他？’
 “可伟大的海达部族的律法占了上风。它的智者们说：‘把姑娘给最伟大的人，给最有权势、最富有的人。有魔法的人理应优先挑选。’
@@ -1252,7 +1252,7 @@ He smiled. The anxious look vanished. “I was right,” he said; “you do know
 我正为这女儿的一片深心的奇异故事出神，一面注视着海天，想找出一点端倪，猜出那必不可免的后续——我的蒂利卡姆像他所有的族人一样，必定留到合适的时机才肯说出来。
 距轮船一石之遥的暗色水面上，有什么东西一闪而过。我俯身向前，凝神细看。两条银色的鱼正在海面上一连串地小跃小潜，鱼身映着落日最后的色彩，像闪光的珠宝。我很快看了看蒂利卡姆。他正望着我——那半带哀伤的眼睛里盛满了焦灼。
 “那两条银色的鱼呢？”我问。
-他微笑了。焦灼的神色消失了。“我说对了，”他说，“你确实了解我们和我们的习俗，因为你是我们的人。是的，那对鱼只在这些水域里出现；从来只有两条。她们就是亚达和她的伴侣，在寻找那位海达女人的魂灵——她的母亲。”
+他微笑了。焦灼的神色消失了。“我说对了，”他说，“你确实了解我们和我们的习俗，因为你是我们的人。是的，那对鱼只在这些水域里出现；从来只有两条。他们就是亚达和她的伴侣，在寻找那位海达女人的魂灵——她的母亲。”
 
 ## Deadman’s Island / 死人岛
 
@@ -1388,7 +1388,7 @@ The chief sighed. “We have no such men now, no fighters like those men, no hea
 “ ‘Take me, but release my wife and boy-baby.’
 
 ===Chinese===
-"‘要我的命吧，把我的老父亲还给我。’
+“‘要我的命吧，把我的老父亲还给我。’
 “‘要我的命吧，为我部族留下我的小妹妹。’
 “‘要我的命吧，放了我的妻子和男婴。’
 
@@ -1410,7 +1410,7 @@ The chief sighed. “We have no such men now, no fighters like those men, no hea
 The clustering pines and the outlines of the island’s margin were now dusky and indistinct. Peace, peace lay over the waters, and the purple of the summer twilight had turned to grey, but I knew that in the depths of the undergrowth on Deadman’s Island there blossomed a flower of flaming beauty; its colours were veiled in the coming nightfall, but somewhere down in the sanctuary of its petals pulsed the heart’s blood of many and valiant men.
 
 ===Chinese===
-"多了不起的人啊！”酋长讲完这个奇异的传说时，我近乎耳语地说。
+“多了不起的人啊！”酋长讲完这个奇异的传说时，我近乎耳语地说。
 “是啊，了不起的人！”他应道。“白人叫它死人岛。那是他们的叫法；但我们斯阔米什人叫它‘死人之岛’。”
 成簇的松树和小岛边缘的轮廓此刻已昏暗模糊。安宁，安宁笼罩着水面，夏日薄暮的紫色已转成灰色；但我知道，在死人岛的灌木深处，有一朵火焰般绚烂的花在开放；它的颜色虽已隐入渐临的夜色，但在它花瓣的圣所深处某处，搏动着许多英勇男儿的心血。
 
@@ -1483,7 +1483,7 @@ Here I interrupted the chief. “How came the Frenchmen in a Russian sealer?” 
 
 ===Chinese===
 “船员们登上猎海豹船时，在岸上观望的女人们看见许多人突然抽搐起来：有的倒在甲板上；有的蹲缩发抖，像患了麻痹症；有的扭动片刻便瘫软倒下，仿佛浑身无骨；只有那两个法国人挺立如初，强壮而生机勃勃——斯阔米什灵符已经降服了他们的敌人。小猎海豹船扬帆驶出海湾时，指挥它的是两名法国人——他们作为俘虏进入这些水域，离去时已是征服者。瘫痪的俄国人比无用还不如，他们的下场如何，酋长就说不上了；想必是被抛下了海。托仁慈命运的一臂之力，两个法国人终于抵达了法国海岸。
-“关于他们驶出海湾之后的行踪，传统含混不清，连斯阔米什人那永远浪漫、色彩斑斓的想象力，也从未给这个美丽天真却又奇异地切合历史的童话补足细节。但战争的号角声、遍及欧洲的鼓声，把消息传回了太平洋沿岸的莽莽林海：伟大的斯阔米什“灵符”终于送到了拿破仑本人手中；自此以后，他的功业一路凯歌，一仗接一仗地取胜，一国接一国地征服；若不是那桩降临到战士头上的最惨烈的灾祸，他终会成为世界的主宰。”
+“关于他们驶出海湾之后的行踪，传统含混不清，连斯阔米什人那永远浪漫、色彩斑斓的想象力，也从未给这个美丽天真却又奇异地切合历史的童话补足细节。但战争的号角声、遍及欧洲的鼓声，把消息传回了太平洋沿岸的莽莽林海：伟大的斯阔米什‘灵符’终于送到了拿破仑本人手中；自此以后，他的功业一路凯歌，一仗接一仗地取胜，一国接一国地征服；若不是那桩降临到战士头上的最惨烈的灾祸，他终会成为世界的主宰。”
 “那是什么灾祸，酋长？”我问，为他对这位伟大的历史军人和战略家的了解而惊叹。
 
 ===Original===
@@ -1520,7 +1520,7 @@ And, like the cathedral trees, the lure once lived, a human soul, but in this in
 ===Chinese===
 斯坦利公园（Stanley Park）里有一条尽人皆知的小径，通向我总爱称作“大教堂树”（Cathedral Trees）的地方——那是五六株森林巨木，以壮丽绝伦的高峻在头顶拱起穹顶。但普天之下，没有一座大教堂的大理石柱或玛瑙柱，能与这些笔直、洁净、充盈着生命汁液与生命之血的褐色树身争辉。没有一幅壁画，能与它们在你和远天之间垂挂的镂空花边比精致。没有一种铺砖、马赛克或镶嵌大理石，比它们脚下铺展开的赤裸、赤褐而芬芳的地表更迷人。它们是自然造物之建筑的极致；在营造它们时，她胜过了自己从前的全部构想。她再也创不出更无瑕的设计，再也立不起更完美的殿宇。但神工塑造的树木与人力建造的大教堂，有一项共同的精妙特质——神圣的氛围。我们大多数人瞻仰过一座庄严的大教堂后，心里都会生出更良善的冲动；而我们任何人立在那庄严的巨木群中，都不可能不经历某种升华的思绪，不可能不让我们粗粝的天性得到某种淬炼。或许，读过这则小传说的人，今后再望那些大教堂树时，都会想起它们所蕴藏的荣美灵魂——因为按沿海印第安人的说法，它们确实庇护着人的灵魂；而这个世界之所以更美好，正因为它们曾经拥有伟人的言语与伟人的心。
 
-我的蒂利卡姆（tillicum）给我讲这传说时，并没有用“魅惑”（lure）这个词。契努克语（Chinook）里没有与它相当的词，但他那双会说话的手做出的手势，把一种介于磁力与魅惑之间的特质表达得那样清楚，于是我便选中了“魅惑”这个词，作为对他心意最贴切的传达。过了大教堂树再走几码，一条荒草蔓径的废弃小径向右拐进密林深处。只有印第安人的眼睛才辨得出那条小径，而印第安人也绝不肯轻易走近巨木群右边的那片园地。今世也罢，来世也罢，无论什么都诱不动一个沿海印第安人走进公园荒野部分那些幽密的中心，因为那里面正狡黠地藏着一个人人都信的“魅惑”。全区没有一个部族不知道这则奇异的传说。你会从聚集在鹰港（Eagle Harbour）捕鱼的人们那里听到这故事，从弗雷泽河（Fraser River）诸部族、从峡口（the Narrows）的斯阔米什人（Squamish）、从米逊（Mission）、从湾内上游、甚至从北本德（North Bend）的部族那里听到；但没有人会自愿给你当向导，因为只要一度进入魅惑的“气场”，再想离开它，是人力所不可能的。你的意志力萎缩，你的智力凋残，你的双脚拒绝引你循直路出去；你将绕着这团磁石永远、永远地打转——即便死亡好意来援救你，你那不灭的魂灵也将继续那无尽的盘旋，被它挡在极乐猎场（Happy Hunting Grounds）的门外。
+我的蒂利卡姆（tillicum）给我讲这传说时，并没有用“魅惑”（lure）这个词。奇努克语（Chinook）里没有与它相当的词，但他那双会说话的手做出的手势，把一种介于磁力与魅惑之间的特质表达得那样清楚，于是我便选中了“魅惑”这个词，作为对他心意最贴切的传达。过了大教堂树再走几码，一条荒草蔓径的废弃小径向右拐进密林深处。只有印第安人的眼睛才辨得出那条小径，而印第安人也绝不肯轻易走近巨木群右边的那片园地。今世也罢，来世也罢，无论什么都诱不动一个沿海印第安人走进公园荒野部分那些幽密的中心，因为那里面正狡黠地藏着一个人人都信的“魅惑”。全区没有一个部族不知道这则奇异的传说。你会从聚集在鹰港（Eagle Harbour）捕鱼的人们那里听到这故事，从弗雷泽河（Fraser River）诸部族、从海峡口（the Narrows）的斯阔米什人（Squamish）、从米逊（Mission）、从湾内上游、甚至从北本德（North Bend）的部族那里听到；但没有人会自愿给你当向导，因为只要一度进入魅惑的“气场”，再想离开它，是人力所不可能的。你的意志力萎缩，你的智力凋残，你的双脚拒绝引你循直路出去；你将绕着这团磁石永远、永远地打转——即便死亡好意来援救你，你那不灭的魂灵也将继续那无尽的盘旋，被它挡在极乐猎场（Happy Hunting Grounds）的门外。
 
 而且，与大教堂树一样，这魅惑也曾活过，是一个人的灵魂，只是这一次是一个堕落的、而非成圣的灵魂。印第安人关于善恶在人身体里各得什么果报的信仰，是非常美的。萨加利·泰伊（Sagalie Tyee）（11）自有祂使二者各自不朽的方式。那些存心作恶的人，心里没有仁慈的人，嗜血、残忍、记仇、无情的人，萨加利·泰伊就把他们变成坚硬的石头，石头上容不得任何生长，连苔藓和地衣也不生——因为这些石头内里没有一丝潮气，正如他们邪恶的心里缺少人类慈爱的乳汁。唯一一桩出了名的例外——一个好人被化作石头——是斯夸石（Siwash Rock）那一例；但印第安人对你讲起它时会满意地微笑，一面唤你注意那株覆在这帝王般的碑石顶上的小树。他说，那棵树一直在那里，向诸族昭示：这人心中的善，即使在他的肉身消逝之后，仍在继续生长。另一方面，萨加利·泰伊把仁善的人——那些宽厚、慈悲、有同情心、慷慨而有爱心的人——变成树，好叫他们死后仍能永远造福全人类；他们可以结出果实，遮出荫凉，供出庇护，凭它们作建材与柴薪的用处，给生者以无穷的服务。它们的汁液与树脂、它们的纤维、叶与花，滋补、哺养、维系着人的身体；树不生出任何恶——一切，一切都是善，是诚挚，是扶助与生长。它们给飞鸟以庇护，给风以音乐；弓与箭、独木舟与桨、木碗、木勺和篮子，都从它们身上雕削而来。它们对人类的服务无价；给你讲这故事的印第安人，会把树的这些品性与美德一一数给你听。难怪萨加利·泰伊选中它们，作善灵魂与伟灵魂的居所。
 
@@ -1536,7 +1536,7 @@ So the Four Men entered their giant canoe, and headed, as was their custom, up t
 
 这个受诅咒的灵魂，曾经寄居在一个巫妇的身体里。她沿岸边上下行走，漂洋过海，深入内陆，把她的凶眼投向无辜的人们，给他们带来说不尽的灾祸与疾病。她随身带着那剂人人笃信的著名的“坏药”（Bad Medicine）——那药能叫战士的手臂在战场上发软，能造成残疾，能毒害心智与品性，能催生癫狂，能滋生瘟疫与疫疠；一言以蔽之，它是人类可能遭遇的一切灾祸的种子。这巫妇自己却免于一死；一代人出生、老去、死去，另一代人在原地兴起，巫妇却照旧四处游走，一颗心整个与她的人类作对。她的行径是恶的，她的居心是毒的。她毁人的心、人的身、人的魂；她以眼泪为荣，以不幸为乐，把它们撒遍她漂泊所至的每个角落。萨加利·泰伊在祂高天的居所里，为祂受苦的人类儿女们哀伤落泪。祂不敢让她死去，因为她的魂灵仍会继续作恶。祂在盛怒之中向祂的四使者（Four Men，恒代表神明）降下旨意：把这巫妇变成一块石头，将她的魂灵锁进石心，好把她身上的诅咒从这不幸的种族身上解除。
 
-于是四使者登上他们巨大的独木舟，照他们的惯例向峡口上游进发。将近如今所称的普罗斯佩克特角（Prospect Point）时，他们听见头顶的高地上传来一阵笑声；举目望去，只见那巫妇正肆无忌惮地嘲弄他们。他们登了岸，攀上岩石追赶；她舞着退走，像一缕鬼火似的闪避着他们，一面讥诮地向他们喊道：
+于是四使者登上他们巨大的独木舟，照他们的惯例向海峡口上游进发。将近如今所称的普罗斯佩克特角（Prospect Point）时，他们听见头顶的高地上传来一阵笑声；举目望去，只见那巫妇正肆无忌惮地嘲弄他们。他们登了岸，攀上岩石追赶；她舞着退走，像一缕鬼火似的闪避着他们，一面讥诮地向他们喊道：
 
 ===Original===
 “Care for yourselves, oh! men of the Sagalie Tyee, or I shall blight you with my evil eye. Care for yourselves and do not follow me.” On and on she danced through the thickest of the wilderness, on and on they followed until they reached the very heart of the seagirt neck of land we know as Stanley Park. Then the tallest, the mightiest of the Four Men, lifted his hand and cried out: “Oh! woman of the stony heart, be stone forevermore, and bear forever a black stain for each one of your evil deeds.” And as he spoke the witch-woman was transformed into this stone that tradition says is in the centre of the park.
@@ -1593,7 +1593,7 @@ Up the stretch of False Creek the man and monster drove their course, where a ce
 
 ===Chinese===
 只有一次，他的机巧辜负了他；只有一次，大自然以她那张神秘的水路与陆上诱饵织成的大网难倒了他。那一次，他被引到了一条无人知晓的河流的河口——这条河千百年来一直躲着世人的发现，但据印第安人说，它至今仍在某条埋藏的河道里一路歌唱着，从那个湖泊流向大海。
-那时他正在如今的灰岬（Point Grey）沿岸猎海豹。他的独木舟渐渐向内陆蹭近，沿着海岸一路上行到假溪（False Creek）的口上。在这里，他遇上了一只海豹中的王者——一头庞大的生灵，猎人的眼睛顿时一亮：这是配得上他身手的猎物。为了这份特别的收获，他要掷出那支驼鹿骨鱼叉。它从未辜负过他的父亲、他的祖父、他的曾祖父。他知道它此刻也不会辜负他。独木舟里躺着一条又长又韧的雪松纤维绳。多少双巧手编织搓捻了这根绳，捶打它、给它上油，直到它像一条蛇一样柔软灵活。他把绳系在叉头上，手起叉出，正中目标。那巨兽一阵颤抖，发出一声像受伤孩童似的哀鸣，一头扎进海里。它以巨鱼般的迅疾和力量，乘着涨潮向内陆疾窜而去；卡皮拉诺把绳放到最长，绳一绷紧，他便觉出独木舟向前一跃——被那巨兽的神力拖着走，那家伙把水面搅成一个个漩涡，仿佛浑身长着鲸鱼的神力与品性。
+那时他正在如今的灰角（Point Grey）沿岸猎海豹。他的独木舟渐渐向内陆蹭近，沿着海岸一路上行到假溪（False Creek）的口上。在这里，他遇上了一只海豹中的王者——一头庞大的生灵，猎人的眼睛顿时一亮：这是配得上他身手的猎物。为了这份特别的收获，他要掷出那支驼鹿骨鱼叉。它从未辜负过他的父亲、他的祖父、他的曾祖父。他知道它此刻也不会辜负他。独木舟里躺着一条又长又韧的雪松纤维绳。多少双巧手编织搓捻了这根绳，捶打它、给它上油，直到它像一条蛇一样柔软灵活。他把绳系在叉头上，手起叉出，正中目标。那巨兽一阵颤抖，发出一声像受伤孩童似的哀鸣，一头扎进海里。它以巨鱼般的迅疾和力量，乘着涨潮向内陆疾窜而去；卡皮拉诺把绳放到最长，绳一绷紧，他便觉出独木舟向前一跃——被那巨兽的神力拖着走，那家伙把水面搅成一个个漩涡，仿佛浑身长着鲸鱼的神力与品性。
 人与兽就这样一路较劲，冲上假溪的长长水面——一个世纪之后，大城市的桥梁将要凌空飞架在这里的水上。他们各为制胜而拼搏；谁也不衰减，谁也不动摇——一个拖着，一个驾着。到头来，这将是一场兽智与人智的较量，而非蛮力的比拼。当他们逼近如今缅街大桥把影子投在水面的地方时，那巨兽腾身跃向高空，随即一头扎进深水。这一撞，把绳从卡皮拉诺手中扯脱了。绳嗒嗒地刮过船舷滑了出去。他伫立呆望着绳消失的地方——兽赢了。退潮时，这印第安人搜寻过。他的猎物、他珍贵的驼鹿骨鱼叉、他的雪松纤维绳，踪影全无。失去了后者，他坚信自己作为猎人的运气也将随之而去。于是他一连许多个月守巡在假溪口。他那优美的、船首高高的独木舟很少再沾别处的水，可海豹王再也没有出现。他常常把漂荡的长缕海草错当成他失去的雪松纤维绳。他用别的鱼叉、别的雪松纤维绳、用桨叶和巧设的陷阱把那些水草从固着处弄脱，可它们滑腻的身躯总从他急切的手里溜走：他最好的鱼叉连同那圈绳，永远地去了。
 
 ===Original===
@@ -1602,9 +1602,9 @@ After their passing the Indian retraced their trail to the water’s edge. In th
 As he extracted this treasured heirloom he felt the “power,” that men of magic possess, creep up his sinewy arms. It entered his heart, his blood, his brain. For a long time he sat and chanted songs that only great medicine-men may sing, and, as the hours drifted by, the heat of the forest fires subsided, the flames diminished into smouldering blackness. At daybreak the forest fire was dead, but its beckoning fingers had served their purpose. The magic elk-bone spear had come back to its own.
 
 ===Chinese===
-第二年，他又在灰岬外海猎海豹。一天日落之后，他望见西天映来的红光，那红光仿佛自己移到了东方的天上。直到深夜，一道道火焰般的猩红仍在假溪尽头之外的远处搏动。那颜色一起一伏，像一只招引的手；像印第安人惯常的那样，他立刻给这不寻常的景象附会上了某种重大预兆的含义。他从不怀疑这是某种兆示，于是向内陆划去，把独木舟拖上滩，踏上小径，朝着那一小群湖泊走去——它们挤在今日温哥华与新威斯敏斯特两城之间的地带里。但还没走到鹿湖（Deer Lake）岸边，他就发现那招引的手原来是火焰。那一小片水已被林火四面团团围住。只有一条通路还敞开着：那是一片巨树，火焰尚未烧到。走近时，他看见一大团移动的活物正离开湖岸，急匆匆从这唯一的出口向北而去。他伫立倾听，目光警觉地注视着；无数小脚赶路的*沙沙*声掠过他灵敏的耳朵——那团移动的东西，是一支浩浩荡荡的河狸大军。成千上万只。成群的河狸幼崽摇摇晃晃地跟着母亲走；成群的老河狸，它们砍过树、筑过坝，历经许多个季节；一支数不清的毛皮大军长途跋涉，全体听命于一位睿智的老统帅——他是这片领地之王，行进在队伍前头几码远的地方。它们出水穿林，向着北方的乡野进发。流浪的猎人说，曾看见它们在第二海峡口（Second Narrows）渡过巴拉德内湾（Burrard Inlet），一到对岸便直奔内陆而去。但那支威武的小小加拿大人的大军究竟在哪里建立了新的家园，无人知晓。连第一代卡皮拉诺的精明，也始终没能发现它们的目的地。只有一件事是确定的：鹿湖从此再无它们的踪影。
-大军过后，这印第安人沿着它们的足迹折回水边。在四合林火的红光里，他看见一样东西，起初还以为是哪只死去的、被废黜的河狸王横在岸上。一具巨大的尸体半浸在湖水里，半搁在湖岸上。走近一看，原来是一头巨海豹精疲力尽的残躯。那样的尺寸，海豹里绝不会有第二只。他顿时彻悟了那招引火焰的兆示是何用意——是它把他从遥远的灰岬海岸唤了过来。他俯身在这位死去的手下败将之上，在腐坏的血肉里找到了先祖的驼鹿骨鱼叉；在水边拖曳而去的，是一条长长的、柔韧的雪松纤维绳。
-当他抽出这件珍藏的传家宝时，他感到那“法力”——只有通魔法的人才拥有的东西——顺着他筋结虬结的双臂爬了上来。它进入他的心，他的血，他的头脑。他久久坐在那里，吟唱着只有大巫医才可以唱的歌；随着时光一点点流逝，林火的热度渐渐平息，火焰萎缩成阴燃的黑烬。破晓时分，林火熄灭了，但它那招引的手指已经完成了它们的使命。那支有魔力的驼鹿骨鱼叉，物归原主了。
+第二年，他又在灰角外海猎海豹。一天日落之后，他望见西天映来的红光，那红光仿佛自己移到了东方的天上。直到深夜，一道道火焰般的猩红仍在假溪尽头之外的远处搏动。那颜色一起一伏，像一只招引的手；像印第安人惯常的那样，他立刻给这不寻常的景象附会上了某种重大预兆的含义。他从不怀疑这是某种兆示，于是向内陆划去，把独木舟拖上滩，踏上小径，朝着那一小群湖泊走去——它们挤在今日温哥华与新威斯敏斯特两城之间的地带里。但还没走到鹿湖（Deer Lake）岸边，他就发现那招引的手原来是火焰。那一小片水已被林火四面团团围住。只有一条通路还敞开着：那是一片巨树，火焰尚未烧到。走近时，他看见一大团移动的活物正离开湖岸，急匆匆从这唯一的出口向北而去。他伫立倾听，目光警觉地注视着；无数小脚赶路的*沙沙*声掠过他灵敏的耳朵——那团移动的东西，是一支浩浩荡荡的河狸大军。成千上万只。成群的河狸幼崽摇摇晃晃地跟着母亲走；成群的老河狸，它们砍过树、筑过坝，历经许多个季节；一支数不清的毛皮大军长途跋涉，全体听命于一位睿智的老统帅——他是这片领地之王，行进在队伍前头几码远的地方。它们出水穿林，向着北方的乡野进发。流浪的猎人说，曾看见它们在第二海峡口（Second Narrows）渡过巴拉德内湾（Burrard Inlet），一到对岸便直奔内陆而去。但那支威武的小小加拿大人的大军究竟在哪里建立了新的家园，无人知晓。连第一代卡皮拉诺的精明，也始终没能发现它们的目的地。只有一件事是确定的：鹿湖从此再无它们的踪影。
+大军过后，这印第安人沿着它们的足迹折回水边。在四合林火的红光里，他看见一样东西，起初还以为是哪只死去的、被废黜的河狸王横在岸上。一具巨大的尸体半浸在湖水里，半搁在湖岸上。走近一看，原来是一头巨海豹精疲力尽的残躯。那样的尺寸，海豹里绝不会有第二只。他顿时彻悟了那招引火焰的兆示是何用意——是它把他从遥远的灰角海岸唤了过来。他俯身在这位死去的征服者之上，在腐坏的血肉里找到了先祖的驼鹿骨鱼叉；在水边拖曳而去的，是一条长长的、柔韧的雪松纤维绳。
+当他抽出这件珍藏的传家宝时，他感到那“法力”——只有通魔法的人才拥有的东西——顺着他筋腱虬结的双臂爬了上来。它进入他的心，他的血，他的头脑。他久久坐在那里，吟唱着只有大巫医才可以唱的歌；随着时光一点点流逝，林火的热度渐渐平息，火焰萎缩成阴燃的黑烬。破晓时分，林火熄灭了，但它那招引的手指已经完成了它们的使命。那支有魔力的驼鹿骨鱼叉，物归原主了。
 
 ===Original===
 Until the day of his death the first Capilano searched for the unknown river up which the seal travelled from False Creek to Deer Lake; but its channel is a secret that even Indian eyes have not seen.
@@ -1623,8 +1623,8 @@ It was on the occasion of his first visit to Canada in 1869, when he was little 
 
 ===Chinese===
 有多少加拿大人知道：在康诺特公爵阿瑟亲王（Prince Arthur，康诺特公爵、维多利亚女王唯一在世的儿子、受命代表乔治五世出掌加拿大的人）身上，他们无疑拥有许多人求之不得的东西——一位身负加拿大古老称号、统辖整个自治领的总督。要找出一个比组成易洛魁（Iroquois）古老国族议会的五十位酋长中任何一位都更具加拿大资格的人，恐怕很难；这个忠实的红种人种族，曾为大不列颠王冠抗击它的一切敌人，在对法国人和北美殖民者的历次战争中始终坚守不列颠旗帜。
-康诺特公爵阿瑟是当今世上唯一无可争议地享有"六族印第安人酋长"（六族统称易洛魁）称号的白人。他享有在这些议事会中就座的特权，享有就部族治理、保留地土地的处置，以及这些部族存于渥太华的五十余万美元政府公债本息的动用等一切事务投票的权利——这笔款项由其售地所得累积而成。简而言之，纵使他王室血管里的每一滴血都是红色而非蓝色，他作为印第安酋长的资格也不可能比现在更加完备；即便他的称号是白人尚未踏上美洲之前、组成易洛魁联盟的那五十个显赫世袭称号之一，也不过如此。
-正是 1869 年他初访加拿大之际，当时他还不过是个大孩子，阿瑟亲王抵达魁北克后，便收到安大略省布兰特县大河保留地（Grand River Reserve）上他王室母亲的"印第安孩子们"所致的欢迎辞。除了欢迎之外，他们还有一桩请求相商：亲王可愿接受酋长称号，并亲临他们的保留地，给他们一个举行授予仪式的机会？
+康诺特公爵阿瑟是当今世上唯一无可争议地享有“六族印第安人酋长”（六族统称易洛魁）称号的白人。他享有在这些议事会中就座的特权，享有就部族治理、保留地土地的处置，以及这些部族存于渥太华的五十余万美元政府公债本息的动用等一切事务投票的权利——这笔款项由其售地所得累积而成。简而言之，纵使他王室血管里的每一滴血都是红色而非蓝色，他作为印第安酋长的资格也不可能比现在更加完备；即便他的称号是白人尚未踏上美洲之前、组成易洛魁联盟的那五十个显赫世袭称号之一，也不过如此。
+正是 1869 年他初访加拿大之际，当时他还不过是个大孩子，阿瑟亲王抵达魁北克后，便收到安大略省布兰特县大河保留地（Grand River Reserve）上他王室母亲的“印第安孩子们”所致的欢迎辞。除了欢迎之外，他们还有一桩请求相商：亲王可愿接受酋长称号，并亲临他们的保留地，给他们一个举行授予仪式的机会？
 
 ===Original===
 One of the great secrets of England’s success with savage races has been her consideration, her respect, her almost reverence of native customs, ceremonies, and potentates. She wishes her own customs and kings to be honoured, so she freely accords like honour to her subjects, it matters not whether they be white, black, or red.
@@ -1634,7 +1634,7 @@ It was the morning of October first when the royal train steamed into the little
 ===Chinese===
 英国得以成功驾驭野蛮种族的一大秘诀，在于她对土著习俗、典礼与首领的体恤、敬重乃至近乎敬畏。她既希望自己的习俗与君王受人尊崇，于是也慷慨地把同等的尊荣给予她的臣民，无论其肤色是白、是黑、还是红。
 年轻的阿瑟满心欢喜——王室的少年们与其他男孩并无多大分别；这场独特的仪式，正好可以打断那没完没了的国事接见、宴会与致辞的循环。于是他接受了红种印第安人的这番美意，他深知这是这些人所能授予白人的至高荣誉。
-那是 10 月 1 日的清晨，王家专车驶入布兰特福德小城，马车早已候在那里，准备载亲王及其随员前往"老莫霍克教堂"，仪式就在教堂附近举行。作为亲王的专属仪仗，莫霍克人的总酋长昂瓦农希雄（Onwanonsyshon）骑着一匹乌黑发亮的小马，行在马车旁侧。这位酋长一身全套土著装束——鹿皮衣、串珠莫卡辛鞋、缀着猫头鹰羽与鹰羽的头带，还有用银币敲制而成的饰物，密密地覆满他的上衣和绑腿。他肩上披着一条猩红色毯子，用的正是缝制英军军服的同一匹宽幅呢绒；他不时用肩膀"耸一耸"毯子，一派地道的印第安做派。一路行去，亲王孩子气地与随行护送的莫霍克酋长闲谈，还一度俯身拍拍那匹黑马油亮的脖颈，夸赞了几句。那是个暖和的秋日，道路干燥多尘；行了一英里左右，这位少年亲王从车座底下取出了一篮葡萄。他用手帕拂去葡萄上的尘土，递给酋长一串，自己也拿了一串。一幕奇景就这样行进在乡间道上：一位英格兰亲王与一位印第安酋长，友好地并辔而行，像两个学童一样共享一场葡萄宴。
+那是 10 月 1 日的清晨，王家专车驶入布兰特福德小城，马车早已候在那里，准备载亲王及其随员前往“老莫霍克教堂”，仪式就在教堂附近举行。作为亲王的专属仪仗，莫霍克人的总酋长昂瓦农希雄（Onwanonsyshon）骑着一匹乌黑发亮的小马，行在马车旁侧。这位酋长一身全套土著装束——鹿皮衣、串珠莫卡辛鞋、缀着猫头鹰羽与鹰羽的头带，还有用银币敲制而成的饰物，密密地覆满他的上衣和绑腿。他肩上披着一条猩红色毯子，用的正是缝制英军军服的同一匹宽幅呢绒；他不时用肩膀“耸一耸”毯子，一派地道的印第安做派。一路行去，亲王孩子气地与随行护送的莫霍克酋长闲谈，还一度俯身拍拍那匹黑马油亮的脖颈，夸赞了几句。那是个暖和的秋日，道路干燥多尘；行了一英里左右，这位少年亲王从车座底下取出了一篮葡萄。他用手帕拂去葡萄上的尘土，递给酋长一串，自己也拿了一串。一幕奇景就这样行进在乡间道上：一位英格兰亲王与一位印第安酋长，友好地并辔而行，像两个学童一样共享一场葡萄宴。
 
 ===Original===
 On reaching the church, Arthur leapt lightly to the greensward. For a moment he stood, rigid, gazing before him at his future brother-chiefs. His escort had given him a faint idea of what he was to see, but he certainly never expected to be completely surrounded by three hundred full-blooded Iroquois braves and warriors, such as now encircled him on every side. Every Indian was in war-paint and feathers, some stripped to the waist, their copper-coloured skins brilliant with paints, dyes, and “patterns”; all carried tomahawks, scalping-knives, and bows and arrows. Every red throat gave a tremendous war-whoop as he alighted, which was repeated again and again, as for that half moment he stood silent, a slim, boyish figure, clad in light grey tweeds﻿—a singular contrast to the stalwarts in gorgeous costumes who crowded about him. His young face paled to ashy whiteness, then with true British grit he extended his right hand and raised his black billycock hat with his left. At the same time he took one step forward. Then the war-cries broke forth anew, deafening, savage, terrible cries, as one by one the entire three hundred filed past, the Prince shaking hands with each one, and removing his glove to do so. This strange reception over, Onwanonsyshon rode up, and, flinging his scarlet blanket on the grass, dismounted and asked the Prince to stand on it.
@@ -1642,9 +1642,9 @@ Then stepped forward an ancient chief, father of Onwanonsyshon, and Speaker of t
 It is necessary that a chief of each of the three clans of the Mohawks shall assist in this ceremony. The veteran chief, who sang the formula, was of the Bear clan. His son, Onwanonsyshon, was of the Wolf (the clanship descends through the mother’s side of the family). Then one other chief, of the Turtle clan, and in whose veins coursed the blood of the historic Brant, now stepped to the edge of the scarlet blanket. The chant ended, these two young chiefs received the Prince into the Mohawk tribe, conferring upon him the name of “Kavakoudge,” which means “the sun flying from East to West under the guidance of the Great Spirit.”
 
 ===Chinese===
-一到教堂，阿瑟便轻快地跃上草坪。有一瞬间，他挺立不动，凝望着眼前诸位未来的酋长兄弟。随行的仪仗曾让他对自己的所见略有概念，但他万万没有料到，自己竟会被三百名血统纯正的易洛魁勇士与战士团团围住，就像此刻四面环绕着他的那样。每个印第安人都涂着战彩、插着翎羽，有些赤裸着上身，铜色的皮肤上彩绘、染料和"纹样"斑斓夺目；人人手持战斧、剥头皮刀和弓箭。他一下车，每一副红色的喉咙便爆发出一声惊天动地的战吼，一遍又一遍地反复回荡；在他默然伫立的那半刻，这个身着浅灰呢绒的纤瘦少年身影，与围拢在四周、盛装华服的壮士们恰成奇特的对照。他年轻的脸庞白得发灰，随即凭着真正的英国人的坚毅，他伸出右手，左手摘下黑色的圆顶硬礼帽，同时向前迈出一步。接着战吼再度爆发，震耳欲聋、狂野可怖；三百人逐一鱼贯而过，亲王与每一个人握手，还为此脱下了手套。这场奇特的迎接礼毕，昂瓦农希雄策马上前，把猩红毯子甩到草地上，翻身下马，请亲王站到毯子上。
+一到教堂，阿瑟便轻快地跃上草坪。有一瞬间，他挺立不动，凝望着眼前诸位未来的酋长兄弟。随行的仪仗曾让他对自己的所见略有概念，但他万万没有料到，自己竟会被三百名血统纯正的易洛魁勇士与战士团团围住，就像此刻四面环绕着他的那样。每个印第安人都涂着战彩、插着翎羽，有些赤裸着上身，铜色的皮肤上彩绘、染料和“纹样”斑斓夺目；人人手持战斧、剥头皮刀和弓箭。他一下车，每一副红色的喉咙便爆发出一声惊天动地的战吼，一遍又一遍地反复回荡；在他默然伫立的那半刻，这个身着浅灰呢绒的纤瘦少年身影，与围拢在四周、盛装华服的壮士们恰成奇特的对照。他年轻的脸庞白得发灰，随即凭着真正的英国人的坚毅，他伸出右手，左手摘下黑色的圆顶硬礼帽，同时向前迈出一步。接着战吼再度爆发，震耳欲聋、狂野可怖；三百人逐一鱼贯而过，亲王与每一个人握手，还为此脱下了手套。这场奇特的迎接礼毕，昂瓦农希雄策马上前，把猩红毯子甩到草地上，翻身下马，请亲王站到毯子上。
 这时，一位年迈的酋长走上前来——他是昂瓦农希雄的父亲，也是议事会的发言人。他对不列颠王冠的忠诚，既有家传，亦出于本心。1812 年，他还是个半大孩子时，就曾在昆士顿高地（Queenston Heights）艾萨克·布罗克爵士（Sir Isaac Brock）麾下作战；为女王之子授名酋长的殊荣，正落在他身上。这位可敬的老战士牵起阿瑟的手，在毯子上缓缓来回踱步，一边走一边吟诵着那套奇异而狂野的授职古诀。他不时被四周大批勇士高声的赞许与应和打断，但除此之外，唯一的声响只有那低沉、诡异的诵念——一套比白人在北美的足迹还要古老的仪式。
-莫霍克人三大氏族各须有一位酋长襄助这场仪式。唱诵古诀的宿将酋长属熊族，他的儿子昂瓦农希雄属狼族（氏族身份随母系传承）。随后，龟族的另一位酋长——血管里流淌着历史上的布兰特（Brant）之血的那位——走到猩红毯子的边上。诵声既毕，这两位年轻酋长便接纳亲王入莫霍克部族，授予他"卡瓦库奇"（Kavakoudge）之名，意即"在大神指引下自东向西飞翔的太阳"。
+莫霍克人三大氏族各须有一位酋长襄助这场仪式。唱诵古诀的宿将酋长属熊族，他的儿子昂瓦农希雄属狼族（氏族身份随母系传承）。随后，龟族的另一位酋长——血管里流淌着历史上的布兰特（Brant）之血的那位——走到猩红毯子的边上。诵声既毕，这两位年轻酋长便接纳亲王入莫霍克部族，授予他“卡瓦库奇”（Kavakoudge）之名，意即“在大神指引下自东向西飞翔的太阳”。
 
 ===Original===
 Onwanonsyshon then took from his waist a brilliant deep-red sash, heavily embroidered with beads, porcupine quills, and dyed moose-hair, placing it over the Prince’s left shoulder and knotting it beneath his right arm. The ceremony was ended. The constitution that Hiawatha had founded centuries ago, a constitution wherein fifty chiefs, no more, no less, should form the parliament of the Six Nations, had been shattered and broken, because this race of loyal red men desired to do honour to a slender young boy-prince, who now bears the fifty-first title of the Iroquois.
@@ -1654,7 +1654,7 @@ After the ceremony the Prince entered the church to autograph his name in the an
 ===Chinese===
 接着，昂瓦农希雄从腰间解下一条华贵的深红色腰带，上面密密绣着珠子、豪猪刺和染色的驼鹿毛；他把它披上亲王的左肩，在右臂下打结。仪式至此礼成。数百年前由海华沙（Hiawatha）创立的宪制——规定恰好五十位酋长、不多不少，组成六族议会的宪制——就此被打破，只因这个忠诚的红种人种族想向一位清瘦的少年亲王致以敬意；如今他身负易洛魁的第五十一个称号。
 许多白人都曾从这些族人手中获得荣誉称号，但经由古老仪式、由三大氏族的必备成员襄助而授予的，唯有康诺特的阿瑟所拥有的这一份。
-仪式过后，亲王走进教堂，在那本古老的《圣经》上签名。这本《圣经》，连同一套银质圣餐器具、一口钟、两块刻着十诫的牌匾，以及一面青铜的英国纹章，都是安妮女王（Queen Anne）赠予莫霍克人的。他在"阿尔伯特·爱德华"的正下方签下"阿瑟"——那是已故国王当年以威尔士亲王身份于 1860 年访问加拿大时写下的。
+仪式过后，亲王走进教堂，在那本古老的《圣经》上签名。这本《圣经》，连同一套银质圣餐器具、一口钟、两块刻着十诫的牌匾，以及一面青铜的英国纹章，都是安妮女王（Queen Anne）赠予莫霍克人的。他在“阿尔伯特·爱德华”的正下方签下“阿瑟”——那是已故国王当年以威尔士亲王身份于 1860 年访问加拿大时写下的。
 
 ===Original===
 When he returned to England Chief Kavakoudge sent his portrait, together with one of Queen Victoria and the Prince Consort, to be placed in the Council House of the Six Nations, where they decorate the walls today.
@@ -1664,7 +1664,7 @@ Many of these facts I have culled from a paper that lies on my desk; it is yello
 ===Chinese===
 亲王返回英国后，卡瓦库奇酋长将自己的肖像，连同维多利亚女王与王夫的肖像各一幅，送到六族议事堂，至今仍悬挂在那里装饰着四壁。
 我写作此文时，抬眼便望见房间一角垂挂着的那条猩红毯子，用英军宽幅呢绒制成——很久以前骑着那匹乌黑小马的酋长，正是作者的父亲。当康诺特的阿瑟再度踏上加拿大国土时，他已不在人世，无缘再披上它。
-这些史实，有许多是我从摊在案头的一张报纸上摘录的；纸页已随岁月泛黄，所署日期为"多伦多，1869 年 10 月 2 日"，页边还有一行清晰而略带孩子气的手迹："昂瓦农希雄，你的酋长兄弟阿瑟谨致问候。"
+这些史实，有许多是我从摊在案头的一张报纸上摘录的；纸页已随岁月泛黄，所署日期为“多伦多，1869 年 10 月 2 日”，页边还有一行清晰而略带孩子气的手迹：“昂瓦农希雄，你的酋长兄弟阿瑟谨致问候。”
 
 ## Endnotes / 尾注
 

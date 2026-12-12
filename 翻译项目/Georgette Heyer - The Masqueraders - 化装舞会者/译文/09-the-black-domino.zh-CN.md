@@ -126,11 +126,12 @@ Robin was busy fixing a diamond pin in the lace at his throat. “I pledge you m
 My lady surveyed him critically. “*Du vrai*, you are a very pretty young man,” she said. “*N’est-ce pas*, Prudence?”
 
 ===Chinese===
+
 「这是去闯千般危险。」普鲁登丝说。「我看魔鬼准附在他身上了。」
 
 罗宾正忙着往喉头的蕾丝上别一枚钻石饰针。「我向您担保，我一点风险也冒不着，普鲁。马甲，约翰。」
 
-「Hé，这可真是一场奇遇！」夫人大声嚷道，两眼放光。「你发愁了，我的普鲁？用不着！谁会起疑心？揭面具之前他尽管溜走，玛尔特（Marthe）守在那儿放他进屋就是。一切都会顺顺当当，我向你担保。」
+「Hé（嘿），这可真是一场奇遇！」夫人大声嚷道，两眼放光。「你发愁了，我的普鲁？用不着！谁会起疑心？揭面具之前他尽管溜走，玛尔特（Marthe）守在那儿放他进屋就是。一切都会顺顺当当，我向你担保。」
 
 「夫人，您真是个宝！」罗宾一面往外套里挣一面说。他抖开褶边，把领巾拧了一道。「我又是我啦。」
 
@@ -176,6 +177,7 @@ The elder Miss Grayson gave reluctant consent. Masked balls, where strange gentl
 “I have an odd feeling I know you, sir,” she confided, looking up with a child’s smile. “Please tell me, do I?”
 
 ===Chinese===
+
 他朝她深深一躬，一手把一顶棱边尖挺的三角帽端在心口，另一只手轻轻搭在礼装佩剑的剑柄上。黑衣多米诺周身垂下绸缎似的褶纹；那双眼睛隔着天鹅绒面具灼灼闪光，偏偏教人无从辨认。
 
 莱蒂小姐行了屈膝礼，目光仍盯着无名氏的脸。
@@ -184,7 +186,7 @@ The elder Miss Grayson gave reluctant consent. Masked balls, where strange gentl
 
 那飘忽难辨的嗓音里有点什么，隐隐叫人耳熟。「我可以去么，姑妈？」
 
-年长的格雷森小姐（Miss Grayson）勉勉强强地点头应允。假面舞会上，素不相识的绅士凭着花哨的名号便可讨引见——这本不合她的口味，可也无可奈何。莱蒂小姐便挽着无名氏的手臂走开了。
+大格雷森小姐（Miss Grayson）勉勉强强地点头应允。假面舞会上，素不相识的绅士凭着花哨的名号便可讨引见——这本不合她的口味，可也无可奈何。莱蒂小姐便挽着无名氏的手臂走开了。
 
 「我心里有种说不出的奇怪感觉，好像认识您，先生。」她仰起脸，带着孩子气的笑吐露道。「求您告诉我，是不是？」
 

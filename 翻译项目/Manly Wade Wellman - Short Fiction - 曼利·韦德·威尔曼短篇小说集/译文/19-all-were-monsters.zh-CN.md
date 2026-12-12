@@ -356,8 +356,6 @@ He looked sidelong at Skip and Oscar, their sharp white teeth busy with the pork
 
 他斜眼瞟着斯基普和奥斯卡，它们雪白的利齿正忙着对付猪肉。“怪物无理可喻。我读不透它们的心。我没法从它们跟前消失。在我的经验里，它们是全然陌生的东西。”
 
----
-
 ===Original===
 They really are terrifying to him, I thought. Like ghosts.﻿ ﻿…
 

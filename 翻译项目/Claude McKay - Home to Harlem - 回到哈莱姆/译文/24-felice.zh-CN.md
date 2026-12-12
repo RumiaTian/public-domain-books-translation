@@ -68,9 +68,10 @@ Jake felt foolish, remembering why. He said that shortly after leaving her he ha
 “Where is we gwine, daddy?”
 
 ===Chinese===
+
 「棕榈滩！去做啥？」
 
-「当然是干活啦。你当是啥？你一夜之间就把俺的心弄碎了——那么妙不可言的一夜——可你再也没有回来要。俺真是烦透了哈莱姆，腻味透了。俺就出门干活去了。俺一向是干活的。……俺知道你在嘀咕啥，亲爱的，可俺不是干那路皮肉正行的。因为俺是个怪丫头。要是不怎么喜欢一个男人，俺没法儿跟他相好。要是他没法儿叫俺喜欢得够数，俺就一分钱也不沾他的；要是他没法儿叫俺真心栽进去，那俺估摸着，俺就给他干活，跟个意大利苦力似的。」
+「当然是干活啦。你当是啥？你一夜之间就把俺的心弄碎了——那么妙不可言的一夜——可你再也没有回来要。俺真是烦透了哈莱姆，腻味透了。俺就出门干活去了。俺一向是干活的。……俺知道你在嘀咕啥，亲爱的，可俺不是干那路皮肉正行的。因为俺是个怪丫头。要是不怎么喜欢一个男人，俺没法儿跟他相好。要是他能叫俺喜欢得够数，俺就一分钱也不沾他的；要是他能叫俺真心栽进去，那俺估摸着，俺就给他干活，跟个意大利苦力似的。」
 
 「你就是俺一直眼巴巴等着的那个宝贝儿，」杰克说。「俺早知道你是真材实料的好货。」
 
@@ -86,7 +87,8 @@ Jake felt foolish, remembering why. He said that shortly after leaving her he ha
 “Oh, goody, goody, honey-stick!”
 
 ===Chinese===
-「俺有一间呱呱叫的房间，甜心，在第 40 街上，那帮讲究的黑老弟全住那一带。」
+
+「俺有一间呱呱叫的房间，甜心，在第 140 街上，那帮讲究的黑老弟全住那一带。」
 
 「那你能带俺上那儿去吗？」
 
@@ -272,6 +274,7 @@ This lucky charm was an old plaited necklace, leathery in appearance, with a lar
 They wove an atmosphere of dreams around them and were lost in it for a week. Felice asked the landlady to let her use the kitchen to cook their meals at home. They loitered over the wide field and lay in the sweet grass of Van Cortlandt Park. They went to the Negro Picture Theater and held each other’s hand, gazing in raptures at the crude pictures. It was odd that all these cinematic pictures about the blacks were a broad burlesque of their home and love life. These colored screen actors were all dressed up in expensive evening clothes, with automobiles, and menials, to imitate white society people. They laughed at themselves in such roles and the laughter was good on the screen. They pranced and grinned like good-nigger servants, who know that “mas’r” and “missus,” intent on being amused, are watching their antics from an upper window. It was quite a little funny and the audience enjoyed it. Maybe that was the stuff the Black Belt wanted.
 
 ===Chinese===
+
 这件幸运物是一条旧编结项链，看上去皮呱呱的，坠着一颗古色古香的大蓝珠，是菲莉斯的祖母——就是督着她来到人世的那一位——在那桩大事过后随即给她的。祖母把项链蘸过菲莉斯出生后第一次洗身的清水。整个童年，菲莉斯都虔诚地把这护身符戴在脖颈上。可是自从她长成标致的姑娘家，低领口的连衣裙正时兴，而她又偏偏爱得不行，就把这截不体面的项链从脖颈挪到了腿上。只是去示巴宫以前，她把那玩意儿摘了下来。就忘在那边的壁橱里，挂在洗脸盆旁的一颗小钉子上。
 
 「俺得回去取它，」她说。
@@ -280,4 +283,4 @@ They wove an atmosphere of dreams around them and were lost in it for a week. Fe
 
 「这话有点儿道理，爹地，」菲莉斯说，她的嘴唇贴上了他的嘴唇。
 
-他们在周身织起一团梦的氛围，在里面迷失了整整一个星期。菲莉斯求女房东让她用厨房，在家做饭吃。他们在范科特兰公园（Van Cortlandt Park）宽阔的野地里闲逛，躺在香甜的草地上。他们去黑人电影院，手握着手，如痴如醉地望着粗糙的银幕故事。怪就怪在，所有这些关于黑人的影片，统统是对黑人家庭生活和爱情生活的放肆滑稽的仿拟。这些有色人种影星个个穿着昂贵的晚礼服，配着汽车和仆役，模仿上流社会的白人。他们演这类角色时自嘲地笑，那笑声上了银幕倒也动听。他们腾跳雀跃、龇牙咧嘴，活像老好黑鬼仆役——这号仆役心里有数：存心找乐子的『老爷』『太太』，正打楼上的窗户里瞧着他们的滑稽相呢。这确乎有几分滑稽，观众看得也高兴。说不定，这正是黑人区想要的那一套呢。
+他们在周身织起一团梦的氛围，在里面迷失了整整一个星期。菲莉斯求女房东让她用厨房，在家做饭吃。他们在范科特兰公园（Van Cortlandt Park）宽阔的野地里闲逛，躺在香甜的草地上。他们去黑人电影院，手握着手，如痴如醉地望着粗糙的银幕故事。怪就怪在，所有这些关于黑人的影片，统统是对黑人家庭生活和爱情生活的放肆滑稽的仿拟。这些有色人种影星个个穿着昂贵的晚礼服，配着汽车和仆役，模仿上流社会的白人。他们演这类角色时自嘲地笑，那笑声上了银幕倒也动听。他们腾跳雀跃、龇牙咧嘴，活像老好黑鬼仆役——这号仆役心里有数：存心找乐子的「老爷」「太太」，正打楼上的窗户里瞧着他们的滑稽相呢。这确乎有几分滑稽，观众看得也高兴。说不定，这正是黑人区想要的那一套呢。

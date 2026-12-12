@@ -114,7 +114,7 @@ If he had wanted Hannah to tell him everything, this was the way to do it. His c
 
 “或轻或重罢了，”他说，“就拿我来说，我愿意既往不咎。我按我所认识的你来评判你，莫尔小姐。我不问你一句话，我也什么都不想听你说。”
 
-他若是有心要汉娜把一切和盘托出，这正是顶灵的法子。他那屈尊俯就的架势，她几乎受不住了。她从前对他怀过的一切反感，全数卷土重来。她暗自揣度，自己那一小份产业，在他的宽大里占了几分分量；而他那句什么都不想听她说，恰恰成了叫她存心不让他遂愿的最强动机。看他招认之后狼狈不堪，那才值好大一笔钱呢；她此刻的心境，正渴求孤注一掷的痛快。她相信，只要能把自己做过的事对他直说，再向他担保一声：她连半个该死的都不在乎——她心里大半的伤痛便会痊愈。是啊，只要能把那个字眼说出口，保管她浑身通泰。可这之后呢？她无处可去，手头的钱又少得可怜，连吉布森太太家的门，如今也对她关闭了。她去不成那里；而无论走到哪儿，她都得把露丝撇下。
+他若是有心要汉娜把一切和盘托出，这正是顶灵的法子。他那屈尊俯就的架势，她几乎受不住了。她从前对他怀过的一切反感，全数卷土重来。她暗自揣度，自己那一小份产业，在他的宽大里占了几分分量；而他那句什么都不想听她说，恰恰成了叫她存心不让他遂愿的最强动机。看他听了她的招认之后狼狈不堪，那才值好大一笔钱呢；她此刻的心境，正渴求孤注一掷的痛快。她相信，只要能把自己做过的事对他直说，再向他担保一声：她连半个该死的都不在乎——她心里大半的伤痛便会痊愈。是啊，只要能把那个字眼说出口，保管她浑身通泰。可这之后呢？她无处可去，手头的钱又少得可怜，连吉布森太太家的门，如今也对她关闭了。她去不成那里；而无论走到哪儿，她都得把露丝撇下。
 
 ===Original===
 The tightness of her body slackened, her hands came together in front of her. “You are very generous,” she said, and some of her pleasure in offering that tribute was lost in her fear that it might be true, but her fear was not great: his generosity would cease when other people became aware of it. “One has one’s family pride, and after all, there wouldn’t be much sense in punishing me because of poor cousin Hilda. I’ve always been friends with her and I always shall be. I haven’t Mr. Pilgrim’s fear of contamination and I have none of his reforming spirit. And I’m very fond of her. There must be some reason why the naughty people are so much nicer than the others, and Hilda is one of the naughty, nice ones. But then, perhaps I’m prejudiced,” she added with a smile.

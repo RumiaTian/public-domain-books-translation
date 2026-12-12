@@ -12,7 +12,7 @@ I agreed, and sent a message to Chapman at the flat, telling him I would be out 
 ===Chinese===
 第二天我在律师学院区（the Temple）加班到很晚，等我起身回家时已近七点。下午麦克吉利夫雷（Macgillivray）给我打过电话，说想见我，提议在俱乐部共进晚餐，我告诉他我会从事务所直接过去。可刚过六点他又打来电话，另换了一处见面地点。
 
-"我有十分重要的消息要告诉你，想找个清静的地方。有家小店我有时去吃饭——安提阿街（Antioch Street）的拉帕奇尼餐馆（Rapaccini's）。我七点半在那儿等你。"
+“我有十分重要的消息要告诉你，想找个清静的地方。有家小店我有时去吃饭——安提阿街（Antioch Street）的拉帕奇尼餐馆（Rapaccini's）。我七点半在那儿等你。”
 
 我答应了，又给公寓里的查普曼（Chapman）捎了个口信，告诉他我不回去吃晚饭了。那晚是星期三，所以下议院散会得早。他问我在哪儿用餐，我告诉了他，却没有说跟谁一起。听口气他很不痛快，因为他最讨厌一个人孤零零地吃饭。
 
@@ -42,11 +42,11 @@ A narrow stairway broke into the wall on the left side of the dining-room. I fol
 ===Chinese===
 店主在餐厅中央迎上我来。他爱怎么自称拉帕奇尼就自称吧，可他分明是个德国人。
 
-"吉尔弗莱（Geelvrai）先生，"他点点头。"他订了一间雅座。请随我来，先生？"
+“吉尔弗莱（Geelvrai）先生，”他点点头。“他订了一间雅座。请随我来，先生？”
 
 餐厅左侧的墙上开着一道窄窄的楼梯。我跟着经理上去，沿一条短短的走廊走到尽头一扇门前。他把我让进一间灯光明亮的小屋，里面摆着一张铺好的两人桌。
 
-"吉尔弗莱先生常来这儿，"经理说。"他会晚些——有时候。一切都预备好了，先生。希望您中意。"
+“吉尔弗莱先生常来这儿，”经理说。“他会晚些——有时候。一切都预备好了，先生。希望您中意。”
 
 ===Original===
 It looked inviting enough, but the air smelt stuffy. Then I saw that, though the night was warm, the window was shut and the curtains drawn. I pulled back the curtains, and, to my surprise, saw that the shutters were closed.
@@ -58,9 +58,9 @@ The manager glanced at the window. "I vill send a waiter," he said, and departed
 ===Chinese===
 桌上的摆设倒是颇为诱人，可屋里的空气闻着闷得很。我这才发现，虽说夜里天暖，窗子却关着，窗帘也拉得严严实实。我把窗帘拉开，却诧异地看见百叶窗也是合拢的。
 
-"你得把这些打开，"我说，"不然非把人闷死不可。"
+“你得把这些打开，”我说，“不然非把人闷死不可。”
 
-经理朝窗子瞟了一眼。"我差个侍者来，"说完便出去了。门关上时似乎发出了一声古怪的咔哒响。
+经理朝窗子瞟了一眼。“我差个侍者来，”说完便出去了。门关上时似乎发出了一声古怪的咔哒响。
 
 ===Original===
 I flung myself down in one of the armchairs, for I was feeling pretty tired. The little table beckoned alluringly, for I was also hungry. I remember there was a mass of pink roses on it. A bottle of champagne, with the cork loose, stood in a wine-cooler on the sideboard, and there was an unopened bottle beside it. It seemed to me that Macgillivray, when he dined here, did himself rather well.
@@ -82,7 +82,7 @@ There was nothing very remarkable about that, after all, but it gave me a nasty 
 But the door would not open. The handle would not turn. It did not seem to be locked, but rather to have shut with some kind of patent spring. I noticed that the whole thing was a powerful piece of oak, with a heavy framework, very unlike the usual flimsy restaurant doors.
 
 ===Chinese===
-那是种维多利亚中期的小型墙角架——我想人们管它叫"杂物架"——随便哪家供膳公寓里都能见到，上头乱七八糟地堆着照片、珊瑚摆设和"布莱顿留念"。这一只上面立着一张相片，镶着个寒碜的镜框，我觉得自己认得出来。
+那是种维多利亚中期的小型墙角架——我想人们管它叫“杂物架”——随便哪家供膳公寓里都能见到，上头乱七八糟地堆着照片、珊瑚摆设和“布莱顿留念”。这一只上面立着一张相片，镶着个寒碜的镜框，我觉得自己认得出来。
 
 我穿过屋子把它拿起来。照片上是个三十来岁的男人，留着短短的连鬓胡子、一副不齐整的下巴和两撇耷拉的小胡子。这张相片的副本就在麦克吉利夫雷的档案柜里。那是劳思（Routh）先生，那位前工会领袖。
 
@@ -124,13 +124,13 @@ Strangely enough, I knew him. His figure was not one that is readily forgotten.
 
 说来也怪，我竟认得他。他那副身形可不是轻易能忘得了的。
 
-"晚上好，多克（Docker）先生，"我说。"来杯香槟？"
+“晚上好，多克（Docker）先生，”我说。“来杯香槟？”
 
 ===Original===
 A year before, on the South Eastern Circuit, I had appeared for the defence in a burglary case. Criminal law was not my province, but now and then I took a case to keep my hand in, for it is the best training in the world for the handling of witnesses. This case had been peculiar. A certain Bill Docker was the accused, a gentleman who bore a bad reputation in the eyes of the police. The evidence against him was strong, but it was more or less tainted, being chiefly that of two former accomplices—a proof that there is small truth in the proverbial honour among thieves. It was an ugly business, and my sympathies were with the accused, for though he may very well have been guilty, yet he had been the victim of a shabby trick. Anyhow, I put my back into the case, and after a hard struggle got a verdict of "Not guilty." Mr. Docker had been kind enough to express his appreciation of my efforts, and to ask, in a hoarse whisper, how I had "squared the old bird," meaning the Judge. He did not understand the subtleties of the English law of evidence.
 
 ===Chinese===
-一年前，在东南巡回法庭上，我曾为一起入室盗窃案担任辩护律师。刑法本非我的本行，可我偶尔也接一桩案子练练手，因为那是世上训练如何对付证人最好的法子。这桩案子颇为特别。被告是一个名叫比尔·多克（Bill Docker）的人，在警方眼里是个声名狼藉的家伙。对他不利的证据很扎实，却多多少少带着污点，因为主要出自两个昔日同伙之口——足见"盗亦有道"那句老话里实在没多少真理。这是桩难看的案子，我的同情心在被告这边，因为纵使他极可能确有其罪，却也是一桩卑劣伎俩的受害者。不管怎样，我全力以赴地办这案子，一番苦战之后争来了一个"无罪"的裁决。多克先生倒是承情，对我的努力颇为感念，还压着嗓子问我究竟怎样"摆平了那老东西"——他指的是法官。他实在不懂英国证据法里的那些微妙之处。
+一年前，在东南巡回法庭上，我曾为一起入室盗窃案担任辩护律师。刑法本非我的本行，可我偶尔也接一桩案子练练手，因为那是世上训练如何对付证人最好的法子。这桩案子颇为特别。被告是一个名叫比尔·多克（Bill Docker）的人，在警方眼里是个声名狼藉的家伙。对他不利的证据很扎实，却多多少少带着污点，因为主要出自两个昔日同伙之口——足见“盗亦有道”那句老话里实在没多少真理。这是桩难看的案子，我的同情心在被告这边，因为纵使他极可能确有其罪，却也是一桩卑劣伎俩的受害者。不管怎样，我全力以赴地办这案子，一番苦战之后争来了一个“无罪”的裁决。多克先生倒是承情，对我的努力颇为感念，还压着嗓子问我究竟怎样“摆平了那老东西”——他指的是法官。他实在不懂英国证据法里的那些微妙之处。
 
 ===Original===
 He shambled into the room, a huge, hulking figure of a man, with the thickness of chest which, under happier circumstances, might have made him a terror in the prize-ring. His features wore a heavy scowl, which slowly cleared to a flicker of recognition.
@@ -144,11 +144,11 @@ I pointed to the glass of champagne.
 ===Chinese===
 他拖着脚步走进屋来，是个高大笨重的汉子，胸膛厚实，若是换个好些的处境，凭这副体格在拳台上足以叫人闻风丧胆。他满脸凶相地沉着一副怒容，慢慢地舒展开来，闪过一丝认出人的神色。
 
-"老天爷，是那位律师老兄，"他嘟囔道。
+“老天爷，是那位律师老兄，”他嘟囔道。
 
 我指了指那杯香槟。
 
-"那我就不客气了，"他说。"祝你健康！"他把那杯酒一口吞下，拿袖子一抹嘴。"你自己也来一口吧，老爷，"他又说。"来杯冒泡的，提提神。"
+“那我就不客气了，”他说。“祝你健康！”他把那杯酒一口吞下，拿袖子一抹嘴。“你自己也来一口吧，老爷，”他又说。“来杯冒泡的，提提神。”
 
 ===Original===
 "Well, Mr. Docker," I said, "I hope I see you fit." I was getting wonderfully collected now that the suspense was over.
@@ -168,21 +168,21 @@ I pointed to the glass of champagne.
 "My orders hadmit no hexcuse," he said solemnly. "You're a sensible chap, and can see that in a scrap I could down you easy."
 
 ===Chinese===
-"那么，多克先生，"我说，"我看你气色不错。"悬虑一消，我反倒格外镇定起来了。
+“那么，多克先生，”我说，“我看你气色不错。”悬虑一消，我反倒格外镇定起来了。
 
-"还算好，先生。还算好。还能像个正经人那样干一天活。"
+“还算好，先生。还算好。还能像个正经人那样干一天活。”
 
-"那你到这儿来干什么？"
+“那你到这儿来干什么？”
 
-"我手上有点小差事。我有几个朋友想让你在道上消失一阵子，就派我来接你。算你走运，撞上了个老交情。咱们犯不着伤和气，既然彼此都是所谓见过世面的人。"
+“我手上有点小差事。我有几个朋友想让你在道上消失一阵子，就派我来接你。算你走运，撞上了个老交情。咱们犯不着伤和气，既然彼此都是所谓见过世面的人。”
 
-"承蒙夸奖，"我说。"可你打算把我带到哪儿去？"
+“承蒙夸奖，”我说。“可你打算把我带到哪儿去？”
 
-"说不准。是码头区附近的什么名堂。我在屋子后头备了辆汽车。"
+“说不准。是码头区附近的什么名堂。我在屋子后头备了辆汽车。”
 
-"可我要是不想去呢？"
+“可我要是不想去呢？”
 
-"我的命令里头不容许有任何借口，"他一本正经地说。"你是个明白人，看得出来真动起手来，我轻轻松松就能把你放倒。"
+“我的命令里头不容许有任何借口，”他一本正经地说。“你是个明白人，看得出来真动起手来，我轻轻松松就能把你放倒。”
 
 ===Original===
 "Very likely," I said. "But, man, you must be mad to talk like that. Downstairs there is a dining-room fall of people. I have only to lift my voice to bring the police."
@@ -192,9 +192,9 @@ I pointed to the glass of champagne.
 Mr. Docker took the bottle from the wine-cooler and filled himself another glass.
 
 ===Chinese===
-"很可能，"我说。"可老兄，你这么说话准是疯了。楼底下有间餐厅坐满了人。我只要嚷一嗓子，就能把警察招来。"
+“很可能，”我说。“可老兄，你这么说话准是疯了。楼底下有间餐厅坐满了人。我只要嚷一嗓子，就能把警察招来。”
 
-"你是个毛孩子，"他鄙夷地说。"楼底下那些老家伙全是一伙的。那不过是骗你上楼的圈套，好叫你不起疑心。你这会儿要是下楼去——反正也不会让你下楼——保管连个鬼影都找不着。我得说，你在梅德斯通（Maidstone）把那个戴假发的老傻瓜哄得服服帖帖的，那副漂亮手段我可见识过，没想到你这人比我想的还软。"
+“你是个毛孩子，”他鄙夷地说。“楼底下那些老家伙全是一伙的。那不过是骗你上楼的圈套，好叫你不起疑心。你这会儿要是下楼去——反正也不会让你下楼——保管连个鬼影都找不着。我得说，你在梅德斯通（Maidstone）把那个戴假发的老傻瓜哄得服服帖帖的，那副漂亮手段我可见识过，没想到你这人比我想的还软。”
 
 多克先生从冰桶里拎出酒瓶，又给自己斟了一杯。
 
@@ -216,11 +216,11 @@ I made a great effort to keep my voice even and calm.
 "Well, here's your chance to pay your debts. The men who employ you are my deadly enemies, and want to do me in. I'm not a match for you. You're a stronger fellow and can drag me off and hand me over to them. But if you do I'm done for. Make no mistake about that. I put it to you as a decent fellow. Are you going to go back on the man who has been a good friend to you?"
 
 ===Chinese===
-"多克先生，"我说。"我曾帮过你一个忙。要不是我，你这会儿多半在蹲大牢，而不是像个上等人似的喝香槟。你的同伙对你使了挺下作的招，我正是为这才为你据理力争的。我不把你当作那种会忘恩的朋友。"
+“多克先生，”我说。“我曾帮过你一个忙。要不是我，你这会儿多半在蹲大牢，而不是像个上等人似的喝香槟。你的同伙对你使了挺下作的招，我正是为这才为你据理力争的。我不把你当作那种会忘恩的朋友。”
 
-"我确实不是，"他说。"谁要说比尔·多克会出卖朋友，那他就是个骗子。"
+“我确实不是，”他说。“谁要说比尔·多克会出卖朋友，那他就是个骗子。”
 
-"那好，现在正是你还债的机会。雇你的那些人是我的死敌，想要我的命。我打不过你。你比我壮，大可以把我拖走，交到他们手里。可你若真那么做，我就完了。这点你千万别搞错。我把你当作一个体面人，把话对你挑明了。你当真要出卖那个待你不薄的朋友？"
+“那好，现在正是你还债的机会。雇你的那些人是我的死敌，想要我的命。我打不过你。你比我壮，大可以把我拖走，交到他们手里。可你若真那么做，我就完了。这点你千万别搞错。我把你当作一个体面人，把话对你挑明了。你当真要出卖那个待你不薄的朋友？”
 
 ===Original===
 He shifted from one foot to another with his eyes on the ceiling. He was obviously in difficulties. Then he tried another glass of champagne.
@@ -236,13 +236,13 @@ He shivered. "Good Lord, they'd freeze the 'eart out of a bull-pup."
 ===Chinese===
 他把重心从一只脚换到另一只脚，眼睛盯着天花板。他显然左右为难。于是他又端起一杯香槟。
 
-"我不敢哪，老爷。我不敢放你走。我替他们干活的那些主子，看一眼就会抹我的脖子。再说了，放不放都没用。就算我拍拍屁股走人、把你撂下，这宅子里多的是别人能来干这活。你是逃不掉了，老爷。还是看开点，跟我走吧。他们并不想真的伤你。我可以拿《圣经》发誓。不过是叫你安生一阵子，因为你撞破了他们一桩买卖。你只要好好跟他们说话，他们不会动你一根毫毛。痛快点儿，笑呵呵地认了吧——"
+“我不敢哪，老爷。我不敢放你走。我替他们干活的那些主子，看一眼就会抹我的脖子。再说了，放不放都没用。就算我拍拍屁股走人、把你撂下，这宅子里多的是别人能来干这活。你是逃不掉了，老爷。还是看开点，跟我走吧。他们并不想真的伤你。我可以拿《圣经》发誓。不过是叫你安生一阵子，因为你撞破了他们一桩买卖。你只要好好跟他们说话，他们不会动你一根毫毛。痛快点儿，笑呵呵地认了吧——”
 
-"你怕他们，"我说。
+“你怕他们，”我说。
 
-"是。我怕。怕得要死。你要是认得那几位爷，你也得怕。我宁愿在星期六晚上单挑整条拉特巷（Rat Lane）那帮人——你懂我指谁——他们那会儿正出来找茬的时候，也不愿回去跟我的主子们说我临阵脱逃了。"
+“是。我怕。怕得要死。你要是认得那几位爷，你也得怕。我宁愿在星期六晚上单挑整条拉特巷（Rat Lane）那帮人——你懂我指谁——他们那会儿正出来找茬的时候，也不愿回去跟我的主子们说我临阵脱逃了。”
 
-他打了个寒颤。"老天爷，他们能把一条斗牛小狗的心都冻硬了。"
+他打了个寒颤。“老天爷，他们能把一条斗牛小狗的心都冻硬了。”
 
 ===Original===
 "You're afraid," I said slowly. "So you're going to give me up to the men you're afraid of to do as they like with me. I never expected it of you, Bill. I thought you were the kind of lad who would send any gang to the devil before you'd go back on a pal."
@@ -254,11 +254,11 @@ Just then a great noise began below. I heard a voice speaking, a loud peremptory
 There could be no mistaking that broad Yorkshire tongue. By some miracle Chapman had followed me and was raising Cain downstairs.
 
 ===Chinese===
-"你怕了，"我缓缓地说。"所以你就打算把我交给你所害怕的那些人，任他们为所欲为。我万万没想到你会这样，比尔。我原以为你是那种汉子，宁可把任何一帮人都打发到魔鬼那儿去，也不肯出卖一个朋友。"
+“你怕了，”我缓缓地说。“所以你就打算把我交给你所害怕的那些人，任他们为所欲为。我万万没想到你会这样，比尔。我原以为你是那种汉子，宁可把任何一帮人都打发到魔鬼那儿去，也不肯出卖一个朋友。”
 
-"别这么说，"他几乎是哀求地说。"你根本不知道我陷进了什么坑里。"他的眼神似乎有些涣散，重重地打了个哈欠。
+“别这么说，”他几乎是哀求地说。“你根本不知道我陷进了什么坑里。”他的眼神似乎有些涣散，重重地打了个哈欠。
 
-就在这时，楼下响起一阵大动静。我听见一个声音在说话，又响又威严。接着有人高喊我的名字："利思滕！利思滕！你在吗？"
+就在这时，楼下响起一阵大动静。我听见一个声音在说话，又响又威严。接着有人高喊我的名字：“利思滕！利思滕！你在吗？”
 
 那浓重的约克郡口音是决不会听错的。不知怎的，查普曼竟一路跟了来，正在楼下大闹天宫。
 
@@ -278,19 +278,19 @@ He was like a man far gone in liquor, but three glasses of champagne would never
 "They've doped the wine," I cried. "They put it there for me to drink it and go to sleep."
 
 ===Chinese===
-我的心脏因这骤然的逆转而猛地一跳。"我在这儿！"我高喊。"在楼上。快上来放我出去！"
+我的心脏因这骤然的逆转而猛地一跳。“我在这儿！”我高喊。“在楼上。快上来放我出去！”
 
 随即我带着得胜的微笑转向比尔。
 
-"我的朋友来了，"我说。"你这趟活儿晚了。回去告诉你主子吧。"
+“我的朋友来了，”我说。“你这趟活儿晚了。回去告诉你主子吧。”
 
-他身子直晃，冷不丁朝我扑来。"你跟我走。老天，你以为你得手了。我让你瞧瞧。"
+他身子直晃，冷不丁朝我扑来。“你跟我走。老天，你以为你得手了。我让你瞧瞧。”
 
-他的嗓音渐渐含混，猛地打住了。"我……我这是怎么了？"他喘着气说。"我浑身发飘。我……"
+他的嗓音渐渐含混，猛地打住了。“我……我这是怎么了？”他喘着气说。“我浑身发飘。我……”
 
 他那副模样就像烂醉如泥的人，可三杯香槟决上不了比尔这样一颗脑袋。我明白他是怎么了。他不是喝醉了，而是被下了药。
 
-"他们在酒里下了迷药，"我叫道。"他们把它摆在那儿，就是给我喝了好叫我睡过去的。"
+“他们在酒里下了迷药，”我叫道。“他们把它摆在那儿，就是给我喝了好叫我睡过去的。”
 
 ===Original===
 There is always something which is the last straw to any man. You may insult and outrage him and he will bear it patiently, but touch the quick in his temper and he will turn. Apparently for Bill drugging was the unforgivable sin. His eye lost for a moment its confusion. He squared his shoulders and roared like a bull.
@@ -304,9 +304,9 @@ He turned a blazing face on the locked door and hurled his huge weight on it. It
 ===Chinese===
 对任何人来说，总有那么一件事是压垮骆驼的最后一根稻草。你尽可以羞辱他、欺凌他，他会耐心地忍下去，可一旦触动了他脾气的要害，他就会发作。对比尔而言，下药显然是不可饶恕的罪过。他的眼神一时褪去了迷惘。他端起双肩，像公牛一般怒吼起来。
 
-"下了药，老天，"他嚷道。"谁干的？"
+“下了药，老天，”他嚷道。“谁干的？”
 
-"把我关在这屋里的人。撞开那扇门，你就能找到他们。"
+“把我关在这屋里的人。撞开那扇门，你就能找到他们。”
 
 他带着一张暴怒的脸转向那扇紧锁的门，把硕大的身躯狠狠砸了上去。门板嘎吱作响、变了形，可锁和铰链仍顶住了。我看得出睡意正压倒他，他的四肢正在发僵，但他的怒火还足以支撑他再使一把劲。他再度像一头大猫那样蓄满力气，朝那门板扑过去。铰链从门框上撕裂开来，整扇门连框向前栽进走廊，扬起一阵木屑、灰尘和碎石灰的烟雾。
 
@@ -354,11 +354,11 @@ I caught his arm and spoke in his ear. "We've got to get out of this at once. Ho
 ===Chinese===
 查普曼涨红了脸，喘得厉害：他的外套从肩头那道缝线处裂开好大一条口子，可他的脸却像孩子一样快活。
 
-我一把抓住他的胳膊，凑到他耳边说。"我们得马上离开这儿。这些警察怎么打点？绝不能有什么调查，也不能见报。你听见没有？"
+我一把抓住他的胳膊，凑到他耳边说。“我们得马上离开这儿。这些警察怎么打点？绝不能有什么调查，也不能见报。你听见没有？”
 
-"包在我身上，"查普曼说。"这两个条子是我的朋友，文斯利代尔（Wensleydale）来的两个好小伙。我来的路上叫他们给我行个方便、跟着我，因为我估摸着兴许用得着。他们来得不算太早、没耽误好戏，我已经把那帮外国佬揍了足足十分钟。看样子你自己也打得挺利索。"
+“包在我身上，”查普曼说。“这两个条子是我的朋友，文斯利代尔（Wensleydale）来的两个好小伙。我来的路上叫他们给我行个方便、跟着我，因为我估摸着兴许用得着。他们来得不算太早、没耽误好戏，我已经把那帮外国佬揍了足足十分钟。看样子你自己也打得挺利索。”
 
-"先回家再说，"我说，因为我开始盘算起更大的事来。
+“先回家再说，”我说，因为我开始盘算起更大的事来。
 
 ===Original===
 I wrote a chit for Macgillivray which I asked one of the constables to take to Scotland Yard. It was to beg that nothing should be done yet in the business of the restaurant, and above all that nothing should get into the papers. Then I asked the other to see us home. It was a queer request for two able-bodied men to make on a summer evening in the busiest part of London, but I was taking no chances. The Powerhouse had declared war on me, and I knew it would be war without quarter.
@@ -404,7 +404,7 @@ The explanation was simple. I had mentioned the restaurant in my telephone messa
 ===Chinese===
 我们狠狠灌了一大杯酒，我在扶手椅里伸展开四肢，因为我累得简直像刚打完一场激烈的橄榄球。
 
-"我欠你一份大人情，老兄，"我说。"我看我要加入工党了。你尽管告诉你的伙计们，把他们的督导令给我寄来。你究竟哪根筋搭错了，会跑来找我？"
+“我欠你一份大人情，老兄，”我说。“我看我要加入工党了。你尽管告诉你的伙计们，把他们的督导令给我寄来。你究竟哪根筋搭错了，会跑来找我？”
 
 事情的原委很简单。我在电话口信里提到了那家餐馆，这个名字唤起了查普曼记忆中的一桩旧事。他起初想不起来，可渐渐记起那地方曾在劳思案里出现过。劳思在伦敦的据点，就在安提阿街的那家餐馆。他一想起这事，立刻钻进一辆出租车，在街角下了车，在那儿纯属机缘巧合地遇上了他文斯利代尔的老乡。
 
@@ -418,13 +418,13 @@ My spirits could not keep pace with his. The truth is that I was miserably puzzl
 "It's all very well," I said, "but I don't see how this is going to end. We can't keep up the pace long. At this rate it will be only a matter of hours till they get me."
 
 ===Chinese===
-他说他大步迈进那家餐馆，发现里面空无一人，只有一个面目可憎的经理，矢口否认知道我的下落。幸而这时他决定喊我的名字确认一下，于是听见了我的回应。此后他一拳把那经理打翻在地，紧接着便遭到几条汉子的围攻——他把他们叫作"外国渣滓"。他们带着刀子，他却没怎么放在眼里，因为他似乎抡起一张桌子当作撞城锤，留下一地喊疼的胳膊腿。
+他说他大步迈进那家餐馆，发现里面空无一人，只有一个面目可憎的经理，矢口否认知道我的下落。幸而这时他决定喊我的名字确认一下，于是听见了我的回应。此后他一拳把那经理打翻在地，紧接着便遭到几条汉子的围攻——他把他们叫作“外国渣滓”。他们带着刀子，他却没怎么放在眼里，因为他似乎抡起一张桌子当作撞城锤，留下一地喊疼的胳膊腿。
 
-他正处在兴头的顶点。"打从我还是个学生娃起，就没这么痛快过，"他告诉我。"我本来还开始想你那动力室是个银样镴枪头呢，可老天！今晚它可够忙活的。这才叫过日子！"
+他正处在兴头的顶点。“打从我还是个学生娃起，就没这么痛快过，”他告诉我。“我本来还开始想你那动力室是个银样镴枪头呢，可老天！今晚它可够忙活的。这才叫过日子！”
 
 我的兴致却跟不上他。实情是，我苦恼地困惑着——与其说是害怕，不如说是摸不着头脑。我弄不明白这突如其来的穷追猛打。要么是他们知道的远比我以为的多，要么就是我知道的实在太少。
 
-"话是不错，"我说，"可我看不出这事怎么收场。我们撑不了多久的。照这架势，他们逮住我不过是几个钟头的事。"
+“话是不错，”我说，“可我看不出这事怎么收场。我们撑不了多久的。照这架势，他们逮住我不过是几个钟头的事。”
 
 ===Original===
 We pretty well barricaded ourselves in the flat, and, at his earnest request, I restored to Chapman his revolver. Then I got the clue I had been longing for.
@@ -438,7 +438,7 @@ It was about eleven o'clock, while we were sitting smoking, when the telephone b
 
 大约十一点钟光景，我们正坐着抽烟，电话铃响了。是费利克斯打来的。
 
-"我有消息给你，"他说。"猎人遇上了猎物，猎人死了一个。另一个做了我们的阶下囚。他已经招供了。"
+“我有消息给你，”他说。“猎人遇上了猎物，猎人死了一个。另一个做了我们的阶下囚。他已经招供了。”
 
 ===Original===
 It had been black murder in intent. The frontier police had shadowed the two men into the cup of a glen where they met Tommy and Pitt-Heron. The four had spoken together for a little, and then Tuke had fired deliberately at Charles and had grazed his ear. Whereupon Tommy had charged him and knocked the pistol from his hand. The assailant had fled, but a long shot from the police on the hillside had toppled him over. Tommy had felled Saronov with his fists, and the man had abjectly surrendered. He had confessed, Felix said, but what the confession was he did not know.

@@ -10,9 +10,9 @@ My wife asked me humorously for the news. She saw that I was not reading my pape
 At last Winnie too was ready to go to bed, and I said to her, gravely: “Here is money to pay Melissa for that paper. It was only fit for the gutter, and into the gutter I put it. I wish you to promise me never to look at such pictures again, or you can never hope to grow up to be a lady like mamma.”
 
 ===Chinese===
-妻子和温妮（Winnie）收拾碗碟、把鲍勃西（Bobsey）放进他的小床时，我在深深地思虑。我感到，痛下决心加以改变的时机已经到了，而且必须赶在我们境遇中的种种祸害酿成尖锐而真实的灾祸之前，就把这改变实行起来。
+妻子和温妮收拾碗碟、把鲍勃西放进他的小床时，我在深深地思虑。我感到，痛下决心加以改变的时机已经到了，而且必须赶在我们境遇中的种种祸害酿成尖锐而真实的灾祸之前，就把这改变实行起来。
 
-我该怎样照管我这一家子？倘若我住在遥远的边疆，与敌对的印第安人为邻，我倒更知道该怎样保护他们。我可以盖一座粗原木的屋子，干活时也让妻子儿女始终不离我左右。可在我眼里，梅莉茜·达格茨（Melissa Daggett）和她那帮亲戚，连同他们那些花里胡哨的报纸，再加上街头对默顿（Merton）和鲍勃西的熏染，给我这支小小队伍带来的危险，比自有史以来所有嗷嗷呐喊、专事剥头皮的莫多克人（Modoc）加在一起还要大。孩子们一迈出房门，就有撞见歹人受害的危险。拥挤的城市生活，其可诅咒之处正在于此：对孩子来说，自然又有趣的事情少得可怜，而近在咫尺的祸害却比比皆是。
+我该怎样照管我这一家子？倘若我住在遥远的边疆，与敌对的印第安人为邻，我倒更知道该怎样保护他们。我可以盖一座粗原木的屋子，干活时也让妻子儿女始终不离我左右。可在我眼里，梅莉茜·达格茨（Melissa Daggett）和她那帮亲戚，连同他们那些花里胡哨的报纸，再加上街头对默顿和鲍勃西的熏染，给我这支小小队伍带来的危险，比自有史以来所有嗷嗷呐喊、专事剥头皮的莫多克人（Modoc）加在一起还要大。孩子们一迈出房门，就有撞见歹人受害的危险。拥挤的城市生活，其可诅咒之处正在于此：对孩子来说，自然又有趣的事情少得可怜，而近在咫尺的祸害却比比皆是。
 
 妻子打趣地向我讨报上的新闻看。她看出我并没有在读报；我紧锁的眉头和抿紧的嘴唇表明，我这道难题绝非无足轻重的小事。不过她猜到的，也不过是我在盘算到好些的地段另赁住处，正暗自纳闷我如何办得到，因为她知道，我这点进项，在开销之外已所剩无几。
 
@@ -28,7 +28,7 @@ Merton brought his schoolbooks, and my wife took up her mending, and we three sa
 “Don’t do any more work tonight,” I said, looking into my wife’s face, and noting for a few moments that it was losing its rounded lines.
 
 ===Chinese===
-小姑娘的脸霎时涨得通红，含着眼泪、满心悔悟地上床去了。小耗子（Mousie）也随后安歇，脸上带着一副怅然的神情，因为她看出，有一桩极为要紧的事正盘踞着我的心。
+小姑娘的脸霎时涨得通红，含着眼泪、满心悔悟地上床去了。小耗子也随后安歇，脸上带着一副怅然的神情，因为她看出，有一桩极为要紧的事正盘踞着我的心。
 
 无论多么劳累，妻子不把屋子收拾停当，总不肯坐下：晚饭桌上铺好一方绿布，再把那盏读书灯摆到桌子正中。
 
@@ -46,7 +46,7 @@ Her hands dropped wearily into her lap, and she began gratefully: “I’m glad 
 “Well, so far as I am your teacher, Merton, I wish you always to think why you should do a thing or why you shouldn’t, and to try not to be satisfied with any reason but a good one.”
 
 ===Chinese===
-她疲惫地把双手搁在膝上，不无感激地开了口：“罗伯特（Robert），你今晚说话这么和气，我真高兴。我这会儿神经脆弱、浑身不对劲，半句指责也受不住——我准会顶撞几句，然后明天懊悔一整天。老天知道，每天的日子已经够受的了，可别再把烦恼从今天拖到明天。来，念报纸给我听，或者讲讲你究竟在深思什么，只要你不介意默顿听见。我想有那么一小会儿，忘掉我自己，忘掉活计，忘掉一切烦心的事。”
+她疲惫地把双手搁在膝上，不无感激地开了口：“罗伯特，你今晚说话这么和气，我真高兴。我这会儿神经脆弱、浑身不对劲，半句指责也受不住——我准会顶撞几句，然后明天懊悔一整天。老天知道，每天的日子已经够受的了，可别再把烦恼从今天拖到明天。来，念报纸给我听，或者讲讲你究竟在深思什么，只要你不介意默顿听见。我想有那么一小会儿，忘掉我自己，忘掉活计，忘掉一切烦心的事。”
 
 “我先把报纸念完，等默顿做完了功课，就把我的想法讲给你听——差不多可以说是我的打算。这件事默顿很快也会知道，他已经渐渐到了懂得事情‘为什么’的年纪。孩子，我希望你们的老师在一切功课上，都十分注重这个**为什么**。”
 
@@ -82,7 +82,7 @@ Then I told her how I had found three of the children engaged that evening, conc
 “Not very much, but I am not yet too old to learn; and there would be something for the children to do at once, pure air for them to breathe, and space for them to grow healthfully in body, mind, and soul. You know I have but little money laid by, and am not one of those smart men who can push their way. I don’t know much besides bookkeeping, and my employers think I am not remarkably quick at that. I can’t seem to acquire the lightning speed with which things are done nowadays; and while I try to make up by long hours and honesty, I don’t believe I could ever earn much more than I am getting now, and you know it doesn’t leave much of a margin for sickness or misfortune of any kind. After all, what does my salary give us but food and clothing and shelter, such as it is, with a little to spare in some years? It sends a cold chill to my heart to think what should become of you and the children if I should be sick or anything should happen to me. Still, it is the present welfare of the children that weighs most on my mind, Winifred. They are no longer little things that you can keep in these rooms and watch over; there is danger for them just outside that door. It wouldn’t be so if beyond the door lay a garden and fields and woods. You, my overtaxed wife, wouldn’t worry about them the moment they were out of sight, and my work, instead of being away from them all day, could be with them. And all could do something, even down to pale Mousie and little Bobsey. Outdoor life and pure air, instead of that breathed over and over, would bring quiet to your nerves and the roses back to your cheeks. The children would grow sturdy and strong; much of their work would be like play to them; they wouldn’t be always in contact with other children that we know nothing about. I am aware that the country isn’t Eden, as we have imagined it—for I lived there as a boy—but it seems like Eden compared to this place and its surroundings; and I feel as if I were being driven back to it by circumstances I can’t control.”
 
 ===Chinese===
-“这么说，你已提防着我的花言巧语了。不过相信我，温妮弗蕾德（Winifred），我心里这道难题，可不像我平日里那些出神的玄想。平日里，我常常爱去追问那些人们习以为常、懒得多想的事情的所以然；而眼下我考虑的这个问题，却是直逼我们自家门庭的，我们非面对不可。有些日子了，我一直觉得这样的事不能再拖延；到今晚，我更是认定了这一点。”
+“这么说，你已提防着我的花言巧语了。不过相信我，温妮弗蕾德，我心里这道难题，可不像我平日里那些出神的玄想。平日里，我常常爱去追问那些人们习以为常、懒得多想的事情的所以然；而眼下我考虑的这个问题，却是直逼我们自家门庭的，我们非面对不可。有些日子了，我一直觉得这样的事不能再拖延；到今晚，我更是认定了这一点。”
 
 接着，我把今晚撞见三个孩子各自在忙些什么，原原本本讲给她听，末了说道：“错处更多在他们所处的境遇，而不在他们本人。再说，你神经紧张，我又为什么要怪你呢？你没法不紧张、没法不稍稍急躁，正如你把手指头伸到灯罩上头，就拦不住灯的热气烫着你一样。这一切的缘由，我心里明白。至于小耗子，她一天比一天苍白、瘦弱。我的进项如何，你是知道的；另赁几间屋子、搬到城里另一处去，境况也好不了多少，说不定反倒会发现更糟了。我的提议是：我们到乡下去，靠土地讨生活。”
 

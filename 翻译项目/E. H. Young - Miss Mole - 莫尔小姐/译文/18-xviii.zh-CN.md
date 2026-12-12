@@ -66,7 +66,7 @@ Here was another annoyance for Robert Corder. “That is not the way to address 
 ===Chinese===
 这又给了罗伯特·科德一桩烦恼。“这不是称呼莫尔小姐的规矩，”他说。“莫尔小姐，我宁可你别容她这么叫。”
 
-“可我没容！我是说——话是自己溜出来的。莫尔小姐，多两个人，也不至于就是天大的难处，是不是？”
+“可她没容！我是说——话是自己溜出来的。莫尔小姐，多两个人，也不至于就是天大的难处，是不是？”
 
 “只要预先招呼一声，我能喂饱一团人，”汉娜口气阔大地说。
 
@@ -124,7 +124,7 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 
 他不喜欢吉姆舅舅，这是明摆着的——吉姆舅舅是科德太太（Mrs. Corder）的兄弟。布伦金索普先生（Mr. Blenkinsop）那桩事正在她心里酝酿发酵，她便顺势把心思挪到吉姆舅舅、他的妹妹和她丈夫这三口人身上，能搜罗一点消息是一点；其实没有这些消息，她也照样应付得了。
 
-她一路穿过丘陵草原，为着莉拉家的地毯，专拣小径走；一面心里想着：灰色的天比蓝色的可爱，光秃秃的树衬着它精致极了，叶子待在本该待的地上；一面编排着吉姆舅舅同罗伯特·科德旧日相见的种种小戏，还有布伦金索普先生同里丁太太（Mrs. Ridding）之间那些笨手笨脚的温存戏。
+她一路穿过丘陵草原，为着莉拉家的地毯，专拣小径走；一面心里想着：灰色的天比蓝色的可爱，光秃秃的树衬着它精致极了，叶子待在本该待的地上；一面编排着吉姆舅舅同罗伯特·科德旧日相见的种种小戏，还有布伦金索普先生同里丁太太（Mrs. Ridding）之间那些笨手笨脚的温存戏。这些戏，她并不费心去搭骨架：只见一幅幅画面，只听一句句框好的台词；她看见吉姆舅舅伸出一条护持的胳膊搂着妹妹的腰，听见布伦金索普先生一本正经地说，是啊，就打头一天晚上起——她把吉姆舅舅想成一个现代的海盗，古铜色脸膛，满脸胡须；她料定他耳朵上未必真戴得有环，可要是竟看不见那两只环，倒教人意外。忽然之间，她那些小戏里的角色，变成了吉姆舅舅和她自己。他那双炯炯的眼睛穿透她寻常的外表，认出了一颗同类的心；他要带她出海远走——说实在的，水手痴心妄想改行当农场主，本就是桩荒唐事；可他执意要试，她就在一旁帮他；他们还要收养露丝，从此过着幸福的日子。
 
 ===Original===
 “H’m,” Hannah said in self-derision. She had arrived at Lilla’s chains and posts, and the windows of the red and white house were looking at her with coldly-practical eyes. Her fancies could not live under that gaze. The bold buccaneer would choose a buxom wench for partner; Miss Mole must continue to trust in the rich old gentleman, and she was wondering whether Lilla knew anything about Mr. Samson, when the severe parlourmaid opened the door and, making no mistake this time, took Hannah to the drawing-room.
@@ -134,11 +134,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “And you’re looking more like a robin than ever, dear,” Hannah said, making the usual peck at her cousin’s cheek. “It’s nice to see you in your natural habitat, or whatever they call it. You have such an exalted expression in chapel that I hardly know you, though of course, I’m proud of our slight acquaintance.”
 
 ===Chinese===
-这些戏，她并不费心去搭骨架：只见一幅幅画面，只听一句句框好的台词；她看见吉姆舅舅伸出一条护持的胳膊搂着妹妹的腰，听见布伦金索普先生一本正经地说，是啊，就打头一天晚上起——她把吉姆舅舅想成一个现代的海盗，古铜色脸膛，满脸胡须；她料定他耳朵上未必真戴得有环，可要是竟看不见那两只环，倒教人意外。忽然之间，她那些小戏里的角色，变成了吉姆舅舅和她自己。他那双炯炯的眼睛穿透她寻常的外表，认出了一颗同类的心；他要带她出海远走——说实在的，水手痴心妄想改行当农场主，本就是桩荒唐事；可他执意要试，她就在一旁帮他；他们还要收养露丝，从此过着幸福的日子。
-
 “哼，”汉娜自嘲地哼了一声。她已经走到莉拉家门口的铁链和柱子跟前，那座红白两色的房子，窗口正用一双双冷冷的、只讲实际的眼睛看她。这样的注视之下，她的幻想活不成。那个大胆的海盗，准要挑个丰腴的姑娘来做搭档；莫尔小姐还是得继续指望那位阔气的老绅士。她正琢磨着莉拉晓不晓得桑普森先生（Mr. Samson）的底细，那位板着面孔的客厅女仆开了门，这一回没有认错，把汉娜领进了客厅。
 
 “你的气色好得很哪，汉娜，”莉拉说，把这份功劳记到了自己账上。
+
+“你呢，亲爱的，比哪一回都更像只知更鸟了，”汉娜说，照例在她表姐的脸颊上啄了一下。“看你待在自己的自然栖息地里——或者随他们怎么个叫法——真是高兴。你在礼拜堂里那副神情超凡入圣，我简直认不得你了；当然了，咱们这点浅浅的交情，我是引以为荣的。”
 
 ===Original===
 “Now, don’t begin your nonsense, but tell me how you’re getting on.”
@@ -148,11 +148,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “Very little. Naturally, as I recommended you, he wouldn’t like to make any complaints to me. And, perhaps, there are none to make,” she added generously. “How do you think you are managing yourself?”
 
 ===Chinese===
-“你呢，亲爱的，比哪一回都更像只知更鸟了，”汉娜说，照例在她表姐的脸颊上啄了一下。“看你待在自己的自然栖息地里——或者随他们怎么个叫法——真是高兴。你在礼拜堂里那副神情超凡入圣，我简直认不得你了；当然了，咱们这点浅浅的交情，我是引以为荣的。”
-
 “行了，别开你的玩笑，说说你过得怎么样吧。”
 
 “我可不敢自夸，”汉娜说，“得先听听科德先生跟你说过些什么。”
+
+“他说得少得很。自然喽，你是我荐去的，他不乐意向我诉什么苦。不过，说不定也没有苦可诉，”她宽宏大量地添了一句。“你自己觉得撑持得怎么样？”
 
 ===Original===
 “Splendidly! Almost too well, I’m sometimes afraid. I’m glad to have you to confide in, Lilla. I’m rather worried and I want your advice.”
@@ -162,11 +162,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “Thank God, I’ve never had the same need to!” Hannah exclaimed. “You’ll hardly believe me, Lilla﻿—”
 
 ===Chinese===
-“他说得少得很。自然喽，你是我荐去的，他不乐意向我诉什么苦。不过，说不定也没有苦可诉，”她宽宏大量地添了一句。“你自己觉得撑持得怎么样？”
-
 “好极了！有时我倒怕好得过了头。有你这个人可以交心，我真高兴，莉拉。我正愁着呢，想讨你个主意。”
 
 “那可是破天荒头一遭，你用得着别人的主意了，”莉拉干巴巴地说，一双亮眼睛疑心地上了冻。
+
+“谢天谢地，这样的事我还从来用不着求人！”汉娜扬声说。“莉拉，你怕是万万不肯信——”
 
 ===Original===
 “You may be sure of that, but, whatever it is, just talk about something else till the tea has come in.”
@@ -176,11 +176,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “I believe he’s a sailor of some sort. I think he calls himself a captain, but not, of course, in the Navy.”
 
 ===Chinese===
-“谢天谢地，这样的事我还从来用不着求人！”汉娜扬声说。“莉拉，你怕是万万不肯信——”
-
 “这你可以放一百二十个心。不过不管是什么事，茶端进来之前，先说点别的。”
 
 “瞧，”汉娜说，“正是这么一档子事。但愿你这茶备得像样，我们家近来茶饭上抠得很，攒着过圣诞呢。科德太太的兄弟要上我们家来住。你了解他吗？”
+
+“我记得他是个跑船的。好像自封了个船长——当然，绝不是海军的。”
 
 ===Original===
 “No, if he had been, I should have heard of it. I don’t much mind about his profession. It’s his character, his impressionability, his income, I’m after. And his age. That’s rather important, but he can hardly be a stripling.”
@@ -190,11 +190,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “Very pretty,” Hannah said, wondering which one she would get. Lilla’s presents to people like herself would be of the hashed-mutton variety, and Hannah was glad. A handsome present from Lilla would have been difficult to accept and, so far, she had not been put to that inconvenience.
 
 ===Chinese===
-“我记得他是个跑船的。好像自封了个船长——当然，绝不是海军的。”
-
 “可不是，他要真是海军的，我总该有所耳闻。他的行当我倒不大在意，我要打探的是他的品性、他的耳根子、他的进项。还有他的岁数。这一条顶要紧，不过他总不至于还是个毛头小子。”
 
 “瞧你，汉娜——来，看看我做的这些小袋袋，预备送圣诞礼物的，”女仆进来时，她喜洋洋地说。“好看吧？”
+
+“好看极了，”汉娜说，心里盘算着自己会分到哪一只。莉拉送给像她这等人的礼物，向来是碎烩羊肉一路的货色，汉娜为此高兴。莉拉要是送出一份厚礼，接也不是，不接也不是；好在这一层不便，至今还没有轮到她头上。
 
 ===Original===
 “I thought one of these would do very well for Ethel Corder.”
@@ -204,11 +204,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “I don’t think I need reminding of that,” Lilla said coldly. “First and last, I do a good deal for the Corders.”
 
 ===Chinese===
-“好看极了，”汉娜说，心里盘算着自己会分到哪一只。莉拉送给像她这等人的礼物，向来是碎烩羊肉一路的货色，汉娜为此高兴。莉拉要是送出一份厚礼，接也不是，不接也不是；好在这一层不便，至今还没有轮到她头上。
-
 “我看这里头挑一只送给埃塞尔·科德，正合适。”
 
 “她准喜欢。可要拣只花哨的给她，里头再搁一张小小不言的支票。”
+
+“这可不用你来提醒我，”莉拉冷冷地说。“里里外外，我为科德家办的还少吗？”
 
 ===Original===
 “And Ethel’s devoted to you. If I wasn’t devoted to you myself, I should get rather tired of hearing your name. And little does she suspect that you and I were practically fed at the same bosom. Figuratively speaking, Lilla, figuratively speaking! And I’ve heard Mr. Corder use that expression himself.”
@@ -218,11 +218,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “But between us girls!” Hannah protested mildly. “You must give me a little licence, and that reminds me of another thing I want to ask you. Do you know an old man called Samson, who lives next door to us in Beresford Road? Keeps a parrot and dozens of cats.”
 
 ===Chinese===
-“这可不用你来提醒我，”莉拉冷冷地说。“里里外外，我为科德家办的还少吗？”
-
 “埃塞尔又对你那样敬爱。我自己要不是也敬爱你，光听你的名字就该听腻了。她还万万想不到，你我两个，当年差不多是在同一个怀抱里吃奶长大的。打个比方说，莉拉，打个比方说！这话还是我亲耳听科德先生用过的呢。”
 
 “他可不是拿来说人的，”莉拉说，“我也不爱听这话。”
+
+“可咱们姐妹们私下说话嘛！”汉娜温温和和地抗议。“总得容我一点放肆。这么一说，我又想起一件事要请教。你认不认得一位姓桑普森的老先生，住在我们贝雷斯福德路（Beresford Road）隔壁？养着一只鹦鹉，还有几十只猫。”
 
 ===Original===
 “I’ve heard the parrot and a very objectionable noise it makes. Isn’t he a common old man with a red face?”
@@ -232,11 +232,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “Then, if that’s the truth, and I don’t suppose it is, I think you’re very unwise. Isn’t there anybody else to do it for him?”
 
 ===Chinese===
-“可咱们姐妹们私下说话嘛！”汉娜温温和和地抗议。“总得容我一点放肆。这么一说，我又想起一件事要请教。你认不认得一位姓桑普森的老先生，住在我们贝雷斯福德路（Beresford Road）隔壁？养着一只鹦鹉，还有几十只猫。”
-
 “鹦鹉我可是领教过的，那副嗓子要多讨厌有多讨厌。他不就是个红脸膛的俗气老头儿吗？”
 
 “是啊，俗气得堂堂正正，”汉娜说。“所以我就喜欢他。我自己也俗气。跟他说话，用不着先在心里掂量，这对我大有好处。我同他交上朋友了，莉拉，你听了准不吃惊。他近来害了支气管炎，跑腿买东西的事一直是我替他办的；找头里要是有几个铜板，他就赏我当辛苦钱，只有一样条件：星期天不许投进奉献盘里去。”
+
+“要是真有其事——我看未必——那你可就太不谨慎了。就没有旁人替他跑腿吗？”
 
 ===Original===
 “Not a soul, poor old dear. He looks after the house himself, and very neat and clean it is, in spite of the cats.”
@@ -246,11 +246,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “That the truest part of a perfectly true tale. Funny, isn’t it? It pleases him and I don’t mind a bit. It doesn’t often come to more than twopence halfpenny, because I do some juggling with sixpences and threepenny-bits.”
 
 ===Chinese===
-“要是真有其事——我看未必——那你可就太不谨慎了。就没有旁人替他跑腿吗？”
-
 “一个人也没有，可怜的老宝贝儿。家务是他自己张罗的，屋里收拾得干干净净，猫再多也不乱。”
 
 “那就更不谨慎了。当然了，你拿他的钱这话，我才不信呢。”
+
+“这桩千真万确的事里，偏偏数这一节最真。好笑吧？他高兴，我也一点儿不别扭。数目难得超过两个半便士，因为我会拿六便士和三便士的小银币变变戏法。”
 
 ===Original===
 “Well, you’d better be careful. You were not engaged to look after the neighbours and, from what I remember of the man, I don’t think Mr. Corder would approve of the acquaintance.”
@@ -260,11 +260,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “Oh, well,” Lilla sighed, “it’s no good talking to you. You’ll go your own way and you’ll come to grief and it will be most unpleasant for me.”
 
 ===Chinese===
-“这桩千真万确的事里，偏偏数这一节最真。好笑吧？他高兴，我也一点儿不别扭。数目难得超过两个半便士，因为我会拿六便士和三便士的小银币变变戏法。”
-
 “那你可得当心着点儿。雇你又不是叫你照应街坊。照我记忆里那人的样子，科德先生不会赞成你们这门来往。”
 
 “啊，”汉娜说，“这正是我得分的所在。我袖子里恰好藏着一张王牌，到了用得着的时候，它自然会出来。不瞒你说，我正盼着那一刻呢。”
+
+“唉，”莉拉叹了口气，“跟你说也是白说。你由着性子走你的路，早晚栽个大跟头，到时候难堪的是我。”
 
 ===Original===
 “We have to bear each other’s burdens, dear,” Hannah said quietly. “And I’ll have another crumpet, if I may. They’re so beautifully buttery.”
@@ -274,11 +274,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 “And a crumpet that isn’t swimming in butter is about as much use as a ship in dry dock. I’ll try that little aphorism on Uncle Jim﻿—if it is an aphorism. I’ll look it up. If you want to give me a Christmas present, Lilla, give me a dictionary.”
 
 ===Chinese===
-“唉，”莉拉叹了口气，“跟你说也是白说。你由着性子走你的路，早晚栽个大跟头，到时候难堪的是我。”
-
 “咱们总得彼此担当重担呀，亲爱的，”汉娜轻轻地说。“劳驾，再给我一块烤饼。这黄油抹得真叫漂亮。”
 
 “只怕顶不消化。我可不敢碰。”
+
+“再说，一块不泡在黄油里的烤饼，就跟旱船坞里的船一样，派不上半点用场。这句小格言我要拿去在吉姆舅舅面前试试——要是它算得上格言的话。我要去查一查。莉拉，你要想送我圣诞礼物，就送我一册辞典吧。”
 
 ===Original===
 “Mr. Corder must have dozens of dictionaries.”
@@ -288,11 +288,11 @@ While she crossed the downs, keeping to the paths for the sake of Lilla’s carp
 Lilla pretended not to hear this remark. “I’m going to give you one of these little bags. And now,” Hannah was waiting for this, “what do you want my advice about?”
 
 ===Chinese===
-“再说，一块不泡在黄油里的烤饼，就跟旱船坞里的船一样，派不上半点用场。这句小格言我要拿去在吉姆舅舅面前试试——要是它算得上格言的话。我要去查一查。莉拉，你要想送我圣诞礼物，就送我一册辞典吧。”
-
 “科德先生家里的辞典，少说也有一打。”
 
 “可那些还不是我的——暂时还不是，”汉娜说。
+
+莉拉只当没听见这句话。“我打算送你一只这样的小袋袋。好了，”汉娜等的正是这一句，“你要我拿主意的是什么事？”
 
 ===Original===
 “No, no, I’m not going to worry you, but,” she leaned forward eagerly, “I must just ask you one question. Have you ever heard that Mr. Corder walks in his sleep? That’s my one hope, Lilla. Did Mrs. Corder ever complain of that, among other things?”
@@ -302,11 +302,11 @@ Lilla pretended not to hear this remark. “I’m going to give you one of these
 “There’s a skeleton in every cupboard. Now I wonder how that saying arose. We go on, using these expressions, part of our common heritage, Lilla﻿—”
 
 ===Chinese===
-莉拉只当没听见这句话。“我打算送你一只这样的小袋袋。好了，”汉娜等的正是这一句，“你要我拿主意的是什么事？”
-
 “不不，我不拿这个烦你了。不过，”她急切地探过身来，“我只求你答一个问题。你可曾听说，科德先生有梦游的毛病？莉拉，这是我唯一的指望。科德太太那一肚子的抱怨里，可曾有过这一条？”
 
 “科德太太从来什么也不抱怨。她有什么可抱怨的？”
+
+“哪一口壁橱里都藏着一具骷髅。我倒想琢磨琢磨，这句俗话是怎么兴起来的。我们至今还说这些话，都是咱们共有的家底，莉拉——”
 
 ===Original===
 “I wish you wouldn’t harp so much on being common, but just keep the fact to yourself.”
@@ -316,11 +316,11 @@ Hannah put down her cup with a shaking hand. “You shouldn’t make me laugh wh
 “I don’t see what you want with a dictionary, and I haven’t a skeleton in my cupboard and I don’t believe there’s one in Robert Corder’s. You’d better speak plainly, Hannah.”
 
 ===Chinese===
-“哪一口壁橱里都藏着一具骷髅。我倒想琢磨琢磨，这句俗话是怎么兴起来的。我们至今还说这些话，都是咱们共有的家底，莉拉——”
-
 “我希望你别老把俗字挂在嘴边，这一节，自己心里收着就好。”
 
 汉娜端着茶杯的手一抖，把杯子放下了。“你也不该趁我喝着茶逗我笑哇。哦，莉拉，你可真是个宝贝！好，我不挂了。可它终归是咱们家底的一部分，你我谁也说不清它的来路。对了，我想要的那种辞典，就是能把这些来历讲给你听的那种。只怕价钱不便宜呢。”
+
+“我不明白你要辞典做什么。我的壁橱里没有骷髅，我也不信罗伯特·科德的壁橱里有。汉娜，你有话还是直说吧。”
 
 ===Original===
 “I’ll speak as plainly as I can without being improper, though, really it wasn’t so very improper because I pretended to be asleep, as any nice woman would, but imagine my horror when Mr. Corder opened my bedroom door and came and had a look at me. It wasn’t a long look, and I don’t wonder, but a look it was! Now, how can you explain that?”
@@ -330,11 +330,11 @@ Hannah put down her cup with a shaking hand. “You shouldn’t make me laugh wh
 Hannah looked disappointed. “I thought it was very funny at the time. I must have told it badly. I haven’t been very successful with my stories lately. And it would have been funnier still if I’d just opened an eye and winked at him. I meant to put that in when I told you and I forgot. Well, I must go back and call on Mr. Samson. He would have seen the joke. The good jokes, Lilla, are the ones in which character and circumstances conflict humorously and Mr. Samson would appreciate this one.”
 
 ===Chinese===
-“我不明白你要辞典做什么。我的壁橱里没有骷髅，我也不信罗伯特·科德的壁橱里有。汉娜，你有话还是直说吧。”
-
 “只要不失体统，我能说多明白就说多明白。不过说真的，这事也谈不上怎么失体统，因为我一直装睡来着——凡是正经女人都会这么办——你倒想象想象我的惊骇吧：科德先生推开我的卧房门，走进来端详了我一眼。那一眼并不长，这也难怪，可总归是看了我一眼！你说，这可怎么解释？”
 
 “我解释不了，”莉拉慢慢地说，“可我敢保你解释得了。汉娜，跟我耍这些花招没有用；真有其事的话，你也决不会告诉我。我希望你别的谁也别耍。一来，这些把戏粗俗；二来，它们并不可笑。”
+
+汉娜一脸失望。“我当时觉得可笑极了。一定是我讲砸了。近来我讲笑话老不走运。再说，我当时要是睁开一只眼，冲他挤一挤，还要更好笑呢。本来打算讲给你的时候补上这一笔，偏偏忘了。唉，我该回去拜访桑普森先生了，换了他，准能领会这个笑话。顶好的笑话，莉拉，是性格同境况可笑地相冲突的那种，这一个，桑普森先生一定赏识。”
 
 ===Original===
 “For goodness sake, don’t tell him!” Lilla exclaimed. “If he thinks you’re that kind of woman﻿—”
@@ -344,11 +344,11 @@ Hannah looked disappointed. “I thought it was very funny at the time. I must h
 “But what’s the real explanation?” Lilla asked, almost wistfully.
 
 ===Chinese===
-汉娜一脸失望。“我当时觉得可笑极了。一定是我讲砸了。近来我讲笑话老不走运。再说，我当时要是睁开一只眼，冲他挤一挤，还要更好笑呢。本来打算讲给你的时候补上这一笔，偏偏忘了。唉，我该回去拜访桑普森先生了，换了他，准能领会这个笑话。顶好的笑话，莉拉，是性格同境况可笑地相冲突的那种，这一个，桑普森先生一定赏识。”
-
 “老天爷，千万别告诉他！”莉拉嚷了起来。“他要拿你当了那种女人——”
 
 “我一向是个什么样的女人，他一清二楚——这一点可比你强，亲爱的莉拉。”
+
+“可真正的解释究竟是什么呢？”莉拉几乎带着几分怅惘问道。
 
 ===Original===
 “Family secrets, family secrets!” Hannah said. “I’ve kept yours and I’m going to keep the Corders’.”

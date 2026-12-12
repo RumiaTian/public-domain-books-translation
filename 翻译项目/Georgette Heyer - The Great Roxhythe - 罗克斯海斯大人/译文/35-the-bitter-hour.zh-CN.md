@@ -15,9 +15,6 @@ Nothing could kill his love for Roxhythe. It had grown and deepened during nine 
 这一记打痛了他的爱国心；打在他对罗克斯海斯的情爱上的一记，更重；而三记之中最重的，是落在自尊上的那一记。他不肯承认，事实却如此。二十八岁的年纪，自尊还娇嫩得很。想到自己这般轻易便受了诓骗、被人当爪牙驱使，实在不是滋味。这份屈辱灼得他坐立难安。
 
 什么也杀不死他对罗克斯海斯的爱。九年里这份情抽枝、扎根，一记重击远不足将它扑灭。可信任没有了。他再不能信爵爷了。他尽可以装，但他知道，自己心底从此永远横着一根疑刺。如今他知道了，罗克斯海斯是国王的首要谋臣与谈判特使。往后爵爷再神秘地一失踪，他便知道那是出门办密差去了，腌臜的密差。人们还会照旧来盘问他；明知真相，他拿什么安抚人家的惶恐？他若向这班盘问的人担保罗克斯海斯清白，便是在替爵爷效力，同一切正直良善为敌。可他若离开爵爷，此生还剩下什么呢？这些年，他把整个人缠在了这一个人身上：替他打理事务，几乎无处不相随，只为他一个人而活。旁人在他心里早已不算数了；罗克斯海斯既是他的开端，也是他的归宿。
-
----
-
 ===Original===
 
 Bitterly he reflected that he had learnt never to question my lord’s actions, to trust in him always, to take up the cudgels on his behalf. In return for this he had been tricked in cold blood. Roxhythe was ruthless; Christopher saw that in his turn he was engrossed in one man. All must give way before the King, even he who had served my lord so faithfully for so long. Then came the still more bitter thought: Roxhythe did not care how he had hurt him. He could not, even in the moment of discovery, abandon his flippancy. He treated the whole affair as an amusing episode; he laughed at Christopher’s discomfiture.
@@ -33,9 +30,6 @@ Of the King he could scarcely bear to think. Charles had cast his spell over him
 克里斯托弗试着去想，倘若仍留在罗克斯海斯手下，往后的日子会是什么光景。简直无法可想。要他给一个背着国家阴谋算计的人当差，他的心性断断不肯。日子久了，他说不定会被罗克斯海斯的影响拖下水；说不定变得同罗克斯海斯一般愤世嫉俗；说不定把一腔爱国热血丢个干净，一如罗克斯海斯的今日。
 
 至于国王，他简直不敢去想。查理对他施了魔咒，激得他满腔赤诚、一片愚忠。旁人讲国王半句坏话，他都不肯听；他一向当国王是至善至贵之人。如今这尊偶像砸了个粉碎，委身尘土，躺在他脚边。
-
----
-
 ===Original===
 
 Seated by the open window, looking out into the dusk, a great loneliness crept over Christopher. There was no one to whom he could speak; no one who would listen to the unburdening of his heart. He had sworn an oath to Charles that he would never disclose the secret of his mission to Flanders. That secret must remain with him to the very end, an everlasting shame to haunt him all his life.
@@ -51,9 +45,6 @@ The wind blew in at the window, coldly, and moaned a little through the trees wi
 他原想报效国家。结果却在拆她的台，亲手帮着败坏她的名誉……
 
 风从窗口灌进来，冷森森的，在窗外的树间呜咽了几声。炉栅里只剩几点余烬；蜡烛一支未点。克里斯托弗全不在意。他浑身冷透了，却不肯关窗。他正面对着此生头一遭大关头，心里怕得厉害，只怕自己临阵怯了，扮个懦夫的角色。
-
----
-
 ===Original===
 
 He knew that his mind was made up and that he must leave Roxhythe. No argument was strong enough to convince him that it would be right to remain. Perhaps Roxhythe would trick him again did the need arise. There would never be trust in him now, and suspicion would surely kill his love. And Roxhythe cared nothing for him. He was merely a useful acquisition. He must leave Roxhythe. But it was hard. Love for man was greater at this moment than love for Country. Right must in the end triumph over wrong, but not without a struggle.﻿ ﻿…
@@ -69,9 +60,6 @@ Another aspect presented itself. Roxhythe had been good to him before this disas
 克里斯托弗环顾这间熟悉的屋子。八年了，这里一直是他的。喉头猛地一哽……
 
 另一层心思又浮了上来。这场大祸之前，罗克斯海斯待他一直不薄。与其说是待秘书，不如说待儿子。他岂不欠着人家些什么？罗克斯海斯为何待他这样好？莫非只因他有用？70 年那阵子，多少惶惶不安的人心是克里斯托弗安抚下去的，因为他自己就信着罗克斯海斯。天下再没有比清白无辜更有说服力的东西了。如今他知道了真相，便再无从安抚人心。哪怕是情愿，他也装不出、扮不像。多半，罗克斯海斯往后也不会再有用得着他的地方了。
-
----
-
 ===Original===
 
 Then Christopher’s head went down on the hard sill, despairingly.﻿ ﻿…
@@ -87,9 +75,6 @@ He did not return until after eleven. The same footman admitted him and afterwar
 那晚罗克斯海斯府上有一场牌会。克里斯托弗本该陪他用饭，把里外诸事照料停当。可那空空洞洞的欢场、没头没脑的哄笑、自作聪明的俏皮话，他一眼也受不了。他猛地起身，抓起帽子和斗篷。要不了多久，客人便要登门；他会听见人声一直飘上他这屋来；今晚他受不住。他快步出屋，奔下楼去。一个小厮愕然替他开了门，望着他一步步走下台阶。人家怎么想，克里斯托弗全不在乎；眼下只有一件事要紧：赶在开晚饭前走出这座宅子。
 
 十一点过后他才回来。仍是那个小厮给他开的门，随后同弟兄们议论，说达特先生那副神气，活脱脱是白日见了鬼。
-
----
-
 ===Original===
 
 Christopher went slowly upstairs. A burst of laughter from the library made him wince. He was very tired.﻿ ﻿…
@@ -102,12 +87,9 @@ Christopher met him at the foot of the stairs, barring his passage.
 
 克里斯托弗慢慢上楼。图书室里传出一阵哄笑，扎得他一缩。他乏极了……
 
-罗克斯海斯爵爷翌日直到十二点钟方才露面。他这才下楼来，帽子上在手，手套已经戴好。
+罗克斯海斯爵爷翌日直到十二点钟方才露面。他这才下楼来，帽子拿在手，手套已经戴好。
 
 克里斯托弗候在楼梯脚下，拦住他的去路。
-
----
-
 ===Original===
 
 “My lord, may I speak to you﻿—privately?”
@@ -118,14 +100,11 @@ Roxhythe paused, his hand on the baluster. He stood just above his secretary, lo
 
 ===Chinese===
 
-“大人，能不能容我同您说几句话——背着旁人？”
+“爵爷，能不能容我同您说几句话——背着旁人？”
 
 罗克斯海斯止了步，一只手搭在栏杆上。他立在秘书上方几级台阶，垂眼望着那张苍白的脸，目光里没有一丝表情。
 
 “我亲爱的克里斯，我赶时间。陛下候着我呢。”
-
----
-
 ===Original===
 
 “I can wait no longer, sir. His Majesty would not grudge me ten minutes.”
@@ -140,10 +119,7 @@ The straight brows rose perceptibly.
 
 两道笔直的浓眉分明挑了一挑。
 
-“大人，”克里斯托弗恳切地说，“我想，这一回是您欠我的。”
-
----
-
+“爵爷，”克里斯托弗恳切地说，“我想，这一回是您欠我的。”
 ===Original===
 
 Roxhythe resumed his passage downstairs.
@@ -159,9 +135,6 @@ Christopher laid a hand on his arm.
 “拿这种口气同我讲话，向来不是聪明事，”他说道。
 
 克里斯托弗一把按住他的手臂。
-
----
-
 ===Original===
 
 “Sir, I do beg you will speak to me now! I﻿—I cannot wait!”
@@ -177,9 +150,6 @@ The hand was removed.
 那只手给放开了。
 
 “我也等不得，”爵爷说。他神色自若，径直穿过大厅。
-
----
-
 ===Original===
 
 “You will not?” cried Christopher. His eyes flashed.
@@ -195,9 +165,6 @@ It was the one thing needed to clinch the matter forever. If Roxhythe had acted 
 “三点钟我在家，”罗克斯海斯答道。转眼人已不见了。
 
 只消这一下，此事便万难挽回地定了局。罗克斯海斯但凡换个做法，但凡稍稍屈一屈尊、抚慰克里斯托弗几句，对一个人的情爱原可能得胜。可那不是罗克斯海斯的做派。
-
----
-
 ===Original===
 
 Christopher fretted and chafed under the added wrong. By three o’clock there was no doubt left in his mind which way he should decide.
@@ -213,9 +180,6 @@ Punctual to the minute came Roxhythe. He surveyed his secretary coolly and laid 
 他去图书室等候爵爷。
 
 罗克斯海斯到得分秒不差。他把秘书冷冷打量一遍，将帽子搁在桌上。
-
----
-
 ===Original===
 
 Christopher came forward. He was holding fast to his decision. At the sight of Roxhythe it threatened to slip away. No slight that my lord could inflict would ever destroy the magic of his presence.
@@ -231,9 +195,6 @@ Roxhythe drew off his gloves.
 “我——想您——您已猜到我想同您说什么了，先生，”克里斯托弗声音发颤。
 
 罗克斯海斯褪下手套。
-
----
-
 ===Original===
 
 “No. May I ask why you were not present last night?”
@@ -249,9 +210,6 @@ The old flush rose to Christopher’s cheeks.
 那熟悉的红晕又涌上了克里斯托弗的脸颊。
 
 “我——去不了。我没有那份心思。”
-
----
-
 ===Original===
 
 “I am sorry,” said Roxhythe. “Perhaps you will inform me next time you feel like that.”
@@ -267,9 +225,6 @@ The old flush rose to Christopher’s cheeks.
 “不会有什么下回了，”克里斯托弗答得极平静。
 
 “听你这么讲，我就安心了。”
-
----
-
 ===Original===
 
 “You do not take my meaning, sir. I desire to﻿—to offer you my resignation.” His voice trembled in spite of all his efforts to control it.
@@ -285,9 +240,6 @@ There was a long silence.
 好一阵沉默。
 
 “哦！”罗克斯海斯说。“很好。”
-
----
-
 ===Original===
 
 So this was the end. Christopher walked slowly to the door. There was a buzzing in his ears, his feet were like lead. He put out his hand to draw back the curtain. He must hold his head high; he must not let Roxhythe see his misery.
@@ -303,9 +255,6 @@ The drawling voice reached him, full of caress. He wheeled about, saw my lord’
 “克里斯？”
 
 那拖长的话音追了上来，满含怜爱。他猛地回身，望见爵爷伸出的那只手，踉踉跄跄退回到他跟前，双膝一软跪在他身旁，把那只手紧紧贴在唇上。喉头哽着一团东西；他不顾一切地攥牢那只有力而白皙的手。手指随即扣住了他的。
-
----
-
 ===Original===
 
 “So you’ll leave me, Chris?”
@@ -318,12 +267,9 @@ The drawling voice reached him, full of caress. He wheeled about, saw my lord’
 
 “这么说，你要离开我了，克里斯？”
 
-“我必须走，必须走！大人，那桩事之后——之后——叫我怎么还留得下！”他绝望地住了口。
+“我必须走，必须走！爵爷，那桩事之后——之后——叫我怎么还留得下！”他绝望地住了口。
 
 “我看不出你有什么理由不能留。”
-
----
-
 ===Original===
 
 “It﻿—is impossible. I could﻿—never﻿—trust you again. If you went on King Charles his business﻿—I should know, and﻿—feel that I was helping to plot against my country.”
@@ -338,10 +284,7 @@ The drawling voice reached him, full of caress. He wheeled about, saw my lord’
 
 “你倒把自己看得挺重，”那平稳的声音说。“我记得对你讲过，咱们诓的是法兰西，不是英格兰，不是么？”
 
-“那也差不多一样坏。哦，大人，我受的教诲是一辈子行事诚实——上天知道，我此刻动摇得有多厉害——可凭巧言令色去诓骗任何一个人，都绝不是什么光彩事！我不能，不能留在您身边！猜疑会一直都在；我对您再无用处，而且——我会痛苦死的！”
-
----
-
+“那也差不多一样坏。哦，爵爷，我受的教诲是一辈子行事诚实——上天知道，我此刻动摇得有多厉害——可凭巧言令色去诓骗任何一个人，都绝不是什么光彩事！我不能，不能留在您身边！猜疑会一直都在；我对您再无用处，而且——我会痛苦死的！”
 ===Original===
 
 “Where is your vaunted love for me?” asked my lord sadly.
@@ -357,9 +300,6 @@ Christopher kissed his hand.
 克里斯托弗吻了吻他的手。
 
 “它永远都在，先生！什么也杀不死它——我——我可以为您豁出性命。”
-
----
-
 ===Original===
 
 “Yet when I ask you to stay with me you refuse.”
@@ -375,9 +315,6 @@ Christopher kissed his hand.
 “别这样——哦，别这样！这等于——要我牺牲名誉——牺牲自尊——我——哦，您还看不出来这绝无可能么？”
 
 “名誉和自尊，竟比罗克斯海斯还要紧？”
-
----
-
 ===Original===
 
 “Sir, it is right against wrong! You might persuade me to remain with you, but always I should know that I was doing wrong. I﻿—it is﻿—oh, do you think it is not breaking my heart to leave you?”
@@ -393,9 +330,6 @@ Christopher kissed his hand.
 “克里斯，想法子把这桩事往明白里看。你满心当我是逍遥法外的头号恶棍。说穿了，你这是在唱大戏。”
 
 “我没法照您说的那个明白法去看。我只看得见，您为着陛下的一己私利运筹阴谋，撕毁盟约，出卖英格兰——而我——我断不能与闻其事！”
-
----
-
 ===Original===
 
 “Have I asked you to be privy to it?”
@@ -411,9 +345,6 @@ Christopher kissed his hand.
 “我长着眼睛，先生。您几时动身去法兰西、办的什么差，我会知道。我——没法——再替您挡开猜疑。旁人向来想从我这儿逼问您的底细。明知真相，我还怎么叫他们安心？”他没有抬头；他不敢。
 
 “兴许你是对的，”罗克斯海斯说。他叹了口气。“我很遗憾。”
-
----
-
 ===Original===
 
 “I﻿—I cannot make evasive replies; I cannot counterfeit. It might even be that I should﻿—all unwittingly﻿—betray you.”
@@ -429,9 +360,6 @@ Christopher kissed his hand.
 “那事你做不出来。我不是个手段拙劣的阴谋家。不过我想，你横竖要依你自己的意思。”他又叹了口气。“咱们走的路，到底不同。”
 
 “是——先生。您择了追随国王；我——我守的是——国家。”
-
----
-
 ===Original===
 
 “But mine, Chris, is the better part.”
@@ -447,9 +375,6 @@ Christopher kissed his hand.
 “不，先生，不。您那条是——诱人的路——可我相信，我这条才是正路。”
 
 “这一点上咱们谈不拢，”罗克斯海斯答道。他环视这间屋子。“上帝的血，我会想你，克里斯。你跟了我这么些年了。”
-
----
-
 ===Original===
 
 “Nine﻿—years,” said Christopher, little above a whisper. “I, oh, my dear lord, why did you do it? Why did you trick me? I had never found out else! Why, why did you do it?”
@@ -460,14 +385,11 @@ Roxhythe smiled.
 
 ===Chinese===
 
-“九——年，”克里斯托弗说，声音低得近乎耳语。“我，哦，我亲爱的大人，您为什么要这么做？为什么要诓我？不然我一辈子也不会发觉！为什么，您为什么要这么做？”
+“九——年，”克里斯托弗说，声音低得近乎耳语。“我，哦，我亲爱的爵爷，您为什么要这么做？为什么要诓我？不然我一辈子也不会发觉！为什么，您为什么要这么做？”
 
 罗克斯海斯微微一笑。
 
 “哦，原来风头是这么个吹法？我相信只消肯一试，劝动你易如反掌。”
-
----
-
 ===Original===
 
 Christopher shook his head.
@@ -483,9 +405,6 @@ Christopher shook his head.
 “别——别试！”
 
 “我不试。违背你的心愿硬留你在身边，我不要。九年哪！你也该处成我的习惯了，克里斯托弗。”
-
----
-
 ===Original===
 
 “Yes﻿—that is all. You will not﻿—miss me for long. You will have another﻿—secretary﻿—you will forget that there ever was﻿—a Christopher. ’Tis I who﻿—shall not forget.”
@@ -501,9 +420,6 @@ Christopher’s hold on his hand tightened.
 “另一位秘书……听着真是陌生。”
 
 克里斯托弗把他的手攥得更紧了。
-
----
-
 ===Original===
 
 “Don’t speak of it, sir! I﻿—can’t﻿—bear it!”
@@ -519,9 +435,6 @@ Roxhythe bent over him.
 罗克斯海斯俯下身来。
 
 “看着我，克里斯！”
-
----
-
 ===Original===
 
 The grey, almost blue eyes met his.
@@ -537,9 +450,6 @@ Christopher tried to wrench his gaze away but the steady brown eyes held his. He
 “你说的是真话，克里斯？你真要离开我？”
 
 克里斯托弗想挣开视线，可那双沉静的褐色眼睛牢牢锁住了他。他深深吸了口气。
-
----
-
 ===Original===
 
 “Yes, sir. I﻿—must.”
@@ -555,9 +465,6 @@ Roxhythe straightened. He drew his hand away.
 罗克斯海斯直起身来。他抽回了自己的手。
 
 “我原想着能叫你折服于我的意志，克里斯，”他说。“看来是我看错了。那么，如今怎么打算？”
-
----
-
 ===Original===
 
 Christopher rose.
@@ -573,9 +480,6 @@ Christopher rose.
 “我留下，直到您——物色到一位——新秘书，先生——这是自然。”
 
 “多谢。然后呢？”
-
----
-
 ===Original===
 
 “Then﻿—I do not know. I cannot think of the future﻿—as yet.”
@@ -591,9 +495,6 @@ Roxhythe looked at him thoughtfully.
 罗克斯海斯沉思地望着他。
 
 “有一桩事，克里斯，我要你永远记着。不论发生什么，不论何年何日，只要你想回来，随时可以回到我身边。别忘了这话，孩子。无论你几时回来，我都欢迎。倘若哪天需要帮衬，尽管来找我。”
-
----
-
 ===Original===
 
 “You﻿—are very good, sir. I﻿—will﻿—remember.”

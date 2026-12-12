@@ -362,7 +362,8 @@ Sir Clinton smiled.
 Wendover looked at his map.
 
 ===Chinese===
-“是的。”克林顿爵士解释道，“三点十八分左右，她和咱们的朋友欧内斯特一起坐汽车从宅子出发。三点三刻——差不多正命案发生的时候——她正在一家铺子里买鞋带。这样一来，她在关键时刻开车赶回迷宫的可能就完全排除了。之后她去几位朋友家拜客，一直待到六点多钟才回家。”
+
+“是的。”克林顿爵士解释道，“三点十八分左右，她和咱们的朋友欧内斯特一起坐汽车从宅子出发。三点三刻——差不多正是命案发生的时候——她正在一家铺子里买鞋带。这样一来，她在关键时刻开车赶回迷宫的可能就完全排除了。之后她去几位朋友家拜客，一直待到六点多钟才回家。”
 “欧内斯特·香农呢？”
 克林顿爵士微微一笑。
 “霍克赫斯特小姐开车出去的时候，顺路把他放在了东门。到东门大约两英里半，她说自己一路的车速在每小时十五英里上下——那条路窄，你记得的。这样算来，她是在三点半左右把他放在东门的。从那儿折回迷宫，足足有两英里。咱们的朋友欧内斯特总不能十五分钟就走完吧？再看他今早那副尊容，他也不是个能跑的主。事实上，他的说法被旁的证据完全证实了。我的人问过邮车的驾驶人。4 点 20 分，他在公路上撞见欧内斯特蹲在路边，离东门通往的那条大路走出一英里开外。那地方有一小片树林，很好辨认。咱们的朋友欧内斯特正坐在那儿，脱了靴子，咒骂那颗硌了他的钉子。”
@@ -535,9 +536,10 @@ Sir Clinton also seemed to have grown tired of the business.
 Wendover was only too glad to let the matter rest at this point. Irresponsible speculation is one thing; speculation which may lead up to a death sentence is something quite different. Suppose his ingenious reasoning—he had to admit that some of it was ingenious—were to lead to a wrongful conviction? He hadn’t quite seen it in that light before. It was all very well for Clinton to go in for theorising. It was his job to find the criminal and convict him. But Wendover had begun to feel that it was hardly for an amateur to step in and take a hand. Why, already he had light-heartedly thrown out suspicions against several people; and obviously some, at least, of these suspicions must be baseless. He would keep out of the field in future, he resolved.
 
 ===Chinese===
+
 “关于他那天下午的行踪，你手里有证据吗？”温多弗心不在焉地问。
 克林顿爵士似乎也对这套把戏倦了。
-“等这案子水落石出，我想你会发现，阿德斯利的名字在其中相当扎眼。但他到头来究竟在其中扮演什么角色，眼下我还说不准。”
+“等惠斯特菲尔德这案子水落石出，我想你会发现，阿德斯利的名字在其中相当扎眼。但他到头来究竟在其中扮演什么角色，眼下我还说不准。”
 事情到此为止，温多弗求之不得。不负责任的臆测是一回事；可能通向死刑判决的臆测，就完全是另一回事了。倘若他那套巧思推出来的理路——他不得不承认，其中有些确属巧思——竟导致一桩冤狱呢？这层他从前没有好好看到。克林顿去搞理论推演，那是他的本分。他的差事就是找出罪犯、将其定罪。可温多弗已渐渐觉得，一个外行实在不宜插上一手。要知道，他已经轻飘飘地把疑点撒向了好几个人；而这些疑点，显然至少总有一些必定是无根无据的。往后他要置身局外，他这样下了决心。
 
 ===Original===

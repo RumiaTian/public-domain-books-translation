@@ -114,8 +114,6 @@ Now, before anybody starts asking just who’s crazy, let me point out that this
 
 好了，趁各位还没开始问这到底是谁疯了，容我指出：这里不是特拉，不是巴尔德星（Baldur），不是托尔星（Thor），不是奥丁星（Odin），不是弗蕾亚星，也不是任何一颗讲道理的行星。这里是芬尼斯（Fenris），而在芬尼斯，日落跟许多别的事情一样，都有些古怪。
 
----
-
 ===Original===
 Fenris is the second planet of a G4 star, six hundred and fifty light-years to the Galactic southwest of the Sol System. Everything else equal, it should have been pretty much Terra type; closer to a cooler primary and getting about the same amount of radiation. At least, that’s what the book says. I was born on Fenris, and have never been off it in the seventeen years since.
 
@@ -508,7 +506,7 @@ Finally I got through with my interview, and then shot about fifteen minutes of 
 “Oh, run along, sonny; we haven’t time to bother with you,” Hallstock said.
 
 ===Chinese===
-但很久以前，早在最初的几个世纪——前原子时代和原子时代——报纸还真印在纸上，一份份发行售卖。他们用的印刷机，沉重得赛过飞船的引擎。所以我们至今还自称「报界」（the Press）。特拉上有些老报纸，比如布宜诺斯艾利斯的《新闻报》（*La Prensa*），比如《墨尔本时报》（*Melbourne Times*）——在伦敦还存在的年头，它原叫《伦敦时报》（*London Times*）——起初都是那么印的。
+但很久以前，早在最初的几个世纪——前原子纪元和原子纪元——报纸还真印在纸上，一份份发行售卖。他们用的印刷机，沉重得赛过飞船的引擎。所以我们至今还自称「报界」（the Press）。特拉上有些老报纸，比如布宜诺斯艾利斯的《新闻报》（*La Prensa*），比如《墨尔本时报》（*Melbourne Times*）——在伦敦还存在的年头，它原叫《伦敦时报》（*London Times*）——起初都是那么印的。
 
 采访总算做完了，接着我又拍了约十五分钟的声像，播出时会剪成五分钟。这时比什和「华生医生」已经不见了，我猜是上了船上的酒吧；拉维克和他的同党，也把坑害猎手的密谋商量完毕。我把穆雷尔交给汤姆，自己朝他们聚在一起站立的地方走去。跟穆雷尔周旋时，我早把铅笔和便笺本收了起来；这会儿走近了，又大张旗鼓地掏了出来。
 
@@ -532,7 +530,7 @@ Finally I got through with my interview, and then shot about fifteen minutes of 
 
 「我们的读者对我耳朵的状况不感兴趣，」我甜甜地说。「他们想读的是脂蜡的价钱。听说又要降价了？我了解到的说法是，降到三十五厘索尔一磅。」
 
-「哎呀，史蒂夫，这年轻人是新闻社的，他从家里带回来什么，他父亲就会登什么，」贝尔歇争辩道。「咱们最好还是给他点东西。」他转向我。「我不知道这消息是怎么走漏的，不过确有其事，」他说。他生着一张长脸，像马的脸。至少，像我见过的马的图片。说话间，他把脸拉得更长了，愁得像出席万索尔葬礼的殡仪老板。
+「哎呀，史蒂夫，这年轻人是新闻社的，他带回去什么，他父亲就会登什么，」贝尔歇争辩道。「咱们最好还是给他点东西。」他转向我。「我不知道这消息是怎么走漏的，不过确有其事，」他说。他生着一张长脸，像马的脸。至少，像我见过的马的图片。说话间，他把脸拉得更长了，愁得像出席万索尔葬礼的殡仪老板。
 
 ===Original===
 “The price has gone down, again. Somebody has developed a synthetic substitute. Of course, it isn’t anywhere near as good as real Fenris tallow-wax, but try and tell the public that. So Kapstaad Chemical is being undersold, and the only way they can stay in business is cut the price they have to pay for wax.﻿ ﻿…”
@@ -550,7 +548,7 @@ When I got through listening to him, I went over and got a short audiovisual of 
 
 到那时候，猎怪手们说不定就该开始四处寻摸绳子了。
 
-听他讲究，我走过去给佩内明德号的马沙克船长拍了一小段声像，预备播出，然后回到汤姆和穆雷尔身边。
+听他讲完，我走过去给佩内明德号的马沙克船长拍了一小段声像，预备播出，然后回到汤姆和穆雷尔身边。
 
 ===Original===
 “Mr. Murell says he’s staying with you at the *Times*,” Tom said. He seemed almost as disappointed as Professor Hartzenbosch. I wondered, for an incredulous moment, if Tom had been trying to kidnap Murell away from me. “He wants to go out on the *Javelin* with us for a monster-hunt.”
@@ -584,7 +582,7 @@ We borrowed a small handling-lifter and one of the spaceport roustabouts to tow 
 
 按常理，我们本该上去到主城层（Main City Level）等，可汤姆（Tom）的吉普车就停在底层（Bottom Level），他也绝口不提让我们走开、等他把车开上来的话。我也没有提。毕竟那是他的车，他又不是我们雇的司机。再说，我心里已经开始犯好奇了。一颗大得出格的好奇心，本就是每个新闻记者的基本装备之一。
 
-我们借来一辆小型搬运升降车（handling-lifter），又叫了太空港的一个杂工帮我们拖车，把穆雷尔的行李和我的物件装上去，便朝底部的货舱口出发——飞船正在那儿卸货。要装船的货一样也没有，只有邮件，外加阿道夫·洛蒂埃（Adolf Lautier）那类人的旧影片和音乐磁带之类的东西。我们唯一的出口货就是脂蜡（tallow-wax），而且全部运往特拉（地球，Terra）。这批货要等五百小时后，卡纳维拉尔角号（*Cape Canaveral*）从奥丁星（Odin）驶抵时装运。不过除了少数几样奥丁星来的奢侈品，我们进口的一切都来自特拉，佩内明德号（*Peenemünde*）已经开始卸这批货了。我们是搭一块装满弹药的反重力载板（contragravity skid）下来的。我看见穆雷尔好奇地打量那些方形弹药箱，箱子上印着**特拉联邦武装部队**（terran federation armed forces）、**50 毫米，608 型，反车辆兼反人员用，25 发**（50 mm, mk. 608, antivehicle and antipersonnel, 25 rounds）、**超期弹药，仅供练习，不得发放服役**（Overage. Practice only. Not to be issued for service），还有**已检验报废**（inspected and condemned）。猎怪手们通过合作社（Coop）买进这种货色。价钱只有新弹药的一半，可这半点也便宜不到他们头上——差价到史蒂夫·拉维克（Steve Ravick）那儿就戛然而止。穆雷尔没作评论，我和汤姆也没吭声。
+我们借来一辆小型搬运升举车（handling-lifter），又叫了太空港的一个杂工帮我们拖车，把穆雷尔的行李和我的物件装上去，便朝底部的货舱口出发——飞船正在那儿卸货。要装船的货一样也没有，只有邮件，外加阿道夫·洛蒂埃（Adolf Lautier）那类人的旧影片和音乐磁带之类的东西。我们唯一的出口货就是脂蜡（tallow-wax），而且全部运往特拉（地球，Terra）。这批货要等五百小时后，卡纳维拉尔角号（*Cape Canaveral*）从奥丁星（Odin）驶抵时装运。不过除了少数几样奥丁星来的奢侈品，我们进口的一切都来自特拉，佩内明德号（*Peenemünde*）已经开始卸这批货了。我们是搭一块装满弹药的反重力载板（contragravity skid）下来的。我看见穆雷尔好奇地打量那些方形弹药箱，箱子上印着**特拉联邦武装部队**（terran federation armed forces）、**50 毫米，608 型，反车辆兼反人员用，25 发**（50 mm, mk. 608, antivehicle and antipersonnel, 25 rounds）、**超期弹药，仅供练习，不得发放服役**（Overage. Practice only. Not to be issued for service），还有**已检验报废**（inspected and condemned）。猎怪手们通过合作社（Coop）买进这种货色。价钱只有新弹药的一半，可这半点也便宜不到他们头上——差价到史蒂夫·拉维克（Steve Ravick）那儿就戛然而止。穆雷尔没作评论，我和汤姆也没吭声。
 
 ===Original===
 We got off at the bottom of the pit, a thousand feet below the promenade from which I had come aboard, and stopped for a moment. Murell was looking about the great amphitheater in amazement.
@@ -650,7 +648,7 @@ That seemed to interest him more. Maybe his book, if he was really writing one, 
 ===Chinese===
 「哦，不用。我们要去的是底层，那主要是仓储区；不过第二层、第三层上有种蔬菜的水培农场（hydroponic farm），还有产肉的肉培工厂（carniculture plant）——这是从主城层往下数。木材我们也自产，原料是日出后从沼泽里收割的芦苇，加工成纸浆材；本地树木每年只在四个各长两百小时的时段里生长，能出一些好硬木。那种木头我们只用来做家具、枪托一类东西。大陆那边还有几处采矿营地和冶炼厂，雇了我们大约一千人。但在这颗行星上花掉的每一个毫索尔（millisol），追根究底都是从脂蜡的销路里来的——即使不是直接的，也是辗转了二手三手。」
 
-这个话题似乎更让他来劲。也许他那本书——如果他真是在写书的话——打算写成一部芬尼斯经济研究。又或者，他那门不知什么名堂的营生，靠的是跟我们本地生产沾边的东西。我接着给他讲我们的水培农场，讲肉培工厂——想要什么动物组织，那里就能培养什么：特拉的猪牛家禽，弗雷亚星（Freyan）的皱米肉（*zhoumy*），扎拉图斯特拉星的草原兽（*veldtbeest*）……他早已知道，这颗行星上的本土生物，无论动植，特拉人一概没法食用。
+这个话题似乎更让他来劲。也许他那本书——如果他真是在写书的话——打算写成一部芬尼斯经济研究。又或者，他那门不知什么名堂的营生，靠的是跟我们本地生产沾边的东西。我接着给他讲我们的水培农场，讲肉培工厂——想要什么动物组织，那里就能培养什么：特拉的猪牛家禽，弗蕾亚星（Freyan）的卓米肉（*zhoumy*），查拉图斯特拉星的草原兽（*veldtbeest*）……他早已知道，这颗行星上的本土生物，无论动植，特拉人一概没法食用。
 
 「在这儿，鹅肝酱（*paté de foie gras*）你要多少有多少，」我说。「我们的培养槽里就长着一大块鹅肝，直径差不多五十英尺。」
 
@@ -688,11 +686,11 @@ Murell nodded, and we went on. The roustabout who had been following us with the
 Then there was a gun going off in his hand. I didn’t see him reach for it, or where he drew it from. It was just in his hand, firing, and the empty brass flew up and came down on the concrete with a jingle on the heels of the report. We had all stopped short, and the roustabout who was towing the lifter came hurrying up. Murell simply stood gaping at Bish.
 
 ===Chinese===
-穆雷尔点了点头，我们接着往前走。方才拖着升降车跟我们的那个杂工已经停下来，跟几个同行闲聊上了。我们慢慢往前去，不时有一辆车——多是载货卡车——从头顶上方驶过。接着我看见前面比什·韦尔（Bish Ware）坐在一根蜡肠上，正跟一名太空港警察（Spaceport Police）说话。两人都抽着烟，不过这没什么要紧。脂蜡能烧，蜡着起火来也确实是要人命的大事，可它的燃点是 750 摄氏度，比谁的雪茄烟头都烫得多。他准是跟我们走同一条道出来的，我把这一条也记进了「疑点档案」（wonder-why file）。要不了多久，我心里积攒的疑问就会多到互相解答的地步。他看见我们，朝我们挥了挥手，紧接着那太空港警察的脸唰地白得跟我衬衫一个色，一把抓住了比什的胳膊。比什面不改色，只是甩开警察的手，站起身，扔掉雪茄，侧身一纵，跳进了通道。
+穆雷尔点了点头，我们接着往前走。方才拖着升举车跟我们的那个杂工已经停下来，跟几个同行闲聊上了。我们慢慢往前去，不时有一辆车——多是载货卡车——从头顶上方驶过。接着我看见前面比什·韦尔（Bish Ware）坐在一根蜡肠上，正跟一名太空港警察（Spaceport Police）说话。两人都抽着烟，不过这没什么要紧。脂蜡能烧，蜡着起火来也确实是要人命的大事，可它的燃点是 750 摄氏度，比谁的雪茄烟头都烫得多。他准是跟我们走同一条道出来的，我把这一条也记进了「疑点档案」（wonder-why file）。要不了多久，我心里积攒的疑问就会多到互相解答的地步。他看见我们，朝我们挥了挥手，紧接着那太空港警察的脸唰地白得跟我衬衫一个色，一把抓住了比什的胳膊。比什面不改色，只是甩开警察的手，站起身，扔掉雪茄，侧身一纵，跳进了通道。
 
 「穆雷尔！」他厉声大喝。「别动！性命交关，一丝一毫都别动！」
 
-紧接着，他手里就响起了枪声。我没看见他伸手，也没看清他从哪儿拔的枪。枪就那么到了他手里，噼啪开着火，空弹壳飞起，枪声余音未落便叮的一声落在水泥地上。我们全都猛地站住，拖升降车的杂工慌忙赶了上来。穆雷尔只是站在那里，张着嘴呆望比什。
+紧接着，他手里就响起了枪声。我没看见他伸手，也没看清他从哪儿拔的枪。枪就那么到了他手里，噼啪开着火，空弹壳飞起，枪声余音未落便叮的一声落在水泥地上。我们全都猛地站住，拖升举车的杂工慌忙赶了上来。穆雷尔只是站在那里，张着嘴呆望比什。
 
 ===Original===
 “All right,” Bish said, slipping his gun back into a shoulder holster under his coat. “Step carefully to your left. Don’t move right at all.”
@@ -740,7 +738,7 @@ The pilot and his helper were both jackleg medics, at least as far as first aid.
 By this time, between the shot and the siren, quite a crowd had gathered, and everybody was having a nice little recrimination party. The labor foreman was chewing the cop out. The warehouse superintendent was chewing him out. And somebody from the general superintendent’s office was chewing out everybody indiscriminately, and at the same time mentioning to me that Mr. Fieschi, the superintendent, would be very much pleased if the *Times* didn’t mention the incident at all. I told him that was editorial policy, and to talk to Dad about it. Nobody had any idea how the thing had gotten in, but that wasn’t much of a mystery. The Bottom Level is full of things like that; they can stay active all the time because the temperature is constant. I supposed that eventually they’d pick the dumbest day laborer in the place and make him the patsy.
 
 ===Chinese===
-穆雷尔皮肤上已经有几点小斑，开始转成生猪肝的颜色。生毒液没进他的血液，但其中一部分裹着杂质渗过了布料，他经皮肤吸进去的量，已足够叫他大病一场。警察又对着电台哇啦了一阵，拖升降车的杂工把车拉过来放低，穆雷尔在自己的行李上坐了下来。汤姆点了一支烟递给他，叮嘱他务必保持一动不动。不消几分钟，一辆救护车就吼着汽笛赶来了。
+穆雷尔皮肤上已经有几点小斑，开始转成生猪肝的颜色。生毒液没进他的血液，但其中一部分裹着杂质渗过了布料，他经皮肤吸进去的量，已足够叫他大病一场。警察又对着电台哇啦了一阵，拖升举车的杂工把车拉过来放低，穆雷尔在自己的行李上坐了下来。汤姆点了一支烟递给他，叮嘱他务必保持一动不动。不消几分钟，一辆救护车就吼着汽笛赶来了。
 
 司机和他的助手都算半吊子郎中，至少急救这一门还算在行。他们用小酒瓶给他灌了一口，往斑上抹了一大摊药糊，啪啪贴上几块膏药，然后扶他上了救护车——这之前我已告诉他，我们会把他的东西送到《时报》（*Times*）大楼去。
 
@@ -754,7 +752,7 @@ Bish walked along with us, drawing his pistol and replacing the fired round in t
 “You know,” he said, sliding the gun back under his coat, “I would be just as well pleased as Mr. Fieschi if this didn’t get any publicity. If you do publish anything about it, I wish you’d minimize my own part in it. As you have noticed, I have some slight proficiency with lethal hardware. This I would prefer not to advertise. I can usually avoid trouble, but when I can’t, I would like to retain the advantage of surprise.”
 
 ===Chinese===
-汤姆站在那里，望着救护车载着穆雷尔飞驰而去，兀自进退两难地拿不定主意。穆雷尔中毒这件事，对他似乎是一记意想不到的打击。这跟我心里已经开始形成的想法正对得上。末了，他招呼杂工抬起升降车，我们便朝太空港区外他停吉普车的地方走去。
+汤姆站在那里，望着救护车载着穆雷尔飞驰而去，兀自进退两难地拿不定主意。穆雷尔中毒这件事，对他似乎是一记意想不到的打击。这跟我心里已经开始形成的想法正对得上。末了，他招呼杂工抬起升举车，我们便朝太空港区外他停吉普车的地方走去。
 
 比什跟我们一路同行，边走边拔出手枪，往弹匣里补上一发打空掉的子弹。我注意到那是一支 10 毫米柯尔特-阿根廷联邦勤务型（Colt-Argentine Federation Service），民用版。这种枪芬尼斯上没有几支。10 毫米的枪倒是不少，但多半是南非的斯特贝格（Sterberg）或者维克斯-博塔（Vickers-Botha），再不然就是火星联合警察特型（Mars-Consolidated Police Special）。我自己那支——当时没带在身上——是斯特贝格 7.7 毫米奥林匹克比赛型。
 
@@ -766,7 +764,7 @@ We all got into the jeep. Tom, not too graciously, offered to drop Bish wherever
 Before long, I began noticing stacks of tallow-wax, put up in the regular outside sausage skins but without the Coop markings. They just had the names of hunter-ships—*Javelin*, *Bulldog*, *Helldiver*, *Slasher*, and so on.
 
 ===Chinese===
-我们都上了吉普车。汤姆不太客气地表示，可以顺路把比什捎到他要去的任何地方。比什说他要去《时报》，于是汤姆把吉普升起来，接通水平驱动。我们汇入一条繁忙的单向通道，满是从运送食品去冷藏区的卡车，挤挤挨挨。他顺着这条路走了一小段，便拐进一片灯光昏暗的废弃地段。
+我们都上了吉普车。汤姆不太客气地表示，可以顺路把比什捎到他要去的任何地方。比什说他要去《时报》，于是汤姆把吉普升起来，接通水平驱动。我们汇入一条繁忙的单向通道，满是运送食品去冷藏区的卡车，挤挤挨挨。他顺着这条路走了一小段，便拐进一片灯光昏暗的废弃地段。
 
 没过多久，我就开始注意到一堆堆的脂蜡，外皮照旧是那种香肠式的封装，却不见合作社的标记。上面只有一条条猎怪船的船名——标枪号（*Javelin*）、斗牛犬号（*Bulldog*）、地狱潜水员号（*Helldiver*）、砍杀者号（*Slasher*），等等。
 
@@ -794,9 +792,9 @@ Tom hadn’t said anything after we left the stacks of wax and the men guarding 
 We got Murell’s stuff off the jeep, and I hunted around till I found a hand-lifter.
 
 ===Chinese===
-主城层（Main City Level）的顶棚高两百英尺；为了让空气自由流通、避免交通拥堵，除了那种每隔两百码一座的方形建筑，任何楼宇都不得高过一百五十英尺——那些方楼坐落在底层的地基上，一路向上延伸，把屋顶撑住。《时报》（*Times*）便拥有这样一座柱楼，整栋都归我们独用。一座按二十五万人规模修起来的城，住着两万人，彼此大可不必挤得太紧。自然，我们没有顶层起降台，不过除了四角的扶壁和实心的中央立柱，整个临街楼面四面敞通。
+主城层（Main City Level）的顶棚高两百英尺；为了让空气自由流通、避免交通拥堵，除了那种每隔两百码一座的方形建筑，任何楼宇都不得高过一百五十英尺——那些方楼坐落在底层的地基上，一路向上延伸，把屋顶撑住。《时报》（*Times*）便拥有这样一座柱楼，整栋都归我们独用。一座按二十五万人规模修起来的城，住着两万人，彼此大可不必挤得太紧。自然，我们没有顶层降落台，不过除了四角的扶壁和实心的中央立柱，整个临街楼面四面敞通。
 
-离开那几垛蜡和看守的人之后，汤姆（Tom）一直没说话。我们顺着一条车行竖井升上来，出口在百老汇（Broadway）大街过去几个街区的地方，他把吉普降下来，飘进一道拱门。跟往常一样，这地方堆满了杂物：还没腾出手修理或安装的设备、拿广告版面换来的各色货物，还有车辆——我们自己家的和别人家的。两个机修工正在其中一辆上敲敲打打。我不知第多少次下定决心，要把这里收拾出个名堂来。比如说，再过两三百个小时，等船统统回港、活计松下来，我就能雇几个好帮手。
+离开那几垛蜡和看守的人之后，汤姆（Tom）一直没说话。我们顺着一条车辆竖井升上来，出口在百老汇（Broadway）大街过去几个街区的地方，他把吉普降下来，飘进一道拱门。跟往常一样，这地方堆满了杂物：还没腾出手修理或安装的设备、拿广告版面换来的各色货物，还有车辆——我们自己家的和别人家的。两个机修工正在其中一辆上敲敲打打。我不知第多少次下定决心，要把这里收拾出个名堂来。比如说，再过两三百个小时，等船统统回港、活计松下来，我就能雇几个好帮手。
 
 我们把穆雷尔（Murell）的行李从吉普上卸下来，我四下翻找，总算寻着一台手提升举器。
 
@@ -903,8 +901,6 @@ Dad gave a rueful little laugh and looked at Bish.
 「他根本不知道我在录纯音频。他讲话的整段时间里，我都在拿支铅笔在小本子上涂鸦。」
 
 「合成代用品！」爸爸嗤了一声。「要拼出一个合成的脂蜡分子，就好比想用一把折刀加一把小钉锤造出一艘飞船来。」他猛吸了几口烟斗，随后告了个罪，回到自己的活计上去了。
-
----
 
 ===Original===
 Editing an audiovisual telecast is pretty much a one-man job. Bish wanted to know if he could be of assistance, but there was nothing either of us could do, except sit by and watch and listen. Dad handled the Belsher thing by making a film of himself playing off the recording, and interjecting sarcastic comments from time to time. When it went on the air, I thought, Ravick wasn’t going to like it. I would have to start wearing my pistol again. Then he made a tape on the landing of the *Peenemünde* and the arrival of Murell, who he said had met with a slight accident after leaving the ship. I took that over to Julio when Dad was finished, along with a tape on the announced tallow-wax price cut. Julio only grunted and pushed them aside. He was setting up the story of the fight in Martian Joe’s—a “local bar,” of course; nobody ever gets shot or stabbed or slashed or slugged in anything else. All the news *is* fit to print, sure, but you can’t give your advertisers and teleprinter customers any worse name than they have already. A paper has to use some judgment.
@@ -1024,7 +1020,7 @@ He looked at me for a few seconds.
 “You know what the trouble is, here? We have no government. No legal government, anyhow; no government under Federation law. We don’t even have a Federation Resident-Agent. Before the Fenris Company went broke, it was the government here; when the Space Navy evacuated the colonists, they evacuated the government along with them. The thousand who remained were all too busy keeping alive to worry about that. They didn’t even care when Fenris was reclassified from Class III, uninhabited but inhabitable, to Class II, inhabitable only in artificial environment, like Mercury or Titan. And when Mort Hallstock got hold of the town-meeting pseudo government they put together fifty years ago and turned it into a dictatorship, nobody realized what had happened till it was too late. Lynch law’s the only recourse we have.”
 
 ===Chinese===
-「你知道这儿的症结在哪儿吗？我们没有政府。不管怎么说，没有合法政府；没有一部依联邦法成立的政府。我们甚至连个联邦驻行星代理官（Resident-Agent）都没有。芬尼斯公司破产之前，它就是这里的政府；太空海军（Space Navy）撤走殖民者的时候，连政府也一并撤走了。留下来的那一千号人全都忙着保命，顾不上操心这个。芬尼斯从第三类行星——无人定居但宜于定居——改划成第二类——只能靠人工环境居住，跟水星或泰坦一样——的时候，他们连关心都懒得关心。等到莫特·霍尔斯特克攫取了五十年前大家拼凑起来的镇民大会式伪政府、把它变成独裁统治，谁都没觉察出了什么事，等觉察过来已经太迟了。私刑是我们仅剩的出路。」
+「你知道这儿的症结在哪儿吗？我们没有政府。不管怎么说，没有合法政府；没有一部依联邦法成立的政府。我们甚至连个联邦驻行星代理官（Resident-Agent）都没有。芬尼斯公司破产之前，它就是这里的政府；太空海军（Space Navy）撤走殖民者的时候，连政府也一并撤走了。留下来的那一千号人全都忙着保命，顾不上操心这个。芬尼斯从第三级行星——无人定居但宜于定居——改划成第二级——只能靠人工环境居住，跟水星或泰坦一样——的时候，他们连关心都懒得关心。等到莫特·霍尔斯特克攫取了五十年前大家拼凑起来的镇民大会式伪政府、把它变成独裁统治，谁都没觉察出了什么事，等觉察过来已经太迟了。私刑是我们仅剩的出路。」
 
 ===Original===
 “Ralph,” Bish told him, “if anything like that starts, Belsher and Hallstock and Ravick won’t be the only casualties. Between Ravick’s goons and Hallstock’s police, they have close to a hundred men. I won’t deny that they could be cleaned out, but it wouldn’t be a lynching. It would be a civil war.”
@@ -1092,7 +1088,7 @@ The business district was pretty well lighted, both from the ceiling and by the 
 
 这时候，我也该动身去猎手会堂（Hunters' Hall）了。胡利奥（Julio）和莱登太太（Mrs. Laden）正在吃晚饭，爸爸和比什（Bish）上编辑部的楼去了。我没叫车。猎手会堂离《时报》（*Times*）不过六个街区，在南边、朝着滨水区。我把那台靠谎话蒙来的电台挎在肩上，步行往城中心去。
 
-商业区照明相当不错，头顶的城市顶棚和各家店铺、餐馆都亮着灯。餐馆大多是露天的，只带着小小的厨房和储藏小屋。在其中一家的桌旁，我看见佩内明德号（*Peenemünde*）上的两名军士陪着两个姑娘，由此我知道这船一时半会儿还不会走。路过市政大楼（Municipal Building）时，我瞧见那里有些动静，车港四周聚着多得反常的警察。看来拉维克（Ravick）对降价会遭到什么反响心里没底，莫特·霍尔斯特克（Mort Hallstock）正把他的冲锋队动员起来，以备需要时给他撑腰。我用电台汇报了这一情况，爸爸焦躁地叮嘱我千万要置身事外、别惹祸上身。
+商业区照明相当不错，头顶的城市顶棚和各家店铺、餐馆都亮着灯。餐馆大多是露天的，只带着小小的厨房和储藏小屋。在其中一家的桌旁，我看见佩内明德号（*Peenemünde*）上的两名军士陪着两个姑娘，由此我知道这船一时半会儿还不会走。路过市政大楼（Municipal Building）时，我瞧见那里有些动静，车辆门廊四周聚着多得反常的警察。看来拉维克（Ravick）对降价会遭到什么反响心里没底，莫特·霍尔斯特克（Mort Hallstock）正把他的冲锋队动员起来，以备需要时给他撑腰。我用电台汇报了这一情况，爸爸焦躁地叮嘱我千万要置身事外、别惹祸上身。
 
 ===Original===
 Hunters’ Hall was a four-story building, fairly substantial as buildings that don’t have to support the roof go, with a landing stage on top and a vehicle park underneath. As I came up, I saw a lot of cars and jeeps and ships’ boats grounded in and around it, and a crowd of men, almost all of them in boat-clothes and wearing whiskers, including quite a few characters who had never been out in a hunter-ship in their lives but were members in the best of good standing of the Cooperative. I also saw a few of Hallstock’s uniformed thugs standing around with their thumbs in their gun belts or twirling their truncheons.
@@ -1102,9 +1098,9 @@ I took an escalator up to the second floor, which was one big room, with the esc
 I saw Tom Kivelson and his father and Oscar Fujisawa, and went over to join them. Joe Kivelson is just an outsize edition of his son, with a blond beard that’s had thirty-five years’ more growth. Oscar is skipper of the *Pequod*﻿—he wouldn’t have looked baffled if Bish Ware called him Captain Ahab﻿—and while his family name is Old Terran Japanese, he had blue eyes and red hair and beard. He was almost as big as Joe Kivelson.
 
 ===Chinese===
-猎手会堂是一座四层建筑，以无须承托城市顶棚的房屋而论，算是相当结实了，顶层有个起降台，底下有个停车场。我走近时，看见大批轿车、吉普和船载小艇停在楼里楼外，还有一大群汉子，几乎个个一身船上装束、满脸络腮胡，其中不乏这辈子从没上过猎怪船出过海、却在合作社（Cooperative）里挂着顶好信誉的会员角色。我还看见霍尔斯特克的几个制服打手站在四周，大拇指勾在枪带里，或是转着警棍。
+猎手会堂是一座四层建筑，以无须承托城市顶棚的房屋而论，算是相当结实了，顶层有个降落台，底下有个停车场。我走近时，看见大批轿车、吉普和船载小艇停在楼里楼外，还有一大群汉子，几乎个个一身船上装束、满脸络腮胡，其中不乏这辈子从没上过猎怪船出过海、却在合作社（Cooperative）里挂着顶好信誉的会员角色。我还看见霍尔斯特克的几个制服打手站在四周，大拇指勾在枪带里，或是转着警棍。
 
-我乘自动扶梯上了二楼。那是一整间大厅，扶梯和电梯都在后部。这是会员社交厅，装点着猎怪船的照片、模型和立体显像（solidigraph），有破纪录尺寸的怪兽宰割前拴缚在船侧的照片，有各船船员的合影，有怪兽长牙、晒干的砍杀兽（slasher）和戟鱼（halberd fish），还有一整颗怪兽头，长牙支棱着的嘴大张着。这里也聚着一大群人，有的在吧台，有的在游戏机前，也有的只是成群站着聊天。
+我乘自动扶梯上了二楼。那是一整间大厅，扶梯和电梯都在后部。这是交谊大厅，装点着猎怪船的照片、模型和立体显像（solidigraph），有破纪录尺寸的怪兽宰割前拴缚在船侧的照片，有各船船员的合影，有怪兽长牙、晒干的砍杀兽（slasher）和长戟鱼（halberd fish），还有一整颗怪兽头，长牙支棱着的嘴大张着。这里也聚着一大群人，有的在吧台，有的在游戏机前，也有的只是成群站着聊天。
 
 我看见了汤姆·基维尔森（Tom Kivelson）和他父亲，还有奥斯卡·藤泽（Oscar Fujisawa），便走过去加入他们。乔·基维尔森（Joe Kivelson）就是他儿子放大了一号的版本，一部金色的胡子多长了三十五个年头。奥斯卡是裴廓德号（*Pequod*）的船长——就算比什·韦尔（Bish Ware）当面叫他亚哈船长（Captain Ahab），他也不会露出半点困惑——他家姓氏虽是古特拉的日本姓，人却长着蓝眼睛、红头发红胡子。块头跟乔·基维尔森不相上下。
 
@@ -1250,7 +1246,7 @@ Belsher got up. Ravick started clapping his hands to indicate that applause was 
 
 「你说得一点儿不错，本来就不值得！」我正前方有人一字一顿、清清楚楚地说。
 
-「我非常抱歉，不得不把这个消息带给你们：卡普斯塔德化学产品有限公司（Kapstaad Chemical Products, Ltd.）再也付不起四十五厘索尔一磅的价钱了。这个价格将下调到三十五厘索尔。我要你们明白，卡普斯塔德化学公司愿意付给你们它所能付出的每一分钱，但行情已经不容许他们再照旧价付款了。三十五厘索尔是他们的绝对极限，再高就无法应付竞争——」
+「我非常抱歉，不得不把这个消息带给你们：卡普斯塔德化学制品公司（Kapstaad Chemical Products, Ltd.）再也付不起四十五厘索尔一磅的价钱了。这个价格将下调到三十五厘索尔。我要你们明白，卡普斯塔德化学公司愿意付给你们它所能付出的每一分钱，但行情已经不容许他们再照旧价付款了。三十五厘索尔是他们的绝对极限，再高就无法应付竞争——」
 
 「啊——省省吧，贝尔歇！」有人吼道。「屏幕上那一套鬼话我们都听过了。」
 
@@ -1358,7 +1354,7 @@ It was a good thing I did, because before we had gone ten feet, some character g
 
 我们开始从人群里犁出一条路，朝基维尔森父子和标枪号另外几名船员扎堆的地方推进。我把一卷四分之一索尔硬币塞进右拳，让奥斯卡走在头里。他块头比我大。
 
-亏得我这么做了，因为我们还没走出十英尺，就有个家伙横插到我们中间，从裤腿里抽出一截两英尺长、一英寸半粗的高压软管，朝奥斯卡的后脑勺抡去。我立刻用攥满钱的拳头照他耳后敲了一记，他应声倒地。奥斯卡准是后脑勺长了眼睛，转身抢在他撒手之前夺下软管，顺势敲了前面某人一下。又有人朝我们挤过来，我正要也赏他一记，那人却嚷道：「留神，沃尔特；我是自己人！」是塞萨里奥·维埃拉（Cesário Vieira），也是标枪号上的人；他跟琳达·基维尔森（Linda Kivelson）订了婚——乔的女儿、汤姆的妹妹，就是正在特拉上学的那位。
+亏得我这么做了，因为我们还没走出十英尺，就有个家伙横插到我们中间，从裤腿里抽出一截两英尺长、一英寸半粗的高压软管，朝奥斯卡的后脑勺抡去。我立刻用攥满钱的拳头照他耳后敲了一记，他应声倒地。奥斯卡准是后脑勺长了眼睛，转身抢在他撒手之前夺下软管，顺势敲了前面某人一下。又有人朝我们挤过来，我正要也赏他一记，那人却嚷道：「留神，沃尔特；我是自己人！」是塞萨里奥·维埃拉（Cesário Vieira），也是标枪号上的人；他跟琳达·基维尔森（Linda Kivelson）订了婚——乔的女儿、汤姆的姐姐，就是正在特拉上学的那位。
 
 ===Original===
 Then we had reached Tom and Joe Kivelson. Oscar grabbed Joe by the arm.
@@ -1402,7 +1398,7 @@ I gave a small mental howl myself when I thought of all the nice things I could 
 
 我用攥着十索尔硬币的右拳朝他下巴底下结结实实来了一记，把他打昏过去，同时觉得手心里纸卷破了，硬币散了一手。还没等我把它们塞进外衣口袋、再掏出另一卷，一个纠察抽出了枪。我干脆把满把硬币朝他掷了过去。他撒了手枪，双手捂脸，痛得直嚎。
 
-一想到那十索尔原本能置办多少好东西，我自己也在心里小小嚎了一声。乔·基维尔森的一名手下俯身捞起掉落的枪，用它开了两枪。接着我们大家一起把乔拥进一部电梯，挤在他身后；我转身启动电梯下行时，听得见街面上和顶层起降台都响起了警笛。会议室外的廊道里，拉维克用免费酒水雇来的那四五个雇佣打手正趴在地上抢硬币，从会议室追出来的其他人则被他们绊得跌跌撞撞。我真后悔没把照相机也带上。读者们准爱看这么一张照片。我举起电台，对着它说道：
+一想到那十索尔原本能置办多少好东西，我自己也在心里小小嚎了一声。乔·基维尔森的一名手下俯身捞起掉落的枪，用它开了两枪。接着我们大家一起把乔拥进一部电梯，挤在他身后；我转身启动电梯下行时，听得见街面上和顶层降落台都响起了警笛。会议室外的廊道里，拉维克用免费酒水雇来的那四五个雇佣打手正趴在地上抢硬币，从会议室追出来的其他人则被他们绊得跌跌撞撞。我真后悔没把照相机也带上。读者们准爱看这么一张照片。我举起电台，对着它说道：
 
 ===Original===
 “This is Walter Boyd, returning you now to the regular entertainment program.”
@@ -1610,7 +1606,7 @@ That, all of a sudden, reminded me of Dr. John Watson, whom Bish perceived to ha
 ===Chinese===
 「《时报》，」爸爸说着，尽量不让自己显得太得意，「有一支非常精明的记者队伍，乔。」
 
-「不是星际进出口公司，」奥斯卡咧嘴笑着对我说。「是阿根廷珍奇有机物公司（Argentine Exotic Organics）。你要知道，当初乔老兄把女儿送去特拉（Terra）上学，人人都觉得他派头越端越高雅。可她去那儿图的并不只是上学。上一班卡纳维拉尔号（*Cape Canaveral*）进港时，我们收到她一封信，说她已经跟阿根廷有机物公司搭上了线，有个男人将搭乘佩内明德号（*Peenemünde*）过来，扮成一个旅行书作家。瞧，他这不来了。」
+「不是星际进出口公司，」奥斯卡咧嘴笑着对我说。「是阿根廷珍奇有机物公司（Argentine Exotic Organics）。你要知道，当初乔老兄把女儿送去特拉（Terra）上学，人人都觉得他派头越端越高雅。可她去那儿图的并不只是上学。上一班卡纳维拉尔角号（*Cape Canaveral*）进港时，我们收到她一封信，说她已经跟阿根廷有机物公司搭上了线，有个男人将搭乘佩内明德号（*Peenemünde*）过来，扮成一个旅行书作家。瞧，他这不来了。」
 
 「你们最好看紧他一点，」我劝道。「要是让史蒂夫·拉维克（Steve Ravick）抢先得了手，他对你们就没多大用处了。」
 
@@ -1764,7 +1760,7 @@ We heard nothing more from Bish Ware that evening. Joe and Tom Kivelson and Osca
 He was grateful for that, and he didn’t lift an eyebrow when he saw the artillery we had with us. He knew, already, what the score was, and the rules, or absence thereof, of the game, and accepted us as members of his team. We dropped to the Bottom Level and went, avoiding traffic, to where the wax was stored. There were close to a dozen guards there now, all heavily armed.
 
 ===Chinese===
-那天晚上，我们再没听到比什·韦尔的任何消息。乔·基维尔森、汤姆·基维尔森和奥斯卡·藤泽都在《时报》大楼过的夜；早饭后，爸爸打电话到航天港医院询问穆雷尔的情形。他一夜安睡，经皮肤吸收进去的毒物似乎已经排尽。爸爸同他谈了话，劝他在有人来接之前别急着离开。汤姆和我开了一辆车——还各自带了一支手枪、外加一支冲锋枪——去接他。临动身前的最后一刻，我想起自己对他那条裤子干过的好事，便打开他的行李，给他另取了一套衣裳。
+那天晚上，我们再没听到比什·韦尔的任何消息。乔·基维尔森、汤姆·基维尔森和奥斯卡·藤泽都在《时报》大楼过的夜；早饭后，爸爸打电话到太空港医院询问穆雷尔的情形。他一夜安睡，经皮肤吸收进去的毒物似乎已经排尽。爸爸同他谈了话，劝他在有人来接之前别急着离开。汤姆和我开了一辆车——还各自带了一支手枪、外加一支冲锋枪——去接他。临动身前的最后一刻，我想起自己对他那条裤子干过的好事，便打开他的行李，给他另取了一套衣裳。
 
 他对此很是感激，而看见我们随身携带的这一批「重家伙」，他连眉毛也没抬一下。他早已明白眼下是什么局面，也明白了这场游戏的规则——或者说，明白了这游戏压根儿没有规则——并且把我们当作了自己一伙的人。我们降到城市底层（Bottom Level），避开主干车流，驶往存放蜡的地方。那儿如今有将近十二名守卫，个个全副重装武备。
 
@@ -1784,11 +1780,9 @@ After Murell had finished his inspection and we’d gotten back in the car and w
 “Eighty centisols a pound,” he said. Nice and definite; quite a difference from the way he stumbled around over listing his previous publications. “Seventy-five’s the Kapstaad price, regardless of what you people here have been getting from that crook of a Belsher. We’ll have to go far enough beyond that to make him have to run like blazes to catch up. You can put it in the *Times* that the day of monopolistic marketing on Fenris is over.”
 
 ===Chinese===
-穆雷尔查验完毕，我们回到车里升空。我问他打算出个什么价，那口气倒好像我是桑多尔港最大一条船的船长似的。可不，这事对我们和对猎怪手们一样要紧。蜡卖得越贵，我们卖给商家们的广告就越多，向我们租用电传打字机的人也就越多。
+穆雷尔查验完毕，我们回到车里升空。我问他打算出个什么价，那口气倒好像我是桑多尔港最大一条船的船长似的。可不，这事对我们和对猎怪手们一样要紧。蜡卖得越贵，我们卖给商家们的广告就越多，向我们租用电传印报机的人也就越多。
 
 「八十厘索尔一磅，」他说。干脆利落，毫不含糊；比起他列举自己从前那些大作时的磕磕绊绊，简直判若两人。「卡普斯塔德（Kapstaad）的行情是七十五，不管你们本地人一直从贝尔歇那个骗子手里拿到的是多少。我们必须把价抬得足够高，让他得玩儿了命才追得上。你们尽管在《时报》上登出来：芬尼斯垄断经营的日子，到头了。」
-
----
 
 ===Original===
 When we got back to the *Times*, I asked Dad if he’d heard anything more from Bish.
@@ -1858,7 +1852,7 @@ Llewellyn shrugged. “Probably didn’t want to bother taking a couple of steps
 
 这我信。那种玩意儿一枚足有二百来磅重。乔·基维尔森骂了一句粗口。
 
-「他把这儿当成原子时代之前的第一世纪了？船上难道连一台升举器都没有？」
+「他把这儿当成原子纪元之前的第一世纪了？船上难道连一台升举器都没有？」
 
 卢埃林耸了耸肩。「多半是懒得费那几步路去取一台。医生嘱咐他接受治疗、留院观察一天上下。」
 
@@ -2038,8 +2032,6 @@ Murell asked me if sea-spaghetti was something the monsters ate. His reading-up 
 
 「眼下还过得去。我们宰割完的时候，天差不多全黑了。那会儿正下着雨；再过五六十个小时，天气就该变得够呛了。」斯帕佐尼在地图上点了点。「乔，依我看，你们差不多该在这一带下功夫。」
 
----
-
 ===Original===
 I screened the *Times*, after Nip went back to his own ship. Dad said that Bish Ware had called in, with nothing to report but a vague suspicion that something nasty was cooking. Steve Ravick and Leo Belsher were taking things, even the announcement of the Argentine Exotic Organics price, too calmly.
 
@@ -2202,7 +2194,7 @@ Joe Kivelson grinned at me when I went up to the conning tower.
 ===Chinese===
 「来，我指给你看。」他从海图桌下面的柜子里取出一块有机玻璃，端面一英尺见方，长两英尺半。里头是一头小小的贾维斯海怪（Jarvis's sea-monster）模型：长长的躯干渐渐收成一柄三叶尾鳍，宽宽的水平鳍肢好似反重力时代以前老式飞机的双翼，长长的脖颈上顶个小脑袋，一张阔嘴里露着獠牙。
 
-「永远从正面打它，」他说。「就瞄这儿，胸口在脖颈根底下收成个V字的地方。50 毫米炮弹钻进它身子六到八英尺才炸，正好在心脏、肺脏这些要害中间开花。要是顺着它身体的走向打，还能把它整个豁开，宰割起来省事，毁掉的蜡也不多。我一向就打这儿。」
+「永远从正面打它，」他说。「就瞄这儿，胸口在脖颈根底下收成个 V 字的地方。50 毫米炮弹钻进它身子六到八英尺才炸，正好在心脏、肺脏这些要害中间开花。要是顺着它身体的走向打，还能把它整个豁开，宰割起来省事，毁掉的蜡也不多。我一向就打这儿。」
 
 ===Original===
 “Suppose I get a broadside shot?”
@@ -2472,7 +2464,7 @@ So did I, for that matter, and I didn’t have salary and expense account from a
 “So am I,” Murell said. “I want to get some kind of office opened, and get into business. What time will the *Cape Canaveral* be getting in? I want a big cargo, for the first time.”
 
 ===Chinese===
-「你们才不是什么客人，」乔·基维尔森（Joe Kivelson）驳道。「上船的时候兴许是客人，可如今你们俩都算船上的人了。我从没见过比沃尔特（Walt）那一炮更漂亮的猎怪射击——像剁砧板上的鸡头似的，一下就把那家伙的脑袋削了下来——宰割全程的报道，他也干得漂亮极了。而要不是穆雷尔把小艇操持得那么利落，这些活儿他一样也干不成，那可不是桩轻省差事。」
+「你们才不是什么客人，」乔·基维尔森（Joe Kivelson）驳道。「上船的时候兴许是客人，可如今你们俩都算船上的人了。我从没见过比沃尔特（Walt）那一炮更漂亮的猎怪射击——像剁砧板上的鸡头似的，一下就把那家伙的脑袋削了下来——宰割全程的掩护，他也干得漂亮极了。而要不是穆雷尔把小艇操持得那么利落，这些活儿他一样也干不成，那可不是桩轻省差事。」
 
 「这个嘛，等回了港再谈，」我说。「我们这就直接打道回府，还是再试着猎一头？」
 
@@ -3552,7 +3544,7 @@ It was still tuned to the *Times*, and Mohandas Feinberg was sitting in front of
 
 「还有谁到了？」
 
-「『螺丝锥』带着他几个弟兄，这会儿就在时报社。斗牛犬号和砍杀者号（*Slasher*）也是前脚刚到。几条原先待在最西边、没去你们营地的那船，回来可有阵子了。我们正在这儿开会呢。我们要成立桑多尔港自警委员会（Vigilance Committee）和叛徒猎手合作社（Renegade Hunters' Cooperative）。」
+「『螺丝锥』带着他几个弟兄，这会儿就在《时报》。斗牛犬号和砍杀者号（*Slasher*）也是前脚刚到。几条原先待在最西边、没去你们营地的船，回来可有阵子了。我们正在这儿开会呢。我们要成立桑多尔港自警委员会（Vigilance Committee）和叛徒猎手合作社（Renegade Hunters' Cooperative）。」
 
 ## Vigilantes / 自警队
 
@@ -4002,7 +3994,7 @@ It was my turn to nod. On that, Dad had a point. I said something about getting 
 Tom and Joe Kivelson had left already, to round up the scattered Javelin crew for fire fighting. The attack on the Municipal Building and on Hunters’ Hall had been postponed, but it wasn’t going to be abandoned. Oscar and Professor Hartzenbosch and Dad and a couple of others were planning some sort of an observation force of a few men for each place, until the fire had been gotten out or under control. Glenn Murell decided he’d go out with me, at least as far as the fire, so we went down to the vehicle port and got the jeep out. Main City Level Broadway was almost deserted; everybody had gone down below where the excitement was. We started down the nearest vehicle shaft and immediately got into a jam, above a lot of stuff that was going into the shaft from the First Level Down, mostly manipulators and that sort of thing. There were no police around, natch, and a lot of volunteers were trying to direct traffic and getting in each other’s way. I got some views with the jeep camera, just to remind any of the public who needed reminding what our city administration wasn’t doing in an emergency. A couple of pieces of apparatus, a chemical tank and a pumper marked **salamander volunteer fire company no. 3** came along, veered out of the jam, and continued uptown.
 
 ===Chinese===
-汤姆（Tom）和乔·基维尔森（Joe Kivelson）早已动身，去把散在各处的标枪号（*Javelin*）船员召集来救火。进攻市政大楼和猎手会堂的计划是推迟了，但绝不打算作罢。奥斯卡、哈岑博施教授（Professor Hartzenbosch）、爸爸，还有另外几位，正筹划组织某种监视队，每处派上几个人守着，直到大火扑灭或得到控制。格伦·穆雷尔（Glenn Murell）决定跟我一道出去，至少到火场那儿，于是我们下到车辆港，把吉普车开了出来。主城层的百老汇大街几乎空无一人；人都下到底下凑热闹去了。我们驶进最近的车辆竖井，立刻堵了个正着——底下大批东西正从下第一层（First Level Down）往竖井里涌，多是些操纵机（manipulator）之类的家伙。周围照例连个警察的影子也没有，一群志愿者忙着指挥交通，互相碍手碍脚。我用吉普车上的摄影机拍了几组画面，好提醒公众里那些需要提醒的人：紧急关头我们的市政当局都干了些什么——或者不如说，没干什么。一两件装备——一辆化学药剂罐车和一台水泵车，车身漆着**蝾螈志愿消防队第三分队**（salamander volunteer fire company no. 3）的字样——驶了过来，拐出堵塞的车流，继续朝城那头开去。
+汤姆（Tom）和乔·基维尔森（Joe Kivelson）早已动身，去把散在各处的标枪号（*Javelin*）船员召集来救火。进攻市政大楼和猎手会堂的计划是推迟了，但绝不打算作罢。奥斯卡、哈岑博施教授（Professor Hartzenbosch）、爸爸，还有另外几位，正筹划组织某种监视队，每处派上几个人守着，直到大火扑灭或得到控制。格伦·穆雷尔（Glenn Murell）决定跟我一道出去，至少到火场那儿，于是我们下到车辆门廊，把吉普车开了出来。主城层的百老汇大街几乎空无一人；人都下到底下凑热闹去了。我们驶进最近的车辆竖井，立刻堵了个正着——底下大批东西正从下第一层（First Level Down）往竖井里涌，多是些操纵机（manipulator）之类的家伙。周围照例连个警察的影子也没有，一群志愿者忙着指挥交通，互相碍手碍脚。我用吉普车上的摄影机拍了几组画面，好提醒公众里那些需要提醒的人：紧急关头我们的市政当局都干了些什么——或者不如说，没干什么。一两件装备——一辆化学药剂罐车和一台水泵车，车身漆着**蝾螈志愿消防队第三分队**（salamander volunteer fire company no. 3）的字样——驶了过来，拐出堵塞的车流，继续朝城那头开去。
 
 ===Original===
 “If they know another way down, maybe we’d better follow them,” Murell suggested.
@@ -4070,7 +4062,7 @@ All this conversation we had been screaming into each other’s ears, in the mid
 Bottom Level Broadway was a frightful mess, and I realized that we had come down right between two units of the city power plant, big mass-energy converters. The street was narrower than above, and ran for a thousand yards between ceiling-high walls, and everything was bottlenecked together. I took the jeep up till we were almost scraping the ceiling, and Murell, who had seen how the audiovisual was used, took over with it while I concentrated on inching forward. The noise was even worse down here than it had been above; we didn’t attempt to talk.
 
 ===Chinese===
-底层的百老汇大街乱得吓人，我这才发觉，我们恰好降落在城市电厂两大机组之间——那是两台硕大的质能转换器。街道比上面的窄，在齐天花板高的两壁之间绵延一千码，所有东西都挤作一团。我把吉普车往上开到几乎蹭着天花板，穆雷尔已看会了那套视听设备的用法，接手操作，我则专心致志地一点一点往前蹭。这底下的噪音比上面还要糟；我们索性不作交谈的打算了。
+底层的百老汇大街乱得吓人，我这才发觉，我们恰好降落在城市电厂两大机组之间——那是两台硕大的质能转换炉。街道比上面的窄，在齐天花板高的两壁之间绵延一千码，所有东西都挤作一团。我把吉普车往上开到几乎蹭着天花板，穆雷尔已看会了那套视听设备的用法，接手操作，我则专心致志地一点一点往前蹭。这底下的噪音比上面还要糟；我们索性不作交谈的打算了。
 
 ===Original===
 Finally, by impudence and plain foolhardiness, I got the jeep forward a few hundred yards, and found myself looking down on a big derrick with a fifty-foot steel boom tipped with a four-clawed grapple, shielded in front with sheet steel like a gun shield. It was painted with the emblem of the Hunters’ Cooperative, but the three men on it looked like shipyard workers. I didn’t get that, at all. The thing had been built to handle burning wax, and was one of three kept on the Second Level Down under Hunters’ Hall. I wondered if Bish Ware had found a way for a gang to get in at the bottom of Hunters’ Hall. I simply couldn’t see Steve Ravick releasing equipment to fight the fire his goons had started for him in the first place.
@@ -4100,7 +4092,7 @@ I looked up ahead, rising to the ceiling again, and saw what was the matter. It 
 “Yes. What’s that two-em-dashed thing up ahead, one of the harbor dredgers?”
 
 ===Chinese===
-我朝前望去，车流又涨到天花板了，也看出了症结所在。那是港滨开来的一艘挖泥船——其实就是一台水下铲斗挖泥机，平日用来防止水湾和内航道淤沙。它堵在那儿我毫不意外；我是奇怪他们怎么会把它开到城里这么远的地方来。我拍下了几个镜头，然后摘下无线电的手持话筒。接的是胡利奥·库巴诺夫（Julio Kubanoff）。
+我再次升到顶棚高度，朝前望去，也看出了症结所在。那是港滨开来的一艘挖泥船——其实就是一台水下铲斗挖泥机，平日用来防止水湾和内航道淤沙。它堵在那儿我毫不意外；我是奇怪他们怎么会把它开到城里这么远的地方来。我拍下了几个镜头，然后摘下无线电的手持话筒。接的是胡利奥·库巴诺夫（Julio Kubanoff）。
 
 「我发回去的东西你都收到了？」我问。
 
@@ -4644,7 +4636,7 @@ The firing slacked off as the word was passed around the perimeter, and finally 
 
 「你可说不准，」奥斯卡责备道。「说不定里头挤满了拉维克的打手，正等着咱们走上去，好一锅端呢。」
 
-*有可能。不过极不可能*，我想。自动扶梯停着没开，我们也不打算去启动它们、惊动那场子虚乌有的伏击。我们蹑手蹑脚往上走，我甚至还拔出了手枪，以示自己并非有勇无谋。大交谊厅空空如也。我们当中有几个人走过去，查看了吧台后面——那是厅里唯一的藏身之处。然后我们折向后部，蹑手蹑脚上了三楼。
+*有可能。不过极不可能*，我想。自动扶梯停着没开，我们也不打算去启动它们、惊动那场子虚乌有的伏击。我们蹑手蹑脚往上走，我甚至还拔出了手枪，以示自己并非有勇无谋。交谊大厅空空如也。我们当中有几个人走过去，查看了吧台后面——那是厅里唯一的藏身之处。然后我们折向后部，蹑手蹑脚上了三楼。
 
 ===Original===
 The meeting room was empty. So were the offices behind it. I looked in all of them, expecting to find Bish Ware’s body. Maybe a couple of other bodies, too. I’d seen him shoot the tread-snail, and I didn’t think he’d die unpaid for. In Steve Ravick’s office, the safe was open and a lot of papers had been thrown out. I pointed that out to Oscar, and he nodded. After seeing that, he seemed to relax, as though he wasn’t expecting to find anybody any more. We went to the third floor. Ravick’s living quarters were there, and they were magnificently luxurious. The hunters, whose money had paid for all that magnificence and luxury, cursed.
@@ -4688,7 +4680,7 @@ We were all in the social room; a couple of the men had poured drinks or drawn t
 
 “I’m afraid they took him along for a hostage,” Oscar said. “The guard was knocked out with Walt’s gas gadget, that Bish was carrying.”
 ===Chinese===
-我们全都聚在大交谊厅里；有几个汉子在吧台给自己斟了酒、接了啤酒，在收银机上按的是「无销售」键了事。另有一个人捧着一盒雪茄四处散发——那是他从四楼拉维克的套房里顺来的。乔和大约两三百名猎手挤上了自动扶梯，他们在下面把扶梯开动了。
+我们全都聚在交谊大厅里；有几个汉子在吧台给自己斟了酒、接了啤酒，在收银机上按的是「无销售」键了事。另有一个人捧着一盒雪茄四处散发——那是他从四楼拉维克的套房里顺来的。乔和大约两三百名猎手挤上了自动扶梯，他们在下面把扶梯开动了。
 
 「我敢打赌，你们也没找见比什·韦尔，」乔正说着。
 
@@ -4705,7 +4697,7 @@ That started an argument. While it was going on, I went to the communication scr
 
 这话激起一场争论。趁他们争得热闹，我走到通信屏幕前接通《时报》，把事情经过告诉了爸爸。
 
-「是啊，」他说。「我就怕你们查出这么个结果。几分钟前，格伦·穆雷尔（Glenn Murell）从太空港来了电话。他说莫特·霍尔斯特克（Mort Hallstock）乘车进了太空港，他还从一些工人那儿听说，比什·韦尔、史蒂夫·拉维克和利奥·贝尔歇（Leo Belsher）是乘一辆吉普、打主城层进的太空港。他们声称受到暴徒威胁要求庇护，眼下科特兰船长（Captain Courtland）手下的警察正在保护他们。」
+「是啊，」他说。「我就怕你们查出这么个结果。几分钟前，格伦·穆雷尔（Glenn Murell）从太空港来了电话。他说莫特·霍尔斯特克（Mort Hallstock）乘车进了太空港，他还从一些工人那儿听说，比什·韦尔、史蒂夫·拉维克和利奥·贝尔歇（Leo Belsher）是乘一辆吉普、打主城层进的太空港。他们声称受到暴徒威胁要求庇护，眼下科特兰上尉（Captain Courtland）手下的警察正在保护他们。」
 
 ## Masks Off / 卸下面具
 
@@ -4867,9 +4859,9 @@ Mobs are a little different from soldiers, and our Rebel Army was still a mob. M
 I got the combat car and the lone soldier in the turban—that would look good in anybody's history book—and moved forward, taking care that he saw the *Times* lettering on the jeep and taking care to stay well short of the deadline. I let down to the street and got out, taking off my gun belt and hanging it on the control handle of the jeep. Then I walked forward.
 
 ===Chinese===
-一个人，一辆战斗车，对上五千人、二十来门炮、近百挺机枪。他撑的时间，大约跟一品脱贸易金酒摆在一场上舍尚人（Sheshan）的葬礼上差不多长。唯一的问题是，在他和战斗车乘员被干掉之前，他们能报销我们十几辆车、一两百号人——而且报销的偏偏是打头阵的人和车。
+一个人，一辆战斗车，对上五千人、二十来门炮、近百挺机枪。他撑的时间，大约跟一品脱贸易金酒摆在一场舍尚人（Sheshan）的葬礼上差不多长。唯一的问题是，在他和战斗车乘员被干掉之前，他们能报销我们十几辆车、一两百号人——而且报销的偏偏是打头阵的人和车。
 
-暴民跟士兵总有点不一样，我们这支造反大军到这会儿还是一群暴民。暴民不爱朝着必死无疑的地方冲，也不爱踩着自己先头队伍的尸首和残骸往前推。士兵其实也不爱，可士兵做得到。士兵穿上军装时就明白，有朝一日自己可能会在战场上面对死亡——真到了那一步，那就是那一步。
+暴民跟士兵总有点不一样，我们这支起义军到这会儿还是一群暴民。暴民不爱朝着必死无疑的地方冲，也不爱踩着自己先头队伍的尸首和残骸往前推。士兵其实也不爱，可士兵做得到。士兵穿上军装时就明白，有朝一日自己可能会在战场上面对死亡——真到了那一步，那就是那一步。
 
 我把战斗车和那个裹缠头巾的孤身士兵拍了下来——这画面搁进谁的史书里都不丢份——然后驱车向前，既留心让他看清吉普车身上《时报》（*Times*）的字样，也留心同那条死线（deadline）保持足够的距离。我把车降到街面，跨出车来，解下枪带挂在吉普的操纵杆上。然后步行上前。
 
@@ -4905,7 +4897,7 @@ Nobody in the Rebel Army, if that was what it still was, had any comment to make
 
 「是，长官。乐意效劳，」另一个声音答道。
 
-造反大军里——如果它还配叫大军的话——没人对此发表什么意见。兰吉特中尉转向我。
+起义军里——如果它还配叫起义军的话——没人对此发表什么意见。兰吉特中尉转向我。
 
 「博伊德（Boyd）先生，」他说。没有半句「小家伙」之类的口气；兰吉特·辛格是个有尊严的人，也尊重他人的尊严。「如果我放你进太空港，你肯不肯把你了解到的事实，原原本本讲给这些人听？」
 
@@ -4943,9 +4935,9 @@ Vehicles in front began grounding, and men got out and bunched together on the s
 ===Chinese===
 兰吉特·辛格略作思量。他不怕死——我相信他听见旁人谈论恐惧时，是真心感到困惑——但他的职责是保护几个逃亡者不受暴民伤害，而不是白白死出一场英雄殉难。要是放进一小队代表，就能既不折损人命、又不耗费弹药地保住太空港免遭攻打——说不定他把这两样的轻重次序正颠倒着排——那他就义不容辞，值得一试。
 
-「可以。你们可以挑选五个人，陪同博伊德先生，」他说。「他们不得携带武器入内。随身佩枪，」他补充道，「不算武器。」
+「可以。你们可以挑选五个人，陪同博伊德先生，」他说。「他们不得携带武器入内。随身佩械，」他补充道，「不算武器。」
 
-毕竟，克尔潘短剑也算随身佩枪，而他的宗教要求他佩着它。这个裁决让我不怎么痛快。尊重他人的尊严，在军官身上是种美德，可就像新闻记者尊重事实一样，一旦过了头，就不再是美德了。我觉得他高估了乔·基维尔森的自制力。
+毕竟，克尔潘短剑也算随身佩械，而他的宗教要求他佩着它。这个裁决让我不怎么痛快。尊重他人的尊严，在军官身上是种美德，可就像新闻记者尊重事实一样，一旦过了头，就不再是美德了。我觉得他高估了乔·基维尔森的自制力。
 
 前头的车辆纷纷落地，人们下了车，在街上聚作一团。最后，代表选了出来：乔·基维尔森、奥斯卡·藤泽、造船厂的卡斯米尔·乌古尔良（Casmir Oughourlian）、营养剂厂的一名工程师，还有正统一性论派（Orthodox-Monophysite）的传道人希拉姆·齐尔克（Hiram Zilker）牧师。人人都有手枪，连齐尔克牧师也不例外，于是我也折回吉普，把我那把戴上。兰吉特·辛格已把电台从扩音器上切换开，正在跟别人通话。过了一会儿，一辆橄榄绿大型轿车，由一名穿制服、戴钢盔的警察驾驶，飘了进来，落了地。我们六个人上了车，车又升了起来。
 
@@ -5097,7 +5089,7 @@ Special Agent Ware took out a cigar, inspected it with the drunken oversolemnity
 "Least of all one who died fourteen years ago," Bish agreed. "But the fingerprints were hers. A pauper, dying in a public ward of a big hospital. And a man who has to change his identity, and who has small, woman-sized hands. And a crooked hospital staff surgeon. You get the picture now?"
 
 ===Chinese===
-「谢谢你，沃尔特。刚才要没这物件，我还真点不着。我讲到哪儿了？哦，对。我取到了赫里特——化名拉维克——的指纹，跟我们档里赫里特的存档指纹对不上，便把它们呈报了上去。过了十八个月，我才等到回音。按指纹的结论，史蒂夫·拉维克其实是个女人，名叫埃内斯蒂娜·科永（Ernestine Coyón），十四年前就死于急性酒精中毒，死在巴尔德星巴黎城（Paris-on-Baldur）一家医院的免费公共病房里。」
+「谢谢你，沃尔特。要不是有这物件，我可办不成这事。我讲到哪儿了？哦，对。我取到了赫里特——化名拉维克——的指纹，跟我们档里赫里特的存档指纹对不上，便把它们呈报了上去。过了十八个月，我才等到回音。按指纹的结论，史蒂夫·拉维克其实是个女人，名叫埃内斯蒂娜·科永（Ernestine Coyón），十四年前就死于急性酒精中毒，死在巴尔德星巴黎城（Paris-on-Baldur）一家医院的免费公共病房里。」
 
 「哎呀，这太不可思议了！」齐尔克牧师脱口而出，乔·基维尔森也在嚷嚷：「史蒂夫·拉维克怎么可能是女人。……」
 
@@ -5345,7 +5337,6 @@ The nurse sniffed. She suspected, quite correctly, that whoever Mrs. Laden was, 
 
 护士嗤了一声。她相当有把握地怀疑：不管那位莱登太太是何方神圣，反正对科学配膳一窍不通。
 
----
 ===Original===
 When I got back to the *Times*, Dad and Julio had had their lunch and were going over the teleprint edition. Julio was printing corrections on blank sheets of plastic and Dad was cutting them out and cementing them over things that needed correcting on the master sheets. I gave Julio a short item to the effect that Tom Kivelson, son of Captain and Mrs. Joe Kivelson, one of the *Javelin* survivors who had been burned in the tallow-wax fire, was now out of all danger, and recovering. Dad was able to scrounge that onto the first page.
 
@@ -5498,8 +5489,6 @@ I kept on eating, to give myself an excuse for silence. He was right, I knew tha
 
 「沃尔特，这事不必马上定下来，」爸爸说。「你又不用跟拉维克、贝尔歇一道乘西蒙·玻利瓦尔号走。对了，这倒提醒我了。你近来跟比什谈过吗？他动身之前你要是不去见见他，他会伤心的。」
 
----
-
 ===Original===
 The truth was, I’d been avoiding Bish, and not just because I knew how busy he was. My face felt like a tallow-wax fire every time I thought of how I’d been trying to reform him, and I didn’t quite know what I’d be able to say to him if I met him again. And he seemed to me to be an entirely different person, as though the old Bish Ware, whom I had liked in spite of what I’d thought he was, had died, and some total stranger had taken his place.
 
@@ -5554,9 +5543,9 @@ When I went in, Bish rose from his desk and came to meet me, shaking my hand. He
 ===Chinese===
 「哦，真主可不容！驱逐舰我坐过一回，一辈子一回就够了。我连卡纳维拉尔角号都搭不上；等佩内明德号（*Peenemünde*）进港，我搭它走。我很高兴麦克布莱德——华生医生——要中途留下来。他会帮大忙的。真不知道没有兰吉特·辛格，我该怎么办。」
 
-「那得等卡纳维拉尔号从特拉返航之后了。」
+「那得等卡纳维拉尔角号从特拉返航之后了。」
 
-「是啊。所以我才等。这一条先别见报，沃尔特，我不想过早掀起什么到头来叫人空欢喜一场的谣言。不过我已经建议立即把芬尼斯重新划入第三级（Class III），等卡纳维拉尔号进港时，船上或许会来一位殖民部（Colonial Office）的人。联邦驻行星代理官，长期编制。我盼着如此；那位先生也得有个入门磨合的过程。」
+「是啊。所以我才等。这一条先别见报，沃尔特，我不想过早掀起什么到头来叫人空欢喜一场的谣言。不过我已经建议立即把芬尼斯重新划入第三级（Class III），等卡纳维拉尔角号进港时，船上或许会来一位殖民部（Colonial Office）的人。联邦驻行星代理官，长期编制。我盼着如此；那位先生也得有个入门磨合的过程。」
 
 「我今天上午去看过汤姆·基维尔森了，」我说。「他好像恢复得挺不错。」
 
@@ -5648,12 +5637,11 @@ I said that aloud, and added: “I can’t take the time. I have to be doing thi
 
 「是不喜欢。我若是个贪杯的人，这颗星球早把我灌成酒鬼了。好了，把你那忙碌人生里被剜走六年这档子事忘掉吧。等你受了教育回到这里，你才二十四岁，面前还铺着长长的整整一辈子，脑子里装满了你如今没有的东西，能帮着你把这一辈子做出点名堂——更要紧的是，做出点有意思的名堂来。」
 
----
 ===Original===
 There was a huge crowd at the spaceport to see us off, Tom and Bish Ware and me. Mostly, it was for Bish. If I don’t find a monument to him when I get back, I’ll know there is no such thing as gratitude. There had been a big banquet for us the evening before, and I think Bish actually got a little tipsy. Nobody can be sure, though; it might have been just the old actor back in his role. Now they were all crowding around us, as many as could jam in, in the main lounge of the *Peenemünde*. Joe Kivelson and his wife. Dad and Julio and Mrs. Laden, who was actually being cordial to Bish, and who had a bundle for us that we weren’t to open till we were in hyperspace. Lillian Arnaz, the girl who was to take my place as star reporter. We were going to send each other audiovisuals; advice from me on the job, and news from the *Times* from her. Glenn Murell, who had his office open by now and was grumbling that there had been a man from Interstellar Import-Export out on the *Cape Canaveral*, and if the competition got any stiffer the price of tallow-wax would be forced up on him to a sol a pound. And all the *Javelin* hands who had been wrecked with us on Hermann Reuch’s Land, and the veterans of the Civil War, all but Oscar and Cesário, who will be at the dock to meet us when we get to Terra.
 
 ===Chinese===
-太空港挤满了为我们送行的人——我、汤姆，还有比什·韦尔。主要是为比什送的。等我回来时要是见不到给他立的纪念碑，我就知道世上根本没有感恩这回事了。头天晚上为我们办了一场盛大的宴会，我想比什真有点喝高了。不过谁也说不准；没准儿只是老演员重新入了戏罢了。此刻他们全都围在我们身边，能塞进佩内明德号主休息室的都挤了进来。乔·基维尔森和他夫人；爸爸、胡利奥，还有莱登太太——她对比什居然一团和气，还给我们带了个包裹，叮嘱我们进了超空间才许拆开。莉莲·阿纳兹，即将接替我当王牌记者的姑娘。我们俩说好互相给对方寄声像节目：我给她传经，教她怎么跑新闻；她给我传递《时报》的消息。格伦·穆雷尔（Glenn Murell），事务所如今已经开张，正嘟嘟囔囔抱怨说，卡纳维拉尔号上来过一位星际进出口公司（Interstellar Import-Export）的人，竞争要是再这么加码，他收购脂蜡就得被抬到一索尔一磅了。还有同我们一起在赫尔曼·罗伊希之地遭难的标枪号全体船员，还有那场内战的老战友们——只少了奥斯卡和塞萨里奥，等我们抵达特拉时，他们会在码头上迎我们。
+太空港挤满了为我们送行的人——我、汤姆，还有比什·韦尔。主要是为比什送的。等我回来时要是见不到给他立的纪念碑，我就知道世上根本没有感恩这回事了。头天晚上为我们办了一场盛大的宴会，我想比什真有点喝高了。不过谁也说不准；没准儿只是老演员重新入了戏罢了。此刻他们全都围在我们身边，能塞进佩内明德号主休息室的都挤了进来。乔·基维尔森和他夫人；爸爸、胡利奥，还有莱登太太——她对比什居然一团和气，还给我们带了个包裹，叮嘱我们进了超空间才许拆开。莉莲·阿纳兹，即将接替我当王牌记者的姑娘。我们俩说好互相给对方寄声像节目：我给她传经，教她怎么跑新闻；她给我传递《时报》的消息。格伦·穆雷尔（Glenn Murell），事务所如今已经开张，正嘟嘟囔囔抱怨说，卡纳维拉尔角号上来过一位星际进出口公司（Interstellar Import-Export）的人，竞争要是再这么加码，他收购脂蜡就得被抬到一索尔一磅了。还有同我们一起在赫尔曼·罗伊希之地遭难的标枪号全体船员，还有那场内战的老战友们——只少了奥斯卡和塞萨里奥，等我们抵达特拉时，他们会在码头上迎我们。
 
 ===Original===
 I wonder what it’ll be like, on a world where you go to bed every time it gets dark and get up when it gets light, and can go outdoors all the time. I wonder how I’ll like college, and meeting people from all over the Federation, and swapping tall stories about our home planets.
@@ -5673,7 +5661,7 @@ But to the story of how the hunters got an honest cooperative and Fenris got an 
 ===Chinese===
 人群陆续挤出船去，我们仨独自留了下来，就在佩内明德号这间主休息室里——这个故事从哪里开始，就在哪里收尾。比什说，故事从来不会终结。他错了。故事会死，而世上没有什么比一条寿终正寝的新闻更死气沉沉。不过临死之前，它们会孵出一窝小的，其中一些还会长成更大的故事。等飞船升入黑暗、东方泛起黎明前的微光之后发生的一切，将是另一个故事，一个全新的故事。
 
-至于猎怪手们如何赢得了一个诚实的合作社、芬尼斯如何得到了一个诚实的政府、比什·韦尔又如何拿住了奴隶贩子安东·赫里特——这个故事，我可以写下——
+至于猎怪手们如何赢得了一个诚实的合作社、芬尼斯如何得到了一个诚实的政府、比什·韦尔又如何拿住了奴隶贩子安东·赫里特——这个故事，我可以写下——[^1]
 
 ## Endnotes / 尾注
 

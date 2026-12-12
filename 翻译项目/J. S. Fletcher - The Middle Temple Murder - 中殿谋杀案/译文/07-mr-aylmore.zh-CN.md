@@ -213,11 +213,12 @@ He paused and looked at Spargo as if he was wondering what he ought or not to sa
 
 “Oh, well!” said Mr. Aylmore. “I don’t mind. The fact is, I knew next to nothing. Marbury was a man with whom I had some﻿—well, business relations, of a sort, a great many years ago. It must be twenty years﻿—perhaps more﻿—since I lost sight of him. When he came up to me in the lobby the other night, I had to make an effort of memory to recall him. He wished me, having once met me, to give him some advice, and as there was little doing in the House that night, and as he had once been﻿—almost a friend﻿—I walked to his hotel with him, chatting. He told me that he had only landed from Australia that morning, and what he wanted my advice about, principally, was﻿—diamonds. Australian diamonds.”
 ===Chinese===
+
 他顿了顿，望着斯帕戈，似乎在踌躇，该不该对报馆的人说这些。斯帕戈不作声，只管等着。片刻之后，艾尔莫尔先生又接着说了下去。
 
 “今天早上，我在《守望报》上读到了你写的报道。”他说。“方才你来拜访的时候，我还在盘算，是该找你接洽，还是该找警方。实情是——你要的是供报纸用的材料，对吧？”他突然收住话头，随即又这样说了下去。
 
-“凡是你不愿我见报的，我一概不登。”斯帕戈答道。“您若是愿意提供什么情况——”
+“凡是您不愿我见报的，我一概不登。”斯帕戈答道。“您若是愿意提供什么情况——”
 
 “哦，那也好！”艾尔莫尔先生说。“我无所谓。实情是，我几乎一无所知。马伯里这个人，许多年以前，我同他有过一些——呃，算是生意上的往来吧。算来总有二十年了——兴许还不止——我们断了音讯。前几天夜里他在下议院前厅里走到我跟前时，我还得费一番劲儿回想，才认出他来。他念在跟我有过一面之缘，希望我给他出出主意；那天晚上议院里没什么正经事，而他从前也算是——差不多是个朋友——我便一路陪他走回旅馆，边走边谈。他告诉我，他那天早上才从澳大利亚上岸；他想向我请教的，主要是一件东西——钻石。澳大利亚钻石。”
 

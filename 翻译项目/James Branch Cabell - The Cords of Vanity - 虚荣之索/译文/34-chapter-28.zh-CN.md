@@ -14,7 +14,7 @@ I was in the act of writing to Avis when the letter came; and I put it aside uno
 “It will be what they call a newsy letter, of course. I do wish that Avis would not write to me as if she were under oath to tell the entire truth. She communicates so many things which actually happened that it reads like a ‘special correspondent’ in some country town writing for a Sunday morning’s paper—and with, to a moral certainty, the word ‘separate’ lurking somewhere spelt with three *E*’s, and an ‘always’ with two *L*’s, and at least one ‘alright.’ No, my dear, I am at present too busy expressing my adoration for you to be exposed to such inharmonious jars.”
 
 ===Chinese===
-「这封信，不用问，准是他们所谓的『满纸新闻』。我真心希望艾维斯给我写信时，别摆出一副如宣誓庭上、非把全部实话倒尽不可的架势。她汇报的事千真万确、全然发生过，读上去倒活像外省小镇某位给星期日晨报写稿的『特派记者』——而且十有八九，信里某处潜伏着拼成三个 *E* 的 seperate（『分装』之误拼），一个两个 *L* 的 allways（『永远』之误拼），外加至少一处 alright（all right 之讹体）。不，亲爱的，我眼下倾吐对你的爱慕还忙不过来，可经不起这等不谐和的刺耳之声。」
+「这封信，不用问，准是他们所谓的『满纸新闻』。我真心希望艾维斯给我写信时，别摆出一副如宣誓庭上、非把全部实话倒尽不可的架势。她汇报的事千真万确、全然发生过，读上去倒活像外省小镇某位给星期日晨报写稿的『特派记者』——而且十有八九，信里某处潜伏着拼成三个 *E* 的 seperate（separate「分开」之误拼），一个两个 *L* 的 allways（『永远』之误拼），外加至少一处 alright（all right 之讹体）。不，亲爱的，我眼下倾吐对你的爱慕还忙不过来，可经不起这等不谐和的刺耳之声。」
 
 ===Original===
 Then I wrote my dithyrambs and sealed them. Subsequently I poised the unopened letter between my fingers.
@@ -186,7 +186,7 @@ And that jessamine blossom at her breast.’ ”
 “Well—! Anyhow, Meredith is full of very beautiful sentiments,” said Mr. Clarriker, “and I have always been particularly fond of that piece. It is called ‘Ox Italians.’ ”
 
 ===Chinese===
-「这个——！不管怎么说，梅瑞狄斯满纸都是极美的情操，」克拉里克先生说，「而那一篇我一向格外喜爱。它的名字叫做《奥克斯·意大利人》（Ox Italians——原诗题实为法文 Aux Itaux，被这位店主人讹读成了『牛·意大利人』）。」
+「这个——！不管怎么说，梅瑞狄斯满纸都是极美的情操，」克拉里克先生说，「而那一篇我一向格外喜爱。它的名字叫做《奥克斯·意大利人》（Ox Italians——原诗题实为法文 Aux Italiens，被这位店主人讹读成了『牛·意大利人』）。」
 
 ===Original===
 “Yes, I have been previously affected by it,” said I, “and very deeply moved.”
@@ -242,7 +242,7 @@ I laid one hand on each of Bettie’s shoulders; and it was in my mind at the ti
 “But I don’t intend to ask you, for I have not a single bribe to offer. I merely intend to marry you. I am a ne’er-do-well, a debauchee, a tippler, a compendium of all the vices you care to mention. I am not a bit in love with you, and as any woman will forewarn you, I am sure to make you a vile husband. Your solitary chance is to bully me into temperance and propriety and common sense, with precisely seven million probabilities against you, because I am a seasoned and accomplished liar. Can you do that bullying, Bettie—and keep it up, I mean?”
 
 ===Chinese===
-「可我并不打算求你，因为我拿不出半点贿赂。我不过打算娶你。我是个不成器的东西，一个酒色之徒，一个贪杯之徒，一部你想列举什么恶德便有什么恶德的大全。我对你说不上有一丝一毫的爱，而且随便哪个女人都会预先警告你：我准会叫你守上一个顶恶劣的丈夫。你唯一的机会，就是把我欺压节制、改邪归正、逼出常识来——而赔率恰好是七百万比一，全不利于你，因为我是个老练而登峰造极的说谎家。这份欺压的差事，你干得了么，贝蒂——我是说，还能长年累月地干下去么？」
+「可我并不打算求你，因为我拿不出半点贿赂。我不过打算娶你。我是个不成器的东西，一个酒色之徒，一个贪杯之徒，一部你想列举什么恶德便有什么恶德的大全。我对你说不上有一丝一毫的爱，而且随便哪个女人都会预先警告你：我准会叫你守上一个顶恶劣的丈夫。你唯一的机会，就是把我逼得节制、改邪归正、逼出常识来——而赔率恰好是七百万比一，全不利于你，因为我是个老练而登峰造极的说谎家。这份欺压的差事，你干得了么，贝蒂——我是说，还能长年累月地干下去么？」
 
 ===Original===
 And she was silent for a while. “Robin,” she said, at last, “you’ll never understand why women like you. You will always think it is because they admire you for some quality or another. It is really because they pity you. You are such a baby, riding for a fall—No, I don’t mean the boyishness you trade upon. I have known for a long while all that was just put on. And, oh, how hard you’ve tried to be a boy of late!”
@@ -278,7 +278,7 @@ And she was silent for a while. “Robin,” she said, at last, “you’ll neve
 Then, and only then, my hands were lifted from her shoulders. And we began to talk composedly of more impersonal matters.
 
 ===Chinese===
-直到这时，也直到这时，我的双手才从她肩上放了下来。于是我们开始心平气和地谈起些更不带个人色彩的事来。
+直到这时，也只有到这时，我的双手才从她肩上放了下来。于是我们开始心平气和地谈起些更不带个人色彩的事来。
 
 ### V / 五
 
@@ -286,7 +286,7 @@ Then, and only then, my hands were lifted from her shoulders. And we began to ta
 It was two days later that John Charteris came to Fairhaven; and I met him the same afternoon upon Cambridge street. The little man stopped short and in full view of the public achieved what, had he been a child, were most properly describable as making a face at me.
 
 ===Chinese===
-两天之后，约翰·查特里斯来到了费尔黑文；当天下午，我就在剑桥街（Cambridge Street）上遇见了他。这小个子猛地站住，当着大庭广众，摆出了一副——他若是个孩子，最名正言顺的形容便是『冲我做鬼脸』——的表情。
+两天之后，约翰·查特里斯来到了费尔黑文；当天下午，我就在剑桥街（Cambridge Street）上遇见了他。这小个子猛地站住，当着大庭广众，摆出了一副——他若是个孩子，最名正言顺的形容便是「冲我做鬼脸」——的表情。
 
 ===Original===
 “That,” he explained, “expresses the involuntary confusion of Belial on re-encountering the anchorite who escaped his diabolical machinations. But, oh, dear me! haven’t you been translated yet? Why, I thought the carriage would have called long ago, just as it did for Elijah.”
@@ -330,19 +330,19 @@ The man was sincere. And I was very much pleased, and remembered what invaluable
 It was excellent to have Charteris to talk against. The little man had many tales to tell me of those dissolute gay people we had known and frolicked with; indeed, I think that he was trying to allure me back to the old circles, for he preoccupied his life by scheming to bring about by underhand methods some perfectly unimportant consummation, which very often a plain word would have secured at once. But now he swore he was not “making tea.”
 
 ===Chinese===
-有查特里斯在旁边可供抬杠，实在是妙事一桩。这小个子有许多故事讲给我听，讲的是我们从前结识、一同厮混过的那班放浪快活人；说实在的，我看他是想诱我回到旧日那些圈子里去，因为他平生的要务，便是用迂回隐蔽的手段，去促成某件全然无关紧要的结局——而这种结局，往往一句开门见山的直话便手到擒来。不过这一回他赌咒发誓，说他并没有在『沏茶』。
+有查特里斯在旁边可供抬杠，实在是妙事一桩。这小个子有许多故事讲给我听，讲的是我们从前结识、一同厮混过的那班放浪快活人；说实在的，我看他是想诱我回到旧日那些圈子里去，因为他平生的要务，便是用迂回隐蔽的手段，去促成某件全然无关紧要的结局——而这种结局，往往一句开门见山的直话便手到擒来。不过这一回他赌咒发誓，说他并没有在「沏茶」。
 
 ===Original===
 That had always been a byword between us, by the way, since I applied to him the phrase first used of Alexander Pope—“that he could not make tea without a conspiracy.” And it may be that in this case Charteris spoke the truth, and had come to Fairhaven just for the pleasure of seeing me, for certainly he must have had some reason for leaving the Musgraves’ house-party so abruptly.
 
 ===Chinese===
-顺便说一句，『沏茶』向来是我们之间的一句口头禅，因为当年我把人家最初形容亚历山大·蒲柏（Alexander Pope）的那句话用在了他身上——说他「连沏一壶茶也非要密谋一场不可」。而这一回，查特里斯说的兴许倒是实话，他到费尔黑文来，就只为见我一面的乐趣；因为不客气地说，他离开马斯格罗夫家那场庄园聚会走得那样突然，总得有个缘故。
+顺便说一句，「沏茶」向来是我们之间的一句口头禅，因为当年我把人家最初形容亚历山大·蒲柏（Alexander Pope）的那句话用在了他身上——说他「连沏一壶茶也非要密谋一场不可」。而这一回，查特里斯说的兴许倒是实话，他到费尔黑文来，就只为见我一面的乐趣；因为不客气地说，他离开马斯格罗夫家那场庄园聚会走得那样突然，总得有个缘故。
 
 ===Original===
 “You are very well rid of the Hardresses,” he adjudged. “Did I tell you of the male one’s exhibition of jealousy last year! I can assure you that the fellow now entertains for me precisely the same affection I have always borne toward cold lamb. It is the real tragedy of my life that Anne is ethically incapable of letting a week pass without partaking of a leg of mutton. She is not particularly fond of it, and indeed I never encountered anybody who was; she has simply been reared with the notion that ‘people’ always have mutton once a week. What, have you never noticed that with ‘people,’ to eat mutton once a week is a sort of guarantee of respectability? I do not refer to chops of course, which are not wholly inconsistent with depravity. But the ability to eat mutton in its roasted form, by some odd law of nature, connotes the habit of paying your pew-rent regularly and of changing your flannels on the proper date. However, I was telling you about Jasper Hardress—” And Charteris repeated the story of their imbroglio in such a fashion that it sounded farcical.
 
 ===Chinese===
-「你把哈德雷斯夫妇甩脱了，甩得大妙，」他断言道。「那家子男性那一位醋劲大发作，去年那一出，我同你讲过没有！我可以向你担保，那家伙如今待我的那份感情，同一我一向待冷羊肉的感情丝毫不差。我此生真正的悲剧在于：安妮在道义上做不到让一个星期过去而不吃一顿羊腿。她并不是特别爱吃羊腿，说实话，爱吃这东西的人我生平一个也没遇到过；她只不过是从小被人灌输了这么个观念：『人家』每星期总要吃一回羊肉。怎么，你从没留意过么——在『人家』那里，一星期吃一回羊肉，简直是体面的一种保票？我当然不是说羊排，羊排同堕落败德并非全然不能相容。可是有本事把羊肉以烘烤之形吃下去，依自然界某条古怪的法则，便意味着按时缴纳教堂座租、按节气如日更换法兰纶内衣的习惯。不过，我方才是要给你讲贾斯珀·哈德雷斯——」于是查特里斯把他们那场纠葛又讲了一遍，讲得像一出闹剧。
+「你把哈德雷斯夫妇甩脱了，甩得大妙，」他断言道。「那家子男性那一位醋劲大发作，去年那一出，我同你讲过没有！我可以向你担保，那家伙如今待我的那份感情，同我一向待冷羊肉的感情丝毫不差。我此生真正的悲剧在于：安妮在道义上做不到让一个星期过去而不吃一顿羊腿。她并不是特别爱吃羊腿，说实话，爱吃这东西的人我生平一个也没遇到过；她只不过是从小被人灌输了这么个观念：『人家』每星期总要吃一回羊肉。怎么，你从没留意过么——在『人家』那里，一星期吃一回羊肉，简直是体面的一种保票？我当然不是说羊排，羊排同堕落败德并非全然不能相容。可是有本事把羊肉以烘烤之形吃下去，依自然界某条古怪的法则，便意味着按时缴纳教堂座租、按节气如日更换法兰纶内衣的习惯。不过，我方才是要给你讲贾斯珀·哈德雷斯——」于是查特里斯把他们那场纠葛又讲了一遍，讲得像一出闹剧。
 
 ===Original===
 “But, after all, John, you *did* make love to her.”

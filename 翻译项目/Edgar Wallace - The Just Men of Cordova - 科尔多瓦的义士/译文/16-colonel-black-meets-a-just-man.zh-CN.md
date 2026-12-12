@@ -35,9 +35,10 @@ He turned out an old pocketbook and frowned when he saw its contents. It was a w
 It was dark before he had finished his preparations, but he made no attempt to light the room. His dress-suit was laid out in an adjoining room, his trunks stood packed.
 
 ===Chinese===
+
 一位对布莱克极有用的格登巡佐，突然被调到边远的分区去了，谁也不知道为什么。同他一起从熟识的巡段上消失的，还有一个有人见过同内阁大臣共进晚餐的年轻警员。
 很明显，这是叫人心神不宁的因由——然而奇怪的是，布莱克上校反倒兴冲冲的；只是他的兴冲冲里带着一股狠劲。他忙着销毁手边留存的文件——为数倒也不多。
-他翻出一本旧皮夹，看清里面的东西，皱起了眉。那是一张巴黎到马德里的卧铺车票，票面上的名字是埃斯利博士——一个疯狂的疏失，他说不定会惹出大祸。他把这张惹祸的纸烧掉，把纸灰捻碎，才扔进壁炉。
+他翻出一本旧皮夹，看清里面的东西，皱起了眉。那是一张巴黎到马德里的卧铺车票，票面上的名字是埃斯利博士——他暗自想，这是一个疯狂的疏失，说不定会惹出大祸。他把这张惹祸的纸烧掉，把纸灰捻碎，才扔进壁炉。
 一切准备停当时天已黑透，他却不打算点灯。他的晚礼服放在隔壁房间里，衣箱都已收拾停当。
 
 ===Original===
@@ -192,10 +193,11 @@ Sandford pouted thoughtfully.
 Colonel Black did not pursue the subject, nor did he encourage the other to go any further. He needed opportunity. For a time he had to sit patiently, joining in, with such scraps of speech as he could muster, the conversation that rippled about him.
 
 ===Chinese===
+
 「从某个角度讲，」长者打趣道，「你是个了不起的家伙。你要是肯通融一点，还会更成功。」
 「难道你还不算我成功？」
 桑德福德若有所思地噘起嘴。
-「算也不算。」他说。「你算不得全然成功。你瞧，你把你自己所谓的那种成功，来得太容易了。」
+「算也不算。」他说。「你算不得全然成功。你瞧，你赢得自己所谓的那种成功，来得太容易了。」
 布莱克上校没有接这个话头，也不想让对方再往下说。他需要的是时机。一时间，他只好耐着性子坐着，捡起只言片语，应付着身边流过的谈笑。
 
 ===Original===

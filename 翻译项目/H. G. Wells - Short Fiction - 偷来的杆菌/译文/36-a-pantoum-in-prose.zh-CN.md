@@ -214,7 +214,7 @@ Mr. Maydig started violently at the change, and stood looking from the thaumatur
 ===Chinese===
 烟草罐照令而行。
 
-这一变，梅迪格先生猛地一惊，站在那儿，目光从这位行奇迹者移到那碗花上。他一言不发。过了一会儿，他大着胆子俯身越过桌面去闻那紫罗兰——是现摘的，极品种。然后他又盯着福瑟林吉先生。
+这一变，梅迪格先生猛地一惊，站在那儿，目光从这位行奇迹者移到那碗花上。他一言不发。过了一会儿，他大着胆子俯身越过桌面去闻那紫罗兰——是现摘的，极上品。然后他又盯着福瑟林吉先生。
 
 ===Original===
 “How did you do that?” he asked.
@@ -258,7 +258,7 @@ Mr. Maydig had followed all these later changes in a sort of ejaculatory silence
 
 转眼之间，一只蓝色的鸽子已在屋里扑腾，每回朝梅迪格先生飞近，都逼得他连忙低头。"停下，好不好？"福瑟林吉先生说；那鸽子便一动不动地悬在了空中。"我还能把它变回一碗花。"他说着，把鸽子放回桌上，又施展了那桩奇迹。"您过一会儿怕就要抽烟斗了。"他说着，把烟草罐又变还原。
 
-这接连几番变化，梅迪格先生是连声惊叹也不发出的沉默看下来的。他盯着福瑟林吉先生，极小心地拿起烟草罐，端详了一番，又放回桌上。"这个！"是他感情的唯一表露。
+这接连几番变化，梅迪格先生是以一种欲言又止、惊叹无声的沉默看下来的。他盯着福瑟林吉先生，极小心地拿起烟草罐，端详了一番，又放回桌上。"这个！"是他感情的唯一表露。
 
 ===Original===
 “Now, after that it’s easier to explain what I came about,” said Mr. Fotheringay; and proceeded to a lengthy and involved narrative of his strange experiences, beginning with the affair of the lamp in the Long Dragon and complicated by persistent allusions to Winch. As he went on, the transient pride Mr. Maydig’s consternation had caused passed away; he became the very ordinary Mr. Fotheringay of everyday intercourse again. Mr. Maydig listened intently, the tobacco-jar in his hand, and his bearing changed also with the course of the narrative. Presently, while Mr. Fotheringay was dealing with the miracle of the third egg, the minister interrupted with a fluttering, extended hand.

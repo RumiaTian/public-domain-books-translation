@@ -129,14 +129,12 @@ Next morning the report came from Holland, together with Miss Duke’s letter. T
 > “The suitcase was found to contain articles of toilet and clothing suitable for an absence of three or four days, but nothing to throw any further light on the tragedy. We are sending it to you for transmission to Miss Duke, to whom presumably it belongs.”
 
 ===Chinese===
-次日早晨，报告从荷兰（Holland）寄到，杜克小姐的信也随之而来。前者是一份长文，把惨剧的细节交代得十分周详。其中要点如下：
-
 > 「今日 7 点 21 分，接荷兰角哈里奇航线码头办事处电话，称有一名乘客在渡海途中失踪，情形指向自杀。已派范比恩探长（Inspector Van Bien）前往查究，其所获情报如下：
-> 「泊码头前片刻，侍者们照例逐间特等舱（stateroom）唤请乘客起身。左舷 N 号舱——一间单人铺位的舱房——无人应门，当值侍者约翰·威尔逊（John Wilson）第二次叩门后，推门张望。舱内空无一人，却留有住过人的痕迹：床上有人躺过，虽并未睡过；一只大手提箱搁在地板上，男人的种种盥洗什物散置各处。侍者记得那位旅客是位白发老先生，心想他许是在甲板上，便走了过去。约莫半小时后他又去看，情形依旧。到船靠稳之前他一直不得空，待乘客们纷纷下船，他再回那间特等舱，所见仍是一般无二。他渐渐着慌，便把这事报了男侍领班（chief steward）。领班随威尔逊同到 N 号舱，两人搜检一番，在盥洗池上方小木架的玻璃杯后头，发现支着半张纸和一个信封。前者上的字样是：
-> 「那封信写明寄『伦敦汉普斯特德雪松居，杜克小姐』收。便条与信现一并随函附上。
-> 「本航线船票按如下办法办理：旅客离船登岸时不加查验，否则在舷梯口势必耽搁过久。旅客上船后到男侍领班办事处缴验船票——或收回、或打孔——领取铺位号和一张登岸票（landing ticket）。登岸票在旅客下船时收回，以此核验人人皆已付过船资。当日共发出登岸票 187 张，只收回 186 张，可见有一名在哈里奇上船的旅客，未在荷兰角下船。
-> 「全船搜检一无所获，夜间也无人见过他走过通道或出现在甲板上。男侍领班记起他领取铺位时的情形——那铺位是预先订下的——并记得当时就留意到，这位老先生神思恍惚，似有一股强自压住的激动。
-> 「手提箱内装有盥洗用具和衣物，合乎出门三四天的用度，此外再无可资进一步查明此案之物。现将其寄上，请转交杜克小姐——此物想必本属她名下。」
+> 泊码头前片刻，侍者们照例逐间特等舱（stateroom）唤请乘客起身。左舷 N 号舱——一间单人铺位的舱房——无人应门，当值侍者约翰·威尔逊（John Wilson）第二次叩门后，推门张望。舱内空无一人，却留有住过人的痕迹：床上有人躺过，虽并未睡过；一只大手提箱搁在地板上，男人的种种盥洗什物散置各处。侍者记得那位旅客是位白发老先生，心想他许是在甲板上，便走了过去。约莫半小时后他又去看，情形依旧。到船靠稳之前他一直不得空，待乘客们纷纷下船，他再回那间特等舱，所见仍是一般无二。他渐渐着慌，便把这事报了男侍领班（chief steward）。领班随威尔逊同到 N 号舱，两人搜检一番，在盥洗池上方小木架的玻璃杯后头，发现支着半张纸和一个信封。前者上的字样是：
+> 那封信写明寄『伦敦汉普斯特德雪松居，杜克小姐』收。便条与信现一并随函附上。
+> 本航线船票按如下办法办理：旅客离船登岸时不加查验，否则在舷梯口势必耽搁过久。旅客上船后到男侍领班办事处缴验船票——或收回、或打孔——领取铺位号和一张登岸票（landing ticket）。登岸票在旅客下船时收回，以此核验人人皆已付过船资。当日共发出登岸票 187 张，只收回 186 张，可见有一名在哈里奇上船的旅客，未在荷兰角下船。
+> 全船搜检一无所获，夜间也无人见过他走过通道或出现在甲板上。男侍领班记起他领取铺位时的情形——那铺位是预先订下的——并记得当时就留意到，这位老先生神思恍惚，似有一股强自压住的激动。
+> 手提箱内装有盥洗用具和衣物，合乎出门三四天的用度，此外再无可资进一步查明此案之物。现将其寄上，请转交杜克小姐——此物想必本属她名下。」
 
 ===Original===
 When Inspector French had read the report he turned his attention to the letter. The envelope was square and of good quality paper, and the address was in Mr. Duke’s handwriting. French sat turning it over. He wondered. ... He would rather not, but on second thoughts he believed he ought. ... There might be something that would give him a hint. ...
@@ -156,9 +154,9 @@ He took a Gillette razor blade from his drawer, and inserting it beneath the gum
 
 ===Chinese===
 > 「我最亲爱的西尔维娅：
-> 「你收到这封信时，已经知道我要做什么了。亲爱的，我不想为自己辩白；按说我该拿出勇气，抗争到底。可横在我眼前的破产与羞辱，我实在受不了。其实早在遭劫之前，生意就已不甚顺手。你是知道的，那场战争对我这一行的打击，比谁都狠。如今就算保险公司肯赔，我也脱不了身，还得欠下好几千的债。西尔维娅，别把我看得太不堪，可我实在没法面对。地位、朋友、家宅，一切都将失去——又是在我这个年纪。我实在受不了。
-> 「而最要紧的是，我不忍拖你一同下水。如今你可从这重累中解脱了。你母亲的遗孀产（jointure）动不得，那是她的——也是你的。她的各项开销由你照料付清，余下的便归你。宅子自然保不住，可你度日的钱是够的。你会嫁人，我盼着就在早晚之间。记住，把你早日嫁给意中人，是我最后的心愿、最后的嘱托。我们父女虽说未必事事投契，你对我始终是个好女儿。
-> 「亲爱的西尔维娅，尽量别把这事太放在心上。我去面对那个未来——倘若当真有——心中并无惶惑。我走的这条路也许是懦夫的路，却是对我们所有人都最省事、最好的路。
+> 你收到这封信时，已经知道我要做什么了。亲爱的，我不想为自己辩白；按说我该拿出勇气，抗争到底。可横在我眼前的破产与羞辱，我实在受不了。其实早在遭劫之前，生意就已不甚顺手。你是知道的，那场战争对我这一行的打击，比谁都狠。如今就算保险公司肯赔，我也脱不了身，还得欠下好几千的债。西尔维娅，别把我看得太不堪，可我实在没法面对。地位、朋友、家宅，一切都将失去——又是在我这个年纪。我实在受不了。
+> 而最要紧的是，我不忍拖你一同下水。如今你可从这重累中解脱了。你母亲的遗孀产（jointure）动不得，那是她的——也是你的。她的各项开销由你照料付清，余下的便归你。宅子自然保不住，可你度日的钱是够的。你会嫁人，我盼着就在早晚之间。记住，把你早日嫁给意中人，是我最后的心愿、最后的嘱托。我们父女虽说未必事事投契，你对我始终是个好女儿。
+> 亲爱的西尔维娅，尽量别把这事太放在心上。我去面对那个未来——倘若当真有——心中并无惶惑。我走的这条路也许是懦夫的路，却是对我们所有人都最省事、最好的路。
 
 ===Original===
 > “Goodbye, my dearest girl, and if there be a God, may He bless you.
@@ -170,9 +168,9 @@ Inspector French had a slight feeling of shame as he refolded this unhappy epist
 Miss Duke and Harrington were anxiously awaiting him, and he handed the former both the report and the letter, saying he would wait if she cared to read them in another room. She remained calm and collected, but the pallor of her face and dark rings beneath her eyes indicated the tension under which she was labouring. She withdrew with a word of apology, Harrington accompanying her, and French sat thinking, wondering if a direct question, unexpectedly sprung upon them, might surprise one or other into some unguarded admission which would give him a hint of the secret which he believed they held.
 
 ===Chinese===
-> 「再见了，我最亲爱的孩子，倘若世上当有上帝，愿他赐福于你。
-> 「你挚爱的父亲
-> 「R.A.杜克」
+> 再见了，我最亲爱的孩子，倘若世上当有上帝，愿他赐福于你。
+> 你挚爱的父亲
+> R·A·杜克」
 
 弗伦奇探长重新折好这封不幸的信，心里微微有些惭愧，手上麻利地、机械地给信封封盖重新上胶粘牢。信里竟没有一点于他有用的消息，他好生失望，叹了口气，动身把消息送往汉普斯特德。
 

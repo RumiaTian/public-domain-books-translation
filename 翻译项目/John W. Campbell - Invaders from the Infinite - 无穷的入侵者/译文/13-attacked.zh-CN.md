@@ -8,11 +8,12 @@ They must do their best to protect that city. Arcot turned the ship and called h
 Two of the ships darted toward him simultaneously, flashing out molecular rays. The rays glanced off of Arcot’s screen already in place, but the tubes were showing almost at once that this could not be sustained. It was evident that the swiftly approaching ships would soon break down the shields. Arcot turned the ship and drove to one side. His eyes went dead.
 
 ===Chinese===
+
 老水手号微微一震，轻盈地从那座城市旁停泊的位置上浮起。此刻，地平线之外已经望得见一支塞特人的舰队——七艘飞船，正以骇人的速度逼近。
 
 他们必须竭尽全力保护那座城市。阿科特调转船头，把这个决定告知了莫里。就在这时，一艘塞特飞船猛然剧烈偏转，直坠而下——引力射线已经发动。那艘船撞上海王星的岩石，一头扎了进去，半截埋进岩体，停住了。停住了——又倒退着挣了出来！无比强韧的雷卢克斯与卢克斯扛住了这一撞，那些奇异而非人般强悍的家伙也毫发无伤！
 
-两艘飞船同时朝他疾冲而来，射出分子射线。射线在阿科特早已张开的射线护盾上偏折滑开，但功率管几乎立刻就显示，这样的防御撑不下去了。显而易见，疾扑而来的飞船很快就会击穿护盾。阿科特调转船头，向一侧驶开。他的观测眼骤然熄灭。
+两艘飞船同时朝他疾冲而来，射出分子射线。射线在阿科特早已张开的射线屏障上偏折滑开，但功率管几乎立刻就显示，这样的防御撑不下去了。显而易见，疾扑而来的飞船很快就会击穿护盾。阿科特调转船头，向一侧驶开。他的观测眼骤然熄灭。
 
 ===Original===
 He cut into artificial space, waited ten seconds, then cut back. The scene before him changed. It seemed a different world. The light was very dim, so dim he could scarcely see the images on the view plate. They were so deep a red that they were very near to black. Even Sirius, the flaming blue-white star was red. The darting Thessian ships were moving quite slowly now, moving at a speed that was easy to follow. Their rays, before ionizing the air brilliantly red, were now dark. The instruments showed that the screen was no longer encountering serious loading, and, further, the load was coming in at a frequency harmlessly far down the radio spectrum!
@@ -42,9 +43,10 @@ The remaining Thessians seemed to get the idea simultaneously, and started for A
 There was a terrific shock that hurled the ship violently to one side, threw the men about inside the ship. Simultaneously the lights blinked out.
 
 ===Chinese===
+
 “时间，老兄，是时间！我们正处在一个超前的时间平面（advanced time plane）上，活得比他们快，燃料原子的耗损比他们快，我们的一秒钟也更短。在我们地球时间的一秒钟里，发电机做出的功与往常一样多，可换算到先前所处时间的一秒钟里，它们做出的功就要多出许许多多倍！我们此刻就在超前时间场（advanced time field）的作用之下。”
 
-韦德全明白了。那红光——本是无异样的光，只是透过一双一切感知都极度加速的眼睛，才成了这般模样。变化，昏暗——暗，是因为在他们的一秒钟里，抵达他们的能量少了。而后来那片蓝光，则是在他们探入天狼星的X射线频段时到来的——X射线被看成了寻常的光。大气对它的屏蔽极重，可观测眼巨大的放大倍率补足了这一点。
+韦德全明白了。那红光——本是无异样的光，只是透过一双一切感知都极度加速的眼睛，才成了这般模样。变化，昏暗——暗，是因为在他们的一秒钟里，抵达他们的能量少了。而后来那片蓝光，则是在他们探入天狼星的 X 射线频段时到来的——X射线被看成了寻常的光。大气对它的屏蔽极重，可观测眼巨大的放大倍率补足了这一点。
 
 其余的塞特人似乎同时悟出了其中道理，随即进入阿科特所处的时间场，朝他扑来。那艘塞特飞船看上去简直是在向他跃扑。蓦地，速度以难以想象的程度激增。与此同时，阿科特那早已伸向空间控制装置开关的手恰好到位，一推到底，将飞船抛进了人造空间。最后一线微光骤然熄灭——塞特飞船的船首已在老水手号身侧赫然逼近。
 

@@ -530,7 +530,7 @@ Quelled by her eye, Bailey removed himself. His father remained standing. Ruth, 
 
 「这跟这事有什么相干？」
 
-「关系大着呢。你没读过我的《*择偶原理*》？」
+「关系大着呢。你没读过我的《择偶原理》？」
 
 ===Original===
 

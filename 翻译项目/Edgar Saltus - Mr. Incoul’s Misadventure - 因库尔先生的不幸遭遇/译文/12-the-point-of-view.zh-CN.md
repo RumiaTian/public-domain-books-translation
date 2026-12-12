@@ -20,10 +20,10 @@ At a florist’s in the street below he found an orchid with which he decked his
 Mr. Clarence May, more familiarly known as Clara, was a pigeon-shooter who for some years past had been promenading the side scenes of continental life. He was well known in the penal colonies of the Riviera, and hand-in-glove with some of the most distinguished *rastaquouères*, yet did he happen in a proscenium it was by accident. In appearance he was not beautiful: he was a meagre little man, possessed of vague features and an allowance of sandy hair so undetermined that few were able to remember whether or not he wore any on his face. When he spoke it was with a slight stutter, a trick of speech which he declared he had inherited from his wet-nurse.
 
 ===Chinese===
-可下午沉入暮色，消息还是没有来。随着时辰流转，他的不安反倒淡了。「呸！」他末了自言自语，「冬天里我把所有的上午都献给了皮浪（Pyrrho）和埃奈西德穆（Aenesidemus），六个月后的今天，倒为些个未然之事犯了一整天的愁。」
-他厌弃着自己，疲倦地叹了口气，从冥想了大半天的沙发上起身，走到窗前。对面的赌场已经亮了灯。「他们今晚会在那儿，」他想，「我是自讨没趣犯傻。玛伊达若没写，便是因为没什么可写的。晚饭后我去找他们，一切照旧。」他脱下日间装束，换上晚礼服。他系白领结时心如止水，精确得像几何作图；为了固定领结，他把一枚银别针穿过领子，脖颈上连个针眼都没扎着。他通身熨帖。对打击的惧怕过去了。皮浪、埃奈西德穆、整个不动心派的大军蓦地涌来，把他从莫测的罗网里救了出去。
+可下午沉入暮色，消息还是没有来。随着时辰流转，他的不安反倒淡了。“呸！”他末了自言自语，“冬天里我把所有的上午都献给了皮浪（Pyrrho）和埃奈西德穆（Aenesidemus），六个月后的今天，倒为些个未然之事犯了一整天的愁。”
+他厌弃着自己，疲倦地叹了口气，从冥想了大半天的沙发上起身，走到窗前。对面的赌场已经亮了灯。“他们今晚会在那儿，”他想，“我是自讨没趣犯傻。玛伊达若没写，便是因为没什么可写的。晚饭后我去找他们，一切照旧。”他脱下日间装束，换上晚礼服。他系白领结时心如止水，精确得像几何作图；为了固定领结，他把一枚银别针穿过领子，脖颈上连个针眼都没扎着。他通身熨帖。对打击的惧怕过去了。皮浪、埃奈西德穆、整个不动心派的大军蓦地涌来，把他从莫测的罗网里救了出去。
 在楼下街上一家花店，他寻着一朵兰花簪上纽孔，然后去寻晚饭，信步进了埃尔德（Helder’s）——大街上一家餐馆，比大饭店略高一线。馆子里挤挤挨挨，竟像没有一张空桌。他迟疑了一下，正要换地方，忽见园子深处有人朝他打手势。起初他认不出是谁，直到用上单片眼镜，才认出一位巴尔的摩同乡，克拉伦斯·梅先生（Mr. Clarence May）——早年他同此人的交情，近乎亲密。
-克拉伦斯·梅先生，俗呼克拉拉（Clara）的，是个打泥鸽子的好手，几年来一直逡巡于欧陆生活的侧幕边。在里维埃拉的几处「苦役营」里他很有名气，同几个最显赫的 *rastaquouères*（暴发的外国阔佬）勾肩搭背；只是他偶尔露到台前，那纯属偶然。论仪表他不美：瘦小个人，五官含糊，一头沙色头发稀薄得没个准数，以致很少有人记得他脸上究竟有没有。他说起话来微微结巴，这一口吃的，照他自己的说法，是从奶妈那里继承来的。
+克拉伦斯·梅先生，俗呼克拉拉（Clara）的，是个打泥鸽子的好手，几年来一直逡巡于欧陆生活的侧幕边。在里维埃拉的几处“苦役营”里他很有名气，同几个最显赫的 *rastaquouères*（暴发的外国阔佬）勾肩搭背；只是他偶尔露到台前，那纯属偶然。论仪表他不美：瘦小个人，五官含糊，一头沙色头发稀薄得没个准数，以致很少有人记得他脸上究竟有没有。他说起话来微微结巴，这口吃的毛病，照他自己的说法，是从奶妈那里继承来的。
 
 
 ===Original===
@@ -33,9 +33,9 @@ He rose from his seat, and hurrying forward, greeted Lenox as though he had seen
 Lenox nodded, as who should say, had I ordered it myself it could not be more to my taste, and thus encouraged, May offered him a glass of Amer Picon, a beverage that smells like an orange and looks like ink.
 
 ===Chinese===
-他从座位上起身，抢步上前招呼伦诺克斯，仿佛上礼拜才见过面。他绝非理想主义者，待时间却像待一个最虚幻的乌有，也从不用「后来怎么样了」「去了哪儿」之类的问题轰炸任何人。
-「我刚点了晚饭，」他用他那逗人的结巴说，「你务必同我分享。」而伦诺克斯名下连一条成见都没有，这邀请发得多爽快，他接受得就有多爽快。
-「说不好，」落座后梅接着说——「说不好你合不合口味——我点得很少。没有汤，天太热，你说是不是？没有牡蛎，没有货；都出门做客去了，那人说；鱼我拿甜瓜顶了；海边的鱼从来不灵；然后是白松露，配素汁，一份夏多布里昂牛排（chateaubriand），沙拉，一小角奶酪——*voilà*！你看行么？」
+他从座位上起身，抢步上前招呼伦诺克斯，仿佛上礼拜才见过面。他绝非理想主义者，待时间却像待一个最虚幻的乌有，也从不用“后来怎么样了”“去了哪儿”之类的问题轰炸任何人。
+“我刚点了晚饭，”他用他那逗人的结巴说，“你务必同我分享。”而伦诺克斯名下连一条成见都没有，这邀请发得多爽快，他接受得就有多爽快。
+“说不好，”落座后梅接着说——“说不好你合不合口味——我点得很少。没有汤，天太热，你说是不是？没有牡蛎，没有货；都出门做客去了，那人说；鱼我拿甜瓜顶了；海边的鱼从来不灵；然后是白松露，配素汁，一份夏多布里昂牛排（chateaubriand），沙拉，一小角奶酪——*voilà*！你看行么？”
 伦诺克斯点点头，那意思是：就算我自己点，也点不出更合口味的了。受了这番鼓励，梅敬他一杯阿美尔皮康酒（Amer Picon）——一种闻着像橙子、看着像墨水的饮料。
 
 
@@ -47,9 +47,9 @@ The dinner passed off pleasantly enough. The white truffles were excellent, and 
 
 ===Chinese===
 晚饭吃得相当惬意。白松露极好，夏多布里昂牛排火候正好。唯一可挑剔的是布里（Brie）奶酪，梅似乎觉得它流得不够透。
-「对了，」咖啡端上来时他终于说，「你知道米蕾特在这儿么？」
-「米蕾特？米蕾特是谁？」
-「嗐，老天！亲爱的伙计，米蕾特就是米蕾特；那独一无二的、可爱的、神一样的米蕾特。你总不至于说从没听说过她吧！」
+“对了，”咖啡端上来时他终于说，“你知道米蕾特在这儿么？”
+“米蕾特？米蕾特是谁？”
+“嗐，老天！亲爱的伙计，米蕾特就是米蕾特；那独一无二的、可爱的、神一样的米蕾特。你总不至于说从没听说过她吧！”
 
 
 ===Original===
@@ -59,10 +59,10 @@ Lenox smiled. “Why should I? I am not interested in the community. It might be
 “After such an explanation I shall have to. But if you care to learn by word of mouth that which you decline to read in print, Mirette is *premier sujet*.”
 
 ===Chinese===
-「还真是，不过也许她有幸听说过我。」
-「我的老天，伙计！你不看报么？」
-伦诺克斯笑了。「为什么要看？我对社会没有兴趣。它就是害了干腐病、象皮病、波兰纠结发（plica polonica），也不干我事。再说，报上什么也没有：英国报纸全是广告和干燥无味，法国报纸轻佻而猥亵。轻佻也罢，猥亵也罢，我一概不嫌；两样各有各的用处，正如花有花的、粪坑有粪坑的；可我不愿它们随早餐端上来。我想，一个人一年若读一次全年摘要，十分钟里便能消化一年里所有值得知道的事；更要紧的是，他名下还净赚两百个钟头，两百个钟头用得其所，足够把一门外语学到能优雅地用它调情。不，我难得看报，所以米蕾特的事，恕我无知。」
-「这样的解释之下，我只好原谅你。不过你既不肯读白纸黑字，若愿意听口传：米蕾特是头牌（*premier sujet*）。」
+“还真是，不过也许她有幸听说过我。”
+“我的老天，伙计！你不看报么？”
+伦诺克斯笑了。“为什么要看？我对社会没有兴趣。它就是害了干腐病、象皮病、波兰纠结发（plica polonica），也不干我事。再说，报上什么也没有：英国报纸全是广告和干燥无味，法国报纸轻佻而猥亵。轻佻也罢，猥亵也罢，我一概不嫌；两样各有各的用处，正如花有花的、粪坑有粪坑的；可我不愿它们随早餐端上来。我想，一个人一年若读一次全年摘要，十分钟里便能消化一年里所有值得知道的事；更要紧的是，他名下还净赚两百个钟头，两百个钟头用得其所，足够把一门外语学到能优雅地用它调情。不，我难得看报，所以米蕾特的事，恕我无知。”
+“这样的解释之下，我只好原谅你。不过你既不肯读白纸黑字，若愿意听口传：米蕾特是头牌（*premier sujet*）。”
 
 
 ===Original===
@@ -72,10 +72,10 @@ Lenox smiled. “Why should I? I am not interested in the community. It might be
 “And to everyone’s who has seen her.”
 
 ===Chinese===
-「你是说，芭蕾里。」
-「对，芭蕾里；而且打死我也想不出一台没有她的芭蕾。」
-「她准是钻进你脑袋里去了。」
-「钻进每一个见过她的人的脑袋里。」
+“你是说，芭蕾里。”
+“对，芭蕾里；而且打死我也想不出一台没有她的芭蕾。”
+“她准是钻进你脑袋里去了。”
+“钻进每一个见过她的人的脑袋里。”
 
 
 ===Original===
@@ -85,10 +85,10 @@ Lenox smiled. “Why should I? I am not interested in the community. It might be
 “As you like.” May drew out his watch. “It’s after nine,” he added, “if we are going to the Casino we had better be t-toddling.”
 
 ===Chinese===
-「你说她在这儿？」
-「对，她今晚在赌场；你一句话，我就给你引见。」
-「我可以看她一眼，不过我估摸我另有要忙的。」
-「随你。」梅掏出怀表。「过九点了，」他补一句，「要去赌场，咱们最、最好这就开拔。」
+“你说她在这儿？”
+“对，她今晚在赌场；你一句话，我就给你引见。”
+“我可以看她一眼，不过我估摸我另有要忙的。”
+“随你。”梅掏出怀表。“过九点了，”他补一句，“要去赌场，咱们最、最好这就开拔。”
 
 
 ===Original===
@@ -99,9 +99,9 @@ On the way there May entered a tobacconist’s, and Lenox waited for him without
 
 ===Chinese===
 半路梅进了一家烟店，伦诺克斯在外头等他。他在道边闲站着，布莱登堡从邻近的拐角转了出来。
-「哎呀，」后者嚷道，「你没去送咱们的朋友。」
-「什么朋友？」
-「自然是因库尔夫妇；他们走了，你不知道？」
+“哎呀，”后者嚷道，“你没去送咱们的朋友。”
+“什么朋友？”
+“自然是因库尔夫妇；他们走了，你不知道？”
 
 
 ===Original===
@@ -111,10 +111,10 @@ Mr. Blydenburg rambled on, but Lenox no longer listened. It was for this then t
 “And you say they expected me?” he asked at last.
 
 ===Chinese===
-伦诺克斯木然看着他。「走了。」他喃喃重复。
-「走了，他们总该给你捎了话。因库尔像是还等着你。他们上巴黎去了。我要是早知道——」
+伦诺克斯木然看着他。“走了。”他喃喃重复。
+“走了，他们总该给你捎了话。因库尔像是还等着你。他们上巴黎去了。我要是早知道——”
 布莱登堡先生絮絮地说下去，伦诺克斯却不再听了。原来他为这个犯了一整天的愁。这走得太急，叫他纳闷；可他又宽慰自己：若真有什么反常，断逃不过布莱登堡的眼睛。
-「你说他们等着我？」他终于问。
+“你说他们等着我？”他终于问。
 
 
 ===Original===
@@ -124,7 +124,7 @@ While he was speaking May came out from the tobacconist’s.
 As he walked on down the road to the Casino, Mr. Blydenburg looked musingly after him. He would not be a bad match for Milly, he told himself, not a bad match at all; and thinking that perhaps it might be but a question of bringing the two young people together, he presently started off in search of his daughter and led her, lamblike, to the Casino. But once there he felt instinctively that for that evening at least any bringing together of the young people was impossible. Lenox was engaged in an animated conversation with a conspicuously dressed lady, whom, Mr. Blydenburg learned on inquiry, was none other than the notorious Mlle. Mirette, of the Théâtre National de l’Opéra.
 
 ===Chinese===
-「对，像是等着。因库尔给你留了句再见。你到了巴黎去找他们。」
+“对，像是等着。因库尔给你留了句再见。你到了巴黎去找他们。”
 他说话这工夫，梅从烟店里出来了。
-「我会去的。」伦诺克斯说，点头作别，归入他的朋友一边。
+“我会去的。”伦诺克斯说，点头作别，归入他的朋友一边。
 伦诺克斯沿街往赌场去，布莱登堡先生若有所思地目送他。他配米莉倒不坏，他心里说，一点也不坏；转念这没准只消把两个年轻人凑到一处，他便随即动身去找他的女儿，像牵羊羔似的把她牵去赌场。可一到那儿，他本能地觉得，至少那一晚，任何撮合都不可能了。伦诺克斯正同一位衣着惹眼的女士谈得火热；布莱登堡先生一打听，得知她不是别人，正是国家歌剧院（Théâtre National de l’Opéra）那位大名鼎鼎的米蕾特小姐。

@@ -176,15 +176,14 @@ Felice caught Maunie Whitewing’s carnal stare at her man and said to the mulat
 And the dapper escort tried to be obviously unconcerned.
 
 ===Chinese===
-哥几个把姑娘们留给时装话题，小走了一开。比利·比亚斯打光棍打到老，巴不得地应了邀。他就爱说赤裸裸的男人话，那玩意儿生得连菲莉斯的耳朵都受不住。出门的时候，莫妮·怀特温（她是见过世面的女人，跟丈夫、不跟丈夫，出过好几回国）冲杰克大胆地盯了一眼，嫣然一笑，对马尔伯里夫人说：「Quel beau garçon ! J’aimerais beaucoup faire l’amour avec lui.」（多俊的小伙子！我真想跟他云雨一番。）
+
+哥几个把姑娘们留给时装话题，小走了一开。比利·比亚斯打光棍打到老，巴不得地应了邀。他就爱说赤裸裸的男人话，那玩意儿生得连菲莉斯的耳朵都受不住。出门的时候，莫妮·怀特温（她是见过世面的女人，跟丈夫、不跟丈夫，出过好几回国）冲杰克大胆地盯了一眼，嫣然一笑，对马尔伯里夫人说：「多俊的小伙子！我真想跟他云雨一番。（*Quel beau garçon! J』aimerais beaucoup faire l』amour avec lui.*）」
 
 「妙极了！」马尔伯里夫人应道，举起长柄眼镜品鉴着杰克。
 
 菲莉斯捉住了莫妮·怀特温投在她男人身上的那道肉欲的目光，对那黑白混血姑娘说：「瞧瞧那个高等骚货！」
 
 那位油头粉面的伴儿呢，极力装出一副满不在乎的样子。
-
----
 
 ===Original===
 At the bar the three pals had finished one round and the barman was in the act of pouring another when a loud scream tore through music and conversation. Jake knew that voice and dashed down the stairs. What he saw held him rooted at the foot of the stairs for a moment. Zeddy had Felice’s wrists in a hard grip and she was trying to wrench herself away.
@@ -442,6 +441,7 @@ Zeddy rose like an apparition out of the shadow. Automatically Jake’s hand wen
 “I guess youse right, sweetness. Come on, le’s get our stuff together.”
 
 ===Chinese===
+
 「回见，泽迪，老哥们儿。」泽迪狗熊似的摇摇摆摆走远了，对菲莉斯不置一词，也不看一眼，从此永远走出了杰克的生活。菲莉斯满心欢喜，可自然也有那么一丁点儿酸溜溜。他总该也跟我说声再见的呀，她想。哪怕是末一回，我也会亲他亲的。她拉住杰克的两只手，若有所思地来回摇着：「没事了，爹地，可是——」
 
 「可是什么？」
@@ -453,8 +453,6 @@ Zeddy rose like an apparition out of the shadow. Automatically Jake’s hand wen
 「怕，爹地，可只为你一个人怕。泽迪不会卖你，俺估摸不会。可消息这东西像个跑码头的掮客，甜心，一人嘴里进，一人嘴里出。俺不冒那个险。」
 
 「你说得在理，宝贝。走，咱们收拾东西去。」
-
----
 
 ===Original===
 The two leather cases were set together against the wall. Felice sat upon the bed dangling her feet and humming “Tell me, pa-pa, Ise you’ ma-ma.” Jake, in white shirtsleeves, was arranging in the mirror a pink-yellow-and-blue necktie.
@@ -490,9 +488,10 @@ The same jolly, compact manager was there, grinning a welcome to strange white v
 > Tell me, pa-pa, Ise you’ ma-ma.﻿…
 
 ===Chinese===
+
 她打床上蹦下来，扭着爵士步转了个圈儿。
 
-「哎哟，俺差点儿把这些宝贝白送给房东太太啦！」她打床上拢起一床粉红的床罩，边上镶着花边，还有同一花式的枕头套（都是她自家的针线），当初正是拿它们换下了公寓那种平平塌塌的账房白。她细细叠好，塞进杰克早给她撑开口的提包。他套上外套，摸了摸钱包，提起两只提包。
+「哎哟，俺差点儿把这些宝贝白送给房东太太啦！」她打床上拢起一床粉红的床罩，边上镶着花边，还有同一花式的枕头套（都是她自家的针线），当初正是拿它们换下了寄宿公寓那种平平塌塌的白床罩。她细细叠好，塞进杰克早给她撑开口的提包。他套上外套，摸了摸钱包，提起两只提包。
 
 「巴尔的摩」里塞满了眉开眼笑、扭个不停的舞客。好些因为杰克—泽迪那档子事撤出新卡巴莱的寻乐客，也都涌到了这儿。场子里比遭突袭前还亮堂。天花板和四壁用白色和丁香紫的刷墙粉新刷过，新吊灯的光焰更晃眼。
 

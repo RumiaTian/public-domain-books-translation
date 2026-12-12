@@ -38,7 +38,8 @@ Reading this book, I had the vision of a land, heretofore sunk in the mists of m
 ===Original===
 How rare this is will be clear to those who have followed with concern the struggle of the South toward literary expression, and the particular trial of that portion of its folk whose skin is dark. The gifted Negro has been too often thwarted from becoming a poet because his world was forever forcing him to recollect that he was a Negro. The artist must lose such lesser identities in the great well of life. The English poet is not forever protesting and recalling that he is English. It is so natural and easy for him to be English that he can sing as a man. The French novelist is not forever noting: “This is French.” It is so atmospheric for him to be French, that he can devote himself to saying: “This is human.” This is an imperative condition for the creating of deep art. The whole will and mind of the creator must go below the surfaces of race. And this has been an almost impossible condition for the American Negro to achieve, forced every moment of his life into a specific and superficial plane of consciousness.
 ===Chinese===
-这件事有多么难得，凡是怀着牵挂注视过南方走向文学表达的挣扎、注视过它那一部分皮肤黝黑的族人如何经受特殊磨难的人，都一望而知。有天赋的黑人屡屡当不成诗人，因为他的世界永远在逼他记起：他是个黑人。艺术家必须让这类次要的身份，沉没在生命的巨井里。英国诗人不会没完没了地抗议着、念叨着自己是英国人。做英国人于他如此自然、如此轻易，所以他能够作为一个“人”去歌唱。法国小说家不会时时刻刻标注：“这是法国的。”做法国人于他如空气一般自然，他于是能够专心致志地说：“这是人的。”这是创造深沉艺术的一个必备条件。创造者的全部意志与心智，必须潜到种族的表层之下。而对美国黑人来说，这几乎是无法企及的条件——他生命的每一刻，都被硬按在一个特定而浅薄的意识平面上。
+
+这件事有多么难得，凡是怀着牵挂注视过南方走向文学表达的挣扎、注视过它那一部分皮肤黝黑的族人如何经受特殊磨难的人，都一望而知。有天赋的黑人屡屡当不成诗人，因为他的世界永远在逼他记起：他是个黑人。艺术家必须让这类次要的身份，沉没在生命的巨井里。英国诗人不会没完没了地抗议着、念叨着自己是英国人。做英国人于他如此自然、如此轻易，所以他能够作为一个「人」去歌唱。法国小说家不会时时刻刻标注：「这是法国的。」做法国人于他如空气一般自然，他于是能够专心致志地说：「这是人的。」这是创造深沉艺术的一个必备条件。创造者的全部意志与心智，必须潜到种族的表层之下。而对美国黑人来说，这几乎是无法企及的条件——他生命的每一刻，都被硬按在一个特定而浅薄的意识平面上。
 
 ===Original===
 The first negative significance of *Cane* is that this so natural and restrictive state of mind is completely lacking. For Toomer, the Southland is not a problem to be solved; it is a field of loveliness to be sung: the Georgia Negro is not a downtrodden soul to be uplifted; he is material for gorgeous painting: the segregated self-conscious brown belt of Washington is not a topic to be discussed and exposed; it is a subject of beauty and of drama, worthy of creation in literary form.
@@ -48,7 +49,8 @@ The first negative significance of *Cane* is that this so natural and restrictiv
 ===Original===
 It seems to me, therefore, that this is a first book in more ways than one. It is a harbinger of the South’s literary maturity: of its emergence from the obsession put upon its minds by the unending racial crisis﻿—an obsession from which writers have made their indirect escape through sentimentalism, exoticism, polemic, “problem” fiction, and moral melodrama. It marks the dawn of direct and unafraid creation. And, as the initial work of a man of twenty-seven, it is the harbinger of a literary force of whose incalculable future I believe no reader of this book will be in doubt.
 ===Chinese===
-因此在我看来，这不只在一个意义上是“第一本书”。它是南方文学成熟的前兆：是南方的心智终于走出种族危机那无休止的煎逼、摆脱其所加执念的标志——从前，作家们只能靠感伤主义、猎奇笔法、论战、“问题”小说和道德情节剧，从这执念中间接地脱身。它标志着直接的、无所畏惧的创造的黎明。而作为一位二十七岁的人的开山之作，它预示着一股文学力量的到来；我相信，凡是读过这本书的人，都不会怀疑这力量不可限量的将来。
+
+因此在我看来，这不只在一个意义上是「第一本书」。它是南方文学成熟的前兆：是南方的心智终于走出种族危机那无休止的煎逼、摆脱其所加执念的标志——从前，作家们只能靠感伤主义、猎奇笔法、论战、「问题」小说和道德情节剧，从这执念中间接地脱身。它标志着直接的、无所畏惧的创造的黎明。而作为一位二十七岁的人的开山之作，它预示着一股文学力量的到来；我相信，凡是读过这本书的人，都不会怀疑这力量不可限量的将来。
 
 ===Original===
 How typical is *Cane* of the South’s still virgin soil and of its pressing seeds! and the book’s chaos of verse, tale, drama, its rhythmic rolling shift from lyrism to narrative, from mystery to intimate pathos! But read the book through and you will see a complex and significant form take substance from its chaos. Part One is the primitive and evanescent black world of Georgia. Part Two is the threshing and suffering brown world of Washington, lifted by opportunity and contact into the anguish of self-conscious struggle. Part Three is Georgia again﻿ ﻿… the invasion into this black womb of the ferment seed: the neurotic, educated, spiritually stirring Negro. As a broad form this is superb, and the very looseness and unexpected waves of the book’s parts make *Cane* still more *South*, still more of an aesthetic equivalent of the land.
@@ -87,7 +89,8 @@ What a land it is! What an Aeschylean beauty to its fateful problem! Those of yo
 So, in his still sometimes clumsy stride (for Toomer is finally a poet in prose) the author gives you an inkling of his revelation. An individual force, wise enough to drink humbly at this great spring of his land﻿ ﻿… such is the first impression of Jean Toomer. But beyond this wisdom and this power (which shows itself perhaps most splendidly in his complete freedom from the sense of persecution), there rises a figure more significant: the artist, hard, self-immolating, the artist who is not interested in races, whose domain is Life. The book’s final Part is no longer “promise”; it is achievement. It is no mere dawn: it is a bit of the full morning. These materials﻿ ﻿… the ancient black man, mute, inaccessible, and yet so mystically close to the new tumultuous members of his race, the simple slave Past, the shredding Negro Present, the iridescent passionate dream of the Tomorrow﻿ ﻿… are made and measured by a craftsman into an unforgettable music. The notes of his counterpoint are particular, the themes are of intimate connection with us Americans. But the result is that abstract and absolute thing called Art.
 Waldo Frank.
 ===Chinese===
-于是，作者迈着那仍时而笨拙的步子（因为图默终究是一位用散文写诗的诗人），让你约略窥见他的启示。一股个人的力量，懂得谦卑地俯身，饮啜他这片土地的伟大泉水……这是让·图默给人的第一印象。但在这份智慧与这股力量之外（这股力量或许最辉煌地显现在他全然没有受迫害感这一点上），还升起一个更重要的身影：艺术家，冷硬的、自我献祭的艺术家，对种族毫无兴趣的艺术家，他的疆域是生命。这本书的最后一部分已不再是“许诺”，而是成就。那不只是黎明：那是圆满的清晨的一部分。这些材料……古老的黑人，喑哑、难以接近，却又与他族人中那些新的喧嚣的成员贴得那样神秘；单纯的奴隶制的往昔；正在碎裂的黑人的当下；明日那虹彩流转的炽热梦想……由一位匠人锻打、量度，成了一段难以忘怀的音乐。他复调的音符是独特的，主题与我们美国人有切身的关联。但最终的结果，是那叫做“艺术”的抽象而绝对之物。
+
+于是，作者迈着那仍时而笨拙的步子（因为图默终究是一位用散文写诗的诗人），让你约略窥见他的启示。一股个人的力量，懂得谦卑地俯身，饮啜他这片土地的伟大泉水……这是让·图默给人的第一印象。但在这份智慧与这股力量之外（这股力量或许最辉煌地显现在他全然没有受迫害感这一点上），还升起一个更重要的身影：艺术家，冷硬的、自我献祭的艺术家，对种族毫无兴趣的艺术家，他的疆域是生命。这本书的最后一部分已不再是「许诺」，而是成就。那不只是黎明：那是圆满的清晨的一部分。这些材料……古老的黑人，喑哑、难以接近，却又与他族人中那些新的喧嚣的成员贴得那样神秘；单纯的奴隶制的往昔；正在碎裂的黑人的当下；明日那虹彩流转的炽热梦想……由一位匠人锻打、量度，成了一段难以忘怀的音乐。他复调的音符是独特的，主题与我们美国人有切身的关联。但最终的结果，是那叫做「艺术」的抽象而绝对之物。
 沃尔多·弗兰克。
 
 ## Karintha / 卡琳莎
@@ -125,7 +128,8 @@ Men had always wanted her, this Karintha, even as a child, Karintha carrying bea
 ===Original===
 Karintha, at twelve, was a wild flash that told the other folks just what it was to live. At sunset, when there was no wind, and the pine-smoke from over by the sawmill hugged the earth, and you couldnt see more than a few feet in front, her sudden darting past you was a bit of vivid color, like a black bird that flashes in light. With the other children one could hear, some distance off, their feet flopping in the two-inch dust. Karintha’s running was a whir. It had the sound of the red dust that sometimes makes a spiral in the road. At dusk, during the hush just after the sawmill had closed down, and before any of the women had started their supper-getting-ready songs, her voice, high-pitched, shrill, would put one’s ears to itching. But no one ever thought to make her stop because of it. She stoned the cows, and beat her dog, and fought the other children﻿ ﻿… Even the preacher, who caught her at mischief, told himself that she was as innocently lovely as a November cotton flower. Already, rumors were out about her. Homes in Georgia are most often built on the two-room plan. In one, you cook and eat, in the other you sleep, and there love goes on. Karintha had seen or heard, perhaps she had felt her parents loving. One could but imitate one’s parents, for to follow them was the way of God. She played “home” with a small boy who was not afraid to do her bidding. That started the whole thing. Old men could no longer ride her hobbyhorse upon their knees. But young men counted faster.
 ===Chinese===
-十二岁的卡琳莎是一道野性的闪光，告诉旁人活着究竟是怎么回事。日落时分，没有风，锯木厂那边飘来的松烟贴着地皮，几步开外就什么也看不清，她忽然从你身边掠过，是一小块鲜活的颜色，像光里倏地一闪的黑鸟。别的孩子，隔着老远就能听见他们的脚啪嗒啪嗒地踏碎两寸厚的尘土。卡琳莎跑起来是一片呼呼的旋响，像红土有时在路上拧出的螺旋。黄昏时分，锯木厂刚收工的那阵寂静里，女人们还没开始唱起张罗晚饭的歌谣，她的嗓音又高又尖，叫人耳朵发痒。可谁也没想过为这个让她停下。她拿石头砸牛，打自己的狗，跟别的孩子打架……连撞见她恶作剧的牧师也暗自琢磨，她天真可爱得像一朵十一月的棉花。关于她的风言风语早就传开了。佐治亚的人家多半是两间屋的格局：一间烧饭、吃饭，另一间睡觉，那种事也在那间屋里进行。卡琳莎见过或者听见过，兴许还感觉过她父母相爱。人只能学自己的父母，因为跟着父母走，就是跟着上帝的路走。她跟一个不害怕听她差遣的小男孩玩“过家家”。事情就这么起了头。老头们再不能把她当小木马搁在膝头颠了。小伙子们数得更快了。
+
+十二岁的卡琳莎是一道野性的闪光，告诉旁人活着究竟是怎么回事。日落时分，没有风，锯木厂那边飘来的松烟贴着地皮，几步开外就什么也看不清，她忽然从你身边掠过，是一小块鲜活的颜色，像光里倏地一闪的黑鸟。别的孩子，隔着老远就能听见他们的脚啪嗒啪嗒地踏碎两寸厚的尘土。卡琳莎跑起来是一片呼呼的旋响，像红土有时在路上拧出的螺旋。黄昏时分，锯木厂刚收工的那阵寂静里，女人们还没开始唱起张罗晚饭的歌谣，她的嗓音又高又尖，叫人耳朵发痒。可谁也没想过为这个让她停下。她拿石头砸牛，打自己的狗，跟别的孩子打架……连撞见她恶作剧的牧师也暗自琢磨，她天真可爱得像一朵十一月的棉花。关于她的风言风语早就传开了。佐治亚的人家多半是两间屋的格局：一间烧饭、吃饭，另一间睡觉，那种事也在那间屋里进行。卡琳莎见过或者听见过，兴许还感觉过她父母相爱。人只能学自己的父母，因为跟着父母走，就是跟着上帝的路走。她跟一个不害怕听她差遣的小男孩玩「过家家」。事情就这么起了头。老头们再不能把她当小木马搁在膝头颠了。小伙子们数得更快了。
 
 ===Original===
 > Her skin is like dusk,
@@ -358,22 +362,25 @@ When the first was born, the white folks said they’d have no more to do with h
 ---
 Six trains each day rumbled past and shook the ground under her cabin. Fords, and horse- and mule-drawn buggies went back and forth along the road. No one ever saw her. Trainmen, and passengers who’d heard about her, threw out papers and food. Threw out little crumpled slips of paper scribbled with prayers, as they passed her eye-shaped piece of sandy ground. Ground islandized between the road and railroad track. Pushed up where a blue-sheen God with listless eyes could look at it. Folks from the town took turns, unknown, of course, to each other, in bringing corn and meat and sweet potatoes. Even sometimes snuff﻿ ﻿… O thank y Jesus﻿ ﻿… Old David Georgia, grinding cane and boiling syrup, never went her way without some sugar sap. No one ever saw her. The boy grew up and ran around. When he was five years old as folks reckoned it, Hugh Jourdon saw him carrying a baby. “Becky has another son,” was what the whole town knew. But nothing was said, for the part of man that says things to the likes of that had told itself that if there was a Becky, that Becky now was dead.
 ===Chinese===
+
 ---
-每天六班火车轰隆隆驶过，震得她小屋底下的地皮发颤。福特车，还有马拉骡拉的单棚车，在大路上来来去去。谁也没有见过她。乘务员，还有听说过她的乘客，朝车外扔报纸、扔吃食。路过她那块眼睛形状的沙地时，扔出一张张揉皱的小纸条，上面潦潦草草写着祷词。被大路和铁轨夹成孤岛的一块地。被拱了起来，好让一位泛着蓝光、眼皮沉沉的上帝看见它。镇上的人轮流给她送去玉米、咸肉和红薯，彼此自然都不知情。有时还捎点鼻烟……哦，谢谢你，耶稣……老戴维·乔治亚磨甘蔗熬糖浆，往她那边去从不忘带点糖水。谁也没有见过她。男孩长大，满地跑。照大人的算法他五岁那年，休·乔登看见他怀里抱着一个婴孩。“贝琪又生了一个儿子”，这件事全镇都知道。可谁也没说出口，因为人身上专门说三道四的那部分，早就告诉过自己：就算真有过一个贝琪，那个贝琪如今也死了。
+每天六班火车轰隆隆驶过，震得她小屋底下的地皮发颤。福特车，还有马拉骡拉的单棚车，在大路上来来去去。谁也没有见过她。乘务员，还有听说过她的乘客，朝车外扔报纸、扔吃食。路过她那块眼睛形状的沙地时，扔出一张张揉皱的小纸条，上面潦潦草草写着祷词。被大路和铁轨夹成孤岛的一块地。被拱了起来，好让一位泛着蓝光、眼皮沉沉的上帝看见它。镇上的人轮流给她送去玉米、咸肉和红薯，彼此自然都不知情。有时还捎点鼻烟……哦，谢谢你，耶稣……老戴维·乔治亚磨甘蔗熬糖浆，往她那边去从不忘带点糖水。谁也没有见过她。男孩长大，满地跑。照大人的算法他五岁那年，休·乔登看见他怀里抱着一个婴孩。「贝琪又生了一个儿子」，这件事全镇都知道。可谁也没说出口，因为人身上专门说三道四的那部分，早就告诉过自己：就算真有过一个贝琪，那个贝琪如今也死了。
 
 ===Original===
 ---
 The two boys grew. Sullen and cunning﻿ ﻿… O pines, whisper to Jesus; tell Him to come and press sweet Jesus-lips against their lips and eyes﻿ ﻿… It seemed as though with those two big fellows there, there could be no room for Becky. The part that prayed wondered if perhaps she’d really died, and they had buried her. No one dared ask. They’d beat and cut a man who meant nothing at all in mentioning that they lived along the road. White or colored? No one knew, and least of all themselves. They drifted around from job to job. We, who had cast out their mother because of them, could we take them in? They answered black and white folks by shooting up two men and leaving town. “Godam the white folks; godam the niggers,” they shouted as they left town. Becky? Smoke curled up from her chimney; she must be there. Trains passing shook the ground. The ground shook the leaning chimney. Nobody noticed it. A creepy feeling came over all who saw that thin wraith of smoke and felt the trembling of the ground. Folks began to take her food again. They quit it soon because they had a fear. Becky if dead might be a hant, and if alive﻿—it took some nerve even to mention it﻿ ﻿… O pines, whisper to Jesus﻿ ﻿…
 ===Chinese===
+
 ---
-两个男孩长大了。阴沉，又狡黠……哦，松林，向耶稣低语吧；求他来把甜美的耶稣的嘴唇，印到他们的嘴唇和眼睛上……有那两个大个子在那儿，贝琪似乎再没有容身之地。人身上祷告的那部分暗自纳闷：她兴许真的死了，他们把她埋了。谁也不敢问。哪怕有人全然无意地提一句他们住在那条大路边，他们也照样把那人往死里打。是白的还是黑的？没人知道，顶不知道的是他们自己。他们从一个活计漂到另一个活计。我们——因为他们的缘故把他们母亲逐出去的人——还能把他们收回来吗？他们朝黑人和白人开了枪，撂倒两个，离镇而去，算是作了回答。“操他妈的白人；操他妈的黑鬼，”他们出镇的时候嚷道。贝琪呢？烟从她烟囱里卷起来；她一定还在。火车驶过，震得地面发颤。地面震得那歪烟囱发颤。谁也没留意。凡是看见那缕细幽灵似的烟、觉出地面在颤的人，个个心里发毛。大家又开始给她送吃的。没多久又停了，因为心里怕。贝琪要是死了，兴许是个阴魂；要是活着——连提一提都得有点胆量……哦，松林，向耶稣低语吧……
+两个男孩长大了。阴沉，又狡黠……哦，松林，向耶稣低语吧；求他来把甜美的耶稣的嘴唇，印到他们的嘴唇和眼睛上……有那两个大个子在那儿，贝琪似乎再没有容身之地。人身上祷告的那部分暗自纳闷：她兴许真的死了，他们把她埋了。谁也不敢问。哪怕有人全然无意地提一句他们住在那条大路边，他们也照样把那人往死里打。是白的还是黑的？没人知道，顶不知道的是他们自己。他们从一个活计漂到另一个活计。我们——因为他们的缘故把他们母亲逐出去的人——还能把他们收回来吗？他们朝黑人和白人开了枪，撂倒两个，离镇而去，算是作了回答。「操他妈的白人；操他妈的黑鬼，」他们出镇的时候嚷道。贝琪呢？烟从她烟囱里卷起来；她一定还在。火车驶过，震得地面发颤。地面震得那歪烟囱发颤。谁也没留意。凡是看见那缕细幽灵似的烟、觉出地面在颤的人，个个心里发毛。大家又开始给她送吃的。没多久又停了，因为心里怕。贝琪要是死了，兴许是个阴魂；要是活着——连提一提都得有点胆量……哦，松林，向耶稣低语吧……
 
 ===Original===
 ---
 It was Sunday. Our congregation had been visiting at Pulverton, and were coming home. There was no wind. The autumn sun, the bell from Ebenezer Church, listless and heavy. Even the pines were stale, sticky, like the smell of food that makes you sick. Before we turned the bend of the road that would show us the Becky cabin, the horses stopped stock-still, pushed back their ears, and nervously whinnied. We urged, then whipped them on. Quarter of a mile away thin smoke curled up from the leaning chimney﻿ ﻿… O pines, whisper to Jesus﻿ ﻿… Gooseflesh came on my skin though there still was neither chill nor wind. Eyes left their sockets for the cabin. Ears burned and throbbed. Uncanny eclipse! fear closed my mind. We were just about to pass﻿ ﻿… Pines shout to Jesus!﻿ ﻿… the ground trembled as a ghost train rumbled by. The chimney fell into the cabin. Its thud was like a hollow report, ages having passed since it went off. Barlo and I were pulled out of our seats. Dragged to the door that had swung open. Through the dust we saw the bricks in a mound upon the floor. Becky, if she was there, lay under them. I thought I heard a groan. Barlo, mumbling something, threw his Bible on the pile. (No one has ever touched it.) Somehow we got away. My buggy was still on the road. The last thing that I remember was whipping old Dan like fury; I remember nothing after that﻿—that is, until I reached town and folks crowded round to get the true word of it.
 ===Chinese===
+
 ---
-那天是礼拜天。我们会众去普尔弗顿做礼拜客，正往家走。没有风。秋日的太阳，以便以谢教堂传来的钟声，倦怠而滞重。连松林都发了馊，黏糊糊的，像叫人恶心食物的气味。还没拐上望得见贝琪小屋的那道弯，马就死死钉住了，耳朵往后抿紧，不安地嘶叫。我们先好言劝赶，继而挥鞭子赶。四分之一英里外，一缕细烟从那歪斜的烟囱里袅袅卷起……哦，松林，向耶稣低语吧……虽然既无寒意又无风，我的皮肤上却起了鸡皮疙瘩。眼珠子离开了眼窝，直奔那座小屋。耳朵发烫，突突直跳。鬼魅般的晦蚀！恐惧封住了我的心智。我们正要驶过……松林向耶稣呐喊！……一列鬼火车轰隆驶过，地面颤了。烟囱塌进了小屋。那一声闷响像一记空膛枪声，仿佛枪响之后已过了千百年。我和巴洛被人从座位上拽了出来。拖到那扇已经荡开的门前。透过尘土，我们看见砖头在地板上堆成一垛。贝琪，要是她在那儿，就压在底下。我仿佛听见一声呻吟。巴洛嘴里念念有词，把他的圣经扔上砖堆。（至今没有一个人碰过它。）我们好歹逃了出来。我的马车还停在大路上。我记得的最后一件事，是发疯似的抽打老丹；此后的事我全不记得了——一直不记得，直到进了镇，人们围拢上来，要听这件事的真确消息。
+那天是礼拜天。我们会众去普尔弗顿做礼拜客，正往家走。没有风。秋日的太阳，以便以谢教堂传来的钟声，倦怠而滞重。连松林都发了馊，黏糊糊的，像叫人恶心的食物的气味。还没拐上望得见贝琪小屋的那道弯，马就死死钉住了，耳朵往后抿紧，不安地嘶叫。我们先好言劝赶，继而挥鞭子赶。四分之一英里外，一缕细烟从那歪斜的烟囱里袅袅卷起……哦，松林，向耶稣低语吧……虽然既无寒意又无风，我的皮肤上却起了鸡皮疙瘩。眼珠子离开了眼窝，直奔那座小屋。耳朵发烫，突突直跳。鬼魅般的晦蚀！恐惧封住了我的心智。我们正要驶过……松林向耶稣呐喊！……一列鬼火车轰隆驶过，地面颤了。烟囱塌进了小屋。那一声闷响像一记空膛枪声，仿佛枪响之后已过了千百年。我和巴洛被人从座位上拽了出来。拖到那扇已经荡开的门前。透过尘土，我们看见砖头在地板上堆成一垛。贝琪，要是她在那儿，就压在底下。我仿佛听见一声呻吟。巴洛嘴里念念有词，把他的圣经扔上砖堆。（至今没有一个人碰过它。）我们好歹逃了出来。我的马车还停在大路上。我记得的最后一件事，是发疯似的抽打老丹；此后的事我全不记得了——一直不记得，直到进了镇，人们围拢上来，要听这件事的真确消息。
 
 ===Original===
 > Becky was the white woman who had two Negro sons. She’s dead; they’ve gone away. The pines whisper to Jesus. The Bible flaps its leaves with an aimless rustle on her mound.
@@ -513,6 +520,7 @@ God’s body’s got a soul,
 
  Come, brother, roll, roll!
 ===Chinese===
+
 来吧，兄弟，来吧。咱们抬起它；
  
 
@@ -542,7 +550,7 @@ God’s body’s got a soul,
  轻轻地，轻轻地，走向上帝的宝座，
  
 
- “咱们等不到审判日哪！
+ 「咱们不等到审判日哪！
 不哩，老爷；不哩，
  
 
@@ -552,7 +560,7 @@ God’s body’s got a soul,
  哦吼，哦吼，推呀滚呀！
  
 
- 咱们等不到审判日哪！”
+ 咱们不等到审判日哪！」
 上帝的身体里有个灵魂，
  
 
@@ -592,14 +600,16 @@ God’s body’s got a soul,
 ===Original===
 Carma, in overalls, and strong as any man, stands behind the old brown mule, driving the wagon home. It bumps, and groans, and shakes as it crosses the railroad track. She, riding it easy. I leave the men around the stove to follow her with my eyes down the red dust road. Nigger woman driving a Georgia chariot down an old dust road. Dixie Pike is what they call it. Maybe she feels my gaze, perhaps she expects it. Anyway, she turns. The sun, which has been slanting over her shoulder, shoots primitive rockets into her mangrove-gloomed, yellow flower face. Hi! Yip! God has left the Moses-people for the nigger. “Gedap.” Using reins to slap the mule, she disappears in a cloudy rumble at some indefinite point along the road.
 ===Chinese===
-卡玛穿着工装裤，壮得赛过任何男人，站在那头老棕骡子身后，赶着大车回家。大车过铁轨时颠着、呻吟着、抖着。她稳稳地坐着。我撇下围着炉子的男人们，目光顺着红色的尘土路追她而去。黑鬼婆子赶着一辆佐治亚战车，走在一条破旧的尘土路上。迪克西大道，他们是这么叫它的。兴许她觉出了我的目光，兴许她正盼着。反正，她回过头来。一直在她肩头斜照的太阳，把一支支原始的焰火射进她那张蒙着红树幽影、开着黄花的脸。嗨！呀呼！上帝丢下了摩西的子民，奔黑人来了。“得儿驾。”她用缰绳抽了一下骡子，在一阵云雾似的轰响里，顺着大路上某个说不清的地点消失了。
+
+卡玛穿着工装裤，壮得赛过任何男人，站在那头老棕骡子身后，赶着大车回家。大车过铁轨时颠着、呻吟着、抖着。她稳稳地坐着。我撇下围着炉子的男人们，目光顺着红色的尘土路追她而去。黑鬼婆子赶着一辆佐治亚战车，走在一条破旧的尘土路上。迪克西大道，他们是这么叫它的。兴许她觉出了我的目光，兴许她正盼着。反正，她回过头来。一直在她肩头斜照的太阳，把一支支原始的焰火射进她那张蒙着红树幽影、开着黄花的脸。嗨！呀呼！上帝丢下了摩西的子民，奔黑人来了。「得儿驾。」她用缰绳抽了一下骡子，在一阵云雾似的轰响里，顺着大路上某个说不清的地点消失了。
 
 ===Original===
 (The sun is hammered to a band of gold. Pine-needles, like mazda, are brilliantly aglow. No rain has come to take the rustle from the falling sweet-gum leaves. Over in the forest, across the swamp, a sawmill blows its closing whistle. Smoke curls up. Marvelous web spun by the spider sawdust pile. Curls up and spreads itself pine-high above the branch, a single silver band along the eastern valley. A black boy﻿ ﻿… you are the most sleepiest man I ever seed, Sleeping Beauty﻿ ﻿… cradled on a gray mule, guided by the hollow sound of cowbells, heads for them through a rusty cotton field. From down the railroad track, the chug-chug of a gas engine announces that the repair gang is coming home. A girl in the yard of a whitewashed shack not much larger than the stack of worn ties piled before it, sings. Her voice is loud. Echoes, like rain, sweep the valley. Dusk takes the polish from the rails. Lights twinkle in scattered houses. From far away, a sad strong song. Pungent and composite, the smell of farmyards is the fragrance of the woman. She does not sing; her body is a song. She is in the forest, dancing. Torches flare﻿ ﻿… juju men, greegree, witch-doctors﻿ ﻿… torches go out﻿ ﻿… The Dixie Pike has grown from a goat path in Africa.
 *Night.*
 Foxie, the bitch, slicks back her ears and barks at the rising moon.)
 ===Chinese===
-（太阳被锻打成一条金带。松针像马自达灯，灼灼放光。没有雨水来带走枫香落叶的窸窣。那边的林子里，沼泽对面，一座锯木厂吹响收工的哨子。烟卷起来。锯末堆这只蜘蛛织出的奇妙罗网。卷起来，铺散到松树那么高，在东边的山谷上成为孤零零的一条银带。一个黑孩子……你真是我见过的顶顶瞌睡的人了，睡美人……伏在一头灰骡子背上，循着牛铃空洞的声响，穿过一片锈色的棉田朝牛群去。从铁路那头下来，一台汽油发动机突突地响着，宣告养路班收工回家。一个姑娘站在刷白的棚屋院子里唱着歌——那屋子比堆在跟前的旧枕木垛大不了多少。她的嗓门很大。回声像雨，扫过山谷。黄昏磨去了铁轨的光。零落的屋子里灯火眨眼。远处传来一支忧伤而雄浑的歌。农家庭院那股辛辣而混杂的气味，是女人的芬芳。她没有唱歌；她的身体就是一支歌。她在林子里，跳着舞。火把熊熊……巫公们，格里格里符咒，巫医……火把灭了……迪克西大道，是从非洲一条山羊小道长出来的。）
+
+（太阳被锻打成一条金带。松针像马自达灯，灼灼放光。没有雨水来带走枫香落叶的窸窣。那边的林子里，沼泽对面，一座锯木厂吹响收工的哨子。烟卷起来。锯末堆这只蜘蛛织出的奇妙罗网。卷起来，铺散到松树那么高，在东边的山谷上成为孤零零的一条银带。一个黑孩子……你真是我见过的顶顶瞌睡的人了，睡美人……伏在一头灰骡子背上，循着牛铃空洞的声响，穿过一片锈色的棉田朝牛群去。从铁路那头下来，一台汽油发动机突突地响着，宣告养路班收工回家。一个姑娘站在刷白的棚屋院子里唱着歌——那屋子比堆在跟前的旧枕木垛大不了多少。她的嗓门很大。回声像雨，扫过山谷。黄昏磨去了铁轨的光。零落的屋子里灯火眨眼。远处传来一支忧伤而雄浑的歌。农家庭院那股辛辣而混杂的气味，是女人的芬芳。她没有唱歌；她的身体就是一支歌。她在林子里，跳着舞。火把熊熊……巫公们，格里格里符咒，巫医……火把灭了……迪克西大道，是从非洲一条山羊小道长出来的。
 *夜。*
 母狗福克西抿平耳朵，冲着升起的月亮吠叫。）
 
@@ -851,6 +861,7 @@ O singers, resinous and soft your songs
 
  Bring dreams of Christ to dusky cane-lipped throngs.
 ===Chinese===
+
 天空懒懒地，不屑去追赶
  
 
@@ -897,7 +908,7 @@ O singers, resinous and soft your songs
  种族记忆里的国王与商队，
  
 
- 大祭司，一只鸵鸟，还有一位巫医，
+ 大祭司，一只鸵鸟，还有一位巫公，
  
 
  唱着歌，走过沼泽的纤径。
@@ -933,15 +944,17 @@ Face flowed into her eyes. Flowed in soft cream foam and plaintive ripples, in s
 ---
 Anyone, of course, could see her, could see her eyes. If you walked up the Dixie Pike most any time of day, you’d be most like to see her resting listless-like on the railing of her porch, back propped against a post, head tilted a little forward because there was a nail in the porch post just where her head came which for some reason or other she never took the trouble to pull out. Her eyes, if it were sunset, rested idly where the sun, molten and glorious, was pouring down between the fringe of pines. Or maybe they gazed at the gray cabin on the knoll from which an evening folksong was coming. Perhaps they followed a cow that had been turned loose to roam and feed on cotton-stalks and corn leaves. Like as not they’d settle on some vague spot above the horizon, though hardly a trace of wistfulness would come to them. If it were dusk, then they’d wait for the searchlight of the evening train which you could see miles up the track before it flared across the Dixie Pike, close to her home. Wherever they looked, you’d follow them and then waver back. Like her face, the whole countryside seemed to flow into her eyes. Flowed into them with the soft listless cadence of Georgia’s South. A young Negro, once, was looking at her, spellbound, from the road. A white man passing in a buggy had to flick him with his whip if he was to get by without running him over. I first saw her on her porch. I was passing with a fellow whose crusty numbness (I was from the North and suspected of being prejudiced and stuck-up) was melting as he found me warm. I asked him who she was. “That’s Fern,” was all that I could get from him. Some folks already thought that I was given to nosing around; I let it go at that, so far as questions were concerned. But at first sight of her I felt as if I heard a Jewish cantor sing. As if his singing rose above the unheard chorus of a folksong. And I felt bound to her. I too had my dreams: something I would do for her. I have knocked about from town to town too much not to know the futility of mere change of place. Besides, picture if you can, this cream-colored solitary girl sitting at a tenement window looking down on the indifferent throngs of Harlem. Better that she listen to folksongs at dusk in Georgia, you would say, and so would I. Or, suppose she came up North and married. Even a doctor or a lawyer, say, one who would be sure to get along﻿—that is, make money. You and I know, who have had experience in such things, that love is not a thing like prejudice which can be bettered by changes of town. Could men in Washington, Chicago, or New York, more than the men of Georgia, bring her something left vacant by the bestowal of their bodies? You and I who know men in these cities will have to say, they could not. See her out and out a prostitute along State Street in Chicago. See her move into a southern town where white men are more aggressive. See her become a white man’s concubine﻿ ﻿… Something I must do for her. There was myself. What could I do for her? Talk, of course. Push back the fringe of pines upon new horizons. To what purpose? and what for? Her? Myself? Men in her case seem to lose their selfishness. I lost mine before I touched her. I ask you, friend (it makes no difference if you sit in the Pullman or the Jim Crow as the train crosses her road), what thoughts would come to you﻿—that is, after you’d finished with the thoughts that leap into men’s minds at the sight of a pretty woman who will not deny them; what thoughts would come to you, had you seen her in a quick flash, keen and intuitively, as she sat there on her porch when your train thundered by? Would you have got off at the next station and come back for her to take her where? Would you have completely forgotten her as soon as you reached Macon, Atlanta, Augusta, Pasadena, Madison, Chicago, Boston, or New Orleans? Would you tell your wife or sweetheart about a girl you saw? Your thoughts can help me, and I would like to know. Something I would do for her﻿ ﻿…
 ===Chinese===
+
 ---
-谁都能看见她，当然，能看见她的眼睛。一天里差不多任何时候，你要是走上迪克西大道，多半会撞见她没精打采地倚在自家游廊的栏杆上，背抵着一根柱子，头微微前倾——游廊柱子上她头靠的地方正好有颗钉子，不知为什么她从没费神去把它拔掉。若是日落时分，她的眼睛便懒懒地歇着，看那熔金般辉煌的太阳从松林的边缘间泼下来。要不就望着丘冈上那座灰色的木屋，一支黄昏的民歌正从那里传出来。也许跟着一头放出来乱逛、啃棉花秆和玉米叶的母牛。多半会落在地平线上方某个模糊的点上，却几乎不带一丝渴望的痕迹。若是黄昏，它们就等着夜班火车的探照灯——灯还没扫到她家近旁的迪克西大道上，隔着几英里铁轨就能望见。它们望向哪里，你就跟到哪里，然后又晃回来。像她的脸一样，整个乡野似乎都流进她的眼睛。带着佐治亚南方那种柔软无力的节拍流进去。有一次，一个年轻的黑人从路上着了魔似的望着她。一个坐单棚车经过的白人不得不扬鞭抽他，才不至于从他身上碾过去。我头一回见她就是在她的游廊上。当时我正跟一个同伴走过——我是个北方佬，被人疑心有偏见、摆架子——他那层硬邦邦的麻木正在融化，因为他发现我心热。我问她是谁。“那是费恩，”我从他嘴里只掏出这一句。已经有人觉得我爱打听闲事了；就提问而言，我便到此为止。可是乍一见她，我就觉得仿佛听见一位犹太领唱在歌唱。仿佛他的歌声升在一支听不见的民歌合唱之上。而且我觉得被她拴住了。我也有我的梦：要为她做点什么。我在城镇之间颠沛得太多，不会不懂得单单换地方是多么无用。再说，你尽量想象一下：这个乳色的、孤零零的姑娘，坐在一扇租屋的窗前，俯瞰哈莱姆那些漠然的人潮。你会说，还是让她在佐治亚的黄昏里听听民歌好，我也会这么说。或者，设想她上了北方，结了婚。哪怕嫁个医生或律师——就说他肯定混得开的那种吧，也就是挣得出钱。你我这样有阅历的人都知道，爱不像偏见，不是换个城镇就能改良的东西。华盛顿、芝加哥或纽约的男人，能比佐治亚的男人多给她一点什么，去填他们献出身体之后留下的空缺吗？你我这些了解那些城市里的男人的人，只好回答：不能。设想她彻底沦落，成了芝加哥斯泰特街上的一个妓女。设想她搬进一个白人更凶的南方城镇。设想她成了一个白人的外室……有件事我必须为她做。还有我自己。我能为她做什么呢？说话，当然。把松林的边缘往新的地平线上推一推。图什么呢？又为了谁？为她？为我？她这种处境里的男人，似乎会丢掉他们的自私。我还没碰她，就把我的丢了。我问你，朋友（火车穿过她家那条路时，你坐普尔曼卧车还是“吉姆·克劳”黑人车厢，没什么分别）——就是说，先撇开男人一见一个不会拒绝他们的漂亮女人便涌上心头的那类念头不谈——会有什么念头来到你心里，假如你在一闪之间，敏锐而凭直觉地，看见她坐在游廊上，而你的火车正隆隆驶过？你会不会在下一站下车，折回去接她——接到哪里去呢？你会不会一到梅肯、亚特兰大、奥古斯塔、帕萨迪纳、麦迪逊、芝加哥、波士顿或新奥尔良，就把她忘个干净？你会跟你妻子或恋人讲一个你看过的姑娘吗？你的念头能帮到我，我很想知道。有件事我要为她做……
+谁都能看见她，当然，能看见她的眼睛。一天里差不多任何时候，你要是走上迪克西大道，多半会撞见她没精打采地倚在自家游廊的栏杆上，背抵着一根柱子，头微微前倾——游廊柱子上她头靠的地方正好有颗钉子，不知为什么她从没费神去把它拔掉。若是日落时分，她的眼睛便懒懒地歇着，看那熔金般辉煌的太阳从松林的边缘间泼下来。要不就望着丘冈上那座灰色的木屋，一支黄昏的民歌正从那里传出来。也许跟着一头放出来乱逛、啃棉花秆和玉米叶的母牛。多半会落在地平线上方某个模糊的点上，却几乎不带一丝渴望的痕迹。若是黄昏，它们就等着夜班火车的探照灯——灯还没扫到她家近旁的迪克西大道上，隔着几英里铁轨就能望见。它们望向哪里，你就跟到哪里，然后又晃回来。像她的脸一样，整个乡野似乎都流进她的眼睛。带着佐治亚南方那种柔软无力的节拍流进去。有一次，一个年轻的黑人从路上着了魔似的望着她。一个坐单棚车经过的白人不得不扬鞭抽他，才不至于从他身上碾过去。我头一回见她就是在她的游廊上。当时我正跟一个同伴走过——我是个北方佬，被人疑心有偏见、摆架子——他那层硬邦邦的麻木正在融化，因为他发现我心热。我问她是谁。「那是费恩，」我从他嘴里只掏出这一句。已经有人觉得我爱打听闲事了；就提问而言，我便到此为止。可是乍一见她，我就觉得仿佛听见一位犹太领唱在歌唱。仿佛他的歌声升在一支听不见的民歌合唱之上。而且我觉得被她拴住了。我也有我的梦：要为她做点什么。我在城镇之间颠沛得太多，不会不懂得单单换地方是多么无用。再说，你尽量想象一下：这个乳色的、孤零零的姑娘，坐在一扇租屋的窗前，俯瞰哈莱姆那些漠然的人潮。你会说，还是让她在佐治亚的黄昏里听听民歌好，我也会这么说。或者，设想她上了北方，结了婚。哪怕嫁个医生或律师——就说他肯定混得开的那种吧，也就是挣得出钱。你我这样有阅历的人都知道，爱不像偏见，不是换个城镇就能改良的东西。华盛顿、芝加哥或纽约的男人，能比佐治亚的男人多给她一点什么，去填他们献出身体之后留下的空缺吗？你我这些了解那些城市里的男人的人，只好回答：不能。设想她彻底沦落，成了芝加哥斯泰特街上的一个妓女。设想她搬进一个白人更凶的南方城镇。设想她成了一个白人的外室……有件事我必须为她做。还有我自己。我能为她做什么呢？说话，当然。把松林的边缘往新的地平线上推一推。图什么呢？又为了谁？为她？为我？她这种处境里的男人，似乎会丢掉他们的自私。我还没碰她，就把我的丢了。我问你，朋友（火车穿过她家那条路时，你坐普尔曼卧车还是「吉姆·克劳」黑人车厢，没什么分别）——就是说，先撇开男人一见一个不会拒绝他们的漂亮女人便涌上心头的那类念头不谈——会有什么念头来到你心里，假如你在一闪之间，敏锐而凭直觉地，看见她坐在游廊上，而你的火车正隆隆驶过？你会不会在下一站下车，折回去接她——接到哪里去呢？你会不会一到梅肯、亚特兰大、奥古斯塔、帕萨迪纳、麦迪逊、芝加哥、波士顿或新奥尔良，就把她忘个干净？你会跟你妻子或恋人讲一个你看过的姑娘吗？你的念头能帮到我，我很想知道。有件事我要为她做……
 
 ===Original===
 ---
 One evening I walked up the Pike on purpose, and stopped to say hello. Some of her family were about, but they moved away to make room for me. Damn if I knew how to begin. Would you? Mr. and Miss So-and-So, people, the weather, the crops, the new preacher, the frolic, the church benefit, rabbit and possum hunting, the new soft drink they had at old Pap’s store, the schedule of the trains, what kind of town Macon was, Negro’s migration north, boll-weevils, syrup, the Bible﻿—to all these things she gave a yassur or nassur, without further comment. I began to wonder if perhaps my own emotional sensibility had played one of its tricks on me. “Lets take a walk,” I at last ventured. The suggestion, coming after so long an isolation, was novel enough, I guess, to surprise. But it wasnt that. Something told me that men before me had said just that as a prelude to the offering of their bodies. I tried to tell her with my eyes. I think she understood. The thing from her that made my throat catch, vanished. Its passing left her visible in a way I’d thought, but never seen. We walked down the Pike with people on all the porches gaping at us. “Doesnt it make you mad?” She meant the row of petty gossiping people. She meant the world. Through a canebrake that was ripe for cutting, the branch was reached. Under a sweet-gum tree, and where reddish leaves had dammed the creek a little, we sat down. Dusk, suggesting the almost imperceptible procession of giant trees, settled with a purple haze about the cane. I felt strange, as I always do in Georgia, particularly at dusk. I felt that things unseen to men were tangibly immediate. It would not have surprised me had I had vision. People have them in Georgia more often than you would suppose. A black woman once saw the mother of Christ and drew her in charcoal on the courthouse wall﻿ ﻿… When one is on the soil of one’s ancestors, most anything can come to one﻿ ﻿… From force of habit, I suppose, I held Fern in my arms﻿—that is, without at first noticing it. Then my mind came back to her. Her eyes, unusually weird and open, held me. Held God. He flowed in as I’ve seen the countryside flow in. Seen men. I must have done something﻿—what, I dont know, in the confusion of my emotion. She sprang up. Rushed some distance from me. Fell to her knees, and began swaying, swaying. Her body was tortured with something it could not let out. Like boiling sap it flooded arms and fingers till she shook them as if they burned her. It found her throat, and spattered inarticulately in plaintive, convulsive sounds, mingled with calls to Christ Jesus. And then she sang, brokenly. A Jewish cantor singing with a broken voice. A child’s voice, uncertain, or an old man’s. Dusk hid her; I could hear only her song. It seemed to me as though she were pounding her head in anguish upon the ground. I rushed to her. She fainted in my arms.
 ===Chinese===
+
 ---
-一天傍晚，我特意走上迪克西大道，停下来跟她打招呼。她家里有几个人在旁边，都挪开了给我让地方。我压根不知道怎么开口。你会吗？某某先生、某某小姐，人们，天气，收成，新来的牧师，游艺会，教堂募捐，猎兔子和负鼠，老帕普铺子里新进的汽水，火车时刻表，梅肯是个什么样的镇子，黑人北迁，棉铃象甲，糖浆，圣经——对所有这些，她应一声“是哩”或“不哩”，再没有下文。我开始疑心，是不是我自己那点多愁善感又捉弄了我一回。“咱们散散步吧，”我终于壮着胆子说。这句提议，搁在这么久的孤立之后，想来新鲜得足以叫人吃惊。可不是那么回事。有什么告诉我，先前的男人们说过一模一样的话，作为献上身体的引子。我试着用眼睛告诉她。我想她懂了。她身上那件叫我一哽的东西，消失了。它一消失，她便显现在一种我想到过、却从未见过的方式里。我们顺着大道走下去，家家游廊上的人都瞪着眼看我们。“这不叫你恼火吗？”她指的是那排嚼舌根的小人物。她指的是这个世界。穿过一片熟得正待收割的甘蔗丛，到了小河边。在一棵枫香树下，红叶子拦起了一小道水坝的地方，我们坐下。黄昏带着一层紫霭，在甘蔗四周落定，暗示着巨树们几乎察觉不到的行进。我觉得异样，像我在佐治亚时一样，黄昏时尤其如此。我觉得那些人眼看不见的事物，正切实地迫近。倘若我看见异象，我是不会吃惊的。在佐治亚，人见异象的次数比你料想的多。一个黑人妇女有回看见了基督的母亲，用木炭把她画在法院的墙上……人一站在祖先的土地上，什么都可能来到人身上……出于习惯的力量，我想，我把费恩搂在了怀里——就是说，起初并没意识到。随后我的心神回到她身上。她的眼睛异样地睁大着，摄住了我。摄住了上帝。他流了进来，像我见过的乡野流进来那样。见过男人。我一定做了什么——做了什么，我不知道，在我的情绪纷乱之中。她一跃而起。从我身边冲出一段距离。双膝跪倒，开始摇晃，摇晃。她的身体被一样它放不出来的东西折磨着。像滚沸的树液漫过手臂和手指，漫得她直甩手，仿佛它们烫她。它找到了她的喉咙，噼噼啪啪地溅出哀婉的、痉挛的、不成话的声音，混着对基督耶稣的呼喊。然后她唱了起来，断断续续地。一位犹太领唱用一条破碎的嗓音歌唱。一个孩子的声音，飘忽不定，又像一个老人的。黄昏把她藏了起来；我只听得见她的歌。我仿佛觉得，她正痛苦地把头往地上磕。我冲过去。她在我怀里晕了过去。
+一天傍晚，我特意走上迪克西大道，停下来跟她打招呼。她家里有几个人在旁边，都挪开了给我让地方。我压根不知道怎么开口。你会吗？某某先生、某某小姐，人们，天气，收成，新来的牧师，游艺会，教堂募捐，猎兔子和负鼠，老帕普铺子里新进的汽水，火车时刻表，梅肯是个什么样的镇子，黑人北迁，棉铃象甲，糖浆，圣经——对所有这些，她应一声「是哩」或「不哩」，再没有下文。我开始疑心，是不是我自己那点多愁善感又捉弄了我一回。「咱们散散步吧，」我终于壮着胆子说。这句提议，搁在这么久的孤立之后，想来新鲜得足以叫人吃惊。可不是那么回事。有什么告诉我，先前的男人们说过一模一样的话，作为献上身体的引子。我试着用眼睛告诉她。我想她懂了。她身上那件叫我一哽的东西，消失了。它一消失，她便显现在一种我想到过、却从未见过的方式里。我们顺着大道走下去，家家游廊上的人都瞪着眼看我们。「这不叫你恼火吗？」她指的是那排嚼舌根的小人物。她指的是这个世界。穿过一片熟得正待收割的甘蔗丛，到了小河边。在一棵枫香树下，红叶子拦起了一小道水坝的地方，我们坐下。黄昏带着一层紫霭，在甘蔗四周落定，暗示着巨树们几乎察觉不到的行进。我觉得异样，像我在佐治亚时一样，黄昏时尤其如此。我觉得那些人眼看不见的事物，正切实地迫近。倘若我看见异象，我是不会吃惊的。在佐治亚，人见异象的次数比你料想的多。一个黑人妇女有回看见了基督的母亲，用木炭把她画在法院的墙上……人一站在祖先的土地上，什么都可能来到人身上……出于习惯的力量，我想，我把费恩搂在了怀里——就是说，起初并没意识到。随后我的心神回到她身上。她的眼睛异样地睁大着，摄住了我。摄住了上帝。他流了进来，像我见过的乡野流进来那样。见过男人。我一定做了什么——做了什么，我不知道，在我的情绪纷乱之中。她一跃而起。从我身边冲出一段距离。双膝跪倒，开始摇晃，摇晃。她的身体被一样它放不出来的东西折磨着。像滚沸的树液漫过手臂和手指，漫得她直甩手，仿佛它们烫她。它找到了她的喉咙，噼噼啪啪地溅出哀婉的、痉挛的、不成话的声音，混着对基督耶稣的呼喊。然后她唱了起来，断断续续地。一位犹太领唱用一条破碎的嗓音歌唱。一个孩子的声音，飘忽不定，又像一个老人的。黄昏把她藏了起来；我只听得见她的歌。我仿佛觉得，她正痛苦地把头往地上磕。我冲过去。她在我怀里晕了过去。
 
 ===Original===
 ---
@@ -1064,48 +1077,55 @@ Cloine, curled like the sleepy waters where the moon-waves start,
 *Nine.*
 Esther’s hair falls in soft curls about her high-cheek-boned chalk-white face. Esther’s hair would be beautiful if there were more gloss to it. And if her face were not prematurely serious, one would call it pretty. Her cheeks are too flat and dead for a girl of nine. Esther looks like a little white child, starched, frilled, as she walks slowly from her home towards her father’s grocery store. She is about to turn in Broad from Maple Street. White and black men loafing on the corner hold no interest for her. Then a strange thing happens. A clean-muscled, magnificent, black-skinned Negro, whom she had heard her father mention as King Barlo, suddenly drops to his knees on a spot called the Spittoon. White men, unaware of him, continue squirting tobacco juice in his direction. The saffron fluid splashes on his face. His smooth black face begins to glisten and to shine. Soon, people notice him, and gather round. His eyes are rapturous upon the heavens. Lips and nostrils quiver. Barlo is in a religious trance. Town folks know it. They are not startled. They are not afraid. They gather round. Some beg boxes from the grocery stores. From old McGregor’s notion shop. A coffin-case is pressed into use. Folks line the curbstones. Business men close shop. And Banker Warply parks his car close by. Silently, all await the prophet’s voice. The sheriff, a great florid fellow whose leggings never meet around his bulging calves, swears in three deputies. “Wall, y cant never tell what a nigger like King Barlo might be up t.” Soda bottles, five fingers full of shine, are passed to those who want them. A couple of stray dogs start a fight. Old Goodlow’s cow comes flopping up the street. Barlo, still as an Indian fakir, has not moved. The town bell strikes six. The sun slips in behind a heavy mass of horizon cloud. The crowd is hushed and expectant. Barlo’s under jaw relaxes, and his lips begin to move.
 ===Chinese===
+
 *九岁。*
-埃丝特的头发打着柔软的鬈，垂在她颧骨高耸、粉笔般白的脸旁。要是多一点光泽，埃丝特的头发会很美。她的脸要不是过早地一本正经，本可以说秀气。对一个九岁的女孩来说，她的两颊太扁平、太没生气。埃丝特慢悠悠地从家往她父亲的杂货铺走，看上去像个上了浆、缀着褶边的小小白人孩子。她正要从梅普尔街拐上布罗德街。街角上游手好闲的黑人白人，引不起她一点兴趣。这时，一件怪事发生了。一个肌肉干净利落、气度轩昂的黑皮肤黑人——她听父亲提过，叫他金·巴洛——突然跪倒在一个人称“痰盂”的地方。白人们没留意他，继续朝他的方向啐烟草汁。橘黄的汁水溅上他的脸。他光滑的黑脸开始发亮、放光。很快，人们注意到了他，围拢过来。他的眼睛狂喜地望着天上。嘴唇和鼻翼颤动。巴洛陷入了宗教的迷狂。镇上人都懂。他们不吃惊。他们不怕。他们围拢来。有人向杂货铺讨纸箱。向老麦格雷戈的小百货铺。一只装棺材的箱子被派上了用场。人们沿街石站定。生意人关了铺子。银行家沃普利把汽车停在近旁。众人静静等候先知开口。治安官——一个红光满面的大块头，绑腿在他鼓胀的小腿肚上合不拢——当场宣誓雇了三个副手。“唔，金·巴洛那种黑鬼想搞啥名堂，谁他妈说不准。”汽水瓶里灌着五指深的私酿烧酒，递给想要的人。两条野狗打了起来。老古德洛的母牛啪嗒啪嗒走上街来。巴洛静得像印度苦行僧，一动没动。镇上的钟敲了六下。太阳沉到一大团天际云后头。人群屏息期待。巴洛的下巴松开了，嘴唇开始翕动。
+埃丝特的头发打着柔软的鬈，垂在她颧骨高耸、粉笔般白的脸旁。要是多一点光泽，埃丝特的头发会很美。她的脸要不是过早地一本正经，本可以说秀气。对一个九岁的女孩来说，她的两颊太扁平、太没生气。埃丝特慢悠悠地从家往她父亲的杂货铺走，看上去像个上了浆、缀着褶边的小小白人孩子。她正要从梅普尔街拐上布罗德街。街角上游手好闲的黑人白人，引不起她一点兴趣。这时，一件怪事发生了。一个肌肉干净利落、气度轩昂的黑皮肤黑人——她听父亲提过，叫他金·巴洛——突然跪倒在一个人称「痰盂」的地方。白人们没留意他，继续朝他的方向啐烟草汁。橘黄的汁水溅上他的脸。他光滑的黑脸开始发亮、放光。很快，人们注意到了他，围拢过来。他的眼睛狂喜地望着天上。嘴唇和鼻翼颤动。巴洛陷入了宗教的迷狂。镇上人都懂。他们不吃惊。他们不怕。他们围拢来。有人向杂货铺讨纸箱。向老麦格雷戈的小百货铺。一只装棺材的箱子被派上了用场。人们沿街石站定。生意人关了铺子。银行家沃普利把汽车停在近旁。众人静静等候先知开口。治安官——一个红光满面的大块头，绑腿在他鼓胀的小腿肚上合不拢——当场宣誓雇了三个副手。「唔，金·巴洛那种黑鬼想搞啥名堂，谁也说不准。」汽水瓶里灌着五指深的私酿烧酒，递给想要的人。两条野狗打了起来。老古德洛的母牛啪嗒啪嗒走上街来。巴洛静得像印度苦行僧，一动没动。镇上的钟敲了六下。太阳沉到一大团天际云后头。人群屏息期待。巴洛的下巴松开了，嘴唇开始翕动。
 
 ===Original===
 “Jesus has been awhisperin strange words deep down, O way down deep, deep in my ears.”
 Hums of awe and of excitement.
 ===Chinese===
-“耶稣一直在朝我耳朵里悄声说些奇怪的话，在深底，哦，一直到底，到底，我耳朵的深底。”
+
+「耶稣一直在朝我耳朵里悄声说些奇怪的话，在深底，哦，一直到底，到底，我耳朵的深底。」
 一阵敬畏的、激动的嗡嗡声。
 
 ===Original===
 “He called me to His side an said, ‘Git down on your knees beside me, son, Ise gwine t whisper in your ears.’ ”
 An old sister cries, “Ah, Lord.”
 ===Chinese===
-“他把我召到身边说：‘跪到俺身边来，孩子，俺要凑你耳朵说悄悄话。’”
-一位老姊妹喊道：“啊，主啊。”
+
+「他把我召到身边说：『跪到俺身边来，孩子，俺要凑你耳朵说悄悄话。』」
+一位老姊妹喊道：「啊，主啊。」
 
 ===Original===
 “ ‘Ise agwine t whisper in your ears,’ he said, an I replied, ‘Thy will be done on earth as it is in heaven.’ ”
 “Ah, Lord. Amen. Amen.”
 ===Chinese===
-“‘俺要凑你耳朵说悄悄话，’他说，俺就回：‘愿你的旨意行在地上，如同行在天上。’”
-“啊，主啊。阿门。阿门。”
+
+「『俺要凑你耳朵说悄悄话，』他说，俺就回：『愿你的旨意行在地上，如同行在天上。』」
+「啊，主啊。阿门。阿门。」
 
 ===Original===
 “An Lord Jesus whispered strange good words deep down, O way down deep, deep in my ears. An He said, ‘Tell em till you feel your throat on fire.’ I saw a vision. I saw a man arise, an he was big an black an powerful﻿—”
 Someone yells, “Preach it, preacher, preach it!”
 ===Chinese===
-“主耶稣就悄声说些好而奇怪的话，在深底，哦，一直到底，到底，俺耳朵的深底。他说：‘讲给他们听，直讲到你觉得喉咙着火。’俺看见一个异象。俺看见一个人站起来，他又高又黑又壮——”
-有人喊：“讲下去，传道人，讲下去！”
+
+「主耶稣就悄声说些好而奇怪的话，在深底，哦，一直到底，到底，俺耳朵的深底。他说：『讲给他们听，直讲到你觉得喉咙着火。』俺看见一个异象。俺看见一个人站起来，他又高又黑又壮——」
+有人喊：「讲下去，传道人，讲下去！」
 
 ===Original===
 “﻿—but his head was caught up in th clouds. An while he was agazin at th heavens, heart filled up with th Lord, some little white-ant biddies came an tied his feet to chains. They led him t th coast, they led him t th sea, they led him across th ocean an they didnt set him free. The old coast didnt miss him, an th new coast wasnt free, he left the old-coast brothers, t give birth t you an me. O Lord, great God Almighty, t give birth t you an me.”
 ===Chinese===
-“——可他的头叫云彩夹住了。他正朝天望，心里装满了主，一群小小的白蚂蚁就来把他的脚拴上了锁链。他们领他到海岸，领他到海边，领他过了大海，也没放他自由。老海岸没惦记他，新海岸也不自由，他别下老海岸的弟兄，来生下你和我。哦主啊，伟大的全能上帝，来生下你和我。”
+
+「——可他的头叫云彩夹住了。他正朝天望，心里装满了主，一群小小的白蚂蚁就来把他的脚拴上了锁链。他们领他到海岸，领他到海边，领他过了大海，也没放他自由。老海岸没惦记他，新海岸也不自由，他别下老海岸的弟兄，来生下你和我。哦主啊，伟大的全能上帝，来生下你和我。」
 
 ===Original===
 Barlo pauses. Old gray mothers are in tears. Fragments of melodies are being hummed. White folks are touched and curiously awed. Off to themselves, white and black preachers confer as to how best to rid themselves of the vagrant, usurping fellow. Barlo looks as though he is struggling to continue. People are hushed. One can hear weevils work. Dusk is falling rapidly, and the customary store lights fail to throw their feeble glow across the gray dust and flagging of the Georgia town. Barlo rises to his full height. He is immense. To the people he assumes the outlines of his visioned African. In a mighty voice he bellows:
 “Brothers an sisters, turn your faces t th sweet face of the Lord, an fill your hearts with glory. Open your eyes an see th dawnin of th mornin light. Open your ears﻿—”
 ===Chinese===
+
 巴洛停顿下来。灰白头发的老母亲们落了泪。人们哼着曲调的碎片。白人们被打动了，又生出奇异的敬畏。白人和黑人的传道人们躲到一旁，商量怎么打发这个流浪的、僭越的家伙最妥当。巴洛看去像在挣扎着往下讲。人们屏息静气。听得见棉铃象甲啃噬的声音。暮色落得很快，店铺惯常的灯火，照不亮佐治亚镇灰扑扑的尘土和街石了。巴洛直起身，站到他的整个高度。他高大魁伟。在人们眼里，他显出他异象中那个非洲人的轮廓。他用洪亮的嗓音吼道：
-“弟兄们姊妹们，把你们的脸转向主甜蜜的脸，让心里盛满荣耀。睁开眼，看清晨光的破晓。张开耳朵——”
+「弟兄们姊妹们，把你们的脸转向主甜蜜的脸，让心里盛满荣耀。睁开眼，看清晨光的破晓。张开耳朵——」
 
 ===Original===
 Years afterwards Esther was told that at that very moment a great, heavy, rumbling voice actually was heard. That hosts of angels and of demons paraded up and down the streets all night. That King Barlo rode out of town astride a pitch-black bull that had a glowing gold ring in its nose. And that old Limp Underwood, who hated niggers, woke up next morning to find that he held a black man in his arms. This much is certain: an inspired Negress, of wide reputation for being sanctified, drew a portrait of a black madonna on the courthouse wall. And King Barlo left town. He left his image indelibly upon the mind of Esther. He became the starting point of the only living patterns that her mind was to know.
@@ -1138,6 +1158,7 @@ African Guardian of Souls,
 
  Shouts hosanna.
 ===Chinese===
+
 非洲的灵魂守护神，
  
 
@@ -1147,7 +1168,7 @@ African Guardian of Souls,
  大啖一种陌生的木薯，
  
 
- 屈从于一些新词，和一个软弱的“帕拉布拉”（palabra），
+ 屈从于一些新词，和一个软弱的「帕拉布拉」（palabra），
  
 
  出自一位白脸讥诮的神——
@@ -1345,8 +1366,9 @@ Nothing I did seemed able to change Avey’s indifference to me. I played basket
 The next time I came close to her was the following summer at Harpers Ferry. We were sitting on a flat projecting rock they give the name of Lover’s Leap. Someone is supposed to have jumped off it. The river is about six hundred feet beneath. A railroad track runs up the valley and curves out of sight where part of the mountain rock had to be blasted away to make room for it. The engines of this valley have a whistle, the echoes of which sound like iterated gasps and sobs. I always think of them as crude music from the soul of Avey. We sat there holding hands. Our palms were soft and warm against each other. Our fingers were not tight. She would not let them be. She would not let me twist them. I wanted to talk. To explain what I meant to her. Avey was as silent as those great trees whose tops we looked down upon. She has always been like that. At least, to me. I had the notion that if I really wanted to, I could do with her just what I pleased. Like one can strip a tree. I did kiss her. I even let my hands cup her breasts. When I was through, she’d seek my hand and hold it till my pulse cooled down. Evening after evening we sat there. I tried to get her to talk about that college feller. She never would. There was no set time to go home. None of my family had come down. And as for hers, she didnt give a hang about them. The general gossips could hardly say more than they had. The boardinghouse porch was always deserted when we returned. No one saw us enter, so the time was set conveniently for scandal. This worried me a little, for I thought it might keep Avey from getting an appointment in the schools. She didnt care. She had finished normal school. They could give her a job if they wanted to. As time went on, her indifference to things began to pique me; I was ambitious. I left the Ferry earlier than she did. I was going off to college. The more I thought of it, the more I resented, yes, hell, thats what it was, her downright laziness. Sloppy indolence. There was no excuse for a healthy girl taking life so easy. Hell! she was no better than a cow. I was certain that she was a cow when I felt an udder in a Wisconsin stock-judging class. Among those energetic Swedes, or whatever they are, I decided to forget her. For two years I thought I did. When I’d come home for the summer she’d be away. And before she returned, I’d be gone. We never wrote; she was too damned lazy for that. But what a bluff I put up about forgetting her. The girls up that way, at least the ones I knew, havent got the stuff: they dont know how to love. Giving themselves completely was tame beside just the holding of Avey’s hand. One day I received a note from her. The writing, I decided, was slovenly. She wrote on a torn bit of notebook paper. The envelope had a faint perfume that I remembered. A single line told me she had lost her school and was going away. I comforted myself with the reflection that shame held no pain for one so indolent as she. Nevertheless, I left Wisconsin that year for good. Washington had seemingly forgotten her. I hunted Ned. Between curses, I caught his opinion of her. She was no better than a whore. I saw her mother on the street. The same old pinchbeck, jerky-gaited creature that I’d always known.
 
 ===Chinese===
+
 ---
-我再挨近她，是第二年夏天在哈珀斯渡口。我们坐在一块探出去的平岩上，人们管它叫情人跳（Lover’s Leap）。据说有人从上面跳下去过。河在下面大约六百英尺。一条铁路顺着山谷上来，拐出视线，那儿炸掉了半面山岩才腾出地方。这山谷里的火车头有一种汽笛，回声听上去像一声声倒抽气和呜咽。我一直把它们当作从艾薇灵魂里出来的粗粝的音乐。我们坐在那儿手握着手。掌心贴着掌心，又软又暖。我们的手指没有绞紧。她不让。她不让我绞。我想说话。想说明她对我意味着什么。艾薇沉默，像那些我们从顶上俯望的大树。她一向是这样。至少，对我。我有个念头：只要我真想，我就可以对她为所欲为。像人可以剥光一棵树那样。我确实吻了她。我甚至让我的手捧住她的乳房。完事之后，她会找回我的手，握着，直到我的脉搏冷静下来。一个傍晚又一个傍晚，我们坐在那儿。我劝她谈谈那个大学生。她从来不谈。回家没有定时的钟点。我家里没人下来。至于她家里，她压根儿不在乎。嚼舌根的人能说的，也不过已经说过的那些。我们回去时，寄宿公寓的门廊总是空的。没人看见我们进门，闲话的时辰倒正合适。这让我有点担心，怕误了艾薇在学校里谋教职。她不在乎。她师范毕业了。他们愿意就给个工作。日子久了，她对什么都不在乎，这开始剌激我；我是有志气的。我比她早离开渡口。我要去外地上大学。越想越气，是啊，见鬼，就是这么回事，气她那份彻头彻尾的懒。稀稀拉拉的怠惰。一个健健康康的姑娘把日子过得这么松，说不过去。见鬼！她跟一头母牛差不离。我在威斯康星的家畜鉴赏课上摸到一副牛乳时，就确信她是一头母牛了。在那些精力旺盛的瑞典人——还是什么人——中间，我决定忘了她。有两年，我以为真忘了。夏天我回家，她总不在。等她回来，我又走了。我们从不通信；写信她都懒得太很。可我那副「忘了她」的架势全是虚张声势。那一带的姑娘，至少我认识的那些，缺那股劲儿：她们不会爱。跟光是握着艾薇的手一比，她们整个人交出来都算寡淡。有一天我收到她一张字条。那笔字，我看，写得邋遢。写在撕下来的半页笔记本纸上。信封上有股淡淡的香水味，我记得的。一行字告诉我，她丢了教职，要走了。我安慰自己说，像她这么懒散的人，羞耻里没有疼。话虽如此，那年我还是永远离开了威斯康星。华盛顿好像把她忘了。我找到内德。在他的咒骂缝里，我拼出了他对她的评语：她跟一个婊子差不离。我在街上见过她妈。还是那个一身廉价货、走路一颠一颠的老东西，跟我一向知道的一样。
+我再挨近她，是第二年夏天在哈珀斯渡口。我们坐在一块探出去的平岩上，人们管它叫情人跳（Lover's Leap）。据说有人从上面跳下去过。河在下面大约六百英尺。一条铁路顺着山谷上来，拐出视线，那儿炸掉了半面山岩才腾出地方。这山谷里的火车头有一种汽笛，回声听上去像一声声倒抽气和呜咽。我一直把它们当作从艾薇灵魂里出来的粗粝的音乐。我们坐在那儿手握着手。掌心贴着掌心，又软又暖。我们的手指没有绞紧。她不让。她不让我绞。我想说话。想说明她对我意味着什么。艾薇沉默，像那些我们从顶上俯望的大树。她一向是这样。至少，对我。我有个念头：只要我真想，我就可以对她为所欲为。像人可以剥光一棵树那样。我确实吻了她。我甚至让我的手捧住她的乳房。完事之后，她会找回我的手，握着，直到我的脉搏冷静下来。一个傍晚又一个傍晚，我们坐在那儿。我劝她谈谈那个大学生。她从来不谈。回家没有定时的钟点。我家里没人下来。至于她家里，她压根儿不在乎。嚼舌根的人能说的，也不过已经说过的那些。我们回去时，寄宿公寓的门廊总是空的。没人看见我们进门，闲话的时辰倒正合适。这让我有点担心，怕误了艾薇在学校里谋教职。她不在乎。她师范毕业了。他们愿意就给个工作。日子久了，她对什么都不在乎，这开始刺激我；我是有志气的。我比她早离开渡口。我要去外地上大学。越想越气，是啊，见鬼，就是这么回事，气她那份彻头彻尾的懒。稀稀拉拉的怠惰。一个健健康康的姑娘把日子过得这么松，说不过去。见鬼！她跟一头母牛差不离。我在威斯康星的家畜鉴赏课上摸到一副牛乳时，就确信她是一头母牛了。在那些精力旺盛的瑞典人——还是什么人——中间，我决定忘了她。有两年，我以为真忘了。夏天我回家，她总不在。等她回来，我又走了。我们从不通信；写信她都懒得要命。可我那副「忘了她」的架势全是虚张声势。那一带的姑娘，至少我认识的那些，缺那股劲儿：她们不会爱。跟光是握着艾薇的手一比，她们整个人交出来都算寡淡。有一天我收到她一张字条。那笔字，我看，写得邋遢。写在撕下来的半页笔记本纸上。信封上有股淡淡的香水味，我记得的。一行字告诉我，她丢了教职，要走了。我安慰自己说，像她这么懒散的人，羞耻里没有疼。话虽如此，那年我还是永远离开了威斯康星。华盛顿好像把她忘了。我找到内德。在他的咒骂缝里，我拼出了他对她的评语：她跟一个婊子差不离。我在街上见过她妈。还是那个一身廉价货、走路一颠一颠的老东西，跟我一向知道的一样。
 
 ===Original===
 ---
@@ -1409,11 +1431,12 @@ Within this black hive to-night
  And curl forever in some far-off farmyard flower.
 
 ===Chinese===
+
 今夜，在这黑色的蜂巢里 
 
  有一百万只蜜蜂嗡嗡蜂拥； 
 
- 蜜蜂进进出出着月亮， 
+ 蜜蜂出出进进月亮， 
 
  蜜蜂逃出月亮， 
 
@@ -1598,10 +1621,11 @@ And her singing is of canebrake loves and mangrove feastings.
 The walls press in, singing. Flesh of a throbbing body, they press close to John and Dorris. They close them in. John’s heart beats tensely against her dancing body. Walls press his mind within his heart. And then, the shaft of light goes out the window high above him. John’s mind sweeps up to follow it. Mind pulls him upward into dream.
 
 ===Chinese===
+
 多丽丝跳着。她忘了她的花招。她跳着。
 荣耀之歌是她四肢的肌肉。
 她的歌唱的是甘蔗林里的爱和红树林里的宴饮。
-墙唱着，挤进来。它们是一个悸动身体的肉，紧紧贴住约翰和多丽丝。把它们围在当中。约翰的心紧张地贴着她舞动的身体跳。墙把他的头脑压进他的心里。然后，那道光柱从头顶高处的窗户熄了出去。约翰的心思一扫而起，追上去。心思把他往上拽，拽进梦。
+墙唱着，挤进来。它们是一个悸动身体的肉，紧紧贴住约翰和多丽丝。把他们围在当中。约翰的心紧张地贴着她舞动的身体跳。墙把他的头脑压进他的心里。然后，那道光柱从头顶高处的窗户熄了出去。约翰的心思一扫而起，追上去。心思把他往上拽，拽进梦。
 
 ===Original===
 Dorris dances﻿ ﻿…
@@ -2079,9 +2103,10 @@ She swings away from him to the girl captain.
 “Helen, I want to play, and you must let me. This is the first time I’ve asked and I dont see why﻿—”
 
 ===Chinese===
+
 「可是，黑尔小姐，你请过假了——」
 「是请过，博因顿先生，可是——」
-——你能打篮球，却病得操练不了。」
+「——你能打篮球，却病得操练不了。」
 「您要这么说也行。」
 她一转身，甩开他，走向姑娘队长。
 「海伦，我要打球，你得让我上。这是我头一回开口，我不明白为什么——」
@@ -2255,7 +2280,8 @@ Kabnis pours water on the flames and blows his lamp out. He picks up a poker and
 Kabnis sleeps. The winds, like soft-voiced vagrant poets sing:
 
 ===Chinese===
-「好啊，我算是服了。这个鬼地方真要把我治住了。来吧，拉尔夫老伙计，振作起来。夜长不到头。谢天谢地。已经是礼拜天了。这辈子头一回，我盼着礼拜天来。什么日子啊。这下面可没有躲教堂这一说。好嘛，我要见哈尔西和莱曼，还能吃顿像样的饭。这算点安慰。哈尔西是个顶好的家伙。可没法跟他谈心。基督的世界里，我到底能跟谁谈？一只母鸡。上帝。我自己……我快疯了，这没跑。来吧，拉尔夫，进屋去，让自己睡着。来吧……进门……这就对了。把拨火棍放下。搁那儿。好。钻进被单。闭上眼。什么都别想……好长时间……什么都没有，什么都没有。连「什么都不想」都别想。空白。连空白都不要。数数。不，不能数。没有……空白……没有……空白……没有星星的空间。不，什么都没有……什么都没有……」
+
+「好啊，我算是服了。这个鬼地方真要把我治住了。来吧，拉尔夫老伙计，振作起来。夜长不到头。谢天谢地。已经是礼拜天了。这辈子头一回，我盼着礼拜天来。什么日子啊。这下面可没有躲教堂这一说。好嘛，我要见哈尔西和莱曼，还能吃顿像样的饭。这算点安慰。哈尔西是个顶好的家伙。可没法跟他谈心。基督的世界里，我到底能跟谁谈？一只母鸡。上帝。我自己……我快疯了，这没跑。来吧，拉尔夫，进屋去，让自己睡着。来吧……进门……这就对了。把拨火棍放下。搁那儿。好。钻进被单。闭上眼。什么都别想……好长时间……什么都没有，什么都没有。连『什么都不想』都别想。空白。连空白都不要。数数。不，不能数。没有……空白……没有……空白……没有星星的空间。不，什么都没有……什么都没有……」
 卡布尼斯睡着了。风，像嗓音轻柔的流浪诗人，唱着：
 
 ===Original===

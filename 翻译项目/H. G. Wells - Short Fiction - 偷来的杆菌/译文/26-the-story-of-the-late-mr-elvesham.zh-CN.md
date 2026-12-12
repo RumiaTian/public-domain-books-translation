@@ -222,11 +222,9 @@ I put the rouleau on my dressing-table, sat on my bed, and began to take off my 
 
 我在门厅里摸错了放蜡烛和火柴的那一边，还对自己房间究竟在哪一层也起了疑。“我是醉了，”我说，“这没跑了，”还在楼梯上无谓地绊了一跤以印证这一论断。
 
-头一眼看去，我的屋子似乎很陌生。“胡扯！”我说着，四下张望。我似乎凭着使劲把自己拉了回来，那种古怪的幻影感便化作了具体而熟悉的一切。旧镜子还在，镜框角上插着我那些关于蛋白照片的笔记，我那套平日穿的旧衣裳东一件西一件地扔在地板上。可到底不那么真切。我感到一种愚蠢的念头正想钻进我脑子里——仿佛我正坐在一列刚刚停下的火车车厢里，正从车窗里向外张望某个陌生的车站。我紧紧抓住床栏杆来给自己壮胆。“也许是千里眼，”我说，“我得给心灵研究学会（Psychical Research Society）写信。”
+头一眼看去，我的屋子似乎很陌生。“胡扯！”我说着，四下张望。我似乎凭着使劲把自己拉了回来，那种古怪的幻影感便化作了具体而熟悉的一切。旧镜子还在，镜框角上插着我那些关于白蛋白的笔记，我那套平日穿的旧衣裳东一件西一件地扔在地板上。可到底不那么真切。我感到一种愚蠢的念头正想钻进我脑子里——仿佛我正坐在一列刚刚停下的火车车厢里，正从车窗里向外张望某个陌生的车站。我紧紧抓住床栏杆来给自己壮胆。“也许是千里眼，”我说，“我得给心灵研究学会（Psychical Research Society）写信。”
 
 我把那卷钱放在梳妆台上，坐在床沿上开始脱靴子。仿佛我此刻感觉的这幅图画，是画在另一幅正想透出来的图画之上。“见鬼！”我说，“要么是我的神智出了毛病，要么就是我一个人同时分在两个地方了？”脱了一半衣裳，我把那包药粉扔进一只杯子里，一饮而尽。它嘶嘶地冒着泡，变成一种荧光般的琥珀色。还没上床，我的心已经安定下来。我感到枕头贴在脸颊上，随后我必定就那么睡着了。
-
----
 
 ===Original===
 I awoke abruptly out of a dream of strange beasts, and found myself lying on my back. Probably everyone knows that dismal, emotional dream from which one escapes, awake indeed, but strangely cowed. There was a curious taste in my mouth, a tired feeling in my limbs, a sense of cutaneous discomfort. I lay with my head motionless on my pillow, expecting that my feeling of strangeness and terror would pass away, and that I should then doze off again to sleep. But instead of that, my uncanny sensations increased. At first I could perceive nothing wrong about me. There was a faint light in the room, so faint that it was the very next thing to darkness, and the furniture stood out in it as vague blots of absolute darkness. I stared with my eyes just over the bedclothes.
@@ -316,9 +314,7 @@ A curious weariness asserted itself. I sat down and stared at the garments flung
 
 写字台的抽屉都锁着。它的旋转台面也锁着。我看不出钥匙放在哪里，裤兜里也摸不着。我立刻拖着脚步回到卧室，翻遍了那套晚礼服，又翻遍了能找到的所有衣裳的口袋。我急不可耐，翻完之后这屋子看上去倒像是遭了贼。不仅没有钥匙，连一个硬币、一片纸也没有——只有昨夜那顿晚餐的账单，上面盖着“已收讫”的戳。
 
-一种古怪的倦意涌了上来。我坐下来，盯着东一件西一件扔着的、口袋被翻了个底朝天的衣裳。我最初那阵狂热已经消退了。我每时每刻都更清楚地认识到敌人的计划何等精密，更清楚地看到自己的处境何等无望。我挣扎着站起来，一瘸一拐地又赶回书房。楼梯上一个女佣正在拉百叶帘。我想她被我脸上的神情吓了一跳。我把书房门一关，抄起一根拨火棍，便朝写字台砸去。他们便是这般发现我的：台面被劈开了，锁被砸烂了，信件被从格子里扯出来，扔得满屋都是。我那老朽的狂怒把笔和别的轻巧文具摔得四处都是，还打翻了墨水。此外，炉台上一只大花瓶也碎了——我不知道是怎么打的。我找不到支票簿，找不到钱，找不到任何一点有助于我夺回身体的东西。我正疯狂地砸着抽屉，管家带着两个女仆闯了进来。
-
----
+一种古怪的倦意涌了上来。我坐下来，盯着东一件西一件扔着的、口袋被翻了个底朝天的衣裳。我最初那阵狂热已经消退了。我每时每刻都更清楚地认识到敌人的计划何等精密，更清楚地看到自己的处境何等无望。我挣扎着站起来，一瘸一拐地又赶回书房。楼梯上一个女佣正在拉百叶帘。我想她被我脸上的神情吓了一跳。我把书房门一关，抄起一根拨火棍，便朝写字台砸去。他们便是这般发现我的：台面被劈开了，锁被砸烂了，信件被从格子里扯出来，扔得满屋都是。我那老朽的狂怒把笔和别的轻巧文具摔得四处都是，还打翻了墨水。此外，炉台上一只大花瓶也碎了——我不知道是怎么打碎的。我找不到支票簿，找不到钱，找不到任何一点有助于我夺回身体的东西。我正疯狂地砸着抽屉，管家带着两个女仆闯了进来。
 
 ===Original===
 That simply is the story of my change. No one will believe my frantic assertions. I am treated as one demented, and even at this moment I am under restraint. But I am sane, absolutely sane, and to prove it I have sat down to write this story minutely as the things happened to me. I appeal to the reader, whether there is any trace of insanity in the style or method, of the story he has been reading. I am a young man locked away in an old man’s body. But the clear fact is incredible to everyone. Naturally I appear demented to those who will not believe this, naturally I do not know the names of my secretaries, of the doctors who come to see me, of my servants and neighbours, of this town (wherever it is) where I find myself. Naturally I lose myself in my own house, and suffer inconveniences of every sort. Naturally I ask the oddest questions. Naturally I weep and cry out, and have paroxysms of despair. I have no money and no cheque-book. The bank will not recognise my signature, for I suppose that, allowing for the feeble muscles I now have, my handwriting is still Eden’s. These people about me will not let me go to the bank personally. It seems, indeed, that there is no bank in this town, and that I have an account in some part of London. It seems that Elvesham kept the name of his solicitor secret from all his household. I can ascertain nothing. Elvesham was, of course, a profound student of mental science, and all my declarations of the facts of the case merely confirm the theory that my insanity is the outcome of overmuch brooding upon psychology. Dreams of the personal identity indeed! Two days ago I was a healthy youngster, with all life before me; now I am a furious old man, unkempt, and desperate, and miserable, prowling about a great, luxurious, strange house, watched, feared, and avoided as a lunatic by everyone about me. And in London is Elvesham beginning life again in a vigorous body, and with all the accumulated knowledge and wisdom of threescore and ten. He has stolen my life.
@@ -335,8 +331,6 @@ One desperate experiment I am about to try. I sit writing here before putting th
 究竟发生了什么，我并不清楚。书房里有几卷手写的笔记，大多是关于记忆心理学的，还有几部分不知是计算还是密码，用的符号我全然看不懂。有几处迹象表明他也涉猎数学哲学。我猜，他已把全部记忆——构成他整个人格的那一堆积淀——从他那颗枯萎的老脑搬进了我的脑里，相应地，也把我的搬进了他丢弃的那副皮囊里。也就是说，实际上他换了身体。可这样的转换何以可能，已超出我的哲学所能理解的范围。我整个思想生涯都是唯物论的，可忽然间，这里就有一个明明白白的例子，证明人与肉体可以分离。
 
 我要做一个孤注一掷的试验。我坐在这里写下这些，是着手之前的事。今早，靠着早餐时偷藏的一把餐刀，我成功地撬开了这张被砸烂的写字台里一个颇为显眼的暗抽屉。我只找到一只小小的绿色玻璃瓶，里面装着白色粉末。瓶颈上缠着一张标签，上面写着这么一个词：“*解脱（Release）*。”这也许是——极可能就是——毒药。我能理解埃尔弗沙姆把毒药放在我手边，若不是这般小心藏匿，我本该断定他的用意正是借此除掉唯一能指证他的活口。这个人实际上已经解决了长生不死的问题。若非命运作对，他将活在我的身体里直到它衰老，然后再把它抛开，换上另一个受害者的青春和气力。想起他的冷酷无情，那不断累积的经验……实在可怕。他从一具身体跳到另一具身体，已经跳了多久？……可我写累了。那粉末似乎溶于水。味道倒不难喝。
-
----
 
 ===Original===
 There the narrative found upon Mr. Elvesham’s desk ends. His dead body lay between the desk and the chair. The latter had been pushed back, probably by his last convulsions. The story was written in pencil and in a crazy hand, quite unlike his usual minute characters. There remain only two curious facts to record. Indisputably there was some connection between Eden and Elvesham, since the whole of Elvesham’s property was bequeathed to the young man. But he never inherited. When Elvesham committed suicide, Eden was, strangely enough, already dead. Twenty-four hours before, he had been knocked down by a cab and killed instantly, at the crowded crossing at the intersection of Gower Street and Euston Road. So that the only human being who could have thrown light upon this fantastic narrative is beyond the reach of questions. Without further comment I leave this extraordinary matter to the reader’s individual judgment.

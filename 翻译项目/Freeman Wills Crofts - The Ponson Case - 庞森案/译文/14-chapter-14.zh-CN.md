@@ -640,7 +640,7 @@ Jimmy Daunt, who sat beside her, seemed the more nervous of the two. He was extr
 Mr. Clayton, who sat next to Daunt, was anxious too. He devoutly hoped that after all the fuss and trouble of his visit to London, he should be able to give a decided opinion﻿—to say definitely whether the man he was to see was or was not Dale.
 
 ===Chinese===
-坐在多恩特身旁的克莱顿先生，心里也不塌实。他虔诚地盼望，这趟劳师动众的伦敦之行，到头来自己能给出一个明确的意见——断然说出将见到的那人究竟是不是戴尔。
+坐在多恩特身旁的克莱顿先生，心里也不踏实。他虔诚地盼望，这趟劳师动众的伦敦之行，到头来自己能给出一个明确的意见——断然说出将见到的那人究竟是不是戴尔。
 
 ===Original===
 On the other side of Tanner sat Chief Inspector Edgar. On Tanner reporting what he proposed to do, the latter had expressed a desire to be present. He it was who had suggested having the meeting at the Yard, in order to avoid the necessity of Miss Drew’s visiting the prison. But he took no part in the proceedings, Tanner conducting all the business.
@@ -664,7 +664,7 @@ When the visitors had been introduced to each other, Tanner rose, and bowing to 
 A roll top desk was placed at right angles to the wall beside the large double window, and Mr. Clayton crossed over and sat down on the swing chair, bending forward as if to write. Anyone entering would see only his stooped shoulders, and the back of his head, but when he swung round his features would be fully lighted from the window. The others placed themselves with their backs to the light, and in view of the door. When he was satisfied as to the position of each, Tanner pressed a bell and a sergeant of the police entered.
 
 ===Chinese===
-一张卷盖式书桌安放在大楼窗旁、与墙壁成直角的地方。克莱顿先生走过去，在转椅上坐下，俯身向前，作势欲写。进门的人只能看见他佝偻的双肩和后脑勺，而他一转身，窗光便会把他的面容照个通亮。其余诸人背光而坐，正对房门。坦纳见各人位置妥帖，便按了铃，一名警佐走了进来。
+一张卷盖式书桌安放在大双扇窗旁、与墙壁成直角的地方。克莱顿先生走过去，在转椅上坐下，俯身向前，作势欲写。进门的人只能看见他佝偻的双肩和后脑勺，而他一转身，窗光便会把他的面容照个通亮。其余诸人背光而坐，正对房门。坦纳见各人位置妥帖，便按了铃，一名警佐走了进来。
 
 ===Original===
 “You may bring him in now.”

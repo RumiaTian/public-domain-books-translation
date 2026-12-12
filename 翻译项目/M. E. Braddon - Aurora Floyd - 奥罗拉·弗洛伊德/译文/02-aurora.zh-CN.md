@@ -1,4 +1,4 @@
-## II Aurora / II 奥罗拉
+## II Aurora / 二 奥罗拉
 ===Original===
 
 The child which Eliza Floyd left behind her, when she was so suddenly taken away from all earthly prosperity and happiness, was christened Aurora. The romantic-sounding name had been a fancy of poor Eliza’s; and there was no caprice of hers, however trifling, that had not always been sacred with her adoring husband, and that was not doubly sacred now. The actual intensity of the widower’s grief was known to no creature in this lower world. His nephews and his nephews’ wives paid him pertinacious visits of condolence; nay, one of these nieces by marriage, a good motherly creature, devoted to her husband, insisted on seeing and comforting the stricken man. Heaven knows whether her tenderness did convey any comfort to that shipwrecked soul! She found him like a man who had suffered from a stroke of paralysis, torpid, almost imbecile. Perhaps she took the wisest course that could possibly have been taken. She said little to him upon the subject of his affliction; but visited him frequently, patiently sitting opposite to him for hours at a time, he and she talking of all manner of easy conventional topics﻿—the state of the country, the weather, a change in the ministry, and such subjects as were so far remote from the grief of his life, that a less careful hand than Mrs. Alexander Floyd’s could have scarcely touched upon the broken chords of that ruined instrument, the widower’s heart.
@@ -27,7 +27,7 @@ Miss Floyd knew very little of her poor mother’s history. There was a picture 
 ===Chinese===
 
 那一头浓密的蓝黑头发，纵然从一副按常人标准嫌低的额头上拢开，又有什么要紧？骨相学家会告诉你，这是一颗高贵的头；雕塑家还要补一句：它安在克娄巴特拉式的喉咙上。
-弗洛伊德小姐对她可怜母亲的身世，所知极少。银行家的至圣所里挂着一幅炭笔画像，画的是全盛年华的伊莱扎；可画像讲不出它主人的来历，奥罗拉也从没听说过什么商船船长、利物浦的寒酸寓所、开杂货铺的严厉姑妈、人造花的活计和外省的戏台。从没有人告诉她：她外祖父姓普罗德（Prodder）；她母亲演过朱丽叶，台底下坐的是工厂工人，报酬每夜两先令四便士，还时有时无。郡里的世家们接纳这位阔银行家的继承人，对她十分捧场；可她们也毫不迟疑地说：奥罗拉是地道的她妈的女儿，血里带着演戏和骑马的污点，带着亮片和锯末的腥气。实情是：弗洛伊德小姐还没出育儿室，就已显出十足的要「野」起来的趋势。六岁，她撇下布娃娃，讨了一匹摇木马。十岁，她谈起波音达犬、塞特犬、猎狐犬、猎兔犬、比格犬来滔滔不绝，却偏要忘掉耶路撒冷毁于哪个罗马皇帝之手、阿拉贡的凯瑟琳离婚时教皇的使节是谁，把女家庭教师逼到绝望的边上。十一岁，她毫不客气地说伦菲尔德马房的马是一厩劣马。十二岁，她在父亲的仆役们中间凑了半克朗，进了德比马的抽签赌，还雄赳赳抽中了头马。十三岁，她跟着表哥安德鲁越野骑马——安德鲁是克罗伊登猎队的人。银行家看着女儿在这些可疑的本事上日日精进，不是不痛心；可她那么美，那么坦白无畏，那么慷慨、深情、真诚，他狠不下心告诉她：她并不是他盼她成为的样子。
+弗洛伊德小姐对她可怜母亲的身世，所知极少。银行家的至圣所里挂着一幅炭笔画像，画的是全盛年华的伊莱扎；可画像讲不出它主人的来历，奥罗拉也从没听说过什么商船船长、利物浦的寒酸寓所、开杂货铺的严厉姑妈、人造花的活计和外省的戏台。从没有人告诉她：她外祖父姓普罗德（Prodder）；她母亲演过朱丽叶，台底下坐的是工厂工人，报酬每夜四先令两便士，还时有时无。郡里的世家们接纳这位阔银行家的继承人，对她十分捧场；可她们也毫不迟疑地说：奥罗拉是地道的她妈的女儿，血里带着演戏和骑马的污点，带着亮片和锯末的腥气。实情是：弗洛伊德小姐还没出育儿室，就已显出十足的要「野」起来的趋势。六岁，她撇下布娃娃，讨了一匹摇木马。十岁，她谈起波音达犬、塞特犬、猎狐犬、猎兔犬、比格犬来滔滔不绝，却偏要忘掉耶路撒冷毁于哪个罗马皇帝之手、阿拉贡的凯瑟琳离婚时教皇的使节是谁，把女家庭教师逼到绝望的边上。十一岁，她毫不客气地说伦菲尔德马房的马是一厩劣马。十二岁，她在父亲的仆役们中间凑了半克朗，进了德比马的抽签赌，还雄赳赳抽中了头马。十三岁，她跟着表哥安德鲁越野骑马——安德鲁是克罗伊登猎队的人。银行家看着女儿在这些可疑的本事上日日精进，不是不痛心；可她那么美，那么坦白无畏，那么慷慨、深情、真诚，他狠不下心告诉她：她并不是他盼她成为的样子。
 
 ===Original===
 
@@ -57,7 +57,7 @@ Three days after this, upon the 14th of June, 1856, Mr.
 可是叫这些偷窥的眼睛耳朵得意的，少得很。奥罗拉没等马夫下马搀扶，轻身落地；那匹两肋起伏、白沫斑斑的栗马，被牵去马房了。
 弗洛伊德先生望着马夫和两匹马没进通往马厩院的大门，才很平静地说：「这匹牲口，你没有好好待它，奥罗拉。骑六个钟头，于它于你都不好。你的马夫该懂点事，不该容你。」他引路进了书房，叫女儿随他来；两人关起门密谈了一个多钟头。
 第二天一早，弗洛伊德小姐的女家庭教师离开了费尔登伍德；早饭和午饭之间，银行家去了一趟马房，查看女儿心爱的那匹栗色母马——一匹筋骨峥嵘的漂亮小母马，本是照赛马调教的。牲口拉伤了筋，走起来瘸。弗洛伊德先生叫来女儿的马夫，当场结了工钱，把他辞了。年轻人一句不辩，径自回下房，脱了号衣，收拾一只旅行毯包，没同仆役同伴们道一声别就走了——同伴们把这番怠慢记了仇，断定他本就是个阴沉的畜生，一向眼高于顶，不配吃这碗饭。
-此后第三天，一八五六年六月十四日，弗洛伊德
+此后第三天，1856 年 6 月 14 日，弗洛伊德
 
 ===Original===
 
@@ -71,7 +71,7 @@ He looks again and again at his watch, and pauses in his walk to listen to Becke
 ===Chinese===
 
 先生携女儿离开费尔登伍德去了巴黎。奥罗拉被送进一所昂贵而排他的新教女子修成学堂，莱斯帕尔姐妹开办，在圣多米尼克街一座前庭后园的堂皇宅邸里，去补完她那很不完备的教育。
-弗洛伊德小姐在这所巴黎修成学堂一住就是一年零两个月；时当一八五七年八月末，银行家又一次走在红砖宅窄窗前的长石露台上，这回等的是奥罗拉从巴黎归来。仆人们对他不亲自渡海接女儿，颇为称奇；又觉得小姐无人陪侍地独自旅行，有损这家的体面。
+弗洛伊德小姐在这所巴黎修成学堂一住就是一年零两个月；时当 1857 年八月末，银行家又一次走在红砖宅窄窗前的长石露台上，这回等的是奥罗拉从巴黎归来。仆人们对他不亲自渡海接女儿，颇为称奇；又觉得小姐无人陪侍地独自旅行，有损这家的体面。
 「一个可怜的宝贝小东西，对这万恶的世界懂得不比天真的婴孩多，」女管家说，「独自夹在一群长髭的法国佬中间！」
 阿奇博尔德·马丁·弗洛伊德在一天之内就老了——他妻子去世那可怕的、意外的一天；可就连那场丧恸，于他的打击，也几乎比不上女儿奥罗拉这十四个月的离家。
 兴许因为六十五岁上，轻一点的悲他也经不起了；可细看他的人都说，女儿不在，他沮丧得几乎同女儿死了一样。便是此刻，他在这宽阔的露台上踱来踱去，景色在他眼前铺展，在落日泼洒给万物的绯红光辉里模糊地化开；便是此刻，他一个钟头一个钟头、几乎一刻一刻地盼着把独女搂进怀里，阿奇博尔德·弗洛伊德的神情，仍是焦灼多过欢喜。

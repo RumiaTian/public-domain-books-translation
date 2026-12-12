@@ -6,7 +6,7 @@ On Christmas morning we all brought out our purchases and arranged them on a tab
 Our Christmas dinner consisted almost wholly of such vegetables as we proposed to raise in the coming summer. Never before were such connoisseurs of carrots, beets, onions, parsnips, and so on through almost the entire list of such winter stock as was to be obtained at our nearest greengrocery. We celebrated the day by nearly a dozen dishes which the children aided my wife in preparing. Then I had Merton figure the cost of each, and we were surprised at the cheapness of much of country fare, even when retailed in very small quantities.
 
 ===Chinese===
-圣诞节早晨，我们把各自买的礼物统统拿了出来，在一张桌子上摆开。默顿（Merton）发现墙角立着一支锃亮的单管猎枪，连带全套枪具，欢喜得简直要发狂。连小耗子（Mousie）也对着盘子里那些色彩鲜艳的花卉种子纸包高兴得叫出声来。温妮（Winnie）得到的是六只瓷蛋，好用来引诱将来要进窝下蛋的小母鸡，让它们把蛋下在人容易够着的窝里；她还对着那几只瓷蛋煞有介事地学母鸡咯咯叫，模样滑稽极了。小鲍勃西（Bobsey）自然少不了玩具和糖果，可在他的眼里，这些东西统统成了谷仓场院里天然的家畜家禽。论这一天里吞下肚的家畜家禽数目，他足以媲美霍桑（Hawthorne）《七个尖角阁的房子》里的那个小男孩——那孩子在赫普兹芭·平琼（Hepzibah Pyncheon）小姐的铺子里买下一整队姜饼骆驼和大象，一股脑儿全吃进了肚子。
+圣诞节早晨，我们把各自买的礼物统统拿了出来，在一张桌子上摆开。默顿发现墙角立着一支锃亮的单管猎枪，连带全套枪具，欢喜得简直要发狂。连小耗子也对着盘子里那些色彩鲜艳的花卉种子纸包高兴得叫出声来。温妮得到的是六只瓷蛋，好用来引诱将来要进窝下蛋的小母鸡，让它们把蛋下在人容易够着的窝里；她还对着那几只瓷蛋煞有介事地学母鸡咯咯叫，模样滑稽极了。小鲍勃西自然少不了玩具和糖果，可在他的眼里，这些东西统统成了谷仓场院里天然的家畜家禽。论这一天里吞下肚的家畜家禽数目，他足以媲美霍桑（Hawthorne）《七个尖角阁的房子》里的那个小男孩——那孩子在赫普兹芭·平琼（Hepzibah Pyncheon）小姐的铺子里买下一整队姜饼骆驼和大象，一股脑儿全吃进了肚子。
 
 我们的圣诞晚餐，几乎全由我们打算在来年夏天亲手种出来的那类蔬菜组成。胡萝卜、甜菜、洋葱、欧洲防风——凡就近菜铺里能买到的冬季菜蔬，几乎整张单子上的每一样，他们都品评得头头是道；从前哪里见过这样的行家。为庆祝这个节日，我们张罗了差不多十二道菜，由孩子们帮着妻子一起下厨。随后我让默顿把每道菜的成本逐一算清，我们不禁惊讶：许多乡土食物竟如此便宜，哪怕按极小的分量零买，价钱也不高。
 

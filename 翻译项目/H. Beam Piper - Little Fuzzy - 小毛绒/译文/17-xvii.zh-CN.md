@@ -8,7 +8,7 @@ And we’re getting married with a ready-made family, too. Four Fuzzies and a bl
 “You’re sure you really want to go to Beta?” Gerd asked. “When Napier gets this new government organized, it’ll be taking over Science Center. We could both get our old jobs back. Maybe something better.”
 
 ===Chinese===
-鲁思·奥特利斯啜了一口酸冽冰凉的鸡尾酒。真好；啊，真好，什么都好！乐声轻柔，灯光幽暗，桌子彼此隔得远远的；只有她跟赫德，谁也不来打扰他们。而且她也彻底脱身了这桩差事。出庭作证过的情报员，向来像一颗打出去的子弹，算用掉了。一年之后，等调查委员会从特兰过来，他们还会要她回去作证，不过那时候她就不再是（初级）中尉奥特利斯了，她会是赫德·范·里贝克夫人。她放下杯子，摩挲着指上的太阳石。这是一枚可爱的太阳石，而它意味着一件那么可爱的事。
+鲁思·奥特里斯啜了一口酸冽冰凉的鸡尾酒。真好；啊，真好，什么都好！乐声轻柔，灯光幽暗，桌子彼此隔得远远的；只有她跟赫德，谁也不来打扰他们。而且她也彻底脱身了这桩差事。出庭作证过的情报员，向来像一颗打出去的子弹，算用掉了。一年之后，等调查委员会从特兰过来，他们还会要她回去作证，不过那时候她就不再是（初级）中尉奥特里斯了，她会是赫德·范·里贝克夫人。她放下杯子，摩挲着指上的太阳石。这是一枚可爱的太阳石，而它意味着一件那么可爱的事。
 
 而且我们结婚还自带一个现成的家。四只小毛绒，加一只黑白花的小猫。
 
@@ -192,7 +192,7 @@ He had talked about that with the others﻿—with Flora and Fauna, and Dr. Cri
 And soon all the people would find Big Ones to live with, who would take care of them and have fun with them and love them, and give them the Wonderful Food. And with the Big Ones taking care of them, maybe more of their babies would live and not die so soon. And they would pay the Big Ones back. First they would give their love and make them happy. Later, when they learned how, they would give their help, too.
 
 ===Chinese===
-他们要回家了，回那「奇妙之地」去。自打被塞进袋子的那一夜起，他们见过许多奇妙的地方：那个到处亮堂堂、能跳得老高又落得轻轻的地方；那个遇见了他们族人所有的伙伴、玩得痛痛快快的地方。可现在，他们要回林子里那处旧的「奇妙之地」去了——一切开始的地方。
+他们要回家了，回那「奇妙之地」去。自打被塞进袋子的那一夜起，他们见过许多奇妙的地方：那个什么东西都轻飘飘、能跳得老高又落得轻轻的地方；那个遇见了他们族人所有的伙伴、玩得痛痛快快的地方。可现在，他们要回林子里那处旧的「奇妙之地」去了——一切开始的地方。
 
 他们还遇见了那么多大个子。有的大个子是坏的，可只有寥寥几个；大多数大个子都是好的。连那个杀了人的大个子，也为自己做的事难过过了；这一点他们全都确信。别的大个子把他带走了，后来他们再没见过他。
 

@@ -9,11 +9,12 @@ Coroner Benson looked at the young man curiously. Knowing him to be a stranger i
 
 Fessenden’s words caused a decided stir among his hearers, including the coroner and the two doctors.
 ===Chinese===
-验尸官本森好奇地打量着这个年轻人。他知道此人是宅中的生客，原没指望能从他那里得到什么消息。
+
+本森验尸官好奇地打量着这个年轻人。他知道此人是宅中的生客，原没指望能从他那里得到什么消息。
 
 “尊姓大名？”他平静地问道。
 
-“我叫罗伯特·费森登，纽约人，职业是律师。我昨天来梅普尔顿，是为了在卡尔顿先生的婚礼上担任伴郎。今天早上我到这里来时，并不知道夜里出了什么事；同宅中几位成员谈过之后，我觉得有几点甚为蹊跷，忍不住想查究一番。我相信自己并没有显得多事唐突，不过我承认，我天生有点侦探的直觉。您手里拿着的那张字条，有几处特别的地方，我想提请您注意。
+“我叫罗伯特·费森登，纽约人，职业是律师。我昨天来梅普尔顿，是为了在卡尔顿先生的婚礼上担任伴郎。今天早上我到这里来时，并不知道夜里出了什么事；同宅中几位成员谈过之后，我觉得有几点甚为蹊跷，忍不住想查究一番。我相信自己并没有显得多事唐突，不过我承认，我天生有点侦探的直觉。您手里拿着的那张字条，有几处特别的地方，我想提请您注意。”
 
 费森登这话令在场的人——包括验尸官和两位医生在内——明显地起了一阵骚动。
 
@@ -213,13 +214,14 @@ At his question she became greatly embarrassed. She blushed and looked down, and
 
 “Afraid that they would think somebody killed Miss Van Norman, instead of that she killed herself, as she did.”
 ===Chinese===
-“可你为什么不主动说出来？你总该如何道这事非同小可。”验尸官说这话时已近乎愠怒。的确，杜皮伊小姐隐瞒了重要的消息。
+
+“可你为什么不主动说出来？你总该知道这事非同小可。”验尸官说这话时已近乎愠怒。的确，杜皮伊小姐隐瞒了重要的消息。
 
 被他这一问，她大为狼狈。她红着脸垂下头去，随即又强自摆回那副倔强的神气，没好气地迸出一句：“我害怕。”
 
 “怕什么？”
 
-“怕人家以为是别人杀了范·诺曼小姐，而不像实情那样是她自杀的。”
+“怕人家以为是别人杀了范·诺曼小姐，而不是像实情那样，认定她是自杀。”
 
 ===Original===
 “How do you know she did?”

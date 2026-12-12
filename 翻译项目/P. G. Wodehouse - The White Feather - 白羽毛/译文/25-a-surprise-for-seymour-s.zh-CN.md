@@ -38,8 +38,9 @@ He strolled into the senior day-room after breakfast.
 “Anyone seen the *Sporter* this morning?” he inquired.
 No one had seen it.
 ===Chinese===
+
 林顿茫然地瞪望着校园操场。随即他爆出一阵狂笑。
-就在今天早晨，高年级公共活动室（senior day-room）还要为败坏宿舍名誉一事开“军事法庭”审判希恩。决议是前一天下午通过的，多半恰在他为“当日赛程中最得人心的胜利”收尾的那一刻。“这下可太妙了。”林顿说。
+就在今天早晨，高年级活动室还要为败坏宿舍名誉一事开“军事法庭”审判希恩。决议是前一天下午通过的，多半恰在他为“当日赛程中最得人心的胜利”收尾的那一刻。“这下可太妙了。”林顿说。
 他在西摩先生的一块花坛里刨出个小坑，让《体育人报》入土为安。到九点钟，这消息就会传遍全校，可要是他能瞒住高年级活动室，一直瞒到早餐后上课前那一小段工夫，那就万事大吉，他便能痛痛快快地看着宿舍的这根顶梁柱出尽洋相。他灵机一动，又把《体育人报》挖了出来，塞进口袋。
 早饭后，他溜溜达达地走进高年级活动室。
 “今儿早上有人瞧见《体育报儿》了吗？”他问道。
@@ -263,9 +264,10 @@ This tremendous announcement quite eclipsed the court-martial as an object of po
 There was a blank silence. Linton whistled softly to himself.
 The gaze of the senior day-room was concentrated on that ridge of purple beneath Sheen’s left eye.
 ===Chinese===
+
 “那这到底什么意思？‘圣保罗、哈罗与雷金荣膺殊荣。’”
 “多半说的是拳击。”林顿提示道。
-“可咱们没派人去啊。你看。重量级是哈罗得的。中量级归了圣保罗。*咦！*
+“可咱们没派人去啊。你看。重量级是哈罗得的。中量级归了圣保罗。*咦！*”
 “我的老天！”高年级活动室齐声道。
 一片茫然的寂静。林顿独自轻轻吹起口哨。
 高年级活动室众人的目光，齐刷刷聚焦在希恩左眼底下那道青紫上。
@@ -308,11 +310,12 @@ Respectful attention from the senior day-room.
 “Especially men like Stanning,” said Linton. “The same thing occurred to me. It’s lucky Drummond wasn’t here. Remember the last time, you chaps?”
 The chaps did. Stanning became an object of critical interest. After all, who *was* Stanning? What right had he to come and sit on tables in Seymour’s and interfere with the affairs of the house?
 ===Chinese===
+
 “这事怕是黄了，希恩，”林顿说，“真可惜。开头还那么多好呢。克莱顿办事从来就是一团糟。”
 “那我只想说一件事。”希恩说。
 高年级活动室恭恭敬敬地洗耳恭听。
 “我只想知道，这种事你们为什么自己不能了断，非要拉别宿舍的人进来。”
-尤其是斯坦宁这种人，”林顿说，“我也正想到这茬。幸亏德拉蒙德不在。上回那事还记得吧，各位？”
+“尤其是斯坦宁这种人，”林顿说，“我也正想到这茬。幸亏德拉蒙德不在。上回那事还记得吧，各位？”
 各位都记得。斯坦宁顿时成了众目审视的对象。说到底，斯坦宁*算老几*？他凭什么跑到西摩宿舍来往桌上一坐，插手本宿舍的事务？
 
 ===Original===
@@ -336,7 +339,8 @@ He opened the door.
 “Some are born with sprained wrists,” continued the speaker, “some achieve sprained wrists﻿—like Stanning﻿—”
 Stanning took a step towards him.
 ===Chinese===
-“可惜他们不是，”林顿说，“不然咱们在奥尔德肖特可就大获全胜了。再说他到底也没那么可怕，是不是，希恩？你两个半回合就把他打发了，对吧？想想看，斯坦宁要不是那手腕扭伤得那么是时候，他本来能有多大战绩啊。
+
+“可惜他们不是，”林顿说，“不然咱们在奥尔德肖特可就大获全胜了。再说他到底也没那么可怕，是不是，希恩？你两个半回合就把他打发了，对吧？想想看，斯坦宁要不是那手腕扭伤得那么是时候，他本来能有多大战绩啊。”
 “我说，林顿——”
 “有的人天生手腕就是扭的，”这位演说家继续道，“有的人是挣来扭的手腕——比如斯坦宁——（仿莎翁名句）”
 斯坦宁朝他跨上一步。

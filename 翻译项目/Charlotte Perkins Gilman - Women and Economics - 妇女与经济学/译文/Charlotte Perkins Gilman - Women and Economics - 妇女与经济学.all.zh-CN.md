@@ -13,12 +13,13 @@
  Living wild and free together in unreasoning delight.
 
 ===Chinese===
+
 > 在幽暗的远古年代，穿越原始的森林跋涉，
->
+
 > 灵魂尚未闪耀着照进史前的黑夜，
->
+
 > 两性之人本是平等；他们是亲爱而无畏的伙伴，
->
+
 > 一同野居而自由，生活在无思无虑的欢悦之中。
 
 ===Original===
@@ -34,12 +35,13 @@
  Ere he knew he felt, and knew he knew.
 
 ===Chinese===
+
 > 在灵魂降生、意识缓缓到来之前，
->
+
 > 在灵魂降生之前——女人也同男人一样——
->
+
 > 在他寻见知识之树、那可畏而神圣的树之前，
->
+
 > 在他知道自己有所感、知道自己有所知之前。
 
 ===Original===
@@ -55,12 +57,13 @@
  That the will of man can seize you﻿—aye, and hold you fast!”
 
 ===Chinese===
+
 > 于是他对「痛苦」说：「如今我有了智慧，认得你了！
->
+
 > 只要力量与智慧还在，我便不再受苦！」
->
+
 > 于是他对「快乐」说：「我强大，我要让你看看，
->
+
 > 男人的意志能攫住你——是啊，还能将你牢牢握紧！」
 
 ===Original===
@@ -76,12 +79,13 @@
  In that early dawning after prehistoric night.
 
 ===Chinese===
+
 > 他为快乐而进食，为欢愉而饮酒。
->
+
 > 那女人呢？啊，那女人！一切欢愉的冠冕！
->
+
 > 如今是他的了——他明白这一点！他强壮得近乎疯狂，
->
+
 > 在那史前黑夜之后初绽的曙光里。
 
 ===Original===
@@ -97,12 +101,13 @@
  She should never leave him, never, till their eyes in death were dim.
 
 ===Chinese===
+
 > 她是他的——是他永远的了！那甜美而温柔的荣光！
->
+
 > 啊，他会爱她的！而她也只该爱他一人！
->
+
 > 他愿为她操劳、为她奋斗，他愿庇护她、捍卫她——
->
+
 > 她永不该离他而去，永不，直到死亡黯淡他们的双眼。
 
 ===Original===
@@ -118,12 +123,13 @@
  With all the arts and forces of earth and sky and sea.
 
 ===Chinese===
+
 > 他紧紧地、紧紧地捆缚她，好叫她永不离开；
->
+
 > 他始终使她孱弱，唯恐她强壮到足以逃走；
->
+
 > 而那奄奄欲熄的激情之焰，他使之永不熄灭，
->
+
 > 凭借大地、天空与海洋的一切技艺和力量。
 
 ===Original===
@@ -139,12 +145,13 @@
  From the freedom of the forests to the prisons of to-day!
 
 ===Chinese===
+
 > 啊，这漫长的旅程！那缓慢而可怖的世代，
->
+
 > 他们一同挣扎着攀行，盲目、伤残、一路迷途！
->
+
 > 穿过何等浩繁的一部大书，写满一百万页的耻辱，
->
+
 > 从森林的自由，直走到今日的牢狱！
 
 ===Original===
@@ -160,12 +167,13 @@
  And he never once hath seen her since the prehistoric time!
 
 ===Chinese===
+
 > 他为快乐而进食，食物却以种种疾病杀了他！
->
+
 > 他为欢愉而饮酒，酒却引路通向罪愆！
->
+
 > 那女人呢？他要握住她——他兴之所至便要占有她——
->
+
 > 而自史前时代以降，他竟一次也不曾看见过她！
 
 ===Original===
@@ -181,12 +189,13 @@
  Alone beneath his tyrants, alone above his slaves!
 
 ===Chinese===
+
 > 生命较年轻时日的那个朋友与伙伴去了，
->
+
 > 那予人安息与慰藉的、那施以援手拯救危难的，去了。
->
+
 > 他仍在徒然寻觅她，怀着一场永不死灭的饥渴；
->
+
 > 在他的暴君之下孤独，在他的奴隶之上也孤独！
 
 ===Original===
@@ -202,12 +211,13 @@
  And found that Pleasure only was another name for Pain﻿—
 
 ===Chinese===
+
 > 劳作者啊，被你自己造下的重负压弯、压倦！
->
+
 > 你悲伤而孤独，纵然这孤独全属枉然！
->
+
 > 你曾想征服「快乐」，将她随手攫取，
->
+
 > 却发现「快乐」不过是「痛苦」的另一个名字——
 
 ===Original===
@@ -223,12 +233,13 @@
  Loose her now, and trust her! She will love thee yet!
 
 ===Chinese===
+
 > 自然已将你重新收回，宽恕了那场剥夺！
->
+
 > 上帝并未忘记，尽管人至今仍在忘记！
->
+
 > 女人的灵魂正在升起，不顾你的罪愆——
->
+
 > 现在就放开她，信任她吧！她仍会爱你！
 
 ===Original===
@@ -244,12 +255,13 @@
  The ages of her sorrow have but taught her to forgive!
 
 ===Chinese===
+
 > 爱你？她会爱你，以唯有自由才懂得的方式！
->
+
 > 爱你？只要爱本身还活着，她就会一直爱你！
->
+
 > 不要畏惧女人的心！它不显半分怨苦！
->
+
 > 她那绵延世代的悲伤，只教会了她宽恕！
 
 ## Preface / 序言
@@ -470,7 +482,8 @@ Now as to the alleged necessity. Because of her maternal duties, the human femal
 Such a condition, did it exist, would of course excuse and justify the pitiful dependence of the human female, and her support by the male. As the queen bee, modified entirely to maternity, is supported, not by the male, to be sure, but by her co-workers, the “old maids,” the barren working bees, who labor so patiently and lovingly in their branch of the maternal duties of the hive, so would the human female, modified entirely to maternity, become unfit for any other exertion, and a helpless dependant.
 
 ===Chinese===
-这样的状况倘若真的存在，当然足以为人类女性可悲的依附及其受雄性供养一事开脱，并使之正当化。正如完全特化为生育的蜂王，确乎不是由雄性供养，而是由她的同伴们——那些「老处女」、不育的工蜂——供养；它们在蜂巢母职的分支里如此耐心而充满爱意地劳作。同样，完全特化为生育的人类女性，也将变得不宜于任何其他的劳作，成为一个无助的依附者。
+
+这样的状况倘若真的存在，当然足以为人类女性可悲的依附及其受雄性供养一事开脱，并使之正当化。正如完全特化为生育的蜂王，确乎不是由雄性供养，而是由她的同伴们——那些「老处女」、不育的工蜂——供养；它们在蜂巢母亲职责的分支里如此耐心而充满爱意地劳作。同样，完全特化为生育的人类女性，也将变得不宜于任何其他的劳作，成为一个无助的依附者。
 
 ===Original===
 Is this the condition of human motherhood? Does the human mother, by her motherhood, thereby lose control of brain and body, lose power and skill and desire for any other work? Do we see before us the human race, with all its females segregated entirely to the uses of motherhood, consecrated, set apart, specially developed, spending every power of their nature on the service of their children?
@@ -568,9 +581,10 @@ The path of history is strewn with fossils and faint relics of extinct races—r
 Rudely classifying the principal fields of human difficulty, we find one large proportion lies in the sex-relation, and another in the economic relation, between the individual constituents of society. To speak broadly, the troubles of life as we find them are mainly traceable to the heart or the purse. The other horror of our lives—disease—comes back often to these causes—to something wrong either in economic relation or in sex-relation. To be ill-fed or ill-bred, or both, is largely what makes us the sickly race we are. In this wrong breeding, this maladjustment of the sex-relation in humanity, what are the principal features? We see in social evolution two main lines of action in this department of life. One is a gradual orderly development of monogamous marriage, as the form of sex-union best calculated to advance the interests of the individual and of society. It should be clearly understood that this is a natural development, inevitable in the course of social progress; not an artificial condition, enforced by laws of our making. Monogamy is found among birds and mammals: it is just as natural a condition as polygamy or promiscuity or any other form of sex-union; and its permanence and integrity are introduced and increased by the needs of the young and the advantage to the race, just as any other form of reproduction was introduced. Our moral concepts rest primarily on facts. The moral quality of monogamous marriage depends on its true advantage to the individual and to society. If it were not the best form of marriage for our racial good, it would not be right. All the way up, from the promiscuous horde of savages, with their miscellaneous matings, to the lifelong devotion of romantic love, social life has been evolving a type of sex-union best suited to develop and improve the individual and the race. This is an orderly process, and a pleasant one, involving only such comparative pain and difficulty as always attend the assumption of new processes and the extinction of the old; but accompanied by far more joy than pain.
 
 ===Chinese===
+
 历史的道路遍布业已灭绝之种族的化石与依稀残迹——这些种族死于社会学家所谓的内部疾病，而非自然原因。这一点，历来也为观察者所洞悉。人们不难看出，我们自身行为中的某种东西对我们的戕害甚于任何外部困难；但我们一直没有看清的，是我们这种反常行为的自然成因，以及改变它的最便捷途径。
 
-粗略地划分人类困难的主要领域，我们会发现其中一大块在于社会个体成员之间的性关系，另一大块则在于经济关系。概而言之，我们生活中所见的种种烦恼，大多可以追溯到情感或钱袋。我们生活中的另一重祸患——疾病——也常常可以归结到这些原因——归结到经济关系或性关系的某种失调。吃得差，或者繁育得差，或者两者兼备，很大程度上正是我们成为这样一个多病种族的缘由。在这种错误的繁育之中，在人类性关系的这种失调之中，主要的特征是什么？在这部分生活领域中，我们看到社会演化有两条主要的行动路线。其一是作为性结合（sex-union）形式的一夫一妻婚姻（monogamous marriage）的渐进而有序的发展——这种形式最有利于促进个体利益与社会利益。应当明确理解：这是一种自然的发展，是社会进步进程中不可避免之事；并非由人类自立的法律强行造成的人为状态。一夫一妻制见于鸟类和哺乳类动物：它与多偶制（polygamy）、杂交（promiscuity）或任何其他性结合形式一样，同属自然状态；其恒久与完整，是由幼者的需要和种族的利益引入并强化的，正如任何其他生殖形式被引入时一样。我们的道德观念首先立足于事实。一夫一妻婚姻的道德品质，取决于它对个体和社会的真实益处。倘若它不是最有利于我们种族福祉的婚姻形式，它便不是正当的。从杂乱交配的野蛮人游群，一直到浪漫爱情的终身厮守，社会生活一路演化出一种最有利于个体与种族之发展与改进的性结合类型。这是一个有序的进程，也是一个可喜的进程，其中所包含的相对痛苦与艰难，不过是新过程的确立与旧过程的消亡所惯常伴随者；而且沿途的欢愉远多于痛苦。
+粗略地划分人类困难的主要领域，我们会发现其中一大块在于社会个体成员之间的性关系，另一大块则在于经济关系。概而言之，我们生活中所见的种种烦恼，大多可以追溯到情感或钱袋。我们生活中的另一重祸患——疾病——也常常可以归结到这些原因——归结到经济关系或性关系的某种失调。吃得差，或者繁育得差，或者两者兼备，很大程度上正是我们成为这样一个多病种族的缘由。在这种错误的繁育之中，在人类性关系的这种失调之中，主要的特征是什么？在这部分生活领域中，我们看到社会演化有两条主要的行动路线。其一是作为性结合（sex-union）形式的一夫一妻制婚姻（monogamous marriage）的渐进而有序的发展——这种形式最有利于促进个体利益与社会利益。应当明确理解：这是一种自然的发展，是社会进步进程中不可避免之事；并非由人类自立的法律强行造成的人为状态。一夫一妻制见于鸟类和哺乳类动物：它与多偶制（polygamy）、杂交（promiscuity）或任何其他性结合形式一样，同属自然状态；其恒久与完整，是由幼者的需要和种族的利益引入并强化的，正如任何其他生殖形式被引入时一样。我们的道德观念首先立足于事实。一夫一妻制婚姻的道德品质，取决于它对个体和社会的真实益处。倘若它不是最有利于我们种族福祉的婚姻形式，它便不是正当的。从杂乱交配的野蛮人游群，一直到浪漫爱情的终身厮守，社会生活一路演化出一种最有利于个体与种族之发展与改进的性结合类型。这是一个有序的进程，也是一个可喜的进程，其中所包含的相对痛苦与艰难，不过是新过程的确立与旧过程的消亡所惯常伴随者；而且沿途的欢愉远多于痛苦。
 
 ===Original===
 But with the natural process of social advancement has gone an unnatural process—an erratic and morbid action, making the sex-relation of humanity a frightful source of evil. So prominent have been these morbid actions and evil results that hasty thinkers of all ages have assumed that the whole thing was wrong, and that celibacy was the highest virtue. Without the power of complete analysis, without knowledge of the sociological data essential to such analysis, we have sweepingly condemned as a whole what we could easily see was so allied with pain and loss. But, like all natural phenomena, the phenomena of sex may be studied, both the normal and the abnormal, the physiological and the pathological; and we are quite capable of understanding why we are in such evil case, and how we may attain more healthful conditions.
@@ -592,7 +606,8 @@ Every other animal works out the kind of sex-union best adapted to the reproduct
 Now let us examine the case fairly and calmly, and see whether it is as inscrutable and immutable as hitherto believed. What are the conditions? What are the natural and what the unnatural features of the case? To distinguish these involves a little study of the evolution of the processes of reproduction.
 
 ===Chinese===
-其他一切动物都演化出了最适宜于其物种繁衍的性结合形式，并平和地实践着它。我们也已经演化出了对我们最好的那种形式——对当事的个体、对由此诞下的幼者、对作为整体的社会都最好；然而我们却未能平和地实践它。这一事实如此昭彰，以至于我们早已普遍默认了它，并理所当然地认为这种关系必定是人类持续烦恼之源。「婚姻是一场彩票」，是我们中间的俗语。「真爱之路从来不会平坦」。我们还煞有介事地引用《笨拙》（*Punch*）杂志给谈婚论嫁者的忠告——「别结！」至于那种奇特的附属关系——在一夫一妻婚姻逐渐成长为公认性结合形式的整个过程中始终与我们相随的卖淫——我们也照单全收，称之为「社会必需」。我们还称之为「社会罪恶」。我们已经默认：人类中的这种关系必定多多少少令人不安、有其不对之处，事情如此乃是我们天性的一部分。
+
+其他一切动物都演化出了最适宜于其物种繁衍的性结合形式，并平和地实践着它。我们也已经演化出了对我们最好的那种形式——对当事的个体、对由此诞下的幼者、对作为整体的社会都最好；然而我们却未能平和地实践它。这一事实如此昭彰，以至于我们早已普遍默认了它，并理所当然地认为这种关系必定是人类持续烦恼之源。「婚姻是一场彩票」，是我们中间的俗语。「真爱之路从来不会平坦」。我们还煞有介事地引用《笨拙》（*Punch*）杂志给谈婚论嫁者的忠告——「别结！」至于那种奇特的附属关系——在一夫一妻制婚姻逐渐成长为公认性结合形式的整个过程中始终与我们相随的卖淫——我们也照单全收，称之为「社会必需」。我们还称之为「社会之恶」。我们已经默认：人类中的这种关系必定多多少少令人不安、有其不对之处，事情如此乃是我们天性的一部分。
 
 现在，让我们公正而冷静地审视这一情形，看看它是否真如历来所信的那样不可究诘、不可更改。情况究竟如何？其中哪些是自然特征，哪些是反常特征？要辨别这些，需要对生殖诸过程的演化稍作研究。
 
@@ -742,7 +757,8 @@ But it is in our common social relations that the predominance of sex-distinctio
 In a *Handbook of Proverbs of All Nations*, a collection comprising many thousands, these facts are to be observed: first, that the proverbs concerning women are an insignificant minority compared to those concerning men; second, that the proverbs concerning women almost invariably apply to them in general﻿—to the sex. Those concerning men qualify, limit, describe, specialize. It is “a lazy man,” “a violent man,” “a man in his cups.” Qualities and actions are predicated of man individually, and not as a sex, unless he is flatly contrasted with woman, as in “A man of straw is worth a woman of gold,” “Men are deeds, women are words,” or “Man, woman, and the devil are the three degrees of comparison.” But of woman it is always and only “a woman,” meaning simply a female, and recognizing no personal distinction: “As much pity to see a woman weep as to see a goose go barefoot.” “He that hath an eel by the tail and a woman by her word hath a slippery handle.” “A woman, a spaniel, and a walnut-tree﻿—the more you beat ’em, the better they be.” Occasionally a distinction is made between “a fair woman” and “a black woman”; and Solomon’s “virtuous woman,” who commanded such a high price, is familiar to us all. But in common thought it is simply “a woman” always. The boast of the profligate that he knows “the sex,” so recently expressed by a new poet﻿—“The things you will learn from the Yellow and Brown, they’ll ’elp you an’ ’eap with the White”; the complaint of the angry rejected that “all women are just alike!”﻿—the consensus of public opinion of all time goes to show that the characteristics common to the sex have predominated over the characteristics distinctive of the individual﻿—a marked excess in sex-distinction.
 
 ===Chinese===
-在一部收录数千条谚语的《各国谚语手册》（*Handbook of Proverbs of All Nations*）中，可以看到这样一些事实：其一，与关于男人的谚语相比，关于女人的谚语只占微不足道的少数；其二，关于女人的谚语几乎毫无例外地把她们当作一个整体来讲——当作「性」。而关于男人的谚语则加以限定、约束、描摹、专门化。说的是「一个懒惰的男人」「一个粗暴的男人」「一个酗酒的男人」。品质与行为是被断言于男人这个个体的，而不是把他当作一个性别，除非把他与女人截然对举，如「一个稻草男人抵得上一个金子女人」「男人是行动，女人是言辞」，或「男人、女人和魔鬼是三个比较级」。而关于女人，则永远只是、仅仅是「一个女人」，意思无非一个雌性，不承认任何个人的差别：「见女人哭泣之可悯，犹如见鹅赤脚走路。」「手攥着鳗鱼尾巴又攥住女人言语的人，握着的是滑溜的把柄。」「女人、猎犬和胡桃树——越打越好。」偶尔也会在「白皙的女人」与「黝黑的女人」之间作一区分；所罗门那位身价如此之高的「贤德的妇人」，我们也都熟悉。但在通常的观念里，永远只是「一个女人」。放荡之徒夸口说他深谙「性」——一位新诗人新近如此表达：「你从黄种与棕种女人那里将学到的东西，会『帮』上你，也会同白种女人的经验『堆』作一堆」；求爱遭拒的愤懑者则抱怨「天下女人都一个样！」——古往今来舆论的一致之见表明：这一性别共有的特征压倒了个体独具的特征——性别区分上的显著过度。
+
+在一部收录数千条谚语的《各国谚语手册》（*Handbook of Proverbs of All Nations*）中，可以看到这样一些事实：其一，与关于男人的谚语相比，关于女人的谚语只占微不足道的少数；其二，关于女人的谚语几乎毫无例外地把她们当作一个整体来讲——当作「性」。而关于男人的谚语则加以限定、约束、描摹、专门化。说的是「一个懒惰的男人」「一个粗暴的男人」「一个酗酒的男人」。品质与行为是被断言于男人这个个体的，而不是把他当作一个性别，除非把他与女人截然对举，如「一个稻草男人抵得上一个金子女人」「男人是行动，女人是言辞」，或「男人、女人和魔鬼是三个比较级」。而关于女人，则永远只是、仅仅是「一个女人」，意思无非一个雌性，不承认任何个人的差别：「见女人哭泣之可悯，犹如见鹅赤脚走路。」「手攥着鳗鱼尾巴又攥住女人言语的人，握着的是滑溜的把柄。」「女人、猎犬和胡桃树——越打越好。」偶尔也会在「白皙的女人」与「黝黑的女人」之间作一区分；所罗门那位身价如此之高的「贤德的妇人」，我们也都熟悉。但在通常的观念里，永远只是「一个女人」。放荡之徒夸口说他深谙「性」——一位新诗人新近如此表达：「你从黄种与棕种女人那里将学到的东西，在白种女人身上会『帮』你老大一『把』」；求爱遭拒的愤懑者则抱怨「天下女人都一个样！」——古往今来舆论的一致之见表明：这一性别共有的特征压倒了个体独具的特征——性别区分上的显著过度。
 
 ===Original===
 From the time our children are born, we use every means known to accentuate sex-distinction in both boy and girl; and the reason that the boy is not so hopelessly marked by it as the girl is that he has the whole field of human expression open to him besides. In our steady insistence on proclaiming sex-distinction we have grown to consider most human attributes as masculine attributes, for the simple reason that they were allowed to men and forbidden to women.
@@ -766,7 +782,8 @@ All the varied activities of economic production and distribution, all our arts 
 Little by little, very slowly, and with most unjust and cruel opposition, at cost of all life holds most dear, it is being gradually established by many martyrdoms that human work is woman’s as well as man’s. Harriet Martineau must conceal her writing under her sewing when callers came, because “to sew” was a feminine verb, and “to write” a masculine one. Mary Somerville must struggle to hide her work from even relatives, because mathematics was a “masculine” pursuit. Sex has been made to dominate the whole human world﻿—all the main avenues of life marked “male,” and the female left to be a female, and nothing else.
 
 ===Chinese===
-一点一点地、极其缓慢地、顶着最不公正而残酷的反对，以人生最珍视的一切为代价，经由许许多多的殉道，人的工作既是男人的、也是女人的这一事实正逐渐得到确立。哈丽雅特·马蒂诺（Harriet Martineau）在客人来访时必须把她的写作藏到针线活底下，因为「缝纫」是一个女性化的动词，而「写作」是一个男性化的动词。玛丽·萨默维尔（Mary Somerville）必须竭力把她的工作瞒过甚至连亲人，因为数学是一种「男性化的」追求。性被弄成了支配整个人类世界的东西——人生的一切主要大道都被标上「雄」，而雌性则被撇在一边，只许做一头雌性，此外什么也不是。
+
+一点一点地、极其缓慢地、顶着最不公正而残酷的反对，以人生最珍视的一切为代价，经由许许多多的殉道，人的工作既是男人的、也是女人的这一事实正逐渐得到确立。哈丽雅特·马蒂诺（Harriet Martineau）在客人来访时必须把她的写作藏到针线活底下，因为「缝纫」是一个女性化的动词，而「写作」是一个男性化的动词。玛丽·萨默维尔（Mary Somerville）必须竭力把她的工作连亲人都瞒着，因为数学是一种「男性化的」追求。性被弄成了支配整个人类世界的东西——人生的一切主要大道都被标上「雄」，而雌性则被撇在一边，只许做一头雌性，此外什么也不是。
 
 ===Original===
 But while with the male the things he fondly imagined to be “masculine” were merely human, and very good for him, with the female the few things marked “feminine” were feminine, indeed; and her ceaseless reiterance of one short song, however sweet, has given it a conspicuous monotony. In garments whose main purpose is unmistakably to announce her sex; with a tendency to ornament which marks exuberance of sex-energy, with a body so modified to sex as to be grievously deprived of its natural activities; with a manner and behavior wholly attuned to sex-advantage, and frequently most disadvantageous to any human gain; with a field of action most rigidly confined to sex-relations; with her overcharged sensibility, her prominent modesty, her “eternal femininity,”﻿—the female of genus *homo* is undeniably oversexed.
@@ -876,7 +893,8 @@ To the young woman confronting life there is the same world beyond, there are th
 All morbid conditions tend to extinction. One check has always existed to our inordinate sex-development﻿—nature’s ready relief, death. Carried to its furthest excess, the individual has died, the family has become extinct, the nation itself has perished, like Sodom and Gomorrah. Where one function is carried to unnatural excess, others are weakened, and the organism perishes. We are familiar with this in individual cases﻿—at least, the physician is. We can see it somewhat in the history of nations. From younger races, nearer savagery, nearer the healthful equality of pre-human creatures, has come each new start in history. Persia was older than Greece, and its highly differentiated sexuality had produced the inevitable result of enfeebling the racial qualities. The Greek commander stripped the rich robes and jewels from his Persian captives, and showed their unmanly feebleness to his men. “You have such bodies as these to fight for such plunder as this,” he said. In the country, among peasant classes, there is much less sex-distinction than in cities, where wealth enables the women to live in absolute idleness; and even the men manifest the same characteristics. It is from the country and the lower classes that the fresh blood pours into the cities, to be weakened in its turn by the influence of this unnatural distinction until there is none left to replenish the nation.
 
 ===Chinese===
-一切病态的状况都趋向消亡。对于我们的无度性发展，一直存在着一重遏制——自然随手可得的宽解：死亡。推至极度的放纵时，个体死了，家族绝了嗣，民族本身也覆亡了，如所多玛（Sodom）与蛾摩拉（Gomorrah）那样。当一种功能被推向反常的过度，其他功能便衰弱下去，有机体便毁灭了。这在个体病例中是我们熟知的——至少医生是熟知的。在民族的历史中，我们也能略见一斑。历史上每一次新的起步，都来自更年轻的种族——更接近野蛮、更接近人类出现以前那些造物之健康平等的种族。波斯比希腊古老，其高度分化的性已使种族品质衰弱，产生了必然的结果。希腊将领从他波斯战俘身上剥下华美的长袍与珠宝，向他的士兵展示他们缺乏男子气的孱弱。「你们与之交战的，是这样的身体；你们为之夺取的，是这样的财物。」他说。在乡村、在农民阶层中，性别区分远少于城市；在城市里，财富使妇女得以生活在绝对的闲逸之中，就连男人也显出同样的特征。正是从乡村和下层阶级，新鲜的血液涌入城市，又轮到它被这反常区分的影响所削弱，直到再无新鲜血液来补充这个民族。
+
+一切病态的状况都趋向消亡。对于我们的无度性发展，一直存在着一重遏制——自然随手可得的宽解：死亡。推至极度的放纵时，个体死了，家族绝了嗣，民族本身也覆亡了，如所多玛与蛾摩拉（Sodom and Gomorrah）那样。当一种功能被推向反常的过度，其他功能便衰弱下去，有机体便毁灭了。这在个体病例中是我们熟知的——至少医生是熟知的。在民族的历史中，我们也能略见一斑。历史上每一次新的起步，都来自更年轻的种族——更接近野蛮、更接近人类出现以前那些造物之健康平等的种族。波斯比希腊古老，其高度分化的性已使种族品质衰弱，产生了必然的结果。希腊将领从他波斯战俘身上剥下华美的长袍与珠宝，向他的士兵展示他们缺乏男子气的孱弱。「你们与之交战的，是这样的身体；你们为之夺取的，是这样的财物。」他说。在乡村、在农民阶层中，性别区分远少于城市；在城市里，财富使妇女得以生活在绝对的闲逸之中，就连男人也显出同样的特征。正是从乡村和下层阶级，新鲜的血液涌入城市，又轮到它被这反常区分的影响所削弱，直到再无新鲜血液来补充这个民族。
 
 ===Original===
 The inevitable trend of human life is toward higher civilization; but, while that civilization is confined to one sex, it inevitably exaggerates sex-distinction, until the increasing evil of this condition is stronger than all the good of the civilization attained, and the nation falls. Civilization, be it understood, does not consist in the acquisition of luxuries. Social development is an organic development. A civilized State is one in which the citizens live in organic industrial relation. The more full, free, subtle, and easy that relation; the more perfect the differentiation of labor and exchange of product, with their correlative institutions﻿—the more perfect is that civilization. To eat, drink, sleep, and keep warm﻿—these are common to all animals, whether the animal couches in a bed of leaves or one of eiderdown, sleeps in the sun to avoid the wind or builds a furnace-heated house, lies in wait for game or orders a dinner at a hotel. These are but individual animal processes. Whether one lays an egg or a million eggs, whether one bears a cub, a kitten, or a baby, whether one broods its chickens, guards its litter, or tends a nursery full of children, these are but individual animal processes. But to serve each other more and more widely; to live only by such service; to develop special functions, so that we depend for our living on society’s return for services that can be of no direct use to ourselves﻿—this is civilization, our human glory and race-distinction.
@@ -968,7 +986,8 @@ If we have among us such a condition as has been stated﻿—a state of morbid a
 A concrete instance, familiar as the day, and unbelievable in its ill effects, is the attitude of the mother toward her children in regard to the sex-relation. With very few exceptions, the mother gives her daughter no warning or prevision of what life holds for her, and so lets innocence and ignorance go on perpetuating sickness and sin and pain through ceaseless generations. A normal motherhood wisely and effectively guards its young from evil. An abnormal motherhood, overanxious and under-wise, hovers the child to its harm, and turns it out defenceless to the worst of evils. This is known to millions and millions personally. Only very lately have we thought to consider it generally. And not yet do we see that it is not the fault of the individual mother, but of her economic status. Because of our abnormal sex-development, the whole field has become something of an offence﻿—a thing to be hidden and ignored, passed over without remark or explanation. Hence this amazing paradox of mothers ashamed of motherhood, unable to explain it, and﻿—measure this well﻿—lying to their children about the primal truths of life﻿—mothers lying to their own children about motherhood!
 
 ===Chinese===
-一个像白昼一样为人熟知、而其恶果又令人难以置信的具体事例，便是母亲在性关系问题上对子女的态度。除极少数例外，母亲对女儿毫不预警、毫不预说生活将带给她什么，于是听任天真与无知，在无穷无尽的世代里继续制造疾病、罪愆与痛苦。正常的母职（motherhood）明智而有效地守护自己的幼者免于邪恶。反常的母职，过分焦虑而智慧不足，把孩护在翼下以至于害了它，又把它毫无防卫地推到最坏的邪恶面前。这是千千万万人亲身知道的事。只是到了最近，我们才想到一般地考察它。而我们至今仍未看到：这不是个体母亲的过错，而是她的经济地位（economic status）的过错。由于我们反常的性发展，这整个领域已变成了某种可嫌之物——一件要遮掩、要无视、要不经说明便绕开的东西。于是便有了这个骇人的悖论：母亲们以母职为耻，无法解释它，而且——请好好掂量这一点——就生命的原初真理向自己的孩子撒谎——母亲们就母职向自己的孩子撒谎！
+
+一个像白昼一样为人熟知、而其恶果又令人难以置信的具体事例，便是母亲在性关系问题上对子女的态度。除极少数例外，母亲对女儿毫不预警、毫不预说生活将带给她什么，于是听任天真与无知，在无穷无尽的世代里继续制造疾病、罪愆与痛苦。正常的母职（motherhood）明智而有效地守护自己的幼者免于邪恶。反常的母职，过分焦虑而智慧不足，把孩子护在翼下以至于害了它，又把它毫无防卫地推到最坏的邪恶面前。这是千千万万人亲身知道的事。只是到了最近，我们才想到一般地考察它。而我们至今仍未看到：这不是个体母亲的过错，而是她的经济地位（economic status）的过错。由于我们反常的性发展，这整个领域已变成了某种可嫌之物——一件要遮掩、要无视、要不经说明便绕开的东西。于是便有了这个骇人的悖论：母亲们以母职为耻，无法解释它，而且——请好好掂量这一点——就生命的原初真理向自己的孩子撒谎——母亲们就母职向自己的孩子撒谎！
 
 ===Original===
 The pressure under which this is done is an economic one. The girl must marry: else how live? The prospective husband prefers the girl to know nothing. He is the market, the demand. She is the supply. And with the best intentions the mother serves her child’s economic advantage by preparing her for the market. This is an excellent instance. It is common. It is most evil. It is plainly traceable to our sexuo-economic relation.
@@ -1064,7 +1083,8 @@ The deepest forces of nature have tended to evolve pure, lasting, monogamous mar
 It is a true instinct that revolts against obtaining bread by use of the sex-functions. Why, then, are we so content to do this in marriage? Legally and religiously, we say that it is right; but in its reactionary effect on the parties concerned and on society at large it is wrong. The physical and psychical effects are evil, though modified by our belief that it is right. The physical and psychical effects of prostitution were still evil when the young girls of Babylon earned their dowries thereby in the temple of Bela, and thought it right. What we think and feel alters the moral quality of an act in our consciousness as we do it, but does not alter its subsequent effect. We justify and approve the economic dependence of women upon the sex-relation in marriage. We condemn it unsparingly out of marriage. We follow it with our blame and scorn up to the very doors of marriage﻿—the mercenary bride﻿—but think no harm of the mercenary wife, filching her husband’s pockets in the night. Love sanctifies it, we say: love must go with it.
 
 ===Chinese===
-对借性功能换取面包心怀憎恶，这是一种真实的本能。那么，为什么我们在婚姻中这样做时，却又如此心安理得？在法律上与宗教上，我们说这是对的；但就它对当事人与整个社会的反作用而言，它是错的。其身体与心理的效应是恶的，尽管被我们「这是对的」这一信念所缓和。当巴比伦的少女们在贝拉（Bela）神庙里以此挣得嫁妆、并认为这是对的时候，卖淫的身体与心理效应也依然是恶的。我们所想与所感的，只改变行为发生时它在我们的意识中的道德性质，却改变不了它随后的效应。我们对婚姻中女人借性关系而受养的经济依附，予以辩护和认可；对婚姻之外的它，则予以不留情的谴责。我们带着责难与鄙夷，一路追逼到婚姻的门前——那贪利的新娘——却对那贪利的妻子夜里从丈夫口袋里摸钱，不以为忤。爱情使它成圣，我们说：爱情必得与它同行。
+
+对借性功能换取面包心怀憎恶，这是一种真实的本能。那么，为什么我们在婚姻中这样做时，却又如此心安理得？在法律上与宗教上，我们说这是对的；但就它对当事人与整个社会的反作用而言，它是错的。其身体与心理的效应是恶的，尽管被我们「这是对的」这一信念所缓和。当巴比伦的少女们在贝拉神庙（temple of Bela）里以此挣得嫁妆、并认为这是对的时候，卖淫的身体与心理效应也依然是恶的。我们所想与所感的，只改变行为发生时它在我们的意识中的道德性质，却改变不了它随后的效应。我们对婚姻中女人借性关系而受养的经济依附，予以辩护和认可；对婚姻之外的它，则予以不留情的谴责。我们带着责难与鄙夷，一路追逼到婚姻的门前——那贪利的新娘——却对那贪利的妻子夜里从丈夫口袋里摸钱，不以为忤。爱情使它成圣，我们说：爱情必得与它同行。
 
 ===Original===
 Love never yet went with self-interest. The deepest antagonism lies between them: they are diametrically opposed forces. In the beautiful progress of evolution we find constant opposition between the instincts and processes of self-preservation and the instinct and processes of race-preservation. From those early forms where birth brought death, as in the flowering aloe, the ephemeral mayfly, up to the highest glory of self-effacing love; these two forces work in opposition. We have tied them together. We have made the woman, the mother﻿—the very source of sacrifice through love﻿—get gain through love﻿—a hideous paradox. No wonder that our daily lives are full of the flagrant evils produced by this unnatural state. No wonder that men turn with loathing from the kind of women they have made.
@@ -1126,7 +1146,8 @@ In all its processes, to all its results, the sex-relation is personal, working 
 As has been shown, this combination has affected the sex-relation of individuals by bringing into it a tendency to collectivism with economic advantage, best exhibited in our distinctive racial phenomenon of prostitution. On the other hand, it has affected the economic relation of society by bringing into it a tendency to individualism with sex-advantage, best exhibited in the frequent practice of sacrificing public good to personal gain, that the individual may thereby "support his family." We are so used to considering it the first duty of a man to support his family that it takes a very glaring instance of bribery and corruption in their interests to shake our conviction; but, as a sociological law, every phase of the prostitution of public service to private gain, from the degradation of the artist to the exploitation of the helpless unskilled laborer, marks a diseased social action. Our social status rests upon our common consent, common action, common submission to the common will. No individual interests can stand for a moment against the interests of the common weal, either when war demands the last sacrifice of individual property and life or when peace requires the absolute submission of individual property and life to common law—the fixed expression of the people's will. The maintenance of "law and order" involves the very spirit of socialism—the sinking of personal interest in common interest. All this rests upon the evolution of the social spirit, the keen sense of social duty, the conscientious fulfilment of social service; and it is here that the excessive individualism maintained by our sexuo-economic relation enters as a strong and increasingly disadvantageous social factor. We have dimly recognized the irreconcilability of the sex-relation with economic relations on both sides—in our sharp condemnation of making the sex-functions openly commercial, and in the drift toward celibacy in collective institutions. Bodies of men or women, actuated by the highest religious impulses, desiring to live nobly and to serve society, have always recognized something antagonistic in the sex-relation. They have thought it inherent in the relation itself, not seeing that it was the economic side which made it reactionary. Yet this action was practically admitted by the continued existence of communal societies where the sex-relation did exist, in an unacknowledged form, and without the element of economic exchange. It is admitted also by the noble and self-sacrificing devotion of married missionaries of the Protestant Church, who are supported by contributions. If the missionary were obliged to earn his wife's living and his own, he could do little mission work.
 
 ===Chinese===
-如前所示，这一结合影响了个体之间的性关系：它给性关系带入了一种伴随经济利益的集体主义倾向，最显著地体现在我们独特的种族现象——卖淫之中。另一方面，它也影响了社会的经济关系：给它带入了一种伴随性利益的个人主义倾向，最显著地体现在那种牺牲公益以逐私利的惯常做法之中——个人由此得以「养活他的一家」。我们如此习惯于把养家视为男子的第一义务，以致必须有一桩触目的、为其家人利益而行的贿赂与腐败实例，才能动摇我们的信念；但作为一条社会学法则，公共服务出卖为私利的每一个阶段——从艺术家的堕落，到对无助的非熟练劳工的榨取——都标示着一种病态的社会行动。我们的社会身份，有赖于我们共同的同意、共同的行动、对我们共同意志的共同服从。任何个人利益，无论在战争要求个人财产与生命作出最后牺牲之时，还是在和平要求个人财产与生命绝对服从作为人民意志之固定表达的通行法律之时，都不能与公共福祉的利益相抗衡片刻。「法律与秩序」的维持，蕴含着社会主义的真正精神——个人利益消融于共同利益之中。这一切皆有赖于社会精神的演进、对社会义务的敏锐意识、对社会服务的尽责履行；而正是在这里，我们的性-经济关系所维持的过度个人主义，作为一种强大而日益不利的因素介入进来。对于性关系与经济关系在两个方向上的不可调和，我们已有朦胧的认识——一面是我们对性功能公开商业化的严辞谴责，一面是集体机构中日渐倾向独身的趋势。那些为最高宗教冲动所驱动、渴望活得高尚并服务于社会的男性或女性团体，总在性关系之中认识到某种敌对之物。他们以为它内在于这关系本身，却没有看到，正是经济的一面使它成了反动的东西。然而，独身这一做法实际上又为那些共同体社会的持续存在所默认——在那些社会里，性关系确实存在，只是以不被承认的形式、且没有经济交换的成分。它也为新教教会已婚传教士高贵而自我牺牲的奉献所默认——他们靠捐献维持。倘若传教士必须自挣妻子与自己二人的生计，他就几乎做不成传教的工作了。
+
+如前所示，这一结合影响了个体之间的性关系：它给性关系带入了一种伴随经济利益的集体主义倾向，最显著地体现在我们独特的种族现象——卖淫之中。另一方面，它也影响了社会的经济关系：给它带入了一种伴随性利益的个人主义倾向，最显著地体现在那种牺牲公益以逐私利的惯常做法之中——个人由此得以「养活他的一家」。我们如此习惯于把养家视为男子的第一义务，以致必须有一桩触目的、为其家人利益而行的贿赂与腐败实例，才能动摇我们的信念；但作为一条社会学法则，公共服务出卖为私利的每一个阶段——从艺术家的堕落，到对无助的非熟练劳工的榨取——都标示着一种病态的社会行动。我们的社会身份，有赖于我们共同的同意、共同的行动、对我们共同意志的共同服从。任何个人利益，无论在战争要求个人财产与生命作出最后牺牲之时，还是在和平要求个人财产与生命绝对服从作为人民意志之固定表达的通行法律之时，都不能与公共福祉的利益相抗衡片刻。「法律与秩序」的维持，蕴含着社会主义的真正精神——个人利益消融于共同利益之中。这一切皆有赖于社会精神的演进、对社会义务的敏锐意识、对社会服务的尽责履行；而正是在这里，我们的性-经济关系所维持的过度个人主义，作为一种强大而日益不利的因素介入进来。对于性关系与经济关系在两个方向上的不可调和，我们已有朦胧的认识——一面是我们对性功能公开商业化的严辞谴责，一面是集体机构中日渐倾向独身的趋势。那些为最高宗教冲动所驱动、渴望活得高尚并服务于社会的男性或女性团体，总在性关系之中认识到某种敌对之物。他们以为它内在于这关系本身，却没有看到，正是经济的一面使它成了反动的东西。然而，这一作用实际上又为那些共同体社会的持续存在所默认——在那些社会里，性关系确实存在，只是以不被承认的形式、且没有经济交换的成分。它也为新教教会已婚传教士高贵而自我牺牲的奉献所默认——他们靠捐献维持。倘若传教士必须自挣妻子与自己二人的生计，他就几乎做不成传教的工作了。
 
 ===Original===
 The highest human attributes are perfectly compatible with the sex-relation, but not with the sexuo-economic relation. We see this opposition again in the tendency to collectivity in bodies of single men—their comradeship, equality, and mutual helpfulness as compared with the attitude of the same men toward one another, when married. This is why the quality of "organizability" is stronger in men than in women; their common economic interests force them into relation, while the isolated and even antagonistic economic interests of women keep them from it. The condition of individual economic dependence in which women live resembles that of the savage in the forest. They obtain their economic goods by securing a male through their individual exertions, all competing freely to this end. No combination is possible. The numerous girls at a summer resort, in their attitude toward the scant supply of young men, bear an unconscious resemblance to the emulous savages in a too closely hunted forest. And here may be given an economic reason for the oft-noted bitterness with which the virtuous women regard the vicious. The virtuous woman stands in close ranks with her sisters, refusing to part with herself—her only economic goods—until she is assured of legal marriage, with its lifelong guarantee of support. Under equal proportions of birth in the two sexes, every woman would be tolerably sure of obtaining her demands. But here enters the vicious woman, and offers the same goods—though of inferior quality, to be sure—for a far less price. Every one of such illegitimate competitors lowers the chances of the unmarried women and the income of the married. No wonder those who hold themselves highly should be moved to bitterness at being undersold in this way. It is the hatred of the trade-unionist for "scab labor."
@@ -1250,7 +1271,8 @@ Between the brutal ferocity of excessive male energy struggling in the marketpla
 Again, the consuming female, debarred from any free production, unable to estimate the labor involved in the making of what she so lightly destroys, and her consumption limited mainly to those things which minister to physical pleasure, creates a market for sensuous decoration and personal ornament, for all that is luxurious and enervating, and for a false and capricious variety in such supplies, which operates as a most deadly check to true industry and true art. As the priestess of the temple of consumption, as the limitless demander of things to use up, her economic influence is reactionary and injurious. Much, very much, of the current of useless production in which our economic energies run waste—man's strength poured out like water on the sand—depends on the creation and careful maintenance of this false market, this sink into which human labor vanishes with no return. Woman, in her false economic position, reacts injuriously upon industry, upon art, upon science, discovery, and progress. The sexuo-economic relation in its effect on the constitution of the individual keeps alive in us the instincts of savage individualism which we should otherwise have well outgrown. It sexualizes our industrial relation and commercializes our sex-relation. And, in the external effect upon the market, the oversexed woman, in her unintelligent and ceaseless demands, hinders and perverts the economic development of the world.
 
 ===Chinese===
-再者，消费着的女性，既被剥夺了一切自由生产，无法估量她那样轻易毁掉之物在制作中所费的劳作，她的消费又主要局限于那些侍奉身体享乐的东西，于是便造出了一个市场——为感官性的装饰与个人的妆饰、为一切奢华而使人萎靡之物、为此类供应中虚假而任性的花样——这个市场对真正的产业与真正的艺术构成最致命的遏制。作为消费神殿的女祭司，作为耗尽万物之物的无度索求者，她的经济影响是反动的、有害的。我们的经济能量浪费于其中的那股无用生产之流——人的气力像水泼在沙上——其中很大、很大的一部分，便系于这个虚假市场的创造与小心维持，系于这个使人类劳动消失得无影无踪、不获回报的无底洞。女人，处在她虚假的经济位置上，反过来损害着产业、艺术、科学、发现与进步。性-经济关系对个体构成的影响，在我们身上存活着野蛮个人主义的种种本能——若非如此，我们本该早已把它们长过而远远抛开。它使我们的产业关系性化，又使我们的性关系商业化。而就其对市场的外部效应而言，过度性化（oversexed）的女人，凭着她那不明智而无休止的索求，阻碍并败坏着世界的经济发展。
+
+再者，消费着的女性，既被剥夺了一切自由生产，无法估量她那样轻易毁掉之物在制作中所费的劳作，她的消费又主要局限于那些侍奉身体享乐的东西，于是便造出了一个市场——为感官性的装饰与个人的妆饰、为一切奢华而使人萎靡之物、为此类供应中虚假而任性的花样——这个市场对真正的产业与真正的艺术构成最致命的遏制。作为消费神殿的女祭司，作为耗尽万物之物的无度索求者，她的经济影响是反动的、有害的。我们的经济能量浪费于其中的那股无用生产之流——人的气力像水泼在沙上——其中很大、很大的一部分，便系于这个虚假市场的创造与小心维持，系于这个使人类劳动消失得无影无踪、不获回报的无底洞。女人，处在她虚假的经济位置上，反过来损害着产业、艺术、科学、发现与进步。性-经济关系对个体构成的影响，在我们身上维系着野蛮个人主义的种种本能——若非如此，我们本该早已把它们长过而远远抛开。它使我们的产业关系性化，又使我们的性关系商业化。而就其对市场的外部效应而言，过度性化（oversexed）的女人，凭着她那不明智而无休止的索求，阻碍并败坏着世界的经济发展。
 
 ## VII / 七
 
@@ -1348,7 +1370,8 @@ Thus it may be seen that, even allowing for the injury to the individual and to 
 All this may be granted as having been true in the past. And many, reassured by this frank admission, will ask, if it is so clear that the subjection of woman was useful, that this evil-working, monstrous sexuo-economic relation was after all of racial advantage, how we know that it is time to change. Principally, because we are changing. Social development is not caused by the promulgators of theories and by the writers of books. When Rousseau wrote of equality, free France was being born﻿—the spirit of the times thrilled through the human mind; and those who had ears to hear heard, those who had pens to write wrote. The condition of chattel slavery, working to its natural end, roused Garrison and Phillips and Harriet Beecher Stowe. They did not make the movement. The period of women’s economic dependence is drawing to a close, because its racial usefulness is wearing out. We have already reached a stage of human relation where we feel the strength of social duty pull against the sex-ties that have been for so long the only ties that we have recognized. The common consciousness of humanity, the sense of social need and social duty, is making itself felt in both men and women. The time has come when we are open to deeper and wider impulses than the sex-instinct; the social instincts are strong enough to come into full use at last. This is shown by the twin struggle that convulses the world today﻿—in sex and economics﻿—the “woman’s movement” and the “labor movement.” Neither name is wholly correct. Both make a class issue of what is in truth a social issue, a question involving every human interest. But the women naturally feel most the growing healthful pain of their position. They personally revolt, and think it is they who are most to be benefited. Similarly, since the “laboring classes” feel most the growing healthful pain of their position, they as naturally revolt under the same conviction. Sociologically, these conditions, which some find so painful and alarming, mean but one thing﻿—the increase of social consciousness. The progress of social organization has produced a corresponding degree of individualization, which has reached at last even to women﻿—even to the lowest grade of unskilled labor. This higher degree of individualization means a sharp personal consciousness of the evils of a situation hitherto little felt. With this higher growth of individual consciousness, and forming a part of it, comes the commensurate growth of social consciousness. We have grown to care for one another.
 
 ===Chinese===
-这一切都可以被承认在过去是真实的。而许多人为这一坦率的承认宽了心，便会问道：倘若女人的屈从既然如此显然地有用，这个作恶的、怪诞的性-经济关系毕竟于种族有利，我们又如何知道，变革的时机已经到了呢？主要地，凭我们正在变革。社会的发展并不是由理论的颁布者与书籍的写作者造成的。当卢梭（Rousseau）著书论平等之时，自由的法兰西正在诞生——时代的精神激荡过人心；有耳能听者听见了，有笔能写者写下了。动产奴隶制（chattel slavery）的处境渐近其自然的终点，唤起了加里森（Garrison）、菲利普斯（Phillips）与哈丽特·比彻·斯托（Harriet Beecher Stowe）。并不是他们造成了那场运动。妇女经济依附的时期正临尾声，因为它的种族功用正在耗竭。我们已经达到人类关系的一个阶段：在这里，我们感到社会义务的力量，正在拉扯那长久以来被我们承认的唯一纽带——性的纽带。人类的共同意识、对社会需要与社会义务的感觉，正在男人和女人身上同时显示自己。这样的时刻已经到来：我们已能接受比性本能更深、更广的冲动；社会的诸本能终于强壮到可以充分投入使用了。这一点由今日撼动世界的那场孪生的斗争显示出来——在性与经济两个方面的——「妇女运动」与「劳工运动」。两个名称都不全然正确。两者都把一个实为社会议题的问题——一个牵涉每一项人类利益的问题——弄成了阶级议题。但妇女们自然最切肤地感到她们处境中日增的那健康的痛楚。她们亲身起而反抗，并且以为受益最多的便是她们。同样地，既然「劳动阶级」最切肤地感到他们处境中日增的健康痛楚，他们便也在同一确信之下自然起而反抗。从社会学上看，这些被某些人认为如此痛苦、如此骇人的状况，只意味着一件事——社会意识的增长。社会组织的前进产生出相应程度的个体化（individualization），它终于甚至到达了妇女——甚至到达了最低等级的非熟练劳动者。这更高程度的个体化，意味着对一种迄今少被觉察的处境之恶的尖锐的个人意识。随着个人意识这一更高的成长、并作为其一部分而来的，是与之相称的社会意识的成长。我们已经成长为彼此关切的人。
+
+这一切都可以被承认在过去是真实的。而许多人为这一坦率的承认宽了心，便会问道：倘若女人的屈从既然如此显然地有用，这个作恶的、怪诞的性-经济关系毕竟于种族有利，我们又如何知道，变革的时机已经到了呢？主要地，凭我们正在变革。社会的发展并不是由理论的颁布者与书籍的写作者造成的。当卢梭（Rousseau）著书论平等之时，自由的法兰西正在诞生——时代的精神激荡过人心；有耳能听者听见了，有笔能写者写下了。动产奴隶制（chattel slavery）的处境渐近其自然的终点，唤起了加里森（Garrison）、菲利普斯（Phillips）与哈丽雅特·比彻·斯托（Harriet Beecher Stowe）。并不是他们造成了那场运动。妇女经济依附的时期正临尾声，因为它的种族功用正在耗竭。我们已经达到人类关系的一个阶段：在这里，我们感到社会义务的力量，正在拉扯那长久以来被我们承认的唯一纽带——性的纽带。人类的共同意识、对社会需要与社会义务的感觉，正在男人和女人身上同时显示自己。这样的时刻已经到来：我们已能接受比性本能更深、更广的冲动；社会的诸本能终于强壮到可以充分投入使用了。这一点由今日撼动世界的那场孪生的斗争显示出来——在性与经济两个方面的——「妇女运动」与「劳工运动」。两个名称都不全然正确。两者都把一个实为社会议题的问题——一个牵涉每一项人类利益的问题——弄成了阶级议题。但妇女们自然最切肤地感到她们处境中日增的那健康的痛楚。她们亲身起而反抗，并且以为受益最多的便是她们。同样地，既然「劳动阶级」最切肤地感到他们处境中日增的健康痛楚，他们便也在同一确信之下自然起而反抗。从社会学上看，这些被某些人认为如此痛苦、如此骇人的状况，只意味着一件事——社会意识的增长。社会组织的前进产生出相应程度的个体化（individualization），它终于甚至到达了妇女——甚至到达了最低等级的非熟练劳动者。这更高程度的个体化，意味着对一种迄今少被觉察的处境之恶的尖锐的个人意识。随着个人意识这一更高的成长、并作为其一部分而来的，是与之相称的社会意识的成长。我们已经成长为彼此关切的人。
 
 ===Original===
 The woman’s movement rests not alone on her larger personality, with its tingling sense of revolt against injustice, but on the wide, deep sympathy of women for one another. It is a concerted movement, based on the recognition of a common evil and seeking a common good. So with the labor movement. It is not alone that the individual laborer is a better educated, more highly developed man than the stolid peasant of earlier days, but also that with this keener personal consciousness has come the wider social consciousness, without which no class can better its conditions. The traits incident to our sexuo-economic relation have developed till they forbid the continuance of that relation. In the economic world, excessive masculinity, in its fierce competition and primitive individualism; and excessive femininity, in its inordinate consumption and hindering conservatism; have reached a stage where they work more evil than good.
@@ -1548,7 +1571,8 @@ Human progress lies in the perfecting of the social organization, and it is here
 Social sympathy and thought are growing more intense and active every day. In our cumbrous efforts at international arbitration, in the halfhearted alliances and agreements between great peoples, in the linking of humanity together across ocean and mountain and desert plain by steam and electricity, in the establishment of such world-functions as the international postal service﻿—in these, externally, our social unity has begun to act. In the more familiar field of personal life, who has not seen how unceasingly many of us are occupied in the interests of the community, even to the injury of our own? The rising manifestations of social interest among women were covered with ridicule at first, through such characters as Mrs. Jellyby or Mrs. Pardiggle, although a few women who were so great and so identified with religion and philanthropy as to command respect, women like the saintly Elizabeth Fry, Florence Nightingale, and Clara Barton, escaped. But both belong to the same age, are part of the same phenomena. Today there is hardly a woman of intelligence in all America, to say nothing of other countries, who is not definitely and actively concerned in some social interest, who does not recognize some duty besides those incident to her own blood relationship.
 
 ===Chinese===
-社会的同情与思想，正一天天变得更强烈、更活跃。在我们对国际仲裁的笨拙努力中，在诸伟大民族之间半心半意的联盟与协议中，在以蒸汽与电把人类跨过海洋、高山与荒漠平原连结起来的进程中，在诸如国际邮政这样的世界性职能的确立中——在这些方面，我们的社会统一已开始外在地运作。在更切近的个人生活领域，谁没有看到，我们中间有多少人在没完没了地为社群的利益操劳，甚至不惜损伤自己的利益？女性社会兴趣的种种兴起，起初曾被讥笑所淹没——通过杰利比太太（Mrs. Jellyby）或帕迪格尔太太（Mrs. Pardiggle）这样的人物；尽管有少数女性因其伟大、因其与宗教和慈善事业融为一体而赢得敬重——如圣洁的伊丽莎白·弗莱（Elizabeth Fry）、弗洛伦斯·南丁格尔（Florence Nightingale）与克拉拉·巴顿（Clara Barton）——幸免于此。但二者同属一个时代，是同一现象的两个部分。今天，在整个美国——更不必说别的国家——几乎找不到一位有智识的女性，不切实而积极地关切某项社会利益，不认她的血缘关系所附带者之外的某种义务。
+
+社会的同情与思想，正一天天变得更强烈、更活跃。在我们对国际仲裁的笨拙努力中，在诸伟大民族之间半心半意的联盟与协议中，在以蒸汽与电把人类跨过海洋、高山与荒漠平原连结起来的进程中，在诸如国际邮政这样的世界性职能的确立中——在这些方面，我们的社会统一已开始外在地运作。在更切近的个人生活领域，谁没有看到，我们中间有多少人在没完没了地为社群的利益操劳，甚至不惜损伤自己的利益？女性社会兴趣的种种兴起，起初曾被讥笑所淹没——通过杰利比太太（Mrs. Jellyby）或帕迪格尔太太（Mrs. Pardiggle）这样的人物；尽管有少数女性因其伟大、因其与宗教和慈善事业融为一体而赢得敬重——如圣洁的伊丽莎白·弗莱（Elizabeth Fry）、弗洛伦斯·南丁格尔（Florence Nightingale）与克拉拉·巴顿（Clara Barton）——幸免于此。但二者同属一个时代，是同一现象的两个部分。今天，在整个美国——更不必说别的国家——几乎找不到一位有智识的女性，不切实而积极地关切某项社会利益，不承认她自身血缘关系所附带者之外的某种义务。
 
 ===Original===
 The woman’s club movement is one of the most important sociological phenomena of the century﻿—indeed, of all centuries﻿—marking as it does the first timid steps toward social organization of these so long unsocialized members of our race. Social life is absolutely conditioned upon organization. The military organizations which promote peace, the industrial organizations which maintain life, and all the educational, religious, and charitable organizations which serve our higher needs constitute the essential factors of that social activity in which, as individuals, we live and grow; and it is plain, therefore, that while women had no part in these organizations they had no part in social life. Their main relation to society was an individual one, an animal one, a sexual one. They produced the people of whom society was made, but they were not society. Of course, they were indispensable in this capacity; but one might as well call food a part of society because people could not exist without eating as to call women a social factor because people could not exist without being born. Women have made the people who made the world, and will always continue so to do. But they have heretofore had a most insignificant part in the world their sons have made.
@@ -1622,7 +1646,8 @@ In the last extreme this is clear to all in the full flower of the sexuo-economi
 In *The Forum* for November, 1888, Lester F. Ward published a paper called "Our Better Halves," in which was clearly shown the biological supremacy of the female sex. This naturally aroused much discussion; and in an answering article, "Woman's Place in Nature" (*The Forum*, May, 1889), Mr. Grant Allen very thoroughly states the general view on this subject. He says of woman: "I believe it to be true that she is very much less the race than man; that she is, indeed, not even half the race at present, but rather a part of it told specially off for the continuance of the species, just as truly as drones or male spiders are parts of their species told off for the performance of male-functions, or as 'rotund' honey ants are individual insects told off to act as living honey jars to the community. She is the sex sacrificed to reproductive necessities."
 
 ===Chinese===
-在 1888 年 11 月号的《论坛》（*The Forum*）上，莱斯特·F·沃德（Lester F. Ward）发表了一篇题为《我们的较好一半》（“Our Better Halves”）的论文，其中清楚表明了雌性性别在生物学上的优势地位。这自然激起了许多讨论；而在一篇作答的文章《女人在自然中的位置》（“Woman's Place in Nature”）（《论坛》，1889 年 5 月号）中，格兰特·艾伦（Grant Allen）先生十分周全地陈述了这一问题上的通行见解。他这样说到女人：「我相信这是真的：比起男人，她在很大程度上算不得种族本身；确实，她如今甚至算不上种族的一半，而毋宁是种族中被特别拨派出来延续物种的那一部分，正与雄蜂（drone）或雄蜘蛛是被拨派出来履行雄性功能的那一部分同样确实，也与『圆滚的』蜜蚁是被拨派出来充当群体活蜜罐的个别昆虫同样确实。她就是那个为生殖之必然而牺牲的性别。」
+
+在 1888 年 11 月号的《论坛》（*The Forum*）上，莱斯特·F·沃德（Lester F. Ward）发表了一篇题为《我们的较好一半》（"Our Better Halves"）的论文，其中清楚表明了雌性性别在生物学上的优势地位。这自然激起了许多讨论；而在一篇作答的文章《女人在自然中的位置》（"Woman's Place in Nature"）（《论坛》，1889 年 5 月号）中，格兰特·艾伦（Grant Allen）先生十分周全地陈述了这一问题上的通行见解。他这样说到女人：「我相信这是真的：比起男人，她在很大程度上算不得种族本身；确实，她如今甚至算不上种族的一半，而毋宁是种族中被特别拨派出来延续物种的那一部分，正与雄蜂（drone）或雄蜘蛛是被拨派出来履行雄性功能的那一部分同样确实，也与『圆滚的』蜜蚁是被拨派出来充当群体活蜜罐的个别昆虫同样确实。她就是那个为生殖之必然而牺牲的性别。」
 
 ===Original===
 Since biological facts point to the very gradual introduction and development of the male organism solely as a reproductive necessity, and since women are sacrificed not to reproductive necessities, but to a most unnecessary and injurious degree of sex-indulgence under economic necessity, such a statement as Mr. Grant Allen's has elements of humor. The opinion is held, however, not only by the special students of biology and sociology, but by the general public, and demands most careful attention. Those holding such a view may admit the over-development of sex consequent upon the economic relation between men and women, and the train of evils, individual and social, following that over-development. They may even admit, further, something of the alleged injury to economic evolution. But they will claim in answer that these morbid conditions are essential to human progress, and that the good to humanity through the segregation of the female to the uses of maternity overbalances the evil, great as this is; also, conversely, that the gain to the individual and to society to be obtained by the economic freedom of the female would be more than offset by the loss to the race caused by the removal of our highly specialized motherhood.
@@ -1646,7 +1671,8 @@ In approaching this subject, we need something of special mental preparation. We
 The instinct that draws the child to its mother is exactly as old as the instinct that draws the mother to her child; and that dates back to the period when the young first needed care—among the later reptiles, perhaps. This tie has lasted unbroken through the whole line of progression, and is stronger with us than with any other creature, because in our social evolution the parent is of advantage to the child not only through its entire life, but even after death, by our laws of inheritance. So early, so radically important, so long accumulated an animal instinct, added to by social law, is a great force. Besides this, we must reckon with our long period of ancestor worship. This finally changed the hideous concepts of early idolaters into the idea of parental divinity; for, having first made a god of their father, they then made a father of God, and this deep religious feeling has added much to the heavy weight of instinct. Parental government, too, absolute in the patriarchal period, has added further to our devout, blind faith in parenthood until it is *lèse majesté* to question its right fulfilment. Two most interesting developments are to be noted along this line. One is that the height of filial devotion was reached in the patriarchal age; when the father was the sole governor and feeder of the family, and could slay or sell his child at will; and that this relic of ancestor worship has steadily declined with the extension of government, until, in our democracy, with the fullest development of individual liberty and responsibility, is found the lowest degree of filial reverence and submission. Its place is taken, to our great gain, by such familiar, loving intercourse between parent and child as was utterly incompatible with the grovelling attitude of children in earlier times.
 
 ===Chinese===
-把孩子引向母亲的本能，同把母亲引向孩子的本能，恰是一样古老；而那要追溯到幼崽最初需要照料的时代——或许是在较晚的爬行动物中间。这条纽带在整个进化的路线上不曾间断地延续下来，而且在我们身上比在任何别的造物身上都更强固，因为在我们的社会演化中，亲代之于孩子的益处，不仅贯穿其一生，甚至延续到死后——凭着我们的继承法。一个出现如此之早、如此根本重要、又积聚如此之久，再经社会法律增补的动物本能，是一股巨大的力量。除此之外，我们还须考虑到我们漫长的祖先崇拜时期。它最终把早期偶像崇拜者那些狰狞的观念，化成了亲代神性的观念；因为人们既先把他们的父亲造成了神，随后又把神造成了一位父亲；这一深沉的宗教情感，又为本能的重负添了许多。还有亲长的统治——它在父权制时期是绝对的——也进一步加深了我们对于亲职那种虔诚而盲目的信仰，直到质疑亲职是否得到正当履行，竟成了 *lèse majesté*（大逆不道）。沿着这条线索，有两个最为有趣的发展值得注意。其一，孝敬之极致是在父权时代达到的：那时父亲是全家唯一的治理者与供养者，可以随意杀掉或卖掉自己的孩子；而这一祖先崇拜的遗存，随着政府统治的扩展而持续衰落，直到在我们的民主制度中——随着个人自由与责任的最充分发展——出现了孝敬与顺从的最低程度。取代它的——于我们是大大的增益——是亲代与孩子之间那种亲昵而慈爱的交往；那样的交往，与早年间孩子那种匍匐卑屈的姿态是全然不能相容的。
+
+把孩子引向母亲的本能，同把母亲引向孩子的本能，恰是一样古老；而那要追溯到幼崽最初需要照料的时代——或许是在较晚的爬行动物中间。这条纽带在整个进化的路线上不曾间断地延续下来，而且在我们身上比在任何别的造物身上都更强固，因为在我们的社会演化中，亲代之于孩子的益处，不仅贯穿其一生，甚至延续到死后——凭着我们的继承法。一个出现如此之早、如此根本重要、又积聚如此之久，再经社会法律增补的动物本能，是一股巨大的力量。除此之外，我们还须考虑到我们漫长的祖先崇拜时期。它最终把早期偶像崇拜者那些狰狞的观念，化成了亲代神性的观念；因为人们既先把他们的父亲造成了神，随后又把神造成了一位父亲；这一深沉的宗教情感，又为本能的重负添了许多。还有亲长的统治——它在父权制时期是绝对的——也进一步加深了我们对于亲职那种虔诚而盲目的信仰，直到质疑亲职是否得到正当履行，竟成了大逆不道（*lèse majesté*）。沿着这条线索，有两个最为有趣的发展值得注意。其一，孝敬之极致是在父权时代达到的：那时父亲是全家唯一的治理者与供养者，可以随意杀掉或卖掉自己的孩子；而这一祖先崇拜的遗存，随着政府统治的扩展而持续衰落，直到在我们的民主制度中——随着个人自由与责任的最充分发展——出现了孝敬与顺从的最低程度。取代它的——于我们是大大的增益——是亲代与孩子之间那种亲昵而慈爱的交往；那样的交往，与早年间孩子那种匍匐卑屈的姿态是全然不能相容的。
 
 ===Original===
 The other is the gradual swing from supreme devotion to the father, "the author of my being," as the child used to consider him, to our modern mother-worship. The dying soldier on the battlefield thinks of his mother, longs for her, not for his father. The traveller and exile dreams of his mother's care, his mother's doughnuts. The pathos of the popular tale today is in bringing the prodigal back to his mother, not to his father. If the original prodigal had a mother, she was probably busy in cooking the fatted calf. If today's prodigal has a father, he is merely engaged in paying for the veal. Our tenderest love, our deepest reverence, our fiercest resentment of insult, all centre about the mother today rather than about the father; and this is a strong proof that the recognition of woman's real power and place in life grow upon us just as our minds grow able to perceive it. Nothing can ever exceed the truth as to the value of the mother. Our instinct is a right one, as all deep-seated social instincts are; but about it has grown up a mass of falsehoods and absurdities such as always tend to confuse and impede the progress of great truths.
@@ -1972,7 +1998,8 @@ Marriage and “the family” are two institutions, not one, as is commonly supp
 The family is a social group, an entity, a little state. It holds an important place in the evolution of society quite aside from its connection with marriage. There was a time when the family was the highest form of social relation—indeed, the only form of social relation—when to the minds of pastoral, patriarchal tribes there was no conception so large as “my country,” no State, no nation. There was only a great land spotted with families, each family its own little world, of which Grandpa was priest and king. The family was a social unit. Its interests were common to its members, and inimical to those of other families. It moved over the earth, following its food supply, and fighting occasionally with stranger families for the grass or water on which it depended. Indissoluble common interests are what make organic union, and those interests long rested on blood relationship.
 
 ===Chinese===
-家庭是一个社会群体、一个实体、一个小小的国家。在社会演化中，它占有一个重要的位置，而这一位置与它同婚姻的联系无干。曾有一个时代，家庭是社会关系的最高形式——事实上，是唯一的形式——那时，在游牧的、父权制的部落心目中，没有什么概念大得过「我的国家」，没有国家，没有民族。只有一片点缀着一个个家庭的大地，每个家庭自成一个小世界，老祖父便是这世界的祭司兼国王。家庭是一个社会单位。它的利益为其成员所共享，而与其他家庭的利益相敌。它在大地上迁徙，追随着它的食物来源，偶尔也同陌生的家庭为它所倚赖的草地或水源而战。不可分解的共同利益造就有机的联合，而那些利益长久以来便寄托于血缘关系之上。
+
+家庭是一个社会群体、一个实体、一个小小的国家。在社会演化中，它占有一个重要的位置，而这一位置与它同婚姻的联系无干。曾有一个时代，家庭是社会关系的最高形式——事实上，是唯一的形式——那时，在游牧的、父权制的部落心目中，还没有大到「我的国家」那样的概念，没有国家，没有民族。只有一片点缀着一个个家庭的大地，每个家庭自成一个小世界，老祖父便是这世界的祭司兼国王。家庭是一个社会单位。它的利益为其成员所共享，而与其他家庭的利益相敌。它在大地上迁徙，追随着它的食物来源，偶尔也同陌生的家庭为它所倚赖的草地或水源而战。不可分解的共同利益造就有机的联合，而那些利益长久以来便寄托于血缘关系之上。
 
 ===Original===
 While the human individual was best fed and guarded by the family, and so required the prompt, correlative action of all the members of that family, naturally the family must have a head; and that form of government known as the patriarchal was produced. The natural family relation, as seen in parents and young of other species, or in ourselves in later forms, involves no such governmental development: that is a feature of the family as a social entity alone.
@@ -2250,7 +2277,8 @@ Cooperation is not what is required for this, but trained professional service a
 If there should be built and opened in any of our large cities today a commodious and well-served apartment house for professional women with families, it would be filled at once. The apartments would be without kitchens; but there would be a kitchen belonging to the house from which meals could be served to the families in their rooms or in a common dining-room, as preferred. It would be a home where the cleaning was done by efficient workers, not hired separately by the families, but engaged by the manager of the establishment; and a roof-garden, day nursery, and kindergarten, under well-trained professional nurses and teachers, would insure proper care of the children. The demand for such provision is increasing daily, and must soon be met, not by a boardinghouse or a lodging-house, a hotel, a restaurant, or any makeshift patching together of these; but by a permanent provision for the needs of women and children, of family privacy with collective advantage. This must be offered on a business basis to prove a substantial business success; and it will so prove, for it is a growing social need.
 
 ===Chinese===
-倘若今天在我们任何一座大城市里，建成并开放一座供携家的职业妇女居住的、宽敞而服务周到的公寓楼，它立刻就会住满。套间里不设厨房；但楼里自有一间公共厨房，饭菜可以送到各家的房间里，也可以在公共餐厅里用，悉听尊便。那将是一个家：清洁由干练的工人来做——不由各家分别雇请，而由这座宅子的经理统一聘用；再有一座屋顶花园、一所日间托儿所和一所幼儿园，置于训练有素的职业护士与教师照管之下，孩子们便能确保得到恰当的照料。对这种供应的需求正与日俱增，而且不久就必须予以满足——不是靠一间膳宿公寓或寄宿旅舍、一家旅馆、一家餐馆，也不是靠这些的任何权宜拼凑；而是靠一种针对妇女与儿童之需要的长久供应，一种家庭私密与集体便利兼得的安排。它必须在生意的基础上开办，方能证明自己是扎实的商业成功；而它也必将证明，因为这是一种正在生长的社会需要。
+
+倘若今天在我们任何一座大城市里，建成并开放一座供携家的职业妇女居住的、宽敞而服务周到的公寓楼，它立刻就会住满。套间里不设厨房；但楼里自有一间公共厨房，饭菜可以送到各家的房间里，也可以在公共餐厅里用，悉听尊便。那将是一个家：清洁由干练的工人来做——不由各家分别雇请，而由这座宅子的经理统一聘用；再有一座屋顶花园、一所日间托儿所和一所幼儿园，置于训练有素的职业护士与教师照管之下，孩子们便能确保得到恰当的照料。对这种供应的需求正与日俱增，而且不久就必须予以满足——不是靠一间供膳寄宿舍或租宿屋、一家旅馆、一家餐馆，也不是靠这些的任何权宜拼凑；而是靠一种针对妇女与儿童之需要的长久供应，一种家庭私密与集体便利兼得的安排。它必须在生意的基础上开办，方能证明自己是扎实的商业成功；而它也必将证明，因为这是一种正在生长的社会需要。
 
 ===Original===
 There are hundreds of thousands of women in New York City alone who are wage-earners, and who also have families; and the number increases. This is true not only among the poor and unskilled, but more and more among business women, professional women, scientific, artistic, literary women. Our schoolteachers, who form a numerous class, are not entirely without relatives. To board does not satisfy the needs of a human soul. These women want homes, but they do not want the clumsy tangle of rudimentary industries that are supposed to accompany the home. The strain under which such women labor is no longer necessary. The privacy of the home could be as well maintained in such a building as described as in any house in a block, any room, flat, or apartment, under present methods. The food would be better, and would cost less; and this would be true of the service and of all common necessities.
@@ -2372,7 +2400,8 @@ We have so far held that the lower animals ate alone in their brutality, and tha
 One result of our making eating a social function is that, the more elaborately we socialize it, the more we require at our feasts the service of a number of strangers absolutely shut out from social intercourse﻿—functionaries who do not eat with us, who do not talk with us, who must not by the twinkling of an eyelash show any interest in this performance, save to minister to the grosser needs of the occasion on a strictly commercial basis. Such extraneous presence must and does keep the conversation at one level. In the family without a servant both mother and father are too hard worked to make the meal a social success; and, as soon as servants are introduced, a limit is set to the range of conversation. The effect of our social eating, either in families or in larger groups, is not wholly good. It is well open to question whether we cannot, in this particular, improve our system of living.
 
 ===Chinese===
-我们把进食弄成社会功能，其结果之一便是：我们越是铺张地使它社会化，便越需要在宴席上役使一群被彻底排除在社会交往之外的陌生人——一群不与我们同吃、不与我们交谈、连睫毛一眨也不许对这场表演流露兴味的办事人，除了在严格的商业基础上侍应这场合的粗鄙需要之外。这样一些外人的在场，必然、而且确实使谈话滞留在同一个水平上。在没有仆人的家庭里，父亲和母亲都操劳过度，无力使这顿饭成为社交上的成功；而仆役一经引入，谈话的范围便有了限制。我们这社会化进食的效果——无论在家庭中还是在更大的群体中——并非全然是好的。在这一具体之点上，我们能不能改进我们的生活方式，是大可置疑的。
+
+我们把进食弄成社会功能，其结果之一便是：我们越是铺张地使它社会化，便越需要在宴席上役使一群被彻底排除在社会交往之外的陌生人——一群不与我们同吃、不与我们交谈、连睫毛一眨也不许对这场表演流露兴味的办事人，除了在严格的商业基础上侍应这场合的粗鄙需要之外。这样一些外人的在场，必然、而且确实使谈话滞留在同一个水平上。在没有仆人的家庭里，父亲和母亲都操劳过度，无力使这顿饭成为社交上的成功；而仆役一经引入，谈话的范围便有了限制。我们这社会化进食的效果——无论在家庭中还是在更大的群体中——并非全然是好的。在这一具体之点上，我们能不能改进我们的生活方式，大有探讨的余地。
 
 ===Original===
 When the cooking of the world is open to full development by those whose natural talent and patient study lead them to learn how better and better to meet the needs of the body by delicate and delicious combinations of the elements of nutrition, we shall begin to understand what food means to us, and how to build up the human body in sweet health and full vigor. A world of pure, strong, beautiful men and women, knowing what they ought to eat and drink, and taking it when they need it, will be capable of much higher and subtler forms of association than this much-prized common table furnishes. The contented grossness of today, the persistent self-indulgence of otherwise intelligent adults, the fatness and leanness and feebleness, the whole train of food-made disorders, together with all drug habits﻿—these morbid phenomena are largely traceable to the abnormal attention given to both eating and cooking, which must accompany them as family functions. When we detach them from this false position by untangling the knot of our sexuo-economic relation, we shall give natural forces a chance to work their own pure way in us, and make us better.
@@ -2574,7 +2603,8 @@ To the careful sociological observer what really appears is this: when individua
 But we have reached a stage where individual and racial progress is best served by the higher specialization of individuals and by a far wider sense of love and duty. This change renders the psychic condition of home life increasingly disadvantageous. We constantly hear of the inferior manners of the children of today, of the restlessness of the young, of the flat treason of deserting parents. It is visibly not so easy to live at home as it used to be. Our children are not more perversely constituted than the children of earlier ages, but the conditions in which they are reared are not suited to develop the qualities now needed in human beings.
 
 ===Chinese===
-可我们已到达这样一个阶段：个体与种族的进步，最妥善地由个体更高的专门化、由远为宽广的爱与责任之感来服务。这一变化使家宅生活的心理条件愈来愈不利。我们不断听人说起今日的孩子教养如何逊色、年轻人如何躁动不安、做父母的如何抛家弃子、犯下十足的背叛。谁都看得出来，如今住在家里，不像从前那么容易了。我们的孩子并不比从前时代的孩子禀性更乖戾，而是他们被养育于其中的那些条件，已不适合发展今日人类所需要的品质了。
+
+可我们已到达这样一个阶段：个体与种族的进步，最妥善地由个体更高的专门化、由远为宽广的爱与责任之感来服务。这一变化使家宅生活的心理条件愈来愈不利。我们不断听人说起今日的孩子教养如何逊色、年轻人如何躁动不安、离弃父母如何成为十足的背叛。谁都看得出来，如今住在家里，不像从前那么容易了。我们的孩子并不比从前时代的孩子禀性更乖戾，而是他们被养育于其中的那些条件，已不适合发展今日人类所需要的品质了。
 
 ===Original===
 This increasing friction between members of families should not be viewed with condemnation from a moral point of view, but studied with scientific interest. If our families are so relatively uncomfortable under present conditions, are there not conditions wherein the same families could be far more comfortable? No: we are afraid not. We think it is right to have things as they are, wrong to wish to change them. We think that virtue lies largely in being uncomfortable, and that there is special virtue in the existing family relation.
@@ -2652,7 +2682,8 @@ The child is affected by it during his most impressionable years, and feels the 
 We suffer also, our lives long, from an intense self-consciousness, from a sensitiveness beyond all need; we demand measureless personal attention and devotion, because we have been born and reared in a very hotbed of these qualities. A baby who spent certain hours of every day among other babies, being cared for because he was a baby, and not because he was “my baby,” would grow to have a very different opinion of himself from that which is forced upon each new soul that comes among us by the ceaseless adoration of his own immediate family. What he needs to learn at once and for all, to learn softly and easily, but inexorably, is that he is one of many. We all dimly recognize this in our praise of large families, and in our saying that “an only child is apt to be selfish.” So is an only family. The earlier and more easily a child can learn that human life means many people, and their behavior to one another, the happier and stronger and more useful his life will be.
 
 ===Chinese===
-我们还终身苦于一种强烈的自我意识，苦于一种全无必要的敏感；我们要求无边无际的个人关注与个人奉献，因为我们正是生养于这些品质的温床之中。一个每天在别的婴孩中间度过若干时辰、因为他是孩子、而不是因为他是「我的宝宝」而受照料的孩子，长大以后对自己所抱的见解，会同每个来到我们中间的新灵魂被迫抱有的见解大不相同——后者被迫领受的，是自己小家庭那无休无止的膜拜。他需要一劳永逸地学会、需要温柔轻省地、然而毫不通融地学会的是：他只是许多人中的一个。我们在对多子之家的赞许里、在「独生子往往自私」这句老话里，都影影绰绰地承认了这一点。独生的家庭也是如此。一个孩子越是早、越是容易懂得人类生活意味着许多人、意味着人们彼此相待的行为，他的一生就越幸福、越坚强、也越有用。
+
+我们还终身苦于一种强烈的自我意识，苦于一种全无必要的敏感；我们要求无边无际的个人关注与个人奉献，因为我们正是生养于这些品质的温床之中。一个每天在别的婴孩中间度过若干时辰、因为他是孩子、而不是因为他是「我的宝宝」而受照料的孩子，长大以后对自己所抱的见解，会同每个来到我们中间的新灵魂被迫抱有的见解大不相同——后者被迫领受的，是自己小家庭那无休无止的膜拜。他需要一劳永逸地学会、需要温柔轻省地、然而毫不通融地学会的是：他只是许多人中的一个。我们在对多子之家的赞许里、在「独生子女往往自私」这句老话里，都影影绰绰地承认了这一点。独生的家庭也是如此。一个孩子越是早、越是容易懂得人类生活意味着许多人、意味着人们彼此相待的行为，他的一生就越幸福、越坚强、也越有用。
 
 ===Original===
 This could be taught him with no difficulty whatever, under certain conditions, just as he is taught his present sensitiveness and egotism by the present conditions. It is not only temperature and diet and rest and exercise which affect the baby. “He does love to be noticed,” we say. “He is never so happy as when he has a dozen worshippers around him.” But what is the young soul learning all the while? What does he gather, as he sees and hears and slowly absorbs impressions? With the inflexible inferences of a clear, young brain, unsupplied with any counter-evidence until later in life, he learns that women are meant to wait on people, to get dinner, and sweep and pick up things; that men are made to bring home things, and are to be begged of according to circumstances; that babies are the object of concentrated admiration; that their hair, hands, feet, are specially attractive; that they are the heated focus of attention, to be passed from hand to hand, swung and danced and amused most violently, and also be laid aside and have nothing done to them, with no regard to their preference in either case.
@@ -2936,7 +2967,8 @@ The reason why friendship means more to men than to women, and why they associat
 Men have satisfied this desire in large measure; but between women, or between men and women, it is yet far from accomplishment. Men meet one another freely in their work, while women work alone. But the difference is sharpest in their play. "Girls don't have any fun!" say boys, scornfully; and they don't have very much. What they do have must come, like their bread and butter, on lines of sex. Some man must give them what amusement they have, as he must give them everything else. Men have filled the world with games and sports, from the noble contests of the Olympic plain to the brain and body training sports of today, good, bad, and indifferent. Through all the ages the men have played; and the women have looked on, when they were asked. Even the amusing occupation of seeing other people do things was denied them, unless they were invited by the real participants. The "queen of the ballroom" is but a wallflower, unless she is asked to dance by the real king.
 
 ===Chinese===
-男人已在很大程度上满足了这一欲望；但在女人与女人之间、或男人与女人之间，它还远未实现。男人在工作中自由相见，女人却独自劳作。而差别最尖锐之处，在于他们的玩乐。「女孩们没有玩乐！」男孩们轻蔑地说；她们确实没有多少。她们仅有的那一点，也必须像她们的黄油面包一样，循着性的线路而来。她们的那点消遣，必得由某个男人赐予，正如其余的一切也都必得由他赐予。男人用种种游戏与运动填满了世界——从奥林匹克平原上高贵的竞逐，直到今日锻炼头脑与身体的种种运动，好的、坏的、平平的。历尽一切时代，男人一直在玩耍；女人只是受请的时候，才在旁观看。连看别人做事这桩有趣的消遣，也不给他们，除非真正的参与者发出邀请。「舞会的女王」若非真正的王邀她起舞，也不过是一朵「壁花」（wallflower）。
+
+男人已在很大程度上满足了这一欲望；但在女人与女人之间、或男人与女人之间，它还远未实现。男人在工作中自由相见，女人却独自劳作。而差别最尖锐之处，在于他们的玩乐。「女孩们没有玩乐！」男孩们轻蔑地说；她们确实没有多少。她们仅有的那一点，也必须像她们的黄油面包一样，循着性的线路而来。她们的那点消遣，必得由某个男人赐予，正如其余的一切也都必得由他赐予。男人用种种游戏与运动填满了世界——从奥林匹克平原上高贵的竞逐，直到今日锻炼头脑与身体的种种运动，好的、坏的、平平的。历尽一切时代，男人一直在玩耍；女人只是受请的时候，才在旁观看。连看别人做事这桩有趣的消遣，也不给她们，除非真正的参与者发出邀请。「舞会的女王」若非真正的王邀她起舞，也不过是一朵「壁花」（wallflower）。
 
 ===Original===
 Even today, when athletics are fast opening to women, when tennis and golf and all the rest are possible to them, the two sexes are far from even in chances to play. To want a good time is not the same thing as to want the society of the other sex, and to make a girl's desire for a good time hang so largely on her power of sex-attraction is another of the grievous strains we put upon that faculty. That people want to see each other is construed by us to mean that "he" wants to see "her," and "she" wants to see "him." The fun and pleasure of the world are so interwound with the sex-dependence of women upon men that women are forced to court "attentions," when not really desirous of anything but amusement; and, as we force the association of the sexes on this plane, so we restrict it on a more wholesome one.
@@ -3226,7 +3258,8 @@ Her moral sense is large enough, morbidly large, because in this tutelage she is
 Recognizing her intense feeling on moral lines, and seeing in her the rigidly preserved virtues of faith, submission, and self-sacrifice﻿—qualities which in the Dark Ages were held to be the first of virtues﻿—we have agreed of late years to call woman the moral superior of man. But the ceaseless growth of human life, social life, has developed in him new virtues, later, higher, more needful; and the moral nature of woman, as maintained in this rudimentary stage by her economic dependence, is a continual check to the progress of the human soul. The main feature of her life﻿—the restriction of her range of duty to the love and service of her own immediate family﻿—acts upon us continually as a retarding influence, hindering the expansion of the spirit of social love and service on which our very lives depend. It keeps the moral standard of the patriarchal era still before us, and blinds our eyes to the full duty of man.
 
 ===Chinese===
-鉴于她在道德路线上那强烈的感受，又见她身上被刻板保存下来的信仰、顺从与自我牺牲诸德——这些品质在黑暗时代（Dark Ages）曾被奉为诸德之首——近年来我们已一致公认女人是男人的道德优胜者。然而人类生活、社会生活那不息的生长，已在他身上发展出新的德性——更晚出、更高、更必需的德性；而女人的道德本性，因她的经济依附（economic dependence）而被维持在这发育不全的阶段，便成了人类灵魂进步的一个持续的钳制。她生活的主要特征——把她的职责范围限定在爱自己、服事自己最近亲的家庭之内——始终作为一股滞重的力量作用于我们，阻碍着那我们的生命所系的社会之爱与服务精神的扩展。它把父权时代的道德标准仍旧摆在我们眼前，并蒙住我们的眼睛，使我们看不见人的完整义务。
+
+鉴于她在道德路线上那强烈的感受，又见她身上被刻板保存下来的信仰、顺从与自我牺牲诸德——这些品质在黑暗时代（Dark Ages）曾被奉为诸德之首——近年来我们已一致公认女人是男人的道德优胜者。然而人类生活、社会生活那不息的生长，已在他身上发展出新的德性——更晚出、更高、更必需的德性；而女人的道德本性，因她的经济依附（economic dependence）而被维持在这发育不全的阶段，便成了人类灵魂进步的一个持续的钳制。她生活的主要特征——把她的职责范围限定在爱并服事自己最亲近的家庭之内——始终作为一股滞重的力量作用于我们，阻碍着那我们的生命所系的社会之爱与服务精神的扩展。它把父权时代的道德标准仍旧摆在我们眼前，并蒙住我们的眼睛，使我们看不见人的完整义务。
 
 ===Original===
 An intense self-consciousness, born of the ceaseless contact of close personal relation; an inordinate self-interest, bred by the constant personal attention and service of this relation; a feverish, torturing, moral sensitiveness, without the width and clarity of vision of a full-grown moral sense; a thwarted will, used to meek surrender, cunning evasion, or futile rebellion; a childish, wavering, short-range judgment, handicapped by emotion; a measureless devotion to one’s own sex relatives, and a maternal passion swollen with the full strength of the great social heart, but denied social expression﻿—such psychic qualities as these, born in us all, are the inevitable result of the sexuo-economic relation.

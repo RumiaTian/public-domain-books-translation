@@ -36,8 +36,6 @@ He waited, never doubting that he would learn it was some small merchant vessel.
 
 「*P*-*e*-*a*-*l*-*i*-*g*-*o*，」对方答道。
 
----
-
 ===Original===
 Digby had gone forward to see what the men were doing who were swung over the side. He was delighted to discover that they were painting out the word *Pealigo* and were substituting *Malaga*.
 

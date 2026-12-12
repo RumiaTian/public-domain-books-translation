@@ -137,6 +137,7 @@ Sir Ralph consulted an official.
 “We’ve naphtha flares. Will they do?”
 
 ===Chinese===
+
 “这案子你最好全权接手，迈克，”他说，“拉尔夫爵士肯定会给你一切协助，这我拿得准。”
 
 “能给我调一列救援列车吗？”
@@ -147,7 +148,7 @@ Sir Ralph consulted an official.
 
 拉尔夫爵士问了问一名职员。
 
-“我们有石油气照明灯。管用吗？”
+“我们有矿油火炬。管用吗？”
 
 ===Original===
 “They will do,” said Michael; “put a truck in front of the engine and arrange the flares so that they light up the line.”
@@ -163,7 +164,8 @@ Michael was interested and with the man for a guide he followed the course of th
 “The wire cannot be cut if it is inside the iron casing,” said Michael.
 
 ===Chinese===
-“管用，”迈克尔说，“在机车前面加挂一节货车，把照明灯布置好，让灯光照亮线路。”
+
+“管用，”迈克尔说，“在机车前面加挂一节货车，把火炬布置好，让灯光照亮线路。”
 
 他在一节敞篷货车里过了整夜，沿线缓缓巡行，搜寻任何能解开谜团的线索。三条隧道他搜得格外仔细，却一无所获，待到破晓时分抵达西汉普顿，他仍旧没能找到半点有用的发现。
 
@@ -287,8 +289,9 @@ He found with the assistant commissioner Sir Ralph whose agitation was pathetic.
 “Nothing,” said Michael recovering his gravity. “It was almost worth everything to see your face!”
 
 ===Chinese===
+
 他随副总监见到了拉尔夫爵士，爵士那副心神不宁的样子着实可怜。
 
-“老兄，我这回可栽惨了，”从男爵说道，带着大人物在倒运时刻必然摆出的那副亲热劲儿，“二十四小时之内，我先丢了老婆，又丢了火车。你到底在笑什么？”
+“老兄，我这回可栽惨了，”从男爵说道，带着大人物在倒运时刻必然摆出的那副亲热劲儿，“二十四小时之内，我先丢了未婚妻，又丢了火车。你到底在笑什么？”
 
 “没什么，”迈克尔板起脸来，“可单为看你这副尊容，几乎什么都值了！”

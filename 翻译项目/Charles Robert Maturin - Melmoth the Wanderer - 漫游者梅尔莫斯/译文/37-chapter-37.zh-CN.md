@@ -18,12 +18,13 @@ The first examination of Isidora was conducted with the circumspective formality
 
 In the course of the first examination, they hinted at the torture. Isidora, with something of the free and nature-taught dignity of her early existence, smiled as they spoke of it. An official whispered one of the inquisitors, as he observed the peculiar expression of her countenance, and the torture was mentioned no more.
 ===Chinese===
+
 莫再惧怕热病的烈焰，
 莫再惧怕临终榻前的呻吟；
 无论是折磨人的剧痛，还是煎熬
 卧床暮年那微弱呜咽的酸楚。
 
-> 梅森（Mason）
+——梅森（Mason）
 
 对伊西多拉的初审，是依照向来以森严审慎著称的宗教裁判所规程进行的。二审与三审同样严厉、犀利却徒劳无功，圣裁判所渐渐觉出，自己麾下最高明的审讯官竟也拿站在堂前这名奇特的女囚毫无办法——她将天真无邪与慷慨气度这两个极端融于一身，凡可能定自己罪名的话统统坦然直言，可但凡涉及梅尔莫斯的任何盘问，却偏能以一种令宗教裁判所全部审讯伎俩束手无策的机敏一一避开。
 
@@ -38,13 +39,14 @@ After repeated examinations, when nothing could be extorted from the prisoner, a
 
 “Try her on *that rack*,” was rejoined, and the hint was taken.
 ===Chinese===
+
 二审——三审隔了许久才接连举行——但旁人皆看得出来，每回审讯的手段都比前一回缓和几分，对女囚的待遇也一次比一次宽容——她的青春、她的美貌、她言谈性情中那种深沉的纯真，在这场奇特的危局中愈发显露无疑；更兼她每回出庭总是怀抱着婴儿，一边俯身倾听并回答审官的问话，一边轻声哄着怀里微弱啼哭的孩子——这一幕动人情景，似乎深深触动了这些素来不轻易为外物所动之人的铁石心肠。况且这位娇美不幸的女子身上还有一种温顺与谦卑——一种痛悔顺从的心境——对家人遭逢不幸的深切自责，以及对自身罪孽的愧疚——连宗教裁判官的心也不免为之动容。
 
 屡次审讯之后，见始终无法从女囚口中撬出半点口供，一位精于剖析人心的老辣行家凑到宗教裁判官耳边，指着她怀里抱着的婴儿低语了几句。
 
 「她连拉肢刑架都不怕，」审官答道。
 
-「那就拿*那副刑架*试试她，」那人回道；审官随即会意采纳。
+「那就拿那副刑架试试她，」那人回道；审官随即会意采纳。
 
 ===Original===
 After the usual formalities were gone through, Isidora’s sentence was read to her. She was condemned, as a suspected heretic, to perpetual confinement in the prison of the Inquisition﻿—her child was to be taken from her, and brought up in a convent, in order to﻿—
@@ -88,7 +90,8 @@ When the inquisitors were at last convinced that there was nothing more to be ob
 
 It was midnight, but its approach was unknown in that place, where day and night are the same. A dim lamp was substituted for that weak and struggling beam that counterfeited daylight. The penitent was stretched on her bed of rest﻿—the humane priest sat beside her; and if his presence gave no dignity to the scene, it at least softened it by the touches of humanity.
 ===Chinese===
-然而不到一半钟头，一条比宗教裁判所更为威严的手臂已降临在这名女囚身上——那手臂看似凶险，实则伸出来拯救她；在它轻轻一触之下，连令世人闻风丧胆的宗教裁判所高墙铁壁，也脆弱得如同蜘蛛挂在牢墙上的蛛网。伊西多拉正死于一种虽从不上讣告名录、致命程度却丝毫不逊的病症——她正死于那道深入骨髓、无药可医的内伤——心碎而死。
+
+然而不到十二个钟头，一条比宗教裁判所更为威严的手臂已降临在这名女囚身上——那手臂看似凶险，实则伸出来拯救她；在它轻轻一触之下，连令世人闻风丧胆的宗教裁判所高墙铁壁，也脆弱得如同蜘蛛挂在牢墙上的蛛网。伊西多拉正死于一种虽从不上讣告名录、致命程度却丝毫不逊的病症——她正死于那道深入骨髓、无药可医的内伤——心碎而死。
 
 当宗教裁判官们终于确信无论是肉体折磨还是精神折磨都再也榨不出半点油水时，便任由她安安静静地死去，并恩准了她最后的请求，准许何塞神父前来探视。
 
@@ -109,11 +112,12 @@ It was long before she could answer; at length she said in a broken voice, “My
 
 “Melmoth,” said Isidora, with a strong effort, “Melmoth was here last night﻿—within the walls of the Inquisition﻿—within this very cell!” The priest crossed himself with marks of the profoundest horror, and, as the wind swept hollowly through the long passage, almost expected the shaken door would burst open, and disclose the figure of the Wanderer.
 ===Chinese===
+
 「我的神父，」垂死的伊西多拉说道，「您方才宣告我已蒙宽恕。」
 
 「是的，我的女儿，」神父说道，「你已向我起誓，你对婴孩之死清白无辜。」
 
-「您绝不会相信我有罪的，」伊西多拉听见这句问话，勉力从草铺上撑起身子说道，「——哪怕在这大牢里，单凭知道*它*还活着这一念，便足以支撑我活下去。啊，神父，它刚喘过第一口气，便几乎立刻陪着我一同被活埋进这可怕的地方，又怎么可能活得下来呢？判决书宣读那一刻，连它从我身上吮吸的那点带病乳汁也彻底枯竭了。它哭叫了整整一夜——临近天明时，它的呜咽越来越弱，我反倒觉着宽慰——最后彻底没了声息，我竟觉着十分——欢喜！」可她刚说完这番可怕的欢喜，便呜咽着流下了眼泪。
+「您绝不会相信我有罪的，」伊西多拉听见这句问话，勉力从草铺上撑起身子说道，「——哪怕在这大牢里，单凭知道它还活着这一念，便足以支撑我活下去。啊，神父，它刚喘过第一口气，便几乎立刻陪着我一同被活埋进这可怕的地方，又怎么可能活得下来呢？判决书宣读那一刻，连它从我身上吮吸的那点带病乳汁也彻底枯竭了。它哭叫了整整一夜——临近天明时，它的呜咽越来越弱，我反倒觉着宽慰——最后彻底没了声息，我竟觉着十分——欢喜！」可她刚说完这番可怕的欢喜，便呜咽着流下了眼泪。
 
 「我的女儿，你的心可曾挣脱了那条在今生把你绑向不幸、在来世把你拖向沉沦的可怕孽缘？」
 
@@ -132,13 +136,14 @@ Her voice failed with her failing strength, and she could utter no more. “Daug
 
 “*Te absolvo*,” etc. said the priest, and bent his ear to catch the sounds. The moment they were uttered, he started as from the sting of a serpent, and, seating himself at the extremity of the cell, rocked in dumb horror.
 ===Chinese===
+
 「神父，我做过许多梦，」忏悔者对着神父方才的猜测摇摇头答道，「许多——许多迷离的梦，可这一回绝不是梦。我曾梦见过初见他时那座花木繁茂的小岛——曾梦见过他站在我窗下的夜晚，在睡梦里听见母亲的脚步声而惊颤——也曾见过圣洁而充满盼望的异象，天国使者向我显现，许诺我他终必悔改归信——但这一回绝不是梦——我昨夜亲眼看见了他。神父，他在这里待了整整一夜——他许诺我——向我保证——苦苦劝我接受自由与平安、生命与幸福。他告诉我，凭什么法子他能神不知鬼不觉地走进这里，便能凭什么法子带我逃出升天，这一点我丝毫也不怀疑。他提议与我同往那座印度洋荒岛——那座大洋上的仙境，远离尘嚣与世人迫害。他许诺永远只爱我一人——听到那里，我真的心动了。啊，我的神父，我还这样年轻，当我环顾这间冰冷地牢、想到自己就要死在这块石头地板上时，生命与爱情在我耳中听来是何等甜美！可是——当他凑在我耳畔低声吐出实现这许诺的那个可怕条件——当他告诉我——」
 
 她的嗓音随着衰微的气力戛然而止，再也吐不出半个字。「女儿，」神父俯身凑近她的床铺，「女儿，我凭着我此刻举到你垂死唇边的十字架圣像——凭着你对救恩的盼望（这全系于你向我、你的神父兼挚友所吐露的真言）——恳求你告诉我，那诱惑者向你开出的究竟是什么条件！」
 
 「先许诺赦免我重复那几个字的罪过吧，因为我实在不愿自己的最后一口气竟吐在说出——我不得不说出的那句话上。」
 
-「*我赦免你*（*Te absolvo*），」神父念诵着赦罪词，随即俯下耳朵去听。那几个字刚一出口，他便宛如被毒蛇咬了一口般猛地弹起，退坐到囚室最远的角落里，呆若木鸡、浑身前后摇晃着发抖。
+「我赦免你（Te absolvo），」神父念诵着赦罪词，随即俯下耳朵去听。那几个字刚一出口，他便宛如被毒蛇咬了一口般猛地弹起，退坐到囚室最远的角落里，呆若木鸡、浑身前后摇晃着发抖。
 
 ===Original===
 “My father, you promised me absolution,” said the penitent.
@@ -155,16 +160,17 @@ Her voice failed with her failing strength, and she could utter no more. “Daug
 
 “Paradise!” uttered Isidora, with her last breath﻿—“*Will he be there?*”
 ===Chinese===
+
 「神父，您许诺过赦免我的，」忏悔者说道。
 
-「*临终之人，我已赐予你赦免*（*Jam tibi dedi, moribunda*），」神父心神大乱，下意识地用起了宗教仪典中的拉丁套语答道。
+「临终之人，我已赐予你赦免（Jam tibi dedi, moribunda），」神父心神大乱，下意识地用起了宗教仪典中的拉丁套语答道。
 
-「果真是*临终之人*了！」受苦者仰面倒回草铺上说道，「神父，临别之际，让我握一握一双活人的手吧！」
+「果真是临终之人了！」受苦者仰面倒回草铺上说道，「神父，临别之际，让我握一握一双活人的手吧！」
 
 「呼求上帝吧，女儿！」神父说着，将十字架贴上她冰凉的嘴唇。
 
-「我热爱他的宗教，」忏悔者虔诚地亲吻着十字架说道，「早在懂得它之前我便爱它了，定是上帝亲自教导过我，因为我再无别的师长！啊！」她呼喊道，那番足以震撼每一颗垂死之心的深切悔悟，但愿其回响（求主垂怜）也能刺穿每一颗尚在跳动的活人之心，「——啊，倘若我平生只爱过上帝一人——我的内心该何等安宁——我的离去该何等荣耀——可*如今*——哪怕我已经纵身跳进坟墓以求躲避，*他*的影子依然紧追着我直到墓穴边缘！」
+「我热爱他的宗教，」忏悔者虔诚地亲吻着十字架说道，「早在懂得它之前我便爱它了，定是上帝亲自教导过我，因为我再无别的师长！啊！」她呼喊道，那番足以震撼每一颗垂死之心的深切悔悟，但愿其回响（求主垂怜）也能刺穿每一颗尚在跳动的活人之心，「——啊，倘若我平生只爱过上帝一人——我的内心该何等安宁——我的离去该何等荣耀——可如今——哪怕我已经纵身跳进坟墓以求躲避，他的影子依然紧追着我直到墓穴边缘！」
 
 「我的女儿，」神父一边任由泪水顺着脸颊滚落一边说道，「——我的女儿，你正走向极乐天国——这场交锋虽猛烈短暂，但胜利已稳稳在握——天上的竖琴已调好音弦准备奏响迎新的颂歌，乐园里正为你编织着棕榈枝的花环！」
 
-「乐园！」伊西多拉用她最后一口气息吐出这两个字——「*他会在那里么？*」
+「乐园！」伊西多拉用她最后一口气息吐出这两个字——「他会在那里么？」

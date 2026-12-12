@@ -136,8 +136,9 @@ Some two hours later Merriman, who had kept awake and on guard only by the most 
 “Absolutely none. Not a single thing came out of that boat but props. I had a splendid view all the time. Except this, Hilliard”﻿—Merriman’s whisper became more intense﻿—“They suspect us and are trying to trace us.”
 “Let them try,” breathed Hilliard. “Here, take this in.”
 ===Chinese===
+
 约莫两个钟头后，梅里曼——全凭一股咬牙的狠劲才醒着守到此刻——听见桶上轻轻一叩，还有一声低低的“嘘”。桶盖缓缓掀开，他总算能直起身来，这份如释重负就别提了；希利亚德正猫着腰等在外面。
-“有什么消息？”后者用极轻的耳声问。
+“有什么消息？”后者用极轻的耳语问。
 “半点也没有。那条船上除了坑木，一件别的东西也没下来。我自始至终看得一清二楚。不过还有这一桩，希利亚德——”梅里曼的耳语愈发急切，“他们疑上咱们了，正在想法子追查。”
 “让他们查去，”希利亚德低低吐出一句。“来，把这个接进去。”
 
@@ -155,9 +156,10 @@ He took out the boat about eleven and duly reached the wharf. All was in darknes
 Hilliard was exhausted from the long strain, but with his friend’s help he succeeded in clambering out, having first examined the floor of the barrel to see that nothing had been overlooked, as well as plugging the two holes with corks. They regained the boat in silence, and it was not until they were some distance from the wharf that either spoke.
 “My goodness! Merriman,” Hilliard said at last, “but that was an awful experience! You left the air in that cursed barrel bad, and it got steadily worse until I thought I should have died or had to lift the lid and give the show away. It was just everything I could do to keep going till the ship left.”
 ===Chinese===
+
 十一点上下，他把船划出来，如期到了码头。四下一团漆黑，他摸到桶边，轻轻掀起桶盖。
 希利亚德被这番漫长的煎熬拖得筋疲力尽，但在朋友帮衬下还是爬了出来；出来之前，他先查看了桶底，确认没落下什么东西，又用软木塞把两个窥孔堵上。两人默默回到船上，直到离码头有了好一程水路，才有一人开口。
-“我的老天！梅里曼，”希利亚德终于说道，“那真是一场罪受！你走的时候，那只该死的桶里空气就够糟了，还一坏一坏地下去，到后来我想横竖是个死，不然就得掀开桶盖，把整台戏拆穿了。我拼尽了全身的劲，才算撑到船开走。”
+“我的老天！梅里曼，”希利亚德终于说道，“那真是受大罪了！你走的时候，那只该死的桶里空气就够糟了，还一坏一坏地下去，到后来我想横竖是个死，不然就得掀开桶盖，把整台戏拆穿了。我拼尽了全身的劲，才算撑到船开走。”
 
 ===Original===
 “But did you see anything?” Merriman demanded eagerly.

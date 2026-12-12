@@ -41,13 +41,12 @@ Apart from this he had few worries, certainly none serious enough to keep him aw
 
 He was sleeping now, his head on his right arm, a sterilized Teddy-bear clutched firmly in his other hand, with the concentration of one engaged upon a feat at which he is an expert.
 ===Chinese===
+
 他一向为那盏夜灯感到庆幸。细菌恨光，偏爱在天黑得伸手不见五指、黑暗像条毯子似的压下来时，才去干它的歹徒勾当。偶尔他心里也会掠过一丝忧惧，怕夜灯熄了；可它从来不熄——那是爱迪生先生电气杰作中的上品，还端端正正罩着一层黑纱。
 
 除此以外，他几乎没什么心事，更没有一件重得能叫他睡不着觉。
 
 他此刻正睡着，头枕在右臂上，另一只手里牢牢攥着一只消过毒的泰迪熊，那股专注劲儿，活像一位正在施展拿手绝活的行家。
-
----
 
 ===Original===
 The door opened slowly. A head insinuated itself into the room, furtively, as if uncertain of its welcome. The door continued to open and Steve slipped in.
@@ -494,13 +493,12 @@ William Bannister chuckled delightedly.
 
 “Well, see how quiet you can make it. You don’t want even to breathe more than you can help.”
 ===Chinese===
+
 「现在听着。咱们得像小老鼠一样悄没声儿地溜出这地方。要是让他们听见了、跑出来问咱们在干什么，那场惊喜可就砸了。明白吗？」
 
 「明白。」
 
 「好，瞧瞧你能走得多么轻。连喘气都别多喘一口，能省则省。」
-
----
 
 ===Original===
 They left the room and crept down the dark stairs. In the hall Steve lit a match and switched on the electric light. He unbolted the door and peered out into the avenue. Close by, under the trees, stood an automobile, its headlights staring into the night.

@@ -8,7 +8,7 @@ Upon more than one occasion he had deliberately forced quarrels upon men whom he
 Bully Larkin's pluck had never been fairly tried. For, owing to his prodigious superiority in weight, strength, and skill, his victories had always been certain and easy; and in proportion to the facility with which he uniformly smashed an antagonist, his pugnacity and insolence were inflamed. He thus became an odious nuisance in the neighbourhood, and the terror of every mother who had a son, and of every wife who had a husband who possessed a spirit to resent insult, or the smallest confidence in his own pugilistic capabilities.
 
 ===Chinese===
-约莫三十年前，查佩利佐德（Chapelizod）镇上住着一个性情恶劣的汉子，力大如天神，四乡八里的人都唤他"恶霸拉金"（Bully Larkin）。此人力气惊人自不待言，还练得一手好拳脚，光是这一身武艺，便足以令人畏惧。于是他便成了这村子里的独裁者，手中的权杖可不是虚摆设。他自知技压群雄，又料定没人奈何得了他，便以一种怯懦而暴戾的蛮横气焰凌驾于众人之上一一这副做派，叫人恨他之深，更甚于怕他之甚。
+约莫三十年前，查佩利佐德（Chapelizod）镇上住着一个性情恶劣的汉子，力大如天神，四乡八里的人都唤他"恶霸拉金"（Bully Larkin）。此人力气惊人自不待言，还练得一手好拳脚，光是这一身武艺，便足以令人畏惧。于是他便成了这村子里的独裁者，手中的权杖可不是虚摆设。他自知技压群雄，又料定没人奈何得了他，便以一种怯懦而暴戾的蛮横气焰凌驾于众人之上——这副做派，叫人恨他之深，更甚于怕他之甚。
 
 他不止一次存心寻衅，专挑那些人作对手，好在他们身上显摆自己那野蛮的本事；每一回交锋，力量悬殊的对手所挨的那顿"痛惩"，既叫围观者大开眼界，又叫他们胆战心惊；有几次，那一架下来，竟给对方留下了一辈子也消不掉的疤痕和终生难愈的残损。
 
@@ -40,7 +40,7 @@ The combatants stripped, and a child might have seen in the contrast presented b
 
 双方脱去了上衣，连小孩子也能一眼看出：那少年瘦削羸弱的身形与四肢，与对手那老江湖的壮硕筋肉一比，可怜的内德·莫兰胜算何其渺茫。
 
-"副手"与"持瓶人"一一当然是出于对这门营生的热爱而挑选出来的——都安排停当，"这一战"便开了场。
+"副手"与"持瓶人"——当然是出于对这门营生的热爱而挑选出来的——都安排停当，"这一战"便开了场。
 
 ===Original===
 I will not shock my readers with a description of the cool-blooded butchery that followed. The result of the combat was what anybody might have predicted. At the eleventh round, poor Ned refused to "give in"; the brawny pugilist, unhurt, in good wind, and pale with concentrated and as yet unslaked revenge, had the gratification of seeing his opponent seated upon his second's knee, unable to hold up his head, his left arm disabled; his face a bloody, swollen, and shapeless mass; his breast scarred and bloody, and his whole body panting and quivering with rage and exhaustion.

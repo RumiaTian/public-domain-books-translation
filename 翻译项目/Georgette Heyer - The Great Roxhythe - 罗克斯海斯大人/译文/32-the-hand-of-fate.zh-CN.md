@@ -24,8 +24,6 @@ Roxhythe supported himself on his elbow, wincing at the pain the movement gave h
 
 “迪姆科克（Dimcock）热病倒下了！”查理居然还笑得出来，尽管带了几分苦涩。
 
----
-
 ===Original===
 
 “The hand of fate,” said Roxhythe.
@@ -49,8 +47,6 @@ Roxhythe supported himself on his elbow, wincing at the pain the movement gave h
 “遭瘟，我不知道！我谁也信不过，这才来找你。”
 
 “给我三天，陛下！我去。”
-
----
 
 ===Original===
 
@@ -76,8 +72,6 @@ Charles forced him back on to his pillows.
 
 “一个也没有。”
 
----
-
 ===Original===
 
 Charles threw himself into a chair.
@@ -101,8 +95,6 @@ Charles was superstitious by nature, but the appeal failed.
 查理天性迷信，可这番劝谏没能奏效。
 
 “见鬼，不成！我心意已决。想想，大卫！当真没有一个人？”
-
----
 
 ===Original===
 
@@ -132,8 +124,6 @@ Charles was superstitious by nature, but the appeal failed.
 
 “那人不稳当。再想想，大卫！”
 
----
-
 ===Original===
 
 There was a long silence. Roxhythe lay staring before him, his brain working swiftly. Charles, watching him anxiously, saw his lips tighten suddenly, and his brows draw together. He seemed to be considering.
@@ -153,8 +143,6 @@ Roxhythe looked at him wistfully. He sighed.
 罗克斯海斯怅然望着他，叹了口气。
 
 “我不会误您的事，陛下。我晓得有一个人。”
-
----
 
 ===Original===
 
@@ -184,8 +172,6 @@ Roxhythe looked at him wistfully. He sighed.
 
 “全然信得过。”
 
----
-
 ===Original===
 
 “Why, David, it could not be better!”
@@ -209,8 +195,6 @@ Roxhythe looked at him wistfully. He sighed.
 “也许罢。克里斯托弗替您办这差事，准能办得妥妥帖帖——只消他不知道自己办的究竟是什么。”
 
 “哦嗬！”查理努起了嘴。“原来风是打那一边吹来的？”
-
----
 
 ===Original===
 
@@ -240,8 +224,6 @@ Roxhythe looked at him wistfully. He sighed.
 
 “靠得住。”
 
----
-
 ===Original===
 
 “He will deliver the packet to Cherrywood, who will journey with it to Paris. Chris need do no more. It’s very simple.”
@@ -265,8 +247,6 @@ Roxhythe looked at him wistfully. He sighed.
 “既是给蒙茅斯的令，他该奇怪为何要把信交给切里伍德才对，”查理提出异议。
 
 “不会。我就告诉他：信须面交切里伍德本人，不经公爵之手，只因法国密探正把蒙茅斯盯得死紧。”
-
----
 
 ===Original===
 
@@ -292,8 +272,6 @@ Roxhythe looked at him wistfully. He sighed.
 
 “想不出。只好将就。达特那头，你先替我铺排好？”
 
----
-
 ===Original===
 
 “Yes, Sir. When do you want him to start?”
@@ -318,8 +296,6 @@ For a long time after the King had departed, Roxhythe lay still.
 
 国王去后，罗克斯海斯久久躺着，纹丝不动。
 
----
-
 ===Original===
 
 When he had engaged Christopher eight years ago, it had been because he thought that the boy might prove useful in just such an affair as this. Gradually he had come to see that Christopher’s standards of right and honour were rigid and uncompromising. More than once he had sounded him on the subject, and always he had struck against that Puritanical streak that was at the bottom of his nature. He realised then that Christopher would never serve him as he had intended. Because the boy had become dear to him he had kept him at his side, taking great pains to trick him into oblivion of the intrigues that went on in his house. Looking back, he realised how much Christopher meant to him. He had grown accustomed to his quiet adoration, had come to expect the little attentions that the boy bestowed on him.
@@ -335,8 +311,6 @@ Until today he had relinquished all ideas of using him in his machinations. But 
 说不清是种什么缘故，克里斯托弗守在跟前，他心里才完满。
 
 直到今日为止，他早已断绝了把这孩子用进自家棋局里的一切念头。可今日，查理向他求援来了。这于他多少是一场角力。若顾惜克里斯托弗的种种顾忌，他便只好负了国王；若去解国王的急，或许就要把克里斯托弗对他的爱一并葬送。机密向来容易走漏。眼下他自可叫这孩子蒙在鼓里，不知差使的真正名目；可焉知哪一日，克里斯托弗不会窥破真相。
-
----
 
 ===Original===
 
@@ -357,8 +331,6 @@ When Christopher presently entered the room Roxhythe pointed to a chair.
 不多时克里斯托弗进屋来了，罗克斯海斯指了指一张椅子。
 
 “坐下，克里斯。”
-
----
 
 ===Original===
 
@@ -384,8 +356,6 @@ Christopher obeyed, somewhat mystified.
 
 “那是自然，先生。”克里斯托弗起了好奇。
 
----
-
 ===Original===
 
 “Yes. You probably know that the King has always to beware of French spies; spies who would not scruple to interfere with his correspondence.”
@@ -410,8 +380,6 @@ Christopher assented vaguely. He did not perceive the drift of the conversation.
 
 “还有我，”罗克斯海斯道，“也病着。”
 
----
-
 ===Original===
 
 “Are you a messenger, sir?”
@@ -431,8 +399,6 @@ Christopher assented vaguely. He did not perceive the drift of the conversation.
 “原来如此。不知怎的，我竟从没往这上头想过您——您接着说，先生！”
 
 “偏巧国王有几道极机密的令谕要送给蒙茅斯，关系种种事项，教他提防某些人——那几个吃着法国的钱，国王心中雪亮。丹比勋爵（Danby）手下有信使，可他不敢替他们作保。你明白，这些文书倘若落进法国人手里，或是落进咱们自家一伙里那些——据我们所信同样领着法国饷银的——手里，便是灭顶之祸。”
-
----
 
 ===Original===
 
@@ -457,8 +423,6 @@ Christopher began to see daylight.
 “先生——您——您直说吧？”克里斯托弗两手交扣，按在膝上。
 
 “我回禀陛下，说我能替他寻着一个信使。我心里装的是你。”
-
----
 
 ===Original===
 
@@ -488,8 +452,6 @@ Christopher caught his hand to his lips.
 
 “您多么仁厚！这全是拜您所赐！我——我真不知怎样谢您才好！我立誓，必不负所托。”
 
----
-
 ===Original===
 
 “I know that. You accept the task then?”
@@ -513,8 +475,6 @@ Christopher caught his hand to his lips.
 “我不明白您有什么可信的，先生！实在说，我替您办过的，净是最琐碎的小事！我真是受宠若惊。”
 
 “你心里不发怵？”
-
----
 
 ===Original===
 
@@ -540,8 +500,6 @@ Christopher caught his hand to his lips.
 
 “这个我记得，先生。正为这个，我才几乎不敢相信自己的耳朵！陛下竟肯屈尊，派我顶替您去！”
 
----
-
 ===Original===
 
 “His Majesty acts on my advice. If you fail﻿—if you deliver those letters wrongly﻿—on me will fall the blame.”
@@ -566,8 +524,6 @@ Christopher caught his hand to his lips.
 
 “你从没见过他。他名叫切里伍德——弗雷德里克·切里伍德。你寻他不费事，他就在蒙茅斯府中当差。”
 
----
-
 ===Original===
 
 “Will he believe me to be the King’s messenger?” asked Christopher.
@@ -591,8 +547,6 @@ Christopher caught his hand to his lips.
 “我怎么了？”
 
 “您病着！我怎么能撇下您？”
-
----
 
 ===Original===
 
@@ -622,8 +576,6 @@ Christopher caught his hand to his lips.
 
 “断无此理，先生。”克里斯托弗说得不卑不亢。
 
----
-
 ===Original===
 
 On Wednesday Burnest was so satisfied with my lord’s condition that he allowed him, on pressure, to be dressed and carried down to the library. There he reposed on a wide couch, rather exhausted, but cheerful. Christopher arranged his cushions more comfortably.
@@ -652,8 +604,6 @@ Christopher blushed, conscious of his modish brown velvet with its gold embroide
 
 克里斯托弗红了脸，低头瞧了瞧自己那身入时的褐色天鹅绒和金线绣花。
 
----
-
 ===Original===
 
 “I see you know how to please His Majesty,” said my lord. “And, I think, here is His Majesty.”
@@ -678,8 +628,6 @@ Christopher stood stiff. Out of the corner of his eye he saw that Roxhythe was t
 
 “大卫，任性如你的人，我平生还没见过第二个！躺好！”他亲热地握住罗克斯海斯的手。“好些了么？大夫许你下楼了？”
 
----
-
 ===Original===
 
 “Should I have dared to disobey Your Majesty’s commands?” smiled my lord.
@@ -703,8 +651,6 @@ Christopher bowed.
 “略略强求了一二分，陛下，”他答道。“不过伯内斯特答应得极爽快。”
 
 “我就知道！”查理道。“罗克斯海斯，我真想把你撵回床上去！”
-
----
 
 ===Original===
 
@@ -734,8 +680,6 @@ Charles was amused.
 
 “硕果累累得很，陛下。只是叫人腻烦。您请坐可好？”
 
----
-
 ===Original===
 
 Charles sank into a chair. Again he addressed Christopher.
@@ -759,8 +703,6 @@ Christopher was rearranging my lord’s pillows which had fallen in his struggle
 “这毛病不出一礼拜我便摸着了，陛下。”他退后一步，端详自己的手艺。“这样可还称意，先生？”
 
 “多谢，称意。既然你也熟识我的怪癖，那就坐！”
-
----
 
 ===Original===
 
@@ -786,8 +728,6 @@ The King was grave now. Christopher had been conscious of his charm; he now felt
 
 国王此刻神色郑重了。克里斯托弗先前领略过他的迷人风致；这会儿才觉出他为人中那股力量。那力量势不可当。
 
----
-
 ===Original===
 
 “I can scarce thank Your Majesty enough for the great honour you do me. If I may I will serve Your Majesty faithfully.”
@@ -811,8 +751,6 @@ The far-famed Stuart smile touched the King’s lips.
 “陛下，我只知道陛下有命差遣，此外再无可斟酌之处。”
 
 “好一个廷臣！白厅里非得见见你不可。那么这差使你是接了，并立誓小心在意、妥慎到底？”
-
----
 
 ===Original===
 
@@ -838,8 +776,6 @@ The far-famed Stuart smile touched the King’s lips.
 
 “陛下尽可信我。”
 
----
-
 ===Original===
 
 “I do trust you, Mr. Dart. It will be in your power to betray me, yet I believe that no temptation would be strong enough to induce you to do so.”
@@ -863,8 +799,6 @@ Charles laid his hand on the young man’s shoulder. His voice was almost stern.
 克里斯托弗这时已单膝点地。罗克斯海斯自袖上弹去一星浮尘。
 
 查理将手按在年轻人肩头。声气近乎严峻。五指扣紧。
-
----
 
 ===Original===
 
@@ -890,8 +824,6 @@ Christopher took the letters. He spoke huskily.
 
 “我起誓。”
 
----
-
 ===Original===
 
 The hand left his shoulder. Charles smiled again.
@@ -915,8 +847,6 @@ Charles drew off his signet ring.
 查理褪下御印指环。
 
 “拿这个给切里伍德过目，”他说。
-
----
 
 ===Original===
 

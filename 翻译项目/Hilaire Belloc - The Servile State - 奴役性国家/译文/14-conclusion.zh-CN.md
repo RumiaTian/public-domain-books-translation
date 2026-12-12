@@ -18,6 +18,8 @@ Moreover, one can point to European societies which will most certainly reject a
 纯粹的资本主义无政府状态不能延续，这一点人人可见。它的出路只有寥寥几种可能，这一点同样应当人人可见。就我而言，正如我在本书中所说，我相信出路只有两条：或者转向分散良好的财产制，或者重建奴役制。我不相信如今已如此明显走向失败的理论上的集体主义，能够赋予一个真实而有生命的社会以形态。
 但是，我坚信工业社会中奴役身份的重建确实正在向我们走来，这并不导致我对欧洲的未来作出贫乏而机械的预言。我一直谈论的那种力量并非场上的唯一力量。在任何一个曾经信奉基督教的民族之下，都有一团复杂的力的纽结；旧日的火焰仍在闷烧。
 
+此外，人们可以指出这样一些欧洲社会：它们必将断然拒斥对我们资本主义问题的任何此类解决方案，正如这些社会本身要么曾经拒斥资本主义、要么一直对资本主义心存疑虑，并且拒斥或一直疑虑于那种直到晚近仍自诩为“进步”与国家福祉的工业组织一样。
+
 ===Original===
 
 These societies are in the main the same as those which, in that great storm of the sixteenth century﻿—the capital episode in the story of Christendom﻿—held fast to tradition and saved the continuity of morals. Chief among them should be noted today the French and the Irish.

@@ -16,16 +16,10 @@ That sailed the sea for love of me.’”
 ===Chinese===
 1559年5月27日
 
-（英格兰边区古谣《少年贝肯》）
-“‘O welladay!’ said Beichan then,
-‘That I so soon have married thee!
-For it can be none but Susie Pie,
-That sailed the sea for love of me.’”
-（意译）
-「『唉，苦也！』贝肯当时说道，
-『我竟这样快便娶了你！
-因为渡海来爱我的人儿，
-除了苏茜·派，再无别个。』」
+「*‘O welladay!’ said Beichan then,*（英格兰边区古谣《少年贝肯》：『唉，苦也！』贝肯当时说道，）
+*‘That I so soon have married thee!*（『我竟这样快便娶了你！）
+*For it can be none but Susie Pie,*（因为渡海来爱我的人儿，）
+*That sailed the sea for love of me.’*（除了苏茜·派，再无别个。』）」
 
 ===Original===
 How Will Sommers encountered the Marchioness of Falmouth in the Cardinal’s house at Whitehall, and how in Windsor Forest that noble lady died with the fool’s arms about her, does not concern us here. That is matter for another tale.
@@ -51,7 +45,7 @@ Now we have to do with the tenth Marquis of Falmouth’s suit for the hand of La
 
 ### I / I
 
-Love, and Love’s Mimic / 爱与爱的拟态
+#### Love, and Love’s Mimic / 爱与爱的拟态
 
 ===Original===
 Her three lovers had praised her with many canzonets and sonnets on that May morning as they sat in the rose-garden at Longaville, and the sun-steeped leaves made a tempered aromatic shade about them. Afterward they had drawn grass-blades to decide who should accompany the Lady Ursula to the summer pavilion, that she might fetch her viol and sing them a song of love, and in the sylvan lottery chance had favored the Earl of Pevensey.
@@ -182,7 +176,7 @@ But Falmouth by this time appeared half regretful of his recent outburst, and so
 
 「您是冥顽不化了？」少年叹道。
 
-「比起您来，」侯爵狞笑着说，「磨盘底下那扇石也算得上鹅绒枕头了。」
+「比起我来，」侯爵狞笑着说，「磨盘底下那扇磨石也算得上鹅绒枕头了。」
 
 ===Original===
 “Yet﻿—yet the milk was sweet, my lord?” the boy suggested, with a faint answering smile.
@@ -212,7 +206,7 @@ The marquis’ jealousy when it slumbered slept with an open ear. “Let us join
 
 ### II / II
 
-Song-Guerdon / 歌之酬报
+#### Song-Guerdon / 歌之酬报
 
 ===Original===
 They went westward toward the summer pavilion. Presently the marquis blundered into the green gloom of the maze, laid out in the Italian fashion, and was extricated only by the superior knowledge of Master Mervale, who guided Falmouth skilfully and surely through manifold intricacies, to open daylight.
@@ -306,11 +300,10 @@ Seal the bargain with a kiss”
 早已了却此生的家伙也是这样，
 他们去的那地方，亚里士多德的幽灵
 正徒然渴念着一瓶美酒、
-一个少年和某个坦爽的希腊姑娘。
+青春和某个坦爽的希腊姑娘。
 
 「啊，我担保；——就连芝诺，
-倘若他知道还能有一次机会
-去活去爱，
+倘知还能有一次机会去活去爱，
 如今也不会再讲推理：
 因为，五月这欢乐的时光，
 说到底不过一场倏忽的嬉戏；——
@@ -338,7 +331,7 @@ When he had ended, the Earl of Pevensey laughed and looked up into the Lady Ursu
 
 ### III / III
 
-Falmouth Furens / 法尔茅斯之怒
+#### Falmouth Furens / 法尔茅斯之怒
 
 ===Original===
 The Marquis of Falmouth caught Master Mervale’s arm in a grip that made the boy wince. Lord Falmouth’s look was murderous, as he turned in the shadow of a white-lilac bush and spoke carefully through sharp breaths that shook his great body.
@@ -450,7 +443,7 @@ In mid-skip Master Mervale here desisted, his voice trailing into inarticulate v
 
 ### IV / IV
 
-Love Rises from un-Cytherean Waters / 爱自非库忒瑞亚之水中升起
+#### Love Rises from un-Cytherean Waters / 爱自非库忒拉之水中升起
 
 ===Original===
 “I have heard, Master Mervale,” said the marquis, gently, “that love is blind?”

@@ -1,4 +1,4 @@
-## XIX / 十九
+## XIX / 第十九章
 
 ===Original===
 Philip Justifies His Chin
@@ -132,6 +132,7 @@ Cleone gave way to the insistence of his arms.
 “Oh, Philip—forgive me!” she wept. “I have—been mad!” She raised her head and Philips arms tightened still more. He bent over her and kissed her parted lips almost fiercely.
 
 ===Chinese===
+
 克莱奥妮的手指绝望地绞在一起。她的心仿佛跳到了嗓子眼里，几乎把她噎住。她不敢回头。她听见菲利普外衣下摆的窸窣声。她从来没有、从来没有这么羞愧过，也从来没有这么害怕过。
 
 “您的忠仆这厢问安，小姐！”
@@ -177,8 +178,6 @@ Cleone gave way to the insistence of his arms.
 克莱奥妮终于顺着那不容分说的双臂依顺了。
 
 “哦，菲利普——原谅我！”她哭着说。“我——我疯了！”她抬起头，菲利普的手臂收得更紧。他俯下身，近乎猛烈地吻上她微启的双唇。
-
----
 
 ===Original===
 Later, seated beside him on the couch, her head on his shoulder, and his arm about her, Cleone gave a great sigh.
@@ -320,6 +319,7 @@ There was a pause while Cleone digested this.
 “But—”
 
 ===Chinese===
+
 “哦！那今天呢？你是怎么——说服德里克爵士的？”
 
 “从手臂上说服的。不过他本来也没打算揪住你的许诺不放。”
@@ -360,7 +360,7 @@ There was a pause while Cleone digested this.
 
 “你没有吗？一丁点儿都没有？”
 
-“一个原子都没有！”
+“一丝一毫也没有！”
 
 “在巴黎也——没人？”
 
@@ -404,6 +404,7 @@ She lifted her face. He gazed down at her, rapt.
 “Oh, Cleone—I shall write a sonnet to your wonderful eyes!” he breathed.
 
 ===Chinese===
+
 他把她搂得更紧。
 
 “不过再怎么说，最美的人儿，我可从没在一个晚上——订两次婚！”他堵住了她冲到嘴边的那声抗议。
@@ -422,7 +423,7 @@ She lifted her face. He gazed down at her, rapt.
 
 他打开盒盖。一绺卷起的褐色头发掉了出来，还有一小片撕破的羊皮纸。菲利普把它翻了过来。
 
-“至死属你，菲利普。”他念道。“克莱奥妮，你的爱人。”
+“至死属你，菲利普。”他念道。“克莱奥妮，我的爱人。”
 
 她把脸埋进他的肩窝。
 

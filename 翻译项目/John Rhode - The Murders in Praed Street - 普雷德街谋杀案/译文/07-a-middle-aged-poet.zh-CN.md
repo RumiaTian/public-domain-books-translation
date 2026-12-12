@@ -20,9 +20,9 @@ The train arrived at Paddington punctually at five minutes to five. Mr. Pargent
 The passenger who had got in at Reading seemed to know his way about as well as did Mr. Pargent. This man, who somehow vaguely suggested a retired ship’s officer, had an iron-grey beard and a curious patch of crimson, such as is popularly known as a port-wine mark, on his left cheek. He walked slowly down the subway, so slowly that Mr. Pargent overtook him before he reached the foot of the stairway. The two ascended it together, only a few steps separating them, Mr. Pargent leading.
 ===Chinese===
 圣诞节前的那个星期六，恰逢这种双周拜访之期。平日里，帕金特先生总是步行走过西拉弗赫斯特与他妹妹家之间那短短的半英里路，可那天下午下着雨，帕金特先生又极其爱惜身体，便请玛格丽特小姐张罗一辆汽车送他去车站。他到得很从容，3:10 的火车也准点进站。帕金特先生在一节头等禁烟车厢里拣了个角落座位，随即埋头读起一本特意带在路上读的书来。整节车厢只有他一人，他心中暗暗庆幸，自己独占了一间清静包厢。
-3:10 的上行车从西拉弗赫斯特开出，抵达雷丁（Reading）之前要停两站，随后便一路疾驰直上伦敦。雷丁这站停得相当久，因为车票要在那里收验。这天下午，火车提前一两分钟进了站，停的时间比往常更久，让一个穿一件紧巴巴大衣的高个子男人有充裕的工夫，不慌不忙地把整列车从头到尾走了一遍，拣中紧靠机车的一节空着头等吸烟车厢。火车终于开动，帕金特先生的包厢依然由他独享，无人争抢。
+3:10 的上行车从西拉弗赫斯特开出，抵达雷丁（Reading）之前要停两站，随后便一路疾驰直上伦敦。雷丁这站停得相当久，因为车票要在那里收验。这天下午，火车提前一两分钟进了站，停的时间比往常更久，让一个穿一件紧巴巴大衣的高个子男人有充裕的工夫，不慌不忙地把整列车从头到尾走了一遍，拣中紧靠机车的一节空着的头等吸烟车厢。火车终于开动，帕金特先生的包厢依然由他独享，无人争抢。
 火车于差五分五点准点抵达帕丁顿。帕金特先生看出，雨下得比先前更猛了，不过凭着他对帕丁顿车站多年的了解，他知道怎样几乎一路不淋雨地走到 15 路汽车的停靠点。他只消沿着通往地铁售票处的地道走，再登上通到普雷德街的台阶就是。15 路汽车就停在街对面几乎正对着的地方。
-在雷丁上车的那位乘客，看来对这里的路径同帕金特先生一样门儿清。此人不知怎么隐隐给人一种退职船官的印象，蓄着铁灰色的胡须，左颊上有一块奇怪的深红色斑记——就是俗称「葡萄酒色痣」的那种。他沿地道缓缓走着，走得那样慢，还没到台阶脚下，帕金特先生便赶过了他。两人一同登上台阶，相隔不过几级，帕金特先生在前。
+在雷丁上车的那位乘客，看来对这里的路径同帕金特先生一样门儿清。此人不知怎么隐隐给人一种退职船官的印象，蓄着铁灰色的胡须，左颊上有一块奇怪的深红色斑记——就是俗称「波特酒色胎记」的那种。他沿地道缓缓走着，走得那样慢，还没到台阶脚下，帕金特先生便赶过了他。两人一同登上台阶，相隔不过几级，帕金特先生在前。
 
 ===Original===
 The mouth of the stairway was blocked, as it so often is in wet weather, by a knot of people unfurling their umbrellas and waiting for an interval in the traffic to dash across to the refuge in the middle of the road. Mr. Pargent unfolded his umbrella like the rest, and seizing his opportunity, ran for the island. The interval was a narrow one; an almost unceasing stream of buses and taxis was pouring down Praed Street. Only two or three followed Mr. Pargent’s example, among them the Reading passenger. In the blinding rain and the flurry of the traffic nobody noticed a swift movement of the latter’s arm, nor did they watch him as he left the refuge immediately and gained the far side of the road.

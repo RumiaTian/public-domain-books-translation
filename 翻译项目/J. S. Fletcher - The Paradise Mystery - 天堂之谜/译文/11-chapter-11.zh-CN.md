@@ -128,7 +128,7 @@ The two men looked at each other. And this time it was Ransford who spoke first.
 “It seems to me,” he said, “that there is no great reason for privacy. If rumours are flying about in Wrychester, there is an end of privacy. Dick tells me they are saying at the school that it is known that Braden called on me at my house shortly before he was found dead. I know nothing whatever of any such call! But—I left you in my surgery that morning. Do you know if he came there?”
 
 ===Chinese===
-布赖斯自打来到赖彻斯特，便一直住在教堂区背后弗里亚里巷（Friary Lane）一座老宅子里，占着几个房间。他住得颇为舒坦。楼下有一间前后贯通的双间起居室，前窗望得见一处花园，后窗对着另一处。他刚在前半间屋里用过午餐，正凭窗眺望，盘算着这天下午该如何打发，便瞧见兰斯福德和玛丽·比尤里朝这边走来。他一下子便猜到了他们登门的来意，径直走到前门迎他们进来，一言不发地示意他们随他进自己的住处。他这个人向来如此——抢在两位来客开口之前，先拿过了话头。
+布赖斯自打来到赖彻斯特，便一直住在教堂区背后弗里亚里巷一座老宅子里，占着几个房间。他住得颇为舒坦。楼下有一间前后贯通的双间起居室，前窗望得见一处花园，后窗对着另一处。他刚在前半间屋里用过午餐，正凭窗眺望，盘算着这天下午该如何打发，便瞧见兰斯福德和玛丽·比尤里朝这边走来。他一下子便猜到了他们登门的来意，径直走到前门迎他们进来，一言不发地示意他们随他进自己的住处。他这个人向来如此——抢在两位来客开口之前，先拿过了话头。
 
 “我知道你们为何而来，”他一面关上门，一面瞟了玛丽一眼，说道，“你们要么是想求得我的许可，由你把今早我告诉你的话转告兰斯福德医生，要么就是想让我亲口告诉他。我可说对了？”
 
@@ -248,7 +248,7 @@ The two listeners behind the curtains glanced at each other. Ransford’s glance
 ===Chinese===
 “哦？”布赖斯说，“还有别的？是那桩事？”
 
-“正是，”米钦顿附和道，“头一桩，那个石匠瓦纳，嘴就没停过。据他说他成天都在讲——总而言之，验尸聆讯上陪审团的裁定全错了，他的证词被一脚踢开。他一口咬定他确实瞧见了——他发誓瞧见的那些。”
+“正是，”米钦顿附和道，“头一桩，那个石匠瓦纳，嘴就没停过。据人说他成天都在讲——总而言之，验尸聆讯上陪审团的裁定全错了，他的证词被一脚踢开。他一口咬定他确实瞧见了——他发誓瞧见的那些。”
 
 “这事他会咬定到进棺材那天的，”布赖斯漫不经心地说，“要是就这些——”
 
@@ -308,7 +308,7 @@ The two listeners behind the curtains glanced at each other. Ransford’s glance
 “Of course!” replied Mitchington, with a confident laugh. “And—I shall! Keep it to yourself, doctor.”
 
 ===Chinese===
-“我记得咱们从帕丁利太太（Mrs. Partingley）那儿听说，他和另外那个人，德灵厄姆（Dellingham），那晚是一起度过的？”布赖斯说。
+“我记得咱们从帕丁利太太那儿听说，他和另外那个人，德灵厄姆，那晚是一起度过的？”布赖斯说。
 
 “是听她那么说来着——可事实并非如此，”米钦顿答道，“布雷登将近九点时出了米特旅馆，直到十一点过几分才回来。那么，他上哪儿去了？”
 

@@ -336,7 +336,7 @@ The man looked carefully at the card.
 A pale young man in spectacles appeared from a sort of dark cave at the back of the shop, took flowers and ticket, and was swallowed up again in the darkness of the cave.
 
 ===Chinese===
-「带着呢，」迪基说；「是我自个儿的叮铃，我爸爸临死给我的。我进医院的时候，被我婶婶米莎给『侵吞』了。」
+「带着呢，」迪基说；「是我自个儿的叮铃，我爸爸临死给我的。我进医院的时候，被我婶婶给『侵·吞』了。」
 
 那人把卡片仔细看了看。
 
@@ -400,7 +400,7 @@ When the pale young man came back with something wrapped in a bit of clean rag, 
 
 「可不是嘛！」迪基说，他那宝贝叮铃得到这样一句夸奖，心里热乎乎的。
 
-「我这几儿还有一样别的东西，上头的纹章跟你这摇铃上的是一个样。」
+「我这儿还有一样别的东西，上头的纹章跟你这摇铃上的是一个样。」
 
 ===Original===
 “Crest?” said Dickie; “isn’t that what you wear on your helmet in the heat and press of the Tower Nament?”
@@ -824,12 +824,12 @@ Now you see that Mr. Beale may be a cruel, wicked man who only wanted to get hol
 ===Chinese===
 ---
 
-「好——到了，」比尔先生在一条小街上的一扇敞开的门前停下，门里亲亲热热地淌出黄澄澄的灯光。「记着，我对人说什么，你都不许顶嘴。也别忘了你是我儿子，得管我叫爸爸。」
+「好——到了，」比尔先生在一条小街上的一扇敞开的门前停下，门里亲亲热热地淌出黄澄澄的灯光。「记着，我对人说什么，你都不许顶嘴。也别忘了你是我儿子，得管我叫爹爹。」
 
-「我管您叫爸爸，」迪基说。「您知道，我自己有个爸爸。」
+「我管您叫爸爸，」迪基说。「您知道，我自己有个爹爹。」
 
 「咦，」比尔先生猛地站住说，「你不是说他死了吗？」
 
-「是死了，」迪基说；「可他照样是我的爸爸。」
+「是死了，」迪基说；「可他照样是我的爹爹。」
 
 「哦，走吧，」比尔先生不耐烦地说。他们走了进去。

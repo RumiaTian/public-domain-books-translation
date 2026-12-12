@@ -27,7 +27,7 @@ The doctor, peering down at the telegram he was writing, looked up.
 Newton passed to the back of him and read the message he was writing. It was addressed to “**Miss Alma Goddard**, Heavytree Farm, Daynham, Gloucester,” and the wire ran:
 
 ===Chinese===
-牛顿绕到他背后，读起他正写着的电文。收报人是「**阿尔玛·戈达德（Alma Goddard）小姐**，赫维特里农场，戴纳姆，格洛斯特」，电文如下：
+牛顿绕到他背后，读起他正写着的电文。收报人是「阿尔玛·戈达德（Alma Goddard）小姐，赫维特里农场，戴纳姆，格洛斯特」，电文如下：
 
 ===Original===
 > “Have got the fine situation. Cannot expeditiously return tonight. I am sleeping at our pretty flat in Doughty Court. Do not come up until I send for you.—Miss Mirabelle Leicester.”
@@ -175,7 +175,7 @@ The doctor opened a drawer of his desk and took out a little memo pad, and Newto
 > “To **Mirabelle Leicester**, care Oberzohn (phone) London. Sorry I can’t come up tonight. Don’t sleep at flat alone. Have wired Joan Newton to put you up for night. She will call.—Alma.”
 
 ===Chinese===
-> 「致**米拉贝尔·莱斯特**，由伦敦欧伯佐恩处转交（电话传话）。今夜未能进城，至歉。切勿独自宿于公寓。已电琼·牛顿（Joan Newton）留宿一夜，彼即来拜望。——阿尔玛」
+> 「致米拉贝尔·莱斯特，由伦敦欧伯佐恩处转交（电话传话）。今夜未能进城，至歉。切勿独自宿于公寓。已电琼·牛顿（Joan Newton）留宿一夜，彼即来拜望。——阿尔玛」
 
 ===Original===
 “There you are,” said the gallant captain, handing the pad to the other. “That message came this afternoon. All telegrams to Oberzohn come by phone—never forget it!”

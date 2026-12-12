@@ -46,7 +46,7 @@ And yet, curiously enough, his one remark to a fellow clerk was not unlike the c
 
 然而说来也怪，他对一位同僚讲下的那句话，竟跟想象力丰富的玛丽·麦克莱恩（Mary MacLean）的评语相差无几。
 
-“老板今天神气有点儿反常。他那只眼睛里透着点儿可疑——倒像是觉得有人在盯他的梢。”
+“老板今天神气有点儿反常。他那眼神里透着点儿疑神疑鬼——倒像是觉得有人在盯他的梢。”
 
 ===Original===
 Mr. Rattar had been busy with the books for some twenty minutes when his head clerk returned.

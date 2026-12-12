@@ -60,7 +60,7 @@ The volume, as far as Pendleton could see, was a sort of scrap book in which had
 
 在彭德尔顿看来，这部书像是某种剪贴簿，里面粘贴着大量画像。在他们看得见的那两页上，六张画像以四角贴牢；其中四张已被撕下，散落在地板上。
 
-“甘必大（Gambetta）和约翰·布莱特（John Bright）总算是留下了，”阿什顿·柯克指着册子说，“可是，”他把那些被糟蹋的画像碎片拾了起来，“对『疯子安东尼』，他们前后下过四次毒手。”
+“甘必大（Gambetta）和约翰·布莱特（John Bright）总算是留下了，”阿什顿·柯克指着册子说，“可是，”他把那些被糟蹋的画像碎片拾了起来，“对‘疯子安东尼’，他们前后下过四次毒手。”
 
 ===Original===
 Pendleton wrinkled his brow.

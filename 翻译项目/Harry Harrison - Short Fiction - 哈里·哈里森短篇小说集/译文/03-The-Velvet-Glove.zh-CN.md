@@ -118,6 +118,7 @@ Dik vibrated his rusted diaphragm. “Being free isn’t all it should be. I som
 “You don’t really mean that, Dik,” Alec Diger clamped a heavy black arm across his shoulders. “Things aren’t perfect now, we know that, but it’s certainly a lot better than the old days, we were just hunks of machinery then. Used twenty-four hours a day until we were worn out and then thrown in the junk pile. No thanks, I’ll take my chances with things as they are.”
 
 ===Chinese===
+
 这时已到六点，机器人们正从门口涌进寂静的街道。他们汇入外涌的人流，乔恩放慢步子，好让两个矮些的朋友跟得上。迪克·德赖尔的动作一抽一抽、毫无规律，他的嗓音也像他的身形一样忽高忽低。
 
 「乔恩——维内克斯，我认不出你这个族姓。跟——金星——有点关系吧，也许。」
@@ -127,8 +128,6 @@ Dik vibrated his rusted diaphragm. “Being free isn’t all it should be. I som
 迪克那生了锈的发音膜震颤了一下。「自由也不像它本该有的那么好。我有——有时候倒希望『机器人平等法案』（Robot Equality Act）没通过呢。我倒——倒是很乐意让一家阔气的公司拥有我，有车间，有——堆成山的替换零件。」
 
 「你不是真这么想的，迪克，」亚历克·迪格把一条沉重的黑手臂搭到他肩上。「眼下的日子并不十全十美，这我们知道，可比从前那可强多了——那会儿我们就是一堆铁疙瘩。一天叫人用上二十四个钟头，用到磨穿为止，再往废铁堆里一扔。谢了，我还是愿意照现在这样碰碰运气。」
-
----
 
 ===Original===
 Jon and Alec turned into the employment exchange, saying goodbye to Dik who went on slowly down the street. They pushed up the crowded ramp and joined the line in front of the registration desk. The bulletin board next to the desk held a scattering of white slips announcing job openings. A clerk was pinning up new additions.
@@ -244,9 +243,10 @@ The crowd chuckled as he pushed Jon ahead of him into the truck and slammed the 
 Jon moved his jaw, but there were no words to come out. Why had this total stranger helped him, what could he say to show his appreciation? He knew that all humans weren’t robe-haters, why it was even rumored that some humans treated robots as *equals* instead of machines. The driver must be one of these mythical individuals, there was no other way to explain his actions.
 
 ===Chinese===
+
 货车司机皱着眉转向乔恩。
 
-「跟我上车上——你今天给我惹的麻烦够多了。真是个废铁罐！」
+「跟我上车——你今天给我惹的麻烦够多了。真是个废铁罐！」
 
 他把乔恩推上卡车，在众人的笑声中砰地关上车门。他用拇指一按启动机，把那轰隆隆的柴油机发动起来，驶进了车流里。
 
@@ -322,6 +322,7 @@ Jon stuffed the I.D. tag back into the slot and read over the message on the car
 Jon felt an immense sensation of relief. For a moment there, he was sure the job had been a false lead. He saw nothing unusual in the method of hiring. The big corporations were immensely jealous of their research discoveries and went to great lengths to keep them secret—at the same time resorting to any means to ferret out their business rivals’ secrets. There might still be a chance to get this job.
 
 ===Chinese===
+
 乔恩刚要向他解释，那张启事招的正是他的专业，却又被一挥手制止了。面试官把身份牌递还给他时，从桌垫底下摸出一张卡片，举到乔恩眼前。他只举了一刹那——他清楚，那上面的文字瞬间就会被机器人的照相式视觉和过目不忘的记忆力记下来。卡片落进烟灰缸，那人的笔式加热器一碰，便腾起一阵余烬。
 
 乔恩把身份牌塞回槽口，一边下楼往街上去，一边在心里默念着卡片上的内容。那是六行打字机打的字，没有署名。
@@ -329,8 +330,6 @@ Jon felt an immense sensation of relief. For a moment there, he was sure the job
 **致维内克斯型机器人**：本公司一项绝密项目急需你参与。总办事处内疑有内线告密者，故以非常方式录用你。请即刻前往华盛顿街787号，找科尔曼先生（Mr. Coleman）。
 
 乔恩感到一阵如释重负。方才那一瞬间，他还以为这差事是个假线索。他并不觉得这种录用方式有什么反常。大公司对自己的研究发明护得极紧，千方百计地保密——同时又无所不用其极地刺探竞争对手的秘密。这差事也许还有戏。
-
----
 
 ===Original===
 The burly bulk of a lifter was moving back and forth in the gloom of the ancient warehouse stacking crates in ceiling-high rows. Jon called to him, the robot swung up his forklift and rolled over on noiseless tires. When Jon questioned him he indicated a stairwell against the rear wall.
@@ -470,9 +469,10 @@ Jon nodded his head. His busy fingers had been separating the wires in the amput
 He ran over the color code in his mind and compared it with the memorized leads. The twelfth wire was the main cranial power lead, number six was the return wire.
 
 ===Chinese===
+
 科尔曼在转椅里一旋，眯眼看了看墙上的钟。他又对着领带夹上的表核对了一下时间，满意地哼了一声，回过身来，一指头戳向乔恩。
 
-「听着，你这堆绿色的破烂，十九点整你要去办一件事，不许出一点岔子。你顺着下水道下去，进哈得孙河。出口在水面以下，码头上的人看不见你。下到河底，向北走两百码，那位置应该正好在一艘船底下。把眼睛擦亮，*但绝不许亮灯*！顺着船的龙骨走大约一半的地方，你会看到垂着一条链子。
+「听着，你这堆绿色的破烂，十九点整你要去办一件事，不许出一点岔子。你顺着下水道下去，进哈德逊河。出口在水面以下，码头上的人看不见你。下到河底，向北走两百码，那位置应该正好在一艘船底下。把眼睛擦亮，*但绝不许亮灯*！顺着船的龙骨走大约一半的地方，你会看到垂着一条链子。
 
 「爬上链子，把固定在船舷顶部的那只箱子拽下来，带回来。不许有差错——不然你知道会有什么后果。」
 
@@ -692,13 +692,12 @@ The main door went down with the sudden scream of torn steel. A whippet tank cru
 Jon saw the tensing trigger finger and pushed hard against the floor. His head rolled clear but the bullet tore through his shoulder. Coleman didn’t have a chance for a second shot, there was a fizzling hiss from the tank and the riot ports released a flood of tear gas. The stricken men never saw the gas-masked police that poured in from the street.
 
 ===Chinese===
+
 自乔恩那通电话以来，过去了不到两分钟。那些监视者想必一直保持着二十四小时的值守，专等维内克斯17号的那通电话。
 
 大门在一阵撕裂钢铁的尖啸声中轰然倒塌。一辆惠比特式坦克碾过残骸冲了进来，一排排多管砰砰炮对准了这一伙人。他们还是晚了一瞬——科尔曼扣动了扳机。
 
 乔恩看见那根扣紧扳机的手指，拼命往地板上一蹬。他的脑袋偏开了，子弹却打穿了肩膀。科尔曼再没机会开第二枪了——坦克嘶地一声，防暴口里涌出一股催泪弹。那些被撂倒的人根本没看见从街上涌入的、戴着防毒面具的警察。
-
----
 
 ===Original===
 Jon lay on the floor of the police station while a tech made temporary repairs on his leg and shoulder. Across the room Venex 17 was moving his new body with evident pleasure.
@@ -714,17 +713,18 @@ Jon lay on the floor of the police station while a tech made temporary repairs o
 “Not knowing I was out of the game the squad sat tight and waited. The hop merchants saw a half million in snow sailing back to the old country so they had you dragged in as a replacement. You made the phone call and the cavalry rushed in at the last moment to save two robots from a rusty grave.”
 
 ===Chinese===
+
 乔恩躺在警察局的地板上，一名技工正给他的腿和肩膀做临时修补。房间那头，维内克斯17号正乐滋滋地活动着他的新身体。
 
 「这下可真有点 *意思* 了！塌方压住我那会儿，我还以为自己的大限到了呢。不过也许我该从头说起。」他咚咚地走过房间，握了握乔恩那只还没法动弹的手。
 
 「名字是威尔·康特-4951L3（Wil Counter-4951L3），虽说如今这名字已不怎么作数了。我换过太多不同的身体，连自己原本长什么样都忘了。我从厂办学校一毕业就进了警察训练学校——打那以后就一直干这一行——侦探队，初级警长，调查科。我大半时间都在卖糖果棒啦、报纸啦，或者在乌烟瘴气的小馆子里端酒。搜集情报、写报告、替别的部门盯梢。
 
-「这最后一桩差事——抱歉不得不借用了维内克斯的身份，我想我没给你们这一族丢脸吧——我是借调给海关的。好像有个团伙正把未提纯的货——海洛因——往国内运。F.B.I. 把这儿的操盘手全盯上了，可谁也不知道货是怎么进来的。等本地的头面人物科尔曼向各机构要一个水下作业的机器人时，我就被打包进一具新身体，派了过来。
+「这最后一桩差事——抱歉不得不借用了维内克斯的身份，我想我没给你们这一族丢脸吧——我是借调给海关的。好像有个团伙正把未掺假的纯货——海洛因——往国内运。F.B.I. 把这儿的操盘手全盯上了，可谁也不知道货是怎么进来的。等本地的头面人物科尔曼向各机构要一个水下作业的机器人时，我就被打包进一具新身体，派了过来。
 
 「我一开始挖那条隧道就通知了小队，可那该死的隧道在我查明是哪条船在运货之前就把我埋了。往后的情况，你就都知道了。
 
-「小队不知道我已经出局，便一直按兵不动等着。那帮贩毒的眼看半百万的白粉要被运回老家，就把你抓来顶替。你打了那通电话，骑兵队在最后关头冲了进来，从一座锈蚀的坟坑里救出了两个机器人。」
+「小队不知道我已经出局，便一直按兵不动等着。那帮贩毒的眼看五十万的白粉要被运回老家，就把你抓来顶替。你打了那通电话，骑兵队在最后关头冲了进来，从一座锈蚀的坟坑里救出了两个机器人。」
 
 ===Original===
 Jon, who had been trying vainly to get in a word, saw his chance as Wil Counter turned to admire the reflection of his new figure in a window.
@@ -738,6 +738,7 @@ Jon, who had been trying vainly to get in a word, saw his chance as Wil Counter 
 Wil’s voice was suddenly serious. “You saved my life, Jon—those snowbirds would have left me in that sandpile until all hell froze over. I’d like you for a mate, I think we could get along well together.” The gay note came back into his voice, “And besides that, I may be able to save your life some day—I hate owing debts.”
 
 ===Chinese===
+
 乔恩一直想插句话却插不上，这会儿趁威尔·康特转过身去对着窗户欣赏自己新身形的倒影，抓住了机会。
 
 「你不该把这些告诉我——你的警方侦查啦、部门的行动啦。这些情报不是应该保密吗？尤其不能对机器人透露！」
@@ -748,15 +749,12 @@ Wil’s voice was suddenly serious. “You saved my life, Jon—those snowbirds 
 
 威尔的声音忽然严肃起来。「你救了我的命，乔恩——那帮贩白粉的要不是你，会把我扔在那堆沙子里，一直扔到地狱结冰。我想和你搭伙，我觉得我们能处得来。」那股轻快的调子又回到了他的嗓音里，「再说了，说不定哪天我还能救你一命呢——我最讨厌欠债。」
 
----
-
 ===Original===
 The tech was finished, he snapped his tool box shut and left. Jon’s shoulder motor was repaired now, he sat up. When they shook hands this time it was a firm clasp. The kind you know will last awhile.
 
 ===Chinese===
-技工干完了活，啪地合上工具箱走了。乔恩的肩部马达已修好，他坐了起来。这回他们再握手时，是一次结结实实的紧握。是那种你知道能持续一阵子的握手。
 
----
+技工干完了活，啪地合上工具箱走了。乔恩的肩部马达已修好，他坐了起来。这回他们再握手时，是一次结结实实的紧握。是那种你知道能持续一阵子的握手。
 
 ===Original===
 Jon stayed in an empty cell that night. It was gigantic compared to the hotel and barrack rooms he was used to. He wished that he had his missing legs so he could take a little walk up and down the cell. He would have to wait until the morning. They were going to fix him up then before he started the new job.

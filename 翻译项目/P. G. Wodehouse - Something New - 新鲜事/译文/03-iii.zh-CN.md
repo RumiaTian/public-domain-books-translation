@@ -300,6 +300,7 @@ The Earl of Emsworth ambled benevolently to the door, leaving Adams with the fee
 “What a nut!” said Adams to his immortal soul.
 
 ===Chinese===
+
 「门房会替您叫一辆的，老爷。」
 
 「可不是嘛，天哪！——可不是！再见，亚当斯。」
@@ -309,8 +310,6 @@ The Earl of Emsworth ambled benevolently to the door, leaving Adams with the fee
 埃姆斯沃思伯爵慈眉善目地蹒跚走向门口，留下一心觉得这一天不虚此班的亚当斯。他几乎是怀着敬意，目送那具缓缓移动的身影。
 
 「真是个活宝！」亚当斯对他不朽的灵魂说道。
-
----
 
 ===Original===
 Wafted through the sunlit streets in his taxicab, the Earl of Emsworth smiled benevolently on London’s teeming millions. He was as completely happy as only a fluffy-minded old man with excellent health and a large income can be. Other people worried about all sorts of things﻿—strikes, wars, suffragettes, the diminishing birth rate, the growing materialism of the age, a score of similar subjects.
@@ -626,13 +625,12 @@ Flowers! Lord Emsworth’s mind shot back to Blandings like a homing pigeon. Flo
 He was aware of some curious little object in his hand. He accorded it a momentary inspection. It had no message for him. It was probably something; but he could not remember what. He put it in his pocket and returned to his meditations.
 
 ===Chinese===
+
 阳光依旧灿烂地照着安静的街道。马路对面是几棵树。埃姆斯沃思勋爵喜欢树；他赞许地望着它们。随后，街角转出一个流浪汉模样的人，推着一车花。
 
 花！埃姆斯沃思勋爵的心像一只信鸽，倏地飞回了布兰丁斯。花！他到底有没有给首席园丁索恩（Thorne）交代清楚，那几株绣球花该怎么处置？就算没交代清楚，单凭索恩自己的悟性，靠得住做出正确的处置吗？埃姆斯沃思勋爵开始苦苦思索首席园丁索恩的问题。
 
 他察觉手里握着个古怪的小东西。他赏了它一瞥。它没有向他传递任何信息。它大概是样什么东西；但那是什么，他想不起来了。他把它揣进口袋，回头继续沉思。
-
----
 
 ===Original===
 At about the hour when the Earl of Emsworth was driving to keep his appointment with Mr. Peters, a party of two sat at a corner table at Simpson’s Restaurant, in the Strand. One of the two was a small, pretty, good-natured-looking girl of about twenty; the other, a thickset young man, with a wiry crop of red-brown hair and an expression of mingled devotion and determination. The girl was Aline Peters; the young man’s name was George Emerson. He, also, was an American, a rising member in a New York law firm. He had a strong, square face, with a dogged and persevering chin.
@@ -644,7 +642,8 @@ Simpson’s, in the Strand, is unique. Here, if he wishes, the Briton may for th
 It is a pleasant, soothing, hearty place﻿—a restful temple of food. No strident orchestra forces the diner to bolt beef in ragtime. No long central aisle distracts his attention with its stream of new arrivals. There he sits, alone with his food, while white-robed priests, wheeling their smoking trucks, move to and fro, ever ready with fresh supplies.
 
 ===Chinese===
-大约在埃姆斯沃思伯爵驱车赴彼得斯先生之约的同一时刻，斯特兰德大街辛普森餐馆（Simpson's Restaurant）的一张角落桌边，坐着一桌两人。其中一位是小巧、漂亮、约莫二十岁、一脸好脾气的姑娘；另一位是敦实的青年，一头硬扎扎的红棕色短发，神情里痴情与决断兼备。姑娘是艾琳·彼得斯（Aline Peters）；青年名叫乔治·埃默森（George Emerson）。他也是美国人，纽约一家律师事务所的后起之秀。他有一张方正有力的脸，下巴倔强而不屈不挠。
+
+大约在埃姆斯沃思伯爵驱车赴彼得斯先生之约的同一时刻，斯特兰德大街辛普森餐馆（Simpson’s Restaurant）的一张角落桌边，坐着一桌两人。其中一位是小巧、漂亮、约莫二十岁、一脸好脾气的姑娘；另一位是敦实的青年，一头硬扎扎的红棕色短发，神情里痴情与决断兼备。姑娘是艾琳·彼得斯（Aline Peters）；青年名叫乔治·埃默森（George Emerson）。他也是美国人，纽约一家律师事务所的后起之秀。他有一张方正有力的脸，下巴倔强而不屈不挠。
 
 伦敦的餐馆五花八门，有的让你恍若置身巴黎，有的让你巴不得自己真在巴黎。皮卡迪利（Piccadilly）有富丽堂皇的餐馆宫殿，索霍区（Soho）有古色古香的夺命小间，牛津街和托特纳姆宫路上有奇形怪状的食物工厂。有专攻尸碱毒素的餐馆，也有专攻阴森菜糊的餐馆。但辛普森，世上只有一家。
 
@@ -948,13 +947,12 @@ Aline laughed.
 Emerson shook his head resignedly. “Curious how you cling to that Freddie idea. Never mind! I’ll come down to Blandings on Friday and we shall see what happens. Bear in mind the broad fact that you and I are going to be married, and that nothing on earth is going to stop us.”
 
 ===Chinese===
+
 艾琳笑了。
 
 「亲爱的老乔治！现在买单，给我叫辆出租车。我家里有没完没了的事要做。要是弗雷迪在城里，我想他会来看我的。你问弗雷迪是谁？弗雷迪是我的未婚夫，乔治。我的订婚对象。我的正牌男友。我要嫁的那位年轻人。」
 
 埃默森无可奈何地摇摇头。「真奇怪，你对这个弗雷迪念头抓得多紧。没关系！星期五我去布兰丁斯，咱们看看会怎么样。记住一条大原则：你和我是一定要结婚的，天下没有任何东西拦得住。」
-
----
 
 ===Original===
 It was Aline Peters who had to bear the brunt of her father’s mental agony when he discovered, shortly after Lord Emsworth had left him, that the gem of his collection of scarabs had done the same. It is always the innocent bystander who suffers.
@@ -1020,6 +1018,7 @@ No; she would not go to George. To whom, then? The vision of Joan Valentine came
 Curiously enough, only a quarter of an hour before, R. Jones had set out with exactly the same object in view.
 
 ===Chinese===
+
 艾琳没有哭，因为她不是动辄落泪的姑娘；但尽管她性情平和，她还是受了伤。她是个喜欢世上万事都顺顺当当的姑娘，而跟父亲的这些场面总让她情绪低落。她趁着彼得斯先生话语洪流的一个间歇，溜出了房间。
 
 她的好心情挨了一记闷棍。她需要同情。她需要安慰。有一瞬间，她考虑过让乔治·埃默森扮演安慰者的角色；但乔治出任此角有疑义。艾琳习惯跟乔治逗笑闲聊，可心底里有点怕他；本能告诉她，对一个已订于六月嫁给另一个男人的姑娘来说，这位安慰者未免太火山、太超人了。乔治当起安慰者来，极易信赖行动，而非言语的抚慰之力。她感到，乔治治疗创伤的主意，多半是把她塞进一辆车，直奔最近的结婚登记处。
@@ -1027,8 +1026,6 @@ Curiously enough, only a quarter of an hour before, R. Jones had set out with ex
 不；她不去找乔治。那么找谁呢？琼·瓦伦丁的身影浮现在她眼前——昨天见到的琼，坚强、快活、自食其力，纵然身处逆境，仍带着一股无畏的飒爽。对了；她要去看琼。她戴上帽子，悄悄出了门。
 
 说来也巧，就在一刻钟之前，R. 琼斯（R. Jones）恰好也是抱着这个目的出的门。
-
----
 
 ===Original===
 At almost exactly the hour when Aline Peters set off to visit her friend, Miss Valentine, three men sat in the cozy smoking-room of Blandings Castle.
@@ -1130,7 +1127,8 @@ Lord Emsworth shook his head. “I did not get it at Christie’s, for I recolle
 “Scarabs! You are quite right, Baxter. Now that I recall the episode, this is a scarab; and Mr. Peters gave it to me.”
 
 ===Chinese===
-「千真万确。若非冒昧，您花了多少钱买的，埃姆斯沃思勋爵？这想必曾是某位藏家的镇藏之宝。今天下午克里斯蒂拍卖行（Christie's）有拍卖会吗？」
+
+「千真万确。若非冒昧，您花了多少钱买的，埃姆斯沃思勋爵？这想必曾是某位藏家的镇藏之宝。今天下午克里斯蒂拍卖行（Christie’s）有拍卖会吗？」
 
 埃姆斯沃思勋爵摇头。「我不是在克里斯蒂买的，因为我记得我有个重要约会，去不成克里斯蒂。没错；对——我答应过去拜访彼得斯先生，看看他收藏的——哎，彼得斯先生说他收藏的到底是什么来着！」
 
@@ -1200,13 +1198,12 @@ He turned to the door, and the benevolent expression once more wandered athwart 
 “Extremely kind of Mr. Peters!” he said. “Really, there is something almost Oriental in the lavish generosity of our American cousins.”
 
 ===Chinese===
+
 「真搞不懂你怎么能把时间浪费在这种垃圾上。快点！」
 
 他转向门口，慈祥的表情再一次从他脸上悠悠飘过。
 
 「彼得斯先生真是太大方了！」他说。「说真的，咱们美国表亲的豪爽慷慨里，几乎有一种东方风味。」
-
----
 
 ===Original===
 It had taken R. Jones just six hours to discover Joan Valentine’s address. That it had not taken him longer is a proof of his energy and of the excellence of his system of obtaining information; but R. Jones, when he considered it worth his while, could be extremely energetic, and he was a past master at the art of finding out things.

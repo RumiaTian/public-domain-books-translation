@@ -50,7 +50,7 @@ Tallington listened with absorbed attention, his face growing graver and graver 
 “Surely!” replied Tallington. “This can’t be kept in a corner. For anything we know somebody may be at work, raking it all up, just now. Do you suppose that unfortunate lad Stoner kept his knowledge to himself? I don’t! No—at once! Come, Bent’s office is only a minute away—I’ll send one of my clerks for him. Painful, very—but necessary.”
 
 ===Chinese===
-塔林顿全神贯注地听着，布里尔顿一路条陈事实、一项接一项地强调证据要点，他的脸色便一路沉了下去。他是位好听众——一位沉稳、机警的听众——布里尔顿看得出，他不仅把每一桩事实、每一个要点都听进耳中、记在心里，还在掂量这一大堆证词的分量。故事一讲究，他便开了口，语气斩截，也恰恰是布里尔顿料想中的那样——不发一句议论，不置一点己见，径直奔向真正要害的那一处。
+塔林顿全神贯注地听着，布里尔顿一路条陈事实、一项接一项地强调证据要点，他的脸色便一路沉了下去。他是位好听众——一位沉稳、机警的听众——布里尔顿看得出，他不仅把每一桩事实、每一个要点都听进耳中、记在心里，还在掂量这一大堆证词的分量。故事一讲完，他便开了口，语气斩截，也恰恰是布里尔顿料想中的那样——不发一句议论，不置一点己见，径直奔向真正要害的那一处。
 
 “眼下只有两件事可做，”塔林顿说。“也只有这两件事做得了。咱们得把本特请来，告诉他。然后再把科瑟斯通请到这儿来，告诉他。别的路数没有——没有！”
 

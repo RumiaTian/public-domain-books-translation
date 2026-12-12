@@ -22,9 +22,10 @@ Though Khaled was by no means softhearted, he could not but pity her sometimes, 
 “Shall I be of the Hur al Oyun of whom you speak?” Almasta inquired.
 
 ===Chinese===
-哈立德心肠绝不软，可有时也不免怜惜她：她被他表面的恩宠蒙在鼓里，而他不过是装作偏爱她，好赢得泽霍瓦的爱。他常常阖着眼久坐，听她唱歌，或听她轻轻弹拨*巴尔巴特*（barbat）琴，竭力想象那嗓音、那身影都是泽霍瓦的。可她那奇怪的语言搅扰他，里面有些音像蛇的嘶嘶声，又像噎住的声音，恰在她唱得最甜的时候，猛地惊他一跳。因为格鲁吉亚话粗野剌耳，天底下不像任何人话，一时像鸟儿不成腔的啭鸣，一时像乌鸦的聒噪，一时又像发怒的猫叫。尽管如此，哈立德总装出欢喜的样子，只嘱咐阿尔玛斯塔学用阿拉伯语唱歌。
 
-“因为阿拉伯语，”他对她说，“是天园的语言，蒙福的众生都说它，从在第一重天等候复活的我们始祖亚当（Adam），到飞翔在安拉宝座近旁赛德拉特树（Sedrat）枝头的群鸟，都在永不停歇地诵唱《古兰经》（Al Koran）的经文。为信士们预备下的那些黑眼处女，也只说阿拉伯语。”
+哈立德心肠绝不软，可有时也不免怜惜她：她被他表面的恩宠蒙在鼓里，而他不过是装作偏爱她，好赢得泽霍瓦的爱。他常常阖着眼久坐，听她唱歌，或听她轻轻弹拨*巴尔巴特*（barbat）琴，竭力想象那嗓音、那身影都是泽霍瓦的。可她那奇怪的语言搅扰他，里面有些音像蛇的嘶嘶声，又像噎住的声音，恰在她唱得最甜的时候，猛地惊他一跳。因为格鲁吉亚话粗野刺耳，天底下不像任何人话，一时像鸟儿不成腔的啭鸣，一时像乌鸦的聒噪，一时又像发怒的猫叫。尽管如此，哈立德总装出欢喜的样子，只嘱咐阿尔玛斯塔学用阿拉伯语唱歌。
+
+“因为阿拉伯语，”他对她说，“是天园的语言，蒙福的众生都说它，从在第一重天等候复活的我们始祖亚当（Adam），到飞翔在安拉宝座近旁塞德拉特树（Sedrat）枝头的群鸟，都在永不停歇地诵唱《古兰经》（Al Koran）的经文。为信士们预备下的那些黑眼处女，也只说阿拉伯语。”
 
 “我能成为你所说的胡尔·奥尤恩（Hur al Oyun，黑眼仙女）吗？”阿尔玛斯塔问。
 
@@ -307,11 +308,12 @@ Then Zehowah was greatly astonished, for neither she nor anyone else had ever kn
 “I never loved him,” Zehowah answered, at last. “How was it possible? But I would perhaps have married him, hoping to convert all his people to the true faith.”
 
 ===Chinese===
+
 “夜里众人睡熟时，我把他带出宫去，然后就杀了他，”哈立德说。泽霍瓦再问不出别的话来，因为他不肯承认自己曾是精灵（genii）之一，惟恐她不信这实情，或者信了，往后却又怕他。
 
 “你若想要他的骨头，我就给你，”他说，“因为我知道埋在哪里；你一定爱过他，如今还在为他服丧。他若能活过来，我就再杀他一次。”
 
-“我从没爱过他，”泽霍瓦终于答道，“怎么可能呢？我或许会嫁给他，是指望让他全家归化正教。”
+“我从没爱过他，”泽霍瓦终于答道，“怎么可能呢？我或许会嫁给他，是指望让他所有的臣民归化正教。”
 
 ===Original===
 “As you have married me in the hope, or the assurance, of giving your people a just king.”
@@ -358,9 +360,10 @@ She was silent after this, for Khaled’s words were earnest and sank into her s
 After this Khaled never called Almasta to sit at his feet and sing to him, as he had done before, and Zehowah was constantly with him in her stead. At first Almasta supposed that Khaled only made a pretence of disregarding her, out of respect for his wife, but she soon perceived that he was indifferent and no longer noticed her. She then grew fierce and jealous, and her voice was not heard singing in the harem; but she went and took her needle again from the crevice in the pavement and hid it in her hair, and though Zehowah often called her, when Khaled was not in the house, she made as though she understood even less of the Arabic language than before and sat stupidly on the carpet, gazing at her hands. Zehowah wearied of her silence, for she understood the reason of it well enough.
 
 ===Chinese===
+
 此后她沉默了，因为哈立德的话恳切，沉进了她的灵魂。可她越是想想象他心里那股情焰是什么模样，就越发不懂：哈立德的有些行事本是愚蠢的，可她想那里面必定藏着某种智慧，根子扎在爱的天性里。
 
-“他说的不假，”她想，“我嫁他，是为了给我的臣民一位公正勇敢的王，而他既勇敢又公正。我也确实是个好妻子：别的男人若看一眼我的脸，我会羞得化掉；我又体贴他的需要，亲手摘他头上的凯菲耶头巾（kefiyeh），替他抚平软垫，他想要什么饮食便端来。宫里的财宝我可曾短过他一样？他要再娶，我可曾拦过？直到今天，我还当这爱的空谈没多少意思，当他说这些不过是想找借口娶阿尔玛斯塔——她爱他。可我碰巧说破他想让我吃醋，他就认了实情。老妇人们讲的爱情故事，说的都是远遥相望、却受阻不能成婚的年轻人。可我们早已成婚。这真是难懂得很。”
+“他说的不假，”她想，“我嫁他，是为了给我的臣民一位公正勇敢的王，而他既勇敢又公正。我也确实是个好妻子：别的男人若看一眼我的脸，我会羞得化掉；我又体贴他的需要，亲手摘他头上的凯菲耶头巾（kefiyeh），替他抚平软垫，他想要什么饮食便端来。宫里的财宝我可曾短过他一样？他要再娶，我可曾拦过？直到今天，我还当这爱的空谈没多少意思，当他说这些不过是想找借口娶阿尔玛斯塔——她爱他。可我碰巧说破他想让我吃醋，他就认了实情。老妇人们讲的爱情故事，说的都是遥遥相望、却受阻不能成婚的年轻人。可我们早已成婚。这真是难懂得很。”
 
 从此哈立德再不像从前那样叫阿尔玛斯塔坐在脚边唱歌了，泽霍瓦时时在他身边替代了她。起初阿尔玛斯塔还当哈立德只是顾念妻子，装作不理会她，可她很快便看出他是真的冷淡，再也不留意她了。她于是变得凶狠而嫉妒，内院里再听不见她唱歌；她去把那根针从地缝里重新取出来，藏回发间。哈立德不在家时，泽霍瓦常唤她，她却装作连阿拉伯语都比从前更不懂了，傻坐在地毯上盯着自己的手。泽霍瓦烦透了她的沉默，因为她太明白这沉默的缘故了。
 
@@ -494,6 +497,7 @@ On that day Khaled sent for the young man of whom he had spoken, whose name was 
 The marriage was therefore celebrated in the customary manner, and no harm came to Abdullah. But as the autumn had now set in, he soon afterwards left the city, taking Almasta with him, to live in tents, after the manner of the Bedouins.
 
 ===Chinese===
-当天哈立德便派人去请他说的那个年轻人——名叫阿卜杜拉·伊本·穆罕默德·埃尔-赫里尔（Abdullah ibn Mohammed el Herir）——把阿尔玛斯塔许给他为妻。年轻人欢天喜地地接受了，因为他早听说过她惊人的美貌，何况得到的这位女子，先苏丹若在世多半会自己娶下，这更让他体面。哈立德还送了他一匹灰色母马作聘礼，外加一件漂亮的袍服。
+
+当天哈立德便派人去请他说的那个年轻人——名叫阿卜杜拉·伊本·穆罕默德·埃尔赫里尔（Abdullah ibn Mohammed el Herir）——把阿尔玛斯塔许给他为妻。年轻人欢天喜地地接受了，因为他早听说过她惊人的美貌，何况得到的这位女子，先苏丹若在世多半会自己娶下，这更让他体面。哈立德还送了他一匹灰色母马作聘礼，外加一件漂亮的袍服。
 
 婚礼于是按习俗办了，阿卜杜拉安然无恙。其时秋凉已至，他不久便带着阿尔玛斯塔离了城，照贝都因人的方式住帐篷去了。

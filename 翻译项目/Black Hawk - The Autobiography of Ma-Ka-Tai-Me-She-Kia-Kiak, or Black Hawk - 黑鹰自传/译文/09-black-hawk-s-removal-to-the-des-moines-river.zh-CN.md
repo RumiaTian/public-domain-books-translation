@@ -100,8 +100,9 @@ In closing this narrative of the life of this noble old chief it may be but just
 But it was rather as a speaker and counsellor that he was distinguished. His patriotism, his love of his country, his home, his lands and the rights of his people to their wide domain, moved his great soul to take up arms to protect the rights of his people. Revenge and conquest formed no part of his purpose. *Right* was all that he demanded, and for *that* he waged the unequal contests with the whites. With his tribe he had great personal influence and his young men received his counsel and advice, and yielded ready acquiescence in his admonitions. With other tribes he was held in high esteem, as well as by English and American soldiers, who had witnessed his prowess on the field of battle.
 
 ===Chinese===
+
 不过，另有一种说法——或许更为可靠——称，正如上文所述，黑鹰的遗骸确已焚毁于那座馆舍的大火之中，与伯灵顿地质与历史学会的藏品和财产同归于尽。
 
-在结束这位高贵老酋长生平台事的记述之际，简略谈一谈他的品性，或许正是理当如此的。他是一个印第安人，我们必须从这个立场来评判他。他的品格之中，构成高贵天性的那些要素异常鲜明。在人生的一切社会关系里，他都仁厚谦和。在家中，他是深情款款的丈夫和父亲。他没有沾染许多同族人因与白人交往而沾染的种种恶习，从不纵酒。作为战士，他不知恐惧为何物；在战场上，他个人武勇的功绩为他烙下了「勇士中的勇士」的印记。
+在结束这位高贵老酋长生平事迹的记述之际，简略谈一谈他的品性，或许正是理当如此的。他是一个印第安人，我们必须从这个立场来评判他。他的品格之中，构成高贵天性的那些要素异常鲜明。在人生的一切社会关系里，他都仁厚谦和。在家中，他是深情款款的丈夫和父亲。他没有沾染许多同族人因与白人交往而沾染的种种恶习，从不纵酒。作为战士，他不知恐惧为何物；在战场上，他个人武勇的功绩为他烙下了「勇士中的勇士」的印记。
 
 然而，他之所以卓异不群，更在于作为演说家和谋士的一面。他的爱国之心，他对自己的国土、家园、土地，以及族人对那片辽阔疆域所享权利的热爱，推动着他那伟大的灵魂拿起武器，捍卫族人的权利。复仇与征服从来不在他的图谋之中。他要求的只是*公道*，也正是为了*公道*，他才同白人进行那些众寡悬殊的抗争。在本族之中，他拥有巨大的个人威望；族中的青年们听从他的谋划与忠告，对他的告诫无不欣然服从。其他部族对他极为敬重；曾亲见他在战场上武勇的英国军人和美国军人，对他亦复如此。

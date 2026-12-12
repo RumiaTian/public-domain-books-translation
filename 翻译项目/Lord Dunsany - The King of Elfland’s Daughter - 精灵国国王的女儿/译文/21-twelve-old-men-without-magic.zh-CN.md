@@ -16,7 +16,7 @@ And some agreed and held that their plans had come to fruition.
 But others said that the beast went by in the starlight, if beast it were, and who could say it was a unicorn? And one said that in the starlight it was hard to see it at all, and another said unicorns were hard to recognize. And then they began to discuss the size and shape of these beasts, and all the known legends that told of them, and came no nearer to agreeing together whether or not their lord had hunted a unicorn. Till at last Narl seeing that they would not thus come by the truth, and deeming it necessary that the fact should be established one way or the other forever, rose up and told them that the time had come for the vote. So by a method they had of casting shells of various colours into a horn that was passed from man to man, they voted about the unicorn as Narl had commanded. And a hush fell, and Narl counted. And it was seen to have been established by vote that there had been no unicorn.
 
 ===Chinese===
-一两天之后，在纳尔（Narl）的铁匠铺里，厄尔议会又一次聚齐了，众人围坐于一只只蜂蜜酒杯之旁，议论着那只独角兽。有人欢欣，说奥利安（Orion）是通魔法的，因为独角兽本是魔法一族，来自我们所知的原野之外。
+一两天之后，在纳尔的铁匠铺里，厄尔议会又一次聚齐了，众人围坐于一只只蜂蜜酒杯之旁，议论着那只独角兽。有人欢欣，说奥利安是通魔法的，因为独角兽本是魔法一族，来自我们所知的原野之外。
 
 「所以，」一人说道，「他去过那些我们不宜提起的土地，是通魔法的，正如一切栖身于那边的物事都是通魔法的。」
 

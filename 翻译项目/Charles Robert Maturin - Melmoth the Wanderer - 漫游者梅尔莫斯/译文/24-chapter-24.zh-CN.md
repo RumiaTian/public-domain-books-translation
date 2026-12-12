@@ -9,9 +9,10 @@ That night was the one fixed on for the union of Isidora and Melmoth. She had re
 
 During the many hours that Isidora awaited the approach of this mysterious bridegroom, she felt nothing but the awful sense of that approach, and of the event that was to follow. So she sat at her casement, pale but resolute, and trusting in the extraordinary promise of Melmoth, that by whatever means he was enabled to visit her, by those she would be enabled to effect her escape, in spite of her well-guarded mansion, and vigilant household.
 ===Chinese===
-回答我的论证——名字就是名字——*故而*，你叫什么名字——回答我的论证。
 
-> 博蒙特与弗莱彻《多谋胜敌》（*Wit at Several Weapons*）
+回答我的论证——名字就是名字——故而，你叫什么名字——回答我的论证。
+
+——博蒙特与弗莱彻《多谋胜敌》（Wit at Several Weapons）
 
 那一夜正是伊西多拉与梅尔莫斯约定的成婚之夜。她早早退回自己的房间，在距离他可能现身尚早几个钟头的时候，便坐在窗前守望他的到来。旁人兴许会以为，在她命运这般可怕的关头，她必定心绪如麻、百感交集——以为像她这样敏锐多情的灵魂必定会在挣扎中几乎撕裂——然而事实并非如此。当一颗天性刚强却被重重桎梏削弱的心灵被逼得不得不奋力一跃以求挣脱时，它便再无暇去盘算枷锁有多沉重、或是这一跃究竟有多宽——它只是坐在堆满周身的锁链中间，一心只想着那决定生死、换取自由的一纵——或者说——
 
@@ -54,7 +55,8 @@ During this interval, she gazed around her, and tried to distinguish the objects
 
 “Do you already repent the step you have taken?” said he, laying a strange emphasis on the word﻿—already.
 ===Chinese===
-趁这歇脚的功夫，她环顾四周，试图辨认近处的景物；然而伸手不见五指的黑夜几乎教人无从辨认——而她*勉强*看清的那些轮廓，也绝不足以打消她的惊恐。他们似乎正沿着一条陡峭狭窄的小径前行，紧挨着一条浅溪——这一点她是从水流撞击卵石、艰难前行时发出的嘶哑粗粝声响猜出来的。小径的另一侧零星长着几棵发育不良的矮树，此刻狂风已开始在枝桠间凄厉呜咽，树枝朝四面八方狂乱摇曳，仿佛将夏夜的一切意象从感官、乃至几乎从记忆中驱逐殆尽。自打来到那座乡间别墅后，伊西多拉从未走出过花园半步，因此周遭的一切对她而言既凄凉又陌生——就算她曾经出来过，此刻恐怕也找不出半点线索来辨明自己身在何处。
+
+趁这歇脚的功夫，她环顾四周，试图辨认近处的景物；然而伸手不见五指的黑夜几乎教人无从辨认——而她勉强看清的那些轮廓，也绝不足以打消她的惊恐。他们似乎正沿着一条陡峭狭窄的小径前行，紧挨着一条浅溪——这一点她是从水流撞击卵石、艰难前行时发出的嘶哑粗粝声响猜出来的。小径的另一侧零星长着几棵发育不良的矮树，此刻狂风已开始在枝桠间凄厉呜咽，树枝朝四面八方狂乱摇曳，仿佛将夏夜的一切意象从感官、乃至几乎从记忆中驱逐殆尽。自打来到那座乡间别墅后，伊西多拉从未走出过花园半步，因此周遭的一切对她而言既凄凉又陌生——就算她曾经出来过，此刻恐怕也找不出半点线索来辨明自己身在何处。
 
 「这真是个可怕的夜晚，」她半是自言自语地说道。随后她又提高了些嗓音把这句话重复了一遍，兴许是盼着能听见几句回应与宽慰。梅尔莫斯却沉默不语——她的心神被疲惫与激动压垮，不禁哭了起来。
 
@@ -85,7 +87,8 @@ At these words, Melmoth felt the slender arm that hung on his withdrawn﻿—and
 
 “Hear me, Isidora,” said Melmoth, terrified at this sudden burst of resolution.
 ===Chinese===
-听到这番话，梅尔莫斯觉出挽在他臂上的那条纤细手臂抽了回去——他察觉到他的猎物一边打颤一边挣扎，已*挣脱了他的掌握*。「不过那里，」他连忙补充道，「即便在那片废墟之中，还住着一位圣洁的隐士——他就在那附近栖身——他会在他的小祈祷室里依照你们教会的礼仪为我们证婚。他会为我们念诵祝福词——至少我们当中有一个人，定会蒙福。」
+
+听到这番话，梅尔莫斯觉出挽在他臂上的那条纤细手臂抽了回去——他察觉到他的猎物一边打颤一边挣扎，已挣脱了他的掌握。「不过那里，」他连忙补充道，「即便在那片废墟之中，还住着一位圣洁的隐士——他就在那附近栖身——他会在他的小祈祷室里依照你们教会的礼仪为我们证婚。他会为我们念诵祝福词——至少我们当中有一个人，定会蒙福。」
 
 「站住！」伊西多拉推开他，竭力退到离他最远的地方——她那纤弱的身躯骤然舒展出一种女王般的威严，恰如昔日大自然赐予她作为自己那座仙境孤岛唯一娇美主宰时的气度。「站住！」她重复道，「——不许再朝我走近一步——不许再对我多说一个字——除非你先告诉我，究竟何时何地我才能与你正式结为连理——成为你明媒正娶的妻子！我已经忍受了太多的疑虑与恐惧——太多的猜忌与逼迫——可——」
 
@@ -96,9 +99,10 @@ At these words, Melmoth felt the slender arm that hung on his withdrawn﻿—and
 
 “By all that you deem holy!” cried Melmoth, humbling himself even to kneel before her as she stood﻿—“my intentions are as pure as your own soul!﻿—the hermitage is not an hundred paces off. Come, and do not, by a fantastic and causeless apprehension, frustrate all the magnanimity and tenderness you have hitherto showed, and which have raised you in my eyes not only above your sex, but above your whole species. Had you not been what you are, and what no other but you could be, you had never been the bride of Melmoth. With whom but you did he ever seek to unite his dark and inscrutable destiny? Isidora,” he added, in tones more potent and emphatic, perceiving she still hesitated, and clung to the tree﻿—“Isidora, how weak, how unworthy of you is this! You are in my power﻿—absolutely, hopelessly in my power. No human eye can see *me*﻿—no human arm can aid *you*. You are as helpless as infancy in my grasp. This dark stream would tell no tales of deeds that stained its waters﻿—and the blast that howls round you would never waft your groans to mortal ear! You are in my power, yet I seek not to abuse it. I offer you my hand to conduct you to a consecrated building, where we shall be united according to the fashion of your country﻿—and will you still persevere in this fanciful and profitless waywardness?”
 ===Chinese===
-「听*我*说！」这名平日怯懦却此刻英勇无比的少女答道，她使出早年林间跳跃的轻捷身手，纵身跃上一块悬在碎石小径上方的岩石，紧紧抱住一棵从石缝里钻出来的梣树，「——听我说！你宁可先把这棵树连根拔出石床，也休想把我从树干上拽下来！我宁可把这副身躯摔碎在脚下呜咽奔流的乱石溪床上，也绝不落入你的怀抱——除非你向我起誓，你的双臂定会带我走向清白与平安！为了你，我已经抛弃了我新学到的本分告诉我神圣的一切！——抛弃了我心底早已悄悄嘱咐我应当珍爱的一切！凭我*已经*牺牲的东西，你便可想见我*还能*牺牲什么——绝不要怀疑，我宁可一万次死在自己手里，也绝不沦为你的玩物！」
 
-「凭你视为神圣的一切起誓！」梅尔莫斯喊道，甚至屈尊跪倒在她脚下，「——我的用心如你自己的灵魂一般纯洁！——那座隐士茅舍离此不过百步之遥。来吧，莫要因这无端臆想的疑惧，毁了你一路以来展现出的全部气度与深情；正是那份气度与深情，让你在我眼中不仅凌驾于所有女子之上，更凌驾于整个人类之上。倘若你不是如今的你——若非世间绝无仅有、唯你独具的品性——你绝无可能成为梅尔莫斯的新娘。除了你之外，他又何曾想过将自己那黑暗莫测的命运与谁系在一处？伊西多拉，」见她仍旧迟疑着抱紧树干，他换上更强硬更有力的语调补充道，「——伊西多拉，这何等软弱，何等配不上你！你此刻正落在我的掌心之中——彻彻底底、绝无指望地落在我的掌心之中。没有任何凡人的眼睛能看见*我*——没有任何凡人的手臂能搭救*你*。你在我掌握之中，宛如襁褓婴儿般无助。这条黑漆漆的溪流绝不会泄露染红它水波的勾当——你周遭怒号的狂风也绝不会把你的呻吟吹进任何凡人的耳朵！你完全在我的掌控之中，可我却并未妄加欺凌。我向你伸出手，要领你去一座祝圣过的殿堂，在那里依照你祖国的礼俗结为夫妻——难道你还要固执于这般任性而无谓的猜疑么？」
+「听我说！」这名平日怯懦却此刻英勇无比的少女答道，她使出早年林间跳跃的轻捷身手，纵身跃上一块悬在碎石小径上方的岩石，紧紧抱住一棵从石缝里钻出来的梣树，「——听我说！你宁可先把这棵树连根拔出石床，也休想把我从树干上拽下来！我宁可把这副身躯摔碎在脚下呜咽奔流的乱石溪床上，也绝不落入你的怀抱——除非你向我起誓，你的双臂定会带我走向清白与平安！为了你，我已经抛弃了我新学到的本分告诉我神圣的一切！——抛弃了我心底早已悄悄嘱咐我应当珍爱的一切！凭我已经牺牲的东西，你便可想见我还能牺牲什么——绝不要怀疑，我宁可一万次死在自己手里，也绝不沦为你的玩物！」
+
+「凭你视为神圣的一切起誓！」梅尔莫斯喊道，甚至屈尊跪倒在她脚下，「——我的用心如你自己的灵魂一般纯洁！——那座隐士茅舍离此不过百步之遥。来吧，莫要因这无端臆想的疑惧，毁了你一路以来展现出的全部气度与深情；正是那份气度与深情，让你在我眼中不仅凌驾于所有女子之上，更凌驾于整个人类之上。倘若你不是如今的你——若非世间绝无仅有、唯你独具的品性——你绝无可能成为梅尔莫斯的新娘。除了你之外，他又何曾想过将自己那黑暗莫测的命运与谁系在一处？伊西多拉，」见她仍旧迟疑着抱紧树干，他换上更强硬更有力的语调补充道，「——伊西多拉，这何等软弱，何等配不上你！你此刻正落在我的掌心之中——彻彻底底、绝无指望地落在我的掌心之中。没有任何凡人的眼睛能看见我——没有任何凡人的手臂能搭救你。你在我掌握之中，宛如襁褓婴儿般无助。这条黑漆漆的溪流绝不会泄露染红它水波的勾当——你周遭怒号的狂风也绝不会把你的呻吟吹进任何凡人的耳朵！你完全在我的掌控之中，可我却并未妄加欺凌。我向你伸出手，要领你去一座祝圣过的殿堂，在那里依照你祖国的礼俗结为夫妻——难道你还要固执于这般任性而无谓的猜疑么？」
 
 ===Original===
 As he spoke, Isidora looked round her helplessly﻿—every object was a confirmation of his arguments﻿—she shuddered and submitted. But as they walked on in silence, she could not help interrupting it to give utterance to the thousand anxieties that oppressed her heart.
@@ -111,6 +115,7 @@ As he spoke, Isidora looked round her helplessly﻿—every object was a confirm
 
 “*I believe in a God*,” answered Melmoth, in a voice that froze her blood; “you have heard of those who believe and tremble﻿—such is he who speaks to you!”
 ===Chinese===
+
 他说话间，伊西多拉无助地环顾四周——眼前的每一样景物都在印证着他的话——她打了个寒噤，只得顺从下来。然而两人默默往前走去时，她终究忍不住打破沉默，吐露出压在心头的千般忧虑。
 
 「可是你谈论宗教时，」她压低嗓音恳切地说道，「——你谈论宗教的字眼教我发抖——你把它说成是一个国家的风俗——说成是一件形式、偶然、习惯罢了。你究竟信奉什么教？——你常去哪座教堂？——你遵循什么神圣礼仪？」
@@ -119,7 +124,7 @@ As he spoke, Isidora looked round her helplessly﻿—every object was a confirm
 
 「这么说，你果真信奉神圣之物么？」伊西多拉问道。「你果真信么？」她焦急地追问了一句。
 
-「*我信有一位上帝*，」梅尔莫斯答道，那嗓音冻僵了她的血液，「你听说过那些信却战惊的吧——此刻与你说话的便是这样的人！」
+「我信有一位上帝，」梅尔莫斯答道，那嗓音冻僵了她的血液，「你听说过那些信却战惊的吧——此刻与你说话的便是这样的人！」
 
 ===Original===
 Isidora’s acquaintance with the book from which he quoted, was too limited to permit her to understand the allusion. She knew, according to the religious education she had received, more of her breviary than her Bible; and though she pursued her inquiry in a timid and anxious tone, she felt no additional terror from words she did not understand.
@@ -240,4 +245,5 @@ At this moment they were ascending the fractured and rugged steps that led to th
 ===Original===
 At that moment the moon, that had so faintly lit the chapel, sunk behind a cloud, and everything was enveloped in darkness so profound, that Isidora did not recognize the figure of Melmoth till her hand was clasped in his, and his voice whispered, “He is here﻿—ready to unite us.” The long-protracted terrors of this bridal left her not a breath to utter a word withal, and she leaned on the arm that she felt, not in confidence, but for support. The place, the hour, the objects, all were hid in darkness. She heard a faint rustling as of the approach of another person﻿—she tried to catch certain words, but she knew not what they were﻿—she attempted also to speak, but she knew not what she said. All was mist and darkness with her﻿—she knew not what was muttered﻿—she felt not that the hand of Melmoth grasped hers﻿—but she felt that the hand that united them, and clasped their palms within his own, was as *cold as that of death*.
 ===Chinese===
-就在那一刻，方才微弱照亮礼拜堂的月亮沉入了云层之后，万物顿时被裹进伸手不见五指的浓黑之中，以至于直到她的手被梅尔莫斯握住、他的声音在耳畔低语「他来了——准备为我们证婚了」，伊西多拉才认出他的身影。这场旷日持久的惊魂婚礼已耗尽了她最后一丝气息，教她连一个字也吐露不出，只能倚靠在那只自己摸得着的手臂上——不是出于信赖，只是为了勉强支撑着不倒。地点、时辰、周遭物件，全数隐没在黑暗之中。她听见一阵轻微的窸窣声，仿佛有另一个人走近了——她竭力想听清几句词句，却不知那是什么话——她也试图开口回应，却不知自己说了些什么。在她眼里，一切尽是一片迷雾与黑暗——她不知耳畔低声念诵了什么——也感觉不到梅尔莫斯正攥着她的手——唯有那只将他们二人的手合在一处、并把他们手掌拢在自己掌心中的手，她真真切切地感觉到，竟*冰冷得宛如死人之手*。
+
+就在那一刻，方才微弱照亮礼拜堂的月亮沉入了云层之后，万物顿时被裹进伸手不见五指的浓黑之中，以至于直到她的手被梅尔莫斯握住、他的声音在耳畔低语「他来了——准备为我们证婚了」，伊西多拉才认出他的身影。这场旷日持久的惊魂婚礼已耗尽了她最后一丝气息，教她连一个字也吐露不出，只能倚靠在那只自己摸得着的手臂上——不是出于信赖，只是为了勉强支撑着不倒。地点、时辰、周遭物件，全数隐没在黑暗之中。她听见一阵轻微的窸窣声，仿佛有另一个人走近了——她竭力想听清几句词句，却不知那是什么话——她也试图开口回应，却不知自己说了些什么。在她眼里，一切尽是一片迷雾与黑暗——她不知耳畔低声念诵了什么——也感觉不到梅尔莫斯正攥着她的手——唯有那只将他们二人的手合在一处、并把他们手掌拢在自己掌心中的手，她真真切切地感觉到，竟冰冷得宛如死人之手。

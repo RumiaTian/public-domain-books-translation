@@ -16,7 +16,7 @@ Gonzales attacked furiously, as was his custom, and he found the point of his bl
 
 可眼前这人的打法却截然不同。佐罗先生仿佛在原地生了根，连脸也不朝别处偏转半分。他不退一寸，不上前一步，也不向两侧挪动。
 
-冈萨雷斯循着老习惯凶猛抢攻，却发觉剑尖被干干净净地格了开去。他这才收殓几分，把满腹诡招一一使出，却似乎全然无用。他试图绕到对手身侧，对方的剑锋便将他逼退；他试作后撤，想诱对方出招，佐罗先生却寸土不让，反倒逼得冈萨雷斯再度进攻。至于那强盗，除却招架，他什么也不做。
+冈萨雷斯循着老习惯凶猛抢攻，却发觉剑尖被干干净净地格了开去。他这才收敛几分，把满腹诡招一一使出，却似乎全然无用。他试图绕到对手身侧，对方的剑锋便将他逼退；他试作后撤，想诱对方出招，佐罗先生却寸土不让，反倒逼得冈萨雷斯再度进攻。至于那剪径大盗，除却招架，他什么也不做。
 
 ===Original===
 Anger got the better of Gonzales then, for he knew the corporal was jealous of him, and that the tale of this fight would be told to all the pueblo tomorrow, and so travel up and down the length of El Camino Real.
@@ -42,7 +42,7 @@ Sergeant Gonzales realized then that he had been angry, and he knew an angry man
 ===Chinese===
 「有本事你倒自己打呀，你这凶徒恶贼！」怒极的中士吼道，「别跟块山岩似的杵在那儿，蠢货！挪上一步，有违你的教规么？」
 
-「你激我也没用。」强盗答道，又低笑起来。
+「你激我也没用。」剪径大盗答道，又低笑起来。
 
 冈萨雷斯中士这才醒悟自己动了怒气，而他深知，动怒之人使剑，断不及心平气静者。于是他此刻变得冷若冰霜，双目眯细，浑身的吹嘘劲儿一扫而空。
 
@@ -70,7 +70,7 @@ And then there came a sudden battering at the door, which the native had bolted.
 ===Chinese===
 他忽然转守为攻，一步又一步，缓慢而有章法地向前紧逼，逼得冈萨雷斯节节后退。那剑尖活似一颗吐着千百条信子的蛇头。冈萨雷斯自觉性命已操在对方掌心，却咬紧牙关，强自镇定，硬着头皮缠斗下去。
 
-此时他已背抵墙壁，而那位置偏偏刁钻——佐罗先生既能同他周旋，又分得出眼来照看墙角那几个人。他明白这强盗是在耍弄他。他已顾不得颜面，只想唤下士和士兵们冲进来助他一臂之力。
+此时他已背抵墙壁，而那位置偏偏刁钻——佐罗先生既能同他周旋，又分得出眼来照看墙角那几个人。他明白这剪径大盗是在耍弄他。他已顾不得颜面，只想唤下士和士兵们冲进来助他一臂之力。
 
 就在这时，那扇由原住民仆役闩死的大门忽然被人擂得咚咚作响。冈萨雷斯的心猛地一跳。外头有人要进来。无论来者是谁，见胖老板或他的仆人不立刻开门，都要觉得蹊跷。兴许救星就在眼前。
 
@@ -82,9 +82,9 @@ The pounding at the door was louder now. Gonzales raised his voice:
 “Ha! We have Señor Zorro here!”
 
 ===Chinese===
-「有人搅了咱们的雅兴，先生。」强盗道，「遗憾得很，我没工夫给你应得的惩罚了，只好改日再登门拜访你一趟。说实在的，你还不值得我跑两趟。」
+「有人搅了咱们的雅兴，先生。」剪径大盗道，「遗憾得很，我没工夫给你应得的惩罚了，只好改日再登门拜访你一趟。说实在的，你还不值得我跑两趟。」
 
-擂门声愈发了。冈萨雷斯扯开嗓门：
+擂门声愈发响了。冈萨雷斯扯开嗓门：
 
 「哈！佐罗先生就在这儿哪！」
 
@@ -98,7 +98,7 @@ And suddenly it darted in and hooked itself properly, and Sergeant Gonzales felt
 “So!” Señor Zorro cried.
 
 ===Chinese===
-「懦夫！」强盗喝道。
+「懦夫！」剪径大盗喝道。
 
 他的剑仿佛骤然活了过来，穿梭出入，快得令人目眩。剑身从摇曳的烛焰上揽住千道光芒，又一一掷了回去。
 
@@ -162,7 +162,7 @@ There was a tumult, of course, in which the men of the pueblo joined. Sergeant G
 The corporal and soldiers and landlord stared at him, but none was brave enough to say a word.
 
 ===Chinese===
-「不是强盗，不是凶徒恶贼，干不出这等事来！」他高声嚷道。
+「不是剪径大盗，不是凶徒恶贼，干不出这等事来！」他高声嚷道。
 
 「此话怎讲，勇士？」门口人群里有人喊道。
 
@@ -180,7 +180,7 @@ The corporal gasped, and the fat landlord was almost ready to speak, but thought
 ===Chinese===
 「在场的诸位都可以作证，先生们。」冈萨雷斯接着说，「这位佐罗先生一进门，立时从斗篷底下抽出一把手枪——魔王的兵器——把枪口对准我们，逼得除我以外的所有人退进那个墙角。我拒不后退。
 
-「『那么你就得跟我打。』这位俊俏的强盗如是说。我拔剑出鞘，心想正好除掉这个祸害。他却怎么对我说来着？『咱们是要打的，』他说，『我要在剑点上胜你，日后也好拿去吹嘘。我左手擎着枪。你的进攻若不中我的意，我便开枪，随即将你一剑穿透，就此结果某位中士。』」
+「『那么你就得跟我打。』这位俊俏的剪径大盗如是说。我拔剑出鞘，心想正好除掉这个祸害。他却怎么对我说来着？『咱们是要打的，』他说，『我要在剑点上胜你，日后也好拿去吹嘘。我左手擎着枪。你的进攻若不中我的意，我便开枪，随即将你一剑穿透，就此结果某位中士。』」
 
 下士听得倒抽一口冷气；胖老板几乎就要开口，却在冈萨雷斯中士的怒目逼视下，把话又咽了回去。
 
@@ -192,7 +192,7 @@ The corporal gasped, and the fat landlord was almost ready to speak, but thought
 “He heard those at the door. He threatened me with the devil’s pistol and forced me to toss my blade in yonder far corner. He threatened us all, ran to the window, and sprang through. And how could we find him in the darkness or track him through the sheets of rain? But I am determined now! In the morning I go to my Captain Ramón and ask permission to be absolved from all other duty, that I may take some comrades and run down this pretty Señor Zorro. Ha! We shall go foxhunting!”
 
 ===Chinese===
-「还有比这更歹毒的么？」冈萨雷斯问道，「要我打，可我若抢攻，肚肠里就得吃一颗魔王的铅弹。天下可曾有过这等闹剧？这位俊俏的强盗是何等货色，由此便可见得一斑。总有一天，我要在他不带枪的时候撞上他——到那时——」
+「还有比这更歹毒的么？」冈萨雷斯问道，「要我打，可我若抢攻，肚肠里就得吃一颗魔王的铅弹。天下可曾有过这等闹剧？这位俊俏的剪径大盗是何等货色，由此便可见得一斑。总有一天，我要在他不带枪的时候撞上他——到那时——」
 
 「可他是怎么脱身的？」人堆里有人问。
 
@@ -222,7 +222,7 @@ Gonzales choked; the fat landlord turned away to hide his smile; the corporal an
 “Have done with your modesty, sergeant!” Don Diego cried. “Am I not your friend? Did you not promise to tell me the story if you met this cutthroat? I know you would spare my feelings, knowing that I do not love violence, yet I am eager for the facts because you, my friend, have been engaged with this fellow. How much was the reward?”
 
 ===Chinese===
-「你当时不在场么？说给我听不行么？」唐·迭戈问，「只是求你别把故事讲得太血淋淋。我不明白人何以非动武不可。那强盗的尸首在哪里？」
+「你当时不在场么？说给我听不行么？」唐·迭戈问，「只是求你别把故事讲得太血淋淋。我不明白人何以非动武不可。那剪径大盗的尸首在哪里？」
 
 冈萨雷斯噎住了；胖老板扭过脸去，好掩住嘴角的笑；下士和士兵们赶忙拾掇酒杯，在这个要命的时刻装出一副忙碌模样。
 
@@ -274,7 +274,7 @@ Sergeant Gonzales choked again, and reached gropingly for a wine mug.
 
 「够了！容得你们这般戏弄我么？」魁梧的中士大吼。他一口气灌下杯中酒，将杯子远远掷了出去。
 
-「莫非这一仗你没有打赢？」唐·迭戈问，「可是照理说，这位俊俏的强盗在你面前断难招架几个回合，我的中士。结果究竟如何？」
+「莫非这一仗你没有打赢？」唐·迭戈问，「可是照理说，这位俊俏的剪径大盗在你面前断难招架几个回合，我的中士。结果究竟如何？」
 
 ===Original===
 “He had a pistol—”

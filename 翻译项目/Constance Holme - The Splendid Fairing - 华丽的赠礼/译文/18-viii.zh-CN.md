@@ -9,11 +9,12 @@ Sarah looked away from the house the moment he started to speak, as if some spel
 Simon, cut off in mid-flight, repeated "Rasps!" in a feeble tone, and again Sarah said "Ay," and requested him to get on. He drove away rather reluctantly, looking behind him as he went, and muttering of Taylor's rasps and cabbishes until they were finally lost to sight.
 
 ===Chinese===
+
 农舍院墙外，萨拉（Sarah）又一次伸手抓住西蒙（Simon）的胳膊。“那是泰勒家的地方，对吧？”她望着那栋小屋问道。“稍等一下，让我看看。”
 他顺从了，紧张地看着她俯身打量那房子，心里不安地揣测着她要干什么。她对这房子再熟悉不过了，里里外外都清楚，所以她停下来看绝不是为了这个。她一定是想在脑海中勾勒出一个全新的印象，也许是在想象自己将来住在这里会是什么样子。
 见她不说话，他便开始断断续续地说起来，急切地指出一些她根本看不见的东西。
 “这房子不错，太太。……您还记得这是个整洁的地方。有个还算像样的菜园子种卷心菜什么的，还有一小块晾晒场。至于浆果丛，有醋栗、黑加仑、红醋栗……墙那边还有几棵树莓呢，该死的真有！”
-他一开口，萨拉就把目光从房子上移开了，好像他的声音打破了某种魔咒。“嗯，”她毫无兴趣地说，眼睛直视前方。“好了，先生，我们该走了。”
+他一开口，萨拉就把目光从房子上移开了，好像他的声音打破了某种魔咒。“嗯，”她毫无兴趣地说，眼睛直视前方。“好了，当家的，我们该走了。”
 西蒙话说到一半被打断，虚弱地重复了一声“树莓！”，萨拉又应了声“嗯”，催他快走。他很不情愿地驾车离开，一边走一边回头张望，嘴里念叨着泰勒家的树莓和卷心菜，直到它们完全消失在视野里。
 
 ===Original===
@@ -22,7 +23,8 @@ Evening was coming, but the day was still alive, incredibly long as the afternoo
 Sun﻿—evening sun lying over the sea﻿—would have made things easier for both of them, but especially for his wife. Even though there was so little that she could see, the warmth and light would at least have lain tenderly upon her lids. Trouble and change were always easier to bear under a smiling sky; it did not mock at the trouble, as smiling faces so often seemed to do. Rain and the dark seemed to narrow a trouble in, so that change was a nameless peril into which each step was into a void. But there was to be no sun for these lost folk who seemed to be straying all the day long; only the unstirred breath of the mist in the blotted west, filling the mighty bowl at whose bottom lay the sea.
 
 ===Chinese===
-他们又一次回到了高墙夹峙的巷子里，布林德贝克（Blindbeck）及其所代表的一切终于抛在了身后。十字架确实与他们同在，但那受难像（calvary）却落在了后面。马儿朝着家的方向走去，受了威尔（Will）的谷粒鼓舞，突然焕发了青春的余晖，精力异常地充沛。自行车在窄路上与他们相遇又擦肩而过，像风中的蓟絮一样滑行而过，骑车的人只看到一对昏昏欲睡的老夫妇。然而，即便是最迟钝的农家小伙子，若知道他们要去向何方，也会大声呼喊的。他会从自行车上跳下来拦住道路，谦卑却勇敢地扮演上帝天使的角色。
+
+他们又一次回到了高墙夹峙的巷子里，布林德贝克（Blindbeck）及其所代表的一切终于抛在了身后。十字架确实仍背在他们身上，但那受难地却落在了身后。马儿朝着家的方向走去，受了威尔（Will）的谷粒鼓舞，突然焕发了青春的余晖，精力异常地充沛。自行车在窄路上与他们相遇又擦肩而过，像风中的蓟絮一样滑行而过，骑车的人只看到一对昏昏欲睡的老夫妇。然而，即便是最迟钝的农家小伙子，若知道他们要去向何方，也会大声呼喊的。他会从自行车上跳下来拦住道路，谦卑却勇敢地扮演上帝天使的角色。
 傍晚来临，但白昼尚未消逝，尽管下午显得那么漫长。西蒙的老怀表——当天早上在威瑟姆（Witham）校准过——显示才四点半。天色从未真正明亮过，只是不知不觉地暗向黄昏。灰色似乎加深了一些，沉淀了一些，但仅此而已。正如丹特先生（Mr. Dent）所说，这是人们忘记时间的一天，他们完全有理由忘记正确的时间。西蒙突然觉得仿佛自己至少一周没看过日出或日落了。昨天只有匆匆的日落，仓促地抹去，而今天，若有那转瞬即逝的告别亮光，也必定是在他们仍在农场时就已消逝。黑夜正不当地降临到这片从未得到充足阳光的灰绿色土地上，正如黑夜不公地降临到那些错过了光彩与荣耀的生活。他渴望看到西边亮起一道光，照亮银色水面的粼粼波光，重新渲染这片沉郁、中性的大地。
 太阳——悬在海上的夕阳——本会让事情对他们俩都容易些，尤其是对他的妻子。即便她能看到的那么少，温暖和光亮至少会温柔地停留在她的眼睑上。在微笑的天空下，麻烦和变故总是更容易承受；它不会嘲笑麻烦，而微笑的脸庞却常常如此。雨水和黑暗似乎将麻烦收拢得更紧，以至于变故成了一种无名的危险，每一步都踏入虚空。但对于这些整天似乎在流浪的迷途之人，不会有阳光；只有西沉的暮霭中那纹丝不动的雾息，注满了底部是大海的巨碗。
 
@@ -97,12 +99,13 @@ The drop from the highway was like being dropped from a cliff, so distinct was t
 The straight miles dragged reluctantly past their heavy wheels, and on the unending road they seemed to go forward without purpose and to be set on a journey that had no goal. When at length the stretches of meadow and cropped land gave place to the pale-coloured desert of the sand, there seemed no possible reason why one should cease and the other begin. Away out behind the mist there was a living, moving tide, but here on the marsh there was no consciousness of tide. Things just stopped, that was all, and from the garden became the waste, just as the growth and renewal of life had stopped for the old pair, leaving nothing but desolation before their feet.
 
 ===Chinese===
-直到失去这条路，他们才会意识到这条久惯之路永恒的慰藉。他们无数次行驶其上，心中翻腾着愤怒与憎恨，但走过之后总是变得更富有。西蒙一心想着布林德贝克和富庶农场的一切好处，却不知道他每想一次都在推开自己真正的财富。然而，在他余生中，当他行驶在一条未被岁月 consecrated 的道路上时，当他向路旁打招呼的人们并非毕生链条的一部分时；当道路的转弯不再是画册，每座房子不再在其应在的位置并永远如此时；当他暮色中停在一道大门前，知道那不是他家时；当他终于走进一栋毫无意义的建筑，知道那不是家时——他会明白这一切。
+
+直到失去这条路，他们才会意识到这条久惯之路永恒的慰藉。他们无数次行驶其上，心中翻腾着愤怒与憎恨，但走过之后总是变得更富有。西蒙一心想着布林德贝克和富庶农场的一切好处，却不知道他每想一次都在推开自己真正的财富。然而，在他余生中，当他行驶在一条未被岁月祝圣的道路上时，当他向路旁打招呼的人们并非毕生链条的一部分时；当道路的转弯不再是画册，每座房子不再在其应在的位置并永远如此时；当他暮色中停在一道大门前，知道那不是他家时；当他终于走进一栋毫无意义的建筑，知道那不是家时——他会明白这一切。
 但此刻他既未想及当下，也未想及漫长过往的大部分。他的心思被当天的事件异常激发，在布林德贝克的未来与他和威尔共度的遥远少年时代之间轻易摇摆。布林德贝克在任何意义上从未成为他的家，但对他的召唤却是对过去的召唤。两位老人将为彼此重焕青春，聚在一起时忘却老去。他们本能地转向彼此，正如所有人转向那些能为他们重现生命初始的人。在沼泽上，西蒙总感到无比苍老，岁月像真正的重担压在他身上。他看到自己回头凝视岁月，如同凝视自己骄傲中创造出的怪物，此刻及永远都已失控。有威尔在身边，岁月将像往常一样横亘在前方，绵延起伏的草甸仍未被时光之犁耕耘。因为他们曾一起年轻，所以不可能真正老去。因为他们曾一起年轻，所以能微笑着、肩并肩步入那难以置信的坟墓。
 他的渴望并非有如此明确的思维框架，尽管他意识到其中蕴含着使他定心的动机。他只是向着它的实现迈进，正如所有未受教导的灵魂自然趋向从压力中解脱。谈话结束后，他几乎记不起萨拉，那谈话几乎没有结束，像一根散开的绳，无人费心去数松开的股线。他跨越岁月的那伟大一跃将他高高举过萨拉和乔迪的头顶。求学岁月，那些攀爬、奔跑、饥饿的岁月，比婚姻和中年那沉重、负有责任的岁月更清晰地浮现在他眼前。他看到自己和威尔追逐猎犬，在金光闪烁的暮潮平静湖泊中涉水，在缓缓升起的月亮下滑冰。他看到一个青涩少年羞怯却坚定地去第一个雇主家，在留在身后的弟弟敬畏眼中已是男人。他听到自己赚到的第一笔钱叮当作响，那钱直接从他口袋进了家庭钱袋。他交出时毫无懊悔，空空的双手继续因骄傲而激动。后来，他讨了几先令给自己和威尔，从那时起，从未想过那笔钱是礼物之外的东西。
 他们终于来到那个危险的直角转弯处，道路将他们抛向沼泽，马儿开始颠簸着下山时，一辆汽车沿着开阔的道路缓缓驶过他们上方。尽管天光尚存，尾灯已经亮起，仿佛汽车正要启程远行而非归家。然而它开得很慢，几乎不情愿，像一个不断回头张望的人。仿佛它只是在等待机会掉头。但它始终在缓缓远去，那抹红光——在暮色中还几乎无法显形——似乎在道路的一个弯处犹豫了片刻，然后，仿佛一只手掌在它面前一拍，突然消失了。
 从大路下来的落差就像从悬崖上坠落，沼泽的孤寂感如此鲜明地袭来。将他们联结成有目的线路的纽带断裂了，留给他们的是无人知晓的流浪者身份。几座农舍在沉寂的光线中显得毫无生气，总是越过矮小的屋顶凝视遥远的地平线。几棵树木突然在面前拔地而起，在毫无意义的场景中显得陌生，几乎带着暴力的个性。
-笔直的英里不情愿地拖过沉重的车轮，在无尽的道路上他们似乎漫无目的地前行，踏上一段没有终点的旅程。当绵延的草地和耕地最终让位于苍白的沙地荒漠时，似乎没有可能的理由解释为何一个停止而另一个开始。雾霭背后有一片生机勃勃、涌动的潮汐，但在这片沼泽上，却没有潮汐的意识。万物只是停止了，仅此而已，从花园变成了荒地，正如这对老夫妇的生命成长与更新已经停止，只剩下他们脚前的荒凉。
+笔直的英里不情愿地拖过沉重的车轮，在无尽的道路上他们似乎漫无目的地前行，踏上一段没有终点的旅程。当绵延的草地和耕地最终让位于苍白的沙地荒漠时，似乎没有可能的理由解释为何一个停止而另一个开始。雾霭背后有一片生机勃勃、涌动的潮汐，但在这片沼泽上，却没有潮汐的意识。万物只是停止了，仅此而已，从田园变成了荒地，正如这对老夫妇的生命成长与更新已经停止，只剩下他们脚前的荒凉。
 
 ===Original===
 Yet still the earth was with them, and Simon turned his eyes again and again to its vague outlines with relief. Across the bay the cone of the Knott still held to its tangibility and form, protesting against the swamping hand of night. The crown of it, fitted with wood as closely as with a cap, was darker against the sky than the shadowy slopes on which the houses climbed. And, nearer inland still, on the low edge of shore that was like a trail of smoke on the farther side of the sands, a blur of formless yet purposeful grey showed where the tiny hamlet of Sandyeat clustered about the "Ship."
@@ -111,7 +114,8 @@ The house was dark, but they were accustomed to that, used to the door that woul
 So lonely looked the place, that it seemed as if it might even revenge itself upon those who had the temerity to awaken it during that sinking hour, but, as they reached the gate, the old dog asleep in a loose box aroused himself to a hoarse, recognising bark. The few cows, also, waiting to be fed, sent out deep complaints at the sound of the coming wheels. And as they finally rattled into the uneven yard, a woman's figure stood up and waved to them from the seawall.
 
 ===Chinese===
+
 然而大地仍与他们同在，西蒙一次又一次地将目光转向它模糊的轮廓，感到宽慰。海湾对面，诺特山（Knott）的锥形山体仍固守着它的实体与形态，抗拒着黑夜的吞噬之手。山顶覆盖着林木，像戴着一顶帽子，在天空映衬下比房屋攀爬的阴影斜坡更显深暗。而在更靠近内陆的地方，在沙滩另一侧如一缕轻烟般的海岸低洼处，一抹无形却带有目的性的灰色模糊地显现出来，那是桑迪特（Sandyeat）小村簇拥着“船”号酒馆的地方。
 桑德霍尔斯（Sandholes）已在眼前，马儿加快了步伐，战胜了最后几码令人疲倦的路途。当他们接近那栋房子——白色门脸矗立在身后隐约的建筑群前——他们一如既往地感受到一种悲伤与解脱的交织。并非因为这地方在荒芜田野中的凄凉空寂令他们悲伤。多年来，它对他们而言已成为一种氛围，而非视觉之物。他们只是因其对他们而言是失败与失落的核心而感到沮丧。同样，他们也因其而感到解脱、庄严、得到庇护和慰藉，因为这是他们躲避世界的藏身之处，也是他们仅有的欢乐记忆的核心。
 房子一片漆黑，但他们已习惯了，习惯了那扇无论怎么敲都不开的门，习惯了那些无论怎么招呼都永远不会框出一张脸的窗户。他们习惯了在渐浓的暮色中跌跌撞撞走进屋里，划亮火柴只给他们留下身后死寂等待的物品的僵硬轮廓。他们也习惯了火柴划亮时升起的恐惧——空房子里可能发生了可怕的变故；甚至那些等待的物品也可能在他们离开时背叛了他们。
-这地方看起来如此孤独，仿佛它甚至会报复那些胆敢在沉落时刻唤醒它的人，但当他们到达院门时，睡在松狗舍里的老狗被惊醒了，发出一声嘶哑的、认出他们的吠叫。几头等待喂食的奶牛也随着车轮靠近的声音发出深沉的抱怨。当他们最终颠簸着驶入坑洼不平的院子时，一个女人的身影从海堤上站起来向他们挥手。
+这地方看起来如此孤独，仿佛它甚至会报复那些胆敢在沉落时刻唤醒它的人，但当他们到达院门时，睡在牲口棚隔间里的老狗被惊醒了，发出一声嘶哑的、认出他们的吠叫。几头等待喂食的奶牛也随着车轮靠近的声音发出深沉的抱怨。当他们最终颠簸着驶入坑洼不平的院子时，一个女人的身影从海堤上站起来向他们挥手。

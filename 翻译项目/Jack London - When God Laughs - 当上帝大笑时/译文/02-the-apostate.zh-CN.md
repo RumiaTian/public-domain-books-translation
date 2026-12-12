@@ -314,7 +314,7 @@ He celebrated his sixteenth birthday by going into the loom room and taking a lo
 At the end of his second year at the looms he was turning out more yards than any other weaver, and more than twice as much as some of the less skilful ones. And at home things began to prosper as he approached the full stature of his earning power. Not, however, that his increased earnings were in excess of need. The children were growing up. They ate more. And they were going to school, and schoolbooks cost money. And somehow, the faster he worked, the faster climbed the prices of things. Even the rent went up, though the house had fallen from bad to worse disrepair.
 
 ===Chinese===
-十四岁上，他去上浆机上干活。这是一桩天大的事。到底出了一桩记得过一夜瞌睡、一个礼拜发饷的大事了。它标志了一个纪元。那是一场机器界的奥林匹亚盛会，一件可以由此纪年的事。“我上浆机当差的时候”，或者“之后”，或者“我上浆机当差之前”，这些话常挂在他嘴上。
+十四岁上，他去上浆机上干活。这是一桩天大的事。到底出了一桩记得过一夜瞌睡、一个礼拜发饷的大事了。它标志了一个纪元。那是一场机器界的奥林匹亚盛会，一件可以由此纪年的事。“我去上浆机干活的时候”，或者“之后”，或者“我去上浆机干活之前”，这些话常挂在他嘴上。
 他跨进织布车间、接手一台织机，算是庆祝了自己的十六岁生日。这又是一个奔头，因为那是计件活。他也确实出众，因为他这块黏土，早叫厂子捏成了一台完美的机器。三个月下来，他看两台织机，再往后，三台、四台。
 在织机上的第二个年头满期时，他出的布码数比哪个织工都多，比有些手艺欠佳的多出一倍还不止。家里呢，随着他的挣钱本事长到足个头，光景也日渐兴旺。不过，这并不是说他多挣的超过了所需。孩子们在长大。吃得更多了。他们又都上了学，书本子要钱。而且不知怎么，他干得越快，物价也爬得越快。连房租都涨了，尽管那座房子已经破败得一天不如一天。
 

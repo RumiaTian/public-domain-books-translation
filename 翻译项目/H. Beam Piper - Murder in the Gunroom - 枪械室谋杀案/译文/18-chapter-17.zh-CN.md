@@ -526,7 +526,7 @@ Walters turned to McKenna. “Sergeant, I am willing to accept the penalty of th
 Nelda let out an inarticulate howl of fury and sprang at him, nails raking. Corporal Kavaalen caught her wrist before she could claw the prisoner.
 
 ===Chinese===
-内尔达进出一声不成腔调的怒嚎，指甲作爪，朝他扑去。没等她挠着囚犯，卡瓦伦下士便攥住了她的手腕。
+内尔达迸出一声不成腔调的怒嚎，指甲作爪，朝他扑去。没等她挠着囚犯，卡瓦伦下士便攥住了她的手腕。
 
 ===Original===
 “That’s enough, you!” he told her. “You stop that, or you’ll spend a night in jail yourself.”

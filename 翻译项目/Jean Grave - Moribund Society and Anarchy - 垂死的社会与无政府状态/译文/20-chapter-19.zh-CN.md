@@ -32,11 +32,19 @@ Increase of taxes upon inheritances and abolition of collateral heirships;
 If we make an additional note of the formation of syndicates and their transformation into cooperative societies for production we shall have listed all the reform baggage of those who seek to transform society by evolution. In quantity it is meager; let us have a look at the quality.
 
 ===Chinese===
-- 所得税；
+-
 
-- 缩短劳动时间并规定最低工资；
+所得税；
 
-- 提高遗产税并废除旁系继承；
+-
+
+缩短劳动时间并规定最低工资；
+
+-
+
+提高遗产税并废除旁系继承；
+
+-
 
 若再补记工团的组建及其向生产合作社的转变，我们便已把那些指望借演化改造社会的人们的全部改革行装开列无遗。论数量，寥寥可数；再来看看成色如何。
 

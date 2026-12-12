@@ -15,7 +15,7 @@ Suffice it that I had been engaged to her before that mad March deed. True, her 
 And at the Café Royal I incontinently told him of the trouble I was in. It was the first he had ever heard of my affair, and I told him all, though not before our bottle had been succeeded by a pint of the same exemplary brand. Raffles heard me out with grave attention. His sympathy was the more grateful for the tactful brevity with which it was indicated rather than expressed. He only wished that I had told him of this complication in the beginning; as I had not, he agreed with me that the only course was a candid and complete renunciation. It was not as though my divinity had a penny of her own, or I could earn an honest one. I had explained to Raffles that she was an orphan, who spent most of her time with an aristocratic aunt in the country, and the remainder under the repressive roof of a pompous politician in Palace Gardens. The aunt had, I believed, still a sneaking softness for me, but her illustrious brother had set his face against me from the first.
 
 ===Chinese===
-「咱们得吃顿饭，庆祝庆祝这桩稀罕事，」他说，「一个百分，到了我这把年纪，最耗精神；还有你，邦尼（Bunny），瞧你那副模样，也同样亟需一瓶像样的好酒中属于你的那一半。就定皇家咖啡馆（Café Royal）如何？八点整？我先到，去张罗桌子和酒。」
+「咱们得吃顿饭，庆祝庆祝这桩稀罕事，」他说，「一个百分，到了我这把年纪，最耗精神；还有你，邦尼（Bunny），瞧你那副模样，也同样亟需一瓶像样的好酒分你一半。就定皇家咖啡馆（Café Royal）如何？八点整？我先到，去张罗桌子和酒。」
 就在皇家咖啡馆，我按捺不住，把自己的难处一股脑儿倒给了他。我的这段情事，他此前从未听闻，我原原本本讲了个干净——不过那已是在这一瓶之后，又添了一品脱同一牌子的上等好酒之后的事了。拉夫尔斯神情凝重，专注地听我讲完。他的体恤点到即止、不明言道破，正因这份得体，越发令人感激。他只是惋惜，我没在一开始便把这桩纠葛告诉他；既然事已至此，他同意我的看法：唯一的出路，便是坦诚而彻底的放弃。何况我的女神自己没有一个便士，我也挣不来一个干净的便士。我向拉夫尔斯交代过她的身世：她是个孤儿，大半时光在乡间一位贵族气派的姑母处度过，其余的日子，则消磨在宫殿花园（Palace Gardens）某位浮华政客的压抑屋檐之下。那位姑母，我相信，私心里对我尚存几分温情；可她那位显赫的兄弟，打从一开始就坚决看我不入眼。
 
 ===Original===
@@ -73,7 +73,7 @@ As it happened, I could, since I knew from his niece that it was one on which Mr
 “It was rather clever of you to notice the kind of locks on the inner doors,” he remarked as he put it in his pocket. “I suppose you don’t remember if it was a Yale on the front door as well?”
 
 ===Chinese===
-说来也巧，这一点我还真指点得了，因为他那位侄女告诉过我：在这个题目上，卡拉瑟斯先生当年是个偏执的痴人。他把窃贼的手艺钻研了个透，立志以自家的机关克敌制胜。我自家也记得，底层的窗户装着繁复的插销和窗板，各房间的门都开向方形内厅，门上一律加配了耶鲁锁（Yale locks），装在不大寻常的高度，屋里的人轻易察觉不到。每晚睡前逐一上锁、收齐钥匙，本是管家的差事。但书房保险柜的钥匙，据说由一家之主亲自严加掌管。那口保险柜本身又藏得如此巧妙，单凭我自己，是万万寻不出来的。我记得清清楚楚，指给我看的那一位（她一片天真）笑着向我担保，连她那些小小的首饰，每晚也要一本正经地锁进柜里。保险柜嵌在书架一端后面的墙里，专为保藏卡拉瑟斯太太那蛮豪的华彩而设；毫无疑问，这几位洛克马本家也会派上同样的用场；时移事往，我便毫不迟疑地把拉夫尔斯想要的信息和盘托出。我甚至在菜单卡背面，给他画了一张底层平面草图。
+说来也巧，这一点我还真指点得了，因为他那位侄女告诉过我：在这个题目上，卡拉瑟斯先生当年是个偏执的痴人。他把撬锁贼的手艺钻研了个透，立志以自家的机关克敌制胜。我自家也记得，底层的窗户装着繁复的插销和窗板，各房间的门都开向方形内厅，门上一律加配了耶鲁锁（Yale locks），装在不大寻常的高度，屋里的人轻易察觉不到。每晚睡前逐一上锁、收齐钥匙，本是管家的差事。但书房保险柜的钥匙，据说由一家之主亲自严加掌管。那口保险柜本身又藏得如此巧妙，单凭我自己，是万万寻不出来的。我记得清清楚楚，指给我看的那一位（她一片天真）笑着向我担保，连她那些小小的首饰，每晚也要一本正经地锁进柜里。保险柜嵌在书架一端后面的墙里，专为保藏卡拉瑟斯太太那蛮豪的华彩而设；毫无疑问，这几位洛克马本家也会派上同样的用场；时移事往，我便毫不迟疑地把拉夫尔斯想要的信息和盘托出。我甚至在菜单卡背面，给他画了一张底层平面草图。
 「内门上的锁是什么样式，你居然留意到了，真是机敏，」他把草图放进口袋时说道。「前门是不是也装了耶鲁锁，你还记得吗？」
 
 ===Original===

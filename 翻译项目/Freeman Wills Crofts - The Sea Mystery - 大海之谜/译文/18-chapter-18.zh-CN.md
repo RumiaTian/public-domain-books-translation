@@ -214,7 +214,7 @@ Again the words became unintelligible. There was a faint sound of slowly pacing 
 
 ===Chinese===
 
-「……在这样的处境里，」伯林太太正说着，「不过，查尔斯当然要是被捕了，我们就会被指控是他的同党。」
+「……在这样的处境里，」伯林太太正说着，「不过，要是查尔斯被捕了，我们当然就会被指控是他的同党。」
 
 ===Original===
 

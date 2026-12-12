@@ -118,9 +118,10 @@ Oh I say gasped Bernard and laying the dainty burden on the grass he dashed to t
 She soon came to and looked up with a sickly smile Take me back to the Gaierty hotel she whispered faintly.
 
 ===Chinese===
+
 哦伯纳德，埃塞尔喃喃道，这太突然了。
 
-不不，伯纳德喊道，索性快刀斩乱麻，在她娇美的脸上狠狠地吻了下去。我未来的新娘，他喃喃地念了好几遍。
+不不，伯纳德喊道，索性一把抓住牛角，在她娇美的脸上狠狠地吻了下去。我未来的新娘，他喃喃地念了好几遍。
 
 埃塞尔听着这些神秘的字眼，喜得浑身发颤。
 

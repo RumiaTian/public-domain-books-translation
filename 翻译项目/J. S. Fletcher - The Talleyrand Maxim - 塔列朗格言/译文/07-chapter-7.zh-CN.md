@@ -196,7 +196,7 @@ Parrawhite, having robbed his employer, had been robbed himself, possibly by men
 For the form of the thing, he called at the place whereat Parrawhite had lodged—they had seen nothing of him since the previous morning. They were poor, cheap lodgings in a mean street. The woman of the house said that Parrawhite had gone out as usual the morning before, and had never been in again. In order to find out all he could, Pratt asked if he had left much behind him in the way of belongings, and—just as he had expected—he learned that Parrawhite’s personal property was remarkably limited: he possessed only one suit of clothes and not over much besides, said the landlady.
 
 ===Chinese===
-为了把场面做足，他到帕拉怀特赁住的地方走了一趟——从头天早上起，那儿的人就再没见过他。那是条寒酸街上的一所廉价寄宿屋。女房东说，帕拉怀特前天早上照常出了门，就再没回来过。为了能打听的都打听到，普拉特问他留下的衣物家什多不多——果然，正合他的预料——他得知帕拉怀特的私物少得可怜：照女房东的说法，他统共只有一身衣裳，外加的东西也没几件。
+为了把场面做足，他到帕拉怀特赁住的地方走了一趟——从头天早上起，那儿的人就再没见过他。那是条寒酸街上的一所廉价寄宿屋。女房东说，帕拉怀特头天早上照常出了门，就再没回来过。为了能打听的都打听到，普拉特问他留下的衣物家什多不多——果然，正合他的预料——他得知帕拉怀特的私物少得可怜：照女房东的说法，他统共只有一身衣裳，外加的东西也没几件。
 
 ===Original===
 “Is there aught wrong?” she asked, when Pratt had finished his questions. “Are you from where he worked?”

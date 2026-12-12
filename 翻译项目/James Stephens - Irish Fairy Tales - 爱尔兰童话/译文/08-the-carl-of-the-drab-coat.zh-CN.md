@@ -26,8 +26,6 @@ It was wonderful, then, that Fionn should have remembered all that happened to h
 ===Chinese===
 芬恩居然记得在那绵长一瞬里发生在自己身上的一切，这已经是奇事；可这个故事里还有更奇的：不但芬恩去了仙境，连他召集到本·埃代尔4（Ben Edair）的大军也一并被挪了过去；而且无论他还是他们，直到回到人间的那一刻，都不曾察觉自己离开过这个世界。
 
----
-
 ===Original===
 Fourteen battles, seven of the reserve and seven of the regular Fianna, had been taken by the Chief on a great march and manoeuvre. When they reached Ben Edair it was decided to pitch camp so that the troops might rest in view of the warlike plan which Fionn had imagined for the morrow. The camp was chosen, and each squadron and company of the host were lodged into an appropriate place, so there was no overcrowding and no halt or interruption of the march; for where a company halted that was its place of rest, and in that place it hindered no other company, and was at its own ease.
 

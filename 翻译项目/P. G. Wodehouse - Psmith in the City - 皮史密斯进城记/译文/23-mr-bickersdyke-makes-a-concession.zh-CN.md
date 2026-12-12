@@ -162,9 +162,10 @@ At first the murmurs conveyed nothing to him. Then suddenly a name caught his ea
 For just one moment Mr. Bickersdyke’s memory poised motionless, like a hawk about to swoop. Then it darted at the mark. Everything came to him in a flash. The hands of the clock whizzed back. He was no longer Mr. John Bickersdyke, manager of the London branch of the New Asiatic Bank, lying on a sofa in the Cumberland Street Turkish Baths. He was Jack Bickersdyke, clerk in the employ of Messrs. Norton and Biggleswade, standing on a chair and shouting “Order! order!” in the Masonic Room of the Red Lion at Tulse Hill, while the members of the Tulse Hill Parliament, divided into two camps, yelled at one another, and young Tom Barlow, in his official capacity as Mister Speaker, waved his arms dumbly, and banged the table with his mallet in his efforts to restore calm.
 
 ===Chinese===
+
 起初，那些喃喃低语没让他听出什么名堂。忽然间，一个名字钻进了他的耳朵。那名字是斯特罗瑟（Strowther），不知怎么的，它让他觉出了点什么。他说不准是什么。它仿佛拨动了记忆里的某根弦。他不认识姓斯特罗瑟的人，这一点他有把握。可这名字又古怪地耳熟。还是个不常见的姓。他不禁觉得，从前某个时候，他一定对它相当熟悉。
 
-“斯特罗瑟先生说，”普史密斯喃喃道，“尊敬的议员先生这番言论，倘若不是明明白白出于一个不负责任的疯子之口，那便简直是叛国。会场高呼‘秩序，秩序’，有一嗓子喊道：‘坐下，猪头！’’’
+“斯特罗瑟先生说，”普史密斯喃喃道，“尊敬的议员先生这番言论，倘若不是明明白白出于一个不负责任的疯子之口，那便简直是叛国。会场高呼‘秩序，秩序’，有一嗓子喊道：‘坐下，猪头！’”
 
 只一刹那，比克斯代克先生的记忆像一只蓄势欲扑的鹰，悬停在半空。随即它扑向了目标。往事电光石火般一齐涌来。时钟的指针嗖地倒拨回去。他不再是新亚银行伦敦分行的经理约翰·比克斯代克先生，躺在坎伯兰街土耳其浴场的沙发上；他是杰克·比克斯代克，诺顿-比格斯韦德商行（Norton and Biggleswade）的小职员，正站在塔尔斯希尔（Tulse Hill）红狮酒馆共济会厅的一把椅子上，高喊“秩序！秩序！”，而塔尔斯希尔议会的会员们分成两派对喊，年轻的汤姆·巴洛以议长先生的官派身份徒然挥舞双臂、用木槌砸着桌子，力图恢复秩序。
 
@@ -176,7 +177,8 @@ Psmith looked across at him with a bright smile. “They report you verbatim,”
 Mr. Bickersdyke sat up. The hands of the clock had moved again, and he was back in what Psmith had called the live, vivid present.
 
 ===Chinese===
-他把整件事记得如同昨日。正是他自己的一篇演说，引出了斯特罗瑟上述那番高见。他现在想起斯特罗瑟其人了：巴克斯特-亚伯拉罕斯商行（Baxter and Abrahams）一个脸色苍白、戴眼镜的职员，王座、上议院及一切既成权威的死硬拥护者。斯特罗瑟不赞成他就预算案发的那通社会主义言论，于是起了一场风波，其激烈程度即便在塔尔斯希尔议会也是空前——那儿的風波本就又多又响。……
+
+他把整件事记得如同昨日。正是他自己的一篇演说，引出了斯特罗瑟上述那番高见。他现在想起斯特罗瑟其人了：巴克斯特-亚伯拉罕斯商行（Baxter and Abrahams）一个脸色苍白、戴眼镜的职员，王座、上议院及一切既成权威的死硬拥护者。斯特罗瑟不赞成他就预算案发的那通社会主义言论，于是起了一场风波，其激烈程度即便在塔尔斯希尔议会也是空前——那儿的风波本就又多又响。……
 
 普史密斯笑容可掬地朝他望过来。“他们逐字逐句登了您的发言，”他说。“登得对。这么有才干的演说，我难得读到。我喜欢您骂王室‘吸血鬼’那一段。看来打那时候起，您就已经很会滔滔雄辩了。”
 

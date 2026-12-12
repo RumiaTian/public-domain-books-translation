@@ -24,11 +24,12 @@ Amberson himself, however, had not even a “tiny bit”; though he got his cons
 Amberson declined. “One thing I’ll say for you, young George; you haven’t a stingy bone in your body. That’s the Amberson stock in you—and I like it!”
 
 ===Chinese===
+
 小乔治的那“一丁点儿”，是六百美元，出自变卖他母亲家具的进项；那份“一丁点儿大的薪水”，则是每周八美元，由老弗兰克·布朗森（Frank Bronson）付给他，聘他做文书兼习法学生。老弗兰克原想给少校的外孙多出些；可自从那位顶好的主顾故去，又加上他自己吃汽车车灯的那场惊吓，他不敢确定自己还能多付工钱，同时又清了自己食宿那几笔小账。乔治傲气十足地受了聘，倒也从此卸下了他舅舅心上的一副担子。
 
 不过，乔治·安伯森自己，可是连“一丁点儿”也没有；虽说他到底得了那纸领事任命；要动身赴任，他却发觉不得不向外甥那六百美元里，借去两百。“这让我难受极了，乔治，”他说。“可我总得先到那边，把薪水领起来才行。当然，尤金（Eugene）说什么都肯帮，说实话他也正想帮，只是我觉得——唉——在这种光景之下——”
 
-“万万不能！”乔治涨红了脸嚷道。“我不能想象我们家的人——”他顿住了，觉得犯不上解释：‘我们家’不该把人拒之门外，回头倒又去领人家的情。“我倒希望你多拿些去。”
+“万万不能！”乔治涨红了脸嚷道。“我不能想象我们家的人——”他顿住了，觉得犯不上解释：“我们家”不该把人拒之门外，回头倒又去领人家的情。“我倒希望你多拿些去。”
 
 乔治·安伯森不肯多要。“有你一样，我得说说你，小乔治；你这副身骨里，找不出一根吝啬的骨头。这是你身上安伯森家的血气——我喜欢！”
 
@@ -114,11 +115,12 @@ He began to realize it now, as he wandered about the dismantled house; he was fa
 But at “dinner” he decided to put off telling Fanny of his plan until later: she was so nervous, and so distressed about the failure of her efforts with sweetbreads and macaroni; and she was so eager in her talk of how comfortable they would be “by this time tomorrow night.” She fluttered on, her nervousness increasing, saying how “nice” it would be for him, when he came from work in the evenings, to be among “nice people—people who know who we *are*,” and to have a pleasant game of bridge with “people who are really old friends of the family.”
 
 ===Chinese===
-空虚也在那里等着；门一关上，响声在四壁空空的屋子里回荡。楼下的家具，只剩饭厅里一张厨房用的桌子——范妮留着它“吃正餐”，她这么说；可这顿饭要她自己下厨、自己端上，乔治对她给它起的这个名目，未免存疑。楼上，她留下了自己那套家具；乔治呢，自己的东西全送去拍卖了，一直住在母亲的房里。伊莎贝尔的房间还照原样，只是那套家具，明早要连同范妮的一起，搬往新的住处。范妮不但替自己作了安排，也替外甥作了安排：她在一家公寓楼里寻着一处三室的“小厨房公寓”（kitchenette apartment），她几位老朋友就在那里安了家——都是些一度“知名”的市民留下的年迈遗孀，和别的退休闲人。各家的小厨房，自做早饭午饭；楼下一层备着一顿包饭的晚餐；饭后打桥牌，一打一晚上——这一条，对范妮自有莫大的魔力。她“全安排妥了”，她这样禀报，又惴惴地讨一句嘉许，问她这些事上算不算显出了“很会当家”。乔治心不在焉地应着，没去想她说了什么，也没想到这一应，把自己应进了什么。
+
+空虚也在那里等着；门一关上，响声在四壁空空的屋子里回荡。楼下的家具，只剩饭厅里一张厨房用的桌子——范妮留着它“吃正餐”，她这么说；可这顿饭要她自己下厨、自己端上，乔治对她给它起的这个名目，未免存疑。楼上，她留下了自己那套家具；乔治呢，自己的东西全送去拍卖了，一直住在母亲的房里。伊莎贝尔的房间还照原样，只是那套家具，明早要连同范妮的一起，搬往新的住处。范妮不但替自己作了安排，也替侄子作了安排：她在一家公寓楼里寻着一处三室的“小厨房公寓”（kitchenette apartment），她几位老朋友就在那里安了家——都是些一度“知名”的市民留下的年迈遗孀，和别的退休闲人。各家的小厨房，自做早饭午饭；楼下一层备着一顿包饭的晚餐；饭后打桥牌，一打一晚上——这一条，对范妮自有莫大的魔力。她“全安排妥了”，她这样禀报，又惴惴地讨一句嘉许，问她这些事上算不算显出了“很会当家”。乔治心不在焉地应着，没去想她说了什么，也没想到这一应，把自己应进了什么。
 
 这会儿，他在拆空了的宅子里踱来踱去，才开始回过味来。同范妮住进一处“三室的公寓”，早饭午饭跟她一道吃（由她本人在“小厨房”里做），晚饭吃包饭——在“那么雅致的一间殖民地式饭厅”（范妮的说法）里，占一张小圆桌，一张单归他们俩的小圆桌，四周环着十几张小圆桌，各归各的那些破落人家的遗老遗少，也是单占的——这一层他肯不肯，他自己远没有把握。变化迫在眉睫，乔治这才头一回，把自己要过的是什么日子，一幅一幅在心里描画出来；这一描画，把他吓着了。他断定这样的日子简直没法忍受，到底世上还剩下几样东西，是他万万受不住的。于是他打定主意，“正餐”桌上跟姑妈提，说他宁可求布朗森行个方便，容他把一张沙发床、一口箱子和一只折叠的橡皮浴盆，安置在事务所后面那间黑屋子里，隔一道屏风。乔治觉得，那要舒坦得多；饭可以上馆子吃，何况如今他想要的，差不多也就是一杯咖啡了。
 
-可到了“正餐”桌上，他改了主意，打算把这套办法往后放一放再说：她那么心神不宁，又为小牛胰和通心粉都做了砸了而那么伤心；谈起“明儿这个时辰”他们会过得多舒服，她又谈得那么起劲。她絮絮地扑腾着，神经越发绷得紧，说晚上他下了班回去，身边围着“上等人——知道我们*是谁*的人”，那该有多“好”；又能同“真正是家里的老朋友”的人们，痛痛快快打几局桥牌。
+可到了“正餐”桌上，他改了主意，打算把这套办法往后放一放再说：她那么心神不宁，又为小牛胰和通心粉都做砸了而那么伤心；谈起“明儿这个时辰”他们会过得多舒服，她又谈得那么起劲。她絮絮地扑腾着，神经越发绷得紧，说晚上他下了班回去，身边围着“上等人——知道我们*是谁*的人”，那该有多“好”；又能同“真正是家里的老朋友”的人们，痛痛快快打几局桥牌。
 
 ===Original===
 When they stopped probing among the scorched fragments she had set forth, George lingered downstairs, waiting for a better opportunity to introduce his own subject, but when he heard dismaying sounds from the kitchen he gave up. There was a crash, then a shower of crashes; falling tin clamoured to be heard above the shattering of porcelain; and over all rose Fanny’s wail of lamentation for the treasures saved from the sale, but now lost forever to the “kitchenette.” Fanny was nervous indeed; so nervous that she could not trust her hands.

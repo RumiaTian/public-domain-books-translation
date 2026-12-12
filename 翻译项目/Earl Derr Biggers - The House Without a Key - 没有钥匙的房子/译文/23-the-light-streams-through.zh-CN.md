@@ -160,9 +160,9 @@ Miss Minerva leaned forward. “Mr. Dan Winterslip’s house on the beach has, a
 ===Chinese===
 「很好。」格林转向速记员。「记下来。」那人点头，检察官随即对米纳瓦小姐开口。「温特斯利普小姐，我们从您开始。」
 
-米纳瓦小姐向前欠了欠身。「正如我方才所言，丹·温特斯利普先生的海滨宅邸已由他女儿挂牌出售。今晚晚饭后，有位先生来看房——一位知名律师，名叫黑利（Hailey）。我们看房的时候，黑利先生提起，他在丹·温特斯利普遇害前一周曾在街上遇见过他，我这位堂弟还说过，要不了多久就要去找他立一份新遗嘱。他没有说明遗嘱条款将是什么内容，后来也始终未把此意付诸实行。」
+米纳瓦小姐向前欠了欠身。「正如我方才所言，丹·温特斯利普先生的海滨宅邸已由他女儿挂牌出售。今晚晚饭后，有位先生来看房——一位知名律师，名叫黑利（Hailey）。我们看房的时候，黑利先生提起，他在丹·温特斯利普遇害前一周曾在街上遇见过他，我这位堂兄还说过，要不了多久就要去找他立一份新遗嘱。他没有说明遗嘱条款将是什么内容，后来也始终未把此意付诸实行。」
 
-「啊，是的。」格林说。「可这边的詹尼森先生，是你堂弟的律师？」
+「啊，是的。」格林说。「可这边的詹尼森先生，是你堂兄的律师？」
 
 「正是。」
 
@@ -356,7 +356,7 @@ Greene turned to Jennison. “You were a little careless with that watch, Harry.
 “What the devil are you talking about?” demanded Jennison.
 
 ===Chinese===
-格林转向詹尼森。「那块表，你处置得有点大意了，哈里。不过你一定盘算过自己相当保险——你有不在场证明。再说，案发次日早晨，哈利特在温特斯利普家的露台上向你细数线索时，漏了提曾有人见过这块表。这类走运的意外，正是我们干这一行惟一能指望的东西。到星期六夜里，你意识到了自己的危险——你究竟是怎么发觉的，我不得而知——」
+格林转向詹尼森。「那块表，你处置得有点大意了，哈里。不过你一定盘算过自己相当保险——你有不在场证明。再说，案发次日早晨，哈利特在温特斯利普家的露台上向你细数线索时，漏了提曾有人见过这块表。这类走运的意外，正是我们干这一行唯一能指望的东西。到星期六夜里，你意识到了自己的危险——你究竟是怎么发觉的，我不得而知——」
 
 「我知道。」约翰·昆西插话。
 
@@ -588,7 +588,7 @@ Bowker adjusted his gold-rimmed glasses with the gesture of a man about to make 
 
 「你注意到舵手了吗？」
 
-「注意到了——他在一张甲板躺椅上睡得死沉。我走过去倚在栏杆上，舷梯就在我脚下。我在那儿站了几分钟，忽然有个人从水里冒上来，一把攀住了最底下一级梯蹬。我赶紧缩回来，站进了暗影里。
+「注意到了——他在一张甲板躺椅上睡得死沉。我走过去倚在栏杆上，舷梯就在我脚下。我在那儿站了几分钟，忽然有个人从水里冒上来，一把攀住了最底下一级梯蹬。我赶紧缩回来，站进了暗影里。」
 
 ===Original===
 “Well, pretty soon this man comes creeping up the ladder to the deck. He was barefooted, and all in black—black pants and shirt. I watched him. He went over and bent above the quartermaster, then started toward me down the deck. He was walking on tiptoe, but even then I didn’t get wise to the fact anything was wrong.
@@ -602,7 +602,7 @@ Bowker adjusted his gold-rimmed glasses with the gesture of a man about to make 
 “Did you notice a watch on his wrist?”
 
 ===Chinese===
-「过了不大一会儿，那人便顺着舷梯爬上了甲板。他打着赤脚，通身黑衣——黑裤子、黑衬衫。我盯着他瞧。他走过去，在舵手身上方俯下身去，又顺着甲板朝我这边走来。他踮着脚尖走路，可就连那时，我也没醒悟出有什么不对。
+「过了不大一会儿，那人便顺着舷梯爬上了甲板。他打着赤脚，通身黑衣——黑裤子、黑衬衫。我盯着他瞧。他走过去，在舵手身上方俯下身去，又顺着甲板朝我这边走来。他踮着脚尖走路，可就连那时，我也没醒悟出有什么不对。」
 
 「我从暗影里跨出来。『夜色不错，适合游泳啊，詹尼森先生。』我说。我当即看出，自己犯了个社交上的失礼。他一个箭步朝我扑来，双手掐住了我的喉咙。我以为我的大限到了。」
 
@@ -618,9 +618,9 @@ Bowker adjusted his gold-rimmed glasses with the gesture of a man about to make 
 “But I wasn’t wanting any tête-à-tête with him in any cabin. I said I’d see him in the morning, and after I’d promised to say nothing to anybody, he let me go. I went to bed, pretty much puzzled.
 
 ===Chinese===
-「注意到了，可你尽管放心，我没工夫对它细加端详。那会儿，我有别的更要紧的事得琢磨。我好歹从他的钳制里像泥鳅似的慢慢挣脱出来，警告他撒手，不然我就喊人。『你听着，』他说，『我想，你和我可以谈笔买卖。到我舱里来。』
+「注意到了，可你尽管放心，我没工夫对它细加端详。那会儿，我有别的更要紧的事得琢磨。我好歹从他的钳制里像泥鳅似的慢慢挣脱出来，警告他撒手，不然我就喊人。『你听着，』他说，『我想，你和我可以谈笔买卖。到我舱里来。』」
 
-「可我不打算跟他到什么舱里去单独密谈。我说早晨再见，等我保证对谁也不吭一声，他才放我走。我上床睡了，心里满是疑惑。
+「可我不打算跟他到什么舱里去单独密谈。我说早晨再见，等我保证对谁也不吭一声，他才放我走。我上床睡了，心里满是疑惑。」
 
 ===Original===
 “The next morning, when I went into his cabin, there he was all fresh and rosy and smiling. If I’d had so much as a whiff of booze the night before, I’d have thought I never saw what I did. I went in there thinking I might get a hundred dollars out of the affair, but the minute he spoke I began to smell important money. He said no one must know about his swim the night before. How much did I want? Well, I held my breath and said ten thousand dollars. And I nearly dropped dead when he answered I could have it.”
@@ -638,7 +638,7 @@ Bowker turned to John Quincy. “I don’t know what you’ll think of me. I don
 
 「我答应过豁免你的罪责。」检察官答道。「我说话算话。往下讲——那笔一万美元，你答应收下了？」
 
-「收下了。十二点，我去了他办公室。条件之一是，我可以留在泰勒总统号上，等船回旧金山，此后再也不许在这一带露面。这正合我意。詹尼森先生把我介绍给这位卡布雷拉，由他当天余下的时间贴身陪着、看着我。要说尽责，他可真是尽责。我上船时，他递给我一只信封，里头是一千美元。
+「收下了。十二点，我去了他办公室。条件之一是，我可以留在泰勒总统号上，等船回旧金山，此后再也不许在这一带露面。这正合我意。詹尼森先生把我介绍给这位卡布雷拉，由他当天余下的时间贴身陪着、看着我。要说尽责，他可真是尽责。我上船时，他递给我一只信封，里头是一千美元。」
 
 ===Original===
 “When I came back this time, I was to spend the day with Cabrera and get the other nine grand when I sailed. This morning when we tied up I saw the Spaniard on the dock, but by the time I’d landed he had disappeared. I met this Willie Chan and we had a large day. This fusel oil they sell out here loosened my tongue, but I’m not sorry. Of course, the rosy dream has faded, and it’s my flat feet on the deck from now to the end of time. But the shore isn’t so much any more, with all the barrooms under cover, and this sea life keeps a man out in the open air. As I say, I’m not sorry I talked. I can look any man in the eye again and tell him to go to—” He glanced at Miss Minerva. “Madam, I will not name the precise locality.”

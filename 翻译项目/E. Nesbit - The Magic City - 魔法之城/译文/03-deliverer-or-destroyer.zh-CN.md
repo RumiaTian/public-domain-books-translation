@@ -188,7 +188,7 @@ His idea of persecution was derived from books. He thought it to be something va
 “May I sit down?” said Philip suddenly, and the soldiers made room for him on the bench.
 
 ===Chinese===
-「我宁可被法办，也不肯再下去爬那道梯子。」他说。「我想，被法办不会太难受吧——我是说法办这件事？」
+「我宁可受迫害，也不肯再下去爬那道梯子。」他说。「我想，受迫害不会太难受吧——我是说受迫害这件事？」
 
 他对受迫害的想象全是从书本里来的。他想那是某种模模糊糊不痛快的事，化个装就能逃掉——又冒险，又回回成功。
 
@@ -821,7 +821,7 @@ When the gaoler had shut the door and gone away the tall figure took off its mas
 
 「我们太高兴了，」露西说，「因为您可以告诉我们——」
 
-「我不回答问题，」诺亚先生说着，端端正正地在黄垫子上坐下，「不过我可以主动告诉你们一点事。我们不知道你们是谁。但我自己认为，你们可能就是那位解救者。
+「我不回答问题，」诺亚先生说着，端端正正地在黄垫子上坐下，「不过我可以主动告诉你们一点事。我们不知道你们是谁。但我自己认为，你们可能就是那位解救者。」
 
 ===Original===
 “Both of us,” said Philip jealously.

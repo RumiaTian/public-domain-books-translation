@@ -38,15 +38,13 @@ And now the King let proclaim an all-folk hosting.
 
 “站着，还是逃走？”埃里克王说，“国王的路只有一条。”
 
-松格尼尔说：“您已经回答我了。”他又沉默下来。王已把目光转向别处，坐在那里，下巴沉沉地拄在一只手上。松格尼尔得以这样端详王的脸，他觉得那是一张已把善恶置之度外的脸，正怀着某个深沉的决意走向自己的命运。松格尼尔把这情形思量了一阵。然后他说：“主上，现在我便不迟疑，把我的主意说给您听。是这样的：即刻在乌普萨拉召开庭会。庭会上，邦德们有什么冤屈，马上替他们昭雪；把庶民的法度往好里改了又改，秉公待人，好教人心归向您。与此同时，传发战箭，召集全民出征。还有一条好主意：把通往乌普萨拉的水道钉死，叫他们的船在低地水路上找不到航路开到我们跟前。”
+松格尼尔说：“您已经回答我了。”他又沉默下来。王已把目光转向别处，坐在那里，下巴沉沉地拄在一只手上。松格尼尔得以这样端详王的脸，他觉得那是一张已把善恶置之度外的脸，正怀着某个深沉的决意走向自己的命运。松格尼尔把这情形思量了一阵。然后他说：“主上，现在我便不迟疑，把我的主意说给您听。是这样的：即刻在乌普萨拉召开庭会。庭会上，邦德们有什么冤屈，马上替他们昭雪；把庶民的法度往好里改了又改，秉公待人，好教人心归向您。与此同时，传发战箭，召集全民出征。还有一条好主意：把通往乌普萨拉的水道钉死，叫他们的船在低泽水路上找不到航路开到我们跟前。”
 
-这些事他们谈了很久，王称许松格尼尔的计议，一一照办。王下令圣化这场神圣庭会，于是乌普萨拉城前的庭会草坪上人山人海：邦德与平民、王的人马、还有奉王命从瑞典王国各地赶来的伯爵、领主、有地之士的部从，济济一堂。到场的有菲亚德伦达兰的奥努德伯爵，海尔辛兰、滕特兰、东约特兰的诸位伯爵，莱克贝格的博德瓦尔·奥祖尔松率一大队人马，埃兰来的老赫尔蒙德，阿克雷勒斯的科尔·西格蒙德松及其弟希亚兰迪，亚恩贝拉兰的黑安，拉宁河汊的杀人斯塔卡德，卡尔马的卡尔夫·翁吉亚尔德松，希辛的斯坦芬，达格·赫里奥尔松，耶姆特兰与达拉诸谷的众领主，维尔的约伦德，丘陵的利奥特·利奥特松，达尔比的硬脖子奥利弗，还有许多旁人。众大人物里到得最早的是斯科古尔-托斯蒂，西格丽德王后的父亲。王的诏令传到托斯蒂那里的那一刻，他跨上马便从阿尔兰动身，两天一夜，不眠不停，直到乌普萨拉。
+这些事他们谈了很久，王称许松格尼尔的计议，一一照办。王下令圣化这场神圣庭会，于是乌普萨拉城前的庭会草坪上人山人海：邦德与平民、王的人马、还有奉王命从瑞典王国各地赶来的伯爵、领主、有地之士的部从，济济一堂。到场的有菲亚德伦达兰的奥努德伯爵，海尔辛兰、滕特兰、东约特兰的诸位伯爵，莱克贝格的博德瓦尔·奥祖尔松率一大队人马，埃兰来的老赫尔蒙德，阿克雷勒斯的科尔·西格蒙德松及其弟希亚兰迪，亚恩贝拉兰的黑安，拉宁河汊的杀人斯塔卡德，卡尔马的卡尔夫·翁吉亚尔德松，希辛的斯坦芬，达格·赫里奥尔松，耶姆特兰与达拉诸谷的众领主，维尔的约伦德，丘陵的利奥特·利奥特松，达尔比的硬脖子奥利弗，还有许多旁人。众大人物里到得最早的是斯科古尔-托斯蒂，西格丽德王后的父亲。王的诏令传到托斯蒂那里的那一刻，他跨上马便从阿兰德动身，两天一夜，不眠不停，直到乌普萨拉。
 
 如今众人满心都是斯蒂尔比约恩行踪的消息，有的说得有鼻子有眼，有的不着边际：有的说他已在密尔克森林旁边登陆，一把火把整座林子烧了个精光；有的说他进了挪威，在一场对阵战里杀了哈康伯爵，不日便要翻越凯尔岭进瑞典；有的说他带着全部船只转向东边的加德王国去了，危机已过；有的说他们被文德人困死在约姆斯堡；有的说他死了；又有的说他与王重修旧好，此刻就秘藏在乌普萨拉王的宅子里。这些七嘴八舌、相互矛盾的话，把整个庭会搅得沸沸扬扬。真打起来时，有多少人会站在王一边随他出战、有多少人心向斯蒂尔比约恩，也看不分明。但当王依照松格尼尔的良谋，向众人讲说他有意如何修明法度、昭雪民冤时，先前热心为他效力的人听了这话愈发热心，齐声颂扬王，高喊愿随他上阵杀敌；原本心向另一边的人，也闭了口，或者转了念头。
 
 于是王传令：召集全民出征。
-
----
 
 ===Original===
 The fifth night after, King Eric and his men being served and set to the supper, came a man of his with sure tidings from the south that Styrbiorn, with so great an host of warships as had not been seen together till that day by living man, was sailed out of the Limfirth and thence along Skaney-side for Sweden. The King had not yet fully eaten, that there came into the hall a man of his bodyguard to let the King know that hither was come Earl Wolf, Styrbiorn’s foster-father and mother’s brother, ridden up to the King’s garth dirtied up to the horse’s belly, “And would fain have speech with you, Lord, but durst not trust himself unto you but and if you will handsel him peace and safety.”
@@ -166,8 +164,6 @@ There was that in the King’s face, and in the hard and chilling command that w
 
 “后世提到您，主上，”沃尔夫伯爵于是说，“总会说：您是列王之中最豪爽、最高尚的一位。可您心肠太硬、执拗成性，今晚已经看得明白。而这，也许正是许多人祸殃的开端。”
 
----
-
 ===Original===
 Earl Wolf took leave of the King now and rode south again, heavy of heart, to Styrbiorn his foster-son. But in Upsala was all gotten ready for battle. By then were the stakes stuck in the fairway below Sigtun, and weapons and war-gear dealt out among the bonders, and the fighting men marshalled under their captains and lords so as each man should know his place and what to do when the time should come. But with such unlooked-for sudden speed had Styrbiorn fared north from Denmark, that the King wanted yet nigh the third part of his host he had looked to muster, and hour by hour from the south came men with tidings of Styrbiorn’s approach. And it was clear now that the King must fight with that force he had, for little likelihood there was that he should be able to hold off the battle long time enough for all his folk to gather under his banners.
 
@@ -210,11 +206,9 @@ Helgi promised this, to do as the Queen bade him. But it came not about, for Mol
 ===Chinese===
 同一个时辰，松格尼尔便把这主意呈给了王。王听着，面色不动，沉默片刻，似在掂量。随后他神色沉了下来，说道：“为这事会有许多人责我，说这手段下作。可是松格尼尔，我如今着手干的这桩事，不整个就是一桩下作事么：对自己开战？然而我要把它打完，什么手段都要试尽：不止这一件，还有更狠的，只要你想得出来。立刻去办。”
 
-西格丽德王后得知王采纳了她这条计策，心中欢喜。她派人叫来海尔吉，吩咐他说：“海尔吉，我要你办这件事：你去找到那头斯蒂尔比约恩极为宝贝的多毛小公牛，安排他排进全部驮畜的正中、最前排。他们两个从前只是做戏，这最后一回，却在真正的战场上相逢——这才有好戏看。”
+西格丽德王后得知王采纳了她这条计策，心中欢喜。她派人叫来海尔吉，吩咐他说：“海尔吉，我要你办这件事：你去找到那头斯蒂尔比约恩极为宝贝的多毛小公牛，安排它排进全部驮畜的正中、最前排。他们两个从前只是做戏，这最后一回，却在真正的战场上相逢——这才有好戏看。”
 
 海尔吉应承下来，照王后的吩咐去办。但事情没有成，因为莫尔迪此时已在约姆斯堡。
-
----
 
 ===Original===
 Now was it the third evening since tidings were first brought to King Eric in Upsala of Styrbiorn’s coming aland at Mirkwood. And now was all ready to the King’s hand and his army weaponed and marshalled and the beasts furnished and their drivers held in readiness. And on this had he determined, to give Styrbiorn battle in the ings and meadows on the left bank of Fyriswater a few miles below Upsala. Nor did the King lack aught save only men; but that was a sore lack, and might, if it so fell out, danger his whole state and kingdom. But there were fresh forces that should swell the King’s army, some coming in hourly and others due on the morrow or the morrow’s morrow.

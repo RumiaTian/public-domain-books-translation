@@ -100,6 +100,7 @@ Saint-Dantin went forward to greet him.
 “*Chou!*” repeated Philip with awful scorn. “*Chou!*”
 
 ===Chinese===
+
 菲利普走进屋来，一身深深浅浅的黄，煞是晃眼。他手里拿着一卷羊皮纸，系着琥珀色缎带。他脚下像装了弹簧，眼里闪着纯粹的欢快，得意洋洋地挥着那卷羊皮纸。
 
 圣丹坦迎上前去招呼他。
@@ -123,8 +124,6 @@ Saint-Dantin went forward to greet him.
 “然后你就把假发朝我摔过来，我这才落荒而逃。”
 
 “卷心菜！”菲利普一迭声地重复，轻蔑之状吓人。“卷心菜！”
-
----
 
 ===Original===
 Gently but firmly Saint-Dantin took the parchment from him.
@@ -484,11 +483,12 @@ Cette petite perle.”
 Outraged, Philip threw the parchment at his head.
 
 ===Chinese===
+
 菲利普顿住，等着收最后一记满堂彩。圣丹坦霍然而起，闪电般地插进一句：
 
 “总之——
 
-她烦死我啦——哎呀我的个天哟（原文感叹词 saperlipopette 被硬拗作 saperlipopOtte，以与 tremblotte『颤悠悠』押韵）！——
+她烦死我啦——哎呀我的个天哟（原文感叹词 saperlipopette 被硬拗作 saperlipopOtte，以与 tremblotte‘颤悠悠’押韵）！——
 
 这颗小小的珍珠。”
 

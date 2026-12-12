@@ -9,9 +9,9 @@ In years gone by it had been Mr. Van Norden’s custom to pass the heated term 
 ===Chinese===
 往年，范诺登先生的惯例是到罗卡韦（Rockaway）去消暑。可等罗卡韦成了人山人海的去处，范诺登先生，不愧是个明白人，便发觉自家的宅子比拥挤的旅馆舒服。于是这一年夏天他照旧待在纽约，搬来与他同住的特里斯特雷姆陪着他。六月还不算十分难熬，一到七月，城市便被一股既纠缠又使人委顿的暑气造访。八月凉快些了，我们的八月向来如此；然而空气死气沉沉，纽约也算不上一束鲜花。这几个月里，特里斯特雷姆同空气一样没有生气。最初需要同情的时候，他去找过这位易怒而心肠极好的老先生，告诉他婚约碎了——他本还可以补上一句，他的心也碎了——不过在讲述时，他以情人的忠贞，竭力把那桩狠心事的狠处说轻些。
 
-“事情是这样，”他说；“我想，薇奥拉觉得她认识我认识得还不够深。说到底，我们彼此见面的次数并不多，她当时若接受了我，那也是一时兴起。此后她把这事想得更郑重了。该由我去赢取她，而不是要她主动投入我的怀抱。她是这样想的。她或许显得任性；可就是任性又怎样呢？您对女人的阅历，我相信，早使您学会了宽宥。”
+「事情是这样，」他说；「我想，薇奥拉觉得她认识我认识得还不够深。说到底，我们彼此见面的次数并不多，她当时若接受了我，那也是一时兴起。此后她把这事想得更郑重了。该由我去赢取她，而不是要她主动投入我的怀抱。她是这样想的。她或许显得任性；可就是任性又怎样呢？您对女人的阅历，我相信，早使您学会了宽宥。」
 
-“一点也不。”范诺登先生答道。于是这个话题当时就撂下了。
+「一点也不。」范诺登先生答道。于是这个话题当时就撂下了。
 
 ===Original===
 It was this semi-consolatory view which Tristrem took of the matter after the effect of the first shock had lost its force. But when he received the bundle of letters, together with the Panama hat, which, through some splendid irony, had been devised to him in the only clause of the will in which his name was mentioned, it was as though a flash had rent the darkness and revealed in one quick glare an answer to the enigma in which he groped.
@@ -46,11 +46,11 @@ He had not spoken to Mr. Van Norden about the letters, and the old gentleman, t
 
 “I can understand perfectly,” he said, “that you should decline to hold property on what you seem to regard as a legal quibble. But I should be very much gratified to learn in what your judgment is superior to that of the Legislature, and why you should refuse that to which you had as clear and indefeasible a claim as I have to this fob on my waistcoat. I should be really very much gratified to learn﻿—”
 ===Chinese===
-但在遗嘱检验法院（Surrogate’s Court）开审之后，场景换了一换。遗嘱被撤销了，那笔特里斯特雷姆全然不曾放在心上的产业，复归到他名下。就在那时，他把产业原原本本转给了它最初被遗赠的那家机构；也正是围绕这笔产业的处置——这处置他办得理所当然，视之为唯一正当而体面的事——他同外祖父有了一次难忘的交谈。
+但在遗嘱检验法院（Surrogate』s Court）开审之后，场景换了一换。遗嘱被撤销了，那笔特里斯特雷姆全然不曾放在心上的产业，复归到他名下。就在那时，他把产业原原本本转给了它最初被遗赠的那家机构；也正是围绕这笔产业的处置——这处置他办得理所当然，视之为唯一正当而体面的事——他同外祖父有了一次难忘的交谈。
 
 他没有对范诺登先生提起那些信，老先生出于某种顾全体面的分寸，也不便追问。何况他确信产业终归是特里斯特雷姆的；既有了这个底，在他看来就更不必去碰一件特里斯特雷姆不曾提起、多半也不愿提起的事。可等他听说特里斯特雷姆干的事，他对这件事的看法便换了另一副光景，第二天便气势汹汹地向他发起了进攻。
 
-“我完全能够理解，”他说，“你不愿意凭一件在你看来是法律小花招的由头占着产业。可我倒真想知道，你的见识究竟比州议会高明在哪里；你拒绝的那样东西，你对它的权利分明又清楚又不可剥夺，正如我对马甲上这只表坠的权利一样。我倒真想知道——”
+「我完全能够理解，」他说，「你不愿意凭一件在你看来是法律小花招的由头占着产业。可我倒真想知道，你的见识究竟比州议会高明在哪里；你拒绝的那样东西，你对它的权利分明又清楚又不可剥夺，正如我对马甲上这只表坠的权利一样。我倒真想知道——」
 
 ===Original===
 Tristrem looked at his grandfather very much as though he had been asked to open a wound. But he answered nothing. He got the letters and placed them in the old gentleman’s hand.
@@ -74,7 +74,7 @@ In the magnificence of his indignation, Mr. Van Norden stormed on until he lack
 ===Chinese===
 他被怒火攫住了，而正如戏台之外偶有的事，他的怒火看起来堂皇而壮丽。特里斯特雷姆怀着饮过渴本身之人的那种渴，接住了这道语言的瀑布，在其中找到了生命的水与泉。
 
-“这些信——可这怎么可能？老天爷——！你难道看不明白？——光是这么个念头就是一桩无耻。你母亲对拉里坦的兴趣，就像——就像——这足以叫疯狗都脸红。那正是在你出生前几个月——呸！伊拉斯图斯·瓦里克那副蠢相，海盗见了都要瘫软。我知道他总往那儿跑，拉里坦总往那儿跑，可随便哪个长着木头印第安人脑子的人都该明白——嗨，她们那时候就在这儿——她们三个一同来找过我，而因为我认识她父亲——我那份好意，落得的谢却少得可怜。他说他宁可先看那姑娘进坟。他一口咬定拉里坦是图她的钱才追她。不错，他一个子儿也没有——可是——那又有什么相干？祸已经闯下了。她准是在嫁那个白痴温沃林之前，把这些信交给你母亲，托她还给拉里坦。你母亲是她最贴心的闺友——她们一同在佩勒姆修道院学校（Pelham Priory）念过书。拉里坦呢，我料想出门去了。还没等他回来，你母亲——你是知道的，你出生了，她死了。她没来得及把信还回去。你父亲那个蠢货准是搜出了这些信，于是以为——可这种事怎么可能呢？天哪！真该把他从坟里刨出来抽一顿鞭子。就为这个，他留给你一顶巴拿马草帽！就为这个，你把几百万捐给了一家收容罪恶的机构！就为这个——你听着，自打基督被钉上十字架以来，比这更蠢、或比这更恶的蠢事，还没有人干出来过。”
+「这些信——可这怎么可能？老天爷——！你难道看不明白？——光是这么个念头就是一桩无耻。你母亲对拉里坦的兴趣，就像——就像——这足以叫疯狗都脸红。那正是在你出生前几个月——呸！伊拉斯图斯·瓦里克那副蠢相，海盗见了都要瘫软。我知道他总往那儿跑，拉里坦总往那儿跑，可随便哪个长着木头印第安人脑子的人都该明白——嗨，她们那时候就在这儿——她们三个一同来找过我，而因为我认识她父亲——我那份好意，落得的谢却少得可怜。他说他宁可先看那姑娘进坟。他一口咬定拉里坦是图她的钱才追她。不错，他一个子儿也没有——可是——那又有什么相干？祸已经闯下了。她准是在嫁那个白痴温沃林之前，把这些信交给你母亲，托她还给拉里坦。你母亲是她最贴心的闺友——她们一同在佩勒姆修道院学校（Pelham Priory）念过书。拉里坦呢，我料想出门去了。还没等他回来，你母亲——你是知道的，你出生了，她死了。她没来得及把信还回去。你父亲那个蠢货准是搜出了这些信，于是以为——可这种事怎么可能呢？天哪！真该把他从坟里刨出来抽一顿鞭子。就为这个，他留给你一顶巴拿马草帽！就为这个，你把几百万捐给了一家收容罪恶的机构！就为这个——你听着，自打基督被钉上十字架以来，比这更蠢、或比这更恶的蠢事，还没有人干出来过。」
 
 范诺登先生带着他义愤的堂堂威仪，咆哮下去，直到气力用尽。可他咆哮的听众听得如痴如醉，满心受用。等他终于停下，方才一直静得像只老鼠的特里斯特雷姆走到那把扶手椅边——老人筋疲力尽，瘫坐在里面——碰了碰他的肩膀。
 
@@ -85,9 +85,9 @@ He waited a moment for an answer, and then a very singular thing happened. From 
 
 For some time Tristrem lingered, lost in thought. It was indeed as he had said. He was gladder to feel again that he was free to love and free to be loved in return than he would have been at holding all New York in fee. As he rose from the nightmare in which he suffocated he did not so much as pay the lost estate the compliment of a regret. It was not that which had debarred him from her, nor was it for that that she had once placed her hand in his. He was well rid of it all, since in the riddance the doors of his prison-house were unlocked. For three months his heart had been not dead but haunted, and now it was instinct with life and fluttered by the beckonings of hope. He had fronted sorrow. Pain had claimed him for its own, and in its intensity it had absorbed his tears. He had sunk to the uttermost depths of grief, and, unbereft of reason, he had explored the horrors of the abyss. And now in the magic of the unforeseen he was transported to dazzling altitudes, to landscapes from which happiness, like the despot that it is, had routed sorrow and banished pain. He was like one who, overtaken by years and disease, suddenly finds his youth restored.
 ===Chinese===
-“既然他不愿我得到那笔钱，”他说，“我又怎么能留着它？怎么能呢？”面对他脸上那份赤诚，老人垂下眼睛望着地面。“得知我仍是他的儿子，”特里斯特雷姆接着说，“比占有整个纽约更让我欢喜。可即便当我以为自己不是他的儿子时，难道我就因此有理由不做绅士了么？其余的纵然全丢了，只要守住我的自尊，又有什么要紧？”
+「既然他不愿我得到那笔钱，」他说，「我又怎么能留着它？怎么能呢？」面对他脸上那份赤诚，老人垂下眼睛望着地面。「得知我仍是他的儿子，」特里斯特雷姆接着说，「比占有整个纽约更让我欢喜。可即便当我以为自己不是他的儿子时，难道我就因此有理由不做绅士了么？其余的纵然全丢了，只要守住我的自尊，又有什么要紧？」
 
-他等了一刻，等一句回答，随后一桩极不寻常的事发生了。德克·范诺登低垂的眼睛里，先是一滴、接着又一滴泪水滚落，淌进脸颊的沟壑。他喉咙里发出一个声音，不全像呜咽，也不像笑，他的嘴抽动着，头转向一旁。“自打你母亲死后，这是头一回。”他终于说。可这句没头没脑的话究竟是什么意思，谁说得清呢？
+他等了一刻，等一句回答，随后一桩极不寻常的事发生了。德克·范诺登低垂的眼睛里，先是一滴、接着又一滴泪水滚落，淌进脸颊的沟壑。他喉咙里发出一个声音，不全像呜咽，也不像笑，他的嘴抽动着，头转向一旁。「自打你母亲死后，这是头一回。」他终于说。可这句没头没脑的话究竟是什么意思，谁说得清呢？
 
 特里斯特雷姆又耽了一阵，沉浸在思索里。事情确实如他所说。重新感到自己可以自由地去爱、也可以被爱，这比领有整个纽约更叫他欢喜。从那场憋得他透不过气来的噩梦里站起来时，他对失去的产业连一声惋惜的客套都没致。横在他与她之间的本不是那笔产业，她一度把手交到他手里，也并非为了那个。摆脱干净于他再好不过，因为在这一摆脱里，牢门的锁开了。三个月来，他的心不是死了，而是被鬼魅缠住了；此刻它又灌满了生机，被希望的招引撩动。他直面过悲哀。痛苦曾把他认作己有，以其炽烈吸干了他的眼泪。他曾沉到悲愁的最深处，神志未失地探过深渊的可怖。而如今，凭着意外之事的魔法，他被送上了炫目的高处，送上那样的风景：幸福——它本就是个暴君——从那里赶走了悲哀，放逐了疼痛。他像一个被岁月和疾病压倒的人，忽然找回了青春。
 
@@ -102,9 +102,9 @@ But Tristrem found it more convenient to begin in the middle. He led the old gen
 ===Chinese===
 他的计划很快就定下了。他要立刻去纳拉甘西特，婚约不恢复就不走。他甚至狠下心肠，拿定主意：倘有必要，就让外祖父亲自到海滨去，同拉里坦太太理论。
 
-“我有那么多话要说，”他随即嚷道，“竟不知从哪儿说起。”
+「我有那么多话要说，」他随即嚷道，「竟不知从哪儿说起。」
 
-“从结尾开始。”外祖父提议。
+「从结尾开始。」外祖父提议。
 
 可特里斯特雷姆发觉还是从中间讲起更方便。他把老先生领进这次决裂的来龙去脉，带他从旧日的遐想一路走回较新的希望。他解释说，既然他父亲筑起的障碍已经拆除，婚约就必须当即恢复，再无迟疑的余地；他责备自己竟说过薇奥拉任性；他为她被置于的处境哀伤；他描画拉里坦太太一旦得知自己陷入的误会时会何等宽慰；在无数离题万里之后，他收尾的方式是命令外祖父写一封说明信，好给他当通行证，重新获得那不容再中断的恩宠。
 
@@ -117,13 +117,13 @@ But Tristrem found it more convenient to begin in the middle. He led the old gen
 
 At this Tristrem, with the blithe confidence of a lover, shook his head. “You don’t know Viola,” he answered. “Besides, I can work. Other men do﻿—why shouldn’t I?”
 ===Chinese===
-“当然——当然，”范诺登先生嚷道，带着逆流搏斗者的不耐烦。“可就算你父亲真的给拉里坦太太写过信——这一点我存疑——不过，说真的，他也什么事都干得出来——你难道不明白，你今天的处境，同你假如不曾——不曾——那是大不一样了。”
+「当然——当然，」范诺登先生嚷道，带着逆流搏斗者的不耐烦。「可就算你父亲真的给拉里坦太太写过信——这一点我存疑——不过，说真的，他也什么事都干得出来——你难道不明白，你今天的处境，同你假如不曾——不曾——那是大不一样了。」
 
-“您是指那笔钱？”
+「您是指那笔钱？」
 
-“嘿，我当然是指那笔钱，”老先生嚷道，这个问题的放肆又激起了他新一重义愤。
+「嘿，我当然是指那笔钱，」老先生嚷道，这个问题的放肆又激起了他新一重义愤。
 
-听了这话，特里斯特雷姆带着情人的无忧无虑的自信，摇了摇头。“您不了解薇奥拉，”他答道，“再说，我能工作。别的男人都工作——我为什么不能？”
+听了这话，特里斯特雷姆带着情人的无忧无虑的自信，摇了摇头。「您不了解薇奥拉，」他答道，「再说，我能工作。别的男人都工作——我为什么不能？」
 
 ===Original===
 “And be able to marry when you are ready for the grave. That’s nonsense. Unless the young lady is a simpleton, and her mother a fit subject for Bedlam, don’t tell them that you are going to work. And what would you work at, pray? No, no﻿—that won’t do. You are as fitted to go into business as I am to open a bakeshop.”
@@ -134,10 +134,10 @@ At this Tristrem, with the blithe confidence of a lover, shook his head. “You 
 
 Therewith the fierce old gentleman looked Tristrem in the eyes, and grasping him by the shoulder, he held him to him for a second’s space.
 ===Chinese===
-“等你一只脚进了坟再结婚吧。那是胡说。除非那位小姐是个傻子，她妈妈是个该进贝德拉姆疯人院（Bedlam）的，否则千万别告诉她们你要去工作。再说了，请问你干什么营生呢？不，不——那可不行。你适合经商，就跟我适合开面包店一样。”
+「等你一只脚进了坟再结婚吧。那是胡说。除非那位小姐是个傻子，她妈妈是个该进贝德拉姆疯人院（Bedlam）的，否则千万别告诉她们你要去工作。再说了，请问你干什么营生呢？不，不——那可不行。你适合经商，就跟我适合开面包店一样。」
 
-“我可以试试股票。”特里斯特雷姆鼓起勇气说。
+「我可以试试股票。」特里斯特雷姆鼓起勇气说。
 
-“试是可以试的，要是你起手就有圣尼古拉斯那笔钱的话。可即便那样，你也得先赔掉两份家产，才学得会怎么挣来一份。不，你就算没有六七百万，早晚有一天——那天来得越晚我越高兴——你也会有几十万。比起你从窗口扔出去的那份产业，这点钱固然寒碜，可寒碜也罢，已经超出你应得的了。这期间，我要——得了，先生，别又来你那套胡话。这三个月来你什么也没干，光会搅得我魂灵不安。你听好，我乐意给的东西你要是不收，而且还得收得痛快漂亮之至，我就——我就亲自剥夺你的继承权——真的，我说到做到。我会把我全部的家当都留给圣尼古拉斯。这游戏一个人玩得，两个人也玩得。时兴是你兴起来的，你就守着它吧。现在，要是你肯放我去歇一歇，我就感激不尽了。”
+「试是可以试的，要是你起手就有圣尼古拉斯那笔钱的话。可即便那样，你也得先赔掉两份家产，才学得会怎么挣来一份。不，你就算没有六七百万，早晚有一天——那天来得越晚我越高兴——你也会有几十万。比起你从窗口扔出去的那份产业，这点钱固然寒碜，可寒碜也罢，已经超出你应得的了。这期间，我要——得了，先生，别又来你那套胡话。这三个月来你什么也没干，光会搅得我魂灵不安。你听好，我乐意给的东西你要是不收，而且还得收得痛快漂亮之至，我就——我就亲自剥夺你的继承权——真的，我说到做到。我会把我全部的家当都留给圣尼古拉斯。这游戏一个人玩得，两个人也玩得。时兴是你兴起来的，你就守着它吧。现在，要是你肯放我去歇一歇，我就感激不尽了。」
 
 说罢，这位暴烈的老先生直视着特里斯特雷姆的双眼，抓住他的肩，把他搂向自己，搂了一秒钟的工夫。

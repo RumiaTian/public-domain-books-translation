@@ -8,11 +8,11 @@ I hope that no suggestion of any strange land that may be conveyed by the title 
 Lord Dunsany
 
 ===Chinese===
-我愿书名可能带出的那任何一片陌生之地的意味，不会把读者从这本书前吓跑；因为，尽管有些章节确实讲述精灵国（Elfland），但在其中绝大部分篇章里，所展示的不过是我们所知的那些原野的面目，寻常的英格兰树林、一座普通的村子和一道山谷——离精灵国的边境足足有二十或二十五英里之远。
+我愿书名可能带出的那任何一片陌生之地的意味，不会把读者从这本书前吓跑；因为，尽管有些章节确实讲述精灵国，但在其中绝大部分篇章里，所展示的不过是我们所知的那些原野的面目，寻常的英格兰树林、一座普通的村子和一道山谷——离精灵国的边境足足有二十或二十五英里之远。
 
-邓萨尼勋爵（Lord Dunsany）
+邓萨尼勋爵
 
-## I The Plan of the Parliament of Erl / 一 厄尔议会的图谋
+## I The Plan of the Parliament of Erl / 一 厄尔议会的谋划
 
 ===Original===
 In their ruddy jackets of leather that reached to their knees the men of Erl appeared before their lord, the stately white-haired man in his long red room. He leaned in his carven chair and heard their spokesman.
@@ -30,7 +30,7 @@ And thus their spokesman said.
 
 那代言人便如是说道。
 
-「七百年来，贵族的历代首领治理有方，恩泽不衰；其功业为那些二三流的游吟诗人所铭记，至今仍在那叮当作响的浅歌小曲中流传不息。然而世代如流水般逝去，再无新鲜之事。」
+「七百年来，您这一族的历代首领治理有方，恩泽不衰；其功业为那些二三流的游吟诗人所铭记，至今仍在那叮当作响的浅歌小曲中流传不息。然而世代如流水般逝去，再无新鲜之事。」
 
 「尔等想要什么？」领主问。
 
@@ -66,7 +66,7 @@ And very soon the young man stood before him, in that same carven chair from whi
 ===Chinese===
 他说：「去罢——趁我这残年未尽，须得即刻动身。自此向东，越过我们所知的原野，直抵那分明属于精灵国的疆土；再越过那条以暮色铸成的边界，去到那座唯歌谣中方有传唱的宫殿。」
 
-年轻人阿尔韦里克（Alveric）说：「那地方离此甚远。」
+年轻人阿尔韦里克说：「那地方离此甚远。」
 
 「不错，」他答道，「是很远。」
 
@@ -94,7 +94,7 @@ She was a princess of the magic line. The gods had sent their shadows to her chr
 “My people demand a magic lord to rule over them. They have chosen foolishly,” the old lord said, “and only the Dark Ones that show not their faces know all that this will bring: but we, who see not, follow the ancient custom and do what our people in their parliament say. It may be some spirit of wisdom they have not known may save them even yet. Go then with your face turned towards that light that beats from fairyland, and that faintly illumines the dusk between sunset and early stars, and this shall guide you till you come to the frontier and have passed the fields we know.”
 
 ===Chinese===
-年轻人想起了她的美貌，与那顶冰之王冠，想起了古传符文中所说她身上那股至甘至美。野山上长着细小的草莓，黄昏时分、初星之下，便有人歌咏她；倘若循声去寻那歌者，却空无一人。有时，只是将她的名字轻而又轻地一遍遍低唱。她的名字叫莉拉泽尔（Lirazel）。
+年轻人想起了她的美貌，与那顶冰之王冠，想起了古传符文中所说她身上那股至甘至美。野山上长着细小的草莓，黄昏时分、初星之下，便有人歌咏她；倘若循声去寻那歌者，却空无一人。有时，只是将她的名字轻而又轻地一遍遍低唱。她的名字叫莉拉泽尔。
 
 她是魔法一族的公主。诸神曾遣他们的阴影去赴她的洗礼；精灵们本也想去，却在他们那沾满露珠的田野上，望见诸神投下的一道道幽长、黝暗、移动的阴影，心生畏惧，于是便藏身于一簇簇淡粉色的银莲花间，从那里为莉拉泽尔祈福。
 
@@ -112,7 +112,7 @@ Near the Castle of Erl there lived a lonely witch, on high land near the thunder
 
 年轻人接了过来，虽然他心里明白，这样的剑并不能助他成事。
 
-厄尔城堡（the Castle of Erl）附近住着一位孤身的女巫，居于高处、临近雷霆之地——夏日里，雷声常沿着群山隆隆滚过。她独自栖身在一间狭小的茅屋里，独自在高原的田野上徘徊，以拾取雷石。这些雷石未经人世任何炉火锻冶；以它们为材，配以相宜的符文，便可打造出那种用以抵御非人间凶险的兵器。
+厄尔城堡附近住着一位孤身的女巫，居于高处、临近雷霆之地——夏日里，雷声常沿着群山隆隆滚过。她独自栖身在一间狭小的茅屋里，独自在高原的田野上徘徊，以拾取雷石。这些雷石未经人世任何炉火锻冶；以它们为材，配以相宜的符文，便可打造出那种用以抵御非人间凶险的兵器。
 
 ===Original===
 And alone would roam this witch at certain tides of spring, taking the form of a young girl in her beauty, singing among tall flowers in gardens of Erl. She would go at the hour when hawk-moths first pass from bell to bell. And of those few that had seen her was this son of the Lord of Erl. And though it was calamity to love her, though it rapt men’s thoughts away from all things true, yet the beauty of the form that was not hers had lured him to gaze at her with deep young eyes, till﻿—whether flattery or pity moved her, who knows that is mortal?﻿—she spared him whom her arts might well have destroyed and, changing instantly in that garden there, showed him the rightful form of a deadly witch. And even then his eyes did not at once forsake her, and in the moments that his glance still lingered upon that withered shape that haunted the hollyhocks he had her gratitude that may not be bought, nor won by any charms that Christians know. And she had beckoned to him and he had followed, and learned from her on her thunder-haunted hill that on the day of need a sword might be made of metals not sprung from Earth, with runes along it that would waft away, certainly any thrust of earthly sword, and except for three master-runes could thwart the weapons of Elfland.
@@ -172,19 +172,19 @@ He rapped on the door of the dark house; he called “Witch, Witch” along the 
 To the long chamber, sparsely furnished, high in a tower, in which Alveric slept, there came a ray direct from the rising sun. He awoke, and remembered at once the magical sword, which made all his awaking joyous. It is natural to feel glad at the thought of a recent gift, but there was also a certain joy in the sword itself, which perhaps could communicate with Alveric’s thoughts all the more easily just as they came from dreamland, which was preeminently the sword’s own country; but, however it be, all those that have come by a magical sword, have always felt that joy while it still was new, clearly and unmistakably.
 
 ===Chinese===
-阿尔韦里克（Alveric）所睡的那间长形卧房陈设寥寥，高踞于一塔楼之上。初升的太阳直射进一道光线。他一觉醒来，立时想起了那柄魔法之剑，使他的整个清晨都充满欢欣。因念及新得的礼物而喜，本是人之常情，然而那剑本身亦自有其一番欢愉，或许正因他的心思刚从梦乡而来，那剑便愈发容易与之相通——梦乡本就是那剑自家的乡土；但无论如何，凡得一柄魔法之剑的人，当那剑尚新之际，无不确凿无疑地感到那种欢欣。
+阿尔韦里克所睡的那间长形卧房陈设寥寥，高踞于一塔楼之上。初升的太阳直射进一道光线。他一觉醒来，立时想起了那柄魔法之剑，使他的整个清晨都充满欢欣。因念及新得的礼物而喜，本是人之常情，然而那剑本身亦自有其一番欢愉，或许正因他的心思刚从梦乡而来，那剑便愈发容易与之相通——梦乡本就是那剑自家的乡土；但无论如何，凡得一柄魔法之剑的人，当那剑尚新之际，无不确凿无疑地感到那种欢欣。
 
 ===Original===
 He had no farewells to make, but thought it better instantly to obey his father’s command than to stay to explain why he took upon his adventure a sword that he deemed to be better than the one his father loved. So he stayed not even to eat, but put food in a wallet and slung over him by a strap a bottle of good new leather, not waiting to fill it for he knew he should meet with streams; and, wearing his father’s sword as swords are commonly worn, he slung the other over his back with its rough hilt tied near his shoulder, and strode away from the Castle and Vale of Erl. Of money he took but little, half a handful of copper only, for use in the fields we know; for he knew not what coin or what means of exchange were used on the other side of the frontier of twilight.
 
 ===Chinese===
-他无须向谁辞行，心想与其留下来解释为何此番冒险要带一柄他自认为胜过父亲所钟爱之剑的剑，不如立即遵从父亲之命更为妥当。于是他连饭也不曾留下吃，只把干粮装入一只背袋（wallet），又用一条带子把一只崭新的好皮制水壶斜挎在身上——并不等着灌水，因为他知道自己一路上总会遇见溪流；他将父亲的剑照寻常佩剑之法佩在腰间，把另一柄剑用带子系了背在背上，那粗砺的剑柄便拢在肩头，随即大步走出厄尔城堡（the Castle of Erl）与厄尔之谷（the Vale of Erl）。钱财他只带了少许，不过半把铜币，以备在我们所知的原野上使用；因为暮色的边境（the frontier of twilight）那一边通行的钱币是何物、用什么交换之法，他一概不知。
+他无须向谁辞行，心想与其留下来解释为何此番冒险要带一柄他自认为胜过父亲所钟爱之剑的剑，不如立即遵从父亲之命更为妥当。于是他连饭也不曾留下吃，只把干粮装入一只背袋，又用一条带子把一只崭新的好皮制水壶斜挎在身上——并不等着灌水，因为他知道自己一路上总会遇见溪流；他将父亲的剑照寻常佩剑之法佩在腰间，把另一柄剑用带子系了背在背上，那粗砺的剑柄便拢在肩头，随即大步走出厄尔城堡与厄尔之谷。钱财他只带了少许，不过半把铜币，以备在我们所知的原野上使用；因为暮色的边境那一边通行的钱币是何物、用什么交换之法，他一概不知。
 
 ===Original===
 Now the Vale of Erl is very near to the border beyond which there is none of the fields we know. He climbed the hill and strode over the fields and passed through woods of hazel; and the blue sky shone on him merrily as he went by the way of the fields, and the blue was as bright by his feet when he came to the woods, for it was the time of the bluebells. He ate, and filled his water-bottle, and travelled all day eastwards, and at evening the mountains of Faery came floating into view, the colour of pale forget-me-nots.
 
 ===Chinese===
-须知厄尔之谷离那道边界甚近——过了那边界便不再有我们所知的原野。他登上山冈，大步越过田野，穿过榛树林；当他沿着田间的小路走去，蔚蓝的天空欢快地照在他身上；待他走到林边，脚下那片蔚蓝也同样明亮，因为此时正是蓝风信花（bluebells）盛开之时。他一路上吃些干粮，灌满水壶（water-bottle），整日向东而行，到了傍晚，精灵国（Faery）的群山如浮影般映入眼帘，颜色淡如浅浅的勿忘草（forget-me-nots）。
+须知厄尔之谷离那道边界甚近——过了那边界便不再有我们所知的原野。他登上山冈，大步越过田野，穿过榛树林；当他沿着田间的小路走去，蔚蓝的天空欢快地照在他身上；待他走到林边，脚下那片蔚蓝也同样明亮，因为此时正是蓝风信花盛开之时。他一路上吃些干粮，灌满水壶，整日向东而行，到了傍晚，精灵国的群山如浮影般映入眼帘，颜色淡如浅浅的勿忘草。
 
 ===Original===
 As the sun set behind Alveric he looked at those pale-blue mountains to see with what colour their peaks would astonish the evening; but never a tint they took from the setting sun, whose splendour was gilding all the fields we know, never a wrinkle faded upon their precipices, never a shadow deepened, and Alveric learned that for nothing that happens here is any change in the enchanted lands.
@@ -196,19 +196,19 @@ As the sun set behind Alveric he looked at those pale-blue mountains to see with
 He turned his eyes from their serene pale beauty back to the fields we know. And there, with their gables lifting into the sunlight above deep hedgerows beautiful with spring, he saw the cottages of earthly men. Past them he walked while the beauty of evening grew, with songs of birds, and scents wandering from flowers, and odours that deepened and deepened, and evening decked herself to receive the Evening Star. But before that star appeared the young adventurer found the cottage he sought; for, flapping above its doorway, he saw the sign of huge brown hide with outlandish letters in gilt which proclaimed the dweller below to be a worker in leather.
 
 ===Chinese===
-他将目光从它们那宁静淡雅之美收回，重又投向我们所知的原野。只见在那一片春色秀美的深树篱之上，一座座人世农家的小茅屋将其山墙探入阳光之中。他从这些茅屋旁走过，傍晚的美渐次浓盛，有鸟雀之歌，有花朵间飘来的幽香，有愈发愈发深沉的气味——傍晚正盛装打扮，以迎候那颗昏星（Evening Star）。然而在那颗星升起之前，这位年轻的冒险者已寻到了他要找的那间茅屋；因为他看见门前飘挂着一块硕大的棕色兽皮招牌，上面用镀金的怪异字母标明，住在下面的是一位皮匠（worker in leather）。
+他将目光从它们那宁静淡雅之美收回，重又投向我们所知的原野。只见在那一片春色秀美的深树篱之上，一座座人世农家的小茅屋将其山墙探入阳光之中。他从这些茅屋旁走过，傍晚的美渐次浓盛，有鸟雀之歌，有花朵间飘来的幽香，有愈发深沉的气息——傍晚正盛装打扮，以迎候那颗昏星。然而在那颗星升起之前，这位年轻的冒险者已寻到了他要找的那间茅屋；因为他看见门前飘挂着一块硕大的棕色兽皮招牌，上面用镀金的怪异字母标明，住在下面的是一位皮匠。
 
 ===Original===
 An old man came to the door when Alveric knocked, little and bent with age, and he bent more when Alveric named himself. And the young man asked for a scabbard for his sword, yet said not what sword it was. And they both went into the cottage where the old wife was, by her big fire, and the couple did honour to Alveric. The old man then sat down near his thick table, whose surface shone with smoothness wherever it was not pitted by little tools that had drilled through pieces of leather all that man’s lifetime and in the times of his fathers. And then he laid the sword upon his knees and wondered at the roughness of hilt and guard, for they were raw unworked metal, and at the huge width of the sword; and then he screwed up his eyes and began to think of his trade. And in a while he thought out what must be done; and his wife brought him a fine hide; and he marked out on it two pieces as wide as the sword, and a bit wider than that.
 
 ===Chinese===
-阿尔韦里克叩门时，一个年老背驼的小老头出来应门，待阿尔韦里克报上姓名，他腰背弯得更深了。这年轻人要为他的剑求一个剑鞘（scabbard），却不说那是一柄什么剑。两人一同进了茅屋，屋里老妻正守着一炉旺火，老两口对阿尔韦里克礼敬有加。那老人随即在厚实的桌旁坐下，桌面被打磨得光滑发亮——凡是用那些小工具一辈辈在他父祖之时、在他这一辈子钻穿皮件所留下的坑洼之外，无一不磨得锃亮。然后他把那剑横在膝上，惊诧于那剑柄与护手的粗砺，因为那是未经锻冶的生铁；又惊诧于那剑身之宽阔；他眯起眼睛，开始琢磨自己的手艺。过了一会儿，他便想出了该怎么下手；他的妻子给他拿来一张好皮子；他在皮子上划出两片与剑身同宽、比剑身略宽一点的形状。
+阿尔韦里克叩门时，一个年老背驼的小老头出来应门，待阿尔韦里克报上姓名，他腰背弯得更深了。这年轻人要为他的剑求一个剑鞘，却不说那是一柄什么剑。两人一同进了茅屋，屋里老妻正守着一炉旺火，老两口对阿尔韦里克礼敬有加。那老人随即在厚实的桌旁坐下，桌面被打磨得光滑发亮——凡是用那些小工具一辈辈在他父祖之时、在他这一辈子钻穿皮件所留下的坑洼之外，无一不磨得锃亮。然后他把那剑横在膝上，惊诧于那剑柄与护手的粗砺，因为那是未经锻冶的生铁；又惊诧于那剑身之宽阔；他眯起眼睛，开始琢磨自己的手艺。过了一会儿，他便想出了该怎么下手；他的妻子给他拿来一张好皮子；他在皮子上划出两片与剑身同宽、比剑身略宽一点的形状。
 
 ===Original===
 And any questions he asked concerning that wide bright sword Alveric somewhat parried, for he wished not to perplex his mind by telling him all that it was: he perplexed that old couple enough a little later when he asked them for lodging for the night. And this they gave him with as many apologies as if it were they that had asked a favour, and gave him a great supper out of their cauldron, in which boiled everything that the old man snared; but nothing that Alveric was able to say prevented them giving up their bed to him and preparing a heap of skins for their own night’s rest by the fire.
 
 ===Chinese===
-至于老人就那又宽又亮的剑所问的种种，阿尔韦里克皆支吾以对，因为他不愿将此剑的来历尽数相告，徒然搅扰老人的心思：其实不久之后他便已让这对老夫妇大惑不解——因为他开口向他们借宿一夜。他们应承下来，连声致歉，仿佛求人的反倒是他；又从他们的大锅里给他盛了一顿丰盛的晚饭，那锅里煮着老汉所猎获的一切；然而无论阿尔韦里克如何推辞，都拦不住他们把床让给他，又为自己在炉火边铺下一堆皮子，好歇息过夜。
+至于老人就那又宽又亮的剑所问的种种，阿尔韦里克皆支吾以对，因为他不愿将此剑的来历尽数相告，徒然搅扰老人的心思：其实不久之后他便已让这对老夫妇大惑不解——因为他开口向他们借宿一夜。他们应承下来，连声致歉，仿佛求人的反倒是他们自己；又从他们的大锅里给他盛了一顿丰盛的晚饭，那锅里煮着老汉所猎获的一切；然而无论阿尔韦里克如何推辞，都拦不住他们把床让给他，又为自己在炉火边铺下一堆皮子，好歇息过夜。
 
 ===Original===
 And after their supper the old man cut out the two wide pieces of leather with a point at the end of each and began to stitch them together on each side. And then Alveric began to ask him of the way, and the old leather-worker spoke of north and south and west and even of northeast, but of east or southeast he spoke never a word. He dwelt near the very edge of the fields we know, yet of any hint of anything lying beyond them he or his wife said nothing. Where Alveric’s journey lay upon the morrow they seemed to think the world ended.
@@ -220,37 +220,37 @@ And after their supper the old man cut out the two wide pieces of leather with a
 And pondering afterwards, in the bed they gave him, all that the old man had said, Alveric sometimes marvelled at his ignorance, and yet sometimes wondered if it might have been skill by which those two had avoided all the evening any word of anything lying to the east or southeast of their home. He wondered if in his early days the old man might have gone there, but he was unable even to wonder what he had found there if he had gone. Then Alveric fell asleep, and dreams gave him hints and guesses of the old man’s wanderings in Fairyland, but gave him no better guides than he had already, and these were the pale-blue peaks of the Elfin Mountains.
 
 ===Chinese===
-后来阿尔韦里克躺在他们让给他的床上，细细回味老人方才所说的一切，有时惊异于他的懵懂无知，有时又怀疑：这对老夫妇一整个晚上绝口不提所居之地以东或东南的任何事物，莫非正是出于一种心机？他暗想老人年轻时会否也曾去过那里，但倘若他真的去过，他在那里究竟见到了什么——这件事阿尔韦里克甚至连揣想都无从揣想。随后阿尔韦里克沉沉睡去，梦境给了他些许暗示与猜测，关于那老人在精灵国（Fairyland）的游历，但梦也并未给他比他已有的更好的向导，而那向导便是精灵山脉（the Elfin Mountains）淡蓝色的诸峰。
+后来阿尔韦里克躺在他们让给他的床上，细细回味老人方才所说的一切，有时惊异于他的懵懂无知，有时又怀疑：这对老夫妇一整个晚上绝口不提所居之地以东或东南的任何事物，莫非正是出于一种心机？他暗想老人年轻时会否也曾去过那里，但倘若他真的去过，他在那里究竟见到了什么——这件事阿尔韦里克甚至连揣想都无从揣想。随后阿尔韦里克沉沉睡去，梦境给了他些许暗示与猜测，关于那老人在精灵国的游历，但梦也并未给他比他已有的更好的向导，而那向导便是精灵山脉淡蓝色的诸峰。
 
 ===Original===
 The old man woke him after he had slept long. When he came to the day-room a bright fire was burning there, his breakfast was ready for him and the scabbard made, which fitted the sword exactly. The old people waited on him silently and took payment for the scabbard, but would not take aught for their hospitality. Silently they watched him rise to go, and followed him without a word to the door, and outside it watched him still, clearly hoping that he would turn to the north or west; but when he turned and strode for the Elfin Mountains, they watched him no more, for their faces never were turned that way. And though they watched him no longer yet he waved his hand in farewell; for he had a feeling for the cottages and fields of these simple folk, such as they had not for the enchanted lands. He walked in the sparkling morning through scenes familiar from infancy; he saw the ruddy orchis flowering early, reminding the bluebells they were just past their prime; the small young leaves of the oak were yet a brownish yellow; the new beech-leaves shone like brass, where the cuckoo was calling clearly; and a birch tree looked like a wild woodland creature that had draped herself in green gauze; on favoured bushes there were buds of may. Alveric said over and over to himself farewell to all these things: the cuckoo went on calling, and not for him. And then, as he pushed through a hedge into a field untended, there suddenly close before him in the field was, as his father had told, the frontier of twilight. It stretched across the fields in front of him, blue and dense like water; and things seen through it seemed misshapen and shining. He looked back once over the fields we know; the cuckoo went on calling unconcernedly; a small bird sang about its own affairs; and, nothing seeming to answer or heed his farewells, Alveric strode on boldly into those long masses of twilight.
 
 ===Chinese===
-待他酣睡一场之后，老人将他唤醒。他走进外间屋，那里已燃起明亮的炉火，早饭为他备好了，剑鞘也已做成，恰好与那剑严丝合缝。两位老人默然侍奉他用饭，收下了剑鞘的酬资，对他的一饭一宿却分文不取。他们默默看他起身欲行，一言不发地送到门口，门外仍目送着他，分明巴望着他折向北方或西方；可当他转身朝着精灵山脉大步而去，他们便不再看了，因为他们的脸从不朝那个方向。虽然他们已不再看他，他仍挥了挥手作别；因为他心中对这对朴实村人的茅屋与田地自有情愫，正如他们对于那施过魔法的土地所无的那种情愫。他在那熠熠生辉的清晨走着，一路景物自幼便熟识；他看见红艳的兰花（orchis）早早开了，像是在提醒蓝风信花它们的好时节已过；橡树初生的小叶还是带褐的黄色；新发的山毛榉叶子亮如黄铜，杜鹃（cuckoo）正在那里清清亮亮地啼叫；一棵白桦看上去像一头林间的野物，给自己披上了一袭绿纱；得地气的灌木丛上已结了五月花（may）的蕾。阿尔韦里克一遍又一遍地在心里向这一切道别：杜鹃依旧啼着，却不是为他。然后，当他拨开一道树篱走进一片荒芜的田地时，正如他父亲所言，那暮色的边境（the frontier of twilight）忽然就在他面前近在咫尺。它横亘在他前面的田野上，蓝色而浓稠，如水一般；透过它所见之物，皆似扭曲而闪光。他回首向我们所知的原野望了一眼；杜鹃依旧若无其事地啼着；一只小鸟正唱着自己的一桩琐事；而既然一切都仿佛并不回应、也不留心他的道别，阿尔韦里克便大步踏入了那一片绵长的暮霭之中。
+待他酣睡一场之后，老人将他唤醒。他走进外间屋，那里已燃起明亮的炉火，早饭为他备好了，剑鞘也已做成，恰好与那剑严丝合缝。两位老人默然侍奉他用饭，收下了剑鞘的酬资，对他的一饭一宿却分文不取。他们默默看他起身欲行，一言不发地送到门口，门外仍目送着他，分明巴望着他折向北方或西方；可当他转身朝着精灵山脉大步而去，他们便不再看了，因为他们的脸从不朝那个方向。虽然他们已不再看他，他仍挥了挥手作别；因为他心中对这对朴实村人的茅屋与田地自有情愫，正如他们对于那施过魔法的土地所无的那种情愫。他在那熠熠生辉的清晨走着，一路景物自幼便熟识；他看见红艳的兰花早早开了，像是在提醒蓝风信花它们的好时节已过；橡树初生的小叶还是带褐的黄色；新发的山毛榉叶子亮如黄铜，杜鹃正在那里清清亮亮地啼叫；一棵白桦看上去像一头林间的野物，给自己披上了一袭绿纱；得地气的灌木丛上已结了五月花的蕾。阿尔韦里克一遍又一遍地在心里向这一切道别：杜鹃依旧啼着，却不是为他。然后，当他拨开一道树篱走进一片荒芜的田地时，正如他父亲所言，那暮色的边境忽然就在他面前近在咫尺。它横亘在他前面的田野上，蓝色而浓稠，如水一般；透过它所见之物，皆似扭曲而闪光。他回首向我们所知的原野望了一眼；杜鹃依旧若无其事地啼着；一只小鸟正唱着自己的一桩琐事；而既然一切都仿佛并不回应、也不留心他的道别，阿尔韦里克便大步踏入了那一片绵长的暮霭之中。
 
 ===Original===
 A man in a field not far was calling to horses, there were folk talking in a neighbouring lane, as Alveric stepped into the rampart of twilight; at once all these sounds grew dim, humming faintly, as from great distances: in a few strides he was through, and not a murmur at all came then from the fields we know. The fields through which he had come had suddenly ended; there was no trace of its hedges bright with new green; he looked back, and the frontier seemed lowering, cloudy and smoky; he looked all round and saw no familiar thing; in the place of the beauty of May were the wonders and splendours of Elfland.
 
 ===Chinese===
-阿尔韦里克踏入那暮色的壁垒（rampart of twilight）之时，不远处一块田里有人正在吆喝马匹，邻近的小径上有人正闲谈；这些声响顷刻间都黯淡下去，嗡嗡地微响，仿佛来自极远之地：再走几步他便穿了过去，那时我们所知的原野上便连一丝低语也传不过来了。他方才所经的田野忽然到了尽头；那些亮着新绿的新篱已无踪影；他回首望去，只见那边境阴沉低压，云雾蒸腾；他环顾四周，不见一物是熟识的；五月的美所在之处，如今是精灵国（Elfland）的奇景与辉煌。
+阿尔韦里克踏入那暮色的壁垒之时，不远处一块田里有人正在吆喝马匹，邻近的小径上有人正闲谈；这些声响顷刻间都黯淡下去，嗡嗡地微响，仿佛来自极远之地：再走几步他便穿了过去，那时我们所知的原野上便连一丝低语也传不过来了。他方才所经的田野忽然到了尽头；那些亮着新绿的树篱已无踪影；他回首望去，只见那边境阴沉低压，云雾蒸腾；他环顾四周，不见一物是熟识的；五月的美所在之处，如今是精灵国的奇景与辉煌。
 
 ===Original===
 The pale-blue mountains stood august in their glory, shimmering and rippling in a golden light that seemed as though it rhythmically poured from the peaks and flooded all those slopes with breezes of gold. And below them, far off as yet, he saw going up all silver into the air the spires of the palace only told of in song. He was on a plain on which the flowers were queer and the shape of the trees monstrous. He started at once toward the silver spires.
 
 ===Chinese===
-那淡蓝色的群山以它们的辉煌巍然而立，在一片金色的光辉中摇漾荡漾——那光辉仿佛有节律地从诸峰倾泻而下，以一阵阵金色的微风漫过所有的山坡。在群山之下，尚隔很远，他看见那仅在歌谣中被传唱过的宫殿的尖塔，通体银白地升入空中。他所立之处是一片原野，其上花朵奇诡，树木形状怪异。他当下便朝着那些银色的尖塔进发。
+那淡蓝色的群山以它们的辉煌巍然而立，在一片金色的光辉中闪烁荡漾——那光辉仿佛有节律地从诸峰倾泻而下，以一阵阵金色的微风漫过所有的山坡。在群山之下，尚隔很远，他看见那仅在歌谣中被传唱过的宫殿的尖塔，通体银白地升入空中。他所立之处是一片原野，其上花朵奇诡，树木形状怪异。他当下便朝着那些银色的尖塔进发。
 
 ===Original===
 To those who may have wisely kept their fancies within the boundary of the fields we know it is difficult for me to tell of the land to which Alveric had come, so that in their minds they can see that plain with its scattered trees and far off the dark wood out of which the palace of Elfland lifted those glittering spires, and above them and beyond them that serene range of mountains whose pinnacles took no colour from any light we see. Yet it is for this very purpose that our fancies travel far, and if my reader through fault of mine fail to picture the peaks of Elfland my fancy had better have stayed in the fields we know. Know then that in Elfland are colours more deep than are in our fields, and the very air there glows with so deep a lucency that all things seen there have something of the look of our trees and flowers in June reflected in water. And the colour of Elfland, of which I despaired to tell, may yet be told, for we have hints of it here; the deep blue of the night in summer just as the gloaming has gone, the pale blue of Venus flooding the evening with light, the deeps of lakes in the twilight, all these are hints of that colour. And while our sunflowers carefully turned to the sun, some forefather of the rhododendrons must have turned a little towards Elfland, so that some of that glory dwells with them to this day. And, above all, our painters have had many a glimpse of that country, so that sometimes in pictures we see a glamour too wonderful for our fields; it is a memory of theirs that intruded from some old glimpse of the pale-blue mountains while they sat at easels painting the fields we know.
 
 ===Chinese===
-对那些明智地将自己的奇思妙想约束在我们所知原野之界限内的人而言，我实在难以向他们形容阿尔韦里克所来到的这片国土，好让他们在心中看见那片疏落着树木的原野，看见远处那片幽暗的森林——精灵国的宫殿正是从其中擎起那些闪烁的尖塔——以及那在尖塔之上、尖塔之外的那一脉宁静的群山，其峰巅不为我们所见的任何光芒着色。然而我们的奇思之所以远游，正为的便是此目的；倘若我的读者因我之过而不能在心中描摹出精灵国之峰，那么我的奇思倒不如老老实实留在我们所知的原野里为好。那么须知，精灵国里的颜色比我们原野上的颜色更深；那里的空气本身就辉耀着一种极深的清光，使其中所见的一切，都带了几分我们六月里的树与花倒映在水中的模样。而精灵国的颜色——我本已绝望于言说——却仍是可以言说的，因为我们在此间也能寻见它的几分暗示：夏夜薄暮方逝之时那种深蓝，金星（Venus）那淡蓝的光漫满傍晚，暮色里湖水的深蓝，这一切都是那颜色的暗示。而我们的向日葵固然一丝不苟地朝着太阳，可杜鹃花（rhododendrons）的某位先祖，想必曾微微侧首朝着精灵国，所以那一份光辉至今仍栖息在它们身上。更有甚者，我们的画家们也曾屡屡瞥见那片国土，所以有时在画作中我们可见一种过于瑰丽、不属我们原野的神魅（glamour）；那是他们的一段记忆，是从某次对那淡蓝色群山的旧时一瞥中闯入的——彼时他们正坐在画架前，画着我们所知的原野。
+对那些明智地将自己的奇思妙想约束在我们所知原野之界限内的人而言，我实在难以向他们形容阿尔韦里克所来到的这片国土，好让他们在心中看见那片疏落着树木的原野，看见远处那片幽暗的森林——精灵国的宫殿正是从其中擎起那些闪烁的尖塔——以及那在尖塔之上、尖塔之外的那一脉宁静的群山，其峰巅不为我们所见的任何光芒着色。然而我们的奇思之所以远游，正为的便是此目的；倘若我的读者因我之过而不能在心中描摹出精灵国之峰，那么我的奇思倒不如老老实实留在我们所知的原野里为好。那么须知，精灵国里的颜色比我们原野上的颜色更深；那里的空气本身就辉耀着一种极深的清光，使其中所见的一切，都带了几分我们六月里的树与花倒映在水中的模样。而精灵国的颜色——我本已绝望于言说——却仍是可以言说的，因为我们在此间也能寻见它的几分暗示：夏夜薄暮方逝之时那种深蓝，金星那淡蓝的光漫满傍晚，暮色里湖水的深蓝，这一切都是那颜色的暗示。而我们的向日葵固然一丝不苟地朝着太阳，可杜鹃花的某位先祖，想必曾微微侧首朝着精灵国，所以那一份光辉至今仍栖息在它们身上。更有甚者，我们的画家们也曾屡屡瞥见那片国土，所以有时在画作中我们可见一种过于瑰丽、不属我们原野的神魅；那是他们的一段记忆，是从某次对那淡蓝色群山的旧时一瞥中闯入的——彼时他们正坐在画架前，画着我们所知的原野。
 
 ===Original===
 So Alveric strode on through the luminous air of that land whose glimpses dimly remembered are inspirations here. And at once he felt less lonely. For there is a barrier in the fields we know, drawn sharply between men and all other life, so that if we be but a day away from our kind we are lonely; but once across the boundary of twilight and Alveric saw this barrier was down. Crows walking on the moor looked whimsically at him, all manner of little creatures peered curiously to see who was come from a quarter whence so few ever came; to see who went on a journey whence so few ever returned; for the King of Elfland guarded his daughter well, as Alveric knew although he knew not how. There was a merry sparkle of interest in all those little eyes, and a look that might mean warning.
 
 ===Chinese===
-于是阿尔韦里克在那片国土熠熠的空气中大步前行——那片国土朦胧地为人所记的一二瞥，在此间便是灵感的源头。他当下便觉得不再那么孤单了。因为在我们所知的原野上有一道藩篱，鲜明地将人与其余一切生灵隔开，是以我们只要离开同类一日，便觉孤寂；然而一过暮色的边境，阿尔韦里克便见这道藩篱已轰然倒塌。荒原上踱步的乌鸦古怪地瞧着他，各种各样的小生灵都好奇地窥探，要看一看是谁从一个极少有人来的地方来到了这里；要看一看是谁踏上了一条极少有人归来的旅程；因为精灵国王（the King of Elfland）将他的女儿看守得很严，阿尔韦里克虽不知其法，却知其事。所有那些小眼睛里都闪烁着一种兴味盎然的欢快，还有一种或许意味警告的神情。
+于是阿尔韦里克在那片国土熠熠的空气中大步前行——那片国土朦胧地为人所记的一二瞥，在此间便是灵感的源头。他当下便觉得不再那么孤单了。因为在我们所知的原野上有一道藩篱，鲜明地将人与其余一切生灵隔开，是以我们只要离开同类一日，便觉孤寂；然而一过暮色的边境，阿尔韦里克便见这道藩篱已轰然倒塌。荒原上踱步的乌鸦古怪地瞧着他，各种各样的小生灵都好奇地窥探，要看一看是谁从一个极少有人来的地方来到了这里；要看一看是谁踏上了一条极少有人归来的旅程；因为精灵国王将他的女儿看守得很严，阿尔韦里克虽不知其法，却知其事。所有那些小眼睛里都闪烁着一种兴味盎然的欢快，还有一种或许意味警告的神情。
 
 ===Original===
 There was perhaps less mystery here than on our side of the boundary of twilight; for nothing lurked or seemed to lurk behind great boles of oak, as in certain lights and seasons things may lurk in the fields we know; no strangeness hid on the far side of ridges; nothing haunted deep woods; whatever might possibly lurk was clearly there to be seen, whatever strangeness might be was spread in full sight of the traveller, whatever might haunt deep woods lived there in the open day.
@@ -268,7 +268,7 @@ And, so strong lay the enchantment deep over all that land, that not only did be
 But Alveric heeded no warnings either from beasts or trees, and strode away toward the enchanted wood.
 
 ===Chinese===
-然而阿尔韦里克不顾兽的、也不顾树的任何警告，大步朝那片施过魔法的森林（the enchanted wood）走去。
+然而阿尔韦里克不顾兽的、也不顾树的任何警告，大步朝那片施过魔法的森林走去。
 
 ## III The Magical Sword Meets Some of the Swords of Elfland / 三 魔法之剑会精灵国之诸剑
 
@@ -277,7 +277,7 @@ When Alveric came to the enchanted wood the light in which Elfland glowed had ne
 A line of pine trees up which ivy climbed, as high as their lowering black foliage, stood like sentinels at the edge of the wood. The silver spires were shining as though it were they that made all this azure glow in which Elfland swam. And Alveric having by now come far into Elfland, and being now before its capital palace, and knowing that Elfland guarded its mysteries well, drew his father’s sword before he entered the wood. The other still hung on his back, slung in its new scabbard over his left shoulder.
 
 ===Chinese===
-待阿尔韦里克（Alveric）来到那片施过魔法的森林，精灵国所辉映的那片光既未增长也未衰减；他看出那光并非源于照亮我们所知之原野的任何辉芒——除非那些美妙时刻中游移的光，那些偶尔使我们原野为之惊异、一来即逝的光，是由于某种魔法上一时的失序，才迷走入精灵国边境之内的。那施过魔法的白昼之光，既非日所为，也非月所为。
+待阿尔韦里克来到那片施过魔法的森林，精灵国所辉映的那片光既未增长也未衰减；他看出那光并非源于照亮我们所知之原野的任何辉芒——除非那些美妙时刻中游移的光，那些偶尔使我们原野为之惊异、一来即逝的光，是由于某种魔法上一时的失序，才迷走入精灵国边境之内的。那施过魔法的白昼之光，既非日所为，也非月所为。
 一排松树挺立在林缘，有如哨兵一般；常春藤攀缘其上，直攀到它们那低垂的黑色枝叶那么高。银色的尖塔熠熠生辉，仿佛正是它们成就了精灵国沐浴其中的那全部蔚蓝的辉光。阿尔韦里克此时已深入精灵国，立于其主宫殿之前，深知精灵国对其奥秘守护甚严，故在入林之前便拔出了他父亲的那柄剑。另一柄剑仍挂在他背上，装在新制的剑鞘里，斜悬于他左肩之上。
 
 ===Original===
@@ -294,14 +294,14 @@ He had not gone many paces when he heard behind him a sound like a faint breeze 
 
 ===Chinese===
 于是他将父亲的剑还入身侧的鞘中，越过肩头抽出另一柄，径直走向那株挪动过的树，趁常春藤向他扑来时一挥：那常春藤便一下子全部跌落地上，并非失了性命，却成了一堆寻常的常春藤。接着他朝那株树干砍了一记，飞出一片木屑，并不比寻常刀剑所能削下的更大，然而整株树都战栗了一下；随着那一阵战栗，那株松树素来带着的一股凶险之气顿时消失，它便立在那里，成了一株寻常的、被剥夺了魔法的树。于是他提剑前行，穿过森林。
-他没走几步，便听见身后一阵声响，犹如树梢上一缕微弱的轻风，然而那林中根本没有一丝风。他便回头一望，看见那些松树正尾随而来。它们缓缓地追着他，与他的剑远远地保持着距离，但从左右两翼却向他逼近，使他看出自己正渐渐被一弯新月亮所合围，那新月愈挤愈厚，一路挤入它所遇见的那些树丛之中，不久便要将他碾死。阿尔韦里克立刻看出：回头是必死之途，便决意径直前行，主要倚仗脚力；因为他那敏锐的感知已察觉到，操纵这片森林的那魔法有些迟缓之处，仿佛那施法之人已经年迈，或已厌倦了魔法，或正被别的事所打断。于是他径直向前，路上一株树也不放过，无论是施过魔法的还是未施过魔法的，都给以他的魔法之剑一击；而那金属中从太阳的另一面流淌而来的符文，比森林里所有的咒法都更为强盛。那些树干带着阴森之气的巨大橡树，在阿尔韦里克挥动那柄魔法之剑一闪而过之时，都颓然垂头，尽失其魔法。他的脚步快过那些笨拙的松树。不久他便在那片诡谲可怖的森林里留下了一条全然失去魔法的树的尾迹——那些树立在那里，如今连一丝浪漫或神秘的影子都不剩了。
+他没走几步，便听见身后一阵声响，犹如树梢上一缕微弱的轻风，然而那林中根本没有一丝风。他便回头一望，看见那些松树正尾随而来。它们缓缓地追着他，与他的剑远远地保持着距离，但从左右两翼却向他逼近，使他看出自己正渐渐被一弯新月所合围，那新月愈挤愈厚，一路挤入它所遇见的那些树丛之中，不久便要将他碾死。阿尔韦里克立刻看出：回头是必死之途，便决意径直前行，主要倚仗脚力；因为他那敏锐的感知已察觉到，操纵这片森林的那魔法有些迟缓之处，仿佛那施法之人已经年迈，或已厌倦了魔法，或正被别的事所打断。于是他径直向前，路上一株树也不放过，无论是施过魔法的还是未施过魔法的，都给以他的魔法之剑一击；而那金属中从太阳的另一面流淌而来的符文，比森林里所有的咒法都更为强盛。那些树干带着阴森之气的巨大橡树，在阿尔韦里克挥动那柄魔法之剑一闪而过之时，都颓然垂头，尽失其魔法。他的脚步快过那些笨拙的松树。不久他便在那片诡谲可怖的森林里留下了一条全然失去魔法的树的尾迹——那些树立在那里，如今连一丝浪漫或神秘的影子都不剩了。
 
 ===Original===
 And all of a sudden he came from the gloom of the wood to the emerald glory of the Elf King’s lawns. Again, we have hints of such things here. Imagine lawns of ours just emerging from night, flashing early lights from their dewdrops when all the stars have gone; bordered with flowers that just begin to appear, their gentle colours all coming back after night; untrodden by any feet except the tiniest and wildest; shut off from the wind and the world by trees in whose fronds is still darkness: picture these waiting for the birds to sing; there is almost a hint there sometimes of the glow of the lawns of Elfland; but then it passes so quickly that we can never be sure. More beautiful than aught our wonder guesses, more than our hearts have hoped, were the dewdrop lights and twilights in which these lawns glowed and shone. And we have another thing by which to hint of them, those seaweeds or sea-mosses that drape Mediterranean rocks and shine out of blue-green water for gazers from dizzy cliffs: more like sea-floors were these lawns than like any land of ours, for the air of Elfland is thus deep and blue.
 At the beauty of these lawns Alveric stood gazing as they shone through twilight and dew, surrounded by the mauve and ruddy glory of the massed flowers of Elfland, beside which our sunsets pale and our orchids droop; and beyond them lay like night the magical wood. And jutting from that wood, with glittering portals all open wide to the lawns, with windows more blue than our sky on summer’s nights; as though built of starlight; shone that palace that may be only told of in song.
 
 ===Chinese===
-蓦地，他从那森林的幽暗之中走了出来，来到精灵国王那些草坪的翡翠般的辉煌之中。再说一遍，我们在此世也有这类事物的暗示。试想我们人间的一片草坪刚刚从夜色中显现，群星俱已隐去，露珠上闪着清晨的光；边上正当初绽的花朵，它们柔和的颜色在夜后一点点地归来；除了最微小最野的那些足印之外，未被任何脚步踏过；被一些树隔绝于风与世界之外，那些树的枝叶之间尚存着黑暗：请想象这般景象正等着鸟儿来啼唱；那里面有时几乎有一点精灵国草坪那种辉光的暗示；但随即逝去得那样快，使我们永难确信。比我们所能猜想的一切更美，比我们心头所盼望的一切更多，那些露珠之光与暮色之光，正是这片草坪在其中熠熠生辉的光。我们还有另一桩可以借以暗示它们的事物：那些披挂在地中海礁石上的海草或海苔，从蓝绿色的水里向悬崖上头晕眩的凝望者闪出光来：这片草坪与其说像我们人世的任何一片陆地，不如说更像海底，因为精灵国的空气便是这样深邃，这样蓝。
+蓦地，他从那森林的幽暗之中走了出来，来到精灵国王那些草坪的翡翠般的辉煌之中。再说一遍，我们在此世也有这类事物的暗示。试想我们人间的一片草坪刚刚从夜色中显现，群星俱已隐去，露珠上闪着清晨的光；边上正当初绽的花朵，它们柔和的颜色在夜后一点点地归来；除了最微小最野的那些足印之外，未被任何脚步踏过；被一些树隔绝于风与世界之外，那些树的枝叶之间尚存着黑暗：请想象这般景象正等着鸟儿来啼唱；那里面有时几乎有一点精灵国草坪那种辉光的暗示；但随即逝去得那样快，使我们永难确信。比我们所能猜想的一切更美，比我们心头所盼望的一切更多，那些露珠之光与暮色之光，正是这片草坪在其中熠熠生辉的光。我们还有另一桩可以借以暗示它们的事物：那些披挂在地中海礁石上的海草或海苔，从蓝绿色的水里向高耸令人晕眩的悬崖上的凝望者闪出光来：这片草坪与其说像我们人世的任何一片陆地，不如说更像海底，因为精灵国的空气便是这样深邃，这样蓝。
 阿尔韦里克为这片草坪之美所摄，伫立凝望，看它们在暮色与露水之间熠熠生辉；四周是精灵国成簇花朵那锦葵色与火红色相间的辉煌，与之相比，我们人世的落日黯然失色，我们的兰花也低垂了头；而在它们的那一边，那片施过魔法的森林如夜色般横陈。从那森林中突兀而出，闪闪发光的大门一齐向草坪敞开，窗户比我们夏夜的星空更蓝；仿佛以星光筑就；那座只能在歌谣中被传唱的宫殿，便如此熠熠生辉。
 
 ===Original===
@@ -314,7 +314,7 @@ And Alveric gazed in her eyes all speechless and powerless still: it was indeed 
 正当阿尔韦里克手提其剑立于林缘，几乎屏住了呼吸，双目越过草坪凝望着精灵国最盛的辉煌之际；只从其中一道门里，单独走出了精灵国王的女儿。她耀眼地走到草坪之上，未曾看见阿尔韦里克。她的双足拂过露水与沉甸甸的空气，又轻轻地在翡翠般的草上按了一瞬，那草便弯下又挺起，一如我们的蓝铃花，当蓝色的蝴蝶落在上面又飞离之时，沿着白垩的丘陵无拘无束地游荡。
 她走过之际，他不曾呼吸，也不曾动弹；纵然那些松树仍在追他，他也不能动弹了——然而那些松树已留在森林之中，不敢触碰那些草坪。
 她戴着一顶王冠，仿佛是以巨大的淡色蓝宝石雕琢而成；她在那些草坪与花园之上闪耀，犹如一道黎明出乎意料地从漫长的夜里，来到某颗比我们更近太阳的行星之上。当她从阿尔韦里克身畔经过时，忽然回过头来；她的双目微微一奇地睁大了。她从未见过来自我们所知之原野的男人。
-而阿尔韦里克凝视着她的双眼，仍然一言不能发，一动不能动：那果然是莉拉泽尔（Lirazel）公主，带着她那一份美丽。继而他又看出，她的王冠并非蓝宝石所制，而是冰。
+而阿尔韦里克凝视着她的双眼，仍然一言不能发，一动不能动：那果然是莉拉泽尔公主，带着她那一份美丽。继而他又看出，她的王冠并非蓝宝石所制，而是冰。
 
 ===Original===
 “Who are you?” she said. And her voice had the music that, of earthly things, was most like ice in thousands of broken pieces rocked by a wind of spring upon lakes in some northern country.
@@ -326,7 +326,7 @@ And when he saw her sigh for the fields we know he told her somewhat of that lan
 「你是谁？」她说。她的声音里有一种乐音，在人世万物之中，最像北方某国湖泊之上、被一阵春风摇动的成千块碎冰所发之声。
 他便说：「我从那片被绘入地图、为人所知的原野上来。」
 于是她为那片原野叹息了片刻，因为她曾听说，那里的生命如何美丽地逝去，那里的原野上又如何总有年轻的一代代相继而生；她便想起了更迭的四季、孩童与年岁——这些都是精灵国的吟游诗人们在讲述人世时所曾歌咏过的。
-当他看见她为我们所知的原野而叹息，他便对她略略讲了一些他所从来的那片土地。她又进一步相问，不久他便给她讲起了他的家园与厄尔之谷（the Vale of Erl）的故事。她听得惊奇，又问了他许多；于是他便把他人世所知的一切都告诉了她，并不敢妄凭自己区区二十年里亲眼所见，便来讲述人世的故事，而是讲述那些关于兽与人之道的传说与寓言——那些是厄尔之民从漫长的岁月里抽引出来的，也是他们的老人在傍晚的炉火旁、当孩子们问起久远以前发生过什么之时所讲的。就这样，在那片草坪的边上——草坪那不可思议的辉煌由我们所从未见过的花朵镶成框，他们身后便是那片施过魔法的森林，那座只能在歌谣中传唱的宫殿在近处熠熠生辉——他们谈论起老翁老妪那朴素的智慧，讲起收获与玫瑰、五月花的绽放，讲起园中何时下种，野生的兽类又知道些什么；如何医病，如何播种，如何苫屋顶，以及那些风，在怎样的季节里，吹过我们所知的原野。
+当他看见她为我们所知的原野而叹息，他便对她略略讲了一些他所从来的那片土地。她又进一步相问，不久他便给她讲起了他的家园与厄尔之谷的故事。她听得惊奇，又问了他许多；于是他便把他人世所知的一切都告诉了她，并不敢妄凭自己区区二十年里亲眼所见，便来讲述人世的故事，而是讲述那些关于兽与人之道的传说与寓言——那些是厄尔之民从漫长的岁月里抽引出来的，也是他们的老人在傍晚的炉火旁、当孩子们问起久远以前发生过什么之时所讲的。就这样，在那片草坪的边上——草坪那不可思议的辉煌由我们所从未见过的花朵镶成框，他们身后便是那片施过魔法的森林，那座只能在歌谣中传唱的宫殿在近处熠熠生辉——他们谈论起老翁老妪那朴素的智慧，讲起收获与玫瑰、五月花的绽放，讲起园中何时下种，野生的兽类又知道些什么；如何医病，如何播种，如何苫屋顶，以及那些风，在怎样的季节里，吹过我们所知的原野。
 
 ===Original===
 And then there appeared those knights who guard that palace lest any should come through the enchanted wood. Four of them they came shining over the lawns in armour, their faces not to be seen. In all the enchanted centuries of their lives they had not dared to dream of the princess: they had never bared their faces when they knelt armed before her. Yet they had sworn an oath of dreadful words that no man else should ever speak with her, if one should come through the enchanted wood. With this oath now on their lips they marched towards Alveric.
@@ -342,7 +342,7 @@ As the first knight struck, Alveric parried, and stopped the blow, but there cam
 But as Alveric continued to parry the swift blows of the guard, that sword that was kin to the lightning grew weary of these defences, for it had in its essence speed and desperate journeys; and, lifting Alveric’s hand along with it, it swept blows at the elvish knights, and the armour of Elfland could not hold it out. Thick and curious blood began to pour through rifts in the armour, and soon of that glittering company two were fallen; and Alveric, encouraged by the zeal of his sword fought cheerily and soon overthrew another, so that only he and one of the guard remained, who seemed to have some stronger magic about him than had been given to his fallen comrades. And so it was, for when the Elf King had first enchanted the guard he had charmed this elvish soldier first of all, while all the wonder of his runes were new; and the soldier and his armour and his sword had something still of this early magic about them, more potent than any inspirations of wizardry that had come later from his master’s mind. Yet this knight, as Alveric soon was able to feel along his arm and his sword, had none of those three master runes of which the old witch had spoken when she made the sword on her hill; for these were preserved unuttered by the King of Elfland himself, with which to hedge his own presence. To have known of their existence she must have flown by broom to Elfland and spoken secretly alone with the King.
 
 ===Chinese===
-然而随着阿尔韦里克继续招架卫队那疾风般的劈砍，那柄与闪电同宗的剑渐渐厌倦了这些防御，因为它的本性里便是速度与孤注一掷的远行；于是它带动阿尔韦里克的手，一并向那些精灵骑士劈去，精灵国的盔甲竟抵挡不住。又浓又奇的血开始顺着盔甲的裂缝涌出，不久那一队闪闪发光的人中便倒下了两个；阿尔韦里克受他剑之锐气所鼓舞，斗得兴起，不多时又打翻了一个，于是场上只剩他与卫队中的一人相对，而此人似乎周身带着一股比他那几位倒下的同袍更强的魔法。事实也确乎如此，因为精灵国王当初为卫队施法之时，最先施法的便是这位精灵兵士，那时他全部符文的奇能尚是新的；所以这兵士、他的盔甲与他的剑，都还带着些许这种早期魔法的余韵，比日后从他主人心智中所生出的任何巫术灵感都更为强盛。然而这一位骑士——阿尔韦里克不久便顺着臂与剑感觉出来——并不具备那三道主符文（master-runes），就是那位老女巫在山上铸剑之时所说的那三道；因为这三道为精灵国王亲自秘而不宣，留作拱卫他自身圣容之用。她若要知晓这三道的存在，非得乘扫帚飞到精灵国，与国王单独密谈不可。
+然而随着阿尔韦里克继续招架卫队那疾风般的劈砍，那柄与闪电同宗的剑渐渐厌倦了这些防御，因为它的本性里便是速度与孤注一掷的远行；于是它带动阿尔韦里克的手，一并向那些精灵骑士劈去，精灵国的盔甲竟抵挡不住。又浓又奇的血开始顺着盔甲的裂缝涌出，不久那一队闪闪发光的人中便倒下了两个；阿尔韦里克受他剑之锐气所鼓舞，斗得兴起，不多时又打翻了一个，于是场上只剩他与卫队中的一人相对，而此人似乎周身带着一股比他那几位倒下的同袍更强的魔法。事实也确乎如此，因为精灵国王当初为卫队施法之时，最先施法的便是这位精灵兵士，那时他全部符文的奇能尚是新的；所以这兵士、他的盔甲与他的剑，都还带着些许这种早期魔法的余韵，比日后从他主人心智中所生出的任何巫术灵感都更为强盛。然而这一位骑士——阿尔韦里克不久便顺着臂与剑感觉出来——并不具备那三道主符文，就是那位老女巫在山上铸剑之时所说的那三道；因为这三道为精灵国王亲自秘而不宣，留作拱卫他自身圣容之用。她若要知晓这三道的存在，非得乘扫帚飞到精灵国，与国王单独密谈不可。
 
 ===Original===
 And the sword that had visited Earth from so far away smote like the falling of thunderbolts; and green sparks rose from the armour, and crimson as sword met sword; and thick elvish blood moved slowly, from wide slits, down the cuirass; and Lirazel gazed in awe and wonder and love; and the combatants edged away fighting into the forest; and branches fell on them hacked off by their fight; and the runes in Alveric’s far-travelled sword exulted, and roared at the elf-knight; until in the dark of the wood, amongst branches severed from disenchanted trees, with a blow like that of a thunderbolt riving an oak tree, Alveric slew him.
@@ -352,7 +352,7 @@ At that crash, and at that silence, Lirazel ran to his side.
 And she said: “To the fields you know.”
 
 ===Chinese===
-那柄自极远之地降临过人世的剑，劈下时如同雷石（thunderbolt）之落；绿色的火星从盔甲上腾起，剑与剑相交之时又有绯红之火；又浓的精灵之血从宽宽的裂缝里缓缓流下胸甲；莉拉泽尔怀着敬畏、惊奇与爱意凝望着；两个交锋之人一边厮杀一边挪进了森林；被他们的争斗斫断的树枝纷纷落在他们身上；阿尔韦里克那柄远行之剑中的符文欢腾起来，朝着那精灵骑士怒吼；直到森林的幽暗之中，在被剥夺了魔法的树所斫断的枝丫之间，阿尔韦里克以一记如雷石劈开橡树般的猛击，将他诛杀。
+那柄自极远之地降临过人世的剑，劈下时如同雷石之落；绿色的火星从盔甲上腾起，剑与剑相交之时又有绯红之火；又浓的精灵之血从宽宽的裂缝里缓缓流下胸甲；莉拉泽尔怀着敬畏、惊奇与爱意凝望着；两个交锋之人一边厮杀一边挪进了森林；被他们的争斗斫断的树枝纷纷落在他们身上；阿尔韦里克那柄远行之剑中的符文欢腾起来，朝着那精灵骑士怒吼；直到森林的幽暗之中，在被剥夺了魔法的树所斫断的枝丫之间，阿尔韦里克以一记如雷石劈开橡树般的猛击，将他诛杀。
 听见那一声巨响，又随之而来的那一片寂静，莉拉泽尔奔到了他的身侧。
 「快！」她说，「因为我父亲有三道符文……」她不敢把它们说出来。
 「往何处去？」阿尔韦里克说。
@@ -384,9 +384,9 @@ It was early morning and the sun was shining, giving soft colours to our fields,
 ===Chinese===
 阿尔韦里克不知疲倦，因他正值年少；她亦不知疲倦，因她本无年岁。他们向前飞奔，他握住她的手；精灵国王扬起了胡须，正当他开始吟诵一道唯可诵念一次的符文——此符文一出，我们原野上的一切都无从招架——他们已穿过了暮色的边境；那符文震动了、搅扰了那些莉拉泽尔再不涉足的国土。
 
-当莉拉泽尔凝望我们所知的原野——那原野之于她，便如当初之于我们一般陌生——其间的美令她满心欢喜。她看见干草堆便笑出声来，爱极了它们那古拙的模样。一只云雀正在歌唱，莉拉泽尔对它说话，云雀却似听不懂；她便转向我们原野上别的可爱之物，因为这一切于她都是崭新的，便把那云雀忘了。说来也奇，此时已不是风铃草的花期，因毛地黄尽数盛放，山楂花已经谢了，野玫瑰却正开着。阿尔韦里克始终不明白这是怎么回事。
+当莉拉泽尔凝望我们所知的原野——那原野之于她，便如当初之于我们一般陌生——其间的美令她满心欢喜。她看见干草堆便笑出声来，爱极了它们那古拙的模样。一只云雀正在歌唱，莉拉泽尔对它说话，云雀却似听不懂；她便转向我们原野上别的可爱之物，因为这一切于她都是崭新的，便把那云雀忘了。说来也奇，此时已不是蓝风信花的花期，因毛地黄尽数盛放，山楂花已经谢了，野玫瑰却正开着。阿尔韦里克始终不明白这是怎么回事。
 
-正是清晨，阳光照耀，将柔柔的色彩铺在我们原野之上；莉拉泽尔在这些原野间欢欣不已，那些寻常之物之能令她快乐，实多于人们所能相信人间日常景象中所含的。她是那样欣喜，那样欢畅，一声声惊呼与欢笑，以至于自此以后，在阿尔韦里克看来，金凤花里竟有他从未梦见的美丽，而大车之上也有他从未想到的意趣。每一刻，她都带着一声快乐的惊呼，发现一样大地的珍宝——那是他从未晓得竟如此美好的。随后，他望着她将一种比野玫瑰所带来的还要纤柔的美带到我们原野之间，这才看见：她那顶冰之王冠，已悄然融化不见了。
+正是清晨，阳光照耀，将柔柔的色彩铺在我们原野之上；莉拉泽尔在这些原野间欢欣不已，那些寻常之物之能令她快乐，实多于人们所能相信人间日常景象中所含的。她是那样欣喜，那样欢畅，一声声惊呼与欢笑，以至于自此以后，在阿尔韦里克看来，毛茛里竟有他从未梦见的美丽，而大车之上也有他从未想到的意趣。每一刻，她都带着一声快乐的惊呼，发现一样大地的珍宝——那是他从未晓得竟如此美好的。随后，他望着她将一种比野玫瑰所带来的还要纤柔的美带到我们原野之间，这才看见：她那顶冰之王冠，已悄然融化不见了。
 
 ===Original===
 And thus she came from the palace that may only be told of in song, over the fields of which I need not tell, for they were the familiar fields of Earth, that the ages change but little and only for a while, and came at evening with Alveric to his home.
@@ -414,7 +414,7 @@ Thence Alveric and Lirazel went to the holy place of the Freer. And when they fo
 
 沿山谷上传来铁匠打铁的声音，回响得迟了些。这位铁匠，正是当年那群人前往那间深红长厅觐见厄尔领主时的代言人。这些人这时都还在世；因为岁月纵然流过厄尔之谷，一如流过我们所知的一切原野，却是缓缓流过，不像在我们那些城市里一般。
 
-阿尔韦里克和莉拉泽尔由此前往教士（the Freer）的圣所。寻见教士之后，阿尔韦里克请他以基督圣礼（Christom rites）为他们行婚礼。教士一见莉拉泽尔的美在他那小小的圣所中、于诸般寻常之物间熠熠闪耀——他原曾用偶或在集市上买来的种种小玩意装饰他小屋的墙壁——便立刻害怕她并非凡人之族。待他问她从何处来、她欣然答以「精灵国」时，这位好心人便双手交握，恳恳切切地告诉她，那片国土上的一切生灵都居于拯救之外。可她只是微笑，因为她在精灵国时向来是闲闲的快乐，而此刻她心中只挂着阿尔韦里克一人。教士于是转身去翻他的书，看看该如何是好。
+阿尔韦里克和莉拉泽尔由此前往教士的圣所。寻见教士之后，阿尔韦里克请他以基督圣礼为他们行婚礼。教士一见莉拉泽尔的美在他那小小的圣所中、于诸般寻常之物间熠熠闪耀——他原曾用偶或在集市上买来的种种小玩意装饰他小屋的墙壁——便立刻害怕她并非凡人之族。待他问她从何处来、她欣然答以「精灵国」时，这位好心人便双手交握，恳恳切切地告诉她，那片国土上的一切生灵都居于拯救之外。可她只是微笑，因为她在精灵国时向来是闲闲的快乐，而此刻她心中只挂着阿尔韦里克一人。教士于是转身去翻他的书，看看该如何是好。
 
 ===Original===
 For a long while he read in silence but for his breathing, while Alveric and Lirazel stood before him. And at last he found in his book a form of service for the wedding of a mermaid that had forsaken the sea, though the good book told not of Elfland. And this he said would suffice, for that the mermaids dwelt equally with the elf-folk beyond thought of salvation. So he sent for his bell and such tapers as are necessary. Then, turning to Lirazel, he bade her forsake and forswear and solemnly to renounce all things pertaining to Elfland, reading slowly out of a book the words to be used on this wholesome occasion.
@@ -450,11 +450,11 @@ And Time that brought these evenings bore them away, moving over the Vale of Erl
 ===Chinese===
 在那些新婚的日子里，厄尔的人常常来到城堡，带着礼物与道贺；到了傍晚，他们便在自己家中谈论他们所盼的种种美事——这些美事，他们以为都将降临于厄尔之谷，皆因他们当初在那间长长的红房间里与老领主进言时，做下了那桩明智之举。
 
-那其中曾是他们首领的，是铁匠纳尔（Narl）；有古希克（Guhic），他原是厄尔附近一片苜蓿高坡上的农夫，是与妻子说过话之后最先想到此事的人；有尼希克（Nehic），是个赶马的人；还有四个卖牛肉的；有奥斯（Oth），是个猎鹿的；还有扶犁的好手弗莱尔（Vlel）：这些人，再加上另外三个，曾一同去见厄尔领主，提出了那个请求，遂使阿尔韦里克踏上了他的漂泊之旅。如今他们便谈论起由此将要生出的一切好处。他们都巴不得厄尔之谷能为人所知，一如他们所觉得它所应得的那般。他们翻过史书，读过专论牧场的书，却很少寻见他们所爱的这片山谷被提及半句。于是一天古希克说道：「将来让我们所有的人都受一位通魔法的领主来统治吧，他必使这山谷之名传扬四海，再无人不曾听见厄尔之名。」
+那其中曾是他们首领的，是铁匠纳尔；有古希克，他原是厄尔附近一片苜蓿高坡上的农夫，是与妻子说过话之后最先想到此事的人；有尼希克，是个赶马的人；还有四个卖牛肉的；有奥斯，是个猎鹿的；还有扶犁的好手弗莱尔：这些人，再加上另外三个，曾一同去见厄尔领主，提出了那个请求，遂使阿尔韦里克踏上了他的漂泊之旅。如今他们便谈论起由此将要生出的一切好处。他们都巴不得厄尔之谷能为人所知，一如他们所觉得它所应得的那般。他们翻过史书，读过专论牧场的书，却很少寻见他们所爱的这片山谷被提及半句。于是一天古希克说道：「将来让我们所有的人都受一位通魔法的领主来统治吧，他必使这山谷之名传扬四海，再无人不曾听见厄尔之名。」
 
 众人都欢喜起来，便组成了一届议会；议会一行十二人，去了厄尔领主那里。其事即如我所述。
 
-于是如今他们一边饮着蜂蜜酒，一边谈论厄尔的未来、它在众山谷之间所应有的位置、以及它在世上所应有的声誉。他们常在纳尔那宽大的铁匠铺里相聚谈论，纳尔会从内室取出蜂蜜酒来给他们，斯瑞尔（Threl）则从林中的活计里迟迟归来。那酒是苜蓿蜜所酿，醇厚而甘甜；当他们在那暖屋里坐上一会儿，谈着山谷与高地上的日常琐事，便将心思转向未来，如同隔着一层金色的薄雾望见厄尔的荣光。这一个称赞牛肉，那一个称赞马匹，又一个称赞那肥沃的土壤，众人皆盼着有朝一日他邦之土也能知晓厄尔之谷在众山谷之中所握有的那般无人能及的卓绝。
+于是如今他们一边饮着蜂蜜酒，一边谈论厄尔的未来、它在众山谷之间所应有的位置、以及它在世上所应有的声誉。他们常在纳尔那宽大的铁匠铺里相聚谈论，纳尔会从内室取出蜂蜜酒来给他们，斯瑞尔则从林中的活计里迟迟归来。那酒是苜蓿蜜所酿，醇厚而甘甜；当他们在那暖屋里坐上一会儿，谈着山谷与高地上的日常琐事，便将心思转向未来，如同隔着一层金色的薄雾望见厄尔的荣光。这一个称赞牛肉，那一个称赞马匹，又一个称赞那肥沃的土壤，众人皆盼着有朝一日他邦之土也能知晓厄尔之谷在众山谷之中所握有的那般无人能及的卓绝。
 
 而带来这些黄昏的光阴，又将它们一一带走，时光这般掠过厄尔之谷，如同掠过我们所知的一切原野，于是又是春天，又是蓝风信花开的时节。一日，正值野白头翁花盛开之时，有人报说阿尔韦里克与莉拉泽尔生了一个儿子。
 
@@ -532,9 +532,9 @@ So the old witch moved about the nursery with her black stick, guarding the chil
 
 这看护婴孩的老女巫，将他抚育得如此周到、宽慰得如此妥帖，以致他在整个襁褓之年从未哭过一次。因为她有一道咒可使清晨明朗，一道咒可使白昼欢快，一道咒可使咳嗽平息，还有一道咒可使育婴室又暖又适意、又带着几分诡异——那咒一念，火便从她施过法的木柴中腾地跃起，把火旁诸物的大片影子又暗又欢地在半空天花板上颤动起来。
 
-这孩子便由莉拉泽尔与女巫一同照看，一如那些母亲纯是凡人的孩子所受的照看；只是他还懂得曲调和符文（runes），那是我们所知原野上的其他孩子听不见的。
+这孩子便由莉拉泽尔与女巫一同照看，一如那些母亲纯是凡人的孩子所受的照看；只是他还懂得曲调和符文，那是我们所知原野上的其他孩子听不见的。
 
-老女巫便拿着她的黑手杖在育婴室里走来走去，用她的符文守护这孩子。刮风的夜里若有穿堂风从某道缝隙尖啸而入，她便有一咒可使它平息；又有一咒可咒那水壶所唱的歌，直咒得那旋律带来一些藏于雾中的远地之奇闻，于是这孩子渐渐知晓了一些他双目从未见过的远方山谷的奥秘。到了傍晚，她便举起她那乌木杖，立在火前众影之间，将它们一一施法，使它们为他起舞。那些影子化作种种或善或恶的形状，跳着取悦这婴孩；于是他所知晓的，便不止于充盈大地的种种事物——猪、树、骆驼、鳄鱼、狼和鸭子，善犬和温顺的母牛；他亦知晓了人所畏惧的那些更幽暗之物，以及人所盼望、所揣测的种种。借由那些黄昏，所发生之事与所存在之生灵，一一越过了育婴室的四壁，他便与我们原野上的事物熟稔起来。而在暖和的午后，女巫会抱着他穿过村子，所有的狗都朝她那诡异的身影狂吠，却不敢靠得太近，因为她身后跟着一个小听差，手持那乌木杖。狗是无所不知的，它们知道一个人能把石头扔多远，知道他会不会打它们，知道他敢不敢打——它们也知道这绝非一根寻常的棍子。于是它们远远地躲开那听差手中那根古怪的黑杖，低声嗥着，村人们便出来看。众人看见这位小少爷竟有这样一位通魔法的乳母，无不欢喜，「因为这就是，」他们说，「女巫齐龙德尔泽尔（Ziroonderel）」，他们断言她必将在真正的巫术之理中将他抚养成人，又说他当道之时必有魔法令他们整个山谷名扬四海。于是他们把狗打得缩进了屋里，可那些狗仍旧固执地怀着它们的疑心。因此当男人们去了纳尔的铁匠铺，他们的房子在月光下静悄悄，纳尔的窗里透出红光，蜂蜜酒传了一圈又一圈，他们谈论着厄尔的未来，一个又一个声音加入那即将来临的荣光的故事里——这时，狗便踩着轻柔的脚爪出来，到那条沙土街上哀嚎。
+老女巫便拿着她的黑手杖在育婴室里走来走去，用她的符文守护这孩子。刮风的夜里若有穿堂风从某道缝隙尖啸而入，她便有一咒可使它平息；又有一咒可咒那水壶所唱的歌，直咒得那旋律带来一些藏于雾中的远地之奇闻，于是这孩子渐渐知晓了一些他双目从未见过的远方山谷的奥秘。到了傍晚，她便举起她那乌木杖，立在火前众影之间，将它们一一施法，使它们为他起舞。那些影子化作种种或善或恶的形状，跳着取悦这婴孩；于是他所知晓的，便不止于充盈大地的种种事物——猪、树、骆驼、鳄鱼、狼和鸭子，善犬和温顺的母牛；他亦知晓了人所畏惧的那些更幽暗之物，以及人所盼望、所揣测的种种。借由那些黄昏，所发生之事与所存在之生灵，一一越过了育婴室的四壁，他便与我们原野上的事物熟稔起来。而在暖和的午后，女巫会抱着他穿过村子，所有的狗都朝她那诡异的身影狂吠，却不敢靠得太近，因为她身后跟着一个小听差，手持那乌木杖。狗是无所不知的，它们知道一个人能把石头扔多远，知道他会不会打它们，知道他敢不敢打——它们也知道这绝非一根寻常的棍子。于是它们远远地躲开那听差手中那根古怪的黑杖，低声嗥着，村人们便出来看。众人看见这位小少爷竟有这样一位通魔法的乳母，无不欢喜，「因为这就是，」他们说，「女巫齐龙德尔泽尔」，他们断言她必将在真正的巫术之理中将他抚养成人，又说他当道之时必有魔法令他们整个山谷名扬四海。于是他们把狗打得缩进了屋里，可那些狗仍旧固执地怀着它们的疑心。因此当男人们去了纳尔的铁匠铺，他们的房子在月光下静悄悄，纳尔的窗里透出红光，蜂蜜酒传了一圈又一圈，他们谈论着厄尔的未来，一个又一个声音加入那即将来临的荣光的故事里——这时，狗便踩着轻柔的脚爪出来，到那条沙土街上哀嚎。
 
 ===Original===
 And to the high sunny nursery Lirazel would come, bringing a brightness that the learned witch had not in all her spells, and would sing to her boy those songs that none can sing to us here, for they were learned the other side of the frontier of twilight and were made by singers all unvexed by Time. And for all the marvel that there was in those songs, whose origin was so far from the fields we know, and in times remote from those that historians use; and though men wondered at the strangeness of them when from open casements through the summer days they drifted over Erl; yet none wondered even at those as she wondered at the earthly ways of her child and all the little human things that he did more and more as he grew. For all human ways were strange to her. And yet she loved him more than her father’s realm, or the glittering centuries of her ageless youth, or the palace that may be told of only in song.
@@ -586,7 +586,7 @@ He came clanging to the ivory doors that shut the tower below, and through them 
 I have said that no time passed at all in Elfland. Yet the happening of events is in itself a manifestation of time, and no event can occur unless time pass. Now it is thus with time in Elfland: in the eternal beauty that dreams in that honied air nothing stirs or fades or dies, nothing seeks its happiness in movement or change or a new thing, but has its ecstasy in the perpetual contemplation of all the beauty that has ever been, and which always glows over those enchanted lawns as intense as when first created by incantation or song. Yet if the energies of the wizard’s mind arose to meet a new thing, then that power that had laid its calm upon Elfland and held back time troubled the calm awhile, and time for awhile shook Elfland. Cast anything into a deep pool from a land strange to it, where some great fish dreams, and green weeds dream, and heavy colours dream, and light sleeps; the great fish stirs, the colours shift and change, the green weeds tremble, the light wakes, a myriad things know slow movement and change; and soon the whole pool is still again. It was the same when Alveric passed through the border of twilight and right through the enchanted wood, and the King was troubled and moved, and all Elfland trembled.
 
 ===Chinese===
-我曾说精灵国之中根本无所谓时光流逝。然而事件之发生本身即是时间的一种显现，除非时间流逝，否则无一事可以发生。精灵国中的时间原是如此：在那馥郁如蜜的空气里梦幻着的那种永恒的美之中，无一物移动、凋零或死去，无一物于运动、变化或新奇之物中寻求其幸福，却只在永恒凝望一切曾经存在之美中获得其狂喜——那种美永远辉耀于那些施过魔法的草坪之上，一如最初由咒语或歌谣所创造之时那般浓烈。然而若巫者之心的精力奋起以迎一新事，那么那曾将其宁静加诸精灵国、阻住时间之力便会搅扰那宁静片刻，时间便也片刻之间震动了精灵国。从一片与之全然陌生的土地上向一口深潭里投下任何一物——那深潭之中有大鱼在梦，有碧绿的水草在梦，有浓重的色彩在梦，有光在酣睡；大鱼便动了起来，色彩移动变幻，碧绿的水草颤抖，光醒了过来，无数事物缓缓地知觉了运动与变化；不久整潭之水又归于寂静。当阿尔韦里克（Alveric）穿过暮色的边境、径直穿过那片施过魔法的森林之时，情形便是如此，于是精灵国王为之烦扰、为之动摇，整片精灵国都战栗了。
+我曾说精灵国之中根本无所谓时光流逝。然而事件之发生本身即是时间的一种显现，除非时间流逝，否则无一事可以发生。精灵国中的时间原是如此：在那馥郁如蜜的空气里梦幻着的那种永恒的美之中，无一物移动、凋零或死去，无一物于运动、变化或新奇之物中寻求其幸福，却只在永恒凝望一切曾经存在之美中获得其狂喜——那种美永远辉耀于那些施过魔法的草坪之上，一如最初由咒语或歌谣所创造之时那般浓烈。然而若巫者之心的精力奋起以迎一新事，那么那曾将其宁静加诸精灵国、阻住时间之力便会搅扰那宁静片刻，时间便也片刻之间震动了精灵国。从一片与之全然陌生的土地上向一口深潭里投下任何一物——那深潭之中有大鱼在梦，有碧绿的水草在梦，有浓重的色彩在梦，有光在酣睡；大鱼便动了起来，色彩移动变幻，碧绿的水草颤抖，光醒了过来，无数事物缓缓地知觉了运动与变化；不久整潭之水又归于寂静。当阿尔韦里克穿过暮色的边境、径直穿过那片施过魔法的森林之时，情形便是如此，于是精灵国王为之烦扰、为之动摇，整片精灵国都战栗了。
 
 ===Original===
 When the King saw that no guard came he looked into the wood which he knew to be troubled, through the deep mass of the trees, that were quivering yet with the coming of Alveric; he looked through the deeps of the wood and the silver walls of his palace, for he looked by enchantment, and there he saw the four knights of his guard lying stricken upon the ground with their thick elvish blood hanging out through slits in their armour. And he thought of the early magic whereby he had made the eldest, with a rune all newly inspired, before he had conquered Time. He passed out through the splendour and glow of one of his flashing portals, and over a gleaming lawn and came to the fallen guard, and saw the trees still troubled.
@@ -618,9 +618,9 @@ He went back then to his palace, while he sent the last of his guard to fetch hi
 Dark brown of skin and two or three feet high the trolls are a gnomish tribe that inhabit Elfland. And soon there was a scamper in the throne-room that may only be told of in song, and a troll lit by the throne on its two bare feet and stood before its king. The King gave it the parchment with the rune written thereon, saying: “Scamper hence, and pass over the end of the Land, until you come to the fields that none know here; and find the Princess Lirazel who is gone to the haunts of men, and give her this rune and she shall read it and all shall be well.”
 
 ===Chinese===
-他于是回到他的宫殿，同时派遣他最后的一名卫兵去替他抓一只巨怪（troll）。
+他于是回到他的宫殿，同时派遣他最后的一名卫兵去替他抓一只巨怪。
 
-巨怪是居于精灵国的一支地精之族，皮肤深褐，身高不过两三尺。不久觐见之殿里便响起一阵窸窸窣窣的蹦跳之声——那情景惟有歌谣方能述说——一只巨怪以其两只赤裸的脚落在了宝座旁，立在其国王之前。国王将那写着符文的羊皮纸交给它，说道：「由此蹦跳而去，越过此地的尽头，直走到这里无人知晓的那些原野之上；寻着已经去到人类所居之处的莉拉泽尔（Lirazel）公主，将这道符文交给她，她读罢便一切都会好的。」
+巨怪是居于精灵国的一支地精之族，皮肤深褐，身高不过两三尺。不久觐见之殿里便响起一阵窸窸窣窣的蹦跳之声——那情景惟有歌谣方能述说——一只巨怪以其两只赤裸的脚落在了宝座旁，立在其国王之前。国王将那写着符文的羊皮纸交给它，说道：「由此蹦跳而去，越过此地的尽头，直走到这里无人知晓的那些原野之上；寻着已经去到人类所居之处的莉拉泽尔公主，将这道符文交给她，她读罢便一切都会好的。」
 
 ===Original===
 And the troll scampered thence.
@@ -644,7 +644,7 @@ When the troll came to the frontier of twilight he skipped nimbly through; yet h
 In our fields it was now May, and the buttercups stretched away before the troll, a world of yellow mingled with the brown of the budding grasses. When he saw so many buttercups shining there the wealth of Earth astonished him. And soon he was moving through them, yellowing his shins as he went.
 
 ===Chinese===
-在我们的田野里，此时正是五月，毛茛（buttercups）在巨怪眼前铺展开去，一片金黄之界，与那正抽芽的青草之棕色相交织。当他看见那么多毛茛在那里闪烁，人世间的富庶令他惊叹。不多时他便穿行其中，一路走去，把小腿都染成了黄色。
+在我们的田野里，此时正是五月，毛茛在巨怪眼前铺展开去，一片金黄之界，与那正抽芽的青草之棕色相交织。当他看见那么多毛茛在那里闪烁，人世间的富庶令他惊叹。不多时他便穿行其中，一路走去，把小腿都染成了黄色。
 
 ===Original===
 He had not gone far from Elfland when he met with a hare, who was lying in a comfortable arrangement of grass, in which he had intended to pass the time till he should have things to see to.
@@ -654,7 +654,7 @@ When the troll saw the hare he skipped nearer, and lay down before it in the but
 "Thing of these fields," repeated the troll, "where are the haunts of men?"
 
 ===Chinese===
-他离精灵国未远，便遇见了一只野兔（hare），那野兔正舒舒服服地卧在一片安排妥帖的草里，本打算在那里消磨时日，以待有该操办之事。
+他离精灵国未远，便遇见了一只野兔，那野兔正舒舒服服地卧在一片安排妥帖的草里，本打算在那里消磨时日，以待有该操办之事。
 
 巨怪看见野兔，便跳近前去，在毛茛丛中伏于它面前，向它打听通往人居的路。野兔却只管继续思索。
 
@@ -720,9 +720,9 @@ He had come back lately to those dewy fields from slinking by night along the bo
 "Are the haunts of men near here?" said the troll.
 
 ===Chinese===
-「好啊，无人之犬（Noman's Dog）。」巨怪说。原来精灵国中人是认得狐狸的，因常看见他影影绰绰地沿着他们的边境行走；这便是他们给他取的名字。
+「好啊，无人之犬。」巨怪说。原来精灵国中人是认得狐狸的，因常看见他影影绰绰地沿着他们的边境行走；这便是他们给他取的名字。
 
-「好啊，边境那边的东西（Thing-over-the-Border）。」狐狸终于答道。原来他懂得巨怪语（troll-talk）。
+「好啊，边境那边的东西。」狐狸终于答道。原来他懂得巨怪语。
 
 「人居离此近吗？」巨怪说。
 
@@ -762,7 +762,7 @@ The fox showed no respect or fear at the mention of that dread name, but slightl
 ===Chinese===
 狐狸听见那个可畏之名，面上全无敬意或惧色，只是微微动了动头与眼，以掩饰心中所感的敬畏。
 
-「若是一道口信，」他说，「他们的居处便在那边。」他用那又长又尖的鼻子朝厄尔（Erl）一指。
+「若是一道口信，」他说，「他们的居处便在那边。」他用那又长又尖的鼻子朝厄尔一指。
 
 「我到了那边，怎么知晓呢？」巨怪说。
 
@@ -808,7 +808,7 @@ He was not speaking troll-talk now, but the language of Elfland, that grander to
 ===Chinese===
 「你好。」那孩子说。
 
-「你好，人之子（Child of Men）。」巨怪说。
+「你好，人之子。」巨怪说。
 
 他此刻说的不是巨怪语，而是精灵国之语——那种更为宏大的语言，是他先前站在国王面前时所不得不说的话：因为他懂得精灵国之语，尽管这种语言从不在巨怪家中使用，巨怪们更喜欢他们的巨怪语。那时这种语言也为人所使用，因为彼时语言尚少，精灵与厄尔之民所用的是同一种。
 
@@ -856,7 +856,7 @@ The child thought for awhile. Other children had gone, and the elves always sent
 "Mother made a jam roll this morning," said the child. And she walked on gravely home. Had it not been for that chance jam roll she had gone to Elfland.
 
 ===Chinese===
-那孩子想了一会儿。别的孩子也曾去过，精灵们总会在他们原处换上一个调包儿（changeling），于是谁也不怎么觉得缺了谁，谁也不真正知晓。她想了一会儿精灵国的奇惑与野趣，又想起了自己的家。
+那孩子想了一会儿。别的孩子也曾去过，精灵们总会在他们原处换上一个调包儿，于是谁也不怎么觉得缺了谁，谁也不真正知晓。她想了一会儿精灵国的奇惑与野趣，又想起了自己的家。
 
 「呃——不想。」孩子说。
 
@@ -870,9 +870,9 @@ The child thought for awhile. Other children had gone, and the elves always sent
 Then he thought of his duty again, the roll of parchment and the Elf King's rune for his daughter. He had carried the parchment in his left hand when he ran, in his mouth when he somersaulted over the buttercups. Was the Princess here he thought? Or were there other haunts of men? As evening drew in he crept nearer and nearer the homes, to hear without being seen.
 
 ===Chinese===
-「果酱！」巨怪轻蔑地说，想起了精灵国的幽潭（tarns），那平铺在肃穆水面上的巨大莲叶，那高耸入精灵之光、矗立于碧绿深潭之上的硕大蓝莲：这孩子竟为了果酱将它们抛弃！
+「果酱！」巨怪轻蔑地说，想起了精灵国的幽潭，那平铺在肃穆水面上的巨大莲叶，那高耸入精灵之光、矗立于碧绿深潭之上的硕大蓝莲：这孩子竟为了果酱将它们抛弃！
 
-于是他又想起了自己的使命，那卷羊皮纸（parchment），以及精灵国王给他女儿的符文（rune）。他奔跑时把那羊皮纸攥在左手里，在毛茛上翻跟头时便衔在嘴里。公主莫非就在此处？他心想。抑或此外还有别的人居？暮色渐合之际，他一步一步地潜近那些人家，只为听个究竟，却不被人瞧见。
+于是他又想起了自己的使命，那卷羊皮纸，以及精灵国王给他女儿的符文。他奔跑时把那羊皮纸攥在左手里，在毛茛上翻跟头时便衔在嘴里。公主莫非就在此处？他心想。抑或此外还有别的人居？暮色渐合之际，他一步一步地潜近那些人家，只为听个究竟，却不被人瞧见。
 
 ## VIII The Arrival of the Rune / 八 符文的降临
 
@@ -886,13 +886,13 @@ And now the boy was waiting for his breakfast; and there was a spell across the 
 Suddenly over the threshold and over the spell the troll jumped somersaulting through the air and came down sitting. The crude wooden nursery-clock hanging over the fire stopped its loud tick as he came; for he bore with him a little charm against time, with strange grass round one of his fingers, that he might not be withered away in the fields we know. For well the Elf King knew the flight of our hours: four years had swept over these fields of ours while he had boomed down his brazen steps and sent for his troll and given him that spell to bind round one of his fingers.
 
 ===Chinese===
-五月里一个阳光明媚的早晨，厄尔城堡育婴室的炉火旁，女巫齐龙德尔泽尔（Ziroonderel）坐着，给那婴孩煮一餐饭。那男孩如今已三岁，莉拉泽尔却仍不曾为他取名；因为她唯恐地上或空中的某个善妒的精灵听见那名字，若被听见，她不敢说她那时将会畏惧何事。而阿尔韦里克说过，他必须有个名字。
+五月里一个阳光明媚的早晨，厄尔城堡育婴室的炉火旁，女巫齐龙德尔泽尔坐着，给那婴孩煮一餐饭。那男孩如今已三岁，莉拉泽尔却仍不曾为他取名；因为她唯恐地上或空中的某个善妒的精灵听见那名字，若被听见，她不敢说她那时将会畏惧何事。而阿尔韦里克说过，他必须有个名字。
 
 这男孩会使一只铁环滚滚向前；因为女巫曾在一个薄雾弥漫的夜里登上她的山丘，为他带回一圈她在月升之时以法术取得的光晕，将它锤成一只环，又用雷石之铁为他打了一根小棒，好让他敲着那环往前跑。
 
 此刻那男孩正等着他的早饭；门槛上有一道咒语护着育婴室的安逸，是齐龙德尔泽尔挥了一下她的乌木杖留在那里的，它将老鼠和狗都挡在外头，蝙蝠也飞不过去，连那警醒的育婴室之猫也被它留在了家中：铁匠所打的任何锁，都不比它更牢固。
 
-忽然之间，那巨怪凌空翻着筋斗越过门槛、越过那道咒语，一屁股坐落下来。壁炉上方那只粗陋的木制育婴室钟，在他进来时止住了它那响亮的滴答；因为他随身带着一道抵御时间的小小护符，一根指头上缠着奇异的草，以免在咱们所知的原野上枯萎衰老。因为精灵国王深谙我们时辰的飞逝：四年的光阴已扫过我们这片原野，而他在那期间步下他那铜阶，脚步声轰鸣，召来他的巨怪，将那道咒语赐下，缠在他一根指头上。
+忽然之间，那巨怪凌空翻着筋斗越过门槛、越过那道咒语，一屁股坐落下来。壁炉上方那只粗陋的木制育婴室钟，在他进来时止住了它那响亮的滴答；因为他随身带着一道抵御时间的小小护符，一根指头上缠着奇异的草，以免在我们所知的原野上枯萎衰老。因为精灵国王深谙我们时辰的飞逝：四年的光阴已扫过我们这片原野，而他在那期间步下他那铜阶，脚步声轰鸣，召来他的巨怪，将那道咒语赐下，缠在他一根指头上。
 
 ===Original===
 "What's this?" said Ziroonderel.
@@ -904,7 +904,7 @@ That troll knew well when to be impudent, but looking in the witch's eyes saw so
 ===Chinese===
 「这是什么？」齐龙德尔泽尔说。
 
-那巨怪深知何时可以放肆，可一望进女巫的眼睛，却瞧见了某种令他心惊之物；他也确有理由惊心，因为那双眼睛曾与精灵国王本人的眼睛对望过。于是他打出了——如我们在这片原野上所言——他手中最好的一张牌，答道：「精灵国王（the King of Elfland）的口信。」
+那巨怪深知何时可以放肆，可一望进女巫的眼睛，却瞧见了某种令他心惊之物；他也确有理由惊心，因为那双眼睛曾与精灵国王本人的眼睛对望过。于是他打出了——如我们在这片原野上所言——他手中最好的一张牌，答道：「精灵国王的口信。」
 
 「当真？」老女巫说。「是啊，是啊，」她又压低了声音自语，「那是给我家夫人的。是啊，那是一定会来的。」
 
@@ -916,11 +916,11 @@ The troll sat still on the floor fingering the roll of parchment inside of which
 And the witch pointed the way to the princess's tower; for she knew that there were no means nor power she had by which to hinder a rune from the King of Elfland. And as the troll turned to go Lirazel entered the room. He bowed all low before this great lady of Elfland and, with all his impudence in a moment lost, kneeled on one knee before the blaze of her beauty and presented the Elf King's rune. The boy was shouting to his mother to demand more leaps from the troll, as she took the scroll in her hand; the cat with her back to a box was watching alertly; Ziroonderel was all silent.
 
 ===Chinese===
-那巨怪静静坐在地上，手指摩挲着一卷羊皮纸（parchment），里面写着精灵国王的符文（rune）。其后，那婴孩一边等着早饭，一边从小床的一端望见了那巨怪，便问他是谁、从哪里来、又能做什么。当那婴孩问起他能做什么时，巨怪便跳起来，像灯照天花板上的一只蛾子似的在屋里蹦来蹦去。他纵跳如飞，从地板跃上架子，又跳下来，再跃上去；婴孩拍着手，那猫气得不行；女巫举起她的乌木杖，作了一道禁跃的咒，却束缚不住那巨怪。他连蹦带跳，左纵右跃，那猫把猫族语言中所有的诅咒都嘶嘶地骂了出来；齐龙德尔泽尔恼怒，不仅因为她的法术被挫败，更因为她以人皆有的惊慌忧心起她的杯盘碗碟来；那婴孩却一路嚷着要他再多跳些。猛然间，巨怪想起了他的差使，想起了他随身所携的那可畏的羊皮纸。
+那巨怪静静坐在地上，手指摩挲着一卷羊皮纸，里面写着精灵国王的符文。其后，那婴孩一边等着早饭，一边从小床的一端望见了那巨怪，便问他是谁、从哪里来、又能做什么。当那婴孩问起他能做什么时，巨怪便跳起来，像灯照天花板上的一只蛾子似的在屋里蹦来蹦去。他纵跳如飞，从地板跃上架子，又跳下来，再跃上去；婴孩拍着手，那猫气得不行；女巫举起她的乌木杖，作了一道禁跃的咒，却束缚不住那巨怪。他连蹦带跳，左纵右跃，那猫把猫族语言中所有的诅咒都嘶嘶地骂了出来；齐龙德尔泽尔恼怒，不仅因为她的法术被挫败，更因为她以人皆有的惊慌忧心起她的杯盘碗碟来；那婴孩却一路嚷着要他再多跳些。猛然间，巨怪想起了他的差使，想起了他随身所携的那可畏的羊皮纸。
 
-「莉拉泽尔公主（the Princess Lirazel）在何处？」他对女巫说。
+「莉拉泽尔公主在何处？」他对女巫说。
 
-女巫便指了去公主塔楼的路；因为她知道，自己并无任何法子或力量，能阻拦一道来自精灵国王的符文。巨怪正转身欲去，莉拉泽尔进了屋。他在厄尔这位贵妇人面前深深地鞠躬，那副放肆之态顷刻间消散无踪，单膝跪在她那耀眼的美丽之前，呈上精灵国王的符文。那男孩正向他母亲嚷着，要她叫巨怪再多跳几遭，她已把那卷轴接在了手中；那猫背抵着一只箱子，警醒地盯着；齐龙德尔泽尔默然无声。
+女巫便指了去公主塔楼的路；因为她知道，自己并无任何法子或力量，能阻拦一道来自精灵国王的符文。巨怪正转身欲去，莉拉泽尔进了屋。他在精灵国这位贵妇人面前深深地鞠躬，那副放肆之态顷刻间消散无踪，单膝跪在她那耀眼的美丽之前，呈上精灵国王的符文。那男孩正向他母亲嚷着，要她叫巨怪再多跳几遭，她已把那卷轴接在了手中；那猫背抵着一只箱子，警醒地盯着；齐龙德尔泽尔默然无声。
 
 ===Original===
 And then the troll thought of the weed-green tarns of Elfland in the woods that the trolls knew; he thought of the wonder of the unwithering flowers that time has never touched; the deep, deep colour and the perpetual calm: his errand was over and he was weary of Earth.
@@ -948,9 +948,9 @@ She went instead to her tower and looked at the casket, shining there in the low
 How if she might not worship them could she give them their due, could she thank them for their beauty, could she praise their joyful calm? And then she thought of her baby: then she saw Orion: then she defied all jealous spirits of air, and, looking toward Orion, whom she must never worship, she offered her baby's days to that belted hunter, naming her baby after those splendid stars.
 
 ===Chinese===
-她反而去了自己的塔楼，望着那匣子，在低低的、将尽的天光里它熠熠生辉；她转过身去，又不时回望；此时光亮沉到原野之下，暮色（the gloaming）降临，一切都幽幽地暗了下去。她于是坐在那扇朝东开向群山的窗前，在群山那渐渐暗去的轮廓上方，凝望着群星。她望得那样久，竟看见它们改换了位置。自从她来到我们这片原野，在所见的一切事物之中，最令她惊叹的便是这满天星斗，胜过其余一切。她爱它们温柔的美；然而她怅然凝望它们时心中又是悲伤，因为阿尔韦里克说过，她断不可敬拜它们。
+她反而去了自己的塔楼，望着那匣子，在低低的、将尽的天光里它熠熠生辉；她转过身去，又不时回望；此时光亮沉到原野之下，暮色降临，一切都幽幽地暗了下去。她于是坐在那扇朝东开向群山的窗前，在群山那渐渐暗去的轮廓上方，凝望着群星。她望得那样久，竟看见它们改换了位置。自从她来到我们这片原野，在所见的一切事物之中，最令她惊叹的便是这满天星斗，胜过其余一切。她爱它们温柔的美；然而她怅然凝望它们时心中又是悲伤，因为阿尔韦里克说过，她断不可敬拜它们。
 
-她既不可敬拜它们，又怎能对它们尽其应得之分，怎能感谢它们的美，怎能称颂它们那欣然的宁静？于是她想起了她的婴孩：于是她看见了奥利安（Orion）：于是她向空中一切善妒的精灵公然挑衅，望着那她永不可敬拜的奥利安，将她婴孩的岁月献与那位腰悬猎带之猎手，以那一片灿烂星辰之名，为她的婴孩命名。
+她既不可敬拜它们，又怎能对它们尽其应得之分，怎能感谢它们的美，怎能称颂它们那欣然的宁静？于是她想起了她的婴孩：于是她看见了奥利安：于是她向空中一切善妒的精灵公然挑衅，望着那她永不可敬拜的奥利安，将她婴孩的岁月献与那位腰悬猎带之猎手，以那一片灿烂星辰之名，为她的婴孩命名。
 
 ===Original===
 And when Alveric came to the tower she told him of her wish, and he was willing the boy should be named Orion, for all in that valley set much store by hunting. And the hope came back to Alveric, which he would not put away, that being reasonable at last in this, she would now be reasonable in all other things, and be guided by custom, and do what others did, and forsake wild whims and fancies that came over the border from Elfland. And he asked her to worship the holy things of the Freer. For never had she given any of these things their due, and knew not which was the holier, his candlestick or his bell, and never would learn for ought that Alveric told her.
@@ -960,7 +960,7 @@ And now she answered him pleasantly and her husband thought all was well, but he
 All that night the casket was locked on the rune of the King of Elfland.
 
 ===Chinese===
-当阿尔韦里克来到塔楼，她将她的心愿告诉了他，他乐于让这男孩以奥利安为名，因为在那山谷之中，人人都极看重狩猎。阿尔韦里克心中又升起了那点他怎么也抛不去的希望：既在这一件事上她终于肯讲理了，那么往后在一切事上她也会讲理，会循着旧俗，会做旁人所做之事，抛弃那些从精灵国越过边境而来的狂想与怪念。他又请她敬拜教士（the Freer）的圣物。因为她从不曾给予这些事物应得的礼敬，也分不清是教士的烛台更圣洁，还是他的钟更圣洁，无论阿尔韦里克如何对她讲，她都学不来。
+当阿尔韦里克来到塔楼，她将她的心愿告诉了他，他乐于让这男孩以奥利安为名，因为在那山谷之中，人人都极看重狩猎。阿尔韦里克心中又升起了那点他怎么也抛不去的希望：既在这一件事上她终于肯讲理了，那么往后在一切事上她也会讲理，会循着旧俗，会做旁人所做之事，抛弃那些从精灵国越过边境而来的狂想与怪念。他又请她敬拜教士的圣物。因为她从不曾给予这些事物应得的礼敬，也分不清是教士的烛台更圣洁，还是他的钟更圣洁，无论阿尔韦里克如何对她讲，她都学不来。
 
 此时她和颜悦色地答他，她丈夫以为万事大吉，可她的心思却远远地跟着奥利安去了；她的心思从不曾在庄重之事上久留，能在其间停留的时间，也不比蝴蝶在阴凉处所歇的更长。
 
@@ -972,7 +972,7 @@ And next morning Lirazel gave little thought to the rune, for they went with the
 And the boy came even so by the name of Orion. And all the folk rejoiced as he came out with his parents and rejoined Ziroonderel at the edge of the holy garden. And Alveric, Lirazel, Ziroonderel and Orion all walked back to the castle.
 
 ===Chinese===
-及至次日清晨，莉拉泽尔几乎没有想起那符文，因为他们带着男孩去了教士的圣所（the holy place of the Freer）；齐龙德尔泽尔也一同前来，却只在外头等候。厄尔之民也来了，凡是能从原野上的人间事务中脱身的都来了；当初去长红厅上寻阿尔韦里克之父的那些人，此刻尽数在场。这些人一见那男孩，见他这般健壮、这般长大，无不欢喜；他们站在圣所之中，低声彼此咕哝，预言一切都将如他们所筹谋的那般成真。教士走了出来，站在他的圣物之间，为他面前的这男孩赐名奥利安，纵然他倒宁可赐他一个他自知已蒙福佑之名。他乐于见到这男孩，乐于在此为他命名；因为厄尔城堡里所居的这一家人，便是所有这些人藉以标记世代、看着岁月流转的凭依，正如我们有时看着四季从某棵熟识的老树上走过。他在阿尔韦里克面前躬身行礼，对莉拉泽尔也殷勤备至，然而他对公主的那份殷勤并非出自真心，因为在他心里，他尊崇她并不比尊崇一条弃海而来的美人鱼更多。
+及至次日清晨，莉拉泽尔几乎没有想起那符文，因为他们带着男孩去了教士的圣所；齐龙德尔泽尔也一同前来，却只在外头等候。厄尔之民也来了，凡是能从原野上的人间事务中脱身的都来了；当初去长红厅上寻阿尔韦里克之父的那些人，此刻尽数在场。这些人一见那男孩，见他这般健壮、这般长大，无不欢喜；他们站在圣所之中，低声彼此咕哝，预言一切都将如他们所筹谋的那般成真。教士走了出来，站在他的圣物之间，为他面前的这男孩赐名奥利安，纵然他倒宁可赐他一个他自知已蒙福佑之名。他乐于见到这男孩，乐于在此为他命名；因为厄尔城堡里所居的这一家人，便是所有这些人藉以标记世代、看着岁月流转的凭依，正如我们有时看着四季从某棵熟识的老树上走过。他在阿尔韦里克面前躬身行礼，对莉拉泽尔也殷勤备至，然而他对公主的那份殷勤并非出自真心，因为在他心里，他尊崇她并不比尊崇一条弃海而来的美人鱼更多。
 
 那男孩就这样得了奥利安之名。他随父母出来，在圣园边上与齐龙德尔泽尔会合，众人皆欢喜。阿尔韦里克、莉拉泽尔、齐龙德尔泽尔和奥利安一行人，就这样走回了城堡。
 
@@ -984,7 +984,7 @@ And on her knees amongst the iris leaves she prayed at the edge of the pool, and
 ===Chinese===
 那一整日，莉拉泽尔没有做任何令旁人诧异之事，只任自己被旧俗、被我们这片原野的规矩所牵引。只是，当星斗出来、奥利安闪耀之时，她知道它们的辉煌并未得到应得之礼，她对奥利安的感激之情渴望着倾吐出来。她感激他以明亮之美使我们这片原野生辉，也感激她确信他会庇护她的男孩，使他免遭空中那些善妒之精灵的暗算。她那满心未曾说出的感激在她胸中烧得那样烈，忽然之间她便起身，离开她的塔楼，走入露天的星光里，向群星、向奥利安所在之处仰起脸，纵然她的感激已到了唇边颤动，却只是哑口站着；因为阿尔韦里克对她说过，人不可向星斗祈祷。她仰面对着那一片游行的星阵，久久沉默，遵从着阿尔韦里克：其后她垂下眼帘，只见夜色里有一汪小小的池水微微发光，群星的面孔尽在水中闪耀。「向星斗祈祷，」她在夜色里自语道，「定是不对的。水中这些影像并非星斗本身。我要向它们的影像祈祷，星斗自会知晓。」
 
-于是她在鸢尾叶间跪下，在池畔祈祷，感谢群星的影像赐予她这一夜所得的欢欣——那时满天星宿以其万千威仪闪耀，行进如一支披着银甲的大军，从无人知晓的胜利中开拔，要去征服遥远的战事。她祝福、感谢、颂扬那些在水底摇曳生辉的明亮倒影，求它们将她的一份感激与颂赞转告奥利安——那她所不可向之祈祷的奥利安。阿尔韦里克寻见她时便是这般：跪着，在暗处弯着身子，他便苦苦责备起她来。她说她在敬拜星斗，他说那本不是为此而设的。而她说，她只是向它们的影像恳求而已。
+于是她在鸢尾叶间跪下，在池畔祈祷，感谢群星的影像赐予她这一夜所得的欢欣——那时满天星宿以其万千威仪闪耀，行进如一支披着银甲的大军，从无人知晓的胜利中开拔，要去征服遥远的战事。她祝福、感谢、颂扬那些在水底摇曳生辉的明亮倒影，求它们将她的一份感激与颂赞转告奥利安——那她所不可向之祈祷的奥利安。阿尔韦里克寻见她时便是这般：跪着，在暗处弯着身子，他便苦苦责备起她来。他说她在敬拜星斗，而星斗本不是为此而设的。而她说，她只是向它们的影像恳求而已。
 
 ===Original===
 We may understand his feelings easily: the strangeness of her, her unexpected acts, her contrariness to all established things, her scorn for custom, her wayward ignorance, jarred on some treasured tradition every day. The more romantic she had been far away over the frontier, as told of by legend and song, the more difficult it was for her to fill any place once held by the ladies of that castle who were versed in all the lore of the fields we know. And Alveric looked for her to fulfil duties and follow customs which were all as new to her as the twinkling stars.
@@ -1052,7 +1052,7 @@ When he saw the four flat stones to which she prayed, bowed down before them in 
 
 于是她跪在那几枚大扁石之前，向它们祈祷，仿佛它们便是基督圣物。
 
-阿尔韦里克在这苍茫夜色中寻她，不知是哪一桩狂放的奇思将她带往了那里，却听见她的声音从草地上传来，正哼唱着那般献给圣物的祷词。
+阿尔韦里克在这苍茫夜色中寻她，不知是哪一桩狂放的奇思将她带往了哪里，却听见她的声音从草地上传来，正哼唱着那般献给圣物的祷词。
 
 他看见她匍匐在草中，向着她所祈祷的那四枚扁石叩拜，便说异教徒那些最幽暗的作为，也不过恶于此了。而她说：「我正在学习敬奉教士的圣物。」
 
@@ -1066,7 +1066,7 @@ And Alveric would not speak the words that should have been said, to turn aside 
 ===Chinese===
 原来厄尔之谷里人们所畏惧的种种事物之中，他们最畏的是异教之术，对于异教徒他们一无所知，只知其道幽暗。他便带着此地人们谈及异教徒时向来所带的那股怒气说话。而他的怒气直刺她的心，因为她原不过是为了取悦于他，才学习敬奉他的圣物，他却如此相待。
 
-阿尔韦里克也不肯说出那本该说出口的话，以化解怒气、抚慰于她；因为他愚拙地以为，凡涉及异教之乡（heathenesse）之事，凡男人皆不可退让。于是莉拉泽尔独自一人，满怀哀伤，回到她的塔楼。阿尔韦里克则留下来，将那四枚扁石远远掷开。
+阿尔韦里克也不肯说出那本该说出口的话，以化解怒气、抚慰于她；因为他愚拙地以为，凡涉及异教之乡之事，凡男人皆不可退让。于是莉拉泽尔独自一人，满怀哀伤，回到她的塔楼。阿尔韦里克则留下来，将那四枚扁石远远掷开。
 
 ===Original===
 And the swallows left, and unhappy days went by. And one day Alveric bade her worship the holy things of the Freer, and she had quite forgotten how. And he spoke again of the arts of heathenesse. The day was shining and the poplars golden and all the aspens red.
@@ -1074,7 +1074,7 @@ And the swallows left, and unhappy days went by. And one day Alveric bade her wo
 Then Lirazel went to her tower and opened the casket, that shone in the morning with the clear autumnal light, and took in her hand the rune of the King of Elfland, and carried it with her across the high vaulted hall, and came to another tower and climbed its steps to the nursery.
 
 ===Chinese===
-于是燕群去了，愁苦的日子一日日过去。一日阿尔韦里克命她敬奉教士的圣物，而她竟已将如何敬奉忘得一干二净。他便又说起那异教之乡之术。那一日天光明朗，白杨金黄，山楮尽赤。
+于是燕群去了，愁苦的日子一日日过去。一日阿尔韦里克命她敬奉教士的圣物，而她竟已将如何敬奉忘得一干二净。他便又说起那异教之乡之术。那一日天光明朗，白杨金黄，山杨尽赤。
 
 于是莉拉泽尔回到她的塔楼，打开那只匣子——那匣子在清晨澄澈的秋光之中熠熠生辉——将精灵国王的符文握在手中，携着它穿过那高高的拱顶大厅，来到另一座塔楼，攀其阶而上，到了育婴室。
 
@@ -1082,7 +1082,7 @@ Then Lirazel went to her tower and opened the casket, that shone in the morning 
 And there all day she stayed and played with her child, with the scroll still tight in her hand: and, merrily though she played at whiles, yet there were strange calms in her eyes, which Ziroonderel watched while she wondered. And when the sun was low and she had put the child to bed she sat beside him all solemn as she told him childish tales. And Ziroonderel, the wise witch, watched; and for all her wisdom only guessed how it would be, and knew not how to make it otherwise.
 
 ===Chinese===
-她整日待在那里与她的孩子嬉戏，那一卷羊皮纸仍紧紧握在手中：她虽不时嬉笑欢闹，眼中却有一种奇异的沉静——泽龙德尔（Ziroonderel）在一旁看着，心中暗暗称奇。日落时分，她将孩子安顿睡下，便坐在他身旁，一脸肃穆地给他讲些稚气的旧事。那聪慧的女巫泽龙德尔看着；凭她一切智慧，也只能猜到事情将如何，却不知如何使之另作他样。
+她整日待在那里与她的孩子嬉戏，那一卷羊皮纸仍紧紧握在手中：她虽不时嬉笑欢闹，眼中却有一种奇异的沉静——齐龙德尔泽尔在一旁看着，心中暗暗称奇。日落时分，她将孩子安顿睡下，便坐在他身旁，一脸肃穆地给他讲些稚气的旧事。那聪慧的女巫齐龙德尔泽尔看着；凭她一切智慧，也只能猜到事情将如何，却不知如何使之另作他样。
 
 ===Original===
 And before sunset Lirazel kissed the boy and unrolled the Elf King’s scroll. It was but a petulance that had made her take it from the coffer in which it lay, and the petulance might have passed and she might not have unrolled the scroll, only that it was there in her hand. Partly petulance, partly wonder, partly whims too idle to name, drew her eyes to the Elf King’s words in their coal-black curious characters.
@@ -1106,13 +1106,13 @@ No sooner had Lirazel read the rune on the scroll than fancies from Elfland bega
 And now came memories of her ageless childhood beside the tarns of Elfland, by the deep forest’s border, by those delirious lawns, or in the palace that may not be told of except only in song. She saw those things as clearly as we see small shells in water, looking through clear ice down to the floor of some sleeping lake, a little dimmed in that other region across the barrier of ice; so too her memories shone a little dimly from across the frontier of Elfland. Little queer sounds of elfin creatures came to her, scents swam from those miraculous flowers that glowed by the lawns she knew, faint sounds of enchanted songs blew over the border and reached her seated there, voices and melodies and memories came floating through the twilight, all Elfland was calling. Then measured and resonant, and strangely near, she heard her father’s voice.
 
 ===Chinese===
-此时她那无年无岁的童年记忆也涌了上来——那是在精灵国的山潭之畔，在幽深森林的边缘，在那些令人心醉神驰的草坪之上，或在那座除歌谣之外不许言说的宫殿之中。她把这些看得清清楚楚，正如我们透过清冰望向某座沉睡湖泊的湖底、能看见水中的小小贝壳一般——那冰之屏障另一侧的事物略略有些朦胧；同样，她的记忆从精灵国边境的另一侧辉耀过来，也略略有些昏暗。精灵之物的细小古怪的声息传到她耳中，奇异的香气从她所熟悉的草坪之畔那些灼灼生辉的奇迹之花间游来，附魔之歌的隐约声响越境而至，飘到端坐着的她身边——嗓音、旋律与记忆穿过暮霭飘来，整片精灵国都在呼唤。于是她听见了父亲的声音，沉稳、洪亮，又奇异地近。
+此时她那无年无岁的童年记忆也涌了上来——那是在精灵国的幽潭之畔，在幽深森林的边缘，在那些令人心醉神驰的草坪之上，或在那座除歌谣之外不许言说的宫殿之中。她把这些看得清清楚楚，正如我们透过清冰望向某座沉睡湖泊的湖底、能看见水中的小小贝壳一般——那冰之屏障另一侧的事物略略有些朦胧；同样，她的记忆从精灵国边境的另一侧辉耀过来，也略略有些昏暗。精灵之物的细小古怪的声息传到她耳中，奇异的香气从她所熟悉的草坪之畔那些灼灼生辉的奇迹之花间游来，附魔之歌的隐约声响越境而至，飘到端坐着的她身边——嗓音、旋律与记忆穿过暮霭飘来，整片精灵国都在呼唤。于是她听见了父亲的声音，沉稳、洪亮，又奇异地近。
 
 ===Original===
 She rose at once, and now Earth had lost on her the grip that it only has on material things, and a thing of dreams and fancy and fable and fantasy she drifted from the room; and Ziroonderel had no power to hold her with any spell, nor had she herself the power even to turn, even to look at her boy as she drifted away.
 
 ===Chinese===
-她应声而起，此刻人间已失去了对她那唯对物质之物才有的握持之力，她作为一个由梦、幻想、传说与奇思所成之物，飘然离开了房间；泽龙德尔并无任何咒术可以留住她，而她自己亦无力回首，无力在飘然而去之际望一眼她的孩子。
+她应声而起，此刻人间已失去了对她那唯对物质之物才有的握持之力，她作为一个由梦、幻想、传说与奇思所成之物，飘然离开了房间；齐龙德尔泽尔并无任何咒术可以留住她，而她自己亦无力回首，无力在飘然而去之际望一眼她的孩子。
 
 ===Original===
 And at that moment a wind came out of the northwest, and entered the woods and bared the golden branches, and danced on over the downs, and led a company of scarlet and golden leaves, that had dreaded this day but danced now it had come; and away with a riot of dancing and glory of colour, high in the light of the sun that had set from the sight of the fields, went wind and leaves together. With them went Lirazel.
@@ -1132,7 +1132,7 @@ And Ziroonderel all mournfully shook her head. “The way of the leaves,” she 
 But Alveric did not stay to hear her say more than her first five words; for he went with the restlessness with which he had come, straight from the room and hastily down the stair, and out at once into the windy morning, to see which way those glorious leaves were gone.
 
 ===Chinese===
-第二天清晨，阿尔韦里克登上塔楼，来到女巫齐龙德尔泽尔（Ziroonderel）跟前——他在那些陌生之地寻了莉拉泽尔一整夜，已是疲倦欲狂。整整一夜他都在揣想是怎样的念头将她唤出门去，又可能将她引向何方；他寻过她向石头祈祷的那条溪流，也寻过她向群星祈祷的那方池水；他在每一座塔楼之上高声呼唤她的名字，在黑暗中向四方呼唤，却只有回声相答；于是他终于来到了女巫齐龙德尔泽尔这里。
+第二天清晨，阿尔韦里克登上塔楼，来到女巫齐龙德尔泽尔跟前——他在那些陌生之地寻了莉拉泽尔一整夜，已是疲倦欲狂。整整一夜他都在揣想是怎样的念头将她唤出门去，又可能将她引向何方；他寻过她向石头祈祷的那条溪流，也寻过她向群星祈祷的那方池水；他在每一座塔楼之上高声呼唤她的名字，在黑暗中向四方呼唤，却只有回声相答；于是他终于来到了女巫齐龙德尔泽尔这里。
 
 「去往何方？」他只说了这一句，再不多言，免得那孩子知晓他的忧惧。然而奥利安心里明白。
 
@@ -1172,7 +1172,7 @@ The leather-worker was wonderfully aged; even the table on which he worked was m
 A look came slowly over the old man’s face as though he had never seen them, as though Alveric being learned spoke of something that the old leather-worker could not know. No, he did not know, he said. And Alveric found that today as all those years ago, this old man still refused to speak of Elfland. Well, the boundary was only a few yards away; he would cross it and ask the way of elfin creatures, if he could not see the mountains to guide him then. The old man offered him food, and he had not eaten all day; but Alveric in his haste only asked him once more of Elfland, and the old man humbly said that of such things he knew nothing. Then Alveric strode away and came to the field he knew, which he remembered to be divided by the nebulous border of twilight. And indeed he had no sooner come to the field than he saw all the toadstools leaning over one way, and that the way he was going; for just as thorn trees all lean away from the sea, so toadstools and every plant that has any touch of mystery, such as foxgloves, mulleins and certain kinds of orchis, when growing anywhere near it, all lean towards Elfland. By this one may know before one has heard a murmur of waves, or before one has guessed an influence of magical things, that one comes, as the case may be, to the sea or the border of Elfland. And in the air above him Alveric saw golden birds, and guessed that there had been a storm in Elfland blowing them over the border from the southeast, though a northwest wind blew over the fields we know. And he went on but the boundary was not there, and he crossed the field as any field we know, and still he had not come to the fells of Elfland.
 
 ===Chinese===
-一种神情慢慢浮上老人的脸，仿佛他从未见过它们，仿佛博学的阿尔韦里克所说的，是这老皮匠无从知晓之事。不，他说他不知道。阿尔韦里克发现，今日与那些年前一样，这老人仍不肯谈及精灵国。也罢，那边界不过几步之遥；他越过它便是，若看不见山脉指引，便向精灵之物问路。老人拿出食物来——他一整天未曾进食；可阿尔韦里克在匆忙中只再一次向他问起精灵国，老人便谦卑地说，此类之事他一无所知。于是阿尔韦里克大步离去，来到他所认识的那片田野，他记得这田野曾被那朦胧的暮色边境一分为二。果然他一踏入这田野，便看见所有的菌蕈都朝一个方向倾着，而那正是他要去的方向；因为正如荆棘都背海而倾，凡是带有几许神秘气息的草木，如菌蕈、毛地黄（foxgloves）、毛蕊花（mulleins）以及某些兰花（orchis），只要生长在其附近之处，便都向精灵国而倾。凭这一点，人便可以——在听见一丝波浪的低语之前，或是在猜到魔法之物的影响之前——就知道自己正如情形所示，正接近着大海，或是精灵国的边境了。而在他头顶的空中，阿尔韦里克看见了金色的鸟，便猜精灵国中刚起过一场风暴，把它们从东南方吹过了边境，尽管我们所知的原野上只刮着西北风。他继续前行，可那边界并不在那里，他如穿过我们所知的任何一片田野一般穿过了那片田野，而仍未抵达精灵国的丘陵。
+一种神情慢慢浮上老人的脸，仿佛他从未见过它们，仿佛博学的阿尔韦里克所说的，是这老皮匠无从知晓之事。不，他说他不知道。阿尔韦里克发现，今日与那些年前一样，这老人仍不肯谈及精灵国。也罢，那边界不过几步之遥；他越过它便是，若看不见山脉指引，便向精灵之物问路。老人拿出食物来——他一整天未曾进食；可阿尔韦里克在匆忙中只再一次向他问起精灵国，老人便谦卑地说，此类之事他一无所知。于是阿尔韦里克大步离去，来到他所认识的那片田野，他记得这田野曾被那朦胧的暮色边境一分为二。果然他一踏入这田野，便看见所有的菌蕈都朝一个方向倾着，而那正是他要去的方向；因为正如荆棘都背海而倾，凡是带有几许神秘气息的草木，如菌蕈、毛地黄、毛蕊花以及某些兰花，只要生长在其附近之处，便都向精灵国而倾。凭这一点，人便可以——在听见一丝波浪的低语之前，或是在猜到魔法之物的影响之前——就知道自己正如情形所示，正接近着大海，或是精灵国的边境了。而在他头顶的空中，阿尔韦里克看见了金色的鸟，便猜精灵国中刚起过一场风暴，把它们从东南方吹过了边境，尽管我们所知的原野上只刮着西北风。他继续前行，可那边界并不在那里，他如穿过我们所知的任何一片田野一般穿过了那片田野，而仍未抵达精灵国的丘陵。
 
 ===Original===
 Then Alveric pressed on with a new impatience, with the northwest wind behind him. And the Earth began to grow bare and shingly and dull, without flowers, without shade, without colour, with none of those things that there are in remembered lands, by which we build pictures of them when we are there no more; it was all disenchanted now. Alveric saw a golden bird high up, rushing away to the southeast; and he followed his flight hoping soon to see the mountains of Elfland, which he supposed to be merely concealed by some magical mist.
@@ -1182,7 +1182,7 @@ But still the autumnal sky was bright and clear, and all the horizon plain, and 
 ===Chinese===
 于是阿尔韦里克带着一股新的焦躁继续前行，西北风在他身后。人世开始变得空旷、多石而沉闷，没有花，没有荫，没有颜色，没有那些存在于可追忆之地、使我们不再身处其间时得以在心中描摹其图景的事物；此时一切都已失去魔法的魅力。阿尔韦里克看见高空之中有一只金色的鸟，正向东南方急飞而去；他便追随着它飞行的轨迹，盼望很快便能见到精灵国的山脉，以为它们不过是隐于某种魔法的雾气之后罢了。
 
-然而秋空依旧明净清朗，整个地平线一派平坦，那精灵山脉却始终不曾透出一丝微光。他并非从这上面得知精灵国已经退潮。可当他在那片荒凉的多石之原上，看见一棵西北风不曾撕碎、反在秋日里开得正好的五月树（May tree）——他记得许久许久以前，那满树的白花曾照亮他童年里远方的一个春日——那时他才知道精灵国曾经在此，而且必然已经退去了，虽然他不知退去了多远。因为这是真的，阿尔韦里克也知道：正如那照亮我们一生中许多时光——尤其是早岁年华——的光彩，乃是自精灵国借各色使者（愿祝福与平安归于他们）传到我们这里的种种风闻而来，同样地，从我们的原野也有一股回流归向精灵国，化为它神秘的一部分——那就是我们所失落的种种细小的记忆，和曾经珍重过的种种小小的玩物。这便是涨落之律的一部分，科学亦可在万物之中追寻到它；如此，森林化为煤炭，而煤炭又还给光；如此，河流注满大海，而大海又送回河流；如此，凡有所受者皆有所予；乃至死亡，亦然。
+然而秋空依旧明净清朗，整个地平线一派平坦，那精灵山脉却始终不曾透出一丝微光。他并非从这上面得知精灵国已经退潮。可当他在那片荒凉的多石之原上，看见一棵西北风不曾撕碎、反在秋日里开得正好的五月树——他记得许久许久以前，那满树的白花曾照亮他童年里远方的一个春日——那时他才知道精灵国曾经在此，而且必然已经退去了，虽然他不知退去了多远。因为这是真的，阿尔韦里克也知道：正如那照亮我们一生中许多时光——尤其是早岁年华——的光彩，乃是自精灵国借各色使者（愿祝福与平安归于他们）传到我们这里的种种风闻而来，同样地，从我们的原野也有一股回流归向精灵国，化为它神秘的一部分——那就是我们所失落的种种细小的记忆，和曾经珍重过的种种小小的玩物。这便是涨落之律的一部分，科学亦可在万物之中追寻到它；如此，森林化为煤炭，而煤炭又还给光；如此，河流注满大海，而大海又送回河流；如此，凡有所受者皆有所予；乃至死亡，亦然。
 
 ===Original===
 Next Alveric saw lying there on the flat dry ground a toy that he yet remembered, which years and years ago (how could he say how many?) had been a childish joy to him, crudely carved out of wood; and one unlucky day it had been broken, and one unhappy day it had been thrown away. And now he saw it lying there not merely new and unbroken, but with a wonder about it, a splendour and a romance, the radiant transfigured thing that his young fancy had known. It lay there forsaken of Elfland as wonderful things of the sea lie sometimes desolate on wastes of sand, when the sea is a far blue bulk with a border of foam.
@@ -1510,9 +1510,9 @@ It was many days before Alveric learned from the monotony of the rocks that one 
 He had hoped to travel faster during these last days, if he should have to turn back, because he would travel lighter: he had given no thought to the power of those monotonous rocks to weary and to depress with their desolation when the hope that had somewhat illumined their grimness was gone: he had thought little of turning back at all, till the tenth evening came and no pale-blue mountains, and he suddenly looked at his provisions. And all the monotony of his homeward journey was broken only by occasional fears that he might not be able to come to the fields we know.
 
 ===Chinese===
-过了许多天，阿尔韦里克（Alveric）才从那片岩石的单调中明白：一天的旅程与另一天并无不同，无论走多少趟，也休想为他那崎岖的地平线带来任何改变——它们全都阴沉地与所替代的那些相仿，始终不曾带来那淡蓝色山脉的一瞥。他那十四日的干粮愈背愈轻，就这样在岩石上走了十天：如今已是傍晚，阿尔韦里克终于明白，若再往前走而仍不能很快望见精灵山脉（the Elfin Mountains）的群峰，他便会饿死。于是他在黑暗中省着吃过了晚饭——他那一捆柴早已用尽——并抛弃了那引他前来的希望。待到天光初现、足以向他指明东方所在，他便把晚饭里省下的一点食物吃了，开始他漫长的徒步折返，走回人类的田野；他背朝精灵国（Elfland），脚下的岩石似乎因此愈发显得严酷。那一整日他吃喝都很少，到夜幕降临时，他仍余下足足四日的口粮。
+过了许多天，阿尔韦里克才从那片岩石的单调中明白：一天的旅程与另一天并无不同，无论走多少趟，也休想为他那崎岖的地平线带来任何改变——它们全都阴沉地与所替代的那些相仿，始终不曾带来那淡蓝色山脉的一瞥。他那十四日的干粮愈背愈轻，就这样在岩石上走了十天：如今已是傍晚，阿尔韦里克终于明白，若再往前走而仍不能很快望见精灵山脉的群峰，他便会饿死。于是他在黑暗中省着吃过了晚饭——他那一捆柴早已用尽——并抛弃了那引他前来的希望。待到天光初现、足以向他指明东方所在，他便把晚饭里省下的一点食物吃了，开始他漫长的徒步折返，走回人类的田野；他背朝精灵国，脚下的岩石似乎因此愈发显得严酷。那一整日他吃喝都很少，到夜幕降临时，他仍余下足足四日的口粮。
 
-他原本打算在这些最后的日子里走得更快一些——若不得不折返的话——因为他将轻装而行：他却未曾想到，当那曾多少照亮过这些岩石之险恶的希望一旦消失，这些单调的岩石便以其荒凉之力教人疲倦、教人沮丧：他此前几乎未曾想过要回头，直到第十个傍晚来临、仍不见那淡蓝色的山脉，他才蓦然看向自己的口粮。而他归途上那一切单调，只被偶尔泛起的恐惧所打断——他怕自己再也到不了我们所知的那些原野（the fields we know）。
+他原本打算在这些最后的日子里走得更快一些——若不得不折返的话——因为他将轻装而行：他却未曾想到，当那曾多少照亮过这些岩石之险恶的希望一旦消失，这些单调的岩石便以其荒凉之力教人疲倦、教人沮丧：他此前几乎未曾想过要回头，直到第十个傍晚来临、仍不见那淡蓝色的山脉，他才蓦然看向自己的口粮。而他归途上那一切单调，只被偶尔泛起的恐惧所打断——他怕自己再也到不了我们所知的那些原野。
 
 ===Original===
 The myriad rocks lay larger and thicker than tombstones and not so carefully shaped, yet the waste had the look of a graveyard stretching over the world with unrecording stones above nameless heads. Chilled by the bitter nights, guided by blazing sunsets, he went on through the morning mists and the empty noons and weary birdless evenings. More than a week went by since he had turned, and the last of his water was gone, and still he saw no sign of the fields we know, or anything more familiar than rocks that he seemed to remember and which would have misled him northward, southward, or eastward, were it not for the red November sun that he followed and sometimes some friendly star. And then at last, just as the darkness fell blackening that rocky multitude, there showed westward over the rocks, pale at first against remnants of sunset, but growing more and more orange, a window under one of the gables of man. Alveric rose and walked towards it till the rocks in the darkness and weariness overcame him and he lay down and slept; and the little yellow window shone into his dreams and made forms of hope as fair as any that came from Elfland.
@@ -1522,7 +1522,7 @@ The house that he saw in the morning when he woke seemed impossible to be the on
 ===Chinese===
 无数岩石横陈着，比墓碑更大更厚，却又不曾雕琢得那么齐整，然而这片荒原看去就像一片墓地，铺展在世间，以无字的石覆于无名的坟头之上。他为苦寒之夜所侵，以熊熊燃烧的晚霞为引，穿过晨雾、空旷的正午和那疲倦而无鸟的傍晚，一路前行。自他转身以来已过了不止一周，他最后一口水也喝光了，却仍看不见我们所知的原野的一丝踪迹；眼前所见，除了那些他似乎记得、几乎要将他引人误向北、南或东的岩石外，再无更为熟悉之物——幸而有他追随的那轮红色的十一月太阳，有时还有某颗友善的星辰。终于，就在黑暗沉沉压下、将那一片嶙峋岩石尽数涂黑之际，西面岩石之上现出了一线光——那是一座人间山墙下的一扇窗户，起初在残存的晚霞映衬下淡淡的，渐渐越来越呈橘黄。阿尔韦里克起身朝它走去，直走到黑暗与疲倦借岩石之力将他压倒，他便倒下睡去；那一扇小黄窗照进了他的梦，化作与精灵国中所来的同样美好的希望之形。
 
-清晨他醒来时所见的那座房子，竟难以令人相信就是那在孤独中曾以一点微光向他伸出希望与援手之处；如今看来它太平常、太普通了。他认出这是离皮匠（the leather-worker）家不远的一户人家。不久他来到一汪水潭边饮了个够。他来到一座园子，一位妇人正在其中趁早劳作，她问他从何而来。「从东方来。」他说着用手指了指，她却不明白。于是他又回到了他当初出发的那座茅舍，再次向那位曾两度收留他的老人求一份款待。
+清晨他醒来时所见的那座房子，竟难以令人相信就是那在孤独中曾以一点微光向他伸出希望与援手之处；如今看来它太平常、太普通了。他认出这是离皮匠家不远的一户人家。不久他来到一汪水潭边饮了个够。他来到一座园子，一位妇人正在其中趁早劳作，她问他从何而来。「从东方来。」他说着用手指了指，她却不明白。于是他又回到了他当初出发的那座茅舍，再次向那位曾两度收留他的老人求一份款待。
 
 ===Original===
 He was standing in his doorway as Alveric came, walking wearily, and again he made him welcome. He gave him milk and then food. And Alveric ate, and then rested all the day: it was not till evening he spoke. But when he had eaten and rested and he was at the table again, and supper was now before him and there was light and warmth, he felt all at once the need of human speech. And then he poured out the story of that great journey over the land where the things of man ceased, and where yet no birds or little beasts had come, or even flowers, a chronicle of desolation. And the old man listened to the vivid words and said nothing, making some comments of his own only when Alveric spoke of the fields we know. He heard with politeness but said never a word of the land from which Elfland had ebbed. It was indeed as though all the land to the east were delusion, and as though Alveric had been restored from it or had awoken from dream, and were now among reasonably daily things, and there was nothing to say of the things of dream. Certainly never a word would the old man say in recognition of Elfland, or of anything eighty yards east of his cottage door. Then Alveric went to his bed and the old man sat alone till his fire was low, thinking of what he had heard and shaking his head. And all the next day Alveric rested there or walked in the old man’s autumn-smitten garden, and sometimes he tried again to speak with his host of his great journey in the desolate land, but got from him no admission that such lands were, checked always by his avoidance of the topic, as though to speak of these lands might bring them nearer.
@@ -1538,7 +1538,7 @@ And yet one more day Alveric rested, and after that he set out to return to Erl.
 ===Chinese===
 阿尔韦里克为此寻思了许多缘由。莫非老人年轻时曾去过精灵国，见过某件令他大为惊惧之事，或许九死一生、或逃过了一场绵延无尽的爱恋？莫非精灵国是一个过于浩大的奥秘，不堪为人声所惊扰？莫非这些居住在我们这世界边缘的人深知精灵国诸般荣耀那种超凡之美，唯恐即便提起它们，也会成为一道诱引，将他们引向那他们仅凭决心才勉强守住不去的方向？又或者，一句提及那片神奇之地的话，便会将它带得更近，使我们所知的原野变得奇幻而精灵化？阿尔韦里克这诸多思忖，皆无答案。
 
-阿尔韦里克又歇了一日，之后便动身返回厄尔（Erl）。他清晨启程，主人随他走到门外道别，谈起他归家的路程，也谈起厄尔的种种事务——这些在许多农庄之间都是供人闲话的谈资。这位好老人对阿尔韦里克此刻所行的我们所知的原野所流露的赞许，与他对阿尔韦里克那份希望仍所向往的另一些土地所怀的非难，恰成鲜明的对照。两人就此作别，老人的道别声渐渐低去，随后他转身回屋，一边慢慢走一边满意地搓着手，因为他很高兴看到那曾向奇幻之地张望过的人，如今转身踏上穿越我们所知原野的旅程。
+阿尔韦里克又歇了一日，之后便动身返回厄尔。他清晨启程，主人随他走到门外道别，谈起他归家的路程，也谈起厄尔的种种事务——这些在许多农庄之间都是供人闲话的谈资。这位好老人对阿尔韦里克此刻所行的我们所知的原野所流露的赞许，与他对阿尔韦里克那份希望仍所向往的另一些土地所怀的非难，恰成鲜明的对照。两人就此作别，老人的道别声渐渐低去，随后他转身回屋，一边慢慢走一边满意地搓着手，因为他很高兴看到那曾向奇幻之地张望过的人，如今转身踏上穿越我们所知原野的旅程。
 
 ===Original===
 In those fields the frost was master, and Alveric walked over the crisp grey grass and breathed the clear fresh air thinking little of his home or his son, but planning how even yet he might come to Elfland; for he thought that further north there might be a way, coming round perhaps behind the pale-blue mountains. That Elfland had ebbed too far for him to overtake it there he felt despairingly sure, but scarcely believed it had gone along the entire frontier of twilight, where Elfland touches Earth as far as poet has sung. Further north he might find the frontier, unmoved, lying sleepy with twilight, and come under the pale-blue mountains and see his wife again: full of these thoughts he went over the misty mellow fields.
@@ -1546,9 +1546,9 @@ In those fields the frost was master, and Alveric walked over the crisp grey gra
 And full of his dreams and plans about that phantasmal land he came in the afternoon to the woods that brood above Erl. He entered the wood, and deep though he was amongst thoughts that were far from there, he soon saw the smoke of a fire a little way off, rising grey among the dark oak-boles. He went towards it to see who was there, and there were his son and Ziroonderel warming their hands at the fire.
 
 ===Chinese===
-在那些田野上，霜是主宰。阿尔韦里克踩着脆硬灰白的草地前行，呼吸着清冽新鲜的空气，几乎不去想他的家、也不去想他的儿子，只盘算着自己究竟还能如何再到精灵国去；因为他想更往北些或许有一条路，可以绕到那淡蓝色山脉的背后。精灵国已退得太远，他追之不及——这一点他绝望地确信；但他难以相信它会沿着整道暮色的边境（the frontier of twilight）尽数退去——在那道边境上，精灵国触及大地，远至诗人所歌咏之处。再往北他或许能找到那道尚未移动的边境，仍笼罩在暮色之中昏昏欲睡，从而来到那淡蓝色山脉之下，与妻子重逢：他满怀这些念头走过那薄雾迷蒙、柔和醇厚的田野。
+在那些田野上，霜是主宰。阿尔韦里克踩着脆硬灰白的草地前行，呼吸着清冽新鲜的空气，几乎不去想他的家、也不去想他的儿子，只盘算着自己究竟还能如何再到精灵国去；因为他想更往北些或许有一条路，可以绕到那淡蓝色山脉的背后。精灵国已退得太远，他追之不及——这一点他绝望地确信；但他难以相信它会沿着整道暮色的边境尽数退去——在那道边境上，精灵国触及大地，远至诗人所歌咏之处。再往北他或许能找到那道尚未移动的边境，仍笼罩在暮色之中昏昏欲睡，从而来到那淡蓝色山脉之下，与妻子重逢：他满怀这些念头走过那薄雾迷蒙、柔和醇厚的田野。
 
-满怀着关于那片幻影之地的种种梦想与计划，他在午后走到了那片笼罩于厄尔之上的林子。他走进林中，尽管深陷在远离此地的思绪之中，他很快便看见不远处一缕炊烟，在深色的橡树树干间灰灰地升起。他朝那里走去想看看是谁，却见他的儿子与齐龙德尔泽尔（Ziroonderel）正一同在火边烘手。
+满怀着关于那片幻影之地的种种梦想与计划，他在午后走到了那片笼罩于厄尔之上的林子。他走进林中，尽管深陷在远离此地的思绪之中，他很快便看见不远处一缕炊烟，在深色的橡树树干间灰灰地升起。他朝那里走去想看看是谁，却见他的儿子与齐龙德尔泽尔正一同在火边烘手。
 
 ===Original===
 “Where have you been?” called Orion as soon as he saw him.
@@ -1560,11 +1560,11 @@ And full of his dreams and plans about that phantasmal land he came in the after
 There seemed to be a magic all round that fire of big logs quietly smouldering in the woods upon autumn’s discarded robe that lay brilliant there; and it was not the magic of Elfland, nor had Ziroonderel called it up with her wand: it was only a magic of the wood’s very own.
 
 ===Chinese===
-「你到哪里去了？」奥利安（Orion）一看见他便喊道。
+「你到哪里去了？」奥利安一看见他便喊道。
 
 「出门远行了一趟。」阿尔韦里克说。
 
-「奥斯（Oth）在打猎。」奥利安说着，朝风吹送炊烟而来的方向指了一指。齐龙德尔泽尔却一言不发，因为她从阿尔韦里克的眼中所见的，比她任何发问所能从他舌尖引出的都多。接着奥利安给他看自己正坐着的一张鹿皮。「奥斯射的。」他说。
+「奥斯在打猎。」奥利安说着，朝风吹送炊烟而来的方向指了一指。齐龙德尔泽尔却一言不发，因为她从阿尔韦里克的眼中所见的，比她任何发问所能从他舌尖引出的都多。接着奥利安给他看自己正坐着的一张鹿皮。「奥斯射的。」他说。
 
 那堆粗大木柴在林中静静地闷烧，置在秋所弃、光华灿烂的锦袍之上，那一圈火光四周仿佛流转着一种魔法；那不是精灵国的魔法，也不是齐龙德尔泽尔以魔杖所唤起：那不过是这片林子自家所有的一种魔法。
 
@@ -1582,7 +1582,7 @@ And the boy replied, “I hear them blowing at evening.”
 ===Chinese===
 阿尔韦里克在那里默立了一会儿，看着那孩子与那女巫在林中他们的火边，明白那一刻已经到了：他必须告诉奥利安一些连他自己也还不甚清楚、即便此刻仍在困扰他的事情。然而他当时并未说出口，只是讲了些厄尔的琐事，便转身继续朝他的城堡走去；齐龙德尔泽尔与那孩子则是后来随奥斯一同回去的。
 
-阿尔韦里克来到自己的门楼下时便吩咐开饭，独自在厄尔城堡（the Castle of Erl）的那座大厅里用了晚饭，整个时间都在斟酌着该说些什么。随后他在傍晚走上育婴室，告诉那孩子，他的母亲如何暂时去了精灵国，去了她父亲的宫殿（那座宫殿唯有歌诗方能传述）。他不理会奥利安当时所说的任何话，径自继续讲完他来所要讲的那段简短的故事，讲精灵国是如何离去了。
+阿尔韦里克来到自己的门楼下时便吩咐开饭，独自在厄尔城堡的那座大厅里用了晚饭，整个时间都在斟酌着该说些什么。随后他在傍晚走上育婴室，告诉那孩子，他的母亲如何暂时去了精灵国，去了她父亲的宫殿（那座宫殿唯有歌诗方能传述）。他不理会奥利安当时所说的任何话，径自继续讲完他来所要讲的那段简短的故事，讲精灵国是如何离去了。
 
 「但那不可能，」奥利安说，「因为我每天都听见精灵国的号角声。」
 
@@ -1606,7 +1606,7 @@ And how the horns of Elfland blew over the barrier of twilight, to be heard by a
 ===Chinese===
 到了愉快的傍晚，当那孩子耽留在林中迟迟未归时，每逢落日熊熊西沉，他总会听见一排又一排的精灵号角，在将临之暮的寒意里远远地向东方吹响，极其遥远而微弱，恍如梦中所闻的起床号。那些嘹亮的号角从林子那一边传来，从丘陵那一边传来，远远越过丘陵最远的弧线；他知道那是精灵国的银号。在其余一切方面他都是个人间的孩子，若不是他能听见那些精灵国的号角——其乐音只在人力听觉一码开外之处回响——又知道那是什么；除却这两样，他至今也不过是一个人间孩童而已。
 
-至于精灵国的号角如何能吹越那暮色的屏障，竟让我们所知原野上的任何耳朵听闻，我实难索解；然而丁尼生（Tennyson）曾言，即便在我们这些原野之上，亦能听见它们「隐隐吹响」，而我深信：凡诗人正当灵感沛然之际所言，我们尽皆信受，则过失最少。故而，尽管科学或可否认或证实，丁尼生的这一行诗将在此指引我。
+至于精灵国的号角如何能吹越那暮色的屏障，竟让我们所知原野上的任何耳朵听闻，我实难索解；然而丁尼生曾言，即便在我们这些原野之上，亦能听见它们「隐隐吹响」，而我深信：凡诗人正当灵感沛然之际所言，我们尽皆信受，则过失最少。故而，尽管科学或可否认或证实，丁尼生的这一行诗将在此指引我。
 
 ===Original===
 Alveric in those days went through the village of Erl, with his thoughts far from there, moodily; and he stopped at many doors, and spoke and planned, with his eyes always fixed as it seemed on things no one else could see. He was brooding on far horizons, and the last, over which was Elfland. And from house to house he gathered a little band of men.
@@ -1628,7 +1628,7 @@ When Lirazel was with him amongst the fields we know, his thoughts had ever been
 And one morning six horses heaped and hung with provisions all round their saddles waited at Alveric’s gateway, with the five men that were to roam with him as far as the world’s edge. He had taken long counsel with Ziroonderel, but she said that no magic of hers had power to charm Elfland or to cross the dread will of its King; he therefore commended Orion to her care, knowing well that though hers was but simple or earthly magic, yet no magic likely to cross the fields we know, nor curse nor rune directed against his boy, would be able to thwart her spell; and for himself he trusted to the fortune that waits at the end of long weary journeys. To Orion he spoke long, not knowing how long that journey might be before he again found Elfland, nor how easily he might return across the frontier of twilight. He asked the boy what he desired of life.
 
 ===Chinese===
-于是在某个清晨，六匹马在阿尔韦里克的门前候着，鞍前鞍后堆满挂满了粮秣，随行的还有那五个要与他一同远游至天涯海角的人。他曾与齐龙德尔泽尔（Ziroonderel）久作计议，但她说她所有的法术皆无力蛊惑精灵国，也无力拂逆其国王那可畏的旨意；于是他将奥利安托付给她照看，因为他深知，她的法术虽只是寻常的、人间的法术，然而任何意图越过我们所知原野的法术、任何针对他孩子的诅咒或符文，都断难挫败她的咒语；至于他自己，他只信托那在漫长疲乏旅途尽头等候着的命运。他对奥利安叮嘱良久，不知此去要行多久方能重觅精灵国，亦不知自己将多么轻易——或多么艰难——地再越过那暮色的边境归来。他问孩子，他这一生有何心愿。
+于是在某个清晨，六匹马在阿尔韦里克的门前候着，鞍前鞍后堆满挂满了粮秣，随行的还有那五个要与他一同远游至天涯海角的人。他曾与齐龙德尔泽尔久作计议，但她说她所有的法术皆无力蛊惑精灵国，也无力拂逆其国王那可畏的旨意；于是他将奥利安托付给她照看，因为他深知，她的法术虽只是寻常的、人间的法术，然而任何意图越过我们所知原野的法术、任何针对他孩子的诅咒或符文，都断难挫败她的咒语；至于他自己，他只信托那在漫长疲乏旅途尽头等候着的命运。他对奥利安叮嘱良久，不知此去要行多久方能重觅精灵国，亦不知自己将多么轻易——或多么艰难——地再越过那暮色的边境归来。他问孩子，他这一生有何心愿。
 
 ===Original===
 “To be a hunter,” said he.
@@ -1686,13 +1686,13 @@ Alveric mounted his horse over the heaps of provisions, and all the band of six 
 And away rode Alveric out of the village of Erl with his company of adventurers behind him; a moonstruck man, a madman, a lovesick lad, a shepherd boy and a poet. And Alveric made Vand, the young shepherd, the master of his encampment, for he deemed him to be the sanest amongst his following; but there were disputes at once as they rode, before they came to make any encampment; and Alveric, hearing or feeling the discontent of his men, learned that on such a quest as his it was not the sanest but the maddest that should be given authority. So he named Niv, the witless lad, the master of his encampment; and Niv served him well till a day that was far thence, and the moonstruck man stood by Niv, and all were content to do the bidding of Niv, and all honoured Alveric’s quest. And many men in numerous lands do saner things with less harmony.
 
 ===Chinese===
-阿尔韦里克就这样策马出了厄尔的村庄，身后跟着他那一队冒险家：一个中了月魔的人、一个疯子、一个害相思的少年、一个牧羊童和一个诗人。阿尔韦里克任命年轻的牧羊人范德（Vand）为营地之长，因为他认其为随从中头脑最清醒的一个；可他们尚在骑行途中、还未及扎下任何营帐，便已起了争执；阿尔韦里克听见——或觉出——了手下人的不满，于是明白：像他这般的远征，当授予权柄的并非最清醒之人，而是最癫狂之人。他便命名那痴傻的少年尼夫（Niv）为营地之长；尼夫将他侍奉得很好，一直到距此甚远的某一日为止；那中了月魔的人侍立于尼夫之侧，众人都甘听尼夫的差遣，众人也都尊崇阿尔韦里克的远征。而在许多国度里，许多人做着的尽是更清醒之事，其和睦却远不及这一伙。
+阿尔韦里克就这样策马出了厄尔的村庄，身后跟着他那一队冒险家：一个中了月魔的人、一个疯子、一个害相思的少年、一个牧羊童和一个诗人。阿尔韦里克任命年轻的牧羊人范德为营地之长，因为他认其为随从中头脑最清醒的一个；可他们尚在骑行途中、还未及扎下任何营帐，便已起了争执；阿尔韦里克听见——或觉出——了手下人的不满，于是明白：像他这般的远征，当授予权柄的并非最清醒之人，而是最癫狂之人。他便命名那痴傻的少年尼夫为营地之长；尼夫将他侍奉得很好，一直到距此甚远的某一日为止；那中了月魔的人侍立于尼夫之侧，众人都甘听尼夫的差遣，众人也都尊崇阿尔韦里克的远征。而在许多国度里，许多人做着的尽是更清醒之事，其和睦却远不及这一伙。
 
 ===Original===
 They came to the uplands and rode over the fields, and rode till they came to the furthest hedges of men, and to the houses that they have built at the verge, beyond which even their thoughts refuse to fare. Through this line of houses at the edge of those fields, four or five in every mile, Alveric went with his queer company. The leather-worker’s hut was far to the south. Now he turned northward to ride past the backs of the houses, over fields through which once the barrier of twilight had run, till he should find some place where Elfland might seem not to have ebbed so far. He explained this to his men, and the leading spirits, Niv, and Zend who was moonstruck, applauded at once; and Thyl, the young dreamer of songs, said the scheme was a wise one too; and Vand was carried away by the keen zeal of these three; and it was all one to Rannok the lover. And they had not gone far along the backs of the houses when the red sun touched the horizon, and they hastened to make an encampment by what remained of the light of that short winter’s day. And Niv said they would build a palace like those of kings, and the idea fired Zend to work like three men, and Thyl helped eagerly; and they set up stakes and stretched blankets upon them and made a wall of brushwood, for they were but just outside the hedgerows, and Vand helped too with rough hurdles and Rannok toiled on wearily; and when all was finished Niv said that it was a palace. And Alveric went in and rested, while they lit a fire outside. And Vand cooked a meal for them all, which he did every day for himself upon lonely downs; and none could have cared for the horses better than Niv.
 
 ===Chinese===
-他们来到高地，策马越过田野，直骑到人类最远的篱笆跟前，骑到他们建于边陲的那些屋子跟前——越过那些屋子，连他们的心思也拒不肯再往前去了。沿着田野边上这一线屋舍——每英里四五间——阿尔韦里克带着他那一队古怪的同伴穿了过去。那皮匠的茅屋远在南方。如今他折向北，从那些屋子的背后骑过，行过昔日暮色的屏障所曾流贯的田野，直到他寻得一处精灵国似乎未曾退却如此之远的地方。他把这番道理讲给手下人听，那几个领头的灵魂人物——尼夫，以及中了月魔的曾德（Zend）——立刻鼓掌喝彩；年轻的歌曲梦幻者锡尔（Thyl）也说这主意甚是高明；范德被这三人热烈的热忱所感染；至于害相思的兰诺克（Rannok），则全无所谓。他们沿着屋子的背后没走多远，红红的太阳已触及地平线，他们便趁着那短促冬日所余的天光赶紧扎营。尼夫说他们要造一座国王所居那样的宫殿，这个主意激得曾德干起活来顶得上三个人，锡尔也热切地来帮忙；他们立起木桩，在上头绷开毯子，又拢起一道柴枝编的墙——因为他们就在树篱外不远——范德也用粗陋的栅栏搭把手，兰诺克则疲惫地苦干着；待一切完工，尼夫便说这是一座宫殿。阿尔韦里克走进去歇息，他们便在外头生起一堆火。范德替众人做了一顿饭——他往常独自在孤丘之上，每日都是这般替自己操持；而要说照看马匹，再没人能比尼夫照看得更好了。
+他们来到高地，策马越过田野，直骑到人类最远的篱笆跟前，骑到他们建于边陲的那些屋子跟前——越过那些屋子，连他们的心思也拒不肯再往前去了。沿着田野边上这一线屋舍——每英里四五间——阿尔韦里克带着他那一队古怪的同伴穿了过去。那皮匠的茅屋远在南方。如今他折向北，从那些屋子的背后骑过，行过昔日暮色的屏障所曾流贯的田野，直到他寻得一处精灵国似乎未曾退却如此之远的地方。他把这番道理讲给手下人听，那几个领头的灵魂人物——尼夫，以及中了月魔的曾德——立刻鼓掌喝彩；年轻的歌曲梦幻者锡尔也说这主意甚是高明；范德被这三人热烈的热忱所感染；至于害相思的兰诺克，则全无所谓。他们沿着屋子的背后没走多远，红红的太阳已触及地平线，他们便趁着那短促冬日所余的天光赶紧扎营。尼夫说他们要造一座国王所居那样的宫殿，这个主意激得曾德干起活来顶得上三个人，锡尔也热切地来帮忙；他们立起木桩，在上头绷开毯子，又拢起一道柴枝编的墙——因为他们就在树篱外不远——范德也用粗陋的栅栏搭把手，兰诺克则疲惫地苦干着；待一切完工，尼夫便说这是一座宫殿。阿尔韦里克走进去歇息，他们便在外头生起一堆火。范德替众人做了一顿饭——他往常独自在孤丘之上，每日都是这般替自己操持；而要说照看马匹，再没人能比尼夫照看得更好了。
 
 ===Original===
 And as the gloaming faded away the cold of winter grew; and by the time that the first star shone there seemed nothing in all the night but bitter cold, yet Alveric’s men lay down by their fire in their leathers and furs and slept, all but Rannok the lover.
@@ -1716,7 +1716,7 @@ When Lirazel blew away with the splendid leaves they dropped one by one from the
 A last cry Earth called to her with many voices, a child shouting, rooks cawing, the dull lowing of cows, a slow cart heaving home; then she was into the dense barrier of twilight, and all Earth's sounds dimmed suddenly: she was through it and they ceased. Like a tired horse falling dead our northwest wind dropped at the frontier; for no winds blow in Elfland that roam over the fields we know. And Lirazel slanted slowly onward and down, till her feet were back again on the magical soil of her home. She saw full fair the peaks of the Elfin Mountains, and dark underneath them the forest that guarded the Elf King's throne. Above this forest were glimmering even now great spires in the elfin morning, which glows with more sparkling splendour than do our most dewy dawns, and never passes away.
 
 ===Chinese===
-大地以种种嗓音向她发出最后一声呼唤，一个孩童的呼喊、寒鸦的哑啼、牛群沉闷的低哞、一辆慢车沉重地向家里拉去；随后她便进入了那稠密的暮色屏障，一切人世之声骤然黯淡下去：她穿了过去，那些声音便止息了。宛如一匹疲惫的马骤然倒地而亡，我们的西北风在边境上停了下来；因为在那漫游于我们所知原野之上的风，并不吹入精灵国。莉拉泽尔缓缓地斜向前行、向下落，直到她的双足又踏上了她故乡那片神奇的泥土。她清晰地望见了精灵山脉的群峰，以及峰下那片守护着精灵国王宝座的幽暗森林。在这片森林之上，即便此刻，仍有巨大的塔尖在精灵的晨光里闪烁——这晨光比我们最沾露水的黎明还要焕发出更璀璨的光华，而且永不逝去。
+大地以种种嗓音向她发出最后一声呼唤，一个孩童的呼喊、秃鼻鸦的哑啼、牛群沉闷的低哞、一辆慢车沉重地向家里拉去；随后她便进入了那稠密的暮色屏障，一切人世之声骤然黯淡下去：她穿了过去，那些声音便止息了。宛如一匹疲惫的马骤然倒地而亡，我们的西北风在边境上停了下来；因为漫游于我们所知原野之上的风，并不吹入精灵国。莉拉泽尔缓缓地斜向前行、向下落，直到她的双足又踏上了她故乡那片神奇的泥土。她清晰地望见了精灵山脉的群峰，以及峰下那片守护着精灵国王宝座的幽暗森林。在这片森林之上，即便此刻，仍有巨大的塔尖在精灵的晨光里闪烁——这晨光比我们最沾露水的黎明还要焕发出更璀璨的光华，而且永不逝去。
 
 ===Original===
 Over the elfin land the elfin lady passed with her light feet, touching the grasses as thistledown touches them when it comes down to them and brushes their crests while a languid wind rolls it slowly over the fields we know. And all the elvish and fantastic things, and the curious aspect of the land, and the odd flowers and the haunted trees, and the ominous boding of magic that hung in the air, were all so full of memories of her home that she flung her arms about the first gnarled gnome-like trunk and kissed its wrinkled bark.
@@ -1806,11 +1806,11 @@ And so he grew to know the very mood of the woods, and could enter their shadowy
 And he came to have a pile of skins like Oth, that he won with his bow in the wood; and he hung great horns of stags in the hall of the castle, high up among old horns where the spider had lived for ages. And this was one of the signs whereby the people of Erl came to know him now for their lord, for no news came of Alveric, and all the old lords of Erl had been hunters of deer. And another sign was the departing of the witch Ziroonderel when she went back to her hill; and Orion lived in the castle now by himself, and she dwelt in her cottage again where her cabbages grew on the high land near to the thunder.
 
 ===Chinese===
-十年光阴从我们所知的原野上流逝；奥利安长大了，习得了奥斯（Oth）的手艺，得了斯瑞尔（Threl）的狡黠，熟谙那些林地、丘陵的坡陀与谷地，正如别的许多孩子熟知如何以数字与数字相乘，或从一种非他母语的语言里抽出思想、再用自己母语的字词重新写下。至于墨水所能成就之事，他几乎一无所知——墨水如何能为后世之惊叹而记下一个死者的思想，如何讲述早已消逝无踪的往事，如何替我们从时间的幽暗中发出声音，如何将许多脆弱之物从沉重世纪之捣毁下抢救下来；又如何越过翻滚的几个世纪，送到我们这里的，竟是一首早已在被人遗忘的山冈上、由死去已久的嘴唇所唱过的歌。对于墨水他几乎一无所知；然而一只獐鹿的脚在干地上踏过、已过去了三个钟头，对他仍是一条清晰的来路，凡从林中经过之物，奥利安没有不识得它来历的。林中的一切声响对他而言，都如同数学家将自己那成百万的数字以十、以十一、以十二去除时所写下的符号与数字一般，含义分明。他凭日月与风便能预知将有何种鸟入林，他能预知将临的四季是和煦还是酷烈，只不过比林中的走兽自己略迟一步罢了——那些走兽既无人类的理智亦无灵魂，所知的却远比我们为多。
+十年光阴从我们所知的原野上流逝；奥利安长大了，习得了奥斯的手艺，得了斯瑞尔的狡黠，熟谙那些林地、丘陵的坡陀与谷地，正如别的许多孩子熟知如何以数字与数字相乘，或从一种非他母语的语言里抽出思想、再用自己母语的字词重新写下。至于墨水所能成就之事，他几乎一无所知——墨水如何能为后世之惊叹而记下一个死者的思想，如何讲述早已消逝无踪的往事，如何替我们从时间的幽暗中发出声音，如何将许多脆弱之物从沉重世纪之捣毁下抢救下来；又如何越过翻滚的几个世纪，送到我们这里的，竟是一首早已在被人遗忘的山冈上、由死去已久的嘴唇所唱过的歌。对于墨水他几乎一无所知；然而一只獐鹿的脚在干地上踏过、已过去了三个钟头，对他仍是一条清晰的来路，凡从林中经过之物，奥利安没有不识得它来历的。林中的一切声响对他而言，都如同数学家将自己那成百万的数字以十、以十一、以十二去除时所写下的符号与数字一般，含义分明。他凭日月与风便能预知将有何种鸟入林，他能预知将临的四季是和煦还是酷烈，只不过比林中的走兽自己略迟一步罢了——那些走兽既无人类的理智亦无灵魂，所知的却远比我们为多。
 
 于是他渐渐识得了林之深处那种种心绪，能如林中之兽一般进入它们那幽荫的庇护之中。他还不满十四岁便能如此；而许多人活尽一生，进一回林子也不能不搅乱那幽荫路径的整个心境。因为人们进林子，或许身后带着风，他们蹭过枝桠、踩断细枝；或说话、抽烟，或脚步沉重；于是松鸦冲他们尖叫，鸽子离了树，兔子悄悄溜往安全之处，比他们所知远为众多的走兽踮着柔软的脚底从他们来处悄然遁去。但奥利安像斯瑞尔一般行动，穿着鹿皮鞋，踏着猎人的步子。林中的走兽无一知晓他何时已至。
 
-他渐渐积下了一堆兽皮，一如当年奥斯的那一堆，是他凭弓在林中赢来的；他把巨大的鹿角挂上了城堡的大厅，高悬于旧鹿角之间，那是蜘蛛世代栖居之处。这便是厄尔之民如今得以认他作领主的一个征象，因为再无阿尔韦里克（Alveric）的消息传来，而厄尔历代老领主无不曾是猎鹿之人。另一个征象则是女巫齐龙德尔泽尔（Ziroonderel）之离去——她回到她的山上去；奥利安如今独自住在城堡里，她又住回了自己的小屋，那小屋在靠近雷霆的高地上，她的卷心菜便长在那里。
+他渐渐积下了一堆兽皮，一如当年奥斯的那一堆，是他凭弓在林中赢来的；他把巨大的鹿角挂上了城堡的大厅，高悬于旧鹿角之间，那是蜘蛛世代栖居之处。这便是厄尔之民如今得以认他作领主的一个征象，因为再无阿尔韦里克的消息传来，而厄尔历代老领主无不曾是猎鹿之人。另一个征象则是女巫齐龙德尔泽尔之离去——她回到她的山上去；奥利安如今独自住在城堡里，她又住回了自己的小屋，那小屋在靠近雷霆的高地上，她的卷心菜便长在那里。
 
 ===Original===
 And all that winter Orion hunted the stags in the wood, but when spring came he put his bow away. Yet all through the season of song and flowers his thoughts were still with the chase; and he went from house to house wherever a man had one of the long thin dogs that hunt. And sometimes he bought the dog, and sometimes the man would promise to lend it on days of hunting. Thus Orion formed a pack of brown long-haired hounds and yearned for the spring and summer to go by. And one spring evening when Orion was tending his hounds, when villagers were mostly at their doors to notice the length of the evening, there came a man up the street whom nobody knew. He came from the uplands, wrapped in the most aged of clothes, which clung to him as though they had clung forever, and were somehow a part of him and yet part of the Earth, for they were mellowed by the clay of the high fields to its own deep brown. And folk noticed the easy stride of a mighty walker, and a weariness in his eyes: and none knew who he was.
@@ -1838,7 +1838,7 @@ There are events and seasons to suit the mood of every man, though few indeed co
 ===Chinese===
 那一整个冬天，奥利安在林中猎鹿，可春天一到，他便收起了弓。然而在那歌与花的季节里，他的心念仍离不开追逐；他挨家挨户地走，凡有人养着一只那种又长又瘦的猎犬的，他都去寻。有时他把犬买下，有时那人便答应逢猎犬之日将它借出。如此奥利安凑成了一群棕色长毛的猎犬，巴望着春夏两季早早过去。一个春日的傍晚，奥利安正在照看他的群犬，村人大半都倚在自家门口留意着傍晚天光渐长的情形，这时街上走来一个谁也不认得的人。他从高地上来，裹着一件最是古旧的衣裳，那衣裳贴在他身上，仿佛从来便如此贴着，已成了他身体的一部分，又仿佛是大地的局部，因为那上面的黏土已将它浸润成了与高地同样深重的褐色。人们注意到他步履之间有一种惯于长途跋涉者才有的从容，眼里却带着一种倦意：谁也不知道他是谁。
 
-这时一个妇人开口道：「是范德（Vand）啊，当年还只是个少年。」众人便都围了上来，因为这确是范德——十多年前他抛下了羊群，随阿尔韦里克而去，去了厄尔无人知晓之地。「我们的主人可好？」他们问。范德的眼中便浮现出一丝倦意。
+这时一个妇人开口道：「是范德啊，当年还只是个少年。」众人便都围了上来，因为这确是范德——十多年前他抛下了羊群，随阿尔韦里克而去，去了厄尔无人知晓之地。「我们的主人可好？」他们问。范德的眼中便浮现出一丝倦意。
 
 「他仍在追寻。」他说。
 
@@ -1850,7 +1850,7 @@ There are events and seasons to suit the mood of every man, though few indeed co
 
 「我失了那指望。」他说。
 
-他们便不再追问下去，因为众人都明白，要寻觅精灵国非有一腔强烈的指望不可，若无它，便看不见那以不变的湛蓝之色而宁静的精灵山脉之一缕辉光。这时尼夫（Niv）的母亲跑了过来。「当真是范德么？」她说。众人皆道：「是的，是范德。」
+他们便不再追问下去，因为众人都明白，要寻觅精灵国非有一腔强烈的指望不可，若无它，便看不见那以不变的湛蓝之色而宁静的精灵山脉之一缕辉光。这时尼夫的母亲跑了过来。「当真是范德么？」她说。众人皆道：「是的，是范德。」
 
 当众人围着范德低声议论，说岁月与流浪如何改变了他时，她对他说：「告诉我关于我儿子的事。」范德答道：「他领着那一队追寻的人。我的主人所信赖者，再无出其右。」众人皆以为奇，却也无需以为奇，因为这本就是一桩疯狂的追寻。
 
@@ -1870,13 +1870,13 @@ And then one day as Orion was waiting for the summer to go by, with his heart on
 And though some looked to the uplands through many an evening, till the long days wore away and a strange wind touched the leaves, and some peered over the further curves of the downs, yet they saw none more of the followers of Alveric's quest coming back by the path that Vand and Rannok had trod. And by the time that the leaves were a wonder of scarlet and gold men spoke no more of Alveric but obeyed Orion his son.
 
 ===Chinese===
-在与范德深夜的交谈中，厄尔之民听了许多扎营的故事，许多行军的故事，听了一段徒然流浪的故事——阿尔韦里克如幽灵一般一年又一年地徘徊在天际之畔。有时，从范德因那些徒然的年岁而生的哀愁之中，会闪出一丝笑意，那是当他讲到营中发生的某桩蠢事的时候。然而这一切皆出自一个已对那追寻失了指望之人之口。这便不是讲述它的正法，不该带着疑虑，也不该带着笑意。因为这样的追寻，只能由那些为其荣光所点燃的人来讲述：从尼夫那痴狂的头脑里，或从曾德（Zend）那为月之所摄的心智里，我们或许能听到那追寻的某些消息，从而以它的意义的一缕微光照亮我们的心智；却绝不能从那已被这追寻再也不能引诱之人所讲的故事里听到——无论那故事是由事实还是由嘲讽编织而成。星辰悄悄地钻了出来，范德仍在讲他的故事，人们却一个接一个地回了自家屋中去，再无心听那无望的追寻。倘若这故事由一个仍执守着那仍在引领阿尔韦里克一行流浪者前行的信念的人来讲述，那么在那些人离开讲述者之前，星辰也会黯然失色，天空在他们离开他之前会亮得那样开阔，以致有人终会说道：「哎呀！天亮了。」非到那时他们才会散去。
+在与范德深夜的交谈中，厄尔之民听了许多扎营的故事，许多行军的故事，听了一段徒然流浪的故事——阿尔韦里克如幽灵一般一年又一年地徘徊在天际之畔。有时，从范德因那些徒然的年岁而生的哀愁之中，会闪出一丝笑意，那是当他讲到营中发生的某桩蠢事的时候。然而这一切皆出自一个已对那追寻失了指望之人之口。这便不是讲述它的正法，不该带着疑虑，也不该带着笑意。因为这样的追寻，只能由那些为其荣光所点燃的人来讲述：从尼夫那痴狂的头脑里，或从曾德那为月之所摄的心智里，我们或许能听到那追寻的某些消息，从而以它的意义的一缕微光照亮我们的心智；却绝不能从那已被这追寻再也不能引诱之人所讲的故事里听到——无论那故事是由事实还是由嘲讽编织而成。星辰悄悄地钻了出来，范德仍在讲他的故事，人们却一个接一个地回了自家屋中去，再无心听那无望的追寻。倘若这故事由一个仍执守着那仍在引领阿尔韦里克一行流浪者前行的信念的人来讲述，那么在那些人离开讲述者之前，星辰也会黯然失色，天空在他们离开他之前会亮得那样开阔，以致有人终会说道：「哎呀！天亮了。」非到那时他们才会散去。
 
 第二天范德便回了丘陵与羊群，再不为自己招惹那些浪漫的追寻了。
 
-那个春天里人们又谈论起阿尔韦里克，一时惊叹于他的追寻，一时又谈起莉拉泽尔（Lirazel），猜她去了何处，又猜是为了什么；他们猜不出来的地方，便编出一些故事来解释这一切，那故事口口相传，直到他们终于信以为真。春天过去了，他们便忘了阿尔韦里克，转而听从奥利安的意志。
+那个春天里人们又谈论起阿尔韦里克，一时惊叹于他的追寻，一时又谈起莉拉泽尔，猜她去了何处，又猜是为了什么；他们猜不出来的地方，便编出一些故事来解释这一切，那故事口口相传，直到他们终于信以为真。春天过去了，他们便忘了阿尔韦里克，转而听从奥利安的意志。
 
-后来有一天，奥利安正等着夏天过去，心却挂着那些凝霜的日子，梦已随他的群犬上了高地，这时多情的兰诺克（Rannok）沿着范德来时所走的那条路越过丘陵，走进了厄尔。兰诺克终于卸下了心事，一切的忧郁都已消散，兰诺克不再有哀愁，无忧无虑、无所牵挂、心满意足，只想在漫长的流浪之后寻一处安歇，再不叹息。而唯其如此，才使维丽娅（Vyria）——他当年曾追求过的那个姑娘——动了收留他的念头。于是这事的结果便是她嫁给了他，他也从此不再踏上那些奇幻的追寻之途去漂泊了。
+后来有一天，奥利安正等着夏天过去，心却挂着那些凝霜的日子，梦已随他的群犬上了高地，这时多情的兰诺克沿着范德来时所走的那条路越过丘陵，走进了厄尔。兰诺克终于卸下了心事，一切的忧郁都已消散，兰诺克不再有哀愁，无忧无虑、无所牵挂、心满意足，只想在漫长的流浪之后寻一处安歇，再不叹息。而唯其如此，才使维丽娅——他当年曾追求过的那个姑娘——动了收留他的念头。于是这事的结果便是她嫁给了他，他也从此不再踏上那些奇幻的追寻之途去漂泊了。
 
 虽然有些人曾一连许多个傍晚望着高地，直到长长的白昼耗尽、一阵陌生的风拂动了树叶；虽然有些人曾越过丘陵那更远的曲线极目眺望，他们却再没看见阿尔韦里克那追寻的追随者中有谁循着范德与兰诺克所走的小径归来。等到树叶化作一片猩红与金黄的奇景之时，人们便不再提起阿尔韦里克，而听命于他的儿子奥利安了。
 
@@ -1916,7 +1916,7 @@ And amongst all these records left of the story of night Orion would choose the 
 And at this time there met one day in the forge of Narl, all unknown to Orion, the men of the parliament of Erl. They met after sunset when all were home from their work. And gravely Narl handed to each the mead that was brewed from the clover honey; and when all were come they sat silent. And then Narl broke the silence, saying that Alveric ruled over Erl no more and his son was Lord of Erl, and telling again how once they had hoped for a magic lord to rule over the valley and to make it famous, and saying that this should be he. “And where now,” he said, “is the magic for which we hoped? For he hunts the deer as all his forefathers hunted, and nothing of magic has touched him from over there; and there is no new thing.”
 
 ===Chinese===
-约莫在这时候，有一天，厄尔议会的众人在纳尔（Narl）的铁匠铺里聚首了，奥利安全然不知此事。他们在日落之后众人做完各自的活计回家时相聚。纳尔郑重地递给每人一杯以三叶草蜂蜜酿成的蜂蜜酒；人到齐之后，众人默然静坐。于是纳尔打破了沉默，说阿尔韦里克已不再治理厄尔，他的儿子作了厄尔领主，又重提他们曾经如何盼望着有一位通魔法的领主来治理这座山谷、使之名扬天下，并说此人当是他。「然而我们曾期盼的魔法，」他说，「如今何在？因为他打猎逐鹿，一如他列祖列宗之所为，那边没有任何魔法之物沾染过他；这里也没有任何新鲜事物。」
+约莫在这时候，有一天，厄尔议会的众人在纳尔的铁匠铺里聚首了，奥利安全然不知此事。他们在日落之后众人做完各自的活计回家时相聚。纳尔郑重地递给每人一杯以苜蓿蜜酿成的蜂蜜酒；人到齐之后，众人默然静坐。于是纳尔打破了沉默，说阿尔韦里克已不再治理厄尔，他的儿子作了厄尔领主，又重提他们曾经如何盼望着有一位通魔法的领主来治理这座山谷、使之名扬天下，并说此人当是他。「然而我们曾期盼的魔法，」他说，「如今何在？因为他打猎逐鹿，一如他列祖列宗之所为，那边没有任何魔法之物沾染过他；这里也没有任何新鲜事物。」
 
 ===Original===
 And Oth stood up to defend him. “He is as fleet as his hounds,” he said, “and hunts from dawn to sunset, and crosses the furthest downs and comes home untired.”
@@ -1930,9 +1930,9 @@ And Threl stood up and said: “He has a knowledge of the ways of the woods, and
 “Nothing of this,” said Narl, “is from over there.”
 
 ===Chinese===
-于是奥斯（Oth）站起来为他辩护。「他迅捷如他的群犬，」他说，「从黎明猎到日落，越过最远的丘陵归来而不疲倦。」
+于是奥斯站起来为他辩护。「他迅捷如他的群犬，」他说，「从黎明猎到日落，越过最远的丘陵归来而不疲倦。」
 
-「那不过是年轻罢了。」古希克（Guhic）说。除斯瑞尔（Threl）外众人皆附和。
+「那不过是年轻罢了。」古希克说。除斯瑞尔外众人皆附和。
 
 斯瑞尔站起来说：「他通晓林间之道，熟谙百兽之识，非人力所学能及。」
 
@@ -1944,7 +1944,7 @@ And Threl stood up and said: “He has a knowledge of the ways of the woods, and
 Thus they argued awhile lamenting the loss of the magic for which they had hoped: for never a valley but history touches it once, never a village but once its name is awhile on the lips of men; only the village of Erl was utterly unrecorded; never a century knew it beyond the round of its downs. And now all their plans seemed lost which they made so long ago, and they saw no hope except in the mead that was brewed from the clover honey. To this they turned in silence. Now it was a goodly brew.
 
 ===Chinese===
-他们如此争辩了一阵，哀叹他们所期盼的魔法已然落空：因为从来没有哪座山谷不被历史触碰过一次，从来没有哪个村子其名字不曾有一时停留在人们唇间；唯独厄尔这个村子全然不见于记载；没有一个世纪知道它，只知道它在自家丘陵的环绕之中。如今他们许久以前所订下的一切计划似乎尽成泡影，除了那以三叶草蜂蜜酿成的蜂蜜酒之外，他们看不到别的指望。他们便默然转向了酒。这确是一等佳酿。
+他们如此争辩了一阵，哀叹他们所期盼的魔法已然落空：因为从来没有哪座山谷不被历史触碰过一次，从来没有哪个村子其名字不曾有一时停留在人们唇间；唯独厄尔这个村子全然不见于记载；没有一个世纪知道它，只知道它在自家丘陵的环绕之中。如今他们许久以前所订下的一切计划似乎尽成泡影，除了那以苜蓿蜜酿成的蜂蜜酒之外，他们看不到别的指望。他们便默然转向了酒。这确是一等佳酿。
 
 ===Original===
 And in a while new plans flashed clear in their minds, new schemes, new devices; and debates in the parliament of Erl flowed proudly on. And they would have made a plan and a policy; but Oth arose from his seat. There was in a flint-built house in the village of Erl an ancient chronicle, a volume bound in leather, and in it at certain seasons folk wrote all manner of things, the wisdom of farmers concerning the time to sow, the wisdom of hunters concerning the tracking of stags, and the wisdom of prophets that told of the way of Earth. From this Oth quoted now, two lines that he remembered on one of the aged pages; and all the rest of that page told of hoeing; these lines he said to the parliament of Erl as they sat with the mead before them at their table:
@@ -1968,25 +1968,25 @@ And then they planned no more, for either their minds were calmed by a certain a
 On the day that the hunted unicorn crossed the valley of Erl Alveric had wandered for over eleven years. For more than ten years, a company of six, they went by the backs of the houses by the edge of the fields we know, and camped at evenings with their queer material hung greyly on poles. And whether or not the strange romance of their quest mirrored itself in all the things about them, those camps of theirs seemed always the strangest thing in the landscape; and as evening grew greyer around them their romance and mystery grew.
 
 ===Chinese===
-被追逐的那只独角兽越过厄尔之谷的那一天，阿尔韦里克（Alveric）已经流浪了十一年有余。十年有余以来，一行六人，他们沿着我们所知原野边上那些屋舍的背后走，每到傍晚便扎营，把他们那些奇异的料子灰蒙蒙地挂在杆子上。无论他们这趟寻访那奇异的浪漫是否映照在了周围一切事物之上，他们的营帐始终像是那片风景里最古怪的事物；而当他们四周的暮色愈来愈灰，他们的浪漫与神秘也愈来愈浓。
+被追逐的那只独角兽越过厄尔之谷的那一天，阿尔韦里克已经流浪了十一年有余。十年有余以来，一行六人，他们沿着我们所知原野边上那些屋舍的背后走，每到傍晚便扎营，把他们那些奇异的料子灰蒙蒙地挂在杆子上。无论他们这趟寻访那奇异的浪漫是否映照在了周围一切事物之上，他们的营帐始终像是那片风景里最古怪的事物；而当他们四周的暮色愈来愈灰，他们的浪漫与神秘也愈来愈浓。
 
 ===Original===
 And for all the vehemence of Alveric's ambition they travelled leisurely and lazily: sometimes in a pleasant camp they stayed for three days; then they went strolling on. Nine or ten miles they would march and then they would camp again. Someday, Alveric felt sure in his heart, they would see that border of twilight, someday they would enter Elfland. And in Elfland he knew that time was not as here: he would meet Lirazel unaged in Elfland, with never one smile lost to the raging years, never a furrow worn by the ruin of time. This was his hope; and it led his queer company on from camp to camp, and cheered them round the fire in the lonely evenings, and brought them far to the north, travelling all along the edge of the fields we know, where all men's faces turned the other way, and the six wanderers went unseen and unheeded. Only the mind of Vand hung back from their hope, and more and more every year his reason denied the lure that was leading the rest. And then one day he lost his faith in Elfland. After that he only followed until a day when the wind was full of rain, and all were cold and wet and the horses weary; he left them then.
 
 ===Chinese===
-尽管阿尔韦里克的雄心如此炽烈，他们却从容而慵懒地行路：有时在一处宜人的营地里他们一连住上三天；然后又信步前行。他们走上九英里或十英里便再扎一处营。终有一日，阿尔韦里克心中笃信，他们会看见那道暮色的边境，终有一日他们会进入精灵国。而在精灵国，他知道时间与这里不同：他将在精灵国见到容颜不老的莉拉泽尔（Lirazel），未曾因肆虐的年岁而少去一个笑容，未曾因时光的摧折而添上一道皱纹。这便是他的希望；正是它引领着他那支古怪的队伍从一处营帐走向另一处营帐，在孤独的夜晚围着篝火为他们鼓劲，并把他们带到极远的北方，沿着我们所知原野的边缘一路行去——在那里，所有人的面孔都转向另一边，这六个流浪者走过无人看见，亦无人理会。唯独范德（Vand）的心从他们的希望中退缩了，一年甚于一年，他的理智否定着那引领其余人的诱惑。后来有一天，他对精灵国的信仰彻底丧失。此后他只是跟着，直到一个风雨交加的日子，众人又冷又湿，马匹也疲乏了；他便于那时离他们而去。
+尽管阿尔韦里克的雄心如此炽烈，他们却从容而慵懒地行路：有时在一处宜人的营地里他们一连住上三天；然后又信步前行。他们走上九英里或十英里便再扎一处营。终有一日，阿尔韦里克心中笃信，他们会看见那道暮色的边境，终有一日他们会进入精灵国。而在精灵国，他知道时间与这里不同：他将在精灵国见到容颜不老的莉拉泽尔，未曾因肆虐的年岁而少去一个笑容，未曾因时光的摧折而添上一道皱纹。这便是他的希望；正是它引领着他那支古怪的队伍从一处营帐走向另一处营帐，在孤独的夜晚围着篝火为他们鼓劲，并把他们带到极远的北方，沿着我们所知原野的边缘一路行去——在那里，所有人的面孔都转向另一边，这六个流浪者走过无人看见，亦无人理会。唯独范德的心从他们的希望中退缩了，一年甚于一年，他的理智否定着那引领其余人的诱惑。后来有一天，他对精灵国的信仰彻底丧失。此后他只是跟着，直到一个风雨交加的日子，众人又冷又湿，马匹也疲乏了；他便于那时离他们而去。
 
 ===Original===
 And Rannok followed because he had no hope in his heart and wished to wander from sorrow; until one day when all the blackbirds were singing in trees of the fields we know, and his hopelessness left him in the glittering sunshine, and he thought of the cosy homes and the haunts of men. And soon he too passed out of the camp one evening and set off for the pleasant lands.
 
 ===Chinese===
-而兰诺克（Rannok）之所以跟随，是因为他心中已无希望，只想从哀愁中远走漂泊；直到有一天，我们所知原野上的树上所有的乌鸫都在歌唱，他那无望之心在那闪烁的阳光中离他而去，他想起了那些温馨的人家与人类的聚居之地。不久之后，他也在某日傍晚悄然走出营地，动身往那片宜人的乡土去了。
+而兰诺克之所以跟随，是因为他心中已无希望，只想从哀愁中远走漂泊；直到有一天，我们所知原野上的树上所有的乌鸫都在歌唱，他那无望之心在那闪烁的阳光中离他而去，他想起了那些温馨的人家与人类的聚居之地。不久之后，他也在某日傍晚悄然走出营地，动身往那片宜人的乡土去了。
 
 ===Original===
 And now the four that were left were all of one mind, and under the wet coarse cloth that they hung on poles there was deep content in the evenings. For Alveric clung to his hope with all the strength of his race, that had once won Erl in old battles and held it for centuries long, and in the vacant minds of Niv and Zend this idea grew strong and big, like some rare flower that a gardener may plant by chance in a wild untended place. And Thyl sung of the hope; and all his wild fancies that roamed after song decked Alveric's quest with more and more of glamour. So all were of one mind. And greater quests whether mad or sane have prospered when this was so, and greater quests have failed when it was otherwise.
 
 ===Chinese===
-如今剩下的四个人心意相通，在他们挂于杆子上的那块粗湿布下，傍晚时分有着深深的满足。因为阿尔韦里克以他那族人的全部气力紧抱着他的希望——那一族曾在古时的战役中赢得厄尔，并世代据守数百年之久——而在尼夫（Niv）与曾德（Zend）那空空的心智中，这个念头生长得壮大而蓬勃，就像某个园丁偶或在一片无人照料的荒地里种下的一株罕有之花。而锡尔（Thyl）歌唱着这个希望；他一切追随歌吟而游荡的狂放想象，为阿尔韦里克的寻访增添了一层又一层的绮丽光彩。于是众人心意相通。而凡情形如此，无论疯狂或清醒，更宏大的远征都曾因此昌盛；情形若不然，更宏大的远征也曾因此功亏一篑。
+如今剩下的四个人心意相通，在他们挂于杆子上的那块粗湿布下，傍晚时分有着深深的满足。因为阿尔韦里克以他那族人的全部气力紧抱着他的希望——那一族曾在古时的战役中赢得厄尔，并世代据守数百年之久——而在尼夫与曾德那空空的心智中，这个念头生长得壮大而蓬勃，就像某个园丁偶或在一片无人照料的荒地里种下的一株罕有之花。而锡尔歌唱着这个希望；他一切追随歌吟而游荡的狂放想象，为阿尔韦里克的寻访增添了一层又一层的绮丽光彩。于是众人心意相通。而凡情形如此，无论疯狂或清醒，更宏大的远征都曾因此昌盛；情形若不然，更宏大的远征也曾因此功亏一篑。
 
 ===Original===
 They had gone northwards for years along the backs of those houses; and then one day they would turn eastwards, wherever a certain look in the sky or a touch of weirdness at evening, or a mere prophecy of Niv's, seemed to suggest a proximity of Elfland. Upon such occasions they would travel over the rocks, that for all those years lay bordering the fields we know, until Alveric saw that provisions for men and horses would barely bring them back to the houses of men. Then he would turn again, but Niv would have led them still onward over the rocks, for his enthusiasm grew as they went; and Thyl sang to them prophesying success; and Zend would say that he saw the peaks and the spires of Elfland; only Alveric was wise. And so they would come to the houses of men again, and buy more provisions. And Niv and Zend and Thyl would babble of the quest, pouring out the enthusiasm that burned in their hearts; but Alveric did not speak of it, for he had learned that men in those fields neither speak of nor look towards Elfland, although he had not learned why.
@@ -2028,7 +2028,7 @@ But when Alveric with his sword was far to the north the Elf King loosened the g
 And seldom the folk on those farms saw the unicorns, even dim in the gloaming, for their faces were turned forever away from Elfland. The wonder, the beauty, the glamour, the story of Elfland were for minds that had leisure to care for such things as these; but the crops needed these men, and the beasts that were not fabulous, and the thatch, and the hedges and a thousand things: barely at the end of each year they won their fight against winter: they knew well that if they let a thought of theirs turn but for a moment towards Elfland, its glory would grip them soon and take all their leisure away, and there would be no time left to mend thatch or hedge or to plough the fields we know. But Orion lured by the sound of the horns that blew from Elfland at evening, and that some elvish attuning of his ears to magical things caused him alone in all those fields to hear, came with his hounds to a field across which ran the frontier of twilight, and found the unicorns there late on an evening. And, slipping along a hedge of the little field with his hounds padding behind him, he came between a unicorn and the frontier and cut it off from Elfland. This was the unicorn that with flashing neck, covered with flecks of foam that shone silvery in the starlight, panting, harried and weary, came across the valley of Erl, like an inspiration, like a new dynasty to a custom-weary land, like news of a happier continent found far-off by suddenly returned seafaring men.
 
 ===Chinese===
-而那些农庄上的人很少看见独角兽，即便在暮霭中朦胧地瞥见也属难得，因为他们的脸永远朝着远离精灵国的方向。精灵国的奇观、精灵国的美、精灵国的魅力、精灵国的故事，都是留给那些有闲暇去在意这类事物的心智的；可庄稼需要这些人，那些并非传说之物的牲畜需要他们，茅草屋顶需要他们，树篱需要他们，还有千样事物：每到年终，他们不过是勉强打赢了与冬天的那场仗：他们深知，若是让自己的一个念头哪怕片刻转向精灵国，那片荣耀很快便会攫住他们，夺去他们全部的闲暇，到那时便再没有时间去补茅屋顶、修树篱，或耕我们所知的那些田地了。但奥利安（Orion）被薄暮时分从精灵国传来的号角声所引诱——他那双耳朵因某种精灵气质对神奇之物的调谐，使他成为那整片田野中唯一能听见这声音的人——带着他的群犬来到一块暮色边境横穿而过的田地，在一个傍晚较晚的时辰在那里发现了独角兽。他沿着那小块田地的一道树篱悄然前行，群犬在他身后轻轻踏步地跟着，他插到了一只独角兽与边境之间，切断了它归回精灵国的退路。这便是那只独角兽，它闪动着颈项，身上覆着在星光下银光闪闪的泡沫斑点，喘息着，被追赶得疲惫不堪，越过厄尔之谷而来，如同一道灵感，如同对一个倦于旧习的国土而言的一朝新朝，如同突然归来的水手在远方发现了一片更幸福的洲陆所带来的消息。
+而那些农庄上的人很少看见独角兽，即便在暮霭中朦胧地瞥见也属难得，因为他们的脸永远朝着远离精灵国的方向。精灵国的奇观、精灵国的美、精灵国的魅力、精灵国的故事，都是留给那些有闲暇去在意这类事物的心智的；可庄稼需要这些人，那些并非传说之物的牲畜需要他们，茅草屋顶需要他们，树篱需要他们，还有千样事物：每到年终，他们不过是勉强打赢了与冬天的那场仗：他们深知，若是让自己的一个念头哪怕片刻转向精灵国，那片荣耀很快便会攫住他们，夺去他们全部的闲暇，到那时便再没有时间去补茅屋顶、修树篱，或耕我们所知的那些田地了。但奥利安被薄暮时分从精灵国传来的号角声所引诱——他那双耳朵因某种精灵气质对神奇之物的调谐，使他成为那整片田野中唯一能听见这声音的人——带着他的群犬来到一块暮色边境横穿而过的田地，在一个傍晚较晚的时辰在那里发现了独角兽。他沿着那小块田地的一道树篱悄然前行，群犬在他身后轻轻踏步地跟着，他插到了一只独角兽与边境之间，切断了它归回精灵国的退路。这便是那只独角兽，它闪动着颈项，身上覆着在星光下银光闪闪的泡沫斑点，喘息着，被追赶得疲惫不堪，越过厄尔之谷而来，如同一道灵感，如同对一个倦于旧习的国土而言的一朝新朝，如同突然归来的水手在远方发现了一片更幸福的洲陆所带来的消息。
 
 ## XIX Twelve Old Men Without Magic / 十九 没有魔法的十二位老人
 
@@ -2048,7 +2048,7 @@ And some agreed and held that their plans had come to fruition.
 But others said that the beast went by in the starlight, if beast it were, and who could say it was a unicorn? And one said that in the starlight it was hard to see it at all, and another said unicorns were hard to recognize. And then they began to discuss the size and shape of these beasts, and all the known legends that told of them, and came no nearer to agreeing together whether or not their lord had hunted a unicorn. Till at last Narl seeing that they would not thus come by the truth, and deeming it necessary that the fact should be established one way or the other forever, rose up and told them that the time had come for the vote. So by a method they had of casting shells of various colours into a horn that was passed from man to man, they voted about the unicorn as Narl had commanded. And a hush fell, and Narl counted. And it was seen to have been established by vote that there had been no unicorn.
 
 ===Chinese===
-一两天之后，在纳尔（Narl）的铁匠铺里，厄尔议会又一次聚齐了，众人围坐于一只只蜂蜜酒杯之旁，议论着那只独角兽。有人欢欣，说奥利安（Orion）是通魔法的，因为独角兽本是魔法一族，来自我们所知的原野之外。
+一两天之后，在纳尔的铁匠铺里，厄尔议会又一次聚齐了，众人围坐于一只只蜂蜜酒杯之旁，议论着那只独角兽。有人欢欣，说奥利安是通魔法的，因为独角兽本是魔法一族，来自我们所知的原野之外。
 
 「所以，」一人说道，「他去过那些我们不宜提起的土地，是通魔法的，正如一切栖身于那边的物事都是通魔法的。」
 
@@ -2164,7 +2164,7 @@ Thus Orion came home over the downs in the night, till he saw the valley before 
 This was the horn that was sent in later years as a gift from the Pope to King Francis. Benvenuto Cellini tells of it in his memoirs. He tells how Pope Clement sent for him and a certain Tobbia, and ordered them to make designs for the setting of a unicorn’s horn, the finest ever seen. Judge then of Orion’s delight when the horn of the first unicorn he ever took was such as to be esteemed generations later the finest ever seen, and in no less a city than Rome, with all her opportunities to acquire and compare such things. For a number of these curious horns must have been available for the Pope to have selected for the gift the finest ever seen; but in the simpler days of my story the rarity of the horn was so great that unicorns were still considered fabulous. The year of the gift to King Francis would be about 1530, the horn being mounted in gold; and the contract went to Tobbia and not to Benvenuto Cellini. I mention the date because there are those who care little for a tale if it be not here and there supported by history, and who even in history care more for fact than philosophy. If any such reader have followed the fortunes of Orion so far he will be hungry by now for a date or a historical fact. As for the date, I give him 1530. While for the historical fact I select that generous gift recorded by Benvenuto Cellini, because it may well be that just where he came to unicorns such a reader may have felt furthest away from history and have felt loneliest just at this point for want of historical things. How the unicorn’s horn found its way from the Castle of Erl, and in what hands it wandered, and how it came at last to the City of Rome, would of course make another book.
 
 ===Chinese===
-这就是多年以后教皇当作礼物赠予弗朗西斯王的那支角。本韦努托·切利尼（Benvenuto Cellini）在他的回忆录里曾提及它。他讲到教皇克雷芒（Pope Clement）如何把他和一个名叫托比亚（Tobbia）的人一并召去，命他们为一只独角兽的角——旷世所见最精的一只——设计镶座。请想见奥利安该有多欣喜罢：他所猎得的第一只独角兽，其角竟能在数代之后仍被推崇为世间仅见之最精者，而评判之地非他，正是罗马——那样一座大有途径搜求、比照此等珍奇之城。因为教皇既能从中拣出最精的一只作礼物，则当时可供挑选的此类奇角想必不在少数；然而在我这故事所处的较为古朴的年代，此角之珍稀，到了独角兽尚被视作传说之物的地步。赠角于弗朗西斯王一事，其年约当1530，角以黄金镶嵌；而这桩活计终究落到了托比亚手中，并未交给本韦努托·切利尼。我之所以提及此年份，是因为世间有那么一种人：若非这里那里有史实为之佐证，他们便对一桩故事兴致缺缺；而即便在史书之中，他们看重的亦是事实，而非义理。这样的读者若一路追随奥利安的际遇读到此处，此刻必已渴盼着一个日期、一桩史实了。至于日期，我给他1530。至于史实，我则选取本韦努托·切利尼所记载的那桩慷慨的馈赠——因为很可能恰恰在读到独角兽这一节时，这样的读者最觉自己远离了历史，也正是在此处，因缺乏史实之物而最感孤寂。至于那独角兽的角是怎样从厄尔城堡辗转流出，又曾流落过何人之手，最终怎样到了罗马城——那自然会是另外一本书的事了。
+这就是多年以后教皇当作礼物赠予弗朗西斯王的那支角。本韦努托·切利尼在他的回忆录里曾提及它。他讲到教皇克雷芒如何把他和一个名叫托比亚的人一并召去，命他们为一只独角兽的角——旷世所见最精的一只——设计镶座。请想见奥利安该有多欣喜罢：他所猎得的第一只独角兽，其角竟能在数代之后仍被推崇为世间仅见之最精者，而评判之地非他，正是罗马——那样一座大有途径搜求、比照此等珍奇之城。因为教皇既能从中拣出最精的一只作礼物，则当时可供挑选的此类奇角想必不在少数；然而在我这故事所处的较为古朴的年代，此角之珍稀，到了独角兽尚被视作传说之物的地步。赠角于弗朗西斯王一事，其年约当1530，角以黄金镶嵌；而这桩活计终究落到了托比亚手中，并未交给本韦努托·切利尼。我之所以提及此年份，是因为世间有那么一种人：若非这里那里有史实为之佐证，他们便对一桩故事兴致缺缺；而即便在史书之中，他们看重的亦是事实，而非义理。这样的读者若一路追随奥利安的际遇读到此处，此刻必已渴盼着一个日期、一桩史实了。至于日期，我给他1530。至于史实，我则选取本韦努托·切利尼所记载的那桩慷慨的馈赠——因为很可能恰恰在读到独角兽这一节时，这样的读者最觉自己远离了历史，也正是在此处，因缺乏史实之物而最感孤寂。至于那独角兽的角是怎样从厄尔城堡辗转流出，又曾流落过何人之手，最终怎样到了罗马城——那自然会是另外一本书的事了。
 
 ===Original===
 But all that I need say now about that horn is that Orion took the whole head to Threl, who took off the skin and washed it and boiled the skull for hours, and replaced the skin and stuffed the neck with straw; and Orion set it in the midmost place among all the heads that hung in the high hall. And the rumour went all through Erl, as swift as unicorns gallop, telling of this fine horn that Orion had won. So that the parliament of Erl met again in the forge of Narl. They sat at the table there debating the rumour; and others besides Threl had seen the head. And at first, for the sake of old divisions, some held to their opinion that there had been no unicorn. They drank Narl’s goodly mead and argued against the monster. But after a while, whether Threl’s argument convinced them, or whether as is more likely, they yielded from generosity, which arose like a beautiful flower out of the mellow mead, whatever it was the debate of those that opposed the unicorn languished, and when the vote was put it was declared that Orion had killed a unicorn, which he had hunted hither from beyond the fields we know.
@@ -2176,7 +2176,7 @@ But all that I need say now about that horn is that Orion took the whole head to
 And at this they all rejoiced; for they saw at last the magic for which they had longed, and for which they had planned so many years ago, when all were younger and had had more hope in their plans. And as soon as the vote was taken Narl brought out more mead, and they drank again to mark the happy occasion: for magic at last, said they, had come on Orion, and a glorious future surely awaited Erl. And the long room and the candles and the friendly men and the deep comfort of mead made it easy to look a little way forward into time and to see a year or so that had not yet come, and to see coming glories glowing a little way off. And they told again of the days, but nearer now, when the distant lands should hear of the vale they loved: they told again of the fame of the fields of Erl going from city to city. One praised its castle, another its huge high downs, another the vale itself all hidden from every land, another the dear quaint houses built by an olden folk, another the deep of the woods that lay over the skyline; and all spoke of the time when the wide world should hear of it all, because of the magic that there was in Orion; for they knew that the world has a quick ear for magic, and always turns toward the wonderful even though it be nearly asleep. Their voices were high, praising magic, telling again of the unicorn, glorying in the future of Erl, when suddenly in the doorway stood the Freer. He was there in his long white robe with its trimming of mauve, in the door with the night behind him. As they looked, in the light of their candles, they could see he was wearing an emblem, on a chain of gold round his neck. Narl bade him welcome, some moved a chair to the table; but he had heard them speak of the unicorn. He lifted his voice from where he stood, and addressed them. “Cursed be unicorns,” he said, “and all their ways, and all things that be magic.”
 
 ===Chinese===
-众人于是皆大欢喜；因为他们终于亲眼看见了自己曾久久渴望、许多年前便已为之谋划的那桩魔法——那时众人都还年轻，对自己的谋划还怀有更多的希冀。表决一毕，纳尔便又搬出更多的蜂蜜酒，他们再次痛饮以志此喜庆之时：因为，他们说，魔法终于降临到了奥利安身上，光辉的未来一定正等着厄尔。长长的屋子、烛光、友善的人们，以及蜂蜜酒所带来的深深慰藉，使人很容易向前眺望一小段时光，看见尚未到来的那么一两年，看见正在不远处隐隐发光的即将来临的荣光。他们再次说起那些日子——如今是更近了——那时远方的土地将听闻他们所爱的这个山谷：他们再次说起厄尔原野的声名将如何从一座城传到另一座城。一人称赞它的城堡，一人称赞它那辽阔高耸的丘陵，又一人称赞山谷本身——它藏得对诸邦之地全然不见，再一人称赞那些由古老之民所建的可爱而古趣的屋舍，还有一人称赞那越过天际线延展的幽深树林；众人都在谈论着那个时辰：有朝一日广阔的世界将这一切尽皆听闻，全因奥利安身上的那桩魔法；因为他们知道，世人对魔法的耳朵向来灵敏，纵然几近酣眠，也总会转向那神奇之物。他们的嗓音高亢，赞美着魔法，再次说起那独角兽，为厄尔的未来而得意洋洋——就在这时，教士（the Freer）突然出现在了门口。他就在那里，穿着他那缀有淡紫色饰边的白色长袍，立在门口，身后便是黑夜。借着烛光望去，他们能看见他颈间一条金链上挂着一枚徽记。纳尔向他道了声欢迎，有人搬了把椅子到桌前；可他已经听见了他们说起独角兽。他从他所立之处提高了嗓音，向众人开口。「愿独角兽受诅咒，」他说，「以及它们的一切行径，以及一切属魔法之物。」
+众人于是皆大欢喜；因为他们终于亲眼看见了自己曾久久渴望、许多年前便已为之谋划的那桩魔法——那时众人都还年轻，对自己的谋划还怀有更多的希冀。表决一毕，纳尔便又搬出更多的蜂蜜酒，他们再次痛饮以志此喜庆之时：因为，他们说，魔法终于降临到了奥利安身上，光辉的未来一定正等着厄尔。长长的屋子、烛光、友善的人们，以及蜂蜜酒所带来的深深慰藉，使人很容易向前眺望一小段时光，看见尚未到来的那么一两年，看见正在不远处隐隐发光的即将来临的荣光。他们再次说起那些日子——如今是更近了——那时远方的土地将听闻他们所爱的这个山谷：他们再次说起厄尔原野的声名将如何从一座城传到另一座城。一人称赞它的城堡，一人称赞它那辽阔高耸的丘陵，又一人称赞山谷本身——它藏得对诸邦之地全然不见，再一人称赞那些由古老之民所建的可爱而古趣的屋舍，还有一人称赞那越过天际线延展的幽深树林；众人都在谈论着那个时辰：有朝一日广阔的世界将这一切尽皆听闻，全因奥利安身上的那桩魔法；因为他们知道，世人对魔法的耳朵向来灵敏，纵然几近酣眠，也总会转向那神奇之物。他们的嗓音高亢，赞美着魔法，再次说起那独角兽，为厄尔的未来而得意洋洋——就在这时，教士突然出现在了门口。他就在那里，穿着他那缀有淡紫色饰边的白色长袍，立在门口，身后便是黑夜。借着烛光望去，他们能看见他颈间一条金链上挂着一枚徽记。纳尔向他道了声欢迎，有人搬了把椅子到桌前；可他已经听见了他们说起独角兽。他从他所立之处提高了嗓音，向众人开口。「愿独角兽受诅咒，」他说，「以及它们的一切行径，以及一切属魔法之物。」
 
 ===Original===
 In the awe that suddenly changed the mellow room one cried: “Master! Curse not us!”
@@ -2200,7 +2200,7 @@ And they thought of the sleekness of the unicorn’s hide, his swiftness, the gr
 
 他停了一下，好让他们弃绝独角兽，自己则一动不动地立在门口，严厉地凝视着屋内。
 
-他们却想起那独角兽皮毛的光润、它的迅捷、它颈项的优雅，以及它在傍晚经过厄尔身旁时缓步跑过时那朦胧的美。他们想起它那雄壮而可畏的角；他们记起那些讲述它的古老歌谣。他们不安地沉默而坐，不肯弃绝那独角兽。
+他们却想起那独角兽皮毛的光润、它的迅捷、它颈项的优雅，以及它在傍晚经过厄尔身旁缓步跑过时那朦胧的美。他们想起它那雄壮而可畏的角；他们记起那些讲述它的古老歌谣。他们不安地沉默而坐，不肯弃绝那独角兽。
 
 ===Original===
 And the Freer knew what they thought and he raised his hand again, clear in the candlelight with the night behind him. “Curst be their speed,” he said, “and their sleek white hide; curst be their beauty and all that they have of magic, and everything that walks by enchanted streams.”
@@ -2238,7 +2238,7 @@ The Freer on his homeward way heard that cry of Magic, he gathered his sacred ro
 And on that day Orion rested his hounds. But the next day he rose early and went to his kennels and loosened the joyous hounds in the shining morning, and led them out of the valley and over the downs towards the frontier of twilight again. And he took his bow with him no more, but only his sword and his whip; for he had come to love the joy of his fifteen hounds when they hunted the one-horned monster, and felt that he shared the joy of every hound; while to shoot one with an arrow would be but a single joy.
 
 ===Chinese===
-那一日奥利安（Orion）让他的群犬歇息。次日他早早起身，去到犬舍，在那明亮的晨光中放开欢腾的群犬，领它们出了山谷，越过丘陵，再次向那暮色的边境而去。他不再随身带弓，只带了剑与鞭；因为他已爱上他那十五只猎犬追逐那独角怪兽时的欢腾，觉得自己分享了每一只犬的欢愉；而以一箭将它射倒，不过是一己之快罢了。
+那一日奥利安让他的群犬歇息。次日他早早起身，去到犬舍，在那明亮的晨光中放开欢腾的群犬，领它们出了山谷，越过丘陵，再次向那暮色的边境而去。他不再随身带弓，只带了剑与鞭；因为他已爱上他那十五只猎犬追逐那独角怪兽时的欢腾，觉得自己分享了每一只犬的欢愉；而以一箭将它射倒，不过是一己之快罢了。
 
 ===Original===
 All day he went over the fields, greeting some farmer here and there, or worker in the field, and gaining greetings in return, and good wishes for sport. But when evening came and he was near the frontier, fewer and fewer greeted him as he passed, for he was manifestly travelling where none went, whence even their thoughts held back. So he went lonely, yet cheered by his eager thoughts, and happy in the comradeship of his hounds; and both his thoughts and his hounds were all for the chase.
@@ -2268,7 +2268,7 @@ A dog barked far away: a cart, the sole sound on an empty road, went homeward we
 And standing gazing there so long, that curious boundary began to lure him till his thoughts went roaming with its wandering lights and he desired the peaks of Elfland. And well they knew that lure who dwelt on those farms lying all along the edge of the fields we know, and wisely kept their eyes turned ever away from that wonder that lay with its marvel of colours so near to the backs of their houses. For there was a beauty in it such as is not in all our fields; and it is told those farmers in youth how, if they gaze upon those wandering lights, there will remain no joy for them in the goodly fields, the fine, brown furrows or the waves of wheat, or in any things of ours; but their hearts will be far from here with elfin things, yearning always for unknown mountains and for folk not blessed by the Freer.
 
 ===Chinese===
-他那样久立着凝望，那奇异的边界竟开始引诱起他来，直到他的思绪随那游移的光华一同漫游，他开始渴慕起精灵国的群峰。那些居于我们所知原野之边缘、沿那一带散布的农庄上的人，最熟悉这等诱惑；他们明智地始终把目光从那奇景之上移开——那奇景以其斑斓的妙色，就近横陈在他们屋后。因为那其中有一种为吾人全部原野所无的美；那些农夫在年少之时便被人告知：倘若他们凝望那些游移之光，便再不能从那丰饶的田野、那齐整褐色的犁沟、那如波的麦浪，或我们人世的任何事物之中寻得欢悦；他们的心将远离此土，系于精灵之物，永远渴慕着未知的群山，以及那未受教士（the Freer）祝福之民。
+他那样久立着凝望，那奇异的边界竟开始引诱起他来，直到他的思绪随那游移的光华一同漫游，他开始渴慕起精灵国的群峰。那些居于我们所知原野之边缘、沿那一带散布的农庄上的人，最熟悉这等诱惑；他们明智地始终把目光从那奇景之上移开——那奇景以其斑斓的妙色，就近横陈在他们屋后。因为那其中有一种为吾人全部原野所无的美；那些农夫在年少之时便被人告知：倘若他们凝望那些游移之光，便再不能从那丰饶的田野、那齐整褐色的犁沟、那如波的麦浪，或我们人世的任何事物之中寻得欢悦；他们的心将远离此土，系于精灵之物，永远渴慕着未知的群山，以及那未受教士祝福之民。
 
 ===Original===
 And standing now, while our earthly evening waned, upon the very edge of that magical twilight, the things of Earth rushed swiftly from his remembrance, and suddenly all his care was for elfin things. Of all the folk that trod the paths of men he remembered only his mother, and suddenly knew, as though the twilight had told him, that she was enchanted and he of a magical line. And none had told him this, but he knew it now.
@@ -2570,7 +2570,7 @@ He passed a white farmhouse with a little window towards him that shone bright y
 And long before the stars had paled from any touch of the dawn he came to the barrier that divides our fields from the home of such things as him, and leaping forward out of the earthly night, and high through the barrier of twilight, he arrived on all fours on his natal soil in the ageless day of Elfland. Through the gorgeous beauty of that heavy air that outshines our lakes at sunrise, and leaves all our colours pale, he scampered full of the news he had with which to astonish his kith. He came to the moors of the trolls where they dwell in their queer habitations, and uttered the squeaks as he went whereby the trolls summon their folk; and he came to the forest in which the trolls have made dwellings in boles of enormous trees; for there be trolls of the forest and trolls of the moor, two tribes that are friendly and kin; and there he uttered again the squeaks of the trolls’ summons. And soon there was a rustling of flowers throughout the deeps of the forest, as though all four winds were blowing, and the rustling grew and grew, and the trolls appeared, and sat down one by one near Lurulu. And still the rustling grew, troubling the whole wood, and the brown trolls poured on and sat down round Lurulu. From many a tree-bole, and hollows thick with fern, they came tumbling in; and from the high thin gomaks afar on the moors, to name as are named in Elfland those queer habitations for which there is no earthly name, the odd grey cloth-like material draped tent-wise about a pole. They gathered about him in the dim but glittering light that floated amongst the fronds of those magical trees, whose soaring trunks outdistanced our eldest pines, and shone on the spikes of cacti of which our world little dreams. And when the brown mass of the trolls was all gathered there, till the floor of the forest looked as though an autumn had come to Elfland, strayed out of the fields we know, and when all the rustling had ceased and the silence was heavy again as it had been for ages, Lurulu spoke to them telling them tales of time.
 
 ===Chinese===
-而在群星尚未因晨曦的任何一触而黯淡之前许久，他已来到那道将我们的原野与他这类生灵的故土隔开的屏障之前；他从人间的夜里纵身向前，高高跃过暮色的屏障，四肢着地落在了他那诞生的土地上，落在了精灵国那无岁月之别的白昼之中。穿过那沉重空气中华美的光景——那光景胜过我们日出时的湖泊，使我们一切颜色都显得黯淡——他一路蹦跳疾行，满心装着那足以令他同类惊骇的消息。他来到巨怪们的荒原，那里是他们那些奇怪住所所在之处，一边走一边发出巨怪召唤同类时所用的那种吱吱之声；他又来到那片森林，巨怪们在那里的巨树树干中安了家；因为既有林中之巨怪，亦有荒原之巨怪，这是两族友善而相亲的部族；于是他在那里又一次发出巨怪召唤的吱吱之声。不久，森林深处便响起了一阵花朵的沙沙声，仿佛四方之风齐起，沙沙声愈来愈响，巨怪们出现了，一个接一个地在卢鲁鲁身旁坐下。沙沙声仍在增长，搅动了整片林地，棕褐色的巨怪们源源不绝地涌来，围着卢鲁鲁坐下。从许多一个树洞、从蕨草茂密的凹地中，他们翻滚着涌入；从荒原上远远的、高而单薄的戈马克——这是在精灵国里对那些怪异居所的称呼，它们在人间并无名字，那是一种奇异的灰色布状物，如帐篷般披挂在一根杆子上——他们亦纷纷而来。他们在那漂浮于神奇树木的蕨叶之间的朦胧却熠熠的光里聚拢在他身边，那些树木高耸的树干把我们最古老的松树都比了下去，那光也照在那些我们的世界难得梦见的仙人掌的尖刺之上。当那一大群棕褐色的巨怪尽数聚在那里，直到林地之上仿佛有一秋悄然降临精灵国，是从我们所知的原野误入此地；当一切沙沙声都已止息，寂静又如亘古以来那般沉重之时，卢鲁鲁对他们说话了，给他们讲述时光的故事。
+而在群星尚未因晨曦的任何一触而黯淡之前许久，他已来到那道将我们的原野与他这类生灵的故土隔开的屏障之前；他从人间的夜里纵身向前，高高跃过暮色的屏障，四肢着地落在了他那诞生的土地上，落在了精灵国那无岁月之别的白昼之中。穿过那沉重空气中华美的光景——那光景胜过我们日出时的湖泊，使我们一切颜色都显得黯淡——他一路蹦跳疾行，满心装着那足以令他同类惊骇的消息。他来到巨怪们的荒原，那里是他们那些奇怪住所所在之处，一边走一边发出巨怪召唤同类时所用的那种吱吱之声；他又来到那片森林，巨怪们在那里的巨树树干中安了家；因为既有林中之巨怪，亦有荒原之巨怪，这是两族友善而相亲的部族；于是他在那里又一次发出巨怪召唤的吱吱之声。不久，森林深处便响起了一阵花朵的沙沙声，仿佛四方之风齐起，沙沙声愈来愈响，巨怪们出现了，一个接一个地在卢鲁鲁身旁坐下。沙沙声仍在增长，搅动了整片林地，棕褐色的巨怪们源源不绝地涌来，围着卢鲁鲁坐下。从许多树洞、从蕨草茂密的凹地中，他们翻滚着涌入；从荒原上远远的、高而单薄的戈马克——这是在精灵国里对那些怪异居所的称呼，它们在人间并无名字，那是一种奇异的灰色布状物，如帐篷般披挂在一根杆子上——他们亦纷纷而来。他们在那漂浮于神奇树木的蕨叶之间的朦胧却熠熠的光里聚拢在他身边，那些树木高耸的树干把我们最古老的松树都比了下去，那光也照在那些我们的世界难得梦见的仙人掌的尖刺之上。当那一大群棕褐色的巨怪尽数聚在那里，直到林地之上仿佛有一秋悄然降临精灵国，是从我们所知的原野误入此地；当一切沙沙声都已止息，寂静又如亘古以来那般沉重之时，卢鲁鲁对他们说话了，给他们讲述时光的故事。
 
 ===Original===
 Never before had such tales been heard in Elfland. Trolls had appeared before in the fields we know, and had come back wondering: but Lurulu amongst the houses of Erl had been in the midst of men; and time, as he told the trolls, moved in the village with more wonderful speed than ever it did in the grass of the fields of Earth. He told how the light moved, he told of shadows, he told how the air was white and bright and pale; he told how for a little while Earth began to grow like Elfland, with a kinder light and the beginning of colours, and then just as one thought of home the light would blink away and the colours be gone. He told of stars. He told of cows and goats and the moon, three horned creatures that he found curious. He had found more wonder in Earth than we remember, though we also saw these things once for the first time; and out of the wonder he felt at the ways of the fields we know, he made many a tale that held the inquisitive trolls and gripped them silent upon the floor of the forest, as though they were indeed a fall of brown leaves in October that a frost had suddenly bound. They heard of chimneys and carts for the first time: with a thrill they heard of windmills. They listened spellbound to the ways of men; and every now and then, as when he told of hats, there ran through the forest a wave of little yelps of laughter.
@@ -2660,7 +2660,7 @@ And Lurulu argued no more. It was not a time for argument, for the trolls were t
 I do not wish to write the things that Lurulu said of man, lest I should hurt my reader’s self-esteem, and thereby injure him or her whom I seek only to entertain; but all the forest rippled and squealed with laughter. And the grizzled troll was able to say no more to check the curiosity which was growing in all that multitude to see who it was that lived in houses and had a hat immediately above him and a chimney higher up, and spoke to dogs and would not speak to pigs, and whose gravity was funnier than anything trolls could do. And the whim was on all those trolls to go at once to Earth, and see pigs and carts and windmills and laugh at man. And Lurulu who had told Orion that he would bring a score of trolls, was hard set to keep the whole brown mass from coming, so quickly change the moods and whims of the trolls: had he let them all have their way there were no trolls left in Elfland, for even the grizzled troll had changed his mind with the rest. Fifty he chose and led them towards Earth’s perilous frontier; and away they scurried out of the gloom of the forest, as a whirl of brown oak-leaves scurries on days of November’s worst.
 
 ===Chinese===
-我不愿写下卢鲁鲁所说关于人的那些话，唯恐伤了读者的自尊，从而伤害了我一心只想取悦的他或她；然而整片森林都为之起伏，为之尖叫大笑。那斑白的巨怪再也说不出什么来阻止那在所有这群巨怪中日益增长的好奇心了——他们想知道究竟是谁住在屋子里、头顶上立刻便有一顶帽子、再往上还有一根烟囱，对狗说话却不肯对猪说话，而他们的那副庄重比巨怪们所能做出的任何事都更滑稽。一时所有的巨怪都起了这般兴致，要立刻到人间去，去看猪、去看马车和风车，去嗤笑人。而卢鲁鲁——他曾对奥利安说过他会带一打巨怪回来——此刻却煞费气力地阻止那一整群棕褐色的巨怪全都跟来，因为巨怪们的性子和兴致变得那样快：倘若他由着他们全都如愿，精灵国里便一只巨怪也不剩了，因为连那斑白的巨怪也和其余的一起改了主意。他挑了五十只，引领他们朝人间那险恶的边境走去；他们便一窝蜂地窜出森林的幽暗，正如一团棕色的橡叶在十一月最恶劣的日子里随风乱窜。
+我不愿写下卢鲁鲁所说关于人的那些话，唯恐伤了读者的自尊，从而伤害了我一心只想取悦的他或她；然而整片森林都为之起伏，为之尖叫大笑。那斑白的巨怪再也说不出什么来阻止那在所有这群巨怪中日益增长的好奇心了——他们想知道究竟是谁住在屋子里、头顶上立刻便有一顶帽子、再往上还有一根烟囱，对狗说话却不肯对猪说话，而他们的那副庄重比巨怪们所能做出的任何事都更滑稽。一时所有的巨怪都起了这般兴致，要立刻到人间去，去看猪、去看马车和风车，去嗤笑人。而卢鲁鲁——他曾对奥利安说过他会带二十只巨怪回来——此刻却煞费气力地阻止那一整群棕褐色的巨怪全都跟来，因为巨怪们的性子和兴致变得那样快：倘若他由着他们全都如愿，精灵国里便一只巨怪也不剩了，因为连那斑白的巨怪也和其余的一起改了主意。他挑了五十只，引领他们朝人间那险恶的边境走去；他们便一窝蜂地窜出森林的幽暗，正如一团棕色的橡叶在十一月最恶劣的日子里随风乱窜。
 
 ## XXV Lirazel Remembers the Fields We Know / 二十五 莉拉泽尔想起我们所知的原野
 
@@ -2740,7 +2740,7 @@ Northward to lonely lands through wearying years Alveric wandered, where windy f
 So day by day and season after season that company wandered on, the lonely mateless man, the moonstruck lad and the madman, and that old grey tent with its long twisted pole. And all the stars became known to them, and all the four winds familiar, and rain and mist and hail, but the flow of yellow windows all warm and welcome at night they knew only to say farewell to: with the earliest light in the first chill of dawn Alveric would awake from impatient dreams, and Niv would arise shouting, and away they would go upon their crazed crusade before any sign of awakening appeared on the quiet dim gables. And every morning Niv prophesied that they would surely find Elfland; and the days wore away and the years.
 
 ===Chinese===
-岁岁年年，阿尔韦里克（Alveric）向北漂泊，走入寂寥之地；他那灰白枯瘦的帐篷被风吹得支离破碎，给清冷的暮色平添一层阴郁。孤零零的田庄上，人家在屋中点起灯火，干草垛在苍绿色的天幕前渐渐化作黑影，那时人们有时会听见尼夫（Niv）与曾德（Zend）的木槌声，清晰地穿过那片再无他人涉足之地的静谧，传进耳中。他们的孩子趴在窗前，想看看是不是有星星落下来，却也许会瞥见那顶古怪的灰色帐篷的影儿，在最后一道树篱之上扬着它的破片飘荡——而片刻之前那里还只有暮霭的灰。次日清晨便有种种揣测与惊异，有孩子们的欢喜与畏惧，有长辈们讲给他们听的故事，有偷偷摸摸地探到人间田野尽头去的小小冒险，有从最后一道树篱昏绿的缝隙间怯怯地东张西望（虽说朝东望是被禁止的），还有种种传闻与期盼；这一切都被那来自东方的奇事搅在一起，就此沉入传说，在那个清晨之后还流传了许多年；而阿尔韦里克和他的帐篷，早已不见了踪影。
+岁岁年年，阿尔韦里克向北漂泊，走入寂寥之地；他那灰白枯瘦的帐篷被风吹得支离破碎，给清冷的暮色平添一层阴郁。孤零零的田庄上，人家在屋中点起灯火，干草垛在苍绿色的天幕前渐渐化作黑影，那时人们有时会听见尼夫与曾德的木槌声，清晰地穿过那片再无他人涉足之地的静谧，传进耳中。他们的孩子趴在窗前，想看看是不是有星星落下来，却也许会瞥见那顶古怪的灰色帐篷的影儿，在最后一道树篱之上扬着它的破片飘荡——而片刻之前那里还只有暮霭的灰。次日清晨便有种种揣测与惊异，有孩子们的欢喜与畏惧，有长辈们讲给他们听的故事，有偷偷摸摸地探到人间田野尽头去的小小冒险，有从最后一道树篱昏绿的缝隙间怯怯地东张西望（虽说朝东望是被禁止的），还有种种传闻与期盼；这一切都被那来自东方的奇事搅在一起，就此沉入传说，在那个清晨之后还流传了许多年；而阿尔韦里克和他的帐篷，早已不见了踪影。
 
 日复一日，季复一季，这一行人就这样走下去：那孤身无伴的男子，那中了月魔的少年，那疯子，还有那顶灰白旧帐篷和它那根又长又扭曲的帐杆。所有的星宿他们都认识了，四方的风也全都熟稔，还有雨、雾、冰雹；唯有夜里那一扇扇泄出暖光、满含欢迎的黄灿灿的窗户，他们只懂得与之作别：黎明的第一缕清寒之光初现时，阿尔韦里克便从不耐烦的梦中醒来，尼夫一跃而起大声呼喝，于是他们便在那一片静谧昏暗的山墙还毫无醒觉之象以前，踏上这疯狂的远征。每个早晨尼夫都预言他们必能寻见精灵国；而日子一天天磨蚀，岁月一年年流逝。
 
@@ -2750,7 +2750,7 @@ Thyl had long left them; Thyl who prophesied victory to them in burning song, wh
 The horses were dead; Niv and Zend carried all they had on the pole. Many years had gone. One autumn morning Alveric left the camp to go to the houses of men. Niv and Zend eyed each other. Why should Alveric seek to ask the way of others? For somehow or other their mad minds knew his purpose more swiftly than sane intuitions. Had he not Niv’s prophecies to guide him, and the things that Zend had been told on oath by the full moon?
 
 ===Chinese===
-锡尔（Thyl）早已离他们而去；那个曾在烈火般的歌中为他们预言胜利的锡尔，那个在最冷的夜里鼓舞过阿尔韦里克、领他走过最崎岖的路途的锡尔，某天傍晚忽然唱起了一个少女头发的歌——这本该是引领他们漂泊的人啊。后来有一天，在暮霭之中，一只乌鸫正唱着，五月花盛开绵延数里，他便转身奔人间的宅舍而去，娶了那少女，从此再不是任何流浪者之队中的人了。
+锡尔早已离他们而去；那个曾在烈火般的歌中为他们预言胜利的锡尔，那个在最冷的夜里鼓舞过阿尔韦里克、领他走过最崎岖的路途的锡尔，某天傍晚忽然唱起了一个少女头发的歌——这本该是引领他们漂泊的人啊。后来有一天，在暮霭之中，一只乌鸫正唱着，五月花盛开绵延数里，他便转身奔人间的宅舍而去，娶了那少女，从此再不是任何流浪者之队中的人了。
 
 马都死了；尼夫和曾德把他们所有的一切都挑在那根帐杆上。许多年过去了。一个秋日的清晨，阿尔韦里克离开营地，往人间的宅舍去。尼夫和曾德对望一眼。阿尔韦里克何必去问旁人路呢？因为不知怎的，他们那疯癫的心智比清醒的直觉更快地便猜到了他的用意。难道他没有尼夫的预言可作指引，没有曾德听满月起誓所闻的那些话么？
 
@@ -2786,7 +2786,7 @@ The wizard had on a silken cloak of black, which he held to be due to the future
 ===Chinese===
 阿尔韦里克穿过人们耕种的田野，走过那等候着昏星升起的苍白空气，来到了巫师塔那扇深色的橡木门前，一阵阵微风掠过，桃金娘便轻轻拂着门扉。一个年轻的巫术学徒开了门，沿着那段老鼠比人更熟稔的古老木梯，把阿尔韦里克领到了巫师楼上的房间。
 
-巫师披着一件黑色丝质斗篷，他认为这是对未来应尽的礼数；少了它，他便不肯探问将临的岁月。等那年轻的学徒退下，他便走向高几上的一卷书，从书页间抬起头来问阿尔韦里克，他要从未来寻求什么。阿尔韦里克便问他：自己当如何才能抵达精灵国。于是巫师翻开那部大书暗沉的封皮，翻动其中的书页，有很长一段时间，他所翻过的页上全是一片空白，但再翻到书的更深处，便现出许多文字，只是其字形为阿尔韦里克平生所未见。巫师解释道，这样的书乃是记载万事的；而他既只关心将来的岁月，便无须去读过往之事，于是搜求了一部专述未来的书；倘若他肯钻研人类已经犯下的那些蠢事，原可从巫术学院（the College of Wizardry）再多得些别的卷册。
+巫师披着一件黑色丝质斗篷，他认为这是对未来应尽的礼数；少了它，他便不肯探问将临的岁月。等那年轻的学徒退下，他便走向高几上的一卷书，从书页间抬起头来问阿尔韦里克，他要从未来寻求什么。阿尔韦里克便问他：自己当如何才能抵达精灵国。于是巫师翻开那部大书暗沉的封皮，翻动其中的书页，有很长一段时间，他所翻过的页上全是一片空白，但再翻到书的更深处，便现出许多文字，只是其字形为阿尔韦里克平生所未见。巫师解释道，这样的书乃是记载万事的；而他既只关心将来的岁月，便无须去读过往之事，于是搜求了一部专述未来的书；倘若他肯钻研人类已经犯下的那些蠢事，原可从巫术学院再多得些别的卷册。
 
 ===Original===
 Then he read for a while in his book, and Alveric heard the rats returning softly to the streets and houses that they had made in the stairs. And then the wizard found what he sought of the future, and told Alveric that it was written in his book how he never should come to Elfland while he carried a magical sword.
@@ -2804,9 +2804,9 @@ By weary ways with lonely wanderings they came far to the south, and never the b
 And one day where the edge of Earth was a wild untended heath, running down to the rocky waste in which Alveric had camped, he saw at evening a woman in the hat and cloak of a witch sweeping the heath with a broom. And each stroke as she swept the heath was away from the fields we know, away to the rocky waste, eastwards towards Elfland. Big gusts of black dried earth and puffs of sand were blowing towards Alveric from every powerful stroke. He walked towards her from his sorry encampment and stood near and watched her sweeping; but still she laboured at her vigorous work, striding away behind dust from the fields we know, and sweeping as she strode. And after a while she lifted her face as she swept and looked at Alveric, and he saw that it was the witch Ziroonderel. After all these years he saw that witch again, and she saw beneath the flapping rags of his cloak that sword that she had made for him once on her hill. Its scabbard of leather could not hide from the witch that it was that very sword, for she knew the flavour of magic that rose from it faintly and floated wide through the evening.
 
 ===Chinese===
-他们沿着疲惫的路途、伴着孤寂的漂泊，远远地来到南方，精灵国的边境及其那沉沉的暮霭层层却始终不曾出现；然而阿尔韦里克绝不肯抛下他的剑，因为他很清楚精灵国畏惧它的魔法，而若改用一柄只能吓唬凡人的刀刃，要再夺回莉拉泽尔（Lirazel）便希望渺茫。过了些时候，尼夫又开始发预言，曾德也常在满月之夜深更来到阿尔韦里克床前，用他的故事把他吵醒。可无论曾德开口时带着多少神秘，无论尼夫发预言时多么激昂，阿尔韦里克到如今已明白：那些故事与预言都是空而无用的，二者都不能把他带进精灵国。在这片荒凉之地上怀着这悲哀的认知，他仍在黎明时拔营，仍在行军，仍在寻找边境，月份便这样一月一月地过去。
+他们沿着疲惫的路途、伴着孤寂的漂泊，远远地来到南方，精灵国的边境及其那沉沉的暮霭层层却始终不曾出现；然而阿尔韦里克绝不肯抛下他的剑，因为他很清楚精灵国畏惧它的魔法，而若改用一柄只能吓唬凡人的刀刃，要再夺回莉拉泽尔便希望渺茫。过了些时候，尼夫又开始发预言，曾德也常在满月之夜深更来到阿尔韦里克床前，用他的故事把他吵醒。可无论曾德开口时带着多少神秘，无论尼夫发预言时多么激昂，阿尔韦里克到如今已明白：那些故事与预言都是空而无用的，二者都不能把他带进精灵国。在这片荒凉之地上怀着这悲哀的认知，他仍在黎明时拔营，仍在行军，仍在寻找边境，月份便这样一月一月地过去。
 
-有一天，大地的尽头是一片荒未经人照料的石楠荒原，向下延展到阿尔韦里克扎营的那片乱石荒滩。傍晚时分，他看见一个头戴女巫之帽、身披女巫斗篷的女子，正用一把扫帚扫着那片荒原。她每一帚扫去，都是从我们所知的原野扫开，扫向那片乱石荒滩，向东，朝着精灵国的方向。她每一帚用力扫下，便有大团大团干黑的泥土和阵阵飞沙朝着阿尔韦里克扑来。他从他那寒酸的营地朝她走去，就近站定，看她扫地；可她只顾奋力地干她的活，在从我们所知原野卷起的尘土后头大步迈着，一边走一边扫。过了一会儿，她一边扫一边抬起脸来望向阿尔韦里克，他这才看清，那是女巫齐龙德尔泽尔（Ziroonderel）。这么多年之后他又见到了这个女巫，而她也在他斗篷飘扬的破布下，看见了那把她昔日在自己的山丘上为他铸造的剑。那皮革的剑鞘瞒不过女巫——正是那一把剑，因为她认得那从剑上隐隐升起、在暮色里远远荡开的那一缕魔法的气息。
+有一天，大地的尽头是一片荒芜未经人照料的石楠荒原，向下延展到阿尔韦里克扎营的那片乱石荒滩。傍晚时分，他看见一个头戴女巫之帽、身披女巫斗篷的女子，正用一把扫帚扫着那片荒原。她每一帚扫去，都是从我们所知的原野扫开，扫向那片乱石荒滩，向东，朝着精灵国的方向。她每一帚用力扫下，便有大团大团干黑的泥土和阵阵飞沙朝着阿尔韦里克扑来。他从他那寒酸的营地朝她走去，就近站定，看她扫地；可她只顾奋力地干她的活，在从我们所知原野卷起的尘土后头大步迈着，一边走一边扫。过了一会儿，她一边扫一边抬起脸来望向阿尔韦里克，他这才看清，那是女巫齐龙德尔泽尔。这么多年之后他又见到了这个女巫，而她也在他斗篷飘扬的破布下，看见了那把她昔日在自己的山丘上为他铸造的剑。那皮革的剑鞘瞒不过女巫——正是那一把剑，因为她认得那从剑上隐隐升起、在暮色里远远荡开的那一缕魔法的气息。
 
 ===Original===
 “Mother Witch!” said Alveric.
@@ -2936,7 +2936,7 @@ Then Alveric made his way back to his rocky camp by the light of its lonely fire
 
 「那它还能为我出战吗？」阿尔韦里克说。
 
-「不能。」女巫说。「可你一旦越过边境，便拿这张符纸，在假砝码碰过的每一处把剑身擦一遍。」她又在斗篷底下摸索了一阵，取出一张写在羊皮纸上的一首诗。「它会重新为剑施上魔法。」她说。
+「不能。」女巫说。「可你一旦越过边境，便拿这张符纸，在假砝码碰过的每一处把剑身擦一遍。」她又在斗篷底下摸索了一阵，取出一张写着一首诗的羊皮纸。「它会重新为剑施上魔法。」她说。
 
 阿尔韦里克接过了那枚砝码和那张写有字的东西。
 
@@ -3090,7 +3090,7 @@ Thus they came giggling through the night, and ran down the street of the villag
 In a brown mass thicker than young pigs are along the edge of a trough the trolls encumbered the floor of the pigeons' home. And time went over them as over all earthly things. And well they knew, though tiny was their intelligence, that by crossing the border of twilight they incurred the wasting of time; for nothing dwells by the brink of any danger and lives ignorant of its menace: as conies in rocky altitudes know the peril of the sheer cliff, so they that dwell near Earth's border knew well the danger of time. And yet they came. The wonder and lure of Earth had been overstrong for them. Does not many a young man squander youth as they squandered immortality?
 
 ===Chinese===
-巨怪们像一坨褐色的一团、比沿食槽挤作一排的小猪崽还要厚实，塞满了鸽子家园的地板。时间从它们身上越过，一如从一切人间之物身上越过。它们心里明白——纵然它们的智慧细小——只要越过暮色的边境，便会招致时光的消磨；因为没有任何生灵栖于某种危险的边缘却对其威胁懵然不知地活着：正如栖于高岩的兔儿知道悬崖绝壁之险，这些住在人间边境附近的，也深知时间之危。然而它们还是来了。人间的奇景与诱惑对它们而言太过强大。岂不见多少少年人挥霍青春，正如同它们挥霍了那不朽之身？
+巨怪们挤成褐色的一团，比沿食槽挤作一排的小猪崽还要厚实，塞满了鸽子家园的地板。时间从它们身上越过，一如从一切人间之物身上越过。它们心里明白——纵然它们的智慧细小——只要越过暮色的边境，便会招致时光的消磨；因为没有任何生灵栖于某种危险的边缘却对其威胁懵然不知地活着：正如栖于高岩的兔儿知道悬崖绝壁之险，这些住在人间边境附近的，也深知时间之危。然而它们还是来了。人间的奇景与诱惑对它们而言太过强大。岂不见多少少年人挥霍青春，正如同它们挥霍了那不朽之身？
 
 ===Original===
 And Lurulu showed them how to hold off time for a while, which otherwise would make them older and older each moment and whirl them on with Earth's restlessness all night long. Then he curled up his knees and shut his eyes and lay still. This, he told them, was sleep; and, cautioning them to continue to breathe, though being still in other respects, he then slept in earnest: and after some vain attempts the brown trolls did the same.
@@ -3124,7 +3124,7 @@ And Orion soon came too, and the folk of the village doffed their long thin hats
 ===Chinese===
 厄尔这地方，再忙的人那天早上也赶来看刚从精灵国出来的那桩魔法，并将那些巨怪与邻里间所传的种种两相比较。于是厄尔之民大大地端详那些巨怪，巨怪也大大地端详厄尔之民，一片欢腾；因为，正如常发生在轻重不均的心智之间的情形，彼此都笑对方。村民们觉得那些光着身子、棕褐肤色、身手敏捷的巨怪那副放肆作派并不更滑稽、也并不更该受嗤笑，正如巨怪们看村民那些高得古怪的高帽、稀奇的衣裳和庄重的神气，也觉得不过如此。
 
-不久奥利安（Orion）也来了，村人纷纷摘下他们又长又薄的帽子；巨怪们本也想笑他，但卢鲁鲁已找回了他的鞭子，借它使他那一群放肆的弟兄行了在精灵国中向王室血脉所行之礼。
+不久奥利安也来了，村人纷纷摘下他们又长又薄的帽子；巨怪们本也想笑他，但卢鲁鲁已找回了他的鞭子，借它使他那一群放肆的弟兄行了在精灵国中向王室血脉所行之礼。
 
 ===Original===
 When noonday came, which was the hour of dinner, and the folk turned from the kennels, they went back to their houses all praising the magic that was come at last to Erl.
@@ -3148,9 +3148,9 @@ And, when jackdaws on the highest towers of Erl saw the rim of the sun all red a
 All day Orion slept and all his hounds, none of them caring how it slept or why; while the trolls slept anxiously, falling asleep as fast as ever they could, in the hope of escaping some of the fury of time, which they feared had begun to attack them. And that evening while still they slept, hounds, trolls and Orion, there met again in the forge of Narl the parliament of Erl.
 
 ===Chinese===
-当厄尔最高塔楼上的寒鸦看见落日如一轮红边浮于凝霜的田野之上时，奥利安带着他的群犬与巨怪从丘陵归来，带回了一颗独角兽猎人所敢奢望的最漂亮的首级。疲惫却快乐的群犬很快便蜷进了犬舍，奥利安则蜷进了自己的床；而鸽笼里的巨怪们则头一回开始感觉到——除了卢鲁鲁谁也不曾有过的那种感觉——时光流逝之重与倦。
+当厄尔最高塔楼上的寒鸦看见太阳的红边浮于凝霜的田野之上时，奥利安带着他的群犬与巨怪从丘陵归来，带回了一颗独角兽猎人所敢奢望的最漂亮的首级。疲惫却快乐的群犬很快便蜷进了犬舍，奥利安则蜷进了自己的床；而鸽笼里的巨怪们则头一回开始感觉到——除了卢鲁鲁谁也不曾有过的那种感觉——时光流逝之重与倦。
 
-整整一天奥利安都在睡，他所有的猎犬也在睡，它们全不在乎自己是如何睡、又为何而睡；巨怪们却睡得忧心忡忡，竭尽全力尽快入睡，指望借此逃脱一部分他们唯恐已开始袭击他们的时光之怒。那天傍晚，群犬、巨怪与奥利安尚在酣睡之际，厄尔议会的人又在纳尔（Narl）的铁匠铺里聚首了。
+整整一天奥利安都在睡，他所有的猎犬也在睡，它们全不在乎自己是如何睡、又为何而睡；巨怪们却睡得忧心忡忡，竭尽全力尽快入睡，指望借此逃脱一部分他们唯恐已开始袭击他们的时光之怒。那天傍晚，群犬、巨怪与奥利安尚在酣睡之际，厄尔议会的人又在纳尔的铁匠铺里聚首了。
 
 ===Original===
 From the forge to the inner room came the twelve old men, rubbing their hands and smiling, ruddy with health and the keen north wind and the cheerfulness of their forebodings; for they were well content at last that their lord was surely magic, and foresaw great doings in Erl.
@@ -3164,7 +3164,7 @@ From the forge to the inner room came the twelve old men, rubbing their hands an
 
 「乡亲们，」纳尔对他们众人说，这是按一种古老的旧习这样称呼他们，「如今我们与我们的山谷终于好起来了吧？看看，事情正如我们许久以前所谋划的那样。因为我们的领主正如我们所愿是一位通魔法的领主，而神奇之物已从那边来寻他，并且统统听他号令。」
 
-「正是如此。」除卖牛肉的加齐克（Gazic）外，众人皆如是说。
+「正是如此。」除卖牛肉的加齐克外，众人皆如是说。
 
 ===Original===
 Little and old and out-of-the-way was Erl, secluded in its deep valley, unnoticed in history; and the twelve men loved the place and would have it famous. And now they rejoiced as they heard the words of Narl, "What other village," he said, "has traffic with over there?"
@@ -3180,16 +3180,15 @@ And Gazic was silent again, and raised his voice no more against the many; and t
 
 加齐克虽与其余的人一同欢喜，却在他们欢欣的一个间歇站了起来。「许多奇怪的东西，」他说，「从那边进入了我们的村子。可也许人之本身才是最好的，以及我们所知的那些原野之道。」
 
-奥斯（Oth）嗤笑他，斯瑞尔（Threl）也嗤笑他。「魔法才是最好的。」众人皆说。
+奥斯嗤笑他，斯瑞尔也嗤笑他。「魔法才是最好的。」众人皆说。
 
 加齐克便又沉默了，不再向多数人提高嗓门；蜂蜜酒传了一圈又一圈，众人皆谈论起厄尔的名声；加齐克便忘了他的那番心绪，以及其中的恐惧。
 
 ===Original===
 Far into the night they rejoiced, quaffing the mead, and by its homely aid gazing into the years of the future, so far as that may be done by the eyes of men. Yet all their rejoicing was hushed and their voices low, lest the ears of the Freer should hear them; for their gladness came to them from lands that lay beyond thought of salvation, and they had set their trust in magic, against which, as well they knew, boomed every note that rang from the bell of the Freer whenever it tolled at evening. And they parted late, praising magic in no loud tones, and went secretly back to their houses, for they feared the curse that the Freer had called down upon unicorns, and knew not if their own names might become involved in one of the curses called upon magical things.
 
-===Chinese==
 ===Chinese===
-他们痛饮蜂蜜酒，欢腾直至深夜，借这朴实的酒力凝望未来之年月——但凡人力之目所能及的那样远。然而他们一切欢腾都是压低了声音的，唯恐那听忏悔的神父（the Freer）的耳朵听见；因为他们的欢喜来自那些远超救赎之念的土地，他们已将信任寄托于魔法——而他们深知，每当黄昏那神父的钟敲响，钟里发出的每一个鸣响，都是针对魔法的轰鸣。他们散得很晚，并不高声地赞美魔法，偷偷地各自回去，因为他们畏惧那神父对独角兽所降的诅咒，也不知道自己的名字会不会卷入某一道针对魔法之物的诅咒中去。
+他们痛饮蜂蜜酒，欢腾直至深夜，借这朴实的酒力凝望未来之年月——但凡人力之目所能及的那样远。然而他们一切欢腾都是压低了声音的，唯恐教士的耳朵听见；因为他们的欢喜来自那些远超救赎之念的土地，他们已将信任寄托于魔法——而他们深知，每当黄昏教士的钟敲响，钟里发出的每一个鸣响，都是针对魔法的轰鸣。他们散得很晚，并不高声地赞美魔法，偷偷地各自回去，因为他们畏惧教士对独角兽所降的诅咒，也不知道自己的名字会不会卷入某一道针对魔法之物的诅咒中去。
 
 ===Original===
 All the next day Orion rested his hounds, and the trolls and the people of Erl gazed at each other. But on the day that followed Orion took his sword and gathered his band of trolls and his pack of hounds, and all were away once more far over the downs, to come again to the border of nebulous opal and to lurk for the unicorns coming through in the evening.
@@ -3329,7 +3328,7 @@ Their anger at this was slight; for the people of the marshes have tricked the t
 It was Lurulu who had thus tricked the will-o'-the-wisps, knowing well how they love to lure travellers; and, having obtained the highest hat and gravest coat he could steal, he had set out with a bait that he knew would bring them from great distances. Now that he had gathered them all on the solid land and had their promise of light and help against unicorns, which such creatures will give easily on account of the unicorns' pride, he began to lead them away to the village of Erl, slowly at first while their feet grew accustomed to the hard land; and over the fields he brought them limping to Erl.
 
 ===Chinese===
-戏弄这些鬼火的正是卢鲁鲁（Lurulu），他深知鬼火们喜爱诱引旅人；于是弄到了他能偷到的最高的帽子与最庄重的外衣，便带着一样他明知能把它们从远处引来作饵的东西出发了。如今他既已将它们尽数引到了坚实的陆地上，又得了它们以光与助猎独角兽的许诺——这类生灵因独角兽的高傲而极易许下此诺——他便开始引它们前往厄尔的村庄，起初行得缓慢，好让它们的脚渐渐习惯坚硬的陆地；越过田野，他将它们一瘸一拐地带到了厄尔。
+戏弄这些鬼火的正是卢鲁鲁，他深知鬼火们喜爱诱引旅人；于是弄到了他能偷到的最高的帽子与最庄重的外衣，便带着一样他明知能把它们从远处引来作饵的东西出发了。如今他既已将它们尽数引到了坚实的陆地上，又得了它们以光与助猎独角兽的许诺——这类生灵因独角兽的高傲而极易许下此诺——他便开始引它们前往厄尔的村庄，起初行得缓慢，好让它们的脚渐渐习惯坚硬的陆地；越过田野，他将它们一瘸一拐地带到了厄尔。
 
 ===Original===
 And now there was nothing in all the marshes that at all resembled man, and the geese came down on a huge tumult of wings. The little swift teal shot home; and all the dark air twanged with the flight of the duck.
@@ -3393,7 +3392,7 @@ Then Guhic rose slowly up and stood by that table. And trolls were gibbering lik
 ===Chinese===
 于是古希克缓缓站起身来，立在那张桌旁。远处的阁楼里，巨怪们像蝙蝠一般叽叽咕咕，苍白的沼泽灯火闪烁不定，有影子在黑暗中潜行：它们那细碎的足音一阵阵传入坐在内室里的那十二个人的耳中。古希克说道：「我们当初所求的，不过是一点点魔法。」一阵叽咕声清清楚楚地从巨怪那边涌了过来。接着他们争论了一阵，当年——奥利安的祖父尚为厄尔领主之时——他们究竟想要多少魔法。待他们终于议出一策时，这便是古希克的计策。
 
-「倘若我们无法让我们的奥利安领主回心转意，」他说，「既然他的双目已转向精灵国，那就让我们整个议会上山，到女巫齐龙德尔泽尔（Ziroonderel）那里去，把我们的苦衷向她陈明，求她赐一道咒，用来对付这过多的魔法。」
+「倘若我们无法让我们的奥利安领主回心转意，」他说，「既然他的双目已转向精灵国，那就让我们整个议会上山，到女巫齐龙德尔泽尔那里去，把我们的苦衷向她陈明，求她赐一道咒，用来对付这过多的魔法。」
 
 ===Original===
 And at the name of Ziroonderel the twelve took heart again; for they knew that her magic was greater than the magic of flickering lights, and knew there was not a troll or thing of the night but went in fear of her broom. They took heart again and quaffed Narl’s heavy mead, and refilled their mugs and praised Guhic.
@@ -3471,7 +3470,7 @@ She eyed him silently with a catlike glow increasing in her eyes. And when she n
 
 「哦，女巫婆婆，」他说，「您难道不肯赐我们一道咒，来护佑我们的家宅、抵御魔法么？」
 
-「偏不！」她嘶声道。「偏不！凭扫帚、凭星辰、凭夜骑起誓！你们要夺走大地那自古承袭的传家之宝么？你们要取走她的珍藏，让她赤条条地去受她那些同侪星球的嗤笑么？我们若没有魔法，实在可怜得很；而我们所藏甚丰，连黑暗与太虚都妒羡我们。」她从坐着的地方探身向前，把手杖往地上一顿，以她那凶悍而凝定不瞬的双目仰视着纳尔的脸。「我宁可，」她说，「给你们一道对抗水的咒，叫全世界都口渴，也不愿给你们一道对抗溪流之歌的咒——那溪流的歌，黄昏在山脊之上隐约可闻，对清醒之耳太过微茫，是一缕穿行于梦境之中的歌，借它我们得知河灵（spirits of rivers）们往昔的战争与失落之爱。我宁可给你们一道对抗面包的咒，叫全世界都挨饿，也不愿给你们一道对抗麦之魔法的咒——那魔法盘桓于七月月光之下的金色洼地，在那些温暖的短夜之中，不知有多少人所一无所知的生灵在其中游荡。我可以给你们对抗安逸与衣裳、食物、居所与温暖的咒，我当真愿意这么做，也不愿从大地这些可怜的田亩之上撕去那魔法——那对他们是一道足以抵御太虚之寒的宽大斗篷，是一件足以抵挡虚无之嗤笑的华美衣裳。
+「偏不！」她嘶声道。「偏不！凭扫帚、凭星辰、凭夜骑起誓！你们要夺走大地那自古承袭的传家之宝么？你们要取走她的珍藏，让她赤条条地去受她那些同侪星球的嗤笑么？我们若没有魔法，实在可怜得很；而我们所藏甚丰，连黑暗与太虚都妒羡我们。」她从坐着的地方探身向前，把手杖往地上一顿，以她那凶悍而凝定不瞬的双目仰视着纳尔的脸。「我宁可，」她说，「给你们一道对抗水的咒，叫全世界都口渴，也不愿给你们一道对抗溪流之歌的咒——那溪流的歌，黄昏在山脊之上隐约可闻，对清醒之耳太过微茫，是一缕穿行于梦境之中的歌，借它我们得知河灵们往昔的战争与失落之爱。我宁可给你们一道对抗面包的咒，叫全世界都挨饿，也不愿给你们一道对抗麦之魔法的咒——那魔法盘桓于七月月光之下的金色洼地，在那些温暖的短夜之中，不知有多少人所一无所知的生灵在其中游荡。我可以给你们对抗安逸与衣裳、食物、居所与温暖的咒，我当真愿意这么做，也不愿从大地这些可怜的田亩之上撕去那魔法——那对它们是一道足以抵御太虚之寒的宽大斗篷，是一件足以抵挡虚无之嗤笑的华美衣裳。
 
 ===Original===
 “Go hence. To your village go. And you that sought for magic in your youth but desire it not in your age, know that there is a blindness of spirit which comes from age, more black than the blindness of eye, making a darkness about you across which nothing may be seen, or felt, or known, or in any way apprehended. And no voice out of that darkness shall conjure me to grant a spell against magic. Hence!”
@@ -3497,9 +3496,9 @@ As the parliament of Erl ran down the hill they ran into the dusk of evening. Gr
 And so they came to the holy place of the Freer, which lay on the side of the village that was towards the witch’s hill. And it was the hour at which he was wont to celebrate after-bird-song, as they named the singing that they sang in the holy place when all the birds were home. But the Freer was not within his holy place; he stood in the cold night air on the upper step without it, his face turned towards Elfland. He had on his sacred robe with its border of purple, and the emblem of gold round his neck; but the door of his holy place was shut and his back was towards it. They wondered to see him stand thus.
 
 ===Chinese===
-当厄尔议会的人跑下山时，他们跑进了暮色之中。那暮色灰蒙蒙地笼罩在山谷里，浮于溪流升起的薄雾之上。然而空气中所凝重的，远不止暮色那一重神秘。各家窗户早早地眨起灯火，说明人众都已归家，街上一切属人的踪迹俱已散尽；只偶尔有一次，他们屏着气、脚步近乎鬼祟地，看见他们的领主奥利安（Orion）如一道高大的影子走过，身后跟着些鬼火，朝巨怪们的屋子而去，心里想着的尽是非人世之事。那一日浓似一日的怪异，已使全村笼罩在不安之中。于是那十二位老人呼吸短促而纷乱，加紧了脚步。
+当厄尔议会的人跑下山时，他们跑进了暮色之中。那暮色灰蒙蒙地笼罩在山谷里，浮于溪流升起的薄雾之上。然而空气中所凝重的，远不止暮色那一重神秘。各家窗户早早地眨起灯火，说明人众都已归家，街上一切属人的踪迹俱已散尽；只偶尔有一次，他们屏着气、脚步近乎鬼祟地，看见他们的领主奥利安如一道高大的影子走过，身后跟着些鬼火，朝巨怪们的屋子而去，心里想着的尽是非人世之事。那一日浓似一日的怪异，已使全村笼罩在不安之中。于是那十二位老人呼吸短促而纷乱，加紧了脚步。
 
-他们便这样来到了教士（the Freer）的圣所，它坐落在村子朝向女巫山的那一侧。此刻正是他惯常举行「鸟歌之后」之礼的时辰——他们如此称呼那在众鸟归巢之后于圣所中所唱的颂歌。然而教士并不在圣所之内；他立于其外上级台阶的冷夜之中，面朝精灵国（Elfland）。他身着紫边的神圣法袍，颈间悬着黄金的徽记；但圣所的门是关着的，他的背正对着它。他们见他这样站着，心中诧异。
+他们便这样来到了教士的圣所，它坐落在村子朝向女巫山的那一侧。此刻正是他惯常举行「鸟歌之后」之礼的时辰——他们如此称呼那在众鸟归巢之后于圣所中所唱的颂歌。然而教士并不在圣所之内；他立于其外上级台阶的冷夜之中，面朝精灵国。他身着紫边的神圣法袍，颈间悬着黄金的徽记；但圣所的门是关着的，他的背正对着它。他们见他这样站着，心中诧异。
 
 ===Original===
 And as they wondered the Freer began to intone, clear in the evening with his eyes away to the east, where already a few of the earliest stars were showing. With his head held high he spoke as though his voice might pass over the frontier of twilight and be heard by the people of Elfland.
@@ -3519,9 +3518,9 @@ And as they wondered the Freer began to intone, clear in the evening with his ey
 ===Chinese===
 「凡流荡之物，」他说，「其位不在尘世者，皆当受咒。凡居于泥沼泽国、低湿之地的光，皆当受咒。它们的家园在沼泽的深处。任它们千万不得擅离彼处，直至末日审判。让它们留驻于自己的所在，在那里等待永罚。
 
-「地上诸般侏儒（gnomes）、巨怪（trolls）、精灵（elves）、哥布林（goblins），及水中一切精怪，皆当受咒。牧神之从者萨提儿们（fauns）及一切追随潘神（Pan）之物，皆当受咒。凡栖于荒原之上、非兽非人之物，亦皆当受咒。凡精灵（fairies）及一切述说它们的传说皆当受咒，凡在日出之前施法于草甸之物皆当受咒，及一切来路可疑的寓言，和人众自那不洁之世代流传下来的种种传奇，皆当受咒。
+「地上诸般侏儒、巨怪、精灵、哥布林，及水中一切精怪，皆当受咒。法翁及一切追随潘神之物，皆当受咒。凡栖于荒原之上、非兽非人之物，亦皆当受咒。凡仙子及一切述说它们的传说皆当受咒，凡在日出之前施法于草甸之物皆当受咒，及一切来路可疑的寓言，和人众自那不洁之世代流传下来的种种传奇，皆当受咒。
 
-「凡擅离炉边之位的扫帚，皆当受咒。凡女巫（witches）及一切巫术，皆当受咒。
+「凡擅离炉边之位的扫帚，皆当受咒。凡女巫及一切巫术，皆当受咒。
 
 「凡菌蕈之圈及其中所舞之物，皆当受咒。凡一切怪光、怪歌、怪影，或暗指于此的流言，凡暮色中一切可疑之物，凡无知的孩童所畏惧之物，及老妪的闲谈，与仲夏之夜所行之事——凡此种种，连同一切倾心于精灵国之物、一切自彼而来之物，皆当受咒。」
 
@@ -3531,7 +3530,7 @@ Never a lane of that village, never a barn, but a will-o’-the-wisp was dancing
 And within the dark circle in which the Freer stood making his curses were no unhallowed things, nor were there strangenesses such as come of night, nor whispers from unknown voices, nor sounds of any music blowing here from no haunts of men; but all was orderly and seemly there and no mysteries troubled the quiet except such as have been justly allowed to man.
 
 ===Chinese===
-村中无论哪一条小巷、哪一座谷仓，上头都有一团鬼火（will-o’-the-wisp）在轻捷地跳跃；那夜里到处被它们镀上了一层金。然而当那位善良的教士诵念之时，它们便从他的咒语前退开，越飘越远，仿佛一阵轻风将它们吹去，飘出一程之后便又跳跃如故。它们在他身前身后、在他左右都这般作态，当他这样立于圣所台阶之上时。于是他的四周便成了一团黑暗的圆，而那圆圈之外，则闪着沼泽与精灵国的光。
+村中无论哪一条小巷、哪一座谷仓，上头都有一团鬼火在轻捷地跳跃；那夜里到处被它们镀上了一层金。然而当那位善良的教士诵念之时，它们便从他的咒语前退开，越飘越远，仿佛一阵轻风将它们吹去，飘出一程之后便又跳跃如故。它们在他身前身后、在他左右都这般作态，当他这样立于圣所台阶之上时。于是他的四周便成了一团黑暗的圆，而那圆圈之外，则闪着沼泽与精灵国的光。
 
 在那位教士立而诵咒的黑暗圆圈之内，没有任何不洁之物，也没有夜所生的种种怪异，没有不知何来的低语，也没有从非人众所居之处吹送至此的任何乐音；那里一切井然、得体，除了那公正地赐予人众的之外，没有任何奥秘搅扰那片安宁。
 
@@ -3567,7 +3566,7 @@ In the hall that was built of moonlight, dreams, music and mirage Lirazel knelt 
 Old days would not let her be, sweet memories thronged about her: the lawns of Elfland had her love, lawns upon which she had played by the old miraculous flowers before any histories were written here; she loved the sweet soft creatures of myth that moved like magical shadows out of the guardian wood and over enchanted grasses; she loved every fable and song and spell that had made her elfin home; and yet the bells of Earth, that could not pass the frontier of silence and twilight, beat note by note in her brain, and her heart felt the growth of the little earthly flowers as they bloomed or faded or slept in seasons that came not to Elfland. And in those seasons, wasting away as every one went by, she knew that Alveric wandered, knew that Orion lived and grew and changed, and that both, if Earth's legend were true, would soon be lost to her forever and ever, when the gates of Heaven would shut on both with a golden thud. For between Elfland and Heaven is no path, no flight, no way; and neither sends ambassador to the other. She yearned to the bells of Earth and the English cowslips, but would not forsake again her mighty father nor the world that his mind had made. And Alveric came not, nor her boy Orion; only the sound of Alveric's horn came once, and often strange longings seemed to float in air, beating vainly back and forth between Orion and her. And the gleaming pillars that held the dome of the roof, or above which it floated, quivered a little with her grief; and shadows of her sorrow flickered and faded in the crystal deep of the walls, for a moment dimming many a colour that is unknown in our fields, but making them no less lovely. What could she do who would not cast away magic and leave the home that an ageless day had endeared to her while centuries were withering like leaves upon earthly shores, whose heart was yet held by those little tendrils of Earth, which are strong enough, strong enough?
 
 ===Chinese===
-往昔之日不肯放过她，甜蜜的回忆蜂拥而至：她爱精灵国（Elfland）的草坪，那是她在任何史书尚未书写于此时、曾在那些古老而神奇的花旁嬉戏过的草坪；她爱那些温柔的神话生灵，它们如魔法之影般从护卫之林中走出，掠过施了法的草地；她爱那成就了她精灵家园的每一则寓言、每一首歌、每一道咒；然而人间的钟声——那无法越过静默与暮色之边境的钟声——却一音一音地敲进她的脑中，她的心也感受着那些小小的人间之花的生长，它们在精灵国所不曾有的四季里开放、凋零或沉睡。在那些季节里，随着每一个季候的逝去而日渐憔悴，她知道阿尔韦里克（Alveric）正在漂泊，知道奥利安（Orion）在生活、在长大、在变化，而且若人世的传说为真，他们两人不久都将永永远远地从她这里失去，那时天堂之门将以一声金色的闷响将他们一同关上。因为在精灵国与天堂之间没有路径，没有飞渡，没有通道；两者互不遣使。她思念人间的钟声与英国的黄花九轮草，却又不愿再次抛弃她那威严的父亲，也不愿抛弃他的心智所造就的那个世界。阿尔韦里克没有来，她的儿子奥利安也没有来；只有阿尔韦里克的号角声传来过一次，而常有奇异的思念似乎飘浮在空中，在奥利安与她之间徒然地来回拍击。那些支撑着穹顶的、或是穹顶漂浮其上的、闪着微光的柱子，因她的悲伤而微微颤动；她的哀愁的影子在墙壁水晶般的深处闪烁又消散，一时使许多种在我们原野中所没有的颜色黯淡下来，却并未使它们减少几分美丽。她能怎样呢——她不愿抛弃魔法，不愿离开那个无岁月的长日所使她钟爱的家（尽管在那个长日里，数百年如落叶般在人间之滨枯萎），而她的心却仍被人间那些小小的藤蔓所牵系，那些藤蔓是足够坚韧的，足够坚韧的。
+往昔之日不肯放过她，甜蜜的回忆蜂拥而至：她爱精灵国的草坪，那是她在任何史书尚未书写于此时、曾在那些古老而神奇的花旁嬉戏过的草坪；她爱那些温柔的神话生灵，它们如魔法之影般从护卫之林中走出，掠过施了法的草地；她爱那成就了她精灵家园的每一则寓言、每一首歌、每一道咒；然而人间的钟声——那无法越过静默与暮色之边境的钟声——却一音一音地敲进她的脑中，她的心也感受着那些小小的人间之花的生长，它们在精灵国所不曾有的四季里开放、凋零或沉睡。在那些季节里，随着每一个季候的逝去而日渐憔悴，她知道阿尔韦里克正在漂泊，知道奥利安在生活、在长大、在变化，而且若人世的传说为真，他们两人不久都将永永远远地从她这里失去，那时天堂之门将以一声金色的闷响将他们一同关上。因为在精灵国与天堂之间没有路径，没有飞渡，没有通道；两者互不遣使。她思念人间的钟声与英国的黄花九轮草，却又不愿再次抛弃她那威严的父亲，也不愿抛弃他的心智所造就的那个世界。阿尔韦里克没有来，她的儿子奥利安也没有来；只有阿尔韦里克的号角声传来过一次，而常有奇异的思念似乎飘浮在空中，在奥利安与她之间徒然地来回拍击。那些支撑着穹顶的、或是穹顶漂浮其上的、闪着微光的柱子，因她的悲伤而微微颤动；她的哀愁的影子在墙壁水晶般的深处闪烁又消散，一时使许多种在我们原野中所没有的颜色黯淡下来，却并未使它们减少几分美丽。她能怎样呢——她不愿抛弃魔法，不愿离开那个无岁月的长日所使她钟爱的家（尽管在那个长日里，数百年如落叶般在人间之滨枯萎），而她的心却仍被人间那些小小的藤蔓所牵系，那些藤蔓是足够坚韧的，足够坚韧的。
 
 ===Original===
 And some, translating her bitter need into pitiless earthly words, may say that she wished to be in two places at once. And that was true, and the impossible wish lies on the verge of laughter, and for her was only and wholly a matter for tears. Impossible? Was it impossible? We have to do with magic.
@@ -3585,7 +3584,7 @@ She besought a rune of her father, kneeling upon the magic floor in the midmost 
 Like no music heard in any cities of men or dreamed upon earthly hills, with his elfin voice her father answered her. And the ringing words were such as had power to change the shape of the hills of dreams, or to enchant new flowers to blow in fields of faery. "I have no rune," he said, "that has power to pass the frontier, or to lure anything from the mundane fields, be it violets, cowslips or men, to come through our bulwark of twilight that I have set to guard us against material things. No rune but one, and that the last of the potencies of our realm."
 
 ===Chinese===
-不像在任何人类城邑中所听过的音乐，也不像曾在人间山岭上所梦见的那种，她父亲以他那精灵的嗓音回答了她。那铮然作响的话语，有着能改变梦之群山的形状的力量，或能施法使新的花朵在精灵之境的原野上盛开。「我没有，」他说，「任何一道有力量越过边境的符文，也没有任何一道能从事物的原野——无论是紫罗兰、黄花九轮草还是人——引诱任何东西穿过我所设下的、用以护卫我们免受物质之物侵扰的暮色壁垒。除了一道，那是我们国土诸力之中的最后一道。」
+不像在任何人类城邑中所听过的音乐，也不像曾在人间山岭上所梦见的那种，她父亲以他那精灵的嗓音回答了她。那铮然作响的话语，有着能改变梦之群山的形状的力量，或能施法使新的花朵在精灵之境的原野上盛开。「我没有，」他说，「任何一道有力量越过边境的符文，也没有任何一道能从尘世的原野——无论是紫罗兰、黄花九轮草还是人——引诱任何东西穿过我所设下的、用以护卫我们免受物质之物侵扰的暮色壁垒。除了一道，那是我们国土诸力之中的最后一道。」
 
 ===Original===
 And kneeling yet upon the glittering floor, of whose profound translucence song alone shall speak, she prayed him for that one rune, last potency though it be of the awful wonders of Elfland.
@@ -3651,7 +3650,7 @@ Thus he reasoned with her rather than commanded, though he was the founder and K
 And Lirazel made no answer but only wept, weeping tears of enchanted dew. And all the line of the Elfin Mountains quivered, as wandering winds will tremble to notes of a violin that have strayed beyond hearing down the ways of the air; and all the creatures of fable that dwelt in the realm of Elfland felt something strange in their hearts like the dying away of a song.
 
 ===Chinese===
-莉拉泽尔不作答，只是哭泣，流下的是施了魔法的露水般的眼泪。精灵山脉的整道山脉都颤动起来，正如游荡的风会为一缕小提琴之音而颤栗——那琴音已飘到了听觉之外，沿着空气的道路飘远；而一切居于精灵国国土之中的传说生灵，都觉出心中有一丝奇异，仿佛一首歌正在远去消逝。
+莉拉泽尔不作答，只是哭泣，流下的是施了魔法的露水般的眼泪。整道精灵山脉都颤动起来，正如游荡的风会为一缕小提琴之音而颤栗——那琴音已飘到了听觉之外，沿着空气的道路飘远；而一切居于精灵国国土之中的传说生灵，都觉出心中有一丝奇异，仿佛一首歌正在远去消逝。
 
 ===Original===
 "Is it not best for Elfland that I do this?" said the King.
@@ -3707,7 +3706,7 @@ They were wandering back again past farms that had known them years before. With
 Often he tried, creeping silently from his place in the dead of night. One moonlight night he tried first, waiting awake till all the world seemed sleeping. He knew that the frontier was not far away as he crept from the tent into the brightness and black shadows and passed Niv sleeping heavily. A little way he went, and there was Zend sitting still on a rock, gazing into the face of the moon. Round came Zend's face and, newly inspired by the moon, he shouted and leapt at Alveric. They had taken away his sword. And Niv woke and came towards them with immense fury, united to Zend by one jealousy; for each of them knew well that the wonders of Elfland were greater than any fancy that their minds would ever know.
 
 ===Chinese===
-他屡屡尝试，在夜深人静之时悄然爬起离位。一个月明之夜他头一个试，醒着等候，直到整个世界似乎都已沉睡。当他从帐篷爬入那一片清辉与漆黑的阴影之中、从沉睡沉沉的尼夫身旁经过时，他知道那道边境已不远了。他才行了不远，便见曾德纹丝不动地坐在一块岩石上，凝视着月亮的脸。曾德的脸转了过来，受了月亮新赐的灵感，他大喝一声向阿尔韦里克扑去。他们早已夺去了他的剑。尼夫也醒了，怀着滔天的怒火朝他们走来，与曾德被同一种嫉妒拴在了一处；因为他们每一个人都深知，精灵国里的奇观，远胜过他们的心智所能想象的任何幻景。
+他屡屡尝试，在夜深人静之时悄然爬起离位。一个月明之夜他头一个试，醒着等候，直到整个世界似乎都已沉睡。当他从帐篷爬入那一片清辉与漆黑的阴影之中、从熟睡的尼夫身旁经过时，他知道那道边境已不远了。他才行了不远，便见曾德纹丝不动地坐在一块岩石上，凝视着月亮的脸。曾德的脸转了过来，受了月亮新赐的灵感，他大喝一声向阿尔韦里克扑去。他们早已夺去了他的剑。尼夫也醒了，怀着滔天的怒火朝他们走来，与曾德被同一种嫉妒拴在了一处；因为他们每一个人都深知，精灵国里的奇观，远胜过他们的心智所能想象的任何幻景。
 
 ===Original===
 And again he tried, on a night when no moon shone. But on that night Niv was sitting outside the camp, relishing in a strange and joyless way a certain comradeship that there was between his ravings and the interstellar darkness. And there in the night he saw Alveric slipping away towards the land whose wonders far transcended all Niv's poor dreams; and all the fury the lesser can feel for the greater awoke at once in his mind; and, creeping up behind him, without any help from Zend he smote Alveric insensible to the ground.
@@ -3831,19 +3830,19 @@ They saw it too, a shimmering line of silver, or a little blue like steel, flick
 As Alveric hastened back, led by two madmen, to those lands over which he had long ago been lord, the horns of Elfland had sounded in Erl all day. And though only Orion heard them, they no less thrilled the air, flooding it deep with their curious golden music, and filling the day with a wonder that others felt; so that many a young girl leaned from her window to see what was enchanting the morning. But as the day wore on the enchantment of the unheard music dwindled, giving place to a feeling that weighed on all minds in Erl and seemed to bode the imminence of some unknown region of wonder. All his life Orion had heard these horns blowing at evening except upon days on which he had done ill: if he heard the horns at evening he knew that it was well with him. But now they had blown in the morning, and blew all day, like a fanfare in front of a march; and Orion looked out of his window and saw nothing, and the horns rang on, proclaiming he knew not what. Far away they called his thoughts from the things of Earth that are the concern of men, far away from all that casts shadows. He spoke to no man that day, but went among his trolls and such elfin things as had followed them over the border. And all men that saw him perceived such a look in his eyes as showed his thoughts to be far in realms that they dreaded. And his thoughts were indeed far thence, once more with his mother. And hers were with him, lavishing tendernesses that the years had denied her, in their swift passage over our fields that she never had understood. And somehow he knew she was nearer.
 
 ===Chinese===
-当阿尔韦里克（Alveric）由两个疯子引路，匆匆赶回他昔年曾为领主的那些土地时，精灵国的号角已在厄尔响了一整天。虽说只有奥利安（Orion）听得见它们，它们照样震颤着空气，以其奇异的黄金般的乐音深深灌注其间，又使这一日盈满一种旁人也感得到的惊奇；于是许多少女倚在窗前，想看看是什么蛊惑了这个清晨。然而随着白日推移，那无人听得见的乐音之蛊惑渐渐淡去，让位给一种压在厄尔所有人心头的感受，似乎预示着某片未知的奇境即将逼近。奥利安一生之中，除了行止不善的日子，每至黄昏便听见这些号角吹响：若他在黄昏听见号角，便知自己一切安好。可如今它们竟在清晨便吹响，而且吹了一整天，如同行进之前的一支凯旋前奏；奥利安从窗口望出去，什么也看不见，号角依旧鸣响，宣告的乃是他所不知之事。它们将他的思绪远远唤离那些关乎世人的尘世之物，远远离开一切投下阴影的事物。那一日他不与任何人说话，只走在他的巨怪之中，走在那些随他们越过边境而来的精灵之物中间。凡看见他的人都从他眼里看出那样一种神色，显示他的心思已远在他们所畏惧的那些国度里。他的心确实远在那边，又一次与他的母亲同在。而她的心也与他同在，倾注着那些岁月曾在她不曾理解的我们的原野之上疾驰而过时所吝于给她的温存。不知怎的，他知道她更近了。
+当阿尔韦里克由两个疯子引路，匆匆赶回他昔年曾为领主的那些土地时，精灵国的号角已在厄尔响了一整天。虽说只有奥利安听得见它们，它们照样震颤着空气，以其奇异的黄金般的乐音深深灌注其间，又使这一日盈满一种旁人也感得到的惊奇；于是许多少女倚在窗前，想看看是什么蛊惑了这个清晨。然而随着白日推移，那无人听得见的乐音之蛊惑渐渐淡去，让位给一种压在厄尔所有人心头的感受，似乎预示着某片未知的奇境即将逼近。奥利安一生之中，除了行止不善的日子，每至黄昏便听见这些号角吹响：若他在黄昏听见号角，便知自己一切安好。可如今它们竟在清晨便吹响，而且吹了一整天，如同行进之前的一支凯旋前奏；奥利安从窗口望出去，什么也看不见，号角依旧鸣响，宣告的乃是他所不知之事。它们将他的思绪远远唤离那些关乎世人的尘世之物，远远离开一切投下阴影的事物。那一日他不与任何人说话，只走在他的巨怪之中，走在那些随他们越过边境而来的精灵之物中间。凡看见他的人都从他眼里看出那样一种神色，显示他的心思已远在他们所畏惧的那些国度里。他的心确实远在那边，又一次与他的母亲同在。而她的心也与他同在，倾注着那些岁月曾在她不曾理解的我们的原野之上疾驰而过时所吝于给她的温存。不知怎的，他知道她更近了。
 
 ===Original===
 And all that strange morning the will-o'-the-wisps were restless and the trolls leaped wildly all about their lofts, for the horns of Elfland tinged all the air with magic and excited their blood although they could not hear them. But towards evening they felt impending some great change and all grew silent and moody. And something brought to them yearnings for their far magical home, as though a breeze had blown suddenly into their faces straight off the tarns of Elfland; and they ran up and down the street looking for something magical, to ease their loneliness amongst mundane things. But found nothing resembling the spell-born lilies that grew in their glory above the elfin tarns. And the folk of the village perceived them everywhere and longed for the wholesome earthly days again that there were before the coming of magic to Erl. And some of them hurried off to the house of the Freer and took refuge with him amongst his holy things from all the unhallowed shapes that there were in their streets and all the magic that tingled and loomed in the air. And he guarded them with his curses which floated away the light and almost aimless will-o'-the-wisps, and even, at a short distance, awed the trolls, but they ran and capered only a little way off. And while the little group clustered about the Freer, seeking solace from him against whatever impended, with which the air was growing tenser and grimmer as the short day wore on, there went others to Narl and the busy elders of Erl to say "See what your plans have done. See what you have brought on the village."
 
 ===Chinese===
-那整个奇异的上午，鬼火们焦躁不安，巨怪们则在它们的阁楼四下狂野地跳跃，因为精灵国的号角虽不为其所闻，却已使整片空气染上了魔法，激荡着它们的血液。可一到傍晚将近，它们便感到某种大变将至，全都沉默下来，神情郁郁。有什么东西唤起了它们对远方那魔法故乡的思念，仿佛一阵风突然直直地从精灵国的幽潭之上吹来，扑在它们脸上；它们在街上跑来跑去，想寻些有魔法之物，以纾解它们在这尘世事物之间的孤寂。却找不见一样东西可与那凭着咒语而生、在精灵国的幽潭之上荣耀绽放的百合相比。村里的人到处看见它们，便又怀念起魔法来到厄尔之前那些有益身世的尘世日子来。其中有几个连忙赶到教士（the Freer）的居所，在他那些圣物之间躲避街上一切不神圣的形迹，躲避空气中一切嗡嗡作响、影影绰绰的魔法。他以他的诅咒护佑他们——那些诅咒将轻飘而几乎漫无目的的鬼火们吹散，甚至在稍远之处也能震慑巨怪，不过它们只跑开欢跳了一小段路便罢。当那一小群人围着教士，向他求取慰藉以抵御那迫近的无论什么——随着短促的白日推移，空气正因为那迫近之事而愈发紧绷、愈发阴沉——之际，另一些人则去找纳尔（Narl）和厄尔那几位忙碌的长老，说道：「看看你们的谋划都做了些什么。看看你们给村子招来了什么。」
+那整个奇异的上午，鬼火们焦躁不安，巨怪们则在它们的阁楼四下狂野地跳跃，因为精灵国的号角虽不为其所闻，却已使整片空气染上了魔法，激荡着它们的血液。可一到傍晚将近，它们便感到某种大变将至，全都沉默下来，神情郁郁。有什么东西唤起了它们对远方那魔法故乡的思念，仿佛一阵风突然直直地从精灵国的幽潭之上吹来，扑在它们脸上；它们在街上跑来跑去，想寻些有魔法之物，以纾解它们在这尘世事物之间的孤寂。却找不见一样东西可与那凭着咒语而生、在精灵国的幽潭之上荣耀绽放的百合相比。村里的人到处看见它们，便又怀念起魔法来到厄尔之前那些有益身心的尘世日子来。其中有几个连忙赶到教士的居所，在他那些圣物之间躲避街上一切不神圣的形迹，躲避空气中一切嗡嗡作响、影影绰绰的魔法。他以他的诅咒护佑他们——那些诅咒将轻飘而几乎漫无目的的鬼火们吹散，甚至在稍远之处也能震慑巨怪，不过它们只跑开欢跳了一小段路便罢。当那一小群人围着教士，向他求取慰藉以抵御那迫近的无论什么——随着短促的白日推移，空气正因为那迫近之事而愈发紧绷、愈发阴沉——之际，另一些人则去找纳尔和厄尔那几位忙碌的长老，说道：「看看你们的谋划都做了些什么。看看你们给村子招来了什么。」
 
 ===Original===
 And none of the elders made immediate answer, but said that they must take counsel one with another, for they trusted greatly in the words said in their parliament. And to this intent they gathered again at the forge of Narl. It was evening now, but the sun had not yet set nor Narl gone from his work, but his fire was beginning to glow with a deeper colour among the shadows that had entered his forge. And the elders came in there walking slowly with grave faces, partly because of the mystery that they needed to cover their folly from the sight of the villagers, partly because magic hung now so gross in the air that they feared the imminence of some portentous thing. They sat in their parliament in that inner room, while the sun went low and the elfin horns, had they but known it, blew clear and triumphantly. And there they sat in silence, for what could they say? They had wished for magic, and now it had come. Trolls were in all the streets, goblins had entered houses, and now the nights were mad with will-o'-the-wisps; and all the air was heavy with unknown magic. What could they say? And after a while Narl said they must make a new plan; for they had been plain bell-fearing folk, but now there were magical things all over Erl, and more came every night from Elfland to join them, and what would become of the old ways unless they made a plan?
 
 ===Chinese===
-众长老无一立即作答，只说他们必须彼此商议，因为他们极信在他们议会中所说的话。为着这个目的，他们又聚在纳尔的铁匠铺里。此时已是傍晚，但太阳尚未落山，纳尔也未离开他的活计，只是在那些已悄然进入铺子的阴影之间，他的炉火开始泛出一种更深的色泽。长老们缓步走入其中，面容凝重，一来是因为他们需要以神秘来掩饰自己的蠢行，免得被村人看破；二来是因为如今空气中魔法弥漫得如此浓重，他们畏惧某桩骇人之事即将来临。他们坐在那间内室的议会之中，此时日头低垂，而精灵国的号角——倘若他们听得见的话——正清朗而得意地吹响。他们坐在那里默然，因为他们又能说什么呢？他们曾期盼魔法，如今魔法已至。巨怪充斥一切街巷，哥布林（goblins）已闯入民居，如今夜晚又因鬼火而发狂；整片空气都因未知的魔法而沉重。他们又能说什么呢？过了一会儿，纳尔说他们必须另作新谋划；因为他们本是畏惧那口铜钟的寻常百姓，可如今整个厄尔到处都是魔法之物，每夜还有更多从精灵国前来与它们会合，倘若他们不另作谋划，旧日的那些道又将如何？
+众长老无一立即作答，只说他们必须彼此商议，因为他们极信在他们议会中所说的话。为着这个目的，他们又聚在纳尔的铁匠铺里。此时已是傍晚，但太阳尚未落山，纳尔也未离开他的活计，只是在那些已悄然进入铺子的阴影之间，他的炉火开始泛出一种更深的色泽。长老们缓步走入其中，面容凝重，一来是因为他们需要以神秘来掩饰自己的蠢行，免得被村人看破；二来是因为如今空气中魔法弥漫得如此浓重，他们畏惧某桩骇人之事即将来临。他们坐在那间内室的议会之中，此时日头低垂，而精灵国的号角——倘若他们听得见的话——正清朗而得意地吹响。他们坐在那里默然，因为他们又能说什么呢？他们曾期盼魔法，如今魔法已至。巨怪充斥一切街巷，哥布林已闯入民居，如今夜晚又因鬼火而发狂；整片空气都因未知的魔法而沉重。他们又能说什么呢？过了一会儿，纳尔说他们必须另作新谋划；因为他们本是畏惧那口铜钟的寻常百姓，可如今整个厄尔到处都是魔法之物，每夜还有更多从精灵国前来与它们会合，倘若他们不另作谋划，旧日的那些道又将如何？
 
 ===Original===
 And Narl's words emboldened them all, though they felt the ominous menace of the horns that they could not hear; but the talk of a plan emboldened them, for they deemed they could plan against magic. And one by one they rose to speak of a plan.
@@ -3855,19 +3854,19 @@ And Narl's words emboldened them all, though they felt the ominous menace of the
 But at sunset the talk died down. And their dread that something impended grew now to a certain knowledge. Oth and Threl knew it first, who had lived familiar with mystery in the woods. All knew that something was coming. No one knew what. And they all sat silent wondering in the gloaming.
 
 ===Chinese===
-可一到日落时分，谈论便平息下来。他们对某事将至的畏惧，此刻已凝成一种确凿的知。奥斯（Oth）与斯瑞尔（Threl）最先知晓——他们久居林间，与神秘相伴而生。众人皆知有某事正在来临。无人知道那是什么。于是他们全都默然静坐，在暮色之中惊奇着。
+可一到日落时分，谈论便平息下来。他们对某事将至的畏惧，此刻已凝成一种确凿的知。奥斯与斯瑞尔最先知晓——他们久居林间，与神秘相伴而生。众人皆知有某事正在来临。无人知道那是什么。于是他们全都默然静坐，在暮色之中惊奇着。
 
 ===Original===
 Lurulu saw it first. He had dreamed all day of the weed-green tarns of Elfland, and growing weary of Earth, had gone all lonely to the top of a tower that rose from the Castle of Erl and perched himself on a battlement and gazed wistfully homewards. And looking out over the fields we know, he saw the shining line coming down on Erl. And from it he heard rise faint, as it rippled over the furrows, a murmur of many old songs; for it came with all manner of memories, old music and lost voices, sweeping back again to our old fields what time had driven from Earth. It was coming towards him bright as the Evening Star, and flashing with sudden colours, some common on Earth, and some unknown to our rainbow; so that Lurulu knew it at once for the frontier of Elfland. And all his impudence returned to him at sight of his fabulous home, and he uttered shrill gusts of laughter from his high perch, that rang over the roofs below like the chatter of building birds. And the little homesick trolls in the lofts were cheered by the sound of his merriment though they knew not from what it came. And now Orion heard the horns blowing so loud and near, and there was such triumph in their blowing, and pomp, and withal so wistful a crooning, that he knew now why they blew, knew that they proclaimed the approach of a princess of the elfin line, knew that his mother came back to him.
 
 ===Chinese===
-卢鲁鲁（Lurulu）最先看见它。他整日梦见精灵国那水草碧绿的幽潭，厌倦了尘世，便独自一人登上从厄尔城堡拔起的一座塔楼的顶端，栖身于一处雉堞之上，怀乡地凝望归途。他望着我们所知的原野，看见那道闪耀之线正向厄尔压来。他听见从那线上，随着它在犁沟之间起伏流淌，隐隐升起一阵众多古老歌谣的低吟；因为它是带着种种记忆而来的——古老的乐音、失落的嗓音——把岁月曾从尘世驱走的一切又重新扫回我们古老的原野之上。它向他而来，明亮如昏星（Evening Star），闪烁着突现的色彩，有些是尘世所常见的，有些则非我们彩虹所能有；于是卢鲁鲁立刻便认出那是精灵国的边境。一见他那传说中的家，他那一身放肆又全回来了，他从那高处发出一阵阵尖利的笑声，越过下面的层层屋脊，其声宛如筑巢之鸟的喧噪。阁楼里那些思乡的小巨怪们听见他那欢快的声响也振奋起来，尽管它们不知那声响从何而来。此时奥利安听见号角吹得如此嘹亮而迫近，其声中既有如此得意，又有如此壮丽，并且伴着一种如此怀乡的低吟，他这才明白它们为何而吹，明白它们所宣告的是一位精灵血脉的公主的临近，明白他的母亲回到了他身边。
+卢鲁鲁最先看见它。他整日梦见精灵国那水草碧绿的幽潭，厌倦了尘世，便独自一人登上从厄尔城堡拔起的一座塔楼的顶端，栖身于一处雉堞之上，怀乡地凝望归途。他望着我们所知的原野，看见那道闪耀之线正向厄尔压来。他听见从那线上，随着它在犁沟之间起伏流淌，隐隐升起一阵众多古老歌谣的低吟；因为它是带着种种记忆而来的——古老的乐音、失落的嗓音——把岁月曾从尘世驱走的一切又重新扫回我们古老的原野之上。它向他而来，明亮如昏星，闪烁着突现的色彩，有些是尘世所常见的，有些则非我们彩虹所能有；于是卢鲁鲁立刻便认出那是精灵国的边境。一见他那传说中的家，他那一身放肆又全回来了，他从那高处发出一阵阵尖利的笑声，越过下面的层层屋脊，其声宛如筑巢之鸟的喧噪。阁楼里那些思乡的小巨怪们听见他那欢快的声响也振奋起来，尽管它们不知那声响从何而来。此时奥利安听见号角吹得如此嘹亮而迫近，其声中既有如此得意，又有如此壮丽，并且伴着一种如此怀乡的低吟，他这才明白它们为何而吹，明白它们所宣告的是一位精灵血脉的公主的临近，明白他的母亲回到了他身边。
 
 ===Original===
 High on her hill Ziroonderel knew this, being forwarned by magic; and looking downward at evening she saw that starlike line of blended twilights of old lost summer evenings sweeping over the fields towards Erl. Almost she wondered as she saw this glittering thing flowing over the earthly pastures, although her wisdom had told her that it must come. And on the one side she saw the fields we know, full of accustomed things, and on the other, looking down from her height, she saw, behind the myriad-tinted border, the deep green elfin foliage and Elfland's magical flowers, and things that delirium sees not, nor inspiration, on Earth; and the fabulous creatures of Elfland prancing forward; and, stepping across our fields and bringing Elfland with her, the twilight flowing from both her hands, which she stretched out a little from her, was her own lady the Princess Lirazel coming back to her home. And at this sight, and at all the strangeness coming across our fields, or because of old memories that came with the twilight or bygone songs that sang in it, a strange joy came shivering upon Ziroonderel, and if witches weep she wept.
 
 ===Chinese===
-高高地在她的山岗之上，齐龙德尔泽尔（Ziroonderel）凭借魔法的预先警示，知道了此事；傍晚时分她向下望去，看见那条由古老而失落的夏日黄昏之种种暮色交织而成、星辰般闪耀的线，正掠过原野向厄尔而来。看着这闪闪发光之物流过尘世的牧场，她几乎要惊异起来，尽管她的智慧早已告诉她此事必至。她一侧看见我们所知的原野，满是习见之物；另一侧，从她的高处俯瞰，在那万色杂陈的边境之后，她看见精灵国墨绿的草木与精灵国的魔法之花，看见尘世之上即便谵妄见不着、灵思也见不着的东西；看见精灵国那些传说中的生灵正腾跃向前；而踏过我们的田野、将精灵国随身携来的，是她双手所流的暮色——她将双手微微伸离身前——这位便是她自己的女主人，莉拉泽尔（Lirazel）公主归来了，归向她的家。见到这番景象，见到那越过我们田野而来的一切奇异，又或许是因为随暮色同来的那些旧日记忆，或是暮色中吟唱的往昔歌谣，一种奇异的欢喜颤栗着攫住了齐龙德尔泽尔，倘若女巫也会落泪，她便落泪了。
+高高地在她的山岗之上，齐龙德尔泽尔凭借魔法的预先警示，知道了此事；傍晚时分她向下望去，看见那条由古老而失落的夏日黄昏之种种暮色交织而成、星辰般闪耀的线，正掠过原野向厄尔而来。看着这闪闪发光之物流过尘世的牧场，她几乎要惊异起来，尽管她的智慧早已告诉她此事必至。她一侧看见我们所知的原野，满是习见之物；另一侧，从她的高处俯瞰，在那万色杂陈的边境之后，她看见精灵国墨绿的草木与精灵国的魔法之花，看见尘世之上即便谵妄见不着、灵思也见不着的东西；看见精灵国那些传说中的生灵正腾跃向前；而踏过我们的田野、将精灵国随身携来的，是她双手所流的暮色——她将双手微微伸离身前——这位便是她自己的女主人，莉拉泽尔公主归来了，归向她的家。见到这番景象，见到那越过我们田野而来的一切奇异，又或许是因为随暮色同来的那些旧日记忆，或是暮色中吟唱的往昔歌谣，一种奇异的欢喜颤栗着攫住了齐龙德尔泽尔，倘若女巫也会落泪，她便落泪了。
 
 ===Original===
 And now from upper windows of the houses the folk began to see that glittering line which was no earthly twilight: they saw it flash at them with its starry gleam and then flow on towards them. Slowly it came as though it rippled with difficulty over Earth's rugged bulk, though moving lately over the rightful lands of the Elf King it had outspeeded the comet. And hardly had they wondered at its strangeness, when they found themselves amongst most familiar things, for the old memories that floated before it, as a wind before the thunder, beat in a sudden gust on their hearts and their houses, and lo! they were living once more amongst things long past and lost. And as that line of no earthly light came nearer there rustled before it a sound as of rain on leaves, old sighs, breathed over again, old lovers' whispers repeated. And there fell on these folk as they all leaned hushed from their windows a mood that looked gently, wistfully backward through time, such a mood as might lurk by huge dock-leaves in ancient gardens when everyone is gone that has tended their roses or ever loved their bowers.
@@ -3915,7 +3914,7 @@ And then she saw the boy she had nursed step forward into the twilight, drawn by
 And Niv and Zend had ease at last from their fierce fancies, for their wild thoughts sank to rest in the calm of Elfland and slept as hawks sleep in their trees when evening has lulled the world. Ziroonderel saw them standing together where the edge of the downs had been, a little way off from Alveric. And there was Vand amongst his golden sheep, that were munching the strange sweet juices of wonderful flowers.
 
 ===Chinese===
-尼夫（Niv）与曾德（Zend）终于从他们那炽烈的痴念之中得以安歇，因为他们狂野的思绪沉入了精灵国的宁静之中而安息，如同群鹰在傍晚抚慰了世界之后栖于它们树上的睡眠。齐龙德尔泽尔看见他们一同站在丘陵边缘往昔所在之处，距阿尔韦里克不远。还有范德（Vand）混在他那群金色的羊中间，那些羊正咀嚼着奇花异草间那奇异而甘甜的汁液。
+尼夫与曾德终于从他们那炽烈的痴念之中得以安歇，因为他们狂野的思绪沉入了精灵国的宁静之中而安息，如同群鹰在傍晚抚慰了世界之后栖于它们树上的睡眠。齐龙德尔泽尔看见他们一同站在丘陵边缘往昔所在之处，距阿尔韦里克不远。还有范德混在他那群金色的羊中间，那些羊正咀嚼着奇花异草间那奇异而甘甜的汁液。
 
 ===Original===
 With all these wonders Lirazel came for her son, and brought Elfland with her that never had moved before the width of a harebell over the earthly border. And where they met was an old garden of roses under the towers of Erl, where once she had walked, and none had cared for it since. Great weeds were now in its walks, and even they were withered with the rigour of late November: their dry stalks hissed about his feet as Orion walked through them, and they swung back brown behind him over untended paths. But before him bloomed in all their glory and beauty the great voluptuous roses gorgeous with summer. Between November that she was driving before her and that old season of roses that she brought back to her garden Lirazel and Orion met. For a moment the withered garden lay brown behind him, then it all flashed into bloom, and the wild glad song of birds from a hundred arbours welcomed back the old roses. And Orion was back again in the beauty and brightness of days whose dim fair shades his memory cherished, such as are the chief of all the treasures of man; but the treasury in which they lie is locked, and we have not the key. Then Elfland poured over Erl.

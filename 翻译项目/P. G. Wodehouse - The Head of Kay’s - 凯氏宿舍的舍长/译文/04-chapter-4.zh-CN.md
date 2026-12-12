@@ -158,6 +158,7 @@ Fenn rose.
 Silver said that no human power should keep him away.
 
 ===Chinese===
+
 「从前*有*一个人扫过我的兴，」吉米·西尔弗说，「他们把他埋在布鲁克伍德（Brookwood）了。好了，你打算怎么办，芬恩？今晚还弹不弹？听着，小子。只要你说个字，我就当着这暴君的面捋他的虎须。」
 
 芬恩站起身来。
@@ -165,8 +166,6 @@ Silver said that no human power should keep him away.
 「弹，」他简短地说，「我会上场的。你们最好也都来。我想你们会不虚此行。」
 
 西尔弗表示，人间已没有任何力量能把他拦在家里。
-
----
 
 ===Original===
 The School concert was always one of the events of the summer term. There was a concert at the end of the winter term, too, but it was not so important. To a great many of those present the summer concert marked, as it were, the last flutter of their school life. On the morrow they would be Old Boys, and it behoved them to extract as much enjoyment from the function as they could. Under Mr. Mullholland’s rule the concert had become a very flourishing institution. He aimed at a high standard, and reached it. There was more than a touch of the austere about the music. A glance at the programme was enough to show the lover of airs of the trashy, clashy order that this was no place for him. Most of the items were serious. When it was thought necessary to introduce a lighter touch, some staidly rollicking number was inserted, some song that was saved﻿—in spite of a catchy tune﻿—by a halo of antiquity. Anything modern was taboo, unless it were the work of Gotsuchakoff, Thingummyowsky, or some other eminent foreigner. Foreign origin made it just possible.

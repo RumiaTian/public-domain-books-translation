@@ -4,7 +4,8 @@
 Mr. Parsell did not make an early start. He found their Malays and the situation of the camp too attractive. The awe of the Malays for this eager and energetic little man, who mystified them with his ease among their secrets, was manifest; no doubt they thought he was mad, and the favoured of God. He knew things which were hidden even from Tuan Norrie, and wizards should be carefully reconciled. Norrie watched the play about the hut of his men with amused concern.
 
 ===Chinese===
-帕塞尔（Parsell）先生没有一早动身。他发觉他们的马来人和这处营地的光景太有吸引力了。马来人对这个热切而精力充沛的小个子满怀敬畏——他在他们的种种秘密之间从容自若，令他们百思不解；毫无疑问，他们认定他是个疯子，又是上帝的宠儿。他知道一些连诺里老爷都瞒着的事，而对巫师，是得当小心笼络的。诺里瞧着自家伙计们棚屋周围上演的这出戏，又觉好笑，又不无牵挂。
+
+帕塞尔先生没有一早动身。他发觉他们的马来人和这处营地的光景太有吸引力了。马来人对这个热切而精力充沛的小个子满怀敬畏——他在他们的种种秘密之间从容自若，令他们百思不解；毫无疑问，他们认定他是个疯子，又是上帝的宠儿。他知道一些连诺里老爷都瞒着的事，而对巫师，是得小心笼络的。诺里瞧着自家伙计们棚屋周围上演的这出戏，又觉好笑，又不无牵挂。
 
 ===Original===
 “Colet, he knows more about those fellows than they know themselves. He has scared them. He isn’t aware of it, but he could order them to heel like dogs. I wish I could.”

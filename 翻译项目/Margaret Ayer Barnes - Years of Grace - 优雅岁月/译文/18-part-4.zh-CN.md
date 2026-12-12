@@ -7,6 +7,6 @@ Cicily, Jenny, and Steve
 
 ===Chinese===
 
-IV
+四
 
 西西莉、珍妮和斯蒂夫

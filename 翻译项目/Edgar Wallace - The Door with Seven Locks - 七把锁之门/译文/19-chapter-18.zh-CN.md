@@ -68,7 +68,7 @@ Mrs. Cody shrugged her ample shoulders.
 ===Chinese===
 大厅里，司机正点着一支烟。见这女人走出来，他回头瞧了一眼。
 
-“她是谁呀，姨妈？”他问。
+“她是谁呀，姑妈？”他问。
 
 科迪太太耸了耸她那对肥硕的肩膀。
 
@@ -92,7 +92,7 @@ Mrs. Cody shrugged her ample shoulders.
 ===Chinese===
 “你有什么好大惊小怪的，少来这一套。”她尖刻地说。“去把车开进车库，忙完了再来见我。”
 
-“有的是工夫。”那位恭顺的外甥淡淡地答道。“老头子打算干什么？”
+“有的是工夫。”那位恭顺的侄子淡淡地答道。“老头子打算干什么？”
 
 “我怎么知道？”她厉声道。
 
@@ -116,7 +116,7 @@ Her nephew looked at her meditatively.
 “You’re a queer couple, you and him,” he said. “But it’s no business of mine. That girl’s certainly a good-looker. I’m going through to the kitchen to have some tea. The old man’s given cook and Mrs. Hartley a holiday, and the maid’s away sick. It’s rum that they should all be away together!”
 
 ===Chinese===
-外甥若有所思地端详着她。
+侄子若有所思地端详着她。
 
 “你们俩真是一对怪人，你和他。”他说，“不过这不关我的事。那姑娘确实是个标致人儿。我这就穿过去到厨房喝杯茶。老头子给厨娘和哈特利太太（Mrs. Hartley）放了假，女仆又告病歇着。偏巧他们全赶在一块儿不在家，真是蹊跷！”
 
@@ -128,13 +128,13 @@ He was strolling to the front door when he spoke, and now he turned back.
 ===Chinese===
 说这话时，他正信步往前门走，这会儿又回转身来。
 
-“把满宅子的人都打发光了。”他皱起眉头。“姨妈，这唱的是哪一出？”
+“把满宅子的人都打发光了。”他皱起眉头。“姑妈，这唱的是哪一出？”
 
 ===Original===
 “Not so much ‘aunt.’ I’m ‘missus’ to you, you gaol-bird! I’ve told you about that before.” She was trembling with fury, and he knew her well enough to realize that this was not a moment to provoke her to further anger. For seven years (with a pleasant interregnum) he had preserved the polite fiction of being a pampered menial in the house of Mrs. Cody. His wages were good; he knew a little of the private affairs of the widow whom Dr. Cody had most unexpectedly married, and for the consideration he received in the shape of a good bed, an excellent allowance, plus the assistance he had in the garage, he was quite willing to be blind to many curious happenings that he had witnessed in that house.
 
 ===Chinese===
-“少一口一个‘姨妈’。对我，你得叫‘太太’，你这蹲过班房的家伙！这话我早教训过你了。”她气得浑身发抖，而他深知她的脾性，明白这当口再撩她、火上浇油，万万使不得。七年来（中间夹着一段惬意的小间歇），他一直维持着这层客客气气的虚构——装作是科迪太太府上一名娇宠的仆役。他的工钱优厚；对这位被科迪医生极其出人意料地娶进门的寡妇的私事，他也略知一二。看在一张舒服的床铺、一笔可观的津贴，外加车库里那份帮手的差使，这座宅子里许多他亲眼见过的蹊跷事，他都甘愿睁一只眼闭一只眼。
+“少一口一个‘姑妈’。对我，你得叫‘太太’，你这蹲过班房的家伙！这话我早教训过你了。”她气得浑身发抖，而他深知她的脾性，明白这当口再撩她、火上浇油，万万使不得。七年来（中间夹着一段惬意的小间歇），他一直维持着这层客客气气的虚构——装作是科迪太太府上一名娇宠的仆役。他的工钱优厚；对这位被科迪医生极其出人意料地娶进门的寡妇的私事，他也略知一二。看在一张舒服的床铺、一笔可观的津贴，外加车库里那份帮手的差使，这座宅子里许多他亲眼见过的蹊跷事，他都甘愿睁一只眼闭一只眼。
 
 ===Original===
 He walked towards his aunt, his cigarette drooping from his big mouth.
@@ -144,7 +144,7 @@ He walked towards his aunt, his cigarette drooping from his big mouth.
 “She’s staying here; you needn’t bother.”
 
 ===Chinese===
-他朝姨妈走去，那支烟耷拉在他那张大嘴里。
+他朝姑妈走去，那支烟耷拉在他那张大嘴里。
 
 “我几点钟送那姑娘回城？”他问。
 
@@ -172,7 +172,7 @@ The woman did not answer him. She walked rapidly across the hall and passed up t
 ===Chinese===
 “这一回偏偏就是我的事。”他执拗地说。“我不知道她是什么人、干什么的；可要是这里头在耍什么鬼花招，我不奉陪。一个钟头后我把车备好，送她回去。”
 
-那女人没有答他。她快步穿过大厅，上楼去，走得没了影儿。他一直等到她在楼梯口完全隐没，才出去到厨房喝自己那份茶，一面琢磨威尔德宅邸里这日子的古怪，琢磨十二年前那桩奇特的造化——它把他姨妈从一个熬粗活的老妈子，变成了个阔太太。
+那女人没有答他。她快步穿过大厅，上楼去，走得没了影儿。他一直等到她在楼梯口完全隐没，才出去到厨房喝自己那份茶，一面琢磨威尔德宅邸里这日子的古怪，琢磨十二年前那桩奇特的造化——它把他姑妈从一个熬粗活的老妈子，变成了个阔太太。
 
 ===Original===
 It was Mrs. Cody who eventually brought in the tea, placed it on the table, and immediately retired. Sybil saw nothing strange in this, thinking that her host had something to say which he did not wish to tell her before his wife. Three times she had made an ineffectual attempt to bring the conversation round to her father and the secret which Mr. Cody had to reveal, but on each occasion he skilfully led the talk in another direction. But now, after a pretence of taking refreshment, the girl brought the matter to a head by bluntly asking what he had to tell.

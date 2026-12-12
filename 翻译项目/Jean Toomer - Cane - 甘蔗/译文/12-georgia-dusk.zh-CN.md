@@ -72,6 +72,7 @@ O singers, resinous and soft your songs
 
  Bring dreams of Christ to dusky cane-lipped throngs.
 ===Chinese===
+
 天空懒懒地，不屑去追赶
  
 
@@ -118,7 +119,7 @@ O singers, resinous and soft your songs
  种族记忆里的国王与商队，
  
 
- 大祭司，一只鸵鸟，还有一位巫医，
+ 大祭司，一只鸵鸟，还有一位巫公，
  
 
  唱着歌，走过沼泽的纤径。

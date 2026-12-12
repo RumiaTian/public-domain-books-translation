@@ -10,13 +10,14 @@ This point O’Hara endeavoured to press upon him as soon as he had explained wh
 The Irishman was in the gymnasium, punching the ball, when Trevor found him. He generally put in a quarter of an hour with the punching-ball every evening, before Moriarty turned up for the customary six rounds.
 
 ===Chinese===
-换了别人处在特雷弗（Trevor）的位置，多半会立刻抓住机会去找兰德-布朗（Rand-Brown）当面对质，好把手里这桩事尽快了结。特雷弗也想过这么做，但最后还是决定先搁上一天，等摸清了自己的胜算再作道理。
 
-于是第二天下午四点以后，他在书房里喝过了茶，便往浴室那边去找奥哈拉（O’Hara）。他打算在天黑之前，让这位爱尔兰人把自己手上的一些本事传授给他。他并不知道，对一个拳头全无章法的人来说，临战前夜学拳击是最致命的事。一知半解是件危险的东西。他很可能会丢掉自己那股不管不顾的猛劲——那原本也许能帮上大忙——换来一点全无用处的花架子。到头来他两头不靠：既算不上天生的斗士，也当不成有章法的拳手。
+换了别人处在特雷弗的位置，多半会立刻抓住机会去找兰德-布朗当面对质，好把手里这桩事尽快了结。特雷弗也想过这么做，但最后还是决定先搁上一天，等摸清了自己的胜算再作道理。
+
+于是第二天下午四点以后，他在书房里喝过了茶，便往浴室那边去找奥哈拉（O』Hara）。他打算在天黑之前，让这位爱尔兰人把自己手上的一些本事传授给他。他并不知道，对一个拳头全无章法的人来说，临战前夜学拳击是最致命的事。一知半解是件危险的东西。他很可能会丢掉自己那股不管不顾的猛劲——那原本也许能帮上大忙——换来一点全无用处的花架子。到头来他两头不靠：既算不上天生的斗士，也当不成有章法的拳手。
 
 特雷弗刚说明了自己为什么偏在这个下午求人指点，奥哈拉就急着把这一点讲给他听。
 
-特雷弗找到他时，这位爱尔兰人正在体育馆里打吊球。他每天傍晚照例要练上一刻钟吊球，然后莫里亚蒂（Moriarty）才来跟他进行雷打不动的六个回合。
+特雷弗找到他时，这位爱尔兰人正在体育馆里打吊球。他每天傍晚照例要练上一刻钟吊球，然后莫里亚蒂才来跟他进行雷打不动的六个回合。
 
 ===Original===
 “Want me to teach ye a few tricks?” he said. “What’s that for?”
@@ -36,6 +37,7 @@ The Irishman was in the gymnasium, punching the ball, when Trevor found him. He 
 “Time,” said Trevor.
 
 ===Chinese===
+
 「要俺教你几手？」他说，「这是图什么？」
 
 「我不久要打一场架，」特雷弗解释道，尽力把这话说得稀松平常，仿佛一个身为级长、橄榄球队长、宿舍舍长又入了板球校队的人，近期约了一场打斗，是天底下再寻常不过的事。
@@ -48,7 +50,7 @@ The Irishman was in the gymnasium, punching the ball, when Trevor found him. He 
 
 「带着。」
 
-「那你给俺计时。俺打四轮，每轮三分钟，中间歇一分钟。到了奥尔德肖特（Aldershot），俺还打不了这么多呢，可这能让俺练出状态。预备？」
+「那你给俺计时。俺打四轮，每轮三分钟，中间歇一分钟。到了奥尔德肖特，俺还打不了这么多呢，可这能让俺练出状态。预备？」
 
 「开始。」特雷弗喊道。
 
@@ -58,7 +60,8 @@ He watched O’Hara assailing the swinging ball with considerable envy. Why, he 
 But he wished he had learned to box. If only he could hit that dancing, jumping ball with a fifth of the skill that O’Hara was displaying, his wiriness and pluck might see him through. O’Hara finished his fourth round with his leathern opponent, and sat down, panting.
 
 ===Chinese===
-他望着奥哈拉向那只来回晃荡的吊球发起猛攻，心里好生羡慕。他想，自己当初怎么就没去练拳击呢？人人都该学学拳击，早晚总有派上用场的时候。就拿他自己眼下的事来说吧。他很怕——不，「怕」字用得不对，他并不是怕。他心里非常肯定，等到两人碰面的时候，兰德-布朗准会痛痛快快地享受一番。而宿舍决赛下周一就要开打。倘若事情真朝他不由自主预感的那个方向演变，到时候他会被打得爬不起来，上不了场。不管他上不上场，唐纳森宿舍（Donaldson’s）多半都会赢，可偏偏在这种节骨眼上躺着养伤，滋味实在难受。话又说回来，这一架他非打不可。他素来不赞成让别人插手替自己了结私怨。
+
+他望着奥哈拉向那只来回晃荡的吊球发起猛攻，心里好生羡慕。他想，自己当初怎么就没去练拳击呢？人人都该学学拳击，早晚总有派上用场的时候。就拿他自己眼下的事来说吧。他很怕——不，「怕」字用得不对，他并不是怕。他心里非常肯定，等到两人碰面的时候，兰德-布朗准会痛痛快快地享受一番。而宿舍决赛下周一就要开打。倘若事情真朝他不由自主预感的那个方向演变，到时候他会被打得爬不起来，上不了场。不管他上不上场，唐纳森宿舍（Donaldson』s）多半都会赢，可偏偏在这种节骨眼上躺着养伤，滋味实在难受。话又说回来，这一架他非打不可。他素来不赞成让别人插手替自己了结私怨。
 
 但他还是恨不得自己学过拳击。哪怕他打那只蹦蹦跳跳的球时，能有奥哈拉所显露功夫的两成，凭他一身韧劲和胆气，说不定也能撑过去。奥哈拉跟那个皮革对手打完第四轮，坐下来直喘气。
 
@@ -96,7 +99,8 @@ Trevor gave a rather annoyed laugh. “I must say I’ve got a nice, cheery, com
 “Never. I used to scrap when I was a kid, though.”
 
 ===Chinese===
-特雷弗笑得有几分恼火。「不得不说，我交的这一伙朋友，可真会宽心鼓劲。」他说，「克劳斯（Clowes）跟我掰扯的也是这么一套。」
+
+特雷弗笑得有几分恼火。「不得不说，我交的这一伙朋友，可真会宽心鼓劲。」他说，「克劳斯跟我掰扯的也是这么一套。」
 
 「克劳斯说得一点不错，」奥哈拉正色道，「事情已经闹到没法抽身的地步了吗？当然，俺指的是不低头服软的那种抽身，」他补了一句。
 
@@ -116,13 +120,14 @@ Trevor gave a rather annoyed laugh. “I must say I’ve got a nice, cheery, com
 Whereupon Trevor gave him a very full and exact account of what had happened. He showed him the two letters from the League, touched on Milton’s connection with the affair, traced the gradual development of his suspicions, and described with some approach to excitement the scene in Ruthven’s study, and the explanations that had followed it.
 
 ===Chinese===
+
 「那顶不了用，」奥哈拉断然说道，「可你还没说，你跟兰德-布朗之间到底有什么过节。是什么？」
 
 「我看没什么不能对你说的。这件事你也有份。说实在的，要不是那根球棒冒了出来，你卷进去的分量比我深得多。」
 
 「什么！」奥哈拉叫道，「你们在哪儿找到它的？是在操场上吗？是什么时候找到的？」
 
-于是特雷弗把前后经过原原本本、一五一十地讲给他听。他给他看了联盟（the League）的两封来信，提到弥尔顿（Milton）与此事的牵连，细数了自己的怀疑如何一步步加深，还带着几分激动，描绘了拉思文（Ruthven）书房里那一幕，以及随之而来的种种解释。
+于是特雷弗把前后经过原原本本、一五一十地讲给他听。他给他看了联盟的两封来信，提到弥尔顿与此事的牵连，细数了自己的怀疑如何一步步加深，还带着几分激动，描绘了拉思文书房里那一幕，以及随之而来的种种解释。
 
 ===Original===
 “Now do you wonder,” he concluded, “that I feel as if a few rounds with Rand-Brown would do me good.”

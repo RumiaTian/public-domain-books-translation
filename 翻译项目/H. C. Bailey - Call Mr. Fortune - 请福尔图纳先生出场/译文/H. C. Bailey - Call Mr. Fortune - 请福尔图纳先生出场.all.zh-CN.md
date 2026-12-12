@@ -74,7 +74,8 @@ Gorton was leaning sideways and peering into the gloom of the gutter. A gleam fr
 Gorton backed the car and the body came into the light. Its face was crushed. Gorton gasped and swallowed. "But it's not him neither," he muttered.
 
 ===Chinese===
-戈顿正侧着身子，朝路边暗沟的黑暗处张望。边灯的一线光亮映上一具一动不动的躯体。「把车转一下，」戈顿咕哝道。他脸都白了。雷吉跳下车，戈顿比他还快。「我的老天爷，是大公！」他说，嗓音陡然拔高。
+
+戈顿正侧着身子，朝路边暗沟的黑暗处张望。边灯的一线光亮映上一具一动不动的躯体。「吓了我一跳，」戈顿咕哝道。他脸都白了。雷吉跳下车，戈顿比他还快。「我的老天爷，是大公！」他说，嗓音陡然拔高。
 
 「别犯傻，戈顿。」雷吉俯身查看那躯体。「把灯给他照过来。」
 
@@ -356,9 +357,10 @@ Reggie met him at the door and took him upstairs before that puzzling pair, the 
 "If he was, I can find it out for myself. Damme, Fortune, don't bias me. Most unprofessional. That's the worst of general practice. You fellows must always be saying something."
 
 ===Chinese===
+
 劳森·亨特爵士相当胖，两条腿相当短。面色发灰，一双眼睛一副煮过了头的样子。人们说他消化不良，其实他那只容量可观的胃从不曾疼过一回；也有人猜想他嗜酒，其实酒精和医生正是他最厌恶的两样东西。他作为外科医生的欧陆声名，是靠「自有主见」挣来的。
 
-雷吉在门口接他，赶在那对令人费解的夫妇——大公和大公夫人——见到他之前，把他领上了楼。「您能来太好了，爵士。这个病例有点怪。」
+雷吉在门口接他，赶在那对令人费解的男女——大公和大公夫人——见到他之前，把他领上了楼。「您能来太好了，爵士。这个病例有点怪。」
 
 「哪个病例不怪。」劳森·亨特爵士说。
 
@@ -1072,9 +1074,10 @@ The Archduke slid across to the window. Lomas, too, stood up and looked out. The
 The Archduke smiled. "Dr. Fortune has hallucinations," and he pulled out his handkerchief and dabbed his face, sat down, and drank his tea in gulps.
 
 ===Chinese===
+
 「哎，那是什么？」雷吉喊道，朝窗子点了点头。「哦，我想是那辆车，洛马斯。你的人准是找到它，给开到这儿来了。」
 
-「车，殿下？」大公说。洛马斯举起了单边眼镜。
+「车，先生？」大公说。洛马斯举起了单边眼镜。
 
 「干那桩事的车。」
 
@@ -1446,6 +1449,7 @@ The detective inspector, who looked more like a policeman than seemed possible, 
 “Zeal, all zeal,” Reggie murmured, and went.
 
 ===Chinese===
+
 两个人风风火火地闯进来。一只手拍拍雷吉的肩。「好了，先生，请您让让。」
 
 雷吉站起身，面对一个神气活现、矮矮胖胖的男人。
@@ -1460,7 +1464,7 @@ The detective inspector, who looked more like a policeman than seemed possible, 
 
 「这个嘛，我还没拿定主意。」雷吉说。
 
-「别操心。别操心。」他挥手打发雷吉走，雷吉却不动。「您只会碍我们的事，知道吧。审讯要用到您，我们会通知的。不过走个形式作个证。」雷吉还是不走。「我是分区警医，先生。」矮个子大声说。
+「别操心。别操心。」他挥手打发雷吉走，雷吉却不动。「您只会碍我们的事，知道吧。审讯要用到您，我们会通知的。不过走个形式作个证。」雷吉还是不走。「我是警区法医，先生。」矮个子大声说。
 
 「我正纳闷您是哪位呢。」雷吉喃喃道。
 
@@ -2110,6 +2114,7 @@ The Inspector was visibly gratified. “I know my business, thank you,” he sai
 “Better get him to bite you, Mordan,” said the Superintendent.
 
 ===Chinese===
+
 可他对搜查兴趣寥寥，跟着他们的人在仆役的卧室里进进出出，发着怔，在角落里打哈欠。莫尔丹探长则直奔韦斯顿小姐的房间，出来时满面得胜的红光。他唤来警司，又收拢了雷吉和戈登。「两位先生可巧认得这个？」他摊开大手，掌上正是伯迪·博尔顿心爱的那枚大祖母绿戒指。
 
 「就是它，」戈登喊道，「这是伯迪的。嚯！多大的一颗，是不是？」
@@ -2137,8 +2142,6 @@ The Inspector was visibly gratified. “I know my business, thank you,” he sai
 「不是在那屋里——」探长瞪着他的背影。「老天爷，他疯了！」
 
 「最好让他咬你一口，莫尔丹。」警司说。
-
----
 
 ===Original===
 That party did not meet again till the day of the inquest. Before the court met, Superintendent Bell called on Reggie and found him in a bad temper. This was unusual, and equally unusual in the Superintendent’s experience was a pallor, a certain tension, across Reggie’s solid, amiable face. A civil question about his health brought a snappish answer. It seemed to the Superintendent that Dr. Fortune had been making a night of it.
@@ -2224,7 +2227,8 @@ The court rose. Reggie, with Gordon at his heels, went out by the solicitor’s 
 But a party of four, the Superintendent and the large Inspector, Reggie and the little Jew, packed themselves into a taxicab and drove into town. Reggie was full of elegant conversation. He grew iris, and told them all about iris, with appendices on the costumes in revue.
 
 ===Chinese===
-法庭挤到了最后一寸。验尸官自觉身份非同小可，在一篇冗长的训话里把它发挥到极致。分区警医比先前更加神气活现，还把使用高深术语当成关乎荣誉的大事，结果他全部的证词都得翻译给陪审团听，而他和验尸官又为译文争论不休。
+
+法庭挤到了最后一寸。验尸官自觉身份非同小可，在一篇冗长的训话里把它发挥到极致。警区法医比先前更加神气活现，还把使用高深术语当成关乎荣誉的大事，结果他全部的证词都得翻译给陪审团听，而他和验尸官又为译文争论不休。
 
 「多有意思的活法，是不是？」戈登先生在雷吉耳边嘀咕。
 
@@ -2678,9 +2682,10 @@ Nurse Dauntsey stood up. “I am engaged to him, Mr. Fortune,” she said with d
 “I blush. We both blush.” Reggie smiled at her. “Well, nurse, two other people have called me into the Lunt case.” Nurse Dauntsey cried out, and her nice face was piteous. “Take it easy and go slow, as V. Cranford says. I’m going down to Prior’s Colney now to find out who I’m acting for. Oh, my dear girl, don’t cry. I’m guessing it may be you. Now you be a good girl, and take Donald Gordon to him.”
 
 ===Chinese===
+
 「可我要的是您，福琼先生。您知道的，没人比得上您。」
 
-「我脸红了。咱们俩都脸红了。」雷吉朝她微笑。「好了，护士，另外还有两位把我请进了伦特案。」唐特西护士叫出声来，那张好看的脸楚楚可怜。「沉住气，慢慢来，就像V.克兰福德说的。我这就下普赖尔斯科尼去，看看我到底为谁办事。哦，亲爱的姑娘，别哭。我猜那人没准就是你。现在乖乖的，带唐纳德·戈登去见他。」
+「我脸红了。咱们俩都脸红了。」雷吉朝她微笑。「好了，护士，另外还有两位把我请进了伦特案。」唐特西护士叫出声来，那张好看的脸楚楚可怜。「沉住气，慢慢来，就像V·克兰福德说的。我这就下普赖尔斯科尼去，看看我到底为谁办事。哦，亲爱的姑娘，别哭。我猜那人没准就是你。现在乖乖的，带唐纳德·戈登去见他。」
 
 ===Original===
 Nurse Dauntsey held out her hands. “Oh, Mr. Fortune, don’t go against him,” she cried.
@@ -2776,6 +2781,7 @@ Gerald Barnes was a ruddy young man who looked and dressed like a farmer. “I s
 “Oh, he’s in very good hands. Now let’s take a walk. You’ll show me where Lunt was killed, and I’ll have a look at him.” Reggie shed his fur coat and became brisk.
 
 ===Chinese===
+
 「那伦特夫人现在要什么？」
 
 「我要是知道才见鬼了。」巴恩斯迟疑半晌说。「她觉得这案子里的名堂比侦探们看到的多，对这个逮捕她也不服气。」
@@ -2784,7 +2790,7 @@ Gerald Barnes was a ruddy young man who looked and dressed like a farmer. “I s
 
 「洛马斯！这么说苏格兰场（Scotland Yard）没那么十拿九稳喽。」
 
-「洛马斯显得十拿九稳吗？无礼的家伙。另外还有个V.克兰福德。」
+「洛马斯显得十拿九稳吗？无礼的家伙。另外还有个V·克兰福德。」
 
 「克兰福德这就够着您了！他可一点没耽搁。」
 
@@ -2940,6 +2946,7 @@ Lomas frowned. “My dear fellow! Oh, my dear fellow! Unless you’re acting for
 “I’m acting for someone all right—for V. Cranford.”
 
 ===Chinese===
+
 「你要的不是外科医生，是通灵的先知。再说，你也用不着我了。你的人都到手了。」
 
 「到手了吗？」洛马斯举起单边眼镜。「你是说克兰福德？你怎么知道克兰福德的？」
@@ -2948,7 +2955,7 @@ Lomas frowned. “My dear fellow! Oh, my dear fellow! Unless you’re acting for
 
 洛马斯皱起眉头。「我亲爱的伙计！哦，我亲爱的伙计！你要不是受人之托办事，在这儿可名不正言不顺，你说是不是。」
 
-「我正是受人之托——为V.克兰福德办事。」
+「我正是受人之托——为V·克兰福德办事。」
 
 ===Original===
 “Hallo! You’ve made up your mind?” Barnes cried.
@@ -3842,11 +3849,12 @@ Reggie stood up and gave himself a full glass of soda water. “The extraordinar
 “Yes. Geoffrey and his angel wife. Yes. Only them and no one else. That’s a flaw. Little essays in the obvious by S. Lomas. Well, it’s me for the corpse, then.”
 
 ===Chinese===
+
 雷吉站起来，给自己倒了满满一杯苏打水。「这刺客超凡的干练。」他字斟句酌地说。「洛马斯老亲爱的，请留意这刺客超凡的干练。查尔科特先生从儿子家出来。离门口几码远的地方，有人把他杀得那么快、那么干净，一声都没吭。然后，这位干练超凡的刺客还把匕首留在那儿等您去捡。」
 
 「谁说他一声没吭来着？」
 
-「是了。杰弗里和他的天使太太。是，只有他们俩，再无别人。这是个破绽。S.洛马斯论明摆着的事实小品文集。好吧，那我去会尸体。」
+「是了。杰弗里和他的天使太太。是，只有他们俩，再无别人。这是个破绽。《论显而易见的事实：S·洛马斯随笔集》。好吧，那我去会尸体。」
 
 ===Original===
 And so in the morning he called at the mortuary. He was slightly surprised to find the divisional surgeon and Dr. Newton waiting for him. He returned thanks. “Is there anything to which you’d like to draw my attention, gentlemen?”
@@ -3918,7 +3926,8 @@ Reggie looked them, nodded, and without more talk led the way to the body. It di
 Superintendent Bell, in attendance from Scotland Yard, produced the weapon found by the body—a long, thin dagger or stiletto, obviously capable of causing the wounds, obviously Italian in origin.
 
 ===Chinese===
-牛顿医生笑了。「坦白说，福琼先生，您把我难住了。因为赫伯特这人没什么可说的。是个挺正派的青年，无疑，可毫无色彩，毫无色彩可言。」雷吉点了点头。「是啊。」牛顿医生顺着自己的思路往下说。「在我自己对这件事——这桩最可叹的事——的推想里，我总被一个未知量拦住，一个神秘的实体：杰弗里的意大利太太。」
+
+牛顿医生笑了。「坦白说，福琼先生，您把我难住了。因为赫伯特这人没什么可说的。是个挺正派的青年，无疑，可毫无色彩，毫无色彩可言。」雷吉点了点头。「不。」牛顿医生顺着自己的思路往下说。「在我自己对这件事——这桩最可叹的事——的推想里，我总被一个未知量拦住，一个神秘的实体：杰弗里的意大利太太。」
 
 「啊，这就对喽。」警区法医由衷地说。
 
@@ -4706,7 +4715,8 @@ Lomas wiped his forehead. “Damn it, man, I can’t leave it like this,” he c
 “Good God!” said Lomas. “Muffins!”
 
 ===Chinese===
-「啊，理性重登宝座了。那咱们从头说起。赫伯特·查尔科特，不到一年前，为钱走到绝路。叔父一个子儿不肯给。想想那本赌账和存折。可那时候，他是叔父的继承人。他跟家庭医生牛顿做了安排，要老头子的命。牛顿是要报酬的。多半，这安排就是一场赌局。不妨假设：赫伯特以一万对一赔牛顿，赌他叔父一年之内必死。想想赌账上那个*N*。牛顿开始给老头子治胃黏膜炎，成加仑成加仑地给他送药。那多半是毒药。可毫无动静，因为老头子根本不吃。想想男仆说的，那些药全叫倒进了水池。我疑心老查尔科特本就不大待见他的家庭医生。期限开始见底。偏偏这时，与杰弗里的和解来了。再拖不得了。遗嘱一旦改成偏向杰弗里，杀老头子就白杀了。于是牛顿只得加紧。他手脚够利落。他挑了把意大利刀子，把杀人地点选在意大利人杰弗里太太住的那所房子近旁。他干成了。记得那刺客超凡的干练吧。那桩谋杀，是漂亮的一刀外科活。紧接着，桶底掉了。遗嘱改过了。赫伯特只落了两万镑。还不够还债。于是他不肯照价掏钱给牛顿。牛顿自然要翻脸。他放话威胁，我猜，赫伯特也回敬了威胁。你知道，我不觉得已故的牛顿是肯白白吃哑巴亏的人。也许是报仇。也许是他想，赫伯特终归会把他供出去。总之，昨天下午他开车把赫伯特带了出来。现在，咱们说到算得上证据的证据了，洛马斯。昨天下午，牛顿开车出去了。我派我的司机去打听了。牛顿是自己开的车。他的车也对得上那条路上的印子——杜努瓦·奥尔良24型（24 Dunois Orleans），两条钢钉布莱克（Blake）轮胎。我料想，到了那座桥，牛顿停下车，装作车出了毛病，下去准备好一块氯仿浸透的棉团。他把那玩意捂上赫伯特的口鼻，把他麻醉，丢进运河。我在赫伯特的嘴里和鼻孔里找到了棉絮。案子就是这样，洛马斯老伙计。走，喝茶去。学院俱乐部那儿的松饼相当不赖。」
+
+「啊，理性重登宝座了。那咱们从头说起。赫伯特·查尔科特，不到一年前，为钱走到绝路。叔父一个子儿不肯给。想想那本赌账和存折。可那时候，他是叔父的继承人。他跟家庭医生牛顿做了安排，要老头子的命。牛顿是要报酬的。多半，这安排就是一场赌局。不妨假设：赫伯特以一万对一跟牛顿打赌，赌他叔父一年之内不会死。想想赌账上那个*N*。牛顿开始给老头子治胃黏膜炎，成加仑成加仑地给他送药。那多半是毒药。可毫无动静，因为老头子根本不吃。想想男仆说的，那些药全叫倒进了水池。我疑心老查尔科特本就不大待见他的家庭医生。期限开始见底。偏偏这时，与杰弗里的和解来了。再拖不得了。遗嘱一旦改成偏向杰弗里，杀老头子就白杀了。于是牛顿只得加紧。他手脚够利落。他挑了把意大利刀子，把杀人地点选在意大利人杰弗里太太住的那所房子近旁。他干成了。记得那刺客超凡的干练吧。那桩谋杀，是漂亮的一刀外科活。紧接着，桶底掉了。遗嘱改过了。赫伯特只落了两万镑。还不够还债。于是他不肯照价掏钱给牛顿。牛顿自然要翻脸。他放话威胁，我猜，赫伯特也回敬了威胁。你知道，我不觉得已故的牛顿是肯白白吃哑巴亏的人。也许是报仇。也许是他想，赫伯特终归会把他供出去。总之，昨天下午他开车把赫伯特带了出来。现在，咱们说到算得上证据的证据了，洛马斯。昨天下午，牛顿开车出去了。我派我的司机去打听了。牛顿是自己开的车。他的车也对得上那条路上的印子——杜努瓦·奥尔良24型（24 Dunois Orleans），两条钢钉布莱克（Blake）轮胎。我料想，到了那座桥，牛顿停下车，装作车出了毛病，下去准备好一块氯仿浸透的棉团。他把那玩意捂上赫伯特的口鼻，把他麻醉，丢进运河。我在赫伯特的嘴里和鼻孔里找到了棉絮。案子就是这样，洛马斯老伙计。走，喝茶去。学院俱乐部那儿的松饼相当不赖。」
 
 「我的上帝！」洛马斯说。「松饼！」
 
@@ -5164,9 +5174,10 @@ The lady sniffed but, looking at it again, saw that it was addressed to Scotland
 It is now necessary to employ the narrative of Miss Somers, B.Sc. On the next day there was a lecture given in the Tormouth assembly rooms by Mr. Horatio Bean, the photographer of a recent expedition to the Arctic regions. To such edifying entertainments Miss Lomas was accustomed to send her girls. Miss Somers, B.Sc., was in charge of the detachment which marched to the assembly rooms on this occasion. Her narrative, purged of emotion unfit for a female bachelor of science, goes like this: She noticed nothing till the pictures began﻿—that is, till the room was darkened. Then two girls got up in a hurry. One of them, who was Alice Warenne, whispered to her as she passed that Hilda Crowland didn’t feel very well. Alice was going out with her and would look after her. They went. At the close of the lecture, one of the attendants approached Miss Somers and said he had been asked to tell her that the two young ladies had gone back to the school.
 
 ===Chinese===
+
 「*De academia sororis nonnihil timeo nec quid timean certe scio. Sunt qui conjurarint et fortasse in flagitium. Si quid improvisum vel mihi vel academiae eveniret principem de Ragusa et navem eius capere oporteret.*」（意谓：吾为令妹之学校颇感忧虑，然所惧何事未能确知。有人正在密谋，恐将酿成罪案。若吾或学校有何不测，须拿下拉古萨亲王及其座船。）
 
-他把这写在电报纸上，亲手段呈给邮局的那位女士，女士理所当然地吓了一跳。
+他把这写在电报纸上，亲手递给邮局的那位女士，女士理所当然地吓了一跳。
 
 「可这是什么文字呀？」她抗议道。
 
@@ -5184,9 +5195,10 @@ Upon this naturally follows the report of Constable Stewer of the Tormouth borou
 The paper when examined by inspector on duty was found to bear these words: “Lomas, Scotland Yard. Two girls on *Giulia*. Me too.﻿—F.” A telegram was sent. About teatime Scotland Yard telephoned to know whether the yacht *Giulia* was still at Tormouth. A serjeant hurrying to the harbour found P. C. Stewer back at his post watching a smudge of smoke on the horizon. About that time Miss Lomas called at the police station to ask if anything had been heard or seen of two of her girls. So we leave the inspector almost exploding with a sense of the importance of his office.
 
 ===Chinese===
+
 顺理成章，接下来是托尔茅斯市警局斯图尔警员（Constable Stewer）的报告。大意如下：下午三时三十分在码头执勤；意大利游艇的汽艇驶入，靠上一号台阶；两位年轻小姐匆匆赶来登上汽艇；先前在附近抽雪茄的一位先生将一张纸和半克朗塞进我手中，说「警员，立刻拍发此电」；该先生随即飞身跃入已撑离岸的汽艇，引擎发动；汽艇驶向意大利游艇；本人返回警局呈报。
 
-值班督察验看那张纸，见上面写着：「洛马斯，苏格兰场。两个女生在*朱莉娅号*上。我亦在。——福」电报拍发了。将近茶点时分，苏格兰场来电，询问*朱莉娅号*游艇是否还在托尔茅斯。一名警佐火速赶往港口，发现斯图尔警员已回到岗位，正望着天际一抹烟痕。也就在那个时候，洛马斯小姐到警局来问，可曾听闻或见到过她的两个学生。于是我们撂下了那位值班督察，他正为自己官职之重要而几乎要炸开。
+值班督察验看那张纸，见上面写着：「洛马斯，苏格兰场。两个女生在*朱莉娅号*上。我亦在。——福」电报拍发了。将近茶点时分，苏格兰场来电，询问*朱莉娅号*游艇是否还在托尔茅斯。一名巡佐火速赶往港口，发现斯图尔警员已回到岗位，正望着天际一抹烟痕。也就在那个时候，洛马斯小姐到警局来问，可曾听闻或见到过她的两个学生。于是我们撂下了那位值班督察，他正为自己官职之重要而几乎要炸开。
 
 ===Original===
 “Mille pardons, mademoiselle,” said Reggie, as he arrived in the launch and grabbed at his hat and, involuntarily, sat down upon Miss Crowland. With a firm and friendly hand she assisted him to recover his balance. She was in all respects made to sustain shocks. Her grey eyes smiled at him.
@@ -5708,6 +5720,7 @@ The Prince was much cheered by a night of sleep, still excessively interested in
 “You have a great deal of acumen, Mr. Fortune,” said the Prince, and the sound of the cable broke off the conversation.
 
 ===Chinese===
+
 一夜安眠让亲王精神大振，仍对自己的伤势兴致勃勃，但如今满怀希望。他给雷吉的处置以极高的礼遇。「亲爱的先生，您恰好在船上，我必须视为天意。哦，千真万确是天意。」
 
 「这个嘛，殿下，没有我，事情说不定是另一个走向。」雷吉谦逊地承认。
@@ -5716,7 +5729,7 @@ The Prince was much cheered by a night of sleep, still excessively interested in
 
 「叛徒在这里，殿下。」雷吉从口袋里掏出霍屯督维纳斯。
 
-「天哪！」亲王满怀爱怜地接过她。「我的新到手旧石器维纳斯。」
+「天哪！」亲王满怀爱怜地接过她。「我新到手的旧石器维纳斯。」
 
 「您把她落在了托尔茅斯学校的图书室里。这世上能有霍屯督维纳斯可丢的男人可不多。于是她向我提示：拉古萨亲王正在希尔达·克劳兰身上有所动作。」
 
@@ -5760,6 +5773,7 @@ So they were depressed till the return of the anxious Spoleto with his X-ray man
 All which Reggie observed with a face of stone.
 
 ===Chinese===
+
 托尔茅斯有家医院。斯波莱托伯爵上岸去接那里的X光师。雷吉伸展四肢躺在折叠椅上静候事态。
 
 事态没等多久就来了。一艘岸船送来尊敬的斯坦利·洛马斯先生——一如既往地精干——还有一位女士，雷吉凭那头头发和那副堂堂的身段认出，她是希尔达的母亲——克劳兰太太——拉古萨王妃。雷吉下舷梯去迎接。
@@ -5786,7 +5800,7 @@ All which Reggie observed with a face of stone.
 
 「那是一桩无礼冒犯，福琼先生。」王妃说着，仪态万方地直奔舱梯。亲王舱房的门在她身后关上了。
 
-「亲王的好果酱来了。」雷吉朝洛马斯做了个鬼脸。
+「亲王有好果子吃了。」雷吉朝洛马斯做了个鬼脸。
 
 「严格说来，我算个什么名目呢？」刑事调查部部长说。
 
@@ -6142,7 +6156,8 @@ Reggie nodded. "Do you know, Bell, I don't ever remember your being wrong, when 
 Superintendent Bell smiled slowly. "We do have to be so careful, sir. Would you believe it, I don't so much as know who did the open-air work in the Coal Ramp. There was half a dozen firms in the boom, quite respectable firms. But who had the tip first, and who was doing the big business, I know no more than the babe in arms."
 
 ===Chinese===
-雷吉点点头。「知道吗，贝尔，只要你亮出过看法，我还真不记得你错回。对了，你的看法是什么？」
+
+雷吉点点头。「知道吗，贝尔，只要你亮出过看法，我还真不记得你错过。对了，你的看法是什么？」
 
 贝尔警司慢悠悠地笑了。「我们办事不得不十二分小心，先生。您信不信，煤炭骗局里那些抛头露面的活儿是谁干的，我竟然一无所知。卷进这轮投机的商号有六家，都是相当体面的商号。可谁先拿到了内线消息，谁在做大买卖，我知道得不比怀里的娃娃多。」
 
@@ -7110,11 +7125,12 @@ Bell looked at him and shrugged.
 "There could be," said Reggie gravely, and led the way.
 
 ===Chinese===
+
 雷吉在梳妆台前。「抱歉，抱歉。」他回头说着，抽屉开了又关。随后他手里拿着个东西转过身来。「我这枪法不算太赖吧，贝尔。这儿有一顶假发。尸体秃得异乎寻常。隐身人兰德一头厚厚的棕发。这儿是一顶漂亮的棕色假发。」
 
 「上面没有血！」贝尔喊道。
 
-「没有。我猜这是兰德先生的备用货。他送命那天戴的这顶，如今模样可就好看了。」
+「没有。我猜这是兰德先生的备用货。他送命那天戴的那顶，如今模样可就不好看了。」
 
 「这下差不多定案了。」贝尔缓缓地说。
 
@@ -7636,17 +7652,18 @@ Reggie dropped his hand on the table. "Not a guess," he said. "How can a man gue
 Same like you, Lomas."
 
 ===Chinese===
+
 雷吉把手往桌上一放。「猜不出。」他说，「人怎么猜？我们连他们知道多少、一个知不知道另一个知道什么，都摸不清。我倒能替桑福德设想设想——有什么用？
 
-「我梦如此。可我算什么？
+『我梦如此。可我算什么？
 
 　　不过暗夜里啼哭的婴孩，
 
 　　啼哭着乞求光明的婴孩，
 
-　　除了哭喊，别无语言。」
+　　除了哭喊，别无语言。』
 
-跟你一个样，洛马斯。
+跟你一个样，洛马斯。」
 
 ===Original===
 "I notice you are not so much the moral sage this morning," Lomas said sourly.
@@ -7738,9 +7755,10 @@ A detective came out on the steps to meet them, and watched reverently Bell and 
 "Keeping Mr. Sandford under observation, sir, according to instructions. Beg your pardon, sir. I've heard his story, and I quite agree it all happened like that. But you haven't heard mine."
 
 ===Chinese===
+
 一名侦探走下台阶迎他们，毕恭毕敬地看着贝尔和洛马斯互相搀扶下车。雷吉跑到他跟前。「你是哪一位？」
 
-「您说什么，先生？哦，我是霍尔。我盯的是金博尔先生。盯桑福德先生的是帕克。」他转向洛马斯。「早上好，先生。我打过电话找您，可他们说你已经在下来了。」
+「您说什么，先生？哦，我是霍尔。我盯的是金博尔先生。盯桑福德先生的是帕克。」他转向洛马斯。「早上好，先生。我打过电话找您，可他们说您已经在路上了。」
 
 「哦，你也打过电话？」
 
@@ -7810,7 +7828,8 @@ They found Sandford sitting in an easy-chair in the dead man's library. He was r
 "Good afternoon. It is not necessary to apologize," said Sandford, completely himself. "I realize that the police must require my account of the affair. Yesterday afternoon Mr. Kimball rang me up at my rooms. I did not learn from where he was speaking. He said that my affair—that was his phrase—my affair had taken a new turn, and he wished me to come and see him here this morning. He named the train by which I was to travel. I thought it strange that he should bring me into the country, but I had no valid ground of objection. Accordingly I came this morning. I thought it strange that he sent no conveyance to meet me. I started to walk to the house. In the lane he met me walking. He talked of indifferent things in a rather broken manner, I thought, but that was common with him, and yet I was surprised he did not come to the point. He was, however, quite friendly until we reached the bridge over the lake. Then without any warning or reason he turned upon me and was violently abusive. His language was vulgar and even filthy. He attempted to strike me, and I defended myself. I was, in fact, a good deal alarmed, for he was, as you know, much bigger and heavier than I, and he was in a frenzy of rage. To my surprise, I may say my relief, I was able to resist him. I pushed him off—really, you know, it seemed quite easy—and the handrail behind him gave way and he fell into the water. As he fell he called out, 'You scoundrel, you have murdered me!' I can only suppose he was not responsible for his actions."
 
 ===Chinese===
-「下午好。道歉并无必要。」桑福德说，神色泰然自若，「我明白，警方必然要听取我对此事的陈述。昨天下午，金博尔先生打电话到我的寓所。我无从得知他从何处打来。他说，我的那桩事——这是他的原话——我的那桩事有了新的变化，他要我今早来此见他。他指定了我该乘的班次。他把约到乡下，我觉得蹊跷，但我没有站得住脚的反对理由。于是今天早上我来了。他没有派车接站，我也觉得蹊跷。我便步行往宅子去。他在小路上迎面走来。他谈了些无关痛痒的事，谈得颇为零碎，我当时觉得，但这在他本是常事，然而迟迟不入正题，我仍然诧异。不过，直到我们走上湖上那座桥，他都相当友善。随后，没有任何预兆、任何缘由，他猛地对我发作，破口大骂，暴烈无比。他的言语粗鄙，甚至下流。他试图动手打我，我便自卫。说实话，我相当惊慌，因为如二位所知，他比我高大沉重得多，而且正处于狂怒之中。令我意外——也可以说令我宽慰——的是，我竟顶得住他。我把他推开——真的，你们知道，似乎毫不费力——他身后的栏杆断了，他便落进了水里。坠落时他喊了一声：『你这恶棍，你谋杀了我！』我只能推测，他当时对自己的行为已不能负责。」
+
+「下午好。道歉并无必要。」桑福德说，神色泰然自若，「我明白，警方必然要听取我对此事的陈述。昨天下午，金博尔先生打电话到我的寓所。我无从得知他从何处打来。他说，我的那桩事——这是他的原话——我的那桩事有了新的变化，他要我今早来此见他。他指定了我该乘的班次。他把我约到乡下，我觉得蹊跷，但我没有站得住脚的反对理由。于是今天早上我来了。他没有派车接站，我也觉得蹊跷。我便步行往宅子去。他在小路上迎面走来。他谈了些无关痛痒的事，谈得颇为零碎，我当时觉得，但这在他本是常事，然而迟迟不入正题，我仍然诧异。不过，直到我们走上湖上那座桥，他都相当友善。随后，没有任何预兆、任何缘由，他猛地对我发作，破口大骂，暴烈无比。他的言语粗鄙，甚至下流。他试图动手打我，我便自卫。说实话，我相当惊慌，因为如二位所知，他比我高大沉重得多，而且正处于狂怒之中。令我意外——也可以说令我宽慰——的是，我竟顶得住他。我把他推开——真的，你们知道，似乎毫不费力——他身后的栏杆断了，他便落进了水里。坠落时他喊了一声：『你这恶棍，你谋杀了我！』我只能推测，他当时对自己的行为已不能负责。」
 
 ===Original===
 "Much obliged," said Lomas. "I'm afraid you've had a distressing time."
@@ -7970,9 +7989,10 @@ So naturally when Lomas came his first question was what may Nematoda be.
 "Never mind," Reggie sighed. "It's a painful subject. A disgusting subject. Same like what we make our living by. They are among the criminals of animal life. Real bad eggs. A sad world, Lomas, old thing. Let's forget all about crime."
 
 ===Chinese===
+
 于是洛马斯一到，头一个问题自然便是：线虫纲究竟是什么。
 
-「不提也罢。」雷吉叹道，「这是个痛苦的话题。个恶心的话题。跟咱们安身立命的那一行一个样。它们属于动物界的罪犯。真正的坏蛋。悲惨的世界，洛马斯老伙计。咱们把犯罪忘个干净吧。」
+「不提也罢。」雷吉叹道，「这是个痛苦的话题。一个恶心的话题。跟咱们安身立命的那一行一个样。它们属于动物界的罪犯。真正的坏蛋。悲惨的世界，洛马斯老伙计。咱们把犯罪忘个干净吧。」
 
 ===Original===
 They did. For an hour and a half. At the end of which Lomas said dreamily, "You're a remarkable fellow, Fortune. I don't know how you can retain any brain. You do yourself so well. Yes, most seductive habit of life. I meant to say something when I came. What was it? I believe you have talked of everything else in creation. Ah, yes, did you ever hear of the Kimball case? Well, I think we have combed it all out."
@@ -8064,9 +8084,10 @@ Reggie, there is no doubt, stared at her for a moment and a half. "Miss—Jane�
 "If seeing were knowing, I should know Miss Joan Amber very well. It's delightful to be able to thank her for the real Rosalind—all the Rosalind there is."
 
 ===Chinese===
-她如约而来。雷吉发现自己面前站着一位高大的年轻女子。造化造她的时候心情必定极好，又以可钦佩的技艺给自己的作品作了装点。她的体格是恢宏一路的，可她有一双快活的眼睛，衣裳不仅迷人，还透着一种精于此道的雅致。
 
-雷吉盯着她看了一分半钟，这是确定无疑的。「简——布朗——小姐。」他缓缓地说。
+她如约而来。雷吉发现自己面前站着一位高大的年轻女子。造化造她的时候心情必定极好，她本人又以可钦佩的技艺替造化的作品作了装点。她的体格是恢宏一路的，可她有一双快活的眼睛，衣裳不仅迷人，还透着一种精于此道的雅致。
+
+雷吉盯着她看了好一阵子，这是确定无疑的。「简——布朗——小姐。」他缓缓地说。
 
 「我没把我的教父教母们带来，福琼先生。」她微笑道，「可我真是简·布朗。我一直觉得自己配不上这个名字。我看，您认出我了。」
 
@@ -8128,6 +8149,7 @@ Her golden eyes sent a glance at Reggie. "Mature!" she said. "I suppose you are 
 "Your father understood men. Miss Amber."
 
 ===Chinese===
+
 「自私的常见形态。进而演成执狂。不止是男人才有，知道吗。有些做母亲的也这样。」
 
 「是啊，我知道。可最糟的还是男人和他们老婆。」
@@ -8140,7 +8162,7 @@ Her golden eyes sent a glance at Reggie. "Mature!" she said. "I suppose you are 
 
 「您说什么？」
 
-「令尊深谙人心。安伯小姐。」
+「令尊深谙人心，安伯小姐。」
 
 ===Original===
 "Indeed he does. Of course Horace Kimball did the absurd thing, said she mustn't marry, abused Sandford, and so on, and of course that made her marry. Unfortunately—this really seems to be the only thing against her—unfortunately she was married in a sly, secret sort of way. She didn't tell her brother she'd made up her mind, or when the marriage was to be or anything. She simply slunk out of his house and left him to find out. I suppose he had terrified her, poor thing, or his bullying made her sullen," said Miss Amber. "It was rather feeble of her. Only one hates to blame her. Her brother was furious. My father says that he never saw such a strange case of a man holding down a passionate rage. He thought at one time that Horace Kimball would have gone mad. The thing seemed like an obsession. Doesn't it seem paltry? A man wild with temper because he was jealous of his sister marrying!"

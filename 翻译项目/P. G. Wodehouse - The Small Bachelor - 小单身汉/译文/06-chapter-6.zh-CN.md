@@ -1152,7 +1152,6 @@ Mullett retired, and Fanny, blowing a parting kiss from her pretty fingers, pass
 
 马利特退了回去。芬妮用漂亮的指尖飞了一个临别的吻，穿过那扇通楼梯的门走了。
 
----
 ===Original===
 
 It was perhaps five minutes later, while Mullett sat dreaming golden dreams in the kitchen and Sigsbee H. Waddington sat sipping his whisky-and-soda in the sitting-room, that a sudden tap on the French window caused the latter to give a convulsive leap and spill most of the liquid down the front of his waistcoat.

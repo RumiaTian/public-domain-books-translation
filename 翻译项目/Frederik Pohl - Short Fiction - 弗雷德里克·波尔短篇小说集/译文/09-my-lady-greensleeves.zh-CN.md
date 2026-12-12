@@ -74,7 +74,7 @@ All the same, he stared after her as she left. He handed the rap sheet to Sodaro
 
 尽管如此，她走出去时，他还是目送着。他把违纪记录递给索达罗，心不在焉地说：“这么个孩子落在这儿，可惜了。她犯的什么事？”
 
-“您不知道，队长？”索达罗嘿嘿一笑。“她犯的是合谋触犯等级阶级法（Categoried Class laws）。别在她身上浪费时间，队长。她是个迷废的！”
+“您不知道，队长？”索达罗嘿嘿一笑。“她犯的是合谋触犯等级阶级法（Categoried Class laws）。别在她身上浪费时间，队长。她是个迷文员的！”
 
 ===Original===
 Captain O’Leary took a long drink of water from the fountain marked “Civil Service.” But it didn’t wash the taste out of his mouth, the smell from his nose.
@@ -140,7 +140,7 @@ Conan, now—he was a big buck greaser and he would be there for the next hour, 
 So why didn’t this girl, this Sue-Ann Bradley, know hers?
 
 ===Chinese===
-倘若他碰巧生来就是个废——他纠正自己，『文员』——倘若他碰巧生来是个文员，那他照样会自豪。当文员没什么不好——或者当技工、当兵，甚至当劳工，也都一样。
+倘若他碰巧生来就是个小算盘——他纠正自己，『文员』——倘若他碰巧生来是个文员，那他照样会自豪。当文员没什么不好——或者当技工、当兵，甚至当劳工，也都一样。
 
 好劳工是大地之盐！他们兴许不聪明，可他们有一种——嗯，一种天然的、松弛的生活之乐。奥利里是个心胸开阔的人，多少次他几乎带着一丝艳羡想，当个擦地的——『劳工』——该多么『舒坦』。没有责任。没有操心。只有干活与闲晃的轻松慢板，干活，闲晃。
 
@@ -155,7 +155,6 @@ So why didn’t this girl, this Sue-Ann Bradley, know hers?
 就说柯南吧——他是个大块头的油腻机工，未来一个钟头都会杵在那儿，懒洋洋地往监狱吉普的空气滤清器外戳一小团绒毛。懒，不假。靠不住，当然。可车在他手里转得动——而且，奥利里赞许地想，等一年左右刑满，他会带着恢复的身份回去过自己的日子，在外面当技工，跟在里面一样，而且他肯定绝不会冒充公务员或别的什么，冒重新蹲回罐子的险。他懂自己的本分。
 
 那么，这个姑娘，这个苏-安·布拉德利，为什么就不懂她的？
-
 ### II / 二
 
 ===Original===
@@ -168,13 +167,13 @@ Block O in Estates-General Correctional Institution was the disciplinary block, 
 Sue-Ann Bradley heard them before she reached the Greensleeves. She was in a detachment of three unfortunates like herself, convoyed by an irritable guard, climbing the steel steps toward Block O from the floor below, when she heard the yelling.
 
 ===Chinese===
-每座监狱都有绿袖子﻿—﻿—有时他们的名字不同。老马凯特称其为“金丝雀”；路易斯安那州称其为“红帽”；在其他地方，它被称为“洞”、“蛇坑”、“克朗代克”。当你置身其中时，你不太关心它叫什么；你只关心它叫什么。这是一个惩罚的地方。
+每座监狱都有自己的绿袖子——有时叫法不同。老马凯特管它叫“金丝雀”；路易斯安那州立监狱管它叫“红帽子”；别的地方叫它“黑洞”“蛇坑”“克朗代克”。可真关进去的时候，你压根不在乎它叫什么；它就是个受罚的地方。
 
-而惩罚就是你得到的。
+进去，就是来挨罚的。
 
-三级议会惩教所的O区是惩戒区，由于里面的居民穿着绿色的紧身衣，所以被称为“绿袖子”。它是一个自己的社区，是更大的城邦——壶国中的一块飞地。和任何其他社区一样，它有其主要公民﻿ ﻿......其中两个。他们的名字是绍尔和弗洛克。
+三级议会惩教所的 O 区就是惩戒区，因为里头的在押人员都穿着绿袖子的拘束衣，所以被称为“绿袖子”。它自成一个社区，是“罐子”这座大城邦里的飞地。和任何社区一样，它也有自己的头面人物……一共两位，名叫绍尔（Sauer）和弗洛克（Flock）。
 
-苏安·布拉德利在到达绿袖子之前就听到了他们的声音。当她听到喊叫声时，她正和一个由三个和她一样不幸的人组成的小队一起，在一名暴躁的警卫的护送下，从楼下爬上通往 O 区的钢台阶。
+苏-安·布拉德利还没走到绿袖子，就已经听见了他们的声音。她被编在一个三人倒霉鬼小队里，由一名脾气暴躁的看守押送着，正从楼下爬上通往 O 区的铁台阶，就在这时，喊叫声传了过来。
 
 ===Original===
 “Owoo‑o‑o,” screamed Sauer from one end of the cell block and “Yow‑w‑w!” shrieked Flock at the other.
@@ -186,13 +185,13 @@ The inside guard muttered: “Wipe rats! They’re getting on my nerves.”
 The outside guard shrugged.
 
 ===Chinese===
-“Owoo-o-o，”牢房一端的绍尔尖叫道，“Yow-w-w！”弗洛克对另一个尖叫道。
+“嗷呜——呜——呜！”绍尔在监区这一头尖声怪叫；“哟——喔——喔！”弗洛克在另一头嘶声回应。
 
-O座的内侧甲板警卫紧张地看着外侧甲板警卫。外面的警卫面无表情地回头看﻿—﻿—毕竟他是在外面。
+O 区的内廊看守紧张地瞥了眼外廊看守。外廊看守面无表情地回看他——毕竟，他站在外头。
 
-内卫嘀咕道：“消灭老鼠！它们让我心烦意乱。”
+内廊看守嘀咕道：“这帮擦地的耗子！快把我神经磨疯了。”
 
-外面的守卫耸耸肩。
+外廊看守耸了耸肩。
 
 ===Original===
 “Detail, *halt*!” The two guards turned to see what was coming in as the three new candidates for the Greensleeves slumped to a stop at the head of the stairs. “Here they are,” Sodaro told them. “Take good care of ’em, will you? Especially the lady﻿—she’s going to like it here, because there’s plenty of wipes and greasers and figgers to keep her company.” He laughed coarsely and abandoned his charges to the Block O guards.
@@ -204,13 +203,13 @@ The outside guard said sourly: “A woman, for God’s sake. Now O’Leary knows
 Sue-Ann Bradley looked carefully at the floor and paid them no attention. The outside guard pulled the switch that turned on the tanglefoot electronic fields that swamped the floor of the block corridor and of each individual cell. While the fields were on, you could ignore the prisoners﻿—they simply could not move fast enough, against the electronic drag of the field, to do any harm. But it was a rule that, even in Block O, you didn’t leave the tangler fields on all the time﻿—only when the cell doors had to be opened or a prisoner’s restraining garment removed.
 
 ===Chinese===
-“细节，*停下*！”当绿袖子党的三名新候选人在楼梯口停了下来时，两名警卫转过头来看看进来的是什么。 “他们在这里，”索达罗告诉他们。 「好好照顾他们，好吗？尤其是那位女士﻿—﻿—她会喜欢这里的，因为这里有很多湿巾、抹油剂和无花果可以陪伴她。」他粗鲁地笑了一声，把自己的任务交给了O区的守卫。
+“队列，『立定』！”两名看守转过头，看新来的是什么人——三名绿袖子的新主顾正垂头丧气地在楼梯口停下脚步。“人齐了，”索达罗对他们说，“好好照应着，行不？尤其是这位女士——她准会喜欢这儿的，这儿有大把擦地的、油猴子和文员佬陪她作伴呢。”他粗野地大笑几声，把人丢给 O 区看守就走了。
 
-外面的警卫酸溜溜地说：“看在上帝的份上，一个女人。现在奥利里知道我讨厌这里有一个女人。这会让其他人都生气。”
+外廊看守酸溜溜地说：“一个女人，老天爷。奥利里明知道我最讨厌这儿塞进女人。这会把别人都搅得躁动起来。”
 
-“让他们进来。”里面的守卫告诉他。 “其他人已经被激怒了。”
+“放他们进来吧，”内廊看守说，“别人早就躁动起来了。”
 
-苏安·布拉德利仔细地看着地板，没有理会他们。外面的警卫拉动了开关，打开了缠结的电场，这些电场淹没了街区走廊和每个牢房的地板。当磁场开启时，你可以忽略囚犯﻿—﻿—他们根本无法移动得足够快，无法抵抗磁场的电子阻力，造成任何伤害。但有一条规则是，即使在 O 区，你也不能一直让纠缠场保持开启﻿—﻿—只有在必须打开牢房门或必须脱掉囚犯的约束服时才可以。
+苏-安·布拉德利小心翼翼地盯着地板，没理会他们。外廊看守扳下电闸，启动了漫过监区走廊与每间牢房地面的绊脚电子力场。力场开着的时候，你根本不用把囚犯放在眼里——顶着力场的电子阻力，他们压根没法动得足够快，伤不了人。可规矩摆在那儿，哪怕在 O 区，也不能一直开着绊脚场——只有在必须开牢门、或者给囚犯解开拘束衣的时候才能开。
 
 ===Original===
 Sue-Ann walked bravely forward through the opened gate﻿—and fell flat on her face. It was her first experience of a tanglefoot field. It was like walking through molasses.
@@ -222,13 +221,13 @@ However, he was wrong. Sue-Ann’s shoulders were shaking, but not from tears. S
 Sauer and Flock were what are called prison wolves. They were laborers﻿—“wipes,” for short﻿—or, at any rate, they had been once. They had spent so much time in prisons that it was sometimes hard even for them to remember what they really were, outside. Sauer was a big, grinning redhead with eyes like a water moccasin. Flock was a lithe five-footer with the build of a water moccasin﻿—and the sad, stupid eyes of a calf.
 
 ===Chinese===
-苏安勇敢地走进敞开的大门﻿—﻿—然后脸朝下摔倒了。这是她第一次经历缠足场。就像走过糖蜜一样。
+苏-安鼓起勇气迈进敞开的铁门——随即啪地脸朝下摔了个狗吃屎。这是她头一回领教绊脚力场，感觉就像在糖蜜里跋涉。
 
-守卫哈哈大笑，一把抓住她的肩膀将她举了起来。 “别紧张，阿姨。来吧，进你的牢房去。”他引导她走向正确的方向，并指着牢房床上的一件绿袖子紧身衣。 「穿上它。作为一位女士，我们不会把它系起来，但规则规定你必须戴它，而且规则﻿—﻿—嘿。她在哭！」他摇摇头，惊叹不已。这是他第一次看到绿袖子里的囚犯哭泣。
+看守哈哈大笑，拎着她一只肩膀把她提起来。“慢着点，大姐。来吧，进你的号子。”他领着她朝里走，指了指牢房铁床上一件绿袖子拘束衣。“穿上它。看在你是位女士的份上，我们就不给你系带子了，可规矩说你必须穿着，规矩——嘿，她哭了！”他摇着头，大为惊奇。他还是头一回见囚犯在绿袖子里哭。
 
-然而，他错了。苏安的肩膀在颤抖，但不是因为泪水。苏-安·布拉德利经过绍尔和弗洛克时，仔细地看了他们一眼，她正在强忍着几乎无法控制的呕吐冲动。
+不过他看错了。苏-安的双肩是在发抖，可不是因为哭泣。苏-安·布拉德利经过绍尔和弗洛克身边时，看清了他们的模样，此刻正拼命压住一阵几乎控制不住的干呕。
 
-索尔和弗洛克就是所谓的监狱狼。他们是工人﻿—﻿—简称“湿巾”﻿—﻿—或者，无论如何，他们曾经是工人。他们在监狱里度过了太多的时间，有时甚至连他们自己都很难记住自己在监狱外的真实身份。索尔是个大个子，红头发，咧着嘴笑，眼睛像水鹿一样。弗洛克身高五英尺，体态轻盈，有着水鹿般的体格﻿—﻿—有着小牛般哀伤而愚蠢的眼睛。
+绍尔和弗洛克就是所谓“狱中恶狼”。他们是劳工——简称“擦地的”——或者说，至少曾经是。他们在监狱里蹲了太多年，有时连自己都快记不清在外面原本是什么人了。绍尔是个咧嘴狞笑的红发大块头，长着一双水腹蛇似的眼睛。弗洛克身高五英尺，身段敏捷，长着水腹蛇般的体格——却配了一双小牛犊似的哀伤而愚蠢的眼睛。
 
 ===Original===
 Sauer stopped yelling for a moment. “Hey, Flock!”
@@ -240,13 +239,13 @@ Sauer stopped yelling for a moment. “Hey, Flock!”
 “Oh, you think so?” shrieked Flock. “Jeez, I wish you hadn’t said that, Sauer. You got me scared! I’m so scared, I’m gonna have to yell!”
 
 ===Chinese===
-索尔暂时停止了叫喊。 “嘿，弗洛克！”
+绍尔暂且停下嚎叫。“嘿，弗洛克！”
 
-“你想要什么，索尔？”弗洛克在自己的牢房里喊道。
+“啥事儿，绍尔？”弗洛克在自己牢房里喊回来。
 
-“我们有一位女士和我们一起！也许我们应该停止这种喊叫，以免打扰这位女士！”他尖叫着，发出疯狂的笑声。 “无论如何，如果我们不解决这个问题，他们就会给我们带来麻烦，弗洛克！”
+“咱们这儿来了位女士！要不咱们别嚎了，免得惊着女士！”他爆出一阵尖利疯狂的怪笑。“再说了，咱们要是不消停，他们会找咱们麻烦的，弗洛克！”
 
-“噢，你也这么认为？”弗洛克尖叫道。 “天哪，我希望你没有这么说，索尔。你让我害怕了！我太害怕了，我得大喊大叫！”
+“哦，你真这么觉得？”弗洛克尖叫道，“天哪，绍尔，真希望你没说这话。你可把我吓坏了！我吓得不行，非得嚎两嗓子不可！”
 
 ===Original===
 The howling started all over again.
@@ -258,13 +257,13 @@ The inside guard finished putting the new prisoners away and turned off the tang
 “You’re yellow,” the inside guard said moodily. “Ah, I don’t know why I don’t quit this lousy job. Hey, you! Pipe down or I’ll come in and beat your head off!”
 
 ===Chinese===
-嚎叫声又开始了。
+嚎叫声再度炸响。
 
-内卫将新犯人收走后，再次关闭了缠结场。他舔了舔嘴唇。 “话说，你想来这里转一转吗？”
+内廊看守把新囚犯都锁进牢房，再次关掉了绊脚场。他舔了舔嘴唇。“我说，你想进来顶一会儿班吗？”
 
-“呃呃。”外面的守卫摇摇头。
+“唔，不想。”外廊看守摇了摇头。
 
-“你是黄色的。”内卫郁闷地说。 “啊，我不知道为什么我不辞掉这个糟糕的工作。嘿，你！闭嘴，否则我就进来把你的头打下来！”
+“你个胆小鬼，”内廊看守闷闷地说，“唉，真不知道我干嘛不辞了这份烂差事。喂，你们！都给我闭嘴，不然我进去把你们脑袋拧下来！”
 
 ===Original===
 “Ee‒ee‒ee!” screamed Sauer in a shrill falsetto. “I’m scared!” Then he grinned at the guard, all but his water-moccasin eyes. “Don’t you know you can’t hurt a wipe by hitting him on the head, Boss?”
@@ -276,13 +275,13 @@ Sue-Ann Bradley’s weeping now was genuine. She simply could not help it. The c
 Resentment and anger, she could understand. She told herself doggedly that resentment and anger were natural and right. They were perfectly normal expressions of the freedom-loving citizen’s rebellion against the vile and stifling system of Categoried Classes. It was *good* that Sauer and Flock still had enough spirit to struggle against the vicious system﻿—
 
 ===Chinese===
-“呃——呃——呃！”绍尔用尖锐的假声尖叫道。 “我很害怕！”然后他对守卫笑了笑，除了水鹿皮般的眼睛。 “你难道不知道打他的头不会伤害他吗，老大？”
+“咿——咿——咿！”绍尔用尖细的假声尖叫，“我好怕呀！”随即他冲看守咧嘴一笑，唯有那双水腹蛇般的眼睛毫无笑意。“老大，你难道不知道，照脑袋打是伤不着擦地的吗？”
 
-“住口*！”里面的守卫喊道。
+“闭『嘴』！”内廊看守吼道。
 
-苏-安·布拉德利现在哭的是真心的。她根本无法控制。绍尔和弗洛克这帮顽固分子的疯狂叫喊让她很恼火。他们甚至都不是*人类*，她痛苦地告诉自己，试图默默地哭泣，以免让守卫听到她的声音感到满意﻿—﻿—他们是动物！
+这回苏-安·布拉德利是真的哭了。她实在忍不住。绍尔和弗洛克这两个老油条发疯似的鬼哭狼嚎，钻进了她的骨头缝里。他们甚至……甚至都不像『人』，她凄苦地对自己说，拼命压低哭声，不愿让看守听见得意——他们简直是野兽！
 
-怨恨和愤怒，她能理解。她固执地告诉自己，怨恨和愤怒是自然而正确的。它们是热爱自由的公民对卑鄙而令人窒息的阶级制度的反抗的完全正常的表现。绍尔和弗洛克仍然有足够的精神来对抗邪恶的制度，这真是*好*﻿—﻿—
+怨恨与愤怒，她能够理解。她固执地告诫自己，怨恨与愤怒是自然而正当的，是热爱自由的公民反抗卑劣窒息的等级阶级制度的正常流露。绍尔和弗洛克还有这份血气去对抗邪恶制度，那是『好事』——
 
 ===Original===
 But did they have to scream so?
@@ -292,13 +291,11 @@ The senseless yelling was driving her crazy. She abandoned herself to weeping an
 It never occurred to Sue-Ann Bradley that it might not be senseless, because noise hides noise. But then she hadn’t been a prisoner very long.
 
 ===Chinese===
-但他们有必要这么尖叫吗？
+可他们非得这么鬼叫吗？
 
-毫无意义的叫喊快要把她逼疯了。她放声大哭，甚至不再关心谁听到她的声音。毫无意义！
+这毫无意义的嘶吼快把她逼疯了。她干脆放声痛哭，再也顾不上谁会听见。毫无意义！
 
-苏-安·布拉德利（Sue-Ann Bradley）从来没有想到这可能不是毫无意义的，因为噪音掩盖了噪音。但那时她被囚禁的时间并不长。
-
-
+苏-安·布拉德利压根没想到，这兴许并非毫无意义——因为噪音可以掩盖另一种噪音。不过，她坐牢的时间到底还不长。
 ### III / 三
 
 ===Original===
@@ -311,13 +308,13 @@ It never occurred to Sue-Ann Bradley that it might not be senseless, because noi
 O’Leary shrugged. “Different things. You know Lafon, from Block A? This afternoon, he was playing ball with the laundry orderlies in the yard.”
 
 ===Chinese===
-“我闻到了麻烦的味道，”奥利里对典狱长说。
+“我闻到麻烦的味道了，”奥利里对典狱长说。
 
-“麻烦？麻烦？”施鲁克比尔监狱长捂住喉咙，他那双圆圆的小眼睛看上去充满了恐惧﻿—﻿—也许他们本应如此。典狱长戈弗雷·施鲁克比尔是壶里万名囚犯的全能凯撒，但私下里，他是一个挑剔的老人，试图保住他一生中最后一份体面的工作。
+“麻烦？麻烦？”施卢克比尔典狱长（Warden Schluckebier）一把捂住喉咙，那双圆圆的小眼睛里满是惊恐——或许也理该如此。戈弗雷·施卢克比尔典狱长是“罐子”里一万名囚犯的全能凯撒，可私底下，他不过是个大惊小怪的老头，只盼着保住这辈子最后一份体面差事。
 
-“麻烦？*什么*麻烦？”
+“麻烦？『什么』麻烦？”
 
-奥利里耸耸肩。 “不同的事情。你认识 A 区的拉丰吗？今天下午，他在院子里和洗衣工打球。”
+奥利里耸了耸肩。“好几桩事。您认识 A 区的拉丰（Lafon）吧？今天下午，他在院子里跟洗衣房的勤杂工一块儿打球。”
 
 ===Original===
 The warden, faintly relieved, faintly annoyed, scolded: “O’Leary, what did you want to worry me for? There’s nothing wrong with playing ball in the yard. That’s what recreation periods are for.”
@@ -329,13 +326,13 @@ O’Leary hesitated, frowning. How could you explain to the warden that it didn�
 “For instance﻿—Well, there’s Aunt Mathias in the women’s block. She’s a pretty good old girl﻿—that’s why she’s the block orderly. She’s a lifer, she’s got no place to go, she gets along with the other women. But today she put a woman named Bradley on report. Why? Because she told Bradley to mop up in wipe talk and Bradley didn’t understand. Now Mathias wouldn’t﻿—”
 
 ===Chinese===
-典狱长微微松了口气，又有些恼火，责骂道：“奥利里，你让我担心什么？在院子里打球没什么问题，这就是休闲时间。”
+典狱长略微松了口气，又有点恼火，数落道：“奥利里，你拿这种事吓唬我干什么？在院子里打球没什么不对。放风时间本来就是干这个的。”
 
-「典狱长，你不明白我的意思。拉丰表面上是一位专业人士﻿—﻿—一位建筑师。那些洗衣工是工人。专业人士和湿巾不能混用；这是不自然的。还有其他的事情。」
+“您没明白我的意思，典狱长。拉丰在外面是专业人士——建筑师。那些洗衣房囚犯是劳工。专业人士和擦地的不该混在一块儿；这不合常理。还有别的事。”
 
-奥利里犹豫了一下，皱起眉头。你怎么向典狱长解释它“闻起来”不对？
+奥利里迟疑了一下，皱起眉头。该怎么向典狱长解释，事情『闻着』就不对劲呢？
 
-「例如﻿—﻿—嗯，女区有马蒂亚斯姨妈。她是个相当好的老女孩﻿—﻿—所以她是街区的勤务员。她是终身犯，她无处可去，她和其他女人相处得很好。但今天她把一个名叫布拉德利的女人列入报告。为什么？因为她用擦话术告诉布拉德利要擦干净，而布拉德利不明白。现在马蒂亚斯不会﻿—」
+“比如说——女监区有位玛蒂亚斯大妈。她人挺本分的——所以才当了监区勤杂工。她是无期徒刑，哪儿也去不了，跟别的女犯处得都不错。可今天她举报了一个叫布拉德利的女犯。为什么？就因为她用劳工黑话叫布拉德利拖地，布拉德利没听懂。换了平时，玛蒂亚斯绝不会——”
 
 ===Original===
 The warden raised his hand. “Please, O’Leary, don’t bother me about that kind of stuff.” He sighed heavily and rubbed his eyes. He poured himself a cup of steaming black coffee from a brewpot, reached in a desk drawer for something, hesitated, glanced at O’Leary, then dropped a pale blue tablet into the cup. He drank it down eagerly, ignoring the scalding heat.
@@ -347,13 +344,13 @@ He leaned back, looking suddenly happier and much more assured.
 O’Leary snapped erect, abruptly angry. Pass! What the devil way was that for the warden to talk to him?
 
 ===Chinese===
-典狱长举起了手。 “奥利里，请不要用这种事来烦我。”他重重地叹了口气，揉了揉眼睛。他从咖啡壶里给自己倒了一杯热气腾腾的黑咖啡，伸手到书桌抽屉里拿东西，犹豫了一下，看了奥利里一眼，然后把一块淡蓝色的药片扔进了杯子里。他不顾滚烫的温度，急切地喝了下去。
+典狱长抬手打断。“求你了，奥利里，别拿这种琐事烦我。”他重重叹了口气，揉揉眼睛，从咖啡壶里给自己倒了一杯热气腾腾的黑咖啡，伸手到办公桌抽屉里摸索了什么，犹豫片刻，瞟了奥利里一眼，随即把一粒淡蓝色药片丢进杯里，不顾滚烫，急切地一饮而尽。
 
-他靠在椅背上，看上去突然高兴起来，也放心多了。
+他靠回椅背，顿时显得愉快多了，也笃定多了。
 
-“奥利里，你是一名警卫队长，对吧？我是你的典狱长。你有你的工作，让囚犯们守规矩，我也有我的工作。现在你的工作和我的工作一样重要，”他虔诚地说。 “*每个人*的工作和其他人一样重要，对吧？但我们必须坚持自己的工作。我们不想试图*通过*。”
+“奥利里，你是卫兵队长，对吧？我是你的典狱长。你有你的职责，管好囚犯别出乱子；我也有我的职责。你的工作和我的工作一样重要，”他一本正经地说，“『每个人』的工作都跟旁人的一样重要，对不对？但咱们得守好各自的本分。咱们可不想试图『越界冒充』。”
 
-奥利里猛地站了起来，突然生气了。经过！典狱长到底用什么方式跟他说话？
+奥利里霍地挺直腰板，勃然大怒。越界冒充！典狱长居然敢用这种词跟他说话？
 
 ===Original===
 “Excuse the expression, O’Leary,” the warden said anxiously. “I mean, after all, ‘Specialization is the goal of civilization,’ right?” He was a great man for platitudes, was Warden Schluckebier. “*You* know you don’t want to worry about *my* end of running the prison. And *I* don’t want to worry about *yours*. You see?” And he folded his hands and smiled like a civil-service Buddha.
@@ -365,13 +362,13 @@ O’Leary choked back his temper. “Warden, I’m telling you that there’s tr
 “But suppose it’s too big to handle. Suppose﻿—”
 
 ===Chinese===
-“奥利里，请原谅我的表情。”典狱长焦急地说。 “我的意思是，毕竟，‘专业化是文明的目标’，对吗？”典狱长施卢克比尔是个很爱讲陈词滥调的人。 “*你*知道你不想担心*我*管理监狱的结局。而且*我*也不想担心*你的*。你明白吗？”而他双手合十，笑容如公务员佛。
+“失言了，奥利里，”典狱长慌忙圆场，“我的意思是，毕竟‘专业化是文明的目标’，对吧？”施卢克比尔典狱长向来爱讲套话。“『你』当然不想操心『我』这边管理监狱的事，『我』也不想插手『你』那边的事。你明白吗？”说着他合起双手，露出公务员活佛般的微笑。
 
-奥利里强忍着怒火。 “典狱长，我告诉你，麻烦来了。我闻到了迹象。”
+奥利里强压火气。“典狱长，我是在告诉您，麻烦要来了。我嗅到了苗头。”
 
-“那就处理吧！”典狱长终于生气了，厉声说道。
+“那就去处理！”典狱长终于耐不住性子，厉声喝道。
 
-「但假设它太大而无法处理。假设﻿—」
+“可万一闹得太大、处理不了呢？万一——”
 
 ===Original===
 “It isn’t,” the warden said positively. “Don’t borrow trouble with all your supposing, O’Leary.” He sipped the remains of his coffee, made a wry face, poured a fresh cup and, with an elaborate show of not noticing what he was doing, dropped three of the pale blue tablets into it this time.
@@ -383,13 +380,13 @@ He sat beaming into space, waiting for the jolt to take effect.
 His phone was ringing. The warden picked it up irritably.
 
 ===Chinese===
-“不是的。”典狱长肯定地说。 “奥利里，别凭你的想象来借麻烦。”他喝了一口剩下的咖啡，做了个苦脸，倒了一杯新杯子，然后精心装出没有注意到自己在做什么的样子，这次把三颗淡蓝色药片扔进了杯子里。
+“不会的，”典狱长断然道，“别老是‘万一’个没完，自寻烦恼，奥利里。”他抿了一口残余的咖啡，苦着脸又倒了满满一杯，随后煞有介事地装作心不在焉，这回往杯里一连丢了三粒淡蓝色药片。
 
-他坐在那儿，笑容满面地看着太空，等待着震动生效。
+他满面春风地望着半空发呆，等着药劲发作。
 
-“那么，”他最后说道。 “奥利里，你只要记住我今晚告诉你的话，我们就会相处得很好。‘专业化就是这样的﻿—﻿’哦，该死的。”
+“好了，”他终于开口，“奥利里，记住我今晚跟你说的话，咱们就能相处融洽。‘专业化是——’哦，见鬼的玩意儿。”
 
-他的电话响了。典狱长生气地把它捡起来。
+桌上的电话响了。典狱长恼火地抓起听筒。
 
 ===Original===
 That was the trouble with those pale blue tablets, thought O’Leary; they gave you a lift, but they put you on edge.
@@ -401,13 +398,13 @@ He looked at the viewscreen at last with a look of pure horror. Whatever he saw 
 “O’Leary,” he said faintly, “my mistake.”
 
 ===Chinese===
-奥利里想，这就是那些淡蓝色药片的问题所在。他们搭了你一程，但也让你感到紧张。
+奥利里心想，这就是那些淡蓝色药片的毛病：提神是提神，可也让人神经紧绷。
 
-“你好，”典狱长喊道，甚至没有看屏幕。 「你到底想要什么？难道你不知道我﻿—﻿—什么？你做了*什么*？你要**什么**？」
+“喂，”典狱长没好气地冲听筒吼，连视屏都没看一眼，“到底什么鬼事？不知道我正——什么？你干了『什么』？你们要干『什么』？”
 
-最后，他带着纯粹的​​恐惧看着显示屏。无论他在上面看到什么，都没有让他放心。他的眼睛像蒸笼里的贝壳一样张开。
+他终于看向视屏，脸上霎时浮现纯粹的惊骇。无论屏幕上出现了什么，都绝不是好消息。他的双眼瞪得像蒸锅里张开的蛤蜊壳。
 
-“奥利里，”他微弱地说，“我的错。”
+“奥利里，”他声音虚弱地说，“是我错了。”
 
 ===Original===
 And he hung up﻿—more or less by accident; the handset dropped from his fingers.
@@ -419,13 +416,13 @@ Five minutes before, he hadn’t been anywhere near the phone and it didn’t lo
 His name was Flock.
 
 ===Chinese===
-然后他就挂断了﻿—﻿—或多或少是出于意外；听筒从他的手指上掉了下来。
+他挂断了电话——差不多是失手挂的，听筒直接从指间滑落下去。
 
-电话那头的人是从 O 区牢房打来的。
+电话那头的人是从 O 监区打来的。
 
-五分钟前，他根本没有靠近手机，而且看起来他靠近手机的机会也不是很大。因为五分钟前，他和其他绿袖子的顽固分子一起被关在牢房里。
+五分钟前，他离电话还远着呢，看样子这辈子也没什么机会挨近电话。因为五分钟前，他还跟绿袖子里的其他老油条一起，锁在自己的牢房里。
 
-他的名字叫弗洛克。
+他叫弗洛克。
 
 ===Original===
 He was still yelling. Sue-Ann Bradley, in the cell across from him, thought that maybe, after all, the man was really in pain. Maybe the crazy screams were screams of agony, because certainly his face was the face of an agonized man.
@@ -437,13 +434,13 @@ Sue-Ann froze, waiting to see what would happen. What actually did happen was th
 “Rest period” it was called﻿—in the rule book. The inmates had a less lovely term for it.
 
 ===Chinese===
-他还在大喊大叫。苏-安·布拉德利（Sue-Ann Bradley）在他对面的牢房里，想也许这个男人真的很痛苦。也许疯狂的尖叫声是痛苦的尖叫声，因为他的脸肯定是一个痛苦的人的脸。
+他还在鬼叫。对面牢房里的苏-安·布拉德利心想，说不定这人真是疼得厉害。也许那些疯狂的尖叫当真是剧痛的惨嚎，因为他的脸分明是一张饱受折磨的脸。
 
-外面的守卫吼道：“好啦好啦，拿十个！”
+外廊看守大吼一声：“行了行了，放风十分钟！”
 
-苏安愣住了，等着看会发生什么。实际发生的事情是，警卫伸手关闭了启动牢房地板上纠缠场的开关。监狱的规则是人道的，即使对于居住在绿袖子里的渣滓也是如此。每两个小时中的十分钟，即使是最坏的情况也必须允许他将双手从束缚服中移开。
+苏-安僵在原地，等着看会发生什么。只见看守抬手合上电闸，启动了牢房地面的绊脚力场。监狱规矩很讲人道，哪怕对关在绿袖子里的渣滓也一视同仁：每两小时有十分钟，就算最恶劣的犯人也必须获准把手从拘束衣里松出来。
 
-规则手册中称之为“休息时间”。囚犯们对此有一个不太可爱的称呼。
+按规章手册的说法，这叫“休息时间”。囚犯们对它则有个没那么好听的称呼。
 
 ===Original===
 At the guard’s yell, the inmates jumped to their feet.
@@ -455,13 +452,13 @@ The guard peered genially into her cell. “You’re okay, auntie.” She proudl
 Across the hall, the guard was saying irritably: “What the hell’s the matter with you?” He opened the door of the cell with an asbestos-handled key held in a canvas glove.
 
 ===Chinese===
-随着恶警的一声喊叫，犯人们纷纷站了起来。
+看守一喊，囚犯们纷纷跳下床来。
 
-布拉德利从钢板床边缘走下来的速度有点慢﻿—﻿—没有人警告过她，缠结场中的涡流会让金属变得冒烟。她喘着气，但没有叫出来。她的新语言课程又上了一堂惨痛的课。她小心翼翼地摩擦大腿后部﻿—﻿—慢慢地，慢慢地，因为涡流不允许你快速移动。这就像推橡胶一样；你试图移动得越快，阻力就越大。
+布拉德利从钢条床沿起身慢了半拍——没人提醒过她，绊脚场里的涡流会把金属烤得滚烫冒烟。她倒抽一口冷气，却忍住没叫出声。她的新语言课又添了一堂刻骨铭心的教训。她小心翼翼地揉着大腿后侧——动作极慢、极慢，因为涡流容不得你快动，就像推着厚厚的橡胶，你越想快，阻力就越大。
 
-警卫和蔼地向她的牢房里张望。 “你没事吧，阿姨。”当他故意艰难地巡视时，她自豪地忽略了他。当她处理各种个人事务时，他不必解开她的束缚，实际上站在她身边，就像他对待男囚犯那样。没什么值得感激的，但苏安·布拉德利很感激。至少她不必像无花果一样“完全”生活﻿—﻿—像一个贫困的职员一样，她告诉自己，良心受到谴责。
+看守和蔼地朝她牢房里望了一眼。“你没事吧，大姐。”她高傲地不予理睬，任由他慢吞吞地往前巡房。对她，他不必像对待男犯那样解开带子、几乎守在旁边看着她解决各种个人私事。虽说算不上多大恩惠，苏-安·布拉德利还是心存感激。至少她不必『完全』像个小算盘——像个弱势文员那样过活，她暗自纠正，心头泛起一丝愧疚。
 
-大厅对面，守卫正在怒道：“你到底怎么回事？”他用帆布手套中的石棉柄钥匙打开了牢房的门。
+走廊对面，看守正恼火地骂道：“你他妈怎么回事？”他戴着帆布手套，握着石棉柄钥匙打开了牢门。
 
 ===Original===
 Flock was in that cell and he was doubled over.
@@ -473,13 +470,13 @@ The guard looked at him doubtfully. It could be a trick, maybe. Couldn’t it? B
 It wasn’t pleasant. He finished untying Flock and turned away; let the stinking wipe take care of his own troubles. He only had ten minutes to get all the way around Block O and the inmates complained like crazy if he didn’t make sure they all got the most possible free time. He was pretty good at snowshoeing through the tangler field. He was a little vain about it, even; at times he had been known to boast of his ability to make the rounds in two minutes, every time.
 
 ===Chinese===
-弗洛克就在那个牢房里，他被弯着身子。
+牢房里是弗洛克，正弯着腰蜷成一团。
 
-守卫疑惑地看着他。也许这可能是一个诡计。不可以吗？但他能看到弗洛克的脸，脸上的痛苦是真实的。弗洛克气喘吁吁，流着真正的泪水：“抽筋。我﻿—﻿—”
+看守狐疑地打量着他。没准是耍花招，不是吗？可他看得见弗洛克的脸，那上面的痛苦千真万确。弗洛克泪流满面，上气不接下气地喘道：“抽筋。我——我——”
 
-“啊，你的湿巾总是让人肠胃疼痛。”警卫笨手笨脚地绕过弗洛克，走到夹克后面的拉绳处。这里有奇怪的气味，他告诉自己﻿—﻿—这不是第一次了。想象一下，有些人不相信湿巾有自己的气味！但这一次，他阴沉地意识到，这是一种相当不寻常的气味。有东西在燃烧。几乎就像肉烧焦一样。
+“哼，你们这帮擦地的老是闹肚子疼。”看守笨重地绕到弗洛克身后去解拘束衣的抽绳。这屋里味道怪怪的，他暗想——这也不是头一回了。想想看，居然还有人不信擦地的身上自带一股味儿！可这回，他迷迷糊糊地觉察，这气味不太寻常。有什么东西烧焦了，简直像皮肉烤糊了的味道。
 
-这并不令人愉快。他解开弗洛克，转身走开。让臭劳工解决他自己的麻烦吧。他只有十分钟的时间绕完 O 区，如果他不能确保他们都有尽可能多的空闲时间，囚犯们就会疯狂地抱怨。他很擅长穿雪鞋穿过纠缠场。他甚至对此有些自负。有时他会吹嘘自己每次都能在两分钟内走完一圈。
+这味儿真不好闻。他给弗洛克解完绳子便转过身去；让这臭劳工自己折腾去吧。他只有十分钟走遍整个 O 区，要是耽误了犯人们宝贵的自由时间，他们能闹翻天。他颇擅长在绊脚场里像踩雪鞋一样快步走，甚至对此有点沾沾自喜，时不时还要吹嘘自己每次两分钟就能走完一圈。
 
 ===Original===
 Every time but this.
@@ -491,13 +488,13 @@ The guard turned, but not quickly enough. There was Flock﻿—astonishingly, he
 “All right,” croaked Flock, tears trickling out of eyes nearly shut with pain.
 
 ===Chinese===
-每次，除了这一次。
+每次都是如此——除了这一次。
 
-弗洛克在他身后呻吟着，离他很近。
+因为弗洛克在他身后发出了一声呻吟，近得出奇。
 
-守卫转身，但速度不够快。弗洛克在那儿﻿—﻿—令人惊讶的是，他的夹克衫已经脱了一半；他的手臂根本就没有放进袖子里！令人难以置信的是，其中一只手上有东西闪闪发光，冒着烟。
+看守猛地转身，却慢了一拍。只见弗洛克——不可思议的是，他已把拘束衣褪下一半，两条胳膊压根就没插进袖子里！更骇人的是，他一只手里攥着一样亮闪闪、冒着烟的东西。
 
-“好吧，”弗洛克沙哑地说，泪水从眼睛里流出来，几乎因疼痛而闭上。
+“行了，”弗洛克沙哑地说，泪水从痛得几乎眯成一条缝的眼里滚落下来。
 
 ===Original===
 But it wasn’t the tears that held the guard; it was the shining, smoking thing, now poised at his throat. A shiv! It looked as though it had been made out of a bedspring, ripped loose from its frame God knows how, hidden inside the greensleeved jacket God knows how﻿—filed, filed to sharpness over endless hours.
@@ -513,19 +510,17 @@ But he hadn’t let go.
 He didn’t let go. And he didn’t stop.
 
 ===Chinese===
-但阻止我们守护的不是泪水，而是泪水。那是一个闪闪发光、冒着烟的东西，现在正抵在他的喉咙上。一把匕首！它看起来就像是用弹簧床制成的，天知道怎么从它的框架上扯下来，藏在天知道怎么的绿袖子夹克里面﻿—﻿—经过无数个小时的打磨，变得锋利。
+可镇住看守的不是泪水，而是那截亮闪闪、冒着青烟、此刻正抵在他咽喉上的玩意儿。一把自制尖刀！看样子是用床弹簧改的，天晓得怎么从床架上掰下来，又天晓得怎么藏进绿袖子拘束衣里——不知熬了多少个钟头，硬生生磨得锋利无比。
 
-难怪弗洛克呻吟着﻿—﻿—刀中的涡流正在慢慢地煮他的手；他腹部的水泡（在其他休息时间里藏着匕首）感觉就像是生酸。
+难怪弗洛克痛得直哼哼——尖刀里的涡流正在慢慢烤熟他的手掌；而他先前在别的休息时间藏刀的腹部，烫起的水泡疼得像泼了生酸。
 
-“好吧，”弗洛克小声说，“只要走出门，你就不会受伤。除非另一个螺丝钉制造麻烦，否则你就不会受伤，所以告诉他不要这样做，听到了吗？”
+“听好，”弗洛克低声道，“老老实实走出这道门，你不会受伤。只要外头那个条子不惹事，你就不会受伤，所以叫他老实点，听见没有？”
 
-他痛得几乎要晕过去。
+他疼得几乎要晕厥过去。
 
-但他并没有放手。
+可他没有松手。
 
-他没有放手。他并没有停下来。
-
-
+他没松手，也没停下。
 ### IV / 四
 
 ===Original===
@@ -538,13 +533,13 @@ And he snapped the connection.
 O’Leary said: “Warden, I told you I smelled trouble!”
 
 ===Chinese===
-是弗洛克给典狱长打电话﻿—﻿—弗洛克的眼睛里还流着泪水，弗洛克的索尔就站在他身后，威胁着两名被绑着的甲板警卫。
+给典狱长打电话的是弗洛克——眼泪还在哗哗往下淌的弗洛克，身后站着绍尔，正拿刀逼着两名被捆起来的监廊看守。
 
-索尔把弗洛克推开。 “嘿，典狱长！”他说，声音是欢快的嘶叫，尽管蛇眼冷酷而充满仇恨。 “典狱长，你得派一名医生来。我的孩子弗洛克，他伤得很重，他需要一名医生。”他用匕首开玩笑地向守卫做了个手势。 “我告诉你，典狱长。我拿到了这把刀，你的警卫也来了。说得够多了吗？所以快点派一名医生过来，听到了吗？”
+绍尔一把推开弗洛克。“嘿，典狱长！”他吆喝道，嗓音欢快得像驴叫，一双蛇眼却阴冷怨毒，“典狱长，你得派个医生进来。我兄弟弗洛克伤得不轻，需要大夫。”他拿尖刀在看守面前戏谑地比划着。“我明告诉你，典狱长。我手里有刀，你的人也在我手里。够明白了吧？麻溜派医生进来，听见没有？”
 
-然后他就断开了连接。
+说罢啪地切断了通话。
 
-奥利里说：“典狱长，我告诉过你我闻到了麻烦的味道！”
+奥利里说：“典狱长，我早说过我闻到麻烦的味道了！”
 
 ===Original===
 The warden lifted his head, glared, started feebly to speak, hesitated, and picked up the long-distance phone. He said sadly to the prison operator: “Get me the governor﻿—fast.”
@@ -556,13 +551,13 @@ The word spread out from the prison on seven-league boots.
 It snatched the city governor out of a friendly game of Seniority with his manager and their wives﻿—and just when he was holding the Porkbarrel Joker concealed in the hole.
 
 ===Chinese===
-典狱长抬起头，瞪了一眼，有气无力地开口，犹豫了一下，还是拿起了长途电话。他悲伤地对监狱管理员说：“快给我找州长﻿—﻿—快点。”
+典狱长抬起头，瞪了瞪眼，有气无力地张了张嘴，迟疑片刻，抓起了长途电话。他凄惶地对监狱接线员说：“给我接州长——快。”
 
-*暴动！*
+『暴动！』
 
-这个消息穿着七级联赛的靴子从监狱里传开了。
+这两个字像穿了七里靴一样，飞快地从监狱传遍全城。
 
-就在他拿着藏在洞里的 Porkbarrel Joker 的时候，它把市长从与他的经理和他们的妻子进行的一场友好的资历游戏中拉了出来。
+它把市州长从一场正玩得热乎的“资历牌”局里硬生生拽了出来——当时他正跟幕僚和两家太太打得兴起，手里还捏着一张藏在底牌里的“分赃王牌”。
 
 ===Original===
 It broke up the Base Championship Scramble Finals at Hap Arnold Field to the south, as half the contestants had to scramble in earnest to a Red Alert that was real.
@@ -576,18 +571,15 @@ A handful of men, and the enormous bulk of the city-state quivered in every limb
 For the news touched them where their fears lay. Riot! And not merely a street brawl among roistering wipes, or a barroom fight of greasers relaxing from a hard day at the plant. The riot was down among the corrupt sludge that underlay the state itself. Wipes brawled with wipes and no one cared; but in the Jug, all classes were cast together.
 
 ===Chinese===
-它破坏了在南部哈普阿诺德球场举行的基地冠军争夺决赛，因为一半的参赛者必须认真地争夺真正的红色警报。
+它打断了南边哈普·阿诺德机场（Hap Arnold Field）正在举行的基地紧急起飞锦标赛决赛，一半参赛飞行员不得不动真格地紧急升空，应对货真价实的红色警报。
 
-它到达了警察分局、电视新闻编辑室和高速公路检查站，并从那里渗透到了居住在距罐子几十英里范围内的 1900 万人的家庭和生活中。
+消息传到警察分局、电视新闻室和公路检查站，又从那里渗进了住在“罐子”方圆几十英里内一千九百万人的家庭与生活。
 
-暴动。然而参与其中的人还不到六人。
+暴动。可卷入其中的人还不到半打。
 
-少数人和城邦的大部分人都在颤抖。在千万个家庭中，在数十万个公共场所，这个城邦的人民在监狱消息的冲击下震动了。
+区区几个人，却让这座庞大城邦的每一条肌理、每一个阶层都剧烈震颤起来。在一千万个家庭里，在数十万处公共场所里，城邦的居民在监狱传来的消息冲击下瑟瑟发抖。
 
-因为这个消息触动了他们的恐惧所在。暴动！这不仅仅是一场吵闹的湿巾之间的街头斗殴，或者是在工厂辛苦工作一天后放松的酒吧里的打架斗殴。骚乱发生在国家本身的腐败污泥之中。湿巾与湿巾争吵，没人在意；但在《壶》中，所有阶层都聚集在一起。
-
-
----
+因为这消息正戳中了他们心底的恐惧。暴动！这可不是醉醺醺的劳工在街头打群架，也不是油猴子们下班后在酒吧里消遣撒野。这场暴动爆发在维系城邦底层的腐朽淤泥之中。劳工跟劳工打架，没人会在意；可在“罐子”里，各个阶层全被混关在一起。
 
 ===Original===
 Forty miles to the south, Hap Arnold Field was a blaze of light. The airmen tumbled out of their quarters and dayrooms at the screech of the alert siren, and behind them their wives and children stretched and yawned and worried. An alert! The older kids fussed and complained and their mothers shut them up. No, there wasn’t any alert scheduled for tonight; no, they didn’t know where Daddy was going; no, the kids couldn’t get up yet﻿—it was the middle of the night.
@@ -599,13 +591,13 @@ They caught the words from a distance﻿—not quite correctly. “Riot!” gasp
 “Club!” snapped Alys, radarscope-sergeant, with two children querulously awake in her nursery at home. “What in God’s name is the use of a club? You can’t hurt a wipe by hitting him on the head. You’d better come along to Supply with me and draw a gun﻿—you’ll need it before this night is over.”
 
 ===Chinese===
-向南四十英里处，哈普·阿诺德场 (Hap Arnold Field) 闪耀着光芒。警报声响起，飞行员们从起居室和起居室里滚了出来，他们身后的妻子和孩子们伸着懒腰，打着哈欠，忧心忡忡。警报！年长的孩子们大惊小怪、抱怨不已，而他们的母亲则让他们闭嘴。不，今晚没有安排任何警报；不，他们不知道爸爸要去哪里；不，孩子们还起不来﻿—﻿—那是半夜。
+往南四十英里，哈普·阿诺德机场灯火通明。警报笛凄厉拉响，空军官兵纷纷从宿舍和休息室里涌出来，身后的妻儿伸着懒腰、打着哈欠、满脸忧虑。拉警报了！大点的孩子吵吵嚷嚷地抱怨，母亲们喝止了他们。不，今晚原本没安排演习；不，她们不知道爸爸要去哪儿；不，孩子们还不能起床——现在才半夜。
 
-当孩子们回到床上后，大多数母亲们就费力地穿上自己的 Airwac 制服，前往简报区聆听。
+刚把孩子们哄回床上，多数母亲便手忙脚乱地套上自己的女空军辅助队制服，赶往简报区打听消息。
 
-他们从远处听出了这句话﻿—﻿—不太正确。 “暴动！”一位头等舱女飞行员喘着气说道，她是三个孩子的母亲。 「湿巾！我*告诉*查理，它们会失控的，而且﻿—艾莉丝，我们不安全。你知道他们对大兵妇女的态度！我要回家，拿一根棍子，站在门口﻿—﻿—」
+她们隔着老远听见只言片语——没全听准。“暴动！”一名一等女航空兵、三个孩子的母亲倒抽一口气，“是那帮擦地的！我早就『告诉』过查理，他们迟早要失控——艾丽丝（Alys），咱们不安全了。你知道他们对大兵家眷是什么德行！我这就回家拿根棍子守在门口——”
 
-“俱乐部！”雷达镜中士艾丽斯厉声说道，她家中的婴儿房里有两个孩子在抱怨地醒着。 「看在上帝的份上，棍棒有什么用呢？你不能打他的头来伤害他。你最好跟我一起去补给站，拔出一把枪﻿—﻿—在今晚结束之前你会需要它。」
+“棍子！”雷达中士艾丽丝厉声喝道，她家婴儿房里还有两个孩子正哭闹着没睡，“老天爷，棍子顶什么用？打脑袋根本伤不着擦地的。你最好跟我去军需处领支枪——今晚熬过去之前，你准用得上。”
 
 ===Original===
 But the airmen themselves heard the briefing loud and clear over the scramble-call speakers, and they knew it was not merely a matter of trouble in the wipe quarters. The Jug! The governor himself had called them out; they were to fly interdicting missions at such-and-such levels on such-and-such flight circuits around the prison.
@@ -617,13 +609,13 @@ They were ready for the breakout.
 But there wasn’t any breakout.
 
 ===Chinese===
-但飞行员们自己通过紧急呼叫扬声器清晰地听到了简报，他们知道这不仅仅是劳工舱里的麻烦问题。罐子！州长亲自把他们叫出来了。他们将在监狱周围的某条飞行路线上，在某某高度执行拦截任务。
+但空军男兵们自己在紧急起飞广播里听得一清二楚，知道这绝不仅仅是劳工区闹事。是“罐子”！州长亲自调动了他们；他们要在监狱上空的指定高度、沿指定航线执行封锁拦截任务。
 
-火箭在火焰喷泉中起飞；喷气式飞机带着呼啸声起飞了；最后，直升机起飞了﻿ ﻿......而他们才是真正可能完成某些事情的人。他们在监狱外围设立了纠察队，每架直升机上都有一名飞行员和两名投弹手，面无表情，警惕地盯着下面的监狱。
+火箭机喷吐着火柱升空；喷气机呼啸着拔地而起；最后起飞的是直升机……而真正能派上用场的正是它们。直升机在监狱外围占好警戒阵位，每架机上一名飞行员配两名投弹手，个个面无表情，神情冷峻地俯视着下方的监狱。
 
-他们已经做好了突破的准备。
+他们严阵以待，防着囚犯越狱突围。
 
-但并没有任何突破。
+可突围并没有发生。
 
 ===Original===
 The rockets went home for fuel. The jets went home for fuel. The helicopters hung on﻿—still ready, still waiting.
@@ -635,13 +627,13 @@ North of the prison, on the long, flat, damp developments of reclaimed land, the
 “The whole bloody thing’s going to blow up!” a helicopter bombardier yelled bitterly to his pilot, above the flutter and roar of the whirling blades. “Look at the mobs in Greaserville! The first breakout from the Jug’s going to start a fight like you never saw and we’ll be right in the middle of it!”
 
 ===Chinese===
-火箭回家寻找燃料。喷气式飞机回家加油。直升机仍在等待﻿—﻿—仍然准备就绪，仍然等待着。
+火箭机返航加油去了。喷气机返航加油去了。直升机依然悬停着——依然戒备，依然等待。
 
-火箭回来了，无害地轰鸣着，然后又消失了。他们远离了。直升机人员从未动摇过，也从未放松过。他们脚下的监狱沐浴着光明﻿—﻿—来自墙壁上的哨所、牢房本身、以及围墙周围警卫中队的移动灯光。
+火箭机加满油回来，无害地轰鸣了几圈，又飞走了，再没回来。直升机机组却从未动摇，也从未松懈。脚下的监狱通明如昼——高墙岗楼的探照灯、监区本身的灯光，还有环绕外墙的警卫中队移动车灯，把整座监狱照得雪亮。
 
-监狱以北，在狭长、平坦、潮湿的开垦土地上，教区的火柴盒排屋的每扇窗户都亮着灯，无花果树准备好击退东边不受欢迎的邻居——劳工的入侵。在拥挤的工人宿舍里，劳工从一个窗户传到另一个窗户。明亮的街道上挤满了人群。
+监狱以北，在那片狭长、平坦、潮湿的填海开发区里，文员居住区的火柴盒式排屋家家灯火通明，文员佬们严阵以待，防着东边那些不受待见的邻居——劳工——杀过来。而在拥挤的劳工区公寓楼里，擦地的们隔着窗户互相吆喝，灯火通明的街上挤满了人群。
 
-“整个该死的事情都会爆炸！”一名直升机投弹手在旋转叶片的颤动和轰鸣声中向他的飞行员大声喊叫。 “看看格里瑟维尔的暴民！罐子的第一次突围将引发一场你从未见过的战斗，而我们就在其中！”
+“这鬼地方全都要炸锅了！”一名直升机投弹手压过旋翼的拍打与轰鸣，苦涩地朝飞行员大喊，“瞧瞧油猴镇（Greaserville）那群暴民！只要罐子里头冲出第一批人，就会引爆一场前所未见的大混战，而咱们正好夹在正当中！”
 
 ===Original===
 He was partly right. He would be right in the middle of it﻿—for every man, woman and child in the city-state would be right in the middle of it. There was no place anywhere that would be spared. *No mixing.* That was the prescription that kept the city-state alive. There’s no harm in a family fight﻿—and aren’t all mechanics a family, aren’t all laborers a clan, aren’t all clerks and office workers related by closer ties than blood or skin?
@@ -651,14 +643,11 @@ But the declassed cons of the Jug were the dregs of every class; and once they s
 But he was also partly wrong. Because the breakout wasn’t seeming to come.
 
 ===Chinese===
-他说对了一部分。他将会身处其中﻿—﻿—因为这个城邦里的每一个男人、女人和儿童都将身处其中。没有任何地方可以幸免。 *禁止混合。*这是维持城邦活力的良方。家庭斗争并没有什么坏处﻿—﻿—所有的机械师不都是一个家庭，所有的工人不都是一个家族，所有的职员和办公室职员不都是比血肉更紧密的关系吗？
+他说对了一半。他的确会身处正当中——因为城邦里的每一个男人、女人和孩子都会身处正当中，无处可逃。『严禁混杂。』这正是维系城邦运转的处方。一家人内部拌嘴打架无伤大雅——所有的技工不就是一家人吗？所有的劳工不就是一宗族吗？所有的文员与坐办公室的不就是比血缘肤色更亲近的一家人吗？
 
-但罐子的劣等品却是各个阶层的渣滓。一旦它们蔓延开来，社会的严密划分就被打破了。这次越狱将意味着一场比任何监狱规模都更大的骚乱。
+可“罐子”里那些被剥夺阶层身份的囚犯，是各个阶层的渣滓；一旦他们散落出去，社会严丝合缝的区隔就会被捅破。越狱将引发一场规模空前绝后的大暴动。
 
-但他也有部分错误。因为突破似乎还没有到来。
-
-
----
+但他也说错了一半。因为越狱似乎迟迟没有发生。
 
 ===Original===
 The Jug itself was coming to a boil.
@@ -670,13 +659,13 @@ Honor Block A wasn’t used to trouble. A Block was as far from the Greensleeves
 Item: TV sets in every cell. Item: Hobby tools, to make gadgets for the visitor trade﻿—the only way an inmate could earn an honest dollar. Item: In consequence, an exact knowledge of everything the outside world knew and put on its TV screens (including the grim, alarming reports of “trouble at Estates-General”), and the capacity to convert their “hobby tools” to﻿—other uses.
 
 ===Chinese===
-水壶本身正在沸腾。
+“罐子”本身正在沸腾。
 
-荣耀A座在又一天结束时，心情轻松自在，却发现自己被奇怪的事情震惊了。首先是头顶上空军的呼啸声和轰鸣声。 *麻烦。*然后，额外的警卫突然到来，是正常人数的两倍﻿—﻿—白班警卫，因接到紧急电话而被从舒适的公务员住所中召回。 *肯定有麻烦。*
+荣誉 A 监区原本又在轻松惬意中度过了一天，却被接连不断的异动惊得警觉起来。先是头顶空军战机的呼啸轰鸣——『出事了』。紧接着是大批增援看守突然涌入，人数翻了一倍——全是白班看守，被紧急电话从舒坦的公务员家里火速召回来的——『肯定出大事了』。
 
-荣耀A座不习惯惹麻烦。 A 街区是距离 O 街区的绿袖子最远的地方，并且仍然位于壶中。荣誉A区属于监狱的混血儿﻿—﻿—荣誉囚犯，因为没有足够的警卫而负责看守工作的信托人。他们不是阿帕奇人或皮尤特人；他们是阿帕奇人。他们是跟随营地的印第安人，为了白人的火水而出卖自己。他们服务的代价就是特权﻿—﻿—许多特权。
+荣誉 A 区向来不惯见乱子。只要还在“罐子”里，A 区离 O 区的绿袖子再远不过了。荣誉 A 区属于监狱里的“二鬼子”——荣誉囚犯，也就是那些因为看守人手不够而替狱方干活的狱内管事犯。他们不是阿帕奇或派尤特勇士，而是为了白人的烈酒而出卖同胞的随营印第安人。他们效劳的回报是特权——数不清的特权。
 
-项目：每个牢房都有电视机。物品：业余爱好工具，为游客贸易制作小玩意﻿—﻿—这是犯人真正赚到钱的唯一途径。项目：结果，他们对外界所知和电视屏幕上所展示的一切都有准确的了解（包括“三级会议的麻烦”的严峻、令人震惊的报道），以及将他们的“爱好工具”转变为其他用途的能力。
+其一：每间牢房配一台电视机。其二：配有手工工具，用来制作卖给参观者的工艺品——这是囚犯正经挣美元的唯一门路。其三：正因如此，外界知道什么、电视上播什么（包括关于“三级议会惩教所出事”的严峻报道），他们一清二楚；而且他们也有本事把那些“手工工具”改作——别的用途。
 
 ===Original===
 An honor prisoner named Wilmer Lafon was watching the TV screen with an expression of rage and despair.
@@ -688,13 +677,13 @@ Lafon, for instance, was being “rehabilitated” by studying architecture. The
 “Looka that!” the guards would rumble to their guests. “There isn’t an architect on the outside as good as this boy! What do you say, Wilmer? Tell the gentlemen﻿—how long you been taking these correspondence courses in architecture? Six years! Ever since he came to the Jug.”
 
 ===Chinese===
-一名名叫威尔默·拉丰的荣誉囚犯正看着电视屏幕，脸上露出愤怒和绝望的表情。
+一名叫威尔默·拉丰（Wilmer Lafon）的荣誉囚犯正盯着电视屏幕，满脸愤怒与绝望。
 
-拉丰是壶的功劳﻿—﻿—他是参观者的一件展品。监狱规则规定了囚犯训练﻿—﻿—这是一个“改造”的问题。囚犯改造是一个笑话，而且是一个有数百年历史的笑话。但它有其重要的用途，其中之一就是让囚犯忙碌起来。做什么并不重要。
+拉丰是“罐子”的招牌——参观团的重点展品。监狱规章设有囚犯培训项目，美其名曰“改造”。囚犯改造是个流传了几个世纪的老笑话，但它确实有实际用处，其中之一就是让囚犯忙起来。至于忙什么，倒无关紧要。
 
-例如，拉丰正在通过学​​习建筑学来“恢复”。警卫特意带检查团到他的牢房里炫耀他。他的墙壁上挂满了海报﻿—﻿—但不是女人。这些画是拉丰自己画的草图；它们是建筑物、高速公路、水坝和桥梁；它们构思精妙，执行完美。
+比方说，拉丰接受的“改造”是学建筑。看守们特意爱领着视察代表团到他牢房里显摆。他墙上贴满了画报——可画的不是女人，而是拉丰亲手绘的草图：高楼、公路、水坝、桥梁，无不构思精妙、一丝不苟。
 
-“看那个！”守卫会向他们的客人隆隆作响。 「从表面上看，没有一个建筑师能像这个男孩一样优秀！你说呢，威尔默？告诉先生们﻿—﻿—你参加这些建筑函授课程多久了？六年了！自从他来到罐子城以来。」
+“瞧瞧那个！”看守们总会冲客人们瓮声瓮气地炫耀，“外头都没几个建筑师比这小子强！你说呢，威尔默？告诉各位先生——你上这些建筑函授课多久了？六年！打他进罐子起就没断过。”
 
 ===Original===
 And Lafon would grin and bob his head, and the delegation would go, with the guards saying something like: “Believe me, that Wilmer could design a whole skyscraper﻿—and it wouldn’t fall down, either!”
@@ -706,11 +695,11 @@ Of course, that was more than six years back, before he was convicted and sent t
 And that was all.
 
 ===Chinese===
-拉丰会笑着摇头，然后代表团就走，警卫们会说这样的话：「相信我，威尔默可以设计一栋完整的摩天大楼﻿—﻿—而且它也不会倒塌！」
+拉丰便会咧嘴一笑、点点头，代表团心满意足地离开，看守们还在后头补一句：“信我，威尔默真能设计出一整栋摩天大楼——而且绝不会塌！”
 
-事实证明，他们是完全正确的。囚犯拉丰不仅可以设计摩天大楼，而且他已经这样做了。其中有十多个。没有人倒下。
+这话千真万确，有据可查。囚犯拉丰不仅能设计摩天大楼，他早就设计过十几栋了，而且一栋都没塌。
 
-当然，那是六年多前的事了，当时他还没有被定罪并送进罐子监狱。他永远不会设计另一个。或者即使他这样做了，它也永远不会被建造。事实是，壶格的康复课程就像犯罪和惩罚开始以来每个监狱的康复课程一样。他们让囚犯们忙个不停。他们为一个从来没有除了惩罚之外的目的的机构展示了自己的目的。
+当然，那是六年多以前的事了，在他被定罪关进“罐子”之前。他再也不会设计下一栋了。就算画出来，也永远不会被盖起来。摆在眼前的事实是，“罐子”的改造课程和古往今来所有监狱的改造一样：让囚犯有事可干，给一座除惩罚之外毫无目的的机构装点出一副有目的的门面。
 
 仅此而已。
 
@@ -724,13 +713,13 @@ The jail itself isn’t the punishment. The jail is only the shaman’s hatchet 
 Rehabilitation? Rehabilitation for what?
 
 ===Chinese===
-因为对犯罪的惩罚并不能通过监禁来满足。一个人的衣食住行都是由国家支付的，这对他有什么伤害呢？拉丰受到的惩罚是，作为一名建筑师，他已经“彻底”了。
+因为坐牢本身并不足以完成对罪行的惩罚。国家出钱供一个人吃穿住行，这算什么惩罚？对拉丰真正的惩罚在于：作为一名建筑师，他已经『彻底完了』。
 
-野蛮部落过去常常砍下一根手指或一只耳朵来惩罚罪犯。文明社会将截肢仅限于人格的零碎部分。砍砍砍伐，一个人的名誉就荡然无存；再砍砍，他的职业地位就没了；他已经失去了同胞们的尊重和信任。
+野蛮部落过去常砍掉罪犯一根手指或一只耳朵来施罚；文明社会则把截肢限定在人格的零碎部件上。咔嚓一刀，名声没了；再咔嚓一刀，职业资格没了；又咔嚓一刀，同行的敬重与信任也没了。
 
-监狱本身并不是惩罚。监狱只是萨满进行截肢的斧头。如果监狱里的康复治疗有效﻿—﻿—如果它“注定”有效﻿—﻿—那么监狱就会终结。
+监狱本身并非惩罚，它只是萨满行截肢术用的斧头。要是监狱改造真管用——要是它『本意』就是管用的——监狱也就该寿终正寝了。
 
-康复？康复是为了什么？
+改造？改造好了又去干什么呢？
 
 ===Original===
 Wilmer Lafon switched off the television set and silently pounded his fist into the wall.
@@ -742,13 +731,13 @@ But still﻿—just to be out of the Jug, that would be something! And his whole
 He was a furious man. He looked into the cell next door, where a con named Garcia was trying to concentrate on a game of Solitaire Splitfee. Once Garcia had been a Professional, too; he was the closest thing to a friend Wilmer Lafon had. Maybe he could now help to get Lafon where he wanted﻿—*needed!*﻿—to be.
 
 ===Chinese===
-威尔默·拉丰关掉电视机，默默地用拳头敲打墙壁。
+威尔默·拉丰关掉电视，默默一拳砸在墙上。
 
-再也不会回到专业级了！因为，自然地，这一信念使他失去了建筑学会的会员资格，并且“那”也使他失去了专业地位。
+再也回不去专业人士阶层了！因为那次定罪顺理成章地剥夺了他在建筑师学会的会籍，而『那』又剥夺了他的专业人士身份。
 
-但仍然﻿—﻿—只要能脱离壶，那就很了不起了！而他逃出去的全部希望并不在荣誉A区，而是在一百米外的绿袖子的骚乱中，那里有五十多名武装警卫。
+可即便如此——只要能逃出“罐子”，那也大不一样！而他逃出去的全部指望，不在荣誉 A 区，而在一百米开外、隔着五十多名武装看守的绿袖子暴动之中。
 
-他是一个愤怒的人。他向隔壁的牢房望去，里面有一个名叫加西亚的骗子正试图集中精力玩纸牌接龙游戏。加西亚也曾经是一名职业球员。他是威尔默·拉丰最接近的朋友。也许他现在可以帮助拉丰达到他想要的﻿—*需要！*﻿—﻿—目标。
+他怒火中烧，望向隔壁牢房——一个叫加西亚（Garcia）的囚犯正凝神玩着单人分账纸牌。加西亚从前也是专业人士，算是威尔默·拉丰最接近朋友的人。也许此刻他能帮拉丰去到他想去——『必须去！』——的地方。
 
 ===Original===
 Lafon swore silently and shook his head. Garcia was a spineless milksop, as bad as any clerk﻿—Lafon was nearly sure there was a touch of the inkwell somewhere in his family. Shrewd and slippery enough, like all figgers. But you couldn’t rely on him in a pinch.
@@ -760,13 +749,13 @@ He thought for a second, ignoring the rustle and mumble of the other honor priso
 Outside on the deck, the guards were grumbling to each other. Lafon wiped the scowl off his black face, put on a smile, rehearsed what he was going to say, and politely rattled the door of his cell.
 
 ===Chinese===
-拉丰默默地咒骂了一声，摇了摇头。加西亚是个没有骨气的傻瓜，和任何职员一样糟糕﻿—﻿—拉丰几乎确信他家里的某个地方有墨水池的影子。像所有的无花果一样，足够精明、狡猾。但紧要关头你不能依赖他。
+拉丰暗骂一声，摇了摇头。加西亚是个没骨气的窝囊废，跟文员一样不堪——拉丰几乎敢肯定他家谱里哪儿沾了墨水瓶的血统。像所有文员佬一样精明油滑，可紧要关头根本指望不上。
 
-拉丰必须亲自完成这一切。
+拉丰只好全靠自己。
 
-他想了一会儿，忽略了 A 区其他荣誉囚犯的沙沙声和咕哝声。他将不得不通过体力活动弄脏双手。
+他思忖片刻，没理会 A 区其他荣誉囚犯的窸窣议论。没办法，他得亲自下场干点脏活累活了。
 
-外面的甲板上，守卫们正在互相抱怨。拉丰擦掉黑色脸上的怒容，露出微笑，排练好自己要说的话，然后礼貌地敲响了牢房的门。
+外头监廊里，看守们正互相发着牢骚。拉丰抹去黝黑脸上的怒容，换上笑容，在心里默念一遍待会儿要说的话，礼貌地晃了晃牢房铁门。
 
 ===Original===
 “Shut up down there!” one of the screws bawled. Lafon recognized the voice; it was the guard named Sodaro. That was all to the good. He knew Sodaro and he had some plans for him.
@@ -778,13 +767,13 @@ Sodaro yelled: “Didn’t you hear me? Shut up!” But he came wandering by and
 “What the devil do you want?” he growled.
 
 ===Chinese===
-“在下面闭嘴！”其中一颗螺丝发出了嚎叫声。拉丰认出了这个声音。那是名叫索达罗的守卫。这一切都是好事。他认识索达罗，并且为他制定了一些计划。
+“下头闭嘴！”一个看守粗声吼道。拉丰听出那嗓音是索达罗。再好不过，他摸透了索达罗的脾性，正有安排给他。
 
-他又把牢门敲得嘎嘎作响，喊道：“所长，您能过来一下吗？”
+他又晃响铁门，喊道：“长官，能过来一下吗，劳驾？”
 
-索达罗大喊：“你没听到我说话吗？闭嘴！”但他走过来，看了一眼拉丰整洁的小牢房。
+索达罗骂道：“没听见我说话吗？闭嘴！”嘴上虽骂，人却溜达过来，往拉丰整洁的小牢房里张望了一眼。
 
-“你到底想要什么？”他咆哮道。
+“你到底想干嘛？”他低吼。
 
 ===Original===
 Lafon said ingratiatingly: “What’s going on, Chief?”
@@ -796,13 +785,13 @@ Lafon said ingratiatingly: “What’s going on, Chief?”
 Sodaro had no reason not to answer him, but it was his unvarying practice to make a con wait before doing anything the con wanted. He gave Lafon a ten-second stare before he relented.
 
 ===Chinese===
-拉丰讨好地说：“酋长，怎么了？”
+拉丰陪着笑脸讨好道：“长官，出什么事啦？”
 
-“闭嘴，”索达罗心不在焉地说，打了个哈欠。他轻松地举起肩上的皮套。那个奥利里，他把守卫救回来真是太棒了！那天晚上，他被困在 A 区，为了更好地认识人口普查办公室那位蓝眼睛的小统计学家。
+“闭上你的嘴，”索达罗心不在焉地说，打了个哈欠，舒坦地托了托腋下枪套。那个奥利里，把看守全召回来可真是大动干戈！害得他今晚白白困在 A 区，原本还打算跟人口普查局那个蓝眼睛小统计员更亲近亲近呢。
 
-“噢，酋长。电视上说绿袖子里出了什么事。比分是多少？”
+“哎哟，长官。电视上说绿袖子那边出事了。现在什么情况？”
 
-索达罗没有理由不回答他，但他一贯的做法是让骗子等待，然后再做他想做的事情。他盯着拉丰看了十秒钟，才松了口气。
+索达罗本没理由不答，但他一贯的规矩是，囚犯想求什么，总得先晾他一会儿。他瞪着拉丰足足十秒，这才松了口。
 
 ===Original===
 “The score? Sauer and Flock took over Block O. What about it?”
@@ -814,13 +803,13 @@ He suggested humbly: “You look a little sleepy. Do you want some coffee?”
 “Coffee?” Sodaro scratched. “You got a cup for me?”
 
 ===Chinese===
-“比分？绍尔和弗洛克占领了O区，怎么样？”
+“什么情况？绍尔和弗洛克占了 O 区。怎么着？”
 
-关于它的很多很多！但拉丰却把目光移开，以掩饰眼中的渴望。也许，毕竟还不算太晚。﻿ ﻿...
+大有怎么着！可拉丰移开视线，藏起眼底的急切。或许，到底还不算太晚……
 
-他谦虚地建议道：“你看起来有点困，要喝咖啡吗？”
+他谦卑地提议道：“您瞧着有点犯困。要来杯咖啡吗？”
 
-“咖啡？”索达罗抓伤了。 “你有杯子给我吗？”
+“咖啡？”索达罗挠了挠头，“你还有多余的杯子给我用？”
 
 ===Original===
 “Certainly! I’ve got one put aside﻿—swiped it from the messhall﻿—not the one I use myself.”
@@ -832,13 +821,13 @@ He suggested humbly: “You look a little sleepy. Do you want some coffee?”
 “You been looking for trouble. O’Leary says you were messing around with the bucks from the laundry detail,” Sodaro said halfheartedly. But he didn’t really like picking on Lafon, who was, after all, an agreeable inmate to have on occasion. “All right. Where’s the coffee?”
 
 ===Chinese===
-「当然！我已经放了一个﻿—﻿—从食堂里偷来的﻿—﻿—不是我自己用的。」
+“当然！我单留了一个——从食堂顺出来的——不是我自己用的那个。”
 
-“嗯。”索达罗靠在牢房门上。 “你知道我可以因为你从食堂偷东西而把你扔进绿袖子。”
+“嗯。”索达罗斜倚在牢门上，“你知道，光凭偷食堂东西，我就能把你扔进绿袖子。”
 
-“哎呀，队长！”拉丰咧嘴一笑。
+“别介，长官！”拉丰咧嘴笑道。
 
-“你一直在自找麻烦。奥利里说你在挥霍洗衣店的钱。”索达罗漫不经心地说。但他不太喜欢欺负拉丰，毕竟拉丰有时是个令人愉快的囚犯。 “好吧。咖啡在哪里？”
+“你最近可老在找麻烦。奥利里说你跟洗衣房那帮劳工小子混在一块儿，”索达罗漫不经心地说。不过他其实不大爱找拉丰的茬，毕竟拉丰平时算是个顺心的囚犯。“行吧，咖啡在哪儿？”
 
 ===Original===
 They didn’t bother with tanglefoot fields in Honor Block A. Sodaro just unlocked the door and walked in, hardly bothering to look at Lafon. He took three steps toward the neat little desk at the back of the cell, where Lafon had rigged up a drawing board and a table, where Lafon kept his little store of luxury goods.
@@ -850,15 +839,13 @@ And then, suddenly aware that Lafon was very close to him, he turned, astonished
 He reached for his shoulder holster, but it was very much too late for that.
 
 ===Chinese===
-他们并没有理会荣耀A区的缠结地。索达罗只是打开门走了进去，几乎懒得看拉丰一眼。他朝牢房后面那张整洁的小桌子走了三步，拉丰在那里摆好了画板和一张桌子，拉丰在那里放了他的小奢侈品店。
+荣誉 A 区向来懒得开绊脚力场。索达罗径直开锁进门，几乎没拿正眼看拉丰。他朝牢房后头那张整洁的小桌迈出三步——拉丰在那里支了画板和桌案，还收着自己那点小奢侈品。
 
 三步。
 
-然后，他突然意识到拉丰离他很近，他惊讶地转过身﻿—﻿—为时已晚。他看到拉丰抓起一把金属椅子；他看到拉丰挥舞着它，他的黑脸疯狂。他看到椅子掉了下来。
+随即，他陡然觉察拉丰离自己近得反常，惊愕地转过身——稍微慢了一拍。他看见拉丰抄起一把铁椅；看见拉丰黝黑的脸上露出疯狂神色，挥起椅子；看见椅子当头砸下。
 
-他伸手去拿肩套，但已经太晚了。
-
-
+他伸手去摸腋下枪套，可那已经太迟、太迟了。
 ### V / 五
 
 ===Original===
@@ -871,13 +858,13 @@ O’Leary barked: “Warden, this little greaser has bollixed up the whole tangl
 The warden frowned sympathetically. “Tsk, tsk.”
 
 ===Chinese===
-奥利里队长把这个害怕的小可怜拖进典狱长的办公室。他愤怒地摇晃着遥控器。 “听着，典狱长！孩子们刚刚从商店大楼带来了这个。你知道他在做什么吗？”
+奥利里队长把那个吓破胆的小可怜拖进典狱长办公室，怒气冲冲地摇晃着这名囚犯。“听听这个，典狱长！弟兄们刚把他从车间大楼抓回来。您知道他在干什么吗？”
 
-典狱长悲伤地喘息着，移开视线。他现在甚至不再回复奥利里了。他已经停止通过对讲机与绍尔说话了，这时那个大犯每隔几分钟就打电话来，咆哮、威胁并要求看医生。除了担心和哭泣，他几乎停止了一切活动。但无论如何，他仍然是典狱长。他是下达​​命令的人。
+典狱长凄惨地喘了口气，移开目光。眼下他连奥利里的话都懒得答了。那个大块头囚犯绍尔每隔几分钟就打来对讲电话，咆哮威胁、索要医生，典狱长也已经不再接茬。除了发愁抹泪，他几乎什么都不干了。可——说到底，他还是典狱长，下命令的还是他。
 
-奥利里咆哮道：“典狱长，这个小混蛋已经把监狱的整个缠斗圈弄乱了。如果犯人现在跑到院子里，你就无法缠住他们了。你知道这意味着什么吗？他们将拥有院子里的自由，谁知道接下来会发生什么？”
+奥利里吼道：“典狱长，这个小油猴子把全监狱的绊脚场电路全搅瘫了！要是囚犯现在冲进院子，咱们根本绊不住他们！您知道这意味着什么吗？整座院子都会落进他们手里，天知道接下来会出什么事！”
 
-典狱长同情地皱起眉头。 “啧啧。”
+典狱长同情地皱起眉头：“啧，啧。”
 
 ===Original===
 O’Leary shook the con again. “Come on, Hiroko! Tell the warden what you told the guards.”
@@ -889,13 +876,13 @@ O’Leary pressed: “Who did the signal come from?”
 The con only shook his head, perspiring still more.
 
 ===Chinese===
-奥利里再次动摇了这个骗局。 “来吧，弘子！把你对守卫说的话告诉典狱长。”
+奥利里又晃了晃那囚犯。“说吧，弘子（Hiroko）！把你跟看守说的话再跟典狱长说一遍。”
 
-骗子从他身边退缩了。他黄色的额头上布满了汗水，闪闪发亮。 「我﻿—﻿—我必须这么做，船长！我把缠结子子网格中的蠕虫罐短路了，但我必须这样做！我收到一个信号﻿—﻿—『今晚将网格布利克斯，否则有一天你会在院子里，我们会静置你！』我能做什么，船长？我不想﻿—」
+囚犯往后一缩，皱起的黄色额头上汗珠直冒。“我——我没办法呀，队长！我是把绊脚副网的虫罐给弄短路了，可我实在没办法！我收到传话——‘今晚把电网搞瘫，不然改天你在院子里，咱们就叫你彻底消音！’我能怎么办，队长？我也不想——”
 
-奥利里追问：“信号来自谁？”
+奥利里逼问：“谁传的话？”
 
-骗子只是摇摇头，汗流得更多了。
+囚犯只是直摇头，汗流得更凶了。
 
 ===Original===
 The warden asked faintly: “What’s he saying?”
@@ -907,13 +894,13 @@ He translated: “He got orders from the prison underground to short-circuit the
 The warden drummed with his fingers on the desk.
 
 ===Chinese===
-典狱长淡淡问道：“他说什么？”
+典狱长有气无力地问：“他在说什么？”
 
-奥利里向天翻了个白眼。这就是典狱长﻿—﻿—甚至听不懂自己囚犯口中的行话！
+奥利里朝天翻了个白眼。这就是典狱长——连自己手下囚犯嘴里的车间行话都听不懂！
 
-他翻译道：“他接到地下监狱的命令，要求将缠结器电路中的电子装置短路。他们威胁说，如果他不这样做，就会杀了他。”
+他替他翻译道：“他接到监狱地下组织的命令，叫他把绊脚电路里的电子元件弄短路。要是不照办，就杀了他。”
 
-典狱长用手指敲着桌子。
+典狱长用手指敲着桌面。
 
 ===Original===
 “The tangler field, eh? My, yes. That is important. You’d better get it fixed, O’Leary. Right away.”
@@ -925,13 +912,13 @@ The warden swallowed. He had to admit that O’Leary was right. Naturally nobody
 He said absently: “Well, that’s true enough. After all, ‘Specialization is the goal of civilization,’ you know.”
 
 ===Chinese===
-“纠缠场，嗯？天哪，是的。这很重要。你最好把它修好，奥利里。马上。”
+“绊脚力场，嗯？天哪，确实要紧。你最好赶紧找人修好，奥利里。马上。”
 
-「修好了？典狱长，谁来修？你和我一样清楚，监狱里的每一个机械师都是骗子。即使其中一个看守会做那样的事﻿—﻿—如果他这么做了，我会亲手把他抓起来！﻿—﻿—他也不知道从哪里开始。那是机械工作。」
+“修好？典狱长，谁去修？您跟我一样清楚，监狱里每个技工都是囚犯。就算有看守肯干这种活——要是真有，我头一个撸了他！——他也不知道从哪儿下手。那是技工的活儿。”
 
-典狱长咽了口口水。他不得不承认奥利里是对的。当然，除了机械师﻿—﻿—以及来自加油机类别特定小组的专业电工﻿​​—﻿—之外，没有人能够修理诸如缠结场发生器之类的东西。
+典狱长咽了口唾沫。他不得不承认奥利里说得对。理所当然，除了技工——而且得是油猴子阶层里特定分支的专职电工——没人修得了绊脚场发生器这种东西。
 
-他心不在焉地说：“嗯，确实如此。毕竟，‘专业化是文明的目标’，你知道。”
+他心不在焉地说：“嗯，倒也是。毕竟，‘专业化是文明的目标’，你是知道的。”
 
 ===Original===
 O’Leary took a deep breath. He needed it.
@@ -943,11 +930,11 @@ The con shambled out, his head hanging.
 O’Leary turned to the warden and spread his hands.
 
 ===Chinese===
-奥利里深吸了一口气。他需要它。
+奥利里深吸了一口气。他实在需要这口气。
 
-他向门口的守卫招了招手。 “把这个油腻腻的人带出去！”
+他朝门口的看守招了招手：“把这个油猴子带出去！”
 
-骗子踉踉跄跄地走了出去，低着头。
+囚犯耷拉着脑袋，拖着步子出去了。
 
 奥利里转向典狱长，摊开双手。
 
@@ -961,13 +948,13 @@ He said at last: “No.”
 O’Leary made a passionate sound that was trying to be bad language, but he was too raging mad to articulate it. He walked stiffly away from the limp, silent warden and stared out the window.
 
 ===Chinese===
-“典狱长，”他说，“你没看到这件事是如何发展的吗？我们不要坐等这个地方在我们面前爆炸！让我带一个小队进入 O 区，以免为时已晚。”
+“典狱长，”他说，“您没看出来这事态正越滚越大吗？咱们不能干等着这地方在咱们眼皮底下炸锅！趁现在还来得及，让我带一队人冲进 O 区吧。”
 
-典狱长若有所思地抿着嘴唇，歪着头，似乎在从无理的要求中找出一丝可取之处。
+典狱长若有所思地抿起嘴唇，歪着脑袋，仿佛在竭力从一个无理要求里挑出哪怕一丝可取之处。
 
-他最后说：“不。”
+他终于开口：“不行。”
 
-奥利里发出了一种充满激情的声音，试图用脏话来表达，但他太愤怒了，无法清晰地表达出来。他僵硬地从瘫软、沉默的典狱长身边走开，凝视着窗外。
+奥利里喉咙里挤出一声激烈的闷响，本想骂句脏话，却气得连字都吐不圆。他僵硬地转身离开瘫软沉默的典狱长，望向窗外。
 
 ===Original===
 At least, he told himself, *he* hadn’t gone to pieces. It was his doing, not the warden’s, that all the off-duty guards had been dragged double-time back to the prison, his doing that they were now ringed around the outer walls or scattered on extra-man patrols throughout the prison.
@@ -979,13 +966,13 @@ O’Leary didn’t want ever to find out what. He wanted to go in there with a c
 But the warden said no.
 
 ===Chinese===
-至少，他告诉自己，*他*没有崩溃。是他，而不是典狱长，所有下班的狱警都被两次拖回监狱，是他造成的，他们现在围在外墙周围，或者分散在整个监狱里进行额外的巡逻。
+至少，他暗自宽慰，『他』没有乱了阵脚。把所有休班看守火速召回监狱，是他干的，不是典狱长；如今让他们守住外墙、或分散在全监加派巡逻，也是他布置的。
 
-这是很重要的事情，但奥利里无法相信这已经足够了。他通过对讲机联系了监狱内的六个细节，每个人都报告了同样的事情。在整个 E.G. 中，没有一个囚犯在睡觉。他们在牢房之间来回交谈，看守无法让他们闭嘴。他们正在收听隐蔽的收音机，警卫不敢搜查他们。他们正在努力做某事。为了什么？
+这多少管点用，可奥利里不信这就够了。他通过对讲机联系了监内六个勤务组，每处汇报的情况如出一辙：整个三级议会惩教所里，没有一个囚犯在睡觉。他们隔着牢房互相喊话，看守压根压不住；他们在偷听私藏的收音机，看守却不敢进去搜查。他们正在酝酿什么。酝酿什么呢？
 
-奥利里不想知道到底是什么。他想和几个他能找到的最好的警卫一起进去﻿—﻿—如果有必要的话，他会开枪杀入绿袖子﻿—﻿—并清除感染。
+奥利里压根不想等那谜底揭晓。他只想挑几个手下最得力的看守——必要的话一路打进绿袖子——把这颗毒瘤彻底挖掉。
 
-但典狱长说不行。
+可典狱长说不行。
 
 ===Original===
 O’Leary stared balefully at the hovering helicopters.
@@ -995,14 +982,11 @@ The warden was the warden. He was placed in that position through the meticulous
 But O’Leary was absolutely sure that the warden was a scared, ineffectual jerk.
 
 ===Chinese===
-奥利里恶狠狠地盯着盘旋的直升机。
+奥利里阴沉地瞪着空中盘旋的直升机。
 
-典狱长就是典狱长。他是通过公务员机制的精心运作而被安置在这个职位上的，并通过改叙委员会的深入年度调查年复一年地维持在这个职位上。认为董事会可能犯了一个错误，这是“颠覆性的”！
+典狱长就是典狱长。他是经由公务员体系精密严谨的运转才坐上这个位子的，又经由重定级委员会年复一年深入的年度考核才保住这个位子。怀疑委员会可能看走了眼，那是『颠覆性的』念头！
 
-但奥利里绝对确信典狱长是个害怕、无能的混蛋。
-
-
----
+可奥利里百分之百确信，典狱长就是个胆小无能的窝囊废。
 
 ===Original===
 The interphone was ringing again. The warden picked up the handpiece and held it bonelessly at arm’s length, his eyes fixed glassily on the wall. It was Sauer from the Greensleeves again. O’Leary could hear his maddened bray.
@@ -1014,13 +998,13 @@ The warden groaned weakly. “I’ve called for the prison medic, Sauer. Honestl
 “Five minutes!” And the ferociously grinning face disappeared.
 
 ===Chinese===
-对讲机又响了。典狱长拿起手机，将它举到一臂之外，目光呆滞地盯着墙壁。又是绿袖子的绍尔。奥利里能听到他疯狂的叫声。
+对讲电话又响了。典狱长抓起听筒，软绵绵地举出一臂远，双眼呆滞地盯着墙壁。又是绿袖子里的绍尔。奥利里听得见他疯狂的嘶吼。
 
-“我警告过你了，典狱长！”奥利里可以在对讲机的屏幕上看到大骗子扭曲的脸的缩影。蛇的笑容灿烂而愉快，蛇的眼睛冷得毒辣。 「我要给你五分钟，典狱长，你听到了吗？五分钟！如果五分钟内没有医生来照顾我的孩子弗洛克﻿—﻿—你的守卫就受够了！我要切下一只耳朵，然后把它扔出窗外，听到了吗？五分钟后，另一只耳朵。五分钟后﻿—﻿—」
+“我警告过你了，典狱长！”奥利里在对讲机小小的视屏上看见那大块头囚犯扭曲的脸。那笑容咧得又宽又欢快，一双蛇眼却毒辣冰冷。“我给你五分钟，典狱长，听见没有？五分钟！五分钟内要是还不派医生进来照看我兄弟弗洛克——你的看守就完蛋了！我就割下一只耳朵扔出窗外，听见没有？再过五分钟，另一只耳朵！再过五分钟——”
 
-典狱长有气无力地哼了一声。 「我已经叫来了监狱医生绍尔。老实说，我已经叫来了！我确信他会尽快赶来﻿—﻿—」
+典狱长虚弱地呻吟：“我已经叫监狱医生了，绍尔。真的叫了！我保证他正以最快的速度——”
 
-“五分钟！”而那张狰狞的笑容也消失了。
+“五分钟！”那张狰狞狞笑的脸消失了。
 
 ===Original===
 O’Leary leaned forward. “Warden, let me take a squad in there!”
@@ -1032,13 +1016,13 @@ A cold, calm voice from the door: “I am here, Warden.”
 O’Leary and the warden both jumped up.
 
 ===Chinese===
-奥利里向前倾身。 “典狱长，让我带一个小队进去吧！”
+奥利里探出身去：“典狱长，让我带队进去吧！”
 
-典狱长茫然地看着他。 「小队？不，奥利里。小队有什么用？我必须进去找医疗兵。我对那些警卫负有责任，如果我没有医疗兵﻿—﻿—」
+典狱长茫然地望着他。“带队？不行，奥利里。带队有什么用？我得派个医生进去。我对那两个看守负有责任，要是不派医生——”
 
-门外传来冰冷平静的声音：“典狱长，我在这儿。”
+门口传来一个冷峻平静的声音：“我来了，典狱长。”
 
-奥利里和典狱长都跳了起来。
+奥利里和典狱长齐刷刷跳了起来。
 
 ===Original===
 The medic nodded slightly. “You may sit down.”
@@ -1050,13 +1034,13 @@ O’Leary said sharply: “Wait a minute, Warden. You can’t let the doctor go 
 “He isn’t alone!” The doctor’s intern came from behind him, scowling belligerently at O’Leary. Youngish, his beard pale and silky, he was a long way from his first practice. “I’m here to assist him!”
 
 ===Chinese===
-军医轻轻点头。 “你可以坐下了。”
+医生微微颔首：“你们可以坐下。”
 
-“哦，医生！谢天谢地你在这里！”典狱长正忙着为他的客人找张椅子，手忙脚乱。
+“哦，大夫！谢天谢地您来了！”典狱长手忙脚乱地迎上去，忙着给贵客搬椅子，一阵兵荒马乱。
 
-奥利里厉声说道：“等一下，典狱长。你不能让医生单独进去！”
+奥利里厉声道：“慢着，典狱长。不能让大夫一个人进去！”
 
-“他并不孤单！”医生的实习生从他身后走来，对奥利里怒目而视。他还很年轻，胡须苍白而柔滑，距离第一次练习还有很长的路要走。 “我是来帮助他的！”
+“他不是一个人！”医生的实习生从他身后闪出来，怒气冲冲地瞪着奥利里。他年纪很轻，胡须淡而柔滑，离自己独立行医还差得远呢。“我来协助他！”
 
 ===Original===
 O’Leary put a strain on his patience. “They’ll eat you up in there, Doc! Those are the worst cons in the prison. They’ve got two hostages already. What’s the use of giving them two more?”
@@ -1068,16 +1052,13 @@ The intern stepped aside and bowed his head.
 O’Leary surrendered. “All right, you can go. But I’m coming with you﻿—with a squad!”
 
 ===Chinese===
-奥利里的耐心变得很紧张。 “他们会把你吃掉的，博士！那是监狱里最严重的犯人。他们已经扣留了两名人质。再给他们两个有什么用呢？”
+奥利里强捺着火气：“他们会把您活吞了的，大夫！里头关的可是全监狱最凶的犯人。他们手里已经攥着两名人质了，再白送两个进去有什么用？”
 
-医生用眼睛固定着他。他身材高大，留着胡子，很自豪。 “守卫，你以为你能阻止我治愈病人吗？”他双手抱在腹部，转身准备离开。
+医生用目光牢牢锁住他。他身材高大，傲然留着一把胡须。“看守，你以为你能拦着我去救治病患吗？”他双手交叠在腹前，转身就要往外走。
 
-实习生退到一边，低下了头。
+实习生侧身让路，恭敬地低下头。
 
-奥利里投降了。 「好吧，你可以走了。但我会和你一起去﻿—﻿—带着一队人！」
-
-
----
+奥利里只得妥协：“行，您可以去。但我得跟您一块儿去——带一队人！”
 
 ===Original===
 Inmate Sue-Ann Bradley cowered in her cell. The Greensleeves was jumping. She had never﻿—no, *never*, she told herself wretchedly﻿—thought that it would be anything like this. She listened unbelievingly to the noise the released prisoners were making, smashing the chairs and commodes in their cells, screaming threats at the bound guards.
@@ -1089,11 +1070,10 @@ Wipes were *not* the same as Civil-Service people!
 A bull’s roar from the corridor and a shocking crash of glass﻿—that was Flock, and apparently he had smashed the TV interphone.
 
 ===Chinese===
-囚犯苏安·布拉德利 (Sue-Ann Bradley) 蜷缩在牢房里。绿袖子们跳了起来。她从来没有﻿—﻿—不，*从来没有*，她可怜地告诉自己﻿—﻿—没想到事情会是这样的。她难以置信地听着被释放的囚犯发出的噪音，砸碎牢房里的椅子和马桶，尖叫着威胁被束缚的警卫。
+囚犯苏-安·布拉德利蜷缩在牢房里。整个绿袖子都沸腾翻天了。她从来没有——不，『从来没有』，她凄楚地对自己说——想到事情会变成这样。她难以置信地听着被放出来的囚犯们闹出的动静，砸烂牢房里的椅子和便桶，朝被捆住的看守尖声叫骂威胁。
 
-她带着恐惧面对这个想法，带着比恐惧更糟糕的信仰被谋杀的悲伤。不幸的是，她现在就面临着死亡的危险，但更糟糕的是，将她带到壶罐的原则也正在消亡。
+她怀着恐惧面对这个念头，更怀着一种比恐惧更甚的悲哀——那是信仰被谋杀的悲哀。眼下随时可能丧命固然可怕，可更可怕的是，把她送进“罐子”的那些信念，也正在死去。
 
-湿巾与公务员“不”一样！
+劳工跟公务员『并』不一样！
 
-走廊里传来公牛的怒吼声，以及令人震惊的玻璃破碎声﻿—﻿—那是弗洛克的声音，显然他砸碎了电视对讲机。
-
+走廊里传来一声公牛般的咆哮，接着是一阵骇人的玻璃碎裂声——那是弗洛克，显然他把电视对讲机砸了个稀烂。

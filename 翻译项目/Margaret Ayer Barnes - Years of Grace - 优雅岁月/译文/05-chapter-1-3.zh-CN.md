@@ -5,8 +5,6 @@
 
 ===Chinese===
 
-三
-
 #### I / 一
 
 #### I /
@@ -527,7 +525,7 @@ The lake was very bright and blue as they bowled along up the Drive. The Park wa
 
 简还是觉得实在无话可说。安德烈从前从没这样谈过。谈人的感觉。真的人——不是书里的人。她猜，这也是长大的一部分。
 
-他们一路飞驰上湖滨道，湖水亮得蓝。公园披着六月的新叶，可爱极了。公园以北，城市夏然而止。院子越来越大，砖房木房越离越远，路面也颠簸得厉害起来。有一程他们只好跟着电车轨道走，隔一阵颠下鹅卵石路，让叮叮当当的马车过去。不久他们又转向东去。
+他们一路飞驰上湖滨道，湖水亮得蓝。公园披着六月的新叶，可爱极了。公园以北，城市戛然而止。院子越来越大，砖房木房越离越远，路面也颠簸得厉害起来。有一程他们只好跟着电车轨道走，隔一阵颠下鹅卵石路，让叮叮当当的马车过去。不久他们又转向东去。
 
 ===Original===
 
@@ -655,21 +653,21 @@ It *was* a serenade. Why, it was﻿—it was a love song. Jane had never heard t
 
 他盘腿坐在她旁边的草地上。他那双有力的、能干的手——雕塑家的手，她听他母亲说过——交叉在膝间。香烟随意地夹在细长的指间。身子不动，眼睛望着她的脸，他忽然唱起来。他那轻快的年轻男高音，随着老童谣的词句，轻轻扬上去。
 
-「Au clair de la lune,
+「在月光底下，
 
-Mon ami, Pierrot,
+我的朋友皮埃罗，
 
-Prête moi ta plume,
+借给我你的鹅毛笔，
 
-Pour ecrire un mot,
+让我写几个字。
 
-Ma chandelle est morte,
+我的蜡烛灭了，
 
-Je n'ai plus de feu,
+我再也没有火，
 
-Ouvre moi ta porte
+请为我打开门，
 
-Pour l'amour de Dieu!」
+看在上帝的份上！」
 
 这真是一支小夜曲。哎呀，这是——这是一支情歌。安德烈的嗓音里那股温柔的恳求，简从没听见过。她的眼睛慌忙从他的眼睛前垂下去。他母亲有点不安地望着他。
 
@@ -1013,7 +1011,7 @@ Jane unlocked the door.
 
 #### III /
 
-#### III / 
+#### III / 三
 ===Original===
 
 Jane came downstairs, next morning, a little late to breakfast. The family were all at the table. Isabel was talking of Robin Bridges. He had invited her to go to the theatre with Rosalie and Freddy Waters. As Rosalie and Freddy were engaged, Isabel thought it would be quite proper for the four of them to go alone. But her mother was standing firm.
@@ -1110,7 +1108,9 @@ A funny little sound clicked in Jane’s ear.
 
 「安德烈，」简惨惨地说，「他们不赞成。」
 
-「哦，赞成——他们赞成，」安德烈说得没底。「至少——」随后又硬气起来：「他们喜欢你，简。只是——只是他们想的——」他停住了。
+「哦，赞成——他们赞成，」安德烈说得没底。「至少——」
+
+随后又硬气起来：「他们喜欢你，简。只是——只是他们想的——」他停住了。
 
 「我们年纪轻，」简说。
 
@@ -1367,6 +1367,14 @@ Her father still held her hand.
 父亲仍握着她的手。
 
 「你——你和安德烈——不能——结婚。」
+
+「为什么不能？」简脱口反问。
+
+「因为你们还是*孩子*，」父亲说。这话真得可怕。
+
+「我不在乎！」简说。
+
+「可我在乎，」父亲说。「你母亲也在乎。安德烈的父母也在乎——他非常坦白地告诉了我。其实安德烈自己也在乎。安德烈不想劝你去做任何不对的事——任何不能带给你幸福的事——」
 
 ===Original===
 

@@ -150,8 +150,6 @@ Staring straight ahead at the ship’s port Marconi echoed: “Yes. ‘The box.�
 
 马尔科尼直勾勾望着船的舷窗，重复道：「是啊。『箱子』。要是有别的办法——可是没有。」
 
----
-
 ===Original===
 His breezy young boss, Charles Oldham IV, was not pleased with what Ross had to report.
 
@@ -236,7 +234,7 @@ Decay.
 ===Chinese===
 他还认得谁？德拉菲尔德船长面色阴沉地坐在围栏里；温·弗雷利（Win Fraley），港上最抢手的拍卖师，正对着一张单子念念有词，嘴唇不住翕动。每家贸易公司都到了；小公司的头头们亲自到场，不敢把竞买的活儿假手于人。港务人员也来了不少，纯粹是为了十五年来头一艘长航船的那股兴奋劲，尽管早已过了营业时间。
 
-货照例装在密封箱里靠后墙码着。罗斯只能看出有几箱打着眼孔，因而想必装着活物。船上来的只有一个老小子；其余的想必都回船上去了。他没法照奥尔德姆的吩咐，从他们嘴里探出货物的底细了。唉，让奥尔德姆见鬼去；连这场拍卖也一起见鬼去，罗斯心想。他的阴郁并没有散去。
+货照例装在密封箱里靠后墙码着。罗斯只能看出有几箱打着眼孔，因而想必装着活物。星舰上下来的只有一个老小子；其余的想必都回船上去了。他没法照奥尔德姆的吩咐，从他们嘴里探出货物的底细了。唉，让奥尔德姆见鬼去；连这场拍卖也一起见鬼去，罗斯心想。他的阴郁并没有散去。
 
 拍卖有点虎头蛇尾。所有的骚动和忙乱，集中在丝绒围栏周围一小圈弧形里，与大厅后排那一排排积灰的空座形成刺眼的对照。换作两百年前，罗斯大概会更享受这场拍卖。可现在它只让他想起他已为一日一夜耿耿于怀的那件事：这颗行星正在慢慢空掉，那……
 
@@ -254,7 +252,7 @@ The auctioneer took a long, slow swallow of water, his eyes gleaming above the g
 
 德拉菲尔德船长看了看表，站起身。他敲了敲桌子。「根据贸易委员会（Trade Commission）规则及相关适用法规，」他拖着单调的腔调说，「现将若干货物付诸公开拍卖。收货人哈兰德贸易公司同意并承诺，出让『97-W号』托运货物中经海关当局估定约占该批货物总值百分之二十五的货物。本次拍卖之全部所得，将记作收货人就上述货物缴纳之消费税，该等所得即构成『97-W号』托运货物消费税之全额缴付。书记员予以记录；在场任何人如有异议，请即提出，谢谢。」他瞥了一眼手里的纸条。「我受托通知各位：哈兰德贸易公司已向书记员登记了对每件拍品五千盾的保护性出价。」大厅里起了一阵窸窣。五千盾是笔大钱。「你们的拍卖师，温·弗雷利。」德拉菲尔德船长说完，在第一排座位上坐下。
 
-拍卖师长长地、缓缓地灌了一口水，目光从杯口上方扫视观众，炯炯发亮。他戏剧性地把杯子抛给助手，啪地合掌，咧嘴一笑。「好啦，」他中气十足、和和气气地嚷道，「不用我说各位先生也明白，今晚有人要发财。谁知道呢——也许就是您？可舍不得花钱就赚不着钱，闲话少叙，这就开场。我这儿有，」他干脆利落地报出，「一号拍品。您不知道、我也不知道一号拍品里究竟是什么，可有一点我可以告诉您：人家要是不觉得它值点钱，绝不会把它送过两百三十一光年。咱们开门就得来个猛的，诸位，我的意思是拿一个大价钱开出个好彩头。毕竟，您在这儿花得越多，回头缴的税就越少。」他笑了。「预备好了吗？货单来了。一号拍品——」他的助手拍了拍排在最左头的一个纸箱。「——净重两百一十五克；十五立方厘米；内附微缩胶卷一卷。这倒让我想起，」他怀旧地说，『「天狼星四号」』那批货里有件差不多大小的东西。后来发现是玛丽简（Maryjane）种子，莱弗雷特先生靠玛丽简发了多大的财，想必不用我对在座各位多说；我打赌，打那以后我们每个人都一直抽着它呢。您说呢，莱弗雷特先生？您上一回干得不错——想不想出一万，给一号拍品来个开门红的大价？九千？有没有人出——？」
+拍卖师长长地、缓缓地灌了一口水，目光从杯口上方扫视观众，炯炯发亮。他戏剧性地把杯子抛给助手，啪地合掌，咧嘴一笑。「好啦，」他中气十足、和和气气地嚷道，「不用我说各位先生也明白，今晚有人要发财。谁知道呢——也许就是您？可舍不得花钱就赚不着钱，闲话少叙，这就开场。我这儿有，」他干脆利落地报出，「一号拍品。您不知道、我也不知道一号拍品里究竟是什么，可有一点我可以告诉您：人家要是不觉得它值点钱，绝不会把它送过两百三十一光年。咱们开门就得来个猛的，诸位，我的意思是拿一个大价钱开出个好彩头。毕竟，您在这儿花得越多，回头缴的税就越少。」他笑了。「预备好了吗？货单来了。一号拍品——」他的助手拍了拍排在最左头的一个纸箱。「——净重两百一十五克；十五立方厘米；内附微缩胶卷一卷。这倒让我想起，」他怀旧地说，「『天狼星四号』那批货里有件差不多大小的东西。后来发现是玛丽简（Maryjane）种子，莱弗雷特先生靠玛丽简发了多大的财，想必不用我对在座各位多说；我打赌，打那以后我们每个人都一直抽着它呢。您说呢，莱弗雷特先生？您上一回干得不错——想不想出一万，给一号拍品来个开门红的大价？九千？有没有人出——？」
 
 ===Original===
 One of the smaller traders, not working through a professional bidder, not even decently delegating the work to a junior, bid seventy-five hundred shields. Like the spokesmen for the other big traders, Ross sat on his hands during the early stages. Let the small fry give themselves a thrill and drop out. The big firms knew to a fraction of a shield how much the small ones could afford to bid on a blind purchase, and the easiest way to handle them was to let them spend their budgets in a hurry. Of course the small traders knew all this, and their strategy, when they could manage it, was to hold back as long as possible. It was a matter of sensing emotion rather than counting costs; of recognizing the fraction of a second in which a little fellow made up his mind to acquire an item and bidding him up﻿—of knowing when he’d gone his limit and letting him have it at a ruinous price. It was an art, and Ross, despising it, knew that he did it very, very well.
@@ -312,7 +310,7 @@ Delafield shrugged, suprisingly gentle. “You feel it too, Ross? I’m glad to 
 “Ready to face that if you become a purser? I can tell you that if you don’t like it here you won’t be happy on Sunward and you won’t like the moons. And you most especially and particularly won’t like being a purser. It’s the same job you’re doing now, but it pays less, offers you a six-by-eight cubicle to work and live in, and gives you nothing resembling a future to aim at. Now if you’ll excuse me I’d better get back inside. I’ve enjoyed our talk.”
 
 ===Chinese===
-「可不，罗斯。」他弹了弹那些绶带。「这里头的每一枚，都意味着我和我的人把某些人从困境里拖了出来，而他们之所以陷进去，是因为某人该死的蠢笨、反应迟钝或者记性出了差错。不；这话我收回。「忒提斯」号（the *Thetis*）是被撞破的，那是机械故障，其余的全是人为失误。这类事多得让我受不了了；我还想安享晚年呢。」
+「可不，罗斯。」他弹了弹那些绶带。「这里头的每一枚，都意味着我和我的人把某些人从困境里拖了出来，而他们之所以陷进去，是因为某人该死的蠢笨、反应迟钝或者记性出了差错。不；这话我收回。『忒提斯』号（the *Thetis*）是被撞破的，那是机械故障，其余的全是人为失误。这类事多得让我受不了了；我还想安享晚年呢。」
 
 「你要是当上事务长，准备好面对这些了吗？我可以告诉你：你在这儿不痛快，到了向阳星也不会快乐，到卫星上去你也不会喜欢。而你尤其、特别不会喜欢的，就是当事务长。那是你现在干的同一份工作，可它薪水更低，给你一个六英尺乘八英尺、又办公又睡觉的小格子间，还不给你任何称得上未来的东西好奔。失陪了，我最好回里面去。咱们这番交谈很愉快。」
 

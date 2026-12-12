@@ -24,7 +24,7 @@ What do I mean? I see explanation is necessary before I can tell you of the subs
 What to you the friendship of Lop-Ear, the warm lure of the Swift One, the lust and the atavism of Red-Eye? A screaming incoherence and no more. And a screaming incoherence, likewise, the doings of the Fire People and the Tree People, and the gibbering councils of the horde. For you know not the peace of the cool caves in the cliffs, the circus of the drinking-places at the end of the day. You have never felt the bite of the morning wind in the treetops, nor is the taste of young bark sweet in your mouth.
 
 ===Chinese===
-垂耳（Lop-Ear）的情谊，飞毛腿（Swift One）的温存诱惑，红眼（Red-Eye）的淫欲与隔世遗传，于你们又算得了什么？不过是一派语无伦次的尖啸罢了。同样，火族（Fire People）与树族（Tree People）的种种行状、族群叽叽喳喳的议事会，也不过是一派语无伦次的尖啸。因为你们不知道崖壁间清凉洞穴里的安宁，不知道一天将尽时饮水处的喧闹欢腾。你们从不曾感受过清晨的风咬啮树梢的滋味，嫩树皮的甘甜也从不曾在你们口中回甘。
+垂耳（Lop-Ear）的情谊，飞毛腿（Swift One）的温存诱惑，红眼（Red-Eye）的淫欲与返祖，于你们又算得了什么？不过是一派语无伦次的尖啸罢了。同样，火族（Fire People）与树族（Tree People）的种种行状、族群叽叽喳喳的议事会，也不过是一派语无伦次的尖啸。因为你们不知道崖壁间清凉洞穴里的安宁，不知道一天将尽时饮水处的喧闹欢腾。你们从不曾感受过清晨的风咬啮树梢的滋味，嫩树皮的甘甜也从不曾在你们口中回甘。
 
 ===Original===
 It would be better, I dare say, for you to make your approach, as I made mine, through my childhood. As a boy I was very like other boys—in my waking hours. It was in my sleep that I was different. From my earliest recollection my sleep was a period of terror. Rarely were my dreams tinctured with happiness. As a rule, they were stuffed with fear—and with a fear so strange and alien that it had no ponderable quality. No fear that I experienced in my waking life resembled the fear that possessed me in my sleep. It was of a quality and kind that transcended all my experiences.
@@ -146,7 +146,7 @@ And now we come to disassociation of personality. We never have this sense of fa
 
 这样一次勉强躲过的可怕坠落，会造成震荡。这种震荡会在脑细胞中产生分子变化。这些分子变化传给后代的脑细胞，简言之，就成了种族记忆。因此，当你我在睡梦中、在迷糊入睡之际从空中坠落，在即将触地的一霎惊醒到令人作呕的神志时，我们不过是想起了发生在我们树栖祖先身上的事——它已经通过脑部的变化，铭刻进了种族的遗传之中。
 
-这没有什么可怪的，正如本能没有什么可怪的一样。本能不过是一种铭刻在我们遗传质料里的习惯，仅此而已。顺便可以留意：在这个你我以及我们大家如此熟悉的坠落梦里，我们从不曾撞到地面。撞到地面便是毁灭。我们那些树栖祖先中撞到地面的，当场就死了。诚然，他们坠地的震荡也传给了脑细胞，但他们立刻就死了，来不及留下后代。你我是那些不曾撞到地面者的后代；这就是为什么你我 在梦里从不撞到地面。
+这没有什么可怪的，正如本能没有什么可怪的一样。本能不过是一种铭刻在我们遗传质料里的习惯，仅此而已。顺便可以留意：在这个你我以及我们大家如此熟悉的坠落梦里，我们从不曾撞到地面。撞到地面便是毁灭。我们那些树栖祖先中撞到地面的，当场就死了。诚然，他们坠地的震荡也传给了脑细胞，但他们立刻就死了，来不及留下后代。你我是那些不曾撞到地面者的后代；这就是为什么你我在梦里从不撞到地面。
 
 现在说人格分离。我们彻底清醒时从没有这种坠落感。我们的清醒人格没有这种经验。那么——这里的论证无可抗拒——睡着时坠落的，必是另一个独立的人格，一个经历过这种坠落的人格——简言之，它拥有往昔种族经验的记忆，正如我们的清醒人格拥有我们清醒经验的记忆一样。
 
@@ -278,7 +278,7 @@ As I say, I leaped to meet her, and on the instant she leaped straight up into t
 ===Chinese===
 这时我尖叫起来……或者说是尖啸——我形容不出，那是一声尖锐可怕的喊叫。而在事情的这一步，这似乎也正是我该做的事。不远处传来一声回应。我的叫声似乎一时让野猪发了懵，就在它迟疑不定、倒换重心的时候，一个身影猛然出现在我们面前。
 
-她像一只大猩猩，我的母亲，或者像一只黑猩猩，然而在鲜明而确定的方面又全然不同。她比它们更粗壮，毛更少。胳膊不那么长，腿更结实。她不穿衣服——只有天生的毛发。而且我可以告诉你，她一激动起来就是个凶悍的泼妇。
+她像一只大红毛猩猩，我的母亲，或者像一只黑猩猩，然而在鲜明而确定的方面又全然不同。她比它们更粗壮，毛更少。胳膊不那么长，腿更结实。她不穿衣服——只有天生的毛发。而且我可以告诉你，她一激动起来就是个凶悍的泼妇。
 
 她也真像个凶悍的泼妇似的扑上了场。她咬着牙，做出狰狞的鬼脸，咆哮着，发出尖锐而连绵的叫声，听着像「卡-啊！卡-啊！」她的出现如此突然而威猛，野猪不由自主地缩成一团摆出守势、鬃毛倒竖，因为她朝它斜冲过去。接着她又朝我斜冲过来。她完全镇住了它。我知道在她争来的这一瞬之间该做什么。我跃起来迎她，搂住她的腰，手和脚一齐抓牢——对，用我的脚抓；我用脚抓握能像用手一样利索。在她的皮肤和肌肉随着用力而动的时候，我能从紧绷的抓握里感到毛发的拉扯。
 
@@ -364,7 +364,7 @@ I have no memory of my father than the one I have given. Never, in the years tha
 
 再有，我可以对种种事件运用逻辑。比如，母亲和我被野猪逼上树、逃跑、坠落，这些事发生在我结识垂耳之前——垂耳后来成了我少年时代形影不离的伙伴。而同样可以断定的是，在这两个时期之间，我必定已经离开了母亲。
 
-关于父亲，除了讲过的那次，我再没有别的记忆。往后的年月里，他再也没有出现过。凭我对那个时代的了解，唯一可能的解释是：野猪事件后不久，他就死了。那必定是早夭，这一点没有讨论的余地。他正当盛年，只有突如其来的横死才能带走他。但他究竟是怎么没的——是淹死在河里，还是被蛇吞了，还是进了老虎老剑齿虎（Saber-Tooth）的胃里，我就无从知道了。
+关于父亲，除了讲过的那次，我再没有别的记忆。往后的年月里，他再也没有出现过。凭我对那个时代的了解，唯一可能的解释是：野猪事件后不久，他就死了。那必定是早夭，这一点没有讨论的余地。他正当盛年，只有突如其来的横死才能带走他。但他究竟是怎么没的——是淹死在河里，还是被蛇吞了，还是进了老剑齿虎（Saber-Tooth）这头猛虎的胃里，我就无从知道了。
 
 ===Original===
 For know that I remember only the things I saw myself, with my own eyes, in those prehistoric days. If my mother knew my father’s end, she never told me. For that matter I doubt if she had a vocabulary adequate to convey such information. Perhaps, all told, the Folk in that day had a vocabulary of thirty or forty sounds.
@@ -418,7 +418,7 @@ But the Chatterer. He made home-life a burden for both my mother and me—and by
 ===Chinese===
 母亲是个守旧派。她始终守着她的树。不错，族群中更进步的成员住在河上方的洞穴里。可母亲多疑而不求进取。树对她来说就够好的了。当然，我们有一棵惯常栖息的树，虽然夜幕降临时逮着我们停在哪儿，我们往往也就宿在别的树上。一个顺手的树杈上架着个用细枝、树枝和藤蔓搭成的粗陋台子。它比什么都更像一个大鸟窝，只是编得比任何鸟窝都粗糙一千倍。但它有一样我从未在任何鸟窝上见过的东西：一个顶。
 
-哦，不是现代人造的那种顶！也不是今天最低等的土人所造的那种。它比我们所知的人类——我们所知的人类——最笨拙的手艺还要笨拙无数倍。它是随随便便、乱七八糟拼起来的。我们栖息的那个树杈上方堆着枯枝和柴草。四五个相邻的树杈上架着我姑且称为各根檩条的东西。那不过是些直径一英寸左右的粗棍。柴草和树枝就架在上面，几乎是漫无目标地扔上去的。没有一点苫顶的尝试。而且我得承认，一场大雨里，那个顶漏得凄凄惨惨。
+哦，不是现代人造的那种顶！也不是今天最低等的土人所造的那种。它比人类——我们所知的人类——最笨拙的手艺还要笨拙无数倍。它是随随便便、乱七八糟拼起来的。我们栖息的那个树杈上方堆着枯枝和柴草。四五个相邻的树杈上架着我姑且称为各根檩条的东西。那不过是些直径一英寸左右的粗棍。柴草和树枝就架在上面，几乎是漫无目标地扔上去的。没有一点苫顶的尝试。而且我得承认，一场大雨里，那个顶漏得凄凄惨惨。
 
 可是喋喋。他让母亲和我的共同生活成了负担——我说的共同生活，不是指树上那个漏雨的窝，而是我们三个凑成的群体生活。他迫害我时歹毒至极。这是他唯一能坚持五分钟以上的目标。而且，随着时间过去，母亲保卫我的热心也淡了。我想，都怪喋喋吵个不停，我在她眼里多半成了个累赘。总之，局面恶化得飞快，用不了多久我就要自己主动离家出走了。可是连这一独立行动的满足也没轮到我享受。还没等我打算走，我就被扔了出去。这话我是照字面说的。
 
@@ -568,7 +568,7 @@ He closed with me, and we went at it for all the world like a couple of small bo
 Lop-Ear was a year older than I, but I was several times angrier than he, and in the end he took to his heels. I chased him across the open and down a runway to the river. But he was better acquainted with the locality and ran along the edge of the water and up another runway. He cut diagonally across the open space and dashed into a wide-mouthed cave.
 
 ===Chinese===
-可她们很快撇下我不管了，换上一打好奇又促狭的小家伙。他们围成圈指着我，做鬼脸，又是捅又是掐。我先是害怕，忍了一阵，后来火气占了上风，我扑上去，连牙带爪地逮住了他们中间最放肆的一个——不是别人，正是垂耳。我这样叫他，是因为他的耳朵只能竖起一只。另一只总是软塌塌地耷着，一动不动。某次意外伤了的肌肉，废了那只耳朵。
+可她们很快撇下我不管了，换上一打好奇又促狭的小家伙。他们围成圈指着我，做鬼脸，又是捅又是掐。我先是害怕，忍了一阵，后来火气占了上风，我扑上去，连牙带爪地逮住了他们中间最放肆的一个——不是别人，正是垂耳。我这样叫他，是因为他的耳朵只能竖起一只。另一只总是软塌塌地耷着，一动不动。某次意外伤了肌肉，废了那只耳朵。
 
 他同我扭作一团，我们打起来活脱脱像一对斗架的小男孩。我们又抓又咬，扯头发，搂抱摔跤，把彼此掀翻在地。我记得我成功地在背上压住了他——那招式，多年后我在大学里才学得名字，叫「半纳尔逊」。这一把让我占了绝对上风。可我没痛快多久。他拧起一条腿，用那只脚（或者说后手）朝我的肚子发起了凶猛的进攻，简直要开我的膛。我只好松手自救，然后我们又打作一团。
 
@@ -600,7 +600,7 @@ He took me up the open space, between the caves and the river, and into the fore
 
 我们现在是好朋友了。别的小家伙围上来欺负我时，他同我一起还击；我们凶得厉害，没多久就没人来惹我了。垂耳领我熟悉了村子。情况啊习俗啊，他讲不出什么——他没有那份词汇；可看他怎么做，我学了不少，他还领我看这看那。
 
-他领我沿空地往上走，在洞穴和河之间，一直走到那头的森林里。林间一块草地上，我们吃了一顿粗筋多渣的胡萝卜。随后我们在河边痛痛快快喝了水，顺着坡道往洞穴走上去。
+他领我沿空地往上走，在洞穴和河之间，一直走到那头的森林里。林间一块草地上，我们吃了一顿粗筋胡萝卜。随后我们在河边痛痛快快喝了水，顺着坡道往洞穴走上去。
 
 ===Original===
 It was in the runway that we came upon Red-Eye again. The first I knew, Lop-Ear had shrunk away to one side and was crouching low against the bank. Naturally and involuntarily, I imitated him. Then it was that I looked to see the cause of his fear. It was Red-Eye, swaggering down the centre of the runway and scowling fiercely with his inflamed eyes. I noticed that all the youngsters shrank away from him as we had done, while the grownups regarded him with wary eyes when he drew near, and stepped aside to give him the centre of the path.
@@ -608,7 +608,7 @@ It was in the runway that we came upon Red-Eye again. The first I knew, Lop-Ear 
 As twilight came on, the open space was deserted. The Folk were seeking the safety of the caves. Lop-Ear led the way to bed. High up the bluff we climbed, higher than all the other caves, to a tiny crevice that could not be seen from the ground. Into this Lop-Ear squeezed. I followed with difficulty, so narrow was the entrance, and found myself in a small rock-chamber. It was very low—not more than a couple of feet in height, and possibly three feet by four in width and length. Here, cuddled together in each other’s arms, we slept out the night.
 
 ===Chinese===
-就在坡道上，我们又撞见了红眼。我先是看见垂耳缩到一边，贴着沟坡低低伏下。我不由自主也照做了。然后我才看向他害怕的缘故。是红眼，正大摇大摆顺着坡道正中走下来，红红的眼睛里满是凶光。我注意到，所有小的都像我们一样缩着他；大人们在他走近时也都拿警惕的眼睛看他，闪到一旁，把路的正中让给他。
+就在坡道上，我们又撞见了红眼。我先是看见垂耳缩到一边，贴着沟坡低低伏下。我不由自主也照做了。然后我才看向他害怕的缘故。是红眼，正大摇大摆顺着坡道正中走下来，红红的眼睛里满是凶光。我注意到，所有小的都像我们一样缩到一旁躲着他；大人们在他走近时也都拿警惕的眼睛看他，闪到一旁，把路的正中让给他。
 
 暮色四合，空地空了。族人纷纷躲进洞穴求安全。垂耳带路去睡觉。我们往崖顶上爬，爬得比所有别的洞都高，来到一条从地面根本看不见的小缝前。垂耳挤了进去。入口那么窄，我费了老大劲才跟上，发现自己置身一间小小的石室。它很矮——顶多两英尺高，宽长大约三英尺乘四英尺。我们就这样互相搂着，挤作一团，睡了一夜。
 
@@ -624,7 +624,7 @@ What happened inside there was no way of telling, but it is fair to conclude tha
 ===Chinese===
 胆子大些的小家伙们在阔口洞里进进出出地玩耍时，我很早就明白了：那些洞是没人住的。夜里谁也不睡在里面。只有窄缝口的洞才有人用，洞口越窄越好。这是怕那些掠食的野兽——那些日日夜夜压得我们喘不过气来的家伙。
 
-同垂耳睡了一夜之后的第一个早晨，我就领教了窄口洞的好处。天刚亮，老虎老剑齿虎就踱进了空地。有两个族人已经起来了。他们拔腿就逃。他们是被吓破了胆，还是因为它追得太紧、来不及爬上崖去钻石缝，我不知道；总之他们一头扎进了那个阔口洞——头一天下午垂耳和我在里面玩过的那个。
+同垂耳睡了一夜之后的第一个早晨，我就领教了窄口洞的好处。天刚亮，老剑齿虎这头猛虎就踱进了空地。有两个族人已经起来了。他们拔腿就逃。他们是被吓破了胆，还是因为它追得太紧、来不及爬上崖去钻石缝，我不知道；总之他们一头扎进了那个阔口洞——头一天下午垂耳和我在里面玩过的那个。
 
 里面发生了什么无从知道，不过公平地推断：那两个族人从连通的石缝滑进了另一个洞。那道缝剑齿虎钻不过去，它便顺原路出来了，一无所获，怒气冲冲。显然它一夜的捕猎落了空，指望拿我们当一顿饭。它瞥见那两个族人在另一个洞口，便朝他们扑去。他们当然又从过道窜回第一个洞。它出来时比先前更怒，一路咆哮。
 
@@ -652,7 +652,7 @@ He was beaten and he knew it. Recovering his dignity, he stalked out solemnly fr
 ===Chinese===
 我喊出一声鼓劲的呐喊，崖壁重新被尖叫的族群盖满，石头比先前落得更急。剑齿虎气得发狂。它一次又一次冲击崖壁。有一回它甚至攻到了第一批缝口跟前才跌回去，却还是钻不进来。它每往上冲一回，一阵阵恐惧的浪头便扫过我们。起初，这种时候我们大多数会冲进洞去；但总有几个留在外面用石头砸它，很快，我们全都留在外面，火力不断。
 
-从来没有哪么高明的生灵被这么彻底地挫败过。被这些细皮嫩肉的小小族人斗败，它的自尊伤得厉害。它站在地上仰视我们，咆哮着，甩着尾巴，朝落在近旁的石头又咬又扑。有一回我嗖地掷下一块石头，恰好那时它抬头看。石头不偏不倚砸在它鼻尖上，它整个儿腾空竖了起来，四脚离地，疼得加吃惊，又吼又叫。
+从来没有那么高明的生灵被这么彻底地挫败过。被这些细皮嫩肉的小小族人斗败，它的自尊伤得厉害。它站在地上仰视我们，咆哮着，甩着尾巴，朝落在近旁的石头又咬又扑。有一回我嗖地掷下一块石头，恰好那时它抬头看。石头不偏不倚砸在它鼻尖上，它整个儿腾空竖了起来，四脚离地，疼得加吃惊，又吼又叫。
 
 它认输了，它知道。它恢复了尊严，在石雨之下庄严地迈步而出。它走到空地中央，回头又馋又不甘地望着我们。它舍不得这顿饭，而我们不过是那么一堆肉——被逼进了死角，却够不着。它这副样子惹得我们大笑起来。我们全都放声嘲笑，笑得震天响。野兽是不喜欢被嘲弄的。被笑会激怒它们。我们的笑声就这样激怒了剑齿虎。它吼一声转身，又朝崖壁冲来。这正是我们要的。这场战斗已经变成了一场游戏，我们朝它扔石头扔得其乐无穷。
 
@@ -864,7 +864,7 @@ Progress was slow with us. We played through life, even the adults, much in the 
 
 有时老啃骨髓闹病，出不了洞。便由无毛人替他灌水。又过了些时候，无毛人把这差事交给了他儿子长唇（Long-Lip）。从那以后，哪怕啃骨髓病好了，长唇还继续为他送水。渐渐地，除非特殊情况，男人们索性一点水也不搬了，把这差事全丢给女人和大些的孩子。垂耳和我是独立的。我们只为自己带水，还常常嘲笑那些被从玩耍里叫去灌葫芦的小小运水工。
 
-我们的进步是缓慢的。我们一路玩过大人生，连成年人也玩得同孩子们没有两样，而且我们玩起来是别的任何动物都不曾玩过的。我们学到的那一丁点东西，通常都是在玩耍的当口学来的，靠的是我们的好奇和敏锐的兴致。说起来，我同族群住在一起的那些年里，族里唯一的大发明，就是葫芦的运用。起初我们只往葫芦里存水——学的是老啃骨髓。
+我们的进步是缓慢的。我们一路玩过一生，连成年人也玩得同孩子们没有两样，而且我们玩起来是别的任何动物都不曾玩过的。我们学到的那一丁点东西，通常都是在玩耍的当口学来的，靠的是我们的好奇和敏锐的兴致。说起来，我同族群住在一起的那些年里，族里唯一的大发明，就是葫芦的运用。起初我们只往葫芦里存水——学的是老啃骨髓。
 
 ===Original===
 But one day someone of the women—I do not know which one—filled a gourd with blackberries and carried it to her cave. In no time all the women were carrying berries and nuts and roots in the gourds. The idea, once started, had to go on. Another evolution of the carrying-receptacle was due to the women. Without doubt, some woman’s gourd was too small, or else she had forgotten her gourd; but be that as it may, she bent two great leaves together, pinning the seams with twigs, and carried home a bigger quantity of berries than could have been contained in the largest gourd.
@@ -892,7 +892,7 @@ But Lop-Ear and I strayed over to the hills one day. We would not have strayed h
 
 在我们洞穴以西很远的地方是一片大沼泽，南边则横着一道低矮的石山。那地方少有人去，原因有二：其一，那里没有我们吃的那类食物；其二，那些石山里尽是食肉野兽的巢穴。
 
-可是有一天，垂耳和我逛到了石山那边。要不是我们在逗弄一只老虎，我们也不会逛那么远。请别笑。那就是老虎老剑齿虎本尊。我们安全得很。清晨我们在林子里撞见了它，就从头顶枝条的安全里，冲它叽叽喳喳地倾泻我们的厌恶和憎恨。而且我们跟着它，从这枝到那枝、从这树到那树，一路在头顶上大吵大闹，警告全林的居民：老剑齿虎来了。
+可是有一天，垂耳和我逛到了石山那边。要不是我们在逗弄一只老虎，我们也不会逛那么远。请别笑。那就是老剑齿虎本尊。我们安全得很。清晨我们在林子里撞见了它，就从头顶枝条的安全里，冲它叽叽喳喳地倾泻我们的厌恶和憎恨。而且我们跟着它，从这枝到那枝、从这树到那树，一路在头顶上大吵大闹，警告全林的居民：老剑齿虎来了。
 
 ===Original===
 We spoiled his hunting for him, anyway. And we made him good and angry. He snarled at us and lashed his tail, and sometimes he paused and stared up at us quietly for a long time, as if debating in his mind some way by which he could get hold of us. But we only laughed and pelted him with twigs and the ends of branches.
@@ -932,7 +932,7 @@ We did not stare at each other longer than a moment. Keeping tight hold of our p
 ===Chinese===
 垂耳正同第二只小狗崽搏斗，冲我直皱眉，用各式各样的声响数落我是这样那样的蠢货、废物。这让我又臊又恼，激出了我的勇气。我一把抓住剩下那只的尾巴。它咬了我一口，随后我攥住了它的后颈。垂耳和我坐下来，把小狗崽们举起来端详，大笑。
 
-它们又咆哮又尖叫又哭。垂耳猛地一惊。他觉得听见了什么。我们恐惧地对视，明白了自己的处境有多险。天下最能把野兽激成狂怒恶魔的，就是动它们的崽子。而这两只吵翻了天的小狗崽，是野狗的崽。我们太熟悉野狗了：成群结队地跑，是食草动物的噩梦。我们看着它们尾随牛群和野牛群，拖倒牛犊、老弱的和病残的。我们自己也不止一次被它们追过。我见过族里的一个女人被它们追倒，恰恰在她够着树林庇护的那一刻被逮住。她要不是跑得力竭，本可以上树的。她试了，滑了一下，跌了回来。它们三下两除二就结果了她。
+它们又咆哮又尖叫又哭。垂耳猛地一惊。他觉得听见了什么。我们恐惧地对视，明白了自己的处境有多险。天下最能把野兽激成狂怒恶魔的，就是动它们的崽子。而这两只吵翻了天的小狗崽，是野狗的崽。我们太熟悉野狗了：成群结队地跑，是食草动物的噩梦。我们看着它们尾随牛群和野牛群，拖倒牛犊、老弱的和病残的。我们自己也不止一次被它们追过。我见过族里的一个女人被它们追倒，恰恰在她够着树林庇护的那一刻被逮住。她要不是跑得力竭，本可以上树的。她试了，滑了一下，跌了回来。它们转眼之间就结果了她。
 
 我们对望不过一瞬。我们紧紧攥着战利品，拔腿奔向树林。一上到一棵大树的安稳里，我们举起小狗崽又大笑起来。你瞧，不管出了什么事，这笑我们是非笑完不可的。
 
@@ -1102,7 +1102,7 @@ My mother recognized me, but she warned me away when I started to climb into the
 
 浆果吃了个饱，又添了两窝孵了一半的鹌鹑蛋当甜点，垂耳和我小心翼翼地逛进朝河去的树林。我的老家树就在那里——我被喋喋从那上面扔下来的那棵。它还住着人，家里添了丁。紧紧攀在母亲身上的是个小娃娃。另外还有个半大姑娘，从低枝上小心地打量我们。她分明是我妹妹——不如说是同母异父的妹妹。
 
-母亲认出了我，可我开始往树上爬时，她把我喝开了。垂耳远比我谨慎，掉头就撤，我怎么劝也劝不回来。不过傍晚时分，妹妹下到地面，在那棵树和旁边的树上，我们疯玩了整整一下午。然后麻烦来了。她是我妹妹，可这不妨碍她作践我：她把喋喋的刻毒全继承去了。她突然朝我翻脸，无端恼起来，抓我，扯我的头发，尖利的小牙深深咬进我的前臂。我火了。我没伤她，可那顿打无疑是她到那时为止挨过的最结实的一顿。
+母亲认出了我，可我开始往树上爬时，她把我喝开了。垂耳远比我谨慎，掉头就撤，我怎么劝也劝不回来。不过当天晚些时候，妹妹下到地面，在那棵树和旁边的树上，我们疯玩了整整一下午。然后麻烦来了。她是我妹妹，可这不妨碍她作践我：她把喋喋的刻毒全继承去了。她突然朝我翻脸，无端恼起来，抓我，扯我的头发，尖利的小牙深深咬进我的前臂。我火了。我没伤她，可那顿打无疑是她到那时为止挨过的最结实的一顿。
 
 ===Original===
 How she yelled and squalled. The Chatterer, who had been away all day and who was only then returning, heard the noise and rushed for the spot. My mother also rushed, but he got there first. Lop-Ear and I did not wait his coming. We were off and away, and the Chatterer gave us the chase of our lives through the trees.
@@ -1126,7 +1126,7 @@ Here and there between the trunks were water-cracks, and through them we could s
 The mouth of the slough became our favorite playground. Here we spent many hours each day, catching fish and playing on the logs, and here, one day, we learned our first lessons in navigation. The log on which Lop-Ear was lying got adrift. He was curled up on his side, asleep. A light fan of air slowly drifted the log away from the shore, and when I noticed his predicament the distance was already too great for him to leap.
 
 ===Chinese===
-不过我讲到故事前面去了。那是离开洞穴的第二天，早饭后我们正玩着，垂耳领着我在树间一阵追跑，一直跑到河边。我们来到一处，一条宽阔的泥水汊从蓝莓沼泽那边汇入河中。汊口很宽，汊子里几乎没水流。死水中央、紧挨汊口的地方，横七竖八堆着一大片树干。这些树干，有的经年累月被洪水冲刷、又在沙洲上搁浅晒过好多个夏天，已经干透，没了枝桠。它们高浮在水上，我们一压上去就上下颠簸或翻滚。
+不过我讲到故事前面去了。那是离开洞穴的第二天，早饭后我们正玩着，垂耳领着我在树间一阵追跑，一直跑到河边。我们来到一处，一条宽阔的汊口从蓝莓沼泽那边汇入河中。汊口很宽，里面几乎没水流。死水中央、紧挨汊口的地方，横七竖八堆着一大片树干。这些树干，有的经年累月被洪水冲刷、又在沙洲上搁浅晒过好多个夏天，已经干透，没了枝桠。它们高浮在水上，我们一压上去就上下颠簸或翻滚。
 
 树干之间到处是水缝，透过水缝能看见成群的小鱼，像米诺鱼似地窜来窜去。垂耳和我立刻当上了渔夫。我们平趴在木头上，一动不动，等小鱼游近，双手闪电般一捧。捉到的当场吃掉，活蹦乱跳、湿漉漉的。我们没觉出缺盐。
 
@@ -1154,7 +1154,7 @@ We were always trying new logs, and we learned that the smaller the log the fast
 It was not until we got over our first enthusiasm for navigation and had begun to return to our tree-shelter to sleep at night, that we found the Swift One. I saw her first, gathering young acorns from the branches of a large oak near our tree. She was very timid. At first, she kept very still; but when she saw that she was discovered she dropped to the ground and dashed wildly away. We caught occasional glimpses of her from day to day, and came to look for her when we travelled back and forth between our tree and the mouth of the slough.
 
 ===Chinese===
-可他学到了一样东西，比我强。下午迟些时候，他故意驾着木头离岸出去。再后来，他说动了我同他一起干，我也学会了划水的窍门。此后好几天，我们简直离不得那条汊子。我们沉迷在这新游戏里，几乎连吃都忘了。夜里我们索性宿在旁边一棵树上。我们连红眼的存在都忘了。
+可他学到了一样东西，比我强。下午迟些时候，他故意驾着木头离岸出去。再后来，他说动了我同他一起干，我也学会了划水的窍门。此后好几天，我们简直离不得那个汊口。我们沉迷在这新游戏里，几乎连吃都忘了。夜里我们索性宿在旁边一棵树上。我们连红眼的存在都忘了。
 
 我们不断试用新木头，并且发现：木头越小，跑得越快。我们还发现：木头越小，也越容易翻，越容易把我们扣进水里。关于小木头，我们还学到了第三样。有一天，我们各划各的木头并排走。然后在玩闹之中，纯属偶然，我们发现：两人各用一只手一只脚互相抓住对方的木头，两根木头就稳住了，不翻了。这样并排趴着，我们外侧的手脚都腾出来划水。我们最后的发现是：这个法子让我们能用更小的木头，从而得到更快的速度。我们的发现到此为止。我们发明了最原始的双体筏，而我们的脑子不够使，自己并不知道。拿坚韧的藤条或粗根把木头捆在一起——这念头从没进过我们的头。我们就满足于用手脚把两根木头拢在一起。
 
@@ -1182,7 +1182,7 @@ All of which is neither here nor there. The Swift One was radically different fr
 She was an orphan. We never saw her with anyone, and there was no telling how long she had lived alone in the world. She must have learned early in her helpless childhood that safety lay only in flight. She was very wise and very discreet. It became a sort of game with Lop-Ear and me to try to find where she lived. It was certain that she had a tree-shelter somewhere, and not very far away; but trail her as we would, we could never find it. She was willing enough to join with us at play in the daytime, but the secret of her abiding-place she guarded jealously.
 
 ===Chinese===
-隔着一千年、透过梦的媒介回望她，我常想：她也许同火族有亲缘。她的父亲，或者母亲，很可能出自那支更高的血统。这种事不常见，但确实有，我亲眼见过凭据——甚至有族人叛逃出去、同树族一起生活的。
+站在二十世纪、透过梦的媒介回望她，我常想：她也许同火族有亲缘。她的父亲，或者母亲，很可能出自那支更高的血统。这种事不常见，但确实有，我亲眼见过凭据——甚至有族人叛逃出去、同树族一起生活的。
 
 这些都是题外话。总之，飞毛腿同族群里的任何雌性都截然不同，我从第一眼就喜欢她。她的温和柔顺吸引着我。她从不粗野，从不打架。她总是跑开——她这名字的由来，正可在这里记下一笔。她爬树比垂耳和我都强。玩捉人时，我们从来抓不着她，除非碰巧；她却随时抓得着我们。她动作惊人的敏捷，判断距离的天才只有她的胆量堪与匹敌。在别的一切事情上她胆小至极，一到爬树或在树间飞荡，她就不知恐惧为何物；相比之下，垂耳和我简直笨重迟钝、胆小如鼠。
 
@@ -1216,7 +1216,7 @@ For Big-Tooth also had an other-self, and when he slept that other-self dreamed 
 
 我知道，这几乎超出了智力的把握；可我确实知道自己做过这件事。让我告诉你：大牙那些飞的和爬的梦，对他而言之鲜活，正如坠落梦之于你。
 
-因为大牙也有一个另一个人格，他睡着时，那另一个自我便梦回往昔——回到有翅膀的爬虫和巨龙厮杀突进的时代，再往前，回到小小的哺乳动物那种仓皇的、鼠类似的生活，还要远得多，回到太古海洋的岸泥。我不能、也不敢再多说。这一切太模糊、太复杂、太可怕。我只能约略暗示那些浩大骇人的远景——透过它们，我曾朦胧窥见生命的进程：不是从猿到人的向上，而是从虫到人的向上。
+因为大牙也有另一个自我，他睡着时，那另一个自我便梦回往昔——回到有翅膀的爬虫和巨龙厮杀突进的时代，再往前，回到小小的哺乳动物那种仓皇的、鼠类似的生活，还要远得多，回到太古海洋的岸泥。我不能、也不敢再多说。这一切太模糊、太复杂、太可怕。我只能约略暗示那些浩大骇人的远景——透过它们，我曾朦胧窥见生命的进程：不是从猿到人的向上，而是从虫到人的向上。
 
 ===Original===
 And now to return to my tale. I, Big-Tooth, knew not the Swift One as a creature of finer facial and bodily symmetry, with long-lashed eyes and a bridge to her nose and down-opening nostrils that made toward beauty. I knew her only as the mild-eyed young female who made soft sounds and did not fight. I liked to play with her, I knew not why, to seek food in her company, and to go bird-nesting with her. And I must confess she taught me things about tree-climbing. She was very wise, very strong, and no clinging skirts impeded her movements.
@@ -1256,9 +1256,9 @@ And then the river current caught us. So wildly were we paddling that Red-Eye wa
 ===Chinese===
 即便如此，我们也危险得很。嗖！一粒小卵石带着近乎子弹的力道呼啸而过。垂耳和我发疯似的划起来。嗖-嗖-砰！垂耳突然惨叫一声。卵石打在他两肩之间。接着我也挨了一下，叫出声来。救了我们的，是红眼弹药的耗尽。他奔回砾石滩去搬，垂耳和我赶紧划走。
 
-我们渐渐划出了射程，虽然红眼一趟趟搬弹药，卵石还不断在我们身边嗖嗖乱飞。汊子中央有一股微弱的水流，我们兴奋之中没注意到它正把我们漂进大河。我们划着，红眼沿岸紧跟着我们，能贴多贴近多贴。后来他发现了更大的石块。这种弹药加大了他的射程。一块足足五磅重的碎石砸在我旁边的木头上，力道之猛，震起二十来根火星似的尖刺，扎进我的腿。它若是砸中我，我就没命了。
+我们渐渐划出了射程，虽然红眼一趟趟搬弹药，卵石还不断在我们身边嗖嗖乱飞。汊口中央有一股微弱的水流，我们兴奋之中没注意到它正把我们漂进大河。我们划着，红眼沿岸紧跟着我们，能贴多近就贴多近。后来他发现了更大的石块。这种弹药加大了他的射程。一块足足五磅重的碎石砸在我旁边的木头上，力道之猛，震起二十来根火针似的木刺，扎进我的腿。它若是砸中我，我就没命了。
 
-然后河的水流逮住了我们。我们划得那样忘形，红眼反倒第一个看出不对，而我们得到的第一个警告，就是他那声得意的吼。主流撞上汊水的边缘，卷起一串回水和小漩涡。它们缠住我们笨拙的木头，头尾乱转，颠来倒去。我们不再划了，把全部力气用来把两根木头并排拢住。这期间红眼的轰击没停，石块落在我们四周，溅我们一身水，威胁着我们的命。同时他冲我们大呼小叫，得意得发狂。
+然后河的水流逮住了我们。我们划得那样忘形，红眼反倒第一个看出不对，而我们得到的第一个警告，就是他那声得意的吼。主流撞上汊口水流的边缘，卷起一串回水和小漩涡。它们缠住我们笨拙的木头，头尾乱转，颠来倒去。我们不再划了，把全部力气用来把两根木头并排拢住。这期间红眼的轰击没停，石块落在我们四周，溅我们一身水，威胁着我们的命。同时他冲我们大呼小叫，得意得发狂。
 
 ===Original===
 It happened that there was a sharp turn in the river at the point where the slough entered, and the whole main current of the river was deflected to the other bank. And toward that bank, which was the north bank, we drifted rapidly, at the same time going downstream. This quickly took us out of range of Red-Eye, and the last we saw of him was far out on a point of land, where he was jumping up and down and chanting a paean of victory.
@@ -1268,7 +1268,7 @@ Beyond holding the two logs together, Lop-Ear and I did nothing. We were resigne
 Our logs drifted slowly and at last grounded gently on the bank. Lop-Ear and I crept ashore. The logs drifted on out of the eddy and swept away down the stream. We looked at each other, but we did not laugh. We were in a strange land, and it did not enter our minds that we could return to our own land in the same manner that we had come.
 
 ===Chinese===
-碰巧汊子入河处河道有个急转弯，河的主流整个折向对岸。我们朝那岸——北岸——迅速漂去，同时顺流而下。这很快使我们出了红眼的射程，我们最后看见他，是远远伸出去的一处地岬上，他在那里蹦上跳下，唱着胜利的凯歌。
+碰巧汊口入河处河道有个急转弯，河的主流整个折向对岸。我们朝那岸——北岸——迅速漂去，同时顺流而下。这很快使我们出了红眼的射程，我们最后看见他，是远远伸出去的一处地岬上，他在那里蹦上跳下，唱着胜利的凯歌。
 
 除了拢住两根木头，垂耳和我什么也没做。我们听天由命了，一直认命到我们惊觉：我们正沿着北岸漂，离岸不到一百英尺。我们开始朝岸划。这里主流的力道折向南岸，结果我们一划，恰好在水流最急最窄处横穿了过去。不知不觉间，我们已经出了急流，进了一片安静的回水。
 
@@ -1336,7 +1336,7 @@ The mountains were bleak and inhospitable, and three times that afternoon we tri
 In the morning, what of our new-gained respect for the Tree People, we faced into the mountains. That we had no definite plan, or even idea, I am confident. We were merely driven on by the danger we had escaped. Of our wanderings through the mountains I have only misty memories. We were in that bleak region many days, and we suffered much, especially from fear, it was all so new and strange. Also, we suffered from the cold, and later from hunger.
 
 ===Chinese===
-就这样，我们被暴怒的树族在森林里追猎。到下午三点左右，山坡越升越高，树木越来越小。然后我们走出了山的多草的山腹。在这里我们跑得开了，树族也在这里放弃，回了他们的森林。
+就这样，我们被暴怒的树族在森林里追猎。到下午三点左右，山坡越升越高，树木越来越小。然后我们来到了长满青草的山腹。在这里我们跑得开了，树族也在这里放弃，回了他们的森林。
 
 群山荒凉而不友好，那天下午我们三次想退回树林。可树族都埋伏着，把我们赶了回去。那天夜里，垂耳和我睡在一棵矮树上，比灌木高不了多少。这里毫无安全可言，任何路过的猎兽都能轻易拿我们当点心。
 
@@ -1364,9 +1364,9 @@ We came out upon the river, but we did not know it for our river. We had been lo
 And yet Lop-Ear and I wanted greatly to return. We had experienced homesickness on our journey, the yearning for our own kind and land; and often had I had recollections of the Swift One, the young female who made soft sounds, whom it was good to be with, and who lived by herself nobody knew where. My recollections of her were accompanied by sensations of hunger, and these I felt when I was not hungry and when I had just eaten.
 
 ===Chinese===
-湖以西是绵延的草地，那里有成群的野牛和野牛群，也有许多群野狗；没有树，对我们不是个安全的地方。我们沿岸向北走了好几天。然后——什么缘故我不知道——我们突然离开溪流，转向东，再折向东南，穿过一片大森林。我们的旅程就不拿去烦你了。我只指出它，说明我们最终怎样到了火族的地界。
+湖以西是绵延的草地，那里有成群的野牛和野生牛群，也有许多群野狗；没有树，对我们不是个安全的地方。我们沿岸向北走了好几天。然后——什么缘故我不知道——我们突然离开溪流，转向东，再折向东南，穿过一片大森林。我们的旅程就不拿去烦你了。我只指出它，说明我们最终怎样到了火族的地界。
 
-我们来到那条河上，却认不出它是我们的河。我们迷失了太久，久到把迷失当成了常态。如今回望，我看得分明：我们的生命与命运，是怎样被最纯粹的偶然塑造的。我们不知道那是我们的河——无从知道；而我们若从未渡过它，多半永远回不了族群；那么我，这个现代人，这个千年之后才会降生的人，也就永远不会出生。
+我们来到那条河上，却认不出它是我们的河。我们迷失了太久，久到把迷失当成了常态。如今回望，我看得分明：我们的生命与命运，是怎样被最纯粹的偶然塑造的。我们不知道那是我们的河——无从知道；而我们若从未渡过它，多半永远回不了族群；那么我，这个现代人，这个一千个世纪之后才会降生的人，也就永远不会出生。
 
 然而垂耳和我很想回去。旅途上我们体验过乡愁，那对自己同类和土地的渴念；我也常常想起飞毛腿，那个发出柔和声音的年轻雌性——同她在一起很好，她独自住在没人知道的地方。对她的回忆总是伴着饥饿的感觉，而这感觉，不饿的时候有，刚吃完的时候也有。
 
@@ -1426,7 +1426,7 @@ For a much longer time Lop-Ear and I remained and watched. Now and again we coul
 In the morning, after having had our sleep, we crept back to the fire. It was still smouldering, and the Fire-men were gone. We made a circle through the forest to make sure, and then we ran to the fire. I wanted to see what it was like, and between thumb and finger I picked up a glowing coal. My cry of pain and fear, as I dropped it, stampeded Lop-Ear into the trees, and his flight frightened me after him.
 
 ===Chinese===
-有一回，一头狮子和一头母狮站在我们树下，毛乍着，眼睛眨着，朝外张望。狮子舔着嘴，急得不安，仿佛想冲上去吃一顿。可母狮更谨慎。是她发现了我们。这一对站着仰头看我们，不出声，鼻翼一抽一抽地嗅。然后他们低吼了一声，又望了一眼火，转身进了森林。
+有一回，一头狮子和一头母狮站在我们树下，毛乍着，眼睛眨着，朝外张望。狮子舔着嘴，急得不安，仿佛想冲上去吃一顿。可母狮更谨慎。是她发现了我们。这一对站着仰头看我们，不出声，鼻翼一抽一抽地嗅。然后它们低吼了一声，又望了一眼火，转身进了森林。
 
 垂耳和我又逗留了很久很久。我们不时听见灌木丛和下层林莽里沉重的身躯撞断枝条的声响，圈子对面黑暗里，看得见一双双在火光中发亮的眼睛。远处有狮子吼，更远处传来某只被袭击的动物的惨叫，在饮水处扑腾挣扎。还有，河那边传来犀牛们沉重的哼哼。
 
@@ -1440,7 +1440,7 @@ It was inevitable that we should imitate the Fire-men in replenishing the fire. 
 The dried grass and underbrush caught fire, but we did not notice it. Suddenly a great tree on the edge of the open space burst into flames.
 
 ===Chinese===
-下一次我们回来得谨慎多了，避开那些红炭。我们学起火人的样子来。我们蹲在火边，头伏在膝上，装作睡觉。然后我们模仿他们说话，用他们的腔调彼此交谈，叽里咕噜一大通。我记得见过那个干瘪的老猎人拿棍子拨火。我也拿棍子拨火，拨起大团大团的活炭和一股股白灰。这真是好玩极了，不一会儿我们俩就浑身裹满了白灰。
+下一次我们回来得谨慎多了，避开那些红炭。我们学起火人的样子来。我们蹲在火边，头伏在膝上，装作睡觉。然后我们模仿他们说话，用他们的腔调彼此交谈，叽里咕噜一大通。我记得见过那个干瘪瘦小的老猎人拿棍子拨火。我也拿棍子拨火，拨起大团大团的活炭和一股股白灰。这真是好玩极了，不一会儿我们俩就浑身裹满了白灰。
 
 接着，学火人添火是不可避免的。我们先试小木片。成功了。木头燃起来，噼啪作响，我们高兴得手舞足蹈、乱叫乱嚷。然后我们开始往里扔大些的木头。越添越多，直到烧起一大堆旺火。我们兴奋地跑来跑去，从森林里拖来枯枝。火焰越蹿越高，烟柱高过了树顶。噼啪声、爆裂声、吼啸声震天动地。这是我们双手干过的最宏伟的工程，我们为它骄傲。我们也是火人了，我们想——在烈焰中跳舞的两个白色小矮妖。
 
@@ -1476,7 +1476,7 @@ This time the idea occurred simultaneously to us. We were trying to escape out o
 
 垂耳和我没多留。看见几个半大孩子正在射弓箭，我们便溜回较密的林子，朝河边走去。就在那里我们发现了一只双体筏——一只真正的双体筏，显然是哪个火人做的。两根木头又小又直，用韧根和木横档捆在一起。
 
-这回主意同时来到我们俩脑子里。我们要逃出火族的地界，还有什么法子比踩着这木头过河更好？我们爬上去，撑离了岸。突然有什么攥住了筏子，猛地把它往下游甩去，撞在岸上。这急停差点把我们俩甩进水里。筏子原是用一根拧成的根绳拴在树上的。这一回，我们先解开再撑的。
+这回主意同时来到我们俩脑子里。我们要逃出火族的地界，还有什么法子比踩着这木头过河更好？我们爬上去，撑离了岸。突然有什么攥住了双体筏，猛地把它往下游甩去，撞在岸上。这急停差点把我们俩甩进水里。双体筏原是用一根拧成的根绳拴在树上的。这一回，我们先解开再撑的。
 
 ===Original===
 By the time we had paddled well out into the current, we had drifted so far downstream that we were in full view of the Fire People’s abiding-place. So occupied were we with our paddling, our eyes fixed upon the other bank, that we knew nothing until aroused by a yell from the shore. We looked around. There were the Fire People, many of them, looking at us and pointing at us, and more were crawling out of the caves. We sat up to watch, and forgot all about paddling. There was a great hullabaloo on the shore. Some of the Fire-men discharged their bows at us, and a few of the arrows fell near us, but the range was too great.
@@ -1494,11 +1494,11 @@ We landed, and of course we neglected to tie up the catamaran, which floated off
 
 这对垂耳和我是个大日子。东边，我们点起的那场大火正用烟遮满半个天。而我们呢，安然无恙地坐在大河中央，环着火族的老巢。我们一路冲过，冲他们大笑，先向南，再从东南到东，甚至到东北，然后又折回东、东南、南，再绕到西——河道在这儿几乎给自己打了个结，画出一道大大的双曲线。
 
-我们向西游去，火族远远抛在后面，一幕熟悉的景象闪进眼里。
+我们向西漂去，火族远远抛在后面，一幕熟悉的景象闪进眼里。
 
 是那个大饮水处——我们从前有一两回游荡到那里，看野兽下来喝水时的盛况。我们知道，那过去是胡萝卜地，再过去就是洞穴和族人的居所。我们开始朝那飞快滑过的岸划去，不知不觉已到了族人使用的那些饮水处跟前。女人和孩子们正在那里，好些运水的人，正灌着他们的葫芦。一看见我们，他们发疯似的冲上坡道逃了，身后丢下一路葫芦。
 
-我们上了岸，当然忘了拴筏子，它顺流漂走了。我们高度警觉地沿一条坡道往上爬。族人全都躲进了洞，不过这里那里看得见探出来打量我们的脸。没有红眼的影子。我们又到家了。当夜我们就睡回崖上高处自己的小洞里——虽然得先赶走两个占着洞的好斗的小家伙。
+我们上了岸，当然忘了拴双体筏，它顺流漂走了。我们高度警觉地沿一条坡道往上爬。族人全都躲进了洞，不过这里那里看得见探出来打量我们的脸。没有红眼的影子。我们又到家了。当夜我们就睡回崖上高处自己的小洞里——虽然得先赶走两个占着洞的好斗的小家伙。
 
 ## XIV / 十四
 
@@ -1524,7 +1524,7 @@ Once he nearly got me. It was early in the morning, and the Folk were not yet up
 He kept me there half a day before he gave up. After that, when Lop-Ear and I were reasonably sure of gaining the double-cave, we did not retreat up the cliff to our own cave when Red-Eye came upon the scene. All we did was to keep an eye on him and see that he did not cut across our line of retreat.
 
 ===Chinese===
-虽说红眼若当着众人的面把垂耳和我撕成碎片，别的族人也不会来救，但他们到底是同情我们的。也许那不是同情，只是他们表达对红眼的憎恨的方式；无论如何，他一靠近，他们总向我们报警。在森林里、在饮水处、在洞前空地上，他们警觉得很快。这样，在同返祖的红眼的世仇里，我们就有了许多双眼睛的优势。
+虽说红眼若当着众人的面把垂耳和我撕成碎片，别的族人也不会来救，但他们到底是同情我们的。也许那不是同情，只是他们表达对红眼的憎恨的方式；无论如何，他一靠近，他们总向我们报警。在森林里、在饮水处、在洞前空地上，他们警觉得很快。这样，在同红眼——那个返祖者——的世仇里，我们就有了许多双眼睛的优势。
 
 有一回他差点得手。那是一清早，族人还没起床。突袭是全面的。我上崖回洞的路被切断了。不等我明白过来，我已冲进了那个双洞——多年前垂耳头一回甩掉我的地方，也是老剑齿虎追那两个族人时碰得头破血流的地方。等我穿过两洞之间的通道，却发现红眼没有跟进来。下一刻他从外面冲进了洞。我又从通道滑回去，他冲出去、绕一圈、再朝我冲进来。我不过是把穿通道的把戏又演了一遍。
 
@@ -1566,7 +1566,7 @@ There was nothing long-continued about these rhythms that we struck. A rhythm wa
 In the intervals of pandemonium, each chattered, cut up, hooted, screeched, and danced, himself sufficient unto himself, filled with his own ideas and volitions to the exclusion of all others, a veritable centre of the universe, divorced for the time being from any unanimity with the other universe-centres leaping and yelling around him. Then would come the rhythm—a clapping of hands; the beating of a stick upon a log; the example of one that leaped with repetitions; or the chanting of one that uttered, explosively and regularly, with inflection that rose and fell, “A-bang, a-bang! A-bang, a-bang!” One after another of the self-centred Folk would yield to it, and soon all would be dancing or chanting in chorus. “Ha-ah, ha-ah, ha-ah-ha!” was one of our favorite choruses, and another was, “Eh-wah, eh-wah, eh-wah-hah!”
 
 ===Chinese===
-这些嘻嘻会极好地说明了族人的没头没尾和没定性。我们本是因共同的愤怒和合作的冲动聚到一起，却被一个粗陋节奏的确立领进了忘却。我们爱群居、爱扎堆，这些又唱又笑的聚会满足了我们。在某种意义上，嘻嘻会是原始人议事会的雏形，也是后世人大国民议会和国际大会的雏形。但我们年轻世界的族人缺少言语，每当我们这样聚拢，便掀起一片巴别塔式的喧声，喧声之中升起节奏的一致——它自身之内，已含着日后艺术的要素。那是正在诞生的艺术。
+这些嘻嘻会极好地说明了族人的没头没尾和没定性。我们本是因共同的愤怒和合作的冲动聚到一起，却被一个粗陋节奏的确立领进了忘却。我们爱群居、爱扎堆，这些又唱又笑的聚会满足了我们。在某种意义上，嘻嘻会是原始人议事会的雏形，也是后世人类大型国民议会和国际大会的雏形。但我们年轻世界的族人缺少言语，每当我们这样聚拢，便掀起一片巴别塔式的喧声，喧声之中升起节奏的一致——它自身之内，已含着日后艺术的要素。那是正在诞生的艺术。
 
 我们敲出的这些节奏没有长性。一个节奏很快就丢了，大乱接着统治，直到我们找回旧节奏或敲出新节奏。有时六七个节奏同时开敲，每个节奏后面都有一群人拼命想把别的节奏压下去。
 
@@ -1580,7 +1580,7 @@ We were afraid only of the dark. We had no germs of religion, no conceptions of 
 Possibly it was out of this fear of the real denizens of the dark that the fear of the unreal denizens was later to develop and to culminate in a whole and mighty unseen world. As imagination grew it is likely that the fear of death increased until the Folk that were to come projected this fear into the dark and peopled it with spirits. I think the Fire People had already begun to be afraid of the dark in this fashion; but the reasons we Folk had for breaking up our hee-hee councils and fleeing to our holes were old Saber-Tooth, the lions and the jackals, the wild dogs and the wolves, and all the hungry, meat-eating breeds.
 
 ===Chinese===
-就这样，我们疯狂地又蹦又晃、东倒西歪，在太古世界晦暗的暮色里又唱又跳，引人忘却，求得分群一致，把自己撩拨进一场感官的迷狂。就这样，我们对红眼的怒火被艺术抚平了，我们喊着嘻嘻会狂野的合唱，直到黑夜用它恐怖提醒我们，我们才悄悄爬回岩里的洞，彼此轻声呼唤着，星星出来，黑暗落定。
+就这样，我们疯狂地又蹦又晃、东倒西歪，在太古世界晦暗的暮色里又唱又跳，引人忘却，求得群体一致，把自己撩拨进一场感官的迷狂。就这样，我们对红眼的怒火被艺术抚平了，我们喊着嘻嘻会狂野的合唱，直到黑夜用它的恐怖提醒我们，我们才悄悄爬回岩里的洞，彼此轻声呼唤着，星星出来，黑暗落定。
 
 我们只怕黑。我们没有宗教的胚芽，没有看不见的世界的观念。我们只知道真实的世界，我们怕的东西也都是真实的东西：具体的危险，食肉的、有血有肉的野兽。正是它们让我们怕黑，因为黑夜是猎兽的时辰。一到那时它们便出巢，从潜藏无形的黑暗里朝人扑来。
 
@@ -1610,9 +1610,9 @@ At last his teeth opened and released my torn flesh. I carried his body up the c
 Lop-Ear’s marriage was not a happy one, and the consolation about it is that it did not last very long. Neither he nor I was happy during that period. I was lonely. I suffered the inconvenience of being cast out of my safe little cave, and somehow I did not make it up with any other of the young males. I suppose my long-continued chumming with Lop-Ear had become a habit.
 
 ===Chinese===
-直到脱了险，我才顾得上大腿上那团活生生的苦痛。于是，在崖壁上方十来尺的高处——底下那群狗正扑上来、扒着壁、又跌回去，咔咔地咬着空——我掐住那只狗的喉咙，慢慢地勒死了它。这事我干了很久。它用后爪撕扯我的头发和皮肉，又不住拿全身的重量又拽又坠，想把我从壁上拖下去。
+直到脱了险，我才顾得上大腿上那团活生生的苦痛。于是，在崖壁上方十几英尺的高处——底下那群狗正扑上来、扒着壁、又跌回去，咔咔地咬着空——我掐住那只狗的喉咙，慢慢地勒死了它。这事我干了很久。它用后爪撕扯我的头发和皮肉，又不住拿全身的重量又拽又坠，想把我从壁上拖下去。
 
-最后它的牙终于松开，放了我的血肉。我提着它的尸首爬上崖去，在我老家洞口蹲守了一夜——洞里住着垂耳和我妹妹。不过在那之前，我得先受一顿被吵醒的族群的臭骂，谁叫我是这场骚动的祸根。我也报了我的仇。下面狗群的喧闹一平息下去，我就丢一块石头，把它重新挑起来。于是四面八方，被惹恼的族人又把我骂了一遍。第二天早上，我把狗分给垂耳和他媳妇，一连好几天，我们三个既算不得吃素的，也算不得吃果子的。
+最后它的牙终于松开，放了我的血肉。我提着它的尸首爬上崖去，在我原来的洞口蹲守了一夜——洞里住着垂耳和我妹妹。不过在那之前，我得先受一顿被吵醒的族群的臭骂，谁叫我是这场骚动的祸根。我也报了我的仇。下面狗群的喧闹一平息下去，我就丢一块石头，把它重新挑起来。于是四面八方，被惹恼的族人又把我骂了一遍。第二天早上，我把狗分给垂耳和他媳妇，一连好几天，我们三个既算不得吃素的，也算不得吃果子的。
 
 垂耳这桩婚事并不美满，可安慰的是它没拖多久。那段日子里，他和我都不快活。我孤单。我被赶出自己安稳的小洞，吃了不方便的亏，而又不知怎么的，没能同别的年轻雄性搭上伙。我想，同垂耳长久以来的伙伴情分，已经成了习惯。
 
@@ -1652,11 +1652,11 @@ We went on through the trees toward the caves﻿—an excited and disorderly mob
 And so it was that Lop-Ear became a bachelor once more. That night I slept with him in the old cave, and our old life of chumming began again. The loss of his mate seemed to cause him no grief. At least he showed no signs of it, nor of need for her. It was the wound in his leg that seemed to bother him, and it was all of a week before he got back again to his old spryness.
 
 ===Chinese===
-我回头看。老啃骨髓被撇下远远落在后面，正默不作声地趔趄前行，跑他同死亡的那场悬殊的赛跑。他几次险些跌倒，有一次真跌倒了；可再没有箭飞来。他虚弱地爬起来。年岁沉沉地压着他，但他不想死。三个火人正从林中埋伏处跑上前，要逮他本是轻而易举，可他们没去试。也许他太老、筋肉太韧。但无毛人和我妹妹他们是要的，因为我从树上回头望去，看见火人们正用石头砸他们的头。火人里有一个，是那个瘸腿的干瘪老猎人。
+我回头看。老啃骨髓被撇下远远落在后面，正默不作声地趔趄前行，跑他同死亡的那场悬殊的赛跑。他几次险些跌倒，有一次真跌倒了；可再没有箭飞来。他虚弱地爬起来。年岁沉沉地压着他，但他不想死。三个火人正从林中埋伏处跑上前，要逮他本是轻而易举，可他们没去试。也许他太老、筋肉太韧。但无毛人和我妹妹他们是要的，因为我从树上回头望去，看见火人们正用石头砸他们的头。火人里有一个，是那个瘸腿的干瘪瘦小的老猎人。
 
 我们穿过树林朝洞穴走去——一群激动而失序的乌合之众，把林中各样小兽都赶在它前头、赶回各自的洞，惹得蓝松鸦放肆地尖声大叫。眼下没有迫在眉睫的危险了，长唇便停下来等他祖父啃骨髓；一老一少中间隔着整整一代人，这一老一少殿在我们的队尾。
 
-就这样，垂耳重新做了光棍。那天夜里我和他睡在老家那个洞里，我们搭伙过日子的老生活又开始了。失掉伴侣似乎没有叫他悲伤。至少他没露出悲伤的样子，也没露出需要她的样子。倒是他腿上的伤像是在折磨他，过了整整一个星期，他才恢复从前的轻快劲儿。
+就这样，垂耳重新做了光棍。那天夜里我和他睡在原来那个洞里，我们搭伙过日子的老生活又开始了。失掉伴侣似乎没有叫他悲伤。至少他没露出悲伤的样子，也没露出需要她的样子。倒是他腿上的伤像是在折磨他，过了整整一个星期，他才恢复从前的轻快劲儿。
 
 ===Original===
 Marrow-Bone was the only old member in the horde. Sometimes, on looking back upon him, when the vision of him is most clear, I note a striking resemblance between him and the father of my father’s gardener. The gardener’s father was very old, very wrinkled and withered; and for all the world, when he peered through his tiny, bleary eyes and mumbled with his toothless gums, he looked and acted like old Marrow-Bone. This resemblance, as a child, used to frighten me. I always ran when I saw the old man tottering along on his two canes. Old Marrow-Bone even had a bit of sparse and straggly white beard that seemed identical with the whiskers of the old man.
@@ -1684,9 +1684,9 @@ We Folk came to be very circumspect when we were in the forest. We were more ale
 One morning, before the Folk had dispersed to the forest, there was a panic among the water-carriers and those who had gone down to the river to drink. The whole horde fled to the caves. It was our habit, at such times, to flee first and investigate afterward. We waited in the mouths of our caves and watched. After some time a Fire-man stepped cautiously into the open space. It was the little wizened old hunter. He stood for a long time and watched us, looking our caves and the cliff-wall up and down. He descended one of the runways to a drinking-place, returning a few minutes later by another runway. Again he stood and watched us carefully, for a long time. Then he turned on his heel and limped into the forest, leaving us calling querulously and plaintively to one another from the cave-mouths.
 
 ===Chinese===
-火族这次进犯胡萝卜地，是末日的开端，虽然我们自己并不知道。随着时日推移，火族的猎人出现得越来越频繁。他们三三两两，悄悄地在林中潜行，他们飞驰的箭能抹平距离，能从最高的树梢上把猎物射落，自己却无须爬上树去。弓箭像是他们腾跃扑击的肌肉的一种巨大延伸，于是实际上，他们能在一百尺开外一跃而杀。这使他们比剑齿虎本人还要可怕得多。何况他们还极聪明。他们有言语，能使他们更有效地推理，此外他们还懂得合作。
+火族这次进犯胡萝卜地，是末日的开端，虽然我们自己并不知道。随着时日推移，火族的猎人出现得越来越频繁。他们三三两两，悄悄地在林中潜行，他们飞驰的箭能抹平距离，能从最高的树梢上把猎物射落，自己却无须爬上树去。弓箭像是他们腾跃扑击的肌肉的一种巨大延伸，于是实际上，他们能在一百英尺开外一跃而杀。这使他们比剑齿虎本人还要可怕得多。何况他们还极聪明。他们有言语，能使他们更有效地推理，此外他们还懂得合作。
 
-我们族人到了森林里，变得处处小心。我们更警觉、更留神、也更胆怯。树再也不是可以倚仗的保护了。我们再也不能蹲在枝头，朝地上那些吃肉的仇家放声嘲笑。火族是吃肉的，爪和牙有一百尺长，是行走于太古世界的猎兽中最可怕的一种。
+我们族人到了森林里，变得处处小心。我们更警觉、更留神、也更胆怯。树再也不是可以倚仗的保护了。我们再也不能蹲在枝头，朝地上那些吃肉的仇家放声嘲笑。火族是吃肉的，爪和牙有一百英尺长，是行走于太古世界的猎兽中最可怕的一种。
 
 一天早晨，族人还没散进森林，取水的和下河喝水的人里先起了一阵恐慌。整个族群逃向洞穴。每逢这种时候，我们的老规矩是先逃再说，事后再查。我们守在各自洞口张望。过了一阵，一个火人小心翼翼地踏进空地。正是那个干瘪瘦小的老猎人。他站了很久，观察我们，把我们的洞穴和崖壁上上下下打量了个遍。他顺着一条坡道下到饮水处，几分钟后又从另一条坡道转了回来。他又站着，久久地细细观察我们。然后他转身一瘸一拐地进了森林，留下我们在各自的洞口，彼此焦躁而哀怨地呼唤着。
 
@@ -1760,7 +1760,7 @@ The Swift One was sick at the time I received this injury. It must have been a t
 
 亏得她是飞毛腿，有那种在树间疾飞的惊人本领。为了不落进红眼的魔爪，她得拿出全部的机敏和胆量。我帮不上她。他是那么强大的一个怪物，本可以把我一条胳膊一条腿地撕下来。事实上，我的肩膀到死都带着伤，阴雨天就疼、就发僵——那就是他手笔的印记。
 
-我受这伤的时候，飞毛腿正病着。多半是染上了我们时常犯的疟疾；不管是什么吧，反正害得她迟钝沉重。她肌肉里惯有的那股弹劲没了，红眼在洞穴以南几里、靠近野狗巢穴的地方把她堵住时，她实在是一副不利奔逃的身子。换在平常，她本可以绕开他，在直道上甩掉他，钻进我们那个小口洞的庇护里。可她绕不开他。她太钝太慢。他一次又一次拦截她的去路，直到她放弃了绕行的打算，把全部气力都用在挣脱他的魔爪上。
+我受这伤的时候，飞毛腿正病着。多半是染上了我们时常犯的疟疾；不管是什么吧，反正害得她迟钝沉重。她肌肉里惯有的那股弹劲没了，红眼在洞穴以南几英里、靠近野狗巢穴的地方把她堵住时，她实在是一副不利奔逃的身子。换在平常，她本可以绕开他，在直道上甩掉他，钻进我们那个小口洞的庇护里。可她绕不开他。她太钝太慢。他一次又一次拦截她的去路，直到她放弃了绕行的打算，把全部气力都用在挣脱他的魔爪上。
 
 ===Original===
 Had she not been sick it would have been child’s play for her to elude him; but as it was, it required all her caution and cunning. It was to her advantage that she could travel on thinner branches than he, and make wider leaps. Also, she was an unerring judge of distance, and she had an instinct for knowing the strength of twigs, branches, and rotten limbs.
@@ -1784,9 +1784,9 @@ Still the chase went on, and still the Folk screeched, beat their chests, and gn
 But she righted herself in midair and descended feet first. Ordinarily, from such a height, the spring in her legs would have eased the shock of impact with the ground. But she was exhausted. She could not exercise this spring. Her legs gave under her, having only partly met the shock, and she crashed on over on her side. This, as it turned out, did not injure her, but it did knock the breath from her lungs. She lay helpless and struggling for air.
 
 ===Chinese===
-几个时辰过去了。已到傍晚。追逐还在继续。红眼铁了心要把飞毛腿拖垮。他不慌不忙地耗她。过了很久，她开始疲乏，撑不住那亡命的飞窜了。于是她开始远远地走上最细的枝梢，那里他跟不上去。这样她本可以喘口气，可红眼凶狡得很。跟不上去，他就摇树把她抖下来。他拿出全部的力气和重量，把枝子前后猛摇，直到把她甩脱，就像从鞭梢上甩掉一只苍蝇。头一回，她跌进下面较低的枝叶里，自救了。又有一回，那些枝叶虽没能让她免于落地的命运，却卸去了她坠落的势头。再有一回，他从枝上抖她抖得那么狠，她竟被甩过一道空当，直接抛进了另一棵树。她抓握自救的那副本领，真是了不起。只有被逼到绝路，她才去寻求细枝上那点一时的安全。可她累成那样，再没有别的法子躲他，便一次又一次被迫逃上细枝。
+几个钟头过去了。已到傍晚。追逐还在继续。红眼铁了心要把飞毛腿拖垮。他不慌不忙地耗她。过了很久，她开始疲乏，撑不住那亡命的飞窜了。于是她开始远远地走上最细的枝梢，那里他跟不上去。这样她本可以喘口气，可红眼凶狡得很。跟不上去，他就摇树把她抖下来。他拿出全部的力气和重量，把枝子前后猛摇，直到把她甩脱，就像从鞭梢上甩掉一只苍蝇。头一回，她跌进下面较低的枝叶里，自救了。又有一回，那些枝叶虽没能让她免于落地的命运，却卸去了她坠落的势头。再有一回，他从枝上抖她抖得那么狠，她竟被甩过一道空当，直接抛进了另一棵树。她抓握自救的那副本领，真是了不起。只有被逼到绝路，她才去寻求细枝上那点一时的安全。可她累成那样，再没有别的法子躲他，便一次又一次被迫逃上细枝。
 
-追逐还在继续，族人还在尖叫、捶胸、磨牙。然后终局来了。天差不多擦黑了。飞毛腿抖着、喘着、上气不接下气，可怜巴巴地攀在一根高处的细枝上。离地三十尺，中间空无一物。红眼在下面一截枝子上前前后后地悠。那枝子成了一具钟摆，随着他每一次坠身的猛悠，越荡越宽。然后，就在下荡将尽的当口，他猛地一个反悠。她的手抓被生生挣脱，她尖叫着，被朝地面抛了下去。
+追逐还在继续，族人还在尖叫、捶胸、磨牙。然后终局来了。天差不多擦黑了。飞毛腿抖着、喘着、上气不接下气，可怜巴巴地攀在一根高处的细枝上。离地三十英尺，中间空无一物。红眼在下面一截枝子上前前后后地悠。那枝子成了一具钟摆，随着他每一次坠身的猛悠，越荡越宽。然后，就在下荡将尽的当口，他猛地一个反悠。她的手抓被生生挣脱，她尖叫着，被朝地面抛了下去。
 
 但她在半空里稳住了身子，脚朝下落。换在平常，从这样的高度，她腿上的弹劲本可以化解触地的冲撞。可她已经力竭。她使不出这股弹劲了。她的双腿只卸掉了一半冲撞便弯了下去，她侧身重重摔翻在地。结果这一下倒没摔伤她，却把她肺里的气全磕了出去。她瘫在那里，动弹不得，拼命喘气。
 
@@ -1814,7 +1814,7 @@ And in such fashion were we saved. It was a mere accident﻿—the sheerest acci
 ===Chinese===
 就在那一刻，出事了。毫无预兆。一具庞大的身躯砸在我们绞作一团的四个人身上。我们被猛地砸散，滚了又滚，惊愕之间彼此撒了手。撞击的那一瞬，大脸发出可怕的惨叫。我不知道出了什么事，只在我朝一棵树跃去时，闻到了虎的腥气、瞥见一闪带条纹的毛皮。
 
-是老剑齿虎。被我们闹出的动静惊起了巢，他悄悄爬到近前，谁也没察觉。飞毛腿上了我旁边那棵树，我立刻过去同她会合。我用胳膊搂住她，把她紧紧抱在怀里，她低声呜咽啜泣。地面上传来咆哮声和骨头被咬碎的咯吱声。那是剑齿虎在拿大脸的残躯当他的晚餐。从更远处，红眼瞪着充血的眼圈和眼睛朝下张望。来了个比他更强大的怪物。飞毛腿和我转身悄悄穿树朝洞穴去了，族人则聚在头顶，朝他们这个宿敌倾泻着叫骂、细枝和枝杈。他甩着尾巴咆哮，只管吃。
+是老剑齿虎。被我们闹出的动静惊起了巢，它悄悄爬到近前，谁也没察觉。飞毛腿上了我旁边那棵树，我立刻过去同她会合。我用胳膊搂住她，把她紧紧抱在怀里，她低声呜咽啜泣。地面上传来咆哮声和骨头被咬碎的咯吱声。那是剑齿虎在拿大脸的残躯当它的晚餐。从更远处，红眼瞪着充血的眼圈和眼睛朝下张望。来了个比他更强大的怪物。飞毛腿和我转身悄悄穿树朝洞穴去了，族人则聚在头顶，朝他们这个宿敌倾泻着叫骂、细枝和枝杈。它甩着尾巴咆哮，只管吃。
 
 我们就这样得救了。那不过是个偶然——最纯粹不过的偶然。否则我必死在红眼的魔爪里，再不会有一道横跨整整一千个世纪的时间之桥，架到那些读报纸、坐电车的子孙那里——是的，架到那些把往昔种种写成叙述的子孙那里，而此刻写着的这一篇，正是其中之一。
 
@@ -1884,7 +1884,7 @@ We lived through a day of terror. Most of the survivors fled toward the blueberr
 It was like the end of the world to us. We fled to the trees as a last refuge, only to be surrounded and killed, family by family. We saw much of this during that day, and besides, I wanted to see. The Swift One and I never remained long in one tree, and so escaped being surrounded. But there seemed no place to go. The Fire-men were everywhere, bent on their task of extermination. Every way we turned we encountered them, and because of this we saw much of their handiwork.
 
 ===Chinese===
-这件事常惹我思量、揣测。她若真是他们的同类，那必是在她太小、还记不住事的年纪上同他们失散的，否则她不会不怕他们。另一方面，也很可能她虽是他们的同类，却从不曾同他们失散；她生在远离他们聚居地的野林子里，父亲也许是个离群的火人，母亲也许是我们这一族的、族人的一个。可谁说得准呢？这些事我参不透，飞毛腿知道的也不比我多。
+这件事常惹我思量、揣测。她若真是他们的同类，那必是在她太小、还记不住事的年纪上同他们失散的，否则她不会怕他们。另一方面，也很可能她虽是他们的同类，却从不曾同他们失散；她生在远离他们聚居地的野林子里，父亲也许是个离群的火人，母亲也许是我们这一族的、族人的一个。可谁说得准呢？这些事我参不透，飞毛腿知道的也不比我多。
 
 我们熬过了恐怖的一天。幸存者大多朝蓝莓沼泽方向逃，躲进那一带的森林。而火族的狩猎队一整天在林子里来回扫荡，找到我们就杀。那必是一桩蓄意执行的图谋。他们人丁涨出了自己地界的容纳，便决意来征服我们的地界。这征服可叹得很！我们同他们对阵毫无胜算。那是屠杀，不分老幼的屠杀，他们一个不留，老的小的都杀，要把我们从这片土地上斩尽除绝。
 
@@ -1980,7 +1980,7 @@ They went away in a few minutes, but the Swift One was badly scared. We were all
 ===Chinese===
 再说，吃食上的这场大变对我们也没有好处。蔬菜果子难得，我们成了吃鱼的。有淡菜、鲍鱼、蛤蜊、岩蚝，还有风暴天抛上滩来的大海蟹。我们还找到了几种能吃的海草。可这一改口把我们吃出了胃病，我们中间再没有谁胖起来过。个个精瘦，一副消化不良的面相。垂耳就折在采大鲍鱼上。退潮时一只鲍鱼夹住了他的手指，随后涨潮的水涌上来，把他淹死了。第二天我们找到了他的尸体，这对我们是个教训。从那以后，再没有谁被鲍鱼合拢的壳夹住过。
 
-飞毛腿和我好不容易拉扯大了一个孩子，一个男孩——至少我们把他带了好几年。可我十分确信，他那种要命的气候是万万熬不过去的。后来有一天，火族又出现了。他们是从河上下来的，坐的不是双体筏，而是一只粗糙的独木舟。舟上摇桨的有三个，其中一个就是那个干瘪瘦小的老猎人。他们上了我们的滩，他一瘸一拐地穿过沙地，查看了我们的洞穴。
+飞毛腿和我好不容易拉扯大了一个孩子，一个男孩——至少我们把他带了好几年。可我十分确信，在那般要命的气候里，他是万万熬不过去的。后来有一天，火族又出现了。他们是从河上下来的，坐的不是双体筏，而是一只粗糙的独木舟。舟上摇桨的有三个，其中一个就是那个干瘪瘦小的老猎人。他们上了我们的滩，他一瘸一拐地穿过沙地，查看了我们的洞穴。
 
 几分钟他们就走了，可飞毛腿吓坏了。我们都怕，但没有一个怕到她那个地步。那一夜她呜咽、啼哭，翻来覆去不能安生。第二天早上，她抱起孩子，用尖声的喊叫、比划和示范，拉起了我，开始了我们第二回长途奔逃。留下守在洞里的族人还有八个（族群剩下的全部人马）。他们没有指望。毫无疑问，就算火族不再回来，他们也撑不了多久。海边那地方气候恶劣。族人的身子骨，本就不是为海边的生活长的。
 

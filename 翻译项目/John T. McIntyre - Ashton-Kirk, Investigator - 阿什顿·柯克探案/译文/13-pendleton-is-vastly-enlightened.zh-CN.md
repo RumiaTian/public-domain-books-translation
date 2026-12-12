@@ -258,7 +258,7 @@ Pendleton bent over the result under the flare of the gas light; and as he looke
 
 “咦，”他喊道，“它们看着像速记员的简字符号。”
 
-“好！”阿什顿·柯克说。“我亲爱的伙计，它们恰恰就是。那里，用滴落的油脂歪歪扭扭涂下的，是一个以皮特曼速记法（Benn Pitman phonetic characters）的表音符号写成的三词句子。手法粗率，也许花了几分钟工夫；可写得颇为到家，而且是一手地道的德语。我给你写出来。”
+“好！”阿什顿·柯克说。“我亲爱的伙计，它们恰恰就是。那里，用滴落的油脂歪歪扭扭涂下的，是一个以贝恩·皮特曼（Benn Pitman）的表音符号写成的三词句子。手法粗率，也许花了几分钟工夫；可写得颇为到家，而且是一手地道的德语。我给你写出来。”
 
 ===Original===
 
@@ -274,11 +274,11 @@ Then he wrote on the pad in big, plain Roman letters:
 
 随后他用大而清晰的罗马字母在纸垫上写道：
 
-> **在
+> **Hinter（在）**
 
- 韦恩的
+**Wayne’s（韦恩的）**
 
- 画像背后**
+**Bildnisse（画像背后）**
 
 ===Original===
 

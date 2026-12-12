@@ -10,11 +10,12 @@ For the first day or two of his imprisonment he had raved like some wild beast e
 Alas! as Augustine said once, bitterly enough, of his own Manichaean teachers, Hypatia had taken away the living God, and given him instead the four Elements.﻿ ﻿… And in utter bewilderment and hopeless terror he implored the pity of every guard and gaoler who passed along the corridor, and conjured them, as brothers, fathers, men, to help him. Moved at once by his agony and by his exceeding beauty, the rough Thracians, who knew enough of their employer’s character to have little difficulty in believing his victim to be innocent, listened to him and questioned him. But when they offered the very help which he implored, and asked him to tell his story, the poor boy’s tongue clove to the roof of his mouth. How could he publish his sister’s shame? And yet she was about to publish it herself!﻿ ﻿… And instead of words, he met their condolences with fresh agonies, till they gave him up as mad; and, tired by his violence, compelled him, with blows and curses, to remain quiet; and so the week wore out, in dull and stupefied despair, which trembled on the very edge of idiocy. Night and day were alike to him. The food which was thrust in through his grate remained untasted; hour after hour, day after day, he sat upon the ground, his head buried in his hands, half-dozing from mere exhaustion of body and mind. Why should he care to stir, to eat, to live? He had but one purpose in heaven and earth: and that one purpose was impossible.
 
 ===Chinese===
+
 可是这一周菲拉蒙究竟到哪里去了？
 
 被囚禁的头一两天，他像一头落了陷阱的野兽一般狂吼乱挣。他那新近觉醒的目的与力量，骤然被堵截、被遏住，便化作癫狂的怒火沸腾而起。他撕扯囚笼的铁栏；他在地上翻滚号叫。他徒然地呼求希帕蒂娅、呼求佩拉吉娅、呼求阿尔塞尼乌斯——唯独不呼求上帝。他不能祷告，也不敢；因为他能向谁祷告呢？向群星？——向那些深渊与永古？……
 
-可叹哪！正如奥古斯丁（Augustine）昔日极其苦涩地论及他自己那些摩尼教（Manichaean）师傅时所说的那样，希帕蒂娅夺去了那位又活又真的上帝，而把他原先拥有的四大元素给了他。……他在全然的迷惘与无望的恐惧中，向那条走廊上经过的每一个狱卒、每一个看守乞求怜悯，以兄弟之情、以父亲之心、以人之所以为人的名义，恳求他们帮帮他。那些粗鲁的色雷斯人（Thracians）被他这份苦楚、又被他那出众的美貌所动，又素知他们主子的为人，所以毫不费力便信了这少年受害者是无辜的，便肯听他说话、盘问他。然而待他们真要把他所央求的援助给他，请他道出原委时，这可怜少年的舌头却贴在上颚，吐不出半个字来。他怎能将妹妹的羞耻公之于众？可她偏偏又要亲自当众张扬出来！……于是他非但说不出话来，反以新一轮的痛楚回报他们的慰问；他们便当他疯癫了；待被他的撒泼闹得厌烦，便用拳打脚踢和咒骂逼他安静下来；这一周便这样磨损过去，在一种近乎痴呆的、麻木而绝望的麻木之中度过。对他而言，昼与夜并无分别。从铁栅格里塞进来的食物原封不动；他一小时接一小时、一天接一天地坐在地上，把头埋在两手之间，因身心俱疲而半昏半睡。他何苦还要动弹、还要进食、还要活呢？他在天地之间只剩下一个目的：而那目的是不可能的了。
+可叹哪！正如奥古斯丁（Augustine）昔日极其苦涩地论及他自己那些摩尼教（Manichaean）师傅时所说的那样，希帕蒂娅夺去了那位又活又真的上帝，而代之以四大元素给了他。……他在全然的迷惘与无望的恐惧中，向那条走廊上经过的每一个狱卒、每一个看守乞求怜悯，以兄弟之情、以父亲之心、以人之所以为人的名义，恳求他们帮帮他。那些粗鲁的色雷斯人（Thracians）被他这份苦楚、又被他那出众的美貌所动，又素知他们主子的为人，所以毫不费力便信了这少年受害者是无辜的，便肯听他说话、盘问他。然而待他们真要把他所央求的援助给他，请他道出原委时，这可怜少年的舌头却贴在上颚，吐不出半个字来。他怎能将姐姐的羞耻公之于众？可她偏偏又要亲自当众张扬出来！……于是他非但说不出话来，反以新一轮的痛楚回报他们的慰问；他们便当他疯癫了；待被他的撒泼闹得厌烦，便用拳打脚踢和咒骂逼他安静下来；这一周便这样磨损过去，在一种近乎痴呆的、麻木而绝望的麻木之中度过。对他而言，昼与夜并无分别。从铁栅格里塞进来的食物原封不动；他一小时接一小时、一天接一天地坐在地上，把头埋在两手之间，因身心俱疲而半昏半睡。他何苦还要动弹、还要进食、还要活呢？他在天地之间只剩下一个目的：而那目的是不可能的了。
 
 ===Original===
 At last his cell-door grated on its hinges.
@@ -34,6 +35,7 @@ Philammon looked up in the gaoler’s face with a dim half-comprehension of his 
 “Heaven only knows what she has not danced in her time! But they say she dances today once more. Quick! out, or I shall not be ready in time for the sports. They begin an hour hence. Free admission into the theatre today for all﻿—rogues and honest men, Christians and heathens﻿—Curse the boy! he’s as mad as ever.”
 
 ===Chinese===
+
 终于，他囚室的门在铰链上吱呀一响。
 
 「起来，你这发疯的少年！」一个粗嗓门喊道。「起来，去谢众神的恩典，去谢我们那位贵人——咳咳！——总督的恩赏。今日他开恩，释放全体囚犯。我想，像你这般俊俏的小哥，大可与那些丑陋的恶棍一道，各自走各自的路了！」
@@ -46,7 +48,7 @@ Philammon looked up in the gaoler’s face with a dim half-comprehension of his 
 
 「她！谁？」
 
-「我妹妹！佩拉吉娅！」
+「我姐姐！佩拉吉娅！」
 
 「天才知道她这半辈子还有什么舞不曾跳过！不过听说她今日又要再跳一回。快！出去，否则我便赶不上看热闹了。一个时辰后开场。今日剧院向所有人大开门庭——骗子和老实人、基督徒和异教徒，一视同仁——该死的疯小子！还是疯成这般模样。」
 
@@ -94,11 +96,12 @@ The Libyans fought like tigers; yet from the first, Hypatia, and Philammon also,
 And then burst forth the sleeping devil in the hearts of that great brutalised multitude. Yell upon yell of savage triumph, and still more savage disappointment, rang from every tier of that vast ring of seats, at each blow and parry, onslaught and repulse; and Philammon saw with horror and surprise that luxury, refinement, philosophic culture itself, were no safeguards against the infection of bloodthirstiness. Gay and delicate ladies, whom he had seen three days before simpering delight at Hypatia’s heavenward aspirations, and some, too, whom he seemed to recollect in Christian churches, sprang from their seats, waved their hands and handkerchiefs, and clapped and shouted to the gladiators. For, alas! there was no doubt as to which side the favour of the spectators inclined. With taunts, jeers, applause, entreaties, the hired ruffians were urged on to their work of blood. The poor wretches heard no voice raised in their favour: nothing but contempt, hatred, eager lust of blood, glared from those thousands of pitiless eyes; and, brokenhearted, despairing, they flagged and drew back one by one. A shout of triumph greeted the gladiators as they climbed over the battlement, and gained a footing on the stage. The wretched blacks broke up, and fled wildly from corner to corner, looking vainly for an outlet.﻿ ﻿…
 
 ===Chinese===
+
 然而他们的欢喜是短暂的。号角吹响了进攻的信号：一队与那些野蛮人数量相等的角斗士（gladiators），从两条大侧道之一里开出，向鼓掌的观众躬身行礼，便将攻城梯搭上台口，攀援而上，发起攻势。
 
 利比亚人拼死如虎；然而从一开始，希帕蒂娅——还有菲拉蒙——便看得出他们所许诺的求生之机，不过是一个嘲弄。他们轻飘飘的标枪和赤裸的肢体，怎敌得过那些残暴进攻者的重剑和全身甲胄；那些人头戴带面甲的头盔，任凭拳打脚踢如雨点落在头脸上也满不在乎：然而利比亚人之勇猛如此炽烈，以致那些进攻者竟也两度退却，两度攻城梯被掀翻下来，不止一个角斗士在台下翻滚着作垂死的挣扎。
 
-于是那沉沉睡在那一大群被驯化了的大众心中的魔鬼，猛然迸发出来。一声接一声的野蛮狂吼——胜利时的与更失望时的——从那一圈圈庞大的座位上层层响起，应着每一记劈刺、每一记格挡、每一次冲杀、每一次反扑；菲拉蒙惊骇而诧异地看见，奢华、文雅、乃至哲学的修养本身，都挡不住这嗜血之疫的传染。那些娇贵艳丽的贵妇——三天之前他还在希帕蒂娅那超凡入圣的玄思面前见过她们故作娇痴的欢喜——还有一些他似乎在基督教教堂里见过的面孔——都从座位上一跃而起，挥着手、挥着手帕，向角斗士们鼓掌呐喊。因为，唉！看客们究竟偏袒哪一方，那是毫无疑问的。在奚落、嘲骂、喝彩、恳求之中，那一群拿钱卖命的恶棍被怂恿着去干他们那嗜血的勾当。那些可怜人听不见一声替他们说情的言语：那成千上万双无情的眼睛里，只流露出蔑视、仇恨和急切的嗜血之欲；他们心碎了，绝望了，一个个萎顿下来，节节后退。角斗士们攀过胸墙、登上舞台时，迎接他们的是一阵胜利的欢呼。那些可怜的黑人四散奔逃，从一个角落疯窜到另一个角落，徒然地寻一条出路。……
+于是那沉沉睡在那一大群已然兽化的大众心中的魔鬼，猛然迸发出来。一声接一声的野蛮狂吼——胜利时的与更失望时的——从那一圈圈庞大的座位上层层响起，应着每一记劈刺、每一记格挡、每一次冲杀、每一次反扑；菲拉蒙惊骇而诧异地看见，奢华、文雅、乃至哲学的修养本身，都挡不住这嗜血之疫的传染。那些娇贵艳丽的贵妇——三天之前他还在希帕蒂娅那超凡入圣的玄思面前见过她们故作娇痴的欢喜——还有一些他似乎在基督教教堂里见过的面孔——都从座位上一跃而起，挥着手、挥着手帕，向角斗士们鼓掌呐喊。因为，唉！看客们究竟偏袒哪一方，那是毫无疑问的。在奚落、嘲骂、喝彩、恳求之中，那一群拿钱卖命的恶棍被怂恿着去干他们那嗜血的勾当。那些可怜人听不见一声替他们说情的言语：那成千上万双无情的眼睛里，只流露出蔑视、仇恨和急切的嗜血之欲；他们心碎了，绝望了，一个个萎顿下来，节节后退。角斗士们攀过胸墙、登上舞台时，迎接他们的是一阵胜利的欢呼。那些可怜的黑人四散奔逃，从一个角落疯窜到另一个角落，徒然地寻一条出路。……
 
 ===Original===
 And then began a butchery.﻿ ﻿… Some fifty men, women, and children were cooped together in that narrow space.﻿ ﻿… And yet Hypatia’s countenance did not falter. Why should it? What were their numbers, beside the thousands who had perished year by year for centuries, by that and far worse deaths, in the amphitheatres of that empire, for that faith which she was vowed to reestablish. It was part of the great system; and she must endure it.
@@ -238,7 +241,8 @@ For the first minute the crowd was too breathless with pleasure to think of appl
 And then began a miracle of art, such as was only possible among a people of the free and exquisite physical training, and the delicate aesthetic perception of those old Greeks, even in their most fallen days. A dance, in which every motion was a word, and rest as eloquent as motion; in which every attitude was a fresh motive for a sculptor of the purest school, and the highest physical activity was manifested, not as in the coarser comic pantomimes, in fantastic bounds and unnatural distortions, but in perpetual delicate modulations of a stately and self-restraining grace. The artist was for the moment transformed into the goddess. The theatre, and Alexandria, and the gorgeous pageant beyond, had vanished from her imagination, and therefore from the imagination of the spectators, under the constraining inspiration of her art, and they and she alike saw nothing but the lonely sea around Cytherea, and the goddess hovering above its emerald mirror, saying forth on sea, and air, and shore, beauty, and joy, and love.﻿ ﻿…
 
 ===Chinese===
-待到第一段颂歌余音将尽，那贝壳的两瓣重新开启，只见阿佛洛狄忒正以一膝跪在里边。她抬起头来，环顾那一圈庞大的座位。她面带一种温和的惊讶，这惊讶迅即化作甜美的惊奇，化作羞涩与新生的喜悦和新生的力量感彼此相争。她俯首看了一看自己；嫣然一笑，惊异于自己的美貌；继而仰望苍穹；仿佛怀着一种可畏的欢喜，便要纵身跃入那无垠的虚空。她整个身姿舒展开来；她仿佛从她周围那大千世界中每一个所见之物上汲取了力量；慢慢地，从那些贝壳与海草之间，她长身而起，立直了她整个高度，那条神秘的塞斯图斯（cestus）在她腰间熠熠生辉，以绿宝石与珍珠作成深深的垂坠；她踏上前去，立于那大理石的海底之上，拧着从发丝间滴落的香膏，一如阿佛洛狄忒古时初升之时。
+
+待到第一段颂歌余音将尽，那贝壳的两瓣重新开启，只见阿佛洛狄忒正以一膝跪在里边。她抬起头来，环顾那一圈庞大的座位。她面带一种温和的惊讶，这惊讶迅即化作甜美的惊奇，化作羞涩与新生的喜悦和新生的力量感彼此相争。她俯首看了一看自己；嫣然一笑，惊异于自己的美貌；继而仰望苍穹；仿佛怀着一种可畏的欢喜，便要纵身跃入那无垠的虚空。她整个身姿舒展开来；她仿佛从她周围那大千世界中每一个所见之物上汲取了力量；慢慢地，从那些贝壳与海草之间，她长身而起，立直了她整个高度，那条神秘的爱神腰带（cestus）在她腰间熠熠生辉，以绿宝石与珍珠作成深深的垂坠；她踏上前去，立于那大理石的海底之上，拧着从发丝间滴落的香膏，一如阿佛洛狄忒古时初升之时。
 
 头一分钟，众人因喜悦而屏息，竟来不及喝彩。但女神似在要求应得的敬拜；当她双臂交叉在胸前、一动不动地伫立片刻，仿佛要求全宇宙的崇拜时，所有舌头都松开了，一声惊雷似的「阿佛洛狄忒！」响彻亚历山大城千家万户的屋顶，惊动了远在塞拉匹斯神庙（Serapeium）密室中的区利罗（Cyril），惊动了远处沙丘上疲惫的赶骡人，也惊动了远在海上的打盹的水手。
 
@@ -254,7 +258,8 @@ The little feet, clinging half fearfully together, had just risen from the marbl
 The foot was red with blood﻿—the young boy’s blood﻿—which was soaking and bubbling up through the fresh sand where the elephant had trodden, in a round, dark, purple spot.﻿ ﻿…
 
 ===Chinese===
-菲拉蒙的双眼因羞耻与惊骇而几乎要从眼眶里迸出来：然而他无法恨她；甚至连轻视她也不能。倘若她脸上还有一丝一毫人之情感的痕迹，足以证明她心中尚存一星半点的道德感，他倒会恨她、轻视她了：可是她进剧院时那一丝淡淡的红晕和低垂的眼，如今也都消失了；她脸上唯一的神情，是全然沉醉于自己的灵动与技艺之中那种酣畅，是那种被宠坏了的孩童似的心满意足的虚荣。……她还有可责之处么？还是一颗能分辨善恶的理智之灵么？他但愿没有。……他宁愿相信没有。……然而佩拉吉娅仍一路舞下去；整整一个痛苦的时代里，无论在天上、在地上，他都看不见别的，只看见那一双白色的纤足所舞出的令人目眩的迷阵，它们在大理石如镜的平面上在自己白色倒影之上一闪一闪地掠过。……终于结束了。她的四肢突然一松，软软地垂着，带着一种温柔而自满的慵懒伫立，等候那一阵爆发的喝彩；那喝彩声在菲拉蒙耳中轰然作响，仿佛以一声宏大的号角，向天地宣告了他妹妹的羞耻。
+
+菲拉蒙的双眼因羞耻与惊骇而几乎要从眼眶里迸出来：然而他无法恨她；甚至连轻视她也不能。倘若她脸上还有一丝一毫人之情感的痕迹，足以证明她心中尚存一星半点的道德感，他倒会恨她、轻视她了：可是她进剧院时那一丝淡淡的红晕和低垂的眼，如今也都消失了；她脸上唯一的神情，是全然沉醉于自己的灵动与技艺之中那种酣畅，是那种被宠坏了的孩童似的心满意足的虚荣。……她还有可责之处么？还是一颗能分辨善恶的理智之灵么？他但愿没有。……他宁愿相信没有。……然而佩拉吉娅仍一路舞下去；整整一个痛苦的时代里，无论在天上、在地上，他都看不见别的，只看见那一双白色的纤足所舞出的令人目眩的迷阵，它们在大理石如镜的平面上在自己白色倒影之上一闪一闪地掠过。……终于结束了。她的四肢突然一松，软软地垂着，带着一种温柔而自满的慵懒伫立，等候那一阵爆发的喝彩；那喝彩声在菲拉蒙耳中轰然作响，仿佛以一声宏大的号角，向天地宣告了他姐姐的羞耻。
 
 大象立起身来，走到石板边上。它背上铺着猩红的软垫，阿佛洛狄忒似乎要弃去贝壳、改由这软垫返回。她双臂交叉在胸前，含笑而立；大象轻轻地用长鼻绕住她的腰，慢慢地把她从石板上举起，正要把她放到自己背上……
 
@@ -286,13 +291,14 @@ Philammon turned upon them like a lion at bay; and clear and loud his voice rose
 And the huge brute, goaded on by the attendants, rushed on the youth, while Eros leaped from his neck, and fled weeping up the slope.
 
 ===Chinese===
+
 菲拉蒙再也忍不住了。再过一刻他便已纵身冲下，穿过那密密匝匝的看客，凭着癫狂蛮力一级一级地跳过座位，越过栏杆跳进下方的乐池，又冲过那片空地，奔到平台脚下。
 
-「佩拉吉娅！妹妹！我的妹妹！可怜可怜我吧！可怜可怜你自己吧！我会把你藏起来！救你出去！我们要一同逃出这个地狱！这个群魔横行的世界！我是你的哥哥！来！」
+「佩拉吉娅！姐姐！我的姐姐！可怜可怜我吧！可怜可怜你自己吧！我会把你藏起来！救你出去！我们要一同逃出这个地狱！这个群魔横行的世界！我是你的弟弟！来！」
 
 她睁着一双又大又狂乱的眼，对他望了片刻——那真相在她心头一闪——
 
-「哥哥！」
+「弟弟！」
 
 她便从平台上一跃，跳进他的怀里。……眼前闪现一幕景象：雅典一扇高窗，窗外是远处的橄榄园和花圃，是比雷埃夫斯（Piraeus）那明亮的屋顶与船坞，是那一片湛蓝的大海，海的那一边便是埃吉纳（Aegina）那紫色的群峰。……一个黑眼睛的男孩，一手搂着她的脖子，笑着指向远处港内闪烁的桅杆，唤她作姐姐。……那颗已死的灵魂在她体内苏醒过来；她狂叫一声，在羞耻的剧痛中从他面前退缩，双手掩面，颓然倒在染血的沙土之间。
 
@@ -302,7 +308,7 @@ And the huge brute, goaded on by the attendants, rushed on the youth, while Eros
 
 菲拉蒙如同一头被围困的狮子般返身相向；他清亮而高亢的声音穿过众人的怒吼直冲而上。
 
-「好啊！像罗马人谋害提勒马库斯（Saint Telemachus）圣徒那样谋害我吧！你们这些奴隶，与你们那醉生梦死、可咒可诅的暴君一样醉生梦死、可咒可诅！比你们雇来充当屠夫的那些畜生还不如！谋杀与淫欲本是天造地设的一对，我妹妹这羞耻的宝座，正该以无辜者的血来筑成！就让我的死来终结这场魔鬼的祭典，来填满你们罪孽的杯吧！」
+「好啊！像罗马人谋害提勒马库斯（Saint Telemachus）圣徒那样谋害我吧！你们这些奴隶，与你们那醉生梦死、可咒可诅的暴君一样醉生梦死、可咒可诅！比你们雇来充当屠夫的那些畜生还不如！谋杀与淫欲本是天造地设的一对，我姐姐这羞耻的宝座，正该以无辜者的血来筑成！就让我的死来终结这场魔鬼的祭典，来填满你们罪孽的杯吧！」
 
 「喂野兽！」「叫那大象把他踩成齑粉！」
 
@@ -320,9 +326,10 @@ The men wavered. The brute did not. Quietly he lowered his trunk, and set down P
 But Pelagia kept her face still hidden in her hands, and rising, walked slowly back, crushed by the weight of some tremendous awe, across the orchestra, and up the slope; and vanished among the palms and oleanders, regardless of the applause and entreaties, and jeers, and threats, and curses, of that great multitude of sinful slaves.
 
 ===Chinese===
+
 它用长鼻卷住菲拉蒙，把他高高举到空中。一时之间，那鼎沸如海的万千人头旋转了又旋转。他勉力想祷告一句，便闭上了眼——佩拉吉娅的声音甜畅清亮，即便在极度的剧痛之中也如此尖锐地响起来——
 
-「饶了他吧！他是我的哥哥！原谅他吧，马其顿人啊！看在佩拉吉娅的份上——你们的佩拉吉娅！这一件事——只求这一件！」
+「饶了他吧！他是我的弟弟！原谅他吧，马其顿人啊！看在佩拉吉娅的份上——你们的佩拉吉娅！这一件事——只求这一件！」
 
 她朝众人哀求地伸出双臂，继而抱住大象那粗大的双膝，疯狂地向它呼唤，言辞里满是恳求与亲昵。
 
@@ -358,13 +365,14 @@ And bursting desperately through the women who surrounded him, the monk vanished
 An awful silence fell on all who heard. For a minute every man looked in his neighbour’s face as if he longed to cut his throat, and get rid of one witness, at least, of his treason. And then arose a tumult, which Orestes in vain attempted to subdue. Whether the populace believed the monk’s words or not, they were panic-stricken at the mere possibility of their truth. Hoarse with denying, protesting, appealing, the would-be emperor had at last to summon his guards around him and Hypatia, and make his way out of the theatre as best he could; while the multitude melted away like snow before the rain, and poured out into the streets in eddying and roaring streams, to find every church placarded by Cyril with the particulars of Heraclian’s ruin.
 
 ===Chinese===
+
 「那是假的！」一个声音从最高几排——专供下等妇人坐的地方——喊了出来，叫众人都不知所措地回过头去。
 
 「假的！假的！你们上当了！他上当了！赫拉克利安在奥斯提亚（Ostia）一败涂地，已逃往迦太基（Carthage），皇帝的舰队正在后面追击。」
 
 「她胡说！把这畜生拖下来！」俄瑞斯忒斯喊道，被这突如其来的当头一棒打得完全失去了镇定。
 
-「她？他是他！我，一个修士，亲带来的消息！区利罗早已知晓——三角洲（the Delta）里每一个犹太人一周前就已知晓！愿耶和华的一切仇敌都如此灭亡，自投网罗！」
+「她？是『他』！我，一个修士，亲带来的消息！区利罗早已知晓——三角洲（the Delta）里每一个犹太人一周前就已知晓！愿耶和华的一切仇敌都如此灭亡，自投网罗！」
 
 那修士拼命地从围着他的妇人们中间挤出去，便不见了。
 

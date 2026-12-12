@@ -8,11 +8,11 @@ I had decided that the poultry house and pigsty should form an extension to the 
 The poultry house, between the barn and sty, was to be built so that its side, facing the south, should be chiefly of glass. It was so constructed as to secure the greatest amount of light and warmth. Eggs in winter form the most profitable item in poultry keeping, and these depend on warmth, food, shelter, and cleanliness, with the essential condition that the hens are young. All the pullets of Winnie’s early broods therefore had been kept, and only the young cockerels eaten or sold. We had the prospect of wintering about fifty laying hens; and the small potatoes we had saved would form a large portion of their food. Indeed, for some weeks back, such small tubers, boiled and mashed with meal, had formed the main feed of our growing chickens.
 
 ===Chinese===
-在这部朴素的记述开篇不久便已交代过，原先的谷仓是沿着一面山坡盖的，仓背朝向东南；既然旧地基还很完好，地势又便利，我便决意在原址重建，把旧图样稍加改动。我读到过粪肥加盖贮存的重要性，眼下便作了这样一番安排：马棚和牛栏里清扫出的粪草，从一扇活动地板门倒进地下室；地下室用一道坚实的砖砌隔墙隔开，留出宽绰的地方做一间黑暗的菜窖，好存放根菜和苹果。厩棚里这扇活板门，也用来把肥土和穆德纳溪（Moodna Creek）岸边挖来的河泥倒下去，覆盖在粪肥上头；逢着雨天，便把这些东西统统翻捣掺和。这样，我的肥料就能物尽其用，而肥料这种东西，尽可以看作农场的主动轮。
+在这部朴素的记述开篇不久便已交代过，原先的谷仓是沿着一面山坡盖的，仓背朝向东南；既然旧地基还很完好，地势又便利，我便决意在原址重建，把旧图样稍加改动。我读到过粪肥加盖贮存的重要性，眼下便作了这样一番安排：马棚和牛栏里清扫出的粪草，从一扇活动地板门倒进地下室；地下室用一道坚实的砖砌隔墙隔开，留出宽绰的地方做一间黑暗的菜窖，好存放根菜和苹果。厩棚里这扇活板门，也用来把肥土和穆德纳溪岸边挖来的河泥倒下去，覆盖在粪肥上头；逢着雨天，便把这些东西统统翻捣掺和。这样，我的肥料就能物尽其用，而肥料这种东西，尽可以看作农场的主动轮。
 
-我已定下主意，让鸡舍和猪圈接在谷仓后头，构成一排附属建筑，两处也同样掘进土坡里去盖。这样它们朝南采光，同时又因为有一部分是向地下开挖而成，夏天还能保持阴凉。猪圈的地坪要带一点向下的坡度，并抹上水泥，如此便能保洁得干干净净。这处鲍勃西（Bobsey）未来的宠物们的居所，安排在这排附属建筑的最尽头；它上首再隔出一间屋子，好存放我拾来的落果、玉米，以及别的合乎猪子需要的饲料；还要设一条溜槽，泔水从这里倒下去，直落底下的食槽，用不着人走进猪栏。我打算一回只养两三口猪，向邻近农户买猪崽，照我自己的心思把它们喂肥，供自家食用。
+我已定下主意，让鸡舍和猪圈接在谷仓后头，构成一排附属建筑，两处也同样掘进土坡里去盖。这样它们朝南采光，同时又因为有一部分是向地下开挖而成，夏天还能保持阴凉。猪圈的地坪要带一点向下的坡度，并抹上水泥，如此便能保洁得干干净净。这处鲍勃西未来的宠物们的居所，安排在这排附属建筑的最尽头；它上首再隔出一间屋子，好存放我拾来的落果、玉米，以及别的合乎猪子需要的饲料；还要设一条溜槽，泔水从这里倒下去，直落底下的食槽，用不着人走进猪栏。我打算一回只养两三口猪，向邻近农户买猪崽，照我自己的心思把它们喂肥，供自家食用。
 
-鸡舍夹在谷仓与猪圈之间，盖法是朝南的一面主要镶玻璃，构造上务求采光和暖意都收得最足。冬天的鸡蛋，是养鸡收益最厚的一项，而蛋靠的是温暖、饲料、棚舍和清洁，外有一条顶要紧的条件：母鸡要年轻。因此，温妮（Winnie）早先几窝孵出的小母鸡全数留下，只把小公鸡宰了吃或是卖掉。我们有望囤下五十只上下下蛋的母鸡过冬；存下的那些小土豆，将充作它们食料的大头。其实往前几个星期，这种小薯煮烂了掺上谷粉捣碎，一直就是我们那些正在长个的鸡子的主食。
+鸡舍夹在谷仓与猪圈之间，盖法是朝南的一面主要镶玻璃，构造上务求采光和暖意都收得最足。冬天的鸡蛋，是养鸡收益最厚的一项，而蛋靠的是温暖、饲料、棚舍和清洁，外有一条顶要紧的条件：母鸡要年轻。因此，温妮早先几窝孵出的小母鸡全数留下，只把小公鸡宰了吃或是卖掉。我们有望囤下五十只上下下蛋的母鸡过冬；存下的那些小土豆，将充作它们食料的大头。其实往前几个星期，这种小薯煮烂了掺上谷粉捣碎，一直就是我们那些正在长个的鸡子的主食。
 
 ===Original===
 I learned that Bagley was out of work, and employed him to excavate the bank for these new buildings. We saved the surface earth carefully for compost purposes, and then struck some clean, nice gravel, which was carted away to a convenient place for our roads and walks. On a hillside near the creek were large stones and rocks in great quantity, and some of these were broken up for the foundations. Along the edge of the creek we also found some excellent sand, and therefore were saved not a little expense in starting our improvements.
@@ -22,11 +22,11 @@ It did not take the masons long to point up and strengthen the old foundations, 
 “The ease and quickness with which we can build fires next winter,” I said, “is a pleasant thing to think of.”
 
 ===Chinese===
-我打听到巴格利（Bagley）失了业，便雇他开挖土坡，给这几处新建筑腾出地方。表土我们仔仔细细存起来备作堆肥；往下便挖到一层干净漂亮的砾石，一车车运到合宜的地方，留着铺我们的车道和走道。穆德纳溪近旁的山坡上，大石和岩石多得是，敲碎了一些用来砌地基。沿溪岸边又寻着上好的沙子，这一步兴修的工料钱，倒省下了不少。
+我打听到巴格利失了业，便雇他开挖土坡，给这几处新建筑腾出地方。表土我们仔仔细细存起来备作堆肥；往下便挖到一层干净漂亮的砾石，一车车运到合宜的地方，留着铺我们的车道和走道。穆德纳溪近旁的山坡上，大石和岩石多得是，敲碎了一些用来砌地基。沿溪岸边又寻着上好的沙子，这一步兴修的工料钱，倒省下了不少。
 
 瓦工们没费多久就把旧地基勾缝加固了；到了九月上旬，各项工程已全面铺开，锤子、锯子、刨子的声响整天价回荡不歇。温妮和鲍勃西的任务，是把刨花和零碎木料拾掇起来，送到柴房去。
 
-“想到明年冬天生起火来会多么省事、多么快当，”我说，“真叫人心里痛快。”
+“想到今年冬天生起火来会多么省事、多么快当，”我说，“真叫人心里痛快。”
 
 ===Original===
 Meanwhile the garden was not neglected. The early flight of summer-boarders had greatly reduced the demand for vegetables, and now we began to hoard them for our own use. The lima beans were allowed to dry on the vines; the matured pods of the bush beans were spread in the attic; thither also the ripened onions were brought and placed in shallow boxes. As far as possible we had saved our own seed, and I had had a box made and covered with tin, so as to be mouseproof, and in this we placed the different varieties, carefully labelled. Although it was not “apple year,” a number of our trees were in bearing. The best of the windfalls were picked up, and, with the tomatoes and such other vegetables as were in demand, sent to the village twice a week. As fast as crops matured, the ground was cleared, and the refuse, such as contained no injurious seeds, was saved as a winter covering for the strawberry plants.
@@ -54,7 +54,7 @@ I had watched our maturing corn with great satisfaction. For a long time Merton 
 ===Chinese===
 “树梢间的风，在悄悄念叨着冬天了，”我对孩子们说，“凡是有攒积心思的活物——蚂蚁、蜜蜂、松鼠——都在囤积各自的存粮。我们也该这样。”
 
-我们那片日渐成熟的玉米，我看在眼里，说不出的称心。好些日子了，默顿（Merton）在玉米棵子里穿来穿去，他那顶草帽绝不会被瞧见露在摇曳的缨子梢上。约莫二十号那天，琼斯先生（Mr. Jones）赶着车过来了，车上放着几捆长长的黑麦秸，开口便说：“你猜不着这些是干啥用的。”
+我们那片日渐成熟的玉米，我看在眼里，说不出的称心。好些日子了，默顿在玉米棵子里穿来穿去，他那顶草帽绝不会被瞧见露在摇曳的缨子梢上。约莫二十号那天，琼斯先生赶着车过来了，车上放着几捆长长的黑麦秸，开口便说：“你猜不着这些是干啥用的。”
 
 “横竖是个有用的用场，不然你也不会拉了来，”我回他一句。
 
@@ -70,7 +70,7 @@ With his left hand gathering the stalks of a hill together above the ears, he cu
 ===Chinese===
 动身时他腋下夹了一捆麦秸，我瞧见他手里拿着一件家伙，名叫割玉米刀。顺着行垄走过去，他不时从一个棒子上剥开苞叶瞧瞧。
 
-末了他开口道：“对喽，熟透了。你瞧这籽粒，又饱满又发亮，还会有错？明儿个我跟小琼斯（Junior）就动手割自家的玉米，我心里直念叨：‘我们家的熟到能割了，邻居达勒姆家的也一准儿熟了。’玉米熟了就割，越早越好。秸秆趁这时割，拿去作饲料更值钱，也不用担心早霜——早霜一来可就全毁了。你跟默顿还是老样子一齐下手，割法就是这么个割法。”
+末了他开口道：“对喽，熟透了。你瞧这籽粒，又饱满又发亮，还会有错？明儿个我跟小琼斯就动手割自家的玉米，我心里直念叨：‘我们家的熟到能割了，邻居达勒姆家的也一准儿熟了。’玉米熟了就割，越早越好。秸秆趁这时割，拿去作饲料更值钱，也不用担心早霜——早霜一来可就全毁了。你跟默顿还是老样子一齐下手，割法就是这么个割法。”
 
 只见他左手把一穴玉米的秸秆在棒子上头拢作一把，割玉米刀离地六英寸之内手起一刀，齐齐割断，随即靠在旁边一穴未割的秸秆上。他就这样一穴接一穴地干下去，直割到扎成了他口中的“一抱”（stout）——也就是两臂正好合抱得拢的一大捆，正中间那穴未割的秸秆便是支撑。随后他抽出一绺黑麦秸，理得匀匀的，梢对梢并作一处，手上一捻，转眼便捻成一根草绳模样。凭着这个，他用一个再简单不过的法子，把绳圈在棒子上头把整捆勒得紧紧的——经他这么一演示，我就全看明白了。
 
@@ -96,8 +96,8 @@ After an early supper I drove to the village with what I had to sell, and return
 On the following day I helped Bagley sharpen one of the hooks, and we began to cut the fodder corn which now stood, green and succulent, averaging two feet in height throughout the field.
 
 ===Chinese===
-“老天爷！瞧你这一套一套的！我这就回家去，叫我老婆子往后管我叫圣琼斯。再置办个锡皮的光环戴戴上——反正我那顶草帽也快戴到头了。”说罢他就走了，为自己这些古怪念头暗自好笑；可是好意得了人家的领情，他心里究竟欢喜——世上男人个个如此。要说有哪一种卑鄙劲儿，比别的更叫寻常人的天性厌恶，那就是受了人家的恩惠，却自私而不识好歹，人家抛来珍珠，他报之以猪狗的嘴脸。
+“老天爷！瞧你这一套一套的！我这就回家去，叫我老婆子往后管我叫圣琼斯。再置办个锡皮的光环戴上——反正我那顶草帽也快戴到头了。”说罢他就走了，为自己这些古怪念头暗自好笑；可是好意得了人家的领情，他心里究竟欢喜——世上男人个个如此。要说有哪一种卑鄙劲儿，比别的更叫寻常人的天性厌恶，那就是受了人家的恩惠，却自私而不识好歹，人家抛来珍珠，他报之以猪狗的嘴脸。
 
-早早吃了晚饭，我赶车进村，把要卖的东西捎去，回来时带回两把割玉米钩刀。第二天黄昏时分，巴格利和我已把玉米割倒捆好，帮工的不止一回地念叨：“我跟你说吧，达勒姆先生，梅兹维尔（Maizeville）全镇，再找不出第二块结棒结得这么好的玉米地了。”
+早早吃了晚饭，我赶车进村，把要卖的东西捎去，回来时带回两把割玉米钩刀。第二天黄昏时分，巴格利和我已把玉米割倒捆好，帮工的不止一回地念叨：“我跟你说吧，达勒姆先生，梅兹维尔全镇，再找不出第二块结棒结得这么好的玉米地了。”
 
 第二天，我帮巴格利磨快了一把钩刀，我们动手去割那片青饲料玉米——它这时还满田立着，青翠多汁，高矮全田平均约莫两英尺。

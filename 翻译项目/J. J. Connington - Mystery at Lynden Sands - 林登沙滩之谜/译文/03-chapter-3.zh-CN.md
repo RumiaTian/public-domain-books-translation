@@ -38,9 +38,10 @@ Inspector Armadale’s nod conveyed his satisfaction at this news. The doctor co
 “Young Colby’s only a child; so he got a bit of a fright. His head’s screwed on all right, though; and he came straight off here to get hold of me. Luckily I hadn’t gone out on my rounds as early as that, and he found me just finishing breakfast. I got my bike out and went up to Foxhills immediately.
 
 ===Chinese===
+
 听到这个消息，阿玛代尔探长点头表示满意。医生继续说道：
 
-“小科尔比还是个孩子；所以吓得不轻。不过他脑子满灵光的；径直就跑到我这儿来找我。幸好那天我还没那么早出门巡诊，他找到我时我正吃完早饭。我推出自行车，立刻赶到了福克斯希尔。
+“小科尔比还是个孩子；所以吓得不轻。不过他脑子满灵光的；径直就跑到我这儿来找我。幸好那天我还没那么早出门巡诊，他找到我时我正吃完早饭。我推出摩托车，立刻赶到了福克斯希尔。
 
 ===Original===
 “When I heard young Colby’s tale, I naturally concluded that poor old Hay had had a stroke. I’d been doing my best to treat him for high blood-pressure, off and on; but I hadn’t been able to do much for him; and once or twice he’d had slight attacks. He was bound to go, some time or other; and I concluded that he’d had a final attack through overexertion or something of the sort.”
@@ -660,9 +661,10 @@ Sapcote shook his head decidedly.
 “No, sir,” he said without hesitation. “Peter was as sound as a bell, barring these turns of his. I never heard tell of his having anything else wrong with him these last ten years.”
 
 ===Chinese===
+
 克林顿爵士似乎又回到了先前的那条思路上。他转向警察。
 
-“医生告诉我，彼得·海有卒中的毛病。他还有什么别的病痛吗？消化不良？气喘？你能想起什么来？”
+“医生告诉我，彼得·海有卒中的毛病。他还有什么别的病痛吗？消化不良？哮喘？你能想起什么来？”
 
 萨普科特断然摇了摇头。
 

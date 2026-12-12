@@ -144,7 +144,7 @@ But I looked down moodily, “That,” said I, as a series of small explosions p
 ===Chinese===
 「妈妈在那儿呢！」她激动地喊道；「在那儿！」她指着一个健硕的妇人。那妇人头上裹着条紫披巾，正绞着双手，绞得那般起劲，全不顾其中一只手里还提着一只鸟笼。「她还救出了比尔·布莱恩（Bill Bryan）呢！」
 
-「既然如此，」我说，「那把这一家剩下的成员救出来，分明便是我的本分了。」「你瞧，」我接着说，一面俯身探进天窗口，去拽那道梯子，「这玩意儿不过二十英尺上下；旅馆厨房那一翼，同它背后那座房子的后墙，相距比这还短那么一点儿；拿它当桥，我想我们过得去。横竖再过半个钟头，这屋顶就要完蛋，所以极值得一试。」我把梯子往上抽。
+「既然如此，」我说，「那把这一家剩下的成员救出来，分明便是我的本分了。你瞧，」我接着说，一面俯身探进天窗口，去拽那道梯子，「这玩意儿不过二十英尺上下；旅馆厨房那一翼，同它背后那座房子的后墙，相距比这还短那么一点儿；拿它当桥，我想我们过得去。横竖再过半个钟头，这屋顶就要完蛋，所以极值得一试。」我把梯子往上抽。
 
 ===Original===
 Then I dragged this ladder down the gentle slant of the roof, through a maze of ghostly chimneys and dim skylights, to the kitchen wing, which was a few feet lower than the main body of the building. I skirted the chimney and stepped lightly over the eaves, calling, “Now then!” when a muffled cry, followed by a crash in the courtyard beneath, shook my heart into my mouth. I turned, gasping; and found the girl lying safe, but terrified, on the verge of the roof.
@@ -356,7 +356,7 @@ For she is to each man the one woman that he might have loved perfectly. She is 
 “And why not? as the March Hare very sensibly demanded.” But now my voice was earnest. “Yes, I believe that Helen always comes. Is it simply a proof that I, too, am qualified to sit next to the Hatter?” I spread out my hands in a helpless little gesture. “I do not know. But I believe that she will come—and by and by pass on, of course, as Helen always does.”
 
 ===Chinese===
-「是啊——像毕达哥拉斯（Pythagoras）。」她说，有点信口胡谄。「哦，我懂的。这里头一定真有些名堂，我时常想，因为有的时候，你确实记得自己从前干过某件事。」
+「是啊——像毕达哥拉斯（Pythagoras）。」她说，有点信口胡诌。「哦，我懂的。这里头一定真有些名堂，我时常想，因为有的时候，你确实记得自己从前干过某件事。」
 
 「为什么不呢？——三月兔（March Hare）当年便问得极有见地。」不过此刻，我的语气是恳切的。「是的，我相信海伦总会来。那么，这是不是恰好证明，我也够资格坐到帽匠（Hatter）旁边去了呢？」我摊开双手，做了个无可奈何的小手势。「我不知道。可是我相信她会来——然后，当然，过些时便又过去了，海伦向来如此。」
 

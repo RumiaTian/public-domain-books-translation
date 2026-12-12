@@ -242,7 +242,7 @@ Finally I got through with my interview, and then shot about fifteen minutes of 
 “Oh, run along, sonny; we haven’t time to bother with you,” Hallstock said.
 
 ===Chinese===
-但很久以前，早在最初的几个世纪——前原子时代和原子时代——报纸还真印在纸上，一份份发行售卖。他们用的印刷机，沉重得赛过飞船的引擎。所以我们至今还自称「报界」（the Press）。特拉上有些老报纸，比如布宜诺斯艾利斯的《新闻报》（*La Prensa*），比如《墨尔本时报》（*Melbourne Times*）——在伦敦还存在的年头，它原叫《伦敦时报》（*London Times*）——起初都是那么印的。
+但很久以前，早在最初的几个世纪——前原子纪元和原子纪元——报纸还真印在纸上，一份份发行售卖。他们用的印刷机，沉重得赛过飞船的引擎。所以我们至今还自称「报界」（the Press）。特拉上有些老报纸，比如布宜诺斯艾利斯的《新闻报》（*La Prensa*），比如《墨尔本时报》（*Melbourne Times*）——在伦敦还存在的年头，它原叫《伦敦时报》（*London Times*）——起初都是那么印的。
 
 采访总算做完了，接着我又拍了约十五分钟的声像，播出时会剪成五分钟。这时比什和「华生医生」已经不见了，我猜是上了船上的酒吧；拉维克和他的同党，也把坑害猎手的密谋商量完毕。我把穆雷尔交给汤姆，自己朝他们聚在一起站立的地方走去。跟穆雷尔周旋时，我早把铅笔和便笺本收了起来；这会儿走近了，又大张旗鼓地掏了出来。
 
@@ -266,7 +266,7 @@ Finally I got through with my interview, and then shot about fifteen minutes of 
 
 「我们的读者对我耳朵的状况不感兴趣，」我甜甜地说。「他们想读的是脂蜡的价钱。听说又要降价了？我了解到的说法是，降到三十五厘索尔一磅。」
 
-「哎呀，史蒂夫，这年轻人是新闻社的，他从家里带回来什么，他父亲就会登什么，」贝尔歇争辩道。「咱们最好还是给他点东西。」他转向我。「我不知道这消息是怎么走漏的，不过确有其事，」他说。他生着一张长脸，像马的脸。至少，像我见过的马的图片。说话间，他把脸拉得更长了，愁得像出席万索尔葬礼的殡仪老板。
+「哎呀，史蒂夫，这年轻人是新闻社的，他带回去什么，他父亲就会登什么，」贝尔歇争辩道。「咱们最好还是给他点东西。」他转向我。「我不知道这消息是怎么走漏的，不过确有其事，」他说。他生着一张长脸，像马的脸。至少，像我见过的马的图片。说话间，他把脸拉得更长了，愁得像出席万索尔葬礼的殡仪老板。
 
 ===Original===
 “The price has gone down, again. Somebody has developed a synthetic substitute. Of course, it isn’t anywhere near as good as real Fenris tallow-wax, but try and tell the public that. So Kapstaad Chemical is being undersold, and the only way they can stay in business is cut the price they have to pay for wax.﻿ ﻿…”
@@ -284,7 +284,7 @@ When I got through listening to him, I went over and got a short audiovisual of 
 
 到那时候，猎怪手们说不定就该开始四处寻摸绳子了。
 
-听他讲究，我走过去给佩内明德号的马沙克船长拍了一小段声像，预备播出，然后回到汤姆和穆雷尔身边。
+听他讲完，我走过去给佩内明德号的马沙克船长拍了一小段声像，预备播出，然后回到汤姆和穆雷尔身边。
 
 ===Original===
 “Mr. Murell says he’s staying with you at the *Times*,” Tom said. He seemed almost as disappointed as Professor Hartzenbosch. I wondered, for an incredulous moment, if Tom had been trying to kidnap Murell away from me. “He wants to go out on the *Javelin* with us for a monster-hunt.”

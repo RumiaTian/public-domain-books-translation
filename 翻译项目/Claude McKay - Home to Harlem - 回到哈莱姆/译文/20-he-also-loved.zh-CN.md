@@ -26,9 +26,10 @@ Ma Lawton introduced me to them and said I was broke, and they were both awfully
 And as good luck sometimes comes pouring down like a shower, the next day Ma Lawton got me a job in the little free-lunch saloon right under her flat. It wasn’t a paying job as far as money goes in New York, but I was glad to have it. I had charge of the free-lunch counter. You know the little dry crackers that go so well with beer, and the cheese and fish and the potato salad. And I served, besides, spareribs and whole boiled potatoes and corned beef and cabbage for those customers who could afford to pay for a lunch. I got no wages at all, but I got my eats twice a day. And I made a few tips, also. For there were about six big black men with plenty of money who used to eat lunch with us, specially for our spareribs and sweet potatoes. Each one of them gave me a quarter. I made enough to pay Ma Lawton for my canvas cot.
 
 ===Chinese===
+
 那男人比女人黑。脸略长，右边腮帮子有点塌陷。是张有意思的脸：一张嘴巴又招人又带邪气，下唇微微外撅。他穿一身瓶绿色的萝卜裤套装，臀部空荡荡的。上衣松松垮垮地挂在肩上，比时兴的样式长出一大截。头上还扣一顶墨西哥帽，胸袋里揣着一块英格索尔表（Ingersoll），拴一条沉甸甸的金链子。他名叫杰里科·琼斯（Jericho Jones），简称杰科（Jerco）。她呢，是威彻小姐——罗莎琳德·威彻（Rosalind Whicher）。
 
-劳顿大妈把我引荐给他们，说我正穷得叮当响，两人待我都好得很。他们带我上第五大道（Fifth Avenue）的伯雷尔（Burrell’s），大吃了一顿咸牛肉煮卷心菜。开席先请我灌下一盅开胃的好杜松子酒。吃菜还就着啤酒；可不是平常那种，是正牌百威（Budweiser），刚打冰里起出来的。
+劳顿大妈把我引荐给他们，说我正穷得叮当响，两人待我都好得很。他们带我上第五大道（Fifth Avenue）的伯雷尔（Burrell』s），大吃了一顿咸牛肉煮卷心菜。开席先请我灌下一盅开胃的好杜松子酒。吃菜还就着啤酒；可不是平常那种，是正牌百威（Budweiser），刚打冰里起出来的。
 
 好运气有时候就像一阵骤雨，泼头浇下来。第二天，劳顿大妈就在她公寓正楼下的那家免费午餐小酒馆里，替我谋了份差事。按纽约的钱眼儿看，这活儿挣不来钱，可我已经求之不得。我管的是免费小吃柜台：就是那种就着啤酒最对味的干脆小饼干啦，奶酪啦，鱼啦，土豆沙拉啦。此外还给付得起饭钱的客人上猪肋排、整个儿的煮土豆、咸牛肉煮卷心菜。工钱是一个子儿也没有，可一天两顿饭有了着落，外带还能捞几个小费。有六七个手头阔绰的黑大汉，常来我们这儿吃午饭，专冲我们的猪肋排和红薯来。每位赏我两毛五。凑一凑，够付给劳顿大妈我那张行军床的钱了。
 
@@ -70,13 +71,14 @@ Ma Lawton said to me: “Have you heard anything phony outa the next room, dear?
 “Well, it’s the truth I do like that there Jerco an’ Rosaline,” said Ma Lawton. “They did seem quiet as lambs, although they was always havin’ company. But Ise got to speak to them, ’cause I doana wanta lose ma young mens. … But theyse a real nice-acting couple. Jerco him treats me like him was mah son. It’s true that they doan work like all poah niggers, but they pays that rent down good and prompt ehvery week.”
 
 ===Chinese===
+
 那两个小伙子已经给劳顿大妈打了退租的招呼。说是罗莎琳德屋里那档子事闹得他们俩睡不踏实。这二位是有色基督教青年会（Colored Y.M.C.A.）的会员，出奇地安分、虔诚。有一个还在念书预备当传道士。他们是那种把逛歌舞厅看作罪过、认为客厅社交会正把哈莱姆笔直引向地狱的人。他们只参加教会活动。他们在劳顿大妈这儿住了一年多，大妈管他们叫她的绅士房客。
 
 劳顿大妈对我说：「乖，隔壁屋里的动静，你听见什么不对味的没有？」
 
 「嗐，没有哇，大妈，」我说，「顶多是全哈莱姆哪儿都听得见的那点事儿。再说我收工晚，挨到床上已经累得半死，一觉睡得死沉。」
 
-「唉，说真的，那个杰科跟罗莎琳，俺是真心疼他们，」劳顿大妈说。「他们瞧着也真跟羊羔似的安生，虽说家里老是宾客不断。可俺不能不去跟他们说道说道，俺不能丢了俺这两个年轻房客。……不过他们两口子行事是真体面。杰科他待俺，就跟俺亲儿子似的。不错，他们是不像那些穷苦黑鬼似的卖力气干活，可人家房租给得又痛快又准，个礼拜都不落。」
+「唉，说真的，那个杰科跟罗莎琳，俺是真心疼他们，」劳顿大妈说。「他们瞧着也真跟羊羔似的安生，虽说家里老是宾客不断。可俺不能不去跟他们说道说道，俺不能丢了俺这两个年轻房客。……不过他们两口子行事是真体面。杰科他待俺，就跟俺亲儿子似的。不错，他们是不像那些穷苦黑鬼似的卖力气干活，可人家房租给得又痛快又准，每礼拜都不落。」
 
 ===Original===
 Jerco was always bringing in ice-cream and cake or something for Ma Lawton. He had a way about him, and everybody liked him. He was a sympathetic type. He helped Ma Lawton move beds and commodes and he fixed her clothes lines. I had heard somebody talking about Jerco in the saloon, however, saying that he could swing a mean fist when he got his dander up, and that he had been mixed up in more than one razor cut-up. He did have a nasty long razor scar on the back of his right hand.
@@ -142,7 +144,8 @@ Ma Lawton said Rosalind ought to have a doctor. “You’d better go an’ scare
 Jerco pawned his watch chain and his own overcoat, and called in a Jewish doctor from the upper Eighth Avenue fringe of the Belt. But Rosalind did not improve under medical treatment. She lay there with a sad, tired look, as if she didn’t really care what happened to her. Her lower limbs were apparently paralyzed. Jerco told the doctor that she had been sick unto death like that before. The doctor shot a lot of stuff into her system. But Rosalind lay there heavy and fading like a felled tree.
 
 ===Chinese===
-「我的大衣你可不能当，」罗莎琳德说。「格林鲍姆（Greenbaum）老头连看都不看，当场就会点给你两百块。」
+
+「你可以把我那件大衣当了，」罗莎琳德说。「格林鲍姆（Greenbaum）老头连看都不看，当场就会点给你两百块。」
 
 「你的一片手绢儿俺也不会送进当铺，」杰科说。「你好起来，这些行头样样都用得上。顶要紧是你那件大衣。没有它你哪儿也去不成。」
 

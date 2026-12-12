@@ -13,9 +13,9 @@ Mr. Emanuel Legge had a great deal of business to do in London. The closing of t
 There was a great deal of logic in this. Benny, the elevator boy, was replaced.
 
 ===Chinese===
-“本尼告了我的状，”史蒂文斯简短地说，“我身边不留告密的。”
-“他是向我告状，我的朋友，”伊曼纽尔不怀好意地咧嘴一笑。“他告诉我你试图包庇约翰尼·格雷（Johnny Gray）。”
-“他是会员，不是吗？”门房挑衅地问。“我怎么知道哪些会员你想关进去，哪些会员你想藏起来？我当然帮了船长——或者说我以为我在帮他。这是我的职责。”
+「本尼告了我的状，」史蒂文斯简短地说，「我身边不留告密的。」
+「他是向我告状，我的朋友，」伊曼纽尔不怀好意地咧嘴一笑。「他告诉我你试图包庇约翰尼·格雷（Johnny Gray）。」
+「他是会员，不是吗？」门房挑衅地问。「我怎么知道哪些会员你想关进去，哪些会员你想藏起来？我当然帮了上尉——或者说我以为我在帮他。这是我的职责。」
 这话很有道理。电梯工本尼被替换掉了。
 
 ===Original===
@@ -30,12 +30,12 @@ Stevens did not answer.
 
 ===Chinese===
 伊曼纽尔走出电梯，看到大厅里有泥泞靴子的印迹，而且是湿的。
-“谁在这儿？”他问。
-“没什么特别的人。”
+「谁在这儿？」他问。
+「没什么特别的人。」
 莱格指着脚印。
-“最近有人来过，”他说。
-“是我的，”史蒂文斯毫不犹豫地说。“我出去给蒙蒂·福特（Monty Ford）叫了辆出租车。”
-“门口没放垫子吗？”伊曼纽尔厉声问。
+「最近有人来过，」他说。
+「是我的，」史蒂文斯毫不犹豫地说。「我出去给蒙蒂·福特（Monty Ford）叫了辆出租车。」
+「门口没放垫子吗？」伊曼纽尔厉声问。
 史蒂文斯没有回答。
 
 ===Original===
@@ -61,12 +61,12 @@ And then it dawned upon Emanuel.
 “Oh… you’re Fenner, aren’t you?”
 
 ===Chinese===
-“把你的家伙收起来，莱格，”一个异常熟悉的声音说。
+「把你的家伙收起来，莱格，」一个异常熟悉的声音说。
 他向前凝视，但在阴影中看不清陌生人的脸。
-“你是谁？”
-“你的老朋友，”对方回答。“别告诉我你把所有朋友都忘了！啧啧，过不了几天你就会在路上碰到狱警连帽子都懒得抬一下。”
+「你是谁？」
+「你的老朋友，」对方回答。「别告诉我你把所有朋友都忘了！啧啧，过不了几天你就会在路上碰到狱警连帽子都懒得抬一下。」
 这时伊曼纽尔恍然大悟。
-“哦……你是芬纳（Fenner），对吧？”
+「哦……你是芬纳（Fenner），对吧？」
 
 ===Original===
 “I’m Fenner,” admitted the man. “Who else could I be? I’ve been waiting to see you, Mr. Emanuel Legge. I wondered if you would remember a fellow you sent to the triangle… fifteen lashes I had. You’ve never had a ‘bashing,’ have you, Legge? It’s not so nice as you’d think. When they’d took me back to my cell and put that big bit of lint on my shoulder, I laid on my face for a week. Naturally, that interfered with my sleeping, though it helped me a whole lot to think. And what I thought was this, Emanuel, that a thousand a stroke wouldn’t be too much to ask from the man who got it for me.”
@@ -77,11 +77,11 @@ Legge’s lip twisted in a sneer.
 He lurched forward, and the man slipped aside. He had seen what was in the old man’s hand.
 
 ===Chinese===
-“我是芬纳，”那人承认。“我还能是谁？我一直在等着见你，伊曼纽尔·莱格先生。我想知道你是否还记得那个被你送去三角架（triangle）的家伙……我挨了十五鞭。你从没挨过‘鞭刑’吧，莱格？没你想的那么好受。他们把我押回牢房，把一大块敷料敷在我肩膀上，我脸朝下躺了一个星期。当然，这影响了我睡觉，不过倒让我想了很多。我想的是，伊曼纽尔，让那个害我挨鞭子的人出一千英镑一鞭，也不算过分。”
+「我是芬纳，」那人承认。「我还能是谁？我一直在等着见你，伊曼纽尔·莱格先生。我想知道你是否还记得那个被你送去三角架（triangle）的家伙……我挨了十五鞭。你从没挨过『鞭刑』吧，莱格？没你想的那么好受。他们把我押回牢房，把一大块敷料敷在我肩膀上，我脸朝下躺了一个星期。当然，这影响了我睡觉，不过倒让我想了很多。我想的是，伊曼纽尔，让那个害我挨鞭子的人出一千英镑一鞭，也不算过分。」
 莱格的嘴唇扭曲成一个冷笑。
-“哦，你是想要‘黑钱’，是吗？一万五千英镑，这是你的价？”
-“一万五千英镑我能干不少事，莱格。我可以出国玩个痛快——也许，在乡下买栋房子。”
-“达特穆尔（Dartmoor）怎么了？”伊曼纽尔吼道。“你从我这儿拿不到一万五千英镑——一万五千分钱都拿不到，一粒沙子也拿不到。滚开！”
+「哦，你是想要『黑钱』，是吗？一万五千英镑，这是你的价？」
+「一万五千英镑我能干不少事，莱格。我可以出国玩个痛快——也许，在乡下买栋房子。」
+「达特穆尔（Dartmoor）怎么了？」伊曼纽尔吼道。「你从我这儿拿不到一万五千英镑——一万五千分钱都拿不到，一粒沙子也拿不到。滚开！」
 他猛地向前一冲，那人闪到一边。他已经看到了老人手里的东西。
 
 ===Original===
@@ -93,10 +93,10 @@ A thought struck Emanuel Legge, and he walked slowly back to the man, and his to
 
 ===Chinese===
 莱格经过时转过身，侧身对着他，随时警惕任何攻击。
-“你的枪不错，莱格，”那个罪犯慢吞吞地说。“也许哪天我会碰到你，到那时你就没机会拔枪了。”
+「你的枪不错，莱格，」那个罪犯慢吞吞地说。「也许哪天我会碰到你，到那时你就没机会拔枪了。」
 伊曼纽尔·莱格突然想到一个主意，他慢慢走回那人身边，语气温和，甚至带有安抚意味。
-“闹什么闹，芬纳？我没有出卖你。有六七个人看见你用棍子打了那个狱警。”
-“但那六七个人没站出来作证，对吧？”芬纳愤怒地问。“当时只有我一个囚犯，狱警一个也看不见。”
+「闹什么闹，芬纳？我没有出卖你。有六七个人看见你用棍子打了那个狱警。」
+「但那六七个人没站出来作证，对吧？」芬纳愤怒地问。「当时只有我一个囚犯，狱警一个也看不见。」
 
 ===Original===
 “That’s a long time ago,” said Emanuel after a pause. “You’re not going to make any trouble now, are you? Fifteen thousand pounds is out of the question. It is ridiculous to ask me for that. But if a couple of hundred will do you any good, why, I’ll send it to you.”
@@ -110,15 +110,15 @@ Emanuel memorised the address.
 “It will be there at ten o’clock,” he said. “You’re a mug to quarrel with me. I could put you on to a job where you could have made not fifteen, but twenty thousand.”
 
 ===Chinese===
-“那是很久以前的事了，”伊曼纽尔停顿了一下说。“你现在不想再惹麻烦了吧？一万五千英镑是不可能的。你向我要这个太荒谬了。不过，如果几百英镑能帮上你忙，我可以派人送去。”
-“我现在就要，”芬纳说。
-“你现在拿不到，因为我不带现金，”伊曼纽尔回答。“告诉我你住哪儿，明早我派人送去。”
+「那是很久以前的事了，」伊曼纽尔停顿了一下说。「你现在不想再惹麻烦了吧？一万五千英镑是不可能的。你向我要这个太荒谬了。不过，如果几百英镑能帮上你忙，我可以派人送去。」
+「我现在就要，」芬纳说。
+「你现在拿不到，因为我不带现金，」伊曼纽尔回答。「告诉我你住哪儿，明早我派人送去。」
 芬纳犹豫了。他甚至没想到能要到几百英镑，这让他惊讶。
-“我住在温伯恩街（Wimborne Street）皮姆利科区（Pimlico）的罗顿公寓（Rowton House）。”
-“用真名？”
-“用芬纳的名字，”对方回避道，“这对你来说够了吧。”
+「我住在温伯恩街（Wimborne Street）皮姆利科区（Pimlico）的罗顿公寓（Rowton House）。」
+「用真名？」
+「用芬纳的名字，」对方回避道，「这对你来说够了吧。」
 伊曼纽尔记下了地址。
-“十点钟会送到，”他说。“你跟我吵架真是蠢。我能给你找一桩差事，不是一万五，而是两万英镑。”
+「十点钟会送到，」他说。「你跟我吵架真是蠢。我能给你找一桩差事，不是一万五，而是两万英镑。」
 
 ===Original===
 All the anger had died out of the burglar’s tone when he asked:
@@ -130,10 +130,10 @@ Opening a drawer of his desk, he took out a small bunch of keys, the duplicates 
 
 ===Chinese===
 窃贼的语气完全软了下来，问道：
-“在哪儿？”
-“伯克利广场有一栋房子，”伊曼纽尔迅速说出了门牌号。
+「在哪儿？」
+「伯克利广场有一栋房子，」伊曼纽尔迅速说出了门牌号。
 他想起了那处烫手山芋般的房产，真是天意。他也知道，此刻那房子除了看管人空无一人。
-“在这儿等着，”他说完，回到俱乐部，上了三楼他那间小办公室。
+「在这儿等着，」他说完，回到俱乐部，上了三楼他那间小办公室。
 他打开书桌抽屉，拿出一小串钥匙，是原先那串钥匙在他手时偷偷配的。他发现芬纳还在原地等着。
 
 ===Original===
@@ -143,10 +143,10 @@ The man jingled the keys in his hand.
 “Because it’s not my graft,” said Emanuel. “I’m running straight now. But I want my cut, Fenner. Don’t run away with any idea that you’re getting this for nothing. You’ve got a couple of nights to do the job; after that, you haven’t the ghost of a chance, because the family will be coming back.”
 
 ===Chinese===
-“钥匙给你。房子是空的。我们的人借了钥匙，临阵退缩了。保险箱里有价值八千英镑的珠宝——你不可能错过。就在主客厅——在展示柜里——去看看吧。还有值一大笔钱的银器。”
+「钥匙给你。房子是空的。我们的人借了钥匙，临阵退缩了。保险箱里有价值八千英镑的珠宝——你不可能错过。就在主客厅——在展示柜里——去看看吧。还有值一大笔钱的银器。」
 那人把钥匙在手里晃得叮当作响。
-“你为什么不去拿，伊曼纽尔？”
-“因为那不是我的地盘，”伊曼纽尔说。“我现在走正道了。但我要分一份，芬纳。别以为你白捡。你有两晚时间下手；之后，你连一丝机会都没有了，因为那家人就要回来了。”
+「你为什么不去拿，伊曼纽尔？」
+「因为那不是我的地盘，」伊曼纽尔说。「我现在走正道了。但我要分一份，芬纳。别以为你白捡。你有两晚时间下手；之后，你连一丝机会都没有了，因为那家人就要回来了。」
 
 ===Original===
 “But why do you give it to me?” asked Fenner, still suspicious.
@@ -156,11 +156,11 @@ The man jingled the keys in his hand.
 “I’ll think about it,” said the man, and turned away without another word.
 
 ===Chinese===
-“但你为什么给我？”芬纳仍然怀疑。
-“因为没有别人了，”这个回答几乎令人信服。“也许珠宝根本不在那儿，”伊曼纽尔坦率地接着说。“可能已经被拿走了。但银器多的是。如果我能找到合适的人，就不会给你——我怀疑你是否能分我一份。”
-“你会拿到你的份，”对方粗声说。“我明知你是个告密鬼还来干这事，真是傻瓜，但我认了。如果你敢在这事上耍花招，伊曼纽尔，我会杀了你。我是认真的。”
-“我听腻了关于我被杀的传闻，”伊曼纽尔平静地说。“你不想干就算了。明早我会派人送几百英镑给你，这就是我能为你做的全部。把钥匙还我。”
-“我再想想，”那人说完，头也不回地走了。
+「但你为什么给我？」芬纳仍然怀疑。
+「因为没有别人了，」这个回答几乎令人信服。「也许珠宝根本不在那儿，」伊曼纽尔坦率地接着说。「可能已经被拿走了。但银器多的是。如果我能找到合适的人，就不会给你——我怀疑你是否能分我一份。」
+「你会拿到你的份，」对方粗声说。「我明知你是个告密鬼还来干这事，真是傻瓜，但我认了。如果你敢在这事上耍花招，伊曼纽尔，我会杀了你。我是认真的。」
+「我听腻了关于我被杀的传闻，」伊曼纽尔平静地说。「你不想干就算了。明早我会派人送几百英镑给你，这就是我能为你做的全部。把钥匙还我。」
+「我再想想，」那人说完，头也不回地走了。
 
 ===Original===
 It was one o’clock, and Emanuel went back to the club, working the automatic lift himself to the second floor.
@@ -172,10 +172,10 @@ Behind the porter’s desk was a small switchboard, and he thrust in the two plu
 
 ===Chinese===
 一点钟了，伊曼纽尔回到俱乐部，自己操作自动电梯到了二楼。
-“人都走了吗，史蒂文斯？”他问。
+「人都走了吗，史蒂文斯？」他问。
 门房忍住一个哈欠，摇了摇头。
-“有一位女士和一位先生”——他加重了“先生”这个词——“在8号房。他们从九点就开始吵架。现在该吵完了吧。”
-“把我办公室接到交换机，”伊曼纽尔说。
+「有一位女士和一位先生」——他加重了「先生」这个词——「在8号房。他们从九点就开始吵架。现在该吵完了吧。」
+「把我办公室接到交换机，」伊曼纽尔说。
 门房办公桌后面有个小交换机，他插上两个插头。很快，指示灯显示伊曼纽尔接通了。
 
 ===Original===
@@ -185,8 +185,8 @@ Mr. Legge had many friends amongst the minor members of the Criminal Investigati
 
 ===Chinese===
 莱格先生在刑事调查部（Criminal Investigation Department）的低级警员中有很多朋友。结交他们并不便宜，但在某些场合极其有用。那晚，伊曼纽尔运气不错，他在办公室找到了希尔托警长（Sergeant Shilto）。剧院发生了一起珠宝失窃案，警长正忙得不可开交。
-“是你吗，希尔托？”莱格压低声音问。“我是马尼莱格（Manileg）。”他报上了自己的电报地址，这也是这类敏感谈判时用的化名。
-“是马尼莱格先生吗？”警官警觉地问，因为伊曼纽尔不轻易给警察总部打电话，除非有不寻常的事。
+「是你吗，希尔托？」莱格压低声音问。「我是马尼莱格（Manileg）。」他报上了自己的电报地址，这也是这类敏感谈判时用的化名。
+「是马尼莱格先生吗？」警官警觉地问，因为伊曼纽尔不轻易给警察总部打电话，除非有不寻常的事。
 
 ===Original===
 “Do you want a cop—a real one?” asked Legge in a voice little above a whisper. “There’s a man named Fenner—”
@@ -195,7 +195,7 @@ Mr. Legge had many friends amongst the minor members of the Criminal Investigati
 He hung up the receiver and smiled. The simplicity of the average criminal always amused Emanuel Legge.
 
 ===Chinese===
-“你想要一条线索——真的线索吗？”莱格的声音几乎轻不可闻。“有个人叫芬纳——”
-“那个老囚犯（old lag）？”希尔托问。“对，我今天见过他。他干什么了？”
-“他要去偷点银器，伯克利广场973号。你守在前门：可能会看到他进去。你要小心，因为他有枪。如果你动作快，能赶在他前面到。晚安。”
+「你想不想抓个真罪犯——立上一功？」莱格的声音几乎轻不可闻。「有个人叫芬纳——」
+「那个老囚犯（old lag）？」希尔托问。「对，我今天见过他。他干什么了？」
+「他要去偷点银器，伯克利广场973号。你守在前门：可能会看到他进去。你要小心，因为他有枪。如果你动作快，能赶在他前面到。晚安。」
 他放下听筒，微微一笑。普通罪犯的头脑简单总让伊曼纽尔·莱格觉得好笑。

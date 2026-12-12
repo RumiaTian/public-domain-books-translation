@@ -92,7 +92,8 @@ Almasta had said this to please him, though it was not true. For she knew that m
 “O Abdullah, you are simple, and you believe all things!” cried Almasta. “But I heard of him in Basrah.”
 
 ===Chinese===
-“你夸的这个哈立德又是什么人？”阿尔玛斯塔问，“我在宫里住过，替他妻子梳过头，他渴了是我端水给他喝的，他的奸滑我岂能不如你清楚？他是你们部落的人吗？他的家世你数着指头数得上来吗——从他数到他祖父，一直数到伊斯玛仪和易卜拉欣（Abraham）？还是他是你认得的部落里的人，他的世世代代你也知道？可有人叫过他哈立德·伊本·穆罕默德，或哈立德·伊本·阿卜杜拉？他可曾提起过他父亲？他父亲这会儿多半正在喝滚水，黑天使正抡着铁锤砸他的头呢。可他口口声声说自己是从沙漠里来的。那么你们这些沙漠里的人，其实不认得沙漠，因为你们不知道他从哪里来。可偏偏有人知道，他就怕这些人，怕他们说出实话来毁了他。”
+
+“你夸的这个哈立德又是什么人？”阿尔玛斯塔问，“我在宫里住过，替他妻子梳过头，他渴了是我端水给他喝的，他的奸滑我岂能不如你清楚？他是你们部落的人吗？他的家世你数着指头数得上来吗——从他数到他祖父，一直数到伊斯玛仪和易卜拉希姆（Abraham）？还是他是你认得的部落里的人，他的世世代代你也知道？可有人叫过他哈立德·伊本·穆罕默德，或哈立德·伊本·阿卜杜拉？他可曾提起过他父亲？他父亲这会儿多半正在喝滚水，黑天使正抡着铁锤砸他的头呢。可他口口声声说自己是从沙漠里来的。那么你们这些沙漠里的人，其实不认得沙漠，因为你们不知道他从哪里来。可偏偏有人知道，他就怕这些人，怕他们说出实话来毁了他。”
 
 “这些都是没影儿的闲话，”阿卜杜拉说，“苏丹若没有查问过他的家世，会把女儿和你说的那些财宝全都许给这样一个人吗？就算苏丹没对我们说起这事，哈立德自己也闭口不言，那必定有他们的缘故。说不定哈立德家族同里雅得的哪位大人物之间有血仇，他说出父亲的名字，就有性命之忧。安拉知道。这不关我们的事。”
 
@@ -133,11 +134,12 @@ Then Abdullah laughed aloud.
 “Who shall deliver over the Bedouin to a white-faced people, who live on boiled chestnuts and ride astride of a camel? And when a man has got a kingdom, why should he give it up to anyone, except under force?”
 
 ===Chinese===
+
 “他是个出了名的人物，也是个强盗，”阿尔玛斯塔答道，“因为他是波斯人，是什叶派，暗地里向阿里祷告。他作下的无法无天的事太多，整个波斯都悬了重赏买他的脑袋，他便逃进了阿拉伯，凭着他的胆大和奸猾娶了泽霍瓦。如今他立下了密约，要把内志王国出卖给波斯人。”
 
 阿卜杜拉听了放声大笑。
 
-“谁能把贝都因人交到一群面粉脸色的货色手里——靠煮栗子过活、跨骑骆驼的民族？再说，一个人既已得了王国，若不是迫于刀兵，为什么要把他让给旁人？”
+“谁能把贝都因人交到一群面粉脸色的货色手里——靠煮栗子过活、跨骑骆驼的民族？再说，一个人既已得了王国，若不是迫于刀兵，为什么要把它让给旁人？”
 
 ===Original===
 “There is a reason for this, too,” Almasta answered unabashed. “For the King of the Persians, whom they call the Padeshah, has an only daughter, of great beauty, and Khaled is to receive her in marriage as the price of Nejed. Then he will by treachery destroy the Padeshah’s sons and will inherit Persia also, as he has inherited Nejed; and after that he will make war upon the Romans in Stamboul and will become the master of the whole world.”

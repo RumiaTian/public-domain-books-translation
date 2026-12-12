@@ -1,4 +1,4 @@
-## VI The Bad News Came After the Coffee / 六 咖啡过后，噩耗传来
+## VI The Bad News Came After the Coffee / 第六章 咖啡过后，噩耗传来
 
 ===Original===
 The last clatter of silverware and dishes ceased as the native servants finished clearing the table. There was a remaining clatter of cups and saucers; liqueur-glasses tinkled, and an occasional cigarette-lighter clicked. At the head table, the voices seemed louder.
@@ -12,7 +12,7 @@ The last clatter of silverware and dishes ceased as the native servants finished
 ===Chinese===
 土著仆役收拾完餐桌，银餐具和碟盘的最后一阵磕碰声终于停了。杯碟的脆响犹在；利口酒杯叮叮当当，打火机偶尔咔哒一响。主桌上，人声似乎更响亮了些。
 
-“……这事我一毫索尔都不喜欢。”斯基尔克驻军司令、准将巴尼·莫德科维茨正对他右手边的女士说。“他们温顺得邪门。如今再没人冲你喊「Znidd suddabit!」（土佬语咒骂）了。再没人把四根大拇指全塞进嘴里朝你晃手指了。再没人当着你的面在人行道上便溺了。他们只是站在那儿打量你，活像农夫在圣诞节前一个星期打量一只火鸡——偏偏这种样子，我不喜欢！”
+“……这事我一毫索尔都不喜欢。”斯基尔克驻军司令、准将巴尼·莫德科维茨正对他右手边的女士说。“他们温顺得邪门。如今再没人冲你喊‘Znidd suddabit!’（土佬语咒骂）了。再没人把四根大拇指全塞进嘴里朝你晃手指了。再没人当着你的面在人行道上便溺了。他们只是站在那儿打量你，活像农夫在圣诞节前一个星期打量一只火鸡——偏偏这种样子，我不喜欢！”
 
 “哦，胡扯！”坐在首席的斯基尔克驻扎代理朱尔斯·基夫尼嚷道。“你们当兵的全一个样——多包涵，冯·施利希滕将军，”他朝主宾那边点了点头。“他们要是不对你打躬作揖、不让开人行道给你过，你们就说他们无礼、欠教训；他们要是让了，你们又说他们图谋叛乱。”
 
@@ -48,7 +48,7 @@ The last clatter of silverware and dishes ceased as the native servants finished
 ===Chinese===
 “我倒怀疑，那项太空港提案背后的用意，是不是把我们调到基加克集中起来，好让奥格齐尔德一记闷棍把我们全体端掉。”桌子下首有人这么猜测。
 
-“哦，奥格齐尔德还没疯到会试那一手。”“毕宿五”号的德克·普林斯鲁中校宣称。“他至多逍遥十二个月——消息传到地球，再等一支联邦太空海军特混舰队开到这儿，前后正好这么些时间。到那时候，这个星系里从内到外、直到水蛇座β第七行星的轨道，到处飘的都是一小块一小块带放射性的土佬。”
+“哦，奥格齐尔德还没疯到会试那一手。”「毕宿五」号的德克·普林斯鲁中校宣称。“他至多逍遥十二个月——消息传到地球，再等一支联邦太空海军特混舰队开到这儿，前后正好这么些时间。到那时候，这个星系里从内到外、直到水蛇座β第七行星的轨道，到处飘的都是一小块一小块带放射性的土佬。”
 
 “这话不假。”冯·施利希滕表示同意。“问题在于：奥格齐尔德知道这一点吗？我怀疑他连有个地球都不信。”
 
@@ -86,7 +86,7 @@ The last clatter of silverware and dishes ceased as the native servants finished
 
 “拉基德近来放的口风，诸位当然知道。”郑立上校插话。“他差不多等于明说：尼福尔海姆是我们的老家；我们在这儿经营产粮的那些农场，还有孔克地峡上和从这里到格兰克之间的那些常绿种植带，就是把本地一切生灵逐出这颗行星、把这行星改造成我们自家家园的第一步。”
 
-“再说，那种想法不是那野蛮人自己想出来的；他是从奥格齐尔德那号人那儿贩来的。”黑胡子准将补充道。“你们知道，尼福尔海姆轨道上的主基地差不多自给自足，有水培园圃和动物组织培养槽；又比「城」级飞船大出足够多，足可冒充一个小世界。是啊，奥格齐尔德那号人，或者此地的菲尔克德王，轻而易举就会认定那是我们的母星。”
+“再说，那种想法不是那野蛮人自己想出来的；他是从奥格齐尔德那号人那儿贩来的。”黑胡子准将补充道。“你们知道，尼福尔海姆轨道上的主基地差不多自给自足，有水培园圃和动物组织培养槽；又比‘城’级飞船大出足够多，足可冒充一个小世界。是啊，奥格齐尔德那号人，或者此地的菲尔克德王，轻而易举就会认定那是我们的母星。”
 
 “可坎卡德王当时谈的正是……”保拉·昆顿刚起了个头。
 
@@ -116,7 +116,7 @@ The last clatter of silverware and dishes ceased as the native servants finished
 
 “我敢打赌，他八成也读斯坦利-布朗。”秀吉·奥利里说。“昆顿小姐，您这趟坎卡德城之行观感如何？还觉得克拉冈人是文化上的杂种吗？”
 
-“哎呀，他们了不起极了！我压根没想到会见到那样的东西。他们像是把能从我们这儿拿的都拿了去，然后以此为基础，用我们的技术接着发展出一套自己的文化。比如那几门大炮，他们自建的、管它叫「山脊炮台」的那几门。那不是地球火炮的仿制品。看着不像我们的活儿，摸上去也没有我们活儿的那种手感。还有天文台上那架望远镜，”她接着说，“也是他们自己造的吗？”
+“哎呀，他们了不起极了！我压根没想到会见到那样的东西。他们像是把能从我们这儿拿的都拿了去，然后以此为基础，用我们的技术接着发展出一套自己的文化。比如那几门大炮，他们自建的、管它叫‘山脊炮台’的那几门。那不是地球火炮的仿制品。看着不像我们的活儿，摸上去也没有我们活儿的那种手感。还有天文台上那架望远镜，”她接着说，“也是他们自己造的吗？”
 
 ===Original===
 “Yes, all we furnished was a couple of textbooks on lens-grinding and telescope-design, and a book on optics. You see, when we made that deal with them, they realized that we weren’t any better fighters than they were; we just had better weapons. To have the same kind of weapons, they’d have to learn to make them, and once they began studying technology, they found that they had to study science. Weapon-making was the entering-wedge; after that, they found that they could use the same skills to make anything else they wanted. Give them another century or so and they’ll be one of the great races of the galaxy.”

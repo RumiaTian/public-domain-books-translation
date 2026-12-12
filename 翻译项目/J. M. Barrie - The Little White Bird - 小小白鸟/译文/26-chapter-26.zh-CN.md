@@ -12,7 +12,7 @@ It was heady work, for the saucy words showed their design plainly through the v
 Having thus briefly introduced us, he turned his attention to the electric light, and switched it on and off so rapidly that, as was very fitting, Mary and I may be said to have met for the first time to the accompaniment of flashes of lightning. I think she was arrayed in little blue feathers, but if such a costume is not seemly, I swear there were, at least, little blue feathers in her too coquettish cap, and that she was carrying a muff to match. No part of a woman is more dangerous than her muff, and as muffs are not worn in early autumn, even by invalids, I saw in a twink, that she had put on all her pretty things to wheedle me. I am also of opinion that she remembered she had worn blue in the days when I watched her from the club-window. Undoubtedly Mary is an engaging little creature, though not my style. She was paler than is her wont, and had the touching look of one whom it would be easy to break. I daresay this was a trick. Her skirts made music in my room, but perhaps this was only because no lady had ever rustled in it before. It was disquieting to me to reflect that despite her obvious uneasiness, she was a very artful woman.
 
 ===Chinese===
-亲爱的读者，就在昨天下午——巴巴拉（Barbara）出生整整三周之后——我完成了这本书，即便如此也还没有完全结束，因为还剩一篇献词，我兴冲冲地动笔了。我想我从未如此愉快过；事实上，我认为我写这本书就是为了有借口写那篇献词。
+亲爱的读者，就在昨天下午——芭芭拉（Barbara）出生整整三周之后——我完成了这本书，即便如此也还没有完全结束，因为还剩一篇献词，我兴冲冲地动笔了。我想我从未如此愉快过；事实上，我认为我写这本书就是为了有借口写那篇献词。
 
 "夫人，"（我俏皮地写道）"我无意在您面前得意洋洋，但若不把这本小作品献给您，那我就显得对命运的讽刺过于迟钝了。因为它的诞生源于您，在您更有雄心壮志的日子里，您曾想亲自写下那只小白鸟的故事。您为何如此早早地离开了巢穴，这不该由我来追问。现在看来，您当时正忙于别的事。总之，夫人，您选择了更轻松的路，满足于得到了那只鸟。请允许我通过呈上这篇献词指出，在此期间，我已成为了这本书的父亲？您得到的是影子，而我得到了实质。相信您会以基督徒的精神接受我这份小小的礼物，此致，亲爱的夫人"等等。
 
@@ -50,7 +50,7 @@ She began to talk of my adventures with David in the Gardens, and of some little
 
 "夫人，"我看准时机说，"这正是您一生的缩影。"说着，我把她按进了我的扶手椅。
 
-她开始谈起我在花园里和大卫的冒险经历，以及一些我没有在这里提到的小事——那些我在心情不佳时为她做过的事。她的声音像她的手笼一样柔软。她还有一种动人的发音方式，把所有的"r"都发成"w"，就像仙女们那样。"所以，"她说，"既然您不肯来接受我的感谢，我就亲自来感谢您了。"于是她非常诚恳地感谢了我。她还把手笼里抽出一只手来，虽然她在微笑，眼睛却湿润了。
+她开始谈起我在花园里和大卫的冒险经历，以及一些我没有在这里提到的小事——那些我在心情不佳时为她做过的事。她的声音像她的手笼一样柔软。她还有一种动人的发音方式，把所有的"r"都发成"w"，就像仙子们那样。"所以，"她说，"既然您不肯来接受我的感谢，我就亲自来感谢您了。"于是她非常诚恳地感谢了我。她还从手笼里抽出一只手来，虽然她在微笑，眼睛却湿润了。
 
 "呸，夫人，"我绝望地说，但我没有握她的手。
 
@@ -144,15 +144,15 @@ I was very much taken aback.
 ===Chinese===
 这消除了我进一步责备玛丽的一切欲望，我感到一种不同寻常的亲近感。
 
-"如果我真的那么想过一小会儿——"她继续说，带着一个不稳定的微笑。
+"如果我真的那么想过一小会儿——"她继续说，带着一丝勉强的微笑。
 
 "想过什么？"我问，但没有必要的锋芒。
 
 "我们刚才谈的那个，"她回答，有些畏缩，但又原谅了我。"如果我曾经那么想过，那在它持续的时候，它对我是很美好的，而它只持续了很短的时间。我早就确信，您对我的善意是出于别的原因。"
 
-"夫人，"我非常诚恳地说，"我不知道是什么原因。我对您的关心，起初是一件非常脆弱甚至自私的东西，但也并非完全自私，因为我想最初打动我的，是那位小家庭教师沿着帕尔摩尔街（Pall Mall）去见她的情人时那欢快的步态。被人爱慕对您来说似乎是一件无比美好的事，所以我想您最好继续被爱下去。也许，自从我通过丢一封信帮助过您一次后，我就被帮助您是多么容易这件事迷住了，因为您必须知道，我这个人二十多年来一直选择了最轻松的路。"
+"夫人，"我非常诚恳地说，"我不知道是什么原因。我对您的关心，起初是一件非常脆弱甚至自私的东西，但也并非完全自私，因为我想最初打动我的，是那位小家庭教师沿着帕尔马尔街（Pall Mall）去见她的情人时那欢快的步态。被人爱慕对您来说似乎是一件无比美好的事，所以我想您最好继续被爱下去。也许，自从我通过丢一封信帮助过您一次后，我就被帮助您是多么容易这件事迷住了，因为您必须知道，我这个人二十多年来一直选择了最轻松的路。"
 
-她摇摇头，笑了。"我向上帝保证，"我向她保证道，"我想不出别的原因了。"
+她摇摇头，笑了。"以我的灵魂起誓，"我向她担保道，"我想不出别的原因了。"
 
 "一颗善良的心，"她说。
 
@@ -198,9 +198,9 @@ I suppose my look admonished her, for she continued apologetically but still as 
 
 "是的，"她坦率地同意道，"我知道。"然后令我惊讶的是，她得意洋洋地补充道："但我得到了。"
 
-我想我的表情告诫了她，因为她带着歉意继续说道，但仍然仿佛真的认为自己的职业生涯是一段浪漫传奇："我知道我不配得到它，但我得到了。"
+我想我的表情告诫了她，因为她带着歉意继续说道，但仍然仿佛真的认为自己的人生是一段浪漫传奇："我知道我不配得到它，但我得到了。"
 
-"哦，夫人，"我责备地叫道，"您想想。您没有得到那个最重要的东西。"我看见她在心里数着那些最重要的东西——她了不起的丈夫和他默默无闻的成功、大卫（David）、巴巴拉，以及她珠宝盒里其他微不足道的珍藏。
+"哦，夫人，"我责备地叫道，"您想想。您没有得到那个最重要的东西。"我看见她在心里数着那些最重要的东西——她了不起的丈夫和他默默无闻的成功、大卫（David）、芭芭拉，以及她珠宝盒里其他微不足道的珍藏。
 
 "我想我得到了，"她说。
 

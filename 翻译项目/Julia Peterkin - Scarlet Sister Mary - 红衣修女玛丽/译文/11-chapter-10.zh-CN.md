@@ -1,4 +1,4 @@
-## X / 十
+## X / 第十章
 
 ===Original===
 Maum Hannah kept Unex while Mary picked cotton all the week until Saturday, when she washed the clothes early and ironed them all before noon. She was starting to the spring to fetch water to scour before night when Doll, July’s sister, came by. When she saw Mary still working she burst out laughing, “How-come you duh scour when evybody else is pleasurin? How-come so?”

@@ -2,8 +2,7 @@
 
 ## I The Silicone World / 第一部分 硅酮世界
 
-1
- The Star and Its Most Important Planet / 恒星及其最重要的行星
+### 1 The Star and Its Most Important Planet / 1 恒星及其最重要的行星
 
 ===Original===
 The planet is named Uller (it seems that when interstellar travel was developed, the names of Greek Gods had been used up, so those of Norse gods were used). It is the second planet of the star Beta Hydri, right angle 0:23, declension −77:32, G0 (solar) type star, of approximately the same size as Sol; distance from Earth, 21 light years.
@@ -15,8 +14,7 @@ The axis of Uller is in the same plane as the orbit, so that at a certain time o
 乌勒尔沿一条近乎正圆的轨道绕它运行，距离为 100,000,000 英里，因此比地球略冷一点。一年的长度与地球上大体相当。一天则有 26 个小时。
 乌勒尔的自转轴与公转轨道同处一个平面，因此一年之中总有某个时节，北极正对太阳，而到了轨道的另一端，又恰好背对太阳。结果便是被极度放大的四季。两极的温度高可至 120°C，低可至 −80°C。赤道一带则终年保持在 10°C 上下。冬夏两季狂风大作，从炎热的极区刮向寒冷的极区；春秋两季则少风。两极的景象一年之间从烤炙的荒漠变为覆满固态 CO2 的冰川。赤道地区则终年都有游离态的水存在。
 
-2
- Solar Movement as Seen from Uller / 从乌勒尔所见的太阳运行
+### 2 Solar Movement as Seen from Uller / 2 从乌勒尔所见的太阳运行
 
 ===Original===
 As seen from the north pole—no sun is visible on January 1. On April 1, it bisects the horizon all day, swinging completely around. April 1 to July 1, it continues swinging around, gradually rising in the sky, the spiral converging to its center at the zenith, which it reaches July 1. From July 1 to October 1 the spiral starts again, spreading out from the center until on October 1 it bisects the horizon again. On October 1 night arrives to stay until April 1.
@@ -26,8 +24,7 @@ At the equator, the sun is visible bisecting the southern horizon for all 26 hou
 从北极看——1 月 1 日，太阳不可见。到 4 月 1 日，它终日为地平线所平分，环天整整一周。从 4 月 1 日到 7 月 1 日，它继续环行，逐日升上天空，螺旋一圈圈向中心收拢，至 7 月 1 日收于天顶。从 7 月 1 日到 10 月 1 日，螺旋重新开始，自中心向外张开，到 10 月 1 日再次为地平线所平分。10 月 1 日起，长夜降临，一直停留到来年 4 月 1 日。
 在赤道处，1 月 1 日全天 26 个小时里，太阳都半沉半露，横切于南面地平线上。从 1 月 1 日到 4 月 1 日，太阳开始在夜间沉到地平线以下，白昼则升得更高。在这整段日子里，它升降的时刻始终如一，只是从东南方升起，在西南方落下。正午时分，它在南天一天比一天高，到 4 月 1 日，便从正东升起，经天顶而过，在正西落下。从 4 月 1 日到 7 月 1 日，它的正午位置转而向北、逐日降低，到 7 月 1 日，终日可见，为北面地平线所平分。
 
-3
- Chemistry and Geology of Uller / 乌勒尔的化学与地质
+### 3 Chemistry and Geology of Uller / 3 乌勒尔的化学与地质
 
 ===Original===
 Calcium and chlorine are rarer than on earth, sodium is somewhat commoner. As a result of the shortage of calcium there is a higher ration of silicates to carbonates than exists on earth. The water is slightly alkaline and resembles a very dilute solution of sodium silicate (water glass). It would have a pH of 8.5 and tastes slightly soapy. Also, when it dries out it leaves a sticky, and then a glassy, crackly film. Rocks look fairly earthlike, but the absence or scarcity of anything like limestone is noticeable. Practically all the sedimentary rocks are of the sandstone type.
@@ -37,8 +34,7 @@ All rivers are seasonal, running from the polar regions to the central seas in t
 钙和氯比地球上少见，钠则略多。由于钙的短缺，这里硅酸盐与碳酸盐之比高于地球上的情形。水呈弱碱性，类似一种极稀的硅酸钠（水玻璃）溶液，pH 值当在 8.5 上下，尝起来略带皂味。而且水干之后，会留下一层先是发黏、继而变得如玻璃般酥脆的薄膜。岩石看上去与地球上的相当相似，但石灰岩之类或绝迹或稀少，颇为显眼。沉积岩几乎清一色都是砂岩一类。
 所有河流都是季节性的，只在春天从极区流向中部的诸海，直到极冠完全干涸方止。
 
-4
- Animal Life / 动物
+### 4 Animal Life / 4 动物
 
 ===Original===
 As on Earth life arose in the primitive waters and with a carbon base, but because of the abundance of silicone, there was a strong tendency for the microscopic organisms to develop silicate exoskeletons, like diatoms. The present invertebrate animal life of the planet is of this type and is confined to the equatorial seas. They run from amoeba-like objects to things like crayfish, with silicate skeletons. Later, some species of them started taking silicone into their soft tissues, and eventually their carbon-chain compounds were converted to silicone type chains, from
@@ -58,8 +54,7 @@ The dominant pure silicone animals only could become mobile and venture far from
 这些纯硅酮动物由于几乎坚不可摧，把碳基动物诛灭殆尽——只留下较小的种类——又把那些折中类型当作残遗，赶进了偏僻的角落。它们演化成一种鱼类般的动物，长着很大的鳔，以补偿硅酮组织相当高的密度；陆生动物正是由这类鱼演化而来。由于密度高、体重沉，它们往往低伏于地面，模样颇像爬行动物。为了分散沉重的负荷，通常生着三对足。石英甲壳与硅酮组织之间并无截然的分界线，这一方渐渐融入那一方。
 唯有占统治地位的纯硅酮动物才能四处活动，远赴乌勒尔气候温和的赤道区域之外闯荡，因为它们既不会冻僵发硬，也不会因酷热而失能。请注意，这里的一切动物都是冷血的，体温与环境温度之差微不足道。而正因为这些动物是硅酮构成的，它们不会像受冻的蛇那样变得迟钝。
 
-5
- Plant Life / 植物
+### 5 Plant Life / 5 植物
 
 ===Original===
 The plants are of the carbon-metabolism, silicate-shell type, like the primitive animals. They spread out from the equator as far as they could go before the baking polar summers killed them. They have normal seasonal growth in the temperate zones and remain dormant and frozen in the winter. At the poles there is no vegetation, not because of the cold winter, but because of the hot summer. The winter winds frequently blow over dead trees and roll them as far as the equatorial seas. Other dead vegetation, because of the highly silicious water, always gets petrified unless it is eaten first. What with the quartz-speckled hides of the living vegetation and the solid quartz of the dead, a forest is spectacular.
@@ -73,8 +68,7 @@ Further note that the animals cannot digest plants when they are cold. They can 
 
 ## II The Fluorine Planet / 第二部分 氟星
 
-1
- The Star and Planet / 恒星与行星
+### 1 The Star and Planet / 1 恒星与行星
 
 ===Original===
 The planet named Niflheim is the fourth planet of Nu Puppis, right angle 6:36, declension −43:09; B8 type star, blue-white and hot, 148 light years distant from Earth, which will require a speed in excess of light to reach it.
@@ -86,8 +80,7 @@ The gravity of Niflheim is approximately 1 g, the atmospheric pressure approxima
 尼福尔海姆距其主星 462,000,000 英里，略短于木星到我们太阳的距离。因此它接收的能量总量并不算太大，但所得到的能量位势很高，其中很大一部分位于紫外及更高的频段。（当心未获警示的人员会被晒出货真价实的特级灼伤，等等。）
 尼福尔海姆的重力约为 1 个 g，气压约为 1 个大气压，平均环境温度约为 −60°C，即 −76°F。
 
-2
- Atmosphere / 大气
+### 2 Atmosphere / 2 大气
 
 ===Original===
 The oxidizer in the atmosphere is free fluorine (F2) in a rather low concentration, about 4 or 5 percent. With it appears a mad collection of gases. There are a few inert diluents, such as N2 (nitrogen), argon, helium, neon, etc., but the major fraction consists of CF4 (carbon tetrafluoride), BF3 (boron trifluoride), SiF4 (silicon tetrafluoride), PF5 (phosphorous pentafluoride), SF6 (sulphur hexafluoride) and probably others. In other words, the fluorides of all the nonmetals that can form fluorides. The phosphorous pentafluoride rains out when the weather gets cold. There is also free oxygen, but no chlorine. That would be liquid except in very hot weather. It sometimes appears combined with fluorine in chlorine trifluoride. The atmosphere has a slight yellowish tinge.
@@ -95,8 +88,7 @@ The oxidizer in the atmosphere is free fluorine (F2) in a rather low concentrati
 ===Chinese===
 大气中的氧化剂是游离氟（F2），浓度相当低，约 4% 到 5%。伴随它出现的，是五花八门的一大群怪气体。其中有少量惰性稀释气体，如 N2（氮气）、氩、氦、氖等，但主要成分是 CF4（四氟化碳）、BF3（三氟化硼）、SiF4（四氟化硅）、PF5（五氟化磷）、SF6（六氟化硫），可能还有别的。换句话说，凡是能生成氟化物的非金属，它们的氟化物这里一应俱全。天气转冷时，五氟化磷便化作雨落下来。此外还有游离氧，却没有氯。氯这东西除非在极热的天气，否则本该是液体。它有时与氟化合，以三氟化氯的姿态现身。大气略带一抹淡黄。
 
-3
- Soil and Geology / 土壤与地质
+### 3 Soil and Geology / 3 土壤与地质
 
 ===Original===
 Above the metallic core of the planet, the lithosphere consists exclusively of fluorides of the metals. There are no oxides, sulfides, silicates or chlorides. There are small deposits of such things as bromine trifluoride, but these have no great importance. Since fluorides are weak mechanically, the terrain is flattish. Nothing tough like granite to build mountains out of. Since the fluoride ion is colorless, the color of the soil depends upon the predominant metal in the region. As most of the light metals also have colorless ions, the colored rocks are rather rare.
@@ -104,8 +96,7 @@ Above the metallic core of the planet, the lithosphere consists exclusively of f
 ===Chinese===
 在该行星的金属核心之上，岩石圈全由金属氟化物构成。没有氧化物、硫化物、硅酸盐，也没有氯化物。有三氟化溴之类的小型矿床，但无足轻重。氟化物机械强度低，因此地形相当平缓。没有花岗岩那样坚硬的东西可用来堆山造岭。氟离子无色，故土壤的颜色取决于当地占主导的金属。而大多数轻金属的离子同样无色，所以带色的岩石颇为罕见。
 
-4
- The Waters Under the Earth / 地下之水
+### 4 The Waters Under the Earth / 4 地下之水
 
 ===Original===
 They consist of liquid hydrofluoric acid (HF). It melts at −83° C and boils at 19.4° C. In it are dissolved varying quantities of metallic and nonmetallic fluorides, such as boron trifluoride, sodium fluoride, etc. When the oceans and lakes freeze, they do so from the bottom up, so there is no layer of ice over free liquid.
@@ -113,8 +104,7 @@ They consist of liquid hydrofluoric acid (HF). It melts at −83° C and boils a
 ===Chinese===
 这些水由液态的氢氟酸（HF）构成。氢氟酸在 −83°C 熔化，在 19.4°C 沸腾。其中溶有数量不等的金属与非金属氟化物，如三氟化硼、氟化钠等。海洋与湖泊冻结时，是从底往上冻的，因此自由液体的表面不会有冰层覆盖。
 
-5
- Plants and Plant Metabolism / 植物与植物代谢
+### 5 Plants and Plant Metabolism / 5 植物与植物代谢
 
 ===Original===
 The plants function by photosynthesis, taking HF as water from the soil, and carbon tetrafluoride as the equivalent of carbon dioxide from the air to produce chain compounds, such as:
@@ -124,8 +114,7 @@ and at the same time liberating free fluorine. This reaction could only take pla
 植物靠光合作用运作：从土壤中摄取 HF 充当水分，从空气中摄取四氟化碳充当二氧化碳的等价物，以生成链状化合物，例如：
 ——与此同时释放出游离氟。这一反应只可能发生在接收大量紫外线的行星上，因为分解四氟化碳与氢氟酸，需要的能量实在太多。植物体内的催化剂（顶替叶绿素中镁的职位）是镍。这些植物色彩各异，它们的金属取自土壤。
 
-6
- Animals and Animal Metabolism / 动物与动物代谢
+### 6 Animals and Animal Metabolism / 6 动物与动物代谢
 
 ===Original===
 Animals depend upon two main reactions for their energy, and for the construction of their harder tissues. The soft tissues are about the same as the plant molecules, but the hard tissues are produced by the reaction:
@@ -137,8 +126,7 @@ The blood catalyst metal is titanium, which results in colorless arterial blood 
 ——反应产物是一种骨骼与外壳皆由特氟隆（teflon）构成的生物。想拿它派什么用场，可不容易。硅藻死后留下一层层特氟隆粉末的地层。主要的能量反应则是：
 血液中的催化金属是钛；钛在三价与四价之间来回跳变，于是动脉血无色，静脉血呈紫色。
 
-7
- Effect on Intruding Items / 对闯入之物的影响
+### 7 Effect on Intruding Items / 7 对闯入之物的影响
 
 ===Original===
 Water decomposes into oxygen and hydrofluoric acid. All organic matter (earth type) converts into oxygen, carbon tetrafluoride, hydrofluoric acid, etc., with more or less speed. A rubber gas mask lasts about an hour. Glass first frosts and then disappears. Plastics act like rubber, only a little slower. The heavy metals, iron, nickel, copper, monel, etc., stand up well, forming an insoluble coat of fluorides at first and then doing nothing else.
@@ -146,8 +134,7 @@ Water decomposes into oxygen and hydrofluoric acid. All organic matter (earth ty
 ===Chinese===
 水会分解成氧和氢氟酸。一切（地球型）有机物都会或快或慢地转化为氧、四氟化碳、氢氟酸等物。橡胶防毒面具大约撑得了一个钟头。玻璃先结出霜面，继而整个消失。塑料的表现与橡胶相仿，只是慢上一些。重金属——铁、镍、铜、蒙乃尔合金（monel）等——则挺得住，先形成一层不溶的氟化物包衣，此后便再无变化。
 
-8
- Why Go There? / 为何要去那里？
+### 8 Why Go There? / 8 为何要去那里？
 
 ===Original===
 Large natural crystals of fluorides, such as calcium difluoride, titanium tetrafluoride, zirconium tetrafluoride, are extremely useful in various forms of optical instruments. Uranium appears as uranium hexafluoride, all ready for the diffusion process. Compounds of such nonmetals as boron are obtainable from the atmosphere in high purity with very little trouble. All metallurgy must be electrical. There are considerable deposits of beryllium, and they occur in high concentration in its ores.
@@ -663,7 +650,7 @@ Von Schlichten had the radiophone and was calling the command car at the scene o
 ===Chinese===
 冯·施利希滕抓起无线电话，呼叫暴乱现场的那辆指挥车。接电话的是驾驶中士。
 
-“我是冯·施利希滕；向佩多尔斯基上尉致意，告诉他立即彻底搜查事发现场正前方那栋房子和两侧相邻的宅子。供他参考：那是基卢克的房子。让他查找哈灵顿总督（Governor-General Harrington）那条牧羊犬的踪迹，或者其他任何一直失踪的地球动物的踪迹——比方说那只山羊，或者那几只兔子。还有，我要基卢克押解归案，要活的，要还能受审的。我会再派些部队，或者治安队，过去帮你们。”他把话筒递给姆赞圭。“这一头就交给你了，地米；哪些人抽得开身，你清楚。”
+“我是冯·施利希滕；向佩多尔斯基上尉致意，告诉他立即彻底搜查事发现场正前方那栋房子和两侧相邻的宅子。供他参考：那是基卢克的房子。让他查找哈灵顿总督（Governor-General Harrington）那条牧羊犬的踪迹，或者其他任何一直失踪的地球动物的踪迹——比方说那只山羊，或者那几只兔子。还有，我要基卢克押解归案，要活的，要还能受审的。我会再派些部队，或者宪兵队，过去帮你们。”他把话筒递给姆赞圭。“这一头就交给你了，地米；哪些人抽得开身，你清楚。”
 
 “可是，这到底……？”姑娘刚要开口。
 
@@ -733,7 +720,7 @@ Von Schlichten dropped ash from his cigarette into the tray that served all thre
 ===Chinese===
 冯·施利希滕换上一身崭新制服，坐在希德尼·哈灵顿办公室的桌子一端；哈灵顿与副总督埃里克·布朗特隔着桌子对坐，当中是乌勒尔棋盘那三英尺的圆盘面。哈灵顿执白，也就是居中之位。头发沙色、年轻得多的布朗特执黑，他的棋子正从外缘毫不留情地步步围拢。
 
-「那么，后来怎么样？」哈灵顿问。
+“那么，后来怎么样？”哈灵顿问。
 
 冯·施利希滕把香烟上的烟灰弹进三人合用的烟灰盘里。
 
@@ -745,11 +732,11 @@ He watched Blount move one of his pieces and nodded approvingly. “The riot’s
 “Or else Gurgurk wants them to use for patronage,” Blount added. “He’s been building quite a political organization, lately. Getting ready to shove Jaikark off the throne, I’d say.”
 
 ===Chinese===
-「没什么大事，」他答道。「基卢克一看见我的车降落，撒腿就溜了。我们抓了他几个下三滥的喽啰，眼下正在受审，不过我看他们说不出什么我们还不知道的事。那条狗原先养在屋后一间披棚里；已经被转移了，多半是基卢克刚一把他的打手帮召来就挪走了。至少还有一只兔子，前些时候也在这宅子里养过。山羊则毫无踪影。」
+“没什么大事，”他答道。“基卢克一看见我的车降落，撒腿就溜了。我们抓了他几个下三滥的喽啰，眼下正在受审，不过我看他们说不出什么我们还不知道的事。那条狗原先养在屋后一间披棚里；已经被转移了，多半是基卢克刚一把他的打手帮召来就挪走了。至少还有一只兔子，前些时候也在这宅子里养过。山羊则毫无踪影。”
 
-他看着布朗特走了一枚子，赞许地点点头。「暴乱已经压下去了，」他接着说，「城里我们还留着两个连的克拉冈人，外加约莫一打飞行吉普，在从第八十街到第六十四街、从滨水区到第八大道的地段巡逻。另外还有相当于一个团的贾伊卡克王步兵——长矛手、弩手，再加少量步枪手——以及他那两支编制超大的骑兵连，帮着把场面按住。他们正不分青红皂白地大抓人。当然，这又是给贾伊卡克的宫廷宠臣添奴隶。」
+他看着布朗特走了一枚子，赞许地点点头。“暴乱已经压下去了，”他接着说，“城里我们还留着两个连的克拉冈人，外加约莫一打飞行吉普，在从第八十街到第六十四街、从滨水区到第八大道的地段巡逻。另外还有相当于一个团的贾伊卡克王步兵——长矛手、弩手，再加少量步枪手——以及他那两支编制超大的骑兵连，帮着把场面按住。他们正不分青红皂白地大抓人。当然，这又是给贾伊卡克的宫廷宠臣添奴隶。”
 
-「要不然，就是古古尔克想把这批人留作自己笼络人心的本钱，」布朗特补充道。「他近来正在搭一个颇为像样的政治组织。依我看，这是准备把贾伊卡克从王座上掀下去。」
+“要不然，就是古古尔克想把这批人留作自己笼络人心的本钱，”布朗特补充道。“他近来正在搭一个颇为像样的政治组织。依我看，这是准备把贾伊卡克从王座上掀下去。”
 
 ===Original===
 Harrington pushed one of his pieces out along a radial line toward the rim. Blount promptly took a pawn, which, under Ulleran rules, entitled him to a second move. He shifted another piece, a sort of combination knight and bishop, to threaten the piece Harrington had moved.
@@ -761,9 +748,9 @@ Harrington pushed one of his pieces out along a radial line toward the rim. Blou
 ===Chinese===
 哈灵顿把一枚棋子沿辐射线朝外缘推出。布朗特随即吃掉一兵——按乌勒尔棋规，吃兵者有权再走一步。他又挪动另一枚棋子——一种马象合体的角色——去威胁哈灵顿走出的那枚子。
 
-「噢，古古尔克可不敢来这一手，」总督说。「他知道我们不会让他得逞。我们在贾伊卡克王身上下的本钱太大了。」
+“噢，古古尔克可不敢来这一手，”总督说。“他知道我们不会让他得逞。我们在贾伊卡克王身上下的本钱太大了。”
 
-「那古古尔克干吗一直资助这个该死的拉基德？」布朗特急忙插上一子隔挡，非要问个明白。「古古尔克的政策路线无非两条：要么动手把贾伊卡克掀下王座、自己夺权；要么就得扶持贾伊卡克稳坐王座。我们在出钱供养贾伊卡克。拉基德一直在鼓吹这场圣战，既反地球人，也反我们掌控的贾伊卡克。而古古尔克一直在出钱供养拉基德……」
+“那古古尔克干吗一直资助这个该死的拉基德？”布朗特急忙插上一子隔挡，非要问个明白。“古古尔克的政策路线无非两条：要么动手把贾伊卡克掀下王座、自己夺权；要么就得扶持贾伊卡克稳坐王座。我们在出钱供养贾伊卡克。拉基德一直在鼓吹这场圣战，既反地球人，也反我们掌控的贾伊卡克。而古古尔克一直在出钱供养拉基德……”
 
 ===Original===
 “You haven’t any proof of that,” Harrington protested.
@@ -773,11 +760,11 @@ Harrington pushed one of his pieces out along a radial line toward the rim. Blou
 “Personally, I think Gurgurk’s plan is something like this: Rakkeed will stir up anti-Terran sentiment here in Konkrook, and direct it against our puppet, Jaikark, as well as against us,” Blount said. “When the outbreak comes, Jaikark will be killed, and then Gurgurk will step in, seize the Palace, and use the Royal army to put down the revolt that he’s incited in the first place. That will put him in the position of the friend of the Company, and most of his dupes will be rounded up and sold as slaves, and King Gurgurk’ll pocket the proceeds. The only question is, will Rakkeed let himself be used that way? I think Rakkeed’s bigger than Gurgurk ever can be. And more of a threat to the Company. Everywhere we turn, Rakkeed’s at the bottom of whatever happens to be wrong. This business, for instance; Keeluk’s one of Rakkeed’s followers.”
 
 ===Chinese===
-「你可拿不出任何证据，」哈灵顿抗议道。
+“你可拿不出任何证据，”哈灵顿抗议道。
 
-「我的情报处拿得出，」冯·施利希滕插话。「金额、日期，还有经手把钱转给拉基德的中间人的名字，我们都能一一列出。埃里克这话说得千真万确。」
+“我的情报处拿得出，”冯·施利希滕插话。“金额、日期，还有经手把钱转给拉基德的中间人的名字，我们都能一一列出。埃里克这话说得千真万确。”
 
-「依我个人看，古古尔克的盘算大致是这样：拉基德会在孔克鲁克这里煽起反地球人的情绪，把这股情绪既引向我们的傀儡贾伊卡克，也引向我们，」布朗特说。「等暴乱一发，贾伊卡克就会被杀，古古尔克随即出手，夺取王宫，动用王家军队去平定这场本来就是他煽起来的叛乱。这么一来，他便坐上了公司之友的位置，而他那些受骗的喽啰，大多数会被一网打尽、卖作奴隶，古古尔克王则把进账揣进腰包。唯一的问题是：拉基德肯让人这么利用吗？依我看，拉基德的格局，是古古尔克一辈子也够不着的。对公司而言，他也是更大的威胁。我们走到哪儿，哪儿出了岔子，追到根上总有拉基德。就拿这桩事来说——基卢克就是拉基德的党羽。」
+“依我个人看，古古尔克的盘算大致是这样：拉基德会在孔克鲁克这里煽起反地球人的情绪，把这股情绪既引向我们的傀儡贾伊卡克，也引向我们，”布朗特说。“等暴乱一发，贾伊卡克就会被杀，古古尔克随即出手，夺取王宫，动用王家军队去平定这场本来就是他煽起来的叛乱。这么一来，他便坐上了公司之友的位置，而他那些受骗的喽啰，大多数会被一网打尽、卖作奴隶，古古尔克王则把进账揣进腰包。唯一的问题是：拉基德肯让人这么利用吗？依我看，拉基德的格局，是古古尔克一辈子也够不着的。对公司而言，他也是更大的威胁。我们走到哪儿，哪儿出了岔子，追到根上总有拉基德。就拿这桩事来说——基卢克就是拉基德的党羽。”
 
 ===Original===
 “Eric, you have Rakkeed on the brain!” Harrington exclaimed impatiently, then moved the threatened piece counterclockwise on the circle where he had placed it. “He’s just a barbarian caravan-driver.”
@@ -789,13 +776,13 @@ Eric Blount moved the piece that had taken Harrington’s pawn.
 “Rakkeed has no following, except among the rabble.” Harrington puffed furiously at his pipe, trying to figure the best protection for his king.
 
 ===Chinese===
-「埃里克，你满脑子都是拉基德！」哈灵顿不耐烦地叫道，一面把受威胁的那枚子沿它所在的圆圈逆时针挪开。「他不过是个蛮子商队赶牲口的。」
+“埃里克，你满脑子都是拉基德！”哈灵顿不耐烦地叫道，一面把受威胁的那枚子沿它所在的圆圈逆时针挪开。“他不过是个蛮子商队赶牲口的。”
 
 埃里克·布朗特走动了那枚吃掉哈灵顿之兵的棋子。
 
-「你的王告急了，」他提醒道。「而希特勒当年也不过是个裱糊匠。」
+“你的王告急了，”他提醒道。“而希特勒当年也不过是个裱糊匠。”
 
-「拉基德没有追随者，除了那帮地痞贱民。」哈灵顿猛抽着烟斗，琢磨怎么给自家的王寻一条最稳妥的护身之路。
+“拉基德没有追随者，除了那帮地痞贱民。”哈灵顿猛抽着烟斗，琢磨怎么给自家的王寻一条最稳妥的护身之路。
 
 ===Original===
 “You just think he hasn’t,” Blount retorted. “Here in Konkrook, he’s always entertained by one or another of the big ship-owning nobles. They probably deprecate his table-manners, but they just love his politics. And the same thing at Keegark, and at the Free Cities along the Eastern Shore.”
@@ -805,11 +792,11 @@ Eric Blount moved the piece that had taken Harrington’s pawn.
 “You sure this spy wasn’t just romancing?” Harrington asked. “You get so confounded many wild stories about Rakkeed. Three days after he was reported here at Konkrook, he was reported at Skilk, five thousand miles away, said to be having an audience with King Firkked.”
 
 ===Chinese===
-「那只是你以为没有，」布朗特反唇相讥。「就在这孔克鲁克，回回款待他的，不是这个就是那个拥船巨室的大贵族。他们多半看不上他的餐桌做派，可爱极了他的政治主张。基加克如此，东岸一线的自由城邦也是如此。」
+“那只是你以为没有，”布朗特反唇相讥。“就在这孔克鲁克，回回款待他的，不是这个就是那个拥船巨室的大贵族。他们多半看不上他的餐桌做派，可爱极了他的政治主张。基加克如此，东岸一线的自由城邦也是如此。”
 
-「拉基德上一回来孔克鲁克，做的是基加克大使的客人，」冯·施利希滕说。「情报处这条消息，出自我们安插在使馆仆役中的一个密探。」
+“拉基德上一回来孔克鲁克，做的是基加克大使的客人，”冯·施利希滕说。“情报处这条消息，出自我们安插在使馆仆役中的一个密探。”
 
-「你敢担保这密探不是在瞎编？」哈灵顿问。「关于拉基德的天方夜谭多得要命。这边刚报他现身孔克鲁克，三天后又报他在五千英里外的斯基尔克，据说正蒙菲尔克德王召见。」
+“你敢担保这密探不是在瞎编？”哈灵顿问。“关于拉基德的天方夜谭多得要命。这边刚报他现身孔克鲁克，三天后又报他在五千英里外的斯基尔克，据说正蒙菲尔克德王召见。”
 
 ===Original===
 “No mystery to that,” von Schlichten said. “He travels on our ships, in disguise, coolie-class, on the geek-deck.”
@@ -819,11 +806,11 @@ Eric Blount moved the piece that had taken Harrington’s pawn.
 “Worries me, too. I’m fond of that mutt, and God only knows what sort of stuff he’s been getting to eat. And I hate to think of why those geeks stole him, too.”
 
 ===Chinese===
-「这没什么可怪的，」冯·施利希滕说。「他坐我们的船旅行，化了装，买苦力舱的票，蹲在土佬甲板上。」
+“这没什么可怪的，”冯·施利希滕说。“他坐我们的船旅行，化了装，买苦力舱的票，蹲在土佬甲板上。”
 
-「哪回要是能叫他在船上栽个跟头就好了，」布朗特说着又走一步。「下层甲板某个装货口，完全可能因为疏忽没上锁，他呢，也就完全可能在五千英尺上下一脚踩空，栽出船外。」他看着哈灵顿走了一步看似毫无意义、实则暗藏机锋的棋。「席德，这条狗的破事让我心里发毛。」
+“哪回要是能叫他在船上栽个跟头就好了，”布朗特说着又走一步。“下层甲板某个装货口，完全可能因为疏忽没上锁，他呢，也就完全可能在五千英尺上下一脚踩空，栽出船外。”他看着哈灵顿走了一步看似毫无意义、实则暗藏机锋的棋。“席德，这条狗的破事让我心里发毛。”
 
-「我也发毛。我喜欢那条狗，天知道它这一向吃进去的是些什么玩意儿。还有，那些土佬为什么要偷它——我也不敢往深里想。」
+“我也发毛。我喜欢那条狗，天知道它这一向吃进去的是些什么玩意儿。还有，那些土佬为什么要偷它——我也不敢往深里想。”
 
 ===Original===
 “Well, at risk of seeming heartless, I’m not so much worried for Stalin as I am about why Keeluk was hiding him, and why he was willing to murder the only two Terrans in Konkrook who trust him, to prevent our finding out that he had him.”
@@ -833,11 +820,11 @@ Eric Blount moved the piece that had taken Harrington’s pawn.
 Blount looked up sharply. “Ritual killing?” he asked. “Or sympathetic magic?”
 
 ===Chinese===
-「这么说吧，哪怕显得我没心没肺：我担心的与其说是斯大林的安危，不如说是基卢克为什么要把他藏起来，为什么为了不让我们发现这事，竟肯谋杀孔克鲁克全城仅有的两个信任他的地球人。」
+“这么说吧，哪怕显得我没心没肺：我担心的与其说是斯大林的安危，不如说是基卢克为什么要把他藏起来，为什么为了不让我们发现这事，竟肯谋杀孔克鲁克全城仅有的两个信任他的地球人。”
 
-「一位基卢克先生，神职人员，」冯·施利希滕引述道。他就着旧烟点起一支新烟，随手把烟蒂摁灭。「说不定基卢克神父要斯大林，是为了做圣事。」
+“一位基卢克先生，神职人员，”冯·施利希滕引述道。他就着旧烟点起一支新烟，随手把烟蒂摁灭。“说不定基卢克神父要斯大林，是为了做圣事。”
 
-布朗特霍地抬起头。「仪式杀祭？」他问。「还是交感巫术？」
+布朗特霍地抬起头。“仪式杀祭？”他问。“还是交感巫术？”
 
 ===Original===
 Von Schlichten shrugged. “Take your choice. Maybe Rakkeed wanted the dog, to kill before a congregation of his followers, killing us by proxy, or in effigy. Or maybe they think we worship Stalin, and getting control of him would give them power over us. I wish we knew a little more about Ulleran psychology.”
@@ -847,11 +834,11 @@ That wasn’t the first time he’d made that wish. Even if sex weren’t the pa
 “One thing,” Blount said. “It doesn’t take any Ulleran psychologist to know that about eighty percent of them hate us poisonously.”
 
 ===Chinese===
-冯·施利希滕耸耸肩。「随你挑。也许是拉基德想要那条狗，好当着他满堂信徒的面宰了它，算是借手要我们的命，或是杀我们的替身草人。也许他们以为我们崇拜斯大林，控制了他，就等于攥住了拿捏我们的把柄。真希望我们对乌勒尔人的心理能多知道一点。」
+冯·施利希滕耸耸肩。“随你挑。也许是拉基德想要那条狗，好当着他满堂信徒的面宰了它，算是借手要我们的命，或是杀我们的替身草人。也许他们以为我们崇拜斯大林，控制了他，就等于攥住了拿捏我们的把柄。真希望我们对乌勒尔人的心理能多知道一点。”
 
 这个愿望，他不是头一回许了。即便性并非古代弗洛伊德学派信奉的那种压倒一切的心理因素，它也是极端重要的一环；而在乌勒尔，地球人心理学的那些基本概念大半都无从谈起。可与此同时，寻常一个乌勒尔人，心里的情结与神经症，恐怕多得能让弗洛伊德自言自语；他们沉溺的种种勾当，更是连克拉夫特-埃宾（Krafft-Ebing）见了都要毛发倒竖。
 
-「有一点，」布朗特说。「这用不着什么乌勒尔心理学家：他们十个里头约莫八个，恨我们恨得入骨。」
+“有一点，”布朗特说。“这用不着什么乌勒尔心理学家：他们十个里头约莫八个，恨我们恨得入骨。”
 
 ===Original===
 “Oh, rubbish!” Harrington blew the exclamation out around his pipe-stem with a gush of smoke. “A few fanatics hate us, and a few merchants who lost money when we replaced this primitive barter economy of theirs, but nine-tenths of them have benefited enormously from us, and continue to benefit.﻿ ﻿…”
@@ -861,11 +848,11 @@ That wasn’t the first time he’d made that wish. Even if sex weren’t the pa
 “Yes, this spaceport proposition of King Orgzild of Keegark looks like it, now doesn’t it?” Harrington retorted. “He hates and resents us so much that he’s offered us a spaceport at his city.﻿ ﻿…”
 
 ===Chinese===
-「哦，胡扯！」哈灵顿含着烟斗嘴，一口烟气把这句斥骂喷了出来。「恨我们的，不过是一小撮狂热分子，外加几个商人——我们废了他们那套原始的以物易物经济，叫他们亏了本——可他们十之八九从我们身上得了天大的好处，如今还在继续得好处……」
+“哦，胡扯！”哈灵顿含着烟斗嘴，一口烟气把这句斥骂喷了出来。“恨我们的，不过是一小撮狂热分子，外加几个商人——我们废了他们那套原始的以物易物经济，叫他们亏了本——可他们十之八九从我们身上得了天大的好处，如今还在继续得好处……”
 
-「而且每多得一回好处，就把我们恨得更深一层，」布朗特补上一句。「我们替他们做的每一件事，他们都记恨。」
+“而且每多得一回好处，就把我们恨得更深一层，”布朗特补上一句。“我们替他们做的每一件事，他们都记恨。”
 
-「可不是嘛，基加克的奥格齐尔德王这个航天港提议，正说明他们记恨，对不对？」哈灵顿反唇相讥。「他恨我们、怨我们恨成那样，恨得主动提出在他城里给我们修一座航天港……」
+“可不是嘛，基加克的奥格齐尔德王这个航天港提议，正说明他们记恨，对不对？”哈灵顿反唇相讥。“他恨我们、怨我们恨成那样，恨得主动提出在他城里给我们修一座航天港……”
 
 ===Original===
 “What’s it going to cost him?” Blount asked. “He furnishes the land﻿—sequestered from the estate of some noble he executed for treason﻿—and the labor﻿—all forced. We furnish the structural steel, the machine-equipment, the engineering. We get a spaceport we don’t really need, and he gets all the business it’ll bring to Keegark. Considering the fact that Rakkeed is a welcome guest at his embassy here, and at the Royal Palace at Keegark, I’m beginning to wonder if he isn’t fomenting trouble for us here at Konkrook to make us willing to move our main base to his city.”
@@ -875,11 +862,11 @@ He made a move. Instantly, Harrington slashed out from the middle of the board w
 “Now look whose king’s threatened!” he crowed.
 
 ===Chinese===
-「这要他破费什么？」布朗特问。「地是他出——从一个让他以叛国罪处决的贵族名下抄没来的——劳工也是他出——清一色强征。结构钢、机器设备、工程技术，全是我们出。我们捞到一座自己并不真需要的航天港，他捞到这座港带给基加克的全部生意。再想想，拉基克在这里的基加克使馆是座上宾，到了基加克王宫也是座上宾，我倒犯起了嘀咕：他在孔克鲁克给我们搅的这些乱子，是不是就是要弄得我们甘愿把主基地挪到他城里去。」
+“这要他破费什么？”布朗特问。“地是他出——从一个让他以叛国罪处决的贵族名下抄没来的——劳工也是他出——清一色强征。结构钢、机器设备、工程技术，全是我们出。我们捞到一座自己并不真需要的航天港，他捞到这座港带给基加克的全部生意。再想想，拉基德在这里的基加克使馆是座上宾，到了基加克王宫也是座上宾，我倒犯起了嘀咕：他在孔克鲁克给我们搅的这些乱子，是不是就是要弄得我们甘愿把主基地挪到他城里去。”
 
 他走了一步。哈灵顿立刻用一枚重型全能的棋子从盘心劈杀出去，吃掉一子，接着又走一步。
 
-「现在瞧瞧谁的王告急了！」他得意地叫道。
+“现在瞧瞧谁的王告急了！”他得意地叫道。
 
 ===Original===
 “Yes, I see.” Blount brought a piece clockwise around the board and took the threatening piece, then moved again. “I hope you see whose king’s threatened, now.”
@@ -889,11 +876,11 @@ Harrington swore, reached out to move a piece, and then jerked his hand back as 
 “In fact, Orgzild’s so sure that we’re going to accept his offer that he’s started building two new power-reactors, to handle the additional power-demand that’ll result from the increased business,” Blount continued.
 
 ===Chinese===
-「是，我瞧见了。」布朗特把一枚棋子沿盘面顺时针绕过来，吃掉那枚威胁之子，然后又走一步。「但愿你也瞧见了，现在告急的是谁的王。」
+“是，我瞧见了。”布朗特把一枚棋子沿盘面顺时针绕过来，吃掉那枚威胁之子，然后又走一步。“但愿你也瞧见了，现在告急的是谁的王。”
 
 哈灵顿骂了一句，伸手要动子，又猛地缩手，仿佛那棋子带放射性。有一阵子，他只是坐着喷烟吐雾，两眼死盯着棋盘。
 
-「实际上，奥格齐尔德吃准我们会接受他的提议，都已经动工在建两座新的动力反应堆了，专门应付生意做大之后新增的电力需求，」布朗特接着说。
+“实际上，奥格齐尔德吃准我们会接受他的提议，都已经动工在建两座新的动力反应堆了，专门应付生意做大之后新增的电力需求，”布朗特接着说。
 
 ===Original===
 “Where’s he getting the plutonium?” von Schlichten asked.
@@ -903,11 +890,11 @@ Harrington swore, reached out to move a piece, and then jerked his hand back as 
 “That’s a hell of a lot of plutonium,” Blount said. “I wonder if he mightn’t have some idea of what else plutonium can be used for, beside generating power.”
 
 ===Chinese===
-「他的钚从哪儿来？」冯·施利希滕问。
+“他的钚从哪儿来？”冯·施利希滕问。
 
-「还能从哪儿来？」哈灵顿答道。「他刚从我们手里买了四吨，货就从『比勒陀利亚城』号上交割。」
+“还能从哪儿来？”哈灵顿答道。“他刚从我们手里买了四吨，货就从「比勒陀利亚城」号上交割。”
 
-「四吨钚，可不是个小数目，」布朗特说。「我纳闷的是：除了发电，钚还能派什么用场——这一点，他心里是不是也有点数。」
+“四吨钚，可不是个小数目，”布朗特说。“我纳闷的是：除了发电，钚还能派什么用场——这一点，他心里是不是也有点数。”
 
 ===Original===
 “Oh, God, I hope not!” Harrington exclaimed. “You’re going to get me started seeing burglars under the bed, next.﻿ ﻿…”
@@ -917,11 +904,11 @@ Harrington swore, reached out to move a piece, and then jerked his hand back as 
 “All addressed to Skilkans known to be Rakkeed disciples and rabidly anti-Terran,” von Schlichten replied. “We radioed the list to Skilk; Colonel Cheng-Li, our intelligence man there, teleprinted us back a lot of material on them that looks like the Newgate Calendar. We turned the letters themselves over to Doc Petrie, the Ulleran philology sharp, who is a pretty fair cryptanalyst. He couldn’t find any indications of cipher, but there was a lot of gossip about Keeluk’s friends and parishioners which might have arbitrary code-meanings. I’m going to explain the situation to Miss Quinton, and advise her to have nothing to do with any of the people Keeluk gave her letters to.”
 
 ===Chinese===
-「哦，上帝，可千万别！」哈灵顿叫道。「再这么说下去，你就要弄得我疑神疑鬼，连床底下都开始看见窃贼了……」
+“哦，上帝，可千万别！”哈灵顿叫道。“再这么说下去，你就要弄得我疑神疑鬼，连床底下都开始看见窃贼了……”
 
-「说不定床底下真有窃贼，」布朗特说着，用烟嘴指了指哈灵顿那枚告急的王。「你就不能想点法子吗，席德？」说完他转向冯·施利希滕。「趁还没扯远——基卢克神父交给昆顿那姑娘的那些信，到底是怎么回事？」
+“说不定床底下真有窃贼，”布朗特说着，用烟嘴指了指哈灵顿那枚告急的王。“你就不能想点法子吗，席德？”说完他转向冯·施利希滕。“趁还没扯远——基卢克神父交给昆顿那姑娘的那些信，到底是怎么回事？”
 
-「收信人清一色是斯基尔克人，个个都是挂了号的拉基德门徒、反地球人的死硬狂热分子，」冯·施利希滕答道。「我们把名单用无线电发到了斯基尔克；我们在那边的情报官郑立上校，回传过来他们的一大堆材料，读上去活脱一部《新门监狱纪事》（Newgate Calendar）。信件本身，我们交给了佩特里大夫（Doc Petrie）——乌勒尔语文学的行家，业余还是个不赖的密码分析员。他找不出什么密码的迹象，不过信里谈到基卢克的教友和教区信众的那些闲话，未必没有随意约定的暗码含义。我打算向昆顿小姐说明情况，劝她别跟基卢克托她带信的这些人里任何一个打交道。」
+“收信人清一色是斯基尔克人，个个都是挂了号的拉基德门徒、反地球人的死硬狂热分子，”冯·施利希滕答道。“我们把名单用无线电发到了斯基尔克；我们在那边的情报官郑立上校，回传过来他们的一大堆材料，读上去活脱一部《新门监狱纪事》（Newgate Calendar）。信件本身，我们交给了佩特里大夫（Doc Petrie）——乌勒尔语文学的行家，业余还是个不赖的密码分析员。他找不出什么密码的迹象，不过信里谈到基卢克的教友和教区信众的那些闲话，未必没有随意约定的暗码含义。我打算向昆顿小姐说明情况，劝她别跟基卢克托她带信的这些人里任何一个打交道。”
 
 ===Original===
 Harrington had gotten his king temporarily out of danger, losing a piece doing it.
@@ -933,9 +920,9 @@ Harrington had gotten his king temporarily out of danger, losing a piece doing i
 ===Chinese===
 哈灵顿已让自家的王暂且脱险——代价是折损一子。
 
-「你以为她会听你的？」他问。「地外种族权利协会那帮家伙，自己就是一群该死的狂热分子。在他们那本账上，我们是一伙血手黑心、帝国主义的狗娘养的；我们嘴里说出来的话，一准是希特勒量级的大谎。」
+“你以为她会听你的？”他问。“地外种族权利协会那帮家伙，自己就是一群该死的狂热分子。在他们那本账上，我们是一伙血手黑心、帝国主义的狗娘养的；我们嘴里说出来的话，一准是希特勒量级的大谎。”
 
-「哦，也没到那个地步。那姑娘我今天才头一回见，不过老穆罕默德·费雷拉是个正派汉子。他们那个协会也确实办过不少好事。就说一件吧，伊格德拉西尔（Yggdrasill）星上的债役制就是他们终结的，而在那之前，那地方是什么光景，我可是亲眼见识过的。」
+“哦，也没到那个地步。那姑娘我今天才头一回见，不过老穆罕默德·费雷拉是个正派汉子。他们那个协会也确实办过不少好事。就说一件吧，伊格德拉西尔（Yggdrasill）星上的债役制就是他们终结的，而在那之前，那地方是什么光景，我可是亲眼见识过的。”
 
 ===Original===
 A calculating look came into Harrington’s eye. He puffed slowly at his pipe and slid a piece from the center toward the sector of the board nearest him. Blount whistled softly and made a quick rearrangement.
@@ -947,9 +934,9 @@ A calculating look came into Harrington’s eye. He puffed slowly at his pipe an
 ===Chinese===
 哈灵顿眼里浮起一丝精于算计的神色。他慢条斯理地抽着烟斗，把一枚棋子从盘心推向靠自己最近的那个扇区。布朗特轻轻吹了声口哨，飞快地重新布了防。
 
-「卡洛斯，你方才是不是说，她告诉你她最近要上斯基尔克去？」哈灵顿问。「嘿，这么着——你自己不久也要往那边去，带上那个营的克拉冈人，坐『毕宿五』号。何不请她与你同行？只要你肯上心，你在年轻小姐跟前还是挺有魅力的；再说今天下午你救她于水火，她必然心存感激——这向来是块好地基。兴许你还能顺势栽进去几个念头，叫它们在最见效的地方生根。她来这儿不过三个月——『堪培拉』号从尼福尔海姆抵达至今。你知我知，大家全知道，极地矿区那边有些事，落在不懂当地实情的人眼里，简直就是地狱……」
+“卡洛斯，你方才是不是说，她告诉你她最近要上斯基尔克去？”哈灵顿问。“嘿，这么着——你自己不久也要往那边去，带上那个营的克拉冈人，坐「毕宿五」号。何不请她与你同行？只要你肯上心，你在年轻小姐跟前还是挺有魅力的；再说今天下午你救她于水火，她必然心存感激——这向来是块好地基。兴许你还能顺势栽进去几个念头，叫它们在最见效的地方生根。她来这儿不过三个月——「堪培拉」号从尼福尔海姆抵达至今。你知我知，大家全知道，极地矿区那边有些事，落在不懂当地实情的人眼里，简直就是地狱……”
 
-「唔，有昆顿小姐作伴，这副十字架背起来倒也不算特别沉重，」冯·施利希滕答道。「当然，我什么也不担保……」
+“唔，有昆顿小姐作伴，这副十字架背起来倒也不算特别沉重，”冯·施利希滕答道。“当然，我什么也不担保……”
 
 ===Original===
 The intercom-speaker on the table whistled several times. Harrington swore, laid down his pipe, and got up, brushing ashes from the front of his coat. He flipped a switch and spoke into the box.
@@ -961,9 +948,9 @@ The intercom-speaker on the table whistled several times. Harrington swore, laid
 ===Chinese===
 桌上的内部通话喇叭哨音连响了几声。哈灵顿骂了一句，搁下烟斗起身，掸去上衣前襟的烟灰。他扳下一个开关，对着匣子说话。
 
-「总督，」匣子里一个声音答道，「前面有一队土佬仪仗刚下了水驳船，正沿大路朝公司大楼过来。一个排的贾伊卡克王宫卫队，带步枪；国矛一柄；王辇一乘；约莫三十名土佬贵族，步行；礼辇一乘；再一个排的步枪兵——这最后一样，得您末一个音节报得够快才算有。」
+“总督，”匣子里一个声音答道，“前面有一队土佬仪仗刚下了水驳船，正沿大路朝公司大楼过来。一个排的贾伊卡克王宫卫队，带步枪；国矛一柄；王辇一乘；约莫三十名土佬贵族，步行；礼辇一乘；再一个排的步枪兵——这最后一样，得您末一个音节报得够快才算有。”
 
-「那准是古古尔克，来向我们转达他那酩酊烂醉、泡在酒缸里的土佬王上，对七十二街那场乱子有多么痛心，」哈灵顿说。「礼辇里装的照例是赔偿，按现时行情折算。放古古尔克一行进来，两个步枪排除外；给他配一队我们的克拉冈人作仪仗，他自家那些挎枪的都留在门外。把他们带到接待厅，在那儿候着，等我从谒见厅发信号，再把他们领进去。」
+“那准是古古尔克，来向我们转达他那酩酊烂醉、泡在酒缸里的土佬王上，对七十二街那场乱子有多么痛心，”哈灵顿说。“礼辇里装的照例是赔偿，按现时行情折算。放古古尔克一行进来，两个步枪排除外；给他配一队我们的克拉冈人作仪仗，他自家那些挎枪的都留在门外。把他们带到接待厅，在那儿候着，等我从谒见厅发信号，再把他们领进去。”
 
 ===Original===
 He came back and made a move. Immediately, Blount took one of his pieces, moved again, took another, and made the third move to which he was entitled.
@@ -975,9 +962,9 @@ He came back and made a move. Immediately, Blount took one of his pieces, moved 
 ===Chinese===
 他回到座上走了一步。布朗特应声吃掉他一子，再走一步，又吃一子，然后把他有权走的第三步也走完。
 
-「再走四步，我就将死你，」他预言。「下去之前，把这盘下完如何？」
+“再走四步，我就将死你，”他预言。“下去之前，把这盘下完如何？”
 
-「下完当然好；土佬还怕等？咱们要是不晾他一晾，古古尔克还当咱们在为什么事犯愁呢……天哪！艾瑞克，你可是真把我按在案板上了！」
+“下完当然好；土佬还怕等？咱们要是不晾他一晾，古古尔克还当咱们在为什么事犯愁呢……天哪！埃里克，你可是真把我按在案板上了！”
 
 ## III Four-and-Twenty Geek Heads / 第三章 廿四颗土佬头颅
 
@@ -993,11 +980,11 @@ The Governor-General rose slowly and descended from the dais, advancing to withi
 ===Chinese===
 总督希德尼·哈灵顿（Governor-General Sidney Harrington）坐在谒见厅（Audience Hall）高台的软垫长椅上，左右是冯·施利希滕（von Schlichten）和埃里克·布朗特（Eric Blount）。即便坐在那样的高座上，他看上去也谈不上有什么王者气派——一张常年跑野外的红润脸膛，一蓬参差斑白的小胡子，一件沾满烟斗灰的旧花呢外套，活脱脱就是冯·施利希滕少年时在阿根廷左近那一打乡下绅士邻居中的随便哪一个。不过话说回来，在地球人（Terran）眼里，乌勒尔的任何一位国王，瞧着都像动物园蜥蜴馆里产下的怪胎；哈灵顿会给乌勒尔人（Ulleran）留下个什么印象，实在难以悬揣。
 
-他从外套口袋里掏出那副假腭连舌响器——官方定名「乌勒尔语发音器」（enunciator, Ulleran），俗名就叫土佬语发声器（geek-speaker）——塞进嘴里。冯·施利希滕和布朗特也各自装上，哈灵顿用脚尖踩下地板上的按钮。片刻之后，大厅另一端的两扇大门滑开，孔克鲁克（Konkrook）的显贵们在十二名公司土著军官和一队克拉冈来复枪团（Kragan Rifles）卫兵的随护下走了进来。仪仗队分作两列前进；两列之间，一名赤身露体、重装荷械的土著迈步而行，用全部四只手在身前竖捧着一支华丽的礼矛，矛刃足有三英尺长。那是孔克鲁克的国矛（Spear of State），代表贾伊卡克（Jaikark）王亲临在场。矛后昂首阔步跟着古古尔克（Gurgurk）——相当于孔克鲁克的首相，或者说大维齐尔；他头戴金盔，身上罩着一件金线编成的、状如网眼背心的物件，佩一柄双手长剑、两把专为六指、每指四节的手掌打造的地球自动手枪，外加一对成对的匕首。他早已过了乌勒尔人的盛年——看那口磨损的蛋白石牙齿、皮肤的颜色，还有石英斑点中偏红的色调，约莫七十到八十岁了。未成年的乌勒尔人该是很浅的灰色，腋下发白，石英斑点从白到淡黄不等。古古尔克身后那队贵族的肤色则铺满整个色谱：从一位近乎牡蛎灰的少年亲王，到老格罗格林克（Ghroghrank）——基加克（Keegark）驻节大使，他比古古尔克更黑，红斑也更密。他们个个携带的铁器家伙都跟这位首相不相上下——手枪清一色是地球货，刀剑匕首则多半产自地球本土，或者出自沃隆德（Volund）上地球人经营的钢铁厂。
+他从外套口袋里掏出那副假腭连舌响器——官方定名“乌勒尔语发音器”（enunciator, Ulleran），俗名就叫土佬语发声器（geek-speaker）——塞进嘴里。冯·施利希滕和布朗特也各自装上，哈灵顿用脚尖踩下地板上的按钮。片刻之后，大厅另一端的两扇大门滑开，孔克鲁克（Konkrook）的显贵们在十二名公司土著军官和一队克拉冈来复枪团（Kragan Rifles）卫兵的随护下走了进来。仪仗队分作两列前进；两列之间，一名赤身露体、重装荷械的土著迈步而行，用全部四只手在身前竖捧着一支华丽的礼矛，矛刃足有三英尺长。那是孔克鲁克的国矛（Spear of State），代表贾伊卡克（Jaikark）王亲临在场。矛后昂首阔步跟着古古尔克（Gurgurk）——相当于孔克鲁克的首相，或者说大维齐尔；他头戴金盔，身上罩着一件金线编成的、状如网眼背心的物件，佩一柄双手长剑、两把专为六指、每指四节的手掌打造的地球自动手枪，外加一对成对的匕首。他早已过了乌勒尔人的盛年——看那口磨损的蛋白石牙齿、皮肤的颜色，还有石英斑点中偏红的色调，约莫七十到八十岁了。未成年的乌勒尔人该是很浅的灰色，腋下发白，石英斑点从白到淡黄不等。古古尔克身后那队贵族的肤色则铺满整个色谱：从一位近乎牡蛎灰的少年亲王，到老格罗格林克（Ghroghrank）——基加克（Keegark）驻节大使，他比古古尔克更黑，红斑也更密。他们个个携带的铁器家伙都跟这位首相不相上下——手枪清一色是地球货，刀剑匕首则多半产自地球本土，或者出自沃隆德（Volund）上地球人经营的钢铁厂。
 
 四名奴隶抬着一口用木杠架起、镶嵌华美的箱子走在队尾。执矛人行至大厅正中站定，把那杆礼矛往地上重重一顿。古古尔克上前，在矛后偏左两步处停住；其余贵族在后面约十步处排成两道弧线，其间推推搡搡，为位次先后低声争执，指间拨弄兵刃的声息隐约可闻。唯有格罗格林克和另一名贵族例外——他俩走上前来，在古古尔克身旁站定。冯·施利希滕透过单片眼镜没好气地打量着这一干人等。这么看，席德·哈灵顿倒说不定真有几分王者气象。
 
-总督缓缓起身，走下高台，行进到距国矛十步之内；冯·施利希滕和布朗特随行在侧。冯·施利希滕用眼角余光留意着两名挎五十弹匣自动步枪的克拉冈雇佣兵，看他们不动声色地移到有利位置——必要时可从那里向来客倾泻弹雨，而不致危及地球人。
+总督缓缓起身，走下高台，行进到距国矛十步之内；冯·施利希滕和布朗特随行在侧。冯·施利希滕用眼角余光留意着两名挎五十发弹匣自动步枪的克拉冈雇佣兵，看他们不动声色地移到有利位置——必要时可从那里向来客倾泻弹雨，而不致危及地球人。
 
 ===Original===
 "Welcome, Gurgurk," Harrington gibbered through his false palate. "The Company is honored by this visit."
@@ -1009,11 +996,11 @@ The Governor-General rose slowly and descended from the dais, advancing to withi
 More protocol about welcoming Gorkrink. Then Gurgurk cleared his throat with a series of barking sounds.
 
 ===Chinese===
-"欢迎，古古尔克，"哈灵顿含着假腭叽里咕噜地说。"贵客到此，公司深感荣幸。"
+“欢迎，古古尔克，”哈灵顿含着假腭叽里咕噜地说。“贵客到此，公司深感荣幸。”
 
-"我奉我家王主——至高无上、不可名状的陛下，孔克鲁克及孔克地峡全境之主贾伊卡克十七世——之名而来，"古古尔克尖声咔嗒地说道。"我有幸偕格罗格林克大人同来，他是基加克奥格齐尔德（Orgzild）王驻我家王主宫廷的大使。"
+“我奉我家王主——至高无上、不可名状的陛下，孔克鲁克及孔克地峡全境之主贾伊卡克十七世——之名而来，”古古尔克尖声咔嗒地说道。“我有幸偕格罗格林克大人同来，他是基加克奥格齐尔德（Orgzild）王驻我家王主宫廷的大使。”
 
-格罗格林克在受到得体的欢迎之后说道："而我，有幸由戈克林克（Gorkrink）亲王陪同——他是我主上、皇家帝国至尊奥格齐尔德王陛下派来的特使，此刻正在贵城接收那批动力金属（power-metal）；承蒙公司俯允我家王主购进此物，实属无上荣光。"
+格罗格林克在受到得体的欢迎之后说道：“而我，有幸由戈克林克（Gorkrink）亲王陪同——他是我主上、皇家帝国至尊奥格齐尔德王陛下派来的特使，此刻正在贵城接收那批动力金属（power-metal）；承蒙公司俯允我家王主购进此物，实属无上荣光。”
 
 接着又是欢迎戈克林克的一番仪节。然后，古古尔克发出一连串犬吠似的声响，清了清喉咙。
 
@@ -1027,13 +1014,13 @@ If he weren't doped to the ears, von Schlichten substituted mentally. There was 
 "Within minutes, Your Excellency," von Schlichten replied gravely. "Their promptness, valor, and efficiency were most exemplary."
 
 ===Chinese===
-"我家王主、至高无上不可名状的陛下，正因哀恸而卧不能起，"他庄严地宣告。"若非悲痛如此压倒一切，陛下必当亲身圣驾前来，一抒他的痛心与羞愧——公司的子民，竟在王城街头横遭袭击、身陷险境。"
+“我家王主、至高无上不可名状的陛下，正因哀恸而卧不能起，”他庄严地宣告。“若非悲痛如此压倒一切，陛下必当亲身圣驾前来，一抒他的痛心与羞愧——公司的子民，竟在王城街头横遭袭击、身陷险境。”
 
 他要不是磕药磕到了耳朵根上——冯·施利希滕在心里替他把话改了。当地有一种土产药物，对服用者兼有哈希什、海洛因和育亨宾（yohimbine）三者的复合效力；贾伊卡克和满朝亲贵个个都是瘾君子。那场暴乱，他八成压根就没听说过。
 
-"至高无上不可名状的陛下麾下的士兵极其迅速地赶来援助公司部队，是不是啊，冯·施利希滕将军？"哈灵顿问。
+“至高无上不可名状的陛下麾下的士兵极其迅速地赶来援助公司部队，是不是啊，冯·施利希滕将军？”哈灵顿问。
 
-"几分钟之内就赶到了，总督阁下，"冯·施利希滕郑重答道。"他们的迅捷、骁勇与干练，堪为楷模。"
+“几分钟之内就赶到了，总督阁下，”冯·施利希滕郑重答道。“他们的迅捷、骁勇与干练，堪为楷模。”
 
 ===Original===
 Gurgurk spoke at length, expressing himself as delighted, on behalf of his royal master, at hearing such high praise from so distinguished a soldier. Eric Blount then contributed a short speech, beseeching the gods that the deep and beautiful friendship existing between the Chartered Uller Company and His Sublime etcetera would continue unimpaired, and that His Sublime etcetera would enjoy long life and peaceful reign, managing, by a trick of Konkrookan grammar, to imply that the second would be conditional upon the first. The Keegarkan Ambassador then spoke his piece, expressing on behalf of King Orgzild the deepest regret that the people of the Company should be so molested, and managing to hint that things like that simply didn't happen at Keegark.
@@ -1063,13 +1050,13 @@ They walked back from the door, whence they had escorted the delegation, and sto
 "Wait a moment," von Schlichten told the sergeant. Then he disgorged and pouched his geek-speaker. "See that head, there?" he asked, rolling it over with his toe. "I killed that geek, myself, with my pistol, while Them and Hid were getting Ferriera into the car. Miss Quinton killed that one with the bolo; see where she chopped him on the back of the neck? The cut that took off the head was a little low, and missed it. And Hid O'Leary stuck a knife in that one." He walked around the rug, turning heads over with his foot. "This was cut-rate head-payment; they just slashed off two-dozen heads at the scene of the riot. I don't like this butchery of worn-out slaves and petty thieves any better than anybody else, but this I don't like either. Six months ago, Gurgurk wouldn't have tried to pull anything like this. Now he's laughing up his nonexistent sleeve at us."
 
 ===Chinese===
-古古尔克又发表了一通长篇演说，身后众贵族低声应和，此起彼落——这是标准程序，还配有一句现成的俏皮话，叫「土佬合唱团」（geek chorus，戏仿「希腊合唱队」）——随后席德·哈灵顿致答辞。冯·施利希滕直挺挺地站着熬完全套冗文缛节，一直等到它终于收场。
+古古尔克又发表了一通长篇演说，身后众贵族低声应和，此起彼落——这是标准程序，还配有一句现成的俏皮话，叫“土佬合唱团”（geek chorus，戏仿“希腊合唱队”）——随后席德·哈灵顿致答辞。冯·施利希滕直挺挺地站着熬完全套冗文缛节，一直等到它终于收场。
 
 他们从大门那边踱了回来——方才就是在门口送走代表团的——站定脚，俯视地毯上那些蜥蜴般的头颅。哈灵顿提高嗓门，唤来一名克拉冈中士，此公四条手臂上都漆着军衔角标。
 
-"把这堆臭烂货抬出去，塞进焚化炉，"他下令道。"你们谁要是觉得自己能把这块地毯和这口箱子拾掇干净，尽管拿去好了。"
+“把这堆臭烂货抬出去，塞进焚化炉，”他下令道。“你们谁要是觉得自己能把这块地毯和这口箱子拾掇干净，尽管拿去好了。”
 
-"且慢，"冯·施利希滕对中士说。随即他吐出土佬语发声器，装回袋里。"看见那颗脑袋没有？"他用脚尖把一颗头翻过来。"那个土佬是我亲自动用手枪打死的，当时地米（Them）和希德（Hid）正把费雷拉往车上抬。那颗是昆顿小姐（Miss Quinton）用波洛砍刀（bolo）砍的；看见她劈在他后颈上的那一刀没有？后来割下头颅的那一刀低了那么一点，没落在同一个地方。还有那颗，是希德·奥利里（Hid O'Leary）捅了一刀的。"他绕着地毯走，用脚把头颅一颗颗翻看过去。"这是打折的头颅赔付；他们不过是暴乱现场胡乱剁了两打脑袋交差。拿超龄奴隶和小毛贼开刀的这番屠戮，我不比任何人看得惯；可如今这一手，我同样看不惯。半年之前，古古尔克绝不敢来这一套。如今他正躲在那并不存在的袖管里，冲我们窃笑呢。"
+“且慢，”冯·施利希滕对中士说。随即他吐出土佬语发声器，装回袋里。“看见那颗脑袋没有？”他用脚尖把一颗头翻过来。“那个土佬是我亲自动用手枪打死的，当时地米（Them）和希德（Hid）正把费雷拉往车上抬。那颗是昆顿小姐（Miss Quinton）用波洛砍刀（bolo）砍的；看见她劈在他后颈上的那一刀没有？后来割下头颅的那一刀低了那么一点，没落在同一个地方。还有那颗，是希德·奥利里（Hid O'Leary）捅了一刀的。”他绕着地毯走，用脚把头颅一颗颗翻看过去。“这是打折的头颅赔付；他们不过是暴乱现场胡乱剁了两打脑袋交差。拿超龄奴隶和小毛贼开刀的这番屠戮，我不比任何人看得惯；可如今这一手，我同样看不惯。半年之前，古古尔克绝不敢来这一套。如今他正躲在那并不存在的袖管里，冲我们窃笑呢。”
 
 ===Original===
 "That's what I've been preaching, all along," Eric Blount took up after him. "These geeks need having the fear of Terra thrown into them."
@@ -1081,13 +1068,13 @@ They walked back from the door, whence they had escorted the delegation, and sto
 "My God!" Harrington exploded. "Don't let me hear that kind of talk again! We're not conquistadores; we're employees of a business concern, here to make money honestly, by exchanging goods and services with these people. …"
 
 ===Chinese===
-"这话我一直都在讲，"埃里克·布朗特接过话头。"这帮土佬，就得把对地球的恐惧狠狠打进他们骨头里去。"
+“这话我一直都在讲，”埃里克·布朗特接过话头。“这帮土佬，就得把对地球的恐惧狠狠打进他们骨头里去。”
 
-"哦，胡扯，埃里克；你跟这儿的卡洛斯（Carlos）一样不成器！"哈灵顿啧啧连声。"再往下说，你就要主张咱们该废黜贾伊卡克、自己接管全局了。"
+“哦，胡扯，埃里克；你跟这儿的卡洛斯（Carlos）一样不成器！”哈灵顿啧啧连声。“再往下说，你就要主张咱们该废黜贾伊卡克、自己接管全局了。”
 
-"哦？这个主意又有什么不好？"冯·施利希滕诘问。"你当我们办不到？咱们的克拉冈人冲贾伊卡克那支军队，就像快中子穿过厕纸。"
+“哦？这个主意又有什么不好？”冯·施利希滕诘问。“你当我们办不到？咱们的克拉冈人冲贾伊卡克那支军队，就像快中子穿过厕纸。”
 
-"我的天！"哈灵顿炸了。"这种话别让我再听见一遍！咱们不是征服者（conquistadores）；咱们是一家商号的雇员，到这儿来，是要靠同这些人交换货物与劳务、老老实实挣钱来的。……"
+“我的天！”哈灵顿炸了。“这种话别让我再听见一遍！咱们不是征服者（conquistadores）；咱们是一家商号的雇员，到这儿来，是要靠同这些人交换货物与劳务、老老实实挣钱来的。……”
 
 ===Original===
 He turned and walked away, out of the Audience Hall, leaving von Schlichten and Blount to watch the removal of the geek-heads.
@@ -1101,11 +1088,11 @@ Von Schlichten nodded seriously. "Did you notice the green specks in the hide of
 ===Chinese===
 他一转身走了出去，出了谒见厅，撇下冯·施利希滕和布朗特看着人把那些土佬头颅抬走。
 
-"你知道，我方才有点过头了，"冯·施利希滕坦白道。"或者说，是太快了。总得先把他渐渐调适得能接受那个念头才行。"
+“你知道，我方才有点过头了，”冯·施利希滕坦白道。“或者说，是太快了。总得先把他渐渐调适得能接受那个念头才行。”
 
-"可咱们也慢不得，"布朗特答道。"要是等他回心转意，那就跟等他退休没什么两样。那可就等得太久了。"
+“可咱们也慢不得，”布朗特答道。“要是等他回心转意，那就跟等他退休没什么两样。那可就等得太久了。”
 
-冯·施利希滕郑重地点了点头。"你注意到那位戈克林克亲王皮上的绿斑没有？"他问。"他刚从尼福尔海姆回来。我想，不是搭「比勒陀利亚」号（Pretoria）来的。多半是三个月前，乘「堪培拉」号（Canberra）来的。"
+冯·施利希滕郑重地点了点头。“你注意到那位戈克林克亲王皮上的绿斑没有？”他问。“他刚从尼福尔海姆回来。我想，不是搭「比勒陀利亚」号（Pretoria）来的。多半是三个月前，乘「堪培拉」号（Canberra）来的。”
 
 ===Original===
 "And he's here to get that plutonium, and ship it to Keegark on the *Oom Paul Kruger*," Blount considered. "I wonder just what he learned, on Niflheim."
@@ -1117,13 +1104,13 @@ Von Schlichten nodded seriously. "Did you notice the green specks in the hide of
 "Well, let's go have a drink," von Schlichten suggested, consulting his watch. "About time for a cocktail."
 
 ===Chinese===
-"而他到这儿来，就是为了取那批钚，再用「奥姆·保罗·克鲁格」号（Oom Paul Kruger）运去基加克，"布朗特思忖道。"真不知道他在尼福尔海姆究竟学到了些什么。"
+“而他到这儿来，就是为了取那批钚，再用「奥姆·保罗·克鲁格」号（Oom Paul Kruger）运去基加克，”布朗特思忖道。“真不知道他在尼福尔海姆究竟学到了些什么。”
 
-"我倒想知道基加克那边眼下在搞什么名堂，"冯·施利希滕说。"奥格齐尔德拉起了一道地道的第一世纪款式的铁幕。你知道，过去三个月里，我们最得力的四名土著情报员在基加克遇害，另有六名干脆在那里失踪了。"
+“我倒想知道基加克那边眼下在搞什么名堂，”冯·施利希滕说。“奥格齐尔德拉起了一道地道的第一世纪款式的铁幕。你知道，过去三个月里，我们最得力的四名土著情报员在基加克遇害，另有六名干脆在那里失踪了。”
 
-"过几天我自己就要过去一趟，找奥格齐尔德谈那桩太空港交易，"布朗特说。"我会同亨德里克·勒莫因（Hendrik Lemoyne）和麦金农（MacKinnon）谈谈。我也要亲自打探打探，看能摸出点什么来。"
+“过几天我自己就要过去一趟，找奥格齐尔德谈那桩太空港交易，”布朗特说。“我会同亨德里克·勒莫因（Hendrik Lemoyne）和麦金农（MacKinnon）谈谈。我也要亲自打探打探，看能摸出点什么来。”
 
-"走吧，去喝一杯，"冯·施利希滕看了看表，提议道。"差不多是喝一杯鸡尾酒的时候了。"
+“走吧，去喝一杯，”冯·施利希滕看了看表，提议道。“差不多是喝一杯鸡尾酒的时候了。”
 
 ## IV If You Read It in Stanley-Browne / 第四章 只要出自斯坦利-布朗的书
 
@@ -1139,7 +1126,7 @@ As they turned away, they almost collided with Hideyoshi O’Leary and Paula Qui
 Mohammed Ferriera was still unconscious, the girl reported; he had a minor concussion, but the medics were not greatly disturbed, and expected him to be fully recovered in a few weeks. Von Schlichten invited her and her escort to join him and Blount. Colonel O’Leary was carrying a cocktail jug and a couple of glasses; finding a table out of the worst of the noise, they all sat down together.
 
 ===Chinese===
-冯·施利希滕和布朗特（Blount）一同走进酒吧——「百老汇厅」（Broadway Room），那地方用亮闪闪的塑料和镀铬件装点，热情有余却略有走样地模仿着第一世纪（First Century）的纽约夜总会。店里没有土著侍者来戳破这份幻象——姑且不论幻象本身成色如何：待客服务全是自动的。冯·施利希滕走到一台调酒机前，拨好他们商定的那款鸡尾酒，插入钥匙把酒钱记到自己的账上，灌满了一壶四份装的酒。
+冯·施利希滕和布朗特（Blount）一同走进酒吧——“百老汇厅”（Broadway Room），那地方用亮闪闪的塑料和镀铬件装点，热情有余却略有走样地模仿着第一世纪（First Century）的纽约夜总会。店里没有土著侍者来戳破这份幻象——姑且不论幻象本身成色如何：待客服务全是自动的。冯·施利希滕走到一台调酒机前，拨好他们商定的那款鸡尾酒，插入钥匙把酒钱记到自己的账上，灌满了一壶四份装的酒。
 
 两人转身要走，差点撞上秀吉·奥利里（Hideyoshi O’Leary）和保拉·昆顿（Paula Quinton）。姑娘穿了件长袖礼服，遮住右腕上的绷带，脸上几处扑了颇厚的粉；除此之外，她看上去毫发无损，全不像刚经历了那场劫难的样子。
 
@@ -1167,9 +1154,9 @@ Mohammed Ferriera was still unconscious, the girl reported; he had a minor concu
 
 “是啊，土佬（geek）忘恩负义，对我们大家来说早已是老生常谈，”布朗特附和道。“你在这颗行星上待久了，就会明白我的意思。”
 
-“你们也这么叫他们？”她问，语气像是对他有些失望。“也许你们要是别再管他们叫土佬，他们就不会那样怨恨你们了。要知道，那是个恶毒的字眼；在原子前纪元的第一世纪，它指的是一种自甘下贱的人，专做什么令人作呕的公开表演。……”
+“你们也这么叫他们？”她问，语气像是对他有些失望。“也许你们要是别再管他们叫土佬，他们就不会那样怨恨你们了。要知道，那是个恶毒的字眼；在前原子纪元的第一世纪，它指的是一种自甘下贱的人，专做什么令人作呕的公开表演。……”
 
-“就是在杂耍班的『野人』戏码里，活生生咬掉鸡头，”秀吉·奥利里接话道。“等你到了北方，留意看看庄稼人怎么宰那种六条腿、活像鬣蜥的小东西——那是他们养来当吃食的。”
+“就是在杂耍班的‘野人’戏码里，活生生咬掉鸡头，”秀吉·奥利里接话道。“等你到了北方，留意看看庄稼人怎么宰那种六条腿、活像鬣蜥的小东西——那是他们养来当吃食的。”
 
 ===Original===
 “That isn’t the reason, though,” von Schlichten said. “As we use it, the word’s pure onomatopoeia. You’ve learned some of the languages; you know what they sound like. *Geek-geek-geek.*”
@@ -1267,7 +1254,7 @@ Both jugs were empty. Colonel O’Leary, as befitted his junior rank, picked the
 ===Chinese===
 “好吧，如果公司在这颗行星上做了这么多好事，那这个拉基德——就是你们叫做疯狂先知的那个土佬——怎么还能纠起这么大一股追随者？”保拉质问道。“总有什么地方不对劲儿。”
 
-“这个问题问得公道，”布朗特答道，一面把鸡尾酒壶倒竖在杯口上，控出最后几滴酒。“我们初到乌勒尔时，发现这里的文化大抵相当于原子前纪元第七世纪的欧洲，或者更贴切些，相当于原子纪元第一世纪发端之前的日本。我们在此地掀起了一场技术革命和经济革命，而这类革命也有它自己的牺牲者。若干阶层和群体被挤压得很惨，就像地球上因汽车发明而失势的养马人和马具制造商，因核能直接转化为电流而受挫的煤炭与水电利益集团，还有反重力场（contragravity-field）发现之时的各条铁路和轮船航线。自然，那些无力或无意适应时变的商人和工匠满腹怨气；如今他们全都在给拉基德撑腰，扯着嗓子喊『Znidd suddabit!』。要知道，这位土佬救世主要是个精明的骗子，而不是个实心的狂热信徒，那才叫可惜——他本可以每年从北乌勒尔的商人和赤道区的船主身上，捞进相当于几百万索尔（sol）的钱财。但有一点是事实，任凭拉基德如何巧辩也否认不了：我们已把这颗行星的总体生活水平提高了大约百分之二百。”
+“这个问题问得公道，”布朗特答道，一面把鸡尾酒壶倒竖在杯口上，控出最后几滴酒。“我们初到乌勒尔时，发现这里的文化大抵相当于前原子纪元第七世纪的欧洲，或者更贴切些，相当于前原子纪元第一世纪发端之前的日本。我们在此地掀起了一场技术革命和经济革命，而这类革命也有它自己的牺牲者。若干阶层和群体被挤压得很惨，就像地球上因汽车发明而失势的养马人和马具制造商，因核能直接转化为电流而受挫的煤炭与水电利益集团，还有反重力场（contragravity-field）发现之时的各条铁路和轮船航线。自然，那些无力或无意适应时变的商人和工匠满腹怨气；如今他们全都在给拉基德撑腰，扯着嗓子喊‘Znidd suddabit!’。要知道，这位土佬救世主要是个精明的骗子，而不是个实心的狂热信徒，那才叫可惜——他本可以每年从北乌勒尔的商人和赤道区的船主身上，捞进相当于几百万索尔（sol）的钱财。但有一点是事实，任凭拉基德如何巧辩也否认不了：我们已把这颗行星的总体生活水平提高了大约百分之二百。”
 
 “拉基德是个齐尔克人（Zirk），”冯·施利希滕说。“这个游牧民族受雇给北方商人赶商队，同时也打商队的主意——至少从前是明火打劫。自从我们的空运货船投入运营，赶商队和劫商队都成了无利可图的营生，我们的空中巡逻队又让劫商队成了送命的买卖。所以齐尔克人不待见我们。他们唯一会干、也唯一肯学的，就是摆弄我们唤作河马龙（hipposaur）的那种六条腿的骑乘驮运兽。我们雇了少数人当骑兵，另有少数干着此地相当于高乔牧人的营生，其余的，就闲坐着听拉基德布道。”
 
@@ -1283,7 +1270,7 @@ Both jugs were empty. Colonel O’Leary, as befitted his junior rank, picked the
 “Oh, but they’re just a parasite-race on the Terrans,” Dr. Paula Quinton objected. “You find races like that all through the explored galaxy﻿—pathetic cultural mongrels.”
 
 ===Chinese===
-“北方的商人不待见我们；除了毁掉商队买卖，我们还砸了他们的本地生意，因为从前同他们做交易的拥有土地的贵族男爵，如今直接同我们打交道了。在斯基尔克，菲尔克德王（King Firkked）生怕他的封建贵族逼他上演一出『兰尼米德』（Runnymede，贵族迫王签署《大宪章》之典），于是千方百计讨好城市商人；这就使他变得同那些商人一样，亲拉基德、反地球人。在克林克，琼克万克王（King Jonkvank）有他的贵族撑腰，却忌惮城里的资产阶级，而我们付给他一大笔津贴，所以他亲地球人、反拉基德。在斯基尔克，拉基德来去公开；在克林克，他的人头挂着悬赏。”
+“北方的商人不待见我们；除了毁掉商队买卖，我们还砸了他们的本地生意，因为从前同他们做交易的拥有土地的贵族男爵，如今直接同我们打交道了。在斯基尔克，菲尔克德王（King Firkked）生怕他的封建贵族逼他上演一出‘兰尼米德’（Runnymede，贵族迫王签署《大宪章》之典），于是千方百计讨好城市商人；这就使他变得同那些商人一样，亲拉基德、反地球人。在克林克，琼克万克王（King Jonkvank）有他的贵族撑腰，却忌惮城里的资产阶级，而我们付给他一大笔津贴，所以他亲地球人、反拉基德。在斯基尔克，拉基德来去公开；在克林克，他的人头挂着悬赏。”
 
 “琼克万克可不是我们乐于大声夸耀的本钱之一，”秀吉·奥利里说着，在离席的半道上停了停。“他是那种你随便到哪儿都不想在小黑巷里撞见的心狠手辣的老杀人犯。”
 
@@ -1321,7 +1308,7 @@ Von Schlichten allowed himself to be smitten by an idea. “By Allah, so we had!
 
 “我想我能。怎么了？”
 
-“是这样的：我自己也要去斯基尔克，搭乘武装运兵船「毕宿五」号（Aldebaran）。我们中途要在坎卡德王的城里停一停，接一个营的克拉冈来复枪团（Kragan Rifles）去极地矿区值勤——也就是你要去的地方。要不这样：我们坐我的指挥车从这儿出发，先去坎卡德城，在那儿等「毕宿五」号进港。这样我们大约能有两三个钟头。你要是认定克拉冈人是『可悲的文化杂种』，你在那儿见到的一切定会让你大开眼界。另外我还可以补一句：斯坦利-布朗此生离看见坎卡德城最近的一次，是在空中——有那么一回，隔着四英里。”
+“是这样的：我自己也要去斯基尔克，搭乘武装运兵船「毕宿五」号（Aldebaran）。我们中途要在坎卡德王的城里停一停，接一个营的克拉冈来复枪团（Kragan Rifles）去极地矿区值勤——也就是你要去的地方。要不这样：我们坐我的指挥车从这儿出发，先去坎卡德城，在那儿等「毕宿五」号进港。这样我们大约能有两三个钟头。你要是认定克拉冈人是‘可悲的文化杂种’，你在那儿见到的一切定会让你大开眼界。另外我还可以补一句：斯坦利-布朗此生离看见坎卡德城最近的一次，是在空中——有那么一回，隔着四英里。”
 
 ===Original===
 “Well, they live entirely by serving as mercenary soldiers for the Uller Company, don’t they?”
@@ -1347,7 +1334,7 @@ Two hours and five cocktails later, they were still at the table, and they had t
 ===Chinese===
 两个小时、五杯鸡尾酒之后，一桌人还坐在原地；他们已经教会了保拉·昆顿《异教土佬不穿裤》（The Heathen Geeks, They Wear No Breeks）里约莫二十段歌词——其中包括那四段可以付印的。
 
-## V You Can Depend on It It’s Wrong / 五 你可以放心，它准是错的
+## V You Can Depend on It It’s Wrong / 第五章 你可以放心，它准是错的
 
 ===Original===
 Gongonk Island, with its blue-gray Company buildings, and the Terran green of the farms, and the spaceport with its ring of mooring-pylons empty since the *City of Pretoria* had lifted out, two days before, for Terra, was dropping away behind. Von Schlichten held his lighter for Paula Quinton, then lit his own cigarette.
@@ -1465,7 +1452,7 @@ Von Schlichten was scanning the horizon ahead. He pulled over a pair of fifty-po
 
 冯·施利希滕正扫视前方地平线。他拉过一具吊在活动臂上的五十倍双筒望远镜，摆到她方便观看的位置。
 
-“正前方那儿；稍稍偏左。看见沼泽靠陆地那一边的灰褐色斑点吗？那就是坎卡德王的城。它在那里已经几千年了，而且一直就是坎卡德家的城。你甚至可以说，连坎卡德都是同一位。克拉冈诸王历来靠自体受精生育自己的继承人。那是个复杂的过程，须同时进行雄性与雌性的自体刺激，但产出的后代是单亲的精确复制品，分毫不差。如今这位坎卡德管他的继承人叫「小我」，这说法相当贴切。”
+“正前方那儿；稍稍偏左。看见沼泽靠陆地那一边的灰褐色斑点吗？那就是坎卡德王的城。它在那里已经几千年了，而且一直就是坎卡德家的城。你甚至可以说，连坎卡德都是同一位。克拉冈诸王历来靠自体受精生育自己的继承人。那是个复杂的过程，须同时进行雄性与雌性的自体刺激，但产出的后代是单亲的精确复制品，分毫不差。如今这位坎卡德管他的继承人叫‘小我’，这说法相当贴切。”
 
 ===Original===
 He knew what she was seeing through the glasses﻿—a massive butte of flint, jutting out into the swamp on the end of a sharp ridge, with a city on top of it. All the buildings were multi-storied, some piling upward from the top and some clinging to the sides. The high watchtower at the front now carried a telecast-director, aimed at an automatic relay-station on an unmanned orbiter two thousand miles off-planet.
@@ -1525,7 +1512,7 @@ He took out his geek-speaker and crammed it into his mouth. Before any other rac
 ===Chinese===
 “问候你，冯！”他用克拉冈语嘎声说，随即看见保拉，改用塔卡德海地区的通用语。“见到你使快乐产生。你将与我们同留多久？”
 
-“等「毕宿五」号从孔克鲁克过来运步枪，就走。”冯·施利希滕用地球语答道。他看了看表。“两个半钟头……坎卡德，这位是保拉·昆顿；保拉，这位是坎卡德王。”
+“等「毕宿五」号从孔克鲁克过来接来复枪团，就走。”冯·施利希滕用地球语答道。他看了看表。“两个半钟头……坎卡德，这位是保拉·昆顿；保拉，这位是坎卡德王。”
 
 他取出土佬语发声器，塞进嘴里。在乌勒尔任何别的种族面前，这都算无礼到极点的行为——还不用手帕象征性地遮一遮。坎卡德却毫不以为意。冯·施利希滕絮絮地讲了半天，说明保拉社会志工作的性质、她与地外种族权利协会的关系，以及她要去北极矿区的打算。坎卡德点头。
 
@@ -1559,7 +1546,7 @@ He led the way past a pair of long 90 mm guns to a stone stairway. Von Schlicht
 Half an hour before the ship from Konkrook was due, they had arrived at the airport, where a gang of Kragans were clearing a berth for the *Aldebaran*. From somewhere, Kankad produced two cold bottles of Cape Town beer for Paula and von Schlichten, and a bowl of some boiling-hot black liquid for himself. Von Schlichten and Paula lit cigarettes; between sips of his bubbling hell-brew, Kankad gnawed on the stalk of some swamp-plant. Paula seemed as much surprised at Kankad’s disregard for the eating taboo as she had been at von Schlichten’s open flouting of the convention of concealment when he had put in his geek-speaker.
 
 ===Chinese===
-他在前面引路，经过一对长长的90毫米炮，走上一道石阶。下台阶时冯·施利希滕解释说，坎卡德王的城防炮是乌勒尔上非地球人手中唯一的超过75毫米的火炮。他们登上一辆敞篷机枪运载车，系好座位带，坎卡德王用了两个钟头带她游览全城。他们参观了学校——年轻的克拉冈人正在那里学读地球语，用的课本是在约翰内斯堡、悉尼和布宜诺斯艾利斯印的。坎卡德带她看了修理车间——四十来名克拉冈劫掠队头目的后代正在那里检修反重力装备，监督他们的是一位苏格兰-布尔人和他的马来-葡萄牙裔妻子；轻武器厂——那里正源源产出相当像样的地球步枪、手枪和自动武器仿制品；机械车间；物理和化学实验室；医院；装药厂；一营155毫米「长汤姆」炮——坎卡德自家工厂所造，封锁着城市后面斜坡石梁上的那条上山路；印刷所和装订所；天文台——里面有一架大望远镜和一台精巧的水蛇座β星系行星仪；还有核电厂——那是当年放弃劫掠营生时价款的一部分。
+他在前面引路，经过一对长长的90毫米炮，走上一道石阶。下台阶时冯·施利希滕解释说，坎卡德王的城防炮是乌勒尔上非地球人手中唯一的超过75毫米的火炮。他们登上一辆敞篷机枪运载车，系好座位带，坎卡德王用了两个钟头带她游览全城。他们参观了学校——年轻的克拉冈人正在那里学读地球语，用的课本是在约翰内斯堡、悉尼和布宜诺斯艾利斯印的。坎卡德带她看了修理车间——四十来名克拉冈劫掠队头目的后代正在那里检修反重力装备，监督他们的是一位苏格兰-布尔人和他的马来-葡萄牙裔妻子；轻武器厂——那里正源源产出相当像样的地球步枪、手枪和自动武器仿制品；机械车间；物理和化学实验室；医院；装药厂；一个炮连的155毫米“长汤姆”炮——坎卡德自家工厂所造，封锁着城市后面斜坡石梁上的那条上山路；印刷所和装订所；天文台——里面有一架大望远镜和一台精巧的水蛇座β星系行星仪；还有核电厂——那是当年放弃劫掠营生时价款的一部分。
 
 孔克鲁克来的船预定抵达前半个钟头，他们到了机场，一伙克拉冈人正在为「毕宿五」号清理泊位。坎卡德不知从哪里变出两瓶冰镇的开普敦啤酒，给保拉和冯·施利希滕，自己则端着一碗滚烫的黑色液体。冯·施利希滕和保拉点上烟；坎卡德一边啜着咕嘟冒泡的地狱酿，一边嚼着一根沼泽植物的茎。保拉看到坎卡德全然不顾饮食禁忌，其吃惊程度，不亚于先前看到冯·施利希滕塞入土佬语发声器时对遮掩习俗的公然冒犯。
 
@@ -1619,7 +1606,7 @@ It was easy to forget that Kankad had four arms and a rubbery, quartz-speckled s
 
 “我喜欢保拉。”坎卡德说。“她大老远从地球来帮助我们、了解我们。当然，克拉冈人不需要那种帮助；土佬呢，她一转身他们就敢捅她一刀，那种人不配。可她想了解我们，正像我想了解地球。冯，你和保拉为什么不生育后代呢？”他问。“我觉得那样很好。到那时，小保拉-冯和小我就能做朋友，在我们三个都死去很久很久之后。”
 
-## VI The Bad News Came After the Coffee / 六 咖啡过后，噩耗传来
+## VI The Bad News Came After the Coffee / 第六章 咖啡过后，噩耗传来
 
 ===Original===
 The last clatter of silverware and dishes ceased as the native servants finished clearing the table. There was a remaining clatter of cups and saucers; liqueur-glasses tinkled, and an occasional cigarette-lighter clicked. At the head table, the voices seemed louder.
@@ -1633,7 +1620,7 @@ The last clatter of silverware and dishes ceased as the native servants finished
 ===Chinese===
 土著仆役收拾完餐桌，银餐具和碟盘的最后一阵磕碰声终于停了。杯碟的脆响犹在；利口酒杯叮叮当当，打火机偶尔咔哒一响。主桌上，人声似乎更响亮了些。
 
-“……这事我一毫索尔都不喜欢。”斯基尔克驻军司令、准将巴尼·莫德科维茨正对他右手边的女士说。“他们温顺得邪门。如今再没人冲你喊「Znidd suddabit!」（土佬语咒骂）了。再没人把四根大拇指全塞进嘴里朝你晃手指了。再没人当着你的面在人行道上便溺了。他们只是站在那儿打量你，活像农夫在圣诞节前一个星期打量一只火鸡——偏偏这种样子，我不喜欢！”
+“……这事我一毫索尔都不喜欢。”斯基尔克驻军司令、准将巴尼·莫德科维茨正对他右手边的女士说。“他们温顺得邪门。如今再没人冲你喊‘Znidd suddabit!’（土佬语咒骂）了。再没人把四根大拇指全塞进嘴里朝你晃手指了。再没人当着你的面在人行道上便溺了。他们只是站在那儿打量你，活像农夫在圣诞节前一个星期打量一只火鸡——偏偏这种样子，我不喜欢！”
 
 “哦，胡扯！”坐在首席的斯基尔克驻扎代理朱尔斯·基夫尼嚷道。“你们当兵的全一个样——多包涵，冯·施利希滕将军，”他朝主宾那边点了点头。“他们要是不对你打躬作揖、不让开人行道给你过，你们就说他们无礼、欠教训；他们要是让了，你们又说他们图谋叛乱。”
 
@@ -1669,7 +1656,7 @@ The last clatter of silverware and dishes ceased as the native servants finished
 ===Chinese===
 “我倒怀疑，那项太空港提案背后的用意，是不是把我们调到基加克集中起来，好让奥格齐尔德一记闷棍把我们全体端掉。”桌子下首有人这么猜测。
 
-“哦，奥格齐尔德还没疯到会试那一手。”“毕宿五”号的德克·普林斯鲁中校宣称。“他至多逍遥十二个月——消息传到地球，再等一支联邦太空海军特混舰队开到这儿，前后正好这么些时间。到那时候，这个星系里从内到外、直到水蛇座β第七行星的轨道，到处飘的都是一小块一小块带放射性的土佬。”
+“哦，奥格齐尔德还没疯到会试那一手。”「毕宿五」号的德克·普林斯鲁中校宣称。“他至多逍遥十二个月——消息传到地球，再等一支联邦太空海军特混舰队开到这儿，前后正好这么些时间。到那时候，这个星系里从内到外、直到水蛇座β第七行星的轨道，到处飘的都是一小块一小块带放射性的土佬。”
 
 “这话不假。”冯·施利希滕表示同意。“问题在于：奥格齐尔德知道这一点吗？我怀疑他连有个地球都不信。”
 
@@ -1707,7 +1694,7 @@ The last clatter of silverware and dishes ceased as the native servants finished
 
 “拉基德近来放的口风，诸位当然知道。”郑立上校插话。“他差不多等于明说：尼福尔海姆是我们的老家；我们在这儿经营产粮的那些农场，还有孔克地峡上和从这里到格兰克之间的那些常绿种植带，就是把本地一切生灵逐出这颗行星、把这行星改造成我们自家家园的第一步。”
 
-“再说，那种想法不是那野蛮人自己想出来的；他是从奥格齐尔德那号人那儿贩来的。”黑胡子准将补充道。“你们知道，尼福尔海姆轨道上的主基地差不多自给自足，有水培园圃和动物组织培养槽；又比「城」级飞船大出足够多，足可冒充一个小世界。是啊，奥格齐尔德那号人，或者此地的菲尔克德王，轻而易举就会认定那是我们的母星。”
+“再说，那种想法不是那野蛮人自己想出来的；他是从奥格齐尔德那号人那儿贩来的。”黑胡子准将补充道。“你们知道，尼福尔海姆轨道上的主基地差不多自给自足，有水培园圃和动物组织培养槽；又比‘城’级飞船大出足够多，足可冒充一个小世界。是啊，奥格齐尔德那号人，或者此地的菲尔克德王，轻而易举就会认定那是我们的母星。”
 
 “可坎卡德王当时谈的正是……”保拉·昆顿刚起了个头。
 
@@ -1737,7 +1724,7 @@ The last clatter of silverware and dishes ceased as the native servants finished
 
 “我敢打赌，他八成也读斯坦利-布朗。”秀吉·奥利里说。“昆顿小姐，您这趟坎卡德城之行观感如何？还觉得克拉冈人是文化上的杂种吗？”
 
-“哎呀，他们了不起极了！我压根没想到会见到那样的东西。他们像是把能从我们这儿拿的都拿了去，然后以此为基础，用我们的技术接着发展出一套自己的文化。比如那几门大炮，他们自建的、管它叫「山脊炮台」的那几门。那不是地球火炮的仿制品。看着不像我们的活儿，摸上去也没有我们活儿的那种手感。还有天文台上那架望远镜，”她接着说，“也是他们自己造的吗？”
+“哎呀，他们了不起极了！我压根没想到会见到那样的东西。他们像是把能从我们这儿拿的都拿了去，然后以此为基础，用我们的技术接着发展出一套自己的文化。比如那几门大炮，他们自建的、管它叫‘山脊炮台’的那几门。那不是地球火炮的仿制品。看着不像我们的活儿，摸上去也没有我们活儿的那种手感。还有天文台上那架望远镜，”她接着说，“也是他们自己造的吗？”
 
 ===Original===
 “Yes, all we furnished was a couple of textbooks on lens-grinding and telescope-design, and a book on optics. You see, when we made that deal with them, they realized that we weren’t any better fighters than they were; we just had better weapons. To have the same kind of weapons, they’d have to learn to make them, and once they began studying technology, they found that they had to study science. Weapon-making was the entering-wedge; after that, they found that they could use the same skills to make anything else they wanted. Give them another century or so and they’ll be one of the great races of the galaxy.”
@@ -1837,7 +1824,7 @@ Another girl, a tech-sergeant, was in the booth; on the screen was the image of 
 
 “将军，通孔克鲁克（Konkrook）的波长已经接好，”她说，“在三号演播间。”
 
-他点了点头。“谢谢你，上尉。………我们都失去了一位真正的朋友，对吧？”
+他点了点头。“谢谢你，上尉。……我们都失去了一位真正的朋友，对吧？”
 
 演播间里还有一位姑娘，是个技术军士；屏幕上是第三位年轻女子的影像——孔克鲁克站的一名中尉。那军士起身正要退出演播间。
 
@@ -2059,7 +2046,7 @@ The Kragans were already setting about their after-battle chores. About twenty o
 ===Chinese===
 被逐下台阶的暴民正试图重整旗鼓、再度进攻。街那头的机枪在白刃战里一直沉默，这时又嗒嗒地敲响起来。暴民向前涌，想脱出机枪火线，却在台阶前撞上一阵排枪和一堵刺刀的篱墙；他们向后涌回，机枪又把他们抽打了一通。他们转而扑向自动火力射来的那座楼房，街那头立刻响起一阵齐射和“Znidd geek!”的尖啸。他们掉头向来路溃逃，子弹顿时从三个方向同时鞭笞着他们。
 
-有那么一刻，冯·施利希滕和三名地球人，以及战斗后幸存的八十来个克拉冈兵，站在台阶上持枪以待，搜寻着更多敌人。街那头的机枪又断续吐了几个短点射，随即归于沉寂。被围困的地球人和他们的克拉冈卫兵正从里面走出来。他看见朱尔斯·基夫尼（Jules Keaveney）夫妇、“毕宿五”号（Aldebaran）的普林斯鲁海军中校（Commander Prinsloo）、哈里·关和博格丹诺夫。啊，她在那儿呢！他长舒一口气，朝她挥了挥手。
+有那么一刻，冯·施利希滕和三名地球人，以及战斗后幸存的八十来个克拉冈兵，站在台阶上持枪以待，搜寻着更多敌人。街那头的机枪又断续吐了几个短点射，随即归于沉寂。被围困的地球人和他们的克拉冈卫兵正从里面走出来。他看见朱尔斯·基夫尼（Jules Keaveney）夫妇、「毕宿五」号（Aldebaran）的普林斯鲁海军中校（Commander Prinsloo）、哈里·关和博格丹诺夫。啊，她在那儿呢！他长舒一口气，朝她挥了挥手。
 
 克拉冈兵已经开始料理战后的活计。约二十人散开警戒；其余的每四人一组走进街区，一人持枪掩护，另外三人清点己方伤亡、用随身携带的叶形短剑砍去敌方伤兵的脑袋，并收拾武器弹药。又有两百来个克拉冈兵跑步开到，在公司大楼前停住；带队的是土著少校科尔莫克（Native-Major Kormork）——坎卡德王曾与他共同生育过后代。
 
@@ -2151,11 +2138,11 @@ He called Keegark; a girl, apparently one of the civilian telecast technicians, 
 
 他接通基加克；接听的是个姑娘，看样子是平民电视技术员中的一个。
 
-「我们必须得到支援，冯·施利希滕将军（General von Schlichten），」她对他说。「土著部队，除两百名克拉冈人外，全部哗变了。除了公司大楼，这里的一切都到了他们手里——码头、机场，一切的一切。我们正设法死守，可他们有几千人。有我们的塔卡德土著步兵，有奥格齐尔德王（Orgzild）军队的士兵，还有城里市民。他们似乎人人都有火器。……」
+“我们必须得到支援，冯·施利希滕将军（General von Schlichten），”她对他说。“土著部队，除两百名克拉冈人外，全部哗变了。除了公司大楼，这里的一切都到了他们手里——码头、机场，一切的一切。我们正设法死守，可他们有几千人。有我们的塔卡德土著步兵，有奥格齐尔德王（Orgzild）军队的士兵，还有城里市民。他们似乎人人都有火器。……”
 
-「埃里克·布朗特（Eric Blount）和你们的驻扎代理勒莫因（Lemoyne）先生出了什么事？」
+“埃里克·布朗特（Eric Blount）和你们的驻扎代理勒莫因（Lemoyne）先生出了什么事？”
 
-「不知道。他们在王宫，正与奥格齐尔德王会谈。我们试过呼叫王宫，可打不通。将军，我们必须得到支援。……」
+“不知道。他们在王宫，正与奥格齐尔德王会谈。我们试过呼叫王宫，可打不通。将军，我们必须得到支援。……”
 
 ===Original===
 A call came in, a few minutes later, from Krink, five hundred miles to the northeast across the mountains; the Resident-Agent there, one Francis Xavier Shapiro, reported rioting in the city and an attempted palace-revolution against King Jonkvank, and that the Residency was under attack. By way of variety, it was the army of King Jonkvank that had mutinied; the Sixth North Uller Native Infantry and the two companies of Zirk cavalry at Krink were still loyal, along with the Kragans.
@@ -2173,11 +2160,11 @@ There was a pattern to all this. Von Schlichten stood staring at the big map, on
 
 这一切自有脉络可循。冯·施利希滕站在墙上那幅大地图前凝视：图上是赤道带的塔卡德海地区，及其向北直到极地的疆土——公司占领下的乌勒尔区域。他正要看出这半小时种种变故背后的逻辑，斯基尔克（Skilk）驻扎官基夫尼（Keaveney）晕晕乎乎地一头撞到了他身上。
 
-「对不起，将军，没瞧见您。」他面如死灰，腮帮子耷拉着。冯·施利希滕暗想，一个见人就拍肩的热络外向汉子，一朝被人抽掉了底气，那副愁苦相，天底下怕是再找不出第二份。「天哪，整个乌勒尔都在出事！不光是我们斯基尔克；凡是我们设有驻扎官府或商站的地方，处处皆是。唉，这是我们大家的末日到了！」
+“对不起，将军，没瞧见您。”他面如死灰，腮帮子耷拉着。冯·施利希滕暗想，一个见人就拍肩的热络外向汉子，一朝被人抽掉了底气，那副愁苦相，天底下怕是再找不出第二份。“天哪，整个乌勒尔都在出事！不光是我们斯基尔克；凡是我们设有驻扎官府或商站的地方，处处皆是。唉，这是我们大家的末日到了！”
 
-「还没糟到那个地步，基夫尼先生。」他看了看表。斯基尔克这里土著部队哗变至今已近一个小时。这类起义，通常在头一个小时内便见分晓。此刻下断言还为时稍早，但他已开始怀疑这一次并未得手。「只要各人都尽本分，我们会平安过关的，」他对基夫尼说，口气比自己心里实际的感觉轻快些，随即转身去问准将莫德科维茨（Brigadier-General Mordkovitz），土著部队营房那边战况如何。
+“还没糟到那个地步，基夫尼先生。”他看了看表。斯基尔克这里土著部队哗变至今已近一个小时。这类起义，通常在头一个小时内便见分晓。此刻下断言还为时稍早，但他已开始怀疑这一次并未得手。“只要各人都尽本分，我们会平安过关的，”他对基夫尼说，口气比自己心里实际的感觉轻快些，随即转身去问准将莫德科维茨（Brigadier-General Mordkovitz），土著部队营房那边战况如何。
 
-「不算坏，将军。贾曼（Jarman）上校已经让一些反重力载具升空作业。他们炸塌了第十北乌勒尔土著步兵团全部四座营房；第十团和齐尔克兵正试图守卫骑兵营房。我们有几名克拉冈人设法绕到了骑兵马厩后面。他们正往外牵河马龙（hipposaurs），朝骑兵营房后部放冷枪。」
+“不算坏，将军。贾曼（Jarman）上校已经让一些反重力载具升空作业。他们炸塌了第十北乌勒尔土著步兵团全部四座营房；第十团和齐尔克兵正试图守卫骑兵营房。我们有几名克拉冈人设法绕到了骑兵马厩后面。他们正往外牵河马龙（hipposaurs），朝骑兵营房后部放冷枪。”
 
 ===Original===
 “That’ll give us some cavalry of our own; a lot of these Kragans are good riders. … How about the repair-shops and maintenance-yard and lorry-hangars? I don’t want these geeks getting hold of that equipment and using it against us.”
@@ -2191,13 +2178,13 @@ There was a pattern to all this. Von Schlichten stood staring at the big map, on
 Colonel Cheng-Li, the Intelligence officer, seemed to have somewhat the same idea. He approached Keaveney and tried to quiet him. At the same time, a woman in black slacks and an orange sweater—the one whose pursuers had been overrun by the Kragans at the beginning of the fighting—approached von Schlichten.
 
 ===Chinese===
-「这样我们自己也就有骑兵了；这些克拉冈人里不少都是好骑手。……修理车间、维修场和卡车机库那边怎么样？我可不想让这帮土佬（geeks）把那些装备夺到手，掉过来打我们。」
+“这样我们自己也就有骑兵了；这些克拉冈人里不少都是好骑手。……修理车间、维修场和卡车机库那边怎么样？我可不想让这帮土佬（geeks）把那些装备夺到手，掉过来打我们。”
 
-「科尔莫克（Kormork）的人正在设法夺回卡车机库。贾曼派了两辆飞行吉普（airjeep）和一辆战斗车支援他们。」
+“科尔莫克（Kormork）的人正在设法夺回卡车机库。贾曼派了两辆飞行吉普（airjeep）和一辆战斗车支援他们。”
 
-「……到明天这个时候，我们一个也剩不下了，」基夫尼正对保拉·昆顿（Paula Quinton）和另一位妇人哭嚎。「公司也完蛋了！」
+“……到明天这个时候，我们一个也剩不下了，”基夫尼正对保拉·昆顿（Paula Quinton）和另一位妇人哭嚎。“公司也完蛋了！”
 
-「将军，我们最好给他弄杯酒，或者一杯咖啡，」莫德科维茨建议道，「里头加一剂蒙汗药。」
+“将军，我们最好给他弄杯酒，或者一杯咖啡，”莫德科维茨建议道，“里头加一剂蒙汗药。”
 
 情报军官郑立（Cheng-Li）上校似乎也打着差不多的主意。他走向基夫尼，想让他安静下来。与此同时，一个穿黑便裤和橙色毛衣的女人——就是开打之初追她的那伙人被克拉冈人冲垮的那位——朝冯·施利希滕走来。
 
@@ -2213,15 +2200,15 @@ Von Schlichten thought quickly. Keegark was finished; the Residency stood in the
 “Send them to Konkrook,” he decided. “Them M’zangwe’s in command, there; he’ll need help to hold the Company farms. Maybe he can find additional transport for you. I’ll call him.”
 
 ===Chinese===
-「将军，坎卡德王（King Kankad）来电，」她说，「他在四号通话间的屏幕上。」
+“将军，坎卡德王（King Kankad）来电，”她说，“他在四号通话间的屏幕上。”
 
-「好。」为杜绝一切可能的理解偏差，进通话间之前，他先把土佬语发声器（geek-speaker）放进口中。坎卡德王的脸正从屏幕里望着他，坎卡德城的电视通话员菲尔·山崎（Phil Yamazaki）站在他身后。
+“好。”为杜绝一切可能的理解偏差，进通话间之前，他先把土佬语发声器（geek-speaker）放进口中。坎卡德王的脸正从屏幕里望着他，坎卡德城的电视通话员菲尔·山崎（Phil Yamazaki）站在他身后。
 
-「冯！」这位克拉冈人说话的样子，几乎像身上在疼。「我能帮上什么忙？我这里有两万名能够持械的族人，人人有枪，可运输工具只够载五百人。把他们派到哪里去？」
+“冯！”这位克拉冈人说话的样子，几乎像身上在疼。“我能帮上什么忙？我这里有两万名能够持械的族人，人人有枪，可运输工具只够载五百人。把他们派到哪里去？”
 
 冯·施利希滕飞快地盘算。基加克是完了；驻扎官府矗立在城中央，四周是奥格齐尔德王二十万的军队和臣民。乌勒尔人雌雄同体，总人口除去老朽、残废和幼童，个个都是兵源。把坎卡德那五百战士和他那点单薄的反重力载具派到那里去，无异于把他们铲进一座熔炉。基加克的人只能放弃了，就像贾伊卡克王宫那二十名克拉冈人一样。
 
-「派到孔克鲁克去，」他拍板道。「地米斯托克利·姆赞圭（Themistocles M’zangwe）在那里指挥；守住公司农场，他需要人手。也许他能为你们再腾出些运输工具。我这就给他去电话。」
+“派到孔克鲁克去，”他拍板道。“地米斯托克利·姆赞圭（Themistocles M’zangwe）在那里指挥；守住公司农场，他需要人手。也许他能为你们再腾出些运输工具。我这就给他去电话。”
 
 ===Original===
 “I’ll send off what force I can, at once,” Kankad promised. “How does it go with you at Skilk?”
@@ -2235,15 +2222,15 @@ Captain Inez Malavez, the woman officer in charge of the station, put her head i
 “Call you back, later,” von Schlichten told Kankad. “I’ll see what Them M’zangwe can do about transport; get what force you can started for Konkrook at once.”
 
 ===Chinese===
-「我立刻把能派出的部队派出去，」坎卡德允诺道。「你们斯基尔克那边打得怎么样？」
+“我立刻把能派出的部队派出去，”坎卡德允诺道。“你们斯基尔克那边打得怎么样？”
 
-「到目前为止还守得住，」他答道。「保拉和我在一起；她向你致意。」
+“到目前为止还守得住，”他答道。“保拉和我在一起；她向你致意。”
 
 主管本站的女军官伊内丝·马拉维兹（Inez Malavez）上尉把头探进通话间。
 
-「将军！奥利里（O’Leary）上校的特急电文，」她说。「矿工劳工营的土著劳工正涌向矿山设备场。奥利里上校的火箭弹和机枪弹药都打光了，也没能拦住他们。」
+“将军！奥利里（O’Leary）上校的特急电文，”她说。“矿工劳工营的土著劳工正涌向矿山设备场。奥利里上校的火箭弹和机枪弹药都打光了，也没能拦住他们。”
 
-「回头再联系，」冯·施利希滕对坎卡德说。「我去看看地米·姆赞圭在运输上能想什么办法；你能凑出多少部队，立刻向孔克鲁克出发。」
+“回头再联系，”冯·施利希滕对坎卡德说。“我去看看地米·姆赞圭在运输上能想什么办法；你能凑出多少部队，立刻向孔克鲁克出发。”
 
 ===Original===
 He left the booth, removing his geek-speaker. “Barney!” he called. “General Mordkovitz! Who’s the ranking officer in direct contact with the Eighteenth Rifles? Major Falkenberg?”
@@ -2257,13 +2244,13 @@ He left the booth, removing his geek-speaker. “Barney!” he called. “Genera
 In one corner of the big room, somebody had thumbtacked a ten-foot-square map of the Company area to the floor. Paula Quinton and Mrs. Jules Keaveney were on their knees beside it, pushing out handfuls of little pink and white pills that somebody had brought in two bottles from the dispensary across the road, each using a billiard-bridge. The girl in the orange sweater had a handful of scribbled notes, and was telling them where to push the pills. There were other objects on the map, too—pistol-cartridges, and cigarettes, and foil-wrapped food-concentrate wafers. Paula, seeing him, straightened.
 
 ===Chinese===
-他取下土佬语发声器，走出通话间。「巴尼（Barney）！」他喊道，「莫德科维茨将军！和第十八来复枪团直接保持联络的军衔最高的军官是谁？法尔肯贝格（Falkenberg）少校？」
+他取下土佬语发声器，走出通话间。“巴尼（Barney）！”他喊道，“莫德科维茨将军！和第十八来复枪团直接保持联络的军衔最高的军官是谁？法尔肯贝格（Falkenberg）少校？”
 
-「正是。」
+“正是。”
 
-「那就告诉他，把手头能抽出的克拉冈人尽量多派些到设备场去。」他转向伊内丝·马拉维兹。「你给贾曼打电话；把奥利里报告的情况告诉他，叫他立刻动手去办。告诉他绝不能让那帮土佬把任何设备弄上反重力载具；他们一载着东西试图起飞，就立刻把它打下来。再叫他设法弄些运兵车或卡车，好把法尔肯贝格的来复枪团送到设备场去。……卡车机库和维修场那边情况怎么样？」
+“那就告诉他，把手头能抽出的克拉冈人尽量多派些到设备场去。”他转向伊内丝·马拉维兹。“你给贾曼打电话；把奥利里报告的情况告诉他，叫他立刻动手去办。告诉他绝不能让那帮土佬把任何设备弄上反重力载具；他们一载着东西试图起飞，就立刻把它打下来。再叫他设法弄些运兵车或卡车，好把法尔肯贝格的来复枪团送到设备场去。……卡车机库和维修场那边情况怎么样？”
 
-「科尔莫克还在攻，」女上尉告诉他。「还没有确切消息。」
+“科尔莫克还在攻，”女上尉告诉他。“还没有确切消息。”
 
 大房间的一角，有人用图钉把一幅十英尺见方的公司辖区地图钉在了地板上。保拉·昆顿和朱尔斯·基夫尼太太跪在图旁，往外推一把一把粉色和白色的小药丸——那是有人从马路对面的药房里拿来的两瓶药——两人各用一只台球架桥器（billiard-bridge）。穿橙色毛衣的姑娘手里攥着一把字迹潦草的纸条，正指点她们把药丸往哪里推。图上还摆着别的东西——手枪子弹、香烟，还有锡纸包装的浓缩食品块。保拉看见他，直起身来。
 
@@ -2279,15 +2266,15 @@ In one corner of the big room, somebody had thumbtacked a ten-foot-square map of
 “Can try, sir. We have an eight-foot circular screen that ought to do all right for two thousand feet. I’ll implement that at once.”
 
 ===Chinese===
-「粉色的是我们，将军，」她说，「白色的是土佬。」冯·施利希滕忍住没笑；今晚这已是他第二次听见她用这个词了。「香烟是飞行吉普，子弹是战斗车，食品块是卡车或运兵车。」
+“粉色的是我们，将军，”她说，“白色的是土佬。”冯·施利希滕忍住没笑；今晚这已是他第二次听见她用这个词了。“香烟是飞行吉普，子弹是战斗车，食品块是卡车或运兵车。”
 
-「算不上制式的地图标示物，不过我见过更古怪的用法。……马拉维兹上尉！」
+“算不上制式的地图标示物，不过我见过更古怪的用法。……马拉维兹上尉！”
 
-「什么事，长官？」女上尉正匆匆经过，双手捧满电传纸页，闻声在半步之间收住脚。
+“什么事，长官？”女上尉正匆匆经过，双手捧满电传纸页，闻声在半步之间收住脚。
 
-「我们需要的，」他对她说，「是一块大电视屏幕，再在一台什么反重力载具上装个摄像机，悬停在我们头顶正上方约两千到五千英尺处，把整个区域的图像传给我们。办得到吗？」
+“我们需要的，”他对她说，“是一块大电视屏幕，再在一台什么反重力载具上装个摄像机，悬停在我们头顶正上方约两千到五千英尺处，把整个区域的图像传给我们。办得到吗？”
 
-「尽力试试，长官。我们有一块八英尺的圆形屏幕，两千英尺高度的图像应该够用了。我马上去办。」
+“尽力试试，长官。我们有一块八英尺的圆形屏幕，两千英尺高度的图像应该够用了。我马上去办。”
 
 ===Original===
 Going into a temporarily idle telecast booth, he called Konkrook. First he spoke to a civilian who chewed a dead cigar, and then he got Themistocles M’zangwe on the screen.
@@ -2303,13 +2290,13 @@ Von Schlichten shook his head.
 ===Chinese===
 他走进一间暂时空闲的通话间，接通孔克鲁克。先和一个嚼着熄灭雪茄的平民说了几句，然后地米斯托克利·姆赞圭出现在屏幕上。
 
-「现在情况如何？」他问。
+“现在情况如何？”他问。
 
-「稍微好转了些，」这位希腊裔非洲人答道。「半小时前，我们还在这里隔着窗户朝土佬开枪；现在我们已把他们困在太空港与土著部队、劳工营房之间，并沿岛屿东侧一线把他们压到农场。岛上农场四周的铁丝网已通了电，我们几乎把全部战斗反重力载具都用来守住大陆上的农场，不让土佬靠近。」他迟疑了片刻。「埃里克和勒莫因的事，你听说了吗？」
+“稍微好转了些，”这位希腊裔非洲人答道。“半小时前，我们还在这里隔着窗户朝土佬开枪；现在我们已把他们困在太空港与土著部队、劳工营房之间，并沿岛屿东侧一线把他们压到农场。岛上农场四周的铁丝网已通了电，我们几乎把全部战斗反重力载具都用来守住大陆上的农场，不让土佬靠近。”他迟疑了片刻。“埃里克和勒莫因的事，你听说了吗？”
 
 冯·施利希滕摇了摇头。
 
-「我们刚接到罗道夫·麦金农的电话。他抓了两个俘虏，撬开了他们的嘴。在奥格齐尔德王宫里的那一整队人马全遭屠杀。有些人死于战斗，还算走运。土佬活捉了埃里克和亨德里克（Hendrik）；把他们拖到一滩热凝燃料（thermoconcentrate）里滚了几滚，点了火。等我们腾得出反重力载具，就往城里那座基加土佬使馆头上扔点东西。」
+“我们刚接到罗道夫·麦金农的电话。他抓了两个俘虏，撬开了他们的嘴。在奥格齐尔德王宫里的那一整队人马全遭屠杀。有些人死于战斗，还算走运。土佬活捉了埃里克和亨德里克（Hendrik）；把他们拖到一滩热凝燃料（thermoconcentrate）里滚了几滚，点了火。等我们腾得出反重力载具，就往城里那座基加土佬使馆头上扔点东西。”
 
 ===Original===
 “Well, that was what I wanted to call you about—contragravity.” He told M’zangwe about King Kankad’s offer. “His crowd ought to be coming in in a couple of hours. What can you scrape up to send to Kankad’s Town to airlift Kragans in?”
@@ -2323,15 +2310,15 @@ M’zangwe swore. “She got in, all right. But the geeks boarded her at the doc
 “Well, you couldn’t let the geeks have her, to use against us. What do you hear from the other ships?”
 
 ===Chinese===
-「嗯，我正是为反重力载具的事给你打电话。」他把坎卡德王的提议告诉了姆赞圭。「他那批人两三个小时内就该到了。你能凑出什么载具派到坎卡德城，把克拉冈人空运过来？」
+“嗯，我正是为反重力载具的事给你打电话。”他把坎卡德王的提议告诉了姆赞圭。“他那批人两三个小时内就该到了。你能凑出什么载具派到坎卡德城，把克拉冈人空运过来？”
 
-「是这样，我们有三艘三百五十英尺的炮艇，各装一门90毫米炮：「埃尔莫兰」号、「高乔」号、「丛林游骑兵」号。可当运输船用并不顶事，而且我们这里也很缺它们。另外，还有五艘运肥料和木炭的驳船、一大批重型运输卡车，以及两艘一百八十英尺的接驳艇。」
+“是这样，我们有三艘一百五十英尺的炮艇，各装一门90毫米炮：「埃尔莫兰」号、「高乔」号、「丛林游骑兵」号。可当运输船用并不顶事，而且我们这里也很缺它们。另外，还有五艘运肥料和木炭的驳船、一大批重型运输卡车，以及两艘一百八十英尺的接驳艇。”
 
-「「皮特·朱伯特」号（Piet Joubert）怎么样了？」冯·施利希滕问。「她今天13:00前后就该从东边进孔克鲁克港了吧？」
+“「皮特·朱伯特」号（Piet Joubert）怎么样了？”冯·施利希滕问。“她今天13:00前后就该从东边进孔克鲁克港了吧？”
 
-姆赞圭骂了一句。「进是进港了，没错。可事情开始后不到二十分钟，土佬就在码头上占了她的船。他们试图驾着她起飞，海峡炮台把她击落，坠进第五十六街码头外的孔克鲁克海峡。」
+姆赞圭骂了一句。“进是进港了，没错。可事情开始后不到二十分钟，土佬就在码头上占了她的船。他们试图驾着她起飞，海峡炮台把她击落，坠进第五十六街码头外的孔克鲁克海峡。”
 
-「唉，总不能让土佬得着她，掉过头来打我们。其他船只有什么消息？」
+“唉，总不能让土佬得着她，掉过头来打我们。其他船只有什么消息？”
 
 ===Original===
 “*Procyon*’s at Grank; we haven’t had any reports of any kind from there, which doesn’t look so good. The *Northern Lights* is at Grank, too. The *Oom Paul Kruger* should have been at Bwork, in the east, when the gun went off. And the *Jan Smuts* and the *Christiaan De Wett* were both at Keegark; we can assume Orgzild has both of them.”
@@ -2345,13 +2332,13 @@ M’zangwe swore. “She got in, all right. But the geeks boarded her at the doc
 Leaving the booth, he heard, above the clatter of communications-machines and hubbub of voices, Jules Keaveney arguing contentiously. Evidently Colonel Cheng-Li’s efforts to drag the Resident out of his despondency had been an excessive success.
 
 ===Chinese===
-「「南河三」号在格兰克（Grank）；我们从那边没收到任何形式的报告，这可不妙。「北极光」号（Northern Lights）也在格兰克。「奥姆·保罗·克鲁格」号（Oom Paul Kruger）事发时应该正在东边的布沃克（Bwork）。「扬·斯穆茨」号和「克里斯蒂安·德韦特」号（Christiaan De Wett）都在基加克；只能假定都落到奥格齐尔德手里了。」
+「“南河三」号在格兰克（Grank）；我们从那边没收到任何形式的报告，这可不妙。「北极光」号（Northern Lights）也在格兰克。「奥姆·保罗·克鲁格」号（Oom Paul Kruger）事发时应该正在东边的布沃克（Bwork）。「扬·斯穆茨」号和「克里斯蒂安·德韦特」号（Christiaan De Wett）都在基加克；只能假定都落到奥格齐尔德手里了。”
 
-「好。我派「毕宿五」号去坎卡德城，给你再接些增援来。」
+「好。我派“毕宿五」号去坎卡德城，给你再接些增援来。”
 
-「用得上！有了「毕宿五」号，到明天这个时候，我们应该能对城区转入攻势了。还有别的事吗？」
+「用得上！有了“毕宿五」号，到明天这个时候，我们应该能对城区转入攻势了。还有别的事吗？”
 
-「暂时没有。我这就去安排「毕宿五」号启航。」
+「暂时没有。我这就去安排“毕宿五」号启航。”
 
 走出通话间，他在通讯机器的嗒嗒声和一片人声嘈杂之上，听见朱尔斯·基夫尼在情绪激昂地与人争辩。看来郑立上校把这位驻扎官从沮丧中拽出来的那番努力，成功得过了头。
 
@@ -2367,15 +2354,15 @@ The pattern that had been tantalizing von Schlichten took visible shape in his m
 “What do you mean?” Keaveney challenged.
 
 ===Chinese===
-「可这简直是疯了！不光是这里；整个乌勒尔到处都是！」基夫尼正说着。「他们是怎么做到的？他们可没有电视广播设备。」
+“可这简直是疯了！不光是这里；整个乌勒尔到处都是！”基夫尼正说着。“他们是怎么做到的？他们可没有电视广播设备。”
 
-「这你可把我问住了，朱尔斯，」莫德科维茨答道。「我知道不少有钱的土佬有接收机，可没有发射机。」
+“这你可把我问住了，朱尔斯，”莫德科维茨答道。“我知道不少有钱的土佬有接收机，可没有发射机。”
 
 那个一直折磨着冯·施利希滕的脉络，在他脑中忽然显出了清晰的形状。「毕宿五」号的事，他暂且搁到一旁。
 
-「他们用不着发射设备，巴尼，」他说。「他们用的是我们的。」
+“他们用不着发射设备，巴尼，”他说。“他们用的是我们的。”
 
-「你这是什么意思？」基夫尼质问道。
+“你这是什么意思？”基夫尼质问道。
 
 ===Original===
 “Look what happened. Sid Harrington was poisoned in Konkrook. The news, of course, was sent out at once, as the geeks knew it would be, to every residency and trading-station on Uller, and that was the signal they’d agreed upon, probably months in advance. All they had to do was have that geek servant put poison in Harrington’s whiskey, and we did the rest.”
@@ -2389,15 +2376,15 @@ The pattern that had been tantalizing von Schlichten took visible shape in his m
 “Call him. Tell him to take the *Aldebaran* to Kankad’s Town, at once; as soon as he arrives there, which ought to be about 11:00, he’s to pick up all the Kragans he can pack aboard and take them to Konkrook. From then on, he’ll be under Them M’zangwe’s orders.”
 
 ===Chinese===
-「看看发生的事吧。席德·哈灵顿在孔克鲁克被毒杀。消息当然立刻发了出去——正如土佬们料定的那样——传到乌勒尔每一处驻扎官府和商站，而这正是他们约定好的信号，恐怕几个月前就定下了。他们要做的，无非是让那个土佬仆人往哈灵顿的威士忌里下毒，其余的事都是我们自己做的。」
+“看看发生的事吧。席德·哈灵顿在孔克鲁克被毒杀。消息当然立刻发了出去——正如土佬们料定的那样——传到乌勒尔每一处驻扎官府和商站，而这正是他们约定好的信号，恐怕几个月前就定下了。他们要做的，无非是让那个土佬仆人往哈灵顿的威士忌里下毒，其余的事都是我们自己做的。”
 
-「那么，我们的情报部门当时在干什么——睡觉吗？」基夫尼怒气冲冲地质问。
+“那么，我们的情报部门当时在干什么——睡觉吗？”基夫尼怒气冲冲地质问。
 
-「没睡觉，他们在写报告，好让你们文官行政那帮家伙塞进废纸篓，还落得个辛苦一场、反被骂成挥铁拳晃军刀的战争贩子。」他转过身去，不再理基夫尼。「巴尼，德克·普林斯鲁（Dirk Prinsloo）在哪儿？」
+“没睡觉，他们在写报告，好让你们文官行政那帮家伙塞进废纸篓，还落得个辛苦一场、反被骂成挥铁拳晃军刀的战争贩子。”他转过身去，不再理基夫尼。“巴尼，德克·普林斯鲁（Dirk Prinsloo）在哪儿？”
 
-「在他船上。他来这儿接机组人员的时候，搭贾曼的便车去了机场。」
+“在他船上。他来这儿接机组人员的时候，搭贾曼的便车去了机场。”
 
-「给他打电话。叫他立刻把「毕宿五」号开往坎卡德城；一到那里——大约应该是11:00——就把能塞上船的克拉冈人统统装上，送往孔克鲁克。从那时起，他归地米·姆赞圭指挥。」
+「给他打电话。叫他立刻把“毕宿五」号开往坎卡德城；一到那里——大约应该是11:00——就把能塞上船的克拉冈人统统装上，送往孔克鲁克。从那时起，他归地米·姆赞圭指挥。”
 
 ===Original===
 “To Konkrook?” Keaveney fairly howled. “Are you nuts? Don’t you think we need reinforcements here, too?”
@@ -2413,17 +2400,17 @@ He crossed the room, to where two Kragans, a male sergeant, and the ubiquitous g
 “I never did like this bridge-of-silver-for-a-fleeing-enemy idea,” Paula Quinton said, evicting token-mutineers from the two northern barracks. “There’s usually two-way traffic on bridges. Kill them here and we won’t have to worry about keeping them out.”
 
 ===Chinese===
-「开往孔克鲁克？」基夫尼简直嚎了起来。「你疯了吗？难道你不觉得我们这里也需要增援？」
+“开往孔克鲁克？”基夫尼简直嚎了起来。“你疯了吗？难道你不觉得我们这里也需要增援？”
 
-「觉得。我也会想办法弄增援来，」冯·施利希滕告诉他。「现在闭上嘴，别在这儿碍事。」
+“觉得。我也会想办法弄增援来，”冯·施利希滕告诉他。“现在闭上嘴，别在这儿碍事。”
 
 他穿过房间，走到两名克拉冈人、一名男军士和那个无处不在的橙毛衣姑娘跟前——他们正费劲地竖起一块大圆形电视屏幕——然后转身去看态势图。一名女技术军士正不断向保拉·昆顿和朱尔斯·基夫尼太太通报情况。
 
-「把白丸从第五齐尔克骑兵团营房那儿挪走吧，」那军士正说着。「北头那座，还有它旁边那座；现在都烧起来了。」她把一张纸条丢进身旁的废纸篓，看了下一张。「再在营房和马厩后面多放些粉丸，稍微往西北挪一点；表示克拉冈人展开散兵线，拦截想从骑兵营房溜走的土佬。」
+“把白丸从第五齐尔克骑兵团营房那儿挪走吧，”那军士正说着。“北头那座，还有它旁边那座；现在都烧起来了。”她把一张纸条丢进身旁的废纸篓，看了下一张。“再在营房和马厩后面多放些粉丸，稍微往西北挪一点；表示克拉冈人展开散兵线，拦截想从骑兵营房溜走的土佬。”
 
-「不过为什么要那么做，我可不明白，」基夫尼太太说着，用台球架桥器推出一把粉丸。「放他们走才好，眼不见为净！」
+“不过为什么要那么做，我可不明白，”基夫尼太太说着，用台球架桥器推出一把粉丸。“放他们走才好，眼不见为净！”
 
-「我从来就不喜欢给逃跑的敌人留一座银桥，」保拉·昆顿一面说，一面把象征叛军的白丸从北头那两座营房里清出去。「桥上的往来从来是双向的。在这里杀了他们，就省得再操心怎么把他们挡在外面。」
+“我从来就不喜欢给逃跑的敌人留一座银桥，”保拉·昆顿一面说，一面把象征叛军的白丸从北头那两座营房里清出去。“桥上的往来从来是双向的。在这里杀了他们，就省得再操心怎么把他们挡在外面。”
 
 ===Original===
 Of course, it was easy to be bloodthirsty about pink pills and white pills. Once, on a three-months’ reaction-drive voyage from Yggdrasill to Loki, he had taught a couple of professors of extraterrestrial zoology to play kriegspiel, and before the end of the trip, he was being horrified by the callous disregard they showed for casualties. But little Paula had the right idea; dead enemies don’t hit back.
@@ -2441,7 +2428,7 @@ Von Schlichten managed to get him on the screen, after a while.
 
 过了一阵，冯·施利希滕总算接通了他的屏幕。
 
-「看来约克克是想两头下注，」他对这位格兰克驻扎代理说。「叛乱若是被平定，他会跳出来做你的朋友和保护人；我们若是在别处被消灭，他就会高喊一声「Znidd suddabit！（Znidd suddabit!）」把你一口吞了。别去刺激他；这场仗，我们打不起比现在更多的战线了。用不了多久，我们会想办法给你解围。」
+“看来约克克是想两头下注，”他对这位格兰克驻扎代理说。“叛乱若是被平定，他会跳出来做你的朋友和保护人；我们若是在别处被消灭，他就会高喊一声‘Znidd suddabit!’把你一口吞了。别去刺激他；这场仗，我们打不起比现在更多的战线了。用不了多久，我们会想办法给你解围。”
 
 ===Original===
 He called Krink again. A girl with red-gold hair and a dusting of freckles across her nose answered.
@@ -2457,13 +2444,13 @@ She named three of Jonkvank’s regiments. “And the city hoodlums, and priests
 ===Chinese===
 他再次接通克林克。接电话的是个赤金色头发、鼻梁上洒着一层淡淡雀斑的姑娘。
 
-「你们应付得怎么样？」他问。
+“你们应付得怎么样？”他问。
 
-「到目前为止很好，将军。公司辖区完全在我们控制之下，我们所有的土著部队——不只是克拉冈人——都和我们站在一起。琼克万克已把叛军赶出了王宫，我们还保持着王宫与这里之间几条街道的畅通。我们把全部克拉冈人和第六北乌勒尔土著步兵团的一半空运到了王宫，齐尔克兵则骑着龙背在街上巡逻。现在，我们的卡车和运兵车正出城接应琼克万克忠诚部队的各支分遣队。」
+“到目前为止很好，将军。公司辖区完全在我们控制之下，我们所有的土著部队——不只是克拉冈人——都和我们站在一起。琼克万克已把叛军赶出了王宫，我们还保持着王宫与这里之间几条街道的畅通。我们把全部克拉冈人和第六北乌勒尔土著步兵团的一半空运到了王宫，齐尔克兵则骑着龙背在街上巡逻。现在，我们的卡车和运兵车正出城接应琼克万克忠诚部队的各支分遣队。”
 
-「那么，是谁在闹暴动？」
+“那么，是谁在闹暴动？”
 
-她点了琼克万克三个团的名号。「还有城里的流氓，追随拉基德（Rakkeed）的某一教派神庙里的祭司，以及斯基尔克第五纵队分子。详细情况夏皮罗先生可以向您介绍。要我叫他来吗？」
+她点了琼克万克三个团的名号。“还有城里的流氓，追随拉基德（Rakkeed）的某一教派神庙里的祭司，以及斯基尔克第五纵队分子。详细情况夏皮罗先生可以向您介绍。要我叫他来吗？”
 
 ===Original===
 “Never mind. He’s probably busy, he’s not as easy on the eyes as you are, and you’re doing all right. … How long do you think it’d take, with the equipment you have, to airlift all of Jonkvank’s loyal troops into the city?”
@@ -2477,13 +2464,13 @@ She named three of Jonkvank’s regiments. “And the city hoodlums, and priests
 He put in his geek-speaker. The screen exploded into multicolored light, then cleared. Within a few minutes, a saurian Ulleran face was looking out of it at him—a harsh-lined, elderly face, with an old scar, quartz-crusted, along one side.
 
 ===Chinese===
-「不必了。他多半正忙着，再说他也没你耐看，而你干得很好。……用你们现有的装备，把琼克万克的忠诚部队全部空运进城，你看要多久？」
+“不必了。他多半正忙着，再说他也没你耐看，而你干得很好。……用你们现有的装备，把琼克万克的忠诚部队全部空运进城，你看要多久？”
 
-「快不过明天这个时候。」
+“快不过明天这个时候。”
 
-「好。你们现在和琼克万克保持着无线电联络吗？」
+“好。你们现在和琼克万克保持着无线电联络吗？”
 
-「全频道电视通讯，声像俱备，」姑娘答道。「请稍等，将军。」
+“全频道电视通讯，声像俱备，”姑娘答道。“请稍等，将军。”
 
 他把土佬语发声器放进口中。屏幕炸开一片彩色光斑，随即清晰起来。不消几分钟，一张蜥蜴般的乌勒尔面孔便从屏幕里望着他——一张线条冷硬的长者面孔，一侧带着一道结满石英硬痂的旧疤。
 
@@ -2499,15 +2486,15 @@ Jonkvank pronounced something intended to correspond to von Schlichten’s name.
 “Dead traitors’ heads do not interest me, King Jonkvank,” von Schlichten replied, in what he estimated that the Krinkan king would interpret as a tone of cold-blooded cruelty. “There are too many traitors’ heads still on traitors’ shoulders. … What regiments are loyal to you, and where are they now?”
 
 ===Chinese===
-「陛下，」冯·施利希滕向他致意。
+“陛下，”冯·施利希滕向他致意。
 
-琼克万克发出一串自以为对应「冯·施利希滕」之名的音节。「将军，我们在悲痛的情势下隔屏相见，」他说。
+琼克万克发出一串自以为对应‘冯·施利希滕’之名的音节。“将军，我们在悲痛的情势下隔屏相见，”他说。
 
-「对我们双方都是悲痛，琼克万克王；我们必须互相帮扶。我听说，您在克林克的士兵起兵反叛了您，而您的忠诚部队都远离城池。」
+“对我们双方都是悲痛，琼克万克王；我们必须互相帮扶。我听说，您在克林克的士兵起兵反叛了您，而您的忠诚部队都远离城池。”
 
-「正是。那是我的军务大臣赫尔库克（Hurkkurk）干的，他拿了斯基尔克王菲尔克德（Firkked）的钱——愿吉尔神（Jeels）活活吞了他！赫尔库克的脑袋，我这儿就收着一颗，您若要看可以给您看，可那并不能让我的忠诚士兵早一刻赶到克林克。」
+“正是。那是我的军务大臣赫尔库克（Hurkkurk）干的，他拿了斯基尔克王菲尔克德（Firkked）的钱——愿吉尔神（Jeels）活活吞了他！赫尔库克的脑袋，我这儿就收着一颗，您若要看可以给您看，可那并不能让我的忠诚士兵早一刻赶到克林克。”
 
-「死了的叛徒脑袋，我不感兴趣，琼克万克王，」冯·施利希滕答道，用的语气，照他估量，这位克林克王会听成冷酷无情的残忍。「叛徒的脑袋，还有太多仍长在叛徒的肩膀上。……哪些团对您忠诚？他们现在何处？」
+“死了的叛徒脑袋，我不感兴趣，琼克万克王，”冯·施利希滕答道，用的语气，照他估量，这位克林克王会听成冷酷无情的残忍。“叛徒的脑袋，还有太多仍长在叛徒的肩膀上。……哪些团对您忠诚？他们现在何处？”
 
 ===Original===
 Jonkvank began naming regiments and locating them, all at minor provincial towns at least a hundred miles from Krink.
@@ -2523,13 +2510,13 @@ Jonkvank’s mouth, until now compressed grimly, parted in a gleaming smile. He 
 ===Chinese===
 琼克万克开始一一报出团名和驻地，全都在离克林克至少一百英里开外的小镇上。
 
-「赫尔库克活干得不坏；恐怕您杀他杀得太仁慈了，」冯·施利希滕说。「这样吧，我派「北极星」号（Northern Star）去克林克。他们这么分散，她一趟只能运一个团；您想先要哪一个？」
+“赫尔库克活干得不坏；恐怕您杀他杀得太仁慈了，”冯·施利希滕说。「这样吧，我派“北极星」号（Northern Star）去克林克。他们这么分散，她一趟只能运一个团；您想先要哪一个？”
 
 琼克万克一直严峻紧抿的嘴咧开了，闪出一口亮堂堂的笑。他发出一声欢喜的欢呼，听上去活像个男孩拿根棍子沿尖桩栅栏一路划过去。
 
-「好，将军！好！」他叫道。「第一个该运丰克（Furnk）的「杀人团」（regiment Murderers）；他们全都有你们士兵那样的步枪。把他们送到这里王宫前的大广场上。然后是吉尔兹尼德（Jeelznidd）的「造惧团」（regiment Fear-Makers），还有「收尸团」（regiment Corpse-Reapers），在……」
+“好，将军！好！”他叫道。“第一个该运丰克（Furnk）的‘杀人团’（regiment Murderers）；他们全都有你们士兵那样的步枪。把他们送到这里王宫前的大广场上。然后是吉尔兹尼德（Jeelznidd）的‘造惧团’（regiment Fear-Makers），还有‘收尸团’（regiment Corpse-Reapers），在……”
 
-「那些等杀人团到了再说，」冯·施利希滕建议道。「你说他们在丰克？我这就派「北极星」号直接去那里。」
+“那些等杀人团到了再说，”冯·施利希滕建议道。「你说他们在丰克？我这就派“北极星」号直接去那里。”
 
 ===Original===
 “Oh, good, general! I will not soon forget this! And as soon as the work is finished here, I will send soldiers to help you at Skilk. There shall be a great pile of the heads of those who had part in this wickedness, both here and there!”
@@ -2543,15 +2530,15 @@ As he left the booth, he saw Hideyoshi O’Leary in front of the situation-map, 
 “No, I want you to go to Krink, as soon as Harry brings the car here again.” He told O’Leary what he intended doing. “You’ll probably have to go around ahead of the *Star* and alert these regiments. And as soon as things stabilize at Krink, prod Jonkvank into airlifting troops here. You’re authorized, in my name, to promise Jonkvank that he can assume political control at Skilk, after we’ve stuffed Firkked’s head in the dustbin.”
 
 ===Chinese===
-「哦，太好了，将军！这份恩情我不会轻易忘掉！这边事情一了，我就派兵去斯基尔克帮你们。参与这场奸谋的家伙，这边的和那边的，脑袋都要堆成一座大山！」
+“哦，太好了，将军！这份恩情我不会轻易忘掉！这边事情一了，我就派兵去斯基尔克帮你们。参与这场奸谋的家伙，这边的和那边的，脑袋都要堆成一座大山！”
 
-「好。现在，恕我失陪，我要去下达必要的命令。……」
+“好。现在，恕我失陪，我要去下达必要的命令。……”
 
 走出通话间时，他看见秀吉·奥利里（Hideyoshi O’Leary，即希德）站在态势图前，便招呼了他。
 
-「哈里（Harry）和哈桑（Hassan）正在给飞车补充弹药；他们把我搁在这儿了。想跟我们一起上天看热闹吗？」
+“哈里（Harry）和哈桑（Hassan）正在给飞车补充弹药；他们把我搁在这儿了。想跟我们一起上天看热闹吗？”
 
-「不想，我要你去克林克，哈里一把飞车开回来你就动身。」他把自己的打算告诉了奥利里。「你多半得抢在「北极星」号前头先绕过去，通知这几个团。克林克局势一稳定，就催琼克万克往这里空运部队。我授权你以我的名义向琼克万克许诺：等我们把菲尔克德的脑袋塞进垃圾箱，他可以接管斯基尔克的政治管辖。」
+“不想，我要你去克林克，哈里一把飞车开回来你就动身。”他把自己的打算告诉了奥利里。「你多半得抢在“北极星」号前头先绕过去，通知这几个团。克林克局势一稳定，就催琼克万克往这里空运部队。我授权你以我的名义向琼克万克许诺：等我们把菲尔克德的脑袋塞进垃圾箱，他可以接管斯基尔克的政治管辖。”
 
 ===Original===
 Jules Keaveney, who always seemed to be where he wasn’t wanted, heard that and fairly screamed.
@@ -2567,13 +2554,13 @@ Von Schlichten unbuttoned his holster and took out his authority, letting Keaven
 ===Chinese===
 朱尔斯·基夫尼——此人似乎总能出现在没人想让他待的地方——听到了这话，简直尖叫起来。
 
-「冯·施利希滕将军！这是政治决定！您无权做这样的许诺；这至少是总督的事！」
+“冯·施利希滕将军！这是政治决定！您无权做这样的许诺；这至少是总督的事！”
 
-「哦，从现在起，直到能从地球派席德·哈灵顿的继任者来这里之前，我就是总督，」冯·施利希滕告诉他，心里还感谢基夫尼提醒了他有必要走这一步。「马拉维兹上尉！你立即向全台站发出电视通告：军事总司令卡洛斯·冯·施利希滕（Carlos von Schlichten），兹获悉总督哈灵顿、副总督布朗特（Blount）双双身亡，自今日00:01起接掌总督职权。」他转向基夫尼。「这样你满意了吗？」他问。
+“哦，从现在起，直到能从地球派席德·哈灵顿的继任者来这里之前，我就是总督，”冯·施利希滕告诉他，心里还感谢基夫尼提醒了他有必要走这一步。“马拉维兹上尉！你立即向全台站发出电视通告：军事总司令卡洛斯·冯·施利希滕（Carlos von Schlichten），兹获悉总督哈灵顿、副总督布朗特（Blount）双双身亡，自今日00:01起接掌总督职权。”他转向基夫尼。“这样你满意了吗？”他问。
 
-「不，不满意。您无权担任任何文职，更遑论最高的职位了。……」
+“不，不满意。您无权担任任何文职，更遑论最高的职位了。……”
 
-冯·施利希滕解开枪套，掏出了他的「授权」，让基夫尼往枪口里瞧了瞧。
+冯·施利希滕解开枪套，掏出了他的“授权”，让基夫尼往枪口里瞧了瞧。
 
 ===Original===
 “Here it is,” he said. “If you’re wise, don’t make me appeal to it.”
@@ -2587,15 +2574,15 @@ Keaveney shrugged. “I can’t argue with that,” he said. “But I don’t fa
 “By the time help could reach us from Terra,” von Schlichten replied, “we’ll either have this revolt crushed, or there won’t be a live Terran left on Uller.” He felt a brief sadistic pleasure as he watched Keaveney’s face sag in horror. “What do you think we’ll live on, for a year?” he asked. “On this planet, there’s not more than a three months’ supply of any sort of food a human can eat. And the ships that’ll be coming in until word of our plight can get to Terra won’t bring enough to keep us going. We need the farms and livestock and the animal-tissue culture plant at Konkrook, and the farms at Krink and on the plateau back of Skilk, and we need peace and native labor to work them.”
 
 ===Chinese===
-「这就是授权，」他说。「你若聪明，就别逼我诉诸于它。」
+“这就是授权，”他说。“你若聪明，就别逼我诉诸于它。”
 
-基夫尼耸了耸肩。「这个我没法反驳，」他说，「不过我看乌勒尔公司可不会买它的账。」
+基夫尼耸了耸肩。“这个我没法反驳，”他说，“不过我看乌勒尔公司可不会买它的账。”
 
-「乌勒尔公司，」冯·施利希滕答道，「远在六点五秒差距之外。船从这里去地球要六个月，回程再六个月。无线电报一个来回，单程就得二十一年多。」他把手枪重新插回枪套。「刚才你还在抱怨我们多么需要增援。哼，眼下我们就得把克劳塞维茨（Clausewitz）倒过来，让政治成为战争以其他手段的延续。」
+“乌勒尔公司，”冯·施利希滕答道，“远在六点五秒差距之外。船从这里去地球要六个月，回程再六个月。无线电报一个来回，单程就得二十一年多。”他把手枪重新插回枪套。“刚才你还在抱怨我们多么需要增援。哼，眼下我们就得把克劳塞维茨（Clausewitz）倒过来，让政治成为战争以其他手段的延续。”
 
-「这就引出另一个问题了，将军，」基夫尼的一名下属说。「我们撑得住，一直撑到地球的援军到来吗？」
+“这就引出另一个问题了，将军，”基夫尼的一名下属说。“我们撑得住，一直撑到地球的援军到来吗？”
 
-「等地球的援军赶到时，」冯·施利希滕答道，「我们要么已粉碎这场叛乱，要么乌勒尔星上已没有一个活着的地球人。」他看着基夫尼吓得垮下来的脸，感到一阵短暂的施虐快意。「你以为这一年我们靠什么过活？」他问。「在这颗行星上，凡是人能吃的东西，没有一样囤得上三个月的量。而在我们的困境传到地球之前陆续进港的船，运来的东西不够我们维持。我们需要孔克鲁克的农场、牲畜和动物组织培养厂，需要克林克和斯基尔克背后高原上的农场，还需要和平，需要土著劳动力来经营这一切。」
+“等地球的援军赶到时，”冯·施利希滕答道，“我们要么已粉碎这场叛乱，要么乌勒尔星上已没有一个活着的地球人。”他看着基夫尼吓得垮下来的脸，感到一阵短暂的施虐快意。“你以为这一年我们靠什么过活？”他问。“在这颗行星上，凡是人能吃的东西，没有一样囤得上三个月的量。而在我们的困境传到地球之前陆续进港的船，运来的东西不够我们维持。我们需要孔克鲁克的农场、牲畜和动物组织培养厂，需要克林克和斯基尔克背后高原上的农场，还需要和平，需要土著劳动力来经营这一切。”
 
 ===Original===
 Nobody seemed to have anything to say after that, for a while. Then Keaveney suggested that the next ship was due in from Niflheim in three months, and that it could be used to evacuate all the Terrans on Uller.
@@ -2609,11 +2596,11 @@ She was thunderstruck. “But I know absolutely nothing about military matters. 
 ===Chinese===
 这之后有一阵子，似乎谁也无话可说。后来基夫尼提议，三个月后下一班船将从尼福尔海姆（Niflheim）到来，可以用它把乌勒尔星上所有的地球人撤走。
 
-「谁要是四肢健全还想上那条船，我亲自毙了他，」冯·施利希滕允诺道。「全体都给我记住了。我们要粉碎这场叛乱，我们要为公司、为地球联邦守住乌勒尔。」他环顾四周。「现在，全都回去干活，」他对围在他和基夫尼身边的人群说。「昆顿小姐，你刚听见我命令我的副官奥利里上校离队赴克林克。我要你接替他。这场战争期间，你将享有上校的军衔和职权。」
+“谁要是四肢健全还想上那条船，我亲自毙了他，”冯·施利希滕允诺道。“全体都给我记住了。我们要粉碎这场叛乱，我们要为公司、为地球联邦守住乌勒尔。”他环顾四周。“现在，全都回去干活，”他对围在他和基夫尼身边的人群说。“昆顿小姐，你刚听见我命令我的副官奥利里上校离队赴克林克。我要你接替他。这场战争期间，你将享有上校的军衔和职权。”
 
-她惊得呆若木鸡。「可我对军事一窍不通。这里一定有一百个人比我更合格。……」
+她惊得呆若木鸡。“可我对军事一窍不通。这里一定有一百个人比我更合格。……”
 
-「是有，可他们个个都有职务，我就得另找人顶替他们，再找人顶替顶替者。你接手，不会留下任何要补的空缺。而且你学得会——很快。」他又走回态势图前，看了看粉丸白丸的布势。「首先，我要你给军用机场的贾曼打电话，让他派一辆飞行吉普和一名驾驶员到我这里来。我要上天去转一圈看看。巴尼，我不在时你把这场戏撑住，把来龙去脉都告诉昆顿上校。」
+“是有，可他们个个都有职务，我就得另找人顶替他们，再找人顶替顶替者。你接手，不会留下任何要补的空缺。而且你学得会——很快。”他又走回态势图前，看了看粉丸白丸的布势。“首先，我要你给军用机场的贾曼打电话，让他派一辆飞行吉普和一名驾驶员到我这里来。我要上天去转一圈看看。巴尼，我不在时你把这场戏撑住，把来龙去脉都告诉昆顿上校。”
 
 ## IX Don’t Push Them Anywhere Put Them Back in the Bottle / 第九章 别把它们推到任何地方，把它们装回瓶子里
 
@@ -2633,11 +2620,11 @@ Von Schlichten nodded approvingly. Not a very flattering question, but the boy w
 
 驾驶员是个年轻中尉，看相貌，血统以马来和波利尼西亚成分为主。他滑开杜拉玻璃（duraglass）舱盖，请冯·施利希滕（von Schlichten）登机，待他在座椅上系好安全带，又啪的一声把舱盖扣严。
 
-「您能操纵机载武器吗，长官？」他问。
+“您能操纵机载武器吗，长官？”他问。
 
 冯·施利希滕赞许地点点头。这问题算不得恭维，可出发前先问个明白，这小伙子做得对。
 
-「干过一两回。」他说得轻描淡写。「走吧；先去设备场和劳工营那边，看看那边的情形。」
+“干过一两回。”他说得轻描淡写。“走吧；先去设备场和劳工营那边，看看那边的情形。”
 
 ===Original===
 They lifted up, the driver turning the nose of the airjeep in the direction of the flames and explosions and magnesium-lights to the south and tapping his booster-button gently. The vehicle shot forward and came floating in over the scene of the fighting. The situation-map at the improvised headquarters had shown a mixture of pink and white pills in the mine-equipment park; something was going to have to be done about the lag in correcting it, for the area was entirely in the hands of loyal Company troops, and the mob of laborers and mutinous soldiers had been pushed back into the temporary camp where the workers had been gathered to await transportation to the Arctic. As he feared, the rioting workers, many of whom were trained to handle contragravity equipment, had managed to lift up a number of dump-trucks and powershovels and bulldozers, intending to use them as improvised airtanks, but Jarman’s combat-cars had gotten on the job promptly and all of these had been shot down and were lying in wreckage, mostly among the rows of parked mining-equipment.
@@ -2669,15 +2656,15 @@ A voice at the telecast station furnished it; he punched it out.
 ===Chinese===
 他拿起手持话机，接通司令部。
 
-「我是冯·施利希滕，设备场指挥官用的波长是多少？」
+“我是冯·施利希滕，设备场指挥官用的波长是多少？”
 
 电视广播站里的一个声音报了出来；他按键调好。
 
-「冯·施利希滕，就在你们头顶上。是法尔肯贝格（Falkenberg）少校吗？打得漂亮，少校，你们伤亡如何？」
+“冯·施利希滕，就在你们头顶上。是法尔肯贝格（Falkenberg）少校吗？打得漂亮，少校，你们伤亡如何？”
 
-「不算太糟。克拉冈人和忠于我们的斯基尔克人折了二三十个，地球人（Terran）阵亡八名，负伤的也差不多这个数。」
+“不算太糟。克拉冈人和忠于我们的斯基尔克人折了二三十个，地球人（Terran）阵亡八名，负伤的也差不多这个数。”
 
-「考虑到你们撞上的是什么局面，这算好的了。你的克拉冈人有多少骑上河马龙（hipposaur）了？」
+“考虑到你们撞上的是什么局面，这算好的了。你的克拉冈人有多少骑上河马龙（hipposaur）了？”
 
 ===Original===
 “About a hundred, a lot of ’saurs got shot, while we were leading them out from the stables.”
@@ -2693,17 +2680,17 @@ Anticipating him, the driver turned the airjeep and started toward the dry Hoork
 “No need to do that, sir; I have about a hundred and fifty loyal North Ullerans﻿—foremen, technicians, overseers﻿—who can handle it.”
 
 ===Chinese===
-「差不多一百个。把它们从棚圈里往外牵的时候，不少龙被打死了。」
+“差不多一百个。把它们从棚圈里往外牵的时候，不少龙被打死了。”
 
-「是这样，我看见土佬（geek）正一股股地撤出劳工营，从南端往外涌，朝河的方向去了。手头有多少骑兵，就朝他们用多少；反重力载具能匀出多少，就出多少。我会投几枚照明弹，标示他们的位置和去向。」
+“是这样，我看见土佬（geek）正一股股地撤出劳工营，从南端往外涌，朝河的方向去了。手头有多少骑兵，就朝他们用多少；反重力载具能匀出多少，就出多少。我会投几枚照明弹，标示他们的位置和去向。”
 
 驾驶员早料到了这一着，已调转飞行吉普，朝干涸的霍尔克河（Hoork River）飞去。冯·施利希滕赞许地点点头，吩咐他飞到逃亡者上空时投放照明弹。
 
-「明白，」法尔肯贝格答道，「我马上就办，将军。」
+“明白，”法尔肯贝格答道，“我马上就办，将军。”
 
-「还有，把那些采矿设备往公司区里搬。一部分可以弄上天去；剩下的可以用来筑街垒。这些东西一件也不能让土佬拿到手，而设备场在我们的实际防线之外。我会派人帮你搬。」
+“还有，把那些采矿设备往公司区里搬。一部分可以弄上天去；剩下的可以用来筑街垒。这些东西一件也不能让土佬拿到手，而设备场在我们的实际防线之外。我会派人帮你搬。”
 
-「不必了，长官；我手下约有一百五十名忠于我们的北乌勒尔人——工头、技术员、监工——他们搬得动。」
+“不必了，长官；我手下约有一百五十名忠于我们的北乌勒尔人——工头、技术员、监工——他们搬得动。”
 
 ===Original===
 “All right. Use your own judgment. Put the stuff back of the native-troops barracks, and between the power-plant and the Company office-buildings, and anywhere else you can.” The lieutenant nudged him and pushed a couple of buttons on the dashboard.
@@ -2719,17 +2706,17 @@ The driver looked at him. “I’ve been worrying about that, too, sir,” he sa
 “He’s hoping our native troops and the mine laborers will be able to wipe us out, themselves,” von Schlichten said. “For the timidity and stupidity of our enemies, Allah make us truly thankful, amen. It’s something no commander should depend on, but be glad when it happens. If Firkked had had a couple of regiments on hand outside the reservation to jump us as soon as the Tenth and the Zirks mutinied, he could have swamped us in twenty minutes and we’ll all have had our throats cut by now.”
 
 ===Chinese===
-「好吧，你自己酌情办。东西放到土著兵营后头去，放到发电厂和公司办公楼之间，以及别的搁得下的地方。」中尉用胳膊肘轻轻碰了碰他，按下仪表板上的几个按钮。
+“好吧，你自己酌情办。东西放到土著兵营后头去，放到发电厂和公司办公楼之间，以及别的搁得下的地方。”中尉用胳膊肘轻轻碰了碰他，按下仪表板上的几个按钮。
 
-「照明弹放了。」
+“照明弹放了。”
 
 眨眼间，两架飞行吉普猛扑过去，扫射逃跑的敌人。想必已有人在另一条波长上下了命令；一队骑着河马龙的克拉冈人正冲进照明弹的光亮里，疾驰而来。
 
-「现在，去看看土著兵营和维修场吧，」他说。「然后我们绕特区外圈转一圈，隔个两三英里。菲尔克德（Firkked）王的军队眼下在哪儿，我心里不踏实。」
+“现在，去看看土著兵营和维修场吧，”他说。“然后我们绕特区外圈转一圈，隔个两三英里。菲尔克德（Firkked）王的军队眼下在哪儿，我心里不踏实。”
 
-驾驶员看了看他。「这事我也一直担心，长官，」他说，「我真不明白，他为什么到现在还没扑上来。我知道这种土佬军队开拔起来费工夫，可是……」
+驾驶员看了看他。“这事我也一直担心，长官，”他说，“我真不明白，他为什么到现在还没扑上来。我知道这种土佬军队开拔起来费工夫，可是……”
 
-「他指望着我们的土著部队和矿工们自己就能把我们干掉，」冯·施利希滕说。「愿真主让我们为敌人的怯懦和愚蠢诚心感恩，阿门。这种事任何指挥官都不该指望，可碰上了就该庆幸。倘若菲尔克德早有准备，在特区外屯上一两个团，等第十团和齐尔克（Zirk）骑兵一哗变就扑上来，那他二十分钟就能把我们淹没，我们此刻个个都已被割了喉咙。」
+“他指望着我们的土著部队和矿工们自己就能把我们干掉，”冯·施利希滕说。“愿真主让我们为敌人的怯懦和愚蠢诚心感恩，阿门。这种事任何指挥官都不该指望，可碰上了就该庆幸。倘若菲尔克德早有准备，在特区外屯上一两个团，等第十团和齐尔克（Zirk）骑兵一哗变就扑上来，那他二十分钟就能把我们淹没，我们此刻个个都已被割了喉咙。”
 
 ===Original===
 There was nothing going on in the area between the native barracks and the mountains except some sporadic firing as small patrols of Kragans clashed with clumps of fleeing mutineers. All the barracks, even those of the Rifles, were burning; the red-and-yellow danger-lights around the power-plant and the waterworks and the explosives magazines were still on. Most of the floodlights were still on, and there was still some fighting around the maintenance-yard. It looked as though the survivors of the Tenth N.U.N.I. were in a few small pockets which were being squeezed out.
@@ -2747,7 +2734,7 @@ Then, two miles east of the Reservation, he caught a new sound﻿—the flowing,
 
 随后，在特区以东两英里处，他捕捉到一种新的声响——某个庞然大物开进时那流水般绵延不断的低沉喧声。
 
-「听见了吗，中尉？」他问。「朝那声音飞，高度一千英尺上下。到了正上方，就放照明弹。」
+“听见了吗，中尉？”他问。“朝那声音飞，高度一千英尺上下。到了正上方，就放照明弹。”
 
 ===Original===
 “Yes, sir.” The younger man had lowered his voice to a whisper. “That’s geek, headed for the Reservation.”
@@ -2763,17 +2750,17 @@ The noises were growing clearer, louder. He picked up the phone and punched the 
 “Von Schlichten, my compliments to Colonel Jarman. Tell him there’s a geek mob, or possibly Firkked’s regulars, on the main highway from Skilk, two miles east of the Reservation. Get some combat contragravity over here, at once. We’ll light them up for you. And tell Colonel Jarman to start flying patrols up and down along the Hoork River; this may not be the only gang that’s coming out to see us.”
 
 ===Chinese===
-「是，长官。」年轻军官压低了嗓音，几乎成了耳语。「那是土佬，正朝特区来。」
+“是，长官。”年轻军官压低了嗓音，几乎成了耳语。“那是土佬，正朝特区来。”
 
-「也许是菲尔克德的军队，」冯·施利希滕自言自语道，「也许是城里聚起的暴民。」
+“也许是菲尔克德的军队，”冯·施利希滕自言自语道，“也许是城里聚起的暴民。”
 
-「吵闹得还不够凶，不像暴民，是吧，长官？」
+“吵闹得还不够凶，不像暴民，是吧，长官？”
 
-「是一伙累坏了的暴民，」冯·施利希滕告诉他。「出发时他们会一路狂奔，高喊『Znidd suddabit!』（兹尼德·苏达比特）等过了桥、到了河这一边，早跑得气喘吁吁了。他们会停下来喘口气，然后省着劲儿，闷头稳步赶路。这种暴民有时比一伙新攒起来的暴民更难缠。他们会犯倔，行动也更沉着。」
+“是一伙累坏了的暴民，”冯·施利希滕告诉他。“出发时他们会一路狂奔，高喊‘Znidd suddabit!’，等过了桥、到了河这一边，早跑得气喘吁吁了。他们会停下来喘口气，然后省着劲儿，闷头稳步赶路。这种暴民有时比一伙新攒起来的暴民更难缠。他们会犯倔，行动也更沉着。”
 
 声响越来越清晰，越来越响。他拿起话机，拨通了军用机场的波长。
 
-「冯·施利希滕，向贾曼上校代为致意。告诉他，从斯基尔克（Skilk）来的公路上有一伙土佬暴众，也可能是菲尔克德的正规军，位置在特区以东两英里。立刻调些作战用的反重力载具过来。我们会替你们把他们照亮。另外告诉贾曼上校，开始沿霍尔克河上下飞行巡逻；跑来看我们的，未必就这一伙。」
+“冯·施利希滕，向贾曼上校代为致意。告诉他，从斯基尔克（Skilk）来的公路上有一伙土佬暴众，也可能是菲尔克德的正规军，位置在特区以东两英里。立刻调些作战用的反重力载具过来。我们会替你们把他们照亮。另外告诉贾曼上校，开始沿霍尔克河上下飞行巡逻；跑来看我们的，未必就这一伙。”
 
 ===Original===
 The sounds were directly below, now﻿—the scuffing of horny-soled feet on the dirt road, the clink and rattle of slung weapons, the clicking and squeeking of Ulleran voices.
@@ -2791,15 +2778,15 @@ The driver put the airjeep into a quick loop and came out of it in front of the 
 ===Chinese===
 此刻，声响已在正下方——角质硬底踏在土路上的嚓嚓声，肩挎武器的叮当哗啦声，乌勒尔人叽叽嘎嘎的说话声。
 
-中尉说：「照明弹放了，长官。」
+中尉说：“照明弹放了，长官。”
 
 冯·施利希滕闭上眼，又缓缓睁开。驾驶员放完照明弹，已拉起机头、侧倾、转弯，正顺着公路朝挺进的纵队再次冲去。冯·施利希滕凑近全武备瞄准具，一脚踩住机枪踏板，手指搭上火箭按钮。下方公路被土佬挤得水泄不通，他们全都僵在原地，仰头望天，像被那灯光催眠了似的。一秒钟后，他们回过神来，纷纷开火——不打飞行吉普，打的是那四团炽燃的镁光球。随即，那挤作一团、密不透风的非人类躯体已进入他的瞄准具；他一脚踩死踏板，接连按动按钮。等暴民被甩到身后，他手里还剩四枚火箭。
 
-「好，再冲他们来一轮。方向不变。」
+“好，再冲他们来一轮。方向不变。”
 
 驾驶员让飞行吉普迅疾翻了个筋斗，从暴民前方钻出——这伙人此刻都背过了身，正望着他们最后望见那飞行器的方向。冯·施利希滕再度用火箭犁他们，用机枪耙他们。一些斯基尔克人试图翻越公路两侧的高栅栏——那其实是石化树干围成的栅墙。另一些人开了火，这一回打的是飞行吉普。机身挨了一发重型壳龙步枪（shellosaur-rifle）的弹，驾驶员当即侧倾机身，转离了公路。
 
-「混账，你这是干什么？」冯·施利希滕质问道，脚从机枪踏板上抬了起来。「你还怕土佬使的那种小破枪不成？」
+“混账，你这是干什么？”冯·施利希滕质问道，脚从机枪踏板上抬了起来。“你还怕土佬使的那种小破枪不成？”
 
 ===Original===
 “I am not afraid to risk my vehicle, or myself, sir,” the lieutenant replied, with the extreme formality of a very junior officer chewing out a very senior one. “I am, however, afraid to risk my passenger. Generals are not expendable, sir; neither are they issued for use as clay pigeons.”
@@ -2811,9 +2798,9 @@ Looking back over his shoulder, he saw eight or ten more flares alight, and the 
 While he had been out, somebody had gotten a TV-pickup mounted on a contragravity-lifter and run up to two thousand feet, on the end of a steel-tough tensilon mooring-line. The big circular screen was lit, showing the whole Company Reservation, with the surrounding countryside foreshortened by perspective to the distant lights of Skilk. The map had been taken up from the floor, and a big terrain-board had been brought in from the Chief Engineer’s office and set up in its place. In front of the screen, Paula Quinton, Barney Mordkovitz, Colonel Cheng-Li, and, conspicuously silent, Jules Keaveney sat drinking coffee and munching sandwiches. Half a dozen Terrans, of both sexes, were working furiously to get the markers which replaced the pink and white pills placed on the board, and one of Captain Inez Malavez’s noncoms, with a headset, was getting combat reports directly from the switchboard. Everything was clicking like well-oiled machinery.
 
 ===Chinese===
-「要我拿座机冒险，或是拿自己冒险，我都不怕，长官，」中尉答道，那副郑重其事的腔调，活像个极年轻的军官在训斥极资深的长官。「可是，要我拿乘客冒险，我怕。将军不属于消耗品，长官；也不是配发下来当泥鸽靶子使的。」
+“要我拿座机冒险，或是拿自己冒险，我都不怕，长官，”中尉答道，那副郑重其事的腔调，活像个极年轻的军官在训斥极资深的长官。“可是，要我拿乘客冒险，我怕。将军不属于消耗品，长官；也不是配发下来当泥鸽靶子使的。”
 
-他当然没错。冯·施利希滕认了。「我这把年纪，不该再这么扮牛仔了，」他说。「回特区，电视广播站。」
+他当然没错。冯·施利希滕认了。“我这把年纪，不该再这么扮牛仔了，”他说。“回特区，电视广播站。”
 
 他回头望去，又见八九枚照明弹次第点亮，炮弹和火箭在地面炸出团团闪光；公路上空满是枪口火焰的星芒。贾曼手边想必早备好了一批反重力载具，一声令下便能即刻出动。
 
@@ -2851,11 +2838,11 @@ In the large screen, a quick succession of gun-flashes leaped up from the direct
 ===Chinese===
 载着摄像机的那架飞行吉普兜了回来；公路上和两侧田地里的部队已经溃散。前者被夹在两道栅栏之间进退不得——正是这种栅栏，让乌勒尔的公路一遇空袭便成了死亡陷阱。后者四散奔逃，有单溜的，有成班跑的；乍一看像是惊慌失措的大溃逃，但他看得出军官们正向较大的逃亡群打手势，令其散开，分明是在指挥这场溃逃。到这时，投入作战的战斗车已有十一二辆，飞行吉普约二十架。在摄像吉普传回的移动画面里，他看见一枚像是 90 毫米的火箭，正落在公路上一个仍以轻武器火力自卫的连队中央，一下子报销了他们约半数人马。
 
-「抓紧痛打吧，小伙子们，」巴尼·莫德科维茨满嘴三明治地说。「狠狠招呼他们；对付这帮家伙，这样的机会可不会再有了。」
+“抓紧痛打吧，小伙子们，”巴尼·莫德科维茨满嘴三明治地说。“狠狠招呼他们；对付这帮家伙，这样的机会可不会再有了。”
 
-「为什么不会？」保拉·昆顿上校问道。她的军事学修养正稳步长进，只是尚有几处空白待补。
+“为什么不会？”保拉·昆顿上校问道。她的军事学修养正稳步长进，只是尚有几处空白待补。
 
-「下回再挨空袭，他们就不会扎堆了，」莫德科维茨答道，「你若留意，这回就有不少人没扎堆。而且他们也不会再待在两道栅栏中间了。」
+“下回再挨空袭，他们就不会扎堆了，”莫德科维茨答道，“你若留意，这回就有不少人没扎堆。而且他们也不会再待在两道栅栏中间了。”
 
 大屏幕上，霍尔克河方向陡然腾起一连串炮口闪光，炮弹开始在攻击现场上空炸开。调谐到飞行吉普摄像机的那块屏幕熄了；大屏幕上，只见一道坠落的火光闪烁而灭。几乎同一瞬间，三四十条火箭尾迹汇聚到那处炮兵阵地上，刹那间，爆炸像一堆篝火般熊熊燃起。
 
@@ -2869,13 +2856,13 @@ Five or six fairly large fires had broken out, by this time, around the point of
 “I was wondering how long it’d take somebody to think of that,” he said. “Granaries and forage-stacks on some of these farms. They’ll burn for half an hour, at least.” He looked at his watch. “And by that time, it’ll be daylight.”
 
 ===Chinese===
-「他们在纵队尾上藏了一门 75 毫米炮，」大总机台那头有人喊道。「卡拉南（Kalanang）中尉的吉普被打中了；弗马斯（Vermaas）中尉正把自己的摄像机切入同一波长。」
+“他们在纵队尾上藏了一门 75 毫米炮，”大总机台那头有人喊道。“卡拉南（Kalanang）中尉的吉普被打中了；弗马斯（Vermaas）中尉正把自己的摄像机切入同一波长。”
 
 小屏幕重新亮起。大屏幕上，原先斯基尔克火炮所在处的上空出现了一簇镁光照明弹；小屏幕里，是一片割过茬的谷田，坑坑洼洼布满弹坑，横着十五二十具土著尸体，个个残破得不成样子。一门翻倒的、显然已毁的 75 毫米炮侧躺在地上。
 
 到这时，攻击点周围已燃起五六处相当大的火头。冯·施利希滕赞许地点了点头。
 
-「我正纳闷，要多久才有人想出这一招，」他说。「这些农庄里有的是谷仓和草料垛。至少能烧上半个钟头。」他看了看表。「到那时候，天也该亮了。」
+“我正纳闷，要多久才有人想出这一招，”他说。“这些农庄里有的是谷仓和草料垛。至少能烧上半个钟头。”他看了看表。“到那时候，天也该亮了。”
 
 ===Original===
 “As far as we know, that was the only 75 mm gun Firkked had,” Colonel Cheng-Li said. “He has at least six, possibly ten, 40 mm’s. It’s a wonder we haven’t seen anything of them.”
@@ -2889,17 +2876,17 @@ Colonel Cheng-Li studied the smoking tip of his cigarette for a moment. “Well,
 “That’s close enough,” von Schlichten told him. “And there’ll be oodles of thermoconcentrate-fuel, and blasting explosives. Colonel Quinton, suppose you call Ed Wallingsby, the Chief Engineer, right away; have him commissioned colonel. Tell him to get to work making this place secure against air attack; tell him to consult with Colonel Jarman. Tell him to get those geeks Leavitt has penned in the repair-dock at the airport and use them to dig slit-trenches and fill sandbags and so on. He can use Kragan limited-duty wounded to guard them.﻿ ﻿… Mr. Keaveney, you’ll begin setting up something in the way of an A.R.P.-organization. You’ll have to get along on what nobody else wants. You will also consult with Colonel Jarman, and with Colonel Wallingsby. Better get started on it now. Just think of everything around here that could go wrong in case of an air attack, and try to do something about it in advance.”
 
 ===Chinese===
-「就我们所知，那是菲尔克德仅有的一门 75 毫米炮，」郑立上校说。「他手里至少还有六门、可能十门 40 毫米炮。奇怪的是，至今竟一门都没见着。」
+“就我们所知，那是菲尔克德仅有的一门 75 毫米炮，”郑立上校说。“他手里至少还有六门、可能十门 40 毫米炮。奇怪的是，至今竟一门都没见着。”
 
-「唔，这可说不准，」朱尔斯·基夫尼说，「不过依我看，它们全在王宫里，要不就在王宫左近。菲尔克德大致摸得清我们有多少反重力载具。这会儿他八成正在纳闷，我们怎么还不去炸他。」
+“唔，这可说不准，”朱尔斯·基夫尼说，“不过依我看，它们全在王宫里，要不就在王宫左近。菲尔克德大致摸得清我们有多少反重力载具。这会儿他八成正在纳闷，我们怎么还不去炸他。”
 
-「他还不知道，我们已经把王宫作价卖给了琼克万克（Jonkvank）王，换了一支军队，」冯·施利希滕说。「这倒提醒了我——菲尔克德东拼西凑，能凑出多少反重力载具来打我们？我一直在等着土佬的『空军』（Luftwaffe）随时开过来呢。」
+“他还不知道，我们已经把王宫作价卖给了琼克万克（Jonkvank）王，换了一支军队，”冯·施利希滕说。“这倒提醒了我——菲尔克德东拼西凑，能凑出多少反重力载具来打我们？我一直在等着土佬的‘空军’（Luftwaffe）随时开过来呢。”
 
-郑立上校对着香烟燃着的烟头端详了片刻。「这么说吧：菲尔克德个人拥有三架十座飞车，一架类似运兵艇的玩意儿——他用来载着一部分廷臣四处转悠——四架各装一对 15 毫米机枪的飞行吉普，还有两辆大卡车。斯基尔克城和四乡各地各型载具加起来，可能有二百之多，不过其中一部分在亲我们的、或与菲尔克德为敌的土著手里。具体数字，我可以到公司大楼（Company House）的宪兵队办事处去查。」
+郑立上校对着香烟燃着的烟头端详了片刻。“这么说吧：菲尔克德个人拥有三架十座飞车，一架类似运兵艇的玩意儿——他用来载着一部分廷臣四处转悠——四架各装一对 15 毫米机枪的飞行吉普，还有两辆大卡车。斯基尔克城和四乡各地各型载具加起来，可能有二百之多，不过其中一部分在亲我们的、或与菲尔克德为敌的土著手里。具体数字，我可以到公司大楼（Company House）的宪兵队办事处去查。”
 
-「这就够准的了，」冯·施利希滕对他说。「而且，还会有大批的热凝燃料（thermoconcentrate-fuel）和爆破炸药。昆顿上校，请你这就打电话给总工程师埃德·沃林斯比（Ed Wallingsby），给他授个上校军衔。叫他着手把这个地方修得能抗空袭；叫他同贾曼上校商议。叫他去调利维特（Leavitt）关在机场修理坞里的那些土佬，用他们挖散兵坑、装沙袋等等。可以派可服轻役的克拉冈伤员去看管他们。……基夫尼先生，你来着手组建一个防空组织（A.R.P.）之类的东西。你只能拿别人挑剩下的东西凑合。你也要同贾曼上校、沃林斯比上校商议。最好现在就着手。把这里一遭空袭就可能出乱子的每件事都想一遍，尽量预先想法子补救。」
+“这就够准的了，”冯·施利希滕对他说。“而且，还会有大批的热凝燃料（thermoconcentrate-fuel）和爆破炸药。昆顿上校，请你这就打电话给总工程师埃德·沃林斯比（Ed Wallingsby），给他授个上校军衔。叫他着手把这个地方修得能抗空袭；叫他同贾曼上校商议。叫他去调利维特（Leavitt）关在机场修理坞里的那些土佬，用他们挖散兵坑、装沙袋等等。可以派可服轻役的克拉冈伤员去看管他们。……基夫尼先生，你来着手组建一个防空组织（A.R.P.）之类的东西。你只能拿别人挑剩下的东西凑合。你也要同贾曼上校、沃林斯比上校商议。最好现在就着手。把这里一遭空袭就可能出乱子的每件事都想一遍，尽量预先想法子补救。”
 
-## X The Geek Luftwaffe and the Kragan Airlift / 十 土佬空军与克拉冈空运
+## X The Geek Luftwaffe and the Kragan Airlift / 第十章 土佬空军与克拉冈空运
 
 ===Original===
 At 02:45, an attack developed on the northwestern corner of the Reservation, in the direction of the explosives magazines. It turned out to be relatively trivial. Remnants of the mob that had been broken up by air attack on the road had gotten together and were making rushes in small bands, keeping well spread out. Beating them off took considerable ammunition, but it was accomplished with negligible casualties to the defenders. They finally stopped coming around daylight.
@@ -2939,7 +2926,7 @@ M’zangwe grimaced. “I haven’t had to put any of them under actual arrest, 
 ===Chinese===
 “你手下那班民政官员，你还摆弄得动吗？”
 
-姆赞圭做了个苦脸。“到目前为止，我还没到真逮捕谁的地步，可我们已经不得不硬把布尔曼从通讯设备跟前架开。他要打电话给你，骂你为什么不着把北部所有的人都撤到孔克鲁克去。”
+姆赞圭做了个苦脸。“到目前为止，我还没到真逮捕谁的地步，可我们已经不得不硬把布尔曼从通讯设备跟前架开。他要打电话给你，骂你为什么不把北部所有的人都撤到孔克鲁克去。”
 
 “他疯了？”
 
@@ -2965,7 +2952,7 @@ The situation at Konkrook was brightening steadily. The second wave of Kankad’
 ===Chinese===
 到03时30分，天已大亮；对防线西北角的攻击完全停止了。沃林斯比把三百来名斯基尔克劳工发动了起来；他搜罗了能找到的全部篷布，让帐篷铺里的两台缝纫机赶制沙袋。令冯·施利希滕又惊又喜的是，朱尔斯·基夫尼也接手了他那份防空差事，把消防、损管和急救的组织工作做得井井有条。贾曼上校的飞行吉普和战斗车在四郊一圈圈越兜越远地巡逻，见到任何看着像反重力装备的东西就扫射。大约10时30分，西面山坡上开始响起零零星星的骚扰冷枪，有一部分巡逻队只得召回。而在百忙之中，保拉·昆顿还见缝插针，让人备好了一份完整的简报，汇总这颗行星上地球占领区其他各地的情况。
 
-孔克鲁克的局势正稳步好转。坎卡德那支临时拼凑的空运机队的第二波，加上孔克鲁克方面反重力载具的加强，已经抵达；贡贡克岛和大陆农场上如今已有将近两千名生力克拉冈人，坎卡德本人在其中。「毕宿五」号已抵达坎卡德城，正在装载又一千名克拉冈人。……基加克方面再无消息。拂晓时收到麦金农上校发来的电文，大意是土佬已突破他最后的防线，他将炸毁总督府；此后基加克便音讯断绝。……到07时30分，「北极星」号已将杀人团（Murderers）运抵克林克王宫登陆——该团装备着一色的上好地球步枪，外加几挺机枪和几具火箭筒——到08时45分，它又运来了另一个团，食吉尔团（Jeel-Feeders）。连接王宫与总督府的三车道大街已拓宽成六车道，继而又拓宽成八车道。……格兰克的圭多·卡拉梅西尼斯仍与约克克王维持着不安的和平；这位国王仍在盘算，起义者和公司到底谁是最后的赢家，不敢朝任何一个方向迈出不可挽回的一步。……八男四女——塔卡德海东岸一处商站的幸存者——乘一辆卡车抵达孔克鲁克；南岸另一处商站通过电视广播报告，当地土著拒绝起来攻打他们，还把混进去传扬 znidd suddabit 的拉基德门徒中的五个钉上了十字架。
+孔克鲁克的局势正稳步好转。坎卡德那支临时拼凑的空运机队的第二波，加上孔克鲁克方面反重力载具的加强，已经抵达；贡贡克岛和大陆农场上如今已有将近两千名生力克拉冈人，坎卡德本人在其中。「毕宿五」号已抵达坎卡德城，正在装载又一千名克拉冈人。……基加克方面再无消息。拂晓时收到麦金农上校发来的电文，大意是土佬已突破他最后的防线，他将炸毁驻扎官府；此后基加克便音讯断绝。……到07时30分，「北极星」号已将杀人团（Murderers）运抵克林克王宫登陆——该团装备着一色的上好地球步枪，外加几挺机枪和几具火箭筒——到08时45分，它又运来了另一个团，饲吉尔团（Jeel-Feeders）。连接王宫与驻扎官府的三车道大街已拓宽成六车道，继而又拓宽成八车道。……格兰克的圭多·卡拉梅西尼斯仍与约克克王维持着不安的和平；这位国王仍在盘算，起义者和公司到底谁是最后的赢家，不敢朝任何一个方向迈出不可挽回的一步。……八男四女——塔卡德海东岸一处商站的幸存者——乘一辆卡车抵达孔克鲁克；南岸另一处商站通过电视广播报告，当地土著拒绝起来攻打他们，还把混进去传扬 znidd suddabit 的拉基德门徒中的五个钉上了十字架。
 
 ===Original===
 At 11:00, Paula Quinton and Barney Mordkovitz virtually ordered him to get some sleep. He went to his quarters at Company House, downed a spaceship-captain’s-size drink of honey-rum, and slept until 16:00. As he dressed and shaved, he could hear, through the open window, the slow sputter of small-arms’ fire, punctuated by the occasional *whump-whump-whump* of 40 mm auto-cannon or the hammering of a machine-gun.
@@ -3003,7 +2990,7 @@ The *Northern Star* was still bringing loyal troops into Krink. King Jonkvank, w
 “We are killing traitors wherever we find them!” he exulted. “The city is yellow with their blood; their heads are piled everywhere! How is it with you at Skilk?”
 
 ===Chinese===
-新的报告接连送来。库尔克——东岸自由城邦中最靠北的那座——小型总督府的全体驻军，已乘两艘百英尺长的反重力驳船和五辆飞车抵达坎卡德城。其中两辆飞车比难民船队的其余船只晚了半个钟头才到——它们中途拐到基加克，向奥格齐尔德王致了致意。它们报告说：基加克总督府已成废墟，中央建筑群消失在一个巨大的弹坑里；「扬·斯穆茨」号和「克里斯蒂安·德韦特」号仍停在公司船坞，看来都被摧毁总督府的那场爆炸所伤。其中一辆飞车用火箭和机枪收拾了一伙看样子正想修理这两艘船的基加克人；另一辆则炸飞了奥格齐尔德王的硝化甘油厂。冯·施利希滕接通孔克鲁克，下令组织一次对基加克的轰炸，务使那两艘船彻底趴窝。
+新的报告接连送来。库尔克——东岸自由城邦中最靠北的那座——小型驻扎官府的全体驻军，已乘两艘百英尺长的反重力驳船和五辆飞车抵达坎卡德城。其中两辆飞车比难民船队的其余船只晚了半个钟头才到——它们中途拐到基加克，向奥格齐尔德王致了致意。它们报告说：基加克驻扎官府已成废墟，中央建筑群消失在一个巨大的弹坑里；「扬·斯穆茨」号和「克里斯蒂安·德韦特」号仍停在公司船坞，看来都被摧毁驻扎官府的那场爆炸所伤。其中一辆飞车用火箭和机枪收拾了一伙看样子正想修理这两艘船的基加克人；另一辆则炸飞了奥格齐尔德王的硝化甘油厂。冯·施利希滕接通孔克鲁克，下令组织一次对基加克的轰炸，务使那两艘船彻底趴窝。
 
 「北极星」号仍在往克林克运送效忠的部队。冯·施利希滕致电琼克万克王，对方兴高采烈。
 
@@ -3017,7 +3004,7 @@ Jonkvank reacted as he was intended to. “Oh, no, general, don’t do all that!
 Von Schlichten shrugged. “When you are strong, you can flog your enemies with a whip; when you are weak, all you can do is kill them. If I had five thousand more troops, here.﻿ ﻿…”
 
 ===Chinese===
-“我们也杀了许多。”冯·施利希滕吹嘘道。“今夜我们还要杀更多；我们正在酿造大威力的炸弹，要让它们如雨点般落在斯基尔克头上，直到没有一块石头还叠在另一块上，没有一个出生才一天的婴孩还活着！”
+“我们也杀了许多。”冯·施利希滕吹嘘道。“今夜我们还要杀更多；我们正在制备大威力的炸弹，要让它们如雨点般落在斯基尔克头上，直到没有一块石头还叠在另一块上，没有一个出生才一天的婴孩还活着！”
 
 琼克万克的反应正如他所料。“哦，别，将军，千万别那样！”他叫起来。“你以地球人的信义答应过我，斯基尔克归我。你要给我的难道是一座废墟和尸体的城？废墟对谁都没用，我又不是吉尔人，不吃尸体。”
 
@@ -3031,7 +3018,7 @@ Von Schlichten nodded. Jonkvank’s argument made sense; he would have taken a s
 “Well, get as many as you can over here, as soon as possible,” he said. “We’ll try to do as little damage to Skilk as we can, but﻿ ﻿…”
 
 ===Chinese===
-“哦，我一定派兵，尽快派。”琼克万克忙不迭地许诺。“把我最好的团全派来：杀人团、食吉尔团、收尸团（Corpse-Reapers）、蹂躏团（Devastators）、造惧团（Fear-Makers）。只是这桩罪孽的叛乱刚刚在此平定，我总不能冒险——一从城里抽走部队，它马上再闹起来。”
+“哦，我一定派兵，尽快派。”琼克万克忙不迭地许诺。“把我最好的团全派来：杀人团、饲吉尔团、收尸团（Corpse-Reapers）、蹂躏团（Devastators）、造惧团（Fear-Makers）。只是这桩罪孽的叛乱刚刚在此平定，我总不能冒险——一从城里抽走部队，它马上再闹起来。”
 
 冯·施利希滕点点头。琼克万克的理由站得住；换了他自己，也会是同样的立场。
 
@@ -3085,7 +3072,7 @@ Five minutes later, while he was reloading his pistol-clips with salvaged cartri
 
 五分钟后，他正往手枪弹匣里装拣来的子弹，「北极星」号黑压压地翻过西面的群山，压了过来。
 
-## XI Of Princedoms Which Have Been Won by Conquest / XI 论凭征服得来的君主国
+## XI Of Princedoms Which Have Been Won by Conquest / 第十一章 论凭征服得来的君主国
 
 ===Original===
 Holstering his pistol, he raced for the telecast station, to receive a call from a Colonel Khalid ib’n Talal, a Zanzibar Arab, aboard the approaching ship.
@@ -3097,9 +3084,9 @@ Von Schlichten described the situation succinctly, in an ancient and unprintable
 ===Chinese===
 他把手枪插回枪套，奔向电视广播站，去接听正驶近的飞船打来的电话——来电者是哈利德·伊本·塔拉勒上校（Khalid ib'n Talal），一位桑给巴尔阿拉伯人。
 
-「我载着琼克万克王的一个团——饲吉尔团（Jeel-Feeders），装备地球制 9 毫米步枪和少量火箭筒；还有一个连的齐尔克骑兵，连人带坐骑；外加第六北乌勒尔土著步兵团的一个营；另有四门 90 毫米炮，炮手全是地球人。」他报告道，「将军，局势如何？您要我降在哪儿？」
+“我载着琼克万克王的一个团——饲吉尔团（Jeel-Feeders），装备地球制 9 毫米步枪和少量火箭筒；还有一个连的齐尔克骑兵，连人带坐骑；外加第六北乌勒尔土著步兵团的一个营；另有四门 90 毫米炮，炮手全是地球人。”他报告道，“将军，局势如何？您要我降在哪儿？”
 
-冯·施利希滕用一句古老而不宜付印的军中老话，把局势概括得言简意赅。「试着降在公司特区以南、劳工营废墟偏西一点的地方。」他建议道，「菲尔克德的大军主力就在那一带，我要他们尽快被撵走。我们会竭尽所能，为你提供反重力火力与炮火支援。」
+冯·施利希滕用一句古老而不宜付印的军中老话，把局势概括得言简意赅。“试着降在公司特区以南、劳工营废墟偏西一点的地方。”他建议道，“菲尔克德的大军主力就在那一带，我要他们尽快被撵走。我们会竭尽所能，为你提供反重力火力与炮火支援。”
 
 ===Original===
 The *Northern Star* let down slowly, firing her guns and dropping bombs; as she descended, rifle-fire spurted from all her lower-deck portholes. There was cheering, human and Ulleran, from inside the battered defense-perimeter; combat-cars, airjeeps, and improvised bombers lifted out to strafe the Skilkans on the ground, and the four airtanks moved out to take position and open fire with their 90 mm’s, helping to flush King Firkked’s regulars and auxiliaries out of the gullies and ruins and drive them south along the mountain, away from where the ship would land and also away from the city of Skilk. The *Northern Star* set down quickly, and troops and artillery began to be unloaded, joining in the fighting.
@@ -3133,7 +3120,7 @@ Driving down from above, von Schlichten and his Kragans slithered over floors in
 Here there was no question of quarter whatever, at least as long as Firkked lived; North Ulleran nobles did not surrender under the eyes of their king, and North Ulleran kings did not surrender their thrones alive. There was also a tradition, of which von Schlichten was mindful, that a king must only be killed by his conqueror, in personal combat, with steel.
 
 ===Chinese===
-夺取王宫是一场血腥的活计。菲尔克德的士兵与廷臣心里一清二楚，倘若换成他们攻打总督府，会得到怎样的怜悯；于是他们拼死顽抗，不得不被一层楼一层楼、一个房间一个房间、一条走廊一条走廊地消灭干净。冯·施利希滕和他的克拉冈人自上而下杀下来时，底层有人试图夺路而逃，但「北极星」号及其战斗车、飞行吉普护航编队自空中对逃亡者轰炸、扫射、发射火箭；忠心的齐尔克骑兵冲开乱民，一路开枪挺矛、疾冲而上。到这时，一辆装了扩音器的飞车正在头顶盘旋，第六北乌勒尔土著步兵团一名忠心的土著军官高声喊话，宣告可以受降，并命令部队饶过一切投降之人。
+夺取王宫是一场血腥的活计。菲尔克德的士兵与廷臣心里一清二楚，倘若换成他们攻打驻扎官府，会得到怎样的怜悯；于是他们拼死顽抗，不得不被一层楼一层楼、一个房间一个房间、一条走廊一条走廊地消灭干净。冯·施利希滕和他的克拉冈人自上而下杀下来时，底层有人试图夺路而逃，但「北极星」号及其战斗车、飞行吉普护航编队自空中对逃亡者轰炸、扫射、发射火箭；忠心的齐尔克骑兵冲开乱民，一路开枪挺矛、疾冲而上。到这时，一辆装了扩音器的飞车正在头顶盘旋，第六北乌勒尔土著步兵团一名忠心的土著军官高声喊话，宣告可以受降，并命令部队饶过一切投降之人。
 
 冯·施利希滕和他的克拉冈人自上层一路向下杀，脚下的地板被黄色的乌勒尔人血越浸越滑。下第一道楼梯时，他顺手捡了一把阔剑；不多时便把它丢开，换了另一把配重更顺、护手更牢的。王座大厅的几处门口爆发了恶战；最后，他们踩着自己人和敌人的尸体，冲了进去。
 
@@ -3152,9 +3139,6 @@ There was silence in the throne room for an instant, and then, with a horrible c
 不过，实情并不像看上去那么糟。那杆装点华贵的国矛，矛刃虽长而狰狞，却算不得什么好兵刃——至少单手使唤是如此——而菲尔克德似乎恰恰因为兵器太多而自乱阵脚。劈刺了几个回合，冯·施利希滕便把那件笨家伙打脱了对手的手。斯基尔克的贵族中顿时响起一阵骇人的哀号——他们早已住手观战；显然，这是凶兆里至凶的一种。菲尔克德卸脱了那东西，看上去反倒松了口气，双手合握剑柄，抡圆了朝冯·施利希滕的脑袋扫来；冯·施利希滕闪身躲过，疾挥一刀废了菲尔克德一只下手，随即直取那王者的肚腹。菲尔克德用剩下的匕首格开，退后一步贴近王座，又挥剑扫来；这一剑被冯·施利希滕用左手的刺刀架住。接着他退步让过，使出传承千年的*雅尔纳克之击*（coup-de-Jarnac），一刀砍进菲尔克德的腿弯内侧。菲尔克德身躯组织致密、分量沉重，单腿再也支撑不住，一个趔趄；冯·施利希滕剑贯其胸、刺刀透其咽喉，干净利落。
 
 王座大厅里静了一瞬，随即，斯基尔克人发出一声集体惨嚎，纷纷掷下武器。冯·施利希滕麾下一名克拉冈人把步枪往背上一挎，四只手齐上捧起国矛，仪式感十足地在胜利者身后侍立。另有几人把菲尔克德的尸身拖到宝座高台边，其中一人抽出叶形短剑，斩下首级。
-
----
-
 ===Original===
 At mid-afternoon, von Schlichten was on the roof of the Palace, holding the Spear of State, with Firkked’s head impaled on the point, while a Terran technician aimed an audiovisual recorder.
 
@@ -3165,7 +3149,7 @@ The camera stopped. A Kragan came forward and took the Spear of State, with its 
 ===Chinese===
 午后时分，冯·施利希滕站在王宫屋顶上，手持国矛，矛尖上挑着菲尔克德的首级，一名地球技师正把声像记录机对准他。
 
-他口含土佬语发声器，说道：「这是菲尔克德国王的国矛，而这上面、矛尖之上，是菲尔克德国王的头颅。两天之前，菲尔克德还与公司相安无事，菲尔克德还是斯基尔克之王。倘若他未曾胆敢举起那只虚弱的手、对抗乌勒尔公司的伟力，他此刻仍然活着，他的国矛仍然随行于身后。凡起而反叛公司者，皆当如此灭亡。……停机。」
+他口含土佬语发声器，说道：“这是菲尔克德国王的国矛，而这上面、矛尖之上，是菲尔克德国王的头颅。两天之前，菲尔克德还与公司相安无事，菲尔克德还是斯基尔克之王。倘若他未曾胆敢举起那只虚弱的手、对抗乌勒尔公司的伟力，他此刻仍然活着，他的国矛仍然随行于身后。凡起而反叛公司者，皆当如此灭亡。……停机。”
 
 摄影机停了。一名克拉冈人上前接过国矛，连同上面那件可怖的累赘，把它拿到附近墙边倚好，活像一件本场戏用罢、下场戏还用得着的道具。冯·施利希滕取出口中的土佬语发声器，擦净收袋，又从口袋里掏出烟盒。
 
@@ -3177,11 +3161,11 @@ Von Schlichten tapped the cigarette on the gold-and-platinum case and stared at 
 “You can’t resign,” he told her. “Resignations of officers are not being accepted until the end of hostilities. In any case, I shouldn’t care to have you go; you’re the best adjutant, Hideyoshi O’Leary not excepted, I ever had. Sit down, colonel.” He lit the cigarette. “Your politico-military education still needs a little filling in.
 
 ===Chinese===
-「好哇，这可真是登峰造极了！」拍摄这场戏时赶上楼来的保拉·昆顿发作了。「我原以为你非得亲手杀他，是为了激励士卒；没想到你还要拍成电影，放给朋友们看。我不干了；你另请高明，找位新副官去吧！」
+“好哇，这可真是登峰造极了！”拍摄这场戏时赶上楼来的保拉·昆顿发作了。“我原以为你非得亲手杀他，是为了激励士卒；没想到你还要拍成电影，放给朋友们看。我不干了；你另请高明，找位新副官去吧！”
 
 冯·施利希滕在金铂烟盒上磕了磕香烟，隔着单片眼镜凝视她。
 
-「你辞不了职。」他告诉她，「敌对行动结束之前，军官辞呈一概不受理。再说，我也不愿你走；你是我用过的最好的副官——秀吉·奥利里也不例外。坐下，上校。」他点着香烟。「你的政治军事学，还需稍稍补课。
+“你辞不了职。”他告诉她，“敌对行动结束之前，军官辞呈一概不受理。再说，我也不愿你走；你是我用过的最好的副官——秀吉·奥利里也不例外。坐下，上校。”他点着香烟。“你的政治军事学，还需稍稍补课。
 
 ===Original===
 “At Grank, we have two ships. One is the *Northern Lights*, sister ship of the *Northern Star*. The other is the cruiser *Procyon*, the only real warship on Uller, with a main battery of four 200 mm guns. How King Yoorkerk was able to get control of those ships I don’t know, but there will be a board of inquiry and maybe a couple of courts-martial, when things get stabilized to a point where we can afford such luxuries. As it is, we need those ships desperately, and as soon as he gets in, I’m sending Hideyoshi O’Leary to Grank with the *Northern Star* and a load of Kragan Rifles, to pry them loose. The audiovisual of which this is the last scene is going to be one of the crowbars he’s going to use.”
@@ -3191,11 +3175,11 @@ Von Schlichten tapped the cigarette on the gold-and-platinum case and stared at 
 “Yes. A little idea I adapted from my Nazi ancestors of four hundred and fifty years ago. Hideyoshi’s going to treat King Yoorkerk to a movie-show. Want to bet he won’t loosen up and release *Procyon* and *Northern Lights* and unblockade the Grank Residency after he sees that shot of Firkked’s head leering at him off the point of that overgrown assegai? As I said, that’s only the last scene, too. I’ve been having scenes shot all through this fight; some of them are really horrifying.”
 
 ===Chinese===
-「在格兰克，我们有两条船。一条是『北极光』号，『北极星』号的姊妹舰；另一条是巡洋舰『南河三』号——全乌勒尔唯一一条真正的军舰，主炮组为四门 200 毫米炮。约克克王是怎么把那两条船弄到手的，我不知道；但等局势稳定到我们供得起这类奢侈，自会有调查委员会，兴许还要办上几件军法审判。眼下我们急需那两条船，等他一到，我就派秀吉·奥利里带上『北极星』号和一船克拉冈来复枪团官兵去格兰克，把它们撬出来。这部影片——方才拍的正是它的最后一场——就是他要用的撬棍之一。」
+“在格兰克，我们有两条船。一条是「北极光」号，「北极星」号的姊妹舰；另一条是巡洋舰「南河三」号——全乌勒尔唯一一条真正的军舰，主炮组为四门 200 毫米炮。约克克王是怎么把那两条船弄到手的，我不知道；但等局势稳定到我们供得起这类奢侈，自会有调查委员会，兴许还要办上几件军法审判。眼下我们急需那两条船，等他一到，我就派秀吉·奥利里带上「北极星」号和一船克拉冈来复枪团官兵去格兰克，把它们撬出来。这部影片——方才拍的正是它的最后一场——就是他要用的撬棍之一。”
 
-「哦！我明白了！」终于开了窍，她高兴得两眼放光，接过冯·施利希滕递来的香烟和火。「好一招百试不爽的老法宝——神经战（nervenkrieg）！」
+“哦！我明白了！”终于开了窍，她高兴得两眼放光，接过冯·施利希滕递来的香烟和火。“好一招百试不爽的老法宝——神经战（nervenkrieg）！”
 
-「不错。一点小心得，改编自四百五十年前我那些纳粹祖先的发明。秀吉要请约克克王看一场电影。要不要打个赌：等他看到菲尔克德的脑袋在那杆特大号阿塞盖矛（assegai）矛尖上冲他狞笑的镜头，还不乖乖松口，放还『南河三』号和『北极光』号、解除对格兰克总督府的封锁？再说一遍，那还只是最后一场。这场仗我从头到尾一直在让人拍片；有些镜头，着实骇人。」
+“不错。一点小心得，改编自四百五十年前我那些纳粹祖先的发明。秀吉要请约克克王看一场电影。要不要打个赌：等他看到菲尔克德的脑袋在那杆特大号阿塞盖矛（assegai）矛尖上冲他狞笑的镜头，还不乖乖松口，放还「南河三」号和「北极光」号、解除对格兰克驻扎官府的封锁？再说一遍，那还只是最后一场。这场仗我从头到尾一直在让人拍片；有些镜头，着实骇人。”
 
 ===Original===
 “But why did you have to fight Firkked yourself?” she asked. “You took an awful chance, with two hands to his four.”
@@ -3207,13 +3191,13 @@ Von Schlichten tapped the cigarette on the gold-and-platinum case and stared at 
 He shook his head. “Just Viceroy,” he corrected. “I’m handing the Spear of State down to him, not up to him; he’ll reign as my vassal, and, consequently, as vassal of the Company, and before long, he won’t be much more at Krink either. That’ll take a little longer﻿—there’ll have to be military missions, and economic missions, and trade-agreements, and all the rest of it, first﻿—but he’s on the way to becoming a puppet-prince.”
 
 ===Chinese===
-「可你为什么非要亲自与菲尔克德交手？」她问，「两只手对四只手，你冒的险太大了。」
+“可你为什么非要亲自与菲尔克德交手？”她问，“两只手对四只手，你冒的险太大了。”
 
-「没那么吓人——记得我跟你讲过的、乌勒尔人身体上的短处吧。但我必须亲自用剑杀他；按当地风俗，这使我成为斯基尔克之王。」
+“没那么吓人——记得我跟你讲过的、乌勒尔人身体上的短处吧。但我必须亲自用剑杀他；按当地风俗，这使我成为斯基尔克之王。”
 
-「哎呀，陛下！」她起身，戏谑地行了个屈膝礼。「可我原以为，你打算立琼克万克为斯基尔克之王呢。」
+“哎呀，陛下！”她起身，戏谑地行了个屈膝礼。“可我原以为，你打算立琼克万克为斯基尔克之王呢。”
 
-他摇头。「只是副王。」他纠正道，「我是把国矛颁赐于他，而非由他捧呈上来；他将作为我的封臣临朝，因而也是公司的封臣，而且要不了多久，他在克林克也做不了多大的主了。那还得多花些时日——先得有军事使团、经济使团、贸易协定，以及其他种种——不过，他已经在变成一位傀儡王公的路上了。」
+他摇头。“只是副王。”他纠正道，“我是把国矛颁赐于他，而非由他捧呈上来；他将作为我的封臣临朝，因而也是公司的封臣，而且要不了多久，他在克林克也做不了多大的主了。那还得多花些时日——先得有军事使团、经济使团、贸易协定，以及其他种种——不过，他已经在变成一位傀儡王公的路上了。”
 
 ===Original===
 Half an hour later, a large and excessively ornate air-launch, specially built at the Konkrook shipyards for King Jonkvank, was sighted coming over the mountain from the east. An escort of combat-cars was sent to meet it, and a battalion of Kragans and the survivors of Firkked’s court were drawn up on the Palace roof.
@@ -3225,9 +3209,9 @@ Half an hour later, a large and excessively ornate air-launch, specially built a
 ===Chinese===
 半小时后，有人望见一艘硕大而极尽华饰的飞行游艇（air-launch）——专为琼克万克王在孔克鲁克船厂建造——正从东面翻山而来。一队战斗车受命前去迎接；一个营的克拉冈兵与菲尔克德宫廷的幸存者们在王宫屋顶列队肃立。
 
-「琼克万克陛下，克林克之王！」菲尔克德宫廷的前任传令官——如今改侍卡洛斯·冯·施利希滕王的传令官——高声喝唱，以剑脊敲响一面黄铜盾。琼克万克从游艇上下来，一群贵族与他的国矛随侍在侧，由秀吉·奥利里和弗朗西斯·N·夏皮罗从旁照应。宾客们穿过屋顶行进时，传令官又敲了一记铜盾。
+“琼克万克陛下，克林克之王！”菲尔克德宫廷的前任传令官——如今改侍卡洛斯·冯·施利希滕王的传令官——高声喝唱，以剑脊敲响一面黄铜盾。琼克万克从游艇上下来，一群贵族与他的国矛随侍在侧，由秀吉·奥利里和弗朗西斯·N·夏皮罗从旁照应。宾客们穿过屋顶行进时，传令官又敲了一记铜盾。
 
-「卡洛斯·冯·施利希滕陛下」——这名字喊出口，大致成了「卡尔洛克·冯克·兹利克登克」（Karlok vonk Zlikdenk）——「凭交战之权，为斯基尔克之王！」
+“卡洛斯·冯·施利希滕陛下”——这名字喊出口，大致成了“卡尔洛克·冯克·兹利克登克”（Karlok vonk Zlikdenk）——“凭交战之权，为斯基尔克之王！”
 
 ===Original===
 Von Schlichten advanced to meet his fellow-monarch, his own Spear of State, with Firkked’s head still grinning from it, two paces behind him.
@@ -3243,9 +3227,9 @@ Jonkvank stopped, his face contorted with saurian rage.
 
 琼克万克停住脚，一张脸因蜥龙般的狂怒而扭曲。
 
-「这是什么意思？」他诘问，「你告诉过我，我可以做斯基尔克之王；地球人就是这样守信的吗？」
+“这是什么意思？”他诘问，“你告诉过我，我可以做斯基尔克之王；地球人就是这样守信的吗？”
 
-「地球人的话永远作数，琼克万克。」冯·施利希滕答道，径直省去了尊号——君主对君主发言，礼当如此。「我说过的话是：你将在斯基尔克临朝为王；这话至今有效。但这些事必须办得体面，依惯例、依法度。我在单打独斗中杀了菲尔克德。若非如此，斯基尔克国矛便会弃置在地，任凭菲尔克德的任何一个子嗣拾起。法律难道不是这样？」
+“地球人的话永远作数，琼克万克。”冯·施利希滕答道，径直省去了尊号——君主对君主发言，礼当如此。“我说过的话是：你将在斯基尔克临朝为王；这话至今有效。但这些事必须办得体面，依惯例、依法度。我在单打独斗中杀了菲尔克德。若非如此，斯基尔克国矛便会弃置在地，任凭菲尔克德的任何一个子嗣拾起。法律难道不是这样？”
 
 ===Original===
 Jonkvank nodded grudgingly. “It is the law,” he admitted.
@@ -3255,9 +3239,9 @@ Jonkvank nodded grudgingly. “It is the law,” he admitted.
 The Kragan who was carrying the ceremonial weapon tossed the head of Firkked from the point; another Kragan kicked it aside and advanced to wipe the spear-blade with a rag. Von Schlichten took the Spear and gave it to Jonkvank.
 
 ===Chinese===
-琼克万克勉强点了点头。「法律是这样。」他承认。
+琼克万克勉强点了点头。“法律是这样。”他承认。
 
-「很好。如今，我既依法杀了菲尔克德，他的矛便归我所有；而我的东西，我乐意给谁便给谁。现在，我把斯基尔克国矛授予你，由你以我的名义执掌——一如我许诺过的。」
+“很好。如今，我既依法杀了菲尔克德，他的矛便归我所有；而我的东西，我乐意给谁便给谁。现在，我把斯基尔克国矛授予你，由你以我的名义执掌——一如我许诺过的。”
 
 持着那件礼器的克拉冈人把菲尔克德的头颅从矛尖上甩落；另一名克拉冈人把它踢到一旁，上前用一块布擦拭矛刃。冯·施利希滕接过矛，交到琼克万克手中。
 
@@ -3269,11 +3253,11 @@ Some of the others, emboldened by his example, were jabbering agreement.
 “Listen, all of you!” von Schlichten shouted. “Here is no question of Krink ruling over Skilk. Does it matter who holds the Spear of Skilk, when he does so in my name? And King Jonkvank will be no foreigner. He will come and live among you, and later he will travel back and forth between Krink and Skilk, and he will leave the Spear of Krink in Krink, and the Spear of Skilk in Skilk, and in Skilk he will be a Skilkan.”
 
 ===Chinese===
-「这不好！」一名斯基尔克贵族抗议道。他比在场任何人都有资格抗议：就在几个钟头前，他还率一队家臣策马而来，向公司宣誓效忠。「由你统治我们，可以。你在单打独斗中杀了菲尔克德，你是公司的战士，而公司的强大，此处人人有目共睹。可把这斯基尔克国矛交给这个外来人，这不好！」
+“这不好！”一名斯基尔克贵族抗议道。他比在场任何人都有资格抗议：就在几个钟头前，他还率一队家臣策马而来，向公司宣誓效忠。“由你统治我们，可以。你在单打独斗中杀了菲尔克德，你是公司的战士，而公司的强大，此处人人有目共睹。可把这斯基尔克国矛交给这个外来人，这不好！”
 
 其他人中有几个受他壮胆，正七嘴八舌地附和。
 
-「都听着！」冯·施利希滕喝道，「这里根本不存在克林克统治斯基尔克的问题。持斯基尔克国矛者既是以我的名义持矛，矛在谁手又有什么要紧？再说，琼克万克王也算不得什么外来人。他会来住在你们中间，往后往返于克林克与斯基尔克之间；他会把克林克国矛留在克林克，把斯基尔克国矛留在斯基尔克；而在斯基尔克，他就是斯基尔克人。」
+“都听着！”冯·施利希滕喝道，“这里根本不存在克林克统治斯基尔克的问题。持斯基尔克国矛者既是以我的名义持矛，矛在谁手又有什么要紧？再说，琼克万克王也算不得什么外来人。他会来住在你们中间，往后往返于克林克与斯基尔克之间；他会把克林克国矛留在克林克，把斯基尔克国矛留在斯基尔克；而在斯基尔克，他就是斯基尔克人。”
 
 ===Original===
 That seemed to satisfy everybody except Jonkvank, and he had wit enough not to make an issue of it. He even had the Spear of Krink carried back aboard his launch, out of sight, and when he accompanied von Schlichten, an hour later, to see Hideyoshi O’Leary off for Grank, he had the Spear of Skilk carried behind him. When he was alone with von Schlichten, in the room that had been King Firkked’s bedchamber, however, he exploded: “What is all this foolishness which you promised these people in my name and which I must now carry out? That I am to leave the Spear of Skilk in Skilk and the Spear of Krink in Krink, and come here to live.﻿ ﻿…”
@@ -3283,11 +3267,11 @@ That seemed to satisfy everybody except Jonkvank, and he had wit enough not to m
 “I intend to hold Skilk. To begin with, there shall be a great killing here. A very great killing: of all those who advised that fool of a Firkked to start this business; of those who gave shelter to the false prophet, Rakkeed, when he was here; of the faithless priests who gave ear to his abominable heresies and allowed him to spew out his blasphemies in the temples; of those who sent spies to Krink, to corrupt and pervert my soldiers and nobles; of those who.﻿ ﻿…”
 
 ===Chinese===
-这话似乎让人人满意，唯独琼克万克例外；好在他够机敏，没有当场发作。他甚至让人把克林克国矛送回艇上藏起来，眼不见为净；一小时后，他陪冯·施利希滕去为动身赴格兰克的秀吉·奥利里送行时，也让斯基尔克国矛持行在自己身后。可是，单独同冯·施利希滕待在菲尔克德国王昔日的寝宫里时，他终于发作了：「你借我的名义向这些人许下的这一派胡言，如今要我一一来兑现，究竟算什么名堂？说什么我要把斯基尔克国矛留在斯基尔克、克林克国矛留在克林克，还要搬到这儿来住。……」
+这话似乎让人人满意，唯独琼克万克例外；好在他够机敏，没有当场发作。他甚至让人把克林克国矛送回艇上藏起来，眼不见为净；一小时后，他陪冯·施利希滕去为动身赴格兰克的秀吉·奥利里送行时，也让斯基尔克国矛持行在自己身后。可是，单独同冯·施利希滕待在菲尔克德国王昔日的寝宫里时，他终于发作了：“你借我的名义向这些人许下的这一派胡言，如今要我一一来兑现，究竟算什么名堂？说什么我要把斯基尔克国矛留在斯基尔克、克林克国矛留在克林克，还要搬到这儿来住。……”
 
-「你想要据有斯基尔克？」冯·施利希滕问。
+“你想要据有斯基尔克？”冯·施利希滕问。
 
-「我不只想，我是志在必据。首先，此地要来一场大杀戮。一场天大的杀戮：杀光所有撺掇菲尔克德那蠢货挑起这场事端的人；杀光假先知拉基德在此地时窝藏收留过他的人；杀光那些听信他的邪说异端、任他在神庙里倾吐渎神之言的无信祭司；杀光那些派奸细去克林克、腐蚀败坏我的士兵和贵族的人；杀光那些……
+“我不只想，我是志在必据。首先，此地要来一场大杀戮。一场天大的杀戮：杀光所有撺掇菲尔克德那蠢货挑起这场事端的人；杀光假先知拉基德在此地时窝藏收留过他的人；杀光那些听信他的邪说异端、任他在神庙里倾吐渎神之言的无信祭司；杀光那些派奸细去克林克、腐蚀败坏我的士兵和贵族的人；杀光那些……”
 
 ===Original===
 “All that is as it should be,” von Schlichten agreed. “Except that it must be done quickly and all at once, before the memories of these crimes fade from the minds of the people. And great care must be taken to kill only those who can be proven to be guilty of something; thus it will be said that the justice of King Jonkvank is terrible to evildoers but a protection and a shield to those who keep the peace and obey the laws. Thus you will gain the name of being a wise and just king. And when the priests are to be killed it should be done under the direction of those other priests who were faithful to the gods and whom King Firkked drove out of their temples, and it must be done in the name of the gods. Thus will you be esteemed a pious, and not an impious, king. As to why you must be a Skilkan in Skilk, you heard the words of Flurknurk, and how the others agreed with him. It must not be allowed to seem that the city has come under foreign rule. And you must not change the laws, unless the people petition you to do so, nor must you increase the taxes, and you must not confiscate the estates of those who are put to death, for the death of parents is always forgiven before the loss of patrimonies. And you should select certain Skilkan nobles, and become the father of their young, and above all, you must leave none of the young of Firkked alive, to raise rebellion against you later.”
@@ -3297,11 +3281,11 @@ Jonkvank nodded, deeply impressed. “By the gods, Karlok vonk Zlikdenk, this is
 Honesty tempted von Schlichten, for a moment, to disclaim originality for the principles he had just enunciated, even at the price of trying to pronounce the name of Niccolo Machiavelli with a geek-speaker. On second thought, however, considerations of policy restrained him. If Jonkvank ever heard of *The Prince*, nothing would satisfy him short of an Ulleran translation, and von Schlichten would have been just about as happy over an Ulleran translation of a complete set of Bethe-cycle bomb specifications.
 
 ===Chinese===
-「这一切都合情合理。」冯·施利希滕深表赞同，「只是必须办快、一气办完，趁这些罪行的记忆尚未从民众心中淡去。而且要格外小心，只杀那些查有实据、确有罪责之人；如此，人们便会说，琼克万克王的严法令作恶者胆寒，却是安分守法者的庇护与盾牌。这样，你便赢得贤明公正之君的名声。至于处死祭司，应交由那些忠于诸神、被菲尔克德国王逐出神庙的祭司们主持，且必须以诸神之名行之。这样，你将被尊为敬神之君，而非渎神之君。至于为何在斯基尔克就得做斯基尔克人——弗卢克努克（Flurknurk）的话你听见了，众人如何附和他，你也听见了。万不可让这座城显得落入了外族统治。还有：不可更改法律，除非民众呈请变更；不可加征赋税；不可没收伏法者的产业，因为亲长之死总会得到宽恕，祖产之失却永远不能。你还应挑选若干斯基尔克贵族，做他们幼嗣的父亲；而最要紧的是，菲尔克德的子嗣一个也不能留，免得日后起来反叛你。」
+“这一切都合情合理。”冯·施利希滕深表赞同，“只是必须办快、一气办完，趁这些罪行的记忆尚未从民众心中淡去。而且要格外小心，只杀那些查有实据、确有罪责之人；如此，人们便会说，琼克万克王的严法令作恶者胆寒，却是安分守法者的庇护与盾牌。这样，你便赢得贤明公正之君的名声。至于处死祭司，应交由那些忠于诸神、被菲尔克德国王逐出神庙的祭司们主持，且必须以诸神之名行之。这样，你将被尊为敬神之君，而非渎神之君。至于为何在斯基尔克就得做斯基尔克人——弗卢克努克（Flurknurk）的话你听见了，众人如何附和他，你也听见了。万不可让这座城显得落入了外族统治。还有：不可更改法律，除非民众呈请变更；不可加征赋税；不可没收伏法者的产业，因为亲长之死总会得到宽恕，祖产之失却永远不能。你还应挑选若干斯基尔克贵族，做他们幼嗣的父亲；而最要紧的是，菲尔克德的子嗣一个也不能留，免得日后起来反叛你。”
 
-琼克万克深为折服，连连点头。「众神在上，卡尔洛克·冯克·兹利克登克，这真是智慧！这下明白了，菲尔克德那号人物为何胜不了你——只要你还是公司的上首剑臂，他们也胜不了公司！」
+琼克万克深为折服，连连点头。“众神在上，卡尔洛克·冯克·兹利克登克，这真是智慧！这下明白了，菲尔克德那号人物为何胜不了你——只要你还是公司的上首剑臂，他们也胜不了公司！”
 
-一时之间，诚实心诱使冯·施利希滕声明，方才这套原则并非他的独创——哪怕代价是得含着土佬语发声器去念「尼可洛·马基雅维利」（Niccolo Machiavelli）的名字。然而再一转念，政策上的考量又把话拦了回去。倘若琼克万克有朝一日听说了《君主论》（The Prince），不给他一部乌勒尔语译本，他绝不肯罢休；而冯·施利希滕对一部《君主论》乌勒尔语译本的欣喜程度，大约也就同对一整套贝特循环炸弹技术规格书的乌勒尔语译本不相上下。
+一时之间，诚实心诱使冯·施利希滕声明，方才这套原则并非他的独创——哪怕代价是得含着土佬语发声器去念“尼可洛·马基雅维利”（Niccolo Machiavelli）的名字。然而再一转念，政策上的考量又把话拦了回去。倘若琼克万克有朝一日听说了《君主论》（The Prince），不给他一部乌勒尔语译本，他绝不肯罢休；而冯·施利希滕对一部《君主论》乌勒尔语译本的欣喜程度，大约也就同对一整套贝特循环炸弹技术规格书的乌勒尔语译本不相上下。
 
 ## XII The Shadow of Niflheim / 第十二章 尼福尔海姆的阴影
 
@@ -3315,9 +3299,9 @@ The sun slid lower and lower toward the horizon behind them as the aircar bullet
 ===Chinese===
 飞车沿着霍尔克河宽阔的河谷与干涸的河床像子弹般向南疾驰，太阳在他们身后越沉越低，直向地平线坠去，车已渐近昼夜等长的地带。哈里·关吃午饭的当口由哈桑·博格丹诺夫驾驶，随后两人换班，轮到哈桑吃自己那份。冯·施利希滕从午餐篮的冷藏格里取出两瓶啤酒，替保拉·昆顿开了一瓶，又给自己开了一瓶。
 
-「等这一切了结之后，我们打算拿这些土佬怎么办？」——这个恶毒的蔑称，她如今说出口已是全然无心、习以为常了——「总不能对他们来一句『打得漂亮，这局精彩，是不是？』，就退回星期三晚上的老样子去。」
+“等这一切了结之后，我们打算拿这些土佬怎么办？”——这个恶毒的蔑称，她如今说出口已是全然无心、习以为常了——“总不能对他们来一句‘打得漂亮，这局精彩，是不是？’，就退回星期三晚上的老样子去。”
 
-「不能，退不回去了。凡是我们占领的这颗行星上的每一处，都得由地球人强行接管政权；等我们在塔卡德海周边及其以北站稳脚跟，就得向其他地方进军，」他答道。「基加克、孔克鲁克，还有那些自由城邦，办起来当然相对容易。它们眼下正持械与我们作对，我们可以用武力接管。跟琼克万克那笔交易当时不得不做——说得再准些，是我不得不做——所以那边的过程会慢一些，但我们来得及办成。要是我对那两位的了解没有走眼，琼克万克和约克克要不了一多久，就会给我们送来大把现成的借口。到那时，我们就可以着手给他们以法治代替王命的治理，建立像样的司法法庭；终结人头贡赋制度，终结那些名为大抓捕、欠税监禁，实则纯属土佬王公对自家族人猎奴的勾当。然后，逐步废除农奴制。再过两百年，这颗行星就够格加入联邦了，像奥丁和弗蕾亚一样。」
+“不能，退不回去了。凡是我们占领的这颗行星上的每一处，都得由地球人强行接管政权；等我们在塔卡德海周边及其以北站稳脚跟，就得向其他地方进军，”他答道。“基加克、孔克鲁克，还有那些自由城邦，办起来当然相对容易。它们眼下正持械与我们作对，我们可以用武力接管。跟琼克万克那笔交易当时不得不做——说得再准些，是我不得不做——所以那边的过程会慢一些，但我们来得及办成。要是我对那两位的了解没有走眼，琼克万克和约克克要不了多久，就会给我们送来大把现成的借口。到那时，我们就可以着手给他们以法治代替王命的治理，建立像样的司法法庭；终结人头贡赋制度，终结那些名为大抓捕、欠税监禁，实则纯属土佬王公对自家族人猎奴的勾当。然后，逐步废除农奴制。再过两百年，这颗行星就够格加入联邦了，像奥丁和弗蕾亚一样。”
 
 ===Original===
 “Well, won’t that depend a lot on whom the Company sends here to take Harrington’s place?”
@@ -3327,11 +3311,11 @@ The sun slid lower and lower toward the horizon behind them as the aircar bullet
 “You think it’ll be cleared up by then? The *City of Montevideo* is due in from Niflheim in a little under three months.”
 
 ===Chinese===
-「可是，这不很大程度上要看公司派谁来接哈灵顿的班吗？」
+“可是，这不很大程度上要看公司派谁来接哈灵顿的班吗？”
 
-「除非我大错特错，公司会正式确认我，」他答道。「今后很长一段时间，乌勒尔的治理都是军务，连银行卡特尔和公司里的商业利益集团也会认识到这一点，明白接管政治的必要。联邦政府在公司里占的股份也比公众以为的大；他们向来赞成这么做。为保险起见，我要派希德·奥利里搭下一班船回地球，呈上一份当地局面的全盘报告。」
+“除非我大错特错，公司会正式确认我，”他答道。“今后很长一段时间，乌勒尔的治理都是军务，连银行卡特尔和公司里的商业利益集团也会认识到这一点，明白接管政治的必要。联邦政府在公司里占的股份也比公众以为的大；他们向来赞成这么做。为保险起见，我要派希德·奥利里搭下一班船回地球，呈上一份当地局面的全盘报告。”
 
-「您以为到那时事情就都了结了？『蒙得维的亚城』号不出三个月就要从尼福尔海姆抵达了。」
+“您以为到那时事情就都了结了？「蒙得维的亚城」号不出三个月就要从尼福尔海姆抵达了。”
 
 ===Original===
 “It’ll have to be cleared up by then. We can’t keep this war going more than a month, at the present rate. Police-action, and mopping-up, yes, full-scale war, no.”
@@ -3341,11 +3325,11 @@ The sun slid lower and lower toward the horizon behind them as the aircar bullet
 He looked at her in pleased surprise. “Your education has been progressing, at that,” he said. “You know, a lot of professional officers, even up to field rank in the combat branches, seem to think that ammo comes down miraculously from Heaven, in contragravity lorries, every time they pray into a radio for it. It doesn’t; it has to be produced as fast as it’s expended, and we haven’t been doing that. So we’ll have to lick these geeks before it runs out, because we can’t lick them with gunbutts and bayonets.”
 
 ===Chinese===
-「到那时非了结不可。照目前的消耗速度，这场仗我们撑不过一个月。治安行动、清剿残敌，可以；全面战争，不行。」
+“到那时非了结不可。照目前的消耗速度，这场仗我们撑不过一个月。治安行动、清剿残敌，可以；全面战争，不行。”
 
-「弹药？」她问。
+“弹药？”她问。
 
-他又是欢喜又是惊讶地望着她。「看来你这门功课还真有长进，」他说。「您知道吗，许多职业军官，甚至战斗兵种里熬到校官的，似乎都以为只要对着无线电祷告一声，弹药就会由反重力卡车装着，从天上神迹般地送下来。才不是那么回事；弹药消耗多快，就得生产多快，而我们一直没做到。所以我们得趁弹药没耗光之前摆平这些土佬，因为靠枪托和刺刀，是摆不平他们的。」
+他又是欢喜又是惊讶地望着她。“看来你这门功课还真有长进，”他说。“您知道吗，许多职业军官，甚至战斗兵种里熬到校官的，似乎都以为只要对着无线电祷告一声，弹药就会由反重力卡车装着，从天上神迹般地送下来。才不是那么回事；弹药消耗多快，就得生产多快，而我们一直没做到。所以我们得趁弹药没耗光之前摆平这些土佬，因为靠枪托和刺刀，是摆不平他们的。”
 
 ===Original===
 “Well, how about nuclear weapons?” Paula asked. “I hate to suggest it﻿—I know what they did on Mimir, and Fenris, and Midgard, and what they did on Terra, during the First Century. But it may be our only chance.”
@@ -3355,11 +3339,11 @@ He finished his beer and shoved the bottle into the waste-receiver, then got out
 “I’d hate to have to make a decision like that, Paula,” he told her. “The military use of nuclear energy is the last﻿—well, the next-to-last﻿—thing I’d want to see on Uller. Fortunately, or unfortunately, it’s a decision I won’t have to make. There isn’t a single nuclear bomb on the planet. The Company’s always refused to allow them to be manufactured or stockpiled here.”
 
 ===Chinese===
-「那么，核武器怎么样？」保拉问。「我不愿意提这个——弥米尔星、芬里斯星、米德加德（Midgard）星上出过什么事，第一世纪里地球本土又出过什么事，我都知道。可这也许是咱们唯一的机会。」
+“那么，核武器怎么样？”保拉问。“我不愿意提这个——弥米尔星、芬里斯星、米德加德（Midgard）星上出过什么事，第一世纪里地球本土又出过什么事，我都知道。可这也许是咱们唯一的机会。”
 
 他喝完啤酒，把瓶子塞进废物收纳口，然后掏出烟来。
 
-「保拉，这样的决断，我真不愿去做，」他对她说。「核能的军事用途，是我最不想——嗯，倒数第二不想——在乌勒尔见到的东西。所幸——抑或不幸——这个决断轮不到我来做。这颗行星上一颗核弹都没有。公司从来拒绝许可在这里制造或贮存核弹。」
+“保拉，这样的决断，我真不愿去做，”他对她说。“核能的军事用途，是我最不想——嗯，倒数第二不想——在乌勒尔见到的东西。所幸——抑或不幸——这个决断轮不到我来做。这颗行星上一颗核弹都没有。公司从来拒绝许可在这里制造或贮存核弹。”
 
 ===Original===
 “I don’t think there’d be any criticism of your making them, now, general. And there’s certainly plenty of plutonium. You could make A-bombs, at least.”
@@ -3369,11 +3353,11 @@ He finished his beer and shoved the bottle into the waste-receiver, then got out
 “Dr. Gomes, who came in on the *Pretoria*, two weeks ago, can make them,” she contradicted. “He built at least a dozen of them on Niflheim, to use in activating volcanoes and bringing ore-bearing lava to the surface.”
 
 ===Chinese===
-「我想事到如今，您造这东西不会招来什么非议了，将军。钚反正有的是。至少，原子弹您是造得出来的。」
+“我想事到如今，您造这东西不会招来什么非议了，将军。钚反正有的是。至少，原子弹您是造得出来的。”
 
-「这里根本没有一个人知道怎么造。我们的核工程师大多数倒是能在大约三个月里捣鼓出一颗来——到那时候，我们要么用不着它，要么已经没命了。」
+“这里根本没有一个人知道怎么造。我们的核工程师大多数倒是能在大约三个月里捣鼓出一颗来——到那时候，我们要么用不着它，要么已经没命了。”
 
-「两周前搭『比勒陀利亚』号来的那位戈麦斯博士就会造，」她反驳道。「他在尼福尔海姆至少造过一打，用来激活火山，把含矿的熔岩引上地表。」
+“两周前搭「比勒陀利亚」号来的那位戈麦斯博士就会造，”她反驳道。“他在尼福尔海姆至少造过一打，用来激活火山，把含矿的熔岩引上地表。”
 
 ===Original===
 Von Schlichten’s hand, bringing his lighter to the tip of his cigarette, paused for a second. Then he completed the operation, snapped it shut, and put it away.
@@ -3383,9 +3367,9 @@ Von Schlichten’s hand, bringing his lighter to the tip of his cigarette, pause
 She took time out for mental arithmetic; even a spaceship officer had to do that, when a question of interstellar time-relations arose.
 
 ===Chinese===
-冯·施利希滕正把打火机凑向烟头的手停顿了一秒。随后他做完这套动作，「啪」地合上打火机，收了起来。
+冯·施利希滕正把打火机凑向烟头的手停顿了一秒。随后他做完这套动作，“啪”地合上打火机，收了起来。
 
-「这些都是什么时候的事？」
+“这些都是什么时候的事？”
 
 她停下来心算了一会儿；碰上星际时间换算的问题，就连飞船军官也得来这一套。
 
@@ -3397,11 +3381,11 @@ She took time out for mental arithmetic; even a spaceship officer had to do that
 “Gorkrink? I don’t seem to remember.﻿ ﻿… Oh, yes! He was helping Dr. Murillo, the seismologist. His year was up after the second shot; he came to Uller on the *Canberra*. Dr. Murillo was sorry to lose him. He understood Lingua Terra perfectly; Dr. Murillo could talk to him, the way you do with Kankad, without using a geek-speaker.”
 
 ===Chinese===
-「按银河标准历，大约三百五十天前。我还没从地球抵达的时候，他们就已经放完了第一轮，六颗。我乘『堪培拉』号离开尼福尔海姆的前一天左右，亲眼见了第二轮。戈麦斯博士只好留下等『比勒陀利亚』号，好放第三轮。怎么？」
+“按银河标准历，大约三百五十天前。我还没从地球抵达的时候，他们就已经放完了第一轮，六颗。我乘「堪培拉」号离开尼福尔海姆的前一天左右，亲眼见了第二轮。戈麦斯博士只好留下等「比勒陀利亚」号，好放第三轮。怎么？”
 
-「你在尼夫的时候，碰没碰上一个叫戈克林克的土佬？」他问她。「他干的是哪一路活计？」
+“你在尼夫的时候，碰没碰上一个叫戈克林克的土佬？”他问她。“他干的是哪一路活计？”
 
-「戈克林克？我好像想不起来了……哦，对了！他在给地震学家穆里略博士打下手。第二轮起爆之后，他的一年工期就满了；他是搭『堪培拉』号来乌勒尔的。穆里略博士舍不得放他走。他的地球语听得透熟；穆里略博士跟他讲话，就像您跟坎卡德讲话一样，用不着土佬语发声器。」
+“戈克林克？我好像想不起来了……哦，对了！他在给地震学家穆里略博士打下手。第二轮起爆之后，他的一年工期就满了；他是搭「堪培拉」号来乌勒尔的。穆里略博士舍不得放他走。他的地球语听得透熟；穆里略博士跟他讲话，就像您跟坎卡德讲话一样，用不着土佬语发声器。”
 
 ===Original===
 “Well, but what sort of work﻿ ﻿… ?”
@@ -3411,14 +3395,11 @@ She took time out for mental arithmetic; even a spaceship officer had to do that
 “You can say that again, and deal in Allah, Shiva, and Kali,” von Schlichten told her. “Especially Kali.﻿ ﻿… Harry! See if you can get some more speed out of this can. I want to get to Konkrook while it’s still there!”
 
 ===Chinese===
-「那么，他干的到底是什么活计……？」
+“那么，他干的到底是什么活计……？”
 
-「帮忙布设、起爆那些原子弹……哦！天哪！」
+“帮忙布设、起爆那些原子弹……哦！天哪！”
 
-「这话你尽管再说一遍，把安拉、湿婆和迦梨（Kali）全都请出来赌咒，」冯·施利希滕对她说。「尤其是迦梨……哈里！看看能不能再从这铁罐子里榨出点速度来。我要趁孔克鲁克还在的时候赶回去！」
-
----
-
+“这话你尽管再说一遍，把安拉、湿婆和迦梨（Kali）全都请出来赌咒，”冯·施利希滕对她说。“尤其是迦梨……哈里！看看能不能再从这铁罐子里榨出点速度来。我要趁孔克鲁克还在的时候赶回去！”
 ===Original===
 It was full dark when Konkrook came in view beyond the East Konk Mountains, a lurid smear on the underside of the clouds, and, at Gongonk Island and at the Company farms to the south, a couple of bunches of searchlights fingering about in the sky. When von Schlichten turned on the outside sound-pickup, he could hear the distant tom-tomming of heavy guns, and the crash of shells and bombs. Keeping the car high enough to be above the trajectories of incoming shells, Harry Quong circled over the city while Hassan Bogdanoff talked to Gongonk Island on the radio.
 
@@ -3429,7 +3410,7 @@ Landing on the top stage of Company House, on the island, they were met by a Ter
 ===Chinese===
 孔克鲁克映入眼帘时，天已全黑；越过东孔克山脉望去，那只是涂抹在云层底面的一道刺眼血光，而在贡贡克岛和南面的公司农场，几簇探照灯光柱正在天空中摸索。冯·施利希滕打开外界拾音器，听得见重炮遥远的咚咚轰响，以及炮弹炸弹的爆裂声。哈里·关让飞车保持在来袭炮弹弹道之上，绕着城市盘旋，哈桑·博格丹诺夫则用无线电与贡贡克岛通话。
 
-城里情况不妙。七十五处到一百处大火正烧着，就在他们注视之下，又有一团热凝燃料的火球腾腾升起，烧成一片新的火场。三艘炮艇——「埃尔莫兰」号、「高乔」号、「丛林游骑兵」号——加上大约五十辆改装成轰炸机的大型货运车，在岛与城之间穿梭往返。王宫从头到尾烧成了一条火龙，整片滨水区和工业区都陷在火海里。战斗车和飞行吉普一次次俯冲下来，对着街道和建筑开炮、放火箭、用机枪扫射。他看见六辆大型轰炸车排着不慌不忙的队形依次进入，对地球人称为南十街沿线的一排建筑挨个倾泻弹药；隔着好几个街区，一片屋顶上红蓝两色的信号弹烧得正旺，他看得出上面有人影——地球人和乌勒尔人都有——正在架设迫击炮和机枪。
+城里情况不妙。七十五处到一百处大火正烧着，就在他们注视之下，又有一团热凝燃料的火球腾腾升起，烧成一片新的火场。三艘炮艇——「埃尔莫兰」号、「高乔」号、「丛林游骑兵」号——加上大约五十辆改装成轰炸机的大型货运车，在岛与城之间穿梭往返。王宫从头到尾烧成了一条火龙，整片滨水区和工业区都陷在火海里。战斗车和飞行吉普一次次俯冲下来，对着街道和建筑开炮、放火箭、用机枪扫射。他看见六辆大型轰炸车排着不慌不忙的队形依次进入，对地球人称为南十街沿线的一排建筑挨个倾泻弹药；隔着一个街区，一片屋顶上红蓝两色的信号弹烧得正旺，他看得出上面有人影——地球人和乌勒尔人都有——正在架设迫击炮和机枪。
 
 他们在岛上公司大楼的顶层平台降落，一名地球人迎上前来——几天前冯·施利希滕还见过此人在航天港监工土著劳工，如今他身上却挂起了少校军衔。他向冯·施利希滕行了个军礼，那一手必定是从哪部讲古时法国外籍军团的老电影里学来的。冯·施利希滕一本正经地照原样回了礼。
 
@@ -3441,11 +3422,11 @@ He accompanied them to the elevator, then turned to a telephone; when von Schlic
 “Well, I’m glad to be back with you,” he replied, generally. “And let me present Colonel Paula Quinton, my new adjutant; Hid O’Leary’s on duty in the north.﻿ ﻿… Them, this was a perfectly splendid piece of work here; you can take this not only as a personal congratulation, but as a sort of unit citation for the whole crowd. You’ve all behaved simply above praise.” He turned to King Kankad, who was wearing a pair of automatics in shoulder-holsters for his upper hands and another pair in cross-body belt holsters for his lower. “And what I’ve said for anybody else goes double for you, Kankad,” he added, clapping the Kragan on the shoulder.
 
 ===Chinese===
-「各位都在下面的总督办公室里，长官，」他说。「也就是您的办公室。坎卡德王也同我们在一起。」
+“各位都在下面的总督办公室里，长官，”他说。“也就是您的办公室。坎卡德王也同我们在一起。”
 
 他陪他们走到电梯口，随即转身去接电话；等冯·施利希滕和保拉到了办公室，众人都挤在门口迎候：吊着手臂的地米斯托克利·姆赞圭；约翰内斯堡律师汉斯·迈耶斯坦，他看着比那位准将的班图血统还要更浓些；商务总监莫顿·布尔曼；财政秘书拉维奥拉；另有十来位军官和民政官员。寒暄声响成一片；他高兴地察觉，文官们流露的真心热络，丝毫不比军官们少。
 
-「好，我很高兴回到大家中间，」他向众人答道。「容我介绍，保拉·昆顿上校，我的新任副官；希德·奥利里正在北边当值……地米，这里这一手干得漂亮极了；你们不妨把我这话不只当作我个人的道贺，也当作给全体的集体嘉奖令。你们大家的表现，简直无可赞誉。」他转向坎卡德王——只见对方上手的肩挎枪套里插着一对自动手枪，下手的斜挎腰带枪套里又插着一对。「我对旁人说过的那些话，搁在你身上要翻倍，坎卡德，」他补上一句，拍了拍这位克拉冈人的肩膀。
+“好，我很高兴回到大家中间，”他向众人答道。“容我介绍，保拉·昆顿上校，我的新任副官；希德·奥利里正在北边当值……地米，这里这一手干得漂亮极了；你们不妨把我这话不只当作我个人的道贺，也当作给全体的集体嘉奖令。你们大家的表现，简直令人赞叹不已。”他转向坎卡德王——只见对方上手的肩挎枪套里插着一对自动手枪，下手的斜挎腰带枪套里又插着一对。“我对旁人说过的那些话，搁在你身上要翻倍，坎卡德，”他补上一句，拍了拍这位克拉冈人的肩膀。
 
 ===Original===
 “All he did was save the lot of us!” M’zangwe said. “We were hanging on by our fingernails here till his people started coming in. And then, after you sent the *Aldebaran*.﻿ ﻿…”
@@ -3455,11 +3436,11 @@ He accompanied them to the elevator, then turned to a telephone; when von Schlic
 “Based on Kankad’s, flying bombardment against Keegark, and keeping an eye out for those ships. Prinsloo caught the *De Wett* in the docks there and smashed her, but the *Jan Smuts* got away, and we haven’t been able to locate the *Oom Paul Kruger*, either. They’re probably both on the Eastern Shore, gathering up reinforcements for Orgzild,” M’zangwe said.
 
 ===Chinese===
-「他干的那点事，不过是把我们这一整伙人全救了下来！」姆赞圭说。「他的人开始开进之前，我们在这儿全凭指甲缝里那点劲吊着命。后来，等您把『毕宿五』号派来……」
+“他干的那点事，不过是把我们这一整伙人全救了下来！”姆赞圭说。“他的人开始开进之前，我们在这儿全凭指甲缝里那点劲吊着命。后来，等您把「毕宿五」号派来……”
 
-「对了，『毕宿五』号眼下在哪儿？我进来的时候没瞧见她。」
+“对了，「毕宿五」号眼下在哪儿？我进来的时候没瞧见她。”
 
-「驻在坎卡德城，对基加克实施轰炸，顺便盯紧那几条船。普林斯鲁在基加克的船坞里堵住了『克里斯蒂安·德韦特』号，把她砸了个稀烂；可『扬·斯穆茨』号跑掉了，『奥姆·保罗·克鲁格』号我们也一直没能找到。那两条船八成都在东岸，替奥格齐尔德收拢兵力，」姆赞圭说。
+“驻在坎卡德城，对基加克实施轰炸，顺便盯紧那几条船。普林斯鲁在基加克的船坞里堵住了「克里斯蒂安·德韦特」号，把她砸了个稀烂；可「扬·斯穆茨」号跑掉了，「奥姆·保罗·克鲁格」号我们也一直没能找到。那两条船八成都在东岸，替奥格齐尔德收拢兵力，”姆赞圭说。
 
 ===Original===
 “Our ability to move troops rapidly is what’s kept us on top this long, and Orgzild’s had plenty of time to realize it,” von Schlichten said. “When we get *Procyon* down here, I’m going to send her out, with a screen of light scout-vehicles, to find those ships and get rid of them.﻿ ﻿… How’s Hid been making out, at Grank, by the way? I didn’t have my car-radio on, coming down.”
@@ -3469,9 +3450,9 @@ That touched off another hubbub: “Haven’t you heard, general?”﻿ ﻿…
 Somebody busied himself at the switchboard. The rest of them sat down at the long conference-table. Laviola and Meyerstein and Buhrmann were especially obsequious in seating von Schlichten in Sid Harrington’s old chair, and in getting a chair for Paula Quinton. After a while, the jumbled colors on the big screen resolved themselves into an image of Hideyoshi O’Leary, grinning like a pussycat beside an empty goldfish-bowl.
 
 ===Chinese===
-「我们能快速调兵，这才压得住局面这么久，而奥格齐尔德有的是时间认清这一点，」冯·施利希滕说。「等『南河三』号调下来，我就派她出去，带一队轻型侦察艇护航，找到那几条船，除掉它们……对了，希德在格兰克那边干得怎么样？下来这一路我没开车载电台。」
+“我们能快速调兵，这才压得住局面这么久，而奥格齐尔德有的是时间认清这一点，”冯·施利希滕说。“等「南河三」号调下来，我就派她出去，带一队轻型侦察艇护航，找到那几条船，除掉它们……对了，希德在格兰克那边干得怎么样？下来这一路我没开车载电台。”
 
-这话又点燃一片喧哗：「您还没听说吗，将军？」……「哦，我的天哪，这事儿简直不在这个时空连续统里！」……「那还等什么，谁来跟他讲！」……「别，把希德调上屏幕；这故事得他本人讲！」
+这话又点燃一片喧哗：“您还没听说吗，将军？”……“哦，我的天哪，这事儿简直不在这个时空连续统里！”……“那还等什么，谁来跟他讲！”……“别，把希德调上屏幕；这故事得他本人讲！”
 
 有人到交换台前忙活起来。其余的人在长会议桌旁落座。拉维奥拉、迈耶斯坦和布尔曼格外殷勤，把冯·施利希滕让到席德·哈灵顿的旧椅子上，又给保拉·昆顿张罗座位。过了一会儿，大屏幕上纷乱的色块凝成了秀吉·奥利里的影像——他咧着嘴笑，活像蹲在空金鱼碗旁边的那只猫。
 ===Original===
@@ -3482,11 +3463,11 @@ Somebody busied himself at the switchboard. The rest of them sat down at the lon
 “Leave *Northern Star* at Skilk, for the time being. Tell the Company’s great and good friend King Yoorkerk that the Company expects him to contribute some soldiers for the campaign here and against Keegark, when that starts; be sure you get the best-armed and best-trained regiments he has, and get them down here as soon as possible. Don’t send any of your Kragans or Karamessinis’ troops here, though; hold them in Grank till we make sure of the quality of Yoorkerk’s friendship.”
 
 ===Chinese===
-寒暄过后，冯·施利希滕发问：「到底出了什么事？约克克看那几部电影看得尽兴吗？还有，你把『南河三』号和『北极光』号脱身的事办成了吗？」
+寒暄过后，冯·施利希滕发问：“到底出了什么事？约克克看那几部电影看得尽兴吗？还有，你把「南河三」号和「北极光」号脱身的事办成了吗？”
 
-「约克克深受触动，」奥利里答道。「他的说法是：他如今是、从来也是公司真诚不渝的朋友；他出兵是为了防止——照他的原话——『某些不忠分子』危害公司的人员与财产。『南河三』号已在来孔克鲁克的路上。『北极光』号我叫她留在这儿，『北极星』号留在斯基尔克；您要把她们派去哪儿？」
+“约克克深受触动，”奥利里答道。“他的说法是：他如今是、从来也是公司真诚不渝的朋友；他出兵是为了防止——照他的原话——‘某些不忠分子’危害公司的人员与财产。「南河三」号已在来孔克鲁克的路上。「北极光」号我叫她留在这儿，「北极星」号留在斯基尔克；您要把她们派去哪儿？”
 
-「『北极星』号暂时就留在斯基尔克。你去对公司那位「伟大而忠实的朋友」约克克王说：公司指望他为这里的战事、以及日后攻打基加克的战事凑一些兵；务必挑他手下装备最好、训练最精的团队，尽快派下来。不过，你自己的克拉冈人和卡拉梅西尼斯的部队一个也不要往这儿派；先把他们攥在格兰克，等我们验一验约克克这份友谊的成色再说。」
+“「北极星」号暂时就留在斯基尔克。你去对公司那位‘伟大而忠实的朋友’约克克王说：公司指望他为这里的战事、以及日后攻打基加克的战事凑一些兵；务必挑他手下装备最好、训练最精的团队，尽快派下来。不过，你自己的克拉冈人和卡拉梅西尼斯的部队一个也不要往这儿派；先把他们攥在格兰克，等我们验一验约克克这份友谊的成色再说。”
 
 ===Original===
 “Well, general, I think we can be pretty sure, now. You see, he turned Rakkeed the Prophet over to me.﻿ ﻿…”
@@ -3496,11 +3477,11 @@ Somebody busied himself at the switchboard. The rest of them sat down at the lon
 “Pay me, Them; he didn’t drop it,” Hideyoshi O’Leary said. “Why, Rakkeed the Prophet. Yoorkerk was holding our ships and our people in case we lost; he was also holding Rakkeed at the Palace in case we won. Of course, Rakkeed thought he was an honored guest, right up till Yoorkerk’s guards dragged him in and turned him over to us.﻿ ﻿…”
 
 ===Chinese===
-「咳，将军，我看这份成色眼下可以放心了。您瞧，他把先知拉基德捆起来，移交给了我……」
+“咳，将军，我看这份成色眼下可以放心了。您瞧，他把先知拉基德捆起来，移交给了我……”
 
-「什么？」冯·施利希滕觉出单片眼镜开始下滑，赶紧捏紧了些。「谁？」
+“什么？”冯·施利希滕觉出单片眼镜开始下滑，赶紧捏紧了些。“谁？”
 
-「地米，掏钱吧，他可没把眼镜惊掉，」秀吉·奥利里说。「没错，先知拉基德。约克克扣着我们的船、我们的人，以防我们打输；同时也把拉基德软禁在王宫里，以防我们打赢。当然啦，拉基德一直当自己是备受礼遇的贵客——直到约克克的卫兵把他拖进来，移交到我们手上……」
+“地米，掏钱吧，他可没把眼镜惊掉，”秀吉·奥利里说。“没错，先知拉基德。约克克扣着我们的船、我们的人，以防我们打输；同时也把拉基德软禁在王宫里，以防我们打赢。当然啦，拉基德一直当自己是备受礼遇的贵客——直到约克克的卫兵把他拖进来，移交到我们手上……”
 
 ===Original===
 “That geek,” von Schlichten said, “is too smart for his own good. Some of these days he’s going to play both ends against the middle and both ends’ll fold in on him and smash him.” A suspicion occurred to him. “You sure this is Rakkeed? It would be just like Yoorkerk to try to sell us a ringer.”
@@ -3510,11 +3491,11 @@ O’Leary shook his head solemnly. “I thought of that, right away. This is the
 Von Schlichten shook his head. “Get the priests of the locally venerated gods to put him on trial for blasphemy, heresy, impersonating a prophet, practicing witchcraft without a license, or any other ecclesiastical crimes you or they can think of. Then, after he’s been given a scrupulously fair trial, have the soldiers of King Yoorkerk behead him, and stick his head up over a big sign, in all native languages, ‘Rakkeed the False Prophet.’ And have audiovisuals made of the whole business, trial and execution, and be sure that the priests and Yoorkerk’s officers are in the foreground and our people stay out of the pictures.”
 
 ===Chinese===
-「那个土佬，」冯·施利希滕说，「精明得过了头，早晚坑了自己。迟早有一天，他两头下注、左右通吃，结果两头一齐朝中间合拢，把他夹个粉碎。」他忽然起了个疑心。「你拿得准这是拉基德本人？拿个冒牌货来诓我们，正是约克克干得出来的事。」
+“那个土佬，”冯·施利希滕说，“精明得过了头，早晚坑了自己。迟早有一天，他两头下注、左右通吃，结果两头一齐朝中间合拢，把他夹个粉碎。”他忽然起了个疑心。“你拿得准这是拉基德本人？拿个冒牌货来诓我们，正是约克克干得出来的事。”
 
-奥利里郑重其事地摇头。「这一点我马上就想到了。是如假包换的正主儿；卡拉梅西尼斯的宪兵队和情报军官替我验明了正身。您要我拿他怎么办，押来孔克鲁克？」
+奥利里郑重其事地摇头。“这一点我马上就想到了。是如假包换的正主儿；卡拉梅西尼斯的宪兵队和情报军官替我验明了正身。您要我拿他怎么办，押来孔克鲁克？”
 
-冯·施利希滕摇了摇头。「让当地所奉诸神的祭司们审判他——罪名嘛，渎神、异端、假冒先知、无照行巫，或者你跟他们能想得出的任何教法罪名。然后，等他受完一场一丝不苟的公正审判，就叫约克克王的士兵砍他的头，把头颅高高挂起，底下竖一块大牌子，用各种土著文字写上：『假先知拉基德』。全过程——审判加处决——都给我录成影像，务必让祭司们和约克克的军官们站在镜头前排，我们的人一个都不许进画面。」
+冯·施利希滕摇了摇头。“让当地所奉诸神的祭司们审判他——罪名嘛，渎神、异端、假冒先知、无照行巫，或者你跟他们能想得出的任何教法罪名。然后，等他受完一场一丝不苟的公正审判，就叫约克克王的士兵砍他的头，把头颅高高挂起，底下竖一块大牌子，用各种土著文字写上：‘假先知拉基德’。全过程——审判加处决——都给我录成影像，务必让祭司们和约克克的军官们站在镜头前排，我们的人一个都不许进画面。”
 
 ===Original===
 “Soap and towels, for General Pontius von Pilate!” Paula Quinton called out.
@@ -3524,11 +3505,11 @@ Von Schlichten shook his head. “Get the priests of the locally venerated gods 
 “Quite appropriate,” von Schlichten approved. “Well, you did a first-class job. I want you back with us as soon as possible﻿—incidentally, you’re now a brigadier-general﻿—but not till the situation at Grank-Krink-Skilk is stabilized. And, eventually, you’ll probably have to set up permanent headquarters in the north.”
 
 ===Chinese===
-「打肥皂、递毛巾，伺候本丢·冯·彼拉多将军洗手喽！」保拉·昆顿高声叫道。
+“打肥皂、递毛巾，伺候本丢·冯·彼拉多将军洗手喽！”保拉·昆顿高声叫道。
 
-「这倒是个主意；我正发愁送约克克什么纪念礼呢，」秀吉·奥利里说。「一套精美的三十件头银餐具！」
+“这倒是个主意；我正发愁送约克克什么纪念礼呢，”秀吉·奥利里说。“一套精美的三十件头银餐具！”
 
-「再合适不过，」冯·施利希滕嘉许道。「好，你这趟差办得一流。我要你尽快回到我们这边来——顺带说一句，你现在已经是一名准将了——但得等格兰克—克林克—斯基尔克一线的局势稳下来再说。而且往后，你多半得在北方设一个常驻指挥部。」
+“再合适不过，”冯·施利希滕嘉许道。“好，你这趟差办得一流。我要你尽快回到我们这边来——顺带说一句，你现在已经是一名准将了——但得等格兰克—克林克—斯基尔克一线的局势稳下来再说。而且往后，你多半得在北方设一个常驻指挥部。”
 
 ===Original===
 After Hideyoshi O’Leary had thanked him and signed off, and the screen was dark again, he turned to the others.
@@ -3540,9 +3521,9 @@ After Hideyoshi O’Leary had thanked him and signed off, and the screen was dar
 ===Chinese===
 秀吉·奥利里道了谢，断了通讯，屏幕重归漆黑，他转向其余众人。
 
-「好了，诸位，今后几天，北边的事我看不必太操心。地米，你对孔克鲁克这场行动的估计是多久——要打到完全绥靖，得用多长时间？」
+“好了，诸位，今后几天，北边的事我看不必太操心。地米，你对孔克鲁克这场行动的估计是多久——要打到完全绥靖，得用多长时间？”
 
-「完全绥靖有多完全，将军？」地米斯托克利·姆赞圭要问个分明。「如果您指的是超过一个班规模的有组织抵抗全部终结，我估摸三天，前后差不出十二个钟头。当然，还会有小股残敌再顽抗上两三个星期，尤其是在农垦区和森林深处……」
+“完全绥靖有多完全，将军？”地米斯托克利·姆赞圭要问个分明。“如果您指的是超过一个班规模的有组织抵抗全部终结，我估摸三天，前后差不出十二个钟头。当然，还会有小股残敌再顽抗上两三个星期，尤其是在农垦区和森林深处……”
 
 ===Original===
 “We can forget them; that’s minor-tactics stuff. We’ll need to keep some kind of an occupation force here for some time; they can deal with that. We’ll have to get to work on Keegark, as soon as possible; after we’ve reduced Keegark, we’ll be able to reorganize for a campaign against the Free Cities on the Eastern Shore.”
@@ -3552,11 +3533,11 @@ After Hideyoshi O’Leary had thanked him and signed off, and the screen was dar
 “Any special reason?” von Schlichten asked. “In addition to the Blount-Lemoyne massacre, that is?”
 
 ===Chinese===
-「那些可以不管；那是小战术层面的事。此地还得留一支占领部队驻上些时日；残敌交给他们料理。基加克那头，我们得尽早动手；拿下基加克之后，我们就能重新整编，对东岸的自由城邦发动一场战役。」
+“那些可以不管；那是小战术层面的事。此地还得留一支占领部队驻上些时日；残敌交给他们料理。基加克那头，我们得尽早动手；拿下基加克之后，我们就能重新整编，对东岸的自由城邦发动一场战役。”
 
-「恕我直言，将军，『拿下』这个词，用来形容我们该对基加克干的事，还是太温和了，」汉斯·迈耶斯坦说。「我们该把那座城夷平，平得像座足球场，然后拿奥格齐尔德王的脑袋在上面踢足球。」
+“恕我直言，将军，‘拿下’这个词，用来形容我们该对基加克干的事，还是太温和了，”汉斯·迈耶斯坦说。“我们该把那座城夷平，平得像座足球场，然后拿奥格齐尔德王的脑袋在上面踢足球。”
 
-「有什么特别的缘故吗？」冯·施利希滕问。「我是说，除了布朗特—勒莫因那场屠杀之外？」
+“有什么特别的缘故吗？”冯·施利希滕问。“我是说，除了布朗特—勒莫因那场屠杀之外？”
 
 ===Original===
 “I should say so, general!” Themistocles M’zangwe backed Meyerstein up. “Bob, you tell him.”
@@ -3566,11 +3547,11 @@ Colonel Robert Grinell, the Intelligence officer, got up and took the cigar out 
 “Well, general, we’ve been finding out quite a bit about the genesis of this business, lately,” he said. “From up north, it probably looked like an all-Rakkeed show; that’s how it was supposed to look. But the whole thing was hatched at Keegark, by King Orgzild. We’ve managed to capture a few prominent Konkrookans”﻿—he named half a dozen﻿—“who’ve been made to talk, and a number of others have come in voluntarily and furnished information. Orgzild conceived the scheme in the beginning; Rakkeed was just the messenger-boy. My face gets the color of the Company trademark every time I think that the whole thing was planned for over a year, right under our noses, even to the signal that was to touch the whole thing off.﻿ ﻿…”
 
 ===Chinese===
-「何止是特别的缘故，将军！」地米斯托克利·姆赞圭给迈耶斯坦帮腔。「鲍勃，你来讲。」
+“何止是特别的缘故，将军！”地米斯托克利·姆赞圭给迈耶斯坦帮腔。“鲍勃，你来讲。”
 
 情报官罗伯特·格里内尔上校站起身，取下嘴里的雪茄。他个子矮、身圆、头秃，却是地球联邦正规军的老人马。
 
-「是这样，将军，近来这桩事的来龙去脉，我们已经查明了相当不少，」他说。「从北边看，这大概像拉基德一个人的独角戏；局面包就设计成这个样子给人看。可整盘棋是在基加克孵出来的，孵蛋的是奥格齐尔德王。我们抓到了几个孔克鲁克的显贵」——他报了半打名字——「都已撬开了口，另有一些是自己投案、主动供料的。这套阴谋最初就是奥格齐尔德想出来的；拉基德不过是跑腿送信的。一想到整套计划筹谋了一年多，就在我们鼻子底下，连点火引爆全局的信号都事先定好了，我的脸就红得跟公司商标一个颜色……」
+“是这样，将军，近来这桩事的来龙去脉，我们已经查明了相当不少，”他说。“从北边看，这大概像拉基德一个人的独角戏；局面本就设计成这个样子给人看。可整盘棋是在基加克孵出来的，孵蛋的是奥格齐尔德王。我们抓到了几个孔克鲁克的显贵”——他报了半打名字——“都已撬开了口，另有一些是自己投案、主动供料的。这套阴谋最初就是奥格齐尔德想出来的；拉基德不过是跑腿送信的。一想到整套计划筹谋了一年多，就在我们鼻子底下，连点火引爆全局的信号都事先定好了，我的脸就红得跟公司商标一个颜色……”
 
 ===Original===
 “The poisoning of Sid Harrington, and our announcement of his death?” von Schlichten asked.
@@ -3580,11 +3561,11 @@ Colonel Robert Grinell, the Intelligence officer, got up and took the cigar out 
 “Yes. I agree that Keegark should be wiped out, and I’d like to have an immediate estimate on the time it’ll take to build a nuclear bomb to do the job. One of the old-fashioned plutonium fission A-bombs will do quite well.”
 
 ===Chinese===
-「毒杀席德·哈灵顿，还有我们宣布他的死讯，对吗？」冯·施利希滕问。
+“毒杀席德·哈灵顿，还有我们宣布他的死讯，对吗？”冯·施利希滕问。
 
-「这个是您自己推想出来的，长官？不错，正是它。」格里内尔接着细讲，冯·施利希滕竭力不让脸上露出不耐。旁边的保拉·昆顿也坐立不安；她和他想着同一件事——奥格齐尔德王和戈克林克亲王此刻正在做什么。「而且我可以确凿地说，毒杀席德·哈灵顿的命令，出自本城的基加克使馆，经古古尔克和基卢克层层下达，最后落到这儿这个土佬手上——把毒药真正下进威士忌的，就是他。」
+“这个是您自己推想出来的，长官？不错，正是它。”格里内尔接着细讲，冯·施利希滕竭力不让脸上露出不耐。旁边的保拉·昆顿也坐立不安；她和他想着同一件事——奥格齐尔德王和戈克林克亲王此刻正在做什么。“而且我可以确凿地说，毒杀席德·哈灵顿的命令，出自本城的基加克使馆，经古古尔克和基卢克层层下达，最后落到这儿这个土佬手上——把毒药真正下进威士忌的，就是他。”
 
-「是的。我同意，基加克该从地图上抹掉；我想立刻得到一个估算：造一颗核弹来干这活儿，要多久。老式的钚裂变原子弹就很好用。」
+“是的。我同意，基加克该从地图上抹掉；我想立刻得到一个估算：造一颗核弹来干这活儿，要多久。老式的钚裂变原子弹就很好用。”
 
 ===Original===
 Everybody turned quickly. There was a momentary silence, and then Colonel Evan Colbert, of the Fourth Kragan Rifles, the senior officer under Themistocles M’zangwe, found his voice.
@@ -3596,9 +3577,9 @@ Everybody turned quickly. There was a momentary silence, and then Colonel Evan C
 ===Chinese===
 众人齐刷刷转过身来。一时鸦雀无声，随后，第四克拉冈来复枪团的埃文·科尔伯特上校——地米斯托克利·姆赞圭麾下军阶最高的军官——率先开了腔。
 
-「如果这是命令，将军，我们一定办到。但首先我想提醒您，公司对这颗行星上的核武器是有一项政策的。」
+“如果这是命令，将军，我们一定办到。但首先我想提醒您，公司对这颗行星上的核武器是有一项政策的。”
 
-「我知道那项政策，也知道它的缘由。由于乌勒尔缺乏天然燃料，我们被迫建起核动力反应堆，并向土佬们提供大量钚作燃料。公司不愿这里的土著得知核能还可以用于毁伤。可是，诸位，这一条已经作废了。他们已经知道了——多亏我们在尼福尔海姆的那些人；而且除非我估得大错特错，奥格齐尔德王手里已经至少有一颗第一世纪长崎型的钚弹。我倾向于相信，当初给他驻此地的使馆下达毒杀哈灵顿总督的命令时，他手里就至少有一颗这样的弹——多半还不止一颗。」
+“我知道那项政策，也知道它的缘由。由于乌勒尔缺乏天然燃料，我们被迫建起核动力反应堆，并向土佬们提供大量钚作燃料。公司不愿这里的土著得知核能还可以用于毁伤。可是，诸位，这一条已经作废了。他们已经知道了——多亏我们在尼福尔海姆的那些人；而且除非我估得大错特错，奥格齐尔德王手里已经至少有一颗第一世纪长崎型的钚弹。我倾向于相信，当初给他驻此地的使馆下达毒杀哈灵顿总督的命令时，他手里就至少有一颗这样的弹——多半还不止一颗。”
 
 ===Original===
 With that, he selected a cigarette from his case, offered it to Paula, and snapped his lighter. She had hers lit, and he was puffing on his own, when the others finally realized what he had told them.
@@ -3610,13 +3591,13 @@ With that, he selected a cigarette from his case, offered it to Paula, and snapp
 “I couldn’t bring charges against you, colonel; if it were a court-martial matter, I’d belong in the dock with you,” von Schlichten told him. “It seems, though, that a piece of vital information was possessed by those who were unable to evaluate it, and until this afternoon, I was ignorant of its existence. Colonel Quinton, suppose you repeat what you told me, on the way down from Skilk.”
 
 ===Chinese===
-说完，他从烟盒里拈出一支烟，递一支给保拉，「啪」地打着打火机。等她点着、他自己也吞云吐雾起来，众人才终于回过味来，他方才说了什么。
+说完，他从烟盒里拈出一支烟，递一支给保拉，“啪”地打着打火机。等她点着、他自己也吞云吐雾起来，众人才终于回过味来，他方才说了什么。
 
-「不可能！」桌子那头有人喊道，仿佛嗓门一大，事实就会跟着改写似的。另一个人——文官那边的一个——几乎一字不差地重复了朱尔斯·基夫尼在斯基尔克说过的话：「情报处他妈的干什么去了，睡觉吗？」
+“不可能！”桌子那头有人喊道，仿佛嗓门一大，事实就会跟着改写似的。另一个人——文官那边的一个——几乎一字不差地重复了朱尔斯·基夫尼在斯基尔克说过的话：“情报处他妈的干什么去了，睡觉吗？”
 
-「冯·施利希滕将军，」格里内尔上校绕着弯接住了这个问题，「您方才话里话外，是对我部门最严重的指控。如果您说的没有错，我就该上军事法庭。」
+“冯·施利希滕将军，”格里内尔上校绕着弯接住了这个问题，“您方才话里话外，是对我部门最严重的指控。如果您说的没有错，我就该上军事法庭。”
 
-「上校，我起诉不了你；这要是军事法庭的案子，我就该跟你并肩站上被告席，」冯·施利希滕对他说。「不过，看来是有一份性命攸关的情报，攥在了掂不出它分量的人手里；直到今天下午，我连它的存在都不知道。昆顿上校，请你把从斯基尔克飞来路上对我讲的那番话，再讲一遍。」
+“上校，我起诉不了你；这要是军事法庭的案子，我就该跟你并肩站上被告席，”冯·施利希滕对他说。“不过，看来是有一份性命攸关的情报，攥在了掂不出它分量的人手里；直到今天下午，我连它的存在都不知道。昆顿上校，请你把从斯基尔克飞来路上对我讲的那番话，再讲一遍。”
 
 ===Original===
 “Well, general, don’t you think we ought to have Dr. Gomes do that?” Paula asked. “After all, he constructed those bombs on Niflheim, and it’ll be he who’ll have to build ours.”
@@ -3628,13 +3609,13 @@ There was another awkward silence. Then Kent Pickering, the chief of the Gongonk
 “Why, general, didn’t you know? Dr. Gomes is dead. He was killed during the first half hour of the uprising.”
 
 ===Chinese===
-「可是将军，您不觉得这活儿该请戈麦斯博士来干吗？」保拉问。「毕竟，那些炸弹就是他在尼福尔海姆造的，将来要造我们自己的，也非他不可。」
+“可是将军，您不觉得这活儿该请戈麦斯博士来干吗？”保拉问。“毕竟，那些炸弹就是他在尼福尔海姆造的，将来要造我们自己的，也非他不可。”
 
-「说得对。」他环顾四周。「洛伦索·戈麦斯博士在哪儿——就是两周前搭『比勒陀利亚』号来的那位核工程师？派人去请，让他立刻到这里来。」
+“说得对。”他环顾四周。“洛伦索·戈麦斯博士在哪儿——就是两周前搭「比勒陀利亚」号来的那位核工程师？派人去请，让他立刻到这里来。”
 
 又是一阵难堪的沉默。随后，贡贡克岛电厂的总管肯特·皮克林清了清嗓子。
 
-「哎呀将军，您不知道吗？戈麦斯博士死了。起义爆发后的头半个钟头，他就遇害了。」
+“哎呀将军，您不知道吗？戈麦斯博士死了。起义爆发后的头半个钟头，他就遇害了。”
 
 ## XIII A Bag of Tricks We Don’t Have / 第十三章 我们没有的锦囊妙计
 
@@ -3857,7 +3838,7 @@ Kent Pickering, who had been talking with his experts at a table apart, returned
 
 肯特·皮克林一直在旁边一张桌旁跟他的专家们商议，这时走了回来。
 
-“方案已经定出来了，将军，”他说。“这可比我想象的艰难得多。我们这些人里，似乎没有一个确切知道造那种东西都要做些什么。要知道，铀或钚裂变弹已经淘汰四百多年了。在它落伍之后很久，它一直属于保密事项，因为被更新换代并不减损它分毫致命——比如原子纪元 378 年，基督教无政府党（Christian Anarchist Party）就在布宜诺斯艾利斯拼装过一颗。后来等它解密，它又被远远抛在后面，只剩了古董价值；教科书只用泛泛数语带过。原理嘛，当然属于核科学基础的一部分；所谓『原子弹的秘密』，不过是一整套我们没有掌握、必须重新发掘出来的工程诀窍。反射层的设计，把亚临界面块轰拢到一处的化学炸药件的设计，弹壳设计，起爆装置，诸如此类。
+“方案已经定出来了，将军，”他说。“这可比我想象的艰难得多。我们这些人里，似乎没有一个确切知道造那种东西都要做些什么。要知道，铀或钚裂变弹已经淘汰四百多年了。在它落伍之后很久，它一直属于保密事项，因为被更新换代并不减损它分毫致命——比如原子纪元 378 年，基督教无政府党（Christian Anarchist Party）就在布宜诺斯艾利斯拼装过一颗。后来等它解密，它又被远远抛在后面，只剩了古董价值；教科书只用泛泛数语带过。原理嘛，当然属于核科学基础的一部分；所谓‘原子弹的秘密’，不过是一整套我们没有掌握、必须重新发掘出来的工程诀窍。反射层的设计，把亚临界质量块轰拢到一处的化学炸药件的设计，弹壳设计，起爆装置，诸如此类。
 
 ===Original===
 “The complete data on even the old Hiroshima and Nagasaki types is still in existence, of course. You can get it at places like the University of Montevideo Library, or Jan Smuts Memorial Library at Cape Town. But we don’t have it here. We’re detailing a couple of junior technicians to make a search of the library here on Gongonk Island, but we’re not optimistic. We just can’t afford to pass up any chance, even when it approaches zero-probability.”
@@ -3943,7 +3924,7 @@ They rose from the balustrade where they had been sitting, and, for the first ti
 
 两人从坐着的矮栏上起身，他这才头一回发觉：自己的左臂一直搂着她的肩，她的右手一直搭在他右侧胯骨尖上，不偏不倚正在手枪上方。他拾起她一直夹着的文件夹，让她先一步进了电梯；直到在住舱层分手，他才省悟，自己方才遵循的是古老的骑士献殷勤的老礼数，而非军衔高下的规程。
 
-## XIV The Reviewers Panned Hell Out of It / XIV 评论家们把它骂了个狗血淋头
+## XIV The Reviewers Panned Hell Out of It / 第十四章 评论家们把它骂了个狗血淋头
 
 ===Original===
 He woke with a guilty start and looked up at the clock on the ceiling; it was 09:45. Kicking himself free of the covers, he slid his feet to the floor and sprinted for the bathroom. While he was fussing to get the shower adjusted to the right temperature, he bludgeoned his conscience by telling himself that a wide-awake general is more good than a half-asleep general, that there was nothing he could do but hope that Hargreaves’s patrols would keep the bomb away from Konkrook until Pickering’s brain-trust came up with one of their own, and that the fact that the commander-in-chief was making sack-time would be much better for morale than the spectacle of him running around in circles. He shaved carefully; a stubble of beard on his chin might betray the fact that he was worried. Then he dressed, put his monocle in his eye, and called the headquarters that had been set up in Sid Harrington’s﻿—now his﻿—office. A girl at the switchboard appeared on his screen, and gave place to Paula Quinton, who had been up for the past two hours.
@@ -3955,7 +3936,7 @@ He nodded. That was probably the best way to employ them, within the existing si
 ===Chinese===
 他带着愧疚猛然惊醒，抬头看天花板上的钟：09:45。他一脚蹬开被子，双脚落地，直奔浴室。他一边手忙脚乱地把淋浴调到合适的温度，一边揉搓着自己的良心，对自己说：清醒的总司令比半睡半醒的总司令更有用；他此刻无能为力，只能指望哈格里夫斯的巡逻部队能把那颗炸弹挡在孔克鲁克之外，直到皮克林的智囊团也造出一颗来；而且，总司令安心睡觉，总比看着他团团乱转更提振士气。他仔细地刮了脸；下巴上冒出的胡茬，也许会泄露他心绪不宁。然后他穿好衣服，把单片眼镜扣进眼眶，呼叫设在席德·哈灵顿的——如今是他的——办公室里的司令部。屏幕上先出现接线台的一个姑娘，随即让位给保拉·昆顿——她已经起来两个钟头了。
 
-「『北极光』号大约三小时前到了，将军。」她告诉他，「船上载着约克克王的四个步兵团——第七团『荣威可畏』（Glorious-and-Terrible）、第四团『坚忍不移』（Firm-in-Adversity）、第二团『王权砥柱』（Strength-of-the-Throne），还有第十二团『永受赞颂』（Forever-Admirable）。他们是我见过最寒碜的一群乌合之众，不过秀吉说，这已经是约克克拿得出手的精锐了，而且他们全装备着地球式步枪。姆赞圭将军把他们拆编成营，每个克拉冈团里掺进一个营。我看，他们与其说怕叛军，不如说更怕克拉冈人。」
+“「北极光」号大约三小时前到了，将军。”她告诉他，“船上载着约克克王的四个步兵团——第七团‘荣威可畏’（Glorious-and-Terrible）、第四团‘坚忍不移’（Firm-in-Adversity）、第二团‘王权砥柱’（Strength-of-the-Throne），还有第十二团‘永受赞颂’（Forever-Admirable）。他们是我见过最寒碜的一群乌合之众，不过秀吉说，这已经是约克克拿得出手的精锐了，而且他们全装备着地球式步枪。姆赞圭将军把他们拆编成营，每个克拉冈团里掺进一个营。我看，他们与其说怕叛军，不如说更怕克拉冈人。”
 
 他点了点头。在当前局势下，这大概是使用他们的最好办法。麻烦在于，地米·姆赞圭是个无可救药的战术脑瓜。把约克克的那帮土佬放进克拉冈人中间，攻打孔克鲁克时他们最能派上用场；但问题在于，跟克拉冈人混久了，他们自己说不定也能练成相当像样的部队，让约克克王的军队得到不该有的长进。不过，也可能不会。让他们在公司手下干得够久，他们或许就把约克克忘到脑后，赖着不走了。
 
@@ -3969,13 +3950,13 @@ He nodded. That was probably the best way to employ them, within the existing si
 She shook her head, frowning in perplexity. “Well, no. All the vehicles that answered that unidentified-aircraft alert returned, but there were these two that went out that we haven’t any record of. Colonel Grinell is investigating, but he can’t find out anything.﻿ ﻿…”
 
 ===Chinese===
-「城里的局势怎么样？」他问。
+“城里的局势怎么样？”他问。
 
-「这个，自从我们开始把反重力艇撤出来，进度就慢下来了。」她告诉他，「不过土佬们垮得很快。……哦，昨天傍晚『南河三』号抵达时那场乱子里，有件事挺蹊跷。有两辆反重力载具——一辆飞车、一辆空中卡车——出去接船，下落不明。」
+“这个，自从我们开始把反重力艇撤出来，进度就慢下来了。”她告诉他，“不过土佬们垮得很快。……哦，昨天傍晚「南河三」号抵达时那场乱子里，有件事挺蹊跷。有两辆反重力载具——一辆飞车、一辆空中卡车——出去接船，下落不明。”
 
-「你是说，我们有两辆载具失踪了？」
+“你是说，我们有两辆载具失踪了？”
 
-她摇头，困惑地皱着眉。「倒也不是。应不明飞行器警报出动的载具全都回来了，偏偏这两辆出去过的，我们却没有任何记录。格里内尔上校正在查，可什么都查不出来。……」
+她摇头，困惑地皱着眉。“倒也不是。应不明飞行器警报出动的载具全都回来了，偏偏这两辆出去过的，我们却没有任何记录。格里内尔上校正在查，可什么都查不出来。……”
 
 ===Original===
 “Tell him not to waste any more time,” he said. “Those two were probably geeks from Konkrook. You know, that’s how the von Schlichten family got out of Germany, in the Year Three﻿—flew a bomber to Spain. The Konkrook war-criminals are getting out before the Army of Occupation moves in.”
@@ -3985,11 +3966,11 @@ She shook her head, frowning in perplexity. “Well, no. All the vehicles that a
 “Yes, of course, he can have anything he wants, as long as it isn’t urgently needed for the bomb project.”
 
 ===Chinese===
-「告诉他别再浪费时间了。」他说，「那两辆八成是孔克鲁克的土佬。知道吗，当年冯·施利希滕家就是这么逃出德国的——在『第三年』（Year Three），开着一架轰炸机飞去了西班牙。孔克鲁克的战争罪犯们，这是赶在占领军进城之前溜之大吉呢。」
+“告诉他别再浪费时间了。”他说，“那两辆八成是孔克鲁克的土佬。知道吗，当年冯·施利希滕家就是这么逃出德国的——在‘第三年’（Year Three），开着一架轰炸机飞去了西班牙。孔克鲁克的战争罪犯们，这是赶在占领军进城之前溜之大吉呢。”
 
-「这个，旧克拉冈城堡的各驻点报告，有一些反重力载具，还有骑河马龙的队伍，正从城里往西去。」她告诉他，「路上难民成群。孔克鲁克方面的战斗报告一致认为，抵抗每小时都在减弱。……还有，那艘超大气层观测艇——大家开始管它叫『天谍』（Sky-Spy）号——正悬在基加克上空一百五十英里处。我们这里有雷达屏、可视屏，还有遥测辐射和其他探测设备，全都对准了它。船厂正在给『北极光』号装一套类似的设备。对了，哈格里夫斯空军准将想知道，能不能从海峡炮台调两门 155 毫米炮，装到『北极光』号上。」
+“这个，旧克拉冈城堡的各驻点报告，有一些反重力载具，还有骑河马龙的队伍，正从城里往西去。”她告诉他，“路上难民成群。孔克鲁克方面的战斗报告一致认为，抵抗每小时都在减弱。……还有，那艘超大气层观测艇——大家开始管它叫‘天谍’（Sky-Spy）号——正悬在基加克上空一百五十英里处。我们这里有雷达屏、可视屏，还有遥测辐射和其他探测设备，全都对准了它。船厂正在给「北极光」号装一套类似的设备。对了，哈格里夫斯空军准将想知道，能不能从海峡炮台调两门 155 毫米炮，装到「北极光」号上。”
 
-「当然可以，他想要什么都行，只要不是炸弹工程急着要用的。」
+“当然可以，他想要什么都行，只要不是炸弹工程急着要用的。”
 
 ===Original===
 “*Sky-Spy* reports normal contragravity traffic between Keegark and the farming-villages around﻿—aircars, lorries, a few scows﻿—but nothing suspicious. No trace of either of the Boer-class ships. Kankad’s people are building receiving sets to install on the *Procyon* and the *Aldebaran*, and another set for Kankad’s Town. Pickering and his people are still working, but they all look pretty frustrated. They have Major Thornton, at the ammunition plant, doing experimental work on chemical-explosive charges to bring the subcritical masses together and hold them together till an explosion can be produced; they’re using most of the skilled electrical and electronics people to work up a detonating device. That’s why Kankad’s people are doing most of the detection-device work. Hargreaves is fitting a lot of small craft﻿—combat-cars and civilian aircars﻿—with radar sets, to use for patrolling.”
@@ -3999,9 +3980,9 @@ She shook her head, frowning in perplexity. “Well, no. All the vehicles that a
 He had breakfast at the main cafeteria, four floors down; there wasn’t as much laughing and talking as usual, but the crowd there seemed in good spirits. He spent some time at headquarters, watching Keegark by TV and radar. So far, nothing had been done about direct reconnaissance over Keegark with radiation-detectors, but Hargreaves reported that a couple of privately owned aircars were being fitted for the job.
 
 ===Chinese===
-「『天谍』号报告，基加克与其周围农业村落之间的反重力交通一切正常——飞车、卡车，还有几艘驳船——没有可疑迹象。两艘布尔级船都毫无踪影。坎卡德的人正在制造接收设备，准备装到『南河三』号和『毕宿五』号上，另外还要给坎卡德城装一套。皮克林和他的人还在干，但个个都显得挺泄气。他们让弹药厂的桑顿少校做化学炸药实验，想办法把亚临界质量块压到一起、箍到一起，直到能引发爆炸；大部分熟练的电气和电子技术人员都调去研制起爆装置了。所以探测设备的活儿，大半都由坎卡德的人在干。哈格里夫斯正在给一大批小型艇——战斗车和民用飞车——装雷达，用来巡逻。」
+“「天谍」号报告，基加克与其周围农业村落之间的反重力交通一切正常——飞车、卡车，还有几艘驳船——没有可疑迹象。两艘布尔级船都毫无踪影。坎卡德的人正在制造接收设备，准备装到「南河三」号和「毕宿五」号上，另外还要给坎卡德城装一套。皮克林和他的人还在干，但个个都显得挺泄气。他们让弹药厂的桑顿少校做化学炸药实验，想办法把亚临界质量块压到一起、箍到一起，直到能引发爆炸；大部分熟练的电气和电子技术人员都调去研制起爆装置了。所以探测设备的活儿，大半都由坎卡德的人在干。哈格里夫斯正在给一大批小型艇——战斗车和民用飞车——装雷达，用来巡逻。”
 
-「听着不错。」冯·施利希滕说，「我吃过早饭，就到处转转看看情况。」
+“听着不错。”冯·施利希滕说，“我吃过早饭，就到处转转看看情况。”
 
 他在楼下四层的主食堂吃了早饭；谈笑不如往常那么多，但那里的人们情绪似乎不错。他在司令部待了一阵，用电视和雷达监视基加克。到目前为止，携辐射探测器直接飞临基加克上空侦察的事还没有着落，不过哈格里夫斯报告说，正在给两辆私人飞车加装设备，准备承担这项任务。
 
@@ -4029,13 +4010,13 @@ At 16:00, von Schlichten visited the headquarters Pickering had set up in the of
 “Huh? They have?” He gathered up the last of the big envelopes and gave them to her. “When?”
 
 ===Chinese===
-「哦，将军！这难道不棒吗？」她叫道，「我简直不敢相信！」
+“哦，将军！这难道不棒吗？”她叫道，“我简直不敢相信！”
 
-「什么棒不棒的？」他问。
+“什么棒不棒的？”他问。
 
-「哦，您还不知道？他们搞成了！」
+“哦，您还不知道？他们搞成了！”
 
-「嗯？搞成了？」他拾起最后几个大信封递给她。「什么时候？」
+“嗯？搞成了？”他拾起最后几个大信封递给她。“什么时候？”
 
 ===Original===
 “Just half an hour ago. And to think, those books were around here all the time, and.﻿ ﻿… Oh, I’ve got to run!” She disappeared into the lift.
@@ -4045,11 +4026,11 @@ Inside the office, one of Pickering’s engineers was sitting on the middle of h
 “Well, what’s happened?” he demanded, catching Pickering by the arm as he rushed from one group to another.
 
 ===Chinese===
-「就在半个钟头前。想想看，那些书一直就在这儿摆着，而且……哦，我得赶紧走了！」她一头钻进电梯，不见了。
+“就在半个钟头前。想想看，那些书一直就在这儿摆着，而且……哦，我得赶紧走了！”她一头钻进电梯，不见了。
 
 办公室里，皮克林手下的一名工程师正坐在自己的尾椎骨上，一手握着速记电话，一手拿着书，不时对着话筒说上几句。另外两名核工程师面前摊着同样的书；他们一边做笔记，一边翻查《核工程师手册》，用计算尺演算。绘图板旁也围着一群人，那里还有两本同样的书在使用中。
 
-「喂，出什么事了？」他一把抓住正从一群人奔向另一群人的皮克林，问道。
+“喂，出什么事了？”他一把抓住正从一群人奔向另一群人的皮克林，问道。
 ===Original===
 “Ha! We have it!” Pickering cried. “Everything we need! Look!”
 
@@ -4058,11 +4039,11 @@ He had another of the books under his arm. He held it out to von Schlichten, and
 The book was a novel﻿—a jumbo-size historical novel, of some seven or eight hundred pages. Its dust-jacket bore a slightly-more-than-bust-length picture of a young lady with crimson hair and green eyes and jade earrings and a plunging﻿—not to say power-diving﻿—neckline that left her affiliation with the class of Mammalia in no doubt whatever. In the background, a mushroom-topped smoke-column rose, and away from it something intended to be a four-motor propeller-driven bomber of the First Century was racing madly. The title, he saw, was *Dire Dawn*, and the author was one Hildegarde Hernandez.
 
 ===Chinese===
-「哈！我们有了！」皮克林叫道，「我们要的东西全都有了！瞧！」
+“哈！我们有了！”皮克林叫道，“我们要的东西全都有了！瞧！”
 
 他腋下还夹着一本同样的书。他把它递给冯·施利希滕，冯·施利希滕顿时感到一阵反胃，其程度之烈，自他十四岁头一回喝醉以来未有过。崩溃于不堪重负之下的人，他见过；可满满一屋子人集体失态发疯，这还是头一遭。
 
-这本书是部小说——一部大开本的历史小说，约有七八百页。护封上印着一位年轻女士及胸稍上的画像：绯红的头发，碧绿的眼睛，翡翠耳环，还有一道深不见底——简直称得上俯冲轰炸式——的领口，让人对她的哺乳纲出身毫无疑义。背景里，一根蘑菇状烟柱冉冉升起，一驾意在表现第一世纪四引擎螺旋桨轰炸机的东西正没命地逃离烟柱。他看清了书名——《凶险的黎明》（Dire Dawn），作者是某位希尔德加德·埃尔南德斯（Hildegarde Hernandez）。
+这本书是部小说——一部大开本的历史小说，约有七八百页。护封上印着一位年轻女士及胸稍上的画像：绯红的头发，碧绿的眼睛，翡翠耳环，还有一道深不见底——简直称得上俯冲轰炸式——的领口，让人对她的哺乳纲出身毫无疑义。背景里，一根蘑菇状烟柱冉冉升起，一架意在表现第一世纪四引擎螺旋桨轰炸机的东西正没命地逃离烟柱。他看清了书名——《凶险的黎明》（Dire Dawn），作者是某位希尔德加德·埃尔南德斯（Hildegarde Hernandez）。
 
 ===Original===
 “Well, it has a picture of an A-bomb explosion on it,” he agreed.
@@ -4072,11 +4053,11 @@ The book was a novel﻿—a jumbo-size historical novel, of some seven or eight 
 Von Schlichten looked. He had no more than the average intelligent layman’s knowledge of nuclear physics﻿—enough to recharge or repair a conversion-unit﻿—but the drawings looked authentic enough. They seemed to be copies of ancient blueprints, lettered in First Century English, with Lingua Terra translations added, and marked **Top Secret** and **U.S. Army Corps of Engineers** and **Manhattan Engineering Distric**.
 
 ===Chinese===
-「这个，封面上确实画着原子弹爆炸。」他承认。
+“这个，封面上确实画着原子弹爆炸。”他承认。
 
-「何止是画了张图；它把全套家伙都写齐了。弹壳规格、反射层、装药设计、起爆装置，应有尽有。喏，衬页上甚至还有图——长崎原子弹原始图纸的副本。瞧。」
+“何止是画了张图；它把全套家伙都写齐了。弹壳规格、反射层、装药设计、起爆装置，应有尽有。喏，衬页上甚至还有图——长崎原子弹原始图纸的副本。瞧。”
 
-冯·施利希滕看了看。他的核物理知识，不比一般聪明的门外汉多多少——够给能量转换装置充充电、修一修罢了——可这些图纸看上去相当地道。它们像是古老蓝图的副本，标注用的是第一世纪的英文，附有地球语译文，还印着「绝密」（Top Secret）、「美国陆军工程兵部队」（U.S. Army Corps of Engineers）和「曼哈顿工程区」（Manhattan Engineering Distric）的字样。
+冯·施利希滕看了看。他的核物理知识，不比一般聪明的门外汉多多少——够给能量转换装置充充电、修一修罢了——可这些图纸看上去相当地道。它们像是古老蓝图的副本，标注用的是第一世纪的英文，附有地球语译文，还印着“绝密”（Top Secret）、“美国陆军工程兵部队”（U.S. Army Corps of Engineers）和“曼哈顿工程区”（Manhattan Engineering Distric）的字样。
 
 ===Original===
 “And look at this!” Pickering opened at a marked page and showed it to him. “And this!” He opened where another slip of paper had been inserted. “Everything we want to know, practically.”
@@ -4086,11 +4067,11 @@ Von Schlichten looked. He had no more than the average intelligent layman’s kn
 “Yeh, yeh, sure,” Pickering agreed. “But this Hernandez had illusions of being a great serious historical novelist, see. She won’t try to write a book till she’s put in years of research﻿—actually, about six months’ research by a herd of librarians and college-juniors and other such literary coolies﻿—and she boasts that she never yet has been caught in an error of historical background detail.
 
 ===Chinese===
-「再瞧这个！」皮克林翻到夹了记号的一页给他看。「还有这个！」他又翻到另一处夹着纸条的地方。「我们想知道的，差不多全有了。」
+“再瞧这个！”皮克林翻到夹了记号的一页给他看。“还有这个！”他又翻到另一处夹着纸条的地方。“我们想知道的，差不多全有了。”
 
-「这我可弄不明白了。」他不再恶心，只剩下一头雾水。「这东西的书评我读过几篇，评论家们把它骂了个狗血淋头——『从卧室钥匙孔里看第二次世界大战』啦、『穿黑蕾丝内裤的亨蒂』啦——全是这一路货色。」
+“这我可弄不明白了。”他不再恶心，只剩下一头雾水。“这东西的书评我读过几篇，评论家们把它骂了个狗血淋头——‘从卧室钥匙孔里看第二次世界大战’啦、‘穿黑蕾丝内裤的亨蒂’啦——全是这一路货色。”
 
-「是啊，是啊，没错。」皮克林表示同意，「可是这位埃尔南德斯抱着当伟大严肃历史小说家的宏愿，明白吗。不先做上几年研究，她绝不动笔——实际上，是让一群图书馆管理员、大学三年级生之类的文学苦力替她研究了大约六个月——而且她自夸，从未在历史背景细节上被抓到过岔子。
+“是啊，是啊，没错。”皮克林表示同意，“可是这位埃尔南德斯抱着当伟大严肃历史小说家的宏愿，明白吗。不先做上几年研究，她绝不动笔——实际上，是让一群图书馆管理员、大学三年级生之类的文学苦力替她研究了大约六个月——而且她自夸，从未在历史背景细节上被抓到过岔子。
 
 ===Original===
 “Well, this opus is about the old Manhattan Project. The heroine is a sort of super-Mata-Hari, who is, alternately and sometimes simultaneously, in the pay of the Nazis, the Soviets, the Vatican, Chiang Kai-Shek, the Japanese Emperor, and the Jewish International Bankers, and she sleeps with everybody but Joe Stalin and Mao Tse-tung, and of course, she is in on every step of the A-bomb project. She even manages to stow away on the *Enola Gay*, with the help of a general she’s spent fifty incandescent pages seducing.
@@ -4100,11 +4081,11 @@ Von Schlichten looked. He had no more than the average intelligent layman’s kn
 Von Schlichten handed the book back to Pickering, and sighed deeply. “And I thought everybody here had gone off his rocker,” he said. “We will erect, on the ruins of Keegark, a hundred-foot statue of Señorita Hildegarde Hernandez.﻿ ﻿… How did you get onto this?”
 
 ===Chinese===
-「这部大作写的是当年的曼哈顿计划。女主人公是位超级玛塔·哈丽，她轮番、有时同时领取纳粹、苏联、梵蒂冈、蒋介石、日本天皇和犹太国际银行家们的津贴；她跟什么人都上过床，唯独漏掉了乔·斯大林和毛泽东；当然，原子弹工程的每一步她都躬逢其盛。她甚至还设法混上了『艾诺拉·盖伊』号——多亏一位将军帮忙，为了勾引他，她足足烧了五十页炽烈欲燃的篇幅。
+“这部大作写的是当年的曼哈顿计划。女主人公是位超级玛塔·哈丽，她轮番、有时同时领取纳粹、苏联、梵蒂冈、蒋介石、日本天皇和犹太国际银行家们的津贴；她跟什么人都上过床，唯独漏掉了乔·斯大林和毛泽东；当然，原子弹工程的每一步她都躬逢其盛。她甚至还设法混上了「艾诺拉·盖伊」号——多亏一位将军帮忙，为了勾引他，她足足烧了五十页炽烈欲燃的篇幅。
 
-「为了给这部大制作备料，这位埃尔南德斯女士做研究的地点，多半正是洛伦索·戈麦斯当年做研究的地方——蒙得维的亚大学图书馆。她甚至能接触到兰宁厄姆将军的旧美国资料影印件——那是原子纪元 114 年美国大崩盘之后，兰宁厄姆将军带到南美来的。那些衬页就是兰宁厄姆资料的一部分。就我们已经用数学验算过的部分而言，一切全都货真价实、切实可用。化学炸药还得再试几轮——他们当年所用炸药的准确强度，我们没有数据——反射层和起爆装置也需要稍加测试。不过大约半个钟头后，我们就该能动手画弹壳图纸了，图一画完，立刻送船厂铸造车间浇铸。」
+“为了给这部大制作备料，这位埃尔南德斯女士做研究的地点，多半正是洛伦索·戈麦斯当年做研究的地方——蒙得维的亚大学图书馆。她甚至能接触到兰宁厄姆将军的旧美国资料影印件——那是原子纪元 114 年美国大崩盘之后，兰宁厄姆将军带到南美来的。那些衬页就是兰宁厄姆资料的一部分。就我们已经用数学验算过的部分而言，一切全都货真价实、切实可用。化学炸药还得再试几轮——他们当年所用炸药的准确强度，我们没有数据——反射层和起爆装置也需要稍加测试。不过大约半个钟头后，我们就该能动手画弹壳图纸了，图一画完，立刻送船厂铸造车间浇铸。”
 
-冯·施利希滕把书还给皮克林，深深叹了口气。「我还当这儿的人都疯了呢。」他说，「我们要在基加克的废墟上，为希尔德加德·埃尔南德斯小姐立一座一百英尺高的雕像。……你们是怎么摸到这条线索的？」
+冯·施利希滕把书还给皮克林，深深叹了口气。“我还当这儿的人都疯了呢。”他说，“我们要在基加克的废墟上，为希尔德加德·埃尔南德斯小姐立一座一百英尺高的雕像。……你们是怎么摸到这条线索的？”
 
 ===Original===
 Pickering pointed to a young man with dull brick colored hair, who was punching out some kind of a problem on a small computing machine.
@@ -4116,9 +4097,9 @@ Pickering pointed to a young man with dull brick colored hair, who was punching 
 ===Chinese===
 皮克林指了指一个头发呈暗砖红色的年轻人，他正在一架小型计算机上演算什么题目。
 
-「那边那位，皮特·范雷嫩，他有个女朋友，口味正对这种文学口香糖。她告诉他，全都在她刚读完的一本书里，还翻给他看了。于是我们大举杀向书店，把库存扫荡一空。现在我们正在搞一种气体扩散法，把核物理从色情描写里分离出来。我得说，希尔德加德的生物学数据也掌握得非常到家。」
+“那边那位，皮特·范雷嫩，他有个女朋友，口味正对这种文学口香糖。她告诉他，全都在她刚读完的一本书里，还翻给他看了。于是我们大举杀向书店，把库存扫荡一空。现在我们正在搞一种气体扩散法，把核物理从色情描写里分离出来。我得说，希尔德加德的生物学数据也掌握得非常到家。”
 
-「我敢打赌，让她拿这些土佬写部小说，一定写得津津有味。」冯·施利希滕说，「好了，你们觉得多久能给我们造出一颗炸弹来？」
+“我敢打赌，让她拿这些土佬写部小说，一定写得津津有味。”冯·施利希滕说，“好了，你们觉得多久能给我们造出一颗炸弹来？”
 
 ===Original===
 “Casting the cases is going to slow us down the most,” Pickering said. “But, even with that, we ought to have one ready in three days, at the most. By two weeks, we’ll be turning them out on an assembly-line.”
@@ -4128,9 +4109,9 @@ Pickering pointed to a young man with dull brick colored hair, who was punching 
 There was no use, he thought, of raising hopes which might prove premature. He told Paula Quinton, of course, and Themistocles M’zangwe, and, by telecast on sealed beam, King Kankad and Air-Commodore Hargreaves. Beyond that, there was nothing to do but wait, and hope that Hargreaves could keep Orgzild’s bombers away from Gongonk Island and Kankad’s Town and that Hildegarde Hernandez had been playing fair with her public. He visited the city, where a few pockets of diehard resistance were being liquidated, and where everybody who had not been too deeply and publicly involved in the *znidd suddabit* conspiracy was now coming forward and claiming to have been a lifelong friend of the Terrans and the Company. Von Schlichten returned to Gongonk Island, debating with himself whether to declare a general amnesty or to set up a dozen guillotines in the city and run them around the clock for a week. There were cogent arguments for and against either procedure.
 
 ===Chinese===
-「浇铸弹壳是最拖工夫的一道。」皮克林说，「不过即便如此，最多三天，我们也该能备好一颗。两个星期后，我们就能上流水线成批生产了。」
+“浇铸弹壳是最拖工夫的一道。”皮克林说，“不过即便如此，最多三天，我们也该能备好一颗。两个星期后，我们就能上流水线成批生产了。”
 
-「我希望我们用不着第二颗。但你们最好至少造出半打来。再让人做几颗练习弹，混凝土或者随便什么材料都行，只要重量和气动外形对，再有办法施放烟幕就行。弹壳设计一完成就把它们做出来。我们得先试投几回。」
+“我希望我们用不着第二颗。但你们最好至少造出半打来。再让人做几颗练习弹，混凝土或者随便什么材料都行，只要重量和气动外形对，再有办法施放烟幕就行。弹壳设计一完成就把它们做出来。我们得先试投几回。”
 
 他想，点燃或许为时过早的希望，没有什么用处。他当然通知了保拉·昆顿和地米斯托克利·姆赞圭，又通过封闭波束电视告知了坎卡德王和哈格里夫斯空军准将。除此之外，无事可做，只有等待，只有指望哈格里夫斯能把奥格齐尔德的轰炸机挡在贡贡克岛和坎卡德城之外，指望希尔德加德·埃尔南德斯没有糊弄她的读者。他去城里转了转：几股死硬抵抗正被肃清；凡是没在 znidd suddabit 阴谋中陷得太深、太招摇的人，此刻都纷纷上前，自称是地球人和公司的终身挚友。冯·施利希滕回到贡贡克岛，心里盘算着：是宣布大赦好，还是在城里立起一打断头台、昼夜不歇地开上一个星期好。两下里都有言之成理的赞成与反对。
 
@@ -4142,9 +4123,9 @@ By 21:00, the last organized resistance had been wiped out, and curfew had been 
 Apparently there was nothing else. She hung up, and turned to von Schlichten.
 
 ===Chinese===
-到 21:00，最后一股有组织的抵抗已被消灭，宵禁已经颁布，某种太平算是恢复了。基加克的威胁仍然悬着，但比起前一天傍晚，凶相已经淡了几分。冯·施利希滕和保拉正在「百老汇厅」用晚餐，自信凡是人力可为的事都已做完——这时，插在他们餐桌上的分机电话响了。
+到 21:00，最后一股有组织的抵抗已被消灭，宵禁已经颁布，某种太平算是恢复了。基加克的威胁仍然悬着，但比起前一天傍晚，凶相已经淡了几分。冯·施利希滕和保拉正在“百老汇厅”用晚餐，自信凡是人力可为的事都已做完——这时，插在他们餐桌上的分机电话响了。
 
-「我是昆顿上校。」保拉对着话筒报了身份，听了一会儿。「有了？什么时候？……那么，从哪儿来的？……明白了。航向呢？……还有别的吗？」
+“我是昆顿上校。”保拉对着话筒报了身份，听了一会儿。“有了？什么时候？……那么，从哪儿来的？……明白了。航向呢？……还有别的吗？”
 
 显然没有别的了。她挂上电话，转向冯·施利希滕。
 ===Original===
@@ -4155,11 +4136,11 @@ Von Schlichten started thinking aloud: “That could be a feint, to draw our shi
 He picked up the phone. “Get me through on telecast to Air-Commodore Hargreaves, aboard the *Procyon*,” he said. “I’ll take it in the office; I’ll be up directly.” He rose. “Finish your dinner, and have the rest of mine sent up,” he told Paula.
 
 ===Chinese===
-「『天谍』号刚刚探测到一艘船从基加克升空，推测是布尔级货船之一，不是『扬·斯穆茨』号就是『奥姆·保罗·克鲁格』号。它最初是在约一百英尺高度上被反重力场探测到的，正从王宫附近垂直爬升。据推测，自普林斯鲁中校率『毕宿五』号首次炮击基加克起，土佬们就一直把它伪装隐藏着。那是大约二十分钟前的事；据最新报告，它已在基加克以北五十英里，正沿霍尔克河上溯。」
+“「天谍」号刚刚探测到一艘船从基加克升空，推测是布尔级货船之一，不是「扬·斯穆茨」号就是「奥姆·保罗·克鲁格」号。它最初是在约一百英尺高度上被反重力场探测到的，正从王宫附近垂直爬升。据推测，自普林斯鲁中校率「毕宿五」号首次炮击基加克起，土佬们就一直把它伪装隐藏着。那是大约二十分钟前的事；据最新报告，它已在基加克以北五十英里，正沿霍尔克河上溯。”
 
-冯·施利希滕开始出声盘算：「这可能是个佯动，想引我们的船追着它北上，把通往孔克鲁克或坎卡德城的航路空出来。可那就得假定他们知道『天谍』号的存在——这一点我很怀疑，不过还没怀疑到肯去冒险的地步。他们知道我们有地面雷达和舰载雷达，也许以为能顺着孔克河谷溜下来，要么不被发觉，要么被误认成我们北乌勒尔来的船。」
+冯·施利希滕开始出声盘算：“这可能是个佯动，想引我们的船追着它北上，把通往孔克鲁克或坎卡德城的航路空出来。可那就得假定他们知道「天谍」号的存在——这一点我很怀疑，不过还没怀疑到肯去冒险的地步。他们知道我们有地面雷达和舰载雷达，也许以为能顺着孔克河谷溜下来，要么不被发觉，要么被误认成我们北乌勒尔来的船。”
 
-他拿起电话。「给我接通『南河三』号上哈格里夫斯空军准将的电视电话。」他说，「我在办公室接；我马上上去。」他站起身。「把你的晚饭吃完，我剩下的那份让人送上去。」他对保拉说。
+他拿起电话。“给我接通「南河三」号上哈格里夫斯空军准将的电视电话。”他说，“我在办公室接；我马上上去。”他站起身。“把你的晚饭吃完，我剩下的那份让人送上去。”他对保拉说。
 
 ===Original===
 Leaving the elevator, he rushed into the big headquarters room just as contact was established with the *Procyon*, on station over the northwestern corner of Takkad Sea, between Kankad’s Town and Keegark. The *Aldebaran*, he knew, was west of Keegark; the *Northern Lights*, now fitted with a pair of 155 mm guns, in addition to her 90’s, had just arrived at Kankad’s. He had the *Aldebaran* sent north along the crest of the mountain-range between the Hoork and Konk river-valleys, where she could cover both with her own radar and other detection-devices and exchange information with the *Sky-Spy*, and the *Gaucho* sent in what looked like the right course to intercept the Boer-class freighter from Keegark. The *Northern Lights*, also with screens tuned to the *Sky-Spy*, was sent to take over the *Aldebaran*’s regular station. Finally, he called Skilk and had the *Northern Star* sent south down the Hoork Valley.
@@ -4169,11 +4150,11 @@ After that, there was nothing to do but wait, and watch the screens. Paula Quint
 Keegark was dark, on the vision-screen; evidently King Orgzild had invented the blackout, too. Not that it did him any good; the radar-screen showed the city clearly, and it was just as clear on the radiation and heat-screens. The Keegarkan ship was completely blacked out, but the radiations from her engines and the distinctive radiation-pattern of her contragravity-field showed clearly, and there was a speck that marked her position on the radar-screen. The same position was marked with a pinpoint of light on the vision-screen﻿—some device on the *Sky-Spy*, synchronized with the detectors, kept it focused there. The Company ships and contragravity vehicles all were carrying topside lights, visible only from above, which flashed alternate red and blue to identify them.
 
 ===Chinese===
-他一出电梯就冲进大司令部房间，恰逢与『南河三』号的通讯接通——该舰正泊在塔卡德海西北角上空，位于坎卡德城与基加克之间。他知道『毕宿五』号在基加克以西；『北极光』号加装了两门 155 毫米炮——原有的 90 毫米炮之外——刚刚抵达坎卡德城。他命令『毕宿五』号沿霍尔克河与孔克河两河谷之间的山脉山脊北进，在那里用自身的雷达和其他探测设备同时盯住两条河谷，并与『天谍』号互通情报；又派『高乔』号沿着看似正确的航线出发，去拦截那艘从基加克来的布尔级货船。『北极光』号——屏幕同样调谐到『天谍』号——则受命接管『毕宿五』号的例行阵位。最后，他呼叫斯基尔克，命『北极星』号沿霍尔克河谷南下。
+他一出电梯就冲进大司令部房间，恰逢与「南河三」号的通讯接通——该舰正泊在塔卡德海西北角上空，位于坎卡德城与基加克之间。他知道「毕宿五」号在基加克以西；「北极光」号加装了两门 155 毫米炮——原有的 90 毫米炮之外——刚刚抵达坎卡德城。他命令「毕宿五」号沿霍尔克河与孔克河两河谷之间的山脉山脊北进，在那里用自身的雷达和其他探测设备同时盯住两条河谷，并与「天谍」号互通情报；又派「高乔」号沿着看似正确的航线出发，去拦截那艘从基加克来的布尔级货船。「北极光」号——屏幕同样调谐到「天谍」号——则受命接管「毕宿五」号的例行阵位。最后，他呼叫斯基尔克，命「北极星」号沿霍尔克河谷南下。
 
 此后无事可做，只有等待，只有盯着屏幕。他跟斯基尔克通话刚毕，保拉·昆顿就到了，推着一辆鸡尾酒车，他们被打断的晚餐就摆在上面。两人吃完饭，喝着咖啡，抽着烟。参谋班子里其余没在炸弹工程、船厂或占领孔克鲁克事务中忙碌的人，陆陆续续都聚了过来；大家坐着，目光从一块屏幕移到另一块屏幕——雷达图像、直视画面、望远画面、热探测与辐射探测，正讲述着他们东北方正在发生的一切。
 
-直视屏幕上，基加克一片漆黑；显然，奥格齐尔德王连灯火管制也发明出来了。只是这对他毫无益处；雷达屏上城市历历在目，在辐射屏和热屏上同样一清二楚。那艘基加克船实行了彻底的灯火管制，但它的引擎辐射和反重力场特有的辐射波形清晰可辨，雷达屏上还有一个光点标着它的位置。直视屏上，同一位置亮着一粒针尖大的光点——『天谍』号上某种与探测器联动的装置，让镜头始终对准那里。公司的舰船和反重力载具全都开着顶灯——只有从上方才能看见——红蓝交替闪烁，以资识别。
+直视屏幕上，基加克一片漆黑；显然，奥格齐尔德王连灯火管制也发明出来了。只是这对他毫无益处；雷达屏上城市历历在目，在辐射屏和热屏上同样一清二楚。那艘基加克船实行了彻底的灯火管制，但它的引擎辐射和反重力场特有的辐射波形清晰可辨，雷达屏上还有一个光点标着它的位置。直视屏上，同一位置亮着一粒针尖大的光点——「天谍」号上某种与探测器联动的装置，让镜头始终对准那里。公司的舰船和反重力载具全都开着顶灯——只有从上方才能看见——红蓝交替闪烁，以资识别。
 
 ===Original===
 Time crawled slowly around the clock-face on the wall, the sixty-five-second minutes of Uller dragging like hours. The spots that marked the enemy ship and her hunters crawled, too; seen from the hundred-and-fifty-mile altitude of the *Sky-Spy*, even the six-hundred-mile speed of the *Gaucho* was barely visible. They drank coffee till the stuff revolted them; they smoked until their throats and mouths were dry, they watched the screens until they thought that they would see them in their dreams forever. Then the *Gaucho* reported radar-contact with the Keegarkan ship, which had begun to turn in a hairpin-shaped course and was coming south down the Konk Valley.
@@ -4183,11 +4164,11 @@ After that, the *Gaucho* began reporting directly, and her topside identificatio
 “… doused our lights; we’re down in the valley, altitude about a thousand feet. We’re trying to get a glimpse of her against the sky,” a voice came in. “We’re cutting in our forward TV-pickup.” The voice repeated, several times, the wavelength, and somebody got an auxiliary screen tuned in. There was nothing visible on it but the darkness of the valley, the star-jeweled sky, and the loom of the East Konk Mountains. “We still can’t see her, but we ought to, any moment; radar shows her well above the mountains. Ah, there she is; she just obscured Beta Hydrae V; she’s moving toward that big constellation to the east of it, the one they call Finnegan’s Goat. Now she’ll be right in the center of the screen; we’re going straight for her. We’re going to try to slow her down till the *Aldebaran* can get here.﻿ ﻿…”
 
 ===Chinese===
-时间绕着墙上的钟面缓慢爬行，乌勒尔每分钟六十五秒的长分，拖得像一个个钟头。标示敌船及其追猎者的光点也在爬行；从『天谍』号一百五十英里的高度看下去，就连『高乔』号六百英里的时速也几乎看不出来。他们喝咖啡喝到反胃，抽烟抽到喉咙口发干，盯屏幕盯到觉得这辈子做梦都会梦见这些屏幕。这时，『高乔』号报告与基加克船雷达接触——敌船已开始作发卡形转弯，正沿孔克河谷向南而来。
+时间绕着墙上的钟面缓慢爬行，乌勒尔每分钟六十五秒的长分，拖得像一个个钟头。标示敌船及其追猎者的光点也在爬行；从「天谍」号一百五十英里的高度看下去，就连「高乔」号六百英里的时速也几乎看不出来。他们喝咖啡喝到反胃，抽烟抽到喉咙口发干，盯屏幕盯到觉得这辈子做梦都会梦见这些屏幕。这时，「高乔」号报告与基加克船雷达接触——敌船已开始作发卡形转弯，正沿孔克河谷向南而来。
 
-此后，『高乔』号开始直接通话报告，它的顶空识别灯熄灭了。
+此后，「高乔」号开始直接通话报告，它的顶空识别灯熄灭了。
 
-「……灯已熄灭；我们在河谷低空，高度约一千英尺。我们正试着借天光瞥见它。」一个声音传进来。「我们正接通前视电视摄像机。」那声音把波长重复了几遍，有人把一块辅助屏幕调谐到位。屏幕上什么都看不见，只有河谷的黑暗、缀满星斗的夜空，和东孔克山脉的巍巍黑影。「我们还是看不见它，但随时都应该能看见；雷达显示它已高过山脊。啊，在那儿；它刚遮住水蛇座β-V（Beta Hydrae V），正朝它东边那片大星座移动——就是他们叫作『芬尼根的山羊』（Finnegan's Goat）的那个。现在它该正好处在屏幕中央；我们径直朝它去了。我们要设法拖住它，等『毕宿五』号赶到。……」
+“……灯已熄灭；我们在河谷低空，高度约一千英尺。我们正试着借天光瞥见它。”一个声音传进来。“我们正接通前视电视摄像机。”那声音把波长重复了几遍，有人把一块辅助屏幕调谐到位。屏幕上什么都看不见，只有河谷的黑暗、缀满星斗的夜空，和东孔克山脉的巍巍黑影。“我们还是看不见它，但随时都应该能看见；雷达显示它已高过山脊。啊，在那儿；它刚遮住水蛇座β-V（Beta Hydrae V），正朝它东边那片大星座移动——就是他们叫作‘芬尼根的山羊’（Finnegan's Goat）的那个。现在它该正好处在屏幕中央；我们径直朝它去了。我们要设法拖住它，等「毕宿五」号赶到。……”
 
 ===Original===
 The enemy ship was vaguely visible, now, becoming clearer in the starlight. She was a Boer-class freighter, all right. Probably the *Jan Smuts*; the *Oom Paul Kruger* had last been reported at Bwork, and there was little chance that she had slipped into Keegark since the uprising had started. For all anybody knew, she could have been destroyed in the fighting before the Bwork Residency fell.
@@ -4197,11 +4178,11 @@ The enemy ship was vaguely visible, now, becoming clearer in the starlight. She 
 “We’re going to give her a rocket-salvo,” the voice said. “Watch this, now!”
 
 ===Chinese===
-敌船现在隐约可见了，在星光下渐渐清晰。确实是艘布尔级货船。多半是『扬·斯穆茨』号；『奥姆·保罗·克鲁格』号最后据报在布沃克，起义爆发以来它溜进基加克的可能性微乎其微。天晓得，它也许早在布沃克总督府陷落之前的战斗里就被打毁了。
+敌船现在隐约可见了，在星光下渐渐清晰。确实是艘布尔级货船。多半是「扬·斯穆茨」号；「奥姆·保罗·克鲁格」号最后据报在布沃克，起义爆发以来它溜进基加克的可能性微乎其微。天晓得，它也许早在布沃克驻扎官府陷落之前的战斗里就被打毁了。
 
-「好了，我们咬住它了；我们准备开火。」『高乔』号上的声音宣布。「它有两门 90 毫米炮，我们只有一门；我们先设法敲掉它们。」直视屏被炮口闪光映得一亮，后坐震得舰身猛晃，画面随之剧烈抖动，随即又稳定下来——敌船居于画面中央，随着『高乔』号猛扑过去而越来越大。那门炮一发射击再射击，阵阵黄光瞬时刷满屏幕，后坐震动炮艇，画面也随之扰动。敌船开始还击，炮弹全都偏得老远。显然，土佬炮组不会同步校准雷达瞄准具，也不懂近炸引信的正确装定。『高乔』号的探照灯亮起，把猎物罩在光柱里。正是『扬·斯穆茨』号；船名和船首那尊老军人哲学家的半身雕像清晰可见。它的前炮已被打哑，正在试图转向，好让尾炮获得射界。
+“好了，我们咬住它了；我们准备开火。”「高乔」号上的声音宣布。“它有两门 90 毫米炮，我们只有一门；我们先设法敲掉它们。”直视屏被炮口闪光映得一亮，后坐震得舰身猛晃，画面随之剧烈抖动，随即又稳定下来——敌船居于画面中央，随着「高乔」号猛扑过去而越来越大。那门炮一发射击再射击，阵阵黄光瞬时刷满屏幕，后坐震动炮艇，画面也随之扰动。敌船开始还击，炮弹全都偏得老远。显然，土佬炮组不会同步校准雷达瞄准具，也不懂近炸引信的正确装定。「高乔」号的探照灯亮起，把猎物罩在光柱里。正是「扬·斯穆茨」号；船名和船首那尊老军人哲学家的半身雕像清晰可见。它的前炮已被打哑，正在试图转向，好让尾炮获得射界。
 
-「我们要给它来一顿火箭齐射。」那声音说，「都瞧好了！」
+“我们要给它来一顿火箭齐射。”那声音说，“都瞧好了！”
 
 ===Original===
 The rockets leaped forward, from the topside racks, four and four and four and four, at half-second intervals. The first four hit the *Smuts* amidships and low, exploding with a flare that grew before it could die away as the second four landed. Nobody ever saw the third and fourth four land. The *Jan Smuts* vanished in a blaze of light that blinded everybody in the room; when they could see again, after some thirty seconds, the screen was dark.
@@ -4211,11 +4192,11 @@ In the direct-vision screen from the *Sky-Spy*, the whole countryside of the Kon
 “Well, the geeks did have an A-bomb,” Themistocles M’zangwe said, at length. “I’d been trying to kid myself that we were just preparing against a million-to-one chance. I wonder how many more they have.”
 
 ===Chinese===
-火箭从顶部发射架上跃出，四枚、四枚、再四枚、又四枚，间隔半秒。头四枚打在『斯穆茨』号中段偏下处，爆炸的火光尚未及熄灭，第二组四枚又已落下，光焰愈燃愈旺。第三组、第四组落下的情形，谁也没有看见。『扬·斯穆茨』号在一团烈焰中消失了，强光晃得满屋人人目眩；约莫三十秒后他们重见光明时，屏幕已是一片漆黑。
+火箭从顶部发射架上跃出，四枚、四枚、再四枚、又四枚，间隔半秒。头四枚打在「斯穆茨」号中段偏下处，爆炸的火光尚未及熄灭，第二组四枚又已落下，光焰愈燃愈旺。第三组、第四组落下的情形，谁也没有看见。「扬·斯穆茨」号在一团烈焰中消失了，强光晃得满屋人人目眩；约莫三十秒后他们重见光明时，屏幕已是一片漆黑。
 
-在『天谍』号传回的直视屏幕上，孔克鲁克以北五百英里的孔克河谷全境都被照亮了。热探测和辐射探测器都疯了似的。而在雷达屏上变幻的混乱图像里，『扬·斯穆茨』号和『高乔』号双双没了踪影。
+在「天谍」号传回的直视屏幕上，孔克鲁克以北五百英里的孔克河谷全境都被照亮了。热探测和辐射探测器都疯了似的。而在雷达屏上变幻的混乱图像里，「扬·斯穆茨」号和「高乔」号双双没了踪影。
 
-「唉，土佬们到底还是有一颗原子弹。」地米斯托克利·姆赞圭终于开口，「我一直哄自己说，我们不过是在防备那百万分之一的万一。真不知道他们还有几颗。」
+“唉，土佬们到底还是有一颗原子弹。”地米斯托克利·姆赞圭终于开口，“我一直哄自己说，我们不过是在防备那百万分之一的万一。真不知道他们还有几颗。”
 
 ===Original===
 “Paula, find out who was in command of the *Gaucho*; he’d be a junior-grade lieutenant. Fix up orders promoting him to navy captain, as of now. It’s probably the only thing we can do for him, anymore. And promotions of the same order for everybody else aboard that cutter. Authority Carlos von Schlichten, acting Governor-General.” He picked up a phone. “Get me Commander Prinsloo, on *Aldebaran*.﻿ ﻿…”
@@ -4225,9 +4206,9 @@ He ordered Prinsloo to launch airboats and make a search; cautioned him to be ca
 Somebody suggested that a drink would be in order. They had just watched the all-but-certain death of three Terran officers, fifteen Terran airmen, and ten Kragans, but they had all been living in too close companionship with death in the past three days﻿—or was it three centuries﻿—to be too deeply affected. And they had also watched, at least for a day or so, the removal of the threat that had hung over their heads. And they had seen proof that they had a defense against King Orgzild’s bombs.
 
 ===Chinese===
-「保拉，查一查『高乔』号的指挥官是谁；该是个海军中尉。马上起草晋升令，晋升他为海军上校，即日生效。这大概是我们唯一还能为他做的事了。艇上其余所有人，一律同等晋升。签令人：代理总督卡洛斯·冯·施利希滕。」他拿起电话。「给我接『毕宿五』号上的普林斯鲁中校。……」
+“保拉，查一查「高乔」号的指挥官是谁；该是个海军中尉。马上起草晋升令，晋升他为海军上校，即日生效。这大概是我们唯一还能为他做的事了。艇上其余所有人，一律同等晋升。签令人：代理总督卡洛斯·冯·施利希滕。”他拿起电话。“给我接「毕宿五」号上的普林斯鲁中校。……”
 
-他命令普林斯鲁放出飞艇进行搜索；告诫他当心辐射，但若『高乔』号艇员中还有生者待援，切不可存侥幸之心。搜索进行期间，『天谍』号又报告东方地平线上出现一艘船，来自布沃克方向。那该是『奥姆·保罗·克鲁格』号了。哈格里夫斯已获悉第二艘货船的到来。在『毕宿五』号从孔克河谷返回之前，他不愿让『南河三』号离开阵位。在这一点上，冯·施利希滕深表同意。
+他命令普林斯鲁放出飞艇进行搜索；告诫他当心辐射，但若「高乔」号艇员中还有生者待援，切不可存侥幸之心。搜索进行期间，「天谍」号又报告东方地平线上出现一艘船，来自布沃克方向。那该是「奥姆·保罗·克鲁格」号了。哈格里夫斯已获悉第二艘货船的到来。在「毕宿五」号从孔克河谷返回之前，他不愿让「南河三」号离开阵位。在这一点上，冯·施利希滕深表同意。
 
 有人提议，这时候该喝上一杯。他们刚刚目睹了三名地球军官、十五名地球航空兵和十名克拉冈人几乎必死的结局；可过去这三天——抑或是三个世纪？——他们与死亡厮守得太紧，已不至于为此过分伤感。而且他们也刚刚眼见，至少在一天左右的时间里，悬在他们头顶的威胁烟消云散。而且他们也看到了实证：对付奥格齐尔德王的炸弹，他们手里已有反制之物。
 
@@ -4241,9 +4222,9 @@ They were still mixing cocktails when Pickering phoned in.
 ===Chinese===
 鸡尾酒还没调好，皮克林的电话就进来了。
 
-「将军，『希尔德加德』行动有好消息。到明天 15:00，我们至少该有一颗可以投掷的炸弹，下一个午夜再有四五颗。」他说，「弹壳不用浇铸了。尺寸已经定下来，我们发现航天港有一大批空的大液氧瓶——该说是液氧罐——装下全部家什绰绰有余：核裂变材料、炸药、反射层、起爆器，一应俱全。」
+“将军，‘希尔德加德’行动有好消息。到明天 15:00，我们至少该有一颗可以投掷的炸弹，下一个午夜再有四五颗。”他说，“弹壳不用浇铸了。尺寸已经定下来，我们发现航天港有一大批空的大液氧瓶——该说是液氧罐——装下全部家什绰绰有余：核裂变材料、炸药、反射层、起爆器，一应俱全。”
 
-「好，放手去干。多造几颗；从现在到星期天 24:00，能造多少造多少。」他想了想。「我提过的练习弹就别费工夫了。我们用实弹试投。还有，浇铸弹壳的设计图也别扔。往后说不定用得上。」
+“好，放手去干。多造几颗；从现在到星期天 24:00，能造多少造多少。”他想了想。“我提过的练习弹就别费工夫了。我们用实弹试投。还有，浇铸弹壳的设计图也别扔。往后说不定用得上。”
 
 ## XV A Place in My Heart for Hildegarde / 第十五章 我心中永远给希尔德加德留着一个位置
 
@@ -4257,13 +4238,13 @@ The company fleet hung off Keegark, at fifteen thousand feet, in a belt of calm 
 “Argentino,” von Schlichten corrected. “And don't try to sell me that Irreplaceable Man line, either. Them M'zangwe can replace me, Hid O'Leary can replace him, Barney Mordkovitz can replace him, and so on down to where you make a second lieutenant out of some sergeant. We've been all over this last evening. Admitted we can't take time for a long string of test-shots, and admitted we have to use an untested weapon; I'm not sending men out under those circumstances and staying here on this ship and watch them blow themselves up. If that bomb's our only hope, it's got to be dropped right, and I'm not going to take a chance on having it dropped by a crew who think they've been sent out on a suicide mission. What happened to the *Gaucho* when she blew the *Smuts* up is too fresh in everybody's mind. But if I, who ordered the mission, accompany it, they'll know I have some confidence that they'll come back alive.”
 
 ===Chinese===
-公司舰队悬停在基加克（Keegark）外海上空一万五千英尺处，占据着一层平静气流带，恰在从回暖的南极与转凉的北极荒漠涌来、来回拉锯的气流之下。「南河三」号（Procyon）便在其中，冯·施利希滕（von Schlichten）立在舰桥上，望着其他舰船和飞艇（airboat）的调动，望着遥远的地平线。「毕宿五」号（Aldebaran）在西面十英里外，金属蒙皮在夕照的红光里闪闪烁烁。「北极星」号（Northern Star）刚从斯基尔克（Skilk）南来，在「毕宿五」号以北，是一点更小、更遥远的反光。「北极光」号（Northern Lights）在东面；在它与「南河三」号之间还有第五艘船——他转动手臂上架着的双筒望远镜，才勉强辨认出它船首那尊半身船首像：一个戴古式大礼帽、下巴蓄着一圈胡须的男人。那是「奥姆·保罗·克鲁格」号（Oom Paul Kruger），前一天被「南河三」号追过基加克东北的群山之后俘获。再往南，远离诸舰之处，还有一小点蓝灰色，衬着天色几乎看不见，旁边一星更小的反光——那是一艘垃圾驳船，被人不无刻薄却也颇为贴切地重新命名为「希尔德加德·埃尔南德斯」号（Hildegarde Hernandez），已改装成运弹船；旁边是炮艇「埃尔莫兰」号（Elmoran）。透过望远镜，他看得见一个粗大的圆筒正从驳船上吊运下来，装上「埃尔莫兰」号船尾那具临时赶制的炸弹弹射器。不多时，炮艇脱离这艘补给船，向舰队驶来。
+公司舰队悬停在基加克外海上空一万五千英尺处，占据着一层平静气流带，恰在从回暖的南极与转凉的北极荒漠涌来、来回拉锯的气流之下。「南河三」号便在其中，冯·施利希滕立在舰桥上，望着其他舰船和飞艇的调动，望着遥远的地平线。「毕宿五」号在西面十英里外，金属蒙皮在夕照的红光里闪闪烁烁。「北极星」号刚从斯基尔克南来，在「毕宿五」号以北，是一点更小、更遥远的反光。「北极光」号在东面；在它与「南河三」号之间还有第五艘船——他转动手臂上架着的双筒望远镜，才勉强辨认出它船首那尊半身船首像：一个戴古式大礼帽、下巴蓄着一圈胡须的男人。那是「奥姆·保罗·克鲁格」号，前一天被「南河三」号追过基加克东北的群山之后俘获。再往南，远离诸舰之处，还有一小点蓝灰色，衬着天色几乎看不见，旁边一星更小的反光——那是一艘垃圾驳船，被人不无刻薄却也颇为贴切地重新命名为「希尔德加德·埃尔南德斯」号，已改装成运弹船；旁边是炮艇「埃尔莫兰」号。透过望远镜，他看得见一个粗大的圆筒正从驳船上吊运下来，装上「埃尔莫兰」号船尾那具临时赶制的炸弹弹射器。不多时，炮艇脱离这艘补给船，向舰队驶来。
 
-“将军，我必须抗议您这么做，”空军准将哈格里夫斯（Air-Commodore Hargreaves）说。“这简直毫无道理。那颗炸弹用不着您亲自登艇监督投放，长官，您这是在无谓地拿自己冒险。那台要命的机器没经过任何测试什么的；说不定您要投它的时候，它就在弹射器上先炸了。而眼下，我们实在损失不起您。”
+“将军，我必须抗议您这么做，”空军准将哈格里夫斯说。“这简直毫无道理。那颗炸弹用不着您亲自登艇监督投放，长官，您这是在无谓地拿自己冒险。那台要命的机器没经过任何测试什么的；说不定您要投它的时候，它就在弹射器上先炸了。而眼下，我们实在损失不起您。”
 
-“可不是嘛，您要是飞到那儿去，让那玩意儿把自己炸上了天，我们可怎么办？”布尔曼（Buhrmann）帮腔道。“我的天，我还以为堂吉诃德是西班牙人，不是德国人呢！”
+“可不是嘛，您要是飞到那儿去，让那玩意儿把自己炸上了天，我们可怎么办？”布尔曼帮腔道。“我的天，我还以为堂吉诃德是西班牙人，不是德国人呢！”
 
-“是阿根廷人（Argentino），”冯·施利希滕纠正道。“还有，也别拿『不可替代之人』那套说辞来劝我。地米·姆赞圭（Them M'zangwe）可以顶替我，希德·奥利里（Hid O'Leary）可以顶替他，巴尼·莫德科维茨（Barney Mordkovitz）可以顶替他，如此层层顺延，直到从哪个军士里提拔出一个少尉来。这些话我们昨晚都说尽了。就算我们抽不出时间搞一连串试射，就算我们只能动用一件未经测试的武器，我也不能在这种情形下把手下人派出去，自己却待在这艘舰上，眼看他们把自己炸上天。那颗炸弹既然是我们唯一的指望，就必须投得准，我可不打算赌运气，把它交给一支自以为奉命去送死的机组。当初「高乔」号（Gaucho）炸掉「扬·斯穆茨」号时出了什么事，人人都还记忆犹新。可要是下令执行这次任务的我亲自随行，他们就知道，我有几分把握他们能活着回来。”
+“是阿根廷人，”冯·施利希滕纠正道。“还有，也别拿‘不可替代之人’那套说辞来劝我。地米·姆赞圭可以顶替我，希德·奥利里可以顶替他，巴尼·莫德科维茨可以顶替他，如此层层顺延，直到从哪个军士里提拔出一个少尉来。这些话我们昨晚都说尽了。就算我们抽不出时间搞一连串试射，就算我们只能动用一件未经测试的武器，我也不能在这种情形下把手下人派出去，自己却待在这艘舰上，眼看他们把自己炸上天。那颗炸弹既然是我们唯一的指望，就必须投得准，我可不打算赌运气，把它交给一支自以为奉命去送死的机组。当初「高乔」号炸掉「扬·斯穆茨」号时出了什么事，人人都还记忆犹新。可要是下令执行这次任务的我亲自随行，他们就知道，我有几分把握他们能活着回来。”
 
 ===Original===
 “Well I'm coming along, too, general,” Kent Pickering spoke up. “I made the damned thing, and I ought to be along when it's dropped, on the principle that a restaurant-proprietor ought to be seen eating his own food once in a while.”
@@ -4277,15 +4258,15 @@ The company fleet hung off Keegark, at fifteen thousand feet, in a belt of calm 
 “And we have to hit them now,” von Schlichten said. “They still have a couple of bombs left. We haven't been able to locate them with detectors, but those geeks Kankad's men caught on that commando-raid, last night, say that there were at least three of them made. We can't take a chance that some fanatic may load one into an aircar and make a kamikaze-raid on Gongonk Island.”
 
 ===Chinese===
-“我也一起去，将军，”肯特·皮克林（Kent Pickering）开口道。“那玩意儿是我造的，投放的时候我就该在场——按的是这么个原则：饭店老板也该偶尔让人看见吃自家的饭菜。”
+“我也一起去，将军，”肯特·皮克林开口道。“那玩意儿是我造的，投放的时候我就该在场——按的是这么个原则：饭店老板也该偶尔让人看见吃自家的饭菜。”
 
-“我还是不明白，我们为什么事先连一次试射都做不到，”银行卡特尔（Banking Cartel）方面的汉斯·迈耶斯坦（Hans Meyerstein）反对道。
+“我还是不明白，我们为什么事先连一次试射都做不到，”银行卡特尔方面的汉斯·迈耶斯坦反对道。
 
-“好吧，我来告诉你为什么，”保拉·昆顿（Paula Quinton）开了口。“很有一种可能：这些土佬（geeks）根本不知道我们也有自己的炸弹。他们也许以为那不过是尼福尔海姆（Niflheim）方面为采矿目的发明的东西，我们并没有意识到它的军事用途。「扬·斯穆茨」号的损失，十之八九已让他们一时丧胆。就我个人而言，我相信船爆炸时，奥格齐尔德王（King Orgzild）和戈克林克亲王（Prince Gorkrink）都在船上。当然，这一点我们永远无法确知。那条船连同船上的一切、一切人都化成了气体，那些微粒此刻还在我们的盖革计数器上留读数呢。不过，关于这些土佬，我别的都不敢说，这一点却敢断定：他们两个之中至少有一个随船同殒。”
+“好吧，我来告诉你为什么，”保拉·昆顿开了口。“很有一种可能：这些土佬根本不知道我们也有自己的炸弹。他们也许以为那不过是尼福尔海姆方面为采矿目的发明的东西，我们并没有意识到它的军事用途。「扬·斯穆茨」号的损失，十之八九已让他们一时丧胆。就我个人而言，我相信船爆炸时，奥格齐尔德王和戈克林克亲王都在船上。当然，这一点我们永远无法确知。那条船连同船上的一切、一切人都化成了气体，那些微粒此刻还在我们的盖革计数器上留读数呢。不过，关于这些土佬，我别的都不敢说，这一点却敢断定：他们两个之中至少有一个随船同殒。”
 
-“保拉说的在理，”坎卡德王（King Kankad）用大家都听得懂的塔卡德海（Takkad Sea）土语叽里呱啦地说。“这就像冯非说不可、要上我们的炮艇去给艇员鼓劲，一个道理。他们地球人素来坚持，他们的国王和将军非上阵打仗不可，尤其是有大事要办的时候。他们以为不这样，神明就要发怒。”
+“保拉说的在理，”坎卡德王用大家都听得懂的塔卡德海土语叽里呱啦地说。“这就像冯说他非上我们的炮艇去给艇员鼓劲不可，一个道理。他们素来坚持，他们的国王和将军非上阵打仗不可，尤其是有大事要办的时候。他们以为不这样，神明就要发怒。”
 
-“而且我们必须现在就动手，”冯·施利希滕说。“他们手里还剩两颗炸弹。我们用探测器一直没能定位，可昨晚坎卡德的人搞突击侦察抓来的那些土佬招供说，那种炸弹至少造了三颗。万一哪个狂热分子把一颗装上飞车，对贡贡克岛（Gongonk Island）来一次神风式的自杀袭击，这个险我们冒不起。”
+“而且我们必须现在就动手，”冯·施利希滕说。“他们手里还剩两颗炸弹。我们用探测器一直没能定位，可昨晚坎卡德的人搞突击侦察抓来的那些土佬招供说，那种炸弹至少造了三颗。万一哪个狂热分子把一颗装上飞车，对贡贡克岛来一次神风式的自杀袭击，这个险我们冒不起。”
 
 ===Original===
 The *Elmoran* ran alongside, with her Maasai-warrior figurehead and the black cylinder on her catapult aft. Somebody had painted, on the bomb: **Dire Dawn** by Hildegarde Hernandez. Compliments of the author to H.M. King Orgzild of Keegark. A canvas-entubed gangway was run out to connect the ship with the cutter. Von Schlichten and Kent Pickering went down the ladder from the bridge, the others accompanying them. As he stepped into the gangway, Paula Quinton fell in behind him.
@@ -4297,7 +4278,7 @@ The *Elmoran* ran alongside, with her Maasai-warrior figurehead and the black cy
 “You definitely are not going along. Personally, I don't believe there's any danger, but I'm not having you run any unnecessary risks. …”
 
 ===Chinese===
-「埃尔莫兰」号靠了上来，船首立着马赛（Maasai）武士的雕饰，船尾弹射器上架着那个黑色圆筒。有人在炸弹上漆了字：**《凶险的黎明》**（**Dire Dawn**），希尔德加德·埃尔南德斯著。作者敬赠基加克国王奥格齐尔德陛下。一条帆布筒舷梯搭了出来，把军舰和炮艇连在一起。冯·施利希滕和肯特·皮克林从舰桥的舷梯下来，其余人陪着。他刚跨进舷梯，保拉·昆顿便跟在了他后面。
+「埃尔莫兰」号靠了上来，船首立着马赛武士的雕饰，船尾弹射器上架着那个黑色圆筒。有人在炸弹上漆了字：**《凶险的黎明》**（**Dire Dawn**），希尔德加德·埃尔南德斯著。作者敬赠基加克国王奥格齐尔德陛下。一条帆布筒舷梯搭了出来，把军舰和炮艇连在一起。冯·施利希滕和肯特·皮克林从舰桥的舷梯下来，其余人陪着。他刚跨进舷梯，保拉·昆顿便跟在了他后面。
 
 “你这是要上哪儿去？”他质问道。
 
@@ -4331,7 +4312,7 @@ Aboard the *Elmoran*, they gave the bomb a last-minute inspection and checked th
 ===Chinese===
 登上「埃尔莫兰」号后，他们对炸弹做了临投前的最后检查，校验了弹射器和轰炸瞄准具，然后上了舰桥。
 
-“轰炸任务准备停当了吗，长官？”艇长、海军中尉莫里森（Lieutenant (j.g.) Morrison）问道。
+“轰炸任务准备停当了吗，长官？”艇长、海军中尉莫里森问道。
 
 “你们就绪我就绪，中尉。只管继续；我们不过是搭船的。”
 
@@ -4361,13 +4342,13 @@ The *Elmoran* pointed her bow, and the long blade of the figurehead warrior's sp
 “Those prisoners Kankad's commandos dragged in only knew that they were in the city somewhere,” von Schlichten considered. “How about midway between the Palace and the Residency for our ground-zero, lieutenant? That looks like the center of the city.”
 
 ===Chinese===
-「埃尔莫兰」号将船头——连同船首像武士手中长矛的那道长刃——指向基加克。城市从地面雾霭中生长出来：先是干涸的霍尔克河（Hoork River）三角洲上一团五颜六色的模糊，继而成为河流、海湾与内陆侧群山之间一块泼满色彩的三角形，随后显出了形状，街道纵横如格线，建筑物细密如颗粒。临近时，曾多次从空中接近此城的冯·施利希滕辨认得出各处地标——奥格齐尔德王的硝化甘油厂旧址，如今成了一个弹坑，四周环绕着半径四分之一英里的废墟；总督府（Residency），自罗多尔福·麦金农（Rodolfo MacKinnon）把它连自己一同炸上天之后，也成了又一个弹坑；公司船坞里被打烂的「克里斯蒂安·德韦特」号（Christiaan De Wett）；奥格齐尔德王的王宫，带着火燎的污痕，一角被「毕宿五」号的炸弹炸出一个窟窿。……随后他们飞过城市，来到旷野上空。
+「埃尔莫兰」号将船头——连同船首像武士手中长矛的那道长刃——指向基加克。城市从地面雾霭中生长出来：先是干涸的霍尔克河三角洲上一团五颜六色的模糊，继而成为河流、海湾与内陆侧群山之间一块泼满色彩的三角形，随后显出了形状，街道纵横如格线，建筑物细密如颗粒。临近时，曾多次从空中接近此城的冯·施利希滕辨认得出各处地标——奥格齐尔德王的硝化甘油厂旧址，如今成了一个弹坑，四周环绕着半径四分之一英里的废墟；驻扎官府，自罗道夫·麦金农把它连自己一同炸上天之后，也成了又一个弹坑；公司船坞里被打烂的「克里斯蒂安·德韦特」号；奥格齐尔德王的王宫，带着火燎的污痕，一角被「毕宿五」号的炸弹炸出一个窟窿。……随后他们飞过城市，来到旷野上空。
 
 “真希望我们能知道其余那几颗炸弹藏在哪儿，长官，”莫里森中尉说。“我们挂着辐射探测器飞侦察的时候，似乎没有收获任何要紧的迹象。”
 
 “是啊，探测到的东西差不多就只有主发电厂，那里的辐射泄漏也属正常，”皮克林表示同意。“炸弹本身是探测不出来的，除非它有点像飞艇的核转换发动机那样的外泄。他们多半把炸弹藏在地下什么地方，屏蔽得严严实实。”
 
-“坎卡德的突击队拖回来的那些俘虏，只晓得炸弹就在城里什么地方，”冯·施利希滕斟酌道。“咱们的爆心投影点定在王宫和总督府的正中间怎么样，中尉？那地方看着像全城的正中心。”
+“坎卡德的突击队拖回来的那些俘虏，只晓得炸弹就在城里什么地方，”冯·施利希滕斟酌道。“咱们的爆心投影点定在王宫和驻扎官府的正中间怎么样，中尉？那地方看着像全城的正中心。”
 
 ===Original===
 The cutter turned and started back, having risen another ten thousand feet. Morrison passed the word to the bombardier. The city, with the sea beyond it now, came rushing at them, and von Schlichten, standing at the front of the bridge, discovered that he had his arm around Paula's waist and was holding her a little more closely than was military. He made no attempt to release her, however.
@@ -4383,7 +4364,7 @@ He kept on lecturing her about gamma-rays and ultraviolet rays and X-rays and co
 ===Chinese===
 炮艇又爬升了一万英尺，转身折返。莫里森把话传给投弹手。城市连同它身后的海洋迎面扑来；站在舰桥前端的冯·施利希滕发觉，自己的手臂已搂住保拉的腰，搂得比军纪容许的略紧了些。不过他丝毫没有松开的意思。
 
-“真的没什么可担心的，”他一个劲儿地向她保证。“皮克林的小伙子们照最优良的工程原理造出了这东西，从那件『特大号廉价惊险小说』（big-economy-size shilling-shocker）里弄出来的东西，数学上也全部核对无误。……”
+“真的没什么可担心的，”他一个劲儿地向她保证。“皮克林的小伙子们照最优良的工程原理造出了这东西，从那件‘特大号廉价惊险小说’（big-economy-size shilling-shocker）里弄出来的东西，数学上也全部核对无误。……”
 
 舰桥上的红灯一闪，舰内通话器大喝一声：“炸弹投出！”他把保拉按倒在舰桥甲板上，伏在她身边。
 
@@ -4437,9 +4418,9 @@ For one thing, he thought grimly, the next geek who picks up the idea of soaking
 ===Chinese===
 他们在舰桥后部找到肯特·皮克林，和他一道朝船尾望去。连见识过氢弹和贝特循环炸弹（Bethe-cycle bomb）的冯·施利希滕，也为之动容。基加克已彻底湮没在一团向外翻滚的烟尘之下；烟尘在那根高耸烟柱的底部铺展开来，宽达五英里。
 
-那座城里曾住着十五万人，纵然他们的脸是蜥蜴的脸，长着四条手臂，皮肤上嵌满石英斑点。其中眼下还有几分之一活着，他猜不出。他不得不提醒自己：正是这些人，把埃里克·布朗特（Eric Blount）和亨德里克·勒莫因（Hendrik Lemoyne）活活烧死；汇成那根沸腾烟柱的三颗炸弹中，有两颗正是基加克人（Keegarkans）在基加克造的；而只要改动几个偶然因素，他此刻所见的，本来就该是孔克鲁克（Konkrook）的下场。也许每一个地球人（Terran），对核能转用于战伐之事，都怀着一种近乎迷信的恐惧；想想他们在自己那个世界上干下的种种，这不足为怪。
+那座城里曾住着十五万人，纵然他们的脸是蜥蜴的脸，长着四条手臂，皮肤上嵌满石英斑点。其中眼下还有几分之一活着，他猜不出。他不得不提醒自己：正是这些人，把埃里克·布朗特和亨德里克·勒莫因活活烧死；汇成那根沸腾烟柱的三颗炸弹中，有两颗正是基加克人在基加克造的；而只要改动几个偶然因素，他此刻所见的，本来就该是孔克鲁克的下场。也许每一个地球人，对核能转用于战伐之事，都怀着一种近乎迷信的恐惧；想想他们在自己那个世界上干下的种种，这不足为怪。
 
-首先，他冷峻地想道：下一个起了念头、要把地球人浸进热凝燃料（thermoconcentrate）里点火的土佬，准会像抓了烫手山芋一样，赶紧把这念头丢开。而下一个企图纠集反地球人阴谋的土佬君王，或是下一个狂热鼓吹*znidd suddabit*的疯癫商队车夫，都会被当场私刑处死。但是，这必须是乌勒尔（Uller）用掉的最后一颗核弹。……
+首先，他冷峻地想道：下一个起了念头、要把地球人浸进热凝燃料（thermoconcentrate）里点火的土佬，准会像抓了烫手山芋一样，赶紧把这念头丢开。而下一个企图纠集反地球人阴谋的土佬君王，或是下一个狂热鼓吹 znidd suddabit 的疯癫商队车夫，都会被当场私刑处死。但是，这必须是乌勒尔用掉的最后一颗核弹。……
 
 ===Original===
 Drunkard's morning-after resolution! he told himself contemptuously. The next time, it will come easier, and easier still the time after that. After you drop the first bomb, there is no turning back, any more than there had been after Hiroshima, four-hundred-and-fifty-odd years ago. Why, he had even been considering just where, against the mountains back of Bwork, he would drop a demonstration bomb as a prelude to a surrender demand.
@@ -4449,9 +4430,9 @@ You either went on to the inevitable catastrophe, or you realized, in time, that
 Kankad had a good idea, at that, a most meritorious idea. He was sold on it, already, and he doubted if it would take much salesmanship with Paula, either. Already, she was clinging to his arm with obvious possessiveness. Maybe their grandchildren, and the Kankad of that time, would see Uller a civilized member of the Federation. …
 
 ===Chinese===
-酒鬼宿醉次晨的悔誓罢了！他鄙夷地对自己说。下一回，下手会更容易；再下一回，还要容易。投下第一颗炸弹之后，就没有回头路了——正如四百五十多年前广岛之后，从来没有过回头路。可不是么，他甚至已经在盘算，究竟要在布沃克（Bwork）背后山麓的哪一处，投下一颗示威炸弹，作为勒令投降的前奏。
+酒鬼宿醉次晨的悔誓罢了！他鄙夷地对自己说。下一回，下手会更容易；再下一回，还要容易。投下第一颗炸弹之后，就没有回头路了——正如四百五十多年前广岛之后，从来没有过回头路。可不是么，他甚至已经在盘算，究竟要在布沃克背后山麓的哪一处，投下一颗示威炸弹，作为勒令投降的前奏。
 
-你要么一路走向那不可避免的浩劫，要么及时醒悟：核武装与民族主义，无法在同一颗行星上并存；而革除一种思维习惯，总比抹掉一门知识容易。乌勒尔还没有资格加入地球联邦（Terran Federation）；那么它的子民就必须躬身服从地球治世（Terran Pax）。克拉冈人（Kragans）会出力相助——如今是以总督、行政官的身份，而非雇佣兵。还得设置有人驻守的轨道站；各地的总督府都必须迁出城外，躲开可能的爆轰区。至于席德·哈灵顿（Sid Harrington）那个鼓励土著拥有自己的反重力飞船的主意，则必须束之高阁，还要搁很久很久。也许，要等上一个世纪上下。……
+你要么一路走向那不可避免的浩劫，要么及时醒悟：核武装与民族主义，无法在同一颗行星上并存；而革除一种思维习惯，总比抹掉一门知识容易。乌勒尔还没有资格加入地球联邦；那么它的子民就必须躬身服从地球治世（Terran Pax）。克拉冈人会出力相助——如今是以总督、行政官的身份，而非雇佣兵。还得设置有人驻守的轨道站；各地的驻扎官府都必须迁出城外，躲开可能的爆轰区。至于席德·哈灵顿那个鼓励土著拥有自己的反重力飞船的主意，则必须束之高阁，还要搁很久很久。也许，要等上一个世纪上下。……
 
 话虽如此，坎卡德倒真出了个好主意，一个极其可嘉的主意。他自己已经全盘信服了，而且他怀疑，要说服保拉，也费不了多少推销的口舌。她已经带着明明白白的占有姿态，紧紧挽着他的手臂了。也许，他们的孙儿孙女，还有那时的坎卡德，将有幸看到乌勒尔成为联邦的一个文明成员。……
 

@@ -56,7 +56,7 @@ Presently he reappeared from around the corner of the office. He came up to the 
 ===Chinese===
 大厅里，三个老头在右侧办公室紧闭的玻璃窗外排成一溜等着。离门最近的老头穿一身棕色的贫民制服，两只眼睛都长了白内障，看样子快要晕过去了。他拄着一根手杖，脑袋不停地一点一点，像个醉昏了头、眼看就要睡着的人。第二个老头穿着一套破旧的礼服，像个因为年迈被辞退的侍者，脸又尖又瘦。最远处的那个老头穿着一身难以名状的破烂杂凑，身子不住地扭动，想隔着衣服挠里面的痒。三个人一声不响地站着。他们身后还有四级水泥台阶，通向一条贯穿整幢建筑的长通道。通道尽头有一条走廊横穿而过，不时有男人成群结队地从走廊上走过。
 
-麦克菲利普正要推门进去，办公室的玻璃窗板吱呀一声拉了起来，一颗男人的脑袋出现在窗口。那人拇指和食指一打响，示意穿破烂的那个老头——离他最近的那个——过去。老头一激灵，用微弱的、孩子似的嗓音叫道：“哎呀老天爷，我倒忘了。”他虚弱地笑着，嘴里念念叨叨，开始在一堆破烂里翻找。窗口那人看着他，气恼地噘起嘴，缩了回去。
+麦克菲利普正要推门进去，办公室的玻璃窗板吱呀一声拉了起来，一颗男人的脑袋出现在窗口。那人拇指和食指一打响，示意穿破烂的那个老头——离他最近的那个——过去。老头一激灵，用微弱的、孩子似的嗓音叫道：「哎呀老天爷，我倒忘了。」他虚弱地笑着，嘴里念念叨叨，开始在一堆破烂里翻找。窗口那人看着他，气恼地噘起嘴，缩了回去。
 
 不多时，他从办公室拐角那边走了出来。他走到老头跟前站定，双手叉腰，两腿大大分开。他那条体面的蓝裤子熨出笔挺的裤线。他只穿着衬衫，袖口的钻石袖扣和领带上的大钻在半明半暗中闪闪发亮。他的头发抹了香发油，紧贴在头皮上，那股香味弥漫了整个门厅。他看着老头，神情里轻蔑掺着恼怒。另外两个老头开始谄媚地窃笑，竭力摆出跟这破衣老头毫无干系的样子。
 
@@ -72,11 +72,11 @@ Then he looked up into the clerk’s face with his mouth open. But the clerk, wi
 ===Chinese===
 破衣老头终于找到一块红手帕，可是他一激动，解不开那道把手帕捆成一个球儿的结。
 
-“喏，”他把手帕递向职员，喊道，“这里头有五便士和四枚半便士。我手指头风湿，僵得解不开。行行好，看在上帝的份上，替我解开成不成？”
+「喏，」他把手帕递向职员，喊道，「这里头有五便士和四枚半便士。我手指头风湿，僵得解不开。行行好，看在上帝的份上，替我解开成不成？」
 
 说罢他张着嘴，抬头望着职员的脸。可职员根本不理会那块手帕，只盯着老头的脸看，仿佛要动手打他。老头开始发抖。
 
-“滚出去！”职员突然雷鸣般吼道。
+「滚出去！」职员突然雷鸣般吼道。
 
 ===Original===
 Then he became motionless again. The old man began to babble and shiver. He turned about and shuffled down the steps to the door, scratching his shoulder-blades against his clothes as he moved. He went down two steps and then paused uncertainly and looked behind him. Then he shuddered, took another step, lost his balance and slipped. He slithered to the door on his buttocks. The other two old men began to laugh and titter. The clerk scowled at them. “What are ye laughing at?” he cried. They stopped immediately. “Hey you,” he continued, pointing his finger at the ragged old man, who had reached the street outside and was standing irresolutely on the kerb looking back over his shoulders. “If I catch you here again, you old fool, I’ll hand you over to the police. Go away now and get into the workhouse where you belong. Huh!”
@@ -88,13 +88,13 @@ The old man wrinkled up his monkey-like face into a grimace of surprise and mise
 “So he should,” whined the other old man, “the dirty, rotten﻿—to be goin’ about like that.”
 
 ===Chinese===
-吼完他又一动不动了。老头开始语无伦次地哆嗦。他转过身，拖着脚步往门口的台阶下挪，一边走一边耸动肩胛在衣服里蹭痒。下了两级台阶，他迟疑地停住，回头看了看。接着他一个哆嗦，又迈一步，身子一歪，滑倒了，屁股着地一路溜到门口。另外两个老头笑了起来，窃窃地笑。职员朝他们皱眉。“笑什么？”他喝道。两人立刻收了笑。“喂，你，”他接着说，手指着那破衣老头——老头已经到了外面的街上，站在路缘石上拿不定主意，回头张望——“老家伙，再让我在这儿撞见你，我就把你交给警察。快滚，滚回你该待的济贫院去。哼！”
+吼完他又一动不动了。老头开始语无伦次地哆嗦。他转过身，拖着脚步往门口的台阶下挪，一边走一边耸动肩胛在衣服里蹭痒。下了两级台阶，他迟疑地停住，回头看了看。接着他一个哆嗦，又迈一步，身子一歪，滑倒了，屁股着地一路溜到门口。另外两个老头笑了起来，窃窃地笑。职员朝他们皱眉。「笑什么？」他喝道。两人立刻收了笑。「喂，你，」他接着说，手指着那破衣老头——老头已经到了外面的街上，站在路缘石上拿不定主意，回头张望——「老家伙，再让我在这儿撞见你，我就把你交给警察。快滚，滚回你该待的济贫院去。哼！」
 
 老头那张猴子似的脸皱成一团，做出又惊又苦的怪相。他惊恐地瞥了一眼麦克菲利普那张枯槁的脸——那张脸正从门左边墙角处窥视着他。然后他咕哝了句什么，碎步小跑着顺巷子去了。职员一转身走回办公室，门厅里那两个老头立刻交头接耳起来。
 
-“老天作证，”一个说，“这种人就该吃枪子儿，是不是？”
+「老天作证，」一个说，「这种人就该吃枪子儿，是不是？」
 
-“是该吃枪子儿，”另一个老头哭腔哭调地说，“脏货，烂了心的——竟这样作践人。”
+「是该吃枪子儿，」另一个老头哭腔哭调地说，「脏货，烂了心的——竟这样作践人。」
 
 ===Original===
 Then they shuffled up to the window for their bed tickets. The clerk swore at them and called them filthy names, but they kept apologizing to him and sniggering.
@@ -154,9 +154,9 @@ McPhillip sat down at the opposite side of the table. He did not speak and he di
 McPhillip’s voice was cracked and weak, but it had a fierce sincerity that gave it immense force, like the force in the chirping of a tiny bird whose nest is being robbed.
 
 ===Chinese===
-麦克菲利普在桌子对面坐下。他没有说话，也没有用任何表示或动作流露相识之意。但他同这人熟得很。他们是心腹之交。这人就是吉波·诺兰（Gypo Nolan），雇农罢工期间麦克菲利普的伙伴——麦克菲利普杀农夫工会书记，正是在那次罢工中。吉波·诺兰早年在都柏林当过警察，后来因为总部怀疑他同革命组织勾结、向他们透露过某些走漏风声的事情而被开除。自那以后，他成了革命组织的积极成员，始终同弗朗西斯·约瑟夫·麦克菲利普一起行动，以致革命圈子里的人都管他们俩叫“魔鬼双胞胎”。
+麦克菲利普在桌子对面坐下。他没有说话，也没有用任何表示或动作流露相识之意。但他同这人熟得很。他们是心腹之交。这人就是吉波·诺兰（Gypo Nolan），雇农罢工期间麦克菲利普的伙伴——麦克菲利普杀农夫工会书记，正是在那次罢工中。吉波·诺兰早年在都柏林当过警察，后来因为总部怀疑他同革命组织勾结、向他们透露过某些走漏风声的事情而被开除。自那以后，他成了革命组织的积极成员，始终同弗朗西斯·约瑟夫·麦克菲利普一起行动，以致革命圈子里的人都管他们俩叫「魔鬼双胞胎」。
 
-“喂，吉波，”麦克菲利普终于开口了，“事情怎么样？”
+「喂，吉波，」麦克菲利普终于开口了，「事情怎么样？」
 
 麦克菲利普的嗓音嘶哑虚弱，却带着一股凶猛的诚恳，赋予它巨大的力量，就像巢穴正被掏劫的小鸟啾鸣里的那股力量。
 
@@ -170,13 +170,13 @@ Gypo stared in silence for several moments, breathing slowly, with open mouth an
 “It don’t matter where I come from,” cried McPhillip in an irritated tone. “I got no time to waste passin’ the compliments o’ the season. I came in here to get wise to all the news. Tell us all ye know. First, tell me… wait a minute. How about them messages? Did ye deliver them? Don’t mind that grub. Man alive, are ye a savage or what? Here I am with the cops after me for me life an’ ye go on eatin’ yer spuds. Lave down that damn knife or I’ll plug ye. Come on, I’m riskin’ me life to come in here and ask ye a question. Get busy an’ tell me all about it.”
 
 ===Chinese===
-“我留给你的那些口信，你都带到了吗？”他喘了口气，隔了片刻又接着说，“打从那天傍晚我见了你、不得不上山去之后，家里我就再没听到一点音信。都出了什么事，吉波？”
+「我留给你的那些口信，你都带到了吗？」他喘了口气，隔了片刻又接着说，「打从那天傍晚我见了你、不得不上山去之后，家里我就再没听到一点音信。都出了什么事，吉波？」
 
 吉波张着嘴、瞪着眼，缓缓地呼吸，沉默地盯着看了好一会儿。他一句话也不说。然后他喉咙里发出一个怪声，像一声压住的惊叹。他用刀慢慢把一个大土豆切成四块，用刀尖挑起一块送进嘴里，慢慢嚼起来。嚼着嚼着他忽然停住，开口说话了。那是一副深沉如雷的嗓音。
 
-“你到底是从哪个鬼地方钻出来的，弗兰基（Frankie）？”他说。
+「你到底是从哪个鬼地方钻出来的，弗兰基（Frankie）？」他说。
 
-“我从哪儿来的不关你的事，”麦克菲利普气冲冲地嚷道，“我没闲工夫跟你寒暄客套。我进来是要把所有消息打听清楚。你知道什么统统倒出来。先告诉我……慢着。那些口信到底怎么样？你送到了没有？别管那些吃的。好家伙，你是野人还是什么东西？我在这里被警察追着逃命，你倒好，还一个劲儿吃你的土豆。放下那把该死的刀，不然我一枪崩了你。快点，我是拿着命进来问你一句话的。麻利点，原原本本都告诉我。”
+「我从哪儿来的不关你的事，」麦克菲利普气冲冲地嚷道，「我没闲工夫跟你寒暄客套。我进来是要把所有消息打听清楚。你知道什么统统倒出来。先告诉我……慢着。那些口信到底怎么样？你送到了没有？别管那些吃的。好家伙，你是野人还是什么东西？我在这里被警察追着逃命，你倒好，还一个劲儿吃你的土豆。放下那把该死的刀，不然我一枪崩了你。快点，我是拿着命进来问你一句话的。麻利点，原原本本都告诉我。」
 
 ===Original===
 Gypo sighed easily and wiped his mouth with the back of his right sleeve. Then he put his knife on the table and swallowed his mouthful.
@@ -190,11 +190,11 @@ McPhillip interrupted with a muttered curse. Then he was seized with a fit of co
 ===Chinese===
 吉波从容地叹了口气，用右袖背面抹了抹嘴。然后把刀放在桌上，咽下了嘴里那口东西。
 
-“你就是个急脾气的货，”他咕哝道，“开了春也没见你长进。你稍安勿躁，我这就告诉你。你的口信我送了，送给你爹你娘，还送给了执行委员会（Executive Committee）。你老头子把我骂了个狗血喷头，赶出家门，还郑重其事地把你咒了个透，跟教堂里行绝罚似的。你娘哭着追出来，往我手里塞了半镑钱让捎给你。我找不着你，自己又饿得慌，就把它花掉了。呃——”
+「你就是个急脾气的货，」他咕哝道，「开了春也没见你长进。你稍安勿躁，我这就告诉你。你的口信我送了，送给你爹你娘，还送给了执行委员会（Executive Committee）。你老头子把我骂了个狗血喷头，赶出家门，还郑重其事地把你咒了个透，跟教堂里行绝罚似的。你娘哭着追出来，往我手里塞了半镑钱让捎给你。我找不着你，自己又饿得慌，就把它花掉了。呃——」
 
 麦克菲利普低声咒骂了一句，打断了他。接着一阵咳嗽袭来。咳完了，吉波接着往下说。
 
-“呃，”吉波继续说，“执行委员会那边出了什么事，你自己清楚。他们派了个人出去告诉你。他们要是在报上登封信，说罢工的事跟他们无关，我倒无所谓。反正那不过是装装门面，谁在乎呢？可我对天起誓，我进去汇报的时候，差一点叫他们给崩了。加拉格尔指挥官（Commandant Gallagher）本来也要派人去干掉你，让好多别的弟兄劝住了，才没下手。反正我跟你一样，也被组织开除了，尽管你自己心里有数，弗兰基，那一枪跟我毫无干系。还有——”
+「呃，」吉波继续说，「执行委员会那边出了什么事，你自己清楚。他们派了个人出去告诉你。他们要是在报上登封信，说罢工的事跟他们无关，我倒无所谓。反正那不过是装装门面，谁在乎呢？可我对天起誓，我进去汇报的时候，差一点叫他们给崩了。加拉格尔指挥官（Commandant Gallagher）本来也要派人去干掉你，让好多别的弟兄劝住了，才没下手。反正我跟你一样，也被组织开除了，尽管你自己心里有数，弗兰基，那一枪跟我毫无干系。还有——」
 
 ===Original===
 “What the﻿—” began McPhillip angrily, rapping the table; but again he began to cough. Gypo went on without taking notice of the coughing.
@@ -206,11 +206,11 @@ McPhillip interrupted with a muttered curse. Then he was seized with a fit of co
 Gypo expanded his thick under lip and stared at McPhillip with distended eyes. His eyes seemed to hold an expression of sadness in their dim recesses, but it was hard to say. The face was so crude and strong that the expression that might be termed sadness in another face was mere wonder in his. For the first time he had noticed the pallor of McPhillip’s face, the hectic flush, the fits of coughing, the jerky movements and the evident terror in the eyes that used to be so fearless.
 
 ===Chinese===
-“搞什么——”麦克菲利普怒气冲冲地敲着桌子开了腔；可他又咳嗽起来。吉波没理会咳嗽，接着往下说。
+「搞什么——」麦克菲利普怒气冲冲地敲着桌子开了腔；可他又咳嗽起来。吉波没理会咳嗽，接着往下说。
 
-“警察把我抓了去，可他们找不着证据，就把我往死里打了一顿，扔了出来。打那以后我就四处流浪，混得连条舔我裤脚的狗都没有，饿了个半死！”
+「警察把我抓了去，可他们找不着证据，就把我往死里打了一顿，扔了出来。打那以后我就四处流浪，混得连条舔我裤脚的狗都没有，饿了个半死！」
 
-“我要知道执行委员会的什么鬼事？”麦克菲利普缓过气来，气哼哼地嘟囔，“什么执行委员会、革命组织，我一概不想听，让他们统统见鬼去。我要听我爹我娘的事。他们怎么样了，吉波？”
+「我要知道执行委员会的什么鬼事？」麦克菲利普缓过气来，气哼哼地嘟囔，「什么执行委员会、革命组织，我一概不想听，让他们统统见鬼去。我要听我爹我娘的事。他们怎么样了，吉波？」
 
 吉波咧开厚厚的下唇，瞪大眼睛盯着麦克菲利普。他的眼睛深处似乎含着一点悲哀的神情，但也难说。这张脸如此粗粝、如此强横，放在别的脸上可以称作悲哀的表情，在他脸上只是一种怔忡。他头一回注意到麦克菲利普脸上的苍白、痨病的热红、一阵阵的咳嗽、抽搐似的动作，还有那双昔日何等无畏的眼睛里掩饰不住的惊恐。
 
@@ -224,11 +224,11 @@ McPhillip started and looked about him hurriedly as if he expected to see death 
 At the same time he himself began to eat again fiercely, like a great strong animal, tackling the solitary meal of its day. The large red hands with just stumps of fingers held the knife and fork so ponderously that those frail instruments seemed to run the danger of being crushed, like some costly thing picked up on the tip of an elephant’s trunk. But McPhillip did not follow the invitation. He looked angrily at the food for several seconds with wrinkled forehead, as if he were trying to remember what it was and what it was for, and then he spoke again.
 
 ===Chinese===
-“弗兰基，”吉波用他那深沉、缓慢、不带感情的嗓音喊道，“你病了。好家伙，你瞧着像是要死了。”
+「弗兰基，」吉波用他那深沉、缓慢、不带感情的嗓音喊道，「你病了。好家伙，你瞧着像是要死了。」
 
-麦克菲利普一惊，慌忙四下张望，仿佛指望看见死神正候在他背后，要扑到他身上。
+麦克菲利普一惊，慌忙四下张望，仿佛以为死神正候在他背后，要扑到他身上。
 
-“吃一口吧，”吉波接着说，“吃了身上就暖了。”
+「吃一口吧，」吉波接着说，「吃了身上就暖了。」
 
 与此同时，他自己又凶猛地吃了起来，像一头强壮的大兽在应付它一天里仅有的一顿饭。那双红彤彤的大手，手指只剩下短短几截，握着刀叉那么沉笨，那两件细巧的家什简直有被捏碎的危险，就像大象鼻子尖上夹起的一件贵重物什。可麦克菲利普没有领这个情。他皱着眉头，气恼地盯着饭菜看了几秒钟，仿佛在努力回想那是什么、有什么用处，然后又开口说话。
 
@@ -242,13 +242,13 @@ Again he began to cough and he had to stop. Gypo was not listening to him. He ha
 “Divil a guard,” replied Gypo suddenly, and then he started and stretched out his right hand towards McPhillip with a little exclamation. His eyes were wild and his mouth was wide open like the mouth of a man looking at a spectre. Gypo’s mind was looking at that uncouth ogre that was prowling about in his brain.
 
 ===Chinese===
-“我知道我要死了，吉波，我就是为这个进城的。我得了肺痨。”吉波一震。就在那一刻，一个疯狂而骇人的念头击中了他。“我进来是想跟我娘要几个钱，还想在死之前见她一面。老天爷，那真是可怕啊，吉波，整个冬天待在那些山上，枪日夜攥在手里，睡在山上的窟窿里，风整夜整夜在我四周刮，像一群魔鬼尖啸，每一阵风都用人的嗓音说话，我就躺在那里听着它们。老天爷——”
+「我知道我要死了，吉波，我就是为这个进城的。我得了肺痨。」吉波一震。就在那一刻，一个疯狂而骇人的念头击中了他。「我进来是想跟我娘要几个钱，还想在死之前见她一面。老天爷，那真是可怕啊，吉波，整个冬天待在那些山上，枪日夜攥在手里，睡在山上的窟窿里，风整夜整夜在我四周刮，像一群魔鬼尖啸，每一阵风都用人的嗓音说话，我就躺在那里听着它们。老天爷——」
 
 他又咳嗽起来，不得不停住。吉波没有在听他讲。他一个字也没听进去。一个骇人的念头已经潜进了他的脑袋，像一头从荒野窜进只剩小孩的文明地界的粗野巨兽。麦克菲利普的话也好、咳嗽也好，他都没听见，尽管那骇人的念头正是关乎麦克菲利普的。
 
-“于是我对自己说，与其趴在外面挨冻挨饿、带着这咳嗽饿死，不如进城碰碰运气。所以我先上这儿来看你，吉波，好摸清外头的动静。家里那边派人盯着没有？”
+「于是我对自己说，与其趴在外面挨冻挨饿、带着这咳嗽饿死，不如进城碰碰运气。所以我先上这儿来看你，吉波，好摸清外头的动静。家里那边派人盯着没有？」
 
-“一个盯梢的也没有。”吉波猛地答道，随即他一惊，轻呼一声，朝麦克菲利普伸出右手。他两眼发直，嘴张得老大，像一个人看见了鬼魂。吉波的心智正望着那头在他脑子里徘徊的狰狞巨怪。
+「一个盯梢的也没有。」吉波猛地答道，随即他一惊，轻呼一声，朝麦克菲利普伸出右手。他两眼发直，嘴张得老大，像一个人看见了鬼魂。吉波的心智正望着那头在他脑子里徘徊的狰狞巨怪。
 
 ===Original===
 McPhillip leaned across the table. Gradually his eyes narrowed into an intense stare of ferocity. His lips curled up and his forehead wrinkled. He began to tremble.
@@ -260,13 +260,13 @@ He glared at Gypo, his hand on his pistol, his right arm rigid to the shoulder, 
 “No use talkin’ like that to me, Frankie,” he murmured lazily. “The only reason why I didn’t want to say anythin’ was because I didn’t like to﻿  ﻿…” Again the ghoulish thing came into his mind and he stopped with a start. But almost immediately he continued in a forced voice. He was beginning to be ashamed of that spectre as if he had already given way to the horrid suggestions it made, although he did not at all comprehend those suggestions. “I didn’t like to maybe send ye into harm’s way. Ye see, I don’t know if there’s a guard on yer father’s house or if there’s not. I generally knock around Titt Street, but I haven’t been near No. 44 since that night I went there with yer message an’ yer ol’ man told me never to darken his door again. There may be a guard on it or there may be no guard on it. But if I told ye there wasn’t and ye went there and got nabbed, ye know﻿—”
 
 ===Chinese===
-麦克菲利普隔着桌子探讨身去。他的双眼渐渐眯起，凝成凶狠的一瞪。嘴唇卷起，额头皱起。他开始发抖。
+麦克菲利普隔着桌子探过身去。他的双眼渐渐眯起，凝成凶狠的一瞪。嘴唇卷起，额头皱起。他开始发抖。
 
-“怎么回事，吉波？”他嘶声说。“告诉我，吉波，不然我就……”他攥着自动手枪的那只手腕猛地一抖。“警察在追我，吉波，我反正是要死的人了，所以剩下的二十四发子弹怎么用我都不在乎。我把弹头都锉了口，好叫它们打出些古怪的窟窿。还留了一发给我自己。”他打了个哆嗦，仿佛想到一桩甜美的乐事。接着他凶狠地沉下脸，把枪柄从口袋里抽出一半，声音低得几乎听不见。“老老实实告诉我事情到底怎么样，别跟我装神弄鬼，不然我一枪崩了你。”
+「怎么回事，吉波？」他嘶声说。「告诉我，吉波，不然我就……」他攥着自动手枪的那只手腕猛地一抖。「警察在追我，吉波，我反正是要死的人了，所以剩下的二十四发子弹怎么用我都不在乎。我把弹头都锉了口，好叫它们打出些古怪的窟窿。还留了一发给我自己。」他打了个哆嗦，仿佛想到一桩甜美的乐事。接着他凶狠地沉下脸，把枪柄从口袋里抽出一半，声音低得几乎听不见。「老老实实告诉我事情到底怎么样，别跟我装神弄鬼，不然我一枪崩了你。」
 
 他瞪着吉波，手扣在枪上，右臂从肩头起绷得笔直，随时准备拔枪射击一气呵成。吉波迎着他的目光对视，既无惧色，也无惊讶。他用右手食指的指甲从两颗牙的牙缝里剔出一丝肉来，嘴唇喷了口气，然后耸了耸肩。那鬼影忽然从他脑子里消失了，他始终没能弄出它的头绪。
 
-“跟我用不着来这一套，弗兰基，”他懒洋洋地咕哝道，“我本来不想说什么，只是因为我不愿……”那食尸鬼似的东西又窜进他脑子，他一个激灵停住了。可几乎是紧接着，他又硬着嗓子说了下去。他已经开始为那鬼影感到羞愧，仿佛自己已经依从了它那些可怕的怂恿，尽管他全然领会不了那些怂恿。“我不愿意，也许是怕把你往火坑里送。你瞧，我不知道你爹家门口有没有人盯梢。我平常总在蒂特街（Titt Street）一带转悠，可打从那天夜里我带着你的口信上门、你老头子叫我再也别踏进他家门槛之后，我就没敢挨近44号。那儿也许有人盯，也许没人盯。可要是我告诉你没人盯，你去了让人逮住，你知道——”
+「跟我用不着来这一套，弗兰基，」他懒洋洋地咕哝道，「我本来不想说什么，只是因为我不愿……」那食尸鬼似的东西又窜进他脑子，他一个激灵停住了。可几乎是紧接着，他又硬着嗓子说了下去。他已经开始为那鬼影感到羞愧，仿佛自己已经依从了它那些可怕的怂恿，尽管他全然领会不了那些怂恿。「我不愿意，也许是怕把你往火坑里送。你瞧，我不知道你爹家门口有没有人盯梢。我平常总在蒂特街（Titt Street）一带转悠，可打从那天夜里我带着你的口信上门、你老头子叫我再也别踏进他家门槛之后，我就没敢挨近44号。那儿也许有人盯，也许没人盯。可要是我告诉你没人盯，你去了让人逮住，你知道——」
 
 ===Original===
 “What are ye drivin’ at, Gypo?” growled McPhillip suspiciously.
@@ -278,13 +278,13 @@ He glared at Gypo, his hand on his pistol, his right arm rigid to the shoulder, 
 “Now don’t get yer rag out, Frankie. I was comin’ to that. I was comin’ to it, man. They held me up in the street the other day and had a long talk about ye. They’re after ye yet all right. Sergeant McCartney an’ another fellah from Sligo was there. That Detective-Sergeant McCartney is a bad lot. Huh, he’s a rascal, an’ no goin’ behind a wall to say it. He swore to me that he’d get ye dead or alive. ‘I wouldn’t care much for yer job then,’ says I to him, just like that, an’ he gave me an eye that ud knock ye stiff.”
 
 ===Chinese===
-“你到底想说什么，吉波？”麦克菲利普疑心地咆哮。
+「你到底想说什么，吉波？」麦克菲利普疑心地咆哮。
 
-“什么也不想说，”吉波说着放声大笑，笑声低沉洪亮。“只是你来得太突然，我都不知道自己嘴里在胡咧咧什么。你瞧，这六个月我全混糊涂了，在这儿四处流浪，连一个肯掏六便士给我开一宿铺位的伙计都没有——哪怕地上结着一英尺厚的霜，我冻死在奥康奈尔街（O’Connell Street）也没人管。他们——”
+「什么也不想说，」吉波说着放声大笑，笑声低沉洪亮。「只是你来得太突然，我都不知道自己嘴里在胡咧咧什么。你瞧，这六个月我全混糊涂了，在这儿四处流浪，连一个肯掏六便士给我开一宿铺位的伙计都没有——哪怕地上结着一英尺厚的霜，我冻死在奥康奈尔街（O’Connell Street）也没人管。他们——」
 
-“得了得了，别絮叨你自己和那点霜了，讲点正经的。”
+「得了得了，别絮叨你自己和那点霜了，讲点正经的。」
 
-“别发火，弗兰基。我正要说呢。正要说呢，老兄。前几天他们在街上拦住我，好一通谈你的事。他们确实还在追你。麦卡特尼警士（Sergeant McCartney）和另一个从斯莱戈（Sligo）来的家伙在场。那个侦探警士麦卡特尼不是个好东西。哼，他是个恶棍，这话用不着绕着弯说。他对我起誓，不管死的活的都要抓到你。‘那你这份差事我可不怎么羡慕，’我就这么对他说，他就瞪了我一眼，那一眼能把人瞪僵。”
+「别发火，弗兰基。我正要说呢。正要说呢，老兄。前几天他们在街上拦住我，好一通谈你的事。他们确实还在追你。麦卡特尼警士（Sergeant McCartney）和另一个从斯莱戈（Sligo）来的家伙在场。那个侦探警士麦卡特尼不是个好东西。哼，他是个恶棍，这话用不着绕着弯说。他对我起誓，不管死的活的都要抓到你。『那你这份差事我可不怎么羡慕，』我就这么对他说，他就瞪了我一眼，那一眼能把人瞪僵。」
 
 ===Original===
 “He says he’s goin’ to get me, did he?” murmured McPhillip dreamily. Suddenly his mind seemed to wander away and he lost interest in his present surroundings. His eyes rested vacantly on the table, about a foot away to the right.
@@ -296,13 +296,13 @@ McPhillip stared at the table for a long time. His right hand toyed nervously wi
 “What’s the matter, Frankie?” he asked in a terrified voice.
 
 ===Chinese===
-“他说要抓到我，是吗？”麦克菲利普恍恍惚惚地喃喃道。他的心思仿佛忽然飘远了，对眼前的一切失了兴致。他的眼睛茫然地落在桌上，落在右边一英尺开外的地方。
+「他说要抓到我，是吗？」麦克菲利普恍恍惚惚地喃喃道。他的心思仿佛忽然飘远了，对眼前的一切失了兴致。他的眼睛茫然地落在桌上，落在右边一英尺开外的地方。
 
 吉波急忙瞅了一眼麦克菲利普目光落着的地方。什么也没有。他又回头看麦克菲利普的脸，皱起了眉头。然后他喉咙里哼了一声，重新飞快地吃了起来。食物送进嘴里之前，他先对它吹口气，好凉一凉。他吃得吧唧作响。
 
 麦克菲利普久久盯着桌子。他的右手神经质地拨弄着枪柄，左手敲着桌面。忽然，他眼睛里闪过一丝异样的光。他突然笑了。那是一种怪笑，笑得吉波猛地一惊。
 
-“怎么了，弗兰基？”他惶惶地问。
+「怎么了，弗兰基？」他惶惶地问。
 
 ===Original===
 “Nothin’ at all,” said McPhillip, shaking himself. “Gimme somethin’ t’ eat.”
@@ -314,7 +314,7 @@ Gypo ate also, but he kept staring at McPhillip while he ate. Every time his wan
 At last McPhillip stopped eating. He wiped his penknife on his trousers and put it into his pocket.
 
 ===Chinese===
-“没什么，”麦克菲利普说，抖了抖身子，“给我弄点吃的。”
+「没什么，」麦克菲利普说，抖了抖身子，「给我弄点吃的。」
 
 他开始狼吞虎咽，拿铅笔刀当刀叉使。他已经很久没吃东西了。他尝不出味道，只顾飞快地往肚里咽。
 
@@ -332,13 +332,13 @@ Gypo shook his head three times in reply. His mouth was full. Then he swallowed 
 “Where the divil did ye get all the gab?” cried McPhillip suddenly, looking suspiciously at Gypo. “I never knew ye to let out all that much talk in a day, or maybe a whole week. Are ye goin’ to the university now in yer spare time or what ails ye?”
 
 ===Chinese===
-“吉波，”他慢慢地说，“咱们家，就是老头子在蒂特街的那所房子——有没有警察盯着？”
+「吉波，」他慢慢地说，「咱们家，就是老头子在蒂特街的那所房子——有没有警察盯着？」
 
 吉波摇了三下头算是回答。他嘴里塞得满满的。咽下那口之后，他把叉子抵在额头上，琢磨起来。
 
-“让我想想，”他终于开口，“嗯。他们派了两个警察盯着那地方，盯到圣诞节过后，就把人撤了。据我所知，后来没再派过人，不过我想隔三差五总有个家伙到那块儿去打听。当然，他们也可能派了密探。如今谁在给政府递消息、谁没递，只有天知道。你永远不知道自己是在跟谁说话。我这辈子没见过这种世道。跟你说，弗兰基，工人阶级不值得替他们去拼命。他们以为你去了美国，不过话说回来，这会儿到那儿去也许还是有风险。可惜我没钱给你，要不然你就能——”
+「让我想想，」他终于开口，「嗯。他们派了两个警察盯着那地方，盯到圣诞节过后，就把人撤了。据我所知，后来没再派过人，不过我想隔三差五总有个家伙到那块儿去打听。当然，他们也可能派了密探。如今谁在给政府递消息、谁没递，只有天知道。你永远不知道自己是在跟谁说话。我这辈子没见过这种世道。跟你说，弗兰基，工人阶级不值得替他们去拼命。他们以为你去了美国，不过话说回来，这会儿到那儿去也许还是有风险。可惜我没钱给你，要不然你就能——」
 
-“你哪来这么些废话？”麦克菲利普突然嚷道，狐疑地看着吉波，“我从没见你一天里说过这么多话，一个礼拜也未必有。你如今闲时上起大学来了，还是犯了什么毛病？”
+「你哪来这么些废话？」麦克菲利普突然嚷道，狐疑地看着吉波，「我从没见你一天里说过这么多话，一个礼拜也未必有。你如今闲时上起大学来了，还是犯了什么毛病？」
 
 ===Original===
 McPhillip began to rap the table again. There was silence. Gypo nonchalantly transferred the scraps from his plate to his mouth on the flat of his knife. When the plate was completely cleaned up he rattled the knife and fork on to it. Then he stuck out his massive chest and rubbed his palms along it.
@@ -354,9 +354,9 @@ Suddenly McPhillip swore and jumped to his feet. He stood, as if in a dream, loo
 
 麦克菲利普忽然骂了一句，腾地跳起来。他站在那里，像在梦里一样，对着桌子愣了好一会儿。吉波望着他的脸，两撮小小的眉毛直颤。与此同时，他用左手大拇指的指甲剔着牙。末了，麦克菲利普从牙缝里深深吸进一口气，发出一种像吮冰块似的声音。
 
-“好，”他说，眼睛仍盯着桌子，“我家老头子这会儿在家，是吗？”
+「好，」他说，眼睛仍盯着桌子，「我家老头子这会儿在家，是吗？」
 
-“在，”吉波说，“我昨天还见着他。他前一阵子去利物浦（the ’Pool）做活儿，这两个礼拜回来了。我想他正在拉斯米恩斯（Rathmines）那边一座新房子上干活。”
+「在，」吉波说，「我昨天还见着他。他前一阵子去利物浦（the ’Pool）做活儿，这两个礼拜回来了。我想他正在拉斯米恩斯（Rathmines）那边一座新房子上干活。」
 
 ===Original===
 “Right,” said McPhillip again. Then he raised his eyes, looked at Gypo fiercely and smiled in a curious fashion. “See ye again, Gypo, unless the cops get me.”
@@ -366,7 +366,7 @@ As he spoke he seemed to think of something. His face quivered and darkened. The
 Gypo looked after him for a long time without moving. He had finished cleaning his teeth. He just stared at the door through which McPhillip had disappeared. Then gradually his mind began to fill with suggestions. His forehead wrinkled up. His body began to fidget. At last he jumped to his feet. He collected the plate, the knife and fork and the salt. He walked into the passage and put them in a locker, which was provided by the management for the lodgers. The locker did not belong to Gypo. He had no locker because he was merely a casual lodger since he had no regular income to pay for a bed by the week. The locker belonged to a carter of Gypo’s acquaintance. Gypo had seen the man put his next-day’s dinner in the locker and go away without turning the key. Gypo knew also that the man would not be back until ten o’clock that night. So he took the dinner.
 
 ===Chinese===
-“好，”麦克菲利普又说了一遍。然后他抬起眼，狠狠地看了吉波一眼，古怪地笑了笑。“回见，吉波，除非警察把我抓了去。”
+「好，」麦克菲利普又说了一遍。然后他抬起眼，狠狠地看了吉波一眼，古怪地笑了笑。「回见，吉波，除非警察把我抓了去。」
 
 说话间他像是想起了什么。他的脸抽动了一下，沉了下来。随后他耸耸肩，放声笑了。他点了两次头，转身就走，大步匆匆出了房间。
 
@@ -434,13 +434,13 @@ He walked up the steps, steadily, one at a time, making a loud noise. He kicked 
 “I have come to claim the twenty pounds reward offered by the Farmers’ Union for information concerning Francis Joseph McPhillip,” he said in a deep, low voice.
 
 ===Chinese===
-他过了河，眼睛始终盯着地面，穿过迷宫般的一条条小街，来到一条幽暗侧街的拐角。那条街右首半中腰的一扇门上方，悬着一盏亮灯。那是一座警察局。他睁大眼睛盯着那盏灯看了好一会儿，差不多有一分钟。然后他出声说了句“哼”。接着他小心地朝四面八方张望。
+他过了河，眼睛始终盯着地面，穿过迷宫般的一条条小街，来到一条幽暗侧街的拐角。那条街右首半中腰的一扇门上方，悬着一盏亮灯。那是一座警察局。他睁大眼睛盯着那盏灯看了好一会儿，差不多有一分钟。然后他出声说了句「哼」。接着他小心地朝四面八方张望。
 
 街上空无一人。细雨缓缓飘着。他察看这条街，察看他这一侧的仓库和对面那堵光秃秃的墙。然后他的目光又回到警察局门上方那盏亮灯上。他深深叹了口气，开始朝那盏灯走去，走得很慢，极其缓慢而沉重。
 
 他一级一级踏实地走上台阶，每一步都踩出很响的声音。他连手都没从口袋里抽出来，抬脚踢开了弹簧门。门厅里，一个戴黑色圆锥形夜用头盔的警察正对着他站着，正往手上戴手套。吉波停住，盯着那警察。
 
-“我是来领农夫工会悬赏的二十镑赏金的，悬赏征求有关弗朗西斯·约瑟夫·麦克菲利普的消息。”他用低沉的嗓音说。
+「我是来领农夫工会悬赏的二十镑赏金的，悬赏征求有关弗朗西斯·约瑟夫·麦克菲利普的消息。」他用低沉的嗓音说。
 
 ## II / 二
 
@@ -450,7 +450,7 @@ At thirty-five minutes past seven Francis Joseph McPhillip shot himself dead whi
 When they picked him out of the orange box in the back garden where he fell, he was quite dead.
 
 ===Chinese===
-晚上七点三十五分，弗朗西斯·约瑟夫·麦克菲利普（Francis Joseph McPhillip）在试图逃出蒂特街44号——他父亲的家——时，开枪打死了自己。那栋房子已被侦探警长麦卡特尼（Detective-Sergeant McCartney）带着十个人团团围住。麦克菲利普左手攀住三楼后卧室的窗台吊着身子，两颗子弹打进了麦卡特尼的左肩。他正要再开枪时，左手一滑，脱了手。手枪的枪口磕在窗台边上。子弹朝上飞出，从右太阳穴钻进了麦克菲利普的脑袋。
+晚上七点三十五分，弗朗西斯·约瑟夫·麦克菲利普（Francis Joseph McPhillip）在试图逃出蒂特街44号——他父亲的家——时，开枪打死了自己。那栋房子已被侦探警长麦卡特尼（Detective-Sergeant McCartney）带着十个人团团围住。麦克菲利普左手攀住二楼后卧室的窗台吊着身子，两颗子弹打进了麦卡特尼的左肩。他正要再开枪时，左手一滑，脱了手。手枪的枪口磕在窗台边上。子弹朝上飞出，从右太阳穴钻进了麦克菲利普的脑袋。
 
 人们把他从后花园里他跌落的那只橙子箱中抬出来时，他已经死透了。
 
@@ -688,7 +688,7 @@ He now remembered with pleasure that the reason for his going to the police-stat
 ===Chinese===
 「走吧吉波，下碧蒂家去，给咱们买点可卡因嗅嗅，」凯蒂柔声柔气地哀告着。「你手头阔着呢，是不是？我清楚得很，那帮美国水手身上都揣着好大一沓钱。咱们走着去吧。我快冻死了。」
 
-「不去，」吉波粗声粗气地咕哝道，「我要去那家寄宿所订个过夜的床位。」
+「不去，」吉波粗声粗气地咕哝道，「我要去那家寄宿舍订个过夜的床位。」
 
 他这才想起来，还觉得美滋滋的：他上警察局去，原本就是为了弄一张床位的钱。那何不去买张床位呢？倒是个甩开她的好由头。
 
@@ -778,7 +778,7 @@ At one moment he decided to go to the Dunboy Lodging House, pay for a bed and go
 
 可他怎么给自己弄一份不在场证明呢？他沿着这条路来回走了整整三趟，犹犹豫豫，眼睛盯着地面。他什么也想不出来。他的脑子老是岔到一些跟正事毫不相干的蠢事上去：全国大赛马（Grand National）的夺魁热门究竟是谁；滑稽演员约翰尼·格莱姆斯（Johnny Grimes）到底是自己在运河里淹死的，还是先被人谋害、再扔进去的——这两桩正是当时搅动着都柏林贫民窟的两大疑案。
 
-有一阵子他打定主意去邓博伊寄宿所（Dunboy Lodging House），付一张床位钱，倒头睡下。可这个念头立刻把他吓坏了。他们可能已经知道是他报的信。那么，说不定趁他睡熟，就会有人被派进他那间小格子房，拎一根灌了铅的棍子，在他睡梦里要了他的命。要不他们就会使出「轰叫花子」那一套，悄没声地扭断他的脖子，跟扭断一只兔子的脖子一样。他想象着寄宿所里那些窄窄的小木格间，想象着夜的寂静——只有四面惨凄凄的鼾声打破它，一大帮乱七八糟的陌生人在四面八方大声打着鼾，做着梦，哼哼唧唧，鼾着睡着——而「*他们*」正悄没声地逼近，来杀他。
+有一阵子他打定主意去邓博伊寄宿舍（Dunboy Lodging House），付一张床位钱，倒头睡下。可这个念头立刻把他吓坏了。他们可能已经知道是他报的信。那么，说不定趁他睡熟，就会有人被派进他那间小格子房，拎一根灌了铅的棍子，在他睡梦里要了他的命。要不他们就会使出「轰叫花子」那一套，悄没声地扭断他的脖子，跟扭断一只兔子的脖子一样。他想象着寄宿舍里那些窄窄的小木格间，想象着夜的寂静——只有四面惨凄凄的鼾声打破它，一大帮乱七八糟的陌生人在四面八方大声打着鼾，做着梦，哼哼唧唧，鼾着睡着——而「*他们*」正悄没声地逼近，来杀他。
 
 ===Original===
 He shuddered. Perspiration stood out on his forehead. Eagerly, with relief, he decided to keep in the open, where he could use his hands and his strength. If he were going to be murdered he would be murdered with his hands gripping a dead throat.
@@ -826,7 +826,7 @@ Gypo heard that word as he reached the junction of Titt Street and Bryan Road﻿
 A squall of wind came around the corner just then and buffeted him about the body. He opened his mouth and nostrils. He distended his eyes. He thrust forward his head and listened.
 
 ===Chinese===
-这个词就是“告密者”。
+这个词就是「告密者」。
 
 吉波走到蒂特街与布赖恩路（Bryan Road）的岔口时，听见了这个词。那是一条又长又宽的路，两旁排列着小店，人行道上散落着纸片，阴沟里一堆堆的垃圾，两条有轨电车道让蒙蒙细雨锈蚀着，每一根灯柱下、每一家酒馆门口、还有运河桥上都聚着一伙伙闲汉，到了桥头，这条路在地平线尽头陡然一折，杳然而没，仿佛翻下悬崖跌进了虚空。他正走过瑞安酒馆（Ryan’s public-house），那馆子坐落在街角，一半在蒂特街，一半在布赖恩路。这个词从酒吧间敞开的大门里传进他的耳朵。一到这左近他就放慢了脚步，听见这个词出口，他把左腿收到右腿旁，没有朝前迈出下一步，而是沉沉地、无声地把脚放到潮湿的人行道上——那是一块块红白菱形釉砖铺的地面，酒馆的正面便用它装点。
 
@@ -840,11 +840,11 @@ Then a burly carter, with a grey sack around his shoulders like a cape, jostled 
 Again the idea came into his head that he must form a plan without a moment’s delay. But the inside of his head was perfectly empty, with his forehead pressing against it, hot and congested, as if he had been struck a violent blow with a flat stick. The idea floundered about in his head, repeating itself aimlessly, like a child calling for help in an empty house. “No,” he muttered to himself, as he gripped his clasp knife fiercely in his trousers pocket, “I can’t make out anythin’ standin’ here in the rain in front of a pub. Better go ahead.”
 
 ===Chinese===
-“准是有人递了消息，不然他们怎么能——”一个瘦高个男人正说着，站在铺了锯木屑的店堂中央，右手端着一品脱翻腾着黑沫的波特啤酒。
+「准是有人递了消息，不然他们怎么能——」一个瘦高个男人正说着，站在铺了锯木屑的店堂中央，右手端着一品脱翻腾着黑沫的波特啤酒。
 
 这时一个魁梧的赶车汉子，肩上像披斗篷似的搭着一条灰麻袋，笨手笨脚地想穿过人群横过店堂，撞了那说话的人一下。可那人已经说得够多了。吉波明白了：他们讲的是弗朗西斯·约瑟夫·麦克菲利普的死，而且他们疑心有人通了消息。
 
-必须片刻不耽搁地定出一个计划的念头，又一次涌上他的心头。可是他的脑袋里空空如也，额头抵着它，又热又胀，仿佛挨了木板狠狠一记闷棍。这个念头在他脑袋里扑腾挣扎，漫无目的地反复回响，像一个孩子在空屋子里呼救。“不成，”他狠狠攥住裤袋里的折刀，暗自咕哝，“淋着雨站在酒馆门口，我什么事也盘算不出来。还是往前走。”
+必须片刻不耽搁地定出一个计划的念头，又一次涌上他的心头。可是他的脑袋里空空如也，额头抵着它，又热又胀，仿佛挨了木板狠狠一记闷棍。这个念头在他脑袋里扑腾挣扎，漫无目的地反复回响，像一个孩子在空屋子里呼救。「不成，」他狠狠攥住裤袋里的折刀，暗自咕哝，「淋着雨站在酒馆门口，我什么事也盘算不出来。还是往前走。」
 
 ===Original===
 He hurled himself around the corner against the squall into Titt Street with almost drunken violence. Then he realized with terror the fate that menaced him if﻿   ﻿… He saw the groups under the lampposts. He saw the flitting women. He saw the youths, hushed, strained, expectant. He heard the rumble of human sound. The dark, sombre, mean street that had been familiar to him until now, suddenly appeared strange, as if he had never seen it before, as if it had suddenly become inhabited by dread monsters that were intent on devouring him. It appeared to him rather, that he had wandered, through a foolish error of judgment, into a strange and hostile foreign country where he did not know the language.
@@ -858,7 +858,7 @@ As he was passing an open doorway somebody cried “hist.” He halted like a ch
 
 他顺着街往里走，目光四下挑衅地扫视。他两脚坚实地踏在地上，两腿大叉着走，双肩端得平平的，脑袋迎着风前探，像一根船首斜桅。
 
-他走过一扇敞开的门口，有人“咝”地唤了一声。他像被喝问的哨兵似的立定了。他凶狠狠地转向那门口，喊道。
+他走过一扇敞开的门口，有人「咝」地唤了一声。他像被喝问的哨兵似的立定了。他凶狠狠地转向那门口，喊道。
 
 ===Original===
 “Who are cryin’ hist after?”
@@ -868,9 +868,9 @@ As he was passing an open doorway somebody cried “hist.” He halted like a ch
 But Gypo glanced angrily at her bandaged throat and her dim blue eyes and passed on with a grunt without listening to her further. He arrived at No. 44 and entered through the open door without knocking.
 
 ===Chinese===
-“谁在背后‘咝’人？”
+「谁在背后『咝』人？」
 
-“就是我呀，”一个系着干净白围裙的老太太尖着嗓子应道，是个他熟识的女人。“我还当你是运煤工吉姆·德莱尼（Jim Delaney）呢。我嗓子不好，只好小声说话。半个月前我去克朗塔夫（Clontarf）外头替人擦地板，着了凉，一直不见好，倒越来越重了。大夫——”
+「就是我呀，」一个系着干净白围裙的老太太尖着嗓子应道，是个他熟识的女人。「我还当你是运煤工吉姆·德莱尼（Jim Delaney）呢。我嗓子不好，只好小声说话。半个月前我去克朗塔夫（Clontarf）外头替人擦地板，着了凉，一直不见好，倒越来越重了。大夫——」
 
 可吉波恼怒地瞥了一眼她裹着布的喉咙和她那双晦暗的蓝眼睛，咕哝一声，没有再听她说下去，径自往前走了。他到了44号，没有敲门，从敞开的门里走了进去。
 
@@ -878,7 +878,7 @@ But Gypo glanced angrily at her bandaged throat and her dim blue eyes and passed
 No. 44 was the most respectable house in the street. Its redbrick front was cleaner than the other fronts. Its parlour window was unbroken and was decorated with clean curtains of Nottingham lace. Its door was freshly painted black. Its owner Jack McPhillip, the bricklayer, had already begun the ascent from the working class to the middle class. He was a Socialist and chairman of his branch of the trade union, but a thoroughly respectable, conservative Socialist, utterly fanatical in his hatred of the status of a working man. The whole house was in keeping with his views on life. The door opened on a little narrow hall, with the stairway rising midway in it. The stairway was spotlessly clean, with brightly polished brass rods holding down the well-washed linoleum carpet that struggled upwards rigidly to the top of it. From the door, in daytime, the backyard could be seen. In the backyard there were outhouses and stables, for Jack McPhillip kept a yellow she-goat, three pigs, a flock of white hens and a little pony and trap, in which he was in the habit of driving out into the country on Sundays, in summer, with his wife, to visit his wife’s relatives at Talmuc. To the right of the hall there were two doors. The first door opened into the parlour. In the parlour there was a piano, eight chairs of all sizes and sorts, innumerable photographs, “ornaments,” and absolutely no room for anybody to move about without touching something or other. The second door opened into the kitchen, a large clean room with a cement floor, an open grate and a narrow bed in the corner farthest from the door. The bed belonged to old Ned Lawless, the epileptic relative of Mrs. McPhillip. He lived in the house and received his meals and half a crown per week, in exchange for his labours in looking after the backyard. He was never clean, the only dirty thing in the house. On the second floor there were three rooms. One was used by the old couple. The second by the only daughter Mary, a girl of twenty-one who worked in the city as a clerk, in the offices of Gogarty and Hogan, solicitors and commissioners for oaths. The third room, opening on the backyard, had been closed for six months. It had been Francis’s bedroom. That evening he had just entered it to go to bed when the police arrived.
 
 ===Chinese===
-44号是这条街上最体面的一所房子。它红砖砌的正面比别家的都干净。它客厅的窗子完好无损，挂着干净的诺丁汉花边窗帘。它的门是新漆的黑色。房主杰克·麦克菲利普（Jack McPhillip），砌砖匠，已经开始从工人阶级往中产阶级攀登了。他是个社会主义者，是他那工会支部的主席，但又是彻头彻尾体面的、保守的社会主义者，对工人身份的憎恨狂热到无以复加。整幢房子都同他的人生观相称。大门开向一条窄小的门厅，楼梯在门厅中段拔起。楼梯洁净无尘，擦得锃亮的铜压条压着洗得干干净净的亚麻油毡地毯，那地毯硬挺挺地一路挣扎着铺到楼梯顶上。白天从大门望进去，可以看见后院。后院里有杂屋和牲口棚，因为杰克·麦克菲利普养着一头黄母山羊、三口猪、一群白母鸡，还有一匹小马和一辆双轮轻马车，每年夏天逢星期日，他惯于赶着这车，带着老婆到乡下去，探望她塔尔马克（Talmuc）的娘家亲戚。门厅右边有两扇门。第一扇门开进客厅。客厅里有一架钢琴、八把大小式样各异的椅子、数不清的照片和“摆设”，还挤得人在里面走动时非碰到这样那样不可。第二扇门开进厨房，那是个宽大干净的房间，水泥地，敞开的炉格，离门最远的角落里放着一张窄床。床属于老内德·劳利斯（Ned Lawless），麦克菲利普太太那个患羊痫风的亲戚。他住在这幢房子里，靠照料后院的劳作换一日三餐和每星期半克朗。他从来没有干净过，是这房子里唯一脏的东西。二楼有三间屋子。一间老两口住。第二间归独生女玛丽（Mary），二十一岁的姑娘，在城里当文书，供职于戈加蒂与霍根（Gogarty and Hogan）的写字间——那是一间事务律师兼宣誓公证人的事务所。第三间屋子开向后院，已经封闭六个月了。那原是弗朗西斯的卧室。那天傍晚，他刚进屋要上床睡觉，警察就到了。
+44号是这条街上最体面的一所房子。它红砖砌的正面比别家的都干净。它客厅的窗子完好无损，挂着干净的诺丁汉花边窗帘。它的门是新漆的黑色。房主杰克·麦克菲利普（Jack McPhillip），砌砖匠，已经开始从工人阶级往中产阶级攀登了。他是个社会主义者，是他那工会支部的主席，但又是彻头彻尾体面的、保守的社会主义者，对工人身份的憎恨狂热到无以复加。整幢房子都同他的人生观相称。大门开向一条窄小的门厅，楼梯在门厅中段拔起。楼梯洁净无尘，擦得锃亮的铜压条压着洗得干干净净的亚麻油毡地毯，那地毯硬挺挺地一路挣扎着铺到楼梯顶上。白天从大门望进去，可以看见后院。后院里有杂屋和牲口棚，因为杰克·麦克菲利普养着一头黄母山羊、三口猪、一群白母鸡，还有一匹小马和一辆双轮轻马车，每年夏天逢星期日，他惯于赶着这车，带着老婆到乡下去，探望她塔尔马克（Talmuc）的娘家亲戚。门厅右边有两扇门。第一扇门开进客厅。客厅里有一架钢琴、八把大小式样各异的椅子、数不清的照片和「摆设」，还挤得人在里面走动时非碰到这样那样不可。第二扇门开进厨房，那是个宽大干净的房间，水泥地，敞开的炉格，离门最远的角落里放着一张窄床。床属于老内德·劳利斯（Ned Lawless），麦克菲利普太太那个患羊痫风的亲戚。他住在这幢房子里，靠照料后院的劳作换一日三餐和每星期半克朗。他从来没有干净过，是这房子里唯一脏的东西。二楼有三间屋子。一间老两口住。第二间归独生女玛丽（Mary），二十一岁的姑娘，在城里当文书，供职于戈加蒂与霍根（Gogarty and Hogan）的写字间——那是一间事务律师兼宣誓公证人的事务所。第三间屋子开向后院，已经封闭六个月了。那原是弗朗西斯的卧室。那天傍晚，他刚进屋要上床睡觉，警察就到了。
 
 ===Original===
 When Gypo entered, the house was crowded with neighbours who had come in to sympathize. Some were even standing in the hallway. Gypo walked through the hallway and pushed his way into the kitchen. Nobody noticed him. He sat down on the floor to the left of the door, with his back to the wall and his right hand grasping his left wrist in front of his drawn-up knees. He sat in silence for almost a minute waiting for an opportunity to speak to Mrs. McPhillip. He could see her through the people in the room, sitting on a chair to the right of the fire. She had black wooden rosary beads wound round and round her fingers. There were tears in her pale blue eyes and streaming down her great white fat cheeks. Her corpulent body flowed over the chair on all sides like a load of hay on a cart. Her long check apron hid her feet. She was looking dimly at the fire, murmuring prayers silently with her lips. She nodded her head now and again in answer to something that was said to her.
@@ -890,9 +890,9 @@ And she would often press half a crown into Gypo’s hand when nobody was lookin
 ===Chinese===
 吉波进屋的时候，房里挤满了进来吊慰的邻居，有的甚至站在门厅里。吉波穿过门厅，挤进了厨房。谁也没有留意他。他在门左边靠墙的地上坐下，背贴着墙，右手攥着左腕，搁在屈起的膝盖前。他默默坐了将近一分钟，等一个跟麦克菲利普太太说话的机会。隔着屋里的人，他看得见她坐在火炉右边一把椅子上。黑木念珠一圈又一圈地缠在她的手指上。她淡蓝色的眼睛里噙着泪，泪水顺着肥白的大脸颊往下淌。她那臃肿的身子四面漫过椅背椅扶，像一大车干草压在车板上。长长的格纹围裙遮住了她的脚。她怔怔地望着火，嘴唇无声地蠕动着念经。不时有人对她说句什么，她便点点头。
 
-她像一块强劲的磁石吸住了吉波的注意。即便有人走到他的眼睛和她的身子中间，他也径直透过那具挡着的身体盯过去，仿佛它是透明的。他的目光集中在她的额头和她那灰白的头发上，头顶分发的地方，头颅顶上泛着一层淡黄的光泽。他在想她待他多么好。她常常给他饭吃。更宝贵的是，她总有一句怜恤他的话，一个慈和的眼色，一只手搁在他肩头那温柔的、软软的、滑滑的一触！这些就是他那古怪的灵魂记得并珍藏的东西。再没有别人像她那样对他温软柔和过。常常，他和弗朗西斯干完什么革命的“惊人之举”，天亮时进得家门，她便会起身，光着一双肥脚，睡裙外头随便套条裙子，嘴唇哆嗦着，悄没声地走动，做早饭。她亲手做出来的是满满一大餐，爱尔兰式不辨彼此的丰盛一餐，香肠、鸡蛋、腊肉，全堆在一个盘子里。
+她像一块强劲的磁石吸住了吉波的注意。即便有人走到他的眼睛和她的身子中间，他也径直透过那具挡着的身体盯过去，仿佛它是透明的。他的目光集中在她的额头和她那灰白的头发上，头顶分发的地方，头颅顶上泛着一层淡黄的光泽。他在想她待他多么好。她常常给他饭吃。更宝贵的是，她总有一句怜恤他的话，一个慈和的眼色，一只手搁在他肩头那温柔的、软软的、滑滑的一触！这些就是他那古怪的灵魂记得并珍藏的东西。再没有别人像她那样对他温软柔和过。常常，他和弗朗西斯干完什么革命的「惊人之举」，天亮时进得家门，她便会起身，光着一双肥脚，睡裙外头随便套条裙子，嘴唇哆嗦着，悄没声地走动，做早饭。她亲手做出来的是满满一大餐，爱尔兰式不辨彼此的丰盛一餐，香肠、鸡蛋、腊肉，全堆在一个盘子里。
 
-而且趁没人看见的时候，她常常把半克朗塞进吉波手心，悄声说：“愿圣母保佑你，你可要多照看着弗兰基，别叫他遭了祸事。”
+而且趁没人看见的时候，她常常把半克朗塞进吉波手心，悄声说：「愿圣母保佑你，你可要多照看着弗兰基，别叫他遭了祸事。」
 
 ===Original===
 “She is a good woman,” thought Gypo, impersonally, looking at her.
@@ -902,7 +902,7 @@ Then the kitchen emptied suddenly in the rear of a fat short man with a pompous 
 When the politician had disappeared there were only five people left in the room, other than Jack McPhillip and his wife. Three men in the corner by the window, to the left of Gypo, had their heads close together, whispering with that sudden intimacy that is born of the presence of a calamity, or of something that has a common interest. Gypo knew two of them. Two of them were members of the Revolutionary Organization.
 
 ===Chinese===
-“她是个好女人，”吉波望着她，不带一点私念地想。
+「她是个好女人，」吉波望着她，不带一点私念地想。
 
 随后厨房忽然空了，众人跟着一个五短身材、派头十足的胖子涌了出去——那人穿一件深色雨衣，戴一顶黑色圆顶礼帽。他出门时人人都给他让路，四下响起窃窃低语。有人怒冲冲地朝他皱眉，可是谁都看得出来，大家都很敬重他、眼热他，连朝他皱眉的人也不例外。他是个有分量的工党政客，是囊括蒂特街和周围贫民区的那个选区的议会代表。这位显赫政客年轻时跟杰克·麦克菲利普一起当过砌砖匠，杰克·麦克菲利普至今还是他的主要后台。
 
@@ -916,9 +916,9 @@ Jack McPhillip sat on the narrow bed in the other corner, almost opposite Gypo. 
 Jack McPhillip sat on the bed, with his right shoulder leaning against the pillow. One foot was almost on the floor. The other foot was on the bed. He held his right hand, palm outwards, in front of his face, as if he were trying to drive away some imaginary idea, as he talked.
 
 ===Chinese===
-“那个臭货巴特利·马尔霍兰（Bartly Mulholland）在这儿，”吉波暗自咕哝，“陪他的是汤米·康纳（Tommy Connor）。我看马尔霍兰是盯上了弗兰基·麦克菲利普在情报部的那份差事；我猜那个大块头呆子康纳是想磨炼着给他当搭档。哼。”
+「那个臭货巴特利·马尔霍兰德（Bartly Mulholland）在这儿，」吉波暗自咕哝，「陪他的是汤米·康纳（Tommy Connor）。我看马尔霍兰德是盯上了弗兰基·麦克菲利普在情报部的那份差事；我猜那个大块头呆子康纳是想磨炼着给他当搭档。哼。」
 
-杰克·麦克菲利普坐在对面角落的窄床上，差不多正对着吉波。他在同两个女人说话，她们俩的椅子紧挨着床。政客一走，她们就挤上来跟麦克菲利普搭话。她们点着头，坐立不安，感情挥霍得惊人——中产阶级阶梯最底下那一级的女人，在仍旧一身“天然本色”（*in puris naturalibus*）的工人阶级面前，总要这样大肆挥霍感情。一个是蒂特街“小杂货店主”的老婆。另一个是货车司机约翰·肯尼迪（John Kennedy）的老婆，那汉子刚刚“自立门户”做起了买卖。
+杰克·麦克菲利普坐在对面角落的窄床上，差不多正对着吉波。他在同两个女人说话，她们俩的椅子紧挨着床。政客一走，她们就挤上来跟麦克菲利普搭话。她们点着头，坐立不安，感情挥霍得惊人——中产阶级阶梯最底下那一级的女人，在仍旧一身「天然本色」（*in puris naturalibus*）的工人阶级面前，总要这样大肆挥霍感情。一个是蒂特街「小杂货店主」的老婆。另一个是货车司机约翰·肯尼迪（John Kennedy）的老婆，那汉子刚刚「自立门户」做起了买卖。
 
 杰克·麦克菲利普坐在床上，右肩靠着枕头。一只脚差不多挨着地。另一只脚蜷在床上。他说话的时候，右手掌心朝外举在脸前，仿佛要把什么虚幻的念头赶走似的。
 
@@ -930,11 +930,11 @@ Suddenly there was an amazing interruption that caused everybody to start. Gypo 
 “I’m sorry for yer trouble, Mrs. McPhillip,” he cried.
 
 ===Chinese===
-“你瞧瞧，”他正说着，“瞧瞧那人这辈子给自己挣下了什么。人人都该立志这样做，而不是胡蹦乱闹，末了落得给自己阶级、给自己家里丢脸。约翰尼·戴利（Johnny Daly）今天能当上议员，就是因为他把攒下的钱和工夫都花在了自己的教育上。他照管自己的营生，又尽心竭力教化同胞、改善同胞的处境。人人都该这样做。可我儿子……我给他安排了保险代理员的好差事，他要是个惜身守分的，这会儿早走上自己的体面前程了，可他偏偏——”
+「你瞧瞧，」他正说着，「瞧瞧那人这辈子给自己挣下了什么。人人都该立志这样做，而不是胡蹦乱闹，末了落得给自己阶级、给自己家里丢脸。约翰尼·戴利（Johnny Daly）今天能当上议员，就是因为他把攒下的钱和工夫都花在了自己的教育上。他照管自己的营生，又尽心竭力教化同胞、改善同胞的处境。人人都该这样做。可我儿子……我给他安排了保险代理员的好差事，他要是个惜身守分的，这会儿早走上自己的体面前程了，可他偏偏——」
 
 突然来了一个惊人的插话，人人都吓了一跳。吉波开了口，那深沉如雷的嗓音灌满了整幢房子。
 
-“您遭了难，我难过，麦克菲利普太太。”他喊道。
+「您遭了难，我难过，麦克菲利普太太。」他喊道。
 
 ===Original===
 The sentence reechoed in the silence that followed it. It had been uttered in a shout. Gypo’s voice had suddenly broken loose from his lungs into a spontaneous expression of the emotion that shook him into a passion of feeling, looking at Mrs. McPhillip. He felt suddenly that he must express that feeling forcibly. Not by a whisper, or a plain restrained statement, but by a savage shout that would brook no contradiction. The shout wandered about in the room long after its sound had vanished. Nobody spoke. Its force was too tremendous. Everybody, for some amazing reason or other, sniffed at the smell of fried sausages that now permeated the atmosphere of the kitchen. The smell came from the pan still left on the fireplace, containing the sausages that had been cooking for Francis Joseph McPhillip’s supper when the police came. He had been so tired that he told his mother to bring his supper to him in bed. So they still remained there, on the side of the fireplace, forgotten.
@@ -960,7 +960,7 @@ He glared at Gypo so ferociously that his face began to twitch. His face was so 
 ===Chinese===
 随后杰克·麦克菲利普猛地在床上坐起身，一把抓住那顶从灰白脑袋上滑落的旧粗花呢帽。
 
-“哦，原来是你待在这儿，是不是？”他喊道，“你这遭天谴的孽种！”
+「哦，原来是你待在这儿，是不是？」他喊道，「你这遭天谴的孽种！」
 
 他恶狠狠地瞪着吉波，脸都开始抽搐了。他的脸叫太阳烤得厉害，远看几乎是黑的，近看是红棕色。他有一只玻璃假眼。另一只眼睛从玻璃眼旁边直直望过去，仿佛在守着它。他要看清一个人，就得把视线从那人身上错开。他这视线的错位一向叫他老婆心里发毛，以致如今他一朝她看，她就发抖。他那样望着空处，实在瘆人。他身量矮小单薄。他五十岁。
 
@@ -976,7 +976,7 @@ Mrs. McPhillip had awakened from her reverie as soon as her husband spoke. She h
 
 丈夫一开口，麦克菲利普太太就从出神中醒了过来。她惊起了一下，无声地叫出一口气，一把攥住心口。接着她慌忙揉了揉两只眼睛，朝他望去。一看见他，她的眼睛又黯了，微微抬起的身子重新陷回椅子里。
 
-“杰克，”她痛苦万分地喊道，“杰克！杰克，别难为他。他是弗兰基的朋友。他是我们家死去孩子的朋友。别难为他。做了的事就是做了。”
+「杰克，」她痛苦万分地喊道，「杰克！杰克，别难为他。他是弗兰基的朋友。他是我们家死去孩子的朋友。别难为他。做了的事就是做了。」
 
 ===Original===
 “Be damned to that for a story,” cried Jack. His voice was weak and jerky, just like the voice of his dead son. “A friend d’ye call him? What kind of friend d’ye call that waster that never did a day’s work in his life? That ex-policeman! He was even driven outa the police. That’s fine company for yer son, Maggie. It’s the likes o’ him that’s brought Frankie to his death an’ destruction. Them an’ their revolutions. It’s in Russia they should be where they could act the cannibal as much as they like, instead of leadin’ good honest Irishmen astray. Why don’t they get out of here and go back to England where they came from, with their rotten gold, gev to them be the Orangemen to turn Ireland into an uproar, so that the Freemasons could step in again and capture it. Ah-h-h-h, I’d like to get me fingers on yer throat, ye﻿—”
@@ -984,7 +984,7 @@ Mrs. McPhillip had awakened from her reverie as soon as her husband spoke. She h
 He was rushing across the floor at Gypo, but the three men had jumped up and caught him. They held him back. Gypo stared at him, as if in perplexity, without moving. But the muscles of his shoulders stiffened, almost unconsciously. His eyes wandered slowly from the fuming husband to the sobbing wife, who had again turned to the fire.
 
 ===Chinese===
-“这种鬼话让它见鬼去吧，”杰克喊道。他的嗓音虚弱、一顿一顿的，跟他死去儿子的嗓音一模一样。“你管这叫朋友？这种一辈子没干过一天正经活儿的废物，你管他叫什么朋友？还是个旧警察！连警察队伍都把他撵出来了。给你儿子寻的好伙伴，玛吉（Maggie）。就是他这号人，把弗兰基引到了死路上、引到了毁灭里。他们，还有他们的革命。他们就该待在俄国，在那儿爱怎么吃人怎么吃人，省得带坏善良老实的爱尔兰人。他们怎么不滚出这儿，滚回他们打那儿来的英格兰去，带上他们那臭金子——那是奥兰治党人给他们的，好把爱尔兰搅个底朝天，让共济会好再插进来把它夺回去。啊——啊——我恨不得掐住你的喉咙，你这——”
+「这种鬼话让它见鬼去吧，」杰克喊道。他的嗓音虚弱、一顿一顿的，跟他死去儿子的嗓音一模一样。「你管这叫朋友？这种一辈子没干过一天正经活儿的废物，你管他叫什么朋友？还是个旧警察！连警察队伍都把他撵出来了。给你儿子寻的好伙伴，玛吉（Maggie）。就是他这号人，把弗兰基引到了死路上、引到了毁灭里。他们，还有他们的革命。他们就该待在俄国，在那儿爱怎么吃人怎么吃人，省得带坏善良老实的爱尔兰人。他们怎么不滚出这儿，滚回他们打那儿来的英格兰去，带上他们那臭金子——那是奥兰治党人给他们的，好把爱尔兰搅个底朝天，让共济会好再插进来把它夺回去。啊——啊——我恨不得掐住你的喉咙，你这——」
 
 他正朝吉波冲过屋去，可那三个男人已经跳起来拉住了他。他们拦住了他。吉波一动不动地瞪着他，像是有些发怔。可他肩上的肌肉几乎不自觉地绷紧了。他的眼睛慢慢地从狂怒的丈夫身上移到啜泣的妻子身上，她又转向火炉去了。
 
@@ -996,9 +996,9 @@ Then the people from the parlour rushed into the kitchen, attracted by the shout
 The accent was good, but a little too good. It was too refined. The pronunciation of the words was too correct. It had not that careless certainty of the born lady. She spoke in an angry tenor voice, in the rich soft tones of the Midlands, her mother’s birthplace. Her voice had the softness of butter, that voice which patriotic Irishmen always associate with kindness and unassailable innocence and virtue, but which is really the natural mask of a stern, resolute character.
 
 ===Chinese===
-这时客厅里的人被喊声引来，涌进了厨房。领头的正是这家的小姐玛丽·麦克菲利普（Mary McPhillip）。她是个标致的年轻女人，体态丰盈，面颊红润，下颌坚定，赤褐色的头发剪成时兴的式样，蓝眼睛里带着一副“明白事理”的神气，一张偏大的嘴因激动而张得老大。除了这张嘴，她浑身上下每一处都属于一个寻常的爱尔兰中产阶级女子。这张嘴却是贫民窟的产物。它的尺寸，还有它动辄夸张地大张大合、把心思全盘托出的毛病——那是贫民窟姑娘的标记——毁掉了她身体其余部分和一身衣着的那份齐整雅致。她还穿着从写字间回来时的那身衣裳，一套神气的藏青色套装，她自己做的。裙子照时兴的式样裁得相当短，她两脚分得开开地站着，一副好人家的姑娘那种倨傲的姿势。两条形状好看的小腿裹着黑色薄丝袜。可是她双手叉在腰上，自己全然不觉，就那样站在一群杂七杂八的人跟前——那些人是跟着她从客厅涌进来看厨房里为什么闹起来的。
+这时客厅里的人被喊声引来，涌进了厨房。领头的正是这家的小姐玛丽·麦克菲利普（Mary McPhillip）。她是个标致的年轻女人，体态丰盈，面颊红润，下颌坚定，赤褐色的头发剪成时兴的式样，蓝眼睛里带着一副「明白事理」的神气，一张偏大的嘴因激动而张得老大。除了这张嘴，她浑身上下每一处都属于一个寻常的爱尔兰中产阶级女子。这张嘴却是贫民窟的产物。它的尺寸，还有它动辄夸张地大张大合、把心思全盘托出的毛病——那是贫民窟姑娘的标记——毁掉了她身体其余部分和一身衣着的那份齐整雅致。她还穿着从写字间回来时的那身衣裳，一套神气的藏青色套装，她自己做的。裙子照时兴的式样裁得相当短，她两脚分得开开地站着，一副好人家的姑娘那种倨傲的姿势。两条形状好看的小腿裹着黑色薄丝袜。可是她双手叉在腰上，自己全然不觉，就那样站在一群杂七杂八的人跟前——那些人是跟着她从客厅涌进来看厨房里为什么闹起来的。
 
-“这是吵什么，爸？”她说。
+「这是吵什么，爸？」她说。
 
 这口音是好口音，只是好得过了头。太文雅了。吐字太规矩了。它没有天生的贵妇人那种漫不经心的笃定。她用发怒的中音嗓门说着，带着中部地区——她母亲的出生地——那种丰润柔和的腔调。她的嗓音有黄油似的绵软，正是爱国爱尔兰人总要联想到善良、无可指摘的清白与美德的那种嗓音，可它其实只是一个严苛、决绝的性子的天然面具。
 
@@ -1010,7 +1010,7 @@ The father relaxed immediately. He began to tremble slightly. He was very much a
 The father slipped out of the hands of the men that were holding him and moved backwards until he reached the bed. He sat down on it without looking at it. He wiped his forehead with his sleeve although it was perfectly dry. But it had a prickly feeling in it, as if scores of needles had thrust themselves out from his brain through it. He always felt like that when he got an attack of nerves, especially since his son became a revolutionary, and it became known that his activities were being watched at police headquarters.
 
 ===Chinese===
-“我们家丢的人还没丢够么，”她接着说，“你还偏要像个醉醺醺的流浪汉那样撒泼？闭嘴，别丢你自己的脸。”她跺了跺右脚，又喊道：“闭嘴。”
+「我们家丢的人还没丢够么，」她接着说，「你还偏要像个醉醺醺的流浪汉那样撒泼？闭嘴，别丢你自己的脸。」她跺了跺右脚，又喊道：「闭嘴。」
 
 父亲立刻泄了劲。他开始微微发抖。他非常怕这个女儿。尽管他那骂人的功夫无可置疑，他向来一双儿女都怕。弗朗西斯心怀不满、加入革命组织那阵子，当父亲的为了开导老婆，几乎夜夜都要倾泻上几个钟头的威吓和咒骂，可儿子一进门，他就一声不吭了。他是个软弱、神经质的性子，有点歇斯底里，一时冲动起来什么事都干得出，却不能坚定地贯彻一条有理路的行动路线。可他的儿女都决绝。儿子的决绝，在于恨透了社会现状。他是一个决绝的、铁了心的革命者，有他父亲的那股劲头。女儿的决绝，在于铁了心要爬出贫民窟。
 
@@ -1024,17 +1024,17 @@ He looked at his daughter, at first in a cowed fashion. He was afraid of her, be
 “I told you to shut up,” said Mary in a calm, low voice, as she walked over to the bed, with her hands still on her hips. “It’s just like you,” she almost hissed, putting her doubled fists into the little pockets of her jacket. “It’s just like you to go back on your own son.”
 
 ===Chinese===
-他看着女儿，起初是一副怯懦的样子。他怕她，因为她已经长成了他从小催促她去做的那种人，“一位淑女”。他怕她，因为她受了那么好的教育，因为她有那么些“阔气”的朋友，因为她穿得那么讲究，因为她一天洗好几遍身子，因为她说话那么合规矩。可随即他又对这一切恼怒起来，想起自己是个社会主义者，是工会支部的主席，是本区的政治领袖，想起人人生而自由平等，还有……想起体面社会主义者们拿来哄自己、哄得自己相信自己是哲学家、是有原则的人的那一串口头禅。他开口了，嗓音里带着一股愤慨和警告的铿锵。
+他看着女儿，起初是一副怯懦的样子。他怕她，因为她已经长成了他从小催促她去做的那种人，「一位淑女」。他怕她，因为她受了那么好的教育，因为她有那么些「阔气」的朋友，因为她穿得那么讲究，因为她一天洗好几遍身子，因为她说话那么合规矩。可随即他又对这一切恼怒起来，想起自己是个社会主义者，是工会支部的主席，是本区的政治领袖，想起人人生而自由平等，还有……想起体面社会主义者们拿来哄自己、哄得自己相信自己是哲学家、是有原则的人的那一串口头禅。他开口了，嗓音里带着一股愤慨和警告的铿锵。
 
-“我在自己家里揭穿这个恶棍的真面目，倒要挨自家女儿骂作流浪汉？”他喊道，“对，还有其余那些恶棍，满嘴暴力、谋杀、革命，他们是工人阶级运动的祸害。我一辈子堂堂正正站在工友的事业一边。我最早就站出来为康诺利（Connolly）和社会主义事业说话，可我一向说，工人阶级最大的敌人，就是他们自己人里鼓吹暴力的那号人。我……”
+「我在自己家里揭穿这个恶棍的真面目，倒要挨自家女儿骂作流浪汉？」他喊道，「对，还有其余那些恶棍，满嘴暴力、谋杀、革命，他们是工人阶级运动的祸害。我一辈子堂堂正正站在工友的事业一边。我最早就站出来为康诺利（Connolly）和社会主义事业说话，可我一向说，工人阶级最大的敌人，就是他们自己人里鼓吹暴力的那号人。我……」
 
-“我叫你闭嘴，”玛丽说，声音平静而低沉，一面朝床边走去，双手仍叉在腰上。“你就是这副德行，”她几乎是嘶声说着，把攥紧的双拳插进外套的小口袋，“你就是这样背叛自己儿子的。”
+「我叫你闭嘴，」玛丽说，声音平静而低沉，一面朝床边走去，双手仍叉在腰上。「你就是这副德行，」她几乎是嘶声说着，把攥紧的双拳插进外套的小口袋，「你就是这样背叛自己儿子的。」
 
 ===Original===
 She did not know why she was saying this, but she felt some force driving her on in opposition to her father, in defence of her dead brother. Perhaps it was the audience she had behind her. Because, strangely enough, she herself hated Frankie for belonging to the Revolutionary Organization, since she got a position two years before as clerk in the offices of Gogarty and Hogan. Before that she had been a revolutionary herself, but not a member of any organization. She used to attend meetings and cheer and get into arguments with irritated old gentlemen, etc. But during the past two years her outlook on life had undergone a subtle change, gradual but definite. At first she began to get “disillusioned,” as she used to tell Francis, with the blasé air of a young girl of nineteen. Then she used to lecture him on the desirability of keeping better company. This was at the time when she made the acquaintance of Joseph Augustine Short, a young gentleman who was serving his apprenticeship with Gogarty and Hogan and wore plus fours and left Harcourt Street Station every Sunday morning, to play golf down the country somewhere. Finally, she became opposed violently “to the whole theory of revolution,” as being degenerating and “subversive of all moral ideas.” She became religious and got the idea into her head that she could convert Commandant Dan Gallagher, the leader of the revolutionary movement. All this later development had been quite recent, however, and had not matured fully in her character. It was yet merely plastic. It had not become a fixed habit of thought, surrounded by deep and bitter prejudices, that form themselves into “firm convictions.”
 
 ===Chinese===
-她自己也不知道为什么说这话，只觉得有股力量推着她往前，去顶撞父亲，去护卫死去的哥哥。也许是因为背后有这群看客。因为，说来奇怪，自打两年前她在戈加蒂与霍根的写字间当上文书，她自己恰恰因为弗兰基属于革命组织而恨他。在那以前，她自己也曾是个革命者，只是不属于任何组织。她常去参加集会，欢呼喝彩，跟被惹恼的老先生们争辩，等等。可在过去两年里，她的人生观经历了一场微妙的变化，渐进而确实。起初她开始“幻灭”——她常这样对弗朗西斯说，摆出一副十九岁姑娘倦怠世故的神气。接着她时常训他，说结交些上等些的朋友才是正理。那正是她结识约瑟夫·奥古斯丁·肖特（Joseph Augustine Short）的时候——一位年轻绅士，在戈加蒂与霍根那里当学徒，穿灯笼裤，每个星期日早晨从哈考特街车站（Harcourt Street Station）出发，到乡下什么地方打高尔夫。末了，她激烈地反对起“整套革命理论”来，说它堕落、“颠覆一切道德观念”。她变得虔诚起来，脑子里生出一个念头，觉得自己能感化丹·加拉格尔指挥官（Commandant Dan Gallagher），革命运动的领袖。不过这后一段演变都是近来才有的事，在她的性格里还没有完全长成。它还只是可塑的。它还没有变成一种固定的思维习惯，还没有叫那些深植的、怨毒的偏见团团围住，凝成“坚定的信念”。
+她自己也不知道为什么说这话，只觉得有股力量推着她往前，去顶撞父亲，去护卫死去的哥哥。也许是因为背后有这群看客。因为，说来奇怪，自打两年前她在戈加蒂与霍根的写字间当上文书，她自己恰恰因为弗兰基属于革命组织而恨他。在那以前，她自己也曾是个革命者，只是不属于任何组织。她常去参加集会，欢呼喝彩，跟被惹恼的老先生们争辩，等等。可在过去两年里，她的人生观经历了一场微妙的变化，渐进而确实。起初她开始「幻灭」——她常这样对弗朗西斯说，摆出一副十九岁姑娘倦怠世故的神气。接着她时常训他，说结交些上等些的朋友才是正理。那正是她结识约瑟夫·奥古斯丁·肖特（Joseph Augustine Short）的时候——一位年轻绅士，在戈加蒂与霍根那里当学徒，穿灯笼裤，每个星期日早晨从哈考特街车站（Harcourt Street Station）出发，到乡下什么地方打高尔夫。末了，她激烈地反对起「整套革命理论」来，说它堕落、「颠覆一切道德观念」。她变得虔诚起来，脑子里生出一个念头，觉得自己能感化丹·加拉格尔指挥官（Commandant Dan Gallagher），革命运动的领袖。不过这后一段演变都是近来才有的事，在她的性格里还没有完全长成。它还只是可塑的。它还没有变成一种固定的思维习惯，还没有叫那些深植的、怨毒的偏见团团围住，凝成「坚定的信念」。
 
 ===Original===
 For that reason she had responded suddenly to that strange exaltation, born of hatred for the law, which is traditional and hereditary in the slums. The one glorious romance of the slums is the feeling of intense hatred against the oppressive hand of the law, which sometimes stretches out to strike someone, during a street row, during an industrial dispute, during a Nationalist uprising. It is a clarion call to all the spiritual emotion that finds no other means of expression in that sordid environment, neither in art, nor in industry, nor in commercial undertakings, nor in the more reasonable searchings for a religious understanding of the universal creation.
@@ -1046,9 +1046,9 @@ Then she suddenly put her handkerchief to her nose and blew it fiercely. There w
 ===Chinese===
 正因为如此，她才突然响应了那股从恨法律而生的奇异的亢奋——这恨是贫民窟里世代相传的遗产。贫民窟唯一称得上辉煌的浪漫，就是对法律那只压迫之手的强烈憎恨，那只手有时会伸出来击打某个人，在一场街头斗殴里，在一场劳资纠纷里，在一场民族主义起义里。它是一声嘹亮的号角，唤起一切在那污浊环境里别无出路的性灵情感——无论在艺术里、在实业里、在商业营生里，还是在探求对普世造化的宗教理解这条较为合理的路上，那些情感都寻不到别的宣泄。
 
-“弗兰基做的事，我认到底，”她转身朝着众人喊道，“政治上我跟他不合，可人人都有权有自己的主张，人人都应当为自己的权利而战，依照……”她慌乱了，有点结巴。随后她猛地举起手，做了个激昂的手势，大声喊道：“不管怎么说，他是我哥哥，我要护他到底。”
+「弗兰基做的事，我认到底，」她转身朝着众人喊道，「政治上我跟他不合，可人人都有权有自己的主张，人人都应当为自己的权利而战，依照……」她慌乱了，有点结巴。随后她猛地举起手，做了个激昂的手势，大声喊道：「不管怎么说，他是我哥哥，我要护他到底。」
 
-接着她突然把手帕按在鼻子上，狠狠擤了一下。响起一片高声赞许的营营。父亲有气无力地想说句什么，又作罢了。听得见麦克菲利普太太咕哝了句什么，可是谁也不理会她。除了吉波，谁也没留意她。吉波还坐在地上盯着她，细细摩挲着她往日待他的种种好处，像摩挲一件他不久就得撒手的奢华珍宝。这场骚动虽然全是他惹起来的，此刻他却被忘掉了，淹没在死人的一双儿女争吵起来的这场更大的骚动里。
+接着她突然把手帕按在鼻子上，狠狠擤了一下。响起一片高声赞许的营营。父亲有气无力地想说句什么，又作罢了。听得见麦克菲利普太太咕哝了句什么，可是谁也不理会她。除了吉波，谁也没留意她。吉波还坐在地上盯着她，细细摩挲着她往日待他的种种好处，像摩挲一件他不久就得撒手的奢华珍宝。这场骚动虽然全是他惹起来的，此刻他却被忘掉了，淹没在死者的父亲和妹妹争吵起来的这场更大的骚动里。
 
 ===Original===
 Then Mary turned to Gypo and addressed him.
@@ -1060,7 +1060,7 @@ Gypo started and looked at Mary with his tufted eyebrows twitching ominously lik
 ===Chinese===
 随后玛丽转向吉波，对他开了口。
 
-“你要是我哥哥的朋友，”她说，“这儿欢迎你。到客厅来一趟。我有话跟你谈。”
+「你要是我哥哥的朋友，」她说，「这儿欢迎你。到客厅来一趟。我有话跟你谈。」
 
 吉波一激灵，看着玛丽，两撮浓眉不祥地抽动着，像两张兽嘴。可他一言不发。这粗野的盯视让她窘了，微微红了脸。她在喉咙里咳了一声，手指抵在唇上。她开始急急地说起来，仿佛在为自个儿竟敢冒失地向这粗野的巨人开口求恳而赔不是。
 
@@ -1072,9 +1072,9 @@ She stopped in confusion, amazed at the startling change that had come over Gypo
 As he bent his head and the upper part of his body to jump to his feet, his right trousers pocket was turned mouth to the ground. Four silver coins fell to the cement floor with a rattling noise. These coins were the change he had received in the public-house.
 
 ===Chinese===
-“是这样的，弗兰基告诉我们，他来这儿以前在邓博伊寄宿舍碰见了你。他进了城、还没进这个家门之前，只见过你一个人，所以我想，也许那个……你兴许能够……”
+「是这样的，弗兰基告诉我们，他来这儿以前在邓博伊寄宿舍碰见了你。他进了城、还没进这个家门之前，只见过你一个人，所以我想，也许那个……你兴许能够……」
 
-她惶惑地住了口，被吉波身上那惊人的变化骇了一跳。她说话的当口，某种狂暴的情绪攫住了他，他的脸扭曲起来，仿佛正凝望什么令人魂飞魄散的恐怖。于是她停住了。他的脸僵着，朝她呆张着。然后不知为什么，他一跃而起，跳起来的同时放足嗓门喊道：“好吧。”
+她惶惑地住了口，被吉波身上那惊人的变化骇了一跳。她说话的当口，某种狂暴的情绪攫住了他，他的脸扭曲起来，仿佛正凝望什么令人魂飞魄散的恐怖。于是她停住了。他的脸僵着，朝她呆张着。然后不知为什么，他一跃而起，跳起来的同时放足嗓门喊道：「好吧。」
 
 他低头弯腰、上半身往前一纵跳起来的时候，右边裤袋的袋口翻向了地。四枚银币哗啦啦落在水泥地上。这些硬币是他在酒馆里接的找头。
 
@@ -1090,7 +1090,7 @@ Somebody stooped to pick up the coins.
 
 有人弯下腰去捡那些硬币。
 
-“别碰它们，”吉波吼道。
+「别碰它们，」吉波吼道。
 
 ===Original===
 He swooped down to the floor and his right palm, spread flat, covered the coins with the dull sound of a heavy dead fish falling on an iron deck.
@@ -1102,7 +1102,7 @@ Gypo took no notice of the explanation. As he collected the coins in his left fi
 ===Chinese===
 他猛地扑到地上，右掌摊平，一下罩住那些硬币，发出一声重死鱼摔在铁甲板上的闷响。
 
-“我不过是想替你捡起来，吉波，”那个弯腰去捡的干瘪的面粉厂工人喘着气说。吉波这一扑，把他撞得跪在了地上。
+「我不过是想替你捡起来，吉波，」那个弯腰去捡的干瘪的面粉厂工人喘着气说。吉波这一扑，把他撞得跪在了地上。
 
 吉波没理会这番解释。他把硬币拢进左拳，右手撑地重新站起来，一边侧耳听着，等着那一击。
 
@@ -1114,11 +1114,11 @@ But there was no attack. Everybody was amazed, mesmerized by the curious movemen
 There was a dead silence for three seconds. Then a perceptible shudder ran through the room. Everybody remembered with horror that there was a suspicion abroad, a suspicion that an informer had betrayed Francis Joseph McPhillip. Informer! A horror to be understood fully only by an Irish mind. For an awful moment each one present suspected himself or herself. Then each looked at his or her neighbour. Gradually rage took the place of fear. But it had no direction. Even the most daring gasped when their minds suggested, that possibly the great fierce giant might have had﻿ ﻿… Impossible!
 
 ===Chinese===
-可那一击没有来。人人都惊呆了，叫这头被惹恼的巨人的古怪动作迷住了。他们张着嘴呆望，唯独巴特利·马尔霍兰和汤米·康纳例外——两人站在后头，眯着眼古怪地相觑。吉波的眼睛在屋里飞快一扫，撞见了他们俩。不知被哪股突来的冲动鞭着，他把右手高举过头，跺了跺右脚，脑袋往后一仰，仰面直朝天，喊道：
+可那一击没有来。人人都惊呆了，叫这头被惹恼的巨人的古怪动作迷住了。他们张着嘴呆望，唯独巴特利·马尔霍兰德和汤米·康纳例外——两人站在后头，眯着眼古怪地相觑。吉波的眼睛在屋里飞快一扫，撞见了他们俩。不知被哪股突来的冲动鞭着，他把右手高举过头，跺了跺右脚，脑袋往后一仰，仰面直朝天，喊道：
 
-“我在全能的天主面前起誓，我警告过他，叫他离这所房子远远的。”
+「我在全能的天主面前起誓，我警告过他，叫他离这所房子远远的。」
 
-死一样的寂静持续了三秒。随后一阵看得见的战栗传过整个房间。人人都惊恐地记起来：外面正流散着一个疑团——疑心有个告密者出卖了弗朗西斯·约瑟夫·麦克菲利普。告密者！这是唯有爱尔兰人的心灵才能充分懂得的一种恐怖。有一个可怕的瞬间，在场每一个人都疑心起了自己。随后每个人又去看自己的邻人。渐渐地，狂怒取代了恐惧。可它没有方向。连胆子最大的人，脑子里闪过“说不定那凶猛的大巨人可能……”的念头时，也倒抽了一口冷气。不可能！
+死一样的寂静持续了三秒。随后一阵看得见的战栗传过整个房间。人人都惊恐地记起来：外面正流散着一个疑团——疑心有个告密者出卖了弗朗西斯·约瑟夫·麦克菲利普。告密者！这是唯有爱尔兰人的心灵才能充分懂得的一种恐怖。有一个可怕的瞬间，在场每一个人都疑心起了自己。随后每个人又去看自己的邻人。渐渐地，狂怒取代了恐惧。可它没有方向。连胆子最大的人，脑子里闪过「说不定那凶猛的大巨人可能……」的念头时，也倒抽了一口冷气。不可能！
 
 ===Original===
 “There’s no man suspects ye, Gypo. Ye needn’t be afraid of that,” cried Tommy Connor, the huge red-faced docker with immense jaws like a bullock, who had been whispering to Bartly Mulholland.
@@ -1128,11 +1128,11 @@ He had spoken spontaneously with a queer note of anger in his voice.
 “Nobody suspects ye. Good God, man!﻿ ﻿…”
 
 ===Chinese===
-“没有人疑你，吉波。这个你不用怕，”汤米·康纳喊道。那码头工人红着脸膛，块头极大，下颌阔得像头公牛，方才一直在跟巴特利·马尔霍兰咬耳朵。
+「没有人疑你，吉波。这个你不用怕，」汤米·康纳喊道。那码头工人红着脸膛，块头极大，下颌阔得像头公牛，方才一直在跟巴特利·马尔霍兰德咬耳朵。
 
 他是脱口而出的，嗓音里带着一缕古怪的怒意。
 
-“谁也不疑你。老天爷，伙计！……”
+「谁也不疑你。老天爷，伙计！……」
 
 ===Original===
 There was a chorus of agreement. Everybody was eager to assent to the statement that Connor had made. Somebody put his hand on Gypo’s shoulder and began to say: “Sure it’s well known that …”
@@ -1142,7 +1142,7 @@ But Gypo elbowed the man away fiercely and set out hurriedly across the floor to
 This impulse that had possession of him now was of the same origin as the one that controlled him when he was looking into the shop window thinking of his youth.
 
 ===Chinese===
-响起一片附和。人人都巴不得赞成康纳这句话。有人把手搭上吉波的肩膀，开口说道：“这谁都知道，……”
+响起一片附和。人人都巴不得赞成康纳这句话。有人把手搭上吉波的肩膀，开口说道：「这谁都知道，……」
 
 可吉波狠狠一肘把那人顶开，匆匆穿过屋地，朝麦克菲利普太太走去。他用胳膊肘把挡道的人一个个顶开，看也不看他们。他站到麦克菲利普太太面前。他无动于衷地盯了她片刻。随后他缓缓抬手到头上，摘下帽子。他感到自己被一股按捺不住的冲动推动着。他的全部动作，都在头脑觉察到之前就自己完成了。他的头脑在后面漫无目的地追赶着他的动作，无力地责备着它们，低声提出警告。可它毫无力量。
 
@@ -1158,7 +1158,7 @@ He felt a mad desire to pull out the roll of notes and give them to her also, bu
 ===Chinese===
 他忘其所以了。嘴唇哆嗦。喉咙哽住。他咽下一口气，发出一个成声的音，像一声痛呼。他朝麦克菲利普太太伸出左手。他慢慢摊开手掌。四枚白花花的银币躺在那里。
 
-“拿着，”他喃喃说，“您待我好，您遭了难，我难过。”
+「拿着，」他喃喃说，「您待我好，您遭了难，我难过。」
 
 他生出一股疯狂的欲望，想把那一卷钞票也掏出来给她，可单是想到这样疯狂的举动，他就打了个寒噤。他只把那四枚硬币丢进了麦克菲利普太太的裙兜。
 
@@ -1170,7 +1170,7 @@ Two men rushed out after him. They were Bartly Mulholland and Tommy Connor, the 
 ===Chinese===
 麦克菲利普太太瞥了一眼那些钱，随即放声痛哭起来。那哭声把吉波逼疯了。他转身朝门口冲去。脚在门框上绊了一下，整个人跌撞进门厅。他顺着过道一路狂奔，咒骂着，朝每个挡道的人狠命挥拳。他站到临街大门外，深深地呼吸。
 
-两个男人跟着冲了出来。是巴特利·马尔霍兰和码头工人汤米·康纳。
+两个男人跟着冲了出来。是巴特利·马尔霍兰德和码头工人汤米·康纳。
 
 ## V / 五
 
@@ -1338,7 +1338,7 @@ During the previous autumn a terrific sensation had been caused all over Ireland
 Then immediately Commandant Dan Gallagher became a public figure and a general topic of conversation. He came out of obscurity in a night as it were. People suddenly discovered that he was a power in the country. He was photographed and interviewed and his photographs appeared in all the newspapers both in this country and in England and in America. He promptly denounced the murder as a “foul crime against the honour of the working class and the whole revolutionary movement.” He began to be feared intensely in official quarters as a “slippery customer.” This phrase was used at a Government Cabinet meeting.
 
 ===Chinese===
-前一年秋天，M——地区的农场雇工罢工在爱尔兰全境引起了莫大的轰动。农场主联合会秘书遇害，把这桩轰动推向了危机的顶点。人们头一回发现，革命组织（Revolutionary Organization）已经把影响扩散到了农场雇工中间，遍布全国。总之是有些名堂露了出来。政府手下一个秘密组织同共产党人的组织交叠在了一起，激起了一点沸腾的动静，随即便被政府压了下去。公开泄露出去的风声很少。报纸被禁止谈论此事。都柏林的保守派报纸登了些怯生生的社论，要求政府对人民开诚布公。这桩「危害国家安全的阴谋」，究竟真正闹到了多大？
+前一年秋天，M——地区的农场雇工罢工在爱尔兰全境引起了莫大的轰动。农夫工会书记遇害，把这桩轰动推向了危机的顶点。人们头一回发现，革命组织（Revolutionary Organization）已经把影响扩散到了农场雇工中间，遍布全国。总之是有些名堂露了出来。政府手下一个秘密组织同共产党人的组织交叠在了一起，激起了一点沸腾的动静，随即便被政府压了下去。公开泄露出去的风声很少。报纸被禁止谈论此事。都柏林的保守派报纸登了些怯生生的社论，要求政府对人民开诚布公。这桩「危害国家安全的阴谋」，究竟真正闹到了多大？
 
 紧接着，丹·加拉格尔指挥官（Commandant Dan Gallagher）就一举成了公众人物，成了街谈巷议的话题。他仿佛一夜之间就从默默无闻中冒了出来。人们突然发现，他在国内算得上一股势力。有人给他拍照，有人采访他，他的照片登遍了爱尔兰本国以及英格兰和美国的各家报纸。他随即公开谴责那桩谋杀，称之为一桩「玷辱工人阶级荣誉和整个革命运动的卑劣罪行」。官方场面上的人开始对他怕得厉害，说他是「一个滑头的角色」。这个字眼是在政府内阁会议上用的。
 
@@ -1617,7 +1617,7 @@ He spoke slowly and casually, looking at Gypo in a brooding way.
 
 “Why, I mean the grudge that the Rat had in for Frankie,” Gypo replied confidentially and with an air of great importance.
 ===Chinese===
-此刻他完全沉浸在对自己聪明的回味里。加拉格尔和另外两个人以彻骨的沉默听着他的故事，他竟毫无察觉。他正快意地回味着旧日时光——那时他在警察局，在牢房里看守犯人。他惯于在夜的死寂中一站整点钟，撩拨那囚犯，用眼睛、用突然亮出一手力气、用一声狂笑、用无言的瞪视，把他吓个半死。此刻他感到的正是当年那股滋味。灌下肚的威士忌给他壮着兴，过去几个钟头紧绷的神经又推着他往前涌，他恍惚觉得，加拉格尔和另外两个人都攥在他手心里，他是警察，他们是求他办事的平民——求的是一桩非法的恩情，一桩把他们置于他掌中的恩情。旧日正是这个样子：那时他惯于一面喝酒，一面卖给加拉格尔一些小道消息；那些消息，他想，无伤大雅，无非是总部例行公事和侦探队人马布置的零碎。
+此刻他完全沉浸在对自己聪明的回味里。加拉格尔和另外两个人以彻骨的沉默听着他的故事，他竟毫无察觉。他正快意地回味着旧日时光——那时他在警察局，在牢房里看守犯人。他惯于在夜的死寂中一站整整一个钟头，撩拨那囚犯，用眼睛、用突然亮出一手力气、用一声狂笑、用无言的瞪视，把他吓个半死。此刻他感到的正是当年那股滋味。灌下肚的威士忌给他壮着兴，过去几个钟头紧绷的神经又推着他往前涌，他恍惚觉得，加拉格尔和另外两个人都攥在他手心里，他是警察，他们是求他办事的平民——求的是一桩非法的恩情，一桩把他们置于他掌中的恩情。旧日正是这个样子：那时他惯于一面喝酒，一面卖给加拉格尔一些小道消息；那些消息，他想，无伤大雅，无非是总部例行公事和侦探队人马布置的零碎。
 
 「先前没想到什么？」加拉格尔冷冷地说。
 
@@ -2376,7 +2376,7 @@ He had been standing with his palms against the edge of the marble-topped counte
 
 他转动眼珠，扫过四周密密匝匝立着的人头，有的齐他的上臂，有的齐他的腰，间或有一个像他一样的高个子，红红的精瘦脖子上筋结累累，朝食物柜台那边拼命探着，喉咙突突直跳。
 
-「人-a-真多呀，」那意大利人突然咕哝了一句，双手做了个客气的手势，既点明在场的人数，也露出了他心底的疑虑。
+「人——可真多呀，」那意大利人突然咕哝了一句，双手做了个客气的手势，既点明在场的人数，也露出了他心底的疑虑。
 
 「没的事，」吉波咕哝道。「发一份数一份。我付账。您呐，别操心。退后点儿。」
 
@@ -2695,7 +2695,7 @@ A wave of passion surged through his body. He was on the point of opening his mo
 ===Chinese===
 「有什么不可以的，」他出声咕哝道。「凭什么我就不能去乐一乐？啊？在女人身上花几个子儿，再喝上几杯，给晚饭添点暖和。」
 
-一股热望涌遍他的全身。他张口就要喊出声来，却转而焦急忙把那只手伸进裤袋，去摸他那卷钱。摸着了。他舒了一口气。
+一股热望涌遍他的全身。他张口就要喊出声来，却转而焦急地把那只手伸进裤袋，去摸他那卷钱。摸着了。他舒了一口气。
 
 「他们本可能把它摸走的，」他咕哝着，小眼睛里一片郑重。「那一伙子人全是些废物。冬夜里你连自己的衬衫都不能托付给他们。就是教皇床底下的夜壶，他们也敢偷走。这一带近来罪犯多得吓人。」
 
@@ -2820,7 +2820,7 @@ The women, on the other hand, looked at Gypo with disfavour. There were ten of t
 ===Chinese===
 房间里挤满了人。房间很大。石板地，一座敞开的大壁炉，巨大的炉格里一堆泥炭火烧得正旺，两侧炉台上坐着冒汽的水壶。一架碗橱上摆满了亮闪闪、五颜六色的代尔夫特陶器。天花板很高，刷得雪白。墙上挂满了女人的画片，摆出种种多情的姿势，赤裸程度深浅不一，足以唤起各色男人心中的欲念。屋里样样东西都干净得一尘不染，可空气又暖又沉，因为炉火相当旺，又混着香水和酒的两股气味。
 
-这股沉甸甸、懒洋洋的气味把吉波托举了起来。他眼珠子在屋里滚了一圈，张开鼻孔深深吸了一口气。人人都在看他。在场的男人有八个：三个大学生，一个画家，一个医生，还有三个从乡下来的年轻乡绅少爷，进城来「放荡」一场的。他们把妓院包了一夜，吩咐老板娘谁也不放进来；可吉波闯进来，他们并没有见怪。他们此刻正处在醺醺然最妙的那一阶段——让酒气和不荤不素的想头填满的脑子，会把最古怪的事情也当成正常又受欢迎的。门外那场扭打和吉波进门的架势，在他们身上没起一点作用。他这副模样，巍巍然一座塔，一身粗布工装，那顶小圆帽扣在大脑壳上，倒勾起了他们的兴味，觉得这是为他们助兴备下的一种新花样。他们望着他，半笑不笑的，眼睛里带着醉意初起时那种朦胧恍惚的神情。
+这股沉甸甸、懒洋洋的气味把吉波托举了起来。他眼珠子在屋里滚了一圈，张开鼻孔深深吸了一口气。人人都在看他。在场的男人有八个：三个大学生，一个画家，一个医生，还有三个从乡下来的年轻乡绅少爷，进城来「放荡」一场的。他们把妓院包了一夜，吩咐老板娘谁也不放进来；可吉波闯进来，他们并没有见怪。他们此刻正处在醺醺然最妙的那一阶段——让酒气和肉欲享乐的想头填满的脑子，会把最古怪的事情也当成正常又受欢迎的。门外那场扭打和吉波进门的架势，在他们身上没起一点作用。他这副模样，巍巍然一座塔，一身粗布工装，那顶小圆帽扣在大脑壳上，倒勾起了他们的兴味，觉得这是为他们助兴备下的一种新花样。他们望着他，半笑不笑的，眼睛里带着醉意初起时那种朦胧恍惚的神情。
 
 女人们却反过来，带着嫌恶看吉波。在场的一共十个。有几个几乎赤裸着，醉得七荤八素，坐在男人膝上，手里端着酒杯，嘴里叼着烟。另几个衣冠齐整、一副上街的打扮，正正经经坐在自己的椅子上，好像只是路过、顺脚进来的。她们看见吉波，一张张硬邦邦的脸都沉了下来。他穿得像个做工的。所以他没钱。所以她们冲他沉脸。这是家「上等」妓院。这里的女人个个是「淑女」。他那身寒酸的衣裳、那副粗野的相貌，把她们的「阶级」本能全激起来了。
 
@@ -3068,7 +3068,7 @@ She backed to the wall, staring furtively at the fur-coated woman. She was in th
 
 她退到墙根，贼忒兮兮地盯着那穿皮草的女人。她被她的一个「幻象」攫住了。吉波两臂松松垂在身侧，直盯着那穿皮草的女人。
 
-「听着，」那女人接着说，「我对你们谁都没有恶意。你们谁也由不得自己。连你我也并不怀恨，贝蒂大妈。我心里很清楚，若不是你，我早就饿死了，或者……或者落在一个更糟的地方。我住在你这屋里已经一个月了，你一直待我不坏。我很明白，谁都帮不了任何事。我是英国人，一个陆军军官的太太，所以你们这些姑娘对我有偏见，也是自然的——」
+「听着，」那女人接着说，「我对你们谁都没有恶意。你们谁也由不得自己。连你我也并不怀恨，贝蒂大妈。我心里很清楚，若不是你，我早就饿死了，或者……或者落在一个更糟的地方。我住在你这屋里已经一个月了，你一直待我不坏。我很明白，谁也由不得自己。我是英国人，一个陆军军官的太太，所以你们这些姑娘对我有偏见，也是自然的——」
 
 「根本不是那么回事，」康尼马拉的玛吉嚷道；「是你那自高自大的做派才——」
 
@@ -3168,7 +3168,7 @@ There were other people in the room, two young women who sat on chairs and Jimmy
 
 碧蒂·伯克是个中年妇人，黑眼睛里透着一副阴沉的神色，蜡黄的面颊鼓鼓胀胀，喉咙也虚肿着。她属于那一类爱尔兰女人：惯于暴饮暴食、随后又受消化不良的罪，因而动不动就火气上撞。这类人心肠软得不行，全无审美感，暴烈、好斗、粗野、慷慨、反复无常。碧蒂上身穿一件白罩衫，下身一条蓝裙子。她那头花白头发按乡下女人的样式从正中分开，紧紧地梳拢到脑后。
 
-屋里还有别的人：两个坐在椅子上的年轻女人，还有「小白脸」吉米（Jimmy “the fancy man”），他朝右侧着身子，躺在炉火对面的高背长椅上。
+屋里还有别的人：两个坐在椅子上的年轻女人，还有「小白脸」吉米（Jimmy 'the fancy man'），他朝右侧着身子，躺在炉火对面的高背长椅上。
 
 ===Original===
 Mulholland looked around the room slowly. Then he spoke.
@@ -3324,7 +3324,7 @@ Mulholland looked around at all this before he spoke. It was as well to get the 
 
 「不，」他说。「我不喝酒。你该走了。」
 
-「滚你的，你这个小鬼头，」吉波吼道，猛地跳起身来，带起一阵靴底刮地、手掌拍打的巨响。「你在跟谁下命令？」
+「滚你的，你这个小鬼头，」吉波吼道，猛地跳起身来，带起一阵脚底刮地、拍打地板的巨响。「你在跟谁下命令？」
 
 ===Original===
 He took a pace forward and reached out his right hand, but Mulholland had drawn his revolver and taken a pace to his rear. At the same time he called out in a hissing whisper:
@@ -3799,7 +3799,7 @@ Mulligan began again to talk.
 ===Chinese===
 「这就对了。你为什么退出的？」
 
-「我退出它，加拉格尔指挥官，为的缘由，您跟我自己一样清楚。」他的声音变得激愤而尖利。「我退出，是因为这个世界上除了老婆子——就是我妹妹——我唯一放在心上的人，毁在了它手里。可轮不着我来审判。轮不着我……」
+「我退出它，加拉格尔指挥官，为的缘由，您跟我自己一样清楚。」他的声音变得激愤而尖利。「我退出，是因为这个世界上除了老婆子之外，我唯一放在心上的人——就是我妹妹——毁在了它手里。可轮不着我来审判。轮不着我……」
 
 「很好，」加拉格尔打断他。「你是因为私怨离开组织的。那怨气是冲着组织里哪个具体的人吗？」
 
@@ -4069,7 +4069,7 @@ Again it was the same bewildered, agonizing cry of a lost human soul. A weak, th
 
 又是那样一声迷惘、痛楚的哀号，一个失丧的灵魂的哀号。一声微弱、纤细、孩子气的嗓音，从一条大汉嘴里发出来。
 
-「呃，不打紧，」加拉格尔轻快地说，「这一段就搁下。咱们接着捋。你去贝蒂大妈那儿之前，马尔霍兰德在一家炸鱼薯条店看见你，请了一大帮人白吃了一顿。他说你在那儿花了一镑上下。两镑，三镑，两镑，一镑。……哎呀！你那阵子手面可真阔。美国水手的饷银当然高。钱撒得四面八方，嗯？像个百万富翁！不过那当然是你自己的事。我们只是一心要把手头这桩案子查到底。这桩案子说穿了就一句话：*是谁出卖了你的伙伴弗朗西斯·约瑟夫·麦克菲利普？*
+「呃，不打紧，」加拉格尔轻快地说，「这一段就搁下。咱们接着捋。你去贝蒂大妈那儿之前，马尔霍兰德在一家炸鱼薯条店看见你，请了一大帮人白吃了一顿。他说你在那儿花了一镑上下。两镑，三镑，两镑，一镑。……哎呀！你那阵子手面可真阔。美国水手的饷银当然高。钱撒得四面八方，嗯？像个百万富翁！不过那当然是你自己的事。我们只是一心要把手头这桩案子查到底。这桩案子说穿了就一句话：*是谁出卖了你的伙伴弗朗西斯·约瑟夫·麦克菲利普？*」
 
 ===Original===
 Gallagher uttered the sentence slowly and in a loud voice, looking closely at Gypo as he did so. Gypo started. His lips opened wide. But he remained silent. His lips moved, forming the words Gallagher had uttered silently.
@@ -4175,7 +4175,7 @@ All the countless centuries of human development that had left their impression 
 ===Chinese===
 一场骤变落到了他身上。正如闷热的一天里雷雨骤然砸向平静的海，把油腻的海面劈开，覆上翻腾的黑脊和白花花搅动的泡沫，他的身体和灵魂也这样应着加拉格尔眼睛里突来的闪电、应着他嗓音里那不祥的爆响——那嗓音吐着裹了糖的威吓，同字句魔鬼似的嬉戏——瘫塌下去，塌成一大堆松软瘫软的烂泥，在木凳上扭动，一堆纠缠的肢体无助地堆叠着。他的头朝胸前垂下，在下巴这个枢轴上左右晃。他的眼睛陷进眼窝。他的脸变成死灰，僵住。他的两条腿松了。他的胃皱缩起来，像一堵没了支撑的墙塌落在自己的地基上。他整个身体打着颤，抽搐出一种慑人的动作，庞大而不似人形，作为一场堕落的丑态令人作呕，可在它的无助里又叫人可怜。
 
-无数个世纪的人类演进，曾经把它们的印记留在那具身体上，把它造成一尊神明般的人的光辉形像；在这场苦刑里全都枯萎了，只剩下一堆混乱的肢体在扭动，一幅幅怪异的幻象在他抽搐的五官上飞驰而过。
+无数个世纪的人类演进，曾经把它们的印记留在那具身体上，把它造成一尊神明般的人的光辉形象；在这场苦刑里全都枯萎了，只剩下一堆混乱的肢体在扭动，一幅幅怪异的幻象在他抽搐的五官上飞驰而过。
 
 ===Original===
 The sight was fearsome even to the callous men that surrounded him. Even *their* hardened souls saw a vision of a strange life just then, an unknown and unexpected phantom that comes to some once in their lives and that never comes to many, the phantom of a human soul stripped naked of the covering of civilization, lying naked and horror-stricken, without help, without hope of mercy. They forgot for the moment their hatred of him. They forgot that this helpless, shapeless mass of humanity was a menace to their lives. They forgot that he was a viper they must crush. They only knew at that moment, that he was a poor, weak human being like themselves, a human soul, weak and helpless in suffering, shivering in the toils of the eternal struggle of the human soul with pain.
@@ -4650,7 +4650,7 @@ Mary McPhillip screamed. Gallagher did not heed her. For three seconds his body 
 加拉格尔听到第一声枪响，怒冲冲地一跃而起。他还以为自己的命令被违抗了，他们没等把囚犯带上山就把他枪毙了。可他人还没站直，怒气已经变成了恐惧。他听见一阵奔跑的脚步声，一片乱哄哄的叫喊，人们在惊慌失措地激动喊着：
 「他跑了。他跑了。」
 「楼梯。楼梯。上楼梯，快。」
-玛丽·麦克菲利普发出一声尖叫。加拉格尔没有理会她。足足有三秒钟，恐惧把他浑身子麻木了，一根筋都动弹不得。他的嘴唇哆嗦着。他像一个心力交瘁、眼看心脏病就要发作的人。他站立不稳，像一棵被连根拔起的树，晃晃悠悠地撑着不倒。玛丽跳起来，紧紧攀住他。他没有看她。这时马尔霍兰德冲了进来。他吓得面色铁青。
+玛丽·麦克菲利普发出一声尖叫。加拉格尔没有理会她。足足有三秒钟，恐惧把他浑身麻木了，一根筋都动弹不得。他的嘴唇哆嗦着。他像一个心力交瘁、眼看心脏病就要发作的人。他站立不稳，像一棵被连根拔起的树，晃晃悠悠地撑着不倒。玛丽跳起来，紧紧攀住他。他没有看她。这时马尔霍兰德冲了进来。他吓得面色铁青。
 
 ===Original===
 “He’s escaped, Commandant,” he gasped; “he’s gone.”
@@ -4783,7 +4783,7 @@ He sat down beside her. He took her right hand gently into both his own and bega
 ===Original===
 Mary turned towards him eagerly and swallowed her breath. Her eyes grew moist and her lips quivered. The gentle tone of his voice went straight to her heart. It drew her towards him, not with the dreadful fascination with which she was drawn towards him before, but with a soft, gentle attraction, like what she had imagined love would be. Not the calm, calculating, respectable affection she experienced for the man she intended to marry, Joseph Augustine Short, but that tumultuous, devouring passion which she had expected real love to be, the love that was written of in books and poems. Ah! How she could love him like this! Soft and gentle like this! She could approach him and touch him, touch something in him that was soft and gentle and sympathetic and human. He was in danger. Good God! It was good that he was in danger, if it helped to disclose to her his real self. It had made him weak, this danger, ridding him of the horrid, impenetrable strength, that kept him cruel and cold. If she could have him to herself like this, she would sacrifice even her religion for his love. Aye! She would even forsake God for him like this.
 ===Chinese===
-玛丽急切地朝他转过身去，屏住了呼吸。她的眼睛湿润了，嘴唇发颤。他嗓音里的温柔直透她的心田。这温柔把她朝他吸引过去——不再是先前那种叫她心惊肉跳的魔力，而是一种柔软、温存的引力，就像她想象中爱情该有的样子。不是她对那个打算嫁的人——约瑟夫·奥古斯丁·肖——所怀的那种平静的、精打细算的、体面的情意，而是她曾经期待真正的爱情该有的那种狂风骤雨、吞噬一切的热情，是书里诗里写的那种爱情。啊！她多想就这样爱他！就这样温存柔软地爱他！她可以走近他，抚摸他，抚摸他身上某种柔软、温存、富于同情而有人性的东西。他正处于危险之中。老天爷！他在危险中倒是好事，倘若这危险能让她看清他真实的自我。这危险使他软弱下来，剥去了他那层可憎的、坚不可摧的强硬，正是那层东西使他冷酷无情。要是她能这样独自拥有他，为了他的爱，她连自己的宗教都可以牺牲。是啊！为了他，她甚至可以这样背弃上帝。
+玛丽急切地朝他转过身去，屏住了呼吸。她的眼睛湿润了，嘴唇发颤。他嗓音里的温柔直透她的心田。这温柔把她朝他吸引过去——不再是先前那种叫她心惊肉跳的魔力，而是一种柔软、温存的引力，就像她想象中爱情该有的样子。不是她对那个打算嫁的人——约瑟夫·奥古斯丁·肖特——所怀的那种平静的、精打细算的、体面的情意，而是她曾经期待真正的爱情该有的那种狂风骤雨、吞噬一切的热情，是书里诗里写的那种爱情。啊！她多想就这样爱他！就这样温存柔软地爱他！她可以走近他，抚摸他，抚摸他身上某种柔软、温存、富于同情而有人性的东西。他正处于危险之中。老天爷！他在危险中倒是好事，倘若这危险能让她看清他真实的自我。这危险使他软弱下来，剥去了他那层可憎的、坚不可摧的强硬，正是那层东西使他冷酷无情。要是她能这样独自拥有他，为了他的爱，她连自己的宗教都可以牺牲。是啊！为了他，她甚至可以这样背弃上帝。
 
 ===Original===
 So she thought, looking at him with tears in her eyes.
@@ -5037,7 +5037,7 @@ Gypo’s head became hot and stuffy. His eyes closed, as a sudden pain struck hi
 
 两个人站在巴特桥（Butt Bridge）靠他这头。他们已经抢在他前头了。他听着。他还把玩着最后一丝指望。他小心地挪过那片空地，想躲进海关大楼（Custom House）的废墟里。他到了。他凑近细看那两个人。还是看不真切。说到底，他们也许是劫道的、做工的、寻地方过夜的无家可归的家伙、从窑子里出来、回家路上还要醉醺醺争到最后一场的学生。他又往前爬近了些。跟着他的小眼睛眨了眨，眯了起来。
 
-一个人弓着身子抵挡砭骨的风。吉波认出了那个映在天幕上的弓身人影。是马尔霍兰。另一个直挺挺站着、双手插在兜里的，是彼得·哈克特。
+一个人弓着身子抵挡砭骨的风。吉波认出了那个映在天幕上的弓身人影。是马尔霍兰德。另一个直挺挺站着、双手插在兜里的，是彼得·哈克特。
 
 吉波的头发热发胀。他闭上了眼，一阵突如其来的疼痛扎在他额头上。他有一股冲动，想冲上去掐死这两个人。可他没有动。他不怕他们俩，尽管他们带着枪。他不怕他们的枪。可他们是组织的一部分。组织就在桥上。它赶在他前头到了那儿。他过不去。加拉格尔那双冷冰冰、玻璃似的眼睛就盯着这座桥。他过不去。
 
@@ -5273,7 +5273,7 @@ Katie Fox’s voice was cold and passionless, but Gypo did not notice. She had a
 
 床上的老太太把眼睛从吉波瞟到凯蒂，又从凯蒂瞟回吉波。她的眼珠子欢喜得直打转。她一个劲儿搂着自己，仿佛沉浸在一种享受的迷醉里。
 
-「你们在说什么？」凯蒂终于开了口。
+「你在说什么？」凯蒂终于开了口。
 
 「组织在追我，」他看也不看她，喃喃道。「加拉格尔指挥官要崩了我。我从博吉洞的牢房里逃出来了。」
 
@@ -5349,7 +5349,7 @@ Then she drew in a deep breath and shrugged herself. She became alive and energe
 ===Chinese===
 随后她深深吸进一口气，耸了耸身子。她又活了过来，精神抖擞，完全醒透了，眼睛尖利利的。她两条胳膊交叉在胸前，开始以一种惊人的速度说话。
 
-「可不，吉波，」她放开嗓门、喜洋洋地说，「你乐意的话，睡到世界末日都成。千真万确，康尼马拉的玛吉跟我说了巴特利·马尔霍兰来找你的事。她上碧蒂·伯克那儿去，喝得烂醉如泥，嘴里倒出一套嗑儿，说巴特利拿枪顶着你脑袋，赶着你在他前头顺着街走。」
+「可不，吉波，」她放开嗓门、喜洋洋地说，「你乐意的话，睡到世界末日都成。千真万确，康尼马拉的玛吉跟我说了巴特利·马尔霍兰德来找你的事。她上碧蒂·伯克那儿去，喝得烂醉如泥，嘴里倒出一套嗑儿，说巴特利拿枪顶着你脑袋，赶着你在他前头顺着街走。」
 
 「你瞎说，她没有，」吉波低吼，微微一惊。
 
@@ -5623,7 +5623,7 @@ Gallagher rushed to the stairway. He found Mulholland grasping the wall with one
 
 加拉格尔朝楼梯口冲去。只见马尔霍兰德一只手扒着墙，另一只手攥着帽子，喘着粗气，汗珠顺着两腮一滴滴往下滚。
 
-「是凯蒂·福克斯，」他喘着气说。「她顺着威廉山路（Mount William Road）一路跑下来，查利·卡罗尔（Charlie Carrol）把她截住了。她告诉他，吉波就在她屋里，躺在床上。威廉山新月街（Mount William Crescent）61号。伯顿上尉（Captain Burton）已经把那所房子包围了。他派我上来请示。」
+「是凯蒂·福克斯，」他喘着气说。「她顺着威廉山路（Mount William Road）一路跑下来，查利·卡罗尔（Charlie Carrol）把她截住了。她告诉他，吉波就在她屋里，躺在床上。威廉山新月街（Mount William Crescent）61号。伯顿队长（Captain Burton）已经把那所房子包围了。他派我上来请示。」
 
 ===Original===
 "Katie Fox?" said Gallagher. "I thought she was—"

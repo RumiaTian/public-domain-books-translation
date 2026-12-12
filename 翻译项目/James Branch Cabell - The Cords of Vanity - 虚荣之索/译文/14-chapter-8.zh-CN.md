@@ -88,7 +88,7 @@ The garden noises lisped about us in the long silence that fell. Then the far-of
 ===Chinese===
 「小姐，」我又说了一遍，毅然微笑着，「我想我明白。」我把她的双手握进我手里，轻轻笑了一声。「可是，哦，亲爱的，亲爱的，」我说，「你原该告诉我，你爱着另一个男人；因为你已由着我爱了你整整一个礼拜，而如今我想，我恐怕要一直爱你，爱到我死。」
 
-「爱他！」她应声道。「哦，亲爱的男孩，亲爱的男孩，好一位加拉哈德（Galahad）呀！我不认为内德除了父亲的钱，还曾把心上过别的什么；而我——哎呀，你也见过他了。我*怎么可能*爱他呢？」她问，简单得像个孩子。
+「爱他！」她应声道。「哦，亲爱的男孩，亲爱的男孩，好一位加拉哈德（Galahad）呀！我不认为内德除了父亲的钱，还曾把别的什么放在心上过；而我——哎呀，你也见过他了。我*怎么可能*爱他呢？」她问，简单得像个孩子。
 
 ===Original===
 I bowed my head. “And yet—” said I. Then I laughed again, somewhat bitterly. “Don’t let’s tell stories, Mrs. Lethbury,” I said; “it is kindly meant, I know, but I remember you now. I even danced with you once, some seven years ago—yes, at the Green Chalybeate. I remember the night, for a variety of reasons. You are Alfred Van Orden’s daughter; your father is a wealthy man, a very wealthy man; and yet, when your—your husband disappeared you followed him—to become a strolling actress. Ah, no, a woman doesn’t sacrifice everything for a man in the way you have done, unless she loves him.”
@@ -138,13 +138,13 @@ I was remembering many things. I remembered Lethbury, a gross man, superfluously
 ===Chinese===
 「你丈夫，」我赶忙说，「他不爱你？他——他对你不忠？」
 
-「不，」她答道；「有一位福特斯库小姐（Fortescue）——她演二路角色——」
+「不，」她答道；「有一位福特斯丘小姐（Fortescue）——她演二路角色——」
 
 ===Original===
 “Ah, my dear, my dear!” I cried, with a shaking voice; “come away, Signorina—come away with me! He *doesn’t* need you—and, oh, my dear, I need you so! You can get your divorce and marry me. Ah, Signorina, come away—come away from this squalid life that is killing you, to the world you are meant for, to the life you hunger for! Come back to the clean, lighthearted world you love, the world that is waiting to pet and caress you just as it used to do—our world, Signorina! You don’t belong here with—with the Fortescues. You belong to us.”
 
 ===Chinese===
-「啊，亲爱的，亲爱的！」我喊道，嗓音发颤；「跟我走吧，小姐——跟我一起走吧！他*并不*需要你——而，哦，亲爱的，我多么需要你！你可以离婚，然后嫁给我。啊，小姐，走吧——离开这桩正把你折磨至死的污糟生活，到那个生来属于你的世界里去，到你所渴望的那种生活里去！回到你爱的那个干净、无忧无虑的世界里来吧，那个世界正等着宠你疼你，一如它从前那样——我们的世界，小姐！你不属于这里，不同——不同福特斯库之流在一起。你属于我们。」
+「啊，亲爱的，亲爱的！」我喊道，嗓音发颤；「跟我走吧，小姐——跟我一起走吧！他*并不*需要你——而，哦，亲爱的，我多么需要你！你可以离婚，然后嫁给我。啊，小姐，走吧——离开这桩正把你折磨至死的污糟生活，到那个生来属于你的世界里去，到你所渴望的那种生活里去！回到你爱的那个干净、无忧无虑的世界里来吧，那个世界正等着宠你疼你，一如它从前那样——我们的世界，小姐！你不属于这里，不同——不同福特斯丘之流在一起。你属于我们。」
 
 ===Original===
 I sprang to my feet. “Come now!” said I. “There’s Anne Charteris; she is a good woman, if ever lived one. She used to know you, too, didn’t she? Well, then, come with me to her, dearest—and tonight! You shall see your father tomorrow. Your father—why, think how that old man loves you, how he has longed for you, his only daughter, all these years. And I?” I spread out my hands, in the tiniest, impotent gesture. “I love you,” I said, simply. “I cannot do without you, heart’s dearest.”

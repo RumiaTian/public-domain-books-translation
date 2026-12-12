@@ -6,9 +6,10 @@ P. G. Wodehouse
 New York, 1915
 
 ===Chinese===
+
 纽约的生活境况与伦敦相差悬殊，这类故事因而需要稍作说明。纽约居民有数百万之众。并非人人都要靠自相残杀来勉强糊口，但确有那么一部分人是以杀人为业的——并非一时兴起、偶然为之，而是彻头彻尾按商业路数经营，明码标价，杀一人收若干美元。纽约的「黑帮」（gangs）实有其事，并非我杜撰。本故事中的多数情节都取材于真实事件。数年前的罗森塔尔案（Rosenthal case）便是一例：四名男子，由一位自称「吸血鬼吉普」（Gyp the Blood）的和善人士领头，在一处像皮卡迪利广场一样公开而时髦的地段冷血地枪杀了一位同城公民，随后乘汽车扬长而去。此案当年闹得沸沸扬扬，声浪传遍了全世界，而不像黑帮行径通常那样，只在纽约本地有所耳闻。规模较小、轰动性较低的罗森塔尔案，在曼哈顿岛上实属屡见不鲜。真正让纽约报界群情激愤的，是受害者的显赫身份，而非事件本身有何离奇。大多数黑帮刀下的冤魂，只能在报纸上换得小字号排版的四分之一栏。
 
-P. G. 伍德豪斯
+P·G·伍德豪斯
 纽约，1915 年
 
 ## I “Cosy Moments” / 《舒适时光》
@@ -283,11 +284,12 @@ Billy had noticed earlier in the proceedings that a narrow leather collar encirc
 “Sure,” said Master Maloney.
 
 ===Chinese===
+
 「那好，你告诉他，猫在我这儿，他要想要回去，最好上我住的地方来一趟。你知道我住哪儿吧？」
 
 「知道。」
 
-「真没想到你竟是巴特的表哥，普格西。怎么从来不对我们说？你打算将来哪一天也入那个黑帮吗？」
+「真没想到你竟是巴特的表弟，普格西。怎么从来不对我们说？你打算将来哪一天也入那个黑帮吗？」
 
 「不。没门儿。俺要当牛仔。」
 
@@ -754,11 +756,12 @@ Billy Windsor laughed.
 “He’s in Europe. At Carlsbad, or somewhere. He never comes near the paper. He just sits tight and draws the profits. He lets the editor look after things. Just at present I’m acting as editor.”
 
 ===Chinese===
+
 「对了，」普史密斯说，「你在这份报纸上的确切职位是什么？实际上嘛，咱们都清楚，你是它的脊梁骨、它的命脉；可你名义上的职位是什么呢？当你的老板为自己觅得填补你这个职位的理想人选而暗自庆幸时，他庆幸觅得理想人选来填补的，究竟是个什么差事？」
 
 「我是副主编。」
 
-「区区副职？你该得到一个比这更吃重的职位，温莎同志。你的老板人在哪里？我必须拉住他好好理论一番，向他指出，他正坐视怎样一笔人才财富白白荒废。你必须有施展的天地。」
+「区区副职？你该得到一个比这更吃重的职位，温莎同志。你的老板人在哪里？我必须拉住他好好理论一番，向他指出，他正坐视怎样一笔人才财富白白荒废。你必须有用武之地。」
 
 「他在欧洲。在卡尔斯巴德，还是别的什么地方。他从来不踏进报社一步。他只管稳坐不动，坐收利润。事情全交给主编打理。眼下就由我代理主编。」
 
@@ -772,11 +775,12 @@ Psmith clicked his tongue sympathetically. “It is like setting a gifted French
 Mike looked at Billy Windsor. He wished to be polite, yet he could find nothing polite to say. Billy interpreted the look.
 
 ===Chinese===
+
 「啊！那么你终于等来了大好机会。你自由了，无拘无束。」
 
 「你想得美。」比利·温莎说。「再猜猜。这份报纸上根本没有余地让人施展什么自由无拘的点子。等你看过内容就明白了，每一版都各有其主。我不过是个看店的伙计。」
 
-普史密斯同情地咂了咂舌。「这就像叫一位天才的法国大厨去洗盘子。」他说。「以你无可置疑的才干，温莎同志，本该有更广阔的天地。呼声正在于此：『要天地！』这事我必须过问。当我凝望你那宽阔凸出的额头，当我看见你眼中智慧的神采，听见脑灰质在你小脑里不安分地晃荡作响，我便毫不犹豫地对自己说：『温莎同志必须有更广阔的天地。』」他看向迈克——后者正以一种木然的绝望，一页页翻着他手里那册《舒适时光》。「那么，杰克逊同志，你的裁决如何？」
+普史密斯同情地咂了咂舌。「这就像叫一位天才的法国大厨去洗盘子。」他说。「以你无可置疑的才干，温莎同志，本该有更广阔的用武之地。呼声正在于此：『要用武之地！』这事我必须过问。当我凝望你那宽阔凸出的额头，当我看见你眼中智慧的神采，听见脑灰质在你小脑里不安分地晃荡作响，我便毫不犹豫地对自己说：『温莎同志必须有更广阔的用武之地。』」他看向迈克——后者正以一种木然的绝望，一页页翻着他手里那册《舒适时光》。「那么，杰克逊同志，你的裁决如何？」
 
 迈克看了看比利·温莎。他本想客气几句，却实在找不出可客气的话。比利读懂了这个眼神。
 
@@ -854,13 +858,14 @@ Psmith reflected for a moment.
 “I want to get a job on one of the big dailies. I don’t see how I’m going to fix it, though, at the present rate.”
 
 ===Chinese===
+
 普史密斯沉吟片刻。
 
 「你这份差事，对你有什么特别的吸引力吗，温莎同志？」
 
 「我看没有。」
 
-「果然不出我所料。你渴望天地。你的抱负究竟是什么？」
+「果然不出我所料。你渴望用武之地。你的抱负究竟是什么？」
 
 「我想进一家大日报谋个职位。不过照眼下这个架势，我看不出怎么能成。」
 
@@ -953,7 +958,8 @@ To alter the scheme of a weekly from cover to cover is not a task that is comple
 “Comrade Jackson,” he said to Mike, as they set forth one evening in search of their new flat, “I fancy I have found my *métier*. Commerce, many considered, was the line I should take; and doubtless, had I stuck to that walk in life, I should soon have become a financial magnate. But something seemed to whisper to me, even in the midst of my triumphs in the New Asiatic Bank, that there were other fields. For the moment it seems to me that I have found the job for which nature specially designed me. At last I have Scope. And without Scope, where are we? Wedged tightly in among the ribstons. There are some very fine passages in that editorial. The last paragraph, beginning ‘*Cosy Moments* cannot be muzzled,’ in particular. I like it. It strikes the right note. It should stir the blood of a free and independent people till they sit in platoons on the doorstep of our office, waiting for the next number to appear.”
 
 ===Chinese===
-「杰克逊同志，」一天傍晚，他们出门去寻新公寓时，他对迈克说，「我觉得我找到了自己的天职（métier）。从前许多人认为我该走商业这条路；毫无疑问，倘若我当初坚守那一行，如今早成了金融巨子。可是似乎总有个声音对我低语——甚至当我在新亚银行（New Asiatic Bank）凯歌频传的时候——说世上还有别的天地。眼下这一刻，我觉得自己终于找到了造化专为我设计的差事。我终于有了用武之地（Scope）。人若没有用武之地，算什么呢？不过是被紧紧夹在里斯本苹果堆里罢了。那篇社论里有几段相当精彩的文字。尤其是不以「《舒适时光》是堵不住嘴的」开头的那最后一段。我很喜欢。它定准了调子。它应当能搅动一个自由而不受羁縻的民族的热血，直到他们成连成排地坐到我们编辑部门口的台阶上，坐等下一期出炉。」
+
+「杰克逊同志，」一天傍晚，他们出门去寻新公寓时，他对迈克说，「我觉得我找到了自己的天职（métier）。从前许多人认为我该走商业这条路；毫无疑问，倘若我当初坚守那一行，如今早成了金融巨子。可是似乎总有个声音对我低语——甚至当我在新亚银行（New Asiatic Bank）凯歌频传的时候——说世上还有别的天地。眼下这一刻，我觉得自己终于找到了造化专为我设计的差事。我终于有了用武之地（Scope）。人若没有用武之地，算什么呢？不过是被紧紧夹在雷布斯通苹果堆里罢了。那篇社论里有几段相当精彩的文字。尤其是以『《舒适时光》是堵不住嘴的』开头的那最后一段。我很喜欢。它定准了调子。它应当能搅动一个自由而不受羁縻的民族的热血，直到他们成连成排地坐到我们编辑部门口的台阶上，坐等下一期出炉。」
 
 ===Original===
 “How about that next number?” asked Mike. “Are you and Windsor going to fill the whole paper yourselves?”
@@ -1485,11 +1491,12 @@ Psmith bowed.
 “With your customary clear-headedness, Comrade Asher, you have got home on the bull’s-eye first pop. Comrade Windsor is indeed the boss. A man of intensely masterful character, he will brook no opposition. I am powerless to sway him. Suggestions from myself as to the conduct of the paper would infuriate him. He believes that radical changes are necessary in the programme of *Cosy Moments*, and he means to put them through if it snows. Doubtless he would gladly consider your work if it fitted in with his ideas. A snappy account of a glove-fight, a spine-shaking word-picture of a railway smash, or something on those lines, would be welcomed. But—”
 
 ===Chinese===
+
 「那么，你的意思是，」阿舍先生质问道，「这个叫温莎的家伙在这儿当家，他说什么就是什么？」
 
 普史密斯鞠了一躬。
 
-「以您一贯的清醒头脑，阿舍同志，您头一发便正中靶心。温莎同志确实是这儿的主宰。此人性格极其专横，容不得半点反对。我无力左右他。我对报务的任何建议都只会把他激怒。他认为《舒适时光》（Cosy Moments）的方针必须来一番彻底变革，而且哪怕天上下雪，他也要贯彻到底。倘若你们的稿子合他的意，他无疑乐于考虑。一篇拳击赛的利落报道，一幅火车失事的摄魂文字画，或者诸如此类的东西，都会大受欢迎。可是——」
+「以您一贯的清醒头脑，阿舍同志，您头一发便正中靶心。温莎同志确实是这儿的主宰。此人性格极其专横，容不得半点反对。我无力左右他。我对报务的任何建议都只会把他激怒。他认为《舒适时光》的方针必须来一番彻底变革，而且哪怕天上下雪，他也要贯彻到底。倘若你们的稿子合他的意，他无疑乐于考虑。一篇拳击赛的利落报道，一幅火车失事的摄魂文字画，或者诸如此类的东西，都会大受欢迎。可是——」
 
 ===Original===
 “I have never heard of such a thing,” said Mr. Waterman indignantly.
@@ -1642,13 +1649,14 @@ Billy Windsor sat down, and lit his pipe.
 “What we want most,” he said thoughtfully, “is some big topic. That’s the only way to get a paper going. Look at *Everybody’s Magazine*. They didn’t amount to a row of beans till Lawson started his ‘Frenzied Finance’ articles. Directly they began, the whole country was squealing for copies. *Everybody’s* put up their price from ten to fifteen cents, and now they lead the field.”
 
 ===Chinese===
+
 两人走进里间办公室。普史密斯摘下帽子，脱了外衣。
 
 「好了，重新开工。」他说。「第五大道的闲逛者（flaneur）普史密斯就此退场。顶替他上场的，是头脑冷静的副主编普史密斯。劳驾给我指派一件活儿吧，温莎同志。我嚼着嚼子，早已按捺不住。」
 
 比利·温莎坐下，点了烟斗。
 
-「我们现在最需要的，」他若有所思地说，「是某个大题目。这是把一张报纸办活的唯一法门。瞧瞧《人人杂志》（Everybody’s Magazine）。在劳森（Lawson）开始写他的《疯狂金融》（Frenzied Finance）系列文章之前，他们不值一排豆子。文章一开张，全国都嗷嗷叫着抢购。《人人》把定价从十分涨到十五分，如今领跑整个行业。」
+「我们现在最需要的，」他若有所思地说，「是某个大题目。这是把一张报纸办活的唯一法门。瞧瞧《人人杂志》（Everybody』s Magazine）。在劳森（Lawson）开始写他的《疯狂金融》（Frenzied Finance）系列文章之前，他们不值一排豆子。文章一开张，全国都嗷嗷叫着抢购。《人人》把定价从十分涨到十五分，如今领跑整个行业。」
 
 ===Original===
 “The country must squeal for *Cosy Moments*,” said Psmith firmly. “I fancy I have a scheme which may not prove wholly scaly. Wandering yesterday with Comrade Jackson in a search for Fourth Avenue, I happened upon a spot called Pleasant Street. Do you know it?”
@@ -3005,7 +3013,8 @@ And then some big-brained person suggested the club idea, which stands alone as 
 Kid Brady, the chosen of *Cosy Moments*, was billed for a “ten-round exhibition contest,” to be the main event of the evening’s entertainment. No decisions are permitted at these clubs. Unless a regrettable accident occurs, and one of the sparrers is knocked out, the verdict is left to the newspapers next day. It is not uncommon to find a man win easily in the *World*, draw in the *American*, and be badly beaten in the *Evening Mail*. The system leads to a certain amount of confusion, but it has the merit of offering consolation to a much-smitten warrior.
 
 ===Chinese===
-在岛的最另一头，哈莱姆河（Harlem River）畔，矗立着一座老仓库，现代文明的进步已把它改造成了海菲尔德（Highfield）体育体操俱乐部。受了这名号的启发，想象中会浮现出一家国家体育俱乐部（National Sporting Club）式的场所：墙上挂着画，椅子上蒙着软垫，从屋顶到地板是一片白色衬衫前襟的海洋。但海菲尔德与这幅空中楼阁在某些方面有所不同。确切说，要想找出一个它没有不同的方面，倒真得费上一番功夫。这类名号就是这么骗人。直到几年前，海菲尔德还顶着另一个名号：「快手鲍勃」（Swifty Bob’s）。那是个堂堂正正的老实名号。你心里有数该指望什么；要是上快手鲍勃家去赴会，你就会把金怀表和小小的积蓄留在家里。可后来一股反拳击的浪潮席卷了纽约当局。拳击赛事的推广人们苦恼地发现，自己屡屡被警方突袭。这一行当开始萧条。人们避开了那些场所——在那里，庆典随时可能被一群身穿蓝制服、手持槐木警棍的大汉冲进来搅了局。
+
+在岛的最另一头，哈莱姆河（Harlem River）畔，矗立着一座老仓库，现代文明的进步已把它改造成了海菲尔德（Highfield）体育体操俱乐部。受了这名号的启发，想象中会浮现出一家国家体育俱乐部（National Sporting Club）式的场所：墙上挂着画，椅子上蒙着软垫，从屋顶到地板是一片白色衬衫前襟的海洋。但海菲尔德与这幅空中楼阁在某些方面有所不同。确切说，要想找出一个它没有不同的方面，倒真得费上一番功夫。这类名号就是这么骗人。直到几年前，海菲尔德还顶着另一个名号：「快手鲍勃」（Swifty Bob』s）。那是个堂堂正正的老实名号。你心里有数该指望什么；要是上快手鲍勃家去赴会，你就会把金怀表和小小的积蓄留在家里。可后来一股反拳击的浪潮席卷了纽约当局。拳击赛事的推广人们苦恼地发现，自己屡屡被警方突袭。这一行当开始萧条。人们避开了那些场所——在那里，庆典随时可能被一群身穿蓝制服、手持槐木警棍的大汉冲进来搅了局。
 
 后来某位大脑发达的人士想出了俱乐部这个点子，堪称美式冷幽默的独一号范例。如今纽约再没有拳击比赛了。快手鲍勃和他的同行们要是听说还有这种事，非吓一大跳不可。现在这里举行的，不过是俱乐部会员之间的表演性拳击切磋。诚然，第二天的报纸极不识趣，会把那场友谊表演赛报道得煞有介事，仿佛真刀真枪，可这不能怪快手鲍勃。
 
@@ -3242,11 +3251,12 @@ Penetrating into the Kid’s dressing room some moments later, the editorial sta
 “Sure, I never felt them. He’s a good quick boy, is Al., but,” continued the Kid with powerful imagery, “he couldn’t hit a hole in a block of ice-cream, not if he was to use a hammer.”
 
 ===Chinese===
+
 片刻之后，编辑部一行人走进小子（the Kid）的更衣室，只见这场俱乐部会员十回合表演赛的胜者正坐在椅子上，任一个穿毛衣的乱发汉子揉他的右腿——比赛时此人是他的场边助手之一。见他们进来，小子满脸堆笑。
 
 「各位，」他说，「快请进。见到你们真是太高兴了。」
 
-「见到你还能看见我们，布雷迪同志（Comrade Brady），」普史密斯说，「我总算放心了。我还道沃尔曼同志那几下不怀好意的重拳，早把你那对明星似的眼睛打得睁不开了呢。」
+「见到你还能看见我们，布雷迪同志，」普史密斯说，「我总算放心了。我还道沃尔曼同志那几下不怀好意的重拳，早把你那对明星似的眼睛打得睁不开了呢。」
 
 「哪儿的话，我压根儿没觉着。阿尔这小子手脚倒是挺快，可是，」小子用雄浑的比喻接着说，「他就是拿上锤子，也砸不出一块冰淇淋上的坑来。」
 
@@ -3539,7 +3549,8 @@ During this reminiscence, the man on the ground had contrived to clear his mind 
 The Kid was inspired to further reminiscence. “Guess he’s feeling pretty poor,” he said. “It’s no good him trying to run for a while after he’s put his chin in the way of a real live one. I remember when Joe Peterson put me out, way back when I was new to the game—it was the same year I fought Martin Kelly. He had an awful punch, had old Joe, and he put me down and out in the eighth round. After the fight they found me on the fire escape outside my dressing room. ‘Come in, Kid,’ says they. ‘It’s all right, chaps,’ I says, ‘I’m dying.’ Like that. ‘It’s all right, chaps, I’m dying.’ Same with this guy. See what I mean?”
 
 ===Chinese===
-这段忆旧讲完之前，地上那位已经设法从小子上勾针造成的迷雾中缓过了神。他智力恢复的第一个迹象，是猛地窜上路去逃命。可他没跑出五码，就一屁股瘫坐了下去。
+
+这段忆旧讲完之前，地上那位已经设法从小子上勾拳造成的迷雾中缓过了神。他智力恢复的第一个迹象，是猛地窜上路去逃命。可他没跑出五码，就一屁股瘫坐了下去。
 
 小子受了触动，继续忆旧。「我看他是难受得很。」他说。「下巴颏送上去吃了一记真家伙，这一阵子他想跑也是白搭。我记得乔·彼得森（Joe Peterson）把我打出局那回——早在我还是新手的年月，就是跟马丁·凯利交手的那一年。老乔的拳头可吓人了，第八回合把我打得倒地不起。赛后他们在更衣室外的太平梯上找到了我。『进来吧，小子。』他们说。『没事的，哥们儿，』我说，『我快死了。』就是那样。『没事的，哥们儿，我快死了。』这家伙也一样。明白我的意思吗？」
 
@@ -3999,7 +4010,8 @@ Skilfully extracted and pieced together, these details formed themselves into th
 The really important gangs of New York are four. There are other less important institutions, but these are little more than mere friendly gatherings of old boyhood chums for purposes of mutual companionship. In time they may grow, as did Bat Jarvis’s coterie, into formidable organisations, for the soil is undoubtedly propitious to such growth. But at present the amount of ice which good judges declare them to cut is but small. They “stick up” an occasional wayfarer for his “cush,” and they carry “canisters” and sometimes fire them off, but these things do not signify the cutting of ice. In matters political there are only four gangs which count, the East Side, the Groome Street, the Three Points, and the Table Hill. Greatest of these by virtue of their numbers are the East Side and the Groome Street, the latter presided over at the time of this story by Mr. Bat Jarvis. These two are colossal, and, though they may fight each other, are immune from attack at the hands of lesser gangs. But between the other gangs, and especially between the Table Hill and the Three Points, which are much of a size, warfare rages as briskly as among the republics of South America. There has always been bad blood between the Table Hill and the Three Points, and until they wipe each other out after the manner of the Kilkenny cats, it is probable that there always will be. Little events, trifling in themselves, have always occurred to shatter friendly relations just when there has seemed a chance of their being formed. Thus, just as the Table Hillites were beginning to forgive the Three Points for shooting the redoubtable Paul Horgan down at Coney Island, a Three Pointer injudiciously wiped out another of the rival gang near Canal Street. He pleaded self-defence, and in any case it was probably mere thoughtlessness, but nevertheless the Table Hillites were ruffled.
 
 ===Chinese===
-纽约真正有分量的黑帮有四个。另有几家门面较小的，但那些不过是儿时旧伴为着彼此作伴而搞的友好聚会罢了。假以时日，它们或许也会像巴特·贾维斯那一小圈子那样，长成威风凛凛的组织，因为这片土壤无疑宜于此类生长。不过就目前的行情，行家们断言，它们「能切开的那块冰」还小得很。它们偶尔「劫」个过路人的「财」，身上揣着「铁罐子」，有时还放上一响，可这些还算不上能切冰。在政治事务上，数得着的只有四大帮：下城东区帮、格鲁姆街帮、三点帮、桌山帮（Table Hill）。论人马之众，最大的当数下城东区帮和格鲁姆街帮，后者在本故事发生的年代正由巴特·贾维斯先生当家。这两家是庞然大物，虽然彼此也可能交手，小帮派却碰不得它们。而在其余各帮之间，尤其在那势均力敌的桌山帮与三点帮之间，战火之旺，堪比南美洲诸共和国。桌山帮与三点帮之间素有宿怨，除非有朝一日它们像基尔肯尼猫那样互相咬得同归于尽，这宿怨大约会永远存续。鸡毛蒜皮的小事，总在友好邦交眼看有一线苗头之际冒出来，把它砸个粉碎。譬如说，桌山帮刚要原谅三点帮在康尼岛击毙那位威名赫赫的保罗·霍根（Paul Horgan）之仇，一名三点帮分子又在运河街附近欠考虑地结果了对方帮里另一个人。他申辩说是自卫，况且多半只是无心之失，可桌山帮众还是咽不下这口气。
+
+纽约真正有分量的黑帮有四个。另有几家门面较小的，但那些不过是儿时旧伴为着彼此作伴而搞的友好聚会罢了。假以时日，它们或许也会像巴特·贾维斯那一小圈子那样，长成威风凛凛的组织，因为这片土壤无疑宜于此类生长。不过就目前的行情，行家们断言，它们『能成得了的气候』（行话所谓『切得开的冰』）还小得很。它们偶尔「劫」个过路人的「财」，身上揣着「铁罐子」，有时还放上一响，可这些还算不上成什么大气候。在政治事务上，数得着的只有四大帮：下城东区帮、格鲁姆街帮、三点帮、桌山帮（Table Hill）。论人马之众，最大的当数下城东区帮和格鲁姆街帮，后者在本故事发生的年代正由巴特·贾维斯先生当家。这两家是庞然大物，虽然彼此也可能交手，小帮派却碰不得它们。而在其余各帮之间，尤其在那势均力敌的桌山帮与三点帮之间，战火之旺，堪比南美洲诸共和国。桌山帮与三点帮之间素有宿怨，除非有朝一日它们像基尔肯尼猫那样互相咬得同归于尽，这宿怨大约会永远存续。鸡毛蒜皮的小事，总在友好邦交眼看有一线苗头之际冒出来，把它砸个粉碎。譬如说，桌山帮刚要原谅三点帮在康尼岛击毙那位威名赫赫的保罗·霍根（Paul Horgan）之仇，一名三点帮分子又在运河街附近欠考虑地结果了对方帮里另一个人。他申辩说是自卫，况且多半只是无心之失，可桌山帮众还是咽不下这口气。
 
 ===Original===
 That had been a month or so back. During that month things had been simmering down, and peace was just preparing to brood when there occurred the incident to which Pugsy had alluded, the regrettable falling out of Dude Dawson and Spider Reilly at Mr. Maginnis’s dancing saloon, Shamrock Hall, the same which Bat Jarvis had been called in to protect in the days before the Groome Street gang began to be.
@@ -4009,11 +4021,12 @@ Shamrock Hall, being under the eyes of the great Bat, was, of course, forbidden 
 As he sat smoking, sipping, and observing the revels, there settled at the next table Mr. Robert (“Nigger”) Coston, an eminent member of the Three Points.
 
 ===Chinese===
+
 那是一个月前的事了。这一个月里事态渐渐降温，和平正准备展翅孵卵，偏偏这时发生了普格西暗指的那桩事——纨绔子道森（Dude Dawson）与蜘蛛莱利（Spider Reilly）在马金尼斯先生的舞厅「三叶草」那场令人扼腕的失和；正是这同一家舞厅，当年格鲁姆街帮尚未成气候时，巴特·贾维斯曾被请去坐镇保护。
 
 「三叶草」舞厅既在伟大的巴特眼皮底下，自然是双方不得撒野的禁地；道森先生进来坐坐，也绝无搅了今晚和谐的意思。他到场纯属私人身份，一派和平。
 
-他正坐着边抽烟、边呷酒、边观赏狂欢，邻桌坐下了罗伯特·「黑鬼」科斯顿先生（Mr. Robert (“Nigger”) Coston），三点帮的一位显赫成员。
+他正坐着边抽烟、边呷酒、边观赏狂欢，邻桌坐下了罗伯特·「黑鬼」科斯顿先生（Mr. Robert (「Nigger」) Coston），三点帮的一位显赫成员。
 
 ===Original===
 There being temporary peace between the two gangs, the great men exchanged a not unfriendly nod and, after a short pause, a word or two. Mr. Coston, alluding to an Italian who had just pirouetted past, remarked that there sure was some class to the way that wop hit it up. Mr. Dawson said Yup, there sure was. You would have said that all Nature smiled.
@@ -4315,13 +4328,14 @@ Master Maloney, who had taken advantage of the interruption to edge farther into
 His pleasure was abruptly quenched. Billy Windsor, placing a firm hand on his collar, led him to the door and pushed him out, closing the door behind him.
 
 ===Chinese===
+
 他站在门口，有些惊奇地望着屋里的一伙人。他是个身材矮小、面色苍白的男人，眼睛外凸，门牙外露，使他颇有几分像只兔子。
 
 「你们好。」他说。
 
 「欢迎来到纽约。」普史密斯说。
 
-马洛尼少爷本已趁着这阵打扰蹭进了屋里更深处，此刻看来，他把「离场」这个问题当作永久搁置了。他侧身挪到墙角，在一只空肥皂箱上坐下，一派剧评家出席新戏首演的神气。这场面在他看来甚好，大有好看的发展可期。马洛尼少爷是下城东区各剧院所展示之戏剧的认真研究者，为《逃出新新监狱》（“Escaped from Sing-Sing”）的主角喝彩、向《妮莉，美丽的外套模特》（“Nellie, the Beautiful Cloak-Model”）的反派喝倒彩，很少有人比他更卖力。他喜欢戏剧多些动作场面，而以他行家的眼光看，眼下这一出前景可观。至于普史密斯，他视之为一个相当和气的疯子，指望不出什么；可比利·温莎脸上那种笃定的神情，预示着要干大事。
+马洛尼少爷本已趁着这阵打扰蹭进了屋里更深处，此刻看来，他把「离场」这个问题当作永久搁置了。他侧身挪到墙角，在一只空肥皂箱上坐下，一派剧评家出席新戏首演的神气。这场面在他看来甚好，大有好看的发展可期。马洛尼少爷是下城东区各剧院所展示之戏剧的认真研究者，为《逃出新新监狱》（「Escaped from Sing-Sing」）的主角喝彩、向《妮莉，美丽的外套模特》（「Nellie, the Beautiful Cloak-Model」）的反派喝倒彩，很少有人比他更卖力。他喜欢戏剧多些动作场面，而以他行家的眼光看，眼下这一出前景可观。至于普史密斯，他视之为一个相当和气的疯子，指望不出什么；可比利·温莎脸上那种笃定的神情，预示着要干大事。
 
 他的兴致骤然被浇灭了。比利·温莎一只手牢牢扣住他的领子，把他拎到门口推了出去，随手关上了门。
 
@@ -4397,11 +4411,12 @@ He became more friendly.
 “*Cosy Moments*, Comrade Gooch,” Psmith replied. “Immediately behind you, between you and the door, is Comrade Windsor, our editor. I am Psmith. I subedit.”
 
 ===Chinese===
+
 他变得友好起来。
 
 「不过话说，」他说，「我刚才是猜你们是哪家报馆的。我倒想给你们条新闻，可惜办不到。我猜是《舒适时光》那档子事，把你们编辑引到这地方来的，是不是？不过说真的，那份报可真是个怪东西。喏，几个星期前它还是那种带回家念给孩子听的玩意儿。我一个朋友以前期期都买。忽然间它吆喝一声改头换面，开始抨击这些廉租公寓，捧小子布雷迪什么的。我真闹不懂。我只知道，这地方已经给它闹得人人议论了。喏，你们自己瞧瞧，你们编辑不是打发你们下来采访这条新闻了吗。不过哎，你们《舒适时光》那伙人可是冒大险了。我直说吧，千真万确。对面那边在搞什么名堂，我碰巧略知一二，我告诉你们，他们要是不赶紧收手，有热闹瞧的。某先生——」他顿住，嘿嘿一笑，「琼斯先生（Mr. Jones）可不是坐着不动、一笑了之的主儿。他要动真格的了。哎，二位是哪家报馆的？」
 
-「《舒适时光》，古奇同志。」普史密斯答道。「就在你身后、横在你与门之间的，是温莎同志，我们的主编。在下普史密斯，副刊编辑。」
+「《舒适时光》，古奇同志。」普史密斯答道。「就在你身后、横在你与门之间的，是温莎同志，我们的主编。在下普史密斯，任副主编。」
 
 ===Original===
 For a moment the inwardness of the information did not seem to come home to Mr. Gooch. Then it hit him. He spun round. Billy Windsor was standing with his back against the door and a more than nasty look on his face.
@@ -5211,9 +5226,10 @@ Psmith nodded adhesion to this dictum.
 “So that naturally he wants to keep it dark about these tenements. It’ll smash him at the election when it gets known.”
 
 ===Chinese===
+
 比利点头。
 
-「当然，」他说，「这次市议员选举里，一两家和他对着干的报纸想把旧事翻出来，可一点儿也没切动冰。别家报纸都说，逼一个已知悔过、正想重新做人未免不体面，于是便撂下了。人人都以为沃林如今改邪归正了。近来他大吹大擂，谈慈善谈公益。倒不是真干过什么——连请一打报童吃顿晚饭都没有过；可他光说，只要说得够久，话也就蒙混过去了。」
+「当然，」他说，「这次市议员选举里，一两家和他对着干的报纸想把旧事翻出来，可一点儿作用也没起。别家报纸都说，逼一个已知悔过、正想重新做人的人未免不体面，于是便撂下了。人人都以为沃林如今改邪归正了。近来他大吹大擂，谈慈善谈公益。倒不是真干过什么——连请一打报童吃顿晚饭都没有过；可他光说，只要说得够久，话也就蒙混过去了。」
 
 普史密斯点头，赞同这条定理。
 
@@ -5871,6 +5887,7 @@ Psmith briefly recounted the adventures of the past few weeks.
 “We have mentioned the matter to certain of the force. They appeared tolerably interested, but showed no tendency to leap excitedly to our assistance. The New York policeman, Comrade Jackson, like all great men, is somewhat peculiar. If you go to a New York policeman and exhibit a black eye, he will examine it and express some admiration for the abilities of the citizen responsible for the same. If you press the matter, he becomes bored, and says, ‘Ain’t youse satisfied with what youse got? G’wan!’ His advice in such cases is good, and should be followed. No; since coming to this city I have developed a habit of taking care of myself, or employing private help. That is why I should like you, if you will, to come with me to call upon Comrade Jarvis. He is a person of considerable influence among that section of the populace which is endeavouring to smash in our occiputs. Indeed, I know of nobody who cuts a greater quantity of ice. If I can only enlist Comrade Jarvis’s assistance, all will be well. If you are through with your refreshment, shall we be moving in his direction? By the way, it will probably be necessary in the course of our interview to allude to you as one of our most eminent living cat-fanciers. You do not object? Remember that you have in your English home seventy-four fine cats, mostly Angoras. Are you on to that? Then let us be going. Comrade Maloney has given me the address. It is a goodish step down on the East side. I should like to take a taxi, but it might seem ostentatious. Let us walk.”
 
 ===Chinese===
+
 「另一些人还把我困在屋顶上，当了近一个钟头的树上猫。他们无疑是翻脸闹事了，杰克逊同志。」
 
 「我的天！快讲讲。」
@@ -5879,7 +5896,7 @@ Psmith briefly recounted the adventures of the past few weeks.
 
 「可是，老兄，」他讲完后迈克说，「你们究竟为什么不叫警察？」
 
-「我们已向警队中的几位提过这事。他们显得饶有兴致，却丝毫没有奋然跃起、赶来援救的意思。纽约警察，杰克逊同志，跟一切大人物一样，脾气有点特别。你去找纽约警察，出示一只乌青的眼眶，他会仔细察看，并对肇事市民的本事表示几分钦佩。你若再纠缠，他就烦了，说：『挨都挨了，还不满足？去去！』他在这类事上的忠告是金玉良言，应当遵从。不；自从来到这座城市，我养成了一种习惯：自己照管自己，或者雇私人帮手。正因如此，我想请你——若你愿意——陪我一道去拜访贾维斯同志。在正努力敲碎我们后脑勺的那部分民众中间，他是个颇有势力的人物。说实话，论『切冰』的本事，我不知道还有谁切得比他更多。只要能求得贾维斯同志相助，一切都会圆满。你若已用完点心，我们就朝他的方向进发？对了，面谈过程中，多半有必要把你介绍成当代最显赫的爱猫名家之一。你不反对吧？记住，你在英国的家里养着七十四只良种猫，多半是安哥拉猫。听明白了？那就走吧。马洛尼同志给了我地址。到下城东区有好一段路。我倒想坐出租车，又怕显得招摇。我们步行吧。」
+「我们已向警队中的几位提过这事。他们显得饶有兴致，却丝毫没有奋然跃起、赶来援救的意思。纽约警察，杰克逊同志，跟一切大人物一样，脾气有点特别。你去找纽约警察，出示一只乌青的眼眶，他会仔细察看，并对肇事市民的本事表示几分钦佩。你若再纠缠，他就烦了，说：『挨都挨了，还不满足？去去！』他在这类事上的忠告是金玉良言，应当遵从。不；自从来到这座城市，我养成了一种习惯：自己照管自己，或者雇私人帮手。正因如此，我想请你——若你愿意——陪我一道去拜访贾维斯同志。在正努力敲碎我们后脑勺的那部分民众中间，他是个颇有势力的人物。说实话，论『成气候』（行话所谓『切冰』）的本事，我不知道还有谁比他更大。只要能求得贾维斯同志相助，一切都会圆满。你若已用完点心，我们就朝他的方向进发？对了，面谈过程中，多半有必要把你介绍成当代最显赫的爱猫名家之一。你不反对吧？记住，你在英国的家里养着七十四只良种猫，多半是安哥拉猫。听明白了？那就走吧。马洛尼同志给了我地址。到下城东区有好一段路。我倒想坐出租车，又怕显得招摇。我们步行吧。」
 
 ===Original===
 ---
@@ -6362,6 +6379,7 @@ He looked round the assembled company.
 He looked inquiringly at the long youth, who remained mute. Psmith clicked his tongue regretfully.
 
 ===Chinese===
+
 「雪茄就在桌上，」普史密斯殷勤地说，「搬椅子来坐，大伙儿乐呵乐呵。我起个头，先来一支歌。」
 
 他以丰厚的男中音——单片眼镜自始至终牢盯住雷佩托先生——一板一眼地唱起了《我只知道我爱你》（I only know I love thee）的第一段。
@@ -6374,7 +6392,7 @@ He looked inquiringly at the long youth, who remained mute. Psmith clicked his t
 
 他环视满座宾客。
 
-「接下来，」他说，「由奥托同志朗诵那首凄婉的小诗《宝宝的袜子如今成了漂洗袋》（Baby’s Sock is now a Blue-bag）。诸位先生，请为奥托同志保持肃静。」
+「接下来，」他说，「由奥托同志朗诵那首凄婉的小诗《宝宝的袜子如今成了漂洗袋》（Baby』s Sock is now a Blue-bag）。诸位先生，请为奥托同志保持肃静。」
 
 他询问地望着那高个青年，青年依旧哑然。普史密斯遗憾地咂了咂舌头。
 
@@ -6817,11 +6835,12 @@ Mr. Parker permitted himself a smile.
 “And you had this cab waiting for me on the chance?”
 
 ===Chinese===
+
 帕克先生眉头一皱，身子前倾。普史密斯一动不动，但垂着的右手悄悄攥拢了。再过片刻，帕克先生的下巴就会摆到正适合挨一记迅捷上勾拳的位置。……
 
 这一事实似乎突然被帕克先生自己察觉了。他急忙缩回身子，半举起左轮手枪。普史密斯的手恢复了常态。
 
-「撇开这些更令人痛苦的话题，」普史密斯说，「我们来谈另一点。那个脏兮兮的小伙子送到报馆给我的那张条子，号称出自温莎同志之手，说是他已从布莱克韦尔岛（Blackwell's Island）逃出，正在包厘街（the Bowery）某处地址等我前去。能否请你告诉我——纯粹为满足我的好奇心——那张条子是真货吗？我从未仔细研究过温莎同志的笔迹，一时疏忽，或许把事情想当然了。」
+「撇开这些更令人痛苦的话题，」普史密斯说，「我们来谈另一点。那个脏兮兮的小伙子送到报馆给我的那张条子，号称出自温莎同志之手，说是他已从布莱克韦尔岛（Blackwell's Island）逃出，正在鲍厄里（the Bowery）某处地址等我前去。能否请你告诉我——纯粹为满足我的好奇心——那张条子是真货吗？我从未仔细研究过温莎同志的笔迹，一时疏忽，或许把事情想当然了。」
 
 帕克先生容许自己笑了一笑。
 
@@ -7393,13 +7412,14 @@ Mr. Wilberfloss, eyeing Bat and the silent Otto with disgust, intervened.
 “Poisson yourself,” rejoined Bat, justly incensed. “Who’s de little guy wit de peeled breezer, Mr. Smith?”
 
 ===Chinese===
+
 「我向您保证，纯属意外。这牲口——」
 
 威尔伯弗洛斯先生嫌恶地扫了巴特和闷声不响的奥托一眼，插了进来。
 
 「这几位是什么人，史密斯先生？」他质问。
 
-「你才是那号人。」巴特义愤填膺地回敬。「那个帽子脱了皮的小个子又是谁，史密斯先生？」
+「你才是那号人。」巴特义愤填膺地回敬。「那个鼻子脱了皮的小个子又是谁，史密斯先生？」
 
 ===Original===
 Psmith waved his hands.
@@ -7738,13 +7758,14 @@ The door opened, and Pugsy announced Mr. Waring.
 The owner of the Pleasant Street Tenements was of what is usually called commanding presence. He was tall and broad, and more than a little stout. His face was clean-shaven and curiously expressionless. Bushy eyebrows topped a pair of cold grey eyes. He walked into the room with the air of one who is not wont to apologise for existing. There are some men who seem to fill any room in which they may be. Mr. Waring was one of these.
 
 ===Chinese===
+
 他坐下了。
 
 「威尔伯弗洛斯同志，」他说，「本刊事务眼下正处在危急关头，不过我看我们能渡过难关。」
 
 门开了，普格西通报沃林先生到。
 
-普莱森特街廉租公寓的房东生就一副通常所谓不怒自威的相貌。他高大宽阔，还不止有一点发福。脸刮得干干净净，却出奇地面无表情。浓密的眉毛压着一双冷灰色的眼睛。他走进屋来，那副神气，仿佛一个不惯为自己的存在向人道 歉的人。有些人似乎能把他们置身其中的任何房间填满。沃林先生便是此辈中人。
+普莱森特街廉租公寓的房东生就一副通常所谓不怒自威的相貌。他高大宽阔，还不止有一点发福。脸刮得干干净净，却出奇地面无表情。浓密的眉毛压着一双冷灰色的眼睛。他走进屋来，那副神气，仿佛一个不惯为自己的存在向人道歉的人。有些人似乎能把他们置身其中的任何房间填满。沃林先生便是此辈中人。
 
 ===Original===
 He set his hat down on the table without speaking. After which he looked at Mr. Wilberfloss, who shrank a little beneath his gaze.
@@ -7876,9 +7897,10 @@ Mr. Wilberfloss, thus suddenly pulled into the conversation, again leaped in his
 “What I propose to do,” continued Psmith, without waiting for an answer, “is to touch you for the good round sum of five thousand and three dollars.”
 
 ===Chinese===
+
 沃林先生未作评论。
 
-「唯一真正让我上心的，」普史密斯接着说，「是这些廉租公寓的事。我不久就要离开这个国家，重新掐住我在大长假开始时撒手的学问的咽喉。倘若不把普莱森特街一带的改造办妥就走，我将食不甘味。惊惶的呼声将传遍剑桥：『普史密斯不对劲了。他胃口倒了。他该试试布伦金索普肝郁香膏（Blenkinsop’s Balm for the Bilious）。』但什么香膏也救不了我。我只会像一株无人照料的百合，蔫了，慢慢枯萎下去。您总不乐意看到那步田地吧，威尔伯弗洛斯同志？」
+「唯一真正让我上心的，」普史密斯接着说，「是这些廉租公寓的事。我不久就要离开这个国家，重新掐住我在大长假开始时撒手的学问的咽喉。倘若不把普莱森特街一带的改造办妥就走，我将食不甘味。惊惶的呼声将传遍剑桥：『普史密斯不对劲了。他胃口倒了。他该试试布伦金索普肝郁香膏（Blenkinsop』s Balm for the Bilious）。』但什么香膏也救不了我。我只会像一株无人照料的百合，蔫了，慢慢枯萎下去。您总不乐意看到那步田地吧，威尔伯弗洛斯同志？」
 
 威尔伯弗洛斯先生被这样冷不丁拽进谈话，又在椅子上蹦了一下。
 
@@ -7993,9 +8015,10 @@ Mike stirred sleepily in his chair.
 “That is excellent. You could not be better employed. Keep listening. Comrade Windsor also stated—as indeed did the sporting papers—that Comrade Brady put it all over friend Eddie Wood, administering the sleep-producer in the eighth round. My authorities are silent as to whether or not the lethal blow was a half-scissor hook, but I presume such to have been the case. The Kid is now definitely matched against Comrade Garvin for the championship, and the experts seem to think that he should win. He is a stout fellow, is Comrade Brady, and I hope he wins through. He will probably come to England later on. When he does, we must show him round. I don’t think you ever met him, did you, Comrade Jackson?”
 
 ===Chinese===
+
 「唔——嗯。」迈克说。
 
-「好极了。你再没有比这更有出息的用法了。接着听。温莎同志还说——体育报纸上也登了——布雷迪同志把埃迪·伍德（Eddie Wood）那朋友全面料理了，第八回合就给灌下了催眠丸。至于那记致命一击是不是一记半剪式勾拳，我的情报来源们保持沉默，但我推定正是如此。小子如今正式敲定与加文同志对阵争冠军，专家们似乎认为他该赢。布雷迪同志是条硬汉，我盼着他一路赢下去。他晚些时候多半会来英国。他真来的时候，咱们得领他四处转转。我想你一直没见过他，对吧，杰克逊同志？」
+「好极了。你再没有比这更有出息的用法了。接着听。温莎同志还说——体育报纸上也登了——布雷迪同志把埃迪·伍德那朋友全面料理了，第八回合就给灌下了催眠丸。至于那记致命一击是不是一记半剪式勾拳，我的情报来源们保持沉默，但我推定正是如此。小子如今正式敲定与加文同志对阵争冠军，专家们似乎认为他该赢。布雷迪同志是条硬汉，我盼着他一路赢下去。他晚些时候多半会来英国。他真来的时候，咱们得领他四处转转。我想你一直没见过他，对吧，杰克逊同志？」
 
 ===Original===
 “Ur—r,” said Mike.
@@ -8007,13 +8030,14 @@ He reached out for a cigarette.
 “These,” he said, comfortably, “are the moments in life to which we look back with that wistful pleasure. What of my boyhood at Eton? Do I remember with the keenest joy the brain-tourneys in the old form-room, and the bally rot which used to take place on the Fourth of June? No. Burned deeply into my memory is a certain hot bath I took after one of the foulest cross-country runs that ever occurred outside Dante’s Inferno. So with the present moment. This peaceful scene, Comrade Jackson, will remain with me when I have forgotten that such a person as Comrade Repetto ever existed. These are the real *Cosy Moments*. And while on that subject you will be glad to hear that the little sheet is going strong. The man Wilberfloss is a marvel in his way. He appears to have gathered in the majority of the old subscribers again. Hopping mad but a brief while ago, they now eat out of his hand. You’ve really no notion what a feeling of quiet pride it gives you owning a paper. I try not to show it, but I seem to myself to be looking down on the world from some lofty peak. Yesterday night, when I was looking down from the peak without a cap and gown, a proctor slid up. Today I had to dig down into my jeans for a matter of two plunks. But what of it? Life must inevitably be dotted with these minor tragedies. I do not repine. The whisper goes round, ‘Psmith bites the bullet, and wears a brave smile.’ Comrade Jackson—”
 
 ===Chinese===
+
 「呃——啊。」迈克说。
 
 「不必多言，」普史密斯说，「我懂你。」
 
 他伸手够了一支烟。
 
-「这样的时刻，」他舒舒服服地说，「正是我们日后带着怅然的欢愉回首的时刻。我在伊顿（Eton）的少年时代呢？我最欢快地记得的，是旧教室里的脑力比武、还有六月四日那天的种种胡闹吗？不。深深烙进我记忆的，是在一场越野跑之后洗的那个热水澡——那场越野跑之惨烈，但丁《地狱篇》（Dante’s Inferno）以外无出其右。眼下这一刻也是如此。这幅安宁的图景，杰克逊同志，将伴我长存，即使我忘了世上还有雷佩托同志这么一号人。这些才是真正的《舒适时光》。顺便说个相关的喜讯：这份小刊如今势头正劲。威尔伯弗洛斯这个人，自有他的一手奇迹。他似乎又把大多数老订户笼络回来了。前不久还气得直蹦的他们，如今对他言听计从。你可真想象不到，拥有一份报纸会给你一种怎样的、悄然的骄傲。我尽量不露出来，可我总觉得自己正从某座高峰上俯瞰世界。昨天夜里，我没戴方帽、没穿学袍就从峰顶俯瞰，一位学监悄悄滑了过来。今天我只得掏腰包，掏出了两块大洋。可那又如何？人生注定要点点滴滴洒满这类小型悲剧。我不怨叹。低语四处流传：『普史密斯咬紧牙关，面带勇敢的微笑。』杰克逊同志——」
+「这样的时刻，」他舒舒服服地说，「正是我们日后带着怅然的欢愉回首的时刻。我在伊顿（Eton）的少年时代呢？我最欢快地记得的，是旧教室里的脑力比武、还有六月四日那天的种种胡闹吗？不。深深烙进我记忆的，是在一场越野跑之后洗的那个热水澡——那场越野跑之惨烈，但丁《地狱篇》（Dante』s Inferno）以外无出其右。眼下这一刻也是如此。这幅安宁的图景，杰克逊同志，将伴我长存，即使我忘了世上还有雷佩托同志这么一号人。这些才是真正的《舒适时光》。顺便说个相关的喜讯：这份小刊如今势头正劲。威尔伯弗洛斯这个人，自有他的一手奇迹。他似乎又把大多数老订户笼络回来了。前不久还气得直蹦的他们，如今对他言听计从。你可真想象不到，拥有一份报纸会给你一种怎样的、悄然的骄傲。我尽量不露出来，可我总觉得自己正从某座高峰上俯瞰世界。昨天夜里，我没戴方帽、没穿学袍就从峰顶俯瞰，一位学监悄悄滑了过来。今天我只得掏腰包，掏出了两块大洋。可那又如何？人生注定要点点滴滴洒满这类小型悲剧。我不怨叹。低语四处流传：『普史密斯咬紧牙关，面带勇敢的微笑。』杰克逊同志——」
 
 ===Original===
 A snore came from the chair.

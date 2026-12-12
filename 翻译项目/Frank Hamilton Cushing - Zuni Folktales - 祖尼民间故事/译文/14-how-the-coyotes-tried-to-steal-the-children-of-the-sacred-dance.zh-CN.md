@@ -69,7 +69,7 @@ Su Kemaya-kwe!
 
 Su Ayalla-kwe!
 
-Su Kutsaku-kwe!
+Su Kutsuku-kwe!
 
 > [你们都听着！
 

@@ -40,7 +40,7 @@ The intelligence which has this profound effect on politics is not political, bu
 
 智力深刻地调节着物质条件的作用。当美洲最初被发现时，人们仅仅渴望黄金和白银；因此最初定居的地区并非如今最有利可图的地区。贝塞麦炼钢法（Bessemer process）创造了德国的钢铁工业；需要石油的发明创造了对该商品的需求，而这一需求构成了国际政治中的主要影响因素之一。
 
-对政治产生这种深远影响的智力并不是政治智力，而是科学与技术智力：它是一种发现如何使自然服务于人类激情的智力。钨过去毫无价值，直到人们发现它可用于制造炮弹和电灯，但如今如果有必要，人们会为了夺取钨而自相残杀。科学智力就是导致这种改变的原因。
+对政治产生这种深远影响的智力并不是政治智力，而是科学与技术智力：它是一种发现如何使自然服务于人类激情的智力。钨过去毫无价值，直到人们发现它可用于制造炮弹和电灯，但如今如果有必要，人们会为了夺取钨而自相残杀。
 
 ===Original===
 
@@ -50,6 +50,8 @@ For those who do not like this method, there is another: the study of scientific
 If men desired to diminish rivalry, there is an obvious method. Habits of power intensify the passion of rivalry; therefore a State in which power is concentrated will, other things being equal, be more bellicose than one in which power is diffused. For those who dislike wars, this is an additional argument against all forms of dictatorship. But dislike of war is far less common than we used to suppose; and those who like war can use the same argument to support dictatorship.
 
 ===Chinese===
+
+科学智力就是导致这种改变的原因。
 
 广义而言，世界的进步或倒退取决于占有欲与竞争心之间的平衡。前者促进进步，后者导致倒退。当智力提供了改良的生产方法时，这些方法可以被用来增加商品的普遍份额，也可以被用来把社会更多的劳动力抽调出来用于杀戮对手的事业。从拿破仑（Napoleon）垮台到 1914 年，总的来说占有欲一直占据主导地位；而过去的六年则目睹了竞争本能的泛滥。科学智力使得人们能够比原始民族更加充分地纵容这种本能，因为它将更多的人从生产生活必需品的劳作中解放出来。假以时日，科学智力有可能达到这样一个临界点，即使得竞争能够彻底灭绝人类。这是带来战争终结的最充满希望的方法。
 

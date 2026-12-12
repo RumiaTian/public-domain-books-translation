@@ -70,8 +70,6 @@ All the colored people in Stanton knew that Hager bore no love for Jimboy Rodger
 
 “头一条，俺就不喜欢他那名字，”她私下里常说。“再说，谁听说过黑人取名叫吉姆博伊的？第二条，俺打没见过一个浅皮肤的花花公子，对黑皮肤的女人安过什么好心——安吉可就是黑皮肤！”黑格外婆还有别的嫌弃，只是她不爱讲人坏话。不过她心里指的多半是出身这件事——因为谁也不知道吉姆博伊的爹娘是什么人。
 
----
-
 ===Original===
 “Sandy, look out for the house while I run down an’ see how is Mis’ Gavitt’s niece. An’ you-all play outdoors. Don’t bring no chillen in, litterin’ up de place.” About eleven o’clock Aunt Hager pulled a dustcap over her head and put on a clean white apron. “Here, tie it for me, chile,” she said, turning her broad back. “An’ mind you don’t hurt yo’self on no rusty nails and rotten boards left from de storm. I’ll be back atter while.” And she disappeared around the house, walking proudly, her black face shining in the sunlight.
 
@@ -192,7 +190,7 @@ There was no fruit or dessert, and the soiled plates were not removed from the t
 ===Chinese===
 “可不是，你当然高兴，威廉斯姊妹（Sister Williams），你是个好娘，俺晓得你心里欢喜。可俺听贝里牧师说，坦皮已经退了咱们教会，改入圣公会了！”
 
-“是真的！入了。上回俺见着坦皮，她跟俺说，她再也受不了浸信会——说入会的下等老黑太多，她要入希尔神父（Father Hill）的教会，体面人都往那儿去。……俺跟她说，这种教会离上帝远着呢，会员专挑浅皮肤的黑人，礼数排场多得连个好基督徒都没法喊灵（shout，圣灵感动下的呼喊舞）——俺看不上——可她还是入了自己的。图它时兴体面呗，所以俺也没再言语。坦皮眼瞅着三十五了，是俺最大的闺女，她想怎么做人，想必自己有数。”
+“是真的！入了。上回俺见着坦皮，她跟俺说，她再也受不了浸信会——说入会的下等老黑太多，她要入希尔神父（Father Hill）的教会，体面人都往那儿去。……俺跟她说，这种教会离上帝远着呢，会员专挑浅皮肤的黑人，礼数排场多得连个好基督徒都没法喊灵（shout，圣灵感动下的呼喊舞）——俺看不上——可她还是入了。图它时兴体面呗，所以俺也没再言语。坦皮眼瞅着三十五了，是俺最大的闺女，她想怎么做人，想必自己有数。”
 
 “是啊，想必她有数。……可天下没有哪个教会比得上咱们浸信会，荣耀归主！是不是，姊妹？不经那一浸、不在水里呛个半死，就算不得得救。坦皮可不懂得咱们的道理。不懂，先生，她真不懂！”
 
@@ -280,6 +278,6 @@ Sandy rose triumphant from the prone body of black little Willie-Mae, lying squa
 ===Chinese===
 “哎呀，主啊！”黑格外婆张着嘴喊。“你瞧见俺娃儿进了城，她却连家门边都没沾一下！俺琢磨着，是在莫德尔家过的夜。……俺总跟她说，别跟洼地区那个丫头片子混。瞧瞧——这就是她跟俺撒谎的根儿——哄俺说她夜里不进城。莫德尔家算个什么人家：男人成天往那儿跑，卖酒，赌钱，还动拳脚。……洛根老爹，你说的千真万确——俺娃儿真进了城，没回家？”
 
-“一点不假！”洛根老爹说着，长鞭一扬，啪地抽在白骡子的胯上。“驾！老骒马！”赶着车走远了。
+“一点不假！”洛根老爹说着，长鞭一扬，啪地抽在白骡子的胯上。“驾！老母骡！”赶着车走远了。
 
 “哼嗯！”两个操劳一世的老妇人朝屋子走去，怀特赛德姊妹对黑格说。“他们就是这么待你的！”卖菜的收拾起自己的东西。“俺该动身了——这担子青菜还没卖脱呢，天也快擦黑儿了。……娃儿们就是这么待你的，威廉斯姊妹！俺晓得！就是这么待你的！”

@@ -16,7 +16,7 @@ In due time came Biorn back alone. He had this to say: that Palnatoki was there 
 
 哈拉尔王与斯蒂尔比约恩因何缘故修好，一经传扬开去，众人都大为称奇，心想这真是一股陡然转起的强劲新风向，竟把与布里莱夫王订下的那桩老大婚约一下子吹了个无影无踪。王的人多半以为他此事处置得明智，不出一两日，丹麦人与约姆斯堡人之间生出的种种嫌隙便尽数忘却了；多数人都把这算在斯蒂尔比约恩账上。人们还留意到，连王本人似乎——至少表面看来——也与斯蒂尔比约恩一心一意，待他如亲生儿子一般。斯蒂尔比约恩与蒂丽就此成婚，再无多话。
 
-与帕尔纳托基会师之期将近，斯蒂尔比约恩派义弟比约恩·阿斯布兰德松前往约姆斯堡，告知帕尔纳托基他们已在哈拉尔王处，此事如何了结，好让帕尔纳托基如今就率他全部战船的兵力来阿拉堡与斯蒂尔比约恩会合，不必再照先前商定的在约姆斯堡空等。因为斯蒂尔比约恩此时心里打的主意是：当年夏天西渡英格兰本土，把那些西方土地收归脚下。人们都称道那边土地的选择，说那是块好地，值得一趟劫掠。
+与帕尔纳托基会师之期将近，斯蒂尔比约恩派义弟比约恩·阿斯布兰德松前往约姆斯堡，告知帕尔纳托基他们已在哈拉尔王处，此事如何了结，好让帕尔纳托基如今就率他全部战船的兵力来阿拉堡与斯蒂尔比约恩会合，不必再照先前商定的在约姆斯堡空等。因为斯蒂尔比约恩此时心里打的主意是：当年夏天西渡英格兰海，把那些西方土地收归脚下。人们都称道那边土地的选择，说那是块好地，值得一趟劫掠。
 
 比约恩如期独自回来了。他带回这样的话：帕尔纳托基确已率部众到了约姆斯堡，此外还有从东方聚来的大批人马船只；但当他要这些人随他去阿拉堡时，他们都说，他们是到约姆斯堡来会斯蒂尔比约恩的，斯蒂尔比约恩不来接，任谁的号令他们也不走；但他若来了，他们便随他去天涯海角，听他差遣。斯蒂尔比约恩明白，别无他法，只好亲赴约姆斯堡。这时他们在阿拉堡做客哈拉尔王处已是第十夜。众人坐着用晚饭，斯蒂尔比约恩欢喜畅快，几个月来不曾这般。
 
@@ -34,9 +34,9 @@ The chapman answered and said, “There is naught newer, Lord, than that which b
 
 王吩咐奴仆们照看沃姆的随从，给他们吃喝；至于沃姆本人，王命人在桌边让出个位子。王问他今年买卖可好，沃姆答说比有的年份好些，比有的年份差些。王问他们从何处来，沃姆答说从西格图纳来。
 
-“沃姆，你是今年头一个从瑞典国境南来此地的人。”哈拉尔王说，“那边有什么消息讲给我们听？夜里众人吃饱喝足了，听听说部新闻，我想是一桩乐事。”
+“沃姆，你是今年头一个从瑞典国境南来此地的人。”哈拉尔王说，“那边有什么消息讲给我们听？夜里众人吃饱喝足了，听听故事新闻，我想是一桩乐事。”
 
-那商人答道：“主上，最新的莫过于去年夏末的事：大力士斯蒂尔比约恩被埃里克王逼得逃离瑞典，王便让自己幼子奥拉夫加冕为共治之王，顶了斯蒂尔比约恩的位子。那孩子人称‘膝上王’奥拉夫，因为加冕时他坐在母亲膝上，据说当时不过两岁。此事在那边人人挂在嘴上，瑞典国中都当作天大的新闻。”
+那商人答道：“主上，最新的莫过于去年夏末的事：强者斯蒂尔比约恩被埃里克王逼得逃离瑞典，王便让自己幼子奥拉夫加冕为共治之王，顶了斯蒂尔比约恩的位子。那孩子人称‘膝上王’奥拉夫，因为加冕时他坐在母亲膝上，据说当时不过两岁。此事在那边人人挂在嘴上，瑞典国中都当作天大的新闻。”
 
 ===Original===
 King Harald’s face was lighted with a smile full of evil will. “These be tidings indeed,” said he. “Take heed and rule thy speech, though for yonder in the high seat sitteth Styrbiorn the Strong, and I thought thou hadst known him, having thyself ere now fared a-cheaping in the Swede-realm.”
@@ -48,15 +48,13 @@ The chapman’s knees were loosened when he understood that this was Styrbiorn. 
 Styrbiorn smote down with a crash on the table the crushed ale-horn and threw back his head with a great laugh. Men thought there was naught good in the sound of that laughter. Then he drew from his arm a ring of gold, heavy and broad, and tossed it to Worm saying, “There’s thanks for thy news of the Lap-King.” Then he rose up and took by the hand Thyri, that was somewhat pale and shaken with these things. “Come, sweetheart,” said he, “let’s to bed. I must sail at daybreak for Jomsburg.”
 
 ===Chinese===
-哈拉尔王脸上浮起一个满含恶意的笑。“这可真是新闻。”他说，“说话小心些，措辞谨慎些，因为那边高座上坐着的，正是大力士斯蒂尔比约恩。我还当你认得他呢，你自己从前也去瑞典地面贩过货。”
+哈拉尔王脸上浮起一个满含恶意的笑。“这可真是新闻。”他说，“说话小心些，措辞谨慎些，因为那边高座上坐着的，正是强者斯蒂尔比约恩。我还当你认得他呢，你自己从前也去瑞典地面贩过货。”
 
 商人一听此人便是斯蒂尔比约恩，膝弯都软了。此刻满厅的眼睛都转向斯蒂尔比约恩，看他如何消受这消息。当初商人头一次提到他的名字时，斯蒂尔比约恩涨红了脸，红到耳根、红到发根；待听到“膝上王”奥拉夫加冕，他气得脸色煞白。他两肘撑在桌上，身子前倾，鼻孔张大，眼里一道光，如山猫扑前眼中的光。那一瞬他右手里正握着一只酒角，手一收，握力之猛，酒角在他掌下迸裂，麦酒泼了一桌。商人看得害怕，众人看他也都带着几分畏惧，因为他像是狂战士之怒已然上身的样子；他们心里有数：斯蒂尔比约恩若当着他们发作起来，只怕在场的许多人都要遭殃。就这样整整一分钟，厅中无人动一动、说一句话，人人盯着斯蒂尔比约恩。然后，他像是强自按捺住了，开口道：“加冕是在何时？”
 
 “主上，”商人答道，浑身发抖，“他们对我说，是您离开乌普萨拉之后第三天。”
 
 斯蒂尔比约恩把那只捏碎的酒角砰地砸在桌上，仰头放声大笑。人们觉得那笑声里没有一点吉音。随后他从臂上褪下一只又重又阔的金环，抛给沃姆，说：“谢你膝上王的新闻，这个给你。”然后他起身，拉起蒂丽的手——这几番光景已叫她有些发白、有些发颤。“来，心肝，”他说，“睡觉去。天一亮我就得动身去约姆斯堡。”
-
----
 
 ===Original===
 Styrbiorn busked him for the east next day at sunrise with nine ships. Ere he set forth he talked nigh an hour secretly with Biorn in Biorn’s shut bed afore that men were astir. Biorn fared with him and Bessi Thorlakson. The rest of the host he set under the command of Bui the Thick, and bade them await his coming thither again to Alaburg, and that should be on the thirtieth day. King Harald noted these things. He was eager to know what Styrbiorn meant to do, but Styrbiorn would tell him nothing, only bidding him wait for him in Alaburg. “And what of Thyri?” said the King. “That thou shouldst sicken of her after a seven-nights’ turtle-doving is a strange unheard of thing.”
@@ -108,8 +106,6 @@ Palnatoki took him by the hand. “I will do this for thee, Styrbiorn,” he sai
 
 帕尔纳托基握住他的手。“这件事我为你破例，斯蒂尔比约恩。”他说，“换任何一个人我都不肯，连我自己也不肯。让她进来吧。如今这些大事，我们须好好合计合计。”
 
----
-
 ===Original===
 In such wise was Queen Thyri taken into Jomsburg. Twenty-two days they abode there fitting out their ships and mustering the Wendland levies and others from those eastern parts which Styrbiorn had of late laid under him, till there were well nigh six score ships, both great ships and small, all manned and armed in Jomsburg harbour. At dawn of the twenty-third day they went ashipboard. It was a grey and misty morning, windless, with a drizzle of rain in the air. Styrbiorn came down to the ships with Palnatoki and Sigvaldi. Sigvaldi was to bide in Jomsburg as captain there. Palnatoki had been sick of a sickness these four or five days past, but there was no holding him from faring with Styrbiorn.
 
@@ -156,7 +152,7 @@ Styrbiorn came aland and went to see Harald the King straightway. The King said,
 “That,” answered King Harald, “must give us a weighty cause to think upon. I seek no quarrel with the Swede-King. In west-viking we of the Dane-realm go our gate, whither we will. But that is an old saying, that the waves of the east sea do chant their songs to please the King of the Swedes.”
 
 ===Chinese===
-舰队转向西行时，蒂丽立在约姆斯堡海堤上目送他远去；她像一朵花，远远地孤悬在某座悲风高山笔直的岩壁上。雾又卷拢来，把蒂丽和约姆斯堡一并遮没，只剩一圈海水环绕船只，头顶是明亮的空气和阳光。当船队驶过外侧海岬出海时，他们看见雾中高处一个朦胧的人影，是莫尔迪，正从大地的尽头目送他们。
+舰队转向西行时，蒂丽立在约姆斯堡海堤上目送他远去；她像一朵花，远远地孤悬在某座悲风高山笔直的岩壁上。雾又卷拢来，把蒂丽和约姆斯堡一并遮没，只剩一圈海水环绕船只，头顶是明亮的空气和阳光。当船队驶过外侧海岬出海时，他们看见雾中高处一个朦胧的身影，是莫尔迪，正从大地的尽头目送他们。
 
 到第四天，正是约定的第三十天，斯蒂尔比约恩回到了丹麦地面，西格瓦迪、比约恩和约姆斯堡人的其他头领随行，带了一百一十一条各式船只，兵员满额。利姆峡湾内阿拉堡对面，已停着近两百条约姆斯堡船，另有约一百四十条王的船。
 
@@ -181,8 +177,6 @@ In the end, bethinking them that need giveth little choice, the King and his fol
 “看来我得教教你，改掉你这小气劲儿。”斯蒂尔比约恩说。于是他给他们出了这道选择题：要么，给他们凑足两百条船，外加由他点名随行的那个人；要么，斯蒂尔比约恩和他的大军这就坐进丹麦人的土地和家园，吃光他们的全部家底。“这选择在你们看来是硬的，受起来更硬。但你们终会发现：强者说了算。”
 
 到头来，想到急需之下无可选择，王和他的人只得应承。斯蒂尔比约恩说，他现在就点名要随他同行的人：“那就是哈拉尔王本人。”王气得发疯，但无论他如何恳求、如何许诺，斯蒂尔比约恩毫不动摇。斯蒂尔比约恩像一个心思已定的人，安然稳坐，手扶舵柄，乘着顺风，径直驶向他既定的主意。
-
----
 
 ===Original===
 The fourth day after these things aforesaid Styrbiorn, with the whole great host of the Jomsburgers and the Danes, sailed for the north. King Harald would have fared aboard of his own ship, but Styrbiorn made him go with him in *Ironbeak*. The King had learnt now the wisdom of that saying, “Never strive to match the sea,” and he would contend no more against Styrbiorn. Styrbiorn said to Biorn, “I will trust my father-in-law very discreetly. Till this fight be over, I will keep him by me like a doll. That will be good for him and good for his following. For they will guess well that if they keep not faith with me I will slay him out of hand.”
@@ -216,7 +210,7 @@ But upon these things did the Danes that were left behind in Jutland sing this s
 					Drees he his weird now.”
 
 ===Chinese===
-“日特兰人从来不曾
+“日德兰人从来不曾
 
 					向快船献纳贡金，
 

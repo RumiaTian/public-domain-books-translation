@@ -68,11 +68,12 @@ What was the use of keeping hope alive? Hope that Hugh might have reached Mars, 
 Hugh had died… like all the rest of them. Like those whose names were graven in the bronze there on the wall. The maw of space had swallowed him. He had flown into the face of silence and the silence was unbroken.
 
 ===Chinese===
+
 斯科特转向窗口，仰望天空，望着火星那只血红的眼睛。
 
 让希望苟延残喘下去又有什么用？盼着休也许已经到了火星，盼着有朝一日那火星电码会带来他的只言片语。
 
-休已经死了……像其他所有人一样。像那些名字刻在墙上铜牌里的人一样。太空的血盆大口吞没了他。他飞进了沉默的面庞，而那沉默至今未被打破。
+休已经死了……像其他所有人一样。像那些名字刻在墙上铜牌里的人一样。太空的血盆大口吞没了他。他迎头飞进了沉默，而那沉默至今未被打破。
 
 ===Original===
 The door of the office creaked open, letting in a gust of chilly air. Jimmy Baldwin shut the door behind him and looked at them vacantly.
@@ -185,7 +186,8 @@ The rasping voice of a radio newscaster came from the open door of the machine s
 “New York,” shrieked the announcer. “Austin Gordon, famous African explorer, announced this afternoon he will leave soon for the Congo valley, where he will investigate reports of a strange metallic city deep in the interior. Natives, bringing reports of the discovery out of the jungle, claim the city is inhabited by strange metallic insects.”
 
 ===Chinese===
-非洲的天空里，群星像坚硬明亮的宝石一样闪耀。一股凛冽的风吹过肯尼亚山顶，在冰封的岩石间呜咽，直往人的肉里钻。远远的下方，基地营的灯火闪烁——在这座方方正正压在地球赤道上的山巅主火箭营下方山坡数百英尺处。
+
+非洲的天空里，群星像坚硬明亮的宝石一样闪耀。一股凛冽的风吹过肯尼亚山顶，在冰封的岩石间呜咽，直往人的肉里钻。主火箭营就设在这座方方正正压在地球赤道上的山巅，而下方山坡数百英尺处，基地营的灯火正远远地闪烁着。
 
 机修车间敞开的门里，传来无线电新闻播音员刺耳的声音。
 
@@ -200,6 +202,7 @@ But the newscaster would have been wrong about Jack Riley. Jack Riley lay in the
 He needed luck. For in this business a man didn’t have even an inside chance.
 
 ===Chinese===
+
 有人砰地关上门，那声音被切断了。
 
 斯科特弓着身子顶着风，点燃一支烟。
@@ -208,7 +211,7 @@ He needed luck. For in this business a man didn’t have even an inside chance.
 
 多半，在节目靠后的位置，播音员会提到斯科特·尼克松和杰克·赖利几分钟后即将点火出发，作又一次飞往火星的尝试。可那会排在节目很靠后的地方，占不了多少时间。十年前火星还是个大新闻。如今它在报上只配占几行小字标题，在广播里也只略微提上一句。
 
-可关于杰克·赖利，那位播音员会说错。杰克·赖利正躺在基地营的医院里，犯了食物中毒。就在一小时前，杰克还握着斯科特的手，冲他咧嘴笑，祝他好运。
+可关于杰克·赖利，那位播音员会说错。杰克·赖利正躺在基地营的医院里，得了食物中毒。就在一小时前，杰克还握着斯科特的手，冲他咧嘴笑，祝他好运。
 
 他确实需要好运。因为干这一行，一个人连一线机会都谈不上。
 
@@ -218,11 +221,12 @@ Scott walked toward the tilted rocket. He could hear the crunch of Alexander’s
 Yes, he had been to the Moon three times and he was still alive. But, then, he had been lucky. Your luck just simply didn’t hold forever. There was too much to gamble on in space. Fuel, for one thing. Men had experimented with fuel for ten years now and still the only thing they had was a combination of liquid oxygen and gasoline. They had tried liquid hydrogen but that had proved too cold, too difficult to confine, treacherous to handle, too bulky because of its low density. Liquid oxygen could be put under pressure, condensed into little space. It was safe to handle, safe until it combined with gasoline and then it was sheer death to anything that got within its reach.
 
 ===Chinese===
+
 斯科特朝那枚倾斜矗立的火箭走去。他听得见亚历山大跟着他走时脚下踩出的嘎吱声。
 
 「这对你不算新鲜事，」亚历山大正说着，「你以前去过月球。」
 
-是的，他去过月球三次，至今还活着。可话又说回来，他一直走运。人的运气不可能永远撑着。在太空里要赌的东西太多了。燃料就是一桩。人们研究燃料已经整整十年，可手里有的仍旧只是液氧和汽油的混合物。他们试过液氢，可那东西太冷，太难禁锢，处理起来阴险刁钻，又因密度太低而体积过大。液氧可以加压，压缩进很小的空间。它处理起来是安全的——安全到它与汽油化合之前为止；一旦化合，凡进入它触及范围的一切事物都是必死无疑。
+是的，他去过月球三次，至今还活着。可话又说回来，他一直走运。人的运气不可能永远撑着。在太空里要赌的东西太多了。燃料就是一桩。人们研究燃料已经整整十年，可手里有的仍旧只是液氧和汽油的混合物。他们试过液氢，可那东西太冷，太难禁锢，处理起来阴险刁钻，又因密度太低而体积过大。液氧可以加压，压缩进很小的空间。它处理起来是安全的——安全到它与汽油混合之前为止；一旦混合，凡进入它触及范围的一切都必死无疑。
 
 ===Original===
 Of course, there had been some improvements. Better handling of the fuel, for instance. Combustion chambers stood up better now because they were designed better. Feed lines didn’t freeze so readily now as when the first coffins took to space. Rocket motors were more efficient, but still cranky.

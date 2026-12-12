@@ -290,6 +290,7 @@ He had, and immediately threw it across to me. Then, taking a small piece of pap
 
 > “If this should meet the eye of the individual to whom a young Englishman gave half a sovereign in charity three weeks ago, he is implored to assist one who assisted him, and who has been imprisoned ever since that day in the room with the blank wall facing the street and the boarded-up window on the right hand side. To do this he must obtain a small file and discover a way to convey it into the room by means of the small pipe leading through the blank wall into the street; perhaps if this could be dislodged it might be pushed in through the aperture thus made. On receipt of the file an English five-pound note will be conveyed to him in the same way as this letter, and another if secrecy is observed and those imprisoned in the house escape.”
 ===Chinese===
+
 “老天为证，有了！”我说，特意压低嗓门，惟恐有人在门口偷听。“咱们得想方设法逮一只老鼠，让它把咱们的求援信捎到外面的世界去。”
 
 “绝妙的主意！只要能逮住一只，我就相信你救了咱们！”
@@ -298,7 +299,7 @@ He had, and immediately threw it across to me. Then, taking a small piece of pap
 
 “这封信关乎你胜过关乎我，”我对我的难友说，“你口袋里有铅笔吗？”
 
-他有，立刻把它掷了过来。于是我从口袋里掏出一小片纸，在同伴的协助下，用法文和英文拟就了下面这封信：——
+他有，立刻把它掷了过来。于是我从口袋里掏出一小片纸，在同伴的协助下，用法文和英文拟就了下面这封信：
 
 > “若此信能入三周前一位英国青年曾施舍半索弗林善款的那个人的眼：恳请他援助一位曾援助过他的人——此人自那日起，便被囚于一间临街是光墙、右侧窗户钉着木板的屋子里。为此，他须弄到一把小锉刀，并设法经由那根穿过临街光墙通到街上的小管子把它送进屋内；倘若管子能被捅脱，或许便可从由此形成的孔洞塞入。收到锉刀后，一张英国五镑纸币将以此信相同的方式送到他手中；若能保守秘密、使屋中被囚之人得以逃脱，另有一张奉上。”
 

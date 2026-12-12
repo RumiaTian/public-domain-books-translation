@@ -28,16 +28,17 @@ Que donne le monde aux siens plus souvent,
 
 Three years had elapsed since the parting of Immalee and the stranger, when one evening the attention of some Spanish gentlemen, who were walking in a public place in Madrid, was arrested by a figure that passed them, habited in the dress of the country (only without a sword), and walking very slowly. They stopped by a kind of simultaneous movement, and seemed to ask each other, with silent looks, what had been the cause of the impression this person’s appearance had made on them. There was nothing remarkable in his figure﻿—his demeanour was quiet; it was the singular expression of his countenance which had struck them with a sensation they could neither define or account for.
 ===Chinese===
-世间最常赐予世人者为何？
-回声：*虚风*（Vent）。
-我在此间片刻不可松懈所当克胜者为何？
-回声：*肉欲*（la chair）。
-降临于我身之万恶祸根为何？
-回声：*维纳斯*（Venus）。
-既遇此等负心之徒，后人当言何辞？
-回声：*呸！弃之*（Fi d’elle）。
 
-> 圣路易斯神父皮埃尔《抹大拉颂》
+世间最常赐予世人者为何？
+回声：虚风（Vent）。
+我在此间片刻不可松懈所当克胜者为何？
+回声：肉欲（la chair）。
+降临于我身之万恶祸根为何？
+回声：维纳斯（Venus）。
+既遇此等负心之徒，后人当言何辞？
+回声：呸！弃之（Fi d’elle）。
+
+——圣路易斯神父皮埃尔《抹大拉颂》
 
 伊玛莉与陌生人别后已过了三年；一天傍晚，几名在马德里一处广场散步的西班牙绅士，被一个从他们身旁缓步走过的身影吸住了目光。那人穿着当地的服饰（只是未佩长剑），步履极慢。几人几乎同时停下脚步，彼此用无声的眼神询问：究竟是什么缘故，教这人的出现让他们生出如此深刻的印象？他的身形并无出奇之处——举止也颇为沉静；真正令他们感到一种既说不清又道不明的异样悸动的，是他脸上那副奇特的神情。
 
@@ -84,9 +85,10 @@ It was now twilight, but the eyes of all could distinguish the figure of the str
 
 “No wonder,” said a young gallant of the party, “no wonder that such sounds harbinger the approach of a being so heavenly. She deals with the good spirits; and the blessed saints alone could send such music from above to welcome her.” As he spoke, all eyes were turned to a figure, which, though moving among a group of brilliant and attractive females, appeared the only one among them on whom the eye could rest with pure and undivided light and love. She did not catch observation﻿—observation caught her, and was proud of its prize.
 ===Chinese===
+
 此时已是黄昏，可众人的眼睛仍清楚辨得出那陌生人走过时的身影；甚至有人赌咒发誓，说自己看见了他那双只在人类命运上方作为灾星升起的眼睛里射出的不祥寒光。那伙人停在原地好一会儿，目送着这个令他们如遭电鳐麻痹般的身影离去。他缓缓走远——无一人敢上前阻拦。
 
-「我听说过，」人群里有一人说道，「每当他命中注定的猎物——也就是上天准许他去诱惑或折磨的那个人——即将现身或走近他时，总有一阵美妙的仙乐先期响起。我听说过一桩怪事，说真有人听见过那样的乐声；还有——圣母玛利亚保佑！你们可曾听见过这等天籁？」
+「我听说过，」人群里有一人说道，「每当他命中注定的猎物——也就是上天准许他去诱惑或折磨的那个人——即将现身或走近他时，总有一阵美妙的仙乐先期响起。我听说过一桩怪事，说真有人听见过那样的乐声；还有——圣母玛丽亚保佑！你们可曾听见过这等天籁？」
 
 「在哪里——什么声响？——」惊愕不已的听众们纷纷摘下帽子，解开斗篷，「张开双唇，屏息凝神」，陶醉在飘荡于四周的乐音之中。
 
@@ -97,7 +99,8 @@ At the approach of a large party of females, there was all that anxious and flat
 
 But, amid the bright host that advanced against them, there was one whose arms were not artificial, and the effect of whose singular and simple attractions made a strong contrast to the studied arrangements of her associates. If her fan moved, it was only to collect air﻿—if she arranged her veil, it was only to hide her face﻿—if she adjusted her mantilla, it was but to hide that form, whose exquisite symmetry defied the voluminous drapery of even that day to conceal it. Men of the loosest gallantry fell back as she approached, with involuntary awe﻿—the libertine who looked on her was half-converted﻿—the susceptible beheld her as one who realized that vision of imagination that must never be embodied here﻿—and the unfortunate as one whose sight alone was consolation﻿—the old, as they gazed on her, dreamt of their youth﻿—and the young for the first time dreamt of love﻿—the only love which deserves the name﻿—that which purity alone can inspire, and perfect purity alone can reward.
 ===Chinese===
-眼见一大群女眷走近，骑士们中间顿时展开了一番殷勤献媚的整装——忙不迭地整顿斗篷（*capas*）、宽檐帽与羽饰——尽显这个依然半带封建遗风、向来重侠尚情的民族的做派。这番开场架势，立刻得到了迎面走来的那支娇美而致命的娘子军相应的回应。大折扇开合的轻响——轻颤而故意拖延的飘纱整理，那半遮半掩反而比毫无保留的坦露更撩拨人的想象——还有西班牙女子最擅于运用的披纱（mantilla），时而优雅垂落、时而繁复撩拨、时而俏皮摇曳——凡此种种，无不在宣告一场攻势的来临，而骑士们也照着当时（1683 年）的风月规矩，摆好了迎战拆招的架势。
+
+眼见一大群女眷走近，骑士们中间顿时展开了一番殷勤献媚的整装——忙不迭地整顿斗篷（capas）、宽檐帽与羽饰——尽显这个依然半带封建遗风、向来重侠尚情的民族的做派。这番开场架势，立刻得到了迎面走来的那支娇美而致命的娘子军相应的回应。大折扇开合的轻响——轻颤而故意拖延的飘纱整理，那半遮半掩反而比毫无保留的坦露更撩拨人的想象——还有西班牙女子最擅于运用的披纱（mantilla），时而优雅垂落、时而繁复撩拨、时而俏皮摇曳——凡此种种，无不在宣告一场攻势的来临，而骑士们也照着当时（1683 年）的风月规矩，摆好了迎战拆招的架势。
 
 然而，在这支迎面走来的明艳队伍里，偏有一人用的全非人工兵刃，她那奇特而朴素的魅力所产生的效验，与女伴们精心编排的做派形成了鲜明的对照。她摇动折扇，只为了扇风取凉——她整理面纱，只为了遮住容颜——她拢起披纱，也只为了掩住那副即便当年宽大繁复的衣裙也遮掩不住的绝美身段。她走近时，连最轻佻放荡的浪子也不由自主地怀着敬畏退后——望见她的浪荡子半颗心都改邪归正——多情者视她为实现了凡间绝不可具象化的想象幻景——不幸者只消看她一眼便觉得了慰藉——老人凝望她时，梦回了自己的青春——而年轻人则头一回梦到了爱情——唯一配得上「爱情」之名的那种爱，即唯有纯洁方能激发、亦唯有彻底纯洁方能报偿的爱。
 
@@ -106,9 +109,10 @@ As she mingled among the gay groups that filled the place, one might observe a c
 
 She presented altogether a singular contrast to the measured tones, the mincing gait, and the organized uniformity of dress, and manner, and look, and feeling, of the females about her. The harness of art was upon every limb and feature from their birth, and its trappings concealed or crippled every movement which nature had designed for graceful. But in the movement of this young female, there was a bounding elasticity, a springiness, a luxuriant and conscious vitality, that made every action the expression of thought; and then, as she shrunk from the disclosure, made it the more exquisite interpreter of feeling. There was around her a mingled light of innocence and majesty, never united but in *her* sex. Men may long retain, and even confirm, the character of power which nature has stamped on their frames, but they very soon forfeit their claim to the expression of innocence.
 ===Chinese===
+
 当她穿行在挤满广场的欢快人群中时，任谁都能看出她周身透着一股使她有别于在场任何女子的气韵——并非出于高人一等的自矜（论起这层，她那举世无双的美貌便足以让最虚荣的女伴也替她开脱），而是源自一种未受沾染、浑然天成的本真，流溢在她的眉眼、举止乃至思绪之中——将野性化作优雅——令她脱口而出的哪怕一声惊叹也重逾千钧，衬得那些雕琢圆滑的辞令索然无味——她总带着鲜活无畏的热忱频频触犯礼数，下一刻又带着那样羞怯优雅的懊悔赔礼道歉，教人简直分不清究竟是她的冒失更可爱，还是她的致歉更动人。
 
-她整个人与身旁女眷们那拿捏分寸的语调、莲步轻移的碎步，以及衣着、仪态、眼神与性情上整齐划一的做作，形成了奇异的反差。那些女子打出生起，四肢五官便套上了礼教艺事的挽具，繁复的饰物遮蔽或束缚了大自然原本赋予她们的每一个优雅动作。然而在这位年轻女子的举手投足间，却有一种跃动的弹性、一种轻灵的朝气、一种丰沛而自觉的生命力，使她的每一个动作都成为思绪的流露；而每当她因自觉流露而羞怯退缩时，那退缩反倒成了情感最细腻的注解。她周身萦绕着纯真与庄严交融的光辉——这两者唯独在*女性*身上方能水乳交融。男人或许能长久保持甚至巩固大自然印在他们体格上的力量感，却极快便丧失了流露纯真的资格。
+她整个人与身旁女眷们那拿捏分寸的语调、莲步轻移的碎步，以及衣着、仪态、眼神与性情上整齐划一的做作，形成了奇异的反差。那些女子打出生起，四肢五官便套上了礼教艺事的挽具，繁复的饰物遮蔽或束缚了大自然原本赋予她们的每一个优雅动作。然而在这位年轻女子的举手投足间，却有一种跃动的弹性、一种轻灵的朝气、一种丰沛而自觉的生命力，使她的每一个动作都成为思绪的流露；而每当她因自觉流露而羞怯退缩时，那退缩反倒成了情感最细腻的注解。她周身萦绕着纯真与庄严交融的光辉——这两者唯独在女性身上方能水乳交融。男人或许能长久保持甚至巩固大自然印在他们体格上的力量感，却极快便丧失了流露纯真的资格。
 
 ===Original===
 Amid the vivid and eccentric graces of a form that seemed like a comet in the world of beauty, bound by no laws, or by laws that she alone understood and obeyed, there was a shade of melancholy, that, to a superficial observer, seemed transitory and assumed, perhaps as a studied relief to the glowing colours of a picture so brilliant, but which, to other eyes, announced, that with all the energies of intellect occupied﻿—with all the instincts of sense excited﻿—the heart had as yet no inmate, and wanted one.

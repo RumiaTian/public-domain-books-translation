@@ -60,12 +60,12 @@ He waited until the greater part of his day’s work was over, toward four o’c
 He was sitting with his back to the door, his feet on a windowsill, and he did not turn as his father opened the door.
 
 ===Chinese===
+
 这又提醒了他一个心里存着要问罗斯科的问题。在谢里丹看来，这问题眼下并不紧要，可他妻子提起过——虽然提得含含糊糊——他也本打算跟罗斯科谈一谈。然而罗斯科已有好几天没进过父亲的办公室，谢里丹在家里见到儿子的当儿，又总没得着机会。
 
-他一直等到一天的活计办完了大半，将近四点钟，才下楼到罗斯科的办公室去，那在下面一层楼。罗斯科占着的那一串房间，外间候见室里有好几个月人在等着洽谈买卖；他料想儿子一定正忙着见人，他的问题又得往后推了，可他一推开那扇标着“R. C. 谢里丹　私室”的门，罗斯科却独自一人在里面。
+他一直等到一天的活计办完了大半，将近四点钟，才下楼到罗斯科的办公室去，那在下面一层楼。罗斯科占着的那一串房间，外间候见室里有好几个人在等着洽谈买卖；他料想儿子一定正忙着见人，他的问题又得往后推了，可他一推开那扇标着“R. C. 谢里丹　私室”的门，罗斯科却独自一人在里面。
 
 他背朝着门坐着，两只脚搭在窗台上，父亲推门进来，他也没有回身。
-
 
 ===Original===
 “Some pretty good men out there waitin’ to see you, my boy,” said Sheridan. “What’s the matter?”
@@ -157,12 +157,12 @@ Sheridan had seized the telephone upon Roscoe’s desk, and was calling his own 
 Roscoe had laughed bitterly throughout this monologue. “Drunk in business hours! Thass awf’l! Mus’n’ do such thing! Mus’n’ get drunk, mus’n’ gamble, mus’n’ kill ’nybody﻿—not in business hours! All right any other time. Kill ’nybody you want to﻿—’s long ’tain’t in business hours! Fine! Mus’n’ have any trouble ’t’ll innerfere business. Keep your trouble ’t home. Don’ bring it to th’ office. Might innerfere business! Have funerals on Sunday﻿—might innerfere business! Don’ let your wife innerfere business! Keep all, all, *all* your trouble an’ your meanness, an’ your trad﻿—your tradegy﻿—keep ’em *all* for home use! If you got die, go on die ’t home﻿—don’ die round th’ office! Might innerfere business!”
 
 ===Chinese===
+
 “呜——呼啦！”他喊道。“这也是我的原则来着。你要当酒鬼随你当——下了班再说。看在老天分上，千万别叫什么事耽误了办公时间！买卖！就是这个理！你说得对，爸爸。喝！死！让什么都见鬼去，就是*别*耽误买卖！”
 
 谢里丹一把抓起罗斯科桌上的电话，往楼上自己的办公室打。“阿伯克龙比（Abercrombie）？下楼到我儿子罗斯科这套间来，把在二一四号房间等着见他的那几位先生打发掉。有梅普尔斯（Maples）、席尔默（Schirmer），还有金西（Kinsey）那桩买卖上的两个伙计。就说出了点事，我得跟罗斯科过一遍，叫他们后天两点再来。他们走了你不必进来回我；我们不想叫人打搅。叫保利（Pauly）往我家里挂个电话，打发克劳斯开一辆封闭式汽车下来。我们兴许得出去一趟。叫他抓紧，车一到就叫罗斯科的房间给我来电话。就这些！”
 
-这一大篇独白从头到尾，罗斯科都在惨笑。“办公时间喝醉了！了不得！可干不得这种事！不得喝醉，不得赌钱，不得杀人——办公时间里不得！旁的时候都好说。你想杀谁杀谁——只要不在办公时间！好得很！不得有任何耽误买卖的麻烦。麻烦留在家里。别往办公室带。会耽误买卖的！出殡搁在礼拜天办——会耽误买卖的！别叫你老婆耽误买卖！把你所有的、所有的、*所有*的麻烦，还有你的下作，还有你的买卖——你的悲局——统统留着，*统统*留作家里专用！要死就回家死去——别死在办公室左右！会耽误买卖的！”
-
+这一大篇独白从头到尾，罗斯科都在惨笑。“办公时间喝醉了！了不得！可干不得这种事！不得喝醉，不得赌钱，不得杀人——办公时间里不得！旁的时候都好说。你想杀谁杀谁——只要不在办公时间！好得很！不得有任何耽误买卖的麻烦。麻烦留在家里。别往办公室带。会耽误买卖的！出殡搁在礼拜天办——会耽误买卖的！别叫你老婆耽误买卖！把你所有的、所有的、*所有*的麻烦，还有你的下作，还有你的悲——你的悲局——统统留着，*统统*留作家里专用！要死就回家死去——别死在办公室左右！会耽误买卖的！”
 
 ===Original===
 Sheridan picked up a newspaper from Roscoe’s desk, and sat down with his back to his son, affecting to read. Roscoe seemed to be unaware of his father’s significant posture.

@@ -144,7 +144,7 @@ At last, robed as she had been for the evening, she fell asleep from sheer exhau
 The gems that shone in her dishevelled hair; that rose and fell as at long intervals her bosom heaved with convulsive sobs, like the fitful gusts of a storm that is dying away; the costly fabrics she wore﻿—made sad mockery in their contrast with the pale, tear-stained, suffering face. The hardest heart might have pitied her﻿—yes, even the wholly ambitious heart of her father, incensed as he was that a plebeian stranger of this land should have caused such distress.
 
 ===Chinese===
-至于克里斯蒂娜，尽管她的天性曾饱受扭曲与冰封，她毕竟还是个女人，依然年轻；而且尽管她自己浑然不觉，她其实已经听见了那个唤醒她沉睡心扉的声音。在一连串她自身也难辞其咎的变故牵引下，她如今尝到了自己从前绝不相信世上会有的苦痛。布鲁德先生信中那几句可怕的字眼，一直在她耳畔轰鸣回荡——“弗利特先生〔原著误作“弗利特太太”（Mrs. Fleet）〕并非死于自然；他是被人杀害的。”
+至于克里斯蒂娜，尽管她的天性曾饱受扭曲与冰封，她毕竟还是个女人，依然年轻；而且尽管她自己浑然不觉，她其实已经听见了那个唤醒她沉睡心扉的声音。在一连串她自身也难辞其咎的变故牵引下，她如今尝到了自己从前绝不相信世上会有的苦痛。布鲁德先生信中那几句可怕的字眼，一直在她耳畔轰鸣回荡——“弗利特先生〔原著误作‘弗利特太太’（Mrs. Fleet）〕并非死于自然；他是被人杀害的。”
 
 漫长而疲惫的日日夜夜里，一个念头在她心中愈发根深蒂固：她当真杀死了他，同时也给了自己致命一击。直到今晚，她表面上还一直强自克制，可此刻积压已久的情感终于决堤而出，她哭得肝肠寸断——一直哭到连流泪的力气都干涸为止。倘若此刻能有哪位善良而明智的朋友开解她，让她明白自己并不像自认的那样罪孽深重，明白无论那番举动酿成了多么骇人的后果，对于她既非本意、亦未能预见之事，她其实不必担此重责；更要紧的是，倘若她能早一点知道，自己对丹尼斯最坏的担忧并未成真，他如今正在日渐康复，她或许立刻就能踏上一条崭新而更幸福的人生之路。然而世上既无这样的朋友，也无这样的消息，她那颗伤痕累累的灵魂只得再度缩回自己的躯壳之中。
 

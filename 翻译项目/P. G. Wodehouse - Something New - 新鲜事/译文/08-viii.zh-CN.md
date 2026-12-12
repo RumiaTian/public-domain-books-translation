@@ -194,13 +194,12 @@ His cigarette burned down. He looked at his watch, put it back, and lit another 
 George Emerson was troubled about Aline Peters. Watching over her, as he did, with a lover’s eye, he had perceived that about her which distressed him. On the terrace that morning she had been abrupt to him﻿—what in a girl of less angelic disposition one might have called snappy. Yes, to be just, she had snapped at him. That meant something. It meant that Aline was not well. It meant what her pallor and tired eyes meant﻿—that the life she was leading was doing her no good.
 
 ===Chinese===
+
 乔治·埃默森坐在城堡单身客房一侧自己的卧室里，抽着一支香烟。他眼中透着决断之光。他瞥了一眼床边的小桌和桌上的东西，那决断之光便烧成了一团狂热决心的烈焰。中世纪的骑士在动身屠龙救美前夜，大约也是这般神情。
 
 一支烟烧到了头。他看了看表，把表收回，又点上一支。他那副神气，是等候指定时刻之人的神气。抽着第二支烟，他接上了方才的沉思。沉思的对象是艾琳·彼得斯。
 
 乔治·埃默森为艾琳·彼得斯忧心。他既以情人的眼睛守着她，便瞧出了她身上某些叫他不安的地方。那天早晨在平台上，她对他很突兀——换了个性情不那么天使的姑娘，简直可以叫做抢白。是的，说句公道话，她确实是抢白了他。这可是有含义的。它意味着艾琳身子不对劲。意味着她的苍白和倦眼所意味着的那件事——她眼下过的这种日子，对她没有半点好处。
-
----
 
 ===Original===
 Eleven nights had George dined at Blandings Castle, and on each of the eleven nights he had been distressed to see the manner in which Aline, declining the baked meats, had restricted herself to the miserable vegetable messes which were all that doctor’s orders permitted to her suffering father. George’s pity had its limits. His heart did not bleed for Mr. Peters. Mr. Peters’ diet was his own affair. But that Aline should starve herself in this fashion, purely by way of moral support for her parent, was another matter.
@@ -270,6 +269,7 @@ It only remained now to allow time to pass until the hour should be sufficiently
 He gathered up the tongue, the bread, the knife, the fork, the salt, the corkscrew and the bottle of white wine, and left the room. All was still. He stole downstairs.
 
 ===Chinese===
+
 然后他带着这些采买，徒步走完了整整五英里回城堡。他真正的麻烦从这里才开始，他爱情的成色也在这里受了检验。对一个负重的人来说，这段路已经够呛；可比起把货物偷运上自己卧室的那场考验，又算不得什么了。乔治虽然是个超人，也深知局面的微妙。在别人家里把吃的喝的往自己房里搬，一旦被撞见，难免有亵渎主人餐桌之嫌。乔治一路掩蔽、出掩体、闪避、低头、狂奔，活像穿越敌军防线递送急件的信使；而当他瘫倒在床上、门已在身后锁上的那一刻，是他一生中最幸福的时刻之一。
 
 想起那场考验，眼下要干的这一桩相比之下便显得轻而易举了。他只消走到宅子另一头艾琳的房门前，轻轻叩门，叩到里面传出醒转的动静，便一头扎回他来的那片暗影里，回床上去。他相信艾琳有这样的智力：一开门看见地垫上摆着一条牛舌、几块面包、一把刀、一把叉、盐、一把开瓶器和一瓶白葡萄酒，自然知道该拿它们怎么办——说不定还能猜出，是哪只多情的手把它们放在那儿的。
@@ -279,8 +279,6 @@ He gathered up the tongue, the bread, the knife, the fork, the salt, the corkscr
 现在剩下的，只是等时间过去，等到钟点足够晚，保得这次远征平安无事。他又看了看表。快两点了。到这时候，宅子里必定都睡下了。
 
 他收拢起牛舌、面包、刀、叉、盐、开瓶器和那瓶白葡萄酒，出了房门。万籁俱寂。他蹑手蹑脚地下了楼。
-
----
 
 ===Original===
 On his chair in the gallery that ran round the hall, swathed in an overcoat and wearing rubber-soled shoes, the Efficient Baxter sat and gazed into the darkness. He had lost the first fine careless rapture, as it were, which had helped him to endure these vigils, and a great weariness was on him. He found difficulty in keeping his eyes open, and when they were open the darkness seemed to press on them painfully. Take him for all in all, the Efficient Baxter had had about enough of it.
@@ -308,6 +306,7 @@ He loosed the bomb and immediately Baxter was lying in bed watching it drop. He 
 Baxter woke to a sound of tumult and crashing. For a moment he hovered between dreaming and waking, and then sleep passed from him, and he was aware that something noisy and exciting was in progress in the hall below.
 
 ===Chinese===
+
 事情发生得颇为离奇，不过在巴克斯特看来，一切都顺理成章、一环扣一环。他正穿着睡衣、戴着一顶大礼帽攀登威斯敏斯特教堂（Westminster Abbey）的外墙，那胖子突然从一扇窗子里探出头来——那扇窗子他直到此刻才瞧见——说道：『你好啊，弗雷迪！』
 
 巴克斯特正要解释自己不叫弗雷迪，却发现自己正跟阿什·马森一块儿在皮卡迪利大街上走。阿什对他说：『没人爱我。人人都偷我的西柚！』那哀婉之情像刀子一样扎进能干的巴克斯特心里。他正要作答，阿什忽然没了影，巴克斯特发现自己并不在原以为的皮卡迪利，而是同彼得斯先生在一架飞机上，正盘旋在城堡上空。
@@ -317,8 +316,6 @@ Baxter woke to a sound of tumult and crashing. For a moment he hovered between d
 他撒手投下炸弹，巴克斯特霎时间已躺在床上望着它往下落。他吓坏了，却压根儿没起过挪动的念头。炸弹落得极慢，像一根羽毛似的飘飘荡荡。它越来越近。随后轰然一声、烈焰一片，它砸了下来。
 
 巴克斯特在一阵喧腾与爆裂声中惊醒。有一瞬间他悬在梦与醒之间，随后睡意退尽，他觉察到楼下大厅里正有一桩又吵又刺激的事在进行。
-
----
 
 ===Original===
 Coming down to first causes, the only reason why collisions of any kind occur is because two bodies defy Nature’s law that a given spot on a given plane shall at a given moment of time be occupied by only one body.

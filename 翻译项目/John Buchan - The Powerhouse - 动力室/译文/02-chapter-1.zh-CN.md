@@ -6,7 +6,7 @@
 It all started one afternoon, early in May, when I came out of the House of Commons with Tommy Deloraine. I had got in by an accident at a by-election, when I was supposed to be fighting a forlorn hope, and as I was just beginning to be busy at the Bar I found my hands pretty full. It was before Tommy succeeded, in the days when he sat for the family seat in Yorkshire, and that afternoon he was in a powerful bad temper. Out of doors it was jolly spring weather, there was greenery in Parliament Square and bits of gay colour, and a light wind was blowing up from the river. Inside a dull debate was winding on, and an advertising member had been trying to get up a row with the Speaker. The contrast between the frowsy place and the cheerful world outside would have impressed even the soul of a Government Whip.
 
 ===Chinese===
-这一切始自五月上旬的一个下午，那时我和汤米·德洛兰（Tommy Deloraine）一同走出下议院。我是靠一次补选中的意外才得以进身的——本是被派去打一场毫无希望的硬仗——而由于我在律师界（the Bar）的事务才刚刚繁忙起来，我发觉自己实在分身乏术。那时汤米尚未发迹，他还坐着自家在约克郡（Yorkshire）的世袭议席，那天下午他正一肚子邪火。门外是明媚的春光，议会广场（Parliament Square）里绿意盎然，点缀着斑驳的鲜色，一阵轻风从河面上吹来。门内却是一场沉闷乏味的辩论没完没了，还有个爱出风头的议员刚跟议长大闹了一场。这霉气熏天的所在与门外那欢快世界之间的反差，纵然是一个政府督导（Government Whip）的灵魂见了，也要为之一动。
+这一切始自五月上旬的一个下午，那时我和汤米·德洛兰（Tommy Deloraine）一同走出下议院。我是靠一次补选中的意外才得以进身的——本是被派去打一场毫无希望的硬仗——而由于我在律师界（the Bar）的事务才刚刚繁忙起来，我发觉自己实在分身乏术。那时汤米尚未袭爵，他还坐着自家在约克郡（Yorkshire）的世袭议席，那天下午他正一肚子邪火。门外是明媚的春光，议会广场（Parliament Square）里绿意盎然，点缀着斑驳的鲜色，一阵轻风从河面上吹来。门内却是一场沉闷乏味的辩论没完没了，还有个爱出风头的议员刚跟议长大闹了一场。这霉气熏天的所在与门外那欢快世界之间的反差，纵然是一个政府督导（Government Whip）的灵魂见了，也要为之一动。
 
 ===Original===
 Tommy sniffed the spring breeze like a supercilious stag.

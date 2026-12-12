@@ -166,7 +166,7 @@ The Indulgences of Ole-Luk-Oie
 ===Chinese===
 「『它们一左一右，立在壁炉架的两角上，』我说；『蓝的一只里，她装火柴，另一只里——』
 
-「『红的一只里她装扣子，』斯特拉说——『又大又亮的白扣子，带四个孔的，都是从你的内衣上掉下来的，等着重新钉回去。有一天你吞了其中一颗，我记得，因为你荡吊床的时候，偏要把它含在嘴里。你当真以为这下必死无疑了，便跪在枯叶子里，求上帝别让它要了你的命。』」
+「『红的一只里她装扣子，』斯特拉说——『又大又亮的白扣子，带四个孔的，都是从你的内衣上掉下来的，等着重新钉回去。有一天你吞了其中一颗，我记得，因为你荡吊床的时候，偏要把它含在嘴里。你当真以为这下必死无疑了，便跪在枯叶子里，求上帝别让它要了你的命。』
 
 ===Original===
 “ ‘But you weren’t there,’ I protested; ‘nobody was there. So nobody ever knew anything about it, though may be you﻿—’ For I had just remembered that Stella was dead, only I knew it was against some rule to mention it.
@@ -176,7 +176,7 @@ The Indulgences of Ole-Luk-Oie
 ===Chinese===
 「『可你当时并不在场，』我提出异议；『谁也不在场。所以这件事从来无人知晓半点风声，虽说兴许你——』因为我恰好想起斯特拉已经死了，只是我知道，提起这事触犯了某条规矩。
 
-「『嗯，不管怎么说，我如今*是*在这儿了，』斯特拉说，『而且睡梦神心肠好；依我想，咱们最好这就去把那头大野猪猎了，因为芥末罐上画的人，干的向来就是这个。』」
+「『嗯，不管怎么说，我如今*是*在这儿了，』斯特拉说，『而且睡梦神心肠好；依我想，咱们最好这就去把那头大野猪猎了，因为芥末罐上画的人，干的向来就是这个。』
 
 ===Original===
 “ ‘But how did you come hither, O my dear﻿—?’
@@ -214,7 +214,7 @@ The Indulgences of Ole-Luk-Oie
 “It is a picture of the Royal Hotel, you may remember, as it used to be a good ten years ago. Both fountains were playing in the sunlight﻿—they were torn down when I was at college, and I had almost forgotten their existence; and elegant and languid ladies were riding by, in victorias, and under tiny parasols trimmed with fringe, and all these ladies wore those preposterously big sleeves they used to wear then; and men in little visored skull caps were passing on tall old-fashioned bicycles, just as they do in the picture. Even the silk-hatted gentleman in the corner, pointing out the beauties of the building with his cane, was there.
 
 ===Chinese===
-「那是一幅皇家旅馆的画，你或许记得，画的是足足十年前的旧观。两座喷泉都在日光里喷着水——它们在我上大学那年拆掉了，我几乎忘了它们的存在；优雅而慵懒的太太们乘着维多利亚式敞篷马车驶过，顶着镶流苏的小阳伞，这些太太个个穿着当年那种大得离谱的袖子；戴小帽檐便帽的男人们骑着高大的老式自行车经过，同画上画的分毫不差。连角落里那位戴大礼帽的绅士——正用手杖指点着这座建筑的种种好处——也在原处。」
+「那是一幅皇家旅馆的画，你或许记得，画的是足足十年前的旧观。两座喷泉都在日光里喷着水——它们在我上大学那年拆掉了，我几乎忘了它们的存在；优雅而慵懒的太太们乘着维多利亚式敞篷马车驶过，顶着镶流苏的小阳伞，这些太太个个穿着当年那种大得离谱的袖子；戴小帽檐便帽的男人们骑着高大的老式自行车经过，同画上画的分毫不差。连角落里那位戴大礼帽的绅士——正用手杖指点着这座建筑的种种好处——也在原处。
 
 ===Original===
 “And Stella and I walked past the margin of the picture, and so on down the boardwalk to the other hotel, to look for our parents. And we agreed not to tell anyone that we had ever grown up, but just to let it be a secret between us two; and we were to stay in the picture forever, and grow up all over again, only we would arrange everything differently. And Stella was never to go driving on the twenty-seventh of April, so that we would be quite safe, and would live together for a long, long while.
@@ -258,7 +258,7 @@ But those lights had made an astonishing difference. And so, “But why not?” 
 ===Chinese===
 「她决计到不了那步田地——上天保佑她！——只要那男人没出息得够格。」
 
-「我很高兴，我们俩在这上头竟如此彻底地一致。因为凭我的名誉说，我相信这种对女人高深莫测的普遍信仰，正是较弱的那一性别串通密谋的结果；而且每一位做母亲的，都不知怎么负着一纸盟约，要把这信仰灌输进尚未成熟的男性头脑。这套伎俩显然发源于中世纪，因为在那以前，似乎谁也不曾想到女人有什么特别复杂之处。虽说呢，说句公道话，卡图卢斯（Catullus）如今——」
+「我很高兴，我们俩在这上头竟如此彻底地一致。因为凭我的名誉说，我相信这种对女人高深莫测的普遍信仰，正是较弱的那一性别串通密谋的结果；而且每一位做母亲的，都不知怎么负着一纸盟约，要把这信仰灌输进尚未成熟的男性头脑。这套伎俩显然发源于中世纪，因为在那以前，似乎谁也不曾想到女人有什么特别复杂之处。虽说呢，说句公道话，卡图卢斯（Catullus）嘛——」
 
 ===Original===
 “This is not a time for pedantry. I don’t in the least care what Catullus or anyone else observed concerning anything﻿—”

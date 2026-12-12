@@ -6,9 +6,9 @@ I wrote last night that you have something in your power. If you wished it you c
 "Ah: you trust me, my sleek friend. Well.…"
 
 ===Chinese===
-昨夜我写道，有一件事在你权限之内。只要你愿意，你能让我继续活下去。我确信你不会愿意：因为你会明白，无论是出于任性还是出于再也无法忍受，我已厌倦了过这种日子。我对你的渴望可怕到这般地步，以至于如今，即便是愚弄伯登所带来的刺激，再也无法催眠我、让我甘心接受一个没有你的生活。坦白说，我已精疲力竭。倘若我还得继续活下去，我就不得不要求你以这种或那种方式成为我的人。有了那个，再加上我的能力——因为我当然颇有才能——我便可以永无止境地继续愚弄伯登。我可以把亏空补回去：我可以把伯登产业那桩荒唐的"经营中产业"做得比从前任何时候都更牢靠。只要我不愿让他们发现，我想他妻子的律师们是查不出我做了什么的。因为坦白讲，在这件事上我是费了一番心思，好让自己觉得有趣、显得精巧的。我伪造过整份整份的营造商估算单——为那些从未动工的修缮；我凭空捏造过一大批拖欠租金的租户。近来我做这些已不是为了钱：纯粹是为了看着爱德华·伯登时那种自得其乐：
+昨夜我写道，有一件事在你权限之内。只要你愿意，你能让我继续活下去。我确信你不会愿意：因为你会明白，无论是出于任性还是出于再也无法忍受，我已厌倦了过这种日子。我对你的渴望可怕到这般地步，以至于如今，即便是愚弄伯登所带来的刺激，再也无法催眠我、让我甘心接受一个没有你的生活。坦白说，我已精疲力竭。倘若我还得继续活下去，我就不得不要求你以这种或那种方式成为我的人。有了那个，再加上我的能力——因为我当然颇有才能——我便可以永无止境地继续愚弄伯登。我可以把亏空补回去：我可以把伯登产业那桩荒唐的“经营中产业”做得比从前任何时候都更牢靠。只要我不愿让他们发现，我想他妻子的律师们是查不出我做了什么的。因为坦白讲，在这件事上我是费了一番心思，好让自己觉得有趣、显得精巧的。我伪造过整份整份的营造商估算单——为那些从未动工的修缮；我凭空捏造过一大批拖欠租金的租户。近来我做这些已不是为了钱：纯粹是为了看着爱德华·伯登时那种自得其乐：
 
-"啊：你信任我，我油光水滑的朋友。好嘛……"
+“啊：你信任我，我油光水滑的朋友。好嘛……”
 
 ===Original===
 But indeed I fancy that I am rich enough to be able to restore to them all that I have taken. And, looking at Edward Burden's little fiancée, I was almost tempted to set upon that weary course of juggling. But I am at the end of my tether. I cannot live without you longer. And I do not wish to ask you. Later I will tell you. Or No—I will tell you now.
@@ -20,7 +20,7 @@ But indeed I fancy that I am rich enough to be able to restore to them all that 
 You see, my dear thing, it is a question of going one better. It would be easy enough to deceive your husband: it would be easier still to go away together. I think that neither you nor I have ever had any conscientious scruples. But, analysing the matter down to its very depths, I think we arrive at this, that without the motives for self-restraint that other people have we are anxious to show more self-restraint than they. We are doing certain work not for payment but for sheer love of work. Do I make myself clear? For myself I have a great pride in your image. I can say to myself: "Here is a woman, my complement. She has no respect for the law. She does not value what a respect for the law would bring her. Yet she remains purer than the purest of the makers of law." And I think it is the converse of that feeling that you have for me.
 
 ===Chinese===
-你看，我亲爱的，这是一桩"更胜一筹"的事。欺骗你丈夫很容易：私奔就更易如反掌。我想你我二人从来不曾有过什么良心上的顾忌。但是，把这事一直剖析到底，我想我们得出的结论是：我们没有旁人那种自我克制的动机，却急于表现出比他们更强的克制。我们做某些事不是为了报酬，而是纯粹出于对做事本身的热爱。我说清楚了吗？就我而言，我对你的形象怀有一种极大的骄傲。我可以对自己说："这里有一位女子，是我的另一半。她不敬重法律。她不在乎敬重法律会给她带来什么。然而她仍比那些最纯洁的立法者更为纯洁。"而我想，你对我的感情，正是这种感情的对应。
+你看，我亲爱的，这是一桩“更胜一筹”的事。欺骗你丈夫很容易：私奔就更易如反掌。我想你我二人从来不曾有过什么良心上的顾忌。但是，把这事一直剖析到底，我想我们得出的结论是：我们没有旁人那种自我克制的动机，却急于表现出比他们更强的克制。我们做某些事不是为了报酬，而是纯粹出于对做事本身的热爱。我说清楚了吗？就我而言，我对你的形象怀有一种极大的骄傲。我可以对自己说：“这里有一位女子，是我的另一半。她不敬重法律。她不在乎敬重法律会给她带来什么。然而她仍比那些最纯洁的立法者更为纯洁。”而我想，你对我的感情，正是这种感情的对应。
 
 ===Original===
 If you desire me to live on, I will live on: I am so swayed by you that if you desire me to break away from this ideal of you, the breath of a command will send me round to your side.

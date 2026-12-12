@@ -7,11 +7,13 @@ Yet nothing sensational had happened in the Baltimore. The police had not, on a 
 
 Jake, since he had given up hoping about his lost brown, had stopped haunting the Baltimore, yet he had happened to be very much in on the affair that cost the Baltimore its license. Jake’s living with Rose had, in spite of himself, projected him into a more elegant atmosphere of worldliness. Through Rose and her associates he had gained access to buffet flats and private rendezvous apartments that were called “nifty.”
 ===Chinese===
-「巴尔的摩」夜总会那耀眼的灯火熄灭了，大门口上了挂锁。第五大道和勒诺克斯大道上，人们别的不谈，光谈这一件事。兄弟碰上兄弟，小妞遇上小妞，开口就问：“听说了吗？”……“嗬，你说这事儿怪不怪？”
+
+「巴尔的摩」夜总会那耀眼的灯火熄灭了，大门口上了挂锁。第五大道和勒诺克斯大道上，人们别的不谈，光谈这一件事。兄弟碰上兄弟，小妞遇上小妞，开口就问：「听说了吗？」……「嗬，你说这事儿怪不怪？」
 
 可「巴尔的摩」里头压根没出什么耸人听闻的事。警察并没有在某个夜里因为伤风败俗的勾当冲进去把它封掉。不是的。那是一场间接的突袭。哦，这么一来，闲话越发有嚼头了！因为「巴尔的摩」可不是一家普普通通的卡巴莱（cabaret）酒馆。它在黑人区顶气派的那些地下酒吧里，押着契据、握着保单。而哈莱姆大众对「巴尔的摩」敬重非常，因为（流言这么传，大家也这么信）它有坦慕尼协会（Tammany Hall）撑腰。
 
-杰克自从对找回他那失落的棕肤姑娘断了念想，就不再泡「巴尔的摩」了，可偏偏，「巴尔的摩」丢掉执照的那桩事，他卷得很深。杰克跟罗丝（Rose）同居，身不由己地把他推进了一层更雅致的浮华天地。经罗丝和她那伙人引路，他进得了一批号称“顶呱呱”的私酒公寓和私人幽会寓所。
+杰克自从对找回他那失落的棕肤姑娘断了念想，就不再泡「巴尔的摩」了，可偏偏，「巴尔的摩」丢掉执照的那桩事，他卷得很深。杰克跟罗丝（Rose）同居，身不由己地把他推进了一层更雅致的浮华天地。经罗丝和她那伙人引路，他进得了一批号称「顶呱呱」的私酒公寓和私人幽会寓所。
+
 ===Original===
 And Jake was a high favorite wherever he went. There was something so naturally beautiful about his presence that everybody liked and desired him. Buddies, on the slightest provocation, were ready to fight for him, and the girls liked to make an argument around him.
 
@@ -21,13 +23,15 @@ Jake had gained admission to Madame Adeline Suarez’s buffet flat, which was in
 
 But Jake’s rough charm could conquer anything.
 ===Chinese===
+
 杰克走到哪儿都是顶招人待见的。他这个人天生带着一种说不出的好看，人人都喜欢他，人人也巴望他。弟兄们为他，芝麻大点儿的由头就肯拔拳相向；姑娘们也爱围着他争来吵去。
 
 杰克得以跨进阿德琳·苏亚雷斯夫人（Madame Adeline Suarez）的私酒公寓，实在是一桩了不起的功业。他是头一个踏上那匹华贵红地毯的码头工人——不管黑的白的。苏亚雷斯夫人只招待有头有脸的黑人玩主，外加下城来的某几路白人客——禁酒令以前的美好老日子里，这路人常来哈莱姆。
 
-“便宜没斤两的黑鬼，我可没工夫搭理，”苏亚雷斯夫人常说。“哪怕他们带着钱来花，我也是宁肯屋里空着，也不要他们这号人陪坐，”苏亚雷斯夫人是佛罗里达来的人家，自称父亲那头有古巴血统。凭这一身异邦血统的名头，她在黑人浪荡世界里那些“青筋隐现”的浅肤色贵族中间，走动得像个女王。
+「便宜没斤两的黑鬼，我可没工夫搭理，」苏亚雷斯夫人常说。「哪怕他们带着钱来花，我也是宁肯屋里空着，也不要他们这号人陪坐，」苏亚雷斯夫人是佛罗里达来的人家，自称父亲那头有古巴血统。凭这一身异邦血统的名头，她在黑人浪荡世界里那些「青筋隐现」的浅肤色贵族中间，走动得像个女王。
 
 可杰克那股粗野的迷人劲儿，什么都能征服。
+
 ===Original===
 “Ofay’s mixing in!” he exclaimed to himself the first night he penetrated into Madame Suarez’s. “But ofay or ofay not, this here is the real stuff,” he reflected. And so many nights he absented himself from the Congo (he had no interest in Rose’s art of flirting money out of hypnotized newcomers) to luxuriate with charmingly painted pansies among the colored cushions and under the soft, shaded lights of Madame Suarez’s speakeasy. It was a new world for Jake and he took it easily. That was his natural way, wherever he went, whatever new people he met. It had helped him over many a bad crossing at Brest at Havre and in London.… Take it easy… take life easy. Sometimes he was disgusted with life, but he was never frightened of it.
 
@@ -35,11 +39,13 @@ Jake had never seen colored women so carefully elegant as these rich-browns and 
 
 Here Jake brushed against big men of the colored sporting world and their white friends. That strange un-American world where colored meets and mingles freely and naturally with white in amusement basements, buffet flats, poker establishments. Sometimes there were two or three white women, who attracted attention because they were white and strange to Harlem, but they appeared like faded carnations among those burning orchids of a tropical race.
 ===Chinese===
-“白佬掺和进来了！”头一晚钻进苏亚雷斯夫人家的时候，他对自己惊叹了一句。“可管他白佬不白佬，这儿这才是真货色，”他寻思着。于是多少个夜晚，他撇下「刚果」（the Congo）不去（罗丝那套从被迷得晕头转向的生客手里勾钱的把戏，他毫无兴趣），跑到苏亚雷斯夫人这地下酒吧的彩色软垫中间、柔和的灯影底下，同那些妆点得娇媚动人的脂粉客一起受用。对杰克来说，这是个新世界，而他受得从容自在。他天生就是这份做派，走到哪儿，碰上什么生人，都是如此。多少回险恶的横渡——布雷斯特（Brest）、勒阿弗尔（Havre）、伦敦——都靠它撑了过去。……慢慢来……日子慢慢过。有时候他对生活腻烦透了，可他从来没有怕过它。
+
+「白佬掺和进来了！」头一晚钻进苏亚雷斯夫人家的时候，他对自己惊叹了一句。「可管他白佬不白佬，这儿这才是真货色，」他寻思着。于是多少个夜晚，他撇下「刚果」（the Congo）不去（罗丝那套从被迷得晕头转向的生客手里勾钱的把戏，他毫无兴趣），跑到苏亚雷斯夫人这地下酒吧的彩色软垫中间、柔和的灯影底下，同那些妆点得娇媚动人的脂粉客一起受用。对杰克来说，这是个新世界，而他受得从容自在。他天生就是这份做派，走到哪儿，碰上什么生人，都是如此。多少回险恶的横渡——布雷斯特（Brest）、勒阿弗尔（Havre）、伦敦——都靠它撑了过去。……慢慢来……日子慢慢过。有时候他对生活腻烦透了，可他从来没有怕过它。
 
 杰克从来没见过像苏亚雷斯夫人家这些深棕油亮、奶油黄嫩姑娘们这样精心雅致的黑人女子。她们裹着柔软鲜亮的绸缎，蹬着漂亮的浅口高跟鞋，喝酒喝得那样放浪又那样优雅，撩人心弦。杜松子酒和威士忌在这气氛里仿佛褪去了粗野的烈劲，染上了一层浪漫色彩。女人们的发式各各梳得醒目，手臂、脖颈和胸脯都敷了色，好把各自肤色那份独特的丰润衬托出来。有一个姑娘是苏亚雷斯夫人的心头肉，一群人里数她最黑，看上去就像一尊会呼吸的擦亮青铜雕像。她们那些引人注目的姿态和手势，那深亮亮的描过的眼睛，活像古埃及女子画像里那种美妙绝伦的形影。
 
 在这儿，杰克同黑人浪荡世界的大人物们及其白人朋友摩肩碰面。那是一个怪异的、不美国的世界：在游乐地下室里、私酒公寓里、扑克赌场里，有色人种同白人自由而自然地相遇相混。偶尔有两三个白种女人，因为她们是白人、在哈莱姆显得稀罕，很招人注目，可她们立在那些热带人种灼灼如火的兰花中间，就像蔫了的康乃馨。
+
 ===Original===
 One night Jake noticed three young white men, clean-shaven, flashily-dressed, who paid for champagne for everybody in the flat. They were introduced by a perfectly groomed dark-brown man, a close friend of the boss of the Baltimore. Money seemed worthless to them except as a means of getting fun out of it. Madame Suarez made special efforts to please them. Showed them all of the buffet flat, even her own bedroom. One of them, very freckled and red-haired, sat down to the piano and jazzed out popular songs. The trio radiated friendliness all around them. Danced with the colored beauties and made lively conversation with the men. They were gay and recklessly spendthrift.…
 
@@ -156,12 +162,13 @@ To the two white girls that were also taken in the raid the judge remarked that 
 The high point of the case was the indictment of the boss of the Baltimore as accessory to the speakeasy crime. The boss was not convicted, but the Baltimore was ordered to be padlocked. That decision was appealed. But the cabaret remained padlocked. A black member of Tammany had no chances against the Moral Arm of the city.
 The Belt’s cabaret sets licked their lips over the sensation for weeks. For a long time Negro proprietors would not admit white customers into their cabarets and near-white members of the black race, whose features were unfamiliar in Harlem, had a difficult time proving their identity.
 ===Chinese===
-制服警察奉召来了。苏亚雷斯夫人和她的客人们被勒令准备好，下楼去过夜间法庭（Night Court）。女人们请求准许蒙上面纱。整条街上好多扇窗户哗啦啦推起来，一颗颗脑袋探出张望，看囚犯们被塞进候在那儿的出租汽车。女人们怕极了。她们有些是名不副实的“活寡妇”，口称丈夫在什么地方做活。有些是教堂会众。说不定哪一位，在本地社会上还占着一个座次呢！
 
-他们一律罚了款。苏亚雷斯夫人除了罚款，还被发落到布莱克韦尔岛（Blackwell’s Island）去，关了六个月。
+制服警察奉召来了。苏亚雷斯夫人和她的客人们被勒令准备好，下楼去过夜间法庭（Night Court）。女人们请求准许蒙上面纱。整条街上好多扇窗户哗啦啦推起来，一颗颗脑袋探出张望，看囚犯们被塞进候在那儿的出租汽车。女人们怕极了。她们有些是名不副实的「活寡妇」，口称丈夫在什么地方做活。有些是教堂会众。说不定哪一位，在本地社会上还占着一个座次呢！
+
+他们一律罚了款。苏亚雷斯夫人除了罚款，还被发落到布莱克韦尔岛（Blackwell』s Island）去，关了六个月。
 
 对同样在这次查抄中被拿住的两个白种姑娘，法官发了话：可惜他无权下令抽她们鞭子。因为在他看来，那些同有色人种厮混、辱没了自家种族的白种女人，唯有鞭刑才算相称的惩罚。
 
-这案子的高潮，是「巴尔的摩」老板被控为地下酒吧罪的从犯。老板没有定罪，可「巴尔的摩」被下令挂锁查封。裁定提起了上诉。可那家卡巴莱依旧锁着。坦慕尼协会里一名黑人会员，对上这座城市的“道德臂膀”（Moral Arm），毫无胜算。
+这案子的高潮，是「巴尔的摩」老板被控为地下酒吧罪的从犯。老板没有定罪，可「巴尔的摩」被下令挂锁查封。裁定提起了上诉。可那家卡巴莱依旧锁着。坦慕尼协会里一名黑人会员，对上这座城市的「道德臂膀」（Moral Arm），毫无胜算。
 
 一连好几个星期，黑人区的卡巴莱圈子咂着嘴唇，把这桩耸动的新闻品了又品。好长一段日子，黑人老板不让白人顾客进自家的卡巴莱，而黑人里那些近白肤色、面孔在哈莱姆眼生的成员，得费好大的劲才能证明自己的身份。

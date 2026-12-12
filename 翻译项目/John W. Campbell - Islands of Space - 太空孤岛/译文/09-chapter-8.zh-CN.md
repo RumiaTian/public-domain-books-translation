@@ -34,7 +34,7 @@ When Morey woke, some hours later, he found Arcot still at work on his calculati
 ===Chinese===
 "嘿！"他说着，一纵身坐到阿科特旁边的椅子上，"我还以为你会在盯着防备更多的宇宙射线呢！"
 
-"一个有趣的错觉，不是吗？"阿科特平静地反问，"事实上，我一直在忙着做些计算。我认为我们再遇到这样一个区域的概率大约是万亿亿亿亿分之一。考虑到这些概率，我认为我们不需要担心。我不明白我们怎么会碰上一个——但撞上一个的概率总比撞上两个的概率要高。"
+"一个有趣的错觉，不是吗？"阿科特平静地反问，"事实上，我一直在忙着做些计算。我认为我们再遇到这样一个区域的概率大约是一亿亿亿分之一。考虑到这些概率，我认为我们不需要担心。我不明白我们怎么会碰上一个——但撞上一个的概率总比撞上两个的概率要高。"
 
 ===Original===
 Just then Fuller stuck his head in the door.
@@ -116,7 +116,7 @@ The flashlights, equipped as they were with storage coils for power, were actual
 ===Chinese===
 几分钟后，阿科特、莫里和富勒走出气闸，开始工作，使用强光手电筒检查外壳是否有任何可能的应力迹象。
 
-这些手电筒实际上配备了储能线圈，是强力的探照灯，但在真空的太空中，光线是完全不可见的。只有当它们以特定角度照射到反射内壁并直接反射到观察者眼中时，才能被看到。光金属壁是透明的，自然不可见；而光滑的反光金属（relux）会百分之百地反射入射光，不会被照亮，因为照亮是光线散射的结果。
+这些手电筒实际上配备了储能线圈，是强力的探照灯，但在真空的太空中，光线是完全不可见的。只有当它们以特定角度照射到反光金属内壁并直接反射到观察者眼中时，才能被看到。光金属壁是透明的，自然不可见；而光滑的反光金属（relux）会百分之百地反射入射光，不会被照亮，因为照亮是光线散射的结果。
 
 ===Original===
 It was necessary to look closely and pass the beams over every square inch of the surface. However, a crack would be rough, and hence would scatter light and be even more readily visible than otherwise.
@@ -132,7 +132,7 @@ To their great relief, after an hour and a half of careful inspection, none of t
 Again they hurled through space, the twin ghost ships following them closely. Hour after hour the ship went on. Now they had something else to do. They were at work calculating some problems that Arcot had suggested in connection with the velocities of motion that had been observed in the stars at the edge of the island universe they were approaching. Since these stars revolved about the mass of the entire galaxy, it was possible to calculate the mass of the entire universe by averaging the values from several stars. Their results were not exact, but they were reliable enough. They found the universe to have a mass of two hundred and fifty million suns, only a little less than the home Galaxy. It was an average-sized nebula.
 
 ===Chinese===
-他们再次在太空中疾驰，两艘幽灵般的伴船紧随其后。飞船一小时又一小时地前进着。现在他们有其他事情要做。他们正在计算阿科特提出的关于他们正在接近的岛状宇宙边缘恒星观测到的运动速度的问题。由于这些恒星围绕整个星系的质量运转，因此可以通过对几颗恒星的数值取平均值来计算整个宇宙的质量。他们的结果不太精确，但足够可靠。他们发现这个宇宙的质量相当于两亿五千万个太阳，只比母星系（home Galaxy）略小。这是一个中等大小的星云。
+他们再次在太空中疾驰，两艘幽灵般的伴船紧随其后。飞船一小时又一小时地前进着。现在他们有其他事情要做。他们正在计算阿科特提出的关于他们正在接近的岛宇宙边缘恒星观测到的运动速度的问题。由于这些恒星围绕整个星系的质量运转，因此可以通过对几颗恒星的数值取平均值来计算整个宇宙的质量。他们的结果不太精确，但足够可靠。他们发现这个宇宙的质量相当于两亿五千万个太阳，只比母星系（home Galaxy）略小。这是一个中等大小的星云。
 
 ===Original===
 Still the hours dragged as they came gradually nearer their goal﻿—gradually, despite their speed of twenty-four light years per second!
@@ -142,7 +142,7 @@ At the end of the second day after their trouble with the cosmic ray field, they
 ===Chinese===
 时间依然过得很慢，尽管他们以每秒二十四光年的速度前进，他们还是在逐渐接近目标！
 
-在遭遇宇宙射线场后的第二天结束时，他们停下来进行观测。现在他们离岛状宇宙如此之近，恒星在前方展开成一个巨大的圆盘。
+在遭遇宇宙射线场后的第二天结束时，他们停下来进行观测。现在他们离岛宇宙如此之近，恒星在前方展开成一个巨大的圆盘。
 
 ===Original===
 "About three hundred thousand light years distant, I should guess," said Morey.
@@ -262,7 +262,7 @@ As they rushed through space, the distorted stars shining vividly before them, t
 
 "有多远？"阿科特问。
 
-"大约三十光年，"莫里回答，热切地注视着那颗恒星。
+"大约三十光世纪，"莫里回答，热切地注视着那颗恒星。
 
 ===Original===
 They drove on in silence. Then, suddenly, Morey cried out: "Look! It's gone!"

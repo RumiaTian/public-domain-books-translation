@@ -20,7 +20,7 @@ Clara sighed. “Not *always*,” she reluctantly admitted. “And I can’t mak
 
 「我取了一个极端情形。」对方含泪答道。「我们优秀的女学监总说：『有疑而难决时，孩子们，就取极端情形。』我当时*确实*有疑。」
 
-「那法子回灵吗？」姨母问。
+「那法子回回灵吗？」姨母问。
 
 克拉拉叹了口气。「也*不是*回回都灵。」她勉勉强强地承认。「我也想不明白为什么。有一天她在训那些小女孩——她们喝茶时吵得要命，你知道——『闹得越响，果酱越少，反过来（vice versa）也一样。』我想她们准不懂『反过来』是什么意思：就给她们解释了。我说：『要是你们闹出无限的声响，就一点果酱也得不到：要是一点声响也不闹，就能得到无限多的果酱。』可我们优秀的女学监说这个例子不好。*为什么*不好呢？」她哀怨地加了一句。
 
@@ -118,7 +118,7 @@ But Clara was quite reckless. “I don’t care who it’s by!” she cried. “
 
 「说话当心，宝贝！」姨母插嘴道。「这可是皇家院士画的！」
 
-可克拉拉全豁出去了。「我才不管是画的！」她喊道。「我偏要给它打三个坏分！」
+可克拉拉全豁出去了。「我才不管是谁画的！」她喊道。「我偏要给它打三个坏分！」
 
 ===Original===
 Aunt and niece soon drifted away from each other in the crowd, and for the next half-hour Clara was hard at work, putting in marks and rubbing them out again, and hunting up and down for suitable pictures. This she found the hardest part of all. “I *can’t* find the one I want!” she exclaimed at last, almost crying with vexation.
@@ -148,7 +148,7 @@ Once more the sisters exchanged looks of alarm, and one of them whispered someth
 
 「会不会是一头大象，比如说？」另一位姐妹提示道。她们此刻还望得见《布朗中尉》。
 
-「我真不知道！」克拉拉冲口而出。「要知道，画的是什么*根本*不要紧，只要画得好就行！」
+「我真不知道！」克拉拉冲口而出。「要知道，画的是什么*根本*不要紧，只要选题好就行！」
 
 姐妹俩又一次惊慌地交换眼色，其中一个对另一个耳语了几句，克拉拉只听清了「疯」一个字。
 

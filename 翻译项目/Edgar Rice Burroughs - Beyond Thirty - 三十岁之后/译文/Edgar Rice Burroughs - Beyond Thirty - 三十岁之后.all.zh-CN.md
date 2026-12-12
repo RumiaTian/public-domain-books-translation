@@ -280,7 +280,7 @@ It was about six bells of the forenoon watch that Johnson returned to the bridge
 
 眼看*科尔德沃特号*在我的操驾下顶住了风暴、越来越有望安然脱险，我几乎可以起誓：他那张阴沉的脸上，恼恨与失望的阴云越积越浓。他终于离开舰桥，下舱去了。紧随其后不久便发生了那件事，我不敢说他直接难辞其咎；但我心里始终存着疑影，而阿尔瓦雷斯比我还更倾向于把账算到他头上。
 
-那是上午值更的六击钟时分（约合上午十一时），约翰逊在离开约莫三十分钟之后回到了舰桥。他显得紧张不安——这一点当时没在我心里留下什么印象，但事后我和阿尔瓦雷斯都回想起来了。
+那是上午值更的六击钟时分，约翰逊在离开约莫三十分钟之后回到了舰桥。他显得紧张不安——这一点当时没在我心里留下什么印象，但事后我和阿尔瓦雷斯都回想起来了。
 
 ===Original===
 Not three minutes after his reappearance at my side the *Coldwater* suddenly commenced to lose headway. I seized the telephone at my elbow, pressing upon the button which would call the chief engineer to the instrument in the bowels of the ship, only to find him already at the receiver attempting to reach me.
@@ -502,7 +502,7 @@ Our fishing, which proved excellent, carried us so far to the west that we no lo
 ===Chinese===
 为了解闷，我迷上了钓鱼。那天一早，我便乘一条小艇离开*科尔德沃特号*，出去垂钓。西风轻柔地吹着，海面在阳光下粼粼闪光。万里无云的晴空在西边为我们罩起一片乐土——我给自己立了一条规矩：凡是能避开的，绝不朝东多挪一寸。至少，他们别想指控我蓄意违反死线条例。
 
-随行的只有小艇的定额船员——总共三人，操纵一艘小型机动艇绰绰有余。我没有邀任何军官同去，因为我想独自清静清静；如今想来，我不曾相邀实在庆幸。唯一的遗憾是：念及后来落到我们头上的遭遇，那三位驾艇的勇敢小伙子，本是不必跟着受牵连的。
+随行的只有小艇的定额船员——总共三人，操纵一艘小型机动艇绰绰有余。我没有邀任何军官同去，因为我想独自清静清静；如今想来，我不曾相邀实在庆幸。唯一的遗憾是：念及后来落到我们头上的遭遇，当时竟不得不带那三位驾艇的勇敢小伙子同行。
 
 那次垂钓收获极丰，把我们往西带出了老远，远得再也望不见*科尔德沃特号*了。时光推移，到下午三点钟光景，我终于下令返回大船。
 
@@ -550,7 +550,7 @@ The young man at the wheel of the power boat had turned her nose about as it bec
 
 大船摆明要从我们头顶掠过，掌汽艇舵的年轻人当时便已掉转艇首，此刻他仍驾着艇，徒劳地追赶*科尔德沃特号*。
 
-“把艇转过来，斯奈德，”我下令道，“朝正东开。我们追不上*科尔德沃特号*，靠这条艇也横渡不了大西洋。唯一的希望是驶往最近的陆地——如果我没弄错，那是锡利群岛，在英格兰西南海岸外。听说过英格兰吗，斯奈德？”
+“把艇转过来，斯奈德（Snider），”我下令道，“朝正东开。我们追不上*科尔德沃特号*，靠这条艇也横渡不了大西洋。唯一的希望是驶往最近的陆地——如果我没弄错，那是锡利群岛（Scilly Islands），在英格兰西南海岸外。听说过英格兰吗，斯奈德？”
 
 “北美合众国有一块地方，古人管它叫新英格兰（New England），”他答道，“您说的是那儿吗，长官？”
 
@@ -570,7 +570,7 @@ The young man at the wheel of the power boat had turned her nose about as it bec
 
 “这一点我倒像你祖父，”我说，“因为就连海军军官该读的书目之外，我也多读了不少。你们都知道，在研习地理和历史上，我们比别的行当的人享有更宽的余地。
 
-“两百年前的波特·特克上将是我的先祖，他留下的书籍文稿中，至今仍有许多论及古欧洲历史地理的卷册存世，就收藏在我手里。每次巡航，我通常会随身带上几本，这一回还带了欧洲及其周边水域的地图。今早我们离开*科尔德沃特号*时，我正在研读它们，幸好它们都在我身边。”
+“两百年前的波特·特克上将（Admiral Porter Turck）是我的先祖，他留下的书籍文稿中，至今仍有许多论及古欧洲历史地理的卷册存世，就收藏在我手里。每次巡航，我通常会随身带上几本，这一回还带了欧洲及其周边水域的地图。今早我们离开*科尔德沃特号*时，我正在研读它们，幸好它们都在我身边。”
 
 ===Original===
 “You are going to try to make Europe, sir?” asked Taylor, the young man who had last spoken.
@@ -582,13 +582,13 @@ Taylor and Delcarte seized the spirit of my mood but Snider, I think, was a trif
 “It is treason, sir,” I replied, “but there is no law which compels us to visit punishment upon ourselves. Could we return to Pan-America, I should be the first to insist that we face it. But we know that’s not possible. Even if this craft would carry us so far, we haven’t enough water or food for more than three days.
 
 ===Chinese===
-“您是要驶往欧洲吗，长官？”发问的是泰勒，正是方才开口的那个年轻人。
+“您是要驶往欧洲吗，长官？”发问的是泰勒（Taylor），正是方才开口的那个年轻人。
 
 “那是最近的陆地，”我答道，“我一直渴望去探索东半球那些被遗忘的土地。现在机会来了。留在海上就是等死。我们谁也别想再见到家园。不如随遇而安，趁还活着，尽情享受我们其余同胞无缘染指的东西——三十度之外的冒险与神秘。”
 
-泰勒和德尔卡特被我的情绪点燃了，不过斯奈德，我想，心里还有几分狐疑。
+泰勒和德尔卡特（Delcarte）被我的情绪点燃了，不过斯奈德，我想，心里还有几分狐疑。
 
-“这是叛国啊，长官，”斯奈德答道，“可没有哪条法律逼着我们自己惩罚自己。要是能回泛美，我会头一个主张回去伏法。可咱们都知道那不可能。就算这条艇撑得了那么远，船上的淡水和食物也撑不过三天。”
+“这确是叛国，”我答道，“可没有哪条法律逼着我们自己惩罚自己。要是能回泛美，我会头一个主张回去伏法。可咱们都知道那不可能。就算这条艇撑得了那么远，船上的淡水和食物也撑不过三天。”
 
 ===Original===
 “We are doomed, Snider, to die far from home and without ever again looking upon the face of another fellow countryman than those who sit here now in this boat. Isn’t that punishment sufficient for even the most exacting judge?”
@@ -624,7 +624,7 @@ Never could I return to my native land. To the end of my days I must remain in e
 ===Chinese===
 斯奈德势单力薄，我们便继续向东。越过三十度线，又离开了我的军舰，我的职权便告失效。我若还想居首，凭的只能是自身的才具。不过，对于自己驾驭大家命运的能力——凡人力可及的那部分命运——我毫不怀疑。我天生是领头的人。只要脑力和筋骨不衰，我便永远领头。追随他人这门本领，特克家的人可不容易学会。
 
-直到第三天，我们才望见正前方出现陆地，对照海图，我断定那就是锡利群岛。可是风浪太大，我不敢贸然靠岸，于是我们从群岛北侧绕过，掠过兰兹角，驶入了英吉利海峡。
+直到第三天，我们才望见正前方出现陆地，对照海图，我断定那就是锡利群岛。可是风浪太大，我不敢贸然靠岸，于是我们从群岛北侧绕过，掠过兰兹角（Land’s End），驶入了英吉利海峡。
 
 我想，直到那一刻，当我意识到自己正航行在这片历史名水之上时，周身涌起的战栗是我从未体验过的。毕生的梦想——那些我从不敢奢望实现的梦想——终于成了现实，只是处境何等凄凉！
 
@@ -640,11 +640,11 @@ According to my observations, we were just off Ram Head, and it was my intention
 However, I knew that it would make little difference which city we entered, as the English people were famed of old for their hospitality toward visiting mariners. As we approached the mouth of the bay I looked for the fishing craft which I expected to see emerging thus early in the day for their labors. But even after we rounded Ram Head and were well within the waters of the bay I saw no vessel. Neither was there buoy nor light nor any other mark to show larger ships the channel, and I wondered much at this.
 
 ===Chinese===
-我扫视着水面。北面可以望见康沃尔岩石嶙峋的海岸。两百多年来，头一双落在这片海岸上的美国人的眼睛，就是我的。我徒劳地搜寻着古代航运的踪影——若史书可信，这里的洋面当年必定白帆点点，无数烟囱喷出的浓烟熏黑过天空——可放眼所及，海峡翻腾的水面上空空荡荡，一片荒寂。
+我扫视着水面。北面可以望见康沃尔（Cornwall）岩石嶙峋的海岸。两百多年来，头一双落在这片海岸上的美国人的眼睛，就是我的。我徒劳地搜寻着古代航运的踪影——若史书可信，这里的洋面当年必定白帆点点，无数烟囱喷出的浓烟熏黑过天空——可放眼所及，海峡翻腾的水面上空空荡荡，一片荒寂。
 
 将近午夜，风浪渐渐平息，于是天刚破晓不久，我便决意驶近海岸设法登陆——我们的淡水和食物都已匮乏得可怜。
 
-按我的观测，我们正位于拉姆角外海。我打算驶入普利茅斯湾，去普利茅斯看看。从海图上看，这座城离海岸不远，图上还标着另一座城市德文波特，似乎坐落在塔马尔河口。
+按我的观测，我们正位于拉姆角（Ram Head）外海。我打算驶入普利茅斯湾（Plymouth Bay），去普利茅斯（Plymouth）看看。从海图上看，这座城离海岸不远，图上还标着另一座城市德文波特（Devonport），似乎坐落在塔马尔河（River Tamar）口。
 
 不过我知道，无论进哪座城都无妨——英格兰人对来访的水手素以好客闻名。驶近湾口时，我四下张望，期待看见渔船趁着清晨鱼贯出海劳作。可是绕过拉姆角、深入湾内水域之后，我仍不见一船一艇。既没有浮标，没有灯标，也没有任何为大船指示航道的标志，我不由得暗暗称奇。
 
@@ -722,7 +722,7 @@ I could not repress a sigh at the thought of the havoc war had wrought in this p
 
 我们又用弯刀掘了一阵，直到我确信：这里过去某个时候曾矗立着一座城市，而在我们脚下，颓败湮灭的，正是古老的德文波特。
 
-想到战争至少在英格兰这一隅造成的浩劫，我不禁长叹一声。再往东去，靠近伦敦的地方，情形定然大不相同。两个世纪的时光，必然也像作用于我们一样，使我们的英格兰表亲蒙受文明的洗礼。那里该有巍峨的都市、耕熟的田野、安乐的人民。在那里，我们会像失散多年的兄弟一样受到欢迎。在那里，我们会见到一个急于了解他们那侧三十度线以外世界的大国——一如我当年急于了解我们这侧死线（dead line）之外的一切。
+想到战争至少在英格兰这一隅造成的浩劫，我不禁长叹一声。再往东去，靠近伦敦的地方，情形定然大不相同。两个世纪的时光，必然也像作用于我们一样，使我们的英格兰表亲蒙受文明的洗礼。那里该有巍峨的都市、耕熟的田野、安乐的人民。在那里，我们会像失散多年的兄弟一样受到欢迎。在那里，我们会见到一个急于了解他们那侧三十度线以外世界的大国——一如我当年急于了解我们这侧死线之外的一切。
 
 ===Original===
 I turned back toward the boat.
@@ -768,13 +768,13 @@ It was pacing, or rather, slinking, straight for Delcarte, who had now leveled h
 ===Chinese===
 泰勒和斯奈德都不由低低惊呼出声，又是错愕，又是惶恐。
 
-「那是什么，长官？」斯奈德问道。
+“那是什么，长官？”斯奈德问道。
 
 那家伙立起约有高个子男人齐腰的高度，身形颀长瘦削、蜿蜒柔韧，一身黄褐皮毛缀满黑条纹，喉部与腹部则是白色。论形体，它像一只猫——一只硕大无朋的猫，一只被夸张到极点的巨猫。它皱起竖毛的鼻吻，露出巨大的黄獠牙，双眼凶光毕露，那副尊容狰狞至极。
 
 它正一步步地、不如说正悄悄潜行着，径直朝德尔卡特逼近。后者已把步枪端平，对准了它。
 
-「那到底是什么，长官？」斯奈德又喃喃地问。这时，一本旧博物学书里一幅几近淡忘的图景蓦地浮上我的心头，我认出这头可怖的野兽正是古代亚细亚的虎（*Felis tigris*）——前几个世纪，它的标本还曾在西半球展出。
+“那到底是什么，长官？”斯奈德又喃喃地问。这时，一本旧博物学书里一幅几近淡忘的图景蓦地浮上我的心头，我认出这头可怖的野兽正是古代亚细亚的虎（*Felis tigris*）——前几个世纪，它的标本还曾在西半球展出。
 
 ===Original===
 Snider and Taylor were armed with rifles and revolvers, while I carried only a revolver. Seizing Snider’s rifle from his trembling hands, I called to Taylor to follow me, and together we ran forward, shouting, to attract the beast’s attention from Delcarte until we should all be quite close enough to attack with the greatest assurance of success.
@@ -808,7 +808,7 @@ One of our bullets, or one of the last that Delcarte fired, had penetrated the h
 
 高贵的德尔卡特没有后退半步。两百年的和平，并未抽干他勇武血统里的热血。他被那股兽性的狂暴压倒在身下，手里仍不停地打着枪，脸始终朝着他的敌手。哪怕就在我以为他已死去的那一瞬，我也禁不住感到一阵自豪的震颤——他是我的部下，我的同侪，一位世家出身的泛美绅士。而且他还印证了陆海军派的一个主要论点——泛美族类多少世代以来所须面对的凶险，顶多是高度文明社会里日常生活的偶发意外，那样的社会由一个组织完备、无所不能的政府倾先进科学之所能尽数护持；长此以往，唯有军事训练才能保全这个族类的个人勇气。
 
-我们奔向德尔卡特时，泰勒和我都注意到一桩怪事：压在他身上的那野兽似乎并没有撕咬他，而是悄没声息、一动不动地伏在猎物上。待我们赶到近前，枪口已抵住那畜生的脑袋，我才看明白这场厮杀为何戛然而止——*Felis tigris* 死了。
+我们奔向德尔卡特时，泰勒和我都注意到一桩怪事：压在他身上的那野兽似乎并没有撕咬他，而是悄没声息、一动不动地伏在猎物上。待我们赶到近前，枪口已抵住那畜生的脑袋，我才看明白这场厮杀为何戛然而止——那头虎（*Felis tigris*）死了。
 
 不知是我们俩的哪一发子弹，还是德尔卡特最后打出的哪一发，射穿了它的心脏；这畜生正是在前扑着把德尔卡特压倒在地的那一瞬断的气。
 
@@ -844,11 +844,11 @@ Sure enough, they all halted at the beach, pacing back and forth, uttering fiend
 ===Chinese===
 到了滩头，我们把鹿剥了皮，割下自估吃得完的分量的肉。正当我们再度登艇，打算继续上溯河道去取淡水和燃料时，不远处灌木丛里接连传来的阵阵尖叫又把我们惊住了。
 
-「又是一头 *Felis tigris*。」泰勒说。
+“又是一头虎（*Felis tigris*）。”泰勒说。
 
-「说不定是一打。」德尔卡特补了一句。话音未落，那群畜生便一头接一头蹿入眼帘——足足八头，个个成年，都是雄骏非凡的上品。
+“说不定是一打。”德尔卡特补了一句。话音未落，那群畜生便一头接一头蹿入眼帘——足足八头，个个成年，都是雄骏非凡的上品。
 
-它们一见我们，便如发狂的恶魔般直冲下来。我明白三支步枪对付不了它们，于是下令离岸驶开，只盼古人唤作「虎」的这东西不会泅水。
+它们一见我们，便如发狂的恶魔般直冲下来。我明白三支步枪对付不了它们，于是下令离岸驶开，只盼古人唤作“虎”的这东西不会泅水。
 
 果然，它们全都停在滩头，来回逡巡，发出凶戾的嘶叫，用最恶毒的目光死瞪着我们。
 
@@ -866,11 +866,11 @@ I shook my head. The thing was a puzzle to me. I knew that it was practically be
 ===Chinese===
 我们驾艇驶开不久，便听见内陆深处传来同类野兽的呼吼。它们像是在应和水边同伙的嘶叫。从声音分布之广、声势之壮来判断，我们断定邻近乡野间游荡的这类畜生必是为数极巨。
 
-「它们把居民都吃光了吧。」斯奈德喃喃道，不由打了个寒噤。
+“它们把居民都吃光了吧。”斯奈德喃喃道，不由打了个寒噤。
 
-「我想你说得对，」我表示赞同，「它们在人面前这般肆无忌惮、毫无惧色，要么说明它们压根儿不识得人，要么说明它们对人熟悉得很——人本就是它们最现成、最容易到手的天然猎物。」
+“我想你说得对，”我表示赞同，“它们在人面前这般肆无忌惮、毫无惧色，要么说明它们压根儿不识得人，要么说明它们对人熟悉得很——人本就是它们最现成、最容易到手的天然猎物。”
 
-「可它们究竟是从哪儿来的？」德尔卡特问，「难道是从亚洲一路跑到这儿来的？」
+“可它们究竟是从哪儿来的？”德尔卡特问，“难道是从亚洲一路跑到这儿来的？”
 
 我摇了摇头。这事于我是桩谜。我知道，设想虎群翻过丛山峻岭、渡过大江大河、横穿整个欧洲大陆，跑到离老巢这么远的地方来，几乎不合情理；而要说它们竟能渡过英吉利海峡，更是全然不可能。然而它们就在这里，而且数目可观。
 
@@ -884,7 +884,7 @@ The country was apparently infested by these huge Carnivora, for after three oth
 It was also equally impossible to obtain the necessary ingredients for our chemical fuel, and, as we had very little left aboard, we determined to step our folding mast and proceed under sail, hoarding our fuel supply for use in emergencies.
 
 ===Chinese===
-我们又沿塔马尔河上溯了几英里，灌满了水桶，随后上岸烹煮几块鹿排，吃上自「科尔德沃特号」弃我们而去之后落到我们头上的第一顿正经饭。可篝火才生起、肉才备好下锅，斯奈德便碰了碰我的手臂，指向两百来码外的一丛灌木——自离艇那一刻起，他的眼睛就没有停地在四野间逡巡。
+我们又沿塔马尔河上溯了几英里，灌满了水桶，随后上岸烹煮几块鹿排，吃上自*科尔德沃特号*弃我们而去之后落到我们头上的第一顿正经饭。可篝火才生起、肉才备好下锅，斯奈德便碰了碰我的手臂，指向两百来码外的一丛灌木——自离艇那一刻起，他的眼睛就没有停地在四野间逡巡。
 
 但见一头大虎的黄黑身影在枝叶掩映间半藏半露；正望着，那畜生便昂首阔步、威风凛凛地朝我们走来。紧跟着又出来一头，又一头。不必赘言，我们赶紧撤身逃回了汽艇。
 
@@ -902,11 +902,11 @@ Our first stopping place was the Isle of Wight. We entered the Solent about ten 
 Before landing, I had the men substitute soft bullets for the steel-jacketed projectiles with which their belts and magazines were filled. Thus equipped, we felt upon more even terms with the tigers, but there was no sign of the tigers, and I decided that they must be confined to the mainland.
 
 ===Chinese===
-可以说，向「虎国」（Tigerland）道别时我们毫无留恋——这是我们给古老的德文郡（Devon）重新起的名字。驾艇抢风驶出海峡之后，我们调转艇首朝东南行，绕过博尔特角（Bolt Head），再沿岸向多佛尔海峡和北海一路进发。
+可以说，向“虎国”（Tigerland）道别时我们毫无留恋——这是我们给古老的德文郡重新起的名字。驾艇抢风驶入海峡之后，我们调转艇首朝东南行，绕过博尔特角（Bolt Head），再沿岸向多佛尔海峡和北海一路进发。
 
-我打定主意要尽快抵达伦敦，好添置几件新衣裳，会会有教养的人，并从英格兰人的口中，探知自东方与西方「离异」以来这两个百年间的种种秘辛。
+我打定主意要尽快抵达伦敦，好添置几件新衣裳，会会有教养的人，并从英格兰人的口中，探知自东方与西方“离异”以来这两个百年间的种种秘辛。
 
-我们的头一站是怀特岛。一天上午十点钟光景，我们驶入索伦特海峡（Solent）。必须承认，临近岸边时，我的心直往下沉。地图上明明标着一座灯塔，却怎么也望不见。两岸皆无半点人居的迹象。我们沿着岛北岸搜寻人影，一无所获，最后在岛东端登了陆。新港（Newport）本该坐落在此处，如今却只有荒草、巨木和纠结丛生的野林恣意疯长，极目所望，不见一件人造之物。
+我们的头一站是怀特岛（Isle of Wight）。一天上午十点钟光景，我们驶入索伦特海峡（Solent）。必须承认，临近岸边时，我的心直往下沉。地图上明明标着一座灯塔，却怎么也望不见。两岸皆无半点人居的迹象。我们沿着岛北岸搜寻人影，一无所获，最后在岛东端登了陆。新港（Newport）本该坐落在此处，如今却只有荒草、巨木和纠结丛生的野林恣意疯长，极目所望，不见一件人造之物。
 
 登岸之前，我让部下把子弹带和弹匣里的钢壳弹都换成了软头弹。有这样一身装备，再面对虎时，我们心里才觉得略近平等。可岛上不见虎的半点踪影，我便断定它们必定只盘踞在大陆上。
 
@@ -960,7 +960,7 @@ I told him that we were from Pan-America, but he only shook his head and asked w
 
 见了我的手势、听了我的话，他们止住吼叫，在离我们几步远的地方站定。随后，一个走在众人前头、我看是该伙首领的人物，用低沉的嗓音答了话。那语言我们尚能听懂，却显然脱胎于英语，又被扭曲得厉害，我们费了好大的劲才解读出来。
 
-「你们是谁，」他问，「从哪个国家来？」
+“你们是谁，”他问，“从哪个国家来？”
 
 我告诉他，我们从泛美来，他只是摇头，问那是什么地方。他从没听说过这个名字，也没听说过大西洋——我告诉他，正是这片大洋隔开了他的国家和我的国家。
 
@@ -976,15 +976,15 @@ I told him that we were from Pan-America, but he only shook his head and asked w
 It was not until long after that the derivation of Grubitten occurred to me. Unquestionably it is a corruption of Great Britain, a name formerly given to the large island comprising England, Scotland and Wales. Subsequently we heard it pronounced Grabritin and Grubritten.
 
 ===Chinese===
-「已经两百年了，」我对他说，「两百年没有泛美人来过英格兰了。」
+“已经两百年了，”我对他说，“两百年没有泛美人来过英格兰了。”
 
-「英格兰？」他问，「英格兰是什么？」
+“英格兰？”他问，“英格兰是什么？”
 
-「怎么，这儿不就是英格兰的一部分么！」我失声喊道。
+“怎么，这儿不就是英格兰的一部分么！”我失声喊道。
 
-「这儿是格拉布列坦（Grubitten），」他一口咬定，「英格兰的事我一概不知，可我打一生下来就住在这儿。」
+“这儿是格拉布列坦（Grubitten），”他一口咬定，“英格兰的事我一概不知，可我打一生下来就住在这儿。”
 
-直到很久以后，我才想起「格拉布列坦」一词的来历。毫无疑问，它是「大不列颠」（Great Britain）的讹变——那原是对这座大岛的旧称，岛上包括英格兰、苏格兰和威尔士。后来我们还听人把这名字念成「格拉布列坦」（Grabritin）、「格拉布利坦」（Grubritten）等好几种读法。
+直到很久以后，我才想起“格拉布列坦”一词的来历。毫无疑问，它是“大不列颠”（Great Britain）的讹变——那原是对这座大岛的旧称，岛上包括英格兰、苏格兰和威尔士。后来我们还听人把这名字念成“格拉布列坦”（Grabritin）或“格拉布列坦”（Grubritten）等略有差异的读法。
 
 ===Original===
 I then asked the fellow if he could direct us to Ryde or Newport; but again he shook his head, and said that he never had heard of such countries. And when I asked him if there were any cities in this country he did not know what I meant, never having heard the word cities.
@@ -996,13 +996,13 @@ I explained my meaning as best I could by stating that by city I referred to a p
 The use of the word camp to describe a collection of habitations naturally suggested war to me, and my next question was as to whether the war was over, and who had been victorious.
 
 ===Chinese===
-接着我问这家伙，能不能指点我们去赖德（Ryde）或新港；他又摇头，说从没听说过这两个「国家」。我问他这个国家里有没有城市，他却不知我所指——「城市」这个词，他闻所未闻。
+接着我问这家伙，能不能指点我们去赖德（Ryde）或新港；他又摇头，说从没听说过这两个“国家”。我问他这个国家里有没有城市，他却不知我所指——“城市”这个词，他闻所未闻。
 
 我尽力把意思说明白：所谓城市，就是许多人同住在房屋里的一片地方。
 
-「哦，」他叫道，「你说的是『营地』呀！有，这儿有两座大营地——东营（East Camp）和西营（West Camp）。我们就是东营来的。」
+“哦，”他叫道，“你说的是‘营地’呀！有，这儿有两座大营地——东营（East Camp）和西营（West Camp）。我们就是东营来的。”
 
-拿「营地」一词来称呼一片聚居之所，自然令我想到了战争。我的下一个问题便是：仗打完了没有，谁打赢了。
+拿“营地”一词来称呼一片聚居之所，自然令我想到了战争。我的下一个问题便是：仗打完了没有，谁打赢了。
 
 ===Original===
 “No,” he replied to this question. “The war is not yet over. But it soon will be, and it will end, as it always does, with the Westenders running away. We, the Eastenders, are always victorious.”
@@ -1016,13 +1016,13 @@ He shook his head impatiently.
 It seemed incredible, and yet it was true. These people living at the very seat of the Great War knew nothing of it, though but two centuries had passed since, to our knowledge, it had been running in the height of its titanic frightfulness all about them, and to us upon the far side of the Atlantic still was a subject of keen interest.
 
 ===Chinese===
-「没有，」他答道，「仗还没打完。不过快了，而且结局向来一样——西营人抱头鼠窜。我们东营人百战百胜。」
+“没有，”他答道，“仗还没打完。不过快了，而且结局向来一样——西营人抱头鼠窜。我们东营人百战百胜。”
 
-「不，」我说。听得出，他讲的不过是他那小岛上的部落械斗。「我指的是那场大战（the Great War），同德国打的仗。它结束了没有——又是谁打赢了？」
+“不，”我说。听得出，他讲的不过是他那小岛上的部落械斗。“我指的是那场大战，同德国打的仗。它结束了没有——又是谁打赢了？”
 
 他不耐烦地摇了摇头。
 
-「你说的这些稀奇古怪的国家，」他说，「我一个都没有听说过。」
+“你说的这些稀奇古怪的国家，”他说，“我一个都没有听说过。”
 
 这简直令人难以置信，然而却是事实。这些人就住在当年大战的腹心之地，对那场战争却一无所知。据我们所知，不过两个世纪之前，那场惊天动地、惨绝人寰的浩劫还在他们四周打得正酣；而对我们这些住在大洋彼岸的人而言，它至今仍是让人津津乐道的话题。
 
@@ -1038,11 +1038,11 @@ Here was a lifelong inhabitant of the Isle of Wight who never had heard of eithe
 ===Chinese===
 眼前这位怀特岛上的终身居民，竟从没听说过德国或者英格兰！我猛地转向他，抛出了一个新问题。
 
-「大陆上住着些什么人？」我问，一面朝汉普郡（Hants）海岸的方向指了指。
+“大陆上住着些什么人？”我问，一面朝汉普郡（Hants）海岸的方向指了指。
 
-「那边没有人住。」他答道。
+“那边没有人住。”他答道。
 
-「据说很久以前，我的人就住在海对面的那片陆地上；可野兽把人吞噬得太多，到末了他们被赶到了这边，抱着圆木和浮木凫水渡过来的。打那以后，再没有人敢回去，因为那片可怕的地界里住着吓人的怪物。」
+“据说很久以前，我的人就住在海对面的那片陆地上；可野兽把人吞噬得太多，到末了他们被赶到了这边，抱着圆木和浮木凫水渡过来的。打那以后，再没有人敢回去，因为那片可怕的地界里住着吓人的怪物。”
 
 ===Original===
 “Do no other peoples ever come to your country in ships?” I asked.
@@ -1054,13 +1054,13 @@ Assured that we were inclined to friendliness, our new acquaintances led us to t
 Their weapons were most primitive, consisting of rude spears tipped with pieces of metal pounded roughly into shape. They had no literature, no religion, and recognized no law other than the law of might. They produced fire by striking a bit of flint and steel together, but for the most part they ate their food raw. Marriage is unknown among them, and while they have the word, mother, they did not know what I meant by “father.” The males fight for the favor of the females. They practice infanticide, and kill the aged and physically unfit.
 
 ===Chinese===
-「就没有别的族人坐船来过你们的地方吗？」我问。
+“就没有别的族人坐船来过你们的地方吗？”我问。
 
-「船」这个字他从未听过，也不知是何意思。但他向我保证，在我们来之前，他一直以为世上除了格拉布列坦人再无别的族人——所谓格拉布列坦人，便是古怀特岛上的东营人和西营人。
+“船”这个字他从未听过，也不知是何意思。但他向我保证，在我们来之前，他一直以为世上除了格拉布列坦人再无别的族人——所谓格拉布列坦人，便是古怀特岛上的东营人和西营人。
 
 确信我们心怀善意之后，这些新交便领我们去他们的村子——用他们的话说，营地。我们在那里见到大约一千口人，栖身在粗陋的棚舍里，靠狩猎的出产和近岸捞得的海货过活，因为他们没有船，对船也一无所知。
 
-他们的武器极为原始，不过是些粗陋的长矛，矛尖上装着大致敲打出形的金属片。他们没有文字，没有宗教，除了强权之法，不认任何法度。他们用燧石与铁片相击取火，但吃的东西大都生吞。婚姻于他们闻所未闻；「母亲」这个词他们有，却不知我说的「父亲」是什么意思。男人为争夺女人的欢心而厮斗。他们盛行杀婴，老人和身体不济的也要处死。
+他们的武器极为原始，不过是些粗陋的长矛，矛尖上装着大致敲打出形的金属片。他们没有文字，没有宗教，除了强权之法，不认任何法度。他们用燧石与铁片相击取火，但吃的东西大都生吞。婚姻于他们闻所未闻；“母亲”这个词他们有，却不知我说的“父亲”是什么意思。男人为争夺女人的欢心而厮斗。他们盛行杀婴，老人和身体不济的也要处死。
 
 ===Original===
 The family consists of the mother and the children, the men dwelling sometimes in one hut and sometimes in another. Owing to their bloody duels, they are always numerically inferior to the women, so there is shelter for them all.
@@ -1148,7 +1148,7 @@ But presently I guessed the identity of the mighty creature as *Elephas africanu
 
 我再度朝羚羊潜近，这回满有把握能结结实实撂倒一头大公羊，不料眼前忽然出现的景象，却叫我惊得把猎物忘了个一干二净。
 
-那是一头灰黑色的庞然大物，巍峨的双肩拔地而起，离地足有十二三英尺。平生从未见过这等野兽，起初我竟认它不出——活的真身，同我们博物馆里留存的那几件填充装架、失真走样的标本，形貌实在差得太远。
+那是一头灰黑色的庞然大物，巍峨的双肩拔地而起，离地足有十二至十四英尺。平生从未见过这等野兽，起初我竟认它不出——活的真身，同我们博物馆里留存的那几件填充装架、失真走样的标本，形貌实在差得太远。
 
 但不多时我便猜出了这庞然大物的身份——非洲象（*Elephas africanus*），古人寻常便是这么称呼它的。
 
@@ -1206,7 +1206,7 @@ As I threw my rifle to my shoulder, I thanked God, the ancient God of my ancesto
 Unless you had seen it you could not believe credible the speed of a charging lion. Apparently the animal is not built for speed, nor can he maintain it for long. But for a matter of forty or fifty yards there is, I believe, no animal on earth that can overtake him.
 
 ===Chinese===
-它抛下身下已毙的猎物，去追享那道可口的美馔——人。看现代英格兰的大型食肉兽猎起人来何等赶尽杀绝、毫不留情，我不能不相信：无论它们往日的口味如何，如今它们已养成了一种令人毛骨悚然的嗜好人肉。
+它抛下身下已毙的猎物，去追享那道可口的美馔——人。看现代英格兰的大型食肉兽猎起人来何等赶尽杀绝、毫不留情，我不能不相信：无论它们往日的口味如何，如今它们已养成了一种嗜食人肉的可怖胃口。
 
 我把步枪抵上肩头，一面感谢上帝——我祖先传下来的那位古老的上帝——幸亏我早把枪里的钢壳弹换成了软头弹。虽说这是我头一回对付狮（*Felis leo*），可一直面那记冲刺我便明白：除非第一颗子弹碰巧打进要害，否则纵然是我这件精良无比的火器，也会像一支玩具豌豆枪一样无济于事。
 
@@ -1906,17 +1906,17 @@ Here the party knelt, while Buckingham recited a weird, prayer-like chant. It wa
 ===Chinese===
 众人于此跪下，白金汉诵起一段古怪的、祷文似的颂歌。歌颇长，我只记得其中一段；如果我没记错，词句大致如下：
 
-> 格拉布列坦的主上，我们
+> 格拉布列坦之主在上，
 
- 跪倒在您的膝前，
+ 我等屈膝跪于您身旁，
 
- 献上这份祭礼。
+ 谨以此祭礼敬奉呈上。
 
- 您是最伟大的君王！
+ 您是最伟岸的君王！
 
- 我们向您谦卑躬身！
+ 我等向您谦卑俯身瞻仰！
 
- 求您赐营地以安宁。
+ 祈赐我营永享安康。
 
  愿上帝保佑您，吾王！
 
@@ -2392,7 +2392,7 @@ Victory had commenced the descent, but I called to her to stop just above the wi
 ===Chinese===
 我荡身出窗，开始下降，眼看离地只剩几英尺，正处在一扇窄窗的对面，冷不防一声凶狠的咆哮几乎贴着我的耳朵炸响；随即，一只利爪巨掌从窗洞里探出来抓我，我看见窗龛里一头狮子正龇牙咆哮。
 
-我松开常春藤，落完剩下的距离，一落到底到地面；全亏那狮子的爪子抓在了粗藤的藤干上，我才免于被抓得皮开肉绽。
+我松开常春藤，纵身落完剩下的距离，稳稳落到地面；全亏那狮子的爪子抓在了粗藤的藤干上，我才免于被抓得皮开肉绽。
 
 那畜生此刻闹得天翻地覆，从地面朝着宽阔的窗台一次次腾扑，用利爪疯狂撕扒着砖石，妄想够着我。可窗口太窄，砖石又太结实。
 
@@ -2595,7 +2595,7 @@ With the prisoner as a guide they had set off upriver in search of me, but had b
 我们没有等多久。当我看见一颗人头和一副肩膀从小丘脊背后探出时，我一跃而起，发自肺腑地欢呼出声——来者正是德尔卡特。
 听见我的声音，德尔卡特把枪半举起来，防备敌人来袭；可转瞬之间他认出了我，快步迎上前来。他身后是斯奈德。两人见我竟在河的北岸，都已惊愕不已；见到我身边的女伴，就更是惊上加惊。
 随后我把他们引见给薇克托莉，告诉他们她是英格兰的女王。起初他们只当我说笑。待我历数自己的遭遇、他们明白我并非戏言，便都信了。
-他们告诉我，见我打猎未归，他们便驾艇沿岸进内寻我；途中撞见了象乡（elephant country）的人，同那伙人打了一场短促而一边倒的仗。随后他们带着一名俘虏回到汽艇上，从俘虏口中得知，我多半是被狮乡（lion country）的人掳去了。
+他们告诉我，见我打猎未归，他们便驾艇沿岸进内寻我；途中撞见了象乡的人，同那伙人打了一场短促而一边倒的仗。随后他们带着一名俘虏回到汽艇上，从俘虏口中得知，我多半是被狮乡（lion country）的人掳去了。
 他们押着那俘虏领路，溯河上驶来寻我，却因发动机出毛病耽搁良久，入夜之后才在薇克托莉与我过夜之地的上游半英里处扎了营。他们准是在黑暗中从我们近旁驶过的；至于我为何竟没听见螺旋桨的响动，我就不得而知了，除非它驶过我的当口，对岸的狮子正闹出格外刺耳的一片喧腾。
 
 ===Original===
@@ -2608,7 +2608,7 @@ He assured us that his name was Thirty-six, and, as he could not count above ten
 我们带上那头羚羊，一同回到汽艇上。泰勒见我死里逃生，那股欢喜劲儿同德尔卡特一般无二。说句实话，斯奈德对我获救，可没表露出多少热忱。
 泰勒找齐了配制化学燃料的原料；蒸馏这档子事，连同发动机的毛病，便是他们迟迟才动身寻我的缘由。
 德尔卡特和斯奈德擒来的那名俘虏，是象乡一个强壮的年轻汉子。任凭众人再三向他担保绝无加害之意，他仍旧没法相信我们不会杀他。
-他一口咬定自己名叫三十六。这人连十往上都不会数，我敢断定，他对这个词的正确含义毫无概念；这名字也许是从某位先祖的军人编号传下来的——大战年间，那位先祖曾在英格兰的行伍里当过兵——又或者，它原本是某位先人奋战过的一支赫赫有名的团队的番号。
+他一口咬定自己名叫三十六（Thirty-six）。这人连十往上都不会数，我敢断定，他对这个词的正确含义毫无概念；这名字也许是从某位先祖的军人编号传下来的——大战年间，那位先祖曾在英格兰的行伍里当过兵——又或者，它原本是某位先人奋战过的一支赫赫有名的团队的番号。
 
 ===Original===
 Now that we were reunited, we held a council to determine what course we should pursue in the immediate future. Snider was still for setting out to sea and returning to Pan-America, but the better judgment of Delcarte and Taylor ridiculed the suggestion﻿—we should not have lived a fortnight.
@@ -2978,7 +2978,7 @@ A couple of soldiers snapped the first ring around the neck of a powerful white 
 
 第二天早晨，他们开拔了。当他们被带到校场上集合时，我们这些俘虏也被从监房里押出来，在他们面前列成一排。有人抬来几条长链，链环上每隔几尺便垂着一只铁环。起初我猜不出这些链子的用途，但很快就见分晓了。
 
-两名士兵把第一只铁环咔嗒一声扣在一个健壮的白人奴隶颈上，其余的人被一个个赶到位子上，把我们脖子挨着脖子锁在一起的活计开始了。
+两名士兵把第一只铁环咔嗒一声扣在一个健壮的白奴颈上，其余的人被一个个赶到位子上，把我们脖子挨着脖子锁在一起的活计开始了。
 
 ===Original===
 The colonel stood watching the procedure. Presently his eyes fell upon me, and he spoke to a young officer at his side. The latter stepped toward me and motioned me to follow him. I did so, and was led back to the colonel.
@@ -2990,7 +2990,7 @@ About three hundred prisoners who had been housed in six prisons at the post mar
 ===Chinese===
 上校站在一旁看着这套程序。不多时，他的目光落在我身上，对身旁一名年轻军官说了句话。那军官朝我走来，示意我跟他走。我跟上去，被带回上校面前。
 
-这时我已能听懂他们那种古怪语言的几个词。上校问我，是否宁愿留在哨所做他的贴身仆人，我尽可能斩钉截铁地表示愿意，因为普通士兵虐待白人奴隶的凶残我见得够多了——我可不想脖子上拴着锁链，踏上一程不知多远的行军，被二十来个士兵挥着长鞭驱赶着加快脚步。
+这时我已能听懂他们那种古怪语言的几个词。上校问我，是否宁愿留在哨所做他的贴身仆人，我尽可能斩钉截铁地表示愿意，因为普通士兵虐待白奴的凶残我见得够多了——我可不想脖子上拴着锁链，踏上一程不知多远的行军，被二十来个士兵挥着长鞭驱赶着加快脚步。
 
 那天早晨，关押在哨所六座监房里的三百名上下的俘虏走出了大门，奔向怎样的命运与前途，我无从猜测。这些可怜虫自己也一样，除了知道要去别处继续为奴——自被黑人征服者俘获以来，他们过的便是这种日子——除此之外，对未来便只有最模糊的概念：那是一种将一直延续、直到死亡才得解脱的奴役。
 
@@ -3052,7 +3052,7 @@ He has a standing army of ten million men, and his people possess slaves﻿—wh
 
 梅内利克十四世是整个非洲大陆无可争议的主宰，统治着古欧洲全境——不列颠群岛、斯堪的纳维亚和俄罗斯东部除外——还在昔日的阿拉伯和亚洲的土耳其故地拥有大片领地和兴旺的殖民地。
 
-他拥有一千万人的常备军，他的人民蓄有奴隶——白人奴隶——多达一千万到一千五百万。
+他拥有一千万人的常备军，他的人民蓄有奴隶——白奴——多达一千万到一千五百万。
 
 ===Original===
 Colonel Belik was much surprised, however, upon his part, to learn of the great nation which lay across the ocean, and when he found that I was a naval officer, he was inclined to accord me even greater consideration than formerly. It was difficult for him to believe my assertion that there were but few blacks in my country, and that these occupied a lower social plane than the whites.
@@ -3124,7 +3124,7 @@ The day after we arrived, the town was gaily decorated with flags, streamers, go
 Colonel Belik had accorded me the greatest liberty, permitting me to go where I pleased, after my few duties had been performed. As a result of his kindness, I spent much time wandering about New Gondar, talking with the inhabitants, and exploring the city of black men.
 
 ===Chinese===
-这座城镇的名字，从阿比西尼亚语译过来，叫做新贡达尔（New Gondar）。我确信，它就矗立在古柏林（Berlin）——旧德意志帝国昔日的都城——的废墟之上，但除了新城用上那些旧建筑材料，故城已不留一丝痕迹。
+这座城镇的名字，从阿比西尼亚语译过来，叫做新贡达尔（New Gondar）。我确信，它就矗立在古柏林——旧德意志帝国昔日的都城——的废墟之上，但除了新城用上那些旧建筑材料，故城已不留一丝痕迹。
 
 我们抵达的第二天，全城便张挂起旗帜、彩带、华丽的毯子和旌旗，装点得一片喜庆，因为谣传得到证实——皇帝驾临。
 
@@ -3266,7 +3266,7 @@ My blood boiled. To stand there, inactive, while a negro struck down that brave 
 ===Chinese===
 “跪下！跪下！”司仪官厉声呵斥，朝她跨出一步，半拔出佩剑。
 
-我的血沸腾了。难道要站在那里袖手旁观，任凭一个黑人扑倒我自己族中这位勇敢的姑娘！我本能地跨前一步，想挡住那人的去路。但就在同一瞬，梅内利克抬手做了个手势，止住了那军官。皇帝似乎来了兴致，对姑娘的态度并无半点愠怒。
+我的血沸腾了。难道要站在那里袖手旁观，任凭一个黑人击倒我自己族中这位勇敢的姑娘！我本能地跨前一步，想挡住那人的去路。但就在同一瞬，梅内利克抬手做了个手势，止住了那军官。皇帝似乎来了兴致，对姑娘的态度并无半点愠怒。
 
 “且让我们问问，”他用圆滑悦耳的嗓音说，“这位年轻女子为何不肯向她的君主致敬。”说着，他亲自径直向她发问。
 

@@ -198,4 +198,5 @@ He had acted as a medium between the minds of the Thessians, and Arcot. Taking t
 “Which,” said Arcot, after this had been done, and they were on their way to Talso, “shows the danger of a mad *Thought*!”
 
 ===Chinese===
-办妥此事，他们踏上前往塔尔索的旅途之后，阿科特说道：“这件事恰恰证明——疯狂的思想，是何等危险！”
+
+办妥此事，他们踏上前往塔尔索的旅途之后，阿科特说道：“这件事恰恰证明——疯狂的“思想”号，是何等危险！”

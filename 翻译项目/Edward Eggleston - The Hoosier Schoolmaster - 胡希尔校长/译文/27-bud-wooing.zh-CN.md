@@ -4,7 +4,7 @@
 The Sunday that Ralph spent in Lewisburg, the Sunday that Shocky spent in an earthly paradise, the Sunday that Mrs. Thomson spent with Shocky instead of old Mowley, the Sunday that Miss Nancy thought was “just like heaven,” was also an eventful Sunday with Bud Means. He had long adored Miss Martha in his secret heart, but, like many other giants, while brave enough to face and fight dragons, he was a coward in the presence of the woman that he loved. Let us honor him for it. The man who loves a woman truly, reverences her profoundly and feels abashed in her presence. The man who is never abashed in the presence of womanhood, the man who tells his love without a tremor, is a shallow egotist. Bud’s nature was not fine. But it was deep, true, and manly. To him Martha Hawkins was the chief of women. What was he that he should aspire to possess her? And yet on that Sunday, with his crippled arm carefully bound up, with his cleanest shirt, and with his heavy boots freshly oiled with the fat of the raccoon, he started hopefully through fields white with snow to the house of Squire Hawkins. When he started his spirits were high, but they descended exactly in proportion to his proximity to the object of his love. He thought himself not dressed well enough He wished his shoulders were not so square, and his arms not so stout. He wished that he had book-larnin’ enough to court in nice, big words. And so, by recounting his own deficiencies, he succeeded in making himself feel weak, and awkward, and generally good-for-nothing, by the time he walked up between the rows of dead hollyhocks to the Squire’s front door, to tap at which took all his remaining strength.
 
 ===Chinese===
-拉尔夫在刘易斯堡度过的那个星期天，肖基在人间的乐园里度过的那个星期天，汤姆森太太没有去陪老莫利、倒陪了肖基的那个星期天，南希小姐觉得「简直像天堂」的那个星期天，对巴德·明斯来说，也是个多事的星期天。他心里暗暗倾慕玛莎小姐已经很久了，可是同许多别的大个子一样，当面斗恶龙他有的是胆量，到了心爱的女人跟前，却成了个懦夫。为这一点，我们倒该敬他。真爱一个女人的男人，必深深敬重她，在她面前自惭形秽。在女人面前从不害臊的男人、表白爱情时毫不动心的男人，是个浅薄的自我主义者。巴德的天性算不得精致，却深厚、真挚、有男子气。在他眼里，玛莎·霍金斯是女子中的头一份。他算老几，配痴心妄想得到她？然而就在那个星期天，他吊着那条仔细包扎好的伤胳膊，穿着身上最干净的一件衬衫，笨重的靴子新抹了浣熊油，满怀希望地踏着一片雪白的田野，朝霍金斯治安官家出发了。动身时他兴致很高，可那兴致偏偏按着他离爱情对象的远近，成比例地往下降。他嫌自己穿得不够体面。他恨不得肩膀别这么方，胳膊别这么粗。他恨自己没有足够的书本学问，好拿漂亮的大字眼儿谈恋爱。就这样，他把自个儿的短处一件一件数下来，成功地数到走上夹在两排枯蜀葵之间的过道、来到治安官家大门跟前时，已经觉得自己虚弱、笨拙、百无一用——敲一敲那扇门，用尽了他剩下的全部力气。
+拉尔夫在刘易斯堡度过的那个星期天，肖基在人间的乐园里度过的那个星期天，汤姆森太太没有去陪老莫利、倒陪了肖基的那个星期天，南希小姐觉得「简直像天堂」的那个星期天，对巴德·米恩斯来说，也是个多事的星期天。他心里暗暗倾慕玛莎小姐已经很久了，可是同许多别的大个子一样，当面斗恶龙他有的是胆量，到了心爱的女人跟前，却成了个懦夫。为这一点，我们倒该敬他。真爱一个女人的男人，必深深敬重她，在她面前自惭形秽。在女人面前从不害臊的男人、表白爱情时毫不动心的男人，是个浅薄的自我主义者。巴德的天性算不得精致，却深厚、真挚、有男子气。在他眼里，玛莎·霍金斯是女子中的头一份。他算老几，配痴心妄想得到她？然而就在那个星期天，他吊着那条仔细包扎好的伤胳膊，穿着身上最干净的一件衬衫，笨重的靴子新抹了浣熊油，满怀希望地踏着一片雪白的田野，朝霍金斯治安官家出发了。动身时他兴致很高，可那兴致偏偏按着他离爱情对象的远近，成比例地往下降。他嫌自己穿得不够体面。他恨不得肩膀别这么方，胳膊别这么粗。他恨自己没有足够的书本学问，好拿漂亮的大字眼儿谈恋爱。就这样，他把自个儿的短处一件一件数下来，成功地数到走上夹在两排枯蜀葵之间的过道、来到治安官家大门跟前时，已经觉得自己虚弱、笨拙、百无一用——敲一敲那扇门，用尽了他剩下的全部力气。
 
 ===Original===
 Miss Martha received her perspiring lover most graciously, but this only convinced Bud more than ever that she was a superior being. If she had slighted him a bit, so as to awaken his combativeness, his bashfulness might have disappeared.
@@ -80,7 +80,7 @@ Hard as it is for a bashful man to talk, it is still more difficult for him to c
 
 「你瞧，霍金斯小姐，」他开了口，苦楚里忘了靴子也忘了拳头，「俺寻思俺今儿个该过来一趟，还有」——可说到这儿，他的心彻底泄了气——「还有——见——你。」
 
-「见到你我很高兴，明斯先生。」
+「见到你我很高兴，米恩斯先生。」
 
 「俺还想告诉你」——玛莎拿准这回要来了，因为巴德一片死心眼儿的认真——「俺就是想告诉你，要是俺知道咋把话说囫囵了就好」——到这儿巴德又怯了场，不敢照原来的意思把这句话收尾——「俺寻思你兴许乐意知道——或者说，俺想告诉你——那个——那个俺——那个俺们——俺们大伙儿——觉着——那个——俺——俺们礼拜二晚上要办一场拼字学校。」
 

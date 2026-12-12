@@ -7,7 +7,7 @@ The house was flanked by two modern mansions, stone-fronted, with metal and glas
 ===Chinese===
 柯曾街（Curzon Street）233 号是座小房子。即便是热心过头的地产经纪，倘若还顾念自己灵魂的得救，也断不敢怀着一丝热情去描摹它的尺寸。他尽可以大肆渲染它小巧玲珑的妙处，虔敬地提一提它的历史掌故，如实夸一夸它的中央供暖和电气设备，但作为一个诚实人，他终究会给人留下这样的印象：233 号是偏小的。
 
-房子两侧各傍着一座现代公寓大楼，石头门面，金属框玻璃大门入夜透出一团晕光。两座楼都比这位邻居谦逊的屋顶高出去许多层——233号看上去活像人群里一个被挤得动弹不得的小个子，它那温和的门脸上，透着一种逆来顺受、低眉下心的错觉。
+房子两侧各傍着一座现代公寓大楼，石头门面，金属框玻璃大门入夜透出一团晕光。两座楼都比这位邻居谦逊的屋顶高出去许多层——233 号看上去活像人群里一个被挤得动弹不得的小个子，它那温和的门脸上，透着一种逆来顺受、低眉下心的错觉。
 
 ===Original===
 To that section of Curzon Street wherein it had its place, the house was an offence and was, in every but a legal sense, a nuisance. A learned Chancery judge to whom application had been made on behalf of neighbouring property owners, ground landlords and the like, had refused to grant the injunction for which they had pleaded, “prohibiting the said George Manfred from carrying on a business, to wit the Triangle Detective Agency, situate at the aforesaid number two hundred and thirty-three Curzon Street in the City of Westminster in the County of Middlesex.”
@@ -123,7 +123,7 @@ The caller shot a suspicious glance at his interrogator.
 
 「不是——我是曼弗雷德先生的管家。我该向他通报贵姓大名？」
 
-「巴伯顿——塞缪尔·巴伯顿（Samuel Barberton）先生。告诉他，我有几件事要查明。查一位年轻小姐的下落，她叫米拉贝尔·莱斯特（Mirabelle Leicester）小姐。另外我也跟你家老爷说桩事。这个葡萄牙佬有天夜里灌多了黄汤，走漏了风声，说起他们在英国置的那座堡垒。看着像宅子，其实是堡垒：他去过那儿。……
+「巴伯顿——塞缪尔·巴伯顿（Samuel Barberton）先生。告诉他，我有几件事要查明。查一位年轻小姐的下落，她叫米拉贝尔·莱斯特（Mirabelle Leicester）小姐。另外我也跟你家老爷说桩事。这个葡萄牙佬有天夜里灌多了黄汤，走漏了风声，说起他们在英国置的那座堡垒。看着像宅子，其实是堡垒：他去过那儿。……」
 
 ===Original===
 No, he was not drunk; stooping to pick up an imaginary match-stalk, the butler’s head had come near the visitor; there was a strong aroma of tobacco but not of drink.

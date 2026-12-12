@@ -304,7 +304,7 @@ On the stone walls surrounding the campus of Oahu College, the strange flower th
 He persuaded her to go to the city for a maidenly ice-cream soda, and it was ten o’clock when they returned to the beach. They left the trolley at a stop some distance down the avenue from the Reef and Palm, and strolled slowly toward the hotel. The sidewalk was lined at their right by dense foliage, almost impenetrable. The night was calm; the street lamps shone brightly; the paved street gleamed white in the moonlight. John Quincy was talking of Boston.
 
 ===Chinese===
-欧胡学院（Oahu College）校园四周的石墙上，那种只在夏夜开放的奇花堆叠出一片雪白的盛景。出发时约翰·昆西对这趟出游还有三分冷淡，此刻方知自己错了。因为眼前是美，令人屏息的、稀世的美。墙前徐行着一队队观光的人；他们也加入了这支行列。姑娘是位可人的旅伴，她兴致复苏，谈笑风生。诚然，谈的不是萧伯纳和美术馆，却是约翰·昆西爱听的、鲜活明亮的人间话语。
+瓦胡学院（Oahu College）校园四周的石墙上，那种只在夏夜开放的奇花堆叠出一片雪白的盛景。出发时约翰·昆西对这趟出游还有三分冷淡，此刻方知自己错了。因为眼前是美，令人屏息的、稀世的美。墙前徐行着一队队观光的人；他们也加入了这支行列。姑娘是位可人的旅伴，她兴致复苏，谈笑风生。诚然，谈的不是萧伯纳和美术馆，却是约翰·昆西爱听的、鲜活明亮的人间话语。
 
 他说动她进城喝了一客规规矩矩的冰淇淋苏打，两人回到海滩时已是十点钟。他们在离『礁石棕榈』还隔着一大截路的大道边一个车站下了电车，朝旅馆缓缓踱去。人行道右侧是一列浓密的草木，几乎密不透人。夜静无风；街灯灼灼；铺过的路面在月光下泛着白光。约翰·昆西正谈着波士顿。
 

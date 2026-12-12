@@ -32,7 +32,7 @@ Just then, the shining bulk of the *Ancient Mariner* drifted into view. They dre
 ===Chinese===
 更多勇敢但鲁莽的萨托人（Satorians）跳过缺口，当他们看到没有人移动时，困惑地瞪大了眼睛。阿科特、莫里和托洛斯正隐形悬在他们上方的空中。
 
-就在这时，闪闪发光的*古代水手号*的巨大身影漂移进视野。他们退到墙后寻找掩护。其中一人开始用压缩空气枪朝飞船射击，但毫无效果；厚重的金属壁挨上这一枪，就像被蚊子叮了一口。
+就在这时，闪闪发光的*古代水手号*的巨大身影漂移进视野。他们退到墙后寻找掩护。其中一人开始用压缩空气枪朝飞船射击，但毫无效果；厚重的光金属壁挨上这一枪，就像被蚊子叮了一口。
 
 ===Original===
 As the airlock swung open, Arcot and Morey headed out through the breach in the wall. A moment later, they were inside the ship. The heavy door hissed closed behind them as they settled to the floor.
@@ -98,7 +98,7 @@ Suddenly, giant pneumatic guns from below joined in the battle, hurling huge exp
 The magnetic rays touched them a few times, and each time Torlos was thrown violently to the floor, but the ship was in the path of the beams for so short a time that he was not badly injured. He more than made up for his injuries with the ray he used, and Morey was no mean gunner, either, judging from the work he was doing.
 
 ===Chinese===
-突然，下方巨大的气动炮也加入了战斗，将巨大的爆炸弹壳射向地球人的飞船。它们两次击中了*古代水手号*，每次爆炸的威力都让飞船剧烈摇晃，但一英尺厚的金属壁甲对爆炸置若罔闻。
+突然，下方巨大的气动炮也加入了战斗，将巨大的爆炸弹壳射向地球人的飞船。它们两次击中了*古代水手号*，每次爆炸的威力都让飞船剧烈摇晃，但一英尺厚的光金属壁甲对爆炸置若罔闻。
 
 磁力射线几次擦过他们，每次托洛斯都被狠狠地摔到地板上，但飞船处于射线路径上的时间太短，他伤得并不重。他用射线造成的破坏远远弥补了他的伤势，而从莫里的表现来看，他也绝非等闲炮手。
 
@@ -129,7 +129,7 @@ Torlos seemed to realize this. Moving quickly, he pushed Morey away from the mol
 ===Original===
 He did not realize the power of that ray; he did not know that these projectors could move whole suns out of their orbits. He only knew that they were destructive. They were several miles from the city when he turned the projector on it, after twisting the power control up.
 
-To his amagamamamamamama, he saw the entire city suddenly leap into the air and flash out into space, a howling meteor that vanished into the cloudbank overhead. Behind it was a deep hole in the planet’s surface, a mighty chasm lined with dark granite.
+To his amazement, he saw the entire city suddenly leap into the air and flash out into space, a howling meteor that vanished into the cloudbank overhead. Behind it was a deep hole in the planet’s surface, a mighty chasm lined with dark granite.
 
 ===Chinese===
 他没有意识到那射线的威力；他不知道这些投射器能将整颗恒星移出轨道。他只知道它们具有破坏性。当他把功率控制拧大并启动投射器时，他们离城市还有几英里远。

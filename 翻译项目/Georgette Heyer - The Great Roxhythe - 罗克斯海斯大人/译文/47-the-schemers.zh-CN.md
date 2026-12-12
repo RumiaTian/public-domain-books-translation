@@ -23,9 +23,6 @@ The only other schemers there that day were Holles and one Lord Roberts. Roberts
 “能与诸位同列，不胜荣幸，”罗克斯海斯笑道。“这可是桩正经事。”
 
 “正是正经事，大人！正是！”
-
----
-
 ===Original===
 
 Shaftesbury drew forward a chair.
@@ -53,9 +50,6 @@ In the middle of the argument my lord upraised his smooth voice.
 议论正酣，爵爷把那副柔滑的嗓音提了起来。
 
 “依我看，诸位先生，对面那一派似乎认定殿下会是个不得人心的国王。”
-
----
-
 ===Original===
 
 “That is true!” cried Roberts. “They do not think that he would ever be received. I believe it is for that reason alone that they will not join us. Many of them do not really want William.”
@@ -83,9 +77,6 @@ In the middle of the argument my lord upraised his smooth voice.
 “近来他一直屈居幕后，”霍利斯插话道。“让他出来亮亮相，或许不坏。”
 
 “殿下此刻何在？”爵爷淡然问道。
-
----
-
 ===Original===
 
 “He could not be present today,” answered Roberts, before Shaftesbury could intercept him.
@@ -113,9 +104,6 @@ In the middle of the argument my lord upraised his smooth voice.
 “哦，那倒不必！”罗伯茨摇头。“自有我们为他拿主意。”
 
 “哎呀，那更妙了，”爵爷说，一派雍容。
-
----
-
 ===Original===
 
 “Lord Roxhythe’s suggestion has merit,” observed Holles slowly. “It might be well to bring the Duke before the people’s eyes once more. You remember how popular he was during the war?”
@@ -143,9 +131,6 @@ Roxhythe seemed to consider.
 罗克斯海斯似在思忖。
 
 “难哪。我可不想惹上嫌疑。”
-
----
-
 ===Original===
 
 “Surely you could do it in such a way that the King should suspect naught?”
@@ -173,9 +158,6 @@ Roxhythe seemed to consider.
 “这我赞成，”罗伯茨斩钉截铁地道。“阿什利，这话由您向陛下提去，最合适不过。”
 
 “我可不敢说赞成这条计策。不如再等些时日。”
-
----
-
 ===Original===
 
 “No, no! If we wait we lose ground,” replied Holles. “If Monmouth quells the rising in Scotland the people will laud him once more. Then he can be paraded as much as you please. My Lords Halifax and Essex will see that he would be very easily the people’s choice.”
@@ -203,9 +185,6 @@ Still Shaftesbury hesitated.
 “我看霍利斯说得不错，”罗克斯海斯柔声道。“哈利法克斯和埃塞克斯本就摇摆。若让他们清清楚楚看见民心所向，他们入伙的可能便大得多。”
 
 “这自然不假。可话说回来，如此大胆的一着，也兴许会把他们吓退。”
-
----
-
 ===Original===
 
 “If you think that I should keep Monmouth in the background,” said Roxhythe.
@@ -233,9 +212,6 @@ Roxhythe smoothed his ruffles.
 “我仍旧踌躇。”
 
 罗克斯海斯抚了抚袖口的褶边。
-
----
-
 ===Original===
 
 “I do advise you to be guided by Shaftesbury. I know very little of these matters.”
@@ -259,9 +235,6 @@ Shaftesbury sighed.
 沙夫茨伯里叹了口气。
 
 “好吧，诸位先生。既然你们主意已定。”
-
----
-
 ===Original===
 
 Roxhythe visited the King in his closet that evening. Charles laughed at him.
@@ -289,9 +262,6 @@ Roxhythe visited the King in his closet that evening. Charles laughed at him.
 “好几桩。有一桩要叫您伤心，陛下。”
 
 “蒙茅斯？”
-
----
-
 ===Original===
 
 “Monmouth.”
@@ -319,9 +289,6 @@ For a moment the King did not speak. He fingered his curls, his face overcast.
 “我竟没想过他会这样，”他终于开口。“这不是好消息啊，大卫。”
 
 “也还不算到最坏的地步，陛下。蒙茅斯瞧着不过是沙夫茨伯里手里的一个傀儡罢了。”
-
----
-
 ===Original===
 
 Charles pulled down the corners of his mouth.
@@ -341,9 +308,6 @@ Charles pulled down the corners of his mouth.
 “这个嘛，陛下，您向来知道他是——好摆布的。”
 
 “你打一开始就这么说。还有什么？”
-
----
-
 ===Original===
 
 “I played with these worthy gentlemen. It was most amusing. They debated as to how they were to further Monmouth’s cause. I suggested that he should be brought to the people’s notice again. They liked my suggestion. All but Shaftesbury. He has sense but not sufficient faith in himself. The next suggestion came from Roberts. Why not send Monmouth to quell the Scottish rising? Eventually they decided that this was a brilliant step. I am to prevail upon Your Majesty to consent. Shaftesbury is to suggest it to you.”
@@ -351,9 +315,6 @@ Charles pulled down the corners of his mouth.
 ===Chinese===
 
 “臣同这几位好先生周旋了一番，有趣得很。他们商量着怎样推进蒙茅斯的大业。臣提议该让他重新回到民众眼前，他们很赞成臣这个提议，只有沙夫茨伯里例外。此人有见识，只是对自己信心不足。第二条主意出自罗伯茨：何不派蒙茅斯去平定苏格兰的叛乱？末了他们认定这是一步妙棋，要臣来劝请陛下俯允，再由沙夫茨伯里向陛下提起。”
-
----
-
 ===Original===
 
 “Shaftesbury is very daring!”
@@ -381,9 +342,6 @@ Charles smiled.
 查理微微一笑。
 
 “唔，恕你无罪。说下去。”
-
----
-
 ===Original===
 
 “When they see Monmouth blazoning in Scotland, and, later, blazoning through England, they will be the more alienated from Shaftesbury. And I rather think that the more timorous members of the Council, still wavering, will be shocked at Shaftesbury’s sudden move, and will either join the Orange party, or withdraw from the combat. Especially if Your Majesty shows signs of annoyance.”
@@ -399,9 +357,6 @@ Charles smiled.
 “妙极，罗克斯海斯。可哈利法克斯和埃塞克斯那头，你有几成把握？”
 
 “十成。至于咱们亲爱的桑德兰，也总有几分。”
-
----
-
 ===Original===
 
 “Sunderland! Is he an Orangist?”
@@ -428,10 +383,7 @@ Charles smiled.
 
 “嗯！我一向当他是个有脑子的。”
 
-“此人工于权变。臣劝陛下准了蒙茅斯统兵一事。且让他去平叛，他到底显过一手段军旅才干。待到外面风传他要在您之后践祚，臣便要大起疑惧；这一疑惧，兴许还会波及沙夫茨伯里一派的旁人；说不定连这几位极有分寸的先生也要退上一步。如此一来，沙夫茨伯里便孤立无援。到那时陛下只管出手，埃塞克斯、哈利法克斯连同坦普尔那边的首肯，都是有把握的。”
-
----
-
+“此人工于权变。臣劝陛下准了蒙茅斯统兵一事。且让他去平叛，他到底显过一手军旅才干。待到外面风传他要在您之后践祚，臣便要大起疑惧；这一疑惧，兴许还会波及沙夫茨伯里一派的旁人；说不定连这几位极有分寸的先生也要退上一步。如此一来，沙夫茨伯里便孤立无援。到那时陛下只管出手，埃塞克斯、哈利法克斯连同坦普尔那边的首肯，都是有把握的。”
 ===Original===
 
 Charles stopped fingering his curls. His eyes brightened.
@@ -451,9 +403,6 @@ Charles stopped fingering his curls. His eyes brightened.
 “那少不得有一场恶斗，”罗克斯海斯提醒道。“此人是个危险人物。”
 
 “我做什么都少不得一场恶斗。真到罢黜他的那天，沙夫茨伯里定要翻天搅地跟我作对，可这总是头一步。再往后——咱们这位勇敢的伯爵，就该收场了！”
-
----
-
 ===Original===
 
 “So I think, Sir.”
@@ -477,9 +426,6 @@ Charles was genuinely surprised.
 “陛下是不愿意他接您的位子了？”罗克斯海斯好奇地瞟了他一眼。
 
 查理是真吃了一惊。
-
----
-
 ===Original===
 
 “I know that I have accorded him many rights and favours, but surely you cannot think that I would set him above James? Why, he is illegitimate!”
@@ -507,9 +453,6 @@ Charles opened his eyes lazily.
 “没有。臣深以为慰。”
 
 查理懒懒地睁大了眼睛。
-
----
-
 ===Original===
 
 “Do you care, then? I thought it was all one to you?”
@@ -533,9 +476,6 @@ Roxhythe took up his hat.
 罗克斯海斯拿起帽子。
 
 “您自然不会容。……好了，陛下，臣该告退了。一个钟头后还得到埃塞克斯勋爵府上赴约呢。”
-
----
-
 ===Original===
 
 “Poor David! Have you ever led so strenuous a life before?”

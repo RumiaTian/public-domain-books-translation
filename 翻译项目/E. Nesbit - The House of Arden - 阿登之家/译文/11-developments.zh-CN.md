@@ -174,9 +174,10 @@ But he could blow out the red-sided lamp; and he did.
 And then the wonderful thing happened. Of course the room ought to have been quite dark. I’m sure enough trouble had been taken to make it so. But it wasn’t. The window, the window where the shutters were﻿—the shutters that the film was pinned on﻿—the film on which the little white feather had fallen﻿—the little white feather that had settled on Edred’s hair when Mrs. Honeysett was plucking that chicken at the back door﻿—that window now showed as a broad oblong of light. And in that broad oblong was a sort of shining, a faint sparkling movement, like the movement of the light on the sheet of a cinematograph before the pictures begin to show.
 
 ===Chinese===
+
 「不要紧。」埃德雷德说，「反正晾干之前，咱们用不着开窗板。」
 
-说罢，他在胶片四角钉了四枚大头针，转身去吹灯、拉门闩。他是打算这么办的；可事实上，门压根儿就没有闩上——埃德雷德抱着抹布回来那回，忘了闩——所以横竖他也拉不上什么门闩。
+说罢，他在胶片四角钉了四枚大头针，转身去吹灯、拉门闩。他是打算这么办的；可事实上，门压根儿就没有闩上——埃德雷德抱着抹布回来那回，忘了闩——所以横竖他也拉不开什么门闩。
 
 但红灯他是能吹灭的；他也吹灭了。
 
@@ -525,13 +526,14 @@ So old Beale began, and he began like this﻿—
 “Did you notice the kind of clothes we wore in those pictures﻿—where they were stowing away the treasure?”
 
 ===Chinese===
+
 「今天光线足得很。」埃德雷德说。埃尔弗丽达说——
 
 「我说？」
 
 「嗯？」
 
-「你注意到那些画面里，咱们穿的是哪种衣裳了吗——他们收藏宝的那会儿？」
+「你注意到那些画面里，咱们穿的是哪种衣裳了吗——他们藏宝的那会儿？」
 
 ===Original===
 “*Oh!*” groaned Edred, recalled to a sense of his wrongs. “If only Mrs. Honeysett hadn’t opened the door just when she did, we should know exactly where the treasure was. It was the West Tower they took it to, wasn’t it?”

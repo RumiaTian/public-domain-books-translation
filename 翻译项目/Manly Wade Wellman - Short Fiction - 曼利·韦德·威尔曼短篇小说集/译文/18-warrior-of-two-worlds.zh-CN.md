@@ -90,8 +90,6 @@ I reached it, groped along until I found a door. There was no latch, handle or e
 
 我挨到跟前，摸索着往前走，直到找着一扇门。门上没有门闩，没有把手，也没有进门按钮，我便抡拳重重砸那厚实的门板。门从里面开了，一股风把我整个人刮进去，扑倒在地。
 
----
-
 ===Original===
 I struck my forehead upon a floor of stone or concrete, and so was half-stunned, but still I could distinguish something like the sound of agitated voices. Then I felt myself grasped, by both shoulders, and drawn roughly erect. The touch restored my senses, and I wrenched myself violently free.
 
@@ -172,8 +170,6 @@ The other had drawn a weapon of his own, a pistol-form arrangement. I turned on 
 
 “这是怎么回事？”
 
----
-
 ===Original===
 The challenge was clear, rich, authoritative. Someone else had come, from a rearward door into the stonewalled vestibule where the encounter was taking place.
 
@@ -240,7 +236,7 @@ She made a gesture of salute, hand at shoulder height, and reported the matter. 
 “You will have to prove that,” he admonished me.
 
 ===Chinese===
-我们又穿过一道门，我发觉自己置身一间官署。一个穿着满饰浮纹护甲的男人坐在里面。他须着一圈灰白的短须，眼睛比贵妇多丽扎的还要蓝。
+我们又穿过一道门，我发觉自己置身一间官署。一个穿着满饰浮纹护甲的男人坐在里面。他蓄着一圈灰白的短须，眼睛比贵妇多丽扎的还要蓝。
 
 她行了一个敬礼，手举到肩头那么高，把事情禀报了。他点头示意她退到一处角落。
 
@@ -271,8 +267,6 @@ This latter man opened wide his clear old eyes at sight of me.
 后面这位老人一看见我，那双清亮的老眼睛猛地睁大了。
 
 “预言中的外乡人！”他叫道，一嗓子惊得我们全体一跳。
-
----
 
 ===Original===
 The officer rose from behind the table. “Are you totally mad, Sporr? You mystic doctors are too apt to become fuddled﻿—”

@@ -35,6 +35,7 @@ She could not hear a sound in the house. Doubtless Silva had retired long ago. P
 
 ===Chinese===
 屋子里听不到一丝声息。想必西尔瓦早就歇下了，这时多半已经睡熟。至于仆人们，恐怕要到清晨极早的时辰才会回来。薇拉估量，这宅子离伦敦足够远，看完戏当天再赶回来是断断不可能的。她决意冒一次险。倘若西尔瓦撞见她企图逃跑，大不了再回自己房里去便是。她迅速换好了衣服，把一盒火柴和一盏夜灯——那是她在梳妆台上找到的——放进裙子口袋。钻出活板门不过是一眨眼的工夫。借着一根火柴的光，她摸到了铁梯的顶端，顺梯而下，终于如她所料，来到了仆人楼梯的顶端。整座宅子死一般寂静，沉在一片黑暗之中。薇拉大气也不敢出，好容易才下到底层的门厅。这一路提心吊胆，姑娘从头到脚都在发抖。她简直不敢去碰那些门闩，只得一丝一丝地把它们退开。接着她又滑下门链；链环相击，咔哒一声脆响，在姑娘耳中不啻一声枪响。她急忙拧动门把。再有一瞬，她就要踏进花园了。
+
 ===Original===
 The disappointment was swift and cruel. The door was locked, and the key was not there. Evidently this was no way of escape. After the first feeling of despair Vera shot the bolts back, and put up the chain once more. It was no use trying the back door, for that would probably be locked, and the key gone. The only possible exit was by way of one of the windows on the ground floor. But here again Vera was doomed to disappointment, for every door was fastened and every key had vanished.
 
@@ -70,6 +71,7 @@ With this thought uppermost in her mind Vera turned back to the room again. A su
 
 ===Chinese===
 “你放心，我自有法子盯着你办到，”西尔瓦接着说，“我看那几个蠢货还当今儿早上把我蒙骗过去了。幸亏我跟上了他们。好哇，他们要是乐意上这儿来，管保有一场热热闹闹的欢迎。现在我就送你出去，再把你身后的门锁好。坐在这儿守着，看他们一步步到了头顶上，那才有意思呢——到那时，我就能把他们收进一口绝妙的陷阱。我正怀着十二分的高兴盼着那一刻。明天你最好到伦敦来见我，我把答应你的钱付给你。啊，我好心的史蒂文斯，这是你这辈子干得最出色的一桩活计。再干上几票这样的买卖，你就可以从你那体面的行当里告老退休了。”
+
 ===Original===
 The man addressed as Stevens smiled sourly. Vera made a note of the name; she also made a note of the man’s features. Then, as the two of them went down into the hall, she slipped back to her own room again by means of the iron ladder. Her breath was coming thick and fast, but her courage had returned, and she felt braced up and ready to meet any emergency.
 

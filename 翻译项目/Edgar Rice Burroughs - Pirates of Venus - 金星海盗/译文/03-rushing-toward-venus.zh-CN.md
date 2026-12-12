@@ -137,7 +137,8 @@ A moment later I emerged entirely from the cloud bank, but though I searched in 
 I had descended another thousand feet since I had emerged from the clouds, and I was pretty well exhausted (the month of inactivity and overeating had softened me), when I saw just below me what appeared to be a causeway leading from the tree I was descending to another adjacent. I also discovered that from just below where I clung the limbs had been cut away from the tree to a point below the causeway. Here were two startling and unequivocal evidences of the presence of intelligent beings. Venus was inhabited! But by what? What strange, arboreal creatures built causeways high among these giant trees? Were they a species of monkey-man? Were they of a high or low order of intelligence? How would they receive me?
 
 ===Chinese===
-不多时我整个钻出了云层，可纵使我四处张望，所见唯有枝叶——上下左右全是我，然而我能望见那片叶子深渊下头很远的地方。在柔光之中我辨不出枝叶的颜色，但我确信它不是绿的；它是另一种浅淡、轻柔的色调。
+
+不多时我整个钻出了云层，可纵使我四处张望，所见唯有枝叶——上下左右无一不是，然而我能望见那片叶子深渊下头很远的地方。在柔光之中我辨不出枝叶的颜色，但我确信它不是绿的；它是另一种浅淡、轻柔的色调。
 自钻出云层以来我又下了约莫一千英尺，已相当疲惫（一个月的无所事事和暴饮暴食让我身子发软），就在这时，我看见身下正下方仿佛有一条栈道，从我攀着的那棵树通往相邻的另一棵。我还发觉，就在我紧贴之处往下，这棵树的枝桠被人砍掉，一直砍到栈道之下。这是智慧生灵存在的两项惊人而确凿的证据。金星上有人居住！可是些什么样的人？是些什么样奇异的、营树栖的生灵，在这些巨树高处搭起栈道？他们是某种猿人吗？他们的智慧是高是低？他们会怎样对待我？
 
 ===Original===
@@ -173,8 +174,9 @@ The creature missed me, alighting on all fours a few feet from me, and there it 
 Silence had again descended upon the weird scene. Since the final scream of the hideous creature that had retreated into the foliage after this thing had leaped for me, there had been no sound. The creature that crouched facing me seemed slightly bewildered. I am positive now that it had not been pursuing me, but that it itself had been the object of pursuit by the other beast that had retreated.
 
 ===Chinese===
+
 那野兽扑了个空，四脚着地落在我几英尺外，蹲伏下来，似乎有些发懵；而于我有幸的是，它并未立刻发起攻击，给了我机会定下神来，缓缓后退，同时右手机械地把绳子绕成一卷。人在紧张或激动的时刻所做的那些细小、简单的举动，往往全然不合情理、无从解释；可我总觉得，它们或许是潜意识在求生本能的驱使下作出的反应。这些反应未必总是得当，也许往往成事不足；不过潜意识未必不比显意识更易犯错——后者错的时候远比对的时候多。我不由得想为促使我留下那根绳子的冲动找些解释，因为彼时全然不知情的我并不晓得，它将是悬系我性命的一根细线。
-诡异的场景再度归于寂静。自从那只丑陋的野兽——在我扑来的这只之后缩回枝叶中的那一只——发出最后一声尖叫以来，再无声息。蹲伏着与我对峙的那只野兽似乎有些发懵。如今我确信，它并非一直在追我，相反，它自己才是那只退去的野兽所追捕的对象。
+诡异的场景再度归于寂静。自从那只丑陋的野兽——在朝我扑来的这只之后缩回枝叶中的那一只——发出最后一声尖叫以来，再无声息。蹲伏着与我对峙的那只野兽似乎有些发懵。如今我确信，它并非一直在追我，相反，它自己才是那只退去的野兽所追捕的对象。
 
 ===Original===
 In the dim half-light of the Venusan night I saw confronting me a creature that might be conjured only in the half-delirium of some horrid nightmare. It was about as large as a full-grown puma, and stood upon four handlike feet that suggested that it might be almost wholly arboreal. The front legs were much longer than the hind, suggesting, in this respect, the hyena; but here the similarity ceased, for the creature’s furry pelt was striped longitudinally with alternate bands of red and yellow, and its hideous head bore no resemblance to any earthly animal. No external ears were visible, and in the low forehead was a single large, round eye at the end of a thick antenna about four inches long. The jaws were powerful and armed with long, sharp fangs, while from either side of the neck projected a powerful chela. Never have I seen a creature so fearsomely armed for offense as was this nameless beast of another world. With those powerful crablike pincers it could easily have held an opponent far stronger than a man and dragged it to those terrible jaws.
@@ -250,7 +252,8 @@ The fruits and nuts were unlike any with which I was familiar, both in appearanc
 The table utensils were similar to those with which we are familiar in civilized portions of the earth; there were hollowed instruments with which to dip or scoop, sharp ones with which to cut, and others with tines with which to impale. There was also a handled pusher, which I recommend to earthly hostesses. All these were of metal.
 
 ===Chinese===
-离开的那人回来时，带来了饮食，摆到桌上；三人打着手势示意我可以吃。有水果和坚果，装在擦得锃亮的雕花木碗里；有一样我以为的面包，盛在一只金盘上；还有蜂蜜，装在银壶里。一只又高又细的高脚杯里盛着一种乳白色的液体，像是奶。最后这件器皿是一只精致的半透明白瓷，呈一种极美的蓝色。这些东西连同屋内的陈设，无一不透着文化、教养与好品位，反衬出主人们那身蛮荒装束是何等的不协调。
+
+离开的那人回来时，带来了饮食，摆到桌上；三人打着手势示意我可以吃。有水果和坚果，装在擦得锃亮的雕花木碗里；有一样我以为的面包，盛在一只金盘上；还有蜂蜜，装在银壶里。一只又高又细的高脚杯里盛着一种乳白色的液体，像是奶。最后这件器皿是一只精致的半透明瓷器，呈一种极美的蓝色。这些东西连同屋内的陈设，无一不透着文化、教养与好品位，反衬出主人们那身蛮荒装束是何等的不协调。
 那些水果和坚果无论外貌还是滋味都与我熟悉的截然不同；面包粗粝却可口；那蜂蜜——倘若确是蜂蜜的话——入口却像糖渍紫罗兰。那奶（我找不到别的地球词汇来形容）味浓，几乎带点辛辣，却绝不令人不快。我当时暗想，日子久了人是会爱上它的。
 餐具与我们在地球文明之地所熟悉的相仿：有凹形的器皿用以舀或勺，有尖利的用以切，还有带齿的用以叉。此外还有一把带柄的推食器，我愿向地球的主妇们推荐。这些器具无一不是金属所制。
 
@@ -261,7 +264,8 @@ Upon the floor was a soft mattress over which were spread coverings of a silky t
 However, it was not long before I fell asleep, my dozing mind filled with a chaos of fragmentary recollections of my stupendous adventure.
 
 ===Chinese===
-我吃饭时，三人热切地交谈着，时而这个、时而那个偶尔再添些食物给我。他们显得殷勤有礼，我觉得倘若金星上的居民都像他们这般，我此处的日子倒会过得舒坦。然而此地的日子未必尽是安乐——他们随身佩戴的武器便印证了这一点：一个人随身带着剑和匕刀，除非是阅兵典礼，否则便是料到会有用着它们的时候。
+
+我吃饭时，三人热切地交谈着，时而这个、时而那个偶尔再添些食物给我。他们显得殷勤有礼，我觉得倘若金星上的居民都像他们这般，我此处的日子倒会过得舒坦。然而此地的日子未必尽是安乐——他们随身佩戴的武器便印证了这一点：一个人随身带着剑和匕首，除非是阅兵典礼，否则便是料到会有用着它们的时候。
 我吃完饭后，其中两人领我从后门出了屋，沿一道螺旋楼梯上去，把我带进一间小室。楼梯和走廊由一盏小灯照明，与方才吃饭那间屋里挂着的那盏相仿，这盏灯的光透过门上厚重的木栅照进来，照进我此刻被锁在其中、被俘获者把我独自丢下的这间屋子。
 地板上铺着一张软垫，上头铺着丝滑质地的盖被。屋里很热，我把除内裤外的衣物尽数脱去，躺下睡觉。攀下巨树的一番折腾让我疲惫不堪，几乎立刻就打起盹来。要不是那声可怖的尖叫——正是追我的那只野兽在树上被我甩脱时用以宣告它的愤怒与懊恼的那一声——忽然又响了一次把我惊醒，我本该立刻就睡着的。
 然而没过多久我还是睡着了，那昏沉的脑海里满是这桩惊天冒险零零碎碎的混乱回忆。

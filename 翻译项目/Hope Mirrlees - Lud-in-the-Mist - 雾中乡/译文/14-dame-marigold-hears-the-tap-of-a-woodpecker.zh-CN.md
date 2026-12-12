@@ -12,7 +12,7 @@ It was the first time she had left the house since the tragedy, and, as she walk
 
 一天上午，玛丽戈尔德夫人（Dame Marigold）动身前去探望囚禁中的老塾师——一半是出于好奇，或许也是出于一种潜藏在心底的希望：盼着借普丽姆罗丝小姐那副滑稽品性的谐趣一照，近来这些事也许能褪去几分阴森可怖。
 
-自那场祸事以来，这是她头一回出门。走在正街上，她高昂着头，唇边挂着一丝轻蔑的浅笑——只为让庸众们瞧瞧，再大的奇耻大辱，也压不垮维吉尔家（Vigil）的精气神。
+自那场祸事以来，这是她头一回出门。走在大街上，她高昂着头，唇边挂着一丝轻蔑的浅笑——只为让庸众们瞧瞧，再大的奇耻大辱，也压不垮维吉尔家（Vigil）的精气神。
 
 ===Original===
 Now, Dame Marigold had very acute senses. Many a time she had astonished Master Nathaniel by her quickness in detecting the faintest whiff of any of the odours she disliked—shag, for instance, or onions.
@@ -170,7 +170,7 @@ At any rate, it could do no harm to draw a bow at a venture.
 But Miss Primrose had gone as green as grass, and was gibbering with terror: “Marigold! Marigold!” she cried, wringing her hands, “*How* can you think such things? The dear, devoted Doctor! The best and kindest man in Lud-in-the-Mist! Nobody was angrier with me over what he called my ‘criminal carelessness’ in allowing that *horrible* stuff to be smuggled into my loft, I assure you he is quite rabid on the subject of … er … *fruit*. Why, when he was a young man at the time of the great drought he was working day and night trying to stop it, he …”
 
 ===Chinese===
-谁知普丽姆罗丝小姐已经吓得面如青草，嘴里语无伦次：「玛丽戈尔德！玛丽戈尔德！」她绞着双手叫道，「*你*怎么能起这样的念头？那位可敬可亲的大夫！全雾中路德（Lud-in-the-Mist）顶好、顶善良的人！他把那*可怕*的玩意儿偷运进我的阁楼，骂我『粗心大意得近乎犯罪』——没有谁比他更生气的了。我向你保证，他对……呃……*果子*这个题目，简直狂热得要命。想当年大旱那阵子，他还是个年轻人，就没日没夜地苦干，一心想堵住那股祸水，他……」
+谁知普丽姆罗丝小姐已经吓得面如青草，嘴里语无伦次：「玛丽戈尔德！玛丽戈尔德！」她绞着双手叫道，「*你*怎么能起这样的念头？那位可敬可亲的大夫！全雾中路德（Lud-in-the-Mist）顶好、顶善良的人！没有人比他更生我的气了，骂我放任那*可怕*的玩意儿被人偷运进阁楼，简直是『粗心大意得近乎犯罪』。我向你保证，他对……呃……*果子*这个题目，简直狂热得要命。想当年大旱年，他还是个年轻人，就没日没夜地苦干，一心想堵住那股祸水，他……」
 
 ===Original===
 But not for nothing was Dame Marigold descended from generations of judges. Quick as lightning, she turned on her: “The great drought? But that must be forty years ago … long before Endymion Leer came to Dorimare.”
@@ -180,7 +180,7 @@ But not for nothing was Dame Marigold descended from generations of judges. Quic
 Dame Marigold rose from her chair, and stood looking down on her in silence for a few seconds, under half-closed lids, with a rather cruel little smile.
 
 ===Chinese===
-然而玛丽戈尔德夫人身上流着世代法官的血，这血岂会白流。她闪电般抓住破绽，反身逼问：「大旱那阵子？可那准是四十年前的事了……早在恩底弥翁·利尔来到多里梅尔（Dorimare）之前很久。」
+然而玛丽戈尔德夫人身上流着世代法官的血，这血岂会白流。她闪电般抓住破绽，反身逼问：「大旱年？可那准是四十年前的事了……早在恩底弥翁·利尔来到多里梅尔（Dorimare）之前很久。」
 
 「是，是，亲爱的……当然……正是这样……我方才是在想另一位大夫跟我说过的话……自打出了这一连串乱子，我这可怜的脑子就糊涂得一塌糊涂。」普丽姆罗丝小姐语无伦次地说。而且她从头到脚都在发抖。
 
@@ -316,7 +316,7 @@ And, then, there were his antiquarian tastes. They were generally regarded as a 
 
 利尔这家伙，蹊跷得很！那声音符（the Note）曾在他的嗓音里响过一回。他是打哪儿来的？他是什么人？在雾中路德，谁也说不上来。
 
-再说，他还有那套古物癖。人们一般只当它是一种无害而无利可图的雅好。然而……过去晦暗而凶邪，是一堆腐朽的落叶。过去默默无言，属于沉默之民（the Silent People）……可这时玛丽戈尔德夫人又发一问，这问题与前一个看似风马牛不相及：「大旱那年，是哪一年？」
+再说，他还有那套古物癖。人们一般只当它是一种无害而无利可图的雅好。然而……过去晦暗而凶邪，是一堆腐朽的落叶。过去默默无言，属于沉默之民（the Silent People）……可这时玛丽戈尔德夫人又发一问，这问题与前一个看似风马牛不相及：「大旱年，是哪一年？」
 
 ===Original===
 Master Nathaniel answered that it was exactly forty years ago, and added quizzically, “Why this sudden interest in history, Marigold?”
@@ -338,7 +338,7 @@ Master Nathaniel began to be interested. “Let me see,” he said thoughtfully.
 “And,” she added, “I’ve got another idea,” and she told him about the panel in the Guildhall that sounded hollow and what the guardian had said about the woodpecker ways of Endymion Leer. “And if, partly for revenge for our coldness to him, and partly from a love of power,” she went on, “it is he who has been behind this terrible affair, a secret passage would be very useful in smuggling, and would explain how all your precautions have been useless. And who would be more likely to know about a secret passage in the Guildhall than Endymion Leer!”
 
 ===Chinese===
-「原来如此。」玛丽戈尔德夫人干巴巴地说。「可我偏偏知道，大旱那阵子，他已经在多里梅尔了。」接着，她便把那天上午与普丽姆罗丝小姐的一席对话，原原本本学给他听。
+「原来如此。」玛丽戈尔德夫人干巴巴地说。「可我偏偏知道，大旱年，他已经在多里梅尔了。」接着，她便把那天上午与普丽姆罗丝小姐的一席对话，原原本本学给他听。
 
 「还有，」她补了一句，「我又生出一个念头。」她把公会大厅里那块叩着发空响的壁板，连同看守讲的利尔大夫那套「啄木鸟行径」，一五一十告诉了他。「倘若这场可怕的祸事，当真幕后是他——一半为报我们冷淡他的仇，一半出于贪恋权势，」她接着说，「那么一条秘道对走私就太有用了，也正好解释，你们那些防备为何全成了白费。何况，要说谁最可能知道公会大厅里藏着一条秘道——还有谁比恩底弥翁·利尔更够格呢！」
 

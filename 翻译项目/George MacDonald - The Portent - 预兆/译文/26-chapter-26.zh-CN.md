@@ -6,7 +6,8 @@ It was time, however, to lay some plan, and make some preparations, for our depa
 “And for Heaven’s sake, Wood,” I concluded, “look to his shoes.”
 
 ===Chinese===
-然而，是时候为我们的出走定出些计划、做些准备了。头一件要安排妥当的，是从宅子里寻一个便利的出口。我四处搜寻，却再找不到比我当初进来那条路更合适的。一天傍晚，爱丽丝小姐刚一退下歇息，我便离开宅子，把我的处境告知了伍德，他全心全意地附和了我的谋划。最为幸运的是，任凭所谓的疯病缠身，爱丽丝小姐始终留存并珍守着一种感觉：那枚钻石戒指和那一小笔先前为我们的出逃而备下的钱款，是某种不可亵渎的神圣之物；她把它们小心地藏着，藏在一伸手就能摸到的地方。我已把那枚戒指寄给伦敦的一位朋友托他代售；所得之款比我所预料的还多。我又托伍德到郡城去替我买一辆轻便双轮马车；这一趟他也极走运。我那亲爱的老伙伴忠贞（Constancy），有一桩在战马里颇为罕见的本事——套上挽具走得极其出色；我从一开始就叮嘱伍德，务必把它调养到最佳的膘情。当下我定好一个钟点，让伍德届时在环绕园林的一条大路边某个地点候着——那处木板栅栏上有一扇摇摇欲坠的小门——赶着那辆双轮轻马车，带着忠贞，并为爱丽丝备下充足的御寒衣物。
+
+然而，是时候为我们的出走定出些计划、做些准备了。头一件要安排妥当的，是从宅子里寻一个便利的出口。我四处搜寻，却再找不到比我当初进来那条路更合适的。一天傍晚，爱丽丝小姐刚一退下歇息，我便离开宅子，把我的处境告知了伍德，他全心全意地附和了我的谋划。最为幸运的是，任凭所谓的疯病缠身，爱丽丝小姐始终留存并珍守着一种感觉：那枚钻石戒指和那一小笔先前为我们的出逃而备下的钱款，是某种不可亵渎的神圣之物；她把它们小心地藏着，藏在一伸手就能摸到的地方。我已把那枚戒指寄给伦敦的一位朋友托他代售；所得之款比我所预料的还多。我又托伍德到郡城去替我买一辆轻便双轮马车；这一趟他也极走运。我那亲爱的老忠驹，有一桩在战马里颇为罕见的本事——套上挽具走得极其出色；我从一开始就叮嘱伍德，务必把它调养到最佳的膘情。当下我定好一个钟点，让伍德届时在环绕园林的一条大路边某个地点候着——那处木板栅栏上有一扇摇摇欲坠的小门——赶着那辆双轮轻马车，套着忠驹，并为爱丽丝备下充足的御寒衣物。
 
 “还有，看在老天的分上，伍德，”我最后叮嘱道，“留神它的蹄铁。”
 
@@ -52,9 +53,10 @@ I had not seen Mrs. Blakesley since she had told me that the young earl and coun
 There was a great bustle in the house all day. Of course I felt uneasy, for if anything should interfere with our flight, the presence of so many would increase whatever difficulty might occur. I was also uneasy about the treatment my Alice might receive from the newcomers. Indeed, it might be put out of her power to meet me at all. It had been arranged between us that she should not come to the haunted chamber at the usual hour, but towards midnight.
 
 ===Chinese===
+
 自从布莱克斯利太太告诉我那位年轻的伯爵和伯爵夫人约莫一月之后便要到来那天起，我就再没见过她；否则我本可得知一桩对我而言至关紧要的事实——他们的行期已提前了八到十天。就在我们约定出走的那个清晨，我正从一扇窗户积灰上被我捅出的一个小圆孔里朝院中张望——我已察觉府中上下有异乎寻常的忙碌迹象——这时一辆马车驶到门前，后头又跟着两辆，希尔顿勋爵和希尔顿夫人下了车进了门，随行约有八到十人之众。
 
-整整一天，宅子里一片忙乱。我心里自然不安，因为倘若有什么碍了我们的出逃，这许多人手在场，只会把任何可能冒出来的难处放大。我也为我那爱丽丝在新来这些人手下会受怎样的对待而忧心。说实在的，他们说不定会让她根本无法前来见我。我们俩事先已商定：她不照往常的时辰到那间闹鬼的房间来，而是挨近午夜时分再来。
+整整一天，宅子里一片忙乱。我心里自然不安，因为倘若有什么碍了我们的出逃，这许多人手在场，只会把任何可能冒出来的难处放大。我也为我那爱丽丝在新来这些人手下会受怎样的对待而忧心。说实在的，他们说不定会让她根本无法前来见我。我们俩事先已商定：她不照往常的时辰到那间幽灵之室来，而是挨近午夜时分再来。
 
 ===Original===
 I was there waiting for her. The hour arrived; the house seemed quiet; but she did not come. I began to grow very uneasy. I waited half an hour more, and then, unable to endure it longer, crept to her door. I tried to open it, but found it fast. At the same moment I heard a light sob inside. I put my lips to the keyhole, and called “Alice.” She answered in a moment:—
@@ -70,7 +72,8 @@ I was there waiting for her. The hour arrived; the house seemed quiet; but she d
 The key was gone. There was no time to be lost. Who could tell what they might do tomorrow, if already they were taking precautions against her madness? I would try the key of a neighbouring door, and if that would not fit, I would burst the door open, and take the chance. As it was, the key fitted the lock, and the door opened. We locked it again on the outside, restored the key, and in another moment were in the haunted chamber. Alice was dressed, ready for flight. To me, it was very pathetic to see her in the shapes of years gone by. She looked faded and ancient, notwithstanding that this was the dress in which I had seen her so often of old. Her stream had been standing still, while mine had flowed on. She was a portrait of my own young Alice, a picture of her own former self.
 
 ===Chinese===
-钥匙不见了。一刻也耽搁不得。既然他们已经在提防她的疯病，谁知道明天还会对她做出什么来？我打算试一试隔壁那扇门的钥匙，若是不合，我就把门撞开，听天由命。结果那把钥匙恰好对得上锁眼，门开了。我们重新从外头把门锁好，将钥匙放回原处，转眼间便已置身于那间闹鬼的房间。爱丽丝已换好衣裳，整装待发。在我眼中，看见她穿着多年以前那身打扮，实在叫人心酸。她显得憔悴而苍老，尽管这正是我往昔曾无数次见她穿过的那身衣裳。她那道溪流已凝滞不前，而我这一道却已奔流向前。她是我那年轻爱丽丝的一幅画像，是她自己旧时模样的一帧写照。
+
+钥匙不见了。一刻也耽搁不得。既然他们已经在提防她的疯病，谁知道明天还会对她做出什么来？我打算试一试隔壁那扇门的钥匙，若是不合，我就把门撞开，听天由命。结果那把钥匙恰好对得上锁眼，门开了。我们重新从外头把门锁好，将钥匙放回原处，转眼间便已置身于那间幽灵之室。爱丽丝已换好衣裳，整装待发。在我眼中，看见她穿着多年以前那身打扮，实在叫人心酸。她显得憔悴而苍老，尽管这正是我往昔曾无数次见她穿过的那身衣裳。她那道溪流已凝滞不前，而我这一道却已奔流向前。她是我那年轻爱丽丝的一幅画像，是她自己旧时模样的一帧写照。
 
 ===Original===
 One or two lights glancing about below detained us for a little while. We were standing near the window, feeling now very anxious to be clear of the house; Alice was holding me and leaning on me with the essence of trust; when, all at once, she dropped my arm, covered her face with her hands, and called out: “The horse with the clanking shoe!” At the same moment, the heavy door which communicated with this part of the house flew open with a crash, and footsteps came hurrying along the passage. A light gleamed into the room, and by it I saw that Lady Alice, who was standing close to me still, was gazing, with flashing eyes, at the door. She whispered hurriedly:
@@ -86,7 +89,8 @@ One or two lights glancing about below detained us for a little while. We were s
 As she spoke, I saw something glitter in her hand. She had caught up an old Malay creese that lay in a corner, and was now making for the door, at which half a dozen domestics were by this time gathered. They, too, saw the glitter, and made way. I followed close, ready to fell the first who offered to lay hands on her. But she walked through them unmenaced, and, once clear, sped like a bird into the recesses of the old house. One fellow started to follow. I tripped him up. I was collared by another. The same instant he lay by his companion, and I followed Alice. She knew the route well enough, and I overtook her in the great hall. We heard pursuing feet rattling down the echoing stair. To enter my room and bolt the door behind us was a moment’s work; and a few moments more took us into the alley of the kitchen-garden. With speedy, noiseless steps, we made our way to the park, and across it to the door in the fence, where Wood was waiting for us, old Constancy pawing the ground with impatience for a good run.
 
 ===Chinese===
-她说话间，我看见她手里有什么东西一闪。她抄起了角落里一把旧的马来短剑（Malay creese），此刻正朝门口走去，那门前这时已聚了六七个仆人。他们也看见了那一道寒光，纷纷让出路来。我紧跟其后，谁敢上手拿她，我便立时把谁放倒。可她从他们中间穿行而过，无人敢拦，一脱出身来，便像一只鸟儿似的飞入了这座老宅的深处。有个家伙拔腿要追。我一个绊子把他撂倒。另一个揪住了我的衣领。同一瞬间他也躺到了同伴身旁，而我继续追赶爱丽丝。她对路径熟得很，我在大厅里便追上了她。我们听见追赶的脚步声在回声隆隆的楼梯上咚咚而下。闪进我的房间、把门闩死，不过是眨眼的工夫；再过片刻，我们便已置身于菜园的夹道之中。我们迈着疾速而无声的步子，奔到园林，横穿而过，来到栅栏的那扇门前——伍德正等在那里，老忠贞已等不及要痛痛快快跑上一程，正用蹄子焦躁地刨着地。
+
+她说话间，我看见她手里有什么东西一闪。她抄起了角落里一把旧的马来短剑（Malay creese），此刻正朝门口走去，那门前这时已聚了六七个仆人。他们也看见了那一道寒光，纷纷让出路来。我紧跟其后，谁敢上手拿她，我便立时把谁放倒。可她从他们中间穿行而过，无人敢拦，一脱出身来，便像一只鸟儿似的飞入了这座老宅的深处。有个家伙拔腿要追。我一个绊子把他撂倒。另一个揪住了我的衣领。同一瞬间他也躺到了同伴身旁，而我继续追赶爱丽丝。她对路径熟得很，我在大厅里便追上了她。我们听见追赶的脚步声在回声隆隆的楼梯上咚咚而下。闪进我的房间、把门闩死，不过是眨眼的工夫；再过片刻，我们便已置身于菜园的夹道之中。我们迈着疾速而无声的步子，奔到园林，横穿而过，来到栅栏的那扇门前——伍德正等在那里，老忠驹已等不及要痛痛快快跑上一程，正用蹄子焦躁地刨着地。
 
 ===Original===
 He had had enough of it before twelve hours were over.
@@ -94,9 +98,10 @@ He had had enough of it before twelve hours were over.
 Was I not well recompensed for my long years of despair? The cold stars were sparkling overhead; a wind blew keen against us—the wind of our own flight; Constancy stepped out with a will; and I urged him on, for he bore my beloved and me into the future life. Close beside me she sat, wrapped warm from the cold, rejoicing in her deliverance, and now and then looking up with tear-bright eyes into my face. Once and again I felt her sob, but I knew it was a sob of joy, and not of grief. The spell was broken at last, and she was mine. I felt that not all the spectres of the universe could tear her from me, though now and then a slight shudder would creep through me, when the clank of Constancy’s bit would echo sharply back from the trees we swept past.
 
 ===Chinese===
+
 不出十二个钟头，它可就跑了个够。
 
-我那漫长的绝望岁月，岂不是得到了完满的酬报？清冷的星辰在头顶闪烁；一阵寒风迎面劲吹——那是我们自身逃亡所招来的风；忠贞奋蹄而行，意气风发；我催它再快些，因它载着我和我的心爱之人，正驶入未来的岁月。她就坐在我身侧，裹得暖暖的抵御寒冷，为自己的获救而满心欢喜，不时抬眼，用那泪光莹莹的眼睛望向我的脸。我一次又一次感到她在哽咽，可我知道那是喜极而泣，不是悲伤。那道咒语终于解开了，她是我的了。我感到纵是天地间所有的鬼魅加在一起，也休想再把她从我身边夺走——尽管每当我掠过一排排树木、忠贞嚼子的叮当声从树间清脆地回响过来时，仍会有一阵轻轻的战栗，沿着我的脊背悄然爬过。
+我那漫长的绝望岁月，岂不是得到了完满的酬报？清冷的星辰在头顶闪烁；一阵寒风迎面劲吹——那是我们自身逃亡所招来的风；忠驹奋蹄而行，意气风发；我催它再快些，因它载着我和我的心爱之人，正驶入未来的岁月。她就坐在我身侧，裹得暖暖的抵御寒冷，为自己的获救而满心欢喜，不时抬眼，用那泪光莹莹的眼睛望向我的脸。我一次又一次感到她在哽咽，可我知道那是喜极而泣，不是悲伤。那道咒语终于解开了，她是我的了。我感到纵是天地间所有的鬼魅加在一起，也休想再把她从我身边夺走——尽管每当我掠过一排排树木、忠驹嚼子的叮当声从树间清脆地回响过来时，仍会有一阵轻轻的战栗，沿着我的脊背悄然爬过。
 
 ===Original===
 We rested no more than was absolutely necessary; and in as short a space as ever horse could perform the journey, we reached the Scotch border, and before many more hours had gone over us, Alice was my wife.

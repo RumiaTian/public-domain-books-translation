@@ -386,7 +386,7 @@ The sergeant stared.
 ===Chinese===
 「可是这还能有疑问吗，先生——恕我冒昧——他是溺死的，这还能有疑问吗？」
 
-「我缺的正是这个——一重疑问，仅此而已。一次尸检便可使之尘埃落定。」
+「有的偏偏就是疑问——但也仅止于疑问。一次尸检便可使之尘埃落定。」
 
 ===Original===
 The sergeant hesitated.
@@ -444,7 +444,7 @@ The sergeant’s manner changed.
 “I have my work to attend to; I’m going home. You’ll find me there any time during the evening. And look here, sergeant. I’d rather you said nothing about this. There may be nothing at all in it.”
 
 ===Chinese===
-「我马上去，先生，给总警长挂电话，他若点头，再挂给苏格兰场。您会在哪儿，先生？
+「我马上去，先生，给总警长挂电话，他若点头，再挂给苏格兰场。您会在哪儿，先生？」
 
 「我有本分的事要料理；我要回家了。晚间无论何时，你都能在我家里找到我。还有，警佐，这件事我宁可你只字不提。也许到头来根本就是无事。」
 

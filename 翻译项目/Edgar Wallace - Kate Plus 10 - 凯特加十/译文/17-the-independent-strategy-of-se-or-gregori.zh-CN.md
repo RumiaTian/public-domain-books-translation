@@ -121,9 +121,10 @@ The girl swung round and looked at Michael. How would he take this offer? She kn
 “It is a lot of money,” repeated the Colonel significantly.
 
 ===Chinese===
+
 “我的私事与你无关。”迈克尔平静地说，“我也绝没打算同你讨论。”
 
-“这票买卖值二百五十万，我们十个人份。帮我们脱身，给你将近二十五万。”
+“这票买卖值二百五十万，我们十个人分。帮我们脱身，给你将近二十五万。”
 
 姑娘霍地转身看向迈克尔。他会怎么接这份厚礼？她深知金钱对男人的魔力，尤其是唾手可得的金钱。她屏息等着，紧张得几乎发痛。
 
@@ -309,6 +310,7 @@ She inclined her head.
 They had made her comfortable quarters in what had been once the foreman’s office. She passed through the great sheds slowly and stopped for a moment to look at the powerful engine which stood near the closed doors, a tiny feather of steam at its safety valve, then she went into her room.
 
 ===Chinese===
+
 “这事什么时候——”她找不到话把这句说完。
 
 “普雷瑟斯顿嘛，”格雷戈里说——“哦，眼下还动不了手。我想你也同意，上校。我们必须绝对弄清楚，没人盯他的梢，他手边也没藏着半个伦敦警察厅的人马。明天夜里之前，我什么都不会干。”
@@ -317,4 +319,4 @@ They had made her comfortable quarters in what had been once the foreman’s off
 
 “明白了。”她淡淡地说，接着又道，“我想回房去了。”
 
-他们把原先工头的那间办公室收拾成了她舒适的住处。她缓缓穿过大车间，停了片刻，看了看停在关闭的大门外的那台大功率机车——安全阀上飘着一缕细细的蒸汽——然后走进了自己的房间。
+他们把原先工头的那间办公室收拾成了她舒适的住处。她缓缓穿过大车间，停了片刻，看了看停在紧闭大门旁的那台大功率机车——安全阀上飘着一缕细细的蒸汽——然后走进了自己的房间。

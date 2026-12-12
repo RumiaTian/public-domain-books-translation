@@ -88,7 +88,7 @@ Fuller tapped his fingers on the table. "Come on, you clowns, knock it off and t
 Fuller's eyes narrowed. He knew Arcot was kidding, but he also knew how far Arcot would go when he was kidding—and this sounded like he meant it. Fuller said: "Look, teacher, a man named Einstein said that the velocity of light was tops over two hundred years ago, and nobody's come up with any counter evidence yet. Has the Lord instituted a new speed law?"
 
 ===Chinese===
-"哦，那太遗憾了，"阿科特舒服地靠在椅背上说，"我们很抱歉你这么忙。我们正打算出去看看心宿二（Antares）、参宿四（Betelgeguese）或北极星（Polaris）近距离是什么样子。如果不太无聊的话，我们也许会顺道去仙女座（Andromeda）的大星云模型，或者其他星云看看。你太忙了真可惜；本来你可以帮我们设计飞船，赚点膳宿费的。可惜了。"阿科特忧伤地看着富勒。
+"哦，那太遗憾了，"阿科特舒服地靠在椅背上说，"我们很抱歉你这么忙。我们正打算出去看看心宿二（Antares）、参宿四（Betelguese）或北极星（Polaris）近距离是什么样子。如果不太无聊的话，我们也许会顺道去仙女座（Andromeda）的大星云模型，或者其他星云看看。你太忙了真可惜；本来你可以帮我们设计飞船，赚点膳宿费的。可惜了。"阿科特忧伤地看着富勒。
 
 富勒眯起眼睛。他知道阿科特在开玩笑，但他也知道阿科特开起玩笑来能走多远——而这次听起来他是认真的。富勒说："听着，老师，一个叫爱因斯坦的人两百多年前就说光速是极限了，至今没人拿出任何反证。难道上帝新颁了一条速度法？"
 
@@ -169,7 +169,7 @@ Arcot grinned and lit up his own pipe, joining Wade in an attempt to fill the ro
 
 "Sure," said Fuller. "One was transparent and the other was a perfect reflector. You said they were made of light—photons so greatly condensed that they were held together by their gravitational fields."
 
-"Right. We called them light-metal. But Wade said that was too confusing. With a specific gravity of 103.5, light-metal was certainly not a light metal! So Wade coined a couple of words. *光金属* is the Latin for light, so he named the transparent one lux and the reflecting one relux."
+"Right. We called them light-metal. But Wade said that was too confusing. With a specific gravity of 103.5, light-metal was certainly not a light metal! So Wade coined a couple of words. *Lux* is the Latin for light, so he named the transparent one lux and the reflecting one relux."
 
 "It sounds peculiar," Fuller observed, "but so does every coined word when you first hear it. Go on with your story."
 
@@ -180,7 +180,7 @@ Arcot grinned and lit up his own pipe, joining Wade in an attempt to fill the ro
 
 "当然，"富勒说，"一种是透明的，另一种是完美的反射体。你说它们是由光构成的——光子被极度压缩，以至于靠引力场结合在一起。"
 
-"对。我们管它们叫光金属（light-metal）。但韦德说这太容易混淆了。比重103.5的光金属，肯定不是轻金属！所以韦德造了几个词。*光金属*是拉丁语的'光'，所以他把透明的那种叫lux，反射的那种叫relux。"
+"对。我们管它们叫光金属（light-metal）。但韦德说这太容易混淆了。比重103.5的光金属，肯定不是轻金属！所以韦德造了几个词。*Lux*是拉丁语中的'光'，所以他把透明的那种叫光金属（lux），反射的那种叫反光金属（relux）。"
 
 "听起来很怪，"富勒说，"但每个新造的词第一次听到都很怪。继续说你的故事吧。"
 
@@ -224,7 +224,7 @@ Fuller said nothing; he just looked dazed. He was well beginning to believe that
 
 "环形感应线圈将其所有磁场封闭在内部；环形或'甜甜圈'线圈具有完全封闭的磁场。我们用莫里的原理制造了一个封闭线圈，打算在里面储存几瓦特的功率，看看能保持多久。
 
-"不幸的是，我们犯了个错误，把它接到了城市电线上，每千瓦时四分之一美分的电费花了我们一百五十美元。保险丝到处都烧断了。之后，我们改用光金属板（relux plate）发电机。
+"不幸的是，我们犯了个错误，把它接到了城市电线上，每千瓦时四分之一美分的电费花了我们一百五十美元。保险丝到处都烧断了。之后，我们改用反光金属板（relux plate）发电机。
 
 "不管怎样，这玩意儿能储存大量能量，而且能以同样的方式输出。"
 
@@ -274,6 +274,6 @@ Finally, Wade said: "I think we'll stand a much better chance if we show them a 
 
 "而且，那里有个湖，我们可以稍微回归一下鱼类进化阶段，享受一下。"
 
-"好极了，"阿科特爽快地同意，咧嘴大笑。"而且我们也需要那个湖。城里只有八十五华氏度，因为气垫车在吸收热量驱动分子发动机，但乡下会有九十多度。"
+"好极了，"阿科特爽快地同意，咧嘴大笑。"而且我们也需要那个湖。城里只有八十五华氏度，因为气垫车在吸收热量驱动分子驱动器，但乡下会有九十多度。"
 
 "那就上山去！收拾行李！"

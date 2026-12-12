@@ -28,13 +28,14 @@ Graybeard, following the eyes of the lad, looked out of the window, “Quick, bo
 We leaped over desks, and tumbled over each other as we rushed with impetuous haste to the dining-room. Brush caught up an enormous tin pan, Edwin a milk pail, and I the school triangle; the rest of the boys took tin pans and plates, or whatever they could lay their hands on, and we all ran out into the yard. Warren was already following the humming black cloud, ringing the school-bell with all his might. We caught up with him, and began beating on the tin pans with our knuckles, keeping up a constant yelling like a lot of savages. The noise we made was enough to drive the bees and ourselves insane. It was bedlam let loose. On we went through the barnyard, up the hill, and into the woods, closely following the flying black mass. Three boys carrying small mirrors kept throwing flashes of light into the swarm.
 
 ===Chinese===
+
 灰胡子在椅子里转过身，目光落在那还在呆望窗外的男孩身上。他随即起身，轻步走到沃伦跟前，一把攥住他的肩膀狠狠摇晃，说：“你睡着了？”
 
 “分群！”沃伦憋足了劲要说出的那句话，最后这个词脱口而出。
 
 灰胡子顺着男孩的目光望向窗外，“快，孩子们，去饭厅，能弄响的家伙什么都拿上！”他喊着一跃而起，砰地推开门，人已经不见了。
 
-我们跨过课桌，跌跌撞撞、争先恐后地冲进饭厅。布拉什抓起一只大得吓人的锡盆，埃德温拎了一只奶桶，我拿了学校的报时铁板；其余男孩拿锡盆锡盘，逮着什么拿什么，我们全都跑进院子。沃伦已经跟着那片嗡嗡的黑云去了，正拼命摇着校铃。我们赶上他，开始用指节敲锡盆，不住地嚎叫，活像一群野人。我们闹出的动静足以把蜜蜂和我们自己统统逼疯。简直是打开了疯人院。我们一路穿过牲口院、上山、钻进树林，紧追着那团飞动的黑云。三个男孩拿着小镜子，不停朝蜂群晃出闪光。
+我们跨过课桌，跌跌撞撞、争先恐后地冲进饭厅。布拉什抓起一只大得吓人的锡盆，埃德温拎了一只奶桶，我拿了学校的报时三角铁；其余男孩拿锡盆锡盘，逮着什么拿什么，我们全都跑进院子。沃伦已经跟着那片嗡嗡的黑云去了，正拼命摇着校铃。我们赶上他，开始用指节敲锡盆，不住地嚎叫，活像一群野人。我们闹出的动静足以把蜜蜂和我们自己统统逼疯。简直是打开了疯人院。我们一路穿过牲口院、上山、钻进树林，紧追着那团飞动的黑云。三个男孩拿着小镜子，不停朝蜂群晃出闪光。
 
 ===Original===
 The bees made a straight line for a tall oak, hovered over the end of a high branch, and then settled on it. We gathered around the tree, and continued our unearthly noise until Graybeard, with a box and a saw on his shoulder, and a coil of rope on his arm, came up puffing and all in a perspiration.

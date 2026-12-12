@@ -38,7 +38,7 @@ In silence Stebbins took the cigarette and seated himself with hunched shoulders
 
 「唔，这我可不能全信。」拉巴尔的口气是友善的异议。他用长长的食指拨了拨摊在桌沿上的一只小纸包。「我看你是多挨了一针，可那不是酒，嗯？」
 
-「对喽。」对方有气无力地应道。「我是磕了药。」
+「对喽。」对方有气无力地应道。「我是嗑了药。」
 
 ===Original===
 

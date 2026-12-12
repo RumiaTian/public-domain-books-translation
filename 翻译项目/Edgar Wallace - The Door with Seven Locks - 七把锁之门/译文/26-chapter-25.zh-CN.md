@@ -30,7 +30,7 @@ It was human, at any rate, more human than the thing that had been chasing her.
 The door was opened and she nearly fell through.
 
 ===Chinese===
-“原来如此！”攥着她手腕的手劲松了松。“我来开门。请退后；在我点起灯之前，千万不要动。
+“原来如此！”攥着她手腕的手劲松了松。“我来开门。请退后；在我点起灯之前，千万不要动。”
 
 门开了，她险些一个跟头栽了进去。
 
@@ -92,7 +92,7 @@ She had to wet her dry lips before she replied. She saw his eyes narrow.
 He had a queer, un-English way of framing his sentences, which alone betrayed his foreign origin, for otherwise his English was perfect.
 
 ===Chinese===
-“西比尔·兰斯当？”他说，语气近乎尖利。“你当然就是那位姑娘——多么凑巧！
+“西比尔·兰斯当？”他说，语气近乎尖利。“你当然就是那位姑娘——多么凑巧！”
 
 他遣词造句的路数透着一股古怪的非英国做派，单凭这一点就暴露了他外来人的出身，因为除此之外，他的英语说得无懈可击。
 

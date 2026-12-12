@@ -18,8 +18,6 @@
 > 使官能窒毙于玄想，而万物
 > 皆成子虚。（译注：莎士比亚《麦克白》。）
 
----
-
 ===Original===
 My big bad waif from King’s Lynn had set the tray on his knees and started to wolf the food down. The others were finishing up. Erich, Mark and Kaby were having a quietly furious argument I couldn’t overhear at the end of the bar nearest the bronze chest, and Illy was draped over the piano like a real octopus, listening in.
 
@@ -29,8 +27,6 @@ Beau and Sevensee were pacing up and down near the control divan and throwing ea
 我那位来自金斯林的大号流浪坏小子已经把托盘搁上膝盖，开始狼吞虎咽。其他人也在收尾。埃里希、马克和卡比在离青铜箱顶近的那头吧台边进行一场安静而狂怒的争论，我听不真切，伊尔利则像只正经章鱼似的趴在钢琴上旁听。
 
 博和七观在控制躺椅附近来回踱步，时不时朝对方抛一个词。再过去，布鲁斯和莉莉坐在我们对面的躺椅上，正就什么事谈得恳切。莫德在吧台另一头坐下，织起了毛线——这属于我们为打发派对之间漫长空白而在场所里养成的习惯，同类还有下棋、静饮，或者学用吱吱匣说话。大夫在艺术品廊里东摸西摸，拿起这件放下那件，好歹还站稳着没倒。
-
----
 
 ===Original===
 Lili and Bruce stood up, still gabbing intensely at each other, and Illy began to pick out with one tentacle a little tune in the high keys that didn’t sound like anything on God’s earth. “Where do they get all the energy?” I wondered.
@@ -65,8 +61,6 @@ I could understand the others bouncing around a bit. It was a wonder they didn�
 我认定，自己的感觉就像被人丢进一池水泥，按在水底直到它凝固。
 
 别人多少蹦跶两下，我能理解。他们没一头撞上虚空已是奇迹。莫德似乎挺得最稳；没准她在星际间漫长守望的日子里预过习；再者她比我们所有人都老，连西德也不例外——虽说那个「老」得记成*小写*的。
-
----
 
 ===Original===
 The restless work of the search for the Maintainer had masked the feeling, but now it was beginning to come full force. Before the search, Bruce’s speech and Erich’s interruptions had done a passable masking job too. I tried to remember when I’d first got the feeling and decided it was after Erich had jumped on the bomb, about the time he mentioned poetry. Though I couldn’t be sure. Maybe the Maintainer had been Introverted even earlier, when I’d turned to look at the Ghostgirls. I wouldn’t have known. Nuts!
@@ -112,11 +106,9 @@ Good group thinking probably, to sink differences in the emergency, but that did
 ===Chinese===
 搜查期间，关于它的失踪、或至少它的被内闭，飞过一些相当离奇的猜测：一桩等同于巫术的蛇方科学绝技；蜘蛛最高统帅自上而下对各场所实施的「闭关自守」，没准是对特快室失守的应激，仓促得连警报都来不及发；再有就是晚期宇宙人（Late Cosmicians）之手——那伙神秘的假想存在，据信已成功地把变更战争向未来的延伸挡在了七观纪元之后很远——除非晚期宇宙人正是打变更战争的那一方。
 
-这些猜测绕得远远的，唯独自一点：把我们中的任何一个列为嫌疑人——不管他是蛇方奸细、蜘蛛政治警察，还是——布鲁斯之后，谁知道呢——变更世界某个秘密公安委员会或蜘蛛革命地下的特工，又或者纯粹单干。同样，自打维持器被摸走，对埃里希和布鲁斯两派的分裂，也没有人吱过半个字。
+这些猜测绕得远远的，唯独避开一点：把我们中的任何一个列为嫌疑人——不管他是蛇方奸细、蜘蛛政治警察，还是——布鲁斯之后，谁知道呢——变更世界某个秘密公安委员会或蜘蛛革命地下的特工，又或者纯粹单干。同样，自打维持器被摸走，对埃里希和布鲁斯两派的分裂，也没有人吱过半个字。
 
 兴许是好的集体思维：危难当头，化异见于一炉——可这条管不着我自己怎么想。
-
----
 
 ===Original===
 Who wanted to escape so bad they’d Introvert the Place, cutting off all possible contact and communication either way with the cosmos and running the very big risk of not getting back to the cosmos at all?
@@ -163,8 +155,6 @@ Bruce’s motives seemed so obvious, especially the mortal (or was it immortal?)
 倘若罪犯是我，那我就是疯子，而这恰恰是全案最好的解释。吼——！
 
 布鲁斯的动机显眼得很，尤其是他煽动叛变给自己招来的那种致命——或者说，夺他永生——的危险，以至于他那么久暴露在吧台的众目睽睽之下，简直可惜了。可以肯定，维持器若是在他跳上吧台之前就被内闭，那盏闪烁的蓝灯我们谁都该瞧见了。就此而言，我回头看幽灵少女那会儿也该瞧见——倘若它像西德说的那样工作的话，何况他说自己也从没见过它动真格，只在手册里读到过——噢，皇天！
-
----
 
 ===Original===
 But Bruce didn’t need opportunity, as I’m sure all the males in the Place would have told me right off, because he had Lili to pull the job for him and she had as much opportunity as any of the rest of us. Myself, I have large reservations to this woman-putty-in-the-hands-of-the-man-she-loves-madly theory, but I had to admit there was something to be said for it in this case, and it had seemed quite natural to me when the rest of us had decided, by unspoken agreement, that neither Lili’s nor Bruce’s checks counted when we were hunting for the Maintainer.

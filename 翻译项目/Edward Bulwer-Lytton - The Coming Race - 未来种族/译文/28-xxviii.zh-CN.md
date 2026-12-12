@@ -34,7 +34,8 @@ Taë looked surprised, but there was great tenderness in his voice as he replied
 “The chasm through which you descended! Look round; we stand now on the very place where it yawned. What see you? Only solid rock. The chasm was closed, by the orders of Aph-Lin, as soon as communication between him and yourself was established in your trance, and he learned from your own lips the nature of the world from which you came. Do you not remember when Zee bade me not question you as to yourself or your race? On quitting you that day, Aph-Lin accosted me, and said, ‘No path between the stranger’s home and ours should be left unclosed, or the sorrow and evil of his home may descend to ours. Take with thee the children of thy band, smite the sides of the cavern with your *vril* staves till the fall of their fragments fills up every chink through which a gleam of our lamps could force its way.’ ”
 
 ===Chinese===
-“这是我姐姐的过错或愚妄，”塔伊说，带着几分愠怒，“但她今晨对我父亲说了话；她说过之后，他便把我召了去——我是受命除灭危害公众之性命的那些孩子中的一名首领——他对我说：‘拿起你的弗里尔（vril）杖，去寻那个已使你自己对他心怀亲爱的异乡人。让他的结局毫无痛苦而干脆。’
+
+“这是我姐姐的过错或愚妄，”塔伊说，带着几分愠怒，“但她今晨对我父亲说了话；她说过之后，他便把我召了去——我是受命除灭危害公众之性命的那些孩子中的一名首领——他对我说：‘拿起你的弗里尔（vril）杖，去寻那个已使你自己对他心怀亲爱的异乡人。让他的结局毫无痛苦而干脆。’”
 
 “还有，”我讷讷地说道，一面从那孩子身边退缩——“那么说，你把我这般奸诈地邀诱出来，竟是为了谋害我？不，我不能相信。我不能认为你会犯下这等罪行。”
 
@@ -42,7 +43,7 @@ Taë looked surprised, but there was great tenderness in his voice as he replied
 
 “倘若你的意思是说，因为你姐姐以一种偏爱抬举我——那偏爱犹如孩童对一件新奇玩物所怀的喜爱——我便危害了公众的福祉，那么并无杀我的必要。请容我回到我所别离的那些人们那里去，循着我降下的那道裂罅回去。有你略施援手，我现在便能办到。你呢，凭你双翼之助，能把那根绳索——你拾到的那根，无疑还保存着——系牢在裂罅之内的岩架上。只消做到这一点；只消把我送到我当初降落的地点，我便永远从你们的世界里消失，如同我已跻身死者之列一般确凿。”
 
-“你降下来的那道裂罅！向四下里看看吧；我们此刻正站在它当初豁开大口的地方。你看见了什么？只有坚实的岩石。那道裂罅，奉阿弗-林（Aph-Lin）之命，早在你迷睡之际他与你互通声息、并从你亲口得知你所来自的那个世界的底细时，便已封闭了。你不记得琪（Zee）嘱咐我不要就你自己或你的种族向你盘诘的那一天吗？那天离开你之后，阿弗-林上前与我搭话，说道：‘异乡人的家与我们之间，任何通路都不得留而不闭，否则他家的悲苦与邪恶便可能降到我们头上。带上你那一班的孩子们，用你们的弗里尔杖击打洞窟的两壁，直到崩落的碎块填满每一道缝隙，不叫我们灯火的一缕微光还能强行透过。’
+“你降下来的那道裂罅！向四下里看看吧；我们此刻正站在它当初豁开大口的地方。你看见了什么？只有坚实的岩石。那道裂罅，奉阿弗-林（Aph-Lin）之命，早在你迷睡之际他与你互通声息、并从你亲口得知你所来自的那个世界的底细时，便已封闭了。你不记得琪（Zee）嘱咐我不要就你自己或你的种族向你盘诘的那一天吗？那天离开你之后，阿弗-林上前与我搭话，说道：‘异乡人的家与我们之间，任何通路都不得留而不闭，否则他家的悲苦与邪恶便可能降到我们头上。带上你那一班的孩子们，用你们的弗里尔杖击打洞窟的两壁，直到崩落的碎块填满每一道缝隙，不叫我们灯火的一缕微光还能强行透过。’”
 
 ===Original===
 As the child spoke, I stared aghast at the blind rocks before me. Huge and irregular, the granite masses, showing by charred discolouration where they had been shattered, rose from footing to rooftop; not a cranny!

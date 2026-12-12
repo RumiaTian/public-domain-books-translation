@@ -50,7 +50,7 @@ Fulk growled.
 
 富尔克低吼一声。
 
-“小伤，小伤——嘿，你这笨手笨脚的蠢货，给我当心些！”医士一碰着他，他就吼了起来，“我瞧见你和马尔瓦莱（Malvallet）对上了，西蒙。是哪儿来的疯劲？”
+“小伤，小伤——嘿，你这笨手笨脚的蠢货，给我当心些！”医士一碰着他，他就吼了起来，“我瞧见你守在马尔瓦莱（Malvallet）身旁，西蒙。是哪儿来的疯劲？”
 
 “没有疯劲。”西蒙简短地说。他用没戴铁手套的那只手解下头盔，往桌上一扔。“大人，您何时离开战场的？”
 
@@ -245,8 +245,6 @@ Simon looked at him thoughtfully.
 西蒙若有所思地看着他。
 
 “并非如此。不过有一点，算我欠你的：只要我还住在你的屋檐下，我就不会称马尔瓦莱为朋友。”
-
----
 
 ===Original===
 They left Shrewsbury with the King, two days later, and went south with him until they had to branch off to reach Cambridge. Fulk’s losses had been few, and in place of Vincent was Simon, who proved himself to be so thoroughly equal to his task that Fulk remarked that Vincent’s death was more of a blessing than a curse.

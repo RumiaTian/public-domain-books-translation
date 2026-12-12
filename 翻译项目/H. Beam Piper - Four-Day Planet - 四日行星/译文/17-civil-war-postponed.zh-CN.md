@@ -76,7 +76,7 @@ It was my turn to nod. On that, Dad had a point. I said something about getting 
 Tom and Joe Kivelson had left already, to round up the scattered Javelin crew for fire fighting. The attack on the Municipal Building and on Hunters’ Hall had been postponed, but it wasn’t going to be abandoned. Oscar and Professor Hartzenbosch and Dad and a couple of others were planning some sort of an observation force of a few men for each place, until the fire had been gotten out or under control. Glenn Murell decided he’d go out with me, at least as far as the fire, so we went down to the vehicle port and got the jeep out. Main City Level Broadway was almost deserted; everybody had gone down below where the excitement was. We started down the nearest vehicle shaft and immediately got into a jam, above a lot of stuff that was going into the shaft from the First Level Down, mostly manipulators and that sort of thing. There were no police around, natch, and a lot of volunteers were trying to direct traffic and getting in each other’s way. I got some views with the jeep camera, just to remind any of the public who needed reminding what our city administration wasn’t doing in an emergency. A couple of pieces of apparatus, a chemical tank and a pumper marked **salamander volunteer fire company no. 3** came along, veered out of the jam, and continued uptown.
 
 ===Chinese===
-汤姆（Tom）和乔·基维尔森（Joe Kivelson）早已动身，去把散在各处的标枪号（*Javelin*）船员召集来救火。进攻市政大楼和猎手会堂的计划是推迟了，但绝不打算作罢。奥斯卡、哈岑博施教授（Professor Hartzenbosch）、爸爸，还有另外几位，正筹划组织某种监视队，每处派上几个人守着，直到大火扑灭或得到控制。格伦·穆雷尔（Glenn Murell）决定跟我一道出去，至少到火场那儿，于是我们下到车辆港，把吉普车开了出来。主城层的百老汇大街几乎空无一人；人都下到底下凑热闹去了。我们驶进最近的车辆竖井，立刻堵了个正着——底下大批东西正从下第一层（First Level Down）往竖井里涌，多是些操纵机（manipulator）之类的家伙。周围照例连个警察的影子也没有，一群志愿者忙着指挥交通，互相碍手碍脚。我用吉普车上的摄影机拍了几组画面，好提醒公众里那些需要提醒的人：紧急关头我们的市政当局都干了些什么——或者不如说，没干什么。一两件装备——一辆化学药剂罐车和一台水泵车，车身漆着**蝾螈志愿消防队第三分队**（salamander volunteer fire company no. 3）的字样——驶了过来，拐出堵塞的车流，继续朝城那头开去。
+汤姆（Tom）和乔·基维尔森（Joe Kivelson）早已动身，去把散在各处的标枪号（*Javelin*）船员召集来救火。进攻市政大楼和猎手会堂的计划是推迟了，但绝不打算作罢。奥斯卡、哈岑博施教授（Professor Hartzenbosch）、爸爸，还有另外几位，正筹划组织某种监视队，每处派上几个人守着，直到大火扑灭或得到控制。格伦·穆雷尔（Glenn Murell）决定跟我一道出去，至少到火场那儿，于是我们下到车辆门廊，把吉普车开了出来。主城层的百老汇大街几乎空无一人；人都下到底下凑热闹去了。我们驶进最近的车辆竖井，立刻堵了个正着——底下大批东西正从下第一层（First Level Down）往竖井里涌，多是些操纵机（manipulator）之类的家伙。周围照例连个警察的影子也没有，一群志愿者忙着指挥交通，互相碍手碍脚。我用吉普车上的摄影机拍了几组画面，好提醒公众里那些需要提醒的人：紧急关头我们的市政当局都干了些什么——或者不如说，没干什么。一两件装备——一辆化学药剂罐车和一台水泵车，车身漆着**蝾螈志愿消防队第三分队**（salamander volunteer fire company no. 3）的字样——驶了过来，拐出堵塞的车流，继续朝城那头开去。
 
 ===Original===
 “If they know another way down, maybe we’d better follow them,” Murell suggested.
@@ -144,7 +144,7 @@ All this conversation we had been screaming into each other’s ears, in the mid
 Bottom Level Broadway was a frightful mess, and I realized that we had come down right between two units of the city power plant, big mass-energy converters. The street was narrower than above, and ran for a thousand yards between ceiling-high walls, and everything was bottlenecked together. I took the jeep up till we were almost scraping the ceiling, and Murell, who had seen how the audiovisual was used, took over with it while I concentrated on inching forward. The noise was even worse down here than it had been above; we didn’t attempt to talk.
 
 ===Chinese===
-底层的百老汇大街乱得吓人，我这才发觉，我们恰好降落在城市电厂两大机组之间——那是两台硕大的质能转换器。街道比上面的窄，在齐天花板高的两壁之间绵延一千码，所有东西都挤作一团。我把吉普车往上开到几乎蹭着天花板，穆雷尔已看会了那套视听设备的用法，接手操作，我则专心致志地一点一点往前蹭。这底下的噪音比上面还要糟；我们索性不作交谈的打算了。
+底层的百老汇大街乱得吓人，我这才发觉，我们恰好降落在城市电厂两大机组之间——那是两台硕大的质能转换炉。街道比上面的窄，在齐天花板高的两壁之间绵延一千码，所有东西都挤作一团。我把吉普车往上开到几乎蹭着天花板，穆雷尔已看会了那套视听设备的用法，接手操作，我则专心致志地一点一点往前蹭。这底下的噪音比上面还要糟；我们索性不作交谈的打算了。
 
 ===Original===
 Finally, by impudence and plain foolhardiness, I got the jeep forward a few hundred yards, and found myself looking down on a big derrick with a fifty-foot steel boom tipped with a four-clawed grapple, shielded in front with sheet steel like a gun shield. It was painted with the emblem of the Hunters’ Cooperative, but the three men on it looked like shipyard workers. I didn’t get that, at all. The thing had been built to handle burning wax, and was one of three kept on the Second Level Down under Hunters’ Hall. I wondered if Bish Ware had found a way for a gang to get in at the bottom of Hunters’ Hall. I simply couldn’t see Steve Ravick releasing equipment to fight the fire his goons had started for him in the first place.
@@ -174,7 +174,7 @@ I looked up ahead, rising to the ceiling again, and saw what was the matter. It 
 “Yes. What’s that two-em-dashed thing up ahead, one of the harbor dredgers?”
 
 ===Chinese===
-我朝前望去，车流又涨到天花板了，也看出了症结所在。那是港滨开来的一艘挖泥船——其实就是一台水下铲斗挖泥机，平日用来防止水湾和内航道淤沙。它堵在那儿我毫不意外；我是奇怪他们怎么会把它开到城里这么远的地方来。我拍下了几个镜头，然后摘下无线电的手持话筒。接的是胡利奥·库巴诺夫（Julio Kubanoff）。
+我再次升到顶棚高度，朝前望去，也看出了症结所在。那是港滨开来的一艘挖泥船——其实就是一台水下铲斗挖泥机，平日用来防止水湾和内航道淤沙。它堵在那儿我毫不意外；我是奇怪他们怎么会把它开到城里这么远的地方来。我拍下了几个镜头，然后摘下无线电的手持话筒。接的是胡利奥·库巴诺夫（Julio Kubanoff）。
 
 「我发回去的东西你都收到了？」我问。
 

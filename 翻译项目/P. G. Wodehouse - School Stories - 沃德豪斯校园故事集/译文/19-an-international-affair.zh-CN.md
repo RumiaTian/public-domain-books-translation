@@ -178,8 +178,6 @@ They walked on without further conversation. Dunstable’s brain was working fas
 
 两人再没交谈，径直往前走。邓斯特布尔的脑子开足了马力。他有了一个点子，正忙着把它孵化成形。
 
----
-
 ===Original===
 
 The manager of the Wrykyn Branch of Ring’s Come-one Come-all Stores stood at the entrance to his shop on the following afternoon spitting with energy and precision on to the pavement—he was a freeborn American citizen—and eyeing the High Street as a monarch might gaze at his kingdom. He had just completed a highly satisfactory report to headquarters, and was feeling contented with the universe, and the way in which it was managed. Even in the short time since the opening of the store he had managed to wake up the sluggish Britishers as if they had had an electric shock.
@@ -409,8 +407,6 @@ Chadwick’s face was a delicate green.
 查德威克的脸呈现出一种雅致的绿。
 
 「我看，」邓斯特布尔说，「这东西……是……下了毒的。我……」
-
----
 
 ===Original===
 

@@ -148,7 +148,7 @@ Nevertheless I managed to slip it on while he was debating what to do with my wa
 "*Haw-haw-haw!*"
 
 ===Chinese===
-"啊——哈——哈！"
+"哈哈哈！"
 
 ===Original===
 Thus he commented on his new feat, but it was also a reminder to me, a trifle cruel, that he was not my boy. After all, you see, Mary had not given him the whole of his laugh. The watch said that five and twenty minutes had passed, and looking out I saw Irene at one end of the street staring up at my window, and at the other end Mary's husband staring up at my window, and beneath me Mary staring up at my window. They had all broken their promise.
@@ -178,7 +178,7 @@ But no sooner was he in my arms than I seemed to see Mary and her husband and Ir
 I watched David to see what he thought of it, and he had not yet made up his mind. Strange to say, I no longer felt shy. I was grown suddenly indifferent to public comment, and my elation increased when I discovered that I was being pursued. They drew a cordon round me near Margot Meredith's tree, but I broke through it by a strategic movement to the south, and was next heard of in the Baby's Walk. They held both ends of this passage, and then thought to close on me, but I slipped through their fingers by doubling up Bunting's Thumb into Picnic Street. Cowering at St. Govor's Well, we saw them rush distractedly up the Hump, and when they had crossed to the Round Pond we paraded gaily in the Broad Walk, not feeling the tiniest bit sorry for anybody.
 
 ===Chinese===
-我看着大卫，想知道他对此有何感想，可他还没拿定主意。说来奇怪，我不再感到害羞了。我突然对旁人的议论变得毫不在意，而当我发现自己正被人追赶时，反而更加兴高采烈了。他们在玛戈特·梅雷迪思（Margot Meredith）的树附近把我围了起来，但我向南发起了一次战略突围，随即有人在"宝贝步道"（Baby's Walk）里发现了我们。他们守住了这条通道的两端，正想对我合围，我却一个急转弯，从"邦廷的大拇指"（Bunting's Thumb）钻进了"野餐街"（Picnic Street）。我们在"圣戈弗井"（St. Govor's Well）旁蜷缩了一会儿，看见他们慌慌张张地冲上"驼背"（Hump），等他们穿过小径来到"圆形池塘"（Round Pond）时，我们已经在"宽阔步道"（Broad Walk）上欢快地巡游了，心里对任何人都没有丝毫的愧疚。
+我看着大卫，想知道他对此有何感想，可他还没拿定主意。说来奇怪，我不再感到害羞了。我突然对旁人的议论变得毫不在意，而当我发现自己正被人追赶时，反而更加兴高采烈了。他们在玛戈特·梅雷迪思（Margot Meredith）的树附近把我围了起来，但我向南发起了一次战略突围，随即有人在"婴儿步道"（Baby's Walk）里发现了我们。他们守住了这条通道的两端，正想对我合围，我却一个急转弯，从"邦廷的大拇指"（Bunting's Thumb）钻进了"野餐街"（Picnic Street）。我们在"圣戈弗井"（St. Govor's Well）旁蜷缩了一会儿，看见他们慌慌张张地冲上"驼背"（Hump），等他们穿过小径来到"圆池"（Round Pond）时，我们已经在"宽道"（Broad Walk）上欢快地巡游了，心里对任何人都没有丝毫的愧疚。
 
 ===Original===
 Here, however, it gradually came into David's eyes that, after all, I was a strange man, and they opened wider and wider, until they were the size of my medals, and then, with the deliberation that distinguishes his smile, he slowly prepared to howl. I saw all his forces gathering in his face, and I had nothing to oppose to them; it was an unarmed man against a regiment.
@@ -196,7 +196,7 @@ Even then I did not chide him. He could not know that it was I who had dropped t
 I think I must have stepped over a grateful fairy at that moment, for who else could have reminded me so opportunely of my famous manipulation of the eyebrows, forgotten since I was in the fifth form? I alone of boys had been able to elevate and lower my eyebrows separately; when the one was climbing my forehead the other descended it, like the two buckets in the well.
 
 ===Chinese===
-我想那一刻我一定踩到了一位感恩的仙女，否则谁会如此及时地提醒我那套著名的眉毛操——那是我自从上了五年级以后就忘了的？在所有男孩中，唯有我能够让两道眉毛分别上下运动；当一道眉毛攀上额头时，另一道正降下来，就像井里的两只水桶。
+我想那一刻我一定踩到了一位感恩的仙子，否则谁会如此及时地提醒我那套著名的眉毛操——那是我自从上了五年级以后就忘了的？在所有男孩中，唯有我能够让两道眉毛分别上下运动；当一道眉毛攀上额头时，另一道正降下来，就像井里的两只水桶。
 
 ===Original===
 Most diffidently did I call this accomplishment to my aid now, and immediately David checked his forces and considered my unexpected movement without prejudice. His face remained as it was, his mouth open to emit the howl if I did not surpass expectation. I saw that, like the fair-minded boy he has always been, he was giving me my chance, and I worked feverishly, my chief fear being that, owing to his youth, he might not know how marvellous was this thing I was doing. It is an appeal to the intellect, as well as to the senses, and no one on earth can do it except myself.

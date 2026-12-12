@@ -32,7 +32,7 @@ Every paradise has its serpent, however, and this one is so infested by mosquito
 “The Baltic! You never told us you were within driving distance? How *heavenly* to get a breath of sea air on a day like this! The very *thought* puts new life into one! And how *delightful* to see the Baltic! Oh, *please* take us!” And then I take them.
 
 ===Chinese===
-「波罗的海！您从没说过您家坐车就到海边？这样的天气能吸一口海风，多「如登天堂」啊！光是想一想就让人精神焕发！还能亲眼看看波罗的海，多「令人心醉」！哦，千万「求您」带我们去！」于是我就带他们去。
+「波罗的海！您从没说过您家坐车就到海边？这样的天气能吸一口海风，多*如登天堂*啊！光是想一想就让人精神焕发！还能亲眼看看波罗的海，多*令人心醉*！哦，千万*求您*带我们去！」于是我就带他们去。
 
 ===Original===
 But on a brilliant winter’s day my conscience is as clear as the frosty air itself, and yesterday morning we started off in the gayest of spirits, even Minora being disposed to laugh immoderately on the least provocation. Only our eyes were allowed to peep out from the fur and woollen wrappings necessary to our heads if we would come back with our ears and noses in the same places they were in when we started, and for the first two miles the mirth created by each other’s strange appearance was uproarious—a fact I mention merely to show what an effect dry, bright, intense cold produces on healthy bodies, and how much better it is to go out in it and enjoy it than to stay indoors and sulk. As we passed through the neighbouring village with cracking of whip and jingling of bells, heads popped up at the windows to stare, and the only living thing in the silent, sunny street was a melancholy fowl with ruffled feathers, which looked at us reproachfully, as we dashed with so much energy over the crackling snow.
@@ -103,7 +103,7 @@ This coachman, Peter by name, is seventy years old, and was born on the place, a
 I don’t know whether all nightingales do this, or if it is peculiar to this particular spot. When they have sung it once, they clear their throats a little, and hesitate, and then do it again, and it is the prettiest little song in the world. How could I indulge my passion for these drives with their pauses without Peter? He is so used to them that he stops now at the right moment without having to be told, and he is ready to drive me all night if I wish it, with no sign of anything but cheerful willingness on his nice old face. The Man of Wrath deplores these eccentric tastes, as he calls them, of mine; but has given up trying to prevent my indulging them because, while he is deploring in one part of the house, I have slipped out at a door in the other, and am gone before he can catch me, and have reached and am lost in the shadows of the forest by the time he has discovered that I am nowhere to be found.
 
 ===Chinese===
-这位车夫名叫彼得，年届七十，生在庄园，为庄园的主人们赶了五十年车；我喜爱他，几乎同喜爱那座日晷不相上下；真的，没有他我真不知如何是好，因为他看上去完完全全理解并赞许我的趣味和心愿。只要我想走的路，再长再难，马也不嫌；只要我想去的地方，再远也到得了；只要我愿意出门，再坏的天气路况也拦不住：对我的种种提议，他一概报以最爽快的欣然，把愤怒之人提出的异议一一抹平，而愤怒之人酬谢他殷勤伺候我之热忱的方式，是称他一声老驴（alter Esel）。夏天晴朗的傍晚，我爱独自晚归，驱车穿行在香气氤氲的森林里，行到幽暗处便停下，静静坐着，听夜莺在一阵阵咯咯的过门之后，把那支小曲一遍遍重唱；若无夜莺，便听那奇妙的寂静，让它的福泽沁入我灵魂深处。这一带森林里的夜莺唱的都是同一支曲子，同一个调（降E调）。
+这位车夫名叫彼得，年届七十，生在庄园，为庄园的主人们赶了五十年车；我喜爱他，几乎同喜爱那座日晷不相上下；真的，没有他我真不知如何是好，因为他看上去完完全全理解并赞许我的趣味和心愿。只要我想走的路，再长再难，马也不嫌；只要我想去的地方，再远也到得了；只要我愿意出门，再坏的天气路况也拦不住：对我的种种提议，他一概报以最爽快的欣然，把愤怒之人提出的异议一一抹平，而愤怒之人酬谢他殷勤伺候我之热忱的方式，是称他一声老驴（alter Esel）。夏天晴朗的傍晚，我爱独自晚归，驱车穿行在香气氤氲的森林里，行到幽暗处便停下，静静坐着，听夜莺在一阵阵咯咯的过门之后，把那支小曲一遍遍重唱；若无夜莺，便听那奇妙的寂静，让它的福泽沁入我灵魂深处。这一带森林里的夜莺唱的都是同一支曲子，同一个调（降E调）（原书此处为乐谱插图：3/8拍四小节简短旋律）。
 
 我不知道是否所有的夜莺都这样，还是这地方独有。它们唱过一遍，清了清嗓子，踌躇一下，再来一遍，那是世界上最可爱的小曲。没有彼得，我这份带着驻足流连的驾车癖好如何满足得了？他已惯熟了这些，如今不必吩咐，就会在恰当的时刻停车；只要我愿意，他随时备好赶我走一整夜，那张和善的老脸上除却乐意的神色，别无他样。愤怒之人把我这些癖好——他这么称呼——叹为怪癖；可他已放弃阻拦我纵情了，因为每当他在房子的这一头叹惋，我早已从那一头的门溜了出去，他还没追上，人已没影，等他发现我无处可寻时，我已到了森林的暗影里，融于其中。
 
@@ -111,7 +111,7 @@ I don’t know whether all nightingales do this, or if it is peculiar to this pa
 The brightness of Peter’s perfections are sullied however by one spot, and that is, that as age creeps upon him, he not only cannot hold the horses in if they don’t want to be held in, but he goes to sleep sometimes on his box if I have him out too soon after lunch, and has upset me twice within the last year—once last winter out of a sleigh, and once this summer, when the horses shied at a bicycle, and bolted into the ditch on one side of the *chaussée* (German for high road), and the bicycle was so terrified at the horses shying that it shied too into the ditch on the other side, and the carriage was smashed, and the bicycle was smashed, and we were all very unhappy, except Peter, who never lost his pleasant smile, and looked so placid that my tongue clave to the roof of my mouth when I tried to make it scold him.
 
 ===Chinese===
-然而，彼得完美品性的光辉上有一个污点：随着年岁悄悄爬上他，马若不肯收住，他不但勒不住，而且倘若我午饭后过早唤他出车，他有时会在车座上打瞌睡；过去一年里他已把我翻出去两回——一回是去年冬天，从雪橇里；一回是今年夏天，马见了自行车受惊，一头窜进大路（chaussée，法语借词，德语也用）这一边的沟里，那自行车被马一惊也受了惊，闪进了另一边的沟，马车摔烂了，自行车也摔烂了，我们全都很难过，唯独彼得例外，他脸上那愉快的微笑始终不褪，神情安详得叫我想斥责他时，舌头都粘在了上膛。
+然而，彼得完美品性的光辉上有一个污点：随着年岁悄悄爬上他，马若不肯收住，他不但勒不住，而且倘若我午饭后过早唤他出车，他有时会在车座上打瞌睡；过去一年里他已把我翻出去两回——一回是去年冬天，从雪橇里；一回是今年夏天，马见了自行车受惊，一头窜进大路（chaussée，法语借词，德语也用）这一边的沟里，那自行车被马一惊也受了惊，闪进了另一边的沟，马车摔烂了，自行车也摔烂了，我们全都很难过，唯独彼得例外，他脸上那愉快的微笑始终不褪，神情安详得叫我想斥责他时，舌头都粘在了上颚。
 ===Original===
 “But I should think he ought to have been *thoroughly* scolded on an occasion like that,” said Minora, to whom I had been telling this story as we wandered on the yellow sands while the horses were being put in the sleigh; and she glanced nervously up at Peter, whose mild head was visible between the bushes above us. “Shall we get home before dark?” she asked.
 
@@ -128,7 +128,7 @@ The sun had altogether disappeared behind the pines and only the very highest of
 Irais laughed. “You are growing quite amusing, Miss Minora,” she said.
 
 ===Chinese===
-「可依我看，那样的场合他「理应」挨一顿痛骂。」米诺拉说——套马的当儿，我们在黄色的沙地上漫步，我正给她讲这段故事；她不安地抬头瞥了一眼彼得，他那颗温顺的脑袋在我们上方的灌木间露出。「我们天黑前能到家吗？」她问。
+「可依我看，那样的场合他*理应*挨一顿痛骂。」米诺拉说——套马的当儿，我们在黄色的沙地上漫步，我正给她讲这段故事；她不安地抬头瞥了一眼彼得，他那颗温顺的脑袋在我们上方的灌木间露出。「我们天黑前能到家吗？」她问。
 
 太阳已完全没入松林背后，只剩最高处的几小片云还是粉的；海面上雾气悄悄爬起，渔船的帆已转成暗褐色；一行大雁嘎嘎高叫着掠过月轮。
 
@@ -168,7 +168,7 @@ Peter, however, behaved beautifully on the way home, and Irais and I at least we
 
 不过，彼得在归路上表现得无可挑剔，至少伊蕾斯和我回去时快活到了极点：每当疾驰着掠过一条长长的林荫道的尽头，西天全部的壮丽便不时朝我们闪现，待它们褪尽之后，头顶那一窄条黑色天空里又缀满万千星子。天气冷得刺骨，米诺拉沉默着，全无六小时前同我们一同欢笑的意思了。
 
-「『你玩得开心吗，米诺拉小姐？』伊蕾斯问道；这时我们已驶出森林，上了大路（chaussée），我们村前面那座村子的灯火在远处闪烁。
+「你玩得开心吗，米诺拉小姐？」伊蕾斯问道；这时我们已驶出森林，上了大路（chaussée），我们村前面那座村子的灯火在远处闪烁。
 
 「你猜现在有几度？」米诺拉用这一句答了那一问。
 
@@ -210,7 +210,7 @@ The lights from my energetic friend’s *Schloss* shone brightly down upon us as
 
 「可我不能冷不丁带个陌生姑娘闯到她家，」我抗议道；「我们的交情也远远没亲密到可以领我所有的客人去见她的地步。」
 
-「你要看人家的内宅做什么？」伊蕾斯问。「我可以讲给你听它什么样；你若是去了，没人会搭理你；你若是发问，还记起笔记来，那位好夫人会用最坦率的惊愕瞪着你，心想伊丽莎白领了个年轻疯子出来放风。「不是人人」都像伊丽莎白这样有耐性的。」伊蕾斯补上一句，急着要报旧怨。
+「你要看人家的内宅做什么？」伊蕾斯问。「我可以讲给你听它什么样；你若是去了，没人会搭理你；你若是发问，还记起笔记来，那位好夫人会用最坦率的惊愕瞪着你，心想伊丽莎白领了个年轻疯子出来放风。*不是人人*都像伊丽莎白这样有耐性的。」伊蕾斯补上一句，急着要报旧怨。
 
 「为你我什么都肯做，米诺拉小姐，」我说，「唯独这个不成。」
 ===Original===
@@ -227,7 +227,7 @@ The lights from my energetic friend’s *Schloss* shone brightly down upon us as
 Minora’s eyes rolled doubtfully first at me then at Irais from the depths of her head-wrappings; they are large eyes with long dark eyelashes, and far be it from me to deny that each eye taken by itself is fine, but they are put in all wrong.
 
 ===Chinese===
-「倘若我们去，」伊蕾斯说，「伊丽莎白和我将被以隆重的礼节安置在沙发上，沙发前是一张擦得锃亮的大椭圆桌，正中一块钩针编织垫——它正中「确实」有块钩针垫，对吧？」我点头。「而你呢，将坐在沿桌子另一侧、与沙发面对面排开的四把矮胖、缀满纽扣和流苏的小红椅中的一把上。它们「确实」是红的吧，伊丽莎白？」我又点头。「地板漆成黄色，除了沙发前一块小毯，没有地毯。墙纸是深巧克力色，近乎黑；这是为了用上多年之后脏了也看不出来，房间便不必翻新。脏同恶一样，你明白吗，米诺拉小姐——它在那里从不打紧；只有当它显形显到人人都看得见时，我们才为它害臊。高高的四壁间隔着摆椅子和顶上带灯的橱柜，一个墙角立着一座白色的大冷炉子——还是彩釉陶的来着？」她转向我问。
+「倘若我们去，」伊蕾斯说，「伊丽莎白和我将被以隆重的礼节安置在沙发上，沙发前是一张擦得锃亮的大椭圆桌，正中一块钩针编织垫——它正中*确实*有块钩针垫，对吧？」我点头。「而你呢，将坐在沿桌子另一侧、与沙发面对面排开的四把矮胖、缀满纽扣和流苏的小红椅中的一把上。它们*确实*是红的吧，伊丽莎白？」我又点头。「地板漆成黄色，除了沙发前一块小毯，没有地毯。墙纸是深巧克力色，近乎黑；这是为了用上多年之后脏了也看不出来，房间便不必翻新。脏同恶一样，你明白吗，米诺拉小姐——它在那里从不打紧；只有当它显形显到人人都看得见时，我们才为它害臊。高高的四壁间隔着摆椅子和顶上带灯的橱柜，一个墙角立着一座白色的大冷炉子——还是彩釉陶的来着？」她转向我问。
 
 「不，是白色的。」
 
@@ -325,6 +325,6 @@ We said nothing—there was nothing to be said.
 
 「你那个英格兰，想必是片幸福的乐土。」过了一会儿，伊蕾斯叹口气说——一幅极乐的图景无疑正在她脑海里展开：满地的洗衣妇，还有身手敏捷、直扑门把手的绅士们。
 
-「至少，它是一片「干净」的土地。」米诺拉答。
+「至少，它是一片*干净*的土地。」米诺拉答。
 
-「「我」可不想去住在那儿。」我说——我们已经驶到屋前，仰望它那可爱的老西山墙时，雾和雨伞的记忆涌上心头，我感到，我要的就是在这里生、在这里死，世上再没有第二个女人比伊丽莎白更幸福了。
+「*我*可不想去住在那儿。」我说——我们已经驶到屋前，仰望它那可爱的老西山墙时，雾和雨伞的记忆涌上心头，我感到，我要的就是在这里生、在这里死，世上再没有第二个女人比伊丽莎白更幸福了。

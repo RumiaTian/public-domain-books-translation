@@ -17,10 +17,10 @@ Cheerful and hopeful, he set off and in a few minutes was once more seated in hi
 他兴冲冲地满怀希望出了门，几分钟后又在自己办公室里落了座。案头正有一封便函等着他，是不久前专人递到的。他急急撕开封皮，只见上面写道：
 
 > 「敬启者——就台端查询若干纸币一事，谨奉告如下：英格兰银行（Bank of England）十镑纸币两张，号码 A/V 173258 W 与 N/L 386427 P，已于今日停业前不久存入本分行。敝行柜员幸而几乎当即记下了号码，他认为——虽不敢说十拿九稳——存票者系本市一位菲茨乔治上校（Colonel FitzGeorge），住址为温莎路（Windsor Road）奥克兰兹（Oaklands）。
-> 「兹托敝行一职员带上此函，其人今日下午恰因事进伦敦。
-> 「专此奉复，顺颂台祺
-> 「赫伯特·欣克斯顿（Herbert Hinckston）谨上
-> 「经理」
+> 兹托敝行一职员带上此函，其人今日下午恰因事进伦敦。
+> 专此奉复，顺颂台祺
+> 赫伯特·欣克斯顿（Herbert Hinckston）谨上
+> 经理」
 
 ===Original===
 French received this information with a feeling of delight which speedily changed to misgiving. At first sight what could be more valuable to his quest than the discovery of some of the stolen notes? And yet when he considered that these had been passed in by an army man residing in Reading, the doubt immediately insinuated itself that here also might be a promising clue which would lead to nothing. Obviously, if this Colonel FitzGeorge had indeed paid in the notes, it did not at all follow that he was the thief, or even that he had obtained them from the thief. Before they reached the bank in Reading they might have passed through a dozen hands.
@@ -38,7 +38,7 @@ He ran down through the great building, and hailing a taxi, was driven to the te
 
 他抄起一册《布拉德肖》。不错，当晚还来得及动身。8:10 有一班车从帕丁顿开出，9:00 之前便能把他送到雷丁。
 
-他一路疾行穿过那座大楼，扬手招呼了一辆出租车，直驱火车站。赶上车时离发车还富余一分钟；九点前不大一会儿，他已在雷丁大西部车站外，同一名字出租车司机搭上了话。
+他一路疾行穿过那座大楼，扬手招呼了一辆出租车，直驱火车站。赶上车时离发车还富余一分钟；九点前不大一会儿，他已在雷丁大西部车站外，同一名出租车司机搭上了话。
 
 ===Original===
 “Yessir,” the man assured him, “I know the ’ouse. Ten minutes’ drive out along the Windsor Road.”
@@ -196,11 +196,11 @@ Stowing the photograph and the note away in his pocketbook, French returned to t
 He disembarked at Calais, passed through the customs, and took his seat in the Lötschberg-Simplon express with true British disapproval of all that he saw. But later the excellent dinner served while the train ran through the pleasant country between Abbeville and Amiens brought him to a more acquiescent mood, and over a good cigar and a cup of such coffee as he had seldom before tasted, he complacently watched day fade into night. About half-past six o’clock next morning he followed the example of his countless British predecessors, and climbed down on the long platform at Bale to drink his morning coffee. Then again on through scenery of growing interest, past Bern to Spiez, where he found the Lake of Thun really had the incredible colouring he had so often scoffed at, but secretly admired, in the Swiss posters he had seen in London. Finally, after crawling round the loops on the side of the Frütigen valley, the train stopped at Kandesteg, and bag in hand he descended to the platform. A porter with the name “Bellevue” on his cap caught his eye, and a short drive brought him to the hotel.
 
 ===Chinese===
-这一着同样走了运。那人赶到时，菲茨乔治上校恰好正要动身来雷丁。他把弗伦奇的原条奉还，条上横添了一行遒劲的男子笔迹：「博塞茹尔。B. L. 菲茨乔治。」
+这一着同样走了运。那人赶到时，菲茨乔治上校恰好正要动身来雷丁。他把弗伦奇的原条奉还，条上横添了一行遒劲的男子笔迹：「博塞茹尔。B·L·菲茨乔治。」
 
 弗伦奇把照片和便条收进记事夹，返回伦敦，当天下午 2:00 便从维多利亚车站动身，第二度赴欧陆公干。先前他去法国和德国，瑞士却从未到过，正巴望着一睹那个国度几处奇绝的山岳风光。
 
-他在加来下了船，过了海关，在勒奇—辛普朗快车（Lötschberg-Simplon express）里落座，以地道的英国人做派，对沿途所见一概投以不满。可后来，火车穿行在阿布维尔（Abbeville）与亚眠（Amiens）之间的宜人乡野之间，车上一顿出色的晚餐把他劝得回心转意；就着一支好雪茄、一杯平生少尝的咖啡，他怡然看着白昼渐渐沉入夜色。次日清晨六点半前后，他步着无数英国前辈的后尘，在巴塞尔（Bale）长长的月台上跳下车去喝早晨的咖啡。再往前，景致越发耐看：过伯尔尼抵施皮茨，他发觉图恩湖果真泛着那种教人不敢置信的颜色——他在伦敦见过的瑞士招贴画上，曾几度对此撇嘴，心底里却暗暗艳羡。末了，火车绕着弗吕蒂根（Frütigen）谷侧的盘道兜转而下，停在坎德施泰格；他提着提包走下月台，一顶帽子缀着「贝尔维尤」字样的搬运工入了他的眼，短短一程车便把他送到了酒店。
+他在加来下了船，过了海关，在勒奇—辛普朗快车（Lötschberg-Simplon express）里落座，以地道的英国人做派，对沿途所见一概投以不满。可后来，火车穿行在阿布维尔（Abbeville）与亚眠（Amiens）之间的宜人乡野之间，车上一顿出色的晚餐把他劝得回心转意；就着一支好雪茄、一杯平生少尝的咖啡，他怡然看着白昼渐渐沉入夜色。次日清晨六点半前后，他步着无数英国前辈的后尘，在巴塞尔（Bale）长长的月台上跳下车去喝早晨的咖啡。再往前，景致越发耐看：过伯尔尼抵施皮茨，他发觉图恩湖果真泛着那种教人不敢置信的颜色——他在伦敦见过的瑞士招贴画上，曾几度对此撇嘴，心底里却暗暗艳羡。末了，火车绕着弗吕蒂根（Frütigen）谷侧的盘道兜转而下，停在坎德施泰格；他提着提包走下月台，一名帽子上缀着「贝尔维尤」字样的搬运工入了他的眼，短短一程车便把他送到了酒店。
 
 ===Original===
 After déjeuner he sought the manager, a suave functionary whose English accent was a trifle suggestive of New York. No, it was not the matter of his room. French regretted that on that occasion he could not remain overnight in the hotel﻿—he hoped he would soon be free to return and to do so﻿—but for the moment he was on business. He would take the manager into his confidence. He was a detective﻿ ﻿… in short, could the manager help him? That was the gentleman’s photograph.
@@ -264,7 +264,7 @@ For a moment he remained silent, considering what this discovery meant. It was n
 “You have recalled something to my mind, monsieur,” he announced. “That M. Harrison asked me to change notes for him. In fact, I remember the whole thing clearly. His bill came to between four and five hundred francs, and he paid with an English ten-pound note. With the exchange as it is at present, he should have had about 300 francs change. But I now remember he asked me at the same time to change a second ten-pound note. I did so, and gave him about 1,000 francs. So it is possible, I do not say certain, but it is possible.﻿ ﻿…” He shrugged his shoulders and threw out his hands, as if to indicate that Fate and not he was responsible for the possibility, and looked inquiringly at his visitor.
 
 ===Chinese===
-簿册又一次被搬了出来，弗伦奇看着看着，只觉旗开得胜。把经理指着的那行「J. Harrison, Huddersfield, England」（J. 哈里森，英国哈德斯菲尔德）同他从斯霍夫斯先生（Mr. Schoofs）处得来的范德肯普笔迹样本一加比对，分明出自同一只手。这么说，范德肯普就是他要拿的人！至此，此人的罪责再无可疑了。
+簿册又一次被搬了出来，弗伦奇看着看着，只觉旗开得胜。把经理指着的那行「J·哈里森，英国哈德斯菲尔德」（J. Harrison, Huddersfield, England）同他从斯霍夫斯先生（Mr. Schoofs）处得来的范德肯普笔迹样本一加比对，分明出自同一只手。这么说，范德肯普就是他要拿的人！至此，此人的罪责再无可疑了。
 
 他默然片刻，掂量着这一发现意味着什么。如今已昭然若揭：范德肯普化名哈里森，在案发第二天晌午时分抵达博塞茹尔酒店，盘桓一星期后，动身去了不明去处。但事情不止于此。经理猛地做了个满带戏味的姿势，示意他还有下文。
 

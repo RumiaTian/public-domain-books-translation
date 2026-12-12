@@ -8,7 +8,7 @@ The Dizain of Queens of that noble maker in the French tongue, Messire Nicolas d
 ===Chinese===
 "为使光荣的事业、高贵的冒险与赫赫战功得以庄重地记录与保存，我将论述、讲述并编造一篇杂谈。"
 
-此乃法兰西语之高贵作者尼古拉·德·卡昂阁下（Messire Nicolas de Caen）所著《女王十韵集》（Dizain of Queens），谨献于最显赫的葡萄牙的伊莎贝拉（Isabella of Portugal）——不可征服的阿方索·恩里克斯（Alfonso Henriques）家族之裔，勃艮第太妃殿下。序章于此吉庆开篇。
+此乃法兰西语之高贵作者尼古拉·德·卡昂阁下（Messire Nicolas de Caen）所著《女王十韵集》（Dizain of Queens），谨献于最显赫的葡萄牙的伊莎贝拉（Isabella of Portugal）——不可征服的阿方索·恩里克斯（Alfonso Henriques）家族之裔，勃艮第公爵遗孀。序章于此吉庆开篇。
 
 ===Original===
 *A Sa Dame*
@@ -38,15 +38,16 @@ Quo fugis? ah demens! nulla est fuga, tu licet usque
 Ad Tanaim fugias, usque sequetur amor.
 
 ===Chinese===
-Quo fugis? ah demens! nulla est fuga, tu licet usque
 
-Ad Tanaim fugias, usque sequetur amor.
+Quo fugis? ah demens! nulla est fuga, tu licet usque（你逃向何方？啊，痴人！无处可逃，任你一路）
+
+Ad Tanaim fugias, usque sequetur amor.（逃至顿河之畔，爱神仍将如影随形。）
 
 ===Original===
 And a dairymaid, let us say, may love whom she will, and nobody else be a penny the worse for her mistaking of the preferable nail whereon to hang her affections; whereas with a queen this choice is more portentous. She plays the game of life upon a loftier table, ruthlessly illuminated, she stakes by her least movement a tall pile of counters, some of which are, of necessity, the lives and happiness of persons whom she knows not, unless it be by vague report. Grandeur sells itself at this hard price, and at no other. A queen must always play, in fine, as the vicar of destiny, free to choose but very certainly compelled in the ensuing action to justify that choice: as is strikingly manifested by the authentic histories of Brunhalt, and of Guenevere, and of swart Cleopatra, and of many others that were born to the barbaric queenhoods of extinct and dusty times.
 
 ===Chinese===
-比方说，一个挤奶女工可以随心所欲地爱谁便爱谁，不会因为错把感情挂在了不够理想的钉子上而让旁人遭受哪怕一文钱的损失；然而对一位女王而言，这个选择便意味深长了。她是在一张更高处的牌桌上进行人生的游戏，被无情地照亮；她最微不足道的举动也押上了一大摞筹码，其中必定有一些，是她素不相识之人的生命与幸福——除非经由模糊的传闻。显赫以此高昂的代价出售自身，别无他途。总之，一位女王必须始终以命运代理人的身份出场，有选择的自由，但在随后的行动中必定被迫为这个选择作出辩白：布伦希尔特（Brunhalt）、格尼薇儿（Guenevere）与黝黑的克利奥帕特拉（Cleopatra），以及许多其他生于往昔蛮荒年代、蒙尘已久的野蛮女王，她们的真实历史对此已有触目惊心的印证。
+比方说，一个挤奶女工可以随心所欲地爱谁便爱谁，不会因为错把感情挂在了不够理想的钉子上而让旁人遭受哪怕一文钱的损失；然而对一位女王而言，这个选择便意味深长了。她是在一张更高处的牌桌上进行人生的游戏，被无情地照亮；她最微不足道的举动也押上了一大摞筹码，其中必定有一些，是她素不相识之人的生命与幸福——除非经由模糊的传闻。显赫以此高昂的代价出售自身，别无他途。总之，一位女王必须始终以命运代理人的身份出场，有选择的自由，但在随后的行动中必定被迫为这个选择作出辩白：布伦希尔特（Brunhalt）、桂妮薇儿（Guenevere）与黝黑的克利奥帕特拉（Cleopatra），以及许多其他生于往昔蛮荒年代、蒙尘已久的野蛮女王，她们的真实历史对此已有触目惊心的印证。
 
 ===Original===
 All royal persons are (I take it) the immediate and the responsible stewards of Heaven; and since the nature of each man is like a troubled stream, now muddied and now clear, their prayer must ever be, *Defenda me, Dios, de me*! Yes, of exalted people, and even of their near associates, life, because it aims more high than the aforementioned Aristotle, demands upon occasion a more great catharsis, which would purge any audience of unmanliness, through pity and through terror, because, by a quaint paradox, the players have been purged of humanity. For a moment Destiny has thrust her scepter into the hands of a human being and Chance has exalted a human being to decide the issue of many human lives. These two—with what immortal chucklings one may facilely imagine—have left the weakling thus enthroned, free to direct the heavy outcome, free to choose, and free to evoke much happiness or age-long weeping, but with no intermediate course unbarred. "Now prove thyself!" saith Destiny; and Chance appends: "Now prove thyself to be at bottom a god or else a beast, and now eternally abide that choice. And now (*O crowning irony!*) we may not tell thee clearly by which choice thou mayst prove either."

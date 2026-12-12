@@ -88,7 +88,7 @@ And then he swooned. When the dazed man recovered he found himself in a police c
 
 “东西不见了！”他狂乱地喊，“我就放在这儿——我的钥匙——跟那封信放在一起！”
 
-接着他便昏了过去。等这神志昏乱的人缓过来，他发现自己已在警察局的囚室里；当天晚些时候，他被两个警察架着，垂头丧气地站在治安法官面前，像在梦里一般，听着对自己的指控：致阿瑟·马林死亡，另有挪用 100,000 英镑巨款一项。
+接着他便昏了过去。等这神志昏乱的人缓过来，他发现自己已在警察局的囚室里；当天晚些时候，他被两个警察架着，垂头丧气地站在治安官面前，像在梦里一般，听着对自己的指控：致阿瑟·马林死亡，另有挪用 100,000 英镑巨款一项。
 
 ===Original===
 It was on the morning of the first remand that Mr. John G. Reeder, with some reluctance for he was suspicious of all Government departments, transferred himself from his own office on Lower Regent Street to a somewhat gloomy bureau on the top floor of the building which housed the Public Prosecutor. In making this change he advanced only one stipulation: that he should be connected by private telephone wire with his old bureau.
@@ -172,7 +172,7 @@ Mr. J. G. Reeder nodded sadly.
 ===Chinese===
 “我可看不出他有什么‘可怜’。他私藏了 100,000 英镑，还编了一套我平生读过的最站不住脚的鬼话——警方报告的副本就在这儿，您想看就看。马林手上的抓痕很蹊跷——另一只手上又发现了几道。深浅不像搏斗留下的。至于格林编的那套话——”
 
-约翰·G·里德先生悲哀地点点头。
+J. G. 里德先生悲哀地点点头。
 
 “那套话编得不高明。”他说，几乎带着惋惜，“如果我没记错，他的说法大致是：他被一个当年在达特穆尔一同服刑的人认了出来，那人写了封敲诈信，叫他要么掏钱、要么滚蛋。格林不愿再回犯罪的路上去，便把实情原原本本写给董事们，把那封信连同钥匙放进写字台抽屉，又给总出纳在桌上留了张条子，打算离开伦敦，到一个没人认识他的地方重新做人。”
 
@@ -324,7 +324,7 @@ He stopped only for a second outside the bank, which had long since ceased to be
 ===Chinese===
 尽管他这样轻描淡写地打发了这位警员的怪癖，那位诗人警察却一路占满了他的脑子，直到回到布罗克利路的家中，此后醒着的时光里也始终盘踞心头。
 
-早晨七点三刻，全世界仿佛只剩送奶工和吹口哨的报童，约翰·G·里德先生走进了费灵大道。
+早晨七点三刻，全世界仿佛只剩送奶工和吹口哨的报童，J. G. 里德先生走进了费灵大道。
 
 他在银行门外只停了一秒——那地方早已不再是本地人望而生畏的所在——便继续沿宽阔的大道走去。大道两侧各是一排漂亮的小楼——虽然彼此像一家人似的相像，却确乎漂亮；每座房子都有个小前院，有的简简单单铺成草地，有的装点着花坛。格林的房子在路的右手第十八座。他同一位厨娘兼管家住在这里；看得出园艺不是他的爱好，前院里的野草恣意疯长。
 
@@ -636,7 +636,7 @@ Constable Burnett’s face was a study.
 
 “我不知道您怎么猜着的，可事实如此。我要是做错了什么——”
 
-“谈恋爱永远谈不上错。”约翰·G·里德先生一本正经地说，“爱情是一种非常美妙的体验——我时常读到。”
+“谈恋爱永远谈不上错。”J. G. 里德先生一本正经地说，“爱情是一种非常美妙的体验——我时常读到。”
 
 ===Original===
 Miss Magda Grayne had dressed to go out for the afternoon and was putting on her hat, when she saw the queer man who had called so early that morning, walking up the tessellated path. Behind him she recognised a detective engaged in the case. The servant was out; nobody could be admitted except by herself. She walked quickly behind the dressing-table into the bay of the window and glanced up and down the road. Yes, there was the taxicab which usually accompanies such visitations, and, standing by the driver, another man, obviously a “busy.”
@@ -722,4 +722,4 @@ Mr. Reeder shook his head sadly.
 
 里德先生悲哀地摇了摇头。
 
-“我有那毛病。”他说，“这是天大的不幸，却是实情。我看样样东西都见着恶……枯萎的玫瑰、马蹄铁——连诗里也有。我有一副罪犯的头脑。可悲可叹！”
+“我生就这种怪癖。”他说，“这是天大的不幸，却是实情。我看样样东西都见着恶……枯萎的玫瑰、马蹄铁——连诗里也有。我有一副罪犯的头脑。可悲可叹！”

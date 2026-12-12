@@ -36,9 +36,9 @@ On this particular day, after opening the trainer's letter asking for cheque to 
 ===Chinese===
 
 > 「亲爱的布莱克先生：
-> 」格兰特小姐（Miss Grant）告诉我，多亏你英勇地把她从马车事故中救出，她才得以保全性命。如果你能在下周六来这里住一晚，我将非常高兴，我想你去巴拉鲁克（Ballarook）法庭的路上会经过这一带。谨致美好祝愿。
+> 「格兰特小姐（Miss Grant）告诉我，多亏你英勇地把她从马车事故中救出，她才得以保全性命。如果你能在下周六来这里住一晚，我将非常高兴，我想你去巴拉鲁克（Ballarook）法庭的路上会经过这一带。谨致美好祝愿。
 > 「你忠实的，
-> 」安妮特·戈登（Annette Gordon）「
+> 「安妮特·戈登（Annette Gordon）。」
 
 ===Original===
 Blake put the letter down and walked about his office for a while in thought. "Invited to the old station?" he mused. "I must go, of course, Too good a chance to miss."
@@ -60,8 +60,8 @@ Blake put the letter down and walked about his office for a while in thought. "I
 
 ===Chinese===
 
-> 「继承人终于到了——而你救了她的命！你跟她一起游泳的时候，难道没觉得背上压着十万英镑的重量吗？因为哦，亲爱的加万，她人不错，就是太迟钝了！你救了她——多大的运气啊！不过你一直运气好，对吧？你不觉得我的爱是你这辈子最大的运气吗！人人都说你在发大财——快点发吧，我太想离开这个鬼地方了，我们好一起环游世界。
-> 」现在我在等着下周六。想想你整天整晚都在这房子里！我们得找个地方溜出去一小会儿，这样就能独享彼此了。休还在为几只他怀疑被偷了的羊操心。他总是为这个那个操心，现在她来了，我猜他会比以前更烦。好了，晚安，最亲爱的……「
+> 「继承人终于到了——而你救了她的命！你跟她一起游泳的时候，难道没觉得背上压着十万英镑的重量吗？因为哦，亲爱的加文，她人不错，就是太迟钝了！你救了她——多大的运气啊！不过你一直运气好，对吧？你不觉得我的爱是你这辈子最大的运气吗！人人都说你在发大财——快点发吧，我太想离开这个鬼地方了，我们好一起环游世界。
+> 「现在我在等着下周六。想想你整天整晚都在这房子里！我们得找个地方溜出去一小会儿，这样就能独享彼此了。休还在为几只他怀疑被偷了的羊操心。他总是为这个那个操心，现在她来了，我猜他会比以前更烦。好了，晚安，最亲爱的……。」
 
 ===Original===
 Blake read the letter, and threw it down carelessly on the table; then, leaning back in his chair, cut up a pipeful of tobacco. He thought over his position with Ellen Harriott. There was a secret understanding between them, a sort of informal affair born of moonlight rides and country dances. He had never actually asked her to marry him, but he had kissed her as he had kissed scores of others, and the girl had at once taken it for granted that they were to be engaged. It had not seemed such a bad thing for him at the time. He was fond of her in a ballroom-and-moonlight-ride kind of way, but there it stopped. Still, it was not a bad match for him. The girl was a lady, with friends all over the district. He was rather near the borderline of respectability, and to marry her would have procured him a position that he had little chance of reaching otherwise. He had let things drift on, and the girl, with her fanciful ideas, was, of course, only too ready to fall in with the suggestion of secrecy; it seemed such a precious secret to her. So now he was engaged while still up to his neck in debt; but worse remained behind. In his business he had sums of money for investments and for settlements of cases passing through his hands; and from time to time he had, when hard pushed, used his clients' money to pay his own debts. Beginning with small sums, he had muddled along, meaning to make all straight out of the first big case he had; and each time he had a big case the money seemed to be all spent before he earned it. He was not exactly bankrupt, for he was owed a great deal of money, enough perhaps to put him straight if he could get it in; but the mountain folk expected long credit and large reductions, and it was pretty certain that he would never get even half of what he was owed. Therefore, he went about his business with a sort of sword of Damocles hanging over his head—and now the heiress had come, and he had saved her life!
