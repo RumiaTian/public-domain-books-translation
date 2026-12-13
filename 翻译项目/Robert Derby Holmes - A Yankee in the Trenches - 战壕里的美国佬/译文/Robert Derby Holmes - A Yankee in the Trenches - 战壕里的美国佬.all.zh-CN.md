@@ -4,7 +4,7 @@
 To Marion A. Puttee, Southall, Middlesex, England, I dedicate this book as a token of appreciation for all the loving thoughts and deeds bestowed upon me when I was a stranger in a strange land
 
 ===Chinese===
-谨以此书献给英格兰米德尔塞克斯郡绍索尔的马里恩·A·帕蒂（Marion A. Puttee），聊表感激——当我在异乡为客之时，她曾给予我种种关爱的牵挂与善举。
+谨以此书献给英格兰米德尔塞克斯郡绍索尔的马里恩·A·普蒂（Marion A. Puttee），聊表感激——当我在异乡为客之时，她曾给予我种种关爱的牵挂与善举。
 
 ## Foreword / 前言
 
@@ -172,7 +172,7 @@ I spent the balance of the day seeing the sights of London, and incidentally spe
 ===Chinese===
 吉姆眼皮都没眨一下。他开始“阿斯克”（awsk，伦敦腔的 ask）起问题来，往一张空白表格上填。填到出生地一栏，我那位引路人插了句嘴：“加拿大。”
 
-加拿大我唯一叫得上名的地方是坎波贝洛岛（Campobello Island），有一年夏天我们全家去那儿露过营，我就报了它。依我看，坎波贝洛岛上除了兔子，从没出生过别的活物，可这一条居然也过了关。说起来，那阵子报什么都过得关。后来我才知道，在街上把我“俘获”的那位军士，凭我领了五 bob（先令）的赏钱。
+加拿大我唯一叫得上名的地方是坎波贝洛岛（Campobello Island），有一年夏天我们全家去那儿露过营，我就报了它。依我看，坎波贝洛岛上除了兔子，从没出生过别的活物，可这一条居然也过了关。说起来，那阵子报什么都过得关。后来我才知道，在街上把我“俘获”的那位军士，凭我领了五先令（bob）的赏钱。
 
 楼上的体格检查办得挺考究。他们叫我脱光衣服，过了秤，说我合格。随后我被带去见一位军官——这回是位如假包换的军官——他让我把手按在《圣经》上，对他一口气念完的誓词答“是”。然后他告诉我，我已经是皇家燧发枪团（Royal Fusiliers）的一员，发给我两先令六便士，命令我第二天去王室骑兵卫队阅兵场（Horse Guards Parade）报到。我这就进了英国陆军——就这么回事！
 
@@ -462,7 +462,7 @@ Along toward morning I began to itch, and found I had made the acquaintance of t
 布洛菲尔德收下了我，另一个新兵也报了名，同样被收下了。
 后来才知道，老弟兄们都成了家，本就不指望他们志愿报名。至少，拒了也不算丢人。
 布洛菲尔德走后，佩奇军士（Sergeant Page）对我们说，趁眼下能“睡觉”（kip）赶紧睡。这儿的“睡觉”，意思是闭上眼睛打个盹儿。我保持着原先的姿势蜷了一整夜——连伸开腿的地方都没有。
-快天亮的时候，我开始浑身发痒，这才发觉自己结识了那位欢天喜地、最爱热闹的大兵小冤家——“虱子”（cootie）。虱子，军官们管它叫“chat”，其实就是普通的体虱。说普通真是普通。我那一份一直跟到我退伍才算甩脱。有时候细细一想，我疑心到今天还没甩脱呢。
+快天亮的时候，我开始浑身发痒，这才发觉自己结识了那位欢天喜地、最爱热闹的大兵小冤家——“虱子”（cootie）。虱子，军官们管它叫“查特”（chat），其实就是普通的体虱。说普通真是普通。我那一份一直跟到我退伍才算甩脱。有时候细细一想，我疑心到今天还没甩脱呢。
 
 ## III A Trench Raid / 三、战壕突袭
 
@@ -654,7 +654,7 @@ Altogether it was a successful raid. The best part of it was getting back.
 
 总的说来，这是一场成功的突袭。最妙的部分，是活着回来了。
 
-## IV A Few Days’ Rest in Billets / IV 在宿营地休整的几天
+## IV A Few Days’ Rest in Billets / 四、在宿营地休整的几天
 
 ===Original===
 After the strafing we had given Fritz on the raid, he behaved himself reasonably well for quite a while. It was the first raid that had been made on that sector for a long time, and we had no doubt caught the Germans off their guard.
@@ -1221,14 +1221,18 @@ And he meant every word of it.
 汤米们管这些战壕叫松鸡窝（Grouse Spots）。这名字起得好。我们在拂晓前最浓的黑暗里钻了进去。被我们换下来的那个师几乎什么都没交代，拔腿就溜，乐得脱身，一心要在日出前走掉。等我们在自己这舒舒服服的危险窝里安顿下来，我听见罗尔菲（Rolfie）——那位青蛙嗓的男中音——哼起他心爱的街头小贩小调之一：
 
 > 唉，我干吗要离开老布卢姆斯伯里那间小背屋？
->
-> 在那儿，一星期一镑，日子过得赛神仙。
->
-> 我偏想过高一档的日子，
->
-> 便娶了马丽埃尔，
->
-> 才出煎锅，又跌进该死的大火。
+ 
+
+ 在那儿，一星期一镑，日子过得赛神仙。
+ 
+
+ 我偏想过高一档的日子，
+ 
+
+ 便娶了马丽埃尔，
+ 
+
+ 才出煎锅，又跌进该死的大火。
 
 他这字字句句，可都是掏心窝子的实话。
 
@@ -1357,7 +1361,7 @@ The M.O. who viewed the body said that without question the man had been crucifi
 
 他们横扫过无人地带，冲进德国佬的战壕。那边天翻地覆地闹腾了约莫两分钟，然后他们回来了——抬着一样东西。奇怪的是，他们冲过去时没有一挺机枪朝他们开火，回来时也没有。他们把那条德国战壕荡平了！抬回来的是一具尸体——钉在一座粗陋的十字架上。那玩意儿与其说像十字，不如说像个丁字。是木板拼的，约莫两英尺宽、五英尺长，那人被铁钉钉穿了双手双脚。腹部横着挨了一排枪眼，靠近胸口的稍高处又是一排。死者正是前半夜同我说过话的那个军士。事情是这样的：他毫无疑问是被一支德国巡逻队逮住了。多半是不肯答话，兴许还冲撞了哪位军官。他们把他钉上十字架，高高地举在胸墙上方。天刚透亮，他自家的弟兄自然朝着那东西开了刘易斯机枪——他们不知道那是什么。等天色更亮，认出那是加在他们一个人身上的魔鬼行径，他们便翻出壕顶冲了过去。这世上没有任何东西拦得住他们。
 
-验尸的军医（M.O.）说，这人毫无疑问是被活着钉上去的。据说同样的事从前也发生过。
+验尸的军医官（M.O.）说，这人毫无疑问是被活着钉上去的。据说同样的事从前也发生过。
 
 
 ===Original===
@@ -1389,7 +1393,7 @@ It seemed to me to be the nicest way out of the situation. No doubt he felt the 
 
 同时我觉出他并不乐意这么搂着。我把肘往上滑，顶进他下巴底下，把他的头往后别。他满嘴啤酒拌洋葱的味儿。我正勒得他透不上气，他膝盖一抬，顶中我的肚子，紧跟着脚跟砸落，又踩了我的脚背。
 
-这一下挣开了我的搂抱。我踉跄后退，伸手去摸说服棍。他蹦开的距离跟我一样远。不知怎么，我觉出他挺乐意，我也一样。我们站了片刻，我听见他从喉咙里咕噜出一句什么，听着像“Verdamder swinehunt”（德语骂人话：该死的猪猡）。然后我们俩各自倒退着走开了。
+这一下挣开了我的搂抱。我踉跄后退，伸手去摸说服棍。他蹦开的距离跟我一样远。不知怎么，我觉出他挺乐意，我也一样。我们站了片刻，我听见他从喉咙里咕噜出一句什么，听着像“该死的猪猡”（Verdamder swinehunt，德语骂人话）。然后我们俩各自倒退着走开了。
 
 依我看，这是摆脱这个局面最体面的出路。无疑，他也是这么想的。
 
@@ -1608,7 +1612,7 @@ On the hike, with good roads under foot, the soldier does not mind a little wet 
 ===Chinese===
 三个多星期里，我们一处又一处地转，看不出个明确的目的地，在法兰西北部的乡野间漫无目的地荡来荡去，硬闯进小村庄的百姓家中，在他们耕种的田地里假打仗，在他们的鸡窝里过夜。
 
-那趟行军我记了日记。这是犯禁的事，可我还是办到了。在前线，人总能办成许多事。我刚把那本日记重读了一遍。里面没多少东西，只有一长串地名——维利耶迪布瓦（Villiers du Bois）、梅桑库尔（Maisincourt）、巴尔利（Barly）、奥诺（Oneaux）、康希（Canchy）、亚眠、布尔东（Bourdon）、维利耶波卡日（Villiers Bocage）、阿让维利耶（Agenvillers）、贝昂库尔（Behencourt），还有些我没记下、如今忘了的。我们扫过那片乡野，背着背囊流汗，把筋肉练得更硬，在这儿停一天，在那儿停五天搞疏开队形操练、刺杀和射击练习，再换个地方打一场假仗。我们这是在为开进索姆河做准备。
+那趟行军我记了日记。这是犯禁的事，可我还是办到了。在前线，人总能办成许多事。我刚把那本日记重读了一遍。里面没多少东西，只有一长串地名——维利耶迪布瓦（Villiers du Bois）、梅桑库尔（Maisincourt）、巴尔利（Barly）、奥诺（Oneaux）、康希（Canchy）、亚眠、布尔东（Bourdon）、维利耶波卡日（Villiers Bocage）、阿让维利耶（Agenvilliers）、贝昂库尔（Behencourt），还有些我没记下、如今忘了的。我们扫过那片乡野，背着背囊流汗，把筋肉练得更硬，在这儿停一天，在那儿停五天搞疏开队形操练、刺杀和射击练习，再换个地方打一场假仗。我们这是在为开进索姆河做准备。
 
 也不知是命运存心别扭，那趟行军从头到尾天气晴好。而每逢我住战壕，天必定下雨，不管时节合不合。只有定好翻出壕顶冲锋的日子例外——大概是老天也知道，下雨有时会搅黄一场筹划好的进攻，那些日子天总晴着。
 
@@ -1623,7 +1627,7 @@ The knight of the Middle Ages was all dressed up like a hardware store with, I s
 
 The modern soldier gets very little help in his war making. He is, in fact, more likely to be helping somebody else than asking for assistance for himself. The soldier has two basic functions: first, to keep himself whole and healthy; second, to kill the other fellow. To the end that he may do these two perfectly simple things, he has to carry about eighty pounds of weight all the time.
 ===Chinese===
-从卡巴雷·鲁日（Cabaret Rouge）交通壕出来头一性行军，我们足足走了十英里光景，到一个叫维利耶迪布瓦的地方。在那之前，我从来没能真正体会，全副重装备上路到底意味着什么。
+从卡巴雷·鲁日（Cabaret Rouge）交通壕出来头一趟行军，我们足足走了十英里光景，到一个叫维利耶迪布瓦的地方。在那之前，我从来没能真正体会，全副重装备上路到底意味着什么。
 
 行军路上，我常拿自己的命，同那些中世纪就在法兰西北部这些田地里打过仗的士兵比。
 
@@ -2425,7 +2429,7 @@ At nine thirty we were ready, stripped to the lightest of necessary equipment. E
 Lieutenant May took us out over the top on schedule time, and we started for the position to be taken. We walked erect but in the strictest silence for about a thousand yards. At that time the distances were great on the Somme, as the Big Push was in full swing, and the advance had been fast. Trench systems had been demolished, and in many places there were only shell holes and isolated pieces of trench defended by machine guns. The whole movement had progressed so far that the lines were far apart and broken, so much so that in many cases the fighting had come back to the open work of early in the war.
 
 ===Chinese===
-整件事听上去简单得跟 ABC 一样。我们只消开过去把地方占了就是。上尉没说那儿会有多少德国佬（Boche），也没说我们动手抢人家那处舒舒服服的小阵地时，他们会干些什么。说实在的，他把德国佬漫不经心地略出了账外。我没有。我知道我们中间有些人——多半是大多数人——回不来了。
+整件事听上去就像一二三一样简单。我们只消开过去把地方占了就是。上尉没说那儿会有多少德国佬（Boche），也没说我们动手抢人家那处舒舒服服的小阵地时，他们会干些什么。说实在的，他把德国佬漫不经心地略出了账外。我没有。我知道我们中间有些人——多半是大多数人——回不来了。
 
 我挑人挑得很仔细，只要最沉着、最稳当、投弹技术最好的。他们大半是当年跟我在多佛一起待过的人。宣布局下人选的时候，我觉得自己像个刽子手。
 
@@ -2647,7 +2651,7 @@ I was there a week and had a bully time. The place had been a fashionable wateri
 ===Chinese===
 送回医院一查，我得了弹震症。心脏也震离了位。骨头倒一根没断，虽然浑身酸痛，几根肋骨被拽得错了位，每吸一口气都像挨一刀。此外，我的神经垮了。最轻的响动都能吓得我蹦起一尺高，身上还一阵阵地抽搐。
 
-满一星期的时候，我问军医（M.O.）我能不能捞到回布莱蒂（Blighty，英国兵对本土的叫法）的资格，他说看样子不行，至少不会直接回。他倒是觉得，医院会留我观察一两个月，看看结果怎样。这位军官是个加拿大人，有幽默感，和气得很。我告诉他，要是这回的“磕碰”换不来布莱蒂，我宁可回部队去，挣一处真格的。他哈哈大笑，提笔把我批到了法国北部海岸奥尔特-奥尼瓦尔（Ault-Onival）的一处海滨疗养地。
+满一星期的时候，我问军医官（M.O.）我能不能捞到回布莱蒂（Blighty，英国兵对本土的叫法）的资格，他说看样子不行，至少不会直接回。他倒是觉得，医院会留我观察一两个月，看看结果怎样。这位军官是个加拿大人，有幽默感，和气得很。我告诉他，要是这回的“磕碰”换不来布莱蒂，我宁可回部队去，挣一处真格的。他哈哈大笑，提笔把我批到了法国北部海岸奥尔特-奥尼瓦尔（Ault-Onival）的一处海滨疗养地。
 
 我在那儿待了一个星期，快活极了。这地方战前是个时髦的海滨浴场，我去的时候，暂住的人口大半是有钱的比利时人。他们三天两头设宴请客，想方设法让营地四千个小伙子开心。基督教青年会（Y.M.C.A.）支起一座大帐篷，使出浑身解数照料大兵。几乎夜夜有演出、电影和音乐。伙食好得不得了，床铺舒舒服服——对一个刚从前线下来的人来说，这差不多就拼出“天堂”两个字了。
 
@@ -2663,7 +2667,7 @@ At the end of the week I was better but still shaky. I started pestering the M.O
 
 我想，海滩上那光辉的一星期，险些儿把刚刚抛在身后的前线苦日子都变成值当的了。我的挚友威尔斯下士有一套古怪的伦敦佬哲学，他常说，他喜欢闹胃疼，因为疼停下来的时候实在太舒坦了。本着同一条道理，我几乎相信，在战壕里蹲上一个月也是桩乐事——因为爬出来的那一刻实在太舒坦了。
 
-星期满了我见好，可还是发虚。我开始缠着军医，求他批我去布莱蒂。他不批，我便把对后方医院那位大夫说过的一套原话搬出来——送不了英国，就送我回部队。这狠心货竟拿我的话当了真，把我打发回了营。
+星期满了我见好，可还是发虚。我开始缠着军医官，求他批我去布莱蒂。他不批，我便把对后方医院那位大夫说过的一套原话搬出来——送不了英国，就送我回部队。这狠心货竟拿我的话当了真，把我打发回了营。
 
 ===Original===
 I rejoined on the Somme again just as they were going back for the second time in that most awful part of the line. Many of the old faces were gone. Some had got the wooden cross, and some had gone to Blighty.
@@ -2683,7 +2687,7 @@ And he was. At that I did feel more or less ghostly. I seemed to have lost some 
 
 他确实高兴。话说回来，我自己也确实觉得有几分像鬼魂。我好像丢了些底气。我料定下一回进壕就得“上西天”。在前线那种地方，抱着这路心气儿可不是好事。
 
-## XIII Back on the Somme Again / 第十三章 重回索姆河
+## XIII Back on the Somme Again / 十三、重回索姆河
 
 ===Original===
 
@@ -2869,7 +2873,7 @@ Wellsie sighed again and spilled the news.
 
 “达比，”他万念俱灰地叹了口气，“你猜这回又见什么鬼了？”
 
-我半点儿数也没有，也照实说了。不过，正像那些有学问的家伙常说的，我有了“大祸将临的预感”。作为一名预报员，我干得相当成功。大祸果真应验。
+我半点儿数也没有，也照实说了。不过，正像有学问的“骨头”从前常说的，我有了“大祸将临的预感”。作为一名预报员，我干得相当成功。大祸果真应验。
 
 威尔西又叹了口气，把消息抖了出来。
 
@@ -3001,7 +3005,7 @@ After that there was a ride on a flat car on a light railway and another in an a
 I finally brought up in General Hospital Number 12 in Rouen. I was there four days and had a real bath﻿—a genuine boiling out. Also had some shrapnel picked out of my anatomy. I got in fairly good shape, though still in a good deal of dull pain. It was a glad day when they put a batch of us on a train for Havre, tagged for Blighty. We went direct from the train to the hospital ship, *Carisbrook Castle*. The quarters were good﻿—real bunks, clean sheets, good food, careful nurses. It was some different from the crowded transport that had taken me over to France.
 
 ===Chinese===
-之后，先在轻便铁路的平板车上坐一程，又换救护车坐一程，开车的是个美国司机。断断续续的谈话声顺着风飘回后厢，说的是百老汇和纽瓦克（Newark）的一个姑娘。我几次想法子攒足劲头，好喊一嗓子问问那小子是哪里人，都没成。到这时为止，我一直没怎么疼。等到了一所正规包扎所，军医又把我从头到脚查了一遍，说：
+之后，先在轻便铁路的平板车上坐一程，又换救护车坐一程，开车的是个美国司机。断断续续的谈话声顺着风飘回后厢，说的是百老汇和纽瓦克（Newark）的一个姑娘。我几次想法子攒足劲头，好喊一嗓子问问那小子是哪里人，都没成。到这时为止，我一直没怎么疼。等到了一所正规包扎所，军医官又把我从头到脚查了一遍，说：
 
 “你够上布莱蒂了，孩子。”一块榴霰弹片还是别的什么，穿过了我的右上臂，堪堪避开了骨头，留下一个半美元银币大小的窟窿。左肩里嵌满了榴霰弹碎片，开始疼得发了狂。又是茶。又是朗姆酒。又是“香烟”。又昏了一回。再醒来时，有人正往我胸口扎皮下注射针，打的是防破伤风血清；没多久，我就被安顿进一列白瓷漆的红十字专列，一位漂亮护士在给我量体温。我爱那位护士。她看上去有股清凉圣洁的气度。
 
@@ -3105,7 +3109,7 @@ I eventually brought up in a Convalescent Hospital in Brentford, Middlesex, and 
 
 伦敦待伤兵不薄，人人都有消遣。不少轻伤员抱怨喝不着一口酒，可这无疑对他们最有好处。给穿伤兵蓝制服的人卖酒是违法的。穿卡其军装的想买多少酒都行，酒馆营业时间从中午到两点半、傍晚六点到九点半。请人喝酒也在禁止之列。总的说来效果很好，士兵里头几乎见不着醉鬼。
 
-我最后辗转到来德尔塞克斯郡（Middlesex）布伦特福德（Brentford）的一所疗养医院，在那儿住了三个星期。期满时，我被列入 C 3 类。
+我最后辗转到米德尔塞克斯郡（Middlesex）布伦特福德（Brentford）的一所疗养医院，在那儿住了三个星期。期满时，我被列入 C 3 类。
 
 ===Original===
 The system of marking the men in England is by categories, A, B, and C. A 1, 2, and 3 are for active service. A 4 is for the under-aged. B categories are for base service, and C is for home service. C 3 was for clerical duty, and as I was not likely to become efficient again as a soldier, it looked like some kind of bookkeeping for me for the duration of the war.
@@ -3157,7 +3161,7 @@ The papers read in part, “He is discharged in consequence of paragraph 392, Ki
 Once free, I lost no time in getting my passport into shape and engaged a passage on the *St. Paul*, to sail on the second of June. Since my discharge is dated the twenty-eighth of May, you can see that I didn’t waste any time. My friends at Southall thought I was doing things in a good deal of a hurry. The fact is, I was fed up on war. I had had a plenty. And I was going to make my getaway before the British War Office changed its mind and got me back in uniform. Mrs. Puttee and her eldest son saw me off at Euston Station. Leaving them was the one wrench, as they had become very dear to me. But I had to go. If Blighty had looked good, the thought of the U.S.A. was better.
 
 ===Chinese===
-又过了几个星期，最后的例行手续才办完。抚恤金委员会审了我的案子，发给我一笔了不起的巨款：每周十六先令六便士，合 3.75 美元。接下来几个星期我四处访友，最后在伦敦贝蒙德赛（Bermondsey）的第 22 总部，领到了那几纸文书——它们让我重新做回了自由人。
+又过了几个星期，最后的例行手续才办完。抚恤金委员会审了我的案子，发给我一笔了不起的巨款：每周十六先令六便士，合 3.75 美元。接下来几个星期我四处访友，最后在伦敦伯蒙德赛（Bermondsey）的第 22 总部，领到了那几纸文书——它们让我重新做回了自由人。
 
 文书上写道：“兹依据《国王条例与规程》第 392 条令其退伍。不再适合服役。”本书另一处印有同时发给的品行退伍证明的复制件。退伍的人还会领到一枚小银章，上面镌着：“为国王与帝国，效劳已尽”（For King and Empire, Services Rendered）。我想，我珍视这枚徽章，胜过其他任何一件财物。
 
@@ -3295,7 +3299,7 @@ All around traverse - A machine gun placed on a swivel to turn in any direction.
 Ammo - Ammunition. Usually for rifles, though occasionally used to indicate that for artillery.
 
 ===Chinese===
-弹药：即 ammunition。通常指步枪弹药，偶尔也用来指炮弹。
+弹药：即弹药简称（ammunition）。通常指步枪弹药，偶尔也用来指炮弹。
 
 ===Original===
 Argue the toss - Argue the point.
@@ -3403,7 +3407,7 @@ Char - Tea. East Indian derivation.
 Chat - Officers’ term for cootie; supposed to be more delicate.
 
 ===Chinese===
-chat：军官们对虱子（cootie）的叫法，据说更文雅些。
+“查特”（Chat）：军官们对虱子（cootie）的叫法，据说更文雅些。
 
 ===Original===
 Click - Variously used. To die. To be killed. To kill. To draw some disagreeable job, as: I clicked a burial fatigue.
@@ -3625,7 +3629,7 @@ Maconochie - A scientifically compounded and well-balanced ration, so the author
 M.O. - Medical Officer. A foxy cove who can’t be fooled with faked symptoms.
 
 ===Chinese===
-军医官：即 Medical Officer。一个精明的家伙，装病糊弄不了他。
+军医官：即军医官简称（Medical Officer）。一个精明的家伙，装病糊弄不了他。
 
 ===Original===
 Mess tin - A combination teapot, fry pan, and plate.
@@ -3829,7 +3833,7 @@ Whiz-bang - A German shell that makes that sort of noise.
 Wind up or windy - Nervous. Jumpy. Temporary involuntary fear.
 
 ===Chinese===
-发怵：紧张，心慌，一时按捺不住的恐惧；windy 即“胆怯的”。
+发怵：紧张，心慌，一时按捺不住的恐惧；形容词（windy）意为“胆怯的”。
 
 ===Original===
 Wooden cross - The small wooden cross placed over a soldier’s grave.
@@ -3851,10 +3855,10 @@ Wooden cross - The small wooden cross placed over a soldier’s grave.
 
 ===Chinese===
 1. 霍尔姆斯下士，身着英王陛下帝国陆军女王皇家西萨里团第22伦敦营制服。
-2. 退役品格证明书缩小摹本。
+2. 退伍品行证明书缩小摹本。
 3. 一门重型榴弹炮，加着伪装。
 4. 翻出壕顶执行突袭。
 5. 在艰难条件下做饭。
 6. 一辆英军坦克的正面图。
-7. 霍尔姆斯下士与一位科班护士及另一位伤病员，摄于伦敦西南区富勒姆军医院。
+7. 霍尔姆斯下士与一位在编护士及另一位伤病员，摄于伦敦西南区富勒姆军医院。
 8. 霍尔姆斯下士与连部文书班同仁，摄于英国温彻斯特，退役前一周。

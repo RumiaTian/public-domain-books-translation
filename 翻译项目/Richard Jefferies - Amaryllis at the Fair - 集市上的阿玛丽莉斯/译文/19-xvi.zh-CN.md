@@ -17,8 +17,8 @@ A clay pipe in his mouth, a jar of tobacco on another chair beside him, a glass 
 
 ===Chinese===
 然而小拉利身旁有张小茶几，上面的信件、电报、报纸和零散纸片已经溢到了地上。要是哪家公司的办公室里堆着这么多信件，至少得十六个职员才能回完；可这位闲散的年轻贵族自己动手回信，记进流水账，算出总数，然后轧平那个——剩余部分。
-他身上毫无精明的生意人气，连一丝一毫都没有——跟那些认为每天早上走进"办公室"就是人生全部的绅士们截然不同。一个极不精明的小伙子。
-嘴里叼着根陶土烟斗，旁边椅子上放着一罐烟草，一玻璃杯威士忌压在电报上当镇纸。懒散、散漫、"浪荡子"；晚睡、烟草、威士忌、芭蕾舞女——全都写在他那张宽脸膛上，写得一清二楚。总之，一个十九世纪后半叶的年轻"绅士"。
+他身上毫无精明的生意人气，连一丝一毫都没有——跟那些认为每天早上走进“办公室”就是人生全部的绅士们截然不同。一个极不精明的小伙子。
+嘴里叼着根陶土烟斗，旁边椅子上放着一罐烟草，一玻璃杯威士忌压在电报上当镇纸。懒散、散漫、“浪荡子”；晚睡、烟草、威士忌、芭蕾舞女——全都写在他那张宽脸膛上，写得一清二楚。总之，一个十九世纪后半叶的年轻“绅士”。
 
 ===Original===
 Not the slightest sign of "blue blood" anywhere; not even in the cut of his coat, no Brummel-like elegance; hardly a Bond Street coat at all—rough, large, coarse cloth. If he had stood at the door of a shop he would have done very well indeed for a shopkeeper, the sort that drives about in a cart for orders.
@@ -26,7 +26,7 @@ Of his character nothing could be learned from his features. His face was broad,
 His neck was *very* thick, treelike; a drover's neck, no refinement or special intelligence indicated there; great power to eat, drink, and sleep—belly energy.
 
 ===Chinese===
-哪儿也看不出丝毫"贵族血统"的痕迹；连他衣服的裁剪都没有布鲁梅尔式的优雅；那件大衣简直算不上邦德街的出品——粗糙、宽大、厚实的布料。要是他站在店铺门口，活脱脱就是一个好掌柜的模样，那种赶着马车到处送订单的掌柜。
+哪儿也看不出丝毫“贵族血统”的痕迹；连他衣服的裁剪都没有布鲁梅尔式的优雅；那件大衣简直算不上邦德街的出品——粗糙、宽大、厚实的布料。要是他站在店铺门口，活脱脱就是一个好掌柜的模样，那种赶着马车到处送订单的掌柜。
 他的性格从五官上完全看不出来。脸庞宽阔，比较扁平，鼻子短而挺拔；尽管纵情享受，他的气色依然很好，带着健康红润的乡土气。脖子粗壮，体态敦实，双手粗大——一个快活、脾气好的样子。
 他的脖子*非常*粗，像树干一样；赶牲口的人才有的脖子，既看不出优雅也看不出什么特别的智慧；吃、喝、睡的本事倒是大得很——纯粹的腹腔精力。
 
@@ -35,7 +35,7 @@ But let no one, therefore, suppose that the members of the upper ten thousand ar
 The Pamments were simply Englishmen, and liable to be born big, with broad faces, thick necks, and ultimate livers. It was no disgrace to Raleigh, that jolly neck of his.
 
 ===Chinese===
-不过，可别因此就以为上流社会的人脖子更粗，或者更耽于口腹之欲，或者低于当今的教养水准。挑五百个"贵族血统"的人来，你会发现其中有一定比例的粗脖子；挑五百个再普通不过的平民来，你也能数出完全一样多的粗脖子混在其中。
+不过，可别因此就以为上流社会的人脖子更粗，或者更耽于口腹之欲，或者低于当今的教养水准。挑五百个“贵族血统”的人来，你会发现其中有一定比例的粗脖子；挑五百个再普通不过的平民来，你也能数出完全一样多的粗脖子混在其中。
 帕门特家不过是英国人，天生容易长得高大，宽脸膛、粗脖子、最终还有个大肝脏。拉利那条粗脖子，算不上什么丢人的事。
 
 ===Original===
@@ -43,14 +43,14 @@ Unless you are given to aesthetic crockery, or Francesco de Rimini, I think you 
 He got rid of money in a most surprising way, and naturally had nothing to show for it. The wonderful manner in which coin will disappear in London, like water into deep sand, surpasses the mysteries of the skies. It slips, it slides, it glides, it sinks, it flies, it runs out of the pocket. The nimble squirrel is nothing to the way in which a sovereign will leap forth in town.
 
 ===Chinese===
-除非你沉迷于唯美派瓷器，或者弗朗切斯科·德·里米尼（Francesco de Rimini）那种调调，否则我想你大概会挺喜欢他；他就是那种随时能借你猎犬、猎枪、马匹、芭蕾舞女，还有他的信用——哼！——一口答应的家伙。但他是个十足的"浪荡子"；连循规蹈矩的伍尔霍顿镇上都有人悄悄议论。
+除非你沉迷于唯美派瓷器，或者弗朗切斯科·德·里米尼（Francesco de Rimini）那种调调，否则我想你大概会挺喜欢他；他就是那种随时能借你猎犬、猎枪、马匹、芭蕾舞女，还有他的信用——哼！——一口答应的家伙。但他是个十足的“浪荡子”；连循规蹈矩的伍尔霍顿镇上都有人悄悄议论。
 他花钱的方式出奇地大方，自然也就什么也没剩下。金钱在伦敦消失的方式——像水渗入深沙——简直比星空的奥秘还要不可思议。它溜、它滑、它溜走、它沉没、它飞走、它从口袋里跑掉。敏捷的松鼠比起一枚金镑在城里跳出去的速度，简直不值一提。
 
 ===Original===
 Raleigh had a good allowance, often supplemented by soft aunts, yet he frequently walked for lack of a cab fare. *I* can't blame him; I should be just as bad, if fortune favoured me. How delicious now to walk down Regent Street, along Piccadilly, up Bond Street, and so on, in a widening circle, with a thousand pounds in one's pocket, just to spend, all your own, and no need to worry when it was gone. To look in at all the shops and pick up something here and something yonder, to say, "I'll have that picture I admired ten years ago; I'll have a bit of real old oak furniture; I'll go to Paris—" but Paris is not a patch on London. To take a lady—*the* lady—to St. Peter Robinson's, and spread the silks of the earth before her feet, and see the awakening delight in her eyes and the glow on her cheek; to buy a pony for the "kids" and a diamond brooch for the kind, middle-aged matron who befriended you years since in time of financial need; to get a new gun, and inquire about the price of a deer-stalk in Scotland; whetting the road now and then with a sip of Moet—but only one sip, for your liver's sake—just to brighten up the imagination. And so onwards in a widening circle, as sunlit fancy led: could Xerxes, could great Pompey, could Caesar with all his legions, could Lucullus with all his oysters, ever have enjoyed such pleasure as this—just to spend money freely, with a jolly chuckle, in the streets of London? What is Muhammad's Paradise to *that*?
 
 ===Chinese===
-拉利有一份丰厚的零花钱，心软的姑妈们还时常接济，可他却常常因为没有马车费而步行。*我*可不能怪他；要是老天眷顾我，我也会一样。此刻想象一下，口袋里揣着一千镑，沿着摄政街往下走，穿过皮卡迪利，登上邦德街，如此这般，越走圈子越大，只管花钱，全是自己的，花完也不用心疼。逛遍每一家店铺，这儿挑一件那儿拣一样，说一声"我要那幅十年前看中的画；我要一套真正的老橡木家具；我要去巴黎——"不过巴黎可比不上伦敦。带着一位女士——*那位*女士——去彼得·罗宾逊百货（St. Peter Robinson's），把世间最美的丝绸铺在她脚下，看她眼中渐渐绽放的欣喜和脸颊上的红晕；给"小家伙们"买一匹小马驹，给多年前在经济困难时伸出援手的那位善良的中年夫人买一枚钻石胸针；弄一把新枪，打听一下在苏格兰猎鹿的费用；走一段路，抿一口莫伊特香槟（Moet）——只为提提神——好让想象力焕发出来。就这样越走越远，随着阳光般的幻想引领：薛西斯（Xerxes）、伟大的庞培（Pompey）、带着全部军团的凯撒（Caesar）、摆满生蚝的卢库卢斯（Lucullus），他们可曾享受过这样的快乐——在伦敦街头痛痛快快地花钱，带着爽朗的笑声？与这相比，穆罕默德的天堂又算什么？
+拉利有一份丰厚的零花钱，心软的姑妈们还时常接济，可他却常常因为没有马车费而步行。*我*可不能怪他；要是老天眷顾我，我也会一样。此刻想象一下，口袋里揣着一千镑，沿着摄政街往下走，穿过皮卡迪利，登上邦德街，如此这般，越走圈子越大，只管花钱，全是自己的，花完也不用心疼。逛遍每一家店铺，这儿挑一件那儿拣一样，说一声“我要那幅十年前看中的画；我要一套真正的老橡木家具；我要去巴黎——”不过巴黎可比不上伦敦。带着一位女士——*那位*女士——去彼得·罗宾逊百货（St. Peter Robinson's），把世间最美的丝绸铺在她脚下，看她眼中渐渐绽放的欣喜和脸颊上的红晕；给“小家伙们”买一匹小马驹，给多年前在经济困难时伸出援手的那位善良的中年夫人买一枚钻石胸针；弄一把新枪，打听一下在苏格兰猎鹿的费用；走一段路，抿一口酩悦香槟（Moët）——只抿一口，为了肝脏着想——好让想象力焕发出来。就这样越走越远，随着阳光般的幻想引领：薛西斯（Xerxes）、伟大的庞培（Pompey）、带着全部军团的凯撒（Caesar）、摆满生蚝的卢库卢斯（Lucullus），他们可曾享受过这样的快乐——在伦敦街头痛痛快快地花钱，带着爽朗的笑声？与这相比，穆罕默德的天堂又算什么？
 
 ===Original===
 The exquisite delight of utterly abandoned extravagance, no counting—anathemas on counting and calculation! If life be not a dream, what is the use of living?
@@ -65,7 +65,7 @@ Besides, there's no entertainment in the world like the streets of London on a s
 It is well worth a ten-pound note any day in May; fifty pounds sometimes at 1 p.m., merely to look on, I mean, it is worth it; but you can see this living show for nothing. Let the grandees go to the opera; for me, the streets.
 
 ===Chinese===
-再说了，世间没有什么娱乐比得上阳光下或煤气灯下的伦敦街头。店铺、马车、行人、生活里零零碎碎的片段、人们的来来往往、生活的"碎片"、瞥见的幽暗角落、衣裙、女人；天哪，我们说到哪儿去了？无论如何，事实就是：对于有眼光的人来说，世界上最好的娱乐就是在伦敦街头闲逛。剧院、音乐会、降神会、阿尔伯特音乐厅、博物馆、画廊，不过都是些刻板规矩的表演；多数时候沉闷无聊，能去皮卡迪利闲逛的人，谁还有心思再去看那些玩意儿？
+再说了，世间没有什么娱乐比得上阳光下或煤气灯下的伦敦街头。店铺、马车、行人、生活里零零碎碎的片段、人们的来来往往、生活的“碎片”、瞥见的幽暗角落、衣裙、女人；天哪，我们说到哪儿去了？无论如何，事实就是：对于有眼光的人来说，世界上最好的娱乐就是在伦敦街头闲逛。剧院、音乐会、降神会、阿尔伯特音乐厅、博物馆、画廊，不过都是些刻板规矩的表演；多数时候沉闷无聊，能去皮卡迪利闲逛的人，谁还有心思再去看那些玩意儿？
 五月份任何一天都值一张十镑钞票；有时候下午一点钟值五十镑，我是说光看看就值；可你花一个子儿不花就能看到这场活生生的表演。让那些大人物去听歌剧吧；对于我，街头就够了。
 
 ===Original===
@@ -85,8 +85,8 @@ Raleigh puffed his clay pipe, sipped, and puffed again. Freddie boomed away on t
 Though stout and short of breath, Raleigh was strong in the arm, he was "up," and he hit hard. The fellow's face was a "picture," coloured in cardinal. Such an opportunity does not occur twice in a lifetime; Raleigh's genius seized the opportunity, and he became great. Actium was a trifle to it.
 
 ===Chinese===
-拉利叼着陶土烟斗吞云吐雾，抿一口酒，又吸一口。弗雷迪在沙发上鼾声如雷。帕门特一家人都在伦敦；拉利和弗雷迪是这样到这儿来的：一天夜里，干草市场街（Haymarket）一家豪华酒吧里出了乱子。那些"清场人"开始粗野地胡闹，混战之中，拉利大显身手。人群推推搡搡，他碰巧被挤到一个有利位置，狠狠地教训了其中一个彪形大汉。
-拉利虽然粗壮又气短，但胳膊有劲，他"站了起来"，下手很重。那家伙的脸成了一幅"画"，染成了枢机主教红。这样的机会一生不会碰到两次；拉利的天才抓住了这个机会，他从此声名大噪。跟这比起来，亚克兴海战（Actium）都算不了什么。
+拉利叼着陶土烟斗吞云吐雾，抿一口酒，又吸一口。弗雷迪在沙发上鼾声如雷。帕门特一家人都在伦敦；拉利和弗雷迪是这样到这儿来的：一天夜里，干草市场街（Haymarket）一家豪华酒吧里出了乱子。那些“清场人”开始粗野地胡闹，混战之中，拉利大显身手。人群推推搡搡，他碰巧被挤到一个有利位置，狠狠地教训了其中一个彪形大汉。
+拉利虽然粗壮又气短，但胳膊有劲，他“站了起来”，下手很重。那家伙的脸成了一幅“画”，染成了枢机主教红。这样的机会一生不会碰到两次；拉利的天才抓住了这个机会，他从此声名大噪。跟这比起来，亚克兴海战（Actium）都算不了什么。
 
 ===Original===
 There were mighty men before Agamemnon, and there are mighty men who do not figure in the papers.
@@ -102,9 +102,9 @@ Raleigh was a man of his age; he lost not a moment; having got the glory, the ne
 In case anyone should suppose I approve of midnight battle, I may as well label the account at once: "This is a goak."
 
 ===Chinese===
-拉利带着弗雷迪一走了之——弗雷迪也参与了收尾，而且被"见了血"。凌晨时分雇一辆双轮马车到帕丁顿（Paddington）；在清晨的湿雾中，车轮咕咕、咕咕地碾过，火车呼哧、鸣笛，宽轨哐当哐当，他们就这么消失了。
+拉利带着弗雷迪一走了之——弗雷迪也参与了收尾，而且被“见了血”。凌晨时分雇一辆双轮马车到帕丁顿（Paddington）；在清晨的湿雾中，车轮咕咕、咕咕地碾过，火车呼哧、鸣笛，宽轨哐当哐当，他们就这么消失了。
 拉利是这个时代的人；他一刻也不耽误；既然已经得了荣耀，接下来就是要逃避责任；总之，他从人们的视线中溜走了，直到追查的风头过去，那场战役的兴奋劲儿消退。
-万一有人以为我赞成午夜斗殴，我不妨给这段叙述贴个标签："此乃笑谈。"
+万一有人以为我赞成午夜斗殴，我不妨给这段叙述贴个标签：“此乃笑谈。”
 
 ===Original===
 I do *not* approve of brawls at the bar, but I have set myself the task to describe a bit of human life exactly as it really is, and I can assure you as a honest fact that Raleigh by that lucky knock became a very great man indeed among people as they really are. People as they really are, are not all Greek scholars.
@@ -120,9 +120,9 @@ But Raleigh *was* a hero to his valet.
 He was not only a hero to Nobbs the valet; he had perfectly fascinated him. The instant he was off duty Nobbs began to be a Raleigh to himself. He put on a coat cut in the Raleigh careless style; in fact, he dressed himself Raleigh all over. His private hat was exactly like Raleigh's; so was his necktie, the same colour, shape, and bought at the same shop; so were his boots. He kept a sovereign loose in his waistcoat pocket, because that was where Raleigh carried his handy gold. He smoked a cutty-pipe, and drank endless whiskies—just like Raleigh, "the very ticket"—he had his betting-book, and his telegrams, and his money on "hosses," and his sporting paper, and his fine photographs of fine women. He swore in Raleigh's very words, and used to spit like him; Raleigh, if ever he chanced to expectorate,碰巧吐痰时，有一种歪着嘴角的怪样子，诺布斯也是这样。在城里的时候，诺布斯去的是完全一样的酒吧（当然，总是小心翼翼、避人耳目），完全一样的剧院；活脱脱一个拉利，从最细微的末节都像。哎呀，拉利极少给手表上弦——大大咧咧的拉利；于是诺布斯的手表也几乎不走。"你瞧好了，"诺布斯对他一位知心好友说，在他们喝完无数杯威士忌、抽了一把又一把拉利的烟草之后，"你瞧好了，假如我是*他*，手里有的是钱，还有那些好说话的老先生们，像装烟斗一样容易就掏出钱来，老天爷！*我*还不出去摆阔！我肯定干，*我*干。我要让他的那片白教堂区（Whitechapel）赚得飞转，我敢打赌我会的。我要大喝特喝。要是我不在米德尔帕克杯（Middle Park Plate）上押一千镑才怪呢！啊！汤米（Tommy），我的好兄弟，你说对不对！我会弄来成群的女人；有些在马车里，有些在家里，还有些带去看戏——正正经经的姑娘，我是说——只要拉利勾勾手指头，她们就会成群结队地来。我敢说我会把这老宅子（帕门特庄园）塞满女人！只要我是他！我真想朝那个侍者伙计的鼻子来一拳，就像*他*干的那样！噢，天哪！噢，汤米！"诺布斯想到做"他"的美妙幻象，差点哭了出来。
 
 ===Chinese===
-"没有人是他的贴身男仆眼中的英雄，"谚语这么说，拿破仑不是，迪斯雷利（Disraeli）不是，所罗门（Solomon）也不是。
+“没有人是他的贴身男仆眼中的英雄，”谚语这么说，拿破仑不是，迪斯雷利（Disraeli）不是，所罗门（Solomon）也不是。
 可拉利*就是*他的贴身男仆眼中的英雄。
-他不只是男仆诺布斯（Nobbs）眼中的英雄；他简直把诺布斯迷得神魂颠倒。诺布斯一不当差，就开始把自己装扮成拉利。他穿上一件模仿拉利那种随意风格裁剪的大衣；事实上，他从头到脚都打扮成了拉利。他私下戴的帽子跟拉利的一模一样；领带也一样——同样的颜色、同样的款式、在同一家店买的；靴子也一样。他在马甲口袋里揣一枚散放的金镑，因为拉利就是随身带着应急金币的。他抽短烟斗，喝不完的威士忌——跟拉利一模一样，"十足的翻版"——他也备了赌赛马的本子，也发电报，也在"马匹"上下注，也看赛马报，也有漂亮女人的精美照片。他学着拉利的口头禅骂人，像他那样吐痰；拉利碰巧要吐痰时，有一种歪着嘴角的怪样子，诺布斯也照学不误。在城里的时候，诺布斯去的是完全一样的酒吧（当然，总是小心翼翼、避人耳目），完全一样的剧院；活脱脱一个拉利，从最细微的末节都像。哎呀，拉利极少给手表上弦——大大咧咧的拉利；于是诺布斯的手表也几乎不走。"你瞧好了，"诺布斯对他一位知心好友说，在他们喝完无数杯威士忌、抽了一把又一把拉利的烟草之后，"你瞧好了，假如我是*他*，手里有的是钱，还有那些好说话的老先生们，像装烟斗一样容易就掏出钱来，老天爷！*我*还不出去摆阔！我肯定干，*我*干。我要让他的那片白教堂区（Whitechapel）赚得飞转，我敢打赌我会的。我要大喝特喝。要是我不在米德尔帕克杯（Middle Park Plate）上押一千镑才怪呢！啊！汤米（Tommy），我的好兄弟，你说对不对！我会弄来成群的女人；有些在马车里，有些在家里，还有些带去看戏——正正经经的姑娘，我是说——只要拉利勾勾手指头，她们就会成群结队地来。我敢说我会把这老宅子（帕门特庄园）塞满女人！只要我是他！我真想朝那个侍者伙计的鼻子来一拳，就像*他*干的那样！噢，天哪！噢，汤米！"诺布斯想到做"他"的美妙幻象，差点哭了出来。
+他不只是男仆诺布斯（Nobbs）眼中的英雄；他简直把诺布斯迷得神魂颠倒。诺布斯一不当差，就开始把自己装扮成拉利。他穿上一件模仿拉利那种随意风格裁剪的大衣；事实上，他从头到脚都打扮成了拉利。他私下戴的帽子跟拉利的一模一样；领带也一样——同样的颜色、同样的款式、在同一家店买的；靴子也一样。他在马甲口袋里揣一枚散放的索维林金币，因为拉利就是随身带着应急金币的。他抽短烟斗，喝不完的威士忌——跟拉利一模一样，“十足的翻版”——他也备了赌赛马的本子，也发电报，也在“马匹”上下注，也看赛马报，也有漂亮女人的精美照片。他学着拉利的口头禅骂人，像他那样吐痰；拉利碰巧要吐痰时，有一种歪着嘴角的怪样子，诺布斯也照学不误。在城里的时候，诺布斯去的是完全一样的酒吧（当然，总是小心翼翼、避人耳目），完全一样的剧院；活脱脱一个拉利，从最细微的末节都像。哎呀，拉利极少给手表上弦——大大咧咧的拉利；于是诺布斯的手表也几乎不走。“你瞧好了，”诺布斯对他一位知心好友说，在他们喝完无数杯威士忌、抽了一把又一把拉利的烟草之后，“你瞧好了，假如我是*他*，手里有的是钱，还有那些好说话的老先生们，像装烟斗一样容易就掏出钱来，老天爷！*我*还不出去摆阔！我肯定干，*我*干。我要让他的那片白教堂区（Whitechapel）赚得飞转，我敢打赌我会的。我要大喝特喝。要是我不在米德尔帕克杯（Middle Park Plate）上押一千镑才怪呢！啊！汤米（Tommy），我的好兄弟，你说对不对！我会弄来成群的女人；有些在马车里，有些在家里，还有些带去看戏——正正经经的姑娘，我是说——只要拉利勾勾手指头，她们就会成群结队地来。我敢说我会把这老宅子（帕门特庄园）塞满女人！只要我是他！我真想朝那个侍者伙计的鼻子来一拳，就像*他*干的那样！噢，天哪！噢，汤米！”诺布斯想到做“他”的美妙幻象，差点哭了出来。
 
 ===Original===
 Why, Raleigh was not only a Hero, he was a Demigod to his valet! Not only Nobbs, but the footmen, and the grooms, and the whole race of servants everywhere who had caught a glimpse of Raleigh looked upon him as the Ideal Man. So did the whole race of "cads" in the bars and at the races, and all over town and country, all of that sort who knew anything of Raleigh sighed to be like "he."
@@ -130,6 +130,6 @@ The fellow who said that "No man is a hero to his valet" seemed to suppose that 
 If only Nobbs could have been "he," no doubt whatever he would have "done it" very big indeed. But he would have left out of his copy that part of Raleigh's nature which, in spite of the whiskey and the cutty, and the rest of it, made him still a perfect gentleman at heart. Nobbs didn't want to be a perfect gentleman.
 
 ===Chinese===
-嘿，拉利在他的贴身男仆眼里，不只是英雄，简直是一位半神！不只是诺布斯，凡是瞥见过拉利一眼的脚夫、马夫、到处的仆役阶层，都把他视为理想之人。酒吧里和赛马场上的，城乡各地的，那整批"粗人"中凡是知道拉利的人，也无不渴望像"他"一样。
-说"没有人是他的贴身男仆眼中的英雄"的那个人，似乎以为世人只崇拜善良和神圣的品质。大错特错；世人钦佩得五体投地的，不是英雄气概，恰恰是低俗、粗鄙、流氓气的那一面。
-要是诺布斯能变成"他"，毫无疑问他一定"干得"非常漂亮。但他会把拉利天性中那一部分——尽管有威士忌、有短烟斗、有诸如此类的东西，但他骨子里仍然是一个十足的绅士——从自己的模仿中剔除掉。诺布斯才不想做一个十足的绅士呢。
+嘿，拉利在他的贴身男仆眼里，不只是英雄，简直是一位半神！不只是诺布斯，凡是瞥见过拉利一眼的脚夫、马夫、到处的仆役阶层，都把他视为理想之人。酒吧里和赛马场上的，城乡各地的，那整批“粗人”中凡是知道拉利的人，也无不渴望像“他”一样。
+说“没有人是他的贴身男仆眼中的英雄”的那个人，似乎以为世人只崇拜善良和神圣的品质。大错特错；世人钦佩得五体投地的，不是英雄气概，恰恰是低俗、粗鄙、流氓气的那一面。
+要是诺布斯能变成“他”，毫无疑问他一定“干得”非常漂亮。但他会把拉利天性中那一部分——尽管有威士忌、有短烟斗、有诸如此类的东西，但他骨子里仍然是一个十足的绅士——从自己的模仿中剔除掉。诺布斯才不想做一个十足的绅士呢。

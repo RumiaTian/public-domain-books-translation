@@ -1,12 +1,4 @@
 ## The Passing Show / 浮世掠影
-===Original===
-
-
-
-===Chinese===
-
-浮世掠影
-
 ### I / 一
 ===Original===
 

@@ -244,7 +244,7 @@ I looked at the speaker with sudden suspicion. And now I could see that the flax
 “Oh, yes,” replied Thorndyke. “But it must be on a totally different scale from that of the stage. A wig, and especially a beard or moustache, must be joined up at the edges with hair actually stuck on the skin with transparent cement and carefully trimmed with scissors. The same applies to eyebrows; and alterations in the colour of the skin must be carried out much more subtly. Polton’s nose has been built up with a small covering of toupee-paste, the pimples on the cheeks produced with little particles of the same material; and the general tinting has been done with greasepaint with a very light scumble of powder colour to take off some of the shine. This would be possible in outdoor makeup, but it would have to be done with the greatest care and delicacy; in fact, with what the art-critics call ‘reticence.’ A very little makeup is sufficient and too much is fatal. You would be surprised to see how little paste is required to alter the shape of the nose and the entire character of the face.”
 
 ===Chinese===
-“哦，可以，”桑代克答道，“但尺度必须同舞台上的完全不同。假发——尤其是假胡须或髭——边缘必须用真正以透明胶黏贴在皮肤上、又用剪子细心修过的毛发衔接起来。眉毛也是同样的道理；肤色的改变则必须做得微妙得多。波尔顿的鼻子是拿一小层假发膏（toupee-paste）堆叠出来的，两颊的粉刺则是用同一种材料的小颗粒做出来的；整个上色用的是油彩，再极轻地干擦一层粉彩，去掉一些油亮。这些在户外化装里都是可行的，但必须以最大的细心和巧手来做；说实在的，要做到艺术评论家所谓的“含蓄”（reticence）。一点点化装就尽够了，过了头便致命。看见区区多少一点膏子便能改变鼻子的形状、改变整张脸的品貌，你会大吃一惊。”
+“哦，可以，”桑代克答道，“但尺度必须同舞台上的完全不同。假发——尤其是假胡须或髭——边缘必须用真正以透明胶黏贴在皮肤上、又用剪子细心修过的毛发衔接起来。眉毛也是同样的道理；肤色的改变则必须做得微妙得多。波尔顿的鼻子是拿一小层假发膏（toupee-paste）堆叠出来的，两颊的粉刺则是用同一种材料的小颗粒做出来的；整个上色用的是油彩，再极轻地干擦一层粉彩，去掉一些油亮。这些在户外化装里都是可行的，但必须以最大的细心和巧手来做；说实在的，要做到艺术评论家所谓的‘含蓄’（reticence）。一点点化装就尽够了，过了头便致命。看见区区多少一点膏子便能改变鼻子的形状、改变整张脸的品貌，你会大吃一惊。”
 
 ===Original===
 At this moment there came a loud knock at the door; a single, solid dab of the knocker which Polton seemed to recognize, for he ejaculated:
@@ -298,7 +298,7 @@ Polton’s presence of mind, however, seemed to have entirely forsaken him, for 
 “That’s me, sir,” said the voice; and in response to Thorndyke’s invitation, a typical “growler” cabman of the old school, complete even to imbricated cape and dangling badge, stalked into the room, and glancing round with a mixture of embarrassment and defiance, suddenly fixed on Polton’s nose a look of devouring curiosity.
 
 ===Chinese===
-“正是在下，先生，”那嗓音应道；应着桑代克的邀请，一位旧派“吼车”（growler，四轮出租马车）车夫的典型人物大步走进屋来，连鳞片叠缀的斗篷和垂晃的铜牌照牌都一应俱全；他环顾四周，神色又窘迫又倔强，忽然把一道饥渴难耐的好奇目光，牢牢钉在了波尔顿的鼻子上。
+“正是在下，先生，”那嗓音应道；应着桑代克的邀请，一位旧派“吼车”（growler，四轮出租马车）车夫的典型人物大步走进屋来，连鳞片叠缀的斗篷和垂晃的铜牌照都一应俱全；他环顾四周，神色又窘迫又倔强，忽然把一道饥渴难耐的好奇目光，牢牢钉在了波尔顿的鼻子上。
 
 ===Original===
 “Here you are, then,” Polton remarked nervously.
@@ -478,7 +478,7 @@ Thorndyke wrote down the cabman’s statement verbatim together with his own que
 “I couldn’t see much of her because her head was wrapped up in a sort of woollen veil. But I should say she wasn’t a chicken. Might have been about the same age as the gent, but I couldn’t swear to that. She seemed a trifle rickety on the pins too; in fact they were a rum-looking couple. I watched ’em tottering across the pavement and up the stairs, hanging on to each other, him peering through his blinkers and she trying to see through her veil, and I thought it was a jolly good job they’d got a nice sound cab and a steady driver to bring ’em safe home.”
 
 ===Chinese===
-“她的模样我可瞧不真，因为脑袋裹在一幅毛线面纱里。不过要我说，她可不是只嫩雏儿。年纪兴许跟那位老爷不相上下，不过这我可不敢赌咒。她那两条腿瞧着也有些打晃；说实在的，他们俩是一对怪模怪样的主儿。我瞧着他们相互搀着、颤颤巍巍地挪过人行道往楼梯上蹭——他隔着那对“遮眼罩”眯缝着瞅，她隔着面纱使劲地瞧——我心里想，多亏他们雇着一辆结实的好车、一个稳当的车夫，把他们平平安安送到家，真是天大的造化。”
+“她的模样我可瞧不真，因为脑袋裹在一幅毛线面纱里。不过要我说，她可不是只嫩雏儿。年纪兴许跟那位老爷不相上下，不过这我可不敢赌咒。她那两条腿瞧着也有些打晃；说实在的，他们俩是一对怪模怪样的主儿。我瞧着他们相互搀着、颤颤巍巍地挪过人行道往楼梯上蹭——他隔着那对‘遮眼罩’眯缝着瞅，她隔着面纱使劲地瞧——我心里想，多亏他们雇着一辆结实的好车、一个稳当的车夫，把他们平平安安送到家，真是天大的造化。”
 
 ===Original===
 “How was the lady dressed?”

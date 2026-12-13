@@ -95,7 +95,7 @@ That is a good religion, as good as Christianity. I wonder if I can learn to bel
 The sun was low; the shadow sides of cliffs became deep pools of violet seeping out across the sand. She rose and drew her blanket about her, composing herself for contacts with intrusive humanity. Down the steep trail her little, moccasined feet sought the sure footholds lightly. Above her feet, the clumsy deerskin leggings were thick; the heavy blanket gave a quaint stiffness to her body. Wrapped so, her feet and head and slender hands alone showing, she became pathetically small, a wisp; but her thoughtful eyes were not pathetic.
 
 ===Chinese===
-太阳低了；岩壁背阴的那一面成了一汪汪紫色的深潭，慢慢渗到沙地上去。她站起身，把毯子往身上一裹，定住神，预备去应付闯上来的世人。陡峭的小径上，她那双小小的、裹着鹿皮鞋的脚，轻轻地找着一个个稳当的落脚处。脚踝往上，是厚墩墩、笨乎乎的鹿皮绑腿；沉重的毯子给她的身子添了一种古怪的僵直。这样裹着，只露出一双脚、一颗头和一双细长的手，她显得小得可怜，像一茎细草；可她那双若有所思的眼睛，一点不可怜。
+太阳低了；岩壁背阴的那一面成了一汪汪紫色的深潭，慢慢渗到沙地上去。她站起身，把毯子往身上一裹，定住神，预备去应付闯上来的世人。陡峭的小径上，她那双小小的、裹着鹿皮靴的脚，轻轻地找着一个个稳当的落脚处。脚踝往上，是厚墩墩、笨乎乎的鹿皮绑腿；沉重的毯子给她的身子添了一种古怪的僵直。这样裹着，只露出一双脚、一颗头和一双细长的手，她显得小得可怜，像一茎细草；可她那双若有所思的眼睛，一点不可怜。
 
 ===Original===
 The American guide hailed her as she passed his camp, using her school name, “Hi, there, Lily!” She dismissed him with a measuring glance that made his backbone feel cool.

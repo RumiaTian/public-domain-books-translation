@@ -50,6 +50,7 @@ As he sat comfortably in the padded upholstery of the tube car, Merssu smiled ag
 The game had been worth it. Five years ago, he had been a revolutionary, slinking through the alleys at night, always in danger﻿—and always clever. Four years of that, and then﻿—Empire. Absolute rule over the entire Greater Magellanic Cloud. Now he was once again in danger. But it was a danger he had long ago foreseen, and planned for. And the past year had been worth it. He laughed again. Poor, addle-witted Tors! Left with the empty bag in his hands.
 
 ===Chinese===
+
 首相的脚步声重新嗒嗒地敲过地面。房门合上了。
 
 梅苏淡淡一笑。他起身打开座椅后面的暗门，反手掩上，闪进一条无人知晓的通道。十分钟后，他已置身一列专线管道车中，车子横穿半个大陆，直抵一片古老而荒芜的群山腹地。
@@ -57,8 +58,6 @@ The game had been worth it. Five years ago, he had been a revolutionary, slinkin
 梅苏惬意地倚在管道车的软垫座榻里，又微笑了。可怜的托尔斯！这样沉不住气。永远是那副歇斯底里的做派——或许是个十足的煽动家，却不是个聪明人。不，从来都不是。聪明人懂得牌局何时终了。于是梅苏笑了起来。
 
 这局牌下得值。五年前，他还是个革命党，夜里贴着小巷的墙根潜行，时时身处险境——却也时时聪明。这样熬了四年，然后——帝国。整个大麦哲伦云的绝对统治。如今他再度身处险境。但这个险局他早已预见，早有安排。而过去这一年，也下得值。他又笑了。可怜的、脑子一团浆糊的托尔斯！到头来只落得两手攥着一只空袋子。
-
----
 
 ===Original===
 The spaceship rested like a crouching bullet in its chamber. As he slid the tubeway door shut behind him, Merssu admired the savage sleekness of its lines once again. Even more, he admired his cleverness in having it built. A clever man always has a back door. He crossed the hangar floor unhurriedly, and climbed into the ship.
@@ -88,6 +87,7 @@ He laughed aloud, the deep bass sound echoing through the control chamber. Why n
 Still laughing, he blasted the ship out of its hangar into the darkness of space, and a little later, into hyperspace, while the big blue ships of Earth smashed his discarded Empire behind him.
 
 ===Chinese===
+
 梅苏暗自轻笑。在他身后，飞船的巨大货舱里储藏着大麦哲伦云文明所拥有的每一部机器、每一件武器的可运转模型。还有图纸、手册、说明，全部译成任何智慧生物都能读懂的基础符号。一整个文明就装在这艘船里，随时可以带给梅苏选中的任何族群。他只需进入超空间，把自己隐没在地球人或叛党都无从追踪的地方，在那儿寻到一个刚刚开始从泥沼里爬起的原始种族。他会带给他们文明。而作为回报，他将得到——神格！
 
 那些原始人将会崇拜他。他将是火神梅苏（Merssu the Firegod），挟雷霆自天而降，随身携来文明的馈赠。而馈赠一旦交付，他便会踏着一根火柱重返天穹，许诺在他的子民准备就绪时归来。
@@ -95,8 +95,6 @@ Still laughing, he blasted the ship out of its hangar into the darkness of space
 他放声大笑，低沉的声浪在控制室里回荡。有何不可？他可以飞回太空，等上一年，任那原始世界上世纪流转。待他归来，那个世界便是他的了；不久之后，整个宇宙都将向不朽的火神梅苏之名俯首——因为世上再没有更强大的力量、更深厚的忠诚，能与人对其神明的虔敬相比。
 
 他一路笑着，把飞船轰出机库，射入太空的黑暗，不久又驶入超空间。在他身后，地球人的蓝色巨舰正把他弃如敝屣的帝国砸得粉碎。
-
----
 
 ===Original===
 In a month, he had found his planet, and his people. They were almost human in appearance, but shorter. So much the better. He was like them, but just different enough to be a god.
@@ -208,6 +206,7 @@ The priest motioned with his hand. The man with him blew Merssu’s head off.
 “Blasphemer!” the priest spat disdainfully, his voice filled with disgust. He and his retainer turned back to the car, leaving the body to be carted away later.
 
 ===Chinese===
+
 「在空气上行走，是吗？靠一条 Mark XI 反重力腰带，没错。焚烧海洋和陆地，嗯？凭一支太阳枪，当然。在火焰的手掌里飞翔？你想把话说得有声有色，也由你——可随便哪个喝得烂醉的宇航员蠢货，都会这一套。」
 
 「我告诉你，我就是梅苏！」梅苏尖声嘶喊。「跪下礼拜！」
@@ -219,8 +218,6 @@ The priest motioned with his hand. The man with him blew Merssu’s head off.
 祭司抬手示意。他身旁那人便轰飞了梅苏的脑袋。
 
 「亵渎者！」祭司鄙夷地啐了一口，声音里满是厌恶。他和随从转身回到车上，任那具尸体留在原地，等着稍后被人抬走。
-
----
 
 ===Original===
 Every evening at sunset, the priests of Merssu stand over their altars and intone the words.

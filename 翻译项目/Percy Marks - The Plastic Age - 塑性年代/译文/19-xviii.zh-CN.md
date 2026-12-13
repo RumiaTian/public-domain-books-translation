@@ -16,7 +16,8 @@ In March he angered his fraternity brothers again by refusing a part in the annu
 Bob Tucker took him severely to task. “What do you mean, Hugh,” he demanded, “by turning down the Dramat? Here you’ve got a chance for a lead, and you turn up your nose at it as if you were God Almighty. It seems to me that you are getting gosh-awful high-hat lately. You run around with a bunch of thoroughly wet ones; you never come to fraternity meetings if you can help it; you aren’t half training down at the track; and now you give the Dramat the air just as if an activity or two wasn’t anything in your young life.”
 
 ===Chinese===
-鲍勃·塔克严厉地责备了他。“你这是什么意思，休，”他诘问道，“居然回绝剧社？眼前摆着一个演主角的机会，你却对它嗤之以鼻，倒好像你是全能的上帝似的。照我看，你最近架子摆得也忒大了点儿。你整天同一帮好酒贪杯的家伙厮混；兄弟会开会，你能躲就躲；田径那边你压根儿没好好练；如今又把剧社一脚踢开，倒好像在你这年轻的生涯里，一两项课外活动压根算不上什么似的。”
+
+鲍勃·塔克严厉地责备了他。“你这是什么意思，休，”他诘问道，“居然回绝剧社？眼前摆着一个演主角的机会，你却对它嗤之以鼻，倒好像你是全能的上帝似的。照我看，你最近架子摆得也忒大了点儿。你整天同一帮‘逊’透了的家伙厮混；兄弟会开会，你能躲就躲；田径那边你压根儿没好好练；如今又把剧社一脚踢开，倒好像在你这年轻的生涯里，一两项课外活动压根算不上什么似的。”
 
 ===Original===
 “The Dramat isn’t anything to me,” Hugh replied, trying to keep his temper. Tucker’s arrogance always made him angry. “I can’t act worth a damn. Never could. I tried once in a play at home and made a poor fish of myself, and you can bet your bottom dollar that I’m not going to again.”
@@ -160,7 +161,8 @@ They continued walking in silence for a few minutes, and then Norry said: “I�
 “Well, I was afraid the fellows would razz me. But they don’t. They don’t at all. The fellows over at the Delta Sig house are wonderful to me. They don’t think I’m wet. They don’t razz me for not going on wild parties, though I know that some of the fellows are pretty gay themselves. They ask me to fiddle for them nearly every evening, and they sit and listen very, very quietly just as long as I’ll play. I’m glad you told me to go Delta Sig.”
 
 ===Chinese===
-“起先我还怕伙伴们会糗我。可他们不糗。一点儿也不糗。德尔塔西格宅子里的伙伴们待我好极了。他们不觉得我好酒贪杯。我不去参加狂喝乱闹的酒局，他们也不糗我，虽然我知道有些伙伴自己就挺放浪。差不多每天晚上他们都请我给他们拉琴，我肯拉多久，他们就坐着，安安静静地听多久。真高兴你当初叫我进德尔塔西格。”
+
+“起先我还怕伙伴们会糗我。可他们不糗。一点儿也不糗。德尔塔西格宅子里的伙伴们待我好极了。他们不觉得我‘逊’。我不去参加狂喝乱闹的酒局，他们也不糗我，虽然我知道有些伙伴自己就挺放浪。差不多每天晚上他们都请我给他们拉琴，我肯拉多久，他们就坐着，安安静静地听多久。真高兴你当初叫我进德尔塔西格。”
 
 ===Original===
 Norry made Hugh feel very old and a little crude and hard. He realized that there was something rare, almost exquisite, about the boy, and that he lived largely in a beautiful world of his own imagination. It would have surprised Norry if anyone had told him that his fraternity brothers stood in awe of him, that they thought he was a genius. Some of them were built out of pretty common clay, but they felt the almost unearthly purity of the boy they had made a brother; and the hardest of them, the crudest, silently elected himself the guardian of that purity.

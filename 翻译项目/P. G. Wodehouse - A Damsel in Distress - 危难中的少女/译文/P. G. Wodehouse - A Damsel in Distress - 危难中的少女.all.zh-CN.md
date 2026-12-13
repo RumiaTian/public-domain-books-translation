@@ -54,7 +54,7 @@ The couple on the terrace had turned. Reggie Byng’s face, as he bent over Maud
 
 能从这个古怪的灯芯绒裤身影里认出第七代马什莫顿伯爵的，只有他身边的亲近之人。偶尔在伦敦露面的那位马什莫顿勋爵，在雅典娜俱乐部（Athenaeum Club）同主教们共进午餐也不惹人议论的那位，是一位衣着中规中矩的绅士，谁也想不到他那两条健壮的腿除了头等呢料还肯套别的什么。不过，倘若您肯翻一翻手边的《名人录》（Who’s Who），查到字母“M”打头的那一栏，便会在划给伯爵的那块版面里读到这样的字样：“爱好——园艺。”在这后面，勋爵大人还按捺不住几分得意的谦逊，亲手添了一句：“曾获 1911 年坦普尔花展（Temple Flower Show）杂交香水月季一等奖。”个中情由，尽在不言之中。
 
-在一个业余园丁人人满腔热忱的国度里，马什莫顿勋爵是热忱最盛的那一个。他为花园而活。旁人倾注在最亲的亲人、最爱的爱人身上的深情，马什莫顿一古脑泼洒在种子、玫瑰和肥壤沃土上。他那个阶级中的某些人恨社会主义者和煽动家入骨，马什莫顿的这份恨，则专门留给玫瑰叶蜂幼虫、玫瑰甲虫，还有那种黄白色的小虫子——那小东西品性堕落、心术阴险到如此地步，一辈子都得靠化名过活：有时唤作玫瑰跳虫，有时唤作蓟马。马什莫顿是个心思简单的老实人——温和平顺。可一旦把他放进蓟马中间，他就成了贩售死亡与屠戮的贩子，跻身阿提拉、成吉思汗一级的大毁灭者之列。蓟马专趴在玫瑰叶的背面，吮吸叶汁，把叶子吸得发黄；在这件事上，马什莫顿勋爵的态度严苛到了这般田地：哪怕是他自己的亲祖母，倘若叫他撞见趴在他一片玫瑰叶的背面吸汁，他也会把一罐鲸油溶液兜头浇下去。
+在一个业余园丁人人满腔热忱的国度里，马什莫顿勋爵是热忱最盛的那一个。他为花园而活。旁人倾注在最亲的亲人、最爱的爱人身上的深情，马什莫顿一股脑泼洒在种子、玫瑰和肥壤沃土上。他那个阶级中的某些人恨社会主义者和煽动家入骨，马什莫顿的这份恨，则专门留给玫瑰叶蜂幼虫、玫瑰甲虫，还有那种黄白色的小虫子——那小东西品性堕落、心术阴险到如此地步，一辈子都得靠化名过活：有时唤作玫瑰跳虫，有时唤作蓟马。马什莫顿是个心思简单的老实人——温和平顺。可一旦把他放进蓟马中间，他就成了贩售死亡与屠戮的贩子，跻身阿提拉、成吉思汗一级的大毁灭者之列。蓟马专趴在玫瑰叶的背面，吮吸叶汁，把叶子吸得发黄；在这件事上，马什莫顿勋爵的态度严苛到了这般田地：哪怕是他自己的亲祖母，倘若叫他撞见趴在他一片玫瑰叶的背面吸汁，他也会把一罐鲸油溶液兜头浇下去。
 
 一天之中，唯有晚饭后那段时间，他才从手上生茧的劳作者变回贵族老爷：在卡罗琳夫人的撺掇之下——这件事她从不让他消停——他退进私人书房，编纂他的《家族史》，由能干的秘书爱丽丝·法拉第（Alice Faraday）在旁协助。然而这部鸿篇巨制进展迟缓。在露天底下泡足十个钟头，铁打的人也要犯困；马什莫顿勋爵常常一句话说到一半便沉沉睡去，惹得法拉第小姐好不恼火——她是个尽职的姑娘，拿了薪水，就想把活干得对得起钱。
 
@@ -330,7 +330,7 @@ Reggie’s face brightened. He caught her drift.
 
 “嗯？什么？新闻？您吃早饭的时候没弄到一张报纸吗？里头没什么大不了的。塔姆·达根（Tam Duggan）在普雷斯特威克（Prestwick）赢了亚历克·弗雷泽（Alec Fraser），领先三洞，还剩两洞没打。旁的我没怎么留意。雷加尔剧院（the Regal）新上了一部音乐喜剧，昨天夜里首演，看那样子，就跟‘妈妈亲手做的’一个路数。《晨邮报》（Morning Post）给了它一篇呱呱叫的剧评。这个礼拜我得抽空溜上城里瞧一眼去。”
 
-卡罗琳夫人蹙起眉头。哥哥心不在焉在前，侄子转眼又这样不开窍，叫她不快。
+卡罗琳夫人蹙起眉头。哥哥心不在焉在前，继子转眼又这样不开窍，叫她不快。
 
 “不，不，不。我是说，你同莫德聊了老大半天，她听你说话的神气听得津津有味。我原指望你能带给我一点好消息。”
 
@@ -356,7 +356,7 @@ Lady Caroline uttered a wordless sound.
 
 ===Chinese===
 
-“我给她讲解昨天第十一洞的事，我从沙坑里用三号木杆打出去，球不偏不倚正落到旗杆跟前。老实说，就当时那个情形，这一杆打得实在漂亮。我把球右曲进了那个小不点儿沙坑，您知道；如今我用铁杆就是打不直——那颗球就趴在沙子里，仰着脸朝我咧嘴笑。当然，严格讲起来，我本该用挖起杆的，可是——”
+“我给她讲解昨天第十一洞的事，我从沙坑里用勺杆打出去，球不偏不倚正落到旗杆跟前。老实说，就当时那个情形，这一杆打得实在漂亮。我把球右曲进了那个小不点儿沙坑，您知道；如今我用铁杆就是打不直——那颗球就趴在沙子里，仰着脸朝我咧嘴笑。当然，严格讲起来，我本该用挖起杆的，可是——”
 
 “你的意思是，雷吉，机会那么好，你竟没有向莫德求婚？”
 
@@ -688,6 +688,7 @@ George Bevan turned the corner now, walking slowly, and, it seemed to Mac, gloom
 He disappeared into his glass case. George Bevan remained outside in the street surveying the frisking children with a sombre glance. They seemed to him very noisy, very dirty and very young. Disgustingly young. Theirs was joyous, exuberant youth which made a fellow feel at least sixty. Something was wrong with George today, for normally he was fond of children. Indeed, normally he was fond of most things. He was a good-natured and cheerful young man, who liked life and the great majority of those who lived it contemporaneously with himself. He had no enemies and many friends.
 
 ===Chinese===
+
 “早，麦克。”
 
 “早上好，先生。”
@@ -697,8 +698,6 @@ He disappeared into his glass case. George Bevan remained outside in the street 
 “有的，先生。有几份电报。我这就取来。哦，我一定给您*取*来。”麦克说，那口气就像在安抚一位心存疑虑的朋友兼赞助人，叫他放心自己有本事办成一件赫拉克勒斯（Hercules）式的苦差。
 
 他缩回玻璃亭子里去了。乔治·贝文留在外头街上，阴沉沉地打量着那些撒欢的孩子。在他眼里，他们吵得要命，脏得要命，又年轻得要命。年轻得可恶。那是欢蹦乱跳、精力过剩的青春，叫人觉得自己少说也有六十岁。乔治今天有点儿不对劲，因为往常他是喜欢孩子的。说实在的，往常他差不多样样都喜欢。他是个脾性宽厚、心气开朗的青年，热爱生活，也热爱跟他同时过着这份生活的绝大多数人。他没有仇人，朋友倒有一大帮。
-
----
 
 ===Original===
 But today he had noticed from the moment he had got out of bed that something was amiss with the world. Either he was in the grip of some divine discontent due to the highly developed condition of his soul, or else he had a grouch. One of the two. Or it might have been the reaction from the emotions of the previous night. On the morning after an opening your sensitive artist is always apt to feel as if he had been dried over a barrel.
@@ -1002,6 +1001,7 @@ Miss Dore dived into her vanity case and produced a puff with which she proceede
 “About five years. I was a stenographer in the house that published his songs when I first met him. And there’s another thing you’ve got to hand it to George for. He hasn’t let success give him a swelled head. The money that boy makes is sinful, Mac. He wears thousand dollar bills next to his skin winter and summer. But he’s just the same as he was when I first knew him, when he was just hanging around Broadway, looking out for a chance to be allowed to slip a couple of interpolated numbers into any old show that came along. Yes. Put it in your diary, Mac, and write it on your cuff, George Bevan’s all right. He’s an ace.”
 
 ===Chinese===
+
 多尔小姐伸手掏进化妆盒，摸出一个粉扑，扑扑地给鼻子补起粉来。
 
 “作曲家全是疯子，麦克。我从前待过一个班子，经理把作曲家数落得一钱不值，说整本谱子里没有一个唱段带调儿。那可怜虫也承认自己的曲子不大成调，可他说他的音乐妙就妙在有一股奇香。他们全这德行。爵士乐像是直冲他们脑门。不过乔治没毛病，谁说闲话你都别信。”
@@ -1010,19 +1010,16 @@ Miss Dore dived into her vanity case and produced a puff with which she proceede
 
 “五年上下。我刚认识他那会儿，还在出版他歌曲的那家公司里当速记员呢。还有一样，你也得服乔治：成了功，脑袋没跟着肿起来。那小子挣的钱都造孽，麦克。他一年到头把千元大票贴身穿在身上。可他跟刚认识那会儿一模一样，那阵子他还在百老汇一带晃悠，就巴望哪家班子赏脸，容他在随便哪出旧戏里塞进两支插曲。没错儿。麦克，记到你的日记本上，再写到你袖口上：乔治·贝文是个好人。他是王牌。”
 
----
-
 ===Original===
 Unconscious of these eulogies, which, coming from one whose judgment he respected, might have cheered him up, George wandered down Shaftesbury Avenue feeling more depressed than ever. The sun had gone in for the time being, and the east wind was frolicking round him like a playful puppy, patting him with a cold paw, nuzzling his ankles, bounding away and bounding back again, and behaving generally as east winds do when they discover a victim who has come out without his spring overcoat. It was plain to George now that the sun and the wind were a couple of confidence tricksters working together as a team. The sun had disarmed him with specious promises and an air of cheery goodfellowship, and had delivered him into the hands of the wind, which was now going through him with the swift thoroughness of the professional holdup artist. He quickened his steps, and began to wonder if he was so sunk in senile decay as to have acquired a liver.
 
 He discarded the theory as repellent. And yet there must be a reason for his depression. Today of all days, as Mac had pointed out, he had everything to make him happy. Popular as he was in America, this was the first piece of his to be produced in London, and there was no doubt that it was a success of unusual dimensions. And yet he felt no elation.
 
 ===Chinese===
+
 这些颂词，出自一位他器重其眼光的人之口，本可能叫他精神一振，可惜乔治一句也没听见。他信步走上沙夫茨伯里大道，比先前愈发消沉。太阳一时躲了起来，东风却像只撒欢的小狗，绕着他嬉闹：用冷爪子拍他，拿鼻子蹭他的脚脖子，蹿出去又蹿回来——东风发觉了一个没穿春大衣就出门的牺牲品时，向来是这么个做派。乔治如今算是看明白了：太阳和风是两个搭伙行骗的老千。太阳先拿花言巧语的许诺和一副乐呵呵的好哥们架势卸了他的防备，把他交到风手里；风随即以职业劫道老手的麻利劲，把他从头到脚搜刮了一遍。他加快脚步，心里开始嘀咕：自己莫非老朽得连肝都添出了一只？
 
 这个说法太不体面，叫他否了。可他这么消沉，总该有个缘故。偏偏在今天——麦克都说过了——他样样都有该高兴的理由。他在美国人气正旺，这又是他的戏头一回在伦敦上演，而且毫无疑问，它红得不同寻常。可他就是高兴不起来。
-
----
 
 ===Original===
 He reached Piccadilly and turned westwards. And then, as he passed the gates of the In and Out Club, he had a moment of clear vision and understood everything. He was depressed because he was bored, and he was bored because he was lonely. Mac, that solid thinker, had been right. The solution of the problem of life was to get hold of the right girl and have a home to go back to at night. He was mildly surprised that he had tried in any other direction for an explanation of his gloom. It was all the more inexplicable in that fully 80 percent of the lyrics which he had set in the course of his musical comedy career had had that thought at the back of them.
@@ -1032,11 +1029,12 @@ George gave himself up to an orgy of sentimentality. He seemed to be alone in th
 As far as George could see she was an extremely pretty girl, small and dainty, with a proud little tilt to her head and the jaunty walk that spoke of perfect health. She was, in fact, precisely the sort of girl that George felt he could love with all the stored-up devotion of an old buffer of twenty-seven who had squandered none of his rich nature in foolish flirtations. He had just begun to weave a rose-tinted romance about their two selves, when a cold reaction set in. Even as he paused to watch the girl threading her way through the crowd, the east wind jabbed an icy finger down the back of his neck, and the chill of it sobered him. After all, he reflected bitterly, this girl was only alone because she was on her way somewhere to meet some confounded man. Besides there was no earthly chance of getting to know her. You can’t rush up to pretty girls in the street and tell them you are lonely. At least, you can, but it doesn’t get you anywhere except the police station. George’s gloom deepened﻿—a thing he would not have believed possible a moment before. He felt that he had been born too late. The restraints of modern civilization irked him. It was not, he told himself, like this in the good old days.
 
 ===Chinese===
+
 他走到皮卡迪利，朝西拐了过去。行到“出入俱乐部”（In and Out Club）门口，他忽然心头一片澄明，把什么都看明白了。他消沉，是因为他腻烦；他腻烦，是因为他孤独。麦克那位四平八稳的思想家说得不错。人生问题的答案，就是找对姑娘，夜里有个家可回。他隐隐纳闷，自己方才怎么会往别的方向去寻解释。尤其说不通的是：他搞音乐喜剧以来谱过曲的歌词，足足八成，背后藏的都是这个念头。
 
 乔治一头扎进多愁善感的大洪水里。这世界仿佛人人都配了对儿，翻翻滚滚，成了一锅快乐情侣的沸汤，唯独他孤零零一个。满载快乐情侣的出租汽车，每一分钟都打眼前滚过。驶过的公共汽车，叫快乐情侣压得吱呀直响。连街对面的警察，也刚冲一个匆匆走过的女店员咧嘴一笑，女店员也回敬他一笑。整个伦敦唯一看着没主儿的女性，是个棕衣姑娘，正沿着人行道款款而来，四下张望的那副样子，倒像觉得皮卡迪利是桩新鲜刺激的景致。
 
-在乔治眼里，这是位顶标致的姑娘：小巧玲珑，秀气精致，头微微一昂，透着点倨傲，步子轻快利落，一望便知身体好到了十足。说实在的，她恰恰是乔治觉得他能拿全部积蓄的深情去爱的那种姑娘——一个二十七岁的老小子，家底丰厚，那份丰厚的天性却没在愚蠢的调情里挥霍过一分一毫，正攒着劲儿呢。他刚为这两个人织起一袭玫瑰色的罗曼史，一股寒流当头浇了下来。他正驻足看那姑娘在人流里穿行，东风把一根冰凉的手指戳进他的后脖颈，那股寒气叫他醒了过来。说到底，他辛酸地想，这姑娘之所以独自一人，不过是正上哪儿去会一个可咒的男人罢了。再说，要认识她，压根儿没有门儿。你总不能冲到街上，搂着漂亮姑娘说你孤独吧。倒也不是不能，只是除了警察局，你哪儿也到不了。乔治的愁绪又深了一层——片刻之前他还当这是断然不可能的事。他觉得自己生不逢时。现代文明的种种束缚叫他憋闷。他对自己说，美好的旧年月里可不是这样。
+在乔治眼里，这是位顶标致的姑娘：小巧玲珑，秀气精致，头微微一昂，透着点倨傲，步子轻快利落，一望便知身体好到了十足。说实在的，她恰恰是乔治觉得他能拿全部积蓄的深情去爱的那种姑娘——一个二十七岁的老小子，家底丰厚，那份丰厚的天性却没在愚蠢的调情里挥霍过一分一毫，正攒着劲儿呢。他刚为他自己和这位姑娘织起一袭玫瑰色的罗曼史，一股寒流当头浇了下来。他正驻足看那姑娘在人流里穿行，东风把一根冰凉的手指戳进他的后脖颈，那股寒气叫他醒了过来。说到底，他辛酸地想，这姑娘之所以独自一人，不过是正上哪儿去会一个可咒的男人罢了。再说，要认识她，压根儿没有门儿。你总不能冲到街上，搂着漂亮姑娘说你孤独吧。倒也不是不能，只是除了警察局，你哪儿也到不了。乔治的愁绪又深了一层——片刻之前他还当这是断然不可能的事。他觉得自己生不逢时。现代文明的种种束缚叫他憋闷。他对自己说，美好的旧年月里可不是这样。
 
 ===Original===
 In the Middle Ages, for example, this girl would have been a Damsel; and in that happy time practically everybody whose technical rating was that of Damsel was in distress and only too willing to waive the formalities in return for services rendered by the casual passerby. But the twentieth century is a prosaic age, when girls are merely girls and have no troubles at all. Were he to stop this girl in brown and assure her that his aid and comfort were at her disposal, she would undoubtedly call that large policeman from across the way, and the romance would begin and end within the space of thirty seconds, or, if the policeman were a quick mover, rather less.
@@ -1044,11 +1042,10 @@ In the Middle Ages, for example, this girl would have been a Damsel; and in that
 Better to dismiss dreams and return to the practical side of life by buying the evening papers from the shabby individual beside him, who had just thrust an early edition in his face. After all notices are notices, even when the heart is aching. George felt in his pocket for the necessary money, found emptiness, and remembered that he had left all his ready funds at his hotel. It was just one of the things he might have expected on a day like this.
 
 ===Chinese===
+
 譬如中世纪，这位姑娘就是一位“少女”（Damsel）了；而在那个快乐的年代，凡是在名分上定作“少女”的，几乎个个都在危难之中，只求过路的随便哪位人士肯出力相救，礼数一概可以从免。可二十世纪是个散文时代，姑娘就只是姑娘，压根儿没有危难。他要是拦住这位棕衣姑娘，向她担保他的扶助与安慰任凭差遣，她无疑会喊来街对面那个大个子警察，这场罗曼史不出三十秒就会开始并且收场——倘若那警察手脚麻利，还要更短些。
 
 还是撇开幻梦，回到生活的实际一面来吧——比如向身旁那个衣衫寒酸的家伙买份晚报，那人刚把一张早版怼到了他脸上。说到底，剧评总是剧评，哪怕心口作痛。乔治往兜里去摸买报的钱，一摸两手空空，这才记起他把现款全忘在了旅馆。这样的一天，出这样的事，原在他该有的意料之中。
-
----
 
 ===Original===
 The man with the papers had the air of one whose business is conducted on purely cash principles. There was only one thing to be done, return to the hotel, retrieve his money, and try to forget the weight of the world and its cares in lunch. And from the hotel he could despatch the two or three cables which he wanted to send to New York.
@@ -1736,7 +1733,7 @@ The last George saw of her was another of those exhilarating smiles of hers. It 
 
 “很好。”
 
-乔治最后望见她的，又是她那种叫人心花怒放的微笑。这也字字属实是他望见她的最后一眼：不出两分钟他就回来了，马车走了，姑娘走了，整个世界空了。
+乔治最后望见她的，又是她那种叫人心花怒放的微笑。这确确实实是他望见她的最后一眼：不出两分钟他就回来了，马车走了，姑娘走了，整个世界空了。
 
 ===Original===
 
@@ -2062,7 +2059,7 @@ It was George’s practice, when he lunched alone, to relieve the tedium of the 
 
 运气是位女神，凡是求她垂青的人，若想强逼硬娶，她一概不理；这等强横之徒，她掉头便走。可有时候也常有这样的事：倘若我们像小孩子那般谦卑信托，把自己的手放进她的手心，她便会怜悯我们，在我们急需的时辰不肯相负。乔治正满怀指望地守着，巴望有什么好事临头；对这样的乔治，女神几乎立刻便展颜一笑。
 
-乔治有个老习惯：独自用午餐的时候，总要靠一份或几份晚报来给这顿饭解闷。今天，他在皮卡迪利的烤肉馆落座，独自进餐，随身带来一份出得早的《晚间新闻》（Evening News）。映入眼帘的头几条消息里，就有下面这一则，登在内页的一个专栏里——那专栏专以散文和韵文，对当日发生的大小事情说长道短。这一桩事，执笔的先生显然认为值得用韵体替它增光添彩。标题是：
+乔治有个老习惯：独自用午餐的时候，总要靠一份或几份晚报来给这顿饭解闷。今天，他在皮卡迪利烤肉馆落座，独自进餐，随身带来一份出得早的《晚间新闻》（Evening News）。映入眼帘的头几条消息里，就有下面这一则，登在内页的一个专栏里——那专栏专以散文和韵文，对当日发生的大小事情说长道短。这一桩事，执笔的先生显然认为值得用韵体替它增光添彩。标题是：
 
 ===Original===
 
@@ -2210,10 +2207,10 @@ It was George’s practice, when he lunched alone, to relieve the tedium of the 
 
 ===Chinese===
 
- 正打在那人存放午饭的地盘。
+正打在那人存放午饭的地盘。
  那警员说了声“好！好！好！”，
  押着他往地牢里走了一遭。
- 到了藤街（Vine Street Station）警察局，真相尽显：
+ 到了藤街警察局（Vine Street Station），真相尽显：
  贝尔弗勋爵便是肇事者的名衔。
 
 ===Original===
@@ -2416,13 +2413,14 @@ Reggie drove on. As he was strolling back after putting the car away he met Maud
 “Couldn’t get back last night. Had to stick in town and rally round old Boots. Couldn’t desert the old boy in his hour of trial.” Reggie chuckled amusedly. “ ‘Hour of trial,’ is rather good, what? What I mean to say is, that’s just what it was, don’t you know.”
 
 ===Chinese===
+
 雷吉继续朝前开。把车放好、往回溜达的路上，他遇上了莫德。
 
 “喂，莫德，亲爱的老伙计。”
 
 “哟，喂，雷吉。昨晚我还当你该回来了呢。”
 
-“昨晚回不来。得困在城里给老靴子打点一切。老伙计受难的时刻，总不能一走了之吧。”雷吉忍俊不禁地低声笑了。“‘受难的时刻’，这说法相当妙，是不是？我是说，实际情形恰恰就是这个，您知道。”
+“昨晚回不来。得困在城里给老靴子打点一切。老伙计受难的时刻，总不能一走了之吧。”雷吉忍俊不禁地低声笑了。“‘受难的时刻’，这说法相当妙，是不是？我是说，实际情形恰恰就是这个，你知道。”
 
 ===Original===
 “Why, what happened to Percy?”
@@ -2450,11 +2448,12 @@ Maud caught her breath. Somehow, though she could not trace the connection, she 
 “Absolutely. The human tiger, and whatnot. Menace to Society and all that sort of thing. No holding him. For some unexplained reason the generous blood of the Belphers boiled over, and then﻿—zing. They jerked him off to Vine Street. Like the poem, don’t you know. ‘And poor old Percy walked between with gyves upon his wrists.’ And this morning, bright and early, the beak parted him from ten quid. You know, Maud, old thing, our duty stares us plainly in the eyeball. We’ve got to train old Boots down to a reasonable weight and spring him on the National Sporting Club. We’ve been letting a champion middleweight blush unseen under our very roof tree.”
 
 ===Chinese===
+
 莫德倒抽了一口气。不知怎么，虽说理不出其中的干系，她总觉得这桩离奇的祸事必定同她自己那回偷跑有牵连。跟着，她的幽默感压倒了惊惶。一双眼睛欢喜得闪闪发亮。
 
 “你该不是说，这事是珀西干出来的吧？”
 
-“千真万确。人间的猛虎，诸如此类。社会的祸害，这一路的人物。没人管得住他。也不知是怎么一回事情，贝尔弗家世传的热血沸腾过了头，跟着——嗖。人家把他一把拽到了藤街。就跟那首诗里写的一样，您知道：‘可怜的老珀西走在当中，手腕上扣着镣铐。’今天早上，天刚放亮，法官老爷就叫他掏出了十个英镑。我说，莫德，老伙计，咱们的责任直瞪瞪地盯着咱们的眼珠子看。咱们得把老靴子训练到合乎级别的体重，冷不丁把他推上全国体育俱乐部（National Sporting Club）的拳台去。咱们竟让一位中量级冠军在自家屋檐底下白白吐艳，无人得见。”
+“千真万确。人间的猛虎，诸如此类。社会的祸害，这一路的人物。没人管得住他。也不知是怎么一回事情，贝尔弗家世传的热血沸腾过了头，跟着——嗖。人家把他一把拽到了藤街。就跟那首诗里写的一样，你知道：‘可怜的老珀西走在当中，手腕上扣着镣铐。’今天早上，天刚放亮，法官老爷就叫他掏出了十个英镑。我说，莫德，老伙计，咱们的责任直瞪瞪地盯着咱们的眼珠子看。咱们得把老靴子训练到合乎级别的体重，冷不丁把他推上全国体育俱乐部（National Sporting Club）的拳台去。咱们竟让一位中量级冠军在自家屋檐底下白白吐艳，无人得见。”
 
 ===Original===
 Maud hesitated a moment.
@@ -2528,11 +2527,12 @@ He rose defensively.
 Lady Caroline quivered with repressed emotion. This masterly woman had not lost control of herself, but her aristocratic calm had seldom been so severely tested. As Reggie had surmised, she had read the report of the proceedings in the evening paper in the train, and her world had been reeling ever since. Caesar, stabbed by Brutus, could scarcely have experienced a greater shock. The other members of her family had disappointed her often. She had become inured to the spectacle of her brother working in the garden in corduroy trousers and in other ways behaving in a manner beneath the dignity of an Earl of Marshmoreton. She had resigned herself to the innate flaw in the character of Maud which had allowed her to fall in love with a nobody whom she had met without an introduction. Even Reggie had exhibited at times democratic traits of which she thoroughly disapproved. But of her nephew Percy she had always been sure. He was solid rock. He, at least, she had always felt, would never do anything to injure the family prestige. And now, so to speak, “Lo, Ben Adhem’s name led all the rest.” In other words, Percy was the worst of the lot. Whatever indiscretions the rest had committed, at least they had never got the family into the comic columns of the evening papers. Lord Marshmoreton might wear corduroy trousers and refuse to entertain the County at garden parties and go to bed with a book when it was his duty to act as host at a formal ball; Maud might give her heart to an impossible person whom nobody had ever heard of; and Reggie might be seen at fashionable restaurants with pugilists; but at any rate evening paper poets had never written facetious verses about their exploits. This crowning degradation had been reserved for the hitherto blameless Percy, who, of all the young men of Lady Caroline’s acquaintance, had till now appeared to have the most scrupulous sense of his position, the most rigid regard for the dignity of his great name. Yet, here he was, if the carefully considered reports in the daily press were to be believed, spending his time in the very spring-tide of his life running about London like a frenzied Hottentot, brutally assaulting the police. Lady Caroline felt as a bishop might feel if he suddenly discovered that some favourite curate had gone over to the worship of Mumbo Jumbo.
 
 ===Chinese===
+
 他防御性地站起身来。
 
 “容我解释。”
 
-卡罗琳夫人激动得浑身发颤，强自按捺。这位威权在握的女人并没有失态，可她的贵族式安详，也很少受过这样严峻的考验。正如雷吉所料，她在火车上读到了晚报上那桩官司的报道，从那一刻起，她的整个世界便在天旋地转。凯撒叫布鲁图斯（Brutus）刺了一刀，所受的震动也未必更大。她的家人里，叫她失望的原有先例，且不止一桩。哥哥穿着灯芯绒裤子在园子里干活、以种种有失马什莫顿伯爵身份的方式行事，这一路景象她早已见惯，神经磨得结结实实。莫德品性里那道与生俱来的裂缝——竟容许她同一个没人引见就撞见的无名小卒坠入情网——她也早已认了命。连雷吉也时时露出些民主做派，叫她深恶痛绝。唯有侄儿珀西，她一向放心。他是整块的磐石。她一向觉得，至少珀西绝不会做半点有损家门体面的事。可如今，不夸张地说，正是“看哪，本·阿德姆（Ben Adhem）的名字，高踞众名之首”。换句话说，一窝子里面顶坏的一个就是珀西。旁人无论闹过什么失检的乱子，至少不曾把家门闹上晚报的滑稽专栏。马什莫顿勋爵尽可以穿着灯芯绒裤子，尽可以拒绝在自家园游会上招待全郡的乡绅贵胄，尽可以在他本当以主人身份主持一场正式舞会的晚上抱着一本书上床；莫德尽可以把心交给一个谁也没听说过的荒唐人物；雷吉也尽可以叫人撞见在时兴的馆子里同职业拳击手同席；可是无论如何，晚报的打油诗人从不曾为他们的行迹写过谐诗。这顶了天的耻辱，偏偏留给了素来无懈可击的珀西——在卡罗琳夫人相识的所有青年里，直到此刻，他向来显得最有身分感，最把自家显赫姓氏的尊严守得一丝不苟。然而他如今就在这里——倘若日报上那些字斟句酌的报道可信——把生命的全盛潮头拿来，像个发了疯的霍屯督人（Hottentot）似的满伦敦乱窜，悍然殴打警察。卡罗琳夫人的感受，就好比一位主教猛然发现，自己器重的一名助理牧师改了宗，皈依了芒博·琼博（Mumbo Jumbo）神祇。
+卡罗琳夫人激动得浑身发颤，强自按捺。这位威权在握的女人并没有失态，可她的贵族式安详，也很少受过这样严峻的考验。正如雷吉所料，她在火车上读到了晚报上那桩官司的报道，从那一刻起，她的整个世界便在天旋地转。凯撒叫布鲁图斯（Brutus）刺了一刀，所受的震动也未必更大。她的家人里，叫她失望的原有先例，且不止一桩。哥哥穿着灯芯绒裤子在园子里干活、以种种有失马什莫顿伯爵身份的方式行事，这一路景象她早已见惯，神经磨得结结实实。莫德品性里那道与生俱来的裂缝——竟容许她同一个没人引见就撞见的无名小卒坠入情网——她也早已认了命。连雷吉也时时露出些民主做派，叫她深恶痛绝。唯有侄儿珀西，她一向放心。他是整块的磐石。她一向觉得，至少珀西绝不会做半点有损家门体面的事。可如今，不夸张地说，正是“看哪，本·阿德姆（Ben Adhem）的名字，高踞众名之首”。换句话说，一窝子里面顶坏的一个就是珀西。旁人无论闹过什么失检的乱子，至少不曾把家门闹上晚报的滑稽专栏。马什莫顿勋爵尽可以穿着灯芯绒裤子，尽可以拒绝在自家园游会上招待全郡的乡绅贵胄，尽可以在他本当以主人身份主持一场正式舞会的晚上抱着一本书上床；莫德尽可以把心交给一个谁也没听说过的荒唐人物；雷吉也尽可以叫人撞见在时兴的馆子里同职业拳击手同席；可是无论如何，晚报的打油诗人从不曾为他们的行迹写过谐诗。这顶了天的耻辱，偏偏留给了素来无懈可击的珀西——在卡罗琳夫人相识的所有青年里，直到此刻，他向来显得最有身份感，最把自家显赫姓氏的尊严守得一丝不苟。然而他如今就在这里——倘若日报上那些字斟句酌的报道可信——把生命的全盛潮头拿来，像个发了疯的霍屯督人（Hottentot）似的满伦敦乱窜，悍然殴打警察。卡罗琳夫人的感受，就好比一位主教猛然发现，自己器重的一名助理牧师改了宗，皈依了芒博·琼博（Mumbo Jumbo）神祇。
 
 ===Original===
 “Explain?” she cried. “How can you explain? You﻿—my nephew, the heir to the title, behaving like a common rowdy in the streets of London﻿ ﻿… your name in the papers﻿ ﻿…”
@@ -2900,9 +2900,10 @@ Lord Marshmoreton tore himself away from the bird.
 Lady Caroline, usually such an advocate of her brother’s researches into the family history, cut the reminiscences short.
 
 ===Chinese===
+
 马什莫顿勋爵恋恋不舍地离开了那只鸟。
 
-“呃，一八八七年我在牛津念书的时候，”他闲磕牙似的说，“我自己为爱上了一个烟草铺的姑娘伙计。爱得死去活来，该死。想娶她。我记得我那可怜的父亲把我从牛津拽回来，锁在贝尔弗这里，严加看管。锁起来，钥匙收走，该死的。我当时难过得了不得，还记得。”他的心思飘进了光辉的往昔。“不知道那姑娘叫什么名字。怪就怪在，人记不住名字。她一头栗色头发，下巴侧边有一颗痣。我从前常亲那颗痣，记得——”
+“呃，一八八七年我在牛津念书的时候，”他闲磕牙似的说，“我自以为爱上了一个烟草铺的姑娘伙计。爱得死去活来，该死。想娶她。我记得我那可怜的父亲把我从牛津拽回来，锁在贝尔弗这里，严加看管。锁起来，钥匙收走，该死的。我当时难过得了不得，还记得。”他的心思飘进了光辉的往昔。“不知道那姑娘叫什么名字。怪就怪在，人记不住名字。她一头栗色头发，下巴侧边有一颗痣。我从前常亲那颗痣，记得——”
 
 平日里素来赞助哥哥钻研家族史的卡罗琳夫人，把这段怀旧拦腰截断。
 
@@ -3140,8 +3141,6 @@ Taking his morning prowl along the lanes, he was rewarded by the sight of a grey
 
 清晨沿小巷逡巡，眼前的一幕便是给他的犒赏：路边停着一辆灰色赛车。车里空无一人，车底下却戳出一双长腿；车旁站着一位姑娘。乔治一见这位姑娘，心便擂得山响，那位长腿仁兄倘若误以为引擎没等人摇柄就自己发动了，倒也怪他不得。
 
----
-
 ===Original===
 
 Until he spoke the soft grass had kept her from hearing his approach. He stopped close behind her, and cleared his throat. She started and turned, and their eyes met.
@@ -3264,13 +3263,12 @@ Keggs, the butler, always looked forward to Thursdays with pleasurable anticipat
 Possibly the only member of the castle community who was absolutely indifferent to these public visits was Lord Marshmoreton. He made no difference between Thursday and any other day. Precisely as usual he donned his stained corduroys and pottered about his beloved garden; and when, as happened on an average once a quarter, some visitor, strayed from the main herd, came upon him as he worked and mistook him for one of the gardeners, he accepted the error without any attempt at explanation, sometimes going so far as to encourage it by adopting a rustic accent in keeping with his appearance. This sort of thing tickled the simple-minded peer.
 
 ===Chinese===
+
 第二天是个星期四；而每逢星期四，前文已经交代过，贝尔弗城堡在下午两点到四点之间要向普通公众敞开大门。这定期撤下栅栏的规矩，是一项由来已久的传统，自打马什莫顿勋爵承袭爵位以来，他始终恪守不渝。城堡里的常住居民对这一天的心情却五味杂陈。贝尔弗勋爵在理论上赞成它，如同他赞成一切家族传统——他是一切封建事物的热心拥护者，对自己身为不列颠世袭贵族之一的地位看得极其郑重——可在实践上却把它恨到了骨子里。不止一回，他不得不匆匆从另一头的门里退出去，免得叫一大伙专心要参观图书室或大客厅的游客撞见；如今他立下了惯例：一吃过午饭就退回卧室，非等到入侵的潮水退净，绝不出来露面。
 
 管家凯格斯却总是怀着愉悦的期盼等候星期四。他喜欢那份威风：把这些可怜的外来客赶来赶去，转悠在他自己看得稀松平常的境地之间。他也爱听自己的嗓音——用一串串圆转的长句，把沿途的名胜一桩桩讲演出来。可是就连凯格斯，甜里也掺着苦。没有人比他更清楚：他那高贵的气派，拿去震慑群氓是妙极，一到了小费的节骨眼上，反倒跟他作对。他不止一回被这样的景象剜心：游客们像绵羊似的挤作一堆，神经紧张地窃窃私议，商量能不能把半克朗这样寒碜的东西，单独奉送给这位大人物本人；议来议去，认定这种羞辱断断使不得。因此他悉心修炼一种风度——尤其在参观快要收场的时候——把与他身份相称的威严，同阳光一般和煦的亲切揉作一处，好安抚游客胆怯的疑心，向他示意：这主意看上去再古怪，也断没有什么能拦着他，把他那几个可怜的银币，送进更配得上的手掌心。
 
 城堡上下，对这些公众参观全然无动于衷的，大约只有马什莫顿勋爵一位。星期四与别的日子，在他眼里毫无分别。他照旧穿上沾满污渍的灯芯绒裤，在他心爱的园子里转悠忙活；平均每个季度总有一回，哪个游客从大队人马里掉了队，撞见他正在干活，把他错认作园丁之一，他便照单全收这个误会，绝无解释之意，有时甚至还推波助澜，操起一副同他这身行头正相配的乡土腔。这类把戏，最合这位头脑简单的勋爵的胃口。
-
----
 
 ===Original===
 George joined the procession punctually at two o’clock, just as Keggs was clearing his throat preparatory to saying, “We are now in the main ’all, and before going any further I would like to call your attention to Sir Peter Lely’s portrait of﻿—” It was his custom to begin his Thursday lectures with this remark, but today it was postponed; for, no sooner had George appeared, than a breezy voice on the outskirts of the throng spoke in a tone that made competition impossible.
@@ -3296,11 +3294,12 @@ And Billie Dore detached herself from the group, a trim vision in blue. She wore
 This aspect of the matter had not occurred to George till now. His sudden descent on Belpher had seemed to him the only natural course to pursue. He had not realized that he would be missed, and that his absence might have caused grave inconvenience to a large number of people.
 
 ===Chinese===
+
 “我的老天，乔治，你跑到这儿来干什么？”
 
 “我还正想拿这句话问你呢。”
 
-“哦，我搭一个熟识的小伙子的汽车下来的。刚出大门车就抛了锚。我们本是去布莱顿（Brighton）吃午饭的。他说，趁他修那链轮还是差速器什么的当口，我正好逛逛看看，消磨消磨工夫。他修好了就来接我。可是说正经的，乔治，你是怎么搞到这儿来的？你偷偷溜出城，把戏撂在那儿晾着，谁都不知道你在哪儿。咳，我们都商量着要登报找你，再不然就去报警什么的。照大家伙儿的想法，你八成是叫人拿闷棍打了，要么就是叫人丢进河里去了。”
+“哦，我搭一个熟识的小伙子的汽车下来的。就在这大门口外头车抛了锚。我们本是去布莱顿（Brighton）吃午饭的。他说，趁他修那链轮还是差速器什么的当口，我正好逛逛看看，消磨消磨工夫。他修好了就来接我。可是说正经的，乔治，你是怎么搞到这儿来的？你偷偷溜出城，把戏撂在那儿晾着，谁都不知道你在哪儿。咳，我们都商量着要登报找你，再不然就去报警什么的。照大家伙儿的想法，你八成是叫人拿闷棍打了，要么就是叫人丢进河里去了。”
 
 事情的这一面，乔治到这会儿才想到。他突然杀到贝尔弗来，在他自己看来本是再自然不过的行止。他没想到会有人惦记他，更没想到他这一缺席，会给许许多多的人造成天大的不便。
 
@@ -4056,7 +4055,7 @@ Lord Marshmoreton spoke.
 
 “好玩！”卡罗琳夫人的嗓门震得家具乱颤。
 
-“满城的人他不挑，偏偏把给莫德的信塞到我手里，这还好玩？”她的哥哥解释道。“我又不想叫莫德惹麻烦。”
+“满城的人他不挑，偏偏把给莫德的信塞到我手里，这不挺好玩嘛。”她的哥哥解释道。“我又不想叫莫德惹麻烦。”
 
 “你软弱得该治罪，”卡罗琳夫人声色俱厉。“我真的、实实在在相信，你干得出来：把便条交给那个可怜的、误入歧途的姑娘，然后一字不提。”她涨红了脸。“这家伙好大的无礼，跑上门来，就在城堡的大门口安营扎寨！倘若收留他的不是普拉特这个人，我一定坚持把他撵走。可偏偏是普拉特，他要知道自己正叫咱们不痛快，只会乐得见牙不见眼。”
 
@@ -4127,8 +4126,6 @@ Your true golfer is a man who, knowing that life is short and perfection hard to
 ===Chinese===
 
 真正的高尔夫球迷是这样一种人：他深知人生短促、完满难求，因而不肯放过操练心爱运动的任何机会，无论风霜雨雪，也无论什么外界影响，都拦他不住。有一个故事，寓意极好：一位高尔夫球迷，妻子决意永远离他而去。“就没有什么能叫你回心转意？”他说，“就没有什么能留你下来？那么好吧，趁你收拾行李，我想我到草坪上去磨一磨推杆。”乔治·贝文正是这一路心性。他或许坠入了情网；浪漫情事或许已在他身上盖了印，把他收归己有；可这不成其为理由，叫他闭眼不见这样一个事实：倘若他懈怠下来、不把功夫保持在水准之上，他的长打球技是一定要吃亏的。他抵达贝尔弗村后干的第一件事，就是打听左近可有高尔夫球场；而他到城堡拜访、送出那两张便条之后的第二天上午，便移步往那里去了。
-
----
 
 ===Original===
 
@@ -4226,7 +4223,7 @@ George was busy squirting seltzer into his guest’s glass.
 
 ===Chinese===
 
-灰色赛车十分钟便吃完了球场到乔治小屋的那段路。这几分钟里，雷吉·宾一面东躲内闪让大车、挫败几只闲逛的鸡显系存心找死的图谋，一面断断续续地大谈他的铁杆击球，对之表示深深的满意。
+灰色赛车十分钟便吃完了球场到乔治小屋的那段路。这几分钟里，雷吉·宾一面东躲西闪让大车、挫败几只闲逛的鸡显系存心找死的图谋，一面断断续续地大谈他的铁杆击球，对之表示深深的满意。
 
 “呱呱叫的小地方！没得挑！”这是他跟着乔治进屋时，对小屋的外观下的考语。“我常琢磨，在这类棚屋里安顿下来，养养鸡，留一把蜂蜜色的胡子，让牧师太太给你送汤送果冻，诸如此类，倒实在是桩稳当买卖。到那时就啥也不用操心了。你就独自一个人住在这儿？”
 
@@ -4330,7 +4327,7 @@ George, in his newborn happiness, found a pleasure in encouraging a less lucky m
 
 “原来如此。”他说。要说什么，实在为难。雷吉正艳羡地望着他。
 
-“真想弄明白，这家伙们到底是怎么个路数，能把姑娘弄得爱上自己。别位公子哥儿好像都成，我连门儿都摸不着。她瞧我的神气，就跟把我瞧穿了似的，您知道。她那样子，仿佛觉得我可怜的成分多、该怪的成分少，可又仿佛认定我实在该拿点主意出来。当然，她脑瓜灵得吓人，我则是个十足的笨蛋。这么一来就有点儿没指望了，是不是？”
+“真想弄明白，这家伙们到底是怎么个路数，能把姑娘弄得爱上自己。别的家伙好像都成，我连门儿都摸不着。她瞧我的神气，就跟把我瞧穿了似的，你知道。她那样子，仿佛觉得我可怜的成分多、该怪的成分少，可又仿佛认定我实在该拿点主意出来。当然，她脑瓜灵得吓人，我则是个十足的笨蛋。这么一来就有点儿没指望了，是不是？”
 
 乔治在新生的幸福里，从鼓舞一个没自己走运的凡人这件事上，尝到了一番乐趣。
 
@@ -4756,7 +4753,7 @@ Albert was hurt.
 乔治倒抽了一口气。英格兰豪门深宅中楼下仆役世界的这桩内幕，真叫他透不过气来。随即，惊愕让位给了义愤。
 “你的意思是说，你们——你们这些虫豸——居然拿莫德小姐当了——当了‘斯威普斯泰克’的彩头！”
 阿尔伯特觉得受了委屈。
-“你管谁是虫豸？”
+“你管谁叫虫豸？”
 
 ===Original===
 
@@ -5234,8 +5231,6 @@ Even her brother, Percy, a stern critic where his nearest and dearest were conce
 
 便是她哥哥珀西——这位爷对至亲好友向来是个苛刻的批评家——饭前在客厅里同她照面时也承认，这一身衣裳莫德穿着正合适。那是一件微微闪光的梦的东西，玫瑰花瓣和月光织成的。至少在乔治眼里如此；换一位裁缝，自会替它找出一段更长也更少浪漫气息的形容。可这不要紧。谁若想给这幅夺去了乔治说话能力的图景开一份冷静而专业、罗列面料的清单，尽可以去翻检《贝尔弗新闻与农夫指南》的过刊，读一读主编夫人的报道——她替该报“包办”时装栏目，用的笔名是“亮眼伯蒂”（Birdie Bright-Eye）。至于乔治，这件东西就是玫瑰花瓣和月光织成的。
 
----
-
 ===Original===
 
 George, as I say, was deprived of speech. That any girl could possibly look so beautiful was enough to paralyse his faculties; but that this ethereal being straight from Fairyland could have stooped to love him﻿—him﻿—an earthy brute who wore sock-suspenders and drank coffee for breakfast﻿ ﻿… that was what robbed George of the power to articulate. He could do nothing but look at her.
@@ -5367,8 +5362,6 @@ George grasped the sheet﻿—it felt like a rope of cobwebs﻿—and swung hims
 乔治像一只被追捕的蚱蜢，从栏杆上一蹦而起。普卢默既然要找空气，这就是说他要出到阳台上来了。只有一件事可做。这多半意味着一段大有前程的事业的陡然收场，可他再不能迟疑了。
 
 乔治一把抓住床单——摸上去像一挂蛛丝搓成的绳子——荡身而出。
-
----
 
 ===Original===
 
@@ -5565,7 +5558,7 @@ An interval and the butler arrived. Unlike Lord Belpher late hours were no hards
 
 “没有，没有，丝毫没有。我不过想知道你认不认得他。人再小心也不为过。”
 
-“的确不认得，勋爵大人。”
+“确实再小心也不为过，勋爵大人。”
 
 ===Original===
 
@@ -5717,7 +5710,7 @@ A second spasm shook Albert to the core of his being. The double assault was too
 
 ===Chinese===
 
-“好了，”凯格斯说，“我没工夫站在这儿同你闲磕牙。我得回勋爵大人那儿去，把你要的这手恶劣把戏讲给他听。”
+“好了，”凯格斯说，“我没工夫站在这儿同你闲磕牙。我得回勋爵大人那儿去，把你耍的这手恶劣把戏讲给他听。”
 
 第二阵痉挛袭来，把阿尔伯特震到了魂儿的最深处。两面夹攻，他实在招架不住。肉体一倒戈，精神也就降了。
 
@@ -6055,7 +6048,7 @@ Lord Belpher, who had sunk back on to the pillows at Reggie’s entrance and had
 
 ===Chinese===
 
-“咱们私下里说，老伙计，”他推心置腹地说，“我也不含糊——我自己——雷金纳德·宾，本人在场——那天晚上怕也多贪了几杯。我说句老实话，刚撂下晚饭的当口，你叔叔那位主教大人，我看见三个版本并排站成一排。我跟你说，小老弟，有那么一瞬，我还当自己误闯进了哪一场主教的欢宴，不是在埃克塞特会堂（Exeter Hall）就在雅典娜俱乐部，要不就是那号人物成群结伙扎堆的什么地方。后来那三个主教渐渐凝固成一个主教，轮廓略微有点儿发虚，我才放下心来。可真正叫我确信自己多灌了一瓶来杯的，是后来出的一桩怪事。在这种理性大摆宴席、灵思滚滚流淌的欢场上，当你浑身满溢生之欢愉（joie de vivre）的时候——你有没有碰巧见过眼前的幻象？我是说，昨晚我撞上了一桩邪门透顶的事。我可以赌咒发誓，那些侍应伙计里有一位，就是在皮卡迪利敲飞你帽子的那家伙。”
+“咱们私下里说，老伙计，”他推心置腹地说，“我也不含糊——我自己——雷金纳德·宾，本人在场——那天晚上怕也多贪了几杯。我说句老实话，刚撂下晚饭的当口，你叔叔那位主教大人，我看见三个版本并排站成一排。我跟你说，小老弟，有那么一瞬，我还当自己误闯进了哪一场主教的欢宴，不是在埃克塞特会堂（Exeter Hall）就在雅典娜俱乐部，要不就是那号人物成群结伙扎堆的什么地方。后来那三个主教渐渐凝固成一个主教，轮廓略微有点儿发虚，我才放下心来。可真正叫我确信自己多灌了一两壶的，是后来出的一桩怪事。在这种理性大摆宴席、灵思滚滚流淌的欢场上，当你浑身满溢生之欢愉（joie de vivre）的时候——你有没有碰巧见过眼前的幻象？我是说，昨晚我撞上了一桩邪门透顶的事。我可以赌咒发誓，那些侍应伙计里有一位，就是在皮卡迪利敲飞你帽子的那家伙。”
 
 雷吉进门那会儿，贝尔弗勋爵已经缩回枕头堆里去了，他的话只听得有一搭没一搭，这会儿猛地在床上坐直了。
 
@@ -6561,7 +6554,7 @@ The honest fellow’s rather dour expression seemed to grow a shade bleaker.
 
 老实人那副执拗的面色，似乎又添了几分灰暗。
 
-“倘若您指的是莫德·马什小姐——小女的——”他冷冰冰地答道，“那我可没有！”
+“倘若您指的是莫德·马什小姐——也就是小女——”他冷冰冰地答道，“那我可没有！”
 
 ===Original===
 
@@ -6575,9 +6568,9 @@ For the past few days George had been no stranger to shocks, and had indeed come
 
 这几天来，打击之于乔治早已不是稀客，他甚至几乎已经把它们看作了日常安生日子的一部分；可这最新的一下还是叫他绊了个趔趄。
 
-“您说什么？”他问。
+“请您原谅，您说什么？”他问。
 
-“你也该问才对。”伯爵回道。
+“你也确实该求我原谅。”伯爵回道。
 
 ===Original===
 
@@ -7003,8 +6996,6 @@ Lord Marshmoreton coughed. George looked at him with some surprise. He had suppo
 
 “还有——呃——还有一件小事，”马什莫顿勋爵说。他又咳嗽了一声。他觉得不好意思。“就——就一件小事，”他重复道。
 
----
-
 ===Original===
 
 The reason for Lord Marshmoreton’s visit to George had been twofold. In the first place, Lady Caroline had told him to go. That would have been reason enough. But what made the visit imperative was an unfortunate accident of which he had only that morning been made aware.
@@ -7032,8 +7023,6 @@ It was primarily for the purpose of getting Billie’s name and address from Geo
 打从有了这个发现，又过了好一阵，马什莫顿勋爵心头才重新透出光来。直到他把寻找纸片的事断念死心，他才记起：比莉头一回闯进他的生活，正是在乔治的陪伴之下。那么，在她同他自己之间，乔治是仅存的纽带。
 
 他这趟来小屋，头一条本意便是要从乔治口里问出比莉的姓名住址。可眼下话真要说到题上了，他倒有几分局促起来。
-
----
 
 ===Original===
 
@@ -7369,7 +7358,7 @@ Lord Marshmoreton hesitated. Then with a rush he unbosomed himself, and made his
 
 ===Chinese===
 
-“我知道你要说什么。让我说完。倘若这桩事只牵涉我一个人，莫德要嫁谁我都不拦，只要那是个好小伙子，又能叫她幸福。可这桩事不光牵涉我一个人。还有我妹妹卡罗琳。还有一大帮叽叽呱呱的蠢货——我的妹妹们——我的女婿们——整整一窝子！倘若我不反对莫德对你这场该死的痴迷——倘若我站在一旁由着她嫁给你——你猜我落个什么下场？——我一辈子也别想有片刻安生！那一大帮呱噪家伙全会缠上我，说我不是。少不了要争，要辩，要开家庭会议！我恨透了争辩！我厌恶透了讨论！家庭会议叫我恶心！我是个爱好安宁的人，我就爱过清静日子！而且，见鬼，这清静日子我是要定了的。事情就这样给你交个底，一个字一个字，说得再浅白不过。你这个人本身我并不讨厌，可我不能再让你这么搅得我不安生。我爽爽快快承认，自打认识你以来，我原先从——从道听途说得来的对你的坏印象，已经改了……”
+“我知道你要说什么。让我说完。倘若这桩事只牵涉我一个人，莫德要嫁谁我都不拦，只要那是个好小伙子，又能叫她幸福。可这桩事不光牵涉我一个人。还有我妹妹卡罗琳。还有一大帮叽叽呱呱的蠢货——我的妹妹们——我的女婿们——整整一窝子！倘若我不反对莫德对你这场该死的痴迷——倘若我站在一旁由着她嫁给你——你猜我落个什么下场？——我一辈子也别想有片刻安生！那一大帮聒噪家伙全会缠上我，说我不是。少不了要争，要辩，要开家庭会议！我恨透了争辩！我厌恶透了讨论！家庭会议叫我恶心！我是个爱好安宁的人，我就爱过清静日子！而且，见鬼，这清静日子我是要定了的。事情就这样给你交个底，一个字一个字，说得再浅白不过。你这个人本身我并不讨厌，可我不能再让你这么搅得我不安生。我爽爽快快承认，自打认识你以来，我原先从——从道听途说得来的对你的坏印象，已经改了……”
 
 “我跟您一模一样，”乔治说。“人家嘴里的话您千万信不得。人人都对我说，您名字中间那一个词是尼禄，还说……”
 
@@ -7395,8 +7384,6 @@ The door closed. Lord Marshmoreton walked away feeling that he had been commenda
 
 门关上了。马什莫顿勋爵走远了，自觉这一趟严责得恰到好处，颇堪嘉许。乔治装满烟斗，坐着抽烟出神。他心里在想，这会儿莫德在做什么呢。
 
----
-
 ===Original===
 
 Maud at that moment was greeting her brother with a bright smile, as he limped downstairs after a belated shave and change of costume.
@@ -7415,9 +7402,8 @@ Maud at that moment was greeting her brother with a bright smile, as he limped d
 The gift of hiding private emotion and keeping up appearances before strangers is not, as many suppose, entirely a product of our modern civilization. Centuries before we were born or thought of there was a widely press-agented boy in Sparta who even went so far as to let a fox gnaw his tender young stomach without permitting the discomfort inseparable from such a proceeding to interfere with either his facial expression or his flow of small talk. Historians have handed it down that, even in the later stages of the meal, the polite lad continued to be the life and soul of the party. But, while this feat may be said to have established a record never subsequently lowered, there is no doubt that almost every day in modern times men and women are performing similar and scarcely less impressive miracles of self-restraint. Of all the qualities which belong exclusively to Man and are not shared by the lower animals, this surely is the one which marks him off most sharply from the beasts of the field. Animals care nothing about keeping up appearances. Observe Bertram the Bull when things are not going just as he could wish. He stamps. He snorts. He paws the ground. He throws back his head and bellows. He is upset, and he doesn’t care who knows it. Instances could be readily multiplied. Deposit a charge of shot in some outlying section of Thomas the Tiger, and note the effect. Irritate Wilfred the Wasp, or stand behind Maud the Mule and prod her with a pin. There is not an animal on the list who has even a rudimentary sense of the social amenities; and it is this more than anything else which should make us proud that we are human beings on a loftier plane of development.
 
 ===Chinese===
-在陌生人面前藏起私情、撑住体面，这份天赋可不像许多人以为的那样，全然是现代文明的产物。早在你我出生、乃至被人想到之前的许多个世纪，斯巴达就有过一位被宣传得沸沸扬扬的男孩，他甚至听凭一只狐狸啃咬自己柔嫩的少年肚腹，也不肯让这类行径必然伴随的不适，妨碍他脸上的神情分毫，或是搅扰他的谈兴。据史家相传，甚至在那顿“饭”吃到后半程，这位有礼有节的少年依旧是全场欢乐的灵魂。不过，这项壮举固然可以说创下了一桩此后无人能破的纪录，可毫无疑问，如今几乎每一天都有男男女女在成就与此相仿、令人叹服之处也差不了多少的自制奇迹。在人这个万物之灵独有、低等动物无从分享的种种品质之中，这无疑是最能把人同田野间的群兽截然区分开来的一样。动物压根儿不在乎撑不撑场面。且看公牛伯特兰（Bertram the Bull），但凡事情稍不如它的意：它跺蹄。它喷鼻。它刨地。它仰天狂吼。它心烦意乱，而且满不在乎叫谁知道。这样的例子俯拾即是。往老虎托马斯（Thomas the Tiger）身上不碍事的偏远部位送进一枪铁砂，再瞧瞧效果。招惹一下黄蜂威尔弗雷德（Wilfred the Wasp），或是站到骡子莫德（Maud the Mule）背后拿别针戳它一下。名单上的动物，没有哪一只对社交客套哪怕有一点雏形的观念；而正是这一点，胜过一切，叫我们自豪自己是人，是站在更高发展阶段上的人。
 
----
+在陌生人面前藏起私情、撑住体面，这份天赋可不像许多人以为的那样，全然是现代文明的产物。早在你我出生、乃至被人想到之前的许多个世纪，斯巴达就有过一位被宣传得沸沸扬扬的男孩，他甚至听凭一只狐狸啃咬自己柔嫩的少年肚腹，也不肯让这类行径必然伴随的不适，妨碍他脸上的神情分毫，或是搅扰他的谈兴。据史家相传，甚至在那顿“饭”吃到后半程，这位有礼有节的少年依旧是全场欢乐的灵魂。不过，这项壮举固然可以说创下了一桩此后无人能破的纪录，可毫无疑问，如今几乎每一天都有男男女女在成就与此相仿、令人叹服之处也差不了多少的自制奇迹。在人这个万物之灵独有、低等动物无从分享的种种品质之中，这无疑是最能把人同田野间的群兽截然区分开来的一样。动物压根儿不在乎撑不撑场面。且看公牛伯特兰（Bertram the Bull），但凡事情稍不如它的意：它跺蹄。它喷鼻。它刨地。它仰天狂吼。它心烦意乱，而且满不在乎叫谁知道。这样的例子俯拾即是。往老虎托马斯（Thomas the Tiger）身上不碍事的偏远部位送进一枪铁砂，再瞧瞧效果。招惹一下黄蜂威尔弗雷德（Wilfred the Wasp），或是站到骡子莫德（Maud the Mule）背后拿别针戳它一下。名单上的动物，没有哪一只对社交客套哪怕有一点雏形的观念；而正是这一点，胜过一切，叫我们自豪自己是人，是站在更高发展阶段上的人。
 
 ===Original===
 In the days which followed Lord Marshmoreton’s visit to George at the cottage, not a few of the occupants of Belpher Castle had their mettle sternly tested in this respect; and it is a pleasure to be able to record that not one of them failed to come through the ordeal with success. The general public, as represented by the uncles, cousins, and aunts who had descended on the place to help Lord Belpher celebrate his coming-of-age, had not a notion that turmoil lurked behind the smooth fronts of at least half a dozen of those whom they met in the course of the daily round.
@@ -7443,13 +7429,12 @@ Foiled in this fashion, she had fallen back in desperation on her second line of
 “No answer, m’lady. Those was his very words,” stoutly maintained the black-souled boy, who had destroyed the letter within two minutes after it had been handed to him. He had not even bothered to read it. A deep, dangerous, dastardly stripling this, who fought to win and only to win. The ticket marked “R. Byng” was in his pocket, and in his ruthless heart a firm resolve that R. Byng and no other should have the benefit of his assistance.
 
 ===Chinese===
+
 “那位先生说没有回信，小姐！”
 
 “没有回信！可是一定得有回信呀！”
 
 “没有回信，小姐。他就是这么说的，一个字儿不差。”那黑心烂肺的小子斩钉截铁地一口咬定——其实那张条子交到他手里还不到两分钟，就叫他毁掉了。他甚至懒得看上一眼。好一个城府深沉、心狠手辣、卑鄙无耻的少年郎，他打仗只为求胜，而且一心只许求胜。那张写着“R. 宾”的彩票就揣在他的口袋里，他那颗冷酷的心里也立定了主意：他这份帮忙的好处，只许落到 R. 宾一个人头上，别人休想。
-
----
 
 ===Original===
 Maud could not understand it. That is to say, she resolutely kept herself from accepting the only explanation of the episode that seemed possible. In black and white she had asked George to go to London and see Geoffrey and arrange for the passage﻿—through himself as a sort of clearing-house﻿—of letters between Geoffrey and herself. She had felt from the first that such a request should be made by her in person and not through the medium of writing, but surely it was incredible that a man like George, who had been through so much for her and whose only reason for being in the neighbourhood was to help her, could have coldly refused without even a word. And yet what else was she to think? Now, more than ever, she felt alone in a hostile world.
@@ -7630,7 +7615,7 @@ George was puzzled.
 “啊，我正纳闷您还记不记得我呢！”
 “我记得一清二楚，先生。我们毕竟已经有过一面之缘，几乎称得上是社交意义上的相识；正因如此，我才壮起胆子，今天上这儿来自荐效劳：倘若您有意垂青，在下愿充当一名居间斡旋之人（hintermediary）。”
 乔治听得一头雾水。
-“你的效劳？”
+“您的效劳？”
 “正是，先生。我想我有条件助您一臂之力——借个说法，给您搭一把手。”
 
 ===Original===
@@ -7813,6 +7798,7 @@ Her tone increased George’s wrath. The injustice of it made him dizzy. At that
 “I think we had better say no more about it!”
 
 ===Chinese===
+
 “好，有什么话？”
 
 她这腔调火上浇油，乔治的怒气烧得更旺。这股冤枉气冲得他头晕。这一刻，他恨她。受害的是他。受骗上当、让人当猴耍了的，是他，不是她。
@@ -7820,8 +7806,6 @@ Her tone increased George’s wrath. The injustice of it made him dizzy. At that
 “您走以前，我有话要说。”
 
 “依我看，这件事咱们最好一句也别再提！”
-
----
 
 ===Original===
 By the exercise of supreme self-control George kept himself from speaking until he could choose milder words than those that rushed to his lips.
@@ -7935,6 +7919,7 @@ The glare of a pocket-torch smote upon him.
 She came towards him, holding the torch over her head. The beam showed her face, troubled and sympathetic, and at the sight all George’s resentment left him. There were mysteries here beyond his unravelling, but of one thing he was certain: this girl was not to blame. She was a thoroughbred, as straight as a wand. She was pure gold.
 
 ===Chinese===
+
 “这一点我注意到了。”乔治辛酸地说。黑暗开始折磨他的神经。“要是上帝肯赏咱们一点亮光就好了。”
 
 一道袖珍手电的强光劈面照来。
@@ -7942,8 +7927,6 @@ She came towards him, holding the torch over her head. The beam showed her face,
 “我带着它，是照着回路走的。”莫德说，声音细细的，有点异样。“穿过田地那边黑得很。方才我没敢点它，怕叫人瞧见。”
 
 她朝他走来，手电举在头顶上。光柱照亮了她的脸：一脸的困扰，满怀的同情；一见这光景，乔治的满腔怨气烟消云散。这里头的重重谜团，他解不开；可有一件事他拿得准：这姑娘没有过错。她是个地道的纯血种，笔直得像一杆细杖。她是十足的赤金。
-
----
 
 ===Original===
 “I came here to tell you everything,” she said. She placed the torch on the wagon-wheel so that its ray fell in a pool of light on the ground between them. “I’ll do it now. Only﻿—only it isn’t so easy now. Mr. Bevan, there’s a man﻿—there’s a man that father and Reggie Byng mistook﻿—they thought﻿ ﻿… You see, they knew it was you that I was with that day in the cab, and so they naturally thought, when you came down here, that you were the man I had gone to meet that day﻿—the man I﻿—I﻿—”
@@ -8159,6 +8142,7 @@ Maud laughed delightedly. The whole tension of the situation had been eased for 
 “Thank you ever so much.”
 
 ===Chinese===
+
 “没问题。他叫什么名字？我上哪儿找他？”
 
 “我一直没告诉过您。瞧我多糊涂。他叫杰弗里·雷蒙德，同他叔叔威尔伯·雷蒙德先生一起住在贝尔格雷夫广场 11a 号。”
@@ -8166,8 +8150,6 @@ Maud laughed delightedly. The whole tension of the situation had been eased for 
 “我明天就去找他。”
 
 “太谢谢您了。”
-
----
 
 ===Original===
 George got up. The movement seemed to put him in touch with the outer world. He noticed that the rain had stopped, and that stars had climbed into the oblong of the doorway. He had an impression that he had been in the barn a very long time; and confirmed this with a glance at his watch, though the watch, he felt, understated the facts by the length of several centuries. He was abstaining from too close an examination of his emotions from a prudent feeling that he was going to suffer soon enough without assistance from himself.
@@ -8283,12 +8265,11 @@ Fate could not have mocked George more subtly. A sorrow’s crown of sorrow is r
 
 ===Chinese===
 
-早饭过后不多时，又有两个精力充沛得近乎超自然的流浪汉上门来找乔治，请他帮着养活他们的老婆孩子——虽说他们当年成亲，可从来没征求过乔治的意见。这两位的一举一动，那份无忧无虑，那份风流自赏（*debonair*），普天之下再找不出更甚的了。
+早饭过后不多时，又有两个精力充沛得近乎超自然的流浪汉上门来找乔治，请他帮着养活他们的老婆孩子——虽说他们当年成亲，可从来没征求过乔治的意见。这两位的一举一动，那份无忧无虑，那份风流自赏（debonair），普天之下再找不出更甚的了。
 
 接着，雷吉·宾开着他那辆灰色赛车来了，比他们哪一个都欢天喜地。
 
 命运嘲弄乔治，再也想不出比这更刁钻的花样了。悲哀的顶点仍是悲哀，那便是追怀往日的欢愉；一看见雷吉走进这间屋子，乔治就想起，上一回两人隔着这张桌子交谈，那时节做愚人乐园美梦的是他，满怀心事压肩的倒是雷吉。而今天早晨，雷吉比灿烂的太阳还要亮堂，比啭鸣的鸟儿还要欢畅。
-
 
 ===Original===
 
@@ -8308,8 +8289,7 @@ George writhed. The knife twisted in the wound. Surely it was bad enough to see 
 
 “我说，”雷吉接着说，一面心不在焉地伸手拿了片面包，抹上橘子酱，“结婚这档子事，喏，还有那一整套无聊的滥调！我是说，你有什么高见？总起来说，这主意不赖吧？还是说你不这么想？”
 
-乔治扭动了。刀子在伤口里又拧了一圈。眼睁睁看一个快活人大嚼抹着橘子酱的面包，已经够受了，还得听他大谈婚姻，未免赶尽杀绝。
-
+乔治难受得直拧身子。刀子在伤口里又拧了一圈。眼睁睁看一个快活人大嚼抹着橘子酱的面包，已经够受了，还得听他大谈婚姻，未免赶尽杀绝。
 
 ===Original===
 
@@ -8438,7 +8418,7 @@ George smiled bleakly.
 
 ===Chinese===
 
-“当然啦，你的难处跟我那阵子的不一样。我是说，莫德爱你，诸如此类，你只消琢磨出一个法子，把他那快乐的老一家子来一个‘斯泰米’（stymie）堵死就行。几乎可以说可惜的是——你这桩事，竟不是像我这样，非得自个儿去赢姑娘的心；因为，哎哟老天，小老弟，”雷吉一脸郑重地强调，“这一层我倒真能帮你。这门学问我吃得透透的。我手里握着百试百灵的秘笈。”
+“当然啦，你的难处跟我那阵子的不一样。我是说，莫德爱你，诸如此类，你只消琢磨出一个法子，给她那快乐的老一家子来一个‘斯泰米’（stymie）堵死就行。几乎可以说可惜的是——你这桩事，竟不是像我这样，非得自个儿去赢姑娘的心；因为，哎哟老天，小老弟，”雷吉一脸郑重地强调，“这一层我倒真能帮你。这门学问我吃得透透的。我手里握着百试百灵的秘笈。”
 
 乔治惨然一笑。
 
@@ -8447,7 +8427,6 @@ George smiled bleakly.
 “可你用不上啊。”
 
 “对，当然用不上。我倒把这茬忘了。”
-
 
 ===Original===
 
@@ -9006,7 +8985,7 @@ The earl nodded briefly.
 
 “我已经有二十五年没在后台门口站过了。”马什莫顿勋爵凄然说。
 
-“得啦，您少来您那套‘亨利·W·玛土撒拉’（Henry W. Methuselah）的老把戏，”比莉亲亲热热地说，“蒙不了人的。谁看得出您不过是个毛头小子。是不是，乔治？”她一挥手，指着那位羞红了脸的伯爵。“老爹是不是开天辟地以来顶年轻的人物？”
+“得啦，您少来您那套‘亨利·W·玛土撒拉’（Henry W. Methuselah）的老把戏，”比莉亲亲热热地说，“蒙不了人的。谁都看得出您不过是个毛头小子。是不是，乔治？”她一挥手，指着那位羞红了脸的伯爵。“老爹是不是开天辟地以来顶年轻的人物？”
 
 ===Original===
 
@@ -9132,7 +9111,7 @@ George was surprised.
 
 “气派个什么劲，老掉牙的胡扯！”伯爵抢白道。
 
-“方才您瞧见他眼睛冒火没有，乔治？这就是人家说的‘贵族之怒’。是马什莫顿家那股古老的烈性，正滚沸外溢呢。”
+“方才你瞧见他眼睛冒火没有，乔治？这就是人家说的‘贵族之怒’。是马什莫顿家那股古老的烈性，正滚沸外溢呢。”
 
 “我注意到了。”乔治说。“跟闪电一个样。”
 
@@ -9200,7 +9179,7 @@ There was a silence after George had gone.
 
 “我这就得走了，”他说，“还有一两件事要办。比莉，很高兴又见到了你。戏上演得还顺当吧？”
 
-“好得很。一直在替您赚钱呢。”
+“好得很。一直在替你赚钱呢。”
 
 “再见，马什莫顿勋爵。”
 
@@ -9505,7 +9484,8 @@ The day was a week after Lord Marshmoreton’s visit to London, the hour six o�
 “Well, you ain’t any better off than me, with all your ’ighway robbery!”
 
 ===Chinese===
-“像头喷气的海豚似的，你喘得可欢了，这点你给我记住。”凯格斯把脑袋一摇，训诫道。“好哇，你那位雷吉·宾跟人私奔了，是吧！这一回总该教你学乖：往后再赌钱、往斯威普斯泰克里头砸注子，得多留几个心眼。你这般年纪的毛孩子，竟有这么大的胆子往前硬凑，像话吗！”
+
+“像头喷气的海豚似的喘，那你可不行，这点你给我记住。”凯格斯把脑袋一摇，训诫道。“好哇，你那位雷吉·宾跟人私奔了，是吧！这一回总该教你学乖：往后再赌钱、往斯威普斯泰克里头砸注子，得多留几个心眼。你这般年纪的毛孩子，竟有这么大的胆子往前硬凑，像话吗！”
 “别叫他‘我的雷吉·宾’！我又没抽着他！”
 “这些账不必再翻腾了，小伙子。公换的提议一提出来，你是自愿的、毫无成见地收下了他；所以照实际效用说，他就是你那位雷吉·宾了。我盼着你打算给他送件结婚礼物哪。”
 “哼，你也没比我强到哪儿去，使的还不是你那套拦路抢劫！”
@@ -9553,8 +9533,9 @@ A bland smile irradiated the butler’s moon-like face.
 Albert recoiled. He had had enough of speculation where the butler was concerned. Where that schemer was allowed to get within reach of it, hard cash melted away.
 
 ===Chinese===
+
 “倘若你暗指（alloodin’）的是贝文先生，小倒霉蛋阿尔伯特，那我告诉你：要不了多久，他就会成为城堡里正正经经、持帖受邀的客人啦！”
-“机会可大着呢！”
+“门儿都没有！”
 “再来五先令，一赔一，你敢不敢押？”
 阿尔伯特连连后缩。凡同这位管家沾边儿的投机买卖，他已经领教够了。凡是让那位密谋家伸手够得着的地方，现钱都要化成水。
 
@@ -9564,11 +9545,10 @@ Albert recoiled. He had had enough of speculation where the butler was concerned
 “Oh, go and eat cake!” said Albert bitterly. But he said it to his immortal soul, not aloud. The lad’s spirit was broken.
 
 ===Chinese===
+
 “那你打算怎么办？”
 “我打算怎么办，不用你操心。我有我的法子。我只有一句话奉告：明天也好，后天也好，贝文先生就要坐在咱们的大饭厅里，两只脚伸在咱们的桌子底下；等我问他要霍克酒（hock）还是雪利酒的时候，他就好按他个人的口味偏好作答了。桌布上的面包屑，给我仔细刷干净，小倒霉蛋阿尔伯特——别蹭着脚走——拿鼻子轻轻出气——干完了，随手把门带上！”
 “哦，去吃你的蛋糕去吧！”阿尔伯特狠狠地说。可这话他只说给自己不朽的灵魂听，没有出声。这孩子的气性，已经给彻底压垮了。
-
----
 
 ===Original===
 Keggs, the processes of digestion completed, presented himself before Lord Belpher in the billiard-room. Percy was alone. The house-party, so numerous on the night of the ball and on his birthday, had melted down now to reasonable proportions. The second and third cousins had retired, flushed and gratified, to obscure dens from which they had emerged, and the castle housed only the more prominent members of the family, always harder to dislodge than the small fry. The Bishop still remained, and the Colonel. Besides these, there were perhaps half a dozen more of the closer relations: to Lord Belpher’s way of thinking, half a dozen too many. He was not fond of his family.
@@ -9659,7 +9639,8 @@ Lord Belpher reflected. Recent events had brought home to him the magnitude of t
 “﻿—I’m not sure you aren’t right, Keggs.”
 
 ===Chinese===
-“那么您认为——？”
+
+“那么你认为——？”
 “除了最恭敬的忠告，在下不敢妄言别的，勋爵大人；可眼下这一桩，在下最坚决地主张照方抓药。”
 贝尔弗勋爵沉吟起来。近来的种种事情，叫他痛切地掂出了自己揽下的这副担子的分量——自封为妹妹行踪的监视人，是他自己讨来的差事。副牧师和乡村铁匠的那档子事，把他的身体和心灵都震了个透。他的两只脚至今还疼着，自信心也消退了大半。一想到这场侦查要没完没了地继续下去，他心里就不是滋味。采纳人家送上门来的这条计策，该有多么省事，多么有效。
 “——我不敢说你不对，凯格斯。”
@@ -9670,11 +9651,10 @@ Lord Belpher reflected. Recent events had brought home to him the magnitude of t
 “Very good, your lordship. I am glad to have been of service.”
 
 ===Chinese===
+
 “谢谢勋爵大人。在下深信如此。”
 “我今晚就去同父亲谈。”
 “遵命，勋爵大人。能效点儿劳，在下很高兴。”
-
----
 
 ===Original===
 “Young blighted Albert,” said Keggs crisply, shortly after breakfast on the following morning, “you’re to take this note to Mr. Bevan at the cottage down by Platt’s farm, and you’re to deliver it without playing any of your monkey-tricks, and you’re to wait for an answer, and you’re to bring that answer back to me, too, and to Lord Marshmoreton. And I may tell you, to save you the trouble of opening it with steam from the kitchen kettle, that I ’ave already done so. It’s an invitation to dine with us tonight. So now you know. Look slippy!”
@@ -9718,11 +9698,12 @@ The voice of Keggs at his elbow broke in on his reverie.
 “Sherry or ’ock, sir?”
 
 ===Chinese===
+
 与此同时，桌子那头的乔治，也一样有点儿回不过神来，脑瓜跟不上事态的进展。他已经不再费神去想自己凭什么受邀赴宴，眼下正努力找一套说法，好解释比莉·多尔怎么会在城堡里。这个钟点，按理说，比莉该在雷加尔剧院二楼一间化妆室里给妆容收尾才对。可她就坐在那儿，在这一屋子贵族中间安然自得，一身黑料子衣裳穿得那么素净、毫不招摇，起初他差点儿没认出来。她正在同主教攀谈……
 
 凯格斯的声音在肘边响起，把他的出神打断了。
 
-“雪莉酒还是霍克酒（hock），先生？”
+“雪利酒还是霍克酒（hock），先生？”
 
 ===Original===
 George could not have explained why this reminder of the butler’s presence should have made him feel better, but it did. There was something solid and tranquilizing about Keggs. He had noticed it before. For the first time the sensation of having been smitten over the head with some blunt instrument began to abate. It was as if Keggs by the mere intonation of his voice had said, “All this no doubt seems very strange and unusual to you, but feel no alarm! I am here!”
@@ -9746,9 +9727,10 @@ He sought assistance from the girl he had taken in to dinner. She appeared, as f
 “I wish you would tell me who some of these people are,” he said, as she turned from talking to the man on her other-side. “Who is the man over there?”
 
 ===Chinese===
-清点的结果是一败涂地。满座宾客里，他敢拍胸脯担保的，只有他自家那几个小玩伴——在别的场合同他嬉闹过的那几位。比方说贝尔弗勋爵，正拿一种说‘掩藏’都算客气的敌意瞪着他。再比方说坐在主位的马什莫顿勋爵，正愁眉苦脸地听一位戴珍珠项链的胖夫人说话——可那位夫人是谁？是简·艾伦比夫人（Lady Jane Allenby）、伊迪丝·韦德-贝弗利夫人（Lady Edith Wade-Beverly），还是帕特里夏·福尔斯夫人（Lady Patricia Fowles）？最要紧的是，跟莫德说话的那个蓄着小胡子的大饼脸家伙，又是谁？
 
-他向伴他入席的姑娘讨救兵。就初识这短短一刻判断，这姑娘像是个和和气气的小东西。她娇小、年轻、蓬松可爱；引见的那一瞬，她的姓名他总算逮住了个尾巴，知道她是位普普通通的某某‘小姐’——这个事实在他看来一下子把两人拉近了。
+清点的结果是一败涂地。满座宾客里，他敢拍胸脯担保的，只有他自家那几个小玩伴——在别的场合同他嬉闹过的那几位。比方说贝尔弗勋爵，正拿一种说“掩藏”都算客气的敌意瞪着他。再比方说坐在主位的马什莫顿勋爵，正愁眉苦脸地听一位戴珍珠项链的胖夫人说话——可那位夫人是谁？是简·艾伦比夫人（Lady Jane Allenby）、伊迪丝·韦德-贝弗利夫人（Lady Edith Wade-Beverly），还是帕特里夏·福尔斯夫人（Lady Patricia Fowles）？最要紧的是，跟莫德说话的那个蓄着小胡子的大饼脸家伙，又是谁？
+
+他向伴他入席的姑娘讨救兵。就初识这短短一刻判断，这姑娘像是个和和气气的小东西。她娇小、年轻、蓬松可爱；引见的那一瞬，她的姓名他总算逮住了个尾巴，知道她是位普普通通的某某“小姐”——这个事实在他看来一下子把两人拉近了。
 
 “劳驾你给我讲讲，这儿这些人都是谁，”趁她同另一侧的先生谈完话转过头来，他开口道，“那边那位先生是谁？”
 
@@ -10148,7 +10130,8 @@ But his discomfort at that moment was as nothing to the agony which rent his tor
 “Er.﻿ ﻿…” he said.
 
 ===Chinese===
-人人显得又高兴又起劲。人人——就是说，除开卡罗琳夫人和贝尔弗勋爵。珀西只觉得自己叫人耍了。他咒骂凯格斯出的那个蠢主意：居然提议请这个人来赴晚宴。事情全砸了锅。乔治大获成功，无可置疑。满座多半死心塌地站在他那一边。就‘在莫德眼前揭他的老底’这一桩而言，这顿晚饭败得干干净净。还不如听任他窝在他那幢见鬼的小屋里好。贝尔弗勋爵闷闷地把杯中酒一饮而尽。他心里着实乱了套。
+
+人人显得又高兴又起劲。人人——就是说，除开卡罗琳夫人和贝尔弗勋爵。珀西只觉得自己叫人耍了。他咒骂凯格斯出的那个蠢主意：居然提议请这个人来赴晚宴。事情全砸了锅。乔治大获成功，无可置疑。满座多半死心塌地站在他那一边。就“在莫德眼前揭他的老底”这一桩而言，这顿晚饭败得干干净净。还不如听任他窝在他那幢见鬼的小屋里好。贝尔弗勋爵闷闷地把杯中酒一饮而尽。他心里着实乱了套。
 
 可他此刻的不自在，比起片刻之后撕扯他受难灵魂的那阵剧痛，又算不得什么了。马什莫顿勋爵听着这喝彩的声浪，兴致越来越高，竟从座位上站了起来。他清了清嗓子。明摆着，勋爵大人有心事要说。
 
@@ -10306,8 +10289,6 @@ George laughed. Somehow the intrusion of Plummer had removed the tension. Plumme
 
 “不，不是那么回事。今天早上我收到了杰弗里的信。他叔叔中风去世了，他们当时正在曼彻斯特（Manchester）办事。”她顿了顿。“他把名下的钱全数留给了杰弗里，”她接着说，“一个便士都不剩。”
 
----
-
 ===Original===
 
 The silence seemed to stretch out interminably. The music from the castle had ceased. The quiet of the summer night was unbroken. To George the stillness had a touch of the sinister. It was the ghastly silence of the end of the world. With a shock he realized that even now he had been permitting himself to hope, futile as he recognized the hope to be. Maud had told him she loved another man. That should have been final. And yet somehow his indomitable subconscious self had refused to accept it as final. But this news ended everything. The only obstacle that had held Maud and this man apart was removed. There was nothing to prevent them marrying. George was conscious of a vast depression. The last strand of the rope had parted, and he was drifting alone out into the ocean of desolation.
@@ -10423,8 +10404,6 @@ She broke off. The corncrake began to call again out in the distance.
 “真希望我知道该怎么办才好，”她说着，喉咙里哽了一下。
 
 “怎么办，我两句话就能告诉您。整件事简单得近乎可笑。您爱这个男人，这个男人也爱您；先前隔开你们俩的，无非是一桩事实——他囊中羞涩，娶不起您。如今他阔了，障碍一点儿也没有了。我绝不容许您把我、把我的感情，当成什么障碍。把我一笔勾销，彻底排除在外。令尊闹的这个误会，让局面比本来要多绕几个弯，可这不难补救。学一学雷吉·宾那个绝妙的榜样吧。他当时的处境，是把打定的事一宣布就会难堪；于是他很识相，悄悄溜出去把事办了，办完之后才让大伙儿自己发现。说句实话，我从来不曾把雷吉看作什么旷世奇才；可说到替难堪的场面找条出路，不能不承认，他这条路子走得对。照他那样办吧！”
-
----
 
 ===Original===
 
@@ -10569,8 +10548,6 @@ George had to make an effort before he could reply. For all his sane and convinc
 乔治鼓了一把劲，才答得上话来。他那番道理讲得再清醒不过、再叫人信服不过，可眼见她当真一口应承，他心口仍旧猛地一抽。直到此刻，他才开始体会到，自己方才是绷紧到什么地步在说话。
 
 “您必须去办，”他说，“那么……再见。”
-
----
 
 ===Original===
 
@@ -11294,7 +11271,7 @@ It was incredible that three short weeks ago he had been a happy man. Lonely, pe
 
 卡尔顿饭店的房间里，乔治·贝文正在收拾行李。也就是说，他已经开了个头；可是最近这二十分钟，他一直坐在床沿上，凝望着自己的前程——越凝望，前程越是惨淡。这两天来，这类灰暗的心绪他已不算陌生，而且一时比一时更难驱散。此刻，面前那口远航衣箱（steamer-trunk）张着大口，专候收纳什物，他便索性一门心思扎进了愁云惨雾里。
 
-不知怎么，这口衣箱连同它所暗示的一切离别与远航，似乎格外衬出一个事实：他就要孤零零地走进一个空荡荡的世界。用不了多久，他就会登上那艘邮轮；轮机每转动一圈，都把他带得离那片他这颗心要求远栖居的地方更远一分。有些时刻，这层领悟带来的煎熬几乎成了皮肉之痛。
+不知怎么，这口衣箱连同它所暗示的一切离别与远航，似乎格外衬出一个事实：他就要孤零零地走进一个空荡荡的世界。用不了多久，他就会登上那艘邮轮；轮机每转动一圈，都把他带得离那片他这颗心要永远栖居的地方更远一分。有些时刻，这层领悟带来的煎熬几乎成了皮肉之痛。
 
 短短三个星期之前，他还是个快乐的人——这简直叫人难以相信。也许孤单，但那不过是一种模糊的、无对象的孤单；绝不是眼下这种隐隐作痛、折磨得他坐立不安的孤单。往后的日子，他还剩下什么呢？至于工作上将来可能取得的种种成就——用后台门房麦克的话说——他早已“发痴”了。就算再有成功，也无非是把旧日的成功陈年重演一遍。当然，活儿他还是会接着干的，可是——。房间那头电话铃炸响，把他猛地拽回眼前。他嘟囔着一句咒骂，站起身来。多半又是剧院里打来的。打从他宣布打算乘星期六的班船回美国起，这类电话就没消停过。
 
@@ -11736,7 +11713,7 @@ He hung up the receiver, and bounded across the room to where his coat hung over
 
 ===Chinese===
 
-“那您可单不了几天啦！”乔治说。
+“您这就不会是一个人了！”乔治说。
 
 他挂上听筒，一个箭步蹿过房间，直奔搭在椅背上的外衣。衣箱的箱棱磕上了他的胫骨。
 

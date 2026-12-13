@@ -46,7 +46,7 @@ Wearily I opened my eyes, saw a gray arm and met the gaze of a pair of clear gra
 
 “说吧。”我说，强自振作。
 
-“他死了十二个多小时了。人就在18号病房（Room 18）那口壁橱里。”他顿了顿，疑虑地端详着我，见我做了个惊骇的手势，才继续说下去：“他头上挨了某种一击，颅骨骨折。他必定当场就死了。”
+“他死了十二个多小时了。人就在18号病房那口壁橱里。”他顿了顿，疑虑地端详着我，见我做了个惊骇的手势，才继续说下去：“他头上挨了某种一击，颅骨骨折。他必定当场就死了。”
 
 ===Original===
 “Wait.” Rising I walked to the window, stared with unseeing eyes at the rain-drenched landscape, found my palms were stinging under the pressure of my fingernails, unclinched my hands, clinched them again and turned to face O’Leary. It was true that I had felt no fondness for Dr. Letheny—but I had often worked at his side.
@@ -178,7 +178,7 @@ I turned another little bend that sloped rapidly down to the bridge and almost r
 “Miss Keate! Say, you are the very person I’ve been wanting to see. Can you tell me something of poor old Louis?”
 
 ===Chinese===
-我沉浸在这些并不愉快的念头里，走过18号病房（Room 18）的门口竟视而不见——事后想来，这实在反常。小门廊上立着一个警察，宽阔的背影正对着门，我走下台阶时，他并没有拦我。一踏上小径，树上的雨水便不住点地滴在我头上，风把那件轻飘飘的油布雨衣吹得裹也裹不拢，我只得低着头，在湿漉漉的烂叶和细枝间一路疾走，头顶的树枝扫得那样低，拂着我的头发和帽子，两旁的灌木又伸出带刺的枝条，来揪我的白裙。果园里一片幽暗，医院很快便被层叠的灌木、树木和灰雾吞没在身后。那时已近五点，天色渐渐黑透，这条小径实在不是个宜于流连的地方。
+我沉浸在这些并不愉快的念头里，走过18号病房的门口竟视而不见——事后想来，这实在反常。小门廊上立着一个警察，宽阔的背影正对着门，我走下台阶时，他并没有拦我。一踏上小径，树上的雨水便不住点地滴在我头上，风把那件轻飘飘的油布雨衣吹得裹也裹不拢，我只得低着头，在湿漉漉的烂叶和细枝间一路疾走，头顶的树枝扫得那样低，拂着我的头发和帽子，两旁的灌木又伸出带刺的枝条，来揪我的白裙。果园里一片幽暗，医院很快便被层叠的灌木、树木和灰雾吞没在身后。那时已近五点，天色渐渐黑透，这条小径实在不是个宜于流连的地方。
 
 我转过又一道弯，小径陡然下斜通向小桥，我险些撞上一个倚在栏杆上的高个子身影。听得我一声惊呼，那身影转过脸来。是吉姆·盖恩赛，一顶湿透的帽子压得低低的遮着眼，宽松花呢大衣的领子竖着。他在抽烟（我注意到那是烟斗，心里不由想起那只烟盒），还朝水面上扔石子——这可不是雨天的消遣。
 
@@ -228,7 +228,7 @@ Jim Gainsay’s frown deepened.
 ===Chinese===
 “从大学时代起。”吉姆·盖恩赛缓缓地说，“我一直喜欢路易斯，虽说谈不上了解他；谁也从来没了解过他。这几年我统共只见过他几面。那样——那样去了，太可怕了。他们可有眉目，知道是谁——是谁杀了他？”
 
-“据我所知没有。”我说着，想起方才逝去的那个黑沉沉的夜，想起18号病房（Room 18）里曾容纳过的那个不为人知的可怖存在，不由打了个寒噤。而我，竟还举着那支徒劳的小蜡烛，在屋里搜寻我那第六感分明警告过确实存在的东西！我又是一颤，倒抽一口气，吉姆·盖恩赛重新转向我。
+“据我所知没有。”我说着，想起方才逝去的那个黑沉沉的夜，想起18号病房里曾容纳过的那个不为人知的可怖存在，不由打了个寒噤。而我，竟还举着那支徒劳的小蜡烛，在屋里搜寻我那第六感分明警告过确实存在的东西！我又是一颤，倒抽一口气，吉姆·盖恩赛重新转向我。
 
 “别让我把您堵在这风雨里了。您穿着那件油布雨衣，都冻着了。”
 
@@ -409,7 +409,7 @@ There was little for us to say; I offered the usual remarks; Corole told me that
 
 “不要。”科罗尔厉声说，“不要。我凭什么要人陪？”
 
-“哦——万一有什么——呃——事情发生。依我想，您总该有点心神不定。”我这解释听上去有几分站不住，何况我这才想起，昨夜我们经历的种种，科罗尔其实一概不知。……18号病房（Room 18）里那口上了锁的浅壁橱蓦地闪回我心头，我霍地站起身，挪到另一把椅子上，竭力去想点别的。
+“哦——万一有什么——呃——事情发生。依我想，您总该有点心神不定。”我这解释听上去有几分站不住，何况我这才想起，昨夜我们经历的种种，科罗尔其实一概不知。……18号病房里那口上了锁的浅壁橱蓦地闪回我心头，我霍地站起身，挪到另一把椅子上，竭力去想点别的。
 
 ===Original===
 “… not that Huldah would be any good if something did happen,” Corole was saying. “She would simply pull the covers over her head and shriek. But there’s Jim.” She added the last name grudgingly as if to say, “such as he is,” and lapsed into silence.
@@ -491,7 +491,7 @@ Facing my own white, tired face in the mirror, I pushed my loosened hair togethe
 With the thought came memory of the note with which I had been entrusted and I planned to give it to Maida at dinner; the bell was just ringing for the meal, then.
 
 ===Chinese===
-方才在莱瑟尼医生的书房里，灯亮起的一瞬，我把科罗尔脚上的拖鞋看了个短暂却分明的正着。那是双漂亮的浅口鞋，铜色小山羊皮的细高跟，缀着精巧的切钢饰扣。可鞋上溅满泥污，湿得透透的，还沾着湿漉漉的腐叶土。
+方才在莱瑟尼医生的书房里，灯亮起的一瞬，我把科罗尔脚上的鞋子看了个短暂却分明的正着。那是双漂亮的浅口鞋，铜色小山羊皮的细高跟，缀着精巧的切钢饰扣。可鞋上溅满泥污，湿得透透的，还沾着湿漉漉的腐叶土。
 
 那天下午，科罗尔·莱瑟尼究竟去了哪里？什么样的差事那样十万火急，让她顶着风雨出门，急得连脚上那双精巧的鞋子都来不及换下？
 
@@ -670,9 +670,9 @@ Pulling open this drawer I lifted the only syringe it contained and found it to 
 She was in the kitchen, preparing a malted milk.
 
 ===Chinese===
-十一号正打着寒战，接着便如我所料烧了起来，高烧一起，他渐渐说开了胡话。巴尔曼医生开的夜间医嘱里写明，必要时可用一剂阿片制剂，我便到药室去。
+十一号正打着寒战，接着便如我所料烧了起来，高烧一起，他渐渐说开了胡话。巴尔曼医生开的夜间医嘱里写明，必要时可用一剂阿片制剂，我便到药品间去。
 
-药室在病翼北端，正对着配膳室。我们总在里面备一小批常用的药。药量不大，所以门不上锁。药室里还放着各种随时要用的器具，其中就有皮下注射器和备用的针头。上个星期，南翼那支注射器的小推杆出了毛病，梅达便把自己的一套拿下来给我们用，同那支坏掉的并排搁在一只抽屉里。
+药品间在病翼北端，正对着配膳室。我们总在里面备一小批常用的药。药量不大，所以门不上锁。药品间里还放着各种随时要用的器具，其中就有皮下注射器和备用的针头。上个星期，南翼那支注射器的小推杆出了毛病，梅达便把自己的一套拿下来给我们用，同那支坏掉的并排搁在一只抽屉里。
 
 我拉开抽屉，拿起里面仅有的一支注射器，发觉正是那支坏的。梅达准是拿另一支去用了，我心想；等了几分钟不见她归还，我便动身去找她。
 
@@ -694,7 +694,7 @@ She was in the kitchen, preparing a malted milk.
 
 “当然。我立刻要用。”
 
-“不在药室里吗？”她正仔细量着那奶油色的药粉。
+“不在药品间里吗？”她正仔细量着那奶油色的药粉。
 
 ===Original===
 “No. I thought you had it.”
@@ -704,11 +704,11 @@ She was in the kitchen, preparing a malted milk.
 “I’ll see if Miss Flynn has it.” I turned quickly away. But Miss Flynn did not have it, and had not had it. She hinted that I must have overlooked it and even walked back to the drug room with me, pulling out the drawer with her own hand.
 
 ===Chinese===
-“不在。我以为是您拿着呢。”
+“不在。我以为是你拿着呢。”
 
 “我今晚没用过它。”她没有看我。
 
-“我去瞧瞧是不是在弗琳小姐那儿。”我迅速转身走开。可弗琳小姐没有拿，也一直没拿过。她示意说一定是我看漏了，甚至陪我一路走回药室，亲手拉开那只抽屉。
+“我去瞧瞧是不是在弗琳小姐那儿。”我迅速转身走开。可弗琳小姐没有拿，也一直没拿过。她示意说一定是我看漏了，甚至陪我一路走回药品间，亲手拉开那只抽屉。
 
 ===Original===
 “Why, there it is!” she exclaimed triumphantly.

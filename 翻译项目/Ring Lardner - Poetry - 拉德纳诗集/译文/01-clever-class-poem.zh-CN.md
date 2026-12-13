@@ -43,6 +43,7 @@ Grace, as our goodly president
  She stands without a peer.
 
 ===Chinese===
+
 攀着学问的阶梯，一级又一级，
 我们一路攀来，几番跌倒；
 然而辛劳之中，同窗的情谊，
@@ -51,7 +52,7 @@ Grace, as our goodly president
 如今自晕眩的高处，我们怀着
 平静而安详的心境，
 再一次望向今日所别离的——
-我们甜蜜十六岁的班级。
+我们甜蜜的十六人班级。
 
 我想领你一同走遍
 我们这一小群人的队列；
@@ -106,6 +107,7 @@ Belle was the star in physics class,
  She always had a cause.
 
 ===Chinese===
+
 布兰奇（Blanche）是我们班的阳光，
 她把沉闷的烦忧驱散；
 她含笑的眼睛、微笑的脸庞，
@@ -119,7 +121,7 @@ Belle was the star in physics class,
 莉娜（Lena）最擅长交头接耳，
 递的纸条却寥寥无几；
 她整天刻苦用功，
-把夜晚留给欢喜。
+把夜晚留给欢愉。
 
 贝尔（Belle）是物理课上的明星，
 定律她从来都烂熟于心；
@@ -295,6 +297,7 @@ At last your poet ends his lay,
  With blessing and farewell.
 
 ===Chinese===
+
 温柔的吉纳维芙（Genevieve）又干又拼，
 她赢得荣誉名正言顺；
 学校里每一位老师
@@ -308,9 +311,9 @@ At last your poet ends his lay,
 好了，我已把人人说遍，
 但愿没谁觉得受了怠慢；
 倘真有谁不平，尽管上前，
-冤屈立刻就能昭然。
+委屈立刻就能消散。
 
 最后，你们的诗人收了歌，
 再没有别的话要讲，
 只向一九零一届的班级，
-道一声祝福，道一声安康。
+道一声祝福，道一声别离。

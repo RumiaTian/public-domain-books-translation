@@ -112,7 +112,7 @@ When we reentered the courtroom, we found our chairs moved up to the table, and 
 “Yes. It is the body which I saw lying in a pond in Churchyard Bottom Wood on the morning of the 16th instant﻿—last Tuesday.”
 
 ===Chinese===
-“看过。那正是本月16日早晨——上星期二——我看见躺在教堂墓场林中一个池塘里的遗体。”
+“看过。那正是本月16日早晨——上星期二——我看见躺在教堂洼林中一个池塘里的遗体。”
 
 ===Original===
 “Can you tell us how long deceased had been dead when you first saw the body?”
@@ -592,7 +592,7 @@ When the last witness had been heard, the coroner glanced at his notes and then 
 “Now the person who killed the deceased came to the place where the act was done provided with a solution of a very powerful and uncommon vegetable poison. He was also provided with a very special appliance﻿—to wit, a hypodermic syringe﻿—for injecting it into the body. The fact that he was furnished with the poison and the appliance creates a strong enough presumption that he came to this place with the deliberate intention of killing the deceased. That is to say, this fact constitutes strong evidence of premeditation.
 
 ===Chinese===
-“再说，杀死死者的那个人来到行凶之地时，随身备着一种毒性极烈、极为罕见的植物毒药的溶液。他还备有一件十分特殊的器具——即皮下注射器——以便把它注入人体。他既备有毒药又备有器具，这一事实足以构成很强的推定：他来此地时便怀着杀死死者的蓄意。也就是说，这一事实构成了预谋的有力证据。”
+“再说，杀死死者的那个人来到行凶之地时，随身备着一种毒性极烈、极为罕见的植物毒药的溶液。他还备有一件十分特殊的器具——即皮下注射器——以便把它注入人体。他既备有毒药又备有器具，这一事实足以构成很强的推定：他来此地时便怀着杀死死者的蓄意。也就是说，这一事实构成了预谋的有力证据。
 
 ===Original===
 “As to the motive for this act, we are completely in the dark; nor have we any evidence pointing to the identity of the person who committed that act. But a coroner’s inquest is not necessarily concerned with motives, nor is it our business to fix the act on any particular person. We have to find how and by what means the deceased met his death; and for that purpose we have clear and sufficient evidence. I need say no more, but will leave you to agree upon your finding.”
@@ -670,7 +670,7 @@ Suddenly she turned to me and said, abruptly, almost harshly:
 “It is beyond bearing!” she exclaimed. “If his death had been natural, I would have tried to resign myself to it. I would have tried to put my grief away. But to think that his happy, useful life has been snatched from him﻿—that he has been torn from us who loved him by the deliberate act of this murderer﻿—it is unendurable. It will be with me every hour of my life until I die. And every hour I shall call on God for justice against this wretch.”
 
 ===Chinese===
-“这叫人无法承受！”她高声道。“倘若他是自然死亡，我会努力顺从认命。我会努力把哀痛收起来。可一想到他那快乐而有用的生命竟被生生夺去——一想到他竟被这个杀人凶手蓄意从我这些爱他的人身边夺走——这实在叫人忍受不了。直到我死，这创痛将伴随我生命的每一个钟头。而每一个钟头，我都要祈求上帝惩办这个恶棍，还我公道。”
+“这叫人无法承受！”她高声道。“倘若他是自然死亡，我会努力顺从认命。我会努力把哀痛收起来。可一想到他那快乐而有用的生命竟被生生夺去——一想到他竟被这个杀人凶手蓄意从我们这些爱他的人身边夺走——这实在叫人忍受不了。直到我死，这创痛将伴随我生命的每一个钟头。而每一个钟头，我都要祈求上帝惩办这个恶棍，还我公道。”
 
 ===Original===
 I looked at her with a sort of admiring surprise. A quiet, gentle girl as I believed her to be at ordinary times, now, with her flushed cheeks, her flashing eyes and ominous brows, she reminded me of one of the heroines of the French Revolution. Her grief seemed to be merged in a longing for vengeance.
@@ -718,7 +718,7 @@ As Miss Boler seemed to confirm this invitation, I thanked them both and took my
 The evidence of the murder, which had fallen like a thunderbolt on us all, had a special significance for me; for I knew that Dr. Thorndyke was behind this discovery, though to what extent I could not judge. The medical witness was an obviously capable man, and it might be that he would have made the discovery without assistance. But a needle-puncture in the back is a very inconspicuous thing. Ninety-nine doctors in a hundred would almost certainly have overlooked it, especially in the case of a body apparently “found drowned,” and seeming to call for no special examination beyond the search for gross injuries. The revelation was very characteristic of Thorndyke’s methods and principles. It illustrated in a most striking manner the truth which he was never tired of insisting on: that it is never safe to accept obvious appearances, and that every case, no matter how apparently simple and commonplace, should be approached with suspicion and scepticism and subjected to the most rigorous scrutiny. That was precisely what had been done in this case; and thereby an obvious suicide had been resolved into a cunningly planned and skilfully executed murder. It was quite possible that, but for my visit to Thorndyke, those cunning plans would have succeeded and the murderer have secured the cover of a verdict of “Death by misadventure” or “Suicide while temporarily insane.” At any rate, the results had justified me in invoking Dr. Thorndyke’s aid; and the question now arose whether it would be possible to retain him for the further investigation of the case.
 
 ===Chinese===
-这项谋杀的证词，如晴天霹雳般落在我们所有人头上，对我却另有一层特殊的意义；因为我知道，这一发现的背后有桑代克博士在，尽管介入多深我无从判断。那位医学证人显然是个干练的人，也许没有外力相助他也能有所发现。可是背上的一个针孔，是件极不显眼的东西。一百个医生里有九十九个几乎必定会把它放过，尤其是面对一具显然“溺毙被发现”的遗体，似乎除了查找重大外伤之外，无须再作任何特别的检验。这一揭秘，极具桑代克手法与信条的本色。它以最触目的方式印证了他不厌其烦谆谆教诲的那条真理：轻信表面现象从来靠不住；任何案件，无论看起来多么简单平常，都应以怀疑与审慎的态度对待，施以最严格的细察。本案正是照此办理的；于是，一桩一目了然的自杀，被解析成了一场谋划狡诈、手法娴熟的谋杀。倘若不是我去拜访了桑代克，那些狡诈的谋划很可能早已得逞，凶手也稳稳当当地拿到了‘意外死亡’或‘一时精神失常下的自杀’裁断的庇护。无论如何，结果证明我求助桑代克博士是求对了；眼下的问题是，能否把他延请下来，对本案作进一步的调查。
+这项谋杀的证词，如晴天霹雳般落在我们所有人头上，对我却另有一层特殊的意义；因为我知道，这一发现的背后有桑代克博士在，尽管介入多深我无从判断。那位医学证人显然是个干练的人，也许没有外力相助他也能有所发现。可是背上的一个针孔，是件极不显眼的东西。一百个医生里有九十九个几乎必定会把它放过，尤其是面对一具显然“溺毙被发现”的遗体，似乎除了查找重大外伤之外，无须再作任何特别的检验。这一揭秘，极具桑代克手法与信条的本色。它以最触目的方式印证了他不厌其烦谆谆教诲的那条真理：轻信表面现象从来靠不住；任何案件，无论看起来多么简单平常，都应以怀疑与审慎的态度对待，施以最严格的细察。本案正是照此办理的；于是，一桩一目了然的自杀，被解析成了一场谋划狡诈、手法娴熟的谋杀。倘若不是我去拜访了桑代克，那些狡诈的谋划很可能早已得逞，凶手也稳稳当当地拿到了“意外死亡”或“一时精神失常下的自杀”裁断的庇护。无论如何，结果证明我求助桑代克博士是求对了；眼下的问题是，能否把他延请下来，对本案作进一步的调查。
 
 ===Original===
 This was the project that had occurred to me as I listened to the evidence and realized how completely the unknown murderer had covered up his tracks. But there were difficulties. Thorndyke might consider such an investigation outside his province. Again, the costs involved might be on a scale entirely beyond my means. The only thing to be done was to call on Thorndyke and hear what he had to say on the subject, and this I determined to do on the first opportunity. And having formed this resolution, I made my way back by the shortest route to Mecklenburgh Square, where the evening consultations were now nearly due.

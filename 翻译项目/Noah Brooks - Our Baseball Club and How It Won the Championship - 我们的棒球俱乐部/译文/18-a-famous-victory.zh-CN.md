@@ -1,4 +1,4 @@
-## XVII A Famous Victory / XVII 一场著名的胜利
+## XVII A Famous Victory / 第十七章 一场著名的胜利
 
 ===Original===
 It was a great day for baseball when the far-famed Calumet club came to Catalpa to play the home nine. The visitors arrived by the evening train and were met at the station by the greater part of the Catalpa club, who escorted their friends to the hotel in which quarters had been engaged. To say that the strangers were objects of curiosity to the youths and lassies of the town would only faintly describe the enthusiasm with which they were received by the people of Catalpa. The morrow was to witness the final game of the struggle, already made sufficiently notable by the narrowness of the margin left for the two contestants, and by the notoriety given to it by the treachery of Ben Burton, now town-talk, but (thanks to the discretion of the players) not known outside of Catalpa.
@@ -237,8 +237,6 @@ With more cheers and congratulations, the assembly slowly dispersed, the booming
 > 安打——**卡塔帕队**，10；**卡柳梅特队**，5。
 > 失误——**卡塔帕队**，3；**卡柳梅特队**，4。
 > 裁判：**约翰·E. 奥尼尔先生（Mr. John E. O’Neill）**。
-
----
 
 ===Original===
 All these things happened years ago. It would be difficult for any inquiring stranger to gather the threads of the narrative herein set forth. Even the name of the Calumet baseball club disappeared from the roll of the League, after that once-famous organization had been reconstructed, merged, and re-reconstructed. The title of the Catalpa Baseball Club has survived time’s changes, but the founders of the club are now sedate upholders of the dignity and credit of their city, with little time or inclination for athletic sports. Their successors cherish with just pride the traditions of the early achievements of the club, and the titles of the original nine are carried with due respect for those who first wore them. The visitor in Catalpa would note many changes in the busy western town from which the famous baseball club went forth to conquer. Judge Howell has left the bench; and he and his daughter Alice have taken to themselves a partner, whose name appears on a signboard bearing the inscription—

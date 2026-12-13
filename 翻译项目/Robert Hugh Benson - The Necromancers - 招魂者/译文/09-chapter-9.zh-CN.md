@@ -24,8 +24,6 @@ As he lay there, quiet indeed, but startlingly alert, he first reviewed the sing
 
 他这样躺着，确是安安静静的，却清醒得惊人，便先把那桩单独的事实重新过了一遍。
 
----
-
 ===Original===
 About an hour or so had passed away before anything particular happened. They had sat there, those four, in complete silence, their hands upon the table, occasionally shifting a little, hearing the sound of one another’s breathing or the faint rustle of one of the ladies’ dresses, in sufficient light from the screened fire and the single heavily shaded electric burner to recognize faces, and even, after the first few minutes, to distinguish even small objects, or to read large print.
 
@@ -40,15 +38,13 @@ Now all this, Laurie knew well, meant nothing at all—or rather, it need not. A
 ===Chinese===
 约莫过了一个钟头，才有什么特别的事发生。他们四个就那样坐着，一声不响，手都搁在桌上，偶尔稍稍挪一挪，听得见彼此的呼吸声，或某位太太衣裙上一阵极轻的窸窣声；被屏风遮住的炉火和那唯一一盏罩得严严实实的电灯所提供的光线，足以叫人认出面目，甚至在最初几分钟过去之后，连小物件也能分辨，连大号铅字也能辨认。
 
-多半时候，劳里的目光都落在柜中那灵媒（medium）身上。那人向后靠着，大部分时间看得清清楚楚，连他脸上的苍白和胡须那一块深色印子，在半明半暗中都辨得分明。少年的目光时不时又游移到旁人的脸上——对面那位年轻牧师的低垂着、一动不动的脸，带着几分忧惧之色，又有一股不肯让步的劲头——以及两位太太四分之三的侧脸，还有劳拉·贝塞尔夫人（Lady Laura Bethell）烫卷的头发底下夹鼻眼镜的一闪。
+多半时候，劳里的目光都落在柜棚中那灵媒（medium）身上。那人向后靠着，大部分时间看得清清楚楚，连他脸上的苍白和胡须那一块深色印子，在半明半暗中都辨得分明。少年的目光时不时又游移到旁人的脸上——对面那位年轻牧师的低垂着、一动不动的脸，带着几分忧惧之色，又有一股不肯让步的劲头——以及两位太太四分之三的侧脸，还有劳拉·贝塞尔夫人（Lady Laura Bethell）烫卷的头发底下夹鼻眼镜的一闪。
 
 他就那样坐着，起先念头在脑中飞驰，后来随着时间推移，越动越慢，他自己的脑子也越来越被动，直到末了他不得不稍微提一提神，好抵挡那开始将他裹住的困倦。这样的提神他统共做了三四回，甚至已经开始怀疑自己还能撑多久，忽然桌子一阵颤抖，登时把他惊醒过来，霎时间清醒而警觉，他便坐着，把全副心思都狠狠地盯在接下来要发生的事上。
 
 那阵颤抖在他手底下是一种古怪的感觉。起初，它不过像街上驶过一辆重载货车所能引起的震动罢了；只是并没有货车。可它一阵阵抽搐着、回弹着加剧，到后来便像一具僵硬的活物在持续地颤栗。它也开始这一头那一头地微微翘起来。
 
-这一切，劳里心里雪亮，什么意义也没有——或者说，未必定有意义。而当那运动又循着一切相反的步骤倒退回去，末了沉入完全的寂静时，他觉出了失望。然而过了一瞬，他再抬眼看柜中的灵媒时，猛地吸了一口气，杰米森先生（Mr. Jamieson）听见这声响，也飞快地转过头去看。
-
----
+这一切，劳里心里雪亮，什么意义也没有——或者说，未必定有意义。而当那运动又循着一切相反的步骤倒退回去，末了沉入完全的寂静时，他觉出了失望。然而过了一瞬，他再抬眼看柜棚中的灵媒时，猛地吸了一口气，杰米森先生（Mr. Jamieson）听见这声响，也飞快地转过头去看。
 
 ===Original===
 There, in the cabinet, somewhere overhead behind the curtain, a faint but perfectly distinct radiance was visible. It was no more than a diffused glimmer, but it was unmistakable, and it shone out faintly and clearly upon the medium’s face. By its light Laurie could make out every line and every feature, the drooping clipped moustache, the strong jutting nose, the lines from nostril to mouth, and the closed eyes. As he watched the light deepened in intensity, seeming to concentrate itself in the hidden corner at the top. Then, with a smooth, steady motion it emerged into full sight, in appearance like a softly luminous globe of a pale bluish color, undefined at the edges, floating steadily forward with a motion like that of an air balloon, out into the room. Once outside the cabinet it seemed to hesitate, hanging at about the height of a man’s head—then, after an instant, it retired once more, reentered the cabinet, disappeared in the direction from which it had come, and once more died out.
@@ -60,15 +56,13 @@ The clergyman too had seemed affected. He had watched, with turned-back head, th
 Well, the rest had happened comparatively quickly.
 
 ===Chinese===
-只见柜子里、帘子后面、头顶上方的某处，有一团微弱却十分分明的亮光。那不过是一团弥散的微光，却错不了，淡淡而清晰地照在灵媒的脸上。借着它的光，劳里能辨出每一条纹路、每一处五官：那剪得齐齐的、垂下来的髭，那高耸而突出的鼻梁，从鼻翼到嘴角的那几道纹路，还有那双闭着的眼睛。他注视着，那光愈来愈亮，仿佛在顶部那个隐没的角落里凝聚起来。随后，它以一种平稳而沉静的动作整个地浮现在人眼前，形如一只柔和发光的淡蓝色圆球，边缘朦胧，像一只气球那样平稳地向前飘进屋里来。一出柜子，它似乎犹豫了一下，悬在大约与人齐头的高度——然后，过了一瞬，它又退了回去，重入柜中，朝着它出来的方向隐去，再度熄灭了。
+只见柜棚里、帘子后面、头顶上方的某处，有一团微弱却十分分明的亮光。那不过是一团弥散的微光，却错不了，淡淡而清晰地照在灵媒的脸上。借着它的光，劳里能辨出每一条纹路、每一处五官：那剪得齐齐的、垂下来的髭，那高耸而突出的鼻梁，从鼻翼到嘴角的那几道纹路，还有那双闭着的眼睛。他注视着，那光愈来愈亮，仿佛在顶部那个隐没的角落里凝聚起来。随后，它以一种平稳而沉静的动作整个地浮现在人眼前，形如一只柔和发光的淡蓝色圆球，边缘朦胧，像一只气球那样平稳地向前飘进屋里来。一出柜棚，它似乎犹豫了一下，悬在大约与人齐头的高度——然后，过了一瞬，它又退了回去，重入柜棚中，朝着它出来的方向隐去，再度熄灭了。
 
 好啦，它是确确实实在那里的；这一点无可怀疑。……而劳里想不出哪一种机关能弄出它来。
 
 那牧师似乎也受了影响。他仰着头，从头到尾看完了这一幕，到末了，长长吸了一口气，看了劳里一眼，在那深沉的寂静里，用听得见的动作舔了舔发干的嘴唇，又把眼睛垂了下去。两位太太始终不作声，也几乎一动不动。
 
 接下来的一切，发生得就相当快了。
-
----
 
 ===Original===
 Once more, after the lapse of a few minutes, the radiance had begun to reform; but this time it had emerged almost immediately, diffused and misty like a nebula; had hung again before the cabinet, and then, with a strange, gently whirling motion, had seemed to arrange itself in lines and curves.
@@ -92,7 +86,7 @@ Well, that had ended it. Laurie scarcely remembered the talking that followed, t
 Now here he was in bed on the following morning, trying to assimilate it once more.
 
 ===Chinese===
-过了几分钟，那亮光又开始重新凝聚；这一回却几乎立刻便现了出来，弥散而朦胧，像一团星云；又在柜前悬住，随即以一种古怪的、轻柔的盘旋动作，似乎自行排成了一道道线与弧。
+过了几分钟，那亮光又开始重新凝聚；这一回却几乎立刻便现了出来，弥散而朦胧，像一团星云；又在柜棚前悬住，随即以一种古怪的、轻柔的盘旋动作，似乎自行排成了一道道线与弧。
 
 他盯着它看，渐渐地，它开始现出一个头的形状与模样来，裹在帷帐之中，那同一片帷帐又仿佛叠成一道道褶子向下垂坠，滴落般地一直拖到地上，在那里没入朦胧。然后，他还在盯着，除了这一桩惊人的事实之外什么也不觉得，五官似乎正在成形——起初是些阴影似的斑点和线条，末了是眼睛、鼻子、嘴巴和下巴，是一个少女的五官。……
 
@@ -104,15 +98,13 @@ Now here he was in bed on the following morning, trying to assimilate it once mo
 
 左边有了动静，他听见一声凌厉的女人低语——
 
-「坐下，先生；马上坐下。……
+「坐下，先生；马上坐下。……」
 
 待那牧师带着同样强烈的颤抖重新坐回位子上，那张发光的脸已经散乱了；五官又塌回成斑点和阴影，帷帐正向着它所由来的中央自下而上地收回。星云再一次颤动、后退、消失了。下一瞬，亮光熄灭，仿佛被开关关掉了一样。灵媒轻轻哼了一声，醒了过来。
 
 好啦，这一来便了结了。其后那一番谈话——种种解释、种种道歉、那年轻牧师几乎掩饰不住的恐惧——劳里几乎都记不得了。灵媒随即走了出来，神色茫然而困惑。他们谈了一阵……如此种种。其后劳里便回了家，仍在试着消化那桩惊人的事实，嘴上却说它不会带来什么不同——他亲眼看见了艾米·纽金特死后四个月的脸。
 
 如今，次晨，他便躺在这里，再次试着消化它。
-
----
 
 ===Original===
 It seemed to him as if sleep had done its work—that the subconscious intelligence had been able to take the fact in—and that henceforth it was an established thing in his experience. He was not excited now, but he was intensely and overwhelmingly interested. There the thing was. Now what difference did it make?
@@ -127,8 +119,6 @@ Now as to the conduct of that life—what of religion? And here, for a moment or
 首先，他明白了，它叫那些最寻常不过的事物的价值，都天翻地覆地变了样。原来竟是真的——真得如同桌子和椅子一样——这一世之外还有一世，人格是延续不灭的。从此他再也不能怀疑这个了，一瞬也不能，即便在最阴郁的心境下也不能。一个人只要还凭信心行事，只要还接受着人或神的权威，那么从心理上讲，自我的主张、那种「自己未曾亲历的事也许终究可以算作不真」的本能，便始终是可能的。可一旦亲眼见了——只要记忆不曾消失——这种不可知的本能便无从谈起。因此，每一桩单个的行为都有了新的意义。这其中再无冒险可言；的确，连英雄气概的用武之地都已所剩无几。一旦凭感官的证据断定了死亡不过是一段插曲，此生便无非是一段漫长过程的区区一节罢了。……
 
 那么，关于这一世的度过——宗教又如何呢？这一处，劳里一时半刻是当真惊惶了的。因为，当他打量天主教这一信仰时，他发觉整个事情都变了。它不再显得庄严而权威。他回想昨日早晨自己在弥撒（Mass）中的模样，竟觉得自己未免可笑。何必这般周折、这般尽心、这般数不清的信仰的行为和努力呢？倒不是说他的宗教似乎必定不真；一个人同时持守天主教与通灵术的信仰，这原是可能的；昨夜也并无半句针对基督教的微词；然而，在这感官的证据面前，天主教竟似乎成了一桩极缥缈的东西。它尽可以是真的，正如任何哲学尽可以是真的一样，可是——它要紧得很么？为它狂热，无异于一个艺术家的癫狂，爱画像胜过爱本人——而且那画像说不定还是一幅极易引人误入歧途、又极不到家的画像。劳里昨夜亲眼见到了本人；他见到了一具脱离了肉身的灵魂，披着为了让人辨认而临时披上的衣裳。……那么，他还需要一种「宗教」么？他这一番经历，难道不是已然足够？……
-
----
 
 ===Original===
 Then suddenly all speculation fled away in the presence of the personal element.
@@ -167,8 +157,6 @@ Laurie and he got on excellently together. The younger man had an admiration for
 莫顿先生本人是个四旬上下、身量敦实的男子，脸刮得干净，面色略白、略胖，五官轮廓深刻，嗓门洪亮，举止爽利而讨人喜欢，正合一个认真做起生意来的、出身大学与公学的人的做派。
 
 劳里和他相处得极好。年轻的一位钦佩年长的一位——后者作为一位颇有名望的律师，这份钦佩也当之无愧——又对之敬畏有加，凡关涉法律的事宜都肯留心听从他的指点。可他们在别的层面上并无多少来往。劳里请他到斯坦顿家（the Stantons）去过一回，作为回报也回请过他三四次饭。他们的交情便到此为止了。
-
----
 
 ===Original===
 This morning, however, the boy’s interested air, with its hints of suppressed excitement and his marked inattention to the books and papers which were his business, at last caused the older man to make a remark. It was in his best manner.
@@ -230,7 +218,7 @@ The other got up with an abrupt movement, pushed his books together, selected a 
 
 「什么都好像不大要紧似的。」他说。
 
-这一句最后一个词，他一个钟头之前刚说过，劳里被弄得摸不着头脑，脸上也现出这般神情。
+上一回有人开口说话已是一个钟头之前，劳里被弄得摸不着头脑，脸上也现出这般神情。
 
 「这可不行啊，巴克斯特，」那一位接着说，「今儿一上午你一页书都没翻过。」
 
@@ -248,7 +236,7 @@ The other got up with an abrupt movement, pushed his books together, selected a 
 
 那一位猛地一起身，把书往一处一推，挑出一顶帽子戴上。
 
-「我去吃午饭了，」他说，「两点得到法院；而且。……
+「我去吃午饭了，」他说，「两点得到法院；而且。……」
 
 「哦！等一下，」劳里说，「我想我还是得告诉你。」
 
@@ -263,8 +251,6 @@ The other got up with an abrupt movement, pushed his books together, selected a 
 「不懂。也不想懂。完了么？」
 
 「那么，你听我说，」劳里说。……「哦！坐下两分钟。」
-
----
 
 ===Original===
 Then he began. He described carefully his experiences of the night before, explaining so much as was necessary of antecedent events. The other during the course of it tilted his hat back, and half leaned, half sat against a side-table, watching the boy at first with a genial contempt, and finally with the same curious interest that one gives to a man with a new disease.
@@ -346,11 +332,11 @@ Then he was gone.
 
 「可看见的不止我一个，」劳里急了。
 
-「是啊，确实不止你一个。……听我说，巴克斯特，那种玩意儿最伤神经。趁早一刀两断吧。我从前认识一个家伙，也好上这一口。唉，结局嘛，是人人料得到的那一桩。……
+「是啊，确实不止你一个。……听我说，巴克斯特，那种玩意儿最伤神经。趁早一刀两断吧。我从前认识一个家伙，也好上这一口。唉，结局嘛，是人人料得到的那一桩。……」
 
 「哪一桩？」劳里说。
 
-「疯了，」对方简短地说，「脑浆涂了一地，恶心得很。好了，吃饭去。」
+「疯了，」对方简短地说，「地上弄得一塌糊涂，恶心得很。好了，吃饭去。」
 
 「等一下。你不能以偏概全。那是你认识的唯一一个么？」
 
@@ -371,8 +357,6 @@ Then he was gone.
 「老天，」他说，「差十分一点了。」
 
 说完他就走了。
-
----
 
 ===Original===
 Laurie was far too exalted to be much depressed by this counsel’s opinion; and had, indeed, several minutes of delightful meditation on the crass complacency of a clever man when taken off his ground. It was deplorable, he said to himself, that men should be so content with their limitations. But it was always the way, he reflected. To be a specialist in one point involved the pruning of all growth on every other. Here was Morton, almost in the front rank of his particular subject, and, besides, very far from being a bookworm; yet, when taken an inch out of his rut, he could do nothing but flounder. He wondered what Morton would make of these things if he saw them himself.
@@ -424,11 +408,9 @@ Laurie sighed elaborately.
 
 「听我说，巴克斯特，」那一位几乎带着几分和气地说，「我劝你把这玩意儿丢开吧。我跟你说过，它最伤神经。瞧瞧你自己，神经绷得像只猫似的。再说，它不值当。要是这里头真有什么名堂，那又是一回事，可……」
 
-「我……我拿全世界来换也不肯丢开，」劳里一腔热切，结结巴巴地说，「你根本不知道自己在说什么。为什么……为什么，我不是个傻瓜……这个我知道。你以为我会蠢到被一手把戏蒙了去么？再说了，在起居室里哪能那样玩把戏！我告诉你，我每一寸地方都察看过。……
+「我……我拿全世界来换也不肯丢开，」劳里一腔热切，结结巴巴地说，「你根本不知道自己在说什么。为什么……为什么，我不是个傻瓜……这个我知道。你以为我会蠢到被一手把戏蒙了去么？再说了，在起居室里哪能那样玩把戏！我告诉你，我每一寸地方都察看过。……」
 
 「听我说，」莫顿说，好奇地看着这少年——因为劳里的神情里有点颇能打动人的东西——「听我说；你还是去见见老卡特卡特吧。认识他么？……好吧，我什么时候给你引见一下。他会给你讲另一番话。当然，他讲的那些鬼话我也并不全信；可不管怎么说，他总算明白事理，把这一切都丢开了。他说他连拿长竿子去碰都不肯。当年在那行里，他倒也算得上一个有头有脸的人物，我相信。」
-
----
 
 ===Original===
 Laurie sneered audibly.
@@ -475,8 +457,6 @@ Laurie pursed his lips.
 「改日我也许会请你引见，」他说，「眼下么——」
 
 「眼下，看在老天的分上，把你手头那点活儿干了吧。」
-
----
 
 ===Original===
 Mr. Morton was indeed, as Laurie had reflected, extraordinarily uninterested in things outside his beat; and his beat was not a very extended one. He was a quite admirable barrister, competent, alert, merciless and kindly at the proper times, and, while at his business, thought of hardly anything else at all. And when he was not at his business, he threw himself with equal zest into two or three other occupations—golf, dining out, and the collection of a particular kind of chairs. Beyond these things there was for him really nothing of value.
@@ -535,8 +515,6 @@ Laurie smiled.
 「是的。」
 
 「又是那一套老把戏？」
-
----
 
 ===Original===
 Laurie sat down.
@@ -655,8 +633,6 @@ Laurie looked at him with a sudden flash of fanaticism.
 「哦，主啊！可别变成救世军（Salvation Army）那一套。……见过卡特卡特了么？」
 
 「没有。我一丝一毫也不愿意见卡特卡特。」
-
----
 
 ===Original===
 Morton rose, put his pens in the drawer, locked it; slid half a dozen papers into a black tin box, locked that too, and went towards his coat and hat, all in silence.

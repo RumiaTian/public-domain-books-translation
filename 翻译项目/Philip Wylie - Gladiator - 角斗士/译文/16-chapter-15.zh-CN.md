@@ -12,7 +12,7 @@ They did not know the hammer and shock of falling shells and the jelly and putty
 
 他们还不知道炮弹坠下时那铁锤般的冲击，不知道人会变成怎样的肉冻和烂泥。他们躁动、打趣，不分彼此、毫无顾忌地闹遍每一家咖啡馆、缠上每一个风尘女子。就连外籍军团也比他们更阴沉、更经得起战争那双铁蹄的践踏。他们操着蹩脚的法语向雨果袭来——是两个想喝点什么却没法让酒保听懂的年轻人。
 
-“嘿，fransay（法国佬），”他们朝他喊，“*comment dire que nous voulez des choses boire?*（‘我们想喝点东西’怎么说？）”
+“嘿，法国佬（fransay），”他们朝他喊，“‘我们想喝点东西’怎么说（*comment dire que nous voulez des choses boire?*）？”
 
 ===Original===
 Hugo smiled. “What do you birds want to drink?”
@@ -78,7 +78,7 @@ Hugo shrugged. “There are only four men in service now who started with my com
 
 雨果耸了耸肩。“当初跟我那个连一起入伍的，如今还留着的只剩四个人。”
 
-“哎哟！Garçon（伙计）！Encore（再来）！叫他给我加倍——不，来三倍的——丹，老伙计，这没准儿是我的最后一杯了。”又对雨果说：“行了，也该咱们上这儿来，把这场仗从你们肩上接过去了。你们这帮家伙可真是受够了。我这就要在这儿、就现在，痛痛快快来上一顿。干杯，伙计们。”
+“哎哟！伙计（Garçon）！再来（Encore）！叫他给我加倍——不，来三倍的——丹，老伙计，这没准儿是我的最后一杯了。”又对雨果说：“行了，也该咱们上这儿来，把这场仗从你们肩上接过去了。你们这帮家伙可真是受够了。我这就要在这儿、就现在，痛痛快快来上一顿。干杯，伙计们。”
 
 ===Original===
 Hugo was transferred to an American unit. The officers belittled the recommendations that came with him. They put him in the ranks. He served behind the lines for a week. Then his regiment moved up. As soon as the guns began to rumble, a nervous second lieutenant edged toward the demoted private. “Say, Danner, you’ve been in this before. Do you think it’s all right to keep on along this road the way we are?”
@@ -270,7 +270,7 @@ Hugo stalked back on the road. Once he looked over his shoulder. The truck was a
 
 “挺好的。”
 
-他们到了卡车跟前。左撇子叹了口气，在铁车斗上坐下来。“谢了，老伙计。我刚才都快趴窝了。这仗打得真够呛。昨天我才头一回见着炮弹落地。一个德国人都没见着过。一个那种软塌塌的玩意儿飞过来，还没等我明白过来，一颗洋葱就进了我的眼睛当球门。”卡车马达轰响起来。断臂的人被搀到车旁，举到左撇子身边坐下。“好了，雨果，再见。你可真是个雪中送炭的朋友。一辈子忘不了。等德国佬都死绝了，来看看我，行不？”排挡咔啦一响。“再谢一回——还有那口干邑。”他满不在乎地挥挥手。“回头见。”
+他们到了卡车跟前。左撇子叹了口气，在铁车斗上坐下来。“谢了，老伙计。我刚才都快趴窝了。这仗打得真够呛。昨天我才头一回见着炮弹落地。一个德国人都没见着过。一个那种软塌塌的玩意儿飞过来，还没等我明白过来，一颗“洋葱”就把我的眼睛当球门射进去了。”卡车马达轰响起来。断臂的人被搀到车旁，举到左撇子身边坐下。“好了，雨果，再见。你可真是个雪中送炭的朋友。一辈子忘不了。等德国佬都死绝了，来看看我，行不？”排挡咔啦一响。“再谢一回——还有那口干邑。”他满不在乎地挥挥手。“回头见。”
 
 雨果大步走回路上。他回过一次头。卡车已经成了一团模糊的尘影。“回头见。回头见。回头见。”左撇子永远不会有那个“回头见”了——永远再也见不着任何人。
 

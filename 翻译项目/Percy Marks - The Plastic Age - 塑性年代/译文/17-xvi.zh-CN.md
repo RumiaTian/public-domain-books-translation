@@ -475,8 +475,8 @@ Hugh was more confused than ever and grew steadily more confused as the days pas
 “I know how he feels,” Carl said, “and I’m awfully glad he butted in and pulled you away. I’d hate to see you messing around with bags like that myself, and if I hadn’t been drunk I wouldn’t have let you. I’m more grateful to him than you are. Gee! I’d never have forgiven myself,” he concluded fervently.
 
 ===Chinese===
+
 “我懂他的心思，”卡尔说，“他横插一杠把你拽走，我高兴得很。要瞧着你同那种货色厮混，我自己也看不下去；要不是我醉了，我不会放你去。我比你还感激他。嗐！我一辈子都不会原谅自己的。”他热切地收了尾。
----
 
 ===Original===
 Just when the Incident was beginning to occupy less of Hugh’s thoughts, it was suddenly brought back with a crash. He came home from the gymnasium one afternoon to find Carl seated at his desk writing. He looked up when Hugh came in, tore the paper into fragments, and tossed them info the wastebasket.

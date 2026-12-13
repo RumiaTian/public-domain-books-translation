@@ -6,7 +6,7 @@ What was also tormenting was the thought that Juliette would never forgive me th
 
 ===Chinese===
 等我回过神来，杀死斯派这件事在我眼里成了一桩骇人的罪行。我惊恐万分，仿佛杀死的是一个孩子。在我犯下的所有怯懦行径之中，我想那是最怯懦、最可憎的一桩！要是杀死朱丽叶特呢！那当然算是犯罪，可在我痛苦的抗争之中，那桩罪或许还能找到——即使不是开脱的借口，至少也算一个缘由。可我杀的是斯派啊！一条狗……一个可怜无害的生灵！为什么呢？只因为我是个畜生，只因为我身上有着杀人凶手那种野蛮而不可抗拒的本能，再没有别的原因！战争期间，我杀过一个人，一个和善、年轻、健壮的人，而且我杀他，恰恰是在他看得出神、心儿怦怦直跳、正欣喜若狂地望着冉冉升起的朝阳的那一刻！我是躲在树后、借着阴影的掩护杀死他的，活像个懦夫！他是个普鲁士人？那又有什么关系！他也是一个人，一个和我一样的人，一个比我更好的人。他的性命上系着妇孺们微弱的生计；受苦人类的一部分正在为他祈祷、等他归去；说不定，在他那男子汉的青春里，在他那副结实的躯体里，正怀藏着人类一直期盼着的更高等的人的胚芽呢？而我用一支蠢头蠢脑、抖个不停的枪，一枪就把这一切全毁了。如今我又杀了一条狗！……而且是在它向我跑过来的时候，是在它用小爪子扒着我的膝盖往上爬的时候杀的！说实在的，我就是个杀人凶手！那具小小的尸体缠住了我，我眼前总浮现出那颗被砸得不成样子的脑袋，鲜血溅满了卧室里白色的衣物，床铺上留着再也洗不掉的血渍。
-同样折磨着我的，是想到朱丽叶特永远不会原谅我害死了斯派。她只要一看见我就会惊骇厌恶。我给她写了一封封悔罪的短信，向她保证，从今往后她肯赏我一点眷顾我就知足了，我绝不再抱怨，也绝不再指责她的行为；我的信号得那么卑下、那么自轻自贱、那么下贱地百依百顺，换个不是朱丽叶特的人读了都会作呕。我差信差把信送去，自己焦灼地守在巴尔扎克街（Rue de Balzac）的街角，等信差回来。
+同样折磨着我的，是想到朱丽叶特永远不会原谅我害死了斯派。她只要一看见我就会惊骇厌恶。我给她写了一封封悔罪的短信，向她保证，从今往后她肯赏我一点眷顾我就知足了，我绝不再抱怨，也绝不再指责她的行为；我的信写得那么卑下、那么自轻自贱、那么下贱地百依百顺，换个不是朱丽叶特的人读了都会作呕。我差信差把信送去，自己焦灼地守在巴尔扎克街（Rue de Balzac）的街角，等信差回来。
 
 ===Original===
 “No answer!”
@@ -212,7 +212,7 @@ It was midnight when I returned to the Rue de Balzac. I had gone through several
 ===Chinese===
 “不然又怎样？哼，我烦透你了，你这个倒霉蛋！你要是不赶紧滚开，我就叫警察去，听见没有？”
 她把我朝门口猛力一推，又添上一句：
-“没错，我是说真的！这里这些骚货比狗都不如！”
+“没错，我是说真的！这里这些下流东西比狗都不如！”
 我还算有理智，没同塞莱斯特争吵起来，羞得满脸发烫，走下了楼梯。
 等我回到巴尔扎克街，已是半夜了。我跑了好几家饭馆，眼睛在镜子里、在门帘的缝隙里搜寻朱丽叶特。我进过几家戏院。在她常年订座、常去的跑马场（Hippodrome），我把正厅的座儿搜了个遍。这偌大的场子，灯火炫目，尤其是那支演奏着缓慢慵懒曲子的乐队——这一切搅得我神经发木，让我哭了出来！我凑近一群群男人，心想他们也许正谈论着朱丽叶特，我或许能探听出点什么。而每回看见一个穿夜礼服的男人，我都暗自说：
 
@@ -228,7 +228,7 @@ What was I doing here? It seemed it was my fate to run after her everywhere, alw
 From there I could observe everything without being seen, if it were necessary not to show myself. I did not have to wait very long. A hackney coach coming from Faubourg Saint Honoré, passed into the Rue de Balzac, crossed the street diagonally to the side where I was standing and, grazing the sidewalk, stopped in front of Juliette’s house! I held my breath. My whole body trembled, shaken by convulsions. Juliette came out first. I recognized her at once. She ran across the sidewalk and I heard her pull the handle of the door bell. Then a man came out; it seemed to me that I knew the man also. He came to the lamp post, searched in his pocketbook and awkwardly took out a few silver pieces which he examined by the light with upraised arm. And his shadow upon the ground assumed an angular and monstrous form! I wanted to rush out of my place of hiding. Something heavy held me nailed to the ground. I wanted to shout. The cry was throttled in my throat. At the same time a chill rose from my heart to my brains. I had a feeling as though life were slowly leaving my body. I made a superhuman effort and with tottering steps I went toward the man. The door was opened and Juliette disappeared through it, saying:
 
 ===Chinese===
-躲在那儿，若有必要不露面，一切尽收眼底。我没有等多久。一辆出租马车从圣奥诺雷郊区街（Faubourg Saint Honoré）驶来，拐进巴尔扎克街，斜穿过马路，朝我站的这一侧过来，擦着人行道，停在朱丽叶特家门前！我屏住呼吸。我浑身发抖，一阵阵抽搐。朱丽叶特先下了车。我立刻认出了她。她快步穿过人行道，我听见她拉动了门铃的拉手。随后下来一个男人；我觉得那男人我也认得。他走到路灯杆下，在皮夹子里翻寻，笨拙地摸出几枚银币，举起胳膊凑到灯下察看。他投在地上的影子，显出一副棱角嶙峋的怪状！我想从藏身处冲出去。一种沉重的东西把我钉在原地。我想喊。喊声卡在喉咙里。与此同时，一股寒气从心口直冲头顶。我觉得生命仿佛正慢慢离开我的躯体。我使出超人的力气，迈着踉跄的步子朝那男人走去。门开了，朱丽叶特边说边走了进去：
+躲在那儿，若有必要不露面，一切尽收眼底。我没有等多久。一辆出租马车从圣奥诺雷区（Faubourg Saint Honoré）驶来，拐进巴尔扎克街，斜穿过马路，朝我站的这一侧过来，擦着人行道，停在朱丽叶特家门前！我屏住呼吸。我浑身发抖，一阵阵抽搐。朱丽叶特先下了车。我立刻认出了她。她快步穿过人行道，我听见她拉动了门铃的拉手。随后下来一个男人；我觉得那男人我也认得。他走到路灯杆下，在皮夹子里翻寻，笨拙地摸出几枚银币，举起胳膊凑到灯下察看。他投在地上的影子，显出一副棱角嶙峋的怪状！我想从藏身处冲出去。一种沉重的东西把我钉在原地。我想喊。喊声卡在喉咙里。与此同时，一股寒气从心口直冲头顶。我觉得生命仿佛正慢慢离开我的躯体。我使出超人的力气，迈着踉跄的步子朝那男人走去。门开了，朱丽叶特边说边走了进去：
 
 ===Original===
 “Well, are you coming?”

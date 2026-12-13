@@ -1,4 +1,4 @@
-## X How the Good News Came / 十 好消息是如何传来的
+## X How the Good News Came / 第十章 好消息是如何传来的
 
 ===Original===
 Catalpa was wide awake, next day, although the weather was hotter than ever and the little breeze that drew in from the prairie was laden with heat. The unexpected result of yesterday's game had set everybody to speculating on the issue of this day's contest. Some scandal was created by the appearance of Hank Jackson on the street with a roll of bills, offering to make bets on the game. It had never been the custom of anybody in Catalpa to wager anything on a baseball game, and there was some frowning now on the part of conservative and upright people; and those who were not specially conservative, but who disapproved of gaming, did not hesitate to reprove Hank in terms more forcible than elegant. Hank had spent some days in Bloomington, where he had frequented pool rooms and had acquired a taste for betting, and his brief experience was regarded by the younger portion of Catalpa with much awe and interest. He was followed about by the smaller boys of the town who listened while he bantered some of his cronies into making bets.
@@ -64,7 +64,7 @@ The doctor, accepting Alice's invitation, took a seat in the carriage from which
 ===Chinese===
 「好大一个滚圆的鸭蛋！」刘易斯·莫里斯乐得尖声喊道。接着他高呼了一声，小孩子们跟着喊成一片。马匹惊跳起来，扯着缰绳；野狗在街上疯叫。随后，主队九人的死忠拥护者当中绽出了笑脸，甚至有人放声大笑。几乎人人面有喜色；塞尔比医生带着老友的从容自信，走到法官的马车旁，同爱丽丝小姐热烈握手——小姐正挥着阳伞，模模糊糊地觉得，这吉祥的开局非庆祝一下不可。
 
-「医生，我昨晚梦见咱们赢了这场球，这话跟您说了没有？嗯，我真梦见了。安斯特蕾丝姑妈说，梦都是反的，那就是说咱们的九人队要输。可我不信这个；您信吗，医生？」
+「医生，我昨晚梦见咱们赢了这场球，这话跟您说了没有？嗯，我真梦见了。安斯特丽丝姑妈说，梦都是反的，那就是说咱们的九人队要输。可我不信这个；您信吗，医生？」
 
 「这个嘛，反正我不信梦，爱丽丝小姐，所以我不觉得那算数。不过咱们照样相信小伙子们今天会赢；就算落了空，咱们也还有一次机会。」
 

@@ -4,7 +4,7 @@
 Down on the new bowling-green behind the clubhouse some sort of competition was in progress. The seats about the smooth strip of turf were crowded, and the weak-minded yapping of the patients made itself plainly audible to the Oldest Member as he sat in his favourite chair in the smoking-room. He shifted restlessly, and a frown marred the placidity of his venerable brow. To the Oldest Member a golf club was a golf club, and he resented the introduction of any alien element. He had opposed the institution of tennis-courts; and the suggestion of a bowling-green had stirred him to his depths.
 
 ===Chinese===
-会所后面新辟的滚木球草坪（bowling-green）上，正进行着某种比赛。那片平整草带四周的座位座无虚席，那帮头脑简单的「病号」汪汪吠叫般的聒噪，清清楚楚传进了坐在吸烟室心爱座椅里的老会员（Oldest Member）耳中。他不安地挪动着身子，一道皱眉破坏了他那尊贵前额的平和。在老会员看来，高尔夫球会就该是高尔夫球会，他对任何异类因素的引入都心怀不满。修建网球场一事他反对过；而滚木球草坪的提议，更是把他激荡到了心灵深处。
+会所后面新辟的滚木球草坪（bowling-green）上，正进行着某种比赛。那片平整草带四周的座位座无虚席，那帮头脑简单的“病号”汪汪吠叫般的聒噪，清清楚楚传进了坐在吸烟室心爱座椅里的老会员（Oldest Member）耳中。他不安地挪动着身子，一道皱眉破坏了他那尊贵前额的平和。在老会员看来，高尔夫球会就该是高尔夫球会，他对任何异类因素的引入都心怀不满。修建网球场一事他反对过；而滚木球草坪的提议，更是把他激荡到了心灵深处。
 
 ===Original===
 A young man in spectacles came into the smoking-room. His high forehead was aglow, and he lapped up a ginger-ale with the air of one who considers that he had earned it.
@@ -16,7 +16,7 @@ A young man in spectacles came into the smoking-room. His high forehead was aglo
 “Capital exercise!” he said, beaming upon the Oldest Member.
 
 ===Chinese===
-「好极了的运动！」他说，满面春风地朝老会员笑着。
+“好极了的运动！”他说，满面春风地朝老会员笑着。
 
 ===Original===
 The Oldest Member laid down his *Vardon on Casual Water*, and peered suspiciously at his companion.
@@ -28,19 +28,19 @@ The Oldest Member laid down his *Vardon on Casual Water*, and peered suspiciousl
 “What did you go round in?” he asked.
 
 ===Chinese===
-「你一圈打下来多少杆？」他问。
+“你一圈打下来多少杆？”他问。
 
 ===Original===
 “Oh, I wasn’t playing golf,” said the young man. “Bowls.”
 
 ===Chinese===
-「哦，我没打高尔夫。」年轻人说。「打滚木球（bowls）。」
+“哦，我没打高尔夫。”年轻人说。“打滚木球（bowls）。”
 
 ===Original===
 “A nauseous pursuit!” said the Oldest Member, coldly, and resumed his reading.
 
 ===Chinese===
-「一项令人作呕的营生！」老会员冷冷说完，重新看起书来。
+“一项令人作呕的营生！”老会员冷冷说完，重新看起书来。
 
 ===Original===
 The young man seemed nettled.
@@ -52,13 +52,13 @@ The young man seemed nettled.
 “I don’t know why you should say that,” he retorted. “It’s a splendid game.”
 
 ===Chinese===
-「我不明白您凭什么这么说。」他反唇相讥。「这是一项顶呱呱的运动。」
+“我不明白您凭什么这么说。”他反唇相讥。“这是一项顶呱呱的运动。”
 
 ===Original===
 “I rank it,” said the Oldest Member, “with the juvenile pastime of marbles.”
 
 ===Chinese===
-「我把它，」老会员说，「与打弹子这种少儿游戏归作一类。」
+“我把它，”老会员说，“与打弹子这种少儿游戏归作一类。”
 
 ===Original===
 The young man pondered for some moments.
@@ -70,67 +70,67 @@ The young man pondered for some moments.
 “Well, anyway,” he said at length, “it was good enough for Drake.”
 
 ===Chinese===
-「反正，」他终于开口，「德雷克（Drake）都觉得它够好呢。」
+“反正，”他终于开口，“德雷克（Drake）都觉得它够好呢。”
 
 ===Original===
 “As I have not the pleasure of the acquaintance of your friend Drake, I am unable to estimate the value of his endorsement.”
 
 ===Chinese===
-「不才与你那位德雷克朋友素昧平生，无从估量他这份认可的分量。」
+“不才与你那位德雷克朋友素昧平生，无从估量他这份认可的分量。”
 
 ===Original===
 “*The* Drake. The Spanish Armada Drake. He was playing bowls on Plymouth Hoe when they told him that the Armada was in sight. ‘There is time to finish the game,’ he replied. That’s what Drake thought of bowls.”
 
 ===Chinese===
-「是*那位*德雷克。大战西班牙无敌舰队（Spanish Armada）的那个德雷克。人家告诉他无敌舰队已经遥遥在望时，他正在普利茅斯高地（Plymouth Hoe）打滚木球。『有的是工夫打完这一局，』他答道。德雷克对滚木球就是这般看法。」
+“是*那位*德雷克。大战西班牙无敌舰队（Spanish Armada）的那个德雷克。人家告诉他无敌舰队已经遥遥在望时，他正在普利茅斯高地（Plymouth Hoe）打滚木球。‘有的是工夫打完这一局，’他答道。德雷克对滚木球就是这般看法。”
 
 ===Original===
 “If he had been a golfer, he would have ignored the Armada altogether.”
 
 ===Chinese===
-「他若是个打高尔夫的，压根就不会把无敌舰队当回事。」
+“他若是个打高尔夫的，压根就不会把无敌舰队当回事。”
 
 ===Original===
 “It’s easy enough to say that,” said the young man, with spirit, “but can the history of golf show a parallel case?”
 
 ===Chinese===
-「这么说当然轻巧。」年轻人斗志昂扬地说，「可高尔夫的历史上拿得出一个类似的例子吗？」
+“这么说当然轻巧。”年轻人斗志昂扬地说，“可高尔夫的历史上拿得出一个类似的例子吗？”
 
 ===Original===
 “A million, I should imagine.”
 
 ===Chinese===
-「我料想有一百万个。」
+“我料想有一百万个。”
 
 ===Original===
 “But you’ve forgotten them, eh?” said the young man, satirically.
 
 ===Chinese===
-「可你都忘光了，嗯？」年轻人讥诮地说。
+“可你都忘光了，嗯？”年轻人讥诮地说。
 
 ===Original===
 “On the contrary,” said the Oldest Member. “As a typical instance, neither more nor less remarkable than a hundred others, I will select the story of Rollo Podmarsh.” He settled himself comfortably in his chair, and placed the tips of his fingers together. “This Rollo Podmarsh﻿—”
 
 ===Chinese===
-「恰恰相反。」老会员说。「作为一桩典型案例——既不比上百个别的例子更出奇，也不比它们逊色——我就挑罗洛·波德马什（Rollo Podmarsh）的故事吧。」他在椅子里舒舒服服坐定，十指指尖对指尖地搭在一起。「这位罗洛·波德马什——」
+“恰恰相反。”老会员说。“作为一桩典型案例——既不比上百个别的例子更出奇，也不比它们逊色——我就挑罗洛·波德马什（Rollo Podmarsh）的故事吧。”他在椅子里舒舒服服坐定，十指指尖对指尖地搭在一起。“这位罗洛·波德马什——”
 
 ===Original===
 “No, I say!” protested the young man, looking at his watch.
 
 ===Chinese===
-「哎呀，这不行吧！」年轻人看了看表，抗议道。
+“哎呀，这不行吧！”年轻人看了看表，抗议道。
 
 ===Original===
 “This Rollo Podmarsh﻿—”
 
 ===Chinese===
-「这位罗洛·波德马什——」
+“这位罗洛·波德马什——”
 
 ===Original===
 “Yes, but﻿—”
 
 ===Chinese===
-「是，可是——」
+“是，可是——”
 
 ===Original===
 This Rollo Podmarsh (said the Oldest Member) was the only son of his mother, and she was a widow; and like other young men in that position he had rather allowed a mother’s tender care to take the edge off what you might call his rugged manliness. Not to put too fine a point on it, he had permitted his parent to coddle him ever since he had been in the nursery; and now, in his twenty-eighth year, he invariably wore flannel next his skin, changed his shoes the moment they got wet, and﻿—from September to May, inclusive﻿—never went to bed without partaking of a bowl of hot arrowroot. Not, you would say, the stuff of which heroes are made. But you would be wrong. Rollo Podmarsh was a golfer, and consequently pure gold at heart; and in his hour of crisis all the good in him came to the surface.
@@ -154,34 +154,31 @@ Mary Kent was the daughter of an old schoolfriend of Mrs. Podmarsh, and she had
 “He is a strict teetotaller,” said Mrs. Podmarsh.
 
 ===Chinese===
-「他是个严格的戒酒主义者。」波德马什太太说。
+“他是个严格的戒酒主义者。”波德马什太太说。
 
 ===Original===
 “Really?”
 
 ===Chinese===
-「真的？」
+“真的？”
 
 ===Original===
 “And has never smoked in his life.”
 
 ===Chinese===
-「而且生平从不吸烟。」
+“而且生平从不吸烟。”
 
 ===Original===
 “Fancy that!”
 
 ===Chinese===
-「真想不到！」
+“真想不到！”
 
 ===Original===
 “But here is the dear boy now,” said Mrs. Podmarsh, fondly.
 
 ===Chinese===
-「瞧，宝贝儿子这不来了。」波德马什太太怜爱地说。
-
----
-
+“瞧，宝贝儿子这不来了。”波德马什太太怜爱地说。
 ===Original===
 Down the road towards them was coming a tall, well-knit figure in a Norfolk coat and grey flannel trousers. Over his broad shoulders was suspended a bag of golf clubs.
 
@@ -192,7 +189,7 @@ Down the road towards them was coming a tall, well-knit figure in a Norfolk coat
 “Is *that* Mr. Podmarsh?” exclaimed Mary.
 
 ===Chinese===
-「*那位*就是波德马什先生？」玛丽惊呼道。
+“*那位*就是波德马什先生？”玛丽惊呼道。
 
 ===Original===
 She was surprised. After all she had been listening to about the arrowroot and the flannel next the skin and the rest of it, she had pictured the son of the house as a far weedier specimen. She had been expecting to meet a small, slender young man with an eyebrow moustache and pince-nez; and this person approaching might have stepped straight out of Jack Dempsey’s training-camp.
@@ -204,13 +201,13 @@ She was surprised. After all she had been listening to about the arrowroot and t
 “Does he play golf?” asked Mary, herself an enthusiast.
 
 ===Chinese===
-「他打高尔夫吗？」玛丽问，她自己就是个狂热的爱好者。
+“他打高尔夫吗？”玛丽问，她自己就是个狂热的爱好者。
 
 ===Original===
 “Oh, yes,” said Mrs. Podmarsh. “He makes a point of going out on the links once a day. He says the fresh air gives him such an appetite.”
 
 ===Chinese===
-「哦，打的。」波德马什太太说。「他坚持每天上一次林克斯球场。他说新鲜空气让他胃口好得不得了。」
+“哦，打的。”波德马什太太说。“他坚持每天上一次林克斯球场。他说新鲜空气让他胃口好得不得了。”
 
 ===Original===
 Mary, who had taken a violent dislike to Rollo on the evidence of his mother’s description of his habits, had softened towards him on discovering that he was a golfer. She now reverted to her previous opinion. A man who could play the noble game from such ignoble motives was beyond the pale.
@@ -222,13 +219,13 @@ Mary, who had taken a violent dislike to Rollo on the evidence of his mother’s
 “Rollo is exceedingly good at golf,” proceeded Mrs. Podmarsh. “He scores more than a hundred and twenty every time, while Mr. Jenkinson, who is supposed to be one of the best players in the club, seldom manages to reach eighty. But Rollo is very modest﻿—modesty is one of his best qualities﻿—and you would never guess he was so skilful unless you were told.
 
 ===Chinese===
-「罗洛的高尔夫打得棒极了。」波德马什太太接着说。「他每回都能打出一百二十多杆，而詹金森先生（Mr. Jenkinson）——公认是球会里数一数二的球员——却很少能上到八十杆。不过罗洛十分谦虚——谦虚是他最优秀的品质之一——若不是有人告诉你，你绝对猜不到他有这么高的造诣。」
+“罗洛的高尔夫打得棒极了。”波德马什太太接着说。“他每回都能打出一百二十多杆，而詹金森先生（Mr. Jenkinson）——公认是球会里数一数二的球员——却很少能上到八十杆。不过罗洛十分谦虚——谦虚是他最优秀的品质之一——若不是有人告诉你，你绝对猜不到他有这么高的造诣。”
 
 ===Original===
 “Well, Rollo darling, did you have a nice game? You didn’t get your feet wet, I hope? This is Mary Kent, dear.”
 
 ===Chinese===
-「哎，罗洛宝贝，球打得开心吗？脚没弄湿吧，我希望？这是玛丽·肯特，亲爱的。」
+“哎，罗洛宝贝，球打得开心吗？脚没弄湿吧，我希望？这是玛丽·肯特，亲爱的。”
 
 ===Original===
 Rollo Podmarsh shook hands with Mary. And at her touch the strange dizzy feeling which had come over him at the sight of her suddenly became increased a thousandfold. As I see that you are consulting your watch once more, I will not describe his emotions as exhaustively as I might. I will merely say that he had never felt anything resembling this sensation of dazed ecstasy since the occasion when a twenty-foot putt of his, which had been going well off the line, as his putts generally did, had hit a worm-cast sou’-sou’-east of the hole and popped in, giving him a snappy six. Rollo Podmarsh, as you will have divined, was in love at first sight. Which makes it all the sadder to think Mary at the moment was regarding him as an outcast and a blister.
@@ -246,7 +243,7 @@ Mrs. Podmarsh, having enfolded her son in a vehement embrace, drew back with a 
 “Rollo!” she cried. “You smell of tobacco-smoke.”
 
 ===Chinese===
-「罗洛！」她喊道。「你身上有烟草味。」
+“罗洛！”她喊道。“你身上有烟草味。”
 
 ===Original===
 Rollo looked embarrassed.
@@ -258,7 +255,7 @@ Rollo looked embarrassed.
 “Well, the fact is, mother﻿—”
 
 ===Chinese===
-「呃，妈，是这样的——」
+“呃，妈，是这样的——”
 
 ===Original===
 A hard protuberance in his coat-pocket attracted Mrs. Podmarsh’s notice. She swooped and drew out a big-bowled pipe.
@@ -270,46 +267,43 @@ A hard protuberance in his coat-pocket attracted Mrs. Podmarsh’s notice. She 
 “Rollo!” she exclaimed, aghast.
 
 ===Chinese===
-「罗洛！」她惊骇地叫道。
+“罗洛！”她惊骇地叫道。
 
 ===Original===
 “Well, the fact is, mother﻿—”
 
 ===Chinese===
-「呃，妈，是这样的——」
+“呃，妈，是这样的——”
 
 ===Original===
 “Don’t you know,” cried Mrs. Podmarsh, “that smoking is poisonous, and injurious to health?”
 
 ===Chinese===
-「你难道不知道，」波德马什太太嚷道，「吸烟有毒、有害健康吗？」
+“你难道不知道，”波德马什太太嚷道，“吸烟有毒、有害健康吗？”
 
 ===Original===
 “Yes. But the fact is, mother﻿—”
 
 ===Chinese===
-「知道。可是，妈，是这样的——」
+“知道。可是，妈，是这样的——”
 
 ===Original===
 “It causes nervous dyspepsia, sleeplessness, gnawing of the stomach, headache, weak eyes, red spots on the skin, throat irritation, asthma, bronchitis, heart failure, lung trouble, catarrh, melancholy, neurasthenia, loss of memory, impaired willpower, rheumatism, lumbago, sciatica, neuritis, heartburn, torpid liver, loss of appetite, enervation, lassitude, lack of ambition, and falling out of hair.”
 
 ===Chinese===
-「吸烟会导致神经性消化不良、失眠、胃部啃噬感、头痛、视力衰弱、皮肤红斑、咽喉刺痒、哮喘、支气管炎、心力衰竭、肺疾、黏膜炎、忧郁症、神经衰弱、记忆丧失、意志薄弱、风湿病、腰痛、坐骨神经痛、神经炎、胃灼热、肝倦怠、食欲丧失、元气耗竭、倦怠乏力、缺乏进取心，以及脱发。」
+“吸烟会导致神经性消化不良、失眠、胃部啃噬感、头痛、视力衰弱、皮肤红斑、咽喉刺痒、哮喘、支气管炎、心力衰竭、肺疾、黏膜炎、忧郁症、神经衰弱、记忆丧失、意志薄弱、风湿病、腰痛、坐骨神经痛、神经炎、胃灼热、肝倦怠、食欲丧失、元气耗竭、倦怠乏力、缺乏进取心，以及脱发。”
 
 ===Original===
 “Yes, I know, mother. But the fact is, Ted Ray smokes all the time he’s playing, and I thought it might improve my game.”
 
 ===Chinese===
-「知道，妈，我全知道。可是，是这样的：泰德·雷（Ted Ray）打球时从头到尾烟不离口，我想这兴许能让我的球技长进。」
+“知道，妈，我全知道。可是，是这样的：泰德·雷（Ted Ray）打球时从头到尾烟不离口，我想这兴许能让我的球技长进。”
 
 ===Original===
 And it was at these splendid words that Mary Kent felt for the first time that something might be made of Rollo Podmarsh. That she experienced one-millionth of the fervour which was gnawing at his vitals I will not say. A woman does not fall in love in a flash like a man. But at least she no longer regarded him with loathing. On the contrary, she found herself liking him. There was, she considered, the right stuff in Rollo. And if, as seemed probable from his mother’s conversation, it would take a bit of digging to bring it up, well﻿—she liked rescue-work and had plenty of time.
 
 ===Chinese===
 而正是在这句豪言壮语上，玛丽·肯特头一回觉得，罗洛·波德马什这人是块可以造就的材料。要说她也体会到了正啃啮他脏腑的那股炽情的百万分之一，我不敢讲。女人不像男人，不会电光石火间便堕入情网。但至少她不再用厌恶的眼光看他了。恰恰相反，她发觉自己喜欢上他了。她认定罗洛身上有块真材实料。倘若——从他母亲的谈吐看多半如此——要把这块料挖掘出土还得费一番功夫，唔——她喜欢抢救工程，而且有的是时间。
-
----
-
 ===Original===
 Mr. Arnold Bennett, in a recent essay, advises young bachelors to proceed with a certain caution in matters of the heart. They should, he asserts, first decide whether or not they are ready for love; then, whether it is better to marry earlier or later; thirdly, whether their ambitions are such that a wife will prove a hindrance to their career. These romantic preliminaries concluded, they may grab a girl and go to it. Rollo Podmarsh would have made a tough audience for these precepts. Since the days of Antony and Cleopatra probably no one had ever got more swiftly off the mark. One may say that he was in love before he had come within two yards of the girl. And each day that passed found him more nearly up to his eyebrows in the tender emotion.
 
@@ -332,7 +326,7 @@ One evening, when they had gone out into the garden together to look at the new 
 “Talking of earwigs, Miss Kent,” he said, in a low, musical voice, “have you ever been in love?”
 
 ===Chinese===
-「说起蠼螋，肯特小姐，」他用一种低沉悦耳的嗓音说，「你可曾恋爱过？」
+“说起蠼螋，肯特小姐，”他用一种低沉悦耳的嗓音说，“你可曾恋爱过？”
 
 ===Original===
 Mary was silent for a moment before replying.
@@ -344,58 +338,55 @@ Mary was silent for a moment before replying.
 “Yes, once. When I was eleven. With a conjurer who came to perform at my birthday-party. He took a rabbit and two eggs out of my hair, and life seemed one grand sweet song.”
 
 ===Chinese===
-「有过，一次。十一岁那年。对象是一位来我生日宴会上表演的魔术师。他从我的头发里变出一只兔子和两个鸡蛋，人生俨然一首宏大而甜美的歌。」
+“有过，一次。十一岁那年。对象是一位来我生日宴会上表演的魔术师。他从我的头发里变出一只兔子和两个鸡蛋，人生俨然一首宏大而甜美的歌。”
 
 ===Original===
 “Never since then?”
 
 ===Chinese===
-「打那以后再没有过？」
+“打那以后再没有过？”
 
 ===Original===
 “Never.”
 
 ===Chinese===
-「再没有。」
+“再没有。”
 
 ===Original===
 “Suppose﻿—just for the sake of argument﻿—suppose you ever did love anyone﻿—er﻿—what sort of man would it be?”
 
 ===Chinese===
-「假如——只是为了便于讨论——假如你当真爱上了什么人——呃——那会是个什么样的男人呢？」
+“假如——只是为了便于讨论——假如你当真爱上了什么人——呃——那会是个什么样的男人呢？”
 
 ===Original===
 “A hero,” said Mary, promptly.
 
 ===Chinese===
-「英雄。」玛丽应声而答。
+“英雄。”玛丽应声而答。
 
 ===Original===
 “A hero?” said Rollo, somewhat taken aback. “What sort of hero?”
 
 ===Chinese===
-「英雄？」罗洛说，多少有些措手不及。「什么样的英雄？」
+“英雄？”罗洛说，多少有些措手不及。“什么样的英雄？”
 
 ===Original===
 “Any sort. I could only love a really brave man﻿—a man who had done some wonderful heroic action.”
 
 ===Chinese===
-「什么样的都行。我只可能爱上一个真正勇敢的男人——一个做出过什么惊天动地的英雄事迹的男人。」
+“什么样的都行。我只可能爱上一个真正勇敢的男人——一个做出过什么惊天动地的英雄事迹的男人。”
 
 ===Original===
 “Shall we go in?” said Rollo, hoarsely. “The air is a little chilly.”
 
 ===Chinese===
-「我们进屋去好吗？」罗洛嗓音沙哑地说。「空气有点凉。」
+“我们进屋去好吗？”罗洛嗓音沙哑地说。“空气有点凉。”
 
 ===Original===
 We have now, therefore, arrived at a period in Rollo Podmarsh’s career which might have inspired those lines of Henley’s about “the night that covers me, black as the pit from pole to pole.” What with one thing and another, he was in an almost Job-like condition of despondency. I say “one thing and another,” for it was not only hopeless love that weighed him down. In addition to being hopelessly in love, he was greatly depressed about his golf.
 
 ===Chinese===
-于是，我们此刻抵达了罗洛·波德马什生涯中的一个时期，这个时期本可以激发出亨利（Henley）那几句诗——「笼罩着我的黑夜，黑得像从一极到一极的深渊」。加上这样那样的事，他正处在一种几乎堪比约伯（Job）的消沉之中。我说「这样那样的事」，因为压垮他的并不单是无望的爱情。除了无可救药地恋爱着，他还为自己的高尔夫球大为忧郁。
-
----
-
+于是，我们此刻抵达了罗洛·波德马什生涯中的一个时期，这个时期本可以激发出亨利（Henley）那几句诗——“笼罩着我的黑夜，黑得像从一极到一极的深渊”。加上这样那样的事，他正处在一种几乎堪比约伯（Job）的消沉之中。我说“这样那样的事”，因为压垮他的并不单是无望的爱情。除了无可救药地恋爱着，他还为自己的高尔夫球大为忧郁。
 ===Original===
 On Rollo in his capacity of golfer I have so far not dwelt. You have probably allowed yourself, in spite of the significant episode of the pipe, to dismiss him as one of those placid, contented﻿—shall I say dilettante?﻿—golfers who are so frequent in these degenerate days. Such was not the case. Outwardly placid, Rollo was consumed inwardly by an ever-burning fever of ambition. His aims were not extravagant. He did not want to become amateur champion, nor even to win a monthly medal; but he did, with his whole soul, desire one of these days to go round the course in under a hundred. This feat accomplished, it was his intention to set the seal on his golfing career by playing a real money-match; and already he had selected his opponent, a certain Colonel Bodger, a tottery performer of advanced years who for the last decade had been a martyr to lumbago.
 
@@ -424,7 +415,7 @@ You can fool some of the people all the time, but Lettice Willoughby was not of 
 “Hallo, uncle,” said Lettice.
 
 ===Chinese===
-「喂，舅舅。」莱蒂丝说。
+“喂，舅舅。”莱蒂丝说。
 
 ===Original===
 Rollo looked up wanly.
@@ -436,55 +427,55 @@ Rollo looked up wanly.
 “Ah, child!” he said. He was fond of his niece.
 
 ===Chinese===
-「啊，孩子！」他说。他是疼爱这个外甥女的。
+“啊，孩子！”他说。他是疼爱这个外甥女的。
 
 ===Original===
 “Aren’t you feeling well, uncle?”
 
 ===Chinese===
-「您不大舒服吗，舅舅？」
+“您不大舒服吗，舅舅？”
 
 ===Original===
 “Far, far from well.”
 
 ===Chinese===
-「远远算不上舒服。」
+“远远算不上舒服。”
 
 ===Original===
 “It’s old age, I expect,” said Lettice.
 
 ===Chinese===
-「我猜是年纪大了。」莱蒂丝说。
+“我猜是年纪大了。”莱蒂丝说。
 
 ===Original===
 “I feel old,” admitted Rollo. “Old and battered. Ah, Lettice, laugh and be gay while you can.”
 
 ===Chinese===
-「我觉得自己老了。」罗洛承认道。「又老又破败。啊，莱蒂丝，趁还笑得动、乐得动，赶紧欢笑吧。」
+“我觉得自己老了。”罗洛承认道。“又老又破败。啊，莱蒂丝，趁还笑得动、乐得动，赶紧欢笑吧。”
 
 ===Original===
 “All right, uncle.”
 
 ===Chinese===
-「好的，舅舅。」
+“好的，舅舅。”
 
 ===Original===
 “Make the most of your happy, careless, smiling, halcyon childhood.”
 
 ===Chinese===
-「好好珍惜你这幸福、无忧、含笑、静好的童年吧。」
+“好好珍惜你这幸福、无忧、含笑、静好的童年吧。”
 
 ===Original===
 “Right-o, uncle.”
 
 ===Chinese===
-「好嘞，舅舅。」
+“好嘞，舅舅。”
 
 ===Original===
 “When you get to my age, dear, you will realize that it is a sad, hopeless world. A world where, if you keep your head down, you forget to let the club-head lead: where, even if you do happen by a miracle to keep ’em straight with your brassie, you blow up on the green and foozle a six-inch putt.”
 
 ===Chinese===
-「等你到了我这年纪，亲爱的，你就会明白，这是一个悲惨而绝望的世界。一个这样的世界：你只要低着头，就忘了让杆头先行；在那里，即便你如有神助，用布拉西木杆把球杆杆打直，也会在果岭上全线崩溃，把一记六英寸的推杆打砸。」
+“等你到了我这年纪，亲爱的，你就会明白，这是一个悲惨而绝望的世界。一个这样的世界：你只要低着头，就忘了让杆头先行；在那里，即便你如有神助，用布拉西木杆把球杆杆打直，也会在果岭上全线崩溃，把一记六英寸的推杆打砸。”
 
 ===Original===
 Lettice could not quite understand what Uncle Rollo was talking about, but she gathered broadly that she had been correct in supposing him to be in a bad state, and her warm, childish heart was filled with pity for him. She walked thoughtfully away, and Rollo resumed his reverie.
@@ -496,13 +487,13 @@ Lettice could not quite understand what Uncle Rollo was talking about, but she g
 Into each life, as the poet says, some rain must fall. So much had recently been falling into Rollo’s that, when Fortune at last sent along a belated sunbeam, it exercised a cheering effect out of all proportion to its size. By this I mean that when, some four days after his conversation with Lettice, Mary Kent asked him to play golf with her, he read into the invitation a significance which only a lover could have seen in it. I will not go so far as to say that Rollo Podmarsh looked on Mary Kent’s suggestion that they should have a round together as actually tantamount to a revelation of undying love; but he certainly regarded it as a most encouraging sign. It seemed to him that things were beginning to move, that Rollo Preferred were on a rising market. Gone was the gloom of the past days. He forgot those sad, solitary wanderings of his in the bushes at the bottom of the garden; he forgot that his mother had bought him a new set of winter woollies which felt like horsehair; he forgot that for the last few evenings his arrowroot had tasted rummy. His whole mind was occupied with the astounding fact that she had voluntarily offered to play golf with him, and he walked out on to the first tee filled with a yeasty exhilaration which nearly caused him to burst into song.
 
 ===Chinese===
-正如诗人所言，每个人的一生总须落进些雨水。近来落进罗洛生命里的雨水委实太多，以致当命运女神终于送来一道迟误的阳光时，它竟发挥了与其尺寸全不相称的振奋功效。我的意思是：与莱蒂丝谈话后约莫四天，玛丽·肯特请他陪她打高尔夫，他却从这份邀约里读出了一种唯有情人才读得出的意义。我不至于说，罗洛·波德马什把玛丽·肯特「一同打一场」的提议当真看作了一份不朽爱情的招供；但他确实把它视为一个极其鼓舞人心的征兆。在他看来，局面开始运转了，罗洛优先股（Rollo Preferred）行情看涨。连日的阴霾一扫而空。他忘了那些悲哀的、独自在花园尽头灌木丛中的徘徊；他忘了母亲给他买的那套新冬季绒衣，摸上去如同马鬃；他忘了最近几个晚上竹芋粉的味道有点怪（rummy）。他整个心神都被那桩惊人的事实占据了：她主动提出和他打高尔夫。他走上一号洞发球台，浑身充盈着一种发面般发酵的欢腾，险些要放声歌唱。
+正如诗人所言，每个人的一生总须落进些雨水。近来落进罗洛生命里的雨水委实太多，以致当命运女神终于送来一道迟误的阳光时，它竟发挥了与其尺寸全不相称的振奋功效。我的意思是：与莱蒂丝谈话后约莫四天，玛丽·肯特请他陪她打高尔夫，他却从这份邀约里读出了一种唯有情人才读得出的意义。我不至于说，罗洛·波德马什把玛丽·肯特“一同打一场”的提议当真看作了一份不朽爱情的招供；但他确实把它视为一个极其鼓舞人心的征兆。在他看来，局面开始运转了，罗洛优先股（Rollo Preferred）行情看涨。连日的阴霾一扫而空。他忘了那些悲哀的、独自在花园尽头灌木丛中的徘徊；他忘了母亲给他买的那套新冬季绒衣，摸上去如同马鬃；他忘了最近几个晚上竹芋粉的味道有点怪（rummy）。他整个心神都被那桩惊人的事实占据了：她主动提出和他打高尔夫。他走上一号洞发球台，浑身充盈着一种发面般发酵的欢腾，险些要放声歌唱。
 
 ===Original===
 “How shall we play?” asked Mary. “I am a twelve. What is your handicap?”
 
 ===Chinese===
-「我们怎么个打法？」玛丽问。「我差点十二。你的差点是多少？」
+“我们怎么个打法？”玛丽问。“我差点十二。你的差点是多少？”
 
 ===Original===
 Rollo was under the disadvantage of not actually possessing a handicap. He had a sort of private system of bookkeeping of his own by which he took strokes over if they did not seem to him to be up to sample, and allowed himself five-foot putts at discretion. So he had never actually handed in the three cards necessary for handicapping purposes.
@@ -514,25 +505,25 @@ Rollo was under the disadvantage of not actually possessing a handicap. He had a
 “I don’t exactly know,” he said. “It’s my ambition to get round in under a hundred, but I’ve never managed it yet.”
 
 ===Chinese===
-「我说不准。」他说。「我的雄心是低于一百杆打完整场，可至今还没成功过。」
+“我说不准。”他说。“我的雄心是低于一百杆打完整场，可至今还没成功过。”
 
 ===Original===
 “Never?”
 
 ===Chinese===
-「从来没？」
+“从来没？”
 
 ===Original===
 “Never! It’s strange, but something always seems to go wrong.”
 
 ===Chinese===
-「从来没！说来也怪，可总有哪儿要出岔子。」
+“从来没！说来也怪，可总有哪儿要出岔子。”
 
 ===Original===
 “Perhaps you’ll manage it today,” said Mary, encouragingly, so encouragingly that it was all that Rollo could do to refrain from flinging himself at her feet and barking like a dog. “Well, I’ll start you two holes up, and we’ll see how we get on. Shall I take the honour?”
 
 ===Chinese===
-「也许你今天就能成功呢。」玛丽鼓励道，鼓励得如此恳切，罗洛好不容易才克制住自己，没有扑倒在她脚边学狗叫。「这样吧，我一上来就让你两洞，咱们看看打得怎么样。由我来行使先开球权，如何？」
+“也许你今天就能成功呢。”玛丽鼓励道，鼓励得如此恳切，罗洛好不容易才克制住自己，没有扑倒在她脚边学狗叫。“这样吧，我一上来就让你两洞，咱们看看打得怎么样。由我来行使先开球权，如何？”
 
 ===Original===
 She drove off one of those fair-to-medium balls which go with a twelve handicap. Not a great length, but nice and straight.
@@ -544,13 +535,13 @@ She drove off one of those fair-to-medium balls which go with a twelve handicap.
 “Splendid!” cried Rollo, devoutly.
 
 ===Chinese===
-「好极了！」罗洛虔诚地喊道。
+“好极了！”罗洛虔诚地喊道。
 
 ===Original===
 “Oh, I don’t know,” said Mary. “I wouldn’t call it anything special.”
 
 ===Chinese===
-「哦，也谈不上。」玛丽说。「我不觉得这一杆有什么特别。」
+“哦，也谈不上。”玛丽说。“我不觉得这一杆有什么特别。”
 
 ===Original===
 Titanic emotions were surging in Rollo’s bosom as he addressed his ball. He had never felt like this before, especially on the first tee﻿—where as a rule he found himself overcome with a nervous humility.
@@ -562,13 +553,13 @@ Titanic emotions were surging in Rollo’s bosom as he addressed his ball. He ha
 “Oh, Mary! Mary!” he breathed to himself as he swung.
 
 ===Chinese===
-「哦，玛丽！玛丽！」他挥杆时对自己轻声念道。
+“哦，玛丽！玛丽！”他挥杆时对自己轻声念道。
 
 ===Original===
 You who squander your golden youth fooling about on a bowling-green will not understand the magic of those three words. But if you were a golfer, you would realize that in selecting just that invocation to breathe to himself Rollo Podmarsh had hit, by sheer accident, on the ideal method of achieving a fine drive. Let me explain. The first two words, tensely breathed, are just sufficient to take a man with the proper slowness to the top of his swing; the first syllable of the second “Mary” exactly coincides with the striking of the ball; and the final “ry!” takes care of the follow-through. The consequence was that Rollo’s ball, instead of hopping down the hill like an embarrassed duck, as was its usual practice, sang off the tee with a scream like a shell, nodded in passing to Mary’s ball, where it lay some hundred and fifty yards down the course, and, carrying on from there, came to rest within easy distance of the green. For the first time in his golfing life Rollo Podmarsh had hit a nifty.
 
 ===Chinese===
-你这等把金色青春挥霍在滚木球草坪上鬼混的人，是领会不了那三个词的魔力的。但你若是个高尔夫球手，就会明白：罗洛·波德马什单单选中那句祷词对自己低诵，纯属偶然地撞上了打出一记漂亮开球的完美方法。容我解释。头两个词，绷紧了缓缓吐出，恰好载着一个人以恰到好处的迟缓到达挥杆顶点；第二个「玛丽」的头一个音节，恰与击球的一瞬重合；而收尾那声「丽！」（ry!）则照管好随挥。其结果是，罗洛的球没有照老习惯、像一只难为情的鸭子那样连蹦带跳滚下山去，而是像一发炮弹似的尖啸着飞离球梯，路过玛丽那颗停在球道下一百五十来码处的球时向它点了点头，并自那里继续前进，停在离果岭近在咫尺处。罗洛·波德马什高尔夫生涯中的头一遭，打出了一记妙球（nifty）。
+你这等把金色青春挥霍在滚木球草坪上鬼混的人，是领会不了那三个词的魔力的。但你若是个高尔夫球手，就会明白：罗洛·波德马什单单选中那句祷词对自己低诵，纯属偶然地撞上了打出一记漂亮开球的完美方法。容我解释。头两个词，绷紧了缓缓吐出，恰好载着一个人以恰到好处的迟缓到达挥杆顶点；第二个“玛丽”的头一个音节，恰与击球的一瞬重合；而收尾那声“丽！”（ry!）则照管好随挥。其结果是，罗洛的球没有照老习惯、像一只难为情的鸭子那样连蹦带跳滚下山去，而是像一发炮弹似的尖啸着飞离球梯，路过玛丽那颗停在球道下一百五十来码处的球时向它点了点头，并自那里继续前进，停在离果岭近在咫尺处。罗洛·波德马什高尔夫生涯中的头一遭，打出了一记妙球（nifty）。
 
 ===Original===
 Mary followed the ball’s flight with astonished eyes.
@@ -580,7 +571,7 @@ Mary followed the ball’s flight with astonished eyes.
 “But this will never do!” she exclaimed. “I can’t possibly start you two up if you’re going to do this sort of thing.”
 
 ===Chinese===
-「可这万万使不得！」她惊呼道。「你要是打算来这种球，我就没法让你两洞了。」
+“可这万万使不得！”她惊呼道。“你要是打算来这种球，我就没法让你两洞了。”
 
 ===Original===
 Rollo blushed.
@@ -592,13 +583,13 @@ Rollo blushed.
 “I shouldn’t think it would happen again,” he said. “I’ve never done a drive like that before.”
 
 ===Chinese===
-「我想这不会再来一回了。」他说。「我从没打出过那样的开球。」
+“我想这不会再来一回了。”他说。“我从没打出过那样的开球。”
 
 ===Original===
 “But it must happen again,” said Mary, firmly. “This is evidently your day. If you don’t get round in under a hundred today, I shall never forgive you.”
 
 ===Chinese===
-「但它必须再来。」玛丽斩钉截铁地说。「今天显然是你的日子。你今天若不能用低于一百杆打完整场，我永远不会原谅你。」
+“但它必须再来。”玛丽斩钉截铁地说。“今天显然是你的日子。你今天若不能用低于一百杆打完整场，我永远不会原谅你。”
 
 ===Original===
 Rollo shut his eyes, and his lips moved feverishly. He was registering a vow that, come what might, he would not fail her. A minute later he was holing out in three, one under bogey.
@@ -616,13 +607,13 @@ The second hole is the short lake-hole. Bogey is three, and Rollo generally did 
 “Ah, Mary!” he breathed as he swung.
 
 ===Chinese===
-「啊，玛丽！」他挥杆时轻声念道。
+“啊，玛丽！”他挥杆时轻声念道。
 
 ===Original===
 These subtleties are wasted on a worm, if you will pardon the expression, like yourself, who, possibly owing to a defective education, is content to spend life’s springtime rolling wooden balls across a lawn; but I will explain that in altering and shortening his soliloquy at this juncture Rollo had done the very thing any good pro would have recommended. If he had murmured, “Oh, Mary! Mary!” as before he would have overswung. “Ah, Mary!” was exactly right for a half-swing with the mashie. His ball shot up in a beautiful arc, and trickled to within six inches of the hole.
 
 ===Chinese===
-这些精微之处，用在像阁下这样——恕我直言——蠕虫一般的人身上纯属白费；阁下多半由于教养有缺，才甘愿把人生的春天消磨在草坪上滚木头球。但我还是要解释一下：罗洛在这个节骨眼上把独白改动缩短，恰恰做对了任何一位好职业球员都会建议的那件事。他若照旧低诵「哦，玛丽！玛丽！」，就会上杆过度。「啊，玛丽！」恰恰配得上马希铁杆的半挥杆。他的球射出一道美妙的弧线，滴溜溜滚到离洞口六英寸之内。
+这些精微之处，用在像阁下这样——恕我直言——蠕虫一般的人身上纯属白费；阁下多半由于教养有缺，才甘愿把人生的春天消磨在草坪上滚木头球。但我还是要解释一下：罗洛在这个节骨眼上把独白改动缩短，恰恰做对了任何一位好职业球员都会建议的那件事。他若照旧低诵“哦，玛丽！玛丽！”，就会上杆过度。“啊，玛丽！”恰恰配得上马希铁杆的半挥杆。他的球射出一道美妙的弧线，滴溜溜滚到离洞口六英寸之内。
 
 ===Original===
 Mary was delighted. There was something about this big, diffident man which had appealed from the first to everything in her that was motherly.
@@ -634,7 +625,7 @@ Mary was delighted. There was something about this big, diffident man which had 
 “Marvellous!” she said. “You’ll get a two. Five for the first two holes! Why, you simply must get round in under a hundred now.” She swung, but too lightly; and her ball fell in the water. “I’ll give you this,” she said, without the slightest chagrin, for this girl had a beautiful nature. “Let’s get on to the third. Four up! Why, you’re wonderful!”
 
 ===Chinese===
-「神了！」她说。「你会打出个两杆。头两洞才五杆！哎呀，这下你无论如何也得低于一百杆打完整场了。」她挥了杆，但用力太轻；她的球落进了水里。「这一洞就让给你吧。」她说，没有半分懊恼，因为这姑娘天性淳美。「咱们上第三洞去。领先四洞了！哎呀，你真是太棒了！」
+“神了！”她说。“你会打出个两杆。头两洞才五杆！哎呀，这下你无论如何也得低于一百杆打完整场了。”她挥了杆，但用力太轻；她的球落进了水里。“这一洞就让给你吧。”她说，没有半分懊恼，因为这姑娘天性淳美。“咱们上第三洞去。领先四洞了！哎呀，你真是太棒了！”
 
 ===Original===
 And not to weary you with too much detail, I will simply remark that, stimulated by her gentle encouragement, Rollo Podmarsh actually came off the ninth green with a medal score of forty-six for the half-round. A ten on the seventh had spoiled his card to some extent, and a nine on the eighth had not helped, but nevertheless here he was in forty-six, with the easier half of the course before him. He tingled all over﻿—partly because he was wearing the new winter woollies to which I have alluded previously, but principally owing to triumph, elation, and love. He gazed at Mary as Dante might have gazed at Beatrice on one of his particularly sentimental mornings.
@@ -652,10 +643,7 @@ Mary uttered an exclamation.
 “Oh, I’ve just remembered,” she exclaimed. “I promised to write last night to Jane Simpson and give her that new formula for knitting jumpers. I think I’ll phone her now from the clubhouse and then it’ll be off my mind. You go on to the tenth, and I’ll join you there.”
 
 ===Chinese===
-「哎呀，我刚刚想起来了。」她喊道。「我答应过昨晚写信给简·辛普森（Jane Simpson），把织套头毛衣的新花样告诉她。我想现在就从会所给她打个电话，了却这桩心事。你先去第十洞，我在那儿与你会合。」
-
----
-
+“哎呀，我刚刚想起来了。”她喊道。“我答应过昨晚写信给简·辛普森（Jane Simpson），把织套头毛衣的新花样告诉她。我想现在就从会所给她打个电话，了却这桩心事。你先去第十洞，我在那儿与你会合。”
 ===Original===
 Rollo proceeded over the brow of the hill to the tenth tee, and was filling in the time with practice-swings when he heard his name spoken.
 
@@ -666,7 +654,7 @@ Rollo proceeded over the brow of the hill to the tenth tee, and was filling in t
 “Good gracious, Rollo! I couldn’t believe it was you at first.”
 
 ===Chinese===
-「天哪，罗洛！起初我简直不敢相信是你。」
+“天哪，罗洛！起初我简直不敢相信是你。”
 
 ===Original===
 He turned, to see his sister, Mrs. Willoughby, the mother of the child Lettice.
@@ -678,37 +666,37 @@ He turned, to see his sister, Mrs. Willoughby, the mother of the child Lettice.
 “Hallo!” he said. “When did you get back?”
 
 ===Chinese===
-「喂！」他说。「你什么时候回来的？」
+“喂！”他说。“你什么时候回来的？”
 
 ===Original===
 “Late last night. Why, it’s extraordinary!”
 
 ===Chinese===
-「昨天深夜。哎呀，真是太不可思议了！」
+“昨天深夜。哎呀，真是太不可思议了！”
 
 ===Original===
 “Hope you had a good time. What’s extraordinary? Listen, Enid. Do you know what I’ve done? Forty-six for the first nine! Forty-six! And holing out every putt.”
 
 ===Chinese===
-「愿你玩得尽兴。什么不可思议？听着，伊妮德。你知道我干成了什么吗？前九洞四十六杆！四十六！而且推杆杆杆入洞。」
+“愿你玩得尽兴。什么不可思议？听着，伊妮德。你知道我干成了什么吗？前九洞四十六杆！四十六！而且推杆杆杆入洞。”
 
 ===Original===
 “Oh, then that accounts for it.”
 
 ===Chinese===
-「哦，那就对上号了。」
+“哦，那就对上号了。”
 
 ===Original===
 “Accounts for *what*?”
 
 ===Chinese===
-「对上*什么*号？」
+“对上*什么*号？”
 
 ===Original===
 “Why, your looking so pleased with life. I got an idea from Letty, when she wrote to me, that you were at death’s door. Your gloom seems to have made a deep impression on the child. Her letter was full of it.”
 
 ===Chinese===
-「对上你这副踌躇满志呀。莱蒂给我写信的时候，我还以为你已经站到了鬼门关口。你的愁苦似乎给这孩子留下了极深的印象。她信里满纸都是这事。」
+“对上你这副踌躇满志呀。莱蒂给我写信的时候，我还以为你已经站到了鬼门关口。你的愁苦似乎给这孩子留下了极深的印象。她信里满纸都是这事。”
 
 ===Original===
 Rollo was moved.
@@ -720,31 +708,31 @@ Rollo was moved.
 “Dear little Letty! She is wonderfully sympathetic.”
 
 ===Chinese===
-「亲爱的小莱蒂！她的同情心真是了不起。」
+“亲爱的小莱蒂！她的同情心真是了不起。”
 
 ===Original===
 “Well, I must be off now,” said Enid Willoughby. “I’m late. Oh, talking of Letty. Don’t children say the funniest things! She wrote in her letter that you were very old and wretched and that she was going to put you out of your misery.”
 
 ===Chinese===
-「好了，我得走了。」伊妮德·威洛比说。「我要迟到了。哦，说到莱蒂。小孩子说的话可真逗！她在信里写道，说你又老又可怜，还说她打算把你从苦难中解脱出去。」
+“好了，我得走了。”伊妮德·威洛比说。“我要迟到了。哦，说到莱蒂。小孩子说的话可真逗！她在信里写道，说你又老又可怜，还说她打算把你从苦难中解脱出去。”
 
 ===Original===
 “Ha ha ha!” laughed Rollo.
 
 ===Chinese===
-「哈哈哈！」罗洛笑道。
+“哈哈哈！”罗洛笑道。
 
 ===Original===
 “We had to poison poor old Ponto the other day, you know, and poor little Letty was inconsolable till we explained to her that it was really the kindest thing to do, because he was so old and ill. But just imagine her thinking of wanting to end *your* sufferings!”
 
 ===Chinese===
-「前些天我们只好给可怜的老庞托下了毒，你知道，可怜的小莱蒂悲痛欲绝，直到我们向她解释清楚，这实在是最仁慈不过的做法，因为他又老又病。可你想想，她居然动了念头，要终结*你*的苦难！」
+“前些天我们只好给可怜的老庞托下了毒，你知道，可怜的小莱蒂悲痛欲绝，直到我们向她解释清楚，这实在是最仁慈不过的做法，因为他又老又病。可你想想，她居然动了念头，要终结*你*的苦难！”
 
 ===Original===
 “Ha ha!” laughed Rollo. “Ha ha h﻿—﻿—!”
 
 ===Chinese===
-「哈哈！」罗洛笑道。「哈哈哈——！」
+“哈哈！”罗洛笑道。“哈哈哈——！”
 
 ===Original===
 His voice trailed off into a broken gurgle. Quite suddenly a sinister thought had come to him.
@@ -762,61 +750,61 @@ His voice trailed off into a broken gurgle. Quite suddenly a sinister thought ha
 “Why, what on earth is the matter?” asked Mrs. Willoughby, regarding his ashen face.
 
 ===Chinese===
-「哎呀，你到底怎么了？」威洛比太太望着他死灰般的脸，问道。
+“哎呀，你到底怎么了？”威洛比太太望着他死灰般的脸，问道。
 
 ===Original===
 Rollo could find no words. He yammered speechlessly. Yes, for several nights the arrowroot had tasted *very* rummy. Rummy! There was no other adjective. Even as he plied the spoon he had said to himself: “This arrowroot tastes rummy!” And﻿—he uttered a sharp yelp as he remembered﻿—it had been little Lettice who had brought it to him. He recollected being touched at the time by the kindly act.
 
 ===Chinese===
-罗洛找不出话来。他无言地嗬嗬乱叫。是啊，接连好几个晚上，那竹芋粉的味道都怪得*很*。怪！再找不出别的形容词了。就连一勺一勺往嘴里送的时候，他都还在对自己说：「这竹芋粉味道怪！」而且——他想起这一点，失声哀叫了一声——把竹芋粉端给他的，正是小莱蒂丝。他还记得自己当时为这番善意感动来着。
+罗洛找不出话来。他无言地嗬嗬乱叫。是啊，接连好几个晚上，那竹芋粉的味道都怪得*很*。怪！再找不出别的形容词了。就连一勺一勺往嘴里送的时候，他都还在对自己说：“这竹芋粉味道怪！”而且——他想起这一点，失声哀叫了一声——把竹芋粉端给他的，正是小莱蒂丝。他还记得自己当时为这番善意感动来着。
 
 ===Original===
 “What *is* the matter, Rollo?” demanded Mrs. Willoughby, sharply. “Don’t stand there looking like a dying duck.”
 
 ===Chinese===
-「你到底*怎么*了，罗洛？」威洛比太太厉声质问。「别站在那儿活像一只垂死的鸭子。」
+“你到底*怎么*了，罗洛？”威洛比太太厉声质问。“别站在那儿活像一只垂死的鸭子。”
 
 ===Original===
 “I *am* a dying duck,” responded Rollo, hoarsely. “A dying man, I mean. Enid, that infernal child has poisoned me!”
 
 ===Chinese===
-「我就*是*一只垂死的鸭子。」罗洛嘶哑地应道。「我是说，一个垂死的人。伊妮德，那个小魔王把我毒死了！」
+“我就*是*一只垂死的鸭子。”罗洛嘶哑地应道。“我是说，一个垂死的人。伊妮德，那个小魔王把我毒死了！”
 
 ===Original===
 “Don’t be ridiculous! And kindly don’t speak of her like that!”
 
 ===Chinese===
-「别荒唐了！也请不要这样说她！」
+“别荒唐了！也请不要这样说她！”
 
 ===Original===
 “I’m sorry. I shouldn’t blame her, I suppose. No doubt her motives were good. But the fact remains.”
 
 ===Chinese===
-「对不起。我想我不该怪她。她的用意无疑是好的。可事实摆在眼前。」
+“对不起。我想我不该怪她。她的用意无疑是好的。可事实摆在眼前。”
 
 ===Original===
 “Rollo, you’re too absurd.”
 
 ===Chinese===
-「罗洛，你真是荒唐透顶。」
+“罗洛，你真是荒唐透顶。”
 
 ===Original===
 “But the arrowroot tasted rummy.”
 
 ===Chinese===
-「可那竹芋粉味道怪呀。」
+“可那竹芋粉味道怪呀。”
 
 ===Original===
 “I never knew you could be such an idiot,” said his exasperated sister with sisterly outspokenness. “I thought you would think it quaint. I thought you would roar with laughter.”
 
 ===Chinese===
-「我从不知道你能蠢成这样。」他那怒气冲冲的姐姐以姐姐式的直率说道。「我还以为你会觉得这事别致有趣。我以为你会放声大笑。」
+“我从不知道你能蠢成这样。”他那怒气冲冲的姐姐以姐姐式的直率说道。“我还以为你会觉得这事别致有趣。我以为你会放声大笑。”
 
 ===Original===
 “I did﻿—till I remembered about the rumminess of the arrowroot.”
 
 ===Chinese===
-「我是笑了——直到我想起竹芋粉那股怪味。」
+“我是笑了——直到我想起竹芋粉那股怪味。”
 
 ===Original===
 Mrs. Willoughby uttered an impatient exclamation and walked away.
@@ -846,7 +834,7 @@ He turned to go, and there was Mary Kent standing beside him with her bright, en
 “I’m sorry I kept you so long,” she said. “It’s your honour. Fire away, and remember that you’ve got to do this nine in fifty-three at the outside.”
 
 ===Chinese===
-「抱歉让你久等了。」她说。「该你开球了。打吧，记住，这九洞你顶多只能用五十三杆。」
+“抱歉让你久等了。”她说。“该你开球了。打吧，记住，这九洞你顶多只能用五十三杆。”
 
 ===Original===
 Rollo’s thoughts flitted wistfully to the snug surgery where Dr. Brown was probably sitting at this moment surrounded by the finest antidotes.
@@ -858,13 +846,13 @@ Rollo’s thoughts flitted wistfully to the snug surgery where Dr. Brown was pr
 “Do you know, I think I ought to﻿—”
 
 ===Chinese===
-「你知道吗，我想我应当——」
+“你知道吗，我想我应当——”
 
 ===Original===
 “Of course you ought to,” said Mary. “If you did the first nine in forty-six, you can’t possibly take fifty-three coming in.”
 
 ===Chinese===
-「你当然应当。」玛丽说。「你前九洞四十六杆就下来了，回程这九洞怎么也用不了五十三杆。」
+“你当然应当。”玛丽说。“你前九洞四十六杆就下来了，回程这九洞怎么也用不了五十三杆。”
 
 ===Original===
 For one long moment Rollo continued to hesitate﻿—a moment during which the instinct of self-preservation seemed as if it must win the day. All his life he had been brought up to be nervous about his health, and panic gripped him. But there is a deeper, nobler instinct than that of self-preservation﻿—the instinctive desire of a golfer who is at the top of his form to go on and beat his medal-score record. And little by little this grand impulse began to dominate Rollo. If, he felt, he went off now to take antidotes, the doctor might possibly save his life; but reason told him that never again would he be likely to do the first nine in forty-six. He would have to start all over afresh.
@@ -877,9 +865,6 @@ Rollo Podmarsh hesitated no longer. With a pale, set face he teed up his ball an
 
 ===Chinese===
 罗洛·波德马什不再踌躇。他板着一张苍白坚决的脸架好球，一杆开了出去。
-
----
-
 ===Original===
 If I were telling this story to a golfer instead of to an excrescence﻿—I use the word in the kindliest spirit﻿—who spends his time messing about on a bowling-green, nothing would please me better than to describe shot by shot Rollo’s progress over the remaining nine holes. Epics have been written with less material. But these details would, I am aware, be wasted on you. Let it suffice that by the time his last approach trickled on to the eighteenth green he had taken exactly fifty shots.
 
@@ -890,7 +875,7 @@ If I were telling this story to a golfer instead of to an excrescence﻿—I use
 “Three for it!” said Mary Kent. “Steady now! Take it quite easy and be sure to lay your second dead.”
 
 ===Chinese===
-「还差三杆！」玛丽·肯特说。「稳住！从从容容地打，务必让你的第二杆死死贴住洞口。」
+“还差三杆！”玛丽·肯特说。“稳住！从从容容地打，务必让你的第二杆死死贴住洞口。”
 
 ===Original===
 It was prudent counsel, but Rollo was now thoroughly above himself. He had got his feet wet in a puddle on the sixteenth, but he did not care. His winter woollies seemed to be lined with ants, but he ignored them. All he knew was that he was on the last green in ninety-six, and he meant to finish in style. No tame three putts for him! His ball was five yards away, but he aimed for the back of the hole and brought his putter down with a whack. Straight and true the ball sped, hit the tin, jumped high in the air, and fell into the hole with a rattle.
@@ -902,7 +887,7 @@ It was prudent counsel, but Rollo was now thoroughly above himself. He had got h
 “Oo!” cried Mary.
 
 ===Chinese===
-「噢！」玛丽叫出声来。
+“噢！”玛丽叫出声来。
 
 ===Original===
 Rollo Podmarsh wiped his forehead and leaned dizzily on his putter. For a moment, so intense is the fervour induced by the game of games, all he could think of was that he had gone round in ninety-seven. Then, as one waking from a trance, he began to appreciate his position. The fever passed, and a clammy dismay took possession of him. He had achieved his life’s ambition; but what now? Already he was conscious of a curious discomfort within him. He felt as he supposed Italians of the Middle Ages must have felt after dropping in to take potluck with the Borgias. It was hard. He had gone round in ninety-seven, but he could never take the next step in the career which he had mapped out in his dreams﻿—the money-match with the lumbago-stricken Colonel Bodger.
@@ -920,25 +905,25 @@ Mary Kent was fluttering round him, bubbling congratulations, but Rollo sighed.
 “Thanks,” he said. “Thanks very much. But the trouble is, I’m afraid I’m going to die almost immediately. I’ve been poisoned!”
 
 ===Chinese===
-「谢谢。」他说。「多谢了。可麻烦在于，我怕我不久就要一命呜呼了。我被人下了毒！」
+“谢谢。”他说。“多谢了。可麻烦在于，我怕我不久就要一命呜呼了。我被人下了毒！”
 
 ===Original===
 “Poisoned!”
 
 ===Chinese===
-「下毒！」
+“下毒！”
 
 ===Original===
 “Yes. Nobody is to blame. Everything was done with the best intentions. But the fact remains.”
 
 ===Chinese===
-「是的。怪不着任何人。每一件事都出于最善良的用意。可事实摆在眼前。」
+“是的。怪不着任何人。每一件事都出于最善良的用意。可事实摆在眼前。”
 
 ===Original===
 “But I don’t understand.”
 
 ===Chinese===
-「可我闹不明白。」
+“可我闹不明白。”
 
 ===Original===
 Rollo explained. Mary listened pallidly.
@@ -950,19 +935,19 @@ Rollo explained. Mary listened pallidly.
 “Are you sure?” she gasped.
 
 ===Chinese===
-「你确定吗？」她喘着气问。
+“你确定吗？”她喘着气问。
 
 ===Original===
 “Quite sure,” said Rollo, gravely. “The arrowroot tasted rummy.”
 
 ===Chinese===
-「万分确定。」罗洛神情庄重地说。「那竹芋粉味道怪。」
+“万分确定。”罗洛神情庄重地说。“那竹芋粉味道怪。”
 
 ===Original===
 “But arrowroot always does.”
 
 ===Chinese===
-「可竹芋粉向来都是那个味儿呀。」
+“可竹芋粉向来都是那个味儿呀。”
 
 ===Original===
 Rollo shook his head.
@@ -974,7 +959,7 @@ Rollo shook his head.
 “No,” he said. “It tastes like warm blotting-paper, but not rummy.”
 
 ===Chinese===
-「不对。」他说。「它的味道像温热的吸墨纸，但并不怪。」
+“不对。”他说。“它的味道像温热的吸墨纸，但并不怪。”
 
 ===Original===
 Mary was sniffing.
@@ -986,31 +971,31 @@ Mary was sniffing.
 “Don’t cry,” urged Rollo, tenderly. “Don’t cry.”
 
 ===Chinese===
-「别哭。」罗洛温柔地劝道。「别哭。」
+“别哭。”罗洛温柔地劝道。“别哭。”
 
 ===Original===
 “But I must. And I’ve come out without a handkerchief.”
 
 ===Chinese===
-「可我忍不住。况且我出来时没带手帕。」
+“可我忍不住。况且我出来时没带手帕。”
 
 ===Original===
 “Permit me,” said Rollo, producing one of her best from his left breast-pocket.
 
 ===Chinese===
-「请容许我。」罗洛说着，从上衣左胸袋里掏出了她最好的一块。
+“请容许我。”罗洛说着，从上衣左胸袋里掏出了她最好的一块。
 
 ===Original===
 “I wish I had a powder-puff,” said Mary.
 
 ===Chinese===
-「真希望我带着粉扑。」玛丽说。
+“真希望我带着粉扑。”玛丽说。
 
 ===Original===
 “Allow me,” said Rollo. “And your hair has become a little disordered. If I may﻿—” And from the same reservoir he drew a handful of hairpins.
 
 ===Chinese===
-「请用这一件。」罗洛说。「还有，您的头发稍稍乱了。容我效劳——」说着，他从同一座宝库里抽出一把发夹。
+“请用这一件。”罗洛说。“还有，您的头发稍稍乱了。容我效劳——”说着，他从同一座宝库里抽出一把发夹。
 
 ===Original===
 Mary gazed at these exhibits with astonishment.
@@ -1022,25 +1007,25 @@ Mary gazed at these exhibits with astonishment.
 “But these are mine,” she said.
 
 ===Chinese===
-「可这些是我的呀。」她说。
+“可这些是我的呀。”她说。
 
 ===Original===
 “Yes. I sneaked them from time to time.”
 
 ===Chinese===
-「是的。我隔三差五地顺手牵羊。」
+“是的。我隔三差五地顺手牵羊。”
 
 ===Original===
 “But why?”
 
 ===Chinese===
-「可为什么呀？」
+“可为什么呀？”
 
 ===Original===
 “Because I loved you,” said Rollo. And in a few moving sentences which I will not trouble you with he went on to elaborate this theme.
 
 ===Chinese===
-「因为我爱你。」罗洛说。接着他又用几句感人的话铺陈了这个主题，我就不拿它们劳你的神了。
+“因为我爱你。”罗洛说。接着他又用几句感人的话铺陈了这个主题，我就不拿它们劳你的神了。
 
 ===Original===
 Mary listened with her heart full of surging emotions, which I cannot possibly go into if you persist in looking at that damned watch of yours. The scales had fallen from her eyes. She had thought slightingly of this man because he had been a little overcareful of his health, and all the time he had had within him the potentiality of heroism. Something seemed to snap inside her.
@@ -1052,19 +1037,19 @@ Mary listened with her heart full of surging emotions, which I cannot possibly g
 “Rollo!” she cried, and flung herself into his arms.
 
 ===Chinese===
-「罗洛！」她喊道，纵身扑入他的怀抱。
+“罗洛！”她喊道，纵身扑入他的怀抱。
 
 ===Original===
 “Mary!” muttered Rollo, gathering her up.
 
 ===Chinese===
-「玛丽！」罗洛喃喃道，将她一把揽住。
+“玛丽！”罗洛喃喃道，将她一把揽住。
 
 ===Original===
 “I told you it was all nonsense,” said Mrs. Willoughby, coming up at this tense moment and going on with the conversation where she had left off. “I’ve just seen Letty, and she said she meant to put you out of your misery but the chemist wouldn’t sell her any poison, so she let it go.”
 
 ===Chinese===
-「我早就说过，那全是无稽之谈。」威洛比太太在这个千钧一发的时刻走了过来，从她先前打住的地方接着往下讲。「我刚见到了莱蒂，她说她本打算把你从苦难中解脱出去，可药剂师不肯把毒药卖给她，她只好罢手。」
+“我早就说过，那全是无稽之谈。”威洛比太太在这个千钧一发的时刻走了过来，从她先前打住的地方接着往下讲。“我刚见到了莱蒂，她说她本打算把你从苦难中解脱出去，可药剂师不肯把毒药卖给她，她只好罢手。”
 
 ===Original===
 Rollo disentangled himself from Mary.
@@ -1076,7 +1061,7 @@ Rollo disentangled himself from Mary.
 “What?” he cried.
 
 ===Chinese===
-「什么？」他喊道。
+“什么？”他喊道。
 
 ===Original===
 Mrs. Willoughby repeated her remarks.
@@ -1088,25 +1073,25 @@ Mrs. Willoughby repeated her remarks.
 “You’re sure?” he said.
 
 ===Chinese===
-「你肯定吗？」他说。
+“你肯定吗？”他说。
 
 ===Original===
 “Of course I’m sure.”
 
 ===Chinese===
-「我当然肯定。」
+“我当然肯定。”
 
 ===Original===
 “Then why did the arrowroot taste rummy?”
 
 ===Chinese===
-「那竹芋粉为什么味道怪？」
+“那竹芋粉为什么味道怪？”
 
 ===Original===
 “I made inquiries about that. It seems that mother was worried about your taking to smoking, and she found an advertisement in one of the magazines about the Tobacco Habit Cured in Three Days by a secret method without the victim’s knowledge. It was a gentle, safe, agreeable method of eliminating the nicotine poison from the system, strengthening the weakened membranes, and overcoming the craving; so she put some in your arrowroot every night.”
 
 ===Chinese===
-「这事我打听过了。原来妈妈忧心你抽上烟，便在一本杂志上寻到一则广告，说什么烟瘾三日根除，秘法行事，本人浑然不觉。此法温和平安、惬意可人，能清除体内尼古丁毒素，强健衰弱的黏膜，克除烟瘾；于是她每晚都往你的竹芋粉里掺上一些。」
+“这事我打听过了。原来妈妈忧心你抽上烟，便在一本杂志上寻到一则广告，说什么烟瘾三日根除，秘法行事，本人浑然不觉。此法温和平安、惬意可人，能清除体内尼古丁毒素，强健衰弱的黏膜，克除烟瘾；于是她每晚都往你的竹芋粉里掺上一些。”
 
 ===Original===
 There was a long silence. To Rollo Podmarsh it seemed as though the sun had suddenly begun to shine, the birds to sing, and the grasshoppers to toot. All Nature was one vast substantial smile. Down in the valley by the second hole he caught sight of Wallace Chesney’s Plus Fours gleaming as their owner stooped to play his shot, and it seemed to him that he had never in his life seen anything so lovely.
@@ -1118,25 +1103,25 @@ There was a long silence. To Rollo Podmarsh it seemed as though the sun had sudd
 “Mary,” he said, in a low, vibrant voice, “will you wait here for me? I want to go into the clubhouse for a moment.”
 
 ===Chinese===
-「玛丽。」他用低沉而颤动的嗓音说。「你愿意在这儿等我一会儿吗？我想去会所里待一小会儿。」
+“玛丽。”他用低沉而颤动的嗓音说。“你愿意在这儿等我一会儿吗？我想去会所里待一小会儿。”
 
 ===Original===
 “To change your wet shoes?”
 
 ===Chinese===
-「去换你那双湿鞋？」
+“去换你那双湿鞋？”
 
 ===Original===
 “No!” thundered Rollo. “I’m never going to change my wet shoes again in my life.” He felt in his pocket, and hurled a box of patent pills far into the undergrowth. “But I *am* going to change my winter woollies. And when I’ve put those dashed barbed-wire entanglements into the clubhouse furnace, I’m going to phone to old Colonel Bodger. I hear his lumbago’s worse than ever. I’m going to fix up a match with him for a shilling a hole. And if I don’t lick the boots off him you can break the engagement!”
 
 ===Chinese===
-「不！」罗洛声若雷霆。「我这一辈子再也不换湿鞋了。」他往口袋里一摸，将一盒专利药丸远远掷入灌木丛。「但我的冬季绒衣*是*要换的。等我把那些该死的带刺铁丝网扔进会所锅炉，我就给老博杰上校打电话。听说他的腰痛比以往任何时候都更厉害了。我要和他敲定一场每洞一先令的比赛。要是我不能把他打得落花流水，你就把婚约解除好了！」
+“不！”罗洛声若雷霆。“我这一辈子再也不换湿鞋了。”他往口袋里一摸，将一盒专利药丸远远掷入灌木丛。“但我的冬季绒衣*是*要换的。等我把那些该死的带刺铁丝网扔进会所锅炉，我就给老博杰上校打电话。听说他的腰痛比以往任何时候都更厉害了。我要和他敲定一场每洞一先令的比赛。要是我不能把他打得落花流水，你就把婚约解除好了！”
 
 ===Original===
 “My hero!” murmured Mary.
 
 ===Chinese===
-「我的英雄！」玛丽喃喃地说。
+“我的英雄！”玛丽喃喃地说。
 
 ===Original===
 Rollo kissed her, and with long, resolute steps strode to the clubhouse.

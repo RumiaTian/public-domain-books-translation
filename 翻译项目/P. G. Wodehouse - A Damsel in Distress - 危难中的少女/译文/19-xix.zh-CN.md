@@ -50,6 +50,7 @@ Her tone increased George’s wrath. The injustice of it made him dizzy. At that
 “I think we had better say no more about it!”
 
 ===Chinese===
+
 “好，有什么话？”
 
 她这腔调火上浇油，乔治的怒气烧得更旺。这股冤枉气冲得他头晕。这一刻，他恨她。受害的是他。受骗上当、让人当猴耍了的，是他，不是她。
@@ -57,8 +58,6 @@ Her tone increased George’s wrath. The injustice of it made him dizzy. At that
 “您走以前，我有话要说。”
 
 “依我看，这件事咱们最好一句也别再提！”
-
----
 
 ===Original===
 By the exercise of supreme self-control George kept himself from speaking until he could choose milder words than those that rushed to his lips.
@@ -172,6 +171,7 @@ The glare of a pocket-torch smote upon him.
 She came towards him, holding the torch over her head. The beam showed her face, troubled and sympathetic, and at the sight all George’s resentment left him. There were mysteries here beyond his unravelling, but of one thing he was certain: this girl was not to blame. She was a thoroughbred, as straight as a wand. She was pure gold.
 
 ===Chinese===
+
 “这一点我注意到了。”乔治辛酸地说。黑暗开始折磨他的神经。“要是上帝肯赏咱们一点亮光就好了。”
 
 一道袖珍手电的强光劈面照来。
@@ -179,8 +179,6 @@ She came towards him, holding the torch over her head. The beam showed her face,
 “我带着它，是照着回路走的。”莫德说，声音细细的，有点异样。“穿过田地那边黑得很。方才我没敢点它，怕叫人瞧见。”
 
 她朝他走来，手电举在头顶上。光柱照亮了她的脸：一脸的困扰，满怀的同情；一见这光景，乔治的满腔怨气烟消云散。这里头的重重谜团，他解不开；可有一件事他拿得准：这姑娘没有过错。她是个地道的纯血种，笔直得像一杆细杖。她是十足的赤金。
-
----
 
 ===Original===
 “I came here to tell you everything,” she said. She placed the torch on the wagon-wheel so that its ray fell in a pool of light on the ground between them. “I’ll do it now. Only﻿—only it isn’t so easy now. Mr. Bevan, there’s a man﻿—there’s a man that father and Reggie Byng mistook﻿—they thought﻿ ﻿… You see, they knew it was you that I was with that day in the cab, and so they naturally thought, when you came down here, that you were the man I had gone to meet that day﻿—the man I﻿—I﻿—”
@@ -396,6 +394,7 @@ Maud laughed delightedly. The whole tension of the situation had been eased for 
 “Thank you ever so much.”
 
 ===Chinese===
+
 “没问题。他叫什么名字？我上哪儿找他？”
 
 “我一直没告诉过您。瞧我多糊涂。他叫杰弗里·雷蒙德，同他叔叔威尔伯·雷蒙德先生一起住在贝尔格雷夫广场 11a 号。”
@@ -403,8 +402,6 @@ Maud laughed delightedly. The whole tension of the situation had been eased for 
 “我明天就去找他。”
 
 “太谢谢您了。”
-
----
 
 ===Original===
 George got up. The movement seemed to put him in touch with the outer world. He noticed that the rain had stopped, and that stars had climbed into the oblong of the doorway. He had an impression that he had been in the barn a very long time; and confirmed this with a glance at his watch, though the watch, he felt, understated the facts by the length of several centuries. He was abstaining from too close an examination of his emotions from a prudent feeling that he was going to suffer soon enough without assistance from himself.

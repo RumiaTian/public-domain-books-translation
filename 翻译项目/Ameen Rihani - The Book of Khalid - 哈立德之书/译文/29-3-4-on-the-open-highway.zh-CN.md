@@ -184,8 +184,6 @@ And Khalid, packing his few worldly belongings in one of his reed baskets, gives
 
 「这扇巨大的「箭眼」，长约十码——这正是那墙的厚度——我于此冥想着另一个精通建筑之术的民族。但是，在建造金字塔的希洛人（helots）与建造这座厚重城堡的自由人之间，有何等的对照！埃及人的心智只能发明寓言；腓尼基人乃是商业与实用技艺的载体。埃及人要保护他们的死者免受时间的暴政；腓尼基人却要保护他们自己——保护活人——免受来犯之敌：前者的生命建立在未来的虚妄之上；后者的生命则建立在当下的磐石之上。……」
 
----
-
 ===Original===
 But we have had enough of Khalid’s gush about the Phoenicians, and we confess we can not further walk with him on this journey. So, we leave his Excellency the *mudir* snoring on the divan, groaning under the incubus of the Gold Mine Fake, bemoaning his losses in America; pass the *zabtie* in zouave uniform, who is likewise snoring on the doorstep; and, hurrying down the stairway and out through the stivy arcade, we say farewell to Our Lady of the Gate, and get into one of the carriages which ply the shore between Junie and Jbail. We reach Junie about sundown, and Allah be praised! Even this toy of a train brings us, in thirty minutes, to Beirut.
 

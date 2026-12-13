@@ -10,7 +10,7 @@ Next morning Carston was by no means in the same mind, and hardly in the same bo
 Not until he was on the down-track again, by the foxglove patch, did any of last night’s elation return. He yielded to the idea that he was on a pilgrimage, dismissed the car, left his suitcase under a wall and walked the last mile. Over dew, through gauze and long sun-shafts down to the house.
 
 ===Chinese===
-直到重新走上那条下坡小径，走到那丛毛地黄旁边，昨夜的一点兴奋才又回到他身上。他由着那个念头占了上风——他这是在朝圣——于是打发走汽车，把手提箱撂在一堵墙根下，步行完最后一英里。踏过露水，穿过薄纱似的雾霭和一道道长长的日光，一路下到宅子跟前。
+直到重新走上那条丘原小径，走到那丛毛地黄旁边，昨夜的一点兴奋才又回到他身上。他由着那个念头占了上风——他这是在朝圣——于是打发走汽车，把手提箱撂在一堵墙根下，步行完最后一英里。踏过露水，穿过薄纱似的雾霭和一道道长长的日光，一路下到宅子跟前。
 
 ===Original===
 Seven-thirty o’clock. The old nurse in an older dressing-gown was waking up the kitchen life. He asked for Scylla, the easiest and the hardest person to see, and waited for her below. She came down, heavenly sleepy. He told her that he was sorry, and what had happened at Starn.
@@ -136,7 +136,7 @@ And she managed to say, coolly: “I don’t see why a book not a novel or even 
 That bothered the old man’s exit. Ross went too, and she sat alone, wondering where Carston had got to. “He’s up with the bees, honey,” said her nurse. Tell the bees. Nanna did that when one of them died. Which of them was going to die first?
 
 ===Chinese===
-这话把老头儿的退场搅乱了。罗斯也上去了，她独自坐着，纳闷卡斯顿究竟去了哪里。“他跟蜜蜂做伴呢，宝贝儿。”她的老保姆说。有话得告诉蜜蜂。娜娜向来这样，蜂群里死了哪只，就对它们说一声。他们中间，哪一个会先死呢？
+这话把老头儿的退场搅乱了。罗斯也上去了，她独自坐着，纳闷卡斯顿究竟去了哪里。“他跟蜜蜂做伴呢，宝贝儿。”她的老保姆说。有话得告诉蜜蜂。娜娜向来这样，家里死了哪一位，就去对它们说一声。他们中间，哪一个会先死呢？
 
 ===Original===
 Picus had taken his father’s cup.
@@ -148,7 +148,7 @@ Picus had taken his father’s cup.
 Picus had stunted its origin.
 
 ===Chinese===
-皮库斯把它的来历掐残了。
+皮库斯拿它的来历编排了一出戏。
 
 ===Original===
 Picus had had an idea, or why the book?
@@ -208,7 +208,7 @@ Meanwhile, Carston had discovered a dormer in the attic roof, and saw her walkin
 “Go over to Tollerdown to satisfy myself. Why? You’ve got it and you can keep it. Would you like to know its history? In India it was the poison-cup of a small rajah I knew. He was poisoned, all the same, drinking out of it. I saw him with a yard of froth bubble coming out of his mouth. Burnt up inside, I believe. I brought it away and gave it to a lady, who was frequently at Tambourne when you were at school. When she contracted tuberculosis she had a fancy for it as a spitting-cup. That is, so far as I know, any interest that attaches to the thing.”
 
 ===Chinese===
-“到托勒当去，好叫我自己死心。为什么？东西在你手里，你就留着吧。愿不愿听听它的来历？在印度，它是我认识的一位小拉贾（rajah）的毒杯。饶是这样，他自己用它喝东西，照样中了毒。我见过他嘴里冒出一尺来长的泡沫。我看他是从里头烧坏了。我把它带了回来，送给一位太太——你上学那阵子，她在坦伯恩（Tambourne）常来常往。她染上肺结核之后，又喜好拿它当痰盂用。据我所知，这东西身上沾的趣味，也就这些了。”
+“到托勒当去，好叫我自己死心。为什么？东西在你手里，你就留着吧。愿不愿听听它的来历？在印度，它是我认识的一位小拉贾（rajah）的毒杯。饶是这样，他自己用它喝东西，照样中了毒。我见过他嘴里冒出一码来长的泡沫。我看他是从里头烧坏了。我把它带了回来，送给一位太太——你上学那阵子，她在坦伯恩（Tambourne）常来常往。她染上肺结核之后，又喜好拿它当痰盂用。据我所知，这东西身上沾的趣味，也就这些了。”
 
 ===Original===
 “Your mother drowned herself, didn’t she, Picus?” said Ross, with that impersonal interest in the event which was sometimes too strong an antiseptic, never a poison.
@@ -280,7 +280,7 @@ Picus raised his shoulders out of the sheets:
 “A snip of an American called Carston told me last night at Starn. Another candidate for your rather secondhand beauties, Scylla﻿—”
 
 ===Chinese===
-“昨晚在斯塔恩，有个叫卡斯顿的美国小子跟我说的。斯库拉，你那批相当二手的美男子，又添了一位候选——”
+“昨晚在斯塔恩，有个叫卡斯顿的美国小子跟我说的。斯库拉，觊觎你那副相当二手的姿色的人，又添了一位候选——”
 
 ===Original===
 “Felix, will you fetch him?” said Ross.

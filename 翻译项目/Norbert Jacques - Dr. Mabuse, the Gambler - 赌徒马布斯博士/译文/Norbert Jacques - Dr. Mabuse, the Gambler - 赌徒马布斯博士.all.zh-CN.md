@@ -8,9 +8,9 @@ In accordance with modern German usage I have adhered to the original in droppin
 Readers should note that in the currency now prevailing, the amounts staked by Hull and his friends would be tens of thousands, and his total losses would run into many millions.
 
 ===Chinese===
-由于「检察官」（*Staatsanwalt*）一职在英语中并无真正对等的职位，要想找到一个能传达其全部含义的英文译名，几乎是不可能的事。就职责而言，其一部分与公诉人（Public Prosecutor）相近，但在英格兰，我们很难设想一位具有崇高司法地位的官员，会亲自投入自己的案件到这般地步——竟然乔装改扮，扮起侦探的角色。文克的职位，似乎把在此间通常会分派给若干人等担任的职务合于一身；这些人各自行事，颇多独立，同为更高一元权威的属下。不过，他身为出庭律师（barrister），兼有法学博士学位（LL.D.），也是个颇具影响的人物——他对女子监狱典狱长的威吓，以及他对夜班编辑的处置，便是明证。
+由于“检察官”（*Staatsanwalt*）一职在英语中并无真正对等的职位，要想找到一个能传达其全部含义的英文译名，几乎是不可能的事。就职责而言，其一部分与公诉人（Public Prosecutor）相近，但在英格兰，我们很难设想一位具有崇高司法地位的官员，会亲自投入自己的案件到这般地步——竟然乔装改扮，扮起侦探的角色。文克的职位，似乎把在此间通常会分派给若干人等担任的职务合于一身；这些人各自行事，颇多独立，同为更高一元权威的属下。不过，他身为出庭律师（barrister），兼有法学博士学位（LL.D.），也是个颇具影响的人物——他对女子监狱典狱长的威吓，以及他对夜班编辑的处置，便是明证。
 
-依照现代德语用法，笔者遵循原文处理：同一社会阶层中关系亲近的人彼此称呼或谈及对方时，略去「冯」（von）字；而在较为正式的交往场合，以及社会地位较低者呈递的报告中，则保留该字。
+依照现代德语用法，笔者遵循原文处理：同一社会阶层中关系亲近的人彼此称呼或谈及对方时，略去“冯”（von）字；而在较为正式的交往场合，以及社会地位较低者呈递的报告中，则保留该字。
 
 读者应留意：按现今通行的币值折算，赫尔及其友人所下的赌注当以数万计，而他的全部输金则高达数百万。
 
@@ -226,8 +226,6 @@ When he awoke, towards morning, he had a dim and fleeting remembrance, and he se
 
 天快亮时他醒来，脑中残留着一点模糊而转瞬即逝的记忆：他仿佛记得，那陌生人曾与他在巴斯廷咖啡馆（Café Bastin）同桌而坐。他隐约觉得两人交谈过，谈的是戏剧，可说了些什么、说的是哪家剧院，他毫无头绪。在心底幽暗的角落里，他只记得交谈时仿佛有一面耀眼的反光镜把光束打在他身上的那种感觉。再睡是睡不成了，可无论他怎样想刺透这些飘忽的记忆碎片、探到它们背后的实情，都全然理不出个所以然来。
 
----
-
 ===Original===
 The next afternoon brought him no enlightenment either. By four o’clock he had obtained the twenty thousand marks, and he made his way to the Excelsior Hotel. At his request a telephone message was sent to Room 15. Herr Balling was there, he was told, and requested the gentleman to send up his card. This Hull did, following close upon it.
 
@@ -298,7 +296,7 @@ Gradually he became uneasy. What a mysterious affair this was! Nothing of the ki
 
 赫尔随即告辞。到了楼下，他问旅馆里是否还住着第二位巴林先生，回答是“没有”。15号房间可曾住过什么刚刚离开的巴林先生？“没有。”皮夹里那笔迹可有人认得？回答依旧是否定的。“我这辈子头一回，”赫尔想，“竟然还不起一笔赌债了。”
 
-他渐渐不安起来。这是何等蹊跷的一桩事！这样的事从未有过。他赢过钱，又输掉过……有时多，有时少。他手头拮据过。他为一个心爱的姑娘惹过麻烦。他甚至有一次在决斗中身受重伤。可那些事都还说得明白、来得直截了当。而这个巴林先生和两万马克的故事，背后却藏着某种谜。他忘了，把那陌生人引进俱乐部的正是他自己。他打得像丢了魂。他欠下两万马克的债，而债主留下的姓名地址虽确有其人其地，却不是他本人的，何况，他还拿不出这笔钱来。……
+他渐渐不安起来。这是何等蹊跷的一桩事！这样的事从未有过。他赢过钱，又输掉过……有时多，有时少。他手头拮据过。他为一个心爱的姑娘惹过麻烦。他甚至有一次在决斗中身受重伤。可那些事都还说得明白、来得直截了当。而这个巴林先生和两万马克的故事，背后却藏着某种谜。他忘了，把那陌生人引进俱乐部的正是他自己。他打得像丢了魂。他欠下两万马克的债，而债主留下的姓名地址虽确有其人其地，却不是他本人的，何况，对方还不肯收这笔钱。……
 
 ===Original===
 If it had not happened that Hull had no mistress at the moment, he could have talked this affair over. He pondered over it alone while he walked along Lenbach Square and the Promenade, looking everybody in the face in the hope that he might encounter the distinguished stranger among them. He went to the Café Bastin and scanned all the faces there. He sat down at a table and waited to see whether the *genius loci* would be favourable to him and recall the vanished recollections; but nothing came of it, and he stood up again, a prey to increasing uneasiness. It seemed as if in the invisible depths behind him another power, extraneous to himself, was pursuing him, pressing down upon him, trying to jump on his back as a monkey might do, and lead him into unlucky adventures of some kind or another.
@@ -511,8 +509,6 @@ The State Attorney von Wenk had turned to his whilom comrades, from whom the div
 尤其是那些没有任何职业的富家子弟。在这个因货币贬值和紊乱而陷于失序的国度里，他们无法照旧度日。他们的交际场被“暴发户”渗透，后者利用他们，正因为他们甘愿被利用。
 
 检察官冯·文克转向了昔日的一班故交——种种职务早已使他同他们疏远——而他头一个遇上并争取过来的便是卡斯滕斯。他正是从卡斯滕斯那里，得知了赫尔那场离奇而可疑的赌博冒险的全部始末。他把赫尔的叙述同自己仓促搜集来的其他材料加以比对。新的控告不断递上来，控告那些手法巧妙得叫人抓不到一丝疑点、赢钱却又稳定得令人无法相信只是运气的骗子。从种种叙述在细节上的某些相似之处，文克倾向于把所有这些案子归为一个协同作案的诈骗团伙，他甚至闪过一个念头：这一切说不定统统出自一人之手。不过这几乎只是一种印象罢了。在所有这些案子里，赫尔的经历最离奇、最神秘，凶险也最大，然而文克有一种预感：其余一切案子的谜底，恰恰藏在这桩案子里。
-
----
 
 ===Original===
 After Wenk’s departure, Hull held a long argument with himself. The uncompromising yet thoroughly courteous way in which Wenk had effected an entrance had made an impression upon him. He guessed what the official desired, for he himself was often dissatisfied with his way of living, although his love of ease usually made him drive such thoughts away.
@@ -896,8 +892,6 @@ When they had reached the street they parted, but Hull turned and came back to W
 
 到了街上，众人分了手，赫尔却又转身折回来，走到文克跟前，声音激动得发颤：“我*必须*同您谈谈。就在今夜！一小时后能在您寓所见我吗？出了一件可怕的事；我被人盯梢了！”
 
----
-
 ===Original===
 “Look at this!” said Hull, as he entered Wenk’s rooms an hour later. With a despairing gesture he flung an envelope on Wenk’s table. The latter opened it and drew a small card from it. On it there stood:
 
@@ -914,8 +908,8 @@ On the reverse side Wenk read: “You are warned. The reason I did not take your
 一小时后，赫尔走进文克的寓所。“看看这个！”他做了个绝望的手势，把一个信封摔在文克的桌上。文克拆开信封，从中抽出一张小卡片。上面写着：
 
 > **巴林先生**：
->
-> 兹欠 20,000（两万）马克，定于 11 月 21 日下午 4 时偿还。
+
+ 兹欠 20,000（两万）马克，定于 11 月 21 日下午 4 时偿还。
 > 埃德加·赫尔。
 
 “我的借据。”赫尔声音平板地说，顿了顿，又道：“看看背面！”
@@ -964,7 +958,7 @@ His agitation increased, but he dismissed his doubts of the lady. No, he felt he
 From the town, lapped in slumber, it seemed as if the spirit of the age rushed into his room﻿—an age fraught with dangers, demands, and tension of all kinds. It demanded men﻿—demanded of all men all their ambition, self-discipline, intelligence, selflessness﻿ ﻿… selflessness. It should take him! There he was, free alike from arrogance and from indolence! Might there not be, he asked himself in his ecstatic monologue, a new democracy which should redeem the past? Was that the goal towards which the present gloom was leading mankind? Was he rising on the stormy wave? He would no longer drift along, striving to help his country as a mere idealist. No, he would stand firm on his feet; struggle, contest, but not submit! Freed from thoughts of self, he would expend the last drop of his blood to become what he had learned to be; he would yield all he had to give, to the very last red drop.
 
 ===Chinese===
-赫尔走了，文克独自回味着这一晚的经历在心头留下的种种印象，暗自问道："那个淡色头发的陌生女子，为什么要那样隐秘地脱身？我是不是又犯了一个错误？我助她出逃，会不会是把一件武器交到了某只手里，而它终将打击我和我的事业？"
+赫尔走了，文克独自回味着这一晚的经历在心头留下的种种印象，暗自问道：“那个淡色头发的陌生女子，为什么要那样隐秘地脱身？我是不是又犯了一个错误？我助她出逃，会不会是把一件武器交到了某只手里，而它终将打击我和我的事业？”
 
 他心绪激荡，愈来愈难平静，但还是打消了对那位女士的疑虑。不，他觉得自己可以信赖她。此刻，认识到赫尔与那个赌徒之间的关联，再加上关于后者的种种传闻，他的思路转上了一个新的方向，别的念头开始成形。他仿佛听见了某种全新而强大的力量的振翅之声，正侵入他的生活。他的血肉、他的想象、他的神经能量与耐力，处处都在经历冲突。他对人的洞察与驾驭正经受着考验。他思绪奔涌，一支接一支地抽着雪茄，云雾般的烟气环绕着他。他的血液里正是春天，一阵风暴，一阵晴日，又是一阵风暴。他的肌肉正投身一场想象中的英勇搏斗，对手是那些意欲扼杀他同胞的神秘而强大的巨人。他已经一把揪住了其中一个的胡子——那撮用来装出人形的假红胡须。
 
@@ -982,7 +976,7 @@ The song which Wenk’s heart had been singing for the last two hours suddenly s
 
 此刻在想象中，文克正与那个金发陌生人角力，而在他身上，文克遇到了一个强大的对手。他疑心事情的真相比他已知的还要多。倘若他能替人类除去此人，他便完成了一件足以让自己更上层楼的事业。
 
-两个钟头以来文克心中一直在吟唱的那支歌，忽然听来竟有些耳熟；他惊异地意识到，自己如今抵达的这种境界，早在少年时代便已露过端倪——那还在他上大学、受军训、投身法律界之前，那时"为人类正名"的念头尚未点燃他的热血。回想自己孑然一身的独居岁月，身边从无一点女性的影响，他心头涌起一阵奇异而哀伤的渴念，想念那位早已故去的父亲。
+两个钟头以来文克心中一直在吟唱的那支歌，忽然听来竟有些耳熟；他惊异地意识到，自己如今抵达的这种境界，早在少年时代便已露过端倪——那还在他上大学、受军训、投身法律界之前，那时“为人类正名”的念头尚未点燃他的热血。回想自己孑然一身的独居岁月，身边从无一点女性的影响，他心头涌起一阵奇异而哀伤的渴念，想念那位早已故去的父亲。
 
 ===Original===
 The next day Wenk asked Hull to procure for him a list of all the secret gambling-dens, the addresses of which might be obtained with the help of Cara, who was au courant of such matters. He made Hull promise, however, that he would not speak to the girl of himself in this connection.
@@ -996,7 +990,7 @@ Wenk had some accomplices among Karstens’ acquaintances. He begged them to mak
 
 文克一夜接一夜地探访这些地方。他乔装成一位外省来的阔绰老绅士。之所以选定这副装扮，首先是因为他有一位上了年纪的叔父，是个现成的绝佳范本，照着模仿就行。这位老绅士给人的印象是：大都会的种种阅历，他正享用得有滋有味。
 
-在卡斯滕斯的熟人圈子里，文克安插了几个帮手。他请他们四处张扬：他这位"外省阔佬"家资豪富，一旦安顿下来，便打算尽情挥霍。他心想，这样一来，也许能把施拉姆餐馆的那个赌徒以及别的一心劫掠的家伙引出来，他的财富正是诱这帮夜蛾子的烛火。他不时漫不经心地玩上半个钟头，随赌局的脾性下注；时而赢下可观的一笔，下次又尽数输回去。尽管如此，对自己和邻座的动静他始终不曾放过，赌局进行间，他的头脑高速运转，那份敏锐本身就带着一种快意。
+在卡斯滕斯的熟人圈子里，文克安插了几个帮手。他请他们四处张扬：他这位“外省阔佬”家资豪富，一旦安顿下来，便打算尽情挥霍。他心想，这样一来，也许能把施拉姆餐馆的那个赌徒以及别的一心劫掠的家伙引出来，他的财富正是诱这帮夜蛾子的烛火。他不时漫不经心地玩上半个钟头，随赌局的脾性下注；时而赢下可观的一笔，下次又尽数输回去。尽管如此，对自己和邻座的动静他始终不曾放过，赌局进行间，他的头脑高速运转，那份敏锐本身就带着一种快意。
 
 ===Original===
 One evening during the second week in which he was pursuing this course, he came to a gaming-house in the centre of the city which, from the style of its habitués, who appeared more downright than in some of the other places, seemed to promise him something out of the common. There he saw an old gentleman sitting at the card-table, his attention being drawn to him on account of his horn spectacles. These were of unusual size. The old gentleman was addressed as Professor. When he took his cards in hand, he removed his horn spectacles, exchanging them for eyeglasses of an uncommon shape.
@@ -1010,11 +1004,11 @@ He repeated the name, stressing it and separating the syllables, “Tsi-nan-fu.�
 ===Chinese===
 这样进行到第二个星期的某个晚上，他来到市中心的一家赌场。从常客们的做派看，这里的人比别处某几家的更直来直去，这地方似乎向他预示着某种不同寻常的东西。在那里，他看见一位老绅士坐在牌桌旁，首先攫住他注意的是那副角质框眼镜，大得出奇。人们尊称这位老绅士为教授。他拿牌上手时，便摘下角质框眼镜，换上一副样式少见的眼镜。
 
-这时文克才注意到，放在桌上的那副眼镜并非时下常见的角质框样式，而是玳瑁做的，做工十分精巧雅致。老绅士把眼镜滑进一只硕大的鲛革眼镜盒里，盒面上缀着点点绿斑。他的一举一动都从容不迫，文克因此有充裕的时间细细观察。"那是中国眼镜。"他心里想着，忆起自己战前去中国的那次旅行。回忆汹涌而至，竟使他脱口说出了原本只打算在心里想想的话。
+这时文克才注意到，放在桌上的那副眼镜并非时下常见的角质框样式，而是玳瑁做的，做工十分精巧雅致。老绅士把眼镜滑进一只硕大的鲛革眼镜盒里，盒面上缀着点点绿斑。他的一举一动都从容不迫，文克因此有充裕的时间细细观察。“那是中国眼镜。”他心里想着，忆起自己战前去中国的那次旅行。回忆汹涌而至，竟使他脱口说出了原本只打算在心里想想的话。
 
-坐在他对面的教授朝他点了点头，用一种斩钉截铁的嗓音说道——他没料到如此苍老的口中会发出这样的声音："这眼镜是济南府（Tsi-nan-fu）来的！"
+坐在他对面的教授朝他点了点头，用一种斩钉截铁的嗓音说道——他没料到如此苍老的口中会发出这样的声音：“这眼镜是济南府（Tsi-nan-fu）来的！”
 
-他又把那名字重复了一遍，一字一顿，重重咬着音："济——南——府。"这名字背后仿佛藏着某种节奏和记忆，深深撼动着他，单是反复念叨这几个音节，他就觉得受用。他隔着桌子望向文克，那双藏在大镜片后面的眼睛，仿佛正向他递来一封挑战书。文克当即感到自己与这位老教授之间有了某种奇特的关联。
+他又把那名字重复了一遍，一字一顿，重重咬着音：“济——南——府。”这名字背后仿佛藏着某种节奏和记忆，深深撼动着他，单是反复念叨这几个音节，他就觉得受用。他隔着桌子望向文克，那双藏在大镜片后面的眼睛，仿佛正向他递来一封挑战书。文克当即感到自己与这位老教授之间有了某种奇特的关联。
 
 ===Original===
 “Tsi-nan-fu,” said the harsh voice again, as if with special meaning; indeed, as if he wanted to hurl the three syllables at something, some invisible goal behind Wenk﻿—to reach, three times over, an invisible point in the obscurity straight above his head beyond the circle of electric light.
@@ -1024,11 +1018,11 @@ Wenk involuntarily raised his hand to the back of his head and turned round. Was
 Pursuing this recollection, Wenk named his stake, won it, and left his money lying. A comfortable sense of drowsiness pervaded him, and he stretched himself out, enjoying it. Then he became wide awake once more, played his game, and continued his watch. The players were holding the bank in turns, and it seemed to Wenk as if he were only awaiting the moment when the old gentleman should take it over. “Why am I waiting for that?” he asked himself. “How strange it is that I should be. There are feelings that one cannot trace to their source.”
 
 ===Chinese===
-"济南府。"那生硬的嗓音又说了一遍，仿佛别有深意；那口气简直像是要把这三个音节掷向什么东西，掷向文克身后某个看不见的目标——要一连三回，命中他头顶正上方、电灯光圈之外黑暗中那个无形的点。
+“济南府。”那生硬的嗓音又说了一遍，仿佛别有深意；那口气简直像是要把这三个音节掷向什么东西，掷向文克身后某个看不见的目标——要一连三回，命中他头顶正上方、电灯光圈之外黑暗中那个无形的点。
 
 文克不由自主地抬手摸向自己的后脑勺，转过身去。他是在找那三个音节射向的所在吗？它们命中目标了吗？回头一望，他发觉牌桌上自己邻座的身后，坐着那位女士——正是他曾协助她从施拉姆餐馆神秘出逃的人。她似乎正带着讥诮打量他，他不知该拿她怎么办才好；可就在这时，他发觉牌发到了自己手上，便又转回牌桌去取牌。就在这时，他开始觉得困倦，隐隐感到教授那双凝视的眼睛与此脱不了干系。他忘了那位美丽的陌生女子，竭力驱走倦意，腰背笔直地坐着，眼睛盯着那只中国眼镜盒的绿色鲛革盒面。老教授的那双眼睛在镜片后面显得愈发巨大，仿佛正恍惚地盯在他身上，一些昔日旅行的模糊记忆掠过他的脑海。去中国的旅途上，一天清晨，他曾透过舱室的舷窗，望见天海之间一线狭窄的海岸，认出那就是扬子江（Yang-tse-kiang）的三角洲。是的，那是扬子江。
 
-顺着这段回忆，文克报出了赌注，赢了，赢的钱仍留在原处。一种舒坦的睡意漫上全身，他舒展四肢，安然受用。随后他又完全清醒过来，接着赌，继续观察。赌客们轮流坐庄，文克觉得自己仿佛只是在等待老绅士接庄的那一刻。"我为什么要等这个？"他问自己。"我竟会这样，多奇怪啊。有些感觉，人是追不出根源的。"
+顺着这段回忆，文克报出了赌注，赢了，赢的钱仍留在原处。一种舒坦的睡意漫上全身，他舒展四肢，安然受用。随后他又完全清醒过来，接着赌，继续观察。赌客们轮流坐庄，文克觉得自己仿佛只是在等待老绅士接庄的那一刻。“我为什么要等这个？”他问自己。“我竟会这样，多奇怪啊。有些感觉，人是追不出根源的。”
 
 ===Original===
 He finally decided that he was awaiting that moment because the Professor with the Chinese spectacles was the most interesting person present, and that this waiting sprang from a feeling of rapport and sympathy with him.
@@ -1042,11 +1036,11 @@ Then the old gentleman took the bank, and Wenk seemed to be released﻿—releas
 ===Chinese===
 他最后认定，自己之所以等待那一刻，是因为这位戴中国眼镜的教授是在场最有趣的人物，这份等待源于一种与他意气相投、惺惺相惜的感觉。
 
-随着夜晚渐深，他与这位素昧平生的教授之间的这根暗线愈绷愈紧。"这真是孩子气，多愁善感。"他对自己说，"这能有什么结果呢？"
+随着夜晚渐深，他与这位素昧平生的教授之间的这根暗线愈绷愈紧。“这真是孩子气，多愁善感。”他对自己说，“这能有什么结果呢？”
 
-随后老绅士接过了庄家之位，文克顿时觉得自己如释重负——从一种可笑而不自然的紧张中解脱了出来。"这下一切都会顺利了。"他想。他押了一小笔，想以此表明自己并非庄家之敌，同他对赌不过是走个过场。……他赢了，因为他手里有八点；接着他才发现，自己押出去的钞票面额比原先想的大得多。于是他把赌注连同赢头一齐押上，再试一把。他摸到一张K和一张五。凡是手里拿着五点，他从不买牌，这条规矩在他心里根深蒂固，以致当人家要他答"要"还是"不要"时，他索性一声不吭。
+随后老绅士接过了庄家之位，文克顿时觉得自己如释重负——从一种可笑而不自然的紧张中解脱了出来。“这下一切都会顺利了。”他想。他押了一小笔，想以此表明自己并非庄家之敌，同他对赌不过是走个过场。……他赢了，因为他手里有八点；接着他才发现，自己押出去的钞票面额比原先想的大得多。于是他把赌注连同赢头一齐押上，再试一把。他摸到一张K和一张五。凡是手里拿着五点，他从不买牌，这条规矩在他心里根深蒂固，以致当人家要他答“要”还是“不要”时，他索性一声不吭。
 
-"您要牌吗？"——恍惚之间，他听见了这样一句话。那是一个低沉而带有强制力的嗓音说出的，语调近乎威胁。奇怪的是，在他听来，这话音仿佛正是从"济南府"三个音节所射向的那个目标——他身后上方的那一点——发出来的。
+“您要牌吗？”——恍惚之间，他听见了这样一句话。那是一个低沉而带有强制力的嗓音说出的，语调近乎威胁。奇怪的是，在他听来，这话音仿佛正是从“济南府”三个音节所射向的那个目标——他身后上方的那一点——发出来的。
 
 ===Original===
 Then he whispered hesitatingly, “Please!” and at the same instant he seemed to dissociate himself inwardly from this decision, but it was too late. He had drawn a five, and that, added to the cards he held, totalled more than twenty-one and made his hand worthless.
@@ -1058,13 +1052,13 @@ The banker’s hand showed a queen and a four, and as he had taken no other card
 The hasty ejaculation astonished Wenk. He turned round again, trying to penetrate the obscurity; then he grew uneasy, and at the same time he seemed to feel the beating of wings above his eyes. Yes, they were wings, and he himself was in a birdcage. And now a seven was dealt him. “That’s no good,” something seemed to say to him, although it was almost certain to win. But Wenk resisted the suggestion, and said distinctly, “No other card for me!” It seemed as if it were almost death to him to have to utter these words.﻿ ﻿… He felt as if lightning-stabs were compelling him to close his eyes. Then in the last struggle of his will against his unnatural weariness he saw the Professor’s hand resting on the cards. It pressed the upper one with a slight trembling movement, in evident desire of giving it him, and it seemed as if a secret and burning stream passed from this hand to him, seeking to *compel* him to take the card, although he had already declined it.
 
 ===Chinese===
-于是他迟疑地低声道："请给牌！"就在这一瞬间，他内心里仿佛又同这个决定割裂开来，可是太迟了。他摸到一张五，加上手里原有的牌，总点数超过了二十一点，这一手成了废牌。
+于是他迟疑地低声道：“请给牌！”就在这一瞬间，他内心里仿佛又同这个决定割裂开来，可是太迟了。他摸到一张五，加上手里原有的牌，总点数超过了二十一点，这一手成了废牌。
 
 庄家的牌面是一张Q和一张四；他不再另要牌，赢了这一局。
 
-"那位外省阔佬输钱了！"一个女人的声音说。
+“那位外省阔佬输钱了！”一个女人的声音说。
 
-这声脱口而出的惊呼令文克愕然。他又回过头去，想看透那片昏暗；随即他不安起来，同时又仿佛感到有翅膀在自己眼睛上方扑动。是的，那是翅膀，而他本人正身处一只鸟笼之中。这时一张七发到了他面前。"这张不妙。"仿佛有什么在对他这么说，尽管这牌几乎稳赢。但文克抵抗住了这个暗示，一字一句地说道："我不要再要牌了！"说这几个字，他几乎觉得要耗尽性命。……他感到仿佛有一道道闪电刺来，逼他闭上眼睛。随后，在意志对抗那反常疲惫的最后一搏中，他看见教授的那只手正搭在牌上。那只手带着微微的颤动按住最上面的一张，分明是想把牌递给他；仿佛有一道隐秘而灼热的潜流从这只手传到他身上，竭力*迫使*他把牌接过去，尽管他已经拒绝了。
+这声脱口而出的惊呼令文克愕然。他又回过头去，想看透那片昏暗；随即他不安起来，同时又仿佛感到有翅膀在自己眼睛上方扑动。是的，那是翅膀，而他本人正身处一只鸟笼之中。这时一张七发到了他面前。“这张不妙。”仿佛有什么在对他这么说，尽管这牌几乎稳赢。但文克抵抗住了这个暗示，一字一句地说道：“我不要再要牌了！”说这几个字，他几乎觉得要耗尽性命。……他感到仿佛有一道道闪电刺来，逼他闭上眼睛。随后，在意志对抗那反常疲惫的最后一搏中，他看见教授的那只手正搭在牌上。那只手带着微微的颤动按住最上面的一张，分明是想把牌递给他；仿佛有一道隐秘而灼热的潜流从这只手传到他身上，竭力*迫使*他把牌接过去，尽管他已经拒绝了。
 
 ===Original===
 Recognizing this, he was suddenly wide awake. It seemed as if the chains destined to fetter his soul had fallen from before him, and he now faced the Professor fearlessly, seized with an incomprehensible and strangely earnest misgiving with regard to him. He was tempted to spring up and beat the beckoning fingers away from the card.
@@ -1080,11 +1074,11 @@ His earlier misgivings returned. He rose quickly and pushed his way through the 
 ===Chinese===
 认出这一点，他霍然完全清醒了。仿佛那副要来禁锢他灵魂的锁链已在他面前散落，此刻他毫无惧色地面对着教授，心里生出一种难以名状、异乎寻常的郑重戒惧。他几乎要跳起来，把那几根招引的手指从牌上打落。
 
-"您要牌吗？"那低沉而严厉的嗓音又响了，像在下命令。这正是他方才从身后听到过的声音。于是文克以一种异乎寻常的高声，坚决而愤然地说道："不，我已经拒绝过了！"
+“您要牌吗？”那低沉而严厉的嗓音又响了，像在下命令。这正是他方才从身后听到过的声音。于是文克以一种异乎寻常的高声，坚决而愤然地说道：“不，我已经拒绝过了！”
 
 镜片后面那双大眼睛凝然不动，逼视了他一秒钟，随即缩了回去，如同猛犬遇上更强大的进袭者。老绅士微微前倾，要了一杯掺水白兰地，不多一会儿便请求准许他放弃庄家之位、退出牌局。他说自己突然感到不适。……
 
-众人都围着他忙作一团，他的座位四周挤满了人，文克却仍坐在自己的椅子上。他心里琢磨着，自己方才那段小小的经历与老绅士这场晕厥之间有何关联。它们当真有牵连吗？他觉得自己仿佛对教授的虚脱负有责任。似乎他在潜意识里同教授较量了一场，这场晕倒便是两人角力的结果。他正思量怎样才能帮上忙，便伸手到马甲口袋里，摸出自己那小瓶嗅盐。他拔开瓶塞，隔着人递过去，说道："这嗅盐也许管用？我刚刚……"却惊愕地发现，老绅士早已离去。
+众人都围着他忙作一团，他的座位四周挤满了人，文克却仍坐在自己的椅子上。他心里琢磨着，自己方才那段小小的经历与老绅士这场晕厥之间有何关联。它们当真有牵连吗？他觉得自己仿佛对教授的虚脱负有责任。似乎他在潜意识里同教授较量了一场，这场晕倒便是两人角力的结果。他正思量怎样才能帮上忙，便伸手到马甲口袋里，摸出自己那小瓶嗅盐。他拔开瓶塞，隔着人递过去，说道：“这嗅盐也许管用？我刚刚……”却惊愕地发现，老绅士早已离去。
 
 先前那阵疑惧又回来了。他霍然起身，从人群中挤出去。他想追上那个人，把他带回来。有人突然拦住他，说着些莫名其妙的话，仿佛教授的境况该由他文克负责；可文克的手已伸向胸前口袋里的左轮手枪。卡拉·卡罗扎朝他迎面走来；他仓促把她推到一旁，连带着也推开了拦他的那个人。然后他用腾出来的那只手猛力挣脱对方钳住的手，疾步奔向那条充当昏暗侧门的走廊。他一进走廊便听见身后有脚步声，忙加快脚步，穿出去后随手带上门，很快便到了停着汽车的侧街上。
 
@@ -1096,7 +1090,7 @@ They flew after it. It was a large and powerful car, but as it was still early i
 He waited till the light signalled where the lift had stopped, and saw it was on the first floor; then he rang for it to descend.
 
 ===Chinese===
-借着一盏提灯的光亮，他看见那位老绅士——腰也不弯了，背也不驼了——正迈着急促而有力的步子走向一辆汽车，眼看就要登车。他看见自己的司机正把车靠向路缘，便低声唤道："跟上那辆车！"
+借着一盏提灯的光亮，他看见那位老绅士——腰也不弯了，背也不驼了——正迈着急促而有力的步子走向一辆汽车，眼看就要登车。他看见自己的司机正把车靠向路缘，便低声唤道：“跟上那辆车！”
 
 他们飞驰着追了上去。那是一辆宽大而马力强劲的汽车，但夜色尚早，路上车马正多，它开不出全速，因此他们紧咬在后面。不多时，两辆车便汇入从一家剧场散出的一股汽车与出租车的洪流，文克得以不动声色、不启疑窦地一路追到宫殿饭店（Palace Hotel）。教授的车在饭店门前停下，文克的车还没停稳，他已看见那人急匆匆跨进门厅。那人飞快地朝四周扫了一眼。文克急忙跟上去，恰好裹进进门的人流里，人流遮住了他的身形。他看见教授在饭店服务台前迅速拆开一封电报读了起来；趁他读电报的工夫，文克得以挑中一个便于观察的有利位置。就这样，他看见老绅士的目光离开电报，贼也似的朝四下里溜了一眼，随即快步走向电梯，拉开门，消失在里面；而文克早已注意到，电梯里坐着一名司梯的侍者。
 
@@ -1114,13 +1108,13 @@ He waited till the light signalled where the lift had stopped, and saw it was on
 He went back, an unusual idea having occurred to him. He would knock at the door and ask the old gentleman whether he had recovered from his indisposition, and then take him unawares, for he felt he had enough to go upon to arrest him. The idea seemed to him both a bold and promising one, but when he stood in front of No. 10 again, he saw that the shoes outside the door were women’s shoes, and he gave up the thought. Then he went downstairs and asked to see the hotel manager. He showed him the necessary credentials and asked about the gentleman in No. 10. The hotel list was brought.
 
 ===Chinese===
-"到二楼！"他对那侍者说，两人单独上了楼。
+“到二楼！”他对那侍者说，两人单独上了楼。
 
-"刚才上去的，是不是15 号房的那位先生？"他问。
+“刚才上去的，是不是15 号房的那位先生？”他问。
 
-"不是，先生；是10 号房的那位荷兰教授。"
+“不是，先生；是10 号房的那位荷兰教授。”
 
-"啊，那准是我看走眼了。"他说，"谢谢你。"说罢便顺着走廊缓缓走去。他走到10 号房门前，在那里逗留了片刻，又往前走，忽听得一扇门开了，便回头看去。那可能就是10 号房的门。他停下脚，弯下身摆弄鞋带，等到听见门又关上，才转过身来。这时他看见，10 号房门前的地垫上摆着一双鞋。
+“啊，那准是我看走眼了。”他说，“谢谢你。”说罢便顺着走廊缓缓走去。他走到10 号房门前，在那里逗留了片刻，又往前走，忽听得一扇门开了，便回头看去。那可能就是10 号房的门。他停下脚，弯下身摆弄鞋带，等到听见门又关上，才转过身来。这时他看见，10 号房门前的地垫上摆着一双鞋。
 
 他折了回去，心里冒出一个不寻常的主意。他要敲开房门，问问老绅士贵体是否安好，然后乘其不备将他拿下，因为他觉得，要逮捕此人，自己手里的凭据已经够了。这主意在他看来既大胆又有胜算，可等他再站到10 号房门前，却发现门外那双鞋是女人穿的，便打消了这个念头。于是他下楼，求见饭店经理。他出示了必要的证件，打听10 号房的那位先生。住客名册取来了。
 
@@ -1138,17 +1132,17 @@ He went back, an unusual idea having occurred to him. He would knock at the door
 “Well, I can only say that this guest, in spite of his size, has uncommonly small feet.”
 
 ===Chinese===
-"先生您瞧，10 号房住的是格罗特教授（Professor Grote），海牙来的。"
+“先生您瞧，10 号房住的是格罗特教授（Professor Grote），海牙来的。”
 
-"照你们的登记簿，他是一个人住在这里。"
+“照你们的登记簿，他是一个人住在这里。”
 
-"是的，长官。"
+“是的，长官。”
 
-"他在这里总是一个人，还是时不时有个女伴同住？"
+“他在这里总是一个人，还是时不时有个女伴同住？”
 
-"这种事我们是不容许的，长官。对住客的名声体面，我们查得非常严。"
+“这种事我们是不容许的，长官。对住客的名声体面，我们查得非常严。”
 
-"那么我只能说，这位客人虽然身量高大，那双脚却小得出奇。"
+“那么我只能说，这位客人虽然身量高大，那双脚却小得出奇。”
 
 ===Original===
 “What does your honour mean by that?”
@@ -1160,13 +1154,13 @@ He went back, an unusual idea having occurred to him. He would knock at the door
 “Well, come with me, my good fellow, and see for yourself.”
 
 ===Chinese===
-"长官这话是什么意思？"
+“长官这话是什么意思？”
 
-"他穿的是女人的鞋。"
+“他穿的是女人的鞋。”
 
-"哎呀，先生，您这是说笑吧。"
+“哎呀，先生，您这是说笑吧。”
 
-"那好，跟我来，伙计，亲眼去看看。"
+“那好，跟我来，伙计，亲眼去看看。”
 
 ===Original===
 They went upstairs together. In front of No. 10 they saw a pair of elegant high-heeled shoes of the latest fashion.
@@ -1180,7 +1174,7 @@ He made the manager inquire who had left the hotel within the last ten minutes. 
 
 于是文克扳起左轮手枪的击锤，连敲门的礼数都省了，径直闯了进去。他迅速进入房间，饭店经理跟在身后。灯亮着，房间里却空无一人。两扇窗户都关着，相邻的浴室也没有窗户。文克搜了衣橱、床铺和抽屉，哪里都找不到一点踪迹。他急忙奔到街上，可那陌生人的汽车已经不见了。
 
-他让经理去查问，过去十分钟内有谁离开了饭店。"只有秘书先生出去过。"门房说。正在这时，那秘书从一道隔板后面走出来，正预备下班离店。经理惊异地打量着他。
+他让经理去查问，过去十分钟内有谁离开了饭店。“只有秘书先生出去过。”门房说。正在这时，那秘书从一道隔板后面走出来，正预备下班离店。经理惊异地打量着他。
 
 ===Original===
 “You here again! You only left a few minutes ago.”
@@ -1194,15 +1188,15 @@ On his homeward way, and after he reached his chambers, Wenk thought over all he
 Moreover, he grew drowsy and it seemed to him as if he had to recover from some more than ordinary fatigue which he had undergone in the course of the day. He began to undress, and a lassitude, almost like that caused by the loss of blood, overcame him. That feeling of an inward lightness of body which had seemed so comfortable when he recalled it at the close of their contest, the nervous tension after the last occurrence, together with the sensation of faintness, now took possession of him entirely. He yielded to it and fell asleep before he had quite finished undressing. In his dream it seemed as if a mysterious and magic castle had been built up all round him, and he knew that if he could interpret the three syllables “Tsi-nan-fu,” or locate that hole in the wall whither The Hague professor’s voice projected them, he would find the key to unlock the door of the enchanted castle.
 
 ===Chinese===
-"你怎么又在这儿！你几分钟前刚走的。"
+“你怎么又在这儿！你几分钟前刚走的。”
 
-"*我*走了？我一直在办公室里待到这会儿。"那名职员答道。
+“*我*走了？我一直在办公室里待到这会儿。”那名职员答道。
 
 到这时，文克把该知道的都弄清楚了，这桩怪事也得到了圆满解释。为了乔装改扮，那个失踪的人事先备下了一位在饭店里人尽皆知者的行头。他在门口摆了一双女鞋，因为他料定——而且料得一点不错——追捕的人进房之前，必定会折回服务台去查问这双女人鞋的蹊跷，而这段工夫就被他充分利用了。文克明白，自己面对的是一个首屈一指的犯罪大脑。那人行事手法之娴熟令他骇然。这立刻让他想起施拉姆餐馆那个金发陌生人的行径，还有赫尔的那位巴林先生。
 
 归途之上，回到寓所之后，文克把所知的一切关于那个蓄须金发男子的情形在脑子里过了一遍，想拿来同教授留给他的印象做个比较。可是奇怪，尽管关于施拉姆餐馆那个赌徒的诸多细节在他脑海里刻得又深又牢、无法磨灭，他对教授的印象却摇曳模糊，虽然不过一个钟头之前他才同此人打过照面。
 
-不仅如此，他还困倦起来，仿佛需要从这一日里一场超乎寻常的劳乏中恢复过来。他开始宽衣，一阵近乎失血后的虚弱感攫住了他。那种体内轻飘飘的感觉——先前回想起两人较量收场时还觉得无比舒坦的那种感觉——连同最后一幕之后的神经紧张和眩晕之感，此刻把他整个人都占据了。他任其摆布，衣服还没脱完便睡着了。梦里，仿佛有一座神秘魔幻的城堡在他四周拔地而起；他知道，只要能破译"济南府"这三个音节，或是找到海牙教授的嗓音把它们投掷进去的那处墙洞，他就能找到开启这座魔堡之门的钥匙。
+不仅如此，他还困倦起来，仿佛需要从这一日里一场超乎寻常的劳乏中恢复过来。他开始宽衣，一阵近乎失血后的虚弱感攫住了他。那种体内轻飘飘的感觉——先前回想起两人较量收场时还觉得无比舒坦的那种感觉——连同最后一幕之后的神经紧张和眩晕之感，此刻把他整个人都占据了。他任其摆布，衣服还没脱完便睡着了。梦里，仿佛有一座神秘魔幻的城堡在他四周拔地而起；他知道，只要能破译“济南府”这三个音节，或是找到海牙教授的嗓音把它们投掷进去的那处墙洞，他就能找到开启这座魔堡之门的钥匙。
 
 ## V / 五
 
@@ -1288,7 +1282,7 @@ For some few seconds he lay on the floor of the car, with occasional gleams of c
 
 果然有蹊跷！“方才他还是个哑巴，现在却能说话了。”文克心中暗想，“先前这是一辆私人汽车，现在却像出租车一般揽客营业。这么冲鼻的到底是什么气味？”他的鼻孔和眼皮火烧火燎起来。
 
-为了辨明这是什么气味，文克深深吸了一两口气。接着他想打开车窗，因为这气味已令他无法忍受。这到底的是什么味儿？他抬起手臂，却发现手臂抬不到位；它不听他的使唤了。就在同一瞬间，仿佛一块沉重的压板压上了他的双眼。随即，恐惧像烧红的铁钳般攫住了他。他再也无力抵抗，狂怒地吼叫起来，扑倒下去，用脚去踹车门的把手，却怎么也找不着它。
+为了辨明这是什么气味，文克深深吸了一两口气。接着他想打开车窗，因为这气味已令他无法忍受。这到底是什么味儿？他抬起手臂，却发现手臂抬不到位；它不听他的使唤了。就在同一瞬间，仿佛一块沉重的压板压上了他的双眼。随即，恐惧像烧红的铁钳般攫住了他。他再也无力抵抗，狂怒地吼叫起来，扑倒下去，用脚去踹车门的把手，却怎么也找不着它。
 
 有那么几秒钟，他躺在车厢的地板上，意识时时闪过几线微光。随后这些微光也终于熄灭，彻底的失去知觉吞没了他，而汽车仍在街头继续着它的狂奔。
 
@@ -1369,8 +1363,6 @@ And Cara Carozza gathered her disguising garments about her and went away in gri
 “没辙了。他的意志就像一柄大锤，别去顶撞它。回头见！我得追他去了。”
 
 卡拉·卡罗扎裹紧她那一身伪装的衣裳，悲悲切切地走开了，垂头丧气、心事重重，为了他去牺牲自己。
-
----
 
 ===Original===
 “Where are we?” inquired Mabuse through the speaking-tube.
@@ -2026,7 +2018,7 @@ He flung the vessel down, shattering it in pieces, and with the fragments he thr
 “A thousand women and five hundred men,” shouted Mabuse.
 
 ===Chinese===
-“还有你，文克大人！慕尼黑的一位检察官！你的记事本！竟是*你*向刑事调查部发号施令，好大的威风！且稍待片刻，我的好先生！我们先从赫尔先生开刀，他是头一个……（喝呀，施佩里，你不会喝吗，你这可怜的乡巴佬，喝；照我这样喝！）我想想——赫尔，对了，埃德加·赫尔，34，胡贝图斯大街。把他除掉，他排头一个。乔治会去料理，你可以帮衬他。卡罗扎姑娘能想出办法。去找你们的同伙。写下来，这是……亲王的命令。（现在就喝下去！）亲王的命令，写下没有？你问是哪位亲王？那位亲王，锡托波马尔的皇帝，在南巴西。他口中一个字，一千个女人便浴血倒地，五百个男人便废作无能。单单一个字，一座大厦便摇摇欲坠！别讪笑，你这蠢货，不然我就用这大酒杯砸出你的脑浆来！”
+“还有你，文克大人！慕尼黑的一位检察官！你的记事本！竟是*你*向刑事调查部发号施令，好大的威风！且稍待片刻，我的好先生！我们先从赫尔先生开刀，他是头一个……（喝呀，施佩里，你不会喝吗，你这可怜的乡巴佬，喝；照我这样喝！）我想想——赫尔，对了，埃德加·赫尔，胡贝图斯大街34号。把他除掉，他排头一个。乔治会去料理，你可以帮衬他。卡罗扎姑娘能想出办法。去找你们的同伙。写下来，这是……亲王的命令。（现在就喝下去！）亲王的命令，写下没有？你问是哪位亲王？那位亲王，锡托波马尔的皇帝，在南巴西。他口中一个字，一千个女人便浴血倒地，五百个男人便废作无能。单单一个字，一座大厦便摇摇欲坠！别讪笑，你这蠢货，不然我就用这大酒杯砸出你的脑浆来！”
 
 他把酒杯掼在地上，摔了个粉碎，又抓起碎片威胁施佩里。
 
@@ -2044,7 +2036,7 @@ When he came into the dining-room again next morning, Spoerri was sitting there.
 “Show me your notes!” he ordered in a harsh voice. He ran through them quickly, found Hull’s address traced in drunken characters, and returned the book to Spoerri. “That’s all right,” said he, and Spoerri fawned upon him like a cur watching to avoid a kick.
 
 ===Chinese===
-“博士。”施佩里迟疑地说，一面同正淹没他神智的醉意搏斗着，“我没有听见；我不认识这个赫尔。*我*拿他怎么办？34，胡贝图斯大街。……您当真是对*我*说吗，博士？”
+“博士。”施佩里迟疑地说，一面同正淹没他神智的醉意搏斗着，“我没有听见；我不认识这个赫尔。*我*拿他怎么办？胡贝图斯大街34号。……您当真是对*我*说吗，博士？”
 
 这时马布斯虽然醉着，却猛地直起了身。“对，就是你！”他吼雷似的说，随即一记重拳打在施佩里的额头上，把他打得不省人事，直挺挺倒在地板上。“我去睡了，乔治。”他怒不可遏地喊道。他撇下施佩里就地躺着，自己走了出去。
 
@@ -2110,7 +2102,7 @@ Thinking thus, Wenk reached the highroad, only half-conscious of his resolve to 
 
 他霍然起身，挪步走开，人却仍是昏昏沉沉，只得蹦跳几下，让身上生出点暖意来。现在是什么时候了？他伸手摸表，表不在了，于是急忙把口袋挨个翻了一遍。钱袋没了；记事簿和公务笔记本也一同不见了。他落到了窃贼的手里。奇怪的是，他怎么竟能逃得性命？
 
-接着，一阵恐惧突然攫住了他。他双手抱头，咬紧牙关，竭力压下心头的绝望。笔记本不见了，而那里面记着地址、报告、情报、资料、各种各样的计划。……他最先想起的，就是扉页那一页——赫尔一案在那里写得一清二楚。……此刻文克只顾埋头匆匆向前赶。要是能把笔记本找回来就好了！他一路狂奔，直到上气不接下气才停住，自问道："我该怎么办？去最近的火车站吗？可现在几点了？也许一点，也许五点。我怎么知道？头班车又要等到什么时候？说不定得在一座大门紧闭的火车站前干等四个钟头，甚至五个钟头！"随即他又想到，若是去惊动城堡里的什么人，自己就得受一番盘问。不，那没有好处。要不要为此大闹一场？明摆着，那司机是奉金发陌生人之命行事。那家伙究竟是真的识破了他的乔装、事先布置得这样周密巧妙呢，还是说，凡是形迹可疑的人，一律先要这样试探一番，不过是他们的惯技？会不会只是单纯的盗窃，那本子不过是顺手误拿的？他明白了，自己坐上坐垫的时候必定是放出了瓦斯——他上车时车里本来没有瓦斯。那么说，那是事先安排好的。不，也不对。有个法子既更简单又更稳妥：司机坐在自己的座位上就能打开瓦斯阀门。自然就是这么回事。
+接着，一阵恐惧突然攫住了他。他双手抱头，咬紧牙关，竭力压下心头的绝望。笔记本不见了，而那里面记着地址、报告、情报、资料、各种各样的计划。……他最先想起的，就是扉页那一页——赫尔一案在那里写得一清二楚。……此刻文克只顾埋头匆匆向前赶。要是能把笔记本找回来就好了！他一路狂奔，直到上气不接下气才停住，自问道：“我该怎么办？去最近的火车站吗？可现在几点了？也许一点，也许五点。我怎么知道？头班车又要等到什么时候？说不定得在一座大门紧闭的火车站前干等四个钟头，甚至五个钟头！”随即他又想到，若是去惊动城堡里的什么人，自己就得受一番盘问。不，那没有好处。要不要为此大闹一场？明摆着，那司机是奉金发陌生人之命行事。那家伙究竟是真的识破了他的乔装、事先布置得这样周密巧妙呢，还是说，凡是形迹可疑的人，一律先要这样试探一番，不过是他们的惯技？会不会只是单纯的盗窃，那本子不过是顺手误拿的？他明白了，自己坐上坐垫的时候必定是放出了瓦斯——他上车时车里本来没有瓦斯。那么说，那是事先安排好的。不，也不对。有个法子既更简单又更稳妥：司机坐在自己的座位上就能打开瓦斯阀门。自然就是这么回事。
 
 这样一路想着，文克走上了公路，才半清醒地意识到自己已打定主意徒步走去慕尼黑。他竭力快走，却不时得停下来，等那一阵眩晕过去。那必定是瓦斯的作用。那会是种什么瓦斯，见效这样快，害处却这样小？他的仇家满可以同样轻易地用一种致命的瓦斯，那样就能把他干脆除掉。他们为什么只用一种迷醉性的瓦斯？是要给他一个警告吗？
 
@@ -2144,11 +2136,11 @@ At once he thought of the lady whose strange and questionable escape he had assi
 ===Chinese===
 他立刻想到了那位女士，他曾协助过她那桩蹊跷而令人生疑的脱身。他驱车赶到施拉姆餐馆。不错，她果然在那里，但和往常一样，只是个看客。他在她身旁坐下。
 
-"您不下场玩玩吗，先生？"她问。
+“您不下场玩玩吗，先生？”她问。
 
-"不玩了，有您的榜样在前，看牌对我来说比打牌更有意思。"
+“不玩了，有您的榜样在前，看牌对我来说比打牌更有意思。”
 
-"看牌，"那位女士轻轻笑道，"由一位高级司法官员来进行的看牌，可不是什么好事……对打牌的人来说！"
+“看牌，”那位女士轻轻笑道，“由一位高级司法官员来进行的看牌，可不是什么好事……对打牌的人来说！”
 
 ===Original===
 Wenk had a slight suspicion that this was said with a double meaning, but whether mockingly or warningly he could not decide; in any case, it was said to serve the purpose of some other, who possibly was sitting there at play. Perhaps they worked secretly in partnership.
@@ -2166,11 +2158,11 @@ He said “the *other*,” and waited to see whether she would start, or twitch 
 
 他细细观察她，她却安安静静地闲坐着，一双明眸向四面八方逡巡。他试探着对她说：
 
-"您亲眼见过一位高级司法官员落进赌魔的罗网。他的管辖权，叫别的玩家伤脑筋呢！"
+“您亲眼见过一位高级司法官员落进赌魔的罗网。他的管辖权，叫别的玩家伤脑筋呢！”
 
-他说的正是"别的"二字，一面等着看她会不会惊跳起来，会不会神经质地抽动，或者给那位玩家递个什么暗号。可这些她一样都没有做，只是不动声色，含着友好的微笑领受了他的话。
+他说的正是“别的”二字，一面等着看她会不会惊跳起来，会不会神经质地抽动，或者给那位玩家递个什么暗号。可这些她一样都没有做，只是不动声色，含着友好的微笑领受了他的话。
 
-"她是个美丽的女人，"他想，"她身上藏着一股秘而不宣的后备力量。男人们为钱而赌，可要为这样一个女人去赌，才更配得上他们的男子气概。"
+“她是个美丽的女人，”他想，“她身上藏着一股秘而不宣的后备力量。男人们为钱而赌，可要为这样一个女人去赌，才更配得上他们的男子气概。”
 
 ===Original===
 After a few moments she leaned towards him, saying lightly and with a playful impressiveness:
@@ -2188,15 +2180,15 @@ After a few moments she leaned towards him, saying lightly and with a playful im
 ===Chinese===
 过了片刻，她朝他俯过身来，轻声说道，语气俏皮而意味深长：
 
-"巴施输得那么惨的那一回，我就在场！"
+“巴施输得那么惨的那一回，我就在场！”
 
-"我知道您在场。"文克说，语气又惊又疑。
+“我知道您在场。”文克说，语气又惊又疑。
 
-"那一晚您也在打牌。"
+“那一晚您也在打牌。”
 
-"不错，我在打牌。我刚刚招认过了！"
+“不错，我在打牌。我刚刚招认过了！”
 
-"啊，可我的意思是，那一晚您是*真*在打牌！头一个晚上，您同赫尔一起来的时候，您也入了局，可您并不是真打。而老教授在的那一晚呢——嗯，我说不太清，空气里总有些什么在扰动似的……不是吗？"她说着，转向他，那姿态温柔妩媚，全是女人的亲热劲儿。
+“啊，可我的意思是，那一晚您是*真*在打牌！头一个晚上，您同赫尔一起来的时候，您也入了局，可您并不是真打。而老教授在的那一晚呢——嗯，我说不太清，空气里总有些什么在扰动似的……不是吗？”她说着，转向他，那姿态温柔妩媚，全是女人的亲热劲儿。
 
 ===Original===
 Wenk was taken aback. He replied:
@@ -2212,13 +2204,13 @@ At last Wenk comprehended that she had recognized him, and his face showed his d
 ===Chinese===
 文克吃了一惊。他答道：
 
-"老教授在的那一晚？什么老教授？"
+“老教授在的那一晚？什么老教授？”
 
-"您扮成外省阔佬来的那一晚嘛。"她调皮地答道。
+“您扮成外省阔佬来的那一晚嘛。”她调皮地答道。
 
 到这时文克才明白，她认出了他；他脸上露出失望的神色，她却求他别把被识破这桩事放在心上。
 
-"您乔装得很好，"她说，"可我没法相信，在慕尼黑这里竟会有两只这样古怪的小猴子，蹲在同一棵樱桃树上，由中国珠宝匠用一颗紫水晶那么巧妙地变出来。头一回看见那枚戒指，夹在两侧愚蠢的钻石中间、戴在愚蠢的手指上，我就满心欢喜地注意到了它。"
+“您乔装得很好，”她说，“可我没法相信，在慕尼黑这里竟会有两只这样古怪的小猴子，蹲在同一棵樱桃树上，由中国珠宝匠用一颗紫水晶那么巧妙地变出来。头一回看见那枚戒指，夹在两侧愚蠢的钻石中间、戴在愚蠢的手指上，我就满心欢喜地注意到了它。”
 
 ===Original===
 Wenk looked at her, awaiting something more. Who could she be?
@@ -2236,15 +2228,15 @@ Wenk looked at her, awaiting something more. Who could she be?
 ===Chinese===
 文克望着她，等着下文。她能是什么人呢？
 
-"不管怎么说，我觉得奇怪的是，居然能有两个男人——即便是在我们这样的圈子里"——说到这里她扫了一眼牌桌——"多少还有点品味。……"
+“不管怎么说，我觉得奇怪的是，居然能有两个男人——即便是在我们这样的圈子里”——说到这里她扫了一眼牌桌——“多少还有点品味。……”
 
-"您的挖苦，"文克说着，接上了她的口风，"本不需要回答是或不是，因为您注意到了我的戒指、又如此准确地猜到它的来历，这本身就证明，您所属的圈子，跟您眼下混迹的这个圈子全然不同。"
+“您的挖苦，”文克说着，接上了她的口风，“本不需要回答是或不是，因为您注意到了我的戒指、又如此准确地猜到它的来历，这本身就证明，您所属的圈子，跟您眼下混迹的这个圈子全然不同。”
 
-"哦，我原本在一条开往亚洲各港的轮船上当女乘务员，可这场战争把我们的船和我们的行当都夺走了！"
+“哦，我原本在一条开往亚洲各港的轮船上当女乘务员，可这场战争把我们的船和我们的行当都夺走了！”
 
-"那恕我冒昧揣测一句：您从原先的行当里抽身的时候，给自己捞到了不小的好处吧？"
+“那恕我冒昧揣测一句：您从原先的行当里抽身的时候，给自己捞到了不小的好处吧？”
 
-"哦，我可不傻！"她笑着回敬。
+“哦，我可不傻！”她笑着回敬。
 
 ===Original===
 “There is nothing which it is more unnecessary to assure me of, Countess.”
@@ -2258,15 +2250,15 @@ Wenk laughed aloud.
 “Hush!” she said, in agitation.
 
 ===Chinese===
-"这一点最不必向我保证，伯爵夫人。"
+“这一点最不必向我保证，伯爵夫人。”
 
 美人眼里掠过一丝慌乱，她体内有什么不可察觉的东西似乎骤然凝住了。他莫非已经知道了她的身份，想跟她逗弄一番？他现在会不会把她在暗中出入这种地方的事张扬出去？
 
 文克朗声笑了。
 
-"再不然，莫非那块缀着冠冕的手帕，是从某位往亚洲各港去的伯爵夫人的行李箱里弄来的，就像夏洛克·福尔摩斯会推论的那样？不，亲爱的夫人，咱们两清了。今后混在凡人中间，你我行事都得更谨慎些。我会往手指上套一颗愚蠢的钻石，您呢，就在手帕上改用不带冠冕的花押字，伯爵夫人。……"
+“再不然，莫非那块缀着冠冕的手帕，是从某位往亚洲各港去的伯爵夫人的行李箱里弄来的，就像夏洛克·福尔摩斯会推论的那样？不，亲爱的夫人，咱们两清了。今后混在凡人中间，你我行事都得更谨慎些。我会往手指上套一颗愚蠢的钻石，您呢，就在手帕上改用不带冠冕的花押字，伯爵夫人。……”
 
-"嘘！"她激动地说。
+“嘘！”她激动地说。
 
 ===Original===
 “But even such precautions would serve no turn!”
@@ -2280,15 +2272,15 @@ Wenk laughed aloud.
 “At any rate, I need not have taken a circuitous route to Schramm’s!” she said laughingly.
 
 ===Chinese===
-"可连这样的小心也是白费！"
+“可连这样的小心也是白费！”
 
-"我不明白您的意思。"
+“我不明白您的意思。”
 
-"您这是逼着我说恭维话。我正苦苦寻找一个合适的说法，好让您明白我确信的一件事：您身上的'伯爵夫人'，是怎么也压不住的。"
+“您这是逼着我说恭维话。我正苦苦寻找一个合适的说法，好让您明白我确信的一件事：您身上的‘伯爵夫人’，是怎么也压不住的。”
 
-"他马上就要请我共进夜宵了。"她暗自想道。"他显然想开始一段风流韵事。"这念头让她觉得有趣。她纯粹是精力过剩才到这里来的，乔装改扮别无所求，只为解解闷，瞧，竟钓到了这样一条大鱼！
+“他马上就要请我共进夜宵了。”她暗自想道。“他显然想开始一段风流韵事。”这念头让她觉得有趣。她纯粹是精力过剩才到这里来的，乔装改扮别无所求，只为解解闷，瞧，竟钓到了这样一条大鱼！
 
-"不管怎么说，我原不必绕那么大的弯子到施拉姆餐馆来！"她笑着说。
+“不管怎么说，我原不必绕那么大的弯子到施拉姆餐馆来！”她笑着说。
 
 ===Original===
 At the gaming-table nothing sensational was going on. She decided to feint with him, and said sarcastically:
@@ -2304,13 +2296,13 @@ At the gaming-table nothing sensational was going on. She decided to feint with 
 ===Chinese===
 牌桌上没有什么刺激的场面。她决意跟他虚晃一枪，讥诮地说：
 
-"您把恭维话包装得跟您本人一样好，冯·文克先生。我只好照单收下，谁让它们攻了我个措手不及。"
+“您把恭维话包装得跟您本人一样好，冯·文克先生。我只好照单收下，谁让它们攻了我个措手不及。”
 
-"我不过是说，"文克坚持道，"从花押字上摘掉冠冕，并不能从您的额头上抹去高贵的印记。"
+“我不过是说，”文克坚持道，“从花押字上摘掉冠冕，并不能从您的额头上抹去高贵的印记。”
 
-"但愿您现在还在演戏！"
+“但愿您现在还在演戏！”
 
-"您是说我此刻正扮着一个读伤感小说读得如痴如醉的读者？随便怎么说都行，亲爱的夫人。……不过，一场想要转入正经话题的谈话，在这个地方进行，合适吗？"
+“您是说我此刻正扮着一个读伤感小说读得如痴如醉的读者？随便怎么说都行，亲爱的夫人。……不过，一场想要转入正经话题的谈话，在这个地方进行，合适吗？”
 
 ===Original===
 She answered, looking him up and down haughtily and deliberately: “Does that mean that you are inviting me to sup with you?”
@@ -2320,11 +2312,11 @@ She answered, looking him up and down haughtily and deliberately: “Does that m
 “What have you to offer me?” she asked in a frivolous tone; but Wenk seemed to find something real behind the thoughtless manner, and he answered intuitively, fearing defeat as soon as the words had left his lips:
 
 ===Chinese===
-她答话了，高傲而不动声色地把他上下打量了一番："您这是在请我共进夜宵吗？"
+她答话了，高傲而不动声色地把他上下打量了一番：“您这是在请我共进夜宵吗？”
 
-"那我是万万不敢的。"文克赶紧说，明白了她的意思。他看得出，她疑心他想跟她建立一段私情，而且料定他会按老套路用一顿香槟夜宵来开场。"现在，"他暗自盘算，"若要把她争取过来，我的行事就得既不欺骗她，又不遂了她的期待；她既认为已经把我猜透，我就绝不能让她生出高我一等的感觉。我不想被她当成个蠢货。手帕上的冠冕看样子货真价实，她也不是为钱而来——她从来不打牌。那么，她到这里来，必是为了在场的某个人，或是为了一场什么奇遇。要赢她到我这边来，我就必须证明自己比这里那个不为人知的吸引力更强大。"他这样推断着。
+“那我是万万不敢的。”文克赶紧说，明白了她的意思。他看得出，她疑心他想跟她建立一段私情，而且料定他会按老套路用一顿香槟夜宵来开场。“现在，”他暗自盘算，“若要把她争取过来，我的行事就得既不欺骗她，又不遂了她的期待；她既认为已经把我猜透，我就绝不能让她生出高我一等的感觉。我不想被她当成个蠢货。手帕上的冠冕看样子货真价实，她也不是为钱而来——她从来不打牌。那么，她到这里来，必是为了在场的某个人，或是为了一场什么奇遇。要赢她到我这边来，我就必须证明自己比这里那个不为人知的吸引力更强大。”他这样推断着。
 
-"您能给我什么呢？"她用轻浮的口气问；但文克似乎在这漫不经心的做派背后察觉到了几分真意，他凭直觉应道，话一出口便担心落败：
+“您能给我什么呢？”她用轻浮的口气问；但文克似乎在这漫不经心的做派背后察觉到了几分真意，他凭直觉应道，话一出口便担心落败：
 
 ===Original===
 “I can offer you a great adventure, a really great adventure!”
@@ -2338,15 +2330,15 @@ She answered, looking him up and down haughtily and deliberately: “Does that m
 “Shall I give you proofs? Last night I was decoyed into a car and left in the freezing cold lying on a bench in the Schleissheim Park, stupefied by gas. Today, but twenty-four hours later, I am aware that the man who did this, or ordered it to be done, is the same whom you saw playing recently as the old Professor, and that this same learned old fellow is also the sandy-bearded man to whom you saw Basch lose his money here.”
 
 ===Chinese===
-"我能给您一场大冒险，一场真正的大冒险！"
+“我能给您一场大冒险，一场真正的大冒险！”
 
-"同您一起？"她同样不假思索地接口道。"以情人的身份，还是以国家特工的身份？"
+“同您一起？”她同样不假思索地接口道。“以情人的身份，还是以国家特工的身份？”
 
-"同我一起——以侦探的身份！"
+“同我一起——以侦探的身份！”
 
-"您*行*吗？"她鄙夷地问。
+“您*行*吗？”她鄙夷地问。
 
-"要我拿证据给您看吗？昨天夜里，我被人诱进一辆汽车，被瓦斯迷倒，扔在施莱斯海姆公园的长椅上挨冻。今天，不过二十四小时之后，我已经知道，干出这件事、或是下令干这件事的人，正是您前不久见过的那个扮作老教授打牌的人；而这位博学的老先生，也就是您亲眼看着巴施在这里把钱输给他的那个沙色胡须的男人。"
+“要我拿证据给您看吗？昨天夜里，我被人诱进一辆汽车，被瓦斯迷倒，扔在施莱斯海姆公园的长椅上挨冻。今天，不过二十四小时之后，我已经知道，干出这件事、或是下令干这件事的人，正是您前不久见过的那个扮作老教授打牌的人；而这位博学的老先生，也就是您亲眼看着巴施在这里把钱输给他的那个沙色胡须的男人。”
 
 ===Original===
 “Is that true?” she asked in a serious tone.
@@ -2362,17 +2354,17 @@ She answered, looking him up and down haughtily and deliberately: “Does that m
 “To help me find this man, from whom others must be rescued.”
 
 ===Chinese===
-"这是真的？"她正色问道。
+“这是真的？”她正色问道。
 
-"千真万确。"
+“千真万确。”
 
-"那个……留着微红胡须的……在那边……坐过的男人？"
+“那个……留着微红胡须的……在那边……坐过的男人？”
 
-"那个像一头猛兽似的坐在巴施对面的男人！"
+“那个像一头猛兽似的坐在巴施对面的男人！”
 
-"那我算什么……这件事跟我有什么相干？"
+“那我算什么……这件事跟我有什么相干？”
 
-"帮我找到这个人——还有别的人，正等着从这个人手里被救出去。"
+“帮我找到这个人——还有别的人，正等着从这个人手里被救出去。”
 
 ===Original===
 “I can’t help admiring him!”
@@ -2384,13 +2376,13 @@ She answered, looking him up and down haughtily and deliberately: “Does that m
 “Ah, now I understand you, dear lady. Listen. Not more really human or greater, for power is power. One display of it cannot be measured by another; it is only its essence we can judge. Everything is human, the good as well as the bad. Evil forces only reap their advantage through the destruction of good ones, and this advantage is for the destroyer alone. The forces of good benefit all without yielding their possessor that gross material gain which he who practises evil strives to attain. Which is the nobler? That is what you must ask yourself, and if there is an exuberance of energy in your temperament which you cannot make use of in the class of society to which you belong, and yet do not desire to keep inactive.﻿ ﻿… However, these people are beginning to notice our talk. I expect the blond has his spies everywhere. Allow me to take leave of you and request an opportunity of continuing this conversation.”
 
 ===Chinese===
-"我忍不住佩服他！"
+“我忍不住佩服他！”
 
-"我并没有贬低他的力量，可是有的力量，它的影响是恶的。"
+“我并没有贬低他的力量，可是有的力量，它的影响是恶的。”
 
-"可它们比那些称作善的力量更真实、更有人性，也更伟大！"她喊道；她那少女般纤细年轻的胸脯起伏着，迎面望着文克。
+“可它们比那些称作善的力量更真实、更有人性，也更伟大！”她喊道；她那少女般纤细年轻的胸脯起伏着，迎面望着文克。
 
-"啊，现在我明白您了，亲爱的夫人。听着。谈不上更真实、更有人性，也谈不上更伟大，因为力量就是力量。力量的一种施展无法拿另一种来度量；我们所能评判的，只有它的本质。一切都是人性的，善也罢，恶也罢。邪恶的力量只有通过摧毁善的力量才能收获它的好处，而这好处只归毁灭者一人。善的力量造福众人，却不给它的拥有者带来那种种行恶之徒拼命追求的粗鄙的物质收益。哪一种更高贵？这是您必须自问的。倘若您的天性里有一股过剩的精力，在您所属的社会阶层里无从施展，而您又不甘让它闲置。……不过，这些人开始注意我们的谈话了。我看那金发家伙到处都安插着眼线。请容我告辞，并请您给我一个继续这次谈话的机会。"
+“啊，现在我明白您了，亲爱的夫人。听着。谈不上更真实、更有人性，也谈不上更伟大，因为力量就是力量。力量的一种施展无法拿另一种来度量；我们所能评判的，只有它的本质。一切都是人性的，善也罢，恶也罢。邪恶的力量只有通过摧毁善的力量才能收获它的好处，而这好处只归毁灭者一人。善的力量造福众人，却不给它的拥有者带来那种种行恶之徒拼命追求的粗鄙的物质收益。哪一种更高贵？这是您必须自问的。倘若您的天性里有一股过剩的精力，在您所属的社会阶层里无从施展，而您又不甘让它闲置。……不过，这些人开始注意我们的谈话了。我看那金发家伙到处都安插着眼线。请容我告辞，并请您给我一个继续这次谈话的机会。”
 
 ===Original===
 “Come and see me tomorrow; come at teatime please. Ask for Countess Told, at Tutzing.”
@@ -2400,13 +2392,11 @@ She gave him her hand. Wenk, to whom her name supplied the clue to that mysterio
 Left to herself, the Countess reflected: “We women have no imagination. I was looking for an adventure among these gamblers absorbed in their play, and when it presented itself I imagined it was but an intrigue. But *this* is a man, indeed! He devotes his life to his task, and no man can give more than his life, and there is nothing greater or more beautiful than life. If only I had the chance of doing likewise!” She resolved to follow Wenk’s leading and do all that she could to help him.
 
 ===Chinese===
-"明天来看我吧；请下午茶的时候来。到图青找托尔德伯爵夫人。"
+“明天来看我吧；请下午茶的时候来。到图青找托尔德伯爵夫人。”
 
 她向他伸出手。她的名字为文克解开了一个疑团——那回托尔德伯爵进屋时，她那场神秘的出逃。他吻了吻她纤细的手指，一时间沉醉于她的魅力与美貌之中，心里玩味着一个荒唐的念头：抛下对罪犯的追猎，转而追求这个女人。他带着这些念头道了别。
 
-只剩下自己一人时，伯爵夫人思忖道："我们女人没有想象力。我到这些沉迷于牌局的赌徒中间寻找一场奇遇，奇遇当真来了，我却只当它是一段私情。可是*这才*是一个真正的男人！他把生命奉献给自己的事业，而一个人至多献出生命，再没有比生命更伟大、更美好的东西了。但愿我也有机会这样做！"她决意听从文克的引领，尽其所能帮助他。
-
----
+只剩下自己一人时，伯爵夫人思忖道：“我们女人没有想象力。我到这些沉迷于牌局的赌徒中间寻找一场奇遇，奇遇当真来了，我却只当它是一段私情。可是*这才*是一个真正的男人！他把生命奉献给自己的事业，而一个人至多献出生命，再没有比生命更伟大、更美好的东西了。但愿我也有机会这样做！”她决意听从文克的引领，尽其所能帮助他。
 
 ===Original===
 Among his letters next morning Wenk noticed a small registered parcel. He opened it, to find his watch and his purse with the money intact. The notebook alone was missing, and on a card these words were typed:
@@ -2418,9 +2408,9 @@ Wenk was scarcely surprised. This man had thousands at stake; what were a few be
 ===Chinese===
 第二天早晨，在一堆信件里，文克注意到一个小小的挂号包裹。他拆开一看，里面是他的表和钱袋，分文未动。唯独笔记本不见了，附着一张卡片，打着这样几行字：
 
-> "我不是食尸鬼。我的手下误从您身上取走的东西，兹随函奉还。笔记本我留下了，因为里面的内容与我有关。——**巴林**"
+> “我不是食尸鬼。我的手下误从您身上取走的东西，兹随函奉还。笔记本我留下了，因为里面的内容与我有关。——**巴林**”
 
-文克几乎并不惊讶。这人干的是成千上万的营生；区区几百块寒酸小钱和一块金表，于他算得了什么？用不着这一手来让他相信，对方真正在意的正是他本人，尤其是他那本笔记本。他把表和钱袋收好，任由思绪在那个迷人的伯爵夫人身上流连。
+文克几乎并不惊讶。这人干的是成千上万的营生；区区几百块寒酸小钱和一块金表，于他算得了什么？用不着这一手来让他相信，对方真正在意的正是他本人，尤其是他那本笔记本。他把表和钱袋收好，任由思绪在那位迷人的伯爵夫人身上流连。
 
 ===Original===
 In the afternoon he was received at her house, a mansion sumptuously arranged, but in a style that offended Wenk, for since yesterday his ideas of the Countess had made considerable advance, and it would have been pleasant to find himself more in sympathy with her tastes than this home of hers evidenced.
@@ -2434,11 +2424,11 @@ The butler, the dark severity of whose livery was lightened by small silver butt
 ===Chinese===
 下午，他到她府上做客。宅邸陈设豪华，风格却让文克生厌，因为从昨天起，他对伯爵夫人的想法已经大有进展，倘若她的品位能比这座居所所显示的更与他相投，那本会是一件令人愉快的事。
 
-就在门厅里，四壁从头到尾画满了立体主义的图形，传统纹样被扭曲成种种怪形，层出不穷，这里一点那里一撇地溅着颜色，仿佛要给人造成一种印象：设计者有着怎样火热的性情。"你们是冰冷而无情的，"他暗自说道，"你们的本性这样斤斤计较、这样冷，你们中间哪怕少了一个人，其余人血管里也没有足够的热血去察觉他的消失？"
+就在门厅里，四壁从头到尾画满了立体主义的图形，传统纹样被扭曲成种种怪形，层出不穷，这里一点那里一撇地溅着颜色，仿佛要给人造成一种印象：设计者有着怎样火热的性情。“你们是冰冷而无情的，”他暗自说道，“你们的本性这样斤斤计较、这样冷，你们中间哪怕少了一个人，其余人血管里也没有足够的热血去察觉他的消失？”
 
 管家接过他的帽子和外套，进去向坐在茶桌旁的伯爵夫人通报；管家那一身深色制服的严峻，被小小的银纽扣和蓝色饰襟冲淡了几分。
 
-"我们单独待不了多久，"她说，"我丈夫五点钟回家。"
+“我们单独待不了多久，”她说，“我丈夫五点钟回家。”
 
 ===Original===
 But the decorations of the house had made Wenk feel unsympathetic, and before he answered he cast a hasty glance at the walls of the room. The Countess noticed it.
@@ -2452,11 +2442,11 @@ But the decorations of the house had made Wenk feel unsympathetic, and before he
 ===Chinese===
 可是这宅子的装饰已让文克心生疏离，他答话之前，先朝房间的四壁匆匆扫了一眼。伯爵夫人注意到了。
 
-"这全是我丈夫搞的，"她说，"在我看来简直丑陋不堪。画一个农夫，点几笔刚刷过漆的谷仓，然后告诉观者这是贝多芬的一首交响曲——这叫人怎么理解？不过，各人有各人的口味——莫非您也是个未来主义者？"
+“这全是我丈夫搞的，”她说，“在我看来简直丑陋不堪。画一个农夫，点几笔刚刷过漆的谷仓，然后告诉观者这是贝多芬的一首交响曲——这叫人怎么理解？不过，各人有各人的口味——莫非您也是个未来主义者？”
 
-"这我谈不上，"文克说，"不过照您的说法，仿佛唯有他们才算现代人。其实所有的人在内心深处说着同一种语言。我们表达自我的自由，只能来自个性！"
+“这我谈不上，”文克说，“不过照您的说法，仿佛唯有他们才算现代人。其实所有的人在内心深处说着同一种语言。我们表达自我的自由，只能来自个性！”
 
-"您想要自由？"夫人说，"您不就是自己的救赎吗？您的天职，您精力的付出，难道没有给您内在的自由吗？救赎从不来自外部！"
+“您想要自由？”夫人说，“您不就是自己的救赎吗？您的天职，您精力的付出，难道没有给您内在的自由吗？救赎从不来自外部！”
 
 ===Original===
 “That is quite true,” said Wenk simply; and the womanly image which had haunted him since yesterday, and which seemed to be lost on entering this house, once more returned to his mind. “It is really what we were talking of yesterday, this balance of the forces of good and evil, and I wanted to talk to you about that again today.”
@@ -2470,15 +2460,15 @@ Suddenly the butler, in his black livery, with its blue lappets and silver butto
 “My husband!” said the Countess to Wenk, fixing a steady and lingering glance on him, and as the Count came forward she introduced the two men.
 
 ===Chinese===
-"这话很对。"文克坦率地说。自昨天起一直萦绕在他心头的那幅女性形象——走进这座宅子时仿佛丢掉了——此刻又回到了他的脑海。"这正是我们昨天谈的，善与恶两种力量的平衡，今天我想就这个再同您谈谈。"
+“这话很对。”文克坦率地说。自昨天起一直萦绕在他心头的那幅女性形象——走进这座宅子时仿佛丢掉了——此刻又回到了他的脑海。“这正是我们昨天谈的，善与恶两种力量的平衡，今天我想就这个再同您谈谈。”
 
-"我没有理解错。"伯爵夫人答道，"我向您坦白，起初我以为您是在找一段私情，这念头让我觉得挺有趣，因为天知道，我在赌场里寻的是完全不同的东西。"
+“我没有理解错。”伯爵夫人答道，“我向您坦白，起初我以为您是在找一段私情，这念头让我觉得挺有趣，因为天知道，我在赌场里寻的是完全不同的东西。”
 
-"您要找的东西，我的事业里就有，伯爵夫人。"文克立刻接口道。
+“您要找的东西，我的事业里就有，伯爵夫人。”文克立刻接口道。
 
 忽然，那管家无声无息地出现了，黑制服，蓝饰襟，银纽扣，俯身对女主人低语了些什么。
 
-"我丈夫来了！"伯爵夫人对文克说，目光定定地、久久地盯住他；伯爵走上前来，她介绍了两位男士。
+“我丈夫来了！”伯爵夫人对文克说，目光定定地、久久地盯住他；伯爵走上前来，她介绍了两位男士。
 
 ===Original===
 Count Told was an extremely thin man, and gave an impression of excessive sprightliness. He was surprisingly young and very fashionably dressed. He gesticulated a good deal, and the movement of his hands gave prominence to a ring he wore, set with an unusual gem, such as Wenk had never before seen.
@@ -2496,7 +2486,7 @@ Thus Wenk was thinking to himself, unable to keep his eyes from the jewel.
 
 文克就这样出神地想着，眼睛离不开那颗宝石。
 
-"戴在我手上是稍大了些，"伯爵答道，竟应中了客人未出口的心思，"可这石头实在太……叫我怎么形容它的独特别致呢？这么说吧，它就像恩迪维安的一场朗诵会——您想必知道此人——这颗宝石正是他送我的，是他从彭德拉皮穆尔带回来的。"
+“戴在我手上是稍大了些，”伯爵答道，竟应中了客人未出口的心思，“可这石头实在太……叫我怎么形容它的独特别致呢？这么说吧，它就像恩迪维安的一场朗诵会——您想必知道此人——这颗宝石正是他送我的，是他从彭德拉皮穆尔带回来的。”
 
 ===Original===
 “Is he the fashionable jeweller nowadays?” asked Wenk, who seemed somewhat at sea.
@@ -2508,13 +2498,13 @@ Thus Wenk was thinking to himself, unable to keep his eyes from the jewel.
 “Peter Resch dedicated his rubbish to him, and that was enough for me,” was the Countess’s laughing retort.
 
 ===Chinese===
-"他是眼下走红的珠宝商吗？"文克问，显得有些摸不着头脑。
+“他是眼下走红的珠宝商吗？”文克问，显得有些摸不着头脑。
 
-"冯·文克先生，"伯爵夫人正色道，"恩迪维安是本季走红的年轻歌德。"说到这里她笑了。"不对！诗人恩迪维安这颗宝石，是在阿尔提墨克西斯二世的宫廷里领受的，用以代替他精神之父诗中的那只金杯……那首诗您知道——'别赠我金链'……他回到德国后宣布——很有点像教皇颁赐金玫瑰那样——这颗宝石将归他最热烈的崇拜者。结果选中的是我丈夫。他要是一开始就送给我，倒更好些。"
+“冯·文克先生，”伯爵夫人正色道，“恩迪维安是本季走红的年轻歌德。”说到这里她笑了。“不对！诗人恩迪维安这颗宝石，是在阿尔提墨克西斯二世的宫廷里领受的，用以代替他精神之父诗中的那只金杯……那首诗您知道——‘别赠我金链’……他回到德国后宣布——很有点像教皇颁赐金玫瑰那样——这颗宝石将归他最热烈的崇拜者。结果选中的是我丈夫。他要是一开始就送给我，倒更好些。”
 
-"你为什么不像我一样为他倾倒呢？"伯爵问，脸上带着愉快的微笑，说话时无限温柔地望着她。
+“你为什么不像我一样为他倾倒呢？”伯爵问，脸上带着愉快的微笑，说话时无限温柔地望着她。
 
-"彼得·雷施把自己那些破烂题献给了他，这对我来讲就足够了。"伯爵夫人笑着回敬。
+“彼得·雷施把自己那些破烂题献给了他，这对我来讲就足够了。”伯爵夫人笑着回敬。
 
 ===Original===
 “Pooh, Peter Resch, indeed!” said the Count. “He is one of the Impressionists who has arrived. By the way, dearest, I have got something new.”
@@ -2526,13 +2516,13 @@ Thus Wenk was thinking to himself, unable to keep his eyes from the jewel.
 The Countess replied, with apparent earnestness: “Thank Heaven, we do get a little further. If in the realm of music, too, genius had any prospect of renouncing the crash of sound when it desires to express itself, the world would soon be attaining its aim.”
 
 ===Chinese===
-"呸，还彼得·雷施呢！"伯爵说，"他是功成名就的印象派之一。对了，亲爱的，我又弄到一件新东西。"
+“呸，还彼得·雷施呢！”伯爵说，“他是功成名就的印象派之一。对了，亲爱的，我又弄到一件新东西。”
 
-"从珍妮弗画廊买的？"
+“从珍妮弗画廊买的？”
 
-"除了那儿，还能在别处弄到真正的画吗？好东西一点不剩。……而且人得到的是一种清晰、无可争议、直截了当的印象。艺术气质要是肯舍弃色彩就好了……那将是真正抽象思想的发端，是从一切需要借助他人意识来解读其所见之物中解脱出来的开端。"
+“除了那儿，还能在别处弄到真正的画吗？好东西一点不剩。……而且人得到的是一种清晰、无可争议、直截了当的印象。艺术气质要是肯舍弃色彩就好了……那将是真正抽象思想的发端，是从一切需要借助他人意识来解读其所见之物中解脱出来的开端。”
 
-伯爵夫人以貌似认真的口吻答道："谢天谢地，我们总算又前进了一点。倘若在音乐领域，天才也有望在想表达自己时舍弃那一片轰响，世界很快就要达到目的了。"
+伯爵夫人以貌似认真的口吻答道：“谢天谢地，我们总算又前进了一点。倘若在音乐领域，天才也有望在想表达自己时舍弃那一片轰响，世界很快就要达到目的了。”
 
 ===Original===
 The Count went on enthusiastically: “A sublime atmosphere of space﻿ ﻿… in two blues﻿ ﻿… which project into the cosmogony and play upon each other between storm and lightning.﻿ ﻿…
@@ -2549,14 +2539,14 @@ The conversation continued in this tone for awhile, and an hour later Wenk took 
  **Lucy Told**.
 
 ===Chinese===
-伯爵兴致勃勃地继续说："一种崇高的空间氛围……用两种蓝色……直投射进宇宙创生论里，在风暴与闪电之间彼此激荡。……"
+伯爵兴致勃勃地继续说：“一种崇高的空间氛围……用两种蓝色……直投射进宇宙创生论里，在风暴与闪电之间彼此激荡。……”
 
-"于是全能的上帝就从宝座上起身了，亲爱的冯·文克先生，说道：'我的造物已超越了我；就此告退！'"
+“于是全能的上帝就从宝座上起身了，亲爱的冯·文克先生，说道：‘我的造物已超越了我；就此告退！’”
 
 谈话就这样继续了一阵，一个钟头后，文克告辞而去。归途中他心境抑郁，但晚饭刚坐下，便有人送来一张短简，他读道：
 
 > 亲爱的冯·文克先生：
-> 很遗憾，我们今天的会面同原先计划的走了样。不过我写这封信倒不为此，我们的谈话尽可以在别的地方、别的时间继续。只是您离开舍下时，心里也许存着一种印象，觉得我丈夫"不过是个蠢货"，在他妻子眼里也是如此——若真这样，那就是我的过错了。所以我恳求您，不要让自己采取一种轻慢的态度。伯爵确实购买未来派的画，可这一点多少得从象征意义上去理解。我一向发现，初次见面时显得越"蠢"的男人，在他较为严肃的时刻遇见时，就越容易接近。
+> 很遗憾，我们今天的会面同原先计划的走了样。不过我写这封信倒不为此，我们的谈话尽可以在别的地方、别的时间继续。只是您离开舍下时，心里也许存着一种印象，觉得我丈夫“不过是个蠢货”，在他妻子眼里也是如此——若真这样，那就是我的过错了。所以我恳求您，不要让自己采取一种轻慢的态度。伯爵确实购买未来派的画，可这一点多少得从象征意义上去理解。我一向发现，初次见面时显得越“蠢”的男人，在他较为严肃的时刻遇见时，就越容易接近。
 > 再会……可是何时？何地？
 > 您真诚的
 > **露西·托尔德**
@@ -2571,9 +2561,9 @@ Hull told him that a new gaming-house had been opened, and he really must visit 
 A rendezvous was arranged, and at ten o’clock Wenk drove to the Café Bastin, whence they were to set out.
 
 ===Chinese===
-"这么说，露西就是她的名字？果然名副其实——露西（Lucy），'光'。倘若她是*我*的生命之光呢！……唉，我多么愚蠢。"他自语道，只觉一股久违的暖意悄悄爬遍全身——一种他始终渴求的暖意。……随后他站起身来，抖落这阵美妙的战栗，严厉地对自己说："想追到罪犯，这倒是个好办法……爱上一个美丽的女人。"
+“这么说，露西就是她的名字？果然名副其实——露西（Lucy），‘光’。倘若她是*我*的生命之光呢！……唉，我多么愚蠢。”他自语道，只觉一股久违的暖意悄悄爬遍全身——一种他始终渴求的暖意。……随后他站起身来，抖落这阵美妙的战栗，严厉地对自己说：“想追到罪犯，这倒是个好办法……爱上一个美丽的女人。”
 
-电话铃响了："我是赫尔！"
+电话铃响了：“我是赫尔！”
 
 赫尔告诉他，一家新赌场开张了，他实在非去不可。那间厅堂不但布置得能容纳大批人——至少一百个——还装着一些机关，一旦警察露面，就能把它变作一间音乐厅。机关是怎么弄的，他不知道，是卡拉写信告诉他的，这类新鲜轰动的玩意儿她永远消息灵通。他们打算去，还带上卡斯滕斯，只是赫尔不知道那地方的确切地址，全指望卡拉领路。当然，卡拉对赫尔写信给文克的事一无所知。
 
@@ -2597,7 +2587,7 @@ Then a small door opened from the corridor and a light streamed forth into the g
 
 “这儿可真热闹，”卡拉说，“不过且再等一等！”
 
-这时走廊上一扇小门打开，灯光倾泻而出，涌进阴沉沉的黑暗里。眼前是一片奢华的热浪。小小的前厅里备有软垫和帷幔，有存衣处，有餐馆式的小桌等等。空气里飘着烹制好的菜肴香味，还有香槟开瓶的脆响。一些他们不认识的人生在那里。来客们脱下帽子和大衣，径直走进里面的餐厅。
+这时走廊上一扇小门打开，灯光倾泻而出，涌进阴沉沉的黑暗里。眼前是一片奢华的热浪。小小的前厅里备有软垫和帷幔，有存衣处，有餐馆式的小桌等等。空气里飘着烹制好的菜肴香味，还有香槟开瓶的脆响。一些他们不认识的人坐在那里。来客们脱下帽子和大衣，径直走进里面的餐厅。
 
 ===Original===
 Yes, there things looked different. On entry, the place recalled the promenade of a well-known Théâtre de Variétés in Paris. Through little peepholes or from the boxes one could see a smooth surface gleaming with light. This was the gaming-table, and it was of immense size. In the middle there was a circular opening in which was placed a large revolving chair. It was the seat for the croupier. Around the table the places for the players were arranged like boxes. Every box—there were some single ones, some for two and some for four persons—lay shut off from the rest and in darkness, and all were furnished with comfortable seats. People could be entirely separated from each other by a curtain, and a grating, like those of the Parisian theatres, could be drawn at will. The players might gamble there as securely as if masked, and, without being recognized or even seen, could indulge their passion for the tables.
@@ -2611,7 +2601,7 @@ On the dome above the table, in the circle formed by the boxes, were the *petits
 
 每个座位通向荷官处都铺着两条微型铁轨，轨上停着一辆小斗车，用来把赌注送下去，再把赢来的钱送回来。数额由一块板子上滑动排列的数字牌显示。按钮一按，每辆小车便驶往它的目的地。
 
-赌台上方的穹顶上、包厢围出的圆圈里，是五彩缤纷的「小马」（petits chevaux）。这些黄铜小马出自一位立体派艺术家之手，以色彩各异的亮釉绘成。荷官摇动曲柄，它们便奔跑起来。正当中、小马群下方悬着一盏小探照灯，自下打光，把亮光反射到穹顶上，小马便在这片光里以穹顶为背景奔跑。穹顶涂着光谱七色、交替排布，因此总有一匹深色马衬在浅色底上、一匹浅色马衬在深色底上，身后拖着各自的影子。这便造成一种纷杂交错的观感，跑得越快越加浓烈。终点是嵌进穹顶的一线小电灯，每个包厢都装有一套反光镜，包厢里的人凭它可以清清楚楚认出获胜的马。
+赌台上方的穹顶上、包厢围出的圆圈里，是五彩缤纷的“小马”（petits chevaux）。这些黄铜小马出自一位立体派艺术家之手，以色彩各异的亮釉绘成。荷官摇动曲柄，它们便奔跑起来。正当中、小马群下方悬着一盏小探照灯，自下打光，把亮光反射到穹顶上，小马便在这片光里以穹顶为背景奔跑。穹顶涂着光谱七色、交替排布，因此总有一匹深色马衬在浅色底上、一匹浅色马衬在深色底上，身后拖着各自的影子。这便造成一种纷杂交错的观感，跑得越快越加浓烈。终点是嵌进穹顶的一线小电灯，每个包厢都装有一套反光镜，包厢里的人凭它可以清清楚楚认出获胜的马。
 
 ===Original===
 Wenk and his companions took their places in a box for four, which seemed to have been reserved for them. Cara and Karstens sat in front, the two other men behind.
@@ -2625,7 +2615,7 @@ When the boxes were all filled, the croupier gathered his elegant evening dress 
 
 各包厢坐满之后，荷官拢了拢他一身考究的晚礼服，在座位里缓缓转动起来，仿佛坐在一只机械转盘上，同时发表了下面这篇演说：
 
-“女士们，先生们，这里是前进馆（Go-Ahead Institute）。‘前进’二字本身，便孕育着活力与成功的根苗。我们生活在一个变革的时代，本馆的营生为四方来客量身打造。在这里，您可以独赌，可以成双，也可以结伴。您可以独赌，因为您可以包下一间单人包厢，就像那位迷人的女士——我只望得见她发髻间红鹭的羽饰。倘若您相信凑好运道，两个人头比一个强，您尽可以像那边那对风雅的骑士与他的淑女一样，与同伴隔离开来；而您若愿意结伴同赌，在我的位置看您也同样隐形。女士们，先生们，在穹顶上，您将看到我们的赌戏——我斗胆称之为本馆的馆戏，尽管其他各种玩法也一应听凭尊便。您看到的，就是前进馆的「小马」。当今第一流的艺术家之一——他的作品您在展览和画刊上随时可以见到——为‘前进馆’设计了这些小马，把它们安放在这里；我们将艺术与技术、这个时代最强有力的产物，合为一体。反光装置使任何人从任何位置都能立刻一清二楚地看到自己的马是否率先冲线。请允许我仅凭一转摇柄，为您演示穹顶上正在展开的这场极富艺术效果、互为攻守的游戏。从前有个人没有影子，可这话万万说不到我们的「小马」头上。请您务必留意，当实体与影子如此交融于一处时那种极致的艺术效果——这件作品以其匠心与独创，为本馆的艺术家赢得了最大的荣光。……”
+“女士们，先生们，这里是前进馆（Go-Ahead Institute）。‘前进’二字本身，便孕育着活力与成功的根苗。我们生活在一个变革的时代，本馆的营生为四方来客量身打造。在这里，您可以独赌，可以成双，也可以结伴。您可以独赌，因为您可以包下一间单人包厢，就像那位迷人的女士——我只望得见她发髻间红鹭的羽饰。倘若您相信凑好运道，两个人头比一个强，您尽可以像那边那对风雅的骑士与他的淑女一样，与同伴隔离开来；而您若愿意结伴同赌，在我的位置看您也同样隐形。女士们，先生们，在穹顶上，您将看到我们的赌戏——我斗胆称之为本馆的馆戏，尽管其他各种玩法也一应听凭尊便。您看到的，就是前进馆的“小马”。当今第一流的艺术家之一——他的作品您在展览和画刊上随时可以见到——为‘前进馆’设计了这些小马，把它们安放在这里；我们将艺术与技术、这个时代最强有力的产物，合为一体。反光装置使任何人从任何位置都能立刻一清二楚地看到自己的马是否率先冲线。请允许我仅凭一转摇柄，为您演示穹顶上正在展开的这场极富艺术效果、互为攻守的游戏。从前有个人没有影子，可这话万万说不到我们的“小马”头上。请您务必留意，当实体与影子如此交融于一处时那种极致的艺术效果——这件作品以其匠心与独创，为本馆的艺术家赢得了最大的荣光。……”
 
 ===Original===
 He turned the crank, and horses and shadows chased each other with kaleidoscopic effect. It formed a pretty and a fanciful picture. Slowly the horses came to a standstill.
@@ -2651,7 +2641,7 @@ Everybody in the boxes roared with laughter. The girls continued dancing, and th
 ===Chinese===
 他抬起手，又装模作样、郑重其事地压下去，食指按在身旁的黑色旋钮上。片刻之后，台面动了起来，开始下沉。它迅疾无声地移动，演说者也随之沉降下去。包厢纹丝不动，穹顶上的小马和彩色圆环却从高处降下来——从包厢旁边经过；穹顶也随之降落。几分钟后，只见一座新舞台上，四个十二岁的裸体孩童正随着提琴和竖琴的乐声翩翩起舞——乐声从看不见的什么地方响了起来。一小队身穿本市警察制服的人涌进包厢，嚷道：“有人报告说这里在赌博！赌徒们在哪儿？”
 
-各包厢里的人哄堂大笑。女孩们继续跳舞，穿制服的“警察”甩掉伪装，露出晚礼服，笑个不停。地板再度移动，女孩们且舞且随，其中一个朝一位独坐的先生做了个手势，那人向她扑去，却够不着他那转瞬隐没的可人儿。地板重新变回天花板，「小马」再度现身，荷官又端坐在赌台中央了。
+各包厢里的人哄堂大笑。女孩们继续跳舞，穿制服的“警察”甩掉伪装，露出晚礼服，笑个不停。地板再度移动，女孩们且舞且随，其中一个朝一位独坐的先生做了个手势，那人向她扑去，却够不着他那转瞬隐没的可人儿。地板重新变回天花板，“小马”再度现身，荷官又端坐在赌台中央了。
 
 “女士们，先生们，您瞧，警察们的辛苦到底也不曾白费——这不有裸体姑娘们嘛！而倘若事态果真紧急，她们转眼就会披上一片衣衫。谨此奉告：本馆节目每周一换。……”他又如此这般讲了好一阵子。
 
@@ -2732,8 +2722,6 @@ Wenk went to the telephone and gave the address of the new gaming-house. The off
 这样的人何止一二：身心俱强，却只靠神经活着，把本可令他们在命中行业里功成名就的才力，尽数供奉给声色犬马的生活。赫尔之流，孱弱委顿，正是这个时代精神的写照。这样一口深井似的午夜，又能产出怎样的黎明呢？
 
 文克走到电话机旁，报出新赌场的地址。负责监视赫尔先生的那名警官，须立即与对方取得联系，但除此之外，只须在赫尔离开那所房子后盯住他的行踪。
-
----
 
 ===Original===
 In the middle of a deep sleep the telephone at Wenk’s bedside began ringing. It was just two hours since he had returned home, and he was wide awake at once. “Wenk speaking!” said he, and he felt certain in some subconscious region of his mind, which was in tune with his last waking thoughts, that the news awaiting him on the telephone was in some dread, mysterious fashion concerned with Hull.
@@ -3111,7 +3099,7 @@ Finally, however, Wenk decided otherwise. He would take the exactly opposite cou
 
 眼下出于策略上的考虑，恐怕还无法查封前进馆（Go-Ahead Institute）。……它同许多类似的地方一样，兴许可以充当一个陷阱。
 
-"那么卡拉·卡罗扎呢？"他自忖道，"我能让她招供，说出她是在替谁当诱饵吗？她能招出什么，又会供出谁的名字？就算给了我一个名字，兴许还有一个地址，我可摸得清那人的秘密？摸得清他对我作了哪些防备？不，我不去见这个姑娘。我就把她关着，让她等。……到时候她自会明白，大祸临头了。她意志软弱，心肠歹毒；说不定她自己就会松口。"
+“那么卡拉·卡罗扎呢？”他自忖道，“我能让她招供，说出她是在替谁当诱饵吗？她能招出什么，又会供出谁的名字？就算给了我一个名字，兴许还有一个地址，我可摸得清那人的秘密？摸得清他对我作了哪些防备？不，我不去见这个姑娘。我就把她关着，让她等。……到时候她自会明白，大祸临头了。她意志软弱，心肠歹毒；说不定她自己就会松口。”
 
 然而最终，文克还是作出了相反的决定。他要走一条截然相反的路：以友善而同情的态度麻痹她的疑心。她狡诈，可她到底是戏剧界里混出来的人，只要装出友好体贴的样子，对招致她被捕的那些情由表示体恤，或许就能让她更乐于向他吐露内情。于是他当即去了警卫室，见她坐在一间小小的隔间里。文克快步朝她迎了上去。
 
@@ -3129,13 +3117,13 @@ Her tone warned Wenk, and he came at once to the point:
 
 ===Chinese===
 
-"哎呀，亲爱的小姐，"他扬声道，"您怎么会到这儿来的？他们把您怎么了？他们方才打电话，把事情一五一十告诉了我。多亏您想起了我！"
+“哎呀，亲爱的小姐，”他扬声道，“您怎么会到这儿来的？他们把您怎么了？他们方才打电话，把事情一五一十告诉了我。多亏您想起了我！”
 
-"哦，文克先生，您就像光明的天使，降临到我的牢房里。咱们马上离开这个地方吧！一分钟也别耽搁！我在这里快要憋死了。在这种可怕的环境里，我喘不上气来。"她急匆匆朝门口走去。
+“哦，文克先生，您就像光明的天使，降临到我的牢房里。咱们马上离开这个地方吧！一分钟也别耽搁！我在这里快要憋死了。在这种可怕的环境里，我喘不上气来。”她急匆匆朝门口走去。
 
-"唉，可现在我得让您对一场失望有个准备，这是免不了的。您瞧，亲爱的小姐，我们都生活在国家之下，而每一个国家都握有至高权力。它任命官员，各人执掌各人的职分，谁也不能越权插手旁人的地界。国家委任我做它的一名检察官，可我的职分只在起诉罪犯，不在开释无辜。"
+“唉，可现在我得让您对一场失望有个准备，这是免不了的。您瞧，亲爱的小姐，我们都生活在国家之下，而每一个国家都握有至高权力。它任命官员，各人执掌各人的职分，谁也不能越权插手旁人的地界。国家委任我做它的一名检察官，可我的职分只在起诉罪犯，不在开释无辜。”
 
-"那我会有什么下场？"卡拉说道，态度忽然强硬起来。
+“那我会有什么下场？”卡拉说道，态度忽然强硬起来。
 
 她的口气给文克提了醒，他单刀直入：
 
@@ -3153,13 +3141,13 @@ Wenk realized then that she had seen through his ruse, and he knew, too, that sh
 
 ===Chinese===
 
-"您的案子首先不归我管，而归预审法庭管，您免不了要在那里受一场讯问。麻烦是麻烦，可这您只能怪时势。"
+“您的案子首先不归我管，而归预审法庭管，您免不了要在那里受一场讯问。麻烦是麻烦，可这您只能怪时势。”
 
-"那您在这案子里担当什么角色？"姑娘问道。
+“那您在这案子里担当什么角色？”姑娘问道。
 
-"我？我顶多能告诉预审法官，我们是老相识，而且我不认为您会与这样的罪行有份。"
+“我？我顶多能告诉预审法官，我们是老相识，而且我不认为您会与这样的罪行有份。”
 
-"那您来这儿做什么？您又不是预审法官。"
+“那您来这儿做什么？您又不是预审法官。”
 
 文克这才明白，她已看穿了他的把戏；他也知道，她逃脱了圈套，但与此同时，他更确信她有罪。
 
@@ -3177,15 +3165,15 @@ Wenk realized then that she had seen through his ruse, and he knew, too, that sh
 
 ===Chinese===
 
-"我来是为了一桩小事，这件事上我能帮您，"他赶忙说道，"听说您抗拒了警员？"
+“我来是为了一桩小事，这件事上我能帮您，”他赶忙说道，“听说您抗拒了警员？”
 
-"哪个女人肯任凭警员那班粗坯动手动脚而不反抗？"
+“哪个女人肯任凭警员那班粗坯动手动脚而不反抗？”
 
-"是，当然；都怪当时的情况，害得您不假思索就动了手，逼得他们只好履行职责。"
+“是，当然；都怪当时的情况，害得您不假思索就动了手，逼得他们只好履行职责。”
 
-"我是个鼎鼎大名的艺人。光凭我的名字，就该让他们知趣！"
+“我是个鼎鼎大名的艺人。光凭我的名字，就该让他们知趣！”
 
-"您把名字报给警员了吗？"
+“您把名字报给警员了吗？”
 
 ===Original===
 
@@ -3203,15 +3191,15 @@ Her face showed no change when Wenk said that.
 
 ===Chinese===
 
-"当然报了，马上就报了！"
+“当然报了，马上就报了！”
 
-"怪了，他们竟没有向我禀报这一节。他们提到的，是您喊出的另一个名字！"
+“怪了，他们竟没有向我禀报这一节。他们提到的，是您喊出的另一个名字！”
 
 这时文克注意到，卡拉朝他飞快地投来一道锐利的、充满憎恨的目光。她随即又望向别处，手指在膝盖上嗒嗒地敲着。
 
-"他们说了另一个名字，是吗？真奇怪，我自己的名字够响亮的了，也够受人看重的了。那另一个古怪的名字会是什么呢？"
+“他们说了另一个名字，是吗？真奇怪，我自己的名字够响亮的了，也够受人看重的了。那另一个古怪的名字会是什么呢？”
 
-"警员说，是格奥尔格。"
+“警员说，是格奥尔格。”
 
 文克说出这个名字时，她脸上没有一丝变化。
 
@@ -3231,17 +3219,17 @@ Her face showed no change when Wenk said that.
 
 ===Chinese===
 
-"他准是听岔了，我的名字，您是知道的，不叫格奥尔格。"她说这话时，一副漠然的神气。
+“他准是听岔了，我的名字，您是知道的，不叫格奥尔格。”她说这话时，一副漠然的神气。
 
-"可第二个警员说，他听见您报的也是这个名字。那*确实*是格奥尔格！"
+“可第二个警员说，他听见您报的也是这个名字。那*确实*是格奥尔格！”
 
-"多奇怪呀！"卡拉沉吟片刻后说道，"我丈夫的名字就叫格奥尔格。莫非我一激动，喊出的是……"
+“多奇怪呀！”卡拉沉吟片刻后说道，“我丈夫的名字就叫格奥尔格。莫非我一激动，喊出的是……”
 
-"啊，这下一切都清楚了。这完全可以理解，不过，自然啦，没有人知道您结过婚吧？"
+“啊，这下一切都清楚了。这完全可以理解，不过，自然啦，没有人知道您结过婚吧？”
 
-"我*是*结着婚的！"
+“我*是*结着婚的！”
 
-"您如今还是；哦，那就是另一回事了。要我给您丈夫捎个信吗？不过，您也许早就不与他往来了？"
+“您如今还是；哦，那就是另一回事了。要我给您丈夫捎个信吗？不过，您也许早就不与他往来了？”
 
 ===Original===
 
@@ -3257,11 +3245,11 @@ He drove back to the central police-station and informed the divisional surgeon,
 
 ===Chinese===
 
-"往来着呢！他的地址是美因河畔法兰克福埃申海默街234号。……他的名字是格奥尔格·施特吕姆普夫利。"
+“往来着呢！他的地址是美因河畔法兰克福埃申海默街234号。……他的名字是格奥尔格·施特吕姆普夫利。”
 
-"这对他来说会是痛苦的消息。听到您的名字同赫尔凶案的案情牵扯到一起，您不怕出什么乱子吗？"
+“这对他来说会是痛苦的消息。听到您的名字同赫尔凶案的案情牵扯到一起，您不怕出什么乱子吗？”
 
-这时卡拉终于开了口，身子朝椅背上一仰。"赫尔被谋杀了！……"她惊呼一声，随即从椅子上晕倒在地。
+这时卡拉终于开了口，身子朝椅背上一仰。“赫尔被谋杀了！……”她惊呼一声，随即从椅子上晕倒在地。
 
 文克一时有些错愕；随即他断定这阵晕厥是装出来的。他把她抱上长榻，便不再照管她，径自走了出去。出门时，他吩咐警员们严密看住这位女士，任何人都不得进入前室，并要他们枪不离手、时刻戒备。
 
@@ -3277,7 +3265,7 @@ When Wenk had told him all that had occurred, he said: “The reason that embold
 
 这时天已经亮了。文克洗了个澡，随后驱车前往中央通讯社——总编辑刚才打电话找过他。
 
-文克把事情原原本本讲给他听之后，说道："我之所以冒昧占用您一些时间，缘由就在这里。倘若这只是一桩孤立的凶案，那么尽管不情愿，我也会听任报道照常规进行。可在这起袭击背后，我们面对的是一个匪帮，为首的是个神通显然大得出奇、无所不包的人物。他必定已为自己网罗起一支有组织的党羽，这些人唯一的目标，就是在他为非作歹时为他护航。那封信——很可能就是他亲自递交到贵社的——表明了他的一桩心思：他要此事按合乎他目的的方式公之于众。他是拿它当警告用的。遇害者本人不久前对我说过，他曾在非常特殊的情形下与此人打过照面，这一点他心中有数。此人的图谋，就是给自己的黑暗勾当筑起一道恐惧之墙；要让世人明白，谁想对*他*下手，谁就休想保住性命。您不难看出这样一个人有多大的危险；更何况是在这样一个时代：战争一方面让人们变得虚弱而感伤，另一方面又让他们更容易被煽向作恶。这样一桩案子，我们无法完全压下，但我希望它与我已掌握的那些关联情节分开宣布，免得民众的想象力把杀人凶手捧成轰动一时的英雄。在这一点上，我要仰仗您和您的同僚鼎力相助。我可否恳切地请求您：凡有关赫尔一案的情况，未经我先过目，一律不得披露*任何*内容？我们生活在一个心灵与精神瘟疫流行的时代，凡愿带来疗救的人，都必须准备牺牲自己。"
+文克把事情原原本本讲给他听之后，说道：“我之所以冒昧占用您一些时间，缘由就在这里。倘若这只是一桩孤立的凶案，那么尽管不情愿，我也会听任报道照常规进行。可在这起袭击背后，我们面对的是一个匪帮，为首的是个神通显然大得出奇、无所不包的人物。他必定已为自己网罗起一支有组织的党羽，这些人唯一的目标，就是在他为非作歹时为他护航。那封信——很可能就是他亲自递交到贵社的——表明了他的一桩心思：他要此事按合乎他目的的方式公之于众。他是拿它当警告用的。遇害者本人不久前对我说过，他曾在非常特殊的情形下与此人打过照面，这一点他心中有数。此人的图谋，就是给自己的黑暗勾当筑起一道恐惧之墙；要让世人明白，谁想对*他*下手，谁就休想保住性命。您不难看出这样一个人有多大的危险；更何况是在这样一个时代：战争一方面让人们变得虚弱而感伤，另一方面又让他们更容易被煽向作恶。这样一桩案子，我们无法完全压下，但我希望它与我已掌握的那些关联情节分开宣布，免得民众的想象力把杀人凶手捧成轰动一时的英雄。在这一点上，我要仰仗您和您的同僚鼎力相助。我可否恳切地请求您：凡有关赫尔一案的情况，未经我先过目，一律不得披露*任何*内容？我们生活在一个心灵与精神瘟疫流行的时代，凡愿带来疗救的人，都必须准备牺牲自己。”
 
 ===Original===
 
@@ -3291,13 +3279,13 @@ When Wenk had told him all that had occurred, he said: “The reason that embold
 
 ===Chinese===
 
-"我一定照您的意思办。"总编辑说。
+“我一定照您的意思办。”总编辑说。
 
-"与此同时，"文克接着说，"我决不能让外界生出这样的印象，仿佛如此行事是因为对案情掌握得更全面，或是法律方面在行使职权——您明白我的意思。"
+“与此同时，”文克接着说，“我决不能让外界生出这样的印象，仿佛如此行事是因为对案情掌握得更全面，或是法律方面在行使职权——您明白我的意思。”
 
-"这层我完全明白。"这位善解人意的编辑说。
+“这层我完全明白。”这位善解人意的编辑说。
 
-"那我感激不尽，只能指望我们同心协力会有好结果。我们的民族病得不轻。"
+“那我感激不尽，只能指望我们同心协力会有好结果。我们的民族病得不轻。”
 
 ===Original===
 
@@ -3313,11 +3301,11 @@ When he got home Wenk was anxious to go to bed and enjoy a few hours of much-nee
 
 回到家中，文克一心想上床去，享受几个钟头急需的休息。这时已经是十点钟了，可恰在此刻，他那兼任贴身听差的司机给他送来一张名片，上面印着托尔德伯爵夫人的名字。
 
-"我完全有空。"文克应声说道，伯爵夫人随即被引了进来。
+“我完全有空。”文克应声说道，伯爵夫人随即被引了进来。
 
-"在这儿，咱们会不会受到打搅——比如闯进来一位焦急的太太，对咱们正关注的事一无所知？"她一边亲热地把纤细的手伸给文克，一边问道。
+“在这儿，咱们会不会受到打搅——比如闯进来一位焦急的太太，对咱们正关注的事一无所知？”她一边亲热地把纤细的手伸给文克，一边问道。
 
-"拥有终身伴侣的幸福，从来不曾归我所有！"文克答道，只觉这女人近在身旁，有一种甜滋滋的滋味。然而她站在他面前，又像一场梦，连着一段他仿佛不久前才刚刚经历过的人生。这一刻与那一刻之间，横亘着昨夜种种神秘的变故，他简直无法相信，这些爱与渴慕之情竟会是真实的。
+“拥有终身伴侣的幸福，从来不曾归我所有！”文克答道，只觉这女人近在身旁，有一种甜滋滋的滋味。然而她站在他面前，又像一场梦，连着一段他仿佛不久前才刚刚经历过的人生。这一刻与那一刻之间，横亘着昨夜种种神秘的变故，他简直无法相信，这些爱与渴慕之情竟会是真实的。
 
 ===Original===
 
@@ -3329,11 +3317,11 @@ Then suddenly the vision of the murdered man rose before him, and he no longer f
 
 ===Chinese===
 
-她站在他面前，他找不出一句话对她说；而她自己，受这个男人的性格力量与崇高志向潜移默化的影响，也为这份沉默感到窘迫，因为它似乎印证了她自己的心绪。"是的，"她暗自承认，"我对他的感情是……"可她不肯说出"爱"这个字。想到这里，她脸红了，这红晕被文克看在眼里。一阵战栗传遍他的全身，他俯身深深吻她的手，一边与自己苦苦争斗。
+她站在他面前，他找不出一句话对她说；而她自己，受这个男人的性格力量与崇高志向潜移默化的影响，也为这份沉默感到窘迫，因为它似乎印证了她自己的心绪。“是的，”她暗自承认，“我对他的感情是……”可她不肯说出“爱”这个字。想到这里，她脸红了，这红晕被文克看在眼里。一阵战栗传遍他的全身，他俯身深深吻她的手，一边与自己苦苦争斗。
 
 这时，遇害者的身影蓦地浮现在他眼前，他再没有胆量用言语或姿态，泄露攫住了自己的那份痴迷。他请伯爵夫人落座，趁去给自己搬另一把椅子的当口，一个念头点燃了他的想象，为他内心正酣的冲突指出了一条出路。这个他爱着的、而她对他显然也并非全然无动的女人，应当参与到他的事业中来，两人共同的奋斗，或许能结出属于他们自己的果实。于是他正色对她说：
 
-"就在昨夜，咱们俩共同认识的一位熟人——埃德加·冯·赫尔——被谋杀了。他的朋友卡斯滕斯身负重伤，而我之所以幸免，只因碰巧提前两个小时，离开了那处引咱们上钩的地方。我相信我知道这桩罪案的幕后主使。又是那个沙色胡须的男子，还有那个老教授。动手行凶的已经逃脱，但我们抓到了一个人，这人您也认识。我指的是舞女卡拉·卡罗扎，她与赫尔的私情您是知道的。眼下我还只有一种深深的确信，认定她在这件案子里有份，但我想到了一个法子，兴许能撬开她的嘴。伯爵夫人，倘若您肯担下这桩不大愉快的差事——让自己被捕，我会设法安排您同卡罗扎关进同一间牢房。她不知道您是托尔德伯爵夫人，只当您是一位常出入她那个圈子的太太。您把自己的罪名说得非常轻微，就说即便被判参与了非法赌博，也很快就会获释。……答应帮她一把，也许是帮她逃走……而您得先让她明白，她的处境十分凶险，落在这种境地的人会有什么下场，谁也说不准。……这样她多半就会告诉您，谁有本事安排她逃走，剩下的您就都明白了，伯爵夫人。您愿意扮演这个角色吗？"
+“就在昨夜，咱们俩共同认识的一位熟人——埃德加·冯·赫尔——被谋杀了。他的朋友卡斯滕斯身负重伤，而我之所以幸免，只因碰巧提前两个小时，离开了那处引咱们上钩的地方。我相信我知道这桩罪案的幕后主使。又是那个沙色胡须的男子，还有那个老教授。动手行凶的已经逃脱，但我们抓到了一个人，这人您也认识。我指的是舞女卡拉·卡罗扎，她与赫尔的私情您是知道的。眼下我还只有一种深深的确信，认定她在这件案子里有份，但我想到了一个法子，兴许能撬开她的嘴。伯爵夫人，倘若您肯担下这桩不大愉快的差事——让自己被捕，我会设法安排您同卡罗扎关进同一间牢房。她不知道您是托尔德伯爵夫人，只当您是一位常出入她那个圈子的太太。您把自己的罪名说得非常轻微，就说即便被判参与了非法赌博，也很快就会获释。……答应帮她一把，也许是帮她逃走……而您得先让她明白，她的处境十分凶险，落在这种境地的人会有什么下场，谁也说不准。……这样她多半就会告诉您，谁有本事安排她逃走，剩下的您就都明白了，伯爵夫人。您愿意扮演这个角色吗？”
 
 ===Original===
 
@@ -3349,15 +3337,15 @@ Wenk was sensibly touched by the haste, the ready zeal with which this gracious 
 
 ===Chinese===
 
-"我愿照您的意思办。"伯爵夫人说，片刻的迟疑都没有，嗓音里透着热切。
+“我愿照您的意思办。”伯爵夫人说，片刻的迟疑都没有，嗓音里透着热切。
 
 这位娴雅美丽的女人如此爽快、如此热心地接受了他的提议，文克着实动容。
 
-"直到如今，"她轻快地说，"我还从来没有机会做点真正有用的事，投身一桩性命攸关的大胆事业，亲身体察人生。"
+“直到如今，”她轻快地说，“我还从来没有机会做点真正有用的事，投身一桩性命攸关的大胆事业，亲身体察人生。”
 
-"这就是您在赌窟里寻觅的东西？"他问道。
+“这就是您在赌窟里寻觅的东西？”他问道。
 
-"我自己也说不清。在那些地方我觉得自在，因为那里仿佛没有藩篱。在我自己的圈子里，我在在处处都望得见地平线，这我受不了。我觉得我欠了您很多。……"
+“我自己也说不清。在那些地方我觉得自在，因为那里仿佛没有藩篱。在我自己的圈子里，我在在处处都望得见地平线，这我受不了。我觉得我欠了您很多。……”
 
 ===Original===
 
@@ -3373,15 +3361,15 @@ She answered calmly, “In every marriage, although you cannot know it by experi
 
 ===Chinese===
 
-文克的眼里一阵刺痛。他被一种渴慕之情攫住了；它占据了他，折磨着他，于是他近乎粗暴地问："那您的丈夫呢？"
+文克的眼里一阵刺痛。他被一种渴慕之情攫住了；它占据了他，折磨着他，于是他近乎粗暴地问：“那您的丈夫呢？”
 
-她平静地答道："每一桩婚姻里——这话您虽无从亲身体会——总有心灵所求而未得的那一部分。倘若我尝试撇开他，去寻找我所寻求的东西，我并没有从我丈夫那里抢走什么。"
+她平静地答道：“每一桩婚姻里——这话您虽无从亲身体会——总有心灵所求而未得的那一部分。倘若我尝试撇开他，去寻找我所寻求的东西，我并没有从我丈夫那里抢走什么。”
 
-"我敬重您，看重您。"文克喊道，声音微微发颤。
+“我敬重您，看重您。”文克喊道，声音微微发颤。
 
-"这不过是自然法则罢了。"她应道，"现在告诉我，我该怎么做。"
+“这不过是自然法则罢了。”她应道，“现在告诉我，我该怎么做。”
 
-"日子由您来定。到了那天，我用汽车送您去见监狱长，咱们同他把一切都安排妥当。什么时候对您合适？"
+“日子由您来定。到了那天，我用汽车送您去见监狱长，咱们同他把一切都安排妥当。什么时候对您合适？”
 
 ===Original===
 
@@ -3397,17 +3385,15 @@ Out in the street the blood mounted to her cheeks, and half unconsciously she mu
 
 ===Chinese===
 
-"下星期六这个钟点。"她站起身来。
+“下星期六这个钟点。”她站起身来。
 
-"灰色的监狱高墙就要熠熠生辉了！"文克说。
+“灰色的监狱高墙就要熠熠生辉了！”文克说。
 
-"托这项古怪差事的福。"她笑道。
+“托这项古怪差事的福。”她笑道。
 
-"不，伯爵夫人，是您的美貌会把它们照亮。"文克忽然觉得，自己怀着一种炽烈的爱恋爱着她，这炽情一定正在他的眼中闪光。道别时，他把脸深深埋在她的手上，让她看不见自己的面孔；她优雅地任他捧着那只手，那姿态几乎等于默认了两人之间的一份默契，随即匆匆离去。
+“不，伯爵夫人，是您的美貌会把它们照亮。”文克忽然觉得，自己怀着一种炽烈的爱恋爱着她，这炽情一定正在他的眼中闪光。道别时，他把脸深深埋在她的手上，让她看不见自己的面孔；她优雅地任他捧着那只手，那姿态几乎等于默认了两人之间的一份默契，随即匆匆离去。
 
-走到街上，热血涌上她的双颊，她半是不自觉地呢喃出那个一直被她按下的字眼："爱……爱。"而在文克的房间里，还留着她身上的芬芳，他贪婪地吸着。随后，他双手掩面，纵容着自己那隐秘而莫测的预感，朝着遮住他视线的黑暗热切地低语："死亡与爱……死亡与爱！"
-
----
+走到街上，热血涌上她的双颊，她半是不自觉地呢喃出那个一直被她按下的字眼：“爱……爱。”而在文克的房间里，还留着她身上的芬芳，他贪婪地吸着。随后，他双手掩面，纵容着自己那隐秘而莫测的预感，朝着遮住他视线的黑暗热切地低语：“死亡与爱……死亡与爱！”
 
 ===Original===
 
@@ -3421,7 +3407,7 @@ The town was enveloped as in a misty fog, impressionable and passionate as the h
 
 当天，凶案的传闻便传遍了全城。它发端于那个黑暗街区——赫尔正是在那里交出了他无用而无足轻重的性命。那里留着一摊黑渍，路面染着洒下的血。融雪把阴沟泡得又湿又泥泞，沟里吸饱了罪案的黑暗证据，于是那摊黑渍膨胀成一头怪物，从自己狭小的角落里伸展开来，蔓延全城。人们纷纷赶来寻它的源头，在现场把罪行的全部恐怖一饮而尽。他们眼见那怪物昂起头来，朝他们扑来、穿他们而过，身后留下混乱、辱骂与恐惧。它像一条巨龙，蜿蜒穿过小巷，游上宽阔的路德维希大街，爬过一个个广场，直抵城市的心脏，又开始漫过各个城区，从街道漫进千家万户。它像一条地下暗渠，整天流淌不息，那阴郁的水流与秽臭的气息把恐怖砸进人们心里，或者从心里引出一股力量——这力量只能在作恶中找到出口。
 
-三天后，一个街头妓女在夜里遇害，凶手第二天就落了网。他是个"失业汉"，战争年月留下的残渣之一，已经堕入近乎野蛮的境地。他供认，把手指深深掐进那姑娘喉咙的时候，他不知道自己在干什么。他说，夜里拐过耶格街那个街角时，黑暗中仿佛有什么东西攫住了他，驱使他下了手。
+三天后，一个街头妓女在夜里遇害，凶手第二天就落了网。他是个“失业汉”，战争年月留下的残渣之一，已经堕入近乎野蛮的境地。他供认，把手指深深掐进那姑娘喉咙的时候，他不知道自己在干什么。他说，夜里拐过耶格街那个街角时，黑暗中仿佛有什么东西攫住了他，驱使他下了手。
 
 整座城像裹在一团迷雾里，像人心一样易感而狂热，连城外的春色也为之黯淡。投在人生上的灯光变得刺眼，影子则黑得狂乱而逼人。人心被撕成两半，到处都是内在的交战。
 
@@ -3579,7 +3565,7 @@ Again the answer was “Georsh.”
 
 “不知道。”
 
-“都管他这么叫？”
+“谁老管他这么叫？”
 
 “老来找他的那帮家伙，都这么叫他。”
 
@@ -3719,7 +3705,7 @@ In the evening Wenk met the young man who was going to help him get rid of the c
 Wenk asked what he had to do to get into the Foreign Legion.
 
 ===Chinese===
-下午，他与刑事侦查科的负责人商议。文克说，这不是抓一个人的问题，而是要端掉整个团伙；可以说，康斯坦茨这边不过是那支军队的一个师，司令部设在慕尼黑；拿不到统帅，先捉住十来个党羽毫无意义。文克建议，不要启用那份悬赏五千马克征集线索的通告（它违背文克的心意拟就），而应密切监视这个现已查明为团伙巢穴之一的地方。那才是诱捕其首领最稳妥的路数；因为若此刻拿下那司机，他的主子便会得到响亮的警讯。而此人，文克告诉他们，无疑是近十年来所能遇到的最胆大包天的罪犯之一。这桩差使指望到手的不止是一笔赏金，还有名声；警员们无不答应竭尽全力。
+下午，他与刑事调查部的负责人商议。文克说，这不是抓一个人的问题，而是要端掉整个团伙；可以说，康斯坦茨这边不过是那支军队的一个师，司令部设在慕尼黑；拿不到统帅，先捉住十来个党羽毫无意义。文克建议，不要启用那份悬赏五千马克征集线索的通告（它违背文克的心意拟就），而应密切监视这个现已查明为团伙巢穴之一的地方。那才是诱捕其首领最稳妥的路数；因为若此刻拿下那司机，他的主子便会得到响亮的警讯。而此人，文克告诉他们，无疑是近十年来所能遇到的最胆大包天的罪犯之一。这桩差使指望到手的不止是一笔赏金，还有名声；警员们无不答应竭尽全力。
 
 傍晚，文克见到那个要帮他高价脱手汽车的年轻人。那人说，他的朋友已经离城，因为近来市面很不景气。瑞士的德国货已经泛滥成灾，德国当局似乎正在重新把博登湖（Lake Constance）管控起来。他说，他们眼看就要挨饿了。可*他*知道该怎么办。他是不会挨饿的；与其被饥饿从这地方撵走，他宁可去投外籍军团（Foreign Legion）。那样至少德国当局拿他没辙。他能安安稳稳填饱肚子；就算吃枪子儿，也是作为自由人倒下的；可要是留在这儿，迟早免不了蹲班房。
 
@@ -3788,8 +3774,6 @@ Next morning Wenk flew back to Munich. His trip had been successful, and the jou
 “哦，那地方的人要是缠上您，您可就脱不了身喽，我告诉您！您去‘黑公牛’吧。那儿的人会把您伺候得妥妥帖帖，什么都安排得好好的——您想开溜，就跟这些票子一样容易，一点痕迹也不留！”
 
 次日清晨，文克飞回慕尼黑。此行大有所获；高空虽寒，一路纯净清爽的空气却令他精神一振。他觉得，仿佛千条丝线正在他手中收拢，即将织成一张巨大而无形的网；而他，这个撒网人，自觉胸有成竹，只待收网。
-
----
 
 ===Original===
 An hour before Wenk took up his stand at the grimy window of the iron-foundry opposite the Black Bull, the following conversation was carried on between Constance and Munich:
@@ -3921,7 +3905,7 @@ For an instant a mist swam before his eyes, so acutely did he feel this discover
 ===Chinese===
 这个假信差走开了，想知道的事只探到了一半。路上，他豁然醒悟。“当然，”他自语道，“他一定是坐飞机去的，缘故我也能猜到几分……”
 
-刹那间，一层薄雾在他眼前浮动——这一发现竟让他刺痛如斯。他头一回掂量出了对手的能耐。此前从没有人对他使过这样的手段。格奥尔格还没有把那批被开释的走私客送走。莫非他们就是这次康斯坦茨仓促之行的缘由？他——马布斯——豢养的那班眼线，难道失灵了？事情一天比一天棘手，一天比一天凶险，而近来外籍军团已有好几名密探被识破逮捕。
+刹那间，一层薄雾在他眼前浮动——这一发现竟让他刺痛如斯。他头一回掂量出了对手的能耐。此前从没有人对他使过这样的手段。格奥尔格还没有把那批被遣散的走私客送走。莫非他们就是这次康斯坦茨仓促之行的缘由？他——马布斯——豢养的那班眼线，难道失灵了？事情一天比一天棘手，一天比一天凶险，而近来外籍军团已有好几名密探被识破逮捕。
 
 “倘若文克把整伙人都关进了大牢，”马布斯思忖，“其中哪一个嘴巴不严，漏出的东西就够把查办引到我头上，到那时我头一回不再安全。必须除掉他。……格奥尔格既然疑心那可能是位律师，为什么还放他走？该死的妇人之仁，竟让他在施莱斯海姆从我们手里溜掉！不把他从这个世界上抹去，我的性命就一天不得安稳！我得做好出逃的准备——今晚八点之前若不能确知格奥尔格是否被捕，我就动身去瑞士边境。格奥尔格是在哪儿见到他的？我要是知道就好了，一切都系在这上头！我心焦如焚，对这个毁我安宁的人的仇恨，正像热病一样炙烤着我。万一我永远到不了我的锡托波马尔王国（Citopomar）呢！”
 
@@ -3947,7 +3931,7 @@ Next morning at half-past seven there was an urgent telephone call from Constanc
 “You swine!” Mabuse growled between his teeth at his window, looking in the direction of Wenk’s chambers. “If it were only for this half-hour of uncertainty, you should pay for it with your life! The first attempt failed through a mere accident. There shall be no accident the next time!”
 
 ===Chinese===
-次日清晨七点半，康斯坦茨来了紧急电话。“我是德林格医生！很抱歉，恐怕我误导致爱的同行了。眼下再看不到任何踪影。出发的一切均已就绪，其余的病人也做好了上路准备。”
+次日清晨七点半，康斯坦茨来了紧急电话。“我是德林格医生！很抱歉，恐怕我误导敬爱的同行了。眼下再看不到任何踪影。出发的一切均已就绪，其余的病人也做好了上路准备。”
 
 “可惜了，医生。今晚再来电话！”
 
@@ -4009,7 +3993,7 @@ Mabuse’s neighbour at the supper-table was a lady whom he recognized with asto
 
 马布斯与这位枢密顾问的相识，缘于他的一位病人——一位患严重神经症的贵族阔太太，马布斯用催眠暗示把她治得颇为成功。座中宾客不只有诸位教授，还有作家、艺术家以及那些所谓的艺术之友——如今这号人正是频频出入豪富时髦社交圈的常客。
 
-晚餐桌上，马布斯身旁坐着的女士，让他认出来时不由得又惊又疑。在那些赌窝里，他的同伙都知道她的绰号——「木头人」（the dummy）。这位女士正是托尔德伯爵夫人。
+晚餐桌上，马布斯身旁坐着的女士，让他认出来时不由得又惊又疑。在那些赌窝里，他的同伙都知道她的绰号——“木头人”（the dummy）。这位女士正是托尔德伯爵夫人。
 
 ===Original===
 Throughout the meal he devoted himself to her, paying her every possible attention, and relating to her eager ears tales of strange and wonderful experiences in hazardous places, of the chase of wild animals or of human beings in parts of the world that are little frequented. He spoke with a grim earnestness, a savage unrestraint, enjoying once more in recollection the powers he had exercised in such circumstances. He realized what it was that drove this woman to the gambling-dens, and it seemed as if this sudden disclosure gave him a pang, as if there opened up within him a chasm and a gulf so deep that only a palpitating human heart could fill it. With his imagination and with his bold recital he was pursuing such a heart, as in the jungle he had pursued the tiger. The hope of conquest inflamed his blood; he felt he must make it his own.
@@ -4035,11 +4019,9 @@ At home he drank until all around him had dissolved in the mists of intoxication
 ===Chinese===
 马布斯看见了她的手势，血直往额头上涌。他被炽烈的欲望烧得满面通红，再也无法忍受别人的目光落在她身上……别的陌生人同她攀谈……别的男人的嘴唇吻上她的手……更无法忍受任何别的意志强加于她的念头。理应抵达她的，是他的血的召唤。他满怀炽情与欲望，离开宅邸，驱车回家。
 
-然而他所有的思绪都聚在她身上。他飞快地拉大着两人之间的距离，仿佛正把那块流血的肉从自己身上撕下来，一面朝着那个充塞着他体内渴念深渊的幻影呼喊：「死亡与欲望！死亡与欲望！」
+然而他所有的思绪都聚在她身上。他飞快地拉大着两人之间的距离，仿佛正把那块流血的肉从自己身上撕下来，一面朝着那个充塞着他体内渴念深渊的幻影呼喊：“死亡与欲望！死亡与欲望！”
 
 回到家中，他一杯接一杯地喝，直喝得周遭一切都消融在醉意的迷雾里，眼前只剩她的心，她那颗流血的心，被他亲手从她可爱的身体里攫出，握在他的掌中，撩拨着他、煽燃着他的欲火。
-
----
 
 ===Original===
 At length came the day when Countess Told should enter upon her prison experiences. She repaired to Wenk’s chambers, and he took her to the building, making the governor au courant of the whole story. Before being led to the cell, she asked, “How long am I to stay there?”
@@ -4055,19 +4037,17 @@ At length came the day when Countess Told should enter upon her prison experienc
 Wenk assented. A warder took possession of the Countess, and as she went with him she smiled back at Wenk. “Good luck!” cried he, ere she vanished along the corridor.
 
 ===Chinese===
-托尔德伯爵夫人开始狱中体验的日子终于到了。她前往文克的办公处，由他带往那座大楼，并让监狱长对全部内情了然于胸。在被带往牢房之前，她问：「我要在那里待多久？」
+托尔德伯爵夫人开始狱中体验的日子终于到了。她前往文克的办公处，由他带往那座大楼，并让监狱长对全部内情了然于胸。在被带往牢房之前，她问：“我要在那里待多久？”
 
-「您愿意待多久就多久，伯爵夫人，」文克答道，「这全看您的本事。当然，只要您一句话，您立刻就能出去，哪怕还没达到目的。」
+“您愿意待多久就多久，伯爵夫人，”文克答道，“这全看您的本事。当然，只要您一句话，您立刻就能出去，哪怕还没达到目的。”
 
-「我有的是时间，」她答道，「不过下周一我想请个假，好去赴一个约会。」
+“我有的是时间，”她答道，“不过下周一我想请个假，好去赴一个约会。”
 
-「完全可以，这好安排。如果您许可，到时候我来接您。再说，到那时您肯定有东西可汇报了吧！」
+“完全可以，这好安排。如果您许可，到时候我来接您。再说，到那时您肯定有东西可汇报了吧！”
 
-「最后还有一件事，文克博士，」伯爵夫人说，「我想让您知道，我丈夫已经知晓这个秘密，您会去见他的，对吗？答应我！」
+“最后还有一件事，文克博士，”伯爵夫人说，“我想让您知道，我丈夫已经知晓这个秘密，您会去见他的，对吗？答应我！”
 
-文克应承下来。一名看守接管了伯爵夫人，她随他走去时，回头朝文克嫣然一笑。「祝您好运！」他在她消失于走廊尽头前喊道。
-
----
+文克应承下来。一名看守接管了伯爵夫人，她随他走去时，回头朝文克嫣然一笑。“祝您好运！”他在她消失于走廊尽头前喊道。
 
 ===Original===
 The Countess had left the Privy Councillor’s house in a strange tumult of feeling. The stranger who had so impressed her had suddenly disappeared, but his forceful personality had left its mark, and she could not free herself of it. This mysterious and compelling power of his effaced the image of Wenk, and the latter receded into the background.
@@ -4083,9 +4063,9 @@ She was to see the stranger again on Monday. “I am asking your neighbour at th
 
 牢房的门在她面前打开时，她觉得，她将在这狭窄的空间、这远离尘世的冰冷怪异的小屋里度过的时光，将成为一段磨砺期，一段检验自我的时日。
 
-周一她将再见到那个陌生人。「下周一，我打算再请你晚餐桌旁的那位邻座，来同我们的灵媒办一次通灵会，」老枢密顾问曾带着狡黠的微笑对她说，「上回他临时有事被叫走，这回得把损失的光阴补回来。不过，他就算没见着睡着的灵媒，至少见到了醒着的托尔德伯爵夫人！」
+周一她将再见到那个陌生人。“下周一，我打算再请你晚餐桌旁的那位邻座，来同我们的灵媒办一次通灵会，”老枢密顾问曾带着狡黠的微笑对她说，“上回他临时有事被叫走，这回得把损失的光阴补回来。不过，他就算没见着睡着的灵媒，至少见到了醒着的托尔德伯爵夫人！”
 
-「好啊！我很乐意再见他一面，」她当时用友好而不置可否的口吻答道。
+“好啊！我很乐意再见他一面，”她当时用友好而不置可否的口吻答道。
 
 ===Original===
 The door of the cell closed behind her, and she saw a figure seated on a stool, but it did not turn round. “Well?” it said growlingly.
@@ -4097,13 +4077,13 @@ The dancer turned round slowly. When she at length faced the Countess, the latte
 She began chattering at once, as if quite oblivious of Cara’s sullen mood. “Just imagine, they actually caught us all﻿—at Schramm’s﻿—the most noted resort of them all! I can tell you there was a fine to-do, my dear. One man sobbed, another tried to jump out of the window, and you know they are all shut up tight! Somebody sat down and wailed, ‘Oh my wife, my four children, I am disgraced forever!’ There was a tremendous fluttering in the dovecot. I could not slip away in time, and so they got me too! Tell me what is the best thing for me to do? There’s nothing wrong in entering a gaming-house, and I have never once played!”
 
 ===Chinese===
-牢门在她身后关上，她看见一个身影坐在小凳上，却并没有回过头来。「怎么？」那身影粗声粗气地说。
+牢门在她身后关上，她看见一个身影坐在小凳上，却并没有回过头来。“怎么？”那身影粗声粗气地说。
 
-「早上好。」伯爵夫人说。
+“早上好。”伯爵夫人说。
 
-那舞女缓缓转过身来。待她终于面对伯爵夫人时，后者发出一声轻呼，带着装得惟妙惟肖的惊讶，急忙迎向卡拉，喊道：「什么，*你*在这儿，亲爱的！我们可是认识的呀！多巧的缘分！」
+那舞女缓缓转过身来。待她终于面对伯爵夫人时，后者发出一声轻呼，带着装得惟妙惟肖的惊讶，急忙迎向卡拉，喊道：“什么，*你*在这儿，亲爱的！我们可是认识的呀！多巧的缘分！”
 
-她立刻滔滔不绝地说起来，仿佛全然没有察觉卡拉的阴沉脸色。「你想想看，他们竟然把我们都抓住了——就在施拉姆餐馆——那最有名的一家销金窟！我告诉你吧，亲爱的，那可真是一场好乱子。有人呜呜地哭，有人想从窗户往外跳，你知道的，他们全都被关得死死的！有个家伙一屁股坐到地上哀号：『哦，我的老婆，我的四个孩子，我这辈子算是完了！』整个鸽棚里顿时一片扑腾。我没来得及溜掉，也就被他们一并抓了来！你说说我该怎么办才好？进赌场又不犯法，我可是从来没有玩过一把！」
+她立刻滔滔不绝地说起来，仿佛全然没有察觉卡拉的阴沉脸色。“你想想看，他们竟然把我们都抓住了——就在施拉姆餐馆——那最有名的一家销金窟！我告诉你吧，亲爱的，那可真是一场好乱子。有人呜呜地哭，有人想从窗户往外跳，你知道的，他们全都被关得死死的！有个家伙一屁股坐到地上哀号：‘哦，我的老婆，我的四个孩子，我这辈子算是完了！’整个鸽棚里顿时一片扑腾。我没来得及溜掉，也就被他们一并抓了来！你说说我该怎么办才好？进赌场又不犯法，我可是从来没有玩过一把！”
 
 ===Original===
 But Cara only eyed her gloomily.
@@ -4117,11 +4097,11 @@ But Cara only eyed her gloomily.
 ===Chinese===
 可卡拉只阴郁地打量着她。
 
-「倒是说句话呀。出什么事了吗？」伯爵夫人恳求道。
+“倒是说句话呀。出什么事了吗？”伯爵夫人恳求道。
 
-「事情就是，我要你别来烦我，」对方答道，「那个沙色胡须的年轻先生在场吗？」
+“事情就是，我要你别来烦我，”对方答道，“那个沙色胡须的年轻先生在场吗？”
 
-「你是说跟巴施对阵的那位？不，他不在。那晚以后我再没见过他。」
+“你是说跟巴施对阵的那位？不，他不在。那晚以后我再没见过他。”
 
 ===Original===
 “Was the old Professor there?”
@@ -4133,13 +4113,13 @@ But Cara only eyed her gloomily.
 Suddenly she sprang from her stool and seized the Countess by the shoulders. “You were with the rest of us. I want to drum it into your head,” she continued with increasing vehemence, “that there never was anybody so treacherously betrayed as I have been. And there was no reason for doing it, for I was an artiste, a well-known and admired artiste, and here I am now, forsaken and betrayed! Cast aside like a squeezed-out orange!”
 
 ===Chinese===
-「老教授在场吗？」
+“老教授在场吗？”
 
-「不，他也没见着。」
+“不，他也没见着。”
 
-「那你就不用再往下讲了；我不感兴趣。整个世界连枚大头针都不值。我惨得很，因为我被人抛弃、被人出卖了。生活对我再也没有一点趣味。我完了，毁了，谁也不再为我操心，就像我不过是一只冻僵的田鼠。他们是多么肮脏的狗东西！」
+“那你就不用再往下讲了；我不感兴趣。整个世界连枚大头针都不值。我惨得很，因为我被人抛弃、被人出卖了。生活对我再也没有一点趣味。我完了，毁了，谁也不再为我操心，就像我不过是一只冻僵的田鼠。他们是多么肮脏的狗东西！”
 
-她突然从小凳上跳起来，一把抓住伯爵夫人的肩膀。「你当时同我们大家在一起。我要把这话敲进你的脑袋，」她的口气越来越激烈，「从来没有谁像我这样被人背信弃义地出卖过。而且根本没有理由这样对我，因为我是个女艺人，一个赫赫有名、人人倾慕的女艺人，可如今落得这般下场，被抛弃、被出卖！像一只榨干了的橘子似的被扔在一边！」
+她突然从小凳上跳起来，一把抓住伯爵夫人的肩膀。“你当时同我们大家在一起。我要把这话敲进你的脑袋，”她的口气越来越激烈，“从来没有谁像我这样被人背信弃义地出卖过。而且根本没有理由这样对我，因为我是个女艺人，一个赫赫有名、人人倾慕的女艺人，可如今落得这般下场，被抛弃、被出卖！像一只榨干了的橘子似的被扔在一边！”
 
 ===Original===
 “Why did he forsake you?” asked the Countess shyly. In her own mind she seemed but a simple child in the presence of this wild and passionate personality. Yes, he had forsaken her, left her forever, she reflected, and she shuddered at the thought. And now he was dead. At the moment she felt doubtful of the enterprise she had undertaken. “He is dead,” she said in a low voice which vibrated.
@@ -4151,13 +4131,13 @@ Suddenly she sprang from her stool and seized the Countess by the shoulders. “
 But the other exclaimed passionately, “What are you saying? The man I mean is not dead; he is alive, and yet I sit here in prison. Yonder in the town outside he stands, strong as a tower, firm as a rock, I tell you! How can a puny thing like you know what he was? All others were as dirt beneath his feet, and their faithlessness too small a trifle to consider! Hull is dead, but what does *that* matter? Who cares an atom about *him*? But that other, the master, the lord, he lives there in the free air, where there is light and love and life﻿ ﻿… where he might bear to have me lying at his feet, like a rug that only serves to warm his toes. He is the great man, the lord, the master! He is a bear, a lion, a royal Bengal tiger, do you hear? He does not belong to this cold and frosty land; he comes from Bengal, from paradise, from a place I shall never see again! And I﻿—I﻿—am left to linger in this dungeon!”
 
 ===Chinese===
-「他为什么抛弃你？」伯爵夫人怯生生地问。在这狂野炽烈的个性面前，她自觉不过是个单纯的孩子。是的，他抛弃了她，永远地离开了她，她这样想着，为这个念头打了个寒噤。而如今他死了。此刻，她对自己承担的这桩使命产生了动摇。「他死了，」她低声说，声音微微震颤。
+“他为什么抛弃你？”伯爵夫人怯生生地问。在这狂野炽烈的个性面前，她自觉不过是个单纯的孩子。是的，他抛弃了她，永远地离开了她，她这样想着，为这个念头打了个寒噤。而如今他死了。此刻，她对自己承担的这桩使命产生了动摇。“他死了，”她低声说，声音微微震颤。
 
-「谁？」卡拉喊道。
+“谁？”卡拉喊道。
 
-「你的朋友……赫尔呀！」伯爵夫人答道，准备满怀同情地走进这姑娘的感情里去，文克的身影在她潜意识中愈发淡薄。
+“你的朋友……赫尔呀！”伯爵夫人答道，准备满怀同情地走进这姑娘的感情里去，文克的身影在她潜意识中愈发淡薄。
 
-可对方激昂地喊道：「你在说什么？我说的那个人没有死；他活着，而我却坐在这儿蹲监狱。在外面的城里，他就在那儿站着，塔一般强壮，岩石一般坚实，我告诉你！像你这样瘦弱的小东西，怎么会懂得他是什么人？其余所有人在他脚下都不过是尘土，他们的背信弃义也小得不值一顾！赫尔死了，可*那*又有什么要紧？谁肯为*他*费半个原子的心？可另外那一位，那主人，那君王，他活在自由的空气里，那里有光，有爱，有生命……在那里，他兴许还受得住我躺在他的脚边，像一条只配给他暖脚趾的地毯。他是伟人，是君王，是主人！他是一头熊，一头狮子，一头皇家孟加拉虎，你听见了吗？他不属于这片寒冷冰封的土地；他来自孟加拉，来自天堂，来自一个我再也见不着的地方！而我——我——却留在这儿的地牢里苦熬！」
+可对方激昂地喊道：“你在说什么？我说的那个人没有死；他活着，而我却坐在这儿蹲监狱。在外面的城里，他就在那儿站着，塔一般强壮，岩石一般坚实，我告诉你！像你这样瘦弱的小东西，怎么会懂得他是什么人？其余所有人在他脚下都不过是尘土，他们的背信弃义也小得不值一顾！赫尔死了，可*那*又有什么要紧？谁肯为*他*费半个原子的心？可另外那一位，那主人，那君王，他活在自由的空气里，那里有光，有爱，有生命……在那里，他兴许还受得住我躺在他的脚边，像一条只配给他暖脚趾的地毯。他是伟人，是君王，是主人！他是一头熊，一头狮子，一头皇家孟加拉虎，你听见了吗？他不属于这片寒冷冰封的土地；他来自孟加拉，来自天堂，来自一个我再也见不着的地方！而我——我——却留在这儿的地牢里苦熬！”
 
 ===Original===
 Suddenly she said, quite calmly and seriously, “Tell me, do you think there are men whose will is so strong that they can break down even these walls when they know how passionately I desire it?”
@@ -4167,11 +4147,11 @@ Suddenly she said, quite calmly and seriously, “Tell me, do you think there ar
 “He! he! the conqueror!” sang Cara, with a sound of passion in her tone, and in the Countess’s heart, too, there sprang up, like a marble image, the form of the man she had met a few evenings before. On her heart this image was sculptured, and she allowed its impress to recur again and again and remain there.
 
 ===Chinese===
-她忽然说道，语气十分平静而郑重：「告诉我，你以为世上有那样的男人吗——意志坚强到只要知道我渴望得多么炽烈，就能连这些墙壁都推倒？」
+她忽然说道，语气十分平静而郑重：“告诉我，你以为世上有那样的男人吗——意志坚强到只要知道我渴望得多么炽烈，就能连这些墙壁都推倒？”
 
-「外面没有这样的人，我们内心却有！」伯爵夫人答道，被那场方才向她当头倾泻的感情暴风雨卷走了。她心想，自己竟存心去智取一个活人，多么可鄙啊。她在自己的估量中觉得卑劣起来，把一切计划和承诺都抛到了九霄云外，在这个奇异的人格面前，她像电流的火花一般开始发光。「是的，这样的人就在我们心里！」她重复道。
+“外面没有这样的人，我们内心却有！”伯爵夫人答道，被那场方才向她当头倾泻的感情暴风雨卷走了。她心想，自己竟存心去智取一个活人，多么可鄙啊。她在自己的估量中觉得卑劣起来，把一切计划和承诺都抛到了九霄云外，在这个奇异的人格面前，她像电流的火花一般开始发光。“是的，这样的人就在我们心里！”她重复道。
 
-「嘿！嘿！那征服者！」卡拉吟唱般地说，音调里带着炽情。而在伯爵夫人的心里，也像一尊大理石像般，升起了几天前的那个晚上她遇见的那个男人的身影。这形象雕镌在她的心上，她任由它的印痕一次次浮现，滞留不去。
+“他！他！那征服者！”卡拉吟唱般地说，音调里带着炽情。而在伯爵夫人的心里，也像一尊大理石像般，升起了几天前的那个晚上她遇见的那个男人的身影。这形象雕镌在她的心上，她任由它的印痕一次次浮现，滞留不去。
 
 ===Original===
 “Do you love him?” she asked the dancer.
@@ -4185,11 +4165,11 @@ She broke off suddenly. She dared not put into words the fancies evoked within h
 The two women sat close together, the Countess on the ground. Both seemed alike to be struck down by an invisible and imperious fist, striking at these centres of abandonment and yearning and self-betrayal. After the hasty and intimate avowals forced from them, the shadow of silence fell upon them.
 
 ===Chinese===
-「你爱他吗？」她问那舞女。
+“你爱他吗？”她问那舞女。
 
-可对方答道，像掸开一件不值一想的小物件：「我……爱？我是*崇拜*他！」
+可对方答道，像掸开一件不值一想的小物件：“我……爱？我是*崇拜*他！”
 
-「我不爱他！」伯爵夫人急忙申明，追逐着她心里唤起的那幅影像。「可他毕竟伟大，超乎凡人。他自身就是一个世界。在这温驯平静的生活中间，他就像一座丛林、一片原始森林。在我感觉里，他体内必定既有猛虎又有巨蛇，还有自然之中一切最大胆的东西：那些参天的巨树，那些狂野而人迹不至的密林。你知道吗，人可以一直往那密林深处爬呀爬，永远走不到尽头，却始终还在他的身体里！」
+“我不爱他！”伯爵夫人急忙申明，追逐着她心里唤起的那幅影像。“可他毕竟伟大，超乎凡人。他自身就是一个世界。在这温驯平静的生活中间，他就像一座丛林、一片原始森林。在我感觉里，他体内必定既有猛虎又有巨蛇，还有自然之中一切最大胆的东西：那些参天的巨树，那些狂野而人迹不至的密林。你知道吗，人可以一直往那密林深处爬呀爬，永远走不到尽头，却始终还在他的身体里！”
 
 她蓦地住了口。她不敢把心里唤起的那些幻想说出口。因为那位怪癖被她一一宽容的丈夫，于她已无异于一位兄长——不，一位父亲。把他们系在一起的是那销魂的一个钟头，没有任何人知晓，甚至没有丝毫疑心。正是那样一个钟头，两个人格熔铸为一，造出一个新的生命，日后它会降生于世，开始一段被无形的纽带缚在那个神秘时刻上的生活。那些丝线或许会被从原处扯断、崩裂、扭歪，却依旧缠结在一起。此刻占据她的，只剩一个愿望：再一次不受拘束地把感官交付给那种对生命深处的意识——它如梦境般包裹着她，而她又不断地把它推到一旁。
 
@@ -4205,9 +4185,9 @@ The Countess shrank back, feeling herself, beside the other, to resemble a hare 
 Food was pushed into the cell, but neither of the women perceived it. It grew dark, and the dancer lay down, fully dressed, upon one of the plank beds. The Countess imitated her and stretched herself on the other straw pallet. The night passed by, and in the long sleepless hours their fancies flowed into a dark and turgid stream.
 
 ===Chinese===
-「说句话呀！」伯爵夫人怯怯地恳求。
+“说句话呀！”伯爵夫人怯怯地恳求。
 
-「闭嘴，不然我就掐死你……用我自己的这双手！」舞女喊道。
+“闭嘴，不然我就掐死你……用我自己的这双手！”舞女喊道。
 
 伯爵夫人缩了回去，觉得自己在对方身旁，就像一只落在猛禽利爪下的野兔。
 
@@ -4231,21 +4211,21 @@ The Countess had not the courage to repeat her tissue of lies, and she remained 
 “Yes.”
 
 ===Chinese===
-黑暗中忽然响起卡拉的声音：「你睡着了吗？」
+黑暗中忽然响起卡拉的声音：“你睡着了吗？”
 
-「没有。」
+“没有。”
 
-「你为什么会在这儿？」
+“你为什么会在这儿？”
 
 伯爵夫人没有勇气把那套编好的谎话再重复一遍，便沉默了。卡拉也沉默了一阵，随后突然说：
 
-「你是被打发来套我话的！我说过什么吗？」
+“你是被打发来套我话的！我说过什么吗？”
 
-「说过。」
+“说过。”
 
-「关于*他*？」
+“关于*他*？”
 
-「说过。」
+“说过。”
 
 ===Original===
 “Did I tell you his name?”
@@ -4261,17 +4241,17 @@ The Countess had not the courage to repeat her tissue of lies, and she remained 
 “When you want me to.”
 
 ===Chinese===
-「我说过他的名字吗？」
+“我说过他的名字吗？”
 
-「没有。」
+“没有。”
 
-「那还好。不然的话，你休想活着离开这个地方。不过你要是在撒谎，假如我真的告诉过你，那我现在告诉你：他*根本*没有名字。他是一千个人，是一整个民族，是宇宙的一部分！」
+“那还好。不然的话，你休想活着离开这个地方。不过你要是在撒谎，假如我真的告诉过你，那我现在告诉你：他*根本*没有名字。他是一千个人，是一整个民族，是宇宙的一部分！”
 
-「跟我一直在想的那个男人一模一样，」伯爵夫人心里想着，可过了一瞬，她已经不知道自己方才究竟有没有把心里话说出声来。
+“跟我一直在想的那个男人一模一样，”伯爵夫人心里想着，可过了一瞬，她已经不知道自己方才究竟有没有把心里话说出声来。
 
-「你什么时候走？」
+“你什么时候走？”
 
-「你想让我走，我就走。」
+“你想让我走，我就走。”
 
 ===Original===
 “Then go at once, and tell everything I have told you!”
@@ -4285,15 +4265,15 @@ The Countess had not the courage to repeat her tissue of lies, and she remained 
 “Nothing is different,” asserted the dancer vehemently. “Everything is as it was and will ever be. He is out there, free as the air; I am here like a carcass rotting on the ground. Tell everything you know.”
 
 ===Chinese===
-「那就马上走，把我告诉你的统统说出去！」
+“那就马上走，把我告诉你的统统说出去！”
 
-「不。」伯爵夫人斩钉截铁地答道。
+“不。”伯爵夫人斩钉截铁地答道。
 
-「你为什么不？你来的不就是这个目的吗？」
+“你为什么不？你来的不就是这个目的吗？”
 
-「现在情形不一样了。」
+“现在情形不一样了。”
 
-「没有什么不一样的，」舞女激烈地断言，「一切都跟从前一样，也将永远如此。他在外头，自由得像空气；我在这儿，像一具在地上腐烂的尸首。把你知道的统统说出去。」
+“没有什么不一样的，”舞女激烈地断言，“一切都跟从前一样，也将永远如此。他在外头，自由得像空气；我在这儿，像一具在地上腐烂的尸首。把你知道的统统说出去。”
 
 ===Original===
 “I shall say nothing!”
@@ -4307,11 +4287,11 @@ Then the dancer grew calm again, but a few moments later she burst into tears an
 The Countess lay still on her pallet. She felt as if a naked soul with claws, whence the skin and tissues had been withdrawn, were clutching at her heart and holding it within its grasp. She felt her own blood shudder and leap up beneath the claws and mingle with that of the other. This naked soul that clutched at her was her sister. She was akin in blood to the criminal yonder, but neither of the women knew that he who had thus caused their hearts to beat in unison during this night in prison was one and the same mysterious being.
 
 ===Chinese===
-「我一个字也不会说！」
+“我一个字也不会说！”
 
-「为什么不，你——你这个该死的贱货！」她尖声叫道。
+“为什么不，你——你这个该死的贱货！”她尖声叫道。
 
-「因为你这么爱他！」
+“因为你这么爱他！”
 
 舞女随即又平静下来，可没过片刻，她便泪如泉涌，狂乱而无拘无束地抽噎起来。
 
@@ -4377,7 +4357,7 @@ Shortly after Constance telephoned again: “Seven men have left. It is Poldring
 Then Wenk had to hurry, so that he might call for the Countess at the prison at four o’clock. It was then half-past three, and he was alone in the house. He telephoned for his car, and just as he was going downstairs he heard a knock at the front door. He opened it.
 
 ===Chinese===
-片刻之后康斯坦茨又来电话：“七人已经动身。留下的是波尔德林格；他去了「黑公牛」酒馆，在那里受到了监视。”
+片刻之后康斯坦茨又来电话：“七人已经动身。留下的是波尔德林格；他去了“黑公牛”酒馆，在那里受到了监视。”
 
 “好。谢谢。请七点钟再往这里来电话；此间若有要事发生，即报刑事调查部。”
 
@@ -4485,13 +4465,11 @@ They left the house together, and Wenk drove rapidly to the prison. “The lady 
 “What has happened?” said Wenk to himself. “What is up?” He felt disappointed and angry as he took his seat in the car again.
 
 ===Chinese===
-“那就更好。也许下一次，这类破例之举就可以免了。……
+“那就更好。也许下一次，这类破例之举就可以免了。……”
 
 “看来，监狱长，您在这个职位上坐得并不十分安稳。我会替您到内政部长（Home Secretary）面前进一言！再会。”
 
 “这是怎么回事？”文克暗自思忖。“出了什么岔子？”他重新坐进汽车，心里又是失望又是恼火。
-
----
 
 ===Original===
 At seven o’clock that evening the Countess drove to the Privy Councillor’s mansion. She found the same company assembled there as on the last occasion, and this time, too, she saw as little of them. Around her and Dr. Mabuse, her partner at the supper-table, the conversation rose and fell, isolating them from the rest. Her neighbour was more silent than on the previous occasion, but everything he said was spoken with an impressive intent, directed towards a goal which was unrecognizable.
@@ -5005,8 +4983,6 @@ The Count answered quickly, reddening as he spoke, “Yes, I want to speak to my
 
 “我也会去见她。”文克说。
 
----
-
 ===Original===
 The Privy Councillor received Wenk at once. As amiably as he could, and in the pleasantly sarcastic tone which distinguished him on all occasions, he told Wenk that his opinion was that the Count had been anxious to adventure something that might raise him in his wife’s esteem. The force of her personality stood far above his own, and he hoped to attain to it by undertaking so hazardous a scheme as to “pack” the cards and win the game. It was not on account of the money, he was convinced of that. He merely wanted to exercise his imagination in adventure as his wife did, but her strength of character always ensured a safe way of escape. For the more feeble personality the first attempt had ended in misfortune. His fantasies had been excited by the current stories of the thieving band of gambling cheats, and the whole affair was mainly due to his neighbour at the table, whose own desire for gain influenced a weaker character and thus paved the way to a society scandal.
 
@@ -5308,8 +5284,6 @@ When he had left her, leaving behind nothing but the impression of his dominatin
 
 他走后，除了他那统辖一切的意志留下的印迹，什么也没留下；她却觉得房间里像缺了点什么。她倒宁愿他仍旧站在那里，她的孤寂之感漫无边际，把她整个人淹没了。无底的深渊在她面前张开，幽灵般的身影朝她做着哀告的手势。可她不能纵身跳下去；她攀着一根纤细的须根；她知道，那是往日生活残留给她的最后一点残余。她甚至巴望这根须根也被扯断，因为她宁可直面完整的死亡，也不愿悬在虚空之上。
 
----
-
 ===Original===
 Mabuse went backwards and forwards in his room. He was like a caged beast, caught between his rage for vengeance and lust of domination on the one hand and the resistance raised to the attainment of his goal on the other. That which baffled him was such a trifle, merely the memories binding a wife to the hours she has passed with her husband, either alone or in company, and because it was so slight an obstacle, the desire to remove and destroy it utterly possessed him with fury such as he had not known till now.
 
@@ -5408,8 +5382,6 @@ But Spoerri did not understand him. He looked up at his master with glassy eyes,
 
 “*我*就行！而且我一定要做到！……睡！”他忽然说道，随即站起身，一脚把对方踹开。他朝前走了几步，不得不寻个支撑。然后他打起精神，意志力仿佛被夹在一只铁的老虎钳里。他挺得笔直，纹丝不晃，酒意烧身、亢奋已极，走进伯爵夫人住的那个房间，一言不发地留在她那里。而从那屈辱的时刻起，这个女人也承认了他的至高地位。她忘掉了自己的过去，忘掉了自身，心甘情愿地顺从了自己的主人。
 
----
-
 ===Original===
 During the night Mabuse started for Lake Constance. Just as he was approaching the villa at Schachen, having extinguished his lights, he narrowly missed a collision with the engine of the steamroller which was standing in the road a few yards from the garden entrance. It was directly in front of him when he applied his brakes, and he therefore did not drive up to the house, but continued along the road for another kilometre, then left the car standing and went back to the house by the shore-path.
 
@@ -5419,8 +5391,6 @@ During the night Mabuse started for Lake Constance. Just as he was approaching t
 夜里，马布斯动身前往博登湖。他熄了车灯，正驶近沙兴的别墅时，险些撞上那台停在路上、离花园入口只有几码远的蒸汽压路机的机身。他踩下刹车时，它正好横在眼前，于是他没有把车开到宅子跟前，而是沿路又驶出一公里，把车撂下，再从湖岸小径走回宅子。
 
 “你怎么不告诉我压路机在这儿？”他专横地质问乔治。“哪怕一只火柴盒撂在街上，都可能出卖我们。去把汽车取回来，快！它停在瓦瑟堡（Wasserburg）附近的公路上。把它藏好，立刻回到这儿来。”
-
----
 
 ===Original===
 Next morning the telephone bell woke Wenk from his sleep. “News from the steamroller,” he heard, and was at once wide awake.
@@ -5439,8 +5409,6 @@ Next morning the telephone bell woke Wenk from his sleep. “News from the steam
 “昨夜两点钟左右来了一辆汽车，正停在我们压路机跟前，随后又开走了。因为它没开车灯，我派施米德（Schmied）骑自行车跟了上去。他在约莫一公里外发现了它，孤零零撂在路边，便立刻回来报告。我潜进别墅的花园，可是狗叫了起来，我只得到外头绕着湖岸走。我看见一个男人从湖那边走来，进了宅子。等我和施米德回去找那辆车，它已经无影无踪。今天早上什么异常也没有！”
 
 “谢谢。今天你们就能见到我到场。”
-
----
 
 ===Original===
 An hour before this conversation took place on the telephone, while still dark, Mabuse left the villa. He was wearing women’s clothes and was rowed across to Nonnenhorn. A motorboat approached, and in it was a fisherman returning from a smuggling expedition. Mabuse accosted him, but the man said he was in a hurry, for he must take his fish home. Then Mabuse at one bound sprang into his boat, overpowered him, threw him down and gagged him, and then transferred him to the rowing-boat. He took off his female garments, beneath which he was dressed as a fisherman, and making a wide detour, he returned to shore and went to the farm where in a barn the car was concealed. George was lying in it asleep.
@@ -5465,8 +5433,6 @@ When once again in his house at Munich he went straight to bed. He controlled hi
 当晚，马布斯正坐在赌台前，眼前忽然浮现出那台蒸汽压路机——就是他踩下刹车时赫然横在面前的那个庞然大物。那台巨大的机器在黑暗中显出轮廓，仿佛正要朝他压下来；在他的幻想里，它渐渐变成一副奇形怪状，最后露出了检察官的五官。他一回想起它，它便像某种洪荒巨兽般矗立在眼前，长着文克的脸，眼看就要扑上来把他碾碎。马布斯感到一阵莫名的不安，突然离开了正输着钱的赌台，连夜驱车赶回慕尼黑。一路上，他觉得自己这一举动可笑，仿佛这阵冲动全无道理。“我对那个女人的欲望，会压倒对那个该死律师的任何恐惧，”他想，然而文克似乎仍旧挡在他的路上，比以往任何时候更加强大。他怎么还在？难道马布斯下的命令还不够分明吗？若是不够，他会再下一道！
 
 重新回到慕尼黑的宅邸后，他径直上床。他克制住去伯爵夫人那里的欲望，转眼便沉沉睡去。
-
----
 
 ===Original===
 When the road-menders in Schachen returned to work after their midday rest, a man who had come out of the inn attached himself to their party, saying that he wanted to speak to the overseer. Was it likely he could find a job? he asked them.
@@ -5810,8 +5776,6 @@ He began drinking brandy, and he drank it out of a claret tumbler. When he had h
 
 他开始喝白兰地，用的是喝红葡萄酒的大杯。三杯下肚，他已经醉了。这时他仿佛觉得，医生落下了一件什么东西，那东西就摆在他面前。他不知道那是什么，伸手想去抓，它却猛地蹿进了他的脑袋。它像一枚楔子钉在那里，紧紧嵌在脑子的两大半球之间。恐惧攫住了他，把他的勇气撕成碎片。“医生！医生！”他喊叫起来，听见自己的声音在空荡荡的房间里回响。世界这样广大，他却孑然一身。随后，他便失去了知觉。
 
----
-
 ===Original===
 Karstens succumbed to his wounds, and again the public imagination busied itself with the death of a second victim. Wenk found himself in a difficulty and decided one day to make a final appeal to the dancer. He went to her cell.
 
@@ -5875,8 +5839,6 @@ Wenk went off quickly, thinking it best not to disturb this attitude of mind but
 然而这些话却让他羞愧难当，说出口时脸都红了；他带着钻心的痛楚，回想起同那位失踪的夫人屈指可数的几次会面——正是那几次会面，把他同她如此紧密地缚在了一起。可他的话在舞女身上激起的反应全然出人意料。她仰面倒回铺板，放声抽泣，想说话，却一个字也吐不出来，随即攥紧双拳，绝望地举到额前。
 
 文克快步离开，心想最好不要搅扰她这种心绪，索性由她整个人沉湎进去。他开门时，一个人影撞在门上，却原来是看守——照他自己的说法，此刻正是他查看囚犯的当班时辰。“好。”文克说着，径自出去了。
-
----
 
 ===Original===
 Shortly afterwards the following things occurred. Near Hengnau, on the borders of Würtemberg, a man was detained and arrested as he was about to drive cattle to Würtemberg. At first he pretended to be dumb, but afterwards he raged furiously at his capture. The examining counsel, in order to intimidate him, said one day, “You had better confess before the new law is passed. If you are tried before then you may get off lightly, but later on it may cost you your head.”
@@ -5949,8 +5911,6 @@ Pesch left a wife and five children, and since the family breadwinner was gone, 
 
 ===Chinese===
 “我一定照办。”赫尔说，“多亏您出了这个主意。”
-
----
 
 ===Original===
 The next evening Wenk was walking from the Marstall to the Maximilianstrasse, and as he passed the Four Seasons Hall he thought he saw someone he knew in the crowd in front of him struggling to gain an entrance; but he could not recall who it was, and went straight ahead. As he walked on he strove to remember whose back and shoulders it was that had seemed so familiar, but he could not place the individual. Soon afterwards he came to an advertisement window in which the scheme of a popular lottery was displayed. The large letters could be seen through the dusty pane, and the words “Lucky Chance” stood out. These words at once gave Wenk the clue he had been seeking. The back he had noticed belonged to the sandy-bearded gambler.
@@ -6264,7 +6224,6 @@ Before doing anything else he drove to the prison, for the time Cara Carozza had
 ===Chinese===
 在做任何别的事情之前，他先驱车去了监狱，因为卡拉·卡罗扎要求的期限现在已经届满，而她可能吐露的话，多半会给他这桩行动的成功盖上最后的印章。
 
----
 ===Original===
 Early that morning, when it was time for the warder of the women’s prison to make his first round, the door of Cara’s cell was opened. The dancer was still asleep. She was shaken by the shoulder and, awaking quickly, found the warder bending over her, yet it was not the warder, it was Spoerri. Surely she was dreaming? But no, she was still in prison. How came Spoerri to her bedside? She put her hand to her eyes to shut out the vision, and yet she knew in her heart it was reality. Spoerri was standing there. He said to her:
 
@@ -6277,7 +6236,7 @@ Early that morning, when it was time for the warder of the women’s prison to m
 ===Chinese===
 那天清早，到了女子监狱看守查第一遍牢的时候，卡拉的牢门开了。舞女还在酣睡。有人摇她的肩膀，她很快醒了过来，发现看守正俯身对着自己——然而那不是看守，是施佩里。莫非她是在做梦？不，她分明还在牢里。施佩里怎么会到她的床边来？她抬手遮住眼睛，想把幻影挡在外面，可她心里明白，这是现实。施佩里就站在那里。他对她说：
 
-“你总该如何道，我同那看守是串通一气的吧？”她点了点头。“那么你也该如何道，昨天检察官来见你时发生的事，他已经讲给我听了？”
+“你总该知道，我同那看守是串通一气的吧？”她点了点头。“那么你也该知道，昨天检察官来见你时发生的事，他已经讲给我听了？”
 
 “他都对你们说了些什么？”姑娘屏着气问。
 
@@ -6437,11 +6396,10 @@ She shouted aloud, then she grew fearful lest her cries might endanger the belov
 ===Chinese===
 施佩里匆匆走了，那只小瓶留在卡拉手里。瓶子已被她滚烫的手攥得温热。
 
-“他不相信我，”她浑身发抖地自言自语。“博士再也不会相信我了。奇怪——可是，还能有什么更大的证明，能献出来证明我始终忠于他呢？哦，生命！卑贱的、不可理喻的、烦扰人心的生命！我这可怕的一生！来吧！”她冲着瓶子呼唤道；“我们要让他看看，我没什么可怕。我们要向你证明，你……人中之王……你这迷人的凶手！你这堂皇的毁灭者！我的恐怖，我的至乐！……” 
+“他不相信我，”她浑身发抖地自言自语。“博士再也不会相信我了。奇怪——可是，还能有什么更大的证明，能献出来证明我始终忠于他呢？哦，生命！卑贱的、不可理喻的、烦扰人心的生命！我这可怕的一生！来吧！”她冲着瓶子呼唤道；“我们要让他看看，他不必怕我。我们要向你证明，你……人中之王……你这迷人的凶手！你这堂皇的毁灭者！我的恐怖，我的至乐！……” 
 
 她放声喊了出来，随即又害怕起来，生怕喊声危及那个她挚爱的性命，便一把从瓶口拔出塞子。她笔直地站在牢房中央，喝了下去；片刻之后，瓶子被扔出窗外——窗外，倾泻而入的阳光宣告着崭新一天的早晨。
 
----
 ===Original===
 Wenk faced the curator of the women’s prison.
 
@@ -6708,8 +6666,6 @@ A quarter of an hour later he threw the motorcycle into the canal and rode away 
 
 一刻钟后，他把摩托车扔进运河，换乘他那辆小赛车绝尘而去，恍如驾着一片云。车头喷管直指西南，欢蹦着沿林荫大道疾驰而去。那是一辆装甲车……
 
----
-
 ===Original===
 “What is the matter?” Wenk asked the police as they rushed past him.
 
@@ -6806,7 +6762,7 @@ Hergatz rang on the telephone, and the sound of its bell seemed to his ears as i
 
 赫尔加茨的电话铃响了，那铃声在他耳中亲切得宛如在呼唤他自己的名字。
 
-“是啊，”他说，“我是慕尼黑的检察官文克。
+“是啊，”他说，“我是慕尼黑的检察官文克。”
 
 “刚有一辆小型敞篷车飞驰而过，朝林道方向去了。车上有两个人，但没有看清是谁。”
 
@@ -7004,8 +6960,6 @@ Perhaps it only wanted to keep between them and Switzerland. The searchlights fr
 
 也许它只想卡在他们与瑞士之间。两艘追艇的探照光在马布斯的艇上方交会。天边已隐隐透出最初的曙色。他们背后传来了枪声。其中一艘艇此刻跟进了他们的尾流，但落后一小段距离。两艘追艇彼此打着摩尔斯信号。
 
----
-
 ===Original===
 For a time George steered a zigzag course, the vehicle swaying hither and thither with the constantly changing displacement of the rudder. George wanted to make it appear that he was trying to break through to the Swiss shore, but he, too, was excited by the searchlights. He did not succeed in getting out of their glare for more than a few moments at a time. The boat which was astern only went so slowly now because it was solely concerned with keeping them under view and cutting off their retreat to the German shore. The Morse signals used were secret ones, and neither Mabuse nor George could make them out although, through their frequent trips by water, they were fairly well acquainted with such things.
 
@@ -7096,8 +7050,6 @@ The inspector said to himself, “Thank God, we have caught him at last, and in 
 
 督察暗自念叨：“感谢上帝，我们总算抓到他了，还正穿着他那身警服！感谢上帝！”
 
----
-
 ===Original===
 At five o’clock that morning Wenk left Munich in a hydroplane, landing two hours later at Schachen. He flew up the stairs of the Villa Elise to reach the room where the imprisoned robber-king was waiting﻿ ﻿… waiting for *him*, the conqueror!
 
@@ -7115,8 +7067,6 @@ Wenk, jubilant, victorious, and intoxicated with success, entered the room and s
 文克欢欣鼓舞、大获全胜、陶醉在成功里，走进房间，看见那个穿警服的人被牢牢捆在椅子上。
 
 “他在哪儿？”他问。
-
----
 
 ===Original===
 “There﻿ ﻿… on that chair!”
@@ -7181,13 +7131,11 @@ The village was not more than twenty minutes’ distance, and in an inn he found
 
 “施佩里刚到：他还在这里；”施佩里应声冲到了电话机旁。
 
-“施佩里，我遭了一场变故。乔治被抓走了，可我们逃脱了。马上把车开到这儿来，再往车里放一套给我妻子用的旅行连衣裙和大衣。下午两点，我在莱茵河谷的奥厄（Au）火车站等您。”
+“施佩里，我遭了一场变故。乔治被抓走了，可我们逃脱了。马上把车开到这儿来，再往车里放一套给我妻子用的旅行连衣裙和大衣。下午两点，我在莱茵河谷的奥厄（Au）火车站等你。”
 
 “好的，先生。”施佩里答道。
 
 “我管她叫妻子，叫得那么平静，又是故意的。”马布斯暗自思忖，把玩着这个念头；它却似乎隐含着某种近似枷锁的东西。但他把这个念头撇开了，说道：“她就是我的妻子，我私有的财产！……没错，她就是我的。”
-
----
 
 
 ===Original===
@@ -7289,8 +7237,6 @@ But Mabuse, conscious of his power over the woman he held aloft in his grasp, su
 
 可马布斯意识到自己掌控着这个被他高举在掌中的女人，突然又清醒过来。他再度认清自己活着、安全了，并为此、为自己占有她而感到一阵凶狠的狂喜。他几乎是轻柔地把她放下。这可怜的女人被重新判处了屈辱卑贱的一生，任凭那个支配她的暴君摆布——如今再无法从他的掌心逃脱了。她睁着双眼、无泪地躺到天明，唯一渴求的是滔滔不尽的泪水，好把她一生的苦难永远淹没其中。
 
----
-
 
 ===Original===
 On the morning of the following day Mabuse flew with her from Stuttgart to Berlin.
@@ -7333,8 +7279,6 @@ Mabuse’s enterprise with regard to Wenk developed slowly. But steadily and sur
 
 马布斯针对文克的图谋进展缓慢。然而，他周身的那张网，却在稳稳地、确然地收紧。……
 
----
-
 
 ===Original===
 Wenk was in Munich again. George had been imprisoned there, and he played the role of a deaf mute. No one had heard a word from him since his arrest. He was confronted with the constables and tradespeople from Schachen who had seen him for many weeks, with the young fellows whom he had tried to hand over to the Foreign Legion, all of whom instantly recognized him, but he did not utter a word.
@@ -7368,8 +7312,6 @@ He at once travelled thither and took lodgings in the Central district. Mabuse s
 在所有那些城市，警方成伙成伙地抓人，可等把罪犯们一一分拣出来，这个比其余所有人加起来还金贵的要犯，却始终不见踪影。文克猛然醒悟：马布斯必定正取道迂回的路线前往柏林。文克从上级那里获准离开巴伐利亚，同普鲁士法院接上了头，后者委派他赴柏林执行特别任务。
 
 他随即动身前往，在中区落了脚。马布斯看着他抵达车站，一个钟头后便知道了他下榻的地点。他终于把此人够到了手边，就在这座他蓄意完成复仇计划的城市——他一直朝之经营的城市，因为马布斯实际上从未离开柏林。在文克为搜寻那赌客而赶去的所有城市里，出没的都是马布斯的替身，都是他党羽中的人物，由他亲自面授机宜。慕尼黑对于马布斯手中的计划而言太小了。柏林的深渊会是更稳妥的猎场，而狩猎第二天便开了场。
-
----
 
 
 ===Original===
@@ -8190,9 +8132,7 @@ A fist struck at his mouth, and blood spurted from it, yet at this last moment o
 
 于是一股源自求生意志的、对命运的最后抗争，给文克的嗓音注入了力量，他朝着天空高喊：“他就是杀害托尔德伯爵的凶手。是他逼他在牌局上作弊！是他把剃刀塞进他手里，让他割断了自己的喉咙！”
 
-一拳砸在他嘴上，血涌了出来，然而在他生命的这最后时刻，他仿佛觉得连自己的血都尝到了一种高贵灵魂的甘甜。随后，为了把他从最后那道束缚中解脱出来，又作了一番最后的努力。一个骇人的重量压上他的头顶，滚过他的身体，把他往下压去。那重量无边无际、黑沉沉的，挟着狂飙般的迅疾。可突然间，那铁一般的重压被卸掉了。它的一部分从飞机上脱落下来，辨不出形状，向下坠去。文克的双手像老虎钳一样死死抠住舱沿。飞机在高阔澄澈的空气里飘悬摇晃，仿佛醉了一般。
-
----
+一拳砸在他嘴上，血涌了出来，然而在他生命的这最后时刻，他仿佛觉得连自己的血都尝到了一种高贵灵魂的甘甜。随后，又作了一番最后的猛力拉扯，要解开那道束缚着他的绳索。一个骇人的重量压上他的头顶，滚过他的身体，把他往下压去。那重量无边无际、黑沉沉的，挟着狂飙般的迅疾。可突然间，那铁一般的重压被卸掉了。它的一部分从飞机上脱落下来，辨不出形状，向下坠去。文克的双手像老虎钳一样死死抠住舱沿。飞机在高阔澄澈的空气里飘悬摇晃，仿佛醉了一般。
 
 ===Original===
 
@@ -8225,8 +8165,6 @@ Mabuse, judged and condemned, lost his balance, and fell over Wenk into the dept
 与此同时，她也寻回了天性中全部骄傲的青春力量。她陷入一阵天赐的狂怒，她的肌肉被赋予了不可战胜的膂力与锐气。她的双手和她的心都成了铁，她抓起手边第一件武器——那把沉重的扳手，从背后朝那杀人犯抡去，狠狠砸在他的颅骨上。
 
 马布斯——已受审判、已定罪——失了平衡，从文克身上方一头栽进下面的深渊，深渊顿时把他吞没了。
-
----
 
 ===Original===
 

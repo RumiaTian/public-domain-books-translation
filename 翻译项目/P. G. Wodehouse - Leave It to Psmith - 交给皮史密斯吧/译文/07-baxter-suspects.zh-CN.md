@@ -18,7 +18,7 @@ The five o’clock train, having given itself a spasmodic jerk, began to move sl
 “I shall look forward to it keenly,” said Psmith. “They are, I can readily imagine, distinctly oojah-cum-spiff.”
 
 ===Chinese===
-「我将热切期待，」皮史密斯说，「我可以想见，它们想必是妙到了 oojah-cum-spiff（好得不能再好）的地步。」
+「我将热切期待，」皮史密斯说，「我可以想见，它们想必是妙到了 好得不能再好（oojah-cum-spiff）的地步。」
 
 ===Original===
 “I beg your pardon?” said Lord Emsworth with a start.
@@ -500,7 +500,7 @@ Nothing could have exceeded the raptness of Freddie’s attention as he listened
 “That is the scheme.”
 
 ===Chinese===
-「计画如此。」
+「计划如此。」
 
 ===Original===
 “But why?”
@@ -572,7 +572,7 @@ Freddie jumped. For the moment, so tensely had the fact of his companion’s aud
 “Hand it over to my uncle.”
 
 ===Chinese===
-「交给我姨父。」
+「交给我乔叔。」
 
 ===Original===
 “And whom would he hand it over to?”
@@ -602,7 +602,7 @@ The speed at which the train was now proceeding had begun to render conversation
 “You see, it’s like this. My uncle, old Joe Keeble﻿ ﻿…”
 
 ===Chinese===
-「是这么回事。我姨父，老乔·基布尔……」
+「是这么回事。我乔叔，老乔·基布尔……」
 
 ===Original===
 “Keeble?” said Psmith. “Why,” he murmured meditatively, “is that name familiar?”
@@ -626,7 +626,7 @@ The speed at which the train was now proceeding had begun to render conversation
 “Uncle Joe has a stepdaughter﻿—Phyllis her name is﻿—and some time ago she popped off and married a cove called Jackson﻿ ﻿…”
 
 ===Chinese===
-「乔姨父有个继女——叫菲利斯——前些日子她跟一个姓杰克逊的家伙私奔，成了亲……」
+「乔叔有个继女——叫菲利斯——前些日子她跟一个姓杰克逊的家伙私奔，成了亲……」
 
 ===Original===
 Psmith did not interrupt the narrative again, but as it proceeded his look of interest deepened. And at the conclusion he patted his companion encouragingly on the shoulder.
@@ -656,7 +656,7 @@ Psmith did not interrupt the narrative again, but as it proceeded his look of in
 “Absolutely not. Uncle Joe is giving me﻿—er﻿—giving me a bit for myself. Just a small bit, you understand. This is the scheme. You sneak the necklace and hand it over to me. I push the necklace over to Uncle Joe, who hides it somewhere for the moment. There is the dickens of a fuss, and Uncle Joe comes out strong by telling Aunt Constance that he’ll buy her another necklace, just as good. Then he takes the stones out of the necklace, has them reset, and gives them to Aunt Constance. Looks like a new necklace, if you see what I mean. Then he draws a cheque for twenty thousand quid, which Aunt Constance naturally thinks is for the new necklace, and he shoves the money somewhere as a little private account. He gives Phyllis her money, and everybody’s happy. Aunt Constance has got her necklace, Phyllis has got her money, and all that’s happened is that Aunt Constance’s and Uncle Joe’s combined bank balance has had a bit of a hole knocked in it. See?”
 
 ===Chinese===
-「绝不至于。乔姨父会分我——呃——分我一小份。就一小份，你懂的。计画是这样：你把项链顺出来，交给我。我把项链转给乔姨父，他先把它藏个地方。家里闹个天翻地覆，然后乔姨父挺身而出，对康斯坦丝姑妈说他再买条一模一样好的。他把项链上的宝石拆下来，重新镶过，送给康斯坦丝姑妈。看着就跟新的一样，你明白我的意思。然后他开一张两万镑的支票，康斯坦丝姑妈自然当是付新项链的钱，他把这笔钱往哪儿一存，成了笔小小的私房。他把钱给菲利斯，人人皆大欢喜。康斯坦丝姑妈有了项链，菲利斯有了钱，全部损失不过是康斯坦丝姑妈和乔姨父两家的银行存款合计破了个小洞。明白？」
+「绝不至于。乔叔会分我——呃——分我一小份。就一小份，你懂的。计划是这样：你把项链顺出来，交给我。我把项链转给乔叔，他先把它藏个地方。家里闹个天翻地覆，然后乔叔挺身而出，对康斯坦丝姑妈说他再买条一模一样好的。他把项链上的宝石拆下来，重新镶过，送给康斯坦丝姑妈。看着就跟新的一样，你明白我的意思。然后他开一张两万镑的支票，康斯坦丝姑妈自然当是付新项链的钱，他把这笔钱往哪儿一存，成了笔小小的私房。他把钱给菲利斯，人人皆大欢喜。康斯坦丝姑妈有了项链，菲利斯有了钱，全部损失不过是康斯坦丝姑妈和乔叔两家的银行存款合计破了个小洞。明白？」
 
 ===Original===
 “I see. It is a little difficult to follow all the necklaces. I seemed to count about seventeen of them while you were talking, but I suppose I was wrong. Yes, I see, Comrade Threepwood, and I may say at once that you can rely on my cooperation.”
@@ -740,7 +740,7 @@ Psmith waved his hand deprecatingly.
 “Even if the little enterprise meets with disaster, the reflection that I did my best for the young couple will be a great consolation to me when I am serving my bit of time in Wormwood Scrubbs. It will cheer me up. The jailers will cluster outside the door to listen to me singing in my cell. My pet rat, as he creeps out to share the crumbs of my breakfast, will wonder why I whistle as I pick the morning’s oakum. I shall join in the hymns on Sundays in a way that will electrify the chaplain. That is to say, if anything goes wrong and I am what I believe is technically termed ‘copped.’ I say ‘if,’ ” said Psmith, gazing solemnly at his companion. “But I do not intend to be copped. I have never gone in largely for crime hitherto, but something tells me I shall be rather good at it. I look forward confidently to making a nice, clean job of the thing. And now, Comrade Threepwood, I must ask you to excuse me while I get the half-nelson on this rather poisonous poetry of good old McTodd’s. From the cursory glance I have taken at it, the stuff doesn’t seem to mean anything. I think the boy’s *non compos*. *You* don’t happen to understand the expression ‘Across the pale parabola of Joy,’ do you?﻿ ﻿… I feared as much. Well, pip-pip for the present, Comrade Threepwood. I shall now ask you to retire into your corner and amuse yourself for a while as you best can. I must concentrate, concentrate.”
 
 ===Chinese===
-「即便这桩小小的事业万一翻了船，想起我已为这对年轻夫妇竭尽绵力，我在沃姆伍德·斯克拉布斯监狱服刑的那段日子里，也可引为莫大慰藉。它会让我打起精神。狱卒们将聚在牢门外，听我在号子里唱歌。我的心爱的老鼠，蹑足出来分食我早餐的面包屑时，会纳闷我理早晨的麻絮怎么还吹口哨。礼拜天唱赞美诗，我的加入将让牧师先生为之触电。当然，这是说万一出了岔子，我成了行话所谓的『栽了』的这种情况。我说『万一』，」皮史密斯庄重地望着同伴。「但我并不打算栽。以往我不大涉足犯罪一行，可冥冥中有个声音告诉我，我于此道颇有天分。我满心期待把这事办得干净漂亮。现在，思里普伍德同志，恕我失陪，我得先把麦克托德老兄这册毒害人的诗拿个擒拿手。粗粗扫了几眼，这些东西似乎不知所云。我看这小子是 *non compos*（神志昏昏）。『穿越欢乐那苍白的抛物线』这个说法，*你* 该不至于懂吧？……果然不出我所料。好吧，回头再见，思里普伍德同志。现在请你退回你的角落，自行寻乐片刻。我必须全神贯注，全神贯注。」
+「即便这桩小小的事业万一翻了船，想起我已为这对年轻夫妇竭尽绵力，我在沃姆伍德·斯克拉布斯监狱服刑的那段日子里，也可引为莫大慰藉。它会让我打起精神。狱卒们将聚在牢门外，听我在号子里唱歌。我的心爱的老鼠，蹑足出来分食我早餐的面包屑时，会纳闷我理早晨的麻絮怎么还吹口哨。礼拜天唱赞美诗，我的加入将让牧师先生为之触电。当然，这是说万一出了岔子，我成了行话所谓的『栽了』的这种情况。我说『万一』，」皮史密斯庄重地望着同伴。「但我并不打算栽。以往我不大涉足犯罪一行，可冥冥中有个声音告诉我，我于此道颇有天分。我满心期待把这事办得干净漂亮。现在，思里普伍德同志，恕我失陪，我得先把麦克托德老兄这册毒害人的诗拿个擒拿手。粗粗扫了几眼，这些东西似乎不知所云。我看这小子是 神志昏昏（*non compos*）。『穿越欢乐那苍白的抛物线』这个说法，*你*该不至于懂吧？……果然不出我所料。好吧，回头再见，思里普伍德同志。现在请你退回你的角落，自行寻乐片刻。我必须全神贯注，全神贯注。」
 
 ===Original===
 And Psmith, having put his feet up on the opposite seat and reopened the mauve volume, began to read. Freddie, his mind still in a whirl, looked out of the window at the passing scenery in a mood which was a nice blend of elation and apprehension.
@@ -790,7 +790,7 @@ The slim and willowy female who during this brief conversation had been waiting 
 “*Maître!*”
 
 ===Chinese===
-「*Maître*！（法语：大师！）」
+「大师（*Maître*）！」
 
 ===Original===
 “I beg your pardon?” said Psmith. A young man capable of bearing himself with calm and dignity in most circumstances, however trying, he found his poise wobbling under the impact of Miss Aileen Peavey.
@@ -886,7 +886,7 @@ Freddie’s departure had the effect of breaking a spell. Lord Emsworth, who had
 “Don’t be silly, Clarence,” said his sister. “It’s much too dark to see flowers.”
 
 ===Chinese===
-「别傻了，克莱伦斯，」他妹妹说。「这么黑，看什么花。」
+「别傻了，克拉伦斯，」他妹妹说。「这么黑，看什么花。」
 
 ===Original===
 “I could smell ’em,” retorted his lordship argumentatively.
@@ -1066,7 +1066,7 @@ Psmith hesitated no longer. In a firm hand he wrote the words “Across the pale
 “Indeed, yes,” said Psmith. “And also by day. When I am surrounded by flowers, a sort of divine peace floods over me, and the rough, harsh world seems far away. I feel soothed, tranquil. I sometimes think, Miss Peavey, that flowers must be the souls of little children who have died in their innocence.”
 
 ===Chinese===
-「正是，正是，」皮史密斯说。「白天也美。每当身处花丛，一种神圣的安宁便漫过我的全身，粗砺严酷的尘世仿佛远在天边。我感到抚慰，恬静。皮维小姐，我有时想，花朵莫不是那些天折于纯真之中的孩童的灵魂。」
+「正是，正是，」皮史密斯说。「白天也美。每当身处花丛，一种神圣的安宁便漫过我的全身，粗砺严酷的尘世仿佛远在天边。我感到抚慰，恬静。皮维小姐，我有时想，花朵莫不是那些夭折于纯真之中的孩童的灵魂。」
 
 ===Original===
 “What a beautiful thought, Mr. McTodd!” exclaimed Miss Peavey rapturously.

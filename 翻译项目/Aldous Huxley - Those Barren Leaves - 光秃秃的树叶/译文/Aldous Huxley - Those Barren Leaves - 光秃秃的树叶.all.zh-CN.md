@@ -57,9 +57,7 @@ He took out of his pocket a little slip of paper which had been given him only t
 
 > Giuoca il sette e il sedici,
 
-> Uniti al cinquantotto.
-
-（意语大意：同时，你若想博中彩票一大注，就押七和十六，再连上五十八。）
+> Uniti al cinquantotto.<br>（意语大意：同时，你若想博中彩票一大注，就押七和十六，再连上五十八。）
 
 ===Original===
 He read through the verse several times until he had got it by heart; then folded up the paper and put it away again. Seven, sixteen and fifty-eight—there certainly was something very attractive about those numbers.
@@ -76,9 +74,7 @@ He read through the verse several times until he had got it by heart; then folde
 ===Chinese===
 > Giuoca il sette e il sedici
 
-> Uniti al cinquantotto.
-
-（意语：就押七和十六，连上五十八。）
+> Uniti al cinquantotto.<br>（意语：就押七和十六，连上五十八。）
 
 ===Original===
 He had a very good mind to do as the oracle commanded. It was a charm, a spell to bind fate: one couldn’t fail to win with those three numbers. He thought of what he would do when he had won. He had just decided on the make of car he would buy—one of the new 14–40 horsepower Lancias would be more elegant, he thought, than a Fiat and less expensive (for he retained his good sense and his habits of economy even in the midst of overflowing wealth) than an Isotta Fraschini or a Nazzaro—when he found himself at the foot of the steps leading up to the palace door. He leaned his bicycle against the wall and, sighing profoundly, rang the bell. This time the butler only gave him two francs instead of three. Such is life, he thought, as he coasted down through the forest of silver olive trees towards the valley.
@@ -2381,8 +2377,9 @@ Affably I smile, professionally I rub the hands. “Well, I don’t know that I 
  Sobs on the night; for Cloudesley Shove is dead.…
 
 ===Chinese===
-> 这些卷心菜的回忆顽固如悔恨，
-> 却也预言着日后的盛筵：那时克劳兹利·肖夫太太
+> 这些如悔恨般顽固的回忆，
+> 既是卷心菜的回忆，也预言着
+> 日后的盛筵：那时克劳兹利·肖夫太太
 > 仍将追怀被哀悼的克劳兹利。
 > 依然，
 > 在月光下的雪松间，菲洛墨拉
@@ -4601,9 +4598,7 @@ I could write a better handbook of the art than old Parini.”
 
 > E fastidio insoffribile accompagna
 
-> Or io t’insegnero.
-
-（意语大意：人生的时日又无聊又迟缓，漫长的倦怠与难忍的烦腻步步相随；如何将其消磨排遣，如今我来教你。）
+> Or io t’insegnero.<br>（意语大意：人生的时日又无聊又迟缓，漫长的倦怠与难忍的烦腻步步相随；如何将其消磨排遣，如今我来教你。）
 
 「这门艺术，我能写出一本比老帕里尼更高明的手册来。」
 
@@ -5468,9 +5463,7 @@ The two silhouettes, meanwhile, had halted at a little distance. When Mr. Carda
 ===Chinese===
 > 「*Nel mezzo del cammin di nostra vita*，」他起了头，
 > 「*mi ritrovai per una selva oscura*，
-> *che la diritta via era smarrita*.」
-
-（意语大意：在人生旅程的中途，我发现自己置身一座幽暗的森林，正道已然迷失。）
+> *che la diritta via era smarrita*.」<br>（意语大意：在人生旅程的中途，我发现自己置身一座幽暗的森林，正道已然迷失。）
 
 但丁在 624 年前居然也迷过路，何等凑巧！「一句话，」卡登先生接着说，「*ho perso la mia strada*（意语：我迷了路）——不过我疑心这话地道不地道。*Forse potrebbero darmi qualche indicazione*（意语：诸位也许能给我指点一二）。」当着生人的面，听着自己交谈的嗓音，卡登先生的愁绪一扫而空。这场交谈才一开头，就被他引上了这么个奇妙的路子，他不由得心花怒放。只要再动点小脑筋，兴许还能找个由头，请他们领受一小段莱奥帕尔迪。惊吓当地人，多有趣啊。
 

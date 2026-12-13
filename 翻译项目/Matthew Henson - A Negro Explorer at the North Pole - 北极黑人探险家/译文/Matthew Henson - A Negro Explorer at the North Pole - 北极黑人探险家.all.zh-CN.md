@@ -24,7 +24,7 @@ It would be superfluous to enlarge on Henson in this introduction. His work in t
 ===Chinese===
 1909年10月，亨森的仰慕者在纽约向他赠送金表和表链，并为此设宴庆贺。当时我致电宴会主席、国内税收征收官查尔斯·W·安德森（Charles W. Anderson），电文如下：
 
-“我谨就马修·亨森其人，向你和你们的种族道贺。他让全世界深切认识到你们极强的适应力，认识到你们是由怎样的筋骨铸成的。他为你们当中每一位有识之士增添了人格的分量。他今日所得，是以经受考验的忠诚、坚毅与耐力辛苦挣来的报偿。对你们的年轻人而言，他应当是一个长存的榜样：只要具备这些品质，无论把它们用在什么目标上，都必将成功。凡你们能给予他的一切礼遇，都是他应得的。我很遗憾，无法出席你们的宴会。请代我向在座的各位嘉宾致意。”
+「我谨就马修·亨森其人，向你和你们的种族道贺。他让全世界深切认识到你们极强的适应力，认识到你们是由怎样的筋骨铸成的。他为你们当中每一位有识之士增添了人格的分量。他今日所得，是以经受考验的忠诚、坚毅与耐力辛苦挣来的报偿。对你们的年轻人而言，他应当是一个长存的榜样：只要具备这些品质，无论把它们用在什么目标上，都必将成功。凡你们能给予他的一切礼遇，都是他应得的。我很遗憾，无法出席你们的宴会。请代我向在座的各位嘉宾致意。」
 
 在这篇小引里再对亨森多加铺陈，未免多余。他在北方的工作，早已替它自己、也替他本人说话了。他的这本书，也必将自己说话、为他说话。
 
@@ -38,9 +38,9 @@ Again it is an interesting fact that in the final conquest of the "prize of the 
 ===Chinese===
 不过，伴随他的工作而显现出来的两个有趣之处，倒不妨提一提。
 
-亨森是热带之子，却以多年的经历证明了自己经受得住热带、温带乃至最凛烈的寒带气候与露宿风霜的考验；而另一方面，众所周知，最高纬度北极地带的居民，尽管面对本土气候的严酷显得那样坚韧顽强，可一旦碰上哪怕只是温带气候的反复无常，也很快就会垮下来。于是一个问题立刻摆在了眼前：“这是体格筋骨上的差异，是头脑与意志力上的差异，还是气候条件本身的差异？”
+亨森是热带之子，却以多年的经历证明了自己经受得住热带、温带乃至最凛烈的寒带气候与露宿风霜的考验；而另一方面，众所周知，最高纬度北极地带的居民，尽管面对本土气候的严酷显得那样坚韧顽强，可一旦碰上哪怕只是温带气候的反复无常，也很快就会垮下来。于是一个问题立刻摆在了眼前：「这是体格筋骨上的差异，是头脑与意志力上的差异，还是气候条件本身的差异？」
 
-再者，还有一个有趣的事实：在这场对“世纪大奖”的最后征服中，出场的不只是个人，还有*种族*。1909年4月那个苦寒而明亮的日子里，当星条旗在北极点上飘扬时，白种人（高加索人种）、黑种人（埃塞俄比亚人种）与黄种人（蒙古人种）并肩立于地球之巅——他们因共同的劳作、风霜与危险，因同一个目标，而结成了融洽无间的伙伴情谊。
+再者，还有一个有趣的事实：在这场对「世纪大奖」的最后征服中，出场的不只是个人，还有*种族*。1909年4月那个苦寒而明亮的日子里，当星条旗在北极点上飘扬时，白种人（高加索人种）、黑种人（埃塞俄比亚人种）与黄种人（蒙古人种）并肩立于地球之巅——他们因共同的劳作、风霜与危险，因同一个目标，而结成了融洽无间的伙伴情谊。
 
 ===Original===
 R. E. Peary
@@ -66,7 +66,7 @@ The question was suggested no doubt by the thought that it was but natural that 
 
 这个问题无疑源于这样一种想法：在这样一支探险队里，责任最重、荣誉最高的位置，理所当然应当归队中的白人所有，而不会落到一个黑人头上。然而，对于这个问题，皮尔里指挥官作了大意如下的回答：
 
-“马修·A·亨森是我的黑人助手，自1887年我第二次赴尼加拉瓜（Nicaragua）远行起，他便以这种或那种身份一直追随于我。除了第一次，我的每一次探险都带着他；每一次向最远处挺进的雪橇行程，他更是无一例外随行。我把他放在这个位置，首先是因为他适应力强、胜任这份工作，其次则是出于他的忠诚。论赶狗与驾驭雪橇的本领，当世无人能出其右，唯有因纽特猎人中最出色的几位可与之比肩。”
+「马修·A·亨森是我的黑人助手，自1887年我第二次赴尼加拉瓜（Nicaragua）远行起，他便以这种或那种身份一直追随于我。除了第一次，我的每一次探险都带着他；每一次向最远处挺进的雪橇行程，他更是无一例外随行。我把他放在这个位置，首先是因为他适应力强、胜任这份工作，其次则是出于他的忠诚。论赶狗与驾驭雪橇的本领，当世无人能出其右，唯有因纽特猎人中最出色的几位可与之比肩。」
 
 ===Original===
 
@@ -98,7 +98,7 @@ Of the story of those earlier Negro explorers we have, aside from the Negro Este
 
 早期西班牙探险家几乎个个都有黑人随行。据说美洲建造的第一条船，出自巴斯克斯·德·艾利翁（Vasquez de Ayllon）的奴隶之手——此人曾企图在后来弗吉尼亚州詹姆斯敦（Jamestown, Virginia）所在之地建立西班牙殖民点。巴尔博亚（Balboa）身边带着三十名黑人，他们协助他在太平洋海岸建造了那里的第一条船。征服墨西哥的科尔特斯（Cortez）把三百名奴隶带到了这片土地；据说圣地亚哥·德尔·普林西佩（Santiago del Principe）镇，就是后来起而反抗西班牙主人的那批黑人奴隶建立的。
 
-关于那些早期黑人探险者的故事，除了黑人埃斯特万（Estevan）——人称“小史蒂夫”，曾在搜寻传说中七座城池的行动中担任向导和首领——之外，流传至今的记载里几乎只剩下一笔带过的提及，再无其他。而如今，一个从奴役中站起来的种族，一个此刻才头一回学着为自己营建家园、教堂和学校的种族，一个头一回学着开办银行、组织保险公司、兴建工厂、设立医院的种族，一个所有根基之事都在破天荒头一次做的种族——简而言之，一个历史摆在面前而非留在身后的种族——这样一个种族，处在这样的境地，为了自我激励，也为了不辜负朋友们的期望，需要本种族中参与过任何伟大历史性成就的成员留下的记载。
+关于那些早期黑人探险者的故事，除了黑人埃斯特万（Estevan）——人称「小史蒂夫」，曾在搜寻传说中七座城池的行动中担任向导和首领——之外，流传至今的记载里几乎只剩下一笔带过的提及，再无其他。而如今，一个从奴役中站起来的种族，一个此刻才头一回学着为自己营建家园、教堂和学校的种族，一个头一回学着开办银行、组织保险公司、兴建工厂、设立医院的种族，一个所有根基之事都在破天荒头一次做的种族——简而言之，一个历史摆在面前而非留在身后的种族——这样一个种族，处在这样的境地，为了自我激励，也为了不辜负朋友们的期望，需要本种族中参与过任何伟大历史性成就的成员留下的记载。
 
 ===Original===
 
@@ -150,8 +150,6 @@ The narrative that follows is a record of the last and successful expedition of 
 
 下面这部记述，是皮尔里北极俱乐部最后一次圆满成功的探险实录——那一回的成就，便是发现北极点——全稿由我在探险期间不同时候记下的笔记整理而成。最后一次远征，我确实想逐日写一本日记，把每天的事记下来；乘船北上的途中，或在谢里登角（Cape Sheridan）越冬营地里，这并不难；可一旦上了冰原，天天动笔就办不到了，因为我的注意力必须时刻集中在探险的正事上。气温的记录和行程的估算倒是每天都记；每次观测太阳，结果也总是仔细录下。在冰上有过几次机会把简略的记事补全，尤其是被困在北纬84度「大水道」（Big Lead）的那六天、巴特利特船长（Captain Bartlett）从北纬87度47分折返之前的那十二个钟头，还有在北极点停留的那三十三个钟头——那时皮尔里指挥官正把自己的位置测定到确凿无疑。从北极点回哥伦比亚角（Cape Columbia）的一路上，我们深知速度高于一切，被这个念头催逼着，把那段旅程记下来的念头便没有强烈到叫我分神去理会；那一段经历，是回到船上等候顺风返乡的日子补写出来的。
 
----
-
 ===Original===
 It was in June, 1891, that I started on my first trip to the Arctic regions, as a member of what was known as the “North Greenland Expedition.” Mrs. Peary accompanied her husband, and among the members of the expedition were Dr. Frederick A. Cook, of Brooklyn, NY, Mr. Langdon Gibson, of Flushing, NY, and Mr. Eivind Astrüp, of Christiania, Norway, who had the honor of being the companion of Commander Peary in the first crossing of North Greenland﻿—and of having an Eskimo at Cape York become so fond of him that he named his son for him! It was on this voyage north that Peary’s leg was broken.
 
@@ -192,9 +190,7 @@ The Grim Destroyer had been our constant companion, and it was months before I f
 
 6月25日抵达周年小屋时，我们只剩一条狗了。
 
-死神那冷酷的摧残者一路寸步不离地伴着我们，过了好几个月，我才从那场搏斗的亏虚里完全缓过来。第二年9月，我登上那条好样的老*凯特号*，动身回老家、回那上帝眷顾的国土时，心里抱着一个顶坚决的念头：再也不！决不！永远不！离开我温暖地带的快活家园。
-
----
+死神那冷酷的摧残者一路寸步不离地伴着我们，过了好几个月，我才从那场搏斗的亏虚里完全缓过来。同年9月，我登上那条好样的老*凯特号*，动身回老家、回那上帝眷顾的国土时，心里抱着一个顶坚决的念头：再也不！决不！永远不！离开我温暖地带的快活家园。
 
 ===Original===
 Nevertheless, the following summer I was again “Northward Bound,” with Commander Peary, to help him secure, and bring to New York, the three big meteorites that he and Lee had discovered during the winter of 1894﻿–﻿1895.
@@ -236,7 +232,7 @@ Early the next year, the negotiation of the Arctic Ocean was commenced, not as o
 That was an open winter and an early spring, very desirable conditions in some parts of the world, but very undesirable to us on the northern coast of Greenland. The ice-pack began disintegrating much too early that year to suit, but we pushed on, and had it not been for furious storms enforcing delays and losses of many precious days, the Pole would have been reached. As it was, Commander Peary and his party got to 87° 6′ north, thereby breaking *all records*, and in spite of incredible hardships, hunger and cold, returned safely with all of the expedition, and on Christmas Eve the *Roosevelt*, after a most trying voyage, entered New York harbor, somewhat battered but still seaworthy.
 
 ===Chinese===
-他正着手筹备他最后的、也是「诚心祈望」成功的一次探险。1905年7月，我们乘着新造的*罗斯福号*（Roosevelt）再度「向北极点进发」。第二年9月，*罗斯福号*凭自身的蒸汽动力抵达北纬82度27分的谢里登角——无论帆船还是轮船，别的任何船只都不曾创下这样的纪录。
+他正着手筹备他最后的、也是「诚心祈望」成功的一次探险。1905年7月，我们乘着新造的*罗斯福号*（Roosevelt）再度「向北极点进发」。同年9月，*罗斯福号*凭自身的蒸汽动力抵达北纬82度27分的谢里登角——无论帆船还是轮船，别的任何船只都不曾创下这样的纪录。
 
 次年年初，我们开始「交涉」北冰洋——不是人们通常横渡海洋的那种交涉，而是这片大洋非如此不可的方式：靠人、雪橇和狗。野外队由二十六个人、二十架雪橇和一百三十条狗组成。
 
@@ -286,7 +282,7 @@ The tenderfeet, as the Commander calls them, are the Doctor, Professor MacMillan
 Professor Donald B. MacMillan is a professor in a college in Massachusetts, near Worcester, and I am going to cultivate his acquaintance.
 
 ===Chinese===
-1908年7月17日，新斯科舍省悉尼：探险队全员都已上船，要回家的人也都走了。皮尔里夫人和孩子们、博鲁普先生的父亲、哈里·惠特尼先生，还有另外几位客人，是最后离开「罗斯福号」的人；接他们下船的拖船靠上舷侧，他们从那里向我们作了最后的道别。
+1908年7月17日，新斯科舍省悉尼：探险队全员都已上船，要回家的人也都走了。皮尔里夫人和孩子们、博鲁普先生的父亲、哈里·惠特尼先生，还有另外几位客人，是最后离开罗斯福号的人；接他们下船的拖船靠上舷侧，他们从那里向我们作了最后的道别。
 
 再会了，各位。人人都在给身后留下的人捎一句话，而我的道别早已说完。我朝拖船甲板上那一小群人挥手作别时，心思都在我妻子身上。我盼着她下次听到我的消息时，心里满是欢喜和幸福，盼着她不会懊悔曾放我离去，走这一趟也许永远到不了头的远行。
 
@@ -306,7 +302,7 @@ Captain Bartlett is about my height and weight. He has short, curly, light-brown
 ===Chinese===
 乔治·博鲁普先生（George Borup）是个毛头小子，只有二十一岁，不过就这个年纪来说身板长得很结实，动不动就笑，一头浓密的鬈发。听说他是田径场上破纪录的人物。这趟路上，他正用得着那副运动家的本钱。眼下我还不想对这些家伙下断语、作评论。等着瞧吧；满腔热忱出发的人我见得太多了，遗憾的是，他们当中有些人结局并不好。
 
-探险队其余的成员，都是「罗斯福号」首航时的原班人马：皮尔里指挥官、巴特利特船长、马文教授、轮机长沃德维尔、管事查利·珀西，还有我。船员由巴特利特船长亲自挑选，多数人我都不认识。
+探险队其余的成员，都是罗斯福号首航时的原班人马：皮尔里指挥官、巴特利特船长、马文教授、轮机长沃德维尔、管事查利·珀西，还有我。船员由巴特利特船长亲自挑选，多数人我都不认识。
 
 皮尔里指挥官的名气太响，用不着我多费笔墨：一头厚密的浅红色头发已渐花白，浓重的眉毛遮着那双钢灰色的「神枪手之眼」，唇上蓄着长髭。他须发生长极快，行军途中，一部浓密的大胡子很快就会冒出来。他身高六英尺，体态十分优雅，身板结实，胸膛和肩膀尤其发达；双臂修长，两腿微微弯曲。自从没了脚趾，他走起路来便带着一种独特的滑步。他嗓音清亮洪大，说起话来从不词穷。
 
@@ -328,7 +324,7 @@ From Sydney to Hawks Harbor, where we met the *Erik*, has been uneventful except
 
 查利·珀西是皮尔里指挥官手下资格最老的帮手，仅次于我。他是我们的管事，负责照料我们船上的伙食，而且这份差事他确实办得有声有色。
 
-从悉尼到霍克斯港一路无事，只有「埃里克号」的气味是个例外——它满载鲸肉，几英里外就闻得见。这天一早，我们驶过圣保罗岛和圣乔治角，穿过贝尔岛海峡来到霍克斯港，那里有一座鲸产品加工厂。我们从这里启程前往图尔纳维克。
+从悉尼到霍克斯港一路无事，只有埃里克号的气味是个例外——它满载鲸肉，几英里外就闻得见。这天一早，我们驶过圣保罗岛和圣乔治角，穿过贝尔岛海峡来到霍克斯港，那里有一座鲸产品加工厂。我们从这里启程前往图尔纳维克。
 
 ===Original===
 We have been racing with the *Erik* all day, and have beaten her to this place. Captain Bartlett’s father owns it, and we loaded a lot of boots and skins, which the Captain’s father had ready for us. From here we sail to the Eskimo country of North Greenland, without a stop if possible, as the Commander has no intention of visiting any of the Danish settlements in South Greenland.
@@ -338,11 +334,11 @@ Cape York is our next point, and the ship is sailing free. Aside from the excite
 July 24: Still northward-bound, with the sea rolling and washing over the ship; and the *Erik* in the distance seems to be getting her share of the wash. She is loaded heavily with fresh whale-meat, and is purposely keeping in leeward of us to spare us the discomfort of the odor.
 
 ===Chinese===
-我们同「埃里克号」竞了一整天的航，抢先赶到了这个地方。此地是巴特利特船长的父亲所有，船长父亲早为我们备下了大批靴子和兽皮，我们把它们统统装上了船。从这里出发，我们径直驶往北格陵兰的因纽特人聚居之地，若有可能中途一站不停，因为指挥官无意造访南格陵兰的任何丹麦人聚居点。
+我们同埃里克号竞了一整天的航，抢先赶到了这个地方。此地是巴特利特船长的父亲所有，船长父亲早为我们备下了大批靴子和兽皮，我们把它们统统装上了船。从这里出发，我们径直驶往北格陵兰的因纽特人聚居之地，若有可能中途一站不停，因为指挥官无意造访南格陵兰的任何丹麦人聚居点。
 
 下一站是约克角，船正顺风满帆地行驶。除了启程时的兴奋、蒙总统亲临探视的殊荣，以及他那些鼓劲打气的话，这趟航行至今风平浪静；我忙着把舱房收拾停当，又到后货舱帮着清点、码放口粮，好让自己多派些用场。
 
-7月24日：仍在向北航行，海浪翻滚，一阵阵冲刷着船身；远处的「埃里克号」看来也挨着它该挨的那些浪头。它满载着新鲜鲸肉，特意躲在我们的下风处走，免得那股气味熏得我们受罪。
+7月24日：仍在向北航行，海浪翻滚，一阵阵冲刷着船身；远处的埃里克号看来也挨着它该挨的那些浪头。它满载着新鲜鲸肉，特意躲在我们的下风处走，免得那股气味熏得我们受罪。
 
 ===Original===
 July 25 and 26: Busy with my carpenter’s kit in the Commander’s cabin and elsewhere. There has been heavy rain and seas, and we have dropped the *Erik* completely. The *Roosevelt* is going fine. We can see the Greenland coast plainly and today, the 29th, we raised and passed Disco Island. Icebergs on all sides. The light at midnight is almost as bright as early evening twilight in New York on the Fourth of July and the ice-blink of the interior icecap is quite plain. We have gone through Baffin’s Bay with a rush and raised Duck Island about ten a.m. and passed and dropped it by two p.m.
@@ -352,7 +348,7 @@ I was ashore on Duck Island in 1891, on my first voyage north, and I remember di
 From here it is two hundred miles due north to Cape York.
 
 ===Chinese===
-7月25日、26日：带着我的木工家什，在指挥官的舱房和别处忙活。这几天风雨大作，浪头不小，「埃里克号」已被我们彻底甩掉。「罗斯福号」行驶得很好。格陵兰海岸已看得清清楚楚；今天，29日，我们望见并驶过了迪斯科岛。四下里到处是冰山。午夜的亮光几乎赶得上纽约独立日傍晚的暮色，内陆冰盖映出的冰映光也看得分明。我们一口气穿过了巴芬湾，上午十点左右望见达克岛，到下午两点已把它抛在身后。
+7月25日、26日：带着我的木工家什，在指挥官的舱房和别处忙活。这几天风雨大作，浪头不小，埃里克号已被我们彻底甩掉。罗斯福号行驶得很好。格陵兰海岸已看得清清楚楚；今天，29日，我们望见并驶过了迪斯科岛。四下里到处是冰山。午夜的亮光几乎赶得上纽约独立日傍晚的暮色，内陆冰盖映出的冰映光也看得分明。我们一口气穿过了巴芬湾，上午十点左右望见达克岛，到下午两点已把它抛在身后。
 
 1891年我初次北航时曾登上达克岛，至今仍清楚记得当年队员们垒起的石冢，以及存放在里面的钱。不知它如今还在不在？在这北边，钱几乎没有用处，那地方也少有人至，只有捕鲸船被冰困住时船上的人才会来。
 
@@ -366,7 +362,7 @@ It is amusing to hear Kudlooktoo in the most charming manner give Charley a cuss
 ===Chinese===
 8月1日：抵达约克角湾，随队上岸同当地的因纽特人接洽，他们共有三户人家。他们还记得我们，在岸边又蹦又跳，挥手迎接；船头刚擦上那小片沙滩，一双双热切的手就上来帮忙把船推上岸滩。这些人好客而热心，总是乐于效劳——有时热心得过了头。举个例子：在更北面的一处聚居点，我们乘一条捕鲸艇上岸。巴特利特船长在艇前，跨坐船头，手里握着搭钩抵挡冰块，心里清清楚楚要在哪儿靠岸，可那群兴奋的因纽特人偏偏挡在道上；他喝令他们退后，他们却照样跑来跑去碍事。不多时船长便沉不住气了，大声嚷嚷起来，情绪激动；西普苏（Sipsoo）立刻接过他的话头，像鹦鹉学舌似的把船长的原话一字不差地照搬起来：「退回去，退回去——他——的，你们想让我怎么靠岸？」北方这头天真的羔羊，就是这样学会了一副文明人的口吻。
 
-听库德卢克图（Kudlooktoo）用最讨喜的腔调制查利，实在叫人好笑——这顿臭骂若换个人出口，查利非得打破他的脑袋不可。
+听库德卢克图（Kudlooktoo）用最讨喜的腔调痛骂查利，实在叫人好笑——这顿臭骂若换个人出口，查利非得打破他的脑袋不可。
 
 ===Original===
 For the last week I have been busy, with “Matt! The Commander wants you,” “Matt do this,” and “Matt do that,” and with going ashore and trading for skins, dogs, lines, and other things; and also walrus-hunting. I have been up to my neck in work, and have had small opportunity to keep my diary up to date. We have all put on heavy clothing; not the regular fur clothes for the winter, but our thickest civilized clothing, that we would wear in midwinter in the States. In the middle of the day, if the sun shines, the heat is felt; but if foggy or cloudy, the heavy clothing is comfortable.
@@ -412,7 +408,7 @@ Franke was in a bad way, and the burden of his wail was, “Take me away from th
 发现鲁道夫·弗兰克——惠特尼留岸过冬——交易与装煤——与浮冰群搏斗。
 在埃塔（Etah），我们从埃里克号（Erik）上装上最后一批煤，以及她替我们捎来的其他补给。从今往后，就要同整个世界道别了：陪伴我们的只剩自己的队伍，我们的一切努力都将朝向北方，朝向那个总在回避我们的目标。
 在埃塔上岸时，迎面而来的是我们中间谁都从未见过、也绝难想象的一个无可救药的肮脏腌臜、满身秽物的人：那是个白人，长发长须纠结成毡，几乎不会说英语，仅会的那一点儿，也只夹在哭喊、抽噎与哀诉之间；他的双腿因坏血病肿得完全走了形。他就是鲁道夫·弗兰克（Rudolph Franke），头一年被 F. A. 库克医生（Dr. F. A. Cook）留在了这里。库克是我的一位旧识，曾参加过皮尔里指挥官的其他几次探险。
-弗兰克的情形很糟，他哭哭啼啼，翻来覆去只有一个意思：“把我带离这儿吧，我是有许可的，您瞧，这是库克医生的信。”说着他亮出库克医生的一封信，授权他一有机会便可离开。古德塞尔医生（Dr. Goodsell）给他做了检查，断言他已不宜再留居北极——除了等一艘船把他接出去，多一天也不该多待；皮尔里指挥官便吩咐众人好生待他，替他洗净、敷药，安置到埃里克号上。这可怜人的精神头立刻振作起来，很有希望痊愈，平安回家。
+弗兰克的情形很糟，他哭哭啼啼，翻来覆去只有一个意思：「把我带离这儿吧，我是有许可的，您瞧，这是库克医生的信。」说着他亮出库克医生的一封信，授权他一有机会便可离开。古德塞尔医生（Dr. Goodsell）给他做了检查，断言他已不宜再留居北极——除了等一艘船把他接出去，多一天也不该多待；皮尔里指挥官便吩咐众人好生待他，替他洗净、敷药，安置到埃里克号上。这可怜人的精神头立刻振作起来，很有希望痊愈，平安回家。
 
 ===Original===
 We learn that Dr. Cook, with two Eskimo boys, is over on the Grant Land side, and in probably desperate circumstances, if he is still alive. The Commander has issued orders in writing to Murphy and Billy Pritchard to be on the lookout for him and give him all the help he may need, and has also instructed the Eskimos to keep careful watch for any traces of him, while on their hunting trips.
@@ -430,7 +426,7 @@ Commander Peary gave me explicit instructions to get Nipsangwah and Myah ashore 
 Acting under orders, I obeyed, but it was not a pleasant task. I have known men who needed dogs less to pay a great deal more for one pup than was paid to Nipsangwah for his pack of seven. The dogs are a valuable asset to this people and these two men were dependent on their little teams to a greater extent than on the plates and cups of tin which they received in exchange for them.
 
 ===Chinese===
-1908年8月8日：我的四十二岁生日。我没有向任何人提起这事；除了我自己，只有另一个人知道，今天我恰好是二乘三乘七岁。十七年前的今天，皮尔里指挥官右腿吊着悬带、架着双拐蹒跚来去，却执意要为我办一场生日会。那年我二十五岁，正站在北极经历的门槛上。我生平还不曾有人给我庆祝过生日，这样一场专为我举办的聚会，令我深受触动。那时皮尔里夫人（Mrs. Peary）也是探险队的一员，我想，那一天之所以令我难忘，多半是她的功劳。去年今日，我正在纽约湾“自由女神像”的影子下、罗斯福号的船上，我的妻子给了我一个愉快的惊喜。
+1908年8月8日：我的四十二岁生日。我没有向任何人提起这事；除了我自己，只有另一个人知道，今天我恰好是二乘三乘七岁。十七年前的今天，皮尔里指挥官右腿吊着悬带、架着双拐蹒跚来去，却执意要为我办一场生日会。那年我二十五岁，正站在北极经历的门槛上。我生平还不曾有人给我庆祝过生日，这样一场专为我举办的聚会，令我深受触动。那时皮尔里夫人（Mrs. Peary）也是探险队的一员，我想，那一天之所以令我难忘，多半是她的功劳。去年今日，我正在纽约湾「自由女神像」的影子下、罗斯福号的船上，我的妻子给了我一个愉快的惊喜。
 皮尔里指挥官给我下了明确的指令：把尼普桑瓦（Nipsangwah）和米亚（Myah）尽快送上岸去，造物主容许多快就多快；但务必把他们那七条恶犬留在船上，因为这两个家伙对自己应享的权利与特权，抱着高人一等的观念。埃金瓦（Egingwah）——我们平日叫他卡科（Karko）——连同库德卢蒂纳（Koodlootinah）及其家人，则要接上船来。
 我奉命照办了，只是这差事干着并不痛快。我认识一些远不那么需要狗的人，为一条小狗出的价钱，比这次付给尼普桑瓦整整七条狗的还要多得多。对这里的族人来说，狗是宝贵的家当；这两个男人对自己那支小小狗队的倚重，远远超过他们换到手的那几只锡盘锡杯。
 
@@ -441,7 +437,7 @@ The dogs have been landed on a small island in the bay, where they are safe and 
 The loading of the meat and coal has been done by the crews of the ships, assisted and *hampered* by some of the Eskimos, and I have been walrus-hunting, and taxidermizing; that is, I have skinned a pair of walrus so that they can be stuffed and mounted. This job has been very carefully, and I think successfully, done and the skins have been towed ashore. The hearts, livers, and kidneys have been brought aboard and the meat is to be loaded tomorrow. Two boatloads of bones have been rowed over to Dog Island for dog-food.
 
 ===Chinese===
-1908年8月8日至9日：一直同当地人交易，毫无磕绊；只要我有的东西正是他们想要的，我要什么，他们便肯拿什么来换。俗话说：“这钱拿着都嫌害臊。”——不过，金钱在这里无人识得、一文不值，所以照实说，倒是我占了他们这么大的便宜，理应惭愧；可若是停下来想想运到这世界一角的运费，那么一把斧头或一把刀，实在就恰好值它能换回的那些东西。
+1908年8月8日至9日：一直同当地人交易，毫无磕绊；只要我有的东西正是他们想要的，我要什么，他们便肯拿什么来换。俗话说：「这钱拿着都嫌害臊。」——不过，金钱在这里无人识得、一文不值，所以照实说，倒是我占了他们这么大的便宜，理应惭愧；可若是停下来想想运到这世界一角的运费，那么一把斧头或一把刀，实在就恰好值它能换回的那些东西。
 船上飞快地堆满杂物，如今已是一副登峰造极的脏乱相。为了从埃里克号上接收给养、煤等等，能挪动的物件、狗、因纽特人等等都得来回倒腾，而鄙人也在其中搭把手。
 狗已经运上海湾里的一座小岛，它们在那里安安稳稳，跑不出来，尽可以痛痛快快地彼此厮打，混个脸熟。因纽特人的物件，一部分上了岸，一部分在埃里克号上，其余的堆在船头甲板室的顶上，好让罗斯福号腾出地方装煤。
 装肉装煤的活计由两船船员承担，若干因纽特人从旁相助，也时而*添乱*；我则去猎海象，兼做标本活计——也就是把两头海象剥了皮，好日后填充装架。这件活我做得极为仔细，自问也颇为成功，皮子已拖曳上岸。心、肝、肾已搬上船，肉定于明日装载。还有两船骨头，已划运到狗岛（Dog Island），充作狗食。
@@ -495,7 +491,7 @@ But mostly I had rougher things than reading to do.
 
 ===Chinese===
 ---
-不过，我们眼下这番事业里种种叫人丧气的可能性，是不容许拿来搅扰我们的。*罗斯福号*是只「归巢鸽」（“Homer”），我们满有把握，等着她载我们回家、回到亲人身边。
+不过，我们眼下这番事业里种种叫人丧气的可能性，是不容许拿来搅扰我们的。*罗斯福号*是只「归巢鸽」（Homer），我们满有把握，等着她载我们回家、回到亲人身边。
 与此同时，我有一份稳当的差事：当木匠，还兼做通译、理发匠、裁缝、驯狗师，外加把因纽特人轰出我的舱房。因纽特人在整条船上通行无阻，哪儿都钻得到，唯独进不去指挥官的舱室——他们受的教诲，是把那里尊为「至圣所」。多亏一块木板上写着简截了当的「禁止入内」、钉在门楣上方的告示，不费多大事就能拦住他们往里闯。
 指挥官的特等舱室，真真是一间*气派*的房间。他那里头摆着一架钢琴，还有一张罗斯福总统的照片；紧挨着的隔壁是他的私人浴室，里头有一只浴缸。这只浴缸眼下塞得满满当当，尽是比水瓷实得多的一堆辎重什物；不过它很快就得腾空，往后每天早晨，只要热水管够，指挥官都要享用他的冷水浴。
 队里有一条通例：探险队的每一名成员，连水手在内，每星期至少须洗一次澡；而洗澡这件事会传染，真叫人惊奇。连因纽特人也染上了它。查利常常不得不出面，打断某个雄心勃勃的土人的向上发展——此君忽然悟出了净身的必要，已经在那本打算做饭用的水里搓洗起自己来。只要这位老兄搓得还不算太深入，这水便不算糟蹋，我们的炖肉反倒更添滋味。
@@ -534,7 +530,7 @@ The main thing was game, but I had a much livelier time with some members of the
 
 日记里是这样记的：出门八天，一枪未发，猎物连个影子也没见着，什么都没有。黑夜来得很快——那是长达数月的黑暗、寂静与严寒；尽管我阅历多年，却始终习惯不了。在谢里登角这里，黑夜比埃塔和鲍登湾（Bowdoin Bay）那边来得更早，拖得更久。相差不过几天，可它*就是*更长，我不欢迎它。四下悄然无声，只有冰川不堪自重崩裂的轰响——一座新的冰山就此降生。天穹一片漆黑，星星在头顶闪烁，一个钟头又一个钟头过去，不见阳光。风暴不来的时候偶尔有一轮月亮；寒冷却始终都在，越来越冷，越来越冷，而我还在外头为鲜肉奔波。这情形我知道；还是老一套：干的是人的活，过的是狗的日子——到头来又算得了什么？能落得什么好？我累了，病了，浑身酸痛，意气消沉。
 
-要紧的目标固然是猎物，但同皮尔里北极俱乐部探险队里几位被称作“我们的四足朋友”的成员——狗——周旋起来，那才热闹得多。
+要紧的目标固然是猎物，但同皮尔里北极俱乐部探险队里几位被称作「我们的四足朋友」的成员——狗——周旋起来，那才热闹得多。
 
 ===Original===
 The dogs are ever interesting. They never bark, and often bite, but there is no danger from their bites. To get together a team that has not been tied down the night before is a job. You take a piece of meat, frozen as stiff as a piece of sheet-iron, in one hand, and the harness in the other, you single out the cur you are after, make proper advances, and when he comes sniffling and snuffling and all the time keeping at a safe distance, you drop the sheet-iron on the snow, the brute makes a dive, and you make a flop, you grab the nearest thing grabable﻿—ear, leg, or bunch of hair﻿—and do your best to catch his throat, after which, everything is easy. Slip the harness over the head, push the forepaws through, and there you are, one dog hooked up and harnessed. After licking the bites and sucking the blood, you tie said dog to a rock and start for the next one. It is only a question of time before you have your team. When you have them, leave them alone; they must now decide who is fit to be the king of the team, and so they fight, they fight and fight; and once they have decided, the king is king. A growl from him, or only a look, is enough, all obey, except the females, and the females have their way, for, true to type, the males never harm the females, and it is always the females who start the trouble.
@@ -546,7 +542,7 @@ Next to the Eskimos, the dogs are the most interesting subjects in the Arctic re
 Without the Eskimo dog, the story of the North Pole, would remain untold; for human ingenuity has not yet devised any other means to overcome the obstacles of cold, storm, and ice that nature has placed in the way than those that were utilized on this expedition.
 
 ===Chinese===
-狗永远饶有趣味。它们从不吠叫，倒是常常咬人，不过咬上一口并无危险。要把头天夜里没拴住、散放了一夜的一队狗集合拢来，可是件难事。你一手拿着一块冻得像铁板一样坚硬的肉，一手拿着挽具，先瞅准看中的那条家伙，作出种种示好的姿态；它哼哼唧唧、嗅嗅闻闻地凑过来，却始终跟你保持着安全距离，这时你把那块“铁板”往雪地上一丢，畜生一个猛扑，你也一个飞扑，抓住什么算什么——耳朵、腿，或者一撮毛——然后拼尽全力去掐它的喉咙；这以后，一切就好办了。挽具兜头一套，前爪往里一塞，得，一条狗拴挂停当。舔过咬伤、吮掉血之后，你把这条狗拴在石头上，再去找下一条。凑齐一支狗队，无非是时间问题。凑齐之后，就随它们去：它们得自己决定谁配做这支狗队的王，于是它们打，打呀，打呀，打个不休；而一旦定了，王便是王。它低吼一声，或者只消一个眼色，个个都得听命——唯独母狗除外；母狗自行其是，因为公狗到底恪守本性，从不伤害母狗，而惹是生非的又偏偏总是母狗。
+狗永远饶有趣味。它们从不吠叫，倒是常常咬人，不过咬上一口并无危险。要把头天夜里没拴住、散放了一夜的一队狗集合拢来，可是件难事。你一手拿着一块冻得像铁板一样坚硬的肉，一手拿着挽具，先瞅准看中的那条家伙，作出种种示好的姿态；它哼哼唧唧、嗅嗅闻闻地凑过来，却始终跟你保持着安全距离，这时你把那块「铁板」往雪地上一丢，畜生一个猛扑，你也一个飞扑，抓住什么算什么——耳朵、腿，或者一撮毛——然后拼尽全力去掐它的喉咙；这以后，一切就好办了。挽具兜头一套，前爪往里一塞，得，一条狗拴挂停当。舔过咬伤、吮掉血之后，你把这条狗拴在石头上，再去找下一条。凑齐一支狗队，无非是时间问题。凑齐之后，就随它们去：它们得自己决定谁配做这支狗队的王，于是它们打，打呀，打呀，打个不休；而一旦定了，王便是王。它低吼一声，或者只消一个眼色，个个都得听命——唯独母狗除外；母狗自行其是，因为公狗到底恪守本性，从不伤害母狗，而惹是生非的又偏偏总是母狗。
 
 狗不上雪橇的时候，便整队圈在一起拴牢，在船上如此，外出狩猎时也如此。决不容它们四处游荡，因为同这些家伙打交道的旧经验告诉我们：凡是入口的东西，没有一样能躲过因纽特狗的袭击。我见过被狗啃开的铁皮箱——为了够到里面的东西；炼乳铁罐给啃得像根骨头；皮衣嚼得稀烂，仿佛那不过是些肉汁。狗打架每个钟头都要来上几场。我们还折损了好多条狗，死在那场神秘的北极疾病——皮布洛克托（piblokto）的肆虐之下；这种病侵扰一切狗类，也常常波及人。有一阵子狗死得太快，看样子整群都要赔进去；幸而不断悉心照料，救下了大部分——幸存下来的，正是最适者。
 
@@ -576,7 +572,7 @@ Naturally there were frequent storms and intense cold, and in regard to the stor
 The Eskimo families who came north to Cape Sheridan with us on the *Roosevelt* found life much more ideal than down in their native land. It was a pleasure trip for them, with nothing to worry about, and everything provided. Some of the families lived aboard ship all through the winter, and some in the box-house on shore. They were perforce much cleaner in their personal habits than they were wont to be in their own home country, but never for an instant does the odor or appearance of an Eskimo’s habitation suggest the rose or geranium. The aroma of an East Side lunchroom is more like it.
 
 ===Chinese===
-风暴频繁、酷寒凛冽，自是意料中事。至于北格陵兰（North Greenland）和格兰特地（Grant Land）北极地带的风暴，我能用来形容它们的只有一个词：「可怕」（terrible）——而且要取这个词最十足的含义。这种风雪交加或风雨交加的风暴，造成的是一种令人丧胆的肉体恐怖，因为你意识到自己全然无助。我亲眼见过重达一百磅、一百五十磅的岩石被暴风卷起，刮出九十英尺、一百英尺远，直刮到悬崖边上，再凭着自身的冲势呼啸着腾空飞坠，在崖脚摔得粉碎。试想，三四个人的小小一伙，正躲到崖脚下面避风，这样一场由夺命巨石构成的「石雨」落在他们心头，是何等滋味。我到过那种地方，亲眼看见我的一个因纽特同伴被一块八十四磅重的石头砸倒，那石头不偏不倚砸在他两侧肩胛骨之间，当真险些把他的命都砸出来。我到过那种地方，请相信我，我是害怕过的。1894年，在周年小屋（Anniversary Lodge）那边一场风暴正猛时，一只一百磅重的补给箱飞上天去兜了一圈风，擦着皮尔里指挥官（Commander Peary）撞了一下，弄得他一个多星期动弹不得。也正是这些狂烈的劲风，使这一带的食草动物得以生存：它们把大片大片土地上的积雪扫荡一空，露出干草和干枯的矮柳，供野兔、麝牛和驯鹿取食。
+风暴频繁、酷寒凛冽，自是意料中事。至于北格陵兰（North Greenland）和格兰特地（Grant Land）北极地带的风暴，我能用来形容它们的只有一个词：「可怕」（terrible）——而且要取这个词最十足的含义。这种风雪交加或风雨交加的风暴，造成的是一种令人丧胆的肉体恐怖，因为你意识到自己全然无助。我亲眼见过重达一百磅、一百五十磅的岩石被暴风卷起，刮出九十英尺、一百英尺远，直刮到悬崖边上，再凭着自身的冲势呼啸着腾空飞坠，在崖脚摔得粉碎。试想，三四个人的小小一伙，正躲到崖脚下面避风，这样一场由夺命巨石构成的「石雨」落在他们心头，是何等滋味。我到过那种地方，亲眼看见我的一个因纽特同伴被一块八十四磅重的石头砸倒，那石头不偏不倚砸在他两侧肩胛骨之间，当真活活要了他的命。我到过那种地方，请相信我，我是害怕过的。1894年，在周年小屋（Anniversary Lodge）那边一场风暴正猛时，一只一百磅重的补给箱飞上天去兜了一圈风，擦着皮尔里指挥官（Commander Peary）撞了一下，弄得他一个多星期动弹不得。也正是这些狂烈的劲风，使这一带的食草动物得以生存：它们把大片大片土地上的积雪扫荡一空，露出干草和干枯的矮柳，供野兔、麝牛和驯鹿取食。
 
 随我们乘罗斯福号（the Roosevelt）北上来谢里登角的那些因纽特人家，觉得这里的生活比他们南边老家理想得多。对他们来说，这趟是一趟逍遥的游乐：无事操心，样样现成。有几个人家整个冬天都住在船上，有几家住在岸上的板箱屋里。他们在个人习惯上自然比在本乡本土时干净得多；不过，因纽特人住处的那股气味也好、那副模样也好，无论何时都绝不会让人联想到玫瑰或天竺葵。要说像什么，纽约东区（East Side）小饭馆里的那股味儿倒更贴切些。
 
@@ -704,7 +700,7 @@ When I met Dr. Goodsell at Cape Columbia, about a week after he had left the sh
 ===Chinese===
 驻营哥伦比亚角——书香伊格鲁——北极的壮丽荒凉。
 
-我们厚重的皮裘是船上的因纽特妇女缝制的，早已充分晾晒过，并仔细打包装上了雪橇。离开陆地之前，我们要把旧衣裳一律换掉，力求以尽可能干净的状态去同浮冰较量，因为我们知道，往后够我们脏的，犯不上再添虱虫滋扰的苦楚。人要招上虱虫是很容易的事；当万物生灵仿佛只剩下人和狗的时候，臭虫却依然健在。离船之前，每人都用足肥皂和热水，痛痛快快洗了个好澡，大家还彼此剃了个我们唤作“拳击手式”的发型——推子从前额一路推到后脑，满头推了个遍。我们那副尊容可真够瞧的；不过等三个月的旅程结束回来时，我们头上又长出了够多的头发，而且还少不了再洗几回澡、换几身新衣裳。
+我们厚重的皮裘是船上的因纽特妇女缝制的，早已充分晾晒过，并仔细打包装上了雪橇。离开陆地之前，我们要把旧衣裳一律换掉，力求以尽可能干净的状态去同浮冰较量，因为我们知道，往后够我们脏的，犯不上再添虱虫滋扰的苦楚。人要招上虱虫是很容易的事；当万物生灵仿佛只剩下人和狗的时候，臭虫却依然健在。离船之前，每人都用足肥皂和热水，痛痛快快洗了个好澡，大家还彼此剃了个我们唤作「拳击手式」的发型——推子从前额一路推到后脑，满头推了个遍。我们那副尊容可真够瞧的；不过等三个月的旅程结束回来时，我们头上又长出了够多的头发，而且还少不了再洗几回澡、换几身新衣裳。
 
 我在哥伦比亚角见到古德塞尔医生时，他离船已约有一星期，脸上已蓄起好一把胡须；他头发又黑又密，这一来模样变化着实不小。长时期的黑暗给他的脸色蒙上了一层青黄。至于我的脸色，让他想起一块小苏打搁多了的姜汁蛋糕。
 
@@ -724,7 +720,7 @@ MacMillan and his party showed up about an hour after the Captain, and very shor
 
 把补给卸在岬尖上之后，我们回到哥伦比亚角的营地。不多时，巴特利特船长在帕尔湾（Parr Bay）一带猎麝牛归来，进了营。他一无所获，疲惫不堪，意气很是消沉，不过我想，他见到我还是高兴的。他饿极了，我便把炖肉全数给了他，他囫囵着吞了个精光。
 
-船长到达约一小时后，麦克米伦和他的一队人也到了；紧接着，乔治·博鲁普赶着雪橇一路冲进营地，活像歌里唱的那位“安·伊丽莎·约翰逊，一路摇摇晃晃赶过来”（Ann Eliza Johnson, a swingin’ down the line）。我帮博鲁普先生搭他的伊格鲁，他为此很感激我。他是个有胆气的小伙子，永远乐呵呵的。他告诉我们，按日程，马文教授20日离船，指挥官21日动身，这会儿他们必定已经在路上了。
+船长到达约一小时后，麦克米伦和他的一队人也到了；紧接着，乔治·博鲁普赶着雪橇一路冲进营地，活像歌里唱的那位「安·伊丽莎·约翰逊，一路摇摇晃晃赶过来」（Ann Eliza Johnson, a swingin' down the line）。我帮博鲁普先生搭他的伊格鲁，他为此很感激我。他是个有胆气的小伙子，永远乐呵呵的。他告诉我们，按日程，马文教授20日离船，指挥官21日动身，这会儿他们必定已经在路上了。
 
 ===Original===
 While waiting in this camp for the Commander and Professor Marvin to arrive, we had plenty of work; readjusting the sledge-loads and also building snow-houses and banking them with blocks of snow, for the wind had eroded one end of my igloo and completely razed it to the level of the ground, and a more solidly constructed igloo was necessary to withstand the fury of the gale.
@@ -740,7 +736,7 @@ Even on shipboard, we had no pigskin library or five-foot shelf of sleep-produce
 ===Chinese===
 在营地里等候指挥官和马文教授到来的期间，我们有的是活儿干：重新调整雪橇载重，还要修筑雪屋，并用雪块把屋子四周培固——风把我那座伊格鲁的一端侵蚀殆尽，整个削平到了地面；要顶住狂风的肆虐，就得把伊格鲁筑得更加结实。
 
-我们在其中一座伊格鲁里生着火，烤干我们的连指手套和卡米克（kamiks，海豹皮靴）。虽然听不见班卓琴“嘭啪、嘭啪、咚”的声响，我们的炉火边也不是觥筹宴乐的场面，我却常常跳上一段双曳步，再来一支老弗吉尼亚欢舞，好让血脉流通。
+我们在其中一座伊格鲁里生着火，烤干我们的连指手套和卡米克（kamiks，海豹皮靴）。虽然听不见班卓琴「嘭啪、嘭啪、咚」的声响，我们的炉火边也不是觥筹宴乐的场面，我却常常跳上一段双曳步，再来一支老弗吉尼亚欢舞，好让血脉流通。
 
 从哥伦比亚角开拔前的那些时辰过得颇为惬意，虽说我们在文学清谈上并没费一点工夫。随行的书倒是有几本。
 
@@ -764,7 +760,7 @@ The south sides of the lofty peaks have for days reflected the glory of the comi
 
 格兰特地（Grant Land）最北端的那片地域，有一种令人无法抗拒的魅力，我实在难以描摹。我灵魂里没有诗意，又在那片冷酷的土地上经年历练、心肠变硬了些，一时竟想不出贴切的字眼，好让你对它独特的美有个概念。你且想象一种绚烂的荒寒、一种美丽的空无吧。那里仿佛从来不是敞亮的大白天，即便正届六月中旬也是如此；从天光最初的微露到最后的残照，晨昏各个时辰的暮光在天空里变幻出不同的景象。2月初的正午，南方天际远远现出一线薄光，预告太阳的临近；暮光一天天延长，到3月初，太阳——一轮殷红如烈火的圆盘——在地平线上露出它变了形的身影。这种变形是严寒造成的蜃景，正如铁路轨道上方蒸腾的热浪会把远处物体的形状扭得走样。
 
-多日以来，巍巍高峰的南坡一直映着那轮将至的太阳的荣光；这般举世无双的壮丽景色，用不着是艺术家也能欣赏。覆满峰顶的积雪，把画家调色板上所有的色彩、层次与调子都呈现了出来，还更有过之。曾有画家随我们同入北极，我听过他们为这奇景之美赞叹不绝，也见过他们挥笔试图重现其中一二——成绩固然不错，却远不及原本的气象。正如斯托克斯先生（Mr. Stokes）所说：“那是色彩在撒野。”
+多日以来，巍巍高峰的南坡一直映着那轮将至的太阳的荣光；这般举世无双的壮丽景色，用不着是艺术家也能欣赏。覆满峰顶的积雪，把画家调色板上所有的色彩、层次与调子都呈现了出来，还更有过之。曾有画家随我们同入北极，我听过他们为这奇景之美赞叹不绝，也见过他们挥笔试图重现其中一二——成绩固然不错，却远不及原本的气象。正如斯托克斯先生（Mr. Stokes）所说：「那是色彩在撒野。」
 
 ===Original===
 To the northward, all is dark and the brighter stars of the heavens are still visible, but growing fainter daily with the strengthening of the sunlight.
@@ -778,7 +774,7 @@ From Cape Columbia the expedition was now to leave the land and sledge over the 
 ===Chinese===
 向北望去，一片幽暗，天上较亮的星辰依然可见，只是随着日光日盛，一天比一天黯淡下去。
 
-等太阳终于升上地平线，绕天划出它每日一周的圆弧，色彩的效果便渐渐减退；但这时天空与云彩的景象却愈见其妙：群山和冰隙里的阴影显露出它们的美，是冷的蓝与灰；陆地裸露的斑块，是浓醇的棕；积雪之白，则耀眼夺目。正午时分，人影投在眼里的观感，约莫像上午九点钟的光景——这是太阳高度使然，它总是把我们的人影拉得老长。头顶的天空湛蓝明亮，比地中海的天还要蓝些；从绢丝般的卷云“马尾”，到奇诡厚重的积云，云始终是赏心悦目的景物。这便是晴好天气的写照。
+等太阳终于升上地平线，绕天划出它每日一周的圆弧，色彩的效果便渐渐减退；但这时天空与云彩的景象却愈见其妙：群山和冰隙里的阴影显露出它们的美，是冷的蓝与灰；陆地裸露的斑块，是浓醇的棕；积雪之白，则耀眼夺目。正午时分，人影投在眼里的观感，约莫像上午九点钟的光景——这是太阳高度使然，它总是把我们的人影拉得老长。头顶的天空湛蓝明亮，比地中海的天还要蓝些；从绢丝般的卷云「马尾」，到奇诡厚重的积云，云始终是赏心悦目的景物。这便是晴好天气的写照。
 
 几乎随便站到哪里，环顾一周都是一片好景致。在我们的大本营谢里登角，四望环列着一圈已然载入史册的天然地标：北面是赫克拉角（Cape Hecla），1906年那支探险队的出发之地；西面是约瑟夫·亨利角（Cape Joseph Henry）；再往外，哥伦比亚角的双峰把巨大的峰顶高高探向大洋。
 
@@ -814,8 +810,8 @@ I climbed to the highest pinnacle of the cape and in the gathering daylight gaze
 About an hour or so after the midday meal, a loud outcry from the dogs made me go outside to see what was up. This was on the afternoon of February 26. I quickly saw what the dogs were excited about.
 
 ===Chinese===
-2月26日：以下摘自我的日志：“晴，无风，气温零下57度。”听着！我来把这事讲给你听。早晨七点，我们不再指望睡得着，便起来把壶烧上。一品脱热茶下肚，人看事情的眼光就变了；马文教授把温度计递给我，我拿到外头读出度数：零下57度；这真是够冷的了。比这更低的温度我也见过，不过一过零下40度，那点差别就再觉不出来了。
-我攀上海角最高的尖顶，趁着渐亮的日光眺望冰封的大洋，好估量一番它的状况。我背后卧着那片忧伤的陆地，脚下不远处是雪屋搭成的小小村落，地球上最北的城市（皮尔里指挥官给它起名“鹤城”［Crane City］）；而向北铺展开去、无边无际、召唤我们上路的，是那股不可抗拒的引力：碎冰狼藉，一片凶险的混沌，我们必须从中开出一条路来。地平线上暗沉浓重的云表明那边有开阔的水面；而且一眼便看得出，那崎岖厚重的岸冰，可不会同我们开什么好玩的玩笑。
+2月26日：以下摘自我的日志：「晴，无风，气温零下57度。」听着！我来把这事讲给你听。早晨七点，我们不再指望睡得着，便起来把壶烧上。一品脱热茶下肚，人看事情的眼光就变了；马文教授把温度计递给我，我拿到外头读出度数：零下57度；这真是够冷的了。比这更低的温度我也见过，不过一过零下40度，那点差别就再觉不出来了。
+我攀上海角最高的尖顶，趁着渐亮的日光眺望冰封的大洋，好估量一番它的状况。我背后卧着那片忧伤的陆地，脚下不远处是雪屋搭成的小小村落，地球上最北的城市（皮尔里指挥官给它起名「鹤城」［Crane City］）；而向北铺展开去、无边无际、召唤我们上路的，是那股不可抗拒的引力：碎冰狼藉，一片凶险的混沌，我们必须从中开出一条路来。地平线上暗沉浓重的云表明那边有开阔的水面；而且一眼便看得出，那崎岖厚重的岸冰，可不会同我们开什么好玩的玩笑。
 午饭过后约莫一个钟头，狗群忽然大声骚动起来，我便出去看看出了什么事。这是2月26日下午。我很快便看清了狗群在为什么而兴奋。
 
 ===Original===
@@ -823,8 +819,8 @@ With a “Whoop halloo,” three Komaticks were racing and tearing down the grad
 The Commander didn’t want to stop. He immediately commenced to shout and issue orders, and, by the time he had calmed down, both Captain Bartlett and George Borup had loaded up and pushed forward on to the ice of the Arctic Ocean, bound for the trophy of over four hundred years of effort. The Peary discipline is the iron hand ungloved. From now on we must be indifferent to comfort, and like poor little Joe, in “Bleak House” we must always be moving on.
 
 ===Chinese===
-只听一声“嗨嗬”的呐喊，三乘科马蒂克雪橇（Komatick）顺着陆地的坡道朝我们营地一路狂奔猛冲而来，我们全都跑出去看那终场的一刻。库德卢克图（Kudlooktoo）与阿尔凯奥（Arkeo）两乘齐头并进、间距均等；而在前面足足领先五个雪橇身位处，昂着头、翘着尾，卷起一路飞旋的雪尘，领头的正是常胜不败的皮尔里那支狗队。车队以一场压轴冲刺般的抵达戛然收势，那场面你若亲眼得见，准会觉得大饱眼福。
-指挥官可不想停顿。他随即高声喊叫、连下命令；待到他平静下来时，巴特利特船长和乔治·博鲁普（George Borup）都已装载停当，向前推进到北冰洋的冰面上，直奔那座四百多年心血所系的奖杯而去。皮尔里的纪律，是脱去手套的铁腕。从今往后，我们必须把安逸置之度外，像《荒凉山庄》（“Bleak House”）里可怜的小乔那样，一直往前走，永不停歇。
+只听一声「嗨嗬」的呐喊，三乘科马蒂克雪橇（Komatick）顺着陆地的坡道朝我们营地一路狂奔猛冲而来，我们全都跑出去看那终场的一刻。库德卢克图（Kudlooktoo）与阿尔凯奥（Arkeo）两乘齐头并进、间距均等；而在前面足足领先五个雪橇身位处，昂着头、翘着尾，卷起一路飞旋的雪尘，领头的正是常胜不败的皮尔里那支狗队。车队以一场压轴冲刺般的抵达戛然收势，那场面你若亲眼得见，准会觉得大饱眼福。
+指挥官可不想停顿。他随即高声喊叫、连下命令；待到他平静下来时，巴特利特船长和乔治·博鲁普（George Borup）都已装载停当，向前推进到北冰洋的冰面上，直奔那座四百多年心血所系的奖杯而去。皮尔里的纪律，是脱去手套的铁腕。从今往后，我们必须把安逸置之度外，像《荒凉山庄》（Bleak House）里可怜的小乔那样，一直往前走，永不停歇。
 
 ## X / 十
 
@@ -889,7 +885,7 @@ From my diary, the first entry since leaving the land; with a couple of comments
 ===Chinese===
 我们没有等他，继续往前走了约莫两个钟头，抵达船长建的第一座伊格鲁（igloo），距陆地十二英里；一天的行程不算长，可我们几乎累散了架，因为整整一天都在同风搏斗，而那风刮的是十足级的大风。换了别的队伍，谁也不会在这种天气里赶路，唯有皮尔里探险队才会。呼出的气息冻在毛皮风帽上，脸颊和鼻子都冻坏了。我们把皮裘往雪地上一铺，倒下去就想睡，可哪里睡得沉。那是冥府炼狱般的一夜。整整一夜，我不时冻醒，捶着胳膊和脚让血脉流通，还听得见我的一两个小伙子也在同样捶打。那天我没在日记里写一个字，往后这样的日子还多着呢。
 3月2日早晨六点半，我们离开一号营地时，天又冷又黑。早饭让身上暖和了些，但干肉饼又硬又糙，把我们的上膛和口腔两侧磨割得生疼，谁都没吃一顿饱饭，于是我们商定，到下一个营地就把干肉饼放进茶里同煮，来个合二为一的炖食。现在不妨交代一句：这个试验后来果真试过，可炖出来的那锅东西实在倒胃口，从此再没做过第二回。
-尽管雪面吹积起一道道低矮的雪垄，船长和博鲁普压出的路径仍看得出来，只是行进缓慢。我们仍在乱冰重重的地带跋涉，不得不用冰镐一路砍凿，给雪橇开出道来。我们在前头开路时，狗便蜷起身子卧倒，鼻子埋进尾巴里，我们只好折回去把它们轰起来，而这一轰，照例总要引发一两场狗咬狗的恶斗。我们总算闯过了这条乱冰带，迎面遇上大片沉重的老浮冰和一块块叠架的冰垛——比特大的石板还要大，厚度也不下于它们自身的长和宽；冰块之间的裂缝里塞满风吹来的积雪。脚上纵然踩着宽大的雪鞋，我们仍陷到膝盖深，狗陷到胸口，雪橇没到橇底，还动不动就翻倒，因此磨蹭了很久才走出七英里，又被一片开阔的水面拦住。在这条水道上我没有冒一点险，虽然后来遇上比这更凶险的水道，我都毫不犹豫地闯了。我没有踩着冰块摆渡过去，而是留下一个小伙子照看狗和雪橇，自己带着乌塔前去侦察。我们发现水道其实有两条；过第一条最稳妥的路数，是往西走到一处新冰够结实、经得住雪橇分量的地方。我们过去了，没走多远，另一条水道又把去路彻底堵死，尽管我们已向东绕行。往回走向雪橇时，乌塔说他「*damn feel good*」，又用因纽特话向我表明，他要回船上去。一路走回去，我设法让他打消这念头；到营地时，正遇上指挥官和他的一队人马刚刚到达；指挥官让乌塔明白无误地懂得：眼下他还回不去。随即下令扎营；趁大家盖伊格鲁的工夫，马文和麦克米伦做了测深。这天的白昼比前一天长了些，大风也平息了许多，可等我们钻进伊格鲁吃晚饭睡觉时，天还是黑的。
+尽管雪面吹积起一道道低矮的雪垄，船长和博鲁普压出的路径仍看得出来，只是行进缓慢。我们仍在乱冰重重的地带跋涉，不得不用冰镐一路砍凿，给雪橇开出道来。我们在前头开路时，狗便蜷起身子卧倒，鼻子埋进尾巴里，我们只好折回去把它们轰起来，而这一轰，照例总要引发一两场狗咬狗的恶斗。我们总算闯过了这条乱冰带，迎面遇上大片沉重的老浮冰和一块块叠架的冰垛——比特大的石板还要大，厚度也不下于它们自身的长和宽；冰块之间的裂缝里塞满风吹来的积雪。脚上纵然踩着宽大的雪鞋，我们仍陷到膝盖深，狗陷到胸口，雪橇没到橇底，还动不动就翻倒，因此磨蹭了很久才走出七英里，又被一片开阔的水面拦住。在这条水道上我没有冒一点险，虽然后来遇上比这更凶险的水道，我都毫不犹豫地闯了。我没有踩着冰块摆渡过去，而是留下一个小伙子照看狗和雪橇，自己带着乌塔前去侦察。我们发现水道其实有两条；过第一条最稳妥的路数，是往西走到一处新冰够结实、经得住雪橇分量的地方。我们过去了，没走多远，另一条水道又把去路彻底堵死，尽管我们已向东绕行。往回走向雪橇时，乌塔说着反话，道自己「感觉好极了」（*damn feel good*），又用因纽特话向我表明，他要回船上去。一路走回去，我设法让他打消这念头；到营地时，正遇上指挥官和他的一队人马刚刚到达；指挥官让乌塔明白无误地懂得：眼下他还回不去。随即下令扎营；趁大家盖伊格鲁的工夫，马文和麦克米伦做了测深。这天的白昼比前一天长了些，大风也平息了许多，可等我们钻进伊格鲁吃晚饭睡觉时，天还是黑的。
 3月3日：早饭后，我的一队人立刻出发，走上我前一天找到的那条路径。我们察看冰情，一路向西，直到几乎连成整片的新冰跟前，便碰运气闯了过去。冰开始在脚下叠架，但我们带着货安然渡过，重新向东走了两英里，却发现自己立在一座冰岛上，四周被重重叠架的乱冰团团围住。我们在这里停下修理雪橇，一个钟头后，全队都赶了上来。冰已开始叠架，爆裂的巨响震得人耳朵几乎发聋；我们连推带拉，总算脱出险区，继续朝西北行进，指望接上船长和博鲁普的路径——走了一英里，果然接上了。细看那条路径，我们发现博鲁普一队曾循原路折返，向西绕出老远才渡过水道。按计划，正是在这一程我们该遇上返程的博鲁普一队，于是马文和他的小伙子丘塔（Kyutah）受命去找他们。其余的人循新接上的路径继续前进，来到博鲁普留下的伊格鲁和窖藏点。指挥官进了那座伊格鲁，我们把狗拴牢，各自盖起自己的伊格鲁，烧好茶，倒头睡觉。
 3月4日：大雪纷飞；但皮尔里指挥官把所有人都轰了起来，到七点钟，我们已循着船长的路径前进。路面极其崎岖，直到九点来钟都走得很慢，随后情况变了。我们踏上一片沉重而古老的蓝色波状浮冰，那是我十八年经历中所见过的最好的海冰路面。我们走得飞快，把耽误的时间连本带利补了回来；下午两点，由我领队，抵达了巴特利特船长建起的伊格鲁。原先讲定：船长每建一座伊格鲁，我就在那里睡上一觉再走，他还该在伊格鲁里留张字条，给我指示；但尽管有这些事先安排，我觉得趁这么好的路面，索性继续走才是上策，于是我们照此办理；可只过了大约半个钟头到三刻钟，我们便被一条水道拦住，船长就在这条水道旁扎营等候。在乌塔和汤米（Tommy）的帮助下，我们盖起一座伊格鲁，钻了进去。两个钟头后，指挥官和他的人马到了，我们爬出来，把伊格鲁让给他。汤米、乌塔和我又另盖了一座，钻进去，用一块雪板把门洞堵死，打定主意不吃饱睡足绝不再出来。
 以下摘自我的日记，是离开陆地后的头一篇；事后另加了几句按语：
@@ -988,7 +984,7 @@ March 15: Bright, clear, and I am sure as cold as the record-breaking cold of th
 ===Chinese===
 走了一个钟头的路，我们遇上一条小水道，绕道避开了它；过了这条水道约四英里，我们又碰上一片坚厚的老年浮冰，冰上积雪又深又软。雪橇一路下陷，直陷到横档那么深。行进缓慢极了，狗也成了恶魔：一时阴沉执拗，一时又狂躁凶暴；在调治它们的过程中，我怕我们自己也变得凶神恶煞一般。我们常常不得不把它们整个儿从雪坑里、从它们跌进去的灌满雪的冰裂缝里拖出来，如今说来我很抱歉：我们下手并不温柔。这些狗感到了加倍的劳累，任凭你好言吆喝还是鞭子抽打，就是不肯出半点力气。为了治住它们这股拗劲，也为了杜绝后患，我从一队狗里挑出领头的头狗，当着其余狗的面，用棍子狠狠揍了它一顿。狗群明白了要它们干什么，也明白不论它们怎么捣蛋，我都非要它们干不可，于是全都服帖了，卖力地拉起橇来；我和因纽特人也在雪橇立柱旁出着自己的一份力。
 
-我们翻过沉重的浮冰，迎面碰上的却是犬牙交错、粗粝不堪的乱冰，只得抡起冰镐开路。有一处，几道冰脊之间隔着一道深深的沟壑，底下尽是崎岖不平的乱冰；要越过这道沟，每架雪橇都得两个人把持，再添一个人帮着往上拉，才能弄上平缓些的冰面。我们跨过好几条水道，大多已经封冻，就这样一连走了十二个多小时。可里程少得可怜，我非但没有欢欣，反倒灰心丧气。有两架雪橇从头到尾整个儿裂开了，不得不停下来修理；路面如此，我们根本赶不出什么路程。在「大水道」我们足足休整了六天有余，可这开路的第一天走下来，我已经疲惫不堪，不亚于平生任何时候。应当明白：我打头开路时，拉的是满载约550磅的雪橇，而随行在前的其他各队，装载的从来只有常规载重的一半，这就使我们的行进慢了许多。
+我们翻过沉重的浮冰，迎面碰上的却是犬牙交错、粗粝不堪的乱冰，只得抡起冰镐开路。有一处，几道冰脊之间隔着一道深深的沟壑，底下尽是崎岖不平的乱冰；要越过这道沟，每架雪橇都得两个人把持，再添一个人帮着往上拉，才能弄上平缓些的冰面。我们跨过好几条水道，大多已经封冻，就这样一连走了十二个多小时。可里程少得可怜，我非但没有欢欣，反倒灰心丧气。有两架雪橇从头到尾整个儿裂开了，不得不停下来修理；路面如此，我们根本赶不出什么路程。在「大水道」我们足足休整了六天有余，可这开路的第一天走下来，我已经疲惫不堪，不亚于平生任何时候。应当明白：我打头开路时，拉的是满载约550磅的雪橇，而先前打头开路的其他各队，装载的从来只有常规载重的一半，这就使我们的行进慢了许多。
 
 3月15日：晴朗清亮，而且我敢肯定，冷得不逊于前一天那破纪录的严寒。我们早早出发，兴致很高；可开头两个钟头的行程，完全是前一天路况的重演。但打那以后，一直到当日行程的终点，我们脚下的冰面出奇地平整。落下的积雪已在乱冰地带和大浮冰边缘压实成硬块。狗群翘着尾巴、昂着头颈，一英里接一英里地接连踏行而去；宿营时我保守估计，走了十五英里。拉着满载的雪橇能走出这样的路程，路面必须够好才行——我们做到了，我很满意。
 
@@ -1041,7 +1037,7 @@ March 20: During the night, the Commander had a long talk with Borup, and in the
 At the time of Borup’s turning southward, Captain Bartlett, with two Eskimos, started out to the north to make trail. He was to act as pioneer. At ten-thirty a.m., I, with two Eskimos, followed; leaving at the igloos the Commander and Professor Marvin, with four Eskimos. The system of our marches from now on was that the first party, or pioneers, which consisted of Captain Bartlett, myself, and our Eskimos, should be trail-making, while the second party, consisting of Commander Peary and Marvin, with their Eskimos, should be sleeping; and while the first party was sleeping, the second should be traveling over the trail previously made. The sun was above the horizon the whole twenty-four hours of the day, and accordingly there was no darkness. Either the first or second party was always traveling, and progress was hourly made.
 
 ===Chinese===
-从另一侧下去，更叫人心惊胆战。下的一道冰脊时，尽管乌塔经验老到、处处留心，雪橇还是从他手里脱了出去，在一处三十英尺的陡坡下摔了个彻底散架。受惊的狗为了躲开翻滚而下的雪橇，向四面八方狂窜；我们尽快顺着陡坡滑下去，一面还要驾驭另外两架雪橇上的狗。我和我的两个小伙子赶忙冲到那可怜的狗群惊得发抖的地方，把它们从缠绞中解脱出来，用好言好语和抚头的轻拍让它们安定下来。有一个多钟头，我们同残骸的碎块搏斗，最后用*乌格苏克*（oog-sook，海豹皮）裁成的条子把碎块捆扎到一起。指挥官赶上来时，我们对这事只字未提，可他那双锐利的眼睛一眼就看透了我们方才的经历。修葺完毕，我们重新上路。眼前铺展着一片厚重的大浮冰，走起来十分顺当，一直走到水道边上，扎营的命令才下来。我们垒起伊格鲁，煮好了茶，吃了顿我们所谓的晚饭。
+从另一侧下去，更叫人心惊胆战。下一道冰脊时，尽管乌塔经验老到、处处留心，雪橇还是从他手里脱了出去，在一处三十英尺的陡坡下摔了个彻底散架。受惊的狗为了躲开翻滚而下的雪橇，向四面八方狂窜；我们尽快顺着陡坡滑下去，一面还要驾驭另外两架雪橇上的狗。我和我的两个小伙子赶忙冲到那可怜的狗群惊得发抖的地方，把它们从缠绞中解脱出来，用好言好语和抚头的轻拍让它们安定下来。有一个多钟头，我们同残骸的碎块搏斗，最后用*乌格苏克*（oog-sook，海豹皮）裁成的条子把碎块捆扎到一起。指挥官赶上来时，我们对这事只字未提，可他那双锐利的眼睛一眼就看透了我们方才的经历。修葺完毕，我们重新上路。眼前铺展着一片厚重的大浮冰，走起来十分顺当，一直走到水道边上，扎营的命令才下来。我们垒起伊格鲁，煮好了茶，吃了顿我们所谓的晚饭。
 皮尔里指挥官把我叫到他的伊格鲁里，向我交代命令：第一，我应立即从三支狗队里挑出最好的狗，因为经我裁定不合格的那些，次日清晨要交由即将折返的第三支援队送回船上；第二，我应重新安排余下雪橇的载重——如今一共是十架。我动手干活时是晚上八点，干完时已是第二天凌晨两点。
 3月20日：夜里，指挥官同博鲁普作了一次长谈；早晨，我这位好朋友——第三支援队的队长——同我们大家一一作别，带着他的分队回陆地上的总部去了。他那一队有三名因纽特人和十七条狗。一个优秀而有胆气的年轻人，他那乐天的作风和随叫随到的热忱，使他处处招人喜爱；而他干起工作来，又像一位沙场老手。
 就在博鲁普折向南去的时候，巴特利特船长带着两名因纽特人向北进发，去开辟路径。他充当开路先锋。上午十点半，我带着两名因纽特人尾随而上；伊格鲁里留下指挥官和马文教授，带着四名因纽特人。从今往后的行进章法是：第一队，即先锋队，由巴特利特船长、我和我们的因纽特人组成，负责开路；第二队由皮尔里指挥官、马文和他们的因纽特人组成，趁第一队开路时睡觉；等第一队睡下，第二队便沿着先前开出的路径行进。太阳全天二十四小时都悬在地平线以上，因此没有黑暗。第一队或第二队总有一队在赶路，时时刻刻都在前进。
@@ -1104,9 +1100,9 @@ Dangerous as the crossing was, it was the only place possible, and we succeeded 
 ===Chinese===
 巴特利特的最北点——他平静的告别。
 
-把指挥官和马文留在伊格鲁，我这一队人循着船长的踪迹向北进发。按预计，皮尔里会在一个钟头后跟上来，与此同时马文也将启程踏上归途。走了几分钟，我们便上了本季的新冰——冰已破碎又重新冻实，通行并不难，只是需要不停地拉拽；离开这片冰，我们遇上一条未封冻的水道，只得向西绕行了四英里。渡河踩的冰薄得很，一根雪橇滑木都压破了冰面；再往前一点，一只狗整个儿陷了进去，把它救上来真是一场险之又险的营救；不过我们成功了，它也真不愧是条狗，抖净了毛上的水；过了一阵，等毛上的水冻住，我把它结结实实揍了一顿——不是因为它落了水，而是为了震松粘在毛上的冰粒，好让它抖落干净。可怜的畜生，这一切毫无用处，没多久它便开始显出那种可怕的皮布洛克托（piblokto）的症状，出于怜悯，只好把它杀了。动手的是一名因纽特小伙子。
+把指挥官和马文留在伊格鲁，我这一队人循着船长的踪迹向北进发。按预计，皮尔里会在一个钟头后跟上来，与此同时马文也将启程踏上归途。走了几分钟，我们便上了本季的新冰——冰已破碎又重新冻实，通行并不难，只是需要不停地拉拽；离开这片冰，我们遇上一条未封冻的水道，只得向西绕行了四英里。渡冰时踩的冰薄得很，一根雪橇滑木都压破了冰面；再往前一点，一只狗整个儿陷了进去，把它救上来真是一场险之又险的营救；不过我们成功了，它也真不愧是条狗，抖净了毛上的水；过了一阵，等毛上的水冻住，我把它结结实实揍了一顿——不是因为它落了水，而是为了震松粘在毛上的冰粒，好让它抖落干净。可怜的畜生，这一切毫无用处，没多久它便开始显出那种可怕的皮布洛克托（piblokto）的症状，出于怜悯，只好把它杀了。动手的是一名因纽特小伙子。
 
-这次渡河虽然凶险，却是唯一可行的去处，而我们渡得远比预想的顺利。过了水道，我们来到一片老浮冰上，再往前，是一季之内生成的新冰，同当天早些时候遇到的那片相仿。我们面前横着一片厚重的大浮冰，覆着又软又深的积雪，我们一步一陷；但到达船长的伊格鲁时，才不过下午五点。料着指挥官即将到来，我们又垒起一座伊格鲁，约莫一个半钟头后，指挥官和他的一行人到了。
+这次渡冰虽然凶险，却是唯一可行的去处，而我们渡得远比预想的顺利。过了水道，我们来到一片老浮冰上，再往前，是一季之内生成的新冰，同当天早些时候遇到的那片相仿。我们面前横着一片厚重的大浮冰，覆着又软又深的积雪，我们一步一陷；但到达船长的伊格鲁时，才不过下午五点。料着指挥官即将到来，我们又垒起一座伊格鲁，约莫一个半钟头后，指挥官和他的一行人到了。
 
 ===Original===
 March 28: Exactly 40° below zero when we pushed the sledges up to the curled-up dogs and started them off over rough ice covered with deep soft snow. It was like walking in loose granulated sugar. Indeed I might compare the snow of the Arctic to the granules of sugar, without their saccharine sweetness, but with freezing cold instead; you can not make snowballs of it, for it is too thoroughly congealed, and when it is packed by the wind it is almost as solid as ice. It is from the packed snow that the blocks used to form the igloo-walls are cut.
@@ -1152,7 +1148,7 @@ When we woke up it was the morning of another day, March 30, and we found open w
 
 把方方面面都算进去，狗群的状况还是非常之好。
 
-等我们醒来，已是另一天的早晨，3月30日，我们发现四周全是未冻的明水。要么等水道冻住，要么等它撞挤封死，否则我们无法前进。气温零下35度，天气晴朗无风，冰面看不出一丝动静。我们在营中勤勤恳恳地忙了一整天，修补鞋靴、挽具和衣裳，照料狗群和它们的挽绳。这活计着实够干的了，尤其是解开那些晕头转向的狗身上绞成一团的挽绳。那些挽绳纠缠绞结，又冻得硬如铁丝，给我们添的麻烦最大；偏生狗们活蹦乱跳、彼此腾跃践踏，使我们陷入了最*不理想*的境地；加上我们只能戴着连指手套、不能用裸露的手指去解那一个个乱结，更是处处掣肘。我们不比亚历山大大帝，不敢挥剑斩断这“戈耳狄俄斯之结”，可结终究还是让我们一个个解开了。
+等我们醒来，已是另一天的早晨，3月30日，我们发现四周全是未冻的明水。要么等水道冻住，要么等它撞挤封死，否则我们无法前进。气温零下35度，天气晴朗无风，冰面看不出一丝动静。我们在营中勤勤恳恳地忙了一整天，修补鞋靴、挽具和衣裳，照料狗群和它们的挽绳。这活计着实够干的了，尤其是解开那些晕头转向的狗身上绞成一团的挽绳。那些挽绳纠缠绞结，又冻得硬如铁丝，给我们添的麻烦最大；偏生狗们活蹦乱跳、彼此腾跃践踏，使我们陷入了最*不理想*的境地；加上我们只能戴着连指手套、不能用裸露的手指去解那一个个乱结，更是处处掣肘。我们不比亚历山大大帝，不敢挥剑斩断这「戈耳狄俄斯之结」，可结终究还是让我们一个个解开了。
 
 ===Original===
 About five o’clock in the afternoon, the temperature had fallen to 43° below zero, and at the same time the ice began to move again. Owing to the attraction of the moon, the mighty flanks of the earth were being drawn by her invisible force, and were commencing again to crack and be rent asunder.
@@ -1180,9 +1176,9 @@ While waiting for Bartlett to return from his forced march, the main party had b
 I have never heard the story of the return of Captain Bartlett in detail; his Eskimo boys were incapable of telling it, and Captain Bartlett is altogether too modest.
 
 ===Chinese===
-就寝之前，皮尔里和他（巴特利特船长）已经把航程推算清楚；为了确保船长至少到达北纬88度，皮尔里放他又向北赶了一小段。在他折返的那天正午，观测结果表明，巴特利特船长到达的是北纬87度47分，实际上等于北纬88度。“哎呀，皮尔里，”他说，“这一天同哪一天都一个样。”也确实如此——只此一桩例外——同北极里的每一天都一个样，只是把每一天全部的机缘与凶险都占全了。狮子般的3月过去了。巴特利特船长向我们大家道了别。他从人类所曾到达的最北点折返，为的是确保那个还要去往更北之地——世界的绝顶、北极点本身——的人能够平安归来。
+就寝之前，皮尔里和他（巴特利特船长）已经把航程推算清楚；为了确保船长至少到达北纬88度，皮尔里放他又向北赶了一小段。在他折返的那天正午，观测结果表明，巴特利特船长到达的是北纬87度47分，实际上等于北纬88度。「哎呀，皮尔里，」他说，「这一天同哪一天都一个样。」也确实如此——只此一桩例外——同北极里的每一天都一个样，只是把每一天全部的机缘与凶险都占全了。狮子般的3月过去了。巴特利特船长向我们大家道了别。他从人类所曾到达的最北点折返，为的是确保那个还要去往更北之地——世界的绝顶、北极点本身——的人能够平安归来。
 
-等待巴特利特结束强行军归来的当口，主力队伍一直在忙活：分拣狗群（这时已没有多少麻烦，因为只找出一只实在走不动了的），重新安排载重。因为船长还要闯过将近三百英里的海冰，方能抵达坚实的陆地，他的口粮必须布置得够他走到陆地、再返回船上，狗的状态必须好到拉得动这些载重，还得有足够的雪橇装载他的行装。等他回到我们营地，临别之际，他心满意足，又怀着往日那股自信，把他那一小队人马拢到一处，下午三点，道一声爽朗的“再见！祝好运！”便动身去了。他的因纽特小伙子们也试着用英语，向我们道了声“再见”。这是我们历次话别中最不伤感的一次。这位勇士，一人当尽了千难万苦的头阵，以他那份忠贞不渝、宁折不弯、不可战胜的英雄本色，动身去做留给他的那份工作：把我们北上之路一段段断开的线缕捻接起来，好让我们这些跟在他身后的人得以安然循行。
+等待巴特利特结束强行军归来的当口，主力队伍一直在忙活：分拣狗群（这时已没有多少麻烦，因为只找出一只实在走不动了的），重新安排载重。因为船长还要闯过将近三百英里的海冰，方能抵达坚实的陆地，他的口粮必须布置得够他走到陆地、再返回船上，狗的状态必须好到拉得动这些载重，还得有足够的雪橇装载他的行装。等他回到我们营地，临别之际，他心满意足，又怀着往日那股自信，把他那一小队人马拢到一处，下午三点，道一声爽朗的「再见！祝好运！」便动身去了。他的因纽特小伙子们也试着用英语，向我们道了声「再见」。这是我们历次话别中最不伤感的一次。这位勇士，一人当尽了千难万苦的头阵，以他那份忠贞不渝、宁折不弯、不可战胜的英雄本色，动身去做留给他的那份工作：把我们北上之路一段段断开的线缕捻接起来，好让我们这些跟在他身后的人得以安然循行。
 
 巴特利特船长回程的详细经过，我从未听人讲起过；他的因纽特小伙子们讲不出个所以然，而巴特利特船长本人又实在谦逊过了头。
 
@@ -1218,7 +1214,7 @@ When we halted on April 6, 1909, and started to build the igloos, the dogs and s
 ===Chinese===
 正是在4月3日那一程，我经受了一瞬骇人的恐怖。我们正在横穿一条漂移的冰道。皮尔里指挥官在前面领头定着步调；半个钟头后，四个小伙子和我成一路纵队跟了上去。他们都已过去了，我正站在雪橇立柱后推着橇走，脚下当作支点的那块冰突然从脚底滑脱，不等我明白过来，雪橇已脱出手去，我已在那条水道的水里扑腾。我尽了最大的努力：扯掉头上的风帽，拼命挣扎。我双手戴着手套，抓不住冰面；可还没等我发出那「遇险求救的大呼号」（Grand Hailing Sigh of Distress），忠厚的老乌塔已经像抓一条狗似的攥住了我的后颈，一只手把我从水里拽了出来，另一只手催着狗队赶紧过了冰道。
 他救了我一命，但我没有对他说什么，因为这类事都被当作当天的份内活计；他保住的那架雪橇要紧得多，因为橇上载着指挥官的六分仪、水银，还有几卷钢琴钢丝——那都是探险队科学工作中最紧要的部分。我的卡米克（kamiks，海豹皮靴）被扒了下来，熊皮裤上冻住的水也被敲打干净，换上一双干爽的卡米克，我们赶紧赶路去追大队。追上之后，只见小伙子们围在指挥官身边，正想方设法替他解除不适——原来他也落了水；他虽然没有抱怨，但我敢肯定，他那场沐浴同我的一样，绝非出于自愿。
-1909年4月6日，我们停了下来，动手垒伊格鲁；狗和雪橇都已安置妥当，我看见皮尔里指挥官正在卸他的雪橇，解开几捆装备。他从*库利塔*（kooletah，厚毛外衣）底下掏出一个折叠的小包，把它展开。我认出了他那面旧丝旗，意识到这将是一座意义重大的营地。我们的各个营地先后叫作一号营地、二号营地等等；但自巴特利特船长折返之后，营地便都有了名号，如南森营地（Camp Nansen）、卡尼营地（Camp Cagni）等，于是我问这座营地要叫什么——「皮尔里营地」？「这一座啊，我的小伙子，要叫莫里斯·K·杰瑟普营地，地球上最后、也是最北的一座营地。」他把旗子系上一根旗杆，牢牢插在他的伊格鲁顶上。有那么几分钟，它蔫蔫地垂着，毫无生气地悬在雾靄的死寂里；随后一阵微风渐渐加强，吹得旗面舒展开来，不多时便波荡翻卷，闪出耀眼的色彩。星条旗「钉上了北极点」。
+1909年4月6日，我们停了下来，动手垒伊格鲁；狗和雪橇都已安置妥当，我看见皮尔里指挥官正在卸他的雪橇，解开几捆装备。他从*库利塔*（kooletah，厚毛外衣）底下掏出一个折叠的小包，把它展开。我认出了他那面旧丝旗，意识到这将是一座意义重大的营地。我们的各个营地先后叫作一号营地、二号营地等等；但自巴特利特船长折返之后，营地便都有了名号，如南森营地（Camp Nansen）、卡尼营地（Camp Cagni）等，于是我问这座营地要叫什么——「皮尔里营地」？「这一座啊，我的小伙子，要叫莫里斯·K·杰瑟普营地，地球上最后、也是最北的一座营地。」他把旗子系上一根旗杆，牢牢插在他的伊格鲁顶上。有那么几分钟，它蔫蔫地垂着，毫无生气地悬在雾霭的死寂里；随后一阵微风渐渐加强，吹得旗面舒展开来，不多时便波荡翻卷，闪出耀眼的色彩。星条旗「钉上了北极点」。
 
 ===Original===
 A thrill of patriotism ran through me and I raised my voice to cheer the starry emblem of my native land. The Eskimos gathered around and, taking the time from Commander Peary, three hearty cheers rang out on the still, frosty air, our dumb dogs looking on in puzzled surprise. As prospects for getting a sight of the sun were not good, we turned in and slept, leaving the flag proudly floating above us.
@@ -1238,7 +1234,7 @@ The Commander gave the word, “We will plant the stars and stripes﻿—*at the
 ===Chinese===
 1909年4月7日上午十点或十点半光景，指挥官下令垒一道挡雪墙，好护住他免遭地表积雪随风刮起的飞打。我知道他就要进行观测了；我们干活的时候，我心里紧张得七上八下，因为我感到我们旅程的尽头到了。我们把水银盘递到他手里时，离正午只差几分钟了。他全身伏在地上，测了高度，在头边的一张薄纸上记下数据。他用被阳光照花的双眼啪的一声合上游标（vernier，一种刻度尺，能把六分仪圆弧刻度上的最小分度再行细分），牙关果断地一咬；我确信他是满意的，也确信旅程已经到了头。我觉得时机已到，便褪下右手的手套，上前祝贺我们十八年辛劳换来的成功；可一阵风把什么东西吹进了他的眼睛，也许是长久凝视太阳边缘的倒影造成的灼痛迫使他转过头去；他双手捂着眼睛，吩咐我们别让他睡过四个钟头，因为六个钟头之后，他打算到前面约四英里处再作一次观测，而他至少要留出两个钟头赶路，并把一切准备停当。
 我卸空一架雪橇，重新装上几张兽皮、那些仪器，还有一只炊具和够三个人吃一顿的酒精与食物，随后钻进伊格鲁，我的小伙子们早已睡熟了。温度计指着零下29度。我坠入无梦的酣睡，自以为只睡了约莫一分钟，就被皮尔里带着他的人回来时的喧闹响动吵醒了。
-指挥官下了令：「我们要把星条旗插上——*就在北极点！*」于是办到了；在一座巨大古浮冰山的顶峰上，那面光荣的旗帜迎风展开，在风中猎猎作响，我心头涌起一阵狂野的喜悦与欢腾。又一桩世界的伟业完成、做成了；而有史以来，凡有世界的功业由白人做成之处，他身旁总伴随着一个有色人种。从金字塔的建造、十字军的远征，到新大陆的发现和北极点的发现，黑人一直是白种人忠实而恒久的同伴；而我心中感受到了我所能感受的一切：在这几乎是世界最后一桩伟大*事业*上，被命运选中代表我种族的，竟是我——我种族中一个卑微的成员。
+指挥官下了令：「我们要把星条旗插上——*就在北极点！*」于是办到了；在一座巨大古浮冰山的顶峰上，那面光荣的旗帜迎风展开，在风中猎猎作响，我心头涌起一阵狂野的喜悦与欢腾。又一桩世界的伟业完成、做成了；而有史以来，凡有世界的功业由白人做成之处，他身旁总伴随着一个有色人种。从金字塔的建造、走向十字架的受难之路，到新大陆的发现和北极点的发现，黑人一直是白种人忠实而恒久的同伴；而我心中感受到了我所能感受的一切：在这几乎是世界最后一桩伟大*事业*上，被命运选中代表我种族的，竟是我——我种族中一个卑微的成员。
 
 ===Original===
 The four Eskimos who stood with Commander Peary at the North Pole, were the brothers, Ootah and Egingwah, the old campaigner, Seegloo, and the sturdy, boyish Ooqueah. Four devoted companions, blindly confident in the leader, they worked only that he might succeed and for the promise of reward that had been made before they had left the ship, which promise they were sure would be kept. Together with the faithful dogs, these men had insured the success of the master. They had all of the characteristics of the dogs, including the dogs’ fidelity. Within their breasts lingered the same infatuations that Commander Peary seemed to inspire in all who were with him, and though frequently complaining and constantly requiring to be urged to do their utmost, they worked faithfully and willingly. Ootah, of my party, was the oldest, a married man, of about thirty-four years, and regarded as the best all around member of the tribe, a great hunter, a kind father, and a good provider. Owing to his strong character and the fact that he was more easily managed by me than by any of the others, he had been a member of my party from the time we left the ship. Without exaggeration, I can say that we had both saved each other’s lives more than once, but it had all gone in as part of the day’s work, and neither of us dwelt on our obligations to the other.
@@ -1307,8 +1303,8 @@ Chief Wardwell was the first man to greet me, he photographed me as I was closin
 
 ===Chinese===
 我们在莫斯角（Point Moss）追上指挥官，同他一路走到科兰角，在那里宿营。皮尔里继续赶往塞尔港，我们便留在舒适的营地里歇息。到波特湾我们再次赶上指挥官，在那里扎营歇了几个小时。第二天早晨，我重新调配了雪橇，把其中两乘留在波特湾。我打算当天傍晚就回到船上。我们在黑崖湾（Black Cliff Bay）稍作停留，吃了午饭，此后一路再无耽搁，到晚上八点四十五分左右，我们望见了*罗斯福号*。
-望见这条船，就是望见了家的第一眼。船还离得远远的，可我们磨砺得异常敏锐的嗅觉已经先受了用：热咖啡诱人的香味、烟草辛辣的气息，透过清冽无菌的空气，一阵阵飘送到我们跟前。因纽特小伙子们平日一星半点的由头就能兴奋起来，这会儿却出奇地木然，只低声说了句“乌米亚克索阿”（*Oomiaksoah*，即“船”）；直到我再也按捺不住，爆发出一声响亮的“嗨！嗨！乌拉！”，使出剩下的全部力气，催着雪橇直往船边赶去。几乎就在我们望见船的同时，船上的人也望见了我们，一队船员跑出来迎接我们；我们一路飞奔，一路听人说起皮尔里指挥官、巴特利特、博鲁普、麦克米伦和古德塞尔医生都已平安抵达。我欢喜得忘乎所以，为自己又一次安然回到朋友们中间而喜出望外，只顾一路往前冲；当我认出船上众人一张张不同的面孔时，竟没有察觉其中缺了几个人。
-轮机长沃德维尔是第一个上来迎接我的人。我向船靠拢时，他给我拍了照，随即用他那条有力的右臂把我拽上船舷，紧紧搂进怀里。“好样的，马特，”他说，“马文的事太不幸了。”到这时我才明白一切都不对了，此刻不是欢庆的时候。我问起皮尔里，人们告诉我他一切安好。我看见了巴特利特船长，知道他在船上；可是博鲁普在哪儿？麦克米伦和马文在哪儿？古德塞尔医生又在哪儿？古德塞尔医生就在我身边搀扶着我，我这才意识到，我正向他追问别人下落的这个人，恰恰就是他。
+望见这条船，就是望见了家的第一眼。船还离得远远的，可我们磨砺得异常敏锐的嗅觉已经先受了用：热咖啡诱人的香味、烟草辛辣的气息，透过清冽无菌的空气，一阵阵飘送到我们跟前。因纽特小伙子们平日一星半点的由头就能兴奋起来，这会儿却出奇地木然，只低声说了句「乌米亚克索阿」（*Oomiaksoah*，即「船」）；直到我再也按捺不住，爆发出一声响亮的「嗨！嗨！乌拉！」，使出剩下的全部力气，催着雪橇直往船边赶去。几乎就在我们望见船的同时，船上的人也望见了我们，一队船员跑出来迎接我们；我们一路飞奔，一路听人说起皮尔里指挥官、巴特利特、博鲁普、麦克米伦和古德塞尔医生都已平安抵达。我欢喜得忘乎所以，为自己又一次安然回到朋友们中间而喜出望外，只顾一路往前冲；当我认出船上众人一张张不同的面孔时，竟没有察觉其中缺了几个人。
+轮机长沃德维尔是第一个上来迎接我的人。我向船靠拢时，他给我拍了照，随即用他那条有力的右臂把我拽上船舷，紧紧搂进怀里。「好样的，马特，」他说，「马文的事太不幸了。」到这时我才明白一切都不对了，此刻不是欢庆的时候。我问起皮尔里，人们告诉我他一切安好。我看见了巴特利特船长，知道他在船上；可是博鲁普在哪儿？麦克米伦和马文在哪儿？古德塞尔医生又在哪儿？古德塞尔医生就在我身边搀扶着我，我这才意识到，我正向他追问别人下落的这个人，恰恰就是他。
 
 ===Original===
 Reason had not left me, the bonds of sanity had not snapped, but for the time I was hysterical, and I only knew that all were well and safe excepting Marvin, who was drowned. A big mug of coffee was given to me, I drank a spoonful; a glass of spirits was handed me, I drank it all, and I was guided to my cabin, my fur clothes were taken off, and for the first time in sixty-eight days, I allowed myself to relax and I fell into a sleep.
@@ -1452,7 +1448,7 @@ With them were several teams of dogs. The dogs aboard ship were the survivors of
 ===Chinese===
 我们驶入史密斯海峡。皮尔里没有让船径直开往埃塔，而是下令驶进鲸湾，以便猎捕海象，让因纽特人来年冬天有一份充裕的肉食。捕得三头海象之后，一场风暴骤然而起——这一带的风暴向来来得就是这样突然——船便从亚历山大角（Cape Alexander）渡海到了沙隆角（Cape Chalon）。沙隆角是因纽特人最爱落脚的去处，地名彼得拉维克（Peter-ar-wick），因为每年二月和三月间总有海象聚在此地。
 在沙隆角往下一点的内尔克（Nerke），我们遇见了阿萨尤（Ahsayoo）、通温瓦（Tungwingwah）、特迪林瓦（Teddylingwah）三户因纽特人家；我们最先正是从他们嘴里听说，库克医生已从埃尔斯米尔地平安归来。尽管*罗斯福号*上的狗、辎重和因纽特人早已载得超负荷，这三户人家还是被接上了船。
-他们还带着好几队狗。船上原有的狗，是随我们走完全程的那群狗中的幸存者，外加开春以来产下的几窝小狗。我们的狗彼此熟稔，狗打架的事难得发生，打起来也少有看头；可新来那伙人的第一条狗一上船，便成了我所见过的最盛大一场狗斗的开场信号。我觉得，借用莎士比亚《暴风雨》里精灵爱丽儿（Ariel）的话来说正合适：“地狱已经空了，群魔都在这里。”
+他们还带着好几队狗。船上原有的狗，是随我们走完全程的那群狗中的幸存者，外加开春以来产下的几窝小狗。我们的狗彼此熟稔，狗打架的事难得发生，打起来也少有看头；可新来那伙人的第一条狗一上船，便成了我所见过的最盛大一场狗斗的开场信号。我觉得，借用莎士比亚《暴风雨》里精灵爱丽儿（Ariel）的话来说正合适：「地狱已经空了，群魔都在这里。」
 
 ===Original===
 Backward and forward, the foredeck of the ship was a howling, snarling, biting, yelping, moving mass of fury, and it was a long round of fully ten or fifteen minutes before the two king dogs of the packs got together, and then began the battle for supremacy of the pack. It lasted for some time. It would have been useless to separate them. They would decide sooner or later, and it was better to have it over, even if one or both contestants were killed. At length the fight was ended; our old king dog, Nalegaksoah, the champion of the pack, and the laziest dog in it, was still the king. After vanquishing his opponent and receiving humble acknowledgments, King Nalegaksoah went stamping up and down before the pack and received the homage due him; the new dogs, whining and fawning and cringingly submissive, bowed down before him.
@@ -1478,7 +1474,7 @@ As is always the case with narrow escapes, I, too, had a narrow escape, for that
 两次死里逃生——抵达埃塔——哈里·惠特尼——库克医生的说法。
 从卡尔纳出发，*罗斯福号*驶往伊蒂布卢（Itiblu），猎队在那一带捕得三十一头海象和一只海豹。到8月11日，我们已抵达诺森伯兰岛（Northumberland Island）北岸，在那里被风暴耽搁下来。就在这天中午前不久，我们险些又撞上一场致命的大祸。
 轮机长沃德维尔在擦拭皮尔里指挥官的步枪时，不幸枪在他手里走了火。不知什么缘故，一发子弹被击发，弹头穿透两道一英寸半厚的松木隔板，钻进了麦克米伦教授和博鲁普先生居住的舱室。那颗子弹的归宿，正是当时正在铺位上酣睡的麦克米伦教授的肩膀和小臂。他躺着的姿势是胳膊弯着、头枕在手上。再偏近半英寸，子弹就进他的脑袋了。
-险死还生的事向来如此，我也同样逃过一劫：就在几分钟前，*我的*头枕的正是那同一个位置，而那颗子弹怀着杀人的使命，恰好从同一点上穿进了隔板。古德塞尔医生很快被唤醒，他为麦克米伦教授诊治，不多时便将此症诊断为“枪伤”。查明骨头未断、静脉动脉也完好无损，他很快替教授包扎停当，让他安适地歇下了。
+险死还生的事向来如此，我也同样逃过一劫：就在几分钟前，*我的*头枕的正是那同一个位置，而那颗子弹怀着杀人的使命，恰好从同一点上穿进了隔板。古德塞尔医生很快被唤醒，他为麦克米伦教授诊治，不多时便将此症诊断为「枪伤」。查明骨头未断、静脉动脉也完好无损，他很快替教授包扎停当，让他安适地歇下了。
 
 ===Original===
 At the time of the accident to Professor MacMillan the ship was riding at anchor, but with insufficient slack-way, so in the afternoon, when the excitement had somewhat abated, Captain Bob decided to give the ship more chain, for a storm was imminent, and he gave the order accordingly. The boatswain, in his haste to execute the order, and overestimating the amount of chain in the locker, permitted all of it to run overboard. We were in a predicament, with the storm upon us, no anchor to hold the boat, and a savage, rocky shore on which we were in danger of being wrecked. There was a small five-hundred-pound anchor with a nine-inch cable of about one hundred and fifty fathoms remaining, which was repeatedly tried, but the ship was too much for this featherweight anchor, and dragged it at will. Commander Peary, with his usual foresight, had ordered steam as soon as the approach of the storm was noticed, and now that the steam was up, he ordered that the ship be kept head-on, and steam up and down the coast until the storm abated. The storm lasted until the night of August 13, and the best part of the following day was spent by two boat-crews of twelve men, in grappling for the lost anchor and chain, and not until they had secured it and restored it once more to its locker were they permitted to rest. With the anchor secure, walrus-hunting commenced afresh, and on the ice-floes between Hakluyt and Northumberland Islands thirty more walrus were secured.
@@ -1486,8 +1482,8 @@ On August 16, the *Roosevelt* steamed back to Karnah, and the Eskimo people who 
 After disembarking the Karnah contingent, the ship steamed to Etah, arriving there on the afternoon of August 17. As the *Roosevelt* was entering the harbor of Etah, all hands were on deck and on the lookout, for it was here that we were again to come in touch with the world we had left behind a year before. A large number of Eskimos were running up and down the shore, but there was no sign of the expected ship. Quickly a boat was lowered, and I saw to it that I was a member of the crew of that boat, and when we reached the beach the first person to greet me was old Panikpah, greasy, smiling, and happy as if I were his own son. I quickly recognized my old friend Pooadloonah, who greeted me with a merry laugh, and my misgivings as to the fate of this precious pair were dispelled. If you will remember, Panikpah and Pooadloonah were the two Eskimos who found, when on our Poleward journey, just about the time we had struck the “Big Lead,” that there were a couple of fox-traps, or something like that, that they had forgotten to attend to, and that it was extremely necessary for them to go back and square up their accounts. Here they were, fat, smiling, and healthy; and I apprehend somewhat surprised to see us, but they bluffed it out well.
 
 ===Chinese===
-麦克米伦教授出事时，船正抛锚停泊，只是锚链放得不够宽余。于是当天下午，等众人的激动稍稍平息，巴特利特船长决定给船多放出些锚链——风暴已迫在眉睫——他随即下令。水手长急急执行命令，又把锚链舱里所存的链量估得过高，竟任凭链子全部滑出了船外。我们陷入了窘境：风暴压顶，却没有锚稳住船，而且沿岸是一片狰狞的礁石海岸，我们随时有在那上头撞碎船身的危险。船上还剩一只五百磅的小锚，配着一条九英寸粗、约一百五十英寻长的锚链，屡屡抛下试用，无奈这条船的分量远非这只轻量级小锚镇得住，反倒拖着它随心所欲地漂走。皮尔里指挥官素来预见在先，风暴将临的迹象刚一露头，他便吩咐烧汽；此刻汽压已足，他下令让船头迎着风浪，沿岸来回开行，直到风暴平息。这场风暴一直刮到8月13日夜里；第二天的大半天，两艇十二名船员都在用抓钩打捞失落的锚和锚链，直到把失物捞获、重新安放回锚链舱，才准他们歇息。锚既复得，猎海象的活计重新开场，在哈克卢特岛（Hakluyt Island）和诺森伯兰岛之间的浮冰上，又猎得了三十头海象。
-8月16日，*罗斯福号*开回卡尔纳，把打算来年在那里过冬的因纽特人送上了岸。一大批肉食也随之卸岸；除肉以外，还有不少实惠的礼物：手斧、刀子、缝针，若干块制作和修理雪橇用的木板，一些做鱼镖杆和鱼叉杆的木料，还有满满一箱肥皂。这份礼物清单在你看来也许寒酸得可怜，但对这些土著来说，我们送上的这些礼物，比把许多美元送给本国一户穷苦人家还要让他们珍视感激。用皮尔里指挥官提供的这些材料，可以制成行猎的武器、缝衣妇的工具、当家人的用具。因纽特人向来深谙利用自然所赐的每一样东西；指挥官送给他们的东西，用心也简单，不过帮他们把日子过得松快些——这再度印证了那句格言：“天助自助者。”
+麦克米伦教授出事时，船正抛锚停泊，只是锚链放得不够宽余。于是当天下午，等众人的激动稍稍平息，巴特利特船长决定给船多放出些锚链——风暴已迫在眉睫——他随即下令。水手长急急执行命令，又把锚链舱里所存的链量估得过高，竟任凭链子全部滑出了船外。我们陷入了窘境：风暴压顶，却没有锚稳住船，而且沿岸是一片狰狞的礁石海岸，我们随时有在那上头撞碎船身的危险。船上还剩一只五百磅的小锚，配着一条九英寸粗、约一百五十英寻长的锚缆，屡屡抛下试用，无奈这条船的分量远非这只轻量级小锚镇得住，反倒拖着它随心所欲地漂走。皮尔里指挥官素来预见在先，风暴将临的迹象刚一露头，他便吩咐烧汽；此刻汽压已足，他下令让船头迎着风浪，沿岸来回开行，直到风暴平息。这场风暴一直刮到8月13日夜里；第二天的大半天，两艇十二名船员都在用抓钩打捞失落的锚和锚链，直到把失物捞获、重新安放回锚链舱，才准他们歇息。锚既复得，猎海象的活计重新开场，在哈克卢特岛（Hakluyt Island）和诺森伯兰岛之间的浮冰上，又猎得了三十头海象。
+8月16日，*罗斯福号*开回卡尔纳，把打算来年在那里过冬的因纽特人送上了岸。一大批肉食也随之卸岸；除肉以外，还有不少实惠的礼物：手斧、刀子、缝针，若干块制作和修理雪橇用的木板，一些做鱼镖杆和鱼叉杆的木料，还有满满一箱肥皂。这份礼物清单在你看来也许寒酸得可怜，但对这些土著来说，我们送上的这些礼物，比把许多美元送给本国一户穷苦人家还要让他们珍视感激。用皮尔里指挥官提供的这些材料，可以制成行猎的武器、缝衣妇的工具、当家人的用具。因纽特人向来深谙利用自然所赐的每一样东西；指挥官送给他们的东西，用心也简单，不过帮他们把日子过得松快些——这再度印证了那句格言：「天助自助者。」
 卸下卡尔纳这批人之后，船向埃塔开去，8月17日下午抵达。*罗斯福号*驶入埃塔海港时，全船人都在甲板上瞭望，因为正是在这里，我们要重新接触到一年前抛在身后的那个世界。一大群因纽特人在岸上跑来跑去，却不见预期中那艘船的影子。小艇很快放了下来，我设法让自己成了这条艇上的艇员之一。我们一到滩头，头一个迎上来招呼我的就是老帕尼克帕，油光光的，笑呵呵，高兴得就像我是他的亲儿子。我随即认出了老朋友普阿德卢纳，他一阵欢笑同我招呼，我心里对这对活宝安危的疑虑顿时烟消云散。你大概还记得，帕尼克帕和普阿德卢纳就是北进途中那两个因纽特人：差不多在我们撞上「大水道」的时候，他们发现还有几个狐狸陷阱还是什么的忘了照料，觉得极有必要回去把这些账目料理清楚。这不，他们就在这儿，肥肥胖胖、笑眯眯、结结实实；我料想他们见到我们也有些吃惊，不过他们硬装镇定，装得还挺到家。
 
 ===Original===
@@ -1506,9 +1502,9 @@ On account of the worldwide controversy his story has caused, I will quote from 
 “The Commander will not permit Mr. Whitney to bring any of the Dr. Cook effects aboard the *Roosevelt* and they have been left in a cache on shore. Koolootingwah is here again, after his trip to North Star Bay with Dr. Cook, and tells an amusing story of his experience.”
 
 ===Chinese===
-“1909年8月17日，北格陵兰，埃塔。
-“哈里·惠特尼先生同水手长和舱室侍者一道上了船——去年秋天我们北上谢里登角的途中，这两人被留在了这里。墨菲就是那位水手长，普里查德就是那个侍者，两人都是纽芬兰（Newfoundland）人；虽然在这里待了这么久，看上去却毫无亏损。惠特尼先生就是去年乘*埃里克号*上来、又在最后一刻决定同土著们一起过冬的那位绅士。我们北上之前，他同指挥官作过长谈；我们回来之后，又同指挥官密谈了颇有一阵。我得知，库克医生带着他的两个小伙子埃托卡舒和阿佩拉从埃尔斯米尔地过来了，并在与惠特尼先生的一次私下谈话中声称，他到过了北极点。麦克米伦教授和我同他的两个小伙子谈过话，得知这种说法毫无事实根据；船长和探险队的其他一些人也都盘问过他们：就算他们到过北冰洋的冰面，也只是短短一程，不过二十或二十五英里。两个小伙子在这话上说得斩钉截铁；我自己的两个小伙子乌塔和乌奎亚也同他们谈过，得到的答复一模一样。他们确实吃了大苦头，被逼到了山穷水尽的地步，但他们不曾向北走出多远；指挥官和我们其余这些人，眼下都倾向于把惠特尼先生看作一个受了蒙蔽的人。我们深知库克医生其人，也深知他的名声；我们知道他从来就顶不了一天重活；说实话，他连一般水准都够不上，而且压根儿不善于把手头的家当用到极致。他多半是向惠特尼先生和水手长编了这么一套瞎话，好让自己在他们眼里显得高大。
-“指挥官不许惠特尼先生把库克医生的任何一件物品带上*罗斯福号*，那些东西都留在了岸上的一处储藏点里。库卢廷瓦随库克医生去过北星湾（North Star Bay）之后，如今又回到了这里，还讲起自己此番经历里一段逗人发笑的故事。”
+「1909年8月17日，北格陵兰，埃塔。
+「哈里·惠特尼先生同水手长和舱室侍者一道上了船——去年秋天我们北上谢里登角的途中，这两人被留在了这里。墨菲就是那位水手长，普里查德就是那个侍者，两人都是纽芬兰（Newfoundland）人；虽然在这里待了这么久，看上去却毫无亏损。惠特尼先生就是去年乘*埃里克号*上来、又在最后一刻决定同土著们一起过冬的那位绅士。我们北上之前，他同指挥官作过长谈；我们回来之后，又同指挥官密谈了颇有一阵。我得知，库克医生带着他的两个小伙子埃托卡舒和阿佩拉从埃尔斯米尔地过来了，并在与惠特尼先生的一次私下谈话中声称，他到过了北极点。麦克米伦教授和我同他的两个小伙子谈过话，得知这种说法毫无事实根据；船长和探险队的其他一些人也都盘问过他们：就算他们到过北冰洋的冰面，也只是短短一程，不过二十或二十五英里。两个小伙子在这话上说得斩钉截铁；我自己的两个小伙子乌塔和乌奎亚也同他们谈过，得到的答复一模一样。他们确实吃了大苦头，被逼到了山穷水尽的地步，但他们不曾向北走出多远；指挥官和我们其余这些人，眼下都倾向于把惠特尼先生看作一个受了蒙蔽的人。我们深知库克医生其人，也深知他的名声；我们知道他从来就顶不了一天重活；说实话，他连一般水准都够不上，而且压根儿不善于把手头的家当用到极致。他多半是向惠特尼先生和水手长编了这么一套瞎话，好让自己在他们眼里显得高大。
+「指挥官不许惠特尼先生把库克医生的任何一件物品带上*罗斯福号*，那些东西都留在了岸上的一处储藏点里。库卢廷瓦随库克医生去过北星湾（North Star Bay）之后，如今又回到了这里，还讲起自己此番经历里一段逗人发笑的故事。」
 
 ===Original===
 It is only from a sense of justice to Commander Peary and those who were with him that I have mentioned Dr. Cook. The outfitting of the hunting expedition of Mr. Bradley was well known to us. Captain Bartlett had directed it and had advised and arranged for the purchase of the Schooner *John R. Bradley* to carry the hunting party to the region where big game of the character Mr. Bradley wished to hunt could be found. We knew that Dr. Cook was accompanying Mr. Bradley, but we had no idea that the question of the discovery of the North Pole was to be involved.
@@ -1541,8 +1537,8 @@ The *Roosevelt*, accompanied by her consort, sailed south to North Star Bay and 
 Aboard the *Jeanie*, there was a young Eskimo man, Mene, who for the past twelve years had lived in New York City, but, overcome by a strong desire to live again in his own country, had been sent north by his friends in the States. He was almost destitute, having positively nothing in the way of an equipment to enable him to withstand the rigors of the country, and was no more fitted for the life he was to take up than any boy of eighteen or twenty would be, for he was but a little boy when he first left North Greenland. However, Commander Peary ordered that he be given a plentiful supply of furs to keep him warm, food, ammunition and loading outfit, traps and guns, but, I believe, he would have gladly returned with us, for it was a wistful farewell he made, and an Eskimo’s farewell is usually very barren of pathos.
 
 ===Chinese===
-“怎么了，乔治？跟我说说吧。”
-“**哈佛把耶鲁打败了！**”
+「怎么了，乔治？跟我说说吧。」
+「**哈佛把耶鲁打败了！**」
 *罗斯福号*偕僚船南下，驶往北星湾（North Star Bay），进港时搁了浅。不过到傍晚时分，上涨的潮水又把它浮了起来。趁等潮的工夫，一行六人——我也是其中之一——上了岸，参观了设在那里的丹麦传教士定居点；我们说不了丹麦语，传教士们说不了英语，便由因纽特人充任翻译。正是在北星湾，*珍妮号*上的煤和口粮转运到了*罗斯福号*上。
 *珍妮号*上有个年轻的因纽特人，名叫梅内（Mene），过去十二年一直在纽约市生活，只因重返故土的念想太强烈，由他在美国的朋友们给送了回来。他几乎一贫如洗，全然没有足以抵御这片土地严寒的装备；论对将要开始的那种生活的准备，他也不比任何一个十八九岁的男孩更强，因为他当初离开北格陵兰时，还是个小孩子。尽管如此，皮尔里指挥官仍吩咐给他备下充足的御寒毛皮、食物、弹药和装弹用具、猎夹和枪支。不过我相信，他本是很乐意跟我们回去的，因为他道别时那份神情满是眷恋，而因纽特人的道别，通常是难得带什么伤感的。
 
@@ -1567,7 +1563,7 @@ Within half an hour of our arrival, the British cutter *Fiona* entered the harbo
 ===Chinese===
 傍晚七点半，我们抵达图尔纳维克。又一次，我们见到了文明的迹象。男男女女穿着的是二十世纪的服装，而不是因纽特人的毛皮衣裳。在这里，我们装上了十九吨煤。在这里，我们饱餐了一顿新鲜的鳕鱼、新鲜的蔬菜，还有种种开胃的吃食——这些滋味，我们的舌头早已久违了。
 余下的事你们都知道了，因为从图尔纳维克到印第安港（Indian Harbor），只有几个小时的航程。
-印第安港设着一座无线电报局，皮尔里指挥官就是从那里向文明世界拍出了他那句言简意赅的电文：“星条旗已钉上北极点。”
+印第安港设着一座无线电报局，皮尔里指挥官就是从那里向文明世界拍出了他那句言简意赅的电文：「星条旗已钉上北极点。」
 我们抵达后不到半小时，英国缉私艇菲奥娜号（Fiona）便驶进港来，艇上军官登上*罗斯福号*拜访。此后每一个钟头都有接连不断的兴奋热闹，迎来一批批访客。
 
 ===Original===
@@ -1578,7 +1574,7 @@ On the morning of the 18th we left Battle Harbor accompanied by the tug *Douglas
 
 ===Chinese===
 9月13日，来自悉尼（新斯科舍省）的轮船道格拉斯·H·托马斯号（Douglas H. Thomas）到了，船上载着美联社的两名代表，同来的还有《哈泼斯杂志》（Harper’s Magazine）的代表鲁德先生（Mr. Rood）。
-第二天，布缆船提里安号（Tyrian）到了，载来十七名报社记者、五名摄影师和一名速记员。*提里安号*在港外抛锚，一行人分乘五条救生艇，被送上*罗斯福号*。他们一边划桨一边欢呼，望见皮尔里指挥官时，齐齐给了三声嘹亮的欢呼，外加一声“虎吼”。报界人士请求采访指挥官。他应允了，同时提议大家随他上岸，到栈桥尽头的一座晒鱼棚里去，那里比船上宽敞些。指挥官和记者们在探险队员的陪同下离了船。到了鱼棚，皮尔里指挥官在棚子后头的几张渔网上坐下，记者们有的坐在木桶和渔网上，有的蹲在地板上。众人围着他坐成半圈，热切地听他头一回讲述那段动人心魄的经历。
+第二天，布缆船提里安号（Tyrian）到了，载来十七名报社记者、五名摄影师和一名速记员。*提里安号*在港外抛锚，一行人分乘五条救生艇，被送上*罗斯福号*。他们一边划桨一边欢呼，望见皮尔里指挥官时，齐齐给了三声嘹亮的欢呼，外加一声「虎吼」。报界人士请求采访指挥官。他应允了，同时提议大家随他上岸，到栈桥尽头的一座晒鱼棚里去，那里比船上宽敞些。指挥官和记者们在探险队员的陪同下离了船。到了鱼棚，皮尔里指挥官在棚子后头的几张渔网上坐下，记者们有的坐在木桶和渔网上，有的蹲在地板上。众人围着他坐成半圈，热切地听他头一回讲述那段动人心魄的经历。
 离开巴特尔港（Battle Harbor）之前，那位伟大的传教士格伦费尔医生（Dr. Grenfell）前来探访；他亲临其境的那份感染，几乎如同一场祝福。
 18日早晨，我们在拖船*道格拉斯·H·托马斯号*的伴随下离开巴特尔港，港内众多大小船艇纷纷鸣笛致意，山上的礼炮也轰然作响。
 
@@ -1589,7 +1585,7 @@ All kinds of sailing craft now met the *Roosevelt* and by them she was escorted 
 It was at Sydney that the expedition commenced to disband. Commander Peary and his family returned to the United States via railroad-train.
 
 ===Chinese===
-我们驶过贝尔岛海峡，一路顺风，海面浪涛细碎起伏。这当口我正忙着裁制一条布带，要缝到一面大幅美国国旗上去。那是一条宽宽的白杠，将从旗子的右上角斜贯到左下角，上面缝着“北极点”字样。
+我们驶过贝尔岛海峡，一路顺风，海面浪涛细碎起伏。这当口我正忙着裁制一条布带，要缝到一面大幅美国国旗上去。那是一条宽宽的白杠，将从旗子的右上角斜贯到左下角，上面缝着「北极点」字样。
 21日清晨六点来钟，望见一艘白色大型蒸汽游艇驶近而来，前桅上飘着美国旗，后桅上飘着英国旗。双方离得够近，认得出艇上皮尔里夫人和孩子们。游艇上迅速放下一只小艇，皮尔里一家转眼就在*罗斯福号*上团聚了。
 这时，各式各样的船只纷纷迎上*罗斯福号*，簇拥着它驶进悉尼港。汽笛声声，成千上万的人挤满港湾两岸，热烈欢呼，挥舞旗帜。*罗斯福号*在码头边系泊停当，一群女学生代表迎上指挥官，致了辞，又献给他一大束华丽的鲜花。街道装点得五彩夺目，当天还宣布放假。*罗斯福号*和探险队员们受到了十足隆重、帝王般的欢迎。来访者们登船搜寻纪念品，个个满载而归。
 探险队就是在悉尼开始解散的。皮尔里指挥官携家人乘火车返回美国。
@@ -1606,13 +1602,13 @@ I long to see them all again! the brave, cheery companions of the trail of the N
 
 ===Chinese===
 9月22日，*罗斯福号*离开悉尼，驶往纽约市。中途在伊格尔岛（Eagle Island）停靠了一站——那座岛位于缅因州海岸外的卡斯科湾（Casco Bay），皮尔里指挥官的消夏居所就设在那里——我们在此卸下了他的大部分行装什物，还有几副雪橇和几条狗。从伊格尔岛出发，我们径直开往桑迪胡克（Sandy Hook），于10月2日中午抵达。第二天，*罗斯福号*便同那两艘历史名船——半月号（Half Moon）与克莱蒙特号（Clermont）——的复制品一道，走在盛大海上阅兵的最前列。
-而今我的故事讲完了；这段往事已然讲毕。“奥赛罗的事业完了。”
-我渴望再见到他们所有人！那些北方征途上勇敢而快活的伙伴。我渴望再见到我的指挥官那矫健的身影！渴望再听到他那清亮铿锵的嗓音，一声声“干得好，我的孩子”，催我、励我，催我奋进。队伍踏上克罗克地（Crocker Land）那无人涉足的海岸时，我想同他们在一起；有人抵达南极点时，我也渴盼身在其间。北极的诱惑正牵扯着我的心；于我，征途正在召唤！
+而今我的故事讲完了；这段往事已然讲毕。「奥赛罗的事业完了。」
+我渴望再见到他们所有人！那些北方征途上勇敢而快活的伙伴。我渴望再见到我的指挥官那矫健的身影！渴望再听到他那清亮铿锵的嗓音，一声声「干得好，我的孩子」，催我、励我，催我奋进。队伍踏上克罗克地（Crocker Land）那无人涉足的海岸时，我想同他们在一起；有人抵达南极点时，我也渴盼身在其间。北极的诱惑正牵扯着我的心；于我，征途正在召唤！
 
-> “古老的征途！
+> 「古老的征途！
  
 
- 永远常新的征途！”
+ 永远常新的征途！」
 
 ## Appendix / 附录
 
@@ -1692,7 +1688,7 @@ The main cause of death amongst the Eskimos is from a disease the symptoms of wh
 It is true that the Eskimos are of little value to the commercial world, due probably to their isolated position; but these same unlearned and uncivilized people have rendered valuable assistance in the discovery of the North Pole.
 
 ===Chinese===
-因纽特人是一个非常迷信的民族。有人患了不治之症，垂危者临终前会被挪到伊格鲁外头，因为死亡一旦进了伊格鲁，那座住屋就得立即毁弃。死者若是男人，就用一张海豹皮把他裹起，身上再一道道捆上生牛皮条，好让皮子紧裹不散。随后他便被抬往最后的安息之地。遗体四周垒起一座低矮的石构，护住它不被狐狸侵害。他的雪橇，载着他的全部家当，停放在石构近旁；套在他雪橇上的狗被勒死，前爪前伸、身体拉得笔直地摆开。死者若是女人，她的炊具会摆在她身旁；倘若她留有极年幼的婴儿，那婴儿的性命也要被夺去。死者留下丈夫的，这失亲的因纽特人要在伊格鲁里待上三天，这期间要缝制一套新衣，由他穿上，而死者生前缝制的所有衣物，都由他亲手毁去。服丧期满，这因纽特人便不再耽搁，随即给自己另娶一房。部落中与死者同名的人，必须改换名字，直到有新生儿降生、把这名讳赐给他，禁讳才告解除。因纽特人没有明确的宗教形式。问起善良因纽特人的灵魂归于何处，他们便朝上指；问起恶人最后的居所何在，他们便朝下指，以此作答。
+因纽特人是一个非常迷信的民族。有人患了不治之症，垂危者临终前会被挪到伊格鲁外头，因为死亡一旦进了伊格鲁，那座住屋就得立即毁弃。死者若是男人，就用一张海豹皮把他裹起，身上再一道道捆上生皮条，好让皮子紧裹不散。随后他便被抬往最后的安息之地。遗体四周垒起一座低矮的石构，护住它不被狐狸侵害。他的雪橇，载着他的全部家当，停放在石构近旁；套在他雪橇上的狗被勒死，前爪前伸、身体拉得笔直地摆开。死者若是女人，她的炊具会摆在她身旁；倘若她留有极年幼的婴儿，那婴儿的性命也要被夺去。死者留下丈夫的，这失亲的因纽特人要在伊格鲁里待上三天，这期间要缝制一套新衣，由他穿上，而死者生前缝制的所有衣物，都由他亲手毁去。服丧期满，这因纽特人便不再耽搁，随即给自己另娶一房。部落中与死者同名的人，必须改换名字，直到有新生儿降生、把这名讳赐给他，禁讳才告解除。因纽特人没有明确的宗教形式。问起善良因纽特人的灵魂归于何处，他们便朝上指；问起恶人最后的居所何在，他们便朝下指，以此作答。
 
 因纽特人中死亡的主要原因，是一种症状为咳嗽、恶心和发热的疾病，这种病很快便会夺人性命。
 
@@ -1927,7 +1923,7 @@ Total
 218
 
 ===Chinese===
-II 史密斯海峡因纽特人名单
+II 史密斯海峡因纽特人名单（原书按拉丁音节拼读记录，标「*」者为男性）
 1. Ac-com-o-díng-wah *
 2. Ah-díng-ah-loo
 3. Ah-dul-ah-ko-tée-ah *

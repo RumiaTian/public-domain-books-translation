@@ -264,7 +264,7 @@ It was a game of incredibly swift calculation and rapier thrusts from strong poi
 
 霍肖克听到启动官的声音：「福尔加奇总统，你准备好了吗？」
 
-「好了，」传来洪亚斯总统低沉的声音。
+「是的（Ja），」传来洪亚斯总统低沉的声音。
 
 杰弗里把氧气阀开了一秒，又啪地关上，霍肖克看见他低头瞄了它一眼。随后杰弗里凝然端坐，他那不可思议的心智的全部警觉，都倾注在面前的地图上。
 
@@ -292,7 +292,7 @@ It was a game of incredibly swift calculation and rapier thrusts from strong poi
 
 但此刻有了回击。从比斯开湾，带黑点的红光开始一一亮起，与此同时，楼下那台庞大的制表机记录下来自数千支隐蔽电子管的信息，加以汇总，呈现在地图上。
 
-总统几乎不看它们。他那道屏障，以其位于费城的主力电厂，能挡住火箭，总当量高达约七十五穰宏尔格。
+总统几乎不看它们。他那道屏障，以其位于费城的主力电厂，能挡住火箭，总当量高达约七点五穰宏尔格。
 
 抱着万一福尔加奇在火箭穿过屏障后忘记关闭它的侥幸，杰弗里从巴哈马发射了一轮齐射。
 
@@ -464,7 +464,7 @@ Hoshawk nodded as if he had known it all the time. “Sure. He has men in those 
 
 它们穿过马赛屏障，从陆地方向逼近该城，发射八英寸火箭，朝前方半英里处喷射火焰。
 
-可这也是佯攻。此刻从海上腾起一支庞大的机器人潜艇母舰编队，吐出一辆辆坦克——它们不过是装满了胶状 X.P.R. 的装甲槽车，爆炸时永远朝下、朝引力中心炸去。它们在马赛周围二十英里的海面上倾倒胶状物，按杰弗里的算法，地面已覆盖了一英尺厚。喷火器轰然点燃了它们，杰弗里便把它们停在了那里。
+可这也是佯攻。此刻从海上腾起一支庞大的机器人潜艇母舰编队，吐出一辆辆坦克——它们不过是装满了胶状 X.P.R. 的装甲槽车，爆炸时永远朝下、朝引力中心炸去。它们在马赛周围二十英里的地表上倾倒胶状物，按杰弗里的算法，地面已覆盖了一英尺厚。喷火器轰然点燃了它们，杰弗里便把它们停在了那里。
 
 然后他从巴哈马发射了最后一轮原子弹。
 
@@ -600,7 +600,7 @@ Wadsworth was solemn. “We take that chance,” he said. “But the range of po
 
 「是，陛下。」
 
-总统按下加密钮，然后开口。话语从放大器里传出：「三吨黄油卸下了一个快曲线，后天的，因为那娃娃正嚷着要喝晨间鸡尾酒。肥皂沫浓得可以打了，可谁晓得在哪里什么时候。」
+总统按下加密钮，然后开口。话语从放大器里传出：「三吨黄油卸下了一个快曲线，明儿个前一天，因为那娃娃正嚷着要喝晨间鸡尾酒。肥皂沫浓得可以打了，可谁晓得在哪里什么时候。」
 
 总统往后一靠，笑了。「这是命令全国一万六千名突变人在各自预定岗位待命。」
 
@@ -800,7 +800,7 @@ Like a gentleman, Slim ignored that thrust. “Tomorrow is the first. I’ve got
 
 「得三百块。你有那么多吗？」
 
-我本想说没有，可斯利姆有一种本事，他把那双深沉、严肃的眼睛往你身上一定，连伸手碰你都给你一种说不出的尊严感。「行吧，」我绝望地说，「坑多大？」
+我本想说没有，可斯利姆有一种本事，他把那双深沉、严肃的眼睛往你身上一定，连伸手借钱都带着一种说不出的体面。「行吧，」我绝望地说，「坑多大？」
 
 「呃，你瞧，是这样的。」我们进了一家药妆店，点了两杯可乐，斯利姆照例抢着付账——他兴许连一包烟都买不起。我让他付了。我有三百零一块钱，一分都不打算动——除了拿一块钱去理发。
 
@@ -922,7 +922,7 @@ We had two of those gadgets made and then we tilted the reducing stall a little.
 
 第二天斯利姆解决了这个问题，他在趾踵棒上接了一段长长的煤气管，再把棒子缩短了不少。第二天我们还雇了两个人在楼上干活。第三天我们做了个小装置，把车的前轮往上一滚，就能把车拉到任何地方。从那时起我们才算喘过气来。之前的法子太苦了。我不知道斯利姆是怎么撑下来的；要不是我整夏在麦田里干过活，早累趴下了。
 
-我们做了两个那样的装置，然后把压缩隔间稍稍倾斜了一点。车进去之后，我们用一根两寸见方的木条抵住车轮，再缩小，抽出木条，让车滚到装置上拖走。我们按大约四英尺的间距把它们一排排码在水泥地上。等人回来取车，我们就得用撬棍把车撬回到装置上，再推回隔间。
+我们做了两个那样的装置，然后把压缩隔间稍稍倾斜了一点。车进去之后，我们用一根二乘四英寸的木条抵住车轮，再缩小，抽出木条，让车滚到装置上拖走。我们按大约四英尺的间距把它们一排排码在水泥地上。等人回来取车，我们就得用撬棍把车撬回到装置上，再推回隔间。
 
 ===Original===
 The second week we had two stalls, one reducing and one expanding, and Slim was talking of having a new sloping floor put in to help in handling. By that time we were handling two thousand cars a day; you can do your own arithmetic.
@@ -1268,7 +1268,7 @@ It lived very happily with them until they got old, and then it decided to go ba
 
 伯德不情愿地又核查了一遍，发现戴尔·史蒂文森要干的正是这件事。伯德纳闷为什么。它哼了一声。人类总是不安分。他们就不能消停会儿，让伯德也歇歇吗？
 
-回2250年那阵子伯德可是很快活的——或者让我想想，是*上*到2250年？（眼下是2045年。）那一年，鲍勃什么来着和那个俏姑娘登上了冥王星，给了它脱身的机会。冥王星绝对零度下漫长孤寂的亿万年纪（eon）对伯德而言相当单调乏味——它虽只是纯粹的能量，可也有感情。在冥王星上被困了将近三亿年后，它有时几乎恨不得自己年轻时没那么爱冒险，没在那一刻浪彗星掠过它大角星（Arcturus）老巢时跳上去。
+回2250年那阵子伯德可是很快活的——或者让我想想，是*上*到2250年？（眼下是2045年。）那一年，鲍勃什么来着和那个俏姑娘登上了冥王星，给了它脱身的机会。冥王星绝对零度下漫长孤寂的亿万年纪（eon）对伯德而言相当单调乏味——它虽只是纯粹的能量，可也有感情。在冥王星上被困了将近三亿年后，它有时几乎恨不得自己年轻时没那么爱冒险，没在那颗流浪彗星掠过它大角星（Arcturus）老巢时跳上去。
 
 因为它厌倦了那颗彗星，在冥王星上跳了下来，随后才发现自己的续航不足以从冥王星抵达另一颗行星。后来鲍勃和艾莉丝（Alys）来了一场环太阳系蜜月旅行，伯德便搭了趟便车到地球（他们毫不知情），因为那时候它实在寂寞得够呛。
 
@@ -2206,7 +2206,7 @@ There was a crowd in court that morning, thanks to a news story in the morning H
 ===Chinese===
 唉，他们定下来，赢下这桩案子唯一的办法就是让斯利姆讲述并演示脑波探测仪。斯利姆不愿这么干；可我们需要那五千块。那天下午他讲了。第二天早上我们把它搬进法庭，架在一张桌子上，屏幕朝向法官。
 
-那天法庭里挤满了人，多亏晨《先驱报》上的一篇报道。斯利姆哼了一声；人多对私家侦探没好处。当斯万伯格先生——我们的房东——走进来时，我竖起了耳朵：条纹长裤把他衬得无比肃穆，可他身边挽着一位穿粉裙子的美丽金发女郎，紧紧贴着他，仿佛怕他跑了似的。这叫我开了眼。也许这座老冰山到底是个人，才配得上这种深情。也许他偶尔也有放纵的时刻，会去舔刀上的黄油。要是我们能熬过这一关，我非得查个清楚不可。「那是斯万伯格太太，」扬奎斯特对斯利姆说。
+那天法庭里挤满了人，多亏《先驱晨报》上的一篇报道。斯利姆哼了一声；人多对私家侦探没好处。当斯万伯格先生——我们的房东——走进来时，我竖起了耳朵：条纹长裤把他衬得无比肃穆，可他身边挽着一位穿粉裙子的美丽金发女郎，紧紧贴着他，仿佛怕他跑了似的。这叫我开了眼。也许这座老冰山到底是个人，才配得上这种深情。也许他偶尔也有放纵的时刻，会去舔刀上的黄油。要是我们能熬过这一关，我非得查个清楚不可。「那是斯万伯格太太，」扬奎斯特对斯利姆说。
 
 ===Original===
 I looked his wife over in my best professional style. I thought I’d seen her some place, and a detective is supposed to remember faces, but I couldn’t quite place her. Anyway, there were now three blondes mixed in with that courtroom—and that’s a lot of blondes. Mr. and Mrs. Swanberg sat down at one side opposite the jury-box where they could see the screen of the Brain-Finder as well as the judge. I suppose Swanberg had read the story and wanted to see what we were up to in his building. Mrs. Ellingbery sat across the counsel table from me. She was a winner if there ever was one.
@@ -2508,7 +2508,7 @@ The first take went smoothly. High-Pockets could feel a clash of wills, but he w
 
 高袋在排字房里找了把最矮的椅子，好让胳膊垂到键盘附近。他的鼻子还是红的，在椅子里有点摇晃，但他开始把双臂折叠起来，让手悬在键盘上方。
 
-第一 take 排得很顺。高袋能感到意志的较量，但他慢而谨慎。他又排了两 take，什么也没发生，于是他开始放松。第三 take 是二版的一小段电讯稿。他把它放进稿夹，然后决定去喝口水。他撞见几个朋友，他们在饮水机旁耗了五分钟，直到工头经过。
+第一宗稿（take）排得很顺。高袋能感到意志的较量，但他慢而谨慎。他又排了两宗稿，什么也没发生，于是他开始放松。第三宗稿是二版的一小段电讯稿。他把它放进稿夹，然后决定去喝口水。他撞见几个朋友，他们在饮水机旁耗了五分钟，直到工头经过。
 
 ===Original===
 High-Pockets went back to the machine. He sat down and got his arms tucked in, then reached for a slug with his name on it and started to put it in the stick. Then he frowned and rang the bell for the machinist.
@@ -2530,11 +2530,11 @@ When he got back to the machine he picked up a take slug and pulled back the slu
 
 「除了你没别人，」阿图里乌斯恶声恶气地说。
 
-高袋舔了舔嘴唇。「我敢发誓这一 take 不是我排的。」可阿图里乌斯一脸极度满足地走开了。高袋若有所思地把活字从手托里取出来，放上自己的 take 铅条，送到活版台。等他再坐下，他摇摇头、揉揉眼，才开始干活。「7号准是自己排了那 take，」他嘟囔，「可这不符合工会规矩。」他说这话时自己并不真信。
+高袋舔了舔嘴唇。「我敢发誓这一宗稿不是我排的。」可阿图里乌斯一脸极度满足地走开了。高袋若有所思地把活字从手托里取出来，放上自己的稿号铅条（take slug），送到活版台。等他再坐下，他摇摇头、揉揉眼，才开始干活。「7号准是自己排了那宗稿，」他嘟囔，「可这不符合工会规矩。」他说这话时自己并不真信。
 
-他一切顺利，直到快午饭时。那会儿他又嘴干了，他拿了一 take 长长的明日社论，塞进稿板，然后去饮水机那儿，最后决定去洗手间抽根烟。
+他一切顺利，直到快午饭时。那会儿他又嘴干了，他拿了一宗长长的明日社论稿，塞进稿板，然后去饮水机那儿，最后决定去洗手间抽根烟。
 
-等他回到机器前，他拿起一 take 铅条，拉开堆条器——然后整个人僵住了。
+等他回到机器前，他拿起一根稿号铅条，拉开堆条器——然后整个人僵住了。
 
 ===Original===
 High-Pockets looked a little scared. He licked his lips and took the stick out of the machine. It was a long take, about ten inches of type. He laid it across his knees and compared it with the copy. It checked. He read it over upside down. Not a single error.
@@ -2554,7 +2554,7 @@ But he got a jolt when he looked at the stick. It was empty.
 High-Pockets nodded wisely. “So it doesn’t like want ads any better than anybody else,” he said to himself. “Now, that’s a dirty shame.”
 
 ===Chinese===
-高袋看上去有点怕。他舔了舔嘴唇，把排字手托从机器里取出来。这是一 take 长稿，大约十英寸活字。他把它横搁在膝盖上，跟原稿对照。对得上。他倒着读了一遍。一个错都没有。
+高袋看上去有点怕。他舔了舔嘴唇，把排字手托从机器里取出来。这是一宗长稿，大约十英寸活字。他把它横搁在膝盖上，跟原稿对照。对得上。他倒着读了一遍。一个错都没有。
 
 「反正不是*我*排的，」他嘟囔，「凭*我*现在的感觉，*根本*不可能排出一份无误的校样。」
 
@@ -2564,7 +2564,7 @@ High-Pockets nodded wisely. “So it doesn’t like want ads any better than any
 
 高袋一脸受教的样子，但没吭声。
 
-他走到稿台前。眼下除了分类广告什么也没有。他领了一 take，接着冒出个好主意。他把分类广告放到稿板上，去喝了口水。反正他又渴了。他磨蹭了好一会儿，然后回来，胸有成竹地拿起一 take 铅条。
+他走到稿台前。眼下除了分类广告什么也没有。他领了一宗稿，接着冒出个好主意。他把分类广告放到稿板上，去喝了口水。反正他又渴了。他磨蹭了好一会儿，然后回来，胸有成竹地拿起一根稿号铅条。
 
 可他一看手托，就吓了一跳。手托是空的。
 
@@ -2592,7 +2592,7 @@ Arturius grunted. High-Pockets went to No. 8. He set the want ads with one eye o
 
 「等一下，」阿图里乌斯说，「你没出铅条。」他打开紧版钳。「短行止挡失灵了，」他咆哮，「这机器到底怎么回事？」
 
-高袋面露忧色。「也许她不喜欢分类广告，」他说，「也许我最好换个地方排这 take。」
+高袋面露忧色。「也许她不喜欢分类广告，」他说，「也许我最好换个地方排这宗稿。」
 
 阿图里乌斯哼了一声。高袋去了8号。他一边排分类广告，一边拿一只眼睛盯着7号。这会儿他相当清醒。
 
@@ -2608,7 +2608,7 @@ He started to lock the spaceband lever, but when he touched the latch, the space
 High-Pockets sighed noisily and got up. Arturius was using some uncomplimentary language, and the gleam of satisfaction was all in High-Pockets’ eyes now.
 
 ===Chinese===
-高袋回到稿台前时，切稿员没在看，高袋干了一件他这辈子从没干过的事。他「偷钩」——他没领分类广告，而是悄悄地拿了一 take minion 字号的稿子，然后心虚地四下张望，看有没有人注意到。
+高袋回到稿台前时，切稿员没在看，高袋干了一件他这辈子从没干过的事。他「偷钩」——他没领分类广告，而是悄悄地拿了一宗七磅小字（minion）的稿子，然后心虚地四下张望，看有没有人注意到。
 
 他绕来绕去回到7号前，准备就绪。阿图里乌斯不在。高袋这会儿意识到，他遇上了旗鼓相当的对手。如果他*确实*触到了7号的灵魂，那也是把她惹毛了。从今往后他得格外小心。
 
@@ -2632,9 +2632,9 @@ His next take was a nice piece of telegraph on green copy paper. “She ought to
 
 他回到前面，看了看切刀，看了看顶出片，检查了铸口。「这破玩意儿疯了，」他用最酸的腔调说，又加了几句近乎重复的解释性咒骂。他托住顶出凸耳，让高袋拉离合器杆，让机器走过这一圈。
 
-阿图里乌斯只好拧松模盖才把铅条取出来。然后他退开，让高袋坐下。可这会儿高袋已经回过神了。他死死盯着稿子，喃喃自语：「哦哦，难怪。咱们这儿有姑娘家。别怪她。」他告诉阿图里乌斯他得喝口水。等他回来，阿图里乌斯走了，高袋悄悄地挪到8号，把字排了。
+阿图里乌斯只好拧松模盖才把铅条取出来。然后他退开，让高袋坐下。可这会儿高袋已经回过神了。他死死盯着稿子，喃喃自语：「哦哦，难怪。排的是社交版稿子。别怪她。」他告诉阿图里乌斯他得喝口水。等他回来，阿图里乌斯走了，高袋悄悄地挪到8号，把字排了。
 
-他下一 take 是印在绿色稿纸上的一 take 漂亮的电讯。「她应该会喜欢这个。」高袋想，可他脸上带着一种困惑的神情。
+他下一宗稿是印在绿色稿纸上的一宗漂亮电讯。「她应该会喜欢这个。」高袋想，可他脸上带着一种困惑的神情。
 
 ===Original===
 He put the copy in the holder and got ready to massage the keyboard. But he’d just got his arms folded up and his fingers stretched out when the mats began to drop into the assembling elevator. They dropped with perfect timing. The assembling elevator filled and High-Pockets’ eyes began to gleam. “She’ll have to wait for me to send the line in,” he thought. But old No. 7 wouldn’t be denied. The elevator went up, the line went in, the elevator came down, and mats started dropping again. High-Pockets got up and went to a window. He leaned out and breathed the crisp night air.
@@ -2652,11 +2652,11 @@ He wiped his lips and came back. No. 7 was still running over. He looked at the 
 ===Chinese===
 他把稿子放进稿夹，准备给键盘做「按摩」。可他双臂才折好、手指才伸开，字模就开始落进集模升降机了。它们落得严丝合缝。集模升降机装满了，高袋的眼睛开始发亮。「她总得等我送行进去，」他想。可老7号不肯善罢甘休。升降机升上去，一行送进去，升降机降下来，字模又开始落。高袋起身走到一扇窗前。他探出身子，呼吸夜里的清冽空气。
 
-等他回来，这 take 已经排完了。
+等他回来，这宗稿已经排完了。
 
-他拿了同一报道的第二 take，回到机器前。他把 take 放进稿夹，然后出于习惯，瞄了一眼手托。手托已经半满了活字。他几乎不敢拿去跟稿子对照，但还是照了。
+他拿了同一报道的第二宗稿，回到机器前。他把稿子放进稿夹，然后出于习惯，瞄了一眼手托。手托已经半满了活字。他几乎不敢拿去跟稿子对照，但还是照了。
 
-核对完之后，他起身去了更衣室。没别人在。他从煤袋里掏出那品脱酒瓶，毫不犹豫地又违反了一条严格的社规——他美美地、长长地、健康地喝了一大口波本。
+核对完之后，他起身去了更衣室。没别人在。他从外套口袋里掏出那品脱酒瓶，毫不犹豫地又违反了一条严格的社规——他美美地、长长地、健康地喝了一大口波本。
 
 他抹抹嘴回来。7号还在运转。他看了看活字。有一条导语写着「第三续——纳粹狼人」。高袋转身就回了更衣室。这回他喝了两口，喝完之后晃得更厉害了。
 
@@ -2672,13 +2672,13 @@ When he got back he had a little trouble with the fluorescent lights. They weave
 When High-Pockets got back to the copy desk, he was pretty fuzzy around the edges. He looked over his first take as soon as he got behind the desk. Then he gave a relieved sigh. This was Editorial. No. 7 wouldn’t be so fussy—he hoped.
 
 ===Chinese===
-他庆幸这则报道只有三 take。起初他想把第三 take 倒进铅锅，可他一拿起来，烫得连他——一个摸了二十年热铅条、指尖起茧的人——都拿不住。于是他把两 take 都倒了，关掉马达，去吃午饭。
+他庆幸这则报道只有三宗稿。起初他想把第三宗稿倒进铅锅，可他一拿起来，烫得连他——一个摸了二十年热铅条、指尖起茧的人——都拿不住。于是他把两宗稿都倒了，关掉马达，去吃午饭。
 
 说是吃午饭，其实就是从主席那儿借了一块钱，往餐馆走。可他路上经过一家酒馆，决定自己更需要喝一杯。
 
 等他回来，他在日光灯上出了点小麻烦。他晃它们也晃，得费点精巧的航行术才能抢到它们前头。幸好灯管牢牢固定在灯座里，也幸好工头已经进办公室查工时卡了。
 
-高袋回到稿台时，整个人已经相当迷糊。他一坐到台后，就看了看自己的第一 take。然后他如释重负地叹了口气。这是社论。7号不会那么挑剔——他希望。
+高袋回到稿台时，整个人已经相当迷糊。他一坐到台后，就看了看自己的第一宗稿。然后他如释重负地叹了口气。这是社论。7号不会那么挑剔——他希望。
 
 ===Original===
 He got four paragraphs through before he ran into trouble. Then some mats jammed up at the top of the assembler entrance cover. High-Pockets started to ring the bell, but decided not to. He could dig it out himself. He’d had enough trouble with Arturius for one night.
@@ -2722,7 +2722,7 @@ The next take was copy for “Good Morning, Glory,” the paper’s star columni
 
 等那品托彻底壮烈之后，他回来了。机器又安静了，可手托半满。他看都没看。没稿子，但他还是把活字送到了活版台。
 
-下一 take 是本报明星专栏作家「早安，格洛丽（Good Morning, Glory）」的稿子。这 take 似乎进行得很顺。7号也许没太弄明白发生了什么。嗯，这没什么。大多数专栏作家都是这样。
+下一宗稿是本报明星专栏作家「早安，格洛丽（Good Morning, Glory）」的稿子。这宗稿似乎进行得很顺。7号也许没太弄明白发生了什么。嗯，这没什么。大多数专栏作家都是这样。
 
 ===Original===
 Then again there wasn’t any copy. A young fellow came down from the newsroom and spoke to the copy-cutter. “There’ll be a story down for the eleven-fifteen edition,” he said. “‘Two Women Murdered.’ About a column.”
@@ -2748,7 +2748,7 @@ But nobody would ever give out a long take like that so near closing time. He lo
 
 可高袋心里有数。他把头探过台面，偷瞄了一眼7号。她正埋头苦干。高袋回到活版台，看了看他那没稿子的半手托活字的导语。上面写着：「两女子被杀。」
 
-可没人会在快收工时发这么长一 take。他又看了看。他早该料到。那半手托活字分成了三段，仔细地标注了「第一续」和「第二续」，最后一续的底部是一只翻过来的铅条，外加一行：「待续」。
+可没人会在快收工时发这么长一宗稿。他又看了看。他早该料到。那半手托活字分成了三段，仔细地标注了「第一续」和「第二续」，最后一续的底部是一只翻过来的铅条，外加一行：「待续」。
 
 ===Original===
 The copy tube swished, and a carrier thumped in the box. “Here,” the copy-cutter said, “here’s a precede on that atomic bomb explosion. You might as well set that while we’re waiting.”
@@ -2764,7 +2764,7 @@ But eventually he had a pileup of mats and had to miss a line. He was crestfalle
 ===Chinese===
 送稿管嗖地一响，一只运送盒砰地落进箱里。「喏，」切稿员说，「这是那起原子弹爆炸的导语稿。等的时候你正好先排这个。」
 
-「好，」高袋说，在他如今迷迷糊糊的脑回里立下了一个豪迈的决心：这 take 他要自己排；让7号见鬼去。
+「好，」高袋说，在他如今迷迷糊糊的脑回里立下了一个豪迈的决心：这宗稿他要自己排；让7号见鬼去。
 
 他径直走到机器前。字模正在落，可高袋只是扬了扬眉，抬手关掉了电源。这能让她停下来。
 
@@ -2855,7 +2855,7 @@ He was working on his next take when he felt a presence behind him. He revolved 
 
 也许7号同情他。至少她让他毫无麻烦地改完了校样。高袋甚至开始觉得，他们之间流淌着某种友好的情意。
 
-他正在排下一 take，忽然感到背后有人。他在椅子里转过身，再次面对法官大人时，差点没栽过去。法官大人一手拿着一长条剪贴稿，另一手挥着一张校样。「原来，」法官大人恶狠狠地说，「你就是那个诗人。」
+他正在排下一宗稿，忽然感到背后有人。他在椅子里转过身，再次面对法官大人时，差点没栽过去。法官大人一手拿着一长条剪贴稿，另一手挥着一张校样。「原来，」法官大人恶狠狠地说，「你就是那个诗人。」
 
 「您在说什么？」
 
@@ -2961,7 +2961,7 @@ His long arms moved with astonishing speed. He practically snatched the judge up
 
 他看见紧版钳上有只松动的字模，左手去够。就在那一刻，他的手从控制杆上滑脱，第一升降机头哐当一声砸了下来。
 
-可阿图里乌斯的手指不在那儿。他退开，做了他这些年来最彻头彻尾的人性之举——他冲7号捏了自己的鼻子。法官一脸怀疑。
+可阿图里乌斯的手指不在那儿。他退开，做了他这些年来最彻头彻尾的人性之举——他冲7号把大拇指抵在鼻尖上做了个挑衅的鬼脸。法官一脸怀疑。
 
 「当心！」高袋喊，「她倒转了！」
 
@@ -3119,7 +3119,7 @@ Grant Russell relaxed. Ordinarily he would have been scared to death to be withi
 Grant rubbed his eyes and stretched. How wonderful sleep could be! For six weeks he had been in the swamp where he never had dared to take off his diving-suit even when he was resting on a clump of floating grass, for fear it would suddenly sink and drop him into a hundred feet of brown water; six weeks walking through mud sometimes over his head, with the brown, infested water above that; six weeks pitting all his swamp lore against sudden death in a thousand forms, with only the light gravity of Venus to aid him, and his indomitable determination to keep him going. But now he felt like a million.
 
 ===Chinese===
-几小时后，一声尖啸把他惊醒。他翻了个身，瞬间清醒——过去这几个月里，他的耳朵和眼睛一样多次救过他的命。他在高空锁定了一只来自酸海（Acid Sea）的食人飞鱼。它已经收拢巨翼，俯冲下来。
+几小时后，一声尖啸把他惊醒。他翻了个身，瞬间清醒——过去这几个月里，他的耳朵和眼睛一样多次救过他的命。他在高空锁定了一只来自酸海（Acid Sea）的食人飞鱼。它已摆出俯冲之势展开巨翼。
 
 他举起热枪（heat-gun），开了一枪，看见羽毛爆出蓝色火焰，看见它坠落；然后他翻个身，继续睡。连它沉重的身躯砸在沙地上的闷响都没惊动他，可一小时后他听见另一种警告——一种粗厉的摩擦声——透过古老沼泽的恶臭，他闻到了一股意味着危险的腥臭味。
 
@@ -3205,7 +3205,7 @@ But where could he hide the stones? There was too much continual volcanic subter
 The only real solution was to have somebody else keep them for a while, Grant thought, and that was a discouraging thought, for whom could he trust in The Pass even if he could reach them? For that matter, who in The Pass would risk his life to help out Grant Russell, the Hard-Luck Man of the Swamp?
 
 ===Chinese===
-穿越沼泽的漫长旅途上，格兰特把这事琢磨了许多遍，但他更愁的是：在雷加抓住他之前，如何处置自己的石头。他当然得用欺骗。可怎么骗？要是能把石头藏在某处，他就能空手进关口，装出往常那种倒霉相。然后他可以去见木星星人（Jovian）销赃人涅茨（Netse），谈一笔保护交易。他得让出一半，但这是最省事的脱身法——因为只要涅茨先到，雷加就不会插手。
+穿越沼泽的漫长旅途上，格兰特把这事琢磨了许多遍，但他更愁的是：在雷加抓住他之前，如何处置自己的石头。他当然得用欺骗。可怎么骗？要是能把石头藏在某处，他就能空手进关口，装出往常那种倒霉相。然后他可以去见木星人（Jovian）销赃人涅茨（Netse），谈一笔保护交易。他得让出一半，但这是最省事的脱身法——因为只要涅茨先到，雷加就不会插手。
 
 可他能把石头藏哪儿？沼泽里地下的火山活动持续不断，而金星本就少得可怜的旱地上，任何藏匿处都称不上永久。今天结实着，明天就可能被地震吞掉。
 
@@ -3275,7 +3275,7 @@ Grant’s throat was dry. He knew what that meant. Nobody who knew Hard-Luck Rus
 The kid stared at the diving-suit in Grant’s hand, stared at Grant’s face with a sharp, penetrating, unashamed inquisitiveness that made Grant use all of his willpower to stare back. The kid suddenly disappeared.
 
 ===Chinese===
-他到达关口时天已经黑了，这座阴森的城市里，他曾见过有人为一张二十块的钞票送命，见过姑娘被摆上柜台五十块卖掉。他清楚不能径直去找涅茨，因为那木星星人和天王星人在地下世界有种互相割喉的伙伴关系，格兰特虽确信涅茨会为多分一杯羹而直接帮他，但也明白涅茨不愿做得太露骨。
+他到达关口时天已经黑了，这座阴森的城市里，他曾见过有人为一张二十块的钞票送命，见过姑娘被摆上柜台五十块卖掉。他清楚不能径直去找涅茨，因为那木星人和天王星人在地下世界有种互相割喉的伙伴关系，格兰特虽确信涅茨会为多分一杯羹而直接帮他，但也明白涅茨不愿做得太露骨。
 
 于是肩上扛设备扛得酸痛的格兰特，拐进了钍大街（Thorium Avenue），朝内莉公寓（Nellie’s Boarding House）走去。可他在头一盏路灯下就被一个脏兮兮的男孩拦住了。这值得注意，因为这男孩是个地球人。关口里地球人不多。
 
@@ -3311,7 +3311,7 @@ She collected. He took his diving-suit to the room. He didn’t like the smell o
 
 「一块，」内莉的叶子说，「先付。」
 
-她收了钱。他把潜水服拎进房间。他不喜欢卷心菜和大蒜的气味，氯气味又浓得呛得他几乎喘不过气。一定是楼上二层有个土星星人（Saturnian）在腌虫子。他坐下。他饿得要命，但在理出头绪之前不想出门。他想，第一件事也许是去见涅茨。
+她收了钱。他把潜水服拎进房间。他不喜欢卷心菜和大蒜的气味，氯气味又浓得呛得他几乎喘不过气。一定是楼上二层有个土星人（Saturnian）在腌虫子。他坐下。他饿得要命，但在理出头绪之前不想出门。他想，第一件事也许是去见涅茨。
 
 ===Original===
 From the sounds he thought the two girls across the hall were getting ready to go out. He lay down on the bed to rest.
@@ -3347,7 +3347,7 @@ They got out of the elevator in a rock cavern and walked a hundred feet. They pa
 
 那么，这里就是雷加的总部了。天王星人受不了哪怕一小会儿的辐射。天王星上几乎没有辐射，所以金星——凭借厚重的云层过滤阳光——是少数能让天王星人居住的行星之一。即便如此，金星上的天王星人出于对阳光的本能恐惧（阳光通常意味着辐射），更愿待在地下。也许那样更像他们的母星，因为他们在天王星上也是住在地下的。
 
-他们在一片岩洞里出了电梯，走了一百英尺。他们经过两个守卫，穿过一扇钢门。他们进了一间大屋，由红色灯泡昏暗地照着。巨人不喜欢这昏暗，也不喜欢这气味。他努力想看清。
+他们在一片岩洞里出了电梯，走了一百英尺。他们经过两个守卫，穿过一扇钢门。他们进了一间大屋，由红色灯泡昏暗地照着。格兰特不喜欢这昏暗，也不喜欢这气味。他努力想看清。
 
 「他就是，」那男人说。
 
@@ -3414,9 +3414,9 @@ The square of sidewalk dropped. Grant walked between X-ray scanners and remember
 
 灯灭了。那海王星人来到格兰特身边。格兰特感到皮革般的皮肤贴上他的手。他们把他架上去，踢到了街上。
 
-格兰特晕头转向地站起来。他得赶紧去见木星星人涅茨。涅茨一旦得知雷加已经威胁过他，会索要天价，但三分之一的 钱 也聊胜于无。而且他清楚被雷加跟踪意味着什么。来自任何星球的生物，被雷加追猎之后还能神志清醒回来的，一个都没有。大多数根本回不来。
+格兰特晕头转向地站起来。他得赶紧去见木星人涅茨。涅茨一旦得知雷加已经威胁过他，会索要天价，但三分之一的钱也聊胜于无。而且他清楚被雷加跟踪意味着什么。来自任何星球的生物，被雷加追猎之后还能神志清醒回来的，一个都没有。大多数根本回不来。
 
-他在锔大街（Curium Avenue）那家大珠宝行停下。他看到此刻已是凌晨近一点，珠宝店当然关着，可他知道涅茨很少睡觉，而这位木星星人夜里的生意多半比白天还多。他按下夜间按钮，等着。
+他在锔大街（Curium Avenue）那家大珠宝行停下。他看到此刻已是凌晨近一点，珠宝店当然关着，可他知道涅茨很少睡觉，而这位木星人夜里的生意多半比白天还多。他按下夜间按钮，等着。
 
 一方块人行道沉了下去。格兰特从X光扫描仪之间走过，记得交存热枪。一个地球人迎上他，带他上一道长自动扶梯。他们进了一间灯光明亮、挂着华美挂毯和金色帷幔的屋子。那人把格兰特领到屋子中央的一只底座前。灯灭了，漆黑一片。
 
@@ -3433,9 +3433,9 @@ Grant, inordinately ill at ease, fumbled in his watch-pocket. It was incredible 
 
 ===Chinese===
 
-接着，底座上骤然现出一个透明穹顶，只有小鱼缸大小。它由底部的紫外线照亮。穹顶中央，一只金小球用一根铂金丝悬挂着，球上停着一只小小的蝴蝶——木星星人涅茨。涅茨绕着球踱步时翅膀缓缓扇动，紫光勾勒出他翅膀上精致的绿色发光纹路。格兰特不由自主地退后一步。
+接着，底座上骤然现出一个透明穹顶，只有小鱼缸大小。它由底部的紫外线照亮。穹顶中央，一只金小球用一根铂金丝悬挂着，球上停着一只小小的蝴蝶——木星人涅茨。涅茨绕着球踱步时翅膀缓缓扇动，紫光勾勒出他翅膀上精致的绿色发光纹路。格兰特不由自主地退后一步。
 
-响起几声尖啸般的字词，格兰特意识到它们来自扬声器和扩音系统。他知道那只保护木星星人的穹顶几乎坚不可摧。「你想见我？」翅膀缓缓地来回扇动。每只翅膀中央都有一个紫色斑点，像只眼睛。
+响起几声尖啸般的字词，格兰特意识到它们来自扬声器和扩音系统。他知道那只保护木星人的穹顶几乎坚不可摧。「你想见我？」翅膀缓缓地来回扇动。每只翅膀中央都有一个紫色斑点，像只眼睛。
 
 格兰特哽了一下。「是的。我——我有东西要给您看。我需要您的帮助。」他暗自琢磨那些紫斑到底是不是眼睛。
 
@@ -3472,7 +3472,7 @@ His escort looked at him, opened his mouth, and showed Grant he was tongueless. 
 
 「你刚从红熔岩山脉回来，」尖啸的嗓音说，「你找到了几对？」
 
-格兰特盯着那蝴蝶。有人说木星星人能读心。格兰特心里没底。然后他决定实话实说。「十六对。」
+格兰特盯着那蝴蝶。有人说木星人能读心。格兰特心里没底。然后他决定实话实说。「十六对。」
 
 涅茨的翅膀停了一分钟。「你要我做什么？」
 
@@ -3684,7 +3684,7 @@ He’d been walking the streets in a sort of daze, signing slips right and left 
 
 他听见康利（Conley）那缓慢的、啪嗒啪嗒的脚步声，这个高个子男人转过街角，沿街走来。他强令自己轻轻呼吸，尽管心怦怦直跳。尘土在他周围微微扬起，钻进鼻孔，他想打喷嚏，全凭一股意志力硬生生憋了回去。
 
-康利是机器——中央审计局（Central Audit Bureau）——那边的人，而机器此刻已经知道马克透支了三千点。三千点——按理你应当总是保持在一天点数之内的收支平衡。每人每天有一千二百点的额度，所以马克现在欠了两天的半。
+康利是机器——中央审计局（Central Audit Bureau）——那边的人，而机器此刻已经知道马克透支了三千点。三千点——按理你应当总是保持在一天点数之内的收支平衡。每人每天有一千二百点的额度，所以马克现在透支了两天半的额度。
 
 他一直在街上神志恍惚地走着，到处给人签字据，而自己那本签收单却揣在口袋里没动。他原本也不在乎，直到现在——因为在这个只有一种自由的美丽新世界里，那自由就是免于工作，他却痛苦得要命。
 
@@ -4076,7 +4076,7 @@ Penelope was shaking her head wonderingly. “That was a good act,” she said. 
 “Oh, that’s nothing.” Mark was enthusiastic. “As soon as I get fitted up with a magnelite brace so it’ll look good, I’m going to knock a piece out of that curbing, and then if I can find out who’s the registered owner of it I’ll hit him for twenty-five thousand.”
 
 ===Chinese===
-「赔我摔断的背的点数！」他喊道。佩内洛普把一张单子递到那小个子面前。他迷迷糊糊地签了，然后溜出人群，三个月人抬起马克，轻轻地把 他放进佩内洛普那辆可躺轮椅里。
+「赔我摔断的背的点数！」他喊道。佩内洛普把一张单子递到那小个子面前。他迷迷糊糊地签了，然后溜出人群，三个人抬起马克，轻轻地把他放进佩内洛普那辆可躺轮椅里。
 
 马克几乎按捺不住自己。一等他们到了安全看不见的地方，他就兴奋地说：「让我看看单子。」
 
@@ -4142,7 +4142,7 @@ Penelope gasped. “Mark, you mustn’t do anything like that. You have no use f
 
 佩内洛普倒抽一口气。「马克，你可不能干那种事。你要一百万点没用。」
 
-「是没用，」马克洋洋得意地说，「可攒点数本身很有意思啊。而且它给了我一件值得做的事。我们要每天早上打桥牌打到三点，我睡到中午，再琢磨新花样。我每周干一票。这日子值得过了。」
+「是没用，」马克洋洋得意地说，「可攒点数本身很有意思啊。而且它给了我一件值得做的事。我们要每天熬到凌晨三点打桥牌，我睡到中午，再琢磨新花样。我每周干一票。这日子值得过了。」
 
 ===Original===
 The announcing light showed at the door. Penelope pressed the admittance button. A tall, thin man came in a moment later. “Mark Renner?” he asked.
@@ -4486,7 +4486,7 @@ As I said, Dr. Hudson was an experimental physicist. He was, you might say, a su
 
 这活必须在破产管理人定的关厂期限前整整一周交付。我几乎要拒了，可哈德森博士一见这活眼睛就发亮。「正是我们需要的，」他说。
 
-「那差不多是两千 galley 的活，」我提醒他，「还不算我们的常规活计。」我心里很没底。
+「那差不多是两千个长条（galley）的活，」我提醒他，「还不算我们的常规活计。」我心里很没底。
 
 可哈德森博士劲头十足。「我们要创造历史，」他承诺。
 
@@ -4512,7 +4512,7 @@ The chairman frowned, but I didn’t relax; I was on top and I knew it. “He se
 “No. He’s only reliving that four hours and doing the job right instead of wrong; you can’t find any fault with that.”
 
 ===Chinese===
-所以，当莫诺铸字机工人把该用 Century 字体的活用 Caslon 字体排了时，我把人交给了哈德森博士。博士把他带进实验室，把他送回两天前，让他把活重排一遍——但排对了。那工人不乐意，可他不知道该怎么办。
+所以，当莫诺铸字机工人把该用世纪体（Century）的活用卡斯隆体（Caslon）排了时，我把人交给了哈德森博士。博士把他带进实验室，把他送回两天前，让他把活重排一遍——但排对了。那工人不乐意，可他不知道该怎么办。
 
 那天下午工人中间议论纷纷，尤其是当那份用正确字体重排的活——不如说，是用正确字体排的，因为这会儿才是它头一次被排——放上活版台的时候。我给了小伙子们五分钟围观校样的时间，然后把人驱散了。我得意极了。当时我没想到，一个人竟能*过于*野心勃勃。
 
@@ -4592,7 +4592,7 @@ I worried a little about High-Pockets. I had heard a lot about him; he was a sor
 
 他没接这话茬。「我也听说过你，」他说，最后那个词听起来像牛头琴上最低的那根弦。
 
-我快速而克制地笑了笑——我想他们管这叫「shortly」。「希望没什么好话。」
+我快速而克制地笑了笑——短促地笑，我想他们管这叫「短笑」。「希望没什么好话。」
 
 高袋琼斯顿了顿才回答：「不算坏，直到最近。」
 
@@ -4648,9 +4648,9 @@ The next day the electricians hooked it up to a twelve-hundred-volt feed-line, a
 ===Chinese===
 哈德森博士完成了他那台柜子的制作——里面装满线圈、变压器、电容器，还有我听都没听过的电路——某天夜里我们把它架到了排字房里。
 
-也就是那天夜里，我才猛然意识到：法律出版公司那桩活两千 galley 我们只排了两百，而离交付只剩两周。不知怎的，我竟把它忽略了。我以为哈德森博士在盯着这些事；我一直在忙着给破产管理人留个好印象。
+也就是那天夜里，我才猛然意识到：法律出版公司那桩活两千个长条我们只排了两百，而离交付只剩两周。不知怎的，我竟把它忽略了。我以为哈德森博士在盯着这些事；我一直在忙着给破产管理人留个好印象。
 
-等我全算清楚，我难受坏了。我们有六台机器。就算六台机器每天两班倒，产能也就大约每周三百六十 galley。一千八里头能塞进去远不止两遍。我们需要五周满负荷生产——而我们根本不可能满负荷；我们还有别的活。
+等我全算清楚，我难受坏了。我们有六台机器。就算六台机器每天两班倒，产能也就大约每周三百六十个长条。一千八里头能塞进去远不止两遍。我们需要五周满负荷生产——而我们根本不可能满负荷；我们还有别的活。
 
 唯一的希望就是哈德森博士的新机器。
 
@@ -4851,7 +4851,7 @@ I wanted to tell the original High-Pockets to gather them all up and put them ba
 
 「工头呢？」我吼道。
 
-高袋琼斯——其中一个——立正。「他回家了。他相当气馁；他让我们把能找到的存版铅字全扔进去。」
+高袋琼斯——其中一个——立正。「他回家了。他相当气馁；他让我们把能找到的存版铅字全拆版归盘。」
 
 情况不妙。我有一种感觉，高袋在嘲笑我——至少这一个高袋在。
 
@@ -4988,7 +4988,7 @@ And there, I give you my word, three High-Pocketses were busy carrying galleys f
 
 我收拾完办公桌，把一废纸篓的文件端到后车间。
 
-我向你保证，那里有三个高袋正忙着把 galley 从活版台往打样机搬。而他们搬走一 galley 活字的功夫，另一 galley 就凭空出现在台子上。我站着直愣愣地看。活字 galley 正以大约每分钟四 galley 的速度从空气中冒出来。
+我向你保证，那里有三个高袋正忙着把长条从活版台往打样机搬。而他们搬走一长条活字的功夫，另一长条就凭空出现在台子上。我站着直愣愣地看。活字长条正以大约每分钟四长条的速度从空气中冒出来。
 
 ===Original===
 I went over to where High-Pockets—the original High-Pockets, I suppose—was sitting at his machine. “Would you please tell me what is going on?” I asked.
@@ -5007,7 +5007,7 @@ I went over to where High-Pockets—the original High-Pockets, I suppose—was s
 
 「这疯了，」我虚弱地说。
 
-「这个嘛，无论如何，你看，相当于十二个夜班同时开动，外加十二个大夜班。那是二十四乘六——你有六台机器——再乘十二——那是每台机器每天的 galley 数。我算下来一天的活大概一千七百。」
+「这个嘛，无论如何，你看，相当于十二个夜班同时开动，外加十二个大夜班。那是二十四乘六——你有六台机器——再乘十二——那是每台机器每天的长条数。我算下来一天的活大概一千七百。」
 
 ===Original===
 I grabbed hold of the vise-locking screw to keep my knees from doubling under me. It was incredible—and yet it was true.
@@ -5026,7 +5026,7 @@ Maybe the receivers would close up the place; maybe they wouldn’t. At least th
 
 我抓住紧版螺钉，免得膝盖一软跪下去。这难以置信——然而却是真的。
 
-高袋还组织了校对员和读稿员，他们也在过去校对，把校样送到现在的我们这里。要是谁跟你说六台行铸字机一天排不出一千七百 galley 活字——嗯，那是他们不认识高袋琼斯。
+高袋还组织了校对员和读稿员，他们也在过去校对，把校样送到现在的我们这里。要是谁跟你说六台行铸字机一天排不出一千七百个长条活字——嗯，那是他们不认识高袋琼斯。
 
 「当然，」他抱歉地说，「他们会想要工钱的。」
 
@@ -5053,7 +5053,7 @@ By the time the last High-Pockets got in, the first receiver had seen what was g
 
 ===Chinese===
 
-四点半左右，galley 突然不再来了；活干完了。半小时后它出了厂，我把它记上了账。
+四点半左右，长条突然不再来了；活干完了。半小时后它出了厂，我把它记上了账。
 
 我刚放下笔，三位破产管理人就进来了。他们抽了会儿烟、聊了会儿，我屏住呼吸等他们看账本。我琢磨不透他们要干什么。
 
@@ -5096,9 +5096,9 @@ I told what we had done, but he was interested in only one thing. “Think what 
 
 那位律师开口了。「谢恩先生，」他说，「我认为帝国印刷公司的事务正处于危险的境地。我不知道这是什么意思，但这里显然有前所未有的事。」而你要是认识律师，就知道凡是前所未有之事都非常不正经。
 
-我把我们干的事讲了一遍，可他只关心一件事。「想想这几位九胞胎联合起诉会怎样。」
+我把我们干的事讲了一遍，可他只关心一件事。「想想这几位九连双胞胎联合起诉会怎样。」
 
-「九胞胎，」一个高袋提议道。
+「叫九胞胎，」一个高袋提醒道。
 
 「天哪」——这位律师似乎被他想象中的巨额赔偿金压垮了——「那可能高达几百万。」
 
@@ -5140,13 +5140,13 @@ I was exultant. I shook hands with each one of the High-Pocketses as they filed 
 
 ===Chinese===
 
-我喜不自胜。高袋们鱼贯走进扩增机时，我跟每一个握手。等只剩最后一个时；他跟我握了手。
+我喜不自胜。高袋们鱼贯走进扩增机时，我跟每一个握手。等只剩最后一个时，他跟我握了手。
 
 「怎么了？」我问。
 
 「没事，」高袋琼斯说，「就是今早接到一家印刷厂的电话，他们正想法让工人们穿旱冰鞋，好走得快点。估摸着那边需要我。再见了，老板。」
 
-「再见，」我说。我很不舍得他走。我锁好厂门——但先切断了所有电源，又找了把铁锨，把哈德森博士的线圈和变压器砸了个稀巴烂。我想明早来上班时，眼里不再有重影。
+「再见，」我说。我很不舍得他走。我锁好厂门——但先切断了所有电源，又找了块铅锭，把哈德森博士的线圈和变压器砸了个稀巴烂。我想明早来上班时，眼里不再有重影。
 
 ## Day’s Work / 一日之功
 
@@ -5326,7 +5326,7 @@ There was one drawback. According to Dalen’s calculations, a combination of th
 
 所以此刻达伦很清楚，他唯一的退路就是攻破莫加心智的屏障。他本无意如此，是莫加逼他走到这一步。倘若他真突破了护盾，那么被贬谪的将是莫加自己，因为整个超星系会立刻知晓。
 
-于是，在不经意间把自己逼到了「不是他被贬就是我被贬」的境地之后，达伦敛聚起自己的能量。有一种途径，他有把握能借此突破莫加的防护，哪怕相隔如此遥远。那便是借道第九维度的椭圆螺旋。达伦从未用过它，因为理事会以下的神一律禁用；但只要他能驾驭它运转起来，便可将它与第六维度结合，而他那已无限倍增的威力，将再被无限地平方一次。
+于是，在不经意间把自己逼到了「不是他被贬就是我被贬」的境地之后，达伦敛聚起自己的能量。有一种途径，他有把握能借此突破莫加的防护，哪怕相隔如此遥远。那便是借道第九维度椭圆螺旋。达伦从未用过它，因为理事会以下的神一律禁用；但只要他能驾驭它运转起来，便可将它与第六维度结合，而他那已无限倍增的威力，将再被无限地平方一次。
 
 却有一个弊端。依达伦的计算，第六与第九的结合，要求他输出大约 8.4 乘以十的二十次方宏尔格的能量——而这将是达伦的最后一击。此后他不得不歇上一阵。他寻思，倘若不成，反正有的是永恒可以歇息。
 
@@ -5368,7 +5368,7 @@ Now Mogar grumbled, and a billion cubic parsecs of cosmic dust exploded before h
 
 莫加鼻子里重重一哼，响得连 VIII 银河都听得见。「要弄出一个双足生物，得花你二十亿年。我说不如给那行星来一阵锗同位素射线雨，除昆虫以外的一切都会迅速自取灭亡。那么几百万年后，你就会有一个引以为傲的昆虫文明了。」
 
-但达伦的回答毫不动摇。「不，大人。我相信长着对生拇指的双足生物，或许会证明是一种颇可取的生命形态。这颗行星不过是银河超星系十万亿行星中的一颗。我认为把它拿来做实验，并不算太过奢侈。它在我家乡星座的管辖之下，大人。」他有意地点了一句。
+但达伦的回答毫不动摇。「不，大人。我相信长着对生拇指的双足生物，或许会证明是一种颇可取的生命形态。这颗行星不过是银河超星系一亿亿颗行星中的一颗。我认为把它拿来做实验，并不算太过奢侈。它在我家乡星座的管辖之下，大人。」他有意地点了一句。
 
 这下莫加嘟囔起来，十亿立方秒差距的宇宙尘埃在他的怒火前炸开，涌进星际空间的真空。「那好。我撤回我的反对。但你会看到我是对的，下周的会议上，我等着你交一份结果报告上来。」
 

@@ -1,4 +1,5 @@
 ## XVIII John Bellingham / 十八 约翰·贝林厄姆
+
 ===Original===
 The next few days were a very nightmare of horror and gloom. Of course, I repudiated my acceptance of the decree of banishment that Ruth had passed upon me. I was her friend, at least, and in time of peril my place was at her side. Tacitly﻿—though thankfully enough, poor girl!﻿—she had recognized the fact and made me once more free of the house.
 
@@ -149,7 +150,7 @@ We walked silently up the court. The lady at the window greeted us with a smilin
 “Yes, I did. And I can’t give you any details now. All I know is that Doctor Norbury has had a letter from a friend of his in Berlin, an Egyptologist, as I understand, named Lederbogen, who refers to an English acquaintance of his and Norbury’s whom he saw in Vienna about a year ago. He cannot remember the Englishman’s name, but from some of the circumstances Norbury seems to think that he is referring to your Uncle John. Of course, if this should turn out to be really the case, it would set everything straight; so Thorndyke was anxious that you and your father should meet Norbury and talk it over.”
 
 ===Chinese===
-“是啊，是匆匆写的。眼下我也说不出什么细节。我只知道诺伯里医生接到他柏林一位朋友的来信，据我理解是位埃及学家，名叫莱德博根，信中提到一位他和诺伯里都认识的英国朋友，说是约一年前在维也纳见过他。他想不起那位英国人的名字，但从某些情形看，诺伯里似乎认为他指的就是你伯父约翰。当然，倘若果真如此，一切便都迎刃而解了；所以桑代克急欲让你和你父亲见见诺伯里，当面商谈。”
+“是啊，是匆匆写的。眼下我也说不出什么细节。我只知道诺伯里博士接到他柏林一位朋友的来信，据我理解是位埃及学家，名叫莱德博根，信中提到一位他和诺伯里都认识的英国朋友，说是约一年前在维也纳见过他。他想不起那位英国人的名字，但从某些情形看，诺伯里似乎认为他指的就是你伯父约翰。当然，倘若果真如此，一切便都迎刃而解了；所以桑代克急欲让你和你父亲见见诺伯里，当面商谈。”
 
 ===Original===
 “I see,” said Ruth. Her tone was thoughtful but by no means enthusiastic.
@@ -191,7 +192,7 @@ We walked silently up the court. The lady at the window greeted us with a smilin
 She shook her head. “My dear Paul,” she said quietly, “it is useless to delude ourselves. Every known fact points to the certainty that it is his body. John Bellingham is dead: there can be no doubt of that. And to everyone except his unknown murderer and one or two of my own loyal friends, it must seem that his death lies at my door. I realized from the beginning that the suspicion lay between George Hurst and me; and the finding of the ring fixes it definitely on me. I am only surprised that the police have made no move yet.”
 
 ===Chinese===
-她摇了摇头。“我亲爱的保罗，”她平静地说，“自己骗自己是没用的。每一件已知的事实都指明，那就是他的尸体。约翰·贝林厄姆死了：这一点无可怀疑。在除那不知名的凶手和我自己一两位忠实朋友之外的所有人看来，他的死必定要算在我头上。我从一开始就明白，嫌疑不出乔治·赫斯特和我两人之间；戒指一找到，嫌疑便落定在我身上了。我只是奇怪，警方至今还没有动手。
+她摇了摇头。“我亲爱的保罗，”她平静地说，“自己骗自己是没用的。每一件已知的事实都指明，那就是他的尸体。约翰·贝林厄姆死了：这一点无可怀疑。在除那不知名的凶手和我自己一两位忠实朋友之外的所有人看来，他的死必定要算在我头上。我从一开始就明白，嫌疑不出乔治·赫斯特和我两人之间；戒指一找到，嫌疑便落定在我身上了。我只是奇怪，警方至今还没有动手。”
 
 ===Original===
 The quiet conviction of her tone left me for a while speechless with horror and despair. Then I recalled Thorndyke’s calm, even confident, attitude, and I hastened to remind her of it.
@@ -269,13 +270,13 @@ The mystery was solved, when we reached the landing, by a slip of paper fixed by
 At the Temple gate I hailed a hansom, and we were soon speeding westward and north to the soft twinkle of the horse’s bell.
 
 ===Chinese===
-在坦普尔大门口我唤了一辆双轮马车，不多时我们便向西再折北疾驰而去，一路伴着马铃柔和的叮当声。
+在内殿大门口我唤了一辆双轮马车，不多时我们便向西再折北疾驰而去，一路伴着马铃柔和的叮当声。
 
 ===Original===
 “What are these experiments that Doctor Thorndyke refers to?” she asked presently.
 
 ===Chinese===
-“桑代克医生提起的那些实验是怎么回事？”过了一会儿她问。
+“桑代克博士提起的那些实验是怎么回事？”过了一会儿她问。
 
 ===Original===
 “I can only answer you vaguely,” I replied. “Their object, I believe, is to ascertain whether the penetrability of organic substances by the X-rays becomes altered by age; whether, for instance, an ancient block of wood is more or less transparent to the rays than a new block of the same size.”
@@ -803,7 +804,7 @@ Dr. Norbury drew his breath in sharply through his teeth. “This is a gruesome
 “Not at all,” replied Thorndyke. “He *was* as matters *stood*; but he is not now. You are forgetting the condition of clause two. That clause sets forth the conditions under which Godfrey Bellingham shall inherit the bulk of the estate and become the co-executor and those conditions are: ‘that the body of the testator shall be deposited in some authorized place for the reception of the bodies of the dead, situate within the boundaries of, or appertaining to some place of worship within, the parish of St. George, Bloomsbury, and St. Giles in the Fields, or St. Andrew above the Bars and St. George the Martyr.’ Now Egyptian mummies are bodies of the dead, and this Museum is an authorized place for their reception; and this building is situate within the boundaries of the parish of St. George, Bloomsbury. Therefore the provisions of clause two have been duly carried out and therefore Godfrey Bellingham is the principal beneficiary under the will, and the co-executor, in accordance with the wishes of the testator. Is that quite clear?”
 
 ===Chinese===
-“完全不是，”桑代克答道。“事态*如彼*之时，他*曾*是；如今已不是了。你忘了第二条的条件。那一条开列了戈弗雷·贝林厄姆继承遗产大宗、并成为共同执行人所须满足的条件，即：‘立遗嘱人之遗体，应安放于布卢姆斯伯里圣乔治与田野圣吉尔斯两堂区、或栏上圣安德鲁与殉道者圣乔治两堂区境内、或其所属礼拜堂之内、经核准收殓死者遗体之场所。’而埃及木乃伊正是死者之遗体，本馆正是经核准收殓它们的场所；本馆又坐落于布卢姆斯伯里圣乔治堂区境内。因此，第二条的规定业已正当履行；因此，戈弗雷·贝林厄姆便是本遗嘱之下的主要受益人，并循立遗嘱人之意愿，成为共同执行人。这样说，清楚了吗？”
+“完全不是，”桑代克答道。“事态*如彼*之时，他*曾*是；如今已不是了。你忘了第二条的条件。那一条开列了戈弗雷·贝林厄姆继承遗产大宗、并成为共同执行人所须满足的条件，即：‘立遗嘱人之遗体，应安放于布鲁姆斯伯里圣乔治与田野圣吉尔斯两堂区、或栏上圣安德鲁与殉道者圣乔治两堂区境内、或其所属礼拜堂之内、经核准收殓死者遗体之场所。’而埃及木乃伊正是死者之遗体，本馆正是经核准收殓它们的场所；本馆又坐落于布鲁姆斯伯里圣乔治堂区境内。因此，第二条的规定业已正当履行；因此，戈弗雷·贝林厄姆便是本遗嘱之下的主要受益人，并循立遗嘱人之意愿，成为共同执行人。这样说，清楚了吗？”
 
 ===Original===
 “Perfectly,” said Dr. Norbury; “and a most astonishing coincidence﻿—but, my dear young lady, had you not better sit down? You are looking very ill.”
@@ -1001,7 +1002,7 @@ I looked at Ruth to see what she wished.
 “Yes, I understand,” I said hastily. And I did. Mr. Bellingham was a man of strong emotions and would probably be somewhat overcome by the sudden change of fortune and the news of his brother’s tragic death.
 
 ===Chinese===
-“是，我明白，”我连忙说。我也确实明白。贝林厄姆先生情感深厚，骤然时来运转、又闻弟弟惨死的噩耗，只怕一时承受不住。
+“是，我明白，”我连忙说。我也确实明白。贝林厄姆先生情感深厚，骤然时来运转、又闻兄长惨死的噩耗，只怕一时承受不住。
 
 ===Original===
 “In that case,” said Thorndyke, “I will bespeak your services. Will you go on and wait for me at my chambers, when you have seen Miss Bellingham home?”

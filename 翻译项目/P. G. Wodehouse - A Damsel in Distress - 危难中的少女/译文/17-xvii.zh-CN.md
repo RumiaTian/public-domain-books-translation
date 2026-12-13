@@ -4,9 +4,8 @@
 The gift of hiding private emotion and keeping up appearances before strangers is not, as many suppose, entirely a product of our modern civilization. Centuries before we were born or thought of there was a widely press-agented boy in Sparta who even went so far as to let a fox gnaw his tender young stomach without permitting the discomfort inseparable from such a proceeding to interfere with either his facial expression or his flow of small talk. Historians have handed it down that, even in the later stages of the meal, the polite lad continued to be the life and soul of the party. But, while this feat may be said to have established a record never subsequently lowered, there is no doubt that almost every day in modern times men and women are performing similar and scarcely less impressive miracles of self-restraint. Of all the qualities which belong exclusively to Man and are not shared by the lower animals, this surely is the one which marks him off most sharply from the beasts of the field. Animals care nothing about keeping up appearances. Observe Bertram the Bull when things are not going just as he could wish. He stamps. He snorts. He paws the ground. He throws back his head and bellows. He is upset, and he doesn’t care who knows it. Instances could be readily multiplied. Deposit a charge of shot in some outlying section of Thomas the Tiger, and note the effect. Irritate Wilfred the Wasp, or stand behind Maud the Mule and prod her with a pin. There is not an animal on the list who has even a rudimentary sense of the social amenities; and it is this more than anything else which should make us proud that we are human beings on a loftier plane of development.
 
 ===Chinese===
-在陌生人面前藏起私情、撑住体面，这份天赋可不像许多人以为的那样，全然是现代文明的产物。早在你我出生、乃至被人想到之前的许多个世纪，斯巴达就有过一位被宣传得沸沸扬扬的男孩，他甚至听凭一只狐狸啃咬自己柔嫩的少年肚腹，也不肯让这类行径必然伴随的不适，妨碍他脸上的神情分毫，或是搅扰他的谈兴。据史家相传，甚至在那顿“饭”吃到后半程，这位有礼有节的少年依旧是全场欢乐的灵魂。不过，这项壮举固然可以说创下了一桩此后无人能破的纪录，可毫无疑问，如今几乎每一天都有男男女女在成就与此相仿、令人叹服之处也差不了多少的自制奇迹。在人这个万物之灵独有、低等动物无从分享的种种品质之中，这无疑是最能把人同田野间的群兽截然区分开来的一样。动物压根儿不在乎撑不撑场面。且看公牛伯特兰（Bertram the Bull），但凡事情稍不如它的意：它跺蹄。它喷鼻。它刨地。它仰天狂吼。它心烦意乱，而且满不在乎叫谁知道。这样的例子俯拾即是。往老虎托马斯（Thomas the Tiger）身上不碍事的偏远部位送进一枪铁砂，再瞧瞧效果。招惹一下黄蜂威尔弗雷德（Wilfred the Wasp），或是站到骡子莫德（Maud the Mule）背后拿别针戳它一下。名单上的动物，没有哪一只对社交客套哪怕有一点雏形的观念；而正是这一点，胜过一切，叫我们自豪自己是人，是站在更高发展阶段上的人。
 
----
+在陌生人面前藏起私情、撑住体面，这份天赋可不像许多人以为的那样，全然是现代文明的产物。早在你我出生、乃至被人想到之前的许多个世纪，斯巴达就有过一位被宣传得沸沸扬扬的男孩，他甚至听凭一只狐狸啃咬自己柔嫩的少年肚腹，也不肯让这类行径必然伴随的不适，妨碍他脸上的神情分毫，或是搅扰他的谈兴。据史家相传，甚至在那顿“饭”吃到后半程，这位有礼有节的少年依旧是全场欢乐的灵魂。不过，这项壮举固然可以说创下了一桩此后无人能破的纪录，可毫无疑问，如今几乎每一天都有男男女女在成就与此相仿、令人叹服之处也差不了多少的自制奇迹。在人这个万物之灵独有、低等动物无从分享的种种品质之中，这无疑是最能把人同田野间的群兽截然区分开来的一样。动物压根儿不在乎撑不撑场面。且看公牛伯特兰（Bertram the Bull），但凡事情稍不如它的意：它跺蹄。它喷鼻。它刨地。它仰天狂吼。它心烦意乱，而且满不在乎叫谁知道。这样的例子俯拾即是。往老虎托马斯（Thomas the Tiger）身上不碍事的偏远部位送进一枪铁砂，再瞧瞧效果。招惹一下黄蜂威尔弗雷德（Wilfred the Wasp），或是站到骡子莫德（Maud the Mule）背后拿别针戳它一下。名单上的动物，没有哪一只对社交客套哪怕有一点雏形的观念；而正是这一点，胜过一切，叫我们自豪自己是人，是站在更高发展阶段上的人。
 
 ===Original===
 In the days which followed Lord Marshmoreton’s visit to George at the cottage, not a few of the occupants of Belpher Castle had their mettle sternly tested in this respect; and it is a pleasure to be able to record that not one of them failed to come through the ordeal with success. The general public, as represented by the uncles, cousins, and aunts who had descended on the place to help Lord Belpher celebrate his coming-of-age, had not a notion that turmoil lurked behind the smooth fronts of at least half a dozen of those whom they met in the course of the daily round.
@@ -32,13 +31,12 @@ Foiled in this fashion, she had fallen back in desperation on her second line of
 “No answer, m’lady. Those was his very words,” stoutly maintained the black-souled boy, who had destroyed the letter within two minutes after it had been handed to him. He had not even bothered to read it. A deep, dangerous, dastardly stripling this, who fought to win and only to win. The ticket marked “R. Byng” was in his pocket, and in his ruthless heart a firm resolve that R. Byng and no other should have the benefit of his assistance.
 
 ===Chinese===
+
 “那位先生说没有回信，小姐！”
 
 “没有回信！可是一定得有回信呀！”
 
 “没有回信，小姐。他就是这么说的，一个字儿不差。”那黑心烂肺的小子斩钉截铁地一口咬定——其实那张条子交到他手里还不到两分钟，就叫他毁掉了。他甚至懒得看上一眼。好一个城府深沉、心狠手辣、卑鄙无耻的少年郎，他打仗只为求胜，而且一心只许求胜。那张写着“R. 宾”的彩票就揣在他的口袋里，他那颗冷酷的心里也立定了主意：他这份帮忙的好处，只许落到 R. 宾一个人头上，别人休想。
-
----
 
 ===Original===
 Maud could not understand it. That is to say, she resolutely kept herself from accepting the only explanation of the episode that seemed possible. In black and white she had asked George to go to London and see Geoffrey and arrange for the passage﻿—through himself as a sort of clearing-house﻿—of letters between Geoffrey and herself. She had felt from the first that such a request should be made by her in person and not through the medium of writing, but surely it was incredible that a man like George, who had been through so much for her and whose only reason for being in the neighbourhood was to help her, could have coldly refused without even a word. And yet what else was she to think? Now, more than ever, she felt alone in a hostile world.

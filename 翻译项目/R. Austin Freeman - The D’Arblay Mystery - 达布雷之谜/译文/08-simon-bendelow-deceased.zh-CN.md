@@ -293,12 +293,12 @@ This, however, was unnecessary, as there was only one staircase, and I was not a
 ===Original===
 The filling-up of the forms was a portentous business which was carried out in the drawing-room under the superintendence of Mrs. Morris, and was watched with respectful interest by the two spinsters. When it was finished and I had handed the registration certificate to Mrs. Morris, Cropper gathered up the forms “B” and “C,” and slipped them into a long envelope on which the Medical Referee’s address was printed.
 ===Chinese===
-填写那些表格是煞有介事的一桩大事，在客厅里、莫里斯太太的监督之下进行，两位独身女士怀着恭敬的兴味在旁观看。填完之后，我把登记证明书交到莫里斯太太手里；克罗珀把“B”表和“C”表收拢，塞进一只长信封——信封上印着医学督察（Medical Referee）的地址。
+填写那些表格是煞有介事的一桩大事，在客厅里、莫里斯太太的监督之下进行，两位独身女士怀着恭敬的兴味在旁观看。填完之后，我把登记证明书交到莫里斯太太手里；克罗珀把 B 表和 C 表收拢，塞进一只长信封——信封上印着医学督察（Medical Referee）的地址。
 
 ===Original===
 “I will post this off tonight,” said he; “and you will send in Form A, Mrs. Morris, when you have filled it in.”
 ===Chinese===
-“这个我今晚就寄出去，”他说；“至于“A”表（Form A），莫里斯太太，你填好之后递上去就是。”
+“这个我今晚就寄出去，”他说；“至于 A 表（Form A），莫里斯太太，你填好之后递上去就是。”
 
 ===Original===
 “I have sent it off already,” she replied.

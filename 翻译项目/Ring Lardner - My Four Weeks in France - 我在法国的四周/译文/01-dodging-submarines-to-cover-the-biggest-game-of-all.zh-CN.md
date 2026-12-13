@@ -1,4 +1,4 @@
-## I Dodging Submarines to Cover the Biggest Game of All / I 躲潜艇，去报道天下头号大赛
+## I Dodging Submarines to Cover the Biggest Game of All / 一 躲潜艇，去报道天下头号大赛
 
 ===Original===
 Wednesday, July 18. A Lake Michigan Port.
@@ -120,7 +120,7 @@ Our passenger list includes a general, a congressman, a lady novelist and her ar
 
 与我同舱的一位是哈佛小子，一位是耶鲁小子，不过到目前为止，我总算把谈话维持在中立状态。我们疑心是有人把舱门牌上的「2ème（二等）」改成了「1ère（一等）」，把我们这间升成了一等舱；而我可以拿得十分肯定，我的铺位当初是照「兔子」马拉维尔（Rabbit Maranville）的身材设计的。
 
-乘客名单里有位将军、位国会议员、位法国女小说家和她的画家丈夫；还有一只法国歌鸟；两三位少校，一位索家阔少（a Thaw），外加一大票领事界的先生们。船上绝大多数是去干美国救护队和基督教青年会工作的年轻人。
+乘客名单里有位将军、一位国会议员、一位法国女小说家和她的画家丈夫；还有一只法国歌鸟；两三位少校，一位索家（Thaw）阔少，外加一大票领事界的先生们。船上绝大多数是去干美国救护队和基督教青年会工作的年轻人。
 
 ===Original===
 After breakfast this morning there was lifeboat drill, directed by our purser, who is permanently made up as Svengali. He sent us down to our cabins to get our life-belts and then assigned us to our boats. Mine, No. 12, is as far from my cabin as they could put it without cutting it loose from the ship, and if I happen to be on deck when that old torpedo strikes, believe me, I’m not going to do a Marathon for a life-belt. Shoes off, and a running hop, step and jump looks like the best system. Moreover, I’m going to disobey another of the rules, which is that each passenger must remain calm.
@@ -138,7 +138,7 @@ I am elected to eat at the “second table.” Our bunch has luncheon at twelve-
 
 今天下午在吸烟室（fumoir）里，一位美国小伙子想要根火柴。他查了词典，挖出「allumette（火柴）」。可他以为那两个 t 不发音，就跟奥古斯特（Auguste）要「阿吕梅（allumay）」。奥古斯特退下去，五分钟后端回来一大杯柠檬水。这堂法语小课的学费是两个法郎。
 
-我被分派在「第二席」用膳。我们这一拨十二点半进午餐，七点进晚餐。头席那拨是十一点和五点半。早饭自由入场，座位随挑。与我同槽进食的是两位美国人、一位巴西人和四位法国人。我们那桌是纯爷们桌，这一不幸事态应归咎于女性匮乏——或者按有些人的叫法，「阴性成员」短缺。那位巴西人通晓九到十门语言，但似乎偏爱法语。两位美国人永远忙着低声对谈，四位法国人则同巴西人争夺公海对话速度锦标赛的锦标。这倒让我得以腾出全部时间，专心致志地咀嚼食物。
+我被分派在「第二席」用膳。我们这一拨十二点半进午餐，七点进晚餐。头席那拨是十一点和五点半。早饭自由入场，座位随挑。与我同槽进食的是两位美国人、一位巴西人和四位法国人。我们那桌是纯爷们桌，这一不幸事态应归咎于女性匮乏——或者按有些人的叫法，「红粉佳人」短缺。那位巴西人通晓九到十门语言，但似乎偏爱法语。两位美国人永远忙着低声对谈，四位法国人则同巴西人争夺公海对话速度锦标赛的锦标。这倒让我得以腾出全部时间，专心致志地咀嚼食物。
 
 ===Original===
 Thursday, August 9. Completely at Sea.
@@ -212,7 +212,7 @@ Presumably this bird never allows psychological depression in his business.
 
 「可年纪对我这样的人毫无影响，」他说，「我坚持锻炼，保持坚硬。我的朋友个个又硬又韧。嗐，我有位朋友是开殡仪馆的，长年在靴筒里揣一把剃刀。」
 
-想必备这位爷的买卖里，从不容许心理性消沉。
+想必这位爷的买卖里，从不容许心理性消沉。
 
 ===Original===
 The Gentleman from Louisiana continues:
@@ -310,7 +310,7 @@ All good people attended service this morning, and some bad ones played poker th
 
 船上似乎把生活必需品置办得充裕周到——鸡尾酒、纸牌、筹码之类；可火柴、冰水、肥皂这样的奢侈品，却近乎弄不到手。
 
-耶鲁小子和哈佛小子都懂得自带肥皂，而我以往的海上经历多半是在老Fall River航线（the Old Fall River Line，夜航短程班船）上攒下的，那条线路上根本来不及洗漱。耶鲁和哈佛谁也不接暗示。对着舱房侍者来一句「请给我拿块肥皂来（Apportez-moi du savon, s’il vous plaît）」，同样无济于事。
+耶鲁小子和哈佛小子都懂得自带肥皂，而我以往的海上经历多半是在老 Fall River 航线（the Old Fall River Line，夜航短程班船）上攒下的，那条线路上根本来不及洗漱。耶鲁和哈佛谁也不接暗示。对着舱房侍者来一句「请给我拿块肥皂来（Apportez-moi du savon, s’il vous plaît）」，同样无济于事。
 
 今天早上，好人们都去做了礼拜；下午，部分坏人打起了扑克。
 
@@ -432,7 +432,7 @@ It develops that while first- and second-class passengers were unable to read or
 
 这才查明：头等、二等舱乘客天黑后不能看书吸烟，三等舱的吸烟室却开得热火朝天，希腊人们香烟、美酒、纸牌一样不缺；而无所事事的有钱人们，正靠交谈把彼此烦死。
 
-船上「一位美国人」（Un Américain）眼下正自夸是负重项目的世界冠军。每杯饮料端上来就付钱太费事，他索性赊了两天账。账单共计178 法郎，合 35 美元 60 美分。
+船上「一位美国人」（Un Américain）眼下正自夸是负重项目的世界冠军。每杯饮料端上来就付钱太费事，他索性赊了两天账。账单共计 178 法郎，合 35 美元 60 美分。
 
 ===Original===
 “Who got all the drinks?” he asked Auguste.

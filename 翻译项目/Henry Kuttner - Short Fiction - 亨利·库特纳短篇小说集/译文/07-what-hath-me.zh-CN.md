@@ -20,8 +20,6 @@ A squat yellow figure, huge-eyed, inhuman, loomed in his path—one of the swamp
 
 一个矮墩墩的黄色身影拦在他面前——大眼睛，非人的形貌——那是金星南方沼泽族的一个。男人朝那东西狂乱地挥出一拳，拳头却打了个空。它消失了。可它身后又立起一个独腿的巨人，一个火星人，正扯着红土诸族那种豪放如狂风的嗓门大笑。男人一闪，一个趔趄，重重摔在地上。他听见啪嗒啪嗒的脚步声逼近，怀着可怕到近乎疯狂的意志想爬起来。他起不来。
 
----
-
 ===Original===
 The Martian crept toward him—but it was no longer a Martian. An Earthman, with the face of some obscene devil, came forward with a sidling, slow motion. Horns sprouted from the low forehead. The teeth were fangs. As the creature came nearer, it raised its hands—twisted, gnarled talons—and slid them about the man’s throat.
 
@@ -40,8 +38,6 @@ Very faintly, from infinite distances, he heard a voice … two voices. Inhuman.
 
 极轻极轻地，从无限遥远之处，他听见一个声音……两个声音。非人的。异星的——然而带着一种性命攸关的急切暖意，撼动了他内心深处的什么。
 
----
-
 ===Original===
 “*He has passed our testing.*”
 
@@ -58,21 +54,20 @@ Then a stronger, more powerful voice—answering.
 “*But he fights the gods. The only gods men know in these evil days*—”
 
 ===Chinese===
-「*他通过了我们的考验。*」
+
+“*他通过了我们的考验。*”
 
 随后，一个更强健、更有力的声音——在应答。
 
-「*旁人也通过过我们的考验——可埃西尔神族（the Aesir）杀了他们。*」
+“*旁人也通过过我们的考验——可埃西尔神族（the Aesir）杀了他们。*”
 
-「*没有别的路了。在这个人身上我觉出了一点——些微不同的东西。他会恨——他恨过。*」
+“*没有别的路了。在这个人身上我觉出了一点——些微不同的东西。他会恨——他恨过。*”
 
-「*光有恨是不够的*——」那个更深沉的声音说，「*即便有我们相助。况且时间无多。现在就把他的记忆剥去，免得那些记忆拖累他*——」
+“*光有恨是不够的*——”那个更深沉的声音说，“*即便有我们相助。况且时间无多。现在就把他的记忆剥去，免得那些记忆拖累他*——”
 
-「*愿诸神与他并肩作战。*」
+“*愿诸神与他并肩作战。*”
 
-「*可他要与诸神作战。这邪恶年代里人们所知的唯一的神*——」
-
----
+“*可他要与诸神作战。这邪恶年代里人们所知的唯一的神*——”
 
 ===Original===
 The man awakened.
@@ -91,8 +86,6 @@ He didn’t know. The jolting impact of that realization struck him violently. H
 出了什么事？
 
 他不知道。这一认知如颠簸的撞击，猛地打在他身上。他感到一阵短暂的、失向的恐慌。这是哪儿——？
-
----
 
 ===Original===
 I’m Derek Stuart, he thought. At least it isn’t complete amnesia. I know who I am. But not where I am.
@@ -120,8 +113,6 @@ The message rippled along his nerves into his brain. Stuart reacted instantly. H
 
 这一讯息顺着神经涟漪般涌入他的大脑。斯图尔特当即作出反应。他坚韧强健的身体一拧、一翻，随即半蹲而起，一只手闪电般探向腰带，双眼搜索着四周森林那空寂的沉静。没有声音，没有动静。
 
----
-
 ===Original===
 Sweat stood on Stuart’s forehead, and he brushed it away impatiently. His deeply-tanned face set into harsh lines of curiously hopeless desperation. There was no blaster gun at his belt; that didn’t matter. Guns couldn’t help him now—on Asgard.
 
@@ -136,8 +127,6 @@ No spaceships left Asgard, except the sleek black cruisers manned by the priests
 
 没有一艘宇宙飞船离开阿斯加德，除了那些由埃西尔神族祭司驾驶的流线型黑色巡洋舰。*从没有人从阿斯加德回来过。*
 
----
-
 ===Original===
 Stuart grinned mirthlessly. He’d learned a lesson, though he’d never profit by it now. Always before he’d been confident of his ability to outdrink anyone of his own weight and size. And certainly that slight, tired-eyed man at the Singing Star, in New Boston, should have passed out long before Stuart—under normal circumstances.
 
@@ -146,13 +135,12 @@ So the circumstances hadn’t been quite normal. It was a frame. A beautiful, ai
 He shivered a little and looked up warily. There were legends, of course. The Watchers who patrolled the asteroid ceaselessly—robots, men said. They served the Aesir. As, in a way, all men served the Aesir.
 
 ===Chinese===
-斯图尔特咧嘴一笑，笑里没有一丝欢意。他得到了一个教训，虽然再也没机会从中受益了。在此之前，他一向自信拼酒能放倒任何与他体重身形相仿的人。而新波士顿（New Boston）那家「歌唱之星」（the Singing Star）酒吧里那个瘦削的、眼带倦意的男人，按理早该比斯图尔特先醉倒——在正常情况下。
+
+斯图尔特咧嘴一笑，笑里没有一丝欢意。他得到了一个教训，虽然再也没机会从中受益了。在此之前，他一向自信拼酒能放倒任何与他体重身形相仿的人。而新波士顿（New Boston）那家“歌唱之星”（the Singing Star）酒吧里那个瘦削的、眼带倦意的男人，按理早该比斯图尔特先醉倒——在正常情况下。
 
 可见当时的情况并不怎么正常。那是个圈套。一个漂亮、严丝合缝的圈套，因为他永远不会回来嚷嚷泄底。没有人从阿斯加德回来过。
 
 他微微打了个寒噤，警觉地抬头张望。传说当然是有的。守望者（the Watchers）永不停歇地巡逻着这颗小行星——据说，是机器人。他们为埃西尔神族效命。而在某种意义上，所有人都为埃西尔神族效命。
-
----
 
 ===Original===
 No sound. No movement. Only the sullen crimson light beating down ominously from that dark sky.
@@ -162,13 +150,12 @@ Stuart took stock of his clothing. Regular leatheroid spaceman’s rig; they’d
 The hell with it. He was on Asgard. And that meant—something rather more unpleasant than death, if the legends were to be believed. A very suitable climax to an unorthodox life, in this era when obedience and law enforcement were the rigid rule.
 
 ===Chinese===
+
 没有声音。没有动静。唯有那阴沉的猩红光芒，从幽暗的天空不祥地压下来。
 
 斯图尔特清点了一下自己的衣着。规规矩矩的人造革太空人装束；这倒给他留下了。不管*他们*是谁。跟那个倦眼男人喝到第五杯之后发生的事，他一概记不得了。只依稀有一点极淡的印象：在什么地方奔跑——看见些不愉快的东西——还听见两个离奇得不真实的声音。可他一想凝神抓住，那些记忆便溜走、消散了。
 
-管它去死。他已经落在了阿斯加德上。而这就意味着——倘若传说可信——某种比死相当不愉快得多的下场。在这个服从与执法乃铁律的年代，这倒是一个不循正道之人一生再合适不过的结局。
-
----
+管它去死。他已经落在了阿斯加德上。而这就意味着——倘若传说可信——某种比死难受得多的下场。在这个服从与执法乃铁律的年代，这倒是一个不循正道之人一生再合适不过的结局。
 
 ===Original===
 Stuart picked up a heavy branch that might serve as a club. Then, shrugging, he turned westward, striking at random through the forest. No use waiting here till the Watchers came. At least—he could fight, as he had always fought as far back as he could remember.
@@ -183,8 +170,6 @@ The Aesir. The inhuman, cryptic beings who—if legend were true—once had been
 如今已没多少斗士的容身之地了。在埃西尔神族治下没有。国族、国王、总统倒都还有，但全是提线木偶，从不敢违抗任何来自那颗悬在火星轨道外、笼罩在迷雾中的小行星的敕令——那颗统御太阳系千年之久的微小的人造世界。
 
 埃西尔神族。那些非人的、隐秘莫测的存在——倘若传说不假——曾经是人。斯图尔特皱起眉，竭力回想。
-
----
 
 ===Original===
 An—an entropic accelerator, that was it. A device, a method that speeded up evolution tremendously. That had been the start of the tyranny. A machine that could accelerate a man’s evolution by a million years—
@@ -203,8 +188,6 @@ Hell, why not? He had nothing to lose now. From the moment he had touched Asgard
 也许那个倦眼男人就是个埃西尔神族祭司，专事搜罗祭品。旁人肯定谁也不敢把飞船降落在阿斯加德上。斯图尔特继续赶路，搜索着空荡的天空，此刻，一种古怪的、无由来的亢奋在他心里滋长起来。至少，死之前，他能见识见识埃西尔神族是什么模样。那见识多半不会愉快，但总有点快意。而倘若他觉得有机会一记铁拳砸进某个埃西尔神族祭司的脸——甚或——那就更有快意了。
 
 见鬼，为什么不能？如今他已一无所有可输。从踏上阿斯加德土地的那一刻起，他反正已经万劫不复。但有一点斯图尔特确信不疑：他不会像只无助的绵羊似地被牵去挨刀。他绝不会不作一场搏斗就死在他们手里。
-
----
 
 ===Original===
 The forest thinned before him. There was a flicker of swift motion far ahead. Stuart froze, his grip tightening on the cudgel, his eyes searching.
@@ -228,8 +211,6 @@ And as the thing poised, a horrible, half-human hesitancy in its stillness, a de
 
 那东西悬停着，静止中带着一种可怖的、近乎人性的迟疑，这时，一声深沉的嗡鸣从它的星心响起。
 
----
-
 ===Original===
 Star-points shook and quivered to the sound. Again it came—deeper, more menacing.
 
@@ -243,8 +224,6 @@ Was this one of the—Watchers? Was this one of them?
 是在质问！
 
 这就是——守望者之一？这就是他们中的一个？
-
----
 
 ===Original===
 Abruptly its hesitancy vanished; it swept down upon Stuart. Instinctively he swung his cudgel in a smashing blow that sent him reeling forward—for there was no resistance. The star-creature was as intangible as air.
@@ -264,8 +243,6 @@ The humming rose again—ominously triumphant.
 
 嗡鸣再度升高——带着不祥的得意。
 
----
-
 ===Original===
 Cursing, Stuart staggered forward. The star-cloak stayed. He tried to grip it somewhere, to wrench it free, but he could not. The thousands of tiny eyes raced past him, glittering with alien ecstasy, shining brighter and ever brighter as they fed.
 
@@ -284,8 +261,6 @@ The heart of the Watcher. Crush the heart!
 
 守望者的心。捏碎那颗心！
 
----
-
 ===Original===
 The words crashed like deep thunder in his brain. Had someone spoken them—? No … for, with the command, had come a message as well. As though a thought had spoken within his mind, a telepathic warning from—where?
 
@@ -303,8 +278,6 @@ The humming rose to a shrill scream … frightened … warning.
 他伸手……那核心倏地闪开……他凭着两条冻得半僵的腿踉跄前扑，感到脚下一块石头翻了。他扑倒的同时，一只手攥住了什么温热而活着的东西，它在他掌心里疯狂地搏动。
 
 嗡鸣拔高成一声尖啸……惊惶……警告。
-
----
 
 ===Original===
 Stuart tightened his grip. He lay motionless, his eyes closed. But all around him he could feel the icy tendrils of the star-thing lashing at him, drinking his human warmth, probing with avid fingers at his brain.
@@ -328,8 +301,6 @@ In Stuart’s hand was—nothing.
 
 斯图尔特手心里——空无一物。
 
----
-
 ===Original===
 He opened his eyes. The dazzling glitter of star-points had vanished. Only the forest, with its purple shadows, lay empty and silent around him.
 
@@ -348,8 +319,6 @@ What voice had spoken in his brain? There had been an odd, impossible familiarit
 
 是什么声音在他脑中说话？此刻回想起来，那个——那个心智的声音，带着一种古怪的、不该有的熟稔。在什么地方，他听过它，感知过它。
 
----
-
 ===Original===
 That gap in his memory—
 
@@ -367,8 +336,6 @@ It was impossible. It was dangerous. But—certainly—no more dangerous than su
 他迟疑地迈出一步——又一步。每一步，都有一股古怪的、无由来的信心灌进他身体。仿佛他心智中某道壁垒坍塌了，放一股骄傲抗争的奇异洪流奔涌而入。
 
 这不可能。这很危险。但——无疑——总不比俯首帖耳守在阿斯加德、等下一个守望者来毁灭他更危险。倘若传说可信，这地方还有比星光守望者更可怕的东西。
-
----
 
 ===Original===
 He went on, the curious tide of defiance rising higher and ever higher in his blood. It was a strangely intoxicating sense of—of pure, crazy self-confidence such as no man should rightfully have felt on this haunted asteroid.

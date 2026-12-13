@@ -22,7 +22,7 @@ And so the authors chose the incident which forms the basis of this play. In the
 The historical record on which the play is founded can be seen by any student who is so far interested, by applying to the Lenox Library in New York. It is known as the “Reynolds Pamphlet” and is the document written by Alexander Hamilton himself.
 
 ===Chinese===
-本剧所依据的那份史料，凡有兴趣的读者均可向纽约的伦诺克斯图书馆申请查阅。它就是世称「雷诺兹小册子」的文献，出自亚历山大·汉密尔顿本人手笔。
+本剧所依据的那份史料，凡有兴趣的读者均可向纽约的伦诺克斯图书馆申请查阅。它就是世称《雷诺兹小册子》的文献，出自亚历山大·汉密尔顿本人手笔。
 
 ===Original===
 The play keeps very close to history. The main incidents are, in all essential details, historically correct. It has been necessary to take some few liberties but these are of minor importance. The dialogue is not written precisely as it might have been spoken at the end of the eighteenth century. The authors believed that a slavish attempt to eliminate all words and phrases that were probably not in vogue at the time would result in many instances in tedious phraseology and a certain artificiality, which they particularly desired to avoid. They have however endeavored on the whole to maintain the atmosphere of the period.

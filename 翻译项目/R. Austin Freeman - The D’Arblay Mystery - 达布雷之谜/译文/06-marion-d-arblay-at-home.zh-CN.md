@@ -94,7 +94,7 @@ I looked at Miss D’Arblay in consternation. “What wretches?” I asked.
 “It was really rather a terrifying experience,” said Miss D’Arblay; “and most mysterious. You know Southwood Lane and the long, steep hill at the bottom of it?” I nodded, and she continued: “I have been going down to the studio every day on my bicycle, just to tidy up, and, of course, I went by Southwood Lane. It is really the only way. But I always put on the brake at the top of the hill and go down quite slowly because of the crossroads at the bottom. Well, three days ago I started as usual and ran down the Lane pretty fast until I got on the hill. Then I put on the brake; and I could feel at once that it wasn’t working.”
 
 ===Chinese===
-“那真是一场吓人的遭遇，”达布雷小姐说，“而且蹊跷极了。你晓得南伍德巷（Southwood Lane），还有巷子尽头那条又长又陡的坡道吧？”我点了点头，她便接着说：“这些天我每天骑车下去到画室，只为收拾归置一番，自然每次都走南伍德巷。那实在是唯一的走法。不过一到坡顶我总先捏上闸，慢慢悠悠地下去，因为坡底是个十字路口。喏，三天前我照常出发，顺着巷子骑得挺快，一直到了坡顶。这时我捏上闸——立刻就觉出闸不管用了。”
+“那真是一场吓人的遭遇，”达布雷小姐说，“而且蹊跷极了。你晓得索斯伍德巷（Southwood Lane），还有巷子尽头那条又长又陡的坡道吧？”我点了点头，她便接着说：“这些天我每天骑车下去到画室，只为收拾归置一番，自然每次都走索斯伍德巷。那实在是唯一的走法。不过一到坡顶我总先捏上闸，慢慢悠悠地下去，因为坡底是个十字路口。喏，三天前我照常出发，顺着巷子骑得挺快，一直到了坡顶。这时我捏上闸——立刻就觉出闸不管用了。”
 
 ===Original===
 “Has your bicycle only one brake?” I asked.
@@ -112,7 +112,7 @@ I looked at Miss D’Arblay in consternation. “What wretches?” I asked.
 “However, mercifully the Archway Road was clear when I flew across it, and I steered to run on down Muswell Hill Road, which is nearly in a line with the lane. But suddenly I saw a steam roller and a heavy cart, side by side and taking up the whole of the road. There was no room to pass. The only possible thing was to swerve round, if I could, into Wood Lane. And I just managed it. But Wood Lane is pretty steep, and I flew down it faster than ever. That nearly broke down my nerve; for at the bottom of the lane is the wood﻿—the horrible wood that I can never even think of without a shudder. And there I seemed to be rushing towards it to my death.”
 
 ===Chinese===
-“所幸的是，我飞掠过阿奇韦路时路上空空荡荡，我便把定方向，顺着和巷子几乎连成一线的马斯韦尔山路（Muswell Hill Road）继续往下冲。可冷不丁地，我看见一辆蒸汽压路机和一辆重载货车并排而行，占满了整条路。没有一点可穿的空隙。唯一的指望，就是若还来得及，拐进伍德巷（Wood Lane）去。我总算勉强拐了进去。可伍德巷也陡得很，我顺着它冲得比先前更快。这几乎把我的胆气吓破了；因为巷子的尽头就是那片树林——那片可怖的树林，我如今连想一想都要打个寒噤。而我那时似乎正朝着它、朝着我的死亡飞冲过去。
+“所幸的是，我飞掠过阿奇韦路时路上空空荡荡，我便把定方向，顺着和巷子几乎连成一线的马斯韦尔山路（Muswell Hill Road）继续往下冲。可冷不丁地，我看见一辆蒸汽压路机和一辆重载货车并排而行，占满了整条路。没有一点可穿的空隙。唯一的指望，就是若还来得及，拐进木巷（Wood Lane）去。我总算勉强拐了进去。可木巷也陡得很，我顺着它冲得比先前更快。这几乎把我的胆气吓破了；因为巷子的尽头就是那片树林——那片可怖的树林，我如今连想一想都要打个寒噤。而我那时似乎正朝着它、朝着我的死亡飞冲过去。”
 
 ===Original===
 She paused and drew a deep breath, and her hand shook so that the cup which it held rattled in the saucer.
@@ -214,7 +214,7 @@ Miss Boler sniffed. “Looks to me more like deliberate malice,” said she.
 “I hope you will,” said Miss Boler; and this closed the topic so far as conversation went, though I suspect that, in the interval of silence that followed, we all continued to pursue it in our thoughts. And to all of us, doubtless, the mention of Churchyard Bottom Wood had awakened memories of that fatal morning when the pool gave up its dead. No reference to the tragedy had yet been made, but it was inevitable that the thoughts which were at the back of all our minds should sooner or later come to the surface. They were, in fact, brought there by me, though unintentionally; for, as I sat at the table, my eyes had strayed more than once to a bust﻿—or rather a head, for there were no shoulders﻿—which occupied the centre of the mantelpiece. It was apparently of lead, and was a portrait, and a very good one, of Miss D’Arblay’s father. At the first glance I had recognized the face which I had first seen through the water of the pool. Miss D’Arblay, who was sitting facing it, caught my glance, and said: “You are looking at that head of my dear father. I suppose you recognized it?”
 
 ===Chinese===
-“希望你说到做到，”博勒小姐说；话到这儿，这个话题便算谈完了——不过我疑心，在随后那段沉默里，我们三人仍在各自心里把它琢磨下去。而且，教堂墓场林（Churchyard Bottom Wood）这名字一被提起，无疑唤醒了我们每个人对那个致命早晨的记忆——那一天，池水交出了它怀抱的死者。悲剧本身还没有人提及只字，可压在我们所有人心底的念头迟早要浮上表面，这是免不了的。而事实上，把它带上表面的正是我，尽管并非有意；因为我坐在桌旁，目光已不止一次溜到一座半身像上——说得更确切些是一颗头像，因为它没有双肩——那像端踞在壁炉架的正中。它看来是铅制的，是一件肖像，而且是件上好的肖像，塑的是达布雷小姐的父亲。我一眼就认出了那张脸——我最初是在池水里看见它的。达布雷小姐正坐在头像对面，撞见我的目光，便说：“你在瞧我亲爱的父亲的这颗头像。我想你认出它了吧？”
+“希望你说到做到，”博勒小姐说；话到这儿，这个话题便算谈完了——不过我疑心，在随后那段沉默里，我们三人仍在各自心里把它琢磨下去。而且，教堂洼林（Churchyard Bottom Wood）这名字一被提起，无疑唤醒了我们每个人对那个致命早晨的记忆——那一天，池水交出了它怀抱的死者。悲剧本身还没有人提及只字，可压在我们所有人心底的念头迟早要浮上表面，这是免不了的。而事实上，把它带上表面的正是我，尽管并非有意；因为我坐在桌旁，目光已不止一次溜到一座半身像上——说得更确切些是一颗头像，因为它没有双肩——那像端踞在壁炉架的正中。它看来是铅制的，是一件肖像，而且是件上好的肖像，塑的是达布雷小姐的父亲。我一眼就认出了那张脸——我最初是在池水里看见它的。达布雷小姐正坐在头像对面，撞见我的目光，便说：“你在瞧我亲爱的父亲的这颗头像。我想你认出它了吧？”
 
 ===Original===
 “Yes, instantly. I should take it to be an excellent likeness.”

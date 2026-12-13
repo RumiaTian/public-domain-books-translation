@@ -30,7 +30,7 @@ Grant Russell relaxed. Ordinarily he would have been scared to death to be withi
 Grant rubbed his eyes and stretched. How wonderful sleep could be! For six weeks he had been in the swamp where he never had dared to take off his diving-suit even when he was resting on a clump of floating grass, for fear it would suddenly sink and drop him into a hundred feet of brown water; six weeks walking through mud sometimes over his head, with the brown, infested water above that; six weeks pitting all his swamp lore against sudden death in a thousand forms, with only the light gravity of Venus to aid him, and his indomitable determination to keep him going. But now he felt like a million.
 
 ===Chinese===
-几小时后，一声尖啸把他惊醒。他翻了个身，瞬间清醒——过去这几个月里，他的耳朵和眼睛一样多次救过他的命。他在高空锁定了一只来自酸海（Acid Sea）的食人飞鱼。它已经收拢巨翼，俯冲下来。
+几小时后，一声尖啸把他惊醒。他翻了个身，瞬间清醒——过去这几个月里，他的耳朵和眼睛一样多次救过他的命。他在高空锁定了一只来自酸海（Acid Sea）的食人飞鱼。它已摆出俯冲之势展开巨翼。
 
 他举起热枪（heat-gun），开了一枪，看见羽毛爆出蓝色火焰，看见它坠落；然后他翻个身，继续睡。连它沉重的身躯砸在沙地上的闷响都没惊动他，可一小时后他听见另一种警告——一种粗厉的摩擦声——透过古老沼泽的恶臭，他闻到了一股意味着危险的腥臭味。
 
@@ -116,7 +116,7 @@ But where could he hide the stones? There was too much continual volcanic subter
 The only real solution was to have somebody else keep them for a while, Grant thought, and that was a discouraging thought, for whom could he trust in The Pass even if he could reach them? For that matter, who in The Pass would risk his life to help out Grant Russell, the Hard-Luck Man of the Swamp?
 
 ===Chinese===
-穿越沼泽的漫长旅途上，格兰特把这事琢磨了许多遍，但他更愁的是：在雷加抓住他之前，如何处置自己的石头。他当然得用欺骗。可怎么骗？要是能把石头藏在某处，他就能空手进关口，装出往常那种倒霉相。然后他可以去见木星星人（Jovian）销赃人涅茨（Netse），谈一笔保护交易。他得让出一半，但这是最省事的脱身法——因为只要涅茨先到，雷加就不会插手。
+穿越沼泽的漫长旅途上，格兰特把这事琢磨了许多遍，但他更愁的是：在雷加抓住他之前，如何处置自己的石头。他当然得用欺骗。可怎么骗？要是能把石头藏在某处，他就能空手进关口，装出往常那种倒霉相。然后他可以去见木星人（Jovian）销赃人涅茨（Netse），谈一笔保护交易。他得让出一半，但这是最省事的脱身法——因为只要涅茨先到，雷加就不会插手。
 
 可他能把石头藏哪儿？沼泽里地下的火山活动持续不断，而金星本就少得可怜的旱地上，任何藏匿处都称不上永久。今天结实着，明天就可能被地震吞掉。
 
@@ -186,7 +186,7 @@ Grant’s throat was dry. He knew what that meant. Nobody who knew Hard-Luck Rus
 The kid stared at the diving-suit in Grant’s hand, stared at Grant’s face with a sharp, penetrating, unashamed inquisitiveness that made Grant use all of his willpower to stare back. The kid suddenly disappeared.
 
 ===Chinese===
-他到达关口时天已经黑了，这座阴森的城市里，他曾见过有人为一张二十块的钞票送命，见过姑娘被摆上柜台五十块卖掉。他清楚不能径直去找涅茨，因为那木星星人和天王星人在地下世界有种互相割喉的伙伴关系，格兰特虽确信涅茨会为多分一杯羹而直接帮他，但也明白涅茨不愿做得太露骨。
+他到达关口时天已经黑了，这座阴森的城市里，他曾见过有人为一张二十块的钞票送命，见过姑娘被摆上柜台五十块卖掉。他清楚不能径直去找涅茨，因为那木星人和天王星人在地下世界有种互相割喉的伙伴关系，格兰特虽确信涅茨会为多分一杯羹而直接帮他，但也明白涅茨不愿做得太露骨。
 
 于是肩上扛设备扛得酸痛的格兰特，拐进了钍大街（Thorium Avenue），朝内莉公寓（Nellie’s Boarding House）走去。可他在头一盏路灯下就被一个脏兮兮的男孩拦住了。这值得注意，因为这男孩是个地球人。关口里地球人不多。
 
@@ -222,7 +222,7 @@ She collected. He took his diving-suit to the room. He didn’t like the smell o
 
 「一块，」内莉的叶子说，「先付。」
 
-她收了钱。他把潜水服拎进房间。他不喜欢卷心菜和大蒜的气味，氯气味又浓得呛得他几乎喘不过气。一定是楼上二层有个土星星人（Saturnian）在腌虫子。他坐下。他饿得要命，但在理出头绪之前不想出门。他想，第一件事也许是去见涅茨。
+她收了钱。他把潜水服拎进房间。他不喜欢卷心菜和大蒜的气味，氯气味又浓得呛得他几乎喘不过气。一定是楼上二层有个土星人（Saturnian）在腌虫子。他坐下。他饿得要命，但在理出头绪之前不想出门。他想，第一件事也许是去见涅茨。
 
 ===Original===
 From the sounds he thought the two girls across the hall were getting ready to go out. He lay down on the bed to rest.
@@ -258,7 +258,7 @@ They got out of the elevator in a rock cavern and walked a hundred feet. They pa
 
 那么，这里就是雷加的总部了。天王星人受不了哪怕一小会儿的辐射。天王星上几乎没有辐射，所以金星——凭借厚重的云层过滤阳光——是少数能让天王星人居住的行星之一。即便如此，金星上的天王星人出于对阳光的本能恐惧（阳光通常意味着辐射），更愿待在地下。也许那样更像他们的母星，因为他们在天王星上也是住在地下的。
 
-他们在一片岩洞里出了电梯，走了一百英尺。他们经过两个守卫，穿过一扇钢门。他们进了一间大屋，由红色灯泡昏暗地照着。巨人不喜欢这昏暗，也不喜欢这气味。他努力想看清。
+他们在一片岩洞里出了电梯，走了一百英尺。他们经过两个守卫，穿过一扇钢门。他们进了一间大屋，由红色灯泡昏暗地照着。格兰特不喜欢这昏暗，也不喜欢这气味。他努力想看清。
 
 「他就是，」那男人说。
 
@@ -325,9 +325,9 @@ The square of sidewalk dropped. Grant walked between X-ray scanners and remember
 
 灯灭了。那海王星人来到格兰特身边。格兰特感到皮革般的皮肤贴上他的手。他们把他架上去，踢到了街上。
 
-格兰特晕头转向地站起来。他得赶紧去见木星星人涅茨。涅茨一旦得知雷加已经威胁过他，会索要天价，但三分之一的 钱 也聊胜于无。而且他清楚被雷加跟踪意味着什么。来自任何星球的生物，被雷加追猎之后还能神志清醒回来的，一个都没有。大多数根本回不来。
+格兰特晕头转向地站起来。他得赶紧去见木星人涅茨。涅茨一旦得知雷加已经威胁过他，会索要天价，但三分之一的钱也聊胜于无。而且他清楚被雷加跟踪意味着什么。来自任何星球的生物，被雷加追猎之后还能神志清醒回来的，一个都没有。大多数根本回不来。
 
-他在锔大街（Curium Avenue）那家大珠宝行停下。他看到此刻已是凌晨近一点，珠宝店当然关着，可他知道涅茨很少睡觉，而这位木星星人夜里的生意多半比白天还多。他按下夜间按钮，等着。
+他在锔大街（Curium Avenue）那家大珠宝行停下。他看到此刻已是凌晨近一点，珠宝店当然关着，可他知道涅茨很少睡觉，而这位木星人夜里的生意多半比白天还多。他按下夜间按钮，等着。
 
 一方块人行道沉了下去。格兰特从X光扫描仪之间走过，记得交存热枪。一个地球人迎上他，带他上一道长自动扶梯。他们进了一间灯光明亮、挂着华美挂毯和金色帷幔的屋子。那人把格兰特领到屋子中央的一只底座前。灯灭了，漆黑一片。
 
@@ -344,9 +344,9 @@ Grant, inordinately ill at ease, fumbled in his watch-pocket. It was incredible 
 
 ===Chinese===
 
-接着，底座上骤然现出一个透明穹顶，只有小鱼缸大小。它由底部的紫外线照亮。穹顶中央，一只金小球用一根铂金丝悬挂着，球上停着一只小小的蝴蝶——木星星人涅茨。涅茨绕着球踱步时翅膀缓缓扇动，紫光勾勒出他翅膀上精致的绿色发光纹路。格兰特不由自主地退后一步。
+接着，底座上骤然现出一个透明穹顶，只有小鱼缸大小。它由底部的紫外线照亮。穹顶中央，一只金小球用一根铂金丝悬挂着，球上停着一只小小的蝴蝶——木星人涅茨。涅茨绕着球踱步时翅膀缓缓扇动，紫光勾勒出他翅膀上精致的绿色发光纹路。格兰特不由自主地退后一步。
 
-响起几声尖啸般的字词，格兰特意识到它们来自扬声器和扩音系统。他知道那只保护木星星人的穹顶几乎坚不可摧。「你想见我？」翅膀缓缓地来回扇动。每只翅膀中央都有一个紫色斑点，像只眼睛。
+响起几声尖啸般的字词，格兰特意识到它们来自扬声器和扩音系统。他知道那只保护木星人的穹顶几乎坚不可摧。「你想见我？」翅膀缓缓地来回扇动。每只翅膀中央都有一个紫色斑点，像只眼睛。
 
 格兰特哽了一下。「是的。我——我有东西要给您看。我需要您的帮助。」他暗自琢磨那些紫斑到底是不是眼睛。
 
@@ -383,7 +383,7 @@ His escort looked at him, opened his mouth, and showed Grant he was tongueless. 
 
 「你刚从红熔岩山脉回来，」尖啸的嗓音说，「你找到了几对？」
 
-格兰特盯着那蝴蝶。有人说木星星人能读心。格兰特心里没底。然后他决定实话实说。「十六对。」
+格兰特盯着那蝴蝶。有人说木星人能读心。格兰特心里没底。然后他决定实话实说。「十六对。」
 
 涅茨的翅膀停了一分钟。「你要我做什么？」
 

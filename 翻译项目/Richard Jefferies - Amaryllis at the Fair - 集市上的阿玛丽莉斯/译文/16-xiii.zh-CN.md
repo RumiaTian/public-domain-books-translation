@@ -1,4 +1,4 @@
-## XIII
+## XIII / 第十三章
 
 ===Original===
 To one, as it were, in the gallery, it was a delight to see her; her sweet cheeks, fresh as the dawn, reddening with suppressed indignation; her young brow bent; her eyes cast down—don't you think for a moment she would deign to look at them—pride in her heart, and resolute determination to fight for her dear father and mother.
@@ -10,7 +10,7 @@ To one, as it were, in the gallery, it was a delight to see her; her sweet cheek
 But she felt as she sat so unconcerned that there was a crack in her boot unmended, and it seemed as if everyone could see it though under the solid table. She had not had a really sound pair of boots for many, many months; they could not afford her a new pair at home, and the stupid shoemaker, "Established 1697," was such a time repairing her others.
 
 ===Chinese===
-但她安坐时感到自己靴子上有一道裂口还没补上，尽管被厚实的桌子挡着，似乎每个人都看得见。她已经好多好多个月没有穿过一双真正完好的靴子了；家里给她买不起新的，那个"创立于1697年"的笨鞋匠修她另一双靴子修了那么久。
+但她安坐时感到自己靴子上有一道裂口还没补上，尽管被厚实的桌子挡着，似乎每个人都看得见。她已经好多好多个月没有穿过一双真正完好的靴子了；家里给她买不起新的，那个“创立于1697年”的笨鞋匠修她另一双靴子修了那么久。
 
 ===Original===
 She would not look at them, but she knew that they were all dressed better than she was; there were some of them very poor, and very vulgar, too, but they were all dressed better than her, and without a doubt had sound boots on their feet.
@@ -40,7 +40,7 @@ But as time went on, and the dinner was nearly over—she had scarcely eaten any
 The Flamma blood would have liked to have swept the whole company over a precipice into the Red Sea as the herd of swine in old time. It was either the Red Sea or somewhere; geography is of no consequence.
 
 ===Chinese===
-弗拉玛的血液恨不得把在座所有人扫下悬崖坠入红海，就像古时候那群猪一样。要么是红海，要么是别的什么地方；地理无关紧要。
+弗拉玛的血液恨不得把在座所有人扫下悬崖坠入红海，就像古时候那群猪一样。要么是红海，要么是别的什么地方；地理无关紧要——正所谓“西班牙是座岛，就在摩洛哥近旁，埃及与丹吉尔之间”。
 
 ===Original===
 The Flamma blood would have liked to have seen them all poisoned and dying on their seats.
@@ -58,7 +58,7 @@ The Flamma blood would have been glad to stick a knife into each of them—only 
 And for once Amaryllis did not check it, and did not say to herself, "I *will* not be a Flamma."
 
 ===Chinese===
-这一次阿玛丽莉斯没有克制自己，没有对自己说"我*绝不*做弗拉玛家的人"。
+这一次阿玛丽莉斯没有克制自己，没有对自己说“我*绝不*做弗拉玛家的人”。
 
 ===Original===
 Towards the end of the tedious banquet the word was passed round that everyone was to sit still, as Grandfather Iden was coming to look at his descendants.
@@ -70,13 +70,13 @@ Towards the end of the tedious banquet the word was passed round that everyone w
 There was not the least fear of any of them stirring, for they well knew his custom—to walk round, and speak a few words to everyone in turn, and to put a new golden sovereign into their hands. Thirty-two sovereigns it was in all—one for each—but the thirty-third was always a spade-guinea, which was presented to the individual who had best pleased him during the year.
 
 ===Chinese===
-根本不用担心有人会动，因为他们对他的习惯了如指掌——他会绕着走一圈，依次跟每个人说几句话，然后往他们手里放一枚崭新的金索维林。总共三十二枚索维林，每人一枚，但第三十三枚总是一枚铲形基尼（spade-guinea），奖给那一年最令他满意的那个人。
+根本不用担心有人会动，因为他们对他的习惯了如指掌——他会绕着走一圈，依次跟每个人说几句话，然后往他们手里放一枚崭新的金索维林。总共三十二枚索维林，每人一枚，但第三十三枚总是一枚铲形几尼（spade-guinea），奖给那一年最令他满意的那个人。
 
 ===Original===
 A genial sort of custom, no doubt, but fancy the emulation and the heartburning over the spade-guinea! For the fortunate winner usually considered himself the nearest to the Will.
 
 ===Chinese===
-这习俗确实称得上和蔼可亲，但你且想想为了那枚铲形基尼而生出的竞争和嫉恨吧！因为幸运的赢家通常自以为最接近遗嘱的受益人选。
+这习俗确实称得上和蔼可亲，但你且想想为了那枚铲形几尼而生出的竞争和嫉恨吧！因为幸运的赢家通常自以为最接近遗嘱的受益人选。
 
 ===Original===
 Amaryllis' cheeks began to burn at the thought that she should have to take his horrible money. A hideous old monster he was to her at that moment—not that he had done anything to her personally—but he left her dear father to be worried out of his life by petty tradesmen, and her dear mother to go without a pair of decent boots, while he made this pompous distribution among these wretches. The hideous old monster!
@@ -148,19 +148,19 @@ The crowd of relations were in doubt as to whether they should rejoice, whether 
 The Flamma blood was up too much in Amaryllis for her to feel pity for him as she would have done in any other mood; she hated him all the more; he was rich, the five-shilling fare was nothing to him, he could hire a fly from the "Lamb Inn," and drive over and make friends with her father in half an hour. Groaning there—the hideous old monster! and her mother without a decent pair of boots.
 
 ===Chinese===
-阿玛丽莉斯的弗拉玛血性此刻太强烈了，她无法像在其他情绪下那样怜悯他；她反而更加憎恨他；他那么有钱，五先令的宴席费对他不算什么，他完全可以从"羔羊旅馆"（Lamb Inn）雇辆马车，半小时内就过来和她父亲言归于好。却坐在那里呻吟——这个可怕的老怪物！而她的母亲连一双体面的靴子都没有。
+阿玛丽莉斯的弗拉玛血性此刻太强烈了，她无法像在其他情绪下那样怜悯他；她反而更加憎恨他；他那么有钱，五先令的车费对他不算什么，他完全可以从“羔羊旅馆”（Lamb Inn）雇辆马车，半小时内就过来和她父亲言归于好。却坐在那里呻吟——这个可怕的老怪物！而她的母亲连一双体面的靴子都没有。
 
 ===Original===
 In a moment or two Grandfather Iden recovered himself, and continued the distribution, and by-and-by Amaryllis felt him approach her chair. She did not even turn to look at him, so he took her hand, and placed two coins in it, saying in his most gracious way that the sovereign was for her father, and the guinea—the spade-guinea—for herself. She muttered something—she knew not what—she could but just restrain herself from throwing the money on the floor.
 
 ===Chinese===
-片刻之后，艾登爷爷缓过神来，继续分发礼物。不久，阿玛丽莉斯感到他走近了她的椅子。她甚至没有转头看他，于是他拉起她的手，往里面放了两枚硬币，用最亲切的口吻说，索维林是给她父亲的，而基尼——那枚铲形基尼——是给她的。她喃喃说了些什么——自己也不知道说了什么——只是勉强克制住没把钱扔到地上。
+片刻之后，艾登爷爷缓过神来，继续分发礼物。不久，阿玛丽莉斯感到他走近了她的椅子。她甚至没有转头看他，于是他拉起她的手，往里面放了两枚硬币，用最亲切的口吻说，索维林是给她父亲的，而几尼——那枚铲形几尼——是给她的。她喃喃说了些什么——自己也不知道说了什么——只是勉强克制住没把钱扔到地上。
 
 ===Original===
 It was known in a moment that Amaryllis had the guinea. Conceive the horror, the hatred, the dread of the crowd of sycophants! That the Heiress Apparent should be the favourite!
 
 ===Chinese===
-消息立刻传开了：阿玛丽莉斯拿到了基尼。想想那群谄媚之徒的惊恐、憎恨和惶惧吧！法定继承人竟然是最受宠的那一个！
+消息立刻传开了：阿玛丽莉斯拿到了几尼。想想那群谄媚之徒的惊恐、憎恨和惶惧吧！法定继承人竟然是最受宠的那一个！
 
 ===Original===
 Yet more. Half-an-hour later, just after they had all got upstairs into the great drawing-room, and some were officiously and reverently admiring the peacock-feather in the screen, and some looking out of the bow window at the fair, there came a message for Amaryllis to put on her hat and go for a walk with her grandfather.
@@ -178,40 +178,40 @@ There was not one among all the crowd in the drawing-room who had ever been invi
 Three days ago at home, if anyone had told Amaryllis that she would be singled out in this way, first to receive the Iden medal—the spade-guinea stamp of approval—and then, above all things, to be honoured by walking out with this "almighty" grandfather, how delighted she would have been at the thought of the triumph!
 
 ===Chinese===
-三天前在家里，若有人告诉阿玛丽莉斯她会被这样特别对待——先获颁艾登勋章，也就是那枚铲形基尼的认可印记，然后最重要的是，被荣幸地邀请与这位"万能"的祖父一同散步，想到这份荣耀她该有多么欣喜若狂！
+三天前在家里，若有人告诉阿玛丽莉斯她会被这样特别对待——先获颁艾登勋章，也就是那枚铲形几尼的认可印记，然后最重要的是，被荣幸地邀请与这位“万能”的祖父一同散步，想到这份荣耀她该有多么欣喜若狂！
 
 ===Original===
 But now it was just the reverse. Triumph over these people—pah! a triumph over rats and flies or some such creatures. She actually felt lowered in her own esteem by being noticed at all among them. Honoured by this old horror—she revolted at it. *He* honour her with his approval—she hated him.
 
 ===Chinese===
-但现在恰恰相反。对这些人的胜利——呸！不过是战胜老鼠苍蝇之类的东西罢了。被他们注意到反而让她觉得自尊受损。被这个老怪物"荣幸"地看待——她对此深感厌恶。*他*用他的认可来"荣幸"她——她恨他。
+但现在恰恰相反。对这些人的胜利——呸！不过是战胜老鼠苍蝇之类的东西罢了。被他们注意到反而让她觉得自尊受损。被这个老怪物“荣幸”地看待——她对此深感厌恶。*他*用他的认可来“荣幸”她——她恨他。
 
 ===Original===
 The other day a travelling piano was wheeled through Coombe and set up a tune in that lonesome spot. Though it was but a mechanical piece of music, with the cogs as it were of the mechanism well marked by the thump, thump, it seemed to cheer the place—till she went out to the gate to look at the Italian woman who danced about while the grinding was done, and saw that she had a sound pair of boots on. That very morning her mother in crossing the road had set the Flamma rheumatism shooting in her bones, for the dampness of the mud came through the crack in her boot.
 
 ===Chinese===
-前几天，一架旅行钢琴被推过库姆（Coombe），在那荒凉的地方奏起了一曲。虽然不过是机械演奏，齿轮转动时发出的咚咚声清晰可辨，却似乎给那地方添了几分生气——直到她出门去大门边看那个在磨坊边跳舞的意大利女人，发现她脚上穿着一双完好的靴子。就在那天早上，她母亲过马路时，靴子裂缝让湿泥渗了进去，引发了弗拉玛家族的风湿老毛病，痛入骨髓。
+前几天，一架旅行钢琴被推过库姆（Coombe），在那荒凉的地方奏起了一曲。虽然不过是机械演奏，齿轮转动时发出的咚咚声清晰可辨，却似乎给那地方添了几分生气——直到她出门去大门边看那个在一旁摇着琴时便跳舞的意大利女人，发现她脚上穿着一双完好的靴子。就在那天早上，她母亲过马路时，靴子裂缝让湿泥渗了进去，引发了弗拉玛家族的风湿老毛病，痛入骨髓。
 
 ===Original===
 This miserable old Iden Pacha thought to honour her while he let her mother walk about with her stocking on the wet ground!
 
 ===Chinese===
-这个可恶的老艾登帕夏竟想用他的"荣幸"来抬举她，却任由她母亲穿着湿透的袜子在泥地上走路！
+这个可恶的老艾登帕夏竟想用他的“荣幸”来抬举她，却任由她母亲穿着湿透的袜子在泥地上走路！
 
 ===Original===
 The Flamma blood was up in her veins—what did she care for guineas!
 
 ===Chinese===
-弗拉玛的血液在她血管里沸腾——她才不在乎什么基尼！
+弗拉玛的血液在她血管里沸腾——她才不在乎什么几尼！
 
 ===Original===
 As she was putting her hat on in the bedroom before the glass she looked round to see that no one was watching, and then stooped down and put the spade-guinea in the dust of the floor under the dressing-table. She would have none of his hateful money. The sovereign she took care of because it was for her father, and he might buy something useful with it; he wanted a few shillings badly enough.
 
 ===Chinese===
-她在卧室镜子前戴帽子时，环顾四周确认没人注意，然后弯下腰把铲形基尼塞到梳妆台下的地板灰尘里。她才不要他那可恶的钱。索维林她收好了，因为那是给父亲的，他可以用它买些有用的东西；他正缺几先令呢。
+她在卧室镜子前戴帽子时，环顾四周确认没人注意，然后弯下腰把铲形几尼塞到梳妆台下的地板灰尘里。她才不要他那可恶的钱。索维林她收好了，因为那是给父亲的，他可以用它买些有用的东西；他正缺几先令呢。
 
 ===Original===
 So the spade-guinea remained in the dust of the floor for a week or two, till it pleased the housemaid to move the dressing-table to brush away the accumulation, when she found the shining one in the fluff. Being over thirty, she held her tongue, the guinea henceforward travelled down the stream of Time fast enough though silently, but she took the first opportunity of examining the iron box under the Pacha's bed, thinking perhaps there might be a chink in it. And it was curious how for some time afterwards a fit of extraordinary industry prevailed in the house; there was not a table, a chair, or any piece of furniture that was not chivvied about under pretence of polishing. She actually had a day's holiday and a cast-off gown given to her as a reward for her labours.
 
 ===Chinese===
-铲形基尼就这样在地板灰尘里待了一两个星期，直到女仆心血来潮挪开梳妆台清扫积灰，在毛絮中发现了那枚闪闪发亮的基尼。她年过三十，所以守口如瓶，基尼从此在时间的河流中静静流淌，但一有机会她就去检查帕夏床底下的铁盒子，想看看有没有缝隙可趁。说来也怪，此后很长一段时间里，家里突然掀起了一股异常勤快的风气；没有一张桌子、一把椅子或任何一件家具不是以打磨为借口被挪来挪去的。她甚至得到了一天假期和一件旧裙子作为对她辛劳的奖赏。
+铲形几尼就这样在地板灰尘里待了一两个星期，直到女仆心血来潮挪开梳妆台清扫积灰，在毛絮中发现了那枚闪闪发亮的几尼。她年过三十，所以守口如瓶，几尼从此在时间的河流中静静流淌，但一有机会她就去检查帕夏床底下的铁盒子，想看看有没有缝隙可趁。说来也怪，此后很长一段时间里，家里突然掀起了一股异常勤快的风气；没有一张桌子、一把椅子或任何一件家具不是以打磨为借口被挪来挪去的。她甚至得到了一天假期和一件旧裙子作为对她辛劳的奖赏。

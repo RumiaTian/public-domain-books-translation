@@ -50,7 +50,7 @@ Like a gentleman, Slim ignored that thrust. “Tomorrow is the first. I’ve got
 
 「得三百块。你有那么多吗？」
 
-我本想说没有，可斯利姆有一种本事，他把那双深沉、严肃的眼睛往你身上一定，连伸手碰你都给你一种说不出的尊严感。「行吧，」我绝望地说，「坑多大？」
+我本想说没有，可斯利姆有一种本事，他把那双深沉、严肃的眼睛往你身上一定，连伸手借钱都带着一种说不出的体面。「行吧，」我绝望地说，「坑多大？」
 
 「呃，你瞧，是这样的。」我们进了一家药妆店，点了两杯可乐，斯利姆照例抢着付账——他兴许连一包烟都买不起。我让他付了。我有三百零一块钱，一分都不打算动——除了拿一块钱去理发。
 
@@ -172,7 +172,7 @@ We had two of those gadgets made and then we tilted the reducing stall a little.
 
 第二天斯利姆解决了这个问题，他在趾踵棒上接了一段长长的煤气管，再把棒子缩短了不少。第二天我们还雇了两个人在楼上干活。第三天我们做了个小装置，把车的前轮往上一滚，就能把车拉到任何地方。从那时起我们才算喘过气来。之前的法子太苦了。我不知道斯利姆是怎么撑下来的；要不是我整夏在麦田里干过活，早累趴下了。
 
-我们做了两个那样的装置，然后把压缩隔间稍稍倾斜了一点。车进去之后，我们用一根两寸见方的木条抵住车轮，再缩小，抽出木条，让车滚到装置上拖走。我们按大约四英尺的间距把它们一排排码在水泥地上。等人回来取车，我们就得用撬棍把车撬回到装置上，再推回隔间。
+我们做了两个那样的装置，然后把压缩隔间稍稍倾斜了一点。车进去之后，我们用一根二乘四英寸的木条抵住车轮，再缩小，抽出木条，让车滚到装置上拖走。我们按大约四英尺的间距把它们一排排码在水泥地上。等人回来取车，我们就得用撬棍把车撬回到装置上，再推回隔间。
 
 ===Original===
 The second week we had two stalls, one reducing and one expanding, and Slim was talking of having a new sloping floor put in to help in handling. By that time we were handling two thousand cars a day; you can do your own arithmetic.

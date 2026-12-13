@@ -88,7 +88,7 @@ He melted away, a broken man. Archie was not sorry to see him go. Reggie was a g
 
 他销声匿迹了，一个垮掉了的人。他这一走，阿奇并不惋惜。雷吉是个好小伙子，只是在这场重逢里，他毫无疑问会是多余的一位。
 
-「我提议咱们上环球大饭店（Cosmopolis）去，」他说着，引着新找到的朋友穿过人群，「那儿的吃吃喝喝不算差，而且账单我可以签——如今这年月，这可不是个小便利。」
+「我提议咱们上环球大饭店（Cosmopolis）去，」他说着，引着新找到的朋友穿过人群，「那儿的吃草与灌酒不算差，而且账单我可以签——如今这年月，这可不是个小便利。」
 
 ===Original===
 The Sausage Chappie chuckled amusedly.

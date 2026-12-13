@@ -342,7 +342,7 @@ Then they turned to the five other little girls, who still sat like marble figur
 When they got to the opening in the forest, they saw that the sun was shining brightly, so that four or five hours had passed since Siegfrid had burnt the shoes, although it had seemed much less.
 
 ===Chinese===
-他们走到森林的洞口，只见太阳已经明晃晃地照着——烧鞋到现在，原来已经过去四五个钟头了，虽然他们觉得没那么久。
+他们走到森林的洞口，只见太阳已经明晃晃地照着——自从齐格弗里德烧了那些鞋到现在，原来已经过去四五个钟头了，虽然他们觉得没那么久。
 
 ===Original===
 He helped all the children out of the hole, and then jumped out himself, but no sooner were his feet again upon the grass than the sandals fell from them and crumbled to bits, as if they too had been burnt to ashes, and at the same moment the hole in the ground closed up, and no mark was left where it had been.
@@ -414,13 +414,13 @@ And the old man answered as usual﻿—
 As the miller took up some of the boots to choose a pair, he looked at the old man and said, “Why, friend, what’s wrong? Are you ill? You have grown very pale and thin in the night.”
 
 ===Chinese===
-磨坊主拿起几双靴子挑拣，看看老头，说：“咦，朋友，你怎么了？病了吗？一夜之间，你变得又白又瘦啊。”
+磨坊主拿起几双靴子挑拣，看看老头，说：“咦，朋友，你怎么了？病了吗？一夜之间，你变得脸色苍白、消瘦了许多啊。”
 
 ===Original===
 But the old man said nothing, and the miller chose a pair of boots which he thought likely to fit, and put them on. But no sooner were they on his feet than they crumbled and fell to pieces as if they had been burnt to ashes. At this the miller stared, but the little old man turned paler than before, and he began to shake with fear.
 
 ===Chinese===
-老头一言不发。磨坊主挑了一双觉得合脚的靴子穿上，可靴子刚上脚，就酥了、散了，碎作一片，像烧成了灰似的。磨坊主瞪大了眼，小老头却比先前更白了，吓得直发抖。
+老头一言不发。磨坊主挑了一双觉得合脚的靴子穿上，可靴子刚上脚，就酥了、散了，碎作一片，像烧成了灰似的。磨坊主瞪大了眼，小老头却比先前更苍白了，吓得直发抖。
 
 ===Original===
 “Why, man,” cried the miller, “what ails the boots? They are as rotten as an old potato. Give me another pair.” So he chose another pair, and put them on, but the same thing happened again. The moment they were upon his feet they crumbled and fell away like dry ashes. At this the miller flew into a violent rage.

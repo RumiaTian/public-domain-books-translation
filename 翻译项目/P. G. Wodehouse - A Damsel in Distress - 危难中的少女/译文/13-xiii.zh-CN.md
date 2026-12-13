@@ -64,8 +64,6 @@ Even her brother, Percy, a stern critic where his nearest and dearest were conce
 
 便是她哥哥珀西——这位爷对至亲好友向来是个苛刻的批评家——饭前在客厅里同她照面时也承认，这一身衣裳莫德穿着正合适。那是一件微微闪光的梦的东西，玫瑰花瓣和月光织成的。至少在乔治眼里如此；换一位裁缝，自会替它找出一段更长也更少浪漫气息的形容。可这不要紧。谁若想给这幅夺去了乔治说话能力的图景开一份冷静而专业、罗列面料的清单，尽可以去翻检《贝尔弗新闻与农夫指南》的过刊，读一读主编夫人的报道——她替该报“包办”时装栏目，用的笔名是“亮眼伯蒂”（Birdie Bright-Eye）。至于乔治，这件东西就是玫瑰花瓣和月光织成的。
 
----
-
 ===Original===
 
 George, as I say, was deprived of speech. That any girl could possibly look so beautiful was enough to paralyse his faculties; but that this ethereal being straight from Fairyland could have stooped to love him﻿—him﻿—an earthy brute who wore sock-suspenders and drank coffee for breakfast﻿ ﻿… that was what robbed George of the power to articulate. He could do nothing but look at her.
@@ -197,8 +195,6 @@ George grasped the sheet﻿—it felt like a rope of cobwebs﻿—and swung hims
 乔治像一只被追捕的蚱蜢，从栏杆上一蹦而起。普卢默既然要找空气，这就是说他要出到阳台上来了。只有一件事可做。这多半意味着一段大有前程的事业的陡然收场，可他再不能迟疑了。
 
 乔治一把抓住床单——摸上去像一挂蛛丝搓成的绳子——荡身而出。
-
----
 
 ===Original===
 

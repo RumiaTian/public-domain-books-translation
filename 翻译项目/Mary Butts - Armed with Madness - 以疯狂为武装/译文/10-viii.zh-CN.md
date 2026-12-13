@@ -142,7 +142,7 @@ Ross caught up Scylla, walking ahead, picking out the track. “A word with you,
 “Perhaps not Felix. Brothers will be brothers.”
 
 ===Chinese===
-“菲利克斯也许除外。兄弟到底是兄弟。”
+“菲利克斯也许除外。弟弟到底是弟弟。”
 
 ===Original===
 “Carston’s bored. Today he’s upset. Satan’s looking for a job for him. I think you were to have been the job.”

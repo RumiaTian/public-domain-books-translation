@@ -8,7 +8,7 @@ I explained the part I played in the fall of the year 2419, when the rugged Amer
 I explained how I was adopted into the Wyoming Gang, or clan, descendants of the original populations of Wilkes-Barre, Scranton and the Wyoming Valley in Pennsylvania; how quite by accident I stumbled upon a method of destroying Han aircraft by shooting explosive rockets, not directly at the heavily armored ships, but at the repeller ray columns, which automatically drew the rockets upward where they exploded in the generators of the aircraft; how the Wyomings threw the first thrill of terror into the Airlords by bringing an entire squadron crashing to earth; how a handful of us in a rocketship successfully raided the Han city of Nu-Yok; and how by the application of military principles I remembered from the First World War, I was able to lead the Wyomings to victory over the Sinsings, a Hudson River tribe which had formed a traitorous alliance with the hereditary enemies and oppressors of the White Race in America.
 
 ===Chinese===
-在先前那部关于我第二次独立战争前期历险的记录里，我讲过：我，安东尼·罗杰斯（Anthony Rogers），1927 年如何在斯克兰顿附近一座废矿里被放射性气体熏倒，在假死状态中躺了将近五百年；醒来时却发现，我所认识的那个美国，已被汉人空主（Airlords of Han）的残酷暴政碾在脚下。这些凶悍的蒙古人——如今科学家们断言，他们血液里带着一种并非来自地球的邪质——凭着远超美国的科学与资源，于公元 2270 年自天空倾巢而下：那时的美国，刚同布尔什维克的欧洲打完一连串战争，经济上早已一蹶不振。他们的巨型飞艇乘着"斥力"射线（repeller ray），如皮球骑在喷泉的水柱上；他们用可怕的"裂解"射线（disintegrator ray）毁掉了美国种族的五分之四还多，把余下的五分之一赶进茫茫森林里藏身——那些森林，就长在合众国昔日强盛文明的废墟之上。
+在先前那部关于我第二次独立战争前期历险的记录里，我讲过：我，安东尼·罗杰斯（Anthony Rogers），1927 年如何在斯克兰顿附近一座废矿里被放射性气体熏倒，在假死状态中躺了将近五百年；醒来时却发现，我所认识的那个美国，已被汉人空主（Airlords of Han）的残酷暴政碾在脚下。这些凶悍的蒙古人——如今科学家们断言，他们血液里带着一种并非来自地球的邪质——凭着远超美国的科学与资源，于公元 2270 年自天空倾巢而下：那时的美国，刚同布尔什维克的欧洲打完一连串战争，经济上早已一蹶不振。他们的巨型飞艇乘着“斥力”射线（repeller ray），如皮球骑在喷泉的水柱上；他们用可怕的“裂解”射线（disintegrator ray）毁掉了美国种族的五分之四还多，把余下的五分之一赶进茫茫森林里藏身——那些森林，就长在合众国昔日强盛文明的废墟之上。
 
 我也讲过 2419 年秋自己扮演的角色：坚韧的美国人，在森林营垒里把科学偷偷发展到惊人的高效，猛然转身，向业已孱弱的汉人转取攻势——这些汉人世代龟缩在美洲十五座蒙古大城里，早已废弃了耕种与采矿，因为他们吃的、穿的、住的连同用的机器，全靠电子合成工艺造出来。
 
@@ -26,7 +26,7 @@ We had no more than four long-gunners to the square mile in our first line, but 
 
 这段时期，我们自己围困纽-约汉人的战事，大体上就是全国战局发展的缩影。我们的部队由宾夕法尼亚、泽西和新英格兰大多数帮派的分遣队组成。我们以大半径合围该城，防线大致从斯塔滕岛起，经古城伊丽莎白的林地旧址，到纽瓦克、布卢姆菲尔德、蒙特克莱尔废墟以西的第一山与第二山，再折向东北横跨哈德逊河，直抵海峡。在长岛上，我们的防线推进到了山丘的第一道坡。
 
-我们第一线每平方英里至多四名长枪手，但每一名的火力都抵得上我第一次世界大战时所知的一连重炮。当他们第一次把火力集中到汉人城上时，不等惊慌的黄种工程师开动那一圈发电机——它能在城池四周竖起一道垂直的裂解射线光幕——外层墙壁和上面几层屋顶就被轰成了一片狼藉的废墟。我们的爆炸火箭穿不透这道光幕，因为它能瞬间把火箭化为无害的齑粉；一切其他物质概莫能外，唯一的例外是"因纳特隆"（inertron）——美国人从亚电子阶和超波阶构筑出来的那种合成元素。
+我们第一线每平方英里至多四名长枪手，但每一名的火力都抵得上我第一次世界大战时所知的一连重炮。当他们第一次把火力集中到汉人城上时，不等惊慌的黄种工程师开动那一圈发电机——它能在城池四周竖起一道垂直的裂解射线光幕——外层墙壁和上面几层屋顶就被轰成了一片狼藉的废墟。我们的爆炸火箭穿不透这道光幕，因为它能瞬间把火箭化为无害的齑粉；一切其他物质概莫能外，唯一的例外是“因纳特隆”（inertron）——美国人从亚电子阶和超波阶构筑出来的那种合成元素。
 
 ===Original===
 The continuous operation of the disintegrators destroyed the air and maintained a constant vacuum wherever they played, into which the surrounding air continuously rushed, naturally creating atmospheric disturbances after a time, which resulted in a local storm. This, however, ceased after a number of hours, when the flow of air toward the city became steady.
@@ -50,13 +50,11 @@ The great speed of these craft made it almost impossible to register a direct hi
 But by the same token they were able to do little damage to us. So great was the speed of a drop ship, that the only way in which it could use a disintegrator ray was from a fixed generator in the nose of the structure, as it dropped in a straight line toward its target. But since they could not sight the widely deployed individual gunners in our line, their scouting was just as ineffective as our attempts were to shoot them down.
 
 ===Chinese===
-汉人接着放出来的"俯降艇"（drop ship）就更难对付。这种小巧如弹丸的飞船先升到城墙裂解幕后的极高处，从毁灭之筒的缝隙间溜出来，然后关掉斥力射线，以骇人的速度坠落，直到小小的翼面足以托住它们，盘着大圈滑翔，再从较低的高度钻回城防之内。
+汉人接着放出来的“俯降艇”（drop ship）就更难对付。这种小巧如弹丸的飞船先升到城墙裂解幕后的极高处，从毁灭之筒的缝隙间溜出来，然后关掉斥力射线，以骇人的速度坠落，直到小小的翼面足以托住它们，盘着大圈滑翔，再从较低的高度钻回城防之内。
 
 这些飞船速度极快，用火箭枪几乎不可能直接命中，而它们在我们防线上空时又关着斥力射线，让我们无从瞄准。
 
 不过反过来说，它们也奈何不了我们多少。俯降艇速度太大，唯一能用上裂解射线的法子，是靠艇首一台固定发电机，朝目标径直俯冲时打出去。可他们既瞄不见我们防线上散布四处的单个枪手，他们的侦察便同我们打他们的尝试一样徒劳。
-
----
 
 ===Original===
 For more than a month the situation remained a deadlock, with the Hans locked up in their cities, while we mobilized gunners and supplies.
@@ -66,7 +64,7 @@ Had our stock of inertron been sufficiently great at this period, we could have 
 ===Chinese===
 一个多月里，局面一直僵持着：汉人锁在城里，我们则动员枪手、屯集补给。
 
-倘若这个时期我们的因纳特隆存量够多，战争早就可以速战速决——造出不怕"裂解"射线的飞行器就是了。可因纳特隆的生产是个慢得折磨人的过程：要把这种无重量的元素，从超波振动起，经亚电子态、电子态、原子态，一级级构筑成分子形态。我们的实验室才刚刚开始批量生产，因为我们也是才学会怎么护住它们不被汉人空袭，而新开炉的这批货，还要再等许多个月才能出炉。眼下的存量，只够造几架飞行器、一批跳跃带和少量装甲。
+倘若这个时期我们的因纳特隆存量够多，战争早就可以速战速决——造出不怕“裂解”射线的飞行器就是了。可因纳特隆的生产是个慢得折磨人的过程：要把这种无重量的元素，从超波振动起，经亚电子态、电子态、原子态，一级级构筑成分子形态。我们的实验室才刚刚开始批量生产，因为我们也是才学会怎么护住它们不被汉人空袭，而新开炉的这批货，还要再等许多个月才能出炉。眼下的存量，只够造几架飞行器、一批跳跃带和少量装甲。
 
 ===Original===
 We Wyomings possessed one swooper completely sheathed with inertron and counterweighted with ultron. The Altoonas and the Lycomings also had one apiece. But a shielded swooper, while impervious to the dis ray, was helpless against squadrons of Han aircraft, for the Hans developed a technique of playing their beams underneath the swooper in such fashion as to suck it down flutteringly into the vacuum so created, until they brought it finally, and more or less violently, to earth.
@@ -90,7 +88,7 @@ Several times the Hans drove "air wedges" over our lines in this vertical or "cl
 ===Chinese===
 活着落地的汉人从不曾被留作俘虏。哪怕美国人纪律再好，也压不住几个世纪下流迫害养出来的野性仇恨；汉人若不自己寻死省了我们的事，便一律遭到无情的屠戮。
 
-有好几回，汉人用这种垂直的"云堤"队形把"空中楔阵"压到我们防线上，在我们的阵地里犁出一条一英里多宽的焦痕带。但就算最糟，对我们来说也不过折损十几个男女，而他们每次来袭，照例要赔上一艘或几艘船。他们在地图上切出一道道毁灭之路，却盖不住整个地区；犁过了我们的防线之后，他们无事可做，只好掉头再犁回纽-约去。每次袭后我们的防线重新合拢，继续狠宰船队和来袭舰队。到末了，他们放弃了这套战术。
+有好几回，汉人用这种垂直的“云堤”队形把“空中楔阵”压到我们防线上，在我们的阵地里犁出一条一英里多宽的焦痕带。但就算最糟，对我们来说也不过折损十几个男女，而他们每次来袭，照例要赔上一艘或几艘船。他们在地图上切出一道道毁灭之路，却盖不住整个地区；犁过了我们的防线之后，他们无事可做，只好掉头再犁回纽-约去。每次袭后我们的防线重新合拢，继续狠宰船队和来袭舰队。到末了，他们放弃了这套战术。
 
 ===Original===
 So at the time of which I speak, the spring of 2420 AD, the Americans and the Hans were temporarily at pretty much of a deadlock. But the Hans were as desperate as we were sanguine, for we had time on our side.
@@ -138,7 +136,7 @@ Both the Mifflin and Altoona Bosses, for instance, wore heavy-looking boots with
 
 他们大多穿着夜里发黑的森林绿制服，但每人都有一点独特的徽记或服装装备，标明他所属的帮。
 
-譬如米夫林和阿尔图纳两帮的头领，脚上都蹬着膝盖带活动关节、看着笨重的长靴。他们来自不仅多山而且多岩的地区，在那里"跳跃"少不了失手摔跤、磕伤胳膊腿，除非穿上这类护具。不过这靴子看着沉，其实并不重，多少用因纳特隆配了重。
+譬如米夫林和阿尔图纳两帮的头领，脚上都蹬着膝盖带活动关节、看着笨重的长靴。他们来自不仅多山而且多岩的地区，在那里“跳跃”少不了失手摔跤、磕伤胳膊腿，除非穿上这类护具。不过这靴子看着沉，其实并不重，多少用因纳特隆配了重。
 
 ===Original===
 The headgear of the Winslows was quite different from the close-fitting helmet of the Wyomings, being large and bushy-looking, for in the Winslow territory there were many stretches of nearly bare land, with occasional scrubby pines, and a Winslow caught in the open, on the approach of a Han airship, would twist himself into a motionless imitation of a scrubby plant, that passed very successfully for the real thing, when viewed from several thousand feet in the air.
@@ -192,7 +190,7 @@ As Warn, of the Sandsnipers put it: “You should be in a better position than a
 
 许多帮派头领对我们怀俄明帮的政策将信将疑——我们不给战士配备因纳特隆护甲来抵挡汉人的裂解射线。有些人甚至质疑一切为白刃战设计的武器的价值。
 
-正如沙狙帮的沃恩所说："罗杰斯，你有 20 世纪的记忆，该比谁都明白：凭着火箭枪的超凡杀伤力，加上裂解射线，白刃战的机会永远不会有。两军还远远没够着对方，这边或那边就已经被扫光啦。"
+正如沙狙帮的沃恩所说：“罗杰斯，你有 20 世纪的记忆，该比谁都明白：凭着火箭枪的超凡杀伤力，加上裂解射线，白刃战的机会永远不会有。两军还远远没够着对方，这边或那边就已经被扫光啦。”
 
 ===Original===
 But I only smiled, for I remembered how much of this same talk there was five centuries ago, and that it was even predicted in 1914 that no war could last more than six months.
@@ -206,7 +204,7 @@ The only protective equipment that I thought was worth a whoop was a very peculi
 
 我确信，等到大局底定，白刃仗一定有，还少不了；所以凡是我能召集到的健壮青年，都编进了我的步兵营，大部分时间用来苦练刺刀。也是出于同一个道理，我抛弃了护甲的主意。我觉得它累赘，怀疑它的价值。不错，它确实能绝对挡住裂解射线，可要是汉人的光束钻进了叠甲的缝隙，或者干脆用来湮灭穿戴者脚下的土地，那它还有什么用处？
 
-依我看，唯一值得一点喝彩的防护装备，是一件非常古怪的玩意儿，装备给了阿尔图纳帮一支五百人的分遣队。他们管它叫"影盾"（umbra-shield）。那是一口钟形的因纳特隆家什，用乌尔特隆配重，约八英尺高。枪手走在里面，靠两根肩带轻易地扛着它。里面也装有把手，好让枪手奔跑时更容易稳住它，或者提起来越过地上的障碍。
+依我看，唯一值得一点喝彩的防护装备，是一件非常古怪的玩意儿，装备给了阿尔图纳帮一支五百人的分遣队。他们管它叫“影盾”（umbra-shield）。那是一口钟形的因纳特隆家什，用乌尔特隆配重，约八英尺高。枪手走在里面，靠两根肩带轻易地扛着它。里面也装有把手，好让枪手奔跑时更容易稳住它，或者提起来越过地上的障碍。
 
 ===Original===
 In the apex of the affair, above his head, was a small turret, containing an automatic rocket gun. The periscopic gun sight and the controls were on a level with the operator’s eyes. In going into action he could, after taking up his position, simply stoop until the rim of the umbra-shield rested on the ground, or else slip off the shoulder straps, and stand there, quite safe from the disintegrator ray, and work his gun.
@@ -222,7 +220,7 @@ I had one other main unit besides my bayonet battalion, a long-gun contingent co
 
 可我还是不明白，有什么能拦住汉人用光束照着它底下切，而非要直取它本身。
 
-在我看来，凡是倒霉正撞上裂解射线径路的美国人，几乎必"出局"无疑，除非他把自己严严实实锁在一整副因纳特隆壳子里，比如坐在一艘因纳特隆俯冲艇里。我以为，更好的办法是把全部气力用在进攻战术上，赌我们能在汉人得手之前先干掉他们。
+在我看来，凡是倒霉正撞上裂解射线径路的美国人，几乎必“出局”无疑，除非他把自己严严实实锁在一整副因纳特隆壳子里，比如坐在一艘因纳特隆俯冲艇里。我以为，更好的办法是把全部气力用在进攻战术上，赌我们能在汉人得手之前先干掉他们。
 
 除刺刀营外，我还有另一支主力：一支清一色姑娘的长枪分遣队，我的斥候单位和大多数辅助分遣队也全是姑娘。这些年轻人几个月来专心练打靶，练出了一手漂亮的测距技术和 20 世纪集群炮兵的种种战术，再加上火箭枪的科学完善和平均的心智警敏，足以叫第一次世界大战的炮兵无地自容。
 
@@ -234,11 +232,11 @@ These ships were merely adaptations of their airships, and were designed to trav
 It was instantly obvious that the ground ships would prove to be the “tanks” of the Twenty-fifth century, and with due allowance for the fact that they were protected with a sheathing of annihilating rays instead of with steel, that they would have about the same handicaps and advantages as tanks, except that since they would float lightly on short repeller rays, they could hardly resort to the destructive crushing tactics of the tanks of the First World War.
 
 ===Chinese===
-据我们交界哨得来的情报，汉人研制出了一种"地面船"（ground ship），由一根短桅操纵的裂解射线"罩幕"（canopy）全面防护，罩幕自桅顶向四周张开如锥。
+据我们交界哨得来的情报，汉人研制出了一种“地面船”（ground ship），由一根短桅操纵的裂解射线“罩幕”（canopy）全面防护，罩幕自桅顶向四周张开如锥。
 
 这些船不过是他们飞艇的改型，设计得离地只几英尺行驶。它们的斥力射线较弱，仅够把它们从地面托起约十到十二英尺。因此它们从城市广播的电力中汲取甚少，便可以大量使用。船尾一道专用射线推进，船首一道附加升力射线让它们能翘首越过地面障碍。它们最厉害的特征，是那面锥形的近程裂解射线罩幕：从船中央一根二十英尺桅杆顶端的环形发生器向四周张开。任何射向它的弹丸都会被它湮灭，因为弹丸不穿过那道射线锥，自然就到不了船身。
 
-一眼就能看出，地面船将成为 25 世纪的"坦克"；它们裹的不是钢板而是湮灭射线，把这个差别考虑进去，它们的短长便同坦克大致相仿，只有一点例外：它们靠短促的斥力射线轻浮于地，学不来第一次世界大战坦克那套碾烂一切的毁灭战术。
+一眼就能看出，地面船将成为 25 世纪的“坦克”；它们裹的不是钢板而是湮灭射线，把这个差别考虑进去，它们的短长便同坦克大致相仿，只有一点例外：它们靠短促的斥力射线轻浮于地，学不来第一次世界大战坦克那套碾烂一切的毁灭战术。
 
 ===Original===
 As soon as our first supplies of inertron-sheathed rockets came through, their invulnerability would be at an end, as indeed would be that of the Han cities themselves. But these projectiles were not yet out of the factories.
@@ -270,7 +268,7 @@ Two hours before dawn our long distance scopemen reported a squadron of ground s
 ===Chinese===
 温斯洛帮的哈丹头领是个彪形大汉，双拳打天下的好手，又是极有韬略的领袖，议事会推选他做了我们的临时总头领（Boss Pro Tem）。他向议事会发出疏散信号之后，便退进了我们的总指挥部——指挥部设在战线后方几英里的第二山，凿在一道深谷里。
 
-在那里，在深深凿入地下的房间里，他将通过一套神妙的视屏系统观察战斗的每一个细节。这套系统，是我们的超波工程师用一连串中继，从超波镜观测所和一个个"随军摄像师"那里接造起来的。
+在那里，在深深凿入地下的房间里，他将通过一套神妙的视屏系统观察战斗的每一个细节。这套系统，是我们的超波工程师用一连串中继，从超波镜观测所和一个个“随军摄像师”那里接造起来的。
 
 破晓前两小时，我们的远程观测员报告，一中队地面船正驶离敌人的裂解墙，朝我们偏南的方向疾进，直奔古城纽瓦克的旧址。超波镜探不到罩幕运转的迹象。这本身说明不了什么，因为它们的视线大多要穿透山丘，图像自然略有模糊。但这时我们已有一支装备精良的电子镜（electronoscope）分队，仪器几乎追得上汉人自己的；这些仪器也探不出裂解射线运转的任何迹象。
 
@@ -320,7 +318,7 @@ Coming to the darker green that marked the forest on the “map” below me, the
 On ploughed the Han wedge, while my girls separated before it and retired to the sides. With a rapidity much greater than that of the ships themselves, the beams penetrated deeper and deeper into the forest, playing continuously in the same direction, literally melting their way through, as a stream of hot water might melt its way through a snow bank.
 
 ===Chinese===
-走到我脚下这幅"地图"上标示森林的深绿地带，它们排成楔形队，笔状的光束在前面扫射，开始给自己在森林里烧出一条路来。我耳机里响着各执行官向林中长枪手下达的超波电话指令，姑娘们一个个报告，说正带着枪和其他因纳特隆减重的装备迅速后撤。我用镜锁定其中几个——我当然能隔着她们头顶的枝叶聚焦——满意地注意到她们行动从容不迫。
+走到我脚下这幅“地图”上标示森林的深绿地带，它们排成楔形队，笔状的光束在前面扫射，开始给自己在森林里烧出一条路来。我耳机里响着各执行官向林中长枪手下达的超波电话指令，姑娘们一个个报告，说正带着枪和其他因纳特隆减重的装备迅速后撤。我用镜锁定其中几个——我当然能隔着她们头顶的枝叶聚焦——满意地注意到她们行动从容不迫。
 
 汉人的楔阵一路犁进，我的姑娘们在它面前分开，退向两侧。光束以远比船速更快的速度，越来越深地扎进森林，始终朝着一个方向持续照射，简直是一路熔进去的，如同一股热水熔穿雪堆。
 
@@ -340,7 +338,7 @@ I heard Handan’s roar of exultation as I switched off again to order a barrage
 ===Chinese===
 我把超波电话切到哈丹头领的频道，想报告我的观察，却发现我们的一名俯冲艇斥候抢在了前头——他同我一样，正悬在汉人上方。而且他正在报告一个灵光乍现的主意，这主意后来提前送掉了汉人地面船威胁的性命。
 
-"这些船爬不出深坑，头领，"他兴奋地说，"对它们来一道大弹幕——不，不打*在*它们身上——打在它们前面——永远在它们前面！它们往前赶，弹幕就往后拉。把它们前面的地给我搅个底朝天！叫火箭兵造一种穿透定时火箭（penetrative time rocket），打进它们前面的地里，深到落在罩幕光束够不着的地方，明白吗，等它们从上面过的时候，就在它们脚底下起爆！"
+“这些船爬不出深坑，头领，”他兴奋地说，“对它们来一道大弹幕——不，不打*在*它们身上——打在它们前面——永远在它们前面！它们往前赶，弹幕就往后拉。把它们前面的地给我搅个底朝天！叫火箭兵造一种穿透定时火箭（penetrative time rocket），打进它们前面的地里，深到落在罩幕光束够不着的地方，明白吗，等它们从上面过的时候，就在它们脚底下起爆！”
 
 我听见哈丹一声狂喜的怒吼，随即关掉频道，去命令我的怀俄明姑娘们准备弹幕。然后我把火箭发动机开到全速，横窜出一英里，又拔高了些，因为我知道，下面很快就要有一场翻江倒海的喷发了。
 
@@ -378,7 +376,7 @@ This ship shot out toward our lines just as the last of the ground ships turned 
 Occasionally rockets fired directly at the ship would find their mark and tear gashes in its side and bottom plates, but these hits were few. The ship was high in the air, and a far more difficult target than were its rep ray columns. To hit the latter, our gunners had only to gauge their aim vertically. Range could be practically ignored, since the rep ray at any point above two-thirds the distance from the earth to the ship would automatically hurl the rocket upward against the rep ray plate.
 
 ===Chinese===
-这个时期，纽-约的汉人只有一艘飞艇装上了他们新式的装甲斥力射线，这是我们"把火箭射进斥力光束、让光束把火箭甩上船身"战术的最新克星。他们炼出了一种强度惊人的新式钢合金，斥力射线穿透它毫无滞碍，我们威力最大的炸药却几乎奈何它不得。这种合金的存量有限，因为只有洛-坦的工场造得出——唯有在那里，他们才能激发出制造它所需的电力强度。
+这个时期，纽-约的汉人只有一艘飞艇装上了他们新式的装甲斥力射线，这是我们“把火箭射进斥力光束、让光束把火箭甩上船身”战术的最新克星。他们炼出了一种强度惊人的新式钢合金，斥力射线穿透它毫无滞碍，我们威力最大的炸药却几乎奈何它不得。这种合金的存量有限，因为只有洛-坦的工场造得出——唯有在那里，他们才能激发出制造它所需的电力强度。
 
 恰在最后一艘地面船翻底被炸成碎片时，这艘船朝我们的防线射了出来。它一路逼近，下面森林里我们隐形四散的枪手射出的火箭，开始在它的斥力光板底下炸开。爆炸震得这条大船猛烈地颠簸摇摆，但据我观察没造成别的严重伤害，它的装甲实在太厚了。
 
@@ -416,7 +414,7 @@ It must be understood that this explanation of mine is not technically accurate,
 ===Chinese===
 这里不妨给读者一个外行话的解释，讲讲这些船的电子即离子机械，讲讲它们的大致构造，因为今天的一般公众，对汉人所用电子定律的这种具体应用所知甚少，尽管超波学的实际应用早已尽人皆知。
 
-早在 20 世纪，我就同千千万万人一样摆弄过一点我们那时叫"无线电"的东西；汉人的科学，不过是"电学""无线电"和"广播"的超级发展。
+早在 20 世纪，我就同千千万万人一样摆弄过一点我们那时叫“无线电”的东西；汉人的科学，不过是“电学”“无线电”和“广播”的超级发展。
 
 必须说明，我这套解释在技术上并不精确，只能算一种示意性的近似。
 
@@ -424,13 +422,13 @@ It must be understood that this explanation of mine is not technically accurate,
 The Hans’ power-stations used to broadcast three distinct “powers” simultaneously. Our engineers called them the “starter,” the “pullee” and the “sub-disintegrator.” The last named had nothing to do with the operation of the ships, but was exclusively the powerizer of the disintegrator generators.
 
 ===Chinese===
-汉人的发电站以前同时播发三种各不相同的"动力"。我们的工程师管它们叫"启动电"（starter）、"拽电"（pullee）和"亚裂解电"（sub-disintegrator）。末一种同船的运转毫不相干，专是裂解发生器的供力器（powerizer）。
+汉人的发电站以前同时播发三种各不相同的“动力”。我们的工程师管它们叫“启动电”（starter）、“拽电”（pullee）和“亚裂解电”（sub-disintegrator）。末一种同船的运转毫不相干，专是裂解发生器的供力器（powerizer）。
 
 ===Original===
 The starter was not unlike the radio broadcasts of the Twentieth Century. It went out at a frequency of about 1,000 kilocycles, had an amperage of approximately zero, but a voltage of two billion. Properly amplified by the use of inductostatic batteries (a development of the principle underlying the earth induction compass applied to the control of static) this current energized the “A” ionomagnetic coils on the airships, large and sturdy affairs, which operated the attractoreflex receivers, which in turn “pulled in” the second broadcast power known as the “pullee,” absorbing it from every direction, literally exhausting it from surrounding space. The pullee came in at about a half-billion volts, but in very heavy amperage, proportional to the capacity of the receiver, and on a long wave—at audio frequency in fact. About half of this power reception ultimately actuated the repeller ray generators. The other half was used to energize the “B” ionomagnetic coils, peculiarly wound affairs, whose magnetic fields constituted the only means of insulating and controlling the circuits of the three powers.
 
 ===Chinese===
-启动电同 20 世纪的无线电广播差不多。它以约 1,000 千周的频率发出，电流约等于零，电压却有二十亿。用感应静电电池组（inductostatic battery）——这是地磁感应罗盘原理用于静电控制的一项发展——加以妥善放大后，这股电流便激励飞艇上的"A"离子磁线圈（ionomagnetic coil），那是又大又结实的一组组家什，驱动着引反接收器（attractoreflex receiver），后者再把第二种播发动力"拽电"收进来，从四面八方汲取，简直把周围空间的这股动力抽了个空。拽电进来时约有五亿伏，安培数却极重，同接收器的容量成正比，而且是长波——实际上在音频。这股收进来的动力，大约一半最终驱动斥力射线发生器，另一半用来激励"B"离子磁线圈，那是一组绕法奇特的线圈，它们的磁场是把三种动力的回路绝缘并控制起来的唯一手段。
+启动电同 20 世纪的无线电广播差不多。它以约 1,000 千周的频率发出，电流约等于零，电压却有二十亿。用感应静电电池组（inductostatic battery）——这是地磁感应罗盘原理用于静电控制的一项发展——加以妥善放大后，这股电流便激励飞艇上的“A”离子磁线圈（ionomagnetic coil），那是又大又结实的一组组家什，驱动着引反接收器（attractoreflex receiver），后者再把第二种播发动力“拽电”收进来，从四面八方汲取，简直把周围空间的这股动力抽了个空。拽电进来时约有五亿伏，安培数却极重，同接收器的容量成正比，而且是长波——实际上在音频。这股收进来的动力，大约一半最终驱动斥力射线发生器，另一半用来激励“B”离子磁线圈，那是一组绕法奇特的线圈，它们的磁场是把三种动力的回路绝缘并控制起来的唯一手段。
 
 ===Original===
 The repeller ray generators, operating on this current, and in conjunction with “twin synchronizers” in the power broadcast plant, developed two rhythmically variable ether-ground circuits of opposite polarity. In the “X” circuit, the negative was grounded along an ultraviolet beam from the ship’s repeller-ray generator. The positive connection was through the ether to the “X synchronizer” in the power plant, whose opposite pole was grounded. The “Y” circuit travelled the same course, but in the opposite direction.
@@ -440,9 +438,9 @@ The rhythmic variables of these two opposing circuits, as nearly as I can unders
 This push developed molecularly from the earth-mass-resultant to the generator; and at the same fractional distance from the rep ray generator to the power plant.
 
 ===Chinese===
-斥力射线发生器靠这股电流运转，又同发电厂里的"双联同步器"（twin synchronizer）协同，生成了两条极性相反、节奏可变的以太-地回路。在"X"回路里，负极沿船底斥力射线发生器发出的一道紫外光束接地；正极则经以太接到发电厂的"X 同步器"，其对极接地。"Y"回路走的是同一条路，方向相反。
+斥力射线发生器靠这股电流运转，又同发电厂里的“双联同步器”（twin synchronizer）协同，生成了两条极性相反、节奏可变的以太-地回路。在“X”回路里，负极沿船底斥力射线发生器发出的一道紫外光束接地；正极则经以太接到发电厂的“X 同步器”，其对极接地。“Y”回路走的是同一条路，方向相反。
 
-据我力所能及的理解，这两条对峙回路的节奏变量在外差作用中，从大地生出一股强大的物质"推力"，沿紫色光束向上，顶着斥力射线发生器，也顶着发电厂那两台同步器。
+据我力所能及的理解，这两条对峙回路的节奏变量在外差作用中，从大地生出一股强大的物质“推力”，沿紫色光束向上，顶着斥力射线发生器，也顶着发电厂那两台同步器。
 
 这推力在分子层面上，从地球质量的合力传到发生器；同时又按同样的比例，从斥力射线发生器传向发电厂。
 
@@ -456,7 +454,7 @@ Of course the synchronizers were automatically controlled by the operation of th
 Actually, they were isolated in vast spherical steel chambers with thick walls, so that nothing but air pressure would be hurled against them, and this, of course, would be self-neutralizing, coming as it did from all directions.
 
 ===Chinese===
-向上顶住船身的力自然高度集中，锁死在紫外光束的径路上。空气或任何物质一进入光束的这一段，便被猛烈地抛向上方。这些船实际上就骑在被这样暴力抛起的空气柱上。它们的"母泊位"和"站台"底下都造着气坑。在旷野平地上起飞时，发生器底下那一刻会掀起一大片土，但等它们升离地面，这自然就停了。
+向上顶住船身的力自然高度集中，锁死在紫外光束的径路上。空气或任何物质一进入光束的这一段，便被猛烈地抛向上方。这些船实际上就骑在被这样暴力抛起的空气柱上。它们的“母泊位”和“站台”底下都造着气坑。在旷野平地上起飞时，发生器底下那一刻会掀起一大片土，但等它们升离地面，这自然就停了。
 
 与发生器升力相等的压力也顶在发电厂的同步器上，但这股力不是沿紫外光束定向集中的，只有在离同步器较近的地方才构成实际问题。
 
@@ -470,7 +468,7 @@ The “sub-disintegrator power” reached the ships as an ordinary broadcast rec
 This destruction of the atom, and a limited power for its reconstruction under certain conditions, marked the utmost progress of the Han science.
 
 ===Chinese===
-"亚裂解动力"到船身上时，就是一次普通的广播接收，安培数微不足道，电压却从 1 到 500"昆"（quint，即 10 的 18 次方），只有"B"离子磁线圈的磁场能加以控制。它的波长约十米。在裂解射线发生器里，这个波长被分解到一种几乎令人难以置信的高频，变成一道定向控制的波，波长只有一英寸的极小零头。这波长同电子的直径恰好一致，也就是说，它同电子精确"调谐"，一拍即合，扰乱了原子内电子的轨道和平衡脉动，使它们失去同步，破坏原子的极性平衡，原子便不复为原子。裂解射线就是这样把物质化为"虚无"的。
+“亚裂解动力”到船身上时，就是一次普通的广播接收，安培数微不足道，电压却从 1 到 500“昆”（quint，即 10 的 18 次方），只有“B”离子磁线圈的磁场能加以控制。它的波长约十米。在裂解射线发生器里，这个波长被分解到一种几乎令人难以置信的高频，变成一道定向控制的波，波长只有一英寸的极小零头。这波长同电子的直径恰好一致，也就是说，它同电子精确“调谐”，一拍即合，扰乱了原子内电子的轨道和平衡脉动，使它们失去同步，破坏原子的极性平衡，原子便不复为原子。裂解射线就是这样把物质化为“虚无”的。
 
 这种对原子的毁灭，加上在某些条件下重建原子的有限能力，标志着汉人科学的极致。
 
@@ -484,7 +482,7 @@ Hence also, come our relatively simple and beautifully efficient ultrophones and
 Static disturbance, I should explain, is negligible in the sub-electronic order, and nonexistent in the ultronic.
 
 ===Chinese===
-我们自己的工程师，在深深地下的屏蔽实验室里工作，对"脱原子的"电子建立了这样的控制，以至能进而把它们解剖成亚电子。不但如此，他们对这一"阶"的研究一路推进，最终把亚电子也"解剖"成了组成它的超子（ultron），因为层层往下的这些"阶"，其基本定律并非根本不同。随着研究的进展，他们发展出建设性的实践，同破坏性的并驾齐驱。于是有了乌尔特隆和因纳特隆这两大胜利——我们神奇的两种合成元素，从超平衡和亚平衡的超波涡起，穿过亚电子阶，构筑到原子阶和分子阶。
+我们自己的工程师，在深深地下的屏蔽实验室里工作，对“脱原子的”电子建立了这样的控制，以至能进而把它们解剖成亚电子。不但如此，他们对这一“阶”的研究一路推进，最终把亚电子也“解剖”成了组成它的乌尔特隆微粒（ultron），因为层层往下的这些“阶”，其基本定律并非根本不同。随着研究的进展，他们发展出建设性的实践，同破坏性的并驾齐驱。于是有了乌尔特隆和因纳特隆这两大胜利——我们神奇的两种合成元素，从超平衡和亚平衡的超波涡起，穿过亚电子阶，构筑到原子阶和分子阶。
 
 于是也有了我们的超波电话和超波镜，比较简单又优美高效的两种仪器，声音的和视觉的运转都能穿透物质性、电子性、亚电子性的障碍，通行无阻，耗电却微乎其微。
 
@@ -502,7 +500,7 @@ And it is a curious parallel that just as there were many mysteries connected wi
 Thus a simple battery may be used either as a sender or receiver of current. Two batteries adjusted to the same center line become connected in series just as if they were connected by ultron wires.
 
 ===Chinese===
-还有一桩奇巧的平行：正如 20 世纪的电本性带着许多谜（这些谜，我倒要提一句，至今*没有*解开，尽管我们已深入诸"亚"阶），超波电流也有它的谜。比如，它会顺着乌尔特隆导线，从卡特隆片流向梅特隆片，正如电流顺铜线流动。因纳特隆绝缘不完善，它便在两片之间短路。可绝缘一旦完善，乌尔特隆金属回路又不通，那股"电流"（同金属回路里会流的那股显然是一回事）便从卡特隆片笔直射进空间，成一条绝对的直线，由同一直线上的梅特隆片从空间接收回来。这条线，是穿过两片质心的那条理论直线。片的形状和角度同它毫无关系，只有片缘到质心线的垂直距离，决定平行电流射线束的粗细。
+还有一桩奇巧的平行：正如 20 世纪的电本性带着许多谜（这些谜，我倒要提一句，至今*没有*解开，尽管我们已深入诸“亚”阶），超波电流也有它的谜。比如，它会顺着乌尔特隆导线，从卡特隆片流向梅特隆片，正如电流顺铜线流动。因纳特隆绝缘不完善，它便在两片之间短路。可绝缘一旦完善，乌尔特隆金属回路又不通，那股“电流”（同金属回路里会流的那股显然是一回事）便从卡特隆片笔直射进空间，成一条绝对的直线，由同一直线上的梅特隆片从空间接收回来。这条线，是穿过两片质心的那条理论直线。片的形状和角度同它毫无关系，只有片缘到质心线的垂直距离，决定平行电流射线束的粗细。
 
 这样，一只简单的电池既可用作电流的发送器，也可用作接收器。两只电池调到同一条中心线上，便串联起来，同用乌尔特隆导线接着一般无二。
 
@@ -514,7 +512,7 @@ Foco batteries are twin batteries, arranged to shoot a positive and a negative b
 ===Chinese===
 但实际应用中，电池用两类：聚焦电池（foco battery）和广播电池（broadcast battery）都用。
 
-聚焦电池是孪生电池，安排得朝同一方向射出一正一负两道束。这两道束以光的频率做成断续（虽然它们不是光波，同光波也不同阶），又在给定的一点会聚即聚焦时，它们交叉的那片空间便向四面八方辐射出交变的超波电流。这辐射出的超光（ultralight），只要交叉光束以光频振动，行为便同真光一样，只有三点例外：第一，肉眼看不见；第二，它的"颜色"完全取决于聚焦束的频率，聚焦束决定了交变辐射的频率。看来物质表面对它们一概等值反射，所得图像的颜色取决于聚焦频率的颜色。调一调频率，便能看出偏红、偏黄或偏蓝的图像。实际应用中，用一种正色性的频率配比，得出黑、灰、白的图像。第三点区别是：顺着直线朝任何乌尔特隆物体脉动的射线——只要那物体经整流器接着孪生电池的后片——不能被物质物体反射，因为它们似乎受着一种"引力"，被径直拉过物质物体；那物质物体在某种意义上被"磁化"了，在此状态下不生阻拦。
+聚焦电池是孪生电池，安排得朝同一方向射出一正一负两道束。这两道束以光的频率做成断续（虽然它们不是光波，同光波也不同阶），又在给定的一点会聚即聚焦时，它们交叉的那片空间便向四面八方辐射出交变的超波电流。这辐射出的超光（ultralight），只要交叉光束以光频振动，行为便同真光一样，只有三点例外：第一，肉眼看不见；第二，它的“颜色”完全取决于聚焦束的频率，聚焦束决定了交变辐射的频率。看来物质表面对它们一概等值反射，所得图像的颜色取决于聚焦频率的颜色。调一调频率，便能看出偏红、偏黄或偏蓝的图像。实际应用中，用一种正色性的频率配比，得出黑、灰、白的图像。第三点区别是：顺着直线朝任何乌尔特隆物体脉动的射线——只要那物体经整流器接着孪生电池的后片——不能被物质物体反射，因为它们似乎受着一种“引力”，被径直拉过物质物体；那物质物体在某种意义上被“磁化”了，在此状态下不生阻拦。
 
 ===Original===
 Ultron, when so connected with battery terminals, glows with true light under the impact of ultralight, and if in the form of a lens or set of lenses, may be made to deliver a picture in any telescopic degree desired.
@@ -534,11 +532,11 @@ To look through a substance at an object, one has only to focus the glow-spot be
 A complete apparatus may be “set” for “penetrative,” “distance” and “normal vision.”
 
 ===Chinese===
-这样，一只超波镜的主要部件便是：带焦点控制和频率控制的孪生电池；一块接着电池、可调的乌尔特隆遮板，用来拦住"辉点"直射来的射线，它同透镜之间再隔一道普通的遮光板；还有透镜本身，接着电池，配着或多或少的望远组件。
+这样，一只超波镜的主要部件便是：带焦点控制和频率控制的孪生电池；一块接着电池、可调的乌尔特隆遮板，用来拦住“辉点”直射来的射线，它同透镜之间再隔一道普通的遮光板；还有透镜本身，接着电池，配着或多或少的望远组件。
 
 要透过一样物质看一件东西，只消把辉点聚焦在那物质的后面、对象的前面，位置稍高一点。
 
-一整套仪器可以调到"透视""远视"和"常规视觉"几档。
+一整套仪器可以调到“透视”“远视”和“常规视觉”几档。
 
 ===Original===
 In the first, which one would use to look through the forest screen from the air, or in examining the interior of a Han ship or any opaque structure, the glow-spot is brought low, at only a tiny angle above the vision line, and the shield, of course, must be very carefully adjusted.
@@ -552,7 +550,7 @@ In the “normal” setting the foco rays are brought together close overhead, a
 
 远视档用于，比如，察看山丘或大山那边的山谷：辉点抛得高高的，照亮整个场景。
 
-"常规"档里，聚焦束就在头顶近处会聚，照亮场景，恰如一盏超强亮度的灯摆在同一位置。
+“常规”档里，聚焦束就在头顶近处会聚，照亮场景，恰如一盏超强亮度的灯摆在同一位置。
 
 ===Original===
 For phonic communication a spherical sending battery is a ball of metultron, surrounded by an insulating shell of inertron, and this in turn by a spherical shell of katultron, from which the current radiates in every direction, tuning being accomplished by frequency of intermissions, with audio-frequency modulation. The receiving battery has a core pole of katultron and an outer shell of metultron. The receiving battery, of course, picks up all frequencies, the undesired ones being tuned out in detection.
@@ -594,7 +592,7 @@ Its width was probably twice as great as its depth, and its length about twice i
 ===Chinese===
 不过，还是回到我的叙述，回到我那艘俯冲艇上来吧——我正从艇上凝望汉船的内部。
 
-这船的形状同 20 世纪的大飞艇相去不远，只是没有吊下来的操纵舱和吊篮，没有螺旋桨，也没有方向舵——只在尾部装着一具固定死的双鱼尾稳定翼，还有几道"龙骨"，安排得把斥力射线的空气升力柱用到十足。
+这船的形状同 20 世纪的大飞艇相去不远，只是没有吊下来的操纵舱和吊篮，没有螺旋桨，也没有方向舵——只在尾部装着一具固定死的双鱼尾稳定翼，还有几道“龙骨”，安排得把斥力射线的空气升力柱用到十足。
 
 它的宽度大约是深度的两倍，长度又是宽度的两倍。也就是说，从主龙骨到顶甲板最远相距约 100 英尺，船舯最宽约 200 英尺，全长在 400 到 500 英尺之间。除顶甲板外，里面还有三层甲板。就整体的弧度而言，这船是真流线型同扁圆柱之间的一个折中。
 
@@ -610,7 +608,7 @@ The operation officers within the control room, so far as their vision was conce
 ===Chinese===
 艇首往后大约 75 到 100 英尺的一段，除了船壳底面构成的甲板外没有甲板。但从这里往后，各层甲板一直铺到离艇尾几英尺处。
 
-在这巨大的"空腔艇首"里，船壳弧面上的各处设着平台，裂解射线发生器和电子镜、电子电话设备的操作组就在平台上摆弄他们的仪器。
+在这巨大的“空腔艇首”里，船壳弧面上的各处设着平台，裂解射线发生器和电子镜、电子电话设备的操作组就在平台上摆弄他们的仪器。
 
 操纵室从中央甲板的前端探进这片空间。这间舱室的墙壁、天花板和地板，干脆就是一面面视屏的屏面。没有窗，也没有别的开口。
 
@@ -624,11 +622,11 @@ There were, of course, many other viewplates at executive posts throughout the s
 The Hans followed a peculiar system in the command of their ships. Each ship had a double complement of officers. Active Officers and Base Officers. The former were in actual, active charge of the ship and its apparatus. The latter remained at the ship base, at desks equipped with viewplates and phones, in constant communication with their “correspondents,” on the ship. They acted continuously as consultants, observers, recorders and advisors during the flight or action. Although not primarily accountable for the operation of the ship, they were senior to, and in a sense responsible for the training and efficiency of the Active Officers.
 
 ===Chinese===
-我了解，操纵室里有五名军官各守一职：舰长，加上观测、电话、裂解射线和领航四科的科长。每人通过内线电话同全船各岗位的部下保持经常联络。每面视屏都有自己的电话，通着船壳上的"眼睛机器"，其操作组一接命令，便把望远视野切换成常规视野。
+我了解，操纵室里有五名军官各守一职：舰长，加上观测、电话、裂解射线和领航四科的科长。每人通过内线电话同全船各岗位的部下保持经常联络。每面视屏都有自己的电话，通着船壳上的“眼睛机器”，其操作组一接命令，便把望远视野切换成常规视野。
 
 当然，全船各执行岗位上还有许多别的视屏。
 
-汉人舰船的指挥沿用一套独特的体制。每条船配两套军官：现役军官（Active Officer）和基地军官（Base Officer）。前者实际在位，掌管船和船上的设备。后者留在船的基地，坐在配着视屏和电话的办公桌前，同船上各自的"对班"保持经常联络。船在飞行或作战期间，他们持续充当顾问、观察员、记录员和参议。他们虽不直接对船的运转负责，职位却高于现役军官，而且在某种意义上，对现役军官的训练和效率负有责任。
+汉人舰船的指挥沿用一套独特的体制。每条船配两套军官：现役军官（Active Officer）和基地军官（Base Officer）。前者实际在位，掌管船和船上的设备。后者留在船的基地，坐在配着视屏和电话的办公桌前，同船上各自的“对班”保持经常联络。船在飞行或作战期间，他们持续充当顾问、观察员、记录员和参议。他们虽不直接对船的运转负责，职位却高于现役军官，而且在某种意义上，对现役军官的训练和效率负有责任。
 
 ===Original===
 The ionomagnetic coils, which served as the casings, “plates” and insulators of the gigantic condensers, were all located amidship on a center line, reaching clear through from the top to the bottom of the hull, and reaching from the forward to the rear rep-ray generators; that is, from points about 110 feet from bow and stern. The crew’s quarters were arranged on both sides of the coils. To the outside of these, where the several decks touched the hull, were located the various pieces of phone, scope and dis ray apparatus.
@@ -640,7 +638,7 @@ The Hans loved their ease, and despite the fact that this was a war ship, every 
 ---
 
 ===Chinese===
-离子磁线圈充任那些巨型电容器的外壳、"极板"和绝缘体，全部装在船舯一条中心线上，从船壳顶直贯到底，又从前面一台斥力发生器排到后面一台，也就是排到离艇首艇尾各约 110 英尺的地方。水手的舱位排在线圈两侧。再往外，几层甲板贴着船壳的地方，装着电话、观测和裂解射线的种种设备。
+离子磁线圈充任那些巨型电容器的外壳、“极板”和绝缘体，全部装在船舯一条中心线上，从船壳顶直贯到底，又从前面一台斥力发生器排到后面一台，也就是排到离艇首艇尾各约 110 英尺的地方。水手的舱位排在线圈两侧。再往外，几层甲板贴着船壳的地方，装着电话、观测和裂解射线的种种设备。
 
 我用超波镜（调在望远兼透视档）凝望的这条船，全船水手满打满算约 150 人。若不是他们那一张张恶毒的黄脸上神情紧张，我简直要疑心自己在看 25 世纪的一场游览，因为船上没有一个人跑动，看不出半点忙乱。
 
@@ -692,7 +690,7 @@ I was free of the trap in which I had been caught, but unable to take advantage 
 ===Chinese===
 终于，在艇首指向汉船那么零点几秒的一瞬，我按下了火箭枪的按钮。我命中了，但不准。弹丸擦着船壳的上部掠过。饶是这样，它也造成了可怕的破坏。爆炸砸塌了直径约五十英尺的一片，把顶甲板毁了一部分。
 
-打出火箭的同一瞬间，我为了逃出那团翻滚空气的乱局，拚死一搏，扳开搭扣，把乌尔特隆配重能丢的全丢了。俯冲艇向上射去，像一颗直蹿水面的气泡。
+打出火箭的同一瞬间，我为了逃出那团翻滚空气的乱局，拼死一搏，扳开搭扣，把乌尔特隆配重能丢的全丢了。俯冲艇向上射去，像一颗直蹿水面的气泡。
 
 我脱出了那个陷住我的罗网，却没法利用汉船上那一团混乱。
 
@@ -806,11 +804,11 @@ Then I knew what it was about these Hans that kept me in a turmoil of irritation
 “San-Lan,” he replied, “misbegotten spawn of the late High Priestess Nlui-Mok, and now Most Glorious Air Lord of All the Hans.” He rolled out these titles with a bow of exaggerated respect toward the west, and in a tone of mockery. Those of his men who were near enough to hear, snickered and giggled.
 
 ===Chinese===
-"好啊，"他讥笑道。"你们这些畜生学会笑了。这一年多来，你们翻了天。不过这毛病自有法子治。眼下嘛，一个小小的外科手术，就能让你这笑永远挂住，从这只耳朵咧到那只。可惜啊，我的命令是把你和你的装备——我们缴到的全部——原样送到。天生至尊（Heaven-Born）起了兴致。"
+“好啊，”他讥笑道，“你们这些畜生学会笑了。这一年多来，你们翻了天。不过这毛病自有法子治。眼下嘛，一个小小的外科手术，就能让你这笑永远挂住，从这只耳朵咧到那只。可惜啊，我的命令是把你和你的装备——我们缴到的全部——原样送到。天生至尊（Heaven-Born）起了兴致。”
 
-"这位天生至尊，"我问，"又是谁？"
+“这位天生至尊，”我问，“又是谁？”
 
-"圣-兰（San-Lan），"他答道，"已故大祭司恩卢伊-莫克（Nlui-Mok）生下的孽种，如今的全体汉人至荣空主。"他朝西方拱手，把这些头衔字正腔圆地滚出来，毕恭毕敬得夸张，腔调里全是嘲弄。他手下离得近、听得见的士兵，个个嗤嗤窃笑。
+“圣-兰（San-Lan），”他答道，“已故大祭司恩卢伊-莫克（Nlui-Mok）生下的孽种，如今的全体汉人至荣空主。”他朝西方拱手，把这些头衔字正腔圆地滚出来，毕恭毕敬得夸张，腔调里全是嘲弄。他手下离得近、听得见的士兵，个个嗤嗤窃笑。
 
 ===Original===
 I was to learn that this amazing attitude of his was typical rather than exceptional. Strange as it may seem, no Han rendered any respect to another, nor expected it in return; that is, not genuine respect. Their discipline was rigid and cold-bloodedly heartless. The most elaborate courtesies were demanded and accorded among equals and from inferiors to superiors, but such was the intelligence and moral degradation of this remarkable race, that every one of them recognized these courtesies for what they were; they must of necessity have been hollow mockeries. They took pleasure in forcing one another to go through with them, each trying to outdo the other in cynical, sardonic thrusts, clothed in the most meticulously ceremonious courtesy. As a matter of fact, my captor, by this crude reference to the origin of his ruler, was merely proving himself a crude fellow, guilty of a vulgarity rather than of a treasonable or disrespectful remark. An officer of higher rank and better breeding, would have managed a clever innuendo, less direct, but equally plain.
@@ -854,7 +852,7 @@ Nor was there any sheen of shimmering disintegrator rays surrounding it, to inte
 I spent two months as a prisoner in Lo-Tan. I can honestly say that during that entire time every attention was paid to my physical comfort. Luxuries were showered upon me. But I was almost continuously subjected to some form of mental torture or moral assault. Most elaborately staged attempts at seduction were made upon me with drugs, with women. Hypnotism was resorted to. Viewplates were faked to picture to me the complete rout of American forces all over the continent. With incredible patience, and laboring under great handicaps, in view of the vigor of the American offensive, the Han intelligence department dug up the fact that somewhere in the forces surrounding Nu-Yok, I had left behind me Wilma, my bride of less than a year. In some manner, I will never tell how, they discovered some likeness of her, and faked an electronoscopic picture of her in the hands of torturers in Nu-Yok, in which she was shown holding out her arms piteously toward me, as though begging me to save her by surrender.
 
 ===Chinese===
-我在洛-坦做了两个月的囚徒。我可以凭良心说，那整段日子里，我的身体舒适被照料得无微不至。奢侈品雨点般落到我身上。可我几乎无时不遭受着某种形式的精神酷刑或道义强袭。他们用毒品、用女人，对我施展布置得极精心的诱惑。催眠也用上了。视屏被做了假，向我播映美军在全大陆一败涂地的景象。汉人情报部门凭着难以置信的耐心、顶着美国攻势正猛的巨大不利，挖出了这样一件事：在围困纽-约的部队里某处，我留下了威尔玛——我成婚不满一年的新娘。他们用什么法子打探到她的一点容貌，我永远不说，但他们据此伪造了一幅电子镜图像：她落在纽-约的酷刑犯手里，正可怜巴巴地朝我伸出双臂，仿佛哀求我投降救她。
+我在洛-坦做了两个月的囚徒。我可以凭良心说，那整段日子里，我的身体舒适被照料得无微不至。奢侈品雨点般落到我身上。可我几乎无时不遭受着某种形式的精神酷刑或道义强袭。他们用毒品、用女人，对我施展布置得极精心的诱惑。催眠也用上了。视屏被做了假，向我播映美军在全大陆一败涂地的景象。汉人情报部门凭着难以置信的耐心、顶着美国攻势正猛的巨大不利，挖出了这样一件事：在围困纽-约的部队里某处，我留下了威尔玛——我成婚不满一年的新娘。不知通过什么法子——我始终猜不透——他们竟弄到了她的一张容貌，据此伪造了一幅电子镜图像：她落在纽-约的施刑者手里，正可怜巴巴地朝我伸出双臂，仿佛哀求我投降救她。
 
 ===Original===
 Surrender of what? Strangely enough, they never indicated that to me directly, and to this day I do not know precisely what they expected or hoped to get out of me. I surmise that it was information regarding the American sciences.
@@ -864,7 +862,7 @@ There was, however, something about the picture of Wilma in the hands of the tor
 ===Chinese===
 投降什么？说来奇怪，他们从没有直接向我说明，到今天我也不确切知道他们指望从我身上得到什么。我揣测，是关于美国诸科学的情报。
 
-然而，那幅威尔玛落在酷刑犯手里的图像，总有哪个地方在我眼里不真，我的心还在抵抗。我记得自己瞪着眼睛盯住那幅图像，汗顺着脸往下淌，急切地想找到一点看得出的作假痕迹，却找不到。那是威尔玛丝毫不差的容貌。倘若我对她的爱不那么深，我也许就垮了。可我自始至终下意识地知道，这不是威尔玛。她是这健旺、坚毅的美国种族最高贵品性的产物，哪怕受上比这些恶毒的汉人科学家所会的更惨烈的酷刑，她也会死掉，绝不会这样哀求我背叛我的种族和她的名誉。
+然而，那幅威尔玛落在施刑者手里的图像，总有哪个地方在我眼里不真，我的心还在抵抗。我记得自己瞪着眼睛盯住那幅图像，汗顺着脸往下淌，急切地想找到一点看得出的作假痕迹，却找不到。那是威尔玛丝毫不差的容貌。倘若我对她的爱不那么深，我也许就垮了。可我自始至终下意识地知道，这不是威尔玛。她是这健旺、坚毅的美国种族最高贵品性的产物，哪怕受上比这些恶毒的汉人科学家所会的更惨烈的酷刑，她也会死掉，绝不会这样哀求我背叛我的种族和她的名誉。
 
 ===Original===
 But these were things that not even the most skilled of the Han hypnotists and psychoanalysts could drag from me. Their intelligence division also failed to pick up the fact that I was myself the product of the Twentieth Century and not the Twenty-fifth. Had they done so, it might have made a difference. I have no doubt that some of their most subtle mental assaults missed fire because of my own Twentieth Century “denseness.” Their hypnotists inflicted many horrifying nightmares on me, and made me do and say many things that I would not have done in my right senses. But even in the Twentieth Century we had learned that hypnotism cannot make a person violate his fundamental concepts of morality against his will, and steadfastly I steeled my will against them.
@@ -878,7 +876,7 @@ And so they failed.
 ---
 
 ===Chinese===
-但这些，连汉人最高明的催眠师和精神分析家也未能从我这里拖出来。他们的情报部门也没能查明，我自己是 20 世纪的产物，而非 25 世纪的。倘若查明了，局面也许不同。我不怀疑，他们的某些最精微的精神强袭之所以哑火，正是亏了我这份 20 世纪的"迟钝"。他们的催眠师给我制造了许多骇人的梦魇，逼我做了许多、说了许多神志清明时绝不做、绝不说的事。但早在 20 世纪我们就已懂得，催眠无法叫人违背自己的根本道德信念，我便把意志死死顶住，寸步不让。
+但这些，连汉人最高明的催眠师和精神分析家也未能从我这里拖出来。他们的情报部门也没能查明，我自己是 20 世纪的产物，而非 25 世纪的。倘若查明了，局面也许不同。我不怀疑，他们的某些最精微的精神强袭之所以哑火，正是亏了我这份 20 世纪的“迟钝”。他们的催眠师给我制造了许多骇人的梦魇，逼我做了许多、说了许多神志清明时绝不做、绝不说的事。但早在 20 世纪我们就已懂得，催眠无法叫人违背自己的根本道德信念，我便把意志死死顶住，寸步不让。
 
 我后来常想，我大大得益于自己对这个时代的新鲜。说实话，我从未完全同它合拍。到今天我也承认，心里还存着一缕渴望，盼人能逆着时间旅行，如同顺着时间旅行一样。如今我的威尔玛已安息多年，我真想回到 1927 年，回到斯克兰顿附近那座废矿，从我搁下的地方接起我的旧日子。
 
@@ -910,7 +908,7 @@ I think San-Lan held something of real affection for this sprightly little mite,
 
 倘若圣-兰懂得，他原本有更好的机会，可以借他家中另一个女子攻破我的抵抗——九岁的小公主露-燕（Lu-Yan），他的女儿。
 
-我想，圣-兰对这个伶俐的小家伙倒是怀着几分真情。她尽管小小年纪就已沾了一身令人作呕的腐朽见闻，却是我 在洛-坦见到的最接近无邪的生命。可他意识不到这一点，也不可能意识到；因为连人类最自然、最根本的亲情——父母对子女的亲情——在这罪恶的汉人文明里，也早被糟践、压抑得认不出来了。圣-兰自然不能理解我怜悯这可怜孩子的情意，更想不到它也许正是我甲胄上一处软点。可他若想到了，我真心相信，他会毫不犹豫把凌辱、酷刑乃至死亡加到她身上，好逼我交出他要的情报。
+我想，圣-兰对这个伶俐的小家伙倒是怀着几分真情。她尽管小小年纪就已沾了一身令人作呕的腐朽见闻，却是我在洛-坦见到的最接近无邪的生命。可他意识不到这一点，也不可能意识到；因为连人类最自然、最根本的亲情——父母对子女的亲情——在这罪恶的汉人文明里，也早被糟践、压抑得认不出来了。圣-兰自然不能理解我怜悯这可怜孩子的情意，更想不到它也许正是我甲胄上一处软点。可他若想到了，我真心相信，他会毫不犹豫把凌辱、酷刑乃至死亡加到她身上，好逼我交出他要的情报。
 
 ===Original===
 Yet this man, perverted product of a morally degraded race, had about him something of true dignity; something of sincerity, in a warped, twisted way. There were times when he seemed to sense vaguely, gropingly, wonderingly, that he might have a soul.
@@ -942,9 +940,9 @@ This particular reflection of mine proved unpopular with them, for it stabbed th
 ===Chinese===
 话说回来，20 世纪那些杰出的科学家，难道不是也常常露出同样的不讲逻辑？古希腊罗马的史家、哲人，难道不也正是同后世一样的敏锐观察家，同样是逻辑的行家、非逻辑的奴隶？
 
-我想来想去，人在自身之内进步甚微。一代又一代，他堆高的是身外之物：手中的工具，脑子用的知识库——羊皮卷也好，印刷书也好，电子记录仪（electronorecordograph）也好。至于别的，他今天降生，同古希腊时一样带着一副白板似的脑子，跌跌撞撞走向坟墓，理解力蒙着或多或少的雾，而且那座我们从前叫作"脑库"的玩意儿，天生带着分明的局限。
+我想来想去，人在自身之内进步甚微。一代又一代，他堆高的是身外之物：手中的工具，脑子用的知识库——羊皮卷也好，印刷书也好，电子记录仪（electronorecordograph）也好。至于别的，他今天降生，同古希腊时一样带着一副白板似的脑子，跌跌撞撞走向坟墓，理解力蒙着或多或少的雾，而且那座我们从前叫作“脑库”的玩意儿，天生带着分明的局限。
 
-我这番高论在他们那里不受欢迎，它戳了他们的虚荣，我的威望加上见解的新奇，也不足以敷成药膏。这几个世纪的汉人一直信着、也教给子孙：他们是超等的种族，天命的种族。命定于谁、命定于什么，他们自己也说不清楚；但总归命定要"提升"人类到某种超等的层面。可恰恰在这几个世纪里，他们忙着灭绝"弱者"——正是他们的迫害，把这些弱者炼成了"超人"，如今正带着雷霆之怒起来消灭他们——同时把自己泡进软化人的罪恶和疲软的道德筋骨里。当我在他们最郑重的玄思当中放声大笑时，他们瞪着我、惊诧莫名，这又何足为怪？
+我这番高论在他们那里不受欢迎，它戳了他们的虚荣，我的威望加上见解的新奇，也不足以敷成药膏。这几个世纪的汉人一直信着、也教给子孙：他们是超等的种族，天命的种族。命定于谁、命定于什么，他们自己也说不清楚；但总归命定要“提升”人类到某种超等的层面。可恰恰在这几个世纪里，他们忙着灭绝“弱者”——正是他们的迫害，把这些弱者炼成了“超人”，如今正带着雷霆之怒起来消灭他们——同时把自己泡进软化人的罪恶和疲软的道德筋骨里。当我在他们最郑重的玄思当中放声大笑时，他们瞪着我、惊诧莫名，这又何足为怪？
 
 ## IX The Fall of Nu-Yok / IX 纽-约的陷落
 
@@ -958,9 +956,9 @@ My position among the Hans, in this period, was a peculiar one. I was at once a 
 ===Chinese===
 这个时期，我在汉人中间的处境很奇特。我既是一个严加看守的囚徒，又是一位受敬的宾客。圣-兰坦白告诉我，只要我对他或他的宫廷还是一件认真研究的对象、一帖动脑子的消遣，我就一直是后者。我壮着胆子问他，等我不再是了，会怎么处置我。
 
-"那还用问，"他说，"自然是消灭。不然呢？看守你前前后后要耗十五个人的差事；而人，你懂的，少说十八年才生得出、养得成。"他皱着眉头沉吟了片刻。"顺便说，这事我得跟生育教育署（Birth and Educational Bureau）提一提。他们得研究出加快生长的法子，哪怕牺牲智力发育也在所不惜。你们这些野林子里的人这样闹翻天，我们的人口家底就得更厚，而且是非厚不可。
+“那还用问，”他说，“自然是消灭。不然呢？看守你前前后后要耗十五个人的差事；而人，你懂的，少说十八年才生得出、养得成。”他皱着眉头沉吟了片刻。“顺便说，这事我得跟生育教育署（Birth and Educational Bureau）提一提。他们得研究出加快生长的法子，哪怕牺牲智力发育也在所不惜。你们这些野林子里的人这样闹翻天，我们的人口家底就得更厚，而且是非厚不可。
 
-"不过，"他的口气松快了些，"眼下你还不必为这前景操心。你确实顶住了我们的精神分析师和催眠师，从军事情报的角度看对我们没价值了；可作为一名哲人，你实在有意思得很。"
+“不过，”他的口气松快了些，“眼下你还不必为这前景操心。你确实顶住了我们的精神分析师和催眠师，从军事情报的角度看对我们没价值了；可作为一名哲人，你实在有意思得很。”
 
 ===Original===
 He broke off to give his attention to a gorgeously uniformed official who suddenly appeared on the large viewplate that formed one wall of the apartment. So perfectly did this mechanism operate, that the man might have been in the room with us. He made a low obeisance, then rose to his full height and looked at his ruler with malicious amusement.
@@ -978,13 +976,13 @@ For an instant San-Lan sat as though paralyzed. Then he leaped to his feet, faci
 ===Chinese===
 他顿住话头，去理会一名华服军官——那人突然出现在构成居室一面墙的大视屏上。这机械运转得太完美，那人简直就像同我们在一间屋里。他深深一躬，随即挺直身子，带着幸灾乐祸的神色望着他的主子。
 
-"天生至尊，"他说，"怀着无上的痛楚，臣向您禀报噩耗。"
+“天生至尊，”他说，“怀着无上的痛楚，臣向您禀报噩耗。”
 
-圣-兰给了他狠狠的一眼。"你要是不让我一边听禀报一边看你的脸，这噩耗还能少难受一点。"
+圣-兰给了他狠狠的一眼。“你要是不让我一边听禀报一边看你的脸，这噩耗还能少难受一点。”
 
 于是那人隐去了，视屏重新映出洛-坦以北群山的寻常景象；话音却继续着：
 
-"天生至尊，纽-约舰队已全军覆没，城市已成废墟，新组建的地面旅残存 10,000 人，退入了伦-达克（Ron-Dak，即阿迪朗达克山）的丘陵，正被部民团团围住，步步紧逼。"
+“天生至尊，纽-约舰队已全军覆没，城市已成废墟，新组建的地面旅残存 10,000 人，退入了伦-达克（Ron-Dak，即阿迪朗达克山）的丘陵，正被部民团团围住，步步紧逼。”
 
 有一瞬，圣-兰僵坐着，仿佛瘫了。随即他一跃而起，直面视屏。
 
@@ -996,11 +994,11 @@ For an instant San-Lan sat as though paralyzed. Then he leaped to his feet, faci
 “Heaven-Born, Lui-Lok committed suicide. He leaped into a ray, when the rockets of the tribesmen began to penetrate the ray-wall. Lip-Hung is in command of the survivors. We have just had a message from him. We could not understand all of it. Reception was very weak because he is operating with emergency apparatus on Bah-Flo power. The Nu-Yok power broadcast plant has been blown up. Lip-Hung begs for a rescue fleet.”
 
 ===Chinese===
-"让我看见你！"他厉声道。山景霎时消失，那情报官重新露面，这一回面有惧色了。
+“让我看见你！”他厉声道。山景霎时消失，那情报官重新露面，这一回面有惧色了。
 
-"卢-洛（Lui-Lok）人在哪里？"他吼道。"把他切到我的北屏上。丢了城的指挥官受酷刑处死。切进来。切进来！"
+“卢-洛（Lui-Lok）人在哪里？”他吼道，“把他切到我的北屏上。丢了城的指挥官受酷刑处死。切进来。切进来！”
 
-"天生至尊，卢-洛自尽了。部民的火箭开始穿透射线墙时，他跳进了一道光束。利-洪（Lip-Hung）现在指挥残部。我们刚收到他一条讯息，没能全听清。接收很弱，因为他用的是应急设备，靠巴-弗洛的电力运转。纽-约的电力广播厂已被炸毁。利-洪恳求一支救援舰队。"
+“天生至尊，卢-洛自尽了。部民的火箭开始穿透射线墙时，他跳进了一道光束。利-洪（Lip-Hung）现在指挥残部。我们刚收到他一条讯息，没能全听清。接收很弱，因为他用的是应急设备，靠巴-弗洛的电力运转。纽-约的电力广播厂已被炸毁。利-洪恳求一支救援舰队。”
 
 ===Original===
 San-Lan, his expression momentarily becoming more vicious, now was striding up and down the room, while the poor wretch in the viewplate, thoroughly scared at last, stood trembling.
@@ -1014,9 +1012,9 @@ San-Lan waved his hand in dismissal. The officer dissolved from view, and the mo
 ===Chinese===
 圣-兰的脸色霎时更凶了，在屋里大步踱来踱去，视屏里那个可怜虫终于吓破了胆，站在那里发抖。
 
-"什么！"暴君尖声道。"他求救。救什么？救 10,000 个败军之将和一堆破烂的应急家什？没有舰队？没有城？他和他的 10,000 人，我赏给部民了！他们如今对我们毫无用处！滚！消失！不，等等！畜生们的火箭，可曾穿透过别的城的射线墙？"
+“什么！”暴君尖声道，“他求救。救什么？救 10,000 个败军之将和一堆破烂的应急家什？没有舰队？没有城？他和他的 10,000 人，我赏给部民了！他们如今对我们毫无用处！滚！消失！不，等等！畜生们的火箭，可曾穿透过别的城的射线墙？”
 
-"没有，天生至尊，没有。只有在纽-约，部民用了一种裹壳的火箭，同他们那些小飞行器上用的神秘物质一模一样，射线化不掉它。"（他指的当然是因纳特隆。）
+“没有，天生至尊，没有。只有在纽-约，部民用了一种裹壳的火箭，同他们那些小飞行器上用的神秘物质一模一样，射线化不掉它。”（他指的当然是因纳特隆。）
 
 圣-兰挥手屏退。那军官从视界里消散，群山重新浮现，仿佛整面屋墙都是玻璃做的。
 
@@ -1032,9 +1030,9 @@ Thus confronted, there stole over me that same detached feeling that possessed m
 ===Chinese===
 他放慢了脚步，来回踱着。此刻他成了笼中的老虎，脸上刻满仇恨，刻满厄运预临的绝望。
 
-"被赶进山里了，"他喃喃自语，"剩下不到 10,000 人。像畜生一样被追猎——追猎他们的，恰恰是我们自己追猎了几个世纪的畜生。可咒我们的祖先，竟放过了那窝崽子里的一条活命！"他把紧攥的双拳举过头顶摇晃。忽然想起我来，他转过身，怒目而视。
+“被赶进山里了，”他喃喃自语，“剩下不到 10,000 人。像畜生一样被追猎——追猎他们的，恰恰是我们自己追猎了几个世纪的畜生。可咒我们的祖先，竟放过了那窝崽子里的一条活命！”他把紧攥的双拳举过头顶摇晃。忽然想起我来，他转过身，怒目而视。
 
-"林子里的人，你有什么话说？"他喝问。
+“林子里的人，你有什么话说？”他喝问。
 
 这样被逼到当面，一种超然之感悄悄爬上我心头，同我被立为怀俄明帮头领那天的感觉一模一样。
 
@@ -1042,13 +1040,13 @@ Thus confronted, there stole over me that same detached feeling that possessed m
 “It is the end of the Air Lords of Han,” I said quietly. “For five centuries command of the air has meant victory. But this is so no longer. For more than three centuries your great, gleaming cities have been impregnable in all their arrogant visibility. But that day is done also. Victory returns once more to the ground, to men invisible in the vast expanse of the forest which covers the ruins of the civilization destroyed by your ancestors. Ye have sown destruction. Ye shall reap it!
 
 ===Chinese===
-"这是汉人空主的末日，"我平静地说。"五个世纪以来，制空权即胜利。如今不是了。三百多年里，你们那些巍峨闪耀的城池，傲然炫目，固若金汤。那样的日子也完了。胜利重又回到地面，回到隐身在茫茫森林里的人们中间——那森林覆盖着被你们祖先毁掉的文明的废墟。你们播下的是毁灭。你们收获的也将是毁灭！
+“这是汉人空主的末日，”我平静地说，“五个世纪以来，制空权即胜利。如今不是了。三百多年里，你们那些巍峨闪耀的城池，傲然炫目，固若金汤。那样的日子也完了。胜利重又回到地面，回到隐身在茫茫森林里的人们中间——那森林覆盖着被你们祖先毁掉的文明的废墟。你们播下的是毁灭。你们收获的也将是毁灭！
 
 ===Original===
 “Your ancestors thought they had made mere beasts of the American race. Physically you did reduce them to the state of beasts. But men do have souls, San-Lan, and in their souls the Americans still cherished the spark of manhood, of honor, of independence. While the Hans have degenerated into a race of sleek, pampered beasts themselves, they have unwittingly bred a race of supermen out of those they sought to make animals. You have bred your own destruction. Your cities shall be blasted from their foundations. Your air fleets shall be brought crashing to earth. You have your choice of dying in the wreckage, or of fleeing to the forests, there to be hunted down and killed as you have sought to destroy us!”
 
 ===Chinese===
-"你们的祖先自以为把美国种族变成了纯粹的畜生。在肉体上，你们确实把他们贬到了畜生的境地。但人是有灵魂的，圣-兰，而在灵魂里，美国人始终珍藏着人之为人的火种，荣誉的火种，独立的火种。汉人自己退化成了一族油光水滑、娇生惯养的畜生，却在不自知之中，把他们想变成动物的那一族，育成了一族超人。你们育出了自己的毁灭。你们的城将被从根基上轰掉。你们的空中舰队将被砸落大地。你们自己挑吧：死在废墟里，或者逃进森林，在那儿被搜出、杀掉，正如你们想毁灭我们一样！"
+“你们的祖先自以为把美国种族变成了纯粹的畜生。在肉体上，你们确实把他们贬到了畜生的境地。但人是有灵魂的，圣-兰，而在灵魂里，美国人始终珍藏着人之为人的火种，荣誉的火种，独立的火种。汉人自己退化成了一族油光水滑、娇生惯养的畜生，却在不自知之中，把他们想变成动物的那一族，育成了一族超人。你们育出了自己的毁灭。你们的城将被从根基上轰掉。你们的空中舰队将被砸落大地。你们自己挑吧：死在废墟里，或者逃进森林，在那儿被搜出、杀掉，正如你们想毁灭我们一样！”
 
 ===Original===
 And the ruler of all the Hans shrank back from my outstretched finger as though it had been in truth the finger of doom.
@@ -1064,7 +1062,7 @@ But only for a moment. Suddenly he snarled and crouched as though to spring at m
 
 但只缩了一下。他忽然狞笑一声，蹲下身子，像要赤手空拳朝我扑来。然而凭着意志的一阵大力痉挛，他重新控制住自己，摆出一副安静的威仪，甚至还笑了——一个缓慢的、歪歪扭扭的笑。
 
-"不，"他答着自己的心思说，"我现在不杀你。你要继续活下去，我尊贵的客人，亲眼看看我们怎样把你的畜生同胞从他们的森林里斩尽杀绝。亲耳听听他们垂死的哀嚎。汉人的冷科学，胜过你们那套冒牌学问。我们一时大意了。让你们长出了几分脑子，代价不小。但我们仍然占着上风。我们要开进森林，同你们会一会。我们要在你们自己的地界里打败你们。等你亲眼所见、亲耳所闻之后，我的议事会将为你设计一场科学酷刑之死，那是世界史上还没有人享有过的殊荣。"
+“不，”他答着自己的心思说，“我现在不杀你。你要继续活下去，我尊贵的客人，亲眼看看我们怎样把你的畜生同胞从他们的森林里斩尽杀绝。亲耳听听他们垂死的哀嚎。汉人的冷科学，胜过你们那套冒牌学问。我们一时大意了。让你们长出了几分脑子，代价不小。但我们仍然占着上风。我们要开进森林，同你们会一会。我们要在你们自己的地界里打败你们。等你亲眼所见、亲耳所闻之后，我的议事会将为你设计一场科学酷刑之死，那是世界史上还没有人享有过的殊荣。”
 
 ---
 
@@ -1076,7 +1074,7 @@ Upon my capture by the Hans, my wife, Wilma, courageously had assumed command of
 Boss Handan, of the Winslows, who was directing the American forces investing Nu-Yok, contented himself for several weeks with maintaining our lines, while waiting for the completion of the first supply of inertron-jacketed rockets. At last they arrived with a limited quantity of very high-powered atomic shells, a trifle over a hundred of them to be exact. But this number, it was estimated, would be enough to reduce the city to ruins. The rockets were distributed, and the day for the final bombardment was set.
 
 ===Chinese===
-这里我得暂且岔开自己的历险，简短讲一讲纽-约陷落的经过，这是我当时事后才知道的。
+这里我得暂且岔开自己的历险，简短讲一讲纽-约陷落的经过，这是我事后才知道的。
 
 我被汉人俘走之后，我的妻子威尔玛毅然接过了我的帮——怀俄明帮——的指挥权。
 
@@ -1110,11 +1108,11 @@ Where an instant before had stood the high-flung masses and towers of Nu-Yok, gl
 Surging billows of debris were hurled skyward on gigantic pulsations of blinding light, to the detonations that shook men from their feet in many sections of the American line seven and eight miles away.
 
 ===Chinese===
-哈丹对着超波电话吼出的命令，城里环形包围圈里的每一名美国长枪手自然都听见了，除了配发因纳特隆火箭的那些，其余几乎全都把火力转向了汉人空舰。
+哈丹对着超波电话吼出的命令，围城环形包围圈里的每一名美国长枪手自然都听见了，除了配发因纳特隆火箭的那些，其余几乎全都把火力转向了汉人空舰。
 
 后者却死咬原定目标，立刻朝城市倾泻了一阵毁灭之雨，裂解射线墙拦也拦不住。那战果，连我们自己队伍里的人也为之生畏。
 
-方才一瞬还矗立着的纽-约那些高耸的楼群与尖塔，在灿烂的阳光里红、蓝、金交相辉映，隔着射线"墙"的虹彩微微闪动——此刻只剩一片巨大爆炸的翻腾乱局。
+方才一瞬还矗立着的纽-约那些高耸的楼群与尖塔，在灿烂的阳光里红、蓝、金交相辉映，隔着射线“墙”的虹彩微微闪动——此刻只剩一片巨大爆炸的翻腾乱局。
 
 滚滚的瓦砾巨浪被一道道炫目的强光抛上天，爆响隔着七、八英里，还把美国防线许多地段的人从脚上震倒。
 
@@ -1126,7 +1124,7 @@ It was all over in a few seconds. Nu-Yok had ceased to exist, and the waters of 
 Naturally, with the destruction of the city’s power-broadcasting plant the Han air fleet had plunged to earth.
 
 ===Chinese===
-如我所说，美国人手里的因纳特隆火箭只有百来枚，细长形，配普通枪用，但藏在森林底下的原子实验室造它们时超水平发挥。原子力的释放率将近 100%，每一枚都抵得上几百吨三硝基甲苯——五百年前第一次世界大战时，我管它叫"T.N.T."。
+如我所说，美国人手里的因纳特隆火箭只有百来枚，细长形，配普通枪用，但藏在森林底下的原子实验室造它们时超水平发挥。原子力的释放率将近 100%，每一枚都抵得上几百吨三硝基甲苯——五百年前第一次世界大战时，我管它叫“T.N.T.”。
 
 几秒钟便一切告终。纽-约不复存在了，海湾和河里的水，正灌进那个巨坑——片刻之前，那里还是曼哈顿下城底下的岩层。
 
@@ -1192,9 +1190,9 @@ But though I saw little of him after this, I remained a member of his household,
 The imperial apartments were located at the very summit of the Imperial Tower, the topmost pinnacle of the city, itself clinging to the sides and peak of the highest mountain in that section of the Rockies. There were days when the city seemed to be built on a rugged island in the midst of a sea of fleecy whiteness, for frequently the cloud level was below the peak. And on such days the only visual communications with the world below was through the viewplates which formed nearly all the interior walls of the thousands of apartments (for the city was, in fact, one vast building) and upon which the tenants could tune in almost any views they wished from an elaborate system of public television and projectoscope broadcasts.
 
 ===Chinese===
-圣-兰对我的态度起了变化。他不再像从前那样来找我作伴，我们那些互较长短的畅谈和斗智，从此告终。我猜想，我成了他一件不愉快的提醒物，提醒他那些宁愿忘掉的事，而我在眼前，便是厄运将临的凶兆。他没有立刻下令处死我，我相信，是出于对我的一种着迷：我是这族（在他眼里）神奇得一夜之间从林中"畜生"脱胎出来的超人的化身。
+圣-兰对我的态度起了变化。他不再像从前那样来找我作伴，我们那些互较长短的畅谈和斗智，从此告终。我猜想，我成了他一件不愉快的提醒物，提醒他那些宁愿忘掉的事，而我在眼前，便是厄运将临的凶兆。他没有立刻下令处死我，我相信，是出于对我的一种着迷：我是这族（在他眼里）神奇得一夜之间从林中“畜生”脱胎出来的超人的化身。
 
-不过，此后我虽很少见到他，却仍算他"家"中的一员——如果说一个连"家宅"影子都寻不见的地方也配叫家的话。
+不过，此后我虽很少见到他，却仍算他“家”中的一员——如果说一个连“家宅”影子都寻不见的地方也配叫家的话。
 
 帝国的宫室设在帝国塔（Imperial Tower）的极顶，那是全城的最高尖峰，而这座城本身就攀附在落基山那一带最高一座山的山坡和峰顶上。常常有那么几天，这座城仿佛建在茫茫雪白之海中一座嶙峋的孤岛上，因为云层常常落在峰顶之下。这样的日子里，同下面世界唯一的视觉联络，便只有视屏——这几千套宫室的几乎所有内墙都是视屏拼成的（这座城实际上是一座巨大的单体建筑）——住户们凭一套精深的公共电视与投射镜广播系统，几乎想调什么景致就能调什么景致。
 
@@ -1204,9 +1202,9 @@ Every Han city had many public-view broadcasting stations, operating on tuning r
 It was possible too, for a slightly higher fee, to make a mutual connection between apartments in the same or different cities, so that a family in Lo-Tan, for instance, might visit friends in Fis-Ko (San Francisco) taking their apartment, so to speak, along with them; being to all intents and purposes separated from their “hosts” only by a big glass wall which interfered neither with vision nor conversation.
 
 ===Chinese===
-每座汉人城都有许多公共视野广播台，使用的调谐波段不同其他通讯系统相扰。在洛-坦，只要肯多付一点点钱，一个市民尽可以兴致所至地去"游"海滨、湖泊或全国任何一地的森林——因为那样的景致一旦投到宫室的墙上，效果同隔着一面巨窗眺望实景一般无二。
+每座汉人城都有许多公共视野广播台，使用的调谐波段不同其他通讯系统相扰。在洛-坦，只要肯多付一点点钱，一个市民尽可以兴致所至地去“游”海滨、湖泊或全国任何一地的森林——因为那样的景致一旦投到宫室的墙上，效果同隔着一面巨窗眺望实景一般无二。
 
-再多付一点钱，还能在同城或异城的宫室之间接通双向连线：比如洛-坦的一户人家可以去拜访菲斯-科（Fis-Ko，即旧金山）的朋友，等于把自家的宫室随身带了去；同"东道"之间，实际上只隔着一面既不挡视线、也不碍交谈的大玻璃墙。
+再多付一点钱，还能在同城或异城的宫室之间接通双向连线：比如洛-坦的一户人家可以去拜访菲斯-科（Fis-Ko，即旧金山）的朋友，等于把自家的宫室随身带了去；同“东道”之间，实际上只隔着一面既不挡视线、也不碍交谈的大玻璃墙。
 
 ===Original===
 These public view and visitation projectoscopes explain that utter depth of laziness into which the Hans had been dragged by their civilization. There was no incentive for anyone to leave his apartment unless he was in the military or air service, or a member of one of the repair services which from time to time had to scoot through the corridors and shafts of the city, somewhat like the ancient fire departments, to make some emergency repair to the machinery of the city or its electrical devices.
@@ -1222,7 +1220,7 @@ Why should he leave his house? Food, wonderful synthetic concoctions of any desi
 At will he could tune in a theatrical performance of talking pictures. He could visit and talk with his friends. He breathed the freshest of filtered air right in his own apartment, at any temperature he desired, fragrant with the scent of flowers, the aromatic smell of the pine forests or the salt tang of the sea, as he might prefer. He could visit his friends at will, and though his apartment actually might be buried many thousand feet from the outside wall of the city, it was none the less an “outside” one, by virtue of its viewplate walls. There was even a tube system, with trunk, branch and local lines and an automagnetic switching system, by which articles within certain size limits could be despatched from any apartment to any other one in the city.
 
 ===Chinese===
-他想看有声影片的戏剧演出，随手一调就有。他能访友、同朋友交谈。他在自己宫室里呼吸着最新鲜的过滤空气，温度随心，想带花香就带花香，想带松林的辛香或海水的咸腥就带什么。他随时可以访友；他的宫室哪怕实际埋在离外墙几千英尺的深处，凭着那四面视屏墙，也照样算一间"外景房"。城内甚至有一套管道系统，干线、支线、地方线俱全，外加自动磁力换向装置，限尺寸以内的物件，可以从任何一间宫室发往城中任何另一间。
+他想看有声影片的戏剧演出，随手一调就有。他能访友、同朋友交谈。他在自己宫室里呼吸着最新鲜的过滤空气，温度随心，想带花香就带花香，想带松林的辛香或海水的咸腥就带什么。他随时可以访友；他的宫室哪怕实际埋在离外墙几千英尺的深处，凭着那四面视屏墙，也照样算一间“外景房”。城内甚至有一套管道系统，干线、支线、地方线俱全，外加自动磁力换向装置，限尺寸以内的物件，可以从任何一间宫室发往城中任何另一间。
 
 ===Original===
 The women actually moved about through the city more than the men, for they had no fixed duties. No work was required of them, and though nominally free, their dependence upon the government pension for their necessities and on their “husbands” (of the moment) for their luxuries, reduced them virtually to the condition of slaves.
@@ -1230,9 +1228,9 @@ The women actually moved about through the city more than the men, for they had 
 Each had her own apartment in the Lower City, with but a single small viewplate, very limited “visitation” facilities, and a minimum credit for food and clothing. This apartment was assigned to her on graduation from the State School, in which she had been placed as an infant, and it remained hers so long as she lived, regardless of whether she occupied it or not. At the conclusion of her various “marriages” she would return there, pending her endeavors to make a new match. Naturally, as her years increased, her returns became more frequent and her stay of longer duration, until finally, abandoning hope of making another match, she finished out her days there, usually in drunkenness and whatever other forms of cheap dissipation she could afford on her dole, starving herself.
 
 ===Chinese===
-女人倒比男人更多地满城走动，因为她们没有固定的职责。不要求她们做任何工作；她们名义上自由，可生计系于公家的津贴，奢华系于（眼下的）"丈夫"，实际上沦为了奴隶的境地。
+女人倒比男人更多地满城走动，因为她们没有固定的职责。不要求她们做任何工作；她们名义上自由，可生计系于公家的津贴，奢华系于（眼下的）“丈夫”，实际上沦为了奴隶的境地。
 
-每个女人在下城有自己的一间宫室，只有一面小视屏，"互访"的设施极其有限，衣食信用也只给最低额。这间宫室是她从官立学校（State School）毕业时分配的——她婴孩时便被送进那学校——只要她活着，宫室就一直是她的，住不住都一样。一场场"婚姻"结束之后，她便回到那里住下，一边设法再觅新欢。自然，年岁越长，她回去得越勤，住得越久，直到最后断了再嫁的指望，就在那里了却残生——通常是泡在醉乡里，泡在救济金买得起的种种廉价放浪里，半饿着自己。
+每个女人在下城有自己的一间宫室，只有一面小视屏，“互访”的设施极其有限，衣食信用也只给最低额。这间宫室是她从官立学校（State School）毕业时分配的——她婴孩时便被送进那学校——只要她活着，宫室就一直是她的，住不住都一样。一场场“婚姻”结束之后，她便回到那里住下，一边设法再觅新欢。自然，年岁越长，她回去得越勤，住得越久，直到最后断了再嫁的指望，就在那里了却残生——通常是泡在醉乡里，泡在救济金买得起的种种廉价放浪里，半饿着自己。
 
 ===Original===
 Men also received the same State pension, sufficient for the necessities but not for the luxuries of life. They got it only as an old-age pension, and on application.
@@ -1242,7 +1240,7 @@ When boys graduated from the State School they generally were “adopted” by t
 ===Chinese===
 男人也领同样的公家津贴，够糊口，不够奢侈。但他们只有到老才能领，而且要申请。
 
-男孩子从官立学校毕业时，通常被他们的父亲"认领"回家，进了父亲的宅里，享受的奢华远超他们自己的挣钱能力。倒不是父亲对他们浪费什么感情——如我前面解释过的，汉人在道德上已萎缩到这步田地，连科学都补不回来：爱意与亲情，如我们美国人所知的那种，在他们身上或是从未体验，或是被压抑着。取而代之的是肉欲和占有者的虚荣。只要儿子还能满足父亲的虚荣，花销又不叫他心疼，他便把儿子留在身边；仅此而已。
+男孩子从官立学校毕业时，通常被他们的父亲“认领”回家，进了父亲的宅里，享受的奢华远超他们自己的挣钱能力。倒不是父亲对他们浪费什么感情——如我前面解释过的，汉人在道德上极度萎缩，科学上却高度发达，以致爱意与亲情，如我们美国人所知的那种，在他们身上或是从未体验，或是被压抑着。取而代之的是肉欲和占有者的虚荣。只要儿子还能满足父亲的虚荣，花销又不叫他心疼，他便把儿子留在身边；仅此而已。
 
 ===Original===
 Young men, of course, started to work at the minimum wage, which was somewhat higher than the pension. There was work for everybody in positions of minor responsibility, but very little hard work.
@@ -1286,7 +1284,7 @@ Since many of these credit fortunes (The Hans had abandoned gold as a financial 
 
 男人不能把他在产业中的所有权传给儿子，那份权益随他的死亡而终止；但他那笔生息的信用积累，依法记给他的最长子。
 
-这些信用巨富（汉人几个世纪前就废除了金本位）有许多大得单凭利息就超过一个人的极致挥霍，于是便有了一个食利阶层，由长子们构成，把信用巨富一代代传下去。但次子们和女人们分不到这些财富，除非得蒙"满-丁"（Man-Din，即 Mandarin，"满大人"）——这些继承人的称呼——的恩赏。
+这些信用巨富（汉人几个世纪前就废除了金本位）有许多大得单凭利息就超过一个人的极致挥霍，于是便有了一个食利阶层，由长子们构成，把信用巨富一代代传下去。但次子们和女人们分不到这些财富，除非得蒙“满-丁”（Man-Din，即 Mandarin，“满大人”）——这些继承人的称呼——的恩赏。
 
 ===Original===
 These Man-Dins formed a distinct class of the population, and numbered about five percent of it. It was distinct from the “Ku-Li” (coolie) or common people, and from the “Ki-Ling” or aristocracy composed of those more energetic men (at least mentally more energetic) who were the active or retired executive heads of the various industrial, educational, military or political administrations.
@@ -1296,7 +1294,7 @@ A man might, if he so chose, transfer part of his credit to a woman favorite, wh
 When successful in this, and upon reassuming her freedom, a woman ranked socially and economically with the Man-Dins. But on her death, whatever remained of her credit was transferred to the Imperial fund.
 
 ===Chinese===
-这些满-丁构成人口中一个独特的阶层，约占百分之五。它不同于"苦力"（Ku-Li）即平民，也不同于"奇-令"（Ki-Ling）即贵族——那是由精力较旺的人（至少心智上精力较旺）组成的，他们是各产业、教育、军事或行政系统的在任或退休的执行官。
+这些满-丁构成人口中一个独特的阶层，约占百分之五。它不同于“苦力”（Ku-Li）即平民，也不同于“奇-令”（Ki-Ling）即贵族——那是由精力较旺的人（至少心智上精力较旺）组成的，他们是各产业、教育、军事或行政系统的在任或退休的执行官。
 
 男人若愿意，可以把一部分信用转给一个相好的女子，这笔信用便归她终身所有，或用到用完为止；于是大多数女人的头等大事——无论身为妻室还是相好——就是从某个阔男人手里诓出一注这样的体己。
 
@@ -1320,13 +1318,13 @@ As a matter of fact, San-Lan had under consideration a revolutionary change in e
 ===Chinese===
 自然，这个共同体最大的难题是刺激出生率。母亲特别信用的制度几百年前就开始了，但直到剥夺了女人其他一切生财能力之前，成效寥寥；而在我落笔的这个时代，纵有厚重的育儿重赏，也只是部分奏效。赏格再高，也难诱使女人们放弃收益更丰的轻佻营生。优生的标准也是一重障碍。
 
-事实上，圣-兰正酝酿着一场经济与道德标准上的革命性变革，不料林中人起事，搅了他的如意算盘。因为，正如他向我解释过的，要在他们种族那套他美其名曰"道德"的东西里，翻掉几百年的积习，绝非易事。
+事实上，圣-兰正酝酿着一场经济与道德标准上的革命性变革，不料林中人起事，搅了他的如意算盘。因为，正如他向我解释过的，要在他们种族那套他美其名曰“道德”的东西里，翻掉几百年的积习，绝非易事。
 
 ===Original===
 He had another reason too. The physically active men of the community were beginning to acquire a rather dangerous domination. These included men in the army, in the airships, and in those relatively few civilian activities in which machines could not do the routine work and thinking. Already common soldiers and air crews demanded and received higher remuneration than all except the highest of the Ki-Ling, the industrial and scientific leaders, while mechanics and repairmen who could, and would, work hard physically, commanded higher incomes than Princes of the Blood, and though constituting only a fraction of one percent of the population they actually dominated the city. San-Lan dared take no important step in the development of the industrial and military system without consulting their council or Yun-Yun (Union), as it was known.
 
 ===Chinese===
-他还有另一层缘故。城里干体力活的男人，正开始取得一种相当危险的支配地位。这包括军队里的、飞艇上的，以及那些机器干不了例行活计和例行思考的为数不多的平民行当里的男人。普通士兵和空勤早已索取并得到比奇-令中除最高层——产业与科学的领袖——之外所有人都高的报酬；肯出力、能吃苦的机械师和修理工，挣得比血亲王（Princes of the Blood）还多；他们虽只占人口的百分之一都不到，实际上却主宰着这座城。圣-兰在产业和军事体制上不敢迈任何重要一步，都得先咨询他们的议会，也就是所谓云-云（Yun-Yun，"工会"）。
+他还有另一层缘故。城里干体力活的男人，正开始取得一种相当危险的支配地位。这包括军队里的、飞艇上的，以及那些机器干不了例行活计和例行思考的为数不多的平民行当里的男人。普通士兵和空勤早已索取并得到比奇-令中除最高层——产业与科学的领袖——之外所有人都高的报酬；肯出力、能吃苦的机械师和修理工，挣得比血亲王（Princes of the Blood）还多；他们虽只占人口的百分之一都不到，实际上却主宰着这座城。圣-兰在产业和军事体制上不敢迈任何重要一步，都得先咨询他们的议会，也就是所谓云-云（Yun-Yun，“工会”）。
 
 ===Original===
 Socially the Han cities were in a chaotic condition at this time, between morals that were not morals, families that were not families, marriages that were not marriages, children who knew no homes, work that was not work, eugenics that didn’t work; Ku-Lis who envied the richer classes but were too lazy to reach out for the rewards freely offered for individual initiative; the intellectually active and physically lazy Ki-Lings who despised their lethargy; the Man-Din drones who regarded both classes with supercilious toleration; the Princes of the Blood, arrogant in their assumption of a heritage from a Heaven in which they did not believe; and finally the three castes of the army, air and industrial repair services, equally arrogant and with more reason in their consciousness of physical power.
@@ -1346,7 +1344,7 @@ Politically, San-Lan could balance the organizations of the army and the air fle
 ===Chinese===
 军队对所有阶层——空勤人员停港时也包括在内——行使着一种残忍而漫不经心、不分彼此的警察权。但它不敢碰修理工。据我所能了解，那些人休班时在城的走廊里任意游荡，撞见谁便把脾气发到谁头上，通行无阻。
 
-连血亲王都会带着二十名卫队闪进侧廊，给这些劳动"王"让路，而不肯冒险起一场冲突——不论是非曲直，那都可能给政府招来同云-云的麻烦——除非从亲王的账上往工人的账上重重划一笔信用。因为这座城的机器撑不过两个星期，准会出一起需要精巧手艺的事故，把它部分弄瘫。而云-云最善于翻脸，凡它能解读成冒犯其成员的事，它立刻记恨。
+连血亲王都会带着二十名卫队闪进侧廊，给这些劳动“王”让路，而不肯冒险起一场冲突——不论是非曲直，那都可能给政府招来同云-云的麻烦——除非从亲王的账上往工人的账上重重划一笔信用。因为这座城的机器撑不过两个星期，准会出一起需要精巧手艺的事故，把它部分弄瘫。而云-云最善于翻脸，凡它能解读成冒犯其成员的事，它立刻记恨。
 
 归根结底，真正统治汉人文明的，正是这些云-云的人——人数上最少的阶层——因为就一切实际作用而言，他们攥着那文明赖以存续的机器。
 
@@ -1380,7 +1378,7 @@ I first noticed the “escape tunnels” one day when I had descended to the low
 My attention was attracted to the tunnels by the unusual fact that men were busily entering and leaving them. Almost the entire repair force seemed to be concentrated here. Stocky, muscular men they were, with the same modified Oriental countenances as the rest of the Hans, but with a certain ruggedness about them that was lacking in the rest of the indolent population. They sweated as they labored over the construction of magnetic cars evidently designed to travel down these tunnels, automatically laying pipe lines for ventilation and temperature control. The tunnels themselves appeared to have been driven with disintegrator rays, which could bore rapidly through the solid rock, forming glassy iridescent walls as they bored, and involving no problem of debris removal.
 
 ===Chinese===
-"逃生隧道"是我头一天发现的，那天我下到了最深的一层，电子厂（Electronic Plant）所在的层：那里有一种叫"逆裂解机"（reverse disintegrator）的机器，由自动传送带喂进泥土和碎石，把材料送进裂解射线，将释放出的电子拘在磁场里，再慢慢把它们重塑成一批批金属和其他需要的元素。
+“逃生隧道”是我有一天头一回注意到的，那天我下到了最深的一层，电子厂（Electronic Plant）所在的层：那里有一种叫“逆裂解机”（reverse disintegrator）的机器，由自动传送带喂进泥土和碎石，把材料送进裂解射线，将释放出的电子拘在磁场里，再慢慢把它们重塑成一批批金属和其他需要的元素。
 
 吸引我注意隧道的，是一件反常的事：有许多人正忙着进进出出。几乎全部维修力量好像都集中在这里。他们个个敦实健壮，长相同其余汉人一样是变了样的东方脸，却带着一股懒散的国民身上没有的粗犷。他们一面流汗，一面赶造磁力车，显然是要开进这些隧道里去的，车又自动敷设通风和调温的管线。隧道本身显然是用裂解射线开出来的，射线钻透坚岩极快，钻过便结成玻璃般虹彩的四壁，连出渣的问题都没有。
 
@@ -1412,23 +1410,23 @@ The supreme ruler of the Hans smiled mockingly.
 
 汉人的至高主宰讥诮地笑了。
 
-"它们的用途，你没有不知道的道理，"他说，"因为你永远拦不住我们使用它们。这些隧道，是通往汉人新纪元的大道。你们的林中人把我们的城变成了陷阱，却困不住我们的头脑，困不住我们驾驭自然的伟力。我们依旧是主人；世界的主人，也是林中人的主人。
+“它们的用途，你没有不知道的道理，”他说，“因为你永远拦不住我们使用它们。这些隧道，是通往汉人新纪元的大道。你们的林中人把我们的城变成了陷阱，却困不住我们的头脑，困不住我们驾驭自然的伟力。我们依旧是主人；世界的主人，也是林中人的主人。
 
-"你们用爆炸的火箭、用躲在几英里外我们光束寻不见的隐蔽阵地里作战的战略，革了战争战术的命。你们把我们的船赶出了天空，你们也许还要毁掉我们的城。可到那时我们早已走了。
+“你们用爆炸的火箭、用躲在几英里外我们光束寻不见的隐蔽阵地里作战的战略，革了战争战术的命。你们把我们的船赶出了天空，你们也许还要毁掉我们的城。可到那时我们早已走了。
 
-"我们就顺着这些隧道，迁往我们的新城，深深藏在地下，远远散布在群山之中。它们如今已近完工。
+“我们就顺着这些隧道，迁往我们的新城，深深藏在地下，远远散布在群山之中。它们如今已近完工。
 
-"你们永远轰不掉它们，哪怕用你们威力最大的炸药，因为找到它们，比我们在绵延多少英里的树叶帷幕下找一个森林枪手还要难，而且它们埋得太深。"
+“你们永远轰不掉它们，哪怕用你们威力最大的炸药，因为找到它们，比我们在绵延多少英里的树叶帷幕下找一个森林枪手还要难，而且它们埋得太深。”
 
-"可是，"我反驳道，"人不能像鼹鼠一样长年脱离天光过活，离了太阳那滋养身心的射线。"
+“可是，”我反驳道，“人不能像鼹鼠一样长年脱离天光过活，离了太阳那滋养身心的射线。”
 
-"不能吗？"圣-兰讥笑。"野部民也许不能，可我们是一个文明。我们要在大地的肚肠里定制自己的日光。必要时，我们还能合成自己的空气——不是大自然那种载满细菌的空气，而是绝对纯净的空气。我们的地下城将按需人工供暖或制冷。我们想住地下，为何住不得？我们的一切所需，本来就是全合成的。
+“不能吗？”圣-兰讥笑道，“野部民也许不能，可我们是一个文明。我们要在大地的肚肠里定制自己的日光。必要时，我们还能合成自己的空气——不是大自然那种载满细菌的空气，而是绝对纯净的空气。我们的地下城将按需人工供暖或制冷。我们想住地下，为何住不得？我们的一切所需，本来就是全合成的。
 
-"你们也没法用电子指示器找到我们的城。
+“你们也没法用电子指示器找到我们的城。
 
-"你瞧，罗杰斯，我知道你打的什么主意。我们的科学家周密筹划过。我们全部的机器和工序都会屏蔽起来，地面上不会存在一丝电子扰动。
+“你瞧，罗杰斯，我知道你打的什么主意。我们的科学家周密筹划过。我们全部的机器和工序都会屏蔽起来，地面上不会存在一丝电子扰动。
 
-"然后，我们将从地下城里从容出动，对你们的林中野人打一场毫不留情的战争，直到完成我们祖先早该完成的事——把他们斩尽杀绝，一个不留。"
+“然后，我们将从地下城里从容出动，对你们的林中野人打一场毫不留情的战争，直到完成我们祖先早该完成的事——把他们斩尽杀绝，一个不留。”
 
 ===Original===
 He thrust his jeering face close to mine. “Have you any answer to that?” he demanded.
@@ -1444,13 +1442,13 @@ Naturally I was worried. I would have given much if I could have passed this inf
 ---
 
 ===Chinese===
-他把那张讥笑的脸凑到我鼻子前。"对此你有什么话说？"他逼问。
+他把那张讥笑的脸凑到我鼻子前。“对此你有什么话说？”他逼问。
 
 我直想一拳砸在他脸上，此外想不出别的回答。可我按捺住了，还硬挤出一阵开怀大笑，好激怒他。
 
-"好一个妙计，"我承认，"可你们来不及办成。不等你们的新城完工，你们早就完蛋了。"
+“好一个妙计，”我承认，“可你们来不及办成。不等你们的新城完工，你们早就完蛋了。”
 
-"本星期之内即可完工，"他得意洋洋地答道，"我们并没有睡觉，我们的机械与科学资源使我们既是大地之主，也是时间之主。你等着瞧。"
+“本星期之内即可完工，”他得意洋洋地答道，“我们并没有睡觉，我们的机械与科学资源使我们既是大地之主，也是时间之主。你等着瞧。”
 
 我自然忧心忡忡。这情报要是能传给我们的人，叫我付出什么都行。
 
@@ -1468,7 +1466,7 @@ Members of Strategy Board, Base Commanders of military units, and San-Lan himsel
 ===Chinese===
 但两天之后，我心里猛地涌起一阵狂喜：东边远处、南边远处，都传来了火箭炮火连绵不断的滚雷。当时我在自己的公寓里。看守我的汉人上尉照例陪着我，两名卫兵就站在门内，其余的在外面走廊上。我一听见，便用眼色询问我的狱卒。他点头认可，我便做了洛-坦城里每一个闲人此刻都在做的事：调到军事总部视野与控制室的本地广播。
 
-仿佛我公寓的一面墙消融了，我们望进了一间没有墙壁也没有天花板的大厅——取代它们的是一个半球体的内面，那其实是一面巨大的视屏，屋里的人从它可以望见四面八方。厅里摆着约 200 名参谋军官的办公桌。每张桌子配着自己的一套小视屏，每名军官负责"地图"上一个指定的方向扇区，各自埋头用远程投射镜巡查，全不管穹屏上投出的全景。
+仿佛我公寓的一面墙消融了，我们望进了一间没有墙壁也没有天花板的大厅——取代它们的是一个半球体的内面，那其实是一面巨大的视屏，屋里的人从它可以望见四面八方。厅里摆着约 200 名参谋军官的办公桌。每张桌子配着自己的一套小视屏，每名军官负责“地图”上一个指定的方向扇区，各自埋头用远程投射镜巡查，全不管穹屏上投出的全景。
 
 正中一张抬高的圆形桌——整张桌子全由视屏拼成——坐着执政元帅（Executive Marshal），扫视着半球面，不时唤出某一扇区的望远景到他的桌屏上，还留意着防区观察员呼唤时闪起的一盏盏淡绿色小信号灯。
 
@@ -1490,7 +1488,7 @@ Somewhere on the floor of the Observation room, of course, was a Sector Observer
 
 战场显然在这道岭之外，还远在其外，因为屏上什么也看不见，只有一片被连绵不定的光脉动浸透的迷蒙雾霭，那道低矮的山岭衬在雾前，轮廓鲜明地凸出来。
 
-观测室地板上某个位置，自然坐着一名防区观察员，正眺望那道岭的背后，多半是透过第二或第三"环"上的一座投射镜站——那环也许就设在那道岭上，也许在更远处。
+观测室地板上某个位置，自然坐着一名防区观察员，正眺望那道岭的背后，多半是透过第二或第三“环”上的一座投射镜站——那环也许就设在那道岭上，也许在更远处。
 
 ===Original===
 At the very moment I was wishing for his facilities the Executive Marshal leaned over to a microphone and gave an order in a low tone. The hemispherical view dissolved, and another took its place, from the third circle. And the view was now that which would be seen by a man standing on the low distant ridge.
@@ -1508,11 +1506,11 @@ There was another broad valley, a wide and deep canyon, in fact, and beyond this
 
 又是一条宽阔的山谷，其实是一道又宽又深的峡谷，峡谷之外又有一道山岭，岭的轮廓已开始渐渐隐入弹幕缓缓漫来的雾霭。巨大火箭爆裂的闪光，一刻比一刻鲜明。
 
-"那是戈克-曼岭，"公寓里我身旁的汉人军官沉吟道，"林中人必定还在那岭五十多英里之外。"
+“那是戈克-曼岭，”公寓里我身旁的汉人军官沉吟道，“林中人必定还在那岭五十多英里之外。”
 
-"你怎么算的？"我好奇地问。
+“你怎么算的？”我好奇地问。
 
-"因为显然他们还没穿透我们的斥候线。瞧离穹屏最近的那圈观察员，一个个都忙着看桌屏。他们同斥候线保持着联络。斥候线的广播还在运转。看样子那条线还没被洞穿，只是部民的火箭正越线飞过来，落在这一侧。"
+“因为显然他们还没穿透我们的斥候线。瞧离穹屏最近的那圈观察员，一个个都忙着看桌屏。他们同斥候线保持着联络。斥候线的广播还在运转。看样子那条线还没被洞穿，只是部民的火箭正越线飞过来，落在这一侧。”
 
 ===Original===
 All through the night the barrage continued. At times it seemed to creep closer and then recede again. Finally it withdrew, pulling back to the American lines, to alternately advance and recede. At last I went to sleep. The Han officer seemed to be a relatively good-natured fellow, for one of his race, and he promised to awake me if anything further of interest took place.
@@ -1562,7 +1560,7 @@ The air balls took heavy toll of the morale of the Hans before they were clearly
 Their first appearance was quite mysterious. One uneasy night, while the pulsating growl of the distant barrage kept the nerves of the city’s inhabitants on edge, there was an explosion near the top of a pinnacle not far from the Imperial Tower. It occurred at the 732nd level, and caused the structure above it to lean and sag, though it did not fall.
 
 ===Chinese===
-接着登场的是"空球"（air ball）——美国人把一条古老的空中与潜艇战术原则，借遥控原理的现代应用，来了一次出人意料的巧妙复活。
+接着登场的是“空球”（air ball）——美国人把一条古老的空中与潜艇战术原则，借遥控原理的现代应用，来了一次出人意料的巧妙复活。
 
 空球还没有被汉人弄明白，就先重重地啃了他们的士气；说实话，弄明白之后也一样。
 
@@ -1572,7 +1570,7 @@ Their first appearance was quite mysterious. One uneasy night, while the pulsati
 Repair men who shot up the shafts a few minutes later to bring new broadcast lamps to replace those which had been shattered, reported what seemed to be a sphere of metal, about three feet in diameter, with a four-inch lens in it, floating slowly down the shaft, as though it were some living creature making a careful examination, pausing now and then as its lens swung about like a great single eye. The moment this “eye” turned upon them, they said, the ball “rushed” down on them, crushing several to death in its vicious gyrations, and jamming the mechanism of the elevator, though failing to crash through it. Then, said the wounded survivors, it floated back up the shaft, watchfully “eyeing” them, and slipped off to the side at the wrecked level.
 
 ===Chinese===
-几分钟后，修理工们顺着井道窜上去，送新广播灯替换震碎的灯，他们报告说，看见一个金属圆球，直径约三英尺，球上嵌着一枚四英寸的透镜，正顺着井道缓缓下沉，仿佛一头活物在仔细查勘，时而停一停，透镜像一只巨大的独眼扫来扫去。他们说，这只"眼"一转到他们身上，圆球便朝他们"猛冲"下来，一阵狂暴的回旋碾压死好几个人，还把升降机的机械卡死，只是没能砸穿它。随后——受伤的幸存者说——它又警惕地"盯"着他们，顺着井道浮了回去，在出事的那层拐进侧道不见了。
+几分钟后，修理工们顺着井道窜上去，送新广播灯替换震碎的灯，他们报告说，看见一个金属圆球，直径约三英尺，球上嵌着一枚四英寸的透镜，正顺着井道缓缓下沉，仿佛一头活物在仔细查勘，时而停一停，透镜像一只巨大的独眼扫来扫去。他们说，这只“眼”一转到他们身上，圆球便朝他们“猛冲”下来，一阵狂暴的回旋碾压死好几个人，还把升降机的机械卡死，只是没能砸穿它。随后——受伤的幸存者说——它又警惕地“盯”着他们，顺着井道浮了回去，在出事的那层拐进侧道不见了。
 
 ===Original===
 The next night several of these air balls were seen, following explosions in various towers and sections of the city roof and walls. In each case repair gangs were “rushed” by them, and suffered many casualties. On the third night a few of the air balls were destroyed by the repair men and guards, who now were equipped with disintegrator pistols.
@@ -1582,7 +1580,7 @@ This, however, was pretty costly business, for in each case the ray bored into t
 After this the explosions ceased. But for many days the sudden appearances of those air balls in the corridors and shafts of the city caused the greatest confusion, and many times they were the cause of death and panic.
 
 ===Chinese===
-第二天夜里，城中好几座塔楼和几处顶盖、墙面相继爆炸，随后便见到了好几只这样的空球。每一处，赶来的维修队都被它们"冲杀"，死伤枕藉。第三夜，装备了裂解手枪的修理工和卫兵打掉了其中几只。
+第二天夜里，城中好几座塔楼和几处顶盖、墙面相继爆炸，随后便见到了好几只这样的空球。每一处，赶来的维修队都被它们“冲杀”，死伤枕藉。第三夜，装备了裂解手枪的修理工和卫兵打掉了其中几只。
 
 可这买卖代价不小：每一回，射线都穿进目标身后的走廊和井道壁，毁掉大批机器，伤及该区段的结构件，钻进宫室，夺走若干条性命。何况空球一毁，就没法拿去作科学检验了。
 
@@ -1648,15 +1646,15 @@ It swung slowly around until the lens faced me again, and floated gently into po
 ===Chinese===
 它慢慢转过来，直到透镜又对准我，轻轻浮到我脸前取平，仿佛用那只空白的四英寸独眼端详我。然后它开口了，带着金属的声音。
 
-"如果你是美国人，"它说，"报上姓名、所属帮和位置。"
+“如果你是美国人，”它说，“报上姓名、所属帮和位置。”
 
-"我是安东尼·罗杰斯，"我答道，还有一半发懵，"怀俄明帮头领。我的俯冲艇在同一条汉船交战时被打残，向西漂了几百英里，随后我被汉人俘虏。你杀掉的这些汉人，是我的卫队。"
+“我是安东尼·罗杰斯，”我答道，还有一半发懵，“怀俄明帮头领。我的俯冲艇在同一条汉船交战时被打残，向西漂了几百英里，随后我被汉人俘虏。你杀掉的这些汉人，是我的卫队。”
 
 ===Original===
 “Good!” ejaculated the metal ball. “We have been hunting for you with these remote control rockets for two weeks. We knew you had been captured. A Han message was picked up. Close the door of your room, and hide this ball somewhere. I have turned off the rocket power. Put it on your couch. Throw some pillows over it. Get out of sight. We’ll speak softly, so no Hans can hear, and we’ll speak only when you speak to us.”
 
 ===Chinese===
-"好！"金属球呼喊道。"我们带着这些遥控火箭找了你两个星期。我们知道你被俘了。截获过一条汉人讯息。关上你的房门，把这球藏到什么地方。我已关掉火箭动力。把它放上你的卧榻，拿枕头盖住，别露出来。我们轻声说话，汉人听不见；而且只在你先开口时我们才说。"
+“好！”金属球呼喊道，“我们带着这些遥控火箭找了你两个星期。我们知道你被俘了。截获过一条汉人讯息。关上你的房门，把这球藏到什么地方。我已关掉火箭动力。把它放上你的卧榻，拿枕头盖住，别露出来。我们轻声说话，汉人听不见；而且只在你先开口时我们才说。”
 
 ===Original===
 The ball, I found, was floating freely in the air. So perfectly was it balanced with ultron and inertron that it had about the weight of a spider web. Ultimately, I suppose, it would have settled to the floor. But I had no time for such an idle experiment. I quickly pushed it to my couch, where I threw a couple of pillows and some of the bed clothes over it. Then I threw myself back on the couch with my head near it. If the dead guards outside attracted attention, and the Han patrol entered, I could report the attack by the “air ball” and claim that I had been knocked unconscious by it.
@@ -1664,9 +1662,9 @@ The ball, I found, was floating freely in the air. So perfectly was it balanced 
 “One moment,” said the ball, after I reported myself ready to talk. “Here is someone who wants to speak to you.” And I nearly leaped from the couch with joy when, despite the metallic tone of the instrument, I recognized the eager, loving voice of my wife, almost hysterical in her own joy at talking to me again.
 
 ===Chinese===
-我发现这球自由自在地悬在空中。它用乌尔特隆和因纳特隆配重配得那么精妙，分量约莫只有一张蛛网。到末了，我想它总会慢慢落到地板上。可我没闲工夫做这种试验。我赶紧把它推到卧榻上，扔了两只枕头和几件床上用物盖住，然后自己也往榻上一倒，头挨着它。外头那些死卫兵若招来了人，汉人巡逻队进来，我可以报告"空球"来袭，说自己被它砸昏了过去。
+我发现这球自由自在地悬在空中。它用乌尔特隆和因纳特隆配重配得那么精妙，分量约莫只有一张蛛网。到末了，我想它总会慢慢落到地板上。可我没闲工夫做这种试验。我赶紧把它推到卧榻上，扔了两只枕头和几件床上用物盖住，然后自己也往榻上一倒，头挨着它。外头那些死卫兵若招来了人，汉人巡逻队进来，我可以报告“空球”来袭，说自己被它砸昏了过去。
 
-"稍等，"我报告说可以通话之后，圆球说。"这儿有人要同你说话。"尽管隔着器械的金属腔，我还是听出了我妻子那急切而多情的声音——重又同我说话，她的喜悦近乎癫狂——我差点从卧榻上跳了起来。
+“稍等，”我报告说可以通话之后，圆球说，“这儿有人要同你说话。”尽管隔着器械的金属腔，我还是听出了我妻子那急切而多情的声音——重又同我说话，她的喜悦近乎癫狂——我差点从卧榻上跳了起来。
 
 ## XIII Escape! / XIII 逃亡！
 
@@ -1686,7 +1684,7 @@ The air balls were simply miniature swoopers of spherical shape, ultronically co
 The Han airship or any other target selected by the operator of such a combination was doomed. There was no escape. The spheres and torpedoes were too small to be hit. They could travel with the speed of bullets. They could trail a ship indefinitely, hover a safe distance from their mark, and strike at will. Finally, neither darkness nor smoke screens were any bar to their ultronic vision. The spheres, which had penetrated and explored Lo-Tan in their search for me, had floated through breaches in the walls and roofs made by their advance torpedoes.
 
 ===Chinese===
-空球不过是球形的微型俯冲艇，由几英里外的操作员在控制台前以超波操控，球上超波电视透镜在预定焦点拍到什么，他们的视屏上便是什么。主推进火箭发动机位于透镜的正对面，因此驾驭它只消让目标的影像始终居中在视屏的十字标线上。外壳对着陀螺稳定的核心，可随意作磁力移动。辅助火箭发动机让操作员能使球体侧移、后退或升降。有些球还装了设备，操作员通过超波广播不但能看，还能听；潜入洛-坦内部的大多数，则装了"话筒"，指望找到我、接上联络。还有一些装了二级控制——也就是说，操作端控制指挥着前面的视球，再透过它监视并驾驭一具走在前面的空中鱼雷（air torpedo）。
+空球不过是球形的微型俯冲艇，由几英里外的操作员在控制台前以超波操控，球上超波电视透镜在预定焦点拍到什么，他们的视屏上便是什么。主推进火箭发动机位于透镜的正对面，因此驾驭它只消让目标的影像始终居中在视屏的十字标线上。外壳对着陀螺稳定的核心，可随意作磁力移动。辅助火箭发动机让操作员能使球体侧移、后退或升降。有些球还装了设备，操作员通过超波广播不但能看，还能听；潜入洛-坦内部的大多数，则装了“话筒”，指望找到我、接上联络。还有一些装了二级控制——也就是说，操作端控制指挥着前面的视球，再透过它监视并驾驭一具走在前面的空中鱼雷（air torpedo）。
 
 汉人的飞艇，或这一组合的操作员选中的任何目标，都难逃一死。没有逃生之路。球和鱼雷小得打不中，飞得同子弹一样快。它们能无限地尾随一条船，在离目标安全距离上悬停，随时出击。何况黑夜也好，烟幕也好，都挡不住它们的超波视觉。潜进洛-坦搜寻我的那些球，就是从先行鱼雷在墙壁和顶盖上轰开的缺口里飘进去的。
 
@@ -1702,9 +1700,9 @@ Wilma had just finished explaining all this to me when I heard a noise outside m
 ===Chinese===
 威尔玛刚给我讲完这些，我听见门外起了动静。我低声警告了一句，便翻身倒回卧榻，装出不省人事。我不应门，敲门叫开门也无人答，一小队警察便破门而入，粗鲁地摇晃我。
 
-"空球，"我呻吟着，装作慢慢苏醒，"它从走廊进来的。瞧它把卫兵弄的。它准是擦着了我的头。它哪儿去了？"
+“空球，”我呻吟着，装作慢慢苏醒，“它从走廊进来的。瞧它把卫兵弄的。它准是擦着了我的头。它哪儿去了？”
 
-"走了，"那下级军官咕哝道，惊恐地四下张望。"是，八成走了。这些人断气有一阵了。还有这支手枪。球没等他用就结果了他。瞧，光束只在它掉落的地方穿进了墙。你是什么人？看着像个部民。哦对了，你是天生至尊的要犯。兴许我现在就该给你一光束。正好。人人都会当成意外。凭大龙起誓，我说到做到！"
+“走了，”那下级军官咕哝道，惊恐地四下张望，“是，八成走了。这些人断气有一阵了。还有这支手枪。球没等他用就结果了他。瞧，光束只在它掉落的地方穿进了墙。你是什么人？看着像个部民。哦对了，你是天生至尊的要犯。兴许我现在就该给你一光束。正好。人人都会当成意外。凭大龙起誓，我说到做到！”
 
 ---
 
@@ -1720,7 +1718,7 @@ It returned to me for all the world like an old-fashioned ghost, the blanket sti
 
 冷不防，枕头炸开了，我盖在那东西上面的一条毯子从榻上激射而出，正打在那人的腰眼上。我听得见他的脊梁在撞击下咔嚓断裂。紧接着它朝门口那群士兵飞去，把他们撞得东倒西歪，尖叫着朝走廊两边逃散。它毫不留情、快得惊人，挨个朝他们扑去，直到尸体横七竖八摊了一地，一个也没跑掉。
 
-它回到我跟前，活脱脱像老式故事里的鬼魂，毯子还搭在身上（一点也不碍它的超波视觉），在我面前"站"定。
+它回到我跟前，活脱脱像老式故事里的鬼魂，毯子还搭在身上（一点也不碍它的超波视觉），在我面前“站”定。
 
 ===Original===
 “The yellow devils were going to kill you, Tony,” I heard Wilma’s voice saying. “You’ve got to get out of there, Tony, before you are killed. Besides, we need you at the control boards, where you can make real use of your knowledge of the city. Have you your jumping belt, ultrophone and rocket gun?”
@@ -1738,19 +1736,19 @@ It returned to me for all the world like an old-fashioned ghost, the blanket sti
 “Good!” Wilma said. “But take that Han’s disintegrator pistol with you. And go right away, Tony. But wrap this ball in something and carry it with you. Just toss it from you if you are attacked. I’ll stay at the control board and operate it in case of emergency.”
 
 ===Chinese===
-"这些黄皮恶鬼正要杀你呢，托尼，"我听见威尔玛的声音说。"你必须趁没被杀先离开那儿，托尼。再说，控制台那边也需要你，你好把对这座城的了解真正派上用场。你的跳跃带、超波电话和火箭枪还在吗？"
+“这些黄皮恶鬼正要杀你呢，托尼，”我听见威尔玛的声音说，“你必须趁没被杀先离开那儿，托尼。再说，控制台那边也需要你，你好把对这座城的了解真正派上用场。你的跳跃带、超波电话和火箭枪还在吗？”
 
-"没了，"我答，"全没了。"
+“没了，”我答，“全没了。”
 
-"想摸到城墙的哪个豁口，或者摸上顶盖，都行不通，"她沉吟道。
+“想摸到城墙的哪个豁口，或者摸上顶盖，都行不通，”她沉吟道。
 
-"不行，守得太严，"我答，"就算你们在预定地点新轰开一个，我怕修理工和巡逻队也会抢在我前头赶到。"
+“不行，守得太严，”我答，“就算你们在预定地点新轰开一个，我怕修理工和巡逻队也会抢在我前头赶到。”
 
-"是啊，不等你也钻进一艘俯冲艇，他们就把你光了。"她补了一句。
+“是啊，不等你钻进一艘俯冲艇，他们一光束就把你化了。”她补了一句。
 
-"我告诉你我能做什么，威尔玛，"我出主意。"这城的路我熟得很。比方我顺一条井道下到山根。我想我出得去。谷里天黑，汉人看不见我，我就站在开阔地里，你们的超波镜能找到我。然后一艘俯冲艇迅速降下来接我。"
+“我告诉你我能做什么，威尔玛，”我出主意，“这城的路我熟得很。比方我顺一条井道下到山根。我想我出得去。谷里天黑，汉人看不见我，我就站在开阔地里，你们的超波镜能找到我。然后一艘俯冲艇迅速降下来接我。”
 
-"好！"威尔玛说。"把那汉人的裂解手枪带上。马上就走，托尼。这球用东西裹一裹，随身带着。遇袭就把它扔出去。我守在控制台前，万一有事就操纵它。"
+“好！”威尔玛说，“把那汉人的裂解手枪带上。马上就走，托尼。这球用东西裹一裹，随身带着。遇袭就把它扔出去。我守在控制台前，万一有事就操纵它。”
 
 ===Original===
 So I picked up ball and pistol, and thrust the hand in which I held it into the loose Han blouse I wore, wrapped the ball in a piece of sheeting, and stepped out in the corridor, hurrying toward the nearest magnetic car station, a couple of hundred feet down the corridor, for I had to cross nearly the entire width of the city to reach the shaft that went to the base of the mountain.
@@ -1814,7 +1812,7 @@ And her companion, arrogant in his immunity as a repair man, hesitated not a sec
 ===Chinese===
 她一看便倒抽一口冷气，惊惶地缩了回去。隔着面纱我也认出了她。她正是天生至尊本人的宠姬。
 
-"鄂-兰！"我脱口喊了出来，来不及收住。"什么——？"
+“鄂-兰！”我脱口喊了出来，来不及收住，“什么——？”
 
 一听她的名字，那士兵的头猛地抬起，姑娘自己也发出一声恐怖的尖叫，缩到她那壮实的同伴身边。这事若传进她主子的耳朵，她只有死路一条。
 
@@ -1872,9 +1870,9 @@ As the car glided swiftly along the brilliantly lit but deserted tunnel I conver
 With this the ball shot out of the car and flashed away, down the tunnel ahead of me. I heard a distant metallic thump, and crouched low in the speeding car, clapping my hands to my ears. The heavy detonation which followed, struck me like a blow, and left me gasping for breath. The car staggered like a living thing that had been struck, then gathered speed again and shot forward toward the gaping black hole where the gate had been.
 
 ===Chinese===
-"现在唯一的障碍，"我告诉她，"是隧道尽头那道厚重的闸门。守门的，我看门里门外都有岗。"
+“现在唯一的障碍，”我告诉她，“是隧道尽头那道厚重的闸门。守门的，我看门里门外都有岗。”
 
-"那样的话，托尼，"她答，"我让球先飞过去，把闸门炸掉。你听见它撞上闸门，就伏倒在车里，因为转眼我就引爆它。然后你就冲出闸门，冲进夜色。斥候艇正悬在上空，超波镜看得见你，而黑夜叫汉人看不见你。"
+“那样的话，托尼，”她答，“我让球先飞过去，把闸门炸掉。你听见它撞上闸门，就伏倒在车里，因为转眼我就引爆它。然后你就冲出闸门，冲进夜色。斥候艇正悬在上空，超波镜看得见你，而黑夜叫汉人看不见你。”
 
 话音未落，空球已射出车外，闪着光抢在我前头飞下隧道。我听见远处金属的一声闷响，便在疾驰的车里伏低，双手捂住耳朵。随后那沉重的爆响像一记重拳打在我身上，打得我喘不上气。车像个挨了打的活物般踉跄了一下，又提起速度，朝闸门原来所在处那个张开的黑洞射去。
 
@@ -1906,7 +1904,7 @@ They explained that my encounter with the Han airship had been followed carefull
 The Rocky Mountain Gangs, in planning their campaign against Lo-Tan, had appealed to the east for help, and Wilma had led the Wyoming veterans westward, though the other eastern Gang had divided their aid between the armies before Bah-Flo and Bos-Tan.
 
 ===Chinese===
-"你们怎么知道我被押到洛-坦当了囚徒？"我问聚在威尔玛帐篷里迎我的一小圈怀俄明头领。"还有，咱们帮怎么跑到落基山这么远的地方来了？我原以为，纽-约陷落之后，你们会加入围着巴-弗洛（Bah-Flo，20 世纪的我叫它布法罗）的森林包围圈，或者加入围困波-坦的大军。"
+“你们怎么知道我被押到洛-坦当了囚徒？”我问聚在威尔玛帐篷里迎我的一小圈怀俄明头领，“还有，咱们帮怎么跑到落基山这么远的地方来了？我原以为，纽-约陷落之后，你们会加入围着巴-弗洛（Bah-Flo，20 世纪的我叫它布法罗）的森林包围圈，或者加入围困波-坦的大军。”
 
 他们解释说，我同那条汉船的遭遇，好几名观测员都盯在眼里。他们看见我的俯冲艇失控射天，用远程超波镜一路追着它，直到它被高空的狂风兜住，迅疾向西刮去。超波电话警报广播了出去，请西边的各帮设法救我。可惜阿勒格尼山以西的帮，有俯冲艇的寥寥无几，我虽屡屡被上报，却没法来救。观测员们报告了我被汉人地面哨所俘获，推测我被关进了洛-坦。
 
@@ -1954,7 +1952,7 @@ The manipulation of these levers I had found, with a very little practice, most 
 
 视屏上下是度盘指针和摆针，指示垂直运动的速度和角度、高度表、定向罗盘，还有水平速度与距离指示器。
 
-我左手边是那根操纵杆，可以给那只眼调透视、常规或各级望远视野；右手边是万向节摇杆（同古时飞机的"操纵杆"很像），顶端是速度控制钮，空球的方向便靠它指、靠它控。
+我左手边是那根操纵杆，可以给那只眼调透视、常规或各级望远视野；右手边是万向节摇杆（同古时飞机的“操纵杆”很像），顶端是速度控制钮，空球的方向便靠它指、靠它控。
 
 这些杆子的操纵，我发现稍加练习便全凭本能，简单极了。
 
@@ -1968,7 +1966,7 @@ In about fifteen minutes the “string” of air balls was before the city, and 
 ===Chinese===
 就像我说的，我把弹丸竖直指天，放它射到两英里高。然后改平，朝大致西南的方向全速（不计气流约每小时 500 英里）射去，一边缓缓收拢操纵，直到调进洛-坦的望远景。我把城的影像居中在视点中央的十字标线上，看着它慢慢放大。
 
-约莫一刻钟后，空球"长串"已抵城前。我对着超波电话下令停住，把镜控拨到透视档，让那只眼在城墙间缓缓来回逡巡，寻找一个能定位的标志点。穿透了无数次之后，我终于调进了那条井口的景——我知道隧道就在它底下——并看见我们来得不早了：通向这条井道的所有走廊，都挤满了排队等着下井的汉人。
+约莫一刻钟后，空球“长串”已抵城前。我对着超波电话下令停住，把镜控拨到透视档，让那只眼在城墙间缓缓来回逡巡，寻找一个能定位的标志点。穿透了无数次之后，我终于调进了那条井口的景——我知道隧道就在它底下——并看见我们来得正及时：通向这条井道的所有走廊，都挤满了排队等着下井的汉人。
 
 ---
 
@@ -1980,11 +1978,11 @@ The atomic force of the explosion shattered a vast section of the wall, and for 
 After some fumbling, however, I was able to maneuver my ball through a gap in the debris and find the corridor I was seeking. Down this corridor I sent it at the speed of a Twentieth Century bullet, (this is to say, about half speed) to spare myself the sight of the slaughter as it cut a swath down the closely packed column of the enemy. If there were any it did not kill, I knew they would be taken care of by the other balls in the string which would follow.
 
 ===Chinese===
-我让那只眼顺其中一条走廊缓缓退回，直到把它从城墙里"抽"了出来。我把那个点定在十字标线上，唤二号操作员到我的控制台来，给她指明我要在墙上炸开豁口的准确位置。她回到自己的台前，把球从"长串"里撤出来，对准墙上那一点，轻轻把弹丸贴上去，引爆了。
+我让那只眼顺其中一条走廊缓缓退回，直到把它从城墙里“抽”了出来。我把那个点定在十字标线上，唤二号操作员到我的控制台来，给她指明我要在墙上炸开豁口的准确位置。她回到自己的台前，把球从“长串”里撤出来，对准墙上那一点，轻轻把弹丸贴上去，引爆了。
 
 爆炸的原子之力震塌了老大一截城墙，一时我真怕自己弄巧成拙，没备一枚威力小些的弹丸。
 
-摸索了几下，我总算把球从瓦砾的缝隙里操了进去，找到了我要的那条走廊。我顺着走廊把它送下去，速度用 20 世纪子弹的速度（也就是约半速），免得亲眼看见它把挤成一团的敌军队伍劈出一条巷子时的屠戮。有没有它没杀掉的，我知道自有后面临"串"的球们收拾。
+摸索了几下，我总算把球从瓦砾的缝隙里操了进去，找到了我要的那条走廊。我顺着走廊把它送下去，速度用 20 世纪子弹的速度（也就是约半速），免得亲眼看见它把挤成一团的敌军队伍劈出一条巷子时的屠戮。若有漏网未死的，我知道自有“长串”里后续的空球收拾。
 
 ===Original===
 I had to slow it up, however, near the head of the shaft to take my bearings; and a sea of evil faces, contorted with livid terror, looked at me from my viewplate. But not even the terror could conceal the hate in those faces, and there arose in my mind the picture of their long centuries of ruthless cruelty to my race, and the hopelessness of changing the tigerish nature of these Hans. So I steeled myself, and drove the ball again and again into that sea of faces, until I had cleared the station platform of any living enemy, and sent the survivors crushing their way madly along the corridors away from it. There was blinding flash or two on my viewplate as some Han officer tried his ray pistol on my projectile, but that was all, except that he must have disintegrated many of his fellows, for our balls were sheathed in inertron, and suffered no damage themselves.
@@ -2002,7 +2000,7 @@ It emerged into the great vaulted excavation, capable of holding a thousand or m
 As I floated my ball out into the middle of the artificial cavern I could see them stagger back in terror. Again the blinding flashes of a few ray pistols, and instantaneous borings of the rays into the walls. The red coats nearest the escape tunnels fled down them in panic. Those whose escape I blocked dropped their weapons and shrank back against the smooth, iridescent green walls.
 
 ===Chinese===
-我叮嘱本队仔细跟上，把操纵杆一推到底，那只眼便朝下望去，视屏上映出井道平滑的圆筒内壁，向山根渐隐渐淡，远远远远的下头，一个小点，是那辆升降机，载着最后一班人正往下走。
+我叮嘱本队仔细跟上，把操纵杆一推到底，那只眼便朝下望去，视屏上映出井道平滑的圆筒内壁，向山根渐隐渐淡，远远的下头，一个小点，是那辆升降机，载着最后一班人正往下走。
 
 我把球掷在它头上，把它砸到井底，又用锤一般的连击把残骸砸扁，好把球从下层站挤出去。
 
@@ -2018,9 +2016,9 @@ Assigning my operators to their corridors, I ordered intervals of five miles bet
 Soon my ball overtook the stream of fugitives, smashing them down despite ray pistols and even rockets that were shot against it. On and on I drove it, time and again battering it through detachments of fleeing Hans, while the distance register on my board climbed to ten, twenty, fifty miles.
 
 ===Chinese===
-我把余下的"长串"仔细调进洞来，慢慢转动那只眼，扫过半圆形的洞口，数隧道口。朝北和朝西岔开的走廊有 26 条。我决定每条放进三只球，洞里留 12 只，然后一齐引爆。
+我把余下的“长串”仔细调进洞来，慢慢转动那只眼，扫过半圆形的洞口，数隧道口。朝北和朝西岔开的走廊有 26 条。我决定每条放进三只球，洞里留 12 只，然后一齐引爆。
 
-我给操作员们分派了各自的走廊，命令彼此间隔五英里，亲自领头钻进第一条走廊，喊了一声"出发"。
+我给操作员们分派了各自的走廊，命令彼此间隔五英里，亲自领头钻进第一条走廊，喊了一声“出发”。
 
 很快我的球追上了逃难的人流，把他们一个个砸倒，任凭射线手枪甚至火箭朝它打来。我一程又一程地驱着它，一次又一次撞穿一队队奔逃的汉人，台上的距离计爬上了十英里、二十英里、五十英里。
 
@@ -2124,7 +2122,7 @@ A group of our engineers threw themselves headlong toward a cave across the vall
 ===Chinese===
 转眼间，空中满是飞跃的身影，战士和姑娘们掠过树梢、翻上山坡，进入展开队形。
 
-一队工程师没命地扑向谷对面的一个山洞，他们在那里架起了一座以原子能为动力的强力电子厂。片刻之后，情报头领用来收听敌讯的那台小接收机便发出撕人耳膜的尖啸和嚎叫，他只好把它关掉。我们的外差即"无线电扰频"广播开工了，在全广播段上发出波长不断变动的脉冲，把汉人的通讯外差成一团废物。
+一队工程师没命地扑向谷对面的一个山洞，他们在那里架起了一座以原子能为动力的强力电子厂。片刻之后，情报头领用来收听敌讯的那台小接收机便发出撕人耳膜的尖啸和嚎叫，他只好把它关掉。我们的外差即“无线电扰频”广播开工了，在全广播段上发出波长不断变动的脉冲，把汉人的通讯外差成一团废物。
 
 ===Original===
 In a little while our scouts came leaping down the valley from the north, and our air balls now were hovering above the Han lines, operators at the control boards nearby painstakingly picking up the pictures of the Han squads struggling down the valleys with their comparatively clumsy weapons.
@@ -2196,7 +2194,7 @@ So together we leaped northward again toward the battle. And after a bit we pull
 ===Chinese===
 我走了五英里，在半坡上停了一停，正要定方位，一个身影从背后破空而来，轻轻落在我身旁。是威尔玛。
 
-"我把指挥交给了比尔·赫恩，跟上来了，托尼。我不能让你一个人去闯。你死我也死。别争了，亲爱的。我拿定了主意。"
+“我把指挥交给了比尔·赫恩，跟上来了，托尼。我不能让你一个人去闯。你死我也死。别争了，亲爱的。我拿定了主意。”
 
 于是我们再度并肩朝北，向战场跃去。不多时，我们赶到了弹幕近后。
 
@@ -2238,7 +2236,7 @@ I thrust with every ounce of my strength. The Han officer, grinning wickedly as 
 And from the corner of my eye I saw Wilma bury her bayonet in her opponent, screaming in ecstatic joy.
 
 ===Chinese===
-我发出一声非圣的狂喜，从一个枪手手里夺过一支刺刀枪——他的一条腿刚被一支手枪光束从身子底下抹掉了——跃上前去投入战斗，直扑一名正从"虫洞"（worm hole）里跨出来的红衣军官。
+我发出一声非圣的狂喜，从一个枪手手里夺过一支刺刀枪——他的一条腿刚被一支手枪光束从身子底下抹掉了——跃上前去投入战斗，直扑一名正从“虫洞”（worm hole）里跨出来的红衣军官。
 
 威尔玛的战号在我耳边响起，宛如瓦尔基里的尖啸，她也像一枚火箭，射向另一个红衣身影。
 
@@ -2282,7 +2280,7 @@ And so the fall of Lo-Tan was accomplished. Somewhere in the seething activities
 
 但不等科罗拉多联盟了结敌军中路主力，绝望的汉人自己省了这番手脚。他们一连一连的队伍，自知逃生无望，在林间空地和山谷里列队站好，他们的军官用射线手枪成百成百地把他们扫成乌有，然后掉转枪口对准自己。
 
-就这样，洛-坦陷落了。在那几天沸腾的乱局中，"天生至尊"、汉人在美洲的皇帝圣-兰，死了——此后再没有人听说过他；汉人统一的行动也随他一同消散。虽然又过了几年，他们余下的城池才一座座被毁，人口才被搜杀净尽——美洲的光复就此完成，美国种族历史上最辉煌、最高贵的科学文明时代就此开启。
+就这样，洛-坦陷落了。在那几天沸腾的乱局中，“天生至尊”、汉人在美洲的皇帝圣-兰，死了——此后再没有人听说过他；汉人统一的行动也随他一同消散。虽然又过了几年，他们余下的城池才一座座被毁，人口才被搜杀净尽——美洲的光复就此完成，美国种族历史上最辉煌、最高贵的科学文明时代就此开启。
 
 ---
 
@@ -2298,7 +2296,7 @@ If I, product of the relatively peaceful Twentieth Century, was so completely ca
 
 可这时，记忆里便会闪过威尔玛的身影（她早已安息多年）：她带着全然放纵的无情怒火尖叫着，不管不顾、欢欣鼓舞地扑进那场狂暴无情屠戮的最稠密处；而在她身上，我的心找不出半点野蛮，找不出半点可憎。
 
-我，一个相对和平的 20 世纪的产物，尚且被那场战争的狂怒彻底裹挟——那狂怒，又被这些心智如神、道德如兽的黄人几个世纪说不出的残毒激得倍加炽烈——那么，对于一位伴侣的"嗜血"，我还有什么可震惊的？她不过是那个时代一个寻常的姑娘，而她虽是姑娘，在那份投身战斗的崇高勇气里，却从没有过一刻动摇；那勇气，响应着她血液里对自由的热烈渴望，五百年的非人迫害也压不灭它。
+我，一个相对和平的 20 世纪的产物，尚且被那场战争的狂怒彻底裹挟——那狂怒，又被这些心智如神、道德如兽的黄人几个世纪说不出的残毒激得倍加炽烈——那么，对于一位伴侣的“嗜血”，我还有什么可震惊的？她不过是那个时代一个寻常的姑娘，而她虽是姑娘，在那份投身战斗的崇高勇气里，却从没有过一刻动摇；那勇气，响应着她血液里对自由的热烈渴望，五百年的非人迫害也压不灭它。
 
 ===Original===
 Had the Hans been raging tigers, or slimy, loathsome reptiles, would we have spared them? And when in their centuries of degradation they had destroyed the souls within themselves, were they in any way superior to tigers or snakes? To have extended mercy would have been suicide.
@@ -2312,7 +2310,7 @@ But that monstrosity among the races of men which originated as a hybrid somewhe
 
 后来那些年，威尔玛和我走遍了地球上几乎每一个成功挣脱汉人统治的国家——它们都是被我们在美国的胜利所激励——我从未见她对任何种族的男女缺少过最深切的体谅与眷顾，无论他们是印度高贵的棕皮肤高加索人、南欧健壮的巴尔干人，还是非洲纯朴而重灵性的黑人——黑人今天是世界的先进种族之一，尽管 20 世纪的我们把他们看作劣等。这份仁厚与温柔，甚至在同日本和中国沿海省份的非汉蒙古人接触时，也不曾稍减。
 
-但对那个人种中的怪物——它发源于亚洲内陆黑暗屏障深处的一次杂交，又像一场非人的黄色瘟疫般涂满了全球的脸面——对这个种族，一如对我们大家，她心里只有恐怖，和一股不可抗拒的、灭绝的冲动。
+但对那个人种中的怪物——它发源于亚洲内陆黑暗屏障深处的一次杂交，又像一场非人的黄色瘟疫般涂满了全球的脸面——对这个种族，同我们大家一样，她心里只有恐怖，和一股不可抗拒的、灭绝的冲动。
 
 ===Original===
 Latterly, our historians and anthropologists find much support for the theory that the Hans sprang from a genus of human-like creatures that may have arrived on this earth with a small planet (or large meteor) which is known to have crashed in interior Asia late in the Twentieth Century, causing certain permanent changes in the earth’s orbit and climate.
@@ -2332,11 +2330,11 @@ Or, to put it the other way around. These Tibetans, through the injection of thi
 However, through the centuries that followed, as the Hans spread over the face of the earth, this unearthly strain in them not only became more dilute, but lost its potency; and in the end, the poison of it submerged the power of it, and earth’s mankind came again into possession of its inheritance.
 
 ===Chinese===
-这项理论是说，这些生物（在"亚洲盆"里发现过一些古怪的骨骸）心智超常发达，却没有那样一种无形的东西——我们称之为灵魂——只有一个空洞。它们强与藏人交合，把体格强化到近乎常人，让自己适应了地球的语言和习性，又以某种奇异的方式，把心智之力进一步强化。
+这项理论是说，这些生物（在“亚洲盆”里发现过一些古怪的骨骸）心智超常发达，却没有那样一种无形的东西——我们称之为灵魂——只有一个空洞。它们强与藏人交合，把体格强化到近乎常人，让自己适应了地球的语言和习性，又以某种奇异的方式，把心智之力进一步强化。
 
-或者反过来说：这些藏人，注入了这股非尘世的血，体格上略有退化，天性中"灵魂"的那部分丧失净尽，智识却发达得反常地高效。
+或者反过来说：这些藏人，注入了这股非尘世的血，体格上略有退化，天性中“灵魂”的那部分丧失净尽，智识却发达得反常地高效。
 
-然而，在随后的几个世纪里，随着汉人涂满地面，他们身上这股非尘世的血统不但越来越稀，而且渐渐失了效力；到末了，血统之毒沉底，血统之力消散，地球的人类重新继承了自己的遗产。
+然而，在随后的几个世纪里，随着汉人涂满地面，他们身上这股非尘世的血统不但越来越稀，而且渐渐失了效力；到末了，这血统的毒性淹没了它的威力，地球的人类重新继承了自己的遗产。
 
 ===Original===
 How all this may be, I do not know. It is merely a hypothesis over which the learned men of today quarrel.
@@ -2350,7 +2348,7 @@ There, it is my hope and my conviction that my courageous mate of those bloody d
 ===Chinese===
 这些究竟如何，我不知道。它不过是今天学者们争吵的一桩假说。
 
-但我确实知道，这些汉人身上有种非人的东西。我同他们、同他们在美洲的皇帝，有过好几个月的切近接触。我可以作证：哪怕在他最友善、最有人味的时刻，他身上也有一种非人性，或者该说"反人性"，激得我心里生出杀机。
+但我确实知道，这些汉人身上有种非人的东西。我同他们、同他们在美洲的皇帝，有过好几个月的切近接触。我可以作证：哪怕在他最友善、最有人味的时刻，他身上也有一种非人性，或者该说“反人性”，激得我心里生出杀机。
 
 但无论这些人血管里有没有这颗行星之外的血，事实终究是：他们已被灭绝，一个真正属人的文明重又君临——而我现在是个疲惫不堪的老人，毫无遗憾地等着那一声召唤，它将带我去往另一场存在。
 

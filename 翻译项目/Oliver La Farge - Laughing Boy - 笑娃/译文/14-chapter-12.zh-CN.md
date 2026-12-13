@@ -207,7 +207,7 @@ These Navajos were just like that. She couldn’t make it seem reasonable to her
 During the day she occupied herself with the women’s work of preparing the semi-sacramental ceremonial foods. She knew very little, indeed, about the ancient ways of cooking, but her sisters-in-law taught her. They were prepared to like her. Her bad reputation had reached them only vaguely, and already they were discrediting it, so that she became to them someone somehow belonging to a larger world, said to be dangerous, hence superior. Now they found her ignorant in this matter, humble, and anxious to learn. She was normal, then, what their slight experience had taught them to expect of returned schoolgirls, who were always to be pitied. They were delighted to make her their protégée and have the feeling of taking this woman of the world under their wing. Her warm response was not all acting, either; it was not often that women of any race were friendly to her without reservations.
 
 ===Chinese===
-白天她跟着妇人们操持制备那半带圣餐性质的仪式吃食。古法烹调她实在懂得极少，妯娌们便一样样教她。她们原是存心要喜欢她的。她的坏名声传到她们耳朵里只剩个模模糊糊的影子，她们早就在替它打折扣了，于是在她们眼里，她成了个不知怎么归属更阔大天地的人物，据说危险，因此高人一等。如今她们见她在这上头一窍不通，肯低头，急着要学。这么说她是正常的，正合她们那点阅历教她们料想的学堂归来的姑娘——那种姑娘总是叫人可怜的。她们高高兴兴把她收作被护着的人，享受把这位见过世面的女人拢进翅膀底下的感觉。她那热络的回应也不全是做戏；不论哪一族的女人，能不带保留地对她好，这样的时候本来不多。
+白天她跟着妇人们操持制备那半带圣餐性质的仪式吃食。古法烹调她实在懂得极少，他的姐妹们便一样样教她。她们原是存心要喜欢她的。她的坏名声传到她们耳朵里只剩个模模糊糊的影子，她们早就在替它打折扣了，于是在她们眼里，她成了个不知怎么归属更阔大天地的人物，据说危险，因此高人一等。如今她们见她在这上头一窍不通，肯低头，急着要学。这么说她是正常的，正合她们那点阅历教她们料想的学堂归来的姑娘——那种姑娘总是叫人可怜的。她们高高兴兴把她收作被护着的人，享受把这位见过世面的女人拢进翅膀底下的感觉。她那热络的回应也不全是做戏；不论哪一族的女人，能不带保留地对她好，这样的时候本来不多。
 
 ===Original===
 Their mother, she saw, was merely conscientiously fulfilling the ceremonial requirement that everyone should feel kind towards everyone else during the days of the dance. That atmosphere of *hozoji* pervaded the whole camp with a sweetness that was saved from being laughable by the deep devotion behind it. The time of trial was not yet. Slim Girl had some cause to be happy, and so fell in with the general frame of mind, finding a certain reality of meaning in the eternally repeated “trail of beauty,” “walking in beauty,” of the ceremony.
@@ -355,7 +355,7 @@ The fire began to make warmth, and tobacco was passed round. Nobody spoke for se
 They went on smoking. They were sombre bundles of shadow, in their blankets, with faces of people faintly seen. Wounded Face spat out a grain of tobacco. “My nephew, we do not think it is good, this thing you are doing. We have talked about it a long time among ourselves. We know about that woman, that she﻿—”
 
 ===Chinese===
-众人接着抽烟。一个个裹在毯子里，成了黑沉沉的一团团影子，人脸依稀可辨。疤脸吐出一粒烟丝。“侄儿，你眼下做的这件事，我们觉得不好。我们自己人当中已经商议了很久。那个女人的底细我们知道，她——”
+众人接着抽烟。一个个裹在毯子里，成了黑沉沉的一团团影子，人脸依稀可辨。疤脸吐出一粒烟丝。“外甥，你眼下做的这件事，我们觉得不好。我们自己人当中已经商议了很久。那个女人的底细我们知道，她——”
 
 ===Original===
 Laughing Boy raised his head. “You have said those things once, uncle, and I have heard them. Do not say them again, those things. If you do, there will not be any talk. Tell yourself that I have heard them, and know what I think of them. They were said in Killed a Navajo’s hogan. I heard them there. Now go on from that.”

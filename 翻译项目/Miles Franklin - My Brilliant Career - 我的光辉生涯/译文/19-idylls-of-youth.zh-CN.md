@@ -466,13 +466,13 @@ Now that I had that piece of business so luckily disposed of, I did not feel the
 Uncle Julius listened attentively, and Hawden looked at me with such a leer of triumph that my fingers tingled to smack his cars. Turning to my grandmother, I said distinctly and cuttingly:
 
 ===Chinese===
-朱利叶斯舅舅（Uncle Julius）凝神听着；霍登望着我，那副得胜的斜眼馋相，看得我手指发痒，恨不得掴他两记耳光。我转向外祖母，一字一句、又清楚又扎人地说：
+朱利叶斯舅舅（Uncle Julius）凝神听着；霍登望着我，那副得胜的斜眼馋相，看得我手指发痒，恨不得掴他两记耳光。我转向外婆，一字一句、又清楚又扎人地说：
 
 ===Original===
 “Grannie, I did not intentionally disobey you. Disobedience never entered my head. I hate that thing. His presence was detestable to me. When he got out at the gate I could not resist the impulse to drive off and leave him there. He looked such a complete jackdaw that you would have laughed yourself to see him.”
 
 ===Chinese===
-“外婆，我不是有意违逆您。‘违逆’二字从没进过我的脑子。我恨那种行径。有他在跟前，我嫌恶得受不住。他下车站去开那道门时，我按捺不住那股冲动，便把车赶走，把他撂在那儿了。他那副十足的寒鸦相，您要是亲眼瞧见，准得自己先笑坏。”
+“外婆，我不是有意违逆您。‘违逆’二字从没进过我的脑子。我恨那个东西。有他在跟前，我嫌恶得受不住。他下车去开那道门时，我按捺不住那股冲动，便把车赶走，把他撂在那儿了。他那副十足的寒鸦相，您要是亲眼瞧见，准得自己先笑坏。”
 
 ===Original===
 “Dear, oh dear! You wicked hussy, what will become of you!” And grannie shook her head, trying to look stern, and hiding a smile in her serviette.

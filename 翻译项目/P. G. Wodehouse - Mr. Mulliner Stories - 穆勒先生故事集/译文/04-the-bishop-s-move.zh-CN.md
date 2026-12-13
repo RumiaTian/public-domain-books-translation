@@ -37,9 +37,6 @@ Another Sunday was drawing to a close, and Mr. Mulliner had come into the bar-p
 「他刚当上主教的秘书，搬进主教府（the Palace）去住了。」
 
 「啊，对了。那么，我们就从您指明的那个日子再往后约莫六个月，接续讲他的经历。」
-
----
-
 ===Original===
 It was the custom of the good Bishop of Stortford﻿—for, like all the prelates of our Church, he loved his labours﻿—to embark upon the duties of the day (said Mr. Mulliner) in a cheerful and jocund spirit. Usually, as he entered his study to dispatch such business as might have arisen from the correspondence which had reached the Palace by the first post, there was a smile upon his face and possibly upon his lips a snatch of some gay psalm. But on the morning on which this story begins an observer would have noted that he wore a preoccupied, even a sombre, look. Reaching the study door, he hesitated as if reluctant to enter; then, pulling himself together with a visible effort, he turned the handle.
 
@@ -209,9 +206,6 @@ The bishop sighed.
 「我叔叔威尔弗雷德发明的一种补力剂。灵得像魔法。」
 
 「哪天我一定请你让我试上一试。因为不知怎的，穆勒，我近来觉得生活有点灰暗。他们究竟为什么，」主教半是自言自语，语气懊恼地说，「要给老胖子立雕像，我实在想不通。一个当年专拿蘸了墨水的纸镖掷人的家伙。不过，」他接着说，猛然撇开了这股思绪，「这且不谈。倘若哈彻斯特学院的校董会已经议定，汉普斯特德的海默尔勋爵凭其为公益建立的功勋挣得了一座雕像，那也轮不到我们来说三道四。给恩特威斯尔先生写信吧，穆勒，就说我会欣然前往。」
-
----
-
 ===Original===
 Although, as he had told Augustine, fully twenty years had passed since his last visit to Harchester, the bishop found, somewhat to his surprise, that little or no alteration had taken place in the grounds, buildings, and personnel of the school. It seemed to him almost precisely the same as it had been on the day, forty-three years before, when he had first come there as a new boy.
 
@@ -245,9 +239,6 @@ Altogether, it was a relief to the bishop when the day of the unveiling arrived.
 主教纳闷了。这情形就像哪位仙女用魔杖点了他一下，把岁月一扫而光，又把他变回了一张墨渍斑斑的娃娃脸。这错觉一天浓似一天，而特雷弗·恩特威斯尔牧师的朝夕相伴，更大大助长了它。因为年轻的猫食·恩特威斯尔当年在哈彻斯特，正是主教莫逆的伙伴，而且自那些日子以来，他的外表似乎没有起过一丝一毫的变化。做客的第三个早晨，主教走进校长书房，发现他坐在校长的椅子上，头戴校长的方帽，身披校长的长袍，不由得大大吃了一惊。在他看来，年轻的猫食为了放纵他那副歪曲的幽默感，正在冒一桩天大的风险。万一老家伙进来，逮他个正着可怎么好！
 
 总而言之，揭幕之日到来时，主教总算能松一口气了。
-
----
-
 ===Original===
 The actual ceremony, however, he found both tedious and irritating. Lord Hemel of Hempstead had not been a favourite of his in their school days, and there was something extremely disagreeable to him in being obliged to roll out sonorous periods in his praise.
 
@@ -523,9 +514,6 @@ The bishop leaned forward and lowered his voice.
 「有的是。」
 
 「愿平安临到你的城墙，猫食，愿兴旺临到你的宫内。」主教说。「《箴言》121:6。」
-
----
-
 ===Original===
 It seemed to the bishop, as he closed the front door noiselessly behind him two hours later, that providence, always on the side of the just, was extending itself in its efforts to make this little enterprise of his a success. All the conditions were admirable for statue-painting. The rain which had been falling during the evening had stopped: and a moon, which might have proved an embarrassment, was conveniently hidden behind a bank of clouds.
 
@@ -705,9 +693,6 @@ Nevertheless, the headmaster was disturbed by a certain uneasiness.
 「总得有人来干。」主教理直气壮地说。
 
 「是啊，这话不假。」校长说，脸上开朗起来。
-
----
-
 ===Original===
 The bishop slept late on the following morning, and partook of his frugal breakfast in bed. The day, which so often brings remorse, brought none to him. Something attempted, something done had earned a night’s repose: and he had no regrets﻿—except that, now that it was all over, he was not sure that blue paint would not have been more effective. However, his old friend had pleaded so strongly for the pink that it would have been difficult for himself, as a guest, to override the wishes of his host. Still, blue would undoubtedly have been very striking.
 
@@ -1129,9 +1114,6 @@ The bishop sprang from his chair.
 「报告先生，是，先生。弟弟。」
 
 「哦！」主教说。
-
----
-
 ===Original===
 The bishop found Augustine in the garden, squirting whale-oil solution on the rosebushes, for he was an enthusiastic horticulturist. He placed an affectionate hand on his shoulder.
 

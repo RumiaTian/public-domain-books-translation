@@ -214,7 +214,7 @@ On went Kesta in high good-humour. “Now am I indeed doing well,” said she; �
 “Indeed,” said the Duke, “I should not have thought you so very pretty, but if what you say is true you must be. I’m not sure if it would not suit me to marry you myself; but mind, I shall be exceedingly angry if I find you have not told me the truth, and they did not want to marry you. Of course you would be delighted to marry me and be the Duchess?”
 
 ===Chinese===
-“说来，”公爵道，“我本不觉得你有那么漂亮，可你若说的属实，那你必定是的。说不定由我亲自娶你，倒正合适；不过你听着，倘若我发现你没用真话、他们并不想娶你，我可要大发雷霆的。嫁给我做公爵夫人（Duchess），你自然求之不得吧？”
+“说来，”公爵道，“我本不觉得你有那么漂亮，可你若说的属实，那你必定是的。说不定由我亲自娶你，倒正合适；不过你听着，倘若我发现你没说真话、他们并不想娶你，我可要大发雷霆的。嫁给我做公爵夫人（Duchess），你自然求之不得吧？”
 
 ===Original===
 “Aye, that I should,” cried Kesta, and she grinned with delight.
@@ -454,7 +454,7 @@ Away flew Kesta again, and after her came all the crowd in a long line. “How u
 “Is that you, Kesta?” cried Adam, coming to meet her, and kissing her. “I’m glad to see you, but why are you so hot?”
 
 ===Chinese===
-“是你吗，凯斯塔？”亚当喊着迎上来，吻了她。“见到你真高兴，可你怎么浑身这么烫？”
+“是你吗，凯斯塔？”亚当喊着迎上来，吻了她。“见到你真高兴，可你怎么这么热？”
 
 ===Original===
 “It is the sun, it was so strong,” said Kesta.

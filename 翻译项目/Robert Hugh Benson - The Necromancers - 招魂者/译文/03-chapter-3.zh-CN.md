@@ -12,7 +12,7 @@ For the rest, she was a small, fair-haired woman, with penciled dark eyebrows, a
 
 至于劳拉夫人本人，她还没有完全挣脱朋友们有时所谓的「所谓启示的裹尸布」。在她看来，事物可以同时既真又不真——这一层仿佛是一条深刻的真理：用她自己的话来说，在这边（This Side）成立的，到了那边（the Other）也许便是谎话。因此她惯于上午去卡尔顿花园（Carlton Gardens）的万圣堂（All Saints’），晚上又出入各种通灵客厅或通灵讲堂，并向朋友们宣称，这两方面彼此之间照应发明，是何等美妙。
 
-至于其余，她是个身材娇小、金发白皙的女人，描着黑眉，生一只小小的鹰钩鼻，戴一副金丝夹鼻眼镜，衣着品味极佳。
+至于其余，她是个身材娇小、金发白皙的女人，描着黑眉，生一只小小的鹰钩鼻，戴一副金丝夹鼻眼镜（pince-nez），衣着品味极佳。
 
 ===Original===
 The two were seated this Tuesday evening, a week after Mrs. Stapleton’s visit to the Stantons, in the drawing room of the Queen’s Gate house, over the remnants of what corresponded to five-o’clock tea. I say “corresponded,” since both of them were sufficiently advanced to have renounced actual tea altogether. Mrs. Stapleton partook of a little hot water out of a copper-jacketed jug; her hostess of boiled milk. They shared their Plasmon biscuits together. These things were considered important for those who would successfully find the Higher Light.
@@ -26,7 +26,7 @@ At this instant they were discussing Mr. Vincent.
 “And then his powers,” continued Lady Laura—“his powers always seem to me so much greater. The magnetism is so much more evident.”
 
 ===Chinese===
-这个星期二的傍晚，距斯台普顿太太去斯坦顿家已有一周，两人坐在王后门宅子的客厅里，面前摆着某种相当于五点钟茶点的东西的残局。我说「相当于」，因为她们二位都已修炼到相当境界，索性把真正的茶 altogether 戒了。斯台普顿太太从一个铜壳壶里喝一点热水；她的女主人则喝煮过的牛奶。两人一同分享她们的普拉斯蒙（Plasmon）饼干。凡欲成功地寻得那更高之光（the Higher Light）的人，这些都是不可忽视的要务。
+这个星期二的傍晚，距斯台普顿太太去斯坦顿家已有一周，两人坐在王后门宅子的客厅里，面前摆着某种相当于五点钟茶点的东西的残局。我说「相当于」，因为她们二位都已修炼到相当境界，索性把真正的茶彻底戒了。斯台普顿太太从一个铜壳壶里喝一点热水；她的女主人则喝煮过的牛奶。两人一同分享她们的普拉斯蒙（Plasmon）饼干。凡欲成功地寻得那更高之光（the Higher Light）的人，这些都是不可忽视的要务。
 
 此时此刻，她们正在谈论文森特先生（Mr. Vincent）。
 

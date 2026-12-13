@@ -8,9 +8,9 @@ But though I saw little of him after this, I remained a member of his household,
 The imperial apartments were located at the very summit of the Imperial Tower, the topmost pinnacle of the city, itself clinging to the sides and peak of the highest mountain in that section of the Rockies. There were days when the city seemed to be built on a rugged island in the midst of a sea of fleecy whiteness, for frequently the cloud level was below the peak. And on such days the only visual communications with the world below was through the viewplates which formed nearly all the interior walls of the thousands of apartments (for the city was, in fact, one vast building) and upon which the tenants could tune in almost any views they wished from an elaborate system of public television and projectoscope broadcasts.
 
 ===Chinese===
-圣-兰对我的态度起了变化。他不再像从前那样来找我作伴，我们那些互较长短的畅谈和斗智，从此告终。我猜想，我成了他一件不愉快的提醒物，提醒他那些宁愿忘掉的事，而我在眼前，便是厄运将临的凶兆。他没有立刻下令处死我，我相信，是出于对我的一种着迷：我是这族（在他眼里）神奇得一夜之间从林中"畜生"脱胎出来的超人的化身。
+圣-兰对我的态度起了变化。他不再像从前那样来找我作伴，我们那些互较长短的畅谈和斗智，从此告终。我猜想，我成了他一件不愉快的提醒物，提醒他那些宁愿忘掉的事，而我在眼前，便是厄运将临的凶兆。他没有立刻下令处死我，我相信，是出于对我的一种着迷：我是这族（在他眼里）神奇得一夜之间从林中“畜生”脱胎出来的超人的化身。
 
-不过，此后我虽很少见到他，却仍算他"家"中的一员——如果说一个连"家宅"影子都寻不见的地方也配叫家的话。
+不过，此后我虽很少见到他，却仍算他“家”中的一员——如果说一个连“家宅”影子都寻不见的地方也配叫家的话。
 
 帝国的宫室设在帝国塔（Imperial Tower）的极顶，那是全城的最高尖峰，而这座城本身就攀附在落基山那一带最高一座山的山坡和峰顶上。常常有那么几天，这座城仿佛建在茫茫雪白之海中一座嶙峋的孤岛上，因为云层常常落在峰顶之下。这样的日子里，同下面世界唯一的视觉联络，便只有视屏——这几千套宫室的几乎所有内墙都是视屏拼成的（这座城实际上是一座巨大的单体建筑）——住户们凭一套精深的公共电视与投射镜广播系统，几乎想调什么景致就能调什么景致。
 
@@ -20,9 +20,9 @@ Every Han city had many public-view broadcasting stations, operating on tuning r
 It was possible too, for a slightly higher fee, to make a mutual connection between apartments in the same or different cities, so that a family in Lo-Tan, for instance, might visit friends in Fis-Ko (San Francisco) taking their apartment, so to speak, along with them; being to all intents and purposes separated from their “hosts” only by a big glass wall which interfered neither with vision nor conversation.
 
 ===Chinese===
-每座汉人城都有许多公共视野广播台，使用的调谐波段不同其他通讯系统相扰。在洛-坦，只要肯多付一点点钱，一个市民尽可以兴致所至地去"游"海滨、湖泊或全国任何一地的森林——因为那样的景致一旦投到宫室的墙上，效果同隔着一面巨窗眺望实景一般无二。
+每座汉人城都有许多公共视野广播台，使用的调谐波段不同其他通讯系统相扰。在洛-坦，只要肯多付一点点钱，一个市民尽可以兴致所至地去“游”海滨、湖泊或全国任何一地的森林——因为那样的景致一旦投到宫室的墙上，效果同隔着一面巨窗眺望实景一般无二。
 
-再多付一点钱，还能在同城或异城的宫室之间接通双向连线：比如洛-坦的一户人家可以去拜访菲斯-科（Fis-Ko，即旧金山）的朋友，等于把自家的宫室随身带了去；同"东道"之间，实际上只隔着一面既不挡视线、也不碍交谈的大玻璃墙。
+再多付一点钱，还能在同城或异城的宫室之间接通双向连线：比如洛-坦的一户人家可以去拜访菲斯-科（Fis-Ko，即旧金山）的朋友，等于把自家的宫室随身带了去；同“东道”之间，实际上只隔着一面既不挡视线、也不碍交谈的大玻璃墙。
 
 ===Original===
 These public view and visitation projectoscopes explain that utter depth of laziness into which the Hans had been dragged by their civilization. There was no incentive for anyone to leave his apartment unless he was in the military or air service, or a member of one of the repair services which from time to time had to scoot through the corridors and shafts of the city, somewhat like the ancient fire departments, to make some emergency repair to the machinery of the city or its electrical devices.
@@ -38,7 +38,7 @@ Why should he leave his house? Food, wonderful synthetic concoctions of any desi
 At will he could tune in a theatrical performance of talking pictures. He could visit and talk with his friends. He breathed the freshest of filtered air right in his own apartment, at any temperature he desired, fragrant with the scent of flowers, the aromatic smell of the pine forests or the salt tang of the sea, as he might prefer. He could visit his friends at will, and though his apartment actually might be buried many thousand feet from the outside wall of the city, it was none the less an “outside” one, by virtue of its viewplate walls. There was even a tube system, with trunk, branch and local lines and an automagnetic switching system, by which articles within certain size limits could be despatched from any apartment to any other one in the city.
 
 ===Chinese===
-他想看有声影片的戏剧演出，随手一调就有。他能访友、同朋友交谈。他在自己宫室里呼吸着最新鲜的过滤空气，温度随心，想带花香就带花香，想带松林的辛香或海水的咸腥就带什么。他随时可以访友；他的宫室哪怕实际埋在离外墙几千英尺的深处，凭着那四面视屏墙，也照样算一间"外景房"。城内甚至有一套管道系统，干线、支线、地方线俱全，外加自动磁力换向装置，限尺寸以内的物件，可以从任何一间宫室发往城中任何另一间。
+他想看有声影片的戏剧演出，随手一调就有。他能访友、同朋友交谈。他在自己宫室里呼吸着最新鲜的过滤空气，温度随心，想带花香就带花香，想带松林的辛香或海水的咸腥就带什么。他随时可以访友；他的宫室哪怕实际埋在离外墙几千英尺的深处，凭着那四面视屏墙，也照样算一间“外景房”。城内甚至有一套管道系统，干线、支线、地方线俱全，外加自动磁力换向装置，限尺寸以内的物件，可以从任何一间宫室发往城中任何另一间。
 
 ===Original===
 The women actually moved about through the city more than the men, for they had no fixed duties. No work was required of them, and though nominally free, their dependence upon the government pension for their necessities and on their “husbands” (of the moment) for their luxuries, reduced them virtually to the condition of slaves.
@@ -46,9 +46,9 @@ The women actually moved about through the city more than the men, for they had 
 Each had her own apartment in the Lower City, with but a single small viewplate, very limited “visitation” facilities, and a minimum credit for food and clothing. This apartment was assigned to her on graduation from the State School, in which she had been placed as an infant, and it remained hers so long as she lived, regardless of whether she occupied it or not. At the conclusion of her various “marriages” she would return there, pending her endeavors to make a new match. Naturally, as her years increased, her returns became more frequent and her stay of longer duration, until finally, abandoning hope of making another match, she finished out her days there, usually in drunkenness and whatever other forms of cheap dissipation she could afford on her dole, starving herself.
 
 ===Chinese===
-女人倒比男人更多地满城走动，因为她们没有固定的职责。不要求她们做任何工作；她们名义上自由，可生计系于公家的津贴，奢华系于（眼下的）"丈夫"，实际上沦为了奴隶的境地。
+女人倒比男人更多地满城走动，因为她们没有固定的职责。不要求她们做任何工作；她们名义上自由，可生计系于公家的津贴，奢华系于（眼下的）“丈夫”，实际上沦为了奴隶的境地。
 
-每个女人在下城有自己的一间宫室，只有一面小视屏，"互访"的设施极其有限，衣食信用也只给最低额。这间宫室是她从官立学校（State School）毕业时分配的——她婴孩时便被送进那学校——只要她活着，宫室就一直是她的，住不住都一样。一场场"婚姻"结束之后，她便回到那里住下，一边设法再觅新欢。自然，年岁越长，她回去得越勤，住得越久，直到最后断了再嫁的指望，就在那里了却残生——通常是泡在醉乡里，泡在救济金买得起的种种廉价放浪里，半饿着自己。
+每个女人在下城有自己的一间宫室，只有一面小视屏，“互访”的设施极其有限，衣食信用也只给最低额。这间宫室是她从官立学校（State School）毕业时分配的——她婴孩时便被送进那学校——只要她活着，宫室就一直是她的，住不住都一样。一场场“婚姻”结束之后，她便回到那里住下，一边设法再觅新欢。自然，年岁越长，她回去得越勤，住得越久，直到最后断了再嫁的指望，就在那里了却残生——通常是泡在醉乡里，泡在救济金买得起的种种廉价放浪里，半饿着自己。
 
 ===Original===
 Men also received the same State pension, sufficient for the necessities but not for the luxuries of life. They got it only as an old-age pension, and on application.
@@ -58,7 +58,7 @@ When boys graduated from the State School they generally were “adopted” by t
 ===Chinese===
 男人也领同样的公家津贴，够糊口，不够奢侈。但他们只有到老才能领，而且要申请。
 
-男孩子从官立学校毕业时，通常被他们的父亲"认领"回家，进了父亲的宅里，享受的奢华远超他们自己的挣钱能力。倒不是父亲对他们浪费什么感情——如我前面解释过的，汉人在道德上已萎缩到这步田地，连科学都补不回来：爱意与亲情，如我们美国人所知的那种，在他们身上或是从未体验，或是被压抑着。取而代之的是肉欲和占有者的虚荣。只要儿子还能满足父亲的虚荣，花销又不叫他心疼，他便把儿子留在身边；仅此而已。
+男孩子从官立学校毕业时，通常被他们的父亲“认领”回家，进了父亲的宅里，享受的奢华远超他们自己的挣钱能力。倒不是父亲对他们浪费什么感情——如我前面解释过的，汉人在道德上极度萎缩，科学上却高度发达，以致爱意与亲情，如我们美国人所知的那种，在他们身上或是从未体验，或是被压抑着。取而代之的是肉欲和占有者的虚荣。只要儿子还能满足父亲的虚荣，花销又不叫他心疼，他便把儿子留在身边；仅此而已。
 
 ===Original===
 Young men, of course, started to work at the minimum wage, which was somewhat higher than the pension. There was work for everybody in positions of minor responsibility, but very little hard work.
@@ -102,7 +102,7 @@ Since many of these credit fortunes (The Hans had abandoned gold as a financial 
 
 男人不能把他在产业中的所有权传给儿子，那份权益随他的死亡而终止；但他那笔生息的信用积累，依法记给他的最长子。
 
-这些信用巨富（汉人几个世纪前就废除了金本位）有许多大得单凭利息就超过一个人的极致挥霍，于是便有了一个食利阶层，由长子们构成，把信用巨富一代代传下去。但次子们和女人们分不到这些财富，除非得蒙"满-丁"（Man-Din，即 Mandarin，"满大人"）——这些继承人的称呼——的恩赏。
+这些信用巨富（汉人几个世纪前就废除了金本位）有许多大得单凭利息就超过一个人的极致挥霍，于是便有了一个食利阶层，由长子们构成，把信用巨富一代代传下去。但次子们和女人们分不到这些财富，除非得蒙“满-丁”（Man-Din，即 Mandarin，“满大人”）——这些继承人的称呼——的恩赏。
 
 ===Original===
 These Man-Dins formed a distinct class of the population, and numbered about five percent of it. It was distinct from the “Ku-Li” (coolie) or common people, and from the “Ki-Ling” or aristocracy composed of those more energetic men (at least mentally more energetic) who were the active or retired executive heads of the various industrial, educational, military or political administrations.
@@ -112,7 +112,7 @@ A man might, if he so chose, transfer part of his credit to a woman favorite, wh
 When successful in this, and upon reassuming her freedom, a woman ranked socially and economically with the Man-Dins. But on her death, whatever remained of her credit was transferred to the Imperial fund.
 
 ===Chinese===
-这些满-丁构成人口中一个独特的阶层，约占百分之五。它不同于"苦力"（Ku-Li）即平民，也不同于"奇-令"（Ki-Ling）即贵族——那是由精力较旺的人（至少心智上精力较旺）组成的，他们是各产业、教育、军事或行政系统的在任或退休的执行官。
+这些满-丁构成人口中一个独特的阶层，约占百分之五。它不同于“苦力”（Ku-Li）即平民，也不同于“奇-令”（Ki-Ling）即贵族——那是由精力较旺的人（至少心智上精力较旺）组成的，他们是各产业、教育、军事或行政系统的在任或退休的执行官。
 
 男人若愿意，可以把一部分信用转给一个相好的女子，这笔信用便归她终身所有，或用到用完为止；于是大多数女人的头等大事——无论身为妻室还是相好——就是从某个阔男人手里诓出一注这样的体己。
 
@@ -136,13 +136,13 @@ As a matter of fact, San-Lan had under consideration a revolutionary change in e
 ===Chinese===
 自然，这个共同体最大的难题是刺激出生率。母亲特别信用的制度几百年前就开始了，但直到剥夺了女人其他一切生财能力之前，成效寥寥；而在我落笔的这个时代，纵有厚重的育儿重赏，也只是部分奏效。赏格再高，也难诱使女人们放弃收益更丰的轻佻营生。优生的标准也是一重障碍。
 
-事实上，圣-兰正酝酿着一场经济与道德标准上的革命性变革，不料林中人起事，搅了他的如意算盘。因为，正如他向我解释过的，要在他们种族那套他美其名曰"道德"的东西里，翻掉几百年的积习，绝非易事。
+事实上，圣-兰正酝酿着一场经济与道德标准上的革命性变革，不料林中人起事，搅了他的如意算盘。因为，正如他向我解释过的，要在他们种族那套他美其名曰“道德”的东西里，翻掉几百年的积习，绝非易事。
 
 ===Original===
 He had another reason too. The physically active men of the community were beginning to acquire a rather dangerous domination. These included men in the army, in the airships, and in those relatively few civilian activities in which machines could not do the routine work and thinking. Already common soldiers and air crews demanded and received higher remuneration than all except the highest of the Ki-Ling, the industrial and scientific leaders, while mechanics and repairmen who could, and would, work hard physically, commanded higher incomes than Princes of the Blood, and though constituting only a fraction of one percent of the population they actually dominated the city. San-Lan dared take no important step in the development of the industrial and military system without consulting their council or Yun-Yun (Union), as it was known.
 
 ===Chinese===
-他还有另一层缘故。城里干体力活的男人，正开始取得一种相当危险的支配地位。这包括军队里的、飞艇上的，以及那些机器干不了例行活计和例行思考的为数不多的平民行当里的男人。普通士兵和空勤早已索取并得到比奇-令中除最高层——产业与科学的领袖——之外所有人都高的报酬；肯出力、能吃苦的机械师和修理工，挣得比血亲王（Princes of the Blood）还多；他们虽只占人口的百分之一都不到，实际上却主宰着这座城。圣-兰在产业和军事体制上不敢迈任何重要一步，都得先咨询他们的议会，也就是所谓云-云（Yun-Yun，"工会"）。
+他还有另一层缘故。城里干体力活的男人，正开始取得一种相当危险的支配地位。这包括军队里的、飞艇上的，以及那些机器干不了例行活计和例行思考的为数不多的平民行当里的男人。普通士兵和空勤早已索取并得到比奇-令中除最高层——产业与科学的领袖——之外所有人都高的报酬；肯出力、能吃苦的机械师和修理工，挣得比血亲王（Princes of the Blood）还多；他们虽只占人口的百分之一都不到，实际上却主宰着这座城。圣-兰在产业和军事体制上不敢迈任何重要一步，都得先咨询他们的议会，也就是所谓云-云（Yun-Yun，“工会”）。
 
 ===Original===
 Socially the Han cities were in a chaotic condition at this time, between morals that were not morals, families that were not families, marriages that were not marriages, children who knew no homes, work that was not work, eugenics that didn’t work; Ku-Lis who envied the richer classes but were too lazy to reach out for the rewards freely offered for individual initiative; the intellectually active and physically lazy Ki-Lings who despised their lethargy; the Man-Din drones who regarded both classes with supercilious toleration; the Princes of the Blood, arrogant in their assumption of a heritage from a Heaven in which they did not believe; and finally the three castes of the army, air and industrial repair services, equally arrogant and with more reason in their consciousness of physical power.
@@ -162,7 +162,7 @@ Politically, San-Lan could balance the organizations of the army and the air fle
 ===Chinese===
 军队对所有阶层——空勤人员停港时也包括在内——行使着一种残忍而漫不经心、不分彼此的警察权。但它不敢碰修理工。据我所能了解，那些人休班时在城的走廊里任意游荡，撞见谁便把脾气发到谁头上，通行无阻。
 
-连血亲王都会带着二十名卫队闪进侧廊，给这些劳动"王"让路，而不肯冒险起一场冲突——不论是非曲直，那都可能给政府招来同云-云的麻烦——除非从亲王的账上往工人的账上重重划一笔信用。因为这座城的机器撑不过两个星期，准会出一起需要精巧手艺的事故，把它部分弄瘫。而云-云最善于翻脸，凡它能解读成冒犯其成员的事，它立刻记恨。
+连血亲王都会带着二十名卫队闪进侧廊，给这些劳动“王”让路，而不肯冒险起一场冲突——不论是非曲直，那都可能给政府招来同云-云的麻烦——除非从亲王的账上往工人的账上重重划一笔信用。因为这座城的机器撑不过两个星期，准会出一起需要精巧手艺的事故，把它部分弄瘫。而云-云最善于翻脸，凡它能解读成冒犯其成员的事，它立刻记恨。
 
 归根结底，真正统治汉人文明的，正是这些云-云的人——人数上最少的阶层——因为就一切实际作用而言，他们攥着那文明赖以存续的机器。
 

@@ -238,7 +238,7 @@ These rulers of Montferrat, from Guglielmo, the great crusader, onwards, had eve
 The present Regent Theodore, however, combined with the soldierly character proper to his house certain qualities of craft and intrigue rarely found in knightly natures. The fact is, the Marquis Theodore had been ill-schooled. He had been reared at the splendid court of his cousin the Duke of Milan, that Gian Galeazzo whom Francesco da Carrara had dubbed “the Great Viper,” in allusion as much to the man’s nature as to the colubrine emblem of his house. Theodore had observed and no doubt admired the subtle methods by which Gian Galeazzo went to work against those whom he would destroy. If he lacked the godlike power of rendering them mad, at least he possessed the devilish craft of rendering them by their own acts detestable, so that in the end it was their own kin or their own subjects who pulled them down.
 
 ===Chinese===
-瓦莱里娅公主联合了蒙费拉托几名遭革除爵产的归尔甫派乡绅——为首的便是这位巴巴雷斯科大人——所力图对抗的，原是一桩极其凶险恶毒的阴谋；她能挺身而出展现这般过人的胆魄，在贝拉里翁眼中越发高大了几分。
+瓦莱里娅公主联合了蒙费拉托几名遭革除爵产的圭尔夫派乡绅——为首的便是这位巴巴雷斯科大人——所力图对抗的，原是一桩极其凶险恶毒的阴谋；她能挺身而出展现这般过人的胆魄，在贝拉里翁眼中越发高大了几分。
 
 幅员辽阔、国力强盛的蒙费拉托侯国，此时正由西奥多侯爵以摄政王之尊掌管国政，辅佐尚未成年的侄儿吉安·贾科莫——那孩子正是当年在与不伦瑞克家族（House of Brunswick）交战的那不勒斯战事中阵亡的伟人奥托内（Ottone）之子。
 

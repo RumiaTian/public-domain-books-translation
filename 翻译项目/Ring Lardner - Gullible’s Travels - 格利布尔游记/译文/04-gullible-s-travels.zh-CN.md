@@ -142,7 +142,7 @@ So we says we’d be back later and then we beat it over to the Florida East Coa
 「没有按周算的价，」他说。「碎浪酒店（Breakers）按天算，双人十二块起；波因西亚纳酒店（Poinciana）十四块起。」
 「我倒更稀罕碎浪那家，」我说。
 「那家进不去，」他说，「这一季都住满了。」
-「这可喝得够久的，」我说。
+「这一季可够长的，」我说。
 「另一家进得去吗？」媳妇儿问。
 「我可以打听打听，」那人说。
 
@@ -157,7 +157,7 @@ So we says we’d be back later and then we beat it over to the Florida East Coa
 ===Chinese===
 「我们要一间带浴缸的房，」她说。
 「那得贵些，」他说。「十五块，或者十六块起。」
-「要浴缸干啥，」我说，「门口不就摆着整整一个西洋（Atlantic Ocean）吗？」
+「要浴缸干啥，」我说，「门口不就摆着整整一个大西洋（Atlantic Ocean）吗？」
 「恐怕您要浴缸还真有点儿麻烦，」那人说。「这两家旅馆都住得挺满，因为欧洲打仗的缘故。」
 「这跟它有啥关系？」我问他。
 「关系大了，」他说。「往年这时候去欧洲的那些人，今年冬天全挤到棕榈滩来了。」

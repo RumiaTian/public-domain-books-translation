@@ -185,7 +185,7 @@ The room clerk, always of a chatty disposition, was saying something to him, but
 A fussy devil, the room clerk! He knew perfectly well that Archie found his room satisfactory. These chappies gassed on like this so as to try to make you feel that the management took a personal interest in you. It was part of their job. Archie beamed absently and went in to lunch. Lucille’s empty seat stared at him mournfully, increasing his sense of desolation.
 
 ===Chinese===
-阿奇伤心了。这样的误会，偏偏发生在一个顶呱呱的好日子里，又正赶上他们要被迫生生分开大约三十六个钟头的时刻，这让他觉得——唉，让他心里发苦。他隐约觉得，本来有那么几句话，一说出口就能把一切理顺，可惜他不是个能言善辩的年轻人，找不到那几句话。他满腹委屈。照他想，露西尔本该知道，面对眼睛闪闪放光、头发颜色尚在试验阶段的女界人士，他是有免疫力的。嘿，见鬼，他就是一手替克娄巴特拉（Cleopatra）夹眼里的苍蝇、同时另一手替特洛伊的海伦（Helen of Troy）夹，两边同时进行，眼皮都不多眨一下。他就是怀着这样低落的心绪，无精打采地打完了九个洞；两小时后送露西尔上了去纽约的火车、回到旅馆时，日子也没为他亮堂起来。直到今天为止，他们俩还从来没闹过任何勉强称得上吵架的事。生活，阿奇觉得，是有点儿泡汤的。他心烦意乱、坐立不安，一看见西尔弗顿小姐正在旅馆门厅角落的一张长椅上跟什么人说话，顿时一个直角急拐弯，嘭的一声撞上了客房账台职员（room clerk）坐镇其后的那张桌子。
+阿奇伤心了。这样的误会，偏偏发生在一个顶呱呱的好日子里，又正赶上他们要被迫生生分开大约三十六个钟头的时刻，这让他觉得——唉，让他腻味透了。他隐约觉得，本来有那么几句话，一说出口就能把一切理顺，可惜他不是个能言善辩的年轻人，找不到那几句话。他满腹委屈。照他想，露西尔本该知道，面对眼睛闪闪放光、头发颜色尚在试验阶段的女界人士，他是有免疫力的。嘿，见鬼，他就是一手替克娄巴特拉（Cleopatra）夹眼里的苍蝇、同时另一手替特洛伊的海伦（Helen of Troy）夹，两边同时进行，眼皮都不多眨一下。他就是怀着这样低落的心绪，无精打采地打完了九个洞；两小时后送露西尔上了去纽约的火车、回到旅馆时，日子也没为他亮堂起来。直到今天为止，他们俩还从来没闹过任何勉强称得上吵架的事。生活，阿奇觉得，是有点儿泡汤的。他心烦意乱、坐立不安，一看见西尔弗顿小姐正在旅馆门厅角落的一张长椅上跟什么人说话，顿时一个直角急拐弯，嘭的一声撞上了客房账台职员（room clerk）坐镇其后的那张桌子。
 那位客房账台职员生性爱聊天，正对他说着什么，可阿奇没听。他机械地点头。说的是他房间的事。他捕捉到了「满意」这个词。
 「哦，可不，相当满意！」阿奇说。
 真是个瞎操心的小魔鬼，这位客房账台职员！他心知肚明阿奇对他的房间很满意。这类家伙就这么闲扯个没完，为的是让你觉得旅馆当局对你本人关怀备至。这是他们差事的一部分。阿奇心不在焉地堆起笑脸，进去吃午饭。露西尔的空座位凄然凝望着他，愈发加重了他的凄凉。
@@ -226,7 +226,7 @@ Archie hastened to try to dispel the idea that he was on any such terms of intim
 「统统讲给我听吧，小老弟，」他说。「放片子吧！她是不是把你甩下跑啦？」
 「甩得我们干干净净！你怎么听说的？哦，当然是她告诉你的？」
 阿奇赶紧设法驱散这个念头——即他与西尔弗顿小姐之间存在着任何此类亲密交情。
-「不，不！是我们看见她进来吃早餐时，我太太说她琢磨着，准是这一性质、这一类别的事。我是说，」阿奇严密地推理道，「一个女人没法既在这儿进早餐、同时又纽约排戏。老伙计，她干吗要冲你们来那么一记响呸？」
+「不，不！是我们看见她进来吃早餐时，我太太说她琢磨着，准是这一性质、这一类别的事。我是说，」阿奇严密地推理道，「一个女人没法既在这儿进早餐、同时又在纽约排戏。老伙计，她干吗要冲你们来那么一记响呸？」
 
 ===Original===
 Mr. Benham helped himself to fish pie, and spoke dully through the steam.
@@ -340,7 +340,7 @@ Mr. Benham’s eyes opened behind their zareba of glass.
 “You don’t understand, laddie. You’re not a married man. I mean to say, whatever you say for or against marriage﻿—personally I’m all for it and consider it a ripe egg﻿—the fact remains that it practically makes a chappie a spent force as a cooer. I don’t want to dish you in any way, old bean, but I must firmly and resolutely decline to coo.”
 
 ===Chinese===
-「可是，亲爱的老弟！」朋友拟定的这份骇人听闻的行动方案把阿奇震懵了。「我压根儿办不到！帮忙啦、效劳啦，这类事统统好说，可一到了咕咕这个环节，分明是没戏了（Napoo）！」
+「可是，亲爱的老兄！」朋友拟定的这份骇人听闻的行动方案把阿奇震懵了。「我压根儿办不到！帮忙啦、效劳啦，这类事统统好说，可一到了咕咕这个环节，分明是没戏了（Napoo）！」
 「胡说！咕咕又不难。」
 「你不明白，小老弟。你是个没成家的人。我是说，不管你对婚姻发表什么高见、是赞成还是反对——我个人全力赞成，并且认为它是只熟透的好蛋——事实总归是：它实际上把一个家伙的咕咕功力消耗殆尽了。我不想拆你的台，老伙计，可我必须坚决果断地拒绝咕咕。」
 

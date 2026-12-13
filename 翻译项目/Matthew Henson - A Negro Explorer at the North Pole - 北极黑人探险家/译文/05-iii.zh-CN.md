@@ -10,7 +10,7 @@ Franke was in a bad way, and the burden of his wail was, “Take me away from th
 发现鲁道夫·弗兰克——惠特尼留岸过冬——交易与装煤——与浮冰群搏斗。
 在埃塔（Etah），我们从埃里克号（Erik）上装上最后一批煤，以及她替我们捎来的其他补给。从今往后，就要同整个世界道别了：陪伴我们的只剩自己的队伍，我们的一切努力都将朝向北方，朝向那个总在回避我们的目标。
 在埃塔上岸时，迎面而来的是我们中间谁都从未见过、也绝难想象的一个无可救药的肮脏腌臜、满身秽物的人：那是个白人，长发长须纠结成毡，几乎不会说英语，仅会的那一点儿，也只夹在哭喊、抽噎与哀诉之间；他的双腿因坏血病肿得完全走了形。他就是鲁道夫·弗兰克（Rudolph Franke），头一年被 F. A. 库克医生（Dr. F. A. Cook）留在了这里。库克是我的一位旧识，曾参加过皮尔里指挥官的其他几次探险。
-弗兰克的情形很糟，他哭哭啼啼，翻来覆去只有一个意思：“把我带离这儿吧，我是有许可的，您瞧，这是库克医生的信。”说着他亮出库克医生的一封信，授权他一有机会便可离开。古德塞尔医生（Dr. Goodsell）给他做了检查，断言他已不宜再留居北极——除了等一艘船把他接出去，多一天也不该多待；皮尔里指挥官便吩咐众人好生待他，替他洗净、敷药，安置到埃里克号上。这可怜人的精神头立刻振作起来，很有希望痊愈，平安回家。
+弗兰克的情形很糟，他哭哭啼啼，翻来覆去只有一个意思：「把我带离这儿吧，我是有许可的，您瞧，这是库克医生的信。」说着他亮出库克医生的一封信，授权他一有机会便可离开。古德塞尔医生（Dr. Goodsell）给他做了检查，断言他已不宜再留居北极——除了等一艘船把他接出去，多一天也不该多待；皮尔里指挥官便吩咐众人好生待他，替他洗净、敷药，安置到埃里克号上。这可怜人的精神头立刻振作起来，很有希望痊愈，平安回家。
 
 ===Original===
 We learn that Dr. Cook, with two Eskimo boys, is over on the Grant Land side, and in probably desperate circumstances, if he is still alive. The Commander has issued orders in writing to Murphy and Billy Pritchard to be on the lookout for him and give him all the help he may need, and has also instructed the Eskimos to keep careful watch for any traces of him, while on their hunting trips.
@@ -28,7 +28,7 @@ Commander Peary gave me explicit instructions to get Nipsangwah and Myah ashore 
 Acting under orders, I obeyed, but it was not a pleasant task. I have known men who needed dogs less to pay a great deal more for one pup than was paid to Nipsangwah for his pack of seven. The dogs are a valuable asset to this people and these two men were dependent on their little teams to a greater extent than on the plates and cups of tin which they received in exchange for them.
 
 ===Chinese===
-1908年8月8日：我的四十二岁生日。我没有向任何人提起这事；除了我自己，只有另一个人知道，今天我恰好是二乘三乘七岁。十七年前的今天，皮尔里指挥官右腿吊着悬带、架着双拐蹒跚来去，却执意要为我办一场生日会。那年我二十五岁，正站在北极经历的门槛上。我生平还不曾有人给我庆祝过生日，这样一场专为我举办的聚会，令我深受触动。那时皮尔里夫人（Mrs. Peary）也是探险队的一员，我想，那一天之所以令我难忘，多半是她的功劳。去年今日，我正在纽约湾“自由女神像”的影子下、罗斯福号的船上，我的妻子给了我一个愉快的惊喜。
+1908年8月8日：我的四十二岁生日。我没有向任何人提起这事；除了我自己，只有另一个人知道，今天我恰好是二乘三乘七岁。十七年前的今天，皮尔里指挥官右腿吊着悬带、架着双拐蹒跚来去，却执意要为我办一场生日会。那年我二十五岁，正站在北极经历的门槛上。我生平还不曾有人给我庆祝过生日，这样一场专为我举办的聚会，令我深受触动。那时皮尔里夫人（Mrs. Peary）也是探险队的一员，我想，那一天之所以令我难忘，多半是她的功劳。去年今日，我正在纽约湾「自由女神像」的影子下、罗斯福号的船上，我的妻子给了我一个愉快的惊喜。
 皮尔里指挥官给我下了明确的指令：把尼普桑瓦（Nipsangwah）和米亚（Myah）尽快送上岸去，造物主容许多快就多快；但务必把他们那七条恶犬留在船上，因为这两个家伙对自己应享的权利与特权，抱着高人一等的观念。埃金瓦（Egingwah）——我们平日叫他卡科（Karko）——连同库德卢蒂纳（Koodlootinah）及其家人，则要接上船来。
 我奉命照办了，只是这差事干着并不痛快。我认识一些远不那么需要狗的人，为一条小狗出的价钱，比这次付给尼普桑瓦整整七条狗的还要多得多。对这里的族人来说，狗是宝贵的家当；这两个男人对自己那支小小狗队的倚重，远远超过他们换到手的那几只锡盘锡杯。
 
@@ -39,7 +39,7 @@ The dogs have been landed on a small island in the bay, where they are safe and 
 The loading of the meat and coal has been done by the crews of the ships, assisted and *hampered* by some of the Eskimos, and I have been walrus-hunting, and taxidermizing; that is, I have skinned a pair of walrus so that they can be stuffed and mounted. This job has been very carefully, and I think successfully, done and the skins have been towed ashore. The hearts, livers, and kidneys have been brought aboard and the meat is to be loaded tomorrow. Two boatloads of bones have been rowed over to Dog Island for dog-food.
 
 ===Chinese===
-1908年8月8日至9日：一直同当地人交易，毫无磕绊；只要我有的东西正是他们想要的，我要什么，他们便肯拿什么来换。俗话说：“这钱拿着都嫌害臊。”——不过，金钱在这里无人识得、一文不值，所以照实说，倒是我占了他们这么大的便宜，理应惭愧；可若是停下来想想运到这世界一角的运费，那么一把斧头或一把刀，实在就恰好值它能换回的那些东西。
+1908年8月8日至9日：一直同当地人交易，毫无磕绊；只要我有的东西正是他们想要的，我要什么，他们便肯拿什么来换。俗话说：「这钱拿着都嫌害臊。」——不过，金钱在这里无人识得、一文不值，所以照实说，倒是我占了他们这么大的便宜，理应惭愧；可若是停下来想想运到这世界一角的运费，那么一把斧头或一把刀，实在就恰好值它能换回的那些东西。
 船上飞快地堆满杂物，如今已是一副登峰造极的脏乱相。为了从埃里克号上接收给养、煤等等，能挪动的物件、狗、因纽特人等等都得来回倒腾，而鄙人也在其中搭把手。
 狗已经运上海湾里的一座小岛，它们在那里安安稳稳，跑不出来，尽可以痛痛快快地彼此厮打，混个脸熟。因纽特人的物件，一部分上了岸，一部分在埃里克号上，其余的堆在船头甲板室的顶上，好让罗斯福号腾出地方装煤。
 装肉装煤的活计由两船船员承担，若干因纽特人从旁相助，也时而*添乱*；我则去猎海象，兼做标本活计——也就是把两头海象剥了皮，好日后填充装架。这件活我做得极为仔细，自问也颇为成功，皮子已拖曳上岸。心、肝、肾已搬上船，肉定于明日装载。还有两船骨头，已划运到狗岛（Dog Island），充作狗食。

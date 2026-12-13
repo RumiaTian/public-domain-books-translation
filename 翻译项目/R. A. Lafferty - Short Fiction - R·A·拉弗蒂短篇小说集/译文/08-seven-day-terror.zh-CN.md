@@ -84,8 +84,6 @@ Clarence went down to the Plugged Nickel, a pot house on the corner.
 
 “倒也是，会的。你干吗不拿外头那个消防栓试试？”
 
----
-
 ===Original===
 This in a way was one of the happiest afternoons ever in the neighborhood. The children came from blocks around to play in the flooded streets and gutters, and if some of them drowned (and we don’t say that they *did* drown) in the flood (and brother! it was a flood), why, you have to expect things like that. The fire engines (whoever heard of calling fire engines to put out a flood?) were apparatus-deep in the water. The policemen and ambulance men wandered around wet and bewildered.
 
@@ -216,8 +214,6 @@ Ozzie Murphy wore a little hat on top of his head. Clarence pointed his weapon a
 
 “谁玩了？”克拉伦斯说，“这是来真的。”
 
----
-
 ===Original===
 This was the beginning of the seven-day terror in the heretofore obscure neighborhood. Trees disappeared from the parkings; lamp posts were as though they had never been; Wally Waldorf drove home, got out, slammed the door of his car, and there was no car. As George Mullendorf came up the walk to his house his dog Pete ran to meet him and took a flying leap to his arms. The dog left the sidewalk but something happened; the dog was gone and only a bark lingered for a moment in the puzzled air.
 
@@ -298,8 +294,6 @@ Business was phenomenal at the Plugged Nickel, for it was in front of its very d
 
 “我有一个近乎确凿的怀疑。目前只能说这么多。”
 
----
-
 ===Original===
 Three eminent scientists were gathered in an untidy suite that looked as though it belonged to a drunken sultan.
 
@@ -334,7 +328,7 @@ Some mean-looking investigators from downtown came out to the Willoughbys. The m
 “I started most of them,” said Clarissa. “But I didn’t consider them ugly. Cryptic, rather. But if you want to get to the bottom of this just ask me a question.”
 
 ===Chinese===
-到目前为止还没有人受伤或消失——除了奥齐·墨菲头顶那点血；除了孔奇塔（Conchita）花哨的耳环连耳朵上一起消失时留下的耳垂；除了有一栋房子在前门把手被碰到的当口整个消失时，搭进去的一小截手指；除了街坊一个男孩朝罐子踢去而罐子不在时，丢掉的一根脚趾。统算起来，血大概不超过一品脱，肉三四盎司。
+到目前为止还没有人受伤或消失——除了奥齐·墨菲头顶那点血；除了孔奇塔（Conchita）花哨的耳环从耳朵上直接消失时耳垂流的那点血；除了有一栋房子在前门把手被碰到的当口整个消失时，搭进去的一小截手指；除了街坊一个男孩朝罐子踢去而罐子不在时，丢掉的一根脚趾。统算起来，血大概不超过一品脱，肉三四盎司。
 
 可如今，杂货店主巴克尔先生（Mr. Buckle）当着证人的面消失了。这就严重了。
 
@@ -391,8 +385,6 @@ And it was all assembled.
 “照办，”市长说，“这是咱们唯一的指望。她要什么给什么。”
 
 东西全都备齐了。
-
----
 
 ===Original===
 “Why does she get all the attention?” asked Clarence. “I was the one that made all the things disappear. How does she know how to get them back?”

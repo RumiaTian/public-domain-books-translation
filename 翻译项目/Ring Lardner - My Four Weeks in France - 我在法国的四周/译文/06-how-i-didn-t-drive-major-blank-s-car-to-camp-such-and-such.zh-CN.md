@@ -424,7 +424,7 @@ I had to confess I didn’t know.
 I went to the garage to find out. There was no license.
 
 ===Chinese===
-我请司机师傅送我去一家『*maison du*（售卖）打气筒』的铺子。我们在香榭丽舍大街（Champs Élysées）找到一家。店里发售的其他商品还有手表和香水。随后我便前往法军总司令部。
+我请司机师傅送我去一家「*maison du*（售卖）打气筒」的铺子。我们在香榭丽舍大街（Champs Élysées）找到一家。店里发售的其他商品还有手表和香水。随后我便前往法军总司令部。
 
 那位有权签发轮胎单子的先生热忱地接待了我，而且说的是英语。
 
@@ -467,19 +467,19 @@ Monsieur du License surprised me by asking for a picture and taking my descripti
 牌照局先生（Monsieur du License）又要照片又要外貌描述，令我大吃一惊；这份描述到这会儿我几乎都能押着韵背出来了——
 
 > 头发乌黑，可惜所剩不富余；
->
+
 > 额头高耸，堪比埃菲尔铁塔；
->
+
 > 鼻子突出，好在是我自己的，我爱它；
->
+
 > 眼睛棕色，恰似三色堇之花；
->
+
 > 嘴巴中等，接吻并非行家；
->
+
 > 下巴浑圆，赛过台球一颗；
->
+
 > 肤色黝黑——先生啊，这正是
->
+
 > 在下我，身高六英尺还多。
 
 ===Original===

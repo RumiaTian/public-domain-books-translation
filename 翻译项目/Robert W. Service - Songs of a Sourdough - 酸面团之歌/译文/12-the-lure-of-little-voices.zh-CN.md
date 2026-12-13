@@ -89,7 +89,7 @@ I’m afraid to tell you, Honey, I can take no bitter leaving;
  它们呜咽着、抽泣着，仿佛每一个都有灵魂；
  
  
- 它们从旷野里呼唤，从那浩瀚如神的空间，
+ 它们从荒野里呼唤，从那浩瀚如神的空间，
  
  
  从守卫着极地的那些嶙峋阴沉的荒凉。

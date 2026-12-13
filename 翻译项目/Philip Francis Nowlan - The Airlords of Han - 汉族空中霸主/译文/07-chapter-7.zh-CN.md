@@ -98,11 +98,11 @@ Then I knew what it was about these Hans that kept me in a turmoil of irritation
 “San-Lan,” he replied, “misbegotten spawn of the late High Priestess Nlui-Mok, and now Most Glorious Air Lord of All the Hans.” He rolled out these titles with a bow of exaggerated respect toward the west, and in a tone of mockery. Those of his men who were near enough to hear, snickered and giggled.
 
 ===Chinese===
-"好啊，"他讥笑道。"你们这些畜生学会笑了。这一年多来，你们翻了天。不过这毛病自有法子治。眼下嘛，一个小小的外科手术，就能让你这笑永远挂住，从这只耳朵咧到那只。可惜啊，我的命令是把你和你的装备——我们缴到的全部——原样送到。天生至尊（Heaven-Born）起了兴致。"
+“好啊，”他讥笑道，“你们这些畜生学会笑了。这一年多来，你们翻了天。不过这毛病自有法子治。眼下嘛，一个小小的外科手术，就能让你这笑永远挂住，从这只耳朵咧到那只。可惜啊，我的命令是把你和你的装备——我们缴到的全部——原样送到。天生至尊（Heaven-Born）起了兴致。”
 
-"这位天生至尊，"我问，"又是谁？"
+“这位天生至尊，”我问，“又是谁？”
 
-"圣-兰（San-Lan），"他答道，"已故大祭司恩卢伊-莫克（Nlui-Mok）生下的孽种，如今的全体汉人至荣空主。"他朝西方拱手，把这些头衔字正腔圆地滚出来，毕恭毕敬得夸张，腔调里全是嘲弄。他手下离得近、听得见的士兵，个个嗤嗤窃笑。
+“圣-兰（San-Lan），”他答道，“已故大祭司恩卢伊-莫克（Nlui-Mok）生下的孽种，如今的全体汉人至荣空主。”他朝西方拱手，把这些头衔字正腔圆地滚出来，毕恭毕敬得夸张，腔调里全是嘲弄。他手下离得近、听得见的士兵，个个嗤嗤窃笑。
 
 ===Original===
 I was to learn that this amazing attitude of his was typical rather than exceptional. Strange as it may seem, no Han rendered any respect to another, nor expected it in return; that is, not genuine respect. Their discipline was rigid and cold-bloodedly heartless. The most elaborate courtesies were demanded and accorded among equals and from inferiors to superiors, but such was the intelligence and moral degradation of this remarkable race, that every one of them recognized these courtesies for what they were; they must of necessity have been hollow mockeries. They took pleasure in forcing one another to go through with them, each trying to outdo the other in cynical, sardonic thrusts, clothed in the most meticulously ceremonious courtesy. As a matter of fact, my captor, by this crude reference to the origin of his ruler, was merely proving himself a crude fellow, guilty of a vulgarity rather than of a treasonable or disrespectful remark. An officer of higher rank and better breeding, would have managed a clever innuendo, less direct, but equally plain.

@@ -58,8 +58,6 @@ With the announcement, award, and invitation, there had also been a check; but a
 
 随通知、奖项与请柬一起来的还有一张支票；可他对金融界不大熟，对写就它的英文也不大熟，没认出那是张什么东西。他拿它背面记下了脑子里冒出来的一个公式，随后把这张支票往大衣口袋里一塞，忘了个干净。
 
----
-
 ===Original===
 For three days he rode a river boat to the port city, hidden and hungry. There he concealed himself on an ocean tramp. That he did not starve on this was due to the caprice of the low-lifers who discovered him, for they made him stay hidden in a terrible bunker and every day or two they passed in a bucket to him.
 
@@ -102,8 +100,6 @@ When he had money in his pocket, he had a meal. Then he went to Jiffy Quick Whil
 
 “能做的我们都做了。要是给我们一个礼拜、一个月，兴许还能再多做点儿——也多不了多少。”
 
----
-
 ===Original===
 Then he went out into the town, cleaner than he had been in many years, and he walked to the hall of the Commendation and Award. Here he watched all the great men arrive in private cars and taxis: Ergodic Eimer, August Angstrom, Vladimir Vor. He watched them and thought of what he would say to them, and then he realized that he had forgotten his English.
 
@@ -114,7 +110,7 @@ He wished he were rich and could dress in white like the street sweepers, or in 
 ===Chinese===
 然后他进城去了，比多少年来都干净，一路走到授勋颁奖堂。他望着大人物们乘私家车、打的士纷至沓来：埃尔戈迪克·艾默（Ergodic Eimer）、奥古斯特·昂斯特罗姆（August Angstrom）、弗拉基米尔·沃尔（Vladimir Vor）。他望着他们，心里盘算该说什么，随即意识到：自己的英文忘光了。
 
-我记得“狗”，这是我学的头一个词，可跟他们谈狗谈什么呢？我记得“房子”“马”“苹果”“鱼”。哦，这下整门语言我都想起来了。可要是再忘了呢？要是满口只剩苹果、鱼、房子、狗，这场演讲岂不成了怪谈？我会羞死的。
+“我记得‘狗’，这是我学的头一个词，可跟他们谈狗谈什么呢？我记得‘房子’‘马’‘苹果’‘鱼’。哦，这下整门语言我都想起来了。可要是再忘了呢？要是满口只剩苹果、鱼、房子、狗，这场演讲岂不成了怪谈？我会羞死的。”
 
 他巴不得自己有钱，穿得上清道夫那样的白衣裳，或者街角报童那样的黑皮衣。他眼看着爱德华·埃德尔斯坦（Edward Edelstein）和克里斯托弗·克罗宁（Christopher Cronin）走进门去，吓得缩在街边，知道自己说什么也没法同那些大人物交谈了。
 
@@ -145,8 +141,6 @@ Then he disintegrated in one abject mass of terror. Several minutes went by.
 “我记得‘面包’和‘黄油’，可记不得哪个该抹在上头。我认得‘铅笔’‘铅笔刀’‘床’，可‘舅舅’这个词我忘了个精光。我记得‘犁’，可老天爷，跟这满堂大人物我总不能讲犁吧？但愿这杯能离开我。”
 
 随后他哗啦一声，散作一滩卑怯的恐惧。好几分钟过去了。
-
----
 
 ===Original===
 But when he emerged from the room he was a different man entirely. Erect, alive, intense, queerly handsome, and now in formal attire, he mounted with the sure grace of a panther to the speaker’s platform. Once only he glanced at the nineteen-point outline of his address. As there is no point in keeping it a secret, it was as follows: 1. Cepheid and Cerium﻿—How Long Is a Yardstick? 2. Double Trouble﻿—Is Ours a Binary Universe? 3. Cerebrum and Cortex﻿—the Mathematics of Melancholia. 4. Microphysics and Megacyclic Polyneums. 5. *Ego, No, Hemeis*﻿—the Personality of the Subconscious. 6. Linear Convexity and Lateral Intransigence. 7. Betelgeuse Betrayed﻿—the Myth of Magnitude. 8. Mu-Meson, the Secret of Metamorphosis. 9. Theogony and Tremor﻿—the Mathematics of Seismology. 10. Planck’s Constant and Agnesi’s Variable. 11. Diencephalon and Di-Gamma﻿—Unconscionable Thoughts about Consciousness. 12. Inverse Squares and the Quintesimal Radicals. 13. The Chain of Error in the Lineal B Translation. 14. Skepticism﻿—the Humor of the Humorless. 15. Ogive and Volute﻿—Thoughts on Celestial Curviture. 16. Conic Sections﻿—Small Pieces of Infinity. 17. Eschatology﻿—Medium Thoughts about the End. 18. Hypo-polarity and Cosmic Hysteresis. 19. The Invisible Quadratic, or This is All Simpler than You Think.
@@ -181,8 +175,6 @@ Here was a world of mystery revealed in all its wildness, and it obeyed and stoo
 他的嗓音有磁石般的力量，文雅而不驯，措辞五方杂处，口音轻描淡写却古怪得叫人无从捉摸；必定古老无疑，而且来自化外之邦。先前只窥见一半的景象，此刻高潮迭起、层层展开，众人内心快乐得直发颤。
 
 这是一片荒莽全数显露的神秘世界，它俯首帖耳、敛息而立，他把它的名字叫了出来。星云与海螺同卧一处，超星系自己同ζ介子画上了等号。他像一位殷实的当家人，从库房里捧出新的旧的宝藏，件件闻所未闻、见所未见。
-
----
 
 ===Original===
 At one point Professor Timiryaseff cried out in bafflement and incomprehension, and Doctor Ergodic Eimer buried his face in his hands, for even these most erudite men could not glimpse all the shattering profundity revealed by the fantastic speaker.
@@ -229,8 +221,6 @@ Now it had suddenly become very late, and the elated little man with the gold an
 “哦，这含义！”他们一边抄，一边说；那含义像未来的钟声，在他们脑袋里嗡嗡回响。
 
 这时天忽然就很晚了。那个得意扬扬的小个子，腋下夹着镶金嵌宝的奖杯，兜里揣着一叠钞票，变戏法似的没了踪影。
-
----
 
 ===Original===
 Professor Aloys Foulcault-Oeg was not seen again; or, if seen, he was not known, for hardly anyone would have known his face. In fact, when he had painfully released the bonds by which he had been tied in the little room behind the cloak room, and removed the shackles from his ankles, he did not pause at all, but slipped into his greatcoat and ran out into the night. Not for many blocks did he even remove the gag from his mouth, not realizing in his confusion what it was that obstructed his speech and breathing. But when he got it out, it was a pleasant relief.

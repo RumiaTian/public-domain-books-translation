@@ -38,7 +38,7 @@ They were alone together in the armoury of the Castle of Quinto whose pointed wi
 ===Chinese===
 然而军中偏有个卡尔马尼奥拉，尽管吃过前番的亏，依旧大摇大摆、不可一世；更有瓦莱里娅公主在一旁对这位相貌堂堂的雇佣兵统帅偏信有加。卡尔马尼奥拉不满贝拉里翁只围不攻，振振有词地辩称单靠饿死西奥多非得拖上几个月不可，因此大声疾呼、执意要求强攻城池。一如先前造桥之事，贝拉里翁再度向对方的嚣张固执让步，甚至索性请他亲自筹划并指挥攻城。三轮强攻接连发动，结果三战皆墨，被守军轻而易举地击退——在贝拉里翁看来，敌军简直像未卜先知一般诡异。第三次败退下来后，卡尔马尼奥拉也生出了同样的疑心，并且吐露了出来；只是他没按规矩向贝拉里翁禀报，反倒跑去跟公主说了。
 
-“你的意思是，”她问道，“我们这边有人暗中把我们的动向透漏给了西奥多？”
+“你的意思是，”她问道，“我们这边有人暗中把我们的动向透露给了西奥多？”
 
 此刻二人正独处在昆托城堡的军械室里，尖拱窗外俯瞰着滔滔河水。这屋子平日里四壁石墙空荡荡的，白灰拱顶上用暗淡的红颜料粗劣地画着一队张牙舞爪的普拉托家族（Prati）雄狮，一路攀援而上。贝拉里翁让人搬来几件家具陈设，才使它勉强能住人，于是这里便成了他们最常议事的地方。
 
@@ -274,3 +274,10 @@ Two things only saved Carmagnola: in the first place, Theodore’s counterattack
 Meanwhile the other battle, issuing from the gate on the south and led by Theodore himself, had crashed into Carmagnola’s own body, which Carmagnola and Belluno were vainly seeking to marshal. They might have made an end of that detachment, which comprised the best part of Bellarion’s condotta, had not Bellarion with his eight hundred horse at last come up to charge the enemy rear. That was the saving stroke. Caught now between two masses, realising that his counter-surprise had failed, and unable in the dark to attempt a fresh manoeuvre, Theodore ordered his trumpeters to sound the retreat.
 
 Each side accounted itself fortunate in being able to retire in good order.
+
+===Chinese===
+唯有两件事救了卡尔马尼奥拉一命：其一，西奥多的反击发动得过早，当时卡尔马尼奥拉的主力尚未深陷泥潭；其二，斯托费尔当机立断，运用贝拉里翁向来推崇的步兵战法，将麾下士卒撤出整队，列阵迎击他听见正从北面疾驰而来的骑兵冲锋。那次冲锋让西奥多折损了二十来匹被长矛刺穿的战马，却未能冲破黑暗中矗立在眼前的那道森严人墙。击退敌军冲锋后，斯托费尔迅速指挥部下结成刺猬阵，将所能收拢的卡尔马尼奥拉其余各部尽数护入阵中，随即以此阵型边战边退，力图从这场迫在眉睫的灭顶之灾中尽量挽救兵力。
+
+与此同时，从南门杀出、由西奥多亲自率领的另一路敌军，已狠狠撞上了卡尔马尼奥拉的本阵——卡尔马尼奥拉与贝卢诺正徒劳地试图整顿队列。这支队伍囊括了贝拉里翁雇佣兵团的大半精锐，敌军原本极可能将其一举歼灭；所幸千钧一发之际，贝拉里翁终于率领八百骑兵赶到，猛扑敌军后翼。这正是力挽狂澜的救命一击。西奥多眼见己方陷入腹背受敌的夹击之中，意识到反奇袭已然落空，又无法在漆黑夜色里仓促变阵，只得命号手吹响撤退的号角。
+
+双方都暗自庆幸，总算得以井然有序地收兵撤退。

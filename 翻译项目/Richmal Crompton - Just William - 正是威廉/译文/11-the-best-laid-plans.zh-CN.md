@@ -1,4 +1,4 @@
-## XI The Best Laid Plans / XI 人算不如天算
+## XI The Best Laid Plans / 十一 人算不如天算
 
 ### I / 一
 
@@ -701,7 +701,7 @@ In the distance, walking towards them, was a tall, jaunty figure. It was Mr. Fr
 
 「埃塞尔，别生弗伦奇先生的气。他不是有意的！他只是想为你做点什么，因为他迷上你了。」
 
-「*恶心极了*！」埃塞尔说，「先是你就把那可怕的畜生带进教堂，接着我又发现他骗了我，你还帮着他。但愿爸爸把另一只也没收走。」
+「*恶心极了*！」埃塞尔说，「先是你把那可怕的畜生带进教堂，接着我又发现他骗了我，你还帮着他。但愿爸爸把另一只也没收走。」
 
 ===Original===
 “He won’t,” said William. “He never said anything about that. The other’s learnin’ to be friends with Jumble in the shed. I say, Ethel, don’t be mad at Mr. French. He﻿—”

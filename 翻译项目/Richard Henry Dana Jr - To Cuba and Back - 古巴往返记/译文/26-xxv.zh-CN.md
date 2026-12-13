@@ -10,7 +10,7 @@ A day at sea﻿—Beautiful night at sea﻿—Coast of United States﻿—Death 
 
 *Friday, March 4*.﻿—Today, the sea is high and the vessel rolls and pitches, but the sky is clear and the air delightful. Awnings still up. Most of the passengers are seasick, and only one woman comes to dinner.
 ===Chinese===
-三月三日，星期四（*Thursday, March 3*）。——汪洋大海，天气晴好，和风习习，凉篷张起——太阳底下依然炎热。住在阿尔米夫人宅里的那位年轻绅士，G——先生，撑到了被抬上船。他朋友们说，若再等一天，倘若卡哈瓦号星期二夜里不到，他活不过早晨了。他被扶在扶手椅里抬上了船。事务长同他素不相识，也让出自己的舱房给他；二副认识他家的人，待他如同兄弟。第一个心愿既了，他如今说，若能活着见到家、领受圣餐，他便安然迎接那他知道转瞬将至的结局。
+三月三日，星期四（*Thursday, March 3*）。——汪洋大海，天气晴好，和风习习，凉篷张起——太阳底下依然炎热。住在奥尔米太太宅里的那位年轻绅士，G——先生，撑到了被抬上船。他朋友们说，若再等一天，倘若「卡哈巴」号星期二夜里不到，他活不过早晨了。他被扶在扶手椅里抬上了船。事务长同他素不相识，也让出自己的舱房给他；二副认识他家的人，待他如同兄弟。第一个心愿既了，他如今说，若能活着见到家、领受圣餐，他便安然迎接那他知道转瞬将至的结局。
 
 三月四日，星期五（*Friday, March 4*）。——今日海浪高涨，船身横摇纵簸，天空却晴朗，空气可人。凉篷仍张着。大半旅客晕了船，到餐厅用饭的太太只有一位。
 
@@ -48,7 +48,7 @@ On the low sand-beach of Long Island, are the bones of the *Black Warrior*, our 
 ===Chinese===
 这条客船上的旅客就是如此混杂不一，似乎少有人知道船上死过人，记得这事的更少。接连而来的事——海岸、帆影、领港员、新闻、兴奋与期待、还有家园的景象——把一切都占满了。
 
-长岛（Long Island）低低的沙滩上，横着我们姊妹船「黑武士」号的残骸。东方地平线远处，依稀可辨的，是欧罗巴号（Europa）的烟——她该是从利物浦（Liverpool）来的。离港二三十英里的远海面上，散布着小船，为纽约那张无底的市场捕鱼；矮墩墩、低伏伏的蒸汽拖轮，喷着淡淡的一缕汽，在远海上守候进港船只的生意。左舷一方，是尼弗辛克的双灯。我们把它们抛在船尾，与桑迪胡克（Sandy Hook）低低的白色沙嘴并舷而过，一条领港船颠簸着破浪而来。我们停船，放下舷梯，领港员跳上船来。不出几分钟，消息传遍全船——三千万法案被斯莱德尔先生（Mr. Slidell）撤回，国会休会，五分邮资法案被否决，还有西克斯与基（Sickles and Key）的惨案。几张纽约报纸，已在性急的旅客手里。
+长岛（Long Island）低低的沙滩上，横着我们姊妹船「黑武士」号的残骸。东方地平线远处，依稀可辨的，是欧罗巴号（Europa）的烟——她该是从利物浦（Liverpool）来的。离港二三十英里的远海面上，散布着小船，为纽约那张无底的市场捕鱼；矮墩墩、低伏伏的蒸汽拖轮，喷着淡淡的一缕汽，在远海上守候进港船只的生意。左舷一方，是尼弗辛克的双灯。我们把它们抛在船尾，与桑迪胡克（Sandy Hook）低低的白色沙嘴并舷而过，一条领港船颠簸着破浪而来。我们停船，放下舷梯，领港员跳上船来。不出几分钟，消息传遍全船——三千万法案被斯利德尔先生（Mr. Slidell）撤回，国会休会，五分邮资法案被否决，还有西克斯与基（Sickles and Key）的惨案。几张纽约报纸，已在性急的旅客手里。
 
 ===Original===
 No harbor has a more beautiful and noble entrance than New York. The Narrows, Staten Island, the Heights of Brooklyn, the distant view of the Hudson River Highlands, the densely populous outskirts in all directions, the broad bay and its rich tributaries, on the north and the east﻿—and then, the tall spires and lofty warehouses of the city, and the long stretches, north and east and south and west, of the close-packed hulls and entangled spars of the shipping.
@@ -64,7 +64,7 @@ We drew in to our dock as silently and surely as everything is done in the *Caha
 
 For a few minutes, there is no other inconvenience than noise and crowding for passengers and luggage; but soon they press on the decks, are ordered off﻿—hang back﻿—the crew try to force them ashore﻿—then comes a gathering about the gangway﻿—“I can fight if you can,” says a quartermaster﻿—and they are at it, blow for blow! As soon as the hackmen on the wharf see the fight, they make a breach into the boat, and the quartermaster is driven, with blows and curses, into the engine room﻿—the crew rally, and Rodgers jumps down into the midst, spreads out his arms﻿—“Away with you all, out of the ship!” Capt. Bullock steps down from the wheelhouse, passengers gather round, and the hackmen fall back. Still, a few resist, and one of them is knocked over the head by a marlinespike, falls fainting, on the guards, and is lifted ashore by his companions. The hackmen are slowly but firmly forced ashore. But on the wharf, and leaning on the vessel’s rail, they openly threaten the lives of the crew, and especially of the man who used the marlinespike, if they catch him on shore﻿—“We’ll wait for you!”﻿—“You must come, sooner or later! It will be the last step you’ll take! Your time is up!” etc., etc. The officers of the boat are used to this, and expect to protect ship and passengers by their own force, and at their own peril.
 ===Chinese===
-我们的船悄然而笃定地靠上码头——卡哈瓦号上样样事都是这般作风。一群纽约的马车夫聚在码头上，那神气仿佛马车是偷来的，还打算把我们的行李也偷走。不见一个警察。人人预言要有一场恶斗。船上的军官们说，警察来了也没用，他们的冷淡和不干涉，倒更助长斗殴的人。
+我们的船悄然而笃定地靠上码头——「卡哈巴」号上样样事都是这般作风。一群纽约的马车夫聚在码头上，那神气仿佛马车是偷来的，还打算把我们的行李也偷走。不见一个警察。人人预言要有一场恶斗。船上的军官们说，警察来了也没用，他们的冷淡和不干涉，倒更助长斗殴的人。
 
 起初几分钟，旅客和行李不过受些喧哗拥挤之苦；可很快他们涌上甲板，被喝令下去——赖着不走——船员们要把他们硬赶下船——接着舷梯口聚起一团——「你敢打我就敢打，」一个舵手说——当真就拳脚相向了！码头上的马车夫一见开打，便从船侧破门涌入，那舵手挨着拳脚、听着咒骂，被逼进机舱——船员们集合，罗杰斯跳进人堆，张开双臂——「统统滚出去，下船去！」布洛克船长从操舵室走下来，旅客们围拢，马车夫退了。仍有几个顽抗，其中一个头上挨了一记解缆锥，晕倒在舷栏边，被同伙抬上岸去。马车夫们被缓慢而坚决地赶上了岸。可是在码头上、倚着船栏，他们公然叫嚣要船员们的性命，尤其要用解缆锥的那一个——「我们等你！」——「你迟早要上岸的！那是你走的最后一步！你的死期到了！」等等，等等。船上的军官们对此习以为常，只打算凭自己的力气、冒自己的风险保护船舶和旅客。
 

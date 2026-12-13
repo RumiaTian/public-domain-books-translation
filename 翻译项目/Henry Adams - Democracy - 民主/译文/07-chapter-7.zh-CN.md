@@ -92,7 +92,8 @@ Upon this gentleman Ratcliffe had let loose all the forms of “pressure” whic
 Not that Ratcliffe had anything to do with all this underhand and grovelling intrigue. Mr. Ratcliffe was a man of dignity and self-respect, who left details to his subordinates. He waited calmly until the President, recovered from the fatigues of his journey, should begin to feel the effect of a Washington atmosphere. Then on Wednesday morning, Mr. Ratcliffe left his rooms an hour earlier than usual on his way to the Senate, and called at the President’s Hotel: he was ushered into a large apartment in which the new Chief Magistrate was holding court, although at sight of Ratcliffe, the other visitors edged away or took their hats and left the room. The President proved to be a hard-featured man of sixty, with a hooked nose and thin, straight, iron-gray hair. His voice was rougher than his features and he received Ratcliffe awkwardly. He had suffered since his departure from Indiana. Out there it had seemed a mere flea-bite, as he expressed it, to brush Ratcliffe aside, but in Washington the thing was somehow different. Even his own Indiana friends looked grave when he talked of it, and shook their heads. They advised him to be cautious and gain time; to lead Ratcliffe on, and if possible to throw on him the responsibility of a quarrel. He was, therefore, like a brown bear undergoing the process of taming; very ill-tempered, very rough, and at the same time very much bewildered and a little frightened. Ratcliffe sat ten minutes with him, and obtained information in regard to pains which the President had suffered during the previous night, in consequence, as he believed, of an overindulgence in fresh lobster, a luxury in which he had found a diversion from the cares of state. So soon as this matter was explained and condoled upon, Ratcliffe rose and took leave.
 
 ===Chinese===
-倒不是说，这些见不得人、卑躬屈膝的勾当，有拉特克利夫什么份。拉特克利夫先生是个讲究体面、自尊自重的人，细节向来留给下属去办。他不动声色地等着，等总统缓过旅途的劳顿，开始领教华盛顿气氛的厉害。于是，星期三上午，拉特克利夫先生比平日提早一个钟头出门赴参议院，中途到总统下榻的旅馆拜会：他被引进一间大屋子，新任最高行政长官正在那里坐堂见客；不过拉特克利夫一露面，其余的来访者便纷纷侧身让开，或者取了帽子退出房去。总统原来是个面相粗硬的六十岁汉子：鹰钩鼻，头发稀疏、平直、铁灰。他的嗓门比相貌还要粗厉，接待拉特克利夫时显得局促笨拙。自离开印第安纳，他心里就一直不好受。在那边，照他的说法，把拉特克利夫掸到一边去，不过是跳蚤咬一口的事；可到了华盛顿，事情不知怎的就变了样。连他自己带来的印第安纳老朋友，听他谈起这事，也面色凝重，直摇头。他们劝他谨慎行事，争取时间；对拉特克利夫且拖着、引着，万一把挑起争端的责任推到拉特克利夫身上。因此，他此刻就像一头正在挨驯的棕熊：火气极大，十分粗鲁，同时又晕头转向，心里还有几分发怵。拉特克利夫陪坐了十分钟，得到了如下情报：总统昨夜如何疼痛，照他自己的看法，是鲜龙虾吃得过量的缘故——这一美味，他已拿它当作排解国事的消遣。这事一经说明、一并慰唁完毕，拉特克利夫便起身告辞。
+
+倒不是说，这些见不得人、卑躬屈膝的勾当，有拉特克利夫什么份。拉特克利夫先生是个讲究体面、自尊自重的人，细节向来留给下属去办。他不动声色地等着，等总统缓过旅途的劳顿，开始领教华盛顿气氛的厉害。于是，星期三上午，拉特克利夫先生比平日提早一个钟头出门赴参议院，中途到总统下榻的旅馆拜会：他被引进一间大屋子，新任最高行政长官正在那里坐堂见客；不过拉特克利夫一露面，其余的来访者便纷纷侧身让开，或者取了帽子退出房去。总统原来是个面相粗硬的六十岁汉子：鹰钩鼻，头发稀疏、平直、铁灰。他的嗓门比相貌还要粗厉，接待拉特克利夫时显得局促笨拙。自离开印第安纳，他心里就一直不好受。在那边，照他的说法，把拉特克利夫掸到一边去，不过是跳蚤咬一口的事；可到了华盛顿，事情不知怎的就变了样。连他自己带来的印第安纳老朋友，听他谈起这事，也面色凝重，直摇头。他们劝他谨慎行事，争取时间；对拉特克利夫且拖着、引着，尽可能把挑起争端的责任推到拉特克利夫身上。因此，他此刻就像一头正在挨驯的棕熊：火气极大，十分粗鲁，同时又晕头转向，心里还有几分发怵。拉特克利夫陪坐了十分钟，得到了如下情报：总统昨夜如何疼痛，照他自己的看法，是鲜龙虾吃得过量的缘故——这一美味，他已拿它当作排解国事的消遣。这事一经说明、一并慰唁完毕，拉特克利夫便起身告辞。
 
 ===Original===
 Every device known to politicians was now in full play against the Hoosier Quarryman. State delegations with contradictory requests were poured in upon him, among which that of Massachusetts presented as its only prayer the appointment of Mr. Gore to the Spanish mission. Difficulties were invented to embarrass and worry him. False leads were suggested, and false information carefully mingled with true. A wild dance was kept up under his eyes from daylight to midnight, until his brain reeled with the effort to follow it. Means were also found to convert one of his personal, confidential friends, who had come with him from Indiana and who had more brains or less principle than the others; from him every word of the President was brought directly to Ratcliffe’s ear.
@@ -170,11 +171,12 @@ When he asked this question she looked up at him with an expression of indignant
 “And what *is* most for the public good?”
 
 ===Chinese===
+
 他问出这一句时，她抬起头来望着他，带着一副又愤激又骄傲的神情，开口说道：
 
 “我再说一遍，拉特克利夫先生，把我从前说过的话再说一遍：怎么做最符合公共利益，就怎么做。”
 
-“那么，究竟什么*才*最符合公共利益？”
+“那么，究竟什么才最符合公共利益？”
 
 ===Original===
 Madeleine half opened her mouth to reply, then hesitated, and stared silently into the fire before her. What was indeed most for the public good? Where did the public good enter at all into this maze of personal intrigue, this wilderness of stunted natures where no straight road was to be found, but only the tortuous and aimless tracks of beasts and things that crawl? Where was she to look for a principle to guide, an ideal to set up and to point at?

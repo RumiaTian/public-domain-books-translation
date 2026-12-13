@@ -138,8 +138,6 @@ And my heart is weary. Oh, how it aches tonight﻿—not with the ache of a youn
 ===Chinese===
 我的心就是疲惫的。啊，今夜它痛得多么厉害——不是年轻的心意气飞扬、高呼求战的那种痛，而是一颗老去的心铩羽而归、一败涂地时那种迟钝的死痛！
 
----
-
 ===Original===
 Enough of pessimistic snarling and grumbling! Enough! Enough! Now for a lilt of another theme:
 
@@ -151,8 +149,6 @@ I am proud that I am an Australian, a daughter of the Southern Cross, a child of
 
 ===Chinese===
 我自豪，因为我是个澳大利亚人，是南十字星的女儿，是雄伟丛林的孩子。我感恩，因为我是个庄稼人，是我民族骨与肉的一部分，凭额头的汗水挣得自己的面包——人生在世，本该如此。我庆幸，自己没有生作寄生虫，生作那班慵然高卧在天鹅绒和缎子上的吸血鬼——那绫罗绸缎的进项，是从人的汗、血和灵魂里榨取的。
-
----
 
 ===Original===
 Ah, my sunburnt brothers!﻿—sons of toil and of Australia! I love and respect you well, for you are brave and good and true. I have seen not only those of you with youth and hope strong in your veins, but those with pathetic streaks of grey in your hair, large families to support, and with half a century sitting upon your work-laden shoulders. I have seen you struggle uncomplainingly against flood, fire, disease in stock, pests, drought, trade depression, and sickness, and yet have time to extend your hands and hearts in true sympathy to a brother in misfortune, and spirits to laugh and joke and be cheerful.
@@ -171,8 +167,6 @@ I love you, I love you. Bravely you jog along with the rope of class distinction
 
 ===Chinese===
 我爱你们，我爱你们。你们勇敢地一路趱行，阶级分野的绳索却在你们周身越收越近、越收越紧：再过几代人，你们就会沦落到同俄国的农奴（muzhiks）一般无二的受奴役地步。我看得见，也知道，可我帮不了你们。我这条不中用的性命，也将在这同一轮劳作里被踩磨殆尽——我不过是你们中的一个，不过是一个多余的、小小的丛林平民，我不过是个——女人！
-
----
 
 ===Original===
 The great sun is sinking in the west, grinning and winking knowingly as he goes, upon the starving stock and drought-smitten wastes of land. Nearer he draws to the gum-tree scrubby horizon, turns the clouds to orange, scarlet, silver flame, gold! Down, down he goes. The gorgeous, garish splendour of sunset pageantry flames out; the long shadows eagerly cover all; the kookaburras laugh their merry mocking good night; the clouds fade to turquoise, green, and grey; the stars peep shyly out; the soft call of the mopoke arises in the gullies! With much love and good wishes to all﻿—Good night! Goodbye!

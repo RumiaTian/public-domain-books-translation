@@ -46,7 +46,8 @@ Hugh blushed and shuffled his feet. He knew that he had laid himself open to a �
 Gates grinned at him. “A poor bluff, old man﻿—a darn poor bluff. You’re in love, *pauvre enfant*, and I’m afraid that you’re in a very bad way. Come on, tell us the lady’s name, her pedigree, and list of charms.”
 
 ===Chinese===
-盖茨冲他咧嘴一笑。“唬得太不高明了，老兄﻿——实在不高明。你恋爱了，*可怜的孩子*，而且我怕你已经病得不轻呢。来吧，说说这位小姐的芳名、家世，还有魅力清单。
+
+盖茨冲他咧嘴一笑。“唬得太不高明了，老兄﻿——实在不高明。你恋爱了，*可怜的孩子*，而且我怕你已经病得不轻呢。来吧，说说这位小姐的芳名、家世，还有魅力清单。”
 
 ===Original===
 Hugh grinned back at Gates. “Chase yourself,” he said gaily. “I won’t tell you a blamed thing about her.”
@@ -934,7 +935,8 @@ A phrase from the bull sessions rushed into Hugh’s mind. “You mean﻿—sex 
 “Yes, that’s it﻿—and, oh, Hugh, somehow I don’t want that with you. We’re not the same kind at all. I used to think that when I got your letters. Sometimes I hardly understood them, but I’d close my eyes and see you so strong and blond and clean, and I’d imagine you were holding me tight﻿—and﻿—and then I was happy. I guess I did kinda love you, but we’ve spoiled it.” She wanted desperately to cry but bit her lip and held back her tears.
 
 ===Chinese===
-“对，就是这个﻿——还有，哦，休，不知怎么，我不想要你和这样。我们根本不是一路人。从前读你信的时候我就这么想。有时候我几乎读不大懂，可我一闭眼，就看见你那么强壮、金黄、干净，我就想象你正紧紧搂着我﻿——然后﻿——然后我就快活了。我想我真是有点儿爱过你的，可我们把它糟蹋了。”她拼命想哭出来，却咬住嘴唇，忍住了眼泪。
+
+“对，就是这个﻿——还有，哦，休，不知怎么，我不想跟你那样。我们根本不是一路人。从前读你信的时候我就这么想。有时候我几乎读不大懂，可我一闭眼，就看见你那么强壮、金黄、干净，我就想象你正紧紧搂着我﻿——然后﻿——然后我就快活了。我想我真是有点儿爱过你的，可我们把它糟蹋了。”她拼命想哭出来，却咬住嘴唇，忍住了眼泪。
 
 ===Original===
 “I think I know what you mean, Cynthia,” Hugh said softly. “I don’t know much about love and sex attraction and that sort of thing, but I know that I was happier kissing you than I’ve ever been in my life. I﻿—I wish that last night hadn’t happened. I hate myself.”

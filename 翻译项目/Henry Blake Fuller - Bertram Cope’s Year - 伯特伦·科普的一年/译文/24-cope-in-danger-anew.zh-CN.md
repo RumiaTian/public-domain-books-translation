@@ -19,7 +19,8 @@ On the way into town Medora had had Hortense sit in front with Peter. This arran
 
 All this soothed Cope. The easy motion of the luxurious car half-hypnotized him; a scene of unaccustomed splendor and brilliancy lay just ahead﻿ ﻿… What wonder that Medora found him scenically gratifying in her box (the dear creature’s titillation made it seem “hers” indeed), and gave his name with great gusto to the young woman of the notebook and pencil? And the box was not at the back, but well along to one side, where people could better see him. Its number, too, was lower; so that, next morning, he was well up in the list, instead of at the extreme bottom, where two or three of the young men of means and position found themselves. Some of the girls in his class read his name, and had no more to say about wet clothes.
 ===Chinese===
-他身上的什么东西把她「迷住」了呢？是他那清瘦的身量、优雅的风姿？是他那份青春——至今完好无损，还许诺着把种种惬意的可能，延展进一段饶有兴味的未来？还是更大程度上，在于他那种骨子里的冷淡腔调？他又成了一支悬在神庙上的冰凌——这一回，是歌之神庙。「他是熠熠生辉的，」梅多拉说，眼睛专注地望看他那双灼灼放光的蓝眼睛、那口随时预备向众人展笑的漂亮牙齿、那一头莹润地向后梳掠的头发；「而且他并不绵软。」她突然想起阿瑟·勒莫因（Arthur Lemoyne）；两相比较，那人竟像一只黑沉沉、软塌塌的李子布丁。
+
+他身上的什么东西把她「迷住」了呢？是他那清瘦的身量、优雅的风姿？是他那份青春——至今完好无损，还许诺着把种种惬意的可能，延展进一段饶有兴味的未来？还是更大程度上，在于他那种骨子里的冷淡腔调？他又成了一支悬在神庙上的冰凌——这一回，是歌之神庙。「他是熠熠生辉的，」梅多拉说，眼睛专注地望着他那双灼灼放光的蓝眼睛、那口随时预备向众人展笑的漂亮牙齿、那一头莹润地向后梳掠的头发；「而且他并不绵软。」她突然想起阿瑟·勒莫因（Arthur Lemoyne）；两相比较，那人竟像一只黑沉沉、软塌塌的李子布丁。
 
 进城的路上，梅多拉让霍滕丝坐在前排，同彼得（Peter）做一处。这个安排使她得以不止一次把自己的手覆在科普的手上，再次对他说他着实受了亏待，还说艾米细究起来不过是个可怜单薄的孩子，连自己的心思都拿不稳。「但愿她到底没有弄错才好，」梅多拉轻声叹道。
 

@@ -107,9 +107,6 @@ The Oldest Member shook his snowy head sadly.
 
 ===Chinese===
 “不过我看得出来，你已急不可耐地等我开讲，那我便不再赘述开场白。”
-
----
-
 ===Original===
 To the philosophical student of golf like myself (said the Oldest Member) perhaps the most outstanding virtue of this noble pursuit is the fact that it is a medicine for the soul. Its great service to humanity is that it teaches human beings that, whatever petty triumphs they may have achieved in other walks of life, they are after all merely human. It acts as a corrective against sinful pride. I attribute the insane arrogance of the later Roman emperors almost entirely to the fact that, never having played golf, they never knew that strange, chastening humility which is engendered by a topped chip-shot. If Cleopatra had been outed in the first round of the Ladies’ Singles, we should have heard a lot less of her proud imperiousness. And, coming down to modern times, it was undoubtedly his rotten golf that kept Wallace Chesney the nice unspoiled fellow he was. For in every other respect he had everything in the world calculated to make a man conceited and arrogant. He was the best-looking man for miles around; his health was perfect; and in addition to this he was rich; danced, rode, played bridge and polo with equal skill; and was engaged to be married to Charlotte Dix. And when you saw Charlotte Dix you realized that being engaged to her would by itself have been quite enough luck for any one man.
 
@@ -145,9 +142,6 @@ Confidence! That was what Wallace Chesney lacked, and that, as he saw it, was th
 
 ===Chinese===
 自信！华莱士·切斯尼缺的正是这个，而照他看来，这正是高尔夫至高无上的秘诀。像追踪贤者之石的炼金术士，他永不停歇地寻求一样真能给他信心的东西。我记得他甚至试过每天早晨对自己默诵五十遍这句话：“每一天，在每一个方面，我都越来越好。”然而这谎撒得太黑，只得作罢。事实是，这人是个空想家，而第三个赛季伊始降临在他身上的那场奇异变化，我将其归因于某种自我催眠。
-
----
-
 ===Original===
 You may have noticed in your perambulations about the City a shop bearing above its door and upon its windows the legend:﻿—
 
@@ -167,14 +161,11 @@ a statement which is borne out by endless vistas seen through the door of every 
 
 ===Chinese===
 这句自我介绍，有穿门望去层层无尽的纵深景象为证——形形色色行话所谓“男士服装（Gents’ Wear）”琳琅满目。不过，科恩兄弟虽以各色被主人出于这样那样缘故弃绝的衣物为主要存货，其经营却不止于男士服装。这地方是座无奇不有的弃置物品博物馆。你能买到二手左轮手枪、二手刀剑、二手雨伞。双筒望远镜、衣箱、狗项圈、手杖、相框、公文包乃至养金鱼的玻璃缸，都可廉价成交。而华莱士·切斯尼碰巧经过的那个明媚春晨，橱窗里正展出一支推杆，设计之癫狂登峰造极，令他当场钉在原地，仿佛一头撞上看不见的墙，随即像一条操劳过度的鱼般喘着粗气，冲锋似的闯进了店门。
-
----
-
 ===Original===
 The shop was full of the Cohen family, sombre-eyed, smileless men with purposeful expressions; and two of these, instantly descending upon Wallace Chesney like leopards, began in swift silence to thrust him into a suit of yellow tweed. Having worked the coat over his shoulders with a shoehorn, they stood back to watch the effect.
 
 ===Chinese===
-店里满是科恩家的男丁，个个眼色阴沉、不带笑容、神情果决；其中两位如豹子般即时扑向华莱士·切斯尼，以迅捷的沉默把他往一套黄色粗花呢西装里硬塞。
+店里满是科恩家的男丁，个个眼色阴沉、不带笑容、神情果决；其中两位如豹子般即时扑向华莱士·切斯尼，以迅捷的沉默把他往一套黄色粗花呢西装里硬塞。他们用鞋拔子把上衣硬撬过他的肩膀，随后退后一步端详效果。
 
 ===Original===
 “A beautiful fit,” announced Isidore Cohen.
@@ -204,7 +195,7 @@ The shop was full of the Cohen family, sombre-eyed, smileless men with purposefu
 Wallace, when he had struggled out of the coat and was able to breathe, said that he had come in to buy a putter. Isidore thereupon sold him the putter, a dog collar, and a set of studs, and Irving sold him a fireman’s helmet: and he was about to leave when their elder brother Lou, who had just finished fitting out another customer, who had come in to buy a cap, with two pairs of trousers and a miniature aquarium for keeping newts in, saw that business was in progress and strolled up. His fathomless eye rested on Wallace, who was toying feebly with the putter.
 
 ===Chinese===
-华莱士从上衣里挣扎出来、总算能喘上气之后，说自己进来是想买支推杆。伊西多当即把推杆卖给了他，外加一条狗项圈和一副衬衫饰扣；欧文又卖给他一顶消防员头盔：他正要走，他们的大哥卢（Lou）——卢刚打发完另一位客人，那人是进来买便帽的，最终被置办了两条长裤和一座养蝾螈的迷你水族箱——见有生意正在做成，便踱了过来。
+华莱士从上衣里挣扎出来、总算能喘上气之后，说自己进来是想买支推杆。伊西多当即把推杆卖给了他，外加一条狗项圈和一副衬衫饰扣；欧文又卖给他一顶消防员头盔：他正要走，他们的大哥卢（Lou）——卢刚打发完另一位客人，那人是进来买便帽的，最终被置办了两条长裤和一座养蝾螈的迷你水族箱——见有生意正在做成，便踱了过来。他深不可测的目光落在正有气无力把玩推杆的华莱士身上。
 
 ===Original===
 “You play golf?” asked Lou. “Then looka here!”
@@ -325,9 +316,6 @@ True, the things might have been a shade less gaudy: they might perhaps have hit
 
 ===Chinese===
 “多少钱？”他口齿含混地咕哝道。科恩兄弟们随即面色凛然地围拢过来，人手一册笔记本、一支铅笔。
-
----
-
 ===Original===
 In predicting a stormy reception for his new apparel, Wallace Chesney had not been unduly pessimistic. The moment he entered the clubhouse Disaffection reared its ugly head. Friends of years’ standing called loudly for the committee, and there was a small and vehement party of the left wing, headed by Raymond Gandle, who was an artist by profession, and consequently had a sensitive eye, which advocated the tearing off and public burial of the obnoxious garment. But, prepared as he had been for some such demonstration on the part of the coarser-minded, Wallace had hoped for better things when he should meet Charlotte Dix, the girl who loved him. Charlotte, he had supposed, would understand and sympathize.
 
@@ -399,9 +387,6 @@ Charlotte opened her eyes incredulously.
 
 ===Chinese===
 “那就只剩一个办法：由我来同你打一局，把它们赢过来。来嘛，华利（Wally），拿出点运动家风度。我让你半杆，同你赌你这一整套装束——马裤、红外套、小圆帽，还有那条带蛇头搭扣的腰带。我敢肯定，这些东西当时必是同马裤成套的。成不成交？”
-
----
-
 ===Original===
 Strolling on the clubhouse terrace some two hours later, Raymond Gandle encountered Charlotte and Wallace coming up from the eighteenth green.
 
@@ -431,9 +416,6 @@ Strolling on the clubhouse terrace some two hours later, Raymond Gandle encounte
 
 ===Chinese===
 “它们倒叫*我*脖子疼，”雷蒙德·甘德尔说。
-
----
-
 ===Original===
 To the thinking man nothing is more remarkable in this life than the way in which Humanity adjusts itself to conditions which at their outset might well have appeared intolerable. Some great cataclysm occurs, some storm or earthquake, shaking the community to its foundations; and after the first pardonable consternation one finds the sufferers resuming their ordinary pursuits as if nothing had happened. There have been few more striking examples of this adaptability than the behaviour of the members of our golf club under the impact of Wallace Chesney’s Plus Fours. For the first few days it is not too much to say that they were stunned. Nervous players sent their caddies on in front of them at blind holes, so that they might be warned in time of Wallace’s presence ahead and not have him happening to them all of a sudden. And even the pro was not unaffected. Brought up in Scotland in an atmosphere of tartan kilts, he nevertheless winced, and a startled “Hoots!” was forced from his lips when Wallace Chesney suddenly appeared in the valley as he was about to drive from the fifth tee.
 
@@ -457,9 +439,6 @@ And yet﻿—
 
 ===Chinese===
 然而——
-
----
-
 ===Original===
 The first inkling I received that anything was wrong came through a chance meeting with Raymond Gandle, who happened to pass my gate on his way back from the links just as I drove up in my taxi: for I had been away from home for many weeks on a protracted business tour. I welcomed Gandle’s advent and invited him in to smoke a pipe and put me abreast of local gossip. He came readily enough﻿—and seemed, indeed, to have something on his mind and to be glad of the opportunity of revealing it to a sympathetic auditor.
 
@@ -675,9 +654,6 @@ And the stricken girl burst into an uncontrollable fit of sobbing. And realizing
 
 ===Chinese===
 这位心碎的姑娘随即迸发出一阵无法遏止的抽泣。我明白，事情既已到这步田地，我已无能为力，便默默握了握她的手，离开了她。
-
----
-
 ===Original===
 But though it seemed hopeless I decided to persevere. I turned my steps towards Wallace Chesney’s bungalow, resolved to make one appeal to the man’s better feelings. He was in his sitting-room when I arrived, polishing a putter: and it seemed significant to me even in that tense moment that the putter was quite an ordinary one, such as any capable player might use. In the brave old happy days of his dudhood, the only putters you ever found in the society of Wallace Chesney were patent self-adjusting things that looked like croquet mallets that had taken the wrong turning in childhood.
 
@@ -821,9 +797,6 @@ Wallace Chesney shook his head despondently.
 
 ===Chinese===
 “那就无计可施了，”我悲哀地说。
-
----
-
 ===Original===
 All the medal competitions at our club are, as you know, important events; but, as you are also aware, none of them is looked forward to so keenly or contested so hotly as the one in July. At the beginning of the year of which I am speaking, Raymond Gandle had been considered the probable winner of the fixture; but as the season progressed and Wallace Chesney’s skill developed to such a remarkable extent most of us were reluctantly inclined to put our money on the latter. Reluctantly, because Wallace’s unpopularity was now so general that the thought of his winning was distasteful to all. It grieved me to see how cold his fellow-members were towards him. He drove off from the first tee without a preliminary handclap; and, though the drive was of admirable quality and nearly carried the green, there was not a single cheer. I noticed Charlotte Dix among the spectators. The poor girl was looking sad and wan.
 
@@ -859,9 +832,6 @@ The couples were now moving off with smooth rapidity, and the course was dotted 
 
 ===Chinese===
 各组此刻正顺畅利落地陆续出发，球场上星罗棋布着球手与随行观众的身影。观众中相当一部分决定追随雷蒙德·甘德尔的战绩，但远为多数的人紧随华莱士——他从第一洞起便表明，甘德尔或随便谁都须交出一张极漂亮的记分卡才能赢他。他前九洞四十一杆，高出柏忌两杆；又借一记精彩的第二杆——球落在距旗杆不足一英尺处——在第十洞以三杆收官，而那洞打四杆已算好成绩。我提这些，是想说明抵达那座短水障洞时，华莱士·切斯尼正处于巅峰状态。甚至彼得·威拉德丢了球、害他不得不放后一组先行这一事实，也不足以搅扰他。
-
----
-
 ===Original===
 The course has been rearranged since, but at that time the lake-hole, which is now the second, was the eleventh, and was generally looked on as the crucial hole in a medal round. Wallace no doubt realized this, but the knowledge did not seem to affect him. He lit his pipe with the utmost coolness; and, having replaced the matchbox in his hip-pocket, stood smoking nonchalantly as he waited for the couple in front to get off the green.
 
@@ -1100,33 +1070,30 @@ Wallace Chesney stood on the tee watching the spot in the water where his third 
 “I’m going to get a ball over if I stay here all night,” cried Wallace Chesney, gaily, and the crowd echoed his mirth. On the face of Charlotte Dix was the look of a mother whose prodigal son has rolled into the old home once more. She caught Wallace’s eyes and gesticulated to him blithely.
 
 ===Chinese===
-“哪怕在这儿耗上一整夜，我也要把一颗球打过水去！”华莱士·切斯尼欢畅地喊道，人群也应和着他的欢腾。
+“哪怕在这儿耗上一整夜，我也要把一颗球打过水去！”华莱士·切斯尼欢畅地喊道，人群也应和着他的欢腾。夏洛特·迪克斯脸上带着这样一种母亲的神情：她的浪子又滚回了老家。她接住华莱士的目光，欢快地朝他打着比划。
 
 ===Original===
 “The cripple says he’ll give you a stroke a hole, Wally!” she shouted.
 
 ===Chinese===
-夏洛特·迪克斯脸上带着这样一种母亲的神情：她的浪子又滚回了老家。她接住华莱士的目光，欢快地朝他打着比划。
+“瘸子说了，他愿意让你每洞一杆了，华利！”她喊道。
 
 ===Original===
 “I’m ready for him!” bellowed Wallace.
 
 ===Chinese===
-“瘸子说了，他愿意让你每洞一杆了，华利！”她喊道。
+“我随时奉陪！”华莱士吼道。
 
 ===Original===
 “Hard *luck*!” said Peter Willard.
 
 ===Chinese===
-“我随时奉陪！”华莱士吼道。
-
----
-
+“真不*走运*！”彼得·威拉德说。
 ===Original===
 Under their bush the Plus Fours, charred and dripping, lurked unnoticed. But Wallace Chesney saw them. They caught his eye as he sliced his eleventh into the marshes on the right. It seemed to him that they looked sullen. Disappointed. Baffled.
 
 ===Chinese===
-灌木丛下，灯笼裤烧得焦黑、滴着水，潜伏在那里无人留意。但华莱士·切斯尼望见了它们。他把第十一洞开球右曲进右侧沼泽时，它们攫住了他的目光。他觉得它们看上去怏怏不乐。失望。受挫。
+灌木丛下，灯笼裤烧得焦黑、滴着水，潜伏在那里无人留意。但华莱士·切斯尼望见了它们。他把第十一杆右曲进右侧沼泽时，它们攫住了他的目光。他觉得它们看上去怏怏不乐。失望。受挫。
 
 ===Original===
 Wallace Chesney was himself again.

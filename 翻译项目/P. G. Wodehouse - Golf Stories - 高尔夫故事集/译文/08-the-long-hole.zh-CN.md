@@ -71,9 +71,6 @@ The young man shifted uneasily in his chair.
 
 ===Chinese===
 “不过，我还是从头讲起，”智者说。“我看你正急不可耐，想听全部细节呢。”
-
----
-
 ===Original===
 Ralph Bingham and Arthur Jukes (said the Oldest Member) had never been friends﻿—their rivalry was too keen to admit of that﻿—but it was not till Amanda Trivett came to stay here that a smouldering distaste for each other burst out into the flames of actual enmity. It is ever so. One of the poets, whose name I cannot recall, has a passage, which I am unable at the moment to remember, in one of his works, which for the time being has slipped my mind, which hits off admirably this age-old situation. The gist of his remarks is that lovely woman rarely fails to start something. In the weeks that followed her arrival, being in the same room with the two men was like dropping in on a reunion of Capulets and Montagues.
 
@@ -91,9 +88,6 @@ But there they were disappointed. Perfectly friendly though she was to both of t
 
 ===Chinese===
 然而他们失望了。她对两人都客气友好得很，可她那双美眸里偏偏不见爱情的火花。不久，两人便各自独立地参破了这道谜题。他们看得明白：症结全在于彼此抵消了对方的魅力。阿瑟觉得，只要让他独享战场，那么除了发喜帖以外便万事已毕；拉尔夫则认为，只要哪天晚上他能登门拜访那位姑娘，而不至于发现满屋子都被阿瑟塞得水泄不通，他天生的魅力定能马到成功。而说实在的，他们也确实除自己之外再无对手。其时伍德黑文（Woodhaven）的适婚单身汉正闹饥荒。在这处可爱的地方我们都早婚，像样的男人早配了个净光。看来，阿曼达·特里维特若想嫁人，就只能在拉尔夫·宾厄姆与阿瑟·朱克斯之间择一而从。何等可怕的抉择。
-
----
-
 ===Original===
 It had not occurred to me at the outset that my position in the affair would be anything closer than that of a detached and mildly interested spectator. Yet it was to me that Ralph came in his hour of need. When I returned home one evening, I found that my man had brought him in and laid him on the mat in my sitting-room.
 
@@ -314,7 +308,7 @@ I considered. After all, the match was likely to be historic, and one always fee
 “Excellent. You will have to keep a sharp eye on Jukes, I need scarcely remind you. You will, of course, carry a book of the rules in your pocket and refer to them when you wish to refresh your memory. We start at daybreak, for, if we put it off till later, the course at the other end might be somewhat congested when we reached it. We want to avoid publicity as far as possible. If I took a full iron and hit a policeman, it would excite a remark.”
 
 ===Chinese===
-“太好了。不用我提醒，你也得对朱克斯严加盯防。当然，你口袋里要揣一本规则书，想查证时随时翻阅。我们拂晓出发，因为若再推迟，等我们抵达终点，那头的“球道”只怕要相当拥堵。我们要尽量避免招摇。要是我一记全挥铁杆砸中个警察，那可要招来议论了。”
+“太好了。不用我提醒，你也得对朱克斯严加盯防。当然，你口袋里要揣一本规则书，想查证时随时翻阅。我们拂晓出发，因为若再推迟，等我们抵达终点，那头的‘球道’只怕要相当拥堵。我们要尽量避免招摇。要是我一记全挥铁杆砸中个警察，那可要招来议论了。”
 
 ===Original===
 “It would. I can tell you the exact remark which it would excite.”
@@ -327,9 +321,6 @@ I considered. After all, the match was likely to be historic, and one always fee
 
 ===Chinese===
 “我们将带自行车同行，省得赶路赶得人困马乏。好，很高兴得到你的协助。明日拂晓，第一发球台见，别忘了带你的规则书。”
-
----
-
 ===Original===
 The atmosphere brooding over the first tee when I reached it on the following morning, somewhat resembled that of a duelling-ground in the days when these affairs were sealed with rapiers or pistols. Rupert Bailey, an old friend of mine, was the only cheerful member of the party. I am never at my best in the early morning, and the two rivals glared at each other with silent sneers. I had never supposed till that moment that men ever really sneered at one another outside the movies, but these two were indisputably doing so. They were in the mood when men say “Pshaw!”
 
@@ -449,9 +440,6 @@ He addressed his ball, and drove a beauty over the trees. It flashed out of sigh
 
 ===Chinese===
 他俯身对球站位，一记妙球越过树梢，朝第十七洞发球台方向一闪而没。阿瑟和我下山去打我们的第二杆。
-
----
-
 ===Original===
 It is a curious trait of the human mind that, however little personal interest one may have in the result, it is impossible to prevent oneself taking sides in any event of a competitive nature. I had embarked on this affair in a purely neutral spirit, not caring which of the two won and only sorry that both could not lose. Yet, as the morning wore on, I found myself almost unconsciously becoming distinctly pro-Jukes. I did not like the man. I objected to his face, his manners, and the colour of his tie. Yet there was something in the dogged way in which he struggled against adversity which touched me and won my grudging support. Many men, I felt, having been so outmanoeuvred at the start, would have given up the contest in despair; but Arthur Jukes, for all his defects, had the soul of a true golfer. He declined to give up. In grim silence he hacked his ball through the rough till he reached the high road; and then, having played twenty-seven, set himself resolutely to propel it on its long journey.
 
@@ -1240,7 +1228,7 @@ Amanda Trivett listened attentively, but, when I had finished, she shook her hea
 “My fiancé. He has just come back from a golfing holiday. That’s why I’m in town this morning. I’ve been to meet him. He is very good at golf. He won a medal at Little-Mudbury-in-the-Wold the day before he left.”
 
 ===Chinese===
-“我的未婚夫。他刚打完高尔夫假期回来。我今早进城就是为这个，去接他了。他高尔夫打得非常好。动身前两天，他还在荒原小马德伯里（Little-Mudbury-in-the-Wold）赢了一块奖牌。”
+“我的未婚夫。他刚打完高尔夫假期回来。我今早进城就是为这个，去接他了。他高尔夫打得非常好。动身前一天，他还在荒原小马德伯里（Little-Mudbury-in-the-Wold）赢了一块奖牌。”
 
 ===Original===
 There was a tense silence. I had the delicacy not to look at Ralph or Arthur. Then the silence was broken by a sharp crack. Ralph Bingham had broken his mashie-niblick across his knee. From the direction where Arthur Jukes was standing there came a muffled gulp.

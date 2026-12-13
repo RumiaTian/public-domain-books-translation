@@ -1,4 +1,4 @@
-## XXI The Growing Boy / 二十一 长身体的男孩
+## XXI The Growing Boy / XXI 长身体的男孩
 
 ===Original===
 The lobby of the Cosmopolis Hotel was a favourite stamping ground of Mr. Daniel Brewster, its proprietor. He liked to wander about there, keeping a paternal eye on things, rather in the manner of the Jolly Innkeeper (hereinafter to be referred to as Mine Host) of the old-fashioned novel. Customers who, hurrying in to dinner, tripped over Mr. Brewster, were apt to mistake him for the hotel detective﻿—for his eye was keen and his aspect a trifle austere﻿—but, nevertheless, he was being as jolly an innkeeper as he knew how. His presence in the lobby supplied a personal touch to the Cosmopolis which other New York hotels lacked, and it undeniably made the girl at the bookstall extraordinarily civil to her clients, which was all to the good.
@@ -140,7 +140,7 @@ He hung up the receiver, and, turning, met the pale eye of the long boy, who had
 
 ===Chinese===
 「简，」阿奇对着电话说，「是一罐子毒药。侍者这会儿正在摆一桌盛筵，每样东西我都得自个儿吃双份。」
-他挂上听筒，一转身，正撞上瘦长男孩那只浅色的眼睛；那孩子已经把自己支撑在门框上了。
+他挂上听筒，一转身，正撞上瘦长男孩那道浅色的目光；那孩子已经把自己支撑在门框上了。
 「您是不是约了人吃饭？」男孩问。
 「呃，是啊，老朋友，约来着。」
 
@@ -330,7 +330,7 @@ Mr. Blake relapsed into a tortured silence.
 “But what’s the matter with the blighter? Why can’t he go over the top? Has he got indigestion?”
 
 ===Chinese===
-「跟死了差不多，」这位受创的烟贩答道。他抛开了人为的克制，变得滔滔不绝。阿奇属于那一类富有同情心的人，连陌生人都会乐意向他倾吐最贴心的烦恼。对于心灵正在受难的人，他的作用与猫薄荷之于猫相去无几。「难哪，先生，真叫难哪！这场比赛我本来已经缝进包裹、扎得妥妥帖帖了，偏偏这位小哥儿我的老弟要给我来这最后一记闷棍。我这小子——算是我的一个表亲；跟你我一样，伦敦来的——打从登上这个国家的土地，往肚子里囤口粮的本事就一直惊人。前两三年他在老家那边吃得不太足——赶上粮食管制这一套——所以一到这儿，见了这边的吃食就爱得不得了。拿他跟一只混账鸵鸟对赌，我都敢！鸵鸟！拿他跟半打鸵鸟对赌我都敢——同一天晚上、同一场子，一只接一只上——还能让它们几手！那孩子是块宝。我亲眼见他扫光四磅牛排外加一摊粉糯土豆，然后还狼似的四下里张望，那意思是问正餐几时开张！到今天早上为止，他就是这么一号小子。眼前这位奥多德，他原可以眉毛都不抬一根就吞赢了，只当是喝茶之前的一道开胃小菜！我在他身上押了两百来块美元，还自以为占了赔率的便宜、走了运呢。可是如今——」
+「跟死了差不多，」这位受创的烟贩答道。他抛开了人为的克制，变得滔滔不绝。阿奇属于那一类富有同情心的人，连陌生人都会乐意向他倾吐最贴心的烦恼。对于心灵正在受难的人，他的作用与猫薄荷之于猫相去无几。「难哪，先生，真叫难哪！这场比赛我本来已经缝进包裹、扎得妥妥帖帖了，偏偏这位小老弟要给我来这最后一记闷棍。我这小子——算是我的一个表亲；跟你我一样，伦敦来的——打从登上这个国家的土地，往肚子里囤口粮的本事就一直惊人。前两三年他在老家那边吃得不太足——赶上粮食管制这一套——所以一到这儿，见了这边的吃食就爱得不得了。拿他跟一只混账鸵鸟对赌，我都敢！鸵鸟！拿他跟半打鸵鸟对赌我都敢——同一天晚上、同一场子，一只接一只上——还能让它们几手！那孩子是块宝。我亲眼见他扫光四磅牛排外加一摊粉糯土豆，然后还狼似的四下里张望，那意思是问正餐几时开张！到今天早上为止，他就是这么一号小子。眼前这位奥多德，他原可以眉毛都不抬一根就吞赢了，只当是喝茶之前的一道开胃小菜！我在他身上押了两百来块美元，还自以为占了赔率的便宜、走了运呢。可是如今——」
 布莱克先生重新坠入了受刑一般的沉默。
 「可那小子到底出了什么毛病？他怎么就不能越壕冲锋了？他消化不良吗？」
 
@@ -367,7 +367,7 @@ The long boy scanned the poster. A gleam appeared in his rather dull eye.
 
 ===Chinese===
 他们到时，布莱克先生正在空荡荡的店里对着自己的烦恼出神。
-「振作点儿，老兄！」阿奇说。「救场的远征军到了。」他把同伴的视线引向海报。「把你那只眼睛抛过去瞧瞧。觉得怎么样？」
+「振作点儿，老兄！」阿奇说。「救场的远征军到了。」他把同伴的视线引向海报。「把眼睛抛过去瞧瞧。觉得怎么样？」
 瘦长男孩把海报扫了一遍。他那双略显呆滞的眼睛里亮起了一道光。
 「怎么样？」
 「有些人的运气就是全占了！」瘦长男孩感慨系之地说。

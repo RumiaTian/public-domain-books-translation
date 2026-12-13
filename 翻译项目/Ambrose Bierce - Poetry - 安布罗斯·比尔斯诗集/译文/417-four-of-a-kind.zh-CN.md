@@ -1,12 +1,4 @@
 ## Four of a Kind / 四张同点
-===Original===
-
-
-
-===Chinese===
-
-四张同点
-
 ### Robert F. Morrow / 罗伯特·F·莫罗（Robert F. Morrow）
 ===Original===
 

@@ -17,9 +17,6 @@ The Oldest Member sighs. His lemonade gives a sympathetic gurgle. He puts it dow
 
 ===Chinese===
 老会员叹了口气。他的柠檬水发出一声同情的咕噜。他把它搁在桌上。
-
----
-
 ===Original===
 How few men, says the Oldest Member, possess the proper golfing temperament! How few indeed, judging by the sights I see here on Saturday afternoons, possess any qualification at all for golf except a pair of baggy knickerbockers and enough money to enable them to pay for the drinks at the end of the round. The ideal golfer never loses his temper. When I played, I never lost my temper. Sometimes, it is true, I may, after missing a shot, have broken my club across my knees; but I did it in a calm and judicial spirit, because the club was obviously no good and I was going to get another one anyway. To lose one’s temper at golf is foolish. It gets you nothing, not even relief. Imitate the spirit of Marcus Aurelius. “Whatever may befall thee,” says that great man in his *Meditations*, “it was preordained for thee from everlasting. Nothing happens to anybody which he is not fitted by nature to bear.” I like to think that this noble thought came to him after he had sliced a couple of new balls into the woods, and that he jotted it down on the back of his scorecard. For there can be no doubt that the man was a golfer, and a bad golfer at that. Nobody who had not had a short putt stop on the edge of the hole could possibly have written the words: “That which makes the man no worse than he was makes life no worse. It has no power to harm, without or within.” Yes, Marcus Aurelius undoubtedly played golf, and all the evidence seems to indicate that he rarely went round in under a hundred and twenty. The niblick was his club.
 
@@ -30,7 +27,7 @@ How few men, says the Oldest Member, possess the proper golfing temperament! How
 Speaking of Marcus Aurelius and the golfing temperament recalls to my mind the case of young Mitchell Holmes. Mitchell, when I knew him first, was a promising young man with a future before him in the Paterson Dyeing and Refining Company, of which my old friend, Alexander Paterson, was the president. He had many engaging qualities﻿—among them an unquestioned ability to imitate a bulldog quarrelling with a Pekingese in a way which had to be heard to be believed. It was a gift which made him much in demand at social gatherings in the neighbourhood, marking him off from other young men who could only almost play the mandolin or recite bits of Gunga Din; and no doubt it was this talent of his which first sowed the seeds of love in the heart of Millicent Boyd. Women are essentially hero-worshippers, and when a warmhearted girl like Millicent has heard a personable young man imitating a bulldog and a Pekingese to the applause of a crowded drawing-room, and has been able to detect the exact point at which the Pekingese leaves off and the bulldog begins, she can never feel quite the same to other men. In short, Mitchell and Millicent were engaged, and were only waiting to be married till the former could bite the Dyeing and Refining Company’s ear for a bit of extra salary.
 
 ===Chinese===
-说到马可·奥勒留和高尔夫气质，我便想起年轻人米切尔·福尔摩斯（Mitchell Holmes）的往事。我初识米切尔时，他是个前程似锦的青年，在我老友亚历山大·帕特森（Alexander Paterson）任总裁的帕特森染色精炼公司（Paterson Dyeing and Refining Company）里大有奔头。他有许多讨人喜欢的品质——其中包括一项不容置疑的本事：模仿一条斗牛犬和一只哈巴狗吵架，那声色非亲耳听过不能相信。这门天赋使他在左近的社交聚会上大受欢迎，也让他有别于那些只会勉强弹弹曼陀林、背几句《冈加·丁》（Gunga Din）的年轻人。毫无疑问，正是这门才艺最先在米莉森特·博伊德（Millicent Boyd）心里播下了爱的种子。女人骨子里都是英雄崇拜者。当一个像米莉森特这样热心肠的姑娘，听过一位仪表堂堂的青年在满堂宾客的掌声里模仿斗牛犬和哈巴狗，并且能精确听出哈巴狗在何处收声、斗牛犬从何处开口，她就再也无法对其余男人一视同仁了。总之，米切尔和米莉森特已经订了婚，只等前者能从染色精炼公司啃出一点额外的薪水，便可完婚。
+说到马可·奥勒留和高尔夫气质，我便想起年轻人米切尔·福尔摩斯（Mitchell Holmes）的往事。我初识米切尔时，他是个前程似锦的青年，在我老友亚历山大·帕特森（Alexander Paterson）任总裁的帕特森染色精炼公司（Paterson Dyeing and Refining Company）里大有奔头。他有许多讨人喜欢的品质——其中包括一项不容置疑的本事：模仿一条斗牛犬和一只京巴犬吵架，那声色非亲耳听过不能相信。这门天赋使他在左近的社交聚会上大受欢迎，也让他有别于那些只会勉强弹弹曼陀林、背几句《冈加·丁》（Gunga Din）的年轻人。毫无疑问，正是这门才艺最先在米莉森特·博伊德（Millicent Boyd）心里播下了爱的种子。女人骨子里都是英雄崇拜者。当一个像米莉森特这样热心肠的姑娘，听过一位仪表堂堂的青年在满堂宾客的掌声里模仿斗牛犬和京巴犬，并且能精确听出京巴犬在何处收声、斗牛犬从何处开口，她就再也无法对其余男人一视同仁了。总之，米切尔和米莉森特已经订了婚，只等前者能从染色精炼公司啃出一点额外的薪水，便可完婚。
 
 ===Original===
 Mitchell Holmes had only one fault. He lost his temper when playing golf. He seldom played a round without becoming piqued, peeved, or﻿—in many cases﻿—chagrined. The caddies on our links, it was said, could always worst other small boys in verbal argument by calling them some of the things they had heard Mitchell call his ball on discovering it in a cuppy lie. He had a great gift of language, and he used it unsparingly. I will admit that there was some excuse for the man. He had the makings of a brilliant golfer, but a combination of bad luck and inconsistent play invariably robbed him of the fruits of his skill. He was the sort of player who does the first two holes in one under bogey and then takes an eleven at the third. The least thing upset him on the links. He missed short putts because of the uproar of the butterflies in the adjoining meadows.
@@ -169,9 +166,6 @@ When I thought of his rival my heart sank still more. Rupert Dixon was rather an
 
 ===Chinese===
 一想到他的对手，我的心沉得更深了。鲁珀特·迪克森是个相当讨人嫌的年轻人，可就连他的死敌，也无法指责他不具备高尔夫气质。从发球台开出第一杆，到推进最后一记推杆，他自始至终一派温文。
-
----
-
 ===Original===
 When Alexander had gone, I sat in thought for some time. I was faced with a problem. Strictly speaking, no doubt, I had no right to take sides; and, though secrecy had not been enjoined upon me in so many words, I was very well aware that Alexander was under the impression that I would keep the thing under my hat and not reveal to either party the test that awaited him. Each candidate was, of course, to remain ignorant that he was taking part in anything but a friendly game.
 
@@ -231,9 +225,6 @@ Mitchell’s eyes met mine, and I have no doubt that mine showed just the same l
 
 ===Chinese===
 “嘘！”米切尔嗓音沙哑地说，拍拍她的手，强压住激动，“嘘，最亲爱的！”
-
----
-
 ===Original===
 Two or three days later I met Millicent coming from the post-office. There was a new light of happiness in her eyes, and her face was glowing.
 
@@ -257,9 +248,6 @@ She held out a small volume. I glanced at it. There was a frontispiece showing a
 
 ===Chinese===
 “我打算今天就让米切尔开始读。你看这句好不好？‘尔其知之：人生所需，何其寥寥；苟人能驾驭之，其生便安然流淌，且有神性。’我想，米切尔只花七先令，生命便得以安然流淌且有神性，岂不妙哉，你说呢？”
-
----
-
 ===Original===
 At the clubhouse that evening I encountered Rupert Dixon. He was emerging from a shower-bath, and looked as pleased with himself as usual.
 
@@ -397,9 +385,6 @@ There was a silence for a moment.
 
 ===Chinese===
 “想来也是。实不相瞒，我有点神经过敏，不然也不会提这一茬。唉，算了！明天两点见。”
-
----
-
 ===Original===
 The day was bright and sunny, but a tricky crosswind was blowing when I reached the clubhouse. Alexander Paterson was there, practising swings on the first tee; and almost immediately Mitchell Holmes arrived, accompanied by Millicent.
 
@@ -452,7 +437,7 @@ It is a method of procedure which proves sometimes a little exasperating to the 
 “Then I’m done for! No human being could play golf against a one-ring circus like that without blowing up!”
 
 ===Chinese===
-“那我可完了！跟这么一座单环马戏团对垒，谁也憋得住不炸锅！”
+“那我可完了！跟这么一座单环马戏团对垒，谁也憋不住不炸锅！”
 
 ===Original===
 I said nothing. It was, I feared, only too true. Well-poised as I am, I had long since been compelled to give up playing with Alexander Paterson, much as I esteemed him. It was a choice between that and resigning from the Baptist Church.

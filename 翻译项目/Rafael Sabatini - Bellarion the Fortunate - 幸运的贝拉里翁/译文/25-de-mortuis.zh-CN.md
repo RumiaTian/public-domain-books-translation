@@ -174,7 +174,7 @@ Theodore, on his side, anxious to restore to Montferrat the cities of Vercelli a
 Accordingly he had made haste, in response, to come in person to Milan that he might settle the terms of the treaty with the Duke. With him he had brought his niece and the nephew on whose behalf he ruled, who were included in Gabriello’s invitation. Gabriello’s aim in this last detail was to avert the threatened Malatesta marriage. A marriage between the Duke and the Princess of Montferrat might be made by Theodore an absolute condition of that same treaty, if his ambition for his niece were properly fired.
 
 ===Chinese===
-然而怀疑的种子既已种下，便如毒液般渗入了他的血脉。次日夜晚，当旧布罗莱托宫（old Broletto Palace）举行国宴时，坐在夫人身旁的法奇诺始终阴沉着脸，一言不发。这场盛宴是为欢迎蒙费拉托摄政王西奥多、他的外甥吉安·贾科莫（Gian Giacomo）侯爵以及外甥女瓦莱里娅公主（Princess Valeria）而设；他们一行此番前来，全出自加布里埃洛·玛丽亚（Gabriello Maria）近来的一番暗中筹谋。
+然而怀疑的种子既已种下，便如毒液般渗入了他的血脉。次日夜晚，当旧布罗莱托宫（old Broletto Palace）举行国宴时，坐在夫人身旁的法奇诺始终阴沉着脸，一言不发。这场盛宴是为欢迎蒙费拉托摄政王西奥多、他的侄子吉安·贾科莫（Gian Giacomo）侯爵以及侄女瓦莱里娅公主（Princess Valeria）而设；他们一行此番前来，全出自加布里埃洛·玛丽亚（Gabriello Maria）近来的一番暗中筹谋。
 
 近来，加布里埃洛·玛丽亚一直为吉安·玛丽亚根基不稳的处境忧心忡忡，唯恐法奇诺与布翁泰尔佐一战无论胜负归谁，得胜的一方都会反过来成为公国的隐患。同样令他坐立难安的，还有德拉托雷领导下的圭尔夫派（Guelphs）在米兰日益高涨的势力——声势之盛，甚至已传出风声，说公爵可能要迎娶里米尼（Rimini）的马拉泰斯塔（Malatesta）之女，而马拉泰斯塔正是全意大利公认的圭尔夫派魁首。加布里埃洛虽性情软弱和善，却实打实地一心想效忠兄长，同时也想稳住自己作为公国总管大臣的地位。在他看来，圭尔夫派若过分坐大，无论对兄长还是对自己，最终都只有覆灭一途。
 
@@ -182,7 +182,7 @@ Accordingly he had made haste, in response, to come in person to Milan that he m
 
 西奥多这边也正巴不得收复韦尔切利（Vercelli）和亚历山德里亚（Alessandria）两座城池——这两处疆土昔日皆被所向披靡的吉安·加莱亚佐（Gian Galeazzo）强行夺去；同时他还觊觎着曾属蒙费拉托王室采邑的热那亚（Genoa）领主权。于是他盘算着，先把归还前两座城池作为缔结同盟条约的条件，日后再借同盟之力图谋收复热那亚。
 
-因此，西奥多接到邀请后便火速起程，亲自赶赴米兰，好与公爵敲定盟约条款。随行而来的还有他的外甥女，以及由他代为执政的小侯爵——这二人本就在加布里埃洛的邀请之列。加布里埃洛在这一点上暗藏的用意，正是为了搅黄那桩令人忧心的马拉泰斯塔联姻。倘若能恰如其分地挑起西奥多对外甥女前程的野心，让蒙费拉托公主与公爵联姻一事，未尝不能被西奥多定为同一份条约的硬性条件。
+因此，西奥多接到邀请后便火速起程，亲自赶赴米兰，好与公爵敲定盟约条款。随行而来的还有他的侄女，以及由他代为执政的小侯爵——这二人本就在加布里埃洛的邀请之列。加布里埃洛在这一点上暗藏的用意，正是为了搅黄那桩令人忧心的马拉泰斯塔联姻。倘若能恰如其分地挑起西奥多对侄女前程的野心，让蒙费拉托公主与公爵联姻一事，未尝不能被西奥多定为同一份条约的硬性条件。
 
 ===Original===
 At the banquet that night, Gabriello watched his brother, who sat with Theodore on his right and the Princess Valeria on his left, for signs from which he might calculate the chances of bringing the secret part of his scheme to a successful issue. And signs were not wanting to encourage him. It was mainly to the Princess that Gian Maria addressed himself. His glance devoured the white beauty of her face with its crown of red-gold hair; his pale goggle eyes leered into the depths of her own which were so dark and inscrutable, and he discoursed the while, loud and almost incessantly, in an obvious desire to dazzle and to please.
@@ -240,7 +240,7 @@ Gian Maria stared at her in surprise, whilst Theodore laughed aloud.
 
 吉安·玛丽亚惊诧地盯着她，西奥多却放声大笑起来。
 
-“我这外甥女最爱浪漫传奇。她平日爱读诗人吟咏，受其熏染，总把打仗想成一场快意的比武大会，或是骑士道的游戏，讲究势均力敌、堂堂正正地交锋。”
+“我这侄女最爱浪漫传奇。她平日爱读诗人吟咏，受其熏染，总把打仗想成一场快意的比武大会，或是骑士道的游戏，讲究势均力敌、堂堂正正地交锋。”
 
 “既然如此，”公爵大笑着接道，“夫人，下面这段事迹倒正合您的心意了：这个无赖汉只带着一百人，死守渡口抵挡布翁泰尔佐的大军，硬是撑足了那条诡计大功告成所需的时间。”
 

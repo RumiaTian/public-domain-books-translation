@@ -196,7 +196,7 @@ Reflections of this kind occupied me pretty actively if not very agreeably durin
 I had just finished my pipe and knocked out the ashes on the heel of my boot, when the carriage slowed down and entered a covered way﻿—as I could tell by the hollow echoes. Then I distinguished the clang of heavy wooden gates closed behind me, and a moment or two later the carriage door was unlocked and opened. I stepped out blinking into a covered passage paved with cobbles and apparently leading down to a mews; but it was all in darkness, and I had no time to make any detailed observations, as the carriage had drawn up opposite a side door which was open and in which stood a woman holding a lighted candle.
 
 ===Chinese===
-我刚抽完一斗，正把烟灰磕在靴跟上，马车便放慢下来，驶进一条带顶棚的过道——那空空的回声告诉了我。接着我听出沉重的木门在我身后哐啷合拢，一两分钟后，车门开锁、打开。我眨着眼跨下车来，站到一条铺着鹅卵石的顶棚过道里，它看样子是通向后面的马厩巷的；但四下里一片漆黑，我也来不及细看，因为马车已在一扇敞开的边门对面停住，门口立着一个端着点亮的蜡烛的女人。
+我刚抽完一斗，正把烟灰磕在靴跟上，马车便放慢下来，驶进一条带顶的廊道——那空空的回声告诉了我。接着我听出沉重的木门在我身后哐啷合拢，一两分钟后，车门开锁、打开。我眨着眼跨下车来，站到一条铺着鹅卵石的带顶通道里，它看样子是通向后面的马厩巷的；但四下里一片漆黑，我也来不及细看，因为马车已在一扇敞开的边门对面停住，门口立着一个端着点亮的蜡烛的女人。
 
 ===Original===
 “Is that the doctor?” she asked, speaking with a rather pronounced German accent and shading the candle with her hand as she peered at me.
@@ -664,7 +664,7 @@ The carriage, which one might have expected to be waiting, seemed to take some t
 She rose, and, taking the candle, preceded me to the head of the stairs, where she stood holding the light over the baluster-rail as I descended and crossed the passage to the open side door. The carriage was drawn up in the covered way as I could see by the faint glimmer of the distant candle; which also enabled me dimly to discern the coachman standing close by in the shadow. I looked round, rather expecting to see Mr. Weiss, but, as he made no appearance, I entered the carriage. The door was immediately banged to and locked, and I then heard the heavy bolts of the gates withdrawn and the loud creaking of hinges. The carriage moved out slowly and stopped; the gates slammed to behind me; I felt the lurch as the coachman climbed to his seat and we started forward.
 
 ===Chinese===
-她起身端起蜡烛，引我走到楼梯口，便举烛倚着栏杆，照我下楼、穿过过道，走向敞开的边门。借那点远远的微弱烛光，我看出马车还停在顶棚过道里；那点光也让我隐约辨出紧傍在暗处的马车夫。我环顾四周，颇盼能见到韦斯先生，但他没有露面，我便上了车。车门立时砰地合上、落了锁，接着我听见大门沉重的门闩抽开，还有铰链响亮的吱嘎。马车缓缓挪出，停了停；大门在我身后哐当合拢；车身一晃，是马车夫爬上了驭座——我们启程前行。
+她起身端起蜡烛，引我走到楼梯口，便举烛倚着栏杆，照我下楼、穿过过道，走向敞开的边门。借那点远远的微弱烛光，我看出马车还停在带顶的廊道里；那点光也让我隐约辨出紧傍在暗处的马车夫。我环顾四周，颇盼能见到韦斯先生，但他没有露面，我便上了车。车门立时砰地合上、落了锁，接着我听见大门沉重的门闩抽开，还有铰链响亮的吱嘎。马车缓缓挪出，停了停；大门在我身后哐当合拢；车身一晃，是马车夫爬上了驭座——我们启程前行。
 
 ===Original===
 My reflections during the return journey were the reverse of agreeable. I could not rid myself of the conviction that I was being involved in some very suspicious proceedings. It was possible, of course, that this feeling was due to the strange secrecy that surrounded my connection with this case; that, had I made my visit under ordinary conditions, I might have found in the patient’s symptoms nothing to excite suspicion or alarm. It might be so, but that consideration did not comfort me.

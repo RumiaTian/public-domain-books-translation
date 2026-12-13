@@ -1,4 +1,4 @@
-## XI In a New Field / 十一 新赛场
+## XI In a New Field / 第十一章 新赛场
 
 ===Original===
 "I wish so many of the Catalpa folks had not come in to see the game, today," said Larry Boyne, discontentedly, on the morning of the first of the championship series of games in Chicago, late in the following October. "It is bad enough to feel like a cat in a strange garret as I do here, without the feeling added of being watched by our friends from home, who will be so awfully cut up if we do not win."
@@ -90,7 +90,7 @@ The Catalpa boys thought there should have been breathless silence in the enclos
 - **查利·韦伯（Charlie Webb）**，捕手
 - **詹姆斯·麦克威廉斯（James McWilliams）**，左野手
 
-卡塔帕的小伙子们原以为，海勒姆·波特把队员仔细安顿停当、朝裁判喊出「开赛！」之后，场内理应鸦雀无声。开是开赛了，可场内绝非安静。迟到的人踩着噼里啪啦的脚步寻座位，圆形剧场里的人群仍嗡嗡地交谈，卖记分卡的孩子们叫卖不绝，搅扰着卡塔帕九人队这班热血冠军的心境。他们纳闷：这么要紧的一场比赛就要开场了，人们怎么还有话可说。爱丽丝焦躁地叹了口气，对艾达小姐说，照她看，芝加哥人真是没什么规矩。安斯特蕾丝小姐听了，板着脸说：看客们可没那么稀罕这些球员，哪边赢他们才懒得操心呢。这句不中听的话，被希顿先生岔开了——他说，围观的人里头，在场外赌房里押了钱的可不止一个两个，这场比赛谁输谁赢，他们是真上心的。
+卡塔帕的小伙子们原以为，海勒姆·波特把队员仔细安顿停当、朝裁判喊出「开赛！」之后，场内理应鸦雀无声。开是开赛了，可场内绝非安静。迟到的人踩着噼里啪啦的脚步寻座位，圆形剧场里的人群仍嗡嗡地交谈，卖记分卡的孩子们叫卖不绝，搅扰着卡塔帕九人队这班热血冠军的心境。他们纳闷：这么要紧的一场比赛就要开场了，人们怎么还有话可说。爱丽丝焦躁地叹了口气，对艾达小姐说，照她看，芝加哥人真是没什么规矩。安斯特丽丝小姐听了，板着脸说：看客们可没那么稀罕这些球员，哪边赢他们才懒得操心呢。这句不中听的话，被希顿先生岔开了——他说，围观的人里头，在场外赌房里押了钱的可不止一个两个，这场比赛谁输谁赢，他们是真上心的。
 
 ===Original===
 All this talk was brought to an end when Darius Ayres, the captain of the Calumets, stood up at the bat and made ready for the first play. Darius was a tall and shapely young fellow, renowned for his long-field hits, and a swift runner. He had an evil look in his eyes, as some of the Catalpa visitors thought, and when he struck a straight ball, like a cannon shot, to right field, there was a little shudder in one of the private boxes. But John Brubaker, always alert, captured it on a hard run. This put the Catalpas in good spirits at once. The game had opened well for them. "Two good signs, Alice," said Ida Boardman. "Won the toss and caught out the first man!"
@@ -138,7 +138,7 @@ The next man to the bat was John Handy, who had the reputation of being "a slugg
 
 隔着老远的包厢，爱丽丝·豪厄尔用观剧镜细看本那张阴沉的脸，也忐忑地瞧见了那副不祥的神色；她凑近同伴，用悲壮的耳语说：「艾达，要是那个坏蛋能把这场球卖掉，我相信他真下作得干得出来。」
 
-萨姆·莫尔斯朝右外野打出一记安打，艾尔斯安全回到三垒，莫尔斯又盗上二垒。二垒三垒都有人，只出局了一个，卡塔帕队实在乐不起来；迪安县的副治安官环顾四周本地看客的一张张喜气脸庞，那神情活像一个人对着自己无力制止的暴行义愤填膺。
+萨姆·莫尔斯朝右外野打出一记安打，艾尔斯安全上了三垒，莫尔斯又盗上二垒。二垒三垒都有人，只出局了一个，卡塔帕队实在乐不起来；迪安县的副治安官环顾四周本地看客的一张张喜气脸庞，那神情活像一个人对着自己无力制止的暴行义愤填膺。
 
 下一个上场击球的是约翰·汉迪，素有「重炮手」的名声；他粗声粗气地喊了一嗓子：「给我个低球，我把它的皮都打飞！」几个沉不住气的球员腿肚子直转筋；海勒姆·波特低声稳住大家：「沉住气，伙计们！沉住气，咱们早晚双杀他们！」汉迪出手了，投给他的第一个球就被他打中，球像火箭一样直奔三垒的拉里·博因。这位年轻先生早有准备，单手完成一个高难度的接杀，硬是做成了一次双杀——艾尔斯压根儿没想到拉里能接住球，早撇下三垒跑了。
 
@@ -152,9 +152,9 @@ Jamie Kennedy, who succeeded at the bat, also gave the ball a tremendous whack, 
 There was yet no real occasion for dismay, although there was when Charlie King began the work of going out by hitting a slow ball to Darius Ayres at first base, and Hart Stirling followed his example by a foul tip to Charlie Webb. John Brubaker, "Honest John," as he was called, hit the ball with all his might and had covered half the circuit before he realized that the sphere had gone outside of the foul flags. He made a second attempt, however, and was retired without hitting the ball, Sam Morse's out-curves being more intricate than anything that he had yet encountered. Honest John's inglorious withdrawal closed the inning.
 
 ===Chinese===
-这半局轮到本·伯顿为卡塔帕队执棒；可本作为击球员名声本就不佳，一记界外球很快出局，没人多说什么。「百合」接着上场，立刻亮了一手本事：一记两垒安打，跑得干净利落、毫不含糊。拉里·博因跟在他后面，轻轻一碰，就是一支一垒安打，没有丝毫拖泥带水，「百合」趁机溜上三垒。看客们盯着萨姆·莫里森把球棒抡上肩头、大步走向本垒板。萨姆是个敦实健壮的年轻人，头肩周正，一双手臂出奇地长。他一心想为卡塔帕队的比分添上一笔，却只打出一记小小的高飞球给莫尔斯，随即出局；接替他的是内迪·埃利斯——卡塔帕九人队里个头偏小的中外野手。内迪琢磨着，自己还欠俱乐部三支安打，随着赛季推进，击球成绩越落越后。他润了润手，放出话来要把那球打没了影，猛地一挥——用阿尔·希顿在他高座上的话说，「正正打在球鼻子上」——球飞过中外野手的头顶。拉里和「百合」先后踏过本垒之后，内迪拼了命想再来个本垒打。可惜汤米·肖夫把球处理得干净漂亮，快手一传，在本垒把内迪杀了出去。这一局结束，比分三比一，卡塔帕队领先。
+这半局轮到本·伯顿为卡塔帕队执棒；可本作为击球员名声本就不佳，一记界外球很快出局，没人多说什么。「百合」接着上场，立刻亮了一手本事：一记二垒安打，跑得干净利落、毫不含糊。拉里·博因跟在他后面，轻轻一碰，就是一支一垒安打，没有丝毫拖泥带水，「百合」趁机溜上三垒。看客们盯着萨姆·莫里森把球棒抡上肩头、大步走向本垒板。萨姆是个敦实健壮的年轻人，头肩周正，一双手臂出奇地长。他一心想为卡塔帕队的比分添上一笔，却只打出一记小小的高飞球给莫尔斯，随即出局；接替他的是内迪·埃利斯——卡塔帕九人队里个头偏小的中外野手。内迪琢磨着，自己还欠俱乐部三支安打，随着赛季推进，击球成绩越落越后。他润了润手，放出话来要把那球打没了影，猛地一挥——用阿尔·希顿在他高座上的话说，「正正打在球鼻子上」——球飞过中外野手的头顶。拉里和「百合」先后踏过本垒之后，内迪拼了命想再来个本垒打。可惜汤米·肖夫把球处理得干净漂亮，快手一传，在本垒把内迪杀了出去。这一局结束，比分三比一，卡塔帕队领先。
 
-卡塔帕队轻快地跑向各自位置时，一阵低低的喝彩，夹着每局收尾常有的那种小嗡嗡声——像如释重负的一声叹息——绕场响了一圈。三两个赌棍一流的下等看客朝客队讥嘲了几句，不过这股轻率劲儿很快被压了下去。「给客队公平机会」是这一天的口号。第四局一开局，卡塔帕的小伙子们就让对手一分未得、无人绕场。实际上，这一局卡柳梅特俱乐部没有一个球员安全踏上一垒。罗布·皮博迪靠坏球保送上一垒；接着击球的肖夫把地滚球打向二垒的哈特·斯特林，斯特林干净地捡起，漂亮地传给一垒上的队长。格伦·奥托凭着一手十足的狡猾，把球用猛力打出内场界外，可他打得太高，成了左外野萨姆·莫里森警觉性下的牺牲品。
+卡塔帕队轻快地跑向各自位置时，一阵低低的喝彩，夹着每局收尾常有的那种小嗡嗡声——像如释重负的一声叹息——绕场响了一圈。三两个赌棍一流的下等看客朝客队讥嘲了几句，不过这股轻率劲儿很快被压了下去。「给客队公平机会」是这一天的口号。第四局一开局，卡塔帕的小伙子们就让对手一分未得、无人绕场。实际上，这一局卡柳梅特俱乐部没有一个球员安全踏上一垒。罗布·皮博迪靠坏球保送上一垒；接着击球的肖夫把地滚球打向二垒的哈特·斯特林，斯特林干净地捡起，漂亮地传给一垒上的队长。格伦·奥托凭着一手十足的狡猾，使出猛力把球打出内场，可他打得太高，成了左外野萨姆·莫里森警觉性下的牺牲品。
 
 接替击球的詹姆斯·肯尼迪也把球狠狠抡了一记，可他也打得太高，中外野的内迪·埃利斯没费什么劲就接杀了。卡塔帕俱乐部这一局只落得个零蛋；本·伯顿的脸成了爱丽丝·豪厄尔和她朋友艾达琢磨不透的一门学问：她们用观剧镜细细端详这位浑然不觉的本杰明，仿佛他那张藏不住事的脸就是比赛进程的指示器。这一回，她们实在分辨不出：这位卡塔帕的游击手到底是为自己俱乐部的不幸暗自得意，还是为芝加哥小伙子们步步得势而黯然神伤。她们腻烦地丢开了这个谜。
 

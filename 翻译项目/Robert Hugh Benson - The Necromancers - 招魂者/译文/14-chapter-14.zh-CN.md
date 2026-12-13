@@ -42,7 +42,7 @@ She was out again in the spring sunshine, walking up and down before the house w
 ===Chinese===
 她如今又一次看得清清楚楚了：整件事不过是一场荒唐的妄想，其唯一的害处不过是迷信、令人心神不宁罢了。（她若有所思地望着，撒下一大把玉米粒。）她要以此、且仅以此为由去接近劳里。也许她甚至不必亲自去看他；那样反倒显得她把这事看得过重：一封明智得体的信，也许同样能把事情办妥。……那么，她至少要再等一封卡特卡特先生的来信。第二次邮班大约会带来他的信。（她把碗里的玉米粒倒空了。）
 
-等到第二次邮班该到的时候，她又已在春日的阳光里，拿着一本书在屋前来回踱步了。可这一回，她透过铁门看见那邮差从屋前经过，并未停下。她的心绪又升高一层，这一回可以说升到了顶；于是她进了屋。
+等到第二次邮班该到的时候，她又已在春日的阳光里，拿着一本书在屋前来回踱步了。可这一回，她透过铁门看见那邮差从屋前经过，并未停下。她的心绪又升高一层，这一回可以说恢复如常了；于是她进了屋。
 
 ===Original===
 Her window looked out on to the front; and she moved her writing-table to it to catch as much as possible of the radiant air and light of the spring day. She proposed to begin to sketch out what she would say to Laurie, and suggest, if he wished it, to come up and see him in a week or two. She would apologize for her fussiness, and say that the reason why she was writing was that she did not want his mother to be made anxious.
@@ -87,8 +87,6 @@ Maggie nodded.
 玛吉点了点头。
 
 「我去见他，」她说，「记着，对谁也别说半个字。怕只怕是坏消息，我说过了。」
-
----
 
 ===Original===
 As she walked through the hamlet three minutes later, she began to recognize that the news must be really serious; and that beneath all her serenity she had been aware of its possibility. So intense now was that anxiety—though perfectly formless in its details—that all other faculties seemed absorbed into it. She could not frame any imagination as to what it meant; she could form no plan, alternative or absolute, as to what must be done. She was only aware that something had happened, and that she would know the facts in a few seconds.
@@ -368,7 +366,7 @@ Maggie roused herself suddenly.
 "Oh! I slept all right," said Maggie vaguely.
 
 ===Chinese===
-巴克斯特太太此刻正全然沉浸在一本新出的虔诚默想录里，那是一位神职人员所著。装帧考究的一册——她是特意定购的——今早由包裹邮班送到了；自那以后她便一直坐在起居室里翻阅，用一杆小小的银铅笔做记号。宗教之于这位太太，正如园艺之于玛吉，只不过——自然——宗教是真正要紧的，而园艺则不是。她时常纳闷，玛吉似乎不甚明白此理：当然，这好姑娘每天早上去望弥撒（Mass）；可宗教 surely 远不止于此吧；人总该能在起居室的炉火前、拿着一杆银铅笔、对着一本书坐上两三个钟头才是。
+巴克斯特太太此刻正全然沉浸在一本新出的虔诚默想录里，那是一位神职人员所著。装帧考究的一册——她是特意定购的——今早由包裹邮班送到了；自那以后她便一直坐在起居室里翻阅，用一杆小小的银铅笔做记号。宗教之于这位太太，正如园艺之于玛吉，只不过——自然——宗教是真正要紧的，而园艺则不是。她时常纳闷，玛吉似乎不甚明白此理：当然，这好姑娘每天早上去望弥撒（Mass）；可宗教无疑远不止于此吧；人总该能在起居室的炉火前、拿着一杆银铅笔、对着一本书坐上两三个钟头才是。
 
 于是午饭时她几乎不停嘴地絮叨着那本书，到末了更觉得玛吉比往常还要不济事：这姑娘神色颇为疲倦而紧绷，老太太想，而且从头到尾几乎没说什么话。
 
@@ -383,8 +381,6 @@ Maggie roused herself suddenly.
 「我看你不大舒服呢。你睡得好么？」
 
 「唉！我睡得还好。」玛吉含含糊糊地说。
-
----
 
 ===Original===
 But after tea Mrs. Baxter did not feel very well herself. She said she thought she must have taken a little chill. Maggie looked at her with unperceptive eyes.
@@ -406,7 +402,7 @@ Mrs. Baxter's room was so comfortable, and the book so fascinatingly spiritual, 
 
 巴克斯特太太这间屋子如此舒服，那本书又如此地动人地虔诚，她便打定主意照着自己说的、上床去了。她微微发热，恰好热到叫人昏昏欲睡、浑身舒坦的地步。她拉了铃，发布命令。
 
-「来一点 *volaille*，」她说，「先来一勺汤。……不，不要肉；来个把蛋奶羹，再要一点水果。唉！对了，夏洛特，告诉玛吉小姐，晚饭后不必来看我了。」
+「来一点法式禽肉菜（*volaille*），」她说，「先来一勺汤。……不，不要肉；来个把蛋奶羹，再要一点水果。唉！对了，夏洛特，告诉玛吉小姐，晚饭后不必来看我了。」
 
 ===Original===
 It seemed that the message had roused the dear girl at last, for Maggie appeared ten minutes later in quite a different mood. There was really some animation in her face.
@@ -456,7 +452,7 @@ Then she left her to a spoonful of soup, a little *volaille*, a custard, some fr
 
 「对不起，姨母，」她说，「我刚才在想一桩事。好好睡；明早别起来了。」
 
-然后她便撇下她——撇给一勺汤、一点 *volaille*、一个蛋奶羹、一些水果、那本虔诚的书，以及一份知足。
+然后她便撇下她——撇给一勺汤、一点法式禽肉菜、一个蛋奶羹、一些水果、那本虔诚的书，以及一份知足。
 
 ===Original===
 Downstairs she dined alone in the green-hung dining room; and she revolved for the twentieth time the thoughts that had been continuously with her since midday, moving before her like a kaleidoscope, incessantly changing their relations, their shapes, and their suggestions. These tended to form themselves into two main alternative classes. Either Mr. Cathcart was a harmless fanatic, or he was unusually sharp. But these again had almost endless subdivisions, for at present she had no idea of what was really in his mind—as to what his hints meant. Either this curious old gentleman with shrewd, humorous eyes was entirely wrong, and Laurie was just suffering from a nervous strain, not severe enough to hinder him from reading law in Mr. Morton's chambers; and this was all the substratum of Mr. Cathcart's mysteries: or else Mr. Cathcart was right, and Laurie was in the presence of some danger called insanity which Mr. Cathcart interpreted in some strange fashion she could not understand. And beneath all this again moved the further questions as to what Spiritualism really was—what it professed to be, or mere superstitious nonsense, or something else.
@@ -681,8 +677,6 @@ Mr. Morton made a resigned gesture.
 「可你为什么不自己去跟他当面讲个明白呢？」他问。
 
 「他不会听我的——如今比从前更不肯了。晚安！」
-
----
 
 ===Original===
 The train slid on again into the darkness; and the lawyer sat for a moment with pursed lips. Yes, of course the boy was overwrought: anyone could see that: he had stammered a little—a sure sign. But why make all this fuss? A week in the country would set him right.

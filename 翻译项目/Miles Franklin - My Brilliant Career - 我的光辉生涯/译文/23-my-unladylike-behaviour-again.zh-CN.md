@@ -46,7 +46,7 @@ He had dismounted, and had thrown the bridle rein over a post of the fence.
 “Had I been, my fortune would have been made,” I replied.
 
 ===Chinese===
-“你若真要了我的命，我的好运可就赚到手了。”我答道。
+“我要是真要了你的命，我的好运可就赚到手了。”我答道。
 
 ===Original===
 “How do you make that out? You’re as complimentary as ever.”
@@ -70,7 +70,7 @@ When he had settled himself, my companion said, “Now, Syb, I’m ready for you
 As he searched in his pockets, I noticed that his eye had quite recovered, though there was still a slight mark on his cheek. He handed me a tiny morocco case, which on being opened disclosed a costly ring. I have about as much idea of the prices of things as a turkey would have. Perhaps that ring cost thirty pounds or possibly fifty guineas, for all I know. It was very heavy, and had a big diamond supported on either side by a large sapphire, and had many small gems surrounding it.
 
 ===Chinese===
-他往口袋里摸索的当口，我注意到他那只眼睛已经好利索了，只是面颊上还留着一点浅浅的印子。他递给我一只小小的摩洛哥皮盒子，打开来，里面是一枚贵重的戒指。要论我对东西价目的见识，同一只火鸡不相上下。那戒指也许值三十镑，也许值五十几尼，天晓得。它沉甸甸的，当中一粒大钻石，两旁各托着一粒大蓝宝石，四周还镶着许多小宝石。
+他往口袋里摸索的当口，我注意到他那只眼睛已经好利索了，只是面颊上还留着一点浅浅的印子。他递给我一只小小的摩洛哥皮盒子，打开来，里面是一枚贵重的戒指。要论我对东西价目的见识，同一只火鸡不相上下。那戒指也许值三十镑，也许值五十基尼，天晓得。它沉甸甸的，当中一粒大钻石，两旁各托着一粒大蓝宝石，四周还镶着许多小宝石。
 
 ===Original===
 “Let me see if it fits,” he said, taking my hand; but I drew it away.
@@ -184,7 +184,7 @@ She pushed me from her in anger, and I turned and strode housewards without a wo
 From the time of my infancy punishment of any description never had a beneficial effect upon me. But dear old grannie was acting according to her principles in putting me through a term of penance, so I shut myself in my room as directed, with goodwill towards her at my heart. I was burning with shame. Was I bold and immodest with men, as accused of being? It was the last indiscretion I would intentionally have been guilty of. In associating with men I never realize that the trifling difference of sex is sufficient to be a great wall between us. The fact of sex never for an instant enters my head, and I find it as easy to be chummy with men as with girls: men in return have always been very good, and have treated me in the same way.
 
 ===Chinese===
-打从襁褓时起，无论什么样的惩罚，从来不曾对我有过半点儿益处。可是亲爱的老外婆是在照她的原则行事，罚我领受一功补赎，我便遵命把自己关进房里，心里对她仍怀着好意。我羞得浑身火烧。难道我真如在男人跟前轻狂、不知检点——如她所指责的那样？那是我断断不会有意去犯的一桩失检。同男人相处时，我从不曾意识到性别上那点微不足道的差异，就足以在我们中间砌起一道高墙。性别这回事从没有一瞬间走进过我的脑子；我发觉同男人亲热相处，同同姑娘们相处一样容易：男人呢，也一向待我极好，同样拿同伴的情分待我。
+打从襁褓时起，无论什么样的惩罚，从来不曾对我有过半点儿益处。可是亲爱的老外婆是在照她的原则行事，罚我领受一番补赎，我便遵命把自己关进房里，心里对她仍怀着好意。我羞得浑身火烧。难道我真在男人跟前轻狂、不知检点——如她所指责的那样？那是我断断不会有意去犯的一桩失检。同男人相处时，我从不曾意识到性别上那点微不足道的差异，就足以在我们中间砌起一道高墙。性别这回事从没有一瞬间走进过我的脑子；我发觉同男人亲热相处，和同姑娘们相处一样容易：男人呢，也一向待我极好，同样拿同伴的情分待我。
 
 ===Original===
 On returning from her walk grannie came to my room, brought me some preachy books to read, and held out to me the privilege of saying I was sorry, and being restored to my usual place in the society of the household.

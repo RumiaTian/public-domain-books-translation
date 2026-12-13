@@ -153,7 +153,7 @@ On the corner of the Faubourg Montmartre they met a strange procession. At the h
 ===Chinese===
 克莱朗博太太带着女儿回到巴黎；到达后的第一个晚上，克莱朗博就拉着罗西娜到林荫大道去了。最初几日那种肃穆的炽热已经过去。战争开始了，真理已被囚禁。新闻界——那个大说谎家——把它那不付代价的捷报毒液，灌进世界敞开的嘴里。巴黎装扮得像过节一样：家家户户从上到下挂着三色旗，穷苦街区里，每扇阁楼窗上都插一面值一苏的小旗，像鬓边的一朵花。
 
-在蒙马特郊区街的拐角上，他们碰上一支奇怪的队伍。走在前头的是个高个子老人，擎着一面旗。他大步流星地走着，舒展而轻捷，仿佛就要跳跃、就要起舞，大衣下摆在风里翻飞。后面跟着一团模糊的、密实的、呼喊着的群众，温厚而单纯，臂挽着臂——有个人把孩子扛在肩上，一个司机帽和一顶士兵盔之间，探出一头红发的姑娘。个个挺着胸、昂着下巴，嘴张得像黑洞，高唱着马赛曲。队伍两侧，沿人行道边站开两排狱吏般的面孔，随时准备羞辱任何一个忘了向军旗敬礼的心不在焉的路人。罗西娜惊恐地看见父亲光着头，在队尾合上了步子，又唱又大声说着话。他拽着女儿的胳膊往前拖，全然没有察觉那想拉住他的、紧张的手指。
+在蒙马特郊区街的拐角上，他们碰上一支奇怪的队伍。走在前头的是个高个子老人，擎着一面旗。他大步流星地走着，舒展而轻捷，仿佛就要跳跃、就要起舞，大衣下摆在风里翻飞。后面跟着一团模糊的、密实的、呼喊着的群众，不分贵贱，臂挽着臂——有个人把孩子扛在肩上，一个司机帽和一顶士兵盔之间，探出一头红发的姑娘。个个挺着胸、昂着下巴，嘴张得像黑洞，高唱着《马赛曲》。队伍两侧，沿人行道边站开两排囚徒般的面孔，随时准备羞辱任何一个忘了向军旗敬礼的心不在焉的路人。罗西娜惊恐地看见父亲光着头，在队尾合上了步子，又唱又大声说着话。他拽着女儿的胳膊往前拖，全然没有察觉那想拉住他的、紧张的手指。
 
 ===Original===
 When they came in Clerambault was still talkative and excited. He kept on for hours, while the two women listened to him patiently. Madame Clerambault heard little as usual, and played chorus. Rosine did not say a word, but she stealthily threw a glance at her father, and her look was like freezing water.
@@ -301,13 +301,13 @@ The conduct of Leo Camus towards his brother-in-law had varied with time. When h
 
 在克莱朗博家里，谁也不大把他放在心上。克莱朗博太太随和得很，反倒喜欢这样被人支使；至于孩子们，他们知道这些数落里有小礼物垫底；于是礼物照收，其余的一概左耳进右耳出。
 
-莱奥·卡米对他内兄的态度，是随时间而变的。他姐姐嫁给克莱朗博时，卡米毫不迟疑地对这门亲事挑剔了一番：一个无名诗人，在他看来不够「正经」。诗——无名的诗——是不肯干活的托词；等一个人「有了名」，那当然完全是另一回事；卡米对雨果极为推重，甚至能背诵《惩罚集》（Châtiments）或者奥古斯特·巴比埃的诗句。要知道，人家是「有名的」，这就大不相同了。……恰在此时，克莱朗博自己也「有了名」，卡米有一天在他心爱的报纸上读到关于他的文章，此后才肯读内兄的诗。他读不懂，却并不因此对它们怀有恶意。他喜欢自称老派，这使他自觉高人一等；世上像他这样的人多得很，以自己的不懂为荣。因为人总得各凭所能为自己装点门面：有的人凭自己有的，有的人凭自己没有的。
+莱奥·卡米对他姐夫的态度，是随时间而变的。他姐姐嫁给克莱朗博时，卡米毫不迟疑地对这门亲事挑剔了一番：一个无名诗人，在他看来不够「正经」。诗——无名的诗——是不肯干活的托词；等一个人「有了名」，那当然完全是另一回事；卡米对雨果极为推重，甚至能背诵《惩罚集》（Châtiments）或者奥古斯特·巴比埃的诗句。要知道，人家是「有名的」，这就大不相同了。……恰在此时，克莱朗博自己也「有了名」，卡米有一天在他心爱的报纸上读到关于他的文章，此后才肯读姐夫的诗。他读不懂，却并不因此对它们怀有恶意。他喜欢自称老派，这使他自觉高人一等；世上像他这样的人多得很，以自己的不懂为荣。因为人总得各凭所能为自己装点门面：有的人凭自己有的，有的人凭自己没有的。
 
 ===Original===
 Camus was willing to admit that Clerambault could write. He knew something of the art himself﻿—and his respect for his brother-in-law increased in proportion to the “puffs” he read in the papers, and he liked to chat with him. He had always appreciated his affectionate kindheartedness, though he never said so, and what pleased also in this great poet, for great he was now, was his manifest incapacity, and practical ignorance of business matters; on this ground Camus was his superior, and did not hesitate to show it. Clerambault had a simple-hearted confidence in his fellow-man, and nothing could have been better suited to Camus’ aggressive pessimism, which it kept in working order. The greater part of his visits was spent in reducing Clerambault’s illusions to fragments, but they had as many lives as a cat, and every time he came it had to be done over again. This irritated Camus, but secretly pleased him for he needed a pretext constantly renewed to think the world bad, and men a set of imbeciles. Above all he had no mercy on politicians; this Government employee hated Governments, though he would have been puzzled to say what he would put in their places. The only form of politics that he understood was opposition. He suffered from a spoiled life and thwarted nature. He was a peasant’s son and born to raise grapes, or else to exercise his authoritative instincts over the field labourers, like a watchdog. Unfortunately, diseases of the vines interfered and also the pride of a quill-driver; the family moved to town, and now he would have felt it a derogation to return to his real nature, which was too much atrophied, even if he had wished it. Not having found his true place in society, he blamed the social order, serving it, as do millions of functionaries, like a bad servant, an underhand enemy.
 
 ===Chinese===
-卡米也肯承认克莱朗博会写。他自己也懂得一点这门手艺——他对内兄的敬重，随着他在报上读到的吹捧按比例上涨，而且他喜欢同他聊天。他一向看重克莱朗博那副热心肠，虽然嘴上从不这么说；这位大诗人身上还有一处也让他中意——如今他确实是大诗人了——那就是他在实务上一窍不通、实实在在地外行；在这一亩三分地上卡米比他强，也就毫不客气地显露出来。克莱朗博对人心怀一种傻气的信任，这正合卡米那攻击性悲观主义的胃口，使它保持运转良好。他的来访大半时间都用来把克莱朗博的种种幻想砸个粉碎，可这些幻想像猫一样有九条命，他每次来都得从头再砸一遍。这惹得卡米冒火，心里却暗暗高兴，因为他需要不断翻新的借口，好把世界想得坏些、把人想成一群笨蛋。他对政客尤其不留情；这位政府雇员憎恨政府，虽说若问他打算拿什么去替换，他又要为难了。他唯一懂得的政治形式就是反对。他苦于一生失意、天性受挫。他是个农民的儿子，生来本该种葡萄，要不然也该把他的权威天性使在田里的短工身上，像条看家狗。不幸葡萄园闹了病害，又加上一支笔杆子的傲气；全家搬进了城，如今纵使他想回去，也回不去他那天性了——它已经萎缩得太厉害。他在社会上没找到自己真正的位置，便怪罪社会秩序；一面又像千百万公务员那样伺候着它，像个坏仆人，一个暗地里的仇敌。
+卡米也肯承认克莱朗博会写。他自己也懂得一点这门手艺——他对姐夫的敬重，随着他在报上读到的吹捧按比例上涨，而且他喜欢同他聊天。他一向看重克莱朗博那副热心肠，虽然嘴上从不这么说；这位大诗人身上还有一处也让他中意——如今他确实是大诗人了——那就是他在实务上一窍不通、实实在在地外行；在这一亩三分地上卡米比他强，也就毫不客气地显露出来。克莱朗博对人心怀一种傻气的信任，这正合卡米那攻击性悲观主义的胃口，使它保持运转良好。他的来访大半时间都用来把克莱朗博的种种幻想砸个粉碎，可这些幻想像猫一样有九条命，他每次来都得从头再砸一遍。这惹得卡米冒火，心里却暗暗高兴，因为他需要不断翻新的借口，好把世界想得坏些、把人想成一群笨蛋。他对政客尤其不留情；这位政府雇员憎恨政府，虽说若问他打算拿什么去替换，他又要为难了。他唯一懂得的政治形式就是反对。他苦于一生失意、天性受挫。他是个农民的儿子，生来本该种葡萄，要不然也该把他的权威天性使在田里的短工身上，像条看家狗。不幸葡萄园闹了病害，又加上一支笔杆子的傲气；全家搬进了城，如今纵使他想回去，也回不去他那天性了——它已经萎缩得太厉害。他在社会上没找到自己真正的位置，便怪罪社会秩序；一面又像千百万公务员那样伺候着它，像个坏仆人，一个暗地里的仇敌。
 
 ===Original===
 A mind of this sort, peevish, bitter, misanthropical, it seems would have been driven crazy by the war, but on the contrary it served to tranquilise it. When the herd draws itself together in arms against the stranger it is a fall for those rare free spirits who love the whole world, but it raises the many who weakly vegetate in anarchistic egotism, and lifts them to that higher stage of organised selfishness. Camus woke up all at once, with the feeling that for the first time he was not alone in the world.
@@ -325,7 +325,7 @@ Camus was carried away, the little bureaucrat found himself part of it all and w
 Clerambault and Camus exchanged ideas, and to such an extent that finally Clerambault could not tell which were his own, and as he lost footing he felt more strongly the need to act; for action was a kind of justification to himself.﻿ ﻿… Whom did he wish to justify? Alas, it was Camus! In spite of his habitual ardour and convictions he was a mere echo﻿—and of what unhappy voices.
 
 ===Chinese===
-卡米被卷走了；这个小官僚发觉自己也成了这一切的一部分，既无狂怒也无徒劳的暴力，只感到一种平静的力量。他万事「顺遂」：心顺，身顺。他不再失眠，多年来胃头一回不闹别扭——因为他把它全忘了。他甚至一冬没患感冒——这是闻所未闻的事。他不再对一切人一切事挑剔，不再埋怨做了的和没做的，因为如今他满怀着对整个社会躯体的一种神圣的怜惜——那躯体如今是他的了，而且更强大、更美好。他同所有凭紧密联合构成这躯体的人感到一种手足之情，像挂在一根枝上的一窝蜜蜂；他羡慕那些去保卫它的年轻人。马克西姆欢欢喜喜整装出发时，姑父温柔地望着他；载走年轻人的火车开动时，他转过身来，一把抱住克莱朗博，又同那些来送儿子的不相识的家长握手，眼里噙着感动而欣喜的泪。那一刻，卡米愿意献出他所有的一切。那是他与生活的蜜月——这孤寂而饥渴的灵魂，看见生活走过，便把她一把搂进怀里。……是的，生活会走过，卡米的陶醉不会永驻；但尝过它的人，此后只活在对它的回忆里，活在对它重返的盼望中。战争带来了这件礼物，所以和平是敌人，一切渴望和平的人也都是敌人。
+卡米被卷走了；这个小官僚发觉自己也成了这一切的一部分，既无狂怒也无徒劳的暴力，只感到一种平静的力量。他万事「顺遂」：心顺，身顺。他不再失眠，多年来胃头一回不闹别扭——因为他把它全忘了。他甚至一冬没患感冒——这是闻所未闻的事。他不再对一切人一切事挑剔，不再埋怨做了的和没做的，因为如今他满怀着对整个社会躯体的一种神圣的怜惜——那躯体如今是他的了，而且更强大、更美好。他同所有凭紧密联合构成这躯体的人感到一种手足之情，像挂在一根枝上的一窝蜜蜂；他羡慕那些去保卫它的年轻人。马克西姆欢欢喜喜整装出发时，舅舅温柔地望着他；载走年轻人的火车开动时，他转过身来，一把抱住克莱朗博，又同那些来送儿子的不相识的家长握手，眼里噙着感动而欣喜的泪。那一刻，卡米愿意献出他所有的一切。那是他与生活的蜜月——这孤寂而饥渴的灵魂，看见生活走过，便把她一把搂进怀里。……是的，生活会走过，卡米的陶醉不会永驻；但尝过它的人，此后只活在对它的回忆里，活在对它重返的盼望中。战争带来了这件礼物，所以和平是敌人，一切渴望和平的人也都是敌人。
 
 克莱朗博和卡米互相交流思想，交流到最后，克莱朗博已分不清哪些是自己的了；他越是站不住脚，越是强烈地感到必须行动，因为行动对他是一种自我辩护。……他要向谁辩护呢？唉，是向卡米！他虽有惯常的热情与信念，实际上只是个回声——而且是多么不幸的声音的回声。
 
@@ -370,7 +370,7 @@ The first letters from Maxime were a comforting cordial; the first drops dissipa
 ===Chinese===
 有时夜里，他也有压抑的时刻：不安，失眠，不满，羞愧……可是羞愧什么呢？难道他没有尽到本分吗？
 
-马克西姆最初的来信是一剂提神的甘露；最初几滴就驱散了一切沮丧；此后杳无音信的长长间隙里，全家人就靠它们过活。尽管这些沉默令人煎熬——任何一秒钟都可能给亲人带来致命的消息——可他那十足的信（也许是爱养出来的，也许是迷信养出来的）传递给了每一个人。他的信洋溢着青春与奔放的欢快，在马恩河大捷后的那几天达到顶点。全家人如同一人向着他渴念，像一株植物，梢头浴在光里，出神地伸向它，怀着神秘的崇拜。
+马克西姆最初的来信是一剂提神的甘露；最初几滴就驱散了一切沮丧；此后杳无音信的长长间隙里，全家人就靠它们过活。尽管这些沉默令人煎熬——任何一秒钟都可能给亲人带来致命的消息——可他那十足的信心（也许是爱养出来的，也许是迷信养出来的）传递给了每一个人。他的信洋溢着青春与奔放的欢快，在马恩河大捷后的那几天达到顶点。全家人如同一人向着他渴念，像一株植物，梢头浴在光里，出神地伸向它，怀着神秘的崇拜。
 
 ===Original===
 People who but yesterday were soft and torpid, expanded under the extraordinary light when fate threw them into the infernal vortex of the war, the light of Death, the game with Death; Maxime, a spoiled child, delicate, overparticular, who in ordinary times took care of himself like a fine lady, found an unexpected flavour in the privations and trials of his new life, and wondering at himself he boasted of it in his charming, vainglorious letters which delighted the hearts of his parents.
@@ -380,7 +380,7 @@ Neither affected to be cast in the mould of one of Corneille’s heroes, and the
 ===Chinese===
 昨天还娇气倦怠的人们，一旦被命运掷进战争的地狱漩涡，竟在这异常的光——死亡之光、与死亡的赌博——之下舒展开了。马克西姆这个娇生惯养的孩子，娇嫩、挑剔，太平年月像位大家闺秀那样保养自己，如今却在新生活的匮乏与磨难里尝出一种意想不到的滋味；他对自己也感到惊奇，于是在那些迷人而爱吹的信里夸耀它，说得了他父母的心花怒放。
 
-父子俩谁也不装作是高乃依笔下的英雄，想到要把孩子献祭在某个野蛮观念的祭坛上，他们准会吓得魂飞魄散；可是他们宠惯了的宝贝儿子忽然变成了英雄，这一变形使他们生出一种从未体味过的柔情。尽管焦虑，马克西姆的狂喜仍使他们陶然；这狂喜还叫他们对从前的生活生了外心——那平静恩爱的日子，那漫长而单调的岁月。马克西姆拿它打趣，嗤之以鼻，说见过「那边」的世面之后，才觉得它荒唐。
+夫妇俩谁也不装作是高乃依笔下的英雄，想到要把孩子献祭在某个野蛮观念的祭坛上，他们准会吓得魂飞魄散；可是他们宠惯了的宝贝儿子忽然变成了英雄，这一变形使他们生出一种从未体味过的柔情。尽管焦虑，马克西姆的狂喜仍使他们陶然；这狂喜还叫他们对从前的生活生了外心——那平静恩爱的日子，那漫长而单调的岁月。马克西姆拿它打趣，嗤之以鼻，说见过「那边」的世面之后，才觉得它荒唐。
 
 
 ===Original===
@@ -389,9 +389,9 @@ Neither affected to be cast in the mould of one of Corneille’s heroes, and the
 The rhythm of the shells, the noise when they left the gun and when they burst, reminded him of the passage with cymbals in the divine scherzo of the *Ninth Symphony*. When he heard overhead as from an airy music-box the buzzing of these steel mosquitoes, mischievous, imperious, angry, treacherous, or simply full of amiable carelessness, he felt like a street boy rushing out to see a fire. No more fatigue; mind and body on the alert; and when came the long-awaited order “Forward!” one jumped to one’s feet, light as a feather, and ran to the nearest shelter under the hail of bullets, glad to be in the open, like a hound on the scent. You crawled on your hands and knees, or on your stomach, you ran all bent doubled-up, or did Swedish gymnastics through the underbrush﻿ ﻿… that made up for not being able to walk straight; and when it grew dark you said: “What, night already?﻿—What have we been doing with ourselves, today?”﻿ ﻿… “In conclusion,” said this little French cockerel, “the only tiresome thing in war is what you do in peacetime﻿—you walk along the high road.”
 
 ===Chinese===
-「在『那边』」，睡在硬地上三小时也是香的，赶上千年一遇，睡一把稻草也是香的；凌晨三点爬起来，背上背包行军三十公里暖和暖和身子，一口气痛痛快快出它八九个钟头的汗，也是香的。……最香的还是同敌人交上手，斜倚在土坡后稍事休息，朝德国佬劈头盖脑一顿好打。……这位年轻的西哈诺宣称，行军之后打一仗反倒解乏；他描述一场交火时，你会以为他在听音乐会或看电影。
+在「那边」，睡在硬地上三小时也是香的，赶上千年一遇，睡一把稻草也是香的；凌晨三点爬起来，背上背包行军三十公里暖和暖和身子，一口气痛痛快快出它八九个钟头的汗，也是香的。……最香的还是同敌人交上手，斜倚在土坡后稍事休息，朝德国佬劈头盖脑一顿好打。……这位年轻的西哈诺宣称，行军之后打一仗反倒解乏；他描述一场交火时，你会以为他在听音乐会或看电影。
 
-炮弹的节律——出膛的声响和炸开的声响——使他想起初见《第九交响曲》那神圣谐谑曲里铙钹齐鸣的段落。听见头顶上那群钢蚊子嗡嗡掠过——像从半空的音乐盒里放出来——淘气的、专横的、狂怒的、奸诈的，或者干脆是一派可爱的没心没肺——他觉得像街上的孩子听见火警，撒腿就往外跑。不再有疲倦；身心都在戒备之中；等那声盼了很久的「前进！」一下来，人一跃而起，轻得像根羽毛，顶着弹雨奔向最近的掩体，乐得待在露天里，像一条循着气味猛跑的猎犬。你手脚并用地爬，或者肚皮贴地地爬；你弓着身子百米冲刺，或者在灌木丛里做起瑞典体操……这正好补上了不许你直着身子走路的缺憾；天黑下来时你说：「怎么，就到晚上了？——今天我们都干了些什么呀？」……「总而言之，」这只高卢小公鸡说，「战争里唯一累人的，就是和平年代你干的那件事——在大路上散步。」
+炮弹的节律——出膛的声响和炸开的声响——使他想起《第九交响曲》那神圣谐谑曲里铙钹齐鸣的段落。听见头顶上那群钢蚊子嗡嗡掠过——像从半空的音乐盒里放出来——淘气的、专横的、狂怒的、奸诈的，或者干脆是一派可爱的没心没肺——他觉得像街上的孩子听见火警，撒腿就往外跑。不再有疲倦；身心都在戒备之中；等那声盼了很久的「前进！」一下来，人一跃而起，轻得像根羽毛，顶着弹雨奔向最近的掩体，乐得待在露天里，像一条循着气味猛跑的猎犬。你手脚并用地爬，或者肚皮贴地地爬；你弓着身子百米冲刺，或者在灌木丛里做起瑞典体操……这正好补上了不许你直着身子走路的缺憾；天黑下来时你说：「怎么，就到晚上了？——今天我们都干了些什么呀？」……「总而言之，」这只高卢小公鸡说，「战争里唯一累人的，就是和平年代你干的那件事——在大路上散步。」
 
 ===Original===
 This was the way these young men talked in the first month of the campaign, all soldiers of the Marne, of war in the open. If this had gone on, we should have seen once more the race of barefooted Revolutionaries, who set out to conquer the world and could not stop themselves.
@@ -481,7 +481,7 @@ The crowd drew respectfully to either side, Clerambault stopped and pointedly to
 “A dead man,” he thought. “All that for one dead man!﻿ ﻿… and out there we walk over them. Five hundred a day on the roll, that’s the normal ration.”
 
 ===Chinese===
-不过他的不安并未到此为止。他们走出茶馆——他挽着儿子的手臂——迎面撞上一支军人葬礼。有花圈，有军服，有夹着长刀骑马而行的学院院士，还有铜管乐器吹奏着的一支英雄的哀乐。
+不过他的不安并未到此为止。他们走出茶馆——他挽着儿子的手臂——迎面撞上一支军人葬礼。有花圈，有军服，有佩剑垂在双腿间的学士院院士，还有铜管乐器吹奏着的一支英雄的哀乐。
 
 人群恭敬地退向两旁；克莱朗博站住，郑重地脱帽，左手却把马克西姆的手臂往自己身边搂得更紧。觉出他在发抖，他转向儿子，觉得他神色异样。他以为儿子受不住了，想把他拉走；可马克西姆一动不动，他怔住了。
 
@@ -676,7 +676,7 @@ Then her heart melted also. She took the dear old head between her hands, with i
 ===Chinese===
 他听着，抹去眼泪；妻子照例每晚把自己锁进马克西姆的房间，把他的衣裳叠了又展开，摆弄他留下的东西。……他走进另一间屋子，罗西娜正独自坐在窗边做针线。她想得出了神，没有听见他进来，直到他站到她跟前，把他那颗花白的头伏在她肩上，喃喃唤了一声：「我的小姑娘。」
 
-她的心也融化了。她把那颗亲爱的苍老的头捧在两手之间。
+她的心也融化了。她把那颗亲爱的苍老的头——连同那头粗硬的头发——捧在两手之间，答道：
 
 「我的好父亲。」
 
@@ -744,7 +744,7 @@ Ah, how thick it was﻿—warm, silky, and beautiful, and at the same time stink
 ===Chinese===
 啊，这毛皮多厚实——温暖、柔滑、漂亮，同时又腥臭、血污；它由最低贱的本能和最高贵的幻象织成。去爱，把自己献给一切，为一切作牺牲，万众一身、万众一心，祖国即唯一的生命！……可这祖国究竟是什么，这个活物，人把生命献给它——献上所有人的生命，唯独不献他的良心，也不献别人的良心？这种盲目的爱是什么，它的盾牌背面，何以竟是同样盲目的一种恨？
 
-……「以爱之名行理性之名，是一大错误，」帕斯卡尔说，「我们也没有理由认为二者相悖；因为爱与理性实为一体。爱是思想不加通盘考虑便向一方的倾注；但它终究是理性。」……
+……「把理性之名从爱那里剥夺掉，是一大错误，」帕斯卡尔说，「我们也没有理由认为二者相悖；因为爱与理性实为一体。爱是思想不加通盘考虑便向一方的倾注；但它终究是理性。」……
 
 ===Original===
 Well, let us consider everything. Is not this love in a great measure the fear of examining all things, as a child hides his head under the sheet, so as not to see the shadow on the wall?
@@ -764,15 +764,11 @@ There can be no question as to community of interest. No one, thought Clerambaul
 ===Chinese===
 利益的一致更无从谈起。克莱朗博想，没有人比他更曾在其中尝到欢乐，更曾颂扬它的伟大。把那赤裸、僵硬、冰冷的自我浸入集体心智，像浸入一池信心与兄弟馈赠的暖浴，这自然是好的、有益的，使人恢复，使人有力；它舒展，它奉献，它呼吸得更深；人需要他的同类，人也应把自己献给同类——但要能给出，他必得先拥有，必得先是一个什么。可他若把自我消融在别人里面，他还怎么「是」什么呢？他有许多义务，但最高的义务，是做他自己、始终是他自己——哪怕在他牺牲一切、献出他全部所是的时候。在别人的灵魂里沐浴，作为一种常态是危险的：为健康起见，浸一浸可以，可别泡得太久，否则你将丧失全部道德的元气。而在我们这个时代，人从孩提起，不管你愿不愿意，就被按进那只民主的大浴桶。社会替你想，把它的道德强加给你；它的国家替你行动，它的时髦和舆论偷走你呼吸的每一口气；你没有自己的肺，没有自己的心，没有自己的光。你伺候着你所鄙夷的东西，你的一举一动、一言一念都在说谎，你投降了，成了空无。……倘若我们人人都投降，于我们大家又有什么好处？为了谁，为了什么？为了满足盲目的本能，还是满足骗子？统治着的是上帝，还是几个替神谕代言的江湖术士？掀开幕布来，直视幕后的那个东西吧。……我们的祖国！何等崇高伟大的字眼！是父亲，是兄弟拥抱兄弟。……可你们那个假祖国给我的，不是这些，而是一道围栏，一个兽坑，是战壕、铁丝网、监狱的铁栏杆。……我的兄弟们，他们在哪里？那些在全世界劳作的人，他们在哪里？该隐，你把他们怎么了？我张开双臂；一道血浪把我们隔开；在我自己的祖国，我只是一具无名的杀戮的工具。……我的祖国！毁掉她的正是你们！……我的祖国，是人类的大共同体；你们把她蹂躏了——如今在欧洲，思想和自由再没有地方可以安放头颅。我必须重建我的家，我们大家的家，因为你们没有家，你们的家是一座地牢。……可怎么建呢？我往哪里看，到哪里藏身呢？……他们把我的一切都夺走了！大地上、头脑里，再没有一寸自由的地方；灵魂、艺术、科学、宗教的一切圣所，全都遭了亵渎，全都被奴役了！我孤单，我迷失，留给我的只剩一死！……
 
----
-
 ===Original===
 When he had torn everything away, there remained nothing but his naked soul. And for the rest of the night, it could only stand chilled and shivering. But a spark lived in this spirit that shivered, in this tiny being lost in the universe like those shapes which the primitive painters represented coming out of the mouth of the dying. With the dawn the feeble flame, stifled under so many falsehoods, began to revive, and was relighted by the first breath of free air; nothing could again extinguish it.
 
 ===Chinese===
 当他把一切都撕去之后，剩下的便只有他赤裸的灵魂。这一夜的其余时候，它只能站在那里，寒冷，颤抖。可在这颤抖的精魂里，在这迷失于宇宙中的小小生命里，仍有一点火星活着——像原始派画家笔下那些从垂死者口中升出的形影。破晓时分，那被重重谎话压得奄奄一息的微焰开始复燃，被自由空气的第一口气息重新点亮；再没有什么能把它熄灭了。
-
----
 
 ===Original===
 Upon this agony or parturition of the soul there followed a long sad day, the repose of a broken spirit, in a great silence with the aching relief of duty performed.﻿ ﻿… Clerambault sat with his head against the back of his armchair, and thought; his body was feverish, his heart heavy with recollections. The tears fell unnoticed from his eyes, while out of doors nature awoke sadly to the last days of winter, like him stripped and bare. But still there trembled a warmth beneath the icy air, which was to kindle a new fire everywhere.

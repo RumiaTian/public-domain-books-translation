@@ -6,13 +6,13 @@
 From out of the scented shade of the big cedar on the lawn in front of the castle Psmith looked at the flowerbeds, jaunty and gleaming in the afternoon sun; then he looked back at Eve, incredulity in every feature.
 
 ===Chinese===
-从城堡前草坪上那株大雪树芳香的浓荫里，皮史密斯望着午后天光下明艳照人的花圃；然后他回望伊芙，满脸的不敢置信。
+从城堡前草坪上那株大雪松芳香的浓荫里，皮史密斯望着午后天光下明艳照人的花圃；然后他回望伊芙，满脸的不敢置信。
 
 ===Original===
 “I must have misunderstood you. Surely,” he said in a voice vibrant with reproach, “you do not seriously intend to *work* in weather like this?”
 
 ===Chinese===
-「我一定是听岔了。 surely，」他用饱含责备的震颤嗓音说，「你总不至于当真打算在这种天气里*干活*吧？」
+「我一定是听岔了。 想必，」他用饱含责备的震颤嗓音说，「你总不至于当真打算在这种天气里*干活*吧？」
 
 ===Original===
 “I must. I’ve got a conscience. They aren’t paying me a handsome salary﻿—a fairly handsome salary﻿—to sit about in deck-chairs.”
@@ -150,7 +150,7 @@ Psmith watched her disappear into the house, then seated himself once more in th
 Blandings Castle dozed in the midsummer heat like a Palace of Sleep. There had been an exodus of its inmates shortly after lunch, when Lord Emsworth, Lady Constance, Mr. Keeble, Miss Peavey, and the Efficient Baxter had left for the neighbouring town of Bridgeford in the big car, with the Hon. Freddie puffing in its wake in a natty two-seater. Psmith, who had been invited to accompany them, had declined on the plea that he wished to write a poem. He felt but a tepid interest in the afternoon’s programme, which was to consist of the unveiling by his lordship of the recently completed memorial to the late Hartley Reddish, Esq., J.P., for so many years Member of Parliament for the Bridgeford and Shifley Division of Shropshire. Not even the prospect of hearing Lord Emsworth﻿—clad, not without vain protest and weak grumbling, in a silk hat, morning coat, and sponge-bag trousers﻿—deliver a speech, had been sufficient to lure him from the castle grounds.
 
 ===Chinese===
-布兰丁斯城堡在仲夏的暑热里打着盹，活像一座睡宫。午饭刚过，宅中人便倾巢而出：埃姆斯沃思勋爵、康斯坦丝夫人、基布尔先生、皮维小姐，还有能干的巴克斯特，坐大汽车前往邻镇布里奇福德，弗雷迪少爷开着一辆时髦的双座小车，喘着白烟缀在后面。皮史密斯也在被邀之列，却推辞了，理由是要写一首诗。他对下午的节目兴味寥寥：无非是勋爵大人为新近落成的纪念碑揭幕，纪念已故的哈特利·雷迪什绅士，治安官，多年来担任什罗普郡布里奇福德与希夫利选区的下院议员。就连听埃姆斯沃思勋爵演讲的前景——他将头戴大礼帽、身穿晨礼服、足登轻薄裤， protests 与嘟囔均告无效——也不足以把他诱出城堡园子。
+布兰丁斯城堡在仲夏的暑热里打着盹，活像一座睡宫。午饭刚过，宅中人便倾巢而出：埃姆斯沃思勋爵、康斯坦丝夫人、基布尔先生、皮维小姐，还有能干的巴克斯特，坐大汽车前往邻镇布里奇福德，弗雷迪少爷开着一辆时髦的双座小车，喘着白烟缀在后面。皮史密斯也在被邀之列，却推辞了，理由是要写一首诗。他对下午的节目兴味寥寥：无非是勋爵大人为新近落成的纪念碑揭幕，纪念已故的哈特利·雷迪什绅士，治安官，多年来担任什罗普郡布里奇福德与希夫利选区的下院议员。就连听埃姆斯沃思勋爵演讲的前景——他将头戴大礼帽、身穿晨礼服、足登轻薄裤， 抗议与嘟囔均告无效——也不足以把他诱出城堡园子。
 
 ===Original===
 But at the moment when he had uttered his refusal, thereby incurring the ill-concealed envy both of Lord Emsworth and his son Freddie, the latter also an unwilling celebrant, he had supposed that his solitude would be shared by Eve. This deplorable conscientiousness of hers, this morbid craving for work, had left him at a loose end. The time and the place were both above criticism, but, as so often happens in this life of ours, he had been let down by the girl.
@@ -428,7 +428,7 @@ Silence reigned for awhile.
 “Nothing, Comrade Cootes. Nothing whatever. You are free to leg it hence whenever you feel disposed. In fact, the sooner you do so, the better I shall be pleased.”
 
 ===Chinese===
-「不怎么办，库茨同志。 absolutely 什么都不办。你想什么时候开溜，随时请便。实话说，你越早走，我越高兴。」
+「不怎么办，库茨同志。 绝对什么都不办。你想什么时候开溜，随时请便。实话说，你越早走，我越高兴。」
 
 ===Original===
 “Say! That’s darned good of you.”
@@ -750,7 +750,7 @@ Mr. Cootes started.
 “Not married?” he exclaimed in alarm.
 
 ===Chinese===
-「没嫁人吧？」他 惊慌地问。
+「没嫁人吧？」他惊慌地问。
 
 ===Original===
 “No!” cried Miss Peavey with vehemence, and shot a tender glance up at his face. “And I guess you know why, Ed.”
@@ -1286,7 +1286,7 @@ Her glance showed nothing but tender solicitude, but inwardly Miss Peavey was te
 “You **big stiff**!” said Miss Peavey. But not aloud.
 
 ===Chinese===
-「你这个**大笨蛋**！」皮维小姐说。不过没出声。
+「你这个大笨蛋！」皮维小姐说。不过没出声。
 
 ===Original===
 They walked on a few steps.
@@ -1370,7 +1370,7 @@ With something of the feelings of a long-sentence convict unexpectedly released 
 “I do indeed, Comrade Cootes,” replied Psmith. “And, if it is not an untimely question, what is the idea?”
 
 ===Chinese===
-「瞧见了， indeed，库茨同志，」皮史密斯答道。「若不算不合时宜的话——有何见教？」
+「瞧见了，确实如此，库茨同志，」皮史密斯答道。「若不算不合时宜的话——有何见教？」
 
 ===Original===
 “That,” said Mr. Cootes, “is just in case you try any funny business.” And, replacing the weapon in a handy pocket, he proceeded to slap vigorously at the region between his shoulder blades. He also wriggled with not a little animation.

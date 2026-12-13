@@ -1,4 +1,4 @@
-## XVIII
+## XVIII / 第十八章
 
 ===Original===
 Ross fought to break that hold, to turn his head, to face the peril which crept upon him now. Unlike anything he had ever met before in his short lifetime, it could only have come from some alien source. This strange encounter was a battle of will against will! The same rebellion against authority which had ruled his boyhood, which had pushed him into the orbit of the project, stiffened him to meet this attack.

@@ -48,7 +48,7 @@ Paris, May, 1920
 ===Chinese===
 本书有若干章节，与我们古老的法兰西道德家们的沉思、与十六世纪末那些斯多噶式的论说，颇有家族的相似。那是一个同我们这个时代相似、而惨祸之烈犹有过之的年代；在天主教同盟（the League）的痉挛动荡之中，首席法官纪尧姆·迪·韦尔（Guillaume Du Vair）怀着一颗坚定不移的心，写下了他那高贵的《对话录》——《论公共灾祸中的坚忍与慰藉》（De la Constance et Consolation ès Calamités Publiques）。巴黎围城最惨酷之际，他仍在自家园中与友朋倾谈：伟大的旅行家利诺斯（Linus）、医学院院长缪赛俄斯（Musée），还有作家俄耳甫斯（Orphée）。可怜的人们饿死在街头，妇人们哭喊着说，长矛兵正在圣殿塔（the Temple）近旁吃孩子；然而，纵使满眼皆是这些骇人的景象，这些智者仍力求将自己不幸的思绪，提升到那样的高处——在那里，人得以触及历代的心灵，掂量出经得住考验而犹存的一切。战争期间重读这部《对话录》，我不止一次感到自己与那位真正的法国人心意相通；他写道：「人生在世，本为观看并知晓万事万物，把他拘囿于大地一隅，乃是不义。对智者来说，整个世界都是他的祖国。上帝把世界借给我们，供我们共同享有，条件只有一条：行事正直。」
 
-R. R.
+罗曼·罗兰（R. R.）
 
 巴黎，1920 年 5 月
 
@@ -207,7 +207,7 @@ On the corner of the Faubourg Montmartre they met a strange procession. At the h
 ===Chinese===
 克莱朗博太太带着女儿回到巴黎；到达后的第一个晚上，克莱朗博就拉着罗西娜到林荫大道去了。最初几日那种肃穆的炽热已经过去。战争开始了，真理已被囚禁。新闻界——那个大说谎家——把它那不付代价的捷报毒液，灌进世界敞开的嘴里。巴黎装扮得像过节一样：家家户户从上到下挂着三色旗，穷苦街区里，每扇阁楼窗上都插一面值一苏的小旗，像鬓边的一朵花。
 
-在蒙马特郊区街的拐角上，他们碰上一支奇怪的队伍。走在前头的是个高个子老人，擎着一面旗。他大步流星地走着，舒展而轻捷，仿佛就要跳跃、就要起舞，大衣下摆在风里翻飞。后面跟着一团模糊的、密实的、呼喊着的群众，温厚而单纯，臂挽着臂——有个人把孩子扛在肩上，一个司机帽和一顶士兵盔之间，探出一头红发的姑娘。个个挺着胸、昂着下巴，嘴张得像黑洞，高唱着马赛曲。队伍两侧，沿人行道边站开两排狱吏般的面孔，随时准备羞辱任何一个忘了向军旗敬礼的心不在焉的路人。罗西娜惊恐地看见父亲光着头，在队尾合上了步子，又唱又大声说着话。他拽着女儿的胳膊往前拖，全然没有察觉那想拉住他的、紧张的手指。
+在蒙马特郊区街的拐角上，他们碰上一支奇怪的队伍。走在前头的是个高个子老人，擎着一面旗。他大步流星地走着，舒展而轻捷，仿佛就要跳跃、就要起舞，大衣下摆在风里翻飞。后面跟着一团模糊的、密实的、呼喊着的群众，不分贵贱，臂挽着臂——有个人把孩子扛在肩上，一个司机帽和一顶士兵盔之间，探出一头红发的姑娘。个个挺着胸、昂着下巴，嘴张得像黑洞，高唱着《马赛曲》。队伍两侧，沿人行道边站开两排囚徒般的面孔，随时准备羞辱任何一个忘了向军旗敬礼的心不在焉的路人。罗西娜惊恐地看见父亲光着头，在队尾合上了步子，又唱又大声说着话。他拽着女儿的胳膊往前拖，全然没有察觉那想拉住他的、紧张的手指。
 
 ===Original===
 When they came in Clerambault was still talkative and excited. He kept on for hours, while the two women listened to him patiently. Madame Clerambault heard little as usual, and played chorus. Rosine did not say a word, but she stealthily threw a glance at her father, and her look was like freezing water.
@@ -355,13 +355,13 @@ The conduct of Leo Camus towards his brother-in-law had varied with time. When h
 
 在克莱朗博家里，谁也不大把他放在心上。克莱朗博太太随和得很，反倒喜欢这样被人支使；至于孩子们，他们知道这些数落里有小礼物垫底；于是礼物照收，其余的一概左耳进右耳出。
 
-莱奥·卡米对他内兄的态度，是随时间而变的。他姐姐嫁给克莱朗博时，卡米毫不迟疑地对这门亲事挑剔了一番：一个无名诗人，在他看来不够「正经」。诗——无名的诗——是不肯干活的托词；等一个人「有了名」，那当然完全是另一回事；卡米对雨果极为推重，甚至能背诵《惩罚集》（Châtiments）或者奥古斯特·巴比埃的诗句。要知道，人家是「有名的」，这就大不相同了。……恰在此时，克莱朗博自己也「有了名」，卡米有一天在他心爱的报纸上读到关于他的文章，此后才肯读内兄的诗。他读不懂，却并不因此对它们怀有恶意。他喜欢自称老派，这使他自觉高人一等；世上像他这样的人多得很，以自己的不懂为荣。因为人总得各凭所能为自己装点门面：有的人凭自己有的，有的人凭自己没有的。
+莱奥·卡米对他姐夫的态度，是随时间而变的。他姐姐嫁给克莱朗博时，卡米毫不迟疑地对这门亲事挑剔了一番：一个无名诗人，在他看来不够「正经」。诗——无名的诗——是不肯干活的托词；等一个人「有了名」，那当然完全是另一回事；卡米对雨果极为推重，甚至能背诵《惩罚集》（Châtiments）或者奥古斯特·巴比埃的诗句。要知道，人家是「有名的」，这就大不相同了。……恰在此时，克莱朗博自己也「有了名」，卡米有一天在他心爱的报纸上读到关于他的文章，此后才肯读姐夫的诗。他读不懂，却并不因此对它们怀有恶意。他喜欢自称老派，这使他自觉高人一等；世上像他这样的人多得很，以自己的不懂为荣。因为人总得各凭所能为自己装点门面：有的人凭自己有的，有的人凭自己没有的。
 
 ===Original===
 Camus was willing to admit that Clerambault could write. He knew something of the art himself﻿—and his respect for his brother-in-law increased in proportion to the “puffs” he read in the papers, and he liked to chat with him. He had always appreciated his affectionate kindheartedness, though he never said so, and what pleased also in this great poet, for great he was now, was his manifest incapacity, and practical ignorance of business matters; on this ground Camus was his superior, and did not hesitate to show it. Clerambault had a simple-hearted confidence in his fellow-man, and nothing could have been better suited to Camus’ aggressive pessimism, which it kept in working order. The greater part of his visits was spent in reducing Clerambault’s illusions to fragments, but they had as many lives as a cat, and every time he came it had to be done over again. This irritated Camus, but secretly pleased him for he needed a pretext constantly renewed to think the world bad, and men a set of imbeciles. Above all he had no mercy on politicians; this Government employee hated Governments, though he would have been puzzled to say what he would put in their places. The only form of politics that he understood was opposition. He suffered from a spoiled life and thwarted nature. He was a peasant’s son and born to raise grapes, or else to exercise his authoritative instincts over the field labourers, like a watchdog. Unfortunately, diseases of the vines interfered and also the pride of a quill-driver; the family moved to town, and now he would have felt it a derogation to return to his real nature, which was too much atrophied, even if he had wished it. Not having found his true place in society, he blamed the social order, serving it, as do millions of functionaries, like a bad servant, an underhand enemy.
 
 ===Chinese===
-卡米也肯承认克莱朗博会写。他自己也懂得一点这门手艺——他对内兄的敬重，随着他在报上读到的吹捧按比例上涨，而且他喜欢同他聊天。他一向看重克莱朗博那副热心肠，虽然嘴上从不这么说；这位大诗人身上还有一处也让他中意——如今他确实是大诗人了——那就是他在实务上一窍不通、实实在在地外行；在这一亩三分地上卡米比他强，也就毫不客气地显露出来。克莱朗博对人心怀一种傻气的信任，这正合卡米那攻击性悲观主义的胃口，使它保持运转良好。他的来访大半时间都用来把克莱朗博的种种幻想砸个粉碎，可这些幻想像猫一样有九条命，他每次来都得从头再砸一遍。这惹得卡米冒火，心里却暗暗高兴，因为他需要不断翻新的借口，好把世界想得坏些、把人想成一群笨蛋。他对政客尤其不留情；这位政府雇员憎恨政府，虽说若问他打算拿什么去替换，他又要为难了。他唯一懂得的政治形式就是反对。他苦于一生失意、天性受挫。他是个农民的儿子，生来本该种葡萄，要不然也该把他的权威天性使在田里的短工身上，像条看家狗。不幸葡萄园闹了病害，又加上一支笔杆子的傲气；全家搬进了城，如今纵使他想回去，也回不去他那天性了——它已经萎缩得太厉害。他在社会上没找到自己真正的位置，便怪罪社会秩序；一面又像千百万公务员那样伺候着它，像个坏仆人，一个暗地里的仇敌。
+卡米也肯承认克莱朗博会写。他自己也懂得一点这门手艺——他对姐夫的敬重，随着他在报上读到的吹捧按比例上涨，而且他喜欢同他聊天。他一向看重克莱朗博那副热心肠，虽然嘴上从不这么说；这位大诗人身上还有一处也让他中意——如今他确实是大诗人了——那就是他在实务上一窍不通、实实在在地外行；在这一亩三分地上卡米比他强，也就毫不客气地显露出来。克莱朗博对人心怀一种傻气的信任，这正合卡米那攻击性悲观主义的胃口，使它保持运转良好。他的来访大半时间都用来把克莱朗博的种种幻想砸个粉碎，可这些幻想像猫一样有九条命，他每次来都得从头再砸一遍。这惹得卡米冒火，心里却暗暗高兴，因为他需要不断翻新的借口，好把世界想得坏些、把人想成一群笨蛋。他对政客尤其不留情；这位政府雇员憎恨政府，虽说若问他打算拿什么去替换，他又要为难了。他唯一懂得的政治形式就是反对。他苦于一生失意、天性受挫。他是个农民的儿子，生来本该种葡萄，要不然也该把他的权威天性使在田里的短工身上，像条看家狗。不幸葡萄园闹了病害，又加上一支笔杆子的傲气；全家搬进了城，如今纵使他想回去，也回不去他那天性了——它已经萎缩得太厉害。他在社会上没找到自己真正的位置，便怪罪社会秩序；一面又像千百万公务员那样伺候着它，像个坏仆人，一个暗地里的仇敌。
 
 ===Original===
 A mind of this sort, peevish, bitter, misanthropical, it seems would have been driven crazy by the war, but on the contrary it served to tranquilise it. When the herd draws itself together in arms against the stranger it is a fall for those rare free spirits who love the whole world, but it raises the many who weakly vegetate in anarchistic egotism, and lifts them to that higher stage of organised selfishness. Camus woke up all at once, with the feeling that for the first time he was not alone in the world.
@@ -379,7 +379,7 @@ Camus was carried away, the little bureaucrat found himself part of it all and w
 Clerambault and Camus exchanged ideas, and to such an extent that finally Clerambault could not tell which were his own, and as he lost footing he felt more strongly the need to act; for action was a kind of justification to himself.﻿ ﻿… Whom did he wish to justify? Alas, it was Camus! In spite of his habitual ardour and convictions he was a mere echo﻿—and of what unhappy voices.
 
 ===Chinese===
-卡米被卷走了；这个小官僚发觉自己也成了这一切的一部分，既无狂怒也无徒劳的暴力，只感到一种平静的力量。他万事「顺遂」：心顺，身顺。他不再失眠，多年来胃头一回不闹别扭——因为他把它全忘了。他甚至一冬没患感冒——这是闻所未闻的事。他不再对一切人一切事挑剔，不再埋怨做了的和没做的，因为如今他满怀着对整个社会躯体的一种神圣的怜惜——那躯体如今是他的了，而且更强大、更美好。他同所有凭紧密联合构成这躯体的人感到一种手足之情，像挂在一根枝上的一窝蜜蜂；他羡慕那些去保卫它的年轻人。马克西姆欢欢喜喜整装出发时，姑父温柔地望着他；载走年轻人的火车开动时，他转过身来，一把抱住克莱朗博，又同那些来送儿子的不相识的家长握手，眼里噙着感动而欣喜的泪。那一刻，卡米愿意献出他所有的一切。那是他与生活的蜜月——这孤寂而饥渴的灵魂，看见生活走过，便把她一把搂进怀里。……是的，生活会走过，卡米的陶醉不会永驻；但尝过它的人，此后只活在对它的回忆里，活在对它重返的盼望中。战争带来了这件礼物，所以和平是敌人，一切渴望和平的人也都是敌人。
+卡米被卷走了；这个小官僚发觉自己也成了这一切的一部分，既无狂怒也无徒劳的暴力，只感到一种平静的力量。他万事「顺遂」：心顺，身顺。他不再失眠，多年来胃头一回不闹别扭——因为他把它全忘了。他甚至一冬没患感冒——这是闻所未闻的事。他不再对一切人一切事挑剔，不再埋怨做了的和没做的，因为如今他满怀着对整个社会躯体的一种神圣的怜惜——那躯体如今是他的了，而且更强大、更美好。他同所有凭紧密联合构成这躯体的人感到一种手足之情，像挂在一根枝上的一窝蜜蜂；他羡慕那些去保卫它的年轻人。马克西姆欢欢喜喜整装出发时，舅舅温柔地望着他；载走年轻人的火车开动时，他转过身来，一把抱住克莱朗博，又同那些来送儿子的不相识的家长握手，眼里噙着感动而欣喜的泪。那一刻，卡米愿意献出他所有的一切。那是他与生活的蜜月——这孤寂而饥渴的灵魂，看见生活走过，便把她一把搂进怀里。……是的，生活会走过，卡米的陶醉不会永驻；但尝过它的人，此后只活在对它的回忆里，活在对它重返的盼望中。战争带来了这件礼物，所以和平是敌人，一切渴望和平的人也都是敌人。
 
 克莱朗博和卡米互相交流思想，交流到最后，克莱朗博已分不清哪些是自己的了；他越是站不住脚，越是强烈地感到必须行动，因为行动对他是一种自我辩护。……他要向谁辩护呢？唉，是向卡米！他虽有惯常的热情与信念，实际上只是个回声——而且是多么不幸的声音的回声。
 
@@ -424,7 +424,7 @@ The first letters from Maxime were a comforting cordial; the first drops dissipa
 ===Chinese===
 有时夜里，他也有压抑的时刻：不安，失眠，不满，羞愧……可是羞愧什么呢？难道他没有尽到本分吗？
 
-马克西姆最初的来信是一剂提神的甘露；最初几滴就驱散了一切沮丧；此后杳无音信的长长间隙里，全家人就靠它们过活。尽管这些沉默令人煎熬——任何一秒钟都可能给亲人带来致命的消息——可他那十足的信（也许是爱养出来的，也许是迷信养出来的）传递给了每一个人。他的信洋溢着青春与奔放的欢快，在马恩河大捷后的那几天达到顶点。全家人如同一人向着他渴念，像一株植物，梢头浴在光里，出神地伸向它，怀着神秘的崇拜。
+马克西姆最初的来信是一剂提神的甘露；最初几滴就驱散了一切沮丧；此后杳无音信的长长间隙里，全家人就靠它们过活。尽管这些沉默令人煎熬——任何一秒钟都可能给亲人带来致命的消息——可他那十足的信心（也许是爱养出来的，也许是迷信养出来的）传递给了每一个人。他的信洋溢着青春与奔放的欢快，在马恩河大捷后的那几天达到顶点。全家人如同一人向着他渴念，像一株植物，梢头浴在光里，出神地伸向它，怀着神秘的崇拜。
 
 ===Original===
 People who but yesterday were soft and torpid, expanded under the extraordinary light when fate threw them into the infernal vortex of the war, the light of Death, the game with Death; Maxime, a spoiled child, delicate, overparticular, who in ordinary times took care of himself like a fine lady, found an unexpected flavour in the privations and trials of his new life, and wondering at himself he boasted of it in his charming, vainglorious letters which delighted the hearts of his parents.
@@ -434,7 +434,7 @@ Neither affected to be cast in the mould of one of Corneille’s heroes, and the
 ===Chinese===
 昨天还娇气倦怠的人们，一旦被命运掷进战争的地狱漩涡，竟在这异常的光——死亡之光、与死亡的赌博——之下舒展开了。马克西姆这个娇生惯养的孩子，娇嫩、挑剔，太平年月像位大家闺秀那样保养自己，如今却在新生活的匮乏与磨难里尝出一种意想不到的滋味；他对自己也感到惊奇，于是在那些迷人而爱吹的信里夸耀它，说得了他父母的心花怒放。
 
-父子俩谁也不装作是高乃依笔下的英雄，想到要把孩子献祭在某个野蛮观念的祭坛上，他们准会吓得魂飞魄散；可是他们宠惯了的宝贝儿子忽然变成了英雄，这一变形使他们生出一种从未体味过的柔情。尽管焦虑，马克西姆的狂喜仍使他们陶然；这狂喜还叫他们对从前的生活生了外心——那平静恩爱的日子，那漫长而单调的岁月。马克西姆拿它打趣，嗤之以鼻，说见过「那边」的世面之后，才觉得它荒唐。
+夫妇俩谁也不装作是高乃依笔下的英雄，想到要把孩子献祭在某个野蛮观念的祭坛上，他们准会吓得魂飞魄散；可是他们宠惯了的宝贝儿子忽然变成了英雄，这一变形使他们生出一种从未体味过的柔情。尽管焦虑，马克西姆的狂喜仍使他们陶然；这狂喜还叫他们对从前的生活生了外心——那平静恩爱的日子，那漫长而单调的岁月。马克西姆拿它打趣，嗤之以鼻，说见过「那边」的世面之后，才觉得它荒唐。
 
 
 ===Original===
@@ -443,9 +443,9 @@ Neither affected to be cast in the mould of one of Corneille’s heroes, and the
 The rhythm of the shells, the noise when they left the gun and when they burst, reminded him of the passage with cymbals in the divine scherzo of the *Ninth Symphony*. When he heard overhead as from an airy music-box the buzzing of these steel mosquitoes, mischievous, imperious, angry, treacherous, or simply full of amiable carelessness, he felt like a street boy rushing out to see a fire. No more fatigue; mind and body on the alert; and when came the long-awaited order “Forward!” one jumped to one’s feet, light as a feather, and ran to the nearest shelter under the hail of bullets, glad to be in the open, like a hound on the scent. You crawled on your hands and knees, or on your stomach, you ran all bent doubled-up, or did Swedish gymnastics through the underbrush﻿ ﻿… that made up for not being able to walk straight; and when it grew dark you said: “What, night already?﻿—What have we been doing with ourselves, today?”﻿ ﻿… “In conclusion,” said this little French cockerel, “the only tiresome thing in war is what you do in peacetime﻿—you walk along the high road.”
 
 ===Chinese===
-「在『那边』」，睡在硬地上三小时也是香的，赶上千年一遇，睡一把稻草也是香的；凌晨三点爬起来，背上背包行军三十公里暖和暖和身子，一口气痛痛快快出它八九个钟头的汗，也是香的。……最香的还是同敌人交上手，斜倚在土坡后稍事休息，朝德国佬劈头盖脑一顿好打。……这位年轻的西哈诺宣称，行军之后打一仗反倒解乏；他描述一场交火时，你会以为他在听音乐会或看电影。
+在「那边」，睡在硬地上三小时也是香的，赶上千年一遇，睡一把稻草也是香的；凌晨三点爬起来，背上背包行军三十公里暖和暖和身子，一口气痛痛快快出它八九个钟头的汗，也是香的。……最香的还是同敌人交上手，斜倚在土坡后稍事休息，朝德国佬劈头盖脑一顿好打。……这位年轻的西哈诺宣称，行军之后打一仗反倒解乏；他描述一场交火时，你会以为他在听音乐会或看电影。
 
-炮弹的节律——出膛的声响和炸开的声响——使他想起初见《第九交响曲》那神圣谐谑曲里铙钹齐鸣的段落。听见头顶上那群钢蚊子嗡嗡掠过——像从半空的音乐盒里放出来——淘气的、专横的、狂怒的、奸诈的，或者干脆是一派可爱的没心没肺——他觉得像街上的孩子听见火警，撒腿就往外跑。不再有疲倦；身心都在戒备之中；等那声盼了很久的「前进！」一下来，人一跃而起，轻得像根羽毛，顶着弹雨奔向最近的掩体，乐得待在露天里，像一条循着气味猛跑的猎犬。你手脚并用地爬，或者肚皮贴地地爬；你弓着身子百米冲刺，或者在灌木丛里做起瑞典体操……这正好补上了不许你直着身子走路的缺憾；天黑下来时你说：「怎么，就到晚上了？——今天我们都干了些什么呀？」……「总而言之，」这只高卢小公鸡说，「战争里唯一累人的，就是和平年代你干的那件事——在大路上散步。」
+炮弹的节律——出膛的声响和炸开的声响——使他想起《第九交响曲》那神圣谐谑曲里铙钹齐鸣的段落。听见头顶上那群钢蚊子嗡嗡掠过——像从半空的音乐盒里放出来——淘气的、专横的、狂怒的、奸诈的，或者干脆是一派可爱的没心没肺——他觉得像街上的孩子听见火警，撒腿就往外跑。不再有疲倦；身心都在戒备之中；等那声盼了很久的「前进！」一下来，人一跃而起，轻得像根羽毛，顶着弹雨奔向最近的掩体，乐得待在露天里，像一条循着气味猛跑的猎犬。你手脚并用地爬，或者肚皮贴地地爬；你弓着身子百米冲刺，或者在灌木丛里做起瑞典体操……这正好补上了不许你直着身子走路的缺憾；天黑下来时你说：「怎么，就到晚上了？——今天我们都干了些什么呀？」……「总而言之，」这只高卢小公鸡说，「战争里唯一累人的，就是和平年代你干的那件事——在大路上散步。」
 
 ===Original===
 This was the way these young men talked in the first month of the campaign, all soldiers of the Marne, of war in the open. If this had gone on, we should have seen once more the race of barefooted Revolutionaries, who set out to conquer the world and could not stop themselves.
@@ -535,7 +535,7 @@ The crowd drew respectfully to either side, Clerambault stopped and pointedly to
 “A dead man,” he thought. “All that for one dead man!﻿ ﻿… and out there we walk over them. Five hundred a day on the roll, that’s the normal ration.”
 
 ===Chinese===
-不过他的不安并未到此为止。他们走出茶馆——他挽着儿子的手臂——迎面撞上一支军人葬礼。有花圈，有军服，有夹着长刀骑马而行的学院院士，还有铜管乐器吹奏着的一支英雄的哀乐。
+不过他的不安并未到此为止。他们走出茶馆——他挽着儿子的手臂——迎面撞上一支军人葬礼。有花圈，有军服，有佩剑垂在双腿间的学士院院士，还有铜管乐器吹奏着的一支英雄的哀乐。
 
 人群恭敬地退向两旁；克莱朗博站住，郑重地脱帽，左手却把马克西姆的手臂往自己身边搂得更紧。觉出他在发抖，他转向儿子，觉得他神色异样。他以为儿子受不住了，想把他拉走；可马克西姆一动不动，他怔住了。
 
@@ -730,7 +730,7 @@ Then her heart melted also. She took the dear old head between her hands, with i
 ===Chinese===
 他听着，抹去眼泪；妻子照例每晚把自己锁进马克西姆的房间，把他的衣裳叠了又展开，摆弄他留下的东西。……他走进另一间屋子，罗西娜正独自坐在窗边做针线。她想得出了神，没有听见他进来，直到他站到她跟前，把他那颗花白的头伏在她肩上，喃喃唤了一声：「我的小姑娘。」
 
-她的心也融化了。她把那颗亲爱的苍老的头捧在两手之间。
+她的心也融化了。她把那颗亲爱的苍老的头——连同那头粗硬的头发——捧在两手之间，答道：
 
 「我的好父亲。」
 
@@ -798,7 +798,7 @@ Ah, how thick it was﻿—warm, silky, and beautiful, and at the same time stink
 ===Chinese===
 啊，这毛皮多厚实——温暖、柔滑、漂亮，同时又腥臭、血污；它由最低贱的本能和最高贵的幻象织成。去爱，把自己献给一切，为一切作牺牲，万众一身、万众一心，祖国即唯一的生命！……可这祖国究竟是什么，这个活物，人把生命献给它——献上所有人的生命，唯独不献他的良心，也不献别人的良心？这种盲目的爱是什么，它的盾牌背面，何以竟是同样盲目的一种恨？
 
-……「以爱之名行理性之名，是一大错误，」帕斯卡尔说，「我们也没有理由认为二者相悖；因为爱与理性实为一体。爱是思想不加通盘考虑便向一方的倾注；但它终究是理性。」……
+……「把理性之名从爱那里剥夺掉，是一大错误，」帕斯卡尔说，「我们也没有理由认为二者相悖；因为爱与理性实为一体。爱是思想不加通盘考虑便向一方的倾注；但它终究是理性。」……
 
 ===Original===
 Well, let us consider everything. Is not this love in a great measure the fear of examining all things, as a child hides his head under the sheet, so as not to see the shadow on the wall?
@@ -818,15 +818,11 @@ There can be no question as to community of interest. No one, thought Clerambaul
 ===Chinese===
 利益的一致更无从谈起。克莱朗博想，没有人比他更曾在其中尝到欢乐，更曾颂扬它的伟大。把那赤裸、僵硬、冰冷的自我浸入集体心智，像浸入一池信心与兄弟馈赠的暖浴，这自然是好的、有益的，使人恢复，使人有力；它舒展，它奉献，它呼吸得更深；人需要他的同类，人也应把自己献给同类——但要能给出，他必得先拥有，必得先是一个什么。可他若把自我消融在别人里面，他还怎么「是」什么呢？他有许多义务，但最高的义务，是做他自己、始终是他自己——哪怕在他牺牲一切、献出他全部所是的时候。在别人的灵魂里沐浴，作为一种常态是危险的：为健康起见，浸一浸可以，可别泡得太久，否则你将丧失全部道德的元气。而在我们这个时代，人从孩提起，不管你愿不愿意，就被按进那只民主的大浴桶。社会替你想，把它的道德强加给你；它的国家替你行动，它的时髦和舆论偷走你呼吸的每一口气；你没有自己的肺，没有自己的心，没有自己的光。你伺候着你所鄙夷的东西，你的一举一动、一言一念都在说谎，你投降了，成了空无。……倘若我们人人都投降，于我们大家又有什么好处？为了谁，为了什么？为了满足盲目的本能，还是满足骗子？统治着的是上帝，还是几个替神谕代言的江湖术士？掀开幕布来，直视幕后的那个东西吧。……我们的祖国！何等崇高伟大的字眼！是父亲，是兄弟拥抱兄弟。……可你们那个假祖国给我的，不是这些，而是一道围栏，一个兽坑，是战壕、铁丝网、监狱的铁栏杆。……我的兄弟们，他们在哪里？那些在全世界劳作的人，他们在哪里？该隐，你把他们怎么了？我张开双臂；一道血浪把我们隔开；在我自己的祖国，我只是一具无名的杀戮的工具。……我的祖国！毁掉她的正是你们！……我的祖国，是人类的大共同体；你们把她蹂躏了——如今在欧洲，思想和自由再没有地方可以安放头颅。我必须重建我的家，我们大家的家，因为你们没有家，你们的家是一座地牢。……可怎么建呢？我往哪里看，到哪里藏身呢？……他们把我的一切都夺走了！大地上、头脑里，再没有一寸自由的地方；灵魂、艺术、科学、宗教的一切圣所，全都遭了亵渎，全都被奴役了！我孤单，我迷失，留给我的只剩一死！……
 
----
-
 ===Original===
 When he had torn everything away, there remained nothing but his naked soul. And for the rest of the night, it could only stand chilled and shivering. But a spark lived in this spirit that shivered, in this tiny being lost in the universe like those shapes which the primitive painters represented coming out of the mouth of the dying. With the dawn the feeble flame, stifled under so many falsehoods, began to revive, and was relighted by the first breath of free air; nothing could again extinguish it.
 
 ===Chinese===
 当他把一切都撕去之后，剩下的便只有他赤裸的灵魂。这一夜的其余时候，它只能站在那里，寒冷，颤抖。可在这颤抖的精魂里，在这迷失于宇宙中的小小生命里，仍有一点火星活着——像原始派画家笔下那些从垂死者口中升出的形影。破晓时分，那被重重谎话压得奄奄一息的微焰开始复燃，被自由空气的第一口气息重新点亮；再没有什么能把它熄灭了。
-
----
 
 ===Original===
 Upon this agony or parturition of the soul there followed a long sad day, the repose of a broken spirit, in a great silence with the aching relief of duty performed.﻿ ﻿… Clerambault sat with his head against the back of his armchair, and thought; his body was feverish, his heart heavy with recollections. The tears fell unnoticed from his eyes, while out of doors nature awoke sadly to the last days of winter, like him stripped and bare. But still there trembled a warmth beneath the icy air, which was to kindle a new fire everywhere.
@@ -854,8 +850,6 @@ Perrotin was rather shortsighted and selfish, and did not take the trouble to lo
 
 「是的，病得不轻，」克莱朗博答道，「不过我重新振作起来了，现在好些了。」
 
-「到了我们这把年纪，」佩罗坦说，「失去令郎那样的挚友，真是最残酷的打击……」
-
 ===Original===
 “It is the cruelest blow of all,” said Perrotin, “to lose at our age, such a friend as your poor boy was to you﻿ ﻿…”
 
@@ -866,13 +860,13 @@ Perrotin was rather shortsighted and selfish, and did not take the trouble to lo
 “It was I who shut his eyes,” said Clerambault bitterly, “and he has opened mine.”
 ===Chinese===
 
+「到了我们这把年纪，」佩罗坦说，「失去令郎那样的挚友，真是最残酷的打击……」
+
 「最残酷的还不在于失去了他，」这位父亲说，「而在于他的死，有我一份。」
 
 「您这是什么话，我的好朋友？」佩罗坦愕然道，「您怎么凭空想出这些事来，加重自己的痛苦？」
 
 「是我合上了他的眼睛，」克莱朗博辛酸地说，「而他却睁开了我的。」
-
-佩罗坦把手边的文稿推到一旁——按他的习惯，方才谈话时，他嘴里还在继续咀嚼推敲它——然后细细端详他的朋友。克莱朗博低着头，开始讲述，声音模糊低沉，悲凉而饱含感情。像初代教会当众忏悔的基督徒一样，他控诉自己对信仰、对心灵、对理性的不忠。
 
 ===Original===
 Perrotin pushed aside the work, which according to his habit he had continued to ruminate upon during the conversation, and looked narrowly at his friend, who bent his head, and began his story in an indistinct voice, sad and charged with feeling. Like a Christian of the early times making public confession, he accused himself of falsehood towards his faith, his heart, and his reason.
@@ -883,6 +877,8 @@ He extolled war, while calling himself a pacifist; professed to be humanitarian,
 
 “The blood of my son is on my head,” said Clerambault sadly. “The death of the youth of Europe, in all countries, lies at the door of European thought. It has been everywhere a servant to the hangman.”
 ===Chinese===
+
+佩罗坦把手边的文稿推到一旁——按他的习惯，方才谈话时，他嘴里还在继续咀嚼推敲它——然后细细端详他的朋友。克莱朗博低着头，开始讲述，声音模糊低沉，悲凉而饱含感情。像初代教会当众忏悔的基督徒一样，他控诉自己对信仰、对心灵、对理性的不忠。
 
 当使徒看见他的主被锁链缚住，他心生恐惧，不认他；但他还不至于堕落到自荐充当刽子手。而他克莱朗博，不仅背弃了人类博爱的事业，还败坏了它；他嘴里继续高谈博爱，手上却在煽动仇恨。像那些曲解经文以遂奸计的说谎教士一样，他存心窜改最高贵的思想，来给杀人的激情作伪装。
 
@@ -908,7 +904,7 @@ Perrotin shook his head.
 
 佩罗坦摇了摇头。
 
-「是啊，理智是如此伟大、如此崇高，她无论把自己置于哪种力量的役使之下，都是自贬身份；因为一旦不再是主宰、不再自由，她便堕落了。这就像罗马的主人贬抑比自己高明的希腊人，使他沦为自家的供应商——*Graeculus*（小希腊人）、诡辩家、*Laeno*（拉皮条的）。……在俗人眼里，理智是个打杂的女仆；处在这个位置上，她便施展她那一行的狡黠和不老实的聪明。有时她受雇于仇恨、骄傲或私利，于是她奉承这些小魔鬼，把它们打扮成理想主义、爱、信仰、自由和社会博爱；因为一个人不爱自己的邻人时，他便说自己爱上帝、爱祖国，甚至爱人类。有时，这可怜的主人自己倒是国家的奴隶。在惩罚的威胁之下，社会机器逼他去做令人憎恶的事，而殷勤的理智却劝他说，这些事美好而光荣，是他出于自由意志亲手做成的。无论哪种情形，理智都明白自己在干什么；只要我们真要她讲出真相，她随时听凭我们差遣；可我们偏要小心提防，绝不肯与她单独相处。我们总设法只在人前同她会面，好随心所欲地提些诱导性的问题。……归根结底，地球照样转动，*e pur se muove*（可它仍在动）；——世界的法则照常运行，自由的头脑静观这一切。其余的一切皆是虚荣；激情也好，信仰也好，无论真诚不真诚，都不过是那统御世界的必然性的一张脂粉面孔——这必然性可不管我们的偶像：家庭、种族、祖国、宗教、社会、进步。……还进步呢！好一个大幻术！人类就像水，非要找到自己的水位不可；蓄水池一满，阀门一开，便又空了。……一场灾变的节律：文明登峰造极，随后倾覆。我们升上去，又被摔下来……」
+「是啊，理智是如此伟大、如此崇高，她无论把自己置于哪种力量的役使之下，都是自贬身份；因为一旦不再是主宰、不再自由，她便堕落了。这就像罗马的主人贬抑比自己高明的希腊人，使他沦为自家的供应商——小希腊人（*Graeculus*）、诡辩家、拉皮条的（*Laeno*）。……在俗人眼里，理智是个打杂的女仆；处在这个位置上，她便施展她那一行的狡黠和不老实的聪明。有时她受雇于仇恨、骄傲或私利，于是她奉承这些小魔鬼，把它们打扮成理想主义、爱、信仰、自由和社会博爱；因为一个人不爱自己的邻人时，他便说自己爱上帝、爱祖国，甚至爱人类。有时，这可怜的主人自己倒是国家的奴隶。在惩罚的威胁之下，社会机器逼他去做令人憎恶的事，而殷勤的理智却劝他说，这些事美好而光荣，是他出于自由意志亲手做成的。无论哪种情形，理智都明白自己在干什么；只要我们真要她讲出真相，她随时听凭我们差遣；可我们偏要小心提防，绝不肯与她单独相处。我们总设法只在人前同她会面，好随心所欲地提些诱导性的问题。……归根结底，地球照样转动，可它仍在动（*e pur se muove*）；——世界的法则照常运行，自由的头脑静观这一切。其余的一切皆是虚荣；激情也好，信仰也好，无论真诚不真诚，都不过是那统御世界的必然性的一张脂粉面孔——这必然性可不管我们的偶像：家庭、种族、祖国、宗教、社会、进步。……还进步呢！好一个大幻术！人类就像水，非要找到自己的水位不可；蓄水池一满，阀门一开，便又空了。……一场灾变的节律：文明登峰造极，随后倾覆。我们升上去，又被摔下来……」
 
 ===Original===
 Thus Perrotin calmly unveiled his Thought. She was not much accustomed to going naked; but she forgot that she had a witness, and undressed as if she were alone. She was extremely bold, as is often the thought of a man of letters not obliged to suit the action to the word, but who much prefers, on the contrary, not to do so. The alarmed Clerambault listened with his mouth open; certain words revolted him, others pierced him to the heart; his head swam, but he overcame his weakness, for he was determined to lose nothing of these profundities. He pressed Perrotin with questions: and he, on his part, flattered and smiling, complaisantly unrolled his Pyrrhonian visions, as peaceable as they were destructive.
@@ -936,7 +932,7 @@ Speaking haughtily through his nose, and braying like a dromedary, he extended t
 
 他已站起身来，迎向来客。那是个看着像舞台情人的角色，下巴刮得铁青，像教士，又像美国佬；头昂得极高，灰色燕尾服裹着滚圆的身躯，襟上挂着那枚玫瑰形勋章——我们的英雄和我们的仆役，戴的是同一种。老先生喜滋滋地忙不迭替两人引见：「阿热诺·克莱朗博先生——亚森特·蒙谢里（Hyacinth Monchéri）先生」，又问国务次长大人屈尊光临，有何贵干。次长大人对于老学者的奉承迎接丝毫不以为异，在扶手椅里安顿下来，摆出一副居高临下的亲热架势——他凌驾于这两位法兰西文坛代表之上的地位，正配得上这份架势。他代表着国家。
 
-他鼻孔朝天，傲然发言，嗓音像单峰驼一般嘶鸣，向佩罗坦转达了部长的邀请：请他主持一场庄严的竞技——十国参战知识分子的大会，地点在索邦（Sorbonne）的大阶梯教室——他称之为「声讨大会」。佩罗坦欣然应允，并表示荣宠之感，难以承受。他在这位领有政府执照的无知者面前那副奴颜婢膝，同几分钟前的大胆言论形成惊人的对照；克莱朗博颇觉错愕，想起了那位*Graeculus*。
+他鼻孔朝天，傲然发言，嗓音像单峰驼一般嘶鸣，向佩罗坦转达了部长的邀请：请他主持一场庄严的竞技——十国参战知识分子的大会，地点在索邦（Sorbonne）的大阶梯教室——他称之为「声讨大会」。佩罗坦欣然应允，并表示荣宠之感，难以承受。他在这位领有政府执照的无知者面前那副奴颜婢膝，同几分钟前的大胆言论形成惊人的对照；克莱朗博颇觉错愕，想起了那位小希腊人（*Graeculus*）。
 
 ===Original===
 Mr. “Chéri” walked out with his head in the air, like an ass in a sacred procession, accompanied by Perrotin to the very threshold, and when the friends were once more alone, Clerambault would have liked to resume the conversation, but he could not conceal that he was a little chilled by what had passed. He asked Perrotin if he meant to state in public the opinions he had just professed, and Perrotin refused, naturally, laughing at his friend’s simplicity. What is more, he cautioned him affectionately against proclaiming such ideas from the housetops. Clerambault was vexed and disputed the point, but in order to make the situation clear to him, and with the utmost frankness, Perrotin described his surroundings, the great minds of the higher University, which he represented officially: historians, philosophers, professors of rhetoric. He spoke of them politely but with a deep half-concealed contempt, and a touch of personal bitterness; for in spite of his prudence, the less intelligent of his colleagues looked on him with suspicion; he was too clever. He said he was like an old blind man’s dog in a pack of barking curs; forced to do as they did and bark at the passersby.
@@ -1034,7 +1030,7 @@ How guard against this danger? Shall we stifle thought, uproot living ideas? Tha
 
 思想啊！从我们积年的本能那腐殖土里开出的一朵畸形而壮丽的花！……说实话，你是一种穿透人、浸透人的元素，可你并非从人身上长出；你的源头在人之外，你的力量也大于人的力量。我们的感官同我们的需要配合得尚算妥帖，我们的思想却不然：它四处漫溢，使我们发狂。我们人类中能在这股洪流上掌稳自己之舵的，寥寥无几；绝大多数都被席卷而去，听天由命。思想的伟力不在人的掌控之下；人力图使它为自己所用，而他最大的危险，正在于相信它已为自己所用；他就像一个摆弄炸药的孩子；这些庞大的机器，同他一双弱手派给它们的用场之间，全无比例可言。有时，它们会一齐炸开。……
 
-如何提防这危险？难道扼杀思想、铲除活的观念么？那无异于阉割人的头脑，丧失他生活的首要动力；然而，他心智的白兰地里终究掺着毒药，这毒药尤其可怕，因为它以掺假的药剂的形式，在群众中四处散发。……醒醒吧，人，醒醒酒！四面看看；把观念抖落。从你自己的思想里解放出来，学会驾驭你那些巨大的幻影——它们正在狂怒中自相吞噬。……头一件事，是把那几位大女神——祖国、自由、公道——名字上的大写字幕摘掉。从奥林波斯山下来，到马槽里来吧；不要佩饰，不要兵器，只带着你的美和我们的爱来。……我不认识什么正义之神、自由之神；我只认识我的兄弟——人，和他的行为，有时正当，有时不正当；我还认识诸民族，个个向往着真正的自由，却个个被剥夺了自由，个个都在或多或少的压迫面前屈从。
+如何提防这危险？难道扼杀思想、铲除活的观念么？那无异于阉割人的头脑，丧失他生活的首要动力；然而，他心智的白兰地里终究掺着毒药，这毒药尤其可怕，因为它以掺假的药剂的形式，在群众中四处散发。……醒醒吧，人，醒醒酒！四面看看；把观念抖落。从你自己的思想里解放出来，学会驾驭你那些巨大的幻影——它们正在狂怒中自相吞噬。……头一件事，是把那几位大女神——祖国、自由、公道——名字上的大写字母摘掉。从奥林波斯山下来，到马槽里来吧；不要佩饰，不要兵器，只带着你的美和我们的爱来。……我不认识什么正义之神、自由之神；我只认识我的兄弟——人，和他的行为，有时正当，有时不正当；我还认识诸民族，个个向往着真正的自由，却个个被剥夺了自由，个个都在或多或少的压迫面前屈从。
 
 ===Original===
 The sight of this world in a fever-fit would have filled a sage with the desire to withdraw until the attack was over; but Clerambault was not a sage. He knew this, and he also knew that it was vain to speak; but none the less he felt that he must, that he should end by speaking. He wished to delay the dangerous moment, and his timidity, which shrank from single combat with the world, sought about him for a companion in thought. The fight would not be so hard if there were two or three together.
@@ -1086,7 +1082,7 @@ In the great flock of those ruminating souls who fed on the past, the group of b
 
 有些人受的苦少些；但这些市民身上几乎共同的一点，是他们对往昔伟大口号的崇敬：「救国委员会」「祖国在危急中」「普鲁塔克」《名人传》（De Viris）「贺拉斯」——要他们用今天的眼睛看现在，似乎是不可能的事；也许他们根本就没有眼睛。在自家那一小圈事务之外，我们这些贫血的市民，年过三十之后，还有几个能自己思考？这念头他们压根不会有；他们的思想同他们的口粮一样，是配给送上门的，还更便宜些：一天一两个铜子，从报纸上取货。比较有头脑的，到书里找思想，却懒得再费神到生活里去找，还以为这一本是那一面的镜子。他们像未老先衰的人，四肢僵硬了，头脑石化了。
 
-在以过去为食的反刍灵魂这一大群里，把信仰钉在法兰西大革命上的那伙迷信者，一眼便可认出。从前，在落后的市民眼里，他们还算是煽动家——大约在 5 月 16 日危机前后，或稍晚一些。他们像上了年纪、变得迟钝安分的五旬之人，骄傲地回首当年的狂放，靠逝去岁月的旧情绪过活。镜子若照不出他们的变化，世界却已在他们四周变了样，而他们毫无察觉，还在照着老样式临摹。这是一种奇怪的模仿本能，一种头脑的奴役：死死被过去的某一点催眠住，而不去追赶普罗透斯变幻的行踪——那变化的人生。捡起小蛇早已蜕下的旧皮，还想把它重新缝起来。这些迂腐的旧革命崇拜者，相信未来的革命也会照老图纸进行。他们不愿看见：新的自由自有一副自己的步态，会一跃跨过它的九旬老祖母当年气喘吁吁止步的栏障。青年人从他们身旁扬长而过、对他们大不敬，也远比被他们抛在后面的老人怨毒地狂吠更让他们恼火；这原是自然之理：这些年轻人叫他们觉出了自己的年纪，于是轮到他们狂吠了。
+在以过去为食的反刍灵魂这一大群里，把信仰钉在法兰西大革命上的那伙迷信者，一眼便可认出。从前，在落后的市民眼里，他们还算是煽动家——大约在 5 月 16 日危机前后，或稍晚一些。他们像上了年纪、变得迟钝安分的五旬之人，骄傲地回首当年的狂放，靠逝去岁月的旧情绪过活。镜子若照不出他们的变化，世界却已在他们四周变了样，而他们毫无察觉，还在照着老样式临摹。这是一种奇怪的模仿本能，一种头脑的奴役：死死被过去的某一点催眠住，而不去追赶普罗透斯变幻的行踪——那变化的人生。捡起小蛇早已蜕下的旧皮，还想把它重新缝起来。这些迂腐的旧革命崇拜者，相信未来的革命也会照老图纸进行。他们不愿看见：新的自由自有一副自己的步态，会一跃跨过它那九三年（1793年）的老祖母当年气喘吁吁止步的栏障。青年人从他们身旁扬长而过、对他们大不敬，也远比被他们抛在后面的老人怨毒地狂吠更让他们恼火；这原是自然之理：这些年轻人叫他们觉出了自己的年纪，于是轮到他们狂吠了。
 
 ===Original===
 So it ever shall be; as they grow older there are very few men willing to let life take its own course, and who are generous enough to look at the future through the eyes of their juniors, as their own sight grows dim. The greater number of those who loved liberty in their youth, want to make a case of it now for the new broods, because they can no longer fly themselves.
@@ -1101,8 +1097,6 @@ Clerambault knew several of these fanatics, but there was no point in discussing
 信奉民族革命教门的人——丹东派也好，罗伯斯庇尔派也好——是今日国际主义最凶恶的敌人；尽管他们内部也并非总是融洽，丹东的信徒同罗伯斯庇尔的信徒，中间隔着断头台的阴影，还互相以异端相诟，发出最狠毒的威胁。但有一点他们完全一致：凡不相信自由是从炮口里射出来的，凡胆敢对暴力怀有同样的憎恶——无论它出自凯撒、民众，还是他们的爪牙，甚至假借公道与自由自身的名义——他们一律判处毁灭。面具任凭怎样更换，底下那张脸总是一样的。
 
 这类狂热分子，克莱朗博也认识几个；但同他们争论战争中公道或其赝品是否只在一方，毫无意义——这同跟摩尼教徒辩论宗教裁判所一样明智。世俗宗教自有其大神学院和秘密结社，趾高气扬地把教义宝库存放在那里。凡背离者，一律革出教门——直到他自己也归于过去，那时他成了神，往后便可以革别人的教门了。
-
----
 
 ===Original===
 If Clerambault was not tempted to convert these hardened intellectuals with their stiff helmet of truth, he knew others who had not the same proud certainty; far from it. Those who sinned rather through softness and pure dilettantism﻿—Arsène Asselin was one of these, an amiable Parisian, unmarried, a man of the world, clever and sceptical; and as much shocked by a defect in sentiment as in expression. How could he like extremes of thought, which are the cultures in which the germs of war develop? His critical and sarcastic spirit inclined him towards doubt; so there was no reason why he should not have understood Clerambault’s point of view, and he came within an ace of doing so. His choice depended on some fortuitous circumstances, but from the moment that he turned his face in the other direction, it was impossible for him to go back; and the more he stuck in the mud, the more obstinate he grew. French self-respect cannot bear to admit its mistakes; it would rather die in defence of them.﻿ ﻿… But French or not, how many are there in the world who would have the strength of mind to say: “I have made a mistake, we must begin all over again.” Better deny the evidence﻿ ﻿… “To the bitter end”﻿ ﻿… And then break down.
@@ -1134,15 +1128,11 @@ The pleasure with which he listened to Clerambault’s mea culpa may be imagined
 
 他听克莱朗博自陈罪愆时的那点快意，可想而知；可效果出人意料。米尼翁本已心神不宁，此刻便冲着克莱朗博发作——对方的自责，句句像戳着他——竟拿他当敌人对待。后来，对这个活生生的良心悔恨，骂得最凶的，再没有人比得上米尼翁了。
 
----
-
 ===Original===
 There were some politicians who would have understood Clerambault better, for they knew as much as he did and perhaps more; but it did not keep them awake at night. They had been used to mental trickery ever since they cut their first teeth, and were expert at *combinazione*; they had the illusion of serving their party, cheaply gained by a few compromises here and there!﻿ ﻿… To think and walk straightforwardly was the one thing impossible to these flabby shufflers, who backed, or advanced in spirals, who dragged their banner in the mud, by way of assuring its triumph, and who, to reach the Capitol, would have crawled up the steps on their stomachs.
 ===Chinese===
 
-也有些政客，本可以更理解克莱朗博，因为他知道的他们都知道，也许还更多；可这并不至于叫他们夜里睡不着。打换牙的时候起，他们就惯于心智上的弄鬼，个个是*combinazione*（权术交易）的行家；他们怀着为党派效劳的幻觉——这幻觉花不了几个钱，东妥协一下西妥协一下就到手了！……直着思考、直着走路，是这帮松松垮垮的滑步者唯一不会的事：他们倒退着走，或者盘旋着前进；把旗帜拖进泥里，以保证它的胜利；要上卡皮托利山，他们肯肚皮贴着台阶爬上去。
-
----
+也有些政客，本可以更理解克莱朗博，因为他知道的他们都知道，也许还更多；可这并不至于叫他们夜里睡不着。打换牙的时候起，他们就惯于心智上的弄鬼，个个是权术交易（*combinazione*）的行家；他们怀着为党派效劳的幻觉——这幻觉花不了几个钱，东妥协一下西妥协一下就到手了！……直着思考、直着走路，是这帮松松垮垮的滑步者唯一不会的事：他们倒退着走，或者盘旋着前进；把旗帜拖进泥里，以保证它的胜利；要上卡皮托利山，他们肯肚皮贴着台阶爬上去。
 
 ===Original===
 Here and there some clear-sighted spirits were hidden, but they were easier to guess at than to see; they were melancholy glowworms who had put out their lanterns in their fright, so that not a gleam was visible. They certainly had no faith in the war, but neither did they believe in anything against it;﻿—fatalists, pessimists all.
@@ -1162,7 +1152,7 @@ If everyone is trying to escape from himself, it is clear, that a man will run f
 
 克莱朗博试着同这些人一个一个谈，却发现处处撞在同一堵隐蔽的、半是无意识的抵抗上。他们武装着一种「不愿听」的意志——说得再准些，一种了不起的「不-意志」。他们的头脑对相反论证之无动于衷，好比鸭毛之于水。人这种生物，为着自身的安适，天生佩有一件法宝：不想看、不想听的时候，就能让自己又瞎又聋；偶尔捡起一件碍事的东西，赶紧一撒手，还得尽快忘掉。无论哪一国，有多少公民知道战争责任应由各方分担的真相，知道他们的政客扮演的不祥角色——这些政客自己受了骗，却装出一无所知的样子，而且装得极像！
 
-既然人人都在逃避自己，那么碰上一个像克莱朗博这样要帮他找回自己的人，自然逃得更快。这些聪明的、严肃的、可敬的人，为了躲开自己的良心，竟不惮使用女人或撒娇的孩子那点小手腕：他们生怕一场讨论动摇了自己，便死死抓住克莱朗博说漏的第一句生硬话，把它从上下文里撕出来，必要时再加些打扮，然后提高嗓门、瞪圆眼睛，装出一副义愤填膺——装到后来，义愤竟成了真的。哪怕证据摆在面前，他们照样*mordicus*（死硬地）一口咬定；实在不得不认账了，便夺门而去，把门摔得震天响：「这个我再也受不了啦！」可是两天，或者十天之后，他们又回来了，重新拾起话头，好像什么事也不曾发生。
+既然人人都在逃避自己，那么碰上一个像克莱朗博这样要帮他找回自己的人，自然逃得更快。这些聪明的、严肃的、可敬的人，为了躲开自己的良心，竟不惮使用女人或撒娇的孩子那点小手腕：他们生怕一场讨论动摇了自己，便死死抓住克莱朗博说漏的第一句生硬话，把它从上下文里撕出来，必要时再加些打扮，然后提高嗓门、瞪圆眼睛，装出一副义愤填膺——装到后来，义愤竟成了真的。哪怕证据摆在面前，他们照样死硬地（*mordicus*）一口咬定；实在不得不认账了，便夺门而去，把门摔得震天响：「这个我再也受不了啦！」可是两天，或者十天之后，他们又回来了，重新拾起话头，好像什么事也不曾发生。
 
 ===Original===
 Some treacherous ones provoked Clerambault to say more than he intended, and having gained their point, exploded with rage. But even the most good-natured told him that he lacked good sense﻿—“good,” of course, meaning “my way of thinking.”
@@ -1194,7 +1184,7 @@ When they saw that persuasion had no effect on Clerambault, they unmasked their 
 “The Republic or death,” said Clerambault ironically. “And this is a free country? Free, yes, because there have always been, and always will be some souls like mine, which refuse to bend to a yoke which their conscience disavows. We are become a nation of tyrants. There was no great advantage in taking the Bastille. In the old days one ran the risk of perpetual imprisonment if one made so bold as to differ from the Prince﻿—the fagot, if you did not agree with the Church; but now you must think with forty millions of men and follow them in their frantic contradictions. One day you must scream: ‘Down with England!’ Tomorrow it will be: ‘Down with Germany!’ and the next day it may be the turn of Italy; and da capo in a week or two. Today we acclaim a man or an idea, tomorrow we shall insult him; and anyone who refuses risks dishonour﻿—or a pistol bullet. This is the most ignoble and shameful servitude of all!﻿ ﻿… By what right do a hundred, a thousand, one or forty millions of men, demand that I shall renounce my soul? Each of them has one, like mine. Forty millions of souls together often make only one, which has denied itself forty millions of times.﻿ ﻿… I think what I think. Go you and do likewise. The living truth can be reborn only from the equilibrium of opposing thoughts. To make the citizen respect the city, it must be reciprocal; each has his soul. It is his right and his first duty is to be true to it.﻿ ﻿… I have no illusions, and in this world of prey I do not attribute an exaggerated importance to my own conscience, but however small we may be or little we may do, we must exist. We are all liable to err, but deceived or not, a man should be sincere; an honest mistake is not a lie, but a stage on the road to truth. The real lie is to fear the truth and try to stifle it. Even if you were a thousand times right, if you resort to force to crush a sincere mistake, you commit the most odious crime against reason itself. If reason is persecutor, and error persecuted, I am for the victim, for error has rights as well as truth.﻿ ﻿… Truth﻿—the real truth, is to be always seeking what is true, and to respect the efforts of those who suffer in the pursuit. If you insult a man who is striving to hew out his path, if you persecute him who wishes, and perhaps fails, to find less inhuman roads for human progress, you make a martyr of him. Your way is the best, the only one, you say? Follow it then, and let me follow mine. I do not oblige you to come with me, so why are you angry? Are you afraid lest I should prove to be in the right?”
 ===Chinese===
 
-「不自由，毋宁死——如今该说：不服从共和国，毋宁死了，」克莱朗博讥诮道。「这就是自由的国度？自由，是的，因为总有过、也总会有一些像我这样的灵魂，不肯向自己的良心所否认的枷锁低头。我们已经变成了一个暴君的民族。攻占巴士底狱，好处实在有限。从前，谁斗胆同亲王见解相左，便有终身监禁之虞；同教会不合，便有火刑伺候；如今呢，你必须同四千万人一起思考，跟着他们在癫狂的自相矛盾里打转。今天你得尖叫「打倒英国！」明天换成「打倒德国！」后天说不定轮到意大利；一两个星期之后，再从头来过。今天我们欢呼一个人、一种思想，明天我们就侮辱他；谁不肯跟着干，谁就冒身败名裂之险——或者吃一颗手枪子弹。这是最卑鄙、最可耻的奴役！……一百人、一千人、一百万人、四千万人，凭什么权利要求我放弃我的灵魂？他们每人都各有一个，同我的一样。四千万个灵魂合在一起，往往只成一个——一个把自己否认了四千万次的灵魂。……我想我所想的。你们也去想你们的。活的真理，只能从对立思想的平衡中再生。要公民尊重城邦，就得有来有往；各人有各人的灵魂。这是他的权利，忠于灵魂是他的第一义务。……我不存幻想；在这弱肉强食的世界上，我不夸大自己良心的分量；可是不论我们多么渺小、所能做的多么微薄，我们总得存在。人人都可能出错；但无论受骗与否，人应当真诚；一个老实的错误不是谎言，而是通往真理路上的一个台阶。真正的谎言，是惧怕真理、扼杀真理。哪怕你对一千次，只要你诉诸强力去镇压一个真诚的错误，你就对理性本身犯下了最可憎的罪。倘若理性成了迫害者，谬误成了受迫害者，我站在受害者一边——因为谬误也同真理一样，有它的权利。……真理——真正的真理，就是永远寻求真之所在，并敬重那些在这寻求中受苦的人的努力。你侮辱一个正在奋力开出自己道路的人，你迫害一个想要——也许未能——为人类的进步找到较少残忍之路的人，你就把他造成了殉道者。你说你的路最好，是唯一的路？那就走你的路，让我走我的。我并不强迫你同路，你又何必动怒？莫非你怕的，正是万一我对了呢？」
+「不自由，毋宁死——如今该说：不服从共和国，毋宁死了，」克莱朗博讥诮道。「这就是自由的国度？自由，是的，因为总有过、也总会有一些像我这样的灵魂，不肯向自己的良心所否认的枷锁低头。我们已经变成了一个暴君的民族。攻占巴士底狱，好处实在有限。从前，谁斗胆同亲王见解相左，便有终身监禁之虞；同教会不合，便有火刑伺候；如今呢，你必须同四千万人一起思考，跟着他们在癫狂的自相矛盾里打转。今天你得尖叫『打倒英国！』明天换成『打倒德国！』后天说不定轮到意大利；一两个星期之后，再从头来过。今天我们欢呼一个人、一种思想，明天我们就侮辱他；谁不肯跟着干，谁就冒身败名裂之险——或者吃一颗手枪子弹。这是最卑鄙、最可耻的奴役！……一百人、一千人、一百万人、四千万人，凭什么权利要求我放弃我的灵魂？他们每人都各有一个，同我的一样。四千万个灵魂合在一起，往往只成一个——一个把自己否认了四千万次的灵魂。……我想我所想的。你们也去想你们的。活的真理，只能从对立思想的平衡中再生。要公民尊重城邦，就得有来有往；各人有各人的灵魂。这是他的权利，忠于灵魂是他的第一义务。……我不存幻想；在这弱肉强食的世界上，我不夸大自己良心的分量；可是不论我们多么渺小、所能做的多么微薄，我们总得存在。人人都可能出错；但无论受骗与否，人应当真诚；一个老实的错误不是谎言，而是通往真理路上的一个台阶。真正的谎言，是惧怕真理、扼杀真理。哪怕你对一千次，只要你诉诸强力去镇压一个真诚的错误，你就对理性本身犯下了最可憎的罪。倘若理性成了迫害者，谬误成了受迫害者，我站在受害者一边——因为谬误也同真理一样，有它的权利。……真理——真正的真理，就是永远寻求真之所在，并敬重那些在这寻求中受苦的人的努力。你侮辱一个正在奋力开出自己道路的人，你迫害一个想要——也许未能——为人类的进步找到较少残忍之路的人，你就把他造成了殉道者。你说你的路最好，是唯一的路？那就走你的路，让我走我的。我并不强迫你同路，你又何必动怒？莫非你怕的，正是万一我对了呢？」
 
 ===Original===
 The impression left on Clerambault’s mind by his last interview with Perrotin, was one of sadness and pity; but on the whole he decided to go again to see him, having by now arrived at a better understanding of his ironical and prudent attitude towards the world. If he had retained but small esteem for Perrotin’s character, on the other hand the great intelligence of the old scholar continued to command his highest admiration; he still saw in him a guide towards the light.
@@ -1236,7 +1226,7 @@ Clerambault related to him all that he had done, and the result. He realised tha
 “Truth, my poor friend! No, don’t look at me like that, I shall not follow Pilate’s example, and ask: What is Truth? Like you, and longer than you perhaps, I have loved her. But Truth, my dear Sir, is higher than you, than I, than all those that ever have, or ever will inhabit the earth. We may believe that we obey the Great Goddess, but in fact we serve only the *di minores*, the saints in the side chapels, alternately adored and neglected by the crowd. The one in honour of whom men are now killing and mutilating themselves in a corybantic frenzy, can evidently be no longer yours nor mine. The ideal of the Country is a god, great and cruel, who will leave to the future the image of a sort of bugaboo Cronos, or of his Olympian son whom Christ superseded. Your ideal of humanity is the highest rung of the ladder, the announcement of the new god﻿—who will be dethroned later on by one higher still, who will embrace more of the universe. The ideal and life never cease to evolve, and this continual advance forms the genuine interest of the world to the liberal mind; but if the mind can constantly rise without rest or interruption, in the world of fact progress is made step by step, and a scant few inches are gained in the whole of a lifetime. Humanity limps along, and your mistake, the only one, is that you are two or three days’ journey ahead of it, but﻿—perhaps with good reason﻿—that is one of the mistakes most difficult to forgive. When an ideal, like that of Country, begins to age with the form of society to which it is strongly bound, the slightest attack makes it ferocious, and it will blaze out furiously in its exasperation. The reason is that it has already begun to doubt itself. Do not deceive yourself; these millions of men who are slaughtering each other now in the name of patriotism, have no longer the early enthusiasm of 1792, or 1813, even though there is more noise and ruin today. Many of those who die, and those who send them to their death, feel in their hearts the horrible touch of doubt; but entangled as they are, too weak to escape, or even to imagine a way of salvation, they proclaim their injured faith with a kind of despair, and throw themselves blindly into the abyss. They would like to throw in also those who first raised doubts in them by words or actions. To wish to destroy the dream of those who are dying for its sake, is to wish to kill twice over.”
 ===Chinese===
 
-「真理，我可怜的朋友！不，别那样看着我；我不会学彼拉多，问一句：何谓真理？同您一样——也许比您更久——我爱过她。可是真理，我亲爱的先生，比您高，比我高，比古往今来、并将生活于世上的所有人都高。我们自以为供奉的是大神，实际上我们伺候的只是那些*di minores*（小神），是偏殿里的圣徒，被人群时而膜拜、时而冷落。如今人们为之如痴如狂、自相残杀、自相肢解的那一位，显然早已不是您的神，也不是我的神。祖国的理想是一位神，伟大而残酷，他将留给后世一个妖怪般的克罗诺斯的形象，或者他那位被基督取代了的奥林波斯之子的形象。您的人类理想是这架梯子最高的一级，是新神降世的预告——这位新神日后又将被更高的神废黜，那一位将拥抱更多的宇宙。理想与生命从不止息地演进；在自由的心灵看来，这不断的推进正是世界真正的意趣所在。然而，心智尽管可以不休不止、无间断地上升，在事实的世界里，进步却是一步一步走的，整整一生也只挣得寥寥几寸。人类是跛着脚走路的；您的错处——唯一的一处——在于您比它先行了两三天的路程；可是——这也许不无道理——这恰恰是最难宽恕的错处之一。当一个理想，比如祖国的理想，开始同它紧密依附的社会形态一起老化，最轻微的攻击也会使它变得凶残；它在恼怒中狂暴地喷发。原因就在于：它已经开始怀疑自己了。别自己骗自己；这几百万此刻以爱国之名互相屠戮的人，早已没有 1792 年或 1813 年那种早期的热忱了，尽管今日的喧嚣与废墟更甚于当年。许多垂死的人，和那些把他们送上死路的人，心里都已感到疑虑那可怕的触碰；可他们缠陷在内，软弱得无力脱身，甚至想象不出一条得救的路，于是带着一种绝望申说他们受辱的信仰，闭着眼睛跳进深渊。他们还想把那些最先用言语或行动在他们心里引起怀疑的人，也一并拉下去。想毁掉那些正为之而死的人的梦，就是想把他们再杀一次。」
+「真理，我可怜的朋友！不，别那样看着我；我不会学彼拉多，问一句：何谓真理？同您一样——也许比您更久——我爱过她。可是真理，我亲爱的先生，比您高，比我高，比古往今来、并将生活于世上的所有人都高。我们自以为供奉的是大神，实际上我们伺候的只是那些小神（*di minores*），是偏殿里的圣徒，被人群时而膜拜、时而冷落。如今人们为之如痴如狂、自相残杀、自相肢解的那一位，显然早已不是您的神，也不是我的神。祖国的理想是一位神，伟大而残酷，他将留给后世一个妖怪般的克罗诺斯的形象，或者他那位被基督取代了的奥林波斯之子的形象。您的人类理想是这架梯子最高的一级，是新神降世的预告——这位新神日后又将被更高的神废黜，那一位将拥抱更多的宇宙。理想与生命从不止息地演进；在自由的心灵看来，这不断的推进正是世界真正的意趣所在。然而，心智尽管可以不休不止、无间断地上升，在事实的世界里，进步却是一步一步走的，整整一生也只挣得寥寥几寸。人类是跛着脚走路的；您的错处——唯一的一处——在于您比它先行了两三天的路程；可是——这也许不无道理——这恰恰是最难宽恕的错处之一。当一个理想，比如祖国的理想，开始同它紧密依附的社会形态一起老化，最轻微的攻击也会使它变得凶残；它在恼怒中狂暴地喷发。原因就在于：它已经开始怀疑自己了。别自己骗自己；这几百万此刻以爱国之名互相屠戮的人，早已没有 1792 年或 1813 年那种早期的热忱了，尽管今日的喧嚣与废墟更甚于当年。许多垂死的人，和那些把他们送上死路的人，心里都已感到疑虑那可怕的触碰；可他们缠陷在内，软弱得无力脱身，甚至想象不出一条得救的路，于是带着一种绝望申说他们受辱的信仰，闭着眼睛跳进深渊。他们还想把那些最先用言语或行动在他们心里引起怀疑的人，也一并拉下去。想毁掉那些正为之而死的人的梦，就是想把他们再杀一次。」
 
 ===Original===
 Clerambault held out his hand to stop him:﻿—“Ah! you have no need to tell me that, and it tortures me. Do you think I am insensible to the pain of these poor souls whose faith I undermine? Respect the beliefs of others; offend not one of these little ones.﻿ ﻿… My God! what can I do? Help me to get out of this dilemma; shall I see wrong done, let men go to ruin﻿—or risk injuring them, wound their faith, draw hatred upon myself when I try to save them?﻿ ﻿… Show me the law!”
@@ -1256,7 +1246,7 @@ Clerambault held out his hand to stop him:﻿—“Ah! you have no need to tell 
 Perrotin sat quietly, his elbows on the arms of his chair, his hands folded over his Buddha-like belly. He twirled his thumbs, looking kindly at Clerambault, shook his head, and replied: “Your generous heart, and your artistic sensibilities urge you too far, my friend, but fortunately the world is not near its end. This is not the first time. And there will be many others. What is happening today is painful, certainly, but not in the least abnormal. War has never kept the earth from turning on its axis, nor prevented the evolution of life; it is even one of the forms of its evolution. Let an old scholar and philosopher oppose his calm inhumanity to your holy Man of Sorrows. In spite of all it may bring you some benefit. This struggle, this crisis which alarms you so much, is no more than a simple case of systole, a cosmic contraction, tumultuous, but regulated, like the folding of the earth crust accompanied by destructive earthquakes. Humanity is tightening. And war is its *seismos*. Yesterday, in all countries, provinces were at war with each other. Before that, in each province, cities fought together. Now that national unity has been reached, a larger unity develops. It is certainly regrettable that it should take place by violence, but that is the natural method. Of the explosive mixture of conflicting elements in conflict, a new chemical body will be born. Will it be in the East, or in Europe? I cannot tell; but surely what results will have new properties, more valuable than its parts. The end is not yet. The war of which we are now witnesses is magnificent﻿ ﻿… (I beg your pardon; I mean magnificent to the mind, where suffering does not exist)﻿ ﻿… Greater, finer conflicts still are preparing. These poor childish peoples who imagine that they can disturb the peace of eternity with their cannon shots!﻿ ﻿… The whole universe must first pass through the retort. We shall have a war between the two Americas, one between the New World and the Yellow Continent, then the conquerors and the rest of the world.﻿ ﻿… That is enough to fill up a few centuries. And I may not have seen all, my eyes are not very good. Naturally each of these shocks will lead to social struggles.
 ===Chinese===
 
-佩罗坦安静地坐着，两肘搭在扶手上，十指交叠，护着他那罗汉般的肚子。他转着大拇指，和气地望着克莱朗博，摇了摇头，答道：「您那颗慷慨的心、您那艺术家的敏感，把您催得太远了，我的朋友；所幸世界离它的末日还远着呢。这不是头一回。往后也还多着呢。今日发生的事固然痛苦，却毫不反常。战争从来不曾妨碍地球绕轴自转，也不曾阻挠生命的演化；它甚至是演化的一种形式。让一个老学者、老哲学家，把他平静的非人道，来对抗您那位神圣的忧患之子吧。尽管如此，它或许还能给您带来一点好处。这场斗争，这场让您如此惊惶的危机，不过是一次单纯的心脏收缩：一次宇宙性的收拢，喧腾，却有节律，好比地壳的褶皱，伴随着毁灭性的地震。人类正在收紧。战争就是它的*seismos*（震动）。昨天，各国之内省与省交战；再往前，各省之内城与城交战。如今民族的统一既已达成，一个更大的统一正在生成。这统一竟以暴力实现，诚然可惜；但暴力本是天然的方法。冲突诸元素那爆炸性的混合物相激相荡，一个新的化学体将从中诞生。它将降生在东方，还是在欧洲？我说不上来；但产物必定具有新的性质，比它的各部分更可贵。结局还没有到。我们此刻亲身见证的这场战争，真是壮丽……（恕我失言；我是说，对心智而言壮丽——在心智那里，痛苦并不存在）……更宏大、更精妙的冲突还在酝酿。这些孩子气的可怜民族，以为凭几声炮响就能搅扰永恒的安宁！……整个宇宙必须先从曲颈瓶里过一遍。我们将看到两个美洲之间一战，新世界与黄种大陆之间一战，然后是征服者与世界上其余的人一战。……这足以填满几个世纪。而且我未必看得全，我的眼睛不太好了。自然，这每一次震荡，都将引出一连串社会的斗争。
+佩罗坦安静地坐着，两肘搭在扶手上，十指交叠，护着他那佛陀般的肚子。他转着大拇指，和气地望着克莱朗博，摇了摇头，答道：「您那颗慷慨的心、您那艺术家的敏感，把您催得太远了，我的朋友；所幸世界离它的末日还远着呢。这不是头一回。往后也还多着呢。今日发生的事固然痛苦，却毫不反常。战争从来不曾妨碍地球绕轴自转，也不曾阻挠生命的演化；它甚至是演化的一种形式。让一个老学者、老哲学家，把他平静的非人道，来对抗您那位神圣的忧患之子吧。尽管如此，它或许还能给您带来一点好处。这场斗争，这场让您如此惊惶的危机，不过是一次单纯的心脏收缩：一次宇宙性的收拢，喧腾，却有节律，好比地壳的褶皱，伴随着毁灭性的地震。人类正在收紧。战争就是它的震动（*seismos*）。昨天，各国之内省与省交战；再往前，各省之内城与城交战。如今民族的统一既已达成，一个更大的统一正在生成。这统一竟以暴力实现，诚然可惜；但暴力本是天然的方法。冲突诸元素那爆炸性的混合物相激相荡，一个新的化学体将从中诞生。它将降生在东方，还是在欧洲？我说不上来；但产物必定具有新的性质，比它的各部分更可贵。结局还没有到。我们此刻亲身见证的这场战争，真是壮丽……（恕我失言；我是说，对心智而言壮丽——在心智那里，痛苦并不存在）……更宏大、更精妙的冲突还在酝酿。这些孩子气的可怜民族，以为凭几声炮响就能搅扰永恒的安宁！……整个宇宙必须先从曲颈瓶里过一遍。我们将看到两个美洲之间一战，新世界与黄种大陆之间一战，然后是征服者与世界上其余的人一战。……这足以填满几个世纪。而且我未必看得全，我的眼睛不太好了。自然，这每一次震荡，都将引出一连串社会的斗争。
 
 ===Original===
 “It will all be accomplished in about a dozen centuries. (I am rather inclined to think that it will be more rapid than it seems by comparison with the past, for the movement becomes accelerated as it proceeds.) No doubt we shall arrive at a rather impoverished synthesis, for many constituent elements, some good, some bad, will be destroyed in the process, the one being too delicate to resist the hostile environment, the other injurious and impossible to assimilate. Then we shall have the celebrated United States of the whole world; and this union will be all the more solid, because, as is probable, man will be menaced by a common danger. The canals of Mars, the drying-up or cooling-off of the planet, some mysterious plague, the pendulum of Poe, in short, the vision of an inevitable death overwhelming the human race.﻿ ﻿… There will be great things to behold! The Genius of the race, stretched to the uttermost, in its last agonies.
@@ -1264,7 +1254,7 @@ Perrotin sat quietly, his elbows on the arms of his chair, his hands folded over
 “There will be, on the other hand, very little liberty; human multiplicity when near its end will fuse itself into a Unity of Will. Do we not see the beginnings already? Thus, without abrupt mutations, will be effected the reintegration of the complex in the one, of old Empedocles’ Hatred in Love.”
 ===Chinese===
 
-「这一切大约在一二十个世纪内完成。（我倒倾向于认为，同过去比较起来，它会显得更快，因为运动是越走越加速的。）无疑，我们达到的将是一个相当贫乏的综合体：许多构成元素，善的恶的，都将在过程中被消灭——前者太娇嫩，经不起敌对的环境；后者有害，无法同化。那时我们将迎来那赫赫有名的全世界合众国；而这联盟将格外坚固，因为人类多半将面临一个共同的危险：火星的运河，行星的干涸或冷却，某种神秘的瘟疫，爱伦·坡的钟摆——总之，一种无可逃避的死亡压向人类种族的幻象。……那将有壮观可看！种族的天才绷到极限，作它最后的挣扎。
+「这一切大约在十二个世纪内完成。（我倒倾向于认为，同过去比较起来，它会显得更快，因为运动是越走越加速的。）无疑，我们达到的将是一个相当贫乏的综合体：许多构成元素，善的恶的，都将在过程中被消灭——前者太娇嫩，经不起敌对的环境；后者有害，无法同化。那时我们将迎来那赫赫有名的全世界合众国；而这联盟将格外坚固，因为人类多半将面临一个共同的危险：火星的运河，行星的干涸或冷却，某种神秘的瘟疫，爱伦·坡的钟摆——总之，一种无可逃避的死亡压向人类种族的幻象。……那将有壮观可看！种族的天才绷到极限，作它最后的挣扎。
 
 「另一方面，自由将所剩无几；人类的繁多临到尽头，便熔铸成一个意志的统一。我们不已经看到它的端倪了么？就这样，不经过突变的断裂，繁多将复归于一，老恩培多克勒（Empedocles）的『争』将复归于『爱』。」
 
@@ -1402,7 +1392,7 @@ Clerambault was dismayed to find himself stabbed by what he had believed to be a
 ===Chinese===
 几个星期过去了，克莱朗博正酝酿一次新的发表，一天早晨，莱奥·卡米吵吵嚷嚷地闯进他的房间。他气得脸色发青，带着最悲怆的神情，把一份报纸举到克莱朗博眼前：
 
-「看这个！」他命令道，随即站到内兄背后，看着他读，一面接着说：
+「看这个！」他命令道，随即站到姐夫背后，看着他读，一面接着说：
 
 「这鬼东西是什么意思？」
 
@@ -1440,7 +1430,7 @@ Clerambault tried to calm his brother-in-law, begging him not to judge until he 
 
 卡米等不及这句话说完，就嚎了起来：「你写了这样的东西！……你，像你这样的一个人！」
 
-克莱朗博想安抚这位内兄，恳求他先别下断语，等了解全部再说；可卡米只会嚷嚷，骂他疯了，尖声喊道：「那些什么什么我统统不管。你写了反对战争、反对祖国的东西没有？是，还是不是？」
+克莱朗博想安抚这位内弟，恳求他先别下断语，等了解全部再说；可卡米只会嚷嚷，骂他疯了，尖声喊道：「那些什么什么我统统不管。你写了反对战争、反对祖国的东西没有？是，还是不是？」
 
 ===Original===
 “I wrote that war is a crime, and that all countries are stained by it.﻿ ﻿…”
@@ -1562,7 +1552,7 @@ Unhappily it was the voice of one of his oldest friends, the author Octave Berti
 ===Chinese===
 这一场辱骂式的攻击并非仅有的一次；铃铛一旦系上了猫脖子，就再也响个不停。不过，这阵喧嚣本会淹没在总体的乱哄哄里，若不是有一个执拗的声音，领着那支针对克莱朗博的恶毒大合唱。
 
-不幸的是，这声音出自他最老的一位朋友、作家奥克塔夫·贝尔坦（Octave Bertin）之口；他们是亨利四世中学（Lycée Henri IV）的同学。贝尔坦是个小个子巴黎人，机敏、优雅、早熟；他欣然接纳了那个刚从外省来的大个子青年笨拙而热切的亲近——此人身心都还粗手粗脚，衣裳总嫌短小，罩不住长长的胳膊腿，一身天真、淳朴、无知，加上糟糕的品味，说话总是用力过猛，兴致四溢，却能迸出最别出心裁的妙语和惊人的形象。这一切都没有逃过小贝尔坦那双尖刻促狭的眼睛；克莱朗博的荒唐和心灵的宝藏，他都看在眼里；掂量一番之后，他决定同这个人交个朋友。克莱朗博那份不掺假的爱慕，对这个决定也不无功。有好几年，他们互相分享着青年时代过剩的思想。两人都梦想当艺术家；他们把自己的文学试作念给对方听，进行没完没了的讨论，而在讨论中贝尔坦总是占上风。他干什么都爱抢先。克莱朗博从没想过要争这份高下；谁若否认这一点，他倒更可能用拳头来说服谁。他张着嘴，钦佩地望着这位光彩照人的朋友——他仿佛不费力气就囊括了学校的全部奖赏，老师们也认为他注定要荣获最高的荣誉——当然是官方的和学院的荣誉。
+不幸的是，这声音出自他最老的一位朋友、作家奥克塔夫·贝尔坦（Octave Bertin）之口；他们是亨利四世中学（Lycée Henri IV）的同学。贝尔坦是个小个子巴黎人，机敏、优雅、早熟；他欣然接纳了那个刚从外省来的大个子青年笨拙而热切的亲近——此人身心都还粗手粗脚，衣裳总嫌短小，罩不住长长的胳膊腿，一身天真、淳朴、无知，加上糟糕的品味，说话总是用力过猛，兴致四溢，却能迸出最别出心裁的妙语和惊人的形象。这一切都没有逃过小贝尔坦那双尖刻促狭的眼睛；克莱朗博的荒唐和心灵的宝藏，他都看在眼里；掂量一番之后，他决定同这个人交个朋友。克莱朗博那份不掺假的爱慕，对这个决定也不无作用。有好几年，他们互相分享着青年时代过剩的思想。两人都梦想当艺术家；他们把自己的文学试作念给对方听，进行没完没了的讨论，而在讨论中贝尔坦总是占上风。他干什么都爱抢先。克莱朗博从没想过要争这份高下；谁若否认这一点，他倒更可能用拳头来说服谁。他张着嘴，钦佩地望着这位光彩照人的朋友——他仿佛不费力气就囊括了学校的全部奖赏，老师们也认为他注定要荣获最高的荣誉——当然是官方的和学院的荣誉。
 
 ===Original===
 Bertin was of the same mind as his teachers; he was in haste to succeed, and believed that the fruit of triumph has more flavour when one’s teeth are young enough to bite into it. He had scarcely left the University when he found means to publish in a great Parisian review a series of essays which immediately brought him to the notice of the general public. And without pausing to take breath, he produced one after another a novel in the style of d’Annunzio, a comedy in Rostand’s vein, a book on love, another on reforms in the Constitution, a study of Modernism, a monograph on Sarah Bernhardt, and, finally, the “Dialogues of the Living.” The sarcastic but measured spirit of this last work obtained for him the position of column writer on one of the leading dailies. Having thus entered journalism he stayed in the profession, and became one of the ornaments of the Paris of Letters, while Clerambault’s name was still unknown. The latter had been slow in gaining the mastery over his inward resources, and was so occupied in struggles with himself that he had no time for the conquest of the public. His first works, which were published with difficulty, were not read by more than a dozen people. It is only fair to Bertin to say that he was one of the dozen, and that he appreciated Clerambault’s talents. He was even ready to say so, when opportunity served, and as long as Clerambault was unknown, he took pleasure in defending him. It is true that he would sometimes add a friendly and patronising piece of advice to his praises, which, if Clerambault did not always follow, he received with the old affectionate respect.
@@ -1600,7 +1590,7 @@ Clerambault did his best to conceal the insults in the papers from his wife. Lik
 Women were particularly active in this patriotic reprobation. Clerambault’s appeal for reconciliation and pardon had no more violent opponents﻿—and it was the same everywhere. The tyranny of public opinion is an engine of oppression, invented by the modern State, and much more despotic than itself. In times of war certain women have proved its most ferocious instruments. Bertrand Russell cites the case of an unfortunate man, conductor on a tramway, married, with children, and honourably discharged from the army, who killed himself on account of the insults and persecutions of the women of Middlesex. In all countries, poor wretches like him have been pursued, crazed, driven to death, by these war-maddened Bacchantes. This ought not to surprise us; if we have not foreseen this madness, it is because we, like Clerambault hitherto, have lived on comfortable accepted opinions and idealisations. In spite of the efforts of woman to approximate the fallacious ideal imagined by man for his pleasure and tranquillity, the woman of the present day, weak, cutoff, trimmed into shape as she is, comes much closer than man to the primitive earth. She is at the source of our instincts, and more richly endowed with forces, which are neither moral nor immoral but simply animal. If love is her chief function, it is not the passion sublimated by reason but love in the raw state, splendidly blind, mingling selfishness and sacrifice, equally irresponsible, and both subservient to the deep purposes of the race. The tender, flowery embellishments with which the couple always try to veil the forces that affright them, are like arches of tropical vines over a rushing stream; their object is to deceive. Man could not bear life if his feeble soul saw the great forces, as they are, that carry him along.
 
 ===Chinese===
-克莱朗博极力不让妻子看见报上的那些侮辱。他像个想把坏成绩偷偷藏起的学童，守着邮班，好把那些惹祸的报纸扣下来；可到后来，它们的毒液仿佛把空气本身都毒化了。在社交界的朋友们中间，克莱朗博太太和罗西娜只得忍受许多痛苦的暗讽、小小的冒犯，甚至辱骂。本着人类这头兽——尤其是雌兽——特有的正义本能，她们被判定要为克莱朗博的见解负责，尽管他的妻子和女儿对这些见解知之甚少，知道的那些也不赞成。（她们的批评者同样不明白。）客气些的缄口不言，小心避免提到克莱朗博的名字，也不同他打招呼——绞死人的家里，你知道，是不兴提绳子的。……而这种处心积虑的沉默，比公开辱骂更伤人。那样子倒像是克莱朗博干了什么下流或不体面的事。克莱朗博太太满腹辛酸地回到家里；罗西娜也在受苦，虽然装作不在乎。有一天，一位朋友在街上迎面遇见她们，却横穿到马路对面，扭过头去，免得同她们打招呼；罗西娜还被一个慈善团体除了名，她在那里辛辛苦苦做了多年的事。
+克莱朗博极力不让妻子看见报上的那些侮辱。他像个想把坏成绩偷偷藏起的学童，守着邮班，好把那些惹祸的报纸扣下来；可到后来，它们的毒液仿佛把空气本身都毒化了。在社交界的朋友们中间，克莱朗博太太和罗西娜只得忍受许多痛苦的暗讽、小小的冒犯，甚至辱骂。本着人类这头兽——尤其是雌兽——特有的正义本能，她们被判定要为克莱朗博的见解负责，尽管他的妻子和女儿对这些见解知之甚少，知道的那些也不赞成。（她们的批评者同样不明白。）客气些的缄口不言，小心避免提到克莱朗博的名字，也不问起他的近况——绞死人的家里，你知道，是不兴提绳子的。……而这种处心积虑的沉默，比公开辱骂更伤人。那样子倒像是克莱朗博干了什么下流或不体面的事。克莱朗博太太满腹辛酸地回到家里；罗西娜也在受苦，虽然装作不在乎。有一天，一位朋友在街上迎面遇见她们，却横穿到马路对面，扭过头去，免得同她们打招呼；罗西娜还被一个慈善团体除了名，她在那里辛辛苦苦做了多年的事。
 
 在这场爱国的声讨中，女人们格外卖力。对克莱朗博那和解与宽恕的呼吁，再没有比她们更激烈的反对者了——而且到处都是如此。舆论的专制是现代国家发明的一台压迫机器，比国家本身还要专横得多。战争年代，某些女人证明了她们是这台机器最凶猛的部件。贝特朗·罗素（Bertrand Russell）举过一个不幸者的例子：一个电车售票员，有妻有子，从军队光荣退伍，因为米德尔塞克斯一群妇女的侮辱和迫害而自尽了。在所有国家，像他这样的可怜人都曾被这些战争激疯的酒神女祭司们追赶、逼疯、赶向死亡。这原不该使我们吃惊；我们之所以没有料到这种疯狂，是因为我们同迄今为止的克莱朗博一样，靠着一堆舒服的人云亦云和理想化观念过活。尽管女人竭力去接近男人为了自己的快乐与安宁而虚构出来的那个靠不住的理想，今日的女人，纵然被削弱、被隔绝、被修剪成形，仍旧比男人更接近原始的大地。她居于我们本能的源头，更丰厚地禀有着种种力量——这些力量无所谓道德也无所谓不道德，只是兽性的。如果说爱是她的首要职能，那也不是被理性升华过的激情，而是原生态的爱，壮丽地盲目，自私与牺牲混杂为一，同样不负责任，一同听命于种族的深层意图。两个人总想用温柔的、花朵似的装点，遮住那些令他们害怕的力量；这些装点就像急流上架起的藤萝拱棚，目的在于欺瞒。倘若他软弱的灵魂看清了载着他走的那些巨大力量的本相，人是承受不了生活的。
 
@@ -1802,7 +1792,7 @@ Clerambault could not answer, he had a real love for this young man, one of thos
 
 可怜的丹尼尔！他难道看不出，这场胜利即使十全十美，也注定要因过火而蒙尘；而到那时，又轮到战败者一心想着疯狂的复仇和正义的胜利了吗？每个民族都想通过自己的凯旋来终结战争；而从这一场胜利到那一场胜利，人类将一步步走向自己的失败。
 
-丹尼尔起身告辞时，紧握着克莱朗博的双手，满怀感情地提起他的那首诗——诗里用贝多芬（Beethoven）的豪迈词句，颂扬了苦难点化出喜悦的那个过程。……「*Durch Leiden Freude*」（经苦难而得欢乐）。他叹了口气。
+丹尼尔起身告辞时，紧握着克莱朗博的双手，满怀感情地提起他的那首诗——诗里用贝多芬（Beethoven）的豪迈词句，颂扬了苦难点化出喜悦的那个过程。……「经苦难而得欢乐」（*Durch Leiden Freude*）。他叹了口气。
 
 「啊！他们理解得多好。……我们歌唱苦难与解脱，他们却迷恋苦难。如今，我们那首解脱的颂歌，将变成压在别人头上的压迫之歌。……」
 
@@ -2008,7 +1998,7 @@ Circumstances, however, came to Madame Clerambault’s assistance; an old relati
 
 然而这番好转于克莱朗博的家人毫无益处；他妻子在斗争中分到的只有难堪，一种普遍的敌意，最后连街区的小商贩那里也有了反应。罗西娜蔫了；她心底的隐痛因沉默而愈见消磨；她不说什么，她母亲却一个人抱怨够了两个人的份。她不区分那些冒犯她的蠢货和惹出这一切是非的莽撞的克莱朗博；于是每顿饭桌上都有难听话，意在让他住口。这一切全然无用，说出口的也罢、闷在心里的也罢，责备都从他头顶上过去了。他当然觉得抱歉，可他已一头扎进战斗的中心，带着几分孩子气的自私，凡是妨碍这桩新营生的事，他都一概推开。
 
-时势却来帮了克莱朗博太太的忙：一位抚养她长大的老亲戚去世了，把贝里（Berry）的少许田产留给克莱朗博一家。丧事成了离开巴黎的好借口——巴黎如今已变得可憎——也成了把诗人从他那些危险环境中拔出来的好借口。还有钱的考虑，还有罗西娜，换换空气对她有好处。克莱朗博让了步，一家三口去接收那份小小的产业，在贝里住了下来，度过了那年夏天和秋天的其余日子。那是乡下，村子边上的一座体面老屋。从巴黎的骚动中，克莱朗博一变而入于死水的平静；在长长的静默的日子里，打破单调的只有农家院里的一声鸡啼，或草场上一声牛哞。克莱朗博的心绪激荡得太甚，适应不了大自然迟缓平稳的节奏；从前他是爱极了这个的，同他家出身的乡下人声气相通。如今，他试着攀谈的农民在他眼里竟像另一个星球上的人。当然，他们没有染上战争的病毒；他们不动感情，对敌人也没有仇恨；但他们对于战争也没有敌意，战争在他们是一件既成的事实。某些尖刻而厚道的评语表明，他们对这场是非的曲直并没有受骗；可是既然战争已经来了，他们就尽量从中捞取好处。他们可能失去儿子，但他们不打算再赔上线；这并不是说他们没有心肝，悲伤在他们身上刻得很深，只是很少说起罢了；但人终归是要去的——土地却永远在那里。至少他们不像城里的资产者那样，出于民族的狂热把孩子送上死路。只不过他们懂得在付出的时候换回点什么；很可能，他们的儿子也会觉得这再自然不过。因为失去了所爱的人，难道连头脑也要一并失去吗？我们的农民没有失去头脑；据说在法国的乡间，战争造就了一百多万新的产业主。
+时势却来帮了克莱朗博太太的忙：一位抚养她长大的老亲戚去世了，把贝里（Berry）的少许田产留给克莱朗博一家。丧事成了离开巴黎的好借口——巴黎如今已变得可憎——也成了把诗人从他那些危险环境中拔出来的好借口。还有钱的考虑，还有罗西娜，换换空气对她有好处。克莱朗博让了步，一家三口去接收那份小小的产业，在贝里住了下来，度过了那年夏天和秋天的其余日子。那是乡下，村子边上的一座体面老屋。从巴黎的骚动中，克莱朗博一变而入于死水的平静；在长长的静默的日子里，打破单调的只有农家院里的一声鸡啼，或草场上一声牛哞。克莱朗博的心绪激荡得太甚，适应不了大自然迟缓平稳的节奏；从前他是爱极了这个的，同他家出身的乡下人声气相通。如今，他试着攀谈的农民在他眼里竟像另一个星球上的人。当然，他们没有染上战争的病毒；他们不动感情，对敌人也没有仇恨；但他们对于战争也没有敌意，战争在他们是一件既成的事实。某些尖刻而厚道的评语表明，他们对这场是非的曲直并没有受骗；可是既然战争已经来了，他们就尽量从中捞取好处。他们可能失去儿子，但他们不打算再赔上钱；这并不是说他们没有心肝，悲伤在他们身上刻得很深，只是很少说起罢了；但人终归是要去的——土地却永远在那里。至少他们不像城里的资产者那样，出于民族的狂热把孩子送上死路。只不过他们懂得在付出的时候换回点什么；很可能，他们的儿子也会觉得这再自然不过。因为失去了所爱的人，难道连头脑也要一并失去吗？我们的农民没有失去头脑；据说在法国的乡间，战争造就了一百多万新的产业主。
 
 ===Original===
 The mind of Clerambault was alien to all this; he and these people did not speak the same language. They exchanged some vague condolences, but when he is talking to a bourgeois a peasant always complains; it is a habit, a way of defending himself against a possible appeal to his pocketbook; they would have talked in the same way about an epidemic of fever. Clerambault was always the Parisian in their eyes; he belonged to another tribe, and if they had thoughts, they would not tell them to him.
@@ -2118,7 +2108,7 @@ Left to himself alone, deprived of the means of action, Clerambault turned his h
 ===Chinese===
 > 「要沉默，要谨慎，因为有尖利的眼睛盯着你们。……为了不让你们行动，有哨兵，有臂上缀着袖章的下士；你们的思想头上也有哨兵：教会和大学，它们规定你们可以信什么，不可以信什么。……你们抱怨什么呢，他们说，哪怕你们并没有抱怨。不要用思想累坏了脑子；背你们的教理问答吧！
 
-> 「不是有人对我们说，这套教理问答是主权的人民自由同意的吗？——好一个主权，真是！傻瓜们，你们为「民主」两个字鼓起腮帮子！民主是一门顶替人民位置的艺术，是以这个神圣的名义把人民的毛剪得精光，好让民主的几位好使徒得利。太平年月，人民只知道报纸上讲的事，而报纸是被收买的，由那些以蒙蔽公众为利的人指挥它说什么，真话则锁在箱底。战争年月就更妙了，因为这时被锁起来的就是人民自己。就算他们曾经知道自己要什么吧，如今他们连大声说话都做不到了。服从。像死尸一样（Perinde ac cadaver）。……一千万具尸首。……活着的也好不了多少，四年的假爱国主义、马戏场的游行、敲锣打鼓、恫吓、吹牛、仇恨、告密、叛国审判和就地枪决，把他们压得抬不起头。煽动家们把蒙昧主义的全部后备力量都调了来，好扑灭人民心中残存的最后几点常识的微光，把他们降到白痴的地步。
+> 「不是有人对我们说，这套教理问答是主权的人民自由同意的吗？——好一个主权，真是！傻瓜们，你们为『民主』两个字鼓起腮帮子！民主是一门顶替人民位置的艺术，是以这个神圣的名义把人民的毛剪得精光，好让民主的几位好使徒得利。太平年月，人民只知道报纸上讲的事，而报纸是被收买的，由那些以蒙蔽公众为利的人指挥它说什么，真话则锁在箱底。战争年月就更妙了，因为这时被锁起来的就是人民自己。就算他们曾经知道自己要什么吧，如今他们连大声说话都做不到了。服从。像死尸一样（Perinde ac cadaver）。……一千万具尸首。……活着的也好不了多少，四年的假爱国主义、马戏场的游行、敲锣打鼓、恫吓、吹牛、仇恨、告密、叛国审判和就地枪决，把他们压得抬不起头。煽动家们把蒙昧主义的全部后备力量都调了来，好扑灭人民心中残存的最后几点常识的微光，把他们降到白痴的地步。
 
 ===Original===
 > “It is not enough to debase them; they must be so stupefied that they wish to be debased. The formidable autocracies of Egypt, Persia, and Syria, made playthings of the lives of millions of men; and the secret of their power lay in the supernatural light of their pseudo-divinity. From the extreme limit of the ages of credulity, every absolute monarchy has been a theocracy. In our democracies, however, it is impossible to believe in the divinity of humbugs, shaky and discredited, like some of our moth-eaten Ministers; we are too close to them, we know their dirty tricks, so they have invented the idea of concealing God behind their drop-curtain; God means the Republic, the Country, Justice, Civilisation; the names are painted up on the outside. Each booth at the fair displays in huge many-coloured posters, the picture of its Beautiful Giantess; millions crowd around to see it, but they do not tell us what they think when they come out. Perhaps they found it difficult to think at all! Some stay inside and others have seen nothing. But those who stand in front of the stage gaping, they know God is there for they have seen His picture. The wish that we have to believe in Him﻿—that is the god of each one of us.
@@ -2126,7 +2116,7 @@ Left to himself alone, deprived of the means of action, Clerambault turned his h
 > “Why does this desire flame up so furiously? Because we do not want to see the truth﻿—and therefore *because we do see it*. Therein lies the tragedy of humanity; it refuses to see and know. As a last resort, it is forced to find divinity in the mire. Let us, on our part, dare to look the truth in the face.
 
 ===Chinese===
-> 「光使他们受辱还不够；必须把他们愚弄得甘愿受辱。埃及、波斯和叙利亚那些威严的专制政体，把千百万人的性命当玩物；它们权力的秘诀，就在它们伪神性的超自然光环。从轻信年代的极远处起，一切绝对的君主国都是神权国。可在我们的民主国里，要相信骗子的神性是不可能的——他们站不住脚、名声扫地，像我们某些虫蛀的部长；我们离他们太近，他们的脏招我们都知道；于是他们发明了一个办法，把上帝藏在他们的幕后布景后面；上帝就是共和国、祖国、正义、文明；这些名字用大字刷在外面。集市上的每个棚子都用巨大的彩色海报亮出它那位「美丽巨人姑娘」的画像；千百万的人挤进去看，可他们出来时想些什么，没有人告诉我们。也许他们根本想不动！有的留在里面，有的什么也没看见。可那些张着嘴站在戏台前的人，他们知道上帝在那里，因为他们看见过他的画像。我们心里想信他的那个愿望——那才是我们每个人的上帝。
+> 「光使他们受辱还不够；必须把他们愚弄得甘愿受辱。埃及、波斯和叙利亚那些威严的专制政体，把千百万人的性命当玩物；它们权力的秘诀，就在它们伪神性的超自然光环。从轻信年代的极远处起，一切绝对的君主国都是神权国。可在我们的民主国里，要相信骗子的神性是不可能的——他们站不住脚、名声扫地，像我们某些虫蛀的部长；我们离他们太近，他们的脏招我们都知道；于是他们发明了一个办法，把上帝藏在他们的幕后布景后面；上帝就是共和国、祖国、正义、文明；这些名字用大字刷在外面。集市上的每个棚子都用巨大的彩色海报亮出它那位『美丽巨人姑娘』的画像；千百万的人挤进去看，可他们出来时想些什么，没有人告诉我们。也许他们根本想不动！有的留在里面，有的什么也没看见。可那些张着嘴站在戏台前的人，他们知道上帝在那里，因为他们看见过他的画像。我们心里想信他的那个愿望——那才是我们每个人的上帝。
 
 > 「这愿望为什么烧得这样凶？因为我们不愿看见真理——也正因为我们看见了它。人类的悲剧正在于此；它拒绝去看，去知道。到头来，它被迫在泥坑里找神性。而我们呢，让我们敢于正面看真理吧。
 
@@ -2162,7 +2152,7 @@ In 1914 Mairet was mobilised, and went simply as a duty, without any illusions a
 ===Chinese===
 弗朗索瓦·马雷（François Mairet）死在战壕里，得的是一个无名的死，年纪还不到四十。他是法国第一流的生物学家之一，朴素的学者，刻苦的工作者，一个有耐性的心灵。声名迟早会落到他头上，只是他并不急于迎娶那艳俗的媚惑者，因为她的恩宠得分给太多幕后拉线的人。与科学亲密相处赐给其选民的静默欢乐，于他已足够，何况地上还有一颗心同他一起品尝。他的妻子分享他全部的思想。她出身书香门第，比他年轻些；是那种严肃、多情、软弱而又高傲的心，必须付出，却一生只肯把自己付出一次。她的生命同马雷的事业系在一起。倘若境遇不同，她也许同样会分享另一个男人的生活；但她嫁给马雷，是连同属于他的一切一起嫁给他的。像许多最好的女人一样，她的心智敏捷，善于理解她心里选中的那个男人。她起先是他的学生，后来成了他的合作者，帮着他做研究、做实验。他们没有孩子，思想处处相通，两人都是自由思想家，怀着崇高的理想，既没有宗教，也没有任何民族的迷信。
 
-一九一四（1914）年马雷应征入伍，只当它是本分，对时势与国家凑巧要他去效力的那桩事业，不存任何幻想。他从前线写来的信明白而坚忍；他从未看不见这场战争的耻辱。但他觉得自己有义务牺牲自己，服从命运——命运已把他编织进一个不幸物种的错误、苦难和混乱的挣扎里，那物种正缓慢地向一个未知的终点演化。
+1914 年马雷应征入伍，只当它是本分，对时势与国家凑巧要他去效力的那桩事业，不存任何幻想。他从前线写来的信明白而坚忍；他从未看不见这场战争的耻辱。但他觉得自己有义务牺牲自己，服从命运——命运已把他编织进一个不幸物种的错误、苦难和混乱的挣扎里，那物种正缓慢地向一个未知的终点演化。
 
 ===Original===
 His family and the Clerambaults had known each other in the country, before either of them were transplanted to Paris; this acquaintance formed the basis of an amicable intercourse, solid rather than intimate﻿—for Mairet opened his heart to no one but his wife﻿—but resting on an esteem that nothing could shake.
@@ -2288,7 +2278,7 @@ She was so proud of her wonderful masterpiece that she was positively grateful t
 ===Chinese===
 他见她躺在床上，身边放着婴儿——是她叫人搁在自己身旁的。她看起来安宁而年轻，脸上带着一种焕发光彩的幸福神情。她像那小小婴儿一位容光焕发的姐姐，带着爱慕的笑声望着他：他躺在那里，挥动着一双蜘蛛似的小腿，嘴巴张着，几乎还算不上活着，还在梦着他来自的那个黑暗温暖的地方。她以一声得胜的欢呼迎接克莱朗博：
 
-「噢，亲爱的叔叔，你肯来多好呀！快看看他！你见过这么招人疼的小家伙吗？」
+「噢，亲爱的舅舅，你肯来多好呀！快看看他！你见过这么招人疼的小家伙吗？」
 
 她对自己这件奇妙的杰作如此自豪，以至于谁肯看上一眼，她都要真心感激。克莱朗博从未见过她这样漂亮、这样甜美。他几乎没有看见孩子，虽然他把礼貌所要求的那一套滑稽动作做足了，发出母亲所期待的、不成语句的赞叹声——她像小鸟一样一口口啄食着这些声音。他只看见她幸福的脸、可爱的笑眼，听见她迷人的、孩子气的笑声。看见一个人这样幸福，多好啊！他准备好要对她说的话，忘得干干净净——全都用不上，全都不合时宜。唯一要做的，是凝望这初生的奇迹，分享母鸡对雏鸡的那份欢喜，凑趣加入她那无忧无虑的、可意的咯咯声。
 
@@ -2356,13 +2346,15 @@ The world was full of mutilated bodies and souls; some bitterly lamenting their 
 ---
 
 ===Chinese===
-直到克莱朗博起身告辞，她才屈尊想起世上还有悲伤这回事。她想到了马克西姆的死，也确实说了一句漂亮的慰唁之词。可这再清楚不过：她心底里是完全无动于衷的！彻底的无动于衷……尽管满怀善意——在她这已经算是难得的了。更出人意料的是，被新的幸福软化了心肠，她隐约看见了老人那张疲惫的脸、那颗悲伤的心。她模模糊糊记起，他干过一件糊涂事，随后惹来了麻烦。于是她非但没有照他应得的那样数落他，反而带着宽宏大量的微笑，像一位小小的公主，默默地宽恕了他。「亲爱的叔叔，」她说道，语气亲热，却也略带一点居高临下，「你可别再烦恼了，一切都会好起来的。……亲我一下！」
+直到克莱朗博起身告辞，她才屈尊想起世上还有悲伤这回事。她想到了马克西姆的死，也确实说了一句漂亮的慰唁之词。可这再清楚不过：她心底里是完全无动于衷的！彻底的无动于衷……尽管满怀善意——在她这已经算是难得的了。更出人意料的是，被新的幸福软化了心肠，她隐约看见了老人那张疲惫的脸、那颗悲伤的心。她模模糊糊记起，他干过一件糊涂事，随后惹来了麻烦。于是她非但没有照他应得的那样数落他，反而带着宽宏大量的微笑，像一位小小的公主，默默地宽恕了他。「亲爱的舅舅，」她说道，语气亲热，却也略带一点居高临下，「你可别再烦恼了，一切都会好起来的。……亲我一下！」
 
 克莱朗博走出门去，心里暗暗好笑：他原是去安慰人的，倒从人家那里得了安慰。他恍然明白，在冷漠的大自然眼里，我们的苦难显得多么轻微。她一心牵挂的，只是即将来临的春日花期。且由枯叶此刻落向地面吧，树只会长得更好，到了时节自会抽出新绿。……可爱又可爱的春天啊！
 
 对于那些再不能开花的人，温柔的春天，你显得多么残忍！对于那些失去了所爱的一切的人——他们的希望、他们的力量、他们的青春，一切使生活值得一过的一切的人……
 
 这世上满是残缺的肢体与灵魂；有的苦苦哀悼失去的幸福，有的更为悲惨，哀悼那被剥夺的东西——杯子刚碰到唇边就被打翻，正当爱情绽放、正当二十岁的年华。
+
+---
 
 ===Original===
 Clerambault came home one evening at the end of January, wet and chilled through with the fog, after standing at a wood-yard. He had stood for hours in line waiting his turn in the crowd, and after all they had been told that there would be no distribution that day. As he came near the house where he lived he heard his name, and a young man who was talking to the janitor turned and held out a letter, looking rather embarrassed as Clerambault came forward. The right sleeve of his coat was pinned up to the shoulder, and there was a patch over his right eye; he was pale, and evidently had been laid up for months. Clerambault spoke pleasantly to him and tried to take the letter, but the man drew it back quickly, saying that it was of no consequence now. Clerambault then asked if he would not come up and talk to him a little while, but the other hesitated, and the poet might have perceived that he was trying to get away, but not being very quick at seeing into other people’s minds, he said good-naturedly: “My flat is rather high up. …”
@@ -2444,7 +2436,7 @@ Clerambault felt that he was a sort of elder brother to these young men; the sen
 “Your sufferings are not thrown away,” he said. “It is true that they are the fruit of a cruel error, but the errors themselves are not all lost. The scourge of today is the explosion of evils which have ravaged Europe for ages; pride and cupidity. It is made up of conscienceless States, the disease of capitalism, and is become the monstrous machine called Civilisation, full of intolerance, hypocrisy, and violence. Everything is breaking up; all must be done over again; it is a tremendous task, but do not speak of discouragement, for yours is the greatest work that has ever been offered to a generation. The fire of the trenches and the asphyxiating gases that blind you come as much from agitators in the rear as from the enemy; you must strive to see clearly, to see where the real fight lies. It is not against a people but against an unhealthy society founded on exploitation and rivalry between nations, on the subordination of the free conscience to the Machine-State. The peoples, resigned or sceptical, would not have seen this with the tragical clearness in which it now appears, without the painful disturbance of the war. I do not bless this pain; leave that to the bigots of our old religions! We do not love sorrow and we all want happiness, but if sorrow must come, at least let it be of some use! Do not let your sufferings add to those of others. You must not give way. You are taught in the army that when the order to advance is once given in a battle it is more dangerous to fall back than to go on; so do not look back; leave your ruins behind you, and march on towards the new world.”
 
 ===Chinese===
-「你们的苦难没有白受，」他说。「不错，它们是一个残酷的错误的果实；但错误本身也不见得全部落空。今日这一鞭，是几个世纪以来蹂躏欧洲的诸恶的总爆发：骄傲与贪婪。它由无数没有良心的国家组成，加上资本主义的痼疾，已变成一部叫作「文明」的怪物机器，充满不宽容、伪善和暴力。一切都在崩解；一切都要从头做起；这是极其艰巨的任务，但不要说什么沮丧——交给一代人的差事，从来没有比这更伟大的。战壕的火焰、熏瞎你们眼睛的毒气，来自后方的煽动家的，同来自敌人的一样多；你们必须奋力看清楚，看清楚真正的战斗在哪里。它不是针对一个民族，而是针对一个病态的社会——它建立在剥削与民族对立之上，建立在自由良心对机器国家的俯首之上。各民族，无论逆来顺受的还是怀疑一切的，若没有战争这场惨痛的震荡，本不会以如今这种悲惨的清晰看到这一切。我并不为这痛苦祝祷；这种事留给旧宗教的善男信女吧！我们不爱苦难，我们都要求幸福；可苦难若是非来不可，至少让它有点用处！不要让你们的苦难再添到别人的苦难上去。你们不可退让。军队里教过你们：战斗中前进的命令一经下达，后退比前进更危险；所以不要回头；把废墟留在身后，向着新世界进军吧。」
+「你们的苦难没有白受，」他说。「不错，它们是一个残酷的错误的果实；但错误本身也不见得全部落空。今日这一鞭，是几个世纪以来蹂躏欧洲的诸恶的总爆发：骄傲与贪婪。它由无数没有良心的国家组成，加上资本主义的痼疾，已变成一部叫作『文明』的怪物机器，充满不宽容、伪善和暴力。一切都在崩解；一切都要从头做起；这是极其艰巨的任务，但不要说什么沮丧——交给一代人的差事，从来没有比这更伟大的。战壕的火焰、熏瞎你们眼睛的毒气，来自后方的煽动家的，同来自敌人的一样多；你们必须奋力看清楚，看清楚真正的战斗在哪里。它不是针对一个民族，而是针对一个病态的社会——它建立在剥削与民族对立之上，建立在自由良心对机器国家的俯首之上。各民族，无论逆来顺受的还是怀疑一切的，若没有战争这场惨痛的震荡，本不会以如今这种悲惨的清晰看到这一切。我并不为这痛苦祝祷；这种事留给旧宗教的善男信女吧！我们不爱苦难，我们都要求幸福；可苦难若是非来不可，至少让它有点用处！不要让你们的苦难再添到别人的苦难上去。你们不可退让。军队里教过你们：战斗中前进的命令一经下达，后退比前进更危险；所以不要回头；把废墟留在身后，向着新世界进军吧。」
 
 ===Original===
 As he spoke the eyes of his young auditor seemed to say: “Tell me more, more yet, more even than hopes, give me certainties, tell of the victory which will come soon.”
@@ -2506,7 +2498,7 @@ No, it is their lack of faith in the altar on which this suffering was laid—(d
 Let us be brave enough to reject that in which we no longer believe. The trees drop their leaves in the autumn in order that they may put forth new leaves in the spring. Out of your past illusions, make fires as the peasants do with the fallen leaves; the fresh grass, the new faith, will grow all the more thickly, for it is there waiting. Nature does not die, it changes shape continually; like her, let us cast off the garment of the past.
 
 ===Chinese===
-最使它们作痛的是什么？是他们自己的苦难吗？
+最使他们作痛的是什么？是他们自己的苦难吗？
 
 不，是他们不再信奉那安放这苦难的祭坛——（人为所爱的女人牺牲，为孩子牺牲，他会后悔吗？）——这种怀疑毒害着他们，夺走了他们继续赶路的勇气，因为他们害怕走到尽头只找到绝望。所以人们才对你说：「千万别动摇祖国这个理想，正应该把它树立起来。」何等的嘲弄！仿佛失去的信仰能靠意志的力量恢复似的！我们在自欺；我们心底里明白这一点，而这明白杀死了勇气和欢乐。
 
@@ -2552,7 +2544,7 @@ Perhaps these mystical revolutionaries are forerunners of mutations that are bro
 
 他们会从极端的悲观骤然转到同样极端的乐观；气压计这般剧烈的摆荡，并不总与事态的进程相符。悲观容易解释，它的反面才更出奇，很难说清缘由。他们不过是一小撮毫无行动手段的人，每一天似乎都在戳穿他们的思想，可是世道越坏，他们反倒显得越是满足。他们的希望在最坏处——那是狂热的、受压迫的少数派特有的疯狂信念：敌基督将带回基督；旧秩序的罪恶把它拖到毁灭之时，新秩序便会升起；就连他们自己连同他们的梦也许会一齐被扫除，也不使他们不安。这些不肯调和的青年，最要紧的一桩心愿，就是阻止他们的梦想在旧秩序里部分地实现。全有或全无！想叫世界好一点是何等愚蠢；要就让它完美，要就让它完蛋。这是一种大翻覆、大革命的神秘主义，它缠住了那些最不虔诚的头脑；他们甚至比教会走得更远。愚妄的人类啊！永远信仰绝对，永远因此沉醉，也永远遭同样的灾难。永远为国与国的战争发狂，为阶级的战争发狂，为普遍的和平发狂。人类当初从创世的沸泥里探出鼻子的时候，似乎就中了一记日射病，从此没有痊愈，隔一阵子便旧病复发，谵妄一场。
 
-这些神秘的革命者，或许是种族里正在孕育的种种突变的先驱——这些突变也许要孕育几个世纪，也许永远不会爆发。因为在自然里，潜伏的可能有千百万种，而在分给我们人类的这段时间里实现的不过其一。也或许正是这种对「本可能如此、却终不会如此」的幽暗预感，有时使这一路神秘主义生出另一种形态，更罕见，也更悲壮——一种高涨的悲观主义，牺牲的危险的诱惑。我们见过多少这样的革命者，心里暗暗信着恶势力的不可抗拒，信着自己事业的必败，却仍为一个失败的事业心醉神迷——「……败者犹得加图之心」（sed victa Catoni）……满心指望为它而死，毁灭人或者被毁灭。被镇压的公社激起的许多渴望，并非盼望它的胜利，而是盼望一场同样的毁灭！——在最唯物的心里，也永远燃着那永恒之火的一点火星：那种屡遭打击、屡遭否定，却仍维持不灭的希望——但在一个更好的来世，为一切受压迫者留一座不朽的避难所。
+这些神秘的革命者，或许是种族里正在孕育的种种突变的先驱——这些突变也许要孕育几个世纪，也许永远不会爆发。因为在自然里，潜伏的可能有千百万种，而在分给我们人类的这段时间里实现的不过其一。也或许正是这种对「本可能如此、却终不会如此」的幽暗预感，有时使这一路神秘主义生出另一种形态，更罕见，也更悲壮——一种高涨的悲观主义，牺牲的危险的诱惑。我们见过多少这样的革命者，心里暗暗信着恶势力的不可抗拒，信着自己事业的必败，却仍为一个失败的事业心醉神迷——「……败者犹得加图之心」（sed victa Catoni）……满心指望为它而死，毁灭人或者被毁灭。被镇压的公社激起的许多渴望，并非盼望它的胜利，而是盼望一场同样的毁灭！——在最唯物的心里，也永远燃着那永恒之火的一点火星：那种屡遭打击、屡遭否定，却仍维持不灭的希望——在一个更好的来世，为一切受压迫者留一座不朽的避难所。
 
 ===Original===
 These young people welcomed Clerambault with great affection and esteem, hoping to make him one of themselves. Some of them read in his ideas a reflection of their own, while others saw in him just a sincere old bourgeois whose heart had been hitherto his only guide—a rather insufficient, though generous one. They hoped that he would let himself be taught by their science, and like them, would follow to their extreme limits the logical consequences of the principles laid down. Clerambault resisted feebly, for he knew that nothing can be done to convince a young man who has made himself part of a system. Discussion is hopeless at that age. Earlier there is some chance to act on him, when, as it were, the hermit-crab is looking for his shell; and later something may be done when the shell begins to wear and be uncomfortable; but when the coat is new, the only thing is to let him wear it while it fits him. If he grows, or shrinks, he will get another. We will force no one, but let no one try to put force on us!
@@ -2646,7 +2638,7 @@ It looked then as if the hour was at hand. A year before the end of the war in b
 
 然而在这上头过于信他，也不保险；这些平民性格里有的是叫人意外的地方，他们极易冲动，说变就变。有一天克莱朗博听见他同一位从前线休假回来的朋友拉尼奥（Lagneau）聊天；两人说，大兵们打算等战争一完——也许不等它完——就把一切砸个稀烂。法国下层的人常常很有魅力，你的想法还没来得及讲透，他已经一把抓住了；可是天哪！他忘得多快。他忘了人家说过什么，忘了自己答过什么，忘了见过什么、信过什么、要过什么；可是对他此刻说的、见的、想的，他永远拿得准。吉洛同拉尼奥谈天时说的道理，同他前一天对克莱朗博讲的恰好相反。变的还不仅是他的想法，显然是整个人的性子。这天早晨，他的行动欲、破坏欲还没有什么能满足得了的；第二天，他谈的却是做点小生意，有很多钱，吃最好的饭菜，养上一窝孩子，其余的都见鬼去！这些大兵虽然个个自称真诚的国际主义者，其中却少有人不曾保留法国人那点老偏见：自己的种族优于世界上其余的人，无论敌友；甚至在自己国内，也要高过外省人——若是巴黎人，就要高过法国其余各地。这观念在他们心里扎得牢牢的，他们还引以自夸，倒不是恶意的，只当笑话讲。像吉洛这样不叫苦、听话、随叫随到的人，完全干得出这样的事：发动一场革命，再把它拆掉，再发动一场，如此这般——特拉-拉-拉——直到一切翻了锅，自己甘心做碰巧上门的头一个冒险家的猎物。我们的政治老狐狸们心里透亮：扼杀一场革命的最好办法，就是瞅准时机，趁老百姓还在看热闹，让它自己烟消云散。
 
-那时看来，时辰像是到了。战争结束前一年，两个阵营里都有那么几个月、几个星期，殉难人民那无限的忍耐眼看就要到头；一声大喊已经涌到喉头：「够了。」破天荒第一次，到处都有一种受了血腥欺骗的印象。人民眼见几十亿几十亿的钱扔进战争，而战前，领袖们为社会福利多抠出几十万都要讨价还价——他们的义愤是不难理解的。有些数字比任何演讲更叫他们火上浇油。有人算过，杀死一个人要花 75,000 法郎；算下来一千万具尸体，同一笔钱本可以换来一千万个股东。最笨的人也看得出这宗财富的巨大价值，也看得出这场为了幻象而挥霍的可耻的、可耻的浪费。还有更卑贱的事：从欧洲这一头到那一头，有靠死亡养肥的寄生虫——发战争财的、扒死人东西的。
+那时看来，时辰像是到了。战争结束前一年，两个阵营里都有那么几个月、几个星期，殉难人民那无限的忍耐眼看就要到头；一声大喊已经涌到喉头：「够了。」破天荒第一次，到处都有一种受了血腥欺骗的印象。人民眼见几十亿几十亿的钱扔进战争，而战前，领袖们为社会福利多抠出几十万都要讨价还价——他们的义愤是不难理解的。有些数字比任何演讲更叫他们火上浇油。有人算过，杀死一个人要花 75,000 法郎；算下来一千万具尸体，同一笔钱本可以换来一千万个股东。最笨的人也看得出这宗财富的巨大价值，也看得出这场为了幻象而挥霍的可怕的、可耻的浪费。还有更卑贱的事：从欧洲这一头到那一头，有靠死亡养肥的寄生虫——发战争财的、扒死人东西的。
 
 ===Original===
 “Do not talk to us any more,” said these young men to themselves, “of the struggle of democracies against autocracies;—they are all tarred with the same brush. In all countries the war has pointed out the leaders to the vengeance of the people; that unworthy middle class, political, financial, intellectual, that in a single century of power has heaped on the world more exactions, crimes, ruins and follies, than kings and churches had inflicted in ten centuries.”
@@ -2666,7 +2658,7 @@ Repressed, like everyone else, Clerambault saw rebellion gathering around him. H
 
 锅大开了，猛烈地沸腾着；欧洲各国政府为了止沸，盖上锅盖，坐在盖上。当权的愚蠢阶级不断往火里添柴，却又惊讶于那吓人的锅响。这场元素的暴动，被归咎于几个自由言论者的险恶图谋，归咎于神秘的阴谋、敌人的金钱、和平主义者；他们谁也没有看见——连小孩子都会明白——要想防止爆炸，头一件事就是熄火。这一切政权奉的神明就是暴力；任凭它们叫什么名目，帝国也好，共和国也好，那总是一只铁拳：蒙着面纱，戴着手套，却坚硬而自信。它也像涨潮一般，成了被压迫者的法则，成了两种相反的压力之间一场黑暗的角力。金属磨薄了的地方——俄国率先——锅炉炸开了。盖子有裂缝的地方——如在中立国——嘶嘶的蒸汽往外直冒；而在交战各国，靠压迫按下去的，是一片骗人的平静。这平静令压迫者安心：他们的武装对付敌人也好，对付本国公民也好，是一视同仁的。战争这台机器两头都开得动，盖子坚固，用上好的钢打成，螺丝拧得死死的；至少那盖子是掀不开的——不错，可要是整台机器一齐炸上天呢！
 
-克莱朗博同大家一样受着压制，眼看着叛乱在四周聚拢。他理解它，认为它不可避免；但这并不是爱上它的理由。他不信什么「*Amor Fati*」（爱命运）。理解就够了；暴君无权要求别人的爱。
+克莱朗博同大家一样受着压制，眼看着叛乱在四周聚拢。他理解它，认为它不可避免；但这并不是爱上它的理由。他不信什么「爱命运」（*Amor Fati*）。理解就够了；暴君无权要求别人的爱。
 
 ===Original===
 Clerambault’s young friends were not sparing of their ideas, and it surprised them to see how little warmth he showed towards the new idol from the North: the rule of the proletariat. They had no timorous scruples or half-measures, they meant to make the world happy in their way—perhaps not in its own. At one stroke they decreed the suppression of all liberties in opposition to theirs; the fallen middle classes were not to be allowed to meet, or to vote, or to have the freedom of the press.
@@ -2680,7 +2672,7 @@ Clerambault’s young friends were not sparing of their ideas, and it surprised 
 Of course they all protested indignantly against this comparison; in their eyes war and those who waged it were equally infamous.
 
 ===Chinese===
-克莱朗博的青年朋友们毫不吝惜他们的主张，见他对比方来的新偶像——无产阶级的统治——如此缺乏热忱，都觉得诧异。他们没有畏怯的顾忌，也不搞折中；他们决意照他们的方式叫世界幸福——也许不照世界自己的方式。他们大笔一挥，下令取缔一切同他们对立的自由：垮台的中产阶级将不许集会，不许投票，也不许享有出版自由。
+克莱朗博的青年朋友们毫不吝惜他们的主张，见他对北方来的新偶像——无产阶级的统治——如此缺乏热忱，都觉得诧异。他们没有畏怯的顾忌，也不搞折中；他们决意照他们的方式叫世界幸福——也许不照世界自己的方式。他们大笔一挥，下令取缔一切同他们对立的自由：垮台的中产阶级将不许集会，不许投票，也不许享有出版自由。
 
 「这固然不错，」克莱朗博说，「可是照此下去，他们自己就会变成新的无产者，暴政不过挪个座位罢了。」
 
@@ -2906,7 +2898,7 @@ Clerambault reflected: “The rarest thing is to find honest people who want to 
 This intolerance made him feel that he could never attach himself to any party, no matter what it was. Between the two sides, war or revolution, he could frankly state his preference for one, revolution. For it alone offered some hope for the future, which the war could only destroy. But to prefer a party does not mean that you yield to it all independence of thought. It is the error and abuse of democracies that they wish that all should have the same duties, and impose the same tasks on all; but in an advancing community there are multiple tasks. While the main body fights to gain an immediate advantage in progress, there are others who should maintain eternal values far above the victors of tomorrow or yesterday and which are beyond all the rest and throw light on the way above the smoke of battle. Clerambault had allowed himself to be too long blinded by this smoke; he could not plunge into a fresh fight; but in this shortsighted world it is an impropriety, almost a fault to see more clearly than your neighbours.
 
 ===Chinese===
-可是，团结既不是这一方要压倒那一方，也不是这一方甘愿受压倒。然而这恰恰是这些青年革命家所想、而且带着一股古怪的任性固执坚持的。他们拿一条原则抢白克莱朗博：智慧应当为无产阶级服务……「*Dienen, dienen*……」（服侍啊，服侍……）这甚至也是高傲的瓦格纳临终的话。不止一个落难的高贵灵魂说过同样的话；他们既然不能称王称霸，就甘愿服役。
+可是，团结既不是这一方要压倒那一方，也不是这一方甘愿受压倒。然而这恰恰是这些青年革命家所想、而且带着一股古怪的任性固执坚持的。他们拿一条原则抢白克莱朗博：智慧应当为无产阶级服务……「服侍，服侍……」（*Dienen, dienen*……）这甚至也是高傲的瓦格纳临终的话。不止一个落难的高贵灵魂说过同样的话；他们既然不能称王称霸，就甘愿服役。
 
 克莱朗博思量道：「最难得的，是找到愿意同我平等相待的正直人；可倘若必须挑选，暴政对暴政，我宁要那把伊索和爱比克泰德的身体贬为奴隶、却任他们头脑自由的暴政，也不要那只许诺物质自由、却奴役灵魂的暴政。」
 
@@ -3024,7 +3016,7 @@ This is the miracle of the resurrection; he who has cast off his mortal coil and
 
 若不是领受了上帝恩宠的禀赋，或赢得了勇敢承受磨难的酬报，谁也到不了亲切的孤独的心脏。在门外，你必须卸下路途的尘土、尘世粗厉的嗓音与卑琐的念头，卸下利己之心、虚荣之心，卸下因情场或抱负失意而起的可怜的愤懑。——必定要这样，就像那些纯洁的俄耳甫斯教亡灵——他们的金箔为我们留存了临终的声音——灵魂逃离痛苦的轮回，赤裸而孤单地呈现在记忆之湖淌出的寒泉之前。
 
-这便是复活的奇迹；那抛却了皮囊、自以为失去了一切的人，发觉自己才刚刚踏上真正的生命。不但他人连同他自己一齐归还给他，他还看清了：直到此刻为止，他从来不曾真正拥有过他们。在外面的人群里，四周的人紧挤着他，他怎能越过那些脑袋望出去？他也不可能长久凝视那些影响着他的人的眼睛——哪怕是他们是他最亲爱的人——因为他们贴得太近了。没有时间，也没有距离。我们只觉得身体彼此挤压，被共同的命运紧紧缠绕，抛在芸芸众生那浑浊的激流上。克莱朗博感到，直到儿子死后，他才算真正看见过他；而他与罗西娜彼此相认的那短短一个钟头，也正是苦难之力挣断了一场恶幻的枷锁的一个钟头。
+这便是复活的奇迹；那抛却了皮囊、自以为失去了一切的人，发觉自己才刚刚踏上真正的生命。不但他人连同他自己一齐归还给他，他还看清了：直到此刻为止，他从来不曾真正拥有过他们。在外面的人群里，四周的人紧挤着他，他怎能越过那些脑袋望出去？他也不可能长久凝视那些影响着他的人的眼睛——哪怕他们是他最亲爱的人——因为他们贴得太近了。没有时间，也没有距离。我们只觉得身体彼此挤压，被共同的命运紧紧缠绕，抛在芸芸众生那浑浊的激流上。克莱朗博感到，直到儿子死后，他才算真正看见过他；而他与罗西娜彼此相认的那短短一个钟头，也正是苦难之力挣断了一场恶幻的枷锁的一个钟头。
 
 ===Original===
 Now that by means of successive eliminations, he had arrived at solitude, he felt withdrawn from the passions of the living, but they stood out all the more to him in a kind of lucid intimacy. All, not only his wife and children, but the millions of beings whom he had thought to embrace in an oratorical affection; they all painted themselves on the dark background. On the sombre river of destiny which sweeps humanity away, and which he had confounded with it, appeared millions of struggling living fragments—men; and each had his own personality, each was a whole world of joy and sorrow, dreams and efforts and each was I. I bend over him and it is myself I see; “I,” say the eyes, and the heart repeats “I.” My brothers, at last I understand you, for your faults are also mine, even to the fury with which you pursue me; I recognise that also, for it is once more I.
@@ -3100,11 +3092,11 @@ Madame Clerambault had not the temper of a Roman matron, nor even of that high-s
 “My poor wife, it is awfully hard on you … Yes, you are right,” and then waited till the shower was over. But this tone upset Madame Clerambault, who was furious because she felt she had no hold on her husband. She knew perfectly that though he appeared to agree with her she could not turn him from his course of action. Despairing of success, she went off to pour her troubles into the ears of her brother. Leo Camus made no attempt to disguise his opinion that the best thing she could do was to get a divorce, which he represented to her as a duty. This, however, was going a little too far; she was, after all, a respectable bourgeoise, and the traditional horror of divorce reawakened her profound fidelity and made her think the remedy worse than the disease; so they remained united on the surface, but intimacy between them was gone.
 
 ===Chinese===
-克莱朗博还是从报纸上才知道自己上了名单，报上洋洋得意地喘着气：「我们总算抓住他了。」……如今一切都清楚了：一个人若是想法和世上其余的人不同，那底下必有什么卑鄙的动机，这岂不是像白昼一样明白么？寻找，就寻见……他们寻见了，而且不必再往下找，巴黎一家报纸便宜布了克莱朗博的「叛国」。起诉书里其实找不出这两个字的影子；可司法并不认为纠正人们的错误是它的分内事。克莱朗博被传到预审法官面前，恳求告诉他究竟被控何罪，终归徒然。法官客客气气，对他这样声名在外的人物表示出应有的礼遇，但似乎并不急于结案；那样子几乎像是在等待什么……等什么呢？当然是等那桩罪案了！
+克莱朗博还是从报纸上才知道自己上了名单，报上洋洋得意地喘着气：「我们总算抓住他了。」……如今一切都清楚了：一个人若是想法和世上其余的人不同，那底下必有什么卑鄙的动机，这岂不是像白昼一样明白么？寻找，就寻见……他们寻见了，而且不必再往下找，巴黎一家报纸便宣布了克莱朗博的「叛国」。起诉书里其实找不出这两个字的影子；可司法并不认为纠正人们的错误是它的分内事。克莱朗博被传到预审法官面前，恳求告诉他究竟被控何罪，终归徒然。法官客客气气，对他这样声名在外的人物表示出应有的礼遇，但似乎并不急于结案；那样子几乎像是在等待什么……等什么呢？当然是等那桩罪案了！
 
 克莱朗博太太没有罗马烈女的气性，也比不上二十年前那桩把法兰西撕成两半的著名案件里那位刚烈的犹太女子——公众的不义反倒使她把丈夫搂得更紧。她怀着法国小资产阶级对官府判词那种怯懦的、本能的敬畏。她虽知道对克莱朗博的指控毫无根据，却觉得「被控告」本身就是一桩耻辱，而这耻辱也落在她身上，她无法默默忍受。不幸的是，克莱朗博在回答她的责备时，无意中走上了最糟的一条路：他非但不为自己辩白，反而只说：
 
-「我可怜的妻，这叫你太难堪了……是，你说得对。」然后就等着这阵雨过去。这种口气反而把克莱朗博太太激怒了，因为她觉得自己抓不住丈夫，气得要命。她心里透亮：他嘴上应着她，行动上却断不会回头的。眼见无望，她便跑到哥哥那里去倾诉苦水。莱奥·卡米毫不掩饰他的看法：她顶好去办离婚，还说这是她的本分。这就有点过头了；她到底是个体面的资产阶级太太，对离婚的传统恐惧唤醒了她深藏的忠贞，使她觉得这药比病更凶；于是两人表面上仍是夫妻，夫妻间的亲密却没有了。
+「我可怜的妻，这叫你太难堪了……是，你说得对。」然后就等着这阵雨过去。这种口气反而把克莱朗博太太激怒了，因为她觉得自己抓不住丈夫，气得要命。她心里透亮：他嘴上应着她，行动上却断不会回头的。眼见无望，她便跑到弟弟那里去倾诉苦水。莱奥·卡米毫不掩饰他的看法：她顶好去办离婚，还说这是她的本分。这就有点过头了；她到底是个体面的资产阶级太太，对离婚的传统恐惧唤醒了她深藏的忠贞，使她觉得这药比病更凶；于是两人表面上仍是夫妻，夫妻间的亲密却没有了。
 
 ===Original===
 Rosine was out nearly all day, for in order to forget her unhappiness she was taking a course in trained nursing, and she passed a large part of her time away from home. Even when she was at home her thoughts seemed far away, and Clerambault had never regained his former place in his daughter’s heart; another filled it now—Daniel. She treated her father coldly; he was the cause of her separation from the man of her heart, and this was a way of punishing him. And though she was too just not to reproach herself, still she could not alter; injustice is sometimes a consolation.
@@ -3452,7 +3444,7 @@ The disastrous folly of it had been clear to him at once, and this he owed not o
 
 「弗罗芒的就是那一种。」沙斯特内说。「他是英雄，因为他别的什么都做不成了，连做人也做不成；可他最可爱的一点是：尽管如此，他仍是一个真正的人。」
 
-第二天，克莱朗博同弗罗芒长谈了一次，这句话的真实性得到了充分的印证。这青年在自己的生命被毁之后勇气仍不离身，这就更值得称道，因为他从不曾自命为克己的使徒。他原怀着远大的希望和强健的抱负，以他的才华和蓬勃的青春，这些原是全然相称的；可不象他的朋友沙斯特内那样，他对于这场战争，从来不曾有过片刻的幻想。
+第二天，克莱朗博同弗罗芒长谈了一次，这句话的真实性得到了充分的印证。这青年在自己的生命被毁之后勇气仍不离身，这就更值得称道，因为他从不曾自命为克己的使徒。他原怀着远大的希望和强健的抱负，以他的才华和蓬勃的青春，这些原是全然相称的；可不像他的朋友沙斯特内那样，他对于这场战争，从来不曾有过片刻的幻想。
 
 这场大祸的痴愚，他一眼就看穿了；这不光亏得他敏锐的心智，也亏得那位启迪他的天使——从他的襁褓之时起，就用她自己纯净的精神，织成了儿子的灵魂。
 
@@ -3482,9 +3474,9 @@ Edmé Froment was not in the least a Tolstoyan pacifist. At first he thought the
 The young disciple was disposed to go farther than his master. Clerambault, who was naturally affectionate and rather weak, found his joy in communion with other men, and suffered even when divided in spirit from their errors. He was a confirmed self-doubter. He was prone to look in the eyes of the crowd for agreement with his ideas. He exhausted himself in futile efforts to reconcile his inward beliefs with the aspirations and the social struggles of his time. Froment, who had the soul of a chieftain in a helpless body, dauntlessly maintained that for him who bears the torch of a lofty ideal it is an absolute duty to hold it high over the heads of his comrades; that it would be wrong to confuse it in the other illuminations. The commonplace of democracies that Voltaire had less wit than Mr. Everybody is nonsense. … “*Democritus ait; Unus mihi pro populo est.* … To me an individual is as good as a thousand.” … Our modern faith sees in the social group the summit of human evolution, but where is the proof? Froment thought the greatest height was reached in an individual superiority. Millions of men have lived and died to produce one perfect flower of thought, for such are the superb and prodigal ways of nature. She spends whole peoples to make a Jesus, a Buddha, an Aeschylus, a Vinci, a Newton, or a Beethoven; but without these men, what would the people have been? Or humanity itself? We do not hold with the egotist ideal of the Superman. A man who is great is great for all his fellows; his individuality expresses and often guides millions of others; it is the incarnation of their secret forces, of their highest desires; it concentrates and realises them. The sole fact that a man was Christ, has exalted and lifted generations of humanity, filling them with the divine energy; and though nineteen centuries have since passed, millions have not ceased to aspire to the height of this example, though none has attained to it.
 
 ===Chinese===
-埃德梅·弗罗芒丝毫不带托尔斯泰式的和平主义。起初他把这场战争看作痴愚多于罪恶；倘若他是自由的，他也会象佩罗坦那样，退入艺术与思想的高雅赏玩之中，不去尝试同主流舆论对抗那件无望的事——对那舆论，他当时觉得鄙夷多于怜悯。自打他被强征参战，他不得不承认：这痴愚已被苦难如此大量地赎偿，再对它有所添加便是多余的了。人已在世上造出了自己的地狱，无须再行谴责。他在巴黎休假时，偶然读到克莱朗博的文章；这些文章让他看到，他还有比充当苦难同伴们的裁判官更好的事可做；去努力解救他们、同时担起自己那份共同的担子，要高贵得多。
+埃德梅·弗罗芒丝毫不带托尔斯泰式的和平主义。起初他把这场战争看作痴愚多于罪恶；倘若他是自由的，他也会像佩罗坦那样，退入艺术与思想的高雅赏玩之中，不去尝试同主流舆论对抗那件无望的事——对那舆论，他当时觉得鄙夷多于怜悯。自打他被强征参战，他不得不承认：这痴愚已被苦难如此大量地赎偿，再对它有所添加便是多余的了。人已在世上造出了自己的地狱，无须再行谴责。他在巴黎休假时，偶然读到克莱朗博的文章；这些文章让他看到，他还有比充当苦难同伴们的裁判官更好的事可做；去努力解救他们、同时担起自己那份共同的担子，要高贵得多。
 
-这位年轻的门徒是打算走得比老师更远的。克莱朗博天性温厚而软弱，他的喜乐在与众人的契合，哪怕在精神上被他们的谬误隔开，他也要受苦。他是个改不掉的自我怀疑者，惯于到人群的眼睛里去寻找对自己主张的赞同，又徒然耗尽自己，想把内心的信念同时代的抱负与社会的斗争调和起来。弗罗芒却在一具无能为力的躯壳里装着统帅的灵魂，他无所畏惧地断言：高举崇高理想火把的人，有绝对的本分把它高高举过同伴们的头顶；把它混进别的一片灯火里，那是错误的。民主国家的老生常谈，说伏尔泰的机智不如张三李四，全是胡话。……「德谟克利特说：Unus mihi pro populo est……对我来说，一个人抵得上千万人。」……我们现代的信仰把社会群体看作人类进化的顶点，可证据在哪里？弗罗芒认为，至高的高度是在个人的优越里达到的。千百万人生死往来，为的是催开一朵完美的思想之花；自然的道路就是这样豪奢、这样挥霍。她花掉整个整个的民族，来造出一个耶稣、一个佛陀、一个埃斯库罗斯、一个达·芬奇、一个牛顿或一个贝多芬；可若没有这些人，人民又会是什么样？人类自身又会是什么样？我们并不赞成超人那种利己主义的理想。一个伟大的人，他的伟大属于他所有的同伴；他的个性表达着、并且常常引导着千百万他人；它是他们隐秘的力量、他们最高愿望的化身；它把这一切凝聚起来，实现出来。单是一个人曾是基督这件事，就已提升、举扬了世世代代的人类，把神能灌注给他们；十九个世纪过去了，千万人仍在追求这个榜样的高度，虽无一人达到过。
+这位年轻的门徒是打算走得比老师更远的。克莱朗博天性温厚而软弱，他的喜乐在与众人的契合，哪怕在精神上被他们的谬误隔开，他也要受苦。他是个改不掉的自我怀疑者，惯于到人群的眼睛里去寻找对自己主张的赞同，又徒然耗尽自己，想把内心的信念同时代的抱负与社会的斗争调和起来。弗罗芒却在一具无能为力的躯壳里装着统帅的灵魂，他无所畏惧地断言：高举崇高理想火把的人，有绝对的本分把它高高举过同伴们的头顶；把它混进别的一片灯火里，那是错误的。民主国家的老生常谈，说伏尔泰的机智不如张三李四，全是胡话。……「德谟克利特说：一人于我如众民（*Unus mihi pro populo est*）……对我来说，一个人抵得上千万人。」……我们现代的信仰把社会群体看作人类进化的顶点，可证据在哪里？弗罗芒认为，至高的高度是在个人的优越里达到的。千百万人生死往来，为的是催开一朵完美的思想之花；自然的道路就是这样豪奢、这样挥霍。她花掉整个整个的民族，来造出一个耶稣、一个佛陀、一个埃斯库罗斯、一个达·芬奇、一个牛顿或一个贝多芬；可若没有这些人，人民又会是什么样？人类自身又会是什么样？我们并不赞成超人那种利己主义的理想。一个伟大的人，他的伟大属于他所有的同伴；他的个性表达着、并且常常引导着千百万他人；它是他们隐秘的力量、他们最高愿望的化身；它把这一切凝聚起来，实现出来。单是一个人曾是基督这件事，就已提升、举扬了世世代代的人类，把神能灌注给他们；十九个世纪过去了，千万人仍在追求这个榜样的高度，虽无一人达到过。
 
 ===Original===
 Thus understood, the ideal individualist is more productive for human society than the ideal communist, who would lead us to the mechanical perfection of the beehive, and at the very least he is indispensable as corrective and complement.
@@ -3570,7 +3562,7 @@ So all these worthy folks passed sentence on a fellow-citizen on the slightest i
 An active nationalist newspaper was eager in stirring up the evil instincts that lay below the surface. It lived on the exploitation of hatred and suspicion, which it called “working for the regeneration of France,”—France being reduced to this paper and its friends. It published “Cleramboche,” a collection of sanguinary articles, like those which succeeded so well against Jaurès; it roused people by declaring that the traitor owed his safety to occult influences, and that he would make his escape, if he were not carefully watched; and finally it appealed to popular justice.
 
 ===Chinese===
-对他的案子进入了一个新阶段；这时他被控违反 1914 年八月五日的法律——「战时惩治泄密法」。他被控在工人阶级中进行和平主义宣传，据称图龙散发克莱朗博的文章是得了作者同意的；可这全无根据，因为图龙完全能够证明：克莱朗博对这种宣传一无所知，更没有授权过。
+对他的案子进入了一个新阶段；这时他被控违反 1914 年 8 月 5 日的法律——「战时惩治泄密法」。他被控在工人阶级中进行和平主义宣传，据称图龙散发克莱朗博的文章是得了作者同意的；可这全无根据，因为图龙完全能够证明：克莱朗博对这种宣传一无所知，更没有授权过。
 
 然而，奇怪得很，图龙却不肯就这类事情起誓。他的态度蹊跷：他不陈述事实，反倒支吾其词，仿佛有什么要遮掩；那样子几乎像是故意要人注意到这一点——若不是他处处小心，本会惹起怀疑的。不巧，这些怀疑偏又斜斜地落到克莱朗博身上，虽然他既没说什么对他不利的话，也没说对任何人不利的；实际上他什么也不肯讲，却让人隐约觉得：只要他愿意……可他不愿意。克莱朗博同他当面对质，他的态度无可挑剔，真够得上骑士风度。他手按胸口，声明他对伟大的「导师」「朋友」怀有儿子般的敬慕；克莱朗博耐着性子，后来实在不耐烦了，恳求他简单说说他们之间到底有过什么事，对方却一味表白他「至死不渝的忠忱」。别的他宁可不说；他的证词无可补充；一切全是他的错。
 
@@ -3650,13 +3642,13 @@ He stopped, but from the faintly-lighted bed came Froment’s voice, continuing:
 
 > 「黑暗遮盖大地，
 
-> 「幽暗遮盖万民。……」
+> 幽暗遮盖万民。……」
 
 他停住了；可是从那张微光映照的床上，传来了弗罗芒的声音，接着往下念：
 
 > 「你兴起吧，因为山巅之上，
 
-> 「已有光芒闪耀。……」
+> 已有光芒闪耀。……」
 
 ===Original===
 “Yes, the light will dawn,” said Madame Froment; she was sitting on the foot of the bed in the dark near Clerambault; he leaned forward and took her hand. It was as if a thrill widened through the room, like a ripple over water.
@@ -3704,7 +3696,7 @@ When they separated, with a deep mutual feeling, but in silence—for they feare
 
 「他？你们说的是谁？」韦里耶医生问。可不等回答出来，大家已都知道要说出的那个词了：
 
-「携光而来者，将要得胜的神。……
+「携光而来者，将要得胜的神。……」
 
 「你们在等一位神么？」老教授说。「你们相信奇迹么？」
 
@@ -3770,7 +3762,7 @@ It was so sweet to find each other again!—When she had had a good cry on Clera
 
 「咱们多倒霉啊！……你『大概』撞了脸？……绊了一跤？……」她盯着他的脸看，忽然喊道：
 
-「不是这么回事！……
+「不是这么回事！……」
 
 「我真是摔的，我向你保证。……」
 
@@ -3908,7 +3900,7 @@ I shall no longer be solitary! I feel that I have never been in truth alone. My 
 ===Chinese===
 自由！……这叫他如此酣醉的自由，究竟是什么呢？这他既是主子又是奴隶的自由——这专横的、非自由不可的需要？他心里明白得很：同旁人一样，他并没有挣脱那些永恒的束缚；只是他奉的号令与旁人不同；号令与号令是不一样的。自由这个词，不过是那位统治世界的看不见的君王的一道清越崇高的敕令……我们称它为必然。正是她，激励前卫的人们起而反叛，使他们同那盲从的芸芸众生拖在身后的沉重往昔决裂；因为她是永恒现在的战场，过去与未来必须在那里永远角力；在这片战场上，古老的法则被战胜，好让位给新的法则，而新的法则转过来又将被战胜。
 
-哦，自由！你永远戴着镣铐，可那不是往昔沉重的铁镣；因为每一场斗争都扩大了你的囚牢。谁能说得准呢？也许日后，囚墙会轰然倒塌。……可是在此之前，你要拯救的人们却在抗拒你。你被唤作公敌，唤作「以一人敌众人」（The One against All）。想想吧，这绰号竟落到了软弱而平凡的克莱朗博头上！可他此刻并不记得这个；他的思绪正充盈着那一位——自地球上有人以来，他就一直存在的那一位；那位从不停歇地同人们的愚妄作战、好教他们得救的——*众人之所共拒者*。……多少个世代里，人们把他排斥、把他碾碎！可是在他的痛楚中央，一种超自然的喜乐支撑着他；他是自由的神圣的金色的种子，不知从哪一束穗上落下，自第一片混沌以来，就在命运的黑暗里播下光的胚芽。在人类蛮荒的心底，这纤弱的原子找到了庇护所；它同那碾磨、拗折生灵的种种基本法则搏斗；而那小小的金种不知疲倦地生长，于是人——一切造物中最弱小的——向自然进军，同她作战。在这场巨人的决斗里，他每一步都淌一滴血；他不但在身外的世界里同自然作战，还得在他自己身上同她作战，因为他本是她的一部分。这是最艰苦的一战：自己同自己分裂的人的战争；到头来谁胜谁负？一边是自然，驾着她铁的战车，把一个个世界、一个个民族掷进深渊；另一边只有——圣言。难怪你们发笑，你们这些奴隶！难怪武力的仆从们说，这好比「一条癞狗对着急驰火车的车轮狂吠」。不错，倘若人只是命运铁锤下徒然扭动的一块物质；可他身上有一种精神，懂得击中阿喀琉斯的脚踵，击中歌利亚的额头。只要让他拧下一颗螺帽，疾驰的火车便翻倒了，行程便止住了。行星的漩流，人类混沌的群团，在解放精神的道道闪电的照彻下滚过世代：佛陀，诸圣哲，耶稣——一切砸镣铐的人！我看得见闪电来了，觉得出它穿过我的战栗，像马蹄下迸起的火星。空气因它而震颤，浓密的恨的乌云轰然聚拢。火焰窜起来了！倘若你独自面对全世界，难道就有理由抱怨么？你挣脱了压碎人的轭，杀出了一条路，像一场噩梦里，人在黑暗的水中挣扎着撕裂自己。你沉下去，透不过气；忽然，凭着绝望的一搏，你把自己抛出浪头所及之外，精疲力竭、却安然无恙地跌在岸上。这些人伤了我？那更好，我将在自由的空气里醒来。
+哦，自由！你永远戴着镣铐，可那不是往昔沉重的铁镣；因为每一场斗争都扩大了你的囚牢。谁能说得准呢？也许日后，囚墙会轰然倒塌。……可是在此之前，你要拯救的人们却在抗拒你。你被唤作公敌，唤作「以一人敌众人」（The One against All）。想想吧，这绰号竟落到了软弱而平凡的克莱朗博头上！可他此刻并不记得这个；他的思绪正充盈着那一位——自地球上有人以来，他就一直存在的那一位；那位从不停歇地同人们的愚妄作战、好教他们得救的——*众人之所共拒者*。……多少个世代里，人们把他排斥、把他碾碎！可是在他的痛楚中央，一种超自然的喜乐支撑着他；他是自由的神圣的金色的种子，不知从哪一束穗上落下，自第一片混沌以来，就在命运的黑暗里播下光的胚芽。在人类蛮荒的心底，这纤弱的原子找到了庇护所；它同那碾磨、拗折生灵的种种基本法则搏斗；而那小小的金种不知疲倦地生长，于是人——一切造物中最弱小的——向自然进军，同她作战。在这场巨人的决斗里，他每一步都淌一滴血；他不但在身外的世界里同自然作战，还得在他自己身上同她作战，因为他本是她的一部分。这是最艰苦的一战：自己同自己分裂的人的战争；到头来谁胜谁负？一边是自然，驾着她铁的战车，把一个个世界、一个个民族掷进深渊；另一边只有——圣言。难怪你们发笑，你们这些奴隶！难怪武力的仆从们说，这好比「一条癞狗对着疾驰火车的车轮狂吠」。不错，倘若人只是命运铁锤下徒然扭动的一块物质；可他身上有一种精神，懂得击中阿喀琉斯的脚踵，击中歌利亚的额头。只要让他拧下一颗螺帽，疾驰的火车便翻倒了，行程便止住了。行星的漩流，人类混沌的群团，在解放精神的道道闪电的照彻下滚过世代：佛陀，诸圣哲，耶稣——一切砸镣铐的人！我看得见闪电来了，觉得出它穿过我的战栗，像马蹄下迸起的火星。空气因它而震颤，浓密的恨的乌云轰然聚拢。火焰窜起来了！倘若你独自面对全世界，难道就有理由抱怨么？你挣脱了压碎人的轭，杀出了一条路，像一场噩梦里，人在黑暗的水中挣扎着撕裂自己。你沉下去，透不过气；忽然，凭着绝望的一搏，你把自己抛出浪头所及之外，精疲力竭、却安然无恙地跌在岸上。这些人伤了我？那更好，我将在自由的空气里醒来。
 
 是的，威吓着的世界，我确实挣脱了你的镣铐，我永远不会再被锁上；而我那常叫我苦苦相搏的、被你憎恨的意志——我的意志，如今已在你身上。你同我一样渴望自由，这渴望使你受苦，使你成为我的敌人；可是如今，纵然你杀了我，你已看见了我身上的光；一经看见，你就再也无法拒绝它。那就打吧！可你要知道：同我作战，也就是同你自己作战；你早已败定了；而当我自卫的时候，我自卫的也是你。*以一人敌众人者*，就是*为众人之一者*，并且不久将是*与众人合一者*。
 
@@ -3962,7 +3954,7 @@ With the usual mobility of the French mind, the pessimists of yesterday began to
 
 法国人的心思照例说变就变，昨天的悲观派已经开始为迫近的胜利呐喊了。莫罗已经在提前盘算激情冷却、常识回归之后的事。各国的和解、克莱朗博主张的胜利，不久就会接踵而来。他劝大家别太得意忘形，又自得其乐地描画起和约签订之日的情形；因为和平总有一天要来的。
 
-「让我来假想一下，」他说，「停战后的头一个夜晚，我凌空浮在这城的上空——像踩着高跷的魔鬼。我看见数不清的哀伤的心，躲在紧闭的百叶窗后，隔开街上的欢呼。这些心整整四年绷着，指望一场胜利来给他们的悲恸一个意义；如今可以松手了——或者垮下来，睡去，也许死去。政客们会盘算怎样最快捷、最有油水地利用这场成功；若是先前押错了宝，就地一个筋斗翻过来就是。职业军人们会把战争拖得越久越好；拖不成的时候，就以最短的期限筹划下一场。战前的和平主义者全会钻出洞来，各就各位，作出动人的欢欣之状；而他们那些五年来一直在后方敲鼓的老领袖，会重新露面，手里擎着橄榄枝，笑容满面，大谈兄弟之爱。那些在战壕里赌咒永志不忘的人，会把递到面前的一切解释与道贺照单全收。不忘，多腻味啊！五年耗人的疲乏，单凭那厌倦、烦闷、或巴望早点收场，叫你什么都肯接受；于是得胜的鼓乐将淹没败者的哭喊。多数人唯一的心事，是回到战前那套昏昏欲睡的老习惯里去；先在坟头上跳舞，随后往坟头上一躺，睡他一觉；过不了多久，这场战争就不过是晚间吹牛的谈资了。说不定他们真能把它忘个干净，好让死亡之舞重新开场；——当然不是立刻，是等我们歇足了之后。于是处处是和平，直到重新处处是战争的那一天。按如今人们赋予这两个词的意思，朋友们，和平与战争不过是同一只瓶子上的两张不同标签。这叫我想起波姆巴王（King Bomba）说他那些勇士兵丁的话：随你给他们穿红穿绿，他们照样撒腿就跑。一个说和平，一个说战争，谁都当不得真；有的只是普遍的奴役，众生像潮汐般被推来涌去；只要没有坚强的灵魂从人海的上面站起来，只要没有人敢同拨弄这巨众的命运作战，这局面就会一直继续下去。」
+「让我来假想一下，」他说，「停战后的头一个夜晚，我凌空浮在这城的上空——像踩着高跷的魔鬼。我看见数不清的哀伤的心，躲在紧闭的百叶窗后，隔开街上的欢呼。这些心这些年来一直绷着，指望一场胜利来给他们的悲恸一个意义；如今可以松手了——或者垮下来，睡去，也许死去。政客们会盘算怎样最快捷、最有油水地利用这场成功；若是先前押错了宝，就地一个筋斗翻过来就是。职业军人们会把战争拖得越久越好；拖不成的时候，就以最短的期限筹划下一场。战前的和平主义者全会钻出洞来，各就各位，作出动人的欢欣之状；而他们那些五年来一直在后方敲鼓的老领袖，会重新露面，手里擎着橄榄枝，笑容满面，大谈兄弟之爱。那些在战壕里赌咒永志不忘的人，会把递到面前的一切解释与道贺照单全收。不忘，多腻味啊！五年耗人的疲乏，单凭那厌倦、烦闷、或巴望早点收场，叫你什么都肯接受；于是得胜的鼓乐将淹没败者的哭喊。多数人唯一的心事，是回到战前那套昏昏欲睡的老习惯里去；先在坟头上跳舞，随后往坟头上一躺，睡他一觉；过不了多久，这场战争就不过是晚间吹牛的谈资了。说不定他们真能把它忘个干净，好让死亡之舞重新开场；——当然不是立刻，是等我们歇足了之后。于是处处是和平，直到重新处处是战争的那一天。按如今人们赋予这两个词的意思，朋友们，和平与战争不过是同一只瓶子上的两张不同标签。这叫我想起波姆巴王（King Bomba）说他那些勇士兵丁的话：随你给他们穿红穿绿，他们照样撒腿就跑。一个说和平，一个说战争，谁都当不得真；有的只是普遍的奴役，众生像潮汐般被推来涌去；只要没有坚强的灵魂从人海的上面站起来，只要没有人敢同拨弄这巨众的命运作战，这局面就会一直继续下去。」
 
 「同自然作战，」库朗热说。「你要违抗她的法则么？」
 
@@ -4024,7 +4016,7 @@ They laid him down on a bench; a little crowd gathered, more curious than shocke
 
 「收场只有一个法子：打到底。仗拖这么久，就是和平主义者的罪过。」
 
-「简直可以说，仗就是他们打起来的；德国佬就指望他们呢。没有那些傻子，根本就打不起来。」半昏迷地躺在那里的克莱朗博，想起了那个往扬·胡斯（John Huss）四周堆起的柴堆上扔柴禾的老太婆……*Sancta simplicitas*（圣洁的单纯啊）。
+「简直可以说，仗就是他们打起来的；德国佬就指望他们呢。没有那些傻子，根本就打不起来。」半昏迷地躺在那里的克莱朗博，想起了那个往扬·胡斯（John Huss）四周堆起的柴堆上扔柴禾的老太婆……圣洁的单纯啊（*Sancta simplicitas*）。
 
 ===Original===
 Vaucoux had not attempted to get away, but let them take the revolver out of his hand without resistance. They held his arms fast, and he stood looking at his victim, whose eyes met his; each thought of his son.

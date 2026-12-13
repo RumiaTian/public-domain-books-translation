@@ -15,7 +15,6 @@ Archibald, mark you, whose golf was a kind of blend of hockey, Swedish drill, an
 I know the ordeal I must face when I make such a statement. I see clearly before me the solid phalanx of men from Missouri, some urging me to tell it to the King of Denmark, others insisting that I produce my Eskimos. Nevertheless, I do not shrink. I state once more that in his thirty-first year Archibald Mealing went in for a golf championship, and won it.
 ===Chinese===
 我知道说这话得闯什么关。我分明看见眼前黑压压一片由密苏里来的汉子结成的方阵，有的催我把这事讲给丹麦国王听，有的非逼我交出爱斯基摩人验看。尽管如此，我并不畏缩。我重申一遍：三十一岁那年，阿奇博尔德·米林报名参加了一场高尔夫锦标赛，而且夺了冠。
----
 ===Original===
 Archibald belonged to a select little golf club, the members of which lived and worked in New York, but played in Jersey. Men of substance, financially as well as physically, they had combined their superfluous cash and with it purchased a strip of land close to the sea. This land had been drained﻿—to the huge discomfort of a colony of mosquitoes which had come to look on the place as their private property﻿—and converted into links, which had become a sort of refuge for incompetent golfers. The members of the Cape Pleasant Club were easygoing refugees from other and more exacting clubs, men who pottered rather than raced round the links; men, in short, who had grown tired of having to stop their game and stand aside in order to allow perspiring experts to whiz past them. The Cape Pleasant golfers did not make themselves slaves to the game. Their language, when they foozled, was gently regretful rather than sulphurous. The moment in the day’s play which they enjoyed most was when they were saying: “Well, here’s luck!” in the clubhouse.
 ===Chinese===
@@ -196,7 +195,6 @@ McCay reached out for his glass.
 “Oh, no,” said the paragon modestly. “Have another cigar?”
 ===Chinese===
 “哪里哪里，”这位楷模谦虚地说。“再来支雪茄？”
----
 ===Original===
 In order that the reader may get the mental half-Nelson on the plot of this narrative which is so essential if a short story is to charm, elevate, and instruct, it is necessary now, for the nonce (but only for the nonce), to inspect Archibald’s past life.
 ===Chinese===
@@ -237,12 +235,10 @@ He broke off here to squash a hornet; but Margaret had heard enough. “Are you 
 “Me?” said Archibald fervently. “Me? Why, I eat ’em alive!”
 ===Chinese===
 “我？”阿奇博尔德热切地说。“我？嘿，我把他们生吞活剥！”
----
 ===Original===
 And that was how all the trouble had started. It had meant unremitting toil for Archibald. He felt that he had set himself a standard from which he must not fall. He bought every new volume of poetry which was praised in the press, and learned the reviews by heart. Every evening he read painfully a portion of the classics. He plodded through the poetry sections of Bartlett’s *Familiar Quotations*. Margaret’s devotion to the various bards was so enthusiastic, and her reading so wide, that there were times when Archibald wondered if he could endure the strain. But he persevered heroically, and so far had not been found wanting. But the strain was fearful.
 ===Chinese===
 麻烦的开端便是如此。对阿奇博尔德来说，这意味着没完没了的苦役。他觉得自己立下了一个万不可失守的标准。凡是报端称誉的诗集新著，他本本必买，再把书评背得滚瓜烂熟。每天晚上，他都苦哈哈地啃一段经典。巴特利特《名言警句选》（*Familiar Quotations*）的诗文部分，他一寸一寸地啃了下来。玛格丽特对各路诗仙的热情如此高涨，涉猎又如此渊博，以至于阿奇博尔德有时怀疑自己撑不撑得住这份苦刑。但他英雄般地坚持了下来，至今没有露怯。只是这份煎熬实在骇人。
----
 ===Original===
 The early stages of the Cape Pleasant golf tournament need no detailed description. The rules of match play governed the contests, and Archibald disposed of his first three opponents before the twelfth hole. He had been diffident when he teed off with McCay in the first round, but, finding that he defeated the secretary with ease, he met one Butler in the second round with more confidence. Butler, too, he routed; with the result that, by the time he faced Sigsbee in round three, he was practically the conquering hero. Fortune seemed to be beaming upon him with almost insipid sweetness. When he was trapped in the bunker at the seventh hole, Sigsbee became trapped as well. When he sliced at the sixth tee, Sigsbee pulled. And Archibald, striking a brilliant vein, did the next three holes in eleven, nine, and twelve; and, romping home, qualified for the final.
 ===Chinese===
@@ -283,7 +279,6 @@ Sigsbee drew Gossett aside.
 “Not at all,” said Sigsbee.
 ===Chinese===
 “哪里哪里。”西格斯比说。
----
 ===Original===
 Archibald was now preparing to drive off from the first tee. He did this with great care. Everyone who has seen Archibald Mealing play golf knows that his teeing off is one of the most impressive sights ever witnessed on the links. He tilted his cap over his eyes, waggled his club a little, shifted his feet, waggled his club some more, gazed keenly towards the horizon for a moment, waggled his club again, and finally, with the air of a Strong Man lifting a bar of iron, raised it slowly above his head. Then, bringing it down with a sweep, he drove the ball with a lofty slice some fifty yards. It was rarely that he failed either to slice or pull his ball. His progress from hole to hole was generally a majestic zigzag.
 ===Chinese===
@@ -408,7 +403,6 @@ By the time that Archibald, putting with the care of one brushing flies off a sl
 Just at that moment he happened to look at his watch, and the sight was like a douche of cold water. The hands stood at five minutes to one.
 ===Chinese===
 恰在此时，他偶然看了眼手表，那一眼好比一盆冷水兜头浇下。指针指着差五分一点。
----
 ===Original===
 Let us pause and ponder on this point for a while. Let us not dismiss it as if it were some mere trivial, everyday difficulty. You, dear reader, play an accurate, scientific game and beat your opponent with ease every time you go the links, and so do I; but Archibald was not like us. This was the first occasion on which he had ever felt that he was playing well enough to give him a chance of defeating a really good man. True, he had beaten McCay, Sigsbee, and Butler in the earlier rounds; but they were ignoble rivals compared with Gossett. To defeat Gossett, however, meant the championship. On the other hand, he was passionately devoted to Margaret Milsom, whom he was due to meet at the end of the boardwalk at one sharp. It was now five minutes to one, and the end of the boardwalk still a mile away.
 ===Chinese===
@@ -477,7 +471,6 @@ The first ran: “Good luck. Hope you win. McCay.” The second also ran: “Goo
 As he spoke, Archibald, close beside him, was looking at his watch. The hands stood at a quarter to two.
 ===Chinese===
 他说话的当儿，紧挨着他站着的阿奇博尔德正在看表。指针指着差一刻两点。
----
 ===Original===
 Margaret and her mother were seated in the parlour when Archibald arrived. Mrs. Milsom, who had elicited the fact that Archibald had not kept his appointment, had been saying “I told you so” for some time, and this had not improved Margaret’s temper. When, therefore, Archibald, damp and dishevelled, was shown in, the chill in the air nearly gave him frostbite. Mrs. Milsom did her celebrated imitation of the Gorgon, while Margaret, lightly humming an air, picked up a weekly paper and became absorbed in it.
 ===Chinese===
@@ -558,7 +551,6 @@ He handed Archibald the missing pouch.
 “No, Archibald Mealing, he does *not* mean this afternoon,” said Mrs. Milsom. “Stuyvesant, speak! From what train did that guf﻿—did Mr. Mealing alight when he dropped the tobacco-pouch?”
 ===Chinese===
 “不，阿奇博尔德·米林，他说的*不是*下午，”米尔索姆太太说。“斯泰弗森特，你说！那个憨——那位米林先生掉烟丝袋的时候，是从哪趟火车上下的车？”
----
 ===Original===
 “The ten o’clock, the fellow told me. Said he would have given it back to him then only he sprinted off in the deuce of a hurry.”
 ===Chinese===

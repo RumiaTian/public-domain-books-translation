@@ -213,9 +213,10 @@ At a little distance a small plot of ground enclosed by a stone wall caught his 
 不远处，一小块石墙围起的墓地吸引了他的注意。他并无明确目的，起身走了过去。场地中央矗立着一座方正厚重的琢石纪念碑，因年代久远而呈褐色，棱角已被风雨侵蚀，斑驳长满苔藓与地衣。厚重石块之间的缝隙里生出一绺绺野草，草根的撬力已将石块撑开。面对这座雄心勃勃的建筑发出的挑战，时间已将毁灭之手覆于其上，不久它便将“与尼尼微和推罗同归尘土”。在一侧的铭文中，他的目光捕捉到一个熟悉的名字。他激动得浑身颤抖，探身越过石墙读道：
 
 > **黑曾旅**
-> 谨以此碑纪念
-> 阵亡于斯通河战役之将士
-> 1862年12月31日
+> 谨以此碑
+> 纪念麾下将士
+> 阵亡于
+> 斯通河战役，1862年12月31日
 
 ===Original===
 The man fell back from the wall, faint and sick. Almost within an arm’s length was a little depression in the earth; it had been filled by a recent rain—a pool of clear water. He crept to it to revive himself, lifted the upper part of his body on his trembling arms, thrust forward his head and saw the reflection of his face, as in a mirror. He uttered a terrible cry. His arms gave way; he fell, face downward, into the pool and yielded up the life that had spanned another life.

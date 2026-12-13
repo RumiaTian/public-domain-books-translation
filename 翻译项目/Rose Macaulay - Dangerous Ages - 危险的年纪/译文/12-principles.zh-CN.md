@@ -1,6 +1,6 @@
-## X Principles / 原则
+## X Principles / 第十章 原则
 
-### I / 第一章
+### I / 一
 
 ===Original===
 Through the late September and October days Gerda would lie on a wicker couch in the conservatory at Windover, her sprained leg up, her broken wrist on a splint, her mending head on a soft pillow, and eat pears. Grapes too, apples, figs, chocolates of course—but particularly pears. She also wrote verse, and letters to Barry, and drew in pen and ink, and read Sir Leo Chiozza Money’s *Triumph of Nationalisation* and Mrs. Snowden on Bolshevik Russia, and *Lady Adela*, and *Côterie*, and listened while Neville read Mr. W. H. Mallock’s *Memoirs* and Disraeli’s *Life*. Her grandmother (Rodney’s mother) sent her *The Diary of Opal Whiteley*, but so terrible did she find it that it caused a relapse, and Neville had to remove it. She occasionally struggled in vain with a modern novel, which she usually renounced in perplexity after three chapters or so. Her taste did not lie in this direction.
@@ -32,7 +32,7 @@ So, surrounded by books from the *Times* library, and by nearly all the weekly a
 ===Chinese===
 因此，尽管被《泰晤士报》图书馆的书籍和几乎所有周刊月刊包围（本迪什一家和许多其他人一样，虽然遗憾，但觉得必须看看这些），格尔达独处时大部分时间还是躺着做梦、吃梨。
 
-### II / 第二章
+### II / 二
 
 ===Original===
 Barry came down for weekends. He and Gerda had declared their affections towards one another even at the Looe infirmary, where Gerda had been conveyed from the scene of accident. It had been no moment then for anything more definite than statements of reciprocal emotion, which are always cheering in sickness. But when Gerda was better, well enough, in fact, to lie in the Windover conservatory, Barry came down from town and said, "When shall we get married?"
@@ -340,7 +340,7 @@ They parted on that. The thing had not grown serious yet; they could still joke 
 ===Chinese===
 他们就此分手。事情还没变得严重；他们还能开玩笑。
 
-### III / 第三章
+### III / 三
 
 ===Original===
 Though Gerda said "What’s the use of my talking about it to people when I’ve made up my mind?" and though she had not the habit of talking for conversation’s sake, she did obediently open the subject with her parents, in order to assure herself beyond a doubt what they felt about it. But she knew already that their opinions were what you might expect of parents, even of broad-minded, advanced parents, who rightly believed themselves not addicted to an undiscriminating acceptance of the standards and decisions of a usually mistaken world. But Barry was wrong in saying they weren’t institutionalists; they were. Parents are.
@@ -352,13 +352,13 @@ Though Gerda said "What’s the use of my talking about it to people when I’ve
 Rodney was more opinionated than Neville, on this subject as on most others. He said, crossly, "It’s a beastly habit, unlegitimatised union. When I say beastly, I mean beastly; nothing derogatory, but merely like the beasts—the other beasts, that is."
 
 ===Chinese===
-在这个问题上，罗德尼（Rodney）比内维尔更固执，在大多数其他问题上也是。他生气地说：“这是个坏习惯，非合法的结合。当我说坏时，我就是指坏；没有贬义，只是像野兽——其他野兽，我是说。”
+在这个问题上，罗德尼（Rodney）比内维尔更固执，在大多数其他问题上也是。他生气地说：“这是个野兽般的习惯，非合法的结合。我说野兽般，就是字面意义上的野兽般；没有贬义，只是像野兽——我是说像其他野兽那样。”
 
 ===Original===
 Gerda said "Well, that’s not really an argument against it. In that sense it’s beastly when we sleep out instead of in bed, or do lots of other quite nice things. The way men and women do things isn’t necessarily the best way," and there Rodney had to agree with her. He fell back on "It’s unbusinesslike. Suppose you have children?" and Gerda, who had supposed all that with Barry, sighed. Rodney said a lot more, but it made little impression on her, beyond corroborating her views on the matrimonial theories of middle-aged people.
 
 ===Chinese===
-格尔达说：“嗯，那不是真的反对它的理由。从那个意义上说，我们不在床上而在外面睡觉是坏习惯，或者做许多其他相当美好的事情也是坏习惯。男人和女人做事的方式不一定是最好的方式，”罗德尼不得不同意她的观点。他退而求其次说：“这不务正业。假设你有了孩子怎么办？”格尔达和巴里已经考虑过所有这些，叹了口气。罗德尼说了很多，但对她没什么影响，只是证实了她对中年人婚姻理论的看法。
+格尔达说：“嗯，那不是真的反对它的理由。从那个意义上说，我们不在床上而在户外睡觉也是野兽般的，或者做许多其他相当美好的事情也是野兽般的。男人和女人做事的方式不一定是最好的方式，”罗德尼不得不同意她的观点。他退而求其次说：“这不合章法。假设你有了孩子怎么办？”格尔达和巴里已经考虑过所有这些，叹了口气。罗德尼说了很多，但对她没什么影响，只是证实了她对中年人婚姻理论的看法。
 
 ===Original===
 Neville made rather more. To Neville Gerda said "How can I go back on everything I’ve always said and thought about it, and go and get married? It would be so *reactionary*."
@@ -490,7 +490,7 @@ So did Neville.
 "I can’t help it, mother. I can’t do what I don’t approve of for that. How could I?"
 
 ===Chinese===
-“我没办法，母亲。我不能因为那就不做我不赞成的事。我怎么能呢？”
+“我没办法，母亲。我不能为了那个就去做我不赞成的事。我怎么能呢？”
 
 ===Original===
 "No, darling, of course you couldn’t; I apologise. But do try and see if you can’t get to approve of it, or anyhow to be indifferent about it. Such a little thing! It isn’t as if Barry wanted you to become a Mormon or something. … And after all you can’t accuse him of being retrograde, or Victorian, if you like to use that silly word, or lacking in ideals for social progress—can you? He belongs to nearly all your illegal political societies, doesn’t he? Why, his house gets raided for leaflets from time to time. I don’t think they ever find any, but they look, and that’s something. You can’t call Barry hidebound or conventionally orthodox."
@@ -514,13 +514,13 @@ So did Neville.
 Gerda shuddered. "Aunt Rosalind … she wouldn’t understand at all. …"
 
 ===Chinese===
-格尔达打了个寒颤。“罗莎琳德姨妈……她根本不会理解。……”
+格尔达打了个寒颤。“罗莎琳德舅妈……她根本不会理解。……”
 
 ===Original===
 But the dreadful thought was, as Neville had intended, implanted in her that, of all her elder relatives, it was only Aunt Rosalind who, though she mightn’t understand, might nevertheless agree. Aunt Rosalind on free unions … that would be terrible to have to hear. For Aunt Rosalind would hold with them not because she thought them right but because she enjoyed them—the worst of reasons. Gerda somehow felt degraded by the introduction into the discussion of Aunt Rosalind, whom she hated, whom she knew, without having been told so, that her mother and all of them hated. It dragged it down, made it vulgar.
 
 ===Chinese===
-但可怕的想法——正如内维尔所打算的——植入了她心中：在所有年长的亲戚中，只有罗莎琳德姨妈，虽然她可能不理解，却可能同意。罗莎琳德姨妈谈自由结合……那将是很可怕的，不得不听。因为罗莎琳德姨妈赞同它们不是因为她认为它们对，而是因为她喜欢它们——最糟的理由。格尔达不知为何感到被贬低了，因为把罗莎琳德姨妈引入了讨论，她恨她，她知道，虽然没被告知，她母亲和所有人都恨她。这贬低了它，使它庸俗了。
+但可怕的想法——正如内维尔所打算的——植入了她心中：在所有年长的亲戚中，只有罗莎琳德舅妈，虽然她可能不理解，却可能同意。罗莎琳德舅妈谈自由结合……那将是很可怕的，不得不听。因为罗莎琳德舅妈赞同它们不是因为她认为它们对，而是因为她喜欢它们——最糟的理由。格尔达不知为何感到被贬低了，因为把罗莎琳德舅妈引入了讨论，她恨她，她知道，虽然没被告知，她母亲和所有人都恨她。这贬低了它，使它庸俗了。
 
 ===Original===
 Gerda lay back in silence, the springs of argument and talk dried in her. She wanted Kay.
@@ -532,7 +532,7 @@ Gerda lay back in silence, the springs of argument and talk dried in her. She wa
 It was no use; they couldn’t meet. Neville could not get away from her traditions, nor Gerda from hers.
 
 ===Chinese===
-没用；他们无法达成一致。内维尔无法摆脱她的传统，格尔达也无法摆脱她的。
+没用；她们无法达成一致。内维尔无法摆脱她的传统，格尔达也无法摆脱她的。
 
 ===Original===
 Neville, to change the subject (though scarcely for the better), read her *The Autobiography of Mrs. Asquith* till teatime.
@@ -540,7 +540,7 @@ Neville, to change the subject (though scarcely for the better), read her *The A
 ===Chinese===
 内维尔为了转换话题（虽然情况并未好转），给她读《阿斯奎斯太太的自传》直到下午茶时间。
 
-### IV / 第四章
+### IV / 四
 
 ===Original===
 They all talked about it again, and said the same things, and different things, and more things, and got no nearer one another with it all. Soon Barry and Gerda, each comprehending the full measure of the serious intent of the other, stood helpless before it, the one in half-amused exasperation, the other in obstinate determination.

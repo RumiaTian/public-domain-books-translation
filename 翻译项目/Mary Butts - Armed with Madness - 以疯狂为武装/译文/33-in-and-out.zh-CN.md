@@ -36,8 +36,6 @@ On his way down the drive Carston knew what you did. In Trollope, in cases of sp
 ===Chinese===
 “我凌晨两点才离开墓地，说了声‘是我’，打那以后就一直待在这儿。夜里顶着雾走路，走得腻透了。我什么都告诉他了。进来吧。”
 
----
-
 ===Original===
 Felix woke, rolled over in a flood of gold-spangled dust to find himself lapped in faultless health and spirits. Paris’ morning surprise for her children, last night’s debauch innocent as a game of kiss-in-the-ring. Last night’s resolution clarified and unimpaired. He had Boris to find and explain to him what he had meant. Claim his own. He shaved his hardly perceptible beard, whistling an air from *Louise*. Paris was waiting for him, had given him the day, now in midmorning, which would only be begun by night.
 
@@ -85,8 +83,6 @@ Curiously, that fanned Felix. The older boy for the first time liked him well. W
 
 ===Chinese===
 “好，”菲利克斯说，“我就一家一家地找。”
-
----
 
 ===Original===
 Boris woke up. The young head, a little brutal and afraid in sleep, on waking lost those expressions. “*Comme j’ai fait la bombe hier*,” rubbing his eyes like a baby. A sixth-floor room in a cheap hotel in old Paris has no romantic quality. It was as much as Boris could do to rise nightly like some sort of phoenix out of the ashes of old clothes, torn socks, and Russian newspapers. A miserably recognisable room, in a bitter world now burning under the sun-cracked roof, with no room in it for penniless, palace-reared brats. No excuse for the room either. A shameless, shameful pity of disorder, and want not above the trickery. Only on the lavabo shelf there was some sort of order, and a glass full of brushes for the bright white teeth.
@@ -154,8 +150,6 @@ And Felix, brimmed with grace, said:
 ===Chinese===
 “我这趟专为告诉你一声。一个钟头后，弗瓦约碰头。”
 
----
-
 ===Original===
 In another room, in another hotel, in a chaos of elegant poverty, Scylla answered the telephone bell. Philip’s voice said:
 
@@ -196,7 +190,7 @@ The voice changed:
 “Well, she might have married him herself once,” and rang off and sat still. This would not do. If their alliance was not to break up, she must get the idea out of Clarence’s head. Played into Clarence’s hands, she had: to finish her with Picus: give Clarence the game. Subtle-minded, he would know how to bitch things more than they were already bitched. All to bitch Lydia for bitching her. God, what a world! So much for Sanc-Grail cups and maidens. She felt positively superstitious over her own experiences. Then suffered under what seemed, after all, an unfair lack of grace. Then saw the cottage on Tollerdown, a desolation with something in it that raved. Translated it into possibility of annoyance, petty insult, even tragedy. Playing the Freud game, the name rose “Philoctetes.” Just the sort of role Clarence would pick and play badly. Did Philoctetes play well before he found his Sophocles? Oh! damn analogies. Better go down at once, make at worst an armed peace, and give him something else to think about.
 
 ===Chinese===
-“哼，她自己当年差一点儿就嫁了他。”她挂上电话，坐着不动。这样可不行。她们这个同盟若不想散伙，就得把那个念头从克拉伦斯脑子里赶出去。她倒好，正把牌送进克拉伦斯手里：好断了她和皮库斯：把这一局让给克拉伦斯。他心思阴细，自然懂得怎么把已经搅坏的事搅得更坏。全为了作践莉迪亚，谁叫莉迪亚先作践她。天哪，这是个什么世道！什么圣杯呀少女呀，也就不过如此。她对自己的亲身经历，简直要迷信起来。接着，又为一桩终究似欠公道的恩宠之缺受着苦。随后，看见托勒当上的小屋，一片荒凉，屋里有什么东西在嘶号。把它译成种种可能：搅扰、小小的难堪，甚至悲剧。玩起弗洛伊德那套游戏，一个名字浮上来：“菲罗克忒忒斯”（Philoctetes）。正是克拉伦斯会挑中、又定会演砸的那种角色。菲罗克忒忒斯没遇上他的索福克勒斯（Sophocles）之前，戏演得好吗？哦！见鬼的类比。还是立刻南下，往最坏处说也结成个武装和平，再塞点别的事给他想。
+“哼，她自己当年差一点儿就嫁了他。”她挂上电话，坐着不动。这样可不行。她们这个同盟若不想散伙，就得把那个念头从克拉伦斯脑子里赶出去。她倒好，正把牌送进克拉伦斯手里：好断了她和皮库斯：把这一局让给克拉伦斯。他心思阴细，自然懂得怎么把已经搅坏的事搅得更坏。全为了作践莉迪亚，谁叫莉迪亚先作践她。天哪，这是个什么世道！什么圣所圣杯呀少女呀，也就不过如此。她对自己的亲身经历，简直要迷信起来。接着，又为一桩终究似欠公道的恩宠之缺受着苦。随后，看见托勒当上的小屋，一片荒凉，屋里有什么东西在嘶号。把它译成种种可能：搅扰、小小的难堪，甚至悲剧。玩起弗洛伊德那套游戏，一个名字浮上来：“菲罗克忒忒斯”（Philoctetes）。正是克拉伦斯会挑中、又定会演砸的那种角色。菲罗克忒忒斯没遇上他的索福克勒斯（Sophocles）之前，戏演得好吗？哦！见鬼的类比。还是立刻南下，往最坏处说也结成个武装和平，再塞点别的事给他想。
 
 ===Original===
 A telegram:
@@ -221,8 +215,6 @@ With serene courage, for she was uneasy, she made her preparations.
 
 ===Chinese===
 怀着安详的勇气——因为她心里其实不安——她收拾起行装。
-
----
 
 ===Original===
 Picus introduced Carston to English ecclesiastical life. At last there would be something that he had been led to expect. The old man in his library looked and spoke right.
@@ -384,13 +376,13 @@ Picus said: “Lighten what?”
 “This story as I see it,” said the second old man, “is true Sanc-Grail. The cup may have been an ashtray in a Cairo club. But it seems to me that you are having something like a ritual. A find, illumination, doubt, and division, collective and then dispersed. A land enchanted and disenchanted with the rapidity of a cinema. Adventures. *Danger and awe and love.* What has Felix found in Paris that brings him home so quick? Our virtues we keep to serve these emergencies. Our virtue to induce them.”
 
 ===Chinese===
-“依我看，这个故事是真正的圣杯故事。那只杯子，兴许只是开罗哪家俱乐部的一只烟灰缸。可在我看来，你们正在经历一场近乎仪式的东西。一次发现，一线启明，随之是怀疑与分裂，先是同聚，继而离散。一片土地着了魔又破了魔，快得像银幕换景。冒险。*危险、敬畏与爱。*菲利克斯在巴黎找到了什么，叫他这么快回家？我们的德行留着，正为应付这类变故；我们的德行，也正为招来这类变故。”
+“依我看，这个故事是真正的圣所圣杯故事。那只杯子，兴许只是开罗哪家俱乐部的一只烟灰缸。可在我看来，你们正在经历一场近乎仪式的东西。一次发现，一线启明，随之是怀疑与分裂，先是同聚，继而离散。一片土地着了魔又破了魔，快得像银幕换景。冒险。*危险、敬畏与爱。*菲利克斯在巴黎找到了什么，叫他这么快回家？我们的德行留着，正为应付这类变故；我们的德行，也正为招来这类变故。”
 
 ===Original===
 “M’yes,” said Picus﻿—“but there ought to be sharper detail. It was Clarence’s spear that started me.”
 
 ===Chinese===
-“唔，是啊——可总该有更分明的细节。当初挑起我来的，是克拉伦斯那支矛。”
+“唔，是啊，”皮库斯说，“——可总该有更分明的细节。当初挑起我来的，是克拉伦斯那支矛。”
 
 ===Original===
 Carston said: “It is true. It has happened like that.” He was in a state of consciousness unique to him. Not vision, but wonder become a state, an impregnation of being: that excited and held him in absolute rest. An expectancy more real than the old furniture, the two men with him, the shallow stream that tore past the window, water whistling to itself, a running trap for light.

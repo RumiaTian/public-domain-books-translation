@@ -63,8 +63,7 @@ To render thanks when Thou dost only sneeze.
 感谢你放过旧金山（San Francisco）的腰身，
 却把你的鞭子抽在埃莫西约（Hermosillo）流血的脊背上——
 感谢你那可畏的天使在我家上空
-徒然张开翅膀，而瓜伊马斯（Guaymas）
-代我们饮泣。
+徒然张开翅膀，而瓜伊马斯（Guaymas）代我们饮泣。
 
 上帝啊，我们赞美你：黄热病魔在此地
 不敢高擎他可怕的战旗，

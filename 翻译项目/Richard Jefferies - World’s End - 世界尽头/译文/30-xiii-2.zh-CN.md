@@ -54,13 +54,13 @@
 
 > “大风此刻已然减弱，每一具尸体坠入海水中溅起的水花声，在前方领航的游艇上都能听得清清楚楚。这等行径无论怎样痛惜斥责亦不为过，众人甚至一度谈及要以叛乱罪（mutiny）起诉这些水手；然而换个角度看，身处那等骇人听闻、前所未有的恐怖绝境之中，似乎亦有其情有可原之处。
 
-> “西奥多先生留守在‘卢卡’号上，倾尽医道科学与耐心，全力救治这唯一的幸存者——此人经查系该轮的三副（third officer）。临近破晓拂晓时分，他的神志大有起色，但西奥多先生深知已无力回天、从未抱有生还之望，遂建议船长将其口供（depositions）记录在案，船长依言照办。
+> “西奥多先生留守在‘卢卡’号上，倾尽医道科学与耐心，全力救治这唯一的幸存者——此人经查系该轮的三副（third officer）。临近拂晓时分，他的神志大有起色，但西奥多先生深知已无力回天、从未抱有生还之望，遂建议船长将其口供（depositions）记录在案，船长依言照办。
 
 ===Original===
 > “His name, he said, was William Burrows, of Maine. He could only speak a few sentences at a time, and that very faintly, but the substance of it was that all went well with the *Lucca* up till early that morning, when first the fog came on. Very soon after the mist settled down, and speed was reduced, there was a commotion below, and a report spread through the ship that three men were dying. In ten minutes half a dozen more were taken in this manner. They complained merely of inability to breathe, and of a deadly weakness, and prayed to be taken on deck. This was done; but then ten or twelve more were affected, and those who went below to assist them up on deck fell victims at once to the same strange disorder. Everyone throughout the ship complained of a faint, sickly odour, and no sooner was this inhaled than a deadly lethargy seized upon them, and increased till they fell down and died. He happened to be on deck in the wheelhouse at the time, and saw half a dozen sailors and three of the passengers brought up, but remembered no more, for the sickly smell invaded the deck. He heard a singing in his ears, and the blood seemed to press heavily, as if driven upwards against the roof of his skull. He remembered no more for some hours. Then he, as it were, awoke, and got up on his legs, but again felt the same lethargy, and fell. When the disorder first attacked the ship’s company, the captain talked of stopping the steamer and signalling for assistance; but it appeared to be useless, for the fog was so thick that any flag, or rocket, or light would have been unnoticed at half a cable’s distance. Preparations were made to fire a gun, and the steam blast was ordered, but the engineer was dead, and no one would go below. The captain then descended to go to the engine-room, and was seen no more. Meantime the steamer continued her way. When he got on his legs in the wheelhouse, it was just after the bow of the *Lucca* had carried away the boom of an unknown sailing ship, and he could feel that she was then going at a tremendous speed. The fog had cleared, and if he had had strength enough he could have made signals, but the deadly sleep came over him again, and he was unconscious till picked up by the crew of the *Gloire de Dijon*.
 
 ===Chinese===
-> “据他自述，他名叫威廉·巴罗斯（William Burrows），来自缅因州（Maine）。他每次只能极其微弱地吐出寥寥数语，但其供述要义表明：‘卢卡’号在一路航行中本是一切顺遂，直至那日清晨浓雾骤起。大雾笼罩、船只减速后未过多久，底舱便骚动起来，全船传报说有三名船员已濒临咽气。不出十分钟（10 分钟），又有半打（6 名）船员以同样的情状倒下。他们只是诉苦说喘不过气、浑身虚脱无力，苦苦哀求将他们抬上甲板。众人照办了；然而紧接着又有十来人（10 到 12 人）遭殃，那些步入底舱协助将伤患搀上甲板的人，亦无一幸免，当场沦为这桩怪症的牺牲品。全船上下人人都在抱怨闻到了一股若有若无、令人作呕的怪异甜腥气味；且此气一旦吸入腹中，一股致命的昏聩瘫软之感便如附骨之疽般攫住神经，愈演愈烈，直至倒地气绝身亡。事发之际他恰好在甲板上的操舵室当值，亲眼目睹了半打水手与三名乘客被抬了上来；然而此后之事他便一无所知，盖因那股甜腥怪味已然弥散侵袭到了甲板之上。他只觉两耳嗡嗡作响，周身血液仿佛狂涌上冲，死死压迫着头颅颅骨。此后数小时内他彻底失去了知觉。随后他仿佛悠悠苏醒过来，勉力挣扎着站起身，然而那股致命的昏沉感再次袭来，他旋即颓然倒地。当这桩怪疾最初侵袭全船人员时，船长曾商议停船并打出求援信号；然而此举看似全然无济于事，盖因迷雾重重、浓烈如墨，任何信号旗、求救火箭或灯火，在半链（half a cable）开外便已根本无法察觉。他们曾准备鸣炮示警，并下令鸣响蒸汽汽笛，无奈轮机长已然气绝，底舱更无一人敢于踏足。船长随后亲自下到底舱赶赴轮机舱，自此便一去不返。在此期间，轮船仍在自行盲目飞驰。当他在操舵室中再度挣扎起身之际，恰值‘卢卡’号的船首硬生生撞断削飞了那艘无名帆船的下桁之后，他能切实感受到轮船彼时正以骇人的极速狂飙。浓雾当时已然消散，倘若他彼时尚有一丝余力，本可发出求救信号；然而那股致命的昏睡死死将他吞没，直至被‘第戎之荣光’号（*Gloire de Dijon*）的船员搜救救起，他才重见天日。
+> “据他自述，他名叫威廉·巴罗斯（William Burrows），来自缅因州（Maine）。他每次只能极其微弱地吐出寥寥数语，但其供述要义表明：‘卢卡’号在一路航行中本是一切顺遂，直至那日清晨浓雾骤起。大雾笼罩、船只减速后未过多久，底舱便骚动起来，全船传报说有三名船员已濒临咽气。不出十分钟（10 分钟），又有半打（6 名）船员以同样的情状倒下。他们只是诉苦说喘不过气、浑身虚脱无力，苦苦哀求将他们抬上甲板。众人照办了；然而紧接着又有十来人（10 到 12 人）遭殃，那些步入底舱协助将伤患搀上甲板的人，亦无一幸免，当场沦为这桩怪症的牺牲品。全船上下人人都在抱怨闻到了一股若有若无、令人作呕的怪异甜腥气味；且此气一旦吸入腹中，一股致命的昏聩瘫软之感便如附骨之疽般攫住神经，愈演愈烈，直至倒地气绝身亡。事发之际他恰好在甲板上的操舵室当值，亲眼目睹了半打水手与三名乘客被抬了上来；然而此后之事他便一无所知，盖因那股甜腥怪味已然弥散侵袭到了甲板之上。他只觉两耳嗡嗡作响，周身血液仿佛狂涌上冲，死死压迫着头颅颅骨。此后数小时内他彻底失去了知觉。随后他仿佛悠悠苏醒过来，勉力挣扎着站起身，然而那股致命的昏沉感再次袭来，他旋即颓然倒地。当这桩怪疾最初侵袭全船人员时，船长曾商议停船并打出求援信号；然而此举看似全然无济于事，盖因迷雾重重、浓烈如墨，任何信号旗、求救火箭或灯火，在半链（half a cable）开外便已根本无法察觉。他们曾准备鸣炮示警，并下令鸣响蒸汽汽笛，无奈轮机长已然气绝，底舱更无一人敢于踏足。船长随后亲自下到底舱赶赴轮机舱，自此便一去不返。在此期间，轮船仍在自行盲目飞驰。当他在操舵室中再度挣扎起身之际，恰值‘卢卡’号的船首硬生生撞断削飞了那艘无名帆船的下桁之后，他能切实感受到轮船彼时正以骇人的极速狂飙。浓雾当时已然消散，倘若他彼时尚有一丝余力，本可发出求救信号；然而那股致命的昏睡死死将他吞没，直至被‘第戎之荣光’号（*Gloire de Dijon*）的船员救起，他才重见天日。
 
 ===Original===
 > “This was all he could tell, and it threw no light upon the cause of the disaster. After he had signed this in a shaky hand﻿—I have seen the original document﻿—he sank rapidly, and, despite of every remedy and stimulant, died before noon. His body was the only one brought into port, and it was interred yesterday in the presence of a vast assembly. A postmortem examination failed to detect the slightest trace of poison or indication of disease; and all those who assisted in removing the dead bodies on board the *Lucca*, declare that they presented no known symptoms of any epidemic﻿—for the prevailing belief in New York at first was that some epidemic had broken out﻿—a kind of plague, which destroyed its victims almost as soon as attacked. But for this there seems no foundation whatever. None of the sailors of the yacht caught the epidemic. One or two were unwell for a day or so, but are now well and hearty.
@@ -84,7 +84,7 @@
 > “When Burrows fell a victim he saw nine or ten men on deck lying prone in a fatal sleep﻿—when the *Gloire de Dijon* sent a boat’s crew on board there were but three bodies on deck; the rest had rolled, or been washed, overboard.
 
 ===Chinese===
-> “由此看来，在轮机长与全船船员陷入致命的昏睡之后，由于锅炉无人看管照料，炉内蒸汽必定已积聚蓄压至近乎爆炸极限的破裂压力（bursting pressure）——而轮机长在仆倒垂死之际，顺势将阀门彻底推至全开，这便完全解释了‘卢卡’号在受到游艇追赶时何以展现出那等不可思议的狂暴航速。由于该轮船身狭长修长且船首极为尖锐，加之以极高的航速飞驰，在无甚风浪阻碍其舵效的情势下，自然能近乎笔直地维持航向。待到炉火燃尽熄灭，引擎遂戛然而止，加上海浪渐起，她便彻底沦为狂涛怒浪任凭摆布的玩偶。
+> “由此看来，在轮机长与全船船员陷入致命的昏睡之后，由于锅炉无人看管照料，炉内蒸汽必定已积聚蓄压至近乎爆炸极限的破裂压力（bursting pressure）——而轮机长在仆倒垂死之际，顺势将阀门彻底推至全开，这便完全解释了‘卢卡’号在受到游艇追赶时何以展现出那等不可思议的狂暴航速。由于该轮船身狭长且船首极为尖锐，加之以极高的航速飞驰，在无甚风浪阻碍其舵效的情势下，自然能近乎笔直地维持航向。待到炉火燃尽熄灭，引擎遂戛然而止，加上海浪渐起，她便彻底沦为狂涛怒浪任凭摆布的玩偶。
 
 > “当巴罗斯遇难不省人事之际，他曾目睹甲板上有九到十人（9 到 10 人）横卧倒地陷入绝命昏眠——而当‘第戎之荣光’号派出水手登船检视时，甲板上却只剩下了三具尸首；其余的人皆已在船身翻滚中滑落坠海，或被滔天巨浪冲卷下海。
 
@@ -112,7 +112,7 @@ Aymer was much struck with the contents of this letter of Anthony Baskelette’s
 At the same moment the designer of this horrible event was steaming across the Atlantic in his splendid yacht, gulling weak-minded, simple Baskelette with highest notions of honour, and whatnot. When Marese found that the snow had blocked the line and prevented access to New York, his rage and disappointment knew no bounds; but he was sufficiently master of himself to think and decide upon the course to be pursued.
 
 ===Chinese===
-埃默（Aymer）被安东尼·巴斯克利特（Anthony Baskelette）信中的这番叙述深深震撼。整场惨剧仿佛历历在目地掠过他的脑际；他生动的想象力在眼前勾勒出一幅惊心动魄的图景：‘卢卡’号（*Lucca*）在濒临爆炸极限的蒸汽驱动下全速狂飙，载着满船死尸横渡凛冬苍茫的大海。他从信中誊抄了一段摘录，寄给了维奥莱特（Violet）。次日，他们便启程前往斯脱明翰（Stirmingham）。
+埃默（Aymer）被安东尼·巴斯克利特（Anthony Baskelette）信中的这番叙述深深震撼。整场惨剧仿佛历历在目地掠过他的脑际；他生动的想象力在眼前勾勒出一幅惊心动魄的图景：“卢卡”号（*Lucca*）在濒临爆炸极限的蒸汽驱动下全速狂飙，载着满船死尸横渡凛冬苍茫的大海。他从信中誊抄了一段摘录，寄给了维奥莱特（Violet）。次日，他们便启程前往斯脱明翰（Stirmingham）。
 
 就在同一时刻，这桩耸人听闻惨案的幕后元凶正乘着他华美绝伦的游艇横渡大西洋，用崇高至极的体面操守和种种冠冕堂皇的虚辞，将心智孱弱、质朴单纯的巴斯克利特哄骗得团团乱转。当马雷斯（Marese）最初发觉暴风雪阻断了铁路、断送了索赔人赶抵纽约的通路时，他的狂怒与失望固然无可遏制；但他终究极有城府克制力，足以冷静筹谋并敲定下一步的图谋行径。
 
@@ -126,7 +126,7 @@ Nothing more fortunate for the conspirators than this fog could have happened, f
 ===Chinese===
 尽管这桩恶毒阴谋中意图将索赔人群体一网打尽、全盘歼灭的部分宣告落空，但计划的其他各个环节却尽在按部就班地走向成功。金银硬通货（bullion）已然装船，货物丰厚昂贵，轮船本身更是价值连城——再没有比这更诱人的战利品能落入他的股掌之中了。于是，他向西奥多（Theodore）发去密电，令其依原定计划行事。
 
-那台伪装成一只普通结实杉木箱（deal-box）模样的阴险毒机（infernal machine），被顺利送上了‘卢卡’号，一切皆如西奥多事先预料的那般分毫不爽。倘若说阴谋家们的如意算盘曾因暴风雪而横遭些许打乱，那么另一方面，海上突起的浓雾却在暗中襄助了他们的图谋。毫无疑问，这场大雾使从木箱中逸出的有毒气体发挥了更为惊人的效力，盖因浓雾阻遏了毒气的迅速消散，同时也彻底遮蔽了‘卢卡’号本可能打出的一切求救信号。
+那台伪装成一只普通结实杉木箱（deal-box）模样的阴险毒机（infernal machine），被顺利送上了“卢卡”号，一切皆如西奥多事先预料的那般分毫不爽。倘若说阴谋家们的如意算盘曾因暴风雪而横遭些许打乱，那么另一方面，海上突起的浓雾却在暗中襄助了他们的图谋。毫无疑问，这场大雾使从木箱中逸出的有毒气体发挥了更为惊人的效力，盖因浓雾阻遏了毒气的迅速消散，同时也彻底遮蔽了“卢卡”号本可能打出的一切求救信号。
 
 对阴谋家而言，再没有什么比这场大雾更为侥幸的天赐良机了，盖因大雾的效用远不止于此——它恰好为一个本属百思不解的悬案，提供了一套看似天衣无缝、合情合理的借口说辞。
 
@@ -138,8 +138,8 @@ Nothing was more natural than that, after this narrow escape, it should be wishe
 The question of salvage bid fair to occupy the Courts in New York for some considerable time, and to be a boon to the lawyers; but the two conspirators were far too keen to let their prize slip from them in that way. They managed to have the matter referred to arbitration, and the final result was that £400,000 was awarded. This amount they at once transferred to London, and with it plunged at once into fresh schemes.
 
 ===Chinese===
-在‘卢卡’号返回港口之后，西奥多轻而易举地设法将那只如今已然空空如也的致命木箱移送到了‘第戎之荣光’号（*Gloire de Dijon*）上。该木箱原系托运前往利物浦（Liverpool）——即‘卢卡’号的原定目的地港口——而此前将其托运于‘卢卡’号的借口早已准备得天衣无缝、滴水不漏：盖因‘第戎之荣光’号的目的地乃是伦敦（London）。
+在“卢卡”号返回港口之后，西奥多轻而易举地设法将那只如今已然空空如也的致命木箱移送到了“第戎之荣光”号（*Gloire de Dijon*）上。该木箱原系托运前往利物浦（Liverpool）——即“卢卡”号的原定目的地港口——而此前将其托运于“卢卡”号的借口早已准备得天衣无缝、滴水不漏：盖因“第戎之荣光”号的目的地乃是伦敦（London）。
 
-在这场大难不死、死里逃生之后，物主急欲将木箱转运至‘第戎之荣光’号上，自是再合情合理不过之举。木箱遂被移运上船；在航行于大洋途中，西奥多趁着夜色悄无声息地取出机械装置将其抛入海中，由于内部衬有铁板，机械装置径直沉入了万丈深渊。
+在这场大难不死、死里逃生之后，物主急欲将木箱转运至“第戎之荣光”号上，自是再合情合理不过之举。木箱遂被移运上船；在航行于大洋途中，西奥多趁着夜色悄无声息地取出机械装置将其抛入海中，由于内部衬有铁板，机械装置径直沉入了万丈深渊。
 
 关于海难救助金（salvage）的讼争原本大有在纽约法院延宕旷日持久之势，注定会成为律师们发家致富的一笔横财；然而这两位同谋者精明过人，绝不肯坐视到手的肥肉以此等方式从指缝间溜走。他们千方百计设法将争议提交仲裁，最终裁决判定支付高达 400,000 英镑（£400,000）的巨额救助金。他们当即把这笔巨款悉数汇往伦敦，随即带着这笔巨资再度投身于崭新的阴谋算计之中。

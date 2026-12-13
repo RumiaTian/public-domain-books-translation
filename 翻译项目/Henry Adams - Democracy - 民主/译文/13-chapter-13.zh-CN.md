@@ -16,7 +16,8 @@ Two o’clock had struck before Mrs. Lee came down from her chamber, and Sybil 
 A number of visitors came to the door that day, some of them prompted by friendliness and some by sheer curiosity, for Mrs. Lee’s abrupt disappearance from the ball had excited remark. Against all these her door was firmly closed. On the other hand, as the afternoon went on, she sent Sybil away, so that she might have the field entirely to herself, and Sybil, relieved of all her alarms, sallied out to interrupt Dunbeg’s latest interview with his Countess, and to amuse herself with Victoria’s last “phase.”
 
 ===Chinese===
-那一天登门的访客着实不少，有的是出于好意，有的纯属好奇，因为李夫人在舞会上突然退场，惹出了议论。对这一干人，她的大门关得严严实实。另一方面，午后渐深，她把西比尔打发出去，好把整个战场独自留下；西比尔卸下了全部惊惶，也出动了——去搅扰邓贝格同他那位老伯爵夫人的最新一晤，再拿维多利亚新近的“把戏”解个闷儿。
+
+那一天登门的访客着实不少，有的是出于好意，有的纯属好奇，因为李夫人在舞会上突然退场，惹出了议论。对这一干人，她的大门关得严严实实。另一方面，午后渐深，她把西比尔打发出去，好把整个战场独自留下；西比尔卸下了全部惊惶，也出动了——去搅扰邓贝格同他那位伯爵夫人的最新一晤，再拿维多利亚新近的“把戏”解个闷儿。
 
 ===Original===
 Towards four o’clock the tall form of Mr. Ratcliffe was seen to issue from the Treasury Department and to descend the broad steps of its western front. Turning deliberately towards the Square, the Secretary of the Treasury crossed the Avenue and stopping at Mrs. Lee’s door, rang the bell. He was immediately admitted. Mrs. Lee was alone in her parlour and rose rather gravely as he entered, but welcomed him as cordially as she could. She wanted to put an end to his hopes at once and to do it decisively, but without hurting his feelings.
@@ -130,7 +131,8 @@ Thus it was that, having read the letter once in order to learn what was in it, 
 He watched it burn for a moment, and then turning to her, said, with his usual composure, “I meant to have told you of that affair myself. I am sorry that Mr. Carrington has thought proper to forestall me. No doubt he has his own motives for taking my character in charge.”
 
 ===Chinese===
-他望着它烧了一会儿，然后转过脸来，带着惯常的自若说道：“那件事，我原打算亲自告诉您的。很遗憾，卡林顿先生认为他抢了这个先。毫无疑问，把我的人格揽在手里代为保管，他自有他自己的用意。”
+
+他望着它烧了一会儿，然后转过脸来，带着惯常的自若说道：“那件事，我原打算亲自告诉您的。很遗憾，卡林顿先生竟抢了我的先。毫无疑问，把我的人格揽在手里代为保管，他自有他自己的用意。”
 
 ===Original===
 “Then it is true!” said Mrs. Lee, a little more quickly than she had meant to speak.
@@ -142,7 +144,8 @@ He watched it burn for a moment, and then turning to her, said, with his usual c
 “True in its leading facts; untrue in some of its details, and in the impression it creates. During the Presidential election which took place eight years ago last autumn, there was, as you may remember, a violent contest and a very close vote. We believed (though I was not so prominent in the party then as now), that the result of that election would be almost as important to the nation as the result of the war itself. Our defeat meant that the government must pass into the bloodstained hands of rebels, men whose designs were more than doubtful, and who could not, even if their designs had been good, restrain the violence of their followers. In consequence we strained every nerve. Money was freely spent, even to an amount much in excess of our resources. How it was employed, I will not say. I do not even know, for I held myself aloof from these details, which fell to the National Central Committee of which I was not a member. The great point was that a very large sum had been borrowed on pledged securities, and must be repaid. The members of the National Committee and certain senators held discussions on the subject, in which I shared. The end was that towards the close of the session the head of the committee, accompanied by two senators, came to me and told me that I must abandon my opposition to the Steamship Subsidy. They made no open avowal of their reasons, and I did not press for one. Their declaration, as the responsible heads of the organization, that certain action on my part was essential to the interests of the party, satisfied me. I did not consider myself at liberty to persist in a mere private opinion in regard to a measure about which I recognized the extreme likelihood of my being in error. I accordingly reported the bill, and voted for it, as did a large majority of the party. Mrs. Baker is mistaken in saying that the money was paid to me. If it was paid at all, of which I have no knowledge except from this letter, it was paid to the representative of the National Committee. I received no money. I had nothing to do with the money further than as I might draw my own conclusions in regard to the subsequent payment of the campaign debt.”
 
 ===Chinese===
-主要的事实是真的；若干细节不真，它造成的印象也不真。您也许记得，到去年秋天才满八年的那次总统大选，有过一场凶猛的角逐，票数咬得极紧。我们当时相信（虽说那时我在党内还不及如今这般显要），那次选举的结局，对国家几乎同内战本身的结局一样重要。我们一旦败选，就意味着政府势必落入叛乱分子那血污的手里——那些人的图谋大可怀疑，而且即便图谋是好的，他们也弹压不住党徒的暴行。于是我们竭尽了全力。金钱花得慷慨，甚至大大超出了我们的财力。钱是怎么用的，我不说。我甚至并不知道，因为这些细节我一概置身事外，它们归全国中央委员会经手，而我并非其中的成员。要害在于：有一大笔钱以抵押的证券借了进来，必须偿还。全国委员会的成员们会同几位参议员，就这个题目开过几场讨论，我也参与其间。结果是，会期将尽的时候，委员会的主席带着两位参议员来见我，说我必须放弃对轮船补贴案的反对。他们没有公开道明理由，我也没有追问。他们以组织里负责首脑的身份宣告：我的某种行动于党的利益必不可少——这一句宣告，于我就尽够了。我认为自己无权在一件议案上固执一己的私见，尤其在我承认自己极可能看错的这件上。于是我把法案报了出去，并且投了赞成票，党内的大多数也同我一样。贝克夫人说那笔钱付给了我，这是她说错了。那笔钱倘若真付过——这件事，除这封信外我一无所知——也是付给了全国委员会的代表。我分文未曾经手。我与那笔钱再无瓜葛，至多不过就竞选欠款日后的清偿，得出些我自己的推想而已。
+
+“主要的事实是真的；若干细节不真，它造成的印象也不真。您也许记得，到去年秋天才满八年的那次总统大选，有过一场凶猛的角逐，票数咬得极紧。我们当时相信（虽说那时我在党内还不及如今这般显要），那次选举的结局，对国家几乎同内战本身的结局一样重要。我们一旦败选，就意味着政府势必落入叛乱分子那血污的手里——那些人的图谋大可怀疑，而且即便图谋是好的，他们也弹压不住党徒的暴行。于是我们竭尽了全力。金钱花得慷慨，甚至大大超出了我们的财力。钱是怎么用的，我不说。我甚至并不知道，因为这些细节我一概置身事外，它们归全国中央委员会经手，而我并非其中的成员。要害在于：有一大笔钱以抵押的证券借了进来，必须偿还。全国委员会的成员们会同几位参议员，就这个题目开过几场讨论，我也参与其间。结果是，会期将尽的时候，委员会的主席带着两位参议员来见我，说我必须放弃对轮船补贴案的反对。他们没有公开道明理由，我也没有追问。他们以组织里负责首脑的身份宣告：我的某种行动于党的利益必不可少——这一句宣告，于我就尽够了。我认为自己无权在一件议案上固执一己的私见，尤其在我承认自己极可能看错的这件上。于是我把法案报了出去，并且投了赞成票，党内的大多数也同我一样。贝克夫人说那笔钱付给了我，这是她说错了。那笔钱倘若真付过——这件事，除这封信外我一无所知——也是付给了全国委员会的代表。我分文未曾经手。我与那笔钱再无瓜葛，至多不过就竞选欠款日后的清偿，得出些我自己的推想而已。”
 
 ===Original===
 Mrs. Lee listened to all this with intense interest. Not until this moment had she really felt as though she had got to the heart of politics, so that she could, like a physician with his stethoscope, measure the organic disease. Now at last she knew why the pulse beat with such unhealthy irregularity, and why men felt an anxiety which they could not or would not explain. Her interest in the disease overcame her disgust at the foulness of the revelation. To say that the discovery gave her actual pleasure would be doing her injustice; but the excitement of the moment swept away every other sensation. She did not even think of herself. Not until afterwards did she fairly grasp the absurdity of Ratcliffe’s wish that in the face of such a story as this, she should still have vanity enough to undertake the reform of politics. And with his aid too! The audacity of the man would have seemed sublime if she had felt sure that he knew the difference between good and evil, between a lie and the truth; but the more she saw of him, the surer she was that his courage was mere moral paralysis, and that he talked about virtue and vice as a man who is colour-blind talks about red and green; he did not see them as she saw them; if left to choose for himself he would have nothing to guide him. Was it politics that had caused this atrophy of the moral senses by disuse? Meanwhile, here she sat face to face with a moral lunatic, who had not even enough sense of humour to see the absurdity of his own request, that she should go out to the shore of this ocean of corruption, and repeat the ancient role of King Canute, or Dame Partington with her mop and her pail. What was to be done with such an animal?
@@ -208,7 +211,8 @@ This shot struck hard. Mrs. Lee visibly shrank under it, and lost her composure
 “Mr. Ratcliffe, pray do *me* justice! I have tried not to be severe. I have said nothing in the way of attack or blame. I acknowledge that it is not my place to stand in judgment over your acts. I have more reason to blame myself than you, and God knows I have blamed myself bitterly.”
 
 ===Chinese===
-“拉特克利夫先生，请您给*我*留个公道！我一直力求不失于严苛。攻击与责备的话，我一句没有说。我承认，站在裁判席上审您的行为，轮不到我。要怪，我怪自己的理由远比怪您的多；天知道，我把自己怪得多么苦。”
+
+“拉特克利夫先生，请您给我留个公道！我一直力求不失于严苛。攻击与责备的话，我一句没有说。我承认，站在裁判席上审您的行为，轮不到我。要怪，我怪自己的理由远比怪您的多；天知道，我把自己怪得多么苦。”
 
 ===Original===
 The tears stood in her eyes as she said these last words, and her voice trembled. Ratcliffe saw that he had gained an advantage, and, sitting down nearer to her, he dropped his voice and urged his suit still more energetically:
@@ -232,13 +236,15 @@ Mrs. Lee did not undertake to answer this last argument: she only returned to h
 She was ashamed of herself for this appeal to a man whom she could not respect, as though she were a suppliant at his mercy, but she feared the reproach of having deceived him, and she tried pitiably to escape it. Ratcliffe was only encouraged by her weakness.
 
 ===Chinese===
-向一个自己敬不起来的人这样恳求，仿佛自己是听凭他发落的一名哀恳者，她为此羞愧；可她怕担一个骗了他的名头，便凄凄惶惶地想法躲开它。而她的软弱，只是把拉特克利夫越发作鼓舞了。
+
+向一个自己敬不起来的人这样恳求，仿佛自己是听凭他发落的一名哀恳者，她为此羞愧；可她怕担一个骗了他的名头，便凄凄惶惶地想法躲开它。而她的软弱，只是把拉特克利夫越发鼓舞了。
 
 ===Original===
 “I *must* insist upon pressing it, Mrs. Lee,” replied he, and he became yet more earnest as he went on; “my future is too deeply involved in your decision to allow of my accepting your answer as final. I need your aid. There is nothing I will not do to obtain it. Do you require affection? mine for you is boundless. I am ready to prove it by a life of devotion. Do you doubt my sincerity? test it in whatever way you please. Do you fear being dragged down to the level of ordinary politicians? so far as concerns myself, my great wish is to have your help in purifying politics. What higher ambition can there be than to serve one’s country for such an end? Your sense of duty is too keen not to feel that the noblest objects which can inspire any woman, combine to point out your course.”
 
 ===Chinese===
-“我*必须*再逼一逼，李夫人，”他答道，越说下去越恳切；“我的前程同您的决定缠结太深，容不得我把您的答复当作定论。我需要您的臂助。为得到它，没有一件事我不肯做。您要情爱？我给您的没有边。我准备拿一生的奉献来作证。您疑我的诚意？随您高兴，用什么法子来验。您怕被拽到寻常政客的档子里去？就我而论，我最大的心愿，正是得您的助力来澄清政治。为一个这样的目标来报效国家，还有比这更高的抱负么？您的责任感这样锐敏，不可能感觉不到：凡能激励一个女人的最崇高的目标，正汇成一处，为您指明了路径。”
+
+“我必须再逼一逼，李夫人，”他答道，越说下去越恳切；“我的前程同您的决定缠结太深，容不得我把您的答复当作定论。我需要您的臂助。为得到它，没有一件事我不肯做。您要情爱？我给您的没有边。我准备拿一生的奉献来作证。您疑我的诚意？随您高兴，用什么法子来验。您怕被拽到寻常政客的档子里去？就我而论，我最大的心愿，正是得您的助力来澄清政治。为一个这样的目标来报效国家，还有比这更高的抱负么？您的责任感这样锐敏，不可能感觉不到：凡能激励一个女人的最崇高的目标，正汇成一处，为您指明了路径。”
 
 ===Original===
 Mrs. Lee was excessively uncomfortable, although not in the least shaken. She began to see that she must take a stronger tone if she meant to bring this importunity to an end, and she answered:﻿—

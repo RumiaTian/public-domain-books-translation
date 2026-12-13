@@ -138,7 +138,7 @@ She had, and it was one which had only in this instant come to her. Until now, t
 “Told you all about it?” Freddie was muttering pallidly. He had never had a very high opinion of his Uncle Joseph’s mentality, but he had supposed him capable of keeping a thing like that to himself. He was, indeed, thinking of Mr. Keeble almost the identical thoughts which Mr. Keeble in the first moments of his interview with Eve in Market Blandings had thought of him. And these reflections brought much the same qualms which they had brought to the elder conspirator. Once these things got talked about, mused Freddie agitatedly, you never knew where they would stop. Before his mental eye there swam a painful picture of his Aunt Constance, informed of the plot, tackling him and demanding the return of her necklace. “Told you all about it?” he bleated, and, like Mr. Keeble, mopped his brow.
 
 ===Chinese===
-「原原本本全告诉你了？」弗雷迪面色发白地喃喃。他素来对他舅约瑟夫的脑子估价不高，但总以为他还守得住这样的秘密。的确，他此刻对基布尔先生的所思所想，与基布尔先生在布兰丁斯集镇同伊芙会晤的头几分钟里对他的所思所想，几乎一字不差。而这些念头带来的忐忑，也与年长那位阴谋家当时所差的无几。这些事一旦传开了，弗雷迪激动地寻思，天知道会传到哪步。他眼前浮起一幅痛心的画面：康斯坦丝姑妈获悉了全盘密谋，揪住他讨还项链。「原原本本全告诉你了？」他哀声说，并且同基布尔先生一样，抹起了脑门。
+「原原本本全告诉你了？」弗雷迪面色发白地喃喃。他素来对约瑟夫叔的脑子估价不高，但总以为他还守得住这样的秘密。的确，他此刻对基布尔先生的所思所想，与基布尔先生在布兰丁斯集镇同伊芙会晤的头几分钟里对他的所思所想，几乎一字不差。而这些念头带来的忐忑，也与年长那位阴谋家当时所差的无几。这些事一旦传开了，弗雷迪激动地寻思，天知道会传到哪步。他眼前浮起一幅痛心的画面：康斯坦丝姑妈获悉了全盘密谋，揪住他讨还项链。「原原本本全告诉你了？」他哀声说，并且同基布尔先生一样，抹起了脑门。
 
 ===Original===
 “It’s all right,” said Eve impatiently. “It’s quite all right. He asked me to steal the necklace, too.”
@@ -390,7 +390,7 @@ Eve crushed down her impatience once more.
 “Well, then, it’s jolly well the best thing that could possibly have happened, because I got him here to pinch it for Uncle Joseph.”
 
 ===Chinese===
-「那敢情好啊，天底下再顺没有的事了，因为正是我把他弄来替约瑟夫姨父偷的呀。」
+「那敢情好啊，天底下再顺没有的事了，因为正是我把他弄来替约瑟夫叔偷的呀。」
 
 ===Original===
 “What!”
@@ -492,7 +492,7 @@ Freddie marshalled his thoughts.
 “Well, let’s see. Well, to start with, I told Uncle Joe I would pinch the necklace and slip it to him, and he said if I did he’d give me a thousand quid. As a matter of fact, he made it two thousand, and very decent of him, I thought it. Is that straight?”
 
 ===Chinese===
-「这个，咱们这么着。首先，我跟乔姨父说我去偷项链、转手给他，他说我办成了就给我一千镑。实际上他给的是两千，我觉得他够意思。这笔账对不？」
+「这个，咱们这么着。首先，我跟乔叔说我去偷项链、转手给他，他说我办成了就给我一千镑。实际上他给的是两千，我觉得他够意思。这笔账对不？」
 
 ===Original===
 “Yes.”
@@ -1006,7 +1006,7 @@ Eve laughed shortly.
 “I took it for granted that you had come to fulfil your kindly promise of doing the place up a bit. Will you be wounded if I say frankly that I preferred it the way it was before? All this may be the last word in ultramodern interior decoration, but I suppose I am old-fashioned. The whisper flies round Shropshire and adjoining counties, ‘Psmith is hidebound. He is not attuned to up-to-date methods.’ Honestly, don’t you think you have rather unduly stressed the bizarre note? This soot﻿ ﻿… these dead bats﻿ ﻿…”
 
 ===Chinese===
-「我本想当然地以为，你是来兑现你好心的承诺，把这地方拾掴拾掴。倘我直言更喜欢原先的样子，你可会见怪？这一切兴许是超现代室内装修的最新境界，但我大概是个老古板。耳语正飞遍什罗普郡及邻近各郡：『皮史密斯脑子僵化。他不合时务。』说老实话，你不觉得这古怪的调子上得太重了吗？这些烟灰……这些死蝙蝠……」
+「我本想当然地以为，你是来兑现你好心的承诺，把这地方拾掇拾掇。倘我直言更喜欢原先的样子，你可会见怪？这一切兴许是超现代室内装修的最新境界，但我大概是个老古板。耳语正飞遍什罗普郡及邻近各郡：『皮史密斯脑子僵化。他不合时务。』说老实话，你不觉得这古怪的调子上得太重了吗？这些烟灰……这些死蝙蝠……」
 
 ===Original===
 “I have come to get that necklace.”
@@ -1282,7 +1282,7 @@ Eve ran her fingers almost lovingly through the jewels as they lay before her on
 “**Hey**!”
 
 ===Chinese===
-「**喂**！」
+「喂！」
 
 ===Original===
 Eve let the necklace fall with a cry. Psmith spun round. In the doorway stood Mr. Edward Cootes, pointing a pistol.
@@ -1554,7 +1554,7 @@ Mr. Cootes’, on the other hand, was beating with a dangerous quickness. Swift
 Mr. Cootes picked himself up painfully. His head was singing. He looked at the revolvers, blinked, opened his mouth and shut it again. He was oppressed with a sense of defeat. Nature had not built him for a man of violence. Peaceful manipulation of a pack of cards in the smoke-room of an Atlantic liner was a thing he understood and enjoyed: rough-and-tumble encounters were alien to him and distasteful. As far as Mr. Cootes was concerned, the war was over.
 
 ===Chinese===
-库茨先生艰难地爬起来。他脑袋嗡嗡作响。他看看双枪，眨眨眼，张开嘴，又合上。他被挫败感压弯了。老天爷没把他造成暴力型人才。在「大西洋」号吸烟室里温文尔雅地摆弄一副纸牌，是他懂行而享受的营生：拳脚相加的混战，于他既陌生又倒胃。就库茨先生而言，战争结束了。
+库茨先生艰难地爬起来。他脑袋嗡嗡作响。他看看双枪，眨眨眼，张开嘴，又合上。他被挫败感压弯了。老天爷没把他造成暴力型人才。在大西洋邮轮的吸烟室里温文尔雅地摆弄一副纸牌，是他懂行而享受的营生：拳脚相加的混战，于他既陌生又倒胃。就库茨先生而言，战争结束了。
 
 ===Original===
 But Miss Peavey was a woman of spirit. Her hat was still in the ring. She clutched the necklace in a grasp of steel, and her fine eyes glared defiance.

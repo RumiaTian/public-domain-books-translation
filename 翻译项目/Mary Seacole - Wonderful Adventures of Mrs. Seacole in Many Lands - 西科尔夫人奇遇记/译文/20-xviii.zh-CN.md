@@ -36,7 +36,7 @@ What a pity I was not born a countess! I am sure I should have made a capital co
 
 我不是生来的伯爵夫人，多可惜！我敢说，我本会做个顶出色的宫廷侍臣。证据便是我那脱口而出的答话：——
 
-「『这是万万猜不出的，殿下。』——他似乎被逗乐了。」
+「这是万万猜不出的，殿下。」——他似乎被逗乐了。
 
 ===Original===
 With the theatricals directly I had nothing to do. Had I been a little younger the companies would very likely have been glad of me, for no one liked to sacrifice their beards to become Miss Julia or plain Mary Ann; and even the beardless subalterns had voices which no coaxing could soften down. But I lent them plenty of dresses; indeed, it was the only airing which a great many gay-coloured muslins had in the Crimea. How was I to know when I brought them what camp-life was? And in addition to this, I found it necessary to convert my kitchen into a temporary greenroom, where, to the wonderment, and perhaps scandal, of the black cook, the ladies of the company of the 1st Royals were taught to manage their petticoats with becoming grace, and neither to show their awkward booted ankles, nor trip themselves up over their trains. It was a difficult task in many respects. Although I laced them in until they grew blue in the face, their waists were a disgrace to the sex; while﻿—crinoline being unknown then﻿—my struggles to give them becoming embonpoint may be imagined. It was not until a year later that *Punch* thought of using a clothes-basket; and I would have given much for such a hint when I was dresser to the theatrical company of the 1st Royals. The hair was another difficulty. To be sure, there was plenty in the camp, only it was in the wrong place, and many an application was made to me for a set of curls. However, I am happy to say I am not become a customer of the wigmakers yet.
@@ -50,7 +50,7 @@ My recollections of hunting in the Crimea are confined to seeing troops of horse
 My experience of Crimean races are perfect, for I was present, in the character of cantiniere, at all the more important meetings. Some of them took place before Christmas, and some after; but I shall exhaust the subject at once. I had no little difficulty to get the things on to the course; and in particular, after I had sat up the whole night making preparations for the December races, at the Monastery of St. George, I could not get my poor mules over the rough country, and found myself, in the middle of the day, some miles from the course. At last I gave it up as hopeless, and, dismounting, sat down by the roadside to consider how I could possibly dispose of the piles of sandwiches, bread, cheese, pies, and tarts, which had been prepared for the hungry spectators. At last, some officers, who expected me long before, came to look after me, and by their aid we reached the course.
 
 ===Chinese===
-我在克里米亚的行猎回忆，只限于看一队队骑马的人呐喊怪叫着追逐某条倒霉的狗，呼啸而过。有一回我险些魂都吓掉了——第一反应是俄国人把把我们赶下海的老威胁付诸实施了——只见一大群骑手嚎叫着冲下山来，追的看样子什么也没有。好在我不失时机地发现，他们是因为无兽可猎，改追一位手里拿纸袋的同袍军官。
+我在克里米亚的行猎回忆，只限于看一队队骑马的人呐喊怪叫着追逐某条倒霉的狗，呼啸而过。有一回我险些魂都吓掉了——第一反应是俄国人把赶我们下海的老威胁付诸实施了——只见一大群骑手嚎叫着冲下山来，追的看样子什么也没有。好在我不失时机地发现，他们是因为无兽可猎，改追一位手里拿纸袋的同袍军官。
 
 克里米亚赛马会的经历我堪称完备，因为更重要的那几场集会，我都是以随军女小贩（cantinière）的身份到场的。有几场办在圣诞节前，有几场在后；这题目我索性一次讲尽。把东西运到赛马场就够我费劲的；尤其是十二月的赛马会——设在圣乔治修道院（Monastery of St. George）——我通宵未眠做好一切准备，却怎么也没法让可怜的骡子走过那段崎岖野地，日头当顶时，还离赛场好几英里。最后我认定无望，下了马，坐在路边发愁：这一堆堆三明治、面包、奶酪、馅饼和果挞，本是为饥肠辘辘的看客备下的，如今可怎么打发。终于，几位等我等到焦急的军官寻了过来，靠他们帮忙，我们才赶到赛场。
 
@@ -110,4 +110,4 @@ There was one patient who had been a most industrious and honest fellow, and who
 
 元旦那天，我又大煮特煮了一回葡萄干布丁和肉馅饼；这一回是自掏腰包。我把它们送到陆运军团的医院，好让病人们想起他们朝思暮想的家中温情。看着那些昔日的好汉，穿着蓝色病号袍，安安静静躺着，衰弱无助到这般田地，真是叫人难过。他们见了我捎去的那点家乡的念想，个个都欢喜。
 
-有一个病人，一向是最勤恳最本分的人，直到久病缠身、拖无可拖才进医院。我格外上心照看他，却见他已虚弱病重。我陪他到傍晚；临走之前，温情的幻想象已把他的妻子儿女，从英格兰村子里的家，唤到了他的床边，我听得见他低低地、喜滋滋地同他们说话。可怜、可怜的人！那个满怀希望与幸福的元旦在他头上亮起来了，可他没能活着看见野花静静开遍塞瓦斯托波尔城前那片被战火踩烂的草皮。
+有一个病人，一向是最勤恳最本分的人，直到久病缠身、拖无可拖才进医院。我格外上心照看他，却见他已虚弱病重。我陪他到傍晚；临走之前，温情的幻想已把他的妻子儿女，从英格兰村子里的家，唤到了他的床边，我听得见他低低地、喜滋滋地同他们说话。可怜、可怜的人！那个满怀希望与幸福的元旦在他头上亮起来了，可他没能活着看见野花静静开遍塞瓦斯托波尔城前那片被战火踩烂的草皮。

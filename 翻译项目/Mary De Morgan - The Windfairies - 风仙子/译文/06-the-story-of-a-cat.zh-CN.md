@@ -76,7 +76,7 @@ The old beggar-man put on his hat and turned quietly away, but what the old gent
 Next morning the snow fell more thickly than ever, and the streets were almost impassable, but it did not trouble the old gentleman, for he knew he need not go out and get wet or cold. But in the morning when he came down to breakfast, to his great surprise there was a cat on the hearthrug in front of the fire, looking into it, and blinking lazily. Now the old gentleman had never had any animal in his house before, and he at once went to it and said “Shoo-shoo!” and tried to turn it out. But the cat did not move, and when the old gentleman looked at it nearer, he could not help admiring it very much. It was a very large cat, grey and black, and had extremely long soft hair, and a thick soft ruff round its neck. Moreover, it looked very well fed and cared for, and as if it had always lived in comfortable places. Somehow it seemed to the old gentleman to suit the room and the rug and the fire, and to make the whole place look more prosperous and cosy even than it had done before.
 
 ===Chinese===
-第二天早晨，雪下得比先前更紧，街上几乎没法通行，可这难不倒老绅士，因为他知道自己不必出门去挨冻受潮。可当他下楼来用早餐时，却大吃一惊：炉前的地毯上蹲着一只猫，正望着炉火，懒洋洋地眨着眼睛。老绅士家里从来养过任何牲畜，他立刻走过去，喝道：“嘘！嘘！”想把它轰出去。可那猫一动不动。老绅士凑近细看，又不由得在心里暗暗赞叹。那是只很大的猫，灰黑两色，毛又长又软，颈间围着一圈厚厚的软毛，如同领巾一般。而且它看上去被喂养照料得极好，仿佛一向住在安逸体面的地方。不知怎么，老绅士只觉得这猫同这屋子、这地毯、这炉火正相配衬，使整个宅子比先前更显得富足温馨。
+第二天早晨，雪下得比先前更紧，街上几乎没法通行，可这难不倒老绅士，因为他知道自己不必出门去挨冻受潮。可当他下楼来用早餐时，却大吃一惊：炉前的地毯上蹲着一只猫，正望着炉火，懒洋洋地眨着眼睛。老绅士家里从来没养过任何牲畜，他立刻走过去，喝道：“嘘！嘘！”想把它轰出去。可那猫一动不动。老绅士凑近细看，又不由得在心里暗暗赞叹。那是只很大的猫，灰黑两色，毛又长又软，颈间围着一圈厚厚的软毛，如同领巾一般。而且它看上去被喂养照料得极好，仿佛一向住在安逸体面的地方。不知怎么，老绅士只觉得这猫同这屋子、这地毯、这炉火正相配衬，使整个宅子比先前更显得富足温馨。
 
 ===Original===
 “A fine creature! a very handsome cat!” he said to himself; “I should really think that a reward would be offered for such an animal, as it has evidently been well looked after and fed, so it would be a pity to turn it away in a hurry.”
@@ -190,7 +190,7 @@ But just as he was leaving the window he heard something scratching outside, and
 “Oh you disgraceful-looking beast!” said the old gentleman angrily; “go away, this is not the place for an animal like you. There is nothing here for stray cats. And you look as if you had not eaten anything for months. How different to my puss here!” and he tapped against the window to drive it away. But still it would not go, and the old gentleman felt very indignant, for the sound of its mewing was terrible. So he opened the window, and though he did not like to touch the miserable animal, he took it up and hurled it away into the snow, and it trotted away, and in the deep snow he could not see the way it went.
 
 ===Chinese===
-“哦，你这丢人现眼的东西！”老绅士怒道，“走开！这里可不是你这号畜生待的地方。这儿没有野猫的好处。瞧你这副样子，倒像几个月没吃过一口饭了，跟我这只猫儿差得多么远！”说着他敲敲窗子赶它走。可它偏不走，老绅士心头火起，那猫叫声实在凄厉难听。于是他打开窗子，虽说不愿碰那可怜的畜生，还是一把抓起它，狠狠掼进雪地里。它一路小跑着去了，雪太深，他望不见它跑去的路径。
+“哦，你这丢人现眼的东西！”老绅士怒道，“走开！这里可不是你这号畜生待的地方。这儿没有给野猫的东西。瞧你这副样子，倒像几个月没吃过一口饭了，跟我这只猫儿差得多么远！”说着他敲敲窗子赶它走。可它偏不走，老绅士心头火起，那猫叫声实在凄厉难听。于是他打开窗子，虽说不愿碰那可怜的畜生，还是一把抓起它，狠狠掼进雪地里。它一路小跑着去了，雪太深，他望不见它跑去的路径。
 
 ===Original===
 But that evening, after he had had his Christmas dinner, as he sat by the fire with the grey puss on the hearthrug beside him, he heard again the noise outside the window, and then he heard the stray cat crying and mewing to be let in, and again the grey and black cat became very much excited, and dashed about the room, and jumped at the window as if it wanted to open it.
@@ -244,7 +244,7 @@ Now the day was close at hand when the cat should have been sent to the show, an
 “Well, well,” he said, “this is a bad business, for I have told everyone that you are going to exhibit a most extraordinarily beautiful cat, and now this poor creature is really fit for nothing but the knacker’s yard. I think, maybe, some naturalist would give you a good price for its skin, as it is so very uncommon, and if I were you I should kill it at once, for if it dies a natural death its skin won’t be worth a brass farthing.” At these words the grey cat lifted its head, and looked straight into the old gentleman’s face, as if it could understand, and for the first time for many a long year, the old gentleman felt a feeling of pity in his heart, and was angry with his friend for his suggestion.
 
 ===Chinese===
-“唉，唉，”朋友说，“这可糟了，我已经逢人便说您要展出一只能美得出奇的猫，如今这可怜的家伙真就只配送屠场了。我想，兴许有哪个博物学家肯出好价钱买它的皮，它这么罕见嘛。我要是您，就立刻宰了它，它若是自己病死，那张皮可就一文不值了。”听到这话，灰猫抬起头，直直地望进老绅士的脸，仿佛全听懂了。多年来头一遭，老绅士心里生出一种怜悯之情，倒为朋友这个主意生起气来。
+“唉，唉，”朋友说，“这可糟了，我已经逢人便说您要展出一只美得出奇的猫，如今这可怜的家伙真就只配送屠场了。我想，兴许有哪个博物学家肯出好价钱买它的皮，它这么罕见嘛。我要是您，就立刻宰了它，它若是自己病死，那张皮可就一文不值了。”听到这话，灰猫抬起头，直直地望进老绅士的脸，仿佛全听懂了。多年来头一遭，老绅士心里生出一种怜悯之情，倒为朋友这个主意生起气来。
 
 ===Original===
 “I won’t have it killed,” he cried; “why, I declare, though it does seem absurd, I have lived with this creature for a year, and I feel as if it were my friend, and if it would only get well and sit up on the hearthrug, I shouldn’t mind about the money one bit!”

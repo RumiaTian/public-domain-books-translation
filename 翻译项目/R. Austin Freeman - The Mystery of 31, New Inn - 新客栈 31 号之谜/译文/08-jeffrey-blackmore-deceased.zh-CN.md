@@ -34,7 +34,7 @@ Having made the above proposition, Thorndyke placed a fresh slip of paper on the
 “The death of Jeffrey Blackmore was discovered at about eleven o’clock in the morning of the fifteenth of March. It seems that a builder’s man was ascending a ladder to examine a gutter on number 31, New Inn, when, on passing a second-floor window that was open at the top, he looked in and perceived a gentleman lying on a bed. The gentleman was fully clothed and had apparently lain down on the bed to rest; at least so the builder thought at the time, for he was merely passing the window on his way up, and, very properly, did not make a minute examination. But when, some ten minutes later, he came down and saw that the gentleman was still in the same position, he looked at him more attentively; and this is what he noticed﻿—but perhaps we had better have it in his own words as he told the story at the inquest.
 
 ===Chinese===
-三月十五日上午十一时左右，杰弗里·布莱克莫尔之死被人发现。据说当时有一名营造工匠正沿梯而上，去查验新客栈31号的檐沟，途经一扇上半敞开的二楼窗户时，朝屋里一望，看见一位绅士躺在床上。那位绅士衣装齐整，看样子是躺到床上歇息；至少那位工匠当时是这么想的，因为他不过是上楼途中路过那扇窗，而且很守本分，未作细察。可是约莫十分钟后他下了梯子，见那位绅士依旧保持着原先的姿势，便把他端详得更仔细了些；他所注意到的情形是——不过，这些情形，我们或许还是采用他本人在验尸审讯（inquest）上讲述这故事时的原话为好。
+“三月十五日上午十一时左右，杰弗里·布莱克莫尔之死被人发现。据说当时有一名营造工匠正沿梯而上，去查验新客栈31号的檐沟，途经一扇上半敞开的二楼窗户时，朝屋里一望，看见一位绅士躺在床上。那位绅士衣装齐整，看样子是躺到床上歇息；至少那位工匠当时是这么想的，因为他不过是上楼途中路过那扇窗，而且很守本分，未作细察。可是约莫十分钟后他下了梯子，见那位绅士依旧保持着原先的姿势，便把他端详得更仔细了些；他所注意到的情形是——不过，这些情形，我们或许还是采用他本人在验尸审讯（inquest）上讲述这故事时的原话为好。
 
 ===Original===
 “ ‘When I came to look at the gentleman a bit more closely, it struck me that he looked rather queer. His face looked very white, or rather pale yellow, like parchment, and his mouth was open. He did not seem to be breathing. On the bed by his side was a brass object of some kind﻿—I could not make out what it was﻿—and he seemed to be holding some small metal object in his hand. I thought it rather a queer affair, so, when I came down I went across to the lodge and told the porter about it. The porter came out across the square with me and I showed him the window. Then he told me to go up the stairs to Mr. Blackmore’s chambers on the second pair and knock and keep on knocking until I got an answer. I went up and knocked and kept on knocking as loud as I could, but, though I fetched everybody out of all the other chambers in the house, I couldn’t get any answer from Mr. Blackmore. So I went downstairs again and then Mr. Walker, the porter, sent me for a policeman.
@@ -76,7 +76,7 @@ Having made the above proposition, Thorndyke placed a fresh slip of paper on the
 “ ‘On the dressing-table were two glass tubes labelled “Hypodermic Tabloids: Strophanthin ¹⁄₅₀₀ grain,” and a minute glass mortar and pestle, of which the former contained a few crystals which have since been analysed by me and found to be strophanthin.
 
 ===Chinese===
-“‘梳妆台上放着两只玻璃管，标签上写着“Hypodermic Tabloids: Strophanthin ¹⁄₅₀₀ grain”（皮下注射药片：毒毛旋花子苷，每片五百分之一格令），另有一副小巧的玻璃研钵与研杵，钵中剩着几粒晶体，我事后加以分析，查明是毒毛旋花子苷。
+“‘梳妆台上放着两只玻璃管，标签上写着“皮下注射药片：毒毛旋花子苷，每片五百分之一格令”（Hypodermic Tabloids: Strophanthin ¹⁄₅₀₀ grain），另有一副小巧的玻璃研钵与研杵，钵中剩着几粒晶体，我事后加以分析，查明是毒毛旋花子苷。
 
 ===Original===
 “ ‘On examining the body, I found that it had been dead about twelve hours. There were no marks of violence or any abnormal condition excepting a single puncture in the right thigh, apparently made by the needle of the hypodermic syringe. The puncture was deep and vertical in direction as if the needle had been driven in through the clothing.

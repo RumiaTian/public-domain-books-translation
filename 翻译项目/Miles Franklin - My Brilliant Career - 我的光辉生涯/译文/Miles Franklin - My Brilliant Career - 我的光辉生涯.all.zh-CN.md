@@ -55,7 +55,7 @@ There is no plot in this story, because there has been none in my life or in any
 
 这个故事没有情节，因为我的人生没有情节，凡我所见过的人生也都没有。我属于一个阶层，这个阶层的人一生没有工夫经营情节，他们使出浑身解数只为把活儿干完，无福消受这等奢侈。
 
-## I I Remember, I Remember / 第一章 我记得，我记得
+## I I Remember, I Remember / 第1章 我记得，我记得
 
 ===Original===
 “Boo, hoo! Ow, ow; Oh! oh! Me’ll die. Boo, hoo. The pain, the pain! Boo, hoo!”
@@ -158,8 +158,6 @@ Richard Melvyn, you were a fine fellow in those days! A kind and indulgent paren
 母亲对着我直摇头，为我的前程捏一把汗，父亲却似乎觉得我毫无反常之处。十岁以前，他是我的英雄、知己、百科全书、伙伴，甚至是我的宗教。打那以后，我便一直没了宗教。
 
 理查德·梅尔文（Richard Melvyn），你在那些日子里是条好汉！一位慈爱纵容的父亲，一位侠骨柔情的丈夫，一位顶呱呱的东道主，一个满怀抱负与绅士风度的人。
-
----
 
 ===Original===
 Amid these scenes, and the refinements and pleasures of Caddagat, which lies a hundred miles or so farther Riverinawards, I spent the first years of my childhood.
@@ -675,7 +673,7 @@ The inspector drew back in consternation.
 ===Original===
 At this juncture they went outside together. What happened there we never knew. That is all we heard of the matter except the numerous garbled accounts which were carried home that afternoon.
 ===Chinese===
-正当这当日，两人一道到外头去了。那边发生了什么，我们永远无从知晓。这桩事情我们听到的也就到此为止，除了那天下午被孩子们捎回家来的、七拐八绕走了样的种种传闻。
+正当这当口，两人一道到外头去了。那边发生了什么，我们永远无从知晓。这桩事情我们听到的也就到此为止，除了那天下午被孩子们捎回家来的、七拐八绕走了样的种种传闻。
 
 
 ### A Drought Idyll / 旱灾牧歌
@@ -718,7 +716,7 @@ Weariness! Weariness!
 ===Original===
 A few light wind-smitten clouds made wan streaks across the white sky, haggard with the fierce relentless glare of the afternoon sun. Weariness was written across my mother’s delicate careworn features, and found expression in my father’s knitted brows and dusty face. Blackshaw was weary, and said so, as he wiped the dust, made mud with perspiration, off his cheeks. I was weary﻿—my limbs ached with the heat and work. The poor beast stretched at our feet was weary. All nature was weary, and seemed to sing a dirge to that effect in the furnace-breath wind which roared among the trees on the low ranges at our back and smote the parched and thirsty ground. All were weary, all but the sun. He seemed to glory in his power, relentless and untiring, as he swung boldly in the sky, triumphantly leering down upon his helpless victims.
 ===Chinese===
-几片被风撕打的薄云，在惨白的天上抹出恹恹的痕，那下午毒烈无情、把天烤得形容枯槁的强光。疲乏写在我母亲那纤秀忧劳的面容上，也显在我父亲紧锁的眉头和蒙尘的脸上。布莱克肖乏了，嘴上也这么说，一面抹去脸上的尘土——那尘土和汗水已搅成了泥。我也乏了——热和劳作使我四肢酸痛。摊在我们脚边的可怜畜生也乏了。整个大自然都乏了，仿佛正借着那风声唱一支述说疲乏的挽歌——炉息般的热风在我们背后低冈的树丛间呼啸，抽打着焦干渴极的地面。万物都乏了，唯独太阳不乏。它似乎正为自己的威力扬扬得意，无情而不倦，大剌剌地高悬在天，一脸得胜的斜睨，俯视着它那些无路可逃的祭品。
+几片被风撕打的薄云，在被午后毒烈无情的强光烤得形容枯槁的惨白天穹上抹出恹恹的痕。疲乏写在我母亲那纤秀忧劳的面容上，也显在我父亲紧锁的眉头和蒙尘的脸上。布莱克肖乏了，嘴上也这么说，一面抹去脸上的尘土——那尘土和汗水已搅成了泥。我也乏了——热和劳作使我四肢酸痛。摊在我们脚边的可怜畜生也乏了。整个大自然都乏了，仿佛正借着那风声唱一支述说疲乏的挽歌——炉息般的热风在我们背后低冈的树丛间呼啸，抽打着焦干渴极的地面。万物都乏了，唯独太阳不乏。它似乎正为自己的威力扬扬得意，无情而不倦，大剌剌地高悬在天，一脸得胜的斜睨，俯视着它那些无路可逃的祭品。
 
 ===Original===
 Weariness! Weariness!
@@ -1062,7 +1060,7 @@ However, the few shillings I had obtained at odd times I spent on paper, and in 
 ===Original===
 My mother knew not what to make of it. At first she thought I was lazy and bad, and punished me in various ways; but while my book occupied my mind I was not cross, gave her no impudence, and did not flare up. Then she began to fear I must be ill, and took me to a doctor, who said I was much too precocious for my years, and would be better when the weather got warmer. He gave me a tonic, which I threw out the window. I heard no more of going out as nurse-girl: father had joined a neighbour who had taken a road contract, and by this means the pot was kept, if not quite, at least pretty near, boiling.
 ===Chinese===
-母亲摸不清这其中的路数。起初她当我又懒又坏，变着法儿罚我；可只要我的书占住了我的心，我就不闹性子，不冲她顶嘴，也不一点就着。后来她又开始疑心我是病了，带我去看医生。医生说我相对年纪太过年早熟，等天气转暖自会好起来。他给我开了一剂补药，我抬手就从窗户扔了出去。再没人提让我出去当保姆的话了：父亲搭了一个邻居的伙，那人揽下一份修路的合同；靠这个进项，家里的锅纵然烧不到滚沸，至少也一直咝咝地热着。
+母亲摸不清这其中的路数。起初她当我又懒又坏，变着法儿罚我；可只要我的书占住了我的心，我就不闹性子，不冲她顶嘴，也不一点就着。后来她又开始疑心我是病了，带我去看医生。医生说我相对年纪太过早熟，等天气转暖自会好起来。他给我开了一剂补药，我抬手就从窗户扔了出去。再没人提让我出去当保姆的话了：父亲搭了一个邻居的伙，那人揽下一份修路的合同；靠这个进项，家里的锅纵然烧不到滚沸，至少也一直咝咝地热着。
 
 ===Original===
 Life jogged along tamely, and, as far as I could see, gave promise of going to the last slip-rails without a canter, until one day in July 1896 mother received a letter from her mother which made a pleasant change in my life, though, like all sweets, that letter had its bitter drop. It ran as follows:﻿—
@@ -1076,7 +1074,7 @@ Life jogged along tamely, and, as far as I could see, gave promise of going to t
 ===Chinese===
 > 这回只写短短几行。我正赶时间，刚来了四五个过路的生人，求在此借宿一夜，偏巧有个女仆又不在，铺盖都得我来张罗。我要说的是西比拉的事。听说她竟成了你这样一桩伤心事、一个烦恼根子，我实在难过。这孩子准是身子有病，不然决计不会像你描述的那样行事。她还小，往后兴许能安顿下来、慢慢见好。我们只能把她托付给时刻在近旁的仁慈上帝。你尽早送她上我这儿来。一切盘缠我全数承付。换个环境对她有好处；她若行事见好，你愿意留她多久，我就留她多久。论说亲，她还小；可再过一年，她就同我出嫁那年一般年纪了，若嫁得早，兴许倒成就了她。无论如何，如今她将成个大姑娘，离袋熊谷远些总是好事，不然恐怕有结下低于她身份的情缘的危险。她到这儿来，兴许能为自家谋点好处：倒不是我存一分一毫做媒的心，只是格蒂眼看着也要到年纪了，西比拉生得又这么平常，能争取的时日都得争取才是。
 > 爱你的母亲，
-> L. Bossier.
+> L. 博西耶（L. Bossier）
 
 ===Original===
 My mother gave me this letter to read, and, when I had finished perusing it, asked me would I go. I replied coldly:
@@ -1716,7 +1714,7 @@ When aunt Helen left me I plastered my hair down in an instant without even a gl
 ===Original===
 The time which I should have spent in arranging my toilet passed in gazing at my mother’s portrait. It was one of the loveliest faces imaginable. The features may not have been perfect according to rule of thumb, but the expression was simply angelic﻿—sweet, winning, gentle, and happy. I turned from the contemplation of it to another photograph﻿—one of my father﻿—in a silver frame on the dressing-table. This, too, was a fine countenance, possessed of well-cut features and refined expression. This was the prince who had won Lucy Bossier from her home. I looked around my pretty bedroom﻿—it had been my mother’s in the days of her maidenhood. In an exclusive city boarding-school, and amid the pleasant surroundings of this home, her youth had been spent.
 ===Chinese===
-本该花在梳洗打点上的工夫，都耗在凝望母亲的画像上了。那是可以想见的最可爱的脸庞之一。五官若照刻板的老规矩量，也许算不得十全，可那神情简直如天使一般——甜美、动人、温婉、欢喜。我从这凝望里转过身，去看另一张照片——父亲的一——装在梳妆台上的银相框里。这也是一张出色的脸，眉目轮廓分明，气韵清雅。这正是当年把露西·博西耶（Lucy Bossier）从娘家迎娶走的那位王子。我环顾我这间漂亮的卧室——它当年是母亲闺中岁月的居室。她的青春，就消磨在一所门禁森严的城市寄宿学校里，和这座宅子愉快的环境之间。
+本该花在梳洗打点上的工夫，都耗在凝望母亲的画像上了。那是可以想见的最可爱的脸庞之一。五官若照刻板的老规矩量，也许算不得十全，可那神情简直如天使一般——甜美、动人、温婉、欢喜。我从这凝望里转过身，去看另一张照片——父亲的一张——装在梳妆台上的银相框里。这也是一张出色的脸，眉目轮廓分明，气韵清雅。这正是当年把露西·博西耶（Lucy Bossier）从娘家迎娶走的那位王子。我环顾我这间漂亮的卧室——它当年是母亲闺中岁月的居室。她的青春，就消磨在一所门禁森严的城市寄宿学校里，和这座宅子愉快的环境之间。
 
 ===Original===
 I thought of a man and his wife at Possum Gully. The man was blear-eyed, disreputable in appearance, and failed to fulfil his duties as a father and a citizen. The woman was work-roughened and temper-soured by endless care and an unavailing struggle against poverty. Could that pair possibly be identical with this?
@@ -1856,7 +1854,7 @@ When a woman is separated from her husband it is the religion of the world at la
 Of course I agreed. I took a long and critical survey of myself in the glass. There was reflected a pair of hands, red and coarsened with rough work, a round face, shiny and swollen with crying, and a small round figure enshrouded in masses of hair falling in thick waves to within an inch or two of the knees. A very ugly spectacle, I thought. Aunt Helen turned the face of the large mirror flat against the wall, while I remarked despondently, “you can make me only middling ugly, you must be a magician.”
 
 ===Chinese===
-我自然依了。我对着镜子，把自己久久地、苛刻地端量了一遍。镜中映出一双手，叫粗活磨得又红又糙；一张圆脸，哭得又亮又肿；还有一副圆滚滚的小身材，裹在重重叠叠的浓发里，那头发一波一波厚厚地垂下来，离膝盖只差一两英寸。好丑的一幅景象，我想。海伦姨妈把那面大镜子的镜面平平地扣向墙壁，我只管丧气地嘟囔：“你至多能把我弄成个中等程度的丑，那你准是个魔法师。”
+我自然依了。我对着镜子，把自己久久地、苛刻地端量了一遍。镜中映出一双手，叫粗活磨得又红又糙；一张圆脸，哭得又亮又肿；还有一副圆滚滚的小身材，裹在重重叠叠的浓发里，那头发一波一波厚厚地垂下来，离膝盖只差一两英寸。好丑的一幅景象，我想。海伦姨妈把那面大镜子的镜面平平地扣向墙壁，我只管丧气地嘟囔：“要是你能把我弄得只剩中等程度的丑，那你准是个魔法师。”
 
 ===Original===
 “Come now, part of my recipe is that you must not think of yourself at all. I’ll take you in hand in the morning. I hope you will like your room; I have arranged it on purpose to suit you. And now good night, and happy dreams.”
@@ -1917,8 +1915,6 @@ Aunt Helen used to mischievously tease me about this attention.
 
 ===Chinese===
 “姨妈，你还是告诉他我有多丑的好，免得他自担干系把苹果驮了十二英里来，一见我人，恼恨自己白忙一场。不过话说回来，还是别把我描画给他的好，不然我连苹果也落不着了。”我总这样回她。
-
----
 
 ===Original===
 Aunt Helen was a clever needlewoman. She made all grannie’s dresses and her own. Now she was making some for me, which, however, I was not to see until I wore them. Aunt Helen had this as a pleasant surprise, and went to the trouble of blindfolding me while I was being fitted. While in bed, grannie and auntie being busy, I was often left hours alone, and during that time devoured the contents of my bookshelf.
@@ -2106,7 +2102,7 @@ I was very proud to call him uncle.
 “Gammon, that’s what makes my kisses so nice!” he answered; and, after holding me at arm’s-length for inspection, “By George, you’re a wonderful-looking girl! You’re surely not done growing yet, though! You are such a little nipper. I could put you in my pocket with ease. You aren’t a scrap like your mother. I’ll give the next shearer who passes a shilling to cut that hair off. It would kill a dog in the hot weather.”
 
 ===Chinese===
-“胡说，正是它才叫我的亲吻这么香呢！”他答道；随后把我伸直了胳膊上下端详：“天哪，你真是个好看得了不得的姑娘！不过你准还没长成个儿吧！你这么个小不点儿，我轻轻松松就能把你揣进兜里。你跟你妈没有一丝儿相像。回头打这儿过的第一个剪羊毛的，我赏他一个先令，叫他把那头铰了。大热天里，它能把一条狗热死。”
+“胡说，正是它才叫我的亲吻这么香呢！”他答道；随后把我伸直了胳膊上下端详：“天哪，你真是个好看得了不得的姑娘！不过你准还没长成个儿吧！你这么个小不点儿，我轻轻松松就能把你揣进兜里。你跟你妈没有一丝儿相像。回头打这儿过的第一个剪羊毛的，我赏他一个先令，叫他把那头发铰了。大热天里，它能把一条狗热死。”
 
 ===Original===
 “Everard, this is my niece, Sybylla” (aunt Helen was introducing us). “You will have to arrange yourselves﻿—what relation you are, and how to address each other.”
@@ -2274,7 +2270,7 @@ Everard Grey’s opinion on artistic matters was considered worth having. He dab
 I walked away from the piano treading on air. Would I really make a singer? I with the voice which had often been ridiculed; I who had often blasphemously said that I would sell my soul to be able to sing just passably. Everard Grey’s opinion gave me an intoxicated sensation of joy.
 
 ===Chinese===
-我脚踩着云似的从钢琴边走开。我当真能成为一名歌唱家？我——顶着一条件常被人讥笑的嗓子；我——常常大不敬地说，只要能把歌唱得还过得去，我肯把灵魂卖掉。埃弗拉德·格雷这句评语，给了我一种醺醺然的欢天喜地。
+我脚踩着云似的从钢琴边走开。我当真能成为一名歌唱家？我——顶着一条常被人讥笑的嗓子；我——常常大不敬地说，只要能把歌唱得还过得去，我肯把灵魂卖掉。埃弗拉德·格雷这句评语，给了我一种醺醺然的欢天喜地。
 
 ===Original===
 “Can you recite?” he inquired.
@@ -2588,7 +2584,7 @@ I was always desirous of enjoying the company of society people who were well br
 Lifting my skirt at either side, I bowed several times very low in what I called my stage bow, and called into requisition my stage smile, which displayed two rows of teeth as white and perfect as any twenty-guinea set turned out on a gold plate by a fashionable dentist.
 
 ===Chinese===
-我提起两侧的裙裾，用我自己称作“舞台式”的那一屈膝礼，深深行了几回，又征调出我的“舞台式”微笑，亮出两排牙齿，又白又齐整，赛得过时兴牙医装在金盘子里呈上的二十几尼一副的假牙。
+我提起两侧的裙裾，用我自己称作“舞台式”的那一屈膝礼，深深行了几回，又征调出我的“舞台式”微笑，亮出两排牙齿，又白又齐整，赛得过时兴牙医装在金盘子里呈上的二十基尼一副的假牙。
 
 ===Original===
 “The handsome gentleman is very kind to amuse himself at the expense of a little country bumpkin, but he would do well to ascertain if his flattery would go down before administering it next time,” I said sarcastically, and I heard him calling to me as I abruptly went off to shut myself in my room.
@@ -2618,7 +2614,7 @@ Presently they left off singing and commenced talking. Under the same circumstan
 “My word, didn’t gran make a to-do this morning when I proposed to train Sybylla for the stage! Do you know that girl is simply reeking with talent; I must have her trained. I will keep bringing the idea before gran until she gets used to it. I’ll work the we-should-use-the-gifts-God-has-given-us racket for all it is worth, and you might use your influence too, Helen.”
 
 ===Chinese===
-“哎呀，今早我提出来要把西比拉调教成个演戏的，外婆可闹出好一场乱子！你可知道，那姑娘浑身上下都在往外冒才气；我一定得让她受些科班的训练。我要把这个念头一遍遍送到外婆跟前，直到她听惯了为止。我还要把“上帝赏的禀赋咱们就该用足”那一套鼓吹个淋漓尽致，海伦，你也替我敲敲边鼓。”
+“哎呀，今早我提出来要把西比拉调教成个演戏的，外婆可闹出好一场乱子！你可知道，那姑娘浑身上下都在往外冒才气；我一定得让她受些科班的训练。我要把这个念头一遍遍送到外婆跟前，直到她听惯了为止。我还要把‘上帝赏的禀赋咱们就该用足’那一套鼓吹个淋漓尽致，海伦，你也替我敲敲边鼓。”
 
 ===Original===
 “No, Everard; there are very few who succeed on the stage. I would not use my influence, as it is a life of which I do not approve.”
@@ -3302,8 +3298,6 @@ I watched him as he walked away with an easy swinging stride, which spoke of man
 ===Chinese===
 我望着他迈着从容摇摆的大步走远，那步态诉说着许许多多漫长漫长的鞍上时日。我一面望着他，一面笃定地想，柠檬小丫头那段过节，他早忘得干干净净了。
 
----
-
 ===Original===
 “Sybylla, hurry up and get dressed. Put on your best bib and tucker, and I will leave Harry Beecham in your charge, as I want to superintend the making of some of the dishes myself this evening.”
 
@@ -3452,7 +3446,7 @@ I was perched on the high end of a couch, and he was leaning with big careless e
 “Why? You’re surely not afraid of Judge Fossilt? He’s a very simple old customer.”
 
 ===Chinese===
-“为什么？你总不至于怕福西尔特（Fossilt）法官吧？他是个再随和不过的老家伙。”
+“为什么？你总不至于怕福西尔特法官（Judge Fossilt）吧？他是个再随和不过的老家伙。”
 
 ===Original===
 “Imagine dining with a judge in this toggery!” and he glanced down his great figure at his riding gear.
@@ -3464,7 +3458,7 @@ I was perched on the high end of a couch, and he was leaning with big careless e
 “That doesn’t matter; he’s nearsighted. I’ll get you put at the far end of the table under my wing. Men don’t notice dress. If you weren’t so big uncle or Frank Hawden could oblige you.”
 
 ===Chinese===
-“那不要紧；他眼睛近视。我会安排你坐到桌子那一头，归我照应。男人不注意穿着。你要不是生得这么高大，你舅舅或者弗兰克·霍登倒可以借你一身呢。”
+“那不要紧；他眼睛近视。我会安排你坐到桌子那一头，归我照应。男人不注意穿着。你要不是生得这么高大，我舅舅或者弗兰克·霍登倒可以借你一身呢。”
 
 ===Original===
 “Do you think I could pass muster?”
@@ -3590,7 +3584,7 @@ The judge did not come home with uncle Jay-Jay as expected so it was not necessa
 He had come to Caddagat for a pair of bullocks which had been fattening in grannie’s home paddock. Uncle gave him a start with them next morning. When they came out on the road I was standing in a bed of violets in a tangled corner of the garden, where roses climbed to kiss the lilacs, and spiraea stooped to rest upon the wallflowers, and where two tall kurrajongs stood like sentries over all. Harold Beecham dismounted, and, leaning over the fence, lingered with me, leaving the bullocks to uncle Jay-Jay. Uncle raved vigorously. Women, he asserted, were the bane of society and the ruination of all men; but he had always considered Harold as too sensible to neglect his business to stand grinning at a pesky youngster in short skirts and a pigtail. Which was the greatest idiot of the two he didn’t know.
 
 ===Chinese===
-他上卡达加特来，是为着两头在自家宅旁围场里育肥的阉牛。第二天一早，舅舅帮他把牛起程上路。他们上到大路时，我正站在花园里一个荒蔓纠结的角落中一片紫罗兰花畦里；在那角落，玫瑰攀上枝去亲吻丁香，绣线菊俯身偎向桂竹香，两棵高大的瓶木（kurrajong）像哨兵似的守望着这一切。哈罗德·比彻姆下了马，倚在栅栏上同我流连，把牛丢给了杰杰舅舅。舅舅破口大骂了一通。女人，他断言，是社会的祸根、一切男人毁灭的根由；可他一向把哈罗德看作明白人，不至于撂下正事，站着朝一个穿短裙、拖辫子的讨厌小丫头咧嘴傻笑。这两人里头到底哪个是大一号的傻子，他可说不上来。
+他上卡达加特来，是为着两头在外婆宅旁围场里育肥的阉牛。第二天一早，舅舅帮他把牛起程上路。他们上到大路时，我正站在花园里一个荒蔓纠结的角落中一片紫罗兰花畦里；在那角落，玫瑰攀上枝去亲吻丁香，绣线菊俯身偎向桂竹香，两棵高大的瓶木（kurrajong）像哨兵似的守望着这一切。哈罗德·比彻姆下了马，倚在栅栏上同我流连，把牛丢给了杰杰舅舅。舅舅破口大骂了一通。女人，他断言，是社会的祸根、一切男人毁灭的根由；可他一向把哈罗德看作明白人，不至于撂下正事，站着朝一个穿短裙、拖辫子的讨厌小丫头咧嘴傻笑。这两人里头到底哪个是大一号的傻子，他可说不上来。
 
 ===Original===
 His grumbling did not affect Harold in the least.
@@ -3762,7 +3756,7 @@ I studied him attentively all the while. What were his ideas and sentiments it w
 > 我给你起头的信，少说也有七封了，可总有什么事来打断我，一封也没能写完。不过这一封，哪怕彼得神父（Father Peter）本人挡道，我也要把它写完。种种打岔，我都拿括号记下来。（刚有个过路人问我要一朵玫瑰，我只得起身给了他一朵。）这儿的日子可爱极了。（又有一个人来打听去索明利山口（Somingley Gap）的路，我刚给他指点明白。）外婆好得不得了，你简直不能相信。她老是给我这样那样，走到哪儿都把我带在身边。姨妈是个天使。但愿你能听听那架钢琴，真是件宝贝。有几十种报刊书籍可读。舅舅是个亲爱的老伙计。他动起肝火来咆哮咒骂的那副样子，你真该听听，有趣极了。他每回从城里回来，总给我捎糖果呀、手套呀、缎带呀，总要带点什么。（来了两个印度货郎，我这就出去看他们的货。上礼拜到这儿来过的货郎有十九个。我正坐在游廊里一把宽大的牧场主座椅（squatter’s chair）上，就着一张桌子写信，大路恰好打花圃旁边经过，人人我都看得见，就是这么个来由。）你们那底下这个礼拜下雨了没有？这上头的人正为旱灾哇哇地大嚷大叫。但愿他们能去看看古尔本，那时他们才晓得旱字是怎么写的。天晓得他们会闹腾出一场多大的乱子。外头放牧地上确实干得厉害，可人人都把屋子四周的围场唤作一片绿洲。你瞧，这里灌溉的条件好极了。舅舅添雇了好些人工，宅子坐落在两条小溪之间，他们便在这溪间挖出了一道道水渠。隔不多久，他们就把渠里的水放出来，漫灌果园菜圃，连同屋子周围约莫一百英亩的围场地。那里的草深得齐到马的球节。园子里大黄和早熟蔬菜多得数不清。外婆说，果园里的果子丰收在望，花圃更是一场十足的梦。这是世上顶顶可爱的一方老地方。成打的人纠缠外婆，求她放马进来吃草——尤其是剪毛工，眼下正一伙一伙地往家赶——她偏不肯；要留着全部草料喂自家的牲口。舅舅不得不又专添一个人看管，不然一到夜里，围栏铁丝全叫人铰断，马就给放进去了。（来了个经纪人，瞧那身做派，是来求见外婆的。我得跑去把她找来。）这儿热闹得很。没有哪一晚屋里不满坐着这样那样的经纪人或过往旅客，一天里来上十来个流浪工也是常事。
 > 这一带的男人里，我最喜欢哈罗德·比彻姆（Harold Beecham）。他块头大得叫人舒坦，性子又安静。他长得不算好看，可我喜欢他那张脸。（刚应付完两个没规矩的流浪工的要求。袋熊谷（Possum Gully）不在大路边上，你们倒躲开了这号人。）看在性命份上，下回写信，一上来就赶紧报消息，别拿半封信的篇幅同我絮叨你的笔和你那笔烂字。我这会儿正以每小时 365 英里的速度涂鸦，字好不好，我一丁点儿也不在乎。
 > 下个礼拜天，姨妈、舅舅、弗兰克·霍登（Frank Hawden）和我，要骑马去亚布特里（Yabtree）的教堂。那地方过了五博丘（Five-Bob Downs）还有四英里，算起来一共十六英里。那是最近的一座教堂。我料想必定有趣极了。回家的一路上人山人海，马儿们总要撒欢撒得叫人痛快。（有个人要把马放进围场过夜，我得去把舅舅寻来。）我从没见过男人这么多的地方。遍地是男人，男人，男人。你只要一出屋子，无论朝哪儿去，四面八方都有男人来来往往。再不能像在袋熊谷那样，连窗帘都懒得放就宽衣就寝了。外婆和舅舅都说，住在大路边真是个祸害，一年下来要多花好大一笔钱。这儿有七棵柠檬树，全都挂满了果（又来了个货郎）。但愿你们有时还惦记着我。我还是同往常一样丑。（有个过路人要买一只面包。）
-> 给家里各位送上堆叠如山的爱，给你自己的，再整整装上一大车——你亲爱的妹妹，
+> 给家里各位送上堆叠如山的爱，给你自己的，再整整装上一大车——你亲爱的姐姐，
 > 西比拉。
 > 替我问候古尔本，它正卧在远处蓝天下一道如梦般秀美的洼地里，懒懒地打着盹呢。
 
@@ -3786,7 +3780,7 @@ At this point I said, “Bah! I’m mad to write to Everard Grey like this. He w
 While at Caddagat there were a few duties allotted to me. One of these was to attend to the drawing-room; another was to find uncle Jay-Jay’s hat when he mislaid it﻿—often ten times per day. I assisted my grandmother to make up her accounts and write business letters, and I attended to tramps. A man was never refused a bit to eat at Caddagat. This necessitated the purchase of an extra ton of flour per year, also nearly a ton of sugar, to say nothing of tea, potatoes, beef, and all broken meats which went thus. This was not reckoning the consumption of victuals by the other class of travellers with which the house was generally full year in and year out. Had there been any charge for their board and lodging, the Bossiers would surely have made a fortune. I interviewed on an average fifty tramps a week, and seldom saw the same man twice. What a great army they were! Hopeless, homeless, aimless, shameless souls, tramping on from north to south, and east to west, never relinquishing their heart-sickening, futile quest for work﻿—some of them so long on the tramp that the ambitions of manhood had been ground out of them, and they wished for nothing more than this.
 
 ===Chinese===
-在卡达加特，也分派给我几样差事。其一是照管客厅；另一桩是替杰杰舅舅（uncle Jay-Jay）寻他随手乱搁的帽子——常常一天要寻十回。我帮外祖母理账、写事务信件，还负责打发流浪汉。在卡达加特，从来没有一个人来讨口饭吃遭到回绝。为此每年要多买一吨面粉，还有将近一吨糖，茶叶、土豆、牛肉和所有这样散出去的残羹剩饭尚且不算。这还没算另一类旅客的饮食消耗——年复一年，屋里通常给这类人塞得满满的。倘若他们的食宿当真收钱，博西耶家（the Bossiers）肯定早发大财了。我平均每礼拜接见五十个流浪汉，难得同一张面孔见着两回。他们是何等庞大的一支大军啊！绝望的、无家的、无目标的、无羞耻的灵魂，从北到南、从东到西一路跋涉，永不放弃那令人心酸而徒劳的找工之求——有些人流浪得年深月久，连男子汉的抱负都被磨了个干净，所求的再没有比这更多的了。
+在卡达加特，也分派给我几样差事。其一是照管客厅；另一桩是替杰杰舅舅（uncle Jay-Jay）寻他随手乱搁的帽子——常常一天要寻十回。我帮外婆理账、写事务信件，还负责打发流浪汉。在卡达加特，从来没有一个人来讨口饭吃遭到回绝。为此每年要多买一吨面粉，还有将近一吨糖，茶叶、土豆、牛肉和所有这样散出去的残羹剩饭尚且不算。这还没算另一类旅客的饮食消耗——年复一年，屋里通常给这类人塞得满满的。倘若他们的食宿当真收钱，博西耶家（the Bossiers）肯定早发大财了。我平均每礼拜接见五十个流浪汉，难得同一张面孔见着两回。他们是何等庞大的一支大军啊！绝望的、无家的、无目标的、无羞耻的灵魂，从北到南、从东到西一路跋涉，永不放弃那令人心酸而徒劳的找工之求——有些人流浪得年深月久，连男子汉的抱负都被磨了个干净，所求的再没有比这更多的了。
 
 ===Original===
 There were all shapes, sizes, ages, kinds, and conditions of men﻿—the shamefaced boy in the bud of his youth, showing by the way he begged that the humiliation of the situation had not yet worn off, and poor old creatures tottering on the brink of the grave, with nothing left in life but the enjoyment of beer and tobacco. There were strong men in their prime who really desired work when they asked for it, and skulking cowards who hoped they would not get it. There were the diseased, the educated, the ignorant, the deformed, the blind, the evil, the honest, the mad, and the sane. Some in real professional beggars’ style called down blessings on me; others were morose and glum, while some were impudent and thankless, and said to supply them with food was just what I should do, for the swagmen kept the squatters﻿—as, had the squatters not monopolized the land, the swagmen would have had plenty. A moiety of the last-mentioned﻿—dirty, besotted, ragged creatures﻿—had a glare in their eyes which made one shudder to look at them, and, while spasmodically twirling their billies or clenching their fists, talked wildly of making one to “bust up the damn banks,” or to drive all the present squatters out of the country and put the people on the land﻿—clearly showing that, because they had failed for one reason or another, it had maddened them to see others succeed.
@@ -4010,7 +4004,7 @@ Two female figures came out to meet us﻿—one nearly six feet high, the other,
 “Hullo! Possum, why wasn’t old Spanker let go? I see he’s not among the dogs,” and my host picked the tiny individual up in his arms and got into the sulky to give her the desired ride, while after being embraced by Miss Beecham and lifted to the ground by her nephew, I went with the former over an asphalted tennis-court, through the wide garden, then across a broad veranda into the great, spreading, one-storeyed house from which gleamed many lights.
 
 ===Chinese===
-“喂！小负鼠（Possum），怎么没把老斯潘克（old Spanker）放出来？我瞧它不在狗群里。”我的主人说着，把那个小小的人儿一把抱进怀里，坐进马车，让她称心如意地兜了一遭；这边比彻姆小姐拥抱过我，她外甥又把我抱下车来，我便跟着她走过一片铺了沥青的网球场，穿过宽绰的花园，再越过一道宽敞的游廊，走进那座铺展开去、只有一层高的宅子，宅子里已透出点点灯光。
+“喂！小负鼠（Possum），怎么没把老斯潘克（old Spanker）放出来？我瞧它不在狗群里。”我的主人说着，把那个小小的人儿一把抱进怀里，坐进马车，让她称心如意地兜了一遭；这边比彻姆小姐拥抱过我，她侄子又把我抱下车来，我便跟着她走过一片铺了沥青的网球场，穿过宽绰的花园，再越过一道宽敞的游廊，走进那座铺展开去、只有一层高的宅子，宅子里已透出点点灯光。
 
 ===Original===
 “I am so glad you have come, my dear. I must have a good look at you when we get into the light. I hope you are like your mother.”
@@ -4076,7 +4070,7 @@ I learnt that what Harold pronounced good no one dared gainsay at Five-Bob Downs
 We proceeded direct to the dining-room, and had not been there long when Mr. Beecham entered with the little girl on his shoulder. Miss Beecham had told me she was Minnie Benson, daughter of Harold’s married overseer on Wyambeet, his adjoining station. Miss Beecham considered it would have been more seemly for her nephew to have selected a little boy as a plaything, but his sentiments regarding boys were that they were machines invented for the torment of adults.
 
 ===Chinese===
-我们径直进了饭厅，落座没多久，比彻姆先生便肩上扛着那小姑娘走了进来。比彻姆小姐已经告诉过我，她是明妮·本森（Minnie Benson），哈罗德那座毗邻牧场怀安比特（Wyambeet）上他那位成了家的监工的女儿。比彻姆小姐认为，她外甥若挑个小男孩当玩意儿，倒还更得体些；怎奈他对男孩一族的见解是：那本是专为折磨大人而发明出来的机器。
+我们径直进了饭厅，落座没多久，比彻姆先生便肩上扛着那小姑娘走了进来。比彻姆小姐已经告诉过我，她是明妮·本森（Minnie Benson），哈罗德那座毗邻牧场怀安比特（Wyambeet）上他那位成了家的监工的女儿。比彻姆小姐认为，她侄子若挑个小男孩当玩意儿，倒还更得体些；怎奈他对男孩一族的见解是：那本是专为折磨大人而发明出来的机器。
 
 ===Original===
 “Well, O’Doolan, what sort of a day has it been?” Harold inquired, setting his human toy upon the floor.
@@ -4142,7 +4136,7 @@ After dinner the jackeroos and the three other men repaired to a sitting-room in
 Once when they were absent for a few minutes, Miss Beecham told me it was ridiculous the way he fussed with the child, and that he had her with him more than half his time. She also asked me what I thought of her nephew. I evaded the question by querying if he was always so quiet and good-tempered.
 
 ===Chinese===
-有一回他们俩走开了几分钟，比彻姆小姐便告诉我，他这么围着一个孩子团团转，实在可笑，他还有一大半的工夫都把她带在身边。她又问我觉得她这位外甥如何。我避而不答，只反问他是不是一向都这么沉静和气。
+有一回他们俩走开了几分钟，比彻姆小姐便告诉我，他这么围着一个孩子团团转，实在可笑，他还有一大半的工夫都把她带在身边。她又问我觉得她这位侄子如何。我避而不答，只反问他是不是一向都这么沉静和气。
 
 ===Original===
 “Oh dear, no. He is considered a particularly bad-tempered man. Not one of the snarling nasty tempers, but﻿—”
@@ -5010,13 +5004,13 @@ Now that I had that piece of business so luckily disposed of, I did not feel the
 Uncle Julius listened attentively, and Hawden looked at me with such a leer of triumph that my fingers tingled to smack his cars. Turning to my grandmother, I said distinctly and cuttingly:
 
 ===Chinese===
-朱利叶斯舅舅（Uncle Julius）凝神听着；霍登望着我，那副得胜的斜眼馋相，看得我手指发痒，恨不得掴他两记耳光。我转向外祖母，一字一句、又清楚又扎人地说：
+朱利叶斯舅舅（Uncle Julius）凝神听着；霍登望着我，那副得胜的斜眼馋相，看得我手指发痒，恨不得掴他两记耳光。我转向外婆，一字一句、又清楚又扎人地说：
 
 ===Original===
 “Grannie, I did not intentionally disobey you. Disobedience never entered my head. I hate that thing. His presence was detestable to me. When he got out at the gate I could not resist the impulse to drive off and leave him there. He looked such a complete jackdaw that you would have laughed yourself to see him.”
 
 ===Chinese===
-“外婆，我不是有意违逆您。‘违逆’二字从没进过我的脑子。我恨那种行径。有他在跟前，我嫌恶得受不住。他下车站去开那道门时，我按捺不住那股冲动，便把车赶走，把他撂在那儿了。他那副十足的寒鸦相，您要是亲眼瞧见，准得自己先笑坏。”
+“外婆，我不是有意违逆您。‘违逆’二字从没进过我的脑子。我恨那个东西。有他在跟前，我嫌恶得受不住。他下车去开那道门时，我按捺不住那股冲动，便把车赶走，把他撂在那儿了。他那副十足的寒鸦相，您要是亲眼瞧见，准得自己先笑坏。”
 
 ===Original===
 “Dear, oh dear! You wicked hussy, what will become of you!” And grannie shook her head, trying to look stern, and hiding a smile in her serviette.
@@ -5652,7 +5646,7 @@ Aunt Helen and I shared the one bedroom. As we had not fresh dresses to put on w
 I unplaited my hair (shook the dust out of it) and wore it flowing. We washed and dusted ourselves, and wore as adornment﻿—roses. Crimson and cream roses paid the penalty of peeping in the window. Aunt Helen plucked some of them, which she put in my hair and belt, and pinned carefully at my throat, and then we were ready. Miss Beecham assured us there was nothing to be done, as the maids had set the table and prepared the viands for a cold meal before leaving in the morning, so we proceeded to the drawing-room to await the arrival of the other visitors. They soon made their appearance. First, two stout old squatters with big laughs and bigger corporations, then Miss Augusta Beecham, next Joe Archer the overseer, and the two other jackeroos. After these appeared a couple of governesses, Mr., Mrs., and Miss Benson, a clergyman, an auctioneer, a young friend of Harold’s from Cootamundra, a horse-buyer, a wool-classer, Miss Sarah Beecham, and then Miss Derrick brought herself and her dress in with great style and airs. She was garbed in a sea-green silk, and had jewellery on her neck, arms, and hair. Her self-confident mien was suggestive of the conquest of many masculine hearts. She was a big handsome woman. Beside her, I in my crushed white muslin dress was as overshadowed as a little white handkerchief would be in comparison to a gorgeous shawl heavily wrought in silks and velvet. She was given the best seat as though she were a princess. She sat down with great indifference, twirled a bracelet round her wrist, languidly opened her fan, and closed her eyes as she wafted it slowly to and fro.
 
 ===Chinese===
-我解开辫子（抖净发间的尘土），让一头长发披泻而下。我们洗了洗，掸了掸尘，拿玫瑰作了装饰——绯红的、乳白的玫瑰，只因探进窗来窥望，便付出了代价。海伦姨妈摘下几朵，簪进我的头发，插上我的腰带，又细心地别在我喉前，我们便妆扮停当了。比彻姆小姐叫我们不必操劳：女仆们清晨动身前已摆好餐桌、备下冷餐酒馔，于是我们移步客厅，静候其余宾客到来。他们很快就到了。先来了两位上了年纪的大牧场主（squatter），身躯粗壮，笑声洪亮，肚皮更洪亮；接着是奥古斯塔·比彻姆小姐（Miss Augusta Beecham），随后是监工乔·阿彻（Joe Archer）和另外两名牧场学徒；这批人之后，又来了两位家庭女教师，本森先生、本森太太和本森小姐（Mr., Mrs., and Miss Benson）一家，一位牧师，一位拍卖商，哈罗德一位从库塔曼德拉（Cootamundra）来的年轻朋友，一位贩马客，一位羊毛分级员，莎拉·比彻姆小姐（Miss Sarah Beecham）；最后，德里克小姐（Miss Derrick）连人带那身衣裳，派头十足、架子十足地款款而入。她一身海绿色绸衫，颈上、臂上、发间都缀着珠光宝气。她那副自信满满的气派，叫人想到被她攻陷的男人心不知凡几。她是个高大俊美的妇人。在她旁边，我裹着一身揉皱的白细布裙，就像一方小小的白手帕，同一条满绣丝绒、华丽厚重的披巾摆在了一处，那样黯然失色。她得了上座，俨然一位公主。她大模大样地落座，捻着手腕上的镯子，懒洋洋地打开折扇，阖上双眼，把扇儿缓缓地摇来摇去。
+我解开辫子（抖净发间的尘土），让一头长发披泻而下。我们洗了洗，掸了掸尘，拿玫瑰作了装饰——绯红的、乳白的玫瑰，只因探进窗来窥望，便付出了代价。海伦姨妈摘下几朵，簪进我的头发，插上我的腰带，又细心地别在我喉前，我们便妆扮停当了。比彻姆小姐叫我们不必操劳：女仆们清晨动身前已摆好餐桌、备下冷餐酒馔，于是我们移步客厅，静候其余宾客到来。他们很快就到了。先来了两位上了年纪的大牧场主（squatter），身躯粗壮，笑声洪亮，肚皮更洪亮；接着是奥古斯塔·比彻姆小姐（Miss Augusta Beecham），随后是乔·阿彻（Joe Archer）、监工和另外两名牧场学徒；这批人之后，又来了两位家庭女教师，本森先生、本森太太和本森小姐（Mr., Mrs., and Miss Benson）一家，一位牧师，一位拍卖商，哈罗德一位从库塔曼德拉（Cootamundra）来的年轻朋友，一位贩马客，一位羊毛分级员，莎拉·比彻姆小姐（Miss Sarah Beecham）；最后，德里克小姐（Miss Derrick）连人带那身衣裳，派头十足、架子十足地款款而入。她一身海绿色绸衫，颈上、臂上、发间都缀着珠光宝气。她那副自信满满的气派，叫人想到被她攻陷的男人心不知凡几。她是个高大俊美的妇人。在她旁边，我裹着一身揉皱的白细布裙，就像一方小小的白手帕，同一条满绣丝绒、华丽厚重的披巾摆在了一处，那样黯然失色。她得了上座，俨然一位公主。她大模大样地落座，捻着手腕上的镯子，懒洋洋地打开折扇，阖上双眼，把扇儿缓缓地摇来摇去。
 
 ===Original===
 “By Jove, isn’t she a splendid creature?” enthusiastically whispered a gentleman sitting beside me.
@@ -6020,7 +6014,7 @@ He had dismounted, and had thrown the bridle rein over a post of the fence.
 “Had I been, my fortune would have been made,” I replied.
 
 ===Chinese===
-“你若真要了我的命，我的好运可就赚到手了。”我答道。
+“我要是真要了你的命，我的好运可就赚到手了。”我答道。
 
 ===Original===
 “How do you make that out? You’re as complimentary as ever.”
@@ -6044,7 +6038,7 @@ When he had settled himself, my companion said, “Now, Syb, I’m ready for you
 As he searched in his pockets, I noticed that his eye had quite recovered, though there was still a slight mark on his cheek. He handed me a tiny morocco case, which on being opened disclosed a costly ring. I have about as much idea of the prices of things as a turkey would have. Perhaps that ring cost thirty pounds or possibly fifty guineas, for all I know. It was very heavy, and had a big diamond supported on either side by a large sapphire, and had many small gems surrounding it.
 
 ===Chinese===
-他往口袋里摸索的当口，我注意到他那只眼睛已经好利索了，只是面颊上还留着一点浅浅的印子。他递给我一只小小的摩洛哥皮盒子，打开来，里面是一枚贵重的戒指。要论我对东西价目的见识，同一只火鸡不相上下。那戒指也许值三十镑，也许值五十几尼，天晓得。它沉甸甸的，当中一粒大钻石，两旁各托着一粒大蓝宝石，四周还镶着许多小宝石。
+他往口袋里摸索的当口，我注意到他那只眼睛已经好利索了，只是面颊上还留着一点浅浅的印子。他递给我一只小小的摩洛哥皮盒子，打开来，里面是一枚贵重的戒指。要论我对东西价目的见识，同一只火鸡不相上下。那戒指也许值三十镑，也许值五十基尼，天晓得。它沉甸甸的，当中一粒大钻石，两旁各托着一粒大蓝宝石，四周还镶着许多小宝石。
 
 ===Original===
 “Let me see if it fits,” he said, taking my hand; but I drew it away.
@@ -6158,7 +6152,7 @@ She pushed me from her in anger, and I turned and strode housewards without a wo
 From the time of my infancy punishment of any description never had a beneficial effect upon me. But dear old grannie was acting according to her principles in putting me through a term of penance, so I shut myself in my room as directed, with goodwill towards her at my heart. I was burning with shame. Was I bold and immodest with men, as accused of being? It was the last indiscretion I would intentionally have been guilty of. In associating with men I never realize that the trifling difference of sex is sufficient to be a great wall between us. The fact of sex never for an instant enters my head, and I find it as easy to be chummy with men as with girls: men in return have always been very good, and have treated me in the same way.
 
 ===Chinese===
-打从襁褓时起，无论什么样的惩罚，从来不曾对我有过半点儿益处。可是亲爱的老外婆是在照她的原则行事，罚我领受一功补赎，我便遵命把自己关进房里，心里对她仍怀着好意。我羞得浑身火烧。难道我真如在男人跟前轻狂、不知检点——如她所指责的那样？那是我断断不会有意去犯的一桩失检。同男人相处时，我从不曾意识到性别上那点微不足道的差异，就足以在我们中间砌起一道高墙。性别这回事从没有一瞬间走进过我的脑子；我发觉同男人亲热相处，同同姑娘们相处一样容易：男人呢，也一向待我极好，同样拿同伴的情分待我。
+打从襁褓时起，无论什么样的惩罚，从来不曾对我有过半点儿益处。可是亲爱的老外婆是在照她的原则行事，罚我领受一番补赎，我便遵命把自己关进房里，心里对她仍怀着好意。我羞得浑身火烧。难道我真在男人跟前轻狂、不知检点——如她所指责的那样？那是我断断不会有意去犯的一桩失检。同男人相处时，我从不曾意识到性别上那点微不足道的差异，就足以在我们中间砌起一道高墙。性别这回事从没有一瞬间走进过我的脑子；我发觉同男人亲热相处，和同姑娘们相处一样容易：男人呢，也一向待我极好，同样拿同伴的情分待我。
 
 ===Original===
 On returning from her walk grannie came to my room, brought me some preachy books to read, and held out to me the privilege of saying I was sorry, and being restored to my usual place in the society of the household.
@@ -7494,7 +7488,7 @@ To begin with, Harold Beecham was gone, and I missed him at every turn. I need n
 Towards the end of February a great shooting and camping party, organized by grannie, was to take place. Aunt Helen, grannie, Frank Hawden, myself, and a number of other ladies and gentlemen, were going to have ten days or a fortnight in tents among the blue hills in the distance, which held many treasures in the shape of lyrebirds, musk, ferns, and such scenery as would make the thing perfection. After this auntie and I were to have our three months’ holiday in Sydney, where, with Everard Grey in the capacity of showman, we were to see everything from Manly to Parramatta, the Cyclorama to the Zoo, the theatres to the churches, the restaurants to the jails, and from Anthony Hordern’s to Paddy’s Market. Who knows what might happen then? Everard had promised to have my talents tested by good judges. Might it not be possible for me to attain one of my ambitions﻿—enter the musical profession? joyful dream! Might I not be able to yet assist Harold in another way than matrimony?
 
 ===Chinese===
-二月末，外婆张罗的一场盛大的打猎露营聚会就要举行。海伦姨妈、外婆、弗兰克·霍登、我，还有好些别的女士先生们，要到远处蓝色的群山里去，在帐篷中过上十天或半个月；那山里藏着许多珍宝——琴鸟、麝香灌木（musk）、蕨草，还有那样的景致，保管叫这桩事十全十美。这之后，姨妈和我要去悉尼度我们的三个月假期；在那里，有埃弗拉德·格雷充任领路的看客，从曼利（Manly）到帕拉马塔（Parramatta）、从环景画馆到动物园、从剧院到教堂、从餐馆到监狱、从霍尔登商店到帕迪市场（Paddy's Market），我们要把一切看个遍。谁知道那时候会出什么事呢？埃弗拉德答应过，要请高明的行家来品鉴我的才艺。我岂不是有可能得着我的抱负之一——进身音乐这一行吗？快活的梦！我岂不还能另辟一条婚姻之外的路子，帮衬哈罗德吗？
+二月末，外婆张罗的一场盛大的打猎露营聚会就要举行。海伦姨妈、外婆、弗兰克·霍登、我，还有好些别的女士先生们，要到远处蓝色的群山里去，在帐篷中过上十天或半个月；那山里藏着许多珍宝——琴鸟、麝香灌木（musk）、蕨草，还有那样的景致，保管叫这桩事十全十美。这之后，姨妈和我要去悉尼度我们的三个月假期；在那里，有埃弗拉德·格雷充任领路向导，从曼利（Manly）到帕拉马塔（Parramatta）、从环景画馆到动物园、从剧院到教堂、从餐馆到监狱、从霍尔登商店到帕迪市场（Paddy's Market），我们要把一切看个遍。谁知道那时候会出什么事呢？埃弗拉德答应过，要请高明的行家来品鉴我的才艺。我岂不是有可能得着我的抱负之一——进身音乐这一行吗？快活的梦！我岂不还能另辟一条婚姻之外的路子，帮衬哈罗德吗？
 
 ===Original===
 Yes, life was a pleasant thing to me now. I forgot all my wild unattainable ambitions in the little pleasures of everyday life. Such a thing as writing never entered my head. I occasionally dreamt out a little yarn which, had it appeared on paper, would have brimmed over with pleasure and love﻿—in fact, have been redolent of life as I found it. It was nice to live in comfort, and among ladies and gentlemen﻿—people who knew how to conduct themselves properly, and who paid one every attention without a bit of fear of being twitted with “laying the jam on.”
@@ -7578,7 +7572,7 @@ It was sundown when I got in sight of Caddagat. Knowing the men would not be hom
 > No doubt what I have to write will not be very palatable to you; but it is time you gave up pleasuring and began to meet the responsibilities of life. Your father is lazier if anything, and drinks more than ever. He has got himself into great debt and difficulties, and would have been sold off again but for Peter M’Swat. You will remember Peter M’Swat? Well, he has been good enough to lend your father 500 pounds at 4 percent, which means 20 pounds per year interest. Your father would have no more idea of meeting this amount than a cat would have. But now I am coming to the part of the matter which concerns you. Out of friendship to your father, Mr. M’Swat is good enough to accept your services as governess to his children, in lieu of interest on the money. I have told him you will be in Yarnung In Friday the 8th of January 1897, where he will meet you. Be careful to remember the date. I am sorry I could not give you more notice; but he wants his children to commence school as soon as possible, and he deserves every consideration in the matter. Perhaps you will not find it as pleasant as Caddagat; but he has been very good, and offers you a fair number of holidays, and what he will give you is equal to 20 pounds. That is a lot in these times, when he could easily get so many better girls than you are in every way for half the money, and make your father pay the interest, and thereby be 10 pounds in pocket. You will have to help Mrs. M’Swat with the work and sewing; but that will do you good, and I hope you will try hard to give every satisfaction. I have also written to your grandmother.
 
 ===Chinese===
-> 毫无疑问，我要写下的这些话，你读来不会怎么受用；可是也到了你收起玩乐、开始担起生活责任的时候了。你父亲比先前更懒了些，酒也喝得比先前更凶。他背上了一屁股债，陷进了难处，若不是彼得·麦斯沃特（Peter M'Swat），早又被连锅端去拍卖了。你总记得彼得·麦斯沃特吧？好吧，承他的情，借给你父亲 500 镑，年息四厘，就是说一年 20 镑的利息。你父亲对偿还这笔钱的心思，不会比一只猫多上一丝一毫。现在，我要说到这桩事里与你相干的部分了。看在你父亲的情分上，麦斯沃特先生承情愿意收下你，去给他的孩子们当家庭女教师，抵这笔钱的利息。我已告诉他，你将于 1897 年 1 月 8 日星期五抵达雅农（Yarnung），他会在那儿接你。千万记牢日子。抱歉不能早些知会你；可他要孩子们尽早开课，在这桩事上，他理应得到方方面面的体谅。兴许你在那儿不会觉得像卡达加特这样惬意；可他一直待我们很好，给你的假期也公道，他给你的东西抵得上 20 镑。这在眼下年月不是小数目——他满可以只花一半的钱，轻易雇到多少样样胜过你的姑娘，再叫你父亲照付利息，自己净赚 10 镑落腰包。你得帮麦斯沃特太太做家务、做针线；不过那于你有益，我望你尽心竭力，事事叫人满意。我也已写信给你的外婆。
+> 毫无疑问，我要写下的这些话，你读来不会怎么受用；可是也到了你收起玩乐、开始担起生活责任的时候了。你父亲比先前更懒了些，酒也喝得比先前更凶。他背上了一屁股债，陷进了难处，若不是彼得·麦斯沃特（Peter M'Swat），早又被连锅端去拍卖了。你总记得彼得·麦斯沃特吧？好吧，承他的情，借给你父亲 500 镑，年息百分之四，就是说一年 20 镑的利息。你父亲对偿还这笔钱的心思，不会比一只猫多上一丝一毫。现在，我要说到这桩事里与你相干的部分了。看在你父亲的情分上，麦斯沃特先生承情愿意收下你，去给他的孩子们当家庭女教师，抵这笔钱的利息。我已告诉他，你将于 1897 年 1 月 8 日星期五抵达雅农（Yarnung），他会在那儿接你。千万记牢日子。抱歉不能早些知会你；可他要孩子们尽早开课，在这桩事上，他理应得到方方面面的体谅。兴许你在那儿不会觉得像卡达加特这样惬意；可他一直待我们很好，给你的假期也公道，他给你的东西抵得上 20 镑。这在眼下年月不是小数目——他满可以只花一半的钱，轻易雇到多少样样胜过你的姑娘，再叫你父亲照付利息，自己净赚 10 镑落腰包。你得帮麦斯沃特太太做家务、做针线；不过那于你有益，我望你尽心竭力，事事叫人满意。我也已写信给你的外婆。
 
 ===Original===
 That letter wiped away ever vestige of my appetite for the dainties before me. M’Swat’s! Send﻿—me﻿—to M’Swat’s! I could not believe it! It must be a nightmare! M’Swat’s!
@@ -7784,7 +7778,7 @@ Before we had gone half our journey the horses knocked up. All the men were forc
 The man explained that a ministerial party had chartered his best team to go on a tour of inspection to a mine; a brother coachman had been “stuck up” for horses, and borrowed a couple from him, whereupon he was forced to do with animals which had been turned out for a spell, and the heat and overloading accounted for a good part of the contretemps. However, we managed to catch our train, but had to rush for it without waiting for refreshments. Nice articles we looked﻿—our hair grey with dust, and our faces grimy. The men took charge of me as carefully as though I had been specially consigned to their care. One procured my ticket, another secured me a seat, while a third took charge of my luggage; and they were just as thoughtful when we had to change trains. Off we went. Grannie had packed me quite a large box full of dainties. I produced it, the men provided drinks, and we had quite a pleasant picnic, with all the windows down to catch a little air.
 
 ===Chinese===
-车夫解释说，一位部长的一行人包下了他顶好的一班马，去视察一座矿井；又有一位同行车夫遭人“拦路打劫”失了马，从他这里借走两匹，于是他只好将就着用那几匹歇了好一阵子工的牲口，再者这般酷热加上超载，也是这场岔子的大半缘由。好在我们总算赶上了火车，只是茶点也顾不得等，拔腿就狂奔。我们这批“货色”的模样真够体面——头发叫尘土蒙得灰白，脸上乌一道泥一道。男人们照管我照管得细心极了，倒像我是一件专门托运给他们、责成他们照料的行李。一位替我买车票，一位给我占座位，第三位照管我的行李；到得换车，他们照样想得这样周到。车开了。外婆给我装了满满一大匣子精美的吃食。我把它拿将出来，男人们供上酒水，我们竟痛痛快快野餐了一场，车窗全放下来，好透一点风。
+车夫解释说，一位部长的一行人包下了他顶好的一班马，去视察一座矿井；又有一位同行车夫因缺马“卡了壳”，从他这里借走两匹，于是他只好将就着用那几匹歇了好一阵子工的牲口，再者这般酷热加上超载，也是这场岔子的大半缘由。好在我们总算赶上了火车，只是茶点也顾不得等，拔腿就狂奔。我们这批“货色”的模样真够体面——头发叫尘土蒙得灰白，脸上乌一道泥一道。男人们照管我照管得细心极了，倒像我是一件专门托运给他们、责成他们照料的行李。一位替我买车票，一位给我占座位，第三位照管我的行李；到得换车，他们照样想得这样周到。车开了。外婆给我装了满满一大匣子精美的吃食。我把它拿将出来，男人们供上酒水，我们竟痛痛快快野餐了一场，车窗全放下来，好透一点风。
 
 ===Original===
 I love the rush and roar of the train, and wished on this occasion that it might go on and on for over, never giving me time to think or stop. But, alas, at 1:20 we pulled up at Yarnung, where a man came inquiring for a young lady named Melvyn. My fellow passengers collected my belongings, and I got out.
@@ -7876,7 +7870,7 @@ Six dogs, two pet lambs, two or three pigs, about twenty fowls, eight children w
 She threw a crumpled and disgustingly filthy cloth three-cornered ways on to the dusty table and clapped thereon a couple of dirty knives and forks, a pair of cracked plates, two poley cups and chipped saucers. Next came a plate of salt meat, red with saltpetre, and another of dark, dry, sodden bread. She then disappeared to the kitchen to make the tea, and during her absence two of the little boys commenced to fight. One clutched the tablecloth, and over went the whole display with a bang﻿—meat-dish broken, and meat on the dusty floor; while the cats and fowls, ever on the alert for such occurrences, made the most of their opportunities. Mrs. M’Swat returned carrying the tea, which was spilling by the way. She gave those boys each a clout on the head which dispersed them roaring like the proverbial town bull, and alarmed me for the safety of their eardrums. I wondered if their mother was aware of their having eardrums. She grabbed the meat, and wiping it on her greasy apron, carried it around in her hand until she found a plate for it, and by that time the children had collected the other things. A cup was broken, and another, also a poley, was put in its stead.
 
 ===Chinese===
-她把一块皱巴巴、脏得叫人作呕的桌布，歪三角地往积尘的桌子上一撂，又啪啪地摆上一对脏刀叉、两只有裂纹的盘子、两只无柄杯和几只磕了边的茶托。接着上来一盘腌肉，叫硝石渍得通红，另一盘是又黑又干又泡囊的面包。随后她进厨房沏茶去了；她不在的当儿，两个小男孩打起架来。一个揪住桌布，哗啦一声，满桌的排场全翻了——肉盘打碎了，肉躺在积尘的地上；猫和鸡向来时刻提防着这类事变，自然把这机会用了个十足。麦斯沃特太太端着茶回来，一路上一路淌。她给那两个男孩一人头上一个巴掌，打得他们像谚语里那头镇上的公牛般吼叫着四散，倒叫我为他们耳鼓的安危捏一把汗。我纳闷他们的母亲是否晓得他们长着耳鼓。她抓起那块肉，在油腻的围裙上抹了抹，拿在手里擎了一路，直到寻出一只盘子来盛它；到那时，孩子们已把其余的东西拾掇起来了。摔碎了一只杯子，另换上一只——也是只无柄的。
+她把一块皱巴巴、脏得叫人作呕的桌布，歪三角地往积尘的桌子上一撂，又啪啪地摆上一对脏刀叉、两只有裂纹的盘子、两只无柄杯和几只磕了边的茶托。接着上来一盘腌肉，叫硝石渍得通红，另一盘是又黑又干又泡囊的面包。随后她进厨房沏茶去了；她不在的当儿，两个小男孩打起架来。一个揪住桌布，哗啦一声，满桌的排场全翻了——肉盘打碎了，肉躺在积尘的地上；猫和鸡向来时刻提防着这类事变，自然把这机会用了个十足。麦斯沃特太太端着茶回来，一路走一路淌。她给那两个男孩一人头上一个巴掌，打得他们像谚语里那头镇上的公牛般吼叫着四散，倒叫我为他们耳鼓的安危捏一把汗。我纳闷他们的母亲是否晓得他们长着耳鼓。她抓起那块肉，在油腻的围裙上抹了抹，拿在手里擎了一路，直到寻出一只盘子来盛它；到那时，孩子们已把其余的东西拾掇起来了。摔碎了一只杯子，另换上一只——也是只无柄的。
 
 ===Original===
 Mr. M’Swat now appeared, and after taking a nip out of a rum bottle which he produced from a cupboard in the corner, he invited me to sit up to dinner.
@@ -8634,7 +8628,7 @@ My curious ideas regarding human equality gave me confidence. My theory is that 
 The fact of not only my own but my family’s dependence on M’Swat﻿—sank into oblivion. I merely recognized that she was one human being and I another. Should I have been deferential to her by reason of her age and maternity, then from the vantage which this gave her, she should have been lenient to me on account of my chit-ship and inexperience. Thus we were equal.
 
 ===Chinese===
-我本人乃至全家都仰仗着麦斯沃特这一事实——沉入了遗忘。我只认得她是一个人，我是另一个人。倘若我该因她的年岁和做母亲的身分而敬她三分，那么她也该凭这一重便宜，看在我黄毛丫头、没经见过世面的分上宽让我三分。如此，我们便是平等的。
+我本人乃至全家都仰仗着麦斯沃特这一事实——沉入了遗忘。我只认得她是一个人，我是另一个人。倘若我该因她的年岁和做母亲的身份而敬她三分，那么她也该凭这一重便宜，看在我黄毛丫头、没经见过世面的分上宽让我三分。如此，我们便是平等的。
 
 ===Original===
 Jimmy hollered with renewed energy to attract his mother, and I continued to rain blows across his shoulders. Mrs. M’Swat approached to within a foot of the door, and then, as though changing her mind, retraced her steps and entered the hot low-roofed kitchen. I knew I had won, and felt disappointed that the conquest had been so easy. Jimmy, seeing he was worsted, ceased his uproar, cleaned his copybook on his sleeve, and sheepishly went on with his writing.
@@ -8704,7 +8698,7 @@ My eldest brother, Horace, twin brother of my sister Gertie, took it upon himsel
 > Horace.
 
 ===Chinese===
-> 你到底干吗不放掉给妈写信这档子事？为着这些信，我们净领受妈的呲儿，再说写信对你也没半点儿好处，只会叫她越发拿定主意把你撂在原地不动。她说你自大得没边儿，觉得自个儿理该摊上更好的去处，眼下的位置又委屈了你；她还说，亏得是这么个地方，正好叫你大大受益，把你满脑袋的糊涂念头给磨掉——说你早该长点儿脑子了。苏利文家的姜汁儿！（Sullivan's Ginger）她每回接到你的信就数落个没完，悔不该生儿育女，又念叨她这个当妈的多么贤良，我们这些做儿女的对她是何等的小魔鬼。你傻就傻在不安分待着。我巴不得能脱身去麦斯沃特家或是麦克波特（Mack Pot）那号地方，有这么个机会，我保准麻利儿地一口应承。老头子照旧在镇上喝酒胡混、游手好闲，直到非得派人去把他拖回家。我实在受够他了，来年圣诞节前我必定离家，不然我就不姓我这个姓。妈说我一走，小娃娃们得饿肚子；可我跟她说，斯坦利正跟草垛似的一天一个样地往上长，他也能撒欢踢腾了，下回就该能扶犁了。我比他小的年纪就扶过犁。今年我种了十四英亩小麦和燕麦，我看收下来连独轮车都装不满一车。这地方我腻烦透了。我名下从来摸不着一个子儿，这也不全怪老爸贪杯；他就是滴酒不沾，也好不到哪儿去。这是天底下顶闷的一个窟窿，我要撂挑子走人，去剪羊毛或者赶牲口。我恨透了养奶牛这营生，闷得比出殡还胜三分：到蒂姆林比利（Timlinbilly）山里下套子捉负鼠，都比这更有活气。妈总是说要耐住性子，等旱灾一过、好年景转回来，日子就会好起来；可想拿这一套填喂我，白搭。我还记得多雨的年景。那时候种什么也没用，因为人人种得太多，东西没处卖，羊得腐蹄病死掉，白搭的黄油白送都送不出去；手里无货可卖，同有货却一件也卖不掉，也相差无几。长话短说，我就是恨养奶牛恨得要死。它闷得像只扒窝咯咯叫的老母鸡。你想啊，一个大老爷们儿每天早晚坐下拽奶牛的奶头，憋足了劲差点儿把自己挣爆，完了还得摇那台老分离机，拿一盆水把它涮洗干净，跟个大姑娘家的活计似的。你要是去野餐，正玩到兴头上，就得撒丫子溜回家挤奶；星期天晚上你刚把自己拾掇得周吴郑王，又得脱了衣裳扑到牛跟前挤奶，挤完还得浑身上下换个遍、洗个澡，不然你的意中人一闻你一身牛栏味儿，连让你沾她半步边儿都不肯。等真下了雨，咱们见了都不认得喽；不过我料着它一来准是洪水，把旱灾剩下的最后那点儿家底也一发收拾干净。蚂蚱把果子啃了个精光，连树皮都啃掉了；毛毛虫又把咱们拿肥皂水救活的那几棵西红柿祸害了个稀烂。这一带的小农们连老爸一起，都在向政府递呈子，求暂缓缴一阵子租。批不批还没个信儿；可政府要是不乐意，也只好受着，因为咱们谁兜里连一个子儿都没有，更别提凑钱缴税了。我给你写了封长信，你要是嫌我的拼写文法，往后我就再不给你写信了，就这么着；你也听我一句，别再拿那个调调给妈写信了，反正她一星半点儿也不会往心里去。
+> 你到底干吗不放掉给妈写信这档子事？为着这些信，我们净领受妈的呲儿，再说写信对你也没半点儿好处，只会叫她越发拿定主意把你撂在原地不动。她说你自大得没边儿，觉得自个儿理该摊上更好的去处，眼下的位置又委屈了你；她还说，亏得是这么个地方，正好叫你大大受益，把你满脑袋的糊涂念头给磨掉——说你早该长点儿脑子了。苏利文家的姜汁儿！（Sullivan's Ginger）她每回接到你的信就数落个没完，悔不该生儿育女，又念叨她这个当妈的多么贤良，我们这些做儿女的对她是何等的小魔鬼。你傻就傻在不安分待着。我巴不得能脱身去麦斯沃特家或是麦克波特（Mack Pot）那号地方，有这么个机会，我保准麻利儿地一口应承。老头子照旧在镇上喝酒胡混、游手好闲，直到非得派人去把他拖回家。我实在受够他了，来年圣诞节前我必定离家，不然我就不姓我这个姓。妈说我一走，小娃娃们得饿肚子；可我跟她说，斯坦利正跟草垛似的一天一个样地往上长，他也能撒欢踢腾了，下回就该能扶犁了。我比他小的年纪就扶过犁。今年我种了十四英亩小麦和燕麦，我看收下来连独轮车都装不满一车。这地方我腻烦透了。我名下从来摸不着一个子儿，这也不全怪老爸贪杯；他就是滴酒不沾，也好不到哪儿去。这是天底下顶闷的一个窟窿，我要撂挑子走人，去剪羊毛或者赶牲口。我恨透了养奶牛这营生，闷得比出殡还胜三分：到蒂姆林比利（Timlinbilly）山里下套子捉负鼠，都比这更有活气。妈总是说要耐住性子，等旱灾一过、好年景转回来，日子就会好起来；可想拿这一套填喂我，白搭。我还记得多雨的年景。那时候种什么也没用，因为人人种得太多，东西没处卖，羊得腐蹄病死掉，黄油白送都送不出去；手里无货可卖，同有货却一件也卖不掉，也相差无几。长话短说，我就是恨养奶牛恨得要死。它闷得像只扒窝咯咯叫的老母鸡。你想啊，一个大老爷们儿每天早晚坐下拽奶牛的奶头，憋足了劲差点儿把自己挣爆，完了还得摇那台老分离机，拿一盆水把它涮洗干净，跟个大姑娘家的活计似的。你要是去野餐，正玩到兴头上，就得撒丫子溜回家挤奶；星期天晚上你刚把自己拾掇得周吴郑王，又得脱了衣裳扑到牛跟前挤奶，挤完还得浑身上下换个遍、洗个澡，不然你的意中人一闻你一身牛栏味儿，连让你沾她半步边儿都不肯。等真下了雨，咱们见了都不认得喽；不过我料着它一来准是洪水，把旱灾剩下的最后那点儿家底也一发收拾干净。蚂蚱把果子啃了个精光，连树皮都啃掉了；毛毛虫又把咱们拿肥皂水救活的那几棵西红柿祸害了个稀烂。这一带的小农们连老爸一起，都在向政府递呈子，求暂缓缴一阵子租。批不批还没个信儿；可政府要是不乐意，也只好受着，因为咱们谁兜里连一个子儿都没有，更别提凑钱缴税了。我给你写了封长信，你要是嫌我的拼写文法，往后我就再不给你写信了，就这么着；你也听我一句，别再拿那个调调给妈写信了，反正她一星半点儿也不会往心里去。
 > 爱你的弟弟，
 > 霍勒斯。
 
@@ -8712,7 +8706,7 @@ My eldest brother, Horace, twin brother of my sister Gertie, took it upon himsel
 So! Mother had no pity for me, and the more I pleaded with her the more determined she grew upon leaving me to suffer on, so I wrote to her no more. However, I continued to correspond with grannie, and in one of her letters she told me that Harry Beecham (that was in February) was still in Sydney settling his affairs; but when that was concluded he was going to Queensland. He had put his case in the hands of squatters he had known in his palmy days, and the first thing that turned up in managing or overseeing he was to have; but for the present he had been offered the charge of 1,600 head of bullocks from a station up near the Gulf of Carpentaria overland to Victoria. Uncle Jay-Jay was not home yet: he had extended his tour to Hong Kong, and grannie was afraid he was spending too much money, as in the face of the drought she had difficulty in making both ends meet, and feared she would be compelled to go on the banks. She grieved that I was not becoming more reconciled to my place. It was dull, no doubt, but it would do my reputation no harm, whereas, were I in a lively situation, there might be numerous temptations hard to resist. Why did I not try to look at it in that way?
 
 ===Chinese===
-瞧！母亲对我没有半分怜惜，我越是恳求，她越拿定主意把我撂在那儿受罪，于是我索性不再给她写信。不过我照旧同外婆通信。她在其中一封信里告诉我，哈里·比彻姆（那是二月里的事）还在悉尼料理他的事务；等事情办结，他便去昆士兰。他已把自己的事托付给他风光年月里结识的那些大牧场主，但凡有经管牧场或监工的差事冒头，就先尽着他；至于眼下，人家给了他一桩活计：把北边卡奔塔利亚湾（Gulf of Carpentaria）左近一座牧场的 1,600 头阉牛，由陆路赶往维多利亚（Victoria）。杰杰舅舅还没回家：他把游程延长到了香港，外婆怕他花钱太过，因为顶着这场旱灾，她要把日子凑合得收支相抵已属不易，生怕到头来不得不求到银行头上去。她痛心的是，我还不曾渐渐安于自己的境地。那地方固然沉闷，可于我的名声无损；反过来，倘若我置身一处热闹去处，只怕诱惑多得不招架不住。我何不也试着这样看待它呢？
+瞧！母亲对我没有半分怜惜，我越是恳求，她越拿定主意把我撂在那儿受罪，于是我索性不再给她写信。不过我照旧同外婆通信。她在其中一封信里告诉我，哈里·比彻姆（那是二月里的事）还在悉尼料理他的事务；等事情办结，他便去昆士兰。他已把自己的事托付给他风光年月里结识的那些大牧场主，但凡有经管牧场或监工的差事冒头，就先尽着他；至于眼下，人家给了他一桩活计：把北边卡奔塔利亚湾（Gulf of Carpentaria）左近一座牧场的 1,600 头阉牛，由陆路赶往维多利亚（Victoria）。杰杰舅舅还没回家：他把游程延长到了香港，外婆怕他花钱太过，因为顶着这场旱灾，她要把日子凑合得收支相抵已属不易，生怕到头来不得不求到银行头上去。她痛心的是，我还不曾渐渐安于自己的境地。那地方固然沉闷，可于我的名声无损；反过来，倘若我置身一处热闹去处，只怕诱惑多得招架不住。我何不也试着这样看待它呢？
 
 ===Original===
 She sent a copy of the *Australasian*, which was a great treat to me, also to the children, as they were quite ignorant of the commonest things in life, and the advent of this illustrated paper was an event to be recorded in the diary in capital letters. They clustered round me eagerly to see the pictures. In this edition there chanced to be a page devoted to the portraits of eleven Australian singers, and our eyes fell on Madame Melba, who was in the middle. As what character she was dressed I do not remember, but she looked magnificent. There was a crown upon her beautiful head, the plentiful hair was worn flowing, and the shapely bosom and arms exposed.
@@ -8742,7 +8736,7 @@ She sent a copy of the *Australasian*, which was a great treat to me, also to th
 “Yes, a queen, and a great queen of song;” and being inspired with great admiration for our own Australian cantatrice, who was great among the greatest prima-donnas of the world, I began to tell them a little of her fame, and that she had been recently offered £40,000 to sing for three months in America.
 
 ===Chinese===
-“是的，一位女王，一位伟大的歌坛女王；”想到我们自家的澳大利亚歌姬——她在全世界最了不起的女歌唱家里也是了不起的一位——我登时满怀仰慕，开始对他们讲一点她的声名，说人家新近出 40,000 镑请她去美洲唱三个月。
+“是的，一位女王，一位伟大的歌坛女王；”想到我们自家的澳大利亚歌姬——她在全世界最了不起的女歌唱家里也是了不起的一位——我登时满怀仰慕，开始对他们讲一点她的声名，说人家新近出 40,000 镑请她去美国唱三个月。
 
 ===Original===
 They were incredulous. Forty thousand pounds! Ten times as much as “pa” had given for a paid-up selection he had lately bought. They told me it was no use of me trying to tell them fibs. No one would give a woman anything to sing, not even one pound. Why, Susie Duffy was the best singer on the Murrumbidgee, and she would sing for anyone who asked her, and free of charge.
@@ -8828,7 +8822,7 @@ Oh, how I envied them their ignorant contentment! They were as ducks on a duck-p
 Men only, and they merely on business, came to Barney’s Gap﻿—women tabooed the place. Some of them told me they would come to see me, but not Mrs. M’Swat, as she always allowed the children to be as rude to them as they pleased. With the few individuals who chanced to come M’Swat would sit down, light his pipe, and vulgarly and profusely expectorate on the floor, while they yarned and yarned for hours and hours about the price of wool, the probable breeding capacity of the male stock they kept, and of the want of grass﻿—never a word about their country’s politics or the events of the day; even the news of the “Mountain Murders” by Butler had not penetrated here. I wondered if they were acquainted with the names of their Governor and Prime Minister.
 
 ===Chinese===
-来巴尼山口的只有男人，而且纯粹为着生意——女人们把此地视作禁忌。他们当中有几位对我说，往后要来看我，却不去看望麦斯沃特太太，因为孩子们爱对来客多没礼就多没礼，她从来放任不管。偶或碰上来那么几个人，麦斯沃特便坐下来点着烟斗，粗鄙而痛畅地朝地板上一口接一口地吐痰，他们则闲扯了又闲扯，一连好几个钟头，扯的无非羊毛的行情、自家所养公畜大概的配种能力、草料的短缺——关于本国的政治、时下的世事，从来不曾有过半句话；连巴特勒（Butler）犯下的“山地谋杀案”的新闻，也不曾渗透到这个地方。我不免疑惑，他们究竟晓不晓得本国总督和总理的名姓。
+来巴尼山口的只有男人，而且纯粹为着生意——女人们把此地视作禁忌。她们当中有几位对我说，往后要来看我，却不去看望麦斯沃特太太，因为孩子们爱对来客多没礼就多没礼，她从来放任不管。偶或碰上来那么几个人，麦斯沃特便坐下来点着烟斗，粗鄙而痛畅地朝地板上一口接一口地吐痰，他们则闲扯了又闲扯，一连好几个钟头，扯的无非羊毛的行情、自家所养公畜大概的配种能力、草料的短缺——关于本国的政治、时下的世事，从来不曾有过半句话；连巴特勒（Butler）犯下的“山地谋杀案”的新闻，也不曾渗透到这个地方。我不免疑惑，他们究竟晓不晓得本国总督和总理的名姓。
 
 ===Original===
 It was not the poor food and the filthy way of preparing it that worried me, or that Mr. M’Swat used “damn” on an average twice in five minutes when conversing, or that the children forever nagged about my father’s poverty and tormented me in a thousand other ways﻿—it was the dead monotony that was killing me.
@@ -8906,7 +8900,7 @@ I was alone in the schoolroom next afternoon when Mr. M’Swat sidled in, and a
 Peter was “tall and freckled and sandy, face of a country lout,” and, like Middleton’s rouse-about, “hadn’t any opinions, hadn’t any ideas,” but possessed sufficient instinct and common bushcraft with which, by hard slogging, to amass money. He was developing a moustache, and had a “gu-r-r-r-l;” he wore tight trousers and long spurs; he walked with a sidling swagger that was a cross between shyness and flashness, and took as much pride in his necktie as any man; he had a kind heart, honest principles, and would not hurt a fly; he worked away from morning till night, and contentedly did his duty like a bullock in the sphere in which God had placed him; he never had a bath while I knew him, and was a man according to his lights. He knew there was such a thing as the outside world, as I know there is such a thing as algebra; but it troubled him no more than algebra troubles me.
 
 ===Chinese===
-小彼得“高个子、雀斑脸、一头黄毛，一副乡下粗坯的面相”，又同米德尔顿（Middleton）笔下的牧场杂工一样，“没有什么主张，没有什么见识”，却凭着足够的本能和寻常的丛林本事，靠死命苦熬去积攒钱财。他正蓄起一撇小胡子，有了一个“姑——娘——”；他穿绷紧的裤子，戴长长的马刺；走起路来带着一种侧身摇摆的大摇大摆，是腼腆与浮滑杂交出来的品种，对领巾的得意不输任何男子；他心地厚道，做人的规矩诚实，连一只苍蝇也不肯伤害；他从早到晚做活不停，像一头公牛，在上帝安放他的那个位置上安分守己地尽他的本分；从我认识他起，他不曾洗过一回澡，并且，照他那盏灯看来，他是条汉子。他知道世上有“外面的世界”这么个东西，好比我知道世上有“代数”这么个东西；可它烦扰他的程度，也并不比代数烦扰我的更多。
+小彼得“高个子、雀斑脸、一头黄毛，一副乡下粗坯的面相”，又同米德尔顿（Middleton）笔下的牧场杂工一样，“没有什么主张，没有什么见识”，却凭着足够的本能和寻常的丛林本事，靠死命苦熬去积攒钱财。他正蓄起一撇小胡子，有了一个“姑——娘——”；他穿绷紧的裤子，戴长长的马刺；走起路来带着一种侧身摇摆的架势，是腼腆与浮滑杂交出来的品种，对领巾的得意不输任何男子；他心地厚道，做人的规矩诚实，连一只苍蝇也不肯伤害；他从早到晚做活不停，像一头公牛，在上帝安放他的那个位置上安分守己地尽他的本分；从我认识他起，他不曾洗过一回澡，并且，照他那盏灯看来，他是条汉子。他知道世上有“外面的世界”这么个东西，好比我知道世上有“代数”这么个东西；可它烦扰他的程度，也并不比代数烦扰我的更多。
 
 ===Original===
 This was my estimation of Peter M’Swat, junior. I respected him right enough in his place, as I trust he respected me in mine, but though fate thought fit for the present to place us in the one groove, yet our lives were unmixable commodities as oil and water, which lay apart and would never meet until taken in hand by the omnipotent leveller﻿—death.
@@ -8936,7 +8930,7 @@ Consternation and disgust held me speechless, and yet I was half inclined to lau
 “Silence, you ignorant old creature! How dare you have the incomparable impertinence to mention my name in conjunction with that of your boor of a son. Though he were a millionaire I would think his touch contamination. You have fallen through for once if you imagine I go out at night to meet anyone﻿—I merely go away to be free for a few minutes from the suffocating atmosphere of your odious home. You must not think that because you have grasped and slaved and got a little money that it makes a gentleman of you; and never you *dare* to again mention my name in regard to matrimony with anyone about here;” and with my head high and shoulders thrown back I marched to my room, where I wept till I was weak and ill.
 
 ===Chinese===
-“住口，你这个无知的老东西！你哪里来的这份天下无双的胆大包天，竟敢把我的名字同你那乡下粗坯的儿子相提并论。就算他是百万富翁，我也当他一碰便是玷污。你若以为我夜里出门是会什么人，你这回可是失算到家了——我不过是走开几分钟，好从你这可憎的家那闷死人的空气里透一口气。你可休想凭着死抠死熬攒下几个钱，就把自己熬成了一位绅士；你也永远不*敢*再把我的名字，同这一带任何人的婚事扯到一处；”说罢，我昂着头，双肩向后一挺，开步走回我的房间，在那里直哭到浑身发软、遍体不适。
+“住口，你这个无知的老东西！你哪里来的这份天下无双的胆大包天，竟敢把我的名字同你那乡下粗坯的儿子相提并论。就算他是百万富翁，我也当他一碰便是玷污。你若以为我夜里出门是会什么人，你这回可是失算到家了——我不过是走开几分钟，好从你这可憎的家那闷死人的空气里透一口气。你可休想凭着死抠死熬攒下几个钱，就把自己熬成了一位绅士；你也永远休*敢*再把我的名字，同这一带任何人的婚事扯到一处；”说罢，我昂着头，双肩向后一挺，开步走回我的房间，在那里直哭到浑身发软、遍体不适。
 
 ===Original===
 This monotonous sordid life was unhinging me, and there was no legitimate way of escape from it. I formed wild plans of running away, to do what I did not care so long as it brought a little action, anything but this torturing maddening monotony; but my love for my little brothers and sisters held me back. I could not do anything that would put me forever beyond the pale of their society.
@@ -9010,7 +9004,7 @@ I had a pretty good idea where to find Mr. M’Swat, as he had lately purchased
 “That’s all right, me gu-r-r-r-l. I didn’t take no notice to anything ye might spit out in a rage.”
 
 ===Chinese===
-“没滴事儿，俺滴姑——娘——。你盛头上啐出来滴那些话，俺一点儿也没往心里去。”
+“没滴事儿，俺滴姑——娘——。你气头上啐出来滴那些话，俺一点儿也没往心里去。”
 
 ===Original===
 “But I was not in a rage. I meant every word I said, but I want to apologize for the rude way in which I said it, as I had no right to speak so to my elders. And I want to tell you that you need not fear me running away with Peter, even supposing he should honour me with his affections, as I am engaged to another man.”
@@ -9052,7 +9046,7 @@ He assured me that he would keep the secret, and I knew I could rely on his word
 “And you’ve got a good lump of a squaw,” I thought to myself.
 
 ===Chinese===
-“好一大团壮实的婆娘，你自己不就到手乐一个，”我心里暗想。
+“好一大团壮实的婆娘，你自己不就到手了一个，”我心里暗想。
 
 ===Original===
 Do not mistake me. I do not for an instant fancy myself above the M’Swats. Quite the reverse; they are much superior to me. Mr. M’Swat was upright and clean in his morals, and in his little sphere was as sensible and kind a man as one could wish for. Mrs. M’Swat was faithful to him, contented and good-natured, and bore uncomplainingly, year after year, that most cruelly agonising of human duties﻿—childbirth, and did more for her nation and her Maker than I will ever be noble enough to do.
@@ -9090,7 +9084,7 @@ I did not know what ailed me, but learnt subsequently that I laughed and cried v
 “Why, the child is completely run down, and in a fair way to contract brain fever!” he exclaimed. “What has she been doing? It seems as though she had been under some great mental strain. She must have complete rest and change, plenty of diversion and nourishing food, or her mind will become impaired.”
 
 ===Chinese===
-“哎呀，这孩子亏虚到了根子上，眼看就要转成脑炎症了！”他叫道。“她一直在做些什么来着？看她这样子，像是经受了什么了不得的精神重压。她必须彻底休养、改换环境，多多消遣散心、吃滋补助养的饭食，不然脑筋就要受损了。”
+“哎呀，这孩子亏虚到了根子上，眼看就要转成脑炎了！”他叫道。“她一直在做些什么来着？看她这样子，像是经受了什么了不得的精神重压。她必须彻底休养、改换环境，多多消遣散心、吃滋补营养的饭食，不然脑筋就要受损了。”
 
 ===Original===
 He left me a bottle of tonic and Mr. and Mrs. M’Swat many fears. Poor kindhearted souls, they got in a great state, and understood about as much of the cause of my breakdown as I do of the inside of the moon. They ascribed it to the paltry amount of teaching and work I had done.
@@ -9250,8 +9244,6 @@ On the morrow, the first time we were alone, Horace seized the opportunity of ho
 ===Chinese===
 第二天，头一回只我们两个独处时，霍勒斯便抓住机会大倒*他*的苦水。横竖没用了，他对袋熊谷腻烦透顶：再熬上一年，然后撂挑子走人，哪怕落得背起行囊去流浪也认了。他才不打算一辈子当牛做马，流血流汗却叫老头子把出产吞下肚；再说养奶牛这营生根本榨不出名堂。不是旱就是涝，外加毛毛虫和蚂蚱。
 
----
-
 ===Original===
 Among my brothers and sisters I quickly revived to a certain extent, and mother asserted her opinion that I had not been ill at all, but had made up my mind to torment her; had not taken sufficient exercise, and might have had a little derangement of the system but nothing more. It was proposed that I should return to Barney’s Gap. I demurred, and was anathematized as ungrateful and altogether corrupt, that I would not go back to M’Swat, who was so good as to lend my father money out of pure friendship; but for once in my life I could not be made submit by either coercion or persuasion. Grannie offered to take one of us to Caddagat; mother preferred that Gertie should go. So we sent the pretty girl to dwell among her kindred in a land of comfort and pleasure.
 
@@ -9275,8 +9267,6 @@ Oh that a preacher might arise and expound from the Book of books a religion wit
 
 ===Chinese===
 啊，但愿有一位传道人站起来，从那书中之书里阐发出一种有上帝的宗教、一种心里有热肠的宗教——一种基督的宗教，好废除那以体面为中心的冰冷传说——正是那传说，盖起巍巍大殿，叫富人倚着丝绸跪垫高卧，叫穷人在殿影之下凋零灭没。
-
----
 
 ===Original===
 Through the hot dry summer, then the heartless winter and the scorching summer again which have spent themselves since Gertie’s departure, I have struggled hard to do my duty in that state of life unto which it had pleased God to call me, and sometimes I have partially succeeded. I have had no books or papers, nothing but peasant surroundings and peasant tasks, and have encouraged peasant ignorance﻿—ignorance being the mainspring of contentment, and contentment the bedrock of happiness; but it is all to no purpose. A note from the other world will strike upon the chord of my being, and the spirit which has been dozing within me awakens and fiercely beats at its bars, demanding some nobler thought, some higher aspiration, some wider action, a more saturnalian pleasure, something more than the peasant life can ever yield. Then I hold my spirit tight till wild passionate longing sinks down, down to sickening dumb despair, and had I the privilege extended to Job of old﻿—to curse God and die﻿—I would leap at it eagerly.
@@ -9442,7 +9432,7 @@ He did not demand a reason for my decision, but accepted it unquestionably. As I
 I closed my eyes, and before my mental vision there arose an overgrown old orchard, skirting one of the great stock-routes from Riverina to Monaro. A glorious day was languidly smiling good night on abundance of ripe and ripening fruit and flowers. The scent of stock and the merry cry of the tennis-players filled the air. I could feel Harold’s wild jolting heartbeats, his burning breath on my brow, and his voice husky with rage in my ear. As he wrote that letter I could fancy the well-cut mouth settling into a sullen line, as it had done on my birthday when, by caressing, I had won it back to its habitual pleasant expression; but on this occasion I would not be there. He would be angry just a little while﻿—a man of his strength and importance could not long hold ill-will towards a woman, a girl, a child! as weak and insignificant as I. Then when I should meet him in the years to come, when he would be the faithful and loving husband of another woman, he would be a little embarrassed perhaps; but I would set him at his ease, and we would laugh together re what he would term our foolish young days, and he would like me in a brotherly way. Yes, that was how it would be. The tiny note blackened in the flames.
 
 ===Chinese===
-我阖上眼睛，心灵的眼前便浮起一座草木疯长的老果园，傍着一条从里弗赖纳通往莫纳罗的赶畜大道（stock-route）。一个壮丽的白日正懒洋洋地笑着道晚安，照拂满园熟透与将熟的果实和花丛。空气里满是牲口的气味，还有打网球的人们快活的喊声。我还能觉出哈罗德那狂野颠撞的心跳、他灼热的呼吸扑在我额上、他那因愤怒而发哑的声音响在我耳畔。写那封信的时候，我可以想见他那张轮廓分明的嘴抿紧成一条愠怒的直线——我生日那天它就是这样，经我一番温存才哄回惯常的和悦神色；可这一回，我不会在场了。他会恼怒那么一小会儿——像他这样有力量、有身份的男人，不会长久记恨一个女人，一个女孩，一个孩子！一个同我一样软弱、一样无足轻重的人。往后岁月里我再遇见他时，他已是另一个女人忠实体贴的丈夫，他或许会有一点儿窘迫；但我会让他自在起来，我们会一同笑着谈起那些他会称作我们年少痴傻的日子，他会拿兄长般的情分喜欢我。是的，将来准是这样。那封小小的便条在火焰里黑了下去。
+我阖上眼睛，心灵的眼前便浮起一座草木疯长的老果园，傍着一条从里弗赖纳通往莫纳罗的赶畜大道（stock-route）。一个壮丽的白日正懒洋洋地笑着道晚安，照拂满园熟透与将熟的果实和花丛。空气里满是紫罗兰的花香，还有打网球的人们快活的喊声。我还能觉出哈罗德那狂野颠撞的心跳、他灼热的呼吸扑在我额上、他那因愤怒而发哑的声音响在我耳畔。写那封信的时候，我可以想见他那张轮廓分明的嘴抿紧成一条愠怒的直线——我生日那天它就是这样，经我一番温存才哄回惯常的和悦神色；可这一回，我不会在场了。他会恼怒那么一小会儿——像他这样有力量、有身份的男人，不会长久记恨一个女人，一个女孩，一个孩子！一个同我一样软弱、一样无足轻重的人。往后岁月里我再遇见他时，他已是另一个女人忠实体贴的丈夫，他或许会有一点儿窘迫；但我会让他自在起来，我们会一同笑着谈起那些他会称作我们年少痴傻的日子，他会拿兄长般的情分喜欢我。是的，将来准是这样。那封小小的便条在火焰里黑了下去。
 
 ===Original===
 So much for my romance of love! It had ended in a bottle of smoke, as all my other dreams of life bid fair to do.
@@ -9520,7 +9510,7 @@ Sometimes on reading this kind of thing I would wax rather bitter. Love, I said,
 But there were other things to worry me. Horace had left the family roof. He averred he was “full up of life under the old man’s rule. It was too slow and messed up.” His uncle, George Melvyn, his father’s eldest brother, who had so often and so kindly set us up with cows, had offered to take him, and his father had consented to let him go. George Melvyn had a large station outback, a large sheepshearing machine, and other improvements. Thence, strong in the hope of sixteen years, Horace set out on horseback one springless spring morning ere the sun had risen, with all his earthly possessions strapped before him. Bravely the horse stepped out for its week’s journey, and bravely its rider sat, leaving me and the shadeless, wooden sunbaked house on the side of the hill, with the regretlessness of teens﻿—especially masculine teens. I watched him depart until the clacking of his horse’s hoofs grew faint on the stony hillside and his form disappeared amid the she-oak scrub which crowned the ridge to the westward. He was gone. Such is life. I sat down and buried my face in my apron, too miserable even for tears. Here was another article I ill could spare wrenched from my poorly and sparsely furnished existence.
 
 ===Chinese===
-不过还有别的事叫我烦心。霍勒斯已经离开了这个家。他宣称自己“在老头子手底下过日子我受够了。又沉闷，又乱糟糟”。他的伯父乔治·梅尔文（George Melvyn）——父亲的长兄，就是屡屡好心送我们奶牛的那位——提出接纳他，父亲也应允放他走了。乔治·梅尔文在内地有一座大牧场，有一台大型剪羊毛机，还有别的种种新设施。于是，怀着十六岁少年的一腔热望，霍勒斯在一个不见半点春意的春日清晨、太阳还没升起的时候骑马出发了，全部家当都捆在身前鞍上。那马雄赳赳地踏上要走一星期的路程，马背上的人也坐得雄赳赳的，把我、把山坡上那座无荫无蔽、木板搭就、让日头烤透的房子抛在身后，满没有一丝悔意——少年人的无悔，尤其是少年男子的无悔。我望着他走远，直到马蹄的嗒嗒声在碎石山坡上渐渐低下去、他的身影没入西面岭脊上的木麻黄（she-oak）树丛。他走了。人生就是如此。我坐下来，把脸埋进围裙里，苦得连眼泪都流不出来。这又是一件我本就缺少不得的东西，从我那陈设贫乏而稀落的生涯里，被生生拧了去。
+不过还有别的事叫我烦心。霍勒斯已经离开了这个家。他宣称自己“在老头子手底下过日子受够了。又沉闷，又乱糟糟”。他的伯父乔治·梅尔文（George Melvyn）——父亲的长兄，就是屡屡好心送我们奶牛的那位——提出接纳他，父亲也应允放他走了。乔治·梅尔文在内地有一座大牧场，有一台大型剪羊毛机，还有别的种种新设施。于是，怀着十六岁少年的一腔热望，霍勒斯在一个不见半点春意的春日清晨、太阳还没升起的时候骑马出发了，全部家当都捆在身前鞍上。那马雄赳赳地踏上要走一星期的路程，马背上的人也坐得雄赳赳的，把我、把山坡上那座无荫无蔽、木板搭就、让日头烤透的房子抛在身后，满没有一丝悔意——少年人的无悔，尤其是少年男子的无悔。我望着他走远，直到马蹄的嗒嗒声在碎石山坡上渐渐低下去、他的身影没入西面岭脊上的木麻黄（she-oak）树丛。他走了。人生就是如此。我坐下来，把脸埋进围裙里，苦得连眼泪都流不出来。这又是一件我本就缺少不得的东西，从我那陈设贫乏而稀落的生涯里，被生生拧了去。
 
 ===Original===
 True, our intercourse had not always been carpeted with rose-leaves. His pitiless scorn of my want of size and beauty had often given me a sleepless night; but I felt no bitterness against him for this, but merely cursed the Potter who had fashioned the clay that was thus described.
@@ -9714,7 +9704,7 @@ In a few minutes mother came hurrying out.
 I found my little sister Aurora, and we climbed through the window into my bedroom to get tidy. I put a pair of white socks and shoes and a clean pinafore on the little girl, and combed her golden curls. She was all mine﻿—slept with me, obeyed me, championed me; while I﻿—well, I worshipped her.
 
 ===Chinese===
-我寻到小妹妹奥罗拉，娘儿俩从窗口爬进我的卧室去梳洗打扮。我给小姑娘穿上白袜子和鞋，罩上一件干净的围涎衫，又给她梳好一头金色鬈发。她整个儿是我的——同我睡，听我的话，处处护着我；而我呢——嗐，我把她当神明似的拜着。
+我寻到小妹妹奥罗拉，姊妹俩从窗口爬进我的卧室去梳洗打扮。我给小姑娘穿上白袜子和鞋，罩上一件干净的围涎衫，又给她梳好一头金色鬈发。她整个儿是我的——同我睡，听我的话，处处护着我；而我呢——嗐，我把她当神明似的拜着。
 
 ===Original===
 There was a hole in the wall, and through it I could see without being seen.
@@ -9732,7 +9722,7 @@ Mother was dispensing afternoon tea and talking to Harold. It was pleasant to se
 “Aurora,” I said, I want you to go out and tell Mr. Beecham something.
 
 ===Chinese===
-“奥罗拉，”我说，我要你出去，告诉比彻姆先生一句话。
+“奥罗拉，”我说，“我要你出去，告诉比彻姆先生一句话。”
 
 ===Original===
 The little girl assented. I carefully instructed her in what she was to say, and dispatched her. She placed herself in front of Harold﻿—a wide-eyed mite of four, that scarcely reached above his knee﻿—and clasping her chubby hands behind her, gazed at him fearlessly and unwinkingly.
@@ -9792,7 +9782,7 @@ Harold said he would go at once, and accepting Rory’s escort, and with a few d
 “My first impressions are very much in his favour,” said mother, when they had got out of hearing. “But fancy Gertie the wife of that great man!”
 
 ===Chinese===
-“我对他的头一印象好得很。”等他们走远听不见了，母亲说道。“可你想想，格蒂给这么一位大人物做太太！”
+“我对他的第一印象好得很。”等他们走远听不见了，母亲说道。“可你想想，格蒂给这么一位大人物做太太！”
 
 ===Original===
 “She is four inches taller than I am,” I snapped. “And if he was as big as a gum-tree, he would be a man all the same, and just as soft on a pretty face as all the rest of them.”
@@ -10064,7 +10054,7 @@ I was no heroine, only a common little bush-girl, so had to make the best of the
 “Child! She is eighteen. More than a year older than I was when you first introduced the subject of matrimony to me, and she is very beautiful, and twenty times as good and lovable as I could ever be even in my best moments.”
 
 ===Chinese===
-“孩子！她都十八了。比你头一回同我提起婚姻大事那阵子，我还大着一岁多哩；何况她生得很美，心肠又好、又惹人疼，哪怕我在自己最好的时刻，也及不上她的二十分之一。”
+“孩子！她都十八了。比你头一回同我提起婚姻大事那阵子的我，还大着一岁多哩；何况她生得很美，心肠又好、又惹人疼，哪怕我在自己最好的时刻，也及不上她的二十分之一。”
 
 ===Original===
 “Yes, I know you are young in years, but there is nothing of the child in you. As for beauty, it is nothing. If beauty was all a man required, he could, if rich, have a harem full of it any day. I want someone to be true.”
@@ -10370,7 +10360,7 @@ Then I crept into bed beside my little sister, and though the air inside had not
 “Oh, Rory, Rory!” I whispered, raining upon her lonely-hearted tears. “In all the world is there never a comrade strong and true to teach me the meaning of this hollow, grim little tragedy﻿—life? Will it always be this ghastly aloneness? Why am I not good and pretty and simple like other girls? Oh, Rory, Rory, why was I ever born? I am of no use or pleasure to anyone in all the world!”
 
 ===Chinese===
-“啊，罗瑞，罗瑞！”我悄声唤着，把泪珠纷纷洒在她孤寂的心上。“这茫茫世上，就没有一个又强又真的同伴，来教给我这空洞冷酷的小悲剧——人生——的意义吗？这种可怕的孤单，要一直这样下去吗？为什么我不能像别的姑娘那样善良、漂亮、简单？啊，罗瑞，罗瑞，我为什么要生下来？普天之下，没有一个人用得着我，也没有一个人能从我这里得到快乐！”
+“啊，罗瑞，罗瑞！”我悄声唤着，把满怀孤寂的泪珠纷纷洒在她身上。“这茫茫世上，就没有一个又强又真的同伴，来教给我这空洞冷酷的小悲剧——人生——的意义吗？这种可怕的孤单，要一直这样下去吗？为什么我不能像别的姑娘那样善良、漂亮、简单？啊，罗瑞，罗瑞，我为什么要生下来？普天之下，没有一个人用得着我，也没有一个人能从我这里得到快乐！”
 
 ## XXXVII He That Despiseth Little Things, Shall Fall Little by Little / 第37章 轻视小事者必渐倾覆
 
@@ -10514,13 +10504,13 @@ Happy butterfly-natured Gertie! I envied her. With Gertie’s letter came also o
 > We don’t know what to make of Harold Beecham. He was always such a steady fellow, and hated to go away from home even for a short time, but now he has taken an idea to rush away to America, and is not coming home till he has gone over the world. He is not going to see anything, because by cablegrams his aunts got he is one place today and hundreds of miles away tomorrow. It is some craze he has suddenly taken. I was asking Augusta if there was ever any lunacy in the family, and she says not that she knows of. It was a very unwise act to leave full management to Creyton and Benson in the face of such a drought. One warning and marvellous escape such as he has had ought to be enough for a man with any sense. I told him he’d be poor again if he didn’t take care, but he said he didn’t mind if all his property was blown into atoms, as it had done him more harm than good, whatever he means by talking that way. Insanity is the only reason I can see for his conduct. I thought he had his eye on Gertie, but I questioned her, and it appears he has never said anything to her. I wonder what was his motive for going to Possum Gully that time?
 
 ===Chinese===
-> 我们真摸不透哈罗德·比彻姆是怎么回事。他向来是个沉稳的人，连短期离家都不乐意，如今却突然起意一头奔美洲去了，不把世界走遍不肯回家。他也不是去看什么名堂的，因为据他两位姑母接到的电报，他今天在一处，明天又到了几百英里外。他是忽然着了什么魔症。我问过奥古斯塔，他家从前可曾有过疯病，她说就她所知没有。当着这样的大旱，把全部产业交由克赖顿和本森照管，实在是极不明智的举动。像他这样经过一场警醒、死里逃生逃过一回的人，但凡有点脑筋，一回也该够了。我警告过他，再不当心就要重新受穷的，可他说哪怕全部家当炸成齑粉他也不在乎，说这份家当害他多、益他少——随他那样说话是什么意思吧。疯癫，是我能替他的行径想出的唯一缘故。我原以为他相中的是格蒂，可我盘问过她，看来他对她从来没有说过一句那样的话。我倒纳闷，他那一回去袋熊谷，究竟是什么来由？
+> 我们真摸不透哈罗德·比彻姆是怎么回事。他向来是个沉稳的人，连短期离家都不乐意，如今却突然起意一头奔美国去了，不把世界走遍不肯回家。他也不是去看什么名堂的，因为据他两位姑母接到的电报，他今天在一处，明天又到了几百英里外。他是忽然着了什么魔症。我问过奥古斯塔，他家从前可曾有过疯病，她说就她所知没有。当着这样的大旱，把全部产业交由克赖顿和本森照管，实在是极不明智的举动。像他这样经过一场警醒、死里逃生逃过一回的人，但凡有点脑筋，一回也该够了。我警告过他，再不当心就要重新受穷的，可他说哪怕全部家当炸成齑粉他也不在乎，说这份家当害他多、益他少——随他那样说话是什么意思吧。疯癫，是我能替他的行径想出的唯一缘故。我原以为他相中的是格蒂，可我盘问过她，看来他对她从来没有说过一句那样的话。我倒纳闷，他那一回去袋熊谷，究竟是什么来由？
 
 ===Original===
 Travel was indeed an unexpected development on the part of Harold Beecham. He had such a marked aversion to anything of that sort, and never went even to Sydney or Melbourne for more than a few days at a stretch, and that on business or at a time of stock shows.
 
 ===Chinese===
-出门游历，在哈罗德·比彻姆身上确乎是一桩出乎意料的发展。他对这一类事向来避之惟恐不及，连悉尼或墨尔本也从不去一连待上几天，去也无非是为了买卖，或是赶牲畜展览会的时节。
+出门游历，在哈罗德·比彻姆身上确乎是一桩出乎意料的发展。他对这一类事向来避之唯恐不及，连悉尼或墨尔本也从不去一连待上几天，去也无非是为了买卖，或是赶牲畜展览会的时节。
 
 ===Original===
 There were many conjectures re the motive of his visit to Possum Gully, but I held my peace.
@@ -10668,8 +10658,6 @@ And my heart is weary. Oh, how it aches tonight﻿—not with the ache of a youn
 ===Chinese===
 我的心就是疲惫的。啊，今夜它痛得多么厉害——不是年轻的心意气飞扬、高呼求战的那种痛，而是一颗老去的心铩羽而归、一败涂地时那种迟钝的死痛！
 
----
-
 ===Original===
 Enough of pessimistic snarling and grumbling! Enough! Enough! Now for a lilt of another theme:
 
@@ -10681,8 +10669,6 @@ I am proud that I am an Australian, a daughter of the Southern Cross, a child of
 
 ===Chinese===
 我自豪，因为我是个澳大利亚人，是南十字星的女儿，是雄伟丛林的孩子。我感恩，因为我是个庄稼人，是我民族骨与肉的一部分，凭额头的汗水挣得自己的面包——人生在世，本该如此。我庆幸，自己没有生作寄生虫，生作那班慵然高卧在天鹅绒和缎子上的吸血鬼——那绫罗绸缎的进项，是从人的汗、血和灵魂里榨取的。
-
----
 
 ===Original===
 Ah, my sunburnt brothers!﻿—sons of toil and of Australia! I love and respect you well, for you are brave and good and true. I have seen not only those of you with youth and hope strong in your veins, but those with pathetic streaks of grey in your hair, large families to support, and with half a century sitting upon your work-laden shoulders. I have seen you struggle uncomplainingly against flood, fire, disease in stock, pests, drought, trade depression, and sickness, and yet have time to extend your hands and hearts in true sympathy to a brother in misfortune, and spirits to laugh and joke and be cheerful.
@@ -10701,8 +10687,6 @@ I love you, I love you. Bravely you jog along with the rope of class distinction
 
 ===Chinese===
 我爱你们，我爱你们。你们勇敢地一路趱行，阶级分野的绳索却在你们周身越收越近、越收越紧：再过几代人，你们就会沦落到同俄国的农奴（muzhiks）一般无二的受奴役地步。我看得见，也知道，可我帮不了你们。我这条不中用的性命，也将在这同一轮劳作里被踩磨殆尽——我不过是你们中的一个，不过是一个多余的、小小的丛林平民，我不过是个——女人！
-
----
 
 ===Original===
 The great sun is sinking in the west, grinning and winking knowingly as he goes, upon the starving stock and drought-smitten wastes of land. Nearer he draws to the gum-tree scrubby horizon, turns the clouds to orange, scarlet, silver flame, gold! Down, down he goes. The gorgeous, garish splendour of sunset pageantry flames out; the long shadows eagerly cover all; the kookaburras laugh their merry mocking good night; the clouds fade to turquoise, green, and grey; the stars peep shyly out; the soft call of the mopoke arises in the gullies! With much love and good wishes to all﻿—Good night! Goodbye!

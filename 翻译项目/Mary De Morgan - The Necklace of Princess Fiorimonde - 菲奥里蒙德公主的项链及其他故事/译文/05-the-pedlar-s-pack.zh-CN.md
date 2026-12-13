@@ -114,7 +114,7 @@ The hedge-sparrow flew to the raven’s side and whispered in his ear, “Please
 “On thinking it over,” said the donkey, “I have come to the conclusion that three pieces of gold are really a great deal too much to give for having a few flies driven away. You must have known that I was only joking when I said it, but I will let you have two, though I consider that it is much more than the job was worth;” and the donkey turned again to the pedlar, saying, “Now, good sir, your two pieces of gold, if you please.”
 
 ===Chinese===
-“我细细掂量过了，”驴说，“得出的结论是：为赶几只苍蝇便付三枚金币，实在太多太多。我说那话时你该如何道，我不过是闹着玩罢了。不过两枚我可以给你——虽说依我看，这活计远远值不上这么多。”说罢，驴又转向小贩，道：“好啦，好心的先生，请把你那两枚金币给我吧。”
+“我细细掂量过了，”驴说，“得出的结论是：为赶几只苍蝇便付三枚金币，实在太多太多。我说那话时你早该知道，我不过是闹着玩罢了。不过两枚我可以给你——虽说依我看，这活计远远值不上这么多。”说罢，驴又转向小贩，道：“好啦，好心的先生，请把你那两枚金币给我吧。”
 
 ===Original===
 “In a moment,” said the pedlar, and turning to the hedge-sparrow, said, “I really must have the money for the blanket at once.”
@@ -188,7 +188,7 @@ The mayor did not heed them much, but he eyed the pedlar’s pack, and at length
 “I am convinced that you are a set of good-for-nothing fellows, and one is quite as bad as the other, so I order that the pedlar be locked up in the prison, that the donkey be soundly well thrashed, and that the raven and the hedge-sparrow both have their tail-feathers pulled out, and then be turned out of the town. As for the blanket, it seems to me to be the only good thing in the whole matter, and as I cannot allow you to keep the cause of such a disturbance, I will take it for myself. Beadle, lead the prisoners away.”
 
 ===Chinese===
-“我算看明白了，你们是一伙百无一用的家伙，一个跟一个一样坏。因此我判：小贩关进监狱；驴给我结结实实打一顿；渡鸦和篱雀都拔掉尾巴上的羽毛，然后赶出城去。至于那条毯子嘛——依我看，它是这整桩事情里唯一的好东西；这场祸事的根苗，我不能留给你们，我就自己收下了。差役，把犯人带下去。”
+“我算看明白了，你们是一伙百无一用的家伙，一个跟一个一样坏。因此我判：小贩关进监狱；驴给我结结实实打一顿；渡鸦和篱雀都拔掉尾巴上的羽毛，然后赶出镇去。至于那条毯子嘛——依我看，它是这整桩事情里唯一的好东西；这场祸事的根苗，我不能留给你们，我就自己收下了。差役，把犯人带下去。”
 
 ===Original===
 So the beadle did as he was told, and the pedlar was locked up for many days in the prison.
@@ -224,4 +224,4 @@ The raven and the hedge-sparrow hopped out of the town by different roads, and b
 The hedge-sparrow was quite crestfallen, and could scarcely keep from tears. “It all comes of my being so taken in by that raven,” he sighed. “But I should have known that these large birds are never honest. In future I will be wise, and never make a bargain with anything bigger or stronger than myself.”
 
 ===Chinese===
-篱雀垂头丧气，几乎忍不住要掉泪。“都怪我太信那只渡鸦，才落到这步田地，”它叹道，“可我早该如何道，这些大个儿的鸟就没有老实的。往后我要学乖了，凡是比我大、比我强的，一概不同它们做买卖。”
+篱雀垂头丧气，几乎忍不住要掉泪。“都怪我太信那只渡鸦，才落到这步田地，”它叹道，“可我早该知道，这些大个儿的鸟就没有老实的。往后我要学乖了，凡是比我大、比我强的，一概不同它们做买卖。”

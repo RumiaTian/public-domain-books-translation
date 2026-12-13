@@ -22,7 +22,7 @@ And so the authors chose the incident which forms the basis of this play. In the
 The historical record on which the play is founded can be seen by any student who is so far interested, by applying to the Lenox Library in New York. It is known as the “Reynolds Pamphlet” and is the document written by Alexander Hamilton himself.
 
 ===Chinese===
-本剧所依据的那份史料，凡有兴趣的读者均可向纽约的伦诺克斯图书馆申请查阅。它就是世称「雷诺兹小册子」的文献，出自亚历山大·汉密尔顿本人手笔。
+本剧所依据的那份史料，凡有兴趣的读者均可向纽约的伦诺克斯图书馆申请查阅。它就是世称《雷诺兹小册子》的文献，出自亚历山大·汉密尔顿本人手笔。
 
 ===Original===
 The play keeps very close to history. The main incidents are, in all essential details, historically correct. It has been necessary to take some few liberties but these are of minor importance. The dialogue is not written precisely as it might have been spoken at the end of the eighteenth century. The authors believed that a slavish attempt to eliminate all words and phrases that were probably not in vogue at the time would result in many instances in tedious phraseology and a certain artificiality, which they particularly desired to avoid. They have however endeavored on the whole to maintain the atmosphere of the period.
@@ -279,7 +279,7 @@ Act IV
 ===Original===
 Scene.﻿—The Exchange Coffee House in Philadelphia, a morning in August, during Washington’s first administration. It is a great room with low ceiling and neatly sanded floor. Against wall, back, are cupboards with shining pewter tankards and dishes. Centre, a great fireplace with wide stone hearth, and high-backed settles on each side. Running up right, table with chairs left of it at irregular intervals. Long seat right of table. Right, back, tub stands on floor and contains melons, cucumbers, bottles of wine and a pitcher of milk, cooling. Over fireplace is a large crimson silk liberty cap, with these words above in large letters, “Sacred to Liberty.” On wall near is the following, in large print: “Breakfast﻿—two shillings (fifty cents). Dinner, with grog or toddy﻿—three shillings (seventy-five cents). Quart of Toddy﻿—one and six (thirty-six cents). Bottle of Porter﻿—two and six (sixty cents). Best Madeira﻿—six shillings a quart (one dollar, fifty).” Entrances upper right and left, also door L. 2 E.
 ===Chinese===
-场景——费城交易咖啡馆，华盛顿首届政府时期，八月的一个早晨。这是一间大屋子，天花板低矮，地面上洁净地铺着细沙。后墙靠墙立着一排食橱，摆着锃亮的白镩大酒杯和碟盘。正中是一座大壁炉，石砌的炉床宽大，两侧各设高背靠椅。右侧斜向上首摆着一张长桌，桌左零零散散、间隔不等地放着几把椅子，桌右有一条长凳。右后方地上立着一只大木桶，桶里冰着甜瓜、黄瓜、几瓶葡萄酒和一壶牛奶。壁炉上方悬着一顶深红丝质的自由帽，帽子上方以大字题着「献给自由」。近旁墙上贴着大字价目：「早餐——两先令（五十美分）。正餐，含格罗格酒或托迪酒——三先令（七十五美分）。托迪酒一夸脱——一先令六便士（三十六美分）。波特酒一瓶——两先令六便士（六十美分）。上等马德拉——每夸脱六先令（一美元五十美分）。」入口在右上与左上，另有左侧第二道门。
+场景——费城交易咖啡馆，华盛顿首届政府时期，八月的一个早晨。这是一间大屋子，天花板低矮，地面上洁净地铺着细沙。后墙靠墙立着一排食橱，摆着锃亮的白镴大酒杯和碟盘。正中是一座大壁炉，石砌的炉床宽大，两侧各设高背靠椅。右侧斜向上首摆着一张长桌，桌左零零散散、间隔不等地放着几把椅子，桌右有一条长凳。右后方地上立着一只大木桶，桶里冰着甜瓜、黄瓜、几瓶葡萄酒和一壶牛奶。壁炉上方悬着一顶深红丝质的自由帽，帽子上方以大字题着「献给自由」。近旁墙上贴着大字价目：「早餐——两先令（五十美分）。正餐，含格罗格酒或托迪酒——三先令（七十五美分）。托迪酒一夸脱——一先令六便士（三十六美分）。波特酒一瓶——两先令六便士（六十美分）。上等马德拉——每夸脱六先令（一美元五十美分）。」入口在右上与左上，另有左侧第二道门。
 
 ===Original===
 **Reynolds**：*（Standing on chair at upper end table R.）* I’m selling, I’m selling.
@@ -340,7 +340,7 @@ Scene.﻿—The Exchange Coffee House in Philadelphia, a morning in August, duri
 
 **First Man**：I’ll give you sixpence for it. *（Louder laughter.）*
 ===Chinese===
-**雷诺兹**：*（走到台中靠前）* 诸位绅士，有哪位想轻轻松松发财的？我这儿有各州证券，只收个印刷工本价。这儿是一张一百美元的票子，价高者得。有人肯出五块吗？*（举起一张纸）*
+**雷诺兹**：*（走到台中靠前）* 诸位绅士，有哪位想轻轻松松发财的？我这儿有各州证券，只收个印刷工本价。这儿有一张面值一百美元的证券，价高者得。有人肯出五块吗？*（举起一张纸）*
 
 **男甲**：是哪个州的？
 
@@ -500,7 +500,7 @@ Scene.﻿—The Exchange Coffee House in Philadelphia, a morning in August, duri
 
 **Jefferson**：No “Honor” for me; just plain Citizen, Melissa. Tell him I asked after him.
 ===Chinese===
-**雷诺兹**：*（他一直在喝酒，有一两个面相不三不四的家伙凑过来同他搭话）* 塔列朗伯爵，回您那美丽的法兰西之前，不想把法国贷款一股脑儿买下来吗？十美分，我全卖给您。
+**雷诺兹**：*（他一直在喝酒，有一两个面相不三不四的家伙凑过来同他搭话）* 塔列朗伯爵，回您那美丽的法国之前，不想把法国贷款一股脑儿买下来吗？十美分，我全卖给您。
 
 **杰斐逊**：*（走到台中靠前）* 诸位公民，日安。
 
@@ -550,9 +550,9 @@ Scene.﻿—The Exchange Coffee House in Philadelphia, a morning in August, duri
 
 **杰斐逊**：在美国，没有头衔。塔列朗公民。在这片自由的土地上，人人平等。
 
-**贾尔斯**：人家还说，眼下的法兰西，头衔也不怎么吃得开呢。
+**贾尔斯**：人家还说，眼下的法国，头衔也不怎么吃得开呢。
 
-**杰斐逊**：*（在左桌右侧坐下）* 啊，法兰西！多么壮丽的变革！自由与博爱的使徒。
+**杰斐逊**：*（在左桌右侧坐下）* 啊，法国！多么壮丽的变革！自由与博爱的使徒。
 
 ===Original===
 **Tallyrand**：Liberty! Fraternity! What do you mean by liberty, Mr. Jefferson?
@@ -563,9 +563,9 @@ Scene.﻿—The Exchange Coffee House in Philadelphia, a morning in August, duri
 ===Chinese===
 **塔列朗**：自由！博爱！杰斐逊先生，您所谓的自由，究竟是什么？
 
-**杰斐逊**：*（指壁炉上方的帽子）* 问问您自己的同胞吧，塔列朗公民。您瞧那儿——那就是您那伟大的法兰西之自由的标志。在我们美国人看来，那顶深红的帽子是自由的象征——一个象征——
+**杰斐逊**：*（指壁炉上方的帽子）* 问问您自己的同胞吧，塔列朗公民。您瞧那儿——那就是您那伟大的法国之自由的标志。在我们美国人看来，那顶深红的帽子是自由的象征——一个象征——
 
-**塔列朗**：你们管那块脏破布叫自由的象征？我管它叫放纵的象征、无法无天的象征、谋杀的象征。托马斯·杰斐逊，对我那惨遭杀害的国王、法兰西的路易，您又怎么说？那也算自由的象征、博爱的象征吗？
+**塔列朗**：你们管那块脏破布叫自由的象征？我管它叫放纵的象征、无法无天的象征、谋杀的象征。托马斯·杰斐逊，对我那惨遭杀害的国王、法国的路易，您又怎么说？那也算自由的象征、博爱的象征吗？
 
 ===Original===
 **Jefferson**：It is the will of the people. The time is not far distant, Citizen Tallyrand, when every king in Europe will have been swept into the dust heap of history. *（Approval from the crowd.）*
@@ -609,7 +609,7 @@ Scene.﻿—The Exchange Coffee House in Philadelphia, a morning in August, duri
 
 **贾尔斯**：塔列朗公民，有件事我要告诉你，*现在*就告诉你。这个国家也有那么几个该死的贵族，他们要是不放规矩点儿，落的下场就跟你们那位国王一个样。
 
-**塔列朗**：当年是谁帮你们赢得自由的？法兰西的国王。
+**塔列朗**：当年是谁帮你们赢得自由的？法国的国王。
 
 **贾尔斯**：哼，这个国家容不下什么国王。
 
@@ -1041,7 +1041,7 @@ Scene.﻿—The Exchange Coffee House in Philadelphia, a morning in August, duri
 
 **贾尔斯**：您要是指这个，那我承认，我是个好斗的。
 
-**斯凯勒**：是，你是个好斗的，可你是个糟糕透顶的运动家。你们那伙人一想散布什么有关亚历山大·汉密尔顿的下流流言，就去找弗吉尼亚的贾尔斯，脏活儿就归他干。*（贾尔斯转过身去）* 就因为你们和你那帮人清楚，亚历山大得着人民的信任，清楚他铁了心要让政府承担各州债务，你们就没完没了地给他使绊子——嚷嚷什么财政部贪污啦，财政部舞弊啦，还有天知道些什么。*（走向左侧，又回过身）* 我不说那些攻讦是谁编出来的。我不说是汤姆·杰斐逊，也不说是门罗参议员，可我知道该上哪儿去找那个干脏活儿的人。*（贾尔斯怒冲冲地朝他逼来）* 是啊，你是个好斗的，可你只会一记把人打倒的绝招——照着腰带以下打的那一招。用不着瞪我。我才不愿为你这号人脏了手，只是这种时候，我真恨不得这痛风长在身上哪儿都行，别偏偏长在脚上。
+**斯凯勒**：是，你是个好斗的，可你打起架来实在太不地道。你们那伙人一想散布什么有关亚历山大·汉密尔顿的下流流言，就去找弗吉尼亚的贾尔斯，脏活儿就归他干。*（贾尔斯转过身去）* 就因为你们和你那帮人清楚，亚历山大得着人民的信任，清楚他铁了心要让政府承担各州债务，你们就没完没了地给他使绊子——嚷嚷什么财政部贪污啦，财政部舞弊啦，还有天知道些什么。*（走向左侧，又回过身）* 我不说那些攻讦是谁编出来的。我不说是汤姆·杰斐逊，也不说是门罗参议员，可我知道该上哪儿去找那个干脏活儿的人。*（贾尔斯怒冲冲地朝他逼来）* 是啊，你是个好斗的，可你只会一记把人打倒的绝招——照着腰带以下打的那一招。用不着瞪我。我才不愿为你这号人脏了手，只是这种时候，我真恨不得这痛风长在身上哪儿都行，别偏偏长在脚上。
 
 ===Original===
 **Reynolds**：*（Who has been listening and enjoying the row, says meditatively.）* Shake the people’s faith in him.
@@ -1124,7 +1124,7 @@ Scene.﻿—The Exchange Coffee House in Philadelphia, a morning in August, duri
 ===Chinese===
 **雷诺兹**：男人的事我也懂不少。眼下汉密尔顿夫人不在家，在英格兰待了好久了。那么您说——
 
-**贾尔斯**：*（扭过头去）* 我不要你出什么主意。再说，你既然懂得这么多，你也该如何道，汉密尔顿几乎从不迈出府门。
+**贾尔斯**：*（扭过头去）* 我不要你出什么主意。再说，你既然懂得这么多，你也就该知道，汉密尔顿几乎从不迈出府门。
 
 **雷诺兹**：那就更省事了。把女人送到他府上去。
 
@@ -1247,7 +1247,7 @@ Scene.﻿—Living-room in the house of Alexander Hamilton, 79 South Third Stree
 
 **汉密尔顿**：想做无米之炊呢。
 
-**泽基尔**：砖头！那玩意儿拿来当晚饭，可实在寒碜得慌，上校老爷。
+**泽基尔**：砖头！拿那玩意儿顶替晚饭，可实在寒碜得慌，上校老爷。
 
 **汉密尔顿**：我还是「不在」，泽基尔。
 
@@ -1353,7 +1353,7 @@ Scene.﻿—Living-room in the house of Alexander Hamilton, 79 South Third Stree
 
 **斯凯勒**：*（恼火地转向泽基尔）* 汉密尔顿夫人临走之前，没嘱托你盯着上校按顿吃饭吗？
 
-**泽基尔**：嘱托过，老爷，贝特西太太是嘱托了我。可老天在上，斯凯勒老爷，我连哄带劝，他一口也咽不下几口。
+**泽基尔**：嘱托过，老爷，贝特西太太是嘱托了我。可老天在上，斯凯勒老爷，我连哄带劝，他连一口也咽不下。
 
 **斯凯勒**：你就是这么照应你家主人的，是吧？
 
@@ -1437,7 +1437,7 @@ Scene.﻿—Living-room in the house of Alexander Hamilton, 79 South Third Stree
 
 **汉密尔顿**：好吧，这一仗如今换我来打。*（拿起笔）* 这儿是崭新一捆笔，我要拿它们一支一支地扎，一支扎倒一个人。
 
-**斯凯勒**：对面一捆顶你六捆，笔尖上还淬着毒。
+**斯凯勒**：对面有半打捆，抵你这一捆，笔尖上还淬着毒。
 
 **汉密尔顿**：病根儿就在这儿。他们的笔使得太多，毒性反倒不灵了。我满身都扎着他们的笔，可连觉都觉不出来。
 
@@ -2169,7 +2169,7 @@ Scene.﻿—Living-room in the house of Alexander Hamilton, 79 South Third Stree
 
 **杰斐逊**：不，不，丝毫不必。请只当我们是寻常走动。*（汉密尔顿开窗）*
 
-**门罗**：我们来，是想同您小小的*友好*一叙。
+**门罗**：我们来，是想同您作一番小小的*友好*叙谈。
 
 **汉密尔顿**：*（回到桌边）* 二位先生，见你们带着这份友好而来，我着实宽慰。这也给了我胆量，以全然友好的方式，向二位提一件万分紧急的事。
 
@@ -2611,13 +2611,13 @@ Scene.﻿—Living-room in the house of Alexander Hamilton, 79 South Third Stree
 
 ===Chinese===
 
-**汉密尔顿**：您出使法兰西的功绩，早令此说无可置辩，先生。
+**汉密尔顿**：您出使法国的功绩，早令此说无可置辩，先生。
 
 **杰斐逊**：而依我的经验，了结各种争执，总得有予有取。
 
 **汉密尔顿**：顶好的外交家，想必就是给得最少、取得最多的那位了。
 
-**杰斐逊**：眼下这件事，为了南方各州不至遭人怠慢——
+**杰斐逊**：眼下这件事，门罗公民同我都愿意作出很大让步，只为南方各州不至遭人怠慢——
 
 **门罗**：不至遭人作践。
 
@@ -2865,7 +2865,7 @@ Scene.﻿—Living-room in the house of Alexander Hamilton, 79 South Third Stree
 
 **汉密尔顿**：*（好脾气地）* 对于我这位将军的伟大，你从来就识不透。
 
-**塔列朗**：哦，识得，他那只鼻子就大得伟大。
+**塔列朗**：哦，识得出来，他那只鼻子就大得伟大。
 
 **汉密尔顿**：还有一颗博大的心、一个博大的灵魂。
 
@@ -2957,7 +2957,7 @@ Scene.﻿—Living-room in the house of Alexander Hamilton, 79 South Third Stree
 
 **汉密尔顿**：*（走到中桌旁，拿起贝特西的信）* 不，我想还是免了。我想我还是待在家里。
 
-**塔列朗**：哦，是了，我知道——汉密尔顿夫人真迷人——Je l'adore，我倾慕她。可她在远方——她走了这么久这么久。
+**塔列朗**：哦，是了，我知道——汉密尔顿夫人真迷人——Je l’adore，我倾慕她。可她在远方——她走了这么久这么久。
 
 ===Original===
 
@@ -2981,7 +2981,7 @@ Scene.﻿—Living-room in the house of Alexander Hamilton, 79 South Third Stree
 
 **汉密尔顿**：只怕你引得动。所以我才要说再见。*（握住他的手）* 趁着顺风，尽快扬帆回家去吧。你的天才是普世的，你的德行却只长在巴黎的土壤里。一路顺风！
 
-**塔列朗**：*（在房门口回身。汉密尔顿在他左边）* 再见，亲爱的朋友。日后我在法兰西想起美国，眼前总会浮现出一个高大的身影——亚历山大·汉密尔顿！那位为了一家人糊口，却挣下一个国家家业的人。再见。
+**塔列朗**：*（在房门口回身。汉密尔顿在他左边）* 再见，亲爱的朋友。日后我在法国想起美国，眼前总会浮现出一个高大的身影——亚历山大·汉密尔顿！那位为了一家人糊口，却挣下一个国家家业的人。再见。
 
 **汉密尔顿**：*（向他挥手）* 再见。一路顺风。*（回到屋里）* 把门闩上，泽基尔；今晚咱们够热闹的了。*（泽基尔闩好临街大门，挂上链子，随后进屋关上房门。汉密尔顿走到桌前，拿起法案）* 胜利了！好了，这下咱们睡觉去，大叔。
 
@@ -3237,7 +3237,7 @@ Scene.﻿—Living-room in the house of Alexander Hamilton, 79 South Third Stree
 
 **汉密尔顿**：是吗？
 
-**雷诺兹夫人**：是。他姓刘易斯。
+**雷诺兹夫人**：是。他叫刘易斯先生。
 
 ===Original===
 
@@ -3289,7 +3289,7 @@ Scene.﻿—Living-room in the house of Alexander Hamilton, 79 South Third Stree
 
 **汉密尔顿**：*（俯身向前）* 您方才说您叫什么来着？
 
-**雷诺兹夫人**：雷诺兹夫人——我的闺名是玛丽亚。在家里，人人管我叫乔伊。
+**雷诺兹夫人**：雷诺兹夫人——玛丽亚是我的名字。在家里，人人管我叫乔伊。
 
 **汉密尔顿**：乔伊！
 
@@ -3983,7 +3983,7 @@ Scene.﻿—Same as in Act II. In October of the same year. There are flowers ab
 
 **汉密尔顿**：*（拥抱她，吻她）* 今天是你的日子，贝特西，就是套上野马也休想把我从你身边拽走。
 
-**斯凯勒**：*（幕后）* 您稍等，大法官。我去瞧瞧他在不在家。老伯，汉密尔顿先生在家吗？
+**斯凯勒**：*（幕后）* 您稍等，大法官。我去瞧瞧他在不在家。大叔，汉密尔顿先生在家吗？
 
 **泽基尔**：*（幕后）* 您里边请，先生。
 
@@ -4176,7 +4176,7 @@ Scene.﻿—Same as in Act II. In October of the same year. There are flowers ab
 
 **杰伊**：*（讶然）* 犯嘀咕？为什么？
 
-**汉密尔顿**：杰斐逊先生有难言之隐要同我讲的时候，说的恰恰就是这句话。
+**汉密尔顿**：杰斐逊先生有难听的话要同我讲的时候，说的恰恰就是这句话。
 
 ===Original===
 **Jay**：You are right. I have something that it is not easy to say to you.
@@ -4498,7 +4498,7 @@ Scene.﻿—Same as in Act II. In October of the same year. There are flowers ab
 **Giles**：Of course I’m sure!
 
 ===Chinese===
-**贾尔斯**：*（火气上来）* 他不是我的朋友！在这些信之前，我从没见过这个人。
+**贾尔斯**：*（火气上来）* 他不是我的朋友！在他拿着这些信找上我之前，我从没见过这个人。
 
 **汉密尔顿**：您肯定？
 
@@ -4804,11 +4804,11 @@ Scene.﻿—Same as in Act II. In October of the same year. There are flowers ab
 **Hamilton**：*（C.）* I think, gentlemen, we will not endeavor to restrain Mr. Giles in the execution of his duty.
 
 ===Chinese===
-**杰伊
-						杰斐逊
-						门罗**：嘘——嘘！
+**杰伊**
+**杰斐逊**
+**门罗**：嘘——嘘！
 
-**贾尔斯**：*（嗓门高大，气势汹汹）* 我不领受谁给我上笼头。我是弗吉尼亚受信赖的代表，为本州谋最大的利益是我的本分。
+**贾尔斯**：*（嗓门高大，气势汹汹）* 我不许谁堵我的嘴。我是弗吉尼亚受信赖的代表，为本州谋最大的利益是我的本分。
 
 **汉密尔顿**：*（台中）* 诸位，我想我们就不必费心阻拦贾尔斯先生履行他的本分了。
 
@@ -4860,7 +4860,7 @@ Scene.﻿—Same as in Act II. In October of the same year. There are flowers ab
 
 **汉密尔顿**：*（望向妻子。她惊得一颤，被斯凯勒扶住）* 眼下，我还不知道我会说什么，贾尔斯先生。
 
-**贾尔斯**：到那时，你的州债法案就再想也别想通了，就算杰斐逊和门罗都站在你背后也没用。舆论会太厉害。
+**贾尔斯**：到那时，你的州债法案就休想通过了，就算杰斐逊和门罗都站在你背后也没用。舆论会太厉害。
 
 ===Original===
 **Jefferson**：*（Coming in between **Hamilton** and **Giles**.）* Citizen Hamilton, you must excuse me. I cannot stand by while Citizen Giles continues in this way. I wish to express my regret that a representative of Virginia should behave in such a deplorable manner. *（Bows to **Hamilton**.）* I take my leave.
@@ -5027,8 +5027,8 @@ Scene.﻿—Same as in Act II. In October of the same year. There are flowers ab
 ===Chinese===
 **贝特西**：*（看看门罗和杰伊）* 他们会说出去吗？
 
-**杰伊
-						门罗**：不会。
+**杰伊**
+**门罗**：不会。
 
 **贝特西**：*（缓缓地）* 那么，这事就永远不必让人知道了。
 
@@ -5174,9 +5174,9 @@ Scene.﻿—A room in **Hamilton’s** house; the next morning. It is a lofty an
 
 **Zekiel**：*（Going out.）* Wal, I done wish dey wouldn’t all stan’ roun’ waitin’ for him. *（Exit, L.）*
 ===Chinese===
-**斯凯勒**：可他不是你的丈夫，这一层就差到了底。别对贝特西太苛刻。一个女人要宽恕另一个女人的丈夫，总是容易的。*（泽基尔自左门上）*
+**斯凯勒**：可他不是你的丈夫，全部差别就在这一层。别对贝特西太苛刻。一个女人要宽恕另一个女人的丈夫，总是容易的。*（泽基尔自左门上）*
 
-**泽基尔**：米伦伯格先生跟莫里斯先生刚刚到啦。
+**泽基尔**：米伦伯格议长跟莫里斯先生刚刚到啦。
 
 **斯凯勒**：你没说汉密尔顿先生正忙着吗？
 
@@ -5209,7 +5209,7 @@ Scene.﻿—A room in **Hamilton’s** house; the next morning. It is a lofty an
 
 **斯凯勒**：这又是怎么了，安杰莉卡？
 
-**安杰莉卡**：*（指内室方向）* 要是这些人就算是男人的像样样品，我庆幸自己不属于这一族。一个个守在那儿，专等一个人倒了，再上去踹一脚。
+**安杰莉卡**：*（指内室方向）* 要是这些人就算男人的代表，我庆幸自己不属于这一族。一个个守在那儿，专等一个人倒了，再上去踹一脚。
 
 **斯凯勒**：哦，你来了，贝特西！要出去？
 
@@ -5315,7 +5315,8 @@ Scene.﻿—A room in **Hamilton’s** house; the next morning. It is a lofty an
 
 **泽基尔**：*（吞吞吐吐）* 是位——雷诺兹夫人，太太。
 
-**斯凯勒、安杰莉卡**：*（同声，愤然）* 什么？
+**斯凯勒**
+**安杰莉卡**：*（同声，愤然）* 什么？
 
 **贝特西**：就说汉密尔顿先生不在家。
 

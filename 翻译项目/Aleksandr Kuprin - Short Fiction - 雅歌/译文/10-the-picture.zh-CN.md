@@ -1,12 +1,4 @@
 ## The Picture / 画
-===Original===
-
-
-
-===Chinese===
-
-​
-
 ### I / 一
 ===Original===
 

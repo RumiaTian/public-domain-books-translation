@@ -1,4 +1,4 @@
-## XX The Sausage Chappie Clicks / 二十 香肠家伙走红
+## XX The Sausage Chappie Clicks / XX 香肠家伙走红
 
 ===Original===
 Rendered restless by relief, Bill Brewster did not linger long at the luncheon-table. Shortly after Reggie van Tuyl had retired, he got up and announced his intention of going for a bit of a walk to calm his excited mind. Archie dismissed him with a courteous wave of the hand; and, beckoning to the Sausage Chappie, who in his role of waiter was hovering near, requested him to bring the best cigar the hotel could supply. The padded seat in which he sat was comfortable; he had no engagements; and it seemed to him that a pleasant half-hour could be passed in smoking dreamily and watching his fellow men eat.
@@ -64,7 +64,7 @@ Archie was stirred to his depths.
 「好极了！还有别的吗？」
 「可不是，先生！临睡前我把自己的名字也想起来了。」
 阿奇被触动到了灵魂深处。
-「哎呀，这事儿简直是手到擒来！」他欢呼道。「你这头一开，往后就什么也拦不住你了。你叫什么名字？」
+「哎呀，这事儿简直是一边倒地赢！」他欢呼道。「你这头一开，往后就什么也拦不住你了。你叫什么名字？」
 
 ===Original===
 “Why, it’s﻿—That’s funny! It’s gone again. I have an idea it began with an S. What was it? Skeffington? Skillington?”

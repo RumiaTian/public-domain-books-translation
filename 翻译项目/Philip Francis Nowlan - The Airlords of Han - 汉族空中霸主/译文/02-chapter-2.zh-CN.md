@@ -34,7 +34,7 @@ Both the Mifflin and Altoona Bosses, for instance, wore heavy-looking boots with
 
 他们大多穿着夜里发黑的森林绿制服，但每人都有一点独特的徽记或服装装备，标明他所属的帮。
 
-譬如米夫林和阿尔图纳两帮的头领，脚上都蹬着膝盖带活动关节、看着笨重的长靴。他们来自不仅多山而且多岩的地区，在那里"跳跃"少不了失手摔跤、磕伤胳膊腿，除非穿上这类护具。不过这靴子看着沉，其实并不重，多少用因纳特隆配了重。
+譬如米夫林和阿尔图纳两帮的头领，脚上都蹬着膝盖带活动关节、看着笨重的长靴。他们来自不仅多山而且多岩的地区，在那里“跳跃”少不了失手摔跤、磕伤胳膊腿，除非穿上这类护具。不过这靴子看着沉，其实并不重，多少用因纳特隆配了重。
 
 ===Original===
 The headgear of the Winslows was quite different from the close-fitting helmet of the Wyomings, being large and bushy-looking, for in the Winslow territory there were many stretches of nearly bare land, with occasional scrubby pines, and a Winslow caught in the open, on the approach of a Han airship, would twist himself into a motionless imitation of a scrubby plant, that passed very successfully for the real thing, when viewed from several thousand feet in the air.
@@ -88,7 +88,7 @@ As Warn, of the Sandsnipers put it: “You should be in a better position than a
 
 许多帮派头领对我们怀俄明帮的政策将信将疑——我们不给战士配备因纳特隆护甲来抵挡汉人的裂解射线。有些人甚至质疑一切为白刃战设计的武器的价值。
 
-正如沙狙帮的沃恩所说："罗杰斯，你有 20 世纪的记忆，该比谁都明白：凭着火箭枪的超凡杀伤力，加上裂解射线，白刃战的机会永远不会有。两军还远远没够着对方，这边或那边就已经被扫光啦。"
+正如沙狙帮的沃恩所说：“罗杰斯，你有 20 世纪的记忆，该比谁都明白：凭着火箭枪的超凡杀伤力，加上裂解射线，白刃战的机会永远不会有。两军还远远没够着对方，这边或那边就已经被扫光啦。”
 
 ===Original===
 But I only smiled, for I remembered how much of this same talk there was five centuries ago, and that it was even predicted in 1914 that no war could last more than six months.
@@ -102,7 +102,7 @@ The only protective equipment that I thought was worth a whoop was a very peculi
 
 我确信，等到大局底定，白刃仗一定有，还少不了；所以凡是我能召集到的健壮青年，都编进了我的步兵营，大部分时间用来苦练刺刀。也是出于同一个道理，我抛弃了护甲的主意。我觉得它累赘，怀疑它的价值。不错，它确实能绝对挡住裂解射线，可要是汉人的光束钻进了叠甲的缝隙，或者干脆用来湮灭穿戴者脚下的土地，那它还有什么用处？
 
-依我看，唯一值得一点喝彩的防护装备，是一件非常古怪的玩意儿，装备给了阿尔图纳帮一支五百人的分遣队。他们管它叫"影盾"（umbra-shield）。那是一口钟形的因纳特隆家什，用乌尔特隆配重，约八英尺高。枪手走在里面，靠两根肩带轻易地扛着它。里面也装有把手，好让枪手奔跑时更容易稳住它，或者提起来越过地上的障碍。
+依我看，唯一值得一点喝彩的防护装备，是一件非常古怪的玩意儿，装备给了阿尔图纳帮一支五百人的分遣队。他们管它叫“影盾”（umbra-shield）。那是一口钟形的因纳特隆家什，用乌尔特隆配重，约八英尺高。枪手走在里面，靠两根肩带轻易地扛着它。里面也装有把手，好让枪手奔跑时更容易稳住它，或者提起来越过地上的障碍。
 
 ===Original===
 In the apex of the affair, above his head, was a small turret, containing an automatic rocket gun. The periscopic gun sight and the controls were on a level with the operator’s eyes. In going into action he could, after taking up his position, simply stoop until the rim of the umbra-shield rested on the ground, or else slip off the shoulder straps, and stand there, quite safe from the disintegrator ray, and work his gun.
@@ -118,7 +118,7 @@ I had one other main unit besides my bayonet battalion, a long-gun contingent co
 
 可我还是不明白，有什么能拦住汉人用光束照着它底下切，而非要直取它本身。
 
-在我看来，凡是倒霉正撞上裂解射线径路的美国人，几乎必"出局"无疑，除非他把自己严严实实锁在一整副因纳特隆壳子里，比如坐在一艘因纳特隆俯冲艇里。我以为，更好的办法是把全部气力用在进攻战术上，赌我们能在汉人得手之前先干掉他们。
+在我看来，凡是倒霉正撞上裂解射线径路的美国人，几乎必“出局”无疑，除非他把自己严严实实锁在一整副因纳特隆壳子里，比如坐在一艘因纳特隆俯冲艇里。我以为，更好的办法是把全部气力用在进攻战术上，赌我们能在汉人得手之前先干掉他们。
 
 除刺刀营外，我还有另一支主力：一支清一色姑娘的长枪分遣队，我的斥候单位和大多数辅助分遣队也全是姑娘。这些年轻人几个月来专心练打靶，练出了一手漂亮的测距技术和 20 世纪集群炮兵的种种战术，再加上火箭枪的科学完善和平均的心智警敏，足以叫第一次世界大战的炮兵无地自容。
 
@@ -130,11 +130,11 @@ These ships were merely adaptations of their airships, and were designed to trav
 It was instantly obvious that the ground ships would prove to be the “tanks” of the Twenty-fifth century, and with due allowance for the fact that they were protected with a sheathing of annihilating rays instead of with steel, that they would have about the same handicaps and advantages as tanks, except that since they would float lightly on short repeller rays, they could hardly resort to the destructive crushing tactics of the tanks of the First World War.
 
 ===Chinese===
-据我们交界哨得来的情报，汉人研制出了一种"地面船"（ground ship），由一根短桅操纵的裂解射线"罩幕"（canopy）全面防护，罩幕自桅顶向四周张开如锥。
+据我们交界哨得来的情报，汉人研制出了一种“地面船”（ground ship），由一根短桅操纵的裂解射线“罩幕”（canopy）全面防护，罩幕自桅顶向四周张开如锥。
 
 这些船不过是他们飞艇的改型，设计得离地只几英尺行驶。它们的斥力射线较弱，仅够把它们从地面托起约十到十二英尺。因此它们从城市广播的电力中汲取甚少，便可以大量使用。船尾一道专用射线推进，船首一道附加升力射线让它们能翘首越过地面障碍。它们最厉害的特征，是那面锥形的近程裂解射线罩幕：从船中央一根二十英尺桅杆顶端的环形发生器向四周张开。任何射向它的弹丸都会被它湮灭，因为弹丸不穿过那道射线锥，自然就到不了船身。
 
-一眼就能看出，地面船将成为 25 世纪的"坦克"；它们裹的不是钢板而是湮灭射线，把这个差别考虑进去，它们的短长便同坦克大致相仿，只有一点例外：它们靠短促的斥力射线轻浮于地，学不来第一次世界大战坦克那套碾烂一切的毁灭战术。
+一眼就能看出，地面船将成为 25 世纪的“坦克”；它们裹的不是钢板而是湮灭射线，把这个差别考虑进去，它们的短长便同坦克大致相仿，只有一点例外：它们靠短促的斥力射线轻浮于地，学不来第一次世界大战坦克那套碾烂一切的毁灭战术。
 
 ===Original===
 As soon as our first supplies of inertron-sheathed rockets came through, their invulnerability would be at an end, as indeed would be that of the Han cities themselves. But these projectiles were not yet out of the factories.

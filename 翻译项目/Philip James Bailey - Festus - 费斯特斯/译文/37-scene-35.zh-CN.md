@@ -1,4 +1,4 @@
-## Scene XXXV / 第三十五章
+## Scene XXXV / 第三十五幕
 ===Original===
 
 Scene﻿—The judgment of Earth.
@@ -75,7 +75,7 @@ The Book of Life is opened. Heaven begins.
 众天使如云霞般簇拥着祂，犹如一轮红日，
 以光芒束带，比一切光明更为璀璨，
 瞧！祂降临并端坐在祂的宝座之上，
-宛如天国新造的太阳冉冉升起
+宛如天国新造的太阳安然降临
 世间正等候着祢，主啊！复活吧，世人的灵魂，
 自万古之初便深埋在各时代地下的众生；
 你们有名的与无名的，受憎恶的与蒙厚爱的，
@@ -130,4 +130,4 @@ The Book of Life is opened. Heaven begins.
 
 上帝之子：
 
-生命册已然展开。天国已然降临
+生命之册已然展开。天国已然降临

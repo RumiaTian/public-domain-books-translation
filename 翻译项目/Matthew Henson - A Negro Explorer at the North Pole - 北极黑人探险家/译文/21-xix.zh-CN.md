@@ -34,7 +34,7 @@ With them were several teams of dogs. The dogs aboard ship were the survivors of
 ===Chinese===
 我们驶入史密斯海峡。皮尔里没有让船径直开往埃塔，而是下令驶进鲸湾，以便猎捕海象，让因纽特人来年冬天有一份充裕的肉食。捕得三头海象之后，一场风暴骤然而起——这一带的风暴向来来得就是这样突然——船便从亚历山大角（Cape Alexander）渡海到了沙隆角（Cape Chalon）。沙隆角是因纽特人最爱落脚的去处，地名彼得拉维克（Peter-ar-wick），因为每年二月和三月间总有海象聚在此地。
 在沙隆角往下一点的内尔克（Nerke），我们遇见了阿萨尤（Ahsayoo）、通温瓦（Tungwingwah）、特迪林瓦（Teddylingwah）三户因纽特人家；我们最先正是从他们嘴里听说，库克医生已从埃尔斯米尔地平安归来。尽管*罗斯福号*上的狗、辎重和因纽特人早已载得超负荷，这三户人家还是被接上了船。
-他们还带着好几队狗。船上原有的狗，是随我们走完全程的那群狗中的幸存者，外加开春以来产下的几窝小狗。我们的狗彼此熟稔，狗打架的事难得发生，打起来也少有看头；可新来那伙人的第一条狗一上船，便成了我所见过的最盛大一场狗斗的开场信号。我觉得，借用莎士比亚《暴风雨》里精灵爱丽儿（Ariel）的话来说正合适：“地狱已经空了，群魔都在这里。”
+他们还带着好几队狗。船上原有的狗，是随我们走完全程的那群狗中的幸存者，外加开春以来产下的几窝小狗。我们的狗彼此熟稔，狗打架的事难得发生，打起来也少有看头；可新来那伙人的第一条狗一上船，便成了我所见过的最盛大一场狗斗的开场信号。我觉得，借用莎士比亚《暴风雨》里精灵爱丽儿（Ariel）的话来说正合适：「地狱已经空了，群魔都在这里。」
 
 ===Original===
 Backward and forward, the foredeck of the ship was a howling, snarling, biting, yelping, moving mass of fury, and it was a long round of fully ten or fifteen minutes before the two king dogs of the packs got together, and then began the battle for supremacy of the pack. It lasted for some time. It would have been useless to separate them. They would decide sooner or later, and it was better to have it over, even if one or both contestants were killed. At length the fight was ended; our old king dog, Nalegaksoah, the champion of the pack, and the laziest dog in it, was still the king. After vanquishing his opponent and receiving humble acknowledgments, King Nalegaksoah went stamping up and down before the pack and received the homage due him; the new dogs, whining and fawning and cringingly submissive, bowed down before him.

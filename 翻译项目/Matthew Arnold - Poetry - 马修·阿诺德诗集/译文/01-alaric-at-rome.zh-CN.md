@@ -582,7 +582,7 @@ Yet once again, stern Chief, yet once again,
 世界已向罗马屈膝，啊！谁若不肯
  
 
-挣断枷锁、转而争取自由，谁就冷酷。
+挣断枷锁、轮到自己重获自由，谁就太冷漠。
 
 ### XVI / 十六
 
@@ -848,7 +848,7 @@ Oh yes! if fancy feels, beyond to-day,
 当每一根因家园之念震颤的心弦
  
 
-都和那爆发的呼喊相激："他们来了，哥特人来了！"
+都和那爆发的呼喊相激：“他们来了，哥特人来了！”
 
 ### XXIII / 二十三
 
@@ -918,7 +918,7 @@ Alas! no wreaths are here. Despair may teach
 人的言语、恐惧或羞耻，都讲不出
  
 
-像"必然"那样严峻的一课，
+像“必然”那样严峻的一课，
  
 
 然而它在此并未开口。是的，尽管四周
@@ -1152,7 +1152,7 @@ New dreams of wide dominion, mightier, higher,
 或许正随着那一声低叹交织，
  
 
-四周如此低语："一切尘世之物，终有一死。"
+四周如此低语：“一切尘世之物，终有一死。”
 
 ### XXXI / 三十一
 
@@ -1254,7 +1254,7 @@ One little year; that restless soul shall rest,
 短短一年；那不安的灵魂将得安息，
  
 
-那精力的躯干将化成崩碎的泥土，
+那强健的身躯将化成崩碎的泥土，
  
 
 而宁静地，在那烦扰的胸膛之上，

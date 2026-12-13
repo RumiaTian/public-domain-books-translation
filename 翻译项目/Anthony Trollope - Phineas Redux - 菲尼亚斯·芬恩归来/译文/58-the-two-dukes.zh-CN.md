@@ -143,7 +143,7 @@ When it was publicly known that the Duke of Omnium had stepped into Mr. Bonteen
 「他从前同尤斯塔斯夫人订过婚，你记得吧。人们说，这桩重婚案再审下去，会逼他当庭说明当初为什么没娶她。偏偏又是他看见了那个穿灰大衣的人，多倒霉；但愿他不至于辞职。」
 「我也但愿。」
 「因为，你当然就得接他的副国务大臣之位喽。」这话刁毒已极；——丈夫只笑笑，还表示但愿真到那一步，自己也还胜任新职。「对了，金雀花，那些珠宝你打算怎么办？」
-「没想过。不如格斯勒夫人拿去吧。」
+「没想过。
 
 ===Original===
 
@@ -164,6 +164,7 @@ But, though he was magnanimous, he was not happy, and perhaps the intense anxiet
 
 ===Chinese===
 
+不如格斯勒夫人拿去吧。」
 「可她不会拿。」
 「那就只有卖了。」
 「拍卖？」

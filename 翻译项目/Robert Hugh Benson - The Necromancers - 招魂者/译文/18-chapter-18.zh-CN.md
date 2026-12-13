@@ -50,8 +50,6 @@ For the time no future presented itself to her. The minutes that passed were eno
 
 此刻没有什么「将来」向她显现。正在流逝的这分分秒秒便已够了。她当然想到了客栈里那位熟睡的老人、楼上那位老太太——可她并未在心里预演一会儿该对他们说些什么。她甚至不去想时辰，也不去想自己是不是该过一会儿再去躺一躺。她理不出一脉相连的念头；她几乎不曾向已过去的事瞥上一眼；只有「现在」吸引住了她；便连这「现在」，铺在她注意之前的也不过是一鳞半爪——那湿漉漉的草坪、那渐明的东方、那清凉的空气——这几样，连同随清晨一同到来的那一份欢喜，便已够了。
 
----
-
 ===Original===
 Again came the long sigh behind her; and a moment afterwards there was a step upon the floor, and Laurie himself stood by her. She glanced at him sideways, wondering for an instant whether his mood was as hers; and his grave, tired, boyish face was answer enough. He met her eyes, and then again let his own stray out to the garden.
 
@@ -81,8 +79,6 @@ He was the first to speak.
 「当然，一个字也不对我母亲讲。」
 
 「当然不讲。」
-
----
 
 ===Original===
 The two were silent again.

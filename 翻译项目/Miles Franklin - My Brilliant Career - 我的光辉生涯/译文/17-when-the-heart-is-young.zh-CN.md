@@ -76,7 +76,7 @@ Two female figures came out to meet us﻿—one nearly six feet high, the other,
 “Hullo! Possum, why wasn’t old Spanker let go? I see he’s not among the dogs,” and my host picked the tiny individual up in his arms and got into the sulky to give her the desired ride, while after being embraced by Miss Beecham and lifted to the ground by her nephew, I went with the former over an asphalted tennis-court, through the wide garden, then across a broad veranda into the great, spreading, one-storeyed house from which gleamed many lights.
 
 ===Chinese===
-“喂！小负鼠（Possum），怎么没把老斯潘克（old Spanker）放出来？我瞧它不在狗群里。”我的主人说着，把那个小小的人儿一把抱进怀里，坐进马车，让她称心如意地兜了一遭；这边比彻姆小姐拥抱过我，她外甥又把我抱下车来，我便跟着她走过一片铺了沥青的网球场，穿过宽绰的花园，再越过一道宽敞的游廊，走进那座铺展开去、只有一层高的宅子，宅子里已透出点点灯光。
+“喂！小负鼠（Possum），怎么没把老斯潘克（old Spanker）放出来？我瞧它不在狗群里。”我的主人说着，把那个小小的人儿一把抱进怀里，坐进马车，让她称心如意地兜了一遭；这边比彻姆小姐拥抱过我，她侄子又把我抱下车来，我便跟着她走过一片铺了沥青的网球场，穿过宽绰的花园，再越过一道宽敞的游廊，走进那座铺展开去、只有一层高的宅子，宅子里已透出点点灯光。
 
 ===Original===
 “I am so glad you have come, my dear. I must have a good look at you when we get into the light. I hope you are like your mother.”
@@ -142,7 +142,7 @@ I learnt that what Harold pronounced good no one dared gainsay at Five-Bob Downs
 We proceeded direct to the dining-room, and had not been there long when Mr. Beecham entered with the little girl on his shoulder. Miss Beecham had told me she was Minnie Benson, daughter of Harold’s married overseer on Wyambeet, his adjoining station. Miss Beecham considered it would have been more seemly for her nephew to have selected a little boy as a plaything, but his sentiments regarding boys were that they were machines invented for the torment of adults.
 
 ===Chinese===
-我们径直进了饭厅，落座没多久，比彻姆先生便肩上扛着那小姑娘走了进来。比彻姆小姐已经告诉过我，她是明妮·本森（Minnie Benson），哈罗德那座毗邻牧场怀安比特（Wyambeet）上他那位成了家的监工的女儿。比彻姆小姐认为，她外甥若挑个小男孩当玩意儿，倒还更得体些；怎奈他对男孩一族的见解是：那本是专为折磨大人而发明出来的机器。
+我们径直进了饭厅，落座没多久，比彻姆先生便肩上扛着那小姑娘走了进来。比彻姆小姐已经告诉过我，她是明妮·本森（Minnie Benson），哈罗德那座毗邻牧场怀安比特（Wyambeet）上他那位成了家的监工的女儿。比彻姆小姐认为，她侄子若挑个小男孩当玩意儿，倒还更得体些；怎奈他对男孩一族的见解是：那本是专为折磨大人而发明出来的机器。
 
 ===Original===
 “Well, O’Doolan, what sort of a day has it been?” Harold inquired, setting his human toy upon the floor.
@@ -208,7 +208,7 @@ After dinner the jackeroos and the three other men repaired to a sitting-room in
 Once when they were absent for a few minutes, Miss Beecham told me it was ridiculous the way he fussed with the child, and that he had her with him more than half his time. She also asked me what I thought of her nephew. I evaded the question by querying if he was always so quiet and good-tempered.
 
 ===Chinese===
-有一回他们俩走开了几分钟，比彻姆小姐便告诉我，他这么围着一个孩子团团转，实在可笑，他还有一大半的工夫都把她带在身边。她又问我觉得她这位外甥如何。我避而不答，只反问他是不是一向都这么沉静和气。
+有一回他们俩走开了几分钟，比彻姆小姐便告诉我，他这么围着一个孩子团团转，实在可笑，他还有一大半的工夫都把她带在身边。她又问我觉得她这位侄子如何。我避而不答，只反问他是不是一向都这么沉静和气。
 
 ===Original===
 “Oh dear, no. He is considered a particularly bad-tempered man. Not one of the snarling nasty tempers, but﻿—”

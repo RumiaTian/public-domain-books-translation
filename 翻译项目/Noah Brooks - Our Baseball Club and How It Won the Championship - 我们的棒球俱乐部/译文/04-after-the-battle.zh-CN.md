@@ -1,4 +1,4 @@
-## III After the Battle / III 大战之后
+## III After the Battle / 第三章 大战之后
 
 ===Original===
 To say that the town of Catalpa was very deeply mortified by this latest and most signal defeat of the favorite Nine would be a mild way of putting the case. For weeks afterwards, nothing was talked of in the place but the disgraceful overthrow of the Catalpa Nine. Very soon, so high did the debate run, there were two sides formed among the townspeople, one party blaming the Catalpas for their lack of training and practice, and the other excusing them for their evident inability to cope with the sturdy farmer boys from “down the river.”
@@ -6,7 +6,7 @@ To say that the town of Catalpa was very deeply mortified by this latest and mos
 “I tell you it is not mere brute muscle that our fellows want,” said Squire Mead, one of the great lights of the town, “it’s not brawn, but skill, that they must acquire before they can stand up against the baseball players of this part of the country. Let them pay more attention to work, and less to frills, and they will come out all right.”
 
 ===Chinese===
-要说卡塔帕镇因为心爱的九人队遭此最新、最惨的一次败绩而深感受辱，还只是轻描淡写的说法。此后几个星期，镇上谈的没有别的，全是卡塔帕九人队那场丢尽脸面的惨败。很快，争论愈演愈烈，镇民分成了两派：一派指责卡塔帕队缺乏训练和练习，另一派则为它们开脱，说他们分明敌不过「河下游」来的那些壮实农家小伙。
+要说卡塔帕镇因为心爱的九人队遭此最新、最惨的一次败绩而深感受辱，还只是轻描淡写的说法。此后几个星期，镇上谈的没有别的，全是卡塔帕九人队那场丢尽脸面的惨败。很快，争论愈演愈烈，镇民分成了两派：一派指责卡塔帕队缺乏训练和练习，另一派则为他们开脱，说他们分明敌不过「河下游」来的那些壮实农家小伙。
 
 「我跟你们说，咱们的小伙子缺的可不只是蛮力气，」镇上的一位头面人物米德老爷（Squire Mead）说，「他们要同这片地方的棒球球员较量，必须先学到手的不是膂力，而是技艺。让他们多在正经功夫上下心，少在花架子上费神，自然会有出息。」
 

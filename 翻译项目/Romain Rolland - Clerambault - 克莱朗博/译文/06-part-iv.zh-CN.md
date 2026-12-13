@@ -38,7 +38,7 @@ She was so proud of her wonderful masterpiece that she was positively grateful t
 ===Chinese===
 他见她躺在床上，身边放着婴儿——是她叫人搁在自己身旁的。她看起来安宁而年轻，脸上带着一种焕发光彩的幸福神情。她像那小小婴儿一位容光焕发的姐姐，带着爱慕的笑声望着他：他躺在那里，挥动着一双蜘蛛似的小腿，嘴巴张着，几乎还算不上活着，还在梦着他来自的那个黑暗温暖的地方。她以一声得胜的欢呼迎接克莱朗博：
 
-「噢，亲爱的叔叔，你肯来多好呀！快看看他！你见过这么招人疼的小家伙吗？」
+「噢，亲爱的舅舅，你肯来多好呀！快看看他！你见过这么招人疼的小家伙吗？」
 
 她对自己这件奇妙的杰作如此自豪，以至于谁肯看上一眼，她都要真心感激。克莱朗博从未见过她这样漂亮、这样甜美。他几乎没有看见孩子，虽然他把礼貌所要求的那一套滑稽动作做足了，发出母亲所期待的、不成语句的赞叹声——她像小鸟一样一口口啄食着这些声音。他只看见她幸福的脸、可爱的笑眼，听见她迷人的、孩子气的笑声。看见一个人这样幸福，多好啊！他准备好要对她说的话，忘得干干净净——全都用不上，全都不合时宜。唯一要做的，是凝望这初生的奇迹，分享母鸡对雏鸡的那份欢喜，凑趣加入她那无忧无虑的、可意的咯咯声。
 
@@ -106,13 +106,15 @@ The world was full of mutilated bodies and souls; some bitterly lamenting their 
 ---
 
 ===Chinese===
-直到克莱朗博起身告辞，她才屈尊想起世上还有悲伤这回事。她想到了马克西姆的死，也确实说了一句漂亮的慰唁之词。可这再清楚不过：她心底里是完全无动于衷的！彻底的无动于衷……尽管满怀善意——在她这已经算是难得的了。更出人意料的是，被新的幸福软化了心肠，她隐约看见了老人那张疲惫的脸、那颗悲伤的心。她模模糊糊记起，他干过一件糊涂事，随后惹来了麻烦。于是她非但没有照他应得的那样数落他，反而带着宽宏大量的微笑，像一位小小的公主，默默地宽恕了他。「亲爱的叔叔，」她说道，语气亲热，却也略带一点居高临下，「你可别再烦恼了，一切都会好起来的。……亲我一下！」
+直到克莱朗博起身告辞，她才屈尊想起世上还有悲伤这回事。她想到了马克西姆的死，也确实说了一句漂亮的慰唁之词。可这再清楚不过：她心底里是完全无动于衷的！彻底的无动于衷……尽管满怀善意——在她这已经算是难得的了。更出人意料的是，被新的幸福软化了心肠，她隐约看见了老人那张疲惫的脸、那颗悲伤的心。她模模糊糊记起，他干过一件糊涂事，随后惹来了麻烦。于是她非但没有照他应得的那样数落他，反而带着宽宏大量的微笑，像一位小小的公主，默默地宽恕了他。「亲爱的舅舅，」她说道，语气亲热，却也略带一点居高临下，「你可别再烦恼了，一切都会好起来的。……亲我一下！」
 
 克莱朗博走出门去，心里暗暗好笑：他原是去安慰人的，倒从人家那里得了安慰。他恍然明白，在冷漠的大自然眼里，我们的苦难显得多么轻微。她一心牵挂的，只是即将来临的春日花期。且由枯叶此刻落向地面吧，树只会长得更好，到了时节自会抽出新绿。……可爱又可爱的春天啊！
 
 对于那些再不能开花的人，温柔的春天，你显得多么残忍！对于那些失去了所爱的一切的人——他们的希望、他们的力量、他们的青春，一切使生活值得一过的一切的人……
 
 这世上满是残缺的肢体与灵魂；有的苦苦哀悼失去的幸福，有的更为悲惨，哀悼那被剥夺的东西——杯子刚碰到唇边就被打翻，正当爱情绽放、正当二十岁的年华。
+
+---
 
 ===Original===
 Clerambault came home one evening at the end of January, wet and chilled through with the fog, after standing at a wood-yard. He had stood for hours in line waiting his turn in the crowd, and after all they had been told that there would be no distribution that day. As he came near the house where he lived he heard his name, and a young man who was talking to the janitor turned and held out a letter, looking rather embarrassed as Clerambault came forward. The right sleeve of his coat was pinned up to the shoulder, and there was a patch over his right eye; he was pale, and evidently had been laid up for months. Clerambault spoke pleasantly to him and tried to take the letter, but the man drew it back quickly, saying that it was of no consequence now. Clerambault then asked if he would not come up and talk to him a little while, but the other hesitated, and the poet might have perceived that he was trying to get away, but not being very quick at seeing into other people’s minds, he said good-naturedly: “My flat is rather high up. …”
@@ -194,7 +196,7 @@ Clerambault felt that he was a sort of elder brother to these young men; the sen
 “Your sufferings are not thrown away,” he said. “It is true that they are the fruit of a cruel error, but the errors themselves are not all lost. The scourge of today is the explosion of evils which have ravaged Europe for ages; pride and cupidity. It is made up of conscienceless States, the disease of capitalism, and is become the monstrous machine called Civilisation, full of intolerance, hypocrisy, and violence. Everything is breaking up; all must be done over again; it is a tremendous task, but do not speak of discouragement, for yours is the greatest work that has ever been offered to a generation. The fire of the trenches and the asphyxiating gases that blind you come as much from agitators in the rear as from the enemy; you must strive to see clearly, to see where the real fight lies. It is not against a people but against an unhealthy society founded on exploitation and rivalry between nations, on the subordination of the free conscience to the Machine-State. The peoples, resigned or sceptical, would not have seen this with the tragical clearness in which it now appears, without the painful disturbance of the war. I do not bless this pain; leave that to the bigots of our old religions! We do not love sorrow and we all want happiness, but if sorrow must come, at least let it be of some use! Do not let your sufferings add to those of others. You must not give way. You are taught in the army that when the order to advance is once given in a battle it is more dangerous to fall back than to go on; so do not look back; leave your ruins behind you, and march on towards the new world.”
 
 ===Chinese===
-「你们的苦难没有白受，」他说。「不错，它们是一个残酷的错误的果实；但错误本身也不见得全部落空。今日这一鞭，是几个世纪以来蹂躏欧洲的诸恶的总爆发：骄傲与贪婪。它由无数没有良心的国家组成，加上资本主义的痼疾，已变成一部叫作「文明」的怪物机器，充满不宽容、伪善和暴力。一切都在崩解；一切都要从头做起；这是极其艰巨的任务，但不要说什么沮丧——交给一代人的差事，从来没有比这更伟大的。战壕的火焰、熏瞎你们眼睛的毒气，来自后方的煽动家的，同来自敌人的一样多；你们必须奋力看清楚，看清楚真正的战斗在哪里。它不是针对一个民族，而是针对一个病态的社会——它建立在剥削与民族对立之上，建立在自由良心对机器国家的俯首之上。各民族，无论逆来顺受的还是怀疑一切的，若没有战争这场惨痛的震荡，本不会以如今这种悲惨的清晰看到这一切。我并不为这痛苦祝祷；这种事留给旧宗教的善男信女吧！我们不爱苦难，我们都要求幸福；可苦难若是非来不可，至少让它有点用处！不要让你们的苦难再添到别人的苦难上去。你们不可退让。军队里教过你们：战斗中前进的命令一经下达，后退比前进更危险；所以不要回头；把废墟留在身后，向着新世界进军吧。」
+「你们的苦难没有白受，」他说。「不错，它们是一个残酷的错误的果实；但错误本身也不见得全部落空。今日这一鞭，是几个世纪以来蹂躏欧洲的诸恶的总爆发：骄傲与贪婪。它由无数没有良心的国家组成，加上资本主义的痼疾，已变成一部叫作『文明』的怪物机器，充满不宽容、伪善和暴力。一切都在崩解；一切都要从头做起；这是极其艰巨的任务，但不要说什么沮丧——交给一代人的差事，从来没有比这更伟大的。战壕的火焰、熏瞎你们眼睛的毒气，来自后方的煽动家的，同来自敌人的一样多；你们必须奋力看清楚，看清楚真正的战斗在哪里。它不是针对一个民族，而是针对一个病态的社会——它建立在剥削与民族对立之上，建立在自由良心对机器国家的俯首之上。各民族，无论逆来顺受的还是怀疑一切的，若没有战争这场惨痛的震荡，本不会以如今这种悲惨的清晰看到这一切。我并不为这痛苦祝祷；这种事留给旧宗教的善男信女吧！我们不爱苦难，我们都要求幸福；可苦难若是非来不可，至少让它有点用处！不要让你们的苦难再添到别人的苦难上去。你们不可退让。军队里教过你们：战斗中前进的命令一经下达，后退比前进更危险；所以不要回头；把废墟留在身后，向着新世界进军吧。」
 
 ===Original===
 As he spoke the eyes of his young auditor seemed to say: “Tell me more, more yet, more even than hopes, give me certainties, tell of the victory which will come soon.”
@@ -256,7 +258,7 @@ No, it is their lack of faith in the altar on which this suffering was laid—(d
 Let us be brave enough to reject that in which we no longer believe. The trees drop their leaves in the autumn in order that they may put forth new leaves in the spring. Out of your past illusions, make fires as the peasants do with the fallen leaves; the fresh grass, the new faith, will grow all the more thickly, for it is there waiting. Nature does not die, it changes shape continually; like her, let us cast off the garment of the past.
 
 ===Chinese===
-最使它们作痛的是什么？是他们自己的苦难吗？
+最使他们作痛的是什么？是他们自己的苦难吗？
 
 不，是他们不再信奉那安放这苦难的祭坛——（人为所爱的女人牺牲，为孩子牺牲，他会后悔吗？）——这种怀疑毒害着他们，夺走了他们继续赶路的勇气，因为他们害怕走到尽头只找到绝望。所以人们才对你说：「千万别动摇祖国这个理想，正应该把它树立起来。」何等的嘲弄！仿佛失去的信仰能靠意志的力量恢复似的！我们在自欺；我们心底里明白这一点，而这明白杀死了勇气和欢乐。
 
@@ -302,7 +304,7 @@ Perhaps these mystical revolutionaries are forerunners of mutations that are bro
 
 他们会从极端的悲观骤然转到同样极端的乐观；气压计这般剧烈的摆荡，并不总与事态的进程相符。悲观容易解释，它的反面才更出奇，很难说清缘由。他们不过是一小撮毫无行动手段的人，每一天似乎都在戳穿他们的思想，可是世道越坏，他们反倒显得越是满足。他们的希望在最坏处——那是狂热的、受压迫的少数派特有的疯狂信念：敌基督将带回基督；旧秩序的罪恶把它拖到毁灭之时，新秩序便会升起；就连他们自己连同他们的梦也许会一齐被扫除，也不使他们不安。这些不肯调和的青年，最要紧的一桩心愿，就是阻止他们的梦想在旧秩序里部分地实现。全有或全无！想叫世界好一点是何等愚蠢；要就让它完美，要就让它完蛋。这是一种大翻覆、大革命的神秘主义，它缠住了那些最不虔诚的头脑；他们甚至比教会走得更远。愚妄的人类啊！永远信仰绝对，永远因此沉醉，也永远遭同样的灾难。永远为国与国的战争发狂，为阶级的战争发狂，为普遍的和平发狂。人类当初从创世的沸泥里探出鼻子的时候，似乎就中了一记日射病，从此没有痊愈，隔一阵子便旧病复发，谵妄一场。
 
-这些神秘的革命者，或许是种族里正在孕育的种种突变的先驱——这些突变也许要孕育几个世纪，也许永远不会爆发。因为在自然里，潜伏的可能有千百万种，而在分给我们人类的这段时间里实现的不过其一。也或许正是这种对「本可能如此、却终不会如此」的幽暗预感，有时使这一路神秘主义生出另一种形态，更罕见，也更悲壮——一种高涨的悲观主义，牺牲的危险的诱惑。我们见过多少这样的革命者，心里暗暗信着恶势力的不可抗拒，信着自己事业的必败，却仍为一个失败的事业心醉神迷——「……败者犹得加图之心」（sed victa Catoni）……满心指望为它而死，毁灭人或者被毁灭。被镇压的公社激起的许多渴望，并非盼望它的胜利，而是盼望一场同样的毁灭！——在最唯物的心里，也永远燃着那永恒之火的一点火星：那种屡遭打击、屡遭否定，却仍维持不灭的希望——但在一个更好的来世，为一切受压迫者留一座不朽的避难所。
+这些神秘的革命者，或许是种族里正在孕育的种种突变的先驱——这些突变也许要孕育几个世纪，也许永远不会爆发。因为在自然里，潜伏的可能有千百万种，而在分给我们人类的这段时间里实现的不过其一。也或许正是这种对「本可能如此、却终不会如此」的幽暗预感，有时使这一路神秘主义生出另一种形态，更罕见，也更悲壮——一种高涨的悲观主义，牺牲的危险的诱惑。我们见过多少这样的革命者，心里暗暗信着恶势力的不可抗拒，信着自己事业的必败，却仍为一个失败的事业心醉神迷——「……败者犹得加图之心」（sed victa Catoni）……满心指望为它而死，毁灭人或者被毁灭。被镇压的公社激起的许多渴望，并非盼望它的胜利，而是盼望一场同样的毁灭！——在最唯物的心里，也永远燃着那永恒之火的一点火星：那种屡遭打击、屡遭否定，却仍维持不灭的希望——在一个更好的来世，为一切受压迫者留一座不朽的避难所。
 
 ===Original===
 These young people welcomed Clerambault with great affection and esteem, hoping to make him one of themselves. Some of them read in his ideas a reflection of their own, while others saw in him just a sincere old bourgeois whose heart had been hitherto his only guide—a rather insufficient, though generous one. They hoped that he would let himself be taught by their science, and like them, would follow to their extreme limits the logical consequences of the principles laid down. Clerambault resisted feebly, for he knew that nothing can be done to convince a young man who has made himself part of a system. Discussion is hopeless at that age. Earlier there is some chance to act on him, when, as it were, the hermit-crab is looking for his shell; and later something may be done when the shell begins to wear and be uncomfortable; but when the coat is new, the only thing is to let him wear it while it fits him. If he grows, or shrinks, he will get another. We will force no one, but let no one try to put force on us!
@@ -396,7 +398,7 @@ It looked then as if the hour was at hand. A year before the end of the war in b
 
 然而在这上头过于信他，也不保险；这些平民性格里有的是叫人意外的地方，他们极易冲动，说变就变。有一天克莱朗博听见他同一位从前线休假回来的朋友拉尼奥（Lagneau）聊天；两人说，大兵们打算等战争一完——也许不等它完——就把一切砸个稀烂。法国下层的人常常很有魅力，你的想法还没来得及讲透，他已经一把抓住了；可是天哪！他忘得多快。他忘了人家说过什么，忘了自己答过什么，忘了见过什么、信过什么、要过什么；可是对他此刻说的、见的、想的，他永远拿得准。吉洛同拉尼奥谈天时说的道理，同他前一天对克莱朗博讲的恰好相反。变的还不仅是他的想法，显然是整个人的性子。这天早晨，他的行动欲、破坏欲还没有什么能满足得了的；第二天，他谈的却是做点小生意，有很多钱，吃最好的饭菜，养上一窝孩子，其余的都见鬼去！这些大兵虽然个个自称真诚的国际主义者，其中却少有人不曾保留法国人那点老偏见：自己的种族优于世界上其余的人，无论敌友；甚至在自己国内，也要高过外省人——若是巴黎人，就要高过法国其余各地。这观念在他们心里扎得牢牢的，他们还引以自夸，倒不是恶意的，只当笑话讲。像吉洛这样不叫苦、听话、随叫随到的人，完全干得出这样的事：发动一场革命，再把它拆掉，再发动一场，如此这般——特拉-拉-拉——直到一切翻了锅，自己甘心做碰巧上门的头一个冒险家的猎物。我们的政治老狐狸们心里透亮：扼杀一场革命的最好办法，就是瞅准时机，趁老百姓还在看热闹，让它自己烟消云散。
 
-那时看来，时辰像是到了。战争结束前一年，两个阵营里都有那么几个月、几个星期，殉难人民那无限的忍耐眼看就要到头；一声大喊已经涌到喉头：「够了。」破天荒第一次，到处都有一种受了血腥欺骗的印象。人民眼见几十亿几十亿的钱扔进战争，而战前，领袖们为社会福利多抠出几十万都要讨价还价——他们的义愤是不难理解的。有些数字比任何演讲更叫他们火上浇油。有人算过，杀死一个人要花 75,000 法郎；算下来一千万具尸体，同一笔钱本可以换来一千万个股东。最笨的人也看得出这宗财富的巨大价值，也看得出这场为了幻象而挥霍的可耻的、可耻的浪费。还有更卑贱的事：从欧洲这一头到那一头，有靠死亡养肥的寄生虫——发战争财的、扒死人东西的。
+那时看来，时辰像是到了。战争结束前一年，两个阵营里都有那么几个月、几个星期，殉难人民那无限的忍耐眼看就要到头；一声大喊已经涌到喉头：「够了。」破天荒第一次，到处都有一种受了血腥欺骗的印象。人民眼见几十亿几十亿的钱扔进战争，而战前，领袖们为社会福利多抠出几十万都要讨价还价——他们的义愤是不难理解的。有些数字比任何演讲更叫他们火上浇油。有人算过，杀死一个人要花 75,000 法郎；算下来一千万具尸体，同一笔钱本可以换来一千万个股东。最笨的人也看得出这宗财富的巨大价值，也看得出这场为了幻象而挥霍的可怕的、可耻的浪费。还有更卑贱的事：从欧洲这一头到那一头，有靠死亡养肥的寄生虫——发战争财的、扒死人东西的。
 
 ===Original===
 “Do not talk to us any more,” said these young men to themselves, “of the struggle of democracies against autocracies;—they are all tarred with the same brush. In all countries the war has pointed out the leaders to the vengeance of the people; that unworthy middle class, political, financial, intellectual, that in a single century of power has heaped on the world more exactions, crimes, ruins and follies, than kings and churches had inflicted in ten centuries.”
@@ -416,7 +418,7 @@ Repressed, like everyone else, Clerambault saw rebellion gathering around him. H
 
 锅大开了，猛烈地沸腾着；欧洲各国政府为了止沸，盖上锅盖，坐在盖上。当权的愚蠢阶级不断往火里添柴，却又惊讶于那吓人的锅响。这场元素的暴动，被归咎于几个自由言论者的险恶图谋，归咎于神秘的阴谋、敌人的金钱、和平主义者；他们谁也没有看见——连小孩子都会明白——要想防止爆炸，头一件事就是熄火。这一切政权奉的神明就是暴力；任凭它们叫什么名目，帝国也好，共和国也好，那总是一只铁拳：蒙着面纱，戴着手套，却坚硬而自信。它也像涨潮一般，成了被压迫者的法则，成了两种相反的压力之间一场黑暗的角力。金属磨薄了的地方——俄国率先——锅炉炸开了。盖子有裂缝的地方——如在中立国——嘶嘶的蒸汽往外直冒；而在交战各国，靠压迫按下去的，是一片骗人的平静。这平静令压迫者安心：他们的武装对付敌人也好，对付本国公民也好，是一视同仁的。战争这台机器两头都开得动，盖子坚固，用上好的钢打成，螺丝拧得死死的；至少那盖子是掀不开的——不错，可要是整台机器一齐炸上天呢！
 
-克莱朗博同大家一样受着压制，眼看着叛乱在四周聚拢。他理解它，认为它不可避免；但这并不是爱上它的理由。他不信什么「*Amor Fati*」（爱命运）。理解就够了；暴君无权要求别人的爱。
+克莱朗博同大家一样受着压制，眼看着叛乱在四周聚拢。他理解它，认为它不可避免；但这并不是爱上它的理由。他不信什么「爱命运」（*Amor Fati*）。理解就够了；暴君无权要求别人的爱。
 
 ===Original===
 Clerambault’s young friends were not sparing of their ideas, and it surprised them to see how little warmth he showed towards the new idol from the North: the rule of the proletariat. They had no timorous scruples or half-measures, they meant to make the world happy in their way—perhaps not in its own. At one stroke they decreed the suppression of all liberties in opposition to theirs; the fallen middle classes were not to be allowed to meet, or to vote, or to have the freedom of the press.
@@ -430,7 +432,7 @@ Clerambault’s young friends were not sparing of their ideas, and it surprised 
 Of course they all protested indignantly against this comparison; in their eyes war and those who waged it were equally infamous.
 
 ===Chinese===
-克莱朗博的青年朋友们毫不吝惜他们的主张，见他对比方来的新偶像——无产阶级的统治——如此缺乏热忱，都觉得诧异。他们没有畏怯的顾忌，也不搞折中；他们决意照他们的方式叫世界幸福——也许不照世界自己的方式。他们大笔一挥，下令取缔一切同他们对立的自由：垮台的中产阶级将不许集会，不许投票，也不许享有出版自由。
+克莱朗博的青年朋友们毫不吝惜他们的主张，见他对北方来的新偶像——无产阶级的统治——如此缺乏热忱，都觉得诧异。他们没有畏怯的顾忌，也不搞折中；他们决意照他们的方式叫世界幸福——也许不照世界自己的方式。他们大笔一挥，下令取缔一切同他们对立的自由：垮台的中产阶级将不许集会，不许投票，也不许享有出版自由。
 
 「这固然不错，」克莱朗博说，「可是照此下去，他们自己就会变成新的无产者，暴政不过挪个座位罢了。」
 
@@ -656,7 +658,7 @@ Clerambault reflected: “The rarest thing is to find honest people who want to 
 This intolerance made him feel that he could never attach himself to any party, no matter what it was. Between the two sides, war or revolution, he could frankly state his preference for one, revolution. For it alone offered some hope for the future, which the war could only destroy. But to prefer a party does not mean that you yield to it all independence of thought. It is the error and abuse of democracies that they wish that all should have the same duties, and impose the same tasks on all; but in an advancing community there are multiple tasks. While the main body fights to gain an immediate advantage in progress, there are others who should maintain eternal values far above the victors of tomorrow or yesterday and which are beyond all the rest and throw light on the way above the smoke of battle. Clerambault had allowed himself to be too long blinded by this smoke; he could not plunge into a fresh fight; but in this shortsighted world it is an impropriety, almost a fault to see more clearly than your neighbours.
 
 ===Chinese===
-可是，团结既不是这一方要压倒那一方，也不是这一方甘愿受压倒。然而这恰恰是这些青年革命家所想、而且带着一股古怪的任性固执坚持的。他们拿一条原则抢白克莱朗博：智慧应当为无产阶级服务……「*Dienen, dienen*……」（服侍啊，服侍……）这甚至也是高傲的瓦格纳临终的话。不止一个落难的高贵灵魂说过同样的话；他们既然不能称王称霸，就甘愿服役。
+可是，团结既不是这一方要压倒那一方，也不是这一方甘愿受压倒。然而这恰恰是这些青年革命家所想、而且带着一股古怪的任性固执坚持的。他们拿一条原则抢白克莱朗博：智慧应当为无产阶级服务……「服侍，服侍……」（*Dienen, dienen*……）这甚至也是高傲的瓦格纳临终的话。不止一个落难的高贵灵魂说过同样的话；他们既然不能称王称霸，就甘愿服役。
 
 克莱朗博思量道：「最难得的，是找到愿意同我平等相待的正直人；可倘若必须挑选，暴政对暴政，我宁要那把伊索和爱比克泰德的身体贬为奴隶、却任他们头脑自由的暴政，也不要那只许诺物质自由、却奴役灵魂的暴政。」
 

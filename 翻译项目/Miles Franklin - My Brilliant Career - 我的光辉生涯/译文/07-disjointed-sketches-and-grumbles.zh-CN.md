@@ -133,7 +133,7 @@ The inspector drew back in consternation.
 ===Original===
 At this juncture they went outside together. What happened there we never knew. That is all we heard of the matter except the numerous garbled accounts which were carried home that afternoon.
 ===Chinese===
-正当这当日，两人一道到外头去了。那边发生了什么，我们永远无从知晓。这桩事情我们听到的也就到此为止，除了那天下午被孩子们捎回家来的、七拐八绕走了样的种种传闻。
+正当这当口，两人一道到外头去了。那边发生了什么，我们永远无从知晓。这桩事情我们听到的也就到此为止，除了那天下午被孩子们捎回家来的、七拐八绕走了样的种种传闻。
 
 
 ### A Drought Idyll / 旱灾牧歌
@@ -176,7 +176,7 @@ Weariness! Weariness!
 ===Original===
 A few light wind-smitten clouds made wan streaks across the white sky, haggard with the fierce relentless glare of the afternoon sun. Weariness was written across my mother’s delicate careworn features, and found expression in my father’s knitted brows and dusty face. Blackshaw was weary, and said so, as he wiped the dust, made mud with perspiration, off his cheeks. I was weary﻿—my limbs ached with the heat and work. The poor beast stretched at our feet was weary. All nature was weary, and seemed to sing a dirge to that effect in the furnace-breath wind which roared among the trees on the low ranges at our back and smote the parched and thirsty ground. All were weary, all but the sun. He seemed to glory in his power, relentless and untiring, as he swung boldly in the sky, triumphantly leering down upon his helpless victims.
 ===Chinese===
-几片被风撕打的薄云，在惨白的天上抹出恹恹的痕，那下午毒烈无情、把天烤得形容枯槁的强光。疲乏写在我母亲那纤秀忧劳的面容上，也显在我父亲紧锁的眉头和蒙尘的脸上。布莱克肖乏了，嘴上也这么说，一面抹去脸上的尘土——那尘土和汗水已搅成了泥。我也乏了——热和劳作使我四肢酸痛。摊在我们脚边的可怜畜生也乏了。整个大自然都乏了，仿佛正借着那风声唱一支述说疲乏的挽歌——炉息般的热风在我们背后低冈的树丛间呼啸，抽打着焦干渴极的地面。万物都乏了，唯独太阳不乏。它似乎正为自己的威力扬扬得意，无情而不倦，大剌剌地高悬在天，一脸得胜的斜睨，俯视着它那些无路可逃的祭品。
+几片被风撕打的薄云，在被午后毒烈无情的强光烤得形容枯槁的惨白天穹上抹出恹恹的痕。疲乏写在我母亲那纤秀忧劳的面容上，也显在我父亲紧锁的眉头和蒙尘的脸上。布莱克肖乏了，嘴上也这么说，一面抹去脸上的尘土——那尘土和汗水已搅成了泥。我也乏了——热和劳作使我四肢酸痛。摊在我们脚边的可怜畜生也乏了。整个大自然都乏了，仿佛正借着那风声唱一支述说疲乏的挽歌——炉息般的热风在我们背后低冈的树丛间呼啸，抽打着焦干渴极的地面。万物都乏了，唯独太阳不乏。它似乎正为自己的威力扬扬得意，无情而不倦，大剌剌地高悬在天，一脸得胜的斜睨，俯视着它那些无路可逃的祭品。
 
 ===Original===
 Weariness! Weariness!

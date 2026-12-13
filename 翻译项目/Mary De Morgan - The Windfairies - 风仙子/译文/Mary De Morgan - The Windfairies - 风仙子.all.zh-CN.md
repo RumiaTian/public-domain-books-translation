@@ -30,7 +30,7 @@ There was once a windmill which stood on the downs by the sea, far from any town
 “I will not cry one bit,” said Lucilla, and she sprang up, and held out her arms.
 
 ===Chinese===
-“我们吹动风儿，扫过大地。我们许多聚在一起，就能刮起一场大飓风，吓得凡人心惊胆战。替你们推动磨盘的，正是我们；海上那些小小的浪花，也是我们造出来的。瞧，要是你肯跟我们走，我们就带你到你们磨车的一块翼板上去兜一圈。当然啦，前提是你得胆子大，不许哭。”
+“我们吹动风儿，扫过大地。我们许多聚在一起，就能刮起一场大飓风，吓得凡人心惊胆战。替你们推动磨盘的，正是我们；海上那些小小的浪花，也是我们造出来的。瞧，要是你肯跟我们走，我们就带你到你们风车的一块翼板上去兜一圈。当然啦，前提是你得胆子大，不许哭。”
 
 “我一点儿也不哭，”露西娅说着一跃而起，张开了双臂。
 
@@ -100,7 +100,7 @@ When the miller came up to her, he was angry with her for being out on the grass
 Years passed, and Lucilla never saw the windfairies again, though she watched for them every night. She grew up to be a beautiful young woman, and her father was very proud of her. She was as tall and as lithe as a willow wand, and when she ran or danced it seemed as if she were as light as a feather blown in the wind. There were few people to see her, or tell her she was beautiful, for save the fisher folk who lived in little cottages on the beach, scarce anybody came to the downs. But all who saw her admired her beauty, and most of all her wonderful dancing. Sometimes she would go out on the downs, and dance and run there by herself, and her father would look at her and say: “Heaven help the maid! I don’t know whom she has learned it from, but I have never seen a dancer who can come nigh her.” Then sometimes she would go down to the seashore, and this she loved to do best of all, and there she would dance with the waves, and move with them as they slid up to her feet and drew back, and to those who watched, it seemed as if she and they were one together.
 
 ===Chinese===
-一年年过去，露西娅再没见过风仙子，尽管她夜夜守望着。她长成了美丽的少妇，父亲为她深感骄傲。她身量高挑，腰肢柔软如柳条，跑起来、跳起来，仿佛一根迎风飘舞的羽毛。能看到她的人很少，能夸她美貌的人更少，因为除了住在海滩小屋里的渔家，几乎没有人到丘原来。但凡见过她的，无不赞叹她的美貌，更赞叹她妙不可言的舞姿。有时她会到丘原上去，独自又跳又舞，父亲望着她便说：“上天保佑这丫头！不知道她这是跟谁学的，反正跳得能同她比肩的人，我还没见过呢。”有时她又下到海边去——这是她最最爱做的事——在浪花间起舞，随着涌到脚边又退去的海浪一同起伏；在旁观的人眼里，她和海浪简直融为了一体。
+一年年过去，露西娅再没见过风仙子，尽管她夜夜守望着。她长成了美丽的少女，父亲为她深感骄傲。她身量高挑，腰肢柔软如柳条，跑起来、跳起来，仿佛一根迎风飘舞的羽毛。能看到她的人很少，能夸她美貌的人更少，因为除了住在海滩小屋里的渔家，几乎没有人到丘原来。但凡见过她的，无不赞叹她的美貌，更赞叹她妙不可言的舞姿。有时她会到丘原上去，独自又跳又舞，父亲望着她便说：“上天保佑这丫头！不知道她这是跟谁学的，反正跳得能同她比肩的人，我还没见过呢。”有时她又下到海边去——这是她最最爱做的事——在浪花间起舞，随着涌到脚边又退去的海浪一同起伏；在旁观的人眼里，她和海浪简直融为了一体。
 
 ===Original===
 The time came when her father wished her to be married, and among the young fishermen and the country folk who came to the mill from the farms across the country, she had suitors enough, but always she said when a young man came to woo her, “First let me see how you can dance, for as dancing is the thing I love best in the world, it would be a pity that I and my husband should not be able to dance together,” and as none of them could dance as she did, she sent them all away, saying she would wait for a husband till she could find a man who could dance to her liking.
@@ -260,7 +260,7 @@ Meantime Lucilla went back to her little house, and wept bitterly. “Would that
 Next evening Lucilla went again before the King, and he said to her, “Well, now will you tell us what we asked you last night, so that we may send for your teachers, and have others taught to dance as you do?”
 
 ===Chinese===
-第二天晚上，露西娅又被带到国王面前，国王对她说：“怎么样，昨夜问你的话，如今肯说了么？我们也好运你的师傅来，教旁人跳得同你一样。”
+第二天晚上，露西娅又被带到国王面前，国王对她说：“怎么样，昨夜问你的话，如今肯说了么？我们也好请你的师傅来，教旁人跳得同你一样。”
 
 ===Original===
 “My gracious liege,” answered Lucilla, “I can tell you nothing that I have not told you before. Since I was a child I have danced as I dance now, and I watched the sails of my father’s windmill, and I danced in time to the waves, and perhaps that is what taught me to keep time and step so well. I was dancing by the seashore when the travellers who brought me here found me, and they promised me a bag of gold to take home to my husband if I would come and dance at your Majesty’s court; and now you have seen me dance, and I have done all I can do, so I entreat you to give me the bag of gold, and let me go home again.”
@@ -380,7 +380,7 @@ Then the executioner lifted the axe in the air, but before it fell, there came a
 Then Lucilla lifted her head and looked out to sea, and saw the big ship coming in, and she heard the sailors cry, “Heyday, these poor folk are in a sad plight, we had better go and help them,” and they all trooped up into the marketplace, and the wind troubled them no more than it had troubled their ship. But when Lucilla looked at them, the first whom she saw was her husband, and she gave a great cry, and held out her arms, and called out, “Now, dear windfairies, do I indeed know that you have kept faith with me, and saved me in my direst hour of need.”
 
 ===Chinese===
-露西娅抬起头来，望向大海，看见那条大船正驶进来。她听见水手们喊：“嘿，这些可怜人遭了大难，咱们快去帮他们一把！”他们成群结队走上集市广场，风搅扰他们，不比搅扰他们的船更多。露西娅望过去，头一个看见的，正是她的丈夫。她大叫一声，张开双臂，呼喊道：“亲爱的风仙子，如今我真真切切知道，你们守信于我，在我最危难的时辰救了我！”
+露西娅抬起头来，望向大海，看见那条大船正驶进来。她听见水手们喊：“嘿，这些可怜人遭了大难，咱们快去帮他们一把！”他们成群结队走上集市广场，风对他们并无妨碍，正如对他们的船一样。露西娅望过去，头一个看见的，正是她的丈夫。她大叫一声，张开双臂，呼喊道：“亲爱的风仙子，如今我真真切切知道，你们守信于我，在我最危难的时辰救了我！”
 
 ===Original===
 Then she told her husband all that had happened, and showed him the bag of gold, and prayed him take her back to her little cottage and her babies by the sea; and she knew that it was the windfairies that had brought her husband to her, for he told her that whatever way they steered the ship it would only take one course, and the wind had blown it without their guidance straight to the town where she was to be killed.
@@ -610,7 +610,7 @@ On went Kesta in high good-humour. “Now am I indeed doing well,” said she; �
 “Indeed,” said the Duke, “I should not have thought you so very pretty, but if what you say is true you must be. I’m not sure if it would not suit me to marry you myself; but mind, I shall be exceedingly angry if I find you have not told me the truth, and they did not want to marry you. Of course you would be delighted to marry me and be the Duchess?”
 
 ===Chinese===
-“说来，”公爵道，“我本不觉得你有那么漂亮，可你若说的属实，那你必定是的。说不定由我亲自娶你，倒正合适；不过你听着，倘若我发现你没用真话、他们并不想娶你，我可要大发雷霆的。嫁给我做公爵夫人（Duchess），你自然求之不得吧？”
+“说来，”公爵道，“我本不觉得你有那么漂亮，可你若说的属实，那你必定是的。说不定由我亲自娶你，倒正合适；不过你听着，倘若我发现你没说真话、他们并不想娶你，我可要大发雷霆的。嫁给我做公爵夫人（Duchess），你自然求之不得吧？”
 
 ===Original===
 “Aye, that I should,” cried Kesta, and she grinned with delight.
@@ -850,7 +850,7 @@ Away flew Kesta again, and after her came all the crowd in a long line. “How u
 “Is that you, Kesta?” cried Adam, coming to meet her, and kissing her. “I’m glad to see you, but why are you so hot?”
 
 ===Chinese===
-“是你吗，凯斯塔？”亚当喊着迎上来，吻了她。“见到你真高兴，可你怎么浑身这么烫？”
+“是你吗，凯斯塔？”亚当喊着迎上来，吻了她。“见到你真高兴，可你怎么这么热？”
 
 ===Original===
 “It is the sun, it was so strong,” said Kesta.
@@ -1036,7 +1036,7 @@ Presently the sun went down and the moon rose, then the west wind began to blow 
 ===Chinese===
 “我该往哪儿走？它在哪里？”云朵恳求道。
 
-“我知道，我带你径直到它那儿去。”西风说，“是北风告诉我的。今天我从树旁吹过，它正蔫蔫地垂着；可我一告诉它你已升上天空、正在寻它，它便振作起来，竭力抬起枝条。他们把它栽在一座大花园里，四周围着栏杆，谁也不许碰它；还有一位园丁，什么别的事都不做，专司照料它。人们从远近各地赶来看它，因为它太稀罕了，世上只又寻得出一两棵同类的树。可它一心只想回到荒野去，俯身向着你的怀抱，在你的水里照见自己的脸。”
+“我知道，我带你径直到它那儿去。”西风说，“是北风告诉我的。今天我从树旁吹过，它正蔫蔫地垂着；可我一告诉它你已升上天空、正在寻它，它便振作起来，竭力抬起枝条。他们把它栽在一座大花园里，四周围着栏杆，谁也不许碰它；还有一位园丁，什么别的事都不做，专司照料它。人们从远近各地赶来看它，因为它太稀罕了，世上只又寻得出一两棵同类的树。可它一心只想回到荒野去，俯身向着你，在你的水里照见自己的脸。”
 
 ===Original===
 “Make haste, then,” cried the cloud, “lest before I reach it I fall to pieces with joy at the thought of seeing it.”
@@ -1212,7 +1212,7 @@ All the day Nanina wandered about and cried, but no sheep were to be found. At l
 “Hurt me as you please,” cried Nanina, “and I shan’t mind. If only I can get back my sheep I will bear any pain.” So she knelt beneath the tree, and dug a deep hole in the ground among its roots, and then she placed her feet among the loose earth, and she felt something moving near them which tightened around and drew them far down into the ground, and held them as if they were bound with cords. She saw the lights in the windows of the palace, and the door opened. “Hold me, hold me fast,” she cried, “for when I hear the music I shall begin to dance.” The tree said nothing, but she felt its roots tightening so that she could not move. The door of the palace opened as before, and the beautiful shepherd, followed by his goats and her sheep, came out, and she heard once more the sound of the wonderful pipe, and he danced straight up to the tree beneath which she stood, and held out his hand to her. Nanina felt as if her feet were beginning to move under the earth, but the roots of the tree held them so firmly that she could not stir one inch. Still the shepherd danced before her, and as she saw him springing in front, with the flocks behind him following him, she grew quite wild to dance, and tried her hardest to break her feet free from the roots which held them, but in vain, though she almost screamed with the pain they cost her. For hours the shepherd danced in front of her, till, as before, the pipe sounded forth one long note, and he disappeared, but this time not all the flock went with him, for beside her was left one of her own little lambs, and when she saw it she cried for joy. She felt the roots releasing their hold of her feet, and she drew them out of the earth, and they were all blue and bruised where they had been held. She drove home the lamb and fastened it into the sheep-pen, but her feet were so stiff and swelled that she limped as she walked. Next night she went back to the beech tree, and again slipped her feet into its roots, and felt them twist around them; but this time the poor feet were so sore that she cried when they touched them. Again the fairy appeared, and again she heard the pipe, and her longing to dance was worse than ever, but the roots clutched her and would not let her stir. When the pipe ceased and the fairy disappeared, another of her lambs was left with her, and she drove it home as she had done the first, but she had to go very slowly on account of her crushed feet.
 
 ===Chinese===
-“你要怎么疼我都可以，”纳尼娜喊道，“我不怕。只要能找回我的羊，多疼我都受得住。”于是她跪在树下，在树根间挖了一个深坑，把双脚埋进松土里。她觉得脚边有什么东西在动，随即缠了上来，把她的脚紧紧箍住，直往地底下拽，就像被绳索捆住一般。她望见宫殿的窗口亮起了灯，大门开了。“抱住我，紧紧抱住我，”她喊道，“我一听见那音乐就要跳舞了。”树一言不发，只觉得树根越收越紧，叫她动弹不得。宫殿的门像先前一样开了，俊美的牧羊少年领着他的山羊和她的羊群走了出来，她又听见了那支奇妙的笛声。少年径直舞到她所站的树下，向她伸出手来。纳尼娜觉得双脚仿佛要在土里动起来，可树根把它们攥得那么紧，她连一寸也挪不动。少年还在她面前跳着，她望着他在前头腾跃，羊群在后面紧紧相随，心里的舞兴越发狂热，拼尽全力想把脚从树根里挣脱出来，却是徒然，疼得她几乎叫出声来。少年在她面前一连跳了好几个钟头，直到笛子像先前那样吹出一个悠长的音，他便隐去了。可这一次，羊群并没有全跟着他走——她身边留下了一只她自己的小羊羔，她一见便喜极而泣。她觉得树根渐渐松开了她的脚，她把脚从土里拔出来，被攥过的地方又青又紫，满是淤伤。她把羊羔赶回家关进羊圈，可她的脚又僵又肿，走起路来一瘸一拐。第二天夜里，她又回到山毛榉树下，把脚重新伸进树根间，觉出树根缠绕上来；可这一回，那双可怜的脚已经疼得一碰便疼得她直哭。仙子又出现了，她又听见了笛声，想跳舞的念头比以往任何时候都强烈，可树根死死攥住她，不许她动弹半分。笛声一停，仙子隐去，又一只羊羔留在了她身边。她像头一回那样把它赶回家去，只是双脚被夹得厉害，只能走得极慢极慢。
+“你要怎么疼我都可以，”纳尼娜喊道，“我不怕。只要能找回我的羊，多疼我都受得住。”于是她跪在树下，在树根间挖了一个深坑，把双脚埋进松土里。她觉得脚边有什么东西在动，随即缠了上来，把她的脚紧紧箍住，直往地底下拽，就像被绳索捆住一般。她望见宫殿的窗口亮起了灯，大门开了。“抱住我，紧紧抱住我，”她喊道，“我一听见那音乐就要跳舞了。”树一言不发，只觉得树根越收越紧，叫她动弹不得。宫殿的门像先前一样开了，俊美的牧羊少年领着他的山羊和她的羊群走了出来，她又听见了那支奇妙的笛声。少年径直舞到她所站的树下，向她伸出手来。纳尼娜觉得双脚仿佛要在土里动起来，可树根把它们攥得那么紧，她连一寸也挪不动。少年还在她面前跳着，她望着他在前头腾跃，羊群在后面紧紧相随，心里的舞兴越发狂热，拼尽全力想把脚从树根里挣脱出来，却是徒然，疼得她几乎叫出声来。少年在她面前一连跳了好几个钟头，直到笛子像先前那样吹出一个悠长的音，他便隐去了。可这一次，羊群并没有全跟着他走——她身边留下了一只她自己的小羊羔，她一见便喜极而泣。她觉得树根渐渐松开了她的脚，她把脚从土里拔出来，被攥过的地方又青又紫，满是淤伤。她把羊羔赶回家关进羊圈，可她的脚又僵又肿，走起路来一瘸一拐。第二天夜里，她又回到山毛榉树下，把脚重新伸进树根间，觉出树根缠绕上来；可这一回，那双可怜的脚已经酸痛不堪，一碰便疼得她直哭。仙子又出现了，她又听见了笛声，想跳舞的念头比以往任何时候都强烈，可树根死死攥住她，不许她动弹半分。笛声一停，仙子隐去，又一只羊羔留在了她身边。她像头一回那样把它赶回家去，只是双脚被夹得厉害，只能走得极慢极慢。
 
 ===Original===
 The same thing happened the next night and the next, till all the flock had returned save one, and Nanina’s feet were so bad that she could scarcely hobble, for they were crushed and bleeding, and she wondered whether she would walk lame all the days of her life.
@@ -1278,7 +1278,7 @@ In a little village there lived a young potter, who made his living by making al
 “But I fancy many others can do your work as well, or better than you,” answered the gipsy. “What can your cups do when they are finished? I don’t hear you say anything to them, so I should think they would be stupid cups—only fit to drink out of.”
 
 ===Chinese===
-“可我瞧许多人都能把你这活计做得一样好，兴许比你还强呢，”吉普赛女郎答道，“你这些杯子做好了又能干什么？我没听见你对它们说过一句活，看来准是些呆杯子——只配拿来喝水。”
+“可我瞧许多人都能把你这活计做得一样好，兴许比你还强呢，”吉普赛女郎答道，“你这些杯子做好了又能干什么？我没听见你对它们说过一句话，看来准是些呆杯子——只配拿来喝水。”
 
 ===Original===
 “And what else should they be for?” asked the potter angrily. “What do you mean by saying that you don’t hear me saying anything to my cups? I don’t think you know what you are talking about. It is nonsense, and you are talking nonsense.”
@@ -1440,7 +1440,7 @@ Then the gipsy man said, “But your dress is plain, and your rooms are bare; no
 “No, but I don’t want them,” said the potter’s wife smiling. “My husband works very hard, and he gives me all he can, and I am quite content with it.”
 
 ===Chinese===
-“不，我不稀罕那些，”陶工之妻微笑着说，“我丈夫干活很卖力，能把给的都给了我，我很知足了。”
+“不，我不稀罕那些，”陶工之妻微笑着说，“我丈夫干活很卖力，能给的都给了我，我很知足了。”
 
 ===Original===
 “And you say he is a potter; then what sort of things does he make?” asked the gipsy man as he cast his eyes about the room, and they lit upon the little brown jug standing upon the shelf. “And did he make the little bowl there?”
@@ -1602,7 +1602,7 @@ The winter set in very cold and hard, and the potter’s wife felt very sad. “
 The snow was lying heavily upon the ground, as the potter’s wife stood by the window looking at her cloth, when there crawled up outside the window a poor gipsy woman leading a little boy by the hand. She had big black eyes and a brown face, but her cheeks were so thin that the colour scarcely showed in them, and the potter himself would have had much ado to recognize her as the gipsy girl who made the cup years before; and her clothes all hung upon her in rags, and her little boy was crying bitterly with the cold. She knocked against the window with her poor thin hands. “Take me in,” she cried, “and have pity on me, for I can go no further.” Then the potter’s wife opened the door, and the gipsy woman entered the room with her little boy by her side, and crouched by the fire.
 
 ===Chinese===
-地上积着厚厚的雪。陶工之妻正站在窗前看她的布，窗外爬来一个可怜的吉普赛女人，手里牵着一个小男孩。她长着黑色的大眼睛、棕色的脸，可两颊瘦得几乎看不出血色，就连陶工本人也得费好大的劲，才认得出她就是多年前做那只杯子的吉普赛女郎；她的衣裳破破烂烂挂在身上，小男孩冻得直哭。她用那双瘦骨嶙峋的手敲着窗。“让我进去吧，”她喊道，“可怜可怜我，我再也走不动了。”于是陶工之妻开了门，吉普赛女人牵着小男孩走进屋，蜷在炉火边。
+地上积着厚厚的雪。陶工之妻正站在窗前看她的布，窗外爬来一个可怜的吉普赛女郎，手里牵着一个小男孩。她长着黑色的大眼睛、棕色的脸，可两颊瘦得几乎看不出血色，就连陶工本人也得费好大的劲，才认得出她就是多年前做那只杯子的吉普赛女郎；她的衣裳破破烂烂挂在身上，小男孩冻得直哭。她用那双瘦骨嶙峋的手敲着窗。“让我进去吧，”她喊道，“可怜可怜我，我再也走不动了。”于是陶工之妻开了门，吉普赛女郎牵着小男孩走进屋，蜷在炉火边。
 
 ===Original===
 “Where is the potter who lived here?” said the gipsy. “It is long years ago since I saw him, and now I have come back to pray that he would give me food, for I am starving.”
@@ -1650,7 +1650,7 @@ The potter’s wife stared with astonishment. “How did you know I had a little
 Then the gipsy woman raised her head, and her eyes looked blacker and her cheeks blacker.
 
 ===Chinese===
-吉普赛女人抬起头来，眼睛显得更黑，脸颊也更暗了。
+吉普赛女郎抬起头来，眼睛显得更黑，脸颊也更暗了。
 
 ===Original===
 “And what was the gipsy man like?” she cried. “Had you drunk from the cup before? Can you remember?”
@@ -1674,7 +1674,7 @@ Then the gipsy cried out aloud, and said something in a language which the woman
 “I think it was my husband,” she said. “Alack a day! tomorrow night I shall die, and who will take care of my little boy, and see that he does not starve? for his father would beat and ill-treat him if he found him.” Then the potter’s wife kneeled down beside the gipsy woman, and kissed her on the forehead.
 
 ===Chinese===
-“我想那准是我丈夫，”她说，“天哪！明天夜里我就要死了，谁来照看我的小男孩，别让他饿死呢？他爹要是找着他，是要打他、糟践他的。”于是陶工之妻跪在吉普赛女人身边，吻了吻她的额头。
+“我想那准是我丈夫，”她说，“天哪！明天夜里我就要死了，谁来照看我的小男孩，别让他饿死呢？他爹要是找着他，是要打他、糟践他的。”于是陶工之妻跪在吉普赛女郎身边，吻了吻她的额头。
 
 ===Original===
 “Be at peace,” she said. “If it be that you must die, die with a quiet heart, for I will keep your little boy. What is enough for two is enough for three, and he shall call my little girl sister and me mother.”
@@ -1698,13 +1698,13 @@ Then the potter’s wife began to cry. “Be at peace,” she said, “for I hav
 Then again the gipsy woman cried out words that the potter’s wife did not understand, and again she beat her breast and lamented. But as evening drew nigh she turned to the potter’s wife, and told her all the truth about the charms in the cup, and wept for the evil she had done her, who was so good and kind.
 
 ===Chinese===
-吉普赛女人又喊出一些陶工之妻听不懂的话，捶着胸口哀叹。可是天色将晚时，她转向陶工之妻，把杯中咒语的真相原原本本告诉了她，为自己带给这个善良仁厚的好人的祸害，哭了。
+吉普赛女郎又喊出一些陶工之妻听不懂的话，捶着胸口哀叹。可是天色将晚时，她转向陶工之妻，把杯中咒语的真相原原本本告诉了她，为自己带给这个善良仁厚的好人的祸害，哭了。
 
 ===Original===
 The potter’s wife sat by her all that day, and into the dark hours of the night, but when it was drawing nigh to twelve o’clock the gipsy woman sat up, and stretched out her arms. “The wheel,” she cried, “bring me your husband’s wheel, and give me a piece of clay, that while there is yet time I may throw my last cup, and you may drink from it before the dawn and undo the harm I have worked.”
 
 ===Chinese===
-陶工之妻在她身边守了一整天，一直守到夜深。快到十二点时，吉普赛女人坐起身，伸出双臂。“陶轮，”她喊道，“把你丈夫的陶轮给我搬来，再给我一块黏土，趁还有工夫，让我拉我最后一只杯子；天亮前你可以用它喝，把我造下的孽解掉。”
+陶工之妻在她身边守了一整天，一直守到夜深。快到十二点时，吉普赛女郎坐起身，伸出双臂。“陶轮，”她喊道，“把你丈夫的陶轮给我搬来，再给我一块黏土，趁还有工夫，让我拉我最后一只杯子；天亮前你可以用它喝，把我造下的孽解掉。”
 
 ===Original===
 The potter’s wife wondered much, but she feared to disobey her, and she went out into her husband’s workshop, and she brought in his wheel and a piece of clay which stood there, and placed them beside the gipsy. The gipsy was so weak that she could scarcely sit up, but when she saw the wheel she staggered to her feet, and took the clay in her thin little brown hands, and moulded it as she had done years before; and then she set it on the wheel, and set the wheel spinning, and formed it into a little brown bowl, and bent her head over it, and whispered into it.
@@ -1722,13 +1722,13 @@ The potter’s wife wondered much, but she feared to disobey her, and she went o
 The potter’s wife poured some water into the little clay cup, and stooped her face and drank it, that the woman might be content, and when she had done so, the gipsy folded her hands and lay back and died. But when she had tasted the water out of the wet clay, the potter’s wife thought of her husband, and she called his name, and cried to him to come and help her with the poor gipsy woman. And then she thought of how long it was since he had been with her, and she began to cry, and wept bitterly as she leant over the dead woman.
 
 ===Chinese===
-陶工之妻往那小小的泥杯里倒了些水，俯下脸去喝了，好叫那女人心安。她刚喝完，吉普赛女郎便合起双手，向后一仰，死了。可那湿泥杯里的水一沾唇，陶工之妻就想起了丈夫，她唤着他的名字，哭喊他回来帮着照应这可怜的吉普赛女人。接着她想到他离开她已这么久这么久，便哭了起来，伏在那死去的女人身上，悲悲切切地哭。
+陶工之妻往那小小的泥杯里倒了些水，俯下脸去喝了，好叫那女人心安。她刚喝完，吉普赛女郎便合起双手，向后一仰，死了。可那湿泥杯里的水一沾唇，陶工之妻就想起了丈夫，她唤着他的名字，哭喊他回来帮着照应这可怜的吉普赛女郎。接着她想到他离开她已这么久这么久，便哭了起来，伏在那死去的女人身上，悲悲切切地哭。
 
 ===Original===
 “Oh, where is he gone? why did I drive him from me?” she said. “Have I been mad? Truly the poor gipsy spoke rightly, that if a woman has a husband who loves her and works for her, she should cherish him with all her might. Alas, alas! and now my husband is out in the wide world, and I am alone here with no one to help me; until this poor woman told me, I never knew how wrong I was.” Then she looked at the gipsy woman lying in all her rags, and she remembered her promise to her, and she took the fine linen cloth in which was woven the gold heart and the gilt cup, and she clothed her in it as if she were a princess, and the next day the poor woman was buried, and no one knew from whence she came nor to whom she belonged.
 
 ===Chinese===
-“唉，他上哪儿去了？我怎么把他从我身边赶走的？”她说，“我是疯了吗？那可怜的吉普赛女人说得真对：女人若有爱她、为她操劳的丈夫，就该竭尽全力疼他。唉，唉！如今我丈夫在茫茫世界的外头，我一个人在这里，没人帮衬；若不是这可怜的女人告诉我，我永远不会知道自己错得多深。”随后她望着躺在破衣烂衫里的吉普赛女人，想起自己的许诺，便取来那块织着金心和描金杯子的细麻布，把她裹好，仿佛给她穿上了公主的衣裳。第二天，这可怜的女人下了葬，没有人知道她从哪里来，也没有人知道她是谁家的人。
+“唉，他上哪儿去了？我怎么把他从我身边赶走的？”她说，“我是疯了吗？那可怜的吉普赛女郎说得真对：女人若有爱她、为她操劳的丈夫，就该竭尽全力疼他。唉，唉！如今我丈夫在茫茫世界的外头，我一个人在这里，没人帮衬；若不是这可怜的女人告诉我，我永远不会知道自己错得多深。”随后她望着躺在破衣烂衫里的吉普赛女郎，想起自己的许诺，便取来那块织着金心和描金杯子的细麻布，把她裹好，仿佛给她穿上了公主的衣裳。第二天，这可怜的女人下了葬，没有人知道她从哪里来，也没有人知道她是谁家的人。
 ===Original===
 Then the potter’s wife sat down, and grieved bitterly, for she didn’t know what it would be best to do to find her husband again, and tell him that she loved him as at first. At first she thought she would go out and seek for him in the wide, wide world, but then she remembered how he bid her wait where she was till he came back, and she knew she ought to do what he had told her; but as now she had three to keep instead of two, she feared they would be very poor, and as she had buried the gipsy in the fine gold and white cloth woven with her hair, she had not got it to sell, and she had not any money left wherewith to buy more fine thread to weave. The gipsy’s little boy was a pretty boy, with dark eyes like his mother’s, and when she looked at him she said they would all three starve together, but she would keep him, as she had promised his mother, rather than turn him out into the cold streets. So she washed him, and mended his rags as best she might, and then she began to seek everywhere for something she might weave to sell, and keep them from starving. She wandered round the garden, and in and out of the house, and the gipsy boy, who was a clever, bright lad, went with her.
 
@@ -1751,7 +1751,7 @@ Then the potter’s wife sat down, and grieved bitterly, for she didn’t know w
 “I will go and get you something to weave,” said the boy, and he ran out into the road, and looked up and down it to see what would come past. Presently there came up a big cart laden with straw, and on the top of the cart lay one man, while another drove. The horses went slowly, and the gipsy boy followed them, and began to beg.
 
 ===Chinese===
-“我去给您找点能织的东西来，”少年说着跑到大路上，上下游张望，看有什么过来。不一会儿过来一辆装满稻草的大车，一个人躺在车顶上，另一个赶着车。马走得很慢，吉普赛少年跟在后面讨要。
+“我去给您找点能织的东西来，”少年说着跑到大路上，朝两头张望，看有什么过来。不一会儿过来一辆装满稻草的大车，一个人躺在车顶上，另一个赶着车。马走得很慢，吉普赛少年跟在后面讨要。
 
 ===Original===
 “Run off, little chap,” cried the man at the top, “I have no money to give to beggars.”
@@ -1865,7 +1865,7 @@ My love had gone and I drank too late.”
 But still the potter journeyed far into the world, and wherever he went he asked if any gipsy had been near there; and if there happened to be a gipsy camp in the neighbourhood, he went to it at once, and asked for a gipsy woman with red beads and gold chains in her hair, or for a gipsy man who carried a brown cup with him. But though he saw hundreds of gipsies, yet he never again saw the girl who had thrown the cup, and none of the men knew anything about the man, nor could tell him anything about the little brown bowl. Then he went to the shops in the big towns where jars and bowls are sold, and asked for a cup that had a spell in it, for he thought if they sold such a one, they might know how to help him to undo the work of the gipsy’s bowl, but everywhere the people only laughed at him.
 
 ===Chinese===
-可陶工仍在世上远行，每到一处，就打听附近可来过吉普赛人；那一带若恰有吉普赛人的营地，他便立刻找上门去，寻问一个头发里编着红珠子金链子的吉普赛女人，或是寻问一个随身带着棕杯的吉普赛男人。可他虽见过成百上千的吉普赛人，却再没见过拉出那只杯子的女郎；男人们谁也不知道那个男人，也说不出那只小棕碗的来历。于是他又到大城镇里卖坛卖碗的铺子去，求购一只带咒的杯子，心想他们若卖过这样的杯子，兴许知道怎么帮他破掉那吉普赛碗的法术；可走到哪儿，人们都只拿他取笑。
+可陶工仍在世上远行，每到一处，就打听附近可来过吉普赛人；那一带若恰有吉普赛人的营地，他便立刻找上门去，询问一个头发里编着红珠子金链子的吉普赛女郎，或是询问一个随身带着棕杯的吉普赛男人。可他虽见过成百上千的吉普赛人，却再没见过拉出那只杯子的女郎；男人们谁也不知道那个男人，也说不出那只小棕碗的来历。于是他又到大城镇里卖坛卖碗的铺子去，求购一只带咒的杯子，心想他们若卖过这样的杯子，兴许知道怎么帮他破掉那吉普赛碗的法术；可走到哪儿，人们都只拿他取笑。
 
 ===Original===
 So he went through strange countries, seeing strange things, but none of them gave him any pleasure, since he was always thinking of his wife at home. Then he returned to his native land, and pondered whether he should go back to his own cottage, but his heart failed him, and he kept far from the little village where it stood.
@@ -1985,7 +1985,7 @@ The traveller was much astonished, but he told the potter that it was made by a 
 Meantime the potter’s wife continued to grieve and lament, for in spite of her taking the gipsy boy’s advice, and telling all things that she loved her husband and wished him back, he did not come back to her; and though she wove her rhyme into every mat that she made, she despaired of the potter’s ever seeing one. The only thing which seemed to console her, was the little brown clay cup that the gipsy woman had thrown for her, before she died. As it had never been baked in the oven, the clay was dry and hard and cracked, and it was a sorry thing to look at, but still the potter’s wife kept it beside her, and would drink out of nothing else, and from time to time she kissed it, and laid her cheek against it.
 
 ===Chinese===
-这期间，陶工之妻仍旧悲叹伤心；虽说她听了吉普赛少年的主意，逢着万物便诉说自己爱丈夫、盼他回来，他却没有回来；她虽把那首诗织进织的每一块垫子，也几乎不指望陶工会见到一块。唯一能给她安慰的，是吉普赛女人临死前给她拉的那只棕色小泥杯。它从没进窑烧过，泥又干又硬，裂着缝，样子实在寒碜；可陶工之妻仍把它带在身边，喝水只用它，还不时吻它，把脸颊贴在上面。
+这期间，陶工之妻仍旧悲叹伤心；虽说她听了吉普赛少年的主意，逢着万物便诉说自己爱丈夫、盼他回来，他却没有回来；她虽把那首诗织进织的每一块垫子，也几乎不指望陶工会见到一块。唯一能给她安慰的，是吉普赛女郎临死前给她拉的那只棕色小泥杯。它从没进窑烧过，泥又干又硬，裂着缝，样子实在寒碜；可陶工之妻仍把它带在身边，喝水只用它，还不时吻它，把脸颊贴在上面。
 
 ===Original===
 The gipsy boy said to her—
@@ -2051,7 +2051,7 @@ Then the gipsy took up one of her mats which lay on the ground beside her, and l
 “One came not so long ago,” answered the potter’s wife, “but she was so tired with tramping far that she could go no further. So she has stayed, and rests in the churchyard. She was a gipsy woman with red beads and coins in her hair. And I kept her and let her die in peace, and wrapped her in a cloth of white and gold.”
 
 ===Chinese===
-“不久前来过一个，”陶工之妻答道，“可她走了太多路，累得再也走不动了。她就留了下来，如今在教堂墓地里安息。她是个头发里编着红珠子和钱币的吉普赛女人。我收留了她，让她安安静静地死去，又用一块金白两色的布裹了她。”
+“不久前来过一个，”陶工之妻答道，“可她走了太多路，累得再也走不动了。她就留了下来，如今在教堂墓地里安息。她是个头发里编着红珠子和钱币的吉普赛女郎。我收留了她，让她安安静静地死去，又用一块金白两色的布裹了她。”
 
 ===Original===
 “And did she do nothing while she rested here?” asked the gipsy man. “Did she make you no present to pay you for your trouble?”
@@ -2215,7 +2215,7 @@ The old beggar-man put on his hat and turned quietly away, but what the old gent
 Next morning the snow fell more thickly than ever, and the streets were almost impassable, but it did not trouble the old gentleman, for he knew he need not go out and get wet or cold. But in the morning when he came down to breakfast, to his great surprise there was a cat on the hearthrug in front of the fire, looking into it, and blinking lazily. Now the old gentleman had never had any animal in his house before, and he at once went to it and said “Shoo-shoo!” and tried to turn it out. But the cat did not move, and when the old gentleman looked at it nearer, he could not help admiring it very much. It was a very large cat, grey and black, and had extremely long soft hair, and a thick soft ruff round its neck. Moreover, it looked very well fed and cared for, and as if it had always lived in comfortable places. Somehow it seemed to the old gentleman to suit the room and the rug and the fire, and to make the whole place look more prosperous and cosy even than it had done before.
 
 ===Chinese===
-第二天早晨，雪下得比先前更紧，街上几乎没法通行，可这难不倒老绅士，因为他知道自己不必出门去挨冻受潮。可当他下楼来用早餐时，却大吃一惊：炉前的地毯上蹲着一只猫，正望着炉火，懒洋洋地眨着眼睛。老绅士家里从来养过任何牲畜，他立刻走过去，喝道：“嘘！嘘！”想把它轰出去。可那猫一动不动。老绅士凑近细看，又不由得在心里暗暗赞叹。那是只很大的猫，灰黑两色，毛又长又软，颈间围着一圈厚厚的软毛，如同领巾一般。而且它看上去被喂养照料得极好，仿佛一向住在安逸体面的地方。不知怎么，老绅士只觉得这猫同这屋子、这地毯、这炉火正相配衬，使整个宅子比先前更显得富足温馨。
+第二天早晨，雪下得比先前更紧，街上几乎没法通行，可这难不倒老绅士，因为他知道自己不必出门去挨冻受潮。可当他下楼来用早餐时，却大吃一惊：炉前的地毯上蹲着一只猫，正望着炉火，懒洋洋地眨着眼睛。老绅士家里从来没养过任何牲畜，他立刻走过去，喝道：“嘘！嘘！”想把它轰出去。可那猫一动不动。老绅士凑近细看，又不由得在心里暗暗赞叹。那是只很大的猫，灰黑两色，毛又长又软，颈间围着一圈厚厚的软毛，如同领巾一般。而且它看上去被喂养照料得极好，仿佛一向住在安逸体面的地方。不知怎么，老绅士只觉得这猫同这屋子、这地毯、这炉火正相配衬，使整个宅子比先前更显得富足温馨。
 
 ===Original===
 “A fine creature! a very handsome cat!” he said to himself; “I should really think that a reward would be offered for such an animal, as it has evidently been well looked after and fed, so it would be a pity to turn it away in a hurry.”
@@ -2329,7 +2329,7 @@ But just as he was leaving the window he heard something scratching outside, and
 “Oh you disgraceful-looking beast!” said the old gentleman angrily; “go away, this is not the place for an animal like you. There is nothing here for stray cats. And you look as if you had not eaten anything for months. How different to my puss here!” and he tapped against the window to drive it away. But still it would not go, and the old gentleman felt very indignant, for the sound of its mewing was terrible. So he opened the window, and though he did not like to touch the miserable animal, he took it up and hurled it away into the snow, and it trotted away, and in the deep snow he could not see the way it went.
 
 ===Chinese===
-“哦，你这丢人现眼的东西！”老绅士怒道，“走开！这里可不是你这号畜生待的地方。这儿没有野猫的好处。瞧你这副样子，倒像几个月没吃过一口饭了，跟我这只猫儿差得多么远！”说着他敲敲窗子赶它走。可它偏不走，老绅士心头火起，那猫叫声实在凄厉难听。于是他打开窗子，虽说不愿碰那可怜的畜生，还是一把抓起它，狠狠掼进雪地里。它一路小跑着去了，雪太深，他望不见它跑去的路径。
+“哦，你这丢人现眼的东西！”老绅士怒道，“走开！这里可不是你这号畜生待的地方。这儿没有给野猫的东西。瞧你这副样子，倒像几个月没吃过一口饭了，跟我这只猫儿差得多么远！”说着他敲敲窗子赶它走。可它偏不走，老绅士心头火起，那猫叫声实在凄厉难听。于是他打开窗子，虽说不愿碰那可怜的畜生，还是一把抓起它，狠狠掼进雪地里。它一路小跑着去了，雪太深，他望不见它跑去的路径。
 
 ===Original===
 But that evening, after he had had his Christmas dinner, as he sat by the fire with the grey puss on the hearthrug beside him, he heard again the noise outside the window, and then he heard the stray cat crying and mewing to be let in, and again the grey and black cat became very much excited, and dashed about the room, and jumped at the window as if it wanted to open it.
@@ -2383,7 +2383,7 @@ Now the day was close at hand when the cat should have been sent to the show, an
 “Well, well,” he said, “this is a bad business, for I have told everyone that you are going to exhibit a most extraordinarily beautiful cat, and now this poor creature is really fit for nothing but the knacker’s yard. I think, maybe, some naturalist would give you a good price for its skin, as it is so very uncommon, and if I were you I should kill it at once, for if it dies a natural death its skin won’t be worth a brass farthing.” At these words the grey cat lifted its head, and looked straight into the old gentleman’s face, as if it could understand, and for the first time for many a long year, the old gentleman felt a feeling of pity in his heart, and was angry with his friend for his suggestion.
 
 ===Chinese===
-“唉，唉，”朋友说，“这可糟了，我已经逢人便说您要展出一只能美得出奇的猫，如今这可怜的家伙真就只配送屠场了。我想，兴许有哪个博物学家肯出好价钱买它的皮，它这么罕见嘛。我要是您，就立刻宰了它，它若是自己病死，那张皮可就一文不值了。”听到这话，灰猫抬起头，直直地望进老绅士的脸，仿佛全听懂了。多年来头一遭，老绅士心里生出一种怜悯之情，倒为朋友这个主意生起气来。
+“唉，唉，”朋友说，“这可糟了，我已经逢人便说您要展出一只美得出奇的猫，如今这可怜的家伙真就只配送屠场了。我想，兴许有哪个博物学家肯出好价钱买它的皮，它这么罕见嘛。我要是您，就立刻宰了它，它若是自己病死，那张皮可就一文不值了。”听到这话，灰猫抬起头，直直地望进老绅士的脸，仿佛全听懂了。多年来头一遭，老绅士心里生出一种怜悯之情，倒为朋友这个主意生起气来。
 
 ===Original===
 “I won’t have it killed,” he cried; “why, I declare, though it does seem absurd, I have lived with this creature for a year, and I feel as if it were my friend, and if it would only get well and sit up on the hearthrug, I shouldn’t mind about the money one bit!”
@@ -2445,7 +2445,7 @@ Once upon a time there was a village on the top of a mountain, where during the 
 One evening before the winter had set in, or the roads were blocked with ice, there came along the high road into the village, a dwarf in a yellow cap leading a donkey, on whose back were fastened numberless musical instruments. Fiddles of all sorts, and viols, horns, trumpets, and pipes, and a big drum, and a small one with triangles and cymbals. In the middle of the village the little man stopped and looked about him. “Who would like to hear my music?” he cried, and then as the villagers came crowding around him, he bade them all sit down while he unpacked his mule, but he forbade any of them to help him, or to touch one of the instruments. “For mine is no common music,” he quoth; “all these I have made myself, and in each is a machine which makes it go on playing by itself, if once I start it. See here!” and he took up a long pipe and began to blow, and there came forth the sweetest notes that had ever been heard from any pipe. The little man paused for a minute, with the pipe in his hand, and then laid it down on the ground, when, wonderful to relate, it went on playing of itself.
 
 ===Chinese===
-冬天还没来、道路还未封冰的一个傍晚，大路上走进村来一个戴黄帽子的矮人（dwarf），牵着一头驴，驴背上驮着数不清的乐器：各式提琴、维奥尔琴，还有号角、小号、牧笛，一面大鼓、一面小鼓，外加三角铁和钹。到了村子中央，小个子（the little man）站住脚，四下张望。“谁想听听我的音乐？”他喊道。村民们围拢过来，他便叫大家统统坐下，看他卸骡子上的东西，却不许任何人帮忙，也不许碰一件乐器。“因为我的可不是寻常的音乐，”他说，“这些都是我亲手做的，每件里头都装着一个机括，只要我一开动，它就能自己演奏下去。瞧！”他拿起一支长笛吹了起来，那笛声之甜美，是任何笛子从未发出过的。小个子把笛子握在手里停了片刻，然后把它放在地上——说来奇妙，那笛子竟自己接着吹了下去。
+冬天还没来、道路还未封冰的一个傍晚，大路上走进村来一个戴黄帽子的矮人（dwarf），牵着一头驴，驴背上驮着数不清的乐器：各式提琴、维奥尔琴，还有号角、小号、牧笛，一面大鼓、一面小鼓，外加三角铁和钹。到了村子中央，小个子（the little man）站住脚，四下张望。“谁想听听我的音乐？”他喊道。村民们围拢过来，他便叫大家统统坐下，看他卸骡子上的东西，却不许任何人帮忙，也不许碰一件乐器。“因为我的可不是寻常的音乐，”他说，“这些都是我亲手做的，每件里头都装着一个机括，只要我一开动，它就能自己演奏下去。瞧！”他拿起一支牧笛吹了起来，那笛声之甜美，是任何笛子从未发出过的。小个子把笛子握在手里停了片刻，然后把它放在地上——说来奇妙，那笛子竟自己接着吹了下去。
 
 ===Original===
 All the villagers stared with surprise, and some called out that it was magic, and crossed themselves, but the little man took up another pipe, and set that going too, and then the horns and the trumpets, and the drums and the cymbals, and then he took a fiddle and drew the bow across it, and how it played! It made the people weep and laugh. Othmar lay on the ground listening, and it seemed to him as if the sound were made of silver, and when the musician had started them, and all the other fiddles were playing together, he felt as if he should go mad for joy to hear anything so lovely.
@@ -2499,7 +2499,7 @@ Othmar sprang up, delighted to go with him, but Hulda, who watched from behind, 
 Othmar and the little dwarf started with the mule laden with instruments, and Othmar led the way down the best road. The dwarf did not speak at all, and so they went on in silence till they had got on to the top of a high hill where they could see the country all round for miles, and the moon was beginning to rise. Here the musician stopped his mule, and stood for a while looking all round. Then he turned, and said to Othmar﻿—“I know now where I am, and here will I stay for tonight, but first before you leave me, would you not like to hear my fiddles and horns again?”
 
 ===Chinese===
-奥特玛同小矮人牵着驮乐器的骡子出发了，奥特玛领路，走的是最好的那条道。矮人一言不发，两人便这样默默前行，直到登上一座高山顶上，从那里可以望见方圆数里的原野，月亮正要升起来。乐师在这里勒住骡子，站了一会儿环顾四周，然后回过头对奥特玛说——“我认得路了，今晚我就歇在这儿。不过在你离开我之前，不想再听听我的提琴和号角吗？”
+奥特玛同小矮人牵着驮乐器的骡子出发了，奥特玛领路，走的是最好的那条道。矮人一言不发，两人便这样默默前行，直到登上一座高山顶上，从那里可以望见方圆数英里的原野，月亮正要升起来。乐师在这里勒住骡子，站了一会儿环顾四周，然后回过头对奥特玛说——“我认得路了，今晚我就歇在这儿。不过在你离开我之前，不想再听听我的提琴和号角吗？”
 
 ===Original===
 “That I would,” cried Othmar, and he sat himself down on the ground delighted, while the little man unloaded the mule.
@@ -2733,13 +2733,13 @@ The old priest looked at her sadly and shook his head. “My child,” he said, 
 The baker stood and stared at her, and seemed to be half angry. At last he said, “I am sure I don’t know anything about fools. You had better go on to the cake-maker, who lives a mile up the hill. He is, to my mind, the biggest fool in these parts.” And tossing his basket about and seeming to be much offended, he went his way. Hulda went on for a mile up the hill, and there she found a little group of cottages, and in their midst was a shop with an open oven, and she could see its owner busy making cakes and sweets. Hulda went in and bought a cake, and as she sat and ate it, she asked the man timidly if he knew many of the people in that neighbourhood, and if any were very ignorant and foolish.
 
 ===Chinese===
-面包师站着直瞪她，似乎有几分恼了。末了他说：“傻瓜的事我一概不知。你最好再往前走，去找做糕点的，他住在往山上去约一公里半的地方。依我看，他是这一带头一号的大傻瓜。”他把篮子一甩，像是大大地生了气，径自走了。胡尔达往山上走了约一公里半，来到一小片村舍中间，有一家带敞口烤炉的铺子，看得见店主正忙着做糕点糖果。胡尔达进去买了一块糕，坐着吃的时候，怯生生地问他认不认识这一带的许多人，其中有没有非常无知、非常傻的。
+面包师站着直瞪她，似乎有几分恼了。末了他说：“傻瓜的事我一概不知。你最好再往前走，去找做糕点的，他住在往山上去一英里的地方。依我看，他是这一带头一号的大傻瓜。”他把篮子一甩，像是大大地生了气，径自走了。胡尔达往山上走了一英里，来到一小片村舍中间，有一家带敞口烤炉的铺子，看得见店主正忙着做糕点糖果。胡尔达进去买了一块糕，坐着吃的时候，怯生生地问他认不认识这一带的许多人，其中有没有非常无知、非常傻的。
 
 ===Original===
 “Indeed,” cried the man, “you may well ask that. Why, a more silly, ignorant set of folk I never knew, quite different from the people in my native town, but that is miles away.”
 
 ===Chinese===
-“可不是，”那人喊道，“你算问着了。嘿，这样一群又蠢又无知的家伙，我从没见过，跟我老家的人全不一样——不过那隔着好几里地呢。”
+“可不是，”那人喊道，“你算问着了。嘿，这样一群又蠢又无知的家伙，我从没见过，跟我老家的人全不一样——不过那隔着好几英里呢。”
 
 ===Original===
 “And who do you think the silliest then?” asked Hulda.
@@ -2774,7 +2774,7 @@ The baker stood and stared at her, and seemed to be half angry. At last he said,
 The fool looked at her very gravely, but he said nothing; so then she went on to tell him how the little man had come to their village, and how he had stolen Othmar’s voice, and how she had come out to seek it. Just as she finished speaking, there rose from the ground a raven, and soared above their heads. When he saw it the fool pointed to it, and cried out, “The raven, the raven, follow the raven,” and as the raven flew, he ran after him with Hulda following in turn. They ran for a long way, the fool leaping and bounding, and pointing with his finger and crying, “The raven, the raven, do what the raven does.” Then suddenly he turned, giving a wild laugh, and began to run home again, but as he went he nodded and called to Hulda, “Follow the raven, follow it, do what the raven does.”
 
 ===Chinese===
-傻瓜神情很郑重地看着她，却一言不发；于是她接着讲下去，讲那小个子怎样来到他们村子，怎样偷走了奥特玛的嗓音，她又怎样出来寻找。她的话音刚落，地里飞起一只渡鸦，在他们头顶盘旋。傻瓜一见便指着他喊：“渡鸦，渡鸦，跟着渡鸦走！”渡鸦往哪儿飞，他就跟在后面跑，胡尔达又跟着他。他们跑了很远，傻瓜连蹦带跳，用手指着，嘴里喊着：“渡鸦，渡鸦，渡鸦做什么你就做什么！”忽然他转过身，狂笑一声，撒腿往家跑了，一边跑一边朝胡尔达点头喊：“跟着渡鸦，跟着它，渡鸦做什么你就做什么。”
+傻瓜神情很郑重地看着她，却一言不发；于是她接着讲下去，讲那小个子怎样来到他们村子，怎样偷走了奥特玛的嗓音，她又怎样出来寻找。她的话音刚落，地里飞起一只渡鸦，在他们头顶盘旋。傻瓜一见便指着它喊：“渡鸦，渡鸦，跟着渡鸦走！”渡鸦往哪儿飞，他就跟在后面跑，胡尔达又跟着他。他们跑了很远，傻瓜连蹦带跳，用手指着，嘴里喊着：“渡鸦，渡鸦，渡鸦做什么你就做什么！”忽然他转过身，狂笑一声，撒腿往家跑了，一边跑一边朝胡尔达点头喊：“跟着渡鸦，跟着它，渡鸦做什么你就做什么。”
 
 ===Original===
 Hulda felt inclined to burst into tears with disappointment, but still she ran meekly after the bird, murmuring to herself, “He said follow the raven, but what good can that do me?” But when the fool had turned back, the raven slackened his pace, and cawed and lighted on a tree, and Hulda, panting for breath, sat down under it, and looked up at it.
@@ -2948,7 +2948,7 @@ At this the man started and called out, “Good Lord, she is clean off her head.
 At this the man burst out laughing. “Why, what has that to do with you?” he cried; “a raven will often carry a worm for a bit. Drop this snake at once, you silly lass, or, better still, hold it firm while I crush its head with my poker.” And he seized the poker to kill it with.
 
 ===Chinese===
-那人听了放声大笑。“嗐，那跟你有什么相干？”他喊道，“乌鸦叼条虫，叺一会儿就吞了，常有的事。快把这蛇扔了，傻姑娘；要不，更好些，你攥紧了，我用拨火棍砸烂它的脑袋。”说着他抓起拨火棍要打死它。
+那人听了放声大笑。“嗐，那跟你有什么相干？”他喊道，“乌鸦叼条虫，衔一会儿就吞了，常有的事。快把这蛇扔了，傻姑娘；要不，更好些，你攥紧了，我用拨火棍砸烂它的脑袋。”说着他抓起拨火棍要打死它。
 
 ===Original===
 Then Hulda was frightened lest he might steal the snake from her, or kill it by force, and she ran on; but she ran in such haste that she stumbled against the baker who was just coming out from his shop with his basket of loaves on his arm.
@@ -2966,7 +2966,7 @@ Then Hulda was frightened lest he might steal the snake from her, or kill it by 
 “It is only a snake I have found,” said Hulda, when she had asked the man’s pardon, and she tried to hide the snake in her skirt, but the baker seized her arm and made her show it to him.
 
 ===Chinese===
-“不过是我捡到的一条蛇。”胡尔达说，先向那人赔了不是。她想方把蛇藏进裙子，面包师却抓住她的胳膊，逼她拿出来给他看。
+“不过是我捡到的一条蛇。”胡尔达说，先向那人赔了不是。她想把蛇藏进裙子，面包师却抓住她的胳膊，逼她拿出来给他看。
 
 ===Original===
 “What on earth are you carrying a live snake with you for?” he asked. “Don’t you know they are venomous beasts, and the bite of one is certain death?” And, like the cake-maker, he tried to wrench the snake from her. At this Hulda was terribly frightened.
@@ -3300,7 +3300,7 @@ He bent down and looked on the ground, and there in the earth, just in front of 
 “On the contrary,” replied the gnome, “I shall give a very great deal. For as long as I remain in your house, all things will go well with you. You are a poor man now, but you will soon be a rich one. If you sow seeds they will give twice as much crop as other people’s. All your animals will do well, and in a little time, instead of being a poor ploughman, you will be the richest farmer in the countryside.”
 
 ===Chinese===
-“恰恰相反，”地精答道，“我会给你非常多。只要我住在你家，事事都会顺顺当当。你如今是个穷人，可很快就阔了。你撒下种子，收成会比别人家的多上一倍。你的牲口只只兴旺，要不了一会儿，你就不是穷农夫，而是方圆一带最富的富农了。”
+“恰恰相反，”地精答道，“我会给你非常多。只要我住在你家，事事都会顺顺当当。你如今是个穷人，可很快就阔了。你撒下种子，收成会比别人家的多上一倍。你的牲口只只兴旺，要不了多久，你就不是穷农夫，而是方圆一带最富的富农了。”
 
 ===Original===
 “Well,” quoth the ploughman, “I don’t mind trying. I think it would rather amuse me to take you to my cottage; but if you don’t keep your part of the bargain, and I don’t find things are going very well with me, I warn you I’ll pretty soon turn you out.”
@@ -3570,7 +3570,7 @@ Next morning, when they sat at breakfast, he told his wife all he had heard and 
 “No, not quite that, either,” said the ploughman, “more like the pictures of angels in the old churches, and they say it is the great thing for it to curl up all round the head, and when it does that of itself, they are very proud of it.”
 
 ===Chinese===
-“不，也不尽然，”农夫说，“倒更象老教堂里画像上天使的模样。据说顶要紧的是头发四边自己卷起来；要是能自己卷起来，她们就得意得不得了。”
+“不，也不尽然，”农夫说，“倒更像老教堂里画像上天使的模样。据说顶要紧的是头发四边自己卷起来；要是能自己卷起来，她们就得意得不得了。”
 
 ===Original===
 “Well, then, some of them might be very proud of mine,” said the wife, “for it’s as curly as may be, and if I were to cut it short would be all in tiny curls.”
@@ -3582,7 +3582,7 @@ Next morning, when they sat at breakfast, he told his wife all he had heard and 
 When her husband had gone to his work, the ploughman’s wife could do nothing but think of the strange new fashion of which her husband had told her. “I wonder how it would suit me,” she thought, and when he came in to dinner she said to him—
 
 ===Chinese===
-丈夫下地干活去了，妻子满脑子想的都是他讲的那桩奇怪的新时样。“不知道我剪了合不合适。”她心想。丈夫回来吃晚饭时，她便对他说——
+丈夫下地干活去了，妻子满脑子想的都是他讲的那桩奇怪的新时样。“不知道我剪了合不合适。”她心想。丈夫回来吃午饭时，她便对他说——
 
 ===Original===
 “Husband, is it really true that all those fine ladies looked very pretty and smart with their hair short?”
@@ -3672,7 +3672,7 @@ So for a time all went on quietly with the ploughman, and he hoped he should not
 “Not at all,” said the gnome, “neither would it hurt her, for she would scarcely feel my little knife; the only thing is, that when I have done, her skin will be rather black and shrivelled like my own, but as mine has been good enough for me all these years, it will surely be good enough for a common human woman. Anyhow, now you know. I must have your wife’s complexion to wear with her hair, or else I go at once. And as it will be you who have broken the compact, I shall take all your wealth with me.” And repeating in a deep voice, “Remember, this day week at twelve o’clock,” the gnome grew small, and disappeared through the hole.
 
 ===Chinese===
-“根本不会，”地精说，“也伤不着她，我那把小刀，她几乎觉不出疼。只有一桩：等我刮完，她的皮肤会变得又黑又皱，跟我这张一样。可我这张皮这些年自己用着也挺够用，给一个寻常的凡人妇道人家，保管也尽够了。总之，话就这样：我必须拿你妻子的脸皮，配她那头发；不然我立刻就走。而且是你先毁的约，我会把你的全部家财一并带走。”末了，她又用低沉的声音重了一句：“记住，七天后的今天，正午十二点。”说罢便缩小了身子，钻进洞里不见了。
+“根本不会，”地精说，“也伤不着她，我那把小刀，她几乎觉不出疼。只有一桩：等我刮完，她的皮肤会变得又黑又皱，跟我这张一样。可我这张皮这些年自己用着也挺够用，给一个寻常的凡人妇道人家，保管也尽够了。总之，话就这样：我必须拿你妻子的脸皮，配她那头发；不然我立刻就走。而且是你先毁的约，我会把你的全部家财一并带走。”末了，她又用低沉的声音重复了一句：“记住，七天后的今天，十二点。”说罢便缩小了身子，钻进洞里不见了。
 
 ===Original===
 Next day the ploughman was very miserable, and whenever he looked at his wife felt inclined to burst into tears. The wife, not knowing what was amiss, tried to cheer him, and asked if he were ill. But he shook his head, and told her “no,” and had not the courage to tell her the truth. Thus things went on, the ploughman growing sadder and sadder every day, till the evening before that on which the gnome had told him he must bring his wife to meet her. The ploughman was scarce able to check his sobs before his wife, and at last she came into the kitchen, and there found him crying outright.
@@ -3720,7 +3720,7 @@ At first the wife would scarcely believe it, and then she cried, “But if ’ti
 On hearing this the wife burst into tears, and wept more bitterly than her husband, for she would not stop at all. It was in vain for him to try to cheer her and tell her that poor folk could be quite as happy as rich ones. She declared she could never be happy poor. Then when he said if she would let her face go, he would love her just as much or more without it, she cried that she could never be happy with a dreadful shrivelled black skin like a monkey’s. All that night she cried, and when morning came her skin was all red, and her eyes could scarce be seen, so swelled were their lids, but still she cried on all day, and her husband said nothing to comfort her, because he did not know what to say. By the time it grew dark, her face was so swelled and sore that she could not bear to touch it, and she had cried herself almost blind, but still the tears were rolling down. When the time came for the clock to strike twelve, her husband took her hand and led her to the kitchen, and there she sat with her face in her hands sobbing. Just as the clock struck, they heard the voice like thunder shouting, “Stop! I am coming up,” and the wife peeped between her fingers and saw the little thing no bigger than a black beetle come through the hole and then grow, and grow, and grow, till it was like an ugly little black woman near a foot high. And when she saw how hideous it was she thought, “Never, never will I consent to have a skin like that—not for millions of pounds.”
 
 ===Chinese===
-一听这话，妻子放声大哭，哭得比丈夫还伤心，一发不可收拾。他百般劝解，说穷人也能活得同富人一样快活，全是白费口舌。她一口咬定，受穷她这辈子快活不起来。后来他说，她若肯把脸让出去，没了那张脸他也照样疼她，只会更疼；她哭喊着说，顶着一副猴子似的又皱又黑的皮，她一辈子也别想快活。她哭了一整夜，天亮时满脸通红，眼睛肿得只剩一条缝，还是哭个不停；一整天丈夫一句话也没劝，因为他不知说什么好。挨到天黑，她的脸肿得碰都碰不得，眼泪几乎哭干了，泪水还是不住往下滚。钟快敲十二点时，丈夫牵起她的手，领她到厨房，她双手捂脸坐着抽泣。钟声敲响的一刻，两人听见一个雷霆般的声音喊道：“站住！我要上来了。”妻子从指缝里偷看，只见那不比黑甲虫大的小东西钻出洞来，随即越长、越长、越长，长成一个将近一尺高的丑陋小黑女人。她一见那东西如此骇人，心想：“叫我换那样一张皮，我死也不肯——给百万千万镑也不肯。”
+一听这话，妻子放声大哭，哭得比丈夫还伤心，一发不可收拾。他百般劝解，说穷人也能活得同富人一样快活，全是白费口舌。她一口咬定，受穷她这辈子快活不起来。后来他说，她若肯把脸让出去，没了那张脸他也照样疼她，只会更疼；她哭喊着说，顶着一副猴子似的又皱又黑的皮，她一辈子也别想快活。她哭了一整夜，天亮时满脸通红，眼睛肿得只剩一条缝，还是哭个不停；一整天丈夫一句话也没劝，因为他不知说什么好。挨到天黑，她的脸肿得碰都碰不得，眼睛几乎哭瞎了，泪水还是不住往下滚。钟快敲十二点时，丈夫牵起她的手，领她到厨房，她双手捂脸坐着抽泣。钟声敲响的一刻，两人听见一个雷霆般的声音喊道：“站住！我要上来了。”妻子从指缝里偷看，只见那不比黑甲虫大的小东西钻出洞来，随即越长、越长、越长，长成一个将近一尺高的丑陋小黑女人。她一见那东西如此骇人，心想：“叫我换那样一张皮，我死也不肯——给百万千万镑也不肯。”
 
 ===Original===
 The gnome did not speak to her, but said to the ploughman, “So you have brought your wife. That is a good thing, if you wish me to remain with you. So now tell her to take down her hands and let me see this face you make such a fuss about. I have my knife all ready.”

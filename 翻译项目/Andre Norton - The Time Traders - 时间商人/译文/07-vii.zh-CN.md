@@ -1,4 +1,4 @@
-## VII
+## VII / 第七章
 
 ===Original===
 Ross whirled the rope which had been meant to bring him down around Lal. He lashed the tribesman's arms tight to his body before he knelt to cut loose his fellow time traveler. Lal now huddled against the far wall of the cup, fear in every line of his small body. So apparent was this fear that Ross felt no satisfaction at turning the tables on him. Instead he felt increasingly uneasy.

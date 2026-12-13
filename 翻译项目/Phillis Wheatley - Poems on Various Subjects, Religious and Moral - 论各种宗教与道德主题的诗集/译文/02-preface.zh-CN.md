@@ -10,7 +10,7 @@ The following poems were written originally for the amusement of the author, as 
 As her attempts in poetry are now sent into the world, it is hoped the critic will not severely censure their defects; and we presume they have too much merit to be cast aside with contempt, as worthless and trifling effusions.
 
 ===Chinese===
-如今这些诗歌习作既已问世，还望批评家不至于严苛地苛责其缺陷；我们相信它们尚有足够的可取之处，不至被视作无谓浅薄的率尔之作，而遭人鄙弃。
+如今这些诗歌习作既已问世，还望批评家不至于严辞苛责其缺陷；我们相信它们尚有足够的可取之处，不至被视作无谓浅薄的率尔之作，而遭人鄙弃。
 
 ===Original===
 As to the disadvantages she has laboured under, with regard to learning, nothing needs to be offered, as her master’s letter in the following page will sufficiently show the difficulties in this respect she had to encounter.

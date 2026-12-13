@@ -10,7 +10,8 @@ English 53 had only a dozen men in it; so Henley conducted the course in a very 
 Nobody was surprised, therefore, when George Winsor asked Henley to express his opinion of the value of a college education. He reminded Henley of what he had said two years before, and rapidly gave a resumé of the discussion that resulted in the question he was asking. “We’d like to know, too,” he concluded, grinning wickedly, “just whom you consider the cream of the earth. You remember you said that if we were you felt sorry for the skimmed milk.”
 
 ===Chinese===
-因此，当乔治·温瑟请亨利谈谈他对大学教育的价值有何看法时，谁也不觉得意外。他提醒亨利两年前说过的话，又飞快地概述了一遍当年那场讨论——正是那场讨论引出了他此刻的这个问题。“我们还想知道，”他末了坏笑着说，“您究竟把谁看作大地的乳脂。您可还记得，您说过，如果我们就是那乳脂，您要替那脱脂奶难过。”
+
+因此，当乔治·温瑟请亨利谈谈他对大学教育的价值有何看法时，谁也不觉得意外。他提醒亨利两年前说过的话，又飞快地概述了一遍引出他此刻这个问题的那场讨论。“我们还想知道，”他末了坏笑着说，“您究竟把谁看作大地的乳脂。您可还记得，您说过，如果我们就是那乳脂，您要替那脱脂奶难过。”
 
 ===Original===
 Henley leaned back in his chair and laughed. “Yes,” he said, “I remember saying that. I didn’t think, though, that you would remember it for two years. You seem to remember most of what I said. I am truly astonished.” He grinned back at Winsor. “The swine seem to have eaten the pearls.”
@@ -106,13 +107,15 @@ He paused, and Pudge spoke up. “Perhaps you are right,” he said, “but I do
 “No, I haven’t,” Henley admitted, “and I don’t know that I can prove it. Of course, the colleges aren’t perfect, not by a long way, but as human institutions go, I think they justify their existence. The four years spent at college by an intelligent boy﻿—please notice that I say intelligent﻿—are well spent indeed. They are gloriously worth while. You said that you have had a wonderful time. Not so wonderful as you think. It is a strange feeling that we have about our college years. We all believe that they are years of unalloyed happiness, and the further we leave them behind the more perfect they seem. As a matter of fact, few undergraduates are truly happy. They are going through a period of storm and stress; they are torn by weltschmerz. Show me a nineteen-year-old boy who is perfectly happy and you show me an idiot. I rarely get a cheerful theme except from freshmen. Nine tenths of them are expressions of deep concern and distress. A boy’s college years are the years when he finds out that life isn’t what he thought it, and the finding out is a painful experience. He discovers that he and his fellows are made of very brittle clay: usually he loathes himself; often he loathes his fellows.
 
 ===Chinese===
-“不错，我没有，”亨利承认道，“我也不知道自己是不是证明得了。大学当然不完美——差得远呢；不过就人间的建制而论，我认为它们还是对得起自己的存在的。一个聪明的孩子花在大学里的四年﻿——请注意，我说的是聪明的﻿——确实花得值，而且花得光彩堂皇。你们说这几年过得痛快极了。其实没有你们想的那么痛快。我们对自己的大学岁月，怀着一种奇怪的感情。我们都相信，那是几年纯粹无杂的幸福，而且把它们抛在身后越远，它们就显得越完美。事实上，真正快活的本科生寥寥无几。他们正经历着一段风暴与重压的时期，被“世界苦”（weltschmerz）撕扯着。给我找出一个快活到家的十九岁男孩，你就等于给我找出一个白痴。除了新生，我很少收到一篇快快活活的作文；其中十之八九，倾诉的都是深切的忧虑与愁苦。一个男孩的大学岁月，正是他发现生活并非他所想的那回事的岁月，而这发现是一番痛苦的历练。他发现自己和同伴都是脆泥巴捏成的：他通常厌恶自己，也常常厌恶同伴。”
+
+“不错，我没有，”亨利承认道，“我也不知道自己是不是证明得了。大学当然不完美——差得远呢；不过就人间的建制而论，我认为它们还是对得起自己的存在的。一个聪明的孩子花在大学里的四年﻿——请注意，我说的是聪明的﻿——确实花得值，而且花得光彩堂皇。你们说这几年过得痛快极了。其实没有你们想的那么痛快。我们对自己的大学岁月，怀着一种奇怪的感情。我们都相信，那是几年纯粹无杂的幸福，而且把它们抛在身后越远，它们就显得越完美。事实上，真正快活的本科生寥寥无几。他们正经历着一段风暴与重压的时期，被‘世界苦’（weltschmerz）撕扯着。给我找出一个快活到家的十九岁男孩，你就等于给我找出一个白痴。除了新生，我很少收到一篇快快活活的作文；其中十之八九，倾诉的都是深切的忧虑与愁苦。一个男孩的大学岁月，正是他发现生活并非他所想的那回事的岁月，而这发现是一番痛苦的历练。他发现自己和同伴都是脆泥巴捏成的：他通常厌恶自己，也常常厌恶同伴。”
 
 ===Original===
 “College isn’t the Elysium that it is painted in stories and novels, but I feel sorry for any intelligent man who didn’t have the opportunity to go to college. There is something beautiful about one’s college days, something that one treasures all his life. As we grow older, we forget the hours of storm and stress, the classroom humiliations, the terror of examinations, the awful periods of doubt of God and man﻿—we forget everything but athletic victories, long discussions with friends, campus sings, fraternity life, moonlight on the campus, and everything that is romantic. The sting dies, and the beauty remains.
 
 ===Chinese===
-“大学并不是故事和小说里涂抹的那座极乐世界（Elysium），可要是哪个聪明人没得到过上大学的机会，我倒要替他惋惜。一个人的大学岁月里有一种美好的东西，一种让人珍守一辈子的东西。随着年龄增长，我们忘掉了那些风暴与重压的时辰，忘掉了课堂上的羞辱、考试的恐怖、既怀疑上帝又怀疑人的可怕日子﻿——我们忘掉了一切，只记得体育比赛的胜利、与朋友的长谈、校园“歌会”、兄弟会生活、校园里的月光，和一切带着浪漫色彩的事物。刺痛消逝了，美好留了下来。”
+
+“大学并不是故事和小说里涂抹的那座极乐世界（Elysium），可要是哪个聪明人没得到过上大学的机会，我倒要替他惋惜。一个人的大学岁月里有一种美好的东西，一种让人珍守一辈子的东西。随着年龄增长，我们忘掉了那些风暴与重压的时辰，忘掉了课堂上的羞辱、考试的恐怖、既怀疑上帝又怀疑人的可怕日子﻿——我们忘掉了一切，只记得体育比赛的胜利、与朋友的长谈、校园‘歌会’、兄弟会生活、校园里的月光，和一切带着浪漫色彩的事物。刺痛消逝了，美好留了下来。”
 
 ===Original===
 “Why do men give large sums of money to their colleges when asked? Because they want to help society? Not at all. The average man doesn’t even take that into consideration. He gives the money because he loves his alma mater, because he has beautiful and tender memories of her. No, colleges are far from perfect, tragically far from it, but any institution that commands loyalty and love as colleges do cannot be wholly imperfect. There is a virtue in a college that uninspired administrative officers, stupid professors, and alumni with false ideals cannot kill. At times I tremble for Sanford College; there are times when I swear at it, but I never cease to love it.”

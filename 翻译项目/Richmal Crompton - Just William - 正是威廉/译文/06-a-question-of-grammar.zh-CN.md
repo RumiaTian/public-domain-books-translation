@@ -590,8 +590,6 @@ The cab contained his family.
 
 马车里坐着他的一家人。
 
----
-
 ===Original===
 Two hours later a small feminine friend of William’s who had called with a note for his mother, looked up to William’s window and caught sight of William’s untidy head.
 

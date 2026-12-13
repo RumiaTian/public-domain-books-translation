@@ -56,7 +56,7 @@ For the form’s sake, indeed, he put his lips to the double-handled cup of fine
 
 费利克斯见她的目光不是低垂，便是偏向身侧的同伴，自始至终不曾转向自己，便——虽非事出无因，却失之仓促——断定她已被杜兰迷住，被与他那豪族联姻的可能迷住了。他是个被弃置的、无用的、无足轻重的人；他只有一柄剑；不，他连剑也没有，他不过是个弓手，一个步卒。愤怒，嫉妒，心头的恼火如焚，既然人人都鄙薄他，他便也鄙薄自己，几乎在桌前坐不下去——费利克斯几乎失了常度，邻座绅士们的言语他一句不答、一概不理，那些人便把他看作一个没有教养的粗汉。
 
-碍于礼数，他也确实把嘴唇凑到那只双耳的麦酒大杯上——杯子在席间不住轮转，绝不容许搁下；有一名仆役别无他事，专管看着它流转不停。可他酒也不饮，饭也不吃；他咽不下去。此刻，独木舟与拟议中的远航，那狂放的计划显得多么虚幻、多么软弱无力！纵使功成，也须熬过许多年头，才能成就任何实在的事业；而眼前这些人，却实实在在拥有他只能想想、只能空盼的东西。
+碍于礼数，他也确实把嘴唇凑到那只双耳的麦芽酒大杯上——杯子在席间不住轮转，绝不容许搁下；有一名仆役别无他事，专管看着它流转不停。可他酒也不饮，饭也不吃；他咽不下去。此刻，独木舟与拟议中的远航，那狂放的计划显得多么虚幻、多么软弱无力！纵使功成，也须熬过许多年头，才能成就任何实在的事业；而眼前这些人，却实实在在拥有他只能想想、只能空盼的东西。
 
 ===Original===
 The silver chain or sword-belt of Durand (the sword and the dagger were not worn at the banquet, nor in the house, they were received by the marshal, and deposited in his care, a precaution against quarrelling), solid silver links passing over his shoulder, were real actual things. All the magnificence that he could call up by the exercise of his imagination, was but imagination; a dream no more to be seen by others than the air itself.
@@ -69,7 +69,7 @@ The dessert, the strawberries, the nuts and walnuts, carefully preserved with a 
 
 宴席继续下去，谈笑愈见喧腾。鳟鱼，鸡肉，百里香羊羔（牧人在丘上设陷捕得），鸻鸟蛋，牛里脊，面点（男爵夫人亲自督造）——满桌的丰盛，非但不能引他动箸，反倒使他愈发倒了胃口。席终时分送给每位客人的那一小滴古时白兰地，他也不能饮——那酒贵重如液态的黄金，是古人传下来的，桶里一空，便再无从灌满。
 
-餐后果品——草莓，坚果与胡桃（细心地用一点盐腌存，还不时在篮里颠动，以免发霉），苹果，连巢的蜂蜜配白面包片——没有一样合他的心意。格洛斯特的淡酒，他除了礼数所需的那一小口，也再不多饮——那酒价钱昂贵，产在当地葡萄园里，渡过大湖贩运而来，又因海盗的险阻而愈发金贵。酒盛在枫木酒壶里斟出来；这壶同那只陶制的麦酒杯一样，宴席未毕，绝不允许沾上桌面。
+餐后果品——草莓，坚果与胡桃（细心地用一点盐腌存，还不时在篮里颠动，以免发霉），苹果，连巢的蜂蜜配白面包片——没有一样合他的心意。格洛斯特的淡酒，他除了礼数所需的那一小口，也再不多饮——那酒价钱昂贵，产在当地葡萄园里，渡过大湖贩运而来，又因海盗的险阻而愈发金贵。酒盛在枫木酒壶里斟出来；这壶同那只陶制的麦芽酒杯一样，宴席未毕，绝不允许沾上桌面。
 
 ===Original===
 Wearily the time went on; Felix glanced more and more often at the sky seen through the casement, eagerly desiring to escape, and at least to be alone. At last (how long it seemed!) the Baron rose, and immediately the rest did the same, and they drank the health of the Prince. Then a servitor brought in a pile of cigars upon a carved wooden tray, like a large platter, but with a rim. “These,” said the Baron, again rising (the signal to all to cease conversing and to listen), “are a present from my gracious and noble friend the Earl of Essiton” (he looked towards Durand), “not less kindly carried by Lord Durand. I could have provided only our own coarse tobacco; but these are the best Devon.”

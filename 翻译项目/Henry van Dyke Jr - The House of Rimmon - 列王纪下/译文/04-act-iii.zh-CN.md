@@ -8,9 +8,10 @@ Time: A month later: dawn.
 （**Naaman's** tent, on high ground among the mountains near Samaria: the city below. In the distance, a wide and splendid landscape. **Saballidin** and soldiers on guard below the tent. Enter **Ruahmah** in hunter's dress, with a lyre slung from her shoulder.）
 
 ===Chinese===
+
 时间：一个月之后：黎明。
 
-（**乃缦**的营帐，搭在撒马利亚附近群山的高处：城池在下方。远处是一片广阔壮丽的山川。**萨巴利丁**与众兵士守在帐下。**如阿玛**身着猎装上场，肩上斜挂一架七弦琴。）
+（**乃缦**的营帐，搭在撒玛利亚附近群山的高处：城池在下方。远处是一片广阔壮丽的山川。**萨巴利丁**与众兵士守在帐下。**如阿玛**身着猎装上场，肩上斜挂一架七弦琴。）
 
 ===Original===
 Ruahmah: Peace and good health to you, Saballidin. Good morrow to you all. How fares my lord?
@@ -34,13 +35,15 @@ Ruahmah: Told him! Why did you make report to him. And not to me? Am I not capta
 Saballidin: Lady, we feared To bring our news to you. For when the king Of Israel had read our monarch's letter, He rent his clothes, and cried, "Am I a god, To kill and make alive, that I should heal A leper? Ye have come with false pretence, Damascus seeks a quarrel with me. Go!" But when we told our lord, he closed his tent, And there remains enfolded in his grief. I trust he sleeps; 'twere kind to let him sleep! For now he doth forget his misery, And all the burden of his hopeless woe Is lifted from him by the gentle hand Of slumber. Oh, to those bereft of hope Sleep is the only blessing left—the last Asylum of the weary, the one sign Of pity from impenetrable heaven. Waking is strife: sleep is the truce of God! Ah, lady, wake him not. The day will be Full long for him to suffer, and for us To turn our disappointed faces home On the long road by which we must return.
 
 ===Chinese===
-萨巴利丁：夫人，我们不敢把这消息带到您跟前。因为以色列王读罢我主的御书，便撕裂衣裳，呼道："我是神吗，能杀又能活，使我能医治一个大麻风？你们是借故来此寻衅，大马士革要与我寻仇。去罢！"可我们禀告主上之后，他便合拢了帐帘，仍将自己裹在哀痛之中。但愿他睡着了；让他睡着才是慈悲！因为此刻他忘了自己的苦楚，那一无指望的哀伤重担，被睡眠温柔的手从他身上轻轻卸下。唉，对于一个被夺去希望的人，睡眠是所余唯一的恩赐——是疲惫者最后的避难所，是深不可测的天上唯一下降的怜悯之征。醒来便是争战：睡眠是神的休战！啊，夫人，别叫醒他。这白昼于他将够漫长，够他受苦；于我们也够漫长——我们要转回失望的面孔，沿那条漫长的归路回家。
+
+萨巴利丁：夫人，我们不敢把这消息带到您跟前。因为以色列王读罢我主的御书，便撕裂衣裳，呼道：“我是神吗，能杀又能活，使我能医治一个大麻风？你们是借故来此寻衅，大马士革要与我寻仇。去罢！”可我们禀告主上之后，他便合拢了帐帘，仍将自己裹在哀痛之中。但愿他睡着了；让他睡着才是慈悲！因为此刻他忘了自己的苦楚，那一无指望的哀伤重担，被睡眠温柔的手从他身上轻轻卸下。唉，对于一个被夺去希望的人，睡眠是所余唯一的恩赐——是疲惫者最后的避难所，是深不可测的天上唯一下降的怜悯之征。醒来便是争战：睡眠是神的休战！啊，夫人，别叫醒他。这白昼于他将够漫长，够他受苦；于我们也够漫长——我们要转回失望的面孔，沿那条漫长的归路回家。
 
 ===Original===
 Ruahmah: Return! Who gave you that command? Not I! The King made me the leader of this quest, And bound you all to follow me, because He knew I never would return without The thing for which he sent us. I'll go on Day after day, unto the uttermost parts Of earth, if need be, and beyond the gates Of morning, till I find that which I seek— New life for Naaman. Are ye ashamed To have a woman lead you? Then go back And tell the King, "This huntress went too far For us to follow; she pursues the trail Of hope alone, refusing to forsake The quarry: we grew weary of the chase; And so we left her and retraced our steps, Like faithless hounds, to sleep beside the fire." Did Naaman forsake his soldiers thus When you went forth to hunt the Assyrian Bull? Your manly courage is less durable Than woman's love, it seems. Go, if you will— Who bids me now farewell?
 
 ===Chinese===
-如阿玛：回去！这是谁下的令？不是我！王命我为这次寻访的首领，命你们所有人都随我而行，因为他知道我绝不空手而归——必将所寻之物带回。我愿一日复一日地走下去，走到地的极处，若有必要，走过晨光之门，直到我寻见我所寻的——乃缦的新生。你们以女子为统领，引以为耻吗？那就回去吧，禀告王说："这位女猎手走得太远，我们追不上了；她独自追寻希望的踪迹，不肯舍弃猎物：我们厌倦了这场追逐；于是我们抛下她，掉头回返，像不忠的猎犬，回到火堆旁去睡。"当初你们出猎亚述之公牛时，乃缦可曾如此抛弃他的兵卒？看来你们的男子气概，竟不如女子的爱情经久。要走便走——现在有谁向我辞行？
+
+如阿玛：回去！这是谁下的令？不是我！王命我为这次寻访的首领，命你们所有人都随我而行，因为他知道我绝不空手而归——必将所寻之物带回。我愿一日复一日地走下去，走到地的极处，若有必要，走过晨光之门，直到我寻见我所寻的——乃缦的新生。你们以女子为统领，引以为耻吗？那就回去吧，禀告王说：“这位女猎手走得太远，我们追不上了；她独自追寻希望的踪迹，不肯舍弃猎物：我们厌倦了这场追逐；于是我们抛下她，掉头回返，像不忠的猎犬，回到火堆旁去睡。”当初你们出猎亚述之公牛时，乃缦可曾如此抛弃他的兵卒？看来你们的男子气概，竟不如女子的爱情经久。要走便走——现在有谁向我辞行？
 
 ===Original===
 Soldiers: Not I, not I!
@@ -56,13 +59,15 @@ Saballidin: Lady, lead on, we'll follow you forever!
 Ruahmah: Why, now you speak like men! Brought you no word Out of Samaria, except that cry Of impotence and fear from Israel's king?
 
 ===Chinese===
-如阿玛：这回你们才像个男子汉！除了以色列王那无能畏怯的呼号，你们可曾从撒马利亚带回什么话？
+
+如阿玛：这回你们才像个男子汉！除了以色列王那无能畏怯的呼号，你们可曾从撒玛利亚带回什么话？
 
 ===Original===
 Saballidin: I do remember while he spoke with us A rustic messenger came in, and cried "Elisha saith, let Naaman come to me At Dothan, he shall surely know there is A God in Israel."
 
 ===Chinese===
-萨巴利丁：我记得他正与我们说话时，一个乡野来使闯进来，喊道："以利沙说，让乃缦到多坍来见我，他就必知道以色列中有一位神。"
+
+萨巴利丁：我记得他正与我们说话时，一个乡野来使闯进来，喊道：“以利沙说，让乃缦到多坍来见我，他就必知道以色列中有一位神。”
 
 ===Original===
 Ruahmah: What said the King?
@@ -74,7 +79,8 @@ Ruahmah: What said the King?
 Saballidin: He only shouted "Go!" more wildly yet, And rent his clothes again, as if he were Half-maddened by a coward's fear, and thought Only of how he might be rid of us. What comfort could there be for him, what hope For us, in the rude prophet's misty word?
 
 ===Chinese===
-萨巴利丁：他只是越发狂乱地喊"去罢！"又再撕裂衣裳，仿佛被懦夫的恐惧逼得半疯，心里只想着怎样打发我们走。那粗陋先知含糊的话，于他有何安慰，于我们又有何希望？
+
+萨巴利丁：他只是越发狂乱地喊“去罢！”又再撕裂衣裳，仿佛被懦夫的恐惧逼得半疯，心里只想着怎样打发我们走。那粗陋先知含糊的话，于他有何安慰，于我们又有何希望？
 
 ===Original===
 Ruahmah: It is the very word for which I prayed! My trust was not in princes; for the crown, The sceptre, and the purple robe are not Significant of vital power. The man Who saves his brother-men is he who lives His life with Nature, takes deep hold on truth, And trusts in God. A prophet's word is more Than all the kings on earth can speak. How far Is Dothan?
@@ -178,13 +184,15 @@ Naaman:（Appearing at the entrance of his tent.） O let me ever wake to music!
 Ruahmah:（Coming near.） A fairer day, dear lord, was never born In Paradise! The sapphire cup of heaven Is filled with golden wine: the earth, adorned With jewel-drops of dew, unveils her face A joyful bride, in welcome to her king. And look! He leaps upon the Eastern hills All ruddy fire, and claims her with a kiss. Yonder the snowy peaks of Hermon float Unmoving as a wind-dropt cloud. The gulf Of Jordan, filled with violet haze, conceals The rivers winding trail with wreaths of mist. Below us, marble-crowned Samaria thrones Upon her emerald hill amid the Vale Of Barley, while the plains to northward change Their colour like the shimmering necks of doves. The lark springs up, with morning on her wings, To climb her singing stairway in the blue, And all the fields are sprinkled with her joy!
 
 ===Chinese===
-如阿玛：（走近。）亲爱的主上，纵在乐园之中，也未曾诞生过比这更美的日子！苍穹这只蓝玉之杯，斟满了金色的美酒：大地缀满露珠的宝石，揭开面庞，如一位喜乐的新娘，迎候她的王。看哪！他跃上东方的群山，通体赤红的火焰，以一吻认取了她。远处黑门山的雪峰漂浮着，静止如一朵风停后的云。约旦河的深谷里弥漫着紫罗兰色的薄霭，以雾气的花环掩起河流蜿蜒的踪迹。我们脚下，撒马利亚头戴大理石冠，端坐于她翠玉的山丘之上，立于大麦谷之中；而北方的平原变幻着色泽，如同鸽子颈羽上闪烁的光彩。云雀腾起，双翼载着清晨，在碧空之中攀援她那歌唱的阶梯，所有田野都洒满了她的喜悦！
+
+如阿玛：（走近。）亲爱的主上，纵在乐园之中，也未曾诞生过比这更美的日子！苍穹这只蓝玉之杯，斟满了金色的美酒：大地缀满露珠的宝石，揭开面庞，如一位喜乐的新娘，迎候她的王。看哪！他跃上东方的群山，通体赤红的火焰，以一吻认取了她。远处黑门山的雪峰漂浮着，静止如一朵风停后的云。约旦河的深谷里弥漫着紫罗兰色的薄霭，以雾气的花环掩起河流蜿蜒的踪迹。我们脚下，撒玛利亚头戴大理石冠，端坐于她翠玉的山丘之上，立于大麦谷之中；而北方的平原变幻着色泽，如同鸽子颈羽上闪烁的光彩。云雀腾起，双翼载着清晨，在碧空之中攀援她那歌唱的阶梯，所有田野都洒满了她的喜悦！
 
 ===Original===
 Naaman: Thy voice is magical: thy words are visions! I must content myself with them, for now My only hope is lost: Samaria's king Rejects our monarch's message—hast thou heard? "Am I a god that I should cure a leper?" He sends me home unhealed, with angry words, Back to Damascus and the lingering death.
 
 ===Chinese===
-乃缦：你的声音有法力：你的话语便是异象！我唯有以此自慰，因为我唯一的指望已落空：撒马利亚王拒绝了我主的御书——你可曾听说？"我是神吗，能治好一个长大麻风的？"他带着怒语打发我未得医治而归，回到大马士革，回到那拖延的死亡。
+
+乃缦：你的声音有法力：你的话语便是异象！我唯有以此自慰，因为我唯一的指望已落空：撒玛利亚王拒绝了我主的御书——你可曾听说？“我是神吗，能治好一个长大麻风的？”他带着怒语打发我未得医治而归，回到大马士革，回到那拖延的死亡。
 
 ===Original===
 Ruahmah: What matter where he sends? No god is he To slay or make alive. Elisha bids You come to him at Dothan, there to learn There is a God in Israel.
@@ -298,7 +306,8 @@ Second Soldier: No, by my head, it's that notable mark of his master's holiness,
 Gehazi: My master, the prophet of Israel, sends word to Naaman the Syrian—are you he?—"Go wash in Jordan seven times and be healed."
 
 ===Chinese===
-基哈西：我主以色列的先知传话给亚兰人乃缦——你就是他吗？——"去在约旦河里沐浴七次，便得痊愈。"
+
+基哈西：我主以色列的先知传话给亚兰人乃缦——你就是他吗？——“去在约旦河里沐浴七次，便得痊愈。”
 
 ===Original===
 Naaman: What insolence is this? Am I a man To be put off with surly messengers? Has not Damascus rivers more renowned Than this rude, torrent Jordan? Crystal streams, Abana! Pharpar! flowing smoothly through A paradise of roses? Might I not Have bathed in them and been restored at ease? Come up, Saballidin, and guide me home!
@@ -340,7 +349,8 @@ Elisha: Thou needest not This load of earth to build a shrine for Him; Yet take 
 Naaman: I know them well! Yet when my master goes To worship in the House of Rimmon, I Must enter with him; for he trusts me, leans Upon my hand; and when he bows himself I cannot help but make obeisance too— But not to Rimmon! To my country's king I'll bow in love and honour. Will the Lord Pardon thy servant in this thing?
 
 ===Chinese===
-乃缦：这些我深知！然而当主上进入临门之家敬拜时，我必须随他而入；因为他信任我，倚靠我的手搀扶；当他俯伏时，我不得不也一同屈身——但并非拜临门！我向我所爱的、所尊崇的国王屈身。愿主在此事上饶恕你的仆人吗？
+
+乃缦：这些我深知！然而当主上进入临门之家敬拜时，我必须随他而入；因为他信任我，倚靠我的手搀扶；当他俯伏时，我不得不也一同屈身——但并非拜临门！我向我所爱的、所尊崇的国王屈身。主会在此事上饶恕你的仆人吗？
 
 ===Original===
 Elisha: My son, Peace has been granted thee. 'Tis thine to find The only way to keep it. Go in peace.

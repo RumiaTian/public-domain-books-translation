@@ -6,7 +6,7 @@ To
 with a good deal of gratitude
 
 ===Chinese===
-谨以
+谨献给
 
 **G. 卡尔索普（G. Calthrop）**
 

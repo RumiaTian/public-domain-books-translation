@@ -106,7 +106,7 @@ After that there was a ride on a flat car on a light railway and another in an a
 I finally brought up in General Hospital Number 12 in Rouen. I was there four days and had a real bath﻿—a genuine boiling out. Also had some shrapnel picked out of my anatomy. I got in fairly good shape, though still in a good deal of dull pain. It was a glad day when they put a batch of us on a train for Havre, tagged for Blighty. We went direct from the train to the hospital ship, *Carisbrook Castle*. The quarters were good﻿—real bunks, clean sheets, good food, careful nurses. It was some different from the crowded transport that had taken me over to France.
 
 ===Chinese===
-之后，先在轻便铁路的平板车上坐一程，又换救护车坐一程，开车的是个美国司机。断断续续的谈话声顺着风飘回后厢，说的是百老汇和纽瓦克（Newark）的一个姑娘。我几次想法子攒足劲头，好喊一嗓子问问那小子是哪里人，都没成。到这时为止，我一直没怎么疼。等到了一所正规包扎所，军医又把我从头到脚查了一遍，说：
+之后，先在轻便铁路的平板车上坐一程，又换救护车坐一程，开车的是个美国司机。断断续续的谈话声顺着风飘回后厢，说的是百老汇和纽瓦克（Newark）的一个姑娘。我几次想法子攒足劲头，好喊一嗓子问问那小子是哪里人，都没成。到这时为止，我一直没怎么疼。等到了一所正规包扎所，军医官又把我从头到脚查了一遍，说：
 
 “你够上布莱蒂了，孩子。”一块榴霰弹片还是别的什么，穿过了我的右上臂，堪堪避开了骨头，留下一个半美元银币大小的窟窿。左肩里嵌满了榴霰弹碎片，开始疼得发了狂。又是茶。又是朗姆酒。又是“香烟”。又昏了一回。再醒来时，有人正往我胸口扎皮下注射针，打的是防破伤风血清；没多久，我就被安顿进一列白瓷漆的红十字专列，一位漂亮护士在给我量体温。我爱那位护士。她看上去有股清凉圣洁的气度。
 

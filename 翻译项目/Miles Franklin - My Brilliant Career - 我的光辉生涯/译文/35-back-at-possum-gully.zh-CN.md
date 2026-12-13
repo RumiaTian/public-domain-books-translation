@@ -66,8 +66,6 @@ On the morrow, the first time we were alone, Horace seized the opportunity of ho
 ===Chinese===
 第二天，头一回只我们两个独处时，霍勒斯便抓住机会大倒*他*的苦水。横竖没用了，他对袋熊谷腻烦透顶：再熬上一年，然后撂挑子走人，哪怕落得背起行囊去流浪也认了。他才不打算一辈子当牛做马，流血流汗却叫老头子把出产吞下肚；再说养奶牛这营生根本榨不出名堂。不是旱就是涝，外加毛毛虫和蚂蚱。
 
----
-
 ===Original===
 Among my brothers and sisters I quickly revived to a certain extent, and mother asserted her opinion that I had not been ill at all, but had made up my mind to torment her; had not taken sufficient exercise, and might have had a little derangement of the system but nothing more. It was proposed that I should return to Barney’s Gap. I demurred, and was anathematized as ungrateful and altogether corrupt, that I would not go back to M’Swat, who was so good as to lend my father money out of pure friendship; but for once in my life I could not be made submit by either coercion or persuasion. Grannie offered to take one of us to Caddagat; mother preferred that Gertie should go. So we sent the pretty girl to dwell among her kindred in a land of comfort and pleasure.
 
@@ -91,8 +89,6 @@ Oh that a preacher might arise and expound from the Book of books a religion wit
 
 ===Chinese===
 啊，但愿有一位传道人站起来，从那书中之书里阐发出一种有上帝的宗教、一种心里有热肠的宗教——一种基督的宗教，好废除那以体面为中心的冰冷传说——正是那传说，盖起巍巍大殿，叫富人倚着丝绸跪垫高卧，叫穷人在殿影之下凋零灭没。
-
----
 
 ===Original===
 Through the hot dry summer, then the heartless winter and the scorching summer again which have spent themselves since Gertie’s departure, I have struggled hard to do my duty in that state of life unto which it had pleased God to call me, and sometimes I have partially succeeded. I have had no books or papers, nothing but peasant surroundings and peasant tasks, and have encouraged peasant ignorance﻿—ignorance being the mainspring of contentment, and contentment the bedrock of happiness; but it is all to no purpose. A note from the other world will strike upon the chord of my being, and the spirit which has been dozing within me awakens and fiercely beats at its bars, demanding some nobler thought, some higher aspiration, some wider action, a more saturnalian pleasure, something more than the peasant life can ever yield. Then I hold my spirit tight till wild passionate longing sinks down, down to sickening dumb despair, and had I the privilege extended to Job of old﻿—to curse God and die﻿—I would leap at it eagerly.

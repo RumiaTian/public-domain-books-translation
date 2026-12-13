@@ -1,15 +1,16 @@
 ## XV Circumstantial Evidence / 十五 间接证据
+
 ===Original===
 The morning after the hearing saw me setting forth on my round in more than usually good spirits. The round itself was but a short one, for my list contained only a couple of “chronics,” and this, perhaps, contributed to my cheerful outlook on life. But there were other reasons. The decision of the Court had come as an unexpected reprieve and the ruin of my friends’ prospects was at least postponed. Then, I had learned that Thorndyke was back from Bristol and wished me to look in on him; and, finally, Miss Bellingham had agreed to spend this very afternoon with me, browsing round the galleries at the British Museum.
 
 ===Chinese===
-开庭次日清晨，我出门巡诊，心绪比平日格外轻快。这趟巡诊本身不过短短一程，因为名单上只有两三名“老病号”，这或许也给我的人生观添了几分亮色。但还有别的缘故。法院的裁决竟成了一场出乎意料的缓刑，至少，朋友们前景的倾覆是被推迟了。再者，我已得知桑代克从布里斯托尔回来了，要我过去看他；最后，贝林厄姆小姐已经应允，就在今天下午陪我一同去大英博物馆的展厅里浏览盘桓。
+开庭次日清晨，我出门巡诊，心绪比平日格外轻快。这趟巡诊本身不过短短一程，因为名单上只有两名“老病号”，这或许也给我的人生观添了几分亮色。但还有别的缘故。法院的裁决竟成了一场出乎意料的缓刑，至少，朋友们前景的倾覆是被推迟了。再者，我已得知桑代克从布里斯托尔回来了，要我过去看他；最后，贝林厄姆小姐已经应允，就在今天下午陪我一同去大英博物馆的展厅里浏览盘桓。
 
 ===Original===
 I had disposed of my two patients by a quarter to eleven, and three minutes later was striding down Mitre Court, all agog to hear what Thorndyke had to say with reference to my notes on the inquest. The “oak” was open when I arrived at his chambers, and a modest flourish on the little brass knocker of the inner door was answered by my quondam teacher himself.
 
 ===Chinese===
-十点三刻之前，我已经把两三名病人打发停当；三分钟后，便大步流星地下了米特巷（Mitre Court），心急火燎地想听听桑代克对我的验尸记录有何见教。来到他的寓所，外层那道“橡木门”开着，我在内门那只小铜门环上斯斯文文地叩了一记，前来应门的，正是我昔日的老师本人。
+十点三刻之前，我已经把两名病人打发停当；三分钟后，便大步流星地下了米特巷（Mitre Court），心急火燎地想听听桑代克对我的验尸记录有何见教。来到他的寓所，外层那道“橡木门”开着，我在内门那只小铜门环上斯斯文文地叩了一记，前来应门的，正是我昔日的老师本人。
 
 ===Original===
 “How good of you, Berkeley,” he said, shaking hands genially, “to look me up so early. I am alone, just looking through the report of the evidence of yesterday’s proceedings.”
@@ -291,7 +292,7 @@ A minute or two later we went our respective ways, Thorndyke toward Lombard Stre
 There was only one message awaiting me, and when Adolphus had delivered it (amidst mephitic fumes that rose from the basement, premonitory of fried plaice), I pocketed my stethoscope and betook myself to Gunpowder Alley, the aristocratic abode of my patient, joyfully threading the now familiar passages of Gough Square and Wine Office Court, and meditating pleasantly on the curious literary flavor that pervades these little-known regions. For the shade of the author of *Rasselas* still seems to haunt the scenes of his Titanic labors and his ponderous but homely and temperate rejoicings. Every court and alley whispers of books and of the making of books: forms of type, trundled noisily on trolleys by ink-smeared boys, salute the wayfarer at odd corners; piles of strawboard, rolls or bales of paper, drums of printing-ink or roller composition stand on the pavement outside dark entries; basement windows give glimpses into Hadean caverns tenanted by legions of printer’s devils; and the very air is charged with the hum of press and with odors of glue and paste and oil. The entire neighborhood is given up to the printer and binder; and even my patient turned out to be a guillotine-knife grinder﻿—a ferocious and revolutionary calling strangely at variance with his harmless appearance and meek bearing.
 
 ===Chinese===
-只有一张留言条等着我。阿道弗斯把它交到我手里（其时地下室正腾起一股恶臭的烟气，预示着炸鲽鱼将上灶），我便揣起听诊器，往火药巷（Gunpowder Alley）——我那位高贵病人的府邸——去；一路欢欢喜喜，穿行高夫广场（Gough Square）和酒务巷（Wine Office Court）这些如今已走熟了的巷弄，悠然玩味着弥漫在这些僻静角落里的奇特书香。因为《拉塞拉斯》（*Rasselas*）作者的幽魂，似乎仍在这些旧址间流连——流连他那些泰坦式的浩大劳作，和他那笨重而家常、有节制的欢庆。每一条院落与巷子，都在悄声议论着书、议论着书的制作：浑身墨污的少年推着小车，把一版版活字轰隆隆地运过，在古怪的拐角向行人致意；草纸板的堆垛、成卷成捆的纸张、一桶桶的印刷油墨或墨辊胶，陈列在黑洞洞的门户旁的人行道上；地下室的窗口里，可以瞥见一座座冥府般的窟穴，穴中糜集着成群的印刷小鬼；连空气里都饱含着印刷机的嗡鸣，饱含着胶水、糨糊和油料的气味。整个街坊全交给了印刷匠与装订匠；连我这位病人，到头来也查出是一位闸刀磨刀匠——一门凶悍而革命的营生，同他那无害的相貌与温顺的举止奇怪地不相称。
+只有一张留言条等着我。阿道弗斯把它交到我手里（其时地下室正腾起一股恶臭的烟气，预示着炸鲽鱼将上灶），我便揣起听诊器，往火药巷（Gunpowder Alley）——我那位高贵病人的府邸——去；一路欢欢喜喜，穿行高夫广场（Gough Square）和酒务巷（Wine Office Court）这些如今已走熟了的巷弄，悠然玩味着弥漫在这些僻静角落里的奇特书香。因为《拉塞拉斯》（*Rasselas*）作者的幽魂，似乎仍在这些旧址间流连——流连他那些泰坦式的浩大劳作，和他那笨重而家常、有节制的欢庆。每一条院落与巷子，都在悄声议论着书、议论着书的制作：浑身墨污的少年推着小车，把一版版活字轰隆隆地运过，在古怪的拐角向行人致意；草纸板的堆垛、成卷成捆的纸张、一桶桶的印刷油墨或墨辊胶，陈列在黑洞洞的门户旁的人行道上；地下室的窗口里，可以瞥见一座座冥府般的窟穴，穴中麇集着成群的印刷小鬼；连空气里都饱含着印刷机的嗡鸣，饱含着胶水、糨糊和油料的气味。整个街坊全交给了印刷匠与装订匠；连我这位病人，到头来也查出是一位闸刀磨刀匠——一门凶悍而革命的营生，同他那无害的相貌与温顺的举止奇怪地不相称。
 
 ===Original===
 I was in good time at my tryst, despite the hindrances of fried plaice and invalid guillotinists; but, early as I was, Miss Bellingham was already waiting in the garden﻿—she had been filling a bowl with flowers﻿—ready to sally forth.

@@ -12,11 +12,11 @@ McKnight and Hotchkiss were sauntering slowly down the road as I caught up with 
 ===Chinese===
 麦克奈特（McKnight）和霍奇基斯（Hotchkiss）正沿着马路缓缓溜达，我赶上了他们。一如既往，那个小个子正在琢磨某个深奥的思维难题。
 
-"问题是这样的，"他眉头紧锁地说，"如果一个左撇子，站在照片中那个人的位置上，从车厢上跳下来，他会不会扭伤右脚踝？我的理论是，一个惯用右手的人准备那样跳下去的时候，他会用右手抓住，然后在恰当的时候右脚先着地。当然——"
+“问题是这样的，”他眉头紧锁地说，“如果一个左撇子，站在照片中那个人的位置上，从车厢上跳下来，他会不会扭伤右脚踝？我的理论是，一个惯用右手的人准备那样跳下去的时候，他会用右手抓住，然后在恰当的时候右脚先着地。当然——”
 
-"我想，虽然我不确定，"麦克奈特插嘴道，"一个人不管是双手灵巧还是只有一只手，从'华盛顿特快'（Washington Flier）上跳下去，最可能着地的部位应该是脑袋。"
+“我想，虽然我不确定，”麦克奈特插嘴道，“一个人不管是双手灵巧还是只有一只手，从‘华盛顿号特快’（Washington Flier）上跳下去，最可能着地的部位应该是脑袋。”
 
-"不管怎么说，"我插了一句，"沙利文用左手还是右手有什么关系？一副手铐就能让他两只手都废掉。"
+“不管怎么说，”我插了一句，“沙利文用左手还是右手有什么关系？一副手铐就能让他两只手都废掉。”
 
 ===Original===
 As usual when one of his pet theories was attacked, Hotchkiss looked aggrieved.
@@ -32,13 +32,13 @@ As usual when one of his pet theories was attacked, Hotchkiss looked aggrieved.
 ===Chinese===
 每当他的得意理论遭到攻击，霍奇基斯总会露出一脸委屈。
 
-"亲爱的先生，"他抗议道，"你难道不明白这跟案子有什么关系吗？发现死者时他是什么姿势？"
+“亲爱的先生，”他抗议道，“你难道不明白这跟案子有什么关系吗？发现死者时他是什么姿势？”
 
-"仰面朝天，"我立即答道，"头朝车头方向。"
+“仰面朝天，”我立即答道，“头朝车头方向。”
 
-"很好，"他反驳道，"那又怎样？心脏位于第五肋间隙下方，一记右手击打要么是向下，要么是直刺。
+“很好，”他反驳道，“那又怎样？心脏位于第五肋间隙下方，一记右手击打要么是向下，要么是直刺。
 
-"但是，先生们，匕首的刺入点在心脏下方，是由下往上刺的！哈林顿（Harrington）头朝车头仰面躺着，走廊里的人只能用左手。"
+“但是，先生们，匕首的刺入点在心脏下方，是由下往上刺的！哈林顿（Harrington）头朝车头仰面躺着，走廊里的人只能用左手。”
 
 ===Original===
 McKnight's eyes sought mine and he winked at me solemnly as I unostentatiously transferred the hat I was carrying to my right hand. Long training has largely counterbalanced heredity in my case, but I still pitch ball, play tennis and carve with my left hand. But Hotchkiss was too busy with his theories to notice me.
@@ -58,11 +58,11 @@ McKnight glanced at me, gave the agent's hand a final shake, and climbed on boar
 
 我们勉强赶上了回巴尔的摩的火车，但麦克奈特利用那一秒钟的延误热情地跟车站调度员握了握手。
 
-"我要向你表达我的敬意，"他满面春风地说，"以你的才干，在这儿简直是屈才了。你该去当个城市警察，我的朋友。"
+“我要向你表达我的敬意，”他满面春风地说，“以你的才干，在这儿简直是屈才了。你该去当个城市警察，我的朋友。”
 
 调度员看起来有点将信将疑。
 
-"那位年轻女士才是一直让我别出声的人，"他说。
+“那位年轻女士才是一直让我别出声的人，”他说。
 
 麦克奈特瞥了我一眼，最后又跟调度员握了握手，然后登上了车。但我非常清楚，他已经猜到了我耽搁的原因。
 
@@ -78,15 +78,15 @@ He was very silent on the way home. Hotchkiss, too, had little to say. He was re
 "Only yesterday you were the suspicious one," he retorted, and we lapsed into strained silence.
 
 ===Chinese===
-回家的路上他沉默寡言。霍奇基斯也没多少话。他正聚精会神地翻阅自己的笔记，不时停下来用铅笔添上几笔。快下车时里奇（Richey）转向我。"我猜她系在门上的那把钥匙就是开那扇门的吧？"
+回家的路上他沉默寡言。霍奇基斯也没多少话。他正聚精会神地翻阅自己的笔记，不时停下来用铅笔添上几笔。快下车时里奇（Richey）转向我。“我猜她系在门上的那把钥匙就是开那扇门的吧？”
 
-"大概吧。我没问她。"
+“大概吧。我没问她。”
 
-"她居然把那个家伙锁在里面，有意思，"他若有所思地说。
+“她居然把那个家伙锁在里面，有意思，”他若有所思地说。
 
-"你完全可以相信，她做每件事都有充分的理由。里奇，我希望你别老是怀疑别人的动机，"我诚恳地说。
+“你完全可以相信，她做每件事都有充分的理由。里奇，我希望你别老是怀疑别人的动机，”我诚恳地说。
 
-"昨天你才是那个疑神疑鬼的人，"他回敬道，我们又陷入了尴尬的沉默。
+“昨天你才是那个疑神疑鬼的人，”他回敬道，我们又陷入了尴尬的沉默。
 
 ===Original===
 It was late when we got to Washington. One of Mrs. Klopton's small tyrannies was exacting punctuality at meals, and, like several other things, I respected it. There are always some concessions that should be made in return for faithful service.
@@ -100,7 +100,7 @@ So, as my dinner hour of seven was long past, McKnight and I went to a little re
 
 因此，既然晚餐时间七点早已过去，麦克奈特和我便去了市中心一家小餐馆，他们那儿做的奶油蘑菇鸡块（chicken à la King）相当不错。霍奇基斯节俭惯了，已经去了他住的那家按美式包餐收费的小旅馆。
 
-"我想想些事情，"他回应我共进晚餐的邀请时说，"而且，反正我在住的地方付同样的价钱，吃不吃都一样，何必出去吃。"
+“我想想些事情，”他回应我共进晚餐的邀请时说，“而且，反正我在住的地方付同样的价钱，吃不吃都一样，何必出去吃。”
 
 ===Original===
 The day had been hot, and the first floor dining-room was sultry in spite of the palms and fans which attempted to simulate the verdure and breezes of the country.
@@ -114,7 +114,7 @@ Over in a corner half a dozen boys on their way back to school were ragging a pe
 
 餐厅里挤满了典型的夏日夜晚的人潮，我们在一个蒸人的角落坐了几分钟之后，起身去了楼上的小餐厅。这里没那么热，我们在窗边舒舒服服地坐了下来。
 
-角落里有五六个返校途中 boys 正在戏弄一个汗流浃背的侍者，那场面正合麦克奈特的口味，他坚持要过去凑热闹。但他们的桌子坐满了，而且不知怎的，那种玩笑对我来说已经索然无味了。
+角落里有五六个返校途中的大学生正在戏弄一个汗流浃背的侍者，那场面正合麦克奈特的口味，他坚持要过去凑热闹。但他们的桌子坐满了，而且不知怎的，那种玩笑对我来说已经索然无味了。
 
 ===Original===
 Not far from us a very stout, middle-aged man, apoplectic with the heat, was elephantinely jolly for the benefit of a bored-looking girl across the table from him, and at the next table a newspaper woman ate alone, the last edition propped against the water-bottle before her, her hat, for coolness, on the corner of the table. It was a motley Bohemian crowd.
@@ -136,9 +136,9 @@ When the chicken came, I still found myself gazing now and then at the abstracte
 The woman sat still for a moment; then, with an apparent resolution to make the best of it, she began slowly to eat the meal before her.
 
 ===Chinese===
-"他看上去很憔悴，不是吗？"麦克奈特举着酒单，装作在看的样子说。"那女的是谁？"
+“他看上去很憔悴，不是吗？”麦克奈特举着酒单，装作在看的样子说。“那女的是谁？”
 
-"你问我，我问谁，"我同样举着菜单答道。
+“你问我，我问谁，”我同样举着菜单答道。
 
 鸡肉端上来后，我仍然不时瞥向旁边那对心不在焉的男女。显然他们聊的话题很不愉快。布朗森吃得很少，那个女人则一口没动。最后他站起身，把椅子哐地一推，往侍者手里塞了一张钞票，大步流星地走了。
 
@@ -168,13 +168,13 @@ I ate little after that. The situation was rather bad for me, I began to see. He
 Then, too, she could say that she had seen me, just after the wreck, with a young woman from the murdered man's car, and thus probably bring Alison West into the case.
 
 ===Chinese===
-"是谁？"麦克奈特压低声音问。
+“是谁？”麦克奈特压低声音问。
 
-"安大略号那个女人。"我几乎是用唇语说出这几个字的。麦克奈特挑起了眉毛，更加饶有兴致地打量着那个黑衣身影。
+“安大略号那个女人。”我几乎是用唇语说出这几个字的。麦克奈特挑起了眉毛，更加饶有兴致地打量着那个黑衣身影。
 
 从那以后我几乎没怎么吃东西。我开始意识到，情况对我来说相当不妙。这个女人只要愿意，并且有动机这么做，就能以重罪指控把我送进监狱。她跟警察说一句话，礼貌的监视就会变成积极的干预。
 
-而且，她还可以说她在海难刚发生后看到我和被害者车厢里的一个年轻女人在一起，这样一来很可能把艾莉森·韦斯特（Alison West）也卷进案子。
+而且，她还可以说她在车祸刚发生后看到我和被害者车厢里的一个年轻女人在一起，这样一来很可能把艾莉森·韦斯特（Alison West）也卷进案子。
 
 ===Original===
 It is not surprising, then, that I ate little. The woman across seemed in no hurry to go. She loitered over a demitasse, and that finished, sat with her elbow on the table, her chin in her hand, looking darkly at the changing groups in the room.
@@ -192,7 +192,7 @@ It was a relief when the meal was over. We got our hats and were about to leave 
 
 饭吃完了，我松了一口气。我们拿起帽子正要离开餐厅，一个侍者碰了碰我的手臂。
 
-"打扰了，先生，"他说，"窗边那桌的女士——那位穿黑衣服的女士，先生——想跟您说几句话。"
+“打扰了，先生，”他说，“窗边那桌的女士——那位穿黑衣服的女士，先生——想跟您说几句话。”
 
 ===Original===
 I looked down between the rows of tables to where the woman sat alone, her chin still resting on her hand, her black eyes still insolently staring, this time at me.
@@ -204,6 +204,6 @@ I looked down between the rows of tables to where the woman sat alone, her chin 
 ===Chinese===
 我顺着一排排桌子之间的过道望过去，那个女人独自坐在那里，下巴仍然搁在手上，一双黑眼睛依然傲慢地盯着——这次是盯着我。
 
-"我得过去一下，"我急忙对麦克奈特说，"她知道那件事的全部内情，而且她做敌人会很可怕。"
+“我得过去一下，”我急忙对麦克奈特说，“她知道那件事的全部内情，而且她做敌人会很可怕。”
 
-"我不太喜欢她那双眼睛，"麦克奈特瞥了她一眼后说，"最好哄哄她。回见。"
+“我不太喜欢她那双眼睛，”麦克奈特瞥了她一眼后说，“最好哄哄她。回见。”

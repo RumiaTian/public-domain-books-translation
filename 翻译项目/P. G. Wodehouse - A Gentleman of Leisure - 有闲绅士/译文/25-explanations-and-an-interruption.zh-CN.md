@@ -66,8 +66,6 @@ There was another upheaval, and his lordship emerged, his yellow locks ruffled a
 
 「脑袋让大衣还是什么的东西给卡住了，」他一五一十地解释道。「哈啰，皮特！」
 
----
-
 ===Original===
 Pressed rigid against the wall, Molly had listened with growing astonishment to the movements on the other side of the curtain. Her mystification deepened every moment. It seemed to her that the room was still in darkness. She could hear the sound of breathing; and then the light of the lantern caught her eye. Who could this be, and why had he not switched on the electric light?
 
@@ -340,7 +338,7 @@ His lordship stared.
 
 「这是怎么回事？」他说。「你不认识他，对吧？」
 
-「我在纽约「闲逛者」俱乐部认识他的。我的一位演员朋友——就是方才提到的那个米夫林——把他作为客人请了来。他打皮克牌大赚其钱。那地方可不乏相当的高手。难怪你觉得他是个前程远大的门徒。」
+「我在纽约『闲逛者』俱乐部认识他的。我的一位演员朋友——就是方才提到的那个米夫林——把他作为客人请了来。他打皮克牌大赚其钱。那地方可不乏相当的高手。难怪你觉得他是个前程远大的门徒。」
 
 「这么——这么说——好家伙！那他就是个见鬼的老千？」
 

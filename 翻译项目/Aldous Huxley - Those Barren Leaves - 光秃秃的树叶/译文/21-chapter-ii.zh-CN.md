@@ -76,9 +76,7 @@ I could write a better handbook of the art than old Parini.”
 
 > E fastidio insoffribile accompagna
 
-> Or io t’insegnero.
-
-（意语大意：人生的时日又无聊又迟缓，漫长的倦怠与难忍的烦腻步步相随；如何将其消磨排遣，如今我来教你。）
+> Or io t’insegnero.<br>（意语大意：人生的时日又无聊又迟缓，漫长的倦怠与难忍的烦腻步步相随；如何将其消磨排遣，如今我来教你。）
 
 「这门艺术，我能写出一本比老帕里尼更高明的手册来。」
 

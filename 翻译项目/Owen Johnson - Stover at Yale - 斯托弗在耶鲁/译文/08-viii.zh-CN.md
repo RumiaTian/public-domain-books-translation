@@ -293,7 +293,7 @@ The poodle, for whatever reason, likewise halted and looked around.
 「又对了一回！」
 「我给它剪剪，嗯？」理发师满怀指望地说。
 「有何不可？」麦克纳布说，直望进巴克·沃特斯的眼睛深处。
-「有何不可，比彻？」沃特斯说，把学院基督教青年会（Y. M. C. A.）会长的名号奉送给他。
+「有何不可，比彻？」沃特斯说，把学院基督教青年会会长的名号奉送给他。
 
 ===Original===
 
@@ -342,6 +342,8 @@ The three stationed themselves thoughtfully on the doorstep, watching the libera
 “One dollar, Raphael?”
 
 ===Chinese===
+
+（即基督教青年会。）
 
 「我看这条建议好极了，乔纳森·爱德华兹（Jonathan Edwards），」麦克纳布立刻接上。
 两人连哄带骗施展战略，把狗诱进店堂；不料它一进门就服服帖帖。

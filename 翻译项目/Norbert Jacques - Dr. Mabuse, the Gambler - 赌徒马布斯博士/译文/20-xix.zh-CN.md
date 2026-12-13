@@ -43,13 +43,11 @@ The village was not more than twenty minutes’ distance, and in an inn he found
 
 “施佩里刚到：他还在这里；”施佩里应声冲到了电话机旁。
 
-“施佩里，我遭了一场变故。乔治被抓走了，可我们逃脱了。马上把车开到这儿来，再往车里放一套给我妻子用的旅行连衣裙和大衣。下午两点，我在莱茵河谷的奥厄（Au）火车站等您。”
+“施佩里，我遭了一场变故。乔治被抓走了，可我们逃脱了。马上把车开到这儿来，再往车里放一套给我妻子用的旅行连衣裙和大衣。下午两点，我在莱茵河谷的奥厄（Au）火车站等你。”
 
 “好的，先生。”施佩里答道。
 
 “我管她叫妻子，叫得那么平静，又是故意的。”马布斯暗自思忖，把玩着这个念头；它却似乎隐含着某种近似枷锁的东西。但他把这个念头撇开了，说道：“她就是我的妻子，我私有的财产！……没错，她就是我的。”
-
----
 
 
 ===Original===
@@ -151,8 +149,6 @@ But Mabuse, conscious of his power over the woman he held aloft in his grasp, su
 
 可马布斯意识到自己掌控着这个被他高举在掌中的女人，突然又清醒过来。他再度认清自己活着、安全了，并为此、为自己占有她而感到一阵凶狠的狂喜。他几乎是轻柔地把她放下。这可怜的女人被重新判处了屈辱卑贱的一生，任凭那个支配她的暴君摆布——如今再无法从他的掌心逃脱了。她睁着双眼、无泪地躺到天明，唯一渴求的是滔滔不尽的泪水，好把她一生的苦难永远淹没其中。
 
----
-
 
 ===Original===
 On the morning of the following day Mabuse flew with her from Stuttgart to Berlin.
@@ -195,8 +191,6 @@ Mabuse’s enterprise with regard to Wenk developed slowly. But steadily and sur
 
 马布斯针对文克的图谋进展缓慢。然而，他周身的那张网，却在稳稳地、确然地收紧。……
 
----
-
 
 ===Original===
 Wenk was in Munich again. George had been imprisoned there, and he played the role of a deaf mute. No one had heard a word from him since his arrest. He was confronted with the constables and tradespeople from Schachen who had seen him for many weeks, with the young fellows whom he had tried to hand over to the Foreign Legion, all of whom instantly recognized him, but he did not utter a word.
@@ -230,8 +224,6 @@ He at once travelled thither and took lodgings in the Central district. Mabuse s
 在所有那些城市，警方成伙成伙地抓人，可等把罪犯们一一分拣出来，这个比其余所有人加起来还金贵的要犯，却始终不见踪影。文克猛然醒悟：马布斯必定正取道迂回的路线前往柏林。文克从上级那里获准离开巴伐利亚，同普鲁士法院接上了头，后者委派他赴柏林执行特别任务。
 
 他随即动身前往，在中区落了脚。马布斯看着他抵达车站，一个钟头后便知道了他下榻的地点。他终于把此人够到了手边，就在这座他蓄意完成复仇计划的城市——他一直朝之经营的城市，因为马布斯实际上从未离开柏林。在文克为搜寻那赌客而赶去的所有城市里，出没的都是马布斯的替身，都是他党羽中的人物，由他亲自面授机宜。慕尼黑对于马布斯手中的计划而言太小了。柏林的深渊会是更稳妥的猎场，而狩猎第二天便开了场。
-
----
 
 
 ===Original===

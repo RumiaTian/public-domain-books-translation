@@ -22,7 +22,7 @@ Wilma and I had received our battle equipment from the Gear boss. It consisted o
 “No,” he said. “There was no time to gather anything. All this stuff we cleared from the Susquannas a few hours ago. I was with the Boss on the way down, and he had me jump on ahead and arrange it. But you two had better be moving. He’s beckoning you now.”
 
 ===Chinese===
-“这回看样子要动真格的了，”威尔玛眼睛亮晶晶地对我说。（这里我不妨提一件怪事。“买卖”（business）这个词从 20 世纪的美国词汇里幸存了下来，却已全无“工业”或“贸易”的意思——那些事纯属社群活动，只叫作“做工”和“领物”（clearing）。买卖单指打仗，如此而已。）
+“这回看样子有买卖可做了，”威尔玛眼睛亮晶晶地对我说。（这里我不妨提一件怪事。“买卖”（business）这个词从 20 世纪的美国词汇里幸存了下来，却已全无“工业”或“贸易”的意思——那些事纯属社群活动，只叫作“做工”和“领物”（clearing）。买卖单指打仗，如此而已。）
 
 “这些装备都是从山谷里带来的？”我问装备头领。
 
@@ -72,7 +72,7 @@ These ultrophones were quite different from the one used by Wilma’s companion 
 The Boss’ set was triple powered, so that his orders would cut in on any local conversations, which were indulged in, however, with great restraint, and only for the purpose of maintaining contacts.
 
 ===Chinese===
-这种超波电话，同我救威尔玛脱匪帮毒手那天、她同哨伙伴用的那部大不相同。那部完全装在一个小小的随身匣子里。而我们如今装备的这种，是一对耳盘，各自是独立成套的接收器。它们嵌进我们布盔上耳部的小袋里，几乎隔绝了一切杂音。胸盘同样是独立成套的发信器，捆在颈下几英寸的胸口，靠声带经肌体组织的振动来激发。这种装置的总有效距离约十八英里。接收异常清晰，全无 20 世纪收音机那种显著的天电干扰，音量则同说话人的距离恰成反比之调整、随远近而增减。
+这种超波电话，同我救威尔玛脱匪帮毒手那天、她同哨伙伴用的那部大不相同。那部完全装在一个小小的随身匣子里。而我们如今装备的这种，是一对耳盘，各自是独立成套的接收器。它们嵌进我们布盔上耳部的小袋里，几乎隔绝了一切杂音。胸盘同样是独立成套的发信器，捆在颈下几英寸的胸口，靠声带经肌体组织的振动来激发。这种装置的总有效距离约十八英里。接收异常清晰，全无 20 世纪收音机那种显著的天电干扰，音量则同说话人的距离成正比。
 
 头领的那部是三倍功率，他的命令随时能插进任何局部交谈——不过众人彼此交谈本来就极有节制，只为保持联络。
 

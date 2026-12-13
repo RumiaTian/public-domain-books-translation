@@ -24,7 +24,7 @@ This is the miracle of the resurrection; he who has cast off his mortal coil and
 
 若不是领受了上帝恩宠的禀赋，或赢得了勇敢承受磨难的酬报，谁也到不了亲切的孤独的心脏。在门外，你必须卸下路途的尘土、尘世粗厉的嗓音与卑琐的念头，卸下利己之心、虚荣之心，卸下因情场或抱负失意而起的可怜的愤懑。——必定要这样，就像那些纯洁的俄耳甫斯教亡灵——他们的金箔为我们留存了临终的声音——灵魂逃离痛苦的轮回，赤裸而孤单地呈现在记忆之湖淌出的寒泉之前。
 
-这便是复活的奇迹；那抛却了皮囊、自以为失去了一切的人，发觉自己才刚刚踏上真正的生命。不但他人连同他自己一齐归还给他，他还看清了：直到此刻为止，他从来不曾真正拥有过他们。在外面的人群里，四周的人紧挤着他，他怎能越过那些脑袋望出去？他也不可能长久凝视那些影响着他的人的眼睛——哪怕是他们是他最亲爱的人——因为他们贴得太近了。没有时间，也没有距离。我们只觉得身体彼此挤压，被共同的命运紧紧缠绕，抛在芸芸众生那浑浊的激流上。克莱朗博感到，直到儿子死后，他才算真正看见过他；而他与罗西娜彼此相认的那短短一个钟头，也正是苦难之力挣断了一场恶幻的枷锁的一个钟头。
+这便是复活的奇迹；那抛却了皮囊、自以为失去了一切的人，发觉自己才刚刚踏上真正的生命。不但他人连同他自己一齐归还给他，他还看清了：直到此刻为止，他从来不曾真正拥有过他们。在外面的人群里，四周的人紧挤着他，他怎能越过那些脑袋望出去？他也不可能长久凝视那些影响着他的人的眼睛——哪怕他们是他最亲爱的人——因为他们贴得太近了。没有时间，也没有距离。我们只觉得身体彼此挤压，被共同的命运紧紧缠绕，抛在芸芸众生那浑浊的激流上。克莱朗博感到，直到儿子死后，他才算真正看见过他；而他与罗西娜彼此相认的那短短一个钟头，也正是苦难之力挣断了一场恶幻的枷锁的一个钟头。
 
 ===Original===
 Now that by means of successive eliminations, he had arrived at solitude, he felt withdrawn from the passions of the living, but they stood out all the more to him in a kind of lucid intimacy. All, not only his wife and children, but the millions of beings whom he had thought to embrace in an oratorical affection; they all painted themselves on the dark background. On the sombre river of destiny which sweeps humanity away, and which he had confounded with it, appeared millions of struggling living fragments—men; and each had his own personality, each was a whole world of joy and sorrow, dreams and efforts and each was I. I bend over him and it is myself I see; “I,” say the eyes, and the heart repeats “I.” My brothers, at last I understand you, for your faults are also mine, even to the fury with which you pursue me; I recognise that also, for it is once more I.
@@ -100,11 +100,11 @@ Madame Clerambault had not the temper of a Roman matron, nor even of that high-s
 “My poor wife, it is awfully hard on you … Yes, you are right,” and then waited till the shower was over. But this tone upset Madame Clerambault, who was furious because she felt she had no hold on her husband. She knew perfectly that though he appeared to agree with her she could not turn him from his course of action. Despairing of success, she went off to pour her troubles into the ears of her brother. Leo Camus made no attempt to disguise his opinion that the best thing she could do was to get a divorce, which he represented to her as a duty. This, however, was going a little too far; she was, after all, a respectable bourgeoise, and the traditional horror of divorce reawakened her profound fidelity and made her think the remedy worse than the disease; so they remained united on the surface, but intimacy between them was gone.
 
 ===Chinese===
-克莱朗博还是从报纸上才知道自己上了名单，报上洋洋得意地喘着气：「我们总算抓住他了。」……如今一切都清楚了：一个人若是想法和世上其余的人不同，那底下必有什么卑鄙的动机，这岂不是像白昼一样明白么？寻找，就寻见……他们寻见了，而且不必再往下找，巴黎一家报纸便宜布了克莱朗博的「叛国」。起诉书里其实找不出这两个字的影子；可司法并不认为纠正人们的错误是它的分内事。克莱朗博被传到预审法官面前，恳求告诉他究竟被控何罪，终归徒然。法官客客气气，对他这样声名在外的人物表示出应有的礼遇，但似乎并不急于结案；那样子几乎像是在等待什么……等什么呢？当然是等那桩罪案了！
+克莱朗博还是从报纸上才知道自己上了名单，报上洋洋得意地喘着气：「我们总算抓住他了。」……如今一切都清楚了：一个人若是想法和世上其余的人不同，那底下必有什么卑鄙的动机，这岂不是像白昼一样明白么？寻找，就寻见……他们寻见了，而且不必再往下找，巴黎一家报纸便宣布了克莱朗博的「叛国」。起诉书里其实找不出这两个字的影子；可司法并不认为纠正人们的错误是它的分内事。克莱朗博被传到预审法官面前，恳求告诉他究竟被控何罪，终归徒然。法官客客气气，对他这样声名在外的人物表示出应有的礼遇，但似乎并不急于结案；那样子几乎像是在等待什么……等什么呢？当然是等那桩罪案了！
 
 克莱朗博太太没有罗马烈女的气性，也比不上二十年前那桩把法兰西撕成两半的著名案件里那位刚烈的犹太女子——公众的不义反倒使她把丈夫搂得更紧。她怀着法国小资产阶级对官府判词那种怯懦的、本能的敬畏。她虽知道对克莱朗博的指控毫无根据，却觉得「被控告」本身就是一桩耻辱，而这耻辱也落在她身上，她无法默默忍受。不幸的是，克莱朗博在回答她的责备时，无意中走上了最糟的一条路：他非但不为自己辩白，反而只说：
 
-「我可怜的妻，这叫你太难堪了……是，你说得对。」然后就等着这阵雨过去。这种口气反而把克莱朗博太太激怒了，因为她觉得自己抓不住丈夫，气得要命。她心里透亮：他嘴上应着她，行动上却断不会回头的。眼见无望，她便跑到哥哥那里去倾诉苦水。莱奥·卡米毫不掩饰他的看法：她顶好去办离婚，还说这是她的本分。这就有点过头了；她到底是个体面的资产阶级太太，对离婚的传统恐惧唤醒了她深藏的忠贞，使她觉得这药比病更凶；于是两人表面上仍是夫妻，夫妻间的亲密却没有了。
+「我可怜的妻，这叫你太难堪了……是，你说得对。」然后就等着这阵雨过去。这种口气反而把克莱朗博太太激怒了，因为她觉得自己抓不住丈夫，气得要命。她心里透亮：他嘴上应着她，行动上却断不会回头的。眼见无望，她便跑到弟弟那里去倾诉苦水。莱奥·卡米毫不掩饰他的看法：她顶好去办离婚，还说这是她的本分。这就有点过头了；她到底是个体面的资产阶级太太，对离婚的传统恐惧唤醒了她深藏的忠贞，使她觉得这药比病更凶；于是两人表面上仍是夫妻，夫妻间的亲密却没有了。
 
 ===Original===
 Rosine was out nearly all day, for in order to forget her unhappiness she was taking a course in trained nursing, and she passed a large part of her time away from home. Even when she was at home her thoughts seemed far away, and Clerambault had never regained his former place in his daughter’s heart; another filled it now—Daniel. She treated her father coldly; he was the cause of her separation from the man of her heart, and this was a way of punishing him. And though she was too just not to reproach herself, still she could not alter; injustice is sometimes a consolation.
@@ -452,7 +452,7 @@ The disastrous folly of it had been clear to him at once, and this he owed not o
 
 「弗罗芒的就是那一种。」沙斯特内说。「他是英雄，因为他别的什么都做不成了，连做人也做不成；可他最可爱的一点是：尽管如此，他仍是一个真正的人。」
 
-第二天，克莱朗博同弗罗芒长谈了一次，这句话的真实性得到了充分的印证。这青年在自己的生命被毁之后勇气仍不离身，这就更值得称道，因为他从不曾自命为克己的使徒。他原怀着远大的希望和强健的抱负，以他的才华和蓬勃的青春，这些原是全然相称的；可不象他的朋友沙斯特内那样，他对于这场战争，从来不曾有过片刻的幻想。
+第二天，克莱朗博同弗罗芒长谈了一次，这句话的真实性得到了充分的印证。这青年在自己的生命被毁之后勇气仍不离身，这就更值得称道，因为他从不曾自命为克己的使徒。他原怀着远大的希望和强健的抱负，以他的才华和蓬勃的青春，这些原是全然相称的；可不像他的朋友沙斯特内那样，他对于这场战争，从来不曾有过片刻的幻想。
 
 这场大祸的痴愚，他一眼就看穿了；这不光亏得他敏锐的心智，也亏得那位启迪他的天使——从他的襁褓之时起，就用她自己纯净的精神，织成了儿子的灵魂。
 
@@ -482,9 +482,9 @@ Edmé Froment was not in the least a Tolstoyan pacifist. At first he thought the
 The young disciple was disposed to go farther than his master. Clerambault, who was naturally affectionate and rather weak, found his joy in communion with other men, and suffered even when divided in spirit from their errors. He was a confirmed self-doubter. He was prone to look in the eyes of the crowd for agreement with his ideas. He exhausted himself in futile efforts to reconcile his inward beliefs with the aspirations and the social struggles of his time. Froment, who had the soul of a chieftain in a helpless body, dauntlessly maintained that for him who bears the torch of a lofty ideal it is an absolute duty to hold it high over the heads of his comrades; that it would be wrong to confuse it in the other illuminations. The commonplace of democracies that Voltaire had less wit than Mr. Everybody is nonsense. … “*Democritus ait; Unus mihi pro populo est.* … To me an individual is as good as a thousand.” … Our modern faith sees in the social group the summit of human evolution, but where is the proof? Froment thought the greatest height was reached in an individual superiority. Millions of men have lived and died to produce one perfect flower of thought, for such are the superb and prodigal ways of nature. She spends whole peoples to make a Jesus, a Buddha, an Aeschylus, a Vinci, a Newton, or a Beethoven; but without these men, what would the people have been? Or humanity itself? We do not hold with the egotist ideal of the Superman. A man who is great is great for all his fellows; his individuality expresses and often guides millions of others; it is the incarnation of their secret forces, of their highest desires; it concentrates and realises them. The sole fact that a man was Christ, has exalted and lifted generations of humanity, filling them with the divine energy; and though nineteen centuries have since passed, millions have not ceased to aspire to the height of this example, though none has attained to it.
 
 ===Chinese===
-埃德梅·弗罗芒丝毫不带托尔斯泰式的和平主义。起初他把这场战争看作痴愚多于罪恶；倘若他是自由的，他也会象佩罗坦那样，退入艺术与思想的高雅赏玩之中，不去尝试同主流舆论对抗那件无望的事——对那舆论，他当时觉得鄙夷多于怜悯。自打他被强征参战，他不得不承认：这痴愚已被苦难如此大量地赎偿，再对它有所添加便是多余的了。人已在世上造出了自己的地狱，无须再行谴责。他在巴黎休假时，偶然读到克莱朗博的文章；这些文章让他看到，他还有比充当苦难同伴们的裁判官更好的事可做；去努力解救他们、同时担起自己那份共同的担子，要高贵得多。
+埃德梅·弗罗芒丝毫不带托尔斯泰式的和平主义。起初他把这场战争看作痴愚多于罪恶；倘若他是自由的，他也会像佩罗坦那样，退入艺术与思想的高雅赏玩之中，不去尝试同主流舆论对抗那件无望的事——对那舆论，他当时觉得鄙夷多于怜悯。自打他被强征参战，他不得不承认：这痴愚已被苦难如此大量地赎偿，再对它有所添加便是多余的了。人已在世上造出了自己的地狱，无须再行谴责。他在巴黎休假时，偶然读到克莱朗博的文章；这些文章让他看到，他还有比充当苦难同伴们的裁判官更好的事可做；去努力解救他们、同时担起自己那份共同的担子，要高贵得多。
 
-这位年轻的门徒是打算走得比老师更远的。克莱朗博天性温厚而软弱，他的喜乐在与众人的契合，哪怕在精神上被他们的谬误隔开，他也要受苦。他是个改不掉的自我怀疑者，惯于到人群的眼睛里去寻找对自己主张的赞同，又徒然耗尽自己，想把内心的信念同时代的抱负与社会的斗争调和起来。弗罗芒却在一具无能为力的躯壳里装着统帅的灵魂，他无所畏惧地断言：高举崇高理想火把的人，有绝对的本分把它高高举过同伴们的头顶；把它混进别的一片灯火里，那是错误的。民主国家的老生常谈，说伏尔泰的机智不如张三李四，全是胡话。……「德谟克利特说：Unus mihi pro populo est……对我来说，一个人抵得上千万人。」……我们现代的信仰把社会群体看作人类进化的顶点，可证据在哪里？弗罗芒认为，至高的高度是在个人的优越里达到的。千百万人生死往来，为的是催开一朵完美的思想之花；自然的道路就是这样豪奢、这样挥霍。她花掉整个整个的民族，来造出一个耶稣、一个佛陀、一个埃斯库罗斯、一个达·芬奇、一个牛顿或一个贝多芬；可若没有这些人，人民又会是什么样？人类自身又会是什么样？我们并不赞成超人那种利己主义的理想。一个伟大的人，他的伟大属于他所有的同伴；他的个性表达着、并且常常引导着千百万他人；它是他们隐秘的力量、他们最高愿望的化身；它把这一切凝聚起来，实现出来。单是一个人曾是基督这件事，就已提升、举扬了世世代代的人类，把神能灌注给他们；十九个世纪过去了，千万人仍在追求这个榜样的高度，虽无一人达到过。
+这位年轻的门徒是打算走得比老师更远的。克莱朗博天性温厚而软弱，他的喜乐在与众人的契合，哪怕在精神上被他们的谬误隔开，他也要受苦。他是个改不掉的自我怀疑者，惯于到人群的眼睛里去寻找对自己主张的赞同，又徒然耗尽自己，想把内心的信念同时代的抱负与社会的斗争调和起来。弗罗芒却在一具无能为力的躯壳里装着统帅的灵魂，他无所畏惧地断言：高举崇高理想火把的人，有绝对的本分把它高高举过同伴们的头顶；把它混进别的一片灯火里，那是错误的。民主国家的老生常谈，说伏尔泰的机智不如张三李四，全是胡话。……「德谟克利特说：一人于我如众民（*Unus mihi pro populo est*）……对我来说，一个人抵得上千万人。」……我们现代的信仰把社会群体看作人类进化的顶点，可证据在哪里？弗罗芒认为，至高的高度是在个人的优越里达到的。千百万人生死往来，为的是催开一朵完美的思想之花；自然的道路就是这样豪奢、这样挥霍。她花掉整个整个的民族，来造出一个耶稣、一个佛陀、一个埃斯库罗斯、一个达·芬奇、一个牛顿或一个贝多芬；可若没有这些人，人民又会是什么样？人类自身又会是什么样？我们并不赞成超人那种利己主义的理想。一个伟大的人，他的伟大属于他所有的同伴；他的个性表达着、并且常常引导着千百万他人；它是他们隐秘的力量、他们最高愿望的化身；它把这一切凝聚起来，实现出来。单是一个人曾是基督这件事，就已提升、举扬了世世代代的人类，把神能灌注给他们；十九个世纪过去了，千万人仍在追求这个榜样的高度，虽无一人达到过。
 
 ===Original===
 Thus understood, the ideal individualist is more productive for human society than the ideal communist, who would lead us to the mechanical perfection of the beehive, and at the very least he is indispensable as corrective and complement.
@@ -570,7 +570,7 @@ So all these worthy folks passed sentence on a fellow-citizen on the slightest i
 An active nationalist newspaper was eager in stirring up the evil instincts that lay below the surface. It lived on the exploitation of hatred and suspicion, which it called “working for the regeneration of France,”—France being reduced to this paper and its friends. It published “Cleramboche,” a collection of sanguinary articles, like those which succeeded so well against Jaurès; it roused people by declaring that the traitor owed his safety to occult influences, and that he would make his escape, if he were not carefully watched; and finally it appealed to popular justice.
 
 ===Chinese===
-对他的案子进入了一个新阶段；这时他被控违反 1914 年八月五日的法律——「战时惩治泄密法」。他被控在工人阶级中进行和平主义宣传，据称图龙散发克莱朗博的文章是得了作者同意的；可这全无根据，因为图龙完全能够证明：克莱朗博对这种宣传一无所知，更没有授权过。
+对他的案子进入了一个新阶段；这时他被控违反 1914 年 8 月 5 日的法律——「战时惩治泄密法」。他被控在工人阶级中进行和平主义宣传，据称图龙散发克莱朗博的文章是得了作者同意的；可这全无根据，因为图龙完全能够证明：克莱朗博对这种宣传一无所知，更没有授权过。
 
 然而，奇怪得很，图龙却不肯就这类事情起誓。他的态度蹊跷：他不陈述事实，反倒支吾其词，仿佛有什么要遮掩；那样子几乎像是故意要人注意到这一点——若不是他处处小心，本会惹起怀疑的。不巧，这些怀疑偏又斜斜地落到克莱朗博身上，虽然他既没说什么对他不利的话，也没说对任何人不利的；实际上他什么也不肯讲，却让人隐约觉得：只要他愿意……可他不愿意。克莱朗博同他当面对质，他的态度无可挑剔，真够得上骑士风度。他手按胸口，声明他对伟大的「导师」「朋友」怀有儿子般的敬慕；克莱朗博耐着性子，后来实在不耐烦了，恳求他简单说说他们之间到底有过什么事，对方却一味表白他「至死不渝的忠忱」。别的他宁可不说；他的证词无可补充；一切全是他的错。
 
@@ -650,13 +650,13 @@ He stopped, but from the faintly-lighted bed came Froment’s voice, continuing:
 
 > 「黑暗遮盖大地，
 
-> 「幽暗遮盖万民。……」
+> 幽暗遮盖万民。……」
 
 他停住了；可是从那张微光映照的床上，传来了弗罗芒的声音，接着往下念：
 
 > 「你兴起吧，因为山巅之上，
 
-> 「已有光芒闪耀。……」
+> 已有光芒闪耀。……」
 
 ===Original===
 “Yes, the light will dawn,” said Madame Froment; she was sitting on the foot of the bed in the dark near Clerambault; he leaned forward and took her hand. It was as if a thrill widened through the room, like a ripple over water.
@@ -704,7 +704,7 @@ When they separated, with a deep mutual feeling, but in silence—for they feare
 
 「他？你们说的是谁？」韦里耶医生问。可不等回答出来，大家已都知道要说出的那个词了：
 
-「携光而来者，将要得胜的神。……
+「携光而来者，将要得胜的神。……」
 
 「你们在等一位神么？」老教授说。「你们相信奇迹么？」
 
@@ -770,7 +770,7 @@ It was so sweet to find each other again!—When she had had a good cry on Clera
 
 「咱们多倒霉啊！……你『大概』撞了脸？……绊了一跤？……」她盯着他的脸看，忽然喊道：
 
-「不是这么回事！……
+「不是这么回事！……」
 
 「我真是摔的，我向你保证。……」
 
@@ -908,7 +908,7 @@ I shall no longer be solitary! I feel that I have never been in truth alone. My 
 ===Chinese===
 自由！……这叫他如此酣醉的自由，究竟是什么呢？这他既是主子又是奴隶的自由——这专横的、非自由不可的需要？他心里明白得很：同旁人一样，他并没有挣脱那些永恒的束缚；只是他奉的号令与旁人不同；号令与号令是不一样的。自由这个词，不过是那位统治世界的看不见的君王的一道清越崇高的敕令……我们称它为必然。正是她，激励前卫的人们起而反叛，使他们同那盲从的芸芸众生拖在身后的沉重往昔决裂；因为她是永恒现在的战场，过去与未来必须在那里永远角力；在这片战场上，古老的法则被战胜，好让位给新的法则，而新的法则转过来又将被战胜。
 
-哦，自由！你永远戴着镣铐，可那不是往昔沉重的铁镣；因为每一场斗争都扩大了你的囚牢。谁能说得准呢？也许日后，囚墙会轰然倒塌。……可是在此之前，你要拯救的人们却在抗拒你。你被唤作公敌，唤作「以一人敌众人」（The One against All）。想想吧，这绰号竟落到了软弱而平凡的克莱朗博头上！可他此刻并不记得这个；他的思绪正充盈着那一位——自地球上有人以来，他就一直存在的那一位；那位从不停歇地同人们的愚妄作战、好教他们得救的——*众人之所共拒者*。……多少个世代里，人们把他排斥、把他碾碎！可是在他的痛楚中央，一种超自然的喜乐支撑着他；他是自由的神圣的金色的种子，不知从哪一束穗上落下，自第一片混沌以来，就在命运的黑暗里播下光的胚芽。在人类蛮荒的心底，这纤弱的原子找到了庇护所；它同那碾磨、拗折生灵的种种基本法则搏斗；而那小小的金种不知疲倦地生长，于是人——一切造物中最弱小的——向自然进军，同她作战。在这场巨人的决斗里，他每一步都淌一滴血；他不但在身外的世界里同自然作战，还得在他自己身上同她作战，因为他本是她的一部分。这是最艰苦的一战：自己同自己分裂的人的战争；到头来谁胜谁负？一边是自然，驾着她铁的战车，把一个个世界、一个个民族掷进深渊；另一边只有——圣言。难怪你们发笑，你们这些奴隶！难怪武力的仆从们说，这好比「一条癞狗对着急驰火车的车轮狂吠」。不错，倘若人只是命运铁锤下徒然扭动的一块物质；可他身上有一种精神，懂得击中阿喀琉斯的脚踵，击中歌利亚的额头。只要让他拧下一颗螺帽，疾驰的火车便翻倒了，行程便止住了。行星的漩流，人类混沌的群团，在解放精神的道道闪电的照彻下滚过世代：佛陀，诸圣哲，耶稣——一切砸镣铐的人！我看得见闪电来了，觉得出它穿过我的战栗，像马蹄下迸起的火星。空气因它而震颤，浓密的恨的乌云轰然聚拢。火焰窜起来了！倘若你独自面对全世界，难道就有理由抱怨么？你挣脱了压碎人的轭，杀出了一条路，像一场噩梦里，人在黑暗的水中挣扎着撕裂自己。你沉下去，透不过气；忽然，凭着绝望的一搏，你把自己抛出浪头所及之外，精疲力竭、却安然无恙地跌在岸上。这些人伤了我？那更好，我将在自由的空气里醒来。
+哦，自由！你永远戴着镣铐，可那不是往昔沉重的铁镣；因为每一场斗争都扩大了你的囚牢。谁能说得准呢？也许日后，囚墙会轰然倒塌。……可是在此之前，你要拯救的人们却在抗拒你。你被唤作公敌，唤作「以一人敌众人」（The One against All）。想想吧，这绰号竟落到了软弱而平凡的克莱朗博头上！可他此刻并不记得这个；他的思绪正充盈着那一位——自地球上有人以来，他就一直存在的那一位；那位从不停歇地同人们的愚妄作战、好教他们得救的——*众人之所共拒者*。……多少个世代里，人们把他排斥、把他碾碎！可是在他的痛楚中央，一种超自然的喜乐支撑着他；他是自由的神圣的金色的种子，不知从哪一束穗上落下，自第一片混沌以来，就在命运的黑暗里播下光的胚芽。在人类蛮荒的心底，这纤弱的原子找到了庇护所；它同那碾磨、拗折生灵的种种基本法则搏斗；而那小小的金种不知疲倦地生长，于是人——一切造物中最弱小的——向自然进军，同她作战。在这场巨人的决斗里，他每一步都淌一滴血；他不但在身外的世界里同自然作战，还得在他自己身上同她作战，因为他本是她的一部分。这是最艰苦的一战：自己同自己分裂的人的战争；到头来谁胜谁负？一边是自然，驾着她铁的战车，把一个个世界、一个个民族掷进深渊；另一边只有——圣言。难怪你们发笑，你们这些奴隶！难怪武力的仆从们说，这好比「一条癞狗对着疾驰火车的车轮狂吠」。不错，倘若人只是命运铁锤下徒然扭动的一块物质；可他身上有一种精神，懂得击中阿喀琉斯的脚踵，击中歌利亚的额头。只要让他拧下一颗螺帽，疾驰的火车便翻倒了，行程便止住了。行星的漩流，人类混沌的群团，在解放精神的道道闪电的照彻下滚过世代：佛陀，诸圣哲，耶稣——一切砸镣铐的人！我看得见闪电来了，觉得出它穿过我的战栗，像马蹄下迸起的火星。空气因它而震颤，浓密的恨的乌云轰然聚拢。火焰窜起来了！倘若你独自面对全世界，难道就有理由抱怨么？你挣脱了压碎人的轭，杀出了一条路，像一场噩梦里，人在黑暗的水中挣扎着撕裂自己。你沉下去，透不过气；忽然，凭着绝望的一搏，你把自己抛出浪头所及之外，精疲力竭、却安然无恙地跌在岸上。这些人伤了我？那更好，我将在自由的空气里醒来。
 
 是的，威吓着的世界，我确实挣脱了你的镣铐，我永远不会再被锁上；而我那常叫我苦苦相搏的、被你憎恨的意志——我的意志，如今已在你身上。你同我一样渴望自由，这渴望使你受苦，使你成为我的敌人；可是如今，纵然你杀了我，你已看见了我身上的光；一经看见，你就再也无法拒绝它。那就打吧！可你要知道：同我作战，也就是同你自己作战；你早已败定了；而当我自卫的时候，我自卫的也是你。*以一人敌众人者*，就是*为众人之一者*，并且不久将是*与众人合一者*。
 
@@ -962,7 +962,7 @@ With the usual mobility of the French mind, the pessimists of yesterday began to
 
 法国人的心思照例说变就变，昨天的悲观派已经开始为迫近的胜利呐喊了。莫罗已经在提前盘算激情冷却、常识回归之后的事。各国的和解、克莱朗博主张的胜利，不久就会接踵而来。他劝大家别太得意忘形，又自得其乐地描画起和约签订之日的情形；因为和平总有一天要来的。
 
-「让我来假想一下，」他说，「停战后的头一个夜晚，我凌空浮在这城的上空——像踩着高跷的魔鬼。我看见数不清的哀伤的心，躲在紧闭的百叶窗后，隔开街上的欢呼。这些心整整四年绷着，指望一场胜利来给他们的悲恸一个意义；如今可以松手了——或者垮下来，睡去，也许死去。政客们会盘算怎样最快捷、最有油水地利用这场成功；若是先前押错了宝，就地一个筋斗翻过来就是。职业军人们会把战争拖得越久越好；拖不成的时候，就以最短的期限筹划下一场。战前的和平主义者全会钻出洞来，各就各位，作出动人的欢欣之状；而他们那些五年来一直在后方敲鼓的老领袖，会重新露面，手里擎着橄榄枝，笑容满面，大谈兄弟之爱。那些在战壕里赌咒永志不忘的人，会把递到面前的一切解释与道贺照单全收。不忘，多腻味啊！五年耗人的疲乏，单凭那厌倦、烦闷、或巴望早点收场，叫你什么都肯接受；于是得胜的鼓乐将淹没败者的哭喊。多数人唯一的心事，是回到战前那套昏昏欲睡的老习惯里去；先在坟头上跳舞，随后往坟头上一躺，睡他一觉；过不了多久，这场战争就不过是晚间吹牛的谈资了。说不定他们真能把它忘个干净，好让死亡之舞重新开场；——当然不是立刻，是等我们歇足了之后。于是处处是和平，直到重新处处是战争的那一天。按如今人们赋予这两个词的意思，朋友们，和平与战争不过是同一只瓶子上的两张不同标签。这叫我想起波姆巴王（King Bomba）说他那些勇士兵丁的话：随你给他们穿红穿绿，他们照样撒腿就跑。一个说和平，一个说战争，谁都当不得真；有的只是普遍的奴役，众生像潮汐般被推来涌去；只要没有坚强的灵魂从人海的上面站起来，只要没有人敢同拨弄这巨众的命运作战，这局面就会一直继续下去。」
+「让我来假想一下，」他说，「停战后的头一个夜晚，我凌空浮在这城的上空——像踩着高跷的魔鬼。我看见数不清的哀伤的心，躲在紧闭的百叶窗后，隔开街上的欢呼。这些心这些年来一直绷着，指望一场胜利来给他们的悲恸一个意义；如今可以松手了——或者垮下来，睡去，也许死去。政客们会盘算怎样最快捷、最有油水地利用这场成功；若是先前押错了宝，就地一个筋斗翻过来就是。职业军人们会把战争拖得越久越好；拖不成的时候，就以最短的期限筹划下一场。战前的和平主义者全会钻出洞来，各就各位，作出动人的欢欣之状；而他们那些五年来一直在后方敲鼓的老领袖，会重新露面，手里擎着橄榄枝，笑容满面，大谈兄弟之爱。那些在战壕里赌咒永志不忘的人，会把递到面前的一切解释与道贺照单全收。不忘，多腻味啊！五年耗人的疲乏，单凭那厌倦、烦闷、或巴望早点收场，叫你什么都肯接受；于是得胜的鼓乐将淹没败者的哭喊。多数人唯一的心事，是回到战前那套昏昏欲睡的老习惯里去；先在坟头上跳舞，随后往坟头上一躺，睡他一觉；过不了多久，这场战争就不过是晚间吹牛的谈资了。说不定他们真能把它忘个干净，好让死亡之舞重新开场；——当然不是立刻，是等我们歇足了之后。于是处处是和平，直到重新处处是战争的那一天。按如今人们赋予这两个词的意思，朋友们，和平与战争不过是同一只瓶子上的两张不同标签。这叫我想起波姆巴王（King Bomba）说他那些勇士兵丁的话：随你给他们穿红穿绿，他们照样撒腿就跑。一个说和平，一个说战争，谁都当不得真；有的只是普遍的奴役，众生像潮汐般被推来涌去；只要没有坚强的灵魂从人海的上面站起来，只要没有人敢同拨弄这巨众的命运作战，这局面就会一直继续下去。」
 
 「同自然作战，」库朗热说。「你要违抗她的法则么？」
 
@@ -1024,7 +1024,7 @@ They laid him down on a bench; a little crowd gathered, more curious than shocke
 
 「收场只有一个法子：打到底。仗拖这么久，就是和平主义者的罪过。」
 
-「简直可以说，仗就是他们打起来的；德国佬就指望他们呢。没有那些傻子，根本就打不起来。」半昏迷地躺在那里的克莱朗博，想起了那个往扬·胡斯（John Huss）四周堆起的柴堆上扔柴禾的老太婆……*Sancta simplicitas*（圣洁的单纯啊）。
+「简直可以说，仗就是他们打起来的；德国佬就指望他们呢。没有那些傻子，根本就打不起来。」半昏迷地躺在那里的克莱朗博，想起了那个往扬·胡斯（John Huss）四周堆起的柴堆上扔柴禾的老太婆……圣洁的单纯啊（*Sancta simplicitas*）。
 
 ===Original===
 Vaucoux had not attempted to get away, but let them take the revolver out of his hand without resistance. They held his arms fast, and he stood looking at his victim, whose eyes met his; each thought of his son.

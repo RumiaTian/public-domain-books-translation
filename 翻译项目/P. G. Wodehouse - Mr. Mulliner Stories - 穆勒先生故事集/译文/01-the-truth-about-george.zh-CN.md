@@ -73,9 +73,6 @@ I reminded him that we had only just met, and that this was the first time I had
 我提醒他，我们不过刚刚认识，这也是我头一回得知他有个叫乔治的侄子。
 
 「年轻人乔治·穆勒（George Mulliner）。敝姓穆勒。我就来给你讲讲乔治的病例——从许多方面看，都是相当不同寻常的一例。」
-
----
-
 ===Original===
 My nephew George (said Mr. Mulliner) was as nice a young fellow as you would ever wish to meet, but from childhood up he had been cursed with a terrible stammer. If he had had to earn his living, he would undoubtedly have found this affliction a great handicap, but fortunately his father had left him a comfortable income; and George spent a not unhappy life, residing in the village where he had been born and passing his days in the usual country sports and his evenings in doing crossword puzzles. By the time he was thirty he knew more about Eli, the prophet, Ra, the Sun God, and the bird Emu than anybody else in the county except Susan Blake, the vicar’s daughter, who had also taken up the solving of crossword puzzles and was the first girl in Worcestershire to find out the meaning of “stearine” and “crepuscular.”
 
@@ -196,7 +193,7 @@ George nodded.
 
 乔治点了点头。
 
-「这不算罕见的病例。这类情况，我以前就得处理过。爱情对声带的影响，即便在平日能言善辩的对象身上，也往往是有害的。至于习惯性口吃者，实验表明，在百分之九十七点五六九、六九循环的病例中，这种神圣的情欲会把他折腾到一种境地——听上去像一只苏打水虹吸瓶在背诵《冈加·丁》（*Gunga Din*）。良方只有一个。」
+「这不算罕见的病例。这类情况，我以前就处理过。爱情对声带的影响，即便在平日能言善辩的对象身上，也往往是有害的。至于习惯性口吃者，实验表明，在百分之九十七点五六九、六九循环的病例中，这种神圣的情欲会把他折腾到一种境地——听上去像一只苏打水虹吸瓶在背诵《冈加·丁》（*Gunga Din*）。良方只有一个。」
 
 「什-什-什-什-什——？」乔治问。
 
@@ -207,9 +204,6 @@ And, having requested the young man—in a voice of the clearest timbre, free fr
 
 ===Chinese===
 随后，专科医生以一副清亮至极、不带丝毫障碍痕迹的嗓音，请年轻人缴付五畿尼（guinea，合二十一先令的英国旧金币）的诊金，便把乔治打发上了闯荡人世的路。
-
----
-
 ===Original===
 The more George thought about the advice he had been given, the less he liked it. He shivered in the cab that took him to the station to catch the train back to East Wobsley. Like all shy young men, he had never hitherto looked upon himself as shy—preferring to attribute his distaste for the society of his fellows to some subtle rareness of soul. But now that the thing had been put squarely up to him, he was compelled to realize that in all essentials he was a perfect rabbit. The thought of accosting perfect strangers and forcing his conversation upon them sickened him.
 
@@ -265,9 +259,6 @@ He then buried himself in his paper, and George sank back in his corner, quiveri
 「哑-哑-哑-哑巴？」他怜悯地说。「请-请-请-请-请恕罪。希-希-希望我没有让您受-受-受-受惊。不能流-流-流-流-流利地说-说-说话，一-一-定糟-糟-糟-糟-糟透了。」
 
 随后他埋头看起报来，乔治缩回自己的角落里，四肢百骸无一处不发颤。
-
----
-
 ===Original===
 To get to East Wobsley, as you doubtless know, you have to change at Ippleton and take the branch-line. By the time the train reached this junction, George’s composure was somewhat restored. He deposited his belongings in a compartment of the East Wobsley train, which was waiting in a glued manner on the other side of the platform, and, finding that it would not start for some ten minutes, decided to pass the time by strolling up and down in the pleasant air.
 
@@ -461,9 +452,6 @@ The voice would undoubtedly have spoken further, but at this moment the train be
 「天哪！」
 
 那个声音无疑还要继续说下去，可就在此刻，火车开动了。先传来一副身躯落上软垫座位的声响，过了不大工夫，又是报纸的窸窣声。火车加快速度，哐当哐当地一路前行。
-
----
-
 ===Original===
 George had never before travelled under the seat of a railway carriage; and, though he belonged to the younger generation, which is supposed to be so avid of new experiences, he had no desire to do so now. He decided to emerge, and, if possible, to emerge with the minimum of ostentation. Little as he knew of women, he was aware that as a sex they are apt to be startled by the sight of men crawling out from under the seats of compartments. He began his manoeuvres by poking out his head and surveying the terrain.
 
@@ -480,7 +468,7 @@ All was well. The woman, in her seat across the way, was engrossed in her paper.
 The events of the past quarter of an hour had tended rather to drive from George’s mind the mission which he had undertaken on leaving the specialist’s office. But now, having leisure for reflection, he realized that, if he meant to complete his first day of the cure, he was allowing himself to run sadly behind schedule. Speak to three strangers, the specialist had told him, and up to the present he had spoken to only one. True, this one had been a pretty considerable stranger, and a less conscientious young man than George Mulliner might have considered himself justified in chalking him up on the scoreboard as one and a half or even two. But George had the dogged, honest Mulliner streak in him, and he refused to quibble.
 
 ===Chinese===
-过去这一刻钟的种种变故，多少把乔治离开专科医生诊所时领受的那项使命从他脑子里赶跑了。可现在有了从容思索的工夫，他意识到：倘若他打算完成治疗的第一天，眼下的进度实在是大大落后于日程了。跟三个陌生人说话——专科医生是这么吩咐的——而时至今日，他只跟一个说过。诚然，这一个已堪称相当够分量的陌生人，换个良心不如乔治·穆勒的年轻人，也许就觉得自己有理由在记分牌上把他记作一个半、甚至两个了。可乔治骨子里有穆勒家那种执拗诚实的脾性，他不肯这样斤斤计较。
+过去这一刻钟的种种变故，多少把乔治离开专科医生诊所时领受的那项使命从他脑子里赶跑了。可现在有了从容思索的工夫，他意识到：倘若他打算完成治疗的第一天，眼下的进度实在是大大落后于日程了。跟三个陌生人说话——专科医生是这么吩咐的——而到目前为止，他只跟一个说过。诚然，这一个已堪称相当够分量的陌生人，换个良心不如乔治·穆勒的年轻人，也许就觉得自己有理由在记分牌上把他记作一个半、甚至两个了。可乔治骨子里有穆勒家那种执拗诚实的脾性，他不肯这样斤斤计较。
 
 ===Original===
 He nerved himself for action, and cleared his throat.
@@ -549,9 +537,6 @@ You will agree with me, I think, that no invitation could have been more happily
 
 ===Chinese===
 我想诸位会同意我的看法：再没有哪份邀请能措辞得比这更得体了，可他的同伴毫无反应。她朝他投去最后痛苦的一瞥，闭上眼睛，瘫回了座位。她的嘴唇此刻已变成一种古怪的灰蓝色，正微微翕动。她让乔治想起——他跟我一样，是个热忱的钓鱼人——一条刚中了搭钩的鲑鱼。
-
----
-
 ===Original===
 George sat back in his corner, brooding. Rack his brain as he might, he could think of no topic which could be guaranteed to interest, elevate, and amuse. He looked out of the window with a sigh.
 
@@ -593,9 +578,6 @@ But on the woman opposite the effect of the untoward occurrence was still more m
 
 ===Chinese===
 而这场飞来横祸对对面那位女士的影响，更是显著得多。随着一声刺耳的尖叫，她从座位上笔直腾空而起，像一只轰然惊飞的野鸡；揪住警报索之后，又跌落回来。她先前那一跃已够惊人了，此刻更胜出好几英寸。我不知道坐式跳高的现行纪录是多少，但毫无疑问，她把这纪录压低了；倘若乔治是奥运会选拔委员会的委员，他会立刻把这位女士签下来。
-
----
-
 ===Original===
 It is a curious thing that, in spite of the railway companies’ sporting willingness to let their patrons have a tug at the extremely moderate price of five pounds a go, very few people have ever either pulled a communication-cord or seen one pulled. There is, thus, a widespread ignorance as to what precisely happens on such occasions.
 
@@ -619,9 +601,6 @@ The rails, which had been completely unoccupied, were now thronged with so dense
 
 ===Chinese===
 方才还空无一人的铁轨，此刻挤满了密密麻麻的一大群筑路工，多到让乔治觉得，再假装英国存在什么失业问题未免荒唐——全国的劳动阶级，显然全都到场了。再者，那趟在伊普尔顿时看着没几个人的火车，正从每一扇车门里往外倾泻乘客。那是能让大卫·W·格里菲斯（David W. Griffith）狂喜尖叫的群众场面；照乔治的说法，那景象就像皇家汽车俱乐部的来宾之夜。不过，如我所说，我们得记住，他当时心神亢奋。
-
----
-
 ===Original===
 It is difficult to say what precisely would have been the correct behaviour of your polished man of the world in such a situation. I think myself that a great deal of sangfroid and address would be required even by the most self-possessed in order to pass off such a contretemps. To George, I may say at once, the crisis revealed itself immediately as one which he was totally incapable of handling. The one clear thought that stood out from the welter of his emotions was the reflection that it was advisable to remove himself, and to do so without delay. Drawing a deep breath, he shot swiftly off the mark.
 
@@ -669,9 +648,6 @@ It was George, home from the hunting-field.
 
 ===Chinese===
 那是乔治，从猎场上归来。
-
----
-
 ===Original===
 Slowly George Mulliner made his way to the familiar door, and, passing through it, flung himself into his favourite chair. But a moment later a more imperious need than the desire to rest forced itself upon his attention. Rising stiffly, he tottered to the kitchen and mixed himself a revivifying whisky-and-soda. Then, refilling his glass, he returned to the sitting-room, to find that it was no longer empty. A slim, fair girl, tastefully attired in tailor-made tweeds, was leaning over the desk on which he kept his *Dictionary of English Synonyms*.
 
@@ -757,9 +733,6 @@ He folded her in his arms. And, as he did so, there came from the street outside
 「我会的，我会的，」苏珊说。「还有，乔治，顺便提一句。我真正上这儿来，是想问你认不认识一个带连字符的九字母单词，以字母 *k* 结尾，意指一种在务农行当中使用的工具。」
 
 「干草叉（pitch-fork），亲爱的，」乔治说。「不过，你可以信我这个过来人的话：拿它来追的东西，可不只务农一桩。」
-
----
-
 ===Original===
 And since that day (concluded Mr. Mulliner) George, believe me or believe me not, has not had the slightest trace of an impediment in his speech. He is now the chosen orator at all political rallies for miles around; and so offensively self-confident has his manner become that only last Friday he had his eye blacked by a hay-corn-and-feed merchant of the name of Stubbs. It just shows you, doesn’t it?
 

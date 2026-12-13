@@ -143,12 +143,12 @@ The officer nodded, and, having been inducted into an easy chair, by the side of
 ===Original===
 “I take it,” said Thorndyke, “that probate of the will had been granted.”
 ===Chinese===
-“是的；那一类手续都已办结。于是威尔逊转而去寻那两位见证人，这回运气好些。那是两位上了年纪的老小姐，同住在霍恩西特恩派克巷（Turnpike Lane）的一所宅子里。她们对本德洛所知不多，因为是在他卧床之后才结识的他。引荐的是他的朋友兼房东太太莫里斯太太，她常领她们上楼到他房里，陪他说说话、宽宽心。不过对于他的死，她们知之甚详：她们见过棺中的他，还一路把他送到了伊尔福德火葬场（Ilford Crematorium）。”
+“我料想，”桑代克说，“遗嘱认证已经核准了。”
 
 ===Original===
 “Yes; everything in that way had been finished up. Well, on this, Wilson went off in search of the witnesses, and he had better luck this time. They were two elderly spinsters who lived together in a house in Turnpike Lane, Hornsey. They didn’t know much about Bendelow, for they had only made his acquaintance after he had taken to his bed. They were introduced to him by his friend and landlady, Mrs. Morris, who used to take them up to his room to talk to him and cheer him up a bit. However, they knew all about his death, for they had seen him in his coffin and they followed him to the Ilford Crematorium.”
 ===Chinese===
-“我料想，”桑代克说，“遗嘱认证已经核准了。”
+“是的；那一类手续都已办结。于是威尔逊转而去寻那两位见证人，这回运气好些。那是两位上了年纪的老小姐，同住在霍恩西特恩派克巷（Turnpike Lane）的一所宅子里。她们对本德洛所知不多，因为是在他卧床之后才结识的他。引荐的是他的朋友兼房东太太莫里斯太太，她常领她们上楼到他房里，陪他说说话、宽宽心。不过对于他的死，她们知之甚详：她们见过棺中的他，还一路把他送到了伊尔福德火葬场（Ilford Crematorium）。”
 
 ===Original===
 “Ha!” said Thorndyke. “So he was cremated.”
@@ -188,12 +188,12 @@ The officer nodded, and, having been inducted into an easy chair, by the side of
 ===Original===
 “Oh, yes. The old ladies told him that. But he went to Somerset House and got a copy of the death certificate. I haven’t got that, as he took it back with him; but the cause of death was cancer of the pylorus﻿—that’s some part of the gizzard, I believe, but you’ll know all about it. At any rate, there was no doubt on the subject, as the two doctors made a postmortem before they signed the death certificate. It was all perfectly plain and straightforward.
 ===Chinese===
-“哦，查了。两位老太太对他讲了。不过他还是去了萨默塞特宫，调了死亡证明书的副本。这份东西不在我手里，他带回去了；死因是幽门癌——我想那是胃上的什么部位吧，这些您自然门儿清。反正这一节毫无疑义，因为两位医生签署死亡证明书之前，做过尸体剖检。一切明明白白、规规矩矩。”
+“哦，查了。两位老太太对他讲了。不过他还是去了萨默塞特宫，调了死亡证明书的副本。这份东西不在我手里，他带回去了；死因是幽门癌——我想那是胃上的什么部位吧，这些您自然门儿清。反正这一节毫无疑义，因为两位医生签署死亡证明书之前，做过尸体剖检。一切明明白白、规规矩矩。
 
 ===Original===
 “Well, so much for Mr. Bendelow. When Wilson had done with him, he turned his attention to Crile. And then he really did get a proper shakeup. When he was at Somerset House, looking up Bendelow’s death certificate, it occurred to him just to run his eye down the list and make sure that Crile was still in the land of the living. And there, to his astonishment, he found Crile’s name. He was dead, too! And not only was he dead: he, also, had died of cancer﻿—it was the pancreas this time; another part of the gizzard﻿—and he had died at Hoxton, too, and he had died just four days before Bendelow. The thing was ridiculous. It looked like a conspiracy. But here again everything was plain and aboveboard. Wilson got a copy of the certificate and called on the doctor who had signed it, a man named Usher. Of course, Dr. Usher remembered all about the case as it had occurred quite recently. There was not a shadow of doubt that Crile was dead. Usher had helped to put him in his coffin and had attended at his funeral; and he, too, had no difficulty in picking out Crile’s photograph, and he had no doubt at all as to what Crile died of. So there it was. Queer as it looked, there was no denying the plain facts. Those two crooks had slipped through the fingers of the law, so far as it was possible to see.
 ===Chinese===
-“得，本德洛先生的事便是这些。威尔逊把他办结之后，便把心思转到了克赖尔身上。这一回，他可是结结实实吓了一跳。原来他在萨默塞特宫查本德洛的死亡证明书时，忽然想到顺着名单扫上一眼，好确证克赖尔还在人世。岂料一扫之下，他惊呆了：克赖尔的名字赫然在列。他也死了！而且不光是死：他也死于癌症——这回是胰腺，胃上的又一处——而且也死在霍克斯顿，还恰恰比本德洛早死四天。这事简直荒唐，瞧着倒像一场串通。可到了这一步，一切又都是明白敞亮的。威尔逊调了证明书副本，去拜访签署它的医生——一个名叫厄舍的人。自然，厄舍博士对这桩案子记得清清楚楚，因为事情就出在不久之前。克赖尔死了，这一点没有一丝可疑：厄舍亲手帮着把他装殓入棺，还亲临了葬礼；他也能毫不费力地从照片中挑出克赖尔，而对克赖尔死于何症，更是没有半点疑问。喏，就是这样。瞧着再蹊跷，明白的事实也无从抵赖。这两个歹徒，就眼面前所能看到的而言，已经从法网的指缝里溜了过去。”
+“得，本德洛先生的事便是这些。威尔逊把他办结之后，便把心思转到了克赖尔身上。这一回，他可是结结实实吓了一跳。原来他在萨默塞特宫查本德洛的死亡证明书时，忽然想到顺着名单扫上一眼，好确证克赖尔还在人世。岂料一扫之下，他惊呆了：克赖尔的名字赫然在列。他也死了！而且不光是死：他也死于癌症——这回是胰腺，胃上的又一处——而且也死在霍克斯顿，还恰恰比本德洛早死四天。这事简直荒唐，瞧着倒像一场串通。可到了这一步，一切又都是明白敞亮的。威尔逊调了证明书副本，去拜访签署它的医生——一个名叫厄舍的人。自然，厄舍博士对这桩案子记得清清楚楚，因为事情就出在不久之前。克赖尔死了，这一点没有一丝可疑：厄舍亲手帮着把他装殓入棺，还亲临了葬礼；他也能毫不费力地从照片中挑出克赖尔，而对克赖尔死于何症，更是没有半点疑问。喏，就是这样。瞧着再蹊跷，明白的事实也无从抵赖。这两个歹徒，就眼面前所能看到的而言，已经从法网的指缝里溜了过去。
 
 ===Original===
 “But I must admit that I was not quite satisfied; the circumstances were so remarkably odd. I told Wilson so, and I advised him to look further into the matter. I reminded him of the D’Arblay murder and the finding of that guinea, but he said that the murder was our affair, that the men he had come to look for were dead, and that was all that concerned him. So back he went to New York, taking with him the death certificates and the two photographs with the certificates of recognition on the backs of them. But he left the notes of the case with me, on the chance that they might be useful to me, and the two sets of fingerprints, which certainly don’t seem likely to be of much use under the circumstances.”
@@ -393,7 +393,7 @@ The Superintendent scratched his chin thoughtfully. “It’s a bit of a job to 
 ===Original===
 “It is my opinion,” replied Thorndyke﻿—“of course, I may be wrong﻿—but it is my considered opinion that the Crile who is in that coffin is not the Crile whose fingerprints are in your possession.”
 ===Chinese===
-“依我之见——当然，我也许错了——但这是我深思熟虑后的意见：棺中那个克赖尔，并非您手中握有指纹的那个克赖尔。”
+“依我之见，”桑代克答道，“当然，我也许错了——但这是我深思熟虑后的意见：棺中那个克赖尔，并非您手中握有指纹的那个克赖尔。”
 
 ===Original===
 “Very well, Doctor,” said Miller, rising and picking up his hat, “that is good enough for me. I won’t ask you for your reasons because I know you won’t give them. But I have known you long enough to feel sure that you wouldn’t give a definite opinion like that unless you had got something pretty solid to go on. And I don’t think we shall have any difficulty about the exhumation order after what you have said.”

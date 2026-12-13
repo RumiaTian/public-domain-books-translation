@@ -12,7 +12,7 @@ I looked around the grim circle of the sub-bosses, and realized the fate of Amer
 
 大头领已把全帮的突袭兵力动员起来，正要亲自统队出征，去把劣血帮斩尽杀绝。
 
-我环视着副头领们那一圈铁青的脸，明白此刻美国的命运正攥在他们手里。他们的情绪，要求立即倾尽全力报复这一袭击。可依我看，战略上的急需，明明白白要求即刻、彻底地剿灭辛辛帮。天知道，也许只差几个钟头，这帮堕落的人就要把美国超波秘密的线索卖给别人，卖给汉人了。
+我环视着副头领们那一圈铁青的脸，明白此刻美国的命运正攥在他们手里。他们的情绪，要求立即倾尽全力报复这一袭击。可依我看，战略上的急需，明明白白要求即刻、彻底地剿灭辛辛帮。天知道，也许只差几个钟头，这帮堕落的人就要把美国超波秘密的线索卖给汉人了。
 
 ===Original===
 “How large a force have we?” I asked Hart.
@@ -98,7 +98,7 @@ I received reports from the bosses of the ultrophone unit, and those of food, tr
 My ideas for the campaign, of course, were somewhat tinged with my 20th century experience, and I found myself faced with the task of working out a staff organization that was a composite of the best and most easily applied principles of business and military efficiency, as I knew them from the viewpoint of immediate practicality.
 
 ===Chinese===
-我当场设了一个新职——“管制头领”——委内德·加林（Ned Garlin）充任，把他原先工厂头领（Plants Boss）的担子交给他的副手。我需要一个人，把这场战役各条职能战线的记录归拢起来，替我把这些记录随时刻保持到最新。
+我当场设了一个新职——“管制头领”——委内德·加林（Ned Garlin）充任，把他原先工厂头领（Plants Boss）的担子交给他的副手。我需要一个人，把这场战役各条职能战线的记录归拢起来，替我把这些记录随时保持到最新。
 
 我听取了超波电话单位以及粮秣、运输、作战装备、化学、电子活动与电波情报、超波镜、空巡和交界哨各位头领的报告。
 
@@ -170,7 +170,7 @@ We reascended into the swooper as the expedition approached the territory of the
 ===Chinese===
 起初这些“尾巴”垂在下面，可等各艇摆开队形、转向东面的劣血帮地界、越飞越快时，尾巴便在艇后拉直了。每艘艇下，观察员顺着加重的垂线低低荡着，用超波镜、超波电话和直视眼仔细扫视乡野，上面俯冲艇里的情报员则俯在仪表板和视屏前。
 
-我把事务暂交管制头领内德·加林掌管，威尔玛和我从艇上放下一根坠线，滑到下面了望哨那一层——也就是说，约一千英尺的高处。像这样凭对因纳特隆腰带的绝对信任，安然在空中疾飘，那种乐趣对我说来从无厌倦。
+我把事务暂交管制头领内德·加林掌管，威尔玛和我从艇上放下一根坠线，滑到距下面瞭望哨约一半的位置——也就是说，滑下去约一千英尺。像这样凭对因纳特隆腰带的绝对信任，安然在空中疾飘，那种乐趣对我说来从无厌倦。
 
 船队临近劣血帮地界时，我们升回俯冲艇，指挥轰击的准备。我的计划里有一环：要装作照原计划发动那场攻击。
 
@@ -198,7 +198,7 @@ The point was this. While the Hans had no such devices as our ultroscopes, with 
 ===Chinese===
 等候难熬，但事情按计划过了关。我们的分舰队飘过航线，高度足以让艇后那串人员和补给箱离得开地面。
 
-可在泽西海滩外横渡第二条船路时，我们躲人耳目就没这么顺了。一艘汉船贴着极低的高度疾驰而来。我们的电子定位定向仪上捕到了它，超波镜也盯住了它，可它来得又快又低，我想最好还是按兵不动——就停在 我们第二次落地的地方，静伏——而不是起飞抢到它前头横穿。
+可在泽西海滩外横渡第二条船路时，我们躲人耳目就没这么顺了。一艘汉船贴着极低的高度疾驰而来。我们的电子定位定向仪上捕到了它，超波镜也盯住了它，可它来得又快又低，我想最好还是按兵不动——就停在我们第二次落地的地方，静伏——而不是起飞抢到它前头横穿。
 
 道理在这里。汉人没有我们超波镜那样的东西（我们靠它能在黑暗中看见，当然有一定限度）；他们的电子仪器也几乎探不着我们的行踪，因为我们的装备里，一切非天然的电子活动都被小心剔除了，只有电波接收器例外（这玩意不容易被察觉）。可汉人确有一些极灵敏的声响装置，天气平静时，对发自空中的声响效率极高。但“地面轰响”大大搅乱了它们，使它们定不准从地面浮上来的具体声响。
 

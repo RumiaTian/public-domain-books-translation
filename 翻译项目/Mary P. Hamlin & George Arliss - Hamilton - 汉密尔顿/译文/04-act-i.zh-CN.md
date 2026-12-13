@@ -3,7 +3,7 @@
 ===Original===
 Scene.﻿—The Exchange Coffee House in Philadelphia, a morning in August, during Washington’s first administration. It is a great room with low ceiling and neatly sanded floor. Against wall, back, are cupboards with shining pewter tankards and dishes. Centre, a great fireplace with wide stone hearth, and high-backed settles on each side. Running up right, table with chairs left of it at irregular intervals. Long seat right of table. Right, back, tub stands on floor and contains melons, cucumbers, bottles of wine and a pitcher of milk, cooling. Over fireplace is a large crimson silk liberty cap, with these words above in large letters, “Sacred to Liberty.” On wall near is the following, in large print: “Breakfast﻿—two shillings (fifty cents). Dinner, with grog or toddy﻿—three shillings (seventy-five cents). Quart of Toddy﻿—one and six (thirty-six cents). Bottle of Porter﻿—two and six (sixty cents). Best Madeira﻿—six shillings a quart (one dollar, fifty).” Entrances upper right and left, also door L. 2 E.
 ===Chinese===
-场景——费城交易咖啡馆，华盛顿首届政府时期，八月的一个早晨。这是一间大屋子，天花板低矮，地面上洁净地铺着细沙。后墙靠墙立着一排食橱，摆着锃亮的白镩大酒杯和碟盘。正中是一座大壁炉，石砌的炉床宽大，两侧各设高背靠椅。右侧斜向上首摆着一张长桌，桌左零零散散、间隔不等地放着几把椅子，桌右有一条长凳。右后方地上立着一只大木桶，桶里冰着甜瓜、黄瓜、几瓶葡萄酒和一壶牛奶。壁炉上方悬着一顶深红丝质的自由帽，帽子上方以大字题着「献给自由」。近旁墙上贴着大字价目：「早餐——两先令（五十美分）。正餐，含格罗格酒或托迪酒——三先令（七十五美分）。托迪酒一夸脱——一先令六便士（三十六美分）。波特酒一瓶——两先令六便士（六十美分）。上等马德拉——每夸脱六先令（一美元五十美分）。」入口在右上与左上，另有左侧第二道门。
+场景——费城交易咖啡馆，华盛顿首届政府时期，八月的一个早晨。这是一间大屋子，天花板低矮，地面上洁净地铺着细沙。后墙靠墙立着一排食橱，摆着锃亮的白镴大酒杯和碟盘。正中是一座大壁炉，石砌的炉床宽大，两侧各设高背靠椅。右侧斜向上首摆着一张长桌，桌左零零散散、间隔不等地放着几把椅子，桌右有一条长凳。右后方地上立着一只大木桶，桶里冰着甜瓜、黄瓜、几瓶葡萄酒和一壶牛奶。壁炉上方悬着一顶深红丝质的自由帽，帽子上方以大字题着「献给自由」。近旁墙上贴着大字价目：「早餐——两先令（五十美分）。正餐，含格罗格酒或托迪酒——三先令（七十五美分）。托迪酒一夸脱——一先令六便士（三十六美分）。波特酒一瓶——两先令六便士（六十美分）。上等马德拉——每夸脱六先令（一美元五十美分）。」入口在右上与左上，另有左侧第二道门。
 
 ===Original===
 **Reynolds**：*（Standing on chair at upper end table R.）* I’m selling, I’m selling.
@@ -64,7 +64,7 @@ Scene.﻿—The Exchange Coffee House in Philadelphia, a morning in August, duri
 
 **First Man**：I’ll give you sixpence for it. *（Louder laughter.）*
 ===Chinese===
-**雷诺兹**：*（走到台中靠前）* 诸位绅士，有哪位想轻轻松松发财的？我这儿有各州证券，只收个印刷工本价。这儿是一张一百美元的票子，价高者得。有人肯出五块吗？*（举起一张纸）*
+**雷诺兹**：*（走到台中靠前）* 诸位绅士，有哪位想轻轻松松发财的？我这儿有各州证券，只收个印刷工本价。这儿有一张面值一百美元的证券，价高者得。有人肯出五块吗？*（举起一张纸）*
 
 **男甲**：是哪个州的？
 
@@ -224,7 +224,7 @@ Scene.﻿—The Exchange Coffee House in Philadelphia, a morning in August, duri
 
 **Jefferson**：No “Honor” for me; just plain Citizen, Melissa. Tell him I asked after him.
 ===Chinese===
-**雷诺兹**：*（他一直在喝酒，有一两个面相不三不四的家伙凑过来同他搭话）* 塔列朗伯爵，回您那美丽的法兰西之前，不想把法国贷款一股脑儿买下来吗？十美分，我全卖给您。
+**雷诺兹**：*（他一直在喝酒，有一两个面相不三不四的家伙凑过来同他搭话）* 塔列朗伯爵，回您那美丽的法国之前，不想把法国贷款一股脑儿买下来吗？十美分，我全卖给您。
 
 **杰斐逊**：*（走到台中靠前）* 诸位公民，日安。
 
@@ -274,9 +274,9 @@ Scene.﻿—The Exchange Coffee House in Philadelphia, a morning in August, duri
 
 **杰斐逊**：在美国，没有头衔。塔列朗公民。在这片自由的土地上，人人平等。
 
-**贾尔斯**：人家还说，眼下的法兰西，头衔也不怎么吃得开呢。
+**贾尔斯**：人家还说，眼下的法国，头衔也不怎么吃得开呢。
 
-**杰斐逊**：*（在左桌右侧坐下）* 啊，法兰西！多么壮丽的变革！自由与博爱的使徒。
+**杰斐逊**：*（在左桌右侧坐下）* 啊，法国！多么壮丽的变革！自由与博爱的使徒。
 
 ===Original===
 **Tallyrand**：Liberty! Fraternity! What do you mean by liberty, Mr. Jefferson?
@@ -287,9 +287,9 @@ Scene.﻿—The Exchange Coffee House in Philadelphia, a morning in August, duri
 ===Chinese===
 **塔列朗**：自由！博爱！杰斐逊先生，您所谓的自由，究竟是什么？
 
-**杰斐逊**：*（指壁炉上方的帽子）* 问问您自己的同胞吧，塔列朗公民。您瞧那儿——那就是您那伟大的法兰西之自由的标志。在我们美国人看来，那顶深红的帽子是自由的象征——一个象征——
+**杰斐逊**：*（指壁炉上方的帽子）* 问问您自己的同胞吧，塔列朗公民。您瞧那儿——那就是您那伟大的法国之自由的标志。在我们美国人看来，那顶深红的帽子是自由的象征——一个象征——
 
-**塔列朗**：你们管那块脏破布叫自由的象征？我管它叫放纵的象征、无法无天的象征、谋杀的象征。托马斯·杰斐逊，对我那惨遭杀害的国王、法兰西的路易，您又怎么说？那也算自由的象征、博爱的象征吗？
+**塔列朗**：你们管那块脏破布叫自由的象征？我管它叫放纵的象征、无法无天的象征、谋杀的象征。托马斯·杰斐逊，对我那惨遭杀害的国王、法国的路易，您又怎么说？那也算自由的象征、博爱的象征吗？
 
 ===Original===
 **Jefferson**：It is the will of the people. The time is not far distant, Citizen Tallyrand, when every king in Europe will have been swept into the dust heap of history. *（Approval from the crowd.）*
@@ -333,7 +333,7 @@ Scene.﻿—The Exchange Coffee House in Philadelphia, a morning in August, duri
 
 **贾尔斯**：塔列朗公民，有件事我要告诉你，*现在*就告诉你。这个国家也有那么几个该死的贵族，他们要是不放规矩点儿，落的下场就跟你们那位国王一个样。
 
-**塔列朗**：当年是谁帮你们赢得自由的？法兰西的国王。
+**塔列朗**：当年是谁帮你们赢得自由的？法国的国王。
 
 **贾尔斯**：哼，这个国家容不下什么国王。
 
@@ -765,7 +765,7 @@ Scene.﻿—The Exchange Coffee House in Philadelphia, a morning in August, duri
 
 **贾尔斯**：您要是指这个，那我承认，我是个好斗的。
 
-**斯凯勒**：是，你是个好斗的，可你是个糟糕透顶的运动家。你们那伙人一想散布什么有关亚历山大·汉密尔顿的下流流言，就去找弗吉尼亚的贾尔斯，脏活儿就归他干。*（贾尔斯转过身去）* 就因为你们和你那帮人清楚，亚历山大得着人民的信任，清楚他铁了心要让政府承担各州债务，你们就没完没了地给他使绊子——嚷嚷什么财政部贪污啦，财政部舞弊啦，还有天知道些什么。*（走向左侧，又回过身）* 我不说那些攻讦是谁编出来的。我不说是汤姆·杰斐逊，也不说是门罗参议员，可我知道该上哪儿去找那个干脏活儿的人。*（贾尔斯怒冲冲地朝他逼来）* 是啊，你是个好斗的，可你只会一记把人打倒的绝招——照着腰带以下打的那一招。用不着瞪我。我才不愿为你这号人脏了手，只是这种时候，我真恨不得这痛风长在身上哪儿都行，别偏偏长在脚上。
+**斯凯勒**：是，你是个好斗的，可你打起架来实在太不地道。你们那伙人一想散布什么有关亚历山大·汉密尔顿的下流流言，就去找弗吉尼亚的贾尔斯，脏活儿就归他干。*（贾尔斯转过身去）* 就因为你们和你那帮人清楚，亚历山大得着人民的信任，清楚他铁了心要让政府承担各州债务，你们就没完没了地给他使绊子——嚷嚷什么财政部贪污啦，财政部舞弊啦，还有天知道些什么。*（走向左侧，又回过身）* 我不说那些攻讦是谁编出来的。我不说是汤姆·杰斐逊，也不说是门罗参议员，可我知道该上哪儿去找那个干脏活儿的人。*（贾尔斯怒冲冲地朝他逼来）* 是啊，你是个好斗的，可你只会一记把人打倒的绝招——照着腰带以下打的那一招。用不着瞪我。我才不愿为你这号人脏了手，只是这种时候，我真恨不得这痛风长在身上哪儿都行，别偏偏长在脚上。
 
 ===Original===
 **Reynolds**：*（Who has been listening and enjoying the row, says meditatively.）* Shake the people’s faith in him.
@@ -848,7 +848,7 @@ Scene.﻿—The Exchange Coffee House in Philadelphia, a morning in August, duri
 ===Chinese===
 **雷诺兹**：男人的事我也懂不少。眼下汉密尔顿夫人不在家，在英格兰待了好久了。那么您说——
 
-**贾尔斯**：*（扭过头去）* 我不要你出什么主意。再说，你既然懂得这么多，你也该如何道，汉密尔顿几乎从不迈出府门。
+**贾尔斯**：*（扭过头去）* 我不要你出什么主意。再说，你既然懂得这么多，你也就该知道，汉密尔顿几乎从不迈出府门。
 
 **雷诺兹**：那就更省事了。把女人送到他府上去。
 

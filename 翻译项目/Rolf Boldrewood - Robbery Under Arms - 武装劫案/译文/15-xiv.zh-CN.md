@@ -1,4 +1,4 @@
-## XIV / 十四
+## XIV / 第十四章
 ===Original===
 
 One blazing hot day in the Christmas week Jim and I rode up the gap that led from the Southern road towards Rocky Creek and the little flat near the water where our hut stood. The horses were tired, for we’d ridden a long way, and not very slow either, to get to the old place. How small and queer the old homestead looked, and everything about it after all we had seen. The trees in the garden were in full leaf, and we could see that it was not let go to waste. Mother was sitting in the verandah sewing, pretty near the same as we went away, and a girl was walking slowly up from the creek carrying a bucket of water. It was Aileen. We knew her at once. She was always as straight as a rush, and held her head high, as she used to do; but she walked very slow, and looked as if she was dull and weary of everything. All of a sudden Jim jumped off, dropped his horse’s bridle on the ground, and started to run towards her. She didn’t see him till he was pretty close; then she looked up astonished-like, and put her bucket down. She gave a sudden cry and rushed over to him; the next minute she was in his arms, sobbing as if her heart would break.
@@ -36,7 +36,7 @@ Well, what could we say? Tell her we’d never go away at all if we could help i
 ===Chinese===
 
 我只想在死前见你们一面，没敢想你们真会来。我怕你们怕警察，索性永远不回来了。感谢上主，仁慈无量！”
-我们进屋，舒舒服服吃茶点。那天的早饭之后我们水米没沾牙；可比吃食更熨帖的是艾琳那张伶俐的甜嘴——她说自己嘴生疏了，缺人说话。她急着知道我们一路的情形，听吉姆讲大城市的奇观、我们到过的那些古怪地方，听不厌。
+我们进屋，舒舒服服吃晚饭。那天的早饭之后我们水米没沾牙；可比吃食更熨帖的是艾琳那张伶俐的甜嘴——她说自己嘴生疏了，缺人说话。她急着知道我们一路的情形，听吉姆讲大城市的奇观、我们到过的那些古怪地方，听不厌。
 “哦！你们那时节多快活！”她常说，“我们在这儿枯守，从春熬到夏，又熬过冬——去年冷得真难受；如今圣诞节又来了。好长一阵子可别再走了，不然我和妈妈要活活愁死。”
 喏，我们能说什么？只好告诉她，只要能不走我们绝不走——只要她乖乖的，看在母亲分上，凡事往好处受？父亲上一回是什么时候见的？
 “哦！他有一回去了好久；就是你和吉姆上福克兰先生后山那阵子。那一趟活计一定不轻；难怪你们衣裳这样体面，人这样精神。如今他隔三差五回来，跟从前一样。我们从来不知道他去了哪儿。”
@@ -98,7 +98,7 @@ It was a brightish kind of starlight night. As we walked down to the creek I tho
 
 “喏，孩子们，”老爸说，“你们一路运气不坏；在墨尔本想必痛痛快快玩了几天？报上你们看得出事情败露了，是不是？那干吗不就待在那儿？”
 “唉，正是报纸把我们撵走的，”吉姆说；“我们可不愿戴着镣铐被押回来，心想在丛林里机会还多些。”
-“就算他们抓住了星光，”老头子说，“你们也犯不着怕。要是那桩案子够上绞刑，他还敢乱咬么？他不敢。”
+“就算他们抓住了星光，”老头子说，“你们也犯不着怕。就算那是够上绞刑的罪名，他也绝不会出卖同伙。”
 “你不是说我们和那一伙人都没被通缉？”我说。
 “除星光一个人，谁的通缉令也没有，”老头子说。“报纸常有人念给我听，我还骑马去巴尔戈，亲眼看了那两百英镑的赏格（旁边有人念给我听），缉拿大名叫星光的先生，据说已离境；关于你们两个、我、那小子，还有那几个家伙，一个字也没有。”
 “这么说，吉姆，我们本来待在原地也一样。”吉姆哼了一声。“不过细想起来，”我接着说，“怪不怪，他们单挑中星光，把我们撇下？倒像是故意装聋作哑，怕吓跑了我们，暗地里却盯着。”
@@ -121,7 +121,7 @@ Jim and I was quite stunned by this bit of news; no doubt we was pretty sorry as
 ===Chinese===
 
 要是早知道我们两个没有通缉令，心里倒能省去多少煎熬。不知道星光能不能脱身。”
-“他脱不了身，”父亲说。“他昏了头，待在新西兰一个阔人城里——叫坎特伯雷（Canterbury）来着——跟一群英国来的年轻阔少厮混，日子过 得优哉游哉，倒不去海岛，原本他打算去海岛的。”
+“他脱不了身，”父亲说。“他昏了头，待在新西兰一个阔人城里——叫坎特伯雷（Canterbury）来着——跟一群英国来的年轻阔少厮混，日子过得优哉游哉，倒不去海岛，原本他打算去海岛的。”
 “你怎么知道他在那儿？”我说。
 “我知道，这就够了，”父亲龇着牙说。“人和事，没人猜得到的地方，我听到的多着呢；我只知道——斯蒂尔布鲁克（Stillbrook）那老侦探一个月前就下去了，他已经把星光盯得八九不离十。”
 “可你没警告他？”
@@ -129,7 +129,7 @@ Jim and I was quite stunned by this bit of news; no doubt we was pretty sorry as
 “爸，我看你是这伙人里顶精明的，”吉姆说着，一只手搭上父亲的肩头。吉姆有本事时不时把这老头子哄转，别看他平日那么横。“你说我们眼下怎么办最好？哪条路最妥当？”
 父亲把他的手抖落，倒不粗鲁，说话的声音也软了些——
 “嗐，当然是安安分分待在家里，夜里睡自己的床。别往沟谷里躲，不然人家当你有案在身，报给警察。骑马四处转转，等我口信。放心，消息我很快就来。照常去邻居家串串门就是。”
-这消息把我和吉姆听愣了；我们自然懊悔离开了墨尔本，可事已至此，只有走一步看一步。横竖人在家里，想着一时半会儿没人追捕，还能在老地方骑马转悠、快活几天，心里也甜。艾琳快活得没边，可怜的母亲常把头靠在吉姆颈上，喜极而泣。连父亲也常坐在前头榅桲树底下抽烟斗，老克里布伏在脚边，差不多像自以为幸福似的。不知他还回不回头想那当 farm 少年、没沾偷猎营生之前的日子？他当年准是个精明利落的小伙子，那张脸那时该是另一副模样！
+这消息把我和吉姆听愣了；我们自然懊悔离开了墨尔本，可事已至此，只有走一步看一步。横竖人在家里，想着一时半会儿没人追捕，还能在老地方骑马转悠、快活几天，心里也甜。艾琳快活得没边，可怜的母亲常把头靠在吉姆颈上，喜极而泣。连父亲也常坐在前头榅桲树底下抽烟斗，老克里布伏在脚边，差不多像自以为幸福似的。不知他还回不回头想那当农家少年、没沾偷猎营生之前的日子？他当年准是个精明利落的小伙子，那张脸那时该是另一副模样！
 
 ===Original===
 
@@ -147,7 +147,7 @@ When we came up with her she was all right again, and tried to smile. Whatever p
 
 我们的马调养得很好，于是又把艾琳的母马喂饱，商量好去乔治·斯托菲尔德家看看。我们来时他出门去了，听说如今回了家。
 “乔治这些年日子一定越过越好，”我说。“我估摸他早晚要当上大牧场主，做治安官。”
-“十有八九，”吉姆说。“好些坐上法庭审案的，起点比他还低；我们这号人一押到堂上，还得听他们发落。想想老乔治将来也板起脸问：‘警士，这犯人的来历查过没有？’——我在巴尔戈听老希格勒（Higgler）学过一天。”
+“十有八九，”吉姆说。“好些坐上法庭审案的，起点比他还低；我们这号人一押到堂上，还得听他们发落。想想老乔治将来也板起脸问：‘警士，这犯人的来历查过没有？’——有一回我在巴尔戈听老希格勒（Higgler）亲口这么说过。”
 “亲爱的吉姆，你干吗拿这种事打趣？”艾琳说，一脸庄重哀伤。“安分做工的人不该往高处走么？眼看着比人能干、肯下力气的人——只要肯——叫自己的过错压一辈子，难道不可悲？”
 “你的枣红母马干吗不生下来就是黑马或者栗色马？”吉姆笑着说，假装要策策马。“来，试试她还能不能像从前那样小跑？”
 “可怜的洛温（Lowan），”她拍着母马光滑的脖颈说（那是一匹极标致、出身极好的深沙毛马，黑蹄黑鬃——兴许是老爸哪天遇上大喜的事，特意给她牵回来的。它是哪儿生的、怎么来的，谁也不知道）；“她生来就俊，就温良。她这一辈子多省心。可惜我们不能人人都这样，也不能这样心里没事。”

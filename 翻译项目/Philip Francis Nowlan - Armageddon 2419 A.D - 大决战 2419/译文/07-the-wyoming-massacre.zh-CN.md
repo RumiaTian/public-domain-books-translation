@@ -26,7 +26,7 @@
 It was so easy that it seemed too good to be true. The Hans who had emerged from the ship walked round the wreckage lazily, talking in guttural tones, keenly interested in the wreck, but quite unsuspicious.
 
 ===Chinese===
-“那就把他们留给我们俩，”我说，因为我心里已草成了一计。“山坡上的，对付上面的船。放弃环形靶。分开来，各自瞄准那些斥力射线演练。山头上的，全都瞄住南面几艘的斥力机。听令再打，不许抢先。
+“那就把他们留给我们俩，”我说，因为我心里已草成了一计。“山坡上的，对付上面的船。放弃环形靶。分开来，各自瞄准那些斥力射线。山头上的，全都瞄住南面几艘的斥力机。听令再打，不许抢先。
 
 “威尔玛，爬到你左边去，从那儿能对准那艘船的门直线一跃。这伙人正成群围着残骸转。等他们转到远侧，我下令，你一跳就穿进那扇门。我跟着。也许不会被发现。我们把里面的守卫制服，但别开枪。咱们或许能躲过这船的人和上面的船两边的眼睛。他们望不见这堆残骸的背后。”
 

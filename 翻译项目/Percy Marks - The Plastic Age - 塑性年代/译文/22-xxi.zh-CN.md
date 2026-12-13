@@ -212,7 +212,8 @@ As the bets grew larger, the room grew quieter. Everyone was smoking constantly;
 At times there was more than five hundred dollars in a pot, and five times out of seven when the pot was big, Allen won it. Win or lose, he continued cool and calm, at times smoking a pipe, other times puffing nonchalantly at a cigarette.
 
 ===Chinese===
-有时候一个彩池里的钱超过五百块，而彩池一大，十回里有七回是艾伦赢。输也罢赢也罢，他始终冷静沉着，时而抽着烟斗，时而满不在乎地喷着香烟。
+
+有时候一个彩池里的钱超过五百块，而彩池一大，七回里有五回是艾伦赢。输也罢赢也罢，他始终冷静沉着，时而抽着烟斗，时而满不在乎地喷着香烟。
 
 ===Original===
 The acrid smoke cut Hugh’s eyes; they smarted and pained, but he continued to light cigarette after cigarette, drawing the smoke deep into his lungs, hardly aware of the fact that they hurt.

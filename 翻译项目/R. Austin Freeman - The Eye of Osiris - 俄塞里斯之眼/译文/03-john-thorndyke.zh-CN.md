@@ -124,7 +124,7 @@ I turned swiftly and rather fiercely, and looked into the face of my old friend 
 “My dear fellow,” said Jervis, “Thorndyke never forgets a likely case. He is a sort of medico-legal camel. He gulps down the raw facts from the newspapers or elsewhere, and then, in his leisure moments, he calmly regurgitates them and has a quiet chew at them. It is a quaint habit. A case crops up in the papers or in one of the courts, and Thorndyke swallows it whole. Then it lapses and everyone forgets it. A year or two later it crops up in a new form, and, to your astonishment, you find that Thorndyke has got it all cut and dried. He has been ruminating on it periodically in the interval.
 
 ===Chinese===
-“亲爱的伙计，”杰维斯说，“凡是日后可能有点苗头的案子，桑代克从来不忘。他算得上一头法医学的骆驼。他把报纸上或别处的生料事实囫囵吞下，然后到了闲暇时分，再从容不迫地反刍上来，慢慢咀嚼一番。这是个古怪的习惯。一件案子在报上或某个法院里冒了头，桑代克便把它整个儿吞了下去。随后案子沉寂下去，人人都把它忘了。一两年后它换了个面目重新冒头，你会惊讶地发现，桑代克早已把一切料理得妥妥帖帖。原来这段空当里，他一直在周期性地对它反刍呢。
+“亲爱的伙计，”杰维斯说，“凡是日后可能有点苗头的案子，桑代克从来不忘。他算得上一头法医学的骆驼。他把报纸上或别处的生料事实囫囵吞下，然后到了闲暇时分，再从容不迫地反刍上来，慢慢咀嚼一番。这是个古怪的习惯。一件案子在报上或某个法院里冒了头，桑代克便把它整个儿吞了下去。随后案子沉寂下去，人人都把它忘了。一两年后它换了个面目重新冒头，你会惊讶地发现，桑代克早已把一切料理得妥妥帖帖。原来这段空当里，他一直在周期性地对它反刍呢。”
 
 ===Original===
 “You notice,” said Thorndyke, “that my learned friend is pleased to indulge in mixed metaphors. But his statement is substantially true, though obscurely worded. You must tell us more about the Bellinghams when we have fortified you with a cup of tea.”
@@ -208,7 +208,7 @@ The little man smiled a quaint, crinkly smile of gratification as he explained:
 “That is awkward for him if the other interested parties have. There will probably be legal proceedings of some kind, and as the law takes no account of poverty, he is likely to go to the wall. He ought to have advice of some sort.”
 
 ===Chinese===
-“如果其他的利害当事人手头有钱，那他就被动了。这案子多半会闹出某种法律程序，而法律是不管穷人死活的，他多半要吃败仗。他总该得到某种出主意的行家才是。”
+“如果其他的利害当事人手头有钱，那他就被动了。这案子多半会闹出某种法律程序，而法律是不管穷人死活的，他多半要吃败仗。他总该找人出出主意才是。”
 
 ===Original===
 “I don’t see how he is to get it,” said I.

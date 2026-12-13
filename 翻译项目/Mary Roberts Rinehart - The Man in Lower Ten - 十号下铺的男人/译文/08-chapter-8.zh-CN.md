@@ -1,4 +1,4 @@
-## VIII / 第二节
+## VIII / 第八章
 
 ===Original===
 Have you ever been picked up out of your three-meals-a-day life, whirled around in a tornado of events, and landed in a situation so grotesque and yet so horrible that you laugh even while you are groaning, and straining at its hopelessness? McKnight says that is hysteria, and that no man worthy of the name ever admits to it.
@@ -38,13 +38,13 @@ The girl bent over and spoke slowly, distinctly, as one might speak to a deaf pe
 ===Chinese===
 我想我又失去了意识，因为我再次有知觉时，只见那片蓝天已被浓烟遮蔽，四周是一片陌生的轰鸣和噼啪作响，火星像雨点一样落在我脸上，有人用软弱无力的手拍打我。我睁开眼又闭上——那个穿蓝衣服的女孩正俯身看着我。人在受了冲击之后，往往对大事麻木、对小事敏感，我就是这样，竟然想说句俏皮话，这时一粒火星灼痛了我的脸颊。
 
-"你得振作起来！"女孩拼命地重复着。"你已经着了两次火了。"一块条纹帆布慢慢飘过我头顶，风一吹，它烧焦的边缘立刻窜起火苗。
+“你得振作起来！”女孩拼命地重复着。“你已经着了两次火了。”一块条纹帆布慢慢飘过我头顶，风一吹，它烧焦的边缘立刻窜起火苗。
 
-"看起来像风筝，是不是？"我乐呵呵地说。接着，胳膊一阵撕心裂肺的剧痛——"天哪，我的胳膊疼死了！"
+“看起来像风筝，是不是？”我乐呵呵地说。接着，胳膊一阵撕心裂肺的剧痛——“天哪，我的胳膊疼死了！”
 
 女孩俯下身，慢慢地说，一个字一个字说得清清楚楚，就像跟聋子或小孩子说话一样。
 
-"听我说，布莱克利先生（Blakeley）"她认真地说。"你*必须*振作起来。出了可怕的事故。第二节车厢撞上了我们。残骸现在正在燃烧，我们不走的话，会被烧着的。你听见了吗？"
+“听我说，布莱克利先生（Blakeley），”她认真地说。“你*必须*振作起来。出了可怕的事故。第二趟列车撞上了我们。残骸现在正在燃烧，我们不走的话，会被烧着的。你听见了吗？”
 
 ===Original===
 Her voice and my arm were bringing me to my senses. "I hear," I said. "I—I’ll sit up in a second. Are you hurt?"
@@ -58,15 +58,15 @@ I drew up one foot after another, gingerly.
 She made a quick examination. "It’s pretty badly bumped," she said. "You must have fallen on it."
 
 ===Chinese===
-她的声音和我的胳膊让我清醒了过来。"我听见了，"我说。"我——我一会儿就坐起来。你受伤了吗？"
+她的声音和我的胳膊让我清醒了过来。“我听见了，”我说。“我——我一会儿就坐起来。你受伤了吗？”
 
-"没有，只是擦伤了。你觉得你能走吗？"
+“没有，只是擦伤了。你觉得你能走吗？”
 
 我小心翼翼地先后抬起两只脚。
 
-"看起来还能动，"我迟疑地说。"你介不介意告诉我，我后脑勺去哪儿了？我总觉得它不在了。"
+“看起来还能动，”我迟疑地说。“你介不介意告诉我，我后脑勺去哪儿了？我总觉得它不在了。”
 
-她迅速检查了一下。"撞得挺厉害的，"她说。"你肯定是摔在上面了。
+她迅速检查了一下。“撞得挺厉害的，”她说。“你肯定是摔在上面了。”
 
 ===Original===
 I had got up on my uninjured elbow by that time, but the pain threw me back. "Don’t look at the wreck," I entreated her. "It’s no sight for a woman. If—if there is any way to tie up this arm, I might be able to do something. There may be people under those cars!"
@@ -74,9 +74,9 @@ I had got up on my uninjured elbow by that time, but the pain threw me back. "Do
 "Then it is too late to help," she replied solemnly. A little shower of feathers, each carrying its fiery lamp, blew over us from some burning pillow. A part of the wreck collapsed with a crash. In a resolute endeavor to play a man’s part in the tragedy going on around, I got to my knees. Then I realized what I had not noticed before: the hand and wrist of the broken left arm were jammed through the handle of the sealskin grip. I gasped and sat down suddenly.
 
 ===Chinese===
-那时我已用没受伤的那只胳膊撑起身子，但一阵剧痛又把我摔了回去。"别看那残骸，"我恳求她。"对女人来说那不是该看的场面。如果——如果有什么办法把这条胳膊绑住，我也许还能做点什么。那些车厢底下可能还有人！"
+那时我已用没受伤的那只胳膊撑起身子，但一阵剧痛又把我摔了回去。“别看那残骸，”我恳求她。“对女人来说那不是该看的场面。如果——如果有什么办法把这条胳膊绑住，我也许还能做点什么。那些车厢底下可能还有人！”
 
-"那已经来不及救了，"她严肃地回答。一蓬羽毛，每根都顶着一盏小火苗，从某个燃烧的枕头上飘过来，落在我们身上。一部分残骸轰然坍塌。为了在周围这场悲剧中扮演一个男子汉该扮演的角色，我跪了起来。这时我才注意到之前没发现的事：断掉的左臂，手和手腕卡在海豹皮旅行包的提手里了。我倒吸一口凉气，猛地坐了回去。
+“那已经来不及救了，”她严肃地回答。一蓬羽毛，每根都顶着一盏小火苗，从某个燃烧的枕头上飘过来，落在我们身上。一部分残骸轰然坍塌。为了在周围这场悲剧中扮演一个男子汉该扮演的角色，我跪了起来。这时我才注意到之前没发现的事：断掉的左臂，手和手腕卡在海豹皮旅行包的提手里了。我倒吸一口凉气，猛地坐了回去。
 
 ===Original===
 "You must not do that," the girl insisted. I noticed now that she kept her back to the wreck, her eyes averted. "The weight of the traveling-bag must be agony. Let me support the valise until we get back a few yards. Then you must lie down until we can get it cut off."
@@ -86,11 +86,11 @@ I had got up on my uninjured elbow by that time, but the pain threw me back. "Do
 "Yes," she replied, with dumbfounding coolness. "If I had a knife I could do it myself. You might sit here and lean against this fence."
 
 ===Chinese===
-"你不能那样，"女孩坚持道。我注意到她一直背对着残骸，目光避开。"那个旅行包的重量一定让你痛得要命。让我帮你托着包，等我们退开几码再说。然后你得躺下，等我们找人来把它割掉。"
+“你不能那样，”女孩坚持道。我注意到她一直背对着残骸，目光避开。“那个旅行包的重量一定让你痛得要命。让我帮你托着包，等我们退开几码再说。然后你得躺下，等我们找人来把它割掉。”
 
-"非得割掉不可吗？"我尽量平静地问。火烧火燎的剧痛一路窜到脖子，但我们正慢慢离开铁轨。
+“非得割掉不可吗？”我尽量平静地问。火烧火燎的剧痛一路窜到脖子，但我们正慢慢离开铁轨。
 
-"是的，"她回答，冷静得令人吃惊。"要是我有把刀，我自己就能割。你可以坐在这儿，靠着这道栅栏。"
+“是的，”她回答，冷静得令人吃惊。“要是我有把刀，我自己就能割。你可以坐在这儿，靠着这道栅栏。”
 
 ===Original===
 By that time my returning faculties had realized that she was going to cut off the satchel, not the arm. The dizziness was leaving and I was gradually becoming myself.
@@ -114,18 +114,18 @@ The first act was over: the curtain fallen. The scene was "struck."
 ===Chinese===
 那时我逐渐恢复的神志已经明白，她是打算割掉那个皮包，而不是我的胳膊。眩晕正在消退，我渐渐恢复了自己。
 
-"你要是用力拉，也许能拉出来，"我建议道。"那重量一去，我想我就不再是五英尺十一英寸的大宝宝了。"
+“你要是用力拉，也许能拉出来，”我建议道。“那重量一去，我想我就不再是五英尺十一英寸的大宝宝了。”
 
 她轻轻试着松动提手，但它纹丝不动，最后我浑身冷汗直冒，不得不放弃了。
 
-"恐怕我受不了了，"我说。"不过这堆衣服里应该有把刀，如果我能找到，也许你能把皮革割开。"
+“恐怕我受不了了，”我说。“不过这堆衣服里应该有把刀，如果我能找到，也许你能把皮革割开。”
 
 我把刀递给她时，她翻来覆去地看了看，脸上露出一种奇特的表情——与其说是惊讶，不如说是困惑。但她什么也没说。她灵巧地动手，几分钟后，皮包脱落了。
 
-"这下好多了，"我坐起身说。"现在，如果你能把我的袖子别在外套上，就能固定住胳膊，我们好离开这儿。"
+“这下好多了，”我坐起身说。“现在，如果你能把我的袖子别在外套上，就能固定住胳膊，我们好离开这儿。”
 
-"别针可能会脱开，"她反对道，"那样猛地一拽会疼死人的。"她环顾四周，一脸茫然；然后她站起来，一分钟后拿来一条沾满污迹、部分烧焦的床单。她把床单撕成一大块方布，折叠好后，塞到断臂下面，在我脑后牢牢系住。
+“别针可能会脱开，”她反对道，“那样猛地一拽会疼死人的。”她环顾四周，一脸茫然；然后她站起来，一分钟后拿来一条沾满污迹、部分烧焦的床单。她把床单撕成一大块方布，折叠好后，塞到断臂下面，在我脑后牢牢系住。
 
-束缚解除的轻松感立刻涌了上来，我拎起海豹皮旅行包，慢慢走在他身边，离开了铁轨。
+束缚解除的轻松感立刻涌了上来，我拎起海豹皮旅行包，慢慢走在她身边，离开了铁轨。
 
 第一幕落幕了：布景撤下。

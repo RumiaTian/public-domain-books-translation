@@ -322,7 +322,7 @@ Thorndyke measured with the dividers the distance between the starting and arriv
 “Five-eighths of a mile, roughly,” he said. “You could have walked it in less than ten minutes. And now let us get out the ordnance map and see if we can give to each of those marvellously erratic lines ‘a local habitation and a name.’ ”
 
 ===Chinese===
-“粗略算来，八分之五英里，”他说，“步行用不了十分钟。现在我们把陆军测量局地图取出来，看看能不能给这些乱得出奇的线条，一条条安上“确切的所在和名字”。”
+“粗略算来，八分之五英里，”他说，“步行用不了十分钟。现在我们把陆军测量局地图取出来，看看能不能给这些乱得出奇的线条，一条条安上‘确切的所在和名字’。”
 
 ===Original===
 He spread the map out on the table and placed our chart by its side.

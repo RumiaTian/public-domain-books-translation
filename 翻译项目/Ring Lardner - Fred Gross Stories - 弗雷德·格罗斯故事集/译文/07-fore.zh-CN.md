@@ -12,7 +12,7 @@ Well Chas. I suppose you thought my sporting days was all over so it will come l
 
 亲爱的查利老弟：
 
-嘿查利，我估摸着你是觉着我那玩乐的日子全过完了，所以等我告诉你我这回又干成的事，你保准吓一跳。我已经加入了阿利森乡村俱乐部咧查利，头一天我能抽出身，我就出去试试高尔夫这玩意儿，我要是不能让这一带那帮自命不凡的家伙在那场子里出洋相、像傻蛋一样，我就自个儿了结算了。镇上有的是男的，都自个儿觉着是打高尔夫的好手，可你瞅瞅他们那模样就心里有数咧——除了下个棋啥的，他们啥也打不了；像我这样的，膀子有劲、体格又壮，要把他们打得落花流水，那还不跟玩儿似的。你还记得我从前打曲棍棍球（shinty）多在行吧查利，高尔夫跟那玩意儿差不离。
+嘿查利，我估摸着你是觉着我那玩乐的日子全过完了，所以等我告诉你我这回又干成的事，你保准吓一跳。我已经加入了阿利森乡村俱乐部咧查利，头一天我能抽出身，我就出去试试高尔夫这玩意儿，我要是不能让这一带那帮自命不凡的家伙在那场子里出洋相、像傻蛋一样，我就自个儿了结算了。镇上有的是男的，都自个儿觉着是打高尔夫的好手，可你瞅瞅他们那模样就心里有数咧——除了下个棋啥的，他们啥也打不了；像我这样的，膀子有劲、体格又壮，要把他们打得落花流水，那还不跟玩儿似的。你还记得我从前打曲棍球（shinny）多在行吧查利，高尔夫跟那玩意儿差不离。
 
 ===Original===
 But it isent on acct. of playing golf that I have joined the club but mostly on acct. of the Mrs. because she is so crazy to bust in to society out here and it seems like all the high class people in town belongs to the club and if a man dont belong you dont get in on half whats going on. For instance they give dances and card partys out to the club all the time and if you aint a member you dont get ast, but if your a member they got to ask you to there partys because you payed your money just the same as the rest of them and got equal rights.
@@ -24,7 +24,7 @@ But it isent on acct. of playing golf that I have joined the club but mostly on 
 It seems like there trying to build a new club house so they been makeing a play for new members to get there money and thats how I come to join because I wouldent of never thought of it only for them comeing around to the house and soliciting me. It was Mr. Carlton the president of the village and Mr. Ewing thats in the coal business down town that ast me to join. They come to the house night before last and the Mrs. had went to bed all ready.
 
 ===Chinese===
-好像他们正张罗着盖新会所，所以就拉新会员来凑钱，我就是这样入的会——要不是他们上门来劝，我这辈子也想不到这上头。来劝我的是村里的村长卡尔顿先生，还有在城里做煤炭生意的尤因先生。他们前天夜里上门，那会儿夫人已经上床睡下咧。
+好像他们正张罗着盖新会所，所以就拉新会员来凑钱，我就是这样入的会——要不是他们上门来劝，我这辈子也想不到这上头。来劝我的是村里的村长卡尔顿（Carlton）先生，还有在城里做煤炭生意的尤因（Ewing）先生。他们前天夜里上门，那会儿夫人已经上床睡下咧。
 
 ===Original===
 Mr. Ewing ast me did I play golf. I told him no, but I never seen the game yet I couldent pick up in a short time and master it. So then they ast me dident I want to join the golf club and it wouldent only cost me $150.00 to go in and $50 dues per annum now but later on the price would probly be doubled. So at 1st I says I did not think I had time to spare for it and besides golf was a game for people that was weak physicly and could not play nothing hard to play but played golf for a little exercise. So Mr. Carlton says he thought I would find the game a hole lot harder to play than I thought and I let him rave on and finally they left and I says I would think it over.
@@ -76,7 +76,7 @@ I layed off yesterday p.m. and came out home and hired a rig to take me out to t
 
 查利老弟：
 
-嘿查利，我已经摸进高尔夫这玩意儿咧，它跟我原先想的可差得多的多，跟曲棍棍球压根儿不沾边，不过等我摸熟了门道，自然应付得过来。
+嘿查利，我已经摸进高尔夫这玩意儿咧，它跟我原先想的可差得多的多，跟曲棍球压根儿不沾边，不过等我摸熟了门道，自然应付得过来。
 
 我昨天下午歇了工，先回了趟家，雇了辆马车把我送到乡村俱乐部。这会儿我倒后悔没把汽车留下，那样在高尔夫俱乐部和家之间来回跑可就方便多咧。我一点半左右到了那儿，那管事的问我是不是会员，我说是，他又问我打不打、有没有球杆啥的。末了他把我领到教练待的那间棚子里，教练问我从前打过没有，我说没，他又问我要不要上堂课。我说不要，我说我还没见过哪样玩意儿得另请人教才学得会的。他就说成，给我配几根杆子，一上来给了五根，这五根全不一样，各有各的名堂。头一根叫开球杆（driver），头一下打球就用它，尽量把球打得远远的，是一根长杆，木把儿，头儿上是个木疙瘩。第二根叫黄铜杆（brassy），跟开球杆一模一样，就是底下钉了一块铜片。再下一根叫咔嚓杆（click），也是木把儿，可不兴木疙瘩，底下是一块铅做的刀片，微微往上翘，好让人能把球从地上挑起来。再一根叫捣锤杆（masher），球落在草里、沙里就用它，它比咔嚓杆把球挑得还高。最后一根叫推杆（putter），刀片跟捣锤杆、咔嚓杆差不多，只是不往上翘，等你凑到跟前一丁点儿的时候，就用它把球敲进洞里。
 
@@ -86,7 +86,7 @@ Well they give me a bag to carry the clubs in and ast me how many balls did I wa
 The 1st thing you do Chas. you take a little chunk of mud out of a box and make a little mound with it and then you stick your ball on top of it and hit it as far is you can tords the 1st hole thats about 500 yds. away. Fredericks shot 1st and his ball went about 150 yds. and then it was my turn and I missed the ball the 1st time and Fredericks says I tried to hit it too hard. Just go easy at 1st he says. So I hit at it easy and missed it again on acct. of hitting the ground behind it and then I swang easy again and hit it this time but it only went 5 or 6 ft. on acct. of me not trying to hit it hard. Then Fredericks told me to use the brass club on the next shot and I hit it the 1st time but it only went 20 ft. so I says I bet the next time I wouldent swing so easy because of coarse a man couldent get no where just babying the ball along so the next time I swang with all my strength and I would of drove that ball a mile past his if I had of hit it, but I hit the ground behind it again and didn’t move the ball. So then he says I was swinging too hard again so I swang easy again and hit the ball and it went pretty good this time about 50 yds. but off to 1 side.
 
 ===Chinese===
-他们给我一个袋子装球杆，问我想要几个球。我说一个就够了，可教练说我最好拿两三个，因为我肩膀胳膊有劲儿，没准儿把球打到球场外头去，就丢咧。他们就给了我三个球，还派了个球童替我背袋子、追我打出去的球，然后告诉我从哪儿开打。有个我认得的人正好也准备开打，他问我要不要一块儿，我说成。他姓弗雷德里克斯，是开汽车修理厂的。
+他们给我一个袋子装球杆，问我想要几个球。我说一个就够了，可教练说我最好拿两三个，因为我肩膀胳膊有劲儿，没准儿把球打到球场外头去，就丢咧。他们就给了我三个球，还派了个球童替我背袋子、追我打出去的球，然后告诉我从哪儿开打。有个我认得的人正好也准备开打，他问我要不要一块儿，我说成。他姓弗雷德里克斯（Fredericks），是开汽车修理厂的。
 
 头一件事儿查利，你得从盒子里抠一小块泥，堆成个小土堆，把球搁在上头，然后使尽劲儿朝第一个洞打过去，那洞差不多在五百码开外。弗雷德里克斯先打，他的球飞了约莫一百五十码。接着就轮到我咧，我头一下就没抡着球，弗雷德里克斯说我是使太大劲儿咧。头几下来轻点儿，他说。我就轻轻打，结果又没打着，因为打到球后头的地上去咧。我又轻轻一抡，这回打着咧，可只走了五六英尺，因为我没舍得使劲儿。弗雷德里克斯就让我下一杆用那根铜杆，我头一下就打着咧，可只走了二十英尺，我就说下一回保准不再这么软绵绵地打咧，因为明摆着一个人软手软脚地把球哄着走是走不了多远的。下一回我就使了吃奶的劲儿，要是真抡着球，保管把他的球甩出老远一里地去，可我又打到球后头的地上咧，球一动没动。他就又说我抡得太狠咧，我就又轻轻打，这回打着球咧，打得还不赖，约莫五十码，可就是偏到一边去咧。
 
@@ -114,7 +114,7 @@ Your Bro.
 ===Chinese===
 弗雷德里克斯打最后三个洞的时候我就跟着他走，他叫我瞧他怎么打，没准儿能偷点儿窍门。他说要紧的是头别动、眼盯球、别使劲儿太狠。他说要是换了他是我，就请教练上几堂课，教教怎么抡杆。查利，没准儿我真得这么办，因为一小时才一块钱，花两块钱就能把抡杆这点学问全学完，而这玩意儿总共也就这点学问。我倒想哪天在一块平整的球场上打一回，保准让他们都坐直了眼珠子瞪我，可他们这地儿根本没人打理，到处是长草和该砍的树，还有一堆该铲平的土包；第七洞和第八洞就贴着河沿儿修的，人心里老怕球落水里，发挥不出真本事。
 
-弗雷德里克斯开着汽车来的，叫我搭他的车回家。临走前教练问我买不买他几根杆子，我说买，他说我先用着的那几根就归我咧。这会儿我有自个儿的杆子咧，到月底才结账。我估摸着大约一根五毛钱，五根加起来两块五。
+弗雷德里克斯开着汽车来的，叫我搭他的车回家。临走前教练问我买不买他几根杆子，我说买，他说我先用着的那几根就归我咧。这会儿我有自个儿的杆子咧，到下个月一号才结账。我估摸着大约一根五毛钱，五根加起来两块五。
 
 我问教练下个礼拜天下午能不能给我上一课，可他说礼拜天太忙，一周里哪天都成就是不能礼拜天。所以下礼拜我打算再歇个下午，学学正确的抡杆法，学完那就啥都不在话下咧。
 
@@ -146,7 +146,7 @@ The 1st lesson I took was a week ago Monday and the 1st thing the teacher told m
 So I took another lesson 4 days after the 1st 1 and he showed me how to hit them with my brassy and click and masher and then he says I had better take a few more lessons, but I seen they was no use in that as I knowed the principals and all as I would half to do is practice them up. So I been practiceing every time I got a chance and now I got so as I dont never miss the ball no more and I made the 7th hole the other day in 5 strikes and thats only 2 more strikes than the best of them takes to it.
 
 ===Chinese===
-头一课过去四天我又上了一课，他教我怎么用黄铜杆、咔嚓杆和捣锤杆打球，完了他说我最好再多上几课。可我瞧着没那个必要咧，因为我把窍门都摸透咧，剩下要做的就是练熟。所以一有机会我就练，这会儿我已经不漏球咧，前几天第七洞我五杆就打完咧，比最能打的那帮人也只多两杆。
+头一课过去四天我又上了一课，他教我怎么用黄铜杆、咔嚓杆和捣锤杆打球，完了他说我最好再多上几课。可我瞧着没那个必要咧，因为我把窍门都摸透咧，剩下要做的就是练熟。所以一有机会我就练，这会儿我已经不再抡空咧，前几天第七洞我五杆就打完咧，比最能打的那帮人也只多两杆。
 
 ===Original===
 I am going to get a wk. off next month and I dont know yet where I will spend it. The Mrs. wants that I should take the kids and she over to St. Joe or some wheres but that costs money and I says to her that we could have just as good a time at home and a better rest for me. But of corse I will do like she says be cause I believe a mans 1st duty is tords your wife.
@@ -196,7 +196,7 @@ So we had it back and 4th but if we was on friendly turns all the wile the neigh
 
 我就说，我歇的是谁的假？你的还是我的？你和孩子这一辈子啊，就是一场长长的假。
 
-是阿，她说，我倒想瞧瞧你来操持这个家、看孩子，一天给五口人做三顿饭，看你还觉不觉得是在歇假。
+是啊，她说，我倒想瞧瞧你来操持这个家、看孩子，一天给五口人做三顿饭，看你还觉不觉得是在歇假。
 
 我们俩就这么你一句我一句地拌嘴，可我们要是成天亲亲热热的，邻居反倒要犯嘀咕、以为我俩没结婚啥的呢。
 
@@ -232,7 +232,7 @@ Well Chas. what did I tell you about me winning that cup for the golf tournament
 
 亲爱的查利老弟：
 
-嘿查利，我先前跟你说我要赢那座高尔夫比赛的杯子来着吧？我还没赢到手呢，可决赛就是明天上午，我打进决赛咧。你瞧瞧这事儿查利，你猜我对手是谁？是托马斯先生，查利，阿利森最有钱的人，他太太又是本地社交圈里头号的人物。格蕾丝高兴得要命，因为这是她结识别托马斯太太的好机会，那一来她就挤进圈子里头咧。因为托马斯太太保准会出来看她丈夫打决赛，我就把格蕾丝也带上，趁他们看我们打球的时候，俩太太正好攀攀交情，没准儿还能约一场，请托马斯夫妇和我们一块儿聚聚，庆贺谁赢咧杯子。除了俩太太，保不齐还有一大帮人看我们打，这会是我头一回当着一群人面打球，可我才不怯场呢。
+嘿查利，我先前跟你说我要赢那座高尔夫比赛的杯子来着吧？我还没赢到手呢，可决赛就是明天上午，我打进决赛咧。你瞧瞧这事儿查利，你猜我对手是谁？是托马斯（Thomas）先生，查利，阿利森最有钱的人，他太太又是本地社交圈里头号的人物。格蕾丝高兴得要命，因为这是她结识托马斯太太的好机会，那一来她就挤进圈子里头咧。因为托马斯太太保准会出来看她丈夫打决赛，我就把格蕾丝也带上，趁他们看我们打球的时候，俩太太正好攀攀交情，没准儿还能约一场，请托马斯夫妇和我们一块儿聚聚，庆贺谁赢咧杯子。除了俩太太，保不齐还有一大帮人看我们打，这会是我头一回当着一群人面打球，可我才不怯场呢。
 
 ===Original===
 The tournament started a wk. ago today and I played better than I ever did in my life and when I turned in my score I was way up in the list includeing my handicap. The next day we played some more and when we got through they was only 4 of us left and the 4 was I and Mr. Thomas and Mr. Carlton and Mr. Carpenter. So today I was to play Mr. Carpenter and he phoned out from Chi and says he couldent get there and would I wait and play tomorrow a.m. and I says No of corse I wouldent wait. So he says All right go ahead and claim your match by the fault and you will get a good beating in the finals but I just give him the laugh and told the teacher that Mr. Carpenter had gave up so the teacher wrote it on the board that I was going to be in the finals. Well Mr. Carltons a better player than Mr. Thomas but Mr. Thomas has got a handicap himself and he win his match and the teacher announced that I and Mr. Thomas would play it off tomorrow.
@@ -376,7 +376,7 @@ Your Brother.
 ===Chinese===
 可他说，既然我都告诉他毛病在哪儿咧，他还花那冤枉钱找教练干啥。可我要是你，他说，我就找个夜校上几堂规矩课。
 
-我这就瞧出来咧，跟这种输不起的主儿犯不上装什么大方，我就说，没准儿上几堂那样的课对他也不亏，再说我也许算不上啥风度翩翩的人，可有一桩是真的——我从没在外人跟前说过我夫人不好看。他就说，是阿，那倒不必。我估摸着要不是夫人在场，我早揍他咧，我不兴当着太太——你自个儿的太太——的面跟人动手。
+我这就瞧出来咧，跟这种输不起的主儿犯不上装什么大方，我就说，没准儿上几堂那样的课对他也不亏，再说我也许算不上啥风度翩翩的人，可有一桩是真的——我从没在外人跟前说过我夫人不好看。他就说，是啊，那倒不必。我估摸着要不是夫人在场，我早揍他咧，我不兴当着太太——你自个儿的太太——的面跟人动手。
 
 可我管他托马斯心里舒不舒坦呢，嗯，查利。杯是我赢的，赢得光明正大，谁也夺不走。夫人也乐得合不拢嘴。
 
@@ -400,7 +400,7 @@ The night before last I was over to a banquet at the annex and the chief sent me
 
 嘿查利，我昨天明白咧一桩事儿——一个人身上不舒坦的时候，是没法好好打高尔夫的。这事儿我花了五十块才弄明白，可你放心，往后我要是吃咧啥不对胃口的东西，绝不再上场咧。
 
-前天夜里我去一个宴会，地点在附馆，长官派我过去，主要就是瞪大眼睛瞧着，别叫那些三只手趁一屋子太太都戴着珠宝啥的混水摸鱼。我碰上几个相好的，我们大半宿都泡在酒柜那头，我喝咧一大堆。第二天早上起身，我觉得难受，下不了班，就给长官打电话，他叫我歇一天。吃过早饭，我寻思出去透透气兴许好受些，就上高尔夫俱乐部去咧，想打两杆，可那儿一个人也没有，我就想等着，等谁来咧一块儿打。我等咧一上午也没人来，等着等着我渴咧，管事的给我端来一杯，又端来几杯，我估摸着少说喝咧一打。可管它呢，反正不要钱，只签个名让管事的记下是谁喝的就成。好容易挨到中午，我饿咧，管事的说我午饭他这儿能开，我说成，他就给我开了午饭。那饭菜里保准有啥东西是下咧毒的，因为我后来就觉着有点儿晕，脑袋直转。可我刚吃完午饭，你猜谁进来咧？卡彭特先生和托马斯先生。
+前天夜里我去一个宴会，地点在附馆，局长派我过去，主要就是瞪大眼睛瞧着，别叫那些三只手趁一屋子太太都戴着珠宝啥的混水摸鱼。我碰上几个相好的，我们大半宿都泡在酒柜那头，我喝咧一大堆。第二天早上起身，我觉得难受，去不了城里上班，就给局长打电话，他叫我歇一天。吃过早饭，我寻思出去透透气兴许好受些，就上高尔夫俱乐部去咧，想打两杆，可那儿一个人也没有，我就想等着，等谁来咧一块儿打。我等咧一上午也没人来，等着等着我渴咧，管事的给我端来一杯，又端来几杯，我估摸着少说喝咧一打。可管它呢，反正不要钱，只签个名让管事的记下是谁喝的就成。好容易挨到中午，我饿咧，管事的说我午饭他这儿能开，我说成，他就给我开了午饭。那饭菜里保准有啥东西是下咧毒的，因为我后来就觉着有点儿晕，脑袋直转。可我刚吃完午饭，你猜谁进来咧？卡彭特先生和托马斯先生。
 
 ===Original===
 Well, I says to them, I hope you got over your soreness about me winning the cup and if you aint sore you can set down with me and have a drink.
@@ -488,9 +488,9 @@ So he says the reason he suggested him signing his name was because he thought I
 
 听你这么说番茄酱，我倒挺高兴，托马斯说，等全国禁咧酒，我们正需要一样能把人弄成那样的玩意儿。
 
-卡彭特就接话，说那葡萄酒正好是治番茄酱中毒的解药，他说等我们回到会所他要买一瓶。
+卡彭特就接话，说那葡萄酒正好是治番茄酱中毒的「趣闻」（原文 anecdote，实为把解药 antidote 说差咧），他说等我们回到会所他要买一瓶。
 
-我说，是阿你个小气鬼。要掏自个儿腰包你才不买葡萄酒呢。一个人光签个名就能买酒，谁不会呀。
+我说，是啊你个小气鬼。要掏自个儿腰包你才不买葡萄酒呢。一个人光签个名就能买酒，谁不会呀。
 
 他就说，他所以提出来由他签名，是因为他瞧我病得连名都签不咧。我就说，我病不病倒给你瞧瞧，于是我们一回到会所又喝咧六瓶，都是我签的名。
 
@@ -528,13 +528,13 @@ The $150 and the $12.50 is OK, I says, but they told me I dident half to pay the
 
 亲爱的查利：
 
-嘿查利，我是没机会找托马斯和卡彭特报仇咧。往后谁要是再在我跟前提高尔夫俱乐部这四个字，我就朝他下巴来一拳——托马斯和卡彭特也不例外。
+嘿查利，我是没机会找托马斯和卡彭特报仇咧。往后谁要是再在我跟前提高尔夫俱乐部这几个字，我就朝他下巴来一拳——托马斯和卡彭特也不例外。
 
-昨儿夜里我从城里回家，瞧见夫人哭得跟个小娃娃似的，鼻涕眼泪一把。我问她咋咧，她说她去邮局把账单取回来咧。
+昨儿夜里我从城里回家，瞧见夫人哭得跟个闹「收集」（原文 collect，实为把肠绞痛 colic 说差咧）的小娃娃似的。我问她咋咧，她说她去邮局把账单取回来咧。
 
 嘿，我说，今儿是月初，你要是连几张账单都瞧不得、能把客厅淹咧，那你压根儿就不该上邮局去。
 
-是阿，她说，可你瞧瞧这一张。她把一张高尔夫俱乐部的账单递给我，你猜多少？区区二百二十七块五。上头写咧：一百五十块是入会费，十二块五是一季度的会费，六十五块是酒水钱。嘿查利，我一看，你能拿根羽毛把我打倒。可我想这保准是弄错咧，我就这么跟夫人说咧。
+是啊，她说，可你瞧瞧这一张。她把一张高尔夫俱乐部的账单递给我，你猜多少？区区二百二十七块五。上头写咧：一百五十块是入会费，十二块五是一季度的会费，六十五块是酒水钱。嘿查利，我一看，你能拿根羽毛把我打倒。可我想这保准是弄错咧，我就这么跟夫人说咧。
 
 那一百五十和十二块五还行，我说，可他们跟我说那一百五十不用急着交，等我手头宽裕咧再说。可我啥酒水也没买过呀，我不知他们胡扯些啥。
 
@@ -560,15 +560,15 @@ All right, he says, its worth more than that to have you quit.
 I will quit you next time I see you, I says. I will quit you right in the jaw. And then I hung up on him.
 
 ===Chinese===
-她非要我给俱乐部的司库打电话。我问他这都是咋回事，他说那酒水的部分我得去问管事的。是阿，我说，可你们那儿的人跟我说一百五十块不用立马交。他就说他们的意思是头个把月不用交，可这会儿我入会都快仨月咧，不交就得取消（forfeit）会员资格。我就把电话挂咧，接着给管事的打。嘿查利，他说我签名的那些葡萄酒、还有别的酒压根儿不是白喝的，他们的规矩是：喝酒的时候签个名，月底结账。
+她非要我给俱乐部的司库打电话。我问他这都是咋回事，他说那酒水的部分我得去问管事的。是啊，我说，可你们那儿的人跟我说一百五十块不用立马交。他就说他们的意思是头个把月不用交，可这会儿我入会都快仨月咧，不交就得取消（forfeit）会员资格。我就把电话挂咧，接着给管事的打。嘿查利，他说我签名的那些葡萄酒、还有别的酒压根儿不是白喝的，他们的规矩是：喝酒的时候签个名，下个月一号结账。
 
 我就又给司库打回去咧。
 
-要是我那一百五十块不交，我说，那笔被我坑咧的酒水钱也不交——因为他们不就跟明说白道的那些酒不要钱嘛——你们能把我咋样。
+要是我那一百五十块不交，我说，那笔坑我的酒水钱也不交——因为他们不就跟明说白道的那些酒不要钱嘛——你们能把我咋样。
 
 也没啥，他说，不过就是把你从俱乐部开除咧。
 
-就这一样？我说，他说是阿。
+就这一样？我说，他说是啊。
 
 嘿，我说，我开除咧，你们尽可以抱着你们那高尔夫俱乐部跳德斯普兰斯河去。
 
@@ -610,9 +610,9 @@ So he says he dident know I was a golf player. So I says I wasent a golf player 
 
 查利老弟：
 
-嘿查利，你猜我今儿跟谁打高尔夫来着？是长官本人，查利。他把我赢咧，可那是因为我都有过一个多礼拜没摸杆子咧。再说查利，我到底还是不打算撂下这玩意儿咧，因为我打听明白咧，芝加哥有几个地儿打球一分钱不花。
+嘿查利，你猜我今儿跟谁打高尔夫来着？是局长本人，查利。他把我赢咧，可那是因为我都有过一个多礼拜没摸杆子咧。再说查利，我到底还是不打算撂下这玩意儿咧，因为我打听明白咧，芝加哥有几个地儿打球一分钱不花。
 
-事儿是这么来的查利。我今儿早上把球杆带到城里来，本想送进当铺瞧瞧能当几个钱。可火车晚点咧，我只好直接奔局里去，卖杆子的事先放一放，等长官进来的时候，他瞧见咧。
+事儿是这么来的查利。我今儿早上把球杆带到城里来，本想送进当铺瞧瞧能当几个钱。可火车晚点咧，我只好直接奔局里去，卖杆子的事先放一放，等局长进来的时候，他瞧见咧。
 
 他就说他不知道我还打球呢。我就说我已经不算打球的人咧，因为这是奶娃娃的玩意儿，太容易咧，大人犯不上瞎耽误工夫。他就说他瞎耽误这工夫可耽误好些年咧，我要是觉着这玩意儿这么好对付，他就领我出去，咱俩赌酒一比高下。我问他上哪儿打，他说加菲尔德园。查利，我们就上那儿去咧，那是个公共球场，不用花钱入会。他把我赢咧，可要不是我这阵子手生，保准把他赢得服服帖帖。我们明儿还要去，到时候瞧他到底有多了不起。
 

@@ -406,12 +406,12 @@ It was only the evening of the same day. Rosie lay on her sofa﻿—a poor, hire
  from 
 ===Chinese===
 > 赠
->
+
 > **「换个名字也没有这般甜」**，
+
 > 谨致谢忱
-> 出自
->
-> 得脱樊笼的克雷比永。
+
+> 出自<br>得脱樊笼的克雷比永。
 
 ===Original===
 *À bientôt*﻿—she had promised to come again very soon. She thought of the essay on the “Jus Primæ Noctis”﻿—ah! what we’ve all been feeling and none of us clever enough to say. We on the sofas, ruthless, lovely and fastidious.﻿ ﻿…

@@ -8,7 +8,7 @@ They explained that my encounter with the Han airship had been followed carefull
 The Rocky Mountain Gangs, in planning their campaign against Lo-Tan, had appealed to the east for help, and Wilma had led the Wyoming veterans westward, though the other eastern Gang had divided their aid between the armies before Bah-Flo and Bos-Tan.
 
 ===Chinese===
-"你们怎么知道我被押到洛-坦当了囚徒？"我问聚在威尔玛帐篷里迎我的一小圈怀俄明头领。"还有，咱们帮怎么跑到落基山这么远的地方来了？我原以为，纽-约陷落之后，你们会加入围着巴-弗洛（Bah-Flo，20 世纪的我叫它布法罗）的森林包围圈，或者加入围困波-坦的大军。"
+“你们怎么知道我被押到洛-坦当了囚徒？”我问聚在威尔玛帐篷里迎我的一小圈怀俄明头领，“还有，咱们帮怎么跑到落基山这么远的地方来了？我原以为，纽-约陷落之后，你们会加入围着巴-弗洛（Bah-Flo，20 世纪的我叫它布法罗）的森林包围圈，或者加入围困波-坦的大军。”
 
 他们解释说，我同那条汉船的遭遇，好几名观测员都盯在眼里。他们看见我的俯冲艇失控射天，用远程超波镜一路追着它，直到它被高空的狂风兜住，迅疾向西刮去。超波电话警报广播了出去，请西边的各帮设法救我。可惜阿勒格尼山以西的帮，有俯冲艇的寥寥无几，我虽屡屡被上报，却没法来救。观测员们报告了我被汉人地面哨所俘获，推测我被关进了洛-坦。
 
@@ -56,7 +56,7 @@ The manipulation of these levers I had found, with a very little practice, most 
 
 视屏上下是度盘指针和摆针，指示垂直运动的速度和角度、高度表、定向罗盘，还有水平速度与距离指示器。
 
-我左手边是那根操纵杆，可以给那只眼调透视、常规或各级望远视野；右手边是万向节摇杆（同古时飞机的"操纵杆"很像），顶端是速度控制钮，空球的方向便靠它指、靠它控。
+我左手边是那根操纵杆，可以给那只眼调透视、常规或各级望远视野；右手边是万向节摇杆（同古时飞机的“操纵杆”很像），顶端是速度控制钮，空球的方向便靠它指、靠它控。
 
 这些杆子的操纵，我发现稍加练习便全凭本能，简单极了。
 
@@ -70,7 +70,7 @@ In about fifteen minutes the “string” of air balls was before the city, and 
 ===Chinese===
 就像我说的，我把弹丸竖直指天，放它射到两英里高。然后改平，朝大致西南的方向全速（不计气流约每小时 500 英里）射去，一边缓缓收拢操纵，直到调进洛-坦的望远景。我把城的影像居中在视点中央的十字标线上，看着它慢慢放大。
 
-约莫一刻钟后，空球"长串"已抵城前。我对着超波电话下令停住，把镜控拨到透视档，让那只眼在城墙间缓缓来回逡巡，寻找一个能定位的标志点。穿透了无数次之后，我终于调进了那条井口的景——我知道隧道就在它底下——并看见我们来得不早了：通向这条井道的所有走廊，都挤满了排队等着下井的汉人。
+约莫一刻钟后，空球“长串”已抵城前。我对着超波电话下令停住，把镜控拨到透视档，让那只眼在城墙间缓缓来回逡巡，寻找一个能定位的标志点。穿透了无数次之后，我终于调进了那条井口的景——我知道隧道就在它底下——并看见我们来得正及时：通向这条井道的所有走廊，都挤满了排队等着下井的汉人。
 
 ---
 
@@ -82,11 +82,11 @@ The atomic force of the explosion shattered a vast section of the wall, and for 
 After some fumbling, however, I was able to maneuver my ball through a gap in the debris and find the corridor I was seeking. Down this corridor I sent it at the speed of a Twentieth Century bullet, (this is to say, about half speed) to spare myself the sight of the slaughter as it cut a swath down the closely packed column of the enemy. If there were any it did not kill, I knew they would be taken care of by the other balls in the string which would follow.
 
 ===Chinese===
-我让那只眼顺其中一条走廊缓缓退回，直到把它从城墙里"抽"了出来。我把那个点定在十字标线上，唤二号操作员到我的控制台来，给她指明我要在墙上炸开豁口的准确位置。她回到自己的台前，把球从"长串"里撤出来，对准墙上那一点，轻轻把弹丸贴上去，引爆了。
+我让那只眼顺其中一条走廊缓缓退回，直到把它从城墙里“抽”了出来。我把那个点定在十字标线上，唤二号操作员到我的控制台来，给她指明我要在墙上炸开豁口的准确位置。她回到自己的台前，把球从“长串”里撤出来，对准墙上那一点，轻轻把弹丸贴上去，引爆了。
 
 爆炸的原子之力震塌了老大一截城墙，一时我真怕自己弄巧成拙，没备一枚威力小些的弹丸。
 
-摸索了几下，我总算把球从瓦砾的缝隙里操了进去，找到了我要的那条走廊。我顺着走廊把它送下去，速度用 20 世纪子弹的速度（也就是约半速），免得亲眼看见它把挤成一团的敌军队伍劈出一条巷子时的屠戮。有没有它没杀掉的，我知道自有后面临"串"的球们收拾。
+摸索了几下，我总算把球从瓦砾的缝隙里操了进去，找到了我要的那条走廊。我顺着走廊把它送下去，速度用 20 世纪子弹的速度（也就是约半速），免得亲眼看见它把挤成一团的敌军队伍劈出一条巷子时的屠戮。若有漏网未死的，我知道自有“长串”里后续的空球收拾。
 
 ===Original===
 I had to slow it up, however, near the head of the shaft to take my bearings; and a sea of evil faces, contorted with livid terror, looked at me from my viewplate. But not even the terror could conceal the hate in those faces, and there arose in my mind the picture of their long centuries of ruthless cruelty to my race, and the hopelessness of changing the tigerish nature of these Hans. So I steeled myself, and drove the ball again and again into that sea of faces, until I had cleared the station platform of any living enemy, and sent the survivors crushing their way madly along the corridors away from it. There was blinding flash or two on my viewplate as some Han officer tried his ray pistol on my projectile, but that was all, except that he must have disintegrated many of his fellows, for our balls were sheathed in inertron, and suffered no damage themselves.
@@ -104,7 +104,7 @@ It emerged into the great vaulted excavation, capable of holding a thousand or m
 As I floated my ball out into the middle of the artificial cavern I could see them stagger back in terror. Again the blinding flashes of a few ray pistols, and instantaneous borings of the rays into the walls. The red coats nearest the escape tunnels fled down them in panic. Those whose escape I blocked dropped their weapons and shrank back against the smooth, iridescent green walls.
 
 ===Chinese===
-我叮嘱本队仔细跟上，把操纵杆一推到底，那只眼便朝下望去，视屏上映出井道平滑的圆筒内壁，向山根渐隐渐淡，远远远远的下头，一个小点，是那辆升降机，载着最后一班人正往下走。
+我叮嘱本队仔细跟上，把操纵杆一推到底，那只眼便朝下望去，视屏上映出井道平滑的圆筒内壁，向山根渐隐渐淡，远远的下头，一个小点，是那辆升降机，载着最后一班人正往下走。
 
 我把球掷在它头上，把它砸到井底，又用锤一般的连击把残骸砸扁，好把球从下层站挤出去。
 
@@ -120,9 +120,9 @@ Assigning my operators to their corridors, I ordered intervals of five miles bet
 Soon my ball overtook the stream of fugitives, smashing them down despite ray pistols and even rockets that were shot against it. On and on I drove it, time and again battering it through detachments of fleeing Hans, while the distance register on my board climbed to ten, twenty, fifty miles.
 
 ===Chinese===
-我把余下的"长串"仔细调进洞来，慢慢转动那只眼，扫过半圆形的洞口，数隧道口。朝北和朝西岔开的走廊有 26 条。我决定每条放进三只球，洞里留 12 只，然后一齐引爆。
+我把余下的“长串”仔细调进洞来，慢慢转动那只眼，扫过半圆形的洞口，数隧道口。朝北和朝西岔开的走廊有 26 条。我决定每条放进三只球，洞里留 12 只，然后一齐引爆。
 
-我给操作员们分派了各自的走廊，命令彼此间隔五英里，亲自领头钻进第一条走廊，喊了一声"出发"。
+我给操作员们分派了各自的走廊，命令彼此间隔五英里，亲自领头钻进第一条走廊，喊了一声“出发”。
 
 很快我的球追上了逃难的人流，把他们一个个砸倒，任凭射线手枪甚至火箭朝它打来。我一程又一程地驱着它，一次又一次撞穿一队队奔逃的汉人，台上的距离计爬上了十英里、二十英里、五十英里。
 

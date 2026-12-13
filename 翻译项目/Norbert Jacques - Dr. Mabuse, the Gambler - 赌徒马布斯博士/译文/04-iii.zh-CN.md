@@ -268,8 +268,6 @@ When they had reached the street they parted, but Hull turned and came back to W
 
 到了街上，众人分了手，赫尔却又转身折回来，走到文克跟前，声音激动得发颤：“我*必须*同您谈谈。就在今夜！一小时后能在您寓所见我吗？出了一件可怕的事；我被人盯梢了！”
 
----
-
 ===Original===
 “Look at this!” said Hull, as he entered Wenk’s rooms an hour later. With a despairing gesture he flung an envelope on Wenk’s table. The latter opened it and drew a small card from it. On it there stood:
 
@@ -286,8 +284,8 @@ On the reverse side Wenk read: “You are warned. The reason I did not take your
 一小时后，赫尔走进文克的寓所。“看看这个！”他做了个绝望的手势，把一个信封摔在文克的桌上。文克拆开信封，从中抽出一张小卡片。上面写着：
 
 > **巴林先生**：
->
-> 兹欠 20,000（两万）马克，定于 11 月 21 日下午 4 时偿还。
+
+ 兹欠 20,000（两万）马克，定于 11 月 21 日下午 4 时偿还。
 > 埃德加·赫尔。
 
 “我的借据。”赫尔声音平板地说，顿了顿，又道：“看看背面！”

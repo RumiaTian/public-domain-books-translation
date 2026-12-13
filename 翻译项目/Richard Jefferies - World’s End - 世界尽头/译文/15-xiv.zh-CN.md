@@ -50,7 +50,7 @@ Gas had one property which rendered it peculiarly fitted for the purpose in view
 The gas chosen was not in any way explosive; on the contrary, it had the property of extinguishing any light which was placed in it﻿—there was thus no danger of any accidental circumstance causing an explosion at an awkward moment. It was absolutely safe﻿—the operator ran no risk, provided always that he did not inhale the vapour.
 
 ===Chinese===
-尽管在身陷绝境时自绝性命是一种再简便、再显而易见的解脱手段，然而世间仍有数十人（数十乃至成百之人）未曾自尽，不过是因为他们压根未曾往这方面设想过。若是哪位“热心”友人向其递上一柄手枪或利刃加以点拨，他们恐怕立时便会派上用场。
+尽管在身陷绝境时自绝性命是一种再简便、再显而易见的解脱手段，然而世间仍有数十人未曾自尽，不过是因为他们压根未曾往这方面设想过。若是哪位“热心”友人向其递上一柄手枪或利刃加以点拨，他们恐怕立时便会派上用场。
 
 气体具备一种特性，使其极其切合眼下的图谋。因其具有膨胀弹性，能够被极度压缩，从而得以将极其庞大体积的气体容纳进极狭小的空间内。因此，盛装毒气的箱匣或容器全然无需做得体积庞大；而在这一计谋中，这一点可谓至关重要。
 
@@ -114,7 +114,7 @@ He called Marese to look over his drawings, and to witness his experiments with 
 Theodore was delighted to have an opportunity of explaining the properties and nature of the vapour to his friend. The peculiarity of this gas was that, although an invisible fluid, it was extremely heavy﻿—it was heavier far than atmospheric air. He easily proved that a gas might be heavier than air by a well-known experiment with a vapour (not the one to be used in this case) which he poured out of a glass phial over a candle. The invisible gas descended and extinguished the candle; There was not the slightest chance of the poison-vapour escaping quickly through ports or up hatchways. It would, as it were, cling to the vessel. The pressure inside the case would cause it to issue rapidly from the aperture eaten out by the acid. It would then diffuse itself laterally, and gradually penetrate into every crevice and corner of the ship. The effect would be that one by one every person on board would inhale it, and in an instant, let the quantity breathed be never so small, down he would drop, or grow rigid as he sat﻿—unconscious was the word Theodore used as an euphemism for death. He did not mention another effect it would have, lest the horror of it should cause even Marese to falter.
 
 ===Chinese===
-他唤来马雷斯过目图纸，并亲眼见证强酸腐蚀的实验。马雷斯激赏不已；他对西奥多科学手段的信赖得到了彻底印证。不过，他依然抛出了一个疑问——这毒气当真如此剧烈猛烈，以至于区区一只三英尺见方（约 3 英尺见方）的箱匣所容纳的微薄剂量，便足以将整条船上的所有人斩尽杀绝？难道毒气不会从舷窗逸散、顺着舱口升腾蒸发，并在甲板之间穿堂风的吹拂稀释下丧失毒性吗？要知道，这些远洋轮船可是极其宽敞阔大的。
+他唤来马雷斯过目图纸，并亲眼见证强酸腐蚀的实验。马雷斯激赏不已；他对西奥多科学手段的信赖得到了彻底印证。不过，他依然抛出了一个疑问——这毒气当真如此剧毒猛烈，以至于区区一只三英尺见方（约 3 英尺见方）的箱匣所容纳的微薄剂量，便足以将整条船上的所有人斩尽杀绝？难道毒气不会从舷窗逸散、顺着舱口升腾蒸发，并在甲板之间穿堂风的吹拂稀释下丧失毒性吗？要知道，这些远洋轮船可是极其宽敞阔大的。
 
 西奥多十分欣喜能有此良机向友人阐述这股毒烟的物理特质与本性。这种气体的奇特之处在于，它虽是一种肉眼难辨的流体，比重却异乎寻常之大——远远重于周围的大气。他借用一项众所周知的实验，轻而易举地证明了气体确实可以重于空气：他将玻璃小药瓶中的某种气体（并非实战中准备使用的那种）倾倒在点燃的蜡烛上方。只见那股看不见的气体沉沉下坠，瞬间扑灭了烛火；因此，毒气决无可能通过舷窗或沿着舱口迅速逃逸。它会如附骨之疽般紧紧依附在船体内部。箱内的巨大气压会驱使它从被强酸蚀穿的孔穴中急剧喷涌而出。随后，它将沿水平方向徐徐扩散，逐步渗透进全船的每一个缝隙与角落。其结果便是，全船人员将一个接一个地吸入毒气，哪怕吸入的分量微乎其微，也会在刹那之间应声倒地，或是当场僵死在座椅之上——西奥多在措辞时委婉地用了“失去知觉”一词，来代指死亡。他并未提及该毒气所附带的另一种可怖效应，以免那等毛骨悚然的惨状连马雷斯听了都会心生犹疑。
 
@@ -168,8 +168,8 @@ Thus did two men deliberately plan out the destruction of several hundreds of th
 Well was it suggested by a French thinker that certain natures are incapable of feeling, incapable of remorse so long as they remain “faithful to the logic of their type”﻿—i.e. faithful to their own selfish interests and passions.
 
 ===Chinese===
-马雷斯再度追问，这毒气的威力当真如此霸道？西奥多翻查起自己的笔记薄，向他出示了一份日期距今并不遥远的报纸剪贴摘要；文中所载，欧洲各大列强（European Powers）在一次国际和会上达成决议，严禁在战争中使用某些特定的杀伤性军械——诸如特定尺寸以下的爆破榴弹或枪弹，以及可通过炮弹抛掷投射入要塞或城镇的窒息性毒气与毒烟。马雷斯这才彻底信服，认定这具机械已臻至境。
+马雷斯再度追问，这毒气的威力当真如此霸道？西奥多翻查起自己的笔记本，向他出示了一份日期距今并不遥远的报纸剪贴摘要；文中所载，欧洲各大列强（European Powers）在一次国际和会上达成决议，严禁在战争中使用某些特定的杀伤性军械——诸如特定尺寸以下的爆破榴弹或枪弹，以及可通过炮弹抛掷投射入要塞或城镇的窒息性毒气与毒烟。马雷斯这才彻底信服，认定这具机械已臻至境。
 
-就这样，两个男人处心积虑地策划着对数百名（数百同胞，近几百人）同类血肉生灵的残酷屠戮，却对自身行径即将带来的滔天苦难与浩劫，对其恶贯满盈的灭绝人性本质，未曾有过哪怕一丝一毫的反思与痛悔。
+就这样，两个男人处心积虑地策划着对数百名同类血肉生灵的残酷屠戮，却对自身行径即将带来的滔天苦难与浩劫，对其恶贯满盈的灭绝人性本质，未曾有过哪怕一丝一毫的反思与痛悔。
 
 正如一位法国思想家曾精辟指出的那样：某些天性本就麻木不仁、毫无感知之能，只要他们仍旧“忠于自身类型的逻辑”——亦即死心塌地忠于自身的私利与欲壑——他们便决不可能萌生出半点悔罪之心。

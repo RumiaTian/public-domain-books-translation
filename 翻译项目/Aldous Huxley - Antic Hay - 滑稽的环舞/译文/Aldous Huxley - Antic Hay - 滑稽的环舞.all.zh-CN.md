@@ -8,12 +8,9 @@
 
 > 我的部下们如撒蹄的羊怪在草场上啃食，
 
-> 将用山羊蹄跳起那滑稽的环舞（antic hay）。
+> 将用山羊蹄跳起那滑稽的环舞（antic hay）。<br>——马洛（Marlowe）
 
-
-> ——马洛（Marlowe）
-
-## I
+## I / I
 
 ===Original===
 Gumbril, Theodore Gumbril Junior, B.A. Oxon., sat in his oaken stall on the north side of the School Chapel and wondered, as he listened through the uneasy silence of half a thousand schoolboys to the First Lesson, pondered, as he looked up at the vast window opposite, all blue and jaundiced and bloody with nineteenth-century glass, speculated in his rapid and rambling way about the existence and the nature of God.
@@ -299,7 +296,7 @@ When the chop was eaten, he went upstairs and, after filling two suitcases and a
 
 羊排吃完，他上了楼，把最心爱的物件装满两只衣箱和一只格拉德斯通旅行包（Gladstone bag），然后着手办给校长写信这件事。他当然可以一走了之，什么都不写。但留下一纸辩白——或者不如说不是辩白，是一纸痛斥——他觉得这样更高贵，更配他的新生活。他提起笔来，痛斥了一通。
 
-## II
+## II / II
 
 ===Original===
 Gumbril Senior occupied a tall, narrow-shouldered and rachitic house in a little obscure square not far from Paddington. There were five floors, and a basement with beetles, and nearly a hundred stairs, which shook when anyone ran too rudely down them. It was a prematurely old and decaying house in a decaying quarter. The square in which it stood was steadily coming down in the world. The houses which a few years ago had all been occupied by respectable families, were now split up into squalid little maisonnettes, and from the neighbouring slums, which along with most other unpleasant things the old bourgeois families had been able to ignore, invading bands of children came to sport on the once sacred pavements.
@@ -6867,12 +6864,12 @@ It was only the evening of the same day. Rosie lay on her sofa﻿—a poor, hire
  from 
 ===Chinese===
 > 赠
->
+
 > **「换个名字也没有这般甜」**，
+
 > 谨致谢忱
-> 出自
->
-> 得脱樊笼的克雷比永。
+
+> 出自<br>得脱樊笼的克雷比永。
 
 ===Original===
 *À bientôt*﻿—she had promised to come again very soon. She thought of the essay on the “Jus Primæ Noctis”﻿—ah! what we’ve all been feeling and none of us clever enough to say. We on the sofas, ruthless, lovely and fastidious.﻿ ﻿…

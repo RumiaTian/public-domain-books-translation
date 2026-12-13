@@ -1,4 +1,5 @@
 ## IX The Sphynx of Lincoln’s Inn / 九 林肯律师学院的斯芬克斯
+
 ===Original===
 At the age of twenty-six one cannot claim to have attained to the position of a person of experience. Nevertheless, the knowledge of human nature accumulated in that brief period sufficed to make me feel confident that, at some time during the evening, I should receive a visit from Miss Oman. And circumstances justified my confidence; for the clock yet stood at two minutes to seven when a premonitory tap at the surgery door heralded her arrival.
 
@@ -333,7 +334,7 @@ He turned his spectacles full on me with a keen, suspicious glance. “What make
 “You understood! Now from whom did you ‘understand’ that? From Godfrey Bellingham? H’m! And how did he know what I believe? I never told him. It is a very unsafe thing, my dear sir, to expound another man’s beliefs.”
 
 ===Chinese===
-“你听出了！那么您这是打谁那里‘听出来’的？打戈弗雷·贝林厄姆那里？哼！他又怎么会知道我相信什么？我可从来没有告诉过他。亲爱的先生，阐发别人的信念，是件很不稳妥的事。”
+“您听出了！那么您这是打谁那里‘听出来’的？打戈弗雷·贝林厄姆那里？哼！他又怎么会知道我相信什么？我可从来没有告诉过他。亲爱的先生，阐发别人的信念，是件很不稳妥的事。”
 
 ===Original===
 “Then you think that John Bellingham is alive?”
@@ -765,7 +766,7 @@ I suppose I must have reddened﻿—I certainly resented the remark﻿—for he 
 “Yes; she seems to know a great deal about the antiquities of Egypt, and I may as well admit that your surmise was correct. It was she who showed me her uncle’s collection.”
 
 ===Chinese===
-“是啊；她似乎对埃及的古物所知极多，我不妨承认，您的猜测没有错。正是她领我看了她叔父的收藏。”
+“是啊；她似乎对埃及的古物所知极多，我不妨承认，您的猜测没有错。正是她领我看了她伯父的收藏。”
 
 ===Original===
 “So I had supposed,” said Mr. Jellicoe. “And a very instructive collection it is, in a popular sense; very suitable for exhibition in a public museum, though there is nothing in it of unusual interest to the expert. The tomb furniture is excellent of its kind and the cartonnage case of the mummy is well made and rather finely decorated.”
@@ -807,7 +808,7 @@ I suppose I must have reddened﻿—I certainly resented the remark﻿—for he 
 “Yes, I think it has. I have heard of instances in which the bitumen coatings have softened under certain circumstances and become quite ‘tacky.’ But, bless my soul! here am I gossiping with you and wasting your time, and it is nearly a quarter to nine!”
 
 ===Chinese===
-“有，我想是有的。我听说过一些实例，沥青涂层在某些情形之下软化了，变得相当‘发黏’。可是，哎呀我的天！瞧我在这儿同你闲扯，白糟蹋你的工夫——都快差一刻九点了！”
+“有，我想是有的。我听说过一些实例，沥青涂层在某些情形之下软化了，变得相当‘发黏’。可是，哎呀我的天！瞧我在这儿同您闲扯，白糟蹋您的工夫——都快差一刻九点了！”
 
 ===Original===
 My guest rose hastily, and I, with many apologies for having detained him, proceeded to fulfil my promise to guide him to his destination. As we sallied forth together the glamour of Egypt faded by degrees, and when he shook my hand stiffly at the gate of the Bellinghams’ house, all his vivacity and enthusiasm had vanished, leaving the taciturn lawyer, dry, uncommunicative, and not a little suspicious.

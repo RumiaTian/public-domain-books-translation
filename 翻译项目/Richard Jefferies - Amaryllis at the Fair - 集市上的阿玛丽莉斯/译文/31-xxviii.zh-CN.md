@@ -1,4 +1,4 @@
-## XXVIII / XXVIII
+## XXVIII / 第二十八章
 
 ===Original===
 Perhaps the reason Alere never took to colours was because of his inherent and unswerving truthfulness of character. Genuine to a degree, he could not make believe﻿—could not deceive﻿—could not masquerade in a dress-coat.
@@ -28,7 +28,7 @@ How horrible the fields would look if they wore such hues in reality as are acce
 
 ===Chinese===
 色彩！经过煤气厂时，你或许注意到路边沟渠里的水面浮着一层青绿的浮沫，惨淡的棱镜般的浮沫；这就是现代风景画的调色盒。
-要是田野真的披上画廊画布上那些色彩，该有多可怕！想象把这些画布上的色调转移到草坪、树林、山丘、溪流和天空上！*Dies irae, dies illae*（震怒之日，那日）——那确实会是个可怕的日子，末日审判的日子，我们需要德鲁里巷的幕布在我们眼前拉下，才能把它挡在视线之外。
+要是田野真的披上画廊画布上那些色彩，该有多可怕！想象把这些画布上的色调转移到草坪、树林、山丘、溪流和天空上！震怒之日，那日（*Dies irae, dies illae*）——那确实会是个可怕的日子，末日审判的日子，我们需要德鲁里巷的幕布在我们眼前拉下，才能把它挡在视线之外。
 
 ===Original===
 There are some who can go near to paint dogs and horses, but a meadow of mowing grass, not one of them can paint that.
@@ -48,7 +48,7 @@ At the feet of this Gamaliel of Fleet Street, Amaryllis had sat much, from time 
 阿莱尔无法把他的素描塞进虚假色彩的礼服里，挂上任何神圣的展厅墙壁。
 有一样东西阿莱尔从未尝试画过——一只飞翔的鸟。他承认这是不可能的；他的品味拒绝一切用于此目的的传统姿态；俯冲的鸽子、日本串烤般的鸟、像枕头一样沉重地滑翔的燕子。你画不出一只飞翔的鸟。燕子被尝试的次数最多，画得也最糟糕。
 你怎么能画出生命本身？什么是生命？你甚至无法定义它。燕子的翅膀有着生命的运动——它的颤动——它那奇妙精微的振动——瞬间的变化——空气的滑动；——没有人能画出一只飞翔的燕子。
-在这位舰队街的迦玛列（Gamaliel）脚下，阿玛丽莉斯时常坐下来，每当旅行袋打包好，阿莱尔退隐到他的巴登-巴登——也就是库姆橡树园，那里有苹果花、鸣叫的雀鸟和野花。
+在这位舰队街的迦玛列（Gamaliel）脚下，阿玛丽莉斯时常坐下来，每当旅行袋打包好，阿莱尔退隐到他的巴登-巴登——也就是库姆橡树庄，那里有苹果花、鸣叫的雀鸟和野花。
 
 ===Original===
 There were no “properties” in Alere’s room at his lodgings; no odd bits collected during his wanderings to come in useful some day as makeup, realistic rock work, as it were, in the picture. No gauntlets or breastplates, scraps of old iron; no Turkish guns or yataghans, no stags’ horns, china, or carvings to be copied some day into an illustration. No “properties.”
@@ -56,8 +56,8 @@ No studio effects. The plaster bust that strikes the key and tones the visitors�
 A plain room, not even with a north light, plain old furniture, but not very old﻿—not ostensibly ancient, somewhere about 1790 say﻿—and this inherited and not purchased; Flamma cared not one atom for furniture, itself, old or new; dusty books everywhere, under the table, on the mantelpiece, beside the coal scuttle; heaps on chairs, quartos on the sofa, crowds more in his bedroom, besides the two bookcases and drawers; odd books most of them, Cornelius Agrippa, *Le Petit Albert*, French illustrated works, editions of Faust, music, for Flamma was fond of his many-keyed flute.
 
 ===Chinese===
-阿莱尔租住的房间里没有"道具"；没有他在漫游中收集的零星物件，以备将来在画中充当化装、逼真的岩石之类。没有铁手套或胸甲，没有旧铁片；没有土耳其枪或弯刀，没有鹿角、瓷器或雕刻，以备将来在插图中临摹。没有"道具"。
-没有画室效果。那尊营造氛围、将访客心境调至"艺术"的石膏半身像，那些版画，那些墙壁或护墙板装饰，滑动的帷幕，角落里的画架，大画夹——这些著名的"效果"都付之阙如。
+阿莱尔租住的房间里没有“道具”；没有他在漫游中收集的零星物件，以备将来在画中充当化装、逼真的岩石之类。没有铁手套或胸甲，没有旧铁片；没有土耳其枪或弯刀，没有鹿角、瓷器或雕刻，以备将来在插图中临摹。没有“道具”。
+没有画室效果。那尊营造氛围、将访客心境调至“艺术”的石膏半身像，那些版画，那些墙壁或护墙板装饰，滑动的帷幕，角落里的画架，大画夹——这些著名的“效果”都付之阙如。
 一间朴素的房间，连北向的窗户都没有，朴素的旧家具，但不算很古老——显然不是古董，大约算1790年吧——而且是继承的，不是买的；弗拉玛（Flamma）对家具本身，无论是旧是新，毫不在意；到处都是积灰的书，桌子下，壁炉架上，煤桶旁；椅子上堆着，沙发上摊着四开本，卧室里还有更多，加上两个书柜和抽屉；大多是些冷门书，科尼利厄斯·阿格里帕（Cornelius Agrippa），《小阿尔伯特》（Le Petit Albert），法国插图书，浮士德版本，乐谱，因为弗拉玛喜欢他的多键长笛。
 
 ===Original===
@@ -67,7 +67,7 @@ Presents came occasionally﻿—a boar’s head from Germany; fine Havana cigars
 Sometimes there came a pressing invitation from a noble connoisseur to his country seat; Flamma’s views were wanted about the rearrangement of the library, the rebinding of some treasure picked up in a cover all too poor for its value, the building of another wing, for the artist is the true architect, as the princes of Italy knew of old time. Till the artist is called in we shall never again see real architecture in the world. Did not Benvenuto design fortifications? Did not Michelangelo build St. Peter’s at Rome?
 
 ===Chinese===
-偶尔有大人物来访，要求在舰队街的营业处见见阿莱尔·弗拉玛；那些有头衔的人，在印刷车间里显得格格不入，地上铺着金箔，弥漫着油墨味，机器沉闷地敲击，地板腐朽，隔板上贴满插图，沾着啤酒污渍，老厂房在引擎运转时震颤；弗拉玛穿着衬衫袖子，和"阁下"交谈。
+偶尔有大人物来访，要求在舰队街的营业处见见阿莱尔·弗拉玛；那些有头衔的人，在印刷车间里显得格格不入，地上铺着金箔，弥漫着油墨味，机器沉闷地敲击，地板腐朽，隔板上贴满插图，沾着啤酒污渍，老厂房在引擎运转时震颤；弗拉玛穿着衬衫袖子，和“阁下”交谈。
 弗拉玛的意见，他能提供的信息，他懂的东西；在国外，他们很看重他。
 偶尔有礼物送来——一头来自德国的野猪头；上好的哈瓦那雪茄——阿莱尔总是备有最好的雪茄和土耳其烟草，源源不断；英国鹿肉；有一次是一把来自意大利的奇特匕首，大概是脾气好的阿莱尔收到过的最奇怪的礼物！
 有时会收到一位贵族鉴赏家的诚挚邀请，去他的乡间宅邸；他们需要弗拉玛的意见，关于重新布置图书馆、重新装帧一本用太廉价的封面包裹的珍宝、增建一翼，因为艺术家才是真正的建筑师，就像意大利的王公们从古就知道的那样。只要不请艺术家介入，我们就再也见不到真正的建筑了。本韦努托（Benvenuto）不是设计过防御工事吗？米开朗基罗（Michelangelo）不是在罗马建造了圣彼得大教堂（St. Peter's）吗？
@@ -82,7 +82,7 @@ You call in your “practical” architect, and he builds you a brick box; not f
 如果公爵大人想要一座宫殿，他必须先请来艺术家——阿莱尔·弗拉玛——为他画出来；如果主教大人需要一座大教堂，他必须先请来诗人兼制图师，必须去找阿莱尔·弗拉玛。
 我们所谓的建筑师不过是测量员、工程师、受过教育的泥瓦匠，用硬直尺和角尺工作的、数学上精确却毫无感情的人。
 意大利的王公们懂得更多——他们请来诗人和画家，让梦想家为他们做梦。
-你们请来"实用"的建筑师，他给你建一个砖盒子；就算付十万英镑设计费，他也建不出宫殿或大教堂。
+你们请来“实用”的建筑师，他给你建一个砖盒子；就算付十万英镑设计费，他也建不出宫殿或大教堂。
 
 ===Original===
 The most ignorant of men are the “practical” people. It is meet and fitting that they should be worshipped and set on high. The calf worshipped of old was at least golden, and these are of lead.
@@ -90,7 +90,7 @@ But Alere could not go; he would do anything he was asked in this way; he would 
 When a man once gets into Fleet Street he cannot get out.
 
 ===Chinese===
-最无知的人就是那些"实用"的人。他们被崇拜、被高高捧起是理所应当的。古人崇拜的牛犊至少是金的，而他们是铅做的。
+最无知的人就是那些“实用”的人。他们被崇拜、被高高捧起是理所应当的。古人崇拜的牛犊至少是金的，而他们是铅做的。
 但阿莱尔不能去；这类请求他会照做；他会不遗余力地取悦人，但他无法离开舰队街去任何宅邸。
 一个人一旦进入舰队街，就再也出不来了。
 

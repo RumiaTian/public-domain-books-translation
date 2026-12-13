@@ -361,7 +361,7 @@ And there sat Sam, looking cool and calm, in the heart of the furnace roar;
  
  
  估计他烤熟了，也该瞧瞧了。」……说着我把炉门敞开。
-萨姆就坐在那儿，又凉快又安详，正在炉吼的正中央；
+萨姆就坐在那儿，从容又安详，正在炉吼的正中央；
  
  
  他挂着一里地外都瞧得见的笑，说道：「劳驾把门关上。

@@ -296,8 +296,6 @@ It was as if a miracle had happened, as if that door had been unlocked for his s
 
 这简直像是天降神迹，仿佛这扇门是冥冥中自有神力暗中为救他性命而特地替他拔了门闩似的。他刚从极度的恐慌中缓过神来，心绪激荡之下便作如是想，竟没停下来细琢磨：自己跨进这扇门并顺手关上门、插上门闩，固然可能是自救，却也同样可能是作茧自缚、自投死地。门内侧有一道约两英尺高的宽深门槛。贝拉里翁一屁股坐在门槛上，惬意地享受起这难得的安稳之感。然而这安稳并未持续太久。转眼之间，那条小巷里便响起了一阵急促杂沓的脚步声，伴着几个人气喘吁吁的说话声由远及近。
 
----
-
 ===Original===
 Bellarion listened, and smiled a little. They would never guess that he had found this door ajar. They would pass on, continuing their now fruitless quest, whilst he could linger until night descended. Perhaps he would spend the night there, and be off in the morning by the time the gates of the city should have been reopened.
 

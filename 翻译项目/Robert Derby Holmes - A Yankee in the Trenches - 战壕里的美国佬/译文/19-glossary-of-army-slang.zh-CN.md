@@ -10,7 +10,7 @@ All around traverse - A machine gun placed on a swivel to turn in any direction.
 Ammo - Ammunition. Usually for rifles, though occasionally used to indicate that for artillery.
 
 ===Chinese===
-弹药：即 ammunition。通常指步枪弹药，偶尔也用来指炮弹。
+弹药：即弹药简称（ammunition）。通常指步枪弹药，偶尔也用来指炮弹。
 
 ===Original===
 Argue the toss - Argue the point.
@@ -118,7 +118,7 @@ Char - Tea. East Indian derivation.
 Chat - Officers’ term for cootie; supposed to be more delicate.
 
 ===Chinese===
-chat：军官们对虱子（cootie）的叫法，据说更文雅些。
+“查特”（Chat）：军官们对虱子（cootie）的叫法，据说更文雅些。
 
 ===Original===
 Click - Variously used. To die. To be killed. To kill. To draw some disagreeable job, as: I clicked a burial fatigue.
@@ -340,7 +340,7 @@ Maconochie - A scientifically compounded and well-balanced ration, so the author
 M.O. - Medical Officer. A foxy cove who can’t be fooled with faked symptoms.
 
 ===Chinese===
-军医官：即 Medical Officer。一个精明的家伙，装病糊弄不了他。
+军医官：即军医官简称（Medical Officer）。一个精明的家伙，装病糊弄不了他。
 
 ===Original===
 Mess tin - A combination teapot, fry pan, and plate.
@@ -544,7 +544,7 @@ Whiz-bang - A German shell that makes that sort of noise.
 Wind up or windy - Nervous. Jumpy. Temporary involuntary fear.
 
 ===Chinese===
-发怵：紧张，心慌，一时按捺不住的恐惧；windy 即“胆怯的”。
+发怵：紧张，心慌，一时按捺不住的恐惧；形容词（windy）意为“胆怯的”。
 
 ===Original===
 Wooden cross - The small wooden cross placed over a soldier’s grave.

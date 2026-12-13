@@ -370,7 +370,7 @@ It is needless to say that the production of this photograph filled me with amaz
 “Schnitzler? Yes. I learned, through the medium of an official acquaintance, that Dr. H. Weiss was a stranger to them; that they knew nothing about him excepting that he had ordered from them, and been supplied with, a hundred grams of pure hydrochlorate of morphine.”
 
 ===Chinese===
-“施尼茨勒那儿？得到了。我经由一位官方相识居间打听到：H·韦斯医生于他们是全然陌生的；除了知道他曾向他们订购、并已由他们供给他一百克纯净盐酸吗啡之外，对他一无所知。”
+“施尼茨勒那儿？得到了。我经由一位官方相识居间打听到：H. 韦斯医生于他们是全然陌生的；除了知道他曾向他们订购、并已由他们供给他一百克纯净盐酸吗啡之外，对他一无所知。”
 
 ===Original===
 “All at once?”

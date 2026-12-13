@@ -178,7 +178,7 @@ In a few minutes mother came hurrying out.
 I found my little sister Aurora, and we climbed through the window into my bedroom to get tidy. I put a pair of white socks and shoes and a clean pinafore on the little girl, and combed her golden curls. She was all mine﻿—slept with me, obeyed me, championed me; while I﻿—well, I worshipped her.
 
 ===Chinese===
-我寻到小妹妹奥罗拉，娘儿俩从窗口爬进我的卧室去梳洗打扮。我给小姑娘穿上白袜子和鞋，罩上一件干净的围涎衫，又给她梳好一头金色鬈发。她整个儿是我的——同我睡，听我的话，处处护着我；而我呢——嗐，我把她当神明似的拜着。
+我寻到小妹妹奥罗拉，姊妹俩从窗口爬进我的卧室去梳洗打扮。我给小姑娘穿上白袜子和鞋，罩上一件干净的围涎衫，又给她梳好一头金色鬈发。她整个儿是我的——同我睡，听我的话，处处护着我；而我呢——嗐，我把她当神明似的拜着。
 
 ===Original===
 There was a hole in the wall, and through it I could see without being seen.
@@ -196,7 +196,7 @@ Mother was dispensing afternoon tea and talking to Harold. It was pleasant to se
 “Aurora,” I said, I want you to go out and tell Mr. Beecham something.
 
 ===Chinese===
-“奥罗拉，”我说，我要你出去，告诉比彻姆先生一句话。
+“奥罗拉，”我说，“我要你出去，告诉比彻姆先生一句话。”
 
 ===Original===
 The little girl assented. I carefully instructed her in what she was to say, and dispatched her. She placed herself in front of Harold﻿—a wide-eyed mite of four, that scarcely reached above his knee﻿—and clasping her chubby hands behind her, gazed at him fearlessly and unwinkingly.
@@ -256,7 +256,7 @@ Harold said he would go at once, and accepting Rory’s escort, and with a few d
 “My first impressions are very much in his favour,” said mother, when they had got out of hearing. “But fancy Gertie the wife of that great man!”
 
 ===Chinese===
-“我对他的头一印象好得很。”等他们走远听不见了，母亲说道。“可你想想，格蒂给这么一位大人物做太太！”
+“我对他的第一印象好得很。”等他们走远听不见了，母亲说道。“可你想想，格蒂给这么一位大人物做太太！”
 
 ===Original===
 “She is four inches taller than I am,” I snapped. “And if he was as big as a gum-tree, he would be a man all the same, and just as soft on a pretty face as all the rest of them.”

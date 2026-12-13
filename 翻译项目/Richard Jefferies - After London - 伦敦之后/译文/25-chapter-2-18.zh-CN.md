@@ -34,7 +34,7 @@ He got up, and returning slowly towards the camp, passed on his way the drinking
 
 从溪边这个地点望去，远处的营盘显得十分美丽。飘动的旗帜，营棚绿色的棚顶（以蕨叶、芦苇和树枝苫成），还有那份流动与生机——一队队士卒正来回行军，服饰鲜丽的骑士们骑着马——在背后森林的映衬下，构成缓坡上一幅悦目的图景。溪流对岸，阳光照亮了那座受威胁的城池的城垣，那里也有许多旗帜在飘扬。费利克斯望着望着，神志渐渐回转，随即承认这只能怪他自己。他分明触犯了一条规矩，而他不知这条规矩并不能开脱，因为凡是有资格待在营盘里的人，照理都该懂得它。
 
-他站起身，慢慢往营盘走回去，半路经过饮马的地方，一个马夫正在那里给几匹马饮水。那人喊他帮忙牵住一匹烈性的战马，费利克斯便机械地照办了。这人的伙伴们把活计都撂给他一个，马太多，他一个人应付不过来。费利克斯替他把战马牵回营盘，作为报答，人家请他喝酒。他更想要吃的，于是面前摆上了丰盛的一餐。马夫一边当差一边闲扯，说他素来欢迎开战，因为太平年月他们常常半饥不饱，只好像狗一样啃骨头。可一旦宣战，大批大批的粮草便聚拢来，人人敞开肚皮尽量吃。连狗都跟着沾光长膘；他指了指六只正撕啃一只生羊肩的狗。等这场战事打完，就是这几只狗说不定也得挨饿。费利克斯编在哪一路「营伍」名下？他答说，编在国王征召军里。
+他站起身，慢慢往营盘走回去，半路经过饮马的地方，一个马夫正在那里给几匹马饮水。那人喊他帮忙牵住一匹烈性的战马，费利克斯便机械地照办了。这人的伙伴们把活计都撂给他一个，马太多，他一个人应付不过来。费利克斯替他把战马牵回营盘，作为报答，人家请他喝酒。他更想要吃的，于是面前摆上了丰盛的一餐。马夫一边当差一边闲扯，说他素来欢迎开战，因为太平年月他们常常半饥不饱，只好像狗一样啃骨头。可一旦宣战，大批大批的粮草便聚拢来，人人敞开肚皮尽量吃。连狗都跟着沾光长膘；他指了指六只正撕啃一只生羊肩的狗。等这场战事打完，就是这几只狗说不定也得挨饿。费利克斯编在哪一路「部伍」名下？他答说，编在国王征召军里。
 
 ===Original===
 The groom said that this was the king’s levy where they were; but under whose command was he? This puzzled Felix, who did not know what to say, and ended by telling the truth, and begging the fellow to advise him, as he feared to lose his liberty. The man said he had better stay where he was, and serve with him under Master Lacy, who was mean enough in the city, but liked to appear liberal when thus consorting with knights and gentlemen.

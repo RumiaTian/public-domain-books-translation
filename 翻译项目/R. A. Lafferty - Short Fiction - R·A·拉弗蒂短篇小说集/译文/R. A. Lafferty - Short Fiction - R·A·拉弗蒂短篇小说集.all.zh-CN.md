@@ -54,8 +54,6 @@ He reached for the towel and it tore to pieces in his hands like porous wet pape
 
 他伸手去拿毛巾，毛巾却在他手里碎成了片，像多孔的湿纸。
 
----
-
 ===Original===
 Now he became very careful in the way he handled things. Slowly, tenderly, and deftly he took them so that they would not break. He shaved himself without mishap in spite of the slow water in the lavatory also.
 
@@ -110,8 +108,6 @@ Slowly as it was going, and by whatever means it was moving, it should really be
 
 车走得再慢，也不管它是靠什么在动，总该停下来才对。他走过去，拉开车门，拽上了刹车。然后他端详起死人那双眼睛。他真死了吗？难说。摸着还有体温。可就在文森特注视的当口，死人的眼睛开始合拢了。合上，又睁开，前后约莫二十秒。
 
----
-
 ===Original===
 This was weird. The slowly closing and opening eyes sent a chill through Vincent. And the dead man had begun to lean forward in his seat. Vincent put a hand in the middle of the man’s chest to hold him upright, but he found the forward pressure as relentless as it was slow. He was unable to keep the dead man up.
 
@@ -161,8 +157,6 @@ The cashier had the register drawer open and money in her hand, and the hand of 
 出纳拉开着钱柜的抽屉，手里攥着钱，顾客的手正朝它伸过去。到时候，在这份新派头的悠哉时间里的某个当口，两只手终将相遇，零钱终将找清。事情也果真如此。也许过了一分半钟，也许两分钟，也许两分半。判断时间从来不容易，如今更是几乎不可能了。
 
 “我还饿着呢，”查尔斯·文森特说，“可要在这儿等上菜，未免太莽撞。我自己动手拿行不行？他们要是死了，不会见怪。要是没死，反正我瞧着在他们眼里也是个隐形人。”
-
----
 
 ===Original===
 He wolfed several rolls. He opened a bottle of milk and held it upside down over his glass while he ate another roll. Liquids had all become perversely slow.
@@ -240,8 +234,6 @@ Then he went to sleep at his desk.
 
 然后，他趴在桌上睡着了。
 
----
-
 ===Original===
 Jenny came in with a quick click-click-click of high heels, and he wakened to the noise.
 
@@ -303,8 +295,6 @@ But Dr. Mason was an acquaintance of some years, had the reputation of being a g
 “医生，我陷入了一个窘境。我要么得编些症状来交代这次登门，要么找个借口拔腿就跑，要么就把我的心事告诉您——哪怕您会当我是种新式傻瓜。”
 
 “文森特，天天有人编症状来遮掩登门的缘由，我知道他们是没了胆子说真话。也天天有人找借口拔腿就跑。可经验告诉我，你若选第三条路，我的诊金还能多些。还有，文森特，世上没有新式傻瓜。”
-
----
 
 ===Original===
 Vincent said, “It may not sound so silly if I tell it quickly. I awoke this morning to some very puzzling incidents. It seemed that time itself had stopped, or that the whole world had gone into super-slow motion. The water would neither flow nor boil, and fire would not heat food. The clocks, which I first believed had stopped, crept along at perhaps a minute an hour. The people I met in the streets appeared dead, frozen in lifelike attitudes. And it was only by watching them for a very long time that I perceived that they did indeed have motion. One car I saw creeping slower than the most backward snail, and a dead man at the wheel of it. I went to it, opened the door, and put on the brake. I realized after a time that the man was not dead. But he bent forward and broke his face on the steering wheel. It must have taken a full minute for his head to travel no more than ten inches, yet I was unable to prevent his hitting the wheel. I then did other bizarre things in a world that had died on its feet. I walked many miles through the city, and then I sat for hours in the park. I went to the office and let myself in. I accomplished work that must have taken me twenty hours. I then took a nap at my desk. When I awoke on the arrival of the others, it was six minutes to eight in the morning of the same day, today. Not two hours had passed from my rising, and time was back to normal. But the things that happened in that time that could never be compressed into two hours.”
@@ -400,8 +390,6 @@ After this Charles Vincent began to forget about the incident. He only recalled 
 
 “唔，要是积得够呛，我大不了再梦游一回，把活儿赶完。可要是时间当真另有层面，而我又能随意出入，那倒常常用得着。”
 
----
-
 ===Original===
 Charles Vincent never saw his face at all. It is very dark in some of those clubs and the Coq Bleu is like the inside of a tomb. He went to the clubs only about once a month, sometimes after a show when he did not want to go home to bed, sometimes when he was just plain restless.
 
@@ -471,8 +459,6 @@ Vincent hid his misshapen left thumb. Yet it could not have been noticed in that
 “我变得出？你怎么知道我那个漫长的清晨——姑且算有这么回事吧？”
 
 “我看了一阵子。你处于那副形态时，有本事看得见你的，可没有几个。”
-
----
 
 ===Original===
 So they were silent for some time, and Vincent watched the clock and was ready to go.
@@ -624,8 +610,6 @@ So Charles Vincent left him and went home, walking the mile in a little less tha
 
 于是查尔斯·文森特离了他回家去，一英里的路，寻常时间不到十五秒便走完了。可他终究还是没见过那人的脸。
 
----
-
 ===Original===
 There are advantages intellectual, monetary, and amorous in being able to enter the accelerated state at will. It is a fox game. One must be careful not to be caught at it, nor to break or harm that which is in the normal state.
 
@@ -689,8 +673,6 @@ He reset wrist watches on wrists, and played pranks in men’s rooms.
 他把人家腕上的手表偷偷拨改，还在男洗手间里大搞恶作剧。
 
 “我这人心里头一直是个孩子，”查尔斯·文森特说。
-
----
 
 ===Original===
 Also during those first few days of the controlled new state, he established himself materially, acquiring wealth by devious ways, and opening bank accounts in various cities under various names, against a time of possible need.
@@ -770,8 +752,6 @@ It promised more than it delivered, and it intimated more than it said. Its theo
 
 这书许诺的多，兑现的少；暗示的多，明说的少。它的理论冗长而薄弱，靠一座座没消化透的可疑数据撑着。它没能让他信服：天才人物（姑且不论能否就他们是谁、是什么达成一致）常有多指多趾的怪相，或其残迹。而它更让他纳闷：这究竟能有什么干系。
 
----
-
 ===Original===
 Yet there were hints here of a Corsican who commonly kept a hand hidden, or an earlier and more bizarre commander who wore always a mailed glove, of another man with a glove between the two; hints that the multiplex-adept, Leonardo himself, who sometimes drew the hands of men and often those of monsters with six fingers, may himself have had the touch. There was a comment of Caesar, not conclusive, to the same effect. It is known that Alexander had a minor peculiarity; it is not known what it was; this man made it seem that this was it. And it was averred of Gregory and Augustine, of Benedict and Albert and Acquinas. Yet a man with a deformity could not enter the priesthood; if they had it, it must have been in vestigial form.
 
@@ -817,8 +797,6 @@ He had fathered legends of other ghosts, that of the Central Library, that of Un
 他唯一的担心，是他们哪天朝他开枪，试试他是鬼还是人。看得见的枪弹他能躲——子弹来势顶多不过他自身极速的两倍半。可一发没察觉的子弹，等他扭身闪避之前，就能危险地、甚至致命地穿透他。
 
 他还一手炮制了别的鬼的传说：中心图书馆的鬼、大学图书馆的鬼、小约翰·查尔斯·安德伍德技术图书馆（John Charles Underwood Jr. Technical Library）的鬼。鬼一多，便彼此抵消，信的人反落得被人讥笑。连那些见过他显鬼形的人，也不肯承认自己信鬼。
-
----
 
 ===Original===
 He went back to Dr. Mason for his monthly checkup.
@@ -920,8 +898,6 @@ Except that of the man whose face he had never seen.
 
 “等抉择临到我头上，我必得细细掂量。”
 
----
-
 ===Original===
 After that a chill descended on the life of Charles Vincent, for all that he still possessed his exceptional powers. And he seldom now indulged in pranks.
 
@@ -982,8 +958,6 @@ He had received his summons. He chose not to answer it. He did not want to be pr
 
 “我两样都要，”他说。“我已经是一桩矛盾、一桩不可能。谚语不过是道德补偿律的早期表述：‘篮子里有多少，就取不出多少以外。’可我违犯这些法则与平衡，为时已久。‘路没有不拐弯的’，‘跳舞的得付乐师钱’，‘升上去的都要落下来’。可谚语真是普遍法则吗？当然是。一条扎实的谚语，具有普遍法则的效力；它不过是普遍法则的又一种说法。可我已与普遍法则相抵。我是否抵得逍遥法外，且看下文。‘有作用必有反作用。’我若拒绝跟他们打交道，就会激起强烈的反应。那没有脸的人说过，这永远是一场全知与毁灭之间的赛跑。很好，我就同他们赛这一场。”
 
----
-
 ===Original===
 They began to persecute him then. He knew that they were in a state as accelerated from his as his was from the normal. To them he was the almost motionless statue, hardly to be told from a dead man. To him they were by their speed both invisible and inaudible. They hurt him and haunted him. But still he would not answer the summons.
 
@@ -1038,7 +1012,7 @@ When the meeting took place, it was they who had to come to him, and they materi
 
 “也从来没有人全然信过、或全然不信过它，”查尔斯·文森特说。
 
-“至少它无法被证明，”一个无面人说。凡事不到终结，便无从证明。而这一桩，倘若真有终结，那它反倒被证伪了。而在那全部时间里，人岂不总忍不住嘀咕：‘万一下一分钟就到头了呢？’”
+“至少它无法被证明，”一个无面人说，“凡事不到终结，便无从证明。而这一桩，倘若真有终结，那它反倒被证伪了。而在那全部时间里，人岂不总忍不住嘀咕：‘万一下一分钟就到头了呢？’”
 
 ===Original===
 “I imagine that if we survive the flesh we will receive some sort of surety,” said Vincent.
@@ -1065,8 +1039,6 @@ And he now startled Dr. Mason by the medical knowledge he had picked up, the whi
 此后，查尔斯·文森特不知怎的自觉成熟了几分。他知道，自己本不该是深坑里那种六指的东西。他知道，自己赚下的每一分每一时，终须以某种方式偿还。但既已赚下，他就要用个十足。凡是单凭蓄积人类知识所能成就的，他都要一试。
 
 如今他随口露出的医学知识叫梅森医生大吃一惊，而医生对文森特的忧心忡忡，又叫他暗觉好笑。因为他自觉康健。他兴许不如从前好动了些，可那不过因为他对无谓的忙碌起了疑心。他依旧是图书馆与博物馆里的鬼，只是纳闷：公开发表的报道怎么暗示说，一只老鬼接替了一只年轻的鬼。
-
----
 
 ===Original===
 He now paid his mystic visits to Jennifer Parkey less often. For he was always dismayed to hear her exclaim to him in his ghostly form: “Your touch is so changed. You poor thing! Is there anything at all I can do to help you?”
@@ -1113,8 +1085,6 @@ And he died quietly in his chair as he sat there.
 “如今我只消将我的知识付诸实行，将这一事实公之于众，人类头上至少有一道阴影便可揭去。我立刻就办。唔，几乎立刻。寻常世界快天亮了。我先在这儿坐一小会儿，歇一歇。然后我就出门，开始接洽适当的人，安排这桩大事的处置。不过先让我在这儿坐一小会儿，歇一歇。”
 
 他坐在椅子里，就这样安安静静地死了。
-
----
 
 ===Original===
 Dr. Mason made an entry in his private journal: “Charles Vincent, a completely authenticated case of premature aging, one of the most clear-cut in all gerontology. This man was known to me for years, and I here aver that as of one year ago he was of normal appearance and physical state, and that his chronology is also correct, I having also known his father. I examined the subject during the period of his illness, and there is no question at all of his identity, which has also been established for the record by fingerprinting and other means. I aver that Charles Vincent at the age of thirty is dead of old age, having the appearance and organic condition of a man of ninety.”
@@ -1174,8 +1144,6 @@ When it did reach the public a week later, though, it was greeted with hoots of 
 
 不过一周后消息当真传到公众那里时，迎接它的是一片哄笑。人们不信。
 
----
-
 ===Original===
 “The cataloguing of evidence becomes tiresome,” said Director Concord of the newly originated Palingenesia Institute. “The facts are incontrovertible. There has been a loss of the power to conceive in sea squirt, lancelet, hag fish, skate, sea cat, fish, frog, alligator, snake, turtle, seal, porpoise, mouse, bat, bird, hog, horse, monkey, and man. It happened suddenly, perhaps instantaneously. We cannot find the cure. Yet it is almost certain that those children already in the womb will be the last ever born on Earth. We do not know whether it is from a natural cause or an enemy has done this to us. We have, for ten months, tested nearly everything in the world and we have found no answer. Yet, oddly enough, there is no panic.”
 
@@ -1225,8 +1193,6 @@ The Cosmic Causes Council had by no means come to a dead end. It had come to so 
 “那失灵会不会是仇家干的？”有人问。
 
 “可能，当然可能。差不多按定义说，凡能害我们的，我们就得管它叫仇家。可要说那是有意识的仇家，又是另一回事了。谁能说清哪些宇宙力量有意识？甚至，谁能说清‘有意识’是什么意思？”
-
----
 
 ===Original===
 However, the Possibility Searcher Institute had some spotted success. It had worked out a test, a valid test, of determining whether an individual yet remaining had the spark of possible fertility. And in only a few million tests it had found one male shrew, one male gannet, no less than three males of the yellow perch, one female alligator, and one female mud puppy, all of whom still possessed the potential. This was encouraging, but it did not solve the problem. No issue could be obtained from any possible pairing of these; not that it wasn’t tried.
@@ -1314,8 +1280,6 @@ On hearing of this, Cecilia Clutt was a little uncertain for the only time in he
 
 “哦，那张啊，”塞西莉亚说，“照片其实挺不错。把我照得还略略美了些。可那反应多怪呀。真真是怪透了。”
 
----
-
 ===Original===
 There were repercussions on the economy. The primary schools were now all closed, except for a few turned over to retarded children. In a year or two the high schools would close also. The colleges would perhaps always be maintained, for adult education and for their expanding graduate schools. Yet the zest for the future had diminished, even though the personal future of nobody had been abridged. New construction had almost ceased and multi-bedroom homes became a drug on the market. In a very few years there would be no additions at all to the labor force. Soon there would be no more young soldiers for the armies. And soon the last eyes ever would see the world with the sudden poetic clearness that often comes with adolescence.
 
@@ -1328,7 +1292,7 @@ Now there as a new hobby, a mania that swept the world, the Last Man Clubs, mill
 
 道德确乎是滑坡了。自打头一代起，道德代代下滑——头一代本身就难说尽善。可这一代新人不同。它是一棵不会结果的树，一棵皮硬心自私的树。可望着它为将来打寒战又有什么用？将来早已经处置完毕了。
 
-如今有了新玩意儿，一场席卷全球的狂热——“末人俱乐部”，成千上万个。谁将是地球上最后活着的一个人？
+如今有了新玩意儿，一场席卷全球的狂热——“末人俱乐部”，数以百万计。谁将是地球上最后活着的一个人？
 
 ===Original===
 But still the institutes labored. The Capsule Institute in particular labored for the codification and preservation of all knowledge. For whom? For those who might come after. Who? Of what species? But still they worked at it.
@@ -1351,8 +1315,6 @@ There were the insects. Bees and ants were capable of organization, though intel
 这个嘛，其中个头最大的是大王乌贼。可不看好。几千万年了它没显出一点长进；似乎也不堪造就、不堪教化。再说，跟一种只能活在深海里的造物建立交情，难处太多。
 
 还有昆虫。蜜蜂蚂蚁会组织，虽说智慧一向没它们的份。蜘蛛显出几分硬桥硬马的本事，果蝇也是。各有专门委员会受命研究。然后还有跳蚤。跳蚤马戏班的老江湖们被请出养老的日子，授予要职与实权。跳蚤要真能教，这些人就教得了。可是跳蚤虽然教得会戴显微镜片般的小眼镜，却教不会认字。这一切看着都挺徒劳。
-
----
 
 ===Original===
 And there were the crayfish, the snails, the starfish, the sea cucumber. There were the freshwater flat worm and the liver fluke. There were the polyp, the sponge, the cephalopod. But, after all, none of them was of the main line. They were of the ancestry that had failed. And what of the noble genealogy that had succeeded, that which had risen above all and given civilization, the chordata? Of that noble line, was there nothing left? What was the highest form still reproducing?
@@ -1412,8 +1374,6 @@ Nor was she happy on the job. She was not good at teaching worms. She believed t
 
 干起活来她也不痛快。她不擅长教虫子。她认定虫子又蠢又倔。她待虫子没有半分同情，几个星期下来，虫子们似乎把她弄病了。
 
----
-
 ===Original===
 But her ailment was a mysterious one. None of the young doctors had ever seen anything like it. And it was contagious. Other women in the bright new laboratory began to show similar symptoms. Yet contagion there was impossible, such extreme precautions had been taken for the protection of the worms.
 
@@ -1424,7 +1384,7 @@ Georgina felt queer now and odd things began to happen to her. Like that very mo
 ===Chinese===
 可她这病来得蹊跷。年轻医生们谁都没见过这等病症。而且它会传染。明亮的新实验室里，别的女人也开始显出相似的症状。可传染在此地根本不可能——为保护虫子，防范已严到极处。
 
-可乔治娜怎么治也不见好。希克尔氏病（Hickle’s Disease）确凿无疑在蔓延。从各大医学院新出炉的、更锋利的年轻医生被请了来。一切新病，该知道的他们全知道。可他们不知道这个。
+可乔治娜怎么治也不见好。希克尔氏病（Hickle’s Disease）确凿无疑在蔓延。从各大医学院新出炉的、更精明的年轻医生被请了来。一切新病，该知道的他们全知道。可他们不知道这个。
 
 乔治娜如今觉得身上怪怪的，怪事也开始找上她。就像那天早晨上班路上，有位老太太直勾勾盯着她。
 
@@ -1489,8 +1449,6 @@ So Georgina took off at noon to visit a psychiatrist and tell him that she imagi
 “那么希克尔氏病这样的新症，您还能告诉我们什么？”
 
 “只有一句：它算不上真新。而且，严格说，也算不上病。”
-
----
 
 ===Original===
 That is why, even today, there are superstitious persons who keep McGonigal’s Worms in small mesh cages in the belief that they insure fertility. It is rank nonsense and rose only because it was in the M.W. laboratory that the return of pregnancy was first noticed and was named for one of the women working there. It is a belief that dates back to that ancient generation, which very nearly became the last generation.
@@ -1574,8 +1532,6 @@ But there are many who still believe in the influence of McGonigal’s Worm.
 
 “也死了。一个前程无量的年轻人。不过他报告过最有趣的几点：普迪人说我们语言时用的那些迂回说法。出于礼貌，他们不但避用第二人称，某种意义上其他人称也一概回避。他们哪一个也没法直呼您的名字，马洛。他只能这么说：‘闻有闻马洛贵名者。闻此人今现于前者。’”
 
----
-
 ===Original===
 “Yes, that is quite a polite way of saying it. But it would seem that with all their circumlocutions they would be inefficient.”
 
@@ -1641,8 +1597,6 @@ But there are many who still believe in the influence of McGonigal’s Worm.
 “可礼貌之民跟凶杀有什么相干？普迪邦迪亚是不知道犯罪的。”
 
 “恕我顾念他们的感受——我们相信，那儿未必不知道。而我要查明的就是这个：多年来，飞行员们带回了一批又一批普迪人的故事，而今还活着能讲这些故事的年轻飞行员，只剩寥寥几个。我要查明的是，为什么没有一个老飞行员还活着讲这些故事。”
-
----
 
 ===Original===
 It wasn’t much of a trip for a tripper, six weeks. And Marlow was well received. His host also assumed the name of Marlow out of politeness. It would have been impossible to render his own name in human speech, and it would have been impossible for him to conceive of using any name except that of his guest, with its modifiers. Yet there was no confusion. Marlow was Marlow, and his host was the One-Million-Times-Lesser-Marlow.
@@ -1721,8 +1675,6 @@ The One-Million-Times-Lesser-Marlow (hereafter to be called OMTLM for convenienc
 “咱们就说，它是委婉说法的委婉说法。”
 
 “我想，还是三重婉转的。那其他罪行呢？”
-
----
 
 ===Original===
 Here OMTLM rattled his glottis in a nervous manner, and Marlow hurriedly transferred his deferential ball to the other hand, having nearly forgotten it.
@@ -1852,8 +1804,6 @@ And how that girl could improvise!
 
 而那姑娘多会即兴发挥啊！
 
----
-
 ===Original===
 Marlow and Mitzi were now buddies. They made a large evening of it. They tied one on; formula of a formula, but they tied one on. They went on a thrice-removed bender. At the Betelgeuse Bar and Grill, they partook of the cousin of the cousin of the alcohol itself in the form of the nono-rhumbezoid, made of nine kinds of rum. At the B-flat Starlight Club, they listened to the newest and most exciting music on all Pudibundia. At Alligator John’s, one checks his inhibitions at the door. Here one also checks his deferential ball. Of course the formulae are built into the walls and at each exchange it is always assumed that they are said.
 
@@ -1919,8 +1869,6 @@ But still he did not forget the job he was on, and in the midst of his pleasure 
 “礼貌过了某条线就不再是美德了，米茨。”
 
 “我知道。能改的话，我早改了。”
-
----
 
 ===Original===
 So the period of the visit was at an end, and Marlow was at his last conference with OMTLM, following which he would leave Pudibundia, perhaps forever.
@@ -2078,8 +2026,6 @@ OMTLM took off his purple goggles. His were clear, intelligent eyes and there wa
 
 “那就看看是它快还是枪快！”
 
----
-
 ===Original===
 But OMTLM had not lied.
 
@@ -2159,8 +2105,6 @@ So among the intelligences there was at least one that might be extraordinary, t
 最后它亮出了结果，那是它所能给出的最叫人光火的结果：孤零零一盏橙灯。相当于人耸一耸肩。众人管它叫“你倒*说说看*灯”。
 
 这样看来，那些智能里头至少有一个可能是非常的，尽管也许是怪头怪脑的那种非常。凡事有个预警总是好事。
-
----
 
 ===Original===
 “Scan the remainder of the world, Steiner,” said Stark, “and the rest of us will get some sleep. If you find no other spot then we will go down on that one the next time it is in position under us, in about twelve hours.”
@@ -2263,8 +2207,6 @@ It may be that the shining man frowned momentarily at this; but the woman smiled
 “泉水。”
 
 “啊——明白了。”
-
----
 
 ===Original===
 But the crew all drank of the fountain to be sociable. It was water, but water that excelled, cool and with all its original bubbles like the first water ever made.
@@ -2398,8 +2340,6 @@ They wandered about the place, but they were uneasy. There were the animals. The
 
 “当然。吃吧。那是园中最好的果子。”
 
----
-
 ===Original===
 “Well, the analogy breaks down there,” said Stark. “I was almost beginning to believe in the thing. But if it isn’t that, then what. Father Briton, you are the linguist, but in Hebrew does not Ha-Adamah and Hawwah mean﻿—?”
 
@@ -2516,8 +2456,6 @@ Then Stark cut in once more: “There must be some one question you could ask hi
 
 “不。那不叫对局。我不愿叫你难堪。”
 
----
-
 ===Original===
 They were there for three days. They were delighted with the place. It was a world with everything, and it seemed to have only two inhabitants. They went everywhere except into the big cave.
 
@@ -2555,8 +2493,6 @@ They learned no more of the real nature of the sphere in their time there. Yet a
 “我大概是天底下最多疑的人，”大亨卡斯珀·克雷格说，“可我相信自己的眼睛。我去过，看见了。这确是一片未遭玷污的乐园；谁要以任何方式玷污那完美，便是呼请上苍降罚的滔天大罪。
 
 “就说这些。现在谈正事。吉尔伯特，拍一份电讯：现有太初乐园九千万平方英里，出售或出租。宜农宜牧，园艺良机不可多得。金、银、铁，地球型动物群。价格面议。大规模殖民团特别优惠。来函、来电讯，或径往下开各行星办事处面洽。索要手册——伊甸庄园无限公司（Eden Acres Unlimited）。”
-
----
 
 ===Original===
 Down in the great cave that Old Serpent, a two-legged one among whose names were “Snake-Oil Sam,” spoke to his underlings:
@@ -2607,8 +2543,6 @@ He looked at the three dozen space ships stripped and stacked, and at the rather
 “还有，你不能再调一种发亮的漆吗？这个痒。痒得要命。”
 
 “我正琢磨呢。”
-
----
 
 ===Original===
 Casper Craig was still dictating the gram:
@@ -2778,8 +2712,6 @@ Anthony went next to the philosopher, Gabriel Mindel.
 
 “我们还没发现任何接触的途径，但不妨存想其可能。这里面没有悖论。人可以理性地思考非理性。”
 
----
-
 ===Original===
 Anthony went next to see the priest.
 
@@ -2876,7 +2808,7 @@ Anthony went to see a psychologist.
 ===Chinese===
 安东尼去见一位心理学家。
 
-“舍尔姆医生，您认识多少人？”
+“舍尔姆医生（Dr. Shirm），您认识多少人？”
 
 “我本可以没好气地说，我想认识多少就认识多少；可那不是实话。我还挺喜欢人的——干我们这行的，这可少见。你到底想知道什么？”
 
@@ -2893,8 +2825,6 @@ Anthony went to see a psychologist.
 “一份是唬人，两份是不得已；没有它们，解说的字母表里字母根本不够使。给概念起名跟给孩子起名一样难，我们绞尽脑汁的样子，活像刚做母亲的。两个孩子或两个概念共用一个名字，总归不像话。”
 
 “谢谢您。我拿不准这是不是妄想，何况它也不伴着欣快症。”
-
----
 
 ===Original===
 Anthony had a reason for questioning the four men since (as a new thing that had come to him) he knew everybody. He knew everyone in Salt Lake City, where he had never been. He knew everybody in Jebel Shah where the town is a little amphitheater around the harbor, and in Batangas and Weihai. He knew the loungers around the end of the Galata bridge in Istambul, and the porters in Kuala Lumpur. He knew the tobacco traders in Plovdiv, and the cork-cutters of Portugal. He knew the dock workers in Djibouti, and the glove-makers in Prague. He knew the vegetable farmers around El Centro, and the muskrat trappers of Barrataria Bay. He knew the three billion people of the world by name and face, and with a fair degree of intimacy.
@@ -2919,8 +2849,6 @@ The children in the streets hooted at him. Anthony had always had a healthy hatr
 “这事儿躲不开。我认识世上每一个人。这不可能，可它就是这样。可图的是什么呢？这么些人里头，能借我一块钱的凑不满一小把，真正的朋友一个也没有。这本事是突然来的还是慢慢来的，我说不清，只是我突然明白了过来。我父亲在威奇托收破烂，我受的教育东一榔头西一棒子。我不合群、内向、不中用、不快活，肾还虚。这样的本事，怎么会落到我这么个人头上？”
 
 街上的孩子们冲他起哄。安东尼素来对小孩和狗怀着一腔健康的仇恨——它们是专欺倒霉人和不合群者的孪生祸害。两类都成群结队，两类都恃众逞凶。而且哪一类要是瞧出你一个破绽，就再不肯放过。他父亲收过破烂，这可不是起哄的理由。可孩子们又是打哪儿知道的？莫非他们也得了几分近来落到他身上的本事？
-
----
 
 ===Original===
 But he had strolled about the town for too long. He should have been at work at the filter center. Often they were impatient with him when he wandered off from his work, and Colonel Peter Cooper was waiting for him when he came in now.
@@ -3012,8 +2940,6 @@ So he lived with it a while, the rest of the day and the night. He should have f
 
 于是他又跟它处了一阵：那个下午余下的时光，加上一夜。他本该松快些才是。下午来了个人，把他的肾修好了；可他的紧张和忧惧没人来修。第二天早上他走在街上，孩子们又冲他起哄，他愈发心惊肉跳。那个可恨的诨名！可他们怎么会知道，他父亲在远方一座城里收过旧金属？
 
----
-
 ===Original===
 He had to confide in someone.
 
@@ -3048,9 +2974,9 @@ It was no good trying to tell things to Wellington. Wellington never listened. A
 
 “长官，有的。”于是他一股脑儿脱口而出。“我认识每一个人！我认识世上每一个人。几十亿人我全认识，每一个。这把我愁坏了。”
 
-“是，是，安东尼。可你告诉我，你注意到什么‘不对劲’的没有？注意到了就有义务告诉我。”
+“是，是，安东尼。可你告诉我，你注意到什么*不对劲*的没有？注意到了就有义务告诉我。”
 
-“可我刚说了呀！不知怎么的我认识世上每一个人。我认识德兰士瓦的人，我认识危地马拉的人。我认识‘每一个人’。”
+“可我刚说了呀！不知怎么的我认识世上每一个人。我认识德兰士瓦的人，我认识危地马拉的人。我认识*每一个人*。”
 
 “是，安东尼，这我们知道。这也许得适应一阵子。可我说的不是这个。除开这件在你看来离谱的事，你可还注意到什么不寻常的、什么格格不入的、有一丁点儿不对的东西？”
 
@@ -3086,11 +3012,9 @@ He wandered disconsolately about the city. “I know the people in Omaha and tho
 
 “可我非想不可。全世界的人都在我脑子里，我却还是想不出个所以然。这本事本该落到配用它的人手里。”
 
-他进了假镍币酒吧，可当班的认出他是过滤中心的受限人，不肯招待他。
+他进了假镍币酒吧（Plugged Nickel Bar），可当班的认出他是过滤中心的受限人，不肯招待他。
 
 他怏怏地在城里游荡。“我认识奥马哈的人，也认识鄂木斯克的人。地球上的城镇名字真叫古怪！我认识世上每一个人，谁生了谁死了我都知道。库珀上校竟不觉得这有什么不寻常。可偏又叫我留心不寻常的东西。问题来了：真遇上件邪门事，我认得出来吗？”
-
----
 
 ===Original===
 And then it was that something just a little bit unusual did happen, something not quite right. A small thing. But the colonel had told him to report anything about anything, no matter how insignificant, that struck him as a little queer.
@@ -3171,8 +3095,6 @@ Colonel Peter Cooper was waiting for him.
 “你真的不知道？唉，我们没工夫治你那股倔劲儿。快点，你到底想知道什么？”
 
 “我必须知道受限人是什么。我必须知道孩子们为什么冲我喊‘锡人托尼’。他们怎么会知道我父亲是收破烂的？”
-
----
 
 ===Original===
 “You had no father. We give to each of you a sufficient store of memories and a background of a distant town. That happened to be yours, but there is no connection here. The children call you Tony the Tin Man because (like all really cruel creatures) they have an instinct for the truth that can hurt; and they will never forget it.”
@@ -3265,8 +3187,6 @@ They were walking now back to the office work area, and Anthony had a sad feelin
 这会儿他们正往办公区走回去，把脑子留在身后，安东尼心里一阵难过。
 
 “这里是过滤中心，你的用途就是充当某种意义上的过滤器。每个人都有围绕他的一圈淡淡的辉光。那是他的特征之一，是他人格与用途的一部分。它可以被探测到——用电，用磁，特殊条件下甚至用眼睛。我们方才看的那个累加器（你的脑子）就是为保持与全世界辉光的接触而设计的，并对它们全体维持一套滚动更新的完整数据。它为三十多亿位对象中的每一位都配置了多重回路。不过，为辅助它运转，还需要给它指派若干人工意识。你便是其中之一。”
-
----
 
 ===Original===
 The dogs and the children had found a new victim in the streets below. Anthony’s heart went out to him.
@@ -3382,13 +3302,11 @@ What a terrible thing it is to be marooned!
 
 后来。他们只会让我带着基本的求生行装下去：一具弹射迫击炮（ejection mortar）和球体，好把我的绝笔送入轨道、射向银河漂流带（galactic drift）；一具小型宇宙定位仪（cosmoscope），好歹让我有个方位；一份换用的血液；一部简本通用语言关联器；一册一千则未解哲学问题汇编，供我磨砺心智；一小瓶杀虫药；还有厚厚一摞色情杂志……
 
-后来。星球选定了我。但我的心气已溃散至此，竟认不出这是哪个星系了——这一带从前本是我的专长。这颗星球宜居。会有可供呼吸的大气，省得我携带许多麻烦的装备。这里填充用的是氮气，但也无妨。我从前就呼吸过氮气。有水，大部分是咸的，甜水也足够。食物不成问题；放逐之前我会接受注射，药效能撑到我大概不长的一生的尽头。重力在我体格的承受范围之内。
+后来。星球已经选定了。但我的心气已溃散至此，竟认不出这是哪个星系了——这一带从前本是我的专长。这颗星球宜居。会有可供呼吸的大气，省得我携带许多麻烦的装备。这里填充用的是氮气，但也无妨。我从前就呼吸过氮气。有水，大部分是咸的，甜水也足够。食物不成问题；放逐之前我会接受注射，药效能撑到我大概不长的一生的尽头。重力在我体格的承受范围之内。
 
 会缺什么呢？只缺我同类的陪伴——而那便是一切。
 
 被放逐是何等可怕的事！
-
----
 
 ===Original===
 One of my teachers used to say that the only unforgivable sin in the universe is ineptitude. That I should be the first to succumb to space-ineptitude and be an awkward burden on the rest of them! But it would be disastrous for them to try to travel any longer with a sick man, particularly as their nominal leader. I would be a shadow over them. I hold them no rancor.
@@ -3429,8 +3347,6 @@ They say that neither they nor the myopic quadrupeds are the dominant race here,
 但它们还是设法给我讲了些逗乐的逸闻。它们脾性和善，虽然低智。
 
 它们说，此地的统治种族既不是它们，也不是近视的四足兽，而是一种缺少完整外壳的大型蛆状生物（grub）。从它们能传达的关于这一族的情形看，那是种噩梦般的造物。有只飞行动物甚至告诉我，那些大蛆用一条分叉的尾巴直立行走，但这很难令人置信。何况我相信，幽默至少是我这些空中朋友心智中一个小小的成分。我就管它们叫鸟吧，虽然它们不过是家乡鸟类的拙劣漫画……
-
----
 
 ===Original===
 Later. I am being hunted. I am being hunted by the giant grubs. Doubling back, I have seen them on my trail, examining it with great curiosity.
@@ -3498,8 +3414,6 @@ I was surprised and shocked at the sound of my own voice. It nearly as harsh as 
 
 “嘿，软团，刚才是你不？你会说话不，软团？”
 
----
-
 ===Original===
 “Certainly I can talk,” I responded. “I am not an infant. Nor am I a blob. I am a creature superior to your own kind, if you are examples. Or it may be that you are only children. Perhaps you are still in the pupa stage. Tell me, is yours an early stage, or an arrested development, or are you indeed adult?”
 
@@ -3512,7 +3426,7 @@ I was surprised and shocked at the sound of my own voice. It nearly as harsh as 
 “Gentlemen, perhaps I can set you straight,” I said. “That is my tail you are thwacking with that stick, and I am warning you to stop it. Of course I was talking with my tail. I was only doing it in imitation of you. I am new at the language and its manner of speaking. Yet it may be that I have made a grotesque mistake. Is that your *heads* that you are waving in the air? Well, then, I will talk with my head, if that is the custom. But I warn you again not to hit me on either end with those sticks.”
 
 ===Chinese===
-“我当然会说话，”我答道。“我不是婴孩。也不是什么软团。我是比你们这一族更高级的生物——如果你们二位算得样本的话。又或者，你们只不过是孩童。也许你们还处在蛹期。告诉我，你们这是早期阶段，是发育停滞，还是当真已届成年？”
+“我当然会说话，”我答道。“我不是婴孩。也不是什么软团。我是比你们这一族更高级的生物——如果你们算得样本的话。又或者，你们只不过是孩童。也许你们还处在蛹期。告诉我，你们这是早期阶段，是发育停滞，还是当真已届成年？”
 
 “嘿，伙计们，一个软团敢这么呛咱们。俺把它那该死的脑袋砸瘪。”
 
@@ -3642,8 +3556,6 @@ It wasn’t that I was naive or hadn’t seen bipeds before. But I don’t belie
 
 “甚好。我就用它。”
 
----
-
 ===Original===
 I talked to the turtles while Eustace was painting my portrait on tent canvas.
 
@@ -3734,7 +3646,7 @@ But when Billy Wilkins returned and heard the report that I had been flying abou
 
 “俺会一点儿，”尤斯塔斯说。“俺不知道别人也会。”
 
-可比利·威尔金斯回来听说我到处飞的事之后，我就被挪进了蛇馆，关进一只顶上和四边都罩着密网的笼子。我的同牢是条件子乖戾的蟒蛇，名叫皮特（Pete）。
+可比利·威尔金斯回来听说我到处飞的事之后，我就被挪进了蛇馆，关进一只顶上和四边都罩着密网的笼子。我的同牢是一条性子乖戾的蟒蛇，名叫皮特（Pete）。
 
 ===Original===
 “See you stay on that side,” said Pete. “You’re too big for me to swallow. But I might try.”
@@ -3765,8 +3677,6 @@ But when Billy Wilkins returned and heard the report that I had been flying abou
 “皮特，也许你该找谁讨个指点。”
 
 “俺倒寻思，正是当年谁的花言巧语，把俺们害到这步田地。他一套话，说得俺们把腿都丢了。”
-
----
 
 ===Original===
 Billy Wilkins came to the cage with another “man,” as the walking grubs call themselves.
@@ -3982,8 +3892,6 @@ She came back to my cage.
 
 “我也看上你了，软团。你是我的伙计。妙不妙——全世界我唯一的伙计，竟是个软团？可你要是见过我嫁过的那几个男人——乖乖！我管他们叫软团，都嫌脏了你的名。得走了。明晚见——要是他们把咱俩都留下的话。”
 
----
-
 ===Original===
 Now there was a problem to face. It was necessary that I establish control over my environment, and at once. How else could I aspire to Margaret?
 
@@ -4055,8 +3963,6 @@ I had begun to establish control over my environment…
 那晚还没过完，我已经拥有了一座赛马场、一家海滨旅馆，还有一处叫纽约（New York）的地方的一家剧院。
 
 我已着手建立对环境的掌控……
-
----
 
 ===Original===
 Later. Now started the golden days. I increased my control and did what I could for my friends.
@@ -4186,8 +4092,6 @@ And she was gone forever.
 
 她就这样一去不返。
 
----
-
 ===Original===
 I am desolate and my old space-ineptitude has returned. My recovery was an illusion. I am so ill with awkwardness that I can no longer fly. I must walk on the ground like one of the giant grubs. A curse on this planet Florida and all its sister orbs! What a miserable world this is!
 
@@ -4298,8 +4202,6 @@ With the announcement, award, and invitation, there had also been a check; but a
 
 随通知、奖项与请柬一起来的还有一张支票；可他对金融界不大熟，对写就它的英文也不大熟，没认出那是张什么东西。他拿它背面记下了脑子里冒出来的一个公式，随后把这张支票往大衣口袋里一塞，忘了个干净。
 
----
-
 ===Original===
 For three days he rode a river boat to the port city, hidden and hungry. There he concealed himself on an ocean tramp. That he did not starve on this was due to the caprice of the low-lifers who discovered him, for they made him stay hidden in a terrible bunker and every day or two they passed in a bucket to him.
 
@@ -4342,8 +4244,6 @@ When he had money in his pocket, he had a meal. Then he went to Jiffy Quick Whil
 
 “能做的我们都做了。要是给我们一个礼拜、一个月，兴许还能再多做点儿——也多不了多少。”
 
----
-
 ===Original===
 Then he went out into the town, cleaner than he had been in many years, and he walked to the hall of the Commendation and Award. Here he watched all the great men arrive in private cars and taxis: Ergodic Eimer, August Angstrom, Vladimir Vor. He watched them and thought of what he would say to them, and then he realized that he had forgotten his English.
 
@@ -4354,7 +4254,7 @@ He wished he were rich and could dress in white like the street sweepers, or in 
 ===Chinese===
 然后他进城去了，比多少年来都干净，一路走到授勋颁奖堂。他望着大人物们乘私家车、打的士纷至沓来：埃尔戈迪克·艾默（Ergodic Eimer）、奥古斯特·昂斯特罗姆（August Angstrom）、弗拉基米尔·沃尔（Vladimir Vor）。他望着他们，心里盘算该说什么，随即意识到：自己的英文忘光了。
 
-我记得“狗”，这是我学的头一个词，可跟他们谈狗谈什么呢？我记得“房子”“马”“苹果”“鱼”。哦，这下整门语言我都想起来了。可要是再忘了呢？要是满口只剩苹果、鱼、房子、狗，这场演讲岂不成了怪谈？我会羞死的。
+“我记得‘狗’，这是我学的头一个词，可跟他们谈狗谈什么呢？我记得‘房子’‘马’‘苹果’‘鱼’。哦，这下整门语言我都想起来了。可要是再忘了呢？要是满口只剩苹果、鱼、房子、狗，这场演讲岂不成了怪谈？我会羞死的。”
 
 他巴不得自己有钱，穿得上清道夫那样的白衣裳，或者街角报童那样的黑皮衣。他眼看着爱德华·埃德尔斯坦（Edward Edelstein）和克里斯托弗·克罗宁（Christopher Cronin）走进门去，吓得缩在街边，知道自己说什么也没法同那些大人物交谈了。
 
@@ -4385,8 +4285,6 @@ Then he disintegrated in one abject mass of terror. Several minutes went by.
 “我记得‘面包’和‘黄油’，可记不得哪个该抹在上头。我认得‘铅笔’‘铅笔刀’‘床’，可‘舅舅’这个词我忘了个精光。我记得‘犁’，可老天爷，跟这满堂大人物我总不能讲犁吧？但愿这杯能离开我。”
 
 随后他哗啦一声，散作一滩卑怯的恐惧。好几分钟过去了。
-
----
 
 ===Original===
 But when he emerged from the room he was a different man entirely. Erect, alive, intense, queerly handsome, and now in formal attire, he mounted with the sure grace of a panther to the speaker’s platform. Once only he glanced at the nineteen-point outline of his address. As there is no point in keeping it a secret, it was as follows: 1. Cepheid and Cerium﻿—How Long Is a Yardstick? 2. Double Trouble﻿—Is Ours a Binary Universe? 3. Cerebrum and Cortex﻿—the Mathematics of Melancholia. 4. Microphysics and Megacyclic Polyneums. 5. *Ego, No, Hemeis*﻿—the Personality of the Subconscious. 6. Linear Convexity and Lateral Intransigence. 7. Betelgeuse Betrayed﻿—the Myth of Magnitude. 8. Mu-Meson, the Secret of Metamorphosis. 9. Theogony and Tremor﻿—the Mathematics of Seismology. 10. Planck’s Constant and Agnesi’s Variable. 11. Diencephalon and Di-Gamma﻿—Unconscionable Thoughts about Consciousness. 12. Inverse Squares and the Quintesimal Radicals. 13. The Chain of Error in the Lineal B Translation. 14. Skepticism﻿—the Humor of the Humorless. 15. Ogive and Volute﻿—Thoughts on Celestial Curviture. 16. Conic Sections﻿—Small Pieces of Infinity. 17. Eschatology﻿—Medium Thoughts about the End. 18. Hypo-polarity and Cosmic Hysteresis. 19. The Invisible Quadratic, or This is All Simpler than You Think.
@@ -4421,8 +4319,6 @@ Here was a world of mystery revealed in all its wildness, and it obeyed and stoo
 他的嗓音有磁石般的力量，文雅而不驯，措辞五方杂处，口音轻描淡写却古怪得叫人无从捉摸；必定古老无疑，而且来自化外之邦。先前只窥见一半的景象，此刻高潮迭起、层层展开，众人内心快乐得直发颤。
 
 这是一片荒莽全数显露的神秘世界，它俯首帖耳、敛息而立，他把它的名字叫了出来。星云与海螺同卧一处，超星系自己同ζ介子画上了等号。他像一位殷实的当家人，从库房里捧出新的旧的宝藏，件件闻所未闻、见所未见。
-
----
 
 ===Original===
 At one point Professor Timiryaseff cried out in bafflement and incomprehension, and Doctor Ergodic Eimer buried his face in his hands, for even these most erudite men could not glimpse all the shattering profundity revealed by the fantastic speaker.
@@ -4469,8 +4365,6 @@ Now it had suddenly become very late, and the elated little man with the gold an
 “哦，这含义！”他们一边抄，一边说；那含义像未来的钟声，在他们脑袋里嗡嗡回响。
 
 这时天忽然就很晚了。那个得意扬扬的小个子，腋下夹着镶金嵌宝的奖杯，兜里揣着一叠钞票，变戏法似的没了踪影。
-
----
 
 ===Original===
 Professor Aloys Foulcault-Oeg was not seen again; or, if seen, he was not known, for hardly anyone would have known his face. In fact, when he had painfully released the bonds by which he had been tied in the little room behind the cloak room, and removed the shackles from his ankles, he did not pause at all, but slipped into his greatcoat and ran out into the night. Not for many blocks did he even remove the gag from his mouth, not realizing in his confusion what it was that obstructed his speech and breathing. But when he got it out, it was a pleasant relief.
@@ -4616,8 +4510,6 @@ Clarence went down to the Plugged Nickel, a pot house on the corner.
 
 “倒也是，会的。你干吗不拿外头那个消防栓试试？”
 
----
-
 ===Original===
 This in a way was one of the happiest afternoons ever in the neighborhood. The children came from blocks around to play in the flooded streets and gutters, and if some of them drowned (and we don’t say that they *did* drown) in the flood (and brother! it was a flood), why, you have to expect things like that. The fire engines (whoever heard of calling fire engines to put out a flood?) were apparatus-deep in the water. The policemen and ambulance men wandered around wet and bewildered.
 
@@ -4748,8 +4640,6 @@ Ozzie Murphy wore a little hat on top of his head. Clarence pointed his weapon a
 
 “谁玩了？”克拉伦斯说，“这是来真的。”
 
----
-
 ===Original===
 This was the beginning of the seven-day terror in the heretofore obscure neighborhood. Trees disappeared from the parkings; lamp posts were as though they had never been; Wally Waldorf drove home, got out, slammed the door of his car, and there was no car. As George Mullendorf came up the walk to his house his dog Pete ran to meet him and took a flying leap to his arms. The dog left the sidewalk but something happened; the dog was gone and only a bark lingered for a moment in the puzzled air.
 
@@ -4830,8 +4720,6 @@ Business was phenomenal at the Plugged Nickel, for it was in front of its very d
 
 “我有一个近乎确凿的怀疑。目前只能说这么多。”
 
----
-
 ===Original===
 Three eminent scientists were gathered in an untidy suite that looked as though it belonged to a drunken sultan.
 
@@ -4866,7 +4754,7 @@ Some mean-looking investigators from downtown came out to the Willoughbys. The m
 “I started most of them,” said Clarissa. “But I didn’t consider them ugly. Cryptic, rather. But if you want to get to the bottom of this just ask me a question.”
 
 ===Chinese===
-到目前为止还没有人受伤或消失——除了奥齐·墨菲头顶那点血；除了孔奇塔（Conchita）花哨的耳环连耳朵上一起消失时留下的耳垂；除了有一栋房子在前门把手被碰到的当口整个消失时，搭进去的一小截手指；除了街坊一个男孩朝罐子踢去而罐子不在时，丢掉的一根脚趾。统算起来，血大概不超过一品脱，肉三四盎司。
+到目前为止还没有人受伤或消失——除了奥齐·墨菲头顶那点血；除了孔奇塔（Conchita）花哨的耳环从耳朵上直接消失时耳垂流的那点血；除了有一栋房子在前门把手被碰到的当口整个消失时，搭进去的一小截手指；除了街坊一个男孩朝罐子踢去而罐子不在时，丢掉的一根脚趾。统算起来，血大概不超过一品脱，肉三四盎司。
 
 可如今，杂货店主巴克尔先生（Mr. Buckle）当着证人的面消失了。这就严重了。
 
@@ -4923,8 +4811,6 @@ And it was all assembled.
 “照办，”市长说，“这是咱们唯一的指望。她要什么给什么。”
 
 东西全都备齐了。
-
----
 
 ===Original===
 “Why does she get all the attention?” asked Clarence. “I was the one that made all the things disappear. How does she know how to get them back?”
@@ -5042,8 +4928,6 @@ Grape juice, pineapple juice, orange juice, apple juice﻿ … why did people lo
 
 葡萄汁、菠萝汁、橙汁、苹果汁……不过是早餐要了四五种果汁，人们凭什么就用那种眼神看他？
 
----
-
 ===Original===
 “Agnes, it was ghastly. I was built like a sack. A sackful of skunk cabbage, I swear. And I was a green-brown color and had hair like a latrine mop. Agnes, I was sick with misery. It just isn’t possible for anybody to feel so low. I can’t shake it at all. And the whole world was like the underside of a log. It wasn’t that, though. It wasn’t just one bunch of things. It was everything. It was a world where things just weren’t worth living. I can’t come out of it.﻿ …”
 
@@ -5053,8 +4937,6 @@ Grape juice, pineapple juice, orange juice, apple juice﻿ … why did people lo
 “阿格尼丝，太可怕了。我的身架活像一条口袋。一条装满臭菘的口袋，我发誓。我还是绿不楞登的褐色，头发活像茅厕里的拖把。阿格尼丝，我愁得要吐。人不可能情绪低到这个地步，根本不可能。我一点儿也缓不过来。整个世界就像一根烂木头翻过来的底面。还不止呢。不是单单哪一路事情不对，是样样都不对。那是一个什么都活不下去的世界。我出不来呀……”
 
 “特蕾莎，那不过是个梦。”
-
----
 
 ===Original===
 Sausage, only four little links for an order. Did people think he was a glutton because he had four orders of sausage? It didn’t seem like very much.
@@ -5070,15 +4952,11 @@ Sausage, only four little links for an order. Did people think he was a glutton 
 
 “特蕾莎，那不过是个梦。忘了吧。”
 
----
-
 ===Original===
 The stares a man must suffer just to get a dozen pancakes on his plate! What was the matter with people who called four pancakes a tall stack? And what was odd about ordering a quarter of a pound of butter? It was better than having twenty of those little pats each on its coaster.
 
 ===Chinese===
 不过是往盘子里要了一打薄煎饼，一个男人就得承受多少白眼！把四张饼称作“高摞”，这帮人是什么毛病？要四分之一磅黄油又有什么好大惊小怪的？总比要二十小块、每块单垫一个小碟儿的强吧。
-
----
 
 ===Original===
 “Agnes, we all of us had eyes that bugged out. And we stank! We were bloated, and all the time it rained a dirty green rain that smelled like a four letter word. Good grief, girl! We had hair all over us where we weren’t warts. And we talked like cracked crows. We had crawlers. I itch just from thinking about it. And the dirty parts of the dream I won’t even tell you. I’ve never felt so blue in my life. I just don’t know how I’ll make the day through.”
@@ -5089,8 +4967,6 @@ The stares a man must suffer just to get a dozen pancakes on his plate! What was
 “阿格尼丝，我们一个个眼睛都暴凸出来。而且臭！我们浑身浮肿，天上一直下着污绿的雨，那味儿闻着像个四字母的脏字。老天爷，姑娘！我们浑身长毛，没长毛的地方全是疣子。说起话来像破了嗓的乌鸦。我们身上还养着爬虫。光想想我就痒。梦里那些腌臜部分我都不好意思跟你说。我这辈子没这么丧过。真不知道这一天怎么熬过去。”
 
 “特蕾莎，宝贝儿，一个梦怎么就让你难受成这样？”
-
----
 
 ===Original===
 There isn’t a thing wrong with ordering three eggs sunny-side up, and three over easy, and three poached ever so soft, and six of them scrambled. What law says a man should have all of his eggs fixed alike? Nor is there anything wrong with ordering five cups of coffee. That way the girl doesn’t have to keep running over with refills.
@@ -5202,8 +5078,6 @@ Bascomb ran out into the street.
 
 “看来我和那位小姐做了同一个丧气的梦，每个细节都一模一样。”
 
----
-
 ===Original===
 Not knowing what dreams are (and we do not know) we should not find it strange that two people might have the same dream. There may not be enough of them to go around, and most dreams are forgotten in the morning.
 
@@ -5258,8 +5132,6 @@ Nervous disorders took a fearful rise as people tried to stay awake to avoid the
 
 人们强撑着不睡以躲避这可憎之物，又身不由己地睡去、蒙受那场糟践——神经官能症的发病率骇人地蹿升。
 
----
-
 ===Original===
 It is no joke to experience the same loathsome dream all night every night. It had actually come to that. *All* the people were dreaming it *all* night *every* night. It had passed from being a joke to being a universal menace. Even the sudden new millionaires who rushed their cures to the market were not happy. They also suffered whenever they slept, and they knew that their cures were not cures.
 
@@ -5301,8 +5173,6 @@ The mad dream disappeared as suddenly as it had appeared. The world came back to
 而这，或许正是转折点。
 
 疯狂的梦消失得同它降临一样突然。世界带着一声讪笑回归正常。一切结束了。从发端到收场，共六个星期。
-
----
 
 ===Original===
 Bascomb Swicegood, a morning type, felt excellent this morning. He breakfasted at Cahill’s, and he ordered heavily as always. And he listened with half an ear to the conversation of two girls at the table next to his.
@@ -5462,8 +5332,6 @@ The official had given a snap judgement, and it led to disaster. It was not his 
 ===Chinese===
 那位官员随口下了个判断，灾难由此而生。这不怪他。章程本就不清楚。满纸的条条框框里，没有一个字说到：要长到多大，才算作人。
 
----
-
 ===Original===
 Manuel took Mula and went to work. His sector was the Santa Magdalena, a scrap of bald-headed and desolate mountains, steep but not high, and so torrid in the afternoons that it was said that the old lava sometimes began to writhe and flow again from the sun’s heat alone.
 
@@ -5527,8 +5395,6 @@ Manuel prayed out loud as they climbed the purgatorial scarp above Lost Souls Cr
 他把正在荆棘丛里吃草的穆拉唤来，喂了盐，重新给她上驮。随后他们出发去普查其余的，心里却怕着。差事该办完，这道理明明白白；可这差事里的凶险，上头的人不懂。至于穆拉为什么驮着满满几包普查表格、压得几乎迈不动步——那也是有缘故的。
 
 爬上亡魂溪上方那炼狱般的陡崖时，曼努埃尔出声祷告：“*ruega por nosotros pecadores ahora*——”清晨里连沟壑都僵立着一张怒容——“*y en la hora de neustra muerte.*”
-
----
 
 ===Original===
 Three days later an incredible dwarf staggered into the outskirts of High Plains, Texas, followed by a dying wolf-sized animal that did not look like a wolf.
@@ -5646,8 +5512,6 @@ They got Marshal there. He was very busy, but he came. He had been given a deadl
 
 “磨得鞍疮都犯啦，马歇尔，别拿这么多问题烦这只小虫子了。你手里攥着一百万个名字呢。盖章！上报！眼下咱们这儿人手就够了。咱们宣布那块地方即刻并入本镇。这一下，高平原就成了整个得克萨斯州最大的镇子。”
 
----
-
 ===Original===
 So Marshal certified them and sent them into Washington. This gave High Plains the largest percentage increase of any city in the nation, but it was challenged. There were some soreheads in Houston who said that it wasn’t possible. They said High Plains had nowhere near that many people and there must have been a miscount.
 
@@ -5761,8 +5625,6 @@ There wasn’t much of him to bury.
 他们把他埋了，说不准他到底是回来的曼努埃尔，还是别的什么东西。
 
 埋下去的，统共没多少曼努埃尔。
-
----
 
 ===Original===
 It was the same night, very late and after he had been asleep, that Marshal was awakened by the ring of an authoritative voice. He was being harangued by a four-inch tall man on his bedside table, a man of dominating presence and acid voice.
@@ -5899,8 +5761,6 @@ It may be that Marshal did not believe himself quite awake. He certainly did not
 “你这呆望的傻瓜，我没工夫给你解释。我还得赶去华盛顿。”
 
 也许马歇尔不大相信自己醒着。他显然没把那威胁当回事。因为那位小人儿，当真把它引爆了。
-
----
 
 ===Original===
 When the final count was in, High Plains did not have the highest percentage gain in population in the nation. Actually it showed the sharpest decline, from 7313 to nothing.

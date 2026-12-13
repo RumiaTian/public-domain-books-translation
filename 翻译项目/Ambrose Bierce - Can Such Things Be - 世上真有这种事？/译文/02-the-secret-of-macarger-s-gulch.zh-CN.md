@@ -112,8 +112,6 @@ With a hand that shook a little, the other still grasping my gun, I restored my 
 ===Chinese===
 我用微微颤抖的一只手（另一只仍握着枪）重新生起火，仔细检查了这地方。没有任何迹象表明小屋有人进来过。我的脚印清晰可见在覆盖地板的灰尘上，但没有别的脚印。我重新点上烟斗，从屋里撕下一两块薄板当作新柴——我不愿走进外面的黑暗——余下的夜晚就这样在抽烟、思索和添柴中度过；再加多少年寿命，我也不会让那小火苗再次熄灭。
 
----
-
 ===Original===
 Some years afterward I met in Sacramento a man named Morgan, to whom I had a note of introduction from a friend in San Francisco. Dining with him one evening at his home I observed various "trophies" upon the wall, indicating that he was fond of shooting. It turned out that he was, and in relating some of his feats he mentioned having been in the region of my adventure.
 

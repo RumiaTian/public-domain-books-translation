@@ -49,7 +49,7 @@ Helga Crane too had risen. Quickly. A sort of madness had swept over her. She fe
 For a short moment they had both stood stunned, in the deep silence which had followed that resounding slap. Then, without a word of contrition or apology, Helga Crane had gone out of the room and upstairs.
 
 ===Chinese===
-海尔加·克雷恩的振奋感骤然弃她而去。同时她感到必须小心作答。没有，她答道，她压根儿没把那事故在心上。那对她毫无意义。她以前也被吻过。他为这个竟烦恼不安，实在太可笑了。“如今朋友之间，”她问道，“多一个吻少一个吻，又算得了什么呢？”她甚至还笑了笑。
+海尔加·克雷恩的振奋感骤然弃她而去。同时她感到必须小心作答。没有，她答道，她压根儿没把那事放在心上。那对她毫无意义。她以前也被吻过。他为这个竟烦恼不安，实在太可笑了。“如今朋友之间，”她问道，“多一个吻少一个吻，又算得了什么呢？”她甚至还笑了笑。
 安德森博士如释重负。他告诉她，他一直心乱得不得了。他站起身来，说：“我看你要出门了。我就不多留你了。”
 海尔加·克雷恩也站了起来。很快。一阵疯魔般的冲动席卷了她。她觉得他贬低了她，嘲弄了她。这样想着，她突然抡起全部力气，狠狠一记耳光，扇在罗伯特·安德森的脸上。
 在那记响亮耳光之后的深深寂静里，两人都呆立了片刻。然后，海尔加·克雷恩没有说一句悔罪或道歉的话，径自走出房间，上楼去了。

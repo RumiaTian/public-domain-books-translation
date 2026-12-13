@@ -1,4 +1,4 @@
-## XXVI
+## XXVI / 第二十六章
 
 ===Original===
 They talked on and on, these three, Iden, Amadis Iden, and Alere Flamma, with Amaryllis listening, from the end of April till near the end of May; till "a month passed away," and still they were talking. For there is nothing so good to the human heart as well agreed conversation, when you know that your companion will answer to your thought as the anvil meets the hammer, ringing sound to merry stroke; better than wine, better than sleep, like love itself—for love is agreement of thought—"God listens to those who pray to him; let us eat and drink, and think of nothing," says the Arabian proverb. So they ate and drank—very moderate the drinking—and thought of nothing, and talked, which should be added to complete felicity. Not, of course, all of them always together, sometimes all four, sometimes Alere, Amadis, and Amaryllis, sometimes only the last two.
@@ -8,7 +8,7 @@ The round summerhouse was their Parliament House whenever the east winds sank an
 It was a large round house, properly builded of brick, as a summerhouse should be—put not thy faith in lath work—and therefore dry and warm; to sit in it was like sitting in a shell, warm and comfortable, with a sea of meadow-grass, smooth and coloured, stretching in front, islanded about with oak, and elm, and ash.
 
 ===Chinese===
-他们三个——艾登（Iden）、阿玛迪斯·艾登（Amadis Iden）和阿莱尔·弗拉玛（Alere Flamma），以及旁听的阿玛丽莉斯（Amaryllis）——从四月底一直聊到五月底将近；"一个月过去了"，他们还在聊。因为对于人心而言，没有什么比志趣相投的交谈更好的了——你知道你的伙伴会像铁砧迎着铁锤那样回应你的思绪，清脆的回响应和着欢快的敲击；这比酒好，比睡眠好，如同爱情本身——因为爱情正是思想的契合——"真主垂听向他祈祷的人；让我们吃喝，不去想任何事"，阿拉伯谚语如是说。于是他们吃吃喝喝——酒喝得极少——什么也不想，只是聊天，这该加到圆满的幸福中去。当然不是始终四人聚在一起，有时四人全在，有时是阿莱尔、阿玛迪斯和阿玛丽莉斯，有时只有后两人。
+他们三个——艾登（Iden）、阿玛迪斯·艾登（Amadis Iden）和阿莱尔·弗拉玛（Alere Flamma），以及旁听的阿玛丽莉斯（Amaryllis）——从四月底一直聊到五月底将近；“一个月过去了”，他们还在聊。因为对于人心而言，没有什么比志趣相投的交谈更好的了——你知道你的伙伴会像铁砧迎着铁锤那样回应你的思绪，清脆的回响应和着欢快的敲击；这比酒好，比睡眠好，如同爱情本身——因为爱情正是思想的契合——“真主垂听向他祈祷的人；让我们吃喝，不去想任何事”，阿拉伯谚语如是说。于是他们吃吃喝喝——酒喝得极少——什么也不想，只是聊天，这该加到圆满的幸福中去。当然不是始终四人聚在一起，有时四人全在，有时是阿莱尔、阿玛迪斯和阿玛丽莉斯，有时只有后两人。
 
 每当东风停歇、花朵像阳光般灿烂绽放时，那座圆形凉亭便是他们的议会大厅；正如乌云散去阳光普照，当凛冽的东风止息，五月的花朵便立刻绽放发光。
 
@@ -40,9 +40,9 @@ And all this, summerhouse and all, had dropped out of the pocket of Iden's ragge
 ===Chinese===
 凉亭一侧是一丛茂密的冬青，艾登把它种在那儿的；他建造了凉亭，栽下了常春藤；后面那棵结白花的苹果树也是他种的；附近的红叶山毛榉也是；唯独那棵大悬铃木在他之前就在那里了，但他在树下安了一张长椅，让金银花攀到那儿开了花；他种了那棵垂枝白蜡树，阿玛丽莉斯若在树叶繁茂时站在树下，你根本看不见她——它形成了一座如此完美的凉亭；角落里那棵西班牙栎树；暗壕护墙沿线的黄杨篱；红墙边的红醋栗；远处那棵大牡丹；西洋李和梨树；金黄色的蜜花丛；这些全在，而这不过是花园的一个方块、一幅马赛克，其中一半还是草坪；此外角落里还有一片大黄；水果、花卉、草本和药草，薰衣草、欧芹——绿得宜人，丛生——玫瑰、淡色鼠尾草——去读薄伽丘（Boccaccio）笔下那片鼠尾草叶的悲情故事——若想知道还有多少更多之物，去问大自然吧。
 
-一个吃吃喝喝、什么也不想的地方，听金翅雀歌唱，看它们衔着苔藓、地衣和纤细的纤维到苹果树杈上筑巢；听燕子啁啾着飞过，或停在梨树尖尖的高顶上；听激昂的椋鸟——像艾登夫人本人一样吹着口哨、尖声尖叫——在烟囱上；听苍头燕雀"叮叮"叫，听鸫鸟叫，听远处的乌鸫——它们喜欢橡树；"布谷，布谷"，"嘎嘎，嘎嘎"，蜜蜂嗡嗡嘤嘤，斑鸠咕咕低鸣，偶尔一声马嘶提醒你这里还有马匹——满耳是丰沛的乐音；一片草与叶的世界，嗡嗡作响，如蜂巢般充满声响。
+一个吃吃喝喝、什么也不想的地方，听金翅雀歌唱，看它们衔着苔藓、地衣和纤细的纤维到苹果树杈上筑巢；听燕子啁啾着飞过，或停在梨树尖尖的高顶上；听激昂的椋鸟——像艾登太太本人一样吹着口哨、尖声尖叫——在烟囱上；听苍头燕雀“叮叮”叫，听鸫鸟叫，听远处的乌鸫——它们喜欢橡树；“布谷，布谷”，“嘎嘎，嘎嘎”，蜜蜂嗡嗡嘤嘤，斑鸠咕咕低鸣，偶尔一声马嘶提醒你这里还有马匹——满耳是丰沛的乐音；一片草与叶的世界，嗡嗡作响，如蜂巢般充满声响。
 
-当东风止息、阳光照耀、花朵绽放——"五月蓬勃的一天"，那便是天堂里的间奏。
+当东风止息、阳光照耀、花朵绽放——“五月蓬勃的一天”，那便是天堂里的间奏。
 
 而这一切，连同凉亭在内，全是从艾登破旧老外套的口袋里掉出来的。
 
@@ -82,7 +82,7 @@ His hands shook as he held his knife and fork—oddly enough, the hands of great
 
 因此他那可怕的苍白面容如同光天化日下的幽灵一般撞入她的眼帘。一眼就能看出问题所在——生命力已经耗尽；就像一棵树在没有断枝、没有伤痕的情况下枯萎了，因为缺乏催生新叶的神秘力量而枯萎凋零，他也这样瘫在椅子里。躯体——那棵树——还在，但生命已不在其中了。
 
-阿莱尔·弗拉玛（Alere Flamma）年近四十九岁，他的苍白出于不同的原因，而且是另一种苍白；不像阿玛迪斯那样失血，而是血中有所欠缺，一种败坏的状态。说白了，就是弗利特街（Fleet Street）泡得太久；就是酒喝得太多——庞塔居尔（Pantagruel）的"瓶中神谕"。
+阿莱尔·弗拉玛（Alere Flamma）年近四十九岁，他的苍白出于不同的原因，而且是另一种苍白；不像阿玛迪斯那样失血，而是血中有所欠缺，一种败坏的状态。说白了，就是舰队街（Fleet Street）泡得太久；就是酒喝得太多——庞塔居尔（Pantagruel）的“瓶中神谕”。
 
 他握刀叉时双手发抖——说来也怪，大天才的手往往都会发抖；偶尔他把杯子送到唇边时，牙齿会磕在杯沿上，发出叮当的声响。
 
@@ -98,11 +98,11 @@ In London he never wore a collar, only a bright red scarf round his neck; the co
 ===Chinese===
 这样浮肿发抖的手居然能握住铅笔，画出毫无瑕疵的精细线条，说来着实令人惊奇。
 
-许多从未沾过那"神谕"的人手抖得几乎一样厉害——天生神经质的体质——却能完成出类拔萃的艺术作品。
+许多从未沾过那“神谕”的人手抖得几乎一样厉害——天生神经质的体质——却能完成出类拔萃的艺术作品。
 
 阿莱尔的体质——弗拉玛家的体质——天生神经质，又像被炸药一般被酒瓶震得粉碎，杯沿磕在牙齿上叮当作响。每过两三年，当觉得自己像一棵被锯了一半的树快要倒下时，阿莱尔就收拾起毛毯旅行袋，跑到库姆橡树庄去。当他大白天坐在工作台前，老鼠开始沿墙往上爬的时候，阿莱尔就把拖鞋塞进旅行袋，找出几件衣领来。
 
-在伦敦他从不戴衣领，只在脖子上围一条鲜红的围巾；他结交的那帮人会躲着他——他们会上下打量他，轻蔑地想："戴衣领——没吃早饭。"他们会鄙夷地把他看作跟城里职员一个档次——那是所有使用工具的人最瞧不起的阶层。
+在伦敦他从不戴衣领，只在脖子上围一条鲜红的围巾；他结交的那帮人会躲着他——他们会上下打量他，轻蔑地想：“戴衣领——没吃早饭。”他们会鄙夷地把他看作跟城里职员一个档次——那是所有使用工具的人最瞧不起的阶层。
 
 ===Original===
 "Got a collar on—had no breakfast." The City clerk, playing the Masher on thirty shillings a week, goes without food to appear the gentleman.
@@ -114,13 +114,13 @@ By no possible means could Alere work himself into a dress-coat.
 Could he have followed the celebrated advice—"You put on a dress-coat and go into society"—he would soon have become a name, a fame, a taker of big fees, a maker of ten thousand yearly.
 
 ===Chinese===
-"戴衣领——没吃早饭。"那个城里职员，拿着三十先令的周薪摆阔少架子，不吃东西也要装绅士。
+“戴衣领——没吃早饭。”那个城里职员，拿着三十先令的周薪摆阔少架子，不吃东西也要装绅士。
 
-阿莱尔这个艺术家，和那些抡锤子、锉刀或排字的人一起喝酒——一群不信神的家伙，天哪，多么不信神，那些凌晨四点就起床排字的排字工；凌晨四点吃牡蛎喝黑啤酒；专门有酒馆为他们开门——在黎明女神奥罗拉（Aurora）的光芒在东方闪现之前就开门——噢！弗利特街，弗利特街，那是个什么地方！
+阿莱尔这个艺术家，和那些抡锤子、锉刀或排字的人一起喝酒——一群不信神的家伙，天哪，多么不信神，那些凌晨四点就起床排字的排字工；凌晨四点吃牡蛎喝黑啤酒；专门有酒馆为他们开门——在黎明女神奥罗拉（Aurora）的光芒在东方闪现之前就开门——噢！舰队街，舰队街，那是个什么地方！
 
 阿莱尔无论怎样也把自己塞不进一件燕尾服。
 
-倘若他遵从了那句名言——"穿上燕尾服去社交"——他早已成为一个名字、一个名声、一个收取高额酬金的人、一个年入万镑的人物。
+倘若他遵从了那句名言——“穿上燕尾服去社交”——他早已成为一个名字、一个名声、一个收取高额酬金的人、一个年入万镑的人物。
 
 ===Original===
 To a man who could draw like Alere, possessed, too, of the still rarer talent—the taste to see what to draw—there really is no limit in our days; for as for colour, you do not require a genius for colour in an age of dinginess—why, the point, nowadays, is to avoid colour, and in a whole Academy you shall scarcely find as much as would tint a stick of sealing-wax.
@@ -132,6 +132,6 @@ What are the sayings of the seven wise men of Greece compared to *that*?
 ===Chinese===
 对于一个能像阿莱尔那样画画、又拥有更为罕见的天赋——品味，即懂得画什么——的人来说，在我们这个时代实在没有上限；至于色彩嘛，在这个灰暗的年代你根本不需要色彩方面的才能——说真的，如今的要点恰恰是回避色彩，整个皇家艺术学院里找出来的色彩加在一起，恐怕还不够给一根封蜡上色。
 
-"穿上黑外套去社交"——这就是赢得委托的秘诀，而委托就是财富。从来没有哪条忠告比这句话更精妙。了不起的蒂奇伯恩（Tichborne）说过一些关于有钱没脑和有脑没钱的人的话；没脑的人应当被管理起来给有脑的人提供钱财。然而即便是蒂奇伯恩那番宏论，跟切斯特菲尔德（Chesterfield）的一句话比起来也黯然失色："穿上黑外套去社交。"
+“穿上黑外套去社交”——这就是赢得委托的秘诀，而委托就是财富。从来没有哪条忠告比这句话更精妙。了不起的蒂奇伯恩（Tichborne）说过一些关于有钱没脑和有脑没钱的人的话；没脑的人应当被管理起来给有脑的人提供钱财。然而即便是蒂奇伯恩那番宏论，跟切斯特菲尔德（Chesterfield）的一句话比起来也黯然失色：“穿上黑外套去社交。”
 
 希腊七贤的名言跟*那句*相比算得了什么？

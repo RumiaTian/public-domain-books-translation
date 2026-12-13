@@ -140,13 +140,13 @@ Happy butterfly-natured Gertie! I envied her. With Gertie’s letter came also o
 > We don’t know what to make of Harold Beecham. He was always such a steady fellow, and hated to go away from home even for a short time, but now he has taken an idea to rush away to America, and is not coming home till he has gone over the world. He is not going to see anything, because by cablegrams his aunts got he is one place today and hundreds of miles away tomorrow. It is some craze he has suddenly taken. I was asking Augusta if there was ever any lunacy in the family, and she says not that she knows of. It was a very unwise act to leave full management to Creyton and Benson in the face of such a drought. One warning and marvellous escape such as he has had ought to be enough for a man with any sense. I told him he’d be poor again if he didn’t take care, but he said he didn’t mind if all his property was blown into atoms, as it had done him more harm than good, whatever he means by talking that way. Insanity is the only reason I can see for his conduct. I thought he had his eye on Gertie, but I questioned her, and it appears he has never said anything to her. I wonder what was his motive for going to Possum Gully that time?
 
 ===Chinese===
-> 我们真摸不透哈罗德·比彻姆是怎么回事。他向来是个沉稳的人，连短期离家都不乐意，如今却突然起意一头奔美洲去了，不把世界走遍不肯回家。他也不是去看什么名堂的，因为据他两位姑母接到的电报，他今天在一处，明天又到了几百英里外。他是忽然着了什么魔症。我问过奥古斯塔，他家从前可曾有过疯病，她说就她所知没有。当着这样的大旱，把全部产业交由克赖顿和本森照管，实在是极不明智的举动。像他这样经过一场警醒、死里逃生逃过一回的人，但凡有点脑筋，一回也该够了。我警告过他，再不当心就要重新受穷的，可他说哪怕全部家当炸成齑粉他也不在乎，说这份家当害他多、益他少——随他那样说话是什么意思吧。疯癫，是我能替他的行径想出的唯一缘故。我原以为他相中的是格蒂，可我盘问过她，看来他对她从来没有说过一句那样的话。我倒纳闷，他那一回去袋熊谷，究竟是什么来由？
+> 我们真摸不透哈罗德·比彻姆是怎么回事。他向来是个沉稳的人，连短期离家都不乐意，如今却突然起意一头奔美国去了，不把世界走遍不肯回家。他也不是去看什么名堂的，因为据他两位姑母接到的电报，他今天在一处，明天又到了几百英里外。他是忽然着了什么魔症。我问过奥古斯塔，他家从前可曾有过疯病，她说就她所知没有。当着这样的大旱，把全部产业交由克赖顿和本森照管，实在是极不明智的举动。像他这样经过一场警醒、死里逃生逃过一回的人，但凡有点脑筋，一回也该够了。我警告过他，再不当心就要重新受穷的，可他说哪怕全部家当炸成齑粉他也不在乎，说这份家当害他多、益他少——随他那样说话是什么意思吧。疯癫，是我能替他的行径想出的唯一缘故。我原以为他相中的是格蒂，可我盘问过她，看来他对她从来没有说过一句那样的话。我倒纳闷，他那一回去袋熊谷，究竟是什么来由？
 
 ===Original===
 Travel was indeed an unexpected development on the part of Harold Beecham. He had such a marked aversion to anything of that sort, and never went even to Sydney or Melbourne for more than a few days at a stretch, and that on business or at a time of stock shows.
 
 ===Chinese===
-出门游历，在哈罗德·比彻姆身上确乎是一桩出乎意料的发展。他对这一类事向来避之惟恐不及，连悉尼或墨尔本也从不去一连待上几天，去也无非是为了买卖，或是赶牲畜展览会的时节。
+出门游历，在哈罗德·比彻姆身上确乎是一桩出乎意料的发展。他对这一类事向来避之唯恐不及，连悉尼或墨尔本也从不去一连待上几天，去也无非是为了买卖，或是赶牲畜展览会的时节。
 
 ===Original===
 There were many conjectures re the motive of his visit to Possum Gully, but I held my peace.

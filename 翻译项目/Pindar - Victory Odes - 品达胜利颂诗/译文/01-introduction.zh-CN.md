@@ -22,7 +22,7 @@ Among reasons which have been assigned for the discursiveness of these triumphal
 A feature of the Games which strikes us moderns unpleasantly is the absence among the Greeks of what we call the sporting spirit. While no praise was too high, no reward too splendid for the victor, his unsuccessful competitors neither expected nor obtained any sympathy even from their fellow-townsmen. Even the victor was sometimes assailed by envious disparagement, especially where a state was rent by political factions; while the vanquished had to hide his head from the storm of derision which greeted his failure.
 
 ===Chinese===
-还须记住，这些出身高贵的人不仅在门第的自负上优于下层阶级，而且他们体格的发育本身便是随身携带的优越性之明证。贵族是更强壮的人，而且把这种膂力用于近身搏斗时，其娴熟程度远非寻常平民可比。他是有闲之人；我们可以说，这类人几乎无一不把在每座城镇皆设的体育馆（gymnasium）中完善体魄奉为目标与日课。在许多城邦——或许在隶属于伯罗奔尼撒同盟（Peloponnesian League）的全部城邦——一小支组织起来的贵族武装，单凭其战斗上的优势，便使人数远为众多的平民大众俯首臣服。1 我们切不可无视体魄之雄健在那种时代的超凡意义：其时一切战斗皆是白刃相接，双方人数又如此之少，以致数名异乎寻常的壮士便可能冲破敌阵而决出胜负。大赛之中每产生一名成功的优胜者，便意味着有大批的人经历过一整套训练；在那样的训练中，他们不仅肌肉之发达，连同胆气与坚忍，都被砥砺至尽善的极诣。
+还须记住，这些出身高贵的人不仅在门第的自负上优于下层阶级，而且他们体格的发育本身便是随身携带的优越性之明证。贵族是更强壮的人，而且把这种膂力用于近身搏斗时，其娴熟程度远非寻常平民可比。他是有闲之人；我们可以说，这类人几乎无一不把在每座城镇皆设的体育馆（gymnasium）中完善体魄奉为目标与日课。在许多城邦——或许在隶属于伯罗奔尼撒同盟（Peloponnesian League）的全部城邦——一小支组织起来的贵族武装，单凭其战斗上的优势，便使人数远为众多的平民大众俯首臣服。[1] 我们切不可无视体魄之雄健在那种时代的超凡意义：其时一切战斗皆是白刃相接，双方人数又如此之少，以致数名异乎寻常的壮士便可能冲破敌阵而决出胜负。大赛之中每产生一名成功的优胜者，便意味着有大批的人经历过一整套训练；在那样的训练中，他们不仅肌肉之发达，连同胆气与坚忍，都被砥砺至尽善的极诣。
 
 在这些庆捷颂歌之所以枝蔓旁骛——留给优胜者的篇幅极少，于竞赛的详情则绝口不提——人们曾举出种种缘由，其中最重要的或许是这样一条：过分的赞美被普遍认为有害于受赞之人，易于直接招致诸神的嫉恨，并引来它们的报应。此语出于仇敌之口便是恶毒，出于朋友之口便是冒昧失言。因此，颂歌中的赞美便广泛铺排：歌者既颂优胜者本人，亦颂其家族、昔日的优胜者、他诞生的城邦或岛屿、他的列祖列宗、故土的上古英雄，好让*φθόνος*（嫉恨）不致沉重地压到任何一人头上——尤其因为一切成功皆归于诸神，而竞技者赴赛之前都要向诸神献祭。神圣的光晕环绕着大赛会。“非归于我们”是不止一首颂歌的叠唱题旨：诗中把成功明白归之于某位神明的佑助——如波塞冬（Poseidon）——且时常归之于美惠女神（the Graces）。
 

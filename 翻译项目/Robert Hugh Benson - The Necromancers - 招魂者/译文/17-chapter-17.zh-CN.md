@@ -224,7 +224,7 @@ With one motion, swift and impetuous, she had thrown herself forward on to her k
 
 这情形太可怜了。那一瞬间，作呕之感消失了，整个儿被一种情绪吞没。为什么……为什么，他这一向都在那里头啊——劳里……亲爱的劳里。……
 
-一个迅疾而猛烈的动作为中，她已扑身向前跪倒下去，一把攥住了那双垂着的手。
+一个迅疾而猛烈的动作间，她已扑身向前跪倒下去，一把攥住了那双垂着的手。
 
 「劳里！劳里！」她喊道，「你没有祈祷……你一直在玩，那机关就把你夹住了。可还不太迟！哦，上帝！还不太迟。跟我一起祈祷！念《天主经》（the Our Father）。……」
 
@@ -334,7 +334,7 @@ He was the first to speak.
 “You had better take care,” he said.
 
 ===Chinese===
-他猛烈地向后一缩，那动作之凶，使她的话在了嘴边便咽住了。有一瞬她以为他就要扑过来。他又站了起来，龇牙低吼。一段漫长得仿佛无尽的静默；接着是一连串的话，灼烫而凶悍，像狗的狂怒咆哮般冲她嘶吼而来——一串亵渎与污秽。
+他猛烈地向后一缩，那动作之凶，使她的话到了嘴边便咽住了。有一瞬她以为他就要扑过来。他又站了起来，龇牙低吼。一段漫长得仿佛无尽的静默；接着是一连串的话，灼烫而凶悍，像狗的狂怒咆哮般冲她嘶吼而来——一串亵渎与污秽。
 
 她听明白的，不过如此。然而她稳住了阵脚，说不出话来，只感到对面那张充血的脸朝她涌来的一股语言的洪流，而她听见的，十个字里也懂不了一个。
 
@@ -369,8 +369,6 @@ Then suddenly and, as it appeared, inevitably, without movement or sound, she be
 她又刻意地开始试着收拢力量；然而那意志，似乎已失去了对诸般官能的紧张的掌控。它已不再有她起初那种迅疾的握力与号令。看来她的力量，毋宁在于静受，而不在于动作。……
 
 于是忽地，仿佛不可避免地，没有动作、也没有声响，她开始在心里祈祷，闭上了眼，既不在意，其实也无所畏惧。这似乎是她唯一的指望了。而在她那意志的平稳运作——至少还足以发出祈求的功夫——的背后，她的理智观察着千百种意象与念头。她觉察到这宅子的寂静、以及屋外那屏息的春夜；她想到路那边客栈里的卡特卡特先生（Mr. Cathcart），楼上的巴克斯特太太：她思量着明日将会是怎样的未来——明日是复活节主日（Easter Day），不是么？——又想着过去，却几乎不想眼下的此刻。她放下了所有的计划、所有的打算与指望：她只像一个疲倦的孩子，单单纯纯地倚靠在超自然之上，看着一幅幅图画。
-
----
 
 ===Original===
 In remembering it all afterwards, she recalled to herself the fact that this process of prayer seemed strangely tranquil; that there had been in her a consciousness of rest and recuperation as marked as that which a traveler feels who turns into a lighted house from a stormy night. The presence of that other in the room was not even an interruption; the nervous force that the other had generated just now seemed harmless and ineffective.
@@ -507,8 +505,6 @@ Then he turned, went back to his couch, and this time lay down on it flat, turni
 「好啦，我警告过你了，」他说。
 
 于是他转过身，回到他的长榻那边，这一回直挺挺地躺了下去，侧过身去背朝着她，像要睡觉。他像一条狗似的在那里安顿下来。她看了他一会儿；随即闭上眼，又重新开始。
-
----
 
 ===Original===
 Five minutes later she understood.

@@ -14,8 +14,6 @@ As I proceeded there rose up in my mind the stern face of my father, and in my e
 
 “什么时候？”我曾这样问过父亲。那时他躺在临终的病榻上，强撑着抵御死期的逼近。
 
----
-
 ===Original===
 “When you are able to understand,” he had told me, watching my face intently from beneath his tufted white brows. “Some are told the secret sooner than others. Since the first Baron Kralitz the secret has been handed down—”
 
@@ -30,8 +28,6 @@ He said at last, “You have seen the ruins of the old monastery near the villag
 
 他终于说道：“弗朗茨（Franz），你见过村旁那座古老修道院的废墟。第一代男爵焚毁了它，把修士们尽数屠戮。大修道院长（Abbot）干涉男爵的任性妄为，次数太多了。一个姑娘前来投奔避难，男爵索人，院长却不肯交出。他的耐性终于耗尽——至今人们还在讲着关于他的那些传说。
 
----
-
 ===Original===
 “He slew the Abbot, burned the monastery, and took the girl. Before he died the Abbot cursed his slayer, and cursed his sons for unborn generations. And it is the nature of this curse that is the secret of our house.
 
@@ -45,8 +41,6 @@ As the last word passed my father’s lips he died, his stern face still set in 
 “我不能告诉你这诅咒究竟是什么。在它自行向你显现之前，不要妄图探求。耐心等着，到了适当的时辰，秘密的看守者们自会领你走下阶梯，深入地底的洞穴。到那时，你便会知晓克拉利茨（Kralitz）的秘密。”
 
 最后一个字离开父亲唇边，他便死了，严峻的面容依旧凝固在那些冷硬的线条里。
-
----
 
 ===Original===
 Deep in my memories, I had not noticed our path, but now the dark forms of my guides paused beside a gap in the stone flagging, where a stairway which I had never seen during my wanderings about the castle led into subterranean depths. Down this stairway I was conducted, and presently I came to realize that there was light of a sort—a dim, phosphorescent radiance that came from no recognizable source, and seemed to be less actual light than the accustoming of my eyes to the near-darkness.
@@ -66,8 +60,6 @@ And suddenly the thick fog began to lift. It was swept raggedly away on the brea
 
 蓦地，浓雾开始升腾消散。一阵阴冷的风吹过，将它撕扯得七零八落地卷走。雾气迅速散尽，洞穴幽远的角落显露出来，我默然伫立，被一股巨大的恐惧攫住，而奇怪的是，还伴着同样强烈、无从解释的一阵狂喜。我心中似乎有一部分在问：“这是什么恐怖？”另一部分却在低语：“你认得这个地方！”
 
----
-
 ===Original===
 But I could never have seen it before. If I had realized what lay far beneath the castle I could never have slept at night for the fear that would have obsessed me. For, standing silent with conflicting tides of horror and ecstasy racing through me, I saw the weird inhabitants of the underground world.
 
@@ -82,8 +74,6 @@ Far away at the bottom of the slope I could see the chill gleam of water, a hidd
 
 在坡底极远处，我能望见水面森冷的微光——一片隐秘的、不见天日的大海。有些形体在那里嬉游啼叫，搅动着湖面，幸而距离与半明半暗几乎将它们遮没；那湖究竟多大，我无从揣度。一个扑翼的活物从我头顶掠过、悬停片刻，革质的双翼像帐篷般罩在我头上，双眼燃着火光盯视着我，随即箭一般窜走，消失在幽暗里。
 
----
-
 ===Original===
 And all the while, as I shuddered with fear and loathing, within me was this evil glee—this voice which whispered, “You know this place! You belong here! Is it not good to be home?”
 
@@ -93,8 +83,6 @@ I glanced behind me. The great door had swung silently shut, and escape was impo
 而自始至终，当我因恐惧与憎恶而战栗时，我内心深处却涌动着这邪恶的欢喜——有个声音在低语：“你认得这个地方！你属于这里！回家的感觉，难道不好么？”
 
 我回头瞥了一眼。巨门已无声地阖上，脱身无路了。这时自尊前来援手。我是克拉利茨家的人。克拉利茨家的人，纵然当着魔鬼本人，也断不认一个怕字！
-
----
 
 ===Original===
 I stepped forward and confronted the warders, who were still seated regarding me intently from eyes in which a smoldering fire seemed to burn. Fighting down an insane dread that I might find before me an array of fleshless skeletons, I stepped to the head of the table, where there was a sort of crude throne, and peered closely at the silent figure on my right.
@@ -110,8 +98,6 @@ This nightmare sense of unreality! I seemed to be in a dream, with a hidden part
 
 这梦魇般的不真实感！我仿佛置身梦中，心智深处有个隐秘的部分正从沉睡里缓缓苏醒，带着邪恶的生机，接管了我的官能。桌上陈设着老式的高脚杯和浅盘，那都是数百年不曾用过的旧物。盘中有肉，嵌宝的杯中盛着猩红的酒。一股醉人的、令人无从招架的香气涌入我的鼻端，混杂着同伴们身上的墓穴气味，以及阴湿不见天日之地的霉味。
 
----
-
 ===Original===
 Every white face was turned to me, faces that seemed oddly familiar, although I did not know why. Each face was alike in its bloodred, sensual lips and its expression of gnawing agony, and burning black eyes like the abysmal pits of Tartarus stared at me until I felt the short hairs stir on my neck. But—I was a Kralitz! I stood up and said boldly in archaic German that somehow came familiarly from my lips, “I am Franz, twenty-first Baron Kralitz. What do you want with me?”
 
@@ -125,8 +111,6 @@ The man spoke in the old guttural German. “We greet you, Franz, Baron Kralitz.
 一阵赞许的低语绕着长桌传开。起了一阵骚动。餐桌末端站起一个蓄须的魁伟汉子，脸上一道可怖的伤疤，愈合的白色瘢痕组织把他左半张脸变作一片骇人。那奇异的熟悉感又一次窜遍我全身；我从前见过那张脸，依稀记得是在昏暗的暮色里注视过它。
 
 那汉子用古旧粗砺的德语开口了：“我们迎候你，弗朗茨，克拉利茨男爵。我们迎候你，向你举杯起誓，弗朗茨——我们也向克拉利茨家族举杯起誓！”
-
----
 
 ===Original===
 With that he caught up the goblet before him and held it high. All along the long table the black-swathed ones arose, and each held high his jeweled cup, and pledged me. They drank deeply, savoring the liquor, and I made the bow custom demanded. I said, in words that sprang almost unbidden from my mouth:
@@ -142,8 +126,6 @@ All about me, to the farthermost reaches of the dim cavern, a hush fell, and the
 
 我四周，直到幽暗洞穴的最远尽头，一片寂静降落下来；吼声、嚎叫，还有那些飞物的痴狂窃笑，都听不见了。同伴们满怀期待地向我倾身。我独自伫立在长桌上首，举杯而饮。那酒上头而振奋，带着一丝淡淡的咸腥味。
 
----
-
 ===Original===
 And abruptly I knew why the pain-racked, ruined face of my companion had seemed familiar; I had seen it often among the portraits of my ancestors, the frowning, disfigured visage of the founder of the House of Kralitz that glared down from the gloom of the great hall. In that fierce white light of revelation I knew my companions for what they were; I recognized them, one by one, remembering their canvas counterparts. But there was a change! Like an impalpable veil, the stamp of ineradicable evil lay on the tortured faces of my hosts, strangely altering their features, so that I could not always be sure I recognized them. One pale, sardonic face reminded me of my father, but I could not be sure, so monstrously altered was its expression.
 
@@ -157,8 +139,6 @@ My cup was still held high, and I drained it, for somehow the grim revelation wa
 我是在与我的先祖们共宴——与整个克拉利茨家族！
 
 我的酒杯仍高举着，我将它一饮而尽——这森然的启示，不知怎地并非全然出乎意料。一股奇异的热流窜过我的血脉，我放声大笑，为我心中那邪恶的欢悦。其余人也笑了，那是一种喉音深重的欢畅，如同狼嚎——是受刑者在拉肢架上挤出的惨笑，是地狱里的狂笑！而整座雾霭茫茫的洞穴里，响彻了魔鬼裔族的喧嚣！高逾数丈的巨影随着雷鸣般的狂乐摇撼，飞物们在头顶狡黠地窃笑。骇人的欢潮席卷过浩渺的旷野，直到黑水中那些半隐半现的东西发出撕扯我耳膜的吼声，直到头顶高不可见的穹顶送回轰响的回声。
-
----
 
 ===Original===
 And I laughed with them, laughed insanely, until I dropped exhausted into my seat and watched the scarred man at the other end of the table as he spoke.
@@ -174,8 +154,6 @@ And we fell to, tearing like hungry beasts at the succulent white meat in the je
 
 于是我们大快朵颐，像饿兽一般撕扯着嵌宝浅盘里多汁的白肉。怪物们侍奉着我们；一阵冰凉的触碰落在我臂上，我回过头，只见一个猩红的骇人之物，宛如剥了皮的孩子，正为我斟满酒杯。奇异，奇异而彻头彻尾渎神的盛宴。我们在朦胧的光里呼喊、大笑、进食，四周轰响着邪恶的群魔。克拉利茨城堡（Castle Kralitz）底下有一座地狱，今夜它正大摆狂欢。
 
----
-
 ===Original===
 Presently we sang a fierce drinking-song, swinging the deep cups back and forth in rhythm with our shouted chant. It was an archaic song, but the obsolete words were no handicap, for I mouthed them as though they had been learned at my mother’s knee. And at the thought of my mother a trembling and a weakness ran through me abruptly, but I banished it with a draft of the heady liquor.
 
@@ -189,8 +167,6 @@ Long, long we shouted and sang and caroused there in the great cavern, and after
 许久，许久，我们在那巨穴中呼喊、歌唱、纵酒狂欢；过了一阵，我们一同起身，成群走向一道狭窄的高拱桥，桥横跨湖水森黑的水面。但桥的另一头有什么，我目睹——并且亲手做下——的那些无可名状之事，我断不能说！我知晓了栖居在遥远寒冷的尤戈斯（Yuggoth）上的那些菌类般的非人之物，知晓了在海底之城侍奉不眠的克苏鲁（Cthulhu）的巨石怪形，知晓了瘴疠遍体、蛰居地底的犹格·索托斯（Yog-Sothoth）的信徒们所能享有的奇诡极乐，还知晓了在至外的星系之外，人们以何等难以置信的方式崇拜着伊奥德，本源（Iod, the Source）。我探入了地狱最黑的渊底，又回来了——一路笑着。我与那些黑暗看守者其余诸人融为一体，同他们一道沉入恐怖的纵狂欢宴，直到那疤面汉子再度向我们开口。
 
 “我们的时辰不多了，”他说，那张带疤蓄须的白脸在微光里宛如一尊石像鬼。“我们很快便要离去了。但你是真正的克拉利茨，弗朗茨，我们还会再见，还会再宴，还会纵欢——比你以为的更久。最后一杯，起誓！”
-
----
 
 ===Original===
 I gave it to him. “To the House of Kralitz! May it never fall!”
@@ -206,8 +182,6 @@ Then a strange lassitude fell upon me. With the others I turned my back on the c
 
 随后一阵奇异的倦怠袭上我身。我随众人转过身，背对那洞穴和其中腾跃、吼叫、爬行的一切，穿过雕凿的石门走了上去。我们鱼贯登上阶梯，向上，再向上，无休无止，直到终于从石板的豁口钻出，又以一支黢黑而沉默的队伍，穿行在那些漫无尽头的长廊之间。四周渐渐变得出奇地眼熟，蓦然间我认出来了。
 
----
-
 ===Original===
 We were in the great burial vaults below the castle, where the Barons Kralitz were ceremoniously entombed. Each Baron had been placed in his stone casket in his separate chamber, and each chamber lay, like beads on a necklace, adjacent to the next, so that we proceeded from the farthermost tombs of the early Barons Kralitz toward the unoccupied vaults. By immemorial custom, each tomb lay bare, an empty mausoleum, until the time had come for its use, when the great stone coffin, with the memorial inscription carved upon it, would be carried to its place. It was fitting, indeed, for the secret of Kralitz to be hidden here.
 
@@ -216,13 +190,12 @@ Abruptly I realized that I was alone, save for the bearded man with the disfigur
 I nodded, for I had already recognized my companions for what they were. I knew that each Baron Kralitz had been laid in his tomb, only to arise as a monstrous thing neither dead nor alive, to descend into the cavern below and take part in the evil saturnalia. I realized, too, that with the approach of dawn they had returned to their stone coffins, to lie in a deathlike trance until the setting sun should bring brief liberation. My own occult studies had enabled me to recognize these dreadful manifestations.
 
 ===Chinese===
-我们正在城堡底下巨大的地下墓室里，历代理克拉利茨男爵都庄严地安葬于此。每一位男爵的石棺各置一室，各室又如项链上的珠子般彼此相邻，因此我们一路走来，是从最早几代克拉利茨男爵最幽深的墓室，走向尚未启用的一列墓室。依照亘古的习俗，每座墓都空置着，只余一座空茔，直到启用之期将至，那口镌刻着铭文的巨大石棺，才会被抬到它的位置上。的确，把克拉利茨的秘密藏在此处，再合适不过。
+
+我们正在城堡底下巨大的地下墓室里，历代克拉利茨男爵都庄严地安葬于此。每一位男爵的石棺各置一室，各室又如项链上的珠子般彼此相邻，因此我们一路走来，是从最早几代克拉利茨男爵最幽深的墓室，走向尚未启用的一列墓室。依照亘古的习俗，每座墓都空置着，只余一座空茔，直到启用之期将至，那口镌刻着铭文的巨大石棺，才会被抬到它的位置上。的确，把克拉利茨的秘密藏在此处，再合适不过。
 
 蓦地我发觉自己已孑然一人，只有那带疤的蓄须汉子还随在身侧。其余的人都不见了，而我沉浸于思绪，竟未察觉。同伴伸出黑衣裹着的手臂，拦住我的去路，我疑问地转向他。他用他那洪亮的嗓音说道：“我得离开你了。我必须回到我自己的位置上去。”说着，他指向我们来时的那条路。
 
 我点了点头，因为我早已看清同伴们的真身。我知道每一位克拉利茨男爵入葬之后，都会作为一件不生不死的怪物复起，降入地底的洞穴，加入那邪恶的纵狂欢宴。我也明白，随着黎明逼近，他们已各自归返石棺，躺入死一般的昏沉，直到日落西沉，带来短暂的解脱。我自己的秘术研究，早使我能够辨认这些骇人的显形。
-
----
 
 ===Original===
 I bowed to my companion and would have proceeded on my way to the upper parts of the castle, but he barred my path. He shook his head slowly, his scar hideous in the phosphorescent gloom.
@@ -260,8 +233,6 @@ Arnsen was looking up into the darkening sky, a queer tensity in his posture. He
 
 阿恩森正仰头望着渐暗的天空，姿态里有一种奇异的紧绷。他猛地转过身，走到我近旁的一张桌子边坐下，从口袋里掏出一个小盒子。盒子啪地打开。他双手拢成杯状挡着，目光探向那藏在掌心里的未知的物件。
 
----
-
 ===Original===
 I picked up my drink and went to Arnsen’s table. All I could see was the back of his sleek, massive head. Then he looked up—
 
@@ -279,8 +250,6 @@ The searing mark of some experience lay there, branded into his furrowed cheeks,
 而阿恩森的脸已被——摧残过。
 
 某种经历的灼痕烙在那里，烙进他沟壑纵横的双颊，烙进他紧抿的嘴唇，烙进他那双栖居着病恙的眼睛。不——这不是我在中西部大学认识的那个史蒂夫·阿恩森。青春已离他而去，希望也一样。
-
----
 
 ===Original===
 “Vail!” he said, smiling crookedly. “Good Lord, of all people! Sit down and have a drink. What are you doing here?”
@@ -300,8 +269,6 @@ His gaze went beyond me, to the dark sky above the landing field. “What happen
 
 他的目光越过我，投向降落场上空的暗夜。“出什么事了？你怎么不问问道格在哪儿？我们从前总是形影不离，不是吗？如今见我一个人——很意外吧——”
 
----
-
 ===Original===
 He lit a cigarette and crushed it out with an impatient gesture. “You know, Vail, I’ve been hoping I’d run into you. This thing that’s been boiling inside of me—I haven’t been able to tell a soul. No one would have believed me. You may. The three of us kicked around together a lot, in the old days.”
 
@@ -320,8 +287,6 @@ I signalled the waiter and got more drinks. Arnsen was silent till we were alone
 
 我招呼侍者又上了几杯酒。阿恩森沉默着，直到我们重新独处。然后他摊开拢着的双手，给我看一只小小的鲨革盒子。盒子啪地弹开。卧在蓝色天鹅绒里的，是一枚水晶，不算大，却比我此生见过的任何宝石都更美。
 
----
-
 ===Original===
 Light drifted from it like the flow of slow water. The dim shining pulsed and waned. In the heart of the jewel was—
 
@@ -330,13 +295,12 @@ I tore my eyes away, staring at Arnsen. “What is it? Where did you get the thi
 He was watching the jewel, sick hopelessness on his face. “No—not on Earth. It came from a little asteroid out there—somewhere.” He waved vaguely toward the sky. “It isn’t charted. I took no reckonings. So I can never go back. Not that I want to, now. Poor Doug!”
 
 ===Chinese===
+
 光从它里面流泻出来，像缓水徐流。那朦胧的光辉脉动着，明灭着。宝石的中心是——
 
 我硬把目光撕开，盯住阿恩森。“这是什么？你从哪儿弄来的这东西？总不是在地球上！”
 
-他凝视着那宝石，脸上带着病态的绝望。“不——不是在地球上。它来自外面的一颗小行星——某个地方。”他朝天空含混地挥了挥手。“海图上没有它。我没记方位。所以我再也回不去了。不过如今我也不想回去了。可怜的道格！”
-
----
+他凝视着那宝石，脸上带着病态的绝望。“不——不是在地球上。它来自外面的一颗小行星——某个地方。”他朝天空含混地挥了挥手。“星图上没有它。我没记方位。所以我再也回不去了。不过如今我也不想回去了。可怜的道格！”
 
 ===Original===
 “He’s dead, isn’t he?” I asked.
@@ -351,8 +315,6 @@ The slow horror of remembrance crept across his face. Out there, in space, somet
 阿恩森怪怪地看着我，一边合上盒子，把它塞回口袋。“死了？难说。等你听完了这个故事再说吧，维尔。关于道格的护身符，关于那些梦，还有水晶喀耳刻（the Crystal Circe）。……”
 
 回忆的恐怖缓缓爬过他的脸。在外面，在太空里，发生过什么。我心想：能在阿恩森身上留下这样的痕迹，那必定骇人至极。
-
----
 
 ===Original===
 He read my thought. “Frightful? Perhaps. It was quite lovely, too. You remember the old days, when I thought of nothing but raising hell.…”
@@ -381,15 +343,14 @@ Jerry Vanning, earth state investigator, moved his stocky body uneasily. He had 
 
 The consul mopped his sweating, beefy face and cursed Venusian air-conditioning units. “Who is this guy Callahan, anyway?” he asked. “I’ve heard a little﻿—but we don’t get much news on the frontier.”
 ===Chinese===
+
 地球领事古德诺（Goodenow）把一叠缩微胶片丢给范宁（Vanning），说道：“你疯了。你要找的人不在这儿。只有十足的蠢货才会来金星——也别问我为什么还待在这儿。你以为能找到一个躲藏在这颗行星上的逃犯，这想法本身就是疯了。”
 
 地球政府调查员杰里·范宁（Jerry Vanning）不安地挪动着他那敦实的身躯。他头疼。自从飞船在金星那豌豆汤般浓稠的大气里、在狂烈的飓风漩涡中惊险降落以来，这头疼就一直缠着他。他费了些力气，才把视线对准古德诺递来的缩微投影仪（micro-projector），拧动那个小小的开关。盒子里，一张脸孔跃然显现。他叹了口气，把另一张护照胶片换上去。他从没见过这个人。
 
 “例行排查，”他耐心地说，“我得到线报，说卡拉汉（Callahan）正往这儿来，我们冒不起这个险。”
 
-领事抹了抹那张汗涔涔的肥脸，咒骂了几句金星人的空调设备。“话说回来，这个卡拉汉到底是个什么人物？”他问，“我略有所闻——不过边疆这地方，消息向来闭塞。”
-
----
+领事抹了抹那张汗涔涔的肥脸，咒骂了几句金星的空调设备。“话说回来，这个卡拉汉到底是个什么人物？”他问，“我略有所闻——不过边疆这地方，消息向来闭塞。”
 
 ===Original===
 “Political refugee,” Vanning said, busy with the projector. “Potentially, one of the most dangerous men in the System. Callahan started his career as a diplomat, but there wasn’t enough excitement for him.”
@@ -416,8 +377,6 @@ Vanning jerked his thumb toward a window. “The jungle﻿—”
 
 “见鬼，才不会！”领事斩钉截铁地说，“金星，范宁先生，*可不是*地球。我们这儿零零星星总共两百来个定居点，其余全是沼泽和山。有人失踪了，我们等上几天，然后开出一张死亡证明。因为地球人一旦离开定居点，死期就到了。”
 
----
-
 ===Original===
 “So?”
 
@@ -443,8 +402,6 @@ Vanning looked up. “I’ve heard of that. Just what﻿—”
 
 “没人知道，”古德诺说着，绝望地耸了耸肩，“是一种病毒。大概，是一种滤过性病毒。自从金星被殖民以来，科学家一直在研究它。土著也会染上。有的得，有的不得。地球人也一样。你会觉得自己正在崩溃——然后，突然之间——你就往北去了。走进沼泽。一去不返。那就是你的下场。”
 
----
-
 ===Original===
 “Funny!”
 
@@ -461,8 +418,6 @@ Vanning looked up. “I’ve heard of that. Just what﻿—”
 “北边有什么？”
 
 “沼泽吧，我猜。我哪儿知道？我们没有任何手段去查证。我们飞不了，而探险队说，那边除了金星惯常的那套地狱景象，什么也没有。但愿——”
-
----
 
 ===Original===
 “Oh-oh!” Vanning sat up, peering into the projector. “Wait a minute, Goodenow. I think﻿—”
@@ -489,8 +444,6 @@ Goodenow blinked. “I’ll be blowed. I’ve seen the man a dozen times, and I�
 
 古德诺直眨眼。“真是活见鬼。这人我见过十几次，本来我都敢发誓……啧！既然你这么肯定——”
 
----
-
 ===Original===
 “I’m sure.” Vanning referred to the records. “Staying at the Star Palace, eh? Okay, I’ll be pushing off.”
 
@@ -511,8 +464,6 @@ Frontier town, Vanning thought, as he glanced around. Chicago must have looked l
 只有头顶那片灰蒙蒙、看久了刺得眼睛发酸的涌动，还有一阵阵扑上你汗湿皮肤的暖湿的风。还有从丛林里飘来的硫磺气味——死水的臭气、腐烂的味道，以及那些长得病态发白的东西散出的气息。
 
 边疆小镇，范宁环顾四周时心想。早年的芝加哥想必就是这副模样——街道未铺路面，买卖是镇子存在的唯一理由。可金星着陆镇（Venus Landing）永远不会长成第二个芝加哥。几千个灵魂，在重重可怕的困境下劳作，永远惧怕着那意味着死亡的北迁热。……
-
----
 
 ===Original===
 Muddy streets, wooden sidewalks already rotting, metal buildings, of two stories at most, long, low hydroponic sheds, a dull, hot apathy that hung over everything﻿—that was Venus Landing. A few natives shuffled past on their snowshoe feet, looking fat and wet, as though made out of wax that had begun to run.
@@ -535,8 +486,6 @@ The Star Palace was a down-at-the-heels plastic building, stained and discolored
 
 “唉，见鬼，”领事绝望地说着，转向范宁。“就是这么回事。热病一旦上身，人就疯了，什么招都使得出来，一门心思要挣脱开往北走。利斯特是个不错的小伙子。本来打算下个圣诞节回地球去的。”
 
----
-
 ===Original===
 Vanning looked at the clerk. “A man named Jerome Bentley’s staying here.”
 
@@ -553,8 +502,6 @@ Vanning looked at the clerk. “A man named Jerome Bentley’s staying here.”
 “好，”领事说，“他要是回来了，就打到我办公室。但别告诉他我们问起过他。”
 
 “好嘞。”办事员重新心不在焉地打量起天花板。范宁和古德诺走了出去。
-
----
 
 ===Original===
 “Where now?”
@@ -581,8 +528,6 @@ They couldn’t find Callahan. A few men said that they had seen him earlier tha
 
 “他——嗯。他看上去……很不对劲。”
 
----
-
 ===Original===
 The consul sucked in his breath. “I wonder. Let’s go out that way, Vanning.”
 
@@ -603,8 +548,6 @@ Goodenow shook his head doubtfully.
 “拿回那份条约之前，销不了，”范宁低吼道。
 
 古德诺将信将疑地摇了摇头。
-
----
 
 ===Original===
 The buildings grew sparser and ceased at the edge of the pale forest. Broad-leafed jungle growths sprang from moist black soil. The ricksha stopped; the native chattered in his own tongue.
@@ -631,8 +574,6 @@ Vanning nodded. “He didn’t come back by this route.”
 
 “他根本就没回来，”古德诺没好气地说，“这是一条有去无回的路。”
 
----
-
 ===Original===
 “Well, I’m going after him.”
 
@@ -657,8 +598,6 @@ Vanning nodded. “He didn’t come back by this route.”
 “不必，”范宁说，“我不想浪费时间。我现在就动身。”他走了几步，被古德诺一把拉住了。
 
 “慢着，”领事说，嗓音里带上了另一种意味。他凑近细看范宁的脸，抿起嘴唇，无声地吹了声口哨。
-
----
 
 ===Original===
 “You’ve got it,” he said. “I should have noticed before.”
@@ -685,8 +624,6 @@ He blinked at Goodenow’s heavy, worried face. “I’m all right. No fever. I 
 
 “鬼才信，”领事冷冷地说，“这些症状我认得。你跟我回去，等好了再说。”
 
----
-
 ===Original===
 “No.”
 
@@ -699,8 +636,6 @@ He lay still.
 古德诺做了个动作，像要把范宁的双手反剪到背后。探长扭身挣脱，一记短促的近身直拳击中古德诺的下颌。那一拳势大力沉。领事仰面栽倒，后脑磕在一根白色的树干上。
 
 他一动不动地躺着。
-
----
 
 ===Original===
 Vanning didn’t look at the motionless body. He turned and began to follow Callahan’s trail. But he wasn’t watching the footprints. Some instinct seemed to guide him.
@@ -719,8 +654,6 @@ Distantly he heard Goodenow’s shout, but ignored it. The consul couldn’t sto
 
 隐隐约约地，他听见古德诺的喊声，但没有理会。领事拦不住他。但领事可能会来试。范宁跑了一阵，脚步轻快，直到金星的荒野把他吞得无影无踪。然后他放慢成步行。稍事歇息本该让他感激不尽，可他停不下来。现在停不下来。……
 
----
-
 ===Original===
 The fog closed in. Silver mist veiled the strange, ghostly forest. Then it was torn away as a gust of wind drove down from the upper air. Above, the clouds twisted in tortured writhings; but Vanning did not look up. Not once did he turn his head. He faced north﻿ ﻿… he plodded north﻿ ﻿… he slogged through mushy, stinking swamp that rose at times to his waist.﻿ ﻿…
 
@@ -737,8 +670,6 @@ In silence the pale forest slipped by in a fantastic procession. Lianas often ma
 恍恍惚惚地，他感觉得到疼。金星那种黏糊糊的软荨麻撕扯着他的衣服和皮肤。蚂蟥叮在腿上，吸饱了血才自行脱落。范宁继续走。他成了一台机器人——一具自动人偶。
 
 苍白的森林默然向后滑退，宛如一场光怪陆离的巡游。藤蔓常常绞成乱糟糟的罗网，范宁要在里面厮挣好几分钟才能脱身。所幸这些藤子没多少韧性，可没过多久，这人已经筋疲力尽，四肢处处作痛。高天之上，云层越积越厚、越变越暗，成了雾锁金星所谓的夜。可树木自己发出磷光。这景象诡异得超乎想象——一个血淋淋、踉踉跄跄的身影，跌跌撞撞地继续向北——
-
----
 
 ===Original===
 North. Ever north. Until overtaxed muscles refused to bear the burden longer, and Vanning collapsed into exhausted unconsciousness.
@@ -757,8 +688,6 @@ Days and nights merged into a fantastic pattern of dull torture. Some distantly 
 
 日日夜夜融成一片光怪陆离、钝刀慢剐似的酷刑。他脑子里有个远远退开、尚存理智的部分在旁观，却帮不上忙。日日夜夜。没有食物。水倒是有的——范宁蹚过浅浅的水洼时，会俯下头去喝那污浊的积水。有一次，他的脚下嘎吱一声，踩上了一副长满绿霉的人骨。在他之前，已经有人走过这条路。……
 
----
-
 ===Original===
 Toward the end, a fleshless, gaunt thing that had once been a man dragged itself laboriously toward a range of mountains that lifted from the swamp toward the north. They extended to left and right as far as he could see, and seemed unscalable. But they were V-shaped, and Vanning headed toward the point of the V﻿—the inner point. The terrible drive within him drove him on relentlessly.
 
@@ -775,8 +704,6 @@ It ended in a sheer cliff of weathered stone. Vanning reeled toward the barrier.
 到了早晨，他又上了路，摇摇晃晃地走进群峰围拢的漏斗。那是光秃秃的岩壁，被亿万年从云头滴淌的水流侵蚀而成。他爬不上去，就算有力气也爬不上去。他只管往前，走进那条越收越窄的山谷。……
 
 山谷尽头，是一面风化的石崖。范宁踉跄着朝那道屏障撞去。他回不了头。北迁热毫不容情地驱赶着他。他必须爬上那面岩壁，否则就是死。而他爬不上去。
-
----
 
 ===Original===
 He fell, rose, and fell again. In the end he crawled. He crawled to the foot of the cliff and dragged himself upright. He fell forward, as though trying to press his body against the towering wall that lifted to the writhing grey clouds﻿—
@@ -799,8 +726,6 @@ The ground dropped from under him. He crashed down on a mound of moulded vegetat
 
 地面在他脚下一空。他轰然砸在一垛发了霉的植物上。
 
----
-
 ===Original===
 Before the shock had passed, the living dead man was moving again. He crawled forward until his way was blocked by a perpendicular wall. Gasping dry-throated sobs, he clawed at the barrier with broken, bleeding fingertips.
 
@@ -817,8 +742,6 @@ Twice again he awoke, each time weaker, and twice again he slept. The fever, hav
 可范宁绕不了。他只能朝一个方向移动。那就是北方。他盲目地在墙上摸索，直到知觉终于弃他而去。……
 
 他又醒了两次，一次比一次虚弱，又两次睡去。热病过了顶峰，迅速消退。
-
----
 
 ===Original===
 At last Vanning awoke, and he was sane. No longer did he feel the relentless urge to turn north. He lay for a little while staring into the blackness, realizing that he was once more in full command of his traitorous body.
@@ -851,8 +774,6 @@ For a time space held its secret. And then the Varra spoke to us, warned us, tol
 
 有一段时间，太空守住了它的秘密。后来，瓦拉（the Varra）对我们开口了，警告我们，告诉我们太空为何成为禁地。
 
----
-
 ===Original===
 The Varra﻿—glowing balls of light that hung in the void, vortices of electromagnetic energy, alive and intelligent. For generations, they said, they had tried to communicate with us. But they could not exist except in airless space, or under specialized conditions. They were not protoplasmic in nature; they were beings of pure energy. But they were intelligent and friendly.
 
@@ -870,8 +791,6 @@ But the Varra they could not touch or harm. The peculiar physical structure of t
 生命的吸血鬼。
 
 可瓦拉，它们既无法触及，也无法伤害。瓦拉独特的物理结构，使它们在冥王星生物面前安然无恙。
-
----
 
 ===Original===
 A World Fleet was sent out to subdue Pluto, against the advice of the Varra. It did not return.
@@ -991,8 +910,6 @@ Captain Brown said, “I can offer you fifty dollars to guide us to the ruined c
 
 布朗船长说：“请你给我们当向导，带我们去那座废城——查恩，我可以付你五十美元。而且，也许，我还能出*一万美元*，请你再替我们干一件小差事。”
 
----
-
 ===Original===
 The shock of that was more effective than cold water had been. Garth jerked back, for the first time looking at his companions. There were two of them—a man and a girl, their neat tropical outfits looking out of a place in this grimy dive. The man was thin and bronzed, looking as though all the moisture had been boiled out of him by hot suns. He was made of tough leather, Garth thought. His face was the most expressionless one Garth had ever seen—pale, shallow eyes, a rattrap mouth, and the general air of a tiger taking it easy.
 
@@ -1064,8 +981,6 @@ Brown stroked his cheek with a calloused thumb. “Suit yourself. Here’s the s
 “别提了，”加思说，“就算在木卫三，人也通常各管各的事——多半如此。”
 
 布朗用长着老茧的拇指摩挲着脸颊。“随你。那么，事情是这样的。这事绝对机密，否则交易就告吹。往后你自会明白为什么。不管怎样——我们要你给我们当向导，进黑森林去。”
-
----
 
 ===Original===
 Garth’s laughter rang harsh and bitter. Brown and the girl watched him with impassive eyes.
@@ -1169,19 +1084,18 @@ Garth said angrily, “Remember what I told you about the Noctoli? The effect of
 “Natural immunity,” Garth said. “Built up over a period of generations. I didn’t have that—then.”
 
 ===Chinese===
+
 “从扎尔诺（the Zarno）那儿学的吗，加思？”
 
 “我不知道！根本就没有证据证明扎尔诺真的存在！”
 
 “要是你钻进黑森林够深的话——”
 
-加思恼怒地说：“还记得我跟你说过的诺克托利花吗？花粉的作用？等我回到这儿的奥尔镇（Oretown）时，我已经失忆了。我——”他迟疑了一下，“我不记得了。黑森林里发生过什么，我从来就没想起来过。”
+加思恼怒地说：“还记得我跟你说过的诺克托利花吗？花粉的作用？等我回到这儿的奥尔镇（Oreport）时，我已经失忆了。我——”他迟疑了一下，“我不记得了。黑森林里发生过什么，我从来就没想起来过。”
 
 “嗯——”布朗又摩挲了一下脸颊，“一个外人从未见过的、野蛮人的失落种族——一个说着古族语言的种族。他们怎么能住在你那些诺克托利花的附近？”
 
 “天然免疫，”加思说，“一代代积累起来的。我那时——还没有。”
-
----
 
 ===Original===
 The girl leaned forward, ignoring Brown. “Mr. Garth,” she said swiftly, “I think I’d better explain a bit more. Shut up, Carver!” She frowned at Brown. “There’ve been too many mysteries. Here’s the setup. I’ve got half of a—a map. It shows the location of something in the Black Forest that’s immensely valuable—the greatest treasure the System’s ever known. I don’t know what it is. The original inscription, in the Ancient’s language, is cryptic as the devil. But the Ancients thought this treasure important enough to be worth hiding in the Black Forest. They set the Zarno to guard it. See?”
@@ -1199,7 +1113,8 @@ Garth grunted. “So what?”
 Garth said, “No cure’s been found yet, then.”
 
 ===Chinese===
-“是这样——我叫葆拉·特伦特（Paula Trent），考古学家。这倒不重要。几个月来，卡弗和我一直在等机会，凑齐一支探险队赶到这儿来。起初我们没钱，等有了钱，政府又不批。他们说我们拿不出证据，黑森林又是无法穿越的。于是我们等。一个月前，我们听说有一艘考察船『猎人号』（the Hunter）要来这儿考察查恩。还是老一套——在废墟里东挖西掘，想弄明白那些机器和机器人是怎么运转的，想从铭文里看出点名堂。想找到治愈银瘟的办法。”
+
+“是这样——我叫葆拉·特伦特（Paula Trent），考古学家。这倒不重要。几个月来，卡弗和我一直在等机会，凑齐一支探险队赶到这儿来。起初我们没钱，等有了钱，政府又不批。他们说我们拿不出证据，黑森林又是无法穿越的。于是我们等。一个月前，我们听说有一艘考察船“猎人号”（the Hunter）要来这儿考察查恩。还是老一套——在废墟里东挖西掘，想弄明白那些机器和机器人是怎么运转的，想从铭文里看出点名堂。想找到治愈银瘟的办法。”
 
 加思说：“这么说，到现在还没找到治法。”
 
@@ -1209,7 +1124,8 @@ Paula shook her head. “No. Since it started on Earth ten years ago, it’s wip
 “Desertion, eh?”
 
 ===Chinese===
-葆拉摇摇头。“没有。自从十年前它在地球上出现以来，已经夺走了二十分之一人口的生命，要是不遏止住，它就会毁掉我们世界上所有的生命。可这都是旧闻了。只是政府正把他们最出色的人派到木卫三来，因为人们知道银瘟曾经在这里存在过、后来被制服了。查恩的铭文证明了这一点。可铭文没说治法是什么，也没留下任何线索。不过——”她把金红色的头发从额前往后一捋，“卡弗和我已经在『猎人号』的船员里安插了自己人。都是些硬朗的好手，会跟我们一起冲进黑森林去。带着装备。”
+
+葆拉摇摇头。“没有。自从十年前它在地球上出现以来，已经夺走了二十分之一人口的生命，要是不遏止住，它就会毁掉我们世界上所有的生命。可这都是旧闻了。只是政府正把他们最出色的人派到木卫三来，因为人们知道银瘟曾经在这里存在过、后来被制服了。查恩的铭文证明了这一点。可铭文没说治法是什么，也没留下任何线索。不过——”她把金红色的头发从额前往后一捋，“卡弗和我已经在“猎人号”的船员里安插了自己人。都是些硬朗的好手，会跟我们一起冲进黑森林去。带着装备。”
 
 “开小差，是吧？”
 
@@ -1221,11 +1137,12 @@ Paula shook her head. “No. Since it started on Earth ten years ago, it’s wip
 “That’s why we want you. You know the Forest, and you know the Ancient Tongue. Guide the Hunter crew to Chahnn. Then, when we give the word—head for the Black Forest with us.”
 
 ===Chinese===
+
 “理论上算是吧。但这是唯一的办法。没人肯听我们的。我们明知——我们明知——古族把他们最珍贵的宝藏藏在了黑森林里。那是什么我们不知道。我们盼着它能解开一堆难题——他们机器靠什么驱动的谜、古族到底出了什么事——诸如此类。”
 
 “飞机用不了，”加思说，“森林里没有地方降落。”
 
-“正因如此我们才要你。你熟森林，又懂古语。领着『猎人号』的船员去查恩。然后，等我们一声令下——跟我们一起奔黑森林去。”
+“正因如此我们才要你。你熟森林，又懂古语。领着“猎人号”的船员去查恩。然后，等我们一声令下——跟我们一起奔黑森林去。”
 
 ===Original===
 Garth said, “On one condition. You can’t go.”
@@ -1244,8 +1161,6 @@ Captain Brown nodded to the girl. “All right, it’s a deal. Sorry, Paula, but
 “男人或许还能闯过去。女人不行。爱要不要，”加思固执地重复。
 
 布朗船长朝姑娘点点头。“行，成交。对不住，葆拉，不过他说得在理。这给你十美元，加思。余下的等到了查恩再结清。我们明天木星升起之时出发。”
-
----
 
 ===Original===
 Garth didn’t answer. After a moment Paula and Brown rose and went out through the mildewed tapestry curtain. Garth didn’t blame them. The Moonflower-Ritz smelled.
@@ -1283,9 +1198,10 @@ He didn’t feel like talking to natives. The Tor towered against the purple sky
 Swaying a little, clutching the bottle, he headed in that direction. He had waited five years for this moment. Now, when at last he might find the answer to the problem that had turned him into a derelict, he was afraid.
 
 ===Chinese===
+
 “*Sfant!*”托洛莫在他朝门口走时冲他身后甩过来一句。听见这个词，加思的脸颊烧得通红——那是句木卫三的脏话，无法翻译；但他没有回头。他踏进泥泞的街道，一股冰冷、浓烈、带着硫磺味的风刺进他的鼻腔。
 
-他环顾四周那一簇塑料搭的原住民棚屋。在『猎人号』到来之前，他一直是奥尔镇上唯一的地球人。如今——
+他环顾四周那一簇塑料搭的原住民棚屋。在“猎人号”到来之前，他一直是奥尔镇上唯一的地球人。如今——
 
 他没心思跟原住民搭话。托尔峰（the Tor）巍然耸立在紫色的天空下，那里有木星的三颗卫星像灯笼一样闪着光。托尔峰脚下，就是加思的窝棚。
 
@@ -1327,8 +1243,6 @@ Moira and Doc Willard.
 
 *该死！*加思一把抓起酒瓶，逃出了屋子。他吃力地沿着通往托尔峰顶的陡峭小径往上爬。身体的劳顿反倒让他好受了些。
 
----
-
 ===Original===
 At the top, he sat down, his back against a rock. Beneath him lay Oretown, yellow-blue lights winking dimly. In a cleared field some distance away was the ovoid shape of the spaceship that had brought Paula and Brown—the Hunter.
 
@@ -1339,7 +1253,8 @@ Six years ago Dr. Jem Willard had come to Ganymede with his intern, Ed Garth. Wi
 An emergency call had come in one night. A native needed an appendectomy. Willard couldn’t fly a plane. He had called on Garth, and Garth had been drunk.
 
 ===Chinese===
-到了山顶，他坐下来，背靠一块岩石。脚下是奥尔镇，黄蓝相间的灯火明明灭灭。在远处一片清理出来的空地上，停着那艘把葆拉和布朗带来的宇宙飞船的卵形身影——『猎人号』。
+
+到了山顶，他坐下来，背靠一块岩石。脚下是奥尔镇，黄蓝相间的灯火明明灭灭。在远处一片清理出来的空地上，停着那艘把葆拉和布朗带来的宇宙飞船的卵形身影——“猎人号”。
 
 往西，越过一片沙质荒漠，便是查恩——一座死城，曾孕育过一种不可思议的先进科学，如今尽已失传，它的子民化为尘土。西北方，在远远的山脊之外，是黑森林，未被探索、神秘莫测、杀机四伏。
 
@@ -1413,8 +1328,6 @@ Now they were hunting him.
 
 如今，是他们在猎捕他。
 
----
-
 ===Original===
 The girl—he had not thought of her for years; he did not want to remember. He had been young when it happened. Of Earth stock, he had during a great Martian drought become godson to an old shaman of Klanvahr, one of the priests who still hoarded scraps of the forgotten knowledge of the past, glorious days of Martian destiny, when bright towers had fingered up triumphantly toward the Eyes of Thar.
 
@@ -1433,8 +1346,6 @@ The girl would not have known him now. He had gone out into the spaceways, and t
 
 如今那姑娘已认不出他了。他闯进了星际航道，岁月改变了他。他依旧削瘦，眼睛依旧幽暗浑浊，如同背阴处的一泓山间湖水，可他变得干练、坚韧、冷硬，一举一动带着食肉猛兽那久经磨砺的危险迅捷——至于道德，丹坦没有值得一提的东西。他犯下的诫命不止十条。在行星之间，在毗邻外层黑暗的遥远世界里，诫命本就不止十条。而丹坦把它们全都践踏了个遍。
 
----
-
 ===Original===
 In the end there was still the dull, sickening hopelessness, part loneliness, part something less definable. Hunted, he came back to Klanvahr, and when he came, men of the Redhelms died. They did not die easily.
 
@@ -1445,15 +1356,14 @@ He paused, flattening himself against an outcrop of rock, and looked back. It wa
 And first, he must regain a little strength. There was no water in his canteen. His throat was dust-dry, and his tongue felt swollen and leathery. Moving his shoulders uneasily, his dark face impassive, Dantan found a pebble and put it in his mouth, though he knew that would not help much. He had not tasted water for—how long? Too long, anyhow.
 
 ===Chinese===
+
 到头来，心里仍是那种隐隐的、令人作呕的绝望，一半是孤独，一半是些更难名状的东西。他遭人追捕，便回到克兰瓦尔；而他一来，红盔族的人就得死。他们死得并不轻松。
 
-可这一回，猎人的是他们，不是他。他们截断了他回到飞行车的路，此刻正像猎犬一样循迹追来。上那一仗，他差点被缴了械。红盔族不会丢失踪迹；世世代代，他们都在火星垂死的冻原上循迹追踪。
+可这一回，猎捕的是他们，不是他。他们截断了他回到飞行车的路，此刻正像猎犬一样循迹追来。上那一仗，他差点被缴了械。红盔族不会丢失踪迹；世世代代，他们都在火星垂死的冻原上循迹追踪。
 
 他停住脚，把身子紧贴在一块凸岩上，回头张望。天很黑；塔尔之眼还没有升起，灿亮的星光在他身后那片混乱的山坡上投下一种惨白的、麻风病似的光——巨石崩裂、独石嶙峋，如峡谷般参差地奔向地平线，那是每一颗衰老收缩的世界都必定要显出的宇宙性残破。他看不见追兵，但他们正在赶来。他们还远远落在后面。可这无关紧要；他必须兜圈子——兜圈子——
 
 而首先，他得恢复一点气力。水壶里一滴水也没有了。他喉咙干得冒烟，舌头又胀又涩，像皮革一样。他不安地耸了耸肩，黝黑的脸没有一丝表情，摸到一枚小石子放进嘴里，虽然他知道这无济于事。他有多久没尝过水的滋味了——多久？反正太久了。
-
----
 
 ===Original===
 Staring around, he took stock of resources. He was alone—what was it the old shaman had once told him? “You are never alone in Klanvahr. The living shadows of the past are all around you. They cannot help, but they watch, and their pride must not be humbled. You are never alone in Klanvahr.”
@@ -1473,8 +1383,6 @@ Well—he knew Klanvahr.
 
 好吧——他熟悉克兰瓦尔。
 
----
-
 ===Original===
 A half mile farther he found the arroyo, not too deep—fifty feet or less, with jagged walls easy to descend. He could hear the trickle of water, though he could not see it, and his thirst became overpowering. But caution made him clamber down the precipice warily. He did not drink till he had reconnoitered and made sure that it was safe.
 
@@ -1488,8 +1396,6 @@ There might be possibilities in this canyon. The stream had only lately been div
 想到这里，丹坦的薄嘴唇不禁一撇。一个被红盔族追杀的人，还谈什么安全？这念头实在够荒唐的。他会死——他必死无疑；但他不打算独自去死。这一回他们也许抓住了他，可这场猎杀不会轻松，也不会没有代价。要是他能找到什么武器，什么埋伏之地——给猎人们设下什么圈套——
 
 这条峡谷里或许有机会。溪水是不久前才改入这条水道的；迹象很明显。丹坦若有所思地溯流而上。他没有玩水中掩踪的把戏；红盔族精明得很，骗不过。不，答案必须另寻。
-
----
 
 ===Original===
 A mile or so farther along he found the reason for the diverted stream. Landslide. Where water had chuckled and rustled along the left-hand branch before, now it took the other route. Dantan followed the dry canyon, finding the going easier now, since Phobos had risen … an Eye of Thar. “The Eyes of the god miss nothing. They move across the world, and nothing can hide from Thar, or from his destiny.”
@@ -1509,8 +1415,6 @@ A curving line broke it. Scraping vigorously, Dantan discovered that this marked
 
 一道弧线截开了它。丹坦用力刮擦，发现那是一扇椭圆形舱门的轮廓，水平放置，还带着某种把手，只是被泥土结结实实地封死在凹槽里。丹坦的嘴唇抿得极薄，眼睛熠熠发亮。一处埋伏——一件对付红盔族的武器——这扇失落的门后无论藏着什么，都值得查探，对一个死定了的人尤其如此。
 
----
-
 ===Original===
 With water from the brook and a sliver of sharp stone, he pried and chiseled until the handle was fairly free from its heavy crust. It was a hook, like a shepherd’s crook, protruding from a small bowl-shaped depression in the door. Dantan tested it. It would not move in any direction. He braced himself, legs straddled, body half doubled, and strained at the hook.
 
@@ -1524,8 +1428,6 @@ Beneath him the door slid down and swung aside, and the darkness below gave plac
 血液冲击着他的眼球后部。太阳穴里嗡嗡擂响，他猛地直起身，以为是红盔族的脚步声。随即他讥诮地咧嘴一笑，重新俯身去拽，这一次，把手动了。
 
 脚下那扇门滑落下去，向旁荡开，下面的黑暗让位给一片柔和的光。他看见一条长长的竖井垂直向下，金属井壁上每隔一段距离便凸出一根短桩，成了一架梯子。井底在三十英尺下方；井径只比一个壮汉的肩宽略宽一点。
-
----
 
 ===Original===
 He stood still for a moment, looking down, his mind almost swimming with wonder and surmise. Old, very old it must be, for the stream had cut its own bed out of the rock whose walls rose above him now. Old—and yet these metal surfaces gleamed as brightly as they must have gleamed on the day they were put together—for what purpose?
@@ -1544,8 +1446,6 @@ He descended.
 下面可能有危险，也可能没有。而身后蜿蜒的峡谷里，危险是确凿无疑的。他伸手上去，略一摸索，把门重新荡回原位。门上有锁，他看出来了，片刻之后便摸清了怎么摆弄它。到目前为止，一切令人满意。只要不被闷死，他暂时躲开了红盔族。这里看不到进气口，可到目前为止他呼吸还算顺畅。等需要发愁的时候再发愁吧。还没等空气稀薄得叫他难受，说不定已有别的更要操心的事了。
 
 他向下走去。
-
----
 
 ===Original===
 At the bottom of the shaft was another door. Its handle yielded with no resistance this time, and Dantan stepped across the threshold into a large, square underground chamber, lit with pale radiance that came from the floor itself, as though light had been poured into the molten metal when it had first been made.
@@ -1573,8 +1473,6 @@ Yet there was something—
 
 然而有什么东西——
 
----
-
 ===Original===
 “*Sanfel*,” a voice said. “*Sanfel. Coth dr’gchang. Sanfel—sthan!*
 
@@ -1592,8 +1490,6 @@ The nape of his neck prickled. Here was something he could not understand, and h
 那是一个女人的声音……一个惯于执掌大权的女人的声音，沉静，却莫名地骄傲，仿佛路西法或莉莉丝的声音会是那样。它说的是一种语言，活在世上的人里，懂得的不到半打。……曾有一个伟大的种族全体都说它；如今只有萨满还记得，而懂它的萨满也寥寥无几。丹坦的教父便是其中之一。而丹坦还记得幼时学会的那些仪式的含混音节，足以听懂这骄傲的、无形体的声音在说什么。
 
 他后颈的汗毛竖了起来。这里有种他无法理解的东西，他不喜欢。像嗅到危险的野兽，他向内收缩，不是蹲伏，而是收拢，仿佛站在那里的是个缩小了的人，蓄势待发，等着下一步。只有他的眼睛没有静止。它们来回扫视这间屋子，搜寻那看不见的说话者——搜寻某件武器，等用得上武器的时刻来临时用。
-
----
 
 ===Original===
 His glance came back to the dark screen above the machine. And the voice said again, in the tongue of ancient Klanvahr:
@@ -1617,8 +1513,6 @@ Out of that blackness the girl’s voice came, after a pause. It was imperious, 
 
 “你不是桑费尔。他在哪儿？你是谁，火星人？”
 
----
-
 ===Original===
 Dantan let himself relax a little. There would be a parley, at any rate. But after that—
 
@@ -1641,8 +1535,6 @@ Words in the familiar, remembered old language came hesitantly to his lips.
 
 “藏得够严实的了，”丹坦冷冷地告诉她。“也许一千年，甚至一万年，谁知道呢。那扇门一直埋在一条溪水底下——”
 
----
-
 ===Original===
 “There is no water there. Sanfel’s home is on a mountain, and his laboratory is built underground.” The voice rang like a bell. “I think you lie. I think you are an enemy—When I heard the signal summoning me, I came swiftly, wondering why Sanfel had delayed so long. I must find him, stranger. I must! If you are no enemy, bring me Sanfel!” This time there was something almost like panic in the voice.
 
@@ -1656,8 +1548,6 @@ He said after a moment, “This place has been buried for a long time. And—no 
 “我要是能，我会的，”丹坦说，“可这里除了我没有别人。”他迟疑着，心想屏幕后那个女人莫非是——疯了？从屏幕之外的某个神秘地方说话，用一种死了一千年的语言，呼唤一个也必已死去多年的人——倘若从这间秘室埋藏的年头判断。
 
 过了片刻他说：“这地方已被埋藏很久了。而且——已经有许多个世纪没有人说克兰瓦尔语了。如果那就是你那位桑费尔的语言——”可这念头他无法想下去。倘若桑费尔说的是克兰瓦尔语，那他必早已死去。而屏幕后的说话者——那个认识桑费尔的人，却用一副年轻、甜美、轻快的嗓音说话，丹坦开始觉得这声音耳熟。……他怀疑，莫非疯的是自己。
-
----
 
 ===Original===
 There was silence from the screen. After many seconds the voice spoke again, sadly and with an undernote of terror.
@@ -1693,8 +1583,6 @@ There was silence from the screen. After many seconds the voice spoke again, sad
 
 “在扎，我们没有行星，也没有太阳。这确实是另一个宇宙。不同到我难以想象你们的世界该是什么样子。”声音沉寂了。
 
----
-
 ===Original===
 And it was a voice he knew. Dantan was nearly sure of that now, and the certainty frightened him. When a man in the Martian desert begins to see or hear impossibilities, he has reason to be frightened. As the silence prolonged itself he began almost to hope that the voice—the implausibly familiar voice—had been only imagination. Hesitantly he said, “Are you still there?” and was a little relieved, after all, to hear her say,
 
@@ -1705,15 +1593,14 @@ And it was a voice he knew. Dantan was nearly sure of that now, and the certaint
 “Push it forward. There is no harm in that, if you are careful. We can see each other—that is all. But do not touch the lever with the ‘door’ symbol on it. Be certain of that.… Wait!” Sudden urgency was in the voice.
 
 ===Chinese===
+
 而那是一个他认识的声音。丹坦此刻几乎可以肯定了，这份确凿令他心惊。一个人在火星沙漠里开始看见或听见不可能的东西，他就有理由害怕。随着沉默延长，他几乎开始希望那声音——那不可能如此耳熟的声音——只是幻觉。他迟疑地说：“你还在吗？”听到她答话，心里竟松了一口气：
 
-“在，我在这儿。我方才在想。……我需要帮助。不顾一切地需要。我想知道——桑费尔的实验室变样了吗？那台机器还在吗？一定还在，否则我现在就不能同你说话。如果其余的东西还能运转，也许还有机会。……听着。”她的声音急切起来。“我或许用得上你。你看见一根杠杆了吗，猩红色的，上面标着克兰维尔语里‘视’的符号？”
+“在，我在这儿。我方才在想。……我需要帮助。不顾一切地需要。我想知道——桑费尔的实验室变样了吗？那台机器还在吗？一定还在，否则我现在就不能同你说话。如果其余的东西还能运转，也许还有机会。……听着。”她的声音急切起来。“我或许用得上你。你看见一根杠杆了吗，猩红色的，上面标着克兰瓦尔语里‘视’的符号？”
 
 “我看见了，”丹坦说。
 
 “把它推上去。那没有危险，只要你小心。我们能看见彼此——仅此而已。但别碰那根标着‘门’的符号的杠杆。千万记住。……等等！”那声音突然急切起来。
-
----
 
 ===Original===
 “Yes?” Dantan had not moved.
@@ -1732,8 +1619,6 @@ Inside the cabinet hung a suit of something like space armor, more flexible and 
 丹坦环顾四周。角落里有一只柜子。他慢慢走过去，眼里满是戒备。他不打算仅因那声音耳熟，就在这里放松警惕。……
 
 柜子里挂着一套像是太空装甲的东西，比他见过的任何一种都更柔韧、更贴身，还配着一顶透明的头盔，透过它看东西似乎有种奇异的扭曲。他小心地穿上那套衣服，把丰厚闪亮的褶层拉上身体，心头怪异地想着：自从上一次有人穿过它，这小屋里的时间已停滞了多久。他把头盔戴好，整个房间看上去都微微变了样。必定是偏光的，他断定，尽管单凭这一点解释不了那显而易见的视觉昏暗与畸变。
-
----
 
 ===Original===
 “All ready,” he said after a moment.
@@ -1757,8 +1642,6 @@ Across the screen above it a blaze of color raged like a sudden shining deluge. 
 
 屏幕上骤然暴起一片狂烈的色彩，像一场突发的闪光洪流。丹坦被炫得暴退一步，抬臂挡住眼睛。
 
----
-
 ===Original===
 When he looked again the colors had cleared. Blinking, he stared—and forgot to look away. For the screen was a window now, with the world of Zha behind it.… And in the center of that window—a girl. He looked once at her, and then closed his eyes. He had felt his heart move, and a nerve jumped in his lean cheek.
 
@@ -1776,8 +1659,6 @@ He knew that this was not possible. Some outrageous trick of vision made the fac
 那姑娘从屏幕上无动于衷地俯视着他。那张熟悉的、挚爱的脸上没有变化，没有认出的神采。那是很久以前，在克兰瓦尔堡垒里，死于红盔族之手的姑娘的脸。……为了她，这些年来他一直在猎杀红盔族，历尽凶险。为了她，他走上了星际航道，过上了法外之徒的生活。从某种意义上说，也正是为了她，红盔族此刻才在他头顶的峡谷里追捕他。可在这屏幕里，她不认识他。
 
 他知道这是不可能的。是某种荒谬的视觉把戏，使这个来自另一个宇宙的女人的脸和纤细身形，恰似他记忆中那个女人的翻版。但他知道这必是错觉，因为在扎那样迥异的世界里，根本不可能有人类存在，更不可能有一张与他记忆中的姑娘一模一样的脸。
-
----
 
 ===Original===
 Aside from the girl herself, there was nothing to see. The screen was blank, except for vague shapes—outlines—The helmet, he thought, filtered out more than light. He sensed, somehow, that beyond her stretched the world of Zha, but he could see nothing except the shifting, ever-changing colors of the background.
@@ -1804,8 +1685,6 @@ Dantan’s laugh was harsh with jealousy of that unknown and long-dead Martian.
 “帮助，”奎安娜说，“一件武器。桑费尔答应过我一件武器。他正拼命赶制，冒着极大的风险……如今时间却把他吞吃了——那在你们世界和我的世界之间流速悬殊的、古怪而任性的时间。对我来说那只是昨天——而我仍然需要那件武器。”
 
 丹坦笑了一声，笑声里带着对那个素不相识、早已死去的火星人的醋意，刺耳难听。
-
----
 
 ===Original===
 “Then I’m the wrong man,” he said roughly. “I’ve no weapon. I’ve men tracking me down to kill me, now.”
@@ -1845,8 +1724,6 @@ Dantan gave her a keen, inquiring look. Did she mean—herself? That same face a
 
 “我记得，”丹坦简短地说。
 
----
-
 ===Original===
 “My world,” she went on, oblivious to the turmoil in his mind, “my world is too different to offer you any shelter, though I suppose you could enter it for a little while, in that protective armor that Sanfel made. But not to stay. We spring from soil too alien to one another’s worlds.… Even this communication is not easy. And there is no safety here in Zha either, now. Now that Sanfel has failed me.”
 
@@ -1884,8 +1761,6 @@ He described the weapons of his day. But Quiana’s smile was a little scornful 
 他描述了他那个时代的武器。可他讲完时，奎安娜的微笑带着几分轻蔑。
 
 “我们扎人早已越过了使用投射武器的阶段——即便是子弹或射线那样的投射物。它们也伤不到我的敌人。不，我们能以无需——无需光束或炸药的方式毁灭。不，丹坦，你说话用的是你自己宇宙的思路。我们没有共同的基础。时间的涡流在我和桑费尔之间打了个旋，可惜，可它偏偏打了旋，如今我孤立无援。敌人很快就要扑到我了。很快。”
-
----
 
 ===Original===
 She let her shoulders sag and resignation dimmed the remembered vividness of her face. Dantan looked up at her grimly, muscles riding his set jaw. It was almost intolerable, this facing her again in need, and again helpless, and himself without power to aid. It had been bad enough that first time, to learn long afterward that she had died at enemy hands while he was too far away to protect her. But to see it all take place again before his very eyes!
@@ -1925,8 +1800,6 @@ She let her shoulders sag and resignation dimmed the remembered vividness of her
 
 “你碰不了他。即便现在也有危险。我听到信号时，他就在近旁。这里是他的地界。当我听见钟声，以为桑费尔带着给我的武器回来了，我冒着天大的风险赶到这里。”她的声音低了下去；一种疏离的神情把她的眼睛从他面前遮住了。
 
----
-
 ===Original===
 After a long silence she said, “The Enemy is coming. Turn off the screen, Dantan. And goodbye.”
 
@@ -1949,8 +1822,6 @@ The Enemy came forward.
 
 敌人走上前来。
 
----
-
 ===Original===
 It was huge and scaled and terrible, human, but not a human; tailed, but no beast; intelligent, but diabolic. He never saw it too clearly, and he was grateful to his helmet for that. The polarized glass seemed to translate a little, as well as to blot out. He felt sure that this creature which he saw—or almost saw—did not look precisely as it seemed to him upon the screen. Yet it was easy to believe that such a being had sprung from the alien soil of Zha. There was nothing remotely like it on any of the worlds he knew. And it was hateful. Every line of it made his hackles bristle.
 
@@ -1960,8 +1831,6 @@ It carried a coil of brightly colored tubing slung over one grotesque shoulder, 
 它巨大、披鳞、可怖，像人，却不是人；有尾，却不是兽；有智能，却邪恶如魔。他始终没能把它看得真切，为此他感激他的头盔。那偏光玻璃似乎不仅遮蔽，还略作转译。他确信，他看见的——或者说几乎看见的——这个生物，在屏幕上呈现的样子并不就是它真实的模样。然而，相信这样一个存在发源于扎的异质土壤，是很容易的。他知道的任何世界里，都没有稍微与之相似的东西。而且它可憎。它的每一根线条都令他毛发倒竖。
 
 它一侧畸怪的肩膀上扛着一卷色彩鲜亮的管子，那颗怪异的头颅左右摆动着，一步步踏进屏幕，像一件奇特而可怕的机械玩具。它不发出一点声音，它行进的样子单是那份无休无止的单调，便令人胆寒。
-
----
 
 ===Original===
 Abruptly it paused. He thought it had sensed the girl’s presence, somewhere in hiding. It reached for the coil of tubing with one malformed—hand?
@@ -1993,8 +1862,6 @@ And out of the swirling clouds he saw Quiana break, despair upon her face, her s
 
 接着他看见奎安娜从翻卷的云雾中冲出，一脸绝望，轻薄的衣服在身后飘飞。敌人紧随其后。它已把肩上扛的管子卸下，当它举起那件武器时，奎安娜拼死向旁一闪。随即，一串盲目的闪电从那卷管子里狂暴地喷薄而出。
 
----
-
 ===Original===
 Shattering the patternless obscurity, the blaze of its color burst out, catching Quiana in a cone of expanding, shifting brilliance. And the despair in her eyes was suddenly more than Dantan could endure.
 
@@ -2012,8 +1879,6 @@ It was tangible light. It flung him back with a piledriver punch that knocked th
 他冲过那扇门，脚下是一种绵软而有弹性的物质，他从未在任何地面上踩过这样的东西。他几乎无暇分辨。他挥拳向前扑去，双拳紧握，准备把徒劳的打击砸进敌人那副怪异的面具。它像塔楼一样在他头顶隐现，庞大骇人，隔着头盔的庇护几乎看不清楚——随即，锥形光的炫芒罩住了他。
 
 那是有实体的光。它以打桩机般的一击把他掼了回去，把他肺里的空气砸了个精光。而这一击既是肉体的，也是精神的。丹坦震颤着、踉跄着，闭上眼睛奋力向前，仿佛顶着一股强劲到无法久撑的稳定水流。他感到奎安娜就在身旁，困在同一条可怕的激流里。而在光的源头之外，敌人以一副森然、非人的剪影直立而起。
-
----
 
 ===Original===
 He never saw Quiana’s world. The light was too blinding. And yet, in a subtle sense, it was not blinding to the eyes, but to the mind. Nor was it light, Dantan thought, with some sane part of his mind. Too late he remembered Quiana’s warning that the world of Zha was not Mars or Earth, that in Zha even light was different.
@@ -2037,8 +1902,6 @@ And nothing else existed—only the light that was not light, but blasphemy.
 
 别的一切都不复存在——只有那不是光的光，那是一种渎神之物。
 
----
-
 ===Original===
 Then it began to ebb … faded … grew lesser and lesser, until—Beside him he could see Quiana now. She was no longer stumbling in the cone of light, no longer shuddering and wavering in its violence, but standing erect and facing the Enemy, and from her eyes—something—poured.
 
@@ -2052,8 +1915,6 @@ And covered him up with its blanketing immensity.
 光锥稳定地衰减下去。但它那闪亮发光的污秽仍在穿过丹坦奔流。他感到自己在衰弱，感官在消退，而黑暗恐怖的潮水正漫过他的头脑。
 
 并以它那铺天盖地的浩大，把他整个覆盖了。
-
----
 
 ===Original===
 He was back in the laboratory, leaning against the wall and breathing in deep, shuddering draughts. He did not remember stumbling through the Door again, but he was no longer in Zha. Quiana stood beside him, here upon the Martian soil of the laboratory. She was watching him with a strange, quizzical look in her eyes as he slowly fought back to normal, his heart quieting by degrees, his breath becoming evener. He felt drained, exhausted, his emotions cleansed and purified as though by baths of flame.
@@ -2069,19 +1930,18 @@ Presently he reached for the clasp that fastened his clumsy armor. Quiana put ou
 “You’re safe now,” Dantan said, with no expression in voice or face.
 
 ===Chinese===
+
 他已回到实验室里，靠着墙，一阵阵地深深抽气发颤。他不记得自己是怎么重新跌撞着穿过那扇门的，但他已不在扎了。奎安娜站在他身旁，站在这实验室的火星土地上。他慢慢缓回常态，心搏渐渐平复，呼吸渐趋匀停，她则用一种奇异的、打量的眼光望着他。他感到被掏空了，精疲力竭，情感却像经火焰洗浴过一般，涤净了，纯化了。
 
 过了一会儿，他伸手去够那扣住笨重装甲的搭扣。奎安娜迅速伸手拦住，摇了摇头。
 
-“不行，”她说，随后又不说话，久久地盯着他。最后她开口：“我原本不知道——我不认为这事做得到。我族中的另一个——可以。可你，从火星来的——我绝不会相信你能和敌对抗上一时半刻，哪怕穿着你的装甲。”
+“不行，”她说，随后又不说话，久久地盯着他。最后她开口：“我原本不知道——我不认为这事做得到。我族中的另一个——可以。可你，从火星来的——我绝不会相信你能和敌人对抗上一时半刻，哪怕穿着你的装甲。”
 
 “我是从地球来的，不是火星。我也没撑多久。”
 
 “够久了。”她淡淡一笑。“现在你明白发生什么了吧？我们扎人不用武器也能毁灭，只凭我们身体里固有的力量。像敌人那样的族类也有少许这种力量，但他们需要机械装置来放大它。所以当你牵制住敌人的注意、迫使他分散攻击——压在我身上的力量便减轻了，我就能消灭他。可我原本绝不会相信这是可能的。”
 
 “你现在安全了，”丹坦说，声音和脸上都无一丝表情。
-
----
 
 ===Original===
 “Yes. I can return.”
@@ -2141,8 +2001,6 @@ Quiana looked away, her eyes troubled. As Dantan moved to slip off his helmet he
 
 “为什么？”
 
----
-
 ===Original===
 For answer she rose, beckoning for him to follow. She stepped across the threshold into the shaft and swiftly began to climb the pegs toward the surface and the hammering of the Redhelms up above. Dantan, at her gesture, followed.
 
@@ -2160,8 +2018,6 @@ It slipped down and swung aside.
 “我们属于两个截然不同的世界。看着——但要当心。”说完她按动了锁着那扇椭圆门的机关。
 
 门滑落下去，向旁荡开。
-
----
 
 ===Original===
 Dantan caught one swift glimpse of Redhelm heads dodging back to safety. They did not know, of course, that he was unarmed. He reached up desperately, trying to pull Quiana back but she slipped aside and sprang lightly out of the shaft into the cool gray light of the Martian morning.
@@ -2181,8 +2037,6 @@ She did not stir, even when the last man had stiffened into rigid immobility. Th
 
 “这就是你必须穿装甲的原因，”她温和地告诉他。“我们属于不同的世界，你和我。”
 
----
-
 ===Original===
 He took her in his arms—and the soft resilience of her was lost against the stiffness of the protective suit. He would never even know how her body felt, because of the armor between them.… He could not even kiss her—again. He had taken his last kiss of the mouth so like Quiana’s mouth, long years ago, and he would never kiss it again. The barrier was too high between them.
 
@@ -2195,7 +2049,8 @@ She looked up at him with troubled eyes, shaking her head, regret in her voice.
 He stared down at her, his brain spinning, almost afraid to hear what she would say next. He did not want to hear. But her voice went on inexorably.
 
 ===Chinese===
-他把她搂进怀里——而她身体的柔软弹性，隔着防护服的僵硬，全然失去了。他将永远无法知道她的身体是什么触感，因为他们之间隔着装甲。……他甚至不能吻她——再一次。多年以前，他已经吻过那张和奎安娜的嘴如此相像的嘴，那最后一吻，而它他再也吻不到了。横在他们之间的屏障太高了。
+
+他把她搂进怀里——而她身体的柔软弹性，隔着防护服的僵硬，全然失去了。他将永远无法知道她的身体是什么触感，因为他们之间隔着装甲。……他甚至不能吻她——再一次。多年以前，他已经吻过那张和奎安娜的嘴如此相像的嘴，那最后一吻，而他再也吻不到它了。横在他们之间的屏障太高了。
 
 “你不能回去，”他声音粗粝、发颤地对她说。“我们*就是*同一个世界的人，无论——无论怎样——你对我不是陌生人，奎安娜！”
 
@@ -2204,8 +2059,6 @@ He stared down at her, his brain spinning, almost afraid to hear what she would 
 “你以为我不知道你为什么为我而战吗，丹坦？”她声音清朗地问。“你可曾停下来想过，桑费尔为什么也肯为我冒那么大的险？”
 
 他低头瞪视着她，脑中天旋地转，几乎不敢听她接下来要说什么。他不想听。可她的声音无情地说了下去。
-
----
 
 ===Original===
 “I cheated you, Dantan. I cheated Sanfel yesterday—a thousand years ago. My need was very great, you see—and our ways are not yours. I knew that no man would fight for a stranger as I needed a man to fight for me.”
@@ -2224,8 +2077,6 @@ She whirled out of his grasp with sudden vehemence, turning her face away so tha
 “我无从知道你眼中的我是什么样子，丹坦，”她无情地说。“我也不知道桑费尔眼中的我。对你们每一个人——因为我需要你们的帮助——我穿上了你们最亏欠援助的那种形象。为此我能深深探入你们的头脑——为你们的眼睛塑出一具记忆中的身体。我本来的形状——是另一回事。你永远不会知道它。”她叹了口气。“你是个勇敢的人，丹坦。比我曾梦想过的任何一个外邦人更勇敢、更强壮。我多希望——我不知道——哦，让我走！让我走！”
 
 她猛然挣脱他的手，转过脸去，不让他看见她的眼睛。她不再看他一眼，俯身探进竖井，够到最上层的短桩，转眼便消失了。
-
----
 
 ===Original===
 Dantan stood there, waiting. Presently he heard the muffled humming of a muted bell, as though sounding from another world. Then he knew that there was no one in the ancient laboratory beneath his feet.
@@ -2263,8 +2114,6 @@ A squat yellow figure, huge-eyed, inhuman, loomed in his path—one of the swamp
 
 一个矮墩墩的黄色身影拦在他面前——大眼睛，非人的形貌——那是金星南方沼泽族的一个。男人朝那东西狂乱地挥出一拳，拳头却打了个空。它消失了。可它身后又立起一个独腿的巨人，一个火星人，正扯着红土诸族那种豪放如狂风的嗓门大笑。男人一闪，一个趔趄，重重摔在地上。他听见啪嗒啪嗒的脚步声逼近，怀着可怕到近乎疯狂的意志想爬起来。他起不来。
 
----
-
 ===Original===
 The Martian crept toward him—but it was no longer a Martian. An Earthman, with the face of some obscene devil, came forward with a sidling, slow motion. Horns sprouted from the low forehead. The teeth were fangs. As the creature came nearer, it raised its hands—twisted, gnarled talons—and slid them about the man’s throat.
 
@@ -2283,8 +2132,6 @@ Very faintly, from infinite distances, he heard a voice … two voices. Inhuman.
 
 极轻极轻地，从无限遥远之处，他听见一个声音……两个声音。非人的。异星的——然而带着一种性命攸关的急切暖意，撼动了他内心深处的什么。
 
----
-
 ===Original===
 “*He has passed our testing.*”
 
@@ -2301,21 +2148,20 @@ Then a stronger, more powerful voice—answering.
 “*But he fights the gods. The only gods men know in these evil days*—”
 
 ===Chinese===
-「*他通过了我们的考验。*」
+
+“*他通过了我们的考验。*”
 
 随后，一个更强健、更有力的声音——在应答。
 
-「*旁人也通过过我们的考验——可埃西尔神族（the Aesir）杀了他们。*」
+“*旁人也通过过我们的考验——可埃西尔神族（the Aesir）杀了他们。*”
 
-「*没有别的路了。在这个人身上我觉出了一点——些微不同的东西。他会恨——他恨过。*」
+“*没有别的路了。在这个人身上我觉出了一点——些微不同的东西。他会恨——他恨过。*”
 
-「*光有恨是不够的*——」那个更深沉的声音说，「*即便有我们相助。况且时间无多。现在就把他的记忆剥去，免得那些记忆拖累他*——」
+“*光有恨是不够的*——”那个更深沉的声音说，“*即便有我们相助。况且时间无多。现在就把他的记忆剥去，免得那些记忆拖累他*——”
 
-「*愿诸神与他并肩作战。*」
+“*愿诸神与他并肩作战。*”
 
-「*可他要与诸神作战。这邪恶年代里人们所知的唯一的神*——」
-
----
+“*可他要与诸神作战。这邪恶年代里人们所知的唯一的神*——”
 
 ===Original===
 The man awakened.
@@ -2334,8 +2180,6 @@ He didn’t know. The jolting impact of that realization struck him violently. H
 出了什么事？
 
 他不知道。这一认知如颠簸的撞击，猛地打在他身上。他感到一阵短暂的、失向的恐慌。这是哪儿——？
-
----
 
 ===Original===
 I’m Derek Stuart, he thought. At least it isn’t complete amnesia. I know who I am. But not where I am.
@@ -2363,8 +2207,6 @@ The message rippled along his nerves into his brain. Stuart reacted instantly. H
 
 这一讯息顺着神经涟漪般涌入他的大脑。斯图尔特当即作出反应。他坚韧强健的身体一拧、一翻，随即半蹲而起，一只手闪电般探向腰带，双眼搜索着四周森林那空寂的沉静。没有声音，没有动静。
 
----
-
 ===Original===
 Sweat stood on Stuart’s forehead, and he brushed it away impatiently. His deeply-tanned face set into harsh lines of curiously hopeless desperation. There was no blaster gun at his belt; that didn’t matter. Guns couldn’t help him now—on Asgard.
 
@@ -2379,8 +2221,6 @@ No spaceships left Asgard, except the sleek black cruisers manned by the priests
 
 没有一艘宇宙飞船离开阿斯加德，除了那些由埃西尔神族祭司驾驶的流线型黑色巡洋舰。*从没有人从阿斯加德回来过。*
 
----
-
 ===Original===
 Stuart grinned mirthlessly. He’d learned a lesson, though he’d never profit by it now. Always before he’d been confident of his ability to outdrink anyone of his own weight and size. And certainly that slight, tired-eyed man at the Singing Star, in New Boston, should have passed out long before Stuart—under normal circumstances.
 
@@ -2389,13 +2229,12 @@ So the circumstances hadn’t been quite normal. It was a frame. A beautiful, ai
 He shivered a little and looked up warily. There were legends, of course. The Watchers who patrolled the asteroid ceaselessly—robots, men said. They served the Aesir. As, in a way, all men served the Aesir.
 
 ===Chinese===
-斯图尔特咧嘴一笑，笑里没有一丝欢意。他得到了一个教训，虽然再也没机会从中受益了。在此之前，他一向自信拼酒能放倒任何与他体重身形相仿的人。而新波士顿（New Boston）那家「歌唱之星」（the Singing Star）酒吧里那个瘦削的、眼带倦意的男人，按理早该比斯图尔特先醉倒——在正常情况下。
+
+斯图尔特咧嘴一笑，笑里没有一丝欢意。他得到了一个教训，虽然再也没机会从中受益了。在此之前，他一向自信拼酒能放倒任何与他体重身形相仿的人。而新波士顿（New Boston）那家“歌唱之星”（the Singing Star）酒吧里那个瘦削的、眼带倦意的男人，按理早该比斯图尔特先醉倒——在正常情况下。
 
 可见当时的情况并不怎么正常。那是个圈套。一个漂亮、严丝合缝的圈套，因为他永远不会回来嚷嚷泄底。没有人从阿斯加德回来过。
 
 他微微打了个寒噤，警觉地抬头张望。传说当然是有的。守望者（the Watchers）永不停歇地巡逻着这颗小行星——据说，是机器人。他们为埃西尔神族效命。而在某种意义上，所有人都为埃西尔神族效命。
-
----
 
 ===Original===
 No sound. No movement. Only the sullen crimson light beating down ominously from that dark sky.
@@ -2405,13 +2244,12 @@ Stuart took stock of his clothing. Regular leatheroid spaceman’s rig; they’d
 The hell with it. He was on Asgard. And that meant—something rather more unpleasant than death, if the legends were to be believed. A very suitable climax to an unorthodox life, in this era when obedience and law enforcement were the rigid rule.
 
 ===Chinese===
+
 没有声音。没有动静。唯有那阴沉的猩红光芒，从幽暗的天空不祥地压下来。
 
 斯图尔特清点了一下自己的衣着。规规矩矩的人造革太空人装束；这倒给他留下了。不管*他们*是谁。跟那个倦眼男人喝到第五杯之后发生的事，他一概记不得了。只依稀有一点极淡的印象：在什么地方奔跑——看见些不愉快的东西——还听见两个离奇得不真实的声音。可他一想凝神抓住，那些记忆便溜走、消散了。
 
-管它去死。他已经落在了阿斯加德上。而这就意味着——倘若传说可信——某种比死相当不愉快得多的下场。在这个服从与执法乃铁律的年代，这倒是一个不循正道之人一生再合适不过的结局。
-
----
+管它去死。他已经落在了阿斯加德上。而这就意味着——倘若传说可信——某种比死难受得多的下场。在这个服从与执法乃铁律的年代，这倒是一个不循正道之人一生再合适不过的结局。
 
 ===Original===
 Stuart picked up a heavy branch that might serve as a club. Then, shrugging, he turned westward, striking at random through the forest. No use waiting here till the Watchers came. At least—he could fight, as he had always fought as far back as he could remember.
@@ -2426,8 +2264,6 @@ The Aesir. The inhuman, cryptic beings who—if legend were true—once had been
 如今已没多少斗士的容身之地了。在埃西尔神族治下没有。国族、国王、总统倒都还有，但全是提线木偶，从不敢违抗任何来自那颗悬在火星轨道外、笼罩在迷雾中的小行星的敕令——那颗统御太阳系千年之久的微小的人造世界。
 
 埃西尔神族。那些非人的、隐秘莫测的存在——倘若传说不假——曾经是人。斯图尔特皱起眉，竭力回想。
-
----
 
 ===Original===
 An—an entropic accelerator, that was it. A device, a method that speeded up evolution tremendously. That had been the start of the tyranny. A machine that could accelerate a man’s evolution by a million years—
@@ -2446,8 +2282,6 @@ Hell, why not? He had nothing to lose now. From the moment he had touched Asgard
 也许那个倦眼男人就是个埃西尔神族祭司，专事搜罗祭品。旁人肯定谁也不敢把飞船降落在阿斯加德上。斯图尔特继续赶路，搜索着空荡的天空，此刻，一种古怪的、无由来的亢奋在他心里滋长起来。至少，死之前，他能见识见识埃西尔神族是什么模样。那见识多半不会愉快，但总有点快意。而倘若他觉得有机会一记铁拳砸进某个埃西尔神族祭司的脸——甚或——那就更有快意了。
 
 见鬼，为什么不能？如今他已一无所有可输。从踏上阿斯加德土地的那一刻起，他反正已经万劫不复。但有一点斯图尔特确信不疑：他不会像只无助的绵羊似地被牵去挨刀。他绝不会不作一场搏斗就死在他们手里。
-
----
 
 ===Original===
 The forest thinned before him. There was a flicker of swift motion far ahead. Stuart froze, his grip tightening on the cudgel, his eyes searching.
@@ -2471,8 +2305,6 @@ And as the thing poised, a horrible, half-human hesitancy in its stillness, a de
 
 那东西悬停着，静止中带着一种可怖的、近乎人性的迟疑，这时，一声深沉的嗡鸣从它的星心响起。
 
----
-
 ===Original===
 Star-points shook and quivered to the sound. Again it came—deeper, more menacing.
 
@@ -2486,8 +2318,6 @@ Was this one of the—Watchers? Was this one of them?
 是在质问！
 
 这就是——守望者之一？这就是他们中的一个？
-
----
 
 ===Original===
 Abruptly its hesitancy vanished; it swept down upon Stuart. Instinctively he swung his cudgel in a smashing blow that sent him reeling forward—for there was no resistance. The star-creature was as intangible as air.
@@ -2507,8 +2337,6 @@ The humming rose again—ominously triumphant.
 
 嗡鸣再度升高——带着不祥的得意。
 
----
-
 ===Original===
 Cursing, Stuart staggered forward. The star-cloak stayed. He tried to grip it somewhere, to wrench it free, but he could not. The thousands of tiny eyes raced past him, glittering with alien ecstasy, shining brighter and ever brighter as they fed.
 
@@ -2527,8 +2355,6 @@ The heart of the Watcher. Crush the heart!
 
 守望者的心。捏碎那颗心！
 
----
-
 ===Original===
 The words crashed like deep thunder in his brain. Had someone spoken them—? No … for, with the command, had come a message as well. As though a thought had spoken within his mind, a telepathic warning from—where?
 
@@ -2546,8 +2372,6 @@ The humming rose to a shrill scream … frightened … warning.
 他伸手……那核心倏地闪开……他凭着两条冻得半僵的腿踉跄前扑，感到脚下一块石头翻了。他扑倒的同时，一只手攥住了什么温热而活着的东西，它在他掌心里疯狂地搏动。
 
 嗡鸣拔高成一声尖啸……惊惶……警告。
-
----
 
 ===Original===
 Stuart tightened his grip. He lay motionless, his eyes closed. But all around him he could feel the icy tendrils of the star-thing lashing at him, drinking his human warmth, probing with avid fingers at his brain.
@@ -2571,8 +2395,6 @@ In Stuart’s hand was—nothing.
 
 斯图尔特手心里——空无一物。
 
----
-
 ===Original===
 He opened his eyes. The dazzling glitter of star-points had vanished. Only the forest, with its purple shadows, lay empty and silent around him.
 
@@ -2591,8 +2413,6 @@ What voice had spoken in his brain? There had been an odd, impossible familiarit
 
 是什么声音在他脑中说话？此刻回想起来，那个——那个心智的声音，带着一种古怪的、不该有的熟稔。在什么地方，他听过它，感知过它。
 
----
-
 ===Original===
 That gap in his memory—
 
@@ -2610,8 +2430,6 @@ It was impossible. It was dangerous. But—certainly—no more dangerous than su
 他迟疑地迈出一步——又一步。每一步，都有一股古怪的、无由来的信心灌进他身体。仿佛他心智中某道壁垒坍塌了，放一股骄傲抗争的奇异洪流奔涌而入。
 
 这不可能。这很危险。但——无疑——总不比俯首帖耳守在阿斯加德、等下一个守望者来毁灭他更危险。倘若传说可信，这地方还有比星光守望者更可怕的东西。
-
----
 
 ===Original===
 He went on, the curious tide of defiance rising higher and ever higher in his blood. It was a strangely intoxicating sense of—of pure, crazy self-confidence such as no man should rightfully have felt on this haunted asteroid.
@@ -2651,8 +2469,6 @@ Under apomorphine, Gregson subsided. After a few days he would be at the bottom 
 
 阿扑吗啡（apomorphine）作用下，格雷格森安静了下来。再过几天，他便会沉到精神曲线的谷底，沉默、一动不动、对一切漠然。那时，至少在一段时日里，什么也无法再唤醒他。
 
----
-
 ===Original===
 Dr. Robert Bruno, Chief of Staff, waited till the nurse had gone out with the no longer sterile hypodermic. Then he nodded at the orderly.
 
@@ -2691,8 +2507,6 @@ Morrissey didn’t answer. Bruno laughed a little.
 
 “什么事让你不安，肯（Ken）？”
 
----
-
 ===Original===
 “It’s the word experiment,” Morrissey said.
 
@@ -2726,8 +2540,6 @@ They stepped into the elevator.
 “进来。”布鲁诺领着路，从电梯走进一间检查室。“我要做最后一次体检。量量我的血压。”他脱下白大褂，利落地把橡胶气囊缠到手臂上。
 
 “我把全部情况都对格雷格森的妻子讲清楚了。”布鲁诺接着说，莫里西正捏着气球。“她签了授权书。她知道这是治愈格雷格森的唯一机会。毕竟，肯，这人疯了已经七年了。脑退化已经开始出现了。”
-
----
 
 ===Original===
 “Cellular, you mean? Um‑m. I’m not worried about that. Blood-pressure okay. Heart﻿—”
@@ -2763,8 +2575,6 @@ Bruno chuckled. “Witchcraft, Ken﻿—pure witchcraft! The germ theory of psyc
 
 “经验主义！”
 
----
-
 ===Original===
 “Compare not the brain, but the mind itself, to a uranium pile,” Bruno said. “The potentialities for atomic explosion are in the mind because you can’t make a high-specialized colloid for thinking without approaching the danger level. It’s the price humans pay for being *Homo sapiens*. In a uranium pile you’ve got boron-steel bars as dampers, to absorb the neutrons before they can get out of control. In the mind, those dampers are purely psychic, naturally﻿—but they’re what keep a man sane.”
 
@@ -2790,8 +2600,6 @@ Morrissey grimaced and followed the Chief of Staff out.
 “思想是什么？”布鲁诺问。
 
 莫里西做了个苦脸，跟着科主任走了出去。
-
----
 
 ===Original===
 “You can chart a thought on the encephalograph﻿—” he said stubbornly.
@@ -2822,8 +2630,6 @@ Morrissey’s shoulders slumped. Bruno smiled slightly and opened the door. His 
 “当然想过，”布鲁诺说，“不然你以为我干吗一直在对自己做那么详尽的心理测试？我的定向力完全正常，我正常得脑子里一定塞满了硼阻尼。”他在自己办公室门前停了停。“芭芭拉（Barbara）来了。我在手术室等你。”
 
 莫里西的肩膀耷拉下来。布鲁诺微微一笑，推开门。他的妻子正坐在一张皮沙发上，漫不经心地翻着一本精神病学评论刊物。
-
----
 
 ===Original===
 “Studying?” Bruno said. “Want a job as a nurse?”
@@ -2863,8 +2669,6 @@ Now﻿—the experiment.﻿ ﻿…
 
 现在——实验。……
 
----
-
 ===Original===
 Surgery Three had some new equipment for the experiment. Bruno’s collaborator, Andrew Parsons, the atomic physicist, was there, small and untidy, with a scowling, wrinkled face that looked incongruous under the surgeon’s cap. There was to be no real surgery; trepanning wasn’t necessary, but aseptic precautions were taken as a matter of course.
 
@@ -2878,8 +2682,6 @@ Ferguson and Dale, two other doctors, were present. At worst quick cerebral surg
 麻醉师和另外两名护士严阵以待，莫里西穿着白大褂，似乎已忘却了自己的忧虑，沉静下来，恢复了他平日那份从容的干练。格雷格森躺在其中一张手术台上，已做好术前准备，陷于昏迷。静脉麻醉稍后将为格雷格森体内的阿扑吗啡作补充——同样，也将施用于布鲁诺本人。
 
 弗格森（Ferguson）和戴尔（Dale），另外两名医生，也在场。最坏的情况下，万一出了大岔子，或许需要紧急的脑部手术。但不会出岔子的，布鲁诺想。绝不可能出岔子。
-
----
 
 ===Original===
 He glanced at the sleek, shining machines, with their attachments and registering dials. Not medical equipment, of course. They were in Parsons’ line; he had planned and built them. But the idea had been Bruno’s to begin with, and Bruno’s psychiatric knowledge had complemented Parsons’ technology. Two branches of science had met, and the result would be﻿—a specific for insanity.
@@ -2915,8 +2717,6 @@ He felt the sting of the needle. Automatically he began counting. One. Two. Thre
 
 他感到针尖的一刺。他不由自主地开始计数。一。二。三。……
 
----
-
 ===Original===
 He opened his eyes. The face of Morrissey, intent and abstracted, hung over him. Beyond Morrissey was the bright ceiling fluorescent, glaring down with a brilliance that made Bruno blink. His arm stung slightly but otherwise there were no after effects.
 
@@ -2942,8 +2742,6 @@ Down and down, faster and faster, with the white walls fading to gray and to bla
 他令人目眩地急速坠下去。白色的墙壁向上掠过他身旁。莫里西的脸退到极高远处，缩成一个闪亮的点。他愈坠愈暗。狂风尖啸，还有一种缓慢而逐渐增强的轰鸣，仿佛从这巨怪般的深渊之底激荡而起的回声。
 
 向下，再向下，愈来愈快，白色的墙褪成灰色，又褪成黑色，直到他什么都看不见，直到他被那轰响的回声震得失聪。
-
----
 
 ===Original===
 Visibility returned. Everything was out of focus. He blinked, swallowed, and made out the rectangular shape of a bedside screen. There was something else, white and irregular.
@@ -2999,8 +2797,6 @@ Morrissey laughed. “Don’t tell me you weren’t sure!”
 
 “当然。”
 
----
-
 ===Original===
 The physicist must have been near the door, for he appeared almost instantly.
 
@@ -3030,8 +2826,6 @@ Bruno lay back on his pillow.
 布鲁诺靠回枕头上。
 
 “我明天就能下床走动，”他说，“到时我要给格雷格森做几项检查。眼下嘛，我要放松一下——换换口味。这地方有一样好处：这里的常规流程无懈可击，你想的话，尽可以把自己彻底解开手，让自己歇着。靠得住的班底。”
-
----
 
 ===Original===
 The Venetian blind clattered in the wind. Parsons grunted and went toward it, taking hold of the cord.
@@ -3099,8 +2893,6 @@ The bed fell. It spilled Bruno out. He saw the oblong of the window opening like
 
 床坠落下去。它把布鲁诺抛了出来。他看见那长方形的窗洞像一张嘴似地张开，要吞下他。他一头栽了进去，栽进彻底的黑暗，栽进一个回声轰响、雷声怒吼的黑夜与雷霆的地狱。……
 
----
-
 ===Original===
 “Oh, good heavens!” Bruno moaned. “What a dream! Morrissey, get me a sedative!”
 
@@ -3159,8 +2951,6 @@ Bruno accepted the capsules from the nurse and washed them down with water.
 
 “就歇着。”布鲁诺犹豫了一下。“哦——有件事。”他伸出一只手臂。“掐我一下。”
 
----
-
 ===Original===
 Morrissey stared and chuckled.
 
@@ -3198,8 +2988,6 @@ In Nurse Harwood’s office he telephoned Morrissey, exchanged brief greetings, 
 他打起了盹。仿佛只过了一瞬，他便睁眼看见窗外的阳光。一阵短暂的惊慌袭来，可他看了看手表，见上面指着十一点钟，便放了心。他能听见门外窗外，那寻常的医院常规工作正发出沉闷的声响。过了一会儿，他神清气爽地起身穿衣。
 
 在哈伍德护士的办公室里，他给莫里西打了个电话，简短地互致问候，然后去自己办公室淋浴、刮脸。
-
----
 
 ===Original===
 He telephoned Barbara.
@@ -3287,8 +3075,6 @@ Bruno checked himself. “No. It’s too soon. But﻿—”
 
 “那些阻尼棒——”布鲁诺笑了，“嗯，我们还得等着瞧。我们还写不出报告。他的定向力肯定是完整的。我们让他歇一歇。以后再做更多检查。我不想操之过急。”
 
----
-
 ===Original===
 But with Barbara he let himself be more enthusiastic.
 
@@ -3327,8 +3113,6 @@ She leaned across the table to pour coffee.
 
 “再过几个礼拜，我就差不多了。我得整理我的笔记。这个节骨眼上我不能甩下帕森斯。但很快，我保证。”
 
----
-
 ===Original===
 He looked up to see her smile. Suddenly he stiffened. Her smile was broadening, stretching, the lower lip dropping till all her teeth showed. The lower lids of her eyes hung﻿ ﻿… stretched.﻿ ﻿…
 
@@ -3363,8 +3147,6 @@ The winds bellowed.﻿ ﻿… The empty drop closed around him.﻿ ﻿… He
 
 狂风怒号。……那空洞的坠落合拢在他四周。……他在黑暗中坠落。……
 
----
-
 ===Original===
 This time, when he woke, he wasn’t sure. The panic had not left him. He learned, later, that he had been semi-delirious for eight days, and only Morrissey’s unceasing attention had kept him reasonably quiet. Then there were weeks of convalescence, and a vacation, and it seemed a long time before he came back from Florida, tanned and healthy, to resume his duties.
 
@@ -3390,8 +3172,6 @@ Parsons was displeased. He was anxious to chart a graph on the process, and one 
 格雷格森痊愈了。他仍处于预防性观察之下，但精神病的所有迹象似乎都已消失。仍有一些轻微的神经症——这是过去六年反常禁闭的自然结果——但它们在适当的治疗下正逐渐消退。共情替代体疗法是成功的。然而有一阵子，布鲁诺拒绝再做更多实验。
 
 帕森斯很不痛快。他急于为这一过程绘出一张图表，而一次试验提供的证据远远不够。布鲁诺一味用承诺把这位物理学家搪塞过去。末了演变成一场小小的口角，还是莫里西出面叫停的——他指出，严格说来，罗伯特·布鲁诺博士就是他自己的病人，眼下还不宜就这个危险的课题再做进一步的研究。
-
----
 
 ===Original===
 Parsons, furious, went off. Bruno followed Morrissey into the latter’s office and sat down in one of the more comfortable chairs. It was mid-afternoon, and beyond the windows the drowsy hum of summer made a peaceful counterpoint to the conversation.
@@ -3467,8 +3247,6 @@ Morrissey moistened his lips. “Remember, I’m the psychiatrist and you’re t
 
 “说下去，”布鲁诺慢慢地说。
 
----
-
 ===Original===
 Morrissey tapped the papers on his desk.
 
@@ -3530,8 +3308,6 @@ The words came out in great whirling shining globes. They raced past Bruno’s h
 “**Byzinderkona repstilling，永远，永远，永远不知道，永远不知道，永远不知道——**”
 
 那些字眼化作一个个巨大、旋转、闪光的圆球滚落出来。它们发出尖啸的嘶声，从布鲁诺头边疾掠而过。它们轰击着他。它们把他重新带进了一个雷鸣、风啸的黑暗与恐怖的深渊。
-
----
 
 ===Original===
 Morrissey stepped back from the bed and asked:
@@ -3620,8 +3396,6 @@ The brown man finished paying for his fresh drink before he answered. “See who
 “知道什么？”
 
 “关于火星人（the Martians）的事。你要是不听，这一切对我们一点好处都没有。兴许怎样都没好处。窍门是抢在他们前面——带着证据。令人信服的证据。以前从没人获准拿出过证据。你*是*个记者，对吧？”
-
----
 
 ===Original===
 Holding his glass, the man in the brown suit nodded reluctantly.
@@ -3787,8 +3561,6 @@ The brown man said something under his breath about a human interest story in a 
 
 “你不可能被催眠去做违背自己道德感的事，”褐衣男人得意地说。
 
----
-
 ===Original===
 Lyman frowned. “Not by another human, but you can by a Martian. I expect they got the upper hand when we didn’t have more than ape-brains, and they’ve kept it ever since. They evolved as we did, and kept a step ahead. Like the sparrow on the eagle’s back who hitchhiked till the eagle reached his ceiling, and then took off and broke the altitude record. They conquered the world, but nobody ever knew it. And they’ve been ruling ever since.”
 
@@ -3811,9 +3583,10 @@ Lyman frowned. “I don’t like the note of skepticism I detect creeping into t
 “Take wars. Wars don’t make sense from any human viewpoint. Nobody really wants wars. But we go right on having them. From the Martian viewpoint, they’re useful. They give us a spurt in technology, and they reduce the excess population. And there are lots of other results, too. Colonization, for one thing. But mainly technology. In peace time, if a guy invents jet-propulsion, it’s too expensive to develop commercially. In wartime, though, it’s got to be developed. Then the Martians can use it whenever they want. They use us the way they’d use tools or—or limbs. And nobody ever really wins a war—except the Martians.”
 
 ===Chinese===
+
 “听着。火星人凭什么在乎我们住什么样的房子？你倒是说说。”
 
-莱曼皱起眉头。“我不喜欢听出你这番话里悄悄渗进来的怀疑腔调，”他声明道，“他们是在乎的，没错。这一点毫无疑问。他们*住*在我们的房子里。我们不是为自己的方便而建造，我们是奉命为火星人建造，按他们想要的样子。我们对所做的一切都极其上心。而且越是无意义的事，越是上心。
+莱曼皱起眉头。“我不喜欢听出你这番话里悄悄渗进来的怀疑腔调，”他声明道，“他们是在乎的，没错。这一点毫无疑问。他们*住*在我们的房子里。我们不是为自己的方便而建造，我们是奉命为火星人建造，按他们想要的样子。他们对我们所做的一切都极其上心。而且越是无意义的事，越是上心。
 
 “拿战争来说。从任何人类的角度看，战争都毫无道理。没人真正想要战争。可我们照打不误。从火星人的角度看，战争是有用的。它们推动技术的飞跃，又削减过剩的人口。还有许多别的后果。殖民就是其一。但主要是技术。和平年代里，要是有人发明了喷气推进，商业化开发的成本就太高了。可到了战时，就非开发不可。这样火星人想什么时候用就什么时候用。他们使用我们，就像使用工具或者——或者肢体。而且从来没人真正打赢过一场战争——除了火星人。”
 
@@ -3870,8 +3643,6 @@ The man in the brown suit set down his glass rather suddenly.
 
 ===Chinese===
 “你听着。我也许只是有点醉了，可我的逻辑毫发无损。我还是能把事情串起来推断的。要么你知道火星人的事，要么你不知道。要是你知道，那对我摆出那副‘什么，*我的*火星人？’的架势就毫无意义。我知道你有火星人。你的火星人知道你有火星人。我的火星人也知道。关键在于，*你*知道吗？好好想想，”莱曼关切地敦促道。
-
----
 
 ===Original===
 “No, I haven’t got a Martian,” the reporter said, taking a quick drink. The edge of the glass clicked against his teeth.
@@ -4003,8 +3774,6 @@ And then he caught the brown man’s gaze and with elaborate unconcern said, “
 
 “是的。他这会儿不想被人看见。再说——”莱曼狡黠地顿了顿。他偷偷瞥了褐衣男人一眼，随即飞快地低头看自己的酒。“再说，你知道，我倒觉得你看得见他——至少能看见一点。”
 
----
-
 ===Original===
 The brown man was perfectly silent for about thirty seconds. He sat quite motionless, not even the ice in the drink he held clinking. One might have thought he did not even breathe. Certainly he did not blink.
 
@@ -4119,8 +3888,6 @@ The brown man took off his wristwatch and pried up the metal case. Two small, gl
 
 “我只是想确认一件事，”他说，“首先——你为什么挑中我？就在刚才，你说你跟踪了我一整天，要确认。我可没忘。你还知道我是记者。现在，你跟我说实话好不好？”
 
----
-
 ===Original===
 Squirming on his stool, Lyman scowled. “It was the way you looked at things,” he murmured. “On the subway this morning—I’d never seen you before in my life, but I kept noticing the way you looked at things—the wrong things, things that weren’t there, the way a cat does—and then you’d always look away—I got the idea you could see the Martians too.”
 
@@ -4193,8 +3960,6 @@ The brown man nodded. He took up the prints and returned them to his watch-case.
 
 “那么他们是可以被看见的——被任何人？”
 
----
-
 ===Original===
 “I’ve learned a lot in a few days,” the brown man said. “Since I took those photographs. You have to train yourself. It’s like seeing a trick picture—one that’s really a composite, after you study it. Camouflage. You just have to learn how. Otherwise we can look at them all our lives and never see them.”
 
@@ -4213,6 +3978,7 @@ And then there was a long, breathless silence.
 The brown man was motionless again. When he moved, it was to swallow the rest of his drink.
 
 ===Chinese===
+
 “几天里我学到了不少，”褐衣男人说，“自从我拍下那些照片之后。你得训练自己。就像看一幅诡画——一幅实际上是复合画的作品，等你仔细研究之后才发现。伪装。你只是得学会怎么看。否则我们就是看上一辈子也看不见他们。”
 
 “可照相机能。”
@@ -4225,7 +3991,7 @@ The brown man was motionless again. When he moved, it was to swallow the rest of
 
 随后是一阵悠长的、屏息的沉默。
 
-“他回头看我们了，”莱曼极轻地说，“他看我们了……那只第三只眼！”
+“他回头看我们了，”莱曼极轻地说，“他看我们了……那第三只眼！”
 
 褐衣男人又纹丝不动了。待他动了，是仰头把剩下的酒一口吞尽。
 
@@ -4311,8 +4077,6 @@ Martin took his feet off the desk and sat up slowly.
 
 马丁把脚从桌上放下来，慢慢坐直了身子。
 
----
-
 ===Original===
 “It’s quite all right,” the robot said hastily. “You’ve been chosen for an ecological experiment, that’s all. But it won’t hurt. Robots are perfectly normal life forms where I come from, so you needn’t—”
 
@@ -4334,8 +4098,6 @@ Martin breathed hard, which seemed to confirm the robot’s assumption.
 马丁粗重地喘着气，这似乎证实了机器人的猜想。
 
 “正是，”它说，“生态失衡正逼近一个可能毁灭该生命形态的峰值，除非……嗯。要么您就要被猛犸象踩扁、被锁进铁面具、被黑劳士（helots）暗杀，要么——我这说的是梵文吗？”他摇了摇那颗亮闪闪的头。“也许我该在五十年前就下车的，可我想——抱歉。再见。”眼见马丁怒目而视，他又慌忙补了一句。
-
----
 
 ===Original===
 Then the robot lifted a finger to each corner of his naturally rigid mouth, and moved his fingers horizontally in opposite directions, as though sketching an apologetic smile.
@@ -4363,8 +4125,6 @@ Then the robot lifted a finger to each corner of his naturally rigid mouth, and 
 
 “还没呢，永远也不会，”马丁的回答言简意赅。电话响了。他一把抓起听筒。
 
----
-
 ===Original===
 “Hello, Nick,” said Erika Ashby’s calm voice. “Something wrong?”
 
@@ -4382,8 +4142,6 @@ Instantly the fires of rage went out of Martin’s eyes, to be replaced by a ten
 “喂，”埃丽卡又问了一遍，“出什么事了？”
 
 “是的，”马丁说着，深深吸了口气，“圣西尔能逼我娶一个叫阿纳斯塔西娅·扎哈里娜-科什金娜的人吗？”
-
----
 
 ===Original===
 “What a wonderful memory you have,” the robot put in mournfully. “Mine used to be, before I started temporalizing. But even radioactive neurons won’t stand—”
@@ -4415,8 +4173,6 @@ Instantly the fires of rage went out of Martin’s eyes, to be replaced by a ten
 
 “只要他背后有迪迪撑腰，就不会，”马丁阴郁地说。顶峰制片厂（Summit Studios）宁肯拍一部宣扬无神论的片子，也决不肯得罪他们的头号卖座明星迪迪·弗莱明（DeeDee Fleming）。就连把顶峰制片厂里里外外、彻头彻尾全攥在自己手里的托利弗·瓦特（Tolliver Watt），也因圣西尔死活不肯让美丽的迪迪签一份长期合同而夜夜难眠。
 
----
-
 ===Original===
 “Nevertheless, Watt’s no fool,” Erika said. “I still think we could get him to give you a contract release if we could make him realize what a rotten investment you are. There isn’t much time, though.”
 
@@ -4431,19 +4187,18 @@ Martin moaned. “Then I’m doomed,” he said. “They’ll pick up my option 
 “See Watt?” Nick hazarded unhappily. “But Erika—”
 
 ===Chinese===
+
 “不过，瓦特不是傻瓜，”埃丽卡说，“我仍旧认为，只要能让他明白你这笔投资有多烂，我们就能让他给你解约。只是时间不多了。”
 
 “为什么？”
 
-“我跟过你——哦，当然了，你还不知道。他明天早上动身去巴黎。”
+“我跟你说过——哦，当然了，你还不知道。他明天早上动身去巴黎。”
 
 马丁呻吟起来。“那我没救了，”他说，“下个星期他们就会自动行使我的优先续约权，我就再也吸不上一口自由的空气了。埃丽卡，想想办法！”
 
 “我正要去办，”埃丽卡说，“我要见你，正是为这个。啊，”她突然补了一句，“现在我明白圣西尔为什么扣下了我的口信。他害怕。尼克，你知道我们必须做什么吗？”
 
 “去见瓦特？”尼克闷闷不乐地猜道，“可是埃丽卡——”
-
----
 
 ===Original===
 “See Watt *alone*,” Erika amplified.
@@ -4470,8 +4225,6 @@ Martin moaned. “Then I’m doomed,” he said. “They’ll pick up my option 
 “哦，尼克！我一个人可干不了全部。人家会以为你害怕圣西尔呢。”
 
 “我*就是*害怕圣西尔，”马丁说。
-
----
 
 ===Original===
 “Nonsense. What could he actually do to you?”
@@ -4507,8 +4260,6 @@ Martin moaned. “Then I’m doomed,” he said. “They’ll pick up my option 
 
 “你说海明威？”机器人问道，“现在是金赛-海明威时代吗？那我一定没弄错。你就是尼古拉斯·马丁，下一个受试者。马丁，马丁？让我想想——哦，对了，迪斯累里型（Disraeli type），就是它。”他摩挲着额头，发出一阵摩擦声。“哦，我可怜的神经元阈值！现在我想起来了。”
 
----
-
 ===Original===
 “Nick, can you hear me?” Erika’s voice inquired. “I’m coming over there right away. Brace yourself. We’re going to beard St. Cyr in his den and convince Watt you’ll never make a good screenwriter. Now—”
 
@@ -4534,8 +4285,6 @@ Martin moaned. “Then I’m doomed,” he said. “They’ll pick up my option 
 “那就这么定了。我这就来。还有别的吗？”
 
 “有！”马丁喊着，深深吸了口气，“有别的！我发疯一样地爱你！”
-
----
 
 ===Original===
 But the words never got past his glottis. Opening and closing his mouth noiselessly, the cowardly playwright finally clenched his teeth and tried again. A faint, hopeless squeak vibrated the telephone’s disk. Martin let his shoulders slump hopelessly. It was clear he could never propose to anybody, not even a harmless telephone.
@@ -4566,8 +4315,6 @@ Self-stunned by this recapitulation, Martin put his arms on the desk, his head i
 马丁跌回椅子里，用呆滞而绝望的眼睛盯着他的客人。“金刚（King Kong）也不是假货，”他评论道，“别拿圣西尔教你说的那套话来哄我。我知道他是想搞垮我的神经。他说不定真能办到。瞧瞧他对我那出戏都干了些什么。干吗要弗雷德·沃林（Fred Waring）？弗雷德·沃林待在他该待的地方，我不反对。在那儿他挺好。可不能进《安杰丽娜·诺埃尔》。不能让他当一艘渔船上的葡萄牙船长，全乐队充任船员，再加上丹·戴利（Dan Dailey）对着套着美人鱼尾巴的迪迪·弗莱明唱《那不勒斯》（‘Napoli’）——”
 
 被自己这番复述惊得目瞪口呆，马丁把胳膊支上桌子，双手抱头，随即惊恐地发现自己竟在咯咯傻笑。电话响了。马丁没有从半躺的姿势里起身，摸索着去够那台机器。
-
----
 
 ===Original===
 “Who?” he asked shakily. “*Who?* St. Cyr—”
@@ -4603,8 +4350,6 @@ Martin’s downfall lay partly in the fine print and partly in the fact that Eri
 
 马丁的垮台，一半埋在小字条款里，一半埋在这样一个事实里：当时埃丽卡·阿什比正因一场重流感住院。法律术语的迷宫深处埋着一个条款：一旦制片厂行使优先续约权，马丁就要卖身顶峰五年。下个星期，除非正义得到伸张，他们必定会那么干。
 
----
-
 ===Original===
 “I think I need a drink,” Martin said unsteadily. “Or several.” He glanced toward the robot. “I wonder if you’d mind getting me that bottle of Scotch from the bar over there.”
 
@@ -4638,8 +4383,6 @@ The robot placed the tip of a finger above each eye and slid the fingers upward,
 “来吧，来一剂猛的，”马丁怂恿道，“还是说，在这种处境下，你不愿意跟我共进饮食？”
 
 “我怎么能呢？”机器人问，“我是个机器人。”他的嗓音听上去有几分怅然。“喝了会怎样？”它问道，“那是润滑机制，还是补充燃料的机制？”
-
----
 
 ===Original===
 Martin glanced at his brimming glass.
@@ -4675,8 +4418,6 @@ Martin choked. “Have you ever drunk fermented mammoth’s milk?” he inquired
 
 “存在过，”马丁说着又喝了一口，“我是说，现在也存在。你管那个叫什么——猛犸象？”他指了指台灯。
 
----
-
 ===Original===
 The robot’s jaw dropped.
 
@@ -4693,6 +4434,7 @@ The robot’s jaw dropped.
 “*F(t)*—” he said, and swayed slightly. Then his fingers came up and sketched a smile that seemed, somehow, to express delighted surprise.
 
 ===Chinese===
+
 机器人的下巴掉了下来。
 
 “那个？”他目瞪口呆地问，“哎呀——那么说，我在这个时代注意到的那些电线杆、发电机和照明设备，全都靠电力驱动！”
@@ -4703,11 +4445,9 @@ The robot’s jaw dropped.
 
 “别装傻了，”马丁说，“你戏演过了。我一会儿就得动身。你到底想不想来一剂？”
 
-“好吧，”机器人说，“我也显得太不合群了。这*应该*管用。”说着，他把手指插进了灯座。一道短促的、噼啪作响的闪光。机器人抽回了手指。
+“好吧，”机器人说，“我也不想显得太不合群。这*应该*管用。”说着，他把手指插进了灯座。一道短促的、噼啪作响的闪光。机器人抽回了手指。
 
 “*F(t)*——”他说，身子微微摇晃。接着他的手指抬起来，描画出一个微笑，那笑容不知怎么竟透着惊喜交加。
-
----
 
 ===Original===
 “*Fff(t)!*” he said, and went on rather thickly, “*F(t)* integral between plus and minus infinity … *a-sub-n* to *e*. …”
@@ -4735,8 +4475,6 @@ The robot appeared to be smacking his lips, with faint clicking sounds.
 
 “我根本就没活过，”机器人喃喃道，“按你们能理解的说法来讲。啊——多谢这剂电。”
 
----
-
 ===Original===
 Martin stared at the robot with the wildest dawning of surmise.
 
@@ -4762,8 +4500,6 @@ Moving quite slowly, like a man under water, Martin lifted his glass and drank w
 “*F(t)*——”他说，停了停，打了个哆嗦，又喝了一口。这下成了。“我醉了，”他说，带着一种惊魂未定的宽慰，“准是这么回事。我刚才差一点就要相信——”
 
 “哦，一开始谁都不相信我是个机器人，”机器人说，“您注意到我出现在电影制片厂了，在那儿我不会惹人起疑。我会出现在伊凡·瓦西里耶维奇（Ivan Vasilovich）的炼金术实验室里，他会一口断定我是个自动人偶（automaton）。当然，我*确实是*。我名单上还有一个维吾尔人（Uighur）——我会出现在他的萨满巫师小屋里，他会认定我是个魔鬼。这是个生态逻辑学（ecologicologic）问题。”
-
----
 
 ===Original===
 “Then you’re a devil?” Martin inquired, seizing on the only plausible solution.
@@ -4795,8 +4531,6 @@ So saying, he unslung a sack from his metallic shoulder and began to rummage out
 
 说着，他从金属肩膀上解下一只背袋，开始往外掏一卷又一卷貌似红丝带的东西，泛着一种古怪的金属光泽。大约掏出四分之一英里之后，一只水晶橄榄球头盔从丝带末端冒了出来。头盔两侧各镶着一颗闪烁红绿光芒的宝石。
 
----
-
 ===Original===
 “Just over the temporal lobes, you see,” the robot explained, indicating the jewels. “Now you just set it on your head, like this—”
 
@@ -4822,8 +4556,6 @@ So saying, he unslung a sack from his metallic shoulder and began to rummage out
 “嗯，这个嘛，”机器人带着一丝躲闪的口气说，“我本不打算提的，可既然您问了——它还会植入您性格类型的主矩阵。不过，既然那本来就是您这性格的原型，它只会让您把遗传和后天获得的潜在能力发挥到极致。它会让您以最能保障自身生存的方式对环境作出反应。”
 
 “我这儿它可发挥不了，”马丁斩钉截铁地说，“因为你休想把那东西扣到我脑袋上。”
-
----
 
 ===Original===
 The robot sketched a puzzled frown. “Oh,” he said after a pause. “I haven’t explained yet, have I? It’s very simple. Would you be willing to take part in a valuable sociocultural experiment for the benefit of all mankind?”
@@ -4859,8 +4591,6 @@ Martin laughed hollowly. “Natch,” he said.
 
 “沿着卡尔德库兹时间标度，跟得上，”马丁说。
 
----
-
 ===Original===
 “I was always lucid,” the robot remarked a little vainly, nourishing a swirl of red ribbon.
 
@@ -4887,8 +4617,6 @@ Martin laughed hollowly. “Natch,” he said.
 
 “我的头*就是*八号半，”马丁郑重其事地抗议。
 
----
-
 ===Original===
 “Can’t be,” the robot said cunningly. “If it were, the helmet would fit, and it doesn’t. Too big.”
 
@@ -4901,6 +4629,7 @@ Martin laughed hollowly. “Natch,” he said.
 “I erred,” the robot acknowledged, with such a gleam in his eye that Martin, suddenly conscious of his rashness, jerked the helmet from his head and dropped it on the desk. ENIAC quietly picked it up and put it back into his sack, stuffing the red ribbon in after it with rapid motions. Martin watched, baffled, until ENIAC had finished, gathered together the mouth of the sack, swung it on his shoulder again, and turned toward the door.
 
 ===Chinese===
+
 “不可能，”机器人狡黠地说，“要是八号半，头盔就该合头，可它不合。太大了。”
 
 “它就是合，”马丁说。
@@ -4909,9 +4638,7 @@ Martin laughed hollowly. “Natch,” he said.
 
 “见鬼！”被激怒的马丁喊道，谨慎早就在威士忌和恼火之间丢了个精光。“就是合！瞧着！”他不管不顾地一把抢过头盔，结结实实扣在自己头上。“合适得很！”
 
-“是我失误差了，”机器人承认道，眼中闪过一丝那样的光芒，令马丁猛然意识到自己的鲁莽，一把从头上扯下头盔，撂在桌上。ENIAC不声不响地把它拾起来，放回背袋，又手脚麻利地把红丝带塞了进去。马丁莫名其妙地看着，直到ENIAC收拾停当，拢起袋口，把背袋重新甩上肩头，转身朝门口走去。
-
----
+“是我失误了，”机器人承认道，眼中闪过一丝那样的光芒，令马丁猛然意识到自己的鲁莽，一把从头上扯下头盔，撂在桌上。ENIAC不声不响地把它拾起来，放回背袋，又手脚麻利地把红丝带塞了进去。马丁莫名其妙地看着，直到ENIAC收拾停当，拢起袋口，把背袋重新甩上肩头，转身朝门口走去。
 
 ===Original===
 “Goodbye,” the robot said. “And thank you.”
@@ -4933,6 +4660,7 @@ Martin made a faint squealing sound, like a stuck but gagged pig.
 *Something was happening inside his head.*
 
 ===Chinese===
+
 “再见，”机器人说，“也谢谢您。”
 
 “谢什么？”马丁质问。
@@ -4947,7 +4675,7 @@ Martin made a faint squealing sound, like a stuck but gagged pig.
 
 ENIAC把两根食指从嘴角向外移动，描画出一个彬彬有礼的微笑。然后他跨出门去，随手带上了门。
 
-马丁发出一声微弱的尖叫，像一头被卡住却又塞住了嘴的猪。
+马丁发出一声微弱的尖叫，像一头挨了刀却又被塞住嘴的猪。
 
 *他的脑袋里，有什么正在发生。*
 
@@ -4971,8 +4699,6 @@ I didn’t answer, so he went on: “Three months ago it began, after the earthq
 
 我没有作答，他便继续说了下去：“三个月前，地震之后，事情开始了。一个土著姑娘失踪了。有人看见她进了山，沿着山口朝瓦斯坎去了，再没有回来。我派人去找她。他们沿山口而上，发觉雾越来越浓，直到他们睁着眼却什么也看不见。恐惧攫住了他们，他们逃下了山。一周后，又一个姑娘不见了。我们找到了她的脚印。”
 
----
-
 ===Original===
 “The same canyon?”
 
@@ -4995,8 +4721,6 @@ I nodded. “I can see the difficulty now, though.”
 
 “你们走了多远？”我问。
 
----
-
 ===Original===
 “A few miles, not more than that. The fog grew thicker, until we were blinded by it, and the way was dangerous. I could not make the men go on.” Fra Rafael closed his eyes wearily. “They talked of old Inca gods and devils﻿—Manco Capac and Oello Huaco, the Children of the Sun. They are very much afraid, Señor White. They huddle together like sheep and believe that an ancient god has returned and is taking them away one by one. And﻿—one by one they *are* taken.”
 
@@ -5014,8 +4738,6 @@ I nodded. “I can see the difficulty now, though.”
 “除了野生骆马和神鹰，什么也没有。还有雪、寒冷、荒凉。这里是安第斯山脉，我的朋友。”
 
 “好吧，”我说，“听着挺有意思。作为人类学家，我有义务替基金会去查探一番。再说，我也好奇。表面上看，这件事没什么特别古怪的地方。七个姑娘在地震以来异常浓重的大雾里失踪了。仅此而已。”
-
----
 
 ===Original===
 I smiled at him. “However, I think I’ll take a look around and see what’s so attractive about Huascan.”
@@ -5038,8 +4760,6 @@ The priest sighed. “I suppose you are right. When﻿—”
 神父叹了口气。“我想你是对的。什么时候——”
 
 “现在。我的驴已经驮好行李了。”
-
----
 
 ===Original===
 “Your porters?”
@@ -5067,8 +4787,6 @@ White Huascan towered far away. A shadow fell on me as I entered the Pass. The b
 
 白色的瓦斯坎远远矗立。走进山口时，一片阴影落在我身上。驴子迈着沉稳的步子，耐心而驯顺地前行。我感到一丝寒意；雾开始变浓了。
 
----
-
 ===Original===
 Yes, the Indios had talked to me. I knew their language, their old religion. Bastard descendants of the Incas, they still preserved a deep-rooted belief in the ancient gods of their ancient race, who had fallen with Huayna Capac, the Great Inca, a year before Pizarro came raging into Peru. I knew the Quichua﻿—the old tongue of the mother race﻿—and so I learned more than I might have otherwise.
 
@@ -5086,8 +4804,6 @@ I was young. Therefore, somewhat of a fool.﻿ ﻿…
 唔，我是个人类学家，知道即便这般微末的线索也有价值。何况我替基金会做的工作已经完成。我的标本已由驮队送往卡亚俄（Callao），笔记也安然存放在拉斐尔神父处。再说，我还年轻，远方及其秘奇的诱惑在我血液里发烫。我盼望在瓦斯坎找到些古怪的东西——哪怕是危险的东西。
 
 我还年轻。所以，多少是个傻瓜。……
-
----
 
 ===Original===
 The first night I camped in a little cave, sheltered from the wind and snug enough in my fleece-lined sleeping-bag. There were no insects at this height. It was impossible to make a fire for there was no wood. I worried a bit about the burro freezing in the night.
@@ -5107,8 +4823,6 @@ And then I was moving blind. I had to feel my way, step by step, leading the bur
 
 接着，我便是在盲目行走了。我只好牵着驴，一步一步摸索前行。雾中偶尔露出些足迹，表明那土著姑娘走得飞快——有些地方是在跑——于是我猜想，她经过这条路时，雾还没有这么浓。事实证明，这一点我错得离谱。……
 
----
-
 ===Original===
 We were on a narrow path above a gorge when I lost the burro. I heard a scrambling and clashing of hoofs on rock behind me. The rope jerked out of my hand and the animal cried out almost articulately as it went over. I stood frozen, pressing against the stone, listening to the sound of the burro’s fall. Finally the distant noise died in a faint trickling of snow and gravel that faded into utter silence. So thick was the fog that I had seen nothing.
 
@@ -5126,8 +4840,6 @@ Then they vanished without warning, those prints, and I stood hesitant, staring 
 于是我继续走，在浓密无声的雾里摸索。一连好几个钟头，我只能看见身前几英寸的东西。后来，小径陡然清晰起来。直到最后，我行走在无影无形的、非尘世的雾霭里，脚下是踩实的积雪，循着一个姑娘的凉鞋留下的清晰足印。
 
 后来，那些脚印毫无预兆地消失了，我迟疑地站住，四下张望。我什么也看不见，唯有头顶雾幕上一团较亮的光晕，标示着太阳的方位。
-
----
 
 ===Original===
 I knelt and brushed away the snow with my hands, hoping to undo the wind’s concealing work. But I found no more footprints. Finally I took my bearings as well as I could and ploughed ahead in the general direction the girl had been traveling.
@@ -5151,8 +4863,6 @@ I began to move toward the images﻿—and suddenly the fog was gone!
 
 我朝那些影像走去——雾突然不见了！
 
----
-
 ===Original===
 Before me lay a valley. Blue-white moss carpeted it except where reddish boulders broke the blueness. Here and there were trees﻿—at least I assumed they were trees, despite their unfamiliar outline. They were like banyans, having dozens of trunks narrow as bamboo. Blue-leafed, they stood like immense birdcages on the pallid moss. The fog closed in behind the valley and above it. It was like being in a huge sunlit cavern.
 
@@ -5170,8 +4880,6 @@ There was no sign of the native girl, and the resilient moss retained no tracks.
 一场奇异而骤然的巨变。奇异得不可思议！我朝其中一棵树走去，在一块红褐色的巨砾前停下细看。惊讶扼住了我的喉咙。那是一件人工造物——一处崩碎的废墟，一座远古建筑的残段，原本的模样已无从揣想。那石头似铁一般坚硬。上面有铭文的痕迹，但已剥蚀得无法辨认。而那些谜样废墟的历史，我终究没能弄清。……它们并非起源于地球。
 
 土著姑娘毫无踪影，那富有弹性的苔藓也留不下足迹。我站在那里环顾四周，不知接下来该怎么办。我兴奋得浑身发紧。可并没什么可看的。只有那片山谷，方圆约半英里，四周便为雾所围。
-
----
 
 ===Original===
 Beyond that﻿—I did not know what lay beyond that.
@@ -5191,8 +4899,6 @@ My vision reached a half-mile, no farther. As I went on, the misty horizon reced
 
 我的视界达半英里，再远便没有了。我往前走，雾蒙蒙的地平线随之退去。山谷比我想象的大。它像至福乐土（Elysium），亡魂在普洛塞庇娜（Proserpine）的花园里徜徉。溪流间隔着淌过蓝苔，带着雾中雪原那死一般的寒意。“一个睡意沉沉的溪流世界。……”
 
----
-
 ===Original===
 The ruins altered in appearance as I went on. The red blocks were still present, but there were now also remnants of other structures, made by a different culture, I thought.
 
@@ -5207,8 +4913,6 @@ The Thing came out of a tree-hut and halted, watching me. I *felt* it watching m
 
 那东西从一间树屋里出来，停住，注视着我。我*感觉*到它在注视我——尽管*它没有眼睛*！
 
----
-
 ===Original===
 It was a sphere of what seemed to be translucent plastic, glowing with shifting rainbow colors. And I sensed sentience﻿—intelligence﻿—in its horribly human attitude of watchful hesitation. Four feet in diameter it was, and featureless save for three ivory elastic tentacles that supported it and a fringe of long, whip-like cilia about its diameter﻿—its waist, I thought.
 
@@ -5221,6 +4925,7 @@ It stopped, quite as though it understood my words or the gesture of menace. The
 Abruptly it came forward again purposefully. I tensed and stepped back, holding the gun aimed. My finger was tightening on the trigger when the Thing stopped.
 
 ===Chinese===
+
 那是一只球体，像是半透明的塑料，流转着变幻的虹彩。而在它那可怖地人性化的、警惕而迟疑的姿态里，我觉察到了灵性——智能。它直径四英尺，别无特征，只有三根象牙色的弹性触手撑着它，以及绕着周身——我该说是它的腰——一圈长长的、鞭子似的纤毛。
 
 它望着我，无眼而莫测。变幻的色彩在那塑料球体上爬行。然后，它开始靠三根支撑的触手向前滚动，动作古怪，滑行迅疾。我退后一步，猛地拔出枪，端平了。
@@ -5229,9 +4934,7 @@ Abruptly it came forward again purposefully. I tensed and stepped back, holding 
 
 它停下了，倒像是听懂了我的话，或那威胁的手势。纤毛绕着它球形的身子扑动。莹亮的色带闪烁着。我摆脱不掉那种古怪的确信：它在试图与我交流。
 
-蓦地，它又带着目地向前逼来。我绷紧了，退后一步，枪口指着它。我的手指正扣紧扳机，那东西停住了。
-
----
+蓦地，它又带着目的向前逼来。我绷紧了，退后一步，枪口指着它。我的手指正扣紧扳机，那东西停住了。
 
 ===Original===
 I backed off, nervously tense, but the creature did not follow. After I had got about fifty yards away it turned back and retreated into the hut-like structure in the banyan tree. After that I watched the trees warily as I passed them, but there were no other visitations of that nature.
@@ -5251,8 +4954,6 @@ I did, at last, find them. Six of them, anyway. They were sitting in a row on th
 
 我终于找到了她们。不管怎样，找到了六个。她们在蓝苔上一字排开坐着，面对一块红色的巨石，背朝着我。我登上一道小小的隆起，看见了她们，一动不动，宛如青铜塑像，也一样僵直。
 
----
-
 ===Original===
 I went down toward them, tense with excitement, expectancy. Odd that six native girls, sitting in a row, should fill me with such feeling. They were so motionless that I wondered as I approached them, if they were dead.﻿ ﻿…
 
@@ -5270,8 +4971,6 @@ Indian style, she squatted cross-legged, like the others. As I pulled her around
 我攥住其中一个裸露的肩膀，发觉那皮肉冷得出奇，而姑娘似乎感觉不到我的触碰。我把她扳过来面对我，她那双黑色、空洞的眼睛望向远方。她双唇紧抿，微微发绀。瞳孔扩得异乎寻常地大，仿佛被下了药。
 
 按印第安人的姿势，她像其余人一样盘腿蹲坐着。我把她扳过来时，她朝苔藓上倒了下去，毫不设法撑住自己。有一阵子她躺在那里。然后，用缓慢的、木偶似的动作，她回到了原先的姿势，恢复了那种空洞的凝望。
-
----
 
 ===Original===
 I looked at the others. They were alike in their sleep-like withdrawal. It seemed as if their minds had been sucked out of them, that their very selves were elsewhere. It was a fantastic diagnosis, of course. But the trouble with those girls was nothing a physician could understand. It was psychic in nature, obviously.
@@ -5295,8 +4994,6 @@ Over the blue moss the seventh Indio girl was coming toward us. “Miranda!” I
 
 第七个印第安姑娘正越过蓝苔朝我们走来。“米兰达（Miranda）！”我说，“你听得见我吗？”拉斐尔神父告诉过我她的名字。我看见她的双脚赤裸着，上面斑斑点点尽是冻疮的白痕。可她走路时似乎不觉得疼。
 
----
-
 ===Original===
 Then I became aware that this was not a simple Indio girl. Something deep within my soul suddenly shrank back with instinctive revulsion. My skin seemed to crawl with a sort of terror. I began to shake so that it was difficult to draw my gun from its holster.
 
@@ -5314,8 +5011,6 @@ Some distant, skeptical corner of my brain told me that this was pure insanity, 
 她体内燃烧的火焰，不是在这个地球上、这个宇宙中、乃至这个时空连续体（space-time continuum）里点燃的。曾经是米兰达·瓦列（Miranda Valle）的姑娘体内有着生命——但那不是*人类*的生命！
 
 我头脑里某个遥远而怀疑的角落告诉我，这纯粹是疯了，我被蒙蔽了，产生了幻觉。是的，这我知道。可这似乎无关紧要。那个正安静走过柔韧蓝苔的姑娘，身上裹着一层无形无质的纱——那种人类亘古以来唤作神性的异质之物。我想，凡人触不得她。
-
----
 
 ===Original===
 But I felt fear, loathing﻿—emotions not associated with divinity. I watched, knowing that presently she would look at me, would realize my presence. Then﻿—well, my mind would not go beyond that point.﻿ ﻿…
@@ -5335,8 +5030,6 @@ And this second body was as dreadful to my senses as the first had been. In some
 
 而这第二具躯体给我的感官带来的可怖，不亚于第一具。它以某种微妙而骇人的方式把恐怖烙进我的脑子，尽管自始至终没有任何露骨的、*看得见的*异样。这片以雾为界的奇景，就其地处安第斯高处而言，实在算不上反常。蓝苔，怪树；它们古怪，却并非不可能。连那七个土著姑娘，也是这幅景象中寻常的一部分。令我恐怖的，是那异类临在之感——一种对未知的恐惧。……
 
----
-
 ===Original===
 As the newly “possessed” girl rose, I turned and fled, deathly sick, feeling caught in the grip of nightmare. Once I stumbled and fell. As I scrambled wildly to my feet I looked back.
 
@@ -5355,8 +5048,6 @@ I was flung aside as the psychic grip that held me relaxed. I could not think cl
 
 那摄住我的精神之力一松，我便被甩在了一旁。我无法清晰地思考。那场对我头脑的远程探掘，使我盲目、恶心、狂乱。我记得自己在跑。……
 
----
-
 ===Original===
 But I remember very little of what followed. There are vague pictures of blue moss and twisted trees, of coiling fog that wrapped itself about me, trying futilely to hold me back. And always there was the sense of a dark and nameless horror just beyond vision, hidden from me﻿—though I was not hidden from its eyeless gaze!
 
@@ -5367,15 +5058,14 @@ When I regained complete consciousness I was with Lhar.
 A coolness as of limpid water moved through my mind, cleansing it, washing away the horror, soothing and comforting me. I was lying on my back looking up at an arabesque pattern of blue and saffron; gray-silver light filtered through a lacy, filigree. I was still weak but the blind terror no longer gripped me.
 
 ===Chinese===
-可随后的情形，我记得很少。只剩下些模糊的画面：蓝苔与扭曲的树，缠上我身、徒劳想拖住我的盘绕的雾。而始终有一种黑暗而无名的恐怖之感，就在视线之外，藏着我——尽管在它无眼的凝视之下，我无所遁形！
+
+可随后的情形，我记得很少。只剩下些模糊的画面：蓝苔与扭曲的树，缠上我身、徒劳想拖住我的盘绕的雾。而始终有一种黑暗而无名的恐怖之感，就在视线之外，隐匿不让我见——尽管在它无眼的凝视之下，我无所遁形！
 
 我记得自己冲到雾墙跟前，看它耸立在身前，一头扎了进去，奔过冰冷的灰暗，靴底踩得积雪嘎吱作响。我记得自己再度冒出雾墙，回到了那片亚巴顿（Abaddon）般的迷雾山谷。……
 
 等我完全恢复知觉时，我已和拉尔（Lhar）在一起。
 
 一种清冽如澄水的凉意流过我的心智，涤净它，洗去恐怖，抚慰着我，宽慰着我。我仰面躺着，仰望一幅蓝与藏红的阿拉伯式花纹；灰银色的光透过一层蕾丝似的金丝细工滤下来。我仍然虚弱，但那盲目的恐怖已不再攥住我。
-
----
 
 ===Original===
 I was inside a hut formed by the trunks of one of the banyan-like trees. Slowly, weakly I rose on one elbow. The room was empty except for a curious flower that grew from the dirt floor beside me. I looked at it dazedly.
@@ -5394,8 +5084,6 @@ I was not afraid of her. She had saved me, I knew, and I felt complete trust in 
 我不怕她。她救了我，我知道，我对她怀有全然的信任。我躺回去，听她以心灵传语，她的话语与思绪直接在我脑中成形。……
 
 “你现在好了，尽管还虚弱。可你想逃出这山谷，是徒劳的。谁也逃不出去。异者（the Other）有一些我不知道的力量，那些力量会把你留在这里。”
-
----
 
 ===Original===
 I said, “You are﻿—?”
@@ -5418,8 +5106,6 @@ Behind me a clicking sounded. I turned, saw the many-colored sphere force itself
 我身后响起咔嗒声。我转过身，看见那只多彩的球体从榕树干之间挤过来。我的手下意识地摸向枪。可拉尔传来的一个念头止住了我。
 
 “它不会伤害你。它是我的仆役。”她迟疑着，摸索一个词。“一台机器。一个机器人（robot）。它不会伤害你。”
-
----
 
 ===Original===
 I said, “Is it intelligent?”
@@ -5451,8 +5137,6 @@ That shocked me. “Dying? No!”
 
 “是真的。在这个陌生的世界里，我得不到我惯常的食物。所以我会死。要活下去，我需要哺乳动物的血。可这里没有，除了异者掳去的那七个。而我不能用她们，因为她们已经被毁了。”
 
----
-
 ===Original===
 I didn’t ask Lhar what sort of mammals she had in her own world. “That’s what the robot wanted when it tried to stop me before, isn’t it?”
 
@@ -5482,8 +5166,6 @@ The robot clicked and chattered, shifting on its tentacle legs. I watched it, sa
 “你现在必须歇息，”拉尔说，“我要走开一阵，但不会太久。”
 
 机器人咔嗒咔嗒地说个不停，在触手腿上挪动着。我望着它，说：“拉尔，这不可能是真的。为什么我——会相信这些不可能的事？”
-
----
 
 ===Original===
 “I have given you peace,” she told me. “Your mind was dangerously close to madness. I have drugged you a little, physically; so your emotions will not be strong for a while. It was necessary to save your sanity.”
@@ -5515,8 +5197,6 @@ It was true that my mind felt﻿—was drugged the word? My thoughts were clear 
  
  沉入可疑的梦中之梦。……
 
----
-
 ===Original===
 “What is this place?” I asked.
 
@@ -5543,8 +5223,6 @@ I remembered what Fra Rafael had said about an earthquake, three months before. 
 
 我想起拉斐尔神父说过的三个月前那场地震。拉尔朝我点了点头。
 
----
-
 ===Original===
 “But this was a time-slip. The space-time continuum is also subject to great strains and stresses. It buckled, and strata﻿—Time-sectors﻿—were thrust up to mingle with others. This valley belongs to another age, as do I and the machine, and also﻿—the Other.”
 
@@ -5553,13 +5231,12 @@ She told me what had happened.﻿ ﻿… There had been no warning. One moment
 “I do not know the origin of the Other. I may have lived in either your future or your past. This valley, with its ruined stone structures, is probably part of your future. I had never heard of such a place before. The Other may be of the future also. Its shape I do not know.﻿ ﻿…”
 
 ===Chinese===
+
 “可这是一场时间滑移（time-slip）。时空连续体也会承受巨大的应变与应力。它弯折了，于是地层——时间区段——被推挤上来，与其他区段混杂。这片山谷属于另一个时代，我也是，这台机器也是，还有——异者。”
 
 她把发生的事告诉了我。……事先毫无征兆。前一刻，她还在自己的世界、自己的时间里。下一刻，她就在这里了，带着她的机器人。也带着异者。……
 
-“我不知道异者的来历。它生活的时代，可能在你们的未来，也可能在过去。这片山谷，连同那些石造建筑的废墟，多半是你们未来的一部分。我从前从未听说过这样一个地方。异者或许也来自未来。它的形状，我不知道。……
-
----
+“我不知道异者的来历。我生活的时代，可能在你们的未来，也可能在过去。这片山谷，连同那些石造建筑的废墟，多半是你们未来的一部分。我从前从未听说过这样一个地方。异者或许也来自未来。它的形状，我不知道。……”
 
 ===Original===
 She told me more, much more. The Other, as she called it﻿—giving the entity a thought-form that implied complete alienage﻿—had a strangely chameleon-like method of feeding. It lived on life-force, as well as I could understand, draining the vital powers of a mammal vampirically. And it assumed the shape of its prey as it fed. It was not possession, in the strict sense of the word. It was a sort of merging.﻿ ﻿…
@@ -5578,8 +5255,6 @@ Sitting there in the filigreed, silver twilight beside Lhar, I had a concept of 
 所以，直到现在，我也不明了那秘鲁山谷中恐怖背后的一切。这么多是我知道的：异者，像拉尔和她的机器人一样，被一场时间滑移抛掷出来，就此搁浅在这里。它没有办法回到自己正常的时间区段。它造出雾墙来护住自己，避开威胁它存在的太阳直射。
 
 坐在那金丝细工般的银色暮光里、拉尔身旁，我心头涌起一个概念：时空宇宙纷然林立，生命与文明、种族与文化盘成一条浩瀚的螺旋，覆盖着无穷的宇宙。然而——发生了什么呢？在那不可思议的无限里，不过尔尔。时间的一道裂缝，一次维度滑移——一方土地连同其上的三个存在，便从它们在时间中的位置被生生拧了下来，挪到了*我们的*时间层。
-
----
 
 ===Original===
 A robot, a flower that was alive and intelligent﻿—and feminine﻿—and the Other.﻿ ﻿…
@@ -5606,8 +5281,6 @@ The shining velvety calyx swayed. “I shall die soon. For a little while I thou
 那丝绒般莹洁的花萼摇曳着。“我不久就会死。有一小会儿，我还以为自己能撑过去，在这陌生的世界、这陌生的时代里活下去。你的血帮了忙。”冰凉的触手从我手臂上缩了回去。“可我生活在一个更年轻的时代，那时的空间里充满了——充满某些赋予活力的振动原理。”
 
 “如今它们已衰退到近乎于无，成了你们所说的宇宙射线。而这些太弱了，养不活我的生命。不，我必须死。然后，我可怜的机器人就要孤单了。”那最后的念头里，带着一丝精灵似的谐趣。“你会觉得，我对一台机器怀着爱意，未免荒唐。可在我们的世界里，机器人与活物之间有一种默契——一种精神上的共生。”
-
----
 
 ===Original===
 There was a silence. After a while I said, “I’d better get out of here. Get help﻿—to end the menace of the other.﻿ ﻿…” What sort of help I did not know. Was the Other vulnerable?
@@ -5643,8 +5316,6 @@ I closed my eyes, trying to think. Surely it should not be difficult for me to r
 
 “不能让你的机器人给我引路吗？”我坚持道。
 
----
-
 ===Original===
 “He will not leave my side. Perhaps﻿—” Lhar turned to the sphere, and the cilia fluttered excitedly. “No,” she said, turning back to me. “Built into his mind is one rule﻿—never to leave me. He cannot disobey that.”
 
@@ -5667,8 +5338,6 @@ Lhar was right. Each time I went into that cloudy fog barrier I was blinded. I c
 
 拉尔说得对。每次我走进那云雾的障壁，就什么都看不见了。我一步一步往前蹭，回头望着雪地里的脚印，竭力走成直线。而过不多时，我就会发现自己又回到了山谷里。……
 
----
-
 ===Original===
 I must have tried a dozen times before giving up. There were no landmarks in that all-concealing grayness, and only by sheerest chance would anyone blunder into this valley﻿—unless hypnotically summoned, like the Indio girls.
 
@@ -5683,6 +5352,7 @@ The white flame of the flower was motionless, but the robot’s cilia moved in q
 “Killed?” I felt a sense of horror at the thought of killing those poor simple native girls.
 
 ===Chinese===
+
 放弃之前，我大约试了十几次。在那遮蔽一切的灰色里没有任何地标，任何人也只有靠十足的运气，才会误打误撞闯进这山谷——除非被催眠召唤，像那些印第安姑娘一样。
 
 我明白自己被困住了。最后我回到拉尔那里。自离开后，她一寸也没有动过，机器人显然也是。
@@ -5691,11 +5361,9 @@ The white flame of the flower was motionless, but the robot’s cilia moved in q
 
 那花的白焰纹丝不动，机器人的纤毛却在急速打出信号。拉尔终于动了。
 
-“也许，”她的念头传来，“除非归纳与演绎双双失灵，我的机器人已为你找到了一线机会。异者能借情绪操控你的心智。可我对你的心智，也有一些力量。若我给你力量，给你围上一面抵御入侵的精神之盾，你或许能直面异者。但除非它现出本来形状，否则你无法消灭它。得先杀死那些印第安姑娘。……
+“也许，”她的念头传来，“除非归纳与演绎双双失灵，我的机器人已为你找到了一线机会。异者能借情绪操控你的心智。可我对你的心智，也有一些力量。若我给你力量，给你围上一面抵御入侵的精神之盾，你或许能直面异者。但除非它现出本来形状，否则你无法消灭它。得先杀死那些印第安姑娘。……”
 
 “杀死？”一想到要杀那些可怜单纯的土著姑娘，我便感到一阵恐怖。
-
----
 
 ===Original===
 “They are not actually alive now. They are now a part of the Other. They can never be restored to their former life.”
@@ -5707,15 +5375,14 @@ Again Lhar consulted the robot. “The Other will be driven from their bodies. I
 Lhar swayed and curtseyed away. “Come,” she said. “It is in my mind that the Other must die. It is evil, ruthlessly selfish, which is the same thing. Until now I have not realized the solution to this evil being. But seeing into your thoughts has clarified my own. And my robot tells me that unless I aid you, the Other will continue ravening into your world. If that happens, the time-pattern will be broken.﻿ ﻿… I do not quite understand, but my robot makes no mistakes. The Other must die.﻿ ﻿…”
 
 ===Chinese===
+
 “她们如今并不真的活着。她们如今是异者的一部分。她们永远无法恢复原先的生命了。”
 
 “可是——毁了她们——怎么帮得了我？”我问。
 
 拉尔又征询了机器人。“异者会被从她们的身体里驱赶出去。那时它便无处藏身，必须恢复它自己的形体。那时，它就可以被杀掉了。”
 
-拉尔摇曳着，屈膝退开。“来，”她说，“我心里已认定，异者必须死。它是恶的，无情地自私，而这两者本是一回事。直到现在，我才看清对付这邪恶存在的办法。而看进你的思绪，也廓清了我自己的念头。我的机器人告诉我，除非我援手，异者将继续侵噬你们的世界。倘若那样，时间的图样就会被打破。……我不十分明白，可我的机器人从不出错。异者必须死。……
-
----
+拉尔摇曳着，屈膝退开。“来，”她说，“我心里已认定，异者必须死。它是恶的，无情地自私，而这两者本是一回事。直到现在，我才看清对付这邪恶存在的办法。而看进你的思绪，也廓清了我自己的念头。我的机器人告诉我，除非我援手，异者将继续侵噬你们的世界。倘若那样，时间的图样就会被打破。……我不十分明白，可我的机器人从不出错。异者必须死。……”
 
 ===Original===
 She was outside of the banyan now, the sphere gliding after her. I followed. The three of us moved swiftly across the blue moss, guided by the robot.
@@ -5738,8 +5405,6 @@ From the tip of that great blossom a fountain of white dust spurted up. Spores o
 拉尔朝姑娘们走去时，机器人拦住了我，她基部那裙状的褶边随着动作盘旋起伏。她在她们身旁停下，花瓣颤动，开始舒展。
 
 从那大花苞的顶端，一股白色的粉尘喷薄而起。像是孢子，或是花粉。空气中白蒙蒙一片。
-
----
 
 ===Original===
 The robot drew me back, back again. I sensed danger.﻿ ﻿…
@@ -5775,8 +5440,6 @@ Lhar swayed toward me. A cool tentacle swept out, pressing lightly on my forehea
 
 “我把我的力量分给你，”拉尔说，“它将作你的大盾与小盾。余下的路，你必须独自走完。……”
 
----
-
 ===Original===
 Into me tides of power flowed. I sank into cool depths, passionless and calm. Something was entering my body, my mind and soul, drowning my fears, stiffening my resolve.
 
@@ -5803,8 +5466,6 @@ I had no doubt now of my ability to do that. A new power seemed to lift me from 
 
 此刻，我对自己的能力再无怀疑。一股新的力量仿佛把我从地上托起，送我奔过苔藓。我回头望了一次，看见拉尔和她的机器人一动不动地站着，望着我。
 
----
-
 ===Original===
 The temple enlarged as I came nearer. It was built of the same reddish stone as the other ruined blocks I had seen. But erosion had weathered its harsh angles till nothing now remained but a rounded, smoothly sculptured monolith, twenty feet tall, shaped like a rifle shell.
 
@@ -5827,8 +5488,6 @@ The life in the girl was certainly not human!
 
 “毁掉她！”我的心智警告道，“毁掉她！快！”
 
----
-
 ===Original===
 But as I hesitated a veil of darkness seemed to fall upon me. Utter cold, a frigidity as of outer space, lanced into my brain. My senses reeled under the assault. Desperately, blind and sick and giddy, I called on the reserve strength Lhar had given me. Then I blacked out.﻿ ﻿…
 
@@ -5846,8 +5505,6 @@ The power of the Other struck me like a tangible blow. I have no words to tell o
 我的目光被引向远端的那面墙。那里豁开一道拱门。我穿过屋子，从拱门下走过。霎时间，我陷入了彻底的、冥渊般的黑暗。但我不是独自一人！
 
 异者的力量击中我，像一记有形的重击。我无法用言语讲述一段与人类记忆全然脱节的经历。我只记得这些：我的心智与灵魂被吸进一个黑色的深渊，在那里，我没有意志，没有意识。那是心智的另一重维度，我的感官在其中全然改易。……
-
----
 
 ===Original===
 Nothing existed there but the intense blackness beyond time and space. I could not see the Other nor conceive of it. It was pure intelligence, stripped of flesh. It was alive and it had power﻿—power that was godlike.
@@ -5879,8 +5536,6 @@ The pistol in my hand thundered, bucking against my palm. Echoes roared against 
 
 我手中的手枪轰鸣，枪身撞着我的掌心向后猛坐。回声在四壁间咆哮。我一枪接一枪地打，直到枪膛打空。……
 
----
-
 ===Original===
 “It is dead,” Lhar’s thought entered my mind.
 
@@ -5910,8 +5565,6 @@ From the outer door of the temple I could see the fog being driven away by a swi
 “如今这山谷再也挡不住风霜了。异者造出雾与温暖来保护自己。如今它死了，你们的世界收回了它自己的东西。”
 
 从神庙的外门望出去，我看见雾正被一阵疾风驱散。雪缓缓落着，大片大片的雪花，给蓝苔盖上毯子，像帽子一样扣在点缀山谷的红色碎块上。
-
----
 
 ===Original===
 “I shall die swiftly and easily now, instead of slowly, by starvation,” Lhar said.

@@ -78,9 +78,10 @@
 20. Among the Blenheim papers is a fragment, in Steele’s writing, of a dialogue between two servants, Parmeno and Pythias—names taken, no doubt, from Terence’s *Eunuchus*. The pair discuss the charm of the soft moments of servants in love, free from their usual restraints. Why should any man usurp more than his share of the atmosphere? The whole art of a serving-man is “to be here and there, and everywhere, unheard and unseen till you are wanted, and never absent when you are. This gives our masters and mistresses the free room and scope to do and act as they please—they are to make all the bustle, all the show—we are like convenient demons or apparitions about ’em, never to take up space or fill the air nor be heard of or seen but when commanded.” Pythias remarks how much she learns from Parmeno’s conversation, and produces a little collation from the last night’s supper which she has prepared for him. Parmeno eats the eggs, gorges, sings a song, and says kind things between whiles to Pythias. ↩︎
 
 ===Chinese===
+
 16. 这段以及约翰·贝维尔爵士随后的两段台词均借用自泰伦提乌斯。 ↩︎
 
-17. 在威斯敏斯特旧王宫里，上议院由古老的请愿法院改建而成，古老的彩绘厅则将上院与下院隔开。斯梯尔曾描述（《旁观者》（*Spectator*）第 88 期）威斯敏斯特一家酒馆里等候主人的仆人们如何议论公共事务，彼此以各自雇主的名字相称。 ↩︎
+17. 在威斯敏斯特旧王宫里，上议院由古老的请愿厅（Court of Requests）改建而成，古老的彩绘厅则将上院与下院隔开。斯梯尔曾描述（《旁观者》（*Spectator*）第 88 期）威斯敏斯特一家酒馆里等候主人的仆人们如何议论公共事务，彼此以各自雇主的名字相称。 ↩︎
 
 18. 里多托（ridotto）舞会上先有音乐，继以舞蹈；乐声一止，宾客便从池座走上舞台。据伯尼说，这种意大利式娱乐于 1722 年——即斯梯尔推出《有情的恋人》之年——首次传入英格兰。 ↩︎
 
@@ -100,11 +101,12 @@
 25. This character has no prototype in Terence’s *Andria*. ↩︎
 
 ===Chinese===
+
 21. Leer，抛送媚眼。 ↩︎
 
 22. 参见本书「格丽泽尔达」条。 ↩︎
 
-23. 在《米尔扎的幻象》（《旁观者》第 159 期）中，艾迪生描绘了好人死后栖居的极乐诸岛。「倘若一生给了你挣得这般报偿的机会，它还会显得悲惨吗？」 ↩︎
+23. 在《米尔扎的幻景》（《旁观者》第 159 期）中，艾迪生描绘了好人死后栖居的极乐诸岛。「倘若一生给了你挣得这般报偿的机会，它还会显得悲惨吗？」 ↩︎
 
 24. 在泰伦提乌斯笔下，格莉塞里乌姆（Glycerium）与克吕西斯（Chrysis）——一个妓女、她名义上的姐姐——一同来到雅典，潘菲卢斯是在克吕西斯家中与她结识的。 ↩︎
 

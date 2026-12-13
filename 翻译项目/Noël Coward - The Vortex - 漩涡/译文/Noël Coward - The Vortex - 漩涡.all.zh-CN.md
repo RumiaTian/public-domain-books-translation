@@ -6,7 +6,7 @@ To
 with a good deal of gratitude
 
 ===Chinese===
-谨以
+谨献给
 
 **G. 卡尔索普（G. Calthrop）**
 
@@ -426,7 +426,7 @@ Persons shown are **Helen Saville** and **Pauncefort Quentin**. **Helen Saville*
 
 **庞尼**：真是糟糕透顶！
 
-**克拉拉**：当然，不会有人听我唱的——他们全都忙着躲开茶杯、搜寻香槟去了。
+**克拉拉**：当然，不会有人听我唱的——他们全都忙着躲开果酒、搜寻香槟去了。
 
 **海伦**：你唱什么？
 
@@ -810,7 +810,7 @@ Persons shown are **Helen Saville** and **Pauncefort Quentin**. **Helen Saville*
 **Pawnie**：It’s going to be *amazing*—what a cast, my dear! Marvelous Selwyn Steele, Nora Dean, and that perfect woman, Lily Burfield—
 
 ===Chinese===
-**弗洛伦斯**：*（笑着。）* 庞尼，你们对她也太狠了。
+**弗洛伦斯**：*（笑着。）* 庞尼，你对她也太狠了。
 
 **庞尼**：她搅扰我的气场。
 
@@ -1302,7 +1302,7 @@ Persons shown are **Helen Saville** and **Pauncefort Quentin**. **Helen Saville*
 **Helen**：You’re ten years older than I am, but when I’m your age I shall be twenty years older than you.
 
 ===Chinese===
-**海伦**：我不认为他爱我——真的。我很清楚他*曾经*狂热地痴迷过一阵，可那股劲儿如今有点儿淡了。我开始看清他的本来面目了。……
+**海伦**：我不觉得他是真心爱你——真的。我很清楚他*曾经*狂热地痴迷过一阵，可那股劲儿如今有点儿淡了。我开始看清他的本来面目了。……
 
 **弗洛伦斯**：不，不，不是这么回事——你不明白——
 
@@ -1618,7 +1618,7 @@ Persons shown are **Helen Saville** and **Pauncefort Quentin**. **Helen Saville*
 
 **尼基**：别傻了——说真的，我一点儿都不在乎。
 
-**弗洛伦斯**：我就知道——你安安静静在这儿吃顿晚饭，之后再到大使馆来找我们。
+**弗洛伦斯**：有了——你安安静静在这儿吃顿晚饭，之后再到「大使馆」夜总会来找我们。
 
 **尼基**：要玩到很晚吗？
 
@@ -1990,7 +1990,7 @@ Persons shown are **Helen Saville** and **Pauncefort Quentin**. **Helen Saville*
 
 **尼基**：那她立刻就会喜欢你——说不定喜欢过了头，我倒要吃醋了。
 
-**弗洛伦斯**：你们俩最好一块儿在这儿吃晚饭，然后一道去大使馆。她多大了？
+**弗洛伦斯**：你们俩最好一块儿在这儿吃晚饭，然后一道去「大使馆」夜总会。她多大了？
 
 **尼基**：二十三。
 
@@ -2250,7 +2250,7 @@ Persons shown are **Helen Saville** and **Pauncefort Quentin**. **Helen Saville*
 
 **邦蒂**：一样，一模一样——不过没亲眼见到之前，我怎么也不肯信。
 
-**弗洛伦斯**：把那件漂亮极了的斗篷脱了，来支烟。我得赶紧去换衣服了，已经*迟到得不像话*了，不过你们俩今晚就在这儿吃饭，饭后到大使馆去跟汤姆·维里安和我碰头。
+**弗洛伦斯**：把那件漂亮极了的斗篷脱了，来支烟。我得赶紧去换衣服了，已经*迟到得不像话*了，不过你今晚就和尼基在这儿吃饭，饭后到「大使馆」夜总会去跟汤姆·维里安和我碰头。
 
 **邦蒂**：汤姆·维里安？……
 
@@ -2828,7 +2828,7 @@ Preston … bring us some cocktails. …
 
 **普雷斯顿**：好的，先生。
 
-*（他下。）*
+*（她下。）*
 
 ===Original===
 **Bunty**：I can laugh now.
@@ -2888,7 +2888,7 @@ Preston … bring us some cocktails. …
 ===Chinese===
 **邦蒂**：*（举起鸡尾酒。）* 敬旧日时光，汤姆。
 
-**汤姆**：*（同样举杯。）* 回头见！
+**汤姆**：*（同样举杯。）* 干杯！
 
 *（幕落。）*
 
@@ -2906,7 +2906,7 @@ There must be a feeling of hectic amusement and noise, and the air black with ci
 
 幕启时正值周末聚会那天的星期日，晚饭刚过——留声机放着音乐，谈话声嗡嗡不断。克拉拉·希伯特——一位形容枯瘦的女高音——正与汤姆·维里安跳舞，海伦与庞尼跳，尼基与邦蒂跳。弗洛伦斯坐在炉边高背长凳上，同布鲁斯·费尔莱特（Bruce Fairlight）作知性交谈；这位一脸严肃的剧作家，笔下尽是污浊凄凉，深得生活相对奢华的人们的激赏。
 
-全场要有一种亢奋的喧闹欢腾，空气被香烟的烟雾和最高的级形容词熏得发黑。本场前半段，人人都要显得同时在说话，但跳舞者口中的台词，必须掐准说话人经过台口的一刻送到观众耳中。这场戏排起来恐怕极难，却绝对不可或缺。
+全场要有一种亢奋的喧闹欢腾，空气被香烟的烟雾和最高级形容词熏得发黑。本场前半段，人人都要显得同时在说话，但跳舞者口中的台词，必须掐准说话人经过台口的一刻送到观众耳中。这场戏排起来恐怕极难，却绝对不可或缺。
 
 ===Original===
 **Helen**：It’s much too fast, Nicky.
@@ -2928,7 +2928,7 @@ There must be a feeling of hectic amusement and noise, and the air black with ci
 
 **庞尼**：打完仗我就跳不好舞了，也不知道为什么。
 
-**弗洛伦斯**：可你上一部戏真有力度，她吓得半疯地闯进来，把一切细枝末节都描述了一遍。
+**弗洛伦斯**：可你最后一幕真有力度，她吓得半疯地闯进来，把一切细枝末节都描述了一遍。
 
 ===Original===
 **Bruce**：I try to write as *honestly* as possible.
@@ -2964,7 +2964,7 @@ There must be a feeling of hectic amusement and noise, and the air black with ci
 **Tom**：Shall we stop?
 
 ===Chinese===
-**邦蒂**： 这想法蠢透了。
+**邦蒂**：这想法蠢透了。
 
 **海伦**：亲爱的，那是你见过的最「俏」的样式，只可惜颜色不对。
 
@@ -3098,7 +3098,7 @@ There must be a feeling of hectic amusement and noise, and the air black with ci
 
 **布鲁斯**：我先警告你，我跳得很糟。
 
-*（他与她跳起舞来，并且当场印证了自己的警告。克拉拉·希伯特一屁股坐到钢琴旁尼基身边的琴凳上，用一根手指在高音区跟着他弹的曲调摸索。海伦和庞尼站在紧贴台口的地方，抽着烟聊天；两人半个背朝着观众，但她们的话必须让观众听得清清楚楚。）*
+*（他与她跳起舞来，并且当场印证了自己的警告。克拉拉·希伯特一屁股坐到钢琴旁尼基身边的琴凳上，用一根手指在高音区跟着他弹的曲调摸索。海伦和庞尼站在紧贴台口的地方，抽着烟聊天；两人半个背朝着观众，但他们的话必须让观众听得清清楚楚。）*
 
 ===Original===
 **Helen**：Tom Veryan doesn’t dance as well as he thinks he does.
@@ -3610,7 +3610,7 @@ There must be a feeling of hectic amusement and noise, and the air black with ci
 **Florence**：It doesn’t matter. I thought I did. We’d better dine at Claridges.
 
 ===Chinese===
-**弗洛伦斯**：你常常上来听日场戏，散了戏我开车送你回去。
+**弗洛伦斯**：你常常上来看日场戏，散了戏我开车送你回去。
 
 **汤姆**：带劲极了！
 
@@ -3798,7 +3798,7 @@ There must be a feeling of hectic amusement and noise, and the air black with ci
 
 **弗洛伦斯**：那是没有教养。
 
-**尼基**：*（狠狠敲下一个琴键。）*
+**尼基**：*（狠狠敲下一个琴键。）* 如今谁还在乎这个？我们人人都有发表意见的权利。
 
 **弗洛伦斯**：她好像忘了，我比她大得多。
 
@@ -4916,7 +4916,7 @@ I say, Bunty—
 
 **尼基**：总比被感伤弄得模糊一片强。
 
-*（邦蒂又点上一支烟，蹬掉鞋子，跨坐到炉边长凳上，烤起火来。）*
+*（邦蒂又点上一支烟，蹬掉鞋子，跨坐到炉边长凳上，烤起脚来。）*
 
 *（克拉拉·希伯特上。）*
 
@@ -5142,7 +5142,7 @@ I say, Bunty—
 
 **尼基**：还不呢，求你了，亲爱的妈妈——我玩得多开心呐！
 
-*（他怒冲冲地摔机而去。）*
+*（他怒冲冲地拂袖而去。）*
 
 **庞尼**：我一向就知道，欧洲大陆对年轻人是致命的。
 
@@ -5236,7 +5236,7 @@ I say, Bunty—
 **Bruce**：Good night.
 
 ===Chinese===
-**庞尼：** 以精绝的准头奉命照办，亲爱的。
+**庞尼**：以精绝的准头奉命照办，亲爱的。
 
 **弗洛伦斯**：*（她与海伦上楼时。）* 哪位替我告诉汤姆，把牛奶送到我房里来。
 
@@ -5514,7 +5514,7 @@ I say, Bunty—
 
 *（他拾起她的鞋；她穿上，一直抽抽噎噎地哭着。）*
 
-**汤姆**：我说，老姑娘，你还是上床去的好，行不行？你太激动了！
+**汤姆**：我说，好姑娘，你还是上床去的好，行不行？你太激动了！
 
 ===Original===
 **Bunty**：He said beastly things.
@@ -5592,7 +5592,7 @@ I say, Bunty—
 
 **尼基**：*（看见邦蒂脸上的泪。）* 怎么了——有人受伤了吗？
 
-**弗洛伦斯**：*（凶多吉少地。）* 没有，没受伤！
+**弗洛伦斯**：*（阴沉沉地。）* 没有，没受伤！
 
 ===Original===
 **Bunty**：I banged my hand, that’s all.
@@ -5728,7 +5728,7 @@ The scene is **Florence’s** bedroom the same night. About two hours have elaps
 **Helen** is standing by the window, fully dressed; she is holding the curtain aside, and a bar of moonlight comes in to mingle with the amber of the dressing-table lights. **Florence** is obviously extremely hysterical.
 
 ===Chinese===
-场景仍是弗洛伦斯的卧室，同一个夜晚。约莫过了两个钟头。幕启时，弗洛伦斯脸朝下伏在床上；她穿着一件极美但略显奇异的晨衣。
+场景为弗洛伦斯的卧室，同一个夜晚。约莫过了两个钟头。幕启时，弗洛伦斯脸朝下伏在床上；她穿着一件极美但略显奇异的晨衣。
 
 海伦站在窗边，衣装齐整；她把窗帘撩在一旁，一道月光透进来，与梳妆台琥珀色的灯光交融。弗洛伦斯显然歇斯底里得厉害。
 
@@ -5774,7 +5774,7 @@ The scene is **Florence’s** bedroom the same night. About two hours have elaps
 
 **海伦**：*（离开窗边。）* 不是邦蒂，也会是别人——你难道看不出这是必然的吗？
 
-**弗洛伦斯**：她们怎么敢！——在这儿！——在这幢房子里！
+**弗洛伦斯**：他们怎么敢！——在这儿！——在这幢房子里！
 
 ===Original===
 **Helen**：That’s a little thing; it doesn’t matter at all.
@@ -6116,7 +6116,7 @@ The scene is **Florence’s** bedroom the same night. About two hours have elaps
 ===Chinese===
 **弗洛伦斯**：海伦！
 
-**海伦**：方才那一阵，你难得地真受了回苦，某种意义上我倒高兴，因为它证明你还存着一份真情。现在你却在给它上光——用你回潮的虚荣把它闷死；要不了多久，你就不会再难过了——只剩下怨毒。
+**海伦**：方才那一阵，你难得地真受了回苦，某种意义上我倒高兴，因为它证明你还存着一份真情。现在你却在把它粉饰过去——用你回潮的虚荣把它闷死；要不了多久，你就不会再难过了——只剩下怨毒。
 
 **弗洛伦斯**：别这么数落我——我难受极了。
 
@@ -6408,7 +6408,7 @@ The scene is **Florence’s** bedroom the same night. About two hours have elaps
 ===Chinese===
 **弗洛伦斯**：我告诉你，我根本不知道你在说什么。
 
-**尼基**：母亲——别再这样了；没有用的。咱们已经到了一个关口；走到哪里——做什么，都逃不开它。我知道咱们俩都不算意志坚强、能干出众，闯过去的希望不大——可是试试吧。再装下去没有意义——我们的生活时时刻刻都由伪装砌成。多少年来——打我开始会思考起，我一直在替我心中您的幻影打气撑腰。人们说过些闲话，没料到我是您的儿子，我就硬说那是出于刻薄和嫉妒。我注意过一些事——些微小的、见不得人的小事件——我把它们扫到一边，不再多想，因为您是我的母亲——聪明、美丽、成功——自然人们*就是要*中伤您，*正因为*您这么美——而现在我*知道了*——他们说对了！
+**尼基**：母亲——别再这样了；没有用的。咱们已经到了一个关口；走到哪里——做什么，都逃不开它。我知道咱们俩都不算意志坚强、能干出众，闯过去的希望不大——可是试试吧。再装下去没有意义——我们的生活时时刻刻都由伪装砌成。多少年来——打我开始会思考起，我一直在替我心中您的幻影打气撑腰。人们说过些闲话，没料到我是您的儿子，我就硬说那是出于刻薄和嫉妒。我注意过一些事——一些微小的、见不得人的小事件——我把它们扫到一边，不再多想，因为您是我的母亲——聪明、美丽、成功——自然人们*就是要*中伤您，*正因为*您这么美——而现在我*知道了*——他们说对了！
 
 **弗洛伦斯**：尼基——我求求你——这就走吧——让我一个人待着。
 
@@ -6640,7 +6640,7 @@ The scene is **Florence’s** bedroom the same night. About two hours have elaps
 
 **弗洛伦斯**：尼基——别说了——别说了——
 
-**尼基**：我们又怎么自救？我们在一团卑污的旋涡里打转。眼前是个机会——你难道看不见——认清真相的机会——我们唯一的机会。
+**尼基**：我们又怎么自救？我们在一团卑污的旋涡里打转。眼前是个机会——您难道看不见——认清真相的机会——我们唯一的机会。
 
 **弗洛伦斯**：哦，尼基，快住手——走开！
 
@@ -7040,7 +7040,7 @@ That doesn’t make it any better.
 ===Chinese===
 **尼基**：我爱您，真的——所以才这么可怕。
 
-*（他跪倒在她身边，把脸埋进她的裙兜。）*
+*（他跪倒在她身边，把脸埋进她的膝头。）*
 
 **弗洛伦斯**：不。不，不可怕——别那么说——我也爱你。
 

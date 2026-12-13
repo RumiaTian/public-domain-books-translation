@@ -36,7 +36,7 @@ Erginus, one of the Argonauts. The occasion was the funeral games for Thoas, que
 
 - 
 
-注释家解为暗指品达的劲敌——凯俄斯岛（Ceos）诗人西摩尼得斯（Simonides）及其侄巴克基利得斯（Bacchylides）。↩︎
+注释家解为暗指品达的劲敌——凯奥斯岛（Ceos）诗人西摩尼得斯（Simonides）及其侄巴克基利得斯（Bacchylides）。↩︎
 
 - 
 
@@ -163,11 +163,11 @@ Here begins Pindar’s intercession for the forgiveness and restoration to his c
 ===Chinese===
 - 
 
-希伦（Hiero）之子，埃特纳（Etna）的统治者。此一家系中的狄诺墨涅斯（Deinomenes），则指希伦的父亲。↩︎
+希耶罗（Hiero）之子，埃特纳（Etna）的统治者。此句中的狄诺墨涅斯（Deinomenes），则指希耶罗的父亲。↩︎
 
 - 
 
-许罗斯（Hyllus）是赫拉克勒斯之子，为一支多利安（Dorian）部族的先祖。帕姆菲洛斯（Pamphylus）是赫拉克勒斯的盟友埃吉米俄斯（Aigimius）之子，为另一支多利安部族——即殖民叙拉古（Syracuse）者——的先祖。↩︎
+许罗斯（Hyllus）是赫拉克勒斯之子，为一支多里安（Dorian）部族的先祖。帕姆菲洛斯（Pamphylus）是赫拉克勒斯的盟友埃吉米俄斯（Aigimius）之子，为另一支多里安部族——即殖民叙拉古（Syracuse）者——的先祖。↩︎
 
 - 
 
@@ -175,7 +175,7 @@ Here begins Pindar’s intercession for the forgiveness and restoration to his c
 
 - 
 
-意大利南部的西洛克里斯（Western Lokris），曾赖希伦之斡旋而免遭入侵。↩︎
+意大利南部的西洛克里斯（Western Lokris），曾赖希耶罗之斡旋而免遭入侵。↩︎
 
 - 
 
@@ -259,7 +259,7 @@ Like Achilles. ↩︎
 
 - 
 
-忒亚（Theia）乃司一切光明之女神：司诸天体，司黄金——黄金是*par excellence*的光明之金属——因而亦司其他形态的财富。↩︎
+忒亚（Theia）乃司一切光明之女神：司诸天体，司黄金——黄金是名副其实的光明之金属——因而亦司其他形态的财富。↩︎
 
 - 
 

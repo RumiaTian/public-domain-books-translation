@@ -1,4 +1,4 @@
-## I Distressing Scene in a Hotel / 一 旅馆里的恼人一幕
+## I Distressing Scene in a Hotel / I 旅馆里的恼人一幕
 
 ===Original===
 “I say, laddie!” said Archie.
@@ -8,9 +8,9 @@
 “I want to see the manager.”
 
 ===Chinese===
-「我说，老兄！」阿奇说。
+「我说，小老弟！」阿奇说。
 
-「先生，有何吩咐？」柜台职员应声敏捷。环球大饭店（Hotel Cosmopolis）的雇员个个敏捷，这是老板丹尼尔·布鲁斯特（Daniel Brewster）先生坚持要办到的事项之一；何况他本人总在旅馆大厅里转来转去，亲自盯着各项事务，所以谁也万万松懈不得。
+「先生，有何吩咐？」账台职员机警地应道。环球大饭店（Hotel Cosmopolis）的雇员个个敏捷，这是老板丹尼尔·布鲁斯特（Daniel Brewster）先生坚持要办到的事项之一；何况他本人总在旅馆大厅里转来转去，亲自盯着各项事务，所以谁也一刻松懈不得。
 
 「我要见经理。」
 
@@ -26,7 +26,7 @@ Archie looked at him doubtfully.
 
 阿奇将信将疑地打量他。
 
-「这个嘛，实不相瞒，我亲爱的柜台老兄，」他说，「我想闹出一场惊天动地的大乱子，把你捎带进去未免不太公道。为什么偏偏是你呢，我的意思是说？我想把他的脑袋搁在银盘里端上来的那个混蛋，是那位该死的经理。」
+「这个嘛，实不相瞒，我亲爱的账台老兄，」他说，「我想闹出一场惊天动地的大乱子，把你捎带进去未免不太公道。为什么偏偏是你呢，我的意思是说？我想把他的脑袋搁在银盘里端上来的那个混蛋，是那位该死的经理。」
 
 ===Original===
 At this point a massive, grey-haired man, who had been standing close by, gazing on the lobby with an air of restrained severity, as if daring it to start anything, joined in the conversation.

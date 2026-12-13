@@ -1,4 +1,5 @@
 ## XIX A Strange Symposium / 十九 奇异的座谈会
+
 ===Original===
 It came upon me with something of a shock of surprise to find the scrap of paper still tacked to the oak of Thorndyke’s chambers. So much had happened since I had last looked on it that it seemed to belong to another epoch of my life. I removed it thoughtfully and picked out the tack before entering, and then, closing the inner door, but leaving the oak open, I lit the gas and fell to pacing the room.
 
@@ -159,7 +160,7 @@ Inspector Badger was thunderstruck. Also he was visibly annoyed. The salt which 
 The distance from the Temple to Lincoln’s Inn is not great. In five minutes we were at the gateway in Chancery Lane, and a couple of minutes later saw us gathered round the threshold of the stately old house in New Square.
 
 ===Chinese===
-从坦普尔到林肯律师学院路途不远。五分钟工夫，我们已到大法官巷（Chancery Lane）的院门口；再过两分钟，一行人便齐集在新广场那座气派老宅的门阶前。
+从内殿到林肯律师学院路途不远。五分钟工夫，我们已到大法官巷（Chancery Lane）的院门口；再过两分钟，一行人便齐集在新广场那座气派老宅的门阶前。
 
 ===Original===
 “Seems to be a light in the first-floor front,” said Badger. “You’d better move away before I ring the bell.”
@@ -387,7 +388,7 @@ Mr. Jellicoe’s head disappeared and the window closed. After a short pause we
 “They are Doctor Berkeley and Doctor Jervis,” said Thorndyke.
 
 ===Chinese===
-“这两位是伯克利博士和杰维斯博士。”桑代克说。
+“这两位是伯克利医生和杰维斯医生。”桑代克说。
 
 ===Original===
 “Ha!” said Mr. Jellicoe; “very kind and attentive of them to call. Pray, come in, gentlemen. I am sure you will be interested to hear our little discussion.”
@@ -417,7 +418,7 @@ He held the door open with a certain stiff courtesy, and we all entered the hall
 “Since last Monday evening, when I had the pleasure of seeing you conversing with my friend Doctor Berkeley at the Inner Temple gate, and then inferred that you were retained in the case. That was a circumstance that had not been fully provided for. May I offer you gentlemen a glass of sherry?”
 
 ===Chinese===
-“从上礼拜一晚上起。那晚我有幸看见您在内殿大门口与敝友伯克利博士交谈，随即推断您已受聘承办此案。这一层情形，原是未曾完全料到的。几位先生可要来一杯雪利酒？”
+“从上礼拜一晚上起。那晚我有幸看见您在内殿大门口与敝友伯克利医生交谈，随即推断您已受聘承办此案。这一层情形，原是未曾完全料到的。几位先生可要来一杯雪利酒？”
 
 ===Original===
 As he spoke he placed on the table a decanter and a tray of glasses, and looked at us interrogatively with his hand on the stopper.
@@ -669,7 +670,7 @@ Thorndyke acquiesced with a bow, and Mr. Jellicoe, having seated himself in his
 “Nearly two years had passed before I heard anything more of the case. Then it was brought to my notice by my friend, Doctor Berkeley, and I became acquainted with certain new facts, which I will consider in the order in which they became known to me.
 
 ===Chinese===
-“此后近两年，此案再无音讯。后来，我的朋友伯克利博士把它引到了我的眼前，我这才得知若干新的事实。下面我便按它们为我所知的先后，逐一考量。
+“此后近两年，此案再无音讯。后来，我的朋友伯克利医生把它引到了我的眼前，我这才得知若干新的事实。下面我便按它们为我所知的先后，逐一考量。
 
 ===Original===
 “The first new light on the case came from the will. As soon as I had read the document I felt convinced that there was something wrong. The testator’s evident intention was that his brother should inherit the property, whereas the construction of the will was such as almost certainly to defeat that intention. The devolution of the property depended on the burial clause﻿—clause two; but the burial arrangement would ordinarily be decided by the executor, who happened to be Mr. Jellicoe. Thus the will left the disposition of the property under the control of Mr. Jellicoe, though his action could have been contested.
@@ -687,7 +688,7 @@ Thorndyke acquiesced with a bow, and Mr. Jellicoe, having seated himself in his
 “But the most startling peculiarity of the will was the way in which it fitted the circumstances of the disappearance. It looked as if clause two had been drawn up with those very circumstances in view. Since, however, the will was ten years old, this was impossible. But if clause two could not have been devised to fit the disappearance, could the disappearance not have been devised to fit clause two? That was by no means impossible: under the circumstances it looked rather probable. And if it had been so contrived, who was the agent in that contrivance? Hurst stood to benefit, but there was no evidence that he even knew the contents of the will. There only remained Mr. Jellicoe, who had certainly connived at the misdrawing of the will for some purpose of his own﻿—some dishonest purpose.
 
 ===Chinese===
-“但遗嘱最令人骇异之处，在于它与失踪情形丝丝入扣的贴合。第二条仿佛正是照着那些情形拟出来的。然而遗嘱已有十年之龄，这便不可能了。可是，倘若不是第二条为失踪案量身而设，那么，会不会是失踪案为第二条量身而设呢？这绝非不可能：在此情形之下，反倒颇有可能。倘若真是这样筹划的，那筹划之人又是谁？赫斯特可以得利，却无证据表明他连遗嘱的内容都不甚了了。剩下的便只有杰利科先生——他确曾对遗嘱的错拟听之任之，为他自己的某种目的——某种见不得人的目的。
+“但遗嘱最令人骇异之处，在于它与失踪情形丝丝入扣的贴合。第二条仿佛正是照着那些情形拟出来的。然而遗嘱已有十年之龄，这便不可能了。可是，倘若不是第二条为失踪案量身而设，那么，会不会是失踪案为第二条量身而设呢？这绝非不可能：在此情形之下，反倒颇有可能。倘若真是这样筹划的，那筹划之人又是谁？赫斯特可以得利，却无证据表明他甚至知晓遗嘱的内容。剩下的便只有杰利科先生——他确曾对遗嘱的错拟听之任之，为他自己的某种目的——某种见不得人的目的。
 
 ===Original===
 “The evidence of the will, then, pointed to Mr. Jellicoe as the agent in the disappearance, and, after reading it, I definitely suspected him of the crime.
@@ -789,7 +790,7 @@ He bowed stiffly to Thorndyke (who returned his bow with equal stiffness), light
 “Doctor Berkeley’s observations,” Thorndyke resumed, “together with the medical evidence at the inquest, led me to certain conclusions.
 
 ===Chinese===
-“伯克利博士的查验所得，”桑代克续道，“连同验尸庭审讯中的医学证词，使我得出了若干结论。
+“伯克利医生的查验所得，”桑代克续道，“连同验尸庭审讯中的医学证词，使我得出了若干结论。
 
 ===Original===
 “Let me state the facts which were disclosed.

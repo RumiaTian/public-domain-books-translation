@@ -136,7 +136,7 @@ Not since early boyhood had Jimmy descended stairs with such a rare burst of spe
 
 「我下楼下得急了点儿。」
 
-「你是怕叫布加布鬼（boogaboos）逮了去？」她笑道。「我是想起自己小时候了。我老怕那种东西。天黑了下到自己屋里去，我总是一路飞跑——除非能央动什么人牵着我的手，去也奉陪，回也奉陪。」
+「你是怕叫妖怪（boogaboos）逮了去？」她笑道。「我是想起自己小时候了。我老怕那种东西。天黑了要回自己屋里去，我总是一路飞跑——除非能央动什么人牵着我的手，去也奉陪，回也奉陪。」
 
 ===Original===
 Her spirits had risen with Jimmy’s arrival. Things had been happening that worried her. She had gone out onto the terrace to be alone. When she heard his footsteps she had dreaded the advent of some garrulous fellow guest, full of small talk. Jimmy, somehow, was a comfort—he did not disturb the atmosphere. Little as they had seen of each other, something in him—she could not say what—had drawn her to him. He was a man, she felt instinctively, she could trust.

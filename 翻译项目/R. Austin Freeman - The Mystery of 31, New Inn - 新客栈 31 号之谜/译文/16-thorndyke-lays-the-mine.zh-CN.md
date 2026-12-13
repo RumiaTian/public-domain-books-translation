@@ -188,11 +188,11 @@ I took up the letter and read aloud:
 ===Chinese===
 > “本案我已极其仔细地查究过，现在毫不怀疑：那第二份遗嘱是一件伪造文书。刑事诉讼程序，我想，势将难免；但在那之前，以先行提出一份知会备忘为明智之举。
 > “您若能于明晚拨冗莅临敝寓一叙，我们可以把这案子从容细谈；如蒙携斯蒂芬·布莱克莫尔先生同来，我尤为欣幸；他亲历诸事，又与有关各方相识，对于澄清若干隐晦细节，当大有助益。
-> 您忠实的，
+> 谨此致意，
 
- 约翰·伊夫林·桑代克（John Evelyn Thorndyke）
+ 您忠实的，
 
-
+ **约翰·伊夫林·桑代克**（John Evelyn Thorndyke）
 > C. F. 马奇蒙特先生台启”
 
 ===Original===
@@ -295,7 +295,7 @@ Here Thorndyke smiled mischievously﻿—I understood the meaning of that smile 
 “I have given it up,” I answered. “To my paralysed brain, the Blackmore case is like an endless algebraical problem propounded by an insane mathematician.”
 
 ===Chinese===
-“我已经放弃了，”我答道。“在我这瘫痪了的脑子里，布莱克莫尔案活像一个疯白数学家出的、一道没完没了的代数题。”
+“我已经放弃了，”我答道。“在我这瘫痪了的脑子里，布莱克莫尔案活像一个疯狂数学家出的、一道没完没了的代数题。”
 
 ===Original===
 Thorndyke laughed at my comparison, which I flatter myself was a rather apt one.

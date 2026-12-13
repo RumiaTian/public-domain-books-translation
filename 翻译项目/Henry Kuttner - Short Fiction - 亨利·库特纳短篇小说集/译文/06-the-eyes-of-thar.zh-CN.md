@@ -18,8 +18,6 @@ Now they were hunting him.
 
 如今，是他们在猎捕他。
 
----
-
 ===Original===
 The girl—he had not thought of her for years; he did not want to remember. He had been young when it happened. Of Earth stock, he had during a great Martian drought become godson to an old shaman of Klanvahr, one of the priests who still hoarded scraps of the forgotten knowledge of the past, glorious days of Martian destiny, when bright towers had fingered up triumphantly toward the Eyes of Thar.
 
@@ -38,8 +36,6 @@ The girl would not have known him now. He had gone out into the spaceways, and t
 
 如今那姑娘已认不出他了。他闯进了星际航道，岁月改变了他。他依旧削瘦，眼睛依旧幽暗浑浊，如同背阴处的一泓山间湖水，可他变得干练、坚韧、冷硬，一举一动带着食肉猛兽那久经磨砺的危险迅捷——至于道德，丹坦没有值得一提的东西。他犯下的诫命不止十条。在行星之间，在毗邻外层黑暗的遥远世界里，诫命本就不止十条。而丹坦把它们全都践踏了个遍。
 
----
-
 ===Original===
 In the end there was still the dull, sickening hopelessness, part loneliness, part something less definable. Hunted, he came back to Klanvahr, and when he came, men of the Redhelms died. They did not die easily.
 
@@ -50,15 +46,14 @@ He paused, flattening himself against an outcrop of rock, and looked back. It wa
 And first, he must regain a little strength. There was no water in his canteen. His throat was dust-dry, and his tongue felt swollen and leathery. Moving his shoulders uneasily, his dark face impassive, Dantan found a pebble and put it in his mouth, though he knew that would not help much. He had not tasted water for—how long? Too long, anyhow.
 
 ===Chinese===
+
 到头来，心里仍是那种隐隐的、令人作呕的绝望，一半是孤独，一半是些更难名状的东西。他遭人追捕，便回到克兰瓦尔；而他一来，红盔族的人就得死。他们死得并不轻松。
 
-可这一回，猎人的是他们，不是他。他们截断了他回到飞行车的路，此刻正像猎犬一样循迹追来。上那一仗，他差点被缴了械。红盔族不会丢失踪迹；世世代代，他们都在火星垂死的冻原上循迹追踪。
+可这一回，猎捕的是他们，不是他。他们截断了他回到飞行车的路，此刻正像猎犬一样循迹追来。上那一仗，他差点被缴了械。红盔族不会丢失踪迹；世世代代，他们都在火星垂死的冻原上循迹追踪。
 
 他停住脚，把身子紧贴在一块凸岩上，回头张望。天很黑；塔尔之眼还没有升起，灿亮的星光在他身后那片混乱的山坡上投下一种惨白的、麻风病似的光——巨石崩裂、独石嶙峋，如峡谷般参差地奔向地平线，那是每一颗衰老收缩的世界都必定要显出的宇宙性残破。他看不见追兵，但他们正在赶来。他们还远远落在后面。可这无关紧要；他必须兜圈子——兜圈子——
 
 而首先，他得恢复一点气力。水壶里一滴水也没有了。他喉咙干得冒烟，舌头又胀又涩，像皮革一样。他不安地耸了耸肩，黝黑的脸没有一丝表情，摸到一枚小石子放进嘴里，虽然他知道这无济于事。他有多久没尝过水的滋味了——多久？反正太久了。
-
----
 
 ===Original===
 Staring around, he took stock of resources. He was alone—what was it the old shaman had once told him? “You are never alone in Klanvahr. The living shadows of the past are all around you. They cannot help, but they watch, and their pride must not be humbled. You are never alone in Klanvahr.”
@@ -78,8 +73,6 @@ Well—he knew Klanvahr.
 
 好吧——他熟悉克兰瓦尔。
 
----
-
 ===Original===
 A half mile farther he found the arroyo, not too deep—fifty feet or less, with jagged walls easy to descend. He could hear the trickle of water, though he could not see it, and his thirst became overpowering. But caution made him clamber down the precipice warily. He did not drink till he had reconnoitered and made sure that it was safe.
 
@@ -93,8 +86,6 @@ There might be possibilities in this canyon. The stream had only lately been div
 想到这里，丹坦的薄嘴唇不禁一撇。一个被红盔族追杀的人，还谈什么安全？这念头实在够荒唐的。他会死——他必死无疑；但他不打算独自去死。这一回他们也许抓住了他，可这场猎杀不会轻松，也不会没有代价。要是他能找到什么武器，什么埋伏之地——给猎人们设下什么圈套——
 
 这条峡谷里或许有机会。溪水是不久前才改入这条水道的；迹象很明显。丹坦若有所思地溯流而上。他没有玩水中掩踪的把戏；红盔族精明得很，骗不过。不，答案必须另寻。
-
----
 
 ===Original===
 A mile or so farther along he found the reason for the diverted stream. Landslide. Where water had chuckled and rustled along the left-hand branch before, now it took the other route. Dantan followed the dry canyon, finding the going easier now, since Phobos had risen … an Eye of Thar. “The Eyes of the god miss nothing. They move across the world, and nothing can hide from Thar, or from his destiny.”
@@ -114,8 +105,6 @@ A curving line broke it. Scraping vigorously, Dantan discovered that this marked
 
 一道弧线截开了它。丹坦用力刮擦，发现那是一扇椭圆形舱门的轮廓，水平放置，还带着某种把手，只是被泥土结结实实地封死在凹槽里。丹坦的嘴唇抿得极薄，眼睛熠熠发亮。一处埋伏——一件对付红盔族的武器——这扇失落的门后无论藏着什么，都值得查探，对一个死定了的人尤其如此。
 
----
-
 ===Original===
 With water from the brook and a sliver of sharp stone, he pried and chiseled until the handle was fairly free from its heavy crust. It was a hook, like a shepherd’s crook, protruding from a small bowl-shaped depression in the door. Dantan tested it. It would not move in any direction. He braced himself, legs straddled, body half doubled, and strained at the hook.
 
@@ -129,8 +118,6 @@ Beneath him the door slid down and swung aside, and the darkness below gave plac
 血液冲击着他的眼球后部。太阳穴里嗡嗡擂响，他猛地直起身，以为是红盔族的脚步声。随即他讥诮地咧嘴一笑，重新俯身去拽，这一次，把手动了。
 
 脚下那扇门滑落下去，向旁荡开，下面的黑暗让位给一片柔和的光。他看见一条长长的竖井垂直向下，金属井壁上每隔一段距离便凸出一根短桩，成了一架梯子。井底在三十英尺下方；井径只比一个壮汉的肩宽略宽一点。
-
----
 
 ===Original===
 He stood still for a moment, looking down, his mind almost swimming with wonder and surmise. Old, very old it must be, for the stream had cut its own bed out of the rock whose walls rose above him now. Old—and yet these metal surfaces gleamed as brightly as they must have gleamed on the day they were put together—for what purpose?
@@ -149,8 +136,6 @@ He descended.
 下面可能有危险，也可能没有。而身后蜿蜒的峡谷里，危险是确凿无疑的。他伸手上去，略一摸索，把门重新荡回原位。门上有锁，他看出来了，片刻之后便摸清了怎么摆弄它。到目前为止，一切令人满意。只要不被闷死，他暂时躲开了红盔族。这里看不到进气口，可到目前为止他呼吸还算顺畅。等需要发愁的时候再发愁吧。还没等空气稀薄得叫他难受，说不定已有别的更要操心的事了。
 
 他向下走去。
-
----
 
 ===Original===
 At the bottom of the shaft was another door. Its handle yielded with no resistance this time, and Dantan stepped across the threshold into a large, square underground chamber, lit with pale radiance that came from the floor itself, as though light had been poured into the molten metal when it had first been made.
@@ -178,8 +163,6 @@ Yet there was something—
 
 然而有什么东西——
 
----
-
 ===Original===
 “*Sanfel*,” a voice said. “*Sanfel. Coth dr’gchang. Sanfel—sthan!*
 
@@ -197,8 +180,6 @@ The nape of his neck prickled. Here was something he could not understand, and h
 那是一个女人的声音……一个惯于执掌大权的女人的声音，沉静，却莫名地骄傲，仿佛路西法或莉莉丝的声音会是那样。它说的是一种语言，活在世上的人里，懂得的不到半打。……曾有一个伟大的种族全体都说它；如今只有萨满还记得，而懂它的萨满也寥寥无几。丹坦的教父便是其中之一。而丹坦还记得幼时学会的那些仪式的含混音节，足以听懂这骄傲的、无形体的声音在说什么。
 
 他后颈的汗毛竖了起来。这里有种他无法理解的东西，他不喜欢。像嗅到危险的野兽，他向内收缩，不是蹲伏，而是收拢，仿佛站在那里的是个缩小了的人，蓄势待发，等着下一步。只有他的眼睛没有静止。它们来回扫视这间屋子，搜寻那看不见的说话者——搜寻某件武器，等用得上武器的时刻来临时用。
-
----
 
 ===Original===
 His glance came back to the dark screen above the machine. And the voice said again, in the tongue of ancient Klanvahr:
@@ -222,8 +203,6 @@ Out of that blackness the girl’s voice came, after a pause. It was imperious, 
 
 “你不是桑费尔。他在哪儿？你是谁，火星人？”
 
----
-
 ===Original===
 Dantan let himself relax a little. There would be a parley, at any rate. But after that—
 
@@ -246,8 +225,6 @@ Words in the familiar, remembered old language came hesitantly to his lips.
 
 “藏得够严实的了，”丹坦冷冷地告诉她。“也许一千年，甚至一万年，谁知道呢。那扇门一直埋在一条溪水底下——”
 
----
-
 ===Original===
 “There is no water there. Sanfel’s home is on a mountain, and his laboratory is built underground.” The voice rang like a bell. “I think you lie. I think you are an enemy—When I heard the signal summoning me, I came swiftly, wondering why Sanfel had delayed so long. I must find him, stranger. I must! If you are no enemy, bring me Sanfel!” This time there was something almost like panic in the voice.
 
@@ -261,8 +238,6 @@ He said after a moment, “This place has been buried for a long time. And—no 
 “我要是能，我会的，”丹坦说，“可这里除了我没有别人。”他迟疑着，心想屏幕后那个女人莫非是——疯了？从屏幕之外的某个神秘地方说话，用一种死了一千年的语言，呼唤一个也必已死去多年的人——倘若从这间秘室埋藏的年头判断。
 
 过了片刻他说：“这地方已被埋藏很久了。而且——已经有许多个世纪没有人说克兰瓦尔语了。如果那就是你那位桑费尔的语言——”可这念头他无法想下去。倘若桑费尔说的是克兰瓦尔语，那他必早已死去。而屏幕后的说话者——那个认识桑费尔的人，却用一副年轻、甜美、轻快的嗓音说话，丹坦开始觉得这声音耳熟。……他怀疑，莫非疯的是自己。
-
----
 
 ===Original===
 There was silence from the screen. After many seconds the voice spoke again, sadly and with an undernote of terror.
@@ -298,8 +273,6 @@ There was silence from the screen. After many seconds the voice spoke again, sad
 
 “在扎，我们没有行星，也没有太阳。这确实是另一个宇宙。不同到我难以想象你们的世界该是什么样子。”声音沉寂了。
 
----
-
 ===Original===
 And it was a voice he knew. Dantan was nearly sure of that now, and the certainty frightened him. When a man in the Martian desert begins to see or hear impossibilities, he has reason to be frightened. As the silence prolonged itself he began almost to hope that the voice—the implausibly familiar voice—had been only imagination. Hesitantly he said, “Are you still there?” and was a little relieved, after all, to hear her say,
 
@@ -310,15 +283,14 @@ And it was a voice he knew. Dantan was nearly sure of that now, and the certaint
 “Push it forward. There is no harm in that, if you are careful. We can see each other—that is all. But do not touch the lever with the ‘door’ symbol on it. Be certain of that.… Wait!” Sudden urgency was in the voice.
 
 ===Chinese===
+
 而那是一个他认识的声音。丹坦此刻几乎可以肯定了，这份确凿令他心惊。一个人在火星沙漠里开始看见或听见不可能的东西，他就有理由害怕。随着沉默延长，他几乎开始希望那声音——那不可能如此耳熟的声音——只是幻觉。他迟疑地说：“你还在吗？”听到她答话，心里竟松了一口气：
 
-“在，我在这儿。我方才在想。……我需要帮助。不顾一切地需要。我想知道——桑费尔的实验室变样了吗？那台机器还在吗？一定还在，否则我现在就不能同你说话。如果其余的东西还能运转，也许还有机会。……听着。”她的声音急切起来。“我或许用得上你。你看见一根杠杆了吗，猩红色的，上面标着克兰维尔语里‘视’的符号？”
+“在，我在这儿。我方才在想。……我需要帮助。不顾一切地需要。我想知道——桑费尔的实验室变样了吗？那台机器还在吗？一定还在，否则我现在就不能同你说话。如果其余的东西还能运转，也许还有机会。……听着。”她的声音急切起来。“我或许用得上你。你看见一根杠杆了吗，猩红色的，上面标着克兰瓦尔语里‘视’的符号？”
 
 “我看见了，”丹坦说。
 
 “把它推上去。那没有危险，只要你小心。我们能看见彼此——仅此而已。但别碰那根标着‘门’的符号的杠杆。千万记住。……等等！”那声音突然急切起来。
-
----
 
 ===Original===
 “Yes?” Dantan had not moved.
@@ -337,8 +309,6 @@ Inside the cabinet hung a suit of something like space armor, more flexible and 
 丹坦环顾四周。角落里有一只柜子。他慢慢走过去，眼里满是戒备。他不打算仅因那声音耳熟，就在这里放松警惕。……
 
 柜子里挂着一套像是太空装甲的东西，比他见过的任何一种都更柔韧、更贴身，还配着一顶透明的头盔，透过它看东西似乎有种奇异的扭曲。他小心地穿上那套衣服，把丰厚闪亮的褶层拉上身体，心头怪异地想着：自从上一次有人穿过它，这小屋里的时间已停滞了多久。他把头盔戴好，整个房间看上去都微微变了样。必定是偏光的，他断定，尽管单凭这一点解释不了那显而易见的视觉昏暗与畸变。
-
----
 
 ===Original===
 “All ready,” he said after a moment.
@@ -362,8 +332,6 @@ Across the screen above it a blaze of color raged like a sudden shining deluge. 
 
 屏幕上骤然暴起一片狂烈的色彩，像一场突发的闪光洪流。丹坦被炫得暴退一步，抬臂挡住眼睛。
 
----
-
 ===Original===
 When he looked again the colors had cleared. Blinking, he stared—and forgot to look away. For the screen was a window now, with the world of Zha behind it.… And in the center of that window—a girl. He looked once at her, and then closed his eyes. He had felt his heart move, and a nerve jumped in his lean cheek.
 
@@ -381,8 +349,6 @@ He knew that this was not possible. Some outrageous trick of vision made the fac
 那姑娘从屏幕上无动于衷地俯视着他。那张熟悉的、挚爱的脸上没有变化，没有认出的神采。那是很久以前，在克兰瓦尔堡垒里，死于红盔族之手的姑娘的脸。……为了她，这些年来他一直在猎杀红盔族，历尽凶险。为了她，他走上了星际航道，过上了法外之徒的生活。从某种意义上说，也正是为了她，红盔族此刻才在他头顶的峡谷里追捕他。可在这屏幕里，她不认识他。
 
 他知道这是不可能的。是某种荒谬的视觉把戏，使这个来自另一个宇宙的女人的脸和纤细身形，恰似他记忆中那个女人的翻版。但他知道这必是错觉，因为在扎那样迥异的世界里，根本不可能有人类存在，更不可能有一张与他记忆中的姑娘一模一样的脸。
-
----
 
 ===Original===
 Aside from the girl herself, there was nothing to see. The screen was blank, except for vague shapes—outlines—The helmet, he thought, filtered out more than light. He sensed, somehow, that beyond her stretched the world of Zha, but he could see nothing except the shifting, ever-changing colors of the background.
@@ -409,8 +375,6 @@ Dantan’s laugh was harsh with jealousy of that unknown and long-dead Martian.
 “帮助，”奎安娜说，“一件武器。桑费尔答应过我一件武器。他正拼命赶制，冒着极大的风险……如今时间却把他吞吃了——那在你们世界和我的世界之间流速悬殊的、古怪而任性的时间。对我来说那只是昨天——而我仍然需要那件武器。”
 
 丹坦笑了一声，笑声里带着对那个素不相识、早已死去的火星人的醋意，刺耳难听。
-
----
 
 ===Original===
 “Then I’m the wrong man,” he said roughly. “I’ve no weapon. I’ve men tracking me down to kill me, now.”
@@ -450,8 +414,6 @@ Dantan gave her a keen, inquiring look. Did she mean—herself? That same face a
 
 “我记得，”丹坦简短地说。
 
----
-
 ===Original===
 “My world,” she went on, oblivious to the turmoil in his mind, “my world is too different to offer you any shelter, though I suppose you could enter it for a little while, in that protective armor that Sanfel made. But not to stay. We spring from soil too alien to one another’s worlds.… Even this communication is not easy. And there is no safety here in Zha either, now. Now that Sanfel has failed me.”
 
@@ -489,8 +451,6 @@ He described the weapons of his day. But Quiana’s smile was a little scornful 
 他描述了他那个时代的武器。可他讲完时，奎安娜的微笑带着几分轻蔑。
 
 “我们扎人早已越过了使用投射武器的阶段——即便是子弹或射线那样的投射物。它们也伤不到我的敌人。不，我们能以无需——无需光束或炸药的方式毁灭。不，丹坦，你说话用的是你自己宇宙的思路。我们没有共同的基础。时间的涡流在我和桑费尔之间打了个旋，可惜，可它偏偏打了旋，如今我孤立无援。敌人很快就要扑到我了。很快。”
-
----
 
 ===Original===
 She let her shoulders sag and resignation dimmed the remembered vividness of her face. Dantan looked up at her grimly, muscles riding his set jaw. It was almost intolerable, this facing her again in need, and again helpless, and himself without power to aid. It had been bad enough that first time, to learn long afterward that she had died at enemy hands while he was too far away to protect her. But to see it all take place again before his very eyes!
@@ -530,8 +490,6 @@ She let her shoulders sag and resignation dimmed the remembered vividness of her
 
 “你碰不了他。即便现在也有危险。我听到信号时，他就在近旁。这里是他的地界。当我听见钟声，以为桑费尔带着给我的武器回来了，我冒着天大的风险赶到这里。”她的声音低了下去；一种疏离的神情把她的眼睛从他面前遮住了。
 
----
-
 ===Original===
 After a long silence she said, “The Enemy is coming. Turn off the screen, Dantan. And goodbye.”
 
@@ -554,8 +512,6 @@ The Enemy came forward.
 
 敌人走上前来。
 
----
-
 ===Original===
 It was huge and scaled and terrible, human, but not a human; tailed, but no beast; intelligent, but diabolic. He never saw it too clearly, and he was grateful to his helmet for that. The polarized glass seemed to translate a little, as well as to blot out. He felt sure that this creature which he saw—or almost saw—did not look precisely as it seemed to him upon the screen. Yet it was easy to believe that such a being had sprung from the alien soil of Zha. There was nothing remotely like it on any of the worlds he knew. And it was hateful. Every line of it made his hackles bristle.
 
@@ -565,8 +521,6 @@ It carried a coil of brightly colored tubing slung over one grotesque shoulder, 
 它巨大、披鳞、可怖，像人，却不是人；有尾，却不是兽；有智能，却邪恶如魔。他始终没能把它看得真切，为此他感激他的头盔。那偏光玻璃似乎不仅遮蔽，还略作转译。他确信，他看见的——或者说几乎看见的——这个生物，在屏幕上呈现的样子并不就是它真实的模样。然而，相信这样一个存在发源于扎的异质土壤，是很容易的。他知道的任何世界里，都没有稍微与之相似的东西。而且它可憎。它的每一根线条都令他毛发倒竖。
 
 它一侧畸怪的肩膀上扛着一卷色彩鲜亮的管子，那颗怪异的头颅左右摆动着，一步步踏进屏幕，像一件奇特而可怕的机械玩具。它不发出一点声音，它行进的样子单是那份无休无止的单调，便令人胆寒。
-
----
 
 ===Original===
 Abruptly it paused. He thought it had sensed the girl’s presence, somewhere in hiding. It reached for the coil of tubing with one malformed—hand?
@@ -598,8 +552,6 @@ And out of the swirling clouds he saw Quiana break, despair upon her face, her s
 
 接着他看见奎安娜从翻卷的云雾中冲出，一脸绝望，轻薄的衣服在身后飘飞。敌人紧随其后。它已把肩上扛的管子卸下，当它举起那件武器时，奎安娜拼死向旁一闪。随即，一串盲目的闪电从那卷管子里狂暴地喷薄而出。
 
----
-
 ===Original===
 Shattering the patternless obscurity, the blaze of its color burst out, catching Quiana in a cone of expanding, shifting brilliance. And the despair in her eyes was suddenly more than Dantan could endure.
 
@@ -617,8 +569,6 @@ It was tangible light. It flung him back with a piledriver punch that knocked th
 他冲过那扇门，脚下是一种绵软而有弹性的物质，他从未在任何地面上踩过这样的东西。他几乎无暇分辨。他挥拳向前扑去，双拳紧握，准备把徒劳的打击砸进敌人那副怪异的面具。它像塔楼一样在他头顶隐现，庞大骇人，隔着头盔的庇护几乎看不清楚——随即，锥形光的炫芒罩住了他。
 
 那是有实体的光。它以打桩机般的一击把他掼了回去，把他肺里的空气砸了个精光。而这一击既是肉体的，也是精神的。丹坦震颤着、踉跄着，闭上眼睛奋力向前，仿佛顶着一股强劲到无法久撑的稳定水流。他感到奎安娜就在身旁，困在同一条可怕的激流里。而在光的源头之外，敌人以一副森然、非人的剪影直立而起。
-
----
 
 ===Original===
 He never saw Quiana’s world. The light was too blinding. And yet, in a subtle sense, it was not blinding to the eyes, but to the mind. Nor was it light, Dantan thought, with some sane part of his mind. Too late he remembered Quiana’s warning that the world of Zha was not Mars or Earth, that in Zha even light was different.
@@ -642,8 +592,6 @@ And nothing else existed—only the light that was not light, but blasphemy.
 
 别的一切都不复存在——只有那不是光的光，那是一种渎神之物。
 
----
-
 ===Original===
 Then it began to ebb … faded … grew lesser and lesser, until—Beside him he could see Quiana now. She was no longer stumbling in the cone of light, no longer shuddering and wavering in its violence, but standing erect and facing the Enemy, and from her eyes—something—poured.
 
@@ -657,8 +605,6 @@ And covered him up with its blanketing immensity.
 光锥稳定地衰减下去。但它那闪亮发光的污秽仍在穿过丹坦奔流。他感到自己在衰弱，感官在消退，而黑暗恐怖的潮水正漫过他的头脑。
 
 并以它那铺天盖地的浩大，把他整个覆盖了。
-
----
 
 ===Original===
 He was back in the laboratory, leaning against the wall and breathing in deep, shuddering draughts. He did not remember stumbling through the Door again, but he was no longer in Zha. Quiana stood beside him, here upon the Martian soil of the laboratory. She was watching him with a strange, quizzical look in her eyes as he slowly fought back to normal, his heart quieting by degrees, his breath becoming evener. He felt drained, exhausted, his emotions cleansed and purified as though by baths of flame.
@@ -674,19 +620,18 @@ Presently he reached for the clasp that fastened his clumsy armor. Quiana put ou
 “You’re safe now,” Dantan said, with no expression in voice or face.
 
 ===Chinese===
+
 他已回到实验室里，靠着墙，一阵阵地深深抽气发颤。他不记得自己是怎么重新跌撞着穿过那扇门的，但他已不在扎了。奎安娜站在他身旁，站在这实验室的火星土地上。他慢慢缓回常态，心搏渐渐平复，呼吸渐趋匀停，她则用一种奇异的、打量的眼光望着他。他感到被掏空了，精疲力竭，情感却像经火焰洗浴过一般，涤净了，纯化了。
 
 过了一会儿，他伸手去够那扣住笨重装甲的搭扣。奎安娜迅速伸手拦住，摇了摇头。
 
-“不行，”她说，随后又不说话，久久地盯着他。最后她开口：“我原本不知道——我不认为这事做得到。我族中的另一个——可以。可你，从火星来的——我绝不会相信你能和敌对抗上一时半刻，哪怕穿着你的装甲。”
+“不行，”她说，随后又不说话，久久地盯着他。最后她开口：“我原本不知道——我不认为这事做得到。我族中的另一个——可以。可你，从火星来的——我绝不会相信你能和敌人对抗上一时半刻，哪怕穿着你的装甲。”
 
 “我是从地球来的，不是火星。我也没撑多久。”
 
 “够久了。”她淡淡一笑。“现在你明白发生什么了吧？我们扎人不用武器也能毁灭，只凭我们身体里固有的力量。像敌人那样的族类也有少许这种力量，但他们需要机械装置来放大它。所以当你牵制住敌人的注意、迫使他分散攻击——压在我身上的力量便减轻了，我就能消灭他。可我原本绝不会相信这是可能的。”
 
 “你现在安全了，”丹坦说，声音和脸上都无一丝表情。
-
----
 
 ===Original===
 “Yes. I can return.”
@@ -746,8 +691,6 @@ Quiana looked away, her eyes troubled. As Dantan moved to slip off his helmet he
 
 “为什么？”
 
----
-
 ===Original===
 For answer she rose, beckoning for him to follow. She stepped across the threshold into the shaft and swiftly began to climb the pegs toward the surface and the hammering of the Redhelms up above. Dantan, at her gesture, followed.
 
@@ -765,8 +708,6 @@ It slipped down and swung aside.
 “我们属于两个截然不同的世界。看着——但要当心。”说完她按动了锁着那扇椭圆门的机关。
 
 门滑落下去，向旁荡开。
-
----
 
 ===Original===
 Dantan caught one swift glimpse of Redhelm heads dodging back to safety. They did not know, of course, that he was unarmed. He reached up desperately, trying to pull Quiana back but she slipped aside and sprang lightly out of the shaft into the cool gray light of the Martian morning.
@@ -786,8 +727,6 @@ She did not stir, even when the last man had stiffened into rigid immobility. Th
 
 “这就是你必须穿装甲的原因，”她温和地告诉他。“我们属于不同的世界，你和我。”
 
----
-
 ===Original===
 He took her in his arms—and the soft resilience of her was lost against the stiffness of the protective suit. He would never even know how her body felt, because of the armor between them.… He could not even kiss her—again. He had taken his last kiss of the mouth so like Quiana’s mouth, long years ago, and he would never kiss it again. The barrier was too high between them.
 
@@ -800,7 +739,8 @@ She looked up at him with troubled eyes, shaking her head, regret in her voice.
 He stared down at her, his brain spinning, almost afraid to hear what she would say next. He did not want to hear. But her voice went on inexorably.
 
 ===Chinese===
-他把她搂进怀里——而她身体的柔软弹性，隔着防护服的僵硬，全然失去了。他将永远无法知道她的身体是什么触感，因为他们之间隔着装甲。……他甚至不能吻她——再一次。多年以前，他已经吻过那张和奎安娜的嘴如此相像的嘴，那最后一吻，而它他再也吻不到了。横在他们之间的屏障太高了。
+
+他把她搂进怀里——而她身体的柔软弹性，隔着防护服的僵硬，全然失去了。他将永远无法知道她的身体是什么触感，因为他们之间隔着装甲。……他甚至不能吻她——再一次。多年以前，他已经吻过那张和奎安娜的嘴如此相像的嘴，那最后一吻，而他再也吻不到它了。横在他们之间的屏障太高了。
 
 “你不能回去，”他声音粗粝、发颤地对她说。“我们*就是*同一个世界的人，无论——无论怎样——你对我不是陌生人，奎安娜！”
 
@@ -809,8 +749,6 @@ He stared down at her, his brain spinning, almost afraid to hear what she would 
 “你以为我不知道你为什么为我而战吗，丹坦？”她声音清朗地问。“你可曾停下来想过，桑费尔为什么也肯为我冒那么大的险？”
 
 他低头瞪视着她，脑中天旋地转，几乎不敢听她接下来要说什么。他不想听。可她的声音无情地说了下去。
-
----
 
 ===Original===
 “I cheated you, Dantan. I cheated Sanfel yesterday—a thousand years ago. My need was very great, you see—and our ways are not yours. I knew that no man would fight for a stranger as I needed a man to fight for me.”
@@ -829,8 +767,6 @@ She whirled out of his grasp with sudden vehemence, turning her face away so tha
 “我无从知道你眼中的我是什么样子，丹坦，”她无情地说。“我也不知道桑费尔眼中的我。对你们每一个人——因为我需要你们的帮助——我穿上了你们最亏欠援助的那种形象。为此我能深深探入你们的头脑——为你们的眼睛塑出一具记忆中的身体。我本来的形状——是另一回事。你永远不会知道它。”她叹了口气。“你是个勇敢的人，丹坦。比我曾梦想过的任何一个外邦人更勇敢、更强壮。我多希望——我不知道——哦，让我走！让我走！”
 
 她猛然挣脱他的手，转过脸去，不让他看见她的眼睛。她不再看他一眼，俯身探进竖井，够到最上层的短桩，转眼便消失了。
-
----
 
 ===Original===
 Dantan stood there, waiting. Presently he heard the muffled humming of a muted bell, as though sounding from another world. Then he knew that there was no one in the ancient laboratory beneath his feet.

@@ -12,7 +12,7 @@ He looked back over his shoulder at the world they had left. The last of the Dre
 
 吉米没有赔不是。这念头压根儿没进过他的脑子。他正觉得自己一身史前气。他的心跳得飞快，脑袋里一团乱麻，可就在动身之后的头几秒钟里，有一个明确无误的念头冒了出来：这事他早该做了。这才是正路——把她抱起来，掳了就走，叔伯也好，老子也好，还有那些一头黄油色头发的贵族老爷，都由他们自己操心去。这才是正路——两个人单独守着属于自己的一方小小水世界，没有人来打岔，也没有人偷听。他早该这么干。多少黄金般的宝贵光阴，他白白耗在旁边干瞪眼，听那些百无一用的男人同她谈天，谈些绝无可能叫她感兴趣的东西。可他终究做了对的事——他把她弄到手了。如今她非听他说话不可。她想不听也不成。这片新天地里，居民只有他们两个。
 
-他回过头去，望了一眼他们撇在身后的那个世界。德里弗家的末代传人刚绕过那丛月桂，正立在水边，满眼惶惑地目送渐渐远去的小舟。
+他回过头去，望了一眼他们撇在身后的那个世界。德利弗家的末代传人刚绕过那丛月桂，正立在水边，满眼惶惑地目送渐渐远去的小舟。
 
 ===Original===
 “These poets put a thing very neatly sometimes,” said Jimmy, reflectively, as he dug the paddle into the water. “The man who said ‘Distance lends enchantment to the view,’ for instance. Dreever looks quite nice when you see him as far away as this, with a good strip of water in between.”
@@ -22,7 +22,7 @@ Molly, gazing over the side of the boat into the lake, abstained from feasting h
 “Why did you do it?” she said, in a low voice.
 
 ===Chinese===
-「这些诗人有时候把一句话说得真够俏皮，」吉米一面把桨深深插进水里，一面若有所思地说。「比方说那位说『距离为景色平添魅力』的。离得这么远看德里弗，中间又隔着一大片好水，它瞧着着实不坏。」
+「这些诗人有时候把一句话说得真够俏皮，」吉米一面把桨深深插进水里，一面若有所思地说。「比方说那位说『距离为景色平添魅力』的。离得这么远看德利弗，中间又隔着一大片好水，他瞧着着实不坏。」
 
 莫莉的目光钉在船舷外的湖水上，克制着自己，不去饱览那幅如画景致。
 

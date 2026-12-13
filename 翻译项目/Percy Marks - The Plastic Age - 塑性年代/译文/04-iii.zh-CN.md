@@ -7,11 +7,12 @@ For the next few days Carl and Hugh did little but wait in line. They lined up t
 
 “Well,” Hugh said desperately, “if I have to listen to about two more awfully noble lectures, I’m going to get drunk. I have a hunch that college isn’t anything like what these old birds say it is. I hope not, anyway.”
 ===Chinese===
+
 此后接连几天，卡尔和休除了排队，几乎什么也没干。他们排队注册；排队交学费；排队同卡尔弗校长（President Culver）握手；排队去同新生部主任谈上两分钟毫无用处的话；排队在公共食堂里分派座位。卡尔提议，他和休睡觉前先在书房里排一回队，免得把这门功夫荒疏了。随后，他们还不得不去听各位教员轮番登台的训导，讲大学的习俗、大学的礼数、大学的荣誉、大学的一切一切。听完第六场，休已经疲惫不堪、稀里糊涂，便问卡尔，这会儿他对大学到底是个什么名堂，心里有没有一点数了。
 
 “是啊，”卡尔回答，“这是一所专收乖男孩的青年女子学校。”
 
-“唉，”休绝望地说，“要是再听上两场这种高尚得不得了的训导，我就要去喝个烂醉。我有种预感，大学根本不是这些老家伙说的那个样子。反正，我希望不是。
+“唉，”休绝望地说，“要是再听上两场这种高尚得不得了的训导，我就要去喝个烂醉。我有种预感，大学根本不是这些老家伙说的那个样子。反正，我希望不是。”
 
 ===Original===
 “Course it isn’t. Say, why wait for two more of the damn things to kill you off?” He pulled a flask out of his desk drawer and held it out invitingly.
@@ -89,6 +90,7 @@ Hugh stood up. There were a dozen questions that he wanted to ask. “No, sir,�
 
 Hugh sought the open air and gazed at the hieroglyphics on the card. “Guess they mean something,” he mused, “but how am I going to find out?” A sudden fear made him blanch. “I bet I get into the wrong places. Oh, golly!”
 ===Chinese===
+
 “还有别的事吗？”他问道，那张金发白净、茫无表情的脸这才头一回转向休。
 
 休站起身来。他有一打问题想问。“没有了，先生。”他答道。“那好。我就是你的常任导师。需要帮助的时候就来找我了。再见。”
@@ -96,8 +98,6 @@ Hugh sought the open air and gazed at the hieroglyphics on the card. “Guess th
 “再见，先生。”休走出房门时，那粗嘎的嗓门又吼了起来：“下一位！”离门最近的那个男孩起身，走进了那间“圣室”。
 
 休走到露天里，盯着卡片上那些天书般的符号出神。“想来它们总有番意思，”他暗自琢磨，“可叫我怎么弄明白呢？”一阵突如其来的恐惧使他脸色发白。“我保准会走错地方。哦，天哪！”
-
----
 
 ===Original===
 Then came the upper-classmen, nearly seven hundred of them. The quiet campus became a bedlam of excitement and greetings. “Hi, Jack. Didya have a good summer?”﻿ ﻿… “Well, Tom, ol’ kid, I sure am glad to see you back.”﻿ ﻿… “Put her there, ol’ scout; it’s sure good to see you.” Everywhere the same greetings: “Didya have a good summer? Glad to see you back.” Everyone called everyone else by his first name; everyone shook hands with astonishing vigor, usually clutching the other fellow by the forearm at the same time. How cockily these lads went around the campus! No confusion or fear for them; they knew what to do.

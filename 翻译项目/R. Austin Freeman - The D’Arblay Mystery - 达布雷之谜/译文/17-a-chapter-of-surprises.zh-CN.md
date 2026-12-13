@@ -131,11 +131,11 @@ Thorndyke shook his head. “No,” he replied. “I have not been able to get a
 “No,” was the reply. “I have no description of him at all.”
 
 ===Chinese===
-“可是，”米勒不依不饶，“笼统地说说，我们到底来干什么？我了解的是，那两位女士——本德洛（Bendelow）遗嘱的见证人——马上就要到了。她们来干什么？你指望从她们那里问出什么来吗？”
+“可是，”米勒不依不饶，“笼统地说说，我们到底来干什么？我了解的是，那两位女士——本德洛（Bendelow）遗嘱的见证人——马上就要到了。她们来干什么？您指望从她们那里问出什么来吗？”
 “我抱有几分希望，”他答道，“能从她们那里了解到一点东西。尤其是，我要检验一下她们对本德洛的辨认。”
-“哈！这么说，你弄到他的照片了？”
+“哈！这么说，您弄到他的照片了？”
 桑代克摇了摇头。“没有，”他答道，“我一直没能弄到他的照片。”
-“那你有他相貌的准确描述？”
+“那您有他相貌的准确描述？”
 “也没有，”这就是回答，“关于他的相貌，我手头没有任何描述。”
 
 ===Original===
@@ -146,9 +146,9 @@ The Superintendent turned sharply to confront my fellow apprentice, whose eyes t
 “It’s no use asking me, sir,” said he. “I’m only an accessory before the fact, so to speak. But you’ll know all about it when the ladies arrive﻿—and I rather think I hear ’em coming now.”
 
 ===Chinese===
-警司把帽子往桌上一掼。“那你到底有什么呀，先生？”他心烦意乱地喝问道，“你知道，要就辨认的事检验这两位证人，你总得有点什么才行。你没有照片，没有相貌描述，也不可能把本人带来，因为眼下的他，正以骨灰的形态安息在一只小小的陶罐里。那么请问，你到底有什么？”
+警司把帽子往桌上一掼。“那您到底有什么呀，先生？”他心烦意乱地喝问道，“您知道，要就辨认的事检验这两位证人，您总得有点什么才行。您没有照片，没有相貌描述，也不可能把本人带来，因为眼下的他，正以骨灰的形态安息在一只小小的陶罐里。那么请问，您到底有什么？”
 桑代克面带高深莫测的微笑，望着这位怒不可遏的警司，又朝波尔顿瞟了一眼。波尔顿刚刚蹑手蹑脚地溜进屋来，正听得满面皱纹笑开了花，那副神情夸张得很，我当场便断定此人是同谋。
-“你最好问问波尔顿，”桑代克说，“这一回的舞台监督是他。”
+“您最好问问波尔顿，”桑代克说，“这一回的舞台监督是他。”
 警司猛地转过身来，面对我这位学徒同伴，后者的双眼随即隐没进鱼尾纹的重重迷宫之中。
 “问我也是白问，先生，”他说，“可以这么说，我不过是事前从犯罢了。等两位女士一到，您就全知道了——而且我好像已经听见她们上楼来了。”
 
@@ -285,10 +285,10 @@ As neither of the ladies raised any objection to this programme, we all took our
 “The next move on my part is to lay a sworn information against him as the murderer of Julius D’Arblay; which I will do now, if you will administer the oath and witness my signature.” As he spoke Thorndyke produced a paper from his pocket and laid it on the coffin.
 
 ===Chinese===
-“原来这就是本德洛先生，”他说，“我看他也不过如此，而且我看不出他能帮上我们什么忙。不过你倒是让那两位老太太结结实实吓了一大跳，这我一点也不奇怪。当然，这口棺材里装的不会是真尸首，可这东西做得惟妙惟肖，把那两个可怜的老太婆糊弄得够呛。博士，这件事你有什么要跟我们讲的？我看得出，你不管搞的什么计划，反正又得手了。你的计划从来都会得手。可这究竟算什么？这个实验证明了什么？”
+“原来这就是本德洛先生，”他说，“我看他也不过如此，而且我看不出他能帮上我们什么忙。不过您倒是让那两位老太太结结实实吓了一大跳，这我一点也不奇怪。当然，这口棺材里装的不会是真尸首，可这东西做得惟妙惟肖，把那两个可怜的老太婆糊弄得够呛。博士，这件事您有什么要跟我们讲的？我看得出，您不管搞的什么计划，反正又得手了。您的计划从来都会得手。可这究竟算什么？这个实验证明了什么？”
 回答是：“它把一个空洞的名字，变成了一个实实在在的人。”
 “是，这我知道，”米勒应道，“也确实有意思。现在我们总算知道他到底长什么模样了。可这又能怎样？下一步怎么走？”
-“我的下一步，是以谋杀尤利乌斯·达布雷（Julius D'Arblay）的罪名，对他提出经宣誓的控告；此事现在就可以办，只要你为我监誓，并见证我签名。”说话间，桑代克从口袋里掏出一份文书，搁在棺材上。
+“我的下一步，是以谋杀尤利乌斯·达布雷（Julius D'Arblay）的罪名，对他提出经宣誓的控告；此事现在就可以办，只要您为我监誓，并见证我签名。”说话间，桑代克从口袋里掏出一份文书，搁在棺材上。
 
 ===Original===
 The Superintendent looked at the paper with a surprised grin.
@@ -300,11 +300,11 @@ Thorndyke smiled at him indulgently. “Now, Miller,” said he, “don’t pret
 
 ===Chinese===
 警司望着那份文书，咧嘴一笑，颇感意外。
-“这会儿才来宣誓控告，是不是有点儿迟了？”他说，“你愿意的话当然可以办；可办完之后，又怎样呢？”
-“那时，”桑代克答道，“就轮到你去逮捕他，把他送上法庭受审了。”
+“这会儿才来宣誓控告，是不是有点儿迟了？”他说，“您愿意的话当然可以办；可办完之后，又怎样呢？”
+“那时，”桑代克答道，“就轮到您去逮捕他，把他送上法庭受审了。”
 听了这句回答，警司的眼睛越睁越大，整张脸俨然成了一副象征惊愕的面具。他双手揪住头发，缓缓从椅子上站起身，直勾勾地瞪着桑代克，仿佛瞪着什么骇人的鬼影。
-“你会把我吓死的，博士！”他叫道，“真的会把我吓死的。我这把年纪，经不起这种打击了。你要我干什么？要我逮捕这个人！哪个人？棺材里躺着这么一位蜡人绅士——至少我估摸着他是蜡做的——简直像是从杜莎夫人蜡像馆（Madame Tussaud's）直接抬来的。我能逮捕他吗？还有不知哪儿的一满匣骨灰，我能逮捕那匣骨灰吗？还是说，要么我疯了，要么我在做梦？”
-桑代克宽容地朝他微微一笑。“好了，米勒，”他说，“别装傻了，你并不傻。你要逮捕的那个人是个大活人，而且，只要你愿意伸手，随时都能拿获他。”
+“您会把我吓死的，博士！”他叫道，“真的会把我吓死的。我这把年纪，经不起这种打击了。您要我干什么？要我逮捕这个人！哪个人？棺材里躺着这么一位蜡人绅士——至少我估摸着他是蜡做的——简直像是从杜莎夫人蜡像馆（Madame Tussaud's）直接抬来的。我能逮捕他吗？还有不知哪儿的一满匣骨灰，我能逮捕那匣骨灰吗？还是说，要么我疯了，要么我在做梦？”
+桑代克宽容地朝他微微一笑。“好了，米勒，”他说，“别装傻了，您并不傻。您要逮捕的那个人是个大活人，而且，只要您愿意伸手，随时都能拿获他。”
 
 ===Original===
 “Do you know where to find him?”
@@ -313,10 +313,10 @@ I gave a gasp of amazement on hearing this, which directed the Superintendent’
 “Very well, Doctor,” he said, “I will take your information, but you needn’t swear to it: just sign your name. I must be off now, but I will look in tonight about nine, if that will do, to get the necessary particulars and settle the arrangements with you. Probably tomorrow afternoon will be a good time to make the arrest. What do you think?”
 
 ===Chinese===
-“你知道上哪儿去找他吗？”
-“知道，”桑代克答道，“我将亲自带你去他家。他家在霍恩西（Hornsey）的艾比路（Abbey Road），几乎正对着达布雷小姐的画室。”
+“您知道上哪儿去找他吗？”
+“知道，”桑代克答道，“我将亲自带您去他家。他家在霍恩西（Hornsey）的艾比路（Abbey Road），几乎正对着达布雷小姐的画室。”
 我听了这话，惊得倒抽一口气，这便把警司的注意力引到了我身上。
-“很好，博士，”他说，“你的控告状我收下，不过不必宣誓了：签个名就行。我现在必须走了；如果合适，今晚九点左右我再来一趟，取必要的细节，同你把各项安排定下来。逮捕行动大概明天下午动手为好。你看呢？”
+“很好，博士，”他说，“您的控告状我收下，不过不必宣誓了：签个名就行。我现在必须走了；如果合适，今晚九点左右我再来一趟，取必要的细节，同您把各项安排定下来。逮捕行动大概明天下午动手为好。您看呢？”
 
 ===Original===
 “I should think it would be an excellent time,” Thorndyke replied; “but we can settle definitely tonight.”
@@ -352,7 +352,7 @@ I considered for a few moments and then replied: “I have no evidence that they
 “显然不是，因为帮你们把尸体放进去的正是他。”
 “再说，”我追问，“如果我们放进棺材的那具尸体不是被火化的那具，那它哪儿去了？它没有被下葬，因为另一口棺材是空的。那两位女士准是在哪儿弄错了。”
 他摇了摇头。“谜底正明摆在你眼前瞪着你呢，”他说，“它明明白白，一望即知，我现在不会再给你进一步的提示。等我们完成了逮捕，你会得到整个案子的完整剖析。不过现在告诉我：那两位女士见过莫里斯吗？”
-我寻思了片刻，然后答道：“我没有证据表明她们见过他。至少当着我的面，她们肯定没见过。不过即便见过，她们也几乎不可能认出他便是今天她们辨认出的这个人。你总还记得，他那时留起了大胡子，相貌同我初见他时已大不相同。”
+我寻思了片刻，然后答道：“我没有证据表明她们见过他。至少当着我的面，她们肯定没见过。不过即便见过，她们也几乎不可能认出他便是今天她们辨认出的这个人。您总还记得，他那时留起了大胡子，相貌同我初见他时已大不相同。”
 
 ===Original===
 Thorndyke nodded. “It would be,” he agreed. Then, turning to another subject, he said: “I am afraid it will be necessary for you to be present at the arrest. I would much rather that you were not, for he is a dangerous brute and will probably fight like a wild cat; but you are the only one of us who really knows him by sight in his present state.”

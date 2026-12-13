@@ -87,9 +87,6 @@ Our guest started as though some venomous snake had bitten him.
 「好吧，我把故事讲给你听，是非曲直，你自己评判。」
 
 「我很乐意听听您这个关于旧金山大火的故事，」那位加利福尼亚人彬彬有礼地说。
-
----
-
 ===Original===
 My Uncle William (said Mr. Mulliner) was returning from the East at the time. The commercial interests of the Mulliners had always been far-flung: and he had been over in China looking into the workings of a tea-exporting business in which he held a number of shares. It was his intention to get off the boat at San Francisco and cross the continent by rail. He particularly wanted to see the Grand Canyon of Arizona. And when he found that Myrtle Banks had for years cherished the same desire, it seemed to him so plain a proof that they were twin souls that he decided to offer her his hand and heart without delay.
 
@@ -169,9 +166,6 @@ She seemed to waver, but only for a moment.
 「当然。而且如果——我是说，无论发生什么，我永远把你当作一位亲爱的、亲爱的朋友。」
 
 「唔——是啊，」威廉·穆勒说。
-
----
-
 ===Original===
 For three days my Uncle William’s stay in San Francisco was as pleasant as could reasonably be expected, considering that Desmond Franklyn was also stopping at his and Miss Banks’s hotel. He contrived to get the girl to himself to quite a satisfactory extent; and they spent many happy hours together in the Golden Gate Park and at the Cliff House, watching the seals basking on the rocks. But on the evening of the third day the blow fell.
 
@@ -396,7 +390,7 @@ The other mused, one forefinger thoughtfully pressed against the side of his fac
 
 「他拥有伊利诺伊州南半部最大的养鸭场。」
 
-「这就定了，」威廉说。「对一只拥有半个伊利诺伊的鸭子够好的东西，对我也就够好了。劳驾，」他对那位绅士派头的酒保说，「问问这几位先生喝什么，然后就开始斟。」
+「这就定了，」威廉说。「对一个拥有半个伊利诺伊养鸭场的家伙够好的东西，对我也就够好了。劳驾，」他对那位绅士派头的酒保说，「问问这几位先生喝什么，然后就开始斟。」
 
 ===Original===
 The bartender obeyed, and William, having tried a pint or two of the strange liquid just to see if he liked it, found that he did, and ordered some. He then began to move about among his new friends, patting one on the shoulder, slapping another affably on the back, and asking a third what his Christian name was.
@@ -474,7 +468,7 @@ The thought pleased him. He was feeling physically perfect again now, and seemed
 He was on the point of moving off to find her and teach her what it meant to stop a man like himself from having a little home, when someone entered the room into which he was looking, and he paused to make further inspection.
 
 ===Chinese===
-此刻，一种登峰造极的多愁善感把他攥在手心。一想到自己永远不能拥有一座那样的小小的家，他便从头到尾受着近乎难忍的煎熬。威廉攀着栏杆，虚弱地哭着，论证道：归根结底，还有什么能同一个小小的家相比呢？有小小家的男人样样都好，没有小小家的男人不过是人生汪洋上的一小片浮木。倘若默特尔·班克斯肯嫁给他，他就会有一座小小的家。可她拒绝嫁给他，所以他永远不会有小小的家了。威廉觉得，默特尔·班克斯想要的，就是在脑袋侧面挨一记又快又狠的巴掌。
+此刻，一种登峰造极的多愁善感把他攥在手心。一想到自己永远不能拥有一座那样的小小的家，他便从头到尾受着近乎难忍的煎熬。威廉攀着栏杆，虚弱地哭着，论证道：归根结底，还有什么能同一个小小的家相比呢？有小小家的男人样样都好，没有小小家的男人不过是人生汪洋上的一小片浮木。倘若默特尔·班克斯肯嫁给他，他就会有一座小小的家。可她拒绝嫁给他，所以他永远不会有小小的家了。威廉觉得，默特尔·班克斯欠的，就是在脑袋侧面挨一记又快又狠的巴掌。
 
 这念头使他心花怒放。他此刻自觉体魄完好如初，先前那点小小不适似乎已彻底抖落。双腿不再有脱离全身各自为政的倾向。头脑清明，他浑身涌起一股压倒性的力气。简而言之，倘若世上真有一个时刻，能让他把那记巴掌照应有的力度赏到默特尔·班克斯的脑袋侧面，此时便是。
 
@@ -721,9 +715,6 @@ She gave a little shudder.
 「默特尔，」威廉说，「我愿做那样一个丈夫。我方才提到的那种沉稳性格、温暖慷慨的性情，和那颗有爱的心，悉数任你取用。你可愿意收下？」
 
 「我愿意。」默特尔·班克斯说。
-
----
-
 ===Original===
 And that (concluded Mr. Mulliner) is the story of my Uncle William’s romance. And you will readily understand, having heard it, how his eldest son, my cousin, J. S. F. E. Mulliner, got his name.
 

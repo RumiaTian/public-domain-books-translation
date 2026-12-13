@@ -15,31 +15,31 @@ To
 "The book is not a novel" is a phrase often in the mouth of critics, who on second thoughts might, perhaps, add with less emphasis, "It does not conform to the common type of novel." Fortified, however, with that sense of rectitude that dictates conformity to our neighbours and a safe acquiescence in the mysterious movements of public taste, the critics have exclaimed with touching unanimity﻿—"What a pity Jefferies tried to write novels! Why didn't he stick to essays in natural history!"
 
 ===Chinese===
-"这部作品算不上小说"——这是批评家们嘴边常挂的一句话，若再三思量，他们或许会换一种不那么绝对的说法："它不符合小说的常见类型。"然而，裹挟着那股要求从众、对公众趣味的神秘动向安之若素的"正直感"，批评家们以令人动容的齐声感叹道——"杰弗里斯（Richard Jefferies）居然写起了小说，真是可惜！他为什么不老老实实写他的博物随笔呢！"
+“这部作品算不上小说”——这是批评家们嘴边常挂的一句话，若再三思量，他们或许会换一种不那么绝对的说法：“它不符合小说的常见类型。”然而，裹挟着那股要求从众、对公众趣味的神秘动向安之若素的“正直感”，批评家们以令人动容的齐声感叹道——“杰弗里斯（Richard Jefferies）居然写起了小说，真是可惜！他为什么不老老实实写他的博物随笔呢！”
 
 ===Original===
 What a pity Jefferies should have given us *Amaryllis at the Fair*, and *After London*!﻿—this opinion has been propagated with such fervency that it seems almost a pity to disturb it by inquiring into the nature of these his achievements. Certainly the critics, and their critical echoes, are united. "He wrote some later novels of indifferent merit," says a critic in *Chambers' Encyclopædia*. "Has anyone ever been able to write with free and genuine appreciation of even the later novels?" asks or echoes a lady, Miss Grace Toplis, writing on Jefferies. "In brief, he was an essayist and not a novelist at all," says Mr. Henry Salt. "It is therefore certain that his importance for posterity will dwindle, if it has not already dwindled, to that given by a bundle of descriptive selections. But these will occupy a foremost place on their particular shelf, the shelf at the head of which stands Gilbert White and Gray," says Mr. George Saintsbury. "He was a reporter of genius, and he never got beyond reporting. Mr. Besant has the vitalising imagination which Jefferies lacked," says Mr. Henley in his review of Walter Besant's *Eulogy of Richard Jefferies*; and again, "They are not novels as he (Walter Besant) admits, they are a series of pictures.﻿ ﻿… That is the way he takes Jefferies at Jefferies' worst." Yes, it is very touching this unanimity, and it is therefore a pleasure for this critic to say that in his judgment *Amaryllis at the Fair* is one of the very few later-day novels of English country life that are worth putting on one's shelf, and that to make room for it he would turn out certain highly-praised novels by Hardy which do not ring quite true, novels which the critics and the public, again with touching unanimity, have voted to be of high rank. But what is a novel? the reader may ask. A novel, says the learned Charles Annandale, is "a fictitious prose narrative, involving some plot of greater or less intricacy, and professing to give a picture of real life, generally exhibiting the passions and sentiments, in a state of great activity, and especially the passion of love." Well, *Amaryllis at the Fair* is a fictitious prose narrative professing to give a picture of real life, and involving a plot of little intricacy. Certainly it exhibits the passions and sentiments in a state of great activity. But Mr. Henry Salt, whose little book on Jefferies is the best yet published, further remarks: "Jefferies was quite unable to give any vivid dramatic life to his stories﻿ ﻿… his instinct was that of the naturalist who observes and moralizes rather than that of the novelist who penetrates and interprets; and consequently his rustic characters, though strongly and clearly drawn, do not live, as, for example, those of Thomas Hardy live.﻿ ﻿… Men and animals are alike mere figures in his landscapes."
 
 ===Chinese===
-杰弗里斯竟给我们留下了《集市上的阿玛丽莉斯》和《伦敦之后》——多么可惜啊！这种论调传播得如此热切，以至于去探究这两部作品的真正价值反倒显得煞风景。批评家们和他们的回声们倒是众口一词。《钱伯斯百科全书》中的一位批评家说："他后来的几部小说水准平平。"格蕾丝·托普利斯（Grace Toplis）女士在论及杰弗里斯时反问道，或者说附和道："有人曾真正自由而真诚地欣赏过他后来的小说吗？"亨利·索尔特（Henry Salt）先生则一言以蔽之："简言之，他是散文家，根本不是小说家。"乔治·圣茨伯里（George Saintsbury）先生说："因此，他的重要性对于后世来说必将缩水——如果还没有缩水的话——缩水到一堆描写性选段所具有的地位。但这些选段将在它们那一格书架上占据首要位置，而那格书架的最前面站着吉尔伯特·怀特（Gilbert White）和格雷（Gray）。"威廉·恩利（William Henley）先生在评沃尔特·贝赞特（Walter Besant）的《理查德·杰弗里斯礼赞》时说："他是一位天才的记者，却始终未能超越新闻报道。贝赞特先生拥有杰弗里斯所缺乏的赋予生命活力的想象力。"他又说："正如他（沃尔特·贝赞特）所承认的，那些不是小说，而是一系列画面。……他抓住的是杰弗里斯最糟的一面。"是的，这种齐声附和的确令人动容，因此本评论者很乐意说出自己的判断：《集市上的阿玛丽莉斯》是近年来英国乡村小说中极少数值得收入书架的作品之一，为了给它腾出位置，他情愿把某些备受赞誉的哈代小说请出去——那些作品并不那么真切，然而批评家们和公众又一次以令人动容的齐声将它们评为上乘之作。但小说究竟是什么呢？读者或许会问。博学的查尔斯·安南代尔（Charles Annandale）说，小说是"一种虚构的散文叙事，涉及或繁或简的某些情节，旨在描绘现实生活，通常展现处于高度活跃状态的情感与情绪，尤其是爱情"。那么，《集市上的阿玛丽莉斯》确实是一种虚构的散文叙事，旨在描绘现实生活，情节并不复杂。它确实展现了处于高度活跃状态的情感与情绪。但亨利·索尔特先生——他那本关于杰弗里斯的小册子是目前最好的一部——进一步指出："杰弗里斯完全无法赋予他的故事以生动的戏剧性生命……他的本能是博物学家式的观察与说教，而非小说家式的洞察与诠释；因此他笔下的乡村人物虽然刻画得刚劲清晰，却不具有生命力——不像托马斯·哈代笔下的人物那样活灵活现。……人与动物在他笔下同样只是风景中的点缀。"
+杰弗里斯竟给我们留下了《集市上的阿玛丽莉斯》和《伦敦之后》——多么可惜啊！这种论调传播得如此热切，以至于去探究这两部作品的真正价值反倒显得煞风景。批评家们和他们的回声们倒是众口一词。《钱伯斯百科全书》中的一位批评家说：“他后来的几部小说水准平平。”格蕾丝·托普利斯（Grace Toplis）女士在论及杰弗里斯时反问道，或者说附和道：“有人曾真正自由而真诚地欣赏过他后来的小说吗？”亨利·索尔特（Henry Salt）先生则一言以蔽之：“简言之，他是散文家，根本不是小说家。”乔治·圣茨伯里（George Saintsbury）先生说：“因此，他的重要性对于后世来说必将缩水——如果还没有缩水的话——缩水到一堆描写性选段所具有的地位。但这些选段将在它们那一格书架上占据首要位置，而那格书架的最前面站着吉尔伯特·怀特（Gilbert White）和格雷（Gray）。”威廉·恩利（William Henley）先生在评沃尔特·贝赞特（Walter Besant）的《理查德·杰弗里斯礼赞》时说：“他是一位天才的记者，却始终未能超越新闻报道。贝赞特先生拥有杰弗里斯所缺乏的赋予生命活力的想象力。”他又说：“正如他（沃尔特·贝赞特）所承认的，那些不是小说，而是一系列画面。……他抓住的是杰弗里斯最糟的一面。”是的，这种齐声附和的确令人动容，因此本评论者很乐意说出自己的判断：《集市上的阿玛丽莉斯》是近年来英国乡村小说中极少数值得收入书架的作品之一，为了给它腾出位置，他情愿把某些备受赞誉的哈代小说请出去——那些作品并不那么真切，然而批评家们和公众又一次以令人动容的齐声将它们评为上乘之作。但小说究竟是什么呢？读者或许会问。博学的查尔斯·安南代尔（Charles Annandale）说，小说是“一种虚构的散文叙事，涉及或繁或简的某些情节，旨在描绘现实生活，通常展现处于高度活跃状态的情感与情绪，尤其是爱情”。那么，《集市上的阿玛丽莉斯》确实是一种虚构的散文叙事，旨在描绘现实生活，情节并不复杂。它确实展现了处于高度活跃状态的情感与情绪。但亨利·索尔特先生——他那本关于杰弗里斯的小册子是目前最好的一部——进一步指出：“杰弗里斯完全无法赋予他的故事以生动的戏剧性生命……他的本能是博物学家式的观察与说教，而非小说家式的洞察与诠释；因此他笔下的乡村人物虽然刻画得刚劲清晰，却不具有生命力——不像托马斯·哈代笔下的人物那样活灵活现。……人与动物在他笔下同样只是风景中的点缀。”
 
 ===Original===
 So far the critics. Jefferies being justly held to be "no ordinary novelist," it is inferred by most that something is wrong with *Amaryllis at the Fair*, and the book has been passed over in silence. But we do not judge every novel by the same test. We do not judge *Tristram Shandy*, for example, by its intricate plot, or by its "vivid drama," we judge it simply as an artistic revelation of human life and by its humorous insight into human character. And judged by the same simple test *Amaryllis at the Fair*, we contend, is a living picture of life, a creative work of imagination of a high order. Iden, the unsuccessful farmer who "built for all time, and not for the circumstances of the hour," is a masterly piece of character drawing. But Iden is a personal portrait, the reader may object, Well, what about Uncle Toby? From what void did he spring? Iden, to our mind, is almost as masterly a conception, as broadly human a figure as Uncle Toby. And Mrs. Iden, where will you find this type of nervous, irritable wife, full of spiteful disillusioned love for her dilatory husband better painted than by Jefferies? But Mrs. Iden is a type, not an individual, the reader may say. Excellent reader! and what about the Widow Wadman? She is no less and no more of an individual than is Mrs. Iden. It was a great feat of Sterne to create so cunningly the atmosphere of the Shandy household, but Jefferies has accomplished an artistic feat also in drawing the relations of the Idens, father, mother, and daughter. How true, how unerringly true to human nature is this picture of the Iden household; how delicately felt and rendered to a hair is his picture of the father's sluggish, masculine will, pricked ineffectually by the waspish tongue of feminine criticism. Further, we not only have the family's idiosyncrasies, their habits, mental atmosphere, and domestic story brought before us in a hundred pages, easily and instinctively by the hand of the artist, but we have the whole book steeped in the breath of English spring, the restless ache of spring that thrills through the nerves, and stirs the sluggish winter blood; we have the spring feeling breaking from the March heavens and the March earth in copse, meadow, and ploughland, as it has scarcely been rendered before by English novelist. The description of Amaryllis running out into the March wind to call her father from his potato planting to see the daffodil; the picture of Iden pretending to sleep in his chair that he may watch the mice; the description of the girl Amaryllis watching the crowd of plain, ugly men of the countryside flocking along the road to the fair; the description of Amadis the invalid, in the old farm kitchen among the stalwart country folk﻿—all these pictures and a dozen others in the book are painted with a masterly hand. Pictures! the critical reader may complain. Yes, pictures of living men and women. What does it matter whether a revelation of human life is conveyed to us by pictures or by action so long as it is conveyed? Mr. Saintsbury classes Jefferies with Gray, presumably because both writers have written of the English landscape. With Gray! Jefferies in his work as a naturalist and observer of wild life may be classed merely for convenience with Gilbert White. But this classification only applies to one half of Jefferies' books. By his *Wild Life in a Southern County* he stands beside Gilbert White; by his *Story of My Heart* he stands by himself, a little apart from the poets, and by *Amaryllis at the Fair* he stands among the half-dozen country writers of the century whose work is racy of the English soil and of rural English human nature. We will name three of these writers, Barnes, Cobbett, Waugh, and our attentive readers can name the other three.
 
 ===Chinese===
-以上便是批评家们的高见。既然杰弗里斯被公认为"非同寻常的小说家"，大多数人便推测《集市上的阿玛丽莉斯》一定有问题，这本书也就被悄悄搁置了。但我们并非用同一把尺子衡量每一部小说。比如，我们不会用情节的曲折或"生动的戏剧性"来评判《项狄传》，我们只把它当作对人类生活的一种艺术性揭示，凭其对人性的幽默洞察来评价它。用同样简单的标准来衡量《集市上的阿玛丽莉斯》，我们坚信，它是一幅鲜活的生活画卷，一件高度想象力的创作。艾登（Iden）——那位"为永恒而建造，而非为眼前时势而建造"的失败农夫——是一幅精湛的人物素描。但读者或许会反驳：艾登只是一个个人肖像；那么，托比叔叔（Uncle Toby）呢？他从何处虚空中蹦出来？在我们看来，艾登几乎与托比叔叔一样是一个大师级的构思，一个同样具有普遍人性的形象。至于艾登太太（Mrs. Iden）——你到哪里去找比杰弗里斯画得更好的那种神经质、易怒、对拖沓丈夫满怀着刻薄而幻灭之爱的妻子类型呢？但读者或许会说，艾登太太只是一个类型，不是个体。好读者啊！那寡妇沃德曼（Widow Wadman）呢？她作为个体的存在感并不比艾登太太多一分或少一分。斯特恩（Sterne）能如此巧妙地营造桑迪家庭的氛围，这是一大杰作；而杰弗里斯在描绘艾登一家人——父亲、母亲和女儿——的关系时，同样完成了一项艺术壮举。艾登家庭的这幅画，对人性的描绘是多么真实，多么丝毫不差；他对父亲那迟缓的男性意志的刻画，以及那女性批评的毒舌如何徒劳地刺痛它的描写，是多么精妙入微、纤毫毕现。不仅如此，这家人的癖性、习惯、精神氛围和家庭故事在一百页篇幅中轻松而本能地展现在我们面前——这是艺术家的手笔；整本书都浸润在英国春天的气息里，那春天令人焦躁的隐痛穿透神经，搅动冬季凝滞的血液；我们感受到春天的气息从三月的天空和三月的大地中迸发出来，在树丛、草地和犁过的田野里弥漫——这样的春意，英国小说家几乎从未如此描绘过。阿玛丽莉斯冲进三月的风中，唤她种土豆的父亲来看水仙花；艾登假装在椅子上睡着，其实是在看老鼠；少女阿玛丽莉斯注视着那群相貌平平、其貌不扬的乡下男人沿路涌向集市；病号阿玛迪斯（Amadis）待在老农舍的厨房里，四周是健壮的乡民——书中诸如此类的十余幅画面，皆是大师手笔。画面！挑剔的读者或许会抱怨。是的，活生生的男人和女人的画面。只要人类生活的启示传达给了我们，通过画面还是通过行动又有什么关系呢？圣茨伯里先生把杰弗里斯与格雷归为一类，大概是因为两位作家都写过英国风景。和格雷归为一类！杰弗里斯作为博物学家和野生动物观察者的作品，为方便起见可以和吉尔伯特·怀特归为一类。但这一分类只适用于杰弗里斯一半的著作。凭《南部郡的野生生活》（*Wild Life in a Southern County*），他与吉尔伯特·怀特比肩；凭《我心灵的故事》（*Story of My Heart*），他自成一家，略与诗人们疏离；凭《集市上的阿玛丽莉斯》，他跻身本世纪五六位最具英国乡土气息、最能反映英国乡村人性的乡村作家之列。我们列出其中三位——巴恩斯（Barnes）、科贝特（Cobbett）、沃（Waugh），其余三位，细心的读者自能补全。
+以上便是批评家们的高见。既然杰弗里斯被公认为“非同寻常的小说家”，大多数人便推测《集市上的阿玛丽莉斯》一定有问题，这本书也就被悄悄搁置了。但我们并非用同一把尺子衡量每一部小说。比如，我们不会用情节的曲折或“生动的戏剧性”来评判《项狄传》，我们只把它当作对人类生活的一种艺术性揭示，凭其对人性的幽默洞察来评价它。用同样简单的标准来衡量《集市上的阿玛丽莉斯》，我们坚信，它是一幅鲜活的生活画卷，一件高度想象力的创作。艾登（Iden）——那位“为永恒而建造，而非为眼前时势而建造”的失败农夫——是一幅精湛的人物素描。但读者或许会反驳：艾登只是一个个人肖像；那么，托比叔叔（Uncle Toby）呢？他从何处虚空中蹦出来？在我们看来，艾登几乎与托比叔叔一样是一个大师级的构思，一个同样具有普遍人性的形象。至于艾登太太（Mrs. Iden）——你到哪里去找比杰弗里斯画得更好的那种神经质、易怒、对拖沓丈夫满怀着刻薄而幻灭之爱的妻子类型呢？但读者或许会说，艾登太太只是一个类型，不是个体。好读者啊！那寡妇沃德曼（Widow Wadman）呢？她作为个体的存在感并不比艾登太太多一分或少一分。斯特恩（Sterne）能如此巧妙地营造桑迪家庭的氛围，这是一大杰作；而杰弗里斯在描绘艾登一家人——父亲、母亲和女儿——的关系时，同样完成了一项艺术壮举。艾登家庭的这幅画，对人性的描绘是多么真实，多么丝毫不差；他对父亲那迟缓的男性意志的刻画，以及那女性批评的毒舌如何徒劳地刺痛它的描写，是多么精妙入微、纤毫毕现。不仅如此，这家人的癖性、习惯、精神氛围和家庭故事在一百页篇幅中轻松而本能地展现在我们面前——这是艺术家的手笔；整本书都浸润在英国春天的气息里，那春天令人焦躁的隐痛穿透神经，搅动冬季凝滞的血液；我们感受到春天的气息从三月的天空和三月的大地中迸发出来，在树丛、草地和犁过的田野里弥漫——这样的春意，英国小说家几乎从未如此描绘过。阿玛丽莉斯冲进三月的风中，唤她种土豆的父亲来看水仙花；艾登假装在椅子上睡着，其实是在看老鼠；少女阿玛丽莉斯注视着那群相貌平平、其貌不扬的乡下男人沿路涌向集市；病号阿玛迪斯（Amadis）待在老农舍的厨房里，四周是健壮的乡民——书中诸如此类的十余幅画面，皆是大师手笔。画面！挑剔的读者或许会抱怨。是的，活生生的男人和女人的画面。只要人类生活的启示传达给了我们，通过画面还是通过行动又有什么关系呢？圣茨伯里先生把杰弗里斯与格雷归为一类，大概是因为两位作家都写过英国风景。和格雷归为一类！杰弗里斯作为博物学家和野生动物观察者的作品，为方便起见可以和吉尔伯特·怀特归为一类。但这一分类只适用于杰弗里斯一半的著作。凭《南部郡的野生生活》（*Wild Life in a Southern County*），他与吉尔伯特·怀特比肩；凭《我心灵的故事》（*Story of My Heart*），他自成一家，略与诗人们疏离；凭《集市上的阿玛丽莉斯》，他跻身本世纪五六位最具英国乡土气息、最能反映英国乡村人性的乡村作家之列。我们列出其中三位——巴恩斯（Barnes）、科贝特（Cobbett）、沃（Waugh），其余三位，细心的读者自能补全。
 
 ===Original===
 To come back to *Amaryllis at the Fair*, why is it so masterly, or, further, wherein is it so masterly, the curious reader may inquire? "Is it not full of digressions? Granted that the first half of the 'novel' is beautiful in style, does not Jefferies suddenly break his method, introduce his own personality, intersperse abrupt disquisitions on food, illness, and Fleet Street? Is not that description of Iden's dinner a little﻿—well, a little unusual? In short, is not the book a disquisition on life from the standpoint of Jefferies' personal experiences? And if this is so, how can the book be so fine an achievement?" Oh, candid reader, with the voice of authority sounding in your ears (and have we not Mr. Henley and Mr. Saintsbury bound in critical amity against us), a book may break the formal rules, and yet it may yield to us just that salt of life which we may seek for vainly in the works of more faultless writers. The strength of *Amaryllis at the Fair* is that its beauty springs naturally from the prosaic earthly facts of life it narrates, and that, in the natural atmosphere breathed by its people, the prose and the poetry of their life are one. In the respect of the artistic naturalness of its homely picture, the book is very superior to, say *The Mayor of Casterbridge*, where we are conscious that the author has been at work arranging and rearranging his charming studies and impressions of the old-world people of Casterbridge into the pattern of an exciting plot. Now it is precisely in the artificed dramatic story of *The Mayor of Casterbridge*﻿—and we cite this novel as characteristic, both in its strength and weakness, of its distinguished author﻿—that we are brought to feel that we have not been shown the characters of Casterbridge going their way in life naturally, but that they have been moved about, kaleidoscopically, to suit the exigencies of the plot, and that the more this is so the less significance for us have their thoughts and actions. Watching the quick whirling changes of Farfrae and Lucetta, Henchard and Newson in the matrimonial mazes of the story, and listening to the chorus of the rustics in the wings, we perceive indeed whence comes that atmosphere of stage crisis and stage effect which suddenly introduces a disillusioning sense of unreality, and mars the artistic unity of this charming picture, so truthful in other respects to English rural life. Plot is Mr. Hardy's weakness, and perfect indeed and convincing would have been his pictures, if he could have thrown his plots and his rustic choruses to the four winds. May we not be thankful, therefore, that Jefferies was no hand at elaborating a plot, and that in *Amaryllis at the Fair*, the scenes, the descriptions, the conversations are spontaneous as life, and that Jefferies' commentary on them is like Fielding's commentary, a medium by which he lives with his characters. The author's imagination, memory, and instinctive perception are, indeed, all working together; and so his picture of human life in *Amaryllis* brings with it as convincing and as fresh a breath of life as we find in Cobbett's, Waugh's and Barnes' country writings. When a writer arrives at being perfectly natural in his atmosphere, his style and his subject seem to become one. He moves easily and surely. Out of the splintered mass of ideas and emotions, out of the sensations, the observations and revelations of his youth, and the atmosphere familiar to him through long feeling, he builds up a subtle and cunning picture for us, a complete illusion of life more true than the reality. For what prosaic people call the reality is merely the coordination in their own minds of perhaps a thousandth part of aspects of the life around them; and only this thousandth part they have noticed. But the creative mind builds up a living picture out of the thousands of aspects most of us are congenitally blind to. This is what Jefferies has done in *Amaryllis at the Fair*. The book is rich in the contradictory forces of life, in its quick twists and turns: we feel in it there is nature working alike in the leaves of grass outside the Idens' house, in the blustering winds round the walls, and in the minds of the characters indoors; and the style has the freshness of the April wind. Everything is growing, changing, breathing in the book. But the accomplished critics do not notice these trivial strengths. It is enough for them that Jefferies was not a novelist! Indeed, Mr. Saintsbury apparently thinks that Jefferies made a mistake in drawing his philosophy from an open-air study of nature, for he writes: "Unfortunately for Jefferies his philosophic background was not like Wordsworth's clear and cheerful, but wholly vague and partly gloomy." It was neither vague nor gloomy, we may remark, parenthetically, but we may admit that Jefferies saw too deeply into nature's workings, and had too sensuous a joy in life to interpret all Nature's doings, à la Wordsworth, and lend them a portentously moral significance.
 
 ===Chinese===
-回到《集市上的阿玛丽莉斯》——好奇的读者或许会问，它为什么如此高明，或者说，它究竟高明在哪里？"难道不是充满了离题之笔吗？即便承认这部'小说'的前半部文笔优美，杰弗里斯不也突然改变了笔法，引入了自己的个性，插进关于食物、疾病和舰队街（Fleet Street）的突兀议论吗？艾登晚餐那段描写难道不有点——嗯，有点反常吗？简言之，这本书难道不是从杰弗里斯个人经验出发的一篇人生论说吗？若果真如此，这本书怎么还能成为如此精妙的成就？"噢，坦率的读者啊，权威的声音在你耳畔回荡（恩利先生和圣茨伯里先生不是已经联手在批评界向我们发难了吗），一本书可以打破成规，却仍能给予我们在更完美无瑕的作品中苦苦寻觅而不得的生命的真味。《集市上的阿玛丽莉斯》的力度在于，它的美自然地从它所叙述的平凡尘世事实中生长出来，在于书中人物呼吸着的自然氛围里，他们生活中的散文与诗歌合而为一。在其朴素画面的艺术性自然方面，这本书远胜于——比如说——《卡斯特桥市长》（*The Mayor of Casterbridge*），在后者中我们隐约感到作者一直在辛勤地将他对卡斯特桥旧日人物的迷人研究和印象重新排列组合，以适配一个引人入胜的情节模式。正是在《卡斯特桥市长》精心编排的戏剧性故事中——我们援引这部小说作为其杰出作者优缺点的典型代表——我们不禁感到，卡斯特桥的人物并非自然而然地走着他们的人生之路，而是为了迎合情节的需要被万花筒般地搬来搬去，而越是如此，他们的思想和行动对我们来说就越显得无关紧要。看着法尔弗雷（Farfrae）与卢塞塔（Lucetta）、亨查德（Henchard）与纽森（Newson）在婚姻迷宫中的急速旋转，听着侧翼乡民合唱队的伴唱，我们确实感受到了那种舞台危机和舞台效果的氛围从何而来——它突然带来一种幻灭的虚幻感，损害了这幅迷人画卷的艺术统一性——而这幅画在其他方面对英国乡村生活的描绘是如此真实。情节是哈代先生的弱点；如果他能将那些情节和乡民合唱队抛向四方，他的画面本该是完美无缺、令人信服的。那么，我们难道不该庆幸杰弗里斯不擅长编织情节吗？在《集市中的阿玛丽莉斯》中，场景、描写、对话都如生活般自然天成，杰弗里斯对它们的评论就像菲尔丁（Fielding）的评论，是他在与笔下人物共同生活的一种媒介。作者的想象力、记忆力和直觉感知确实都在协同运作；因此他在《阿玛丽莉斯》中对人类生活的描绘，带给我们的是与科贝特、沃和巴恩斯的乡村著作中同样令人信服、同样鲜活的生活气息。当一位作家在其氛围中达到完全自然的境界时，他的风格与题材便仿佛合而为一。他从容而稳健地运笔。从纷繁破碎的情感与思绪中，从青年时代的感受、观察与启示中，从长久浸润而熟悉于心的氛围中，他为我们构建了一幅微妙而精巧的画面，一种比现实更真实的生活幻象。因为那些庸常之人所谓的现实，不过是在他们自己头脑中对周围生活千分之一侧面的整合；而他们只注意到了这千分之一。但富有创造力的心灵能从我们大多数人天生视而不见的成千上万面中，构建出一幅活生生的画面。这正是杰弗里斯在《集市上的阿玛丽莉斯》中所做到的。这本书充满了生命中矛盾的力量，充满了急剧的转折：我们能感受到自然在艾登家屋外的草叶中、在四壁周围的狂风中、在室内人物的心灵中，以同样的方式运作；而文风则具有四月微风的清新。书中万物都在生长、变化、呼吸。但那些功成名就的批评家们并未留意这些"微不足道"的优点。对他们来说，杰弗里斯不是小说家就够了！确实，圣茨伯里先生显然认为杰弗里斯从户外对自然的研究中汲取哲学是犯了错误，他写道："不幸的是，杰弗里斯的哲学背景不像华兹华斯那样明朗愉悦，而是完全模糊、部分阴郁的。"我们附带说一句，它既不模糊也不阴郁，但我们或许可以承认，杰弗里斯对自然运作的洞察过于深刻，对生命的感官之乐过于沉迷，以至于无法像华兹华斯那样诠释自然的一切行为，并赋予它们一种庄严的道德意义。
+回到《集市上的阿玛丽莉斯》——好奇的读者或许会问，它为什么如此高明，或者说，它究竟高明在哪里？“难道不是充满了离题之笔吗？即便承认这部‘小说’的前半部文笔优美，杰弗里斯不也突然改变了笔法，引入了自己的个性，插进关于食物、疾病和舰队街（Fleet Street）的突兀议论吗？艾登晚餐那段描写难道不有点——嗯，有点反常吗？简言之，这本书难道不是从杰弗里斯个人经验出发的一篇人生论说吗？若果真如此，这本书怎么还能成为如此精妙的成就？”噢，坦率的读者啊，权威的声音在你耳畔回荡（恩利先生和圣茨伯里先生不是已经联手在批评界向我们发难了吗），一本书可以打破成规，却仍能给予我们在更完美无瑕的作品中苦苦寻觅而不得的生命的真味。《集市上的阿玛丽莉斯》的力度在于，它的美自然地从它所叙述的平凡尘世事实中生长出来，在于书中人物呼吸着的自然氛围里，他们生活中的散文与诗歌合而为一。在其朴素画面的艺术性自然方面，这本书远胜于——比如说——《卡斯特桥市长》（*The Mayor of Casterbridge*），在后者中我们隐约感到作者一直在辛勤地将他对卡斯特桥旧日人物的迷人研究和印象重新排列组合，以适配一个引人入胜的情节模式。正是在《卡斯特桥市长》精心编排的戏剧性故事中——我们援引这部小说作为其杰出作者优缺点的典型代表——我们不禁感到，卡斯特桥的人物并非自然而然地走着他们的人生之路，而是为了迎合情节的需要被万花筒般地搬来搬去，而越是如此，他们的思想和行动对我们来说就越显得无关紧要。看着法尔弗雷（Farfrae）与卢塞塔（Lucetta）、亨查德（Henchard）与纽森（Newson）在婚姻迷宫中的急速旋转，听着侧翼乡民合唱队的伴唱，我们确实感受到了那种舞台危机和舞台效果的氛围从何而来——它突然带来一种幻灭的虚幻感，损害了这幅迷人画卷的艺术统一性——而这幅画在其他方面对英国乡村生活的描绘是如此真实。情节是哈代先生的弱点；如果他能将那些情节和乡民合唱队抛向四方，他的画面本该是完美无缺、令人信服的。那么，我们难道不该庆幸杰弗里斯不擅长编织情节吗？在《集市上的阿玛丽莉斯》中，场景、描写、对话都如生活般自然天成，杰弗里斯对它们的评论就像菲尔丁（Fielding）的评论，是他在与笔下人物共同生活的一种媒介。作者的想象力、记忆力和直觉感知确实都在协同运作；因此他在《阿玛丽莉斯》中对人类生活的描绘，带给我们的是与科贝特、沃和巴恩斯的乡村著作中同样令人信服、同样鲜活的生活气息。当一位作家在其氛围中达到完全自然的境界时，他的风格与题材便仿佛合而为一。他从容而稳健地运笔。从纷繁破碎的情感与思绪中，从青年时代的感受、观察与启示中，从长久浸润而熟悉于心的氛围中，他为我们构建了一幅微妙而精巧的画面，一种比现实更真实的生活幻象。因为那些庸常之人所谓的现实，不过是在他们自己头脑中对周围生活千分之一侧面的整合；而他们只注意到了这千分之一。但富有创造力的心灵能从我们大多数人天生视而不见的成千上万面中，构建出一幅活生生的画面。这正是杰弗里斯在《集市上的阿玛丽莉斯》中所做到的。这本书充满了生命中矛盾的力量，充满了急剧的转折：我们能感受到自然在艾登家屋外的草叶中、在四壁周围的狂风中、在室内人物的心灵中，以同样的方式运作；而文风则具有四月微风的清新。书中万物都在生长、变化、呼吸。但那些功成名就的批评家们并未留意这些“微不足道”的优点。对他们来说，杰弗里斯不是小说家就够了！确实，圣茨伯里先生显然认为杰弗里斯从户外对自然的研究中汲取哲学是犯了错误，他写道：“不幸的是，杰弗里斯的哲学背景不像华兹华斯那样明朗愉悦，而是完全模糊、部分阴郁的。”我们附带说一句，它既不模糊也不阴郁，但我们或许可以承认，杰弗里斯对自然运作的洞察过于深刻，对生命的感官之乐过于沉迷，以至于无法像华兹华斯那样诠释自然的一切行为，并赋予它们一种庄严的道德意义。
 
 ===Original===
 The one charge that may with truth be brought against *Amaryllis at the Fair* is that its digressions damage the artistic illusion of the whole. The book shows the carelessness, the haste, the roughness of a sketch, a sketch, moreover, which Jefferies was not destined to carry to the end he had planned, but we repeat, let us be thankful that its artistic weaknesses are those of a sketch direct from nature, rather than those of an ambitious studio picture. And these digressions are an integral part of the book's character, just as the face of a man has its own blemishes: they are one with the spirit of the whole, and so, if they break somewhat the illusion of the scenes, they do not damage its spiritual unity. It is this spiritual unity on which we must insist, because *Amaryllis* is indeed Jefferies' last and complete testament on human life. He wrote it, or rather dictated it to his wife, as he lay in pain, slowly dying, and he has put into it the frankness of a dying man. How real, how solid, how deliciously sweet seemed those simple earthly joys, those human appetites of healthy, vigorous men to him! how intense is his passion and spiritual hunger for the beauty of earth! Like a flame shooting up from the log it is consuming, so this passion for the green earth, for the earth in wind and rain and sunshine, consumes the wasted, consumptive body of the dying man. The reality, the solidity of the homely farmhouse life he describes spring from the intensity with which he clings to all he loves, the cold March wind buffeting the face, the mating cries of the birds in the hot spring sunshine. Life is so terribly strong, so deliciously real, so full of man's unsatisfied hungry ache for happiness; and sweet is the craving, bitter the knowledge of the unfulfilment. So, inspiring and vivifying the whole, in every line of *Amaryllis* is Jefferies' philosophy of life. Jefferies "did not understand human nature," say the accomplished critics. Did he not? *Amaryllis at the Fair* is one of the truest criticisms of human life, oh reader, you are likely to meet with. The mixedness of things, the old, old human muddle, the meanness and stupidity and shortsightedness of humanity, the good salty taste of life in the healthy mouth, the spirituality of love, the strong earthy roots of appetite, man's lust of life, with circumstances awry, and the sharp wind blowing alike on the just and the unjust﻿—all is there on the printed page of *Amaryllis at the Fair*. The song of the wind and the roar of London unite and mingle therein for those who do not bring the exacting eye of superiority to this most human book.
 
 ===Chinese===
-对《集市上的阿玛丽莉斯》唯一可以据实提出的指责是：它的离题之笔损害了整体的艺术幻觉。这本书呈现出一种速写的随意、仓促和粗犷，而且这幅速写杰弗里斯未能按计划完成，但我们再说一遍，让我们庆幸的是，它的艺术缺陷是一幅直接来自自然的速写的缺陷，而非一幅雄心勃勃的画室作品的缺陷。而这些离题之笔正是本书性格的组成部分，正如一张脸自有其瑕疵：它们与全书的精神浑然一体，因此即便它们多少打破了场景的幻觉，也并不损害其精神上的统一性。我们必须强调的正是这种精神统一性，因为《阿玛丽莉斯》确实是杰弗里斯关于人类生活的最后、最完整的遗嘱。他写下它——或者说，口述给他的妻子——在他卧病在床、慢慢走向死亡的时候，他将一个垂死之人的坦诚注入其中。对他来说，那些朴素的尘世欢乐、那些健康而有活力的人的世俗欲望，是多么真实、多么坚实、多么甘美！他对大地之美的热爱和精神饥渴是多么强烈！就像从正在燃烧的木柴中窜出的火焰，这种对绿色大地、对风雨阳光下的大地的激情，消耗着这位垂死之人衰弱的、患了肺病的躯体。他所描绘的朴素农舍生活的真实与坚实，源于他紧紧依恋他所爱之一切的那份执念——那迎面扑来的寒冷三月风、那阳光炽热的春天里鸟儿的求偶啼鸣。生命是如此强健得可怕，如此甘美得真实，如此充满了人类未获满足的、饥渴的幸福之痛；渴望是甜蜜的，而无法实现的认知是苦涩的。于是，在《阿玛丽莉斯》的每一行文字中，都激荡着杰弗里斯的人生哲学，它激励并赋予全书以生命。批评家们说杰弗里斯"不懂人性"。他不懂吗？噢，读者啊，《集市上的阿玛丽莉斯》是你所能遇到的对人类生活最真实的批评之一。事物的混杂、人类那古老的混乱、人性的卑劣、愚蠢和短视、健康嘴中生活的好咸味、爱的精神性、欲望的坚实大地根基、人类对生命的渴望、错位的际遇，以及那无分善恶同样吹拂的冷风——这一切都在《集市上的阿玛丽莉斯》的书页中。风之歌与伦敦之吼在其中汇合交融——献给那些不以高高在上的苛刻目光来读这本最富人性之书的人。
+对《集市上的阿玛丽莉斯》唯一可以据实提出的指责是：它的离题之笔损害了整体的艺术幻觉。这本书呈现出一种速写的随意、仓促和粗犷，而且这幅速写杰弗里斯未能按计划完成，但我们再说一遍，让我们庆幸的是，它的艺术缺陷是一幅直接来自自然的速写的缺陷，而非一幅雄心勃勃的画室作品的缺陷。而这些离题之笔正是本书性格的组成部分，正如一张脸自有其瑕疵：它们与全书的精神浑然一体，因此即便它们多少打破了场景的幻觉，也并不损害其精神上的统一性。我们必须强调的正是这种精神统一性，因为《阿玛丽莉斯》确实是杰弗里斯关于人类生活的最后、最完整的遗嘱。他写下它——或者说，口述给他的妻子——在他卧病在床、慢慢走向死亡的时候，他将一个垂死之人的坦诚注入其中。对他来说，那些朴素的尘世欢乐、那些健康而有活力的人的世俗欲望，是多么真实、多么坚实、多么甘美！他对大地之美的热爱和精神饥渴是多么强烈！就像从正在燃烧的木柴中窜出的火焰，这种对绿色大地、对风雨阳光下的大地的激情，消耗着这位垂死之人衰弱的、患了肺病的躯体。他所描绘的朴素农舍生活的真实与坚实，源于他紧紧依恋他所爱之一切的那份执念——那迎面扑来的寒冷三月风、那阳光炽热的春天里鸟儿的求偶啼鸣。生命是如此强健得可怕，如此甘美得真实，如此充满了人类未获满足的、饥渴的幸福之痛；渴望是甜蜜的，而无法实现的认知是苦涩的。于是，在《阿玛丽莉斯》的每一行文字中，都激荡着杰弗里斯的人生哲学，它激励并赋予全书以生命。批评家们说杰弗里斯“不懂人性”。他不懂吗？噢，读者啊，《集市上的阿玛丽莉斯》是你所能遇到的对人类生活最真实的批评之一。事物的混杂、人类那古老的混乱、人性的卑劣、愚蠢和短视、健康嘴中生活的好咸味、爱的精神性、欲望的坚实大地根基、人类对生命的渴望、错位的际遇，以及那无分善恶同样吹拂的冷风——这一切都在《集市上的阿玛丽莉斯》的书页中。风之歌与伦敦之吼在其中汇合交融——献给那些不以高高在上的苛刻目光来读这本最富人性之书的人。
 
 ===Original===
 Edward Garnett.
@@ -57,7 +57,7 @@ Edward Garnett.
 > “人生不过一指长：且举巨杯饮。”
 > — 阿尔凯奥斯（Alcæus）
 
-## I / I
+## I / 第一章
 
 ===Original===
 Amaryllis found the first daffodil flowering by the damask rose, and immediately ran to call her father to come and see it.
@@ -66,16 +66,16 @@ I think in despite of the nurseryman, or cemetery-keeper, that with patience I c
 
 ===Chinese===
 阿玛丽莉斯（Amaryllis）发现大马士革玫瑰旁的第一株水仙花开了，立刻跑去叫父亲来看。
-如今再没有大马士革玫瑰了，不像从前夏天在库姆橡树园（Coombe Oaks）那样。自从我最后一次从那丛玫瑰上摘下一朵，就再也没见过。如今有许多华丽的玫瑰，却没有芬芳——芬芳已从生活中消逝。夏日经过花园，我总下意识地在树荫下寻找旧时的玫瑰，却再也找不到了。那些阴沉沉的常青植物和月桂苗圃——该叫它们墓地才对，外观是墓地，品味也是墓地——根本不会有那样的玫瑰。他们让你看一英亩所谓的玫瑰，从肮脏的稻草堆里长出来，细弱的植株顶着个疙瘩，连露水都难以让它们甜美起来。"谁要大马士革玫瑰——种它划不来。它们是单瓣的，我看。没用。这些花每天早上剪了，让卖花女拿去给先生们别在扣眼上，给女士们别在外套上。你们找不到大马士革玫瑰的；它们已经绝种了。"
-我想，尽管苗圃老板——或者说墓地看守——这么说，只要我有耐心，挨家挨户地问，现在也能找到一株大马士革玫瑰。时间久了，总会有一个老农，凭着对老玫瑰和石竹的好品味，送我一株；我真有心试试。可是，唉！没用，我无处可种；我租的房子是上等现代风格的，虽然当然不大，还有个"花园"，却没有地方种大马士革玫瑰。没有地方，因为这不是"家"，而我除了"家"周围，别处不肯种。房东称为"花园"的那块地，或者"地块"——大约只有旧式地块边缘那么宽——空空荡荡，光秃秃的，除了泥土什么也没有。它与我无关，我没法在上面种花。
+如今再没有大马士革玫瑰了，不像从前夏天在库姆橡树庄（Coombe Oaks）那样。自从我最后一次从那丛玫瑰上摘下一朵，就再也没见过。如今有许多华丽的玫瑰，却没有芬芳——芬芳已从生活中消逝。夏日经过花园，我总下意识地在树荫下寻找旧时的玫瑰，却再也找不到了。那些阴沉沉的常青植物和月桂苗圃——该叫它们墓地才对，外观是墓地，品味也是墓地——根本不会有那样的玫瑰。他们让你看一英亩所谓的玫瑰，从肮脏的稻草堆里长出来，细弱的植株顶着个疙瘩，连露水都难以让它们甜美起来。“谁要大马士革玫瑰——种它划不来。它们是单瓣的，我看。没用。这些花每天早上剪了，让卖花女拿去给先生们别在扣眼上，给女士们别在外套上。你们找不到大马士革玫瑰的；它们已经绝种了。”
+我想，尽管苗圃老板——或者说墓地看守——这么说，只要我有耐心，挨家挨户地问，现在也能找到一株大马士革玫瑰。时间久了，总会有一个老农，凭着对老玫瑰和石竹的好品味，送我一株；我真有心试试。可是，唉！没用，我无处可种；我租的房子是上等现代风格的，虽然当然不大，还有个“花园”，却没有地方种大马士革玫瑰。没有地方，因为这不是“家”，而我除了“家”周围，别处不肯种。房东称为“花园”的那块地，或者“地块”——大约只有旧式地块边缘那么宽——空空荡荡，光秃秃的，除了泥土什么也没有。它与我无关，我没法在上面种花。
 
 ===Original===
 Not only are there no damask roses, but there is no place for them nowadays, no “home,” only villas and rented houses. Anything rented in a town can never be “home.”
 Farms that were practically taken on a hundred and twenty, or fifty, or perhaps two hundred years’ leases were “homes.” Consequently they had damask roses, bees, and birds about them.
 
 ===Chinese===
-如今不仅没有大马士革玫瑰，连种它们的地方也没有了，没有"家"，只有别墅和出租屋。在镇上租来的任何东西，永远成不了"家"。
-那些实际上按一百二十年、五十年，或者也许两百年租约经营的农场，才是"家"。所以它们周围才有大马士革玫瑰、蜜蜂和鸟雀。
+如今不仅没有大马士革玫瑰，连种它们的地方也没有了，没有“家”，只有别墅和出租屋。在镇上租来的任何东西，永远成不了“家”。
+那些实际上按一百二十年、五十年，或者也许两百年租约经营的农场，才是“家”。所以它们周围才有大马士革玫瑰、蜜蜂和鸟雀。
 
 ===Original===
 There had been daffodils in that spot at least a century, opening every March to the dry winds that shrivel up the brown dead leaves of winter, and carry them out from the bushes under the trees, sending them across the meadow﻿—fleeing like a routed army before the bayonets of the East. Every spring for a century at least the daffodils had bloomed there.
@@ -124,16 +124,16 @@ Did ever anyone have a beautiful idea or feeling without being repulsed?
 
 ===Chinese===
 阿玛丽莉斯刚喘过气来，就沿着草径跑过去，站在独轮车旁，但尽管她的影子落在土豆行上，他还是不肯看她。
-"爸，"她轻声说。"爸，"声音大了些。"快来——有一株水仙开了，第一株，第一株呢。"
-"哦，"一声像低吼的声音——"哦，"从宽阔胸膛深处发出一个含糊的音。
-"颜色真美啊！"
-"你妈在哪？"他斜眼看着她，仍弯着腰。
-"在屋里——至少——我想——不——"
-"你没活干吗？不能帮帮她？你有什么用？"
-"可这是多可爱的水仙花啊，而且是第一株——快来看看吧！"
-"花有什么用；那种没用的东西；你干嘛要去摆弄那些玩意儿？你永远没出息；连条围裙都没系上。"
-"可是——就一分钟。"
-"进去，干点有用的活。"
+“爸，”她轻声说。“爸，”声音大了些。“快来——有一株水仙开了，第一株，第一株呢。”
+“哦，”一声像低吼的声音——“哦，”从宽阔胸膛深处发出一个含糊的音。
+“颜色真美啊！”
+“你妈在哪？”他斜眼看着她，仍弯着腰。
+“在屋里——至少——我想——不——”
+“你没活干吗？不能帮帮她？你有什么用？”
+“可这是多可爱的水仙花啊，而且是第一株——快来看看吧！”
+“花有什么用；那种没用的东西；你干嘛要去摆弄那些玩意儿？你永远没出息；连条围裙都没系上。”
+“可是——就一分钟。”
+“进去，干点有用的活。”
 阿玛丽莉斯的嘴唇垂了下来；她转身沿着小路慢慢走开，头向前耷拉着。
 可曾有人怀抱着美好的念想或情感而不被拒绝？
 
@@ -147,13 +147,13 @@ She had not reached the end of the path, however, when the father began to chang
 “Ah, yes,” said Iden, putting his left hand to his chin, a habit of his when thinking, and suddenly quite altering his pronunciation from that of the country folk and labourers amongst whom he dwelt to the correct accent of education. “Ah, yes; the daffodil was your great-uncle’s favourite flower.”
 
 ===Chinese===
-然而，她还没走到小路尽头，父亲就开始改变态度了；他站起身，丢下"点穴器"，脚在铲子上蹭了蹭，一边嘀咕着，一边跟上了她。她没看见也没听见，直到他追上来。
-"求你了，我去缝衣服，"她说。
-"花在哪儿？"他粗声问道。
-"我带你去，"她挽起他破烂的胳膊，立刻高兴起来。"你想想，在这么大的风里，这么冷的天开放——美不美？它比夏天开的花美多了。"
-"没用的破玩意儿——我真想全挖了——有时间的话，"父亲嘟囔着。"让车拉出去扔了——正好当灰撒在田里。对谁都没用，那些东西。你不能吃它们，对吧？不像土豆能吃。"
-"可它真美。就在这儿，"阿玛丽莉斯温柔地踏上菜地，轻轻托起那朵低垂的花。
-"啊，是的，"艾登（Iden）把左手放在下巴上，这是他思考时的习惯，口音突然从他生活的乡民和劳工的腔调，变成了有教养的正确发音。"啊，是的；水仙是你曾叔公最喜欢的花。"
+然而，她还没走到小路尽头，父亲就开始改变态度了；他站起身，丢下“点播棍（dibbler）”，脚在铲子上蹭了蹭，一边嘀咕着，一边跟上了她。她没看见也没听见，直到他追上来。
+“求你了，我去缝衣服，”她说。
+“花在哪儿？”他粗声问道。
+“我带你去，”她挽起他破烂的胳膊，立刻高兴起来。“你想想，在这么大的风里，这么冷的天开放——美不美？它比夏天开的花美多了。”
+“没用的破玩意儿——我真想全挖了——有时间的话，”父亲嘟囔着。“让车拉出去扔了——正好当灰撒在田里。对谁都没用，那些东西。你不能吃它们，对吧？不像土豆能吃。”
+“可它真美。就在这儿，”阿玛丽莉斯温柔地踏上菜地，轻轻托起那朵低垂的花。
+“啊，是的，”艾登（Iden）把左手放在下巴上，这是他思考时的习惯，口音突然从他生活的乡民和劳工的腔调，变成了有教养的正确发音。“啊，是的；水仙是你曾叔公最喜欢的花。”
 
 ===Original===
 “Richard?” asked Amaryllis.
@@ -161,9 +161,9 @@ She had not reached the end of the path, however, when the father began to chang
 “Richard’s favourite flower,” he went on. “He brought the daffodils down from Luckett’s; every one in the garden came from there. He was always reading poetry, and writing, and sketching, and yet he was such a capital man of business; no one could understand that. He built the mill, and saved heaps of money; he bought back the old place at Luckett’s, which belonged to us before Queen Elizabeth’s days; indeed, he very nearly made up the fortunes Nicholas and the rest of them got rid of. He was, indeed, a man. And now it is all going again﻿—faster than he made it. He used to take you on his knee and say you would walk well, because you had a good ankle.”
 
 ===Chinese===
-"理查德（Richard）？"阿玛丽莉斯问道。
-"理查德，"艾登重复道。阿玛丽莉斯注意到父亲睿智的面庞多么英俊，听着他说话，心思从花上飘远了，暗自惊叹他怎么有时会这么粗鲁，为什么说话像劳工，穿着破外套——而在他另一些情绪里，他却充满智慧，言谈举止都像个十足的绅士。
-"理查德最喜欢的花，"他接着说。"他从勒基特（Luckett's）把水仙带下来；花园里的每一株都来自那儿。他总是在读诗，写作，素描，却又是个极出色的生意人；没人能理解这点。他建了磨坊，攒下大笔钱财；他买回了勒基特的旧宅，那是伊丽莎白女王时代之前就属于我们家的；说真的，他几乎弥补了尼古拉斯（Nicholas）和其他人挥霍掉的家产。他确实是个人物。如今一切又在流失——比他挣钱更快。他过去常把你抱在膝上，说你将来走路会很好看，因为你的脚踝很美。"
+“理查德（Richard）？”阿玛丽莉斯问道。
+“理查德，”艾登重复道。阿玛丽莉斯注意到父亲睿智的面庞多么英俊，听着他说话，心思从花上飘远了，暗自惊叹他怎么有时会这么粗鲁，为什么说话像劳工，穿着破外套——而在他另一些情绪里，他却充满智慧，言谈举止都像个十足的绅士。
+“理查德最喜欢的花，”他接着说。“他从勒基特（Luckett's）把水仙带下来；花园里的每一株都来自那儿。他总是在读诗，写作，素描，却又是个极出色的生意人；没人能理解这点。他建了磨坊，攒下大笔钱财；他买回了勒基特的旧宅，那是伊丽莎白女王时代之前就属于我们家的；说真的，他几乎弥补了尼古拉斯（Nicholas）和其他人挥霍掉的家产。他确实是个人物。如今一切又在流失——比他挣钱更快。他过去常把你抱在膝上，说你将来走路会很好看，因为你的脚踝很美。”
 
 ===Original===
 Amaryllis blushed and smoothed her dress with her hands, as if that would lengthen the skirt and hide the ankles which Richard, the great-uncle, had admired when she was a child, being a man, but which her feminine acquaintances told her were heavy.
@@ -174,12 +174,12 @@ Amaryllis, too, was silent, thinking﻿—thinking how easily her papa could mak
 This was a very unreasonable wish, for, having had one genius in the family, and that, too, in the memory of man, they could not expect another. Even vast empires rarely produce more than one great man in all the course of their history. There was but one Caesar in the thousand years of Rome; Greece never had one as a nation, unless we except Themistocles, or unless we accept Alexander, who was a Macedonian; Persia had a Cyrus; there was a Tamerlane somewhere, but few people know anything of the empire he overshadows with his name; France has had two mighty warriors, Charlemagne and Napoleon﻿—unfortunate France! As for ourselves, fortunate islanders! we have never had a great man so immensely great as to overtop the whole, like Charlemagne in his day. Fortunate for us, indeed, that it has been so. But the best example to the point is the case of the immense empire of Russia, which has had one Peter the Great, and one only. Great-uncle Richard was the Peter the Great of his family, whose work had been slowly undone by his successors.
 
 ===Chinese===
-阿玛丽莉斯脸红了，用手抚平裙子，仿佛这样就能让裙摆变长，遮住曾叔公理查德在她小时候（那时他还是个男人）曾赞美的脚踝，而她的女性朋友们却说她的脚踝太粗了。
-"来，把帽子和围巾戴上；不戴这些就出去吹风，你多傻啊！"艾登太太走出来，把帽子和围巾硬塞进阿玛丽莉斯不情愿的手里，立刻又回了屋。
-"他是整个家族中唯一能挣钱的，"父亲继续说。"其余的人只会花钱。十代人里，他是唯一的挣钱者和储蓄者，但他又极其慷慨大方。非常奇怪，不是吗？——十代人里只有一个——难以理解为什么其他人没有——为什么——"他停住了，陷入沉思。
+阿玛丽莉斯脸红了，用手抚平裙子，仿佛这样就能让裙摆变长，遮住曾叔公理查德在她小时候曾赞美过的脚踝——男人终究欣赏好看的脚踝，而她的女性朋友们却说她的脚踝太粗了。
+“来，把帽子和围巾戴上；不戴这些就出去吹风，你多傻啊！”艾登太太走出来，把帽子和围巾硬塞进阿玛丽莉斯不情愿的手里，立刻又回了屋。
+“他是整个家族中唯一能挣钱的，”父亲继续说。“其余的人只会花钱。十代人里，他是唯一的挣钱者和储蓄者，但他又极其慷慨大方。非常奇怪，不是吗？——十代人里只有一个——难以理解为什么其他人没有——为什么——”他停住了，陷入沉思。
 阿玛丽莉斯也沉默了，想着——想着她爸爸要是愿意，挣钱是多么轻而易举，能挣大把大把的钱。她相信他只要尝试，而不是种土豆，就一定能做到。
-"但愿再出一个理查德那样的人！"艾登说。
-这是一个很不切实际的愿望，因为家族中已经出过一个天才，而且还是在人们记忆犹新的时代，他们不能再指望另一个。即使幅员辽阔的帝国，在整个历史长河中也很少产生不止一个伟人。罗马千年历史中只有一个凯撒（Caesar）；希腊作为民族从未有过，除非我们不算忒弥斯托克利斯（Themistocles），或者除非我们算上亚历山大（Alexander），但他是个马其顿人；波斯有过一个居鲁士（Cyrus）；某个地方有个帖木儿（Tamerlane），但很少有人知道他那笼罩着他的名字的帝国；法国有过两位伟大的战士，查理曼（Charlemagne）和拿破仑（Napoleon）——不幸的法国！至于我们自己，幸运的岛民！我们从未有过一个像查理曼那样伟大到凌驾于一切之上的伟人。对我们来说，这确实是幸运的。但最贴切的例子是庞大的俄罗斯帝国，它有过一个彼得大帝（Peter the Great），仅此一个。曾叔公理查德就是他家族中的彼得大帝，他的基业被后来者慢慢败光了。
+“但愿再出一个理查德那样的人！”艾登说。
+这是一个很不切实际的愿望，因为家族中已经出过一个天才，而且还是在人们记忆犹新的时代，他们不能再指望另一个。即使幅员辽阔的帝国，在整个历史长河中也很少产生不止一个伟人。罗马千年历史中只有一个凯撒（Caesar）；希腊作为民族从未有过，除非把忒弥斯托克利斯算作例外（Themistocles），或者除非我们算上亚历山大（Alexander），但他是个马其顿人；波斯有过一个居鲁士（Cyrus）；某个地方有个帖木儿（Tamerlane），但很少有人知道他那笼罩着他的名字的帝国；法国有过两位伟大的战士，查理曼（Charlemagne）和拿破仑（Napoleon）——不幸的法国！至于我们自己，幸运的岛民！我们从未有过一个像查理曼那样伟大到凌驾于一切之上的伟人。对我们来说，这确实是幸运的。但最贴切的例子是庞大的俄罗斯帝国，它有过一个彼得大帝（Peter the Great），仅此一个。曾叔公理查德就是他家族中的彼得大帝，他的基业被后来者慢慢败光了。
 
 ===Original===
 “I wonder whether any of us will ever turn out like Richard,” continued Iden. “No one could deny him long; he had a way of persuading and convincing people, and always got his own will in the end. Wonderful man!” he pondered, returning towards his work.
@@ -188,12 +188,12 @@ Amaryllis put the hat on, and wound the scarf very loosely about her neck. She a
 What a fallacy it is that hard work is the making of money; I could show you plenty of men who have worked the whole of their lives as hard as ever could possibly be, and who are still as far off independence as when they began. In fact, that is the rule; the winning of independence is rarely the result of work, else nine out of ten would be well-to-do.
 
 ===Chinese===
-"不知我们中会不会有人变得像理查德那样，"艾登继续说。"没人能长久地否决他；他有办法说服人、让人信服，最终总能遂他的意。了不起的人！"他沉思着，回到他的活计旁。
-突然，侧门开了，艾登太太探出头来，喊道："马上把帽子和围巾戴上。"
+“不知我们中会不会有人变得像理查德那样，”艾登继续说。“没人能长久地否决他；他有办法说服人、让人信服，最终总能遂他的意。了不起的人！”他沉思着，回到他的活计旁。
+突然，侧门开了，艾登太太探出头来，喊道：“马上把帽子和围巾戴上。”
 阿玛丽莉斯戴上帽子，把围巾非常松地绕在脖子上。她陪父亲走到土豆地，希望他接着说下去，但他很快就埋头于土豆了。她看着他弯腰弯成一张弓；事实上，他弯得太厉害了，以至于现在虽然正当壮年，却已经站不直了；即使他站直身子伸懒腰，肩膀处的背依然是弓着的。他干活太卖力了——从她记事起，就看他这样干活；天还没亮他就起床照料牲口；有时他整夜守着它们，不管刮风还是下雨。别人大雨天都待在家里，但这对她父亲没有区别，大雪和严霜也没有区别。他总是干活，而且他说话又那么聪明，什么都懂，可他们却这么缺钱。这是怎么回事？
-"努力工作就能挣钱"是多么荒谬的谬论啊；我可以给你看许多人，他们一辈子都尽可能地拼命干活，结果离独立还和当初一样远。事实上，这才是常理；独立很少是工作的结果，否则十有八九都该是富裕人家了。
+“努力工作就能挣钱”是多么荒谬的谬论啊；我可以给你看许多人，他们一辈子都尽可能地拼命干活，结果离独立还和当初一样远。事实上，这才是常理；独立很少是工作的结果，否则十有八九都该是富裕人家了。
 
-## II / II
+## II / 第二章
 
 ===Original===
 Presently Amaryllis wandered indoors, and was met in the hall by her mother.
@@ -201,7 +201,7 @@ Presently Amaryllis wandered indoors, and was met in the hall by her mother.
 
 ===Chinese===
 不一会儿，阿玛丽莉斯溜进屋里，在门厅被母亲拦住。
-"他跟你说什么了？"她生气地说。"别听他的。他永远干不出什么名堂。看看他的外套；简直丢人，真丢人。跟你说那些老掉牙的人？说那些死了那么久的人有什么用？他自己为什么不做点事？别听他那套废话——在那儿摆弄几颗破土豆，真是让人发疯！他干嘛不去市场做买卖，买卖牲口，那样周转钱？他才不呢！他宁愿捣鼓几颗可怜的土豆，好像怎么把它们埋进地里有那么重要似的。"
+“他跟你说什么了？”她生气地说。“别听他的。他永远干不出什么名堂。看看他的外套；简直丢人，真丢人。跟你说那些老掉牙的人？说那些死了那么久的人有什么用？他自己为什么不做点事？别听他那套废话——在那儿摆弄几颗破土豆，真是让人发疯！他干嘛不去市场做买卖，买卖牲口，那样周转钱？他才不呢！他宁愿捣鼓几颗可怜的土豆，好像怎么把它们埋进地里有那么重要似的。”
 
 ===Original===
 Not liking to hear her father abused, Amaryllis went upstairs, and when she was alone lifted her skirt and looked at the ankles which great-uncle Richard had admired. Other girls had told her they were thick, and she was ashamed of them.
@@ -229,21 +229,21 @@ Immediately afterwards it was dinnertime. At all meals the rule was that there m
 
 ===Chinese===
 但她越想越觉得父亲很可能发现；她最好等他下午出门去某个地方，这种事很少发生，因为艾登是那种宁愿在家干活也不愿出门闲逛的人。事实上，他太恋家了。于是她把瓶子放回抽屉，藏在几双袜子下面。
-随后就是晚餐时间。所有用餐的规矩都是不许说话，但晚餐的规矩严格到连要任何东西，比如一片面包，或者说一句"请把盐递给我"，都是死罪。主人吃饭时必须绝对安静。哪怕最轻微的违犯，也会招来他那双敏锐而明亮的蓝眼睛严厉的一瞥——没有比生气时的蓝眼睛更严厉的了——或者他会发出一声深沉的叹息，像哼了一声，然后挺直腰板坐一会儿。因为他通常是弯着腰的，挺直身子就表示不悦。米底人和波斯人的任何法律，都不如这宅子里的沉默法则被遵守得那么严格。
+随后就是正餐时间。所有用餐的规矩都是不许说话，但正餐的规矩严格到连要任何东西，比如一片面包，或者说一句“请把盐递给我”，都是死罪。主人吃饭时必须绝对安静。哪怕最轻微的违犯，也会招来他那双敏锐而明亮的蓝眼睛严厉的一瞥——没有比生气时的蓝眼睛更严厉的了——或者他会发出一声深沉的叹息，像哼了一声，然后挺直腰板坐一会儿。因为他通常是弯着腰的，挺直身子就表示不悦。米底人和波斯人的任何法律，都不如这宅子里的沉默法则被遵守得那么严格。
 
 ===Original===
 Anything that disturbed the absolute calm of the dinner hour was worse than sacrilege; anything that threatened to disturb it was watched intently by that repressive eye. No one must come in or go out of the room; if anyone knocked at the door (there are no bells in old country houses) there was a frown immediately, it necessitated someone answering it, and then Mrs. Iden or Amaryllis had to leave the table, to go out and open and shut the sitting-room door as they went, and again as they returned. Amaryllis dreaded a knock at the door, it was so awful to have to stir once they had sat down to dinner, and the servant was certain not to know what reply to give. Sometimes it happened﻿—and this was very terrible﻿—that the master himself had to go, someone wanted him about some hay or a horse and cart, and no one could tell what to do but the master. A dinner broken up in this way was a very serious matter indeed.
 That day they had a leg of mutton﻿—a special occasion﻿—a joint to be looked on reverently. Mr. Iden had walked into the town to choose it himself some days previously, and brought it home on foot in a flag basket. The butcher would have sent it, and if not, there were men on the farm who could have fetched it, but it was much too important to be left to a second person. No one could do it right but Mr. Iden himself.
 
 ===Chinese===
-任何打扰晚餐时间绝对平静的事都比亵渎神灵更严重；任何可能打扰它的事，都受到那双压抑的眼睛的严密监视。不许有人进出房间；如果有人敲门（老式乡间宅子里没有门铃），立刻就会皱起眉头，因为这必然需要有人去应门，然后艾登太太或阿玛丽莉斯就得离席，出去开门，进门时关上起居室的门，回来时再关一次。阿玛丽莉斯害怕有人敲门，因为一旦在餐桌旁坐下，要起身是多么可怕的事，而且女仆肯定不知道该怎么回话。有时会发生——这非常可怕——主人自己不得不亲自去，因为有人找他处理干草或马车的事，除了主人没人能拿主意。一顿饭这样被打断，确实是非常严重的事。
+任何打扰正餐时间绝对平静的事都比亵渎神灵更严重；任何可能打扰它的事，都受到那双压抑的眼睛的严密监视。不许有人进出房间；如果有人敲门（老式乡间宅子里没有门铃），立刻就会皱起眉头，因为这必然需要有人去应门，然后艾登太太或阿玛丽莉斯就得离席，出去开门，进门时关上起居室的门，回来时再关一次。阿玛丽莉斯害怕有人敲门，因为一旦在餐桌旁坐下，要起身是多么可怕的事，而且女仆肯定不知道该怎么回话。有时会发生——这非常可怕——主人自己不得不亲自去，因为有人找他处理干草或马车的事，除了主人没人能拿主意。一顿饭这样被打断，确实是非常严重的事。
 那天他们吃的是羊腿——特殊场合——一块令人肃然起敬的肉。艾登先生几天前亲自进城挑选了它，提着柳条篮子步行带回家。肉店老板本可以送来，如果不行，农场上也有人能去取，但这事太重要了，不能交给第二个人。只有艾登先生自己才能做好。
 
 ===Original===
 There was a good deal of reason in this personal care of the meat, for it is a certain fact that unless you do look after such things yourself, and that persistently, too, you never get it first-rate. For this cause people in grand villas scarcely ever have anything worth eating on their tables. Their household expenses reach thousands yearly, and yet they rarely have anything eatable, and their dinner-tables can never show meat, vegetables, or fruit equal to Mr. Iden’s. The meat was dark brown, as mutton should be, for if it is the least bit white it is sure to be poor; the grain was short, and ate like bread and butter, firm, and yet almost crumbling to the touch; it was full of juicy red gravy, and cut pleasantly, the knife went through it nicely; you can tell good meat directly you touch it with the knife. It was cooked to a turn, and had been done at a wood fire on a hearth; no oven taste, no taint of coal gas or carbon; the pure flame of wood had browned it. Such emanations as there may be from burning logs are odorous of the woodland, of the sunshine, of the fields and fresh air; the wood simply gives out as it burns the sweetness it has imbibed through its leaves from the atmosphere which floats above grass and flowers. Essences of this order, if they do penetrate the fibres of the meat, add to its flavour a delicate aroma. Grass-fed meat, cooked at a wood fire, for me.
 
 ===Chinese===
-这种亲自照管肉是有充分道理的，因为事实确实如此：除非你亲自照管这类事，而且持之以恒，否则你永远吃不到上等的。正因为如此，那些豪华别墅里的人，餐桌上几乎从没有值得吃的东西。他们的家用每年高达数千，却很少有什么可吃的，他们的晚餐桌上永远拿不出比得上艾登先生家的肉、蔬菜或水果。肉是深褐色的，羊肉本该如此，因为哪怕稍微发白，就一定是劣等的；纹理细密，吃起来像面包和黄油，结实，但一碰几乎就碎了；满是鲜红的汁液，切起来很顺手，刀子切进去毫不费力；好肉一碰刀子就知道。它火候刚好，是在炉膛里的柴火上烧的；没有烤箱的味道，没有煤气或碳的污染；纯木的火焰把它烤得焦黄。燃烧的原木散发出的气息，带着林地的芬芳，带着阳光、田野和新鲜空气的味道；木头在燃烧时，只是释放出它通过叶子从飘浮在草和花上的空气中汲取的甜香。这类精髓，如果真的渗透到肉的纤维里，会给肉增添一种精致的香气。吃草养大的肉，在柴火上烹饪——这才是我的菜。
+这种亲自照管肉是有充分道理的，因为事实确实如此：除非你亲自照管这类事，而且持之以恒，否则你永远吃不到上等的。正因为如此，那些豪华别墅里的人，餐桌上几乎从没有值得吃的东西。他们的家用每年高达数千，却很少有什么可吃的，他们的正餐桌上永远拿不出比得上艾登先生家的肉、蔬菜或水果。肉是深褐色的，羊肉本该如此，因为哪怕稍微发白，就一定是劣等的；纹理细密，吃起来像面包和黄油，结实，但一碰几乎就碎了；满是鲜红的汁液，切起来很顺手，刀子切进去毫不费力；好肉一碰刀子就知道。它火候刚好，是在炉膛里的柴火上烧的；没有烤箱的味道，没有煤气或碳的污染；纯木的火焰把它烤得焦黄。燃烧的原木散发出的气息，带着林地的芬芳，带着阳光、田野和新鲜空气的味道；木头在燃烧时，只是释放出它通过叶子从飘浮在草和花上的空气中汲取的甜香。这类精髓，如果真的渗透到肉的纤维里，会给肉增添一种精致的香气。吃草养大的肉，在柴火上烹饪——这才是我的菜。
 
 ===Original===
 Wonderful it is that wealthy people can endure to have their meat cooked over coal or in a shut-up iron box, where it kills itself with its own steam, which ought to escape. But then wealthy villa people do do odd things. *Les Misérables* who have to write like myself must put up with anything and be thankful for permission to exist; but people with mighty incomes from tea, or crockery-ware, or mud, or bricks and mortar﻿—why on earth these happy and favoured mortals do not live like the gods passes understanding.
@@ -251,9 +251,9 @@ Parisian people use charcoal: perhaps Paris will convert some of you who will no
 Mr. Iden had himself grown the potatoes that were placed before him. They were white, floury, without a drop of water in the whole dish of them. They were equal to the finest bread﻿—far, far superior to the bread with which the immense city of London permits itself to be poisoned. (It is not much better, for it destroys the digestion.) This, too, with wheat at thirty shillings the quarter, a price which is in itself one of the most wonderful things of the age. The finest bread ought to be cheap.
 
 ===Chinese===
-令人惊讶的是，富人居然能忍受肉在煤上烤，或者在封闭的铁盒子里烤，肉在里面被自己的蒸汽闷死，而蒸汽本该散掉。不过话说回来，那些住别墅的有钱人确实会做些怪事。像我这样的《悲惨世界》（Les Miserables）作者，必须忍受一切，并感激能活着；但那些靠茶叶、陶器、泥土、砖石砂浆赚大钱的人——为什么这些幸福而受宠的凡人不像神一样生活，实在令人费解。
+令人惊讶的是，富人居然能忍受肉在煤上烤，或者在封闭的铁盒子里烤，肉在里面被自己的蒸汽闷死，而蒸汽本该散掉。不过话说回来，那些住别墅的有钱人确实会做些怪事。像我这样不得不靠写作为生的可怜人（*Les Misérables*），必须忍受一切，并感激能活着；但那些靠茶叶、陶器、泥土、砖石砂浆赚大钱的人——为什么这些幸福而受宠的凡人不像神一样生活，实在令人费解。
 巴黎人用木炭：也许巴黎能让你们中那些不肯听农民的话的人开开窍。
-摆在他面前的土豆是艾登先生自己种的。土豆白净，粉糯，整盘里没有一滴水。它们堪比最好的面包——远远、远远超过那座庞大的伦敦城允许自己被毒害的面包。（它也好不了多少，因为它破坏消化。）而且，小麦还是三十先令一蒲式耳，这个价格本身就是这个时代最奇妙的事之一。最好的面包本该便宜。
+摆在他面前的土豆是艾登先生自己种的。土豆白净，粉糯，整盘里没有一滴水。它们堪比最好的面包——远远、远远超过那座庞大的伦敦城允许自己被毒害的面包。（它也好不了多少，因为它破坏消化。）而且，小麦还是三十先令一夸特（八蒲式耳），这个价格本身就是这个时代最奇妙的事之一。最好的面包本该便宜。
 
 ===Original===
 “They be forty-folds,” said Mr. Iden, helping himself to half a dozen. “Look at the gravy go up into um like tea up a knob of sugar.”
@@ -263,25 +263,25 @@ What he ate other people at his table must eat, and the largest quantity possibl
 Amaryllis and Mrs. Iden, warned by previous experience, discreetly refrained from admiring either mutton or potatoes.
 
 ===Chinese===
-"这是四十倍产量的，"艾登先生说着，给自己盛了六颗。"看汁水怎么渗进土豆里，就像茶渗进糖块一样。"
+“这是四十褶（Forty-folds），”艾登先生说着，给自己盛了六颗。“看汁水怎么渗进土豆里，就像茶渗进糖块一样。”
 汁水被吸入土豆干燥的粉质颗粒中，仿佛形成了毛细管。
-"四十倍，"他重复道；"四十颗收一颗。真是神奇的事，怎么会有这种事；一颗长四十颗。这是老式土豆；你找不到多少了，真正的四十倍品种。我的是正宗的，因为我每年特意留种。你该多吃点，"他对阿玛丽莉斯说——"你只吃了两颗，"他对艾登太太说。
-他吃什么，同桌的人也必须吃什么，而且要尽可能多吃。其他人不许说话，连"是"或"不"都不能说，但主人可以滔滔不绝地说个没完。其他人唯一能说的话，就是赞美艾登先生精心准备的菜肴。你可以夸土豆或羊肉，但不能谈任何其他话题。即使这样也不保险，因为如果你说"多好的土豆啊！"你马上就会被再添一盘，不管你喜不喜欢都得吃完。如果你夸了羊肉，几大片厚肉就会放在你盘子里，要是剩下一丁点你就倒霉了。想把刀叉对付不了的东西盖住是没用的；准会被发现。"你怎么还不把那块多汁的吃掉？"
+“四十褶，”他重复道，“一颗收四十颗。真是神奇的事，怎么会有这种事；一颗长四十颗。这是老式土豆；你找不到多少了，真正的四十褶品种。我的是正宗的，因为我每年特意留种。你该多吃点，”他对阿玛丽莉斯说——“你只吃了两颗，”他对艾登太太说。
+他吃什么，同桌的人也必须吃什么，而且要尽可能多吃。其他人不许说话，连“是”或“不”都不能说，但主人可以滔滔不绝地说个没完。其他人唯一能说的话，就是赞美艾登先生精心准备的菜肴。你可以夸土豆或羊肉，但不能谈任何其他话题。即使这样也不保险，因为如果你说“多好的土豆啊！”你马上就会被再添一盘，不管你喜不喜欢都得吃完。如果你夸了羊肉，几大片厚肉就会放在你盘子里，要是剩下一丁点你就倒霉了。想把刀叉对付不了的东西盖住是没用的；准会被发现。“你怎么还不把那块多汁的吃掉？”
 阿玛丽莉斯和艾登太太，吸取了以往的教训，谨慎地不去夸奖羊肉或土豆。
 
-## III / 第III章
+## III / 第三章
 
 ===Original===
 “Forty-folds,” went on the master, “be the best keeping potatoes. Thur be so many new sorts now, but they bean’t no good; they be very good for gentlefolk as doan’t know no better, and poor folk as can’t help theirselves. They won’t grow everywhere neither; there bean’t but one patch in our garden as ull grow ’um well. It’s that’s big middle patch. Summat different in the soil thur. There’s a lot, bless you! to be learned before you can grow a potato, for all it looks such a simple thing. Farty-folds﻿—”
 
 ===Chinese===
-“四十褶（Forty-folds），”艾登继续说道，“是最好的耐储存土豆。如今出了那么多新品种，可都不中用；只有那些不懂好歹的绅士淑女才会觉得它们好，穷苦人更是没法子挑拣。也不是哪儿都能种；咱家园子里就那一小块地能种好。就是中间那块大的。那里的土总归有些不同。种土豆学问大着呢，老天爷！看着简单，里头门道多得很。四十褶——”
+“四十褶，”艾登继续说道，“是最好的耐储存土豆。如今出了那么多新品种，可都不中用；只有那些不懂好歹的绅士淑女才会觉得它们好，穷苦人更是没法子挑拣。也不是哪儿都能种；咱家园子里就那一小块地能种好。就是中间那块大的。那里的土总归有些不同。种土豆学问大着呢，老天爷！看着简单，里头门道多得很。四十褶——”
 
 ===Original===
 “Farty-folds!” said Mrs. Iden, imitating his provincial pronunciation with extreme disgust in her tone.
 
 ===Chinese===
-“四十褶！”艾登夫人模仿他的乡土口音，语气里满是厌恶。
+“四十褶！”艾登太太模仿他的乡土口音，语气里满是厌恶。
 
 ===Original===
 “Aw, yes, too,” said Iden. “Varty-volds be ould potatoes, and thur bean’t none as can beat um.”
@@ -299,7 +299,7 @@ The more she showed her irritation at his speech or ways, the more he accentuate
 “Talking with your mouth full,” said Mrs. Iden. It was true, Iden did talk with his mouth full, very full indeed, for he fed heartily. The remark annoyed him; he grunted and spluttered and choked a little﻿—floury things are choky. He got it down by taking a long draught at his quart of strong ale. Splendid ale it was, too, the stuff to induce you to make faces at Goliath. He soon began to talk again.
 
 ===Chinese===
-“满嘴饭说话，”艾登夫人说。这话不假，艾登确实满嘴饭说话，嘴塞得满满的，因为他吃得实在。这话让他恼了；他咕哝着、喷着饭粒、呛了几口——淀粉类的东西容易噎人。他灌下一大口夸脱装的浓啤酒，总算顺了下去。那啤酒确实了得，喝下去能叫你对着歌利亚（Goliath）做鬼脸。他很快又开始说起来。
+“满嘴饭说话，”艾登太太说。这话不假，艾登确实满嘴饭说话，嘴塞得满满的，因为他吃得实在。这话让他恼了；他咕哝着、喷着饭粒、呛了几口——淀粉类的东西容易噎人。他灌下一大口夸脱装的浓啤酒，总算顺了下去。那啤酒确实了得，喝下去能叫你对着歌利亚（Goliath）做鬼脸。他很快又开始说起来。
 
 ===Original===
 “Th’ ould shepherd fetched me these swede greens; I axed un three days ago; I know’d we was going to have this yer mutton. You got to settle these yer things aforehand.”
@@ -311,7 +311,7 @@ The more she showed her irritation at his speech or ways, the more he accentuate
 “Axed,” muttered Mrs. Iden.
 
 ===Chinese===
-“要了，”艾登夫人嘟囔道。
+“要了，”艾登太太嘟囔道。
 
 ===Original===
 “Th’ pigeons have been at um, they be ’mazing fond of um, so be the larks. These be the best as thur was. They be the best things in the world for the blood. Swede greens be the top of all physic. If you can get fresh swede tops you don’t want a doctor within twenty miles. Their’s nothing in all the chemists’ shops in England equal to swede greens”﻿—helping himself to a large quantity of salt.
@@ -323,7 +323,7 @@ The more she showed her irritation at his speech or ways, the more he accentuate
 “What a lot of salt you *do* eat!” muttered Mrs. Iden.
 
 ===Chinese===
-“你可真能吃盐！”艾登夫人嘟囔道。
+“你可真能吃盐！”艾登太太嘟囔道。
 
 ===Original===
 “Onely you must have the real swedes﻿—not thuck stuff they sells in towns; greens they was once p’rhaps, but they be tough as leather, and haven’t got a drop of sap in um. Swedes is onely to be got about March.”
@@ -335,19 +335,19 @@ The more she showed her irritation at his speech or ways, the more he accentuate
 “Pooh! you can get them at Christmas in London,” said Mrs. Iden.
 
 ===Chinese===
-“哼！伦敦圣诞节都能买到，”艾登夫人说。
+“哼！伦敦圣诞节都能买到，”艾登太太说。
 
 ===Original===
 “Aw, can ’ee? Call they swede tops? They bean’t no good; you might as well eat dried leaves. I tell you these are the young fresh green shoots of spring”﻿—suddenly changing his pronunciation as he became interested in his subject and forgot the shafts of irritation shot at him by his wife. “They are full of sap﻿—fresh sap﻿—the juice which the plant extracts from the earth as the active power of the sun’s rays increases. It is this sap which is so good for the blood. Without it the vegetable is no more than a woody fibre. Why the sap should be so powerful I cannot tell you; no one knows, any more than they know *how* the plant prepares it. This is one of those things which defy analysis﻿—the laboratory is at fault, and can do nothing with it.” (“More salt!” muttered Mrs. Iden. “How can you eat such a quantity of salt?”) “There is something beyond what the laboratory can lay hands on; something that cannot be weighed, or seen, or estimated, neither by quantity, quality, or by any means. They analyse champagne, for instance; they find so many parts water, so much sugar, so much this, and so much that; but out of the hundred parts there remain ten﻿—I think it is ten﻿—at all events so many parts still to be accounted for. They escape, they are set down as volatile﻿—the laboratory has not even a distinct name for this component; the laboratory knows nothing at all about it, cannot even name it. But this unknown constituent is the real champagne. So it is with the sap. In spring the sap possesses a certain virtue; at other times of the year the leaf is still green, but useless to us.”
 
 ===Chinese===
-“哎，真有？那也叫瑞典芜菁尖？不中用；跟吃干树叶没两样。我告诉你，这才是春天的嫩芽嫩叶。”他突然改了口音，话题一扯开就忘了妻子甩过来的冷言冷语。“这里面满是汁水——新鲜的汁水——就是植物趁着日头渐强从泥土里汲取的精华。这汁水对血脉好极了。没有它，蔬菜就只是一团粗纤维。为什么这汁水有这般神效，我说不上来；谁也不知道，就像谁也不知道植物*怎么*制出这汁水似的。这类事就是没法分析——实验室没辙，什么也做不了。”（“又加盐！”艾登夫人嘟囔道，“你怎么吃得了这么多盐？”）“有些东西是实验室够不着的；没法称重、没法看见、没法估量，不管从数量、质量还是什么法子都测不出来。就拿香槟来说吧；他们分析出多少水、多少糖、多少这个、多少那个；可一百份里头还剩十份——我想是十份——反正有好些份还没搞明白。那些成分溜走了，被归为挥发物——实验室连个确切的名字都叫不上来；实验室对它一窍不通，连名字都给不出。可正是这未知成分才是真正的香槟。汁水也是这个理儿。春天的汁水有某种功效；一年里其他时候叶子还是绿的，对我们却没用了。”
+“哎，真有？那也叫瑞典芜菁尖？不中用；跟吃干树叶没两样。我告诉你，这才是春天的嫩芽嫩叶。”他突然改了口音，话题一扯开就忘了妻子甩过来的冷言冷语。“这里面满是汁水——新鲜的汁水——就是植物趁着日头渐强从泥土里汲取的精华。这汁水对血脉好极了。没有它，蔬菜就只是一团粗纤维。为什么这汁水有这般神效，我说不上来；谁也不知道，就像谁也不知道植物*怎么*制出这汁水似的。这类事就是没法分析——实验室没辙，什么也做不了。”（“又加盐！”艾登太太嘟囔道，“你怎么吃得了这么多盐？”）“有些东西是实验室够不着的；没法称重、没法看见、没法估量，不管从数量、质量还是什么法子都测不出来。就拿香槟来说吧；他们分析出多少水、多少糖、多少这个、多少那个；可一百份里头还剩十份——我想是十份——反正有好些份还没搞明白。那些成分溜走了，被归为挥发物——实验室连个确切的名字都叫不上来；实验室对它一窍不通，连名字都给不出。可正是这未知成分才是真正的香槟。汁水也是这个理儿。春天的汁水有某种功效；一年里其他时候叶子还是绿的，对我们却没用了。”
 
 ===Original===
 “I shall have some vinegar,” said Mrs. Iden, defiantly, stretching out her hand to the cruet.
 
 ===Chinese===
-“我要加点醋，”艾登夫人挑衅地伸出手去拿醋瓶。
+“我要加点醋，”艾登太太挑衅地伸出手去拿醋瓶。
 
 ===Original===
 Mr. Iden made a wry face, as if the mere mention of vinegar had set his teeth on edge. He looked the other way and ate as fast as he could, to close his eyes to the spectacle of anyone spoiling the sappy swede greens with nauseous vinegar. To his system of edible philosophy vinegar was utterly antagonistic﻿—destructive of the sap-principle, altogether wrong, and, in fact, wicked, as destroying good and precious food.
@@ -383,7 +383,7 @@ He cut a slice to show her, and then tossed the slice across the table so accura
 “Why ever couldn’t you pass it on the tray?” said Mrs. Iden. “Flinging in that manner! I hate to see it.”
 
 ===Chinese===
-“你用托盘递一下不成吗？”艾登夫人说，“这样甩来甩去！看着就烦。”
+“你用托盘递一下不成吗？”艾登太太说，“这样甩来甩去！看着就烦。”
 
 ===Original===
 Amaryllis, as in duty bound, in appearance took the lesson in bread-cutting to heart, as she had done twenty times before. But she knew she should still cut a loaf in the same dangerous style when out of his sight. She could not do it in the safe way﻿—it was so much easier in the other; and if she did cut her hand she did not greatly care.
@@ -401,7 +401,7 @@ Amaryllis, as in duty bound, in appearance took the lesson in bread-cutting to h
 “Whatever *are* you going to do now?” asked Mrs. Iden, who knew perfectly well.
 
 ===Chinese===
-“你*又要*干什么？”艾登夫人问道，心里其实门儿清。
+“你*又要*干什么？”艾登太太问道，心里其实门儿清。
 
 ===Original===
 “Going to warm the plate.” He went out into the kitchen, sat down by the fire, and carefully warmed his plate for a second helping.
@@ -413,7 +413,7 @@ Amaryllis, as in duty bound, in appearance took the lesson in bread-cutting to h
 “I should think you couldn’t want any more,” said Mrs. Iden when he came back. “You had enough the first time for three.”
 
 ===Chinese===
-“我看你该吃不下了，”他回来时艾登夫人说，“你头一份够三个人吃的。”
+“我看你该吃不下了，”他回来时艾登太太说，“你头一份够三个人吃的。”
 
 ===Original===
 But Iden, who had the appetite of a giant, and had never ruined his digestion with vinegar or sauces, piled another series of thick slices on his plate, now hot to liquefy the gravy, and added to the meat a just proportion of vegetables. In proportion and a just mixture the secret of eating successfully consisted, according to him.
@@ -431,7 +431,7 @@ First he ate a piece of the dark brown mutton, this was immediately followed by 
 This order of mouthfuls had been explained over and over again to the family, and if they felt that he was in a more than usually terrible mood, and if they felt his gaze upon them, the family to some extent submitted. Neither Mrs. Iden nor Amaryllis, however, could ever educate their palates into this fixed sequence of feeding; and, if Iden was not in a very awful and Jovelike mood, they wandered about irregularly in their eating. When the dinner was over (and, indeed, before it began) they had a way of visiting the larder, and “picking” little fragments of pies, or cold fowl, even a cold potato, the smallest mug﻿—a quarter of a pint of the Goliath ale between them, or, if it was to be had, a sip of port wine. These women were very irrational in their feeding; they actually put vinegar on cold cabbage; they gloated over a fragment of pickled salmon about eleven o’clock in the morning. They had a herring sometimes for tea﻿—the smell of it cooking sent the master into fits of indignation, he abominated it so, but they were so hardened and lost to righteousness they always repeated the offence next time the itinerant fish-dealer called. You could not drum them into good solid, straightforward eating.
 
 ===Chinese===
-这套吃法顺序他跟家人翻来覆去讲了多少遍，要是他们觉出他心情格外糟，要是感到他在盯着他们看，一家子多少会顺从些。可艾登夫人和阿玛丽莉斯的舌头怎么也教不会按固定顺序吃；只要艾登没有一副雷霆万钧、天神下凡的架势，她们吃起东西来就乱了套。饭一吃完（其实还没开饭她们就这样），她们总要去食品储藏室转转，"偷"点馅饼渣子、冷鸡肉，哪怕是冷土豆，再分喝一小杯——半品脱歌利亚啤酒，要是有酒的话，就抿一口波特酒。这母女俩吃东西全无章法；她们居然往冷卷心菜上浇醋；上午十一点来钟还对着一小块腌鲑鱼垂涎欲滴。有时候喝茶时还要来条鲱鱼——那鱼一下锅，主人就气得七窍生烟，他最厌恶这个，可她们脸皮厚了，忘了正道，下回鱼贩子一来照买不误。你没法把她们训成规规矩矩、老老实实吃饭的人。
+这套吃法顺序他跟家人翻来覆去讲了多少遍，要是他们觉出他心情格外糟，要是感到他在盯着他们看，一家子多少会顺从些。可艾登太太和阿玛丽莉斯的舌头怎么也教不会按固定顺序吃；只要艾登没有一副雷霆万钧、天神下凡的架势，她们吃起东西来就乱了套。饭一吃完（其实还没开饭她们就这样），她们总要去食品储藏室转转，“偷”点馅饼渣子、冷鸡肉，哪怕是冷土豆，再分喝一小杯——四分之一品脱歌利亚麦酒，要是有酒的话，就抿一口波特酒。这母女俩吃东西全无章法；她们居然往冷卷心菜上浇醋；上午十一点来钟还对着一小块腌鲑鱼垂涎欲滴。有时候喝茶时还要来条鲱鱼——那鱼一下锅，主人就气得七窍生烟，他最厌恶这个，可她们脸皮厚了，忘了正道，下回鱼贩子一来照买不误。你没法把她们训成规规矩矩、老老实实吃饭的人。
 
 ===Original===
 They generally had a smuggled bit of pastry to eat in the kitchen after dinner, for Mr. Iden considered that no one could need a second course after first-rate mutton and forty-folds. A morsel of cheese if you liked﻿—nothing more. In summer the great garden abounded with fruit; he would have nothing but rhubarb, rhubarb, rhubarb, day after day, or else black-currant pudding. He held that black currants were the most wholesome fruit that grew; if he fancied his hands were not quite clean he would rub them with black-currant leaves to give them a pleasant aromatic odour (as ladies use scented soap). He rubbed them with walnut-leaves for the same purpose.
@@ -455,7 +455,7 @@ I assure you it is a very important matter this eating, a man’s fortune depend
 The soundest and most wholesome food in the world was set on Mr. Iden’s table; you may differ from his system, but you would have enjoyed the dark brown mutton, the floury potatoes, the fresh vegetables and fruit and salad, and the Goliath ale.
 
 ===Chinese===
-摆在艾登先生餐桌上的，是世上最地道、最有益的食物；你也许不认同他的理论，但那深褐色的羊肉、粉糯的土豆、新鲜的蔬果沙拉和歌利亚啤酒，你一定吃得开心。
+摆在艾登先生餐桌上的，是世上最地道、最有益的食物；你也许不认同他的理论，但那深褐色的羊肉、粉糯的土豆、新鲜的蔬果沙拉和歌利亚麦酒，你一定吃得开心。
 
 ===Original===
 When he had at last finished his meal he took his knife and carefully scraped his crumbs together, drawing the edge along the cloth, first one way and then the other, till he had a little heap; for, eating so much bread, he made many crumbs. Having got them together, he proceeded to shovel them into his mouth with the end of his knife, so that not one was wasted. Sometimes he sprinkled a little moist sugar over them with his finger and thumb. He then cut himself a slice of bread and cheese, and sat down with it in his armchair by the fire, spreading his large red-and-yellow silk handkerchief on his knee to catch the fragments in lieu of a plate.
@@ -467,7 +467,7 @@ When he had at last finished his meal he took his knife and carefully scraped hi
 “Why can’t you eat your cheese at the table, like other people?” said Mrs. Iden, shuffling her feet with contemptuous annoyance. A deep grunt in the throat was the answer she received; at the same time he turned his armchair more towards the fire, as much as to say, “Other people are nothing to me.”
 
 ===Chinese===
-“你就不能像别人一样在桌上吃奶酪吗？”艾登夫人说，轻蔑地挪了挪脚。她得到的回应是喉咙深处一声闷哼；同时他把扶手椅又转向炉火一些，意思是说："别人管我什么事。"
+“你就不能像别人一样在桌上吃奶酪吗？”艾登太太说，轻蔑地挪了挪脚。她得到的回应是喉咙深处一声闷哼；同时他把扶手椅又转向炉火一些，意思是说：“别人管我什么事。”
 
 ## IV / 第四章
 
@@ -482,12 +482,12 @@ This armchair, of old-fashioned make, had lost an arm﻿—the screw remained st
 
 ===Chinese===
 这把扶手椅是老式样，断了一只扶手——螺丝还戳在那儿，但那半边的木头已经没了。大约十年前不小心弄坏的；然而尽管他天天坐这把椅子，那只扶手却始终没修。它虽然碍事，他却随它去。
-"嗯！《旗帜报》（*The Standard*）呢？"他一边小口啃着奶酪、啜着搁在壁炉架上的麦芽酒，一边问道。
-"给您，爸，"阿玛丽莉斯（Amaryllis）急忙拿着报纸跑过来。
-"还以为你瞧不起报纸呢？"艾登太太（Mrs. Iden）说，"照你说的，报纸上不全是谎言和垃圾吗？"
-"本来就是嘛。"
-"可你总还是看得挺起劲的。"
-"嗯！"又是一声深沉的嘟囔，椅子又轻轻转了一下。他无法反驳这种自相矛盾的指控，因为事实是他嘴上装着瞧不起报纸，读起来却如饥似渴，要是让他选择，漏了麦芽酒和漏了新闻一样让他难受。
+“嗯！《旗帜报》（*The Standard*）呢？”他一边小口啃着奶酪、啜着搁在壁炉架上的麦芽酒，一边问道。
+“给您，爸，”阿玛丽莉斯（Amaryllis）急忙拿着报纸跑过来。
+“还以为你瞧不起报纸呢？”艾登太太（Mrs. Iden）说，“照你说的，报纸上不全是谎言和垃圾吗？”
+“本来就是嘛。”
+“可你总还是看得挺起劲的。”
+“嗯！”又是一声深沉的嘟囔，椅子又轻轻转了一下。他无法反驳这种自相矛盾的指控，因为事实是他嘴上装着瞧不起报纸，读起来却如饥似渴，要是让他选择，漏了麦芽酒和漏了新闻一样让他难受。
 
 ===Original===
 However, to settle with his conscience, he had a manner of holding the paper half aslant a good way from him, and every now and then as he read uttered a dissentient or disgusted grunt.
@@ -499,7 +499,7 @@ Mrs. Iden and Amaryllis, as they went out, each took as many of the dishes as th
 不过，为了安抚自己的良心，他养成了把报纸拿得远远的、半斜着举的习惯，时不时在阅读时发出不满或厌恶的嘟囔声。
 主人拿起报纸便是信号——其他人统统离开房间，等他看完新闻、打完盹再回来。
 艾登太太和阿玛丽莉斯出门时，各自尽可能多地端走盘碟，因为谁也说不准什么时候才能再进来收拾桌子。桌布不能挪，门不能开，一点声响都不能有，午觉没醒之前一概不行。
-"得到四点钟才能收拾碗碟，"艾登太太出门时说，"到时候你又要喝茶——没脑子！"阿玛丽莉斯关上门，主人便独自留下来了。
+“得到四点钟才能收拾碗碟，”艾登太太出门时说，“到时候你又要喝茶——没脑子！”阿玛丽莉斯关上门，主人便独自留下来了。
 
 ===Original===
 By-and-by, his cheese being finished, he dropped his newspaper, and arranged himself for slumber. His left elbow he carefully fitted to the remnant of the broken woodwork of the chair. The silk handkerchief, red and yellow, he gathered into a loose pad in his left hand for his cheek and temple to rest on. His face was thus supported by his hand and arm, while the side of his head touched and rested against the wainscot of the wall.
@@ -527,7 +527,7 @@ That mark upon the panel had still a further meaning, it represented the unhappi
 The panel of the wainscot upon which that mark had been worn was in effect a cross upon which a human heart had been tortured﻿—and thought can, indeed, torture﻿—for a third of a century. For Iden had learned to know himself, and despaired.
 
 ===Chinese===
-我不是罗马天主教徒，但我必须承认，如果有人能向我保证某块木头确实曾是十字架的一部分，我会认为它是世界上最珍贵的东西，与之相比，"光明之山"（Koh-i-noor）钻石不过是泥土。
+我不是罗马天主教徒，但我必须承认，如果有人能向我保证某块木头确实曾是十字架的一部分，我会认为它是世界上最珍贵的东西，与之相比，“光明之山”（Koh-i-noor）钻石不过是泥土。
 我是异教徒，认为心与灵魂高于王冠。
 那块板实际上是一副十字架，一颗心灵在上面被折磨了整整三分之一世纪——也就是一代人被分配到的时间。
 板上的那道印记还有更深层的含义，它代表着两百年的不幸、厄运与报应。艾登（Iden）这个家族已经承受了两百年的不幸与不和，而这一切并非出于他们自身的原初过错，只因为他们祖上曾经幸运过，因此他们必须将那一小时的阳光所换来的代价，一路偿付到最深的阴影里。
@@ -542,7 +542,7 @@ The noiseless shadow disappeared; the common American clock continued its loud t
 ===Chinese===
 他安顿下来、闭上眼睛没多久，门把手被轻轻转动了，阿玛丽莉斯悄悄进来拿她忘拿的书。她踮着脚尖成功地拿到了书，没有弄出声响，但关门时锁头咔嗒响了一声，她听见他愤怒地用带铁掌的鞋跟踢了一脚壁炉围栏。
 之后便是一片死寂，只有美国挂钟的滴答声——在这寂静（在这个意义上也就是空荡）的房间里，滴答声响亮而清晰。
-不一会儿，一个影子微微遮暗了窗户，一个无声的影子；艾登太太悄悄绕到房子这边来，站在三月的风中，注视着这个睡着的男人。她肩上披着披肩——她从褶皱中伸出紧握的拳头，冲他挥了挥，嘴里嘟囔着："从来*不*做任何事；除了睡觉、睡觉、睡觉：说呀、说呀、说；从来*不*做任何事。我恨的就是这个。"
+不一会儿，一个影子微微遮暗了窗户，一个无声的影子；艾登太太悄悄绕到房子这边来，站在三月的风中，注视着这个睡着的男人。她肩上披着披肩——她从褶皱中伸出紧握的拳头，冲他挥了挥，嘴里嘟囔着：“从来*不*做任何事；除了睡觉、睡觉、睡觉：说呀、说呀、说；从来*不*做任何事。我恨的就是这个。”
 无声的影子消失了；那座普通的美国挂钟继续响亮地滴答、滴答。
 
 ===Original===
@@ -550,7 +550,7 @@ Slight sounds, faint rustlings, began to be audible among the cinders in the fen
 The sleeping man was as still and quiet as if carved.
 
 ===Chinese===
-壁炉围栏里的煤渣中开始传来轻微的声响，微弱的沙沙声。有什么东西从干燥的煤渣间穿过，把它们拨来拨去。过了一会儿，一只棕色的老鼠从艾登椅子下的围栏尽头探出头来，四处张望了一下，又回到壁炉里。一分钟后它又来了，更大胆地穿过白色的壁炉石面，一直走到地毯边上。这番推进是一步一步来的，但一到地毯边，老鼠便飞快地跑回掩体——就像孩子们玩"摸树"游戏，从安全处小心翼翼地出去，再飞快地跑回来。接着另一只老鼠跟来了，第三只出现在围栏的另一头。渐渐地，它们钻到桌子底下，自顾自地吃起面包屑来；一只爬上椅子够到了桌布，但很快又溜下来，不敢久留。五六只老鼠现在正忙着吃它们的晚餐。
+壁炉围栏里的煤渣中开始传来轻微的声响，微弱的沙沙声。有什么东西从干燥的煤渣间穿过，把它们拨来拨去。过了一会儿，一只棕色的老鼠从艾登椅子下的围栏尽头探出头来，四处张望了一下，又回到壁炉里。一分钟后它又来了，更大胆地穿过白色的壁炉石面，一直走到地毯边上。这番推进是一步一步来的，但一到地毯边，老鼠便飞快地跑回掩体——就像孩子们玩“摸树”游戏，从安全处小心翼翼地出去，再飞快地跑回来。接着另一只老鼠跟来了，第三只出现在围栏的另一头。渐渐地，它们钻到桌子底下，自顾自地吃起面包屑来；一只爬上椅子够到了桌布，但很快又溜下来，不敢久留。五六只老鼠现在正忙着吃它们的正餐。
 那个睡着的人一动不动、安安静静，仿佛一尊雕塑。
 
 ===Original===
@@ -589,7 +589,7 @@ From the merest thin slit, as it were, between his eyelids, Iden watched the mic
 ===Chinese===
 艾登从他那仿佛只有一丝缝隙的眼皮之间，注视着老鼠们在他膝头吃食、跑来跑去，直到它们吃完了每一粒碎屑，顺着他的腿溜到地板上。
 
-## V / 第V章
+## V / 第五章
 
 ===Original===
 He was not asleep—he was thinking. Sometimes, of course, it happened that slumber was induced by the position in which he placed himself; slumber, however, was not his intent. He liked to rest after his midday meal and think. There was no real loss of time in it—he had been at work since half-past five.
@@ -649,7 +649,7 @@ They had first-rate apples, yet it was curious that the same trees produced an a
 
 美国人聪明多了（他对美国了解颇多——他在年轻时去过那里，在思想取代行动之前）——美国人保留了许多两三百年前的英国古老美好习俗，其中就包括吃水果。人们指责他们太现代了，非常、非常现代，但事实上，他在乡下一起生活的美国乡民们（正是他们教会了他如何劈柴）保留了许多古老的英格兰真正的古朴生活方式。
 
-他们有一流的苹果，但奇怪的是，同样的树在那边结出的苹果，味道与在本国略有不同。你总能通过美国苹果特有的辛辣味辨别出来——一种微酸的辛辣，一种野草莓的辛辣，一种属于林地、森林、蛮荒之地的独特风味。诸如此类，滔滔不绝——正如艾登夫人（Mrs. Iden）所说："唠叨，唠叨，唠叨。"
+他们有一流的苹果，但奇怪的是，同样的树在那边结出的苹果，味道与在本国略有不同。你总能通过美国苹果特有的辛辣味辨别出来——一种微酸的辛辣，一种野草莓的辛辣，一种属于林地、森林、蛮荒之地的独特风味。诸如此类，滔滔不绝——正如艾登太太（Mrs. Iden）所说：“唠叨，唠叨，唠叨。”
 
 ===Original===
 After his baked apple he took another guilty look at the clock, it was close on four, and went into the passage to get his hat. In farmhouses these places are called passages; in the smallest of villas, wretched little villas not fit to be called houses, they are always "halls."
@@ -659,11 +659,11 @@ In the passage Mrs. Iden was waiting for him, and began to thump his broad thoug
 "Sleep, sleep, sleep!" she cried, giving him a thump at each word. "You've slept two hours. (Thump.) You sleep till you stupefy yourself (thump), and then you go and dig. What's the use of digging? (Thump.) Why don't you make some money? (Thump.) Talk and sleep! (Thump.) I hate it. (Thump.) You've rubbed the paint off the wainscot with your sleep, sleep, sleep (thump)—there's one of your hairs sticking to the paint where your head goes. (Thump.) Anything more hateful—sleep (thump), talk (thump), sleep (thump). Go on!"
 
 ===Chinese===
-吃完烤苹果后，他又心虚地看了一眼钟，快四点了，于是走进过道去拿帽子。在农舍里，这些地方叫过道；在最小的别墅里——那些破败的小别墅根本不配称为宅邸——它们总是被称为"门厅"。
+吃完烤苹果后，他又心虚地看了一眼钟，快四点了，于是走进过道去拿帽子。在农舍里，这些地方叫过道；在最小的别墅里——那些破败的小别墅根本不配称为宅邸——它们总是被称为“门厅”。
 
-艾登夫人在过道里等着他，开始用尽全力捶打他那宽阔却佝偻的背。
+艾登太太在过道里等着他，开始用尽全力捶打他那宽阔却佝偻的背。
 
-"睡，睡，睡！"她一边喊，每说一个字就捶一下。"你睡了两个小时。（捶。）你睡到自己都昏昏沉沉（捶），然后就去挖地。挖地有什么用？（捶。）你为什么不去挣点钱？（捶。）唠叨和睡觉！（捶。）我讨厌这些。（捶。）你睡觉、睡觉、睡觉，把护墙板上的漆都蹭掉了（捶）——你脑袋靠着的地方，头发都粘在漆上了。（捶。）还有什么比这更可恶的——睡觉（捶），唠叨（捶），睡觉（捶）。接着走！"
+“睡，睡，睡！”她一边喊，每说一个字就捶一下。“你睡了两个小时。（捶。）你睡到自己都昏昏沉沉（捶），然后就去挖地。挖地有什么用？（捶。）你为什么不去挣点钱？（捶。）唠叨和睡觉！（捶。）我讨厌这些。（捶。）你睡觉、睡觉、睡觉，把护墙板上的漆都蹭掉了（捶）——你脑袋靠着的地方，头发都粘在漆上了。（捶。）还有什么比这更可恶的——睡觉（捶），唠叨（捶），睡觉（捶）。接着走！”
 
 ===Original===
 She had thumped him down the passage, and across the covered-in court to the door opening on the garden. There he paused to put on his hat—an aged, battered hat—some sort of nondescript bowler, broken, grey, weather-stained, very battered and very aged—a pitiful hat to put above that broad, Shakespearian forehead. While he fitted it on he was thumped severely: when he opened the door he paused, and involuntarily looked up at the sky to see about the weather—a habit all country people have—and so got more thumping, ending as he started out with a tremendous push. He did not seem to resent the knocks, nor did the push accelerate his pace; he took it very much as he took the March wind.
@@ -677,11 +677,11 @@ Amaryllis was silent. She was very fond of her father; he never did anything wro
 ===Chinese===
 她一路捶着他走过过道，穿过带顶棚的庭院，来到通向花园的门口。他在那里停下脚步戴帽子——一顶破旧不堪的帽子——某种不伦不类的圆顶礼帽，破破烂烂，灰色的，风雨侵蚀过的，非常破旧，非常老旧——戴在那宽阔的、莎士比亚式的额头上实在可怜。他戴帽子时被狠狠捶打：他打开门时又停下脚步，不由自主地抬头看看天气——这是所有乡下人都有的习惯——于是又挨了一顿捶打，最后出门时还被猛地推了一把。他似乎并不反感这些捶打，推搡也没有加快他的脚步；他泰然处之，就像对待三月的寒风一样。
 
-艾登夫人（Mrs. Iden）砰地关上门，进去收拾碗碟，准备茶点。阿玛丽莉斯（Amaryllis）帮着她。
+艾登太太（Mrs. Iden）砰地关上门，进去收拾碗碟，准备茶点。阿玛丽莉斯（Amaryllis）帮着她。
 
-"再过半小时他就想喝茶了，"艾登夫人说，"他出去干这半小时的活有什么用？"
+“再过半小时他就想喝茶了，”艾登太太说，“他出去干这半小时的活有什么用？”
 
-阿玛丽莉斯沉默不语。她非常爱她的父亲；在他眼里，他从未做错过什么，她本可以指出，他一点钟坐下来吃午餐时，已经干了和艾登夫人所推崇的那种体面城市绅士一整天一样多的活。他一点钟吃午餐，实际上相当于他们在七八点钟才吃的那顿晚餐——他们经常在晚餐桌上流连一两个小时。他之后还会继续干活，几乎是又一个半天。但她保持沉默，因为另一方面，她不能反驳和顶撞她的母亲，她知道母亲过着疲惫的生活，充满了无尽的失望。
+阿玛丽莉斯沉默不语。她非常爱她的父亲；在她眼里，他从未做错过什么，她本可以指出，他一点钟坐下来吃午餐时，已经干了和艾登太太所推崇的那种体面城市绅士一整天一样多的活。他一点钟吃午餐，实际上相当于他们在七八点钟才吃的那顿晚餐——他们经常在晚餐桌上流连一两个小时。他之后还会继续干活，几乎是又一个半天。但她保持沉默，因为另一方面，她不能反驳和顶撞她的母亲，她知道母亲过着疲惫的生活，充满了无尽的失望。
 
 ===Original===
 Mrs. Iden grumbled on to herself, working herself into a more fiery passion, till at last she put down the teapot, and rushed into the garden. There as she came round the first thing she saw was the daffodil, the beautiful daffodil Amaryllis had discovered. Beside herself with indignation—what was the use of flowers or potatoes?—Mrs. Iden stepped on the border and trampled the flower under foot till it was shapeless. After this she rushed indoors again and upstairs to her bedroom, where she locked herself in, and fumbled about in the old black oak chest of drawers till she found a faded lavender glove.
@@ -693,15 +693,15 @@ Amaryllis went on with the tea-making; for her mother to rush away in that manne
 "Oh!" The blood rushed to her forehead; then her beautiful lips pouted and quivered; tears filled her eyes, and her breast panted. She knew immediately who had done it; she ran to her bedroom to cry and to hide her grief and indignation.
 
 ===Chinese===
-艾登夫人继续自顾自地抱怨，越想越生气，最后放下茶壶，冲进了花园。她一转过弯，第一眼看到的就是那朵水仙花——阿玛丽莉斯发现的那朵美丽的水仙。她气得发狂——花或土豆有什么用？——艾登夫人踏上花坛，用脚把花踩得面目全非。之后她又冲进屋，上楼回到自己的卧室，锁上门，在旧的黑橡木抽屉柜里摸索，直到找出一只褪色的薰衣草色手套。
+艾登太太继续自顾自地抱怨，越想越生气，最后放下茶壶，冲进了花园。她一转过弯，第一眼看到的就是那朵水仙花——阿玛丽莉斯发现的那朵美丽的水仙。她气得发狂——花或土豆有什么用？——艾登太太踏上花坛，用脚把花踩得面目全非。之后她又冲进屋，上楼回到自己的卧室，锁上门，在旧的黑橡木抽屉柜里摸索，直到找出一只褪色的薰衣草色手套。
 
-那只手套是多年前在布莱顿（Brighton）的老"船"旅馆度蜜月时戴过的：那时候新娘的队伍都是坐马车去的。岁月使它褪了色，泪水也让它褪了色。她把手套在手里翻来覆去，泪水又滴落在上面。
+那只手套是多年前在布莱顿（Brighton）的老“船”旅馆度蜜月时戴过的：那时候新娘的队伍都是坐马车去的。岁月使它褪了色，泪水也让它褪了色。她把手套在手里翻来覆去，泪水又滴落在上面。
 
 阿玛丽莉斯继续准备茶点；母亲那样冲出去对她来说并不新鲜。她给父亲烤了一片吐司——他装作看不起吐司，但只要有他就总会吃掉，没有的话还会四处找，虽然他什么也不说。钟敲了五下，她出去告诉父亲茶点准备好了。绕到房子那边，她发现自己的水仙花被踩得粉碎。
 
-"哦！"血涌上了她的额头；接着她美丽的嘴唇撅起并颤抖起来；泪水盈满了双眼，胸口剧烈起伏。她立刻知道是谁干的；她跑进自己的卧室，哭泣着，掩饰着她的悲伤与愤怒。
+“哦！”血涌上了她的额头；接着她美丽的嘴唇撅起并颤抖起来；泪水盈满了双眼，胸口剧烈起伏。她立刻知道是谁干的；她跑进自己的卧室，哭泣着，掩饰着她的悲伤与愤怒。
 
-## VI
+## VI / 第六章
 
 ===Original===
 Lady-day Fair came round by and by, and Amaryllis, about eleven o'clock in the morning, went down the garden to the end of the orchard, where she could overlook the highway without being seen, and watch the folk go past. Just there the road began to descend into a hollow, while the garden continued level, so that Amaryllis, leaning her arm on the top of the wall, was much higher up than those who went along. The wall dropped quite fourteen feet down to the road, a rare red brick wall﻿—thick and closely-built, the bricks close together with thin seams of mortar, so that the fibres of the whole mass were worked and compressed and bound firm, like the fibres of a piece of iron. The deep red bricks had a colour﻿—a certain richness of stability﻿—and at the top this good piece of workmanship was protected from the weather by a kind of cap, and ornamented with a projecting ridge. Within the wall Amaryllis could stand on a slight bank, and easily look over it. Without there was a sheer red precipice of fourteen feet down to the dusty sward and nettles beside the road.
@@ -737,15 +737,15 @@ Another went by with a great thick and long black beard﻿—what a horrid thing
 But women are, like Shakespeare, better judges. "Care I for the thews and sinews of a man?" They look for something more than bulk.
 
 ===Chinese===
-沿着大路向集市漂来的那些男人可不是什么"老天爷，好一个纨绔子弟！"其中一些虽然年轻，却穿着相当老派的短裤和绑腿——不是猎装短裤和绑腿，而是祖父辈那种老式行头；大多数人身板壮实、体格敦厚，穿着剪裁歪斜的褐色或棕色上等呢料套装。成百上千的人步行或坐着轻便马车、单马双轮车、四轮马车、骑着马从阿玛丽莉斯眼前经过：可尽管他们都是基督徒，却没有一个"值得犹太女人看上一眼"的。
+沿着大路向集市漂来的那些男人可不是什么“老天爷，好一个纨绔子弟！”其中一些虽然年轻，却穿着相当老派的短裤和绑腿——不是猎装短裤和绑腿，而是祖父辈那种老式行头；大多数人身板壮实、体格敦厚，穿着剪裁歪斜的褐色或棕色上等呢料套装。成百上千的人步行或坐着轻便马车、单马双轮车、四轮马车、骑着马从阿玛丽莉斯眼前经过：可尽管他们都是基督徒，却没有一个“值得犹太女人看上一眼”的。
 
 她瞧不上他们所有人。
 
 这个神秘种族的一员太粗短了，矮墩墩的，像个肉团；那个太白——白得像湿漉漉的白糖；这个腿太直。
 
-又一个走过来，留着一把又浓又长的黑胡子——天哪，接吻的时候该多恶心！——他边走边用袖子擦胡子，因为他刚用一杯麦芽酒压下了灰尘。他的脖子又红又粗；丑是丑，却是个"壮实的家伙"，单看身板，是个十足的男人。
+又一个走过来，留着一把又浓又长的黑胡子——天哪，接吻的时候该多恶心！——他边走边用袖子擦胡子，因为他刚用一杯麦芽酒压下了灰尘。他的脖子又红又粗；丑是丑，却是个“壮实的家伙”，单看身板，是个十足的男人。
 
-不过女人和莎士比亚一样，是更好的评判者。"我在乎男人的肌肉和筋骨吗？"她们看重的东西不止是块头。
+不过女人和莎士比亚一样，是更好的评判者。“我在乎男人的肌肉和筋骨吗？”她们看重的东西不止是块头。
 
 ===Original===
 A good many of these fellows were more or less lame, for it is astonishing if you watch people go by and keep account of them what a number have game legs, both young and old.
@@ -763,7 +763,7 @@ One or two very long men appeared, unusually clumsy, even in walking they did no
 
 与此同时有两个出来过集市日的姑娘路过；她们穿着最好的裙子和帽子，看起来清新可人。她们转过身来看他骑马过来，半停下来等他；等他走近了，他勒住马，开始和她们调起情来。两个村姑也毫不示弱地和他对嘴，就这样过去了。
 
-接着出现了两个非常高的人，异常笨拙，连走路都不知道该怎么摆弄自己的腿。阿玛丽莉斯并不嫌弃他们个子高——事实上，高个子往往是赢得"犹太女人看上一眼"的通行证——但他们实在太笨拙了。
+接着出现了两个非常高的人，异常笨拙，连走路都不知道该怎么摆弄自己的腿。阿玛丽莉斯并不嫌弃他们个子高——事实上，高个子往往是赢得“犹太女人看上一眼”的通行证——但他们实在太笨拙了。
 
 ===Original===
 Of the scores who went by in traps and vehicles she could not see much but their clothes and their faces, and both the clothes and the faces were very much alike. Rough, good cloth, ill-fitting (the shoulders were too broad for the tailor, who wanted to force Bond Street measurements on the British farmer's back); reddish, speckled faces, and yellowish hair and whiskers; big speckled hands, and that was all. Scores of men, precisely similar, were driven down the road. If those broad speckled hands had been shown to Jacob's ewes he need not have peeled rods to make them bring forth speckled lambs.
@@ -789,9 +789,9 @@ There are such incredible swarms of vagrants at the Derby that you might think t
 
 在哞哞叫的牛群和咩咩叫的羊群中间，漂过各色人形动物——流浪汉和乞丐——他们的价值远远比不上那些羊毛和牛肉。
 
-说来奇怪，这些"人物"——人们总是善意地这样称呼他们——有一种本事，总能把自己和那些许诺给他人巨大欢乐的事物联系在一起。德比马赛（Derby）上那些衣衫褴褛、一无所有的可怜虫穿行于马车之间的数量令人咋舌。当车顶上香槟嘶嘶作响、车夫坐在翻转的板条箱上从另一个箱子里拿出松露馅饼大快朵颐的时候，那些饥肠辘辘、瘦骨嶙峋的人形牲口就在周围嗅来嗅去，像被逐出乐园后徘徊在伊甸园边缘的亚当和夏娃。
+说来奇怪，这些“人物”——人们总是善意地这样称呼他们——有一种本事，总能把自己和那些许诺给他人巨大欢乐的事物联系在一起。德比马赛（Derby）上那些衣衫褴褛、一无所有的可怜虫穿行于马车之间的数量令人咋舌。当车顶上香槟嘶嘶作响、车夫坐在翻转的板条箱上从另一个箱子里拿出松露馅饼大快朵颐的时候，那些饥肠辘辘、瘦骨嶙峋的人形牲口就在周围嗅来嗅去，像被逐出乐园后徘徊在伊甸园边缘的亚当和夏娃。
 
-桑当（Sandown）赛马场上也有数以千计的流浪汉，多到你会以为赛马完全是为他们举办的。不过桑当的大门用半克朗的锁锁着，他们连看一眼草坪上时髦人士的机会都没有。尽管如此，真正的流浪汉——无论男女——都极其热衷于参加赛马和各种能够进入的娱乐活动与公共场合，以至于时髦人物的面孔在他们眼中比数百个无法跻身社交圈的体面人士还要熟悉。
+德比赛马场上流浪汉成群结队，多得令人难以置信，你会以为赛马完全是为他们举办的。桑当（Sandown）赛马场本来也会有数以千计的流浪汉，但大门用半克朗的门闩锁着，他们连看一眼草坪上时髦人士的机会都没有。尽管如此，真正的流浪汉——无论男女——都极其热衷于参加赛马和各种能够进入的娱乐活动与公共场合，以至于时髦人物的面孔在他们眼中比数百个无法跻身社交圈的体面人士还要熟悉。
 
 ===Original===
 So they paddled along to the fair, slip-slop, in the dust, among the cattle and sheep, hands in pockets, head hanging down, most of them followed at a short distance by a Thing.
@@ -809,7 +809,7 @@ I said they were not equal in value to the sheep—why, they're not worth anythi
 Slip-slop in the dust they drive along to the fair, where there will be an immense amount of eating and a far larger amount of drinking all round them, in every house they pass, and up to midnight. They will see valuable animals, and men with well-lined pockets. What on earth can a tramp find to please him among all this? It is not for him; yet he goes to see it.
 
 ===Chinese===
-就这样他们拖着脚步走向集市，在尘土中踉踉跄跄，在牛群和羊群中间穿行，手插在口袋里，脑袋耷拉着，大多数人身后不远处都跟着一个"东西"。
+就这样他们拖着脚步走向集市，在尘土中踉踉跄跄，在牛群和羊群中间穿行，手插在口袋里，脑袋耷拉着，大多数人身后不远处都跟着一个“东西”。
 
 这东西直立行走，所以按照古老的定义，理应归入人类（Homo）的属。它穿着粗陋地模仿女人的衣物，仅此而已。也许它曾经是个女人；也许从来不是，因为它们中的许多从未有机会跻身自己性别的行列。
 
@@ -823,7 +823,7 @@ Slip-slop in the dust they drive along to the fair, where there will be an immen
 
 就这样在尘土中踉踉跄跄地走向集市，那里会有海量的食物和更多的酒水围绕着他们，经过的每一所房子里都有，一直持续到午夜。他们会看到珍贵的牲畜和口袋鼓鼓的人。一个流浪汉在这所有一切中究竟能找到什么令他高兴的呢？这些东西不是为他准备的；可他还是要去看。
 
-## VII
+## VII / 第七章
 
 ===Original===
 The crowd began to pass more thickly, when Amaryllis saw a man coming up the road in the opposite direction to that in which the multitude was moving. They were going to the fair; he had his back to it, and a party in a trap rallied him smartly for his folly.
@@ -837,9 +837,9 @@ She knew him very well, for he lived in the hamlet, but she would not have taken
 ===Chinese===
 路上的人流渐渐稠密起来，阿玛丽莉斯（Amaryllis）看见一个人沿着大路迎面走来，与人群行进的方向恰好相反。大伙儿都往集市去；他却背对着集市，一辆轻便马车上的人毫不留情地取笑他的犯傻。
 
-"哎！你不去赶集吗？鸭老爷（Measter Duck），怎么了？在等雷雨？"——据说小鸭子是喜欢雷雨的。"哈哈哈！"
+“哎！你不去赶集吗？达克老爷（Measter Duck，Duck意为鸭子），怎么了？在等雷雨？”——据说小鸭子是喜欢雷雨的。“哈哈哈！”
 
-鸭老爷满脸堆笑，仍旧步履沉稳地走上山来，从阿玛丽莉斯脚下经过。
+达克老爷满脸堆笑，仍旧步履沉稳地走上山来，从阿玛丽莉斯脚下经过。
 
 她对他非常熟悉，他就住在那个小村子里，但若不是他穿戴得如此考究，她原本不会留意他。他那顶高筒礼帽擦得锃亮；黑色宽幅呢子外套是新做的，仔细刷过；他通身黑色，与那天早上经过的那一大群人形成鲜明对比。一条蓝色领带鲜亮干净，衬衫洁白无瑕，一副手套团成一团攥在手里，连鬓胡子梳理过，皮鞋锃亮，牙齿也干干净净——约翰尼（Johnny）赶集去也！
 
@@ -865,7 +865,7 @@ Compared with the Continental folk, most Englishmen are big, and therefore, as t
 ===Chinese===
 不知为什么，大个子男人穿黑色亮面礼服、戴丝绸礼帽就是不好看；他们似乎该配平顶草帽、圆顶礼帽、便帽——什么都行，就是别戴巴黎式的礼帽——再配一件宽松剪裁、颜色随便的外套，适合下地、打板球或划船的那种。他们不属于城市和狭窄的门廊；大自然生养他们是为了山丘和田野。
 
-跟欧洲大陆的人相比，大多数英国男人都算高大，因此当他们的"最好的"套装与他们四肢和肩膀所展现的性格格格不入时，大陆人便觉得我们笨拙。事实是，笨拙的是大陆人——他们太小了。
+跟欧洲大陆的人相比，大多数英国男人都算高大，因此当他们的“最好的”套装与他们四肢和肩膀所展现的性格格格不入时，大陆人便觉得我们笨拙。事实是，笨拙的是大陆人——他们太小了。
 
 ===Original===
 "Isn't he ugly?" thought Amaryllis, looking down on poor John Duck. "Isn't he ugly?" Now the top of the wall was crusted with moss, which has a way of growing into bricks and mortar, and attaching particles of brick to its roots. As she watched the people she unconsciously trifled with a little piece of moss—her hand happened at the moment to project over the wall, and as John Duck went under she dropped the bit of moss straight on his glossy hat. Tap! the fragment of brick adhering to the moss struck the hollow hat smartly like a drum.
@@ -879,15 +879,15 @@ In a minute Amaryllis peeped over the wall, and, seeing his broad back a long wa
 "How ever could I do such a stupid thing?" she thought. "But isn't he ugly? Aren't they *all* ugly? All of them—horridly ugly."
 
 ===Chinese===
-"他可真丑啊？"阿玛丽莉斯低头看着可怜的杰克·达克（John Duck），心里想着。"他可真丑啊？"此刻墙头覆着一层苔藓，苔藓总爱钻进砖缝和灰浆里，根上还能粘住砖屑。她望着路人，不知不觉地把玩起一小块苔藓——她的手恰好探出了墙外，杰克·达克从下面经过时，她把那块苔藓正正地丢在了他锃亮的礼帽上。嗒！苔藓上粘着的那片碎砖敲在空心帽顶上，发出一声清脆的鼓响。
+“他可真丑啊？”阿玛丽莉斯低头看着可怜的约翰·达克（John Duck），心里想着。“他可真丑啊？”此刻墙头覆着一层苔藓，苔藓总爱钻进砖缝和灰浆里，根上还能粘住砖屑。她望着路人，不知不觉地把玩起一小块苔藓——她的手恰好探出了墙外，约翰·达克从下面经过时，她把那块苔藓正正地丢在了他锃亮的礼帽上。嗒！苔藓上粘着的那片碎砖敲在空心帽顶上，发出一声清脆的鼓响。
 
 她迅速缩回来，又笑又脸红，同时又生自己的气，因为她完全是无意中做出来的。
 
-杰克摘下帽子，什么也没看见，又戴了回去，怀疑是旁边经过的轻便马车上有人朝他"扔"了什么东西。
+杰克摘下帽子，什么也没看见，又戴了回去，怀疑是旁边经过的轻便马车上有人朝他“扔”了什么东西。
 
 过了一分钟，阿玛丽莉斯探头往外看，见他宽厚的背影已经在大路远处了，才重新站好。
 
-"我怎么干了这么蠢的事？"她想。"可他真的很丑啊。他们难道不*都*丑吗？所有人——丑得可怕。"
+“我怎么干了这么蠢的事？”她想。“可他真的很丑啊。他们难道不*都*丑吗？所有人——丑得可怕。”
 
 ===Original===
 The entire unknown race of Man was hideous. So coarse in feature—their noses were thick, half an inch thick, or enormously long and knobbed at the end like a walking-stick, or curved like a reaping-hook, or slewed to one side, or flat as if they had been smashed, or short and stumpy and incomplete, or spotted with red blotches, or turned up in the vulgarest manner—nobody had a good nose.
@@ -907,7 +907,7 @@ Whoever could tell what they were talking about? these creatures.
 They had no form or grace like a woman—no lovely sloped shoulders, no beautiful bosom, no sweeping curve of robe down to the feet. No softness of cheek, or silky hair, or complexion, or taper fingers, or arched eyebrows; no sort of style whatever. They were mere wooden figures; and, in short, sublimely ugly.
 
 ===Chinese===
-整个人类这个未知种族都是丑陋的。五官如此粗陋——鼻子又厚，足有半英寸厚，或者长得离谱、末端鼓起像根手杖，或者弯得像把镰刀，或者歪向一边，或者扁塌塌的像被砸过，或者又短又粗又残缺，或者布满红色斑块，或者朝天翘得俗不可耐——没有一个人的鼻子长得好看。
+整个男人这个未知种族都是丑陋的。五官如此粗陋——鼻子又厚，足有半英寸厚，或者长得离谱、末端鼓起像根手杖，或者弯得像把镰刀，或者歪向一边，或者扁塌塌的像被砸过，或者又短又粗又残缺，或者布满红色斑块，或者朝天翘得俗不可耐——没有一个人的鼻子长得好看。
 
 他们的眼睛像护目镜，圆鼓鼓、直愣愣的——像液态弹珠——没有睫毛，眉毛不是白得看不见，就是乱蓬蓬的，好像额头沿上长了一排蓟草。
 
@@ -943,7 +943,7 @@ But if we look pale, and slim, and so forth, then they despise us, and there is 
 
 可如果我们长得白净清瘦，她们又瞧不起我们，总而言之，男人就是被造错了。
 
-"而杰克是所有人里最丑的，"阿玛丽莉斯想。"他简直*就是*丑。"
+“而杰克是所有人里最丑的，”阿玛丽莉斯想。“他简直*就是*丑。”
 
 ===Original===
 Pounding up the slope, big John Duck came by-and-by to the gateway, and entering without ceremony, as is the custom in the country, found Mr. Iden near the back door talking to a farmer who had seated himself on a stool.
@@ -959,9 +959,9 @@ A good many have been "helped up" with a woman before now.
 
 那农夫是个中年人，身材壮实、面色红润，粗得像一块木头，但为了赶集穿上了最好的棕色衣服。他正向艾登先生倾诉自己的满腹委屈，泪水顺着圆鼓鼓的大脸滚落——
 
-"来，你瞧瞧我被这娘们折腾成什么样了，"杰克进门时他刚好说完。艾登先生正巴不得有机会逃开——他已经耐心听了一遍，实在不想再听第二遍——于是拉起杰克的胳膊，领他进了屋。他们走的时候，凳子上的男人朝他们徒劳地伸出胳膊——"你瞧瞧我被这娘们折腾成什么样了！"
+“来，你瞧瞧我被这娘们折腾成什么样了，”杰克进门时他刚好说完。艾登先生正巴不得有机会逃开——他已经耐心听了一遍，实在不想再听第二遍——于是拉起杰克的胳膊，领他进了屋。他们走的时候，凳子上的男人朝他们徒劳地伸出胳膊——“你瞧瞧我被这娘们折腾成什么样了！”
 
-被一个女人"折腾"过的人自古以来可不少。
+被一个女人“折腾”过的人自古以来可不少。
 
 ===Original===
 Mrs. Iden met Jack with a gracious smile—she always did—yet there could not have imagined a man less likely to have pleased her.
@@ -975,13 +975,13 @@ The best of matrons like to see Another Man enter their houses; there's no vicio
 Besides, John Duck, that mountain of slowness and stolidity, was not perhaps a fool, notwithstanding his outward clumsiness. A little attention is appreciated even by a matron of middle age.
 
 ===Chinese===
-艾登夫人（Mrs. Iden）微笑着和杰克打招呼——她一向如此——可你无论如何也想不到竟会有这么一个男人能讨她欢心。
+艾登太太（Mrs. Iden）微笑着和杰克打招呼——她一向如此——可你无论如何也想不到竟会有这么一个男人能讨她欢心。
 
 一个敏捷而神经质的性情，一双善于挑错和发现蠢事的眼睛，欣赏干脆利落和活泼生动，她为什么要热情迎接杰克·达克（John Duck）——那个迟钝木讷的化身，那个巨大的肉山？是因为物极必反？不对，因为她一直在抱怨艾登沉闷无趣的生活；所以吸引她的并不是和她自己性情的反差。
 
-杰克·达克是"另一个男人"——不是艾登先生。
+杰克·达克是“另一个男人”——不是艾登先生。
 
-再贤淑的主妇也乐意看到"另一个男人"走进自家门；这里面没有邪念，不过是天性使然，而天性需要多样性。再忠诚的丈夫也乐意让另一个女人——或两个、三个——来家里做客；没有什么不对的，完全是清白无事的，不过是给单调的生活添一点滋味罢了。
+再贤淑的主妇也乐意看到“另一个男人”走进自家门；这里面没有邪念，不过是天性使然，而天性需要多样性。再忠诚的丈夫也乐意让另一个女人——或两个、三个——来家里做客；没有什么不对的，完全是清白无事的，不过是给单调的生活添一点滋味罢了。
 
 况且杰克·达克——那座迟钝木讷的大山——尽管外表笨拙，说不定并不蠢。一点殷勤即便是对一个中年主妇来说也是受用的。
 
@@ -1001,19 +1001,19 @@ Mrs. Iden, beaming with smiles, replied that she was not going to the fair.
 "Hum!" said Iden, fiddling with his chin, a trick he had when undecided. "I don't zactly know; fine day, you see; want to see that hedge grubbed; want to fill up the gaps; want to go over to the wood meads; thought about—"
 
 ===Chinese===
-"给我们弄点麦芽酒来好吗？"艾登说。艾登夫人亲自端来满满一壶——这可是稀罕事，因为她讨厌歌利亚（Goliath）酒桶，而艾登却引以为乐。
+“给我们弄点麦芽酒来好吗？”艾登说。艾登太太亲自端来满满一壶——这可是稀罕事，因为她讨厌歌利亚（Goliath）酒桶，而艾登却引以为乐。
 
-"赶集去吗，鸭先生？"
+“赶集去吗，达克先生？”
 
-"嗯，太太，"杰克说，声音低沉粗哑，差不多就像一匹马若能开口说话你所期待的那种声音。"您去吗，太太？我来就是想问您愿不愿意坐我的狗车去？"
+“嗯，太太，”杰克说，声音低沉粗哑，差不多就像一匹马若能开口说话你所期待的那种声音。“您去吗，太太？我来就是想问您愿不愿意坐我的双轮轻马车去？”
 
 杰克有一辆一流的轻便马车。
 
-艾登夫人笑容满面地回答说她不去赶集。
+艾登太太笑容满面地回答说她不去赶集。
 
-"很乐意送您去，您知道的，"杰克说着，在麦芽酒里蘸了蘸。"您一会儿去吗？"——转向艾登先生。"也许您会有个位子坐？"
+“很乐意送您去，您知道的，”杰克说着，抿了几口麦芽酒。“您一会儿去吗？”——转向艾登先生。“也许您会有个位子坐？”
 
-"嗯！"艾登说，摸着下巴——这是他拿不定主意时的习惯动作。"我说不准；您看，天气这么好；想去把那道树篱刨掉；想把缺口补上；想去木草地那边看看；想——"
+“嗯！”艾登说，摸着下巴——这是他拿不定主意时的习惯动作。“我说不准；您看，天气这么好；想去把那道树篱刨掉；想把缺口补上；想去木草地那边看看；想——”
 
 ===Original===
 "There, take and go!" said Mrs. Iden. "Sit there thinking—take and go."
@@ -1029,17 +1029,17 @@ Mrs. Iden, beaming with smiles, replied that she was not going to the fair.
 "So I wull," said Jack, looking out of the great bow window at the mention of Plum Corner—he could just see the flutter of Amaryllis' dress in the distance between the trees. That part of the garden was called Plum Corner because of a famous plum tree—the one that had not been pruned and was sprawling about the wall.
 
 ===Chinese===
-"得了，去就去！"艾登夫人说。"坐在这儿想——去就去。"
+“得了，去就去！”艾登太太说。“坐在这儿想——去就去。”
 
-"我说不准，约翰；似乎没什么非去不可的理由。"
+“我说不准，约翰；似乎没什么非去不可的理由。”
 
-"别人去是为什么？"艾登夫人轻蔑地说。"你为什么不能像别人一样？穿上干净衬衫，去。杰克等得及——你换衣服的时候他可以和阿玛丽莉斯说话。"
+“别人去是为什么？”艾登太太轻蔑地说。“你为什么不能像别人一样？穿上干净衬衫，去。杰克等得及——你换衣服的时候他可以和阿玛丽莉斯说话。”
 
-"也许小姐愿意去，"杰克轻声提议，仿佛这事对他无所谓；他来就是为了这个——看看能不能让阿玛丽莉斯跟他坐车去。他知道艾登夫人从来不出门，也知道艾登先生不可能一时拿定主意——至少要磨蹭三四天——所以先问他们俩是完全没有风险的。
+“也许小姐愿意去，”杰克轻声提议，仿佛这事对他无所谓；他来就是为了这个——看看能不能让阿玛丽莉斯跟他坐车去。他知道艾登太太从来不出门，也知道艾登先生不可能一时拿定主意——至少要磨蹭三四天——所以先问他们俩是完全没有风险的。
 
-"她当然愿意去，"艾登夫人说。"她是打算去的——去她外公家吃饭；坐你的车正好省得她走一大段路。你最好去问问她；她在梅子角（Plum Corner）那边，看路人呢。"
+“她当然愿意去，”艾登太太说。“她是打算去的——去她祖父家吃饭；坐你的车正好省得她走一大段路。你最好去问问她；她在梅子角（Plum Corner）那边，看路人呢。”
 
-"那我去，"杰克一听到梅子角便朝大弓形窗望去——他能远远看到阿玛丽莉斯的裙裾在树丛间飘动。花园那一片叫梅子角，是因为有一棵出名的李树——就是那棵没修剪、在墙头四散蔓延的李树。
+“那我去，”杰克一听到梅子角便朝大弓形窗望去——他能远远看到阿玛丽莉斯的裙裾在树丛间飘动。花园那一片叫梅子角，是因为有一棵出名的李树——就是那棵没修剪、在墙头四散蔓延的李树。
 
 ===Original===
 Mr. Iden had planted that plum tree specially for Mrs. Iden, because she was so fond of a ripe luscious plum. But of late years he had not pruned it.
@@ -1053,17 +1053,17 @@ It really was humming stuff, but John well knew how proud Iden was of it, and ho
 The inhabitants of the City of London conceitedly imagine that no one can be sharp-witted outside the sound of Bow Bells—country people are stupid. My opinion is that clumsy Jack Duck, who took about half an hour to write his name, was equal to most of them.
 
 ===Chinese===
-艾登先生种那棵李树是专门为艾登夫人种的，因为她特别爱吃熟透多汁的李子。可近年来他没再修剪过。
+艾登先生种那棵李树是专门为艾登太太种的，因为她特别爱吃熟透多汁的李子。可近年来他没再修剪过。
 
-"好酒！"杰克喝完杯中酒，说道。"顶好的酒！"
+“好酒！”杰克喝完杯中酒，说道。“顶好的酒！”
 
-"是不错吧？"艾登先生说。
+“是不错吧？”艾登先生说。
 
 那酒确实是上好的佳酿，但杰克很清楚艾登对自己的酒有多自豪，也有多爱听人夸赞。
 
 伦敦城的居民自负地以为弓区钟声（Bow Bells）以外就没有聪明人——乡下人都是蠢货。我的看法是，笨手笨脚的杰克·达克——他写自己名字大约要花上半个钟头——不比他们中大多数差。
 
-## VIII
+## VIII / 第八章
 
 ===Original===
 The ale being ended, Iden walked with him through the orchard.
@@ -1077,11 +1077,11 @@ The ale being ended, Iden walked with him through the orchard.
 ===Chinese===
 酒喝完了，艾登（Iden）领着他穿过果园。
 
-"这墙可真不错，"约翰（John）说道，朝那边那堵气派的红砖墙点了点头。"那年头的人确实会砌墙。"
+“这墙可真不错，”约翰（John）说道，朝那边那堵气派的红砖墙点了点头。“那年头的人确实会砌墙。”
 
-"这附近哪还有这样的墙，"艾登说，对自己的墙和自己的酒一样得意。"这砖哪儿也找不着。如今的人早不会砌墙了——你在报纸上看到没有，伦敦的那些房子动不动就塌。"
+“这附近哪还有这样的墙，”艾登说，对自己的墙和自己的酒一样得意。“这砖哪儿也找不着。如今的人早不会砌墙了——你在报纸上看到没有，伦敦的那些房子动不动就塌。”
 
-"裂了缝就往里塌——整个儿瘪下去，"约翰说。
+“裂了缝就往里塌——整个儿瘪下去，”约翰说。
 
 ===Original===
 "Now, that's a real bit of brickwork," said Iden. "That'll last—ah, last—"
@@ -1091,9 +1091,9 @@ The ale being ended, Iden walked with him through the orchard.
 Amaryllis had not the slightest idea Duck had so much as looked at her—he called often, but seemed absorbed in the ale and gossip. Fancy her scorn if she had guessed!
 
 ===Chinese===
-"这才是真正的砖砌活儿，"艾登说。"这墙能撑——啊，撑下去——"
+“这才是真正的砖砌活儿，”艾登说。“这墙能撑——啊，撑下去——”
 
-"没个尽头，"约翰说。他已经把这面墙夸了四十回了，此刻看见阿玛丽莉斯（Amaryllis）靠在墙角，心里暗想："老天作证，我觉得就是她往我帽子上掉了什么东西。"这念头让他信心大增；他相当清楚艾登夫妇对他的追求并不反感；但阿玛丽莉斯本人的态度，他没把握。
+“没个尽头，”约翰说。他已经把这面墙夸了四十回了，此刻看见阿玛丽莉斯（Amaryllis）靠在墙角，心里暗想：“老天作证，我觉得就是她往我帽子上掉了什么东西。”这念头让他信心大增；他相当清楚艾登夫妇对他的追求并不反感；但阿玛丽莉斯本人的态度，他没把握。
 
 阿玛丽莉斯压根儿不知道达克（Duck）正眼瞧过她——他倒是常来，但好像只顾着喝酒聊天。她要是猜到了，不知道会怎么瞧不起他呢！
 
@@ -1103,9 +1103,9 @@ John Duck was considered one of the most eligible young men thereabouts, for tho
 One day he was put in a cart instead, and the carter walking home beside the horse, and noting what a pull it was for him up the hills, and drawling along half asleep, quite forgot his master, and dreamed he had a load of stones. By-and-by, he pulled out the bar, and shot Old Duck out. "A shot me out," grumbled the old man, "as if I'd a been a load of flints."
 
 ===Chinese===
-约翰·达克（John Duck）被公认为这一带最体面的年轻人之一，虽说他绝不是生在农庄主的紫色贵胄之家，但人人都相信等他老爹一死，他准能"阔"起来。老达克是个普通庄稼汉的儿子，却经营着附近两三座最好的农场。他发财全靠一辆大车——你会说这可真新鲜；为什么这么说呢？你可曾见过伦敦城里那些昏暗肮脏、管它们叫"事务所"的瓷器铺？你可曾爬上那又脏又破、丢人现眼的楼梯，去找某位赫赫有名的出庭律师的"办公室"？比起在美景如画的草地或麦田里坐在大车上舒服，那些地方可差远了。老达克身板太沉，走不动路，每天让人用大车拉着到处转悠，坐在车尾，两条粗短腿耷拉着；大车停在高处，他就居高临下看着雇工们干活。
+约翰·达克（John Duck）被公认为这一带最体面的年轻人之一，虽说他绝不是生在农庄主的紫色贵胄之家，但人人都相信等他老爹一死，他准能“阔”起来。老达克是个普通庄稼汉的儿子，却经营着附近两三座最好的农场。他发财全靠一辆大车——你会说这可真新鲜；为什么这么说呢？你可曾见过伦敦城里那些昏暗肮脏、管它们叫“事务所”的碗柜似的格子间？你可曾爬上那又脏又破、丢人现眼的楼梯，去找某位赫赫有名的出庭律师的“办公室”？比起在美景如画的草地或麦田里坐在大车上舒服，那些地方可差远了。老达克身板太沉，走不动路，每天让人用大车拉着到处转悠，坐在车尾，两条粗短腿耷拉着；大车停在高处，他就居高临下看着雇工们干活。
 
-有一天他被装进了一辆运货马车，赶车人牵着马往回走，爬坡时觉得吃力，正迷迷糊糊地拖着步子走，完全忘了车上坐的是谁，满脑子想的是一车石头。过了一会儿，他拔掉车挡，把老达克倒了出去。"像倒一车燧石似的把我倒出来了，"老人嘟囔道。
+有一天他被装进了一辆运货马车，赶车人牵着马往回走，爬坡时觉得吃力，正迷迷糊糊地拖着步子走，完全忘了车上坐的是谁，满脑子想的是一车石头。过了一会儿，他拔掉车挡，把老达克倒了出去。“像倒一车燧石似的把我倒出来了，”老人嘟囔道。
 
 ===Original===
 Riding about in this rude chariot the old fellow had amassed considerable wealth—his reputation for money was very great indeed—and his son John would, of course, come in for it.
@@ -1119,13 +1119,11 @@ Whether John thought her handsome, or saw that she would be, or what, I do not k
 ===Chinese===
 这老头儿坐着这辆粗陋的车到处晃悠，竟攒下了偌大的家业——他有钱的名声可大着呢——他的儿子约翰自然会继承这一切。
 
-约翰觉得吃准了艾登夫妇的心思，但阿玛丽莉斯那边就难说了。想到她往他帽子上"掉了什么东西"，他心里高兴极了。
+约翰觉得吃准了艾登夫妇的心思，但阿玛丽莉斯那边就难说了。想到她往他帽子上“掉了什么东西”，他心里高兴极了。
 
 阿玛丽莉斯现在还算不上漂亮——她年纪太小；我看这么小的姑娘还谈不上真正的美——她极有个性，那张脸、那身段，仿佛都带着鲜明的棱角。你一眼就能看出她跟别的姑娘大不相同，有种很突出的东西，但那还不是美。
 
-约翰是觉得她好看，还是看出她将来会好看，还是别的什么，我就不知道了；或者用他自己的话说，他是在"向前看"。
-
-> "Heigh for a lass with a tocher!"
+约翰是觉得她好看，还是看出她将来会好看，还是别的什么，我就不知道了；或者用他自己的话说，他是在“向前看”——正所谓“好一个有嫁妆的姑娘！”（Heigh for a lass with a tocher!）。
 
 ===Original===
 John had never read Burns, and would not have known that tocher meant dowry; nor had he seen the advice of Tennyson—
@@ -1137,11 +1135,11 @@ John had never read Burns, and would not have known that tocher meant dowry; nor
 but his native intelligence needed no assistance from the poets, coronetted or otherwise.
 
 ===Chinese===
-约翰没读过彭斯（Burns），也不知道"tocher"是嫁妆的意思；他也没见过丁尼生（Tennyson）的那句劝告——
+约翰没读过彭斯（Burns），也不知道“嫁妆（tocher）”一词的意思；他也没见过丁尼生（Tennyson）的那句劝告——
 
-> "你别为钱嫁人，
+> “你别为钱嫁人，
  
- 可要嫁到有钱的地方去。"
+ 可要嫁到有钱的地方去。”
 
 但他天生的精明劲儿用不着什么诗人——不论顶着冠冕的还是不顶的——来指点。
 
@@ -1151,9 +1149,9 @@ It was patent to everyone that her father, Iden, was as poor as the raggedest co
 Besides which there was another consideration, old Granfer Iden was a great favourite at Court—Court meaning the mansion of the Hon. Raleigh Pamment, the largest landowner that side of the county. Granfer Iden entered the Deer Park (which was private) with a special key whenever he pleased, he strolled about the gardens, looked in at the conservatory, chatted familiarly with the royal family of Pamment when they were at home, and when they were away took any friend he chose through the galleries and saloons.
 
 ===Chinese===
-人人都知道她父亲艾登穷得叮当响，穷得跟基督教世界里最破烂的外套似的；但同样尽人皆知、被当成公论的是，她祖父——那位大磨坊主兼面包师，孩子们嘲笑地叫他"奶油糕老爷"（Lord Lardy-Cake）——手里攥着成堆成堆的金币。他是个出了名的守旧派，大家都知道他床底下的铁皮箱子里装着两万把铲形几尼（spade guineas）。乡下随便哪个佃农都能告诉你这回事，还会笑话你连这都不知道；这事儿跟圣保罗大教堂（St. Paul's）在伦敦城里一样出名。
+人人都知道她父亲艾登穷得叮当响，穷得跟基督教世界里最破烂的外套似的；但同样尽人皆知、被当成公论的是，她祖父——那位大磨坊主兼面包师，孩子们嘲笑地叫他“猪油蛋糕勋爵”（Lord Lardy-Cake）——手里攥着成堆成堆的金币。他是个出了名的守旧派，大家都知道他床底下的铁皮箱子里装着两万枚铲形几尼（spade guineas）。乡下随便哪个佃农都能告诉你这回事，还会笑话你连这都不知道；这事儿跟圣保罗大教堂（St. Paul's）在伦敦城里一样出名。
 
-此外还有一层考虑，老格兰弗·艾登（Granfer Iden）在"宫廷"里极受宠——这里说的"宫廷"，是指本郡最大的地主、尊敬的拉利·帕门特（Raleigh Pamment）老爷的庄园。老格兰弗·艾登随时都能拿着特制钥匙进鹿苑（那是私人猎场），在花园里溜达，逛逛温室，帕门特家的人在时就和他们聊天，人家不在时就随便带朋友在长廊和大厅里转悠。
+此外还有一层考虑，老格兰弗·艾登（Granfer Iden）在“宫廷”里极受宠——这里说的“宫廷”，是指本郡最大的地主、尊敬的拉利·帕门特（Raleigh Pamment）老爷的庄园。老格兰弗·艾登随时都能拿着特制钥匙进鹿苑（那是私人猎场），在花园里溜达，逛逛温室，帕门特家的人在时就和他们聊天，人家不在时就随便带朋友在长廊和大厅里转悠。
 
 ===Original===
 "Must be summat at the bottom on't," said John Duck to himself many a time and oft. "They stuck-up proud folk wouldn't have he there if there wasn't summat at the bottom on't." A favourite at Court could dispense, no doubt, many valuable privileges.
@@ -1165,13 +1163,13 @@ Amaryllis heard their talk as they came nearer, and turned round and faced them.
 "Marning," repeated Amaryllis, mocking his broad pronunciation.
 
 ===Chinese===
-"这里头肯定有门道，"约翰·达克一遍又一遍地自言自语。"那些傲慢的家伙才不会让他进去呢，要是里头没有门道的话。"在"宫廷"里受宠的人，自然能施舍不少值钱的好处。
+“这里头肯定有门道，”约翰·达克一遍又一遍地自言自语。“那些傲慢的家伙才不会让他进去呢，要是里头没有门道的话。”在“宫廷”里受宠的人，自然能施舍不少值钱的好处。
 
-阿玛丽莉斯听到他们走近了说话声，转过身来面对着他们。她穿着一件黑裙子，没戴帽子；而是随意披了一条猩红的披肩，像西班牙mantilla那样盖在头上，用一只手拢着。深色的鬈发垂在额前，被风吹得自由而狂放；清新的空气在她脸颊上染出了一层红润。正如那些身形刚发育的女孩常有的样子，她的裙子在前面似乎短了些——从脚踝处往上提起，使她的身姿带有一种轻盈感，仿佛站着不动也随时要走。她深棕色的眼睛里有一股桀骜的光芒，就是祖母们常说的那种会把我们送上绞刑架的"满不在乎"的性子。她站在土坡上——比他们高一点，能俯视他们的头顶——那站姿本身就透着倔强、任性、反叛。
+阿玛丽莉斯听到他们走近了说话声，转过身来面对着他们。她穿着一件黑裙子，没戴帽子；而是随意披了一条猩红的披肩，像西班牙头纱（mantilla）那样盖在头上，用一只手拢着。深色的鬈发垂在额前，被风吹得自由而狂放；清新的空气在她脸颊上染出了一层红润。正如那些身形刚发育的女孩常有的样子，她的裙子在前面似乎短了些——从脚踝处往上提起，使她的身姿带有一种轻盈感，仿佛站着不动也随时要走。她深棕色的眼睛里有一股桀骜的光芒，就是祖母们常说的那种会把我们送上绞刑架的“满不在乎”的性子。她站在土坡上——比他们高一点，能俯视他们的头顶——那站姿本身就透着倔强、任性、反叛。
 
-"早上好，"约翰说，把脑袋歪向一边算是打招呼。
+“早上好，”约翰说，把脑袋歪向一边算是打招呼。
 
-"早上好，"阿玛丽莉斯学着他那土气的口音重复道。
+“早上好，”阿玛丽莉斯学着他那土气的口音重复道。
 
 ===Original===
 As John could not get any further Iden helped him.
@@ -1201,27 +1199,27 @@ As he walked down the road home for his dog-trap he looked up at the corner of t
 ===Chinese===
 约翰接不上话了，艾登便替他帮腔。
 
-"杰克要去赶集，"他说，"想着你兴许乐意跟他一道骑马去。进去换身衣裳吧。"
+“杰克要去赶集，”他说，“想着你兴许乐意坐他的车一道去。进去换身衣裳吧。”
 
-"我不骑马，"阿玛丽莉斯说，"我走路去。"
+“我不坐车，”阿玛丽莉斯说，“我走路去。”
 
-"路不近呢，"约翰说。"有两英里多。"
+“路不近呢，”约翰说。“有两英里多。”
 
-"我走路去，"阿玛丽莉斯斩钉截铁地说。
+“我走路去，”阿玛丽莉斯斩钉截铁地说。
 
-"路上牛多，"约翰说。
+“路上牛多，”约翰说。
 
-"还是骑马好，"艾登说。
+“还是坐车好，”艾登说。
 
-"不，"阿玛丽莉斯说，背对他们，又去看墙外了。
+“不，”阿玛丽莉斯说，背对他们，又去看墙外了。
 
 她已经是个小暴君了。他们两个只好走开。
 
-"不过，"艾登总是想打圆场、让方的也变圆，"你们也许能追上她、捎上她。"
+“不过，”艾登总是想打圆场、让方的也变圆，“你们也许能追上她、捎上她。”
 
-"她会抄田间小路走，"约翰说。"碰不着她。"
+“她会抄田间小路走，”约翰说。“碰不着她。”
 
-约翰走回家去取捕狗夹子，路过墙角时抬头望了望，但她已经不在那儿了。艾登夫人把她叫进去了，该换衣裳了。
+约翰走回家去取他的双轮轻马车，路过墙角时抬头望了望，但她已经不在那儿了。艾登太太把她叫进去了，该换衣裳了。
 
 ===Original===
 "I don't want to go," said Amaryllis, "I hate fairs—they are so silly."
@@ -1235,15 +1233,15 @@ As he walked down the road home for his dog-trap he looked up at the corner of t
 There was no depending on Mrs. Iden. At one time she would go on and abuse Granfer Iden for an hour at a time, calling him every name she could think of, and accusing him of every folly under the sun. At another time she would solemnly inform Amaryllis that they had not a farthing of money, and how necessary it was that they should be attentive and civil to him.
 
 ===Chinese===
-"我不想去，"阿玛丽莉斯说，"我讨厌赶集——太无聊了。"
+“我不想去，”阿玛丽莉斯说，“我讨厌赶集——太无聊了。”
 
-"可你必须去，"艾登夫人说。"你祖父昨晚捎了话来；你知道今天是他请客的日子。"
+“可你必须去，”艾登太太说。“你祖父昨晚捎了话来；你知道今天是他请客的日子。”
 
-"他是个讨厌的老头儿，"阿玛丽莉斯说，"我受不了他。"
+“他是个讨厌的老头儿，”阿玛丽莉斯说，“我受不了他。”
 
-"你竟敢这么说你祖父？你越来越没规矩、越来越没大没小了。"
+“你竟敢这么说你祖父？你越来越没规矩、越来越没大没小了。”
 
-艾登夫人这人靠不住。有时候她能连着骂上一个小时老格兰弗·艾登，把能想到的词儿都用上，数落他天底下的蠢事；有时候又一本正经地告诉阿玛丽莉斯，他们一个子儿也没有，对他们祖父必须殷勤、恭敬才行。
+艾登太太这人靠不住。有时候她能连着骂上一个小时老格兰弗·艾登，把能想到的词儿都用上，数落他天底下的蠢事；有时候又一本正经地告诉阿玛丽莉斯，他们一个子儿也没有，对他们祖父必须殷勤、恭敬才行。
 
 ===Original===
 Amaryllis very slowly put her hat on and the first jacket to hand.
@@ -1269,21 +1267,21 @@ So Amaryllis, much against her will, was bustled out of the house and started of
 ===Chinese===
 阿玛丽莉斯磨磨蹭蹭地戴上帽子，随手抓了件夹克。
 
-"什么！你不换裙子？"
+“什么！你不换裙子？”
 
-"不换。"
+“不换。”
 
-"马上换。"
+“马上换。”
 
-"什么，去见那个发霉的老——"
+“什么，去见那个发霉的老——”
 
-"马上换；我*要*你听话。"
+“马上换；我*要*你听话。”
 
 阿玛丽莉斯不动声色地照做了。
 
-艾登夫人哪天由着她的性子来，什么都随她；第二天又要求她事事顺从。
+艾登太太哪天由着她的性子来，什么都随她；第二天又要求她事事顺从。
 
-"快点，要迟到了；好了，穿上你的衣服——来。"
+“快点，要迟到了；好了，穿上你的衣服——来。”
 
 于是阿玛丽莉斯极不情愿地被赶出了家门，上路了。正如约翰所料，她很快就离开了大路，抄田间小路走，那条路近一些。
 
@@ -1313,25 +1311,25 @@ An hour or so later Iden came in from work as usual, a few minutes before dinner
 ===Chinese===
 大约一小时后，艾登像往常一样收工回家，离晚饭还有几分钟，他打了一夸脱酒，在凸窗边坐下慢慢喝，等着上菜。
 
-"你没去？"艾登夫人气人地说。
+“你没去？”艾登太太气人地说。
 
-"去——啥？"艾登对他来说算是粗声粗气地回了一句。
+“去——啥？”艾登对他来说算是粗声粗气地回了一句。
 
-"去赶集啊，当然——像人家那样。"
+“去赶集啊，当然——像人家那样。”
 
-"哼，"艾登嘟囔了一声。
+“哼，”艾登嘟囔了一声。
 
-"你知道你爹逢集就盼着全家去吃晚饭；咱们一个子儿也没有，你怎么还能这么怠慢他——你怎么不去跟他说道说道？"
+“你知道你爹逢集就盼着全家去吃晚饭；咱们一个子儿也没有，你怎么还能这么怠慢他——你怎么不去跟他说道说道？”
 
-"你乐意去就去。"
+“你乐意去就去。”
 
-"我去！"艾登夫人尖叫道。"我去！"声音里满是轻蔑。"我才不在乎那帮奶油糕老爷的人呢！让他留着他的钱好了。我哪天都不比他差。我家的人出去做生意，干的是正经事——"
+“我去！”艾登太太尖叫道。“我去！”声音里满是轻蔑。“我才不在乎那帮猪油蛋糕勋爵的人呢！让他留着他的钱好了。我哪天都不比他差。我家的人出去做生意，干的是正经事——”
 
-"*你*家的人，"艾登嘀咕道。"弗拉马（Flammas）家！"
+“*你*家的人，”艾登嘀咕道。“弗拉玛家（Flammas）！”
 
-"对，*我*家的人——我看不比你家差！你家又算什么，就这么摆谱？你祖上是个做奶油糕的！"
+“对，*我*家的人——我看不比你家差！你家又算什么，就这么摆谱？你是猪油蛋糕的后代！”
 
-"你祖上是个开酒馆的，"艾登说。
+“你祖上是个开酒馆的，”艾登说。
 
 ===Original===
 This was an allusion to Mrs. Iden's grandfather, who had kept a small wayside public. There was no disgrace in it, for he was a very respectable man, and laid the foundation of his family's fortune, but it drove Mrs. Iden into frenzy.
@@ -1349,19 +1347,19 @@ This was an allusion to Mrs. Iden's grandfather, who had kept a small wayside pu
 "A pretty mess they've made of their business, as shaky as their hands. Fidgetty, miserable, nervous set they be."
 
 ===Chinese===
-这话影射的是艾登夫人的祖父，他曾开过一家路边小酒馆。这没什么丢人的，因为他是个体面人，也为家里打下了家业的根基，但这话还是把艾登夫人气得发了疯。
+这话影射的是艾登太太的祖父，他曾开过一家路边小酒馆。这没什么丢人的，因为他是个体面人，也为家里打下了家业的根基，但这话还是把艾登太太气得发了疯。
 
-"你还好意思提酒馆——*你*，"她尖叫道。"你家的人喝掉了成千上万的英镑——你知道的。庄园在哪儿？让他们灌下了肚子。上庄园在哪儿？让他们从嗓子眼儿里送进去了。他们盖了座房子，专门用来喝酒，没干别的。你知道的，你自己跟我说的。天底下最丢人的一帮酒鬼！"
+“你还好意思提酒馆——*你*，”她尖叫道。“你家的人喝掉了成千上万的英镑——你知道的。庄园在哪儿？让他们灌下了肚子。上庄园在哪儿？让他们从嗓子眼儿里送进去了。他们盖了座房子，专门用来喝酒，没干别的。你知道的，你自己跟我说的。天底下最丢人的一帮酒鬼！”
 
-"你家的人不喝酒，是吧？"艾登说。
+“你家的人不喝酒，是吧？”艾登说。
 
-"你家那帮人喝了两百年了——你自个儿一天到晚念叨呢。"
+“你家那帮人喝了两百年了——你自个儿一天到晚念叨呢。”
 
-"你家的人早上手直哆嗦——跟猫似的。"
+“你家的人早上手直哆嗦——跟猫似的。”
 
-"人家在城里做生意，干正经事；不像你们，种些没用的土豆瞎折腾。"艾登夫人是伦敦生的。
+“人家在城里做生意，干正经事；不像你们，种些没用的土豆瞎折腾。”艾登太太是伦敦生的。
 
-"生意做得可真漂亮，跟他们那双手一样哆哆嗦嗦。一帮坐立不安、可悲、神经兮兮的家伙。"
+“生意做得可真漂亮，跟他们那双手一样哆哆嗦嗦。一帮坐立不安、可悲、神经兮兮的家伙。”
 
 ===Original===
 "They're not stocks and stones like yours, anyhow, as stolid, and slow, and stupid; why, you do nothing but sleep, sleep, sleep, and talk, talk, talk. You've been talking with the lazy lot over at the stile, and you've been talking with that old fool at the back door, and talking with Jack Duck—and that's your second mug! You're descended from a nasty, greasy lardy-cake! There!"
@@ -1371,13 +1369,13 @@ Iden snatched a piece of bread from the table and thrust it in one pocket, flung
 In the oratory of abuse there is no resource so successful as raking up the weaknesses of the opponent's family, especially when the parties are married, for having gossiped with each other for so long in the most confidential manner, they know every foible. How Robert drank, and Tom bet, and Sam swore, and Bill knocked his wife about, and Joseph did as Potiphar's spouse asked him, and why your uncle had to take refuge in Spain; and so on to an indefinite extent, like the multiplication table.
 
 ===Chinese===
-"你们家人又不是木头石头，像你们家人那样迟钝、迟缓、蠢笨；你们一天到晚就睡觉、睡觉、睡觉，聊天、聊天、聊天。你在篱笆口跟那帮懒汉聊，你在后门口跟那个老傻瓜聊，你跟杰克·达克聊——这已经是你的第二杯了！你祖上是个恶心的、油腻腻的奶油糕！给你！"
+“你们家人又不是木头石头，像你们家人那样迟钝、迟缓、蠢笨；你们一天到晚就睡觉、睡觉、睡觉，聊天、聊天、聊天。你在篱笆口跟那帮懒汉聊，你在后门口跟那个老傻瓜聊，你跟杰克·达克聊——这已经是你的第二杯了！你是又恶心又油腻的猪油蛋糕的后代！给你！”
 
 艾登一把从桌上抓了块面包塞进一个口袋，猛地拉开烤箱门，抓了个烤苹果塞进另一个口袋，就这么走了出去，到田里的一棵树下安安静静地吃他的东西。
 
 在骂人的学问里，没有什么比翻对手家里的老底更管用的了，尤其是结了婚的夫妻之间——他们彼此知根知底，什么隐私都聊过，每条软肋都一清二楚。罗伯特怎么喝酒，汤姆怎么赌钱，萨姆怎么骂人，比尔怎么揍老婆，约瑟夫怎么按波提乏（Potiphar）的老婆吩咐办事，你舅舅为什么不得不逃到西班牙——诸如此类，无穷无尽，跟乘法表似的。
 
-## IX
+## IX / 第九章
 
 ===Original===
 This discordance between her father and mother hurt Amaryllis' affectionate heart exceedingly. It seemed to be always breaking out all the year round.
@@ -1389,7 +1387,7 @@ This discordance between her father and mother hurt Amaryllis' affectionate hear
 Of a summer's eve, when the day's work among the hot hay was done, Iden would often go out and sit under the russet apple till the dew had filled the grass like a green sea. When the tide of the dew had risen he would take off his heavy boots and stockings, and so walk about in the cool shadows of eve, paddling in the wet grass. He liked the refreshing coolness and the touch of the sward. It was not for washing, because he was scrupulously clean under the ragged old coat; it was because he liked the grass. There was nothing very terrible in it; men, and women, too, take off their shoes and stockings, and wade about on the sands at the sea, and no one thinks that it is anything but natural, reasonable, and pleasant. But, then, you see, *everybody* does it at the seaside, and Iden alone waded in the dew, and that was his crime—that he alone did it.
 
 ===Chinese===
-夏日的傍晚，当一天在燥热的干草中劳作完毕后，艾登（Iden）常常会出门坐在那棵褐苹果树下，直到露水盈盈如一片碧绿的海洋铺满草地。待露潮涨起，他便脱去沉重的靴子和袜子，在黄昏清凉的阴影中踩着湿漉漉的草地漫步。他喜欢那沁人心脾的凉意和草皮的触感。他这样做并非为了清洗——他那件破旧外套底下其实整洁得无可挑剔——而是因为他喜欢草地。这本来算不上什么大不了的事：男人也好，女人也罢，都会脱了鞋袜在海边的沙滩上蹚水，没有人觉得这有何不妥，反倒觉得自然、合理、惬意。可是你看，*人人*都在海边这么做，唯独艾登独自在露水中蹚水，这便是他的"罪过"——唯独他一人这么干。
+夏日的傍晚，当一天在燥热的干草中劳作完毕后，艾登（Iden）常常会出门坐在那棵褐苹果树下，直到露水盈盈如一片碧绿的海洋铺满草地。待露潮涨起，他便脱去沉重的靴子和袜子，在黄昏清凉的阴影中踩着湿漉漉的草地漫步。他喜欢那沁人心脾的凉意和草皮的触感。他这样做并非为了清洗——他那件破旧外套底下其实整洁得无可挑剔——而是因为他喜欢草地。这本来算不上什么大不了的事：男人也好，女人也罢，都会脱了鞋袜在海边的沙滩上蹚水，没有人觉得这有何不妥，反倒觉得自然、合理、惬意。可是你看，*人人*都在海边这么做，唯独艾登独自在露水中蹚水，这便是他的“罪过”——唯独他一人这么干。
 
 ===Original===
 The storm and rage of Mrs. Iden whenever she knew he was paddling in the grass was awful. She would come shuffling out—she had a way of rubbing her shoes along the ground when irritated with her hands under her apron, which she twisted about—and pelt him with scorn.
@@ -1401,13 +1399,13 @@ The storm and rage of Mrs. Iden whenever she knew he was paddling in the grass w
 "There, put your boots on—do, and hide your nasty feet!" (Iden had a particularly white skin, and feet as white as a lady's.) "Disgusting! Nobody ever does it but you, and you ought to be ashamed of yourself! Anything more disgusting I never heard of. Nobody else but you would ever think of such a thing; makes me feel queer to see you."
 
 ===Chinese===
-"行了，穿上你的靴子吧——快点，把你那双恶心的脚藏起来！"（艾登皮肤特别白，双脚白得跟淑女的一样。）"真恶心！除了你没别人干这种事，你该害臊才对！再没比这更恶心的事了。除了你谁会想出这种事来；看见你我就浑身不自在。"
+“行了，穿上你的靴子吧——快点，把你那双恶心的脚藏起来！”（艾登皮肤特别白，双脚白得跟淑女的一样。）“真恶心！除了你没别人干这种事，你该害臊才对！再没比这更恶心的事了。除了你谁会想出这种事来；看见你我就浑身不自在。”
 
 ===Original===
 Shuffling about, and muttering to herself, "Nobody else"—that was the sin and guilt of it—by-and-by Mrs. Iden would circle round to where he had left his boots, and, suddenly seizing them, would fling them in the ditch.
 
 ===Chinese===
-她拖着脚来回踱步，嘴里念叨着"没别人"——这正是他罪孽和过失所在——不一会儿，艾登太太就绕到他脱靴子的地方，猛地抓起靴子，一把扔进了沟里。
+她拖着脚来回踱步，嘴里念叨着“没别人”——这正是他罪孽和过失所在——不一会儿，艾登太太就绕到他脱靴子的地方，猛地抓起靴子，一把扔进了沟里。
 
 ===Original===
 And I verily believe, in the depth of her indignation, if she had not been afraid to touch firearms, she would have brought out the gun, and had a shot at him.
@@ -1461,13 +1459,13 @@ It all happens in the Turkish manner.
 Another time there would come a letter from one of the Flammas in London. Could they spare a little bag of lavender?—they grew such lovely sweet lavender at Coombe Oaks. Then you might see Mr. and Mrs. Iden cooing and billing, soft as turtledoves, and fraternising in the garden over the lavender hedge. Here was another side, you see, to the story.
 
 ===Chinese===
-另一次，会收到来自伦敦弗拉玛（Flamma）家的一封信。能不能匀一小袋薰衣草给他们？——他们库姆橡树庄园（Coombe Oaks）种的薰衣草又香又甜，可爱极了。这时你就能看到艾登先生和太太像斑鸠一样柔情脉脉，在花园里的薰衣草篱笆旁相亲相爱。你看，这故事还有另外一面呢。
+另一次，会收到来自伦敦弗拉玛（Flamma）家的一封信。能不能匀一小袋薰衣草给他们？——他们库姆橡树庄（Coombe Oaks）种的薰衣草又香又甜，可爱极了。这时你就能看到艾登先生和太太像斑鸠一样柔情脉脉，在花园里的薰衣草篱笆旁相亲相爱。你看，这故事还有另外一面呢。
 
 ===Original===
 Mrs. Iden was very fond of lavender, the scent, and the plant in every form. She kept little bags of it in all her drawers, and everything at Coombe Oaks upstairs in the bedrooms had a faint, delicious lavender perfume. There is nothing else that smells so sweet and clean and dry. You cannot imagine a damp sheet smelling of lavender.
 
 ===Chinese===
-艾登太太非常喜欢薰衣草，爱它的香气，也爱它的一切形态。她所有抽屉里都放着薰衣草小布袋，库姆橡树庄园楼上卧室里的每样东西都带着一缕淡雅怡人的薰衣草清香。没有别的什么气味能如此甜美、洁净又干爽。你绝想象不出一张潮湿的床单能散发出薰衣草的香气来。
+艾登太太非常喜欢薰衣草，爱它的香气，也爱它的一切形态。她所有抽屉里都放着薰衣草小布袋，库姆橡树庄楼上卧室里的每样东西都带着一缕淡雅怡人的薰衣草清香。没有别的什么气味能如此甜美、洁净又干爽。你绝想象不出一张潮湿的床单能散发出薰衣草的香气来。
 
 ===Original===
 Iden himself liked lavender, and used to rub it between his finger and thumb in the garden, as he did, too, with the black-currant leaves and walnut-leaves, if he fancied anything he had touched might have left an unpleasant odour adhering to his skin. He said it cleaned his hands as much as washing them.
@@ -1485,13 +1483,13 @@ Iden liked Mrs. Iden to like lavender because his mother had been so fond of it,
 Long since, while yet the honeymoon bouquet remained in the wine of life, Iden had set a hedge of lavender to please his wife. It was so carefully chosen, and set, and watched, that it grew to be the finest lavender in all the country. People used to come for it from round about, quite certain of a favourable reception, for there was nothing so sure to bring peace at Coombe Oaks as a mention of lavender.
 
 ===Chinese===
-很久以前，当蜜月的花束还插在生命之酒中时，艾登就种了一道薰衣草篱笆来取悦妻子。他精心挑选、仔细栽种、悉心看护，终于种出了全乡最好的薰衣草。四面八方的人常来讨要，全然不担心被拒，因为在库姆橡树庄园，没有比提到薰衣草更能确保宾主尽欢的事了。
+很久以前，当蜜月的花束还插在生命之酒中时，艾登就种了一道薰衣草篱笆来取悦妻子。他精心挑选、仔细栽种、悉心看护，终于种出了全乡最好的薰衣草。四面八方的人常来讨要，全然不担心被拒，因为在库姆橡树庄，没有比提到薰衣草更能确保宾主尽欢的事了。
 
 ===Original===
 But the letter from the Flammas was the great event—from London, all that way, asking for some Coombe Oaks lavender! Then there was billing and cooing, and fraternising, and sunshine in the garden over the hedge of lavender. If only it could have lasted! Somehow, as people grow older there seems so much grating of the wheels.
 
 ===Chinese===
-可弗拉玛家的这封信却是那年头的大事——从伦敦那么远的地方写来，竟然想要库姆橡树庄园的薰衣草！于是便是一番卿卿我我、手足情深，薰衣草篱笆上空阳光灿烂。但愿这般情感能长久！然而不知怎的，人一上了年纪，生活的轮轴就像生了锈，到处咯咯作响。
+可弗拉玛家的这封信却是那年头的大事——从伦敦那么远的地方写来，竟然想要库姆橡树庄的薰衣草！于是便是一番卿卿我我、手足情深，薰衣草篱笆上空阳光灿烂。但愿这般情感能长久！然而不知怎的，人一上了年纪，生活的轮轴就像生了锈，到处咯咯作响。
 
 ===Original===
 In time, long time, people's original feelings get strangely confused and overlaid. The churchwardens of the eighteenth century plastered the fresco paintings of the fourteenth in their churches—covered them over with yellowish mortar. The mould grows up, and hides the capital of the fallen column; the acanthus is hidden in earth. At the foot of the oak, where it is oldest, the bark becomes dense and thick, impenetrable, and without sensitiveness; you may cut off an inch thick without reaching the sap. A sort of scale or caking in long, long time grows over original feelings.
@@ -1509,13 +1507,13 @@ There was no one in the world so affectionate and loving as Mrs. Iden—no one w
 But after they had lived at Coombe Oaks thirty years or so, and the thick dull bark had grown, after the scales or caking had come upon the heart, after the capital of the column had fallen, after the painting had been blurred, it came about that old Flamma, Mrs. Iden's father, died in London.
 
 ===Chinese===
-然而在库姆橡树庄园住了大约三十年之后——在那层厚重迟钝的树皮长成之后，在那层鳞甲或硬壳覆上心头之后，在柱头倒塌之后，在壁画模糊之后——艾登太太的父亲老弗拉玛在伦敦去世了。
+然而在库姆橡树庄住了大约三十年之后——在那层厚重迟钝的树皮长成之后，在那层鳞甲或硬壳覆上心头之后，在柱头倒塌之后，在壁画模糊之后——艾登太太的父亲老弗拉玛在伦敦去世了。
 
 ===Original===
 After thirty years of absolute quiet at Coombe Oaks, husband and wife went up to London to the funeral, which took place at one of those fearful London cemeteries that strike a chill at one's very soul. Of all the horrible things in the world there is nothing so calmly ghastly as a London cemetery.
 
 ===Chinese===
-经过库姆橡树庄园三十年的绝对宁静之后，夫妻俩前往伦敦参加葬礼。葬礼在一处令人毛骨悚然的伦敦公墓举行，那地方直往人的灵魂深处灌入寒意。世间种种可怕之物中，再没有比伦敦公墓更阴森惨淡的了。
+经过库姆橡树庄三十年的绝对宁静之后，夫妻俩前往伦敦参加葬礼。葬礼在一处令人毛骨悚然的伦敦公墓举行，那地方直往人的灵魂深处灌入寒意。世间种种可怕之物中，再没有比伦敦公墓更阴森惨淡的了。
 
 ===Original===
 In the evening, after the funeral, Mr. and Mrs. Iden went to the theatre.
@@ -1527,7 +1525,7 @@ In the evening, after the funeral, Mr. and Mrs. Iden went to the theatre.
 "How frivolous! How unfeeling!" No, nothing of the sort; how truly sad and human, for to be human is to be sad. That men and women should be so warped and twisted by the pressure of the years out of semblance to themselves; that circumstances should so wall in their lives with insurmountable cliffs of granite facts, compelling them to tread the sunless gorge; that the coldness of death alone could open the door to pleasure.
 
 ===Chinese===
-"多轻浮！多无情！"不，绝非如此；这恰恰是何等真切的悲凉与人性，因为做人便是悲凉。男人和女人竟被岁月的压力扭曲得面目全非，不复当年模样；环境竟用花岗岩般不可逾越的峭壁将他们的生活层层围堵，逼他们踏入不见天日的峡谷；唯有死亡的冰冷才能打开通向快乐的大门。
+“多轻浮！多无情！”不，绝非如此；这恰恰是何等真切的悲凉与人性，因为做人便是悲凉。男人和女人竟被岁月的压力扭曲得面目全非，不复当年模样；环境竟用花岗岩般不可逾越的峭壁将他们的生活层层围堵，逼他们踏入不见天日的峡谷；唯有死亡的冰冷才能打开通向快乐的大门。
 
 ===Original===
 They sat at the theatre with grey hearts. With the music and the song, the dancing, the colours and gay dresses, it was sadder there than in the silent rooms at the house where the dead had been. Old Flamma alone had been dead *there*; they were dead here. Dead in life—at the theatre.
@@ -1547,7 +1545,7 @@ If you will only *think*, you will see it was a most dreadful and miserable inci
 ===Chinese===
 只要你肯*想一想*，你就会明白，葬礼之后去剧院这件事，是多么可怕而悲惨。
 
-## X
+## X / 第十章
 
 ===Original===
 When Mrs. Iden threw his lardy-cake descent in Iden's face she alluded to Grandfather Iden's being a baker and miller, and noted for the manufacture of these articles. A lardy, or larded, cake is a thing, I suppose, unknown to most of this generation; they were the principal confectionery familiar to country folk when Grandfather Iden was at the top of his business activity, seventy years since, in the Waterloo era.
@@ -1571,7 +1569,7 @@ Grandfather Iden had long since ceased any serious business, but he still made a
 Amaryllis knew the path perfectly, but if she had not, the tom-tomming of drums and blowing of brass, audible two miles away, would have guided her safely to the fair. The noise became prodigious as she approached—the ceaseless tom-tom, the beating of drums and gongs outside the show vans, the shouting of the showmen, the roar of a great crowd, the booing of cattle, the baaing of sheep, the neighing of horses—altogether the "rucket" was tremendous.
 
 ===Chinese===
-阿玛丽莉斯（Amaryllis）对这条路再熟不过了，就算不熟，两英里外就能听到的鼓声咚咚和铜管号鸣也会把她安全引到集市上去。越走近，那声响便越发惊人——连绵不断的咚咚鼓声、演艺篷车外面锣鼓的敲击声、卖艺人的吆喝声、汹涌人群的喧嚣声、牛的哞叫声、羊的咩咩声、马的嘶鸣声——总而言之，这场"大热闹"着实惊天动地。
+阿玛丽莉斯（Amaryllis）对这条路再熟不过了，就算不熟，两英里外就能听到的鼓声咚咚和铜管号鸣也会把她安全引到集市上去。越走近，那声响便越发惊人——连绵不断的咚咚鼓声、演艺篷车外面锣鼓的敲击声、卖艺人的吆喝声、汹涌人群的喧嚣声、牛的哞叫声、羊的咩咩声、马的嘶鸣声——总而言之，这场“大热闹”着实惊天动地。
 
 ===Original===
 She looked back from the hill close to the town and saw the people hurrying in from every quarter—there was a string of them following the path she had come, and others getting over distant stiles. A shower had fallen in the night, but the ceaseless wheels had ground up the dust again, and the lines of the various roads were distinctly marked by the clouds hanging above them. For one on business, fifty hastened on to join the uproar.
@@ -1589,13 +1587,13 @@ Suppose the Venus de Medici had been fetched from Florence and had been set up i
 "This is the patent age of new inventions," and someone might make a profit by starting a fête announcing that a drum or a gong would be provided for every individual, to be beaten in a grand universal chorus.
 
 ===Chinese===
-"这是发明专利的新时代"，说不定有人搞一场庆典来赚上一笔——宣告为每位来宾提供一面鼓或一面锣，大家齐鸣，来一场盛大的全民合奏。
+“这是发明专利的新时代”，说不定有人搞一场庆典来赚上一笔——宣告为每位来宾提供一面鼓或一面锣，大家齐鸣，来一场盛大的全民合奏。
 
 ===Original===
 Amaryllis had no little difficulty in getting through the crowd till she found her way behind the booths and slipped along the narrow passage between them and the houses. There was an arched entrance, archaeologically interesting, by which she paused a moment, half inclined to go up and inquire for her boots. The shoemaker who lived there had had them since Christmas, and all that wanted doing was a patch on one toe; they were always just going to be done, but never finished. She read the inscription over his door, "Tiras Wise, Shoemaker; Established 1697." A different sort of shoe-maker to your lively Northampton awls; a man who has been in business two hundred years cannot be hurried. She sighed, and passed on.
 
 ===Chinese===
-阿玛丽莉斯费了好大的劲才穿过人群，找到摊棚后面的通道，沿着摊棚与房屋之间的窄巷溜过去。巷口有一道拱门，颇有考古趣味，她停下来犹豫了片刻，差点想上去问问她的靴子修好了没有。住在那里的鞋匠从圣诞节起就收了她的靴子，一只靴头只需打个补丁；靴子总是"快修好了"，却永远修不完。她读了读门楣上的题字："蒂拉斯·怀斯（Tiras Wise），鞋匠；创立于1697年。"这号鞋匠可跟你在热闹的北安普顿见过的大不一样；一个做了两百年生意的人，你是催不动他的。她叹了口气，继续往前走。
+阿玛丽莉斯费了好大的劲才穿过人群，找到摊棚后面的通道，沿着摊棚与房屋之间的窄巷溜过去。巷口有一道拱门，颇有考古趣味，她停下来犹豫了片刻，差点想上去问问她的靴子修好了没有。住在那里的鞋匠从圣诞节起就收了她的靴子，一只靴头只需打个补丁；靴子总是“快修好了”，却永远修不完。她读了读门楣上的题字：“蒂拉斯·怀斯（Tiras Wise），鞋匠；创立于1697年。”这号鞋匠可跟你在热闹的北安普顿见过的大不一样；一个做了两百年生意的人，你是催不动他的。她叹了口气，继续往前走。
 
 ===Original===
 The step to Grandfather Iden's door consisted of one wide stone of semicircular shape, in which the feet of three generations of customers had worn a deep groove. The venerable old gentleman, for he was over ninety, was leaning on the hatch (or lower half of the door), in the act of handing some of his cakes to two village girls who had called for them. These innocent, hamlet girls, supposed to be so rurally simple, had just been telling him how they never forgot his nice cakes, but always came every fair day to buy some. For this they got sixpence each, it being well known that the old gentleman was so delighted with anybody who bought his cakes he generally gave them back their money, and a few coppers besides.
@@ -1613,37 +1611,37 @@ He took Amaryllis by the arm as she stood on the step and pulled her into the sh
 "Too fast—too fast," he said, shaking his head, and coughing; "you grow too fast; there's the notch I cut last year, and now you're two inches taller." He lowered the peel, and showed her where his thumb was—quite two inches higher than the last year's mark.
 
 ===Chinese===
-"太快了——太快了，"他摇着头，咳嗽着说；"你长得太快了；你看这是去年我刻的记号，如今你又高了两英寸。"他放下烤铲，指给她看他的大拇指位置——比去年的刻痕足足高了两英寸。
+“太快了——太快了，”他摇着头，咳嗽着说；“你长得太快了；你看这是去年我刻的记号，如今你又高了两英寸。”他放下烤铲，指给她看他的大拇指位置——比去年的刻痕足足高了两英寸。
 
 ===Original===
 "I want to be tall," said Amaryllis.
 
 ===Chinese===
-"我就想长得高，"阿玛丽莉斯说。
+“我就想长得高，”阿玛丽莉斯说。
 
 ===Original===
 "I daresay—I daresay," said the old man, in the haste manner of feeble age, as he cut another notch to record her height. The handle of the peel was notched all round, where he had measured his grandchildren; there were so many marks it was not easy to see how he distinguished them.
 
 ===Chinese===
-"那是——那是，"老人以老年人特有的急促语调应道，一边刻下新的记号来记录她的身高。烤铲的柄上四周刻满了记号，都是他量孙子孙女身高时留下的；刻痕多得密密麻麻，真不知他是怎么分辨的。
+“那是——那是，”老人以老年人特有的急促语调应道，一边刻下新的记号来记录她的身高。烤铲的柄上四周刻满了记号，都是他量孙子孙女身高时留下的；刻痕多得密密麻麻，真不知他是怎么分辨的。
 
 ===Original===
 "Is your father coming?" he asked, when he had finished with the knife.
 
 ===Chinese===
-"你父亲来不来？"他放下刀子后问道。
+“你父亲来不来？”他放下刀子后问道。
 
 ===Original===
 "I don't know." This was Jesuitically true—she did *know*—she could not be certain; but in her heart she was sure he would not come. But she did not want to hear any hard words said about him.
 
 ===Chinese===
-"我不知道。"这话在耶稣会式的层面上是实话——她确实*不*知道——她不能确定；但心里明白他不会来。只是她不想听到别人说他的坏话。
+“我不知道。”这话在耶稣会式的层面上是实话——她确实*不*知道——她不能确定；但心里明白他不会来。只是她不想听到别人说他的坏话。
 
 ===Original===
 "Has he sent anything? Have you brought anything for me? No. No. Hum!—ha!"—fit of coughing—"Well, well—come in; dinner's late, there's time to hear you read—you're fond of books, you read a great deal at home,"—and so talking, half to himself and half to her, he led the way into the parlour by the shop.
 
 ===Chinese===
-"他捎了什么没有？你给我带了什么没有？没有。没有。哼！——哈！"——一阵咳嗽——"行了行了——进来吧；晚饭还早，有空听你读书——你爱看书，在家读了不少，"他这样半自言自语半对她说着，领她穿过店铺走进了里屋。
+“他捎了什么没有？你给我带了什么没有？没有。没有。哼！——哈！”——一阵咳嗽——“行了行了——进来吧；晚饭还早，有空听你读书——你爱看书，在家读了不少，”他这样半自言自语半对她说着，领她穿过店铺走进了里屋。
 
 ===Original===
 Bowed by more than ninety years, his back curved over forwards, and his limbs curved in the opposite direction, so that the outline of his form resembled a flattened capital S. For his chin hung over his chest, and his knees never straightened themselves, but were always more or less bent as he stood or walked. It was much the attitude of a strong man heavily laden and unable to stand upright—such an attitude as big Jack Duck in his great strength might take when carrying two sacks of wheat at once. There was as heavy a load on Grandfather Iden's back, but Time is invisible.
@@ -1667,7 +1665,7 @@ A great knobbed old nose—but stay, I will not go further, it is not right to p
 Amaryllis followed him jauntily—little did she care, reckless girl, for the twenty thousand guineas in the iron box under his bed.
 
 ===Chinese===
-阿玛丽莉斯轻快地跟在他身后——这个率性的姑娘才不在乎他床底下铁盒子里那两万基尼呢。
+阿玛丽莉斯轻快地跟在他身后——这个率性的姑娘才不在乎他床底下铁盒子里那两万几尼呢。
 
 ===Original===
 The cottage folk, who always know so much, had endless tales of Iden's wealth; how years ago bushels upon bushels of pennies, done up in five-shilling packets, had been literally carted like potatoes away from the bakehouse to go to London; how ponies were laden with sacks of silver groats, all paid over that furrowed counter for the golden flour, dust more golden than the sands of ancient Pactolus.
@@ -1679,7 +1677,7 @@ The cottage folk, who always know so much, had endless tales of Iden's wealth; h
 Reckless Amaryllis cared not a pin for all the spade guineas in the iron box.
 
 ===Chinese===
-无所顾忌的阿玛丽莉斯对铁盒子里那些铲形基尼一个子儿也不稀罕。
+无所顾忌的阿玛丽莉斯对铁盒子里那些铲形几尼一个子儿也不稀罕。
 
 ===Original===
 The old man sat down by the fire without removing his hat, motioning to her to shut the door, which she was loth to do, for the little room was smothered with smoke. Troubled with asthma, he coughed incessantly, and mopped his mouth with a vast silk handkerchief, but his dull blood craved for warmth, and he got his knees close to the grate, and piled up the coal till it smoked and smoked, and filled the close apartment with a suffocating haze of carbon. To be asked into Father Iden's sanctuary was an honour, but, like other honards, it had to be paid for.
@@ -1697,7 +1695,7 @@ Amaryllis gasped as she sat down, and tried to breathe as short as possible, to 
 "Books," said her grandfather, pointing to the bookcases, which occupied three sides of the room. "Books—you like books; look at them—go and see."
 
 ===Chinese===
-"书，"她祖父指着占了三面墙的书架说。"书——你喜欢书；看看它们——去看看吧。"
+“书，”她祖父指着占了三面墙的书架说。“书——你喜欢书；看看它们——去看看吧。”
 
 ===Original===
 To humour him, Amaryllis rose, and appeared to look carefully along the shelves which she had scanned so many times before. They contained very good books indeed, such books as were not to be found elsewhere throughout the whole town of Woolhorton, and perhaps hardly in the county, old and rare volumes of price, such as Sotheby, Wilkinson, and Co. delight to offer to collectors, such as Bernard Quaritch, that giant of the modern auction room, would have written magnificent cheques for.
@@ -1745,7 +1743,7 @@ They are not like a block-book—first efforts at printing; nor like the first e
 Yet some of them fetch prices which not long ago were thought tremendous even for the Shakespeare folio.
 
 ===Chinese===
-然而其中有些卖出了不久前人们认为连莎士比亚对开本都不值的天价。
+然而其中有些书卖出的价钱，不久前即便对莎士比亚对开本而言也会被认为高得惊人。
 
 ===Original===
 Hundreds and hundreds of pounds are paid for them. Living and writing authors of the present day are paid in old songs by comparison.
@@ -1763,7 +1761,7 @@ Still, this enormous value set on old books is one of the remarkable signs of th
 Such books as these lined Grandfather Iden's shelves; among them there were a few that I call *real* old books, an early translation or two, an early Shakespeare, and once there had been a very valuable Boccaccio, but this had gone into Lord Pamment's library, "Presented by James Bartholomew Iden, Esq."
 
 ===Chinese===
-艾登爷爷的书架上摆的就是这类书；其中有几本我称之为*真正*的古书——一两部早期译本、一部早期莎士比亚，还曾有一本非常珍贵的薄伽丘（Boccaccio），不过这本已经进了帕门特勋爵（Lord Pamment）的藏书室，题词写着"詹姆斯·巴塞洛缪·艾登先生（James Bartholomew Iden, Esq.）敬赠"。
+艾登爷爷的书架上摆的就是这类书；其中有几本我称之为*真正*的古书——一两部早期译本、一部早期莎士比亚，还曾有一本非常珍贵的薄伽丘（Boccaccio），不过这本已经进了帕门特勋爵（Lord Pamment）的藏书室，题词写着“詹姆斯·巴塞洛缪·艾登先生（James Bartholomew Iden, Esq.）敬赠”。
 
 ===Original===
 The old man often went to look at and admire his Boccaccio in my Lord's library.
@@ -1771,7 +1769,7 @@ The old man often went to look at and admire his Boccaccio in my Lord's library.
 ===Chinese===
 老人常去勋爵的藏书室里观赏他那本薄伽丘。
 
-## XI
+## XI / 第十一章
 
 ===Original===
 There was one peculiarity in all the books on Grandfather Iden’s shelves, they were all very finely bound in the best style of hand-art, and they all bore somewhere or other a little design of an ancient Roman lamp.
@@ -1787,13 +1785,13 @@ Hand-art is a term I have invented for the workmanship of good taste﻿—it is 
 ===Chinese===
 艾登爷爷（Grandfather Iden）书架上所有的书都有一个共同的奇特之处：它们全都是以最好的手工艺术风格精心装帧的，而且每一本都印着一盏古罗马油灯的小图案。
 
-所谓"手工艺术"，是我自创的一个词，用来形容那种品味精良的手工制品——它不是雕刻家的艺术，也不是画家的艺术——不是心灵的艺术，而是双手的艺术。某些家具和细木工制品，比如一些陶器，还有像这样的书籍装帧，都是手工艺术的产物。
+所谓“手工艺术”，是我自创的一个词，用来形容那种品味精良的手工制品——它不是雕刻家的艺术，也不是画家的艺术——不是心灵的艺术，而是双手的艺术。某些家具和细木工制品，比如一些陶器，还有像这样的书籍装帧，都是手工艺术的产物。
 
-"你看到那盏灯了吗？"老人问道，此时阿玛丽莉斯（Amaryllis）已经把那些书的书脊端详够了。
+“你看到那盏灯了吗？”老人问道，此时阿玛丽莉斯（Amaryllis）已经把那些书的书脊端详够了。
 
-"嗯，我看到那盏灯了。"
+“嗯，我看到那盏灯了。”
 
-"弗拉玛家族（House of Flamma），"老艾登（Iden）说道。
+“弗拉玛家族（House of Flamma），”老艾登（Iden）说道。
 
 ===Original===
 "House of Flamma," repeated Amaryllis, hastily, eager to show that she understood all about it. She feared lest he should enter into the history of the House of Flamma and of his connection with it; she had heard it all over and over again; her mother was a Flamma; she had herself some of the restless Flamma blood in her. When anything annoyed her or made her indignant her foot used to tap the floor, and her neck flush rosy, and her face grow dusky like the night. Then, striving to control herself, she would say to herself, "I *will* not be a Flamma."
@@ -1807,7 +1805,7 @@ Sixteen could scarcely understand this. Amaryllis detested the very name; she wo
 But she was a Flamma for all that; a Flamma in fire of spirit, in strength of indignation, in natural capacity; she drew, for instance, with the greatest ease in pencil or pen-and-ink, drew to the life; she could write a letter in sketches.
 
 ===Chinese===
-"弗拉玛家族，"阿玛丽莉斯急匆匆地重复道，生怕显得自己不懂。她唯恐老人要讲起弗拉玛家族的来龙去脉以及他与这个家族的渊源——那些故事她已经听过无数遍了；她的母亲就是弗拉玛家的人；她自己血管里也流淌着弗拉玛家族不安分的血液。每当遇到恼人或令她愤慨的事，她的脚就会不自觉地叩击地面，脖颈涨得绯红，面容暗沉如夜。然后她竭力克制自己，暗暗对自己说："我*决不*做弗拉玛家的人。"
+“弗拉玛家族，”阿玛丽莉斯急匆匆地重复道，生怕显得自己不懂。她唯恐老人要讲起弗拉玛家族的来龙去脉以及他与这个家族的渊源——那些故事她已经听过无数遍了；她的母亲就是弗拉玛家的人；她自己血管里也流淌着弗拉玛家族不安分的血液。每当遇到恼人或令她愤慨的事，她的脚就会不自觉地叩击地面，脖颈涨得绯红，面容暗沉如夜。然后她竭力克制自己，暗暗对自己说：“我*决不*做弗拉玛家的人。”
 
 除了亲爱的母亲和另一个人之外，阿玛丽莉斯对整个弗拉玛家族深恶痛绝、嗤之以鼻——那一大家子神经质、爱激动、脾气暴躁、坐立不安、嗜酒贪杯、游手好闲、一无是处的人；她恨他们每一个人，连这个姓氏、连别人提起这个名字都让她生厌；她站在父亲一边，以艾登家人的身份对抗母亲的娘家——弗拉玛家。诚然，他们几乎个个都像黑马身上的白斑一样点缀着几分才气，有那么一两处天才的闪光，但其余尽是黑色的罪过或愚蠢。她恨他们；她绝不做弗拉玛家的人。
 
@@ -1831,11 +1829,11 @@ Amaryllis did so, and said that the coins and medals in it were very interesting
 ===Chinese===
 她有时因某些不公之事而生的义愤，似乎在她体内燃起了一团吞噬一切的烈火。她对父亲的袒护有时令她内心如雷电般狂怒，恨不得将反对者一举抹去。她对谄媚的蔑视和大胆的独立精神不断给她招惹麻烦。
 
-Flamma的意思是"火焰"。
+弗拉玛（Flamma）的意思是“火焰”。
 
 然而她同时也是温柔的化身；且看她在书架前耐心地努力取悦那个烦人的老头。
 
-"打开那个抽屉，"她走近时他吩咐道。
+“打开那个抽屉，”她走近时他吩咐道。
 
 阿玛丽莉斯照做了，还说里面的硬币和勋章非常有趣，确实如此。烟雾呛住了她的喉咙，呼吸时空气似乎到不了胸腔就被堵住了。她习惯了户外的空气，此刻只觉得窒息。
 
@@ -1851,7 +1849,7 @@ Docile to the last degree with him, Amaryllis tried her utmost to read well, and
 ===Chinese===
 接着老人让她朗读给他听，好听听她吐字是否清楚。他递给她的书是一册艾迪生（Addison）的早期版本，书页泛着淡黄，字体是老式铅字，书边毛糙，但要在一本装帧齐整的现代书中，你到哪里去找像他那样的文笔，以及如此通透明晰地阐述思想的文字？写成那样看起来多容易啊！——多么简单，不过是一封写给密友的信罢了；但你试试看！
 
-现代的齐整书本实在很难读，尤其是从纽约运来的那种，厚厚几百页，印在最薄的纸上，用的是生硬、令人不适的铅字。你没法"读"它们，你是在"啃"它们。
+现代的齐整书本实在很难读，尤其是从纽约运来的那种，厚厚几百页，印在最薄的纸上，用的是生硬、令人不适的铅字。你没法“读”它们，你是在“啃”它们。
 
 法国人倒还保留了一点旧式书籍的风格，那些一法郎一本的纸面小说，粗纸、粗黑的字体、毛糙的书边，摸着看着都令人愉悦——它们感觉像是手工做出来的，而不是匆忙地被机器打磨得光滑齐整。
 
@@ -1875,7 +1873,7 @@ So she read her very best, and swallowed the choking smoke patiently.
 Among the yellow pages, pressed flat, and still as fresh as if gathered yesterday, Amaryllis found bright petals and coloured autumn leaves. For it was one of the old man’s ways to carry home such of these that pleased him and to place them in his books. This he had done for half a century, and many of the flower petals and leaves in the grey old works of bygone authors had been there a generation. It is wonderful how long they will endure left undisturbed and pressed in this way; the paper they used in old books seems to have been softer, without the hard surface of our present paper, more like blotting paper, and so keeps them better. Before the repulsion between father and son became so marked, Amaryllis had often been with her grandfather in the garden and round the meadows at Coombe Oaks, and seen him gather the yellow tulips, the broad-petalled roses, and in autumn the bright scarlet bramble leaves. The brown leaves of the Spanish chestnut, too, pleased him; anything with richness of colour. The old and grey, and withered man gathered the brightest of petals for his old and grey, and forgotten books.
 
 ===Chinese===
-在那些压平的泛黄书页之间，花瓣和彩叶仍然鲜艳如新，仿佛昨天才采来一般。这是老人的一种习惯：把喜欢的花草带回家，夹进书里。他这样做了半个世纪，那些古老灰色旧书中夹着的许多花瓣和叶片已经在那里躺了一代人了。它们竟然能在无人打扰的情况下保存这么久，真令人惊叹；旧书用的纸似乎比现在的纸更柔软，没有我们如今那种硬挺的纸面，更像吸墨纸，所以更能保存好这些花草。在父子之间产生明显的嫌隙之前，阿玛丽莉斯常跟着祖父在库姆橡树（Coombe Oaks）的花园和草地上转悠，看着他采集黄色的郁金香、宽瓣的玫瑰，到了秋天就采鲜红的荆棘叶。西班牙栗树的褐色叶子也让他喜欢；凡是色彩浓郁的东西他都爱。这个苍老枯萎的老人，为他那些苍老褪色、被人遗忘的书本采来了最鲜艳的花瓣。
+在那些压平的泛黄书页之间，花瓣和彩叶仍然鲜艳如新，仿佛昨天才采来一般。这是老人的一种习惯：把喜欢的花草带回家，夹进书里。他这样做了半个世纪，那些古老灰色旧书中夹着的许多花瓣和叶片已经在那里躺了一代人了。它们竟然能在无人打扰的情况下保存这么久，真令人惊叹；旧书用的纸似乎比现在的纸更柔软，没有我们如今那种硬挺的纸面，更像吸墨纸，所以更能保存好这些花草。在父子之间产生明显的嫌隙之前，阿玛丽莉斯常跟着祖父在库姆橡树庄（Coombe Oaks）的花园和草地上转悠，看着他采集黄色的郁金香、宽瓣的玫瑰，到了秋天就采鲜红的荆棘叶。西班牙栗树的褐色叶子也让他喜欢；凡是色彩浓郁的东西他都爱。这个苍老枯萎的老人，为他那些苍老褪色、被人遗忘的书本采来了最鲜艳的花瓣。
 
 ===Original===
 Now the sight of these leaves and petals between the yellow pages softened her heart towards him; he was a tyrant, but he was very, very old, they were like flowers on a living tomb.
@@ -1901,19 +1899,19 @@ In a little while Grandfather Iden got up, and going to a drawer in one of the b
 
 过了一会儿，艾登爷爷站起来，走到一个书柜的抽屉前，从里面取出几片备忘的纸条；他把这些纸条塞到她脸和书之间，叫她改读这些。
 
-"这是您写的字。"
+“这是您写的字。”
 
-"念下去，"老人微笑着、咕哝着、咳嗽着，三种声音同时发出。
+“念下去，”老人微笑着、咕哝着、咳嗽着，三种声音同时发出。
 
-"一八四零年，"阿玛丽莉斯读道，"黑杰克街上只有两栋房子。""只有*两栋*房子！"她巧妙地插了一句。
+“一八四零年，”阿玛丽莉斯读道，“黑杰克街上只有两栋房子。”“只有*两栋*房子！”她巧妙地插了一句。
 
-"两栋，"祖父说。
+“两栋，”祖父说。
 
-"一八零二年，"阿玛丽莉斯接着读，"而一七七五年，这片地方还长满了荆豆。""变化真大啊！"她说。老人点了点头，又咳嗽，又微笑；他那顶灰色大帽子在头上摇摇晃晃，似乎要把他整个人盖住。
+“一八零二年，”阿玛丽莉斯接着读，“而一七七五年，这片地方还长满了荆豆。”“变化真大啊！”她说。老人点了点头，又咳嗽，又微笑；他那顶灰色大帽子在头上摇摇晃晃，似乎要把他整个人盖住。
 
-"爷爷，底下有一行铅笔小字。上面写着：'一八八四年，此街选民一百人。'"
+“爷爷，底下有一行铅笔小字。上面写着：‘一八八四年，此街选民一百人。’”
 
-"啊！"老人叫了一声，那声"啊"如此深沉，把他的心都咳了出来。等他咳完了，阿玛丽莉斯继续读下去——
+“啊！”老人叫了一声，那声“啊”如此深沉，把他的心都咳了出来。等他咳完了，阿玛丽莉斯继续读下去——
 
 ===Original===
 "In 1802 there were only ten voters in the town."
@@ -1929,19 +1927,19 @@ In a little while Grandfather Iden got up, and going to a drawer in one of the b
 "Perhaps you would like to dine with me?" asked the grandfather, shuffling up his papers. "There﻿—there," as she hesitated, "you would like to dine with young people, of course﻿—of course."
 
 ===Chinese===
-"一八零二年，镇上只有十个选民。"
+“一八零二年，镇上只有十个选民。”
 
-"啊！"他的激动引发了剧烈的咳嗽，阿玛丽莉斯吓了一跳，但对他并无大碍。他咳得越厉害、呛得越凶，反而越显得精神。政治的话题就像军号一样唤醒了他——它直抵他那颗苍老的心。
+“啊！”他的激动引发了剧烈的咳嗽，阿玛丽莉斯吓了一跳，但对他并无大碍。他咳得越厉害、呛得越凶，反而越显得精神。政治的话题就像军号一样唤醒了他——它直抵他那颗苍老的心。
 
-"再读一遍，"他说，"现在有多少选民？"
+“再读一遍，”他说，“现在有多少选民？”
 
-"一八八四年，此街选民一百人。"
+“一八八四年，此街选民一百人。”
 
-"我们全拿到了"——咳嗽着——"全在我老爷的房子里，每一个都是；全是保守党，无一例外。什么事？"有人敲门了。晚饭准备好了，阿玛丽莉斯松了一口气。
+“我们全拿到了”——咳嗽着——“全在我老爷的房子里，每一个都是；全是保守党，无一例外。什么事？”有人敲门了。晚饭准备好了，阿玛丽莉斯松了一口气。
 
-"也许你愿意和我一起吃晚饭？"祖父一边把文件拢到一起，一边问道。"来吧——来吧，"见她犹豫，"你当然愿意和年轻人一起吃——当然了。"
+“也许你愿意和我一起吃晚饭？”祖父一边把文件拢到一起，一边问道。“来吧——来吧，”见她犹豫，“你当然愿意和年轻人一起吃——当然了。”
 
-## XII
+## XII / 第十二章
 
 ===Original===
 Old Grandfather Iden always dined alone in the parlour, with his housekeeper to wait on him; they were just bringing in his food. The family and visitors had their meals in a separate and much more comfortable apartment in another part of the house, which was large. Sometimes, as a great favour and special mark of approval, the old Pacha would invite you to eat with him.
@@ -1983,11 +1981,11 @@ Anything more contrary to common sense than for an old man of ninety to feed on 
 Grandfather Iden intended to eat it, and did eat it six days out of seven, not, of course, roast pork every dinner; sometimes boiled pork; sometimes he baked it himself in the great oven. Now and then he varied it with pig-meat—good old country meat, let me tell you, pig-meat—such as sparerib, griskin, blade-bone, and that mysterious morsel, the "mouse." The chine he always sent over for Iden junior, who was a chine eater—a true Homeric diner—and to make it even, Iden junior sent in the best apples for sauce from his favourite russet trees. It was about the only amenity that survived between father and son.
 
 ===Chinese===
-"猪肉，"有一次特意从伦敦请来给他看病的大夫说，"猪肉在不易消化的食物清单上排第一。胃部装置要花六到八个小时才能分解它的纤维。胃负担过重——导致酸性反流；噩梦、疼痛以及数不清的毛病接踵而至。艾登先生最不该吃的东西就是这个。"
+“猪肉，”有一次特意从伦敦请来给他看病的大夫说，“猪肉在不易消化的食物清单上排第一。胃部装置要花六到八个小时才能分解它的纤维。胃负担过重——导致酸性反流；噩梦、疼痛以及数不清的毛病接踵而至。艾登先生最不该吃的东西就是这个。”
 
-"哼，"家里的医生——伍尔霍顿本地人——听闻此言，低吼了一声。"哼！"从喉咙深处发出，像一条愤怒的斗牛犬。稍一激动，他跟大多数乡下人一样，就用起了土腔。"哼！他吃猪肉吃了二十年了。让他吃去！"
+“哼，”家里的医生——伍尔霍顿本地人——听闻此言，低吼了一声。“哼！”从喉咙深处发出，像一条愤怒的斗牛犬。稍一激动，他跟大多数乡下人一样，就用起了土腔。“哼！他吃猪肉吃了二十年了。让他吃去！”
 
-老格兰弗·艾登打算吃猪肉，也确实七天里有六天都吃，当然不是顿顿吃烤猪肉；有时吃煮猪肉；有时他自己在大烤箱里烤。偶尔也换换花样，吃些别的猪肉——我跟你说，乡下的好猪肉——比如肋排、里脊、肩胛骨，还有那神秘的小块肉，"老鼠肉"。脊骨他总是叫人送给小艾登（Iden junior），小艾登是个爱吃脊骨的人——十足的荷马式食客——为了回礼，小艾登就从他心爱的褐苹果树上摘最好的苹果送去给他做酱。这大概是父子之间仅剩的一点温情了。
+老格兰弗·艾登打算吃猪肉，也确实七天里有六天都吃，当然不是顿顿吃烤猪肉；有时吃煮猪肉；有时他自己在大烤箱里烤。偶尔也换换花样，吃些别的猪肉——我跟你说，乡下的好猪肉——比如肋排、里脊、肩胛骨，还有那神秘的小块肉，“老鼠肉”。脊骨他总是叫人送给小艾登（Iden junior），小艾登是个爱吃脊骨的人——十足的荷马式食客——为了回礼，小艾登就从他心爱的褐苹果树上摘最好的苹果送去给他做酱。这大概是父子之间仅剩的一点温情了。
 
 ===Original===
 The pig-meat used to be delicious in the old house at home, before we all went astray along the different paths of life; fresh from the pigs fed and killed on the premises, nutty, and juicy to the palate. Much of it is best done on a gridiron—here's heresy! A gridiron is flat blasphemy to the modern school of scientific cookery. Scientific fiddlestick! Nothing like a gridiron to set your lips watering.
@@ -1999,7 +1997,7 @@ Grandfather Iden ate pig in every shape and form, that is, he mumbled the juice 
 ===Chinese===
 在老家那座老宅子里，我们还没各自走上人生歧路之前，猪肉可是美味的；都是用自养自宰的猪做的，有坚果的香气，吃在嘴里汁水丰盈。很多部位最好在烤架上做——这可是异端之说！在现代科学烹饪学派眼里，用烤架简直是亵渎。科学个鬼！没有什么比烤架更让人流口水的了。
 
-可那"老鼠肉"——到底是什么"老鼠肉"？伦敦的屠夫们答不上来。那是一道美味的尖儿。我猜猪身上还是有的；只是伦敦人太无知了。
+可那“老鼠肉”——到底是什么“老鼠肉”？伦敦的屠夫们答不上来。那是一道美味的尖儿。我猜猪身上还是有的；只是伦敦人太无知了。
 
 老格兰弗·艾登把猪肉各种花样都吃遍了，也就是说，他把汁水咂干净，从没闹过消化不良。
 
@@ -2015,7 +2013,7 @@ Amaryllis hesitated at the thought of the pork, for he often had it underdone, s
 ===Chinese===
 他这辈子每天早上五点就起床，和他的面包师傅一起在大烤箱旁边转悠。夏天如果天好，六点钟他就出门去松林散步——那是伍尔霍顿的散步胜地。
 
-"你要是想好起来，"老巴特勒（Butler）大夫过去常说，"你就趁着早上空气还没被人家呼来吸去之前，出去走走。"
+“你要是想好起来，”老巴特勒（Butler）大夫过去常说，“你就趁着早上空气还没被人家呼来吸去之前，出去走走。”
 
 空气被呼来吸去——被人群反复吸入吐出之前，还保留着清晨的甘甜，就像刚从泉眼里出来的水；在粗犷、暴躁、凭经验办事的老巴特勒看来，那才是它有价值的时候。信我的，这话也有几分道理。
 
@@ -2033,7 +2031,7 @@ People, you see, took pains to get him feathers and anything he fancied, on acco
 
 这个九旬的激进托利党老家伙，为了男孩子们能在林子里给他找到最早的一朵报春花，肯出一先令。有人给他弄来一根孔雀翎，是从比肯斯菲尔德（Beaconsfield）心爱的孔雀身上掉下来的——一根真正的比肯斯菲尔德孔雀翎——他把它插在一座华丽的羽毛屏风正中，那屏风花了他二十几尼。屏风搁在楼上大客厅里，旁边是一扇凸窗，能俯瞰集市。
 
-你看，人们费尽心思给他弄羽毛和他喜欢的任何东西，都是因为床底下铁皮箱子里那两万把铲形几尼。
+你看，人们费尽心思给他弄羽毛和他喜欢的任何东西，都是因为床底下铁皮箱子里那两万枚铲形几尼。
 
 ===Original===
 His daughters, elderly, uninteresting married folk, begged him not to keep a peacock's feather in the house—it would certainly bring misfortune. The superstition was so firmly rooted in their minds that they actually argued with him—*argued* with Grandfather Iden!—pointing out to him the fearful risk he was running. He puffed and coughed, and grew red in the face—the great grey hat shook and tottered with anger; not for all the Powers of Darkness would he have given up that feather.
@@ -2101,7 +2099,7 @@ Amaryllis was the only Miss Iden, and the heiress, through her father, of the Sp
 
 阿玛丽莉斯是唯一的艾登小姐，也是铲形几尼老爷通过她父亲传下来的继承人。她竭力让他们感觉到她知道这一点、也感受得到这一点；她是艾登家的艾登。她那张骄傲的脸——生来就很骄傲——微微沉了下来，对那一帮面目模糊的敌人愈发鄙夷，充满了彻头彻尾的蔑视与厌恶。
 
-## XIII
+## XIII / 第十三章
 
 ===Original===
 To one, as it were, in the gallery, it was a delight to see her; her sweet cheeks, fresh as the dawn, reddening with suppressed indignation; her young brow bent; her eyes cast down—don't you think for a moment she would deign to look at them—pride in her heart, and resolute determination to fight for her dear father and mother.
@@ -2113,7 +2111,7 @@ To one, as it were, in the gallery, it was a delight to see her; her sweet cheek
 But she felt as she sat so unconcerned that there was a crack in her boot unmended, and it seemed as if everyone could see it though under the solid table. She had not had a really sound pair of boots for many, many months; they could not afford her a new pair at home, and the stupid shoemaker, "Established 1697," was such a time repairing her others.
 
 ===Chinese===
-但她安坐时感到自己靴子上有一道裂口还没补上，尽管被厚实的桌子挡着，似乎每个人都看得见。她已经好多好多个月没有穿过一双真正完好的靴子了；家里给她买不起新的，那个"创立于1697年"的笨鞋匠修她另一双靴子修了那么久。
+但她安坐时感到自己靴子上有一道裂口还没补上，尽管被厚实的桌子挡着，似乎每个人都看得见。她已经好多好多个月没有穿过一双真正完好的靴子了；家里给她买不起新的，那个“创立于1697年”的笨鞋匠修她另一双靴子修了那么久。
 
 ===Original===
 She would not look at them, but she knew that they were all dressed better than she was; there were some of them very poor, and very vulgar, too, but they were all dressed better than her, and without a doubt had sound boots on their feet.
@@ -2143,7 +2141,7 @@ But as time went on, and the dinner was nearly over—she had scarcely eaten any
 The Flamma blood would have liked to have swept the whole company over a precipice into the Red Sea as the herd of swine in old time. It was either the Red Sea or somewhere; geography is of no consequence.
 
 ===Chinese===
-弗拉玛的血液恨不得把在座所有人扫下悬崖坠入红海，就像古时候那群猪一样。要么是红海，要么是别的什么地方；地理无关紧要。
+弗拉玛的血液恨不得把在座所有人扫下悬崖坠入红海，就像古时候那群猪一样。要么是红海，要么是别的什么地方；地理无关紧要——正所谓“西班牙是座岛，就在摩洛哥近旁，埃及与丹吉尔之间”。
 
 ===Original===
 The Flamma blood would have liked to have seen them all poisoned and dying on their seats.
@@ -2161,7 +2159,7 @@ The Flamma blood would have been glad to stick a knife into each of them—only 
 And for once Amaryllis did not check it, and did not say to herself, "I *will* not be a Flamma."
 
 ===Chinese===
-这一次阿玛丽莉斯没有克制自己，没有对自己说"我*绝不*做弗拉玛家的人"。
+这一次阿玛丽莉斯没有克制自己，没有对自己说“我*绝不*做弗拉玛家的人”。
 
 ===Original===
 Towards the end of the tedious banquet the word was passed round that everyone was to sit still, as Grandfather Iden was coming to look at his descendants.
@@ -2173,13 +2171,13 @@ Towards the end of the tedious banquet the word was passed round that everyone w
 There was not the least fear of any of them stirring, for they well knew his custom—to walk round, and speak a few words to everyone in turn, and to put a new golden sovereign into their hands. Thirty-two sovereigns it was in all—one for each—but the thirty-third was always a spade-guinea, which was presented to the individual who had best pleased him during the year.
 
 ===Chinese===
-根本不用担心有人会动，因为他们对他的习惯了如指掌——他会绕着走一圈，依次跟每个人说几句话，然后往他们手里放一枚崭新的金索维林。总共三十二枚索维林，每人一枚，但第三十三枚总是一枚铲形基尼（spade-guinea），奖给那一年最令他满意的那个人。
+根本不用担心有人会动，因为他们对他的习惯了如指掌——他会绕着走一圈，依次跟每个人说几句话，然后往他们手里放一枚崭新的金索维林。总共三十二枚索维林，每人一枚，但第三十三枚总是一枚铲形几尼（spade-guinea），奖给那一年最令他满意的那个人。
 
 ===Original===
 A genial sort of custom, no doubt, but fancy the emulation and the heartburning over the spade-guinea! For the fortunate winner usually considered himself the nearest to the Will.
 
 ===Chinese===
-这习俗确实称得上和蔼可亲，但你且想想为了那枚铲形基尼而生出的竞争和嫉恨吧！因为幸运的赢家通常自以为最接近遗嘱的受益人选。
+这习俗确实称得上和蔼可亲，但你且想想为了那枚铲形几尼而生出的竞争和嫉恨吧！因为幸运的赢家通常自以为最接近遗嘱的受益人选。
 
 ===Original===
 Amaryllis' cheeks began to burn at the thought that she should have to take his horrible money. A hideous old monster he was to her at that moment—not that he had done anything to her personally—but he left her dear father to be worried out of his life by petty tradesmen, and her dear mother to go without a pair of decent boots, while he made this pompous distribution among these wretches. The hideous old monster!
@@ -2251,19 +2249,19 @@ The crowd of relations were in doubt as to whether they should rejoice, whether 
 The Flamma blood was up too much in Amaryllis for her to feel pity for him as she would have done in any other mood; she hated him all the more; he was rich, the five-shilling fare was nothing to him, he could hire a fly from the "Lamb Inn," and drive over and make friends with her father in half an hour. Groaning there—the hideous old monster! and her mother without a decent pair of boots.
 
 ===Chinese===
-阿玛丽莉斯的弗拉玛血性此刻太强烈了，她无法像在其他情绪下那样怜悯他；她反而更加憎恨他；他那么有钱，五先令的宴席费对他不算什么，他完全可以从"羔羊旅馆"（Lamb Inn）雇辆马车，半小时内就过来和她父亲言归于好。却坐在那里呻吟——这个可怕的老怪物！而她的母亲连一双体面的靴子都没有。
+阿玛丽莉斯的弗拉玛血性此刻太强烈了，她无法像在其他情绪下那样怜悯他；她反而更加憎恨他；他那么有钱，五先令的车费对他不算什么，他完全可以从“羔羊旅馆”（Lamb Inn）雇辆马车，半小时内就过来和她父亲言归于好。却坐在那里呻吟——这个可怕的老怪物！而她的母亲连一双体面的靴子都没有。
 
 ===Original===
 In a moment or two Grandfather Iden recovered himself, and continued the distribution, and by-and-by Amaryllis felt him approach her chair. She did not even turn to look at him, so he took her hand, and placed two coins in it, saying in his most gracious way that the sovereign was for her father, and the guinea—the spade-guinea—for herself. She muttered something—she knew not what—she could but just restrain herself from throwing the money on the floor.
 
 ===Chinese===
-片刻之后，艾登爷爷缓过神来，继续分发礼物。不久，阿玛丽莉斯感到他走近了她的椅子。她甚至没有转头看他，于是他拉起她的手，往里面放了两枚硬币，用最亲切的口吻说，索维林是给她父亲的，而基尼——那枚铲形基尼——是给她的。她喃喃说了些什么——自己也不知道说了什么——只是勉强克制住没把钱扔到地上。
+片刻之后，艾登爷爷缓过神来，继续分发礼物。不久，阿玛丽莉斯感到他走近了她的椅子。她甚至没有转头看他，于是他拉起她的手，往里面放了两枚硬币，用最亲切的口吻说，索维林是给她父亲的，而几尼——那枚铲形几尼——是给她的。她喃喃说了些什么——自己也不知道说了什么——只是勉强克制住没把钱扔到地上。
 
 ===Original===
 It was known in a moment that Amaryllis had the guinea. Conceive the horror, the hatred, the dread of the crowd of sycophants! That the Heiress Apparent should be the favourite!
 
 ===Chinese===
-消息立刻传开了：阿玛丽莉斯拿到了基尼。想想那群谄媚之徒的惊恐、憎恨和惶惧吧！法定继承人竟然是最受宠的那一个！
+消息立刻传开了：阿玛丽莉斯拿到了几尼。想想那群谄媚之徒的惊恐、憎恨和惶惧吧！法定继承人竟然是最受宠的那一个！
 
 ===Original===
 Yet more. Half-an-hour later, just after they had all got upstairs into the great drawing-room, and some were officiously and reverently admiring the peacock-feather in the screen, and some looking out of the bow window at the fair, there came a message for Amaryllis to put on her hat and go for a walk with her grandfather.
@@ -2281,43 +2279,43 @@ There was not one among all the crowd in the drawing-room who had ever been invi
 Three days ago at home, if anyone had told Amaryllis that she would be singled out in this way, first to receive the Iden medal—the spade-guinea stamp of approval—and then, above all things, to be honoured by walking out with this "almighty" grandfather, how delighted she would have been at the thought of the triumph!
 
 ===Chinese===
-三天前在家里，若有人告诉阿玛丽莉斯她会被这样特别对待——先获颁艾登勋章，也就是那枚铲形基尼的认可印记，然后最重要的是，被荣幸地邀请与这位"万能"的祖父一同散步，想到这份荣耀她该有多么欣喜若狂！
+三天前在家里，若有人告诉阿玛丽莉斯她会被这样特别对待——先获颁艾登勋章，也就是那枚铲形几尼的认可印记，然后最重要的是，被荣幸地邀请与这位“万能”的祖父一同散步，想到这份荣耀她该有多么欣喜若狂！
 
 ===Original===
 But now it was just the reverse. Triumph over these people—pah! a triumph over rats and flies or some such creatures. She actually felt lowered in her own esteem by being noticed at all among them. Honoured by this old horror—she revolted at it. *He* honour her with his approval—she hated him.
 
 ===Chinese===
-但现在恰恰相反。对这些人的胜利——呸！不过是战胜老鼠苍蝇之类的东西罢了。被他们注意到反而让她觉得自尊受损。被这个老怪物"荣幸"地看待——她对此深感厌恶。*他*用他的认可来"荣幸"她——她恨他。
+但现在恰恰相反。对这些人的胜利——呸！不过是战胜老鼠苍蝇之类的东西罢了。被他们注意到反而让她觉得自尊受损。被这个老怪物“荣幸”地看待——她对此深感厌恶。*他*用他的认可来“荣幸”她——她恨他。
 
 ===Original===
 The other day a travelling piano was wheeled through Coombe and set up a tune in that lonesome spot. Though it was but a mechanical piece of music, with the cogs as it were of the mechanism well marked by the thump, thump, it seemed to cheer the place—till she went out to the gate to look at the Italian woman who danced about while the grinding was done, and saw that she had a sound pair of boots on. That very morning her mother in crossing the road had set the Flamma rheumatism shooting in her bones, for the dampness of the mud came through the crack in her boot.
 
 ===Chinese===
-前几天，一架旅行钢琴被推过库姆（Coombe），在那荒凉的地方奏起了一曲。虽然不过是机械演奏，齿轮转动时发出的咚咚声清晰可辨，却似乎给那地方添了几分生气——直到她出门去大门边看那个在磨坊边跳舞的意大利女人，发现她脚上穿着一双完好的靴子。就在那天早上，她母亲过马路时，靴子裂缝让湿泥渗了进去，引发了弗拉玛家族的风湿老毛病，痛入骨髓。
+前几天，一架旅行钢琴被推过库姆（Coombe），在那荒凉的地方奏起了一曲。虽然不过是机械演奏，齿轮转动时发出的咚咚声清晰可辨，却似乎给那地方添了几分生气——直到她出门去大门边看那个在一旁摇着琴时便跳舞的意大利女人，发现她脚上穿着一双完好的靴子。就在那天早上，她母亲过马路时，靴子裂缝让湿泥渗了进去，引发了弗拉玛家族的风湿老毛病，痛入骨髓。
 
 ===Original===
 This miserable old Iden Pacha thought to honour her while he let her mother walk about with her stocking on the wet ground!
 
 ===Chinese===
-这个可恶的老艾登帕夏竟想用他的"荣幸"来抬举她，却任由她母亲穿着湿透的袜子在泥地上走路！
+这个可恶的老艾登帕夏竟想用他的“荣幸”来抬举她，却任由她母亲穿着湿透的袜子在泥地上走路！
 
 ===Original===
 The Flamma blood was up in her veins—what did she care for guineas!
 
 ===Chinese===
-弗拉玛的血液在她血管里沸腾——她才不在乎什么基尼！
+弗拉玛的血液在她血管里沸腾——她才不在乎什么几尼！
 
 ===Original===
 As she was putting her hat on in the bedroom before the glass she looked round to see that no one was watching, and then stooped down and put the spade-guinea in the dust of the floor under the dressing-table. She would have none of his hateful money. The sovereign she took care of because it was for her father, and he might buy something useful with it; he wanted a few shillings badly enough.
 
 ===Chinese===
-她在卧室镜子前戴帽子时，环顾四周确认没人注意，然后弯下腰把铲形基尼塞到梳妆台下的地板灰尘里。她才不要他那可恶的钱。索维林她收好了，因为那是给父亲的，他可以用它买些有用的东西；他正缺几先令呢。
+她在卧室镜子前戴帽子时，环顾四周确认没人注意，然后弯下腰把铲形几尼塞到梳妆台下的地板灰尘里。她才不要他那可恶的钱。索维林她收好了，因为那是给父亲的，他可以用它买些有用的东西；他正缺几先令呢。
 
 ===Original===
 So the spade-guinea remained in the dust of the floor for a week or two, till it pleased the housemaid to move the dressing-table to brush away the accumulation, when she found the shining one in the fluff. Being over thirty, she held her tongue, the guinea henceforward travelled down the stream of Time fast enough though silently, but she took the first opportunity of examining the iron box under the Pacha's bed, thinking perhaps there might be a chink in it. And it was curious how for some time afterwards a fit of extraordinary industry prevailed in the house; there was not a table, a chair, or any piece of furniture that was not chivvied about under pretence of polishing. She actually had a day's holiday and a cast-off gown given to her as a reward for her labours.
 
 ===Chinese===
-铲形基尼就这样在地板灰尘里待了一两个星期，直到女仆心血来潮挪开梳妆台清扫积灰，在毛絮中发现了那枚闪闪发亮的基尼。她年过三十，所以守口如瓶，基尼从此在时间的河流中静静流淌，但一有机会她就去检查帕夏床底下的铁盒子，想看看有没有缝隙可趁。说来也怪，此后很长一段时间里，家里突然掀起了一股异常勤快的风气；没有一张桌子、一把椅子或任何一件家具不是以打磨为借口被挪来挪去的。她甚至得到了一天假期和一件旧裙子作为对她辛劳的奖赏。
+铲形几尼就这样在地板灰尘里待了一两个星期，直到女仆心血来潮挪开梳妆台清扫积灰，在毛絮中发现了那枚闪闪发亮的几尼。她年过三十，所以守口如瓶，几尼从此在时间的河流中静静流淌，但一有机会她就去检查帕夏床底下的铁盒子，想看看有没有缝隙可趁。说来也怪，此后很长一段时间里，家里突然掀起了一股异常勤快的风气；没有一张桌子、一把椅子或任何一件家具不是以打磨为借口被挪来挪去的。她甚至得到了一天假期和一件旧裙子作为对她辛劳的奖赏。
 
 ## XIV / 第十四章
 
@@ -2343,13 +2341,13 @@ The world gets on with very little amusement somehow. Here were two or three tho
 Rows of booths for the display of "fairings," gingerbread, nuts, cakes, brandy-balls, and sugarplums stood in the gutter each side.
 
 ===Chinese===
-街道两侧的排水沟旁，一排排摊位陈列着"集市糕点"、姜饼、坚果、蛋糕、白兰地糖球和蜜饯糖果。
+街道两侧的排水沟旁，一排排摊位陈列着“集市糕点”、姜饼、坚果、蛋糕、白兰地糖球和蜜饯糖果。
 
 ===Original===
 The "fairings" were sweet biscuits—they have been made every fair this hundred years.
 
 ===Chinese===
-所谓"集市糕点"，不过是甜饼干——一百年来每场集市都在做，从未变过。
+所谓“集市糕点”，不过是甜饼干——一百年来每场集市都在做，从未变过。
 
 ===Original===
 The nuts were dry and hard, just as Spanish nuts always are. The gingerbread was moulded in the same old shapes of clumsy horses outlined with gilt.
@@ -2361,7 +2359,7 @@ The nuts were dry and hard, just as Spanish nuts always are. The gingerbread was
 There was the same old trumpeting and tootling, tom-tomming, and roaring of showmen's voices. The same old roundabouts, only now they were driven by steam, and short, quick whistles announced that the whirligig caravan was travelling round the world. The fat woman, the strong man, the smashers tapping the "claret," the "Pelican of the Wilderness," that mystic and melancholy bird, the rifle galleries, the popping for nuts—behold these are they our fathers have seen.
 
 ===Chinese===
-同样的老把戏照旧上演：喇叭呜呜、唢呐嘟嘟、咚咚鼓响、叫卖声此起彼伏。旋转木马还是老样子，只不过如今用蒸汽驱动，短促尖利的汽笛宣告着旋转花车正环游世界。胖女人、大力士、敲"红牌"的击球手、"荒野鹈鹕"——那只神秘而忧伤的鸟——射击场、打坚果——瞧吧，这些都是父辈们见过的。
+同样的老把戏照旧上演：喇叭呜呜、唢呐嘟嘟、咚咚鼓响、叫卖声此起彼伏。旋转木马还是老样子，只不过如今用蒸汽驱动，短促尖利的汽笛宣告着旋转花车正环游世界。胖女人、大力士、砸场子打出“血”（claret）来的汉子、“荒野鹈鹕”——那只神秘而忧伤的鸟——射击场、打坚果——瞧吧，这些都是父辈们见过的。
 
 ===Original===
 There is nothing new under the sun—not even at Epsom. The first time I saw the wonderful crowd of the Derby Day—perhaps the largest crowd in the world—I could scarcely believe my eyes, for I found on passing through it that the hundreds of thousands of people there had nothing more to amuse them than they would have found at an ordinary country fair. Swings, roundabouts, cockshies at coconuts, rootletum, tootletum, and beer. That was all. No new amusement whatsoever: a very humdrum sort of world, my masters!
@@ -2385,7 +2383,7 @@ Xerxes offered a reward to anyone who could invent him a fresh pleasure—the mu
 However, at Woolhorton nobody but the very rawest and crudest folk cared for the shows, all they did care was to alternately stand stock still and then shove. First they shoved as far as the "Lion" and had some beer, then they shoved back to the "Lamb" and had some beer, then they stood stock still in the street and blocked those who were shoving. Several thousand people were thus happily occupied, and the Lion and the Lamb laid down together peacefully that day.
 
 ===Chinese===
-然而在伍尔霍顿（Woolhorton），除了那些最粗鄙、最没见过世面的乡下人，没人对这些表演感兴趣，他们在意的不过是先呆站着，再推搡一阵。先是一路挤到"狮子酒馆"喝上几杯，然后又挤回"羔羊酒馆"再喝几杯，接着又在街上站定不动，挡住了还在挤的人。几千人就这样乐此不疲地消磨着时光，那一天"狮子"和"羔羊"倒是和平共处了。
+然而在伍尔霍顿（Woolhorton），除了那些最粗鄙、最没见过世面的乡下人，没人对这些表演感兴趣，他们在意的不过是先呆站着，再推搡一阵。先是一路挤到“狮子酒馆”喝上几杯，然后又挤回“羔羊酒馆”再喝几杯，接着又在街上站定不动，挡住了还在挤的人。几千人就这样乐此不疲地消磨着时光，那一天“狮子”和“羔羊”倒是和平共处了。
 
 ===Original===
 Amaryllis and old Iden had in like manner to shove, for there was no other way to get through, no one thought of moving, or giving any passage, if you wanted to progress you must shoulder them aside. As Grandfather Iden could not shove very hard they were frequently compelled to wait till the groups opened, and thus it happened that Amaryllis found herself once face to face with Jack Duck.
@@ -2397,13 +2395,13 @@ Amaryllis and old Iden had in like manner to shove, for there was no other way t
 He kind of sniggered in a foolish way at Amaryllis, and touched his hat to Iden. "You ain't a been over to Coombe lately, Mr. Iden," he said.
 
 ===Chinese===
-他冲着阿玛丽莉斯傻笑了一下，又朝艾登碰了碰帽檐。"您有阵子没去库姆（Coombe）了吧，艾登先生。"他说。
+他冲着阿玛丽莉斯傻笑了一下，又朝艾登碰了碰帽檐。“您有阵子没去库姆（Coombe）了吧，艾登先生。”他说。
 
 ===Original===
 "No," replied the old man sharply, and went on.
 
 ===Chinese===
-"没有。"老头子硬邦邦地答了一声，继续往前走。
+“没有。”老头子硬邦邦地答了一声，继续往前走。
 
 ===Original===
 Jack could hardly have struck a note more discordant to Amaryllis. The father had not been to visit his son for more than a year—she did not want unpleasant memories stirred up.
@@ -2421,13 +2419,13 @@ Again in another group a sturdy labourer touched his hat and asked her if her fa
 Amaryllis, though put out, stayed to speak kindly to him, for she knew he was always in difficulties. Bill Nye was that contradiction a strong man without work. He wanted to engage for mowing. Bill Nye was a mower at Coombe, and his father, Bill Nye, before him, many a long year before he was discovered in California.
 
 ===Chinese===
-阿玛丽莉斯虽然心里不痛快，还是停下脚步和颜悦色地跟他说话，因为她知道他一直日子不好过。比尔·奈（Bill Nye）是个矛盾的人——身强力壮却找不到活儿干。他想找个割草的差事。比尔·奈在库姆是割草的好手，他父亲也叫比尔·奈，在他之前干了很多很多年，直到被发现去了加利福尼亚。
+阿玛丽莉斯虽然心里不痛快，还是停下脚步和颜悦色地跟他说话，因为她知道他一直日子不好过。比尔·奈（Bill Nye）是个矛盾的人——身强力壮却找不到活儿干。他想找个割草的差事。比尔·奈在库姆是割草的好手，他父亲也叫比尔·奈，在他之前干了许许多多年，早在“比尔·奈”在加利福尼亚扬名之前很久便是如此。
 
 ===Original===
 When she overtook Iden he was struggling to pass the stream of the Orinoco, which set strongly at that moment out of the "Lamb" towards the "Lion." Strong men pushed out from the "Lamb" archway like a river into the sea, thrusting their way into the general crowd, and this mighty current cast back the tottering figure of old Iden as the swollen Orinoco swung the crank old Spanish caravels that tried to breast it.
 
 ===Chinese===
-等她追上艾登时，他正挣扎着要渡过奥里诺科河（Orinoco）般的急流——此刻"羔羊酒馆"那边的人正大股大股地涌向"狮子酒馆"。壮汉们从"羔羊酒馆"的拱门里冲出来，如同河流奔入大海，涌入一般的人潮，这股强大的洪流把老艾登摇摇晃晃的身子推了回来，就像涨水的奥里诺科河摇晃着那些试图逆流而上的破旧西班牙帆船一样。
+等她追上艾登时，他正挣扎着要渡过奥里诺科河（Orinoco）般的急流——此刻“羔羊酒馆”那边的人正大股大股地涌向“狮子酒馆”。壮汉们从“羔羊酒馆”的拱门里冲出来，如同河流奔入大海，涌入一般的人潮，这股强大的洪流把老艾登摇摇晃晃的身子推了回来，就像涨水的奥里诺科河摇晃着那些试图逆流而上的破旧西班牙帆船一样。
 
 ===Original===
 It was as much as Amaryllis and he together could do to hold their ground at the edge of the current. While they were thus battling she chanced to look up.
@@ -2439,7 +2437,7 @@ It was as much as Amaryllis and he together could do to hold their ground at the
 A large window was open over the archway, and at this window a fellow was staring down at her. He stood in his shirtsleeves with a billiard-cue in his hand waiting his turn to play. It was the same young fellow, gentleman if you like, whose pale face had so displeased her that morning as he rode under when she watched the folk go by to fair. He was certainly the most advanced in civilization of all who had passed Plum Corner, and yet there was something in that pale and rather delicate face which was not in the coarse lineaments of the "varmers" and "drauvers" and "pig-dealers" who had gone by under the wall. Something that insulted her.
 
 ===Chinese===
-拱门上方开着一扇大窗户，窗口有个家伙正居高临下地盯着她看。他只穿了件衬衫，手里攥着一根台球杆，等着轮到自己上场。正是那天早上她看着赶集的人群经过梅子角（Plum Corner）时骑马而过的那个面色苍白的年轻人——你大可以叫他绅士。他无疑是所有经过梅子角的人中最文明的一个，但那苍白而略显精致的脸庞上，有种东西是那些从墙下经过的"庄稼汉"、"赶车人"和"猪贩子"粗犷的五官里所没有的。那是一种冒犯她的东西。
+拱门上方开着一扇大窗户，窗口有个家伙正居高临下地盯着她看。他只穿了件衬衫，手里攥着一根台球杆，等着轮到自己上场。正是那天早上她看着赶集的人群经过梅子角（Plum Corner）时骑马而过的那个面色苍白的年轻人——你大可以叫他绅士。他无疑是所有经过梅子角的人中最文明的一个，但那苍白而略显精致的脸庞上，有种东西是那些从墙下经过的“庄稼汉”、“赶车人”和“猪贩子”粗犷的五官里所没有的。那是一种冒犯她的东西。
 
 ===Original===
 The face at the window was appraising her.
@@ -2463,13 +2461,13 @@ At the back of his thought lay not the high esteem of the poet-thinker for beaut
 The cynicism that deliberately reckons up things a Shakespeare would admire at their lowest possible sale value. A slow whiff of smoke from a corner of the sneering mouth, an air of intense knowingness, as much as to say, "You may depend upon me—I've been behind the scenes. All this is got up, you know; stage effect in front, pasteboard at the rear; nothing in it."
 
 ===Chinese===
-那种故意把莎士比亚都会赞叹的事物贬到最低贱的出售价格的犬儒主义。嘲笑的嘴角慢悠悠地吐出一口烟，一脸故作高深的模样，仿佛在说："你可以信我——我可是后台的人。这一切都是摆出来的，懂吗？前面是舞台效果，后面全是纸板——没什么真东西。"
+那种故意把莎士比亚都会赞叹的事物贬到最低贱的出售价格的犬儒主义。嘲笑的嘴角慢悠悠地吐出一口烟，一脸故作高深的模样，仿佛在说：“你可以信我——我可是后台的人。这一切都是摆出来的，懂吗？前面是舞台效果，后面全是纸板——没什么真东西。”
 
 ===Original===
 In the sensuality of Nero there may still be found some trace of a higher nature; "What an artist the world has lost!" he exclaimed, dying.
 
 ===Chinese===
-尼禄（Nero）的纵欲之中，尚且能寻到几分高贵天性的遗迹；临终时他还感叹道："这世界失去了一位多伟大的艺术家啊！"
+尼禄（Nero）的纵欲之中，尚且能寻到几分高贵天性的遗迹；临终时他还感叹道：“这世界失去了一位多伟大的艺术家啊！”
 
 ===Original===
 The empress Theodora craved for the applause of the theatre to which she exposed her beauty.
@@ -2499,7 +2497,7 @@ Amaryllis did not understand the meaning of his glance, but she felt that it was
 By this time, as Ned Marks did not answer, his companions had come to the window to discover what he was staring at. "Oho!" they laughed. "It's Miss Iden. Twenty thousand guineas in the iron box!"
 
 ===Chinese===
-内德·马克斯没有应答，他的同伴们此时都凑到窗前来看他到底在看什么。"嗬！"他们哄笑起来，"是艾登小姐。铁箱子里装着两万几尼（guineas）呢！"
+内德·马克斯没有应答，他的同伴们此时都凑到窗前来看他到底在看什么。“嗬！”他们哄笑起来，“是艾登小姐。铁箱子里装着两万几尼（guineas）呢！”
 
 ===Original===
 Iden's great white hat, which always seemed to sit loosely on his head, was knocked aside by the elbow of a burly butcher struggling in the throng; Amaryllis replaced it upright, and leading him this way, and pushing him that, got at last to the opposite pavement, and so behind the row of booths, between them and the houses where there was less crush. Taking care of him, she forgot to look to her feet and stepped in the gutter where there was a puddle. The cold water came through the crack in her boot.
@@ -2603,7 +2601,7 @@ The Pamments were very exclusive people, exceptionally exclusive even for high c
 
 ===Chinese===
 艾登爷爷此刻正处于他一生荣耀的顶峰。整个伍尔霍顿镇（Woolhorton），没有第二个人能像他此刻这般行事。
-帕门特一家是极其排外的人，即便对于上层托利党来说也算格外排外。他们的花园、草坪和地界，被高墙严严实实地围了起来，那墙比街面下方那些老式房屋还要高。谁也不敢透过那巍峨大门的缝隙窥探一眼。他们身上笼罩着"神圣光环"——那是全能的大地主头上的光晕。谁也不敢跟帕门特家的人说话。他们在镇上不认任何人，连律师都不认，连修道院教堂的牧师也不认；那是因为礼拜仪式上的分歧。
+帕门特一家是极其排外的人，即便对于上层托利党来说也算格外排外。他们的花园、草坪和地界，被高墙严严实实地围了起来，那墙比街面下方那些老式房屋还要高。谁也不敢透过那巍峨大门的缝隙窥探一眼。他们身上笼罩着“神圣光环”——那是全能的大地主头上的光晕。谁也不敢跟帕门特家的人说话。他们在镇上不认任何人，连律师都不认，连修道院教堂的牧师也不认；那是因为礼拜仪式上的分歧。
 
 ===Original===
 It was, indeed, whispered—high treason must always be whispered—that young Pamment, the son and heir, was by no means so exclusive, and had been known to be effusive towards ladies of low birth—and manners.
@@ -2620,7 +2618,7 @@ In that gossipy little town, of course, there were endless surmises as to the wh
 Grandfather Iden alone entered when he listed: he wandered about the lawns, he looked in at the conservatories, he took a bunch of grapes if it pleased him, or a bouquet of flowers; he actually stepped indoors occasionally and sat down on the carved old chairs, or pottered about the picture gallery. He had a private key to the nail-studded door in the wall by the Abbey church, and he looked upon that key very much as if it had been the key of Paradise.
 
 ===Chinese===
-在那个爱嚼舌根的小镇上，关于那把私人钥匙的来龙去脉，自然有无穷无尽的猜测。精明人说——"呵！你瞧好了，他们准是从他那儿捞了什么好处。我估摸着，借了他几块金几尼吧。他们从他那儿捞了好处。那些上等人，全是吸血马蟥。"
+在那个爱嚼舌根的小镇上，关于那把私人钥匙的来龙去脉，自然有无穷无尽的猜测。精明人说——“呵！你瞧好了，他们准是从他那儿捞了什么好处。我估摸着，借了他几块金几尼吧。他们从他那儿捞了好处。那些上等人，全是吸血马蟥。”
 艾登爷爷想什么时候进就什么时候进：他在草坪上闲逛，往温室里张望，高兴了就摘一串葡萄，或掐一束花；他偶尔还真的走进屋里，坐在雕花老椅子上，或者在画廊里东瞧瞧西看看。他有一把钥匙，能打开修道院教堂旁边墙上的那扇钉满铜钉的铁门，他看待那把钥匙的样子，简直像是拿着天堂的钥匙。
 
 ===Original===
@@ -2628,7 +2626,7 @@ When Grandfather Iden stood on the lawn at Pamment House he was the proudest and
 He was a peer at such moments; a grandee—the grandee who can wear his hat or sit down (which is it? it is most important to be accurate) in the presence of his deity, I mean his sovereign; he could actually step on the same sward pressed by the holy toes of the Pamments.
 
 ===Chinese===
-每当艾登爷爷站在帕门特庄园的草坪上，他就是他们讽刺地说的"上帝的造物"中最骄傲、最快活的人。
+每当艾登爷爷站在帕门特庄园的草坪上，他就是他们讽刺地说的“上帝的造物”中最骄傲、最快活的人。
 那些时刻他就是一位勋爵；一位大人物——就是那种在主人面前可以戴着帽子或坐下来（究竟是哪样来着？这可至关重要，必须准确）的大人物，我说的是他的君主；他竟然能踩在帕门特家那双神圣脚趾踩过的同一片草皮上。
 
 ===Original===
@@ -2696,8 +2694,8 @@ A clay pipe in his mouth, a jar of tobacco on another chair beside him, a glass 
 
 ===Chinese===
 然而小拉利身旁有张小茶几，上面的信件、电报、报纸和零散纸片已经溢到了地上。要是哪家公司的办公室里堆着这么多信件，至少得十六个职员才能回完；可这位闲散的年轻贵族自己动手回信，记进流水账，算出总数，然后轧平那个——剩余部分。
-他身上毫无精明的生意人气，连一丝一毫都没有——跟那些认为每天早上走进"办公室"就是人生全部的绅士们截然不同。一个极不精明的小伙子。
-嘴里叼着根陶土烟斗，旁边椅子上放着一罐烟草，一玻璃杯威士忌压在电报上当镇纸。懒散、散漫、"浪荡子"；晚睡、烟草、威士忌、芭蕾舞女——全都写在他那张宽脸膛上，写得一清二楚。总之，一个十九世纪后半叶的年轻"绅士"。
+他身上毫无精明的生意人气，连一丝一毫都没有——跟那些认为每天早上走进“办公室”就是人生全部的绅士们截然不同。一个极不精明的小伙子。
+嘴里叼着根陶土烟斗，旁边椅子上放着一罐烟草，一玻璃杯威士忌压在电报上当镇纸。懒散、散漫、“浪荡子”；晚睡、烟草、威士忌、芭蕾舞女——全都写在他那张宽脸膛上，写得一清二楚。总之，一个十九世纪后半叶的年轻“绅士”。
 
 ===Original===
 Not the slightest sign of "blue blood" anywhere; not even in the cut of his coat, no Brummel-like elegance; hardly a Bond Street coat at all—rough, large, coarse cloth. If he had stood at the door of a shop he would have done very well indeed for a shopkeeper, the sort that drives about in a cart for orders.
@@ -2705,7 +2703,7 @@ Of his character nothing could be learned from his features. His face was broad,
 His neck was *very* thick, treelike; a drover's neck, no refinement or special intelligence indicated there; great power to eat, drink, and sleep—belly energy.
 
 ===Chinese===
-哪儿也看不出丝毫"贵族血统"的痕迹；连他衣服的裁剪都没有布鲁梅尔式的优雅；那件大衣简直算不上邦德街的出品——粗糙、宽大、厚实的布料。要是他站在店铺门口，活脱脱就是一个好掌柜的模样，那种赶着马车到处送订单的掌柜。
+哪儿也看不出丝毫“贵族血统”的痕迹；连他衣服的裁剪都没有布鲁梅尔式的优雅；那件大衣简直算不上邦德街的出品——粗糙、宽大、厚实的布料。要是他站在店铺门口，活脱脱就是一个好掌柜的模样，那种赶着马车到处送订单的掌柜。
 他的性格从五官上完全看不出来。脸庞宽阔，比较扁平，鼻子短而挺拔；尽管纵情享受，他的气色依然很好，带着健康红润的乡土气。脖子粗壮，体态敦实，双手粗大——一个快活、脾气好的样子。
 他的脖子*非常*粗，像树干一样；赶牲口的人才有的脖子，既看不出优雅也看不出什么特别的智慧；吃、喝、睡的本事倒是大得很——纯粹的腹腔精力。
 
@@ -2714,7 +2712,7 @@ But let no one, therefore, suppose that the members of the upper ten thousand ar
 The Pamments were simply Englishmen, and liable to be born big, with broad faces, thick necks, and ultimate livers. It was no disgrace to Raleigh, that jolly neck of his.
 
 ===Chinese===
-不过，可别因此就以为上流社会的人脖子更粗，或者更耽于口腹之欲，或者低于当今的教养水准。挑五百个"贵族血统"的人来，你会发现其中有一定比例的粗脖子；挑五百个再普通不过的平民来，你也能数出完全一样多的粗脖子混在其中。
+不过，可别因此就以为上流社会的人脖子更粗，或者更耽于口腹之欲，或者低于当今的教养水准。挑五百个“贵族血统”的人来，你会发现其中有一定比例的粗脖子；挑五百个再普通不过的平民来，你也能数出完全一样多的粗脖子混在其中。
 帕门特家不过是英国人，天生容易长得高大，宽脸膛、粗脖子、最终还有个大肝脏。拉利那条粗脖子，算不上什么丢人的事。
 
 ===Original===
@@ -2722,14 +2720,14 @@ Unless you are given to aesthetic crockery, or Francesco de Rimini, I think you 
 He got rid of money in a most surprising way, and naturally had nothing to show for it. The wonderful manner in which coin will disappear in London, like water into deep sand, surpasses the mysteries of the skies. It slips, it slides, it glides, it sinks, it flies, it runs out of the pocket. The nimble squirrel is nothing to the way in which a sovereign will leap forth in town.
 
 ===Chinese===
-除非你沉迷于唯美派瓷器，或者弗朗切斯科·德·里米尼（Francesco de Rimini）那种调调，否则我想你大概会挺喜欢他；他就是那种随时能借你猎犬、猎枪、马匹、芭蕾舞女，还有他的信用——哼！——一口答应的家伙。但他是个十足的"浪荡子"；连循规蹈矩的伍尔霍顿镇上都有人悄悄议论。
+除非你沉迷于唯美派瓷器，或者弗朗切斯科·德·里米尼（Francesco de Rimini）那种调调，否则我想你大概会挺喜欢他；他就是那种随时能借你猎犬、猎枪、马匹、芭蕾舞女，还有他的信用——哼！——一口答应的家伙。但他是个十足的“浪荡子”；连循规蹈矩的伍尔霍顿镇上都有人悄悄议论。
 他花钱的方式出奇地大方，自然也就什么也没剩下。金钱在伦敦消失的方式——像水渗入深沙——简直比星空的奥秘还要不可思议。它溜、它滑、它溜走、它沉没、它飞走、它从口袋里跑掉。敏捷的松鼠比起一枚金镑在城里跳出去的速度，简直不值一提。
 
 ===Original===
 Raleigh had a good allowance, often supplemented by soft aunts, yet he frequently walked for lack of a cab fare. *I* can't blame him; I should be just as bad, if fortune favoured me. How delicious now to walk down Regent Street, along Piccadilly, up Bond Street, and so on, in a widening circle, with a thousand pounds in one's pocket, just to spend, all your own, and no need to worry when it was gone. To look in at all the shops and pick up something here and something yonder, to say, "I'll have that picture I admired ten years ago; I'll have a bit of real old oak furniture; I'll go to Paris—" but Paris is not a patch on London. To take a lady—*the* lady—to St. Peter Robinson's, and spread the silks of the earth before her feet, and see the awakening delight in her eyes and the glow on her cheek; to buy a pony for the "kids" and a diamond brooch for the kind, middle-aged matron who befriended you years since in time of financial need; to get a new gun, and inquire about the price of a deer-stalk in Scotland; whetting the road now and then with a sip of Moet—but only one sip, for your liver's sake—just to brighten up the imagination. And so onwards in a widening circle, as sunlit fancy led: could Xerxes, could great Pompey, could Caesar with all his legions, could Lucullus with all his oysters, ever have enjoyed such pleasure as this—just to spend money freely, with a jolly chuckle, in the streets of London? What is Muhammad's Paradise to *that*?
 
 ===Chinese===
-拉利有一份丰厚的零花钱，心软的姑妈们还时常接济，可他却常常因为没有马车费而步行。*我*可不能怪他；要是老天眷顾我，我也会一样。此刻想象一下，口袋里揣着一千镑，沿着摄政街往下走，穿过皮卡迪利，登上邦德街，如此这般，越走圈子越大，只管花钱，全是自己的，花完也不用心疼。逛遍每一家店铺，这儿挑一件那儿拣一样，说一声"我要那幅十年前看中的画；我要一套真正的老橡木家具；我要去巴黎——"不过巴黎可比不上伦敦。带着一位女士——*那位*女士——去彼得·罗宾逊百货（St. Peter Robinson's），把世间最美的丝绸铺在她脚下，看她眼中渐渐绽放的欣喜和脸颊上的红晕；给"小家伙们"买一匹小马驹，给多年前在经济困难时伸出援手的那位善良的中年夫人买一枚钻石胸针；弄一把新枪，打听一下在苏格兰猎鹿的费用；走一段路，抿一口莫伊特香槟（Moet）——只为提提神——好让想象力焕发出来。就这样越走越远，随着阳光般的幻想引领：薛西斯（Xerxes）、伟大的庞培（Pompey）、带着全部军团的凯撒（Caesar）、摆满生蚝的卢库卢斯（Lucullus），他们可曾享受过这样的快乐——在伦敦街头痛痛快快地花钱，带着爽朗的笑声？与这相比，穆罕默德的天堂又算什么？
+拉利有一份丰厚的零花钱，心软的姑妈们还时常接济，可他却常常因为没有马车费而步行。*我*可不能怪他；要是老天眷顾我，我也会一样。此刻想象一下，口袋里揣着一千镑，沿着摄政街往下走，穿过皮卡迪利，登上邦德街，如此这般，越走圈子越大，只管花钱，全是自己的，花完也不用心疼。逛遍每一家店铺，这儿挑一件那儿拣一样，说一声“我要那幅十年前看中的画；我要一套真正的老橡木家具；我要去巴黎——”不过巴黎可比不上伦敦。带着一位女士——*那位*女士——去彼得·罗宾逊百货（St. Peter Robinson's），把世间最美的丝绸铺在她脚下，看她眼中渐渐绽放的欣喜和脸颊上的红晕；给“小家伙们”买一匹小马驹，给多年前在经济困难时伸出援手的那位善良的中年夫人买一枚钻石胸针；弄一把新枪，打听一下在苏格兰猎鹿的费用；走一段路，抿一口酩悦香槟（Moët）——只抿一口，为了肝脏着想——好让想象力焕发出来。就这样越走越远，随着阳光般的幻想引领：薛西斯（Xerxes）、伟大的庞培（Pompey）、带着全部军团的凯撒（Caesar）、摆满生蚝的卢库卢斯（Lucullus），他们可曾享受过这样的快乐——在伦敦街头痛痛快快地花钱，带着爽朗的笑声？与这相比，穆罕默德的天堂又算什么？
 
 ===Original===
 The exquisite delight of utterly abandoned extravagance, no counting—anathemas on counting and calculation! If life be not a dream, what is the use of living?
@@ -2744,7 +2742,7 @@ Besides, there's no entertainment in the world like the streets of London on a s
 It is well worth a ten-pound note any day in May; fifty pounds sometimes at 1 p.m., merely to look on, I mean, it is worth it; but you can see this living show for nothing. Let the grandees go to the opera; for me, the streets.
 
 ===Chinese===
-再说了，世间没有什么娱乐比得上阳光下或煤气灯下的伦敦街头。店铺、马车、行人、生活里零零碎碎的片段、人们的来来往往、生活的"碎片"、瞥见的幽暗角落、衣裙、女人；天哪，我们说到哪儿去了？无论如何，事实就是：对于有眼光的人来说，世界上最好的娱乐就是在伦敦街头闲逛。剧院、音乐会、降神会、阿尔伯特音乐厅、博物馆、画廊，不过都是些刻板规矩的表演；多数时候沉闷无聊，能去皮卡迪利闲逛的人，谁还有心思再去看那些玩意儿？
+再说了，世间没有什么娱乐比得上阳光下或煤气灯下的伦敦街头。店铺、马车、行人、生活里零零碎碎的片段、人们的来来往往、生活的“碎片”、瞥见的幽暗角落、衣裙、女人；天哪，我们说到哪儿去了？无论如何，事实就是：对于有眼光的人来说，世界上最好的娱乐就是在伦敦街头闲逛。剧院、音乐会、降神会、阿尔伯特音乐厅、博物馆、画廊，不过都是些刻板规矩的表演；多数时候沉闷无聊，能去皮卡迪利闲逛的人，谁还有心思再去看那些玩意儿？
 五月份任何一天都值一张十镑钞票；有时候下午一点钟值五十镑，我是说光看看就值；可你花一个子儿不花就能看到这场活生生的表演。让那些大人物去听歌剧吧；对于我，街头就够了。
 
 ===Original===
@@ -2764,8 +2762,8 @@ Raleigh puffed his clay pipe, sipped, and puffed again. Freddie boomed away on t
 Though stout and short of breath, Raleigh was strong in the arm, he was "up," and he hit hard. The fellow's face was a "picture," coloured in cardinal. Such an opportunity does not occur twice in a lifetime; Raleigh's genius seized the opportunity, and he became great. Actium was a trifle to it.
 
 ===Chinese===
-拉利叼着陶土烟斗吞云吐雾，抿一口酒，又吸一口。弗雷迪在沙发上鼾声如雷。帕门特一家人都在伦敦；拉利和弗雷迪是这样到这儿来的：一天夜里，干草市场街（Haymarket）一家豪华酒吧里出了乱子。那些"清场人"开始粗野地胡闹，混战之中，拉利大显身手。人群推推搡搡，他碰巧被挤到一个有利位置，狠狠地教训了其中一个彪形大汉。
-拉利虽然粗壮又气短，但胳膊有劲，他"站了起来"，下手很重。那家伙的脸成了一幅"画"，染成了枢机主教红。这样的机会一生不会碰到两次；拉利的天才抓住了这个机会，他从此声名大噪。跟这比起来，亚克兴海战（Actium）都算不了什么。
+拉利叼着陶土烟斗吞云吐雾，抿一口酒，又吸一口。弗雷迪在沙发上鼾声如雷。帕门特一家人都在伦敦；拉利和弗雷迪是这样到这儿来的：一天夜里，干草市场街（Haymarket）一家豪华酒吧里出了乱子。那些“清场人”开始粗野地胡闹，混战之中，拉利大显身手。人群推推搡搡，他碰巧被挤到一个有利位置，狠狠地教训了其中一个彪形大汉。
+拉利虽然粗壮又气短，但胳膊有劲，他“站了起来”，下手很重。那家伙的脸成了一幅“画”，染成了枢机主教红。这样的机会一生不会碰到两次；拉利的天才抓住了这个机会，他从此声名大噪。跟这比起来，亚克兴海战（Actium）都算不了什么。
 
 ===Original===
 There were mighty men before Agamemnon, and there are mighty men who do not figure in the papers.
@@ -2781,9 +2779,9 @@ Raleigh was a man of his age; he lost not a moment; having got the glory, the ne
 In case anyone should suppose I approve of midnight battle, I may as well label the account at once: "This is a goak."
 
 ===Chinese===
-拉利带着弗雷迪一走了之——弗雷迪也参与了收尾，而且被"见了血"。凌晨时分雇一辆双轮马车到帕丁顿（Paddington）；在清晨的湿雾中，车轮咕咕、咕咕地碾过，火车呼哧、鸣笛，宽轨哐当哐当，他们就这么消失了。
+拉利带着弗雷迪一走了之——弗雷迪也参与了收尾，而且被“见了血”。凌晨时分雇一辆双轮马车到帕丁顿（Paddington）；在清晨的湿雾中，车轮咕咕、咕咕地碾过，火车呼哧、鸣笛，宽轨哐当哐当，他们就这么消失了。
 拉利是这个时代的人；他一刻也不耽误；既然已经得了荣耀，接下来就是要逃避责任；总之，他从人们的视线中溜走了，直到追查的风头过去，那场战役的兴奋劲儿消退。
-万一有人以为我赞成午夜斗殴，我不妨给这段叙述贴个标签："此乃笑谈。"
+万一有人以为我赞成午夜斗殴，我不妨给这段叙述贴个标签：“此乃笑谈。”
 
 ===Original===
 I do *not* approve of brawls at the bar, but I have set myself the task to describe a bit of human life exactly as it really is, and I can assure you as a honest fact that Raleigh by that lucky knock became a very great man indeed among people as they really are. People as they really are, are not all Greek scholars.
@@ -2799,9 +2797,9 @@ But Raleigh *was* a hero to his valet.
 He was not only a hero to Nobbs the valet; he had perfectly fascinated him. The instant he was off duty Nobbs began to be a Raleigh to himself. He put on a coat cut in the Raleigh careless style; in fact, he dressed himself Raleigh all over. His private hat was exactly like Raleigh's; so was his necktie, the same colour, shape, and bought at the same shop; so were his boots. He kept a sovereign loose in his waistcoat pocket, because that was where Raleigh carried his handy gold. He smoked a cutty-pipe, and drank endless whiskies—just like Raleigh, "the very ticket"—he had his betting-book, and his telegrams, and his money on "hosses," and his sporting paper, and his fine photographs of fine women. He swore in Raleigh's very words, and used to spit like him; Raleigh, if ever he chanced to expectorate,碰巧吐痰时，有一种歪着嘴角的怪样子，诺布斯也是这样。在城里的时候，诺布斯去的是完全一样的酒吧（当然，总是小心翼翼、避人耳目），完全一样的剧院；活脱脱一个拉利，从最细微的末节都像。哎呀，拉利极少给手表上弦——大大咧咧的拉利；于是诺布斯的手表也几乎不走。"你瞧好了，"诺布斯对他一位知心好友说，在他们喝完无数杯威士忌、抽了一把又一把拉利的烟草之后，"你瞧好了，假如我是*他*，手里有的是钱，还有那些好说话的老先生们，像装烟斗一样容易就掏出钱来，老天爷！*我*还不出去摆阔！我肯定干，*我*干。我要让他的那片白教堂区（Whitechapel）赚得飞转，我敢打赌我会的。我要大喝特喝。要是我不在米德尔帕克杯（Middle Park Plate）上押一千镑才怪呢！啊！汤米（Tommy），我的好兄弟，你说对不对！我会弄来成群的女人；有些在马车里，有些在家里，还有些带去看戏——正正经经的姑娘，我是说——只要拉利勾勾手指头，她们就会成群结队地来。我敢说我会把这老宅子（帕门特庄园）塞满女人！只要我是他！我真想朝那个侍者伙计的鼻子来一拳，就像*他*干的那样！噢，天哪！噢，汤米！"诺布斯想到做"他"的美妙幻象，差点哭了出来。
 
 ===Chinese===
-"没有人是他的贴身男仆眼中的英雄，"谚语这么说，拿破仑不是，迪斯雷利（Disraeli）不是，所罗门（Solomon）也不是。
+“没有人是他的贴身男仆眼中的英雄，”谚语这么说，拿破仑不是，迪斯雷利（Disraeli）不是，所罗门（Solomon）也不是。
 可拉利*就是*他的贴身男仆眼中的英雄。
-他不只是男仆诺布斯（Nobbs）眼中的英雄；他简直把诺布斯迷得神魂颠倒。诺布斯一不当差，就开始把自己装扮成拉利。他穿上一件模仿拉利那种随意风格裁剪的大衣；事实上，他从头到脚都打扮成了拉利。他私下戴的帽子跟拉利的一模一样；领带也一样——同样的颜色、同样的款式、在同一家店买的；靴子也一样。他在马甲口袋里揣一枚散放的金镑，因为拉利就是随身带着应急金币的。他抽短烟斗，喝不完的威士忌——跟拉利一模一样，"十足的翻版"——他也备了赌赛马的本子，也发电报，也在"马匹"上下注，也看赛马报，也有漂亮女人的精美照片。他学着拉利的口头禅骂人，像他那样吐痰；拉利碰巧要吐痰时，有一种歪着嘴角的怪样子，诺布斯也照学不误。在城里的时候，诺布斯去的是完全一样的酒吧（当然，总是小心翼翼、避人耳目），完全一样的剧院；活脱脱一个拉利，从最细微的末节都像。哎呀，拉利极少给手表上弦——大大咧咧的拉利；于是诺布斯的手表也几乎不走。"你瞧好了，"诺布斯对他一位知心好友说，在他们喝完无数杯威士忌、抽了一把又一把拉利的烟草之后，"你瞧好了，假如我是*他*，手里有的是钱，还有那些好说话的老先生们，像装烟斗一样容易就掏出钱来，老天爷！*我*还不出去摆阔！我肯定干，*我*干。我要让他的那片白教堂区（Whitechapel）赚得飞转，我敢打赌我会的。我要大喝特喝。要是我不在米德尔帕克杯（Middle Park Plate）上押一千镑才怪呢！啊！汤米（Tommy），我的好兄弟，你说对不对！我会弄来成群的女人；有些在马车里，有些在家里，还有些带去看戏——正正经经的姑娘，我是说——只要拉利勾勾手指头，她们就会成群结队地来。我敢说我会把这老宅子（帕门特庄园）塞满女人！只要我是他！我真想朝那个侍者伙计的鼻子来一拳，就像*他*干的那样！噢，天哪！噢，汤米！"诺布斯想到做"他"的美妙幻象，差点哭了出来。
+他不只是男仆诺布斯（Nobbs）眼中的英雄；他简直把诺布斯迷得神魂颠倒。诺布斯一不当差，就开始把自己装扮成拉利。他穿上一件模仿拉利那种随意风格裁剪的大衣；事实上，他从头到脚都打扮成了拉利。他私下戴的帽子跟拉利的一模一样；领带也一样——同样的颜色、同样的款式、在同一家店买的；靴子也一样。他在马甲口袋里揣一枚散放的索维林金币，因为拉利就是随身带着应急金币的。他抽短烟斗，喝不完的威士忌——跟拉利一模一样，“十足的翻版”——他也备了赌赛马的本子，也发电报，也在“马匹”上下注，也看赛马报，也有漂亮女人的精美照片。他学着拉利的口头禅骂人，像他那样吐痰；拉利碰巧要吐痰时，有一种歪着嘴角的怪样子，诺布斯也照学不误。在城里的时候，诺布斯去的是完全一样的酒吧（当然，总是小心翼翼、避人耳目），完全一样的剧院；活脱脱一个拉利，从最细微的末节都像。哎呀，拉利极少给手表上弦——大大咧咧的拉利；于是诺布斯的手表也几乎不走。“你瞧好了，”诺布斯对他一位知心好友说，在他们喝完无数杯威士忌、抽了一把又一把拉利的烟草之后，“你瞧好了，假如我是*他*，手里有的是钱，还有那些好说话的老先生们，像装烟斗一样容易就掏出钱来，老天爷！*我*还不出去摆阔！我肯定干，*我*干。我要让他的那片白教堂区（Whitechapel）赚得飞转，我敢打赌我会的。我要大喝特喝。要是我不在米德尔帕克杯（Middle Park Plate）上押一千镑才怪呢！啊！汤米（Tommy），我的好兄弟，你说对不对！我会弄来成群的女人；有些在马车里，有些在家里，还有些带去看戏——正正经经的姑娘，我是说——只要拉利勾勾手指头，她们就会成群结队地来。我敢说我会把这老宅子（帕门特庄园）塞满女人！只要我是他！我真想朝那个侍者伙计的鼻子来一拳，就像*他*干的那样！噢，天哪！噢，汤米！”诺布斯想到做“他”的美妙幻象，差点哭了出来。
 
 ===Original===
 Why, Raleigh was not only a Hero, he was a Demigod to his valet! Not only Nobbs, but the footmen, and the grooms, and the whole race of servants everywhere who had caught a glimpse of Raleigh looked upon him as the Ideal Man. So did the whole race of "cads" in the bars and at the races, and all over town and country, all of that sort who knew anything of Raleigh sighed to be like "he."
@@ -2809,9 +2807,9 @@ The fellow who said that "No man is a hero to his valet" seemed to suppose that 
 If only Nobbs could have been "he," no doubt whatever he would have "done it" very big indeed. But he would have left out of his copy that part of Raleigh's nature which, in spite of the whiskey and the cutty, and the rest of it, made him still a perfect gentleman at heart. Nobbs didn't want to be a perfect gentleman.
 
 ===Chinese===
-嘿，拉利在他的贴身男仆眼里，不只是英雄，简直是一位半神！不只是诺布斯，凡是瞥见过拉利一眼的脚夫、马夫、到处的仆役阶层，都把他视为理想之人。酒吧里和赛马场上的，城乡各地的，那整批"粗人"中凡是知道拉利的人，也无不渴望像"他"一样。
-说"没有人是他的贴身男仆眼中的英雄"的那个人，似乎以为世人只崇拜善良和神圣的品质。大错特错；世人钦佩得五体投地的，不是英雄气概，恰恰是低俗、粗鄙、流氓气的那一面。
-要是诺布斯能变成"他"，毫无疑问他一定"干得"非常漂亮。但他会把拉利天性中那一部分——尽管有威士忌、有短烟斗、有诸如此类的东西，但他骨子里仍然是一个十足的绅士——从自己的模仿中剔除掉。诺布斯才不想做一个十足的绅士呢。
+嘿，拉利在他的贴身男仆眼里，不只是英雄，简直是一位半神！不只是诺布斯，凡是瞥见过拉利一眼的脚夫、马夫、到处的仆役阶层，都把他视为理想之人。酒吧里和赛马场上的，城乡各地的，那整批“粗人”中凡是知道拉利的人，也无不渴望像“他”一样。
+说“没有人是他的贴身男仆眼中的英雄”的那个人，似乎以为世人只崇拜善良和神圣的品质。大错特错；世人钦佩得五体投地的，不是英雄气概，恰恰是低俗、粗鄙、流氓气的那一面。
+要是诺布斯能变成“他”，毫无疑问他一定“干得”非常漂亮。但他会把拉利天性中那一部分——尽管有威士忌、有短烟斗、有诸如此类的东西，但他骨子里仍然是一个十足的绅士——从自己的模仿中剔除掉。诺布斯才不想做一个十足的绅士呢。
 
 ## XVII / 第十七章
 
@@ -2825,9 +2823,9 @@ It was then that Grandfather Iden raised his great grey hat, and brought it with
 ===Chinese===
 拉利从赌赛马的本子上抬起头来，瞥见草坪上有人，便走到窗前去看是谁。
 就在那一刻，艾登爷爷举起了他那顶灰色大帽子，在他心目中的半神面前深深地一躬，帽沿几乎扫到了地面。
-"嘿！弗雷迪，快过来！"他一把将弗雷迪从沙发上拽起来。"比希莫斯（Behemoth）来了。"
-"比希莫斯——大洪水来了！"弗雷迪含含糊糊地说，还没睡醒。
-"比那更早，"拉利说。"我说过哪天给你瞧瞧他。那就是比希莫斯。"
+“嘿！弗雷迪，快过来！”他一把将弗雷迪从沙发上拽起来。“比希莫斯（Behemoth）来了。”
+“比希莫斯——大洪水来了！”弗雷迪含含糊糊地说，还没睡醒。
+“比那更早，”拉利说。“我说过哪天给你瞧瞧他。那就是比希莫斯。”
 
 ===Original===
 Some grand folk keep a humpbacked cow, or white wild cattle, or strange creatures of that sort, in their parks as curiosities. The particular preserve of the Pamments was Grandfather Iden—antediluvian Iden—in short, the Behemoth.
@@ -2836,10 +2834,10 @@ It is not everybody who has got a Behemoth on show.
 "Have her in," said Raleigh. "Wake us up," ringing the bell. And he ordered the butler to fetch old Iden in.
 
 ===Chinese===
-有些大户人家在庄园里养着驼背牛、白色野牛或诸如此类的稀奇玩意儿当摆设。帕门特家独有的"珍藏"便是艾登爷爷——远古时代的艾登——总而言之，那头巨兽（Behemoth）。
+有些大户人家在庄园里养着驼背牛、白色野牛或诸如此类的稀奇玩意儿当摆设。帕门特家独有的“珍藏”便是艾登爷爷——远古时代的艾登——总而言之，那头巨兽（Behemoth）。
 不是谁都养得起一头巨兽拿来展览的。
-"他还带了个姑娘，"弗雷迪说。
-"请她进来，"拉利说。"正好给我们解解闷，"他按了铃。然后吩咐管家去请老艾登进来。
+“他还带了个姑娘，”弗雷迪说。
+“请她进来，”拉利说。“正好给我们解解闷，”他按了铃。然后吩咐管家去请老艾登进来。
 
 ===Original===
 How thoroughly in character with Human Life it was that a man like Grandfather Iden—aged, experienced, clever, learned, a man of wise old books—should lower his ancient head, and do homage to Raleigh Pamment!
@@ -2868,10 +2866,10 @@ Accordingly the butler went out bareheaded—his head was as bare as Mont Blanc�
 
 ===Chinese===
 于是管家光着脑袋出去了——他的头顶比勃朗峰（Mont Blanc）还光——满脸堆笑地传达了主人的旨意。那头巨兽擦嘴抹脸、咧嘴傻乐，沉浸在荣耀的极致中，擦拭着他那张流着口水的老嘴，拉起阿玛丽莉斯（Amaryllis）的胳膊，开始把她往宅邸那边拽。
-"可是，爷爷——爷爷——我真的不想去。求您了，别逼我去。不——不——我不去，"她惊恐万分地喊道。她绝不愿意踏上帕门特家的门槛，不，就是拿金冠来换也不去——用那首老歌里油腻腻的话说。
-"别怕，"艾登说。"没什么好怕的"——他把她的犹豫当成了敬畏。
-"怕！"阿玛丽莉斯完全糊涂了，重复道。"怕！我不想去。"
-"肯定没什么好怕的，"管家用最阴柔的语气说。"帕门特先生特别特别想见你呢。"
+“可是，爷爷——爷爷——我真的不想去。求您了，别逼我去。不——不——我不去，”她惊恐万分地喊道。她绝不愿意踏上帕门特家的门槛，不，就是拿金冠来换也不去——用那首老歌里油腻腻的话说。
+“别怕，”艾登说。“没什么好怕的”——他把她的犹豫当成了敬畏。
+“怕！”阿玛丽莉斯完全糊涂了，重复道。“怕！我不想去。”
+“肯定没什么好怕的，”管家用最阴柔的语气说。“帕门特先生特别特别想见你呢。”
 
 ===Original===
 "Come—come," said old Iden, "don't be silly," as she still hung back. "It's a splendid place inside—there, lean on me, don't be afraid," and so the grandfather pulling her one side, and the butler very, very gently pressing her forward the other, they persuaded, or rather they moved Amaryllis onward.
@@ -2879,8 +2877,8 @@ She glanced back, her heart beat quick, she had half a mind to break loose—eas
 So the revolutionary Amaryllis, the red-hot republican blood seething like molten metal in her veins, stepped across the hated threshold of the ancient and medieval Pamments.
 
 ===Chinese===
-"来——来，"老艾登说，"别犯傻了，"她还在往后缩。"里面可漂亮了——来，靠在我身上，别怕。"就这样，爷爷从一边拉着她，管家从另一边极其温柔地推着她，他们劝服了——不如说推着——阿玛丽莉斯往前走。
-她回头瞥了一眼，心跳得飞快，差点就想挣脱——甩开这两个老家伙还不容易——可是，"可是"来得真快，十六岁的阿玛丽莉斯就遇到了"可是"。她想起了父亲。想起了母亲穿烂了的靴子。再稍稍顺从一些，也许就能让爷爷心平气和，为和解打开一条路。
+“来——来，”老艾登说，“别犯傻了，”她还在往后缩。“里面可漂亮了——来，靠在我身上，别怕。”就这样，爷爷从一边拉着她，管家从另一边极其温柔地推着她，他们劝服了——不如说推着——阿玛丽莉斯往前走。
+她回头瞥了一眼，心跳得飞快，差点就想挣脱——甩开这两个老家伙还不容易——可是，“可是”来得真快，十六岁的阿玛丽莉斯就遇到了“可是”。她想起了父亲。想起了母亲穿烂了的靴子。再稍稍顺从一些，也许就能让爷爷心平气和，为和解打开一条路。
 于是，革命者阿玛丽莉斯，那滚烫的共和党血液像熔化的金属一般在她的血管里沸腾着，跨过了帕门特家那道古老的、中世纪的、令人憎恶的门槛。
 
 ===Original===
@@ -2889,7 +2887,7 @@ Amaryllis walked beside her grandfather quietly enough now, but she would not se
 Iden construed it to be veneration, and was yet more highly pleased.
 
 ===Chinese===
-可我们人人都听过"牵马到水边，马却不肯喝"这句话。你连一匹马都奈何不了，你以为你能*逼*一个女人做什么吗？
+可我们人人都听过“牵马到水边，马却不肯喝”这句话。你连一匹马都奈何不了，你以为你能*逼*一个女人做什么吗？
 阿玛丽莉斯此刻走在爷爷身旁，倒也安安静静，但她视而不见、充耳不闻；爷爷指着那些古老的盔甲、大理石雕、老橡木家具；嘴里絮叨着楼梯的历史，说约翰·帕门特（John Pamment）在亨利七世（Hen. VII）治下因叛国罪被抓；她的目光始终牢牢盯着地面。
 艾登把这理解为敬畏，心中越发得意。
 
@@ -2907,13 +2905,13 @@ Amaryllis was silent.
 ===Chinese===
 拉利颇有品味地把他们请进另一个房间，不是那个放威士忌的房间；他张开双臂迎接老艾登——货真价实地张开双臂——握住老先生的双手，使劲摇晃，摇得艾登摇摇晃晃，眼里都涌出了泪花。
 阿玛丽莉斯只是轻轻碰了碰他的手指，不肯抬眼。
-"生手，"弗雷迪心想，他个子高，从拉利肩头望过去。"嫩得很的生手。"
-在某些年轻绅士眼里，一个姑娘就是一件"货色"。
-"我的孙女，"艾登清了清嗓子说。
-"啊，好的；想看看画廊——喜欢画——"
+“生手，”弗雷迪心想，他个子高，从拉利肩头望过去。“嫩得很的生手。”
+在某些年轻绅士眼里，一个姑娘就是一件“货色”。
+“我的孙女，”艾登清了清嗓子说。
+“啊，好的；想看看画廊——喜欢画——”
 阿玛丽莉斯沉默不语。
-"回答，"艾登爷爷和蔼地说，意思是说"你可以答话"。
-"不，"阿玛丽莉斯说。
+“回答，”艾登爷爷和蔼地说，意思是说“你可以答话”。
+“不，”阿玛丽莉斯说。
 
 ===Original===
 "Hum—let's see—books—library—carvings. Come, Mr. Iden, you know the place better than I do, you're an antiquarian and a scholar—I've forgotten my Greek. What would you like to show her?"
@@ -2922,8 +2920,8 @@ Amaryllis' face became a dark red. The rushing blood seemed to stifle her. She c
 Raleigh, not noticing the deep colour in her face, led on upstairs, down the corridors, and into the first saloon. There he paused and old Iden took the lead, going straight to a fine specimen of an old Master.
 
 ===Chinese===
-"嗯——让我想想——书——图书馆——雕刻。来吧，艾登先生，你比我更熟悉这地方，你是古物研究者、学问人——我把希腊语都还给老师了。你想带她看什么？"
-"她*确实*喜欢画，"艾登说，被人夸自己比继承人还熟悉这座宅子，他十分受用。"她喜欢画；她只是害羞。"
+“嗯——让我想想——书——图书馆——雕刻。来吧，艾登先生，你比我更熟悉这地方，你是古物研究者、学问人——我把希腊语都还给老师了。你想带她看什么？”
+“她*确实*喜欢画，”艾登说，被人夸自己比继承人还熟悉这座宅子，他十分受用。“她喜欢画；她只是害羞。”
 阿玛丽莉斯的脸涨成了暗红色。奔涌的血液仿佛要把她憋死。她几乎要放声喊出来；是她的骄傲抑制了她的声音。
 拉利没注意到她脸上那深深的红晕，领着他们上了楼，穿过走廊，走进第一间展厅。他在那里停下，老艾登接过了头，径直走到一幅名家杰作前。
 
@@ -2941,14 +2939,14 @@ At last she moved over by Raleigh and stood there, gazing down still.
 
 ===Chinese===
 老人把那顶灰色大帽子（他不肯交给管家）伸得远远的，一边指指点点，一边开始给阿玛丽莉斯讲解这幅画的妙处。
-"好东西——你瞧，"他说。
-"我看不见，"阿玛丽莉斯不得不答话。
-"看不见！"艾登用怀疑的语气说。
-"也许光线不好，"拉利说。"到这边来。"
+“好东西——你瞧，”他说。
+“我看不见，”阿玛丽莉斯不得不答话。
+“看不见！”艾登用怀疑的语气说。
+“也许光线不好，”拉利说。“到这边来。”
 她没动。
-"到那边去，"艾登说。
+“到那边去，”艾登说。
 没有动静。
-"到那边去，"他厉声重复道。
+“到那边去，”他厉声重复道。
 终于她挪到拉利身边站住了，依然低着头。
 
 ===Original===
@@ -2959,7 +2957,7 @@ If she could not have been the wife he would have forced her to be the mistress.
 There is no one so cruel—so utterly inhuman—as an old man, to whom feeling, heart, hope have long been dead words.
 
 ===Chinese===
-"抬头，"艾登说。她匆匆抬头——越过了画布上方，然后又看向地面。
+“抬头，”艾登说。她匆匆抬头——越过了画布上方，然后又看向地面。
 艾登昏花的老眼在两人身上停留了片刻；阿玛丽莉斯低着头，拉利注视着她。也许，一桩可能的联姻已经浮现在艾登的脑海中；想想吧，帕门特家和艾登家联姻！比这更不可思议的事都发生过；就算没有婚姻许可证，这样的关系也是莫大的荣耀。
 九十岁的艾登爷爷，一定会兴高采烈、心甘情愿地把这个十六岁的亲孙女——自己的骨血——献祭给他的贵族崇拜。
 如果她做不成妻子，他也会逼她做情妇。
@@ -2973,11 +2971,11 @@ There is no one so cruel—so utterly inhuman—as an old man, to whom feeling, 
 "Smoky and—dingy," said Amaryllis. She had felt without actually seeing that Raleigh's gaze had been fixed upon her the whole time since they had entered, that emphatic look which so pleases or so offends a woman.
 
 ===Chinese===
-"现在你总能看见了吧，"他柔声温和地说。"是不是很高贵？"
-"看着像烟熏的，"阿玛丽莉斯终于抬起她那双又大又黑的眼睛，直视着爷爷的脸。
-"烟熏的！"他惊叫一声，大白帽子掉了下来，凹陷的双颊涨红了。与其说是因为这个评价，不如说是因为她那充满轻蔑和反叛的语气。
-"烟熏的，"他重复道。
-"烟熏的——还脏兮兮的，"阿玛丽莉斯说。她其实并没有真的在看画，但从他们走进来那一刻起，她就感觉到拉利的目光一直盯着她不放，那种灼灼逼人的注视，要么让女人心花怒放，要么让女人恼羞成怒。
+“现在你总能看见了吧，”他柔声温和地说。“是不是很高贵？”
+“看着像烟熏的，”阿玛丽莉斯终于抬起她那双又大又黑的眼睛，直视着爷爷的脸。
+“烟熏的！”他惊叫一声，大白帽子掉了下来，凹陷的双颊涨红了。与其说是因为这个评价，不如说是因为她那充满轻蔑和反叛的语气。
+“烟熏的，”他重复道。
+“烟熏的——还脏兮兮的，”阿玛丽莉斯说。她其实并没有真的在看画，但从他们走进来那一刻起，她就感觉到拉利的目光一直盯着她不放，那种灼灼逼人的注视，要么让女人心花怒放，要么让女人恼羞成怒。
 
 ===Original===
 Now there was nothing in Raleigh's manner to give offence—on the contrary he had been singularly pleasant, respectfully pleasant—but she remembered the fellow staring at her from the window at the "Lamb" and it biased her against him. She wished to treat him, and his pictures, and his place altogether with marked contempt.
@@ -2986,9 +2984,9 @@ Now there was nothing in Raleigh's manner to give offence—on the contrary he h
 He could not catch her, she had left the gallery—he slipped in his haste on the polished floor. Fred caught him by the arm or he would have fallen, and at the same time presented him with his great white hat.
 
 ===Chinese===
-拉利的态度其实毫无冒犯之处——恰恰相反，他出奇地客气，恭敬而有礼——可她记得"羔羊酒馆"（Lamb）窗口那家伙盯着她看的模样，这让她对他产生了偏见。她想对他、对他的画、对他的宅邸，统统表现出明显的蔑视。
-"我不喜欢这些画，"她说。"如果您不介意的话，我现在就走，"她朝门口走去。
-"站住！"艾登喊道，伸出双手，跌跌撞撞地追上去。"站住！我命令你站住！你这个没教养的丫头！"
+拉利的态度其实毫无冒犯之处——恰恰相反，他出奇地客气，恭敬而有礼——可她记得“羔羊酒馆”（Lamb）窗口那家伙盯着她看的模样，这让她对他产生了偏见。她想对他、对他的画、对他的宅邸，统统表现出明显的蔑视。
+“我不喜欢这些画，”她说。“如果您不介意的话，我现在就走，”她朝门口走去。
+“站住！”艾登喊道，伸出双手，跌跌撞撞地追上去。“站住！我命令你站住！你这个没教养的丫头！”
 他追不上她，她已经离开了画廊——他在光洁的地板上一滑，差点摔倒。弗雷迪一把抓住他的胳膊，否则他就跌倒了，同时把那顶大白帽子递还给他。
 
 ===Original===
@@ -2997,9 +2995,9 @@ Raleigh had rushed after Amaryllis, and overtook her at the staircase.
 "Pardon me, Miss Iden," he said, as she hastily descended. "Really I should have liked you to have seen the house—will you sit down a moment? Forgive me if I said or did—. No, do stay—please—" as she made straight for the hall. "I am so sorry—really sorry—unintentional"—in fact he had done nothing, and yet he was penitent. But she would not listen, she hurried on along the path, she began to run, or nearly, as he kept up with her, still begging her to pause; Amaryllis ran at last outright. "At least let me see you through the fair—rough people. Let me open the door—"
 
 ===Chinese===
-"没良心的！"他尖叫一声，然后又是呛又是流口水又是嘟囔，我敢发誓，若不是对这地方心存敬畏，他准会往地上啐一口。
+“没良心的！”他尖叫一声，然后又是呛又是流口水又是嘟囔，我敢发誓，若不是对这地方心存敬畏，他准会往地上啐一口。
 拉利冲出去追阿玛丽莉斯，在楼梯口赶上了她。
-"请原谅，艾登小姐，"她说她急匆匆往下走时，他说。"我本来真的很想让你看看这座宅子——能坐一会儿吗？原谅我如果有说错或做错——不，请留下来——求你了——"她却径直朝大厅走去。"我非常抱歉——真的很抱歉——不是故意的"——事实上他什么也没做，可他却满心忏悔。但她不肯听，沿着小路急走，几乎要跑起来，他紧跟着她，仍然恳求她停下；阿玛丽莉斯最后干脆跑了起来。"至少让我送你穿过集市——那些人很粗野。让我开门——"
+“请原谅，艾登小姐，”她急匆匆往下走时，他说。“我本来真的很想让你看看这座宅子——能坐一会儿吗？原谅我如果有说错或做错——不，请留下来——求你了——”她却径直朝大厅走去。“我非常抱歉——真的很抱歉——不是故意的”——事实上他什么也没做，可他却满心忏悔。但她不肯听，沿着小路急走，几乎要跑起来，他紧跟着她，仍然恳求她停下；阿玛丽莉斯最后干脆跑了起来。“至少让我送你穿过集市——那些人很粗野。让我开门——”
 
 ===Original===
 The iron-studded door in the wall shut with a spring lock, and for a moment she could not unfasten it; she tore at it and grazed her hand, the blood started.
@@ -3009,11 +3007,11 @@ Raleigh pressed the lock and the door swung open—he could easily have detained
 
 ===Chinese===
 墙上那扇钉满铜钉的铁门装了弹簧锁，她一时打不开；她使劲一扯，手蹭破了皮，血渗了出来。
-"天哪！"拉利喊道，这下真的慌了。"让我包扎一下，"他掏出手帕。"就是花多少钱我也不愿看到这种事发生"——言下之意是无论多少钱都行。"让我——"
-"请别管我，"阿玛丽莉斯喘着粗气喊道，不是因为跑累的——跑这点路对她算不了什么——而是满腔的委屈和愤怒，她还在试图打开那把锁。
-拉利一按锁，门就开了——他本可以轻而易举地把她拦在那里，但他没有。"等一下，求你了——艾登小姐。"她已经沿着修道院教堂和高墙之间的通道跑远了；他追上去，她一头扎进了集市的人群中。
+“天哪！”拉利喊道，这下真的慌了。“让我包扎一下，”他掏出手帕。“就是花多少钱我也不愿看到这种事发生”——言下之意是无论多少钱都行。“让我——”
+“请别管我，”阿玛丽莉斯喘着粗气喊道，不是因为跑累的——跑这点路对她算不了什么——而是满腔的委屈和愤怒，她还在试图打开那把锁。
+拉利一按锁，门就开了——他本可以轻而易举地把她拦在那里，但他没有。“等一下，求你了——艾登小姐。”她已经沿着修道院教堂和高墙之间的通道跑远了；他追上去，她一头扎进了集市的人群中。
 
-## XVIII
+## XVIII / 第十八章
 
 ===Original===
 When he stopped and turned, angry beyond measure, vexation biting deep lines like aquafortis on his broad, good-natured face.
@@ -3027,11 +3025,11 @@ In truth, Raleigh had never seen a woman like Amaryllis Iden. Her features were 
 ===Chinese===
 他停下脚步转过身来，怒不可遏，懊恼在他那张宽厚、和善的脸上刻下深深的纹路，就像硝酸蚀刻一样。
 
-"我怎么竟然是这么个蠢货——一个该死的榆木脑袋蠢货——"他一脚踢在铁门钉上，门哐当一声关上——"糊涂蛋蠢货——我再也不沾一滴威士忌了——还有那个蠢驴弗雷德——她可是——"他本想说"一位淑女"，但此刻不敢对自己承认，他当初竟然想过请她进来"给我们提提神"。"可我做了什么？想不出哪里惹她生气了。肯定是她跟那个烦人的老艾登之间的事。我敢说我没有做或说什么——"但他还是无法让良心安静下来，因为他知道自己虽然没有付诸行动或言语，心里确实动了念头。
+“我怎么竟然是这么个蠢货——一个该死的榆木脑袋蠢货——”他一脚踢在铁门钉上，门哐当一声关上——“糊涂蛋蠢货——我再也不沾一滴威士忌了——还有那个蠢驴弗雷迪——她可是——”他本想说“一位淑女”，但此刻不敢对自己承认，他当初竟然想过请她进来“给我们提提神”。“可我做了什么？想不出哪里惹她生气了。肯定是她跟那个烦人的老艾登之间的事。我敢说我没有做或说什么——”但他还是无法让良心安静下来，因为他知道自己虽然没有付诸行动或言语，心里确实动了念头。
 
 他召她来，就像他可能为了打发闲暇时光而召集市里任何一个粗俗的丫头来一样，他为此感到羞愧。
 
-说实在的，瑞利（Raleigh）从未见过像阿玛丽莉斯·艾登（Amaryllis Iden）这样的女人。按照一般标准，她的五官算不上漂亮，身段也没有丰满成熟的优雅；事实上，文字，甚至名家手笔的肖像，都无法传达她的天性在他心中留下的印象。
+说实在的，拉利（Raleigh）从未见过像阿玛丽莉斯·艾登（Amaryllis Iden）这样的女人。按照一般标准，她的五官算不上漂亮，身段也没有丰满成熟的优雅；事实上，文字，甚至名家手笔的肖像，都无法传达她的天性在他心中留下的印象。
 
 ===Original===
 It is not the particular cast of features that makes a man great, and gives him a preeminence among his fellows. It is the character—the mind.
@@ -3047,9 +3045,9 @@ Some may say it is quite out of place to suppose a whiskey-sipping, cutty-pipe s
 
 伟大的天才以其存在本身便能立刻引起注意，女人同样可以凭借天性的力量令人印象深刻。她的道德力量以微妙的方式彰显自身。
 
-我不敢断言打动瑞利的是她的品格——也许根本不是那么回事，也许*恰恰因为就是那样*，一个女人的理由，因此恰如其分。这些事不是靠"为什么"和"因为"来发生的。
+我不敢断言打动拉利的是她的品格——也许根本不是那么回事，也许*恰恰因为就是那样*，一个女人的理由，因此恰如其分。这些事不是靠“为什么”和“因为”来发生的。
 
-有人会说，像瑞利这样一个喝威士忌、抽短管烟斗、赛马、泡酒馆的家伙，居然会一见钟情，这简直太不像话了。但威士忌、短管烟斗、马和酒馆并不是真正的他，正如你的帽子不是你的脑袋，那些不过是外在的皮相；他的心地却始终是好的，比那些规规矩矩坐在教堂长椅上、把雇工和依附者逼到饿死边缘的体面人要好得多，也慷慨得多。
+有人会说，像拉利这样一个喝威士忌、抽短管烟斗、赛马、泡酒馆的家伙，居然会一见钟情，这简直太不像话了。但威士忌、短管烟斗、马和酒馆并不是真正的他，正如你的帽子不是你的脑袋，那些不过是外在的皮相；他的心地却始终是好的，比那些规规矩矩坐在教堂长椅上、把雇工和依附者逼到饿死边缘的体面人要好得多，也慷慨得多。
 
 ===Original===
 Raleigh was capable of a good deal of heart, such as the pew-haunting Pharisee knows not of. Perhaps he was not in love: at all events he was highly excited.
@@ -3061,13 +3059,13 @@ Raleigh tried on his part to soothe the old man, and on his part the old man tri
 But no sooner was Iden gone than Raleigh, remembering the rough crowd in the fair, despatched the butler after him to see him safe home. It was now growing dusky as the evening came on.
 
 ===Chinese===
-瑞利有能力付出相当多的真情，那是常坐教堂长椅的法利赛人所不知道的。也许他并不是在恋爱：但无论如何他十分兴奋。
+拉利有能力付出相当多的真情，那是常坐教堂长椅的法利赛人所不知道的。也许他并不是在恋爱：但无论如何他十分兴奋。
 
-弗雷德（Fred）设法劝住了老艾登，不让他去追阿玛丽莉斯，说瑞利肯定会把她送回来。管家跟老艾登很熟，连忙取出一瓶香槟，给他倒了满满一杯。老先生还在嘟嘟囔囔、怒气翻涌，喷着唾沫喝了一口，又喷了几口，拒绝再喝第二杯，执意要走，于是在门厅碰上了瑞利。
+弗雷迪（Fred）设法劝住了老艾登，不让他去追阿玛丽莉斯，说拉利肯定会把她送回来。管家跟老艾登很熟，连忙取出一瓶香槟，给他倒了满满一杯。老先生还在嘟嘟囔囔、怒气翻涌，喷着唾沫喝了一口，又喷了几口，拒绝再喝第二杯，执意要走，于是在门厅碰上了拉利。
 
-瑞利这边试图安抚老人，老人那边却同时既想为孙女道歉又想数落她的不是。结果两个人谁也没听清对方在说什么。
+拉利这边试图安抚老人，老人那边却同时既想为孙女道歉又想数落她的不是。结果两个人谁也没听清对方在说什么。
 
-但艾登前脚刚走，瑞利想到集市上那些粗野的人群，立刻派管家跟上去，护送他安全到家。天色已暗，夜幕降临。
+但艾登前脚刚走，拉利想到集市上那些粗野的人群，立刻派管家跟上去，护送他安全到家。天色已暗，夜幕降临。
 
 ===Original===
 Without more ado, this young gentleman then set to and swore at Fred for half an hour straight ahead. Fred at first simply stared and wondered what on earth had turned his brain; next, being equally hot-tempered, he swore in reply; then there followed some sharp recriminations (for each knew too much of the other's goings on not to have plenty of material), and finally they sparred. Two or three cuffs cooled their ardour, having nothing to quarrel about; sulks ensued; Raleigh buried himself in the papers; Fred lit a cigar and walked out into the fair. Thus there was tribulation in the great house of the Pamments.
@@ -3077,9 +3075,9 @@ Grandfather Iden permitted the butler to steer him through the crowd quietly eno
 By-and-by there was a banging of drawers—the drawers in the bureau and the bookcases were opened and shut sharply—writing-paper was flung on the table, and he sat down to write a letter with a scratchy quill pen. The letter written was ordered to post immediately, and the poking, and stirring, and grunting recommenced. Thus there was tribulation in the house of the head of the Idens.
 
 ===Chinese===
-话不多说，这位年轻绅士立刻冲着弗雷德骂了整整半个小时。弗雷德先是目瞪口呆，不明白他到底中了什么邪；接着，他也火气上来了，便回骂起来；然后是一通尖刻的互相揭短（他们对彼此的行径知道得太多，不缺材料）；最后两人动起了手。两三记拳头让他们消了气，毕竟没什么好吵的；接着是冷战；瑞利埋头看报纸；弗雷德点了一支雪茄，走到集市上去了。于是帕门特（Pamment）家的大宅子里也有了愁云。
+话不多说，这位年轻绅士立刻冲着弗雷迪骂了整整半个小时。弗雷迪先是目瞪口呆，不明白他到底中了什么邪；接着，他也火气上来了，便回骂起来；然后是一通尖刻的互相揭短（他们对彼此的行径知道得太多，不缺材料）；最后两人动起了手。两三记拳头让他们消了气，毕竟没什么好吵的；接着是冷战；拉利埋头看报纸；弗雷迪点了一支雪茄，走到集市上去了。于是帕门特（Pamment）家的大宅子里也有了愁云。
 
-老格兰弗·艾登任由管家领着他穿过人群，倒也还算安分，因为一个帕门特家的仆人在众人面前这样伺候他，让他很受用。在门口分别时，他往管家手里塞了半枚金 sovereign——对帕门特家的人，他不能只给银币——但一进门，他的态度就变了。他推开管家太太，走进他专用的起居室，插上门闩，双手双膝凑近炉火，捅了捅煤块，哼哼着，捅了又捅，搅了又搅，直到烟灰和煤屑充满了这个闷热的小房间。
+老格兰弗·艾登任由管家领着他穿过人群，倒也还算安分，因为一个帕门特家的仆人在众人面前这样伺候他，让他很受用。在门口分别时，他往管家手里塞了半枚金索维林——对帕门特家的人，他不能只给银币——但一进门，他的态度就变了。他推开管家太太，走进他专用的起居室，插上门闩，双手双膝凑近炉火，捅了捅煤块，哼哼着，捅了又捅，搅了又搅，直到烟灰和煤屑充满了这个闷热的小房间。
 
 过了一会儿，是一阵抽屉的砰砰声——写字台和书柜的抽屉被猛地拉开又关上——信纸扔在桌上，他坐下来用一支刮擦作响的鹅毛笔写信。信写完，吩咐立刻寄出，然后捅火、搅煤、哼哼又开始了。于是艾登家的宅子里也有了愁云。
 
@@ -3095,15 +3093,15 @@ The gloom had settled when she reached home, and the candles were lit. She gave 
 "Where is it? Why didn't you say so? Let me see," said Mrs. Iden.
 
 ===Chinese===
-与此同时，阿玛丽莉斯贴着摊位和房屋之间穿过了镇子。她刚走出最后一条街，内德·马克斯（Ned Marks）骑马过来了——他一直在守着，想趁她走回家时跟她聊几句，但就在他放慢缰绳准备搭话时，集市上一头野猪从他马腿之间冲过去，把他摔了个倒栽葱，搅了他的好事。
+与此同时，阿玛丽莉斯贴着摊位和房屋之间穿过了镇子。她刚走出最后一条街，内德·马克斯（Ned Marks）骑马过来了——他一直在守着，想趁她走回家时跟她聊几句，但就在他放慢缰绳准备搭话时，集市上一头该死的猪从他马腿之间冲过去，把他摔了个倒栽葱，搅了他的好事。
 
 她没看见，或者至少没留意，匆匆忙忙走进了田野。那天早上进城时她什么都看见了；现在她满心气恼地往回走，什么也不注意；她全神贯注，以至于一个男人——那些赶着去集市过夜的人之一——转身跟了她一段路，她都没有察觉。那人见她一直稳稳地走着，很快就不再跟了。
 
-她到家时天已黑透，蜡烛已经点亮。她把 sovereign 交给父亲，正要离开房间，希望能躲过盘问，艾登夫人却问谁拿了那枚大奖几尼。
+她到家时天已黑透，蜡烛已经点亮。她把索维林金币交给父亲，正要离开房间，希望能躲过盘问，艾登太太却问谁拿了那枚大奖几尼。
 
-"我拿了，"阿玛丽莉斯轻声说，很不情愿。
+“我拿了，”阿玛丽莉斯轻声说，很不情愿。
 
-"在哪儿？你怎么不早说？让我看看，"艾登夫人说。
+“在哪儿？你怎么不早说？让我看看，”艾登太太说。
 
 ===Original===
 "I—I—I lost it," said Amaryllis.
@@ -3123,29 +3121,29 @@ Poor Amaryllis stood by the half-open door, her hat in her hand, her bosom heavi
 The storm raged on; finally Iden growled "Better get out of sight." Then she went to her bedroom, and sat on the bed; presently she lay down, and sobbed silently on the pillow, after which she fell asleep, quite worn out, dark circles under her eyes. In the silence of the house, the tom-tom and blare of brazen instruments blown at the fair two miles away was audible.
 
 ===Chinese===
-"我——我——我丢了，"阿玛丽莉斯说。
+“我——我——我丢了，”阿玛丽莉斯说。
 
-"你丢了！丢了一枚几尼！一枚铲形几尼！"
+“你丢了！丢了一枚几尼！一枚铲形几尼！”
 
-"什么！"艾登用他最严厉的语气说。"马上拿出来。"
+“什么！”艾登用他最严厉的语气说。“马上拿出来。”
 
-"拿不出来；我丢了。"
+“拿不出来；我丢了。”
 
-"丢了！"
+“丢了！”
 
 于是一场交叉火力的怒骂向她倾泻而来：一个粗心、败家的丫头，一个游手好闲的废物；她靠什么过活，竟敢把铲形几尼扔掉？她祖父会怎么说？她以为他们怎么养活她，她连一条帽带都挣不回来？早该把她送去当裁缝学徒了；吃那么多东西，一点肥肉不碰——哎呀，好金贵——连培根都瞧不上——她倒能把铲形几尼扔了。
 
 可怜的阿玛丽莉斯站在半开的门边，手里攥着帽子，胸口起伏，嘴唇微张、噘着，不是出于愤慨，而是纯粹的痛苦；她的头耷拉着，身姿似乎失去了支撑，弯了下去；她没法像面对别人那样面对他们，因为你看，她是爱他们的，她今天已经尽力了，直到被伤得太深。
 
-风暴还在肆虐；最后艾登低吼了一声："最好别在这儿碍眼了。"她便去了自己的卧室，坐在床上；过了一会儿躺下来，枕着枕头无声地抽泣，之后便睡着了，筋疲力尽，眼底乌青。在屋子的寂静中，两英里外集市上咚咚的鼓声和铜管的喧嚣依稀可闻。
+风暴还在肆虐；最后艾登低吼了一声：“最好别在这儿碍眼了。”她便去了自己的卧室，坐在床上；过了一会儿躺下来，枕着枕头无声地抽泣，之后便睡着了，筋疲力尽，眼底乌青。在屋子的寂静中，两英里外集市上咚咚的鼓声和铜管的喧嚣依稀可闻。
 
-## XIX / 第XIX章
+## XIX / 第十九章
 
 ===Original===
 So there was tribulation in three houses. Next morning she scarcely dared come in to breakfast, and opened the door timidly, expecting heavy looks, and to be snapped up if she spoke. Instead of which, on taking her place, Iden carefully cut for her the most delicate slice of ham he could find, and removed the superfluous fat before putting it on her plate. Mrs. Iden had a special jug of cream ready for her﻿—Amaryllis was fond of cream﻿—and enriched the tea with it generously.
 
 ===Chinese===
-三家子都闹得鸡飞狗跳。第二天早上她几乎不敢进来吃早饭，怯生生地推开门，等着挨白眼，等着一开口就被训。谁知坐下来后，艾登仔细地给她挑了最精的一片火腿，还把多余的肥肉剔掉才放到她盘里。艾登夫人专门给她备了一壶奶油——阿玛丽莉斯好喝奶油——慷慨地往茶里倒了不少。
+三家子都闹得鸡飞狗跳。第二天早上她几乎不敢进来吃早饭，怯生生地推开门，等着挨白眼，等着一开口就被训。谁知坐下来后，艾登仔细地给她挑了最精的一片火腿，还把多余的肥肉剔掉才放到她盘里。艾登太太专门给她备了一壶奶油——阿玛丽莉斯好喝奶油——慷慨地往茶里倒了不少。
 
 ===Original===
 “And what did you see at the fair?” asked Iden in his kindest voice, lifting up his saucer﻿—from which he always drank﻿—by putting his thumb under it instead of over, so that his thick little finger projected. He always sipped his tea in this way.
@@ -3157,7 +3155,7 @@ So there was tribulation in three houses. Next morning she scarcely dared come i
 “You had plenty of fun, didn’t you?” said Mrs. Iden, still more kindly.
 
 ===Chinese===
-“玩得可开心了吧？”艾登夫人说得更和气了。
+“玩得可开心了吧？”艾登太太说得更和气了。
 
 ===Original===
 “I﻿—I don’t know; I did not see much of the fair,” said Amaryllis, at a loss to understand the change of manner.
@@ -3169,7 +3167,7 @@ So there was tribulation in three houses. Next morning she scarcely dared come i
 Iden smiled at his wife and nodded; Mrs. Iden picked up a letter from the tea-tray and gave it to her daughter:
 
 ===Chinese===
-艾登朝妻子笑了笑，点了点头；艾登夫人从茶盘上拿起一封信递给女儿。
+艾登朝妻子笑了笑，点了点头；艾登太太从茶盘上拿起一封信递给女儿。
 
 ===Original===
 “Read.”
@@ -3181,7 +3179,7 @@ Iden smiled at his wife and nodded; Mrs. Iden picked up a letter from the tea-tr
 Amaryllis read﻿—it was from Grandfather Iden, furiously upbraiding Iden for neglecting his daughter’s education; she had no reverence, no manners﻿—an undutiful, vulgar girl; she had better not show her face in his house again till she had been taught to know her position; her conduct was not fit for the kitchen; she had not the slightest idea how to behave herself in the presence of persons of quality.
 
 ===Chinese===
-阿玛丽莉斯念起来——是艾登祖父（Grandfather Iden）来的信，怒斥艾登疏于女儿的教养；她没有敬畏心，没有规矩——是个不孝顺、粗鄙的丫头；她最好别再登他的门，除非先学会了认清自己的身份；她的做派连厨房都不配待；她压根儿不知道在体面人面前该如何自处。
+阿玛丽莉斯念起来——是艾登爷爷（Grandfather Iden）来的信，怒斥艾登疏于女儿的教养；她没有敬畏心，没有规矩——是个不孝顺、粗鄙的丫头；她最好别再登他的门，除非先学会了认清自己的身份；她的做派连厨房都不配待；她压根儿不知道在体面人面前该如何自处。
 
 ===Original===
 She put it down before she had finished the tirade of abuse; she did not look up, her face was scarlet.
@@ -3199,7 +3197,7 @@ Iden laughed.
 “Horrid old wretch! Served him right!” said Mrs. Iden. “So glad you vexed him, dear!”
 
 ===Chinese===
-“讨厌的老东西！活该！”艾登夫人说，“亲爱的，真高兴你气着他了！”
+“讨厌的老东西！活该！”艾登太太说，“亲爱的，真高兴你气着他了！”
 
 ===Original===
 Amaryllis last night a wretch was this morning a heroine. The grandfather’s letter had done this.
@@ -3217,7 +3215,7 @@ Iden never complained﻿—never mentioned his father﻿—but of course in his 
 All the more bitterly he resented the manner in which Grandfather Iden treated him, giving away half-crowns, crown-pieces, shillings, and fourpenny bits to anyone who would flatter his peculiarities, leaving his own descendants to struggle daily with debt and insult.
 
 ===Chinese===
-艾登祖父对他的态度，他越发愤恨不平——那老头子动不动就把半克朗、克朗、先令和四便士赏给那些奉承他怪脾气的人，却让自家子孙天天在债务和屈辱里挣扎。
+艾登爷爷对他的态度，他越发愤恨不平——那老头子动不动就把半克朗、克朗、先令和四便士赏给那些奉承他怪脾气的人，却让自家子孙天天在债务和屈辱里挣扎。
 
 ===Original===
 Iden was in reality a very proud man, and the insults of his petty creditors fretted him.
@@ -3235,7 +3233,7 @@ He would have been glad if Amaryllis had become her grandfather’s favourite; a
 Mrs. Iden hated the grandfather with every drop of Flamma blood in her veins﻿—hated him above all for his pseudo-Flamma relationship, for old Iden had in his youth been connected with the Flammas in business﻿—hated him for his veneration of the aristocratic and medieval Pamments.
 
 ===Chinese===
-艾登夫人恨透了祖父，血管里弗拉玛（Flamma）家族的血每一滴都在恨——尤其恨他那层虚情假意的弗拉玛关系，因为老艾登年轻时跟弗拉玛家有过生意往来——恨他对贵族气十足、中世纪派头的帕门特（Pamments）家的顶礼膜拜。
+艾登太太恨透了祖父，血管里弗拉玛（Flamma）家族的血每一滴都在恨——尤其恨他那层虚情假意的弗拉玛关系，因为老艾登年轻时跟弗拉玛家有过生意往来——恨他对贵族气十足、中世纪派头的帕门特（Pamments）家的顶礼膜拜。
 
 ===Original===
 She was always impressing upon Amaryllis the necessity of cultivating her grandfather’s goodwill, and always abusing him﻿—contradicting herself in the most natural manner.
@@ -3259,7 +3257,7 @@ They were eager to hear all about it. Amaryllis was at first very shy to tell, k
 Mrs. Flamma Iden﻿—revolutionary Flamma﻿—detested the Pamments enthusiastically, on principle first, and next, because the grandfather paid them such court.
 
 ===Chinese===
-弗拉玛·艾登夫人——革命派的弗拉玛——对帕门特家深恶痛绝，首先是出于原则，其次是因为祖父对他们那般谄媚。
+弗拉玛·艾登太太——革命派的弗拉玛——对帕门特家深恶痛绝，首先是出于原则，其次是因为祖父对他们那般谄媚。
 
 ===Original===
 Iden was indeed an extra thick Tory, quite opaque, and had voted in the Pamment interest these thirty years, yet he had his secret reasons for disliking them personally.
@@ -3271,7 +3269,7 @@ Iden was indeed an extra thick Tory, quite opaque, and had voted in the Pamment 
 Both Mr. and Mrs. Iden agreed in their scorn of the grandfather’s pottering about the grounds and in and out the conservatories, as if that was the highest honour on earth. Yet Mrs. Iden used often to accuse her husband of a desire to do the very same thing: “You’re just as stupid,” she would say; “you’d think it wonderful to have a private key﻿—you’re every bit as silly really, only you haven’t got the chance.”
 
 ===Chinese===
-艾登夫妇都鄙夷祖父在庭院里晃悠、在暖房里进进出出的做派，好像那是天大的荣耀似的。可艾登夫人又常指责丈夫也想干同样的事："你一样蠢，"她说，"你会觉得有把私用钥匙了不起——其实你跟他一样傻，只不过你没那个机会罢了。"
+艾登夫妇都鄙夷祖父在庭院里晃悠、在暖房里进进出出的做派，好像那是天大的荣耀似的。可艾登太太又常指责丈夫也想干同样的事：“你一样蠢，”她说，“你会觉得有把私用钥匙了不起——其实你跟他一样傻，只不过你没那个机会罢了。”
 
 ===Original===
 However, from a variety of causes they agreed in looking on Amaryllis’ disgrace as a high triumph and glory.
@@ -3289,7 +3287,7 @@ So she was petted all the morning by both parties﻿—a rare thing﻿—and in 
 Away went Amaryllis to the town, happy and yet not without regret that she had increased the disagreement between her father and grandfather. She met the vans and gipsies slowly leaving the site of the fair, the children running along with bare brown feet. She went under the archaeologically interesting gateway, and knocked at the door of Tiras Wise, shoemaker, “established 200 years.”
 
 ===Chinese===
-阿玛丽莉斯快快乐乐地进城去了，心里却并非没有一丝遗憾——她毕竟加深了父亲和祖父的嫌隙。她遇见大篷车和吉普赛人正慢慢离开集市旧址，孩子们光着褐色的小脚跑来跑去。她走过一座有考古价值的拱门，敲响了蒂拉斯·怀斯（Tiras Wise）鞋匠铺的门，门上写着"创立二百年"。
+阿玛丽莉斯快快乐乐地进城去了，心里却并非没有一丝遗憾——她毕竟加深了父亲和祖父的嫌隙。她遇见大篷车和吉普赛人正慢慢离开集市旧址，孩子们光着褐色的小脚跑来跑去。她走过一座有考古价值的拱门，敲响了蒂拉斯·怀斯（Tiras Wise）鞋匠铺的门，门上写着“创立二百年”。
 
 ===Original===
 Tiras Wise of the present generation was thin and nervous, weary of the centuries, worn out, and miserable-looking. Amaryllis, strong in the possession of a golden sovereign, attacked him sharply for his perfidious promises; her boots promised at Christmas were not mended yet.
@@ -3325,7 +3323,7 @@ Tiras, twiddling a lady’s boot in one hand, and his foot measure in the other,
 “The fact is,” said poor Wise, in his most melancholy manner, with a deep sigh, “the fact is, the men don’t know their work as they used to, they spoil the leather and cut it wrong, and leave jobs half done, and they’re always drinking; the leather isn’t so good as it used to be; the fact is,” with a still deeper sigh, “*we can’t make a boot*.”
 
 ===Chinese===
-“事实是，”可怜的怀斯一脸愁苦，深深叹了口气，“事实是，工人们手艺不如从前了，他们糟蹋皮料，裁剪错误，活儿干一半丢下，而且天天喝酒；皮料也不如从前了；事实是，”又一声更深的叹息，"*我们连一双靴子都做不出来*。"
+“事实是，”可怜的怀斯一脸愁苦，深深叹了口气，“事实是，工人们手艺不如从前了，他们糟蹋皮料，裁剪错误，活儿干一半丢下，而且天天喝酒；皮料也不如从前了；事实是，”又一声更深的叹息，“*我们连一双靴子都做不出来*。”
 
 ===Original===
 At which Amaryllis laughed outright, to think that people should have been in business two hundred years as shoemakers, and yet could not make a boot!
@@ -3343,7 +3341,7 @@ Her experience of life as yet was short, and she saw things in their first aspec
 She presently selected a pair for herself, 9s., and another pair for her mother, 10s. 6d., leaving sixpence over; add sixpence discount for ready-money, and she was still rich with a shilling. Carrying the parcel, she went up the street and passed old Iden’s door on elate instep, happy that she had not got to cross his threshold that day, happy to think she had the boots for her mother. Looking in at two or three dingy little shops, she fixed at last on one, and bought half-a-dozen of the very finest mild bloaters, of which Mrs. Iden was so fond. This finished the savings, and she turned quickly for home. The bloaters being merely bound round with one thin sheet of newspaper, soon imparted their odour to her hand.
 
 ===Chinese===
-她很快给自己挑了一双，九先令，又给母亲挑了一双，十先令六便士，还剩六便士；再加上现金付账的六便士折扣，她还剩一先令，算是富余了。她拎着包裹走上街，趾高气扬地从老艾登家门口走过——庆幸那天不用跨他的门槛，庆幸想着给母亲买了靴子。逛了两三家昏暗的小铺子，她最终选定一家，买了半打顶好的温和熏鲱鱼——艾登夫人最爱这个。这下积蓄花光了，她赶紧转身回家。熏鲱鱼只用一张薄报纸裹着，很快就染得她满手腥味。
+她很快给自己挑了一双，九先令，又给母亲挑了一双，十先令六便士，还剩六便士；再加上现金付账的六便士折扣，她还剩一先令，算是富余了。她拎着包裹走上街，趾高气扬地从老艾登家门口走过——庆幸那天不用跨他的门槛，庆幸想着给母亲买了靴子。逛了两三家昏暗的小铺子，她最终选定一家，买了半打顶好的温和熏鲱鱼——艾登太太最爱这个。这下积蓄花光了，她赶紧转身回家。熏鲱鱼只用一张薄报纸裹着，很快就染得她满手腥味。
 
 ===Original===
 A lady whose hand smells of bloaters is not, I hope, too ideal; I hope you will see now that I am not imaginative, or given to the heroinesque. Amaryllis, I can tell you, was quite absorbed in the bloaters and the boots; a very sweet, true, and loving hand it was, in spite of the bloaters﻿—one to kiss fervently.
@@ -3361,7 +3359,7 @@ They soon had the bloaters on over a clear fire of wood-coals, and while they co
 “Pah!” said Iden, just then entering, “pah!” with a gasp; and holding his handkerchief to his nose, he rushed out faster than he came in, for the smell of bloaters was the pestilence to him.
 
 ===Chinese===
-“呸！”艾登这时走进来，"呸！"地倒抽一口气；他拿手帕捂住鼻子，冲出去比进来时还快，因为熏鲱鱼的气味在他看来简直是瘟疫。
+“呸！”艾登这时走进来，“呸！”地倒抽一口气；他拿手帕捂住鼻子，冲出去比进来时还快，因为熏鲱鱼的气味在他看来简直是瘟疫。
 
 ===Original===
 They only laughed all the merrier over their supper.
@@ -3369,7 +3367,7 @@ They only laughed all the merrier over their supper.
 ===Chinese===
 她们晚饭时笑得更欢了。
 
-## XX
+## XX / 第二十章
 
 ===Original===
 Right at the top of the house there was a large, unfurnished room, which Amaryllis had taken as her own long since. It was her study, her thinking-room, her private chapel and praying-room, her one place of solitude, silence, and retirement.
@@ -3427,7 +3425,7 @@ Amaryllis could not draw—she could not do it; her imagination refused to see t
 
 每一次敲门声，每一串陌生的脚步声走上小径，每一封信到来，都像野兽磨牙啮咬的声音。
 
-艾登可以种土豆，在篱笆口闲聊，把信件原封不动搁在壁炉架上——一摞账单压在他头顶，他照样吃完晚饭安安稳稳睡大觉。艾登可以种土豆，可以捆干草，可以从容地干*他的*活，看上去不动声色。
+艾登可以种土豆，在篱笆口闲聊，把信件原封不动搁在壁炉架上——一摞账单压在他头顶，他照样吃完正餐安安稳稳睡大觉。艾登可以种土豆，可以捆干草，可以从容地干*他的*活，看上去不动声色。
 
 阿玛丽莉斯画不了——她画不了；她的想象力拒绝看见那个念头；她越是集中精神，那持续不断的磨牙声就听得越响。
 
@@ -3459,7 +3457,7 @@ Amaryllis did not for a moment anticipate success as an artist, nor think to tak
 ===Chinese===
 二月和三月的严寒中，她都在那儿画画，没有炉火，在慷慨希望的充盈中对安逸不屑一顾。她年轻温热的血液不在乎寒冷，只要忍耐能让她帮到所爱的人就行。
 
-弗拉马（Flamma）家族在伦敦有几位画家，在她看来收入颇丰，但报纸评论里从未见过他们的名字，也从未向皇家艺术学院（Academy）送过作品——甚至从未尝试过。他们的作品并不雄心勃勃，但报酬丰厚。
+弗拉玛（Flamma）家族在伦敦有几位画家，在她看来收入颇丰，但报纸评论里从未见过他们的名字，也从未向皇家艺术学院（Academy）送过作品——甚至从未尝试过。他们的作品并不雄心勃勃，但报酬丰厚。
 
 阿玛丽莉斯从没指望过作为画家获得成功，也没想过凭才华征服世界。她唯一的希望是偶尔挣几英镑——二十幅速写卖十先令她也愿意——好让父亲免受侮辱，给母亲添置一点她必需的衣裳。
 
@@ -3475,7 +3473,7 @@ She loved beauty for its own sake—she loved the sunlight, the grass and trees,
 
 如果境遇不同，她不会认真练习绘画；天性上她是一个被动的而非主动的艺术家。
 
-她爱美本身——她爱阳光、草地和树木、粼粼波光、田野和天空的色彩。听流水潺潺对她是一种珍贵的快乐，听高处松树间的风声，或风在橡树伸展的枝桠间穿行；她在这些事物中歇息，它们对她的灵魂犹如睡眠对身体。她见过的几幅好画令她愉悦，但激不起阳光引起的那种感动；人工音乐是好听的，但不如潺潺溪流。溪流什么都没说——但溪流里满是思想。
+她爱美本身——她爱阳光、草地和树木、粼粼波光、田野和天空的色彩。听流水潺潺对她是一种珍贵的快乐，听高处松树间的风声，或风在橡树伸展的枝桠间穿行；她在这些事物中歇息，它们对她的灵魂犹如睡眠对身体。她见过的几幅好画令她愉悦，但激不起阳光引起的那种感动；人工音乐是好听的，但不如潺潺溪流。人工音乐什么也没说——而溪流却满是思想。
 
 ===Original===
 No eager desire to paint like that or play like that was awakened by pictures or music; Amaryllis was a passive and not an active artist by nature. And I think that is the better part; at least, I know it is a thousand times more pleasure to me to see a beautiful thing than to write about it. Could I choose I would go on seeing beautiful things, and not writing.
@@ -3491,11 +3489,11 @@ Immediately the sacred day was past they fell in all their fury upon Iden. Pay m
 
 阿玛丽莉斯对名声或声望毫无野心；在阳光下沉默就够了。她碰巧继承了弗拉玛家的天赋——她提笔就画，不费思量也不费力；这对她来说就像我写一封信一样平常。
 
-利用这种能力的念头，直到前一个圣诞节才出现在她脑海里。烤牛肉和葡萄干布丁在库姆橡树庄（Coombe Oaks）是一种刻薄的嘲弄——虚伪而冰冷的幻觉，冷得像雪。"快乐的圣诞"——冬青果、槲寄生——而这些背后——是债务。熊熊炉火背后，写在火焰里的——是债务；远处钟声里——是债务。现在就对着葡萄干布丁快活吧，而狼群在磨牙，连最坚固的门闩也挡不住的狼群。
+利用这种能力的念头，直到前一个圣诞节才出现在她脑海里。烤牛肉和葡萄干布丁在库姆橡树庄（Coombe Oaks）是一种刻薄的嘲弄——虚伪而冰冷的幻觉，冷得像雪。“快乐的圣诞”——冬青果、槲寄生——而这些背后——是债务。熊熊炉火背后，写在火焰里的——是债务；远处钟声里——是债务。现在就对着葡萄干布丁快活吧，而狼群在磨牙，连最坚固的门闩也挡不住的狼群。
 
 神圣的日子一过，他们就以全部的凶猛扑向了艾登。把你欠的还给我！这是福音书里唯一一句深深铭刻在人心中的话。把你欠的还给我！这就是我们现代圣诞从伯利恒马槽里传来的消息。
 
-## XXI / 第XXI章
+## XXI / 第二十一章
 
 ===Original===
 So Amaryllis went up into the gaunt, cold room at the top of the house, and bent herself seriously to drawing. There was no fireplace, and if there had been they could not have allowed her coals; coals were dear. It was quite an event when the horse and cart went to the wharf for coal. There was plenty of wood for the hearth—wood grew on the farm—but coal was money.
@@ -3509,7 +3507,7 @@ Sometimes she looked out of the window and watched Iden digging in the garden un
 
 三月的寒风在老茅草屋的角落呼啸，阵阵暴雨不时扑打在她桌子旁边的那扇小小的西窗上。在一月寂静的寒冷中，在二月潮湿的寒意里，在三月的东风和飓风般的暴雨中，阿玛丽莉斯在她的小阁楼里不停地工作，全然不顾冻僵的手指和冰冷的双脚。
 
-她有时会望向窗外，看着艾登（Iden）在下面的花园里挖地，种土豆，修剪树木和灌木，或者在更远处的草地上，清理沟渠，好让水流得更顺畅些——他管这叫"挖沟"。
+她有时会望向窗外，看着艾登（Iden）在下面的花园里挖地，种土豆，修剪树木和灌木，或者在更远处的草地上，清理沟渠，好让水流得更顺畅些——他管这叫“挖沟”。
 
 ===Original===
 The harder it rained the harder he worked at this in the open, with a sack about his shoulders like a cloak; the labourers were under shelter, the master was out in the wet, hoping by guiding the water to the grass to get a larger crop of hay in June.
@@ -3581,13 +3579,13 @@ Mrs. Iden would come in and shuffle round the room, drawing one foot along the f
 "Ah! you'll never do anything at that. Never do anything. I've seen too much of it. Better come down and warm yourself."
 
 ===Chinese===
-可怜的阿玛丽莉斯！它们说很有前途，而她现在就需要半个英镑。如果一个先知向一个人保证，他现在卖不出去的画五十年后会值一千英镑，那对他有什么安慰呢？
+可怜的阿玛丽莉斯！它们说很有前途，而她现在就需要半枚索维林金币。如果一个先知向一个人保证，他现在卖不出去的画五十年后会值一千英镑，那对他有什么安慰呢？
 
 它们全都是彻底的失败。在那样一个沉闷的地方，收到那么多信，家里其他人不可能不注意到发生了什么。阿玛丽莉斯时不时听到楼梯上传来脚步声——一种拖沓、犹疑的脚步声——她的心跳开始加速，因为她知道那是她的母亲。不知怎么的，尽管她非常爱母亲，但她觉得她们之间并没有多少共鸣。她不理解她的母亲；母亲也不理解女儿。虽然她是为了母亲才工作的，但听到母亲的脚步声时，她对自己的工作感到羞愧。
 
-艾登夫人（Mrs. Iden）会走进来，在房间里拖着脚转悠，用一种烦人的方式拖着一只脚在地上蹭——她并不瘸——然后望望窗外，接着站在阿玛丽莉斯身后，说——
+艾登太太（Mrs. Iden）会走进来，在房间里拖着脚转悠，用一种烦人的方式拖着一只脚在地上蹭——她并不瘸——然后望望窗外，接着站在阿玛丽莉斯身后，说——
 
-"唉！你干这个永远干不出名堂。永远干不出名堂。我见得太多了。还是下来暖和暖和吧。"
+“唉！你干这个永远干不出名堂。永远干不出名堂。我见得太多了。还是下来暖和暖和吧。”
 
 ===Original===
 Now this annoyed Amaryllis so much because it seemed so inconsistent. Mrs. Iden blew up her husband for having no enterprise, and then turned round and discouraged her daughter for being enterprising, and this, too, although she was constantly talking about the superiority of the art employments of the Flammans in London to the clodhopper work around her.
@@ -3597,9 +3595,9 @@ Amaryllis could never draw a line till her mother had gone downstairs again, and
 If we were to stay to analyse deeply, perhaps we should find that Amaryllis was working for a mother of her own imagination, and not for the mother of fact.
 
 ===Chinese===
-这让阿玛丽莉斯非常恼火，因为这显得如此自相矛盾。艾登夫人指责她丈夫没有进取心，然后转过头来又打击女儿的进取心，而且她还总是在说弗拉曼家（Flammans）在伦敦的艺术工作比她周围的乡下活计要高明得多。
+这让阿玛丽莉斯非常恼火，因为这显得如此自相矛盾。艾登太太指责她丈夫没有进取心，然后转过头来又打击女儿的进取心，而且她还总是在说弗拉曼家（Flammans）在伦敦的艺术工作比她周围的乡下活计要高明得多。
 
-阿玛丽莉斯只有在母亲下楼后才能画上一笔，然后那些话就在她耳边不断重复——"干这个永远干不出名堂，干这个永远干不出名堂。"
+阿玛丽莉斯只有在母亲下楼后才能画上一笔，然后那些话就在她耳边不断重复——“干这个永远干不出名堂，干这个永远干不出名堂。”
 
 如果我们深入分析，也许会发现阿玛丽莉斯是在为一个她想象中的母亲工作，而不是为现实中的母亲。
 
@@ -3629,7 +3627,7 @@ Nothing so hard as to succeed by merit; no path so full of disappointments; noth
 I would infinitely rather be a tallow-chandler, with a good steady income and no thought, than an author; at the first opportunity I mean to go into the tallow business.
 
 ===Chinese===
-屠夫、面包匠、五金商或蜡烛商是靠个人才华或纯粹的个人能力来做生意的吗？他们靠的是一点资本、信用和大量的推销。律师先是当见习律师，然后做下属，他的"入行"费用要几百英镑，还要多年的辛勤工作。医生得"在医院实习"，如果可能的话，买下一个诊所。他们不靠才华。
+屠夫、面包匠、五金商或蜡烛商是靠个人才华或纯粹的个人能力来做生意的吗？他们靠的是一点资本、信用和大量的推销。律师先是当见习律师，然后做下属，他的“入行”费用要几百英镑，还要多年的辛勤工作。医生得“在医院实习”，如果可能的话，买下一个诊所。他们不靠才华。
 
 三个傻瓜——作家、艺术家和音乐家——在纸上画几条线，就指望世人立刻欣赏他们的聪明才智。
 
@@ -3653,9 +3651,9 @@ Amaryllis had not even been through the South Kensington "grind," and dared to s
 
 她甚至连一张文凭都没有——一张文凭，或者一张证书，一张南肯辛顿（South Kensington）的证书！想想看，连一张证书都没有！误入歧途的孩子！
 
-他们在博物馆里收藏的那些丑陋破烂玩意儿，足有艾登农场那么大，堆满了各个"时期"的垃圾。那是对真正艺术感受力的多大嘲讽！那里甚至没有一尊雕像。他们会吓得在裸体模特面前缩成一团。是*他们*在教艺术——可悲的冒牌货，他们那可怜的艺术最终不过是一张圣诞贺卡。
+他们在博物馆里收藏的那些丑陋破烂玩意儿，足有艾登农场那么大，堆满了各个“时期”的垃圾。那是对真正艺术感受力的多大嘲讽！那里甚至没有一尊雕像。他们会吓得在裸体模特面前缩成一团。是*他们*在教艺术——可悲的冒牌货，他们那可怜的艺术最终不过是一张圣诞贺卡。
 
-阿玛丽莉斯甚至没有经过南肯辛顿的"磨练"，就敢在没有证书的情况下提交原创画作。你看，无知，纯粹的乡下人的无知。
+阿玛丽莉斯甚至没有经过南肯辛顿的“磨练”，就敢在没有证书的情况下提交原创画作。你看，无知，纯粹的乡下人的无知。
 
 ===Original===
 Failure waited on her labours; the postman brought them all back again.
@@ -3682,19 +3680,19 @@ It was a complete failure. Once only she had a gleam of success. Iden picked up 
 Still, that was not money. The cold wind and the chill of failure still entered her garret study. But it was neither of these that at length caused the portfolio to be neglected, she would have worked on and on, hoping against hope, undaunted, despite physical cold and moral check. It was the procession of creditors.
 
 ===Chinese===
-农场生活的几乎每一个场景她都画过：割草人拿着宽刀割草；老工人坐在独轮车里嚼着面包奶酪，他的脸可以给特尼尔斯（Teniers）当素材；犁完地回来的耕马——大部分是冬景，因为那是冬天。如今有人愿意出五十英镑买其中一幅素描，尽管它们皱巴巴、脏兮兮、破破烂烂。
+农场生活的几乎每一个场景她都画过：饲牛工拿着宽刀割草；老工人坐在独轮车里嚼着面包奶酪，他的脸可以给特尼尔斯（Teniers）当素材；犁完地回来的耕马——大部分是冬景，因为那是冬天。如今有人愿意出五十英镑买其中一幅素描，尽管它们皱巴巴、脏兮兮、破破烂烂。
 
 那是一次彻底的失败。只有一次她看到了一丝成功的曙光。艾登捡起那幅溪边干芦苇的素描，看了看，把它放在壁炉架上的他的《农家日历》里。阿玛丽莉斯感觉自己像那个终于在学院展出作品的年轻画家。他的意见对她来说就是一切。他珍视她的素描。
 
 然而，那不是钱。寒风和失败的寒意仍然侵袭着她阁楼里的画室。但最终导致画夹被冷落的，并非这两者——她本会继续工作下去，怀着一线希望，不屈不挠，不顾身体的寒冷和精神的打击。是那些债主们的接踵而至。
 
-## XXII
+## XXII / 第二十二章
 
 ===Original===
 Steadily they came over from the town, dunning Iden and distracting Amaryllis in her garret. She heard the heavy footsteps on the path to the door, the thump, thump with the fist (there was neither knocker nor bell, country fashion); more thumping, and then her mother's excuses, so oft repeated, so wearisome, so profitless. "But where is he?" the creditor would persist. "He's up at the Hayes," or "He's gone to Green Hills." "Well, when will he be in?" "Don't know." "But I wants to know when this yer little account is going to be settled." Then a long narration of his wrongs, threats of "doing summat," i.e. summoning, grumble, grumble, and so slow, unwilling steps departing.
 
 ===Chinese===
-债主们一个接一个从镇上过来，催逼艾登（Iden），搅得阁楼上的阿玛丽莉斯（Amaryllis）心神不宁。她听见通往门口的小路上沉重的脚步声，拳头砰砰地擂门（乡下既没门环也没门铃）；擂得更响了，接着是母亲一遍又一遍的推托之词，那么令人厌倦，那么徒劳。"可他在哪儿？"债主总是追问。"他在海斯（Hayes），"或者"他去绿丘（Green Hills）了。" "那他什么时候回来？" "不知道。" "可我倒想知道这笔小账什么时候能了结。"然后便是长长一通倾诉冤屈、威胁要"做点什么"——也就是发传票——嘟嘟囔囔，嘟嘟囔囔，终于拖着不情愿的沉重脚步离去。
+债主们一个接一个从镇上过来，催逼艾登（Iden），搅得阁楼上的阿玛丽莉斯（Amaryllis）心神不宁。她听见通往门口的小路上沉重的脚步声，拳头砰砰地擂门（乡下既没门环也没门铃）；擂得更响了，接着是母亲一遍又一遍的推托之词，那么令人厌倦，那么徒劳。“可他在哪儿？”债主总是追问。“他在海斯（Hayes），”或者“他去绿丘（Green Hills）了。” “那他什么时候回来？” “不知道。” “可我倒想知道这笔小账什么时候能了结。”然后便是长长一通倾诉冤屈、威胁要“做点什么”——也就是发传票——嘟嘟囔囔，嘟嘟囔囔，终于拖着不情愿的沉重脚步离去。
 
 ===Original===
 Very rude men came down from the villages demanding payment in their rough way—a raw, crude way, brutally insulting to a lady. Iden had long since exhausted his credit in the town; neither butcher, baker, draper, nor anyone else would let them have a shilling's-worth until the shilling had been placed on the counter. He had been forced lately to deal with the little men of the villages—the little butcher who killed once a fortnight; the petty cottagers' baker, and people of that kind. Inferior meat and inferior bread on credit first; coarse language and rudeness afterwards.
@@ -3712,49 +3710,49 @@ One day, the village baker, having got inside the door as Mrs. Iden incautiously
 "Mr. Iden will send it up," said her mother.
 
 ===Chinese===
-"艾登先生会送上去的，"她母亲说。
+“艾登先生会送上去的，”她母亲说。
 
 ===Original===
 "Oh, he'll send it up. When will he send it up?"
 
 ===Chinese===
-"噢，他会送上去的。什么时候送？"
+“噢，他会送上去的。什么时候送？”
 
 ===Original===
 "He'll send it up."
 
 ===Chinese===
-"他会送上去的。"
+“他会送上去的。”
 
 ===Original===
 "He've a' said that every time, but it beant come yet. You tell un I be come to vetch it."
 
 ===Chinese===
-"他每回都这么讲，可到现在也没送来。你告诉他我是来拿的。"
+“他每回都这么讲，可到现在也没送来。你告诉他我是来拿的。”
 
 ===Original===
 "Mr. Iden's not in."
 
 ===Chinese===
-"艾登先生不在家。"
+“艾登先生不在家。”
 
 ===Original===
 "I'll bide till he be in."
 
 ===Chinese===
-"我等他回来。"
+“我等他回来。”
 
 ===Original===
 "He'll only tell you he'll send it up."
 
 ===Chinese===
-"他只会跟你说他会送上去的。"
+“他只会跟你说他会送上去的。”
 
 ===Original===
 "I'll bide and see un. You've served I shameful. It's nothing but cheating—that's what I calls it—to have things and never pay for um. It's cheating."
 
 ===Chinese===
-"我等着见他。你们对我太不像话了。拿了东西从来不付钱——这就是我所说的——骗人。就是骗人。"
+“我等着见他。你们对我太不像话了。拿了东西从来不付钱——这就是我所说的——骗人。就是骗人。”
 
 ===Original===
 Amaryllis tore downstairs, flushed with passion.
@@ -3766,7 +3764,7 @@ Amaryllis tore downstairs, flushed with passion.
 "How dare you say such a thing? How dare you insult my mother? Leave the house this moment!"
 
 ===Chinese===
-"你怎么敢说这种话？你怎么敢侮辱我母亲？立刻给我出去！"
+“你怎么敢说这种话？你怎么敢侮辱我母亲？立刻给我出去！”
 
 ===Original===
 And with both hands she literally pushed the man, unwilling, but not absolutely resisting, outside, grumbling as he moved that he never insulted nobody, only asked for his money.
@@ -3802,19 +3800,19 @@ The truth was he could not help himself; violence would have availed nothing. Bu
 Waller and Co., the tailor—he was his own Co.—walked over regularly once a week; very civil and very persistent, and persistent in vain. How he came to be a creditor was not easy to see, for Iden's coat was a pattern of raggedness, his trousers bare at the knee, and his shabby old hat rotten. But somehow or other there was a five-pound account two years overdue.
 
 ===Chinese===
-裁缝沃勒公司（Waller and Co.）——他既是沃勒也是那个"公司"——每周雷打不动地来一趟；态度十分客气，但也十分执着，只是执着也白搭。很难看出他怎么会是债主，因为艾登的外套破得堪称典范，裤子膝盖处露着肉，那顶破旧的老帽子都快烂了。但不知怎的，有一笔五英镑的账已经拖了两年。
+裁缝沃勒公司（Waller and Co.）——他既是沃勒也是那个“公司”——每周雷打不动地来一趟；态度十分客气，但也十分执着，只是执着也白搭。很难看出他怎么会是债主，因为艾登的外套破得堪称典范，裤子膝盖处露着肉，那顶破旧的老帽子都快烂了。但不知怎的，有一笔五英镑的账已经拖了两年。
 
 ===Original===
 Cobb, the butcher at Woolhorton, got off his trap as he went by, at least twice a week, to chivey Iden about his money. Though he would not let them have a mutton chop without payment, whenever there was five shillings to spare for meat it was always taken into his shop, as it was better to have good meat there, if you had to pay cash for meat, than inferior in the village. One day, Amaryllis was waiting for some steak, side by side with a poor woman, waiting for scraps, while Cobb served a grand lady of the town. "Yes, m'm—oh, yes, m'm, certainly, m'm," bows, and scrapes, and washing of hands, all the obsequiousness possible. When the fine lady had gone, "Lar, Mr. Cobb," says the poor woman, "how different you do speak to *they* to what you do speak to *me*."
 
 ===Chinese===
-伍尔霍顿（Woolhorton）的肉铺老板科布（Cobb），每次路过至少要下两次马车来纠缠艾登讨钱。虽然他不肯赊一块羊排给人，但只要手头攒出五先令买肉，总归要送到他店里去，因为既然买肉非付现金不可，在他那儿买好肉总比在村里买差肉强。有一天，阿玛丽莉斯在等一块牛排，身旁一个穷妇人在等碎肉，科布正伺候着镇上的一位贵妇人。"好的，夫人——噢，好的，夫人，当然，夫人，"鞠躬、哈腰、洗手，极尽谄媚之能事。贵妇人走后，"哎呀，科布先生，"那穷妇人说，"你跟*她们*说话跟跟我说话，可真是天壤之别啊。"
+伍尔霍顿（Woolhorton）的肉铺老板科布（Cobb），每次路过至少要下两次马车来纠缠艾登讨钱。虽然他不肯赊一块羊排给人，但只要手头攒出五先令买肉，总归要送到他店里去，因为既然买肉非付现金不可，在他那儿买好肉总比在村里买差肉强。有一天，阿玛丽莉斯在等一块牛排，身旁一个穷妇人在等碎肉，科布正伺候着镇上的一位贵妇人。“好的，夫人——噢，好的，夫人，当然，夫人，”鞠躬、哈腰、洗手，极尽谄媚之能事。贵妇人走后，“哎呀，科布先生，”那穷妇人说，“你跟*她们*说话跟跟我说话，可真是天壤之别啊。”
 
 ===Original===
 "Oh, yes," replied Cobb, not in the least abashed at having one manner for the poor and another for the rich. "Yes, you see, these ladies they require such a deal of *homage*."
 
 ===Chinese===
-"噢，是啊，"科布应道，对穷人一副面孔、对富人另一副面孔这件事丝毫不觉难为情。"是啊，你看，这些太太们需要大量的*敬意*。"
+“噢，是啊，”科布应道，对穷人一副面孔、对富人另一副面孔这件事丝毫不觉难为情。“是啊，你看，这些太太们需要大量的*敬意*。”
 
 ===Original===
 There was a long bill at Beavan's the grooter's, but that was not much pressed, only a large blue letter about once a month, as Beavan had a very good profit out of them through the butter. Mrs. Iden made excellent butter, which had a reputation, and Beavan took it all at about half-price. If it had been sold to anyone else he would have insisted on payment. So, by parting with the best butter in the county at half-price, they got their tea and sugar without much dunning.
@@ -3838,7 +3836,7 @@ This woke up Iden for the moment. First there was a rummaging about in his old b
 Iden walked into Woolhorton, but all these preparations had so consumed the time that the bank was shut, the solicitor's offices closed, and there was no means of raising any money that evening. The son passed the father's doorstep—the worn stone step, ground by the generations of customers—he saw the light behind the blind in the little room where Grandfather Iden sat—he might, had he paused and listened, have heard the old man poke the fire, the twenty-thousand-guinea-man—the son passed on, and continued his lonely walk home, the home that held a bailiff.
 
 ===Chinese===
-艾登步行去了伍尔霍顿，但这一番准备耗尽了时间，银行已经关门，律师事务所也下班了，当晚再无任何途径筹到钱。他经过父亲家门口——那块被几代顾客的脚磨凹了的石阶——看见小屋里百叶窗后透出灯光，艾登爷爷（Grandfather Iden）正坐在里面——他若是停下脚步细听，也许能听见那位坐拥两万基尼的老人拨弄炉火的声音——但他继续往前走了，继续他孤独的归途，回到那个驻着法警的家。
+艾登步行去了伍尔霍顿，但这一番准备耗尽了时间，银行已经关门，律师事务所也下班了，当晚再无任何途径筹到钱。他经过父亲家门口——那块被几代顾客的脚磨凹了的石阶——看见小屋里百叶窗后透出灯光，艾登爷爷（Grandfather Iden）正坐在里面——他若是停下脚步细听，也许能听见那位坐拥两万几尼的老人拨弄炉火的声音——但他继续往前走了，继续他孤独的归途，回到那个驻着法警的家。
 
 ===Original===
 A makeshift bed had to be made up for the bailiff in the kitchen, and there he remained the night, and was up and had lit the fire for Luce the servant before she was down. The man was certainly very civil, but still there was the shock of it.
@@ -3864,7 +3862,7 @@ But his presence did not die out of the kitchen; they always seemed to feel as i
 Ofttimes they sat there in winter instead of the sitting-room, drawn by its antique homeliness. Mrs. Iden warmed elder wine, and Iden his great cup of Goliath ale, and they roasted chestnuts and apples, while the potatoes—large potatoes—Iden's selected specialities—were baking buried in the ashes. Looking over her shoulder Amaryllis could see the white drift of snow against the window, which was on a level with the ground outside, and so got Iden to tell her stories of the deep snow in the United States, and the thick ice, sawn with saws, or, his fancy roaming on, of the broad and beautiful Hudson River, the river he had so admired in his youth, the river the poets will sing some day; or of his clinging aloft at night in the gale on the banks of Newfoundland, for he had done duty as a sailor. A bold and adventurous man in his youth, why did he gossip at the stile now in his full and prime of manhood?
 
 ===Chinese===
-冬天他们常在这里而不是在客厅里坐坐，被它古旧而温馨的气息吸引。艾登太太温着接骨木酒，艾登端着他的大号哥利亚（Goliath）麦芽酒杯，他们烤栗子和苹果，而那些大个儿土豆——艾登精心挑选的上等品种——埋在灰烬里烘烤。阿玛丽莉斯回头就能看见窗外堆积的白雪——窗户与室外的地面齐平——于是她就缠着艾登讲美国的深雪、厚冰，用锯子锯冰的故事，或者他思绪飞扬时，就讲宽阔美丽的哈德逊河（Hudson River），那条他年轻时如此倾慕的河，那条终有一天诗人会为之歌唱的河；或者讲他年轻时在纽芬兰（Newfoundland）海岸的暴风雨之夜悬在半空中的经历，因为他曾经当过水手。年轻时一个勇敢而富有冒险精神的人，为什么在他盛年鼎盛之时，却只能在路阶旁闲聊打发日子？
+冬天他们常在这里而不是在客厅里坐坐，被它古旧而温馨的气息吸引。艾登太太温着接骨木酒，艾登端着他的大号歌利亚（Goliath）麦酒杯，他们烤栗子和苹果，而那些大个儿土豆——艾登精心挑选的上等品种——埋在灰烬里烘烤。阿玛丽莉斯回头就能看见窗外堆积的白雪——窗户与室外的地面齐平——于是她就缠着艾登讲美国的深雪、厚冰，用锯子锯冰的故事，或者他思绪飞扬时，就讲宽阔美丽的哈德逊河（Hudson River），那条他年轻时如此倾慕的河，那条终有一天诗人会为之歌唱的河；或者讲他年轻时在纽芬兰（Newfoundland）海岸的暴风雨之夜悬在半空中的经历，因为他曾经当过水手。年轻时一个勇敢而富有冒险精神的人，为什么在他盛年鼎盛之时，却只能在路阶旁闲聊打发日子？
 
 ===Original===
 It would be a long, long tale to tell, and even then only those who have lived in the country and had practical experience could fully comprehend the hopelessness of working a small farm, unless you are of a wholly sordid nature. Iden's nature was not sordid; the very reverse. The beginning, or one of the beginnings, of the quarrel between father and son arose because of this; Grandfather Iden could not forgive his son for making the place beautiful with trees and flowers.
@@ -3877,7 +3875,7 @@ By-and-by the baked potatoes were done, and they had supper on the old and clums
 Great mealy potatoes, cracked open, white as the snow without, floury and smoking; dabs of Mrs. Iden's delicious butter, a little salt and pepper, and there was a dish for a king. The very skins were pleasant—just a taste.
 
 ===Chinese===
-烤土豆渐渐好了，他们在那张又旧又笨的桌子上吃晚饭——村里做的，没有抛光，只有做饭留下的油渍权当给它刷了一层漆。每天早上"杰吉"（Jearje）——就是那个巡夜工——都在这张桌旁吃早饭，每天晚上也在这儿吃晚饭。有什么关系？乔治（George）一整天勤勤恳恳地干活，他那双粗壮的大臂搁在桌上，吃饭时摊得老开，也不会伤到它。
+烤土豆渐渐好了，他们在那张又旧又笨的桌子上吃晚饭——村里做的，没有抛光，只有做饭留下的油渍权当给它刷了一层漆。每天早上“杰吉”（Jearje）——就是那个饲牛工——都在这张桌旁吃早饭，每天晚上也在这儿吃晚饭。有什么关系？乔治（George）一整天勤勤恳恳地干活，他那双粗壮的大臂搁在桌上，吃饭时摊得老开，也不会伤到它。
 粉质的大土豆掰开来，白得像外面的雪，松软粉糯、热气腾腾；抹上一点艾登太太的美味黄油，撒点盐和胡椒，那就是一道帝王级的佳肴。就连土豆皮都好吃——尝一口就知道。
 
 ===Original===
@@ -3893,14 +3891,14 @@ Amaryllis was very fond of the old kitchen; it was the very centre of home. This
 They all felt it, but Amaryllis most of all, and it was weeks before the kitchen seemed to resume its former appearance. Jearje was the one who restored it. He ate so heartily, and spoke so cheerily at breakfast and at supper, it almost made them forget their troubles to see anyone so grateful and pleased with all they did for him. "Thank you, ma'am; dest about a good bit a' bacon, this yer"—locally the *d* and *j* were often interchangable, dest for jest, or just—"That'll be a' plenty for I, ma'am, doan't want more'n I can yet"—don't want more than I can eat, don't want to be greedy—"Thank you, miss; dest about some ripping good ale, this yer; that it be."
 
 ===Chinese===
-阿玛丽莉斯一直非常喜欢这间旧厨房；它是家的中心。这个陌生的男人，这个闯进来的管家，沉重地踩在了她最珍贵的感情上。他虽然走了，他的影子却还留在墙上。
-他们都感受到了，但阿玛丽莉斯感受最深，过了好几个星期厨房才似乎恢复了旧日的模样。把它恢复原样的人是杰吉。他吃饭那么香，说话那么爽快，早饭晚饭都是如此，看到有人对他们为他做的一切如此感激和满足，几乎让他们忘了自己的烦恼。"多谢了，太太；这块熏肉挺好，正合适"——在当地，*d*和*j*经常互换，"dest"就是"jest"（just）的意思——"这就够我吃的了，太太，不想贪多"——不想吃得比需要多，不想贪心——"多谢了，小姐；这啤酒真是够劲儿，没错。"
+阿玛丽莉斯一直非常喜欢这间旧厨房；它是家的中心。这个陌生的男人，这个闯进来的法警，沉重地踩在了她最珍贵的感情上。他虽然走了，他的影子却还留在墙上。
+他们都感受到了，但阿玛丽莉斯感受最深，过了好几个星期厨房才似乎恢复了旧日的模样。把它恢复原样的人是杰吉。他吃饭那么香，说话那么爽快，早饭晚饭都是如此，看到有人对他们为他做的一切如此感激和满足，几乎让他们忘了自己的烦恼。“多谢了，太太；这块熏肉挺好，正合适”——在当地，*d*和*j*经常互换，“dest”就是“jest”（just）的意思——“这就够我吃的了，太太，不想贪多”——不想吃得比需要多，不想贪心——“多谢了，小姐；这啤酒真是够劲儿，没错。”
 
 ===Original===
 He so thoroughly enjoyed and appreciated the bacon, and the cheese, and the ale; he was like a great, big human dog; you know how we like to see a big dog wag his tail at his food, or put his paws on our knees and laugh, as it were, with his eyes in our face. They petted him, these two women, exactly as if he had been a dog, giving him all the bones, literally and metaphorically, the actual bones of the meat, and any scraps there were, to take home with him (besides his regular meals), and now and then some trifles of clothing for his aged mother. The dog most thoroughly appreciated this treatment; he rolled in it, revelled in it, grew shiny and fat, and glistened with happiness.
 
 ===Chinese===
-他如此真心实意地享受和赞美熏肉、奶酪和麦芽酒；他就像一条大大的、憨厚的人形大狗；你知道我们多喜欢看一条大狗在食物面前摇尾巴，或者把爪子搭在我们膝盖上，冲着我们的脸咧嘴笑，仿佛在用眼睛跟我们说话一样。这两个女人宠他，就像宠一条狗一样，把所有的骨头——名副其实和比喻意义上的骨头——真正的肉骨头和所有剩菜剩饭——都给他带回家（除了他的正餐之外），还不时给他年迈的母亲带些零碎衣物。这条"狗"极其领情；他在这种宠爱里打滚、沉醉，长得油光水滑、肥肥胖胖，浑身洋溢着幸福。
+他如此真心实意地享受和赞美熏肉、奶酪和麦芽酒；他就像一条大大的、憨厚的人形大狗；你知道我们多喜欢看一条大狗在食物面前摇尾巴，或者把爪子搭在我们膝盖上，冲着我们的脸咧嘴笑，仿佛在用眼睛跟我们说话一样。这两个女人宠他，就像宠一条狗一样，把所有的骨头——名副其实和比喻意义上的骨头——真正的肉骨头和所有剩菜剩饭——都给他带回家（除了他的正餐之外），还不时给他年迈的母亲带些零碎衣物。这条“狗”极其领情；他在这种宠爱里打滚、沉醉，长得油光水滑、肥肥胖胖，浑身洋溢着幸福。
 
 ===Original===
 Iden petted him, too, to some degree, out of doors, and for much the same reason; his cheery content and willingness, and the absence of the usual selfish niggardliness of effort. George worked willingly and fairly, and, if occasion needed, stayed another hour, or put his shoulder to the wheel of his own accord, and so, having a good employer, and not one minded to take advantage of him, was rewarded in many ways. Iden did not reduce his wages by a shilling or eighteenpence in winter, and gave him wood for firing, half a sack of potatoes, garden produce, or apples, and various other things from time to time.
@@ -3930,7 +3928,7 @@ There are such, as George still among the labourer class, in despite of the chan
 Now this great human dog, sprawling his strong arms abroad on the oaken table, warming his heavily-booted feet at the hearth, always with a cheery word and smile, by his constant presence there slowly wore away the impression of the bailiff, and the dear old kitchen came to be itself again.
 
 ===Chinese===
-就这样，这条大大的人形大狗，粗壮的双臂摊在橡木桌上，穿着厚重靴子的双脚在壁炉前烤着火，始终带着快活的话语和笑容，日复一日地守在那里，慢慢磨去了那个管家留下的印象，亲爱的旧厨房终于又恢复了它本来的模样。
+就这样，这条大大的人形大狗，粗壮的双臂摊在橡木桌上，穿着厚重靴子的双脚在壁炉前烤着火，始终带着快活的话语和笑容，日复一日地守在那里，慢慢磨去了那个法警留下的印象，亲爱的旧厨房终于又恢复了它本来的模样。
 
 ## XXIV / 第二十四章
 
@@ -3944,19 +3942,19 @@ But all these shocks and worries and trampling upon her emotions made the pencil
 One day, as she was returning from Woolhorton, Iden's solicitor, from whom he had borrowed money, overtook her, walked his horse, and began to talk to her in his perky, affected, silly way. Of all the fools in Woolhorton town there was none equal in pure idiotcy to this namby-pamby fellow—it was wonderful how a man of Iden's intelligence could trust his affairs to such a man, the more so as there was at least one good lawyer in the place. This is very characteristic of the farming race; they will work like negroes in the field, and practise the utmost penury to save a little, and be as cautious over a groat as the keenest miser, and then go and trust their most important affairs to some perfect fool of a solicitor. His father, perhaps, or his uncle, or somebody connected with the firm, had a reputation about the era of Waterloo, and upon this tradition they carry their business to a man whom they admit themselves "doan't seem up to much, yon." In the same way, or worse, for there is no tradition even in this case, they will consign a hundred pounds' worth of milk to London on the mere word of a milkman's agent, a man of straw for all they know, and never so much as go up to town to see if there is such a milk business in existence.
 
 ===Chinese===
-一天，阿玛丽莉斯从伍尔霍顿往回走，艾登的律师——他就是从这位律师那儿借的钱——骑马追上了她，放慢马速，用他那副轻浮、做作、愚蠢的腔调跟她攀谈起来。伍尔霍顿镇上所有蠢人之中，论纯粹的白痴程度，没有一个比得上这个扭捏作态的家伙。令人难以置信的是，以艾登那样的精明人，竟会把事务托付给这样的人，况且本地至少还有一位好律师。这就是庄稼人的典型做派：他们在地里像黑奴一样卖力干活，省吃俭用一文钱掰成两半花，对一枚四便士银币精打细算堪比最抠门的守财奴，然后转头就把最要紧的事务交给一个十足的傻瓜律师去办。或许他父亲，或者他叔叔，或者什么跟那事务所有渊源的人，在滑铁卢战役那会儿有点名气，他们就凭这层老关系把生意送到一个连他们自己都承认"那家伙看起来不太行"的人手上。同样地，或者更糟——因为这回连老关系都没有了——他们仅凭牛奶代理人的一句话，就把价值一百英镑的牛奶托付运往伦敦，那人搞不好就是个空架子，他们连伦敦是否有这家牛奶行都没去核实过。
+一天，阿玛丽莉斯从伍尔霍顿往回走，艾登的律师——他就是从这位律师那儿借的钱——骑马追上了她，放慢马速，用他那副轻浮、做作、愚蠢的腔调跟她攀谈起来。伍尔霍顿镇上所有蠢人之中，论纯粹的白痴程度，没有一个比得上这个扭捏作态的家伙。令人难以置信的是，以艾登那样的精明人，竟会把事务托付给这样的人，况且本地至少还有一位好律师。这就是庄稼人的典型做派：他们在地里像黑奴一样卖力干活，省吃俭用一文钱掰成两半花，对一枚四便士银币精打细算堪比最抠门的守财奴，然后转头就把最要紧的事务交给一个十足的傻瓜律师去办。或许他父亲，或者他叔叔，或者什么跟那事务所有渊源的人，在滑铁卢战役那会儿有点名气，他们就凭这层老关系把生意送到一个连他们自己都承认“那家伙看起来不太行”的人手上。同样地，或者更糟——因为这回连老关系都没有了——他们仅凭牛奶代理人的一句话，就把价值一百英镑的牛奶托付运往伦敦，那人搞不好就是个空架子，他们连伦敦是否有这家牛奶行都没去核实过。
 
 ===Original===
 This jackanapes began to talk to Amaryllis about her father. "Now, don't you think, Miss Iden, you could speak to your father about these money matters; you know he's getting into a pound, he really is (the jackanapes pretended to hunt); he'll be pounded. Now, don't you think you could talk to him, and persuade him to be more practical?"
 
 ===Chinese===
-这个小丑开始跟阿玛丽莉斯谈论起她父亲来。"我说，艾登小姐，您看是不是跟您父亲谈谈这些钱财的事儿；您知道他正往困境里钻呢，真的（这小丑装模作样地打猎）；他会被困住的。您看是不是跟他说说，劝他实际一点？"
+这个小丑开始跟阿玛丽莉斯谈论起她父亲来。“我说，艾登小姐，您看是不是跟您父亲谈谈这些钱财的事儿；您知道他正往困境里钻呢，真的（这小丑装模作样地打猎）；他会被困住的。您看是不是跟他说说，劝他实际一点？”
 
 ===Original===
 The chattering of this tomtit upset Amaryllis more than the rudeness of the gruff baker who forced his way in, and would not go. That such a contemptible nincompoop should dare to advise her father to be practical! The cleverest man in the world—advise him to be practical; as if, indeed, he was not practical and hardworking to the very utmost.
 
 ===Chinese===
-这只山雀的聒噪，比那个粗暴的面包匠硬闯进来赖着不走的无礼行径更让阿玛丽莉斯心烦。这样一个可鄙的蠢货居然敢建议她父亲"实际一点"！世界上最聪明的人——劝他实际一点；好像他还不够实际、不够拼命似的。
+这只山雀的聒噪，比那个粗暴的面包匠硬闯进来赖着不走的无礼行径更让阿玛丽莉斯心烦。这样一个可鄙的蠢货居然敢建议她父亲“实际一点”！世界上最聪明的人——劝他实际一点；好像他还不够实际、不够拼命似的。
 
 ===Original===
 To her it was a bitter insult. The pencil trembled in her hand.
@@ -4010,13 +4008,13 @@ On butter-making mornings, once a week, there was always a great to-do; Mrs. Ide
 "Better drow that there fool stuff in the vire, and zee if you can't help your mother. Better do zummat to be some use on. Pity as you wasn't a boy chap to go out and yarn summat. Humph! humph!" growl, mutter, growl. "Drow" was local for throw, "summat" for something, "yarn" for earn. Unless I give you a vocabulary you may not be able to follow him.
 
 ===Chinese===
-"莫不如把那些个傻东西扔进火里，看看你能不能帮帮你妈。干点有用的事强些。可惜你不是个男娃子，出去挣几个钱。哼！哼！"咕哝着，嘟囔着，又咕哝。"drow"是方言里的"扔"，"summat"是"什么"，"yarn"是"挣"。不给你列个词汇表，你恐怕听不懂他在说什么。
+“莫不如把那些个傻东西扔进火里，看看你能不能帮帮你妈。干点有用的事强些。可惜你不是个男娃子，出去挣几个钱。哼！哼！”咕哝着，嘟囔着，又咕哝。“drow”是方言里的“扔”，“summat”是“什么”，“yarn”是“挣”。不给你列个词汇表，你恐怕听不懂他在说什么。
 
 ===Original===
 The contemptuous allusion to her sketches as fool stuff, contrasted with the benefit and advantage of earning something—something real and solid—hit the artist very hard. That was the thought that troubled her so much, and paralysed her imagination. They were unsaleable—she saw the worthlessness of them far more than Iden. They were less in value than the paper on which they were traced; fool stuff, fit for the fire only.
 
 ===Chinese===
-那番轻蔑的言辞，把她的画稿贬为"傻东西"，与"挣点钱——实实在在的东西"形成鲜明对比，重重地击中了这位画师。这正是最令她困扰、最令她想象力瘫痪的那个念头。它们卖不出去——她比艾登更清楚它们一文不值。它们连画在上面的纸都不如；不过是傻东西，只配扔进火里。
+那番轻蔑的言辞，把她的画稿贬为“傻东西”，与“挣点钱——实实在在的东西”形成鲜明对比，重重地击中了这位画师。这正是最令她困扰、最令她想象力瘫痪的那个念头。它们卖不出去——她比艾登更清楚它们一文不值。它们连画在上面的纸都不如；不过是傻东西，只配扔进火里。
 
 ===Original===
 That was the very thought that troubled her so, and Iden hit the nail home with his rude speech. That was the material view; unless a thing be material, or will fetch something material, it is good for the fire only.
@@ -4040,13 +4038,13 @@ The drawings were so unreal, and a sovereign so real. Nothing in all the world a
 Did you ever read Al Hariri? That accomplished scholar, the late Mr. Chenery (of The Times), translated twenty-six of his poems from the Arabic, and added most interesting notes. This curious book is a fusion of the Arabian Nights, Ecclesiastes, and Rabelais. There is the magical unexpectedness of the Arabian Nights, the vanity of vanities, all is vanity, of the Preacher, and the humour of the French satificer. Wisdom is scattered about it; at one moment you acknowledge a great thought, the next you are reproached for a folly, and presently laugh at a deep jest.
 
 ===Chinese===
-你可曾读过哈里里（Al Hariri）？已故的钱纳里先生（Chenery）——《泰晤士报》的那位才子——从阿拉伯语翻译了他的二十六首诗，并附上了极为有趣的注释。这部奇特的书是《一千零一夜》、《传道书》和拉伯雷（Rabelais）的融合。其中有《一千零一夜》般的奇幻出人意料，有传道者"虚空的虚空，凡事皆虚空"的感叹，还有那位法国讽刺作家的幽默。智慧散落其间；上一刻你还在颔首赞叹一个伟大的思想，下一刻便被嘲弄了一番愚行，转眼又为一句深妙的笑话忍俊不禁。
+你可曾读过哈里里（Al Hariri）？已故的钱纳里先生（Chenery）——《泰晤士报》的那位才子——从阿拉伯语翻译了他的二十六首诗，并附上了极为有趣的注释。这部奇特的书是《一千零一夜》、《传道书》和拉伯雷（Rabelais）的融合。其中有《一千零一夜》般的奇幻出人意料，有传道者“虚空的虚空，凡事皆虚空”的感叹，还有那位法国讽刺作家的幽默。智慧散落其间；上一刻你还在颔首赞叹一个伟大的思想，下一刻便被嘲弄了一番愚行，转眼又为一句深妙的笑话忍俊不禁。
 
 ===Original===
 Al Hariri has a bearing upon Amaryllis, because he sang of the dinar, the Arabian sovereign, the double-faced dinar, the reverse and the obverse, head and tail, one side giving everything good, and the other causing all evil. For the golden disk has two sides, and two Fates belong to it. First he chants its praises:—
 
 ===Chinese===
-哈里里与阿玛丽莉斯有某种关联，因为他歌咏了迪纳尔（dinar），那阿拉伯的金币，那双面的迪纳尔——正面与反面，正面与反面——一面赐予一切美好，另一面招致一切灾祸。因为金色的圆盘有两面，两重命运附于其上。他先吟咏了它的赞歌：
+哈里里与阿玛丽莉斯有某种关联，因为他歌咏了迪纳尔（dinar），那阿拉伯的金币，那双面的迪纳尔——正面与反面，人头与字面——一面赐予一切美好，另一面招致一切灾祸。因为金色的圆盘有两面，两重命运附于其上。他先吟咏了它的赞歌：
 
 ===Original===
 > How noble is that yellow one, whose yellowness is pure,
@@ -4298,13 +4296,13 @@ But the golden coin has another side—the obverse—another Fate, for evil, cli
 > "I have no mind for intimacy with thee—begone!"
 
 ===Chinese===
-> "我不愿与你亲近——滚开！"
+> “我不愿与你亲近——滚开！”
 
 ===Original===
 "The worst quality that it possesses" remains to this day, and could Amaryllis have obtained the sovereign, still it would only have helped her by passing from her, from her hand to that of the creditor's, fleeing like a runaway slave.
 
 ===Chinese===
-"它所具有的最坏品质"至今未变，即便阿玛丽莉斯能得到那枚金币，它也只是从她手中转到债权人手里，像逃奴一样从她身边溜走——这就是它帮助她的唯一方式。
+“它所具有的最坏品质”至今未变，即便阿玛丽莉斯能得到那枚金币，它也只是从她手中转到债权人手里，像逃奴一样从她身边溜走——这就是它帮助她的唯一方式。
 
 ===Original===
 But Amaryllis surrounded with the troubles of her father and mother, saw only the good side of the golden sovereign, only that it was all powerful to bless.
@@ -4324,7 +4322,7 @@ It seems to me very wicked that it should be so.
 ===Chinese===
 在我看来，事情弄到这步田地，实在非常邪恶。
 
-## XXV / 第XXV章
+## XXV / 第二十五章
 
 ===Original===
 Though the portfolio was pushed aside and dust had gathered on the table, except where her arm touched it, Amaryllis came daily, and often twice a day, to her flowers to pray.
@@ -4348,7 +4346,7 @@ With these she came to pray each day, at the window-niche. After she had sat awh
 Her prayer was deeper than words and was not put in language, but came rushing through her heart;﻿—“That her dear mother might not suffer any more, that the strain of ceaseless trouble might be removed from her mind, that peace and rest might come to her in her old age. Let her step become firm, and the nervousness depart, and her eyes shine like they used to, so clear and bright, and do not let the grey hairs show more than they do now, or increase in number. Let her smile and be happy and talk cheerfully, and take an interest in the house and all the order of household things, and also see and understand that her husband meant to please her, even in such a little thing as splitting up useful wood for the fire, that he intended to please her, and that she might not misunderstand him any more. He intended to be kind in many ways, but misfortune had blinded her, and she took things the wrong way. And give her more change and friends to ask her out from home on visits, so that she might be amused, and make them come to see her and pass the time in contentment. Give her also enough money to buy good clothes so as to look nice as she ought to do, and if possible a conveyance of some kind﻿—not a grand carriage, she did not wish for that﻿—but a conveyance to drive about now and then, because she was not so strong as she used to be, and could not walk far.
 
 ===Chinese===
-她的祈祷超出了言语，不是用话语说出的，而是从心底奔涌而出；——"愿亲爱的母亲不再受苦，愿无尽烦恼带来的重压从她心中卸去，愿她在晚年得到安宁与休憩。让她的步履重新稳健，让焦虑消散，让她的眼睛重新像从前那样明亮清澈，不要让白发再增添，不要更多了。让她微笑、快乐、言语欢快，对这个家、对家中一切井井有条的事物都重新生出兴趣，也让她明白、体谅她丈夫本意是想让她高兴的，哪怕是劈些好柴火生炉子这样的小事，他本意是想讨她欢心，让她不要再误解他了。他本想在许多事上都体贴她，可不幸蒙蔽了她，她把事情想岔了。给她多些消遣，请朋友邀她出门走走，让她散散心，让他们来看她，让她舒心地消磨时光。也给她足够的钱买些好衣裳，让她打扮得漂漂亮亮，如果可能的话，弄一辆代步的车——不用什么豪华马车，她不稀罕那个——只要偶尔能坐着出去转转，因为她不像从前那么硬朗了，走不了远路。
+她的祈祷超出了言语，不是用话语说出的，而是从心底奔涌而出；——“愿亲爱的母亲不再受苦，愿无尽烦恼带来的重压从她心中卸去，愿她在晚年得到安宁与休憩。让她的步履重新稳健，让焦虑消散，让她的眼睛重新像从前那样明亮清澈，不要让白发再增添，不要更多了。让她微笑、快乐、言语欢快，对这个家、对家中一切井井有条的事物都重新生出兴趣，也让她明白、体谅她丈夫本意是想让她高兴的，哪怕是劈些好柴火生炉子这样的小事，他本意是想讨她欢心，让她不要再误解他了。他本想在许多事上都体贴她，可不幸蒙蔽了她，她把事情想岔了。给她多些消遣，请朋友邀她出门走走，让她散散心，让他们来看她，让她舒心地消磨时光。也给她足够的钱买些好衣裳，让她打扮得漂漂亮亮，如果可能的话，弄一辆代步的车——不用什么豪华马车，她不稀罕那个——只要偶尔能坐着出去转转，因为她不像从前那么硬朗了，走不了远路。
 
 ===Original===
 And let me, thought Amaryllis, let me be able to give her a watch, for other people have watches, and my mother has not got one, and it does seem so strange it should be so after all the hard work she has done. Let me, too, get her some nice things to eat, some fish and wine, for she cannot eat our plain bacon now every day, she has not got an appetite, and her teeth too are bad, and I should so like to give her a set of artificial teeth that her food might do her more good. But what I really want is that she may be happy, and be like my mother herself really is when she is herself.
@@ -4384,7 +4382,7 @@ And he would do it, not because other people should praise him, but because he w
 There are so many things I know he wants to do if only he was not so worried with debts, and if he could feel it was his own land; he wants to plant a copse, and to make a pond by the bro溪, and have trout in it, and to build a wall by the rickyard. Think how my dear father has worked all these years, and do help him now, and give him some money, and this place, and please do not let him grow any more grey than his hair is now, and save his eyes, for he is so fond of things that are beautiful, and please make my mother happy with him.”
 
 ===Chinese===
-我知道他有好多事想做，只要他不被债务缠着，只要他能觉得这是他自己的地；他想种一片小树林，在溪边挖个池塘，养些鳟鱼，在草垛场边砌一堵墙。想想我亲爱的父亲这些年是怎么熬过来的，求您现在帮帮他，给他些钱，给他这地方，求您别让他的白发再多添一根了，保住他的眼睛，因为他那么爱美，求您让他和母亲都快快乐乐的。"
+我知道他有好多事想做，只要他不被债务缠着，只要他能觉得这是他自己的地；他想种一片小树林，在溪边挖个池塘，养些鳟鱼，在草垛场边砌一堵墙。想想我亲爱的父亲这些年是怎么熬过来的，求您现在帮帮他，给他些钱，给他这地方，求您别让他的白发再多添一根了，保住他的眼睛，因为他那么爱美，求您让他和母亲都快快乐乐的。”
 
 ===Original===
 When Amaryllis rose from her knees her face was quite white, emotion had taken away her colour, and tears were thick on her cheek. She sat a little while by the table to recover herself, still thinking, and remembered that again last night she had dreamed the same dream about fire in the thatch. Somehow there seemed to be an alarm in the night, and they ran out of doors and found the corner of the roof on fire, over the window with the wire network instead of glass. It ran up from the corner towards the chimney, where the roof was mossy by the ridge. There was no flame, but a deep red seething heat, as if the straw burned inwardly, and was glowing like molten metal. Each straw seemed to lie in the furious heat, and a light to flicker up and down, as if it breathed fire. The thatch was very thick there, she knew, and recollected it quite well in her dream; Iden himself had laid on two thick coats in his time, and it was heavy enough before then. He talked about the thatching of it, because it was an argument with him that straw had a great power of endurance, and was equal to slates for lasting. This thickness, she saw, was the reason the fire did not blaze up quickly, and why, fortunately, it was slow in moving up the roof. It had not yet eaten through, so that there was no draught﻿—once it got through, it would burn fast﻿—if only they could put it out before then all might yet be saved. In the midst of her anxiety Iden came with the largest ladder in the rickyard, and mounted up, carrying a bucket of water. She tried to follow, holding on to the rungs of the ladder with one hand, and dragging up a heavy bucket with the other﻿—the strain and effort to get up woke her.
@@ -4414,7 +4412,7 @@ Yet, though she knew it was but a dream, and dreams have ceased to come true, sh
 Soon afterwards she went downstairs, and on the lower flight paused, to listen to voices﻿—not those of her mother and Iden﻿—creditors, doubtless, come to cry aloud, “Pay me that thou owest!”﻿—the very sum and total of religion. Her heart beat quicker﻿—the voices came again, and she thought she recognized them, and that they were not those of creditors. She entered the sitting-room, and found that two visitors, from widely separated places, had arrived; one with a portmanteau, the other with an old, many-coloured carpetbag. They were Amadis Iden, from Iden Court, over the Downs, the Court Idens, as they were called, and Alere Flamma, from London; the Flammas were carpetbag people.
 
 ===Chinese===
-不久她下了楼，在最后一段楼梯上停住脚步，听声音——不是母亲和艾登的——毫无疑问是债主来了，大声叫喊着："把你所欠的还我！"——这简直就是宗教的全部要义。她心跳得更快了——声音又响起来，她觉得听出来了，不是债主的声音。她走进客厅，发现有两位客人，从相隔很远的地方赶来；一个提着手提箱，一个拎着一只旧的、花花绿绿的毛毯旅行袋。他们是从丘陵那边来的阿玛迪斯·艾登（Amadis Iden），来自艾登庄园（Iden Court），也就是所谓的"庄园艾登家"，还有从伦敦来的阿莱尔·弗拉玛（Alere Flamma）；弗拉玛家的人出门都拎毛毯旅行袋。
+不久她下了楼，在最后一段楼梯上停住脚步，听声音——不是母亲和艾登的——毫无疑问是债主来了，大声叫喊着：“把你所欠的还我！”——这简直就是宗教的全部要义。她心跳得更快了——声音又响起来，她觉得听出来了，不是债主的声音。她走进客厅，发现有两位客人，从相隔很远的地方赶来；一个提着手提箱，一个拎着一只旧的、花花绿绿的毛毯旅行袋。他们是从丘陵那边来的阿玛迪斯·艾登（Amadis Iden），来自艾登庄园（Iden Court），也就是所谓的“庄园艾登家”，还有从伦敦来的阿莱尔·弗拉玛（Alere Flamma）；弗拉玛家的人出门都拎毛毯旅行袋。
 
 ===Original===
 Her father was making them very welcome, after his wont, and they were talking of the house the Idens of yore had built in a lonely spot, expressly in order that they might drink, drink, drink undisturbed by their unreasonable wives.
@@ -4422,7 +4420,7 @@ Her father was making them very welcome, after his wont, and they were talking o
 ===Chinese===
 父亲像往常一样热烈欢迎他们，他们在聊从前的艾登家在偏僻的地方盖的一座房子，专为不受蛮横妻子打扰、喝酒、喝酒、再喝酒。
 
-## XXVI
+## XXVI / 第二十六章
 
 ===Original===
 They talked on and on, these three, Iden, Amadis Iden, and Alere Flamma, with Amaryllis listening, from the end of April till near the end of May; till "a month passed away," and still they were talking. For there is nothing so good to the human heart as well agreed conversation, when you know that your companion will answer to your thought as the anvil meets the hammer, ringing sound to merry stroke; better than wine, better than sleep, like love itself—for love is agreement of thought—"God listens to those who pray to him; let us eat and drink, and think of nothing," says the Arabian proverb. So they ate and drank—very moderate the drinking—and thought of nothing, and talked, which should be added to complete felicity. Not, of course, all of them always together, sometimes all four, sometimes Alere, Amadis, and Amaryllis, sometimes only the last two.
@@ -4432,7 +4430,7 @@ The round summerhouse was their Parliament House whenever the east winds sank an
 It was a large round house, properly builded of brick, as a summerhouse should be—put not thy faith in lath work—and therefore dry and warm; to sit in it was like sitting in a shell, warm and comfortable, with a sea of meadow-grass, smooth and coloured, stretching in front, islanded about with oak, and elm, and ash.
 
 ===Chinese===
-他们三个——艾登（Iden）、阿玛迪斯·艾登（Amadis Iden）和阿莱尔·弗拉玛（Alere Flamma），以及旁听的阿玛丽莉斯（Amaryllis）——从四月底一直聊到五月底将近；"一个月过去了"，他们还在聊。因为对于人心而言，没有什么比志趣相投的交谈更好的了——你知道你的伙伴会像铁砧迎着铁锤那样回应你的思绪，清脆的回响应和着欢快的敲击；这比酒好，比睡眠好，如同爱情本身——因为爱情正是思想的契合——"真主垂听向他祈祷的人；让我们吃喝，不去想任何事"，阿拉伯谚语如是说。于是他们吃吃喝喝——酒喝得极少——什么也不想，只是聊天，这该加到圆满的幸福中去。当然不是始终四人聚在一起，有时四人全在，有时是阿莱尔、阿玛迪斯和阿玛丽莉斯，有时只有后两人。
+他们三个——艾登（Iden）、阿玛迪斯·艾登（Amadis Iden）和阿莱尔·弗拉玛（Alere Flamma），以及旁听的阿玛丽莉斯（Amaryllis）——从四月底一直聊到五月底将近；“一个月过去了”，他们还在聊。因为对于人心而言，没有什么比志趣相投的交谈更好的了——你知道你的伙伴会像铁砧迎着铁锤那样回应你的思绪，清脆的回响应和着欢快的敲击；这比酒好，比睡眠好，如同爱情本身——因为爱情正是思想的契合——“真主垂听向他祈祷的人；让我们吃喝，不去想任何事”，阿拉伯谚语如是说。于是他们吃吃喝喝——酒喝得极少——什么也不想，只是聊天，这该加到圆满的幸福中去。当然不是始终四人聚在一起，有时四人全在，有时是阿莱尔、阿玛迪斯和阿玛丽莉斯，有时只有后两人。
 
 每当东风停歇、花朵像阳光般灿烂绽放时，那座圆形凉亭便是他们的议会大厅；正如乌云散去阳光普照，当凛冽的东风止息，五月的花朵便立刻绽放发光。
 
@@ -4464,9 +4462,9 @@ And all this, summerhouse and all, had dropped out of the pocket of Iden's ragge
 ===Chinese===
 凉亭一侧是一丛茂密的冬青，艾登把它种在那儿的；他建造了凉亭，栽下了常春藤；后面那棵结白花的苹果树也是他种的；附近的红叶山毛榉也是；唯独那棵大悬铃木在他之前就在那里了，但他在树下安了一张长椅，让金银花攀到那儿开了花；他种了那棵垂枝白蜡树，阿玛丽莉斯若在树叶繁茂时站在树下，你根本看不见她——它形成了一座如此完美的凉亭；角落里那棵西班牙栎树；暗壕护墙沿线的黄杨篱；红墙边的红醋栗；远处那棵大牡丹；西洋李和梨树；金黄色的蜜花丛；这些全在，而这不过是花园的一个方块、一幅马赛克，其中一半还是草坪；此外角落里还有一片大黄；水果、花卉、草本和药草，薰衣草、欧芹——绿得宜人，丛生——玫瑰、淡色鼠尾草——去读薄伽丘（Boccaccio）笔下那片鼠尾草叶的悲情故事——若想知道还有多少更多之物，去问大自然吧。
 
-一个吃吃喝喝、什么也不想的地方，听金翅雀歌唱，看它们衔着苔藓、地衣和纤细的纤维到苹果树杈上筑巢；听燕子啁啾着飞过，或停在梨树尖尖的高顶上；听激昂的椋鸟——像艾登夫人本人一样吹着口哨、尖声尖叫——在烟囱上；听苍头燕雀"叮叮"叫，听鸫鸟叫，听远处的乌鸫——它们喜欢橡树；"布谷，布谷"，"嘎嘎，嘎嘎"，蜜蜂嗡嗡嘤嘤，斑鸠咕咕低鸣，偶尔一声马嘶提醒你这里还有马匹——满耳是丰沛的乐音；一片草与叶的世界，嗡嗡作响，如蜂巢般充满声响。
+一个吃吃喝喝、什么也不想的地方，听金翅雀歌唱，看它们衔着苔藓、地衣和纤细的纤维到苹果树杈上筑巢；听燕子啁啾着飞过，或停在梨树尖尖的高顶上；听激昂的椋鸟——像艾登太太本人一样吹着口哨、尖声尖叫——在烟囱上；听苍头燕雀“叮叮”叫，听鸫鸟叫，听远处的乌鸫——它们喜欢橡树；“布谷，布谷”，“嘎嘎，嘎嘎”，蜜蜂嗡嗡嘤嘤，斑鸠咕咕低鸣，偶尔一声马嘶提醒你这里还有马匹——满耳是丰沛的乐音；一片草与叶的世界，嗡嗡作响，如蜂巢般充满声响。
 
-当东风止息、阳光照耀、花朵绽放——"五月蓬勃的一天"，那便是天堂里的间奏。
+当东风止息、阳光照耀、花朵绽放——“五月蓬勃的一天”，那便是天堂里的间奏。
 
 而这一切，连同凉亭在内，全是从艾登破旧老外套的口袋里掉出来的。
 
@@ -4506,7 +4504,7 @@ His hands shook as he held his knife and fork—oddly enough, the hands of great
 
 因此他那可怕的苍白面容如同光天化日下的幽灵一般撞入她的眼帘。一眼就能看出问题所在——生命力已经耗尽；就像一棵树在没有断枝、没有伤痕的情况下枯萎了，因为缺乏催生新叶的神秘力量而枯萎凋零，他也这样瘫在椅子里。躯体——那棵树——还在，但生命已不在其中了。
 
-阿莱尔·弗拉玛（Alere Flamma）年近四十九岁，他的苍白出于不同的原因，而且是另一种苍白；不像阿玛迪斯那样失血，而是血中有所欠缺，一种败坏的状态。说白了，就是弗利特街（Fleet Street）泡得太久；就是酒喝得太多——庞塔居尔（Pantagruel）的"瓶中神谕"。
+阿莱尔·弗拉玛（Alere Flamma）年近四十九岁，他的苍白出于不同的原因，而且是另一种苍白；不像阿玛迪斯那样失血，而是血中有所欠缺，一种败坏的状态。说白了，就是舰队街（Fleet Street）泡得太久；就是酒喝得太多——庞塔居尔（Pantagruel）的“瓶中神谕”。
 
 他握刀叉时双手发抖——说来也怪，大天才的手往往都会发抖；偶尔他把杯子送到唇边时，牙齿会磕在杯沿上，发出叮当的声响。
 
@@ -4522,11 +4520,11 @@ In London he never wore a collar, only a bright red scarf round his neck; the co
 ===Chinese===
 这样浮肿发抖的手居然能握住铅笔，画出毫无瑕疵的精细线条，说来着实令人惊奇。
 
-许多从未沾过那"神谕"的人手抖得几乎一样厉害——天生神经质的体质——却能完成出类拔萃的艺术作品。
+许多从未沾过那“神谕”的人手抖得几乎一样厉害——天生神经质的体质——却能完成出类拔萃的艺术作品。
 
 阿莱尔的体质——弗拉玛家的体质——天生神经质，又像被炸药一般被酒瓶震得粉碎，杯沿磕在牙齿上叮当作响。每过两三年，当觉得自己像一棵被锯了一半的树快要倒下时，阿莱尔就收拾起毛毯旅行袋，跑到库姆橡树庄去。当他大白天坐在工作台前，老鼠开始沿墙往上爬的时候，阿莱尔就把拖鞋塞进旅行袋，找出几件衣领来。
 
-在伦敦他从不戴衣领，只在脖子上围一条鲜红的围巾；他结交的那帮人会躲着他——他们会上下打量他，轻蔑地想："戴衣领——没吃早饭。"他们会鄙夷地把他看作跟城里职员一个档次——那是所有使用工具的人最瞧不起的阶层。
+在伦敦他从不戴衣领，只在脖子上围一条鲜红的围巾；他结交的那帮人会躲着他——他们会上下打量他，轻蔑地想：“戴衣领——没吃早饭。”他们会鄙夷地把他看作跟城里职员一个档次——那是所有使用工具的人最瞧不起的阶层。
 
 ===Original===
 "Got a collar on—had no breakfast." The City clerk, playing the Masher on thirty shillings a week, goes without food to appear the gentleman.
@@ -4538,13 +4536,13 @@ By no possible means could Alere work himself into a dress-coat.
 Could he have followed the celebrated advice—"You put on a dress-coat and go into society"—he would soon have become a name, a fame, a taker of big fees, a maker of ten thousand yearly.
 
 ===Chinese===
-"戴衣领——没吃早饭。"那个城里职员，拿着三十先令的周薪摆阔少架子，不吃东西也要装绅士。
+“戴衣领——没吃早饭。”那个城里职员，拿着三十先令的周薪摆阔少架子，不吃东西也要装绅士。
 
-阿莱尔这个艺术家，和那些抡锤子、锉刀或排字的人一起喝酒——一群不信神的家伙，天哪，多么不信神，那些凌晨四点就起床排字的排字工；凌晨四点吃牡蛎喝黑啤酒；专门有酒馆为他们开门——在黎明女神奥罗拉（Aurora）的光芒在东方闪现之前就开门——噢！弗利特街，弗利特街，那是个什么地方！
+阿莱尔这个艺术家，和那些抡锤子、锉刀或排字的人一起喝酒——一群不信神的家伙，天哪，多么不信神，那些凌晨四点就起床排字的排字工；凌晨四点吃牡蛎喝黑啤酒；专门有酒馆为他们开门——在黎明女神奥罗拉（Aurora）的光芒在东方闪现之前就开门——噢！舰队街，舰队街，那是个什么地方！
 
 阿莱尔无论怎样也把自己塞不进一件燕尾服。
 
-倘若他遵从了那句名言——"穿上燕尾服去社交"——他早已成为一个名字、一个名声、一个收取高额酬金的人、一个年入万镑的人物。
+倘若他遵从了那句名言——“穿上燕尾服去社交”——他早已成为一个名字、一个名声、一个收取高额酬金的人、一个年入万镑的人物。
 
 ===Original===
 To a man who could draw like Alere, possessed, too, of the still rarer talent—the taste to see what to draw—there really is no limit in our days; for as for colour, you do not require a genius for colour in an age of dinginess—why, the point, nowadays, is to avoid colour, and in a whole Academy you shall scarcely find as much as would tint a stick of sealing-wax.
@@ -4556,11 +4554,11 @@ What are the sayings of the seven wise men of Greece compared to *that*?
 ===Chinese===
 对于一个能像阿莱尔那样画画、又拥有更为罕见的天赋——品味，即懂得画什么——的人来说，在我们这个时代实在没有上限；至于色彩嘛，在这个灰暗的年代你根本不需要色彩方面的才能——说真的，如今的要点恰恰是回避色彩，整个皇家艺术学院里找出来的色彩加在一起，恐怕还不够给一根封蜡上色。
 
-"穿上黑外套去社交"——这就是赢得委托的秘诀，而委托就是财富。从来没有哪条忠告比这句话更精妙。了不起的蒂奇伯恩（Tichborne）说过一些关于有钱没脑和有脑没钱的人的话；没脑的人应当被管理起来给有脑的人提供钱财。然而即便是蒂奇伯恩那番宏论，跟切斯特菲尔德（Chesterfield）的一句话比起来也黯然失色："穿上黑外套去社交。"
+“穿上黑外套去社交”——这就是赢得委托的秘诀，而委托就是财富。从来没有哪条忠告比这句话更精妙。了不起的蒂奇伯恩（Tichborne）说过一些关于有钱没脑和有脑没钱的人的话；没脑的人应当被管理起来给有脑的人提供钱财。然而即便是蒂奇伯恩那番宏论，跟切斯特菲尔德（Chesterfield）的一句话比起来也黯然失色：“穿上黑外套去社交。”
 
 希腊七贤的名言跟*那句*相比算得了什么？
 
-## XXVII
+## XXVII / 第二十七章
 
 ===Original===
 By no possible means could Alere Flamma work himself into a dress coat. The clubs, the houses of the great, the mutual admiration dinners﻿—those great institutions of the day﻿—were all closed to him because of the Dress Coat.
@@ -4580,7 +4578,7 @@ For a week's work﻿—say half-an-hour a day﻿—he got perhaps about ten poun
 
 在里面，他本可以每月画一幅肖像，收一千几尼——一年十二幅就是一万两千几尼；你看，我正在查阅乘法表，准备投身油脂生意呢。
 
-他实际上做的是设计书封——那些华丽的书封有朝一日能卖出与自身等重的钞票——大部分手工活他自己做——"烫金"——为贵族鉴赏家们的私人图书馆效力。这些作品不逊于巴黎的任何杰作。
+他实际上做的是设计书封——那些华丽的书封有朝一日能卖出与自身等重的钞票——大部分手工活他自己做——“烫金”——为贵族鉴赏家们的私人图书馆效力。这些作品不逊于巴黎的任何杰作。
 
 干一周的活——比方说每天半小时——他大概能挣十英镑左右。十英镑他便心满意足——十英镑能买不少白兰地，或者黑啤，甚至葡萄酒，大约是一个人一次能灌下去的量；此外还有烟草、剧院的画廊票，以及诸如此类数不清的小开销。十英镑代表着丰富的街头生活。
 
@@ -4594,7 +4592,7 @@ Smoking was forbidden in the old House of Flamma because of the worm-eaten beams
 But Alere, being a son of the house, though not in command, did not choose to be amenable to rules and orders in fact, in fiction he was. He smoked and kept the glue-pot ready on the stove; if a certain step was known to be approaching the pipe was thrust out of sight, and some dry glue set melting, the powerful incense quite hiding the flavour of tobacco. A good deal of dry glue is used in London in this way.
 
 ===Chinese===
-有时他画——还雕刻——书籍插图，用雕刻刀和用铅笔一样娴熟；有时他刻出那些古怪奇特的"首字母"、"装饰"、"顶饰"，如今在出版物中随处可见，完美地捕捉了文艺复兴时期的古典怪诞风格，连行家都被骗过；有时他在舰队街（Fleet Street）弗拉玛家族的印刷室里干活，拉艺术家样张，或者印制精美的插图藏书——限量编号，印版销毁——那是真正的体力活，穿着衬衫袖子干。
+有时他画——还雕刻——书籍插图，用雕刻刀和用铅笔一样娴熟；有时他刻出那些古怪奇特的“首字母”、“装饰”、“顶饰”，如今在出版物中随处可见，完美地捕捉了文艺复兴时期的古典怪诞风格，连行家都被骗过；有时他在舰队街（Fleet Street）弗拉玛家族的印刷室里干活，拉艺术家样张，或者印制精美的插图藏书——限量编号，印版销毁——那是真正的体力活，穿着衬衫袖子干。
 
 他想停就停，灌一口黑啤。这就是阿莱尔的做派。
 
@@ -4642,7 +4640,7 @@ Views in English country lanes, views on the Danube, bands playing in band-lovin
 
 在他租住的房间里，真的有几百幅素描，画在各种大小的纸上，从匆忙撕开的信封内页到象开纸。写字台塞满了这些画，胡乱塞进去，既未分类也未整理；当然要用的时候什么也找不到。书柜的抽屉——那是他自己的家具——里也塞满了；书桌的抽屉；角落里的一只盒子；有些搁在壁炉架上，被烟熏得积满灰尘；有些夹在他的书里，大部分书都这样夹着画稿；真的是几百幅素描，题材丰富多样。
 
-英国乡间小路的风景、多瑙河畔的景色、在嗜好音乐的维也纳演奏的乐队、古老的海格特拱门（Highgate Archway）、坎特伯雷大教堂的写生、卢浮宫的雕塑、北海里与北风搏斗的船只——帆与风暴之间的一场恶战——草地上的马匹、一个年迈的管家、一个抽陀螺的男孩、黑森林里的烧炭工、裸体写生——巴黎模特、犹太女子，几乎真人大小，一个运货马车夫举起一只巨大的酒罐，酒罐的影子盖住了他的脸，像阿特拉斯山（Mount Atlas）翻过拇指一般，阐释古典神话的图稿、表达歌德思想的轮廓——玫瑰丛中玛格丽特（Marguerite）与浮士德（Faust）的轮廓——"他爱我；他不爱我"，壮硕的佛兰芒美女，双臂粗壮，胸脯宽阔如祖德海（Zuyder-Zee）在歌中唱的那般深邃，纽伦堡的屋顶，革命英雄在一八四八年那个著名的年份给步枪上膛——阿莱尔的帽子被子弹打穿，我想是在维也纳；这些素描无穷无尽。
+英国乡间小路的风景、多瑙河畔的景色、在嗜好音乐的维也纳演奏的乐队、古老的海格特拱门（Highgate Archway）、坎特伯雷大教堂的写生、卢浮宫的雕塑、北海里与北风搏斗的船只——帆与风暴之间的一场恶战——草地上的马匹、一个年迈的管家、一个抽陀螺的男孩、黑森林里的烧炭工、裸体写生——巴黎模特、犹太女子，几乎真人大小，一个运货马车夫举起一只巨大的酒罐，酒罐的影子盖住了他的脸，像阿特拉斯山（Mount Atlas）翻过拇指一般，阐释古典神话的图稿、表达歌德思想的轮廓——玫瑰丛中玛格丽特（Marguerite）与浮士德（Faust）的轮廓——“他爱我；他不爱我”，壮硕的佛兰芒美女，双臂粗壮，胸脯宽阔如须德海（Zuyder-Zee）在歌中唱的那般深邃，纽伦堡的屋顶，革命英雄在一八四八年那个著名的年份给步枪上膛——阿莱尔的帽子被子弹打穿，我想是在维也纳；这些素描无穷无尽。
 
 ===Original===
 Sometimes when Alere had done no work for a month or two, and his ten pounds were spent, if he wanted a few guineas he would take a small selection of these round to the office of a certain illustrated paper; the Editor would choose, and hand over the money at once, well aware that it was ready money his friend needed. They were not exactly friends﻿—there are no friends in London, only acquaintances﻿—but a little chummy, because the Editor himself had had a fiery youth, and they had met in sunny Wien. That was the only paper that ever got sketches out of Alere.
@@ -4684,13 +4682,13 @@ These flowers the Editor bought eagerly, and the little landscapes. From a stile
 ===Chinese===
 唯有野花永远不会变得平庸。橡树下的白酢浆草、山谷篱笆旁的紫罗兰、风掠过的丘陵上的百里香，它们今年和去年一样清新，今天和二十年前一样可爱，甚至更可爱了，因为如今它们仿佛生长在我们用希望、祈祷、情感和思绪为它们造就的泥土里。
 
-阿莱尔房间里一摞摞的速写本里满是野花，画的是他在库姆橡树（Coombe Oaks）的小路和树林里发现的样子——沿着小径、湖边和小池塘旁、山坡上——如实画下的样子，没有刻意排列成人工的图案，没有连根拔起，也没有为了写生而修剪摆布——完完全全是它们映入他眼帘时的模样。这是一件很难做的事，但阿莱尔做到了。
+阿莱尔房间里一摞摞的速写本里满是野花，画的是他在库姆橡树庄（Coombe Oaks）的小路和树林里发现的样子——沿着小径、湖边和小池塘旁、山坡上——如实画下的样子，没有刻意排列成人工的图案，没有连根拔起，也没有为了写生而修剪摆布——完完全全是它们映入他眼帘时的模样。这是一件很难做的事，但阿莱尔做到了。
 
 画报杂志在印刷花卉版画时常犯两个错误之一；要么花朵不加任何背景衬托地印出来，显得单薄乏味，无论画得多精巧都引不起兴趣；要么给花朵盖上一块厚重的黑色墨幕，将它完全抹去。
 
 编辑急切地买下了这些花，还有那些小风景。从一座梯级栅栏旁、一座草垛边、一道篱笆的缺口处，从各种意想不到的角落，阿莱尔捕捉到湖景、谷地、树林、树丛、老宅的画面，以他神奇的手法将它们画在几平方英寸的纸上。它们对书籍插图极有价值。它们绝对忠于自然和真实。
 
-## XXVIII / XXVIII
+## XXVIII / 第二十八章
 
 ===Original===
 Perhaps the reason Alere never took to colours was because of his inherent and unswerving truthfulness of character. Genuine to a degree, he could not make believe﻿—could not deceive﻿—could not masquerade in a dress-coat.
@@ -4720,7 +4718,7 @@ How horrible the fields would look if they wore such hues in reality as are acce
 
 ===Chinese===
 色彩！经过煤气厂时，你或许注意到路边沟渠里的水面浮着一层青绿的浮沫，惨淡的棱镜般的浮沫；这就是现代风景画的调色盒。
-要是田野真的披上画廊画布上那些色彩，该有多可怕！想象把这些画布上的色调转移到草坪、树林、山丘、溪流和天空上！*Dies irae, dies illae*（震怒之日，那日）——那确实会是个可怕的日子，末日审判的日子，我们需要德鲁里巷的幕布在我们眼前拉下，才能把它挡在视线之外。
+要是田野真的披上画廊画布上那些色彩，该有多可怕！想象把这些画布上的色调转移到草坪、树林、山丘、溪流和天空上！震怒之日，那日（*Dies irae, dies illae*）——那确实会是个可怕的日子，末日审判的日子，我们需要德鲁里巷的幕布在我们眼前拉下，才能把它挡在视线之外。
 
 ===Original===
 There are some who can go near to paint dogs and horses, but a meadow of mowing grass, not one of them can paint that.
@@ -4740,7 +4738,7 @@ At the feet of this Gamaliel of Fleet Street, Amaryllis had sat much, from time 
 阿莱尔无法把他的素描塞进虚假色彩的礼服里，挂上任何神圣的展厅墙壁。
 有一样东西阿莱尔从未尝试画过——一只飞翔的鸟。他承认这是不可能的；他的品味拒绝一切用于此目的的传统姿态；俯冲的鸽子、日本串烤般的鸟、像枕头一样沉重地滑翔的燕子。你画不出一只飞翔的鸟。燕子被尝试的次数最多，画得也最糟糕。
 你怎么能画出生命本身？什么是生命？你甚至无法定义它。燕子的翅膀有着生命的运动——它的颤动——它那奇妙精微的振动——瞬间的变化——空气的滑动；——没有人能画出一只飞翔的燕子。
-在这位舰队街的迦玛列（Gamaliel）脚下，阿玛丽莉斯时常坐下来，每当旅行袋打包好，阿莱尔退隐到他的巴登-巴登——也就是库姆橡树园，那里有苹果花、鸣叫的雀鸟和野花。
+在这位舰队街的迦玛列（Gamaliel）脚下，阿玛丽莉斯时常坐下来，每当旅行袋打包好，阿莱尔退隐到他的巴登-巴登——也就是库姆橡树庄，那里有苹果花、鸣叫的雀鸟和野花。
 
 ===Original===
 There were no “properties” in Alere’s room at his lodgings; no odd bits collected during his wanderings to come in useful some day as makeup, realistic rock work, as it were, in the picture. No gauntlets or breastplates, scraps of old iron; no Turkish guns or yataghans, no stags’ horns, china, or carvings to be copied some day into an illustration. No “properties.”
@@ -4748,8 +4746,8 @@ No studio effects. The plaster bust that strikes the key and tones the visitors�
 A plain room, not even with a north light, plain old furniture, but not very old﻿—not ostensibly ancient, somewhere about 1790 say﻿—and this inherited and not purchased; Flamma cared not one atom for furniture, itself, old or new; dusty books everywhere, under the table, on the mantelpiece, beside the coal scuttle; heaps on chairs, quartos on the sofa, crowds more in his bedroom, besides the two bookcases and drawers; odd books most of them, Cornelius Agrippa, *Le Petit Albert*, French illustrated works, editions of Faust, music, for Flamma was fond of his many-keyed flute.
 
 ===Chinese===
-阿莱尔租住的房间里没有"道具"；没有他在漫游中收集的零星物件，以备将来在画中充当化装、逼真的岩石之类。没有铁手套或胸甲，没有旧铁片；没有土耳其枪或弯刀，没有鹿角、瓷器或雕刻，以备将来在插图中临摹。没有"道具"。
-没有画室效果。那尊营造氛围、将访客心境调至"艺术"的石膏半身像，那些版画，那些墙壁或护墙板装饰，滑动的帷幕，角落里的画架，大画夹——这些著名的"效果"都付之阙如。
+阿莱尔租住的房间里没有“道具”；没有他在漫游中收集的零星物件，以备将来在画中充当化装、逼真的岩石之类。没有铁手套或胸甲，没有旧铁片；没有土耳其枪或弯刀，没有鹿角、瓷器或雕刻，以备将来在插图中临摹。没有“道具”。
+没有画室效果。那尊营造氛围、将访客心境调至“艺术”的石膏半身像，那些版画，那些墙壁或护墙板装饰，滑动的帷幕，角落里的画架，大画夹——这些著名的“效果”都付之阙如。
 一间朴素的房间，连北向的窗户都没有，朴素的旧家具，但不算很古老——显然不是古董，大约算1790年吧——而且是继承的，不是买的；弗拉玛（Flamma）对家具本身，无论是旧是新，毫不在意；到处都是积灰的书，桌子下，壁炉架上，煤桶旁；椅子上堆着，沙发上摊着四开本，卧室里还有更多，加上两个书柜和抽屉；大多是些冷门书，科尼利厄斯·阿格里帕（Cornelius Agrippa），《小阿尔伯特》（Le Petit Albert），法国插图书，浮士德版本，乐谱，因为弗拉玛喜欢他的多键长笛。
 
 ===Original===
@@ -4759,7 +4757,7 @@ Presents came occasionally﻿—a boar’s head from Germany; fine Havana cigars
 Sometimes there came a pressing invitation from a noble connoisseur to his country seat; Flamma’s views were wanted about the rearrangement of the library, the rebinding of some treasure picked up in a cover all too poor for its value, the building of another wing, for the artist is the true architect, as the princes of Italy knew of old time. Till the artist is called in we shall never again see real architecture in the world. Did not Benvenuto design fortifications? Did not Michelangelo build St. Peter’s at Rome?
 
 ===Chinese===
-偶尔有大人物来访，要求在舰队街的营业处见见阿莱尔·弗拉玛；那些有头衔的人，在印刷车间里显得格格不入，地上铺着金箔，弥漫着油墨味，机器沉闷地敲击，地板腐朽，隔板上贴满插图，沾着啤酒污渍，老厂房在引擎运转时震颤；弗拉玛穿着衬衫袖子，和"阁下"交谈。
+偶尔有大人物来访，要求在舰队街的营业处见见阿莱尔·弗拉玛；那些有头衔的人，在印刷车间里显得格格不入，地上铺着金箔，弥漫着油墨味，机器沉闷地敲击，地板腐朽，隔板上贴满插图，沾着啤酒污渍，老厂房在引擎运转时震颤；弗拉玛穿着衬衫袖子，和“阁下”交谈。
 弗拉玛的意见，他能提供的信息，他懂的东西；在国外，他们很看重他。
 偶尔有礼物送来——一头来自德国的野猪头；上好的哈瓦那雪茄——阿莱尔总是备有最好的雪茄和土耳其烟草，源源不断；英国鹿肉；有一次是一把来自意大利的奇特匕首，大概是脾气好的阿莱尔收到过的最奇怪的礼物！
 有时会收到一位贵族鉴赏家的诚挚邀请，去他的乡间宅邸；他们需要弗拉玛的意见，关于重新布置图书馆、重新装帧一本用太廉价的封面包裹的珍宝、增建一翼，因为艺术家才是真正的建筑师，就像意大利的王公们从古就知道的那样。只要不请艺术家介入，我们就再也见不到真正的建筑了。本韦努托（Benvenuto）不是设计过防御工事吗？米开朗基罗（Michelangelo）不是在罗马建造了圣彼得大教堂（St. Peter's）吗？
@@ -4774,7 +4772,7 @@ You call in your “practical” architect, and he builds you a brick box; not f
 如果公爵大人想要一座宫殿，他必须先请来艺术家——阿莱尔·弗拉玛——为他画出来；如果主教大人需要一座大教堂，他必须先请来诗人兼制图师，必须去找阿莱尔·弗拉玛。
 我们所谓的建筑师不过是测量员、工程师、受过教育的泥瓦匠，用硬直尺和角尺工作的、数学上精确却毫无感情的人。
 意大利的王公们懂得更多——他们请来诗人和画家，让梦想家为他们做梦。
-你们请来"实用"的建筑师，他给你建一个砖盒子；就算付十万英镑设计费，他也建不出宫殿或大教堂。
+你们请来“实用”的建筑师，他给你建一个砖盒子；就算付十万英镑设计费，他也建不出宫殿或大教堂。
 
 ===Original===
 The most ignorant of men are the “practical” people. It is meet and fitting that they should be worshipped and set on high. The calf worshipped of old was at least golden, and these are of lead.
@@ -4782,7 +4780,7 @@ But Alere could not go; he would do anything he was asked in this way; he would 
 When a man once gets into Fleet Street he cannot get out.
 
 ===Chinese===
-最无知的人就是那些"实用"的人。他们被崇拜、被高高捧起是理所应当的。古人崇拜的牛犊至少是金的，而他们是铅做的。
+最无知的人就是那些“实用”的人。他们被崇拜、被高高捧起是理所应当的。古人崇拜的牛犊至少是金的，而他们是铅做的。
 但阿莱尔不能去；这类请求他会照做；他会不遗余力地取悦人，但他无法离开舰队街去任何宅邸。
 一个人一旦进入舰队街，就再也出不来了。
 
@@ -4804,7 +4802,7 @@ He could not get out of Fleet Street. Ten pounds was a large sum in the company 
 他没有野心，也没有生意上的贪婪。许多没有理想的人，被纯粹的金钱欲望驱使着拼命工作，因而被鞭策向前，成就了接近伟大的事业。阿莱尔不在乎钱。
 他无法离开舰队街。在他交往的圈子里，十英镑就是一大笔钱；他不想要更多。
 
-## XXIX
+## XXIX / 第二十九章
 
 ===Original===
 Something in Fleet Street holds tight those who once come within its influence. The cerebellum of the world, the "grey matter" of the world's brain, lies somewhere thereabouts. The thoughts of our time issue thence, like the radiating spokes of a wheel, to all places of the earth. There you have touch of the throbbing pulse of the vast multitudes that live and breathe. Their ideas come from Fleet Street.
@@ -4818,7 +4816,7 @@ It is joyous to be in the flower-grown meads; it is sweet to be on the hilltop; 
 I am, of course, thinking not only of the thoroughfare, Fleet Street, but of all that the printing-press means.
 
 ===Chinese===
-舰队街（Fleet Street）有某种东西能牢牢抓住每一个踏入它影响范围的人。世界的小脑，世界大脑的"灰质"，就位于那一带。我们这个时代的种种思想从那里发出，如车轮的辐条般辐射到地球的每一个角落。在那里，你能触摸到芸芸众生跳动的脉搏。他们的思想来自舰队街。
+舰队街（Fleet Street）有某种东西能牢牢抓住每一个踏入它影响范围的人。世界的小脑，世界大脑的“灰质”，就位于那一带。我们这个时代的种种思想从那里发出，如车轮的辐条般辐射到地球的每一个角落。在那里，你能触摸到芸芸众生跳动的脉搏。他们的思想来自舰队街。
 
 来自印刷机和雕刻师的木版，来自石版和蚀刻版，来自书籍和杂志、期刊和小册子，来自全世界都在读的报纸。
 
@@ -4844,7 +4842,7 @@ Sad things happen on the stones of Fleet Street; if I could but get at it all to
 Only those who have shared the struggle literally for bread﻿—for a real, actual loaf﻿—understand the dread realities of man's existence.
 
 ===Chinese===
-阿莱尔并非思想的领袖，但他必须在思想的氛围中生活和呼吸——感受周围的脉动与涌动——靠近世界大脑的"灰质"。
+阿莱尔并非思想的领袖，但他必须在思想的氛围中生活和呼吸——感受周围的脉动与涌动——靠近世界大脑的“灰质”。
 
 一个人一旦走进舰队街，就再也走不出去了。弗拉玛不会为几个月在贵族府邸里的镀金闲暇而离开它。
 
@@ -4853,6 +4851,7 @@ Only those who have shared the struggle literally for bread﻿—for a real, act
 舰队街的石板路上发生着悲惨的事；倘若我能将这一切都写出来，写下它内部的生活，那确实会是一本书。冰冷彻骨的贫困在周围游荡。富人生活在金钱的愚人天堂里，以为自己懂得生活，但他们不懂，因为正如人们评价大海的那样——
 
 > 只有那些与它共担危险的人
+>
 > 才能理解它的奥秘。
 
 只有那些真正为面包——一块实实在在的面包——挣扎过的人，才能理解人类存在的可怕现实。
@@ -4895,7 +4894,7 @@ But not every starving girl has the fortune to rouse up sentiment and to be fed.
 The good turn from them with horror﻿—Are they not sin made manifest? The trembling hand of Alere fed them.
 
 ===Chinese===
-严寒对这些人的恐惧实在太大了。霜冻是他们的恐怖之王——不是死亡；他们与死亡同睡同住，死者常常就在活人旁边，还有即将出生的未生者。
+这些人对严寒的恐惧实在大得很。霜冻是他们的恐怖之王——不是死亡；他们与死亡同睡同住，死者常常就在活人旁边，还有即将出生的未生者。
 
 阿莱尔的十英镑帮助了他们。酒鬼的妻子知道弗拉玛这个酒徒一定会把口袋里的银币给她。
 
@@ -4941,13 +4940,13 @@ In the dog institution they have set up an apparatus specially designed by one o
 Seven thousand dogs were thus happily chloroformed "into eternity" in one season. Jubilant congratulations were exchanged at the success of the apparatus. Better than shooting, drowning, hanging, vivisection, or starvation!
 
 ===Chinese===
-在这座苦难的巨大巴比伦周围，在这个"贫乏"端坐七丘之上——画一幅漫画来表现这个！——的富人们，那些靠股票翻转就收入数百英镑的人，那些在分红日去英格兰银行的人——上过油的门为他们敞开得多轻松啊！——那些在锡德纳姆（Sydenham）、诺伍德（Norwood）、瑟比顿（Surbiton）、斯特里汉姆（Streatham）、布莱顿（布莱顿）、七橡树（Seven-oaks）以及所有空气清新的地方安居享乐的富人们，近来在施舍方面大放异彩，这是他们的主所吩咐的——他们每个星期天都跪在这位主面前，穿着丝绸、猩红和细麻布，在铺着软垫的教堂长椅上。
+在这座苦难的巨大巴比伦周围，在这个“贫乏”端坐七丘之上——画一幅漫画来表现这个！——的富人们，那些靠股票翻转就收入数百英镑的人，那些在分红日去英格兰银行的人——上过油的门为他们敞开得多轻松啊！——那些在锡德纳姆（Sydenham）、诺伍德（Norwood）、瑟比顿（Surbiton）、斯特里汉姆（Streatham）、布莱顿（Brighton）、七橡树（Seven-oaks）以及所有空气清新的地方安居享乐的富人们，近来在施舍方面大放异彩，这是他们的主所吩咐的——他们每个星期天都跪在这位主面前，穿着丝绸、猩红和细麻布，在铺着软垫的教堂长椅上。
 
 他们建立了走失犬之家和走失猫之家，这两样东西都不像人类那样惹人厌烦。
 
 在犬类收容所里，他们安装了一台由这个时代一位顶尖科学家专门设计的仪器。那些在一定时间内无人认领的狗，或者已经生病的狗——就像那些惹人厌烦的人类一样——被放进这台仪器，放进一个舒适的腔室里，去啃它们最后一根骨头。过一会儿，一种科学气体进入腔室，吸入这种气体后，动物平静地死去，无痛地被和平毒死。
 
-一个季节就有七千条狗被这样愉快地氯仿"送入永恒"。仪器的成功令人欢欣鼓舞，人们互相祝贺。比枪杀、溺毙、绞死、活体解剖或饿死好多了！
+一个季节就有七千条狗被这样愉快地氯仿“送入永恒”。仪器的成功令人欢欣鼓舞，人们互相祝贺。比枪杀、溺毙、绞死、活体解剖或饿死好多了！
 
 ===Original===
 Let a dog die in peace. Is not this an age of humanity indeed? To sell all you have and give to the poor was nothing compared to this. We have progressed since Anno Domini I. We know better how to do it now.
@@ -4977,9 +4976,9 @@ Why not set up the Apparatus? But a man must not die in peace. Starvation is for
 
 一八八二年伦敦有八万两千人死亡，其中一万四千人死在济贫院，六千人死在医院！
 
-这些数字不令人毛骨悚然吗？只需安装几台仪器，就能省去多少痛苦啊，想想看又有多少惹人厌烦的人会被"打发走"！
+这些数字不令人毛骨悚然吗？只需安装几台仪器，就能省去多少痛苦啊，想想看又有多少惹人厌烦的人会被“打发走”！
 
-穷人们有句话说，住过某家医院的人没有活长久的。"他住过那家医院——活不长了。"他们在那里面做些多么了不起的手术啊——人体活体解剖，当然，是在氯仿下严格无痛的——真正的基督教式切割——但人们出来后还是活不长。
+穷人们有句话说，住过某家医院的人没有活长久的。“他住过那家医院——活不长了。”他们在那里面做些多么了不起的手术啊——人体活体解剖，当然，是在氯仿下严格无痛的——真正的基督教式切割——但人们出来后还是活不长。
 
 为什么不安上那台仪器？但人不能平静地死。饥饿是为惹人厌烦的人准备的。
 
@@ -5001,11 +5000,11 @@ This organization of charity saves such a lot of money: where people used to giv
 Nothing like saving money. And, besides, you walk about with a clear conscience. No matter how many maimed men, or disagreeable women, or ragged boys you see, you can stroll on comfortably and never think about them; your charity is organized.
 
 ===Chinese===
-这些居住在"贫乏"端坐七丘之上的苦难巴比伦周围的富人们，还因另一项发明而大放异彩。那就是慈善的组织化。慈善如此神圣，我们不能将它交给偶然——交给一枚流浪的便士——我们要将它组织起来。这个制度非常简单：用票据操作。你先向某个组织缴纳几先令，这个组织有秘书、职员、办公室、董事会和"机器"。为此你收到一些票据。
+这些居住在“贫乏”端坐七丘之上的苦难巴比伦周围的富人们，还因另一项发明而大放异彩。那就是慈善的组织化。慈善如此神圣，我们不能将它交给偶然——交给一枚流浪的便士——我们要将它组织起来。这个制度非常简单：用票据操作。你先向某个组织缴纳几先令，这个组织有秘书、职员、办公室、董事会和“机器”。为此你收到一些票据。
 
-如果一个抱着婴儿的讨厌女人，或者一个衣衫褴褛的男孩，或者一个残疾人向你要一个"铜板"，你就递给他一张票据。这省去了麻烦和责任。
+如果一个抱着婴儿的讨厌女人，或者一个衣衫褴褛的男孩，或者一个残疾人向你要一个“铜板”，你就递给他一张票据。这省去了麻烦和责任。
 
-乞丐可以把票据拿到"办公室"，让他的案子被"调查"。调查一次，延期一周；再调查一次，再延期一周；第三次调查，第三次延期，然后，如果他品德高尚、有人极力推荐，他或许能吃上一顿饭。
+乞丐可以把票据拿到“办公室”，让他的案子被“调查”。调查一次，延期一周；再调查一次，再延期一周；第三次调查，第三次延期，然后，如果他品德高尚、有人极力推荐，他或许能吃上一顿饭。
 
 这个制度的一大显著优点是：你绝不可能冒风险把一个便士给一个品德不高尚的人，哪怕他正在饿死。
 
@@ -5035,7 +5034,7 @@ The pavements are covered with expectoration, indicating the chest diseases and 
 
 慈善的组织化！慈善的本质恰恰在于自发性。
 
-你真该听听阿莱尔对这件事的怒斥；他称之为"慈善压制"。
+你真该听听阿莱尔对这件事的怒斥；他称之为“慈善压制”。
 
 你见过初冬清晨的伦敦吗？霜冻沿着路缘蔓延，炉火刚点着时正在融化；寒冷、灰暗、刺骨、石板般的伦敦。
 
@@ -5043,7 +5042,7 @@ The pavements are covered with expectoration, indicating the chest diseases and 
 
 人行道上满是痰迹，表明成千上万的人正在忍受的胸部疾病和苦难。但我不能写得太直白；那会冒犯人。
 
-## XXX / XXX
+## XXX / 第三十章
 
 ===Original===
 A printer in the office crawled under the bed of the machine to replace something﻿—a nut that had dropped; it was not known that he was there; the crank came round and crushed him against the brickwork. The embrace of iron is death.
@@ -5085,7 +5084,7 @@ So you see the ten-pound notes that satisfied him were not all spent in drink.
 But alas! once now and then the rats began to run up the wall in broad daylight, and foolish Alere, wise in this one thing, immediately began to pack his carpetbag. He put in his collars, his slippers, his sketchbooks and pencils, some of his engraving tools, and a few blocks of boxwood, his silver-mounted flute, and a book for Amaryllis. He packed his carpetbag and hastened away to his Baden-Baden, to Coombe Oaks, his spa among the apple-bloom, the song of finches, and rustle of leaves.
 
 ===Chinese===
-但是，唉！偶尔在光天化日之下，老鼠开始往墙上爬，愚蠢的阿莱尔——在这一点上却很明智——立刻开始打包旅行袋。他装进衣领、拖鞋、素描本和铅笔、一些雕刻工具、几块黄杨木、他那支镶银的长笛，还有一本给阿玛丽莉斯的书。他打包好旅行袋，匆匆赶往他的巴登-巴登，他的库姆橡树园，那座掩映在苹果花、雀鸟歌声和树叶沙沙声中的温泉疗养地。
+但是，唉！偶尔在光天化日之下，老鼠开始往墙上爬，愚蠢的阿莱尔——在这一点上却很明智——立刻开始打包旅行袋。他装进衣领、拖鞋、素描本和铅笔、一些雕刻工具、几块黄杨木、他那支镶银的长笛，还有一本给阿玛丽莉斯的书。他打包好旅行袋，匆匆赶往他的巴登-巴登，他的库姆橡树庄，那座掩映在苹果花、雀鸟歌声和树叶沙沙声中的温泉疗养地。
 
 ===Original===
 They sat and talked in the round summerhouse in Iden’s garden, with the summer unfolding at their knees; Amaryllis, Amadis, Iden, and Flamma.
@@ -5093,7 +5092,7 @@ By Flamma’s side there stood a great mug of the Goliath ale, and between his l
 The Goliath ale was his mineral water; his gaseous, alkaline, chalybeate liquor; better by far than Kissingen, Homburg, Vichy; better by far than mud baths and hot springs. There is no medicine in nature, or made by man, like good ale. He who drinks ale is strong.
 
 ===Chinese===
-他们坐在艾登花园里的圆形凉亭中，夏日在他们膝头展开；阿玛丽莉斯、阿马迪斯（Amadis）、艾登和弗拉玛。
+他们坐在艾登花园里的圆形凉亭中，夏日在他们膝头展开；阿玛丽莉斯、阿玛迪斯（Amadis）、艾登和弗拉玛。
 弗拉玛身旁立着一大杯歌利亚麦酒（Goliath ale），嘴唇间叼着一支长长的教堂管烟斗。
 歌利亚麦酒就是他的矿泉水；他那起泡的、碱性的、含铁的饮料；远比基森根、洪堡、维希矿泉水好得多；远比泥浴和温泉好得多。自然界或人造的药物中，没有比好啤酒更好的了。喝啤酒的人是强壮的。
 
@@ -5112,8 +5111,8 @@ There was in it an alchemic power analysis cannot define. The chemist analyzes, 
 
 ===Chinese===
 岁月将啤酒花和大麦以恰到好处的比例调和，任何手巧的匠人、任何科学都无法做到，赋予了它岁月的活力，成熟力量的巅峰。
-其中蕴含着一种分析无法定义的炼金术般的力量。化学家分析，发现十份中有这有那，而残留物是"挥发性原理"，所有科学词典都无法解释。
-"挥发性原理"——就是它，这就是秘密。那是这东西的生命；除非装在真正的陈年老啤酒里，否则你无法通过任何手段获得那挥发性原理——那炼金术般的力量。
+其中蕴含着一种分析无法定义的炼金术般的力量。化学家分析，发现十份中有这有那，而残留物是“挥发性原理”，所有科学词典都无法解释。
+“挥发性原理”——就是它，这就是秘密。那是这东西的生命；除非装在真正的陈年老啤酒里，否则你无法通过任何手段获得那挥发性原理——那炼金术般的力量。
 
 ===Original===
 Only it must be genuine, and it must be old; such as Iden brewed.
@@ -5131,7 +5130,7 @@ Weary and disappointed, you turn to patent medicines﻿—American and French pa
 It is a fact that nine out of ten of the medicines compounded are intended to produce exactly the same effects as are caused by a few glasses of good old ale. The objects are to set the great glands in motion, to regulate the stomach, brace the nerves, and act as a tonic and cordial; a little ether put in to aid the digestion of the compound. This is precisely what good old ale does, and digests itself very comfortably. Above all things, it contains the volatile principle, which the prescriptions have not got.
 
 ===Chinese===
-你有"肝病"，你有"消化不良"，你有"肾病"，你有"腹部腺体"问题，医生告诉你必须服苦味药，即奎西亚、布苦、龙胆、卡斯卡里拉、卡隆巴；泻药和稀释剂，鬼臼树脂、蒲公英、盐类；神经和血液的药物，奎宁、铁剂、磷剂；这还只是你喝的药水和制剂的最简要概述；再加上各种用途的含砷溶液、溴化钾、士的宁、颠茄。
+你有“肝病”，你有“消化不良”，你有“肾病”，你有“腹部腺体”问题，医生告诉你必须服苦味药，即奎西亚、布苦、龙胆、卡斯卡里拉、卡隆巴；泻药和稀释剂，鬼臼树脂、蒲公英、盐类；神经和血液的药物，奎宁、铁剂、磷剂；这还只是你喝的药水和制剂的最简要概述；再加上各种用途的含砷溶液、溴化钾、士的宁、颠茄。
 你厌倦失望，转向专利药品——美国和法国的专利药现在很流行——却发现那些叫着吓人名字的东西，大肆广告宣传的东西，其实就是同样的成分。
 事实上，配制的药品中，十有八九旨在产生与几杯好陈年啤酒相同的效果。目的是激活大腺体，调节胃部，强健神经，起到补药和强心剂的作用；加一点乙醚帮助消化混合物。这正是好陈年啤酒所做的，而且它自己消化得非常舒服。最重要的是，它含有挥发性原理，而处方药没有。
 
@@ -5145,7 +5144,7 @@ Because I have been a Patient. It is so much easier to be a doctor than a patien
 
 ===Chinese===
 许多复合药其实就是啤酒，用奎西亚代替啤酒花使其变苦；做得令人作呕，好让你对它们产生信心。
-"把药扔给狗，"弄一桶真正的歌利亚麦酒，"一直喝到第三个箍。"（*drenk un down to the therd hoop*）
+“把药扔给狗，”弄一桶真正的歌利亚麦酒，“一直喝到第三个箍。”（*drenk un down to the therd hoop*）
 在阿莱尔喝到第一个箍之前很久，老鼠就不往墙上爬了，他的手不那么抖了，他开始在培根和艾登那美味的土豆面前好好使刀叉；不久，他开始哼起古老的德国歌曲。
 但你也许会问，*你*怎么知道，你又不是医生，你不过是个编故事的，你有什么权威？我回答说，我的身份使我比医生知道得多得多。
 这怎么可能？
@@ -5172,8 +5171,8 @@ The curious things an invalid is gravely recommended to try! One day I was sitti
 "By all means﻿—very interesting," I replied.
 
 ===Chinese===
-病人被郑重推荐去尝试的稀奇事，真是花样百出！有一天，我坐在那个伟大的世界主义博物馆——查令十字车站的候车室里，不时疲倦地瞟一眼时钟，算算还要多久才能到家。对于衰弱之人来说，没有什么比去看伦敦的医生更让人精疲力竭的了。我就那样缩成一团坐着，完全垮了，想必还不时咳嗽几声。过了一会儿，一位高个子先生穿过房间，在我旁边坐下。"希望没有打扰您，"他带着美国口音说，"我必须过来跟您说说——您看起来不太好。我*讨厌*听人咳嗽。"他在"讨厌"这个词上加了重音，拖出一个长长的鼻音*哈-特*，带着毫不掩饰的凶狠劲儿把它嘶嘶地吐出来。"我*哈-特*听人咳嗽。如果您不介意，我很想告诉您怎么治好它。"
-"请讲——非常有趣，"我回答道。
+病人被郑重推荐去尝试的稀奇事，真是花样百出！有一天，我坐在那个伟大的世界主义博物馆——查令十字车站的候车室里，不时疲倦地瞟一眼时钟，算算还要多久才能到家。对于衰弱之人来说，没有什么比去看伦敦的医生更让人精疲力竭的了。我就那样缩成一团坐着，完全垮了，想必还不时咳嗽几声。过了一会儿，一位高个子先生穿过房间，在我旁边坐下。“希望没有打扰您，”他带着美国口音说，“我必须过来跟您说说——您看起来不太好。我*讨厌*听人咳嗽。”他在“讨厌”这个词上加了重音，拖出一个长长的鼻音*哈-特*，带着毫不掩饰的凶狠劲儿把它嘶嘶地吐出来。“我*哈-特*听人咳嗽。如果您不介意，我很想告诉您怎么治好它。”
+“请讲——非常有趣，”我回答道。
 
 ===Original===
 "I was bad at home, in the States," said he. "I was on my back four years with a cough. I couldn't do anything﻿—couldn't help myself; four years, and I got down to eighty-seven pounds. That's a fact, I weighed eighty-seven pounds."
@@ -5184,11 +5183,11 @@ The curious things an invalid is gravely recommended to try! One day I was sitti
 I looked at him again; certainly, he did appear strong enough.
 
 ===Chinese===
-"我在老家，在美国，病得很重，"他说，"我咳嗽，卧床四年。我什么都干不了——自顾不暇；四年，我瘦到八十七磅。千真万确，我称过，八十七磅。"
-"太轻了，"我一边说一边打量他；他身材高大、肩膀宽阔，不算很壮实，是个方方正正的人。
-"医生推荐的法子我全试过——没用；他们只好放弃我。最后一个人治好了我；您猜他怎么治的？"
-"猜不出——很想听听。"
-"原油，"那位美国人说，"就是这个。原油！直接从油井里打出来的那种；记住，不是精炼的。就是原油。滴十滴在一块糖上，饭前，一天三次。味道？不值一提；过一阵子你就习惯了。我弄了一小桶。我好了。我长到两百五十磅。真的。太胖了，得控制。但我觉得不舒服的时候还是滴几滴。现在够壮实的了。全欧洲跑遍了。"
+“我在老家，在美国，病得很重，”他说，“我咳嗽，卧床四年。我什么都干不了——自顾不暇；四年，我瘦到八十七磅。千真万确，我称过，八十七磅。”
+“太轻了，”我一边说一边打量他；他身材高大、肩膀宽阔，不算很壮实，是个方方正正的人。
+“医生推荐的法子我全试过——没用；他们只好放弃我。最后一个人治好了我；您猜他怎么治的？”
+“猜不出——很想听听。”
+“原油，”那位美国人说，“就是这个。原油！直接从油井里打出来的那种；记住，不是精炼的。就是原油。滴十滴在一块糖上，饭前，一天三次。味道？不值一提；过一阵子你就习惯了。我弄了一小桶。我好了。我长到两百五十磅。真的。太胖了，得控制。但我觉得不舒服的时候还是滴几滴。现在够壮实的了。全欧洲跑遍了。”
 我又看了他一眼；确实，他看上去够壮实的了。
 
 ===Original===
@@ -5198,9 +5197,9 @@ I hastened to assure him I had no prejudice of that sort﻿—if it would cure m
 He was so much in earnest, that if I had egged him on, I verily believe he would have got the keg for me himself. It seemed laughable at the time; but I don't laugh now. I almost think that good-natured American was right; he certainly meant well.
 
 ===Chinese===
-"不过你们英国人现在大概不会想试美国来的东西了吧。"
+“不过你们英国人现在大概不会想试美国来的东西了吧。”
 我赶紧向他保证我绝无那种偏见——只要能治好我，管它从哪里来。
-"您先从五滴开始，"他一本正经地说，"或者三滴也行，慢慢加到十滴。很快就容易喝了。您很快就会好起来的。不过我怀疑在这个国家能不能弄到一桶原油；您得从那边运过来。我*哈-特*听人咳嗽"——于是我们分别了。
+“您先从五滴开始，”他一本正经地说，“或者三滴也行，慢慢加到十滴。很快就容易喝了。您很快就会好起来的。不过我怀疑在这个国家能不能弄到一桶原油；您得从那边运过来。我*哈-特*听人咳嗽”——于是我们分别了。
 他是那么认真，我相信如果我怂恿他，他真会亲自去给我弄一桶来。当时觉得挺好笑；但现在我笑不出来了。我几乎觉得那个好心的美国人是对的；他确实是一片好意。
 
 ===Original===
@@ -5209,7 +5208,7 @@ Alere's crude petroleum was the Goliath ale, and he had hardly begun to approach
 
 ===Chinese===
 原油！还有比这更令人作呕的东西吗？但它大概能起到鱼肝油那样的作用。有时我真希望自己试过。和他一样，我讨厌听人咳嗽！还不如弄一桶十加仑的石油来。
-阿莱尔（Alere）的"原油"是戈利亚斯麦芽酒（Goliath ale），而他几乎还没碰到第一道箍——正如我告诉你的——就听见他哼起了古老的德国歌曲；那是挥发性的精华在起作用。
+阿莱尔（Alere）的“原油”是歌利亚麦酒（Goliath ale），而他几乎还没碰到第一道箍——正如我告诉你的——就听见他哼起了古老的德国歌曲；那是挥发性的精华在起作用。
 
 ===Original===
 Songs about the Pope and the Sultan
@@ -5346,8 +5345,8 @@ The summer unfolded itself at their knees, the high buttercups of the meadow cam
 He ceased, and they were still silent, listening to their own hearts.
 
 ===Chinese===
-那是"秃鹫"瓦尔皮（Valpy）的时代，他啃噬着学童的心，伊顿拉丁文法、词法——旅行者啊，如果你看见*他的*墓碑，千万别停下脚步！
-"给我弹一曲吧，"阿玛丽莉斯说，那位舰队街的男子便收起烟斗，拿起他的长笛；他吹得轻柔而低沉——对乐师来说这是极好的素质——主要是莫扎特的美妙曲调。
+那是“秃鹫”瓦尔皮（Valpy）的时代，他啃噬着学童的心，伊顿拉丁文法、词法——旅行者啊，如果你看见*他的*墓碑，千万别停下脚步！
+“给我弹一曲吧，”阿玛丽莉斯说，那位舰队街的男子便收起烟斗，拿起他的长笛；他吹得轻柔而低沉——对乐师来说这是极好的素质——主要是莫扎特的美妙曲调。
 夏天在他们膝头徐徐展开，草地里高高的毛茛花直伸到门口，苹果花在他们面前倾泻而出；全是音乐，色彩里的音乐、光里的音乐、花里的音乐、快乐鸟儿歌唱里的音乐。舒缓的长笛将他们的思绪串联起来，阿玛丽莉斯和阿玛迪斯·艾登（Amadis Iden）非常安静——几乎是手牵着手——聆听着他灵巧的嘴唇。
 他停下来，他们依然沉默，聆听自己的心跳。
 
@@ -5369,8 +5368,8 @@ Amaryllis saw too that the deadly paleness of Amadis Iden's cheeks﻿—absolute
 Amadis could scarcely venture on a wineglassful, yet a faint pink began to steal into his face, and his white lips grew moist. He drank deeply of another cup.
 
 ===Chinese===
-就这样，那和煦的戈利亚斯麦芽酒更新了阿莱尔血管中的血液。
-阿玛丽莉斯也注意到，阿玛迪斯·艾登脸颊上那致命的苍白——血液的绝对匮乏——开始让位于极其微弱的色彩，几乎只比苹果花的娇粉略深一点，尽管他连一满杯戈利亚斯都喝不下。如果你把一满杯戈利亚斯泼在壁炉上，它会极其热烈地在烟囱里燃起火焰。里面有火——实实在在的火！这就是检验标准。
+就这样，那和煦的歌利亚麦酒更新了阿莱尔血管中的血液。
+阿玛丽莉斯也注意到，阿玛迪斯·艾登脸颊上那致命的苍白——血液的绝对匮乏——开始让位于极其微弱的色彩，几乎只比苹果花的娇粉略深一点，尽管他连一满杯歌利亚都喝不下。如果你把一满杯歌利亚泼在壁炉上，它会极其热烈地在烟囱里燃起火焰。里面有火——实实在在的火！这就是检验标准。
 阿玛迪斯几乎不敢喝满一杯，但一抹淡淡的粉色开始悄悄爬上他的脸庞，他苍白的嘴唇也湿润起来。他又深深喝了一杯。
 
 ## XXXII / 第三十二章
@@ -5379,13 +5378,13 @@ Amadis could scarcely venture on a wineglassful, yet a faint pink began to steal
 "Let me try," said Amadis, taking the handle of the churn from Jearje. The butter was obstinate, and would not come; it was eleven o'clock in the morning, and still there was the rattle of milk in the barrel, the sound of a liquid splashing over and over. By the sounds Mrs. Iden knew that the fairies were in the churn. Jearje had been turning for hours.
 
 ===Chinese===
-"让我来试试。"阿玛迪斯（Amadis）说着，从吉尔杰（Jearje）手里接过搅乳器的手柄。黄油顽固地不肯成形；已经上午十一点了，桶里仍然响着牛奶的哗啦声，液体一遍又一遍地翻搅着。艾登太太从声音里听出"仙人"在搅乳器里作怪——吉尔杰已经搅了好几个小时了。
+“让我来试试。”阿玛迪斯（Amadis）说着，从杰吉（Jearje）手里接过搅乳器的手柄。黄油顽固地不肯成形；已经上午十一点了，桶里仍然响着牛奶的哗啦声，液体一遍又一遍地翻搅着。艾登太太从声音里听出“仙人”在搅乳器里作怪——杰吉已经搅了好几个小时了。
 
 ===Original===
 Amadis stooped to the iron handle, polished like silver by Jearje's rough hands—a sort of skin sandpaper—and with an effort made the heavy blue-painted barrel revolve on its axis.
 
 ===Chinese===
-阿玛迪斯弯腰握住那根铁手柄——吉尔杰粗糙的双手把它磨得银光闪亮，那双手简直就是肉做的砂纸——用力让这口沉甸甸的蓝色漆桶在轴上转动起来。
+阿玛迪斯弯腰握住那根铁手柄——杰吉粗糙的双手把它磨得银光闪亮，那双手简直就是肉做的砂纸——用力让这口沉甸甸的蓝色漆桶在轴上转动起来。
 
 ===Original===
 Mrs. Iden, her sleeves up, looked from the dairy window into the court where the churn stood.
@@ -5397,25 +5396,25 @@ Mrs. Iden, her sleeves up, looked from the dairy window into the court where the
 "Ah, it's no use your trying," she said, "you'll only tire yourself."
 
 ===Chinese===
-"哎呀，你试也没用，"她说，"只会累着自己。"
+“哎呀，你试也没用，”她说，“只会累着自己。”
 
 ===Original===
 Jearje, glad to stand upright a minute, said, "First-rate, measter."
 
 ===Chinese===
-吉尔杰巴不得直起腰来歇一会儿，说道："好极了，老爷。"
+杰吉巴不得直起腰来歇一会儿，说道：“好极了，老爷。”
 
 ===Original===
 Amaryllis cried, "Take care; you'd better not, you'll hurt yourself."
 
 ===Chinese===
-阿玛丽莉斯喊道："当心点；你最好别逞强，会伤着自己的。"
+阿玛丽莉斯喊道：“当心点；你最好别逞强，会伤着自己的。”
 
 ===Original===
 "Aw!—aw!" laughed Bill Nye, who was sitting on a form by the wall under the dairy window. He was waiting to see Iden about the mowing. "Aw!—aw! Look 'ee thur, now!"
 
 ===Chinese===
-"嗬！嗬！"坐在奶房窗户下墙边长凳上的比尔·奈（Bill Nye）笑了起来。他正等着见艾登谈割草的事。"嗬！嗬！你瞧瞧那个！"
+“嗬！嗬！”坐在奶房窗户下墙边长凳上的比尔·奈（Bill Nye）笑了起来。他正等着见艾登谈割草的事。“嗬！嗬！你瞧瞧那个！”
 
 ===Original===
 Heavily the blue barrel went round—thrice, four times, five times; the colour mounted into Amadis's cheeks, not so much from the labour as the unwonted stooping; his breath came harder; he had to desist, and go and sit down on the form beside Bill Nye.
@@ -5427,13 +5426,13 @@ Heavily the blue barrel went round—thrice, four times, five times; the colour 
 "I wish you would not do it," said Amaryllis. "You know you're not strong yet." She spoke as if she had been his mother or his nurse, somewhat masterfully and reproachfully.
 
 ===Chinese===
-"我真希望你别干这种事，"阿玛丽莉斯说，"你知道你还没好利索呢。"她的口气像母亲或者保姆，带着几分强势和责备。
+“我真希望你别干这种事，”阿玛丽莉斯说，“你知道你还没好利索呢。”她的口气像母亲或者保姆，带着几分强势和责备。
 
 ===Original===
 "I'm afraid I'm not," said poor Amadis. His chin fell and his face lengthened—his eyes grew larger—his temples pinched; disappointment wrung at his heart.
 
 ===Chinese===
-"恐怕确实没有。"可怜的阿玛迪斯说。他的下巴耷拉下来，脸拉得老长——眼睛睁大了——太阳穴凹了进去；失望揪着他的心。
+“恐怕确实没有。”可怜的阿玛迪斯说。他的下巴耷拉下来，脸拉得老长——眼睛睁大了——太阳穴凹了进去；失望揪着他的心。
 
 ===Original===
 Convalescence is like walking in sacks; a short waddle and a fall.
@@ -5445,127 +5444,127 @@ Convalescence is like walking in sacks; a short waddle and a fall.
 "I can tell 'ee of a vine thing, measter," said Bill Nye, "as I knows on; you get a pint measure full of snails—"
 
 ===Chinese===
-"老爷，我知道个好东西，"比尔·奈说，"您去弄一品脱的蜗牛——"
+“老爷，我知道个好东西，”比尔·奈说，“您去弄一品脱的蜗牛——”
 
 ===Original===
 "There, do hold your tongue, it's enough to make anyone ill to think of," said Amaryllis, angrily, and Bill was silent as to the cod-liver oil virtues of snails. Amaryllis went to fetch a glass of milk for Amadis.
 
 ===Chinese===
-"行了，快闭嘴吧，光想想就够恶心的了。"阿玛丽莉斯生气地说。比尔关于蜗牛鱼肝油般奇效的话便吞了回去。阿玛丽莉斯去给阿玛迪斯端了一杯牛奶。
+“行了，快闭嘴吧，光想想就够恶心的了。”阿玛丽莉斯生气地说。比尔关于蜗牛鱼肝油般奇效的话便吞了回去。阿玛丽莉斯去给阿玛迪斯端了一杯牛奶。
 
 ===Original===
 A robin came into the court, and perching on the edge of a tub, fluttered his wings, cried "Check, check," "Anything for me this morning?" and so put his head on one side, languishing and persuasive.
 
 ===Chinese===
-一只知更鸟飞进院子，落在水桶边上，扑棱着翅膀，叫了几声"喳、喳"——"今儿早上有我的份吗？"——然后把头歪向一边，一副楚楚可怜又撩人的模样。
+一只知更鸟飞进院子，落在水桶边上，扑棱着翅膀，叫了几声“喳、喳”——“今儿早上有我的份吗？”——然后把头歪向一边，一副楚楚可怜又撩人的模样。
 
 ===Original===
 "My sister, as was in a decline, used to have snail-oil rubbed into her back," said Luce, the maid, who had been standing in the doorway with a duster.
 
 ===Chinese===
-"我那害了痨病的姐姐，过去常让人把蜗牛油抹在背上。"女仆露丝（Luce）说，她一直拿着掸子站在门口。
+“我那害了痨病的姐姐，过去常让人把蜗牛油抹在背上。”女仆露丝（Luce）说，她一直拿着掸子站在门口。
 
 ===Original===
 "A pretty state of things," cried Mrs. Iden, in a passion. "You standing there doing nothing, and it's butter-making morning, and everything behind, and you idling and talking,"—rushing out from the dairy, and following Luce, who retreated indoors.
 
 ===Chinese===
-"好一个样子！"艾登太太火冒三丈地叫道，"你就杵在那儿什么都不干，今天可是做黄油的日子，样样事都赶不上趟，你倒好，偷懒聊天。"——她从奶房冲出来，追着露丝往屋里跑。
+“好一个样子！”艾登太太火冒三丈地叫道，“你就杵在那儿什么都不干，今天可是做黄油的日子，样样事都赶不上趟，你倒好，偷懒聊天。”——她从奶房冲出来，追着露丝往屋里跑。
 
 ===Original===
 "Hur'll catch it," said Bill Nye.
 
 ===Chinese===
-"她有得受了。"比尔·奈说。
+“她有得受了。”比尔·奈说。
 
 ===Original===
 "Missis is ———" said Jearje, supplying the blank with a wink, and meaning in a temper this morning. "Missis," like all nervous people, was always in a fury about nothing when her mind was intent on an object; in this case, the butter.
 
 ===Chinese===
-"太太今儿个是——"吉尔杰说着，用一个眼色补全了那个空白，意思是太太今早脾气暴躁。"太太"和所有神经质的人一样，心里专注一件事的时候，总为一点鸡毛蒜皮的事大发雷霆；眼下她心里装的是黄油。
+“太太今儿个是——”杰吉说着，用一个眼色补全了那个空白，意思是太太今早脾气暴躁。“太太”和所有神经质的人一样，心里专注一件事的时候，总为一点鸡毛蒜皮的事大发雷霆；眼下她心里装的是黄油。
 
 ===Original===
 "Here's eleven o'clock," she cried, in the sitting-room, pointing to the clock, "and the beds ain't made."
 
 ===Chinese===
-"都十一点了！"她在起居室里指着钟嚷道，"床还没铺呢。"
+“都十一点了！”她在起居室里指着钟嚷道，“床还没铺呢。”
 
 ===Original===
 "I've made the beds," said stolid Luce.
 
 ===Chinese===
-"我铺过了。"呆头呆脑的露丝说。
+“我铺过了。”呆头呆脑的露丝说。
 
 ===Original===
 "And the fire isn't dusted up."
 
 ===Chinese===
-"炉子还没掸灰。"
+“炉子还没掸灰。”
 
 ===Original===
 "I've dusted up the fire."
 
 ===Chinese===
-"我掸过了。"
+“我掸过了。”
 
 ===Original===
 "And you're a lazy slut"—pushing Luce about the room.
 
 ===Chinese===
-"你就是个懒婆娘——"说着把露丝在屋里推来搡去。
+“你就是个懒婆娘——”说着把露丝在屋里推来搡去。
 
 ===Original===
 "I bean't a lazy slut."
 
 ===Chinese===
-"我才不是懒婆娘。"
+“我才不是懒婆娘。”
 
 ===Original===
 "You haven't touched the mantelpiece; give me the duster!"—snatching it from her.
 
 ===Chinese===
-"你碰都没碰壁炉台；把掸子给我！"——一把从她手里夺过来。
+“你碰都没碰壁炉台；把掸子给我！”——一把从她手里夺过来。
 
 ===Original===
 "He be done."
 
 ===Chinese===
-"掸干净了的。"
+“掸干净了的。”
 
 ===Original===
 "All you can do is to stand and talk with the men. There's no water taken upstairs."
 
 ===Chinese===
-"你就会站着跟男人聊天。楼上水也没打上去。"
+“你就会站着跟男人聊天。楼上水也没打上去。”
 
 ===Original===
 "That there be."
 
 ===Chinese===
-"打上去了的。"
+“打上去了的。”
 
 ===Original===
 "You know you ought to be doing something; the lazy lot of people in this house; I never saw anything like it; there's Mr. Iden's other boots to be cleaned, and there's the parlour to be swept, and the path to be weeded, and the things to be taken over for washing, and the teapot ought to go in to Woolhorton, you know the lid's loose, and the children will be here in a minute for the scraps, and your master will be in to lunch, and there's not a soul to help me in the least," and so, flinging the duster at Luce, out she flew into the court, and thence into the kitchen, where she cut a great slice of bread and cheese, and drew a quart of ale, and took them out to Bill Nye.
 
 ===Chinese===
-"你知道你该干点活吧；这屋里一群懒骨头；我从没见过这样的；艾登先生另一双靴子也该擦了，客厅也该扫了，小径也该除草了，该送洗的东西也该送过去了，那只茶壶盖子松了，得送伍尔霍顿去修，孩子们一会儿就来收剩菜了，你主人马上要回来吃午饭了，可没一个人帮我一把。"——她把掸子朝露丝一扔，飞也似地冲进院子，又冲进厨房，切了一大块面包和奶酪，打了一夸脱啤酒，端出去给比尔·奈。
+“你知道你该干点活吧；这屋里一群懒骨头；我从没见过这样的；艾登先生另一双靴子也该擦了，客厅也该扫了，小径也该除草了，该送洗的东西也该送过去了，那只茶壶盖子松了，得送伍尔霍顿去修，孩子们一会儿就来收剩菜了，你主人马上要回来吃午饭了，可没一个人帮我一把。”——她把掸子朝露丝一扔，飞也似地冲进院子，又冲进厨房，切了一大块面包和奶酪，打了一夸脱啤酒，端出去给比尔·奈。
 
 ===Original===
 "Aw, thank'ee m'm," said Bill, from the very depth of his chest, and set to work happily.
 
 ===Chinese===
-"嗬，多谢您了，太太。"比尔从胸腔深处发出声音说道，快快活活地吃了起来。
+“嗬，多谢您了，太太。”比尔从胸腔深处发出声音说道，快快活活地吃了起来。
 
 ===Original===
 Next, she drew a mug for Jearje, who held it with one hand and sipped, while he turned with the other; his bread and cheese he ate in like manner, he could not wait till he had finished the churning.
 
 ===Chinese===
-接着她又给吉尔杰倒了一大杯，他一手端着杯子啜饮，另一只手还在搅动；他的面包和奶酪也是这样边搅边吃的，等不及搅完再吃。
+接着她又给杰吉倒了一大杯，他一手端着杯子啜饮，另一只手还在搅动；他的面包和奶酪也是这样边搅边吃的，等不及搅完再吃。
 
 ===Original===
 "Verily, man is made up of impatience," said the angel Gabriel in the Koran, as you no doubt remember; Adam was made of clay (who was the sculptor's ghost that modelled him?) and when the breath of life was breathed into him, he rose on his arm and began to eat before his lower limbs were yet vivified. This is a fact. "Verily, man is made up of impatience." As the angel had never had a stomach or anything to sit upon, as the French say, he need not have made so unkind a remark; if he had had a stomach and a digestion like Bill Nye and Jearje, it is certain he would never have wanted to be an angel.
 
 ===Chinese===
-"人确实是性急的造物。"天使加百列（Gabriel）在《古兰经》里如是说——你肯定记得；亚当是泥捏的（那个塑造他的雕塑家鬼魂是谁？），当生命之息吹入他体内时，他用胳膊撑起身来，在下肢尚未活化之前就开始进食了。这是事实。"人确实是性急的造物。"既然这位天使从未有过胃，也用不着像法国人说的那样需要坐的地方，他就不该说这么刻薄的话；倘若他也有像比尔·奈和吉尔杰那样的肠胃和消化力，他肯定永远不想当天使了。
+“人确实是性急的造物。”天使加百列（Gabriel）在《古兰经》里如是说——你肯定记得；亚当是泥捏的（那个塑造他的雕塑家鬼魂是谁？），当生命之息吹入他体内时，他用胳膊撑起身来，在下肢尚未活化之前就开始进食了。这是事实。“人确实是性急的造物。”既然这位天使从未有过胃，也用不着像法国人说的那样需要坐的地方，他就不该说这么刻薄的话；倘若他也有像比尔·奈和杰吉那样的肠胃和消化力，他肯定永远不想当天使了。
 
 ===Original===
 Next, there were four cottage children now in the court, waiting for scraps.
@@ -5589,7 +5588,7 @@ Mrs. Iden! Mrs. Iden! you ought to be ashamed of yourself, that is not the way t
 You should go to London, Mrs. Iden, and join a Committee with duchesses and earlesses, and wives of rich City tradesfolk; much more important these than the duchesses, they will teach you manners. They will teach you how to feed the poor with the help of the Rev. Joseph Speechify, and the scientific Dr. Amoeba Bacillus; Joe has Providence at his fingers' ends, and guides it in the right way; Bacillus knows everything to a particle; with Providence and Science together they must do it properly.
 
 ===Chinese===
-你该去伦敦，艾登太太，参加一个由公爵夫人、没有爵位的贵妇人、还有城里富商的老婆们组成的委员会——后者比公爵夫人可重要得多，她们会教你规矩的。她们会教你怎样在约瑟夫·斯皮基牧师（Rev. Joseph Speechify）和科学的阿米巴·巴克勒斯博士（Dr. Amoeba Bacillus）的帮助下赈济穷人。约瑟把天意玩弄于股掌之上，引导它走上正道；巴克勒斯对一丁点儿的事都了如指掌；有天意和科学联手，他们一定能办得妥妥当当。
+你该去伦敦，艾登太太，参加一个由公爵夫人、伯爵夫人、还有城里富商的老婆们组成的委员会——后者比公爵夫人可重要得多，她们会教你规矩的。她们会教你怎样在约瑟夫·斯皮基牧师（Rev. Joseph Speechify）和科学的阿米巴·巴克勒斯博士（Dr. Amoeba Bacillus）的帮助下赈济穷人。约瑟把天意玩弄于股掌之上，引导它走上正道；巴克勒斯对一丁点儿的事都了如指掌；有天意和科学联手，他们一定能办得妥妥当当。
 
 ===Original===
 The scientific dinner for the poor must be composed of the principles of food in the right proportion: (1) Albuminates, (2) Hydrocarbons, (3) Carbohydrates. Something juicy coming now!
@@ -5607,7 +5606,7 @@ The scientific dinner consists of haricot beans, or lentil soup, or oatmeal porr
 No wasteful bread and butter, no scandalous cheese, no abominable beef bone, no wretched rabbit, no prodigal potatoes, above all, No immoral ale!
 
 ===Chinese===
-不许浪费的面包和奶酪，不许可耻的奶酪，不许可恶的牛骨，不许可恨的兔肉，不许挥霍的土豆，尤其不许不道德的啤酒！
+不许浪费的面包和黄油，不许可耻的奶酪，不许可恶的牛骨，不许可恨的兔肉，不许挥霍的土豆，尤其不许不道德的啤酒！
 
 ===Original===
 There, Mrs. Iden.
@@ -5625,7 +5624,7 @@ Go to the famous Henry Ward Beecher, that shining light and apostle, Mrs. Iden, 
 "A man who cannot live on bread is not fit to live. A family may live, laugh, love and be happy that eats bread in the morning with good water, and water and good bread at noon, and water and bread at night."
 
 ===Chinese===
-"一个靠面包活不下去的人不配活着。一个家庭早上吃面包喝好水，中午吃好面包喝水，晚上吃面包喝水，就能活得好好的，笑口常开，幸福美满。"
+“一个靠面包活不下去的人不配活着。一个家庭早上吃面包喝好水，中午吃好面包喝水，晚上吃面包喝水，就能活得好好的，笑口常开，幸福美满。”
 
 ===Original===
 Does that sound like an echo of the voice that ceased on the Cross?
@@ -5643,7 +5642,7 @@ Guilty Mrs. Iden, ignorant farmer's wife; hide your beef and ale, your rabbit an
 To duchesses and earlesses, and plump City ladies riding in carriages, and all such who eat and drink five times a day, and have six or eight courses at dinner, doubtless once now and then a meal of vegetable pot-bouilli, or oatmeal porridge, or lentil soup (three halfpence a pound lentils), or haricot beans and water would prove a scientifically wholesome thing.
 
 ===Chinese===
-对于公爵夫人、无爵贵妇、坐着马车招摇过市的城里丰腴女士们，以及那些一天吃喝五回、正餐有六道八道菜的人来说，偶尔吃一顿蔬菜杂烩、燕麦粥、扁豆汤（扁豆一磅三便士半）或者菜豆蘸水，毫无疑问是一件有益健康的科学之举。
+对于公爵夫人、伯爵夫人、坐着马车招摇过市的城里丰腴女士们，以及那些一天吃喝五回、正餐有六道八道菜的人来说，偶尔吃一顿蔬菜杂烩、燕麦粥、扁豆汤（扁豆一磅一便士半）或者菜豆蘸水，毫无疑问是一件有益健康的科学之举。
 
 ===Original===
 But to those who exist all the week on hunches of dry bread, and not much of that, oatmeal porridge doesn't seem to come as a luxury. They would like something juicy; good rumpsteak now, with plenty of rich gravy, broad slices from legs of mutton, and foaming mugs of ale. They need something to put fresh blood and warmth into them.
@@ -5655,7 +5654,7 @@ But to those who exist all the week on hunches of dry bread, and not much of tha
 You sometimes hear people remark: "How strange it is—the poor never buy oatmeal, or lentils!"
 
 ===Chinese===
-你有时会听到人们感叹："真奇怪——穷人从来不买燕麦或扁豆！"
+你有时会听到人们感叹：“真奇怪——穷人从来不买燕麦或扁豆！”
 
 ===Original===
 Of course they don't; if by any chance they do get a shilling to spend, they like a mutton chop. They have enough of farinaceous fare.
@@ -5675,7 +5674,7 @@ Instead of which, she set all their teeth going; infinitely wicked Mrs. Iden!
 ===Chinese===
 可她偏偏做了相反的事，让他们全都大嚼特嚼起来；艾登太太，真是罪大恶极啊！
 
-## XXXIII
+## XXXIII / 第三十三章
 
 ===Original===
 "You must drink it all﻿—every drop," said Amaryllis, masterfully, as Amadis lingered over the glass of milk she had brought him. He had but half finished it; she insisted, "Come, drink it all." Amadis made an effort, and obeyed.
@@ -5689,15 +5688,15 @@ Rough-headed Jearje, at the churn, ate hard cheese, and drank ale, and turned th
 Round-headed Bill Nye sat on the form, happily munching cheese, oh so happily! Gabriel (of the Koran) would never believe how happily, sipping his tall quart-mug.
 
 ===Chinese===
-"你必须把它喝完——一滴不剩，"阿玛丽莉斯（Amaryllis）命令道，阿马迪斯（Amadis）端着她端来的那杯牛奶磨磨蹭蹭。他只喝了一半；她坚持道："来，喝完它。"阿马迪斯使了使劲，照做了。
+“你必须把它喝完——一滴不剩，”阿玛丽莉斯（Amaryllis）命令道，阿玛迪斯（Amadis）对着她端来的那杯牛奶磨磨蹭蹭。他只喝了一半；她坚持道：“来，喝完它。”阿玛迪斯使了使劲，照做了。
 
 但他的心苦如苦艾酒。
 
 其他人都强壮、硬朗、有男子气概；就连女人们也很有男子气概，能吃能喝。
 
-粗脑袋的吉尔吉（Jearje）在搅乳器旁，一边嚼着硬奶酪、喝着麦芽酒，一边摇着曲柄。
+粗脑袋的杰吉（Jearje）在搅乳器旁，一边嚼着硬奶酪、喝着麦芽酒，一边摇着曲柄。
 
-圆脑袋的比尔·奈（Bill Nye）坐在长凳上，快乐地嚼着奶酪，哦，多么快乐！古兰经里的加百列（Gabriel）也绝不会相信他有多快乐，一边啜饮着他那高高的 quart 大杯。
+圆脑袋的比尔·奈（Bill Nye）坐在长凳上，快乐地嚼着奶酪，哦，多么快乐！古兰经里的加百列（Gabriel）也绝不会相信他有多快乐，一边啜饮着他那高高的夸脱大杯。
 
 ===Original===
 Mrs. Iden bustled to and fro, for all her fifty years, more energetic than all the hamlet put together.
@@ -5715,11 +5714,11 @@ He alone was weak, pale, contemptible; unable to eat strong meat; unable to drin
 
 女仆露丝（Luce）从六点就开始干活，还要再干好几个小时。
 
-阿莱尔·弗拉玛（Alere Flamma）在凉亭里抽着烟，啜饮着歌利亚（Goliath）黑啤；他能吃、能喝、能像男子汉一样四处走动。
+阿莱尔·弗拉玛（Alere Flamma）在凉亭里抽着烟，啜饮着歌利亚（Goliath）麦酒；他能吃、能喝、能像男子汉一样四处走动。
 
 阿玛丽莉斯壮得像一头小母狮；他见过她转动沉重的奶酪桶，就像转一个小脚凳一样轻松。
 
-唯独他虚弱、苍白、可鄙；吃不了硬实的食物；喝不了烈酒；像婴儿一样被安顿下来啜饮牛奶；走不到花园里 plum 角以外的地方；连骑马都不行；不过是一个影子，一个令人鄙视的东西。
+唯独他虚弱、苍白、可鄙；吃不了硬实的食物；喝不了烈酒；像婴儿一样被安顿下来啜饮牛奶；走不到花园里梅子角以外的地方；连骑马都不行；不过是一个影子，一个令人鄙视的东西。
 
 ===Original===
 They told him he was better. There was just a trifle of pink in his face, and he could walk to Plum Corner in the garden without clinging to Amaryllis's arm, or staying to steady himself and get his balance more than three or four times. He had even ventured a little way up the meadow-path, but it made him giddy to stoop to pick a buttercup. They told him he was better; he could eat a very little more, and sip a wineglassful of Goliath.
@@ -5731,7 +5730,7 @@ He could not stoop to turn the churn﻿—he had to sip milk in the presence of 
 And before Amaryllis; before whom he wished to appear a man.
 
 ===Chinese===
-他们告诉他，他好多了。他脸上只是泛着一点点红晕，而且他能走到花园里的 plum 角，不再需要紧紧抓住阿玛丽莉斯的胳膊，也不用停下来稳住身子、找回平衡三四次了。他甚至冒险沿着草甸小路走了一小段，但弯腰去摘一朵毛茛就让他头晕目眩。他们告诉他，他好多了；他能再多吃一点点，再啜一小杯歌利亚黑啤。
+他们告诉他，他好多了。他脸上只是泛着一点点红晕，而且他能走到花园里的梅子角，不再需要紧紧抓住阿玛丽莉斯的胳膊，也不用停下来稳住身子、找回平衡三四次了。他甚至冒险沿着草甸小路走了一小段，但弯腰去摘一朵毛茛就让他头晕目眩。他们告诉他，他好多了；他能再多吃一点点，再啜一小杯歌利亚麦酒。
 
 好多了！这对一个曾经能划船、骑马、射击、步行三十英里、在任何运动中都游刃有余的人来说，是多么大的讽刺啊！那对他来说就是苦艾酒。
 
@@ -5759,7 +5758,7 @@ How should such a chant as this enter a young man's heart who felt himself despi
 ===Chinese===
 而且他满脑子都是想法；他觉得自己有思想，能思考，然而他连一脚踏实了再迈另一脚都做不到，不先想一想、摸索一下就不敢迈步。
 
-粗脑袋的吉尔吉不假思索，却壮得像他赶的马一样。
+粗脑袋的杰吉不假思索，却壮得像他赶的马一样。
 
 圆脑袋的比尔·奈毫无想法，却能在七月的酷暑里割一整天草。
 
@@ -5797,22 +5796,27 @@ A voice came from the summerhouse; Flamma was shouting an old song, with heavy e
 "Haw! Haw! Haw!" laughed Bill Nye, with his mouth full. "Th' zun do look main red in the marning, surely."
 
 ===Chinese===
-"你还要再来一点吗？"阿玛丽莉斯轻声问道，见他已经听话喝了，语气非常温柔。
+“你还要再来一点吗？”阿玛丽莉斯轻声问道，见他已经听话喝了，语气非常温柔。
 
-"不了，"阿马迪斯说，仍然低着头。
+“不了，”阿玛迪斯说，仍然低着头。
 
 他的日子掺杂着蜜糖和苦艾；因为阿玛丽莉斯而甜蜜，因为自己的虚弱而苦涩。
 
 凉亭里传来一个声音；弗拉玛正高声唱着一首老歌，不时加重语气，还用大写字母标出重音：——
 
 > 快乐的老太阳，夜晚他去了何方？
->  不见踪影时他做了什么？
->  对一切暗讽嗤之以鼻；
->  我不是说他喝得快，
->  我只知道他早上起来时
->  脸红得厉害！
+>
+> 不见踪影时他做了什么？
+>
+> 对一切暗讽嗤之以鼻；
+>
+> 我不是说他喝得快，
+>
+> 我只知道他早上起来时
+>
+> 脸红得厉害！
 
-"哈！哈！哈！"比尔·奈满嘴食物地大笑。"太阳早上确实红得厉害，那是没错的。"
+“哈！哈！哈！”比尔·奈满嘴食物地大笑。“太阳早上确实红得厉害，那是没错的。”
 
 ===Original===
 They heard the front door open and shut; Iden had come in for his lunch, and, by the sound of the footsteps, had brought one of his gossips with him.
@@ -5836,13 +5840,13 @@ More ale and cheese here, too; Iden and Jack Duck sat in the bow-window and went
 
 艾登走进了乳品间。
 
-"你在这儿没人需要，"她说，"什么都要插一鼻子。奇怪你怎么不去帮露丝铺床扫地！"
+“你在这儿没人需要，”她说，“什么都要插一鼻子。奇怪你怎么不去帮露丝铺床扫地！”
 
-"我能帮你什么吗？"艾登安抚道，"需要什么柴火——或者别的什么？"
+“我能帮你什么吗？”艾登安抚道，“需要什么柴火——或者别的什么？”
 
-"好像露丝搬不了柴火——还劈不了似的，不比你差。你就不能管好自己的事？比尔·奈在这儿等了你两个小时了"——跟着艾登朝起居室走去。"你又带了谁来？当然了，做黄油的早上人人都来，偏偏是最忙的时候！哦！是你啊！坐着别动，达克先生（Mr. Duck）；我不介意*你*。你要点什么？"
+“好像露丝搬不了柴火——还劈不了似的，不比你差。你就不能管好自己的事？比尔·奈在这儿等了你两个小时了”——跟着艾登朝起居室走去。“你又带了谁来？当然了，做黄油的早上人人都来，偏偏是最忙的时候！哦！是你啊！坐着别动，达克先生（Mr. Duck）；我不介意*你*。你要点什么？”
 
-这里又是一轮麦芽酒和奶酪；艾登和杰克·达克（Jack Duck）坐在凸窗前吃起午饭来。他们刚安顿下来，艾登太太就冲进乳品间："这屋里一帮懒骨头——我从没见过这样的！"
+这里又是一轮麦芽酒和奶酪；艾登和杰克·达克（Jack Duck）坐在凸窗前吃起午饭来。他们刚安顿下来，艾登太太就冲进乳品间：“这屋里一帮懒骨头——我从没见过这样的！”
 
 ===Original===
 It was true.
@@ -5860,17 +5864,17 @@ Homer is thought much of; now, his heroes are always eating. They eat all throug
 ===Chinese===
 这倒是真的。
 
-阿莱尔·弗拉玛在凉亭里唱歌；阿马迪斯·艾登（Amadis Iden）在长凳上休息；阿玛丽莉斯站在他身旁；比尔·奈在嚼奶酪；吉尔吉一只手懒洋洋地转着搅乳器，另一只手往嘴里送食物；露丝在厨房里坐下来吃午饭；艾登在凸窗前举起他的大杯；杰克·达克张着大嘴塞满了食物；八个人——还有四个小孩提着食物篮子在路上小跑。
+阿莱尔·弗拉玛在凉亭里唱歌；阿玛迪斯·艾登（Amadis Iden）在长凳上休息；阿玛丽莉斯站在他身旁；比尔·奈在嚼奶酪；杰吉一只手懒洋洋地转着搅乳器，另一只手往嘴里送食物；露丝在厨房里坐下来吃午饭；艾登在凸窗前举起他的大杯；杰克·达克张着大嘴塞满了食物；八个人——还有四个小孩提着食物篮子在路上小跑。
 
-"这屋里一帮懒骨头；我从没见过这样的。"
+“这屋里一帮懒骨头；我从没见过这样的。”
 
-而这正是这地方的美妙之处，"别操心了"；"安安静静一小把"胜过铺张的宴席；每个人都有一口，知更鸟也有份；"上帝聆听向他祈祷的人。我们吃吧，喝吧，什么也别想；"相信我，一座旧农舍里朴素的丰足、安宁、祥和和阳光，世上没有什么比得上！
+而这正是这地方的美妙之处，“别操心了”；“安安静静一小把”胜过铺张的宴席；每个人都有一口，知更鸟也有份；“上帝聆听向他祈祷的人。我们吃吧，喝吧，什么也别想；”相信我，一座旧农舍里朴素的丰足、安宁、祥和和阳光，世上没有什么比得上！
 
-"我从没见过这样的。什么也没干；什么也没干；上午过去了，什么也没干；黄油还没做出来！"
+“我从没见过这样的。什么也没干；什么也没干；上午过去了，什么也没干；黄油还没做出来！”
 
-荷马（Homer）备受推崇；你看，他的英雄们总是在吃。他们在整部《伊利亚特》（Iliad）中吃，在帕特罗克洛斯（Patroclus）的墓前吃；尤利西斯（Ulysses）在《奥德赛》（Odyssey）中吃得很多：朱庇特（Jupiter）也吃。库姆橡树（Coombe-Oaks）做的不过是奥林匹斯山（Olympus）上的事罢了。
+荷马（Homer）备受推崇；你看，他的英雄们总是在吃。他们在整部《伊利亚特》（Iliad）中吃，在帕特罗克洛斯（Patroclus）的墓前吃；尤利西斯（Ulysses）在《奥德赛》（Odyssey）中吃得很多：朱庇特（Jupiter）也吃。库姆橡树庄（Coombe-Oaks）做的不过是奥林匹斯山（Olympus）上的事罢了。
 
-## XXXIV / 第XXXIV章
+## XXXIV / 第三十四章
 
 ===Original===
 Amarillys went outside the court, and waited; Amadis rose and followed her. "Come a little way into the Brook-Field," she said.
@@ -5880,7 +5884,7 @@ They left the apple-bloom behind them, and going down the gravel-path passed the
 The parlour-window—there are no parlours now, except in old country houses; there were parlours in the days of Queen Anne; in the modern villas they have drawing-rooms.
 
 ===Chinese===
-阿玛丽莉斯（Amaryllis）走到院子外面，等着；阿玛迪斯（Amadis）起身跟着她。"到溪地那边走走吧，"她说。
+阿玛丽莉斯（Amaryllis）走到院子外面，等着；阿玛迪斯（Amadis）起身跟着她。“到溪地那边走走吧，”她说。
 
 他们把苹果花抛在身后，沿着碎石小路走，经过李树——那里的水仙花现在已谢了——经过艾登（Iden）种在客厅窗下的草莓圃；经过那道高大的黄杨篱，画眉鸟在巢里安坐，尽管阿玛丽莉斯的裙摆拂过枝条也未曾惊扰；经过那棵被修剪成墙式的苹果树，来到果园的小门前。
 
@@ -5924,7 +5928,7 @@ This gateway was only between two meadows, and the ordinary farmer, when the old
 ===Chinese===
 这正是可怜的阿玛迪斯坐在她身边时啃噬着他心灵的那个念头。关心他又有什么用呢？
 
-艾登的灯芯草工具篮放在门边，这是一扇新门，他进去吃午饭之前一直在安装。他的篮子是灯芯草编的，因为灯芯草的质地柔软，工具、凿子什么的放在里面很舒服；他必须让一切都妥当。新门是用实心橡木做的，没有"多汁"的木料，是真正的橡木心材，风干得当，没有裂缝，纹理细密、质地优良的木材，在农场里砍伐，存放至完全干透，是地道的英国橡木。如果你细看艾登的门，你就能看到这个人。
+艾登的灯芯草工具篮放在门边，这是一扇新门，他进去吃午饭之前一直在安装。他的篮子是灯芯草编的，因为灯芯草的质地柔软，工具、凿子什么的放在里面很舒服；他必须让一切都妥当。新门是用实心橡木做的，没有“带嫩边材”的料子，是真正的橡木心材，风干得当，没有裂缝，纹理细密、质地优良的木材，在农场里砍伐，存放至完全干透，是地道的英国橡木。如果你细看艾登的门，你就能看到这个人。
 
 这个门口不过是在两片草地之间，普通的农夫，当旧门坏了，会用两根栏杆，或者一两道栅栏凑合，非常、非常便宜粗糙的东西；最多让村里的木匠用白蜡木和柳木随便钉一个门，收费尽可能低。
 
@@ -5934,7 +5938,7 @@ Iden could not find a carpenter good enough to make *his* gate in the hamlet; he
 Why, Iden had put away those pieces of timber years before for this very purpose, and had watched the sawyers saw them out at the pit. They would have made good oak furniture. There was nothing special or particular about this gateway; he had done the same in turn for every gateway on the farm; it was the Iden way.
 
 ===Chinese===
-艾登在村里找不到一个足够好的木匠来制作*他的*门；他请了一个十英里外的木匠，付给他足额的木匠工资。即便如此他还不满意，他盯着那个人干活，确保每一个最微小的细节都做得正确，直到那家伙差点甩手不干，要不是被歌利亚（Goliath）啤酒灌软了的话。于是他就尽量拖延工期，跟艾登不停地聊天，顺毛捋他，喝着啤酒，"耍了我和威廉，那天我打心眼里瞧不起。"又是刨，又是削，又是磨，又是凿榫眼，又是啤酒，又是时间，账单累积得相当可观，够做三扇普通门的了，而且都不是艾登那种风格。
+艾登在村里找不到一个足够好的木匠来制作*他的*门；他请了一个十英里外的木匠，付给他足额的木匠工资。即便如此他还不满意，他盯着那个人干活，确保每一个最微小的细节都做得正确，直到那家伙差点甩手不干，要不是被歌利亚（Goliath）麦酒灌软了的话。于是他就尽量拖延工期，跟艾登不停地聊天，顺毛捋他，喝着麦酒，“耍了我和威廉，那天我打心眼里瞧不起。”又是刨，又是削，又是磨，又是凿榫眼，又是麦酒，又是时间，账单累积得相当可观，够做三扇普通门的了，而且都不是艾登那种风格。
 
 要知道，艾登多年前就把那些木料存放起来，就是为了这个目的，他还在锯木坑旁看着锯工把它们锯开。那些木料本可以做成很好的橡木家具。这个门口并没有什么特别之处；他把农场里的每个门口都轮流这样做了一遍；这就是艾登的方式。
 
@@ -5946,11 +5950,11 @@ The neighbourhood round about had always sneered in the broad country way at Ide
 The neighbourhood round about could never understand Iden, never could see why he had gone to such great trouble to render the homestead beautiful with trees, why he had replanted the orchard with pleasant eating apples in the place of the old cider apples, hard and sour. "Why wouldn't thaay a' done for he as well as for we?"
 
 ===Chinese===
-完工时，那是一扇华丽的门，配得上贵族的庄园。我怀疑，在王国里任何大的地产上，你能否找到这样一扇比例匀称、用料上乘的门。因为连公爵也请不到一个艾登来照管他们的产业。艾登这种人可不是随随便便就能"捡到的"，我告诉你。
+完工时，那是一扇华丽的门，配得上贵族的庄园。我怀疑，在王国里任何大的地产上，你能否找到这样一扇比例匀称、用料上乘的门。因为连公爵也请不到一个艾登来照管他们的产业。艾登这种人可不是随随便便就能“捡到的”，我告诉你。
 
-周围的乡邻一直用乡下人那种粗俗的方式嘲笑艾登的门。"给他的庄园用的。*他*要这么好的门干啥？他又没几头像样的牲口；随便哪根旧栏杆都跟那扇门一样好使。"
+周围的乡邻一直用乡下人那种粗俗的方式嘲笑艾登的门。“配得上老爷家的庄园。*他*要这么好的门干啥？他又没几头像样的牲口；随便哪根旧栏杆都跟那扇门一样好使。”
 
-周围的乡邻永远理解不了艾登，永远不明白他为什么要费那么大劲用树木来美化家园，为什么要把果园里又硬又酸的老酿酒苹果换成好吃的鲜食苹果。"为什么它们对我们就够好，对他就不够好呢？"
+周围的乡邻永远理解不了艾登，永远不明白他为什么要费那么大劲用树木来美化家园，为什么要把果园里又硬又酸的老酿酒苹果换成好吃的鲜食苹果。“为什么它们对我们就够好，对他就不够好呢？”
 
 ===Original===
 All the acts of Iden seemed to the neighbourhood to be the acts of a "vool."
@@ -5960,11 +5964,11 @@ When he cut a hedge, for instance, Iden used to have the great bushes that bore 
 But what caused the most "wonderment" was the planting of the horse-chestnuts in the corner of the meadow? Whatever did he want with horse-chestnuts? No other horse-chestnuts grew about there. You couldn't eat the horse-chestnuts when they dropped in autumn.
 
 ===Chinese===
-在乡邻眼中，艾登的所有行为都是"傻瓜"的行径。
+在乡邻眼中，艾登的所有行为都是“傻瓜”的行径。
 
-比如，他修剪篱笆时，艾登总是会留下那些开得出奇繁茂的五月花的大灌木，免得砍柴刀砍了它们，好让它们春天开花。山楂树也是如此——为了那白色的花朵；榛树也是如此——为了那些坚果。
+比如，他修剪篱笆时，艾登总是会留下那些开得出奇繁茂的五月花的大灌木，免得砍柴刀砍了它们，好让它们春天开花。野苹果树也是如此——为了那白色的花朵；榛树也是如此——为了那些坚果。
 
-但最让人"大惊小怪"的是他在草地角落里种的那些七叶树？他到底要七叶树干什么？附近没有别的七叶树。秋天七叶树的果实掉下来，又不能吃。
+但最让人“大惊小怪”的是他在草地角落里种的那些七叶树？他到底要七叶树干什么？附近没有别的七叶树。秋天七叶树的果实掉下来，又不能吃。
 
 ===Original===
 In truth Iden built for all time, and not for the little circumstance of the hour. His gate was meant to last for years, rain and shine, to endure any amount of usage, to be a work of Art in itself.
@@ -5992,7 +5996,7 @@ Iden was like the great engineer who could never build a bridge, because he knew
 
 艾登就像那位伟大的工程师，永远造不出一座桥，因为他太清楚一座桥应该怎样造了。
 
-"为了一扇破门这么大惊小怪，"艾登夫人说，"让自己出丑：我看那个木匠就是在占你便宜。你为什么不能进城去看看你父亲呢？——那会是一百英镑进你的口袋"——毫无疑问，确实会如此。只要艾登夫人用更愉快的方式来说这番话，也许他就听从了她的建议。
+“为了一扇破门这么大惊小怪，”艾登太太说，“让自己出丑：我看那个木匠就是在占你便宜。你为什么不能进城去看看你父亲呢？——那会是一百英镑进你的口袋”——毫无疑问，确实会如此。只要艾登太太用更愉快的方式来说这番话，也许他就听从了她的建议。
 
 ===Original===
 Resting upon the brown timber in the grass Amaryllis and Amadis could just see a corner of the old house through the spars of the new gate. Coombe Oaks was a grown house, if you understand; a house that had grown in the course of many generations, not built to set order; it had grown like a tree that adapts itself to circumstances, and, therefore, like the tree it was beautiful to look at. There were windows in deep notches, between gables where there was no lookout except at the pears on the wall, awkward windows, quite bewildering. A workman came to mend one one day, and could not get at it. "Darned if I ever seed such a crooked picter of a house!" said he.
@@ -6006,7 +6010,7 @@ She ought to have loved and married a Launcelot du Lake, a hero of the mighty ar
 But the fitness of things never comes to pass—everything happens in the Turkish manner.
 
 ===Chinese===
-阿玛丽莉斯和阿玛迪斯坐在草地上棕色的木料上，透过新门的栅栏，刚好能瞥见老宅子的一角。库姆橡树庄是一座"长成"的房子，你明白吗；一座经过许多代人长成的房子，不是按规划建造的；它像一棵适应环境的树一样生长，因此，像树一样看起来很美。有些窗户嵌在深深的凹槽里，在山墙之间，除了墙上的梨子，什么也看不到，那些窗户很别扭，让人困惑。一天，一个工人来修一扇窗户，却够不着。"见鬼，我从来没见过这么歪七扭八的房子！"他说。
+阿玛丽莉斯和阿玛迪斯坐在草地上棕色的木料上，透过新门的栅栏，刚好能瞥见老宅子的一角。库姆橡树庄是一座“长成”的房子，你明白吗；一座经过许多代人长成的房子，不是按规划建造的；它像一棵适应环境的树一样生长，因此，像树一样看起来很美。有些窗户嵌在深深的凹槽里，在山墙之间，除了墙上的梨子，什么也看不到，那些窗户很别扭，让人困惑。一天，一个工人来修一扇窗户，却够不着。“见鬼，我从来没见过这么歪七扭八的房子！”他说。
 
 一只翠鸟掠过毛茛金色的表面，径直飞向小溪，看上去似乎没有翅膀，因为它的翅膀振动得太快了，只能看见它那翠蓝色的身影，像一道孔雀蓝的线条划过金色。
 
@@ -6042,13 +6046,13 @@ In the play of *Faust*—Alere's Faust—Goethe has put an interlude, an Interme
 And as I must leave them (I trust but for a little while) I will leave them on the brown oak timber, sap-stain brown, in the sunshine and dancing shadow of summer, among the long grass and the wild flowers.
 
 ===Chinese===
-命运多舛的东方，哪怕是最糊涂的苏丹，还能比这更彻底地蔑视情理来安排他们的事吗？你看，一切都是土耳其的方式。
+笃信宿命的东方，哪怕是最糊涂的苏丹，还能比这更彻底地蔑视情理来安排他们的事吗？你看，一切都是土耳其的方式。
 
 他们坐在那里，越来越幸福，每一刻都陷得更深，坐在长草中的棕色木料上，心中充满爱，如同草地充满阳光。
 
 你听过太阳的金杯吗？日落后，他乘坐那只金杯渡过海洋的水流，在我们沉睡的黑夜中航行，再次在东方着陆，带给我们他升起的喜悦。赫拉克勒斯（Hercules）也曾乘坐那只伟大的金杯渡过；仿佛那只金杯已斟满了爱情的甘露，送到唇边啜饮，取之不竭。
 
-在《浮士德》（*Faust*）——歌德的《浮士德》——的戏剧中，歌德插入了一个插曲，一个幕间曲；我将把阿玛丽莉斯和阿玛迪斯留在他们的天堂幕间曲中。让人类生命的戏剧，连同它的悲伤和恐惧，暂停片刻；让忧虑退到幕后，让债务和贫困脱去伪装，让衰老站直，让时间停住（哦，奇迹！如同太阳在亚雅仑谷（Vale of Ajalon）所做的那样）。让我们把我们的爱人留在天堂的幕间曲中。
+在《浮士德》（*Faust*）——阿莱尔的《浮士德》——这出剧里，歌德插入了一个插曲，一个幕间曲；我将把阿玛丽莉斯和阿玛迪斯留在他们的天堂幕间曲中。让人类生命的戏剧，连同它的悲伤和恐惧，暂停片刻；让忧虑退到幕后，让债务和贫困脱去伪装，让衰老站直，让时间停住（哦，奇迹！如同太阳在亚雅仑谷（Vale of Ajalon）所做的那样）。让我们把我们的爱人留在天堂的幕间曲中。
 
 既然我必须离开他们（我相信只是暂时的），我将把他们留在棕色的橡木料上，树液浸染的棕色，在夏日的阳光和跳跃的树影中，在长长的草丛和野花之间。
 

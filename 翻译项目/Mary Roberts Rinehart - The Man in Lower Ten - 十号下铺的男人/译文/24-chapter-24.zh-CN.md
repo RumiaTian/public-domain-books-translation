@@ -6,7 +6,7 @@
 I jumped up and seized the fire tongs. The cat’s wail had roused Hotchkiss, who was wide-awake at once. He took in my offensive attitude, the tongs, the direction of my gaze, and needed nothing more. As he picked up the candle and darted out into the hall, I followed him. He made directly for the staircase, and part way up he turned off to the right through a small door. We were on the gallery itself; below us the fire gleamed cheerfully, the cat was not in sight. There was no sign of my ghostly visitant, but as we stood there the Bokhara rug, without warning, slid over the railing and fell to the floor below.
 
 ===Chinese===
-我跳起来抓住了火钳。猫的嚎叫惊醒了霍奇基斯（Hotchkiss），他立刻完全清醒了。他明白了我戒备的姿态、火钳、我凝视的方向，无需更多解释。他拿起蜡烛冲进大厅，我跟在他后面。他径直走向楼梯，走到一半时向右拐进一扇小门。我们就在画廊上；下方炉火欢快地闪烁着，猫不见踪影。我的幽灵访客毫无踪迹，但当我们站在那里时，那块布哈拉地毯（Bokhara rug）毫无预兆地滑过栏杆，掉到了下面的地板上。
+我跳起来抓住了火钳。猫的嚎叫惊醒了霍奇基斯（Hotchkiss），他立刻完全清醒了。他明白了我戒备的姿态、火钳、我凝视的方向，无需更多解释。他拿起蜡烛冲进大厅，我跟在他后面。他径直走向楼梯，走到一半时向右拐进一扇小门。我们就在回廊上；下方炉火欢快地闪烁着，猫不见踪影。我的幽灵访客毫无踪迹，但当我们站在那里时，那块布哈拉地毯（Bokhara rug）毫无预兆地滑过栏杆，掉到了下面的地板上。
 
 ===Original===
 “Man or woman?” Hotchkiss inquired in his most professional tone.
@@ -162,7 +162,7 @@ We were victorious, but no conquered army ever beat such a retreat as ours down 
 “Moreover, if she had been the person who peered at you over the gallery railing last night, don’t you suppose, with her—er—belligerent disposition, she could have filled you as full of lead as a window weight?”
 
 ===Chinese===
-“而且，如果昨晚在画廊栏杆上窥视你的是她，你不觉得，以她——呃——好斗的性格，她本可以把你打得像窗砝码一样满身是弹孔吗？”
+“而且，如果昨晚在回廊栏杆上窥视你的是她，你不觉得，以她——呃——好斗的性格，她本可以把你打得像窗砝码一样满身是弹孔吗？”
 
 ===Original===
 “I do,” I assented. “It wasn’t Alice-sit-by-the-fire. I grant you that. Then who was it?”
@@ -234,7 +234,7 @@ When she saw that I was comparatively young and lacked the earmarks of the highw
 “Can you tell me,” I asked, “who is managing the estate since Mrs. Curtis was killed?”
 
 ===Chinese===
-“你能告诉我，”我问道，“自从柯蒂斯夫人（Mrs. Curtis）遇害后，是谁在管理这份产业？”
+“你能告诉我，”我问道，“自从柯蒂斯太太（Mrs. Curtis）遇害后，是谁在管理这份产业？”
 
 ===Original===
 “No one,” she returned shortly.
@@ -366,7 +366,7 @@ She agreed eagerly. Outside the window Hotchkiss was bending over, examining foo
 “Yes. She was the granddaughter of a wealthy man in Pittsburg. My aunt has been in his family for twenty years. Mrs. Curtis wanted her brother to marry Miss West.”
 
 ===Chinese===
-“是的。她是匹兹堡一位富人的孙女。我姑妈在他家干了二十年。柯蒂斯夫人希望她弟弟娶韦斯特小姐。”
+“是的。她是匹兹堡一位富人的孙女。我姑妈在他家干了二十年。柯蒂斯太太希望她弟弟娶韦斯特小姐。”
 
 ===Original===
 “Do you think he did marry her?” I could not keep the excitement out of my voice.
@@ -390,7 +390,7 @@ She agreed eagerly. Outside the window Hotchkiss was bending over, examining foo
 “They came from somewhere in the south. I have heard Mrs. Curtis say her mother was a Cuban. I don’t know much about them, but Mr. Sullivan had a wicked temper, though he didn’t look it. Folks say big, light-haired people are easy going, but I don’t believe it, sir.”
 
 ===Chinese===
-“他们来自南方的某个地方。我听柯蒂斯夫人说她母亲是古巴人。我对他们了解不多，但沙利文先生脾气很坏，尽管他看起来不像。人们说高大、浅色头发的人脾气随和，但我不相信，先生。”
+“他们来自南方的某个地方。我听柯蒂斯太太说她母亲是古巴人。我对他们了解不多，但沙利文先生脾气很坏，尽管他看起来不像。人们说高大、浅色头发的人脾气随和，但我不相信，先生。”
 
 ===Original===
 “How long was Miss West here?”
@@ -408,7 +408,7 @@ She agreed eagerly. Outside the window Hotchkiss was bending over, examining foo
 I hesitated about further questioning. Critical as my position was, I could not pry deeper into Alison West’s affairs. If she had got into the hands of adventurers, as Sullivan and his sister appeared to have been, she was safely away from them again. But something of the situation in the car Ontario was forming itself in my mind: the incident at the farmhouse lacked only motive to be complete. Was Sullivan, after all, a rascal or a criminal? Was the murderer Sullivan or Mrs. Conway? The lady or the tiger again.
 
 ===Chinese===
-我犹豫着是否要进一步询问。尽管我的处境危急，我不能更深入地探究艾莉森·韦斯特（Alison West）的事情。如果她曾经落入像沙利文和他姐姐那样的冒险家手中，她现在又安全地离开了他们。但安大略号（Ontario）车厢里的情况在我脑海中逐渐成形：农舍里的事件只缺动机就完整了。沙利文到底是个无赖还是个罪犯？凶手是沙利文还是康威夫人（Mrs. Conway）？又是女士还是老虎的问题。
+我犹豫着是否要进一步询问。尽管我的处境危急，我不能更深入地探究艾莉森·韦斯特（Alison West）的事情。如果她曾经落入像沙利文和他姐姐那样的冒险家手中，她现在又安全地离开了他们。但安大略号（Ontario）车厢里的情况在我脑海中逐渐成形：农舍里的事件只缺动机就完整了。沙利文到底是个无赖还是个罪犯？凶手是沙利文还是康威太太（Mrs. Conway）？又是女士还是老虎的问题。
 
 ===Original===
 Jennie was speaking.
@@ -420,7 +420,7 @@ Jennie was speaking.
 “I hope Miss West was not hurt?” she asked. “We liked her, all of us. She was not like Mrs. Curtis.”
 
 ===Chinese===
-“我希望韦斯特小姐没受伤？”她问道。“我们都喜欢她。她不像柯蒂斯夫人。”
+“我希望韦斯特小姐没受伤？”她问道。“我们都喜欢她。她不像柯蒂斯太太。”
 
 ===Original===
 I wanted to say that she was not like anybody in the world. Instead—“She escaped with some bruises,” I said.
@@ -450,7 +450,7 @@ She waited for more questions, but none coming, she went to the door. Then she c
 “Mrs. Curtis is dead? You are sure of it?” she asked.
 
 ===Chinese===
-“柯蒂斯夫人死了？你确定吗？”她问道。
+“柯蒂斯太太死了？你确定吗？”她问道。
 
 ===Original===
 “She was killed instantly, I believe. The body was not recovered. But I have reasons for believing that Mr. Sullivan is living.”
@@ -474,7 +474,7 @@ She waited for more questions, but none coming, she went to the door. Then she c
 “I was on the wrecked train, in the same car with Mrs. Curtis, Miss West and Mr. Sullivan. During the night there was a crime committed in that car and Mr. Sullivan disappeared. But he left behind him a chain of circumstantial evidence that involved me completely, so that I may, at any time, be arrested.”
 
 ===Chinese===
-“我在那辆失事的火车上，和柯蒂斯夫人、韦斯特小姐、沙利文先生在同一个车厢。夜里车厢里发生了一起犯罪，沙利文先生失踪了。但他留下了一连串间接证据，完全牵连了我，使我随时可能被逮捕。”
+“我在那辆失事的火车上，和柯蒂斯太太、韦斯特小姐、沙利文先生在同一个车厢。夜里车厢里发生了一起犯罪，沙利文先生失踪了。但他留下了一连串间接证据，完全牵连了我，使我随时可能被逮捕。”
 
 ===Original===
 Apparently she did not comprehend for a moment. Then, as if the meaning of my words had just dawned on her, she looked up and gasped:
@@ -516,7 +516,7 @@ Her hands clenched involuntarily, and she shrank back. “A woman?” She could 
 “No, a man; a Mr. Simon Harrington, of Pittsburg.”
 
 ===Chinese===
-“不，是个男人；匹兹堡的西蒙·哈灵顿先生（Mr. Simon Harrington）。”
+“不，是个男人；匹兹堡的西蒙·哈林顿先生（Mr. Simon Harrington）。”
 
 ===Original===
 Her effort to retain her self-control was pitiful. Then she broke down and cried, her head on the back of a tall chair.
@@ -540,4 +540,4 @@ After a few minutes she grew quiet. She seemed to hesitate over something, and f
 “You will understand better, sir, when I say that I was raised in the Harrington family. Mr. Harrington was Mr. Sullivan’s wife’s father!”
 
 ===Chinese===
-“先生，当我说我是在哈灵顿家长大的，您就会更明白了。哈灵顿先生是沙利文先生妻子的父亲！”
+“先生，当我说我是在哈林顿家长大的，您就会更明白了。哈林顿先生是沙利文先生妻子的父亲！”

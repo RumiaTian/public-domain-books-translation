@@ -5,7 +5,6 @@
 
 ===Chinese===
 
-二
 
 #### I / 一
 ===Original===
@@ -48,25 +47,7 @@ Fabio stared at his wife aghast. He had not been a practicing Catholic for years
 
 ===Chinese===
 
-一
-
-===Original===
-
-He lunged out of bed and over to the washstand, dipping his fingers in the jug. Bending down to the now quiet infant, he made the sign of the cross on its forehead. “Gian-Luca, I baptize thee,” he muttered fiercely, “in the Name of the Father, and of the Son, and of the Holy Ghost.” Then his anger suddenly deserted him. He looked up at Teresa; she was watching the proceedings with a little smile on her lips.
-
-Feeling cold and rather frightened, he crawled back to bed and tried to take her in his arms. “My Teresa,” he whispered, “be gentle, my Teresa, don’t hate our little grandson so much﻿—be gentle to him for Olga’s sake﻿—perhaps, she can see us, who knows?”
-
-“Fool!” said Teresa. “Olga is dead; it would have been better if the child had died too. I feel nothing any more, neither love nor hate, my heart is broken. Can a broken heart feel?”
-
-“I will try to mend it for you,” he pleaded.
-
-“You!” she said, turning her face away.
-
-The candle guttered and went out. Fabio stared miserably into the darkness; he prayed a little but without much hope, he had always been rather hopeless in his prayers, always a little too fearful of God. And meanwhile the newly baptized Gian-Luca had mercifully gone off to sleep, his crumpled face was pressed into the pillow, his round, shiny head, ridiculously bald, was slightly bedewed with sweat. From time to time Teresa’s hand dropped softly and set the cradle in motion; this she did automatically, from a sense of duty and custom. The rocking of the cradle fell into line with a hundred other everyday duties that must and would be accomplished, and presently Gian-Luca would fall into line too. He would never be neglected; like the shop and the house he would always be kept clean and sweet, and like the shop and the house he would come to long at times for the hand that disheveled, that rendered untidy, in a foolish access of affection.
-
-===Chinese===
-
-法比奥从床上直坐起来。过了午夜，蜡烛淌着泪，就要熄了。法比奥的头发乱成一圈光环，滑稽地支棱在耳朵上方；睡衣敞着，露出浓黑的胸毛，给他的胸膛一层虚假的雄壮；他那双天性温和安祥的眼睛里，藏着一点很像愤怒的东西。
+法比奥从床上直坐起来。过了午夜，蜡烛淌着泪，就要熄了。法比奥的头发乱成一圈光环，滑稽地支棱在耳朵上方；睡衣敞着，露出浓黑的胸毛，给他的胸膛一层虚假的雄壮；他那双天性温和安详的眼睛里，藏着一点很像愤怒的东西。
 
 「我要给他行洗礼！」他忽然大喊。「还要给他取名吉安-卢卡！」
 
@@ -86,7 +67,7 @@ The candle guttered and went out. Fabio stared miserably into the darkness; he p
 
 「是，我同上帝也两讫了。」
 
-法比奥瞠目望着妻子。他多年不上教堂了，可他自有他的那一套想法，上帝向来是其中一条。此刻他心里，为小吉安-卢卡攝起一样又气又怜的东西：觉得这孩子受了亏待；觉得就他所知，这孩子被剥夺了某种神秘的、高深的好处，一样他生来有份的东西；他心里越发歉疚，火气就越大。
+法比奥瞠目望着妻子。他多年不上教堂了，可他自有他的那一套想法，上帝向来是其中一条。此刻他心里，为小吉安-卢卡涌起一样又气又怜的东西：觉得这孩子受了亏待；觉得就他所知，这孩子被剥夺了某种神秘的、高深的好处，一样他生来有份的东西；他心里越发歉疚，火气就越大。
 
 「他要受洗！」他狂怒地重复。
 
@@ -101,6 +82,22 @@ The candle guttered and went out. Fabio stared miserably into the darkness; he p
 「我明白了——想必是上天给的记号？」
 
 「酒神的身子啊（Corpo di Bacco）！」法比奥吼。「酒神的身子啊！我现在就给他施洗，我亲手给他施！」
+
+===Original===
+
+He lunged out of bed and over to the washstand, dipping his fingers in the jug. Bending down to the now quiet infant, he made the sign of the cross on its forehead. “Gian-Luca, I baptize thee,” he muttered fiercely, “in the Name of the Father, and of the Son, and of the Holy Ghost.” Then his anger suddenly deserted him. He looked up at Teresa; she was watching the proceedings with a little smile on her lips.
+
+Feeling cold and rather frightened, he crawled back to bed and tried to take her in his arms. “My Teresa,” he whispered, “be gentle, my Teresa, don’t hate our little grandson so much﻿—be gentle to him for Olga’s sake﻿—perhaps, she can see us, who knows?”
+
+“Fool!” said Teresa. “Olga is dead; it would have been better if the child had died too. I feel nothing any more, neither love nor hate, my heart is broken. Can a broken heart feel?”
+
+“I will try to mend it for you,” he pleaded.
+
+“You!” she said, turning her face away.
+
+The candle guttered and went out. Fabio stared miserably into the darkness; he prayed a little but without much hope, he had always been rather hopeless in his prayers, always a little too fearful of God. And meanwhile the newly baptized Gian-Luca had mercifully gone off to sleep, his crumpled face was pressed into the pillow, his round, shiny head, ridiculously bald, was slightly bedewed with sweat. From time to time Teresa’s hand dropped softly and set the cradle in motion; this she did automatically, from a sense of duty and custom. The rocking of the cradle fell into line with a hundred other everyday duties that must and would be accomplished, and presently Gian-Luca would fall into line too. He would never be neglected; like the shop and the house he would always be kept clean and sweet, and like the shop and the house he would come to long at times for the hand that disheveled, that rendered untidy, in a foolish access of affection.
+
+===Chinese===
 
 他一个箭步跳下床，扑到洗脸台前，手指头往水罐里一蘸。他俯向此刻已经安静的婴儿，在他额头上画了个十字。「吉安-卢卡，我给你施洗，」他狠狠地咕哝念，「因父，及子，及圣神之名。」随后他的火气忽然泄了。他抬头看特蕾莎；她正抿着一点笑，观礼。
 
@@ -123,7 +120,7 @@ The concrete creature was Rosa Varese, the daughter of Nerone who sold tobacco a
 
 ===Chinese===
 
-吉安-卢卡无人可说话，也还没有说话的语言，于是发现自己（一切婴儿都免不了（在同生活的关系里，处于大大的下风。他的脑子若真如人们所想是一张白纸，倒容易不嚎哭；可他的脑子是一锅乱滚的粥：绞痛、黑暗、煤气灯突如其来的爆亮、挠痒、刺痛、攝东西的蠢手、以及可笑姿势里的种种不舒服，统统攪作一团雾混沌沌，起初根本拆解不开。从这团混沌里，有一天忽然走出来一个实体分明的人：一个和气的年轻女人，一直在那里，一直同饥饿、同饥饿的最终平息有瓜葛。只是先前她同旁的一切一样，是那团名叫生活的雾的一部分；如今她脱雾而出，成了轮廓分明的人，能惹人怒，能讨人喜，能被她笑对，能被她嚎对，甚至还能挨他一拳。她能解开衣襟给你想要的，也能不给。碰上后者你气得发瞎；碰上前者，你感觉到的远比人家以为的少，远不如你脸上显出来的那样痛切；碰上前者你迅速退回远祖，自动干你该干的，因为在什么地方的什么东西，命令你：吉安-卢卡，活下去。
+吉安-卢卡无人可说话，也还没有说话的语言，于是发现自己——一切婴儿都免不了——在同生活的关系里，处于大大的下风。他的脑子若真如人们所想是一张白纸，倒容易不嚎哭；可他的脑子是一锅乱滚的粥：绞痛、黑暗、煤气灯突如其来的爆亮、挠痒、刺痛、抓东西的蠢手、以及可笑姿势里的种种不舒服，统统搅作一团雾混沌沌，起初根本拆解不开。从这团混沌里，有一天忽然走出来一个实体分明的人：一个和气的年轻女人，一直在那里，一直同饥饿、同饥饿的最终平息有瓜葛。只是先前她同旁的一切一样，是那团名叫生活的雾的一部分；如今她脱雾而出，成了轮廓分明的人，能惹人怒，能讨人喜，能被她笑对，能被她嚎对，甚至还能挨他一拳。她能解开衣襟给你想要的，也能不给。碰上后者你气得发瞎；碰上前者，你感觉到的远比人家以为的少，远不如你脸上显出来的那样痛切；碰上前者你迅速退回远祖，自动干你该干的，因为在什么地方的什么东西，命令你：吉安-卢卡，活下去。
 
 这个实体是罗莎·瓦雷塞（Rosa Varese），内罗内（Nerone）的女儿；内罗内在街那头不远处卖烟草。她嫁了人，自己的婴儿恰好害哮吼死了，赶上给你供应饭食；这一切你自然不知道，知道了也不在乎。你的情感全在你自己身上——不是你乐意这样，是那命令你活下去的东西定规如此。
 
@@ -145,7 +142,7 @@ Sounds! You began to listen for sounds, you tried to make them yourself, you beg
 
 ===Chinese===
 
-声响！你开始留心听声响，你试着自己发声响，你开始觉得光会嘎、会嚎、会咕噜不够了。你开始觉得：假以时日，你自己能发出有分量的声响；它们究竟是什么，你还糊浗，可你知道，虚空里的什么地方，会出来只属于你一人的声响；别人也会发，那不要紧，因为有一样你不懂的魔法，你发出来的这个事实，就使它们成了你的，正如你的嘴是你的。这样那样，你满肚子好奇，满肚子要干事的欲望。干过了，它们偶尔也伤你，比如你咬了摇篮车安全带上的铁扣，咬得牙床出血；可大体而论，你觉得值得；第二天你又埋头去咬那东西——你觉得，这才是对待人生的路数。
+声响！你开始留心听声响，你试着自己发声响，你开始觉得光会嘎、会嚎、会咕噜不够了。你开始觉得：假以时日，你自己能发出有分量的声响；它们究竟是什么，你还糊涂，可你知道，虚空里的什么地方，会出来只属于你一人的声响；别人也会发，那不要紧，因为有一样你不懂的魔法，你发出来的这个事实，就使它们成了你的，正如你的嘴是你的。这样那样，你满肚子好奇，满肚子要干事的欲望。干过了，它们偶尔也伤你，比如你咬了摇篮车安全带上的铁扣，咬得牙床出血；可大体而论，你觉得值得；第二天你又埋头去咬那东西——你觉得，这才是对待人生的路数。
 
 #### III / 三
 ===Original===
@@ -160,7 +157,7 @@ Gian-Luca had a queer, old wooden cradle beside the bed shared by Rosa and her h
 
 罗莎话少泪多，可怜的吉安-卢卡便享受不到那些宽慰的爱语——想必正是它们，帮婴儿的潜意识安于生活。若不是他生就一股大大的生之乐，绞痛和旁的烦心事压不住，罗莎的眼泪真可能把他浇灭；如今只是惹他烦躁。她的眼泪有个毛病：偏偏在饭吃到一半时滴到他头上；他凭本能般地隐约猜出，它们败坏了饭食本身的品质——这自然不可原谅。
 
-他不懂眼泪这种东西：它们湿得像他的洗澡水，味道却不同；而且来由五花八门，防不胜防，比如你磕了头。罗莎会默默盯着吉安-卢卡看，随后她喉咙里响起一个声音，有时竟是一串；「我的孩子（——」接着又是几个声音，有什么东西从她身上濺到他身上。白天他们通常待在博塞利家；可每天夜里，她抱着吉安-卢卡回她父亲街那头的烟草铺，她同丈夫就住在那里。她年轻，新尊；她献出奶，还不曾献出心——这也强求不得；她的心在很远的地方，在另一个婴儿身上，吉安-卢卡吃的正是那个婴儿的口粮。
+他不懂眼泪这种东西：它们湿得像他的洗澡水，味道却不同；而且来由五花八门，防不胜防，比如你磕了头。罗莎会默默盯着吉安-卢卡看，随后她喉咙里响起一个声音，有时竟是一串；「我的孩子（Mio bambino）——」接着又是几个声音，有什么东西从她身上溅到他身上。白天他们通常待在博塞利家；可每天夜里，她抱着吉安-卢卡回她父亲街那头的烟草铺，她同丈夫就住在那里。她年轻，新丧幼子；她献出奶，还不曾献出心——这也强求不得；她的心在很远的地方，在另一个婴儿身上，吉安-卢卡吃的正是那个婴儿的口粮。
 
 吉安-卢卡有一只古怪的旧木摇篮，摆在罗莎夫妇合睡的床边。他喜欢罗莎的丈夫，一个俊俏的青年，爱大吼大叫、拍大腿——多半不为逗吉安-卢卡，为逗自己——他始终没大长大。他每天早晨还干一件好玩事：往下巴上抹一种白沫；有一天往吉安-卢卡下巴上也抹了一点，吉安-卢卡舐掉了。卖烟草的不那么好玩，不过得承认，他有条木腿……那腿走起路来响得抓人——哚，哚，哚，哚——吉安-卢卡听着，一听见就激动得摇晃。要不是害绞痛的老毛病，一天的每一分钟都值；可一个人的胃差不多就是一个人的全部，它的疼也就容易大得没边。
 
@@ -235,21 +232,21 @@ For fifteen years these two had behaved like ageing children; quarrelling, boast
 
 法比奥听说了这桩奇事——吉安-卢卡会说「狗」了——大为光火。
 
-「Nonno（爷爷），Nonno，Nonno！」他指着自己喊。「小吉安-卢卡得说：Nonno！」
+「外公，外公，外公！」他指着自己喊。「小吉安-卢卡得说：外公！」
 
 吉安-卢卡好好地打量他；他喜欢他那头好玩的头发，伸手有礼貌地拽了拽。
 
-「瞌！」法比奥叫道。「他壮得像个巨人，可巨人也都管爷爷叫 Nonno 的，是不是，特蕾莎？他们说：『Nonno，Nonno！』」
+「瞧！」法比奥叫道。「他壮得像个巨人，可巨人也都管外公叫外公的，是不是，特蕾莎？他们说：『外公，外公！』」
 
 特蕾莎从一堆灰白色的针线活上抬起眼，又垂下去，一句话不说。这些天，她一有空就织东西，织成了她的迷症。她在铺子里织，在钱柜后织，饭桌上织，夜里织到睡着。她织得极快，针戳得又狠又急，偶尔把针举到头上，在针脚之间飞快而老练地挠一下。
 
 「反针一，平针二，反针一。」特蕾莎咕哝念，瞥一眼身边摊着的书。
 
-「Nonno！Nonno！Nonno！说 Nonno！」法比奥喊，朝吉安-卢卡摇着一根手指。
+「外公！外公！外公！说外公！」法比奥喊，朝吉安-卢卡摇着一根手指。
 
 「可怜的小家伙！」罗莎开了头，围裙掩上眼睛，准备放声大哭。
 
-可这回特蕾莎猛地从针线活上抬起头来。「够了（Basta e supera），听见没有？」她厉声说；随即像忘了罗莎似的：「平针一，反针一，滑针一。」吉安-卢卡把「Nonno」掂量了几个星期才终于说出口，而且一开口就犯了个大错：他不是叫给法比奥，而是叫给街上法比奥那位朋友兼对头的木腿。那条腿一阵子格外活跃，吉安-卢卡听了一个钟头；等它的主人抵着柜台站稳、当真把它抬起来在空中挥了挥——「Nonno！」吉安-卢卡乐得忘形，尖声喊。
+可这回特蕾莎猛地从针线活上抬起头来。「够了（Basta e supera），听见没有？」她厉声说；随即像忘了罗莎似的：「平针一，反针一，滑针一。」吉安-卢卡把「外公」掂量了几个星期才终于说出口，而且一开口就犯了个大错：他不是叫给法比奥，而是叫给街上法比奥那位朋友兼对头的木腿。那条腿一阵子格外活跃，吉安-卢卡听了一个钟头；等它的主人抵着柜台站稳、当真把它抬起来在空中挥了挥——「外公！」吉安-卢卡乐得忘形，尖声喊。
 
 真不巧，法比奥恰在那个时候进店来买马其顿烟丝。更不巧的是，内罗内笑了，眼里几乎带着得意。法比奥把这堆人扫了一眼，双手往口袋里一插，一言不发出店了。
 
@@ -311,15 +308,15 @@ But when sorrow had come upon them﻿—and to Fabio shame as well﻿—they had
 
 「才不，我知道我的萨拉米，它是上等货。」
 
-「上等货？圣母娘娘！听听他，他说上等货！好吧，就算上等货，可是——我找到一条小虫。它看我，我看它，它一躬，我举一奉帽子。我把它收在一只大玻璃杯里，来看呀！」
+「上等货？圣母娘娘！听听他，他说上等货！好吧，就算上等货，可是——我找到一条小虫。它看我，我看它，它一躬，我举一举帽子。我把它收在一只大玻璃杯里，来看呀！」
 
-十五年来，这两个人每晚凑在一起玩多米诺，喝阿玛雷纳。法比奥输了（他几乎场场输（内罗内就公然欢喜；可法比奥一旦赢了，内罗内就发火，法比奥便足足快活一个星期。两人的妻子都在世时（在内罗内丧妻之前（他们还拿妻子拌过嘴：
+十五年来，这两个人每晚凑在一起玩多米诺，喝阿玛雷纳。法比奥输了——他几乎场场输——内罗内就公然欢喜；可法比奥一旦赢了，内罗内就发火，法比奥便足足快活一个星期。两人的妻子都在世时——在内罗内丧妻之前——他们还拿妻子拌过嘴：
 
 「我家卢克雷齐娅，多么好的厨子！多么妙的煨饭！你怎么容你家特蕾莎把米煮成糊？该把她送到这儿来，卢克雷齐娅会教她怎么煮。」
 
-「那你把你家卢克雷齐娅送来，我们教她扎巴翁，教她别把它搞成炒鸡蛋似的疙疸！」
+「那你把你家卢克雷齐娅送来，我们教她扎巴翁，教她别把它搞成炒鸡蛋似的疙瘩！」
 
-可苦难落到两人头上时（落到法比奥头上的还有羞耻（他们一时住口了。他们各自把眼睛扭开，心变得又软又腼腆，谁也不愿看谁的苦。他们找不着话说；说了，也是战战兢兢，怕说错。卢克雷齐娅死时，法比奥送去一个鸢尾花圈，大得把旁的花圈统统挤到一边。奥尔加死时，内罗内送去一个漂亮的玫瑰花十字，而且对花匠叮嘱：「我要白玫瑰，全白的。」
+可苦难落到两人头上时——落到法比奥头上的还有羞耻——他们一时住口了。他们各自把眼睛扭开，心变得又软又腼腆，谁也不愿看谁的苦。他们找不着话说；说了，也是战战兢兢，怕说错。卢克雷齐娅死时，法比奥送去一个鸢尾花圈，大得把旁的花圈统统挤到一边。奥尔加死时，内罗内送去一个漂亮的玫瑰花十字，而且对花匠叮嘱：「我要白玫瑰，全白的。」
 
 #### V / 五
 ===Original===
@@ -330,9 +327,9 @@ At about this time they weaned him from Rosa, and Gian-Luca made his first acqua
 
 ===Chinese===
 
-吉安-卢卡才找到舌头，就狠狠地找到了脚；自然也有摔跤的时候，可实际上他很快就成了两条腿的动物。他的历险成倍地多起来，把他领进种种古怪诱人的地方：比如后院，那里堆着空箱子，挂满油烟和煤灰。那些空货箱对他吸力极大：它们脏，它们空，砸坑的箱板上印着古怪花哨的商标，还有种种涂鸦、道道、叉叉。凭公道说，它们是有见识的老箱子，一路从意大利稳稳当当坐船来的。吉安-卢卡自然不知道这些，可他总觉得它们身上有点什么……这感觉越长越大，直到他渴想一场更圆满的神交——而这场神交，只有把自己填进那片空处才算圆满。吉安-卢卡把他那点微小的身量搬进最低、最和气的一只箱子，随即发现（这种事时有发生（人生里进去容易出来难；这发现降临时轰隆一声——半个钟头后特蕾莎把他捞了出来；可那半个钟头到底是有的……
+吉安-卢卡才找到舌头，就狠狠地找到了脚；自然也有摔跤的时候，可实际上他很快就成了两条腿的动物。他的历险成倍地多起来，把他领进种种古怪诱人的地方：比如后院，那里堆着空箱子，挂满油烟和煤灰。那些空货箱对他吸力极大：它们脏，它们空，砸坑的箱板上印着古怪花哨的商标，还有种种涂鸦、道道、叉叉。凭公道说，它们是有见识的老箱子，一路从意大利稳稳当当坐船来的。吉安-卢卡自然不知道这些，可他总觉得它们身上有点什么……这感觉越长越大，直到他渴想一场更圆满的神交——而这场神交，只有把自己填进那片空处才算圆满。吉安-卢卡把他那点微小的身量搬进最低、最和气的一只箱子，随即发现——这种事时有发生——人生里进去容易出来难；这发现降临时轰隆一声——半个钟头后特蕾莎把他捞了出来；可那半个钟头到底是有的……
 
-大约这个时候，他们给他断了罗莎的奶，吉安-卢卡头一回认识了悲哀。罗莎每天还来推他的摇篮车，可罗莎没有了胸脯的慰藉，于他就不再是罗莎了。她显得又冷又远；「一切都过去，一切都会过去……」这话吉安-卢卡当然还不知道。吉安-卢卡悲着，他的罗莎却喜着；她不再拿眼泪溅他了；她的嘴唇如今发抖，抖出来的却是笑；她还总是笑。「我很快要给你带个小小的新朋友来！」她惯于这样附在他耳边说；有时她领他进一座教堂，坐在他鼻子尖上头，咔哒咔哒数她的念珠，他在她膝上又蹬又抗议。「咱们去了哪儿，可不能告诉 Nonna（奶奶）哟。」罗莎竖起一根手指嘱咐——好像吉安-卢卡知道他们去了哪儿，好像他知道了就能告诉 Nonna 似的！
+大约这个时候，他们给他断了罗莎的奶，吉安-卢卡头一回认识了悲哀。罗莎每天还来推他的摇篮车，可罗莎没有了胸脯的慰藉，于他就不再是罗莎了。她显得又冷又远；「一切都过去，一切都会过去……」这话吉安-卢卡当然还不知道。吉安-卢卡悲着，他的罗莎却喜着；她不再拿眼泪溅他了；她的嘴唇如今发抖，抖出来的却是笑；她还总是笑。「我很快要给你带个小小的新朋友来！」她惯于这样附在他耳边说；有时她领他进一座教堂，坐在他鼻子尖上头，咔哒咔哒数她的念珠，他在她膝上又蹬又抗议。「咱们去了哪儿，可不能告诉外婆（Nonna）哟。」罗莎竖起一根手指嘱咐——好像吉安-卢卡知道他们去了哪儿，好像他知道了就能告诉外婆似的！
 
 ===Original===
 
@@ -342,6 +339,6 @@ Sometimes Rosa would stay on and play with him a little in the room that had onc
 
 ===Chinese===
 
-有时罗莎留下来，在从前奥尔加的那间屋里陪他玩一会儿；可更多的时候，那屋里只关着他一个人，而不知为什么，他并不反对——他喜欢奥尔加住过的那间屋。窗前如今装了栏杆，偶一生火还围一道高高的炉栏；撇开这两样煞风景的，这屋子整个是他的，由他随心处置。他可以拧窗边洗脸台上那几个大瓷钮，可以爬到床底下，可以顺着那张滑溜溜的马鬃沙发翻山，或者从椅面上滑雪。他可以看墙上那几处深深的伤口看得出神：床头上方一个，正对面四个。他巴不得把手指头戳进那些深伤口，可它们太高了。伤口那一带，墙纸撕裂着，毛毛拉拉——像剥了皮的肉；吉安-卢卡满身原始的本能在攝动，一心想把它撕下来，想得发疼。
+有时罗莎留下来，在从前奥尔加的那间屋里陪他玩一会儿；可更多的时候，那屋里只关着他一个人，而不知为什么，他并不反对——他喜欢奥尔加住过的那间屋。窗前如今装了栏杆，偶一生火还围一道高高的炉栏；撇开这两样煞风景的，这屋子整个是他的，由他随心处置。他可以拧窗边洗脸台上那几个大瓷钮，可以爬到床底下，可以顺着那张滑溜溜的马鬃沙发翻山，或者从椅面上滑雪。他可以看墙上那几处深深的伤口看得出神：床头上方一个，正对面四个。他巴不得把手指头戳进那些深伤口，可它们太高了。伤口那一带，墙纸撕裂着，毛毛拉拉——像剥了皮的肉；吉安-卢卡满身原始的本能在蠢动，一心想把它撕下来，想得发疼。
 
-「Gug！」吉安-卢卡凶猛地退回他最初的表达方式，「Gug！Gug！」小手在空气里急切地攝着，一心要毁灭。除了那五个伤口，四面墙空空的；特蕾莎让它们保持奥尔加死的那个夜里的原样。只有圣母（连同她的托架（和那颗圣心（那颗永远无人替它止血的心（搬走了，空出来的地方，是吉安-卢卡巴不得去戳一戳的伤口。
+「Gug！」吉安-卢卡凶猛地退回他最初的表达方式，「Gug！Gug！」小手在空气里急切地抓着，一心要毁灭。除了那五个伤口，四面墙空空的；特蕾莎让它们保持奥尔加死的那个夜里的原样。只有圣母——连同她的托架——和那颗圣心——那颗永远无人替它止血的心——搬走了，空出来的地方，是吉安-卢卡巴不得去戳一戳的伤口。

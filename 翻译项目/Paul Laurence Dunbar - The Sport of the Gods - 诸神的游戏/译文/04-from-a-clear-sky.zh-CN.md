@@ -30,11 +30,12 @@ Joe did not condescend to join in the conversation, but contented himself with d
 “Well, I got to be goin’,” said Berry, rising. “There’ll be early breakfas’ at de ‘house’ dis mo’nin’, so’s Mistah Frank kin ketch de fus’ train.”
 
 ===Chinese===
+
 “我说真的，”汉密尔顿道，“你们跟昨晚那帮白人一个德行。他们朝那些吃食扑上去的那股猛劲儿，真够瞧的。”他回想着那情景，乐得直笑。
 
 “我琢磨着，人家就是为吃来的。吃食倒没大留心，我光顾着看那些太太小姐的穿戴了。嗬，希尔法官太太（Mis’ Jedge Hill）简直华贵得没法说了。”
 
-“可不是嘛，妈，莱辛小姐（Miss Lessing）也一点儿不输她呢。”基蒂插嘴道。
+“可不是嘛，妈，莱辛小姐也一点儿不输她呢。”基蒂插嘴道。
 
 乔不屑于掺和这种谈话，只顾埋头大嚼那些好东西，一面模仿着他知道昨晚在座的那些年轻绅士的做派。
 
@@ -86,9 +87,10 @@ His brother wrung his hand. “You will always come up to my expectations, Frank
 The young fellow bade them a hearty goodbye, and they, knowing what his feelings must be, spared him the prolonging of the strain. They waited in the carriage, and he waved to them as the train rolled out of the station.
 
 ===Chinese===
+
 “无论我成也罢，败也罢，你总会高看我一眼的，是吗，莫里斯？”临别时他说，“要是我辜负了你的期望，呃——原谅我——就这样。”
 
-哥哥紧紧握住他的手。“你永远不会辜负我的期望，弗兰克，”他说，“你说是不是，莱斯利（Leslie）？”
+哥哥紧紧握住他的手。“你永远不会辜负我的期望，弗兰克，”他说，“你说是不是，莱斯利？”
 
 “他永远是我们的小弗兰克，我们的好孩子，心地宽厚、品格高贵的孩子。上帝保佑他！”
 
@@ -104,7 +106,8 @@ The young fellow bade them a hearty goodbye, and they, knowing what his feelings
 “He is gone and will never know what happens, so I may be as revengeful as I wish.”
 
 ===Chinese===
-“他走得好象挺伤心似的。”奥克利太太说。
+
+“他走得好像挺伤心似的。”奥克利太太说。
 
 “可怜的人，昨晚那桩事把他折磨得不轻。不过我兄弟每受一分煎熬，我都要叫贝里偿还。”
 
@@ -278,9 +281,10 @@ Oakley nodded. Berry was looking distressed and excited. He seemed not to unders
 “Why, I wo’ked fu’ it, o’ co’se, whaih you s’pose I got it? ’Tain’t drappin’ off trees, I reckon, not roun’ dis pa’t of de country.”
 
 ===Chinese===
+
 “您还是让我来跟贝里谈吧，奥克利先生。”警官说。
 
-奥克利点了点头。贝里看上去又惶急又激动，好象全然摸不着头脑。
+奥克利点了点头。贝里看上去又惶急又激动，好像全然摸不着头脑。
 
 “贝里，”警官接着问，“你承认昨天往银行里存了五百美元？”
 
@@ -302,13 +306,14 @@ Oakley nodded. Berry was looking distressed and excited. He seemed not to unders
 “You’re a liar! you’re a liar, you black thief!” Oakley broke in impetuously. “You have learned your lesson well, but you can’t cheat me. I know where that money came from.”
 
 ===Chinese===
+
 “干活挣的？一下子到手这么一大整笔，你那活计可不小吧？”
 
 “可我不是一口气到手的。嗐，老兄，这钱我攒了四年还多呢。”
 
 “四年还多？那怎么不随攒随存银行？”
 
-“嗐，多半是仨瓜俩枣的小钱，我就干脆搁在一只旧袜子里。我跟范妮说过，哪天要是银行没让我先前存的那点钱给撑破，我连这笔也一并存进去。她老念叨，说这么多钱搁在家里不是事儿。我就跟她说，没有哪个贼会费神下楼到院子里来偷一个穷黑鬼——大宅里住着有钱的白人老爷呢。可到末了还是听了她的，昨儿个存了进去。”
+“嗐，多半是仨瓜俩枣的小钱，我就干脆搁在一只旧袜子里。我跟范妮说过，哪天要是银行没让我先前存的那点钱给撑破，我连这笔也一并存进去。她老念叨，说这么多钱搁在家里不是事儿。我就跟她说，没有哪个贼会费神跑到院子深处来偷一个穷黑鬼——大宅里住着有钱的白人老爷呢。可到末了还是听了她的，昨儿个存了进去。”
 
 “你撒谎！你撒谎，你这个黑贼！”奥克利按捺不住，冲口喝道，“你这一课学得倒精，可骗不了我。我知道那钱是打哪儿来的。”
 

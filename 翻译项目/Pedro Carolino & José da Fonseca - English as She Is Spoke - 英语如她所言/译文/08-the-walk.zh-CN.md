@@ -16,7 +16,7 @@
 - Go through that meadow. Who the country is beautiful! who the trees are thick!
 
 ===Chinese===
-- 穿过那片草地去。谁这乡野是美的！谁这些树木是茂密的！
+- 穿过那片草地去。这乡野是何等地美啊！这些树木是何等地茂密啊！
 
 ===Original===
 - Take the bloom’s perfume.

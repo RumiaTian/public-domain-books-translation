@@ -30,7 +30,7 @@ The guards vainly endeavoured to appease the, in many cases, half-frenzied creat
 “您是圣潘克拉斯12:00发车的车守？”
 “正是。”
 “您的车在哪儿？出了什么事？”
-“说在哪儿，就在那儿，您眼前，剩下来的那点儿。说出了什么事，嗦，我们完蛋了。”
+“说在哪儿，就在那儿，您眼前，剩下来的那点儿。说出了什么事，喏，我们完蛋了。”
 “完蛋了是什么意思？”
 “前头一列货车上几辆重载的敞车脱了钩，顺着坡冲下来砸在了我们头上。”
 “多久以前？”
@@ -72,6 +72,5 @@ So far as a most careful search revealed, that was all the compartment contained
 
 ===Chinese===
 
-车厢一角，是一具看去像个穿着流浪汉衣裳的年轻男人的尸体。
-那是马乔里·林登（Marjorie Lindon）。
+车厢一角，是一具看去像个穿着流浪汉衣裳的年轻男人的尸体。那是马乔里·林登（Marjorie Lindon）。
 就最仔细的搜查所及，这间包房里的东西，尽在于此。

@@ -16,7 +16,7 @@ Then a small door opened from the corridor and a light streamed forth into the g
 
 “这儿可真热闹，”卡拉说，“不过且再等一等！”
 
-这时走廊上一扇小门打开，灯光倾泻而出，涌进阴沉沉的黑暗里。眼前是一片奢华的热浪。小小的前厅里备有软垫和帷幔，有存衣处，有餐馆式的小桌等等。空气里飘着烹制好的菜肴香味，还有香槟开瓶的脆响。一些他们不认识的人生在那里。来客们脱下帽子和大衣，径直走进里面的餐厅。
+这时走廊上一扇小门打开，灯光倾泻而出，涌进阴沉沉的黑暗里。眼前是一片奢华的热浪。小小的前厅里备有软垫和帷幔，有存衣处，有餐馆式的小桌等等。空气里飘着烹制好的菜肴香味，还有香槟开瓶的脆响。一些他们不认识的人坐在那里。来客们脱下帽子和大衣，径直走进里面的餐厅。
 
 ===Original===
 Yes, there things looked different. On entry, the place recalled the promenade of a well-known Théâtre de Variétés in Paris. Through little peepholes or from the boxes one could see a smooth surface gleaming with light. This was the gaming-table, and it was of immense size. In the middle there was a circular opening in which was placed a large revolving chair. It was the seat for the croupier. Around the table the places for the players were arranged like boxes. Every box—there were some single ones, some for two and some for four persons—lay shut off from the rest and in darkness, and all were furnished with comfortable seats. People could be entirely separated from each other by a curtain, and a grating, like those of the Parisian theatres, could be drawn at will. The players might gamble there as securely as if masked, and, without being recognized or even seen, could indulge their passion for the tables.
@@ -30,7 +30,7 @@ On the dome above the table, in the circle formed by the boxes, were the *petits
 
 每个座位通向荷官处都铺着两条微型铁轨，轨上停着一辆小斗车，用来把赌注送下去，再把赢来的钱送回来。数额由一块板子上滑动排列的数字牌显示。按钮一按，每辆小车便驶往它的目的地。
 
-赌台上方的穹顶上、包厢围出的圆圈里，是五彩缤纷的「小马」（petits chevaux）。这些黄铜小马出自一位立体派艺术家之手，以色彩各异的亮釉绘成。荷官摇动曲柄，它们便奔跑起来。正当中、小马群下方悬着一盏小探照灯，自下打光，把亮光反射到穹顶上，小马便在这片光里以穹顶为背景奔跑。穹顶涂着光谱七色、交替排布，因此总有一匹深色马衬在浅色底上、一匹浅色马衬在深色底上，身后拖着各自的影子。这便造成一种纷杂交错的观感，跑得越快越加浓烈。终点是嵌进穹顶的一线小电灯，每个包厢都装有一套反光镜，包厢里的人凭它可以清清楚楚认出获胜的马。
+赌台上方的穹顶上、包厢围出的圆圈里，是五彩缤纷的“小马”（petits chevaux）。这些黄铜小马出自一位立体派艺术家之手，以色彩各异的亮釉绘成。荷官摇动曲柄，它们便奔跑起来。正当中、小马群下方悬着一盏小探照灯，自下打光，把亮光反射到穹顶上，小马便在这片光里以穹顶为背景奔跑。穹顶涂着光谱七色、交替排布，因此总有一匹深色马衬在浅色底上、一匹浅色马衬在深色底上，身后拖着各自的影子。这便造成一种纷杂交错的观感，跑得越快越加浓烈。终点是嵌进穹顶的一线小电灯，每个包厢都装有一套反光镜，包厢里的人凭它可以清清楚楚认出获胜的马。
 
 ===Original===
 Wenk and his companions took their places in a box for four, which seemed to have been reserved for them. Cara and Karstens sat in front, the two other men behind.
@@ -44,7 +44,7 @@ When the boxes were all filled, the croupier gathered his elegant evening dress 
 
 各包厢坐满之后，荷官拢了拢他一身考究的晚礼服，在座位里缓缓转动起来，仿佛坐在一只机械转盘上，同时发表了下面这篇演说：
 
-“女士们，先生们，这里是前进馆（Go-Ahead Institute）。‘前进’二字本身，便孕育着活力与成功的根苗。我们生活在一个变革的时代，本馆的营生为四方来客量身打造。在这里，您可以独赌，可以成双，也可以结伴。您可以独赌，因为您可以包下一间单人包厢，就像那位迷人的女士——我只望得见她发髻间红鹭的羽饰。倘若您相信凑好运道，两个人头比一个强，您尽可以像那边那对风雅的骑士与他的淑女一样，与同伴隔离开来；而您若愿意结伴同赌，在我的位置看您也同样隐形。女士们，先生们，在穹顶上，您将看到我们的赌戏——我斗胆称之为本馆的馆戏，尽管其他各种玩法也一应听凭尊便。您看到的，就是前进馆的「小马」。当今第一流的艺术家之一——他的作品您在展览和画刊上随时可以见到——为‘前进馆’设计了这些小马，把它们安放在这里；我们将艺术与技术、这个时代最强有力的产物，合为一体。反光装置使任何人从任何位置都能立刻一清二楚地看到自己的马是否率先冲线。请允许我仅凭一转摇柄，为您演示穹顶上正在展开的这场极富艺术效果、互为攻守的游戏。从前有个人没有影子，可这话万万说不到我们的「小马」头上。请您务必留意，当实体与影子如此交融于一处时那种极致的艺术效果——这件作品以其匠心与独创，为本馆的艺术家赢得了最大的荣光。……”
+“女士们，先生们，这里是前进馆（Go-Ahead Institute）。‘前进’二字本身，便孕育着活力与成功的根苗。我们生活在一个变革的时代，本馆的营生为四方来客量身打造。在这里，您可以独赌，可以成双，也可以结伴。您可以独赌，因为您可以包下一间单人包厢，就像那位迷人的女士——我只望得见她发髻间红鹭的羽饰。倘若您相信凑好运道，两个人头比一个强，您尽可以像那边那对风雅的骑士与他的淑女一样，与同伴隔离开来；而您若愿意结伴同赌，在我的位置看您也同样隐形。女士们，先生们，在穹顶上，您将看到我们的赌戏——我斗胆称之为本馆的馆戏，尽管其他各种玩法也一应听凭尊便。您看到的，就是前进馆的“小马”。当今第一流的艺术家之一——他的作品您在展览和画刊上随时可以见到——为‘前进馆’设计了这些小马，把它们安放在这里；我们将艺术与技术、这个时代最强有力的产物，合为一体。反光装置使任何人从任何位置都能立刻一清二楚地看到自己的马是否率先冲线。请允许我仅凭一转摇柄，为您演示穹顶上正在展开的这场极富艺术效果、互为攻守的游戏。从前有个人没有影子，可这话万万说不到我们的“小马”头上。请您务必留意，当实体与影子如此交融于一处时那种极致的艺术效果——这件作品以其匠心与独创，为本馆的艺术家赢得了最大的荣光。……”
 
 ===Original===
 He turned the crank, and horses and shadows chased each other with kaleidoscopic effect. It formed a pretty and a fanciful picture. Slowly the horses came to a standstill.
@@ -70,7 +70,7 @@ Everybody in the boxes roared with laughter. The girls continued dancing, and th
 ===Chinese===
 他抬起手，又装模作样、郑重其事地压下去，食指按在身旁的黑色旋钮上。片刻之后，台面动了起来，开始下沉。它迅疾无声地移动，演说者也随之沉降下去。包厢纹丝不动，穹顶上的小马和彩色圆环却从高处降下来——从包厢旁边经过；穹顶也随之降落。几分钟后，只见一座新舞台上，四个十二岁的裸体孩童正随着提琴和竖琴的乐声翩翩起舞——乐声从看不见的什么地方响了起来。一小队身穿本市警察制服的人涌进包厢，嚷道：“有人报告说这里在赌博！赌徒们在哪儿？”
 
-各包厢里的人哄堂大笑。女孩们继续跳舞，穿制服的“警察”甩掉伪装，露出晚礼服，笑个不停。地板再度移动，女孩们且舞且随，其中一个朝一位独坐的先生做了个手势，那人向她扑去，却够不着他那转瞬隐没的可人儿。地板重新变回天花板，「小马」再度现身，荷官又端坐在赌台中央了。
+各包厢里的人哄堂大笑。女孩们继续跳舞，穿制服的“警察”甩掉伪装，露出晚礼服，笑个不停。地板再度移动，女孩们且舞且随，其中一个朝一位独坐的先生做了个手势，那人向她扑去，却够不着他那转瞬隐没的可人儿。地板重新变回天花板，“小马”再度现身，荷官又端坐在赌台中央了。
 
 “女士们，先生们，您瞧，警察们的辛苦到底也不曾白费——这不有裸体姑娘们嘛！而倘若事态果真紧急，她们转眼就会披上一片衣衫。谨此奉告：本馆节目每周一换。……”他又如此这般讲了好一阵子。
 
@@ -151,8 +151,6 @@ Wenk went to the telephone and gave the address of the new gaming-house. The off
 这样的人何止一二：身心俱强，却只靠神经活着，把本可令他们在命中行业里功成名就的才力，尽数供奉给声色犬马的生活。赫尔之流，孱弱委顿，正是这个时代精神的写照。这样一口深井似的午夜，又能产出怎样的黎明呢？
 
 文克走到电话机旁，报出新赌场的地址。负责监视赫尔先生的那名警官，须立即与对方取得联系，但除此之外，只须在赫尔离开那所房子后盯住他的行踪。
-
----
 
 ===Original===
 In the middle of a deep sleep the telephone at Wenk’s bedside began ringing. It was just two hours since he had returned home, and he was wide awake at once. “Wenk speaking!” said he, and he felt certain in some subconscious region of his mind, which was in tune with his last waking thoughts, that the news awaiting him on the telephone was in some dread, mysterious fashion concerned with Hull.

@@ -1,12 +1,4 @@
 ## The White Poodle / 白毛狮子狗
-===Original===
-
-
-
-===Chinese===
-
-​
-
 ### I / 一
 
 

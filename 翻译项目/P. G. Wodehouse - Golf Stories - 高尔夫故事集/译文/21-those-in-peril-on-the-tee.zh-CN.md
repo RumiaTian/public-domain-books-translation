@@ -77,9 +77,6 @@ A wordless exclamation proceeded from the young man. His fresh face had lost som
 
 ===Chinese===
 “约翰·古奇、弗雷德里克·皮尔彻、西德尼·麦克默多，和阿格尼丝·弗拉克。”老会员斩钉截铁地又念了一遍。
-
----
-
 ===Original===
 You may have noticed (said the Oldest Member) how frequently it happens that practitioners of the Arts are quiet, timid little men, shy in company and unable to express themselves except through the medium of the pencil or the pen. John Gooch was like that. So was Frederick Pilcher. Gooch was a writer and Pilcher was an artist, and they used to meet a good deal at the house of Agnes Flack, where they were constant callers. And every time they met John Gooch would say to himself, as he watched the other balancing a cup of tea and smiling his weak, propitiatory smile, “I am fond of Pilcher, but his best friend could not deny that he is a pretty dumb brick.” And Pilcher, as he saw Gooch sitting on the edge of his chair and fingering his tie, would reflect, “Nice fellow as Gooch is, he is certainly a total loss in mixed society.”
 
@@ -138,7 +135,7 @@ He had been sitting with his face buried in his hands, but now he looked up; and
 “For two pins,” said Sidney McMurdo, displaying a more mercenary spirit than the Human Gorilla, who had required no cash compensation for his crimes, “I would tear you into shreds.”
 
 ===Chinese===
-“就为芝麻大点事，”西德尼·麦克默多说——比起人形大猩猩，他显出了更市侩的一面，后者行凶作恶从不要现钱报酬——“我也想把你撕成碎片。”
+“就为两根大头针，”西德尼·麦克默多说——比起人形大猩猩，他显出了更市侩的一面，后者行凶作恶从不要现钱报酬——“我也想把你撕成碎片。”
 
 ===Original===
 “Me?” said John Gooch, blankly.
@@ -199,9 +196,6 @@ John Gooch stared at him, thoroughly bewildered. The idea of stealing Agnes Flac
 
 ===Chinese===
 “你干吗非要来横插一杠子？”西德尼·麦克默多呻吟道，顺手拿起拨火棍，心不在焉地打了个同心结。“本来一路顺顺当当，直到你们两颗粉刺冒了出来。我在慢慢地、稳稳地教她爱上我，如今再也休想了。我给你捎了个口信。她捎的。今晚我第十一次向她求婚；等她笑够了，她告诉我，她绝不能嫁给一坨纯粹的肌肉。她说她要的是脑子。她还让我转告你，还有皮尔彻那瘟神：她把你们冷眼看了个透，明白你们俩都爱她，只是羞于启齿；她表示体谅，并愿意嫁给你们中的一个。”
-
----
-
 ===Original===
 There was a long silence.
 
@@ -537,9 +531,6 @@ John Gooch started.
 
 ===Chinese===
 “皮尔彻，”约翰·古奇冷冷地说，“你就是条猎狗，而且我打一开始就没喜欢过你。”
-
----
-
 ===Original===
 You would have thought that, after the conversation which I have just related, no depth of low cunning on the part of Frederick Pilcher would have had the power to surprise John Gooch. And yet, as he saw the other come out of the clubhouse to join him on the first tee on the Friday morning, I am not exaggerating when I say that he was stunned.
 
@@ -707,9 +698,6 @@ The explanation was, of course, simple. Frederick Pilcher was a man who, in his 
 
 ===Chinese===
 缘由当然简单。弗雷德里克·皮尔彻平日一身球装时，惯于上杆过度（overswing）。这毛病，如今叫紧外套治了个绝。而他另一桩宠爱的毛病——抬头——也叫头顶那顶大礼帽镇住了。皮尔彻本打算把脑袋猛甩，甩得脊梁骨咔咔作响；无奈历代祖先的无形之力压倒了他——那些祖先倾尽毕生才智，专心钻研的正是大风天里如何让大礼帽端坐不坠。
-
----
-
 ===Original===
 A minute later the two men had halved the hole in four.
 
@@ -727,9 +715,6 @@ And it was as they moved to the fourth tee that a sort of madness came upon both
 
 ===Chinese===
 而就在两人移步第四洞发球台途中，一种疯魔同时附上了弗雷德里克·皮尔彻和约翰·古奇的身。
-
----
-
 ===Original===
 These two, you must remember, were eighteen-handicap men. That is to say, they thought well of themselves if they could get sixes on the first, sevens on the third, and anything from fours to elevens on the second﻿—according to the number of balls they sank in the water. And they had done these three holes in twelve. John Gooch looked at Frederick Pilcher and Frederick Pilcher looked at John Gooch. Their eyes were gleaming, and they breathed a little stertorously through their noses.
 
@@ -759,9 +744,6 @@ It was at this point that the madness came upon these two men.
 
 ===Chinese===
 正是在这个当口，疯魔附上了这两位的身。
-
----
-
 ===Original===
 Picture to yourself their position. Each felt that by continuing to play in this form he was running a deadly risk of having to marry Agnes Flack. Each felt that his opponent could not possibly keep up so hot a pace much longer, and the prudent course, therefore, was for himself to ease off a bit before the crash came. And each, though fully aware of all this, felt that he was dashed if he wasn’t going to have a stab at doing the round of his life. It might well be that, having started off at such a clip, he would find himself finishing somewhere in the eighties. And that, surely, would compensate for everything.
 
@@ -887,9 +869,6 @@ Agnes emitted another laugh like a steam-riveter at work.
 
 ===Chinese===
 “他逗不逗？”她对约翰·古奇说；后者早已双手抱住头皮死死按住，直挨到那阵震波平息才敢松手。“行吧，这场比赛剩下的赛程，看来只好由我亲自执法了。谁的先开球权？你的？那就开球，动手吧。”
-
----
-
 ===Original===
 The demoralizing effects of his form on the first nine holes had not completely left John Gooch. He drove long and straight, and stepped back appalled. Only a similar blunder on the part of his opponent could undo the damage.
 
@@ -972,10 +951,7 @@ The ball was lying in a leathery tuft, and, as Pilcher had predicted, it took th
 But there was good stuff in John Gooch. It is often in times of great peril that the artistic temperament shows up best. Missing the ball altogether with his next three swings, he topped it with his fourth, topped it again with his fifth, and, playing the like, sent a low, skimming shot well over the green into the bunker beyond. Frederick Pilcher, aiming for the same bunker, sliced and landed on the green. The six strokes which it took John Gooch to get out of the sand decided the issue. Frederick Pilcher was one up at the tenth.
 
 ===Chinese===
-但约翰·古奇骨子里有好材料。艺术家气质，往往正是在大难临头的时刻才大放异彩。接下来三杆，他挥杆统统落空；第四杆削了顶，第五杆又削了顶，随后依样画葫芦，送出一记低低擦地的球，远远掠过果岭，进了后头的沙坑。弗雷德里克·皮尔彻瞄准同一座沙坑打去，一记右曲，落上了果岭。约翰·古奇从沙坑里足足刨出六杆，胜负就此定局。第十洞罢，弗雷德里克·皮尔彻领先一洞。
-
----
-
+但约翰·古奇骨子里有好材料。艺术家气质，往往正是在大难临头的时刻才大放异彩。接下来三杆，他挥杆统统落空；第四杆削了顶，第五杆又削了顶，随后在追平杆数的第七杆上，送出一记低低擦地的球，远远掠过果岭，进了后头的沙坑。弗雷德里克·皮尔彻瞄准同一座沙坑打去，一记右曲，落上了果岭。约翰·古奇从沙坑里足足刨出六杆，胜负就此定局。第十洞罢，弗雷德里克·皮尔彻领先一洞。
 ===Original===
 But John Gooch’s advantage was short-lived. On the right, as you approach the eleventh green, there is a deep chasm, spanned by a wooden bridge. Frederick Pilcher, playing twelve, just failed to put his ball into this, and it rolled on to within a few feet of the hole. It seemed to John Gooch that the day was his. An easy mashie-shot would take him well into the chasm, from which no eighteen-handicap player had ever emerged within the memory of man. This would put him two down﻿—a winning lead. He swung jubilantly, and brought off a nicely-lofted shot which seemed to be making for the very centre of the pit.
 

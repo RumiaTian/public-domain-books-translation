@@ -1,4 +1,4 @@
-## VIII / 八
+## VIII / 第八章
 ===Original===
 
 The “big squatter,” as he was called on our side of the country, was Mr. Falkland. He was an Englishman that had come young to the colony, and worked his way up by degrees. He had had no money when he first came, people said; indeed, he often said so himself. He was not proud, at any rate in that way, for he was not above telling a young fellow that he should never be downhearted because he hadn’t a coat to his back or a shilling in his pocket, because he, Herbert Falkland, had known what it was to be without either. “This was the best country in the whole world,” he used to say, “for a gentleman who was poor or a working man.” The first sort could always make an independence if they were moderately strong, liked work, and did not drink. There were very few countries where idle, unsteady people got rich. “As for the poor man, he was the real rich man in Australia; high wages, cheap food, lodging, clothing, travelling. What more did he want? He could save money, live happily, and die rich, if he wasn’t a fool or a rogue. Unfortunately, these last were highly popular professions; and many people, high and low, belonged to them here﻿—and everywhere else.”
@@ -33,7 +33,7 @@ We used to play “all-fours” and “loo,” and now and then an American game
 “你的道理我明白，”他说，心平气和，入情入理，仿佛我是个跟他一样的上等人——他跟我认得的所有人都不一样，就差在这上头——“这话也说得极公道。不过我想，你们那一层人总可以放心，我们这一层人里的善心和见识，足够不让那种局面出现。可惜双方信不过对方。好了，我想剪毛钟就要响了。”
 我和吉姆在布里（Boree）剪毛棚一直待到满棚的羊剪完。天时若顺，这活挣钱不少；剪毛工窝棚里有二三十个对路的小伙子，也不乏乐趣，总有好戏。剪羊毛的活重，伙食一般自理，倒也吃得起好的。苦干一天——从清晨五点到夜里七点，脚底不停，人人跟拼命一样——照想人该累得什么都干不动了。可我们大多身强体壮，那个年纪的人，命硬得很；晚上总要打几圈牌消磨时光。
 伙伴们手里有闲钱的极少，剪完结账前也弄不到钱；便找会写字的人给划拉一沓借据（I.O.U.），我们也照办。
-我们打“全四”牌和“卢”牌（loo），偶尔也打伙伴里谁学来的一种美国牌。说来也怪，赌注多大起来这么快。起先我赢，后来我和吉姆开始输，借据撒出去一大把，我怕剪完羊拿不着钱回家。这才开始想，自己带头赌钱、又把起初不肯玩的吉姆拖下水，是多么蠢。
+我们打“全四”牌和“卢”牌（loo），偶尔也打伙伴里谁学来的一种美国牌。说来也怪，赌注怎么这么快就大了起来。起先我赢，后来我和吉姆开始输，借据撒出去一大把，我怕剪完羊拿不着钱回家。这才开始想，自己带头赌钱、又把起初不肯玩的吉姆拖下水，是多么蠢。
 
 ===Original===
 
@@ -50,7 +50,7 @@ I don’t think Mr. Falkland liked these goings on. He wouldn’t have allowed 
 一天，我收到家里两封信——一封是艾琳的，另一封是生人的笔迹。信寄到我们那个小邮局，艾琳转到了布里。
 拆开一看，寥寥几行，落款是父亲的名字。他不会写字，我断定是星光替他写的。信上说，他很好，叫我们留心圣诞节前后；那时他也许回家，也许叫我们去；若能在布里找着活就待着，把两匹马调养得精神些，他兴许要用我们。我拆信时，两张五英镑的钞票从信里掉了出来。
 头一眼看见它们，我心里一阵发怵。我知道它们的来路。我还隐隐觉得，没有它们我们反倒更好。可是魔鬼的劲太大。钱是诱人的东西，钞票金子都一样，人欠了债更是如此。头三四个晚上，我已经觉出伙伴们待我们有点冷淡，因为我们的输账越滚越大。
-于是我把钱分给吉姆一份。茶后重新坐下来，赌局的不过十几个人。我把钞票往桌上一摔，吉姆也摔下他的，说我们的输账就从这里找零，余额叫他们把借据还我们。
+于是我把钱分给吉姆一份。晚饭后重新坐下来，赌局的不过十几个人。我把钞票往桌上一摔，吉姆也摔下他的，说我们的输账就从这里找零，余额叫他们把借据还我们。
 人人都瞪起眼来，开剪以来没见过这等事。剪毛工从定居区的家里出来，一般两手空空；衣裳不齐整，马又瘦又乏，兜里难得有一张钞票，除非路上设法把多余的马卖了。
 那一阵我们成了大人物，旁人看我们，又惊又敬。我们也够蠢，居然得意起来。说来也怪，打那一分钟起我们的运气就翻了，不但把自己的输账全捞了回来，还从别人手里多赢了一倍不止。
 我想福克兰先生并不喜欢这一套。若能做主，他压根儿不许玩牌。他这人痛恨不正当的事，哪怕碍着自己的利益也一丝不让。不过，说起来剪毛棚算是我们自己的地界，只要我们剪得干净、棚里的活不断，监工麦金太尔先生（Mr. M'Intyre）就不大理会我们在棚里干的勾当。
@@ -67,9 +67,9 @@ Poor old Jim, how well he looked that day! I don’t think you could pick a youn
 ===Chinese===
 
 他急着赶完剪毛，趁尘土还没起、草籽还没熟、苜蓿刺球还没落，把羊毛打进包。
-“何必为自己操心呢，”我听见他有一回对福克兰先生说，“为马斯顿家这些小魔头？他们在老尼克的钱袋里，就跟现钱一样保熟。那是生来血里带的、焊死了的。为几张牌几颗骰子折一个利落的剪毛手，你的羊毛里就只剩下刺球草籽；要教化这些小贼寇，跟把一只挪威猎隼改成院门口的芦花鸡一样没用场。”
+“何必为自己操心呢，”我听见他有一回对福克兰先生说，“为马斯顿家这些小魔头？他们就像揣在老尼克钱袋里的现钱一样跑不了。那是生来血里带的、焊死了的。为几张牌几颗骰子折一个利落的剪毛手，你的羊毛里就只剩下刺球草籽；要教化这些小贼寇，跟把一只挪威猎隼改成院门口的芦花鸡一样没用场。”
 不知他说得对不对——我们是不是身不由己；是不是血里带的？看来像；可要叫人想着，一个小伙子非得违背本心长大、走上黑道，末了不管愿意不愿意都要站到绞架脚底下，这命也太苦了。这里的牧师人倒不坏。他是个男子汉，也是位绅士；跟我一谈一读就是几个钟头。我想，我们这号人有些就像以色列人在迦南（Canaan）撞见的那些愚昧部落，注定活一阵子，然后被抹掉，给更好的人腾地方。
-剪毛快收尾的时候，我们得了个星期六下午的自由。棚里的羊全剪完了，老麦金太尔不愿再开剪一批新羊群。我们便上马，进镇里兜一趟，就为寻开心，换换空气。歇过来，又吃着春天的青草，马全精神了。毛色发亮，跟我们初来时判若两样。我们那两匹来时就不够寒碜，瞧着是马群里的尖子，一上鞍便撒欢耍威风。唉，一想到好马啊！
+剪毛快收尾的时候，我们得了个星期六下午的自由。棚里的羊全剪完了，老麦金太尔不愿再开剪一批新羊群。我们便上马，进镇里兜一趟，就为寻开心，换换空气。歇过来，又吃着春天的青草，马全精神了。毛色发亮，跟我们初来时判若两样。我们那两匹来时就不算瘦弱，瞧着是马群里的尖子，一上鞍便撒欢耍威风。唉，一想到好马啊！
 大家都洗了澡，换上干净衣裳。吃过午饭，我们十来个人便动身进城。
 可怜的老吉姆，那天他多精神！这一带乡下，你挑不出哪个小伙子在相貌和英气上赶得上他：六英尺上下，身子直得像灯芯草，明亮的蓝眼睛总在笑、总在闪，深棕的头发打着卷。难怪姑娘们从前都把他看得那么金贵。凡是男人会的，他样样都会。
 

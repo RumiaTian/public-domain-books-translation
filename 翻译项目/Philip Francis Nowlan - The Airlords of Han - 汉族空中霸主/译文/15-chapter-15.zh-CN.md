@@ -60,7 +60,7 @@ A group of our engineers threw themselves headlong toward a cave across the vall
 ===Chinese===
 转眼间，空中满是飞跃的身影，战士和姑娘们掠过树梢、翻上山坡，进入展开队形。
 
-一队工程师没命地扑向谷对面的一个山洞，他们在那里架起了一座以原子能为动力的强力电子厂。片刻之后，情报头领用来收听敌讯的那台小接收机便发出撕人耳膜的尖啸和嚎叫，他只好把它关掉。我们的外差即"无线电扰频"广播开工了，在全广播段上发出波长不断变动的脉冲，把汉人的通讯外差成一团废物。
+一队工程师没命地扑向谷对面的一个山洞，他们在那里架起了一座以原子能为动力的强力电子厂。片刻之后，情报头领用来收听敌讯的那台小接收机便发出撕人耳膜的尖啸和嚎叫，他只好把它关掉。我们的外差即“无线电扰频”广播开工了，在全广播段上发出波长不断变动的脉冲，把汉人的通讯外差成一团废物。
 
 ===Original===
 In a little while our scouts came leaping down the valley from the north, and our air balls now were hovering above the Han lines, operators at the control boards nearby painstakingly picking up the pictures of the Han squads struggling down the valleys with their comparatively clumsy weapons.

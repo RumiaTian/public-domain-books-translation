@@ -1,4 +1,5 @@
 ## VII John Bellingham’s Will / 七 约翰·贝林厄姆的遗嘱
+
 ===Original===
 The task upon which I had embarked so light-heartedly, when considered in cold blood, did certainly appear, as Miss Bellingham had said, rather appalling. The result of two and a half hours’ pretty steady work at an average speed of nearly a hundred words a minute, would take some time to transcribe into longhand; and if the notes were to be delivered punctually on the morrow, the sooner I got to work the better.
 
@@ -27,7 +28,7 @@ The evening wore on without any sign from Nevill’s Court, and I began to fear 
 “I’ve brought you this from Mr. Bellingham,” she said. “There’s a note inside.”
 
 ===Chinese===
-“这是贝林厄姆先生叫我带给您的，”她说。“里面有张便条。”
+“这是贝林厄姆先生叫我带给您的，”她说，“里面有张便条。”
 
 ===Original===
 “May I read the note, Miss Oman?” I asked.
@@ -222,11 +223,11 @@ He provided himself with a writing-pad, and, when we had seated ourselves and go
 > “**James Barber**, 32 Wadbury Crescent, London, S.W., clerk.”
 
 ===Chinese===
-> “以上帝之名，阿门。本文件为我约翰·贝林厄姆之最后遗嘱及遗言，我为米德尔塞克斯郡伦敦市布卢姆斯伯里圣乔治（St. George）堂区皇后广场 141 号绅士，本遗嘱订立于我主一千八百九十二年九月二十一日。
+> “以上帝之名，阿门。本文件为我约翰·贝林厄姆之最后遗嘱及遗言，我为米德尔塞克斯郡伦敦市布鲁姆斯伯里圣乔治（St. George）堂区皇后广场 141 号绅士，本遗嘱订立于我主一千八百九十二年九月二十一日。
 > “1. 我将本人收藏之印章与圣甲虫全部，连同本人标有 A、B、D 字样之柜橱及其中物件，以及两千英镑之金额，免征遗产税，赠与并遗赠予米德尔塞克斯郡伦敦林肯律师学院新广场 184 号之律师阿瑟·杰利科（Arthur Jellicoe）。
 > “本人古物收藏之其余部分，赠予大英博物馆之受托人。
 > “本人赠予肯特郡埃尔瑟姆白杨居之本人表亲乔治·赫斯特五千英镑，免征遗产税；并将本人不动产与动产之余产，赠予本人之弟戈弗雷·贝林厄姆，倘其先于本人身故，则赠予其女露丝·贝林厄姆，惟须遵从下文所载之条件，即：
-> “2. 本人遗体应安放于殉道者圣乔治（St. George the Martyr）教堂及其堂区所辖墓园，与本人列祖列宗同处；如无可能，则应安放于下列堂区之内或所辖之其他教堂墓园、坟场、墓地、教堂或礼拜堂，或收殓死者遗体之其他获准场所：即栏上圣安德鲁（St. Andrew above the Bars）与殉道者圣乔治两堂区，或布卢姆斯伯里圣乔治与田野圣吉尔斯（St. Giles in the Fields）两堂区。但若本条款所载条件未获履行，则——
+> “2. 本人遗体应安放于殉道者圣乔治（St. George the Martyr）教堂及其堂区所辖墓园，与本人列祖列宗同处；如无可能，则应安放于下列堂区之内或所辖之其他教堂墓园、坟场、墓地、教堂或礼拜堂，或收殓死者遗体之其他获准场所：即栏上圣安德鲁（St. Andrew above the Bars）与殉道者圣乔治两堂区，或布鲁姆斯伯里圣乔治与田野圣吉尔斯（St. Giles in the Fields）两堂区。但若本条款所载条件未获履行，则——
 > “3. 本人将上述本人产业与财物之余产，赠与并转让予前述本人表亲乔治·赫斯特；本人谨此撤销本人以往任何时刻所立之一切遗嘱及遗嘱附件；并指定前述阿瑟·杰利科与主要受益人兼余产受遗赠人共同为本遗嘱之执行人，即：若前文第二条所载条件获得正当履行，则与前述戈弗雷·贝林厄姆共同执行；若该第二条所载条件未获履行，则与前述乔治·赫斯特共同执行。
 > “**约翰·贝林厄姆**。
 > “本遗嘱由上述立遗嘱人约翰·贝林厄姆签署，其时我等同时在场，应其请求、当其面并当彼此之面，作为见证人签押于下。
@@ -525,7 +526,7 @@ Thorndyke smiled dryly. “Now you are asking a very pretty conundrum. The decis
 “H’m,” grunted Thorndyke, “that’s awkward. But we can’t allow the case to go ‘by default,’ so to speak﻿—to fail for the mere lack of technical assistance. Besides, it is one of the most interesting cases that I have ever met with, and I am not going to see it bungled. He couldn’t object to a little general advice in a friendly, informal way﻿—*amicus curiae*, as old Brodribb is so fond of saying; and there is nothing to prevent us from pushing forward the preliminary inquiries.”
 
 ===Chinese===
-“唔，”桑代克哼了一声，“这就难办了。可咱们不能听任这案子——这么说吧——‘缺席’败诉，仅仅因为缺少技术性的协助。再说，这也是我平生所遇到的最有兴味的案子之一，我可不愿眼看它被人办砸。以友好而非正式的方式给他一点泛泛的忠告，他总不至于见怪——用老布罗德里布（Brodribb）爱挂在嘴上的话说，*amicus curiae*（“法院之友”）；而且没有什么能拦着咱们把初步的调查推向前去。”
+“唔，”桑代克哼了一声，“这就难办了。可咱们不能听任这案子——这么说吧——‘缺席’败诉，仅仅因为缺少技术性的协助。再说，这也是我平生所遇到的最有兴味的案子之一，我可不愿眼看它被人办砸。以友好而非正式的方式给他一点泛泛的忠告，他总不至于见怪——用老布罗德里布（Brodribb）爱挂在嘴上的话说，“法院之友”（*amicus curiae*）；而且没有什么能拦着咱们把初步的调查推向前去。”
 
 ===Original===
 “Of what nature would they be?”
@@ -591,7 +592,7 @@ Thorndyke smiled dryly. “Now you are asking a very pretty conundrum. The decis
 “Yes,” said Jervis. “Or old Brodribb, if we put it to him *amicus curia*.”
 
 ===Chinese===
-“是啊，”杰维斯说。“要不就找老布罗德里布，只要咱们拿 *amicus curia*（“法院之友”）的名义同他开个口。”
+“是啊，”杰维斯说。“要不就找老布罗德里布，只要咱们拿“法院之友”（*amicus curia*）的名义同他开个口。”
 
 ===Original===
 “It is excessively kind of both of you to take this benevolent interest in the case of my friends,” I said; “and it is to be hoped that they won’t be foolishly proud and stiff-necked about it. It’s rather the way with poor gentlefolk.”

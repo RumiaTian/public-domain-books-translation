@@ -5,7 +5,7 @@
 ===Original===
 For Herodotus of Thebes, on his victory in the chariot-race, BC 458 (?). The poet commences with an apology to Delos for making this ode take precedence of the completion of a paean to Apollo, which he was composing for the island of Keos (Paean IV).
 ===Chinese===
-致忒拜（Thebes）的希罗多德（Herodotus），贺其四马战车赛夺冠，公元前 458 年（?）。诗人开篇向提洛（Delos）致歉，因为本颂抢在了他正为凯奥斯（Keos）岛创作的一首阿波罗（Apollo）颂完稿之前（即第四首派安颂，Paean IV）。
+致忒拜（Thebes）的希罗多德（Herodotus），贺其四马战车赛夺冠，公元前 458 年（？）。诗人开篇向提洛（Delos）致歉，因为本颂抢在了他正为凯奥斯（Keos）岛创作的一首阿波罗（Apollo）颂完稿之前（即第四首派安颂，Paean IV）。
 
 ===Original===
 Strophe 1
@@ -344,7 +344,7 @@ That to death he is rendering up his soul—and his name shall rot.
 ===Original===
 For Xenokrates of Akragas, and his son Thrasybulus, on the victory in the chariot-race won by their charioteer Nikomachus, BC 472 (?). The ode was composed after the death of Xenokrates, and hence is addressed to his son.
 ===Chinese===
-致阿克拉加斯（Akragas）的色诺克拉底（Xenokrates）及其子特拉叙布卢斯（Thrasybulus），贺其御者尼科马科斯（Nikomachus）夺得四马战车赛胜利，公元前 472 年（?）。本颂作于色诺克拉底去世之后，故致予其子。
+致阿克拉加斯（Akragas）的色诺克拉底（Xenokrates）及其子特拉叙布卢斯（Thrasybulus），贺其御者尼科马科斯（Nikomachus）夺得四马战车赛胜利，公元前 472 年（？）。本颂作于色诺克拉底去世之后，故致予其子。
 
 ===Original===
 Strophe 1
@@ -417,7 +417,7 @@ Of the skill of the hands that lashed his horses and swayed the rein,
 神明就这样礼敬那美善战车的主人、阿克拉加斯的明星。
 在克里萨（Krisa），统御远方的阿波罗也慈祥地垂顾于他，
 赐他荣光。在光辉的雅典（Athens），他在厄瑞克透斯（Erechtheus）的儿郎中间
-赢得了凯旋的恩宠；那挥鞭策马、执辔驭马的手的技艺，20
+赢得了凯旋的恩宠；那挥鞭策马、执辔驭马的手的技艺，[20]
 他也无可抱怨，
 
 ===Original===
@@ -432,7 +432,7 @@ His triumph, when he on the lap of golden Victory fell
 反旋节 2
 
 那正是尼科马科斯的手，懂得在合宜的时刻放松缰绳，
-克洛诺斯之子宙斯麾下持休战和约的伊利斯（Elis）传令官都认得他——
+克洛诺斯之子宙斯麾下持休战和约的埃利斯（Elis）传令官都认得他——
 正是他们宣告赛会的节期；他的盛情款待，
 他们铭记于心；他的凯旋，他们甜美的声音在圣谷上空
 高声宣布，那时他倒进金色胜利女神的怀抱，
@@ -451,7 +451,7 @@ In triumph for victory—thine!
 ===Chinese===
 收束节 2
 
-在他们的国土——人们称之为奥林波斯之主的圣林——
+在他们的国土——人们称之为奥林匹斯之主的圣林——
 埃涅西达穆斯（Aenesidamus）的儿郎们在那里赢得了
 永镌史册的荣耀褒奖。
 因为，特拉叙布卢斯啊，它久已为人所知——
@@ -492,7 +492,7 @@ And in wintertide anchored his guest-renown in broad Nile's bed.26
 诸神的每一场宴飨他都恒久与会：无论何等寒风
 吹向他乐迎嘉宾的餐桌，也从未令他收卷帆篷；
 夏日的长风把他的声名一直送到法西斯（Phasis）河畔，
-冬季里，他待客的英名又停泊在宽阔的尼罗河口。26
+冬季里，他待客的英名又停泊在宽阔的尼罗河口。[26]
 
 ===Original===
 Epode 3
@@ -521,7 +521,7 @@ When thou comest to that far land.
 ===Original===
 For Melissus of Thebes, on his victory in the chariot-race at Nemea, BC 477 (?). This ode is a mere prelude to IV: it is in the same metre, and many scholars are of opinion that they were originally one.
 ===Chinese===
-致忒拜的墨利索斯（Melissus），贺其于涅墨亚（Nemea）四马战车赛夺冠，公元前 477 年（?）。本颂仅是第四首的前奏：两者格律相同，许多学者认为它们原为一首。
+致忒拜的墨利索斯（Melissus），贺其于尼米亚（Nemea）四马战车赛夺冠，公元前 477 年（？）。本颂仅是第四首的前奏：两者格律相同，许多学者认为它们原为一首。
 
 ===Original===
 Strophe
@@ -559,7 +559,7 @@ Prowled through the cavernous Nemean dell, he proclaimed him Thebe's scion
 以深情的礼遇将他高举！两度赛会，好运
 都眷顾墨利索斯，化他心中的忧愁为甜美的欢欣。
 在地峡的幽谷中他为自己赢得冠冕：在那雷喉的狮子
-出没于洞窟森然的涅墨亚谷地之处，他宣告自己是忒拜的后裔
+出没于洞窟森然的尼米亚谷地之处，他宣告自己是忒拜的后裔
 
 ===Original===
 Epode
@@ -593,7 +593,7 @@ Are none but the Gods' seed evermore.
 ===Original===
 For Melissus of Thebes, on his victory in the Pankration at the Isthmus, probably in the year preceding the chariot-victory at Nemea.
 ===Chinese===
-致忒拜的墨利索斯，贺其于地峡全能搏击赛（Pankration）夺冠，约在涅墨亚战车赛获胜的前一年。
+致忒拜的墨利索斯，贺其于地峡全能搏击赛（Pankration）夺冠，约在尼米亚战车赛获胜的前一年。
 
 ===Original===
 Strophe 1
@@ -631,7 +631,7 @@ Yea, Heracles' Pillars they touched by the gallant deeds of their line's achievi
 与他们无涉；凡有关亡故之人
 或当世之人的种种传闻——它们随风飞遍普天之下——
 那无尽荣耀的篇章，他们都圆满赢得、悉数领受：
-是啊，凭着家系英勇的功业，他们触摸到了赫拉克勒斯（Heracles）之柱；—
+是啊，凭着家系英勇的功业，他们触摸到了赫拉克勒斯（Heracles）之柱；——
 
 ===Original===
 Epode 1
@@ -677,7 +677,7 @@ Over all her form, as the Morning Star mid the stars is a light transscendent—
 正是他把这支奇妙赞美的颂歌赐予那户人家，
 把往昔显赫功业的古老荣光从她的床榻上扶起——
 她曾在那里酣眠，如今已然苏醒，周身
-光辉灿烂，恰如群里之中那超凡的启明星——
+光辉灿烂，恰如群星之中那超凡的启明星——
 
 ===Original===
 Antistrophe 2
@@ -692,11 +692,11 @@ But unhonoured, unsung, is the man that spareth his might against others to meas
 反旋节 2
 
 那古老的荣光甚至在雅典的赛场上也昭示过
-战车凯旋的声名；其后在西锡安（Sikyon）城中
+战车凯旋的声名；其后在西库翁（Sikyon）城中
 阿德拉斯托斯（Adrastus）的赛会上，编结了古歌的叶冠，一如我们今日的歌。
 在全民族的竞技会上，他们也从未缺席弯形战车的驰骋；
 他们乐于与全希腊人争胜，乐于把钱财花在骏马身上。
-而那吝惜膂力、不肯与人对较量的人，无人礼敬，无人歌咏。
+而那吝惜膂力、不肯与人较量的人，无人礼敬，无人歌咏。
 
 ===Original===
 Epode 2
@@ -760,7 +760,7 @@ So cunning and strength must alike be used for the adversary's crushing.
 一座歌的灯塔，编一顶无愧于忒勒西阿斯（Telesias）家之子的
 全能搏击伟力的花冠；因为他在鏖战的艰辛中显出
 咆哮雄狮的胆魄，又兼具狐狸的诡黠——
-那狐狸仰身贴地，却挡住苍鹰俯冲的扑击。27
+那狐狸仰身贴地，却挡住苍鹰俯冲的扑击。[27]
 要碾碎敌手，机巧与勇力必须并用。
 
 ===Original===
@@ -802,7 +802,7 @@ Is lord of a golden palace, is kinsman to Hera by spousal-alliance.
 ===Chinese===
 正旋节 4
 
-那正是阿尔克墨涅之子，他在走遍万国之后升上奥林波斯——
+那正是阿尔克墨涅之子，他在走遍万国之后升上奥林匹斯——
 既已徒步历遍大地，又横渡白沫如雪、峭壁夹峙的沧海，
 既已剿灭海寇，让航行人安然行于海上通途。
 如今他在持神盾者的国度里永享辉煌的福祉，
@@ -860,7 +860,7 @@ As I shed on them grace of delightsome song.
 ===Original===
 For Phylakidas of Aegina, son of Lampon, and brother of Pytheas (celebrated in the Fifth Nemean), on his victory in the Pankration, BC 476 (?).
 ===Chinese===
-致埃吉那（Aegina）的弗拉基达斯（Phylakidas）——兰蓬（Lampon）之子、皮忒阿斯（Pytheas）之弟（《涅墨亚颂》第五首有颂），贺其全能搏击赛夺冠，公元前 476 年（?）。
+致埃伊纳（Aegina）的弗拉基达斯（Phylakidas）——兰蓬（Lampon）之子、皮忒阿斯（Pytheas）之弟（《尼米亚颂》第五首有颂），贺其全能搏击赛夺冠，公元前 476 年（？）。
 
 ===Original===
 Strophe 1
@@ -874,7 +874,7 @@ And in the whirling fight are marvels wrought by battle-cars.
 ===Chinese===
 正旋节 1
 
-众名之主忒亚（Theia）啊，太阳的母亲，28
+众名之主忒亚（Theia）啊，太阳的母亲，[28]
 世人因爱你在黄金上钤盖印记，
 在一切珍宝中把它奉为最有力者；
 是啊，而且在竞逐之中，
@@ -920,7 +920,7 @@ Led by the Graces I, by sons of Lampon summoned o'er,
 有一份落到你的份上，你便拥有了一切；
 凡人的界限终究限定着凡人。
 但弗拉基达斯啊，在地峡，有一份
-不朽声名的双重酬报正为你贮备；在涅墨亚，为你们兄弟——
+不朽声名的双重酬报正为你贮备；在尼米亚，为你们兄弟——
 你与皮忒阿斯——备下了全能搏击的冠冕。啊，我的心
 若无埃阿科斯（Aiakus）的子孙加入合唱，便再尝不到歌之狂喜。
 我由美惠女神（Graces）引路，应兰蓬诸子之召而来，
@@ -1001,7 +1001,7 @@ Can witness how her shipmen's prowess saved from thraldom's fate
 正旋节 3
 
 正是他们的家园——我的唇舌要传告那光荣的海岛：
-埃吉那！——那是远古筑起的高塔，
+埃伊纳！——那是远古筑起的高塔，
 供英雄伟业的健足攀登她巍峨的层楼。
 我的舌头这张瞄得精准的弓，
 有无数支箭将飞鸣着赞颂他们：是啊，埃阿斯的城邦
@@ -1055,7 +1055,7 @@ With song fresh-pinioned speed him on his path of victory!
 ===Original===
 For Phylakidas of Aegina, on his victory in the Pankration, BC 484 (?) or BC 480 (?).
 ===Chinese===
-致埃吉那的弗拉基达斯，贺其全能搏击赛夺冠，公元前 484 年（?）或公元前 480 年（?）。
+致埃伊纳的弗拉基达斯，贺其全能搏击赛夺冠，公元前 484 年（？）或公元前 480 年（？）。
 
 ===Original===
 Strophe 1
@@ -1074,13 +1074,13 @@ So may a libation of honey-sweet songs on Aegina be poured!
 
 正如人们在宴席上酒酣兴浓时那样，
 我们也斟满歌之女王颂调的第二杯。
-以此向坦蓬（Tampon）的力士苗裔献上敬意。
+以此向兰蓬（Lampon）的力士苗裔献上敬意。
 我们的第一杯，宙斯啊，曾浇奠给你，在那一天——我们赢得
-涅墨亚诸冠之冠的日子；这第二杯，今天我们浇奠
+尼米亚诸冠之冠的日子；这第二杯，今天我们浇奠
 给地峡之主和涅柔斯（Nereus）的五十位海中女儿，
 庆贺这家门最幼的子弟弗拉基达斯的胜利。
-啊，愿我们还能为救主、奥林波斯之主备下第三杯！29
-那样，蜜一般甘甜的歌之奠酒便可洒遍埃吉那！
+啊，愿我们还能为救主、奥林匹斯之主备下第三杯！[29]
+那样，蜜一般甘甜的歌之奠酒便可洒遍埃伊纳！
 
 ===Original===
 Antistrophe 1
@@ -1174,10 +1174,10 @@ Hast hearkened with willing soul unto prayer of mine, O now
 他正与随从们宴饮；赫拉克勒斯身披
 狮皮立在那里，忒拉蒙便请安菲特律翁之子
 先行浇奠，把葡萄的甘美血汁洒祭于地；
-他把那只錾金凸起、镌有铭文的酒盏
+他一面说着，一面把那只錾金凸起的酒盏
 斟满了酒，放进赫拉克勒斯手中。于是这位英雄
 向苍穹之上举起他无敌的双手祈祷；
-他扬声说道："万父宙斯啊，倘若你
+他扬声说道：“万父宙斯啊，倘若你
 曾欣然垂听过我的祈求，那么此刻——
 
 ===Original===
@@ -1194,12 +1194,12 @@ Monarch of birds; and with rapture thrilled for the omen given
 ===Chinese===
 收束节 2
 
-"我以直上云霄的祈祷向你陈请：
+“我以直上云霄的祈祷向你陈请：
 求你为身旁这人，在埃里波亚（Eriboia）的腹中
 造就一个英勇的儿子——依命运的裁断，他永世是我的朋友——
 愿他筋腱雄健、不可征服，坚韧如那狮子
-的皮——那是我苦役的头一项，在涅墨亚杀它，剥皮
-披上我的肩——愿他的胆魄配得上这雄伟身躯的铸型！"
+的皮——那是我苦役的头一项，在尼米亚杀它，剥皮
+披上我的肩——愿他的胆魄配得上这雄伟身躯的铸型！”
 他言毕，神明便自天庭降下一只巨鹰，
 百鸟之王；为这所示的吉兆，众人狂喜震颤
 
@@ -1219,10 +1219,10 @@ Of the triumph-procession, and brief, after Argive wont, be the lay.
 正旋节 3
 
 赫拉克勒斯扬声说话，如先知一般：
-"听着，忒拉蒙，你渴望的儿子必赐给你；
+“听着，忒拉蒙，你渴望的儿子必赐给你；
 你就照你方才见到的那只鸟的名字，
 为他取名埃阿斯——他将名震寰宇、力大无穷，
-在你族人的战阵艰辛中做一名雄猛的战士。"
+在你族人的战阵艰辛中做一名雄猛的战士。”
 言毕他坐下。而他们所有的功业，要我一一道来
 实在太长。歌之女王啊，我此来，
 是要为弗拉基达斯、皮忒阿斯、欧提墨涅斯（Euthymenes）排布
@@ -1244,14 +1244,14 @@ That Lampon "doth with his might," and exhorteth his sons thereto.
 反旋节 3
 
 凭着他们的膂力，他们在地峡全能搏击赛中三度夺魁，
-又从绿叶荫覆的涅墨亚带回更多凯旋——那些光荣的少年，
+又从绿叶荫覆的尼米亚带回更多凯旋——那些光荣的少年，
 还有他们母亲的兄弟。他们把多么美好的一份歌之题材
 带到了天日之下！又以最清亮的醒神甘露，
 畅快了普萨吕基达（Psalychidae）氏族的心；如今他们又以自身英武
 把忒弥斯提俄斯（Themistius）的家门举向荣名；是啊，他们居住的这座
 美好城邑，正有诸神以慈爱的眼目垂顾。
-他们敬奉赫西俄德（Hesiod）的话——"凡你手所当作的事，"
-兰蓬便"尽力去作"，并以此勉励他的儿子们。
+他们敬奉赫西俄德（Hesiod）的话——“凡你手所当作的事，”
+兰蓬便“尽力去作”，并以此勉励他的儿子们。
 
 ===Original===
 Epode 3
@@ -1274,14 +1274,14 @@ Were caused to leap to the light by Memory's deep-zoned daughters.
 他好比纳克索斯（Naxos）的磨石，磨砺青铜时压倒群伦。
 我要请他饮狄尔刻那无垢的清泉——它涌流在
 卡德摩斯之城雄堞环卫的城门旁；那泉水
-是"记忆"束着深深腰带的女儿们引它跃向光明。
+是“记忆”束着深深腰带的女儿们引它跃向光明。
 
 ### VII / 第七首
 
 ===Original===
 For Strepsiades of Thebes, on his victory in the Pankration, BC 456 (?). The victor's uncle had recently been killed in battle.
 ===Chinese===
-致忒拜的斯特瑞普西阿德斯（Strepsiades），贺其全能搏击赛夺冠，公元前 456 年（?）。获胜者的叔父新近战死沙场。
+致忒拜的斯特瑞普西阿德斯（Strepsiades），贺其全能搏击赛夺冠，公元前 456 年（？）。获胜者的叔父新近战死沙场。
 
 ===Original===
 Strophe 1
@@ -1464,7 +1464,7 @@ A garland of bright flowers lovely-blowing.
 ===Original===
 For Kleandros of Aegina, on his victory in the boys' Pankration, BC 478 (?). It was shortly after the battle of Plataea: the poet, while thankful for the liberation of Greece, is filled with sorrow for the traitorous part which his native Thebes has played in that war.
 ===Chinese===
-致埃吉那的克勒安德罗斯（Kleandros），贺其少年组全能搏击赛夺冠，公元前 478 年（?）。时值普拉提亚（Plataea）战役后不久：诗人一面感念希腊（Hellas）重获自由，一面为故乡忒拜在那场战争中的附敌行径满怀悲怆。
+致埃伊纳的克勒安德罗斯（Kleandros），贺其少年组全能搏击赛夺冠，公元前 478 年（？）。时值普拉提亚（Plataea）战役后不久：诗人一面感念希腊（Hellas）重获自由，一面为故乡忒拜在那场战争中的附敌行径满怀悲怆。
 
 ===Original===
 Strophe 1
@@ -1487,7 +1487,7 @@ A God hath turned aside: the peril now is overpast,
 青年们啊，为着克勒安德罗斯和他的伙伴们，请你们中几位
 去到他父亲忒勒萨尔科斯（Telesarchus）亮堂的家门前站定，
 唱醒那支颂歌——辛劳的酬报，是他应得的荣光：
-为着他从地峡与涅墨亚捧回的那几顶冠冕。
+为着他从地峡与尼米亚捧回的那几顶冠冕。
 我虽心头带伤，仍侧耳听了他们的祈请，
 呼唤黄金的缪斯。那曾在四围
 阴暗的苦难之夜，我们已得救拔；凯旋的冠冕不容褫夺，
@@ -1523,7 +1523,7 @@ He caused to dwell, to be the chariot-loving city's queen.
 把人生条条道路缠得错乱。但即使在这里，
 只要拥有自由，便有医治。让我们仍紧抱着希望！
 我这朵在七门忒拜哺育、由美惠女神亲手栽种的歌之花，
-不能不献给埃吉那；因为阿索波斯（Asopus）的两位女儿
+不能不献给埃伊纳；因为阿索波斯（Asopus）的两位女儿
 都蒙那统治万有的宙斯垂青。
 其中一位，他让她住在花开可爱的狄尔刻的秀美领地，
 做那酷爱战车之城的王后。
@@ -1583,7 +1583,7 @@ That dweller in Iolkos' plain of mortals holiest.
 强过父亲的儿子；她若嫁与天上的任何主宰，
 那儿子手中将握另一支权杖，比雷霆
 或三叉戟更难抵挡：——
-"别再相争！把她嫁给一个凡人吧。
+“别再相争！把她嫁给一个凡人吧。
 在战斗厮杀之处，她儿子的双手将如阿瑞斯的手，
 他的脚快如掣电；——但她将亲眼见他
 死于战争！我献上我的计议：把这份自高天而降的荣耀
@@ -1608,11 +1608,11 @@ The life-blood of king Telephus, on Mysia's vine-clad plain,
 ===Chinese===
 正旋节 5
 
-"那就让我们的谕令径直送往喀戎（Cheiron）神圣的洞府，
+“那就让我们的谕令径直送往喀戎（Cheiron）神圣的洞府，
 不许涅柔斯的女儿再把纷争的叶子
 放进诸神手中；待月中望日的圆月在
 黄昏发光，便让她松开少女的腰带，去做
-一位英雄最美的新娘。"女神如此说，抢在
+一位英雄最美的新娘。”女神如此说，抢在
 克洛诺斯诸子的毁灭之日以前。诸神异口同声，
 俯下不死的眉额。她的计议也并未结出枯萎的果实；
 据传这两位君王情谊和睦，一同
@@ -1642,12 +1642,12 @@ Should be a theme for Goddesses to hymn with praising breath.
 又如桥梁般铺平了阿特柔斯之子们渡海平安的归路，
 救回了海伦（Helen）；他用长枪斩断
 特洛伊的筋腱——那些人竭力想拦阻他在那片
-惨遭兵燹的平原上完成的屠戮伟业，也想遏止
-门农伟力的骄横进逼，遏止赫克托耳与特洛伊
+惨遭兵燹的平原上完成的屠戮伟业；他更遏止了
+门农伟力的骄横进逼，遏止了赫克托耳与特洛伊
 众多膂力超群的酋豪——而阿喀琉斯给他们指明了
 通往珀耳塞福涅（Persephone）女王宫邸的
 路——他是埃阿科斯一族的魁首！——就这样把荣耀
-带给了埃吉那和他的家族。是啊，不朽的唇舌为他之死哀恸悲鸣，
+带给了埃伊纳和他的家族。是啊，不朽的唇舌为他之死哀恸悲鸣，
 当赫利孔的缪斯——那众声齐鸣的歌队——在他的葬礼上侍立，
 绕着柴堆涌出挽歌悲声。是啊，不死的诸神正愿如此：
 让英雄的豪气纵在身后，也成为女神们以赞美之息咏唱的题目。
@@ -1672,13 +1672,13 @@ As in oblivion's pit, the splendour of his youthful might.
 
 是啊，直到今日那条荣典的法则仍然有效：缪斯的彩车
 飞驰向前，为那在地峡林间空场赢得拳斗的
-尼科克勒斯（Nikokles）传扬荣光。30 啊，让他的赞美远播四方——
+尼科克勒斯（Nikokles）传扬荣光。[30] 啊，让他的赞美远播四方——
 他赢得了多里安的欧芹冠冕，以膂力克敌制胜，
-他也将一切对手击退，如雄狮腾跃。31
+他也将一切对手击退，如雄狮腾跃。[31]
 如今他父亲高贵兄弟的后裔也未曾使他蒙羞。
 那么，胜利者的伙伴们，缠起那柔嫩的青色，
 为他的眉额缠上桃金娘吧！阿尔卡托斯（Alkathous）的赛会以美好的时运
 迎接他昂扬的斗志。是啊，以欢迎的欢呼，
-埃皮达鲁斯（Epidaurus）的儿郎们迎迓了他。这样的人的名声，
+埃庇道鲁斯（Epidaurus）的儿郎们迎迓了他。这样的人的名声，
 正该由善者咏唱；因为他不曾把自己的青春伟力
 像埋进遗忘的深坑那样，藏匿于光明之外。

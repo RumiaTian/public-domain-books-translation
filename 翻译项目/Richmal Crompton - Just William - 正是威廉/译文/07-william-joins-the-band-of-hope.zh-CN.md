@@ -140,7 +140,7 @@ Mrs. de Vere Carter was a recent addition to the neighbourhood. Before her marr
 
 威廉一脸深受酷刑的表情穿过房间，随手抽出一本书，摆出一副孤高自许的尊严坐下来，书拿倒了。
 
-片刻之后德维尔·卡特太太登门进门时，看到的就是这样一幅景象。
+片刻之后德维尔·卡特太太被通传进门时，看到的就是这样一幅景象。
 
 德维尔·卡特太太是这一带新近添来的一户。出嫁前，她是赫特福德郡*名门*兰德尔家的人。凡是被德维尔·卡特太太笑脸相待过的，都倍感荣宠。她身材高挑，容貌出众，热情奔放，衣着精致入时。她的到来曾轰动一时。人人都称她「迷人」。
 
@@ -358,7 +358,7 @@ The cook came agitatedly to Mrs. Brown half an hour later, followed by William,
 
 然后他贴着墙从杜鹃花丛后面溜了回来，从食品柜的窗户爬了进去。
 
-半小时后，厨师慌慌张张地来找布朗太太，身后跟着威廉——脸色苍白、义愤填膺。
+半小时后，厨娘慌慌张张地来找布朗太太，身后跟着威廉——脸色苍白、义愤填膺。
 
 ===Original===
 “ ’E’s eat nearly everything, ’m. You never saw such a thing. ’E’s eat the cold ’am and the kidney pie, and ’e’s eat them three cold sausages an’ ’e’s eat all that new jar of lemon cheese.”
@@ -382,7 +382,7 @@ They spent the morning “rabbiting” in a wood with Henry’s fox terrier, Chi
 William’s interest, however, was halfhearted. He was turning over plan after plan in his mind, all of which he finally rejected as impracticable.
 
 ===Chinese===
-这天上午剩下的时间，他都和亨利、道格拉斯还有金杰泡在一起。威廉、亨利、道格拉斯和金杰组成了一个秘密社团，名叫亡命徒帮。除了保密这一点，它几乎没什么别的宗旨。威廉是公认的帮主，并以此为荣。要是她们知道——要是她们猜到——想到这里他一阵阵发热发冷。万一她们瞧见他去了——或者有人告了密——他就再也抬不起头了。他旁敲侧击地打听他们下午的安排。只要知道他们会在哪儿——他总能想法子躲开。可什么也没打听到。
+这天上午剩下的时间，他都和亨利、道格拉斯还有金杰泡在一起。威廉、亨利、道格拉斯和金杰组成了一个秘密社团，名叫亡命徒帮。除了保密这一点，它几乎没什么别的宗旨。威廉是公认的帮主，并以此为荣。要是他们知道——要是他们猜到——想到这里他一阵阵发热发冷。万一他们瞧见他去了——或者有人告了密——他就再也抬不起头了。他旁敲侧击地打听他们下午的安排。只要知道他们会在哪儿——他总能想法子躲开。可什么也没打听到。
 
 他们带着亨利的猎狐梗薯条和威廉的杂种狗杂拌儿，在树林里「猎」了一上午兔子。谁也没看见也没听见一只兔子，不过杂拌儿追了一只蝴蝶和一只蜜蜂，扒开了一座鼹鼠丘，被一只黄蜂蜇了一下，薯条逮住了一只田鼠，所以时间也没有白费。
 

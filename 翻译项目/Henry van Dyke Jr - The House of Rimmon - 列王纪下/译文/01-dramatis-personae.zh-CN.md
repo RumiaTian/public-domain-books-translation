@@ -64,6 +64,7 @@ Scene: Damascus and the Mountains of Samaria.
 Time: 850 BC.
 
 ===Chinese===
-地点：大马士革及撒马利亚诸山。
+
+地点：大马士革及撒玛利亚诸山。
 
 时间：公元前八百五十年。

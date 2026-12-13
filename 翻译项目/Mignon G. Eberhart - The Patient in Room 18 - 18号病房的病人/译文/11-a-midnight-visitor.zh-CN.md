@@ -10,7 +10,7 @@ He replied rather bitterly that he was as comfortable as might be expected and a
 “I’m sorry,” I said, “but we don’t have them.”
 
 ===Chinese===
-我悄悄溜进配膳室，无人察觉；在那里放下斗篷，又多少整理了一下仪容。走出配膳室时，我发现18号病房（Room 18）的新病人已经到了。亲自督导新病人的安置，向来是我给自己立的规矩，于是我立刻去了18号病房。走进那间病房仍让我心里发怵，尤其是窄床上那个人影，总逼真地让我想起先前躺在那儿的另一个人影。
+我悄悄溜进配膳室，无人察觉；在那里放下斗篷，又多少整理了一下仪容。走出配膳室时，我发现18号病房的新病人已经到了。亲自督导新病人的安置，向来是我给自己立的规矩，于是我立刻去了18号病房。走进那间病房仍让我心里发怵，尤其是窄床上那个人影，总逼真地让我想起先前躺在那儿的另一个人影。
 
 加斯廷先生是位上了年纪的先生，对于被人硬按到床上颇为恼火，这倒很合我的胃口。他想必是个有几分身份的人物，鲜花已经送来了好些，其中有一盆半边莲——那花长相阴森，我素来不喜欢。
 
@@ -46,7 +46,7 @@ Being in a hurry I took the faulty speaker into Sonny’s room. He was engrossed
 “Think I can stand this till then?” he asked, but left the plug in. “Can you bring me a﻿—er﻿—blanket or two, nurse? Somehow this room seems sort of﻿—I don’t know﻿—cold, I guess. You might turn on that light up there﻿—yes, and the one over the dresser, too.”
 
 ===Chinese===
-事出匆忙，我便把那只坏扬声器拿进了桑尼的病房。他正埋头玩一副新的方块拼图，压根没理会收音机，于是我调换了两只扬声器，暂且把桑尼屋里那只拿给加斯廷先生用。一接通，18号病房（Number 18）里便响起轻柔悦耳的声调：“……接着，大棕眼兔宝宝——一路蹦蹦跳跳……”
+事出匆忙，我便把那只坏扬声器拿进了桑尼的病房。他正埋头玩一副新的方块拼图，压根没理会收音机，于是我调换了两只扬声器，暂且把桑尼屋里那只拿给加斯廷先生用。一接通，18号病房里便响起轻柔悦耳的声调：“……接着，大棕眼兔宝宝——一路蹦蹦跳跳……”
 
 “哦，见鬼。”加斯廷先生评了一句。
 
@@ -64,7 +64,7 @@ He did not have to listen to the bunny story after all, however, for I met Miss 
 Meeting O’Leary in the hall I told him that Room 18 was vacant for a few minutes; I went on downstairs to eat, however, and did not accompany him. But when I sat down to glance at the charts of the south wing an hour later, O’Leary stopped beside me.
 
 ===Chinese===
-床头的灯本来就亮着，但我还是照他说的做了。这恰恰证明，18号病房（Room 18）已经开始发挥它的本领了。我让房门敞着，还记得叮嘱他，若有什么需要就按亮信号灯，说这话时我口吻极其郑重。
+床头的灯本来就亮着，但我还是照他说的做了。这恰恰证明，18号病房已经开始发挥它的本领了。我让房门敞着，还记得叮嘱他，若有什么需要就按亮信号灯，说这话时我口吻极其郑重。
 
 不过他到底没被迫听完那兔子故事，因为我迎面遇上琼斯小姐推着一辆担架车走来，她告诉我，要带加斯廷先生去莱瑟尼医生的——也就是巴尔曼医生的办公室做检查。
 
@@ -324,7 +324,7 @@ Somehow I got into the corridor. Maida was there, too, running toward Room 18, a
 
 一个女人的尖叫！
 
-我不知怎么就冲进了走廊。梅达也在，正朝18号病房（Room 18）奔去，我便随她追了过去。
+我不知怎么就冲进了走廊。梅达也在，正朝18号病房奔去，我便随她追了过去。
 
 ===Original===
 It was Maida who reached for the light. It revealed our patient half out of bed, staring with blinking eyes at something on the other side of the bed.
@@ -474,7 +474,7 @@ No one left in the room spoke. Dr. Hajek made a motion as if he thought to acco
 “We’ll see in the morning,” I said absently.
 
 ===Chinese===
-“我睡不着。”她说。“我想路易斯想得睡不着，不知怎么——起了个念头，觉得若到这边来一趟，我兴许能够——能够——”她的借口实在太空洞，说着说着便自行散了架；她深深吸一口气，抬起眼皮，神情放肆。“我一心要看看18号病房（Room 18）。所以就来了。我从窗户进来的。诸位若再没有话说——晚安。”她那双奇异的眼睛把我们挨个扫过，里面竟还真蓄着一丝觉得有趣的微光。随即她把斗篷紧紧一裹，走到窗前，一只手搭上窗台，一个悠长而优美的动作，翻身越出台面，穿窗而出。这一套干净利落，带着畜生般的漫不经心，她甚至没有回头望我们一眼。刹那间，她的金发在窗外一亮，随即纱窗落回原处，隔出一方漆黑的虚空，她是一去不回头了。
+“我睡不着。”她说。“我想路易斯想得睡不着，不知怎么——起了个念头，觉得若到这边来一趟，我兴许能够——能够——”她的借口实在太空洞，说着说着便自行散了架；她深深吸一口气，抬起眼皮，神情放肆。“我一心要看看18号病房。所以就来了。我从窗户进来的。诸位若再没有话说——晚安。”她那双奇异的眼睛把我们挨个扫过，里面竟还真蓄着一丝觉得有趣的微光。随即她把斗篷紧紧一裹，走到窗前，一只手搭上窗台，一个悠长而优美的动作，翻身越出台面，穿窗而出。这一套干净利落，带着畜生般的漫不经心，她甚至没有回头望我们一眼。刹那间，她的金发在窗外一亮，随即纱窗落回原处，隔出一方漆黑的虚空，她是一去不回头了。
 
 屋里剩下的人谁也没作声。海耶克医生做了个动作，像有意陪她同去，转念又作罢。巴尔曼医生伸手去探加斯廷先生的脉搏。梅达快步穿过房间，走进走廊。她那浆硬的裙子窸窣掠过床畔，加斯廷先生这才把目光从窗户上收了回来。
 
@@ -508,7 +508,7 @@ And at the same time I recalled my promise to O’Leary to telephone to him if t
 I did not for a moment believe Corole’s faltering attempt at an explanation. But at the same time it occurred to me that had she been of a mind to lie she could likely have invented a much more plausible and convincing tale than the one she told.
 
 ===Chinese===
-那东西会是什么呢——镭？难道科罗尔还当镭仍在18号病房（Room 18）里？倘若如此，她又凭什么这样认定？
+那东西会是什么呢——镭？难道科罗尔还当镭仍在18号病房里？倘若如此，她又凭什么这样认定？
 
 与此同时，我想起自己向奥利里许下的诺：夜里若有骚动便打电话给他。我说服自己，反正天亮前他也无能为力，忘了这诺倒也正好——只是这么宽解时，心里到底有些惴惴。
 

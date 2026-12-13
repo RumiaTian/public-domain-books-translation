@@ -12,7 +12,7 @@ The female member of the party took advantage of his dumbness﻿—which, as she
 
 ===Chinese===
 人心有这么一桩怪脾气：无论它对遥远的未来怀着多大的忧惧，过不了多久，总得回过头来，应付那迫在眉睫的未来的种种小麻烦。今天下午要去看牙医的前景，能叫我们一时忘却明年彻底破产的前景。于是，克罗克先生拿爵位问题把自己煎熬了一刻钟左右之后，便被猛地拽回一场比名字登上「诞辰授勋名录」更迫近的灾殃面前——多半今天上午他又要被押去观赏那场该死板球赛的下文，而且注定要把今天的大半天，像昨天的大半天一样，消磨在罗兹板球场（Lord's）的看台棚里，无聊得直逼油尽灯枯的边缘。
-唯有一线希望独自亮着。跟棒球一样，板球这项消遣看来也吃雨水的摆布——倘若雨下得够多的话。他记得夜里似乎下了不少雨，可那雨到底够不够，能让萨里郡（Surrey）和肯特郡（Kent）两队把他们那部连载长战的第二回顺延？他从餐桌旁起身，走进门厅。他打算冲到格罗夫纳广场（Grosvenor Square），用鞋跟检验广场中央的草皮，以测定三柱门到底是黏还是不黏。他朝前门走去，心里专往好里盼，刚到门前，门铃响了。
+唯有一线希望独自亮着。跟棒球一样，板球这项消遣看来也吃雨水的摆布——倘若雨下得够多的话。他记得夜里似乎下了不少雨，可那雨到底够不够，能让萨里郡（Surrey）和肯特郡（Kent）两队把他们那部连载长战的第二回顺延？他从餐桌旁起身，走进门厅。他打算冲到格罗夫纳广场（Grosvenor Square），用鞋跟检验广场中央的草皮，以测定球道到底是黏还是不黏。他朝前门走去，心里专往好里盼，刚到门前，门铃响了。
 这些年来，克罗克先生被太太治好的坏毛病之一，便是亲自跑去应门的毛病。他从小生长在人人自任门房的环境里，因此「完美的绅士不开门，只等合宜的仆役前来代劳」这一课，是他修得最吃力的功课之一。他总算修成了这条伟大的真理，如今已很少再犯。可是今天早晨，他的脑子叫烦恼搅浑了，本能又同机会暗中勾结，他招架不住。铃响时他的手指本就搭在门把上，于是他拧了下去。
 在德雷斯代尔府（Drexdale House）正门与便道之间的台阶顶上，站着三个人。一位是高挑个子、俊美得咄咄逼人的女人，四十岁刚出头，那模样不知怎的透着眼熟。第二位是个矮胖滚圆、浑身鼓胀的男孩，嘴里正嚼着什么。第三位怯生生地缩在后头，是个同克罗克先生年纪相仿的小个子男人，头发花白，身形清瘦，一双棕色眼睛隔着无边眼镜温顺地望着人。
 天底下再没有比此人更不惹眼的人了，然而偏偏是他攫住了克罗克先生的注意力，害得这位害思乡病的受难者心口几乎发疼地一跳。因为他身上套的是那种肩方袖宽的宽大西服——在识货的眼里，它和星条旗一样共和得地道。他那双圆头黄皮鞋快活地唱着家乡的歌。他头上那顶物件，与其说是帽子，不如说是「哥谭」（Gotham，纽约的别名）寄来的一封热情洋溢的问候信。克罗克先生已经很久没见过一只如此提神醒脑的美国两足动物了，狂喜攫住了他，叫他哑口无言，恰如久客异邦的游子蓦然望见童年的旧地标。
@@ -62,7 +62,7 @@ No sense of anything strange or untoward about the situation came to mar the per
 「没有。不过这事说不准。赛季还早着呢。我见过那帮小子一路领先到八月底，末了差一口气被人家挤下去。」
 「说的是啊。」管家悲从中来地说。
 「马蒂（Matty）状态正好。」
-「是吗？那锅老汤还熬得滚吧？」
+「是吗？他那条老投球臂还灵光吧？」
 「跟机器似的。我开船前一天，他把小熊队（the Cubs）完封了！」
 「好极了！」
 
@@ -118,11 +118,9 @@ Bayliss was coming along the hall, hurrying more than his wont. The ring at the 
 Mr. Crocker passed on to his den with a lighter heart.
 
 ===Chinese===
-「罗兹的三柱门今天会不会黏得没法接着赛？」
+「罗兹的球道今天会不会黏得没法接着赛？」
 「我看多半赛不成了，先生。夜里雨下得可不少。」
 克罗克先生心头一轻，往他的私室去了。
-
----
 
 ===Original===
 It was Mrs. Crocker’s habit, acquired after years of practice and a sedulous study of the best models, to conceal beneath a mask of well-bred indifference any emotion which she might chance to feel. Her dealings with the aristocracy of England had shown her that, while the men occasionally permitted themselves an outburst, the women never did, and she had schooled herself so rigorously that nowadays she seldom even raised her voice. Her bearing, as she approached the morning-room was calm and serene, but inwardly curiosity consumed her. It was unbelievable that Nesta could have come to try to effect a reconciliation, yet she could think of no other reason for her visit.
@@ -329,7 +327,7 @@ Mrs. Pett started.
 「你认识威斯比奇勋爵？」她说。
 「哦，认识。」佩特太太答道，自觉元气稍有恢复。「我们天天见得着他。他总说，他把我的宅子当成个家一样看待。他在纽约认得的人实在太少。我想，认得了我们，对他是个莫大的安慰。」
 此刻，克罗克太太已重新稳住了阵脚。
-「可怜的、亲爱的小威齐！」她懒洋洋地说。
+「可怜的、亲爱的威兹！」她懒洋洋地说。
 佩特太太悚然一惊。
 
 ===Original===

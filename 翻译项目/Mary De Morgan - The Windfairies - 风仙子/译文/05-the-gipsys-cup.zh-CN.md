@@ -22,7 +22,7 @@ In a little village there lived a young potter, who made his living by making al
 “But I fancy many others can do your work as well, or better than you,” answered the gipsy. “What can your cups do when they are finished? I don’t hear you say anything to them, so I should think they would be stupid cups—only fit to drink out of.”
 
 ===Chinese===
-“可我瞧许多人都能把你这活计做得一样好，兴许比你还强呢，”吉普赛女郎答道，“你这些杯子做好了又能干什么？我没听见你对它们说过一句活，看来准是些呆杯子——只配拿来喝水。”
+“可我瞧许多人都能把你这活计做得一样好，兴许比你还强呢，”吉普赛女郎答道，“你这些杯子做好了又能干什么？我没听见你对它们说过一句话，看来准是些呆杯子——只配拿来喝水。”
 
 ===Original===
 “And what else should they be for?” asked the potter angrily. “What do you mean by saying that you don’t hear me saying anything to my cups? I don’t think you know what you are talking about. It is nonsense, and you are talking nonsense.”
@@ -184,7 +184,7 @@ Then the gipsy man said, “But your dress is plain, and your rooms are bare; no
 “No, but I don’t want them,” said the potter’s wife smiling. “My husband works very hard, and he gives me all he can, and I am quite content with it.”
 
 ===Chinese===
-“不，我不稀罕那些，”陶工之妻微笑着说，“我丈夫干活很卖力，能把给的都给了我，我很知足了。”
+“不，我不稀罕那些，”陶工之妻微笑着说，“我丈夫干活很卖力，能给的都给了我，我很知足了。”
 
 ===Original===
 “And you say he is a potter; then what sort of things does he make?” asked the gipsy man as he cast his eyes about the room, and they lit upon the little brown jug standing upon the shelf. “And did he make the little bowl there?”
@@ -346,7 +346,7 @@ The winter set in very cold and hard, and the potter’s wife felt very sad. “
 The snow was lying heavily upon the ground, as the potter’s wife stood by the window looking at her cloth, when there crawled up outside the window a poor gipsy woman leading a little boy by the hand. She had big black eyes and a brown face, but her cheeks were so thin that the colour scarcely showed in them, and the potter himself would have had much ado to recognize her as the gipsy girl who made the cup years before; and her clothes all hung upon her in rags, and her little boy was crying bitterly with the cold. She knocked against the window with her poor thin hands. “Take me in,” she cried, “and have pity on me, for I can go no further.” Then the potter’s wife opened the door, and the gipsy woman entered the room with her little boy by her side, and crouched by the fire.
 
 ===Chinese===
-地上积着厚厚的雪。陶工之妻正站在窗前看她的布，窗外爬来一个可怜的吉普赛女人，手里牵着一个小男孩。她长着黑色的大眼睛、棕色的脸，可两颊瘦得几乎看不出血色，就连陶工本人也得费好大的劲，才认得出她就是多年前做那只杯子的吉普赛女郎；她的衣裳破破烂烂挂在身上，小男孩冻得直哭。她用那双瘦骨嶙峋的手敲着窗。“让我进去吧，”她喊道，“可怜可怜我，我再也走不动了。”于是陶工之妻开了门，吉普赛女人牵着小男孩走进屋，蜷在炉火边。
+地上积着厚厚的雪。陶工之妻正站在窗前看她的布，窗外爬来一个可怜的吉普赛女郎，手里牵着一个小男孩。她长着黑色的大眼睛、棕色的脸，可两颊瘦得几乎看不出血色，就连陶工本人也得费好大的劲，才认得出她就是多年前做那只杯子的吉普赛女郎；她的衣裳破破烂烂挂在身上，小男孩冻得直哭。她用那双瘦骨嶙峋的手敲着窗。“让我进去吧，”她喊道，“可怜可怜我，我再也走不动了。”于是陶工之妻开了门，吉普赛女郎牵着小男孩走进屋，蜷在炉火边。
 
 ===Original===
 “Where is the potter who lived here?” said the gipsy. “It is long years ago since I saw him, and now I have come back to pray that he would give me food, for I am starving.”
@@ -394,7 +394,7 @@ The potter’s wife stared with astonishment. “How did you know I had a little
 Then the gipsy woman raised her head, and her eyes looked blacker and her cheeks blacker.
 
 ===Chinese===
-吉普赛女人抬起头来，眼睛显得更黑，脸颊也更暗了。
+吉普赛女郎抬起头来，眼睛显得更黑，脸颊也更暗了。
 
 ===Original===
 “And what was the gipsy man like?” she cried. “Had you drunk from the cup before? Can you remember?”
@@ -418,7 +418,7 @@ Then the gipsy cried out aloud, and said something in a language which the woman
 “I think it was my husband,” she said. “Alack a day! tomorrow night I shall die, and who will take care of my little boy, and see that he does not starve? for his father would beat and ill-treat him if he found him.” Then the potter’s wife kneeled down beside the gipsy woman, and kissed her on the forehead.
 
 ===Chinese===
-“我想那准是我丈夫，”她说，“天哪！明天夜里我就要死了，谁来照看我的小男孩，别让他饿死呢？他爹要是找着他，是要打他、糟践他的。”于是陶工之妻跪在吉普赛女人身边，吻了吻她的额头。
+“我想那准是我丈夫，”她说，“天哪！明天夜里我就要死了，谁来照看我的小男孩，别让他饿死呢？他爹要是找着他，是要打他、糟践他的。”于是陶工之妻跪在吉普赛女郎身边，吻了吻她的额头。
 
 ===Original===
 “Be at peace,” she said. “If it be that you must die, die with a quiet heart, for I will keep your little boy. What is enough for two is enough for three, and he shall call my little girl sister and me mother.”
@@ -442,13 +442,13 @@ Then the potter’s wife began to cry. “Be at peace,” she said, “for I hav
 Then again the gipsy woman cried out words that the potter’s wife did not understand, and again she beat her breast and lamented. But as evening drew nigh she turned to the potter’s wife, and told her all the truth about the charms in the cup, and wept for the evil she had done her, who was so good and kind.
 
 ===Chinese===
-吉普赛女人又喊出一些陶工之妻听不懂的话，捶着胸口哀叹。可是天色将晚时，她转向陶工之妻，把杯中咒语的真相原原本本告诉了她，为自己带给这个善良仁厚的好人的祸害，哭了。
+吉普赛女郎又喊出一些陶工之妻听不懂的话，捶着胸口哀叹。可是天色将晚时，她转向陶工之妻，把杯中咒语的真相原原本本告诉了她，为自己带给这个善良仁厚的好人的祸害，哭了。
 
 ===Original===
 The potter’s wife sat by her all that day, and into the dark hours of the night, but when it was drawing nigh to twelve o’clock the gipsy woman sat up, and stretched out her arms. “The wheel,” she cried, “bring me your husband’s wheel, and give me a piece of clay, that while there is yet time I may throw my last cup, and you may drink from it before the dawn and undo the harm I have worked.”
 
 ===Chinese===
-陶工之妻在她身边守了一整天，一直守到夜深。快到十二点时，吉普赛女人坐起身，伸出双臂。“陶轮，”她喊道，“把你丈夫的陶轮给我搬来，再给我一块黏土，趁还有工夫，让我拉我最后一只杯子；天亮前你可以用它喝，把我造下的孽解掉。”
+陶工之妻在她身边守了一整天，一直守到夜深。快到十二点时，吉普赛女郎坐起身，伸出双臂。“陶轮，”她喊道，“把你丈夫的陶轮给我搬来，再给我一块黏土，趁还有工夫，让我拉我最后一只杯子；天亮前你可以用它喝，把我造下的孽解掉。”
 
 ===Original===
 The potter’s wife wondered much, but she feared to disobey her, and she went out into her husband’s workshop, and she brought in his wheel and a piece of clay which stood there, and placed them beside the gipsy. The gipsy was so weak that she could scarcely sit up, but when she saw the wheel she staggered to her feet, and took the clay in her thin little brown hands, and moulded it as she had done years before; and then she set it on the wheel, and set the wheel spinning, and formed it into a little brown bowl, and bent her head over it, and whispered into it.
@@ -466,13 +466,13 @@ The potter’s wife wondered much, but she feared to disobey her, and she went o
 The potter’s wife poured some water into the little clay cup, and stooped her face and drank it, that the woman might be content, and when she had done so, the gipsy folded her hands and lay back and died. But when she had tasted the water out of the wet clay, the potter’s wife thought of her husband, and she called his name, and cried to him to come and help her with the poor gipsy woman. And then she thought of how long it was since he had been with her, and she began to cry, and wept bitterly as she leant over the dead woman.
 
 ===Chinese===
-陶工之妻往那小小的泥杯里倒了些水，俯下脸去喝了，好叫那女人心安。她刚喝完，吉普赛女郎便合起双手，向后一仰，死了。可那湿泥杯里的水一沾唇，陶工之妻就想起了丈夫，她唤着他的名字，哭喊他回来帮着照应这可怜的吉普赛女人。接着她想到他离开她已这么久这么久，便哭了起来，伏在那死去的女人身上，悲悲切切地哭。
+陶工之妻往那小小的泥杯里倒了些水，俯下脸去喝了，好叫那女人心安。她刚喝完，吉普赛女郎便合起双手，向后一仰，死了。可那湿泥杯里的水一沾唇，陶工之妻就想起了丈夫，她唤着他的名字，哭喊他回来帮着照应这可怜的吉普赛女郎。接着她想到他离开她已这么久这么久，便哭了起来，伏在那死去的女人身上，悲悲切切地哭。
 
 ===Original===
 “Oh, where is he gone? why did I drive him from me?” she said. “Have I been mad? Truly the poor gipsy spoke rightly, that if a woman has a husband who loves her and works for her, she should cherish him with all her might. Alas, alas! and now my husband is out in the wide world, and I am alone here with no one to help me; until this poor woman told me, I never knew how wrong I was.” Then she looked at the gipsy woman lying in all her rags, and she remembered her promise to her, and she took the fine linen cloth in which was woven the gold heart and the gilt cup, and she clothed her in it as if she were a princess, and the next day the poor woman was buried, and no one knew from whence she came nor to whom she belonged.
 
 ===Chinese===
-“唉，他上哪儿去了？我怎么把他从我身边赶走的？”她说，“我是疯了吗？那可怜的吉普赛女人说得真对：女人若有爱她、为她操劳的丈夫，就该竭尽全力疼他。唉，唉！如今我丈夫在茫茫世界的外头，我一个人在这里，没人帮衬；若不是这可怜的女人告诉我，我永远不会知道自己错得多深。”随后她望着躺在破衣烂衫里的吉普赛女人，想起自己的许诺，便取来那块织着金心和描金杯子的细麻布，把她裹好，仿佛给她穿上了公主的衣裳。第二天，这可怜的女人下了葬，没有人知道她从哪里来，也没有人知道她是谁家的人。
+“唉，他上哪儿去了？我怎么把他从我身边赶走的？”她说，“我是疯了吗？那可怜的吉普赛女郎说得真对：女人若有爱她、为她操劳的丈夫，就该竭尽全力疼他。唉，唉！如今我丈夫在茫茫世界的外头，我一个人在这里，没人帮衬；若不是这可怜的女人告诉我，我永远不会知道自己错得多深。”随后她望着躺在破衣烂衫里的吉普赛女郎，想起自己的许诺，便取来那块织着金心和描金杯子的细麻布，把她裹好，仿佛给她穿上了公主的衣裳。第二天，这可怜的女人下了葬，没有人知道她从哪里来，也没有人知道她是谁家的人。
 ===Original===
 Then the potter’s wife sat down, and grieved bitterly, for she didn’t know what it would be best to do to find her husband again, and tell him that she loved him as at first. At first she thought she would go out and seek for him in the wide, wide world, but then she remembered how he bid her wait where she was till he came back, and she knew she ought to do what he had told her; but as now she had three to keep instead of two, she feared they would be very poor, and as she had buried the gipsy in the fine gold and white cloth woven with her hair, she had not got it to sell, and she had not any money left wherewith to buy more fine thread to weave. The gipsy’s little boy was a pretty boy, with dark eyes like his mother’s, and when she looked at him she said they would all three starve together, but she would keep him, as she had promised his mother, rather than turn him out into the cold streets. So she washed him, and mended his rags as best she might, and then she began to seek everywhere for something she might weave to sell, and keep them from starving. She wandered round the garden, and in and out of the house, and the gipsy boy, who was a clever, bright lad, went with her.
 
@@ -495,7 +495,7 @@ Then the potter’s wife sat down, and grieved bitterly, for she didn’t know w
 “I will go and get you something to weave,” said the boy, and he ran out into the road, and looked up and down it to see what would come past. Presently there came up a big cart laden with straw, and on the top of the cart lay one man, while another drove. The horses went slowly, and the gipsy boy followed them, and began to beg.
 
 ===Chinese===
-“我去给您找点能织的东西来，”少年说着跑到大路上，上下游张望，看有什么过来。不一会儿过来一辆装满稻草的大车，一个人躺在车顶上，另一个赶着车。马走得很慢，吉普赛少年跟在后面讨要。
+“我去给您找点能织的东西来，”少年说着跑到大路上，朝两头张望，看有什么过来。不一会儿过来一辆装满稻草的大车，一个人躺在车顶上，另一个赶着车。马走得很慢，吉普赛少年跟在后面讨要。
 
 ===Original===
 “Run off, little chap,” cried the man at the top, “I have no money to give to beggars.”
@@ -609,7 +609,7 @@ My love had gone and I drank too late.”
 But still the potter journeyed far into the world, and wherever he went he asked if any gipsy had been near there; and if there happened to be a gipsy camp in the neighbourhood, he went to it at once, and asked for a gipsy woman with red beads and gold chains in her hair, or for a gipsy man who carried a brown cup with him. But though he saw hundreds of gipsies, yet he never again saw the girl who had thrown the cup, and none of the men knew anything about the man, nor could tell him anything about the little brown bowl. Then he went to the shops in the big towns where jars and bowls are sold, and asked for a cup that had a spell in it, for he thought if they sold such a one, they might know how to help him to undo the work of the gipsy’s bowl, but everywhere the people only laughed at him.
 
 ===Chinese===
-可陶工仍在世上远行，每到一处，就打听附近可来过吉普赛人；那一带若恰有吉普赛人的营地，他便立刻找上门去，寻问一个头发里编着红珠子金链子的吉普赛女人，或是寻问一个随身带着棕杯的吉普赛男人。可他虽见过成百上千的吉普赛人，却再没见过拉出那只杯子的女郎；男人们谁也不知道那个男人，也说不出那只小棕碗的来历。于是他又到大城镇里卖坛卖碗的铺子去，求购一只带咒的杯子，心想他们若卖过这样的杯子，兴许知道怎么帮他破掉那吉普赛碗的法术；可走到哪儿，人们都只拿他取笑。
+可陶工仍在世上远行，每到一处，就打听附近可来过吉普赛人；那一带若恰有吉普赛人的营地，他便立刻找上门去，询问一个头发里编着红珠子金链子的吉普赛女郎，或是询问一个随身带着棕杯的吉普赛男人。可他虽见过成百上千的吉普赛人，却再没见过拉出那只杯子的女郎；男人们谁也不知道那个男人，也说不出那只小棕碗的来历。于是他又到大城镇里卖坛卖碗的铺子去，求购一只带咒的杯子，心想他们若卖过这样的杯子，兴许知道怎么帮他破掉那吉普赛碗的法术；可走到哪儿，人们都只拿他取笑。
 
 ===Original===
 So he went through strange countries, seeing strange things, but none of them gave him any pleasure, since he was always thinking of his wife at home. Then he returned to his native land, and pondered whether he should go back to his own cottage, but his heart failed him, and he kept far from the little village where it stood.
@@ -729,7 +729,7 @@ The traveller was much astonished, but he told the potter that it was made by a 
 Meantime the potter’s wife continued to grieve and lament, for in spite of her taking the gipsy boy’s advice, and telling all things that she loved her husband and wished him back, he did not come back to her; and though she wove her rhyme into every mat that she made, she despaired of the potter’s ever seeing one. The only thing which seemed to console her, was the little brown clay cup that the gipsy woman had thrown for her, before she died. As it had never been baked in the oven, the clay was dry and hard and cracked, and it was a sorry thing to look at, but still the potter’s wife kept it beside her, and would drink out of nothing else, and from time to time she kissed it, and laid her cheek against it.
 
 ===Chinese===
-这期间，陶工之妻仍旧悲叹伤心；虽说她听了吉普赛少年的主意，逢着万物便诉说自己爱丈夫、盼他回来，他却没有回来；她虽把那首诗织进织的每一块垫子，也几乎不指望陶工会见到一块。唯一能给她安慰的，是吉普赛女人临死前给她拉的那只棕色小泥杯。它从没进窑烧过，泥又干又硬，裂着缝，样子实在寒碜；可陶工之妻仍把它带在身边，喝水只用它，还不时吻它，把脸颊贴在上面。
+这期间，陶工之妻仍旧悲叹伤心；虽说她听了吉普赛少年的主意，逢着万物便诉说自己爱丈夫、盼他回来，他却没有回来；她虽把那首诗织进织的每一块垫子，也几乎不指望陶工会见到一块。唯一能给她安慰的，是吉普赛女郎临死前给她拉的那只棕色小泥杯。它从没进窑烧过，泥又干又硬，裂着缝，样子实在寒碜；可陶工之妻仍把它带在身边，喝水只用它，还不时吻它，把脸颊贴在上面。
 
 ===Original===
 The gipsy boy said to her—
@@ -795,7 +795,7 @@ Then the gipsy took up one of her mats which lay on the ground beside her, and l
 “One came not so long ago,” answered the potter’s wife, “but she was so tired with tramping far that she could go no further. So she has stayed, and rests in the churchyard. She was a gipsy woman with red beads and coins in her hair. And I kept her and let her die in peace, and wrapped her in a cloth of white and gold.”
 
 ===Chinese===
-“不久前来过一个，”陶工之妻答道，“可她走了太多路，累得再也走不动了。她就留了下来，如今在教堂墓地里安息。她是个头发里编着红珠子和钱币的吉普赛女人。我收留了她，让她安安静静地死去，又用一块金白两色的布裹了她。”
+“不久前来过一个，”陶工之妻答道，“可她走了太多路，累得再也走不动了。她就留了下来，如今在教堂墓地里安息。她是个头发里编着红珠子和钱币的吉普赛女郎。我收留了她，让她安安静静地死去，又用一块金白两色的布裹了她。”
 
 ===Original===
 “And did she do nothing while she rested here?” asked the gipsy man. “Did she make you no present to pay you for your trouble?”

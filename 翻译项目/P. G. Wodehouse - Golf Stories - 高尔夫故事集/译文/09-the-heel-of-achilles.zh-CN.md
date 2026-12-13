@@ -83,9 +83,6 @@ The Sage shook his head gravely.
 
 ===Chinese===
 “他打了一个赛季。之后便撂下了，再没碰过球杆。按铃给我来一小杯酸橙汁，我把一切讲给你听。”
-
----
-
 ===Original===
 It was long before your time (said the Oldest Member) that the events which I am about to relate took place. I had just come down from Cambridge, and was feeling particularly pleased with myself because I had secured the job of private and confidential secretary to Vincent Jopp, then a man in the early thirties, busy in laying the foundations of his present remarkable fortune. He engaged me, and took me with him to Chicago.
 
@@ -325,9 +322,6 @@ I stared at him in amazement, but he was not looking at me.
 
 ===Chinese===
 “今天就把我入会的事办好。”
-
----
-
 ===Original===
 Sandy McHoots arrived in due course, and was shown into the private office.
 
@@ -459,9 +453,6 @@ Mr. McHoots ran through a dozen of the basic rules, and I took them down in sho
 
 ===Chinese===
 “荒谬！”文森特·乔普说。“我既然决意把球打直，球就会直。早安，麦克胡茨先生。恕我少陪。我正忙着逼仓‘编织纺织品’（Woven Textiles）呢。”
-
----
-
 ===Original===
 Golf is in its essence a simple game. You laugh in a sharp, bitter, barking manner when I say this, but nevertheless it is true. Where the average man goes wrong is in making the game difficult for himself. Observe the non-player, the man who walks round with you for the sake of the fresh air. He will hole out with a single carefree flick of his umbrella the twenty-foot putt over which you would ponder and hesitate for a full minute before sending it right off the line. Put a driver in his hands and he pastes the ball into the next county without a thought. It is only when he takes to the game in earnest that he becomes self-conscious and anxious, and tops his shots even as you and I. A man who could retain through his golfing career the almost scornful confidence of the non-player would be unbeatable. Fortunately such an attitude of mind is beyond the scope of human nature.
 
@@ -503,9 +494,6 @@ He went on from triumph to triumph. He won the monthly medal in May, June, July,
 
 ===Chinese===
 他从胜利迈向胜利。五月、六月、七月、八月、九月，月度奖牌赛尽数归他。将近五月末，有人听见他抱怨威萨希基峡谷算不上够劲的球场。果岭委员会连夜熬夜开会，试图调整他的差点，好让其他会员对他保有一线胜机。各家日报的高尔夫专家为他的球艺写下连篇累牍的专栏。而全国上下也普遍认为，再有人报名进业余锦标赛与他对阵，纯属走过场——及至他一洞未失杀入决赛，此见更获印证。你准会说，这注押得万无一失。且看后文。
-
----
-
 ===Original===
 The American Amateur Championship was held that year in Detroit. I had accompanied my employer there; for, though engaged on this nerve-wearing contest, he refused to allow his business to be interfered with. As he had indicated in his schedule, he was busy at the time cornering wheat; and it was my task to combine the duties of caddy and secretary. Each day I accompanied him round the links with my notebook and his bag of clubs, and the progress of his various matches was somewhat complicated by the arrival of a stream of telegraph-boys bearing important messages. He would read these between the strokes and dictate replies to me, never, however, taking more than the five minutes allowed by the rules for an interval between strokes. I am inclined to think that it was this that put the finishing touch on his opponents’ discomfiture. It is not soothing for a nervous man to have the game hung up on the green while his adversary dictates to his caddy a letter beginning “Yours of the 11th inst. received and contents noted. In reply would state﻿—” This sort of thing puts a man off his game.
 
@@ -691,9 +679,6 @@ The stricken girl uttered a faint moan, and tottered away.
 
 ===Chinese===
 那位伤心欲绝的姑娘发出一声微弱的呻吟，踉踉跄跄地走了。
-
----
-
 ===Original===
 I was in our suite shortly after dinner that night, going over some of the notes I had made that day, when the telephone rang. Jopp was out at the time, taking a short stroll with his after-dinner cigar. I unhooked the receiver, and a female voice spoke.
 
@@ -837,9 +822,6 @@ For a moment it seemed to me that the man’s iron repose was shaken.
 
 ===Chinese===
 “唔！”文森特·乔普说。而自我结识他以来，我头一遭觉得他浑身不自在。
-
----
-
 ===Original===
 The day of the final dawned bright and clear. At least, I was not awake at the time to see, but I suppose it did; for at nine o’clock, when I came down to breakfast, the sun was shining brightly. The first eighteen holes were to be played before lunch, starting at eleven. Until twenty minutes before the hour Vincent Jopp kept me busy taking dictation, partly on matters connected with his wheat deal and partly on a signed article dealing with the Final, entitled “How I Won.” At eleven sharp we were out on the first tee.
 
@@ -964,7 +946,7 @@ I gathered that this was Mrs. Jane Jukes Jopp, the wife who had divorced him fo
 Vincent Jopp flushed darkly. Even the strongest and most silent of us have our weaknesses, and my employer’s was the rooted idea that he looked well in knickerbockers. It was not my place to try to dissuade him, but there was no doubt that they did not suit him. Nature, in bestowing upon him a massive head and a jutting chin, had forgotten to finish him off at the other end. Vincent Jopp’s legs were skinny.
 
 ===Chinese===
-文森特·乔普涨红了脸，红得发黑。即便最强悍、最沉默的我们之辈，也各有软肋，而我雇主的软肋，是坚不可拔地认定自己穿灯笼裤（knickerbockers）好看。劝他回头不在我的职分，但那裤子确实不衬他，这一点无可怀疑。大自然赋予他一颗堂堂的大头和一支出出的下巴，却忘了在另一端替他收尾。文森特·乔普的两条腿，细得可怜。
+文森特·乔普涨红了脸，红得发黑。即便最强悍、最沉默的我们之辈，也各有软肋，而我雇主的软肋，是坚不可拔地认定自己穿灯笼裤（knickerbockers）好看。劝他回头不在我的职分，但那裤子确实不衬他，这一点无可怀疑。大自然赋予他一颗堂堂的大头和一副突出的下巴，却忘了在另一端替他收尾。文森特·乔普的两条腿，细得可怜。
 
 ===Original===
 “You poor dear man!” went on Mrs. Jane Jukes Jopp. “What practical joker ever lured you into appearing in public in knickerbockers?”
@@ -1139,9 +1121,6 @@ Ten minutes later, he was on his way back to the clubhouse, a beaten man.
 
 ===Chinese===
 十分钟后，他已经走在回会所的路上——一个一败涂地的男人。
-
----
-
 ===Original===
 And so (concluded the Oldest Member) you see that in golf there is no such thing as a soft snap. You can never be certain of the finest player. Anything may happen to the greatest expert at any stage of the game. In a recent competition George Duncan took eleven shots over a hole which eighteen-handicap men generally do in five. No! Back horses or go down to Throgmorton Street and try to take it away from the Rothschilds, and I will applaud you as a shrewd and cautious financier. But to bet at golf is pure gambling.
 

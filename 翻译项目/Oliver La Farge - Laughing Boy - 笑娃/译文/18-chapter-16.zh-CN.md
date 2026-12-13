@@ -230,7 +230,7 @@ Out of the bundle he took a bottle of red liquor, looked at it a moment, and the
 He rode to his usual camping place by Natahnetinn, and went solemnly about the prescribed ceremonial. Then he tasted the drink. It was unlike the white whiskey; not so bad, but still pretty bad﻿—low-grade, frontier tanglefoot rye, dear at a dollar a bottle.
 
 ===Chinese===
-他骑马到纳塔内廷（Natahnetinn）旁边他惯常的宿营地，郑重其事地行了规定的仪节。然后他尝了尝那酒。它不像白人的威士忌；没那么难喝，可仍旧够呛——低档的边地劣酿黑麦威士忌，一块钱一瓶都算贵。
+他骑马到纳塔内廷（Natahnetinn）旁边他惯常的宿营地，郑重其事地行了规定的仪节。然后他尝了尝那酒。它不像那种白色的威士忌；没那么难喝，可仍旧够呛——低档的边地劣酿黑麦威士忌，一块钱一瓶都算贵。
 
 ===Original===
 After the first few drinks it came easier, but it did not make him feel very happy. As he grew drunk, he longed more and more for his own country, and for a truce from the constant feeling of the presence of alien things. About the time it grew dark, he stopped drinking and walked up and down. At first he sang, then he was silent.
@@ -248,7 +248,7 @@ Liquor, taken in solitude, sometimes has this effect. Along with a megalomaniac 
 I am not happy in the house at Chiziai. It is too lonely, too strange a life; no one ever comes. We see people only at dances. That American town, what is there there? What is this preacher’s wife? The look in her face when she returns﻿—I do not know. There is something wrong, always something hidden. She is always hiding something. Let us go North, go North, to T’o Tlakai! Oh, my mother!
 
 ===Chinese===
-我在这奇扎伊（Chiziai）的屋子里过得不快活。这日子太冷清、太生分；从来没有人上门。我们只有赶舞会才见得着人。那座美国人的镇子，那里面到底有什么？那个女传教士又是怎么回事？她回来时脸上的那副神情——我说不透。有什么不对，总是有什么藏着的事。她总在藏什么。咱们往北去吧，往北去，去特奥·特莱凯（T’o Tlakai）！啊，我的母亲！
+我在这奇扎伊（Chiziai）的屋子里过得不快活。这日子太冷清、太生分；从来没有人上门。我们只有赶舞会才见得着人。那座美国人的镇子，那里面到底有什么？那个传教士的妻子又是怎么回事？她回来时脸上的那副神情——我说不透。有什么不对，总是有什么藏着的事。她总在藏什么。咱们往北去吧，往北去，去特奥·特莱凯（T’o Tlakai）！啊，我的母亲！
 
 ===Original===
 When I told her about her weaving; when we rode together that time, then she needed me, then I, too, was strong. We were happiest then, both of us. She is stronger; it is she who leads me.

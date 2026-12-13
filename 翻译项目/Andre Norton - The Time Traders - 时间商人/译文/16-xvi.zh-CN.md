@@ -1,4 +1,4 @@
-## XVI
+## XVI / 第十六章
 
 ===Original===
 Murdock lay on his back, gazing up at the laced hides which stretched to make the tent roofing. Having been battered just enough to feel all one aching bruise, Ross had lost interest in the future. Only the present mattered, and it was a dark one. He might have fought Ennar to a standstill, but in the eyes of the horsemen he had also been beaten, and he had not impressed them as he had hoped. That he still lived was a minor wonder, but he deduced that he continued to breathe only because they wanted to exchange him for the reward offered by the aliens from out of time, an unpleasant prospect to contemplate.

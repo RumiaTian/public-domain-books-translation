@@ -236,8 +236,6 @@ When the Princess saw him, she plunged into the water and swam to where the chil
 ===Chinese===
 “这下好了，”他说着，把她拥进怀里，“你想知道的一切，我都教你。”说着他把她曳入水中，她便死去了。
 
----
-
 ===Original===
 The Kings servants found her lying on the shore, with her face white and her lips cold, but smiling as they had never smiled before, and her face was very calm. They carried her home, and she was laid out in great state, covered with gold and silver.
 

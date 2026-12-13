@@ -16,15 +16,15 @@ Whereupon he proceeded to urge me to come down to the Shack, and to say that I w
 ===Chinese===
 一到酒店我就打了电话，直到得知她出城去了，我才知道自己有多渴望见到她。我挂上听筒，失望得几乎晕眩，过了足足五分钟才想起再打一次电话，问问她是否还在电话可达的范围。原来她在海湾那边，住在塞缪尔·福布斯（Samuel Forbes）家。
 
-山姆·福布斯（Sammy Forbes）！眼下这个名字简直是咒语一样好使。当年在大学里我多少有些瞧不起他，但现在我准备把他拥入怀中。我记得他向来心眼不坏，而且出手大方，简直像炸药一样。我给他打了电话。
+萨姆·福布斯（Sammy Forbes）！眼下这个名字简直是咒语一样好使。当年在大学里我多少有些瞧不起他，但现在我准备把他拥入怀中。我记得他向来心眼不坏，而且出手大方，简直像炸药一样。我给他打了电话。
 
-“汽油味儿作证！”他一听是我，就嚷嚷起来，“布莱克利（Blakeley），那个女人的智慧源泉！布莱克利，伟大的未被亲吻者！欢迎来到我们的城市！”
+“汽油味儿作证！”他一听是我，就嚷嚷起来，“布莱克利（Blakeley），反女人的智慧源泉！布莱克利，伟大的未被亲吻者！欢迎来到我们的城市！”
 
-接着他就一个劲儿催我去他的别墅小屋（the Shack），说我的出现是个愉快的惊喜，因为两小时之内就有四个年轻人打电话来问艾莉森·韦斯特是不是住在他那儿，还暗示说他们有一两天空档。“哦——韦斯特小姐！”我礼貌地喊道。电话里嗡嗡响。“她在那里吗？”山姆毫无怀疑。在他心目中，我永远是那个伟大的未被亲吻者——听起来倒像伟大的未洗澡者，甚至更丢人。他果然如我所愿，立刻请我过去，并挡开了我的推辞。
+接着他就一个劲儿催我去他的别墅小屋（the Shack），说我的出现是个愉快的惊喜，因为两小时之内就有四个年轻人打电话来问艾莉森·韦斯特是不是住在他那儿，还暗示说他们有一两天空档。“哦——韦斯特小姐！”我礼貌地喊道。电话里嗡嗡响。“她在那里吗？”萨姆毫无怀疑。在他心目中，我永远是那个伟大的未被亲吻者——听起来倒像伟大的未洗澡者，甚至更丢人。他果然如我所愿，立刻请我过去，并挡开了我的推辞。
 
-“别瞎扯，”他说，“带上你自己就行。管我寄宿公寓的那位太太正冲我嚷嚷，非要你来不可。你还记得多萝西（Dothy）吧，多萝西·布朗（Dorthy Browne）？她说除非你走了形，穿我的衣服准合适。你在这儿白天只需要一件泳衣，晚上一件晚礼服。”
+“别瞎扯，”他说，“带上你自己就行。管我寄宿公寓的那位太太正冲我嚷嚷，非要你来不可。你还记得多萝西（Dorothy）吧，多萝西·布朗（Dorothy Browne）？她说除非你走了形，穿我的衣服准合适。你在这儿白天只需要一件泳衣，晚上一件晚礼服。”
 
-“听起来挺凉快，”我拖延道，“要是你确定不会给我添麻烦——好吧，山姆，既然你和你太太这么客气。我有几天空闲。替我向多萝西问好，等我自己见了面再说。”
+“听起来挺凉快，”我拖延道，“要是你确定不会给你添麻烦——好吧，萨姆，既然你和你太太这么客气。我有几天空闲。替我向多萝西问好，等我自己见了面再说。”
 
 ===Original===
 Sam met me himself and drove me out to the Shack, which proved to be a substantial house overlooking the water. On the way he confided to me that lots of married men thought they were contented when they were merely resigned, but that it was the only life, and that Sam, Junior, could swim like a duck. Incidentally, he said that Alison was his wife’s cousin, their respective grandmothers having, at proper intervals, married the same man, and that Alison would lose her good looks if she was not careful.
@@ -40,17 +40,17 @@ He went ponderously up the steps, for Sam had put on weight since I knew him. At
 He was still gurgling over this as he took me upstairs. He showed me my room himself, and then began the fruitless search for evening raiment that kept me home that night from the club. For I couldn’t wear Sam’s clothes. That was clear, after a perspiring séance of a half hour.
 
 ===Chinese===
-山姆亲自来接我，开车把我带到他的别墅小屋，那是一栋结实的大房子，俯瞰着水面。一路上他向我透露，很多已婚男人以为自己心满意足，其实不过是逆来顺受罢了，但这就是唯一的生活方式，而且小山姆（Sam, Junior）游泳像鸭子一样棒。他顺便提到，艾莉森是他妻子的表亲，她们各自的祖母在恰当的间隔嫁了同一个男人，还说艾莉森要是不小心，会失去美貌的。
+萨姆亲自来接我，开车把我带到他的别墅小屋，那是一栋结实的大房子，俯瞰着水面。一路上他向我透露，很多已婚男人以为自己心满意足，其实不过是逆来顺受罢了，但这就是唯一的生活方式，而且小萨姆（Sam, Junior）游泳像鸭子一样棒。他顺便提到，艾莉森是他妻子的表亲，她们各自的祖母在恰当的间隔嫁了同一个男人，还说艾莉森要是不小心，会失去美貌的。
 
 “我说她有心事，我就坚持这一点，”他一边说，一边把缰绳扔给马夫，准备下车。“你认识她，你以为她像一本书一样好读。可你错了，别自欺欺人。吃晚饭时好好观察她，布莱克；你不会像其他小伙子那样昏了头的——然后告诉我她到底怎么了。我们非常喜欢艾莉（Allie）。”
 
-他沉甸甸地走上台阶，自从我认识他以来，山姆胖了不少。在门口他转过身。“你碰巧认识海豹港（Seal Harbor）的麦克卢尔（MacLure）一家吗？”他漫不经心地问，不过山姆太太这时走进了门厅，双手张开向我致意，无论福布斯原本打算说什么，他都没再往下接话。
+他沉甸甸地走上台阶，自从我认识他以来，萨姆胖了不少。在门口他转过身。“你碰巧认识锡尔港（Seal Harbor）的麦克卢尔（MacLure）一家吗？”他漫不经心地问，不过萨姆太太这时走进了门厅，双手张开向我致意，无论福布斯原本打算说什么，他都没再往下接话。
 
 “我们在这儿喝茶呢，”多萝西快活地说，指了指身后的门，“喝茶是客气的说法，因为我觉得只有茶这种饮料没上齐。然后我们得换衣服，今晚俱乐部是跳舞夜（hop night）。”
 
-“跟茶一样名不副实，”山姆插嘴道，费力地脱下亚麻驾车外套，“今晚是桥牌夜，唯一的跳舞（hops）在啤酒里。”
+“跟茶一样名不副实，”萨姆插嘴道，费力地脱下亚麻驾车外套，“今晚是桥牌夜，唯一的跳舞（hops）在啤酒里。”
 
-他一边带我上楼，一边还在为这个笑话咯咯笑着。他亲自领我看了我的房间，然后开始了一场徒劳的晚礼服搜寻，正是这场搜寻让我当晚没能去俱乐部。因为我穿不了山姆的衣服。折腾了半小时，满头大汗，这一点已经很清楚了。
+他一边带我上楼，一边还在为这个笑话咯咯笑着。他亲自领我看了我的房间，然后开始了一场徒劳的晚礼服搜寻，正是这场搜寻让我当晚没能去俱乐部。因为我穿不了萨姆的衣服。折腾了半小时，满头大汗，这一点已经很清楚了。
 
 ===Original===
 “I won’t do it, Sam,” I said, when I had draped his dress-coat on me toga style. “Who am I to have clothing to spare, like this, when many a poor chap hasn’t even a cellar door to cover him. I won’t do it; I’m selfish, but not that selfish.”
@@ -76,7 +76,7 @@ Forbes touched the bell instead of going out, and told the servant who answered 
 “I can tell you,” he went on, “because you don’t lose your head over every pretty face—although Allie is more than that, of course. But about a month ago she went away—to Seal Harbor, to visit Janet MacLure. Know her?”
 
 ===Chinese===
-“我不穿，山姆，”我说着，把他的晚礼服像古罗马托加长袍一样披在身上。“我算老几，竟有这么多余衣服，多少穷家伙连一扇地窖门盖身的都没有。我不穿；我自私，可没那么自私。”
+“我不穿，萨姆，”我说着，把他的晚礼服像古罗马托加长袍一样披在身上。“我算老几，竟有这么多余衣服，多少穷家伙连一扇地窖门盖身的都没有。我不穿；我自私，可没那么自私。”
 
 “老天，”他擦着脸说，“你的身材怎么保持的！我连腰带都系不了了，得用背带。”
 
@@ -96,7 +96,7 @@ Forbes touched the bell instead of going out, and told the servant who answered 
 
 “钱真讨厌！”我咕哝道，“我是说——不值一提。剃刀划了一下。”
 
-“我可以告诉你，”他接着说，“因为你不会为每张漂亮脸蛋昏头——当然，艾莉不止是漂亮脸蛋。大约一个月前，她去了一趟——海豹港，拜访珍妮特·麦克卢尔（Janet MacLure）。认识她吗？”
+“我可以告诉你，”他接着说，“因为你不会为每张漂亮脸蛋昏头——当然，艾莉不止是漂亮脸蛋。大约一个月前，她去了一趟——锡尔港，拜访珍妮特·麦克卢尔（Janet MacLure）。认识她吗？”
 
 ===Original===
 “She came home to Richmond yesterday, and then came down here—allie, I mean. And yesterday afternoon Dolly had a letter from Janet—something about a second man—and saying she was disappointed not to have had Alison there, that she had promised them a two weeks’ visit! What do you make of that? And that isn’t the worst. Allie herself wasn’t in the room, but there were eight other women, and because Dolly had put belladonna in her eyes the night before to see how she would look, and as a result couldn’t see anything nearer than across the room, someone read the letter aloud to her, and the whole story is out. One of the cats told Granger and the boy proposed to Allie today, to show her he didn’t care a tinker’s dam where she had been.”
@@ -116,17 +116,17 @@ I shut the door on him then. He seemed suddenly sordid. Dinner, I thought! Altho
 ===Chinese===
 “她昨天回了里士满，然后就到这儿来了——我是说艾莉。昨天下午多萝西收到珍妮特的一封信——提到什么第二个男人——还说很失望艾莉森没有去她那儿，因为艾莉森答应过要待两个星期！你怎么看？这还不是最糟的。艾莉自己当时不在屋里，但还有另外八个女人在场，因为多萝西前一天晚上往眼睛里滴了颠茄想看看效果，结果连房间对面的东西都看不清，有人就把信念给她听了，于是整个故事就传开了。有个长舌妇告诉了格兰杰，那小子今天就向艾莉求婚了，好向她表明他根本不在乎她去过哪儿。”
 
-“好小子！”我热情地说。我喜欢格兰杰——既然他已经出局了。但山姆用怀疑的眼光看着我。
+“好小子！”我热情地说。我喜欢格兰杰——既然他已经出局了。但萨姆用怀疑的眼光看着我。
 
 “布莱克，”他说，“要不是我了解你是什么人，我会说你自己对她也有意思。”
 
 离她这么近，同在一个屋檐下，甚至还有一个暧昧的秘密把我们联系在一起，这让我有些晕乎乎的。我把福布斯推向门口。
 
-“我有意思！”我抓住他的肩膀反驳道，“你的词汇里根本没有一个词能形容我现在的状态。我是一片阳光灿烂的情感海洋中的孤岛，山姆，一个——一个被渴望包围的空地，一个——”
+“我有意思！”我抓住他的肩膀反驳道，“你的词汇里根本没有一个词能形容我现在的状态。我是一片阳光灿烂的情感海洋中的孤岛，萨姆，一个——一个被渴望包围的空地，一个——”
 
 “被渴望包围的空地！”他回敬道，“你是饿了，这才是你的毛病——”
 
-我当着他的面关上了门。他突然显得很庸俗。晚饭，我想！事实上，当格兰杰的行李箱没被送走，我穿上他的外套和另一条裤子，总算体面了之后，我吃得相当不错。艾莉森没有下来吃晚饭，显然也不会去俱乐部舞会了。我以胳膊受伤和事故中一个位置模糊的虚构扭伤为借口，留在了家里。山姆在饭桌上津津乐道地讲我多么不信任女人，讲我那段唯一的恋情——和多萝西的；我也如大家所料地回应说，正是那次失败才让我单身至今，还说如果山姆明天洗澡时神秘失踪了，诸如此类的话。
+我当着他的面关上了门。他突然显得很庸俗。晚饭，我想！事实上，当格兰杰的行李箱没被送走，我穿上他的外套和另一条裤子，总算体面了之后，我吃得相当不错。艾莉森没有下来吃晚饭，显然也不会去俱乐部舞会了。我以胳膊受伤和事故中一个位置模糊的虚构扭伤为借口，留在了家里。萨姆在饭桌上津津乐道地讲我多么不信任女人，讲我那段唯一的恋情——和多萝西的；我也如大家所料地回应说，正是那次失败才让我单身至今，还说如果萨姆明天洗澡时神秘失踪了，诸如此类的话。
 
 ===Original===
 And when the endless meal was over, and yards of white veils had been tied over pounds of hair—or is it, too, bought by the yard?—and some eight ensembles with their abject complements had been packed into three automobiles and a trap, I drew a long breath and faced about. I had just then only one object in life—to find Alison, to assure her of my absolute faith and confidence in her, and to offer my help and my poor self, if she would let me, in her service.
@@ -176,7 +176,7 @@ she threw at me once when she must have known I was going to speak. I held her h
 
 “哦！”她急忙说道；接着又说，“哦！我还以为是詹金斯（Jenkins）呢。”
 
-“*Timeo Danaos*——后面怎么说来着？”我一边问，一边奉上我的礼物。“您没吃晚饭，我知道。”我在她旁边坐下。“瞧，我来当桌子。那个老童话怎么说的？‘小羊叫一叫，小桌出现！’我完全可以当那只小羊。”
+“*Timeo Danaos*——后面怎么说来着？”我一边问，一边奉上我的礼物。“你没吃晚饭，我知道。”我在她旁边坐下。“瞧，我来当桌子。那个老童话怎么说的？‘小羊叫一叫，小桌出现！’我完全可以当那只小羊。”
 
 她笑得有些颤抖。
 
@@ -188,7 +188,7 @@ she threw at me once when she must have known I was going to speak. I held her h
 
 “哦，太可笑了，”她说，“而且你每次见我，我都在吃东西！太乏味了！”
 
-“这倒提醒我，鸡肉快凉了，冰块快化了，”我建议道，“当时我觉得没有比农舍厨房更好的地方了——可这里更好。我订了这些东西，是因为有话想对您说——大海，沙滩，星空。”
+“这倒提醒我，鸡肉快凉了，冰块快化了，”我建议道，“当时我觉得没有比农舍厨房更好的地方了——可这里更好。我订了这些东西，是因为有话想对你说——大海，沙滩，星空。”
 
 “你真喜欢押头韵！”她故作轻快地说，“我吃完饭之前，你不准开口。瞧这东西洒得到处都是！”
 
@@ -249,35 +249,35 @@ She drew her breath in sharply.
 “No,” she said, without looking at me. “No. That was not the reason.”
 
 ===Chinese===
-过了一会儿，她坐直了身子，好像下定了决心。“我要坦白一件事，”她突然宣布，“您知道，您说您订了这一切，是因为有话想对我说。但事实是，这一切是我安排的——我是说，来这里，因为——我知道您会来，而且我有事要告诉您。那件事太可怕了，我——需要这些道具来帮我撑过去。”
+过了一会儿，她坐直了身子，好像下定了决心。“我要坦白一件事，”她突然宣布，“你知道，你说你订了这一切，是因为有话想对我说。但事实是，这一切是我安排的——我是说，来这里，因为——我知道你会来，而且我有事要告诉你。那件事太可怕了，我——需要这些道具来帮我撑过去。”
 
-“我不想听任何让您痛苦的事，”我向她保证，“我来这里不是要逼您吐露秘密，艾莉森。我来是因为我情不自禁。”她没有反对我叫她的名字。
+“我不想听任何让你痛苦的事，”我向她保证，“我来这里不是要逼你吐露秘密，艾莉森。我来是因为我情不自禁。”她没有反对我叫她的名字。
 
-“您找到——您的文件了吗？”她几乎是第一次直视着我问道。
+“你找到——你的文件了吗？”她几乎是第一次直视着我问道。
 
 “还没有。我们希望能找到。”
 
-“警察——没有为难您吧？”
+“警察——没有为难你吧？”
 
-“他们还没找到机会，”我含糊其辞道，“无论如何，您不必为那件事担心。”
+“他们还没找到机会，”我含糊其辞道，“无论如何，你不必为那件事担心。”
 
-“可我担心。我纳闷您为什么还相信我？别人都不信了。”
+“可我担心。我纳闷你为什么还相信我？别人都不信了。”
 
 “我也纳闷，”我重复道，“我为什么信！”
 
-“如果您找到哈里·沙利文（Harry Sullivan），”她自言自语似的说，“如果您能把他的事和布朗森（Bronson）先生联系起来，弄清楚他为什么上火车，诸如此类，那——那会有帮助的，对吧？”
+“如果你找到哈里·沙利文（Harry Sullivan），”她自言自语似的说，“如果你能把他的事和布朗森（Bronson）先生联系起来，弄清楚他为什么上火车，诸如此类，那——那会有帮助的，对吧？”
 
 我承认会有帮助。现在真相几乎全部掌握在我手里了，那种老毛病的懦弱又发作了。我不想听她可能会告诉我的事。地平线上月亮正在升起，那条黄线是一段断裂的金链：我踩在沙里的脚后跟又压上了一只女人柔软的手指：我猛地振作起来。
 
-“为了让您告诉我的事能帮到我——如果它能帮上忙的话，”我克制地说，“也许您得把它告诉警察。既然他们找到了项链的末端——”
+“为了让你告诉我的事能帮到我——如果它能帮上忙的话，”我克制地说，“也许你得把它告诉警察。既然他们找到了项链的末端——”
 
 “项链的末端！”她缓慢地重复道，“项链的末端怎么了？”
 
-我盯着她。“您不记得了”——我倾身向前——“那串浮雕项链的末端，断裂的那截，在黑色海豹皮袋子里找到的，沾着——血？”
+我盯着她。“你不记得了”——我倾身向前——“那串浮雕项链的末端，断裂的那截，在黑色海豹皮袋子里找到的，沾着——血？”
 
-“血，”她呆呆地说，“您是说*您*找到了那截断掉的项链？然后——您拿了我的金皮夹子，看到了里面的项链，您——一定以为——”
+“血，”她呆呆地说，“你是说*你*找到了那截断掉的项链？然后——你拿了我的金皮夹子，看到了里面的项链，你——一定以为——”
 
-“我什么也没想，”我急忙向她保证，“我告诉您，艾莉森，我从来只想着一件事：您不快乐，而我无权帮助您。天知道，我以为您不想让我帮忙。”
+“我什么也没想，”我急忙向她保证，“我告诉你，艾莉森，我从来只想着一件事：你不快乐，而我无权帮助你。天知道，我以为你不想让我帮忙。”
 
 她向我伸出手，我用双手握住了它。我们之间没有说过一个爱字，但我感到她知道并理解。这是一生中难得一见的时刻，只在重大危机中才会出现——一个完美理解与信任的时刻。
 
@@ -285,7 +285,7 @@ She drew her breath in sharply.
 
 “我只想问一个问题。”
 
-“随便问。”她的声音几乎有些凄凉。“您拒绝里奇，是因为您将要告诉我的事吗？”
+“随便问。”她的声音几乎有些凄凉。“你拒绝里奇，是因为你将要告诉我的事吗？”
 
 她猛地吸了一口气。
 

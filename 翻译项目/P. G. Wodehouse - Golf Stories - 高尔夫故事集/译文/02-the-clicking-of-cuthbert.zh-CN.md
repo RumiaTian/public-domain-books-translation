@@ -10,13 +10,13 @@ The young man came into the smoking-room of the clubhouse, and flung his bag wit
 “Waiter!”
 
 ===Chinese===
-「侍者！」
+“侍者！”
 
 ===Original===
 “Sir?”
 
 ===Chinese===
-「先生？」
+“先生？”
 
 ===Original===
 The young man pointed at the bag with every evidence of distaste.
@@ -28,7 +28,7 @@ The young man pointed at the bag with every evidence of distaste.
 “You may have these clubs,” he said. “Take them away. If you don’t want them yourself, give them to one of the caddies.”
 
 ===Chinese===
-「这些球杆就归你了。」他说。「拿走吧。要是你自己不要，就送给哪个球童吧。」
+“这些球杆就归你了。”他说。“拿走吧。要是你自己不要，就送给哪个球童吧。”
 
 ===Original===
 Across the room the Oldest Member gazed at him with a grave sadness through the smoke of his pipe. His eye was deep and dreamy﻿—the eye of a man who, as the poet says, has seen Golf steadily and seen it whole.
@@ -40,7 +40,7 @@ Across the room the Oldest Member gazed at him with a grave sadness through the 
 “You are giving up golf?” he said.
 
 ===Chinese===
-「您这是要戒高尔夫了？」他说。
+“您这是要戒高尔夫了？”他说。
 
 ===Original===
 He was not altogether unprepared for such an attitude on the young man’s part: for from his eyrie on the terrace above the ninth green he had observed him start out on the afternoon’s round and had seen him lose a couple of balls in the lake at the second hole after taking seven strokes at the first.
@@ -52,7 +52,7 @@ He was not altogether unprepared for such an attitude on the young man’s part:
 “Yes!” cried the young man fiercely. “Forever, dammit! Footling game! Blanked infernal fatheaded silly ass of a game! Nothing but a waste of time.”
 
 ===Chinese===
-「是的！」年轻人狂怒地喊道。「永远戒了，见鬼！无聊透顶的运动！该死的混账、蠢头蠢脑、傻驴一般的运动！纯粹是浪费时间。」
+“是的！”年轻人狂怒地喊道。“永远戒了，见鬼！无聊透顶的运动！该死的混账、蠢头蠢脑、傻驴一般的运动！纯粹是浪费时间。”
 
 ===Original===
 The Sage winced.
@@ -64,13 +64,13 @@ The Sage winced.
 “Don’t say that, my boy.”
 
 ===Chinese===
-「别这么说，我的孩子。」
+“别这么说，我的孩子。”
 
 ===Original===
 “But I do say it. What earthly good is golf? Life is stern and life is earnest. We live in a practical age. All round us we see foreign competition making itself unpleasant. And we spend our time playing golf! What do we get out of it? Is golf any *use*? That’s what I’m asking you. Can you name me a single case where devotion to this pestilential pastime has done a man any practical good?”
 
 ===Chinese===
-「可我偏要这么说。高尔夫到底有什么实实在在的好处？人生严峻，人生严肃。我们活在一个讲求实际的时代。环顾四周，处处可见外国竞争在作祟添乱。而我们却把时间花在打高尔夫上！我们能从中得到什么？高尔夫有任何*用处*吗？我要问的就是这个。你能否举出哪怕一个例子，说明醉心于这项瘟疫般的消遣，曾给哪个人带来过什么实际的好处？」
+“可我偏要这么说。高尔夫到底有什么实实在在的好处？人生严峻，人生严肃。我们活在一个讲求实际的时代。环顾四周，处处可见外国竞争在作祟添乱。而我们却把时间花在打高尔夫上！我们能从中得到什么？高尔夫有任何*用处*吗？我要问的就是这个。你能否举出哪怕一个例子，说明醉心于这项瘟疫般的消遣，曾给哪个人带来过什么实际的好处？”
 
 ===Original===
 The Sage smiled gently.
@@ -82,34 +82,31 @@ The Sage smiled gently.
 “I could name a thousand.”
 
 ===Chinese===
-「我能举出一千个。」
+“我能举出一千个。”
 
 ===Original===
 “One will do.”
 
 ===Chinese===
-「一个就够了。」
+“一个就够了。”
 
 ===Original===
 “I will select,” said the Sage, “from the innumerable memories that rush to my mind, the story of Cuthbert Banks.”
 
 ===Chinese===
-「那我就从涌上心头、数不胜数的回忆中，」智者说，「挑选卡思伯特·班克斯（Cuthbert Banks）的故事。」
+“那我就从涌上心头、数不胜数的回忆中，”智者说，“挑选卡思伯特·班克斯（Cuthbert Banks）的故事。”
 
 ===Original===
 “Never heard of him.”
 
 ===Chinese===
-「从没听说过他。」
+“从没听说过他。”
 
 ===Original===
 “Be of good cheer,” said the Oldest Member. “You are going to hear of him now.”
 
 ===Chinese===
-「且放宽心，」老会员说。「您马上就要听说了。」
-
----
-
+“且放宽心，”老会员说。“您马上就要听说了。”
 ===Original===
 It was in the picturesque little settlement of Wood Hills (said the Oldest Member) that the incidents occurred which I am about to relate. Even if you have never been in Wood Hills, that suburban paradise is probably familiar to you by name. Situated at a convenient distance from the city, it combines in a notable manner the advantages of town life with the pleasant surroundings and healthful air of the country. Its inhabitants live in commodious houses, standing in their own grounds, and enjoy so many luxuries﻿—such as gravel soil, main drainage, electric light, telephone, baths (h. and c.), and company’s own water, that you might be pardoned for imagining life to be so ideal for them that no possible improvement could be added to their lot. Mrs. Willoughby Smethurst was under no such delusion. What Wood Hills needed to make it perfect, she realized, was Culture. Material comforts are all very well, but, if the *summum bonum* is to be achieved, the Soul also demands a look in, and it was Mrs. Smethurst’s unfaltering resolve that never while she had her strength should the Soul be handed the loser’s end. It was her intention to make Wood Hills a centre of all that was most cultivated and refined, and, golly! how she had succeeded. Under her presidency the Wood Hills Literary and Debating Society had tripled its membership.
 
@@ -162,91 +159,91 @@ That fair, soulful girl could not see him with a spyglass.
 “Mr. Banks,” she said, “I will speak frankly.”
 
 ===Chinese===
-「班克斯先生，」她说，「我要坦率地讲。」
+“班克斯先生，”她说，“我要坦率地讲。”
 
 ===Original===
 “Charge right ahead,” assented Cuthbert.
 
 ===Chinese===
-「你尽管直说。」卡思伯特表示同意。
+“你尽管直说。”卡思伯特表示同意。
 
 ===Original===
 “Deeply sensible as I am of﻿—”
 
 ===Chinese===
-「我深深感念——」
+“我深深感念——”
 
 ===Original===
 “I know. Of the honour and the compliment and all that. But, passing lightly over all that guff, what seems to be the trouble? I love you to distraction﻿—”
 
 ===Chinese===
-「我知道。感念这份荣宠与抬举，等等等等。不过，把这些空话轻轻搁过一边，症结究竟何在？我爱你爱得神魂颠倒——」
+“我知道。感念这份荣宠与抬举，等等等等。不过，把这些空话轻轻搁过一边，症结究竟何在？我爱你爱得神魂颠倒——”
 
 ===Original===
 “Love is not everything.”
 
 ===Chinese===
-「爱情并不是一切。」
+“爱情并不是一切。”
 
 ===Original===
 “You’re wrong,” said Cuthbert, earnestly. “You’re right off it. Love﻿—” And he was about to dilate on the theme when she interrupted him.
 
 ===Chinese===
-「你错了，」卡思伯特恳切地说。「你错到没边儿了。爱情——」他正要就此展开宏论，却被她打断了。
+“你错了，”卡思伯特恳切地说。“你错到没边儿了。爱情——”他正要就此展开宏论，却被她打断了。
 
 ===Original===
 “I am a girl of ambition.”
 
 ===Chinese===
-「我是个有抱负的姑娘。」
+“我是个有抱负的姑娘。”
 
 ===Original===
 “And very nice, too,” said Cuthbert.
 
 ===Chinese===
-「那也很好。」卡思伯特说。
+“那也很好。”卡思伯特说。
 
 ===Original===
 “I am a girl of ambition,” repeated Adeline, “and I realize that the fulfilment of my ambitions must come through my husband. I am very ordinary myself﻿—”
 
 ===Chinese===
-「我是个有抱负的姑娘，」阿德琳重复道，「而我也明白，我抱负的实现必须经由我的丈夫。我本人是十分平凡的——」
+“我是个有抱负的姑娘，”阿德琳重复道，“而我也明白，我抱负的实现必须经由我的丈夫。我本人是十分平凡的——”
 
 ===Original===
 “What!” cried Cuthbert. “You ordinary? Why, you are a pearl among women, the queen of your sex. You can’t have been looking in a glass lately. You stand alone. Simply alone. You make the rest look like battered repaints.”
 
 ===Chinese===
-「什么！」卡思伯特喊道。「你平凡？哎呀，你是女人中的明珠，你们女性中的女王。你准是近来没照过镜子。你独步天下。彻头彻尾的独步天下。你让其余所有人看着，都像重新喷过漆的旧破车。」
+“什么！”卡思伯特喊道。“你平凡？哎呀，你是女人中的明珠，你们女性中的女王。你准是近来没照过镜子。你独步天下。彻头彻尾的独步天下。你让其余所有人看着，都像重新喷过漆的旧破车。”
 
 ===Original===
 “Well,” said Adeline, softening a trifle, “I believe I am fairly good-looking﻿—”
 
 ===Chinese===
-「唔，」阿德琳的语气软化了些许，「我相信自己长得还算标致——」
+“唔，”阿德琳的语气软化了些许，“我相信自己长得还算标致——”
 
 ===Original===
 “Anybody who was content to call you fairly good-looking would describe the Taj Mahal as a pretty nifty tomb.”
 
 ===Chinese===
-「凡是肯说你『长得还算标致』的人，准会把泰姬陵描述成一座怪别致的小坟。」
+“凡是肯说你‘长得还算标致’的人，准会把泰姬陵描述成一座怪别致的小坟。”
 
 ===Original===
 “But that is not the point. What I mean is, if I marry a nonentity I shall be a nonentity myself forever. And I would sooner die than be a nonentity.”
 
 ===Chinese===
-「可那不是关键。我的意思是，如果我嫁了个无名之辈，我自己就永远是个无名之辈。而我宁可死，也不做无名之辈。」
+“可那不是关键。我的意思是，如果我嫁了个无名之辈，我自己就永远是个无名之辈。而我宁可死，也不做无名之辈。”
 
 ===Original===
 “And, if I follow your reasoning, you think that that lets *me* out?”
 
 ===Chinese===
-「那么，如果我没会错你的推论，你认为这一来就把*我*淘汰出局了？」
+“那么，如果我没会错你的推论，你认为这一来就把*我*淘汰出局了？”
 
 ===Original===
 “Well, really, Mr. Banks, *have* you done anything, or are you likely ever to do anything worthwhile?”
 
 ===Chinese===
-「这个嘛，说实在的，班克斯先生，您到底*做*出过什么名堂没有？或者往后可有希望做出什么有价值的名堂？」
+“这个嘛，说实在的，班克斯先生，您到底*做*出过什么名堂没有？或者往后可有希望做出什么有价值的名堂？”
 
 ===Original===
 Cuthbert hesitated.
@@ -258,25 +255,25 @@ Cuthbert hesitated.
 “It’s true,” he said, “I didn’t finish in the first ten in the Open, and I was knocked out in the semifinal of the Amateur, but I won the French Open last year.”
 
 ===Chinese===
-「不错，」他说，「英国公开赛我没打进前十，业余锦标赛的半决赛我也被淘汰了，可去年的法国公开赛（French Open）是我赢的。」
+“不错，”他说，“英国公开赛我没打进前十，业余锦标赛的半决赛我也被淘汰了，可去年的法国公开赛（French Open）是我赢的。”
 
 ===Original===
 “The﻿—what?”
 
 ===Chinese===
-「那个——什么？」
+“那个——什么？”
 
 ===Original===
 “The French Open Championship. Golf, you know.”
 
 ===Chinese===
-「法国公开赛。高尔夫，你知道的。」
+“法国公开赛。高尔夫，你知道的。”
 
 ===Original===
 “Golf! You waste all your time playing golf. I admire a man who is more spiritual, more intellectual.”
 
 ===Chinese===
-「高尔夫！你把全部时间都浪费在打高尔夫上。我欣赏的是更超脱尘俗、更有智识的男人。」
+“高尔夫！你把全部时间都浪费在打高尔夫上。我欣赏的是更超脱尘俗、更有智识的男人。”
 
 ===Original===
 A pang of jealousy rent Cuthbert’s bosom.
@@ -288,67 +285,67 @@ A pang of jealousy rent Cuthbert’s bosom.
 “Like What’s-his-name Devine?” he said, sullenly.
 
 ===Chinese===
-「就像那位什么名字来着的迪瓦恩？」他悻悻地说。
+“就像那位什么名字来着的迪瓦恩？”他悻悻地说。
 
 ===Original===
 “Mr. Devine,” replied Adeline, blushing faintly, “is going to be a great man. Already he has achieved much. The critics say that he is more Russian than any other young English writer.”
 
 ===Chinese===
-「迪瓦恩先生，」阿德琳微红着脸答道，「将要成为一位伟人。他已经成就斐然。评论家们说，他比任何别的年轻英国作家都更俄国。」
+“迪瓦恩先生，”阿德琳微红着脸答道，“将要成为一位伟人。他已经成就斐然。评论家们说，他比任何别的年轻英国作家都更俄国。”
 
 ===Original===
 “And is that good?”
 
 ===Chinese===
-「那是好事吗？」
+“那是好事吗？”
 
 ===Original===
 “Of course it’s good.”
 
 ===Chinese===
-「当然是好事。」
+“当然是好事。”
 
 ===Original===
 “I should have thought the wheeze would be to be more English than any other young English writer.”
 
 ===Chinese===
-「我还当妙策是：比任何别的年轻英国作家都更英国呢。」
+“我还当妙策是：比任何别的年轻英国作家都更英国呢。”
 
 ===Original===
 “Nonsense! Who wants an English writer to be English? You’ve got to be Russian or Spanish or something to be a real success. The mantle of the great Russians has descended on Mr. Devine.”
 
 ===Chinese===
-「胡说！谁要英国作家英国来着？总得是俄国呀西班牙呀什么的，才能真正大红大紫。伟大俄国人的衣钵已经降临到迪瓦恩先生身上。」
+“胡说！谁要英国作家英国来着？总得是俄国呀西班牙呀什么的，才能真正大红大紫。伟大俄国人的衣钵已经降临到迪瓦恩先生身上。”
 
 ===Original===
 “From what I’ve heard of Russians, I should hate to have that happen to *me*.”
 
 ===Chinese===
-「就我对俄国人的耳闻而论，我可不愿那档子事落到*我*头上。」
+“就我对俄国人的耳闻而论，我可不愿那档子事落到*我*头上。”
 
 ===Original===
 “There is no danger of that,” said Adeline scornfully.
 
 ===Chinese===
-「那倒毫无危险。」阿德琳轻蔑地说。
+“那倒毫无危险。”阿德琳轻蔑地说。
 
 ===Original===
 “Oh! Well, let me tell you that there is a lot more in me than you think.”
 
 ===Chinese===
-「哦！好啊，那让我告诉你，我肚子里比你以为的有货得多。」
+“哦！好啊，那让我告诉你，我肚子里比你以为的有货得多。”
 
 ===Original===
 “That might easily be so.”
 
 ===Chinese===
-「那倒说不定。」
+“那倒说不定。”
 
 ===Original===
 “You think I’m not spiritual and intellectual,” said Cuthbert, deeply moved. “Very well. Tomorrow I join the Literary Society.”
 
 ===Chinese===
-「你认为我不够超脱尘俗、没有智识，」卡思伯特大为动容地说。「很好。明天我就加入文学辩论会。」
+“你认为我不够超脱尘俗、没有智识，”卡思伯特大为动容地说。“很好。明天我就加入文学辩论会。”
 
 ===Original===
 Even as he spoke the words his leg was itching to kick himself for being such a chump, but the sudden expression of pleasure on Adeline’s face soothed him; and he went home that night with the feeling that he had taken on something rather attractive. It was only in the cold, grey light of the morning that he realized what he had let himself in for.
@@ -384,91 +381,91 @@ One morning, as he tottered down the road for the short walk which was now almos
 “Good morning, Mr. Banks,” said Adeline.
 
 ===Chinese===
-「早安，班克斯先生。」阿德琳说。
+“早安，班克斯先生。”阿德琳说。
 
 ===Original===
 “Good morning,” said Cuthbert hollowly.
 
 ===Chinese===
-「早安。」卡思伯特空落落地应道。
+“早安。”卡思伯特空落落地应道。
 
 ===Original===
 “Such good news about Vladimir Brusiloff.”
 
 ===Chinese===
-「关于弗拉基米尔·布鲁西洛夫，有个天大的好消息。」
+“关于弗拉基米尔·布鲁西洛夫，有个天大的好消息。”
 
 ===Original===
 “Dead?” said Cuthbert, with a touch of hope.
 
 ===Chinese===
-「死了？」卡思伯特带着一丝希望问。
+“死了？”卡思伯特带着一丝希望问。
 
 ===Original===
 “Dead? Of course not. Why should he be? No, Aunt Emily met his manager after his lecture at Queen’s Hall yesterday, and he has promised that Mr. Brusiloff shall come to her next Wednesday reception.”
 
 ===Chinese===
-「死了？当然没有。他凭什么死？不，是艾米莉姨妈昨天在女王音乐厅（Queen's Hall）听他演讲之后，遇上了他的经纪人，经纪人答应让布鲁西洛夫先生出席她下星期三的招待会。」
+“死了？当然没有。他凭什么死？不，是艾米莉姨妈昨天在女王音乐厅（Queen's Hall）听他演讲之后，遇上了他的经纪人，经纪人答应让布鲁西洛夫先生出席她下星期三的招待会。”
 
 ===Original===
 “Oh, ah!” said Cuthbert, dully.
 
 ===Chinese===
-「哦，啊！」卡思伯特呆呆地说。
+“哦，啊！”卡思伯特呆呆地说。
 
 ===Original===
 “I don’t know how she managed it. I think she must have told him that Mr. Devine would be there to meet him.”
 
 ===Chinese===
-「我不知道她是怎么办成的。我想她准是告诉了他，迪瓦恩先生会到场迎见他。」
+“我不知道她是怎么办成的。我想她准是告诉了他，迪瓦恩先生会到场迎见他。”
 
 ===Original===
 “But you said he was coming,” argued Cuthbert.
 
 ===Chinese===
-「可你刚才说的是他要来。」卡思伯特争辩道。
+“可你刚才说的是他要来。”卡思伯特争辩道。
 
 ===Original===
 “I shall be very glad,” said Raymond Devine, “of the opportunity of meeting Brusiloff.”
 
 ===Chinese===
-「我将非常高兴，」雷蒙德·迪瓦恩说，「能有机会结识布鲁西洛夫。」
+“我将非常高兴，”雷蒙德·迪瓦恩说，“能有机会结识布鲁西洛夫。”
 
 ===Original===
 “I’m sure,” said Adeline, “he will be very glad of the opportunity of meeting you.”
 
 ===Chinese===
-「我确信，」阿德琳说，「他也会非常高兴有机会结识你的。」
+“我确信，”阿德琳说，“他也会非常高兴有机会结识你的。”
 
 ===Original===
 “Possibly,” said Mr. Devine. “Possibly. Competent critics have said that my work closely resembles that of the great Russian Masters.”
 
 ===Chinese===
-「也未可知，」迪瓦恩先生说。「也未可知。称职的评论家们说过，我的作品与伟大俄国大师们的作品神似得很。」
+“也未可知，”迪瓦恩先生说。“也未可知。称职的评论家们说过，我的作品与伟大俄国大师们的作品神似得很。”
 
 ===Original===
 “Your psychology is so deep.”
 
 ===Chinese===
-「你的心理描写何等深刻。」
+“你的心理描写何等深刻。”
 
 ===Original===
 “Yes, yes.”
 
 ===Chinese===
-「正是，正是。」
+“正是，正是。”
 
 ===Original===
 “And your atmosphere.”
 
 ===Chinese===
-「还有你的氛围。」
+“还有你的氛围。”
 
 ===Original===
 “Quite.”
 
 ===Chinese===
-「相当到位。」
+“相当到位。”
 
 ===Original===
 Cuthbert in a perfect agony of spirit prepared to withdraw from this love-feast. The sun was shining brightly, but the world was black to him. Birds sang in the treetops, but he did not hear them. He might have been a muzhik for all the pleasure he found in life.
@@ -480,13 +477,13 @@ Cuthbert in a perfect agony of spirit prepared to withdraw from this love-feast.
 “You will be there, Mr. Banks?” said Adeline, as he turned away.
 
 ===Chinese===
-「您会到场的吧，班克斯先生？」他转身欲去时，阿德琳说。
+“您会到场的吧，班克斯先生？”他转身欲去时，阿德琳说。
 
 ===Original===
 “Oh, all right,” said Cuthbert.
 
 ===Chinese===
-「哦，行吧。」卡思伯特说。
+“哦，行吧。”卡思伯特说。
 
 ===Original===
 When Cuthbert had entered the drawing-room on the following Wednesday and had taken his usual place in a distant corner where, while able to feast his gaze on Adeline, he had a sporting chance of being overlooked or mistaken for a piece of furniture, he perceived the great Russian thinker seated in the midst of a circle of admiring females. Raymond Parsloe Devine had not yet arrived.
@@ -504,7 +501,7 @@ His first glance at the novelist surprised Cuthbert. Doubtless with the best mot
 This was not the case. The latest news which Vladimir Brusiloff had had from Russia had been particularly cheering. Three of his principal creditors had perished in the last massacre of the bourgeoisie, and a man whom he owed for five years for a samovar and a pair of overshoes had fled the country, and had not been heard of since. It was not bad news from home that was depressing Vladimir. What was wrong with him was the fact that this was the eighty-second suburban literary reception he had been compelled to attend since he had landed in the country on his lecturing tour, and he was sick to death of it. When his agent had first suggested the trip, he had signed on the dotted line without an instant’s hesitation. Worked out in roubles, the fees offered had seemed just about right. But now, as he peered through the brushwood at the faces round him, and realized that eight out of ten of those present had manuscripts of some sort concealed on their persons, and were only waiting for an opportunity to whip them out and start reading, he wished that he had stayed at his quiet home in Nijni-Novgorod, where the worst thing that could happen to a fellow was a brace of bombs coming in through the window and mixing themselves up with his breakfast egg.
 
 ===Chinese===
-事实并非如此。弗拉基米尔·布鲁西洛夫从俄国接到的最新消息，其实特别振奋人心。他的三位主要债主，在上一次屠杀资产阶级时命丧黄泉；还有一个欠了他五年茶炊（samovar）钱和一双套鞋钱的家伙，逃出了国境，从此音信全无。叫弗拉基米尔消沉的，并不是家里的噩耗。他的症结在于：这是他随巡回演讲踏上这个国度以来，被迫出席的第八十二场郊区文学招待会，他早已腻烦至死。当初经纪人头一回提起这趟行程，他半秒也没犹豫，就在虚线上签了字。折算成卢布，人家开的酬劳看上去正合适。可如今，当他透过灌木丛窥望四周的面孔、并意识到在场者十之八九身上都藏着这样那样的稿子、只等时机一到便掏出来开读时，他真希望自己一直安安稳稳待在下诺夫哥罗德（Nijni-Novgorod）的家里——在那儿，一个人可能遭到的最倒霉的事，无非是一对炸弹破窗而入、跟他早餐的鸡蛋搅作一堆。
+事实并非如此。弗拉基米尔·布鲁西洛夫从俄国接到的最新消息，其实特别振奋人心。他的三位主要债主，在上一次屠杀资产阶级时命丧黄泉；还有一个他欠了人家五年茶炊（samovar）钱和一双套鞋钱的债主，逃出了国境，从此音信全无。叫弗拉基米尔消沉的，并不是家里的噩耗。他的症结在于：这是他随巡回演讲踏上这个国度以来，被迫出席的第八十二场郊区文学招待会，他早已腻烦至死。当初经纪人头一回提起这趟行程，他半秒也没犹豫，就在虚线上签了字。折算成卢布，人家开的酬劳看上去正合适。可如今，当他透过灌木丛窥望四周的面孔、并意识到在场者十之八九身上都藏着这样那样的稿子、只等时机一到便掏出来开读时，他真希望自己一直安安稳稳待在下诺夫哥罗德（Nijni-Novgorod）的家里——在那儿，一个人可能遭到的最倒霉的事，无非是一对炸弹破窗而入、跟他早餐的鸡蛋搅作一堆。
 
 ===Original===
 At this point in his meditations he was aware that his hostess was looming up before him with a pale young man in horn-rimmed spectacles at her side. There was in Mrs. Smethurst’s demeanour something of the unction of the master-of-ceremonies at the big fight who introduces the earnest gentleman who wishes to challenge the winner.
@@ -516,7 +513,7 @@ At this point in his meditations he was aware that his hostess was looming up be
 “Oh, Mr. Brusiloff,” said Mrs. Smethurst, “I do so want you to meet Mr. Raymond Parsloe Devine, whose work I expect you know. He is one of our younger novelists.”
 
 ===Chinese===
-「哦，布鲁西洛夫先生，」斯米瑟斯特太太说，「我极想请您结识一位雷蒙德·帕斯洛·迪瓦恩先生，他的作品想必您是知道的。他是我们的年轻小说家之一。」
+“哦，布鲁西洛夫先生，”斯米瑟斯特太太说，“我极想请您结识雷蒙德·帕斯洛·迪瓦恩先生，他的作品想必您是知道的。他是我们的年轻小说家之一。”
 
 ===Original===
 The distinguished visitor peered in a wary and defensive manner through the shrubbery, but did not speak. Inwardly he was thinking how exactly like Mr. Devine was to the eighty-one other younger novelists to whom he had been introduced at various hamlets throughout the country. Raymond Parsloe Devine bowed courteously, while Cuthbert, wedged into his corner, glowered at him.
@@ -528,7 +525,7 @@ The distinguished visitor peered in a wary and defensive manner through the shru
 “The critics,” said Mr. Devine, “have been kind enough to say that my poor efforts contain a good deal of the Russian spirit. I owe much to the great Russians. I have been greatly influenced by Sovietski.”
 
 ===Chinese===
-「评论家们，」迪瓦恩先生说，「厚爱有加，说我不成器的拙作里含有大量俄国精神。我受惠于伟大的俄国人良多。我深受过苏维埃斯基（Sovietski）的影响。」
+“评论家们，”迪瓦恩先生说，“厚爱有加，说我不成器的拙作里含有大量俄国精神。我受惠于伟大的俄国人良多。我深受过苏维埃斯基（Sovietski）的影响。”
 
 ===Original===
 Down in the forest something stirred. It was Vladimir Brusiloff’s mouth opening, as he prepared to speak. He was not a man who prattled readily, especially in a foreign tongue. He gave the impression that each word was excavated from his interior by some up-to-date process of mining. He glared bleakly at Mr. Devine, and allowed three words to drop out of him.
@@ -540,7 +537,7 @@ Down in the forest something stirred. It was Vladimir Brusiloff’s mouth openin
 “Sovietski no good!”
 
 ===Chinese===
-「苏维埃斯基，不行！」
+“苏维埃斯基，不行！”
 
 ===Original===
 He paused for a moment, set the machinery working again, and delivered five more at the pithead.
@@ -552,7 +549,7 @@ He paused for a moment, set the machinery working again, and delivered five more
 “I spit me of Sovietski!”
 
 ===Chinese===
-「我唾弃那苏维埃斯基（I spit me of Sovietski）！」
+“我唾弃那苏维埃斯基（I spit me of Sovietski）！”
 
 ===Original===
 There was a painful sensation. The lot of a popular idol is in many ways an enviable one, but it has the drawback of uncertainty. Here today and gone tomorrow. Until this moment Raymond Parsloe Devine’s stock had stood at something considerably over par in Wood Hills intellectual circles, but now there was a rapid slump. Hitherto he had been greatly admired for being influenced by Sovietski, but it appeared now that this was not a good thing to be. It was evidently a rotten thing to be. The law could not touch you for being influenced by Sovietski, but there is an ethical as well as a legal code, and this it was obvious that Raymond Parsloe Devine had transgressed. Women drew away from him slightly, holding their skirts. Men looked at him censoriously. Adeline Smethurst started violently, and dropped a teacup. And Cuthbert Banks, doing his popular imitation of a sardine in his corner, felt for the first time that life held something of sunshine.
@@ -570,7 +567,7 @@ Raymond Parsloe Devine was plainly shaken, but he made an adroit attempt to reco
 “When I say I have been influenced by Sovietski, I mean, of course, that I was once under his spell. A young writer commits many follies. I have long since passed through that phase. The false glamour of Sovietski has ceased to dazzle me. I now belong wholeheartedly to the school of Nastikoff.”
 
 ===Chinese===
-「当我说我受过苏维埃斯基的影响时，我当然是指，我一度为他所蛊惑。年轻作家少不了干下许多荒唐事。那个阶段我早已走出来。苏维埃斯基虚假的光焰，已不再炫惑我。我如今一心一意归在纳斯蒂科夫（Nastikoff）门下。」
+“当我说我受过苏维埃斯基的影响时，我当然是指，我一度为他所蛊惑。年轻作家少不了干下许多荒唐事。那个阶段我早已走出来。苏维埃斯基虚假的光焰，已不再炫惑我。我如今一心一意归在纳斯蒂科夫（Nastikoff）门下。”
 
 ===Original===
 There was a reaction. People nodded at one another sympathetically. After all, we cannot expect old heads on young shoulders, and a lapse at the outset of one’s career should not be held against one who has eventually seen the light.
@@ -582,13 +579,13 @@ There was a reaction. People nodded at one another sympathetically. After all, w
 “Nastikoff no good,” said Vladimir Brusiloff, coldly. He paused, listening to the machinery.
 
 ===Chinese===
-「纳斯蒂科夫，不行。」弗拉基米尔·布鲁西洛夫冷冷地说。他顿了顿，倾听那机器的动静。
+“纳斯蒂科夫，不行。”弗拉基米尔·布鲁西洛夫冷冷地说。他顿了顿，倾听那机器的动静。
 
 ===Original===
 “Nastikoff worse than Sovietski.”
 
 ===Chinese===
-「纳斯蒂科夫比苏维埃斯基更不行。」
+“纳斯蒂科夫比苏维埃斯基更不行。”
 
 ===Original===
 He paused again.
@@ -600,7 +597,7 @@ He paused again.
 “I spit me of Nastikoff!” he said.
 
 ===Chinese===
-「我唾弃那纳斯蒂科夫！」他说。
+“我唾弃那纳斯蒂科夫！”他说。
 
 ===Original===
 This time there was no doubt about it. The bottom had dropped out of the market, and Raymond Parsloe Devine Preferred were down in the cellar with no takers. It was clear to the entire assembled company that they had been all wrong about Raymond Parsloe Devine. They had allowed him to play on their innocence and sell them a pup. They had taken him at his own valuation, and had been cheated into admiring him as a man who amounted to something, and all the while he had belonged to the school of Nastikoff. You never can tell. Mrs. Smethurst’s guests were well-bred, and there was consequently no violent demonstration, but you could see by their faces what they felt. Those nearest Raymond Parsloe jostled to get further away. Mrs. Smethurst eyed him stonily through a raised lorgnette. One or two low hisses were heard, and over at the other end of the room somebody opened the window in a marked manner.
@@ -624,7 +621,7 @@ Vladimir Brusiloff proceeded to sum up.
 “No novelists any good except me. Sovietski﻿—yah! Nastikoff﻿—bah! I spit me of zem all. No novelists anywhere any good except me. P. G. Wodehouse and Tolstoy not bad. Not good, but not bad. No novelists any good except me.”
 
 ===Chinese===
-「小说家没一个行的，除了我。苏维埃斯基——呸！纳斯蒂科夫——哼！我唾弃他们全体。天底下哪儿都没有行的小说家，除了我。P. G. 沃德豪斯和托尔斯泰不赖。不好，但也不赖。小说家没一个行的，除了我。」
+“小说家没一个行的，除了我。苏维埃斯基——呸！纳斯蒂科夫——哼！我唾弃他们全体。天底下哪儿都没有行的小说家，除了我。P. G. 沃德豪斯和托尔斯泰不赖。不好，但也不赖。小说家没一个行的，除了我。”
 
 ===Original===
 And, having uttered this dictum, he removed a slab of cake from a nearby plate, steered it through the jungle, and began to champ.
@@ -636,7 +633,7 @@ And, having uttered this dictum, he removed a slab of cake from a nearby plate, 
 It is too much to say that there was a dead silence. There could never be that in any room in which Vladimir Brusiloff was eating cake. But certainly what you might call the general chitchat was pretty well down and out. Nobody liked to be the first to speak. The members of the Wood Hills Literary Society looked at one another timidly. Cuthbert, for his part, gazed at Adeline; and Adeline gazed into space. It was plain that the girl was deeply stirred. Her eyes were opened wide, a faint flush crimsoned her cheeks, and her breath was coming quickly.
 
 ===Chinese===
-若说当时死一般寂静，未免言过其实。在任何一个弗拉基米尔·布鲁西洛夫吃蛋糕的房间里，都不可能有死一般的寂静。但可以肯定，那种你或可称之为「整体闲谈」的东西，已经衰败得一蹶不振。谁都不愿头一个开口。伍德希尔斯文学辩论会的会员们怯生生地面面相觑。卡思伯特这边只管望着阿德琳；阿德琳只管望着虚空。姑娘显然被深深撼动了。她双眼圆睁，一抹淡淡的红晕染上双颊，呼吸也急促起来。
+若说当时死一般寂静，未免言过其实。在任何一个弗拉基米尔·布鲁西洛夫吃蛋糕的房间里，都不可能有死一般的寂静。但可以肯定，那种你或可称之为“整体闲谈”的东西，已经衰败得一蹶不振。谁都不愿头一个开口。伍德希尔斯文学辩论会的会员们怯生生地面面相觑。卡思伯特这边只管望着阿德琳；阿德琳只管望着虚空。姑娘显然被深深撼动了。她双眼圆睁，一抹淡淡的红晕染上双颊，呼吸也急促起来。
 
 ===Original===
 Adeline’s mind was in a whirl. She felt as if she had been walking gaily along a pleasant path and had stopped suddenly on the very brink of a precipice. It would be idle to deny that Raymond Parsloe Devine had attracted her extraordinarily. She had taken him at his own valuation as an extremely hot potato, and her hero-worship had gradually been turning into love. And now her hero had been shown to have feet of clay. It was hard, I consider, on Raymond Parsloe Devine, but that is how it goes in this world. You get a following as a celebrity, and then you run up against another bigger celebrity and your admirers desert you. One could moralize on this at considerable length, but better not, perhaps. Enough to say that the glamour of Raymond Devine ceased abruptly in that moment for Adeline, and her most coherent thought at this juncture was the resolve, as soon as she got up to her room, to burn the three signed photographs he had sent her and to give the autographed presentation set of his books to the grocer’s boy.
@@ -654,7 +651,7 @@ Mrs. Smethurst, meanwhile, having rallied somewhat, was endeavouring to set the
 “And how do you like England, Mr. Brusiloff?” she asked.
 
 ===Chinese===
-「那么，您喜欢英国吗，布鲁西洛夫先生？」她问。
+“那么，您喜欢英国吗，布鲁西洛夫先生？”她问。
 
 ===Original===
 The celebrity paused in the act of lowering another segment of cake.
@@ -666,31 +663,31 @@ The celebrity paused in the act of lowering another segment of cake.
 “Dam good,” he replied, cordially.
 
 ===Chinese===
-「好得很（Dam good）。」他热诚地答道。
+“好得很（Dam good）。”他热诚地答道。
 
 ===Original===
 “I suppose you have travelled all over the country by this time?”
 
 ===Chinese===
-「我想您这会儿已经把全国游遍了吧？」
+“我想您这会儿已经把全国游遍了吧？”
 
 ===Original===
 “You said it,” agreed the Thinker.
 
 ===Chinese===
-「您算说对了。」这位思想家表示附议。
+“您算说对了。”这位思想家表示附议。
 
 ===Original===
 “Have you met many of our great public men?”
 
 ===Chinese===
-「您见过我们许多伟大的公众人物吗？」
+“您见过我们许多伟大的公众人物吗？”
 
 ===Original===
 “Yais﻿—Yais﻿—Quite a few of the nibs﻿—Lloyid Gorge, I meet him. But﻿—” Beneath the matting a discontented expression came into his face, and his voice took on a peevish note. “But I not meet your real great men﻿—your Arbmishel, your Arreevadon﻿—I not meet them. That’s what gives me the pipovitch. Have *you* ever met Arbmishel and Arreevadon?”
 
 ===Chinese===
-「是（Yais）——是——见过好几位大人物（nibs）——劳合·乔奇（Lloyid Gorge），我见过他。可是——」毛发垫子底下，一丝不满浮上他的脸，嗓音也带上了愠怒的调子。「可是我没见过你们真正的大人物——你们的阿布米谢尔（Arbmishel），你们的阿雷瓦东（Arreevadon）——我没见过他们。这才叫我心里憋屈维奇（pipovitch）。*您*可曾见过阿布米谢尔和阿雷瓦东？」
+“是（Yais）——是——见过好几位大人物（nibs）——劳合·乔奇（Lloyid Gorge），我见过他。可是——”毛发垫子底下，一丝不满浮上他的脸，嗓音也带上了愠怒的调子。“可是我没见过你们真正的大人物——你们的阿布米谢尔（Arbmishel），你们的阿雷瓦东（Arreevadon）——我没见过他们。这才叫我心里憋屈维奇（pipovitch）。*您*可曾见过阿布米谢尔和阿雷瓦东？”
 
 ===Original===
 A strained, anguished look came into Mrs. Smethurst’s face and was reflected in the faces of the other members of the circle. The eminent Russian had sprung two entirely new ones on them, and they felt that their ignorance was about to be exposed. What would Vladimir Brusiloff think of the Wood Hills Literary Society? The reputation of the Wood Hills Literary Society was at stake, trembling in the balance, and coming up for the third time. In dumb agony Mrs. Smethurst rolled her eyes about the room searching for someone capable of coming to the rescue. She drew blank.
@@ -702,31 +699,31 @@ A strained, anguished look came into Mrs. Smethurst’s face and was reflected 
 And then, from a distant corner, there sounded a deprecating, cough, and those nearest Cuthbert Banks saw that he had stopped twisting his right foot round his left ankle and his left foot round his right ankle and was sitting up with a light of almost human intelligence in his eyes.
 
 ===Chinese===
-就在这时，从远处一个角落里，响起一声谦抑的、咳嗽，离卡思伯特·班克斯最近的人们看见：他已不再把右脚绕着左脚踝拧、左脚绕着右脚踝拧，而是坐直了身子，眼里燃着一抹几乎称得上人类智慧的光。
+就在这时，从远处一个角落里，响起一声谦抑的咳嗽，离卡思伯特·班克斯最近的人们看见：他已不再把右脚绕着左脚踝拧、左脚绕着右脚踝拧，而是坐直了身子，眼里燃着一抹几乎称得上人类智慧的光。
 
 ===Original===
 “Er﻿—” said Cuthbert, blushing as every eye in the room seemed to fix itself on him, “I think he means Abe Mitchell and Harry Vardon.”
 
 ===Chinese===
-「呃——」卡思伯特说。满屋的目光似乎一齐钉上了他，他红了脸。「我想他说的是艾伯·米切尔和哈里·瓦尔登。」
+“呃——”卡思伯特说。满屋的目光似乎一齐钉上了他，他红了脸。“我想他说的是艾伯·米切尔和哈里·瓦尔登。”
 
 ===Original===
 “Abe Mitchell and Harry Vardon?” repeated Mrs. Smethurst, blankly. “I never heard of﻿—”
 
 ===Chinese===
-「艾伯·米切尔和哈里·瓦尔登？」斯米瑟斯特太太茫然地复述。「我从没听说过——」
+“艾伯·米切尔和哈里·瓦尔登？”斯米瑟斯特太太茫然地复述。“我从没听说过——”
 
 ===Original===
 “Yais! Yais! Most! Very!” shouted Vladimir Brusiloff, enthusiastically. “Arbmishel and Arreevadon. You know them, yes, what, no, perhaps?”
 
 ===Chinese===
-「是！是！最！非常！」弗拉基米尔·布鲁西洛夫兴高采烈地喊道。「阿布米谢尔和阿雷瓦东。你认识他们，是，什么，不，也许？」
+“是！是！最！非常！”弗拉基米尔·布鲁西洛夫兴高采烈地喊道。“阿布米谢尔和阿雷瓦东。你认识他们，是，什么，不，也许？”
 
 ===Original===
 “I’ve played with Abe Mitchell often, and I was partnered with Harry Vardon in last year’s Open.”
 
 ===Chinese===
-「我常和艾伯·米切尔同场打球，去年的英国公开赛我还和哈里·瓦尔登搭档过。」
+“我常和艾伯·米切尔同场打球，去年的英国公开赛我还和哈里·瓦尔登搭档过。”
 
 ===Original===
 The great Russian uttered a cry that shook the chandelier.
@@ -738,13 +735,13 @@ The great Russian uttered a cry that shook the chandelier.
 “You play in ze Open? Why,” he demanded reproachfully of Mrs. Smethurst, “was I not been introducted to this young man who play in opens?”
 
 ===Chinese===
-「你打英国公开赛（ze Open）？为什么，」他责难地质问斯米瑟斯特太太，「没人把我引见给这位打公开赛的年轻人？」
+“你打英国公开赛（ze Open）？为什么，”他责难地质问斯米瑟斯特太太，“没人把我引见给这位打公开赛的年轻人？”
 
 ===Original===
 “Well, really,” faltered Mrs. Smethurst. “Well, the fact is, Mr. Brusiloff﻿—”
 
 ===Chinese===
-「这个，说真的，」斯米瑟斯特太太结结巴巴。「这个，事情是这样，布鲁西洛夫先生——」
+“这个，说真的，”斯米瑟斯特太太结结巴巴。“这个，事情是这样，布鲁西洛夫先生——”
 
 ===Original===
 She broke off. She was unequal to the task of explaining, without hurting anyone’s feelings, that she had always regarded Cuthbert as a piece of cheese and a blot on the landscape.
@@ -756,13 +753,13 @@ She broke off. She was unequal to the task of explaining, without hurting anyone
 “Introduct me!” thundered the Celebrity.
 
 ===Chinese===
-「把我引见（Introduct）给他！」这位名人雷鸣般喝道。
+“把我引见（Introduct）给他！”这位名人雷鸣般喝道。
 
 ===Original===
 “Why, certainly, certainly, of course. This is Mr.﻿—.”
 
 ===Chinese===
-「哎呀，当然，当然，一定的。这位是——先生。」
+“哎呀，当然，当然，一定的。这位是——先生。”
 
 ===Original===
 She looked appealingly at Cuthbert.
@@ -774,31 +771,31 @@ She looked appealingly at Cuthbert.
 “Banks,” prompted Cuthbert.
 
 ===Chinese===
-「班克斯。」卡思伯特提点道。
+“班克斯。”卡思伯特提点道。
 
 ===Original===
 “Banks!” cried Vladimir Brusiloff. “Not Cootaboot Banks?”
 
 ===Chinese===
-「班克斯！」弗拉基米尔·布鲁西洛夫喊道。「莫不是库塔布特（Cootaboot）·班克斯？」
+“班克斯！”弗拉基米尔·布鲁西洛夫喊道。“莫不是库塔布特（Cootaboot）·班克斯？”
 
 ===Original===
 “*Is* your name Cootaboot?” asked Mrs. Smethurst, faintly.
 
 ===Chinese===
-「您的名字*是*叫库塔布特吗？」斯米瑟斯特太太有气无力地问。
+“您的名字*是*叫库塔布特吗？”斯米瑟斯特太太有气无力地问。
 
 ===Original===
 “Well, it’s Cuthbert.”
 
 ===Chinese===
-「呃，是卡思伯特。」
+“呃，是卡思伯特。”
 
 ===Original===
 “Yais! Yais! Cootaboot!” There was a rush and swirl, as the effervescent Muscovite burst his way through the throng and rushed to where Cuthbert sat. He stood for a moment eyeing him excitedly, then, stooping swiftly, kissed him on both cheeks before Cuthbert could get his guard up. “My dear young man, I saw you win ze French Open. Great! Great! Grand! Superb! Hot stuff, and you can say I said so! Will you permit one who is but eighteen at Nijni-Novgorod to salute you once more?”
 
 ===Chinese===
-「是！是！库塔布特！」一阵横冲直撞的旋风——这位欢腾的莫斯科人从人群里杀出一条路，直冲到卡思伯特落座之处。他亢奋地端详了他片刻，随即迅疾俯身，不等卡思伯特架起防守，在他两颊上各亲了一口。「我亲爱的年轻人，我看过你赢法国公开赛（ze French Open）。伟大！伟大！壮丽！绝伦！火辣辣的棒，你只管说是我说的！您可否容许一个在下诺夫哥罗德差点不过十八的人，再向您致敬一回？」
+“是！是！库塔布特！”一阵横冲直撞的旋风——这位欢腾的莫斯科人从人群里杀出一条路，直冲到卡思伯特落座之处。他亢奋地端详了他片刻，随即迅疾俯身，不等卡思伯特架起防守，在他两颊上各亲了一口。“我亲爱的年轻人，我看过你赢法国公开赛（ze French Open）。伟大！伟大！壮丽！绝伦！火辣辣的棒，你只管说是我说的！您可否容许一个在下诺夫哥罗德差点不过十八的人，再向您致敬一回？”
 
 ===Original===
 And he kissed Cuthbert again. Then, brushing aside one or two intellectuals who were in the way, he dragged up a chair and sat down.
@@ -810,25 +807,25 @@ And he kissed Cuthbert again. Then, brushing aside one or two intellectuals who 
 “You are a great man!” he said.
 
 ===Chinese===
-「您是位伟人！」他说。
+“您是位伟人！”他说。
 
 ===Original===
 “Oh, no,” said Cuthbert modestly.
 
 ===Chinese===
-「哦，不敢。」卡思伯特谦逊地说。
+“哦，不敢。”卡思伯特谦逊地说。
 
 ===Original===
 “Yais! Great. Most! Very! The way you lay your approach-putts dead from anywhere!”
 
 ===Chinese===
-「是！伟大。最！非常！您从随便什么地方，都能把长推（approach-putt）停死在洞边的这一手！」
+“是！伟大。最！非常！您从随便什么地方，都能把长推（approach-putt）停死在洞边的这一手！”
 
 ===Original===
 “Oh, I don’t know.”
 
 ===Chinese===
-「哦，哪里。」
+“哦，哪里。”
 
 ===Original===
 Mr. Brusiloff drew his chair closer.
@@ -840,7 +837,7 @@ Mr. Brusiloff drew his chair closer.
 “Let me tell you one vairy funny story about putting. It was one day I play at Nijni-Novgorod with the pro against Lenin and Trotsky, and Trotsky had a two-inch putt for the hole. But, just as he addresses the ball, someone in the crowd he tries to assassinate Lenin with a rewolwer﻿—you know that is our great national sport, trying to assassinate Lenin with rewolwers﻿—and the bang puts Trotsky off his stroke and he goes five yards past the hole, and then Lenin, who is rather shaken, you understand, he misses again himself, and we win the hole and match and I clean up three hundred and ninety-six thousand roubles, or fifteen shillings in your money. Some gameovitch! And now let me tell you one other vairy funny story﻿—”
 
 ===Chinese===
-「让我给您讲一个关于推杆的、非常好笑的故事。有一天，我在下诺夫哥罗德同职业球员配对，对阵列宁和托洛茨基，托洛茨基有一记两英寸的推杆进洞。可正当他瞄球，人群里有人要用左轮枪（rewolwer）暗杀列宁——您知道，用左轮枪暗杀列宁，是我们伟大的全民运动——枪声一响，托洛茨基失了准头，球冲过洞口五码；接着列宁呢，他有点受惊，您理解，自己也打丢了；于是我们赢了那一洞和整场比赛，我净赚三十九万六千卢布，折成你们的钱，十五先令。多妙的球局维奇（Some gameovitch）！现在让我再给您讲另一个非常好笑的故事——」
+“让我给您讲一个关于推杆的、非常好笑的故事。有一天，我在下诺夫哥罗德同职业球员配对，对阵列宁和托洛茨基，托洛茨基有一记两英寸的推杆进洞。可正当他瞄球，人群里有人要用左轮枪（rewolwer）暗杀列宁——您知道，用左轮枪暗杀列宁，是我们伟大的全民运动——枪声一响，托洛茨基失了准头，球冲过洞口五码；接着列宁呢，他有点受惊，您理解，自己也打丢了；于是我们赢了那一洞和整场比赛，我净赚三十九万六千卢布，折成你们的钱，十五先令。多妙的球局维奇（Some gameovitch）！现在让我再给您讲另一个非常好笑的故事——”
 
 ===Original===
 Desultory conversation had begun in murmurs over the rest of the room, as the Wood Hills intellectuals politely endeavoured to conceal the fact that they realized that they were about as much out of it at this reunion of twin souls as cats at a dog-show. From time to time they started as Vladimir Brusiloff’s laugh boomed out. Perhaps it was a consolation to them to know that he was enjoying himself.
@@ -864,19 +861,19 @@ Half an hour later Vladimir and Cuthbert Banks rose.
 “Goot-a-bye, Mrs. Smet-thirst,” said the Celebrity. “Zank you for a most charming visit. My friend Cootaboot and me we go now to shoot a few holes. You will lend me clobs, friend Cootaboot?”
 
 ===Chinese===
-「古特-阿-拜（Goot-a-bye），斯米特-瑟斯特太太（Mrs. Smet-thirst）。」这位名人说。「多谢您（Zank you）这一场最迷人的款待。我的朋友库塔布特和我，现在要去打几个洞。你肯借我克洛布斯（clobs）吗，朋友库塔布特？」
+“古特-阿-拜（Goot-a-bye），斯米特-瑟斯特太太（Mrs. Smet-thirst）。”这位名人说。“多谢您（Zank you）这一场最迷人的款待。我的朋友库塔布特和我，现在要去打几个洞。你肯借我克洛布斯（clobs）吗，朋友库塔布特？”
 
 ===Original===
 “Any you want.”
 
 ===Chinese===
-「要哪根都行。」
+“要哪根都行。”
 
 ===Original===
 “The niblicksky is what I use most. Goot-a-bye, Mrs. Smet-thirst.”
 
 ===Chinese===
-「尼布利克斯基（niblicksky）是我用得最多的。古特-阿-拜，斯米特-瑟斯特太太。」
+“尼布利克斯基（niblicksky）是我用得最多的。古特-阿-拜，斯米特-瑟斯特太太。”
 
 ===Original===
 They were moving to the door, when Cuthbert felt a light touch on his arm. Adeline was looking up at him tenderly.
@@ -888,7 +885,7 @@ They were moving to the door, when Cuthbert felt a light touch on his arm. Adeli
 “May I come, too, and walk round with you?”
 
 ===Chinese===
-「我也可以一起去，陪你们走这一圈吗？」
+“我也可以一起去，陪你们走这一圈吗？”
 
 ===Original===
 Cuthbert’s bosom heaved.
@@ -900,7 +897,7 @@ Cuthbert’s bosom heaved.
 “Oh,” he said, with a tremor in his voice, “that you would walk round with me for life!”
 
 ===Chinese===
-「哦，」他说，嗓音里带着颤动，「但愿你能与我同行，走完人生这一整圈！」
+“哦，”他说，嗓音里带着颤动，“但愿你能与我同行，走完人生这一整圈！”
 
 ===Original===
 Her eyes met his.
@@ -912,18 +909,12 @@ Her eyes met his.
 “Perhaps,” she whispered, softly, “it could be arranged.”
 
 ===Chinese===
-「也许，」她柔声低语，「可以安排。」
-
----
-
+“也许，”她柔声低语，“可以安排。”
 ===Original===
 “And so,” (concluded the Oldest Member), “you see that golf can be of the greatest practical assistance to a man in Life’s struggle. Raymond Parsloe Devine, who was no player, had to move out of the neighbourhood immediately, and is now, I believe, writing scenarios out in California for the Flicker Film Company. Adeline is married to Cuthbert, and it was only his earnest pleading which prevented her from having their eldest son christened Abe Mitchell Ribbed-Faced Mashie Banks, for she is now as keen a devotee of the great game as her husband. Those who know them say that theirs is a union so devoted, so﻿—”
 
 ===Chinese===
-「于是，」（老会员作结道），「您瞧，高尔夫能在人生的奋斗中，给人帮上多大的实际忙。雷蒙德·帕斯洛·迪瓦恩既然不会打球，只好立刻搬出了这个社区；如今，我相信他正在加利福尼亚为弗利克电影公司（Flicker Film Company）写电影剧本。阿德琳嫁给了卡思伯特，全凭他苦口婆心的恳求，才拦住了她给他们的长子施洗，命名『艾伯·米切尔·棱面马希铁杆·班克斯』（Abe Mitchell Ribbed-Faced Mashie Banks）——因为她如今已是和她丈夫一样热忱的这项伟大赛事的信徒。认识他们的人都说，他们的结合是何等恩爱，何等——」
-
----
-
+“于是，”（老会员作结道），“您瞧，高尔夫能在人生的奋斗中，给人帮上多大的实际忙。雷蒙德·帕斯洛·迪瓦恩既然不会打球，只好立刻搬出了这个社区；如今，我相信他正在加利福尼亚为弗利克电影公司（Flicker Film Company）写电影剧本。阿德琳嫁给了卡思伯特，全凭他苦口婆心的恳求，才拦住了她给他们的长子施洗，命名‘艾伯·米切尔·棱面马希铁杆·班克斯’（Abe Mitchell Ribbed-Faced Mashie Banks）——因为她如今已是和她丈夫一样热忱的这项伟大赛事的信徒。认识他们的人都说，他们的结合是何等恩爱，何等——”
 ===Original===
 The Sage broke off abruptly, for the young man had rushed to the door and out into the passage. Through the open door he could hear him crying passionately to the waiter to bring back his clubs.
 

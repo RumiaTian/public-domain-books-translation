@@ -20,7 +20,7 @@ Still anxious for water, he proceeded as straight ahead as he could, and shortly
 ===Chinese===
 然而再看一眼便知，那不过是一具骷髅的印痕，真正的骸骨早已化为乌有。肋骨、头颅和四肢，用白色线条勾画在黑地上，仿佛出自一大截粉笔之手。近旁他又见到三四具，纠缠叠压，仿佛这些不幸的人倒下时身子彼此交压，便在那姿势里朽烂净尽，只留下轮廓。散落各处的杂样物件中间，费利克斯拾起一件闪亮的东西：那是一只镶着单颗大钻石的手镯，还有一小方蓝瓷砖，上面绘着一头古怪的纹章兽。这些显然属于那一行丧命者中的这一个或那一个。
 初见固然吃惊，说来奇怪，费利克斯却几乎不觉得恐怖；他全然没有想到，自己也正处在那些人昔日的险境之中。他吸入了泥土中冒出的、也就是黄色雾气里所含的气体，已受了麻醉，行动宛如鸦片支配之下，人却全然醒着，还能举止合乎理性。他的感官钝木了，不再把往常那样鲜明的印象传给心智；他看东西，恍如隔得很远。无意间回头，他发现自己的脚印，凡目力所及，都闪着磷光，像黑暗中「火绒木」的那种微光。近处的脚印并不发亮；要过那么几分钟，这景象才显现出来。他的行迹在身后一路可辨，直到被雾气掩没。入夜渐深，雾气越来越亮，看上去竟有些像极光。
-他仍渴念着水，便尽直往前走，不多时便觉察出一团说不清形貌的云，在他两侧与他齐步并行。他转身去看哪一侧的云，被看的那一侧便消失了。它凝聚得不够，正眼直视反而看不见，可他用眼角余光却能觉出它在。无形无状而含着威胁，这团幽暗浊重的空气在他身侧浮游，宛如梦中一头轮廓模糊的怪物。有时他恍惚觉得在云的褶皱间看见一条手臂或一条腿肢，或是半成的一张脸；目光一及，它便消散。这两团雾气一左一右随行，伴了他一路骇人的旅伴。
+他仍渴念着水，便尽直往前走，不多时便觉察出一团说不清形貌的云，在他两侧与他齐步并行。他转身去看哪一侧的云，被看的那一侧便消失了。它凝聚得不够，正眼直视反而看不见，可他用眼角余光却能觉出它在。无形无状而含着威胁，这团幽暗浊重的空气在他身侧浮游，宛如梦中一头轮廓模糊的怪物。有时他恍惚觉得在云的褶皱间看见一条手臂或一条腿肢，或是半成的一张脸；目光一及，它便消散。这两团雾气一左一右随行，成了他一路骇人的旅伴。
 
 ===Original===
 His brain became unsteady, and flickering things moved about him; yet, though alarmed, he was not afraid; his senses were not acute enough for fear. The heat increased; his hands were intolerably hot as if he had been in a fever, he panted; but did not perspire. A dry heat like an oven burned his blood in his veins. His head felt enlarged, and his eyes seemed alight; he could see these two globes of phosphoric light under his brows. They seemed to stand out so that he could see them. He thought his path straight, it was really curved; nor did he know that he staggered as he walked.

@@ -108,8 +108,6 @@ Anthony went next to the philosopher, Gabriel Mindel.
 
 “我们还没发现任何接触的途径，但不妨存想其可能。这里面没有悖论。人可以理性地思考非理性。”
 
----
-
 ===Original===
 Anthony went next to see the priest.
 
@@ -206,7 +204,7 @@ Anthony went to see a psychologist.
 ===Chinese===
 安东尼去见一位心理学家。
 
-“舍尔姆医生，您认识多少人？”
+“舍尔姆医生（Dr. Shirm），您认识多少人？”
 
 “我本可以没好气地说，我想认识多少就认识多少；可那不是实话。我还挺喜欢人的——干我们这行的，这可少见。你到底想知道什么？”
 
@@ -223,8 +221,6 @@ Anthony went to see a psychologist.
 “一份是唬人，两份是不得已；没有它们，解说的字母表里字母根本不够使。给概念起名跟给孩子起名一样难，我们绞尽脑汁的样子，活像刚做母亲的。两个孩子或两个概念共用一个名字，总归不像话。”
 
 “谢谢您。我拿不准这是不是妄想，何况它也不伴着欣快症。”
-
----
 
 ===Original===
 Anthony had a reason for questioning the four men since (as a new thing that had come to him) he knew everybody. He knew everyone in Salt Lake City, where he had never been. He knew everybody in Jebel Shah where the town is a little amphitheater around the harbor, and in Batangas and Weihai. He knew the loungers around the end of the Galata bridge in Istambul, and the porters in Kuala Lumpur. He knew the tobacco traders in Plovdiv, and the cork-cutters of Portugal. He knew the dock workers in Djibouti, and the glove-makers in Prague. He knew the vegetable farmers around El Centro, and the muskrat trappers of Barrataria Bay. He knew the three billion people of the world by name and face, and with a fair degree of intimacy.
@@ -249,8 +245,6 @@ The children in the streets hooted at him. Anthony had always had a healthy hatr
 “这事儿躲不开。我认识世上每一个人。这不可能，可它就是这样。可图的是什么呢？这么些人里头，能借我一块钱的凑不满一小把，真正的朋友一个也没有。这本事是突然来的还是慢慢来的，我说不清，只是我突然明白了过来。我父亲在威奇托收破烂，我受的教育东一榔头西一棒子。我不合群、内向、不中用、不快活，肾还虚。这样的本事，怎么会落到我这么个人头上？”
 
 街上的孩子们冲他起哄。安东尼素来对小孩和狗怀着一腔健康的仇恨——它们是专欺倒霉人和不合群者的孪生祸害。两类都成群结队，两类都恃众逞凶。而且哪一类要是瞧出你一个破绽，就再不肯放过。他父亲收过破烂，这可不是起哄的理由。可孩子们又是打哪儿知道的？莫非他们也得了几分近来落到他身上的本事？
-
----
 
 ===Original===
 But he had strolled about the town for too long. He should have been at work at the filter center. Often they were impatient with him when he wandered off from his work, and Colonel Peter Cooper was waiting for him when he came in now.
@@ -342,8 +336,6 @@ So he lived with it a while, the rest of the day and the night. He should have f
 
 于是他又跟它处了一阵：那个下午余下的时光，加上一夜。他本该松快些才是。下午来了个人，把他的肾修好了；可他的紧张和忧惧没人来修。第二天早上他走在街上，孩子们又冲他起哄，他愈发心惊肉跳。那个可恨的诨名！可他们怎么会知道，他父亲在远方一座城里收过旧金属？
 
----
-
 ===Original===
 He had to confide in someone.
 
@@ -378,9 +370,9 @@ It was no good trying to tell things to Wellington. Wellington never listened. A
 
 “长官，有的。”于是他一股脑儿脱口而出。“我认识每一个人！我认识世上每一个人。几十亿人我全认识，每一个。这把我愁坏了。”
 
-“是，是，安东尼。可你告诉我，你注意到什么‘不对劲’的没有？注意到了就有义务告诉我。”
+“是，是，安东尼。可你告诉我，你注意到什么*不对劲*的没有？注意到了就有义务告诉我。”
 
-“可我刚说了呀！不知怎么的我认识世上每一个人。我认识德兰士瓦的人，我认识危地马拉的人。我认识‘每一个人’。”
+“可我刚说了呀！不知怎么的我认识世上每一个人。我认识德兰士瓦的人，我认识危地马拉的人。我认识*每一个人*。”
 
 “是，安东尼，这我们知道。这也许得适应一阵子。可我说的不是这个。除开这件在你看来离谱的事，你可还注意到什么不寻常的、什么格格不入的、有一丁点儿不对的东西？”
 
@@ -416,11 +408,9 @@ He wandered disconsolately about the city. “I know the people in Omaha and tho
 
 “可我非想不可。全世界的人都在我脑子里，我却还是想不出个所以然。这本事本该落到配用它的人手里。”
 
-他进了假镍币酒吧，可当班的认出他是过滤中心的受限人，不肯招待他。
+他进了假镍币酒吧（Plugged Nickel Bar），可当班的认出他是过滤中心的受限人，不肯招待他。
 
 他怏怏地在城里游荡。“我认识奥马哈的人，也认识鄂木斯克的人。地球上的城镇名字真叫古怪！我认识世上每一个人，谁生了谁死了我都知道。库珀上校竟不觉得这有什么不寻常。可偏又叫我留心不寻常的东西。问题来了：真遇上件邪门事，我认得出来吗？”
-
----
 
 ===Original===
 And then it was that something just a little bit unusual did happen, something not quite right. A small thing. But the colonel had told him to report anything about anything, no matter how insignificant, that struck him as a little queer.
@@ -501,8 +491,6 @@ Colonel Peter Cooper was waiting for him.
 “你真的不知道？唉，我们没工夫治你那股倔劲儿。快点，你到底想知道什么？”
 
 “我必须知道受限人是什么。我必须知道孩子们为什么冲我喊‘锡人托尼’。他们怎么会知道我父亲是收破烂的？”
-
----
 
 ===Original===
 “You had no father. We give to each of you a sufficient store of memories and a background of a distant town. That happened to be yours, but there is no connection here. The children call you Tony the Tin Man because (like all really cruel creatures) they have an instinct for the truth that can hurt; and they will never forget it.”
@@ -595,8 +583,6 @@ They were walking now back to the office work area, and Anthony had a sad feelin
 这会儿他们正往办公区走回去，把脑子留在身后，安东尼心里一阵难过。
 
 “这里是过滤中心，你的用途就是充当某种意义上的过滤器。每个人都有围绕他的一圈淡淡的辉光。那是他的特征之一，是他人格与用途的一部分。它可以被探测到——用电，用磁，特殊条件下甚至用眼睛。我们方才看的那个累加器（你的脑子）就是为保持与全世界辉光的接触而设计的，并对它们全体维持一套滚动更新的完整数据。它为三十多亿位对象中的每一位都配置了多重回路。不过，为辅助它运转，还需要给它指派若干人工意识。你便是其中之一。”
-
----
 
 ===Original===
 The dogs and the children had found a new victim in the streets below. Anthony’s heart went out to him.

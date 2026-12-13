@@ -13,9 +13,6 @@ He sipped his hot Scotch.
 「啧啧！」穆勒先生责备道。「你可不能让这种东西搅得你如此失态。记住，要紧的不是女演员的照片，而是我们面对它们时拿出的勇气。」
 
 他啜了一口他的热苏格兰威士忌。
-
----
-
 ===Original===
 I wonder if you have ever reflected (he said gravely) what life must be like for the men whose trade it is to make these pictures? Statistics show that the two classes of the community which least often marry are milkmen and fashionable photographers—milkmen because they see women too early in the morning, and fashionable photographers because their days are spent in an atmosphere of feminine loveliness so monotonous that they become surfeited and morose. I know of none of the world’s workers whom I pity more sincerely than the fashionable photographer; and yet—by one of those strokes of irony which make the thoughtful man waver between sardonic laughter and sympathetic tears—it is the ambition of every youngster who enters the profession some day to become one.
 
@@ -73,9 +70,6 @@ Of course, after that there was nothing to it. The jury decided in Clarence’s 
 
 ===Chinese===
 当然，此后便再无悬念。陪审团连合议室都没有进，当场裁定克拉伦斯胜诉；在外面等候裁决的人群把他扛上肩头，一路抬到他家，直到他发表了一篇演说、唱罢一曲《摄影师永远、永远、永远不做奴隶》（仿《统治吧，不列颠尼亚》「不列颠人永不为奴」句式），方才肯散去。次日清晨，英格兰的每一家报纸都登出社论，称赞他勇敢地确立了「臣民自由」这一基本原则——其确立之彻底，自《大宪章》时代以来还不曾有过。
-
----
-
 ===Original===
 The effect of this publicity on Clarence’s fortunes was naturally stupendous. He had become in a flash the best-known photographer in the United Kingdom, and was now in a position to realize that vision which he had of taking the pictures of none but the beaming and the beautiful. Every day the loveliest ornaments of Society and the Stage flocked to his studio; and it was with the utmost astonishment, therefore, that, calling upon him one morning on my return to England after an absence of two years in the East, I learned that Fame and Wealth had not brought him happiness.
 
@@ -159,9 +153,6 @@ I saw him off in a cab. The last view I had of him was of his pale, drawn profil
 
 ===Chinese===
 我送他上了出租车。我见到的最后一眼，是他那苍白紧绷的侧影。我当时想，他活像一个被押上囚车、载往厄运的法国大革命贵族。他哪里猜得到，世上独一无二的姑娘，正在拐角处等着他。
-
----
-
 ===Original===
 No, you are wrong. Lady Monica did not turn out to be the only girl in the world. If what I said caused you to expect that, I misled you. Lady Monica proved to be all his fancy had pictured her. In fact even more. Not only was her smile coy yet roguish, but she had a sort of coquettish droop of the left eyelid of which no one had warned him. And, in addition to her two dogs, which she was portrayed in the act of feeding with two lumps of sugar, she possessed a totally unforeseen pet monkey, of which he was compelled to take no fewer than eleven studies.
 
@@ -383,9 +374,6 @@ The sentence was never completed. A soft wet pad was pressed over his nostrils: 
 「说起我的童年——」克拉伦斯开了腔。
 
 这句话永远没能说完。一块柔软的湿布捂上了他的鼻孔：空气里弥漫开氯仿那股甜腻刺鼻的气味：克拉伦斯便人事不省了。
-
----
-
 ===Original===
 When he came to, he was no longer in the car. He found himself lying on a bed in a room in a strange house. It was a medium-sized room with scarlet wallpaper, simply furnished with a wash-hand stand, a chest of drawers, two cane-bottomed chairs, and a “God Bless Our Home” motto framed in oak. He was conscious of a severe headache, and was about to rise and make for the water-bottle on the washstand when, to his consternation, he discovered that his arms and legs were shackled with stout cord.
 
@@ -533,9 +521,6 @@ The Mayor shook his head.
 「现在就用。」克拉伦斯说——他的胃口素来健旺，经过这番磨难，似乎更被磨砺得锋利了。
 
 「就定九点吧。」市长建议道。「梅多斯（Meadows），再留一片那种面包。想必穆勒先生还乐意再来一杯这种上好的清水。」
-
----
-
 ===Original===
 For perhaps half an hour after his host had left him, Clarence’s mind was obsessed to the exclusion of all other thoughts by a vision of the dinner he would have liked to be enjoying. All we Mulliners have been good trenchermen, and to put a bit of bread into it after it had been unoccupied for a whole day was to offer to Clarence’s stomach an insult which it resented with an indescribable bitterness. Clarence’s only emotion for some considerable time, then, was that of hunger. His thoughts centred themselves on food. And it was to this fact, oddly enough, that he owed his release.
 
@@ -887,9 +872,6 @@ Tears had begun to trickle down the Mayor’s cheeks.
 泪水已顺着市长的两颊淌了下来。
 
 「好孩子！」他哽咽着说。「好孩子！」
-
----
-
 ===Original===
 And so happiness came to Clarence Mulliner at last. He never became President of the Bulb-Squeezers, for he retired from business the next day, declaring that the hand that had snapped the shutter when taking the photograph of his dear wife should never snap it again for sordid profit. The wedding, which took place some six weeks later, was attended by almost everybody of any note in Society or on the Stage; and was the first occasion on which a bride and bridegroom had ever walked out of church beneath an arch of crossed tripods.
 

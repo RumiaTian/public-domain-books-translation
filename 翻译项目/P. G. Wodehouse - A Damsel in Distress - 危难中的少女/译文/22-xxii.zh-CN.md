@@ -19,7 +19,8 @@ The day was a week after Lord Marshmoreton’s visit to London, the hour six o�
 “Well, you ain’t any better off than me, with all your ’ighway robbery!”
 
 ===Chinese===
-“像头喷气的海豚似的，你喘得可欢了，这点你给我记住。”凯格斯把脑袋一摇，训诫道。“好哇，你那位雷吉·宾跟人私奔了，是吧！这一回总该教你学乖：往后再赌钱、往斯威普斯泰克里头砸注子，得多留几个心眼。你这般年纪的毛孩子，竟有这么大的胆子往前硬凑，像话吗！”
+
+“像头喷气的海豚似的喘，那你可不行，这点你给我记住。”凯格斯把脑袋一摇，训诫道。“好哇，你那位雷吉·宾跟人私奔了，是吧！这一回总该教你学乖：往后再赌钱、往斯威普斯泰克里头砸注子，得多留几个心眼。你这般年纪的毛孩子，竟有这么大的胆子往前硬凑，像话吗！”
 “别叫他‘我的雷吉·宾’！我又没抽着他！”
 “这些账不必再翻腾了，小伙子。公换的提议一提出来，你是自愿的、毫无成见地收下了他；所以照实际效用说，他就是你那位雷吉·宾了。我盼着你打算给他送件结婚礼物哪。”
 “哼，你也没比我强到哪儿去，使的还不是你那套拦路抢劫！”
@@ -67,8 +68,9 @@ A bland smile irradiated the butler’s moon-like face.
 Albert recoiled. He had had enough of speculation where the butler was concerned. Where that schemer was allowed to get within reach of it, hard cash melted away.
 
 ===Chinese===
+
 “倘若你暗指（alloodin’）的是贝文先生，小倒霉蛋阿尔伯特，那我告诉你：要不了多久，他就会成为城堡里正正经经、持帖受邀的客人啦！”
-“机会可大着呢！”
+“门儿都没有！”
 “再来五先令，一赔一，你敢不敢押？”
 阿尔伯特连连后缩。凡同这位管家沾边儿的投机买卖，他已经领教够了。凡是让那位密谋家伸手够得着的地方，现钱都要化成水。
 
@@ -78,11 +80,10 @@ Albert recoiled. He had had enough of speculation where the butler was concerned
 “Oh, go and eat cake!” said Albert bitterly. But he said it to his immortal soul, not aloud. The lad’s spirit was broken.
 
 ===Chinese===
+
 “那你打算怎么办？”
 “我打算怎么办，不用你操心。我有我的法子。我只有一句话奉告：明天也好，后天也好，贝文先生就要坐在咱们的大饭厅里，两只脚伸在咱们的桌子底下；等我问他要霍克酒（hock）还是雪利酒的时候，他就好按他个人的口味偏好作答了。桌布上的面包屑，给我仔细刷干净，小倒霉蛋阿尔伯特——别蹭着脚走——拿鼻子轻轻出气——干完了，随手把门带上！”
 “哦，去吃你的蛋糕去吧！”阿尔伯特狠狠地说。可这话他只说给自己不朽的灵魂听，没有出声。这孩子的气性，已经给彻底压垮了。
-
----
 
 ===Original===
 Keggs, the processes of digestion completed, presented himself before Lord Belpher in the billiard-room. Percy was alone. The house-party, so numerous on the night of the ball and on his birthday, had melted down now to reasonable proportions. The second and third cousins had retired, flushed and gratified, to obscure dens from which they had emerged, and the castle housed only the more prominent members of the family, always harder to dislodge than the small fry. The Bishop still remained, and the Colonel. Besides these, there were perhaps half a dozen more of the closer relations: to Lord Belpher’s way of thinking, half a dozen too many. He was not fond of his family.
@@ -173,7 +174,8 @@ Lord Belpher reflected. Recent events had brought home to him the magnitude of t
 “﻿—I’m not sure you aren’t right, Keggs.”
 
 ===Chinese===
-“那么您认为——？”
+
+“那么你认为——？”
 “除了最恭敬的忠告，在下不敢妄言别的，勋爵大人；可眼下这一桩，在下最坚决地主张照方抓药。”
 贝尔弗勋爵沉吟起来。近来的种种事情，叫他痛切地掂出了自己揽下的这副担子的分量——自封为妹妹行踪的监视人，是他自己讨来的差事。副牧师和乡村铁匠的那档子事，把他的身体和心灵都震了个透。他的两只脚至今还疼着，自信心也消退了大半。一想到这场侦查要没完没了地继续下去，他心里就不是滋味。采纳人家送上门来的这条计策，该有多么省事，多么有效。
 “——我不敢说你不对，凯格斯。”
@@ -184,11 +186,10 @@ Lord Belpher reflected. Recent events had brought home to him the magnitude of t
 “Very good, your lordship. I am glad to have been of service.”
 
 ===Chinese===
+
 “谢谢勋爵大人。在下深信如此。”
 “我今晚就去同父亲谈。”
 “遵命，勋爵大人。能效点儿劳，在下很高兴。”
-
----
 
 ===Original===
 “Young blighted Albert,” said Keggs crisply, shortly after breakfast on the following morning, “you’re to take this note to Mr. Bevan at the cottage down by Platt’s farm, and you’re to deliver it without playing any of your monkey-tricks, and you’re to wait for an answer, and you’re to bring that answer back to me, too, and to Lord Marshmoreton. And I may tell you, to save you the trouble of opening it with steam from the kitchen kettle, that I ’ave already done so. It’s an invitation to dine with us tonight. So now you know. Look slippy!”

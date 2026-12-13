@@ -74,7 +74,7 @@ In view of the existing circumstances, I suppose it was natural that I should fe
 
 照眼下这些情形，我想我立刻警觉起来也是自然的。奥尔玛疲乏地去睡了之后，我把病历台和台子四周彻底搜了一遍。
 
-“您这到底是干什么呀？”梅达走过来问，恰逢我把病历单统统从架子里抽了出来，正伸手指到那掏空了的格子里摸索。
+“你这到底是干什么呀？”梅达走过来问，恰逢我把病历单统统从架子里抽了出来，正伸手指到那掏空了的格子里摸索。
 
 ===Original===
 “Looking for the key to the south door,” I replied. “Have you seen it?”
@@ -230,7 +230,7 @@ I tried to call out: “Maida—Maida—” I kept saying and finally realized t
 
 我站在那里，紧紧攥着椅背，舍不得放开这牢靠不动的东西，不敢踏入四下里那片黑暗——此刻那黑暗活起来了，满是凶兆和难以言说的威胁。是有什么在动吗？我听见鬼鬼祟祟的脚步声了吗？还是我自己心跳的怦怦声？
 
-我竭力挪动，强逼着自己那被恐怖麻痹了的肌肉，走完那段阴森森的黑路，朝着——朝着18号病房（Room 18）而去。
+我竭力挪动，强逼着自己那被恐怖麻痹了的肌肉，走完那段阴森森的黑路，朝着——朝着18号病房而去。
 
 我想喊出声来：“梅达——梅达——”我一迭声地念着，末了才发觉，自己僵硬的嘴唇不过是空空地翕动着那两个字。
 
@@ -244,7 +244,7 @@ It was a revolver shot! The crash reverberated through the halls, echoing and re
 Then gradually the frightful echoes died away. The blackness pressed in upon me, more suffocating than before, and again dead silence reigned.
 
 ===Chinese===
-那下面出了什么事？是18号病房（Room 18）又要索走一条命吗——是——我一脚跨进黑暗，硬生生把死攥着椅子的双手扯开，摸索着墙壁，引自己走过那一道道张着大口的空门。
+那下面出了什么事？是18号病房又要索走一条命吗——是——我一脚跨进黑暗，硬生生把死攥着椅子的双手扯开，摸索着墙壁，引自己走过那一道道张着大口的空门。
 
 我伸出颤抖的双手，正探着寻个牢靠的东西引路，就在那死寂之中，骤然炸开一声石破天惊的巨响。
 
@@ -262,7 +262,7 @@ Along the way I collided with something, something moving that twisted away from
 “Room 18! What can we—”
 
 ===Chinese===
-有一小会儿我准是惊得麻木了。随后有脚步声奔跑起来，一声喊叫，信号灯咔哒作响却点不亮，我也跑了起来，跌跌撞撞，喘着粗气，一路撞在门上，只想赶到走廊尽头去。赶到18号病房（Room 18）去。
+有一小会儿我准是惊得麻木了。随后有脚步声奔跑起来，一声喊叫，信号灯咔哒作响却点不亮，我也跑了起来，跌跌撞撞，喘着粗气，一路撞在门上，只想赶到走廊尽头去。赶到18号病房去。
 
 半路上我撞上了个东西，一个会动的东西，从我身边一扭闪开，叫出了声。是梅达，听见我的声音，她应了。
 
@@ -280,7 +280,7 @@ Afraid to move, afraid to breathe, my heart clamouring in my throat choking me, 
 What lay there? What was in that room?
 
 ===Chinese===
-“我们得有光。配膳室——那儿有支蜡烛——”我听见她那双脚嗒嗒地轻快远去，便继续往前，贴着冰冷潮湿的墙摸索，一路蹭过一扇扇敞开的门。仿佛过了一世那样久，我才摸到走廊尽头，指头触到南门上那些小小的玻璃格。我猛地向左一转。那片黑暗的虚空之外，便是18号病房（Room 18）。我在门槛上顿了顿，可有什么东西驱着我往前，进了那间屋子。
+“我们得有光。配膳室——那儿有支蜡烛——”我听见她那双脚嗒嗒地轻快远去，便继续往前，贴着冰冷潮湿的墙摸索，一路蹭过一扇扇敞开的门。仿佛过了一世那样久，我才摸到走廊尽头，指头触到南门上那些小小的玻璃格。我猛地向左一转。那片黑暗的虚空之外，便是18号病房。我在门槛上顿了顿，可有什么东西驱着我往前，进了那间屋子。
 
 墙在这儿。电灯按钮在这儿。床头柜也在这儿。我俯下身，顺着床罩粗糙的织纹摸索，又朝前走了几步，一脚踩上一样软得骇人、往下一陷的东西，顿时吓得倒弹回来。
 
@@ -298,7 +298,7 @@ It was Higgins, sprawled there at the foot of the bed. He had been shot!
 Neither of us spoke. Neither of us moved.
 
 ===Chinese===
-随后我迷迷糊糊地意识到梅达来了，门口有一小圈光，一只手端端不稳一盏灯，摇曳的火苗把奇形怪状的影子投在梅达的下巴和嘴上。那上面，她的眼睛睁得又大又黑，映着我满眼的恐怖。
+随后我迷迷糊糊地意识到梅达来了，门口有一小圈光，一只手端不稳一盏灯，摇曳的火苗把奇形怪状的影子投在梅达的下巴和嘴上。那上面，她的眼睛睁得又大又黑，映着我满眼的恐怖。
 
 我看见她的手伸了出来，直指我的脚边。那只手在抖。她的嘴张开，喊出一声无声的惊呼，我这才逼着自己朝下看去。
 
@@ -334,7 +334,7 @@ I saw Maida flinch but she took the lamp, averting her eyes from the floor.
 “Hurry! No, Miss Keate, stay here, please, at the door. If anyone tries to get in, stop him! Scream! I’ll not be far away.”
 
 ===Chinese===
-也不知怎么的，我们就到了走廊里；灯留在了18号病房（Room 18）的桌上。那一小簇火苗的光颤颤巍巍，投下鬼气森森、蠢蠢欲动的影子。
+也不知怎么的，我们就到了走廊里；灯留在了18号病房的桌上。那一小簇火苗的光颤颤巍巍，投下鬼气森森、蠢蠢欲动的影子。
 
 “快，”奥利里说，“把灯拿到地下室去，戴小姐。照明开关被人拔掉了。您知道配电箱在哪儿——”
 
@@ -394,7 +394,7 @@ O’Leary paid no attention to them. I followed him into the general office. He 
 ===Chinese===
 “奥利里！出什么事了？怎么了？”巴尔曼医生在灯光里焦灼地眨着眼，一把掀开被子，从床上跳了起来。
 
-“18号病房（Room 18）里又出了一桩命案。”奥利里说。
+“18号病房里又出了一桩命案。”奥利里说。
 
 “又出——什么！谁？”
 
@@ -412,7 +412,7 @@ There was plenty of work waiting for me in the wing. As if to make bad matters w
 ===Chinese===
 “刚说什么？您说什么？希金斯？死了？”
 
-奥利里三言两语讲明了，这时我们已都在匆匆赶回南翼，巴尔曼医生那身白睡衣打头。我没有随他们再进18号病房（Room 18）。
+奥利里三言两语讲明了，这时我们已都在匆匆赶回南翼，巴尔曼医生那身白睡衣打头。我没有随他们再进18号病房。
 
 这一翼里有的是活儿等着我。更糟的是，全院的护士纷纷挤进南翼走廊，苍白的脸和七嘴八舌的盘问愈发添乱。乱哄哄快要压不住的时候，巴尔曼医生来到走廊上——睡衣赤足，一副怪模样，稀疏的头发乱着，眼里满是忧色。
 
@@ -494,7 +494,7 @@ His inscrutable eyes studying me shrewdly, O’Leary said nothing until I had fi
 
 “希金斯——见过杀死杰克逊那人的脸，”他缓缓复述道，“您是怎么知道的，基特小姐？”
 
-我尽量快地把我同希金斯那场惊人的对话原原本本复述了一遍。然后，较为不情愿地，我告诉了他吉姆·盖恩赛就守在柳树后头，我们说的每一个字他都听得见。我还把厨娘的话也说了。
+我尽量快地把我同希金斯那场惊人的对话原原本本复述了一遍。然后，较为不情愿地，我告诉了他吉姆·盖恩赛就守在柳树后头，我们说的每一个字他都听得见。我还把厨子的话也说了。
 
 奥利里那双莫测的眼睛精明地审视着我，直到我说完，他一言未发。
 
@@ -578,7 +578,7 @@ I went back in my memory, over that brief and baffling conversation, now never t
 
 “想当然是危险的，”奥利里平静地说，“可他确实说过，他看见了三个人？”
 
-“他说他知道那天夜里18号病房（Room 18）里有三个人。”
+“他说他知道那天夜里18号病房里有三个人。”
 
 “还说那个漆黑的午夜，科罗尔·莱瑟尼、海耶克医生、吉姆·盖恩赛，还有——莱瑟尼医生，四个人都在圣安医院里里外外？”
 
@@ -632,7 +632,7 @@ He smiled.
 “Suppose we look now.”
 
 ===Chinese===
-“当然，显而易见，18号病房（Room 18）里的那个人藏匿镭的时候，手头必定有过某种光亮，哪怕只亮一秒钟。希金斯自始至终都知道镭的下落。他对我赌咒发誓，说他一整夜睡得死死的。呃——”奥利里的肩膀微微一耸。
+“当然，显而易见，18号病房里的那个人藏匿镭的时候，手头必定有过某种光亮，哪怕只亮一秒钟。希金斯自始至终都知道镭的下落。他对我赌咒发誓，说他一整夜睡得死死的。呃——”奥利里的肩膀微微一耸。
 
 “希金斯看见了什么，如今永远无从知道了。”我说，心思黯淡。
 
@@ -684,7 +684,7 @@ We stared at the compact arrangement of wires and tiny coils and screws, then me
 
 “没人。就是说，只有——只有梅达。我抱着它回房时，恰在门口撞见她。”
 
-“戴小姐——唔。”又停了停：“您能肯定，这就是原先放在18号病房（Room 18）里的那只扬声器？”
+“戴小姐——唔。”又停了停：“您能肯定，这就是原先放在18号病房里的那只扬声器？”
 
 ===Original===
 “Why, yes. No. That is—” I hastened to explain as he cast a decidedly irritated glance at me—“that is, I mean that this is the speaker that was in Sonny’s room and I just assumed it to be the one that I had left there.”
@@ -706,7 +706,7 @@ We stared at the compact arrangement of wires and tiny coils and screws, then me
 
 “是。有可能。不过我想——”
 
-“您可知道，如今在18号病房（Room 18）里的那只扬声器，已经被人拆开过了，多半就是在夜里？”
+“您可知道，如今在18号病房里的那只扬声器，已经被人拆开过了，多半就是在夜里？”
 
 “什么！”
 
@@ -754,7 +754,7 @@ When he had finished, still without any results that I could see, he went to Mai
 Maida put back a wisp of black hair that had strayed from under her immaculate cap; her blue eyes regarded us steadily from the weary, dark circles about them.
 
 ===Chinese===
-我从没见奥利里流露过什么情绪或兴奋，可那一翼共有十八间病房，我敢说他查遍全翼所有的扬声器，断断用不了十八分钟。一间也没有漏，当然，18号病房（Room 18）里那只已被撬开的不算。
+我从没见奥利里流露过什么情绪或兴奋，可那一翼共有十八间病房，我敢说他查遍全翼所有的扬声器，断断用不了十八分钟。一间也没有漏，当然，18号病房里那只已被撬开的不算。
 
 查完之后，照我看仍是一无所获，他便向梅达走去。
 
@@ -772,7 +772,7 @@ Maida put back a wisp of black hair that had strayed from under her immaculate c
 She went on about her errand.
 
 ===Chinese===
-“我把它放在18号病房（Room 18）的桌上了。”她随即答道，“它不知怎么坏了，我想18号病房多半空着不会有人住。所以我索性把两只扬声器对调了一下。”
+“我把它放在18号病房的桌上了。”她随即答道，“它不知怎么坏了，我想18号病房多半空着不会有人住。所以我索性把两只扬声器对调了一下。”
 
 “谢谢您，戴小姐。您没有——呃——仔细查看过它坏在哪儿吧？”
 
@@ -792,7 +792,7 @@ I murmured something, I don’t know what, and O’Leary met my shocked gaze qui
 “And furthermore,” he said softly, “I found fresh mud stains on the window sill of his room. Really, Miss Keate, this hospital of yours should have been built with its first floor higher from the ground. Entrances and exits are too easy.”
 
 ===Chinese===
-“一桩离奇的案子，”奥利里沉吟道，那双清亮的灰眼睛追着那窈窕的白衣身影远去。“18号病房（Room 18）里的扬声器，到底还是原来那只。问题是，镭可在它里面？若在，是谁取走的？如今又在谁手里？等我们知道了这个答案，也就知道是谁枪杀了可怜的老希金斯。”他走到病历台上方的窗前，一把推到顶，深深吸了一口饱含雾气的空气。他那张专注的年轻的脸、那双出奇清明的灰眼睛，看不出一点彻夜未眠的痕迹。
+“一桩离奇的案子，”奥利里沉吟道，那双清亮的灰眼睛追着那窈窕的白衣身影远去。“18号病房里的扬声器，到底还是原来那只。问题是，镭可在它里面？若在，是谁取走的？如今又在谁手里？等我们知道了这个答案，也就知道是谁枪杀了可怜的老希金斯。”他走到病历台上方的窗前，一把推到顶，深深吸了一口饱含雾气的空气。他那张专注的年轻的脸、那双出奇清明的灰眼睛，看不出一点彻夜未眠的痕迹。
 
 “一桩离奇的案子。”他又心不在焉地重复了一遍。他把目光从窗外滴水的灰蒙蒙的果园收回来，信手摩挲着桌上那只扬声器古铜色的表面。
 

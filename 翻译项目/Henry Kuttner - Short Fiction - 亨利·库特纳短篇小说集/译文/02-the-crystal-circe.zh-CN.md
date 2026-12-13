@@ -20,8 +20,6 @@ Arnsen was looking up into the darkening sky, a queer tensity in his posture. He
 
 阿恩森正仰头望着渐暗的天空，姿态里有一种奇异的紧绷。他猛地转过身，走到我近旁的一张桌子边坐下，从口袋里掏出一个小盒子。盒子啪地打开。他双手拢成杯状挡着，目光探向那藏在掌心里的未知的物件。
 
----
-
 ===Original===
 I picked up my drink and went to Arnsen’s table. All I could see was the back of his sleek, massive head. Then he looked up—
 
@@ -39,8 +37,6 @@ The searing mark of some experience lay there, branded into his furrowed cheeks,
 而阿恩森的脸已被——摧残过。
 
 某种经历的灼痕烙在那里，烙进他沟壑纵横的双颊，烙进他紧抿的嘴唇，烙进他那双栖居着病恙的眼睛。不——这不是我在中西部大学认识的那个史蒂夫·阿恩森。青春已离他而去，希望也一样。
-
----
 
 ===Original===
 “Vail!” he said, smiling crookedly. “Good Lord, of all people! Sit down and have a drink. What are you doing here?”
@@ -60,8 +56,6 @@ His gaze went beyond me, to the dark sky above the landing field. “What happen
 
 他的目光越过我，投向降落场上空的暗夜。“出什么事了？你怎么不问问道格在哪儿？我们从前总是形影不离，不是吗？如今见我一个人——很意外吧——”
 
----
-
 ===Original===
 He lit a cigarette and crushed it out with an impatient gesture. “You know, Vail, I’ve been hoping I’d run into you. This thing that’s been boiling inside of me—I haven’t been able to tell a soul. No one would have believed me. You may. The three of us kicked around together a lot, in the old days.”
 
@@ -80,8 +74,6 @@ I signalled the waiter and got more drinks. Arnsen was silent till we were alone
 
 我招呼侍者又上了几杯酒。阿恩森沉默着，直到我们重新独处。然后他摊开拢着的双手，给我看一只小小的鲨革盒子。盒子啪地弹开。卧在蓝色天鹅绒里的，是一枚水晶，不算大，却比我此生见过的任何宝石都更美。
 
----
-
 ===Original===
 Light drifted from it like the flow of slow water. The dim shining pulsed and waned. In the heart of the jewel was—
 
@@ -90,13 +82,12 @@ I tore my eyes away, staring at Arnsen. “What is it? Where did you get the thi
 He was watching the jewel, sick hopelessness on his face. “No—not on Earth. It came from a little asteroid out there—somewhere.” He waved vaguely toward the sky. “It isn’t charted. I took no reckonings. So I can never go back. Not that I want to, now. Poor Doug!”
 
 ===Chinese===
+
 光从它里面流泻出来，像缓水徐流。那朦胧的光辉脉动着，明灭着。宝石的中心是——
 
 我硬把目光撕开，盯住阿恩森。“这是什么？你从哪儿弄来的这东西？总不是在地球上！”
 
-他凝视着那宝石，脸上带着病态的绝望。“不——不是在地球上。它来自外面的一颗小行星——某个地方。”他朝天空含混地挥了挥手。“海图上没有它。我没记方位。所以我再也回不去了。不过如今我也不想回去了。可怜的道格！”
-
----
+他凝视着那宝石，脸上带着病态的绝望。“不——不是在地球上。它来自外面的一颗小行星——某个地方。”他朝天空含混地挥了挥手。“星图上没有它。我没记方位。所以我再也回不去了。不过如今我也不想回去了。可怜的道格！”
 
 ===Original===
 “He’s dead, isn’t he?” I asked.
@@ -111,8 +102,6 @@ The slow horror of remembrance crept across his face. Out there, in space, somet
 阿恩森怪怪地看着我，一边合上盒子，把它塞回口袋。“死了？难说。等你听完了这个故事再说吧，维尔。关于道格的护身符，关于那些梦，还有水晶喀耳刻（the Crystal Circe）。……”
 
 回忆的恐怖缓缓爬过他的脸。在外面，在太空里，发生过什么。我心想：能在阿恩森身上留下这样的痕迹，那必定骇人至极。
-
----
 
 ===Original===
 He read my thought. “Frightful? Perhaps. It was quite lovely, too. You remember the old days, when I thought of nothing but raising hell.…”

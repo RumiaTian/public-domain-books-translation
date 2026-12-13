@@ -89,12 +89,12 @@ Meanwhile the eight-fifty “flier” was speeding through the beautiful Ohio Va
 The feeling with which he had bidden his guardian goodbye was one not of regret at his own loss, but of pity for her distress. To Elizabeth his mind only turned for a moment to dismiss her with a mild contempt. Something hard that had always been in his nature seemed to have suddenly manifested itself.
 
 ===Chinese===
-“咱们干的也真是这么回事，利夫，只怪咱们自己不知道罢了。咱们埋掉的是咱们认识、咱们养大的弗雷德·布伦特最后的一点影子。往后就算再见着他，他也不是从前那个他了。他心里会装着新朋友，脑袋里会装着新想法。”
+“咱们干的也真是这么回事，埃利法莱特，只怪咱们自己不知道罢了。咱们埋掉的是咱们认识、咱们养大的弗雷德·布伦特最后的一点影子。往后就算再见着他，他也不是从前那个他了。他心里会装着新朋友，脑袋里会装着新想法。”
 “别说这话，海斯特；别说这话。我受不住。他决不会忘了你和我，听你这么讲，我心里疼。”
-“这话在我听来也不痛快，利夫，可我已经学会正视事实了，而这正是千真万确的事实。”
+“这话在我听来也不痛快，埃利法莱特，可我已经学会正视事实了，而这正是千真万确的事实。”
 “唔，兴许这样倒好。这一来咱们俩反倒更亲了，往后的路走到头，彼此更离不开了。咱们到晚晌了，海斯特，天快黑时难免要吹几阵冷风，可我想祂自有最好的安排。”他伸手温柔地握住妻子的手，两人便这样伤感地坐着，却在静默与体恤中渐渐得了安宁，一直坐到日上老高。
 与此同时，那班八点五十的“快车”正飞驰过美丽的俄亥俄河谷，把年轻牧师载离他出生的小镇。一离开朋友们的悲伤视线，他便恢复了平日那副沉静自持，只是心思还常常飞回德克斯特那座小屋，回到那两个对坐的老人身上；倘若他记忆里老头子的身影停留得比老太太更久，这也是情有可原的。他想起在那晦暗的少年岁月里埃利法莱特·霍奇斯于他意味着什么，心头一阵激荡；他半带愧意地向自己承认，他最大的不舍，就是离开这位老人。
-他向监护人道别时的心情，与其说是为自己的损失惋惜，不如说是怜悯她的伤痛。至于伊丽莎白，他只转念一想，便带着淡淡的轻蔑把她打发了。他天性里某种始终存在的东西，仿佛忽然显露了出来。
+他向监护人道别时的心情，与其说是为自己的损失惋惜，不如说是怜悯她的伤痛。至于伊丽莎白，他只转念一想，便带着淡淡的轻蔑把她打发了。他天性里某种一向存在的冷硬，仿佛忽然显露了出来。
 
 ===Original===
 “It is so much better this way,” he said, “for if the awakening had come later we should have been miserable together.” And then his thoughts went forward to the new scenes towards which he was speeding.
@@ -137,7 +137,7 @@ In the evening Brent met some of the other boarders at supper; there were not ma
 “But everybody seems to be in a hurry; and by the time I open my mouth to ask them, they have passed me.”
 
 ===Chinese===
-“不——不用，”他迟疑着说；可他为什么不该要啤酒呢？别人人人都要，连孩子们都要。随即他想到，婶婶海斯特若见他连这问题都要迟疑，不知会作何感想，脸便红了。她准会像受了冒犯似的，“不要”两个字脱口而出。于是他没用啤酒，吃了午饭便躺下午歇。人要是少出门，哪怕短短一趟旅程也叫人疲惫。
+“不——不用，”他迟疑着说；可他为什么不该要啤酒呢？别人人人都要，连孩子们都要。随即他想到，海斯特婶婶若见他连这问题都要迟疑，不知会作何感想，脸便红了。她准会像受了冒犯似的，“不要”两个字脱口而出。于是他没用啤酒，吃了午饭便躺下午歇。人要是少出门，哪怕短短一趟旅程也叫人疲惫。
 晚上吃晚饭时，布伦特遇见了另外几位寄宿客；人数不多，多半是店铺伙计或初级簿记员。一个和气的年轻人同弗雷德攀谈起来，一个晚上下来已相当热络。
 “我猜你明天要去看‘动物园’吧？外地客人一到这儿，头一个奔的多半就是那地方。”
 “我想先把这座城的大概摸一摸，这样到远处去之前，逛起来也更顺当。”

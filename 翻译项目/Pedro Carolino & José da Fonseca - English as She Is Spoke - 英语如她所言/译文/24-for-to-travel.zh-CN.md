@@ -52,7 +52,7 @@
 - Don’t we does pass for a﻿—﻿—?
 
 ===Chinese===
-- 我们不确实经过一处﻿—﻿—吗？
+- 我们不确实经过一处————吗？
 
 ===Original===
 - No, sir, they leave it to left.

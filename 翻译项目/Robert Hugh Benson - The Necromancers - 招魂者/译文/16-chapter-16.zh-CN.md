@@ -46,8 +46,6 @@ But she stood looking on it all for a few moments with an odd emotion. It was fa
 
 可她站在这里，对着这一切看了一会儿，心里涌起一种古怪的情绪。它是那样熟悉、那样家常、那样有居家气——然而又是那样陌生。这一切都笼着一股有所期待的神气。……忽然之间，那些情绪沉淀成了柔情。……唉！可怜的劳里。……
 
----
-
 ===Original===
 “It is all perfectly right,” she said to the old lady.
 
@@ -109,8 +107,6 @@ There, then, the two women sat waiting.
 「坐下吧，我最亲爱的，坐几分钟。从这儿就能听见车轮声。……不，别说话，也别念书。」
 
 于是，这两个女人便坐在那里等着。
-
----
 
 ===Original===
 Outside the twilight was falling, layer on layer, over the spring garden, in a great stillness. The chilly wind of the afternoon had dropped, and there was scarcely a sound to be heard from the living things about the house that once more were renewing their strength. Yet over all, to the Catholic’s mind at least, there lay a shadow of death, from associations with that strange anniversary that was passing, hour by hour.…
@@ -318,7 +314,7 @@ The maid still paused, eyeing her, as if with an unspoken question. There was te
 
 女仆仍站着不动，眼睛瞅着她，像是有一个没说出口的问题。她的眼里也有恐惧。
 
-「劳里先生不大舒服，」玛吉稳稳地说，「请不要把任何事故在心上。还有……还有，苏珊，我想今晚我独自用餐。就端一个托盘到这儿来就行。要是劳里先生问起什么，只说我得照看巴克斯特太太。还有。……苏珊——」
+「劳里先生不大舒服，」玛吉稳稳地说，「请不要把任何事放在心上。还有……还有，苏珊，我想今晚我独自用餐。就端一个托盘到这儿来就行。要是劳里先生问起什么，只说我得照看巴克斯特太太。还有。……苏珊——」
 
 「是，小姐。」
 
@@ -454,7 +450,7 @@ The old man was silent a moment.
 
 （老人话里那些点点滴滴的暗示，她大致都听懂了——无论如何，够她照着行事了。）
 
-「还有，你必须把你对他*本人*的同情，保持到最高的程度。你必须记住，他就在那里的某处，在底层，被锁链锁着；而且，他多半也在挣扎，也需要你。眼下还不是附身：他仍有部分的意识。……他认得你么？」
+「还有，你必须把你对他*本人*的同情，保持到最高的程度。你必须记住，他就在那里的某处，在底层，被锁链锁着；而且，他多半也在挣扎，也需要你。眼下还不是附体：他仍有部分的意识。……他认得你么？」
 
 「认得；他只是刚刚能认出我。我想他是困惑的。」
 
@@ -718,7 +714,7 @@ Nearly a couple of hours later the landlord himself came to the door to give the
 
 他的脚步声下楼、走到街上去时，众人静了下来；半小时后他回来时，又静了一次。然后议论又重新开始。
 
-十点钟，店主开始收拾酒杯、看看钟点，大多数男人便走到月光里，四散回家去了。头顶上那扇亮着灯的百叶窗，标出了那位神秘陌生人仍未就寝；马路对面，在那些尚未长叶的树木之后，矗立着巴克斯特太太家那几座扭曲的烟囱。没有人说过一句把这两处联系起来，可有一两个人朝对面望了一眼，心里掠过一丝模糊的猜度。
+十点钟，店主开始收拾酒杯、看看钟点，大多数男人便走到月光里，四散回家去了。头顶上那扇亮着灯的百叶窗，标出了那位神秘陌生人仍未就寝；马路对面，在那些尚未长叶的树木之后，矗立着巴克斯特太太家那几座扭曲的烟囱。没有人说过一句把这两处联系起来的话，可有一两个人朝对面望了一眼，心里掠过一丝模糊的猜度。
 
 将近两个小时之后，店主亲自走到门口，向与他一同坐在里间雅座的、了不起的纽金特先生本人作最后的道别，他也注意到那扇卧室窗仍旧亮着灯。他用手指朝那个方向点了点。
 

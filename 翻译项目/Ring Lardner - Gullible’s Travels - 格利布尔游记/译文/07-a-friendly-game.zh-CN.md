@@ -20,7 +20,7 @@ I've often said to the Missus: "If you can't set over on one corner o' the loung
 "Well," I says, "I'd rather have a dummy wife that costs me forty cents an evenin' than a female philanthropist that thinks every night is Christmas and the rest o' the people round the table is the slums."
 
 ===Chinese===
-所以哈奇就压过了他那一帮哥们儿一一头。他一般还能把心思放在牌局上，不必一整晚都在绞尽脑汁，琢磨回家路上能对媳妇说出多么刻薄的话。
+所以哈奇就压过了他那一帮哥们儿一头。他一般还能把心思放在牌局上，不必一整晚都在绞尽脑汁，琢磨回家路上能对媳妇说出多么刻薄的话。
 
 我常对媳妇说：「你要是不能坐到沙发一隅去补你的袜子，要是你非得下场不可，你怎么就不学学哈奇太太那样打法呢？」
 
@@ -88,7 +88,7 @@ Then Joe Tuttle passes out stacks o' twenty chips each and the husbands settle.
 
 「哟，那可不成了小打小闹了。」她男人会说。「一毛的筹码、两毛的限注，这才是正经路数。」
 
-然后乔·塔特尔给每人发一摞二十枚筹码，男人们各就各位。
+然后乔·塔特尔给每人发一摞二十枚筹码，男人们掏钱结账。
 
 ===Original===
 Next, it's whether we'll play straight poker, with a buck, or straight jacks. That's Mrs. Tuttle's cue to horn in.

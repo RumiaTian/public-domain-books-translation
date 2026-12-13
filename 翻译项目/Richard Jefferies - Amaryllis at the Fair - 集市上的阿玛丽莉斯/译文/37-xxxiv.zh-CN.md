@@ -1,4 +1,4 @@
-## XXXIV / 第XXXIV章
+## XXXIV / 第三十四章
 
 ===Original===
 Amarillys went outside the court, and waited; Amadis rose and followed her. "Come a little way into the Brook-Field," she said.
@@ -8,7 +8,7 @@ They left the apple-bloom behind them, and going down the gravel-path passed the
 The parlour-window—there are no parlours now, except in old country houses; there were parlours in the days of Queen Anne; in the modern villas they have drawing-rooms.
 
 ===Chinese===
-阿玛丽莉斯（Amaryllis）走到院子外面，等着；阿玛迪斯（Amadis）起身跟着她。"到溪地那边走走吧，"她说。
+阿玛丽莉斯（Amaryllis）走到院子外面，等着；阿玛迪斯（Amadis）起身跟着她。“到溪地那边走走吧，”她说。
 
 他们把苹果花抛在身后，沿着碎石小路走，经过李树——那里的水仙花现在已谢了——经过艾登（Iden）种在客厅窗下的草莓圃；经过那道高大的黄杨篱，画眉鸟在巢里安坐，尽管阿玛丽莉斯的裙摆拂过枝条也未曾惊扰；经过那棵被修剪成墙式的苹果树，来到果园的小门前。
 
@@ -52,7 +52,7 @@ This gateway was only between two meadows, and the ordinary farmer, when the old
 ===Chinese===
 这正是可怜的阿玛迪斯坐在她身边时啃噬着他心灵的那个念头。关心他又有什么用呢？
 
-艾登的灯芯草工具篮放在门边，这是一扇新门，他进去吃午饭之前一直在安装。他的篮子是灯芯草编的，因为灯芯草的质地柔软，工具、凿子什么的放在里面很舒服；他必须让一切都妥当。新门是用实心橡木做的，没有"多汁"的木料，是真正的橡木心材，风干得当，没有裂缝，纹理细密、质地优良的木材，在农场里砍伐，存放至完全干透，是地道的英国橡木。如果你细看艾登的门，你就能看到这个人。
+艾登的灯芯草工具篮放在门边，这是一扇新门，他进去吃午饭之前一直在安装。他的篮子是灯芯草编的，因为灯芯草的质地柔软，工具、凿子什么的放在里面很舒服；他必须让一切都妥当。新门是用实心橡木做的，没有“带嫩边材”的料子，是真正的橡木心材，风干得当，没有裂缝，纹理细密、质地优良的木材，在农场里砍伐，存放至完全干透，是地道的英国橡木。如果你细看艾登的门，你就能看到这个人。
 
 这个门口不过是在两片草地之间，普通的农夫，当旧门坏了，会用两根栏杆，或者一两道栅栏凑合，非常、非常便宜粗糙的东西；最多让村里的木匠用白蜡木和柳木随便钉一个门，收费尽可能低。
 
@@ -62,7 +62,7 @@ Iden could not find a carpenter good enough to make *his* gate in the hamlet; he
 Why, Iden had put away those pieces of timber years before for this very purpose, and had watched the sawyers saw them out at the pit. They would have made good oak furniture. There was nothing special or particular about this gateway; he had done the same in turn for every gateway on the farm; it was the Iden way.
 
 ===Chinese===
-艾登在村里找不到一个足够好的木匠来制作*他的*门；他请了一个十英里外的木匠，付给他足额的木匠工资。即便如此他还不满意，他盯着那个人干活，确保每一个最微小的细节都做得正确，直到那家伙差点甩手不干，要不是被歌利亚（Goliath）啤酒灌软了的话。于是他就尽量拖延工期，跟艾登不停地聊天，顺毛捋他，喝着啤酒，"耍了我和威廉，那天我打心眼里瞧不起。"又是刨，又是削，又是磨，又是凿榫眼，又是啤酒，又是时间，账单累积得相当可观，够做三扇普通门的了，而且都不是艾登那种风格。
+艾登在村里找不到一个足够好的木匠来制作*他的*门；他请了一个十英里外的木匠，付给他足额的木匠工资。即便如此他还不满意，他盯着那个人干活，确保每一个最微小的细节都做得正确，直到那家伙差点甩手不干，要不是被歌利亚（Goliath）麦酒灌软了的话。于是他就尽量拖延工期，跟艾登不停地聊天，顺毛捋他，喝着麦酒，“耍了我和威廉，那天我打心眼里瞧不起。”又是刨，又是削，又是磨，又是凿榫眼，又是麦酒，又是时间，账单累积得相当可观，够做三扇普通门的了，而且都不是艾登那种风格。
 
 要知道，艾登多年前就把那些木料存放起来，就是为了这个目的，他还在锯木坑旁看着锯工把它们锯开。那些木料本可以做成很好的橡木家具。这个门口并没有什么特别之处；他把农场里的每个门口都轮流这样做了一遍；这就是艾登的方式。
 
@@ -74,11 +74,11 @@ The neighbourhood round about had always sneered in the broad country way at Ide
 The neighbourhood round about could never understand Iden, never could see why he had gone to such great trouble to render the homestead beautiful with trees, why he had replanted the orchard with pleasant eating apples in the place of the old cider apples, hard and sour. "Why wouldn't thaay a' done for he as well as for we?"
 
 ===Chinese===
-完工时，那是一扇华丽的门，配得上贵族的庄园。我怀疑，在王国里任何大的地产上，你能否找到这样一扇比例匀称、用料上乘的门。因为连公爵也请不到一个艾登来照管他们的产业。艾登这种人可不是随随便便就能"捡到的"，我告诉你。
+完工时，那是一扇华丽的门，配得上贵族的庄园。我怀疑，在王国里任何大的地产上，你能否找到这样一扇比例匀称、用料上乘的门。因为连公爵也请不到一个艾登来照管他们的产业。艾登这种人可不是随随便便就能“捡到的”，我告诉你。
 
-周围的乡邻一直用乡下人那种粗俗的方式嘲笑艾登的门。"给他的庄园用的。*他*要这么好的门干啥？他又没几头像样的牲口；随便哪根旧栏杆都跟那扇门一样好使。"
+周围的乡邻一直用乡下人那种粗俗的方式嘲笑艾登的门。“配得上老爷家的庄园。*他*要这么好的门干啥？他又没几头像样的牲口；随便哪根旧栏杆都跟那扇门一样好使。”
 
-周围的乡邻永远理解不了艾登，永远不明白他为什么要费那么大劲用树木来美化家园，为什么要把果园里又硬又酸的老酿酒苹果换成好吃的鲜食苹果。"为什么它们对我们就够好，对他就不够好呢？"
+周围的乡邻永远理解不了艾登，永远不明白他为什么要费那么大劲用树木来美化家园，为什么要把果园里又硬又酸的老酿酒苹果换成好吃的鲜食苹果。“为什么它们对我们就够好，对他就不够好呢？”
 
 ===Original===
 All the acts of Iden seemed to the neighbourhood to be the acts of a "vool."
@@ -88,11 +88,11 @@ When he cut a hedge, for instance, Iden used to have the great bushes that bore 
 But what caused the most "wonderment" was the planting of the horse-chestnuts in the corner of the meadow? Whatever did he want with horse-chestnuts? No other horse-chestnuts grew about there. You couldn't eat the horse-chestnuts when they dropped in autumn.
 
 ===Chinese===
-在乡邻眼中，艾登的所有行为都是"傻瓜"的行径。
+在乡邻眼中，艾登的所有行为都是“傻瓜”的行径。
 
-比如，他修剪篱笆时，艾登总是会留下那些开得出奇繁茂的五月花的大灌木，免得砍柴刀砍了它们，好让它们春天开花。山楂树也是如此——为了那白色的花朵；榛树也是如此——为了那些坚果。
+比如，他修剪篱笆时，艾登总是会留下那些开得出奇繁茂的五月花的大灌木，免得砍柴刀砍了它们，好让它们春天开花。野苹果树也是如此——为了那白色的花朵；榛树也是如此——为了那些坚果。
 
-但最让人"大惊小怪"的是他在草地角落里种的那些七叶树？他到底要七叶树干什么？附近没有别的七叶树。秋天七叶树的果实掉下来，又不能吃。
+但最让人“大惊小怪”的是他在草地角落里种的那些七叶树？他到底要七叶树干什么？附近没有别的七叶树。秋天七叶树的果实掉下来，又不能吃。
 
 ===Original===
 In truth Iden built for all time, and not for the little circumstance of the hour. His gate was meant to last for years, rain and shine, to endure any amount of usage, to be a work of Art in itself.
@@ -120,7 +120,7 @@ Iden was like the great engineer who could never build a bridge, because he knew
 
 艾登就像那位伟大的工程师，永远造不出一座桥，因为他太清楚一座桥应该怎样造了。
 
-"为了一扇破门这么大惊小怪，"艾登夫人说，"让自己出丑：我看那个木匠就是在占你便宜。你为什么不能进城去看看你父亲呢？——那会是一百英镑进你的口袋"——毫无疑问，确实会如此。只要艾登夫人用更愉快的方式来说这番话，也许他就听从了她的建议。
+“为了一扇破门这么大惊小怪，”艾登太太说，“让自己出丑：我看那个木匠就是在占你便宜。你为什么不能进城去看看你父亲呢？——那会是一百英镑进你的口袋”——毫无疑问，确实会如此。只要艾登太太用更愉快的方式来说这番话，也许他就听从了她的建议。
 
 ===Original===
 Resting upon the brown timber in the grass Amaryllis and Amadis could just see a corner of the old house through the spars of the new gate. Coombe Oaks was a grown house, if you understand; a house that had grown in the course of many generations, not built to set order; it had grown like a tree that adapts itself to circumstances, and, therefore, like the tree it was beautiful to look at. There were windows in deep notches, between gables where there was no lookout except at the pears on the wall, awkward windows, quite bewildering. A workman came to mend one one day, and could not get at it. "Darned if I ever seed such a crooked picter of a house!" said he.
@@ -134,7 +134,7 @@ She ought to have loved and married a Launcelot du Lake, a hero of the mighty ar
 But the fitness of things never comes to pass—everything happens in the Turkish manner.
 
 ===Chinese===
-阿玛丽莉斯和阿玛迪斯坐在草地上棕色的木料上，透过新门的栅栏，刚好能瞥见老宅子的一角。库姆橡树庄是一座"长成"的房子，你明白吗；一座经过许多代人长成的房子，不是按规划建造的；它像一棵适应环境的树一样生长，因此，像树一样看起来很美。有些窗户嵌在深深的凹槽里，在山墙之间，除了墙上的梨子，什么也看不到，那些窗户很别扭，让人困惑。一天，一个工人来修一扇窗户，却够不着。"见鬼，我从来没见过这么歪七扭八的房子！"他说。
+阿玛丽莉斯和阿玛迪斯坐在草地上棕色的木料上，透过新门的栅栏，刚好能瞥见老宅子的一角。库姆橡树庄是一座“长成”的房子，你明白吗；一座经过许多代人长成的房子，不是按规划建造的；它像一棵适应环境的树一样生长，因此，像树一样看起来很美。有些窗户嵌在深深的凹槽里，在山墙之间，除了墙上的梨子，什么也看不到，那些窗户很别扭，让人困惑。一天，一个工人来修一扇窗户，却够不着。“见鬼，我从来没见过这么歪七扭八的房子！”他说。
 
 一只翠鸟掠过毛茛金色的表面，径直飞向小溪，看上去似乎没有翅膀，因为它的翅膀振动得太快了，只能看见它那翠蓝色的身影，像一道孔雀蓝的线条划过金色。
 
@@ -170,12 +170,12 @@ In the play of *Faust*—Alere's Faust—Goethe has put an interlude, an Interme
 And as I must leave them (I trust but for a little while) I will leave them on the brown oak timber, sap-stain brown, in the sunshine and dancing shadow of summer, among the long grass and the wild flowers.
 
 ===Chinese===
-命运多舛的东方，哪怕是最糊涂的苏丹，还能比这更彻底地蔑视情理来安排他们的事吗？你看，一切都是土耳其的方式。
+笃信宿命的东方，哪怕是最糊涂的苏丹，还能比这更彻底地蔑视情理来安排他们的事吗？你看，一切都是土耳其的方式。
 
 他们坐在那里，越来越幸福，每一刻都陷得更深，坐在长草中的棕色木料上，心中充满爱，如同草地充满阳光。
 
 你听过太阳的金杯吗？日落后，他乘坐那只金杯渡过海洋的水流，在我们沉睡的黑夜中航行，再次在东方着陆，带给我们他升起的喜悦。赫拉克勒斯（Hercules）也曾乘坐那只伟大的金杯渡过；仿佛那只金杯已斟满了爱情的甘露，送到唇边啜饮，取之不竭。
 
-在《浮士德》（*Faust*）——歌德的《浮士德》——的戏剧中，歌德插入了一个插曲，一个幕间曲；我将把阿玛丽莉斯和阿玛迪斯留在他们的天堂幕间曲中。让人类生命的戏剧，连同它的悲伤和恐惧，暂停片刻；让忧虑退到幕后，让债务和贫困脱去伪装，让衰老站直，让时间停住（哦，奇迹！如同太阳在亚雅仑谷（Vale of Ajalon）所做的那样）。让我们把我们的爱人留在天堂的幕间曲中。
+在《浮士德》（*Faust*）——阿莱尔的《浮士德》——这出剧里，歌德插入了一个插曲，一个幕间曲；我将把阿玛丽莉斯和阿玛迪斯留在他们的天堂幕间曲中。让人类生命的戏剧，连同它的悲伤和恐惧，暂停片刻；让忧虑退到幕后，让债务和贫困脱去伪装，让衰老站直，让时间停住（哦，奇迹！如同太阳在亚雅仑谷（Vale of Ajalon）所做的那样）。让我们把我们的爱人留在天堂的幕间曲中。
 
 既然我必须离开他们（我相信只是暂时的），我将把他们留在棕色的橡木料上，树液浸染的棕色，在夏日的阳光和跳跃的树影中，在长长的草丛和野花之间。

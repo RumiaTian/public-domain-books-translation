@@ -1,4 +1,4 @@
-## VIII The Outlaws / VIII 亡命徒帮
+## VIII The Outlaws / 八 亡命徒帮
 
 ===Original===
 It was a half-holiday and William was in his bedroom making careful preparations for the afternoon. On the mantelpiece stood in readiness half a cake (the result of a successful raid on the larder) and a bottle of licorice water. This beverage was made by shaking up a piece of licorice in water. It was much patronised by the band of Outlaws to which William belonged and which met secretly every half-holiday in a disused barn about a quarter of a mile from William’s house.
@@ -496,7 +496,7 @@ Douglas blushed and grinned.
 
 亡命徒们围成一圈，束手无策地看着它。
 
-「兴许是饿了。」道格拉斯提示道。
+「兴许是饿了。」道格拉斯提议道。
 
 他从家当的残骸里拿起那半块蛋糕，试探着递到宝宝跟前。宝宝戛然止住了哭。
 

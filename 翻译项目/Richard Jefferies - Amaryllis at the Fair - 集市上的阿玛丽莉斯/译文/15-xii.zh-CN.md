@@ -1,4 +1,4 @@
-## XII
+## XII / 第十二章
 
 ===Original===
 Old Grandfather Iden always dined alone in the parlour, with his housekeeper to wait on him; they were just bringing in his food. The family and visitors had their meals in a separate and much more comfortable apartment in another part of the house, which was large. Sometimes, as a great favour and special mark of approval, the old Pacha would invite you to eat with him.
@@ -40,11 +40,11 @@ Anything more contrary to common sense than for an old man of ninety to feed on 
 Grandfather Iden intended to eat it, and did eat it six days out of seven, not, of course, roast pork every dinner; sometimes boiled pork; sometimes he baked it himself in the great oven. Now and then he varied it with pig-meat—good old country meat, let me tell you, pig-meat—such as sparerib, griskin, blade-bone, and that mysterious morsel, the "mouse." The chine he always sent over for Iden junior, who was a chine eater—a true Homeric diner—and to make it even, Iden junior sent in the best apples for sauce from his favourite russet trees. It was about the only amenity that survived between father and son.
 
 ===Chinese===
-"猪肉，"有一次特意从伦敦请来给他看病的大夫说，"猪肉在不易消化的食物清单上排第一。胃部装置要花六到八个小时才能分解它的纤维。胃负担过重——导致酸性反流；噩梦、疼痛以及数不清的毛病接踵而至。艾登先生最不该吃的东西就是这个。"
+“猪肉，”有一次特意从伦敦请来给他看病的大夫说，“猪肉在不易消化的食物清单上排第一。胃部装置要花六到八个小时才能分解它的纤维。胃负担过重——导致酸性反流；噩梦、疼痛以及数不清的毛病接踵而至。艾登先生最不该吃的东西就是这个。”
 
-"哼，"家里的医生——伍尔霍顿本地人——听闻此言，低吼了一声。"哼！"从喉咙深处发出，像一条愤怒的斗牛犬。稍一激动，他跟大多数乡下人一样，就用起了土腔。"哼！他吃猪肉吃了二十年了。让他吃去！"
+“哼，”家里的医生——伍尔霍顿本地人——听闻此言，低吼了一声。“哼！”从喉咙深处发出，像一条愤怒的斗牛犬。稍一激动，他跟大多数乡下人一样，就用起了土腔。“哼！他吃猪肉吃了二十年了。让他吃去！”
 
-老格兰弗·艾登打算吃猪肉，也确实七天里有六天都吃，当然不是顿顿吃烤猪肉；有时吃煮猪肉；有时他自己在大烤箱里烤。偶尔也换换花样，吃些别的猪肉——我跟你说，乡下的好猪肉——比如肋排、里脊、肩胛骨，还有那神秘的小块肉，"老鼠肉"。脊骨他总是叫人送给小艾登（Iden junior），小艾登是个爱吃脊骨的人——十足的荷马式食客——为了回礼，小艾登就从他心爱的褐苹果树上摘最好的苹果送去给他做酱。这大概是父子之间仅剩的一点温情了。
+老格兰弗·艾登打算吃猪肉，也确实七天里有六天都吃，当然不是顿顿吃烤猪肉；有时吃煮猪肉；有时他自己在大烤箱里烤。偶尔也换换花样，吃些别的猪肉——我跟你说，乡下的好猪肉——比如肋排、里脊、肩胛骨，还有那神秘的小块肉，“老鼠肉”。脊骨他总是叫人送给小艾登（Iden junior），小艾登是个爱吃脊骨的人——十足的荷马式食客——为了回礼，小艾登就从他心爱的褐苹果树上摘最好的苹果送去给他做酱。这大概是父子之间仅剩的一点温情了。
 
 ===Original===
 The pig-meat used to be delicious in the old house at home, before we all went astray along the different paths of life; fresh from the pigs fed and killed on the premises, nutty, and juicy to the palate. Much of it is best done on a gridiron—here's heresy! A gridiron is flat blasphemy to the modern school of scientific cookery. Scientific fiddlestick! Nothing like a gridiron to set your lips watering.
@@ -56,7 +56,7 @@ Grandfather Iden ate pig in every shape and form, that is, he mumbled the juice 
 ===Chinese===
 在老家那座老宅子里，我们还没各自走上人生歧路之前，猪肉可是美味的；都是用自养自宰的猪做的，有坚果的香气，吃在嘴里汁水丰盈。很多部位最好在烤架上做——这可是异端之说！在现代科学烹饪学派眼里，用烤架简直是亵渎。科学个鬼！没有什么比烤架更让人流口水的了。
 
-可那"老鼠肉"——到底是什么"老鼠肉"？伦敦的屠夫们答不上来。那是一道美味的尖儿。我猜猪身上还是有的；只是伦敦人太无知了。
+可那“老鼠肉”——到底是什么“老鼠肉”？伦敦的屠夫们答不上来。那是一道美味的尖儿。我猜猪身上还是有的；只是伦敦人太无知了。
 
 老格兰弗·艾登把猪肉各种花样都吃遍了，也就是说，他把汁水咂干净，从没闹过消化不良。
 
@@ -72,7 +72,7 @@ Amaryllis hesitated at the thought of the pork, for he often had it underdone, s
 ===Chinese===
 他这辈子每天早上五点就起床，和他的面包师傅一起在大烤箱旁边转悠。夏天如果天好，六点钟他就出门去松林散步——那是伍尔霍顿的散步胜地。
 
-"你要是想好起来，"老巴特勒（Butler）大夫过去常说，"你就趁着早上空气还没被人家呼来吸去之前，出去走走。"
+“你要是想好起来，”老巴特勒（Butler）大夫过去常说，“你就趁着早上空气还没被人家呼来吸去之前，出去走走。”
 
 空气被呼来吸去——被人群反复吸入吐出之前，还保留着清晨的甘甜，就像刚从泉眼里出来的水；在粗犷、暴躁、凭经验办事的老巴特勒看来，那才是它有价值的时候。信我的，这话也有几分道理。
 
@@ -90,7 +90,7 @@ People, you see, took pains to get him feathers and anything he fancied, on acco
 
 这个九旬的激进托利党老家伙，为了男孩子们能在林子里给他找到最早的一朵报春花，肯出一先令。有人给他弄来一根孔雀翎，是从比肯斯菲尔德（Beaconsfield）心爱的孔雀身上掉下来的——一根真正的比肯斯菲尔德孔雀翎——他把它插在一座华丽的羽毛屏风正中，那屏风花了他二十几尼。屏风搁在楼上大客厅里，旁边是一扇凸窗，能俯瞰集市。
 
-你看，人们费尽心思给他弄羽毛和他喜欢的任何东西，都是因为床底下铁皮箱子里那两万把铲形几尼。
+你看，人们费尽心思给他弄羽毛和他喜欢的任何东西，都是因为床底下铁皮箱子里那两万枚铲形几尼。
 
 ===Original===
 His daughters, elderly, uninteresting married folk, begged him not to keep a peacock's feather in the house—it would certainly bring misfortune. The superstition was so firmly rooted in their minds that they actually argued with him—*argued* with Grandfather Iden!—pointing out to him the fearful risk he was running. He puffed and coughed, and grew red in the face—the great grey hat shook and tottered with anger; not for all the Powers of Darkness would he have given up that feather.

@@ -18,7 +18,7 @@ He’d been walking the streets in a sort of daze, signing slips right and left 
 
 他听见康利（Conley）那缓慢的、啪嗒啪嗒的脚步声，这个高个子男人转过街角，沿街走来。他强令自己轻轻呼吸，尽管心怦怦直跳。尘土在他周围微微扬起，钻进鼻孔，他想打喷嚏，全凭一股意志力硬生生憋了回去。
 
-康利是机器——中央审计局（Central Audit Bureau）——那边的人，而机器此刻已经知道马克透支了三千点。三千点——按理你应当总是保持在一天点数之内的收支平衡。每人每天有一千二百点的额度，所以马克现在欠了两天的半。
+康利是机器——中央审计局（Central Audit Bureau）——那边的人，而机器此刻已经知道马克透支了三千点。三千点——按理你应当总是保持在一天点数之内的收支平衡。每人每天有一千二百点的额度，所以马克现在透支了两天半的额度。
 
 他一直在街上神志恍惚地走着，到处给人签字据，而自己那本签收单却揣在口袋里没动。他原本也不在乎，直到现在——因为在这个只有一种自由的美丽新世界里，那自由就是免于工作，他却痛苦得要命。
 
@@ -410,7 +410,7 @@ Penelope was shaking her head wonderingly. “That was a good act,” she said. 
 “Oh, that’s nothing.” Mark was enthusiastic. “As soon as I get fitted up with a magnelite brace so it’ll look good, I’m going to knock a piece out of that curbing, and then if I can find out who’s the registered owner of it I’ll hit him for twenty-five thousand.”
 
 ===Chinese===
-「赔我摔断的背的点数！」他喊道。佩内洛普把一张单子递到那小个子面前。他迷迷糊糊地签了，然后溜出人群，三个月人抬起马克，轻轻地把 他放进佩内洛普那辆可躺轮椅里。
+「赔我摔断的背的点数！」他喊道。佩内洛普把一张单子递到那小个子面前。他迷迷糊糊地签了，然后溜出人群，三个人抬起马克，轻轻地把他放进佩内洛普那辆可躺轮椅里。
 
 马克几乎按捺不住自己。一等他们到了安全看不见的地方，他就兴奋地说：「让我看看单子。」
 
@@ -476,7 +476,7 @@ Penelope gasped. “Mark, you mustn’t do anything like that. You have no use f
 
 佩内洛普倒抽一口气。「马克，你可不能干那种事。你要一百万点没用。」
 
-「是没用，」马克洋洋得意地说，「可攒点数本身很有意思啊。而且它给了我一件值得做的事。我们要每天早上打桥牌打到三点，我睡到中午，再琢磨新花样。我每周干一票。这日子值得过了。」
+「是没用，」马克洋洋得意地说，「可攒点数本身很有意思啊。而且它给了我一件值得做的事。我们要每天熬到凌晨三点打桥牌，我睡到中午，再琢磨新花样。我每周干一票。这日子值得过了。」
 
 ===Original===
 The announcing light showed at the door. Penelope pressed the admittance button. A tall, thin man came in a moment later. “Mark Renner?” he asked.

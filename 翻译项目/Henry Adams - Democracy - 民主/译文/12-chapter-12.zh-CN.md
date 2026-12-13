@@ -52,7 +52,8 @@ Mrs. Lee felt a little pang of conscience, and seemed suddenly to become consci
 “Well, Sybil, I *will* tell you. I would have told you long ago if I had known myself. Yes! I have made up my mind to marry Mr. Ratcliffe!”
 
 ===Chinese===
-“好吧，西比尔，我*一定*告诉你。要是我早明白了自己的心，早就告诉你了。是的！我拿定了主意，要嫁给拉特克利夫先生！”
+
+“好吧，西比尔，我一定告诉你。要是我早明白了自己的心，早就告诉你了。是的！我拿定了主意，要嫁给拉特克利夫先生！”
 
 ===Original===
 Sybil sprang to her feet with a cry: “And have you told him so?” she asked.
@@ -274,7 +275,8 @@ This transaction, taken in connection with the tortuousness of his public course
 In trusting this secret to you, I rely firmly upon your mentioning it to no one else﻿—not even to your sister. You are at liberty, if you wish, to show this letter to one person only﻿—to Mr. Ratcliffe himself. That done, you will, I beg, burn it immediately.
 
 ===Chinese===
-我把这个秘密托付给您，坚信您不会向任何人提起——连您妹妹也除外。您若愿意，可以把这封信只给一个人看——拉特克利夫先生本人。看完之后，我求您立刻把它烧掉。
+
+我把这个秘密托付给您，坚信您不会向任何人提起——连您妹妹也不例外。您若愿意，可以把这封信只给一个人看——拉特克利夫先生本人。看完之后，我求您立刻把它烧掉。
 
 ===Original===
 With the warmest good wishes, I am,
@@ -370,7 +372,8 @@ Sybil, who had watched all this exhibition in silence, waited quietly for the ex
 “Oh, Maude!” exclaimed Sybil, with a sudden explosion of energy; “I wish you had taken *him*!”
 
 ===Chinese===
-“啊，莫德！”西比尔喊道，一阵劲头猛然爆发；“我但愿你收下的是*他*！”
+
+“啊，莫德！”西比尔喊道，一阵劲头猛然爆发；“我但愿你收下的是他！”
 
 ===Original===
 This remark roused Mrs. Lee to new interest: “Why, Sybil,” said she, “surely you are not in earnest?”

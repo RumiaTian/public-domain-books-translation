@@ -32,7 +32,7 @@ The air balls took heavy toll of the morale of the Hans before they were clearly
 Their first appearance was quite mysterious. One uneasy night, while the pulsating growl of the distant barrage kept the nerves of the city’s inhabitants on edge, there was an explosion near the top of a pinnacle not far from the Imperial Tower. It occurred at the 732nd level, and caused the structure above it to lean and sag, though it did not fall.
 
 ===Chinese===
-接着登场的是"空球"（air ball）——美国人把一条古老的空中与潜艇战术原则，借遥控原理的现代应用，来了一次出人意料的巧妙复活。
+接着登场的是“空球”（air ball）——美国人把一条古老的空中与潜艇战术原则，借遥控原理的现代应用，来了一次出人意料的巧妙复活。
 
 空球还没有被汉人弄明白，就先重重地啃了他们的士气；说实话，弄明白之后也一样。
 
@@ -42,7 +42,7 @@ Their first appearance was quite mysterious. One uneasy night, while the pulsati
 Repair men who shot up the shafts a few minutes later to bring new broadcast lamps to replace those which had been shattered, reported what seemed to be a sphere of metal, about three feet in diameter, with a four-inch lens in it, floating slowly down the shaft, as though it were some living creature making a careful examination, pausing now and then as its lens swung about like a great single eye. The moment this “eye” turned upon them, they said, the ball “rushed” down on them, crushing several to death in its vicious gyrations, and jamming the mechanism of the elevator, though failing to crash through it. Then, said the wounded survivors, it floated back up the shaft, watchfully “eyeing” them, and slipped off to the side at the wrecked level.
 
 ===Chinese===
-几分钟后，修理工们顺着井道窜上去，送新广播灯替换震碎的灯，他们报告说，看见一个金属圆球，直径约三英尺，球上嵌着一枚四英寸的透镜，正顺着井道缓缓下沉，仿佛一头活物在仔细查勘，时而停一停，透镜像一只巨大的独眼扫来扫去。他们说，这只"眼"一转到他们身上，圆球便朝他们"猛冲"下来，一阵狂暴的回旋碾压死好几个人，还把升降机的机械卡死，只是没能砸穿它。随后——受伤的幸存者说——它又警惕地"盯"着他们，顺着井道浮了回去，在出事的那层拐进侧道不见了。
+几分钟后，修理工们顺着井道窜上去，送新广播灯替换震碎的灯，他们报告说，看见一个金属圆球，直径约三英尺，球上嵌着一枚四英寸的透镜，正顺着井道缓缓下沉，仿佛一头活物在仔细查勘，时而停一停，透镜像一只巨大的独眼扫来扫去。他们说，这只“眼”一转到他们身上，圆球便朝他们“猛冲”下来，一阵狂暴的回旋碾压死好几个人，还把升降机的机械卡死，只是没能砸穿它。随后——受伤的幸存者说——它又警惕地“盯”着他们，顺着井道浮了回去，在出事的那层拐进侧道不见了。
 
 ===Original===
 The next night several of these air balls were seen, following explosions in various towers and sections of the city roof and walls. In each case repair gangs were “rushed” by them, and suffered many casualties. On the third night a few of the air balls were destroyed by the repair men and guards, who now were equipped with disintegrator pistols.
@@ -52,7 +52,7 @@ This, however, was pretty costly business, for in each case the ray bored into t
 After this the explosions ceased. But for many days the sudden appearances of those air balls in the corridors and shafts of the city caused the greatest confusion, and many times they were the cause of death and panic.
 
 ===Chinese===
-第二天夜里，城中好几座塔楼和几处顶盖、墙面相继爆炸，随后便见到了好几只这样的空球。每一处，赶来的维修队都被它们"冲杀"，死伤枕藉。第三夜，装备了裂解手枪的修理工和卫兵打掉了其中几只。
+第二天夜里，城中好几座塔楼和几处顶盖、墙面相继爆炸，随后便见到了好几只这样的空球。每一处，赶来的维修队都被它们“冲杀”，死伤枕藉。第三夜，装备了裂解手枪的修理工和卫兵打掉了其中几只。
 
 可这买卖代价不小：每一回，射线都穿进目标身后的走廊和井道壁，毁掉大批机器，伤及该区段的结构件，钻进宫室，夺走若干条性命。何况空球一毁，就没法拿去作科学检验了。
 
@@ -118,15 +118,15 @@ It swung slowly around until the lens faced me again, and floated gently into po
 ===Chinese===
 它慢慢转过来，直到透镜又对准我，轻轻浮到我脸前取平，仿佛用那只空白的四英寸独眼端详我。然后它开口了，带着金属的声音。
 
-"如果你是美国人，"它说，"报上姓名、所属帮和位置。"
+“如果你是美国人，”它说，“报上姓名、所属帮和位置。”
 
-"我是安东尼·罗杰斯，"我答道，还有一半发懵，"怀俄明帮头领。我的俯冲艇在同一条汉船交战时被打残，向西漂了几百英里，随后我被汉人俘虏。你杀掉的这些汉人，是我的卫队。"
+“我是安东尼·罗杰斯，”我答道，还有一半发懵，“怀俄明帮头领。我的俯冲艇在同一条汉船交战时被打残，向西漂了几百英里，随后我被汉人俘虏。你杀掉的这些汉人，是我的卫队。”
 
 ===Original===
 “Good!” ejaculated the metal ball. “We have been hunting for you with these remote control rockets for two weeks. We knew you had been captured. A Han message was picked up. Close the door of your room, and hide this ball somewhere. I have turned off the rocket power. Put it on your couch. Throw some pillows over it. Get out of sight. We’ll speak softly, so no Hans can hear, and we’ll speak only when you speak to us.”
 
 ===Chinese===
-"好！"金属球呼喊道。"我们带着这些遥控火箭找了你两个星期。我们知道你被俘了。截获过一条汉人讯息。关上你的房门，把这球藏到什么地方。我已关掉火箭动力。把它放上你的卧榻，拿枕头盖住，别露出来。我们轻声说话，汉人听不见；而且只在你先开口时我们才说。"
+“好！”金属球呼喊道，“我们带着这些遥控火箭找了你两个星期。我们知道你被俘了。截获过一条汉人讯息。关上你的房门，把这球藏到什么地方。我已关掉火箭动力。把它放上你的卧榻，拿枕头盖住，别露出来。我们轻声说话，汉人听不见；而且只在你先开口时我们才说。”
 
 ===Original===
 The ball, I found, was floating freely in the air. So perfectly was it balanced with ultron and inertron that it had about the weight of a spider web. Ultimately, I suppose, it would have settled to the floor. But I had no time for such an idle experiment. I quickly pushed it to my couch, where I threw a couple of pillows and some of the bed clothes over it. Then I threw myself back on the couch with my head near it. If the dead guards outside attracted attention, and the Han patrol entered, I could report the attack by the “air ball” and claim that I had been knocked unconscious by it.
@@ -134,6 +134,6 @@ The ball, I found, was floating freely in the air. So perfectly was it balanced 
 “One moment,” said the ball, after I reported myself ready to talk. “Here is someone who wants to speak to you.” And I nearly leaped from the couch with joy when, despite the metallic tone of the instrument, I recognized the eager, loving voice of my wife, almost hysterical in her own joy at talking to me again.
 
 ===Chinese===
-我发现这球自由自在地悬在空中。它用乌尔特隆和因纳特隆配重配得那么精妙，分量约莫只有一张蛛网。到末了，我想它总会慢慢落到地板上。可我没闲工夫做这种试验。我赶紧把它推到卧榻上，扔了两只枕头和几件床上用物盖住，然后自己也往榻上一倒，头挨着它。外头那些死卫兵若招来了人，汉人巡逻队进来，我可以报告"空球"来袭，说自己被它砸昏了过去。
+我发现这球自由自在地悬在空中。它用乌尔特隆和因纳特隆配重配得那么精妙，分量约莫只有一张蛛网。到末了，我想它总会慢慢落到地板上。可我没闲工夫做这种试验。我赶紧把它推到卧榻上，扔了两只枕头和几件床上用物盖住，然后自己也往榻上一倒，头挨着它。外头那些死卫兵若招来了人，汉人巡逻队进来，我可以报告“空球”来袭，说自己被它砸昏了过去。
 
-"稍等，"我报告说可以通话之后，圆球说。"这儿有人要同你说话。"尽管隔着器械的金属腔，我还是听出了我妻子那急切而多情的声音——重又同我说话，她的喜悦近乎癫狂——我差点从卧榻上跳了起来。
+“稍等，”我报告说可以通话之后，圆球说，“这儿有人要同你说话。”尽管隔着器械的金属腔，我还是听出了我妻子那急切而多情的声音——重又同我说话，她的喜悦近乎癫狂——我差点从卧榻上跳了起来。

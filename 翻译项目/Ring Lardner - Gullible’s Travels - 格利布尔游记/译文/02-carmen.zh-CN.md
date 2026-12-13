@@ -276,8 +276,6 @@ So he slipped me the book to keep for him and beat it. So I seen the lady had fo
 ===Chinese===
 于是他把那本子塞给我替他保管，自个儿溜了。我瞧那位太太已经把我们忘了，便翻开本子，这才弄明白这戏是讲什么的。幕布再升起来之前，我把英文那部分从头到尾读了一遍，所以第二幕一开演，我已经知道前面发生了什么、后面要发生什么，而哈奇和哈奇太太则全然不知这戏是逗乐的还是干巴巴的。我家媳妇也一样，直到回了家我给她讲了剧情，她才闹明白。
 
----
-
 ===Original===
 *Carmen* ain’t no regular musical show where a couple o’ Yids comes out and pulls a few lines o’ dialogue and then a girl and a he-flirt sings a song that ain’t got nothin’ to do with it. *Carmen*’s a regular play, only instead o’ them sayin’ the lines, they sing them, and in for’n languages so’s the actors can pick up some loose change offen the sale o’ the liberettos. The music was wrote by George S. Busy, and it must of kept him that way about two mont’s. The words was either throwed together by the stage carpenter or else took down by a stenographer outdoors durin’ a drizzle. Anyway, they ain’t nobody claims them. Every oncet in three or four pages they forget themself and rhyme. You got to read each verse over two or three times before you learn what they’re hintin’ at, but the management gives you plenty o’ time to do it between acts and still sneak a couple o’ hours’ sleep.
 
@@ -303,7 +301,7 @@ So pretty soon the whistle blows for noon and the girls comes out o’ the pill 
 But he ain’t no more than started on his next song when back comes the Michaels girl. It oozes out here that she’s in love with the Joss party, but she stalls and pretends like his mother’d sent her to get the receipt for makin’ eggs *fo yung*. And she says his mother ast her to kiss him and she slips him a dime, so he leaves her kiss him on the scalp and he asks her if she can stay in town that evenin’ and see a nickel show, but they’s a important meetin’ o’ the Maccabees at Janesville that night, so away she goes to catch the two-ten and Don starts in on another song number, but the rest o’ the company don’t like his stuff and he ain’t hardly past the vamp when they’s a riot.
 
 ===Chinese===
-可他下一支歌还没唱两句，迈克尔家姑娘又回来了。这儿才透出点儿底来：原来她爱上了乔斯这位仁兄，可她支支吾吾，装作是他娘让她来讨芙蓉蛋（fo yung）的方子的。她又说他娘托她亲他一下，还塞给他一毛钱，于是他由着她在自己脑门上亲了一口，又问她今儿晚上能不能在城里留下看一场五分钱电影，可珍妮斯维尔那边玛卡比兄弟会（Maccabees）当晚有个重要集会，于是她赶两 点十分的火车走了，唐又开始唱下一支歌，可剧团其他人不爱听他这一套，他前奏还没弹完，台下就闹起来了。
+可他下一支歌还没唱两句，迈克尔家姑娘又回来了。这儿才透出点儿底来：原来她爱上了乔斯这位仁兄，可她支支吾吾，装作是他娘让她来讨芙蓉蛋（fo yung）的方子的。她又说他娘托她亲他一下，还塞给他一毛钱，于是他由着她在自己脑门上亲了一口，又问她今儿晚上能不能在城里留下看一场五分钱电影，可珍妮斯维尔那边玛卡比兄弟会（Maccabees）当晚有个重要集会，于是她赶两点十分的火车走了，唐又开始唱下一支歌，可剧团其他人不爱听他这一套，他前奏还没弹完，台下就闹起来了。
 
 ===Original===
 It seems like Genevieve and one o’ the chorus girls has quarreled over a secondhand stick o’ gum and the chorus girl got the gum, but Genevieve relieved her of part of a earlobe, so they pinch Genevieve and leave Joss to watch her till the wagon comes, but the wagon’s went out to the night desk sergeant’s house with a case o’ quarts and before it gets round to pick up Genevieve she’s bunked the Chink into settin’ her free. So she makes a getaway, tellin’ Don to meet her later on at Lily and Pat’s place acrost the Indiana line. So that winds up the first act.
@@ -333,7 +331,7 @@ Then they’s a relapse of it don’t say how long, and Don and Genevieve and th
 So w’ile they’re flatterin’ each other back and forth, a couple o’ the girls is monkeyin’ with the pasteboards and tellin’ their fortunes, and one o’ them turns up a two-spot and that’s a sign they’re goin’ to sing a duet. So it comes true and then Genevieve horns into the game and they play three-handed rummy, singin’ all the w’ile to bother each other, but finally the fellas that’s runnin’ the picnic says it’s time for the fat man’s one-legged race and everybody goes offen the stage. So the Michaels girl comes on and is gettin’ by pretty good with a song when she’s scared by the noise o’ the gun that’s fired to start the race for the bay-window championship. So she trips back to her dressin’ room and then Don and Eskimo Bill put on a little slapstick stuff.
 
 ===Chinese===
-接着是一段没说多长的间歇，唐、珍妮维芙、那帮小偷和他们的女伴们全都到了乡下某个地方，参加一个波洪克 Sokol Verein 协会的野餐会，唐开始哼哼唧唧地念叨他留在珍妮斯维尔的老娘。
+接着是一段没说多长的间歇，唐、珍妮维芙、那帮小偷和他们的女伴们全都到了乡下某个地方，参加一个波洪克索科尔协会（Sokol Verein）的野餐会，唐开始哼哼唧唧地念叨他留在珍妮斯维尔的老娘。
 
 「我要是回到那儿就好了。」他说。
 
@@ -452,8 +450,6 @@ Then the house doctor says the curtain’s got to come down to prevent the epide
 
 接着剧院医生说必须落幕，以免瘟疫蔓延到观众席。于是戏就这么收场了，剧团全体被隔离。
 
----
-
 ===Original===
 Well, Hatch was out all durin’ the second act and part o’ the third, and when he finally come back he didn’t have to tell nobody where he’d been. And he dozed off the minute he hit his seat. I was for lettin’ him sleep so’s the rest o’ the audience’d think we had one o’ the op’ra bass singers in our party. But Mrs. Hatch wasn’t lookin’ for no publicity, on account of her costume, so she reached over and prodded him with a hatpin every time he begin a new aria.
 Goin’ out, I says to him:
@@ -529,7 +525,7 @@ Well, when we got on the car for home they wasn’t only one vacant seat and, o�
 
 「被情人一刀捅死的。」媳妇说。
 
-「您没瞧清楚，」我说。「他根本没碰着她。八成是烟心心脏病。」
+「您没瞧清楚，」我说。「他根本没碰着她。八成是烟草心脏病。」
 
 「歌词本里他是捅了她的。」哈奇太太说。
 
@@ -739,7 +735,7 @@ So we ast them over the followin’ night and it looked for a minute like we was
 
 「歌剧的。」我说。
 
-「别想再把我弄去歌剧了。」哈奇说。「同一个戏我看两遍。」
+「别想再把我弄去歌剧了。」哈奇说。「同一个戏我从不看两遍。」
 
 「这不是同一个戏，你这呆瓜！」我说。「人家戏码天天换。」
 

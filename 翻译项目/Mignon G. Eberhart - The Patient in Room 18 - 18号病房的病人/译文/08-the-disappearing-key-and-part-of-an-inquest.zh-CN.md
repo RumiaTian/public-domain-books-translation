@@ -202,7 +202,7 @@ Her face was so ghastly white that at first glimpse of it my hand began to tremb
 ===Chinese===
 “出什么事了？”
 
-“18号病房（Room 18）里有东西！”她灰白的嘴唇里挤出一口气来。
+“18号病房里有东西！”她灰白的嘴唇里挤出一口气来。
 
 “18号病房！”
 
@@ -224,7 +224,7 @@ Who was inside that dark place?
 ===Chinese===
 从亮着灯的配膳室出来，这条长走廊显得格外黑、格外多暗影，病历台上那盏绿灯隔着几里地似的遥不可及。我压根儿没想到喊人，我们便朝这侧翼幽黑的一头飞步赶去——那一头，我们有十足的理由害怕。
 
-可是等奔到看得见18号病房（Room 18）房门的地方，我们猛地钉在了原地，一股寒气从我背上爬了上来。
+可是等奔到看得见18号病房房门的地方，我们猛地钉在了原地，一股寒气从我背上爬了上来。
 
 18号病房的门，正敞得大开！
 
@@ -365,7 +365,7 @@ I pushed the window the rest of the way down, locked it, not without an unpleasa
 ===Chinese===
 而就在我做这一切的时候，一个念头击中了我。那个借南门进来的人，必定也还得再出去。他不可能穿过走廊、再走南门出去，因为到那时候，梅达已经在走廊里了。
 
-18号病房（Room 18）的灯还亮着，我便穿过那间屋子——膝盖那一带不是没有一种异样的感觉，仿佛它们随时会不打个招呼，就叫我瘫倒下去。果然，窗子没上锁；窗底甚至敞开了一线，不过装着弹簧卡扣的纱窗是扣上的。
+18号病房的灯还亮着，我便穿过那间屋子——膝盖那一带不是没有一种异样的感觉，仿佛它们随时会不打个招呼，就叫我瘫倒下去。果然，窗子没上锁；窗底甚至敞开了一线，不过装着弹簧卡扣的纱窗是扣上的。
 
 我把窗子推到底，上了锁——这时心里掠过一丝不快的印象：窗玻璃后头那片闪着微光的黑暗里，仿佛有什么东西正望着我的一举一动——然后关了灯，又把房门重新掩上。梅达站在走廊里，我们慢慢朝病历台和配膳室那片较为明快的去处走去。
 
@@ -379,7 +379,7 @@ I pushed the window the rest of the way down, locked it, not without an unpleasa
 We were very busy for the rest of the night, and dawn was never so welcome a sight. But during those slow hours I came to the conclusion that there were only two things we knew without doubt. The key to the south door had been removed from the nail and left on top of the chart desk, and the sinister door of Room 18 had been opened and left open.
 
 ===Chinese===
-“我想，”她末了出了神似的说，“兴许是有人从钉子上取下了钥匙，趁我们在18号病房（Room 18）里的时候，又把它放了回去。”
+“我想，”她末了出了神似的说，“兴许是有人从钉子上取下了钥匙，趁我们在18号病房里的时候，又把它放了回去。”
 
 “可是谁呢？那就得是圣安医院里头的人了。这叫人没法想。”
 
@@ -514,7 +514,7 @@ My testimony continued for some time after that, but I simply answered the coron
 Then Dr. Balman and Dr. Hajek were called in turn, to testify as to the causes of death, first of Mr. Jackson’s, and later of Dr. Letheny’s. They used technical terms, and told the methods of determining the length of time each had been dead before discovery. It was a difficult half hour for both of them, knowing Dr. Letheny as they had, and they both looked quite exhausted when the coroner had finished with them. Dr. Balman was frankly mopping his high forehead and even Dr. Hajek’s stolidity was shaken, for his eyes darted nervously about him and he retreated to the back of the room, where he lit a cigarette with unsteady hands.
 
 ===Chinese===
-“当时我正坐在病历台旁——恰是一点半——我刚把时间登上一份病历单——就听见砰的一响，像是关门的声音。”我越往下说，越觉费劲。“于是我起身，沿走廊走了一趟，可南门还开着。随后我回到病历台旁，正坐着，暴风雨就来了，我只好跑去关门关窗。我进18号病房（Room 18）去关窗，发现——”我卡住了，只得清了清嗓子。“我发现病人杰克逊先生已经死了。灯灭了，但一道闪电照亮了病房，我去摸他的脉，知道他死了。我跑回配膳室，找到一支蜡烛，又跑回18号病房。戴小姐当时正把这一翼的窗子逐间关过去，我拿着蜡烛回来时，她刚走到18号病房。等我们明白对他已无能为力之后，才发现镭被偷了。”
+“当时我正坐在病历台旁——恰是一点半——我刚把时间登上一份病历单——就听见砰的一响，像是关门的声音。”我越往下说，越觉费劲。“于是我起身，沿走廊走了一趟，可南门还开着。随后我回到病历台旁，正坐着，暴风雨就来了，我只好跑去关门关窗。我进18号病房去关窗，发现——”我卡住了，只得清了清嗓子。“我发现病人杰克逊先生已经死了。灯灭了，但一道闪电照亮了病房，我去摸他的脉，知道他死了。我跑回配膳室，找到一支蜡烛，又跑回18号病房。戴小姐当时正把这一翼的窗子逐间关过去，我拿着蜡烛回来时，她刚走到18号病房。等我们明白对他已无能为力之后，才发现镭被偷了。”
 
 此后我的证词又延续了一阵，但我只是尽量简短地回答验尸官的问题，绝不主动多说，不多时便回到自己的座位上，自觉除那一处之外，还算应对得体。
 

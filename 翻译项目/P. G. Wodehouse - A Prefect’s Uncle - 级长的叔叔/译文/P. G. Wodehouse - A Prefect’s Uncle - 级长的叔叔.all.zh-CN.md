@@ -1,4 +1,4 @@
-## I Term Begins / 一 开学
+## I Term Begins / 第一章 开学
 
 ===Original===
 Marriott walked into the senior day-room, and, finding no one there, hurled his portmanteau down on the table with a bang. The noise brought William into the room. William was attached to Leicester’s House, Beckford College, as a mixture of butler and bootboy. He carried a pail of water in his hand. He had been engaged in cleaning up the House against the conclusion of the summer holidays, of which this was the last evening, by the simple process of transferring all dust, dirt, and other foreign substances from the floor to his own person.
@@ -10,9 +10,9 @@ Marriott walked into the senior day-room, and, finding no one there, hurled his 
 ===Chinese===
 马里奥特（Marriott）走进高年级日间活动室，发现里头空无一人，便把手提旅行箱砰的一声掼在桌上。响声把威廉（William）引了进来。威廉隶属贝克福德学院（Beckford College）莱斯特宿舍（Leicester's House），身兼管家与擦鞋童二职于一身。他手里提着一桶水。暑假今晚收尾，他一直在忙着为开学做保洁，其法至简：把地板上所有的灰尘、污垢及其他外来物质统统转移到自己身上。
 
-「哟，马里奥特先生。」他说。
+“哟，马里奥特先生。”他说。
 
-「喂，威廉，」马里奥特说，「你好吗？还在慢慢熬着？那可真是万幸。我说，你听着，我想跟当局进一句及时的忠言。他们一定知道我今天晚上回来。他们当然知道。嗐，他们还专门写信请我回来呢。那么，红地毯在哪儿？遮阳棚在哪儿？本该到车站迎接我的铜管乐队在哪儿？什么在哪儿都找不着。我告诉你吧，威廉，我的老伙伴，校长要是再不留神他的言行，苦日子就要来了。他必须懂得，人生是严峻的，人生是认真的，威廉。盖斯林回来了没有？」
+“喂，威廉，”马里奥特说，“你好吗？还在慢慢熬着？那可真是万幸。我说，你听着，我想跟当局进一句及时的忠言。他们一定知道我今天晚上回来。他们当然知道。嗐，他们还专门写信请我回来呢。那么，红地毯在哪儿？遮阳棚在哪儿？本该到车站迎接我的铜管乐队在哪儿？什么在哪儿都找不着。我告诉你吧，威廉，我的老伙伴，校长要是再不留神他的言行，苦日子就要来了。他必须懂得，人生是严峻的，人生是认真的，威廉。盖斯林回来了没有？”
 
 ===Original===
 William, who had been gasping throughout this harangue, for the intellectual pressure of Marriott’s conversation (of which there was always plenty) was generally too much for him, caught thankfully at the last remark as being the only intelligible one uttered up to present date, and made answer﻿—
@@ -26,9 +26,9 @@ Marriott vanished, and William, slightly dazed, went about his professional duti
 ===Chinese===
 马里奥特这篇宏论从头到尾听得威廉直倒气——马里奥特谈话的脑力压强（向来充足）一般而言总叫他消受不起——末尾这句总算唯一听得明白，他赶紧抓住，答道——
 
-「盖斯林先生他上球场去咧，马里奥特先生。他半拉钟头前来的。」
+“盖斯林先生他上球场去咧，马里奥特先生。他半拉钟头前来的。”
 
-「哦！好。谢了。再见，威廉。替我向厨娘致意，还有，千万别太卖力气。想想看，你要是得了心脏病可怎么好。可怕！可不能这么干，威廉。」
+“哦！好。谢了。再见，威廉。替我向厨娘致意，还有，千万别太卖力气。想想看，你要是得了心脏病可怎么好。可怕！可不能这么干，威廉。”
 
 马里奥特一闪而没，威廉微微发懵，重又干他的本职去了。马里奥特走到庭园里找盖斯林。本学期盖斯林是莱斯特宿舍的头儿，接替卸任的雷诺兹（Reynolds），而马里奥特是二号人物，与他合用一间书房。莱斯特宿舍在贝克福德名声不佳，尽管它在板球杯和足球杯的争夺中通常都在候选之列。问题在于，除盖斯林、马里奥特、一个名叫里斯（Reece）的——学校一队的守门员——或许再加另外两人之外，莱斯特宿舍的高年级生不是一批好料。对全校大多数人而言——他们衡量一个人的人品，主要看他在板球场和足球场上的能耐——进莱斯特宿舍似乎是件极美的事。那年他们拿了宿舍足球杯的亚军，这学期板球杯也很可能落到他们手里。然而在知情的少数人中间，大家都知道这宿舍正经历着一段不体面的时期。一个宿舍要么好，要么坏，难得能兼具两种体制的长处。莱斯特宿舍是坏的。
 
@@ -42,13 +42,13 @@ The Rev. James Beckett, the Headmaster of Beckford, had formed a very fair estim
 “Now, you know, Gethryn﻿—another muffin? Help yourself. You know, Reynolds﻿—well, he was a capital boy in his way, capital, and I’m sure we shall all miss him very much﻿—*but* he was not a good head of a House. He was weak. Much too weak. Too easygoing. You must avoid that, Gethryn. Reynolds.﻿ ﻿…” And much more in the same vein. Gethryn left the room half an hour later full of muffins and good resolutions. He met Marriott at the fives-courts.
 
 ===Chinese===
-这一部分要归咎于接连几任不济事的首席级长，一部分归咎于莱斯特本人，他心是好的，人却软弱。他精神上是乐意的，可他的意志没有精神。遇到不该继续下去的事情，他总能有法子视而不见，于是那些事情继续了下去。总而言之，除非盖斯林的治理能起强心剂的作用，莱斯特宿舍的日子不好过。
+这一部分要归咎于接连几任不济事的首席级长，一部分归咎于莱斯特本人，他心是好的，人却软弱。他的心愿倒是挺足，无奈意志却毫无意气。遇到不该继续下去的事情，他总能有法子视而不见，于是那些事情继续了下去。总而言之，除非盖斯林的治理能起强心剂的作用，莱斯特宿舍的日子不好过。
 
 然而，当权的诸位把改善的希望寄托在盖斯林身上。他在六年级、足球一队和板球一队。而且他的骨架里生来装有脊梁骨，他一旦拿定主意要办一件事，那件事多半就办成了。
 
 贝克福德的校长、可敬的詹姆斯·贝克特牧师（the Rev. James Beckett），对盖斯林的能耐早已有一份相当公允的估计。当马里奥特正在球场上为那失踪的一位搜遍全场时，这位可敬的人正坐在校长书房里，右手一杯茶，左手一个吃了一半的松饼，茶水与智慧同时吸纳。讲话的主要是校长。他巧妙地把话题引到了正题上，一旦抵达，便不再离开。他这篇宏文的主题是莱斯特宿舍的堕落。
 
-「你瞧，盖斯林——再来一个松饼？自己动手。你知道，雷诺兹——唔，他按他那套来说是个顶好的孩子，顶好，我确信我们大家都会非常想念他——*可是*他不是当宿舍头儿的好材料。他软弱。太软弱了。太好说话。你可千万别这样，盖斯林。雷诺兹……」以及同一调门的大篇后续。半小时后盖斯林离开房间，满肚子松饼，满脑子决心。他在墙手球场遇见了马里奥特。
+“你瞧，盖斯林——再来一个松饼？自己动手。你知道，雷诺兹——唔，他按他那套来说是个顶好的孩子，顶好，我确信我们大家都会非常想念他——*可是*他不是当宿舍头儿的好材料。他软弱。太软弱了。太好说话。你可千万别这样，盖斯林。雷诺兹……”以及同一调门的大篇后续。半小时后盖斯林离开房间，满肚子松饼，满脑子决心。他在墙手球场遇见了马里奥特。
 
 ===Original===
 “Where have you been to?” asked Marriott. “I’ve been looking for you all over the shop.”
@@ -62,15 +62,15 @@ The Rev. James Beckett, the Headmaster of Beckford, had formed a very fair estim
 “You know,” said Marriott confidentially, “he asked me in, but I told him it wasn’t good enough. I said that if he would consent to make his tea with water that wasn’t two degrees below lukewarm, and bring on his muffins cooked instead of raw, and supply some butter to eat with them, I might look him up now and then. Otherwise it couldn’t be done at the price. But what did he want you for, really?”
 
 ===Chinese===
-「你上哪儿去了？」马里奥特问。「我满世界找你。」
+“你上哪儿去了？”马里奥特问。“我满世界找你。”
 
-「我和我这位校长朋友，」盖斯林说，「刚私下共享了一壶茶。」
+“我和我这位校长朋友，”盖斯林说，“刚私下共享了一壶茶。”
 
-「真的？他和气吗？」
+“真的？他和气吗？”
 
-「和气极了。」
+“和气极了。”
 
-「你知道，」马里奥特推心置腹地说，「他也请了我，可我告诉他不够格。我说，只要他肯答应沏茶别用只差两度不到温吞的水，端上来的松饼别是生的而是烤熟的，再配点黄油佐餐，我或许偶尔去拜访拜访他。否则这个价钱免谈。不过，他找你到底干什么？」
+“你知道，”马里奥特推心置腹地说，“他也请了我，可我告诉他不够格。我说，只要他肯答应沏茶别用只差两度不到温吞的水，端上来的松饼别是生的而是烤熟的，再配点黄油佐餐，我或许偶尔去拜访拜访他。否则这个价钱免谈。不过，他找你到底干什么？”
 
 ===Original===
 “He was ragging me about the House. Quite right, too. You know, there’s no doubt about it, Leicester’s does want bucking up.”
@@ -84,15 +84,15 @@ The Rev. James Beckett, the Headmaster of Beckford, had formed a very fair estim
 He produced a letter from his pocket. “Don’t you bar chaps who show you their letters?” he said. “This was written by an aunt of mine. I don’t want to inflict the whole lot on you. Just look at line four. You see what she says: ‘A boy is coming to Mr. Leicester’s House this term, whom I particularly wish you to befriend. He is the son of a great friend of a friend of mine, and is a nice, bright little fellow, very jolly and full of spirits.’ ”
 
 ===Chinese===
-「他为宿舍的事训了我一顿。训得也对。你知道，莱斯特宿舍确实需要打打气，这没什么可怀疑的。」
+“他为宿舍的事训了我一顿。训得也对。你知道，莱斯特宿舍确实需要打打气，这没什么可怀疑的。”
 
-「我们要拿板球杯的，」马里奥特为辩护方发言。
+“我们要拿板球杯的，”马里奥特为辩护方发言。
 
-「也许吧。若不是中间隔着那几个宿舍的话。尤其是学校宿舍（School House）和杰夫森宿舍（Jephson's）。可不管怎么说，我不是那个意思。比赛是没问题的。问题是——」
+“也许吧。若不是中间隔着那几个宿舍的话。尤其是学校宿舍（School House）和杰夫森宿舍（Jephson's）。可不管怎么说，我不是那个意思。比赛是没问题的。问题是——”
 
-「也就是所谓道德上的*只可意会*，」马里奥特说，「那个不成问题。等咱们下手就知道了。现在我要你那颗伟大的脑袋来对付的，是这封信。」
+“也就是所谓道德上的*只可意会*，”马里奥特说，“那个不成问题。等咱们下手就知道了。现在我要你那颗伟大的脑袋来对付的，是这封信。”
 
-他从口袋里掏出一封信。「你最烦给人看信的家伙，对吧？」他说。「这是我一位姑妈写的。我不想拿全文折磨你。只看第四行。你瞧她写的：『本学期有个男孩要来莱斯特先生的宿舍，我特别希望你对他多多关照。他是我一位朋友的好友之子，是个讨人喜欢、机灵的小家伙，快快活活，精力充沛。』」
+他从口袋里掏出一封信。“你最烦给人看信的家伙，对吧？”他说。“这是我一位姑妈写的。我不想拿全文折磨你。只看第四行。你瞧她写的：‘本学期有个男孩要来莱斯特先生的宿舍，我特别希望你对他多多关照。他是我一位朋友的好友之子，是个讨人喜欢、机灵的小家伙，快快活活，精力充沛。’”
 
 ===Original===
 “That means,” interpolated Gethryn grimly, “that he is up to the eyes in pure, undiluted cheek, and will want kicking after every meal and before retiring to rest. Go on.”
@@ -106,13 +106,13 @@ He produced a letter from his pocket. “Don’t you bar chaps who show you thei
 Gethryn scrutinized the document with care.
 
 ===Chinese===
-「这意思是说，」盖斯林冷冷插话，「这家伙的无礼纯粹是不掺假的浓缩货，得每顿饭后外加就寝前各踢一脚。接着念。」
+“这意思是说，”盖斯林冷冷插话，“这家伙的无礼纯粹是不掺假的浓缩货，得每顿饭后外加就寝前各踢一脚。接着念。”
 
-「他的名字是——」
+“他的名字是——”
 
-「嗯？」
+“嗯？”
 
-「问题就出在这儿。写到这儿，手稿变得完全无法辨认。我猜教名是珀西（Percy）。也可能叫理查德（Richard），不过我赌珀西。让我犯难的是姓。依我看是麦考（MacCow），不过看这孩子的分上，我盼望不是。我把信拿给我那位在牛津的哥哥看了。他咬定是沃森（Watson），可一再追问之下，又改口含糊成桑迪斯（Sandys）。你也不妨贡献一点高见。你看是什么？」
+“问题就出在这儿。写到这儿，手稿变得完全无法辨认。我猜教名是珀西（Percy）。也可能叫理查德（Richard），不过我赌珀西。让我犯难的是姓。依我看是麦考（MacCow），不过看这孩子的分上，我盼望不是。我把信拿给我那位在牛津的哥哥看了。他咬定是沃森（Watson），可一再追问之下，又改口含糊成桑迪斯（Sandys）。你也不妨贡献一点高见。你看是什么？”
 
 盖斯林仔细审视了这份文件。
 
@@ -128,15 +128,15 @@ Gethryn scrutinized the document with care.
 “Miss Jones,” he said, when they had reached the House, “have you on your list of new boys a sportsman of the name of MacCow or Watson? I am also prepared to accept Sandys or Duncan. The Christian name is either Richard or Percy. There, that gives you a fairly wide field to choose from.”
 
 ===Chinese===
-「开头是个 D。这个你看得出来。」
+“开头是个 D。这个你看得出来。”
 
-「嗯？」
+“嗯？”
 
-「第二个字母是 a 或者 u。我明白了。当然是。是邓肯（Duncan）。」
+“第二个字母是 a 或者 u。我明白了。当然是。是邓肯（Duncan）。”
 
-「是吗？」马里奥特将信将疑。「那好，咱们去问问宿舍女管家，看她知道点什么。」
+“是吗？”马里奥特将信将疑。“那好，咱们去问问宿舍女管家，看她知道点什么。”
 
-「琼斯小姐（Miss Jones），」到了宿舍，他说，「你的新生名单上，有没有一位姓麦考或者沃森的运动员？桑迪斯或邓肯我也照收。教名不是理查德就是珀西。好了，这下你挑的余地相当宽了。」
+“琼斯小姐（Miss Jones），”到了宿舍，他说，“你的新生名单上，有没有一位姓麦考或者沃森的运动员？桑迪斯或邓肯我也照收。教名不是理查德就是珀西。好了，这下你挑的余地相当宽了。”
 
 ===Original===
 “There’s a P. V. Wilson on the list,” said the matron, after an inspection of that document.
@@ -150,13 +150,13 @@ Gethryn scrutinized the document with care.
 They strolled out on to the field again.
 
 ===Chinese===
-「名单上有个 P. V. 威尔逊（P. V. Wilson）。」女管家查过那份名单后说。
+“名单上有个 P. V. 威尔逊（P. V. Wilson）。”女管家查过那份名单后说。
 
-「准是这位了，」马里奥特说。「多谢。想必他还没到吧？」
+“准是这位了，”马里奥特说。“多谢。想必他还没到吧？”
 
-「对，还没到。到现在为止就你们俩。」
+“对，还没到。到现在为止就你们俩。”
 
-「哦！那等他真来了，我总得去见见。回头我再下来等他。」
+“哦！那等他真来了，我总得去见见。回头我再下来等他。”
 
 两人又踱回球场。
 
@@ -174,17 +174,17 @@ They strolled out on to the field again.
 “Something of the sort.”
 
 ===Chinese===
-「关于给宿舍打气的既定方针，」马里奥特说，「这可是桩相当大的工程。」
+“关于给宿舍打气的既定方针，”马里奥特说，“这可是桩相当大的工程。”
 
-「可不是。我也这么想。咱们该有一段极其够劲的痛快时光。这活儿非干不可。老头子跟我讲话的架势，赶上好几个亲爹了。」
+“可不是。我也这么想。咱们该有一段极其够劲的痛快时光。这活儿非干不可。老头子跟我讲话的架势，赶上好几个亲爹了。”
 
-「他说什么了？」
+“他说什么了？”
 
-「哦，一大堆东西。」
+“哦，一大堆东西。”
 
-「我知道。他有没有顺带提到，雷诺兹是这个所谓世界上头一号的大笨蛋？」
+“我知道。他有没有顺带提到，雷诺兹是这个所谓世界上头一号的大笨蛋？”
 
-「诸如此类吧。」
+“诸如此类吧。”
 
 ===Original===
 “So I should think. The late Reynolds was a perfect specimen of the gelatine-backboned worm. That’s not my own, but it’s the only description of him that really suits. Monk and Danvers and the mob in general used to do what they liked with him. Talking of Monk, when you embark on your tour of moral agitation, I should advise you to start with him.”
@@ -198,15 +198,15 @@ They strolled out on to the field again.
 “Yes. He and Danvers are both leaving. Monk’s going to Heidelberg to study German, and Danvers is going into his pater’s business in the City. I got that from Waterford.”
 
 ===Chinese===
-「我也这么想。已故的雷诺兹是凝胶脊梁虫的完美标本。这话不是我发明的，可只有这个描述才真正贴切。蒙克（Monk）、丹弗斯（Danvers）还有那帮乌合之众，从前想把他怎么样就怎么样。说到蒙克，等你着手进行道德鼓动巡回之时，我建议你从他开刀。」
+“我也这么想。已故的雷诺兹是凝胶脊梁虫的完美标本。这话不是我发明的，可只有这个描述才真正贴切。蒙克（Monk）、丹弗斯（Danvers）还有那帮乌合之众，从前想把他怎么样就怎么样。说到蒙克，等你着手进行道德鼓动巡回之时，我建议你从他开刀。”
 
-「对，还有丹弗斯。他俩半斤八两。可惜这俩偏都是那么好的击球手。看到有人像蒙克那样把球一记记穿透门后守场区，你没法不觉得此人身上总有点什么。」
+“对，还有丹弗斯。他俩半斤八两。可惜这俩偏都是那么好的击球手。看到有人像蒙克那样把球一记记穿透滑位区，你没法不觉得此人身上总有点什么。”
 
-「是有点什么，」马里奥特说，「而且全不是好东西。我看不惯这人。他黏糊。这个词专属他。而且他用香水论加仑地用。谢天谢地，这是他最后一学期了。」
+“是有点什么，”马里奥特说，“而且全不是好东西。我看不惯这人。他黏糊。这个词专属他。而且他用香水论加仑地用。谢天谢地，这是他最后一学期了。”
 
-「真的？我可从没听说。」
+“真的？我可从没听说。”
 
-「真的。他和丹弗斯都要走。蒙克要去海德堡（Heidelberg）学德语，丹弗斯要进城进他老爸的公司。这是沃特福德（Waterford）告诉我的。」
+“真的。他和丹弗斯都要走。蒙克要去海德堡（Heidelberg）学德语，丹弗斯要进城进他老爸的公司。这是沃特福德（Waterford）告诉我的。”
 
 ===Original===
 “Waterford is another beast,” said Gethryn thoughtfully. “I suppose he’s not leaving by any chance?”
@@ -220,15 +220,15 @@ He handed Gethryn an envelope.
 “Letter, Bishop,” he said. Gethryn was commonly known as the Bishop, owing to a certain sermon preached in the College chapel some five years before, in aid of the Church Missionary Society, in which the preacher had alluded at frequent intervals to another Gethryn, a bishop, who, it appeared, had a see, and did much excellent work among the heathen at the back of beyond. Gethryn’s friends and acquaintances, who had been alternating between “Ginger”﻿—Gethryn’s hair being inclined to redness﻿—and “Sneg,” a name which utterly baffles the philologist, had welcomed the new name warmly, and it had stuck ever since. And, after all, there are considerably worse names by which one might be called.
 
 ===Chinese===
-「沃特福德是另一头畜生，」盖斯林若有所思地说。「他总不至于也要走了吧？」
+“沃特福德是另一头畜生，”盖斯林若有所思地说。“他总不至于也要走了吧？”
 
-「据我所知不会。可没了蒙克和丹弗斯，他就什么都不是了。他不过是那家字号里跑腿打杂的。他们一走，他就垮。咱们现在往宿舍溜达去，好不好？喂！我们独一无二的里斯！喂，里斯！」
+“据我所知不会。可没了蒙克和丹弗斯，他就什么都不是了。他不过是那家字号里跑腿打杂的。他们一走，他就垮。咱们现在往宿舍溜达去，好不好？喂！我们独一无二的里斯！喂，里斯！”
 
-「喂！」新来的人说。里斯是个古怪而沉默的家伙，全校人人都认识他到某一点为止，越过那一点还认识他的寥寥无几。他跟最小的学仆讲话，与向校长致辞，态度一模一样。他颇给人一种印象：不是在想两个星期以后的事，就是在不用棋盘解一道棋题。论外形，他偏矮偏瘦。他在六年级，是个用功而踏实的人。说实在的，若不是因为他从孩提最早期起便惯于像天使一般守三柱门，按行话讲，他差点就要被归为书呆子了。对一位好捕手，人们可以宽恕很多。
+“喂！”新来的人说。里斯是个古怪而沉默的家伙，全校人人都认识他到某一点为止，越过那一点还认识他的寥寥无几。他跟最小的学仆讲话，与向校长致辞，态度一模一样。他颇给人一种印象：不是在想两个星期以后的事，就是在不用棋盘解一道棋题。论外形，他偏矮偏瘦。他在六年级，是个用功而踏实的人。说实在的，若不是因为他从孩提最早期起便惯于像天使一般守三柱门，按行话讲，他差点就要被归为书呆子了。对一位好捕手，人们可以宽恕很多。
 
 他递给盖斯林一个信封。
 
-「信，主教。」他说。盖斯林通称「主教」（the Bishop），起因是五年前大学校教堂里为教会传道会（Church Missionary Society）募捐而讲的那篇道。讲道人在道中频频提及另一位盖斯林——一位主教——此人据称坐拥一个教区，在极偏远之地对异教徒做了大量出色的工作。盖斯林的亲友故旧们，此前一直在「金吉」（Ginger——盖斯林的头发偏红）和「斯内格」（Sneg——一个完全难倒语文学家的名字）之间摇摆不定，热烈欢迎了这个新名字，此后它便叫开了。再说了，天底下叫人难听得多的大有人在。
+“信，主教。”他说。盖斯林通称“主教”（the Bishop），起因是五年前大学校教堂里为教会传道会（Church Missionary Society）募捐而讲的那篇道。讲道人在道中频频提及另一位盖斯林——一位主教——此人据称坐拥一个教区，在极偏远之地对异教徒做了大量出色的工作。盖斯林的亲友故旧们，此前一直在“金吉”（Ginger——盖斯林的头发偏红）和“斯内格”（Sneg——一个完全难倒语文学家的名字）之间摇摆不定，热烈欢迎了这个新名字，此后它便叫开了。再说了，天底下叫人难听得多的大有人在。
 
 ===Original===
 “What the dickens!” he said, as he finished reading the letter.
@@ -242,21 +242,21 @@ He handed Gethryn an envelope.
 “No, it’s not that. It’s only an uncle of mine who’s coming down here. He’s coming tomorrow, and I’m to meet him. The uncanny part of it is that I’ve never heard of him before in my life.”
 
 ===Chinese===
-「搞什么名堂！」他读完信说。
+“搞什么名堂！”他读完信说。
 
-「把最坏的消息招了吧，」马里奥特说。「你这样吊足了我们的胃口，出于起码的礼数，现在总得念出来。」
+“把最坏的消息招了吧，”马里奥特说。“你这样吊足了我们的胃口，出于起码的礼数，现在总得念出来。”
 
-「行！不是什么私信。是我一位姑妈写来的。」
+“行！不是什么私信。是我一位姑妈写来的。”
 
-「看来姑妈真是供过于求，」马里奥特说。「你这位代言人要发表什么高见？*她*是不是也要往这个快乐的集体里塞一个快快活活、精力充沛的小家伙？」
+“看来姑妈真是供过于求，”马里奥特说。“你这位代言人要发表什么高见？*她*是不是也要往这个快乐的集体里塞一个快快活活、精力充沛的小家伙？”
 
-「不，不是那回事。只是我一位叔叔要来这儿。他明天到，我得去接他。邪门的地方在于，我这辈子从没听说过这个人。」
+“不，不是那回事。只是我一位叔叔要来这儿。他明天到，我得去接他。邪门的地方在于，我这辈子从没听说过这个人。”
 
 ===Original===
 “That reminds me of a story I heard﻿—” began Reece slowly. Reece’s observations were not frequent, but when they came, did so for the most part in anecdotal shape. Somebody was constantly doing something which reminded him of something he had heard somewhere from somebody. The unfortunate part of it was that he exuded these reminiscences at such a leisurely rate of speed that he was rarely known to succeed in finishing any of them. He resembled those serial stories which appear in papers destined at a moderate price to fill an obvious void, and which break off abruptly at the third chapter, owing to the premature decease of the said periodicals. On this occasion Marriott cut in with a few sage remarks on the subject of uncles as a class. “Uncles,” he said, “are tricky. You never know where you’ve got ’em. You think they’re going to come out strong with a sovereign, and they make it a shilling without a blush. An uncle of mine once gave me a threepenny bit. If it hadn’t been that I didn’t wish to hurt his feelings, I should have flung it at his feet. Also I particularly wanted threepence at the moment. Is your uncle likely to do his duty, Bishop?”
 
 ===Chinese===
-「这倒让我想起一个我听来的故事——」里斯慢吞吞地开讲。里斯的发言不勤，可一旦发言，大多以掌故的形态出现。总有人在做某件事，让他想起他从前从什么人那里听来的某件事。糟糕的是，他泄露这些回忆的速度闲散到那种地步，以致据知他极少成功讲完过其中任何一个。他酷似那些连载小说——登在立志以适中价格填补明显空白的报纸上，连载到第三章便因上述刊物的夭折而戛然中断。这回马里奥特横插进来，就叔叔这个阶层发表了几句审慎的高见。「叔叔，」他说，「是狡猾的。你永远摸不透他们的路数。你以为他们要慷慨解囊掏一枚沙弗林了，他们却面不改色地给一先令。我有位叔叔有回给了我一枚三便士硬币。要不是不愿伤他的感情，我差点把它摔在他脚边。再说，我当时恰好特别缺那三便士。你那位叔叔肯尽本分吗，主教？」
+“这倒让我想起一个我听来的故事——”里斯慢吞吞地开讲。里斯的发言不勤，可一旦发言，大多以掌故的形态出现。总有人在做某件事，让他想起他从前从什么人那里听来的某件事。糟糕的是，他泄露这些回忆的速度闲散到那种地步，以致据知他极少成功讲完过其中任何一个。他酷似那些连载小说——登在立志以适中价格填补明显空白的报纸上，连载到第三章便因上述刊物的夭折而戛然中断。这回马里奥特横插进来，就叔叔这个阶层发表了几句审慎的高见。“叔叔，”他说，“是狡猾的。你永远摸不透他们的路数。你以为他们要慷慨解囊掏一枚金镑了，他们却面不改色地给一先令。我有位叔叔有回给了我一枚三便士硬币。要不是不愿伤他的感情，我差点把它摔在他脚边。再说，我当时恰好特别缺那三便士。你那位叔叔肯尽本分吗，主教？”
 
 ===Original===
 “I tell you I don’t know the man. Never heard of him. I thought I knew every uncle on the list, but I can’t place this one. However, I suppose I shall have to meet him.”
@@ -268,11 +268,11 @@ He handed Gethryn an envelope.
 They went upstairs to Marriott’s study, which was also Gethryn’s. Two in a study was the rule at Beckford, though there were recluses who lived alone, and seemed to enjoy it.
 
 ===Chinese===
-「我都说了我不认识这个人。从没听说过。我原以为名单上每个叔叔我都认得，可这位我对不上号。不过，我想我总得去接他。」
+“我都说了我不认识这个人。从没听说过。我原以为名单上每个叔叔我都认得，可这位我对不上号。不过，我想我总得去接他。”
 
-「那当然，」两人进宿舍时马里奥特说；「我们应当永远力求仁厚，哪怕对最微贱的人也是。万一呢，你懂的。那位无名氏说不定在澳洲靠羊还是什么发了大财。大多数叔叔都来自澳洲。要不然他就是哪家托拉斯的大老板，在美元里打滚。他什么都可能是。咱们沏茶去吧，主教。来，里斯。」
+“那当然，”两人进宿舍时马里奥特说；“我们应当永远力求仁厚，哪怕对最微贱的人也是。万一呢，你懂的。那位无名氏说不定在澳洲靠羊还是什么发了大财。大多数叔叔都来自澳洲。要不然他就是哪家托拉斯的大老板，在美元里打滚。他什么都可能是。咱们沏茶去吧，主教。来，里斯。”
 
-「看着你们俩吃我不介意，」盖斯林说，「可我自己加入不了。今天下午我已经吸纳了三磅出头的校长级松饼。不过别管我。」
+“看着你们俩吃我不介意，”盖斯林说，“可我自己加入不了。今天下午我已经吸纳了三磅出头的校长级松饼。不过别管我。”
 
 他们上楼到马里奥特的书房，那也是盖斯林的。贝克福德的规矩是一间书房住两人，尽管也有独居的隐士，而且似乎乐在其中。
 
@@ -288,11 +288,11 @@ When the festive board had ceased to groan, and the cake, which Marriott’s mot
 ===Chinese===
 等到盛宴的桌面不再呻吟，马里奥特母亲原指望撑两个星期的蛋糕已被糟蹋得只剩昔日尊容的一堆残骸，马里奥特想起了他姑妈的朋友的朋友的儿子，便下楼去侦查，不多时独自回来，显然满载新闻。
 
-「怎么样？」盖斯林说。「他没来？」
+“怎么样？”盖斯林说。“他没来？”
 
-「来了一点点，」马里奥特说，「就一点点。我下到学仆室，一开门就察觉气氛里有一种异样的静止。平常那儿的吵闹都能用刀切。我四下一看，屋里显然是空的。随后我望见地平线上一个古怪的物体。你碰巧认识一个姓斯金纳的吗？」
+“来了一点点，”马里奥特说，“就一点点。我下到学仆室，一开门就察觉气氛里有一种异样的静止。平常那儿的吵闹都能用刀切。我四下一看，屋里显然是空的。随后我望见地平线上一个古怪的物体。你碰巧认识一个姓斯金纳的吗？”
 
-「亲爱的伙计！」盖斯林说。斯金纳（Skinner）是某种少年版的莫里亚蒂教授，犯罪界的拿破仑。他浑身散发罪恶的气息。他以自己的恶行为乐。倘若某位寝室级长夜里被某种鬼才的精巧装置吵得睡不着——那种装置把最小风险与最大噪音结合得恰到好处——那么这东西准是斯金纳设计的。又如某位教员在练习网上战战兢兢地朝前推球，球道又糟糕，被学校快球手戈斯林（Gosling）一球接一球气若游丝地砸进小肋骨，回头看那阵祝贺此番表演的沙哑大笑是谁发的，他就会看见两码开外的斯金纳，正与一位面目同样凶恶的朋友谈得入神。简言之，一言以蔽之，唯一贴切的词是：他就是斯金纳。
+“亲爱的伙计！”盖斯林说。斯金纳（Skinner）是某种少年版的莫里亚蒂教授，犯罪界的拿破仑。他浑身散发罪恶的气息。他以自己的恶行为乐。倘若某位寝室级长夜里被某种鬼才的精巧装置吵得睡不着——那种装置把最小风险与最大噪音结合得恰到好处——那么这东西准是斯金纳设计的。又如某位教员在练习网上战战兢兢地朝前推球，球道又糟糕，被学校快球手戈斯林（Gosling）一球接一球气若游丝地砸进小肋骨，回头看那阵祝贺此番表演的沙哑大笑是谁发的，他就会看见两码开外的斯金纳，正与一位面目同样凶恶的朋友谈得入神。简言之，一言以蔽之，唯一贴切的词是：他就是斯金纳。
 
 ===Original===
 “Well?” said Reece.
@@ -300,9 +300,9 @@ When the festive board had ceased to groan, and the cake, which Marriott’s mot
 “Skinner,” proceeded Marriott, “was seated in a chair, bleeding freely into a rather dirty pocket-handkerchief. His usual genial smile was hampered by a cut lip, and his right eye was blacked in the most graceful and pleasing manner. I made tender inquiries, but could get nothing from him except grunts. So I departed, and just outside the door I met young Lee, and got the facts out of him. It appears that P. V. Wilson, my aunt’s friend’s friend’s son, entered the fags’ room at four-fifteen. At four-fifteen-and-a-half, punctually, Skinner was observed to be trying to rag him. Apparently the great Percy has no sense of humour, for at four-seventeen he got tired of it, and hit Skinner crisply in the right eyeball, blacking the same as per illustration. The subsequent fight raged gorily for five minutes odd, and then Wilson, who seems to be a professional pugilist in disguise, landed what my informant describes as three corkers on his opponent’s proboscis. Skinner’s reply was to sit down heavily on the floor, and give him to understand that the fight was over, and that for the next day or two his face would be closed for alterations and repairs. Wilson thereupon harangued the company in well-chosen terms, tried to get Skinner to shake hands, but failed, and finally took the entire crew out to the shop, where they made pigs of themselves at his expense. I have spoken.”
 
 ===Chinese===
-「然后呢？」里斯说。
+“然后呢？”里斯说。
 
-「斯金纳，」马里奥特继续道，「当时坐在一把椅子里，正往一块相当脏的手帕里大出血。他那惯常的亲切微笑因嘴唇破了个口子而受阻，右眼则以最优雅、最悦目的方式乌青了一大片。我温柔地询问，可只换来几声咕哝。于是我撤离，刚出门就撞见小李（Lee），从他嘴里套出了全部事实。事情的经过是：P. V. 威尔逊，我姑妈的朋友的朋友的儿子，于四点一刻进入学仆室。四点一刻过半分，分秒不差，有人目睹斯金纳企图作弄他。显然，伟大的珀西毫无幽默感，因为到四点十七分他腻烦了，干净利索地一拳打在斯金纳的右眼珠上，将其打成如上所述的乌青。随后的大战血战了五分钟有零，接着威尔逊——他似乎是位化了装的职业拳击手——照我这位情报员的说法，朝对手的鼻子结结实实擂了三记重炮。斯金纳的回应是沉重地坐到地板上，让他明白战斗已经结束，而且未来一两天内他的脸将停止营业，进行改装整修。威尔逊随即用字斟句酌的言辞向全体在场者发表了演说，试着让斯金纳握手，未果，最后带着全体人马去了小卖部，让他们花他的钱大吃大嚼了个痛快。吾言毕矣。」
+“斯金纳，”马里奥特继续道，“当时坐在一把椅子里，正往一块相当脏的手帕里大出血。他那惯常的亲切微笑因嘴唇破了个口子而受阻，右眼则以最优雅、最悦目的方式乌青了一大片。我温柔地询问，可只换来几声咕哝。于是我撤离，刚出门就撞见小李（Lee），从他嘴里套出了全部事实。事情的经过是：P. V. 威尔逊，我姑妈的朋友的朋友的儿子，于四点一刻进入学仆室。四点一刻过半分，分秒不差，有人目睹斯金纳企图作弄他。显然，伟大的珀西毫无幽默感，因为到四点十七分他腻烦了，干净利索地一拳打在斯金纳的右眼珠上，将其打成如上所述的乌青。随后的大战血战了五分钟有零，接着威尔逊——他似乎是位化了装的职业拳击手——照我这位情报员的说法，朝对手的鼻子结结实实擂了三记重炮。斯金纳的回应是沉重地坐到地板上，让他明白战斗已经结束，而且未来一两天内他的脸将停止营业，进行改装整修。威尔逊随即用字斟句酌的言辞向全体在场者发表了演说，试着让斯金纳握手，未果，最后带着全体人马去了小卖部，让他们花他的钱大吃大嚼了个痛快。吾言毕矣。”
 
 ===Original===
 “And that’s the kid you’ve got to look after,” said Reece, after a pause.
@@ -310,11 +310,11 @@ When the festive board had ceased to groan, and the cake, which Marriott’s mot
 “Yes,” said Marriott. “What I maintain is that I require a kid built on those lines to look after me. But you ought to go down and see Skinner’s eye sometime. It’s a beautiful bit of work.”
 
 ===Chinese===
-「这就是你要照看的那个小孩，」半晌，里斯说。
+“这就是你要照看的那个小孩，”半晌，里斯说。
 
-「是啊，」马里奥特说。「我的主张是，该照看人的是我，得给我弄个照这个路数打造的小孩。不过你们哪天该下去看看斯金纳的眼睛。那是一件漂亮的作品。」
+“是啊，”马里奥特说。“我的主张是，我正需要一个照这路数打造的小孩来照看我呢。不过你们哪天该下去看看斯金纳的眼睛。那是一件漂亮的作品。”
 
-## II Introduces an Unusual Uncle / 二、介绍一位不同寻常的叔叔
+## II Introduces an Unusual Uncle / 第二章 介绍一位不同寻常的叔叔
 
 ===Original===
 On the following day, at nine o’clock, the term formally began. There is nothing of Black Monday about the first day of term at a public school. Black Monday is essentially a private school institution.
@@ -322,9 +322,9 @@ On the following day, at nine o’clock, the term formally began. There is nothi
 At Beckford the first day of every term was a half holiday. During the morning a feeble pretence of work was kept up, but after lunch the school was free, to do as it pleased and to go where it liked. The nets were put up for the first time, and the School professional emerged at last from his winter retirement with his, “Coom *right* out to ’em, sir, right forward,” which had helped so many Beckford cricketers to do their duty by the School in the field. There was one net for the elect, the remnants of last year’s Eleven and the “probables” for this season, and half a dozen more for lesser lights.
 
 ===Chinese===
-第二天九点，学期正式开始。公学开学第一天里没有半点「黑色星期一」的意味。黑色星期一从根本上说，是私立走读学校的特产。
+第二天九点，学期正式开始。公学开学第一天里没有半点“黑色星期一”的意味。黑色星期一从根本上说，是私立学校的特产。
 
-在贝克福德（Beckford），每学期第一天都是半天假。上午还勉强装出一副上课的样子，午饭之后全校便自由了，爱干什么干什么，爱去哪儿去哪儿。击球网第一次支了起来，校队的职业教练终于结束他的冬季蛰居，重新露面，嘴里念着他那句「可劲儿往球上迎喽，先生，可劲儿往前送喽」——多少年来，正是这句话帮着一代代贝克福德球手在球场上为学校尽了本分。有一张网是给精英们留的，即去年一队的余部和本赛季的「有望入选者」；另外六张归亮度较低的星星们用。
+在贝克福德（Beckford），每学期第一天都是半天假。上午还勉强装出一副上课的样子，午饭之后全校便自由了，爱干什么干什么，爱去哪儿去哪儿。击球网第一次支了起来，校队的职业教练终于结束他的冬季蛰居，重新露面，嘴里念着他那句“可劲儿往球上迎喽，先生，可劲儿往前送喽”——多少年来，正是这句话帮着一代代贝克福德球手在球场上为学校尽了本分。有一张网是给精英们留的，即去年一队的余部和本赛季的“有望入选者”；另外六张归亮度较低的星星们用。
 
 ===Original===
 At the first net Norris was batting to the bowling of Gosling, a long, thin day boy, Gethryn, and the professional—as useful a trio as any school batsman could wish for. Norris was captain of the team this year, a sound, stylish bat, with a stroke after the manner of Tyldesley between cover and mid-off, which used to make Miles the professional almost weep with joy. But today he had evidently not quite got into form. Twice in successive balls Gosling knocked his leg stump out of the ground with yorkers, and the ball after that, Gethryn upset his middle with a beauty.
@@ -334,17 +334,17 @@ At the first net Norris was batting to the bowling of Gosling, a long, thin day 
 “Can’t see ’em a bit today. Bowled, Bishop.”
 
 ===Chinese===
-第一张网里，诺里斯（Norris）正对着三人的投球练击球：戈斯林（Gosling）——一个瘦长条的走读生——盖斯林（Gethryn），还有职业教练——随便哪个校级击球手想要这么一套称手的三角组合，也就莫过于此了。诺里斯今年是队长，击球稳健而有派头，在掩护位与中前卫之间有一手蒂尔德斯利（Tyldesley）式的打法，常令职业教练迈尔斯（Miles）喜得几乎落泪。可今天他显然还没进入状态。戈斯林接连两球用约克球把他的腿侧柱打飞出地，紧接着下一球，盖斯林又一记妙球掀翻了他的中间柱。
+第一张网里，诺里斯（Norris）正对着三人的投球练击球：戈斯林（Gosling）——一个瘦长条的走读生——盖斯林（Gethryn），还有职业教练——随便哪个校级击球手想要这么一套称手的三角组合，也就莫过于此了。诺里斯今年是队长，击球稳健而有派头，在掩护位与中前卫之间有一手蒂尔德斯利（Tyldesley）式的打法，常令职业教练迈尔斯（Miles）喜得几乎落泪。可今天他显然还没进入状态。戈斯林接连两球用贴地球把他的腿侧柱打飞出地，紧接着下一球，盖斯林又一记妙球掀翻了他的中间柱。
 
-「帽子戏法喽，诺里斯。」戈斯林嚷道。
+“帽子戏法喽，诺里斯。”戈斯林嚷道。
 
-「今天压根儿看不见球。投杀得漂亮，主教。」
+“今天压根儿看不见球。投杀得漂亮，主教。”
 
 ===Original===
 A second teaser from Gethryn had almost got through his defence. The Bishop was undoubtedly a fine bowler. Without being quite so fast as Gosling, he nevertheless contrived to work up a very considerable speed when he wished to, and there was always something in every ball he bowled which made it necessary for the batsman to watch it all the way. In matches against other schools it was generally Gosling who took the wickets. The batsmen were bothered by his pace. But when the M.C.C. or the Incogniti came down, bringing seasoned county men who knew what fast bowling really was, and rather preferred it on the whole to slow, then Gethryn was called upon.
 
 ===Chinese===
-盖斯林又一记刁球险些穿透他的防守。主教无疑是一位优秀的投球手。他虽不及戈斯林那么快，却也能在愿意的时候攒起相当可观的速度，而且他投出的每一球里总有点名堂，逼得击球手必须目送它走完全程。与别校比赛时，斩获得分柱的一般是戈斯林，击球手们被他的球速搅得心烦意乱。但等 M.C.C. 或者「无名氏队」（the Incogniti）莅临、带来那些深知快速投球为何物、而且总体上更偏爱快球胜过慢球的老练郡队球手时，就该盖斯林登场了。
+盖斯林又一记刁球险些穿透他的防守。主教无疑是一位优秀的投球手。他虽不及戈斯林那么快，却也能在愿意的时候攒起相当可观的速度，而且他投出的每一球里总有点名堂，逼得击球手必须目送它走完全程。与别校比赛时，斩获得分柱的一般是戈斯林，击球手们被他的球速搅得心烦意乱。但等 M.C.C. 或者“无名氏队”（the Incogniti）莅临、带来那些深知快速投球为何物、而且总体上更偏爱快球胜过慢球的老练郡队球手时，就该盖斯林登场了。
 
 ===Original===
 Most Beckfordians who did not play cricket on the first day of term went on the river. A few rode bicycles or strolled out into the country in couples, but the majority, amongst whom on this occasion was Marriott, sallied to the water and hired boats. Marriott was one of the six old cricket colours—the others were Norris, Gosling, Gethryn, Reece, and Pringle of the School House—who formed the foundation of this year’s Eleven. He was not an ornamental bat, but stood quite alone in the matter of tall hitting. Twenty minutes of Marriott when in form would often completely alter the course of a match. He had been given his colours in the previous year for making exactly a hundred in sixty-one minutes against the Authentics when the rest of the team had contributed ninety-eight. The Authentics made a hundred and eighty-four, so that the School just won; and the story of how there were five men out in the deep for him, and how he put the slow bowler over their heads and over the ropes eight times in three overs, had passed into a school legend.
@@ -352,7 +352,7 @@ Most Beckfordians who did not play cricket on the first day of term went on the 
 But today other things than cricket occupied his attention. He had run Wilson to earth, and was engaged in making his acquaintance, according to instructions received.
 
 ===Chinese===
-开学第一天不打板球的贝克福德人，多数都上了河。少数人骑自行车，或成双成对地遛达到乡间去，但大多数人——这回马里奥特（Marriott）也在其中——都涌到水边雇船。马里奥特是六名保有队色的老队员之一——其余五位是诺里斯、戈斯林、盖斯林、里斯，以及学校宿舍的普林格尔（Pringle）——他们是今年一队的班底。他击球不算好看，但在高打高击这件事上独步全校。状态好的马里奥特打上二十分钟，常常能彻底扭转一场比赛的走向。他的队色是去年得的：对「正宗队」（the Authentics）一战，他恰好在六十一分钟里打满一百分，而队里其他人合计贡献了九十八分。正宗队拿下一百八十四分，学校队险胜；至于对方如何布下五名深区野手对付他、他又如何在三个轮次里八次把慢速投球手的球打过这五人的头顶送出界绳，这一段佳话早已载入校内传说。
+开学第一天不打板球的贝克福德人，多数都上了河。少数人骑自行车，或成双成对地遛达到乡间去，但大多数人——这回马里奥特（Marriott）也在其中——都涌到水边雇船。马里奥特是六名保有队色的老队员之一——其余五位是诺里斯、戈斯林、盖斯林、里斯，以及学校宿舍的普林格尔（Pringle）——他们是今年一队的班底。他击球不算好看，但在高打高击这件事上独步全校。状态好的马里奥特打上二十分钟，常常能彻底扭转一场比赛的走向。他的队色是去年得的：对“正宗队”（the Authentics）一战，他恰好在六十一分钟里打满一百分，而队里其他人合计贡献了九十八分。正宗队拿下一百八十四分，学校队险胜；至于对方如何布下五名深区野手对付他、他又如何在三个轮次里八次把慢速投球手的球打过这五人的头顶送出界绳，这一段佳话早已载入校内传说。
 
 可今天占据他心神的不是板球。他把威尔逊（Wilson）逮了个正着，正依照接到的指示，着手与他结识。
 
@@ -368,15 +368,15 @@ Wilson confirmed the charge.
 “It is a true bill.”
 
 ===Chinese===
-「你是威尔逊吗？」他问，「P. V. 威尔逊？」
+“你是威尔逊吗？”他问，“P. V. 威尔逊？”
 
 威尔逊供认不讳。
 
-「我叫马里奥特。这几个字在你年轻的心里激起任何涟漪了吗？」
+“我叫马里奥特。这几个字在你年轻的心里激起任何涟漪了吗？”
 
-「哦，有。我老妈认识一个人，那人认识你姑妈。」
+“哦，有。我老妈认识一个人，那人认识你姑妈。”
 
-「情报属实。」
+“情报属实。”
 
 ===Original===
 “And she said you would look after me. I know you won’t have time, of course.”
@@ -394,17 +394,17 @@ Wilson grinned.
 Marriott nodded.
 
 ===Chinese===
-「她还说你会照应我。我知道你当然不会有空的。」
+“她还说你会照应我。我知道你当然不会有空的。”
 
-「我估计，你要多少照应，我的时间都够用。据我所知，你需要的照应不会多。你跟小斯金纳（Skinner）那档子事，都是真的吗？」
+“我估计，你要多少照应，我的时间都够用。据我所知，你需要的照应不会多。你跟小斯金纳（Skinner）那档子事，都是真的吗？”
 
 威尔逊咧嘴一笑。
 
-「我确实跟一个叫斯金纳的家伙小小吵了一架。」他承认道。
+“我确实跟一个叫斯金纳的家伙小小吵了一架。”他承认道。
 
-「斯金纳也是这么觉得的。」马里奥特说，「到底为什么事？」
+“斯金纳也是这么觉得的。”马里奥特说，“到底为什么事？”
 
-「哦，他自己蠢呗。」威尔逊含糊地说。
+“哦，他自己蠢呗。”威尔逊含糊地说。
 
 马里奥特点点头。
 
@@ -420,15 +420,15 @@ Marriott nodded.
 “It’s easy enough. I’ll tell you what to do. Anyhow, you probably won’t steer any worse than I row, so let’s go and get a boat out, and I’ll try and think of a few more words of wisdom for your benefit.”
 
 ===Chinese===
-「他准会。这人我了解。我看你往后跟斯金纳不会有什么大麻烦。对了，这学期你归我使唤。夏天用不着干多少活，就是闲逛逛，去小卖部跑跑腿买点饼干什么的，仅此而已。而且，当然有分寸——书房随你进出。」
+“他准会。这人我了解。我看你往后跟斯金纳不会有什么大麻烦。对了，这学期你归我使唤。夏天用不着干多少活，就是闲逛逛，去小卖部跑跑腿买点饼干什么的，仅此而已。而且，当然有分寸——书房随你进出。”
 
-「明白了。」威尔逊感激地说。这前景颇为宜人。
+“明白了。”威尔逊感激地说。这前景颇为宜人。
 
-「哦对了，一队比赛前，偶尔用白泥给我擦擦板球靴，也是你的殊荣。你会喜欢这活儿的。会掌船舵吗？」
+“哦对了，一队比赛前，偶尔用白泥给我擦擦板球靴，也是你的殊荣。你会喜欢这活儿的。会掌船舵吗？”
 
-「大概不会。从来没试过。」
+“大概不会。从来没试过。”
 
-「容易得很。我会教你怎么弄。反正你掌舵多半不会比我划桨更糟，走，咱们去雇条船，我再想想还能为你憋出几句金玉良言来。」
+“容易得很。我会教你怎么弄。反正你掌舵多半不会比我划桨更糟，走，咱们去雇条船，我再想想还能为你憋出几句金玉良言来。”
 
 ===Original===
 At the nets Norris had finished his innings, and Pringle was batting in his stead. Gethryn had given up his ball to Baynes, who bowled slow leg-breaks, and was the most probable of the probables above-mentioned. He went to where Norris was taking off his pads, and began to talk to him. Norris was the head of Jephson’s House, and he and the Bishop were very good friends, in a casual sort of way. If they did not see one another for a couple of days, neither of them broke his heart. Whenever, on the other hand, they did meet, they were always glad, and always had plenty to talk about. Most school friendships are of that description.
@@ -438,11 +438,11 @@ At the nets Norris had finished his innings, and Pringle was batting in his stea
 “I did feel rather fit,” said he. “But I don’t think half those that got you would have taken wickets in a match. You aren’t in form yet.”
 
 ===Chinese===
-网球场那边，诺里斯已打完他的局，普林格尔替他上了场。盖斯林把球让给了贝恩斯（Baynes）——此人投慢速腿转球，是上述「有望入选者」里最有希望的一位。他走到正在卸护腿垫的诺里斯身边，攀谈起来。诺里斯是杰夫森宿舍（Jephson’s）的舍长，他和主教交情很好，好得颇为随缘。两人若两三天不见面，谁也不伤心；反过来，见了面却总是高兴，总有无穷的话可谈。校园里的交情，多半是这个样子。
+击球网那边，诺里斯已打完他的局，普林格尔替他上了场。盖斯林把球让给了贝恩斯（Baynes）——此人投慢速腿转球，是上述“有望入选者”里最有希望的一位。他走到正在卸护腿垫的诺里斯身边，攀谈起来。诺里斯是杰夫森宿舍（Jephson’s）的舍长，他和主教交情很好，好得颇为随缘。两人若两三天不见面，谁也不伤心；反过来，见了面却总是高兴，总有无穷的话可谈。校园里的交情，多半是这个样子。
 
-「你今天投的球够辣的。」诺里斯说。盖斯林在他身边坐下，用挑剔的眼光审视起普林格尔的表现来。
+“你今天投的球够辣的。”诺里斯说。盖斯林在他身边坐下，用挑剔的眼光审视起普林格尔的表现来。
 
-「自觉状态确实不错，」他说，「不过干掉你的那些球，一多半在正式比赛里未必拿得下三柱门。你还没进状态呢。」
+“自觉状态确实不错，”他说，“不过干掉你的那些球，一多半在正式比赛里未必拿得下三柱门。你还没进状态呢。”
 
 ===Original===
 “I tell you what it is, Bishop,” said Norris, “I believe I’m going to be a rank failure this season. Being captain does put one off.”
@@ -454,13 +454,13 @@ At the nets Norris had finished his innings, and Pringle was batting in his stea
 “Don’t,” said Gethryn pathetically. “The only time I’ve ever felt as if I really was going to make that century. By Jove, see that drive? Pringle seems all right.”
 
 ===Chinese===
-「跟你说句实话吧，主教，」诺里斯说，「我看我这个赛季八成要一败涂地。当队长这事儿真叫人分心。」
+“跟你说句实话吧，主教，”诺里斯说，“我看我这个赛季八成要一败涂地。当队长这事儿真叫人分心。”
 
-「别犯傻了，老兄。才在网前练了一天，你怎么可能下结论？」
+“别犯傻了，老兄。才在网前练了一天，你怎么可能下结论？”
 
-「说不清。反正我心里焦躁得要命。好像每输一场球都是我个人的罪过。去年约翰·布朗（John Brown）当队长的时候就没这事。好样的老约翰！你还记得查彻斯特（Charchester）那场他害你被迫出局的事吗？」
+“说不清。反正我心里焦躁得要命。好像每输一场球都是我个人的罪过。去年约翰·布朗（John Brown）当队长的时候就没这事。好样的老约翰！你还记得查彻斯特（Charchester）那场他害你被迫出局的事吗？”
 
-「别提了。」盖斯林悲切地说，「那是我这辈子唯一一次觉得一百分真要到手了。天哪，瞧那一记抽击！普林格尔看着还行。」
+“别提了。”盖斯林悲切地说，“那是我这辈子唯一一次觉得一百分真要到手了。天哪，瞧那一记抽击！普林格尔看着还行。”
 
 ===Original===
 “Yes, you know, he’ll simply walk into his Blue when he goes up to the Varsity. What do you think of Baynes?”
@@ -472,13 +472,13 @@ Mr. Jephson looked after the School cricket.
 “Yes, I believe he rather fancies him,” said Norris. “Says he ought to do some big things if we get any rain. Hullo, Pringle, are you coming out?”
 
 ===Chinese===
-「是啊，你知道，他将来上了大学，那枚『蓝』准是手到擒来。你看贝恩斯怎么样？」
+“是啊，你知道，他将来上了大学，那枚‘蓝’准是手到擒来。你看贝恩斯怎么样？”
 
-「在他那种球道上应该相当管用。杰夫森（Jephson）觉得他好。」
+“在他那种球道上应该相当管用。杰夫森（Jephson）觉得他好。”
 
 校队的板球事务正是由杰夫森先生照管的。
 
-「是啊，我相信他挺看好这小子，」诺里斯说，「说只要下场雨，他该能干出几番大事业。哟，普林格尔，你这是要出来？」
+“是啊，我相信他挺看好这小子，”诺里斯说，“说只要下场雨，他该能干出几番大事业。哟，普林格尔，你这是要出来？”
 
 ===Original===
 “All right. Thanks. Oh, by Jove, though, I forgot. I can’t. I’ve got to go down to the station to meet an uncle of mine.”
@@ -490,13 +490,13 @@ Mr. Jephson looked after the School cricket.
 “Oh! Right you are! Sammy, do you want a knock?”
 
 ===Chinese===
-「好。谢了。哦，糟了，天哪，我忘了。我不行。我得去车站接我一位叔叔。」
+“好。谢了。哦，糟了，天哪，我忘了。我不行。我得去车站接我一位叔叔。”
 
-「他今天跑来干什么？怎么不等我们有点像样的比赛再来看？」
+“他今天跑来干什么？怎么不等我们有点像样的比赛再来看？”
 
-「不知道。这人八成是个疯子。反正我得去接他，现在就去换衣服的话，时间刚刚好。」
+“不知道。这人八成是个疯子。反正我得去接他，现在就去换衣服的话，时间刚刚好。”
 
-「哦！行！萨米（Sammy），想不想上去打两下？」
+“哦！行！萨米（Sammy），想不想上去打两下？”
 
 ===Original===
 Samuel Wilberforce Gosling, known to his friends and admirers as Sammy, replied that he did not. All he wanted now, he said, was a drink, or possibly two drinks, and a jolly good rest in the shade somewhere. Gosling was one of those rare individuals who cultivate bowling at the expense of batting, a habit the reverse of what usually obtains in schools.
@@ -524,9 +524,9 @@ It was an hour’s easy walking between Horton, the nearest station to Beckford,
 Gethryn strolled to the gate, where the stationmaster’s son stood at the receipt of custom to collect the tickets. His uncle was to arrive by this train, and if he did so arrive, must of necessity pass this way before leaving the platform. The train panted in, pulled up, whistled, and puffed out again, leaving three people behind it. One of these was a woman of sixty (approximately), the second a small girl of ten, the third a young gentleman in a top hat and Etons, who carried a bag, and looked as if he had seen the hollowness of things, for his face wore a bored, supercilious look. His uncle had evidently not arrived, unless he had come disguised as an old woman, an act of which Gethryn refused to believe him capable.
 
 ===Chinese===
-「三点五十六分的车进站了吗？」他问霍顿站上那位独力照应旅客需求的孤零零的门房。
+“三点五十六分的车进站了吗？”他问霍顿站上那位独力照应旅客需求的孤零零的门房。
 
-「这就进站喽，佬儿。」门房答道，随即以一种灵感附体的狂热补上一句：「霍顿！霍顿车站！霍顿！」同时以极大的热情和气力摇起铃来。
+“这就进站喽，佬儿。”门房答道，随即以一种灵感附体的狂热补上一句：“霍顿！霍顿车站！霍顿！”同时以极大的热情和气力摇起铃来。
 
 盖斯林遛达到检票口，站长的公子正立在那儿执行收票的关税大权。他叔叔该搭这班车到，倘若真到，离开站台前势必得打这道关卡经过。火车喘息着进站，停稳，鸣笛，又喷着气开走了，身后留下三个人。其一是位六十岁上下的妇人，其二是个十岁的小姑娘，第三位是位头戴大礼帽、身着伊顿装的年轻绅士，手里拎着提包，一副看破万丈红尘的模样，脸上挂着倦怠而倨傲的神情。他叔叔显然没到——除非人家化了装改扮成一位老太太，而这种行径，盖斯林不肯相信他干得出来。
 
@@ -538,9 +538,9 @@ He enquired as to the next train that was expected to arrive from London. The st
 He registered a silent wish concerning the uncle who had brought him a long three miles out of his way with nothing to show at the end of it, and was just turning to leave the station, when the top-hatted small boy, who had been hovering round the group during the conversation, addressed winged words to him. These were the winged words—
 
 ===Chinese===
-他询问下一班预计从伦敦方向来的车。站长的公子拿不准，但可以去问门房——门房的大名似乎是约翰尼（Johnny）。约翰尼毫不费力地给出了正确答案：「是七点半，先生，星期六除外，星期六是八点。」
+他询问下一班预计从伦敦方向来的车。站长的公子拿不准，但可以去问门房——门房的大名似乎是约翰尼（Johnny）。约翰尼毫不费力地给出了正确答案：“是七点半，先生，星期六除外，星期六是八点。”
 
-「多谢。」主教说，「这该死的家伙，至少也该拍封电报来。」
+“多谢。”主教说，“这该死的家伙，至少也该拍封电报来。”
 
 他就在心里默默许了个愿，对象是那位害他白跑了整整三英里冤枉路、到头来两手空空的叔叔；正要转身出站，那位戴大礼帽的小个子少年——方才谈话期间一直在人群边上打转——向他发来了一番带翼之言。带翼之言如下——
 
@@ -556,15 +556,15 @@ This affair, thought the Bishop, was beginning to assume an uncanny aspect.
 “How the dickens did you know that?” he said.
 
 ===Chinese===
-「我说，你是在找人吗？」主教盯着他瞧，那眼神活像博物学家盯着一只新发现的昆虫物种。
+“我说，你是在找人吗？”主教盯着他瞧，那眼神活像博物学家盯着一只新发现的昆虫物种。
 
-「是。」他说，「怎么？」
+“是。”他说，“怎么？”
 
-「你叫盖斯林吗？」
+“你叫盖斯林吗？”
 
 这事，主教心想，开始显出一种邪门儿的气象了。
 
-「你到底是怎么知道的？」他说。
+“你到底是怎么知道的？”他说。
 
 ===Original===
 “Oh, then you are Gethryn? That’s all right. I was told you were going to be here to meet this train. Glad to make your acquaintance. My name’s Farnie. I’m your uncle, you know.”
@@ -574,11 +574,11 @@ This affair, thought the Bishop, was beginning to assume an uncanny aspect.
 “Your uncle. U-n, un; c-l-e—kul. Uncle. Fact, I assure you.”
 
 ===Chinese===
-「哦，这么说你真是盖斯林？那就对了。人家告诉我你会到这儿来接这班车。幸会幸会。我叫法尼（Farnie）。我是你叔叔，知道吧。」
+“哦，这么说你真是盖斯林？那就对了。人家告诉我你会到这儿来接这班车。幸会幸会。我叫法尼（Farnie）。我是你叔叔，知道吧。”
 
-「我的什么？」主教咕的一声呛了出来。
+“我的什么？”主教咕的一声呛了出来。
 
-「你的叔叔。U-n，un；c-l-e——kle。Uncle，叔叔。我向你保证，是事实。」
+“你的叔叔。U-n，un；c-l-e——kul。Uncle，叔叔。我向你保证，是事实。”
 
 ## III The Uncle Makes Himself at Home / 第三章 叔叔安顿下来
 
@@ -597,7 +597,7 @@ Then the demoralized Bishop remembered. He had heard of his juvenile uncle, but 
 
 “千真万确，”那位镇定自若的少年说。“你妈是我姐。你算算，保准对得上。听着。设甲为乙、丙之女，婚配——不对，你听我说。你四岁那年，我出生。明白？”
 
-这时方寸大乱的“主教”才想了起来。他听说过自己有这么个年幼的舅舅，可那些传闻没给他留下多少印象。在此之前，两人的足迹从未交会。
+这时方寸大乱的“主教”才想了起来。他听说过自己有这么个年幼的叔叔，可那些传闻没给他留下多少印象。在此之前，两人的足迹从未交会。
 
 
 
@@ -616,7 +616,7 @@ Up till now Gethryn had scarcely realized that his uncle was actually coming to 
 
 “是啊。想着你兴许想了解了解。我说，到贝克福德还有多远，怎么个走法？”
 
-直到这时，盖斯林才咂摸出味儿来：他这位舅舅是当真要来学校长住了。这几句话让他把事实看了个通透。
+直到这时，盖斯林才咂摸出味儿来：他这位叔叔是当真要来学校长住了。这几句话让他把事实看了个通透。
 
 
 
@@ -639,11 +639,11 @@ The thought of having his footsteps perpetually dogged by an uncle four years yo
 
 一想到自己身后要永远跟条尾巴——一个比他小四岁、且显然脸皮功夫颇为精湛的少年——他就乐不起来。
 
-“那当然，”他舅舅说。“不然你以为我打算干什么？在站台上扎营？”
+“那当然，”他叔叔说。“不然你以为我打算干什么？在站台上扎营？”
 
 “你分在哪个宿舍？”
 
-“莱斯特舍。”
+“莱斯特宿舍。”
 
 
 
@@ -658,9 +658,9 @@ The worst had happened. The bitter cup was full, the iron neatly inserted in Get
 
 ===Chinese===
 
-最坏的情形成了真。苦杯斟到了满溢，一根烧红的铁条利利索索插进了盖斯林的灵魂。他就算在最悲观的时刻，也没像现在这样把即将到来的学期想得如此灰暗。他舅舅注意到他热情缺缺，把这归因于对方替自己担忧。
+最坏的情形成了真。苦杯斟到了满溢，一根烧红的铁条利利索索插进了盖斯林的灵魂。他就算在最悲观的时刻，也没像现在这样把即将到来的学期想得如此灰暗。他叔叔注意到他热情缺缺，把这归因于对方替自己担忧。
 
-“怎么了？”他问。“莱斯特舍不行吗？莱斯特是个混蛋？”
+“怎么了？”他问。“莱斯特宿舍不行吗？莱斯特是个混蛋？”
 
 “不是。他是个再正派不过的人。那宿舍挺好。至少这学期会挺好。我刚才只是想起了别的事。”
 
@@ -708,7 +708,7 @@ And before Gethryn could quite realize that he, the head of Leicester’s, the s
 
 “好啊，那你倒是说说看，我拖着行李，你指望我怎么走完四英里？拜托你别闹了。”
 
-还没等盖斯林完全反应过来——他，莱斯特舍的舍长、全校第二好的投球手、四个赛季以来全校最好的中路三分卫——竟被一个十四岁的少年、一个乳臭未干的小毛孩，用不容分说的口吻告诫“别闹”，这位冒犯者已经跑去跟马车夫搭话，进了报复够不着的射程。盖斯林一分钟比一分钟确信：这不是寻常的小毛孩。
+还没等盖斯林完全反应过来——他，莱斯特宿舍的舍长、全校第二好的投球手、四个赛季以来全校最好的中路三分卫——竟被一个十四岁的少年、一个乳臭未干的小毛孩，用不容分说的口吻告诫“别闹”，这位冒犯者已经跑去跟马车夫搭话，进了报复够不着的射程。盖斯林一分钟比一分钟确信：这不是寻常的小毛孩。
 
 
 
@@ -748,7 +748,7 @@ The cabman, apparently accepting the situation as one of those slings and arrows
 
 “哦，闭嘴吧，”法尼说。“要搭车吗，盖斯林？”
 
-这句话说出口，与其说是平等相待，不如说带着一种轻飘飘的施主腔，听得“主教”血往上撞。但他本打算往他舅舅脑袋里灌几句金玉良言，便没有拒绝这份好意。
+这句话说出口，与其说是平等相待，不如说带着一种轻飘飘的施主腔，听得“主教”血往上撞。但他本打算往他叔叔脑袋里灌几句金玉良言，便没有拒绝这份好意。
 
 马车夫显然把这一局面归入了无人能幸免的命运之矢一类，往车座上一坐，一磕马儿，朝学院驶去。
 
@@ -831,7 +831,7 @@ Farnie effected a masterly counter-stroke. He pretended not to be able to hear. 
 
 “你那臭不要脸的贫嘴，麻烦收一收，”盖斯林说。
 
-“得嘞！”法尼欢快地说。于是，只剩下车轮吱嘎尖叫的寂静，重新笼罩了马车。随后盖斯林寻思，一个新孩子头一天进大学校就往死里踩，未免太不厚道，便开始搜肠刮肚找几句安抚话。“听着，”他说，“你在贝克福德会过得不错的，我估摸。莱斯特舍是个挺像样的宿舍。再说，你也不用怕挨欺负。如今的学校里早没那一套了。”
+“得嘞！”法尼欢快地说。于是，只剩下车轮吱嘎尖叫的寂静，重新笼罩了马车。随后盖斯林寻思，一个新孩子头一天进大学校就往死里踩，未免太不厚道，便开始搜肠刮肚找几句安抚话。“听着，”他说，“你在贝克福德会过得不错的，我估摸。莱斯特宿舍是个挺像样的宿舍。再说，你也不用怕挨欺负。如今的学校里早没那一套了。”
 
 
 
@@ -877,7 +877,7 @@ For a moment Gethryn’s only feeling was one of unmixed envy. Previously he had
 
 ===Chinese===
 
-有那么一刻，盖斯林心里只有一种不掺假的艳羡。此前他一直觉得自己一学期三十先令已算腰缠万贯。当然，那种揣着金锭来上学的传奇人物他也听过，只是从未亲眼得见。可过了一阵他渐渐醒悟：对一个公学新生来说——尤其是在前任舍长雷诺兹（Reynolds）及其历任前任治下已然变成这副光景的莱斯特舍——钱太多，未必不是一种祸事。
+有那么一刻，盖斯林心里只有一种不掺假的艳羡。此前他一直觉得自己一学期三十先令已算腰缠万贯。当然，那种揣着金锭来上学的传奇人物他也听过，只是从未亲眼得见。可过了一阵他渐渐醒悟：对一个公学新生来说——尤其是在前任舍长雷诺兹（Reynolds）及其历任前任治下已然变成这副光景的莱斯特宿舍——钱太多，未必不是一种祸事。
 
 “这么多钱你究竟怎么弄到手的？”他问。
 
@@ -904,13 +904,13 @@ This ingenious, if slightly unscrupulous, feat gave Gethryn an insight into his 
 
 ===Chinese===
 
-这一手法纵有几分缺德，却不失精巧，让盖斯林对他舅舅的品性有了一个此前一直空缺的认识。他开始明白，自己预先备好的那番道德训导怕是用不上了。显而易见，这位少年照顾自己绰绰有余。不过，即便是一位莫里亚蒂教授（Professor Moriarty）的坯子，先听听针对盖斯林的头号眼中钉蒙克（Monk）的警告也没什么坏处，于是“主教”便开始发布那道警告。
+这一手法纵有几分缺德，却不失精巧，让盖斯林对他叔叔的品性有了一个此前一直空缺的认识。他开始明白，自己预先备好的那番道德训导怕是用不上了。显而易见，这位少年照顾自己绰绰有余。不过，即便是一位莫里亚蒂教授（Professor Moriarty）的坯子，先听听针对盖斯林的头号眼中钉蒙克（Monk）的警告也没什么坏处，于是“主教”便开始发布那道警告。
 
-“这个嘛，”他说，“看得出，你照顾自己完全没问题，这我认了。不过有一条忠告我确实给得了。你到了莱斯特舍，要是有个面色发绿、笑容油腻的家伙凑上来管你叫‘老—伙—计’，还要跟你结拜永恒的友谊，你就告诉他：不够格。踩扁他！”
+“这个嘛，”他说，“看得出，你照顾自己完全没问题，这我认了。不过有一条忠告我确实给得了。你到了莱斯特宿舍，要是有个面色发绿、笑容油腻的家伙凑上来管你叫‘老—伙—计’，还要跟你结拜永恒的友谊，你就告诉他：不够格。踩扁他！”
 
 “多谢，”法尼说。“这位和善的买卖人是哪路神仙？”
 
-“一个叫芒克的。闻香味你就能认出他。哪天你发现四周的空气闻着跟科隆香水厂似的，那就是芒克在附近了。你别跟他沾任何关系。”
+“一个叫蒙克的。闻香味你就能认出他。哪天你发现四周的空气闻着跟科隆香水厂似的，那就是蒙克在附近了。你别跟他沾任何关系。”
 
 “你好像很不喜欢这位先生。”
 
@@ -964,7 +964,7 @@ Have you ever, asks a modern philosopher, gone upstairs in the dark, and trodden
 
 “被开了，”回答言简意赅。
 
-有位现代哲人问过：你可曾在黑灯瞎火里上楼，一脚踩在并不存在的最后一级台阶上？盖斯林听到这个意外披露时的感受，与那种感受一模一样。更糟的是，他心里腾起一股强烈的欲望：哈罗究竟为何觉得应当礼送他舅舅出境。
+有位现代哲人问过：你可曾在黑灯瞎火里上楼，一脚踩在并不存在的最后一级台阶上？盖斯林听到这个意外披露时的感受，与那种感受一模一样。更糟的是，他心里腾起一股强烈的欲望：哈罗究竟为何觉得应当礼送他叔叔出境。
 
 “为什么？”他刚起头，又慌忙接下去，“我是说，你怎么离开惠灵顿的？”
 
@@ -1012,7 +1012,7 @@ Gethryn went to the junior study. Farnie was holding forth to a knot of fags at 
 
 ===Chinese===
 
-马里奥特乐了，而且并不掩饰。他笑够了——这费了些工夫——之后，送给“主教”一条非常高明的忠告。“我要是你，”他说，“就想法把这事儿捂住。这事儿滑稽透了，可要是没人知道这小毛孩是你舅舅，我看你的日子会好过些。舍长身后跟着个幼年舅舅到处晃，弟兄们怕是要乐不可支，你管起宿舍来兴许就费劲了。我不会说出去，别处看来也没人知道。去跟那小子通个气。哦对了，我说，他姓什么？要是姓盖斯林，你就完了。除非你乐意发誓说他是个表弟。”
+马里奥特乐了，而且并不掩饰。他笑够了——这费了些工夫——之后，送给“主教”一条非常高明的忠告。“我要是你，”他说，“就想法把这事儿捂住。这事儿滑稽透了，可要是没人知道这小毛孩是你叔叔，我看你的日子会好过些。舍长身后跟着个幼年叔叔到处晃，弟兄们怕是要乐不可支，你管起宿舍来兴许就费劲了。我不会说出去，别处看来也没人知道。去跟那小子通个气。哦对了，我说，他姓什么？要是姓盖斯林，你就完了。除非你乐意发誓说他是个表弟。”
 
 “不；他姓法尼，谢天谢地。”
 
@@ -1039,23 +1039,23 @@ As for Farnie, he returned to the junior day-room whistling “Down South” in 
 
 ===Chinese===
 
-法尼走了出来，盖斯林随即向他说明：通盘考虑之下，尽管他为这层亲缘深感自豪，却并非绝对必要让全校都知道他是他舅舅。事实上，总的来说，不说反而更好。他听明白了吗？
+法尼走了出来，盖斯林随即向他说明：通盘考虑之下，尽管他为这层亲缘深感自豪，却并非绝对必要让全校都知道他是他叔叔。事实上，总的来说，不说反而更好。他听明白了吗？
 
 法尼谨表遵命，称自己确实听明白了，只是很遗憾，警告来得太迟了。
 
 “真对不住，”他说。“我一点没想到你想把这事儿瞒下。我哪能知道呢？我刚才正跟屋里几位讲这事呢。都是顶呱呱的好人。他们好像觉得挺逗。反正，我可不以这层亲戚关系为耻。至少眼下还不。”
 
-有那么一瞬，盖斯林似乎要开口。他死死盯着他舅舅——那小子立在门框里，一根兴高采烈的、冷静、镇定、浓缩的厚脸皮柱子。随后，仿佛认定自己所会的任何言语都不足以为此情此景增色，他默默抬起脚，加重语气，把自家血亲“踢”了出去。这套仪式完结，他依旧一言不发，上楼去了。
+有那么一瞬，盖斯林似乎要开口。他死死盯着他叔叔——那小子立在门框里，一根兴高采烈的、冷静、镇定、浓缩的厚脸皮柱子。随后，仿佛认定自己所会的任何言语都不足以为此情此景增色，他默默抬起脚，加重语气，把自家血亲“踢”了出去。这套仪式完结，他依旧一言不发，上楼去了。
 
-至于法尼，他回到低年级活动室，用轻快喜悦的调子吹着《南下》（"Down South"），又从随身带来的提篮里分发吃食，使他蒸蒸日上的人气进一步凝固。最后，上床就寝时，同寝室的伙伴缠着他讲故事，他便开讲了一个波洛克（Pollock）其人和一位通篇被称作“波罗人”（Porroh Man）的家伙的历史——前者使得后者身首异处，此后便日日夜夜被那颗头颅纠缠，那头颅不分昼夜（星期天和银行假日也不例外）倒悬于他眼前，咧着一个狰狞的笑。最后波洛克非常理智地自尽（细节惨不忍闻），寝室众人在压抑且受到教益的心情下向法尼道了谢，然后努力入睡，收效甚微。总之，法尼在贝克福德的头一晚上，堪称一场大捷。
+至于法尼，他回到低年级活动室，用轻快喜悦的调子吹着《南下》（Down South），又从随身带来的提篮里分发吃食，使他蒸蒸日上的人气进一步凝固。最后，上床就寝时，同寝室的伙伴缠着他讲故事，他便开讲了一个波洛克（Pollock）其人和一位通篇被称作“波罗人”（Porroh Man）的家伙的历史——前者使得后者身首异处，此后便日日夜夜被那颗头颅纠缠，那头颅不分昼夜（星期天和银行假日也不例外）倒悬于他眼前，咧着一个狰狞的笑。最后波洛克非常理智地自尽（细节惨不忍闻），寝室众人在压抑且受到教益的心情下向法尼道了谢，然后努力入睡，收效甚微。总之，法尼在贝克福德的头一晚上，堪称一场大捷。
 
-## IV Pringle Makes a Sporting Offer / 四 普林格尔发出一记运动家式的提议
+## IV Pringle Makes a Sporting Offer / 第四章 普林格尔发出一记运动家式的提议
 
 ===Original===
 Estimating it roughly, it takes a new boy at a public school about a week to find his legs and shed his skin of newness. The period is, of course, longer in the case of some and shorter in the case of others. Both Farnie and Wilson had made themselves at home immediately. In the case of the latter, directly the Skinner episode had been noised abroad, and it was discovered in addition that he was a promising bat, public opinion recognized that here was a youth out of the common run of new boys, and the Lower Fourth﻿—the form in which he had been placed on arrival﻿—took him to its bosom as an equal. Farnie’s case was exceptional. A career at Harrow, Clifton, and Wellington, however short and abruptly terminated, gives one some sort of grip on the way public school life is conducted. At an early date, moreover, he gave signs of what almost amounted to genius in the Indoor Game department. Now, success in the field is a good thing, and undoubtedly makes for popularity. But if you desire to command the respect and admiration of your fellow-beings to a degree stretched almost to the point of idolatry, make yourself proficient in the art of whiling away the hours of afternoon school. Before Farnie’s arrival, his form, the Upper Fourth, with the best intentions in the world, had not been skilful “raggers.” They had ragged in an intermittent, once-a-week sort of way. When, however, he came on the scene, he introduced a welcome element of science into the sport. As witness the following. Mr. Strudwick, the regular master of the form, happened on one occasion to be away for a couple of days, and a stopgap was put in in his place. The name of the stopgap was Mr. Somerville Smith. He and Farnie exchanged an unspoken declaration of war almost immediately. The first round went in Mr. Smith’s favour. He contrived to catch Farnie in the act of performing some ingenious breach of the peace, and, it being a Wednesday and a half-holiday, sent him into extra lesson. On the following morning, more by design than accident, Farnie upset an inkpot. Mr. Smith observed icily that unless the stain was wiped away before the beginning of afternoon school, there would be trouble. Farnie observed (to himself) that there would be trouble in any case, for he had hit upon the central idea for the most colossal “rag” that, in his opinion, ever was. After morning school he gathered the form around him, and disclosed his idea. The floor of the form-room, he pointed out, was some dozen inches below the level of the door. Would it not be a pleasant and profitable notion, he asked, to flood the floor with water to the depth of those dozen inches? On the wall outside the form-room hung a row of buckets, placed there in case of fire, and the lavatory was not too far off for practical purposes. Mr. Smith had bidden him wash the floor. It was obviously his duty to do so. The form thought so too. For a solid hour, thirty weary but enthusiastic reprobates laboured without ceasing, and by the time the bell rang all was prepared. The floor was one still, silent pool. Two caps and a few notebooks floated sluggishly on the surface, relieving the picture of any tendency to monotony. The form crept silently to their places along the desks. As Mr. Smith’s footsteps were heard approaching, they began to beat vigorously upon the desks, with the result that Mr. Smith, quickening his pace, dashed into the form-room at a hard gallop. The immediate results were absolutely satisfactory, and if matters subsequently (when Mr. Smith, having changed his clothes, returned with the Headmaster) did get somewhat warm for the thirty criminals, they had the satisfying feeling that their duty had been done, and a hearty and unanimous vote of thanks was passed to Farnie. From which it will be seen that Master Reginald Farnie was managing to extract more or less enjoyment out of his life at Beckford.
 
 ===Chinese===
-粗略估计，一个公立学校的新生大约需要一个星期来站稳脚跟、褪去那层「新」皮。当然，有的人周期长些，有的人短些。法尼（Farnie）和威尔逊（Wilson）两个却都是立刻就安顿自如了。就后者而言，斯金纳（Skinner）事件刚一传开，加上人们又发现他是个前途无量的击球手，舆论便认定此子绝非寻常新生可比，于是下四年级（Lower Fourth）——他入学时被编入的那个年级——便把他当平辈搂进了怀里。法尼的情况则属例外。在哈罗（Harrow）、克利夫顿（Clifton）和惠灵顿（Wellington）混过一段履历——不管多么短促、多么戛然而止——总能让人对公立学校的生活方式摸到几分门道。何况他早早便显出迹象，在「室内游戏」这一门上几乎堪称天才。要知道，在运动场上出风头是好事，无疑能博得人缘。可你若想把同侪的敬意与仰慕拔高到近乎偶像崇拜的地步，那就务必精通消磨下午课时这门艺术。法尼到来之前，他那个年级，上四年级（Upper Fourth），虽有一腔好意，捣乱的功夫却不到家。他们捣起乱来有一搭没一搭，一周顶多一回。然而他一登场，便给这项运动注入了可喜的科学要素。试举一例。该年级的正式教员斯特拉德威克先生（Mr. Strudwick）碰巧离校两天，来了位代课的顶缸先生。顶缸先生名叫萨默维尔·史密斯先生（Mr. Somerville Smith）。他和法尼几乎是当下便交换了一份不成文的宣战书。第一个回合史密斯先生获胜。他设法当场逮住法尼正在实施某项别出心裁的扰乱治安行为，又赶上那天是星期三、放半日假，便把他送进了留校补习。第二天早晨，法尼半属蓄谋半属失手，打翻了一瓶墨水。史密斯先生冷冷地宣布：若不及下午开课把污渍擦净，将有麻烦。法尼（对自己）宣布：反正麻烦是躲不掉的，因为他已经悟出了一个点子，依他之见堪称有史以来最恢宏的一场「大闹」。上午课后，他把全班召集到身边，公布了他的点子。他指出，教室的地板比门槛低一英尺上下。试问，把水灌进教室、灌满这一英尺深，岂非一桩既愉快又有益的妙计？教室外墙上挂着一排水桶，原是防火之用，而盥洗室的距离也不至于妨碍实务。史密斯先生吩咐他冲刷地板。显然，冲刷地板正是他的本分。全班也如此认为。整整一个钟头，三十个疲惫而狂热的顽童马不停蹄地苦干，铃声响起时一切就绪。地板成了一泓纹丝不动的静水。两顶帽子和几本笔记懒洋洋漂在水面，为这幅图景免于单调平添了几分意趣。全班沿着课桌悄无声息地各归其位。听得史密斯先生的脚步声渐近，他们开始使劲捶打课桌，结果史密斯先生脚下加紧，一路疾驰冲进教室。直接后果圆满得令人满意；至于后来事态（等史密斯先生换过衣服、同校长一起回来时）对那三十名罪犯确实变得有些火热，他们却怀着一股尽过本分的满足感，向法尼一致投了热烈的一票，以示谢忱。由此可见，雷金纳德·法尼小少爷（Master Reginald Farnie）在贝克福德（Beckford）的日子过得倒也有滋有味。
+粗略估计，一个公学的新生大约需要一个星期来站稳脚跟、褪去那层“新”皮。当然，有的人周期长些，有的人短些。法尼（Farnie）和威尔逊（Wilson）两个却都是立刻就安顿自如了。就后者而言，斯金纳（Skinner）事件刚一传开，加上人们又发现他是个前途无量的击球手，舆论便认定此子绝非寻常新生可比，于是下四年级（Lower Fourth）——他入学时被编入的那个年级——便把他当平辈搂进了怀里。法尼的情况则属例外。在哈罗（Harrow）、克利夫顿（Clifton）和惠灵顿（Wellington）混过一段履历——不管多么短促、多么戛然而止——总能让人对公学的生活方式摸到几分门道。何况他早早便显出迹象，在“室内游戏”这一门上几乎堪称天才。要知道，在运动场上出风头是好事，无疑能博得人缘。可你若想把同侪的敬意与仰慕拔高到近乎偶像崇拜的地步，那就务必精通消磨下午课时这门艺术。法尼到来之前，他那个年级，上四年级（Upper Fourth），虽有一腔好意，捣乱的功夫却不到家。他们捣起乱来有一搭没一搭，一周顶多一回。然而他一登场，便给这项运动注入了可喜的科学要素。试举一例。该年级的正式教员斯特拉德威克先生（Mr. Strudwick）碰巧离校两天，来了位代课的顶缸先生。顶缸先生名叫萨默维尔·史密斯先生（Mr. Somerville Smith）。他和法尼几乎是当下便交换了一份不成文的宣战书。第一个回合史密斯先生获胜。他设法当场逮住法尼正在实施某项别出心裁的扰乱治安行为，又赶上那天是星期三、放半日假，便把他送进了留校补习。第二天早晨，法尼半属蓄谋半属失手，打翻了一瓶墨水。史密斯先生冷冷地宣布：若不及下午开课把污渍擦净，将有麻烦。法尼（对自己）宣布：反正麻烦是躲不掉的，因为他已经悟出了一个点子，依他之见堪称有史以来最恢宏的一场“大闹”。上午课后，他把全班召集到身边，公布了他的点子。他指出，教室的地板比门槛低一英尺上下。试问，把水灌进教室、灌满这一英尺深，岂非一桩既愉快又有益的妙计？教室外墙上挂着一排水桶，原是防火之用，而盥洗室的距离也不至于妨碍实务。史密斯先生吩咐他冲刷地板。显然，冲刷地板正是他的本分。全班也如此认为。整整一个钟头，三十个疲惫而狂热的顽童马不停蹄地苦干，铃声响起时一切就绪。地板成了一泓纹丝不动的静水。两顶帽子和几本笔记懒洋洋漂在水面，为这幅图景免于单调平添了几分意趣。全班沿着课桌悄无声息地各归其位。听得史密斯先生的脚步声渐近，他们开始使劲捶打课桌，结果史密斯先生脚下加紧，一路疾驰冲进教室。直接后果圆满得令人满意；至于后来事态（等史密斯先生换过衣服、同校长一起回来时）对那三十名罪犯确实变得有些火热，他们却怀着一股尽过本分的满足感，向法尼一致投了热烈的一票，以示谢忱。由此可见，雷金纳德·法尼小少爷（Master Reginald Farnie）在贝克福德（Beckford）的日子过得倒也有滋有味。
 
 ===Original===
 Another person who was enjoying life was Pringle of the School House. The keynote of Pringle’s character was superiority. At an early period of his life﻿—he was still unable to speak at the time﻿—his grandmother had died. This is probably the sole reason why he had never taught that relative to suck eggs. Had she lived, her education in that direction must have been taken in hand. Baffled in this, Pringle had turned his attention to the rest of the human race. He had a rooted conviction that he did everything a shade better than anybody else. This belief did not make him arrogant at all, and certainly not offensive, for he was exceedingly popular in the School. But still there were people who thought that he might occasionally draw the line somewhere. Watson, the ground-man, for example, thought so when Pringle primed him with advice on the subject of preparing a wicket. And Langdale, who had been captain of the team five years before, had thought so most decidedly, and had not hesitated to say so when Pringle, then in his first term and aged twelve, had stood behind the First Eleven net and requested him peremptorily to “keep ’em down, sir, keep ’em down.” Indeed, the great man had very nearly had a fit on that occasion, and was wont afterwards to attribute to the effects of the shock so received a sequence of three “ducks” which befell him in the next three matches.
@@ -1063,7 +1063,7 @@ Another person who was enjoying life was Pringle of the School House. The keynot
 In short, in every department of life, Pringle’s advice was always (and generally unsought) at everybody’s disposal. To round the position off neatly, it would be necessary to picture him as a total failure in the practical side of all the subjects in which he was so brilliant a theorist. Strangely enough, however, this was not the case. There were few better bats in the School than Pringle. Norris on his day was more stylish, and Marriott not infrequently made more runs, but for consistency Pringle was unrivalled.
 
 ===Chinese===
-另一个日子过得有滋有味的人，是学校宿舍（School House）的普林格尔（Pringle）。普林格尔性格的主调是优越感。在他人生极早的一个阶段——当时他还不会说话——他的祖母去世了。这大概便是他始终没能教会那位长辈吮吸鸡蛋的唯一原因。她若还在世，那一方向的启蒙教育势必提上日程。此路受挫之后，普林格尔便把注意力转向了其余全人类。他有一条根深蒂固的信念：无论做什么，他都比别人略胜一筹。这种信念一点也不使他傲慢，更谈不上惹人厌恶，因为他在学校里人缘极好。不过仍有人认为，他偶尔也该有个分寸。比如场地管理员沃森（Watson），在普林格尔就如何整备球道对他谆谆施教之后，便作如是想。又如兰代尔（Langdale）——五年前的校队队长——更是斩钉截铁地作如是想，而且直言不讳。当年普林格尔入学头一个学期、年方十二，站在一队练习网后面，声色俱厉地勒令他「压低点，先生，压低点」，兰代尔当时几乎当场中风，事后还习惯性地把随后三场比赛里连吃三记「鸭蛋」归咎于这一惊吓的后遗症。
+另一个日子过得有滋有味的人，是学校宿舍（School House）的普林格尔（Pringle）。普林格尔性格的主调是优越感。在他人生极早的一个阶段——当时他还不会说话——他的祖母去世了。这大概便是他始终没能教会那位长辈吮吸鸡蛋的唯一原因。她若还在世，那一方向的启蒙教育势必提上日程。此路受挫之后，普林格尔便把注意力转向了其余全人类。他有一条根深蒂固的信念：无论做什么，他都比别人略胜一筹。这种信念一点也不使他傲慢，更谈不上惹人厌恶，因为他在学校里人缘极好。不过仍有人认为，他偶尔也该有个分寸。比如场地管理员沃森（Watson），在普林格尔就如何整备球道对他谆谆施教之后，便作如是想。又如兰代尔（Langdale）——五年前的校队队长——更是斩钉截铁地作如是想，而且直言不讳。当年普林格尔入学头一个学期、年方十二，站在一队练习网后面，声色俱厉地勒令他“压低点，先生，压低点”，兰代尔当时几乎当场中风，事后还习惯性地把随后三场比赛里连吃三记“鸭蛋”归咎于这一惊吓的后遗症。
 
 简而言之，在人生的每一个部门，普林格尔的忠告总是（而且多半是不请自来地）供众人取用。若要把这幅画像收个漂亮的尾，就得把他描绘成这么一号人：凡是他以理论大师自居的科目，实操一概稀烂。然而奇怪的是，事实并非如此。全校比普林格尔更好的击球手屈指可数。诺里斯（Norris）状态好的日子打得更漂亮，马里奥特（Marriott）得分也常常更多，但论稳定，普林格尔无人能敌。
 
@@ -1085,11 +1085,11 @@ It was while he was gloating silently in his study over the bat with which a gra
 “Poem? Oh, ah, I know.” Pringle had been in the Upper Fifth himself a year before, and he remembered that every summer term there descended upon that form a Bad Time in the shape of a poetry prize. A certain Indian potentate, the Rajah of Seltzerpore, had paid a visit to the school some years back, and had left behind him on his departure certain monies in the local bank, which were to be devoted to providing the Upper Fifth with an annual prize for the best poem on a subject to be selected by the Headmaster. Entrance was compulsory. The wily authorities knew very well that if it had not been, the entries for the prize would have been somewhat small. Why the Upper Fifth were so favoured in preference to the Sixth or Remove is doubtful. Possibly it was felt that, what with the Jones History, the Smith Latin Verse, the Robinson Latin Prose, and the De Vere Crespigny Greek Verse, and other trophies open only to members of the Remove and Sixth, those two forms had enough to keep them occupied as it was. At any rate, to the Upper Fifth the prize was given, and every year, three weeks after the commencement of the summer term, the Bad Time arrived.
 
 ===Chinese===
-「怎么啦？」他问。
+“怎么啦？”他问。
 
-「就这破诗的事，」洛里默说。
+“就这破诗的事，”洛里默说。
 
-「诗？哦，啊，我知道了。」普林格尔自己一年前也在上五年级待过，他记得每逢夏季学期，那个年级总会迎来一段「艰难时世」，其化身便是一个诗歌奖。数年前，某位印度君侯、塞尔泽普尔土王（the Rajah of Seltzerpore）造访学校，临行前在当地银行存下一笔款子，专门用来为上五年级设立年度奖金，奖掖最佳诗作，题目由校长（Headmaster）拟定。参赛是强制性的。狡猾的校方当局心里很清楚，若非如此，参赛作品势将寥寥。为什么偏偏眷顾上五年级而非六年级或移级班，个中缘由难以索解。或许校方觉得，琼斯历史奖、史密斯拉丁韵文奖、罗宾逊拉丁散文奖、德·维尔·克雷斯皮尼希腊韵文奖，连同其他只向移级班和六年级开放的各项锦标，已经够那两个年级忙的了。总之，奖金给了上五年级，而每年，夏季学期开学三周之后，「艰难时世」如期而至。
+“诗？哦，啊，我知道了。”普林格尔自己一年前也在上五年级待过，他记得每逢夏季学期，那个年级总会迎来一段“艰难时世”，其化身便是一个诗歌奖。数年前，某位印度君侯、塞尔泽普尔王公（the Rajah of Seltzerpore）造访学校，临行前在当地银行存下一笔款子，专门用来为上五年级设立年度奖金，奖掖最佳诗作，题目由校长（Headmaster）拟定。参赛是强制性的。狡猾的校方当局心里很清楚，若非如此，参赛作品势将寥寥。为什么偏偏眷顾上五年级而非六年级或移级班，个中缘由难以索解。或许校方觉得，琼斯历史奖、史密斯拉丁韵文奖、罗宾逊拉丁散文奖、德·维尔·克雷斯皮尼希腊韵文奖，连同其他只向移级班和六年级开放的各项锦标，已经够那两个年级忙的了。总之，奖金给了上五年级，而每年，夏季学期开学三周之后，“艰难时世”如期而至。
 
 ===Original===
 “Can’t you get on?” asked Pringle.
@@ -1105,17 +1105,17 @@ It was while he was gloating silently in his study over the bat with which a gra
 “Wish you’d tell me what.”
 
 ===Chinese===
-「写不下去了？」普林格尔问。
+“写不下去了？”普林格尔问。
 
-「写不下去。」
+“写不下去。”
 
-「题目是什么？」
+“题目是什么？”
 
-「狄多之死。」
+“狄多之死。”
 
-「这里头肯定有文章可做吧。」
+“这里头肯定有文章可做吧。”
 
-「那请你指教指教。」
+“那请你指教指教。”
 
 ===Original===
 “Heap of things.”
@@ -1123,9 +1123,9 @@ It was while he was gloating silently in his study over the bat with which a gra
 “Such as what? Can’t see anything myself. I call it perfectly indecent dragging the good lady out of her well-earned tomb at this time of day. I’ve looked her up in the Dic. of Antiquities, and it appears that she committed suicide some years ago. Body-snatching, I call it. What do I want to know about her?”
 
 ===Chinese===
-「有的是。」
+“有的是。”
 
-「比如？我自己是一点儿也瞧不出来。我说，事到如今还把这位好太太从她好不容易挣来的坟墓里拖出来，简直有伤风化。我查了《古代文物辞典》，她老人家原来是多年前自杀的。我管这叫盗尸。我干嘛要知道她的事？」
+“比如？我自己是一点儿也瞧不出来。我说，事到如今还把这位好太太从她好不容易挣来的坟墓里拖出来，简直有伤风化。我查了《古代文物辞典》，她老人家原来是多年前自杀的。我管这叫盗尸。我干嘛要知道她的事？”
 
 ===Original===
 “What’s Hecuba to him or he to Hecuba?” murmured Pringle.
@@ -1137,19 +1137,19 @@ It was while he was gloating silently in his study over the bat with which a gra
 “Well, I wish instead of quoting rot you’d devote your energies to helping me with these beastly verses. How on earth shall I begin?”
 
 ===Chinese===
-「赫卡柏与他何干，他又与赫卡柏何干？」普林格尔低声吟道。
+“赫卡柏与他何干，他又与赫卡柏何干？”普林格尔低声吟道。
 
-「赫卡柏？」洛里默一脸茫然，「赫卡柏跟这有什么相干？」
+“赫卡柏？”洛里默一脸茫然，“赫卡柏跟这有什么相干？”
 
-「我不过引经据典罢了，」普林格尔带着温和的优越感说。
+“我不过引经据典罢了，”普林格尔带着温和的优越感说。
 
-「得了，我倒希望你与其引用这些烂句，不如把力气花在帮我搞定这几行要命的诗上。我到底该怎么开头？」
+“得了，我倒希望你与其引用这些烂句，不如把力气花在帮我搞定这几行要命的诗上。我到底该怎么开头？”
 
 ===Original===
 “You might adapt my quotation. ‘What’s Dido got to do with me, or I to do with Dido?’ I rather like that. Jam it down. Then you go on in a sort of ragtime metre. In the ‘Coon Drum-Major’ style. Besides, you see, the beauty of it is that you administer a wholesome snub to the examiner right away. Makes him sit up at once. Put it down.”
 
 ===Chinese===
-「你不妨把我的引文改编一下。『狄多与我何干，我与狄多又何干？』我挺喜欢这句。先把它砸下去。然后接着用一种拉格泰姆的韵律写，学《库恩鼓手长》（The Coon Drum-Major）那路子。再说，你瞧，妙就妙在开头就结结实实噎评审一口，让他立刻坐直了。写下来吧。」
+“你不妨把我的引文改编一下。‘狄多与我何干，我与狄多又何干？’我挺喜欢这句。先把它砸下去。然后接着用一种拉格泰姆的韵律写，学《库恩鼓手长》（The Coon Drum-Major）那路子。再说，你瞧，妙就妙在开头就结结实实噎评审一口，让他立刻坐直了。写下来吧。”
 
 ===Original===
 Lorimer bit off another quarter of an inch of his pen. “You needn’t be an ass,” he said shortly.
@@ -1159,9 +1159,9 @@ Lorimer bit off another quarter of an inch of his pen. “You needn’t be an as
 Lorimer said nothing. He bit off another mouthful of penholder.
 
 ===Chinese===
-洛里默把钢笔又咬掉四分之一英寸。「你别犯傻，」他没好气地说。
+洛里默把钢笔又咬掉四分之一英寸。“你别犯傻，”他没好气地说。
 
-「亲爱的伙计，」普林格尔说，快活得很，「你不肯采纳，我给你出主意还有什么用？」
+“亲爱的伙计，”普林格尔说，快活得很，“你不肯采纳，我给你出主意还有什么用？”
 
 洛里默不吭声。他又咬掉一口笔杆。
 
@@ -1175,13 +1175,13 @@ Lorimer said nothing. He bit off another mouthful of penholder.
 “Oh, I don’t know. My grandfather or someone was a bit of a pro at verse in his day, I believe, and they think it ought to run in the family.”
 
 ===Chinese===
-「呃，不管怎么说，」普林格尔接着讲，「我不明白你干嘛对这档子事这么上心。随便写点什么交上去得了。这类专项考试，先生们从来不较真。」
+“呃，不管怎么说，”普林格尔接着讲，“我不明白你干嘛对这档子事这么上心。随便写点什么交上去得了。这类专项考试，先生们从来不较真。”
 
-「我在乎的又不是先生们，」洛里默的口气受了委屈，仿佛有人影射他犯过什么罪似的，「只是我家里人挺指望我这次考出个样子来。」
+“我在乎的又不是先生们，”洛里默的口气受了委屈，仿佛有人影射他犯过什么罪似的，“只是我家里人挺指望我这次考出个样子来。”
 
-「怎么偏偏指望这场考试？」
+“怎么偏偏指望这场考试？”
 
-「哦，说不清。我记得我祖父还是哪位长辈，当年在写诗方面算把好手，他们就觉得这门手艺该家传下去。」
+“哦，说不清。我记得我祖父还是哪位长辈，当年在写诗方面算把好手，他们就觉得这门手艺该家传下去。”
 
 ===Original===
 Pringle examined the situation in all its aspects. “Can’t you get along?” he enquired at length.
@@ -1197,17 +1197,17 @@ Pringle beamed. The least hint that his fellow-man was taking him at his own val
 “Thanks,” he said. “No, but what I meant was that I wished I was in for this poetry prize. I bet I could turn out a rattling good screed. Why, last year I almost got the prize. I sent in fearfully hot stuff.”
 
 ===Chinese===
-普林格尔把局势的方方面面审视了一遍。「就真的寸步难行？」半晌，他问道。
+普林格尔把局势的方方面面审视了一遍。“就真的寸步难行？”半晌，他问道。
 
-「寸步难行。」
+“寸步难行。”
 
-「可惜。真希望能跟你换换位置。」
+“可惜。真希望能跟你换换位置。”
 
-「换换也好，至少有一件事我不介意换——先把你对查彻斯特那记百分记在我名下。」
+“换换也好，至少有一件事我不介意换——先把你对查彻斯特那记百分记在我名下。”
 
 普林格尔喜形于色。同类哪怕最轻微地按他自己的估价来接纳他，也总能让他快活。
 
-「多谢。不过，不，我的意思是，真希望报名参加这个诗歌奖的是我。我打赌我能写出一篇响当当的大作。嗐，去年我差点得了奖。我交上去的是火辣辣的上乘货色。」
+“多谢。不过，不，我的意思是，真希望报名参加这个诗歌奖的是我。我打赌我能写出一篇响当当的大作。嗐，去年我差点得了奖。我交上去的是火辣辣的上乘货色。”
 
 ===Original===
 “Think so?” said Lorimer doubtfully, in answer to the “rattling good screed” passage of Pringle’s speech. “Well, I wish you’d have a shot. You might as well.”
@@ -1221,15 +1221,15 @@ Pringle beamed. The least hint that his fellow-man was taking him at his own val
 “Oh, no. Second or third will do me all right, and satisfy my people. They only want to know for certain that I’ve got the poetic afflatus all right. Will you take it on?”
 
 ===Chinese===
-「是吗？」洛里默将信将疑地回答，针对的是普林格尔那篇话里「响当当的大作」那一段。「那好，我倒希望你来试一试。反正闲着也是闲着。」
+“是吗？”洛里默将信将疑地回答，针对的是普林格尔那篇话里“响当当的大作”那一段。“那好，我倒希望你来试一试。反正闲着也是闲着。”
 
-「什么，当真？那奖金怎么办？」
+“什么，当真？那奖金怎么办？”
 
-「哦，奖金见鬼去吧。那个只能碰运气了。」
+“哦，奖金见鬼去吧。那个只能碰运气了。”
 
-「我还当你一心想得奖呢。」
+“我还当你一心想得奖呢。”
 
-「哦，不。得个第二第三我照旧满意，家里人也交代得过去。他们只想确切知道我身上诗兴的灵气没跑就行。你接不接这活儿？」
+“哦，不。得个第二第三我照旧满意，家里人也交代得过去。他们只想确切知道我身上诗兴的灵气没跑就行。你接不接这活儿？”
 
 ===Original===
 “All right.”
@@ -1243,15 +1243,15 @@ Pringle beamed. The least hint that his fellow-man was taking him at his own val
 “Are your people coming down for the O.B.s’ match?”
 
 ===Chinese===
-「行。」
+“行。”
 
-「多谢，多谢。」
+“多谢，多谢。”
 
-「我说，洛里默，」普林格尔顿了顿说。
+“我说，洛里默，”普林格尔顿了顿说。
 
-「嗯？」
+“嗯？”
 
-「你家里人来看老贝克福德人赛吗？」
+“你家里人来看老贝克福德人赛吗？”
 
 ===Original===
 The Old Beckfordians’ match was the great function of the Beckford cricket season. The Headmaster gave a garden-party. The School band played; the School choir sang; and sisters, cousins, aunts, and parents flocked to the School in platoons.
@@ -1271,15 +1271,15 @@ The Old Beckfordians’ match was the great function of the Beckford cricket sea
 “All right. I’ll make her come. Look here, Pringle, I believe you’re rather gone on Mabel.”
 
 ===Chinese===
-「来，我想会来的，」洛里默说，「问这干嘛？」
+“来，我想会来的，”洛里默说，“问这干嘛？”
 
-「你妹妹来吗？」
+“你妹妹来吗？”
 
-「哦，那可说不准。」做哥哥的对妹妹行止全然漠不关心，在外人看来实在是一桩奇妙难解的事。
+“哦，那可说不准。”做哥哥的对妹妹行止全然漠不关心，在外人看来实在是一桩奇妙难解的事。
 
-「呃，听我说，我希望你把她请来。咱们可以请他们上这儿喝茶，好好乐一阵，你说呢？」
+“呃，听我说，我希望你把她请来。咱们可以请他们上这儿喝茶，好好乐一阵，你说呢？”
 
-「好，我会叫她来的。我说，普林格尔，我看你八成是迷上玛贝尔了。」
+“好，我会叫她来的。我说，普林格尔，我看你八成是迷上玛贝尔了。”
 
 ===Original===
 This was Lorimer’s vulgar way.
@@ -1291,9 +1291,9 @@ Miss Mabel Lorimer’s exact age was fifteen. She had brown hair, blue eyes, and
 ===Chinese===
 这就是洛里默的粗人腔。
 
-「别犯傻，」普林格尔说着笑了。那笑本该显得满不在乎，实际上只是有气无力。「她还是个小娃娃呢。」
+“别犯傻，”普林格尔说着笑了。那笑本该显得满不在乎，实际上只是有气无力。“她还是个小娃娃呢。”
 
-玛贝尔·洛里默小姐的准确年龄是十五岁。她有棕色的头发、蓝色的眼睛，还有一绽微笑便显露出来的一个酒窝。世上有的是比酒窝更糟的东西。的确大有人在。当十五岁的女士拥有酒窝，堂堂男儿便不过是一片湿吸墨纸。普林格尔年方十七岁半，照理早过了留意这类轻浮特质的年纪；但尽管如此，他心头仍有一种模糊而潦草的印象：若能在洛里默小姐的注视下对老贝克福德人队潇洒地砍下一记百分，将比她不在场惬意得多。想到她要来，他心里高兴。
+玛贝尔·洛里默小姐的准确年龄是十五岁。她有棕色的头发、蓝色的眼睛，还有一绽微笑便显露出来的一个酒窝。世上有的是比酒窝更糟的东西。的确多得是。当十五岁的女士拥有酒窝，堂堂男儿便不过是一片湿吸墨纸。普林格尔年方十七岁半，照理早过了留意这类轻浮特质的年纪；但尽管如此，他心头仍有一种模糊而潦草的印象：若能在洛里默小姐的注视下对老贝克福德人队潇洒地砍下一记百分，将比她不在场惬意得多。想到她要来，他心里高兴。
 
 ===Original===
 “I say, about this poem,” said Lorimer, dismissing a subject which manifestly bored him, and returning to one which was of vital interest, “you’re sure you can write fairly decent stuff? It’s no good sending in stuff that’ll turn the examiner’s hair grey. Can you turn out something really decent?”
@@ -1301,11 +1301,11 @@ Miss Mabel Lorimer’s exact age was fifteen. She had brown hair, blue eyes, and
 Pringle said nothing. He smiled gently as who should observe, “I and Shakespeare.”
 
 ===Chinese===
-「我说，关于这首诗，」洛里默撇开一个显然让他腻烦的话题，回到一个性命攸关的话题上，「你确定你写得出像样点的东西？交上去的货色要是能把评审的头发愁白，那可白搭。你能拿出真正像样的东西来吗？」
+“我说，关于这首诗，”洛里默撇开一个显然让他腻烦的话题，回到一个性命攸关的话题上，“你确定你写得出像样点的东西？交上去的货色要是能把评审的头发愁白，那可白搭。你能拿出真正像样的东西来吗？”
 
-普林格尔不答。他温文地微微一笑，仿佛在说：「我，还有莎士比亚。」
+普林格尔不答。他温文地微微一笑，仿佛在说：“我，还有莎士比亚。”
 
-## V Farnie Gets Into Trouble— / 五、法尼惹上了麻烦——
+## V Farnie Gets Into Trouble— / 第五章 法尼惹上了麻烦——
 
 ===Original===
 It was perhaps only natural that Farnie, having been warned so strongly of the inadvisability of having anything to do with Monk, should for that very reason be attracted to him. Nobody ever wants to do anything except what they are not allowed to do. Otherwise there is no explaining the friendship that arose between them. Jack Monk was not an attractive individual. He had a slack mouth and a shifty eye, and his complexion was the sort which friends would have described as olive, enemies (with more truth) as dirty green. These defects would have mattered little, of course, in themselves. There’s many a bilious countenance, so to speak, covers a warm heart. With Monk, however, appearances were not deceptive. He looked a bad lot, and he was one.
@@ -1325,9 +1325,9 @@ It was on the second morning of term that the acquaintanceship began. Monk was c
 They would have made an interesting study for the observer of human nature, the two seniors fancying that they had to deal with a small boy just arrived at his first school, and in the grip of that strange, lost feeling which attacks the best of new boys for a day or so after their arrival; and Farnie, on the other hand, watching every move, as perfectly composed and at home as a youth should be with the experience of three public schools to back him up.
 
 ===Chinese===
-「瞧见那小子没？」丹弗斯说，「就是我跟你说的那个。盖斯林的叔叔，知道吧。」
+“瞧见那小子没？”丹弗斯说，“就是我跟你说的那个。盖斯林的叔叔，知道吧。”
 
-「当真？那咱们去亲近亲近。喂，老伙计，别走那么快。」法尼断定这话是对自己说的，而且断得没错，便转身等着；三个人于是一起朝教学楼溜达过去。
+“当真？那咱们去亲近亲近。喂，老伙计，别走那么快。”法尼断定这话是对自己说的，而且断得没错，便转身等着；三个人于是一起朝教学楼溜达过去。
 
 在人性观察者眼里，这一幕本可构成一项有趣的研究：两个高年级生自以为对付的是一个初来乍到第一所学校的小男孩，正被那种连最优秀的新生入学后一两天里也难免的奇异失落感攫住；而法尼呢，一面冷眼看着每一步棋，从容自若、如鱼得水——一个有三所公学阅历撑腰的青年，理当如此。
 
@@ -1335,7 +1335,7 @@ They would have made an interesting study for the observer of human nature, the 
 When they arrived at the School gates, Monk and Danvers turned to go in the direction of their form-room, the Remove, leaving Farnie at the door of the Upper Fourth. At this point a small comedy took place. Monk, after feeling hastily in his pockets, requested Danvers to lend him five shillings until next Saturday. Danvers knew this request of old, and he knew the answer that was expected of him. By replying that he was sorry, but he had not got the money, he gave Farnie, who was still standing at the door, his cue to offer to supply the deficiency. Most new boys—they had grasped this fact from experience—would have felt it an honour to oblige a senior with a small loan. As Farnie made no signs of doing what was expected of him, Monk was obliged to resort to the somewhat cruder course of applying for the loan in person. He applied. Farnie with the utmost willingness brought to light a handful of money, mostly gold. Monk’s eye gleamed approval, and he stretched forth an itching palm. Danvers began to think that it would be rash to let a chance like this slip. Ordinarily the tacit agreement between the pair was that only one should borrow at a time, lest confidence should be destroyed in the victim. But here was surely an exception, a special case. With a young gentleman so obviously a man of coin as Farnie, the rule might well be broken for once.
 
 ===Chinese===
-到了校门口，蒙克和丹弗斯拐向他们的教室——低年级班（the Remove）——把法尼留在高四班（Upper Fourth）门口。此时上演了一出小小的喜剧。蒙克慌忙摸了摸口袋，然后请丹弗斯借他五先令，撑到下星期六。丹弗斯对这套请求熟稔于心，也知道人家期待他作何回答。他答道：很抱歉，手头没钱——这就给仍站在门口的法尼递上了暗号，让他主动提出填补缺口。大多数新生——这是他们从经验里摸清的——都会觉得能借点小钱为高年级学长效劳是件体面事。可法尼毫无照办的迹象，蒙克只得诉诸较为生硬的一途：亲自开口借钱。他开了口。法尼以最大的乐意掏出一把钱，多半是金币。蒙克的眼睛赞许地放光，伸出一只发痒的手掌。丹弗斯开始觉得，放过这样一个机会未免鲁莽。按说两人之间有默契：一次只许一个开口借，免得猎物对二人一并失去信任。但这回显然是个例外，特例。面对法尼这样一位明摆着的金币少爷，规矩不妨破上一回。
+到了校门口，蒙克和丹弗斯拐向他们的教室——移级班（the Remove）——把法尼留在上四年级（Upper Fourth）门口。此时上演了一出小小的喜剧。蒙克慌忙摸了摸口袋，然后请丹弗斯借他五先令，撑到下星期六。丹弗斯对这套请求熟稔于心，也知道人家期待他作何回答。他答道：很抱歉，手头没钱——这就给仍站在门口的法尼递上了暗号，让他主动提出填补缺口。大多数新生——这是他们从经验里摸清的——都会觉得能借点小钱为高年级学长效劳是件体面事。可法尼毫无照办的迹象，蒙克只得诉诸较为生硬的一途：亲自开口借钱。他开了口。法尼以最大的乐意掏出一把钱，多半是金币。蒙克的眼睛赞许地放光，伸出一只发痒的手掌。丹弗斯开始觉得，放过这样一个机会未免鲁莽。按说两人之间有默契：一次只许一个开口借，免得猎物对二人一并失去信任。但这回显然是个例外，特例。面对法尼这样一位明摆着的金币少爷，规矩不妨破上一回。
 
 ===Original===
 “While you’re about it, Farnie, old man,” he said carelessly, “you might let me have a bob or two if you don’t mind. Five bob’ll see me through to Saturday all right.”
@@ -1351,17 +1351,17 @@ When they arrived at the School gates, Monk and Danvers turned to go in the dire
 “Same here,” assented Monk.
 
 ===Chinese===
-「既然你也在这儿，法尼老弟，」他漫不经心地说，「你要不介意，不妨也借我一两先令。五先令就够我撑到星期六了。」
+“既然你也在这儿，法尼老弟，”他漫不经心地说，“你要不介意，不妨也借我一两先令。五先令就够我撑到星期六了。”
 
-「你是说明天吗？」法尼从他那堆金币上抬起头，问道。
+“你是说明天吗？”法尼从他那堆金币上抬起头，问道。
 
-「不，是下下个星期六。最迟那时候准还你。我说话算话。」
+“不，是下下个星期六。最迟那时候准还你。我说话算话。”
 
-「一镑怎么样？」
+“一镑怎么样？”
 
-「妙极了。」丹弗斯心醉神迷地说。
+“妙极了。”丹弗斯心醉神迷地说。
 
-「我也一样。」蒙克附和道。
+“我也一样。”蒙克附和道。
 
 ===Original===
 “Then that’s all right,” said Farnie briskly; “I thought perhaps you mightn’t have had enough. You’ve got a quid, I know, Monk, because I saw you haul one out at breakfast. And Danvers has got one too, because he offered to toss you for it in the study afterwards. And besides, I couldn’t lend you anything in any case, because I’ve only got about fourteen quid myself.”
@@ -1371,7 +1371,7 @@ With which parting shot he retired, wrapped in gentle thought, into his form-roo
 Monk and Danvers proceeded upon their way.
 
 ===Chinese===
-「那就好办了，」法尼爽快地说，「我还怕你们不够花呢。我知道你有一镑，蒙克，因为早饭时我看见你掏出来过一张。丹弗斯也有一镑，因为随后在书房里他要跟你掷币猜正反赢它来着。再说了，反正我也什么都不能借你们，因为我自己统共不过十四镑上下。」
+“那就好办了，”法尼爽快地说，“我还怕你们不够花呢。我知道你有一镑，蒙克，因为早饭时我看见你掏出来过一张。丹弗斯也有一镑，因为随后在书房里他要跟你掷币猜正反赢它来着。再说了，反正我也什么都不能借你们，因为我自己统共不过十四镑上下。”
 
 丢下这句临别妙语，他便沉浸在恬适的思索里退进了教室；从紧随他到来而起的那阵喧闹声判断，耳朵尖的人准能推断出——而且推断得完全正确——他已组织并亲自领衔了一场全班大闹。
 
@@ -1389,15 +1389,15 @@ Monk compromised.
 “Little beast,” said Danvers complainingly. And they went on into their form-room in silence.
 
 ===Chinese===
-「你刚才可有点下不来台，老伙计。」蒙克终于开口。
+“你刚才可有点下不来台，老伙计。”蒙克终于开口。
 
-「亏你说得出口，」蒙受奇耻大辱的丹弗斯答道，「那你自己呢？依我看，你也有点下不来台吧。」
+“亏你说得出口，”蒙受奇耻大辱的丹弗斯答道，“那你自己呢？依我看，你也有点下不来台吧。”
 
 蒙克折中了一下。
 
-「咳，不管怎么说，」他说，「从那小子身上咱们榨不出多少油水。」
+“咳，不管怎么说，”他说，“从那小子身上咱们榨不出多少油水。”
 
-「小畜生。」丹弗斯抱怨道。两人默默走进教室。
+“小畜生。”丹弗斯抱怨道。两人默默走进教室。
 
 ===Original===
 “I saw your young—er—relative in earnest conversation with friend Monk this morning,” said Marriott, later on in the day, to Gethryn; “I thought you were going to give him the tip in that direction?”
@@ -1411,15 +1411,15 @@ Monk compromised.
 “No. He’s only got two sides, a bad side and a worse side, which he sticks on on the strength of being fairly good at games. I wonder if he’s going to get his First this season. He’s not a bad bat.”
 
 ===Chinese===
-「今天早上我看见你那位年轻的——呃——亲戚，正跟蒙克朋友热切交谈呢。」当天晚些时候，马里奥特（Marriott）对盖斯林（Gethryn）说，「我还以为你要朝那个方向给他递话来着？」
+“今天早上我看见你那位年轻的——呃——亲戚，正跟蒙克朋友热切交谈呢。”当天晚些时候，马里奥特（Marriott）对盖斯林（Gethryn）说，“我还以为你要朝那个方向给他递话来着？”
 
-「递了。」主教倦怠地说，「可我不能整天看着那小畜生。他纯粹是存心作对，就因为我吩咐过他别这么干。按理说他不可能喜欢蒙克这个人。」
+“递了。”主教倦怠地说，“可我不能整天看着那小畜生。他纯粹是存心作对，就因为我吩咐过他别这么干。按理说他不可能喜欢蒙克这个人。”
 
-「你让我想起诗篇作者和那位恶人——姓氏不详，」马里奥特说，「你就是看不见蒙克好的一面。」
+“你让我想起诗篇作者和那位恶人——姓氏不详，”马里奥特说，“你就是看不见蒙克好的一面。”
 
-「根本没有好的一面。」
+“根本没有好的一面。”
 
-「是啊。他统共只有两面：坏的一面，和更坏的一面；仗着球技还算过得去，他把更坏那面牢牢贴在身上。不知道他这个赛季能不能进一队。他击球倒不算坏。」
+“是啊。他统共只有两面：坏的一面，和更坏的一面；仗着球技还算过得去，他把更坏那面牢牢贴在身上。不知道他这个赛季能不能进一队。他击球倒不算坏。”
 
 ===Original===
 “I don’t think he will. He is a good bat, but there are heaps better in the place. I say, I think I shall give young Farnie the tip once more, and let him take it or leave it. What do you think?”
@@ -1431,13 +1431,13 @@ Nor was he mistaken. Farnie listened with enthusiasm to his nephew’s second ex
 “No,” said Marriott, “I don’t think you will.”
 
 ===Chinese===
-「我看进不了。他击球不错，可校内比他强的一大把。我说，我想再给小法尼递一回话，爱听不听随他。你觉得呢？」
+“我看进不了。他击球不错，可校内比他强的一大把。我说，我想再给小法尼递一回话，爱听不听随他。你觉得呢？”
 
-「他不会听的。」马里奥特深信不疑地说。
+“他不会听的。”马里奥特深信不疑地说。
 
-他也没有看错。法尼满怀热忱地听完了侄子关于蒙克问题的第二次专题讲演，虽一言未发，显然已被说服。第二天下午，蒙克、丹弗斯、沃特福德（Waterford）和他雇了一条船，一起溯河而上。盖斯林和马里奥特的船由威尔逊（Wilson）掌舵——这小子正迅速成长为一名得用的舵手——正好将他们尽收眼底：船泊在柳荫下，喝着姜汁啤酒，彼此以及同整个世界显然都相处得再融洽不过。主教发表了一篇简短而动人的演说，终于将这位误入歧途的亲戚逐出教门。「往后他爱干什么干什么，」他总结道，「我才懒得管。」
+他也没有看错。法尼满怀热忱地听完了侄子关于蒙克问题的第二次专题讲演，虽一言未发，显然已被说服。第二天下午，蒙克、丹弗斯、沃特福德（Waterford）和他雇了一条船，一起溯河而上。盖斯林和马里奥特的船由威尔逊（Wilson）掌舵——这小子正迅速成长为一名得用的舵手——正好将他们尽收眼底：船泊在柳荫下，喝着姜汁啤酒，彼此以及同整个世界显然都相处得再融洽不过。主教发表了一篇简短而动人的演说，终于将这位误入歧途的亲戚逐出教门。“往后他爱干什么干什么，”他总结道，“我才懒得管。”
 
-「是啊，」马里奥特说，「我也觉得您管不了。」
+“是啊，”马里奥特说，“我也觉得您管不了。”
 
 ===Original===
 For the first month of his school life Farnie behaved, except in his choice of companions, much like an ordinary junior. He played cricket moderately well, did his share of compulsory fielding at the First Eleven net, and went for frequent river excursions with Monk, Danvers, and the rest of the Mob.
@@ -1447,7 +1447,7 @@ At first the other juniors of the House were inclined to resent this extending o
 Given sixpence a week and no more, Farnie might have survived an entire term without breaking any serious School rule. But when, after buying a bicycle from Smith of Markham’s, he found himself with eight pounds to his name in solid cash, and the means of getting far enough away from the neighbourhood of the School to be able to spend it much as he liked, he began to do strange and risky things in his spare time.
 
 ===Chinese===
-入学后的第一个月，除了挑伙伴这一桩，法尼的做派与寻常低年级生并无二致。他板球打得还算过得去，在一队击球网场上尽了自己那份强制守场的义务，还经常同蒙克、丹弗斯以及那伙「乌合之众」泛舟河上。
+入学后的第一个月，除了挑伙伴这一桩，法尼的做派与寻常低年级生并无二致。他板球打得还算过得去，在一队击球网场上尽了自己那份强制守场的义务，还经常同蒙克、丹弗斯以及那伙“乌合之众”泛舟河上。
 
 起初，宿舍里其他低年级生对他向书房主人们和二队球手们伸手结交颇有愤愤之意，还试图让法尼认识到此中罪愆与愚蠢。但造物主赋予这位青年一肚子刻薄的妙语。当莱斯特宿舍的低年级生米利特（Millett）就法尼那些阔气朋友费劲地编排出几句讥讽时，法尼连出三句话，打个比方说，把他熬成了一小滩瑟瑟发抖的油渍。此后他的行径便不再招致评论——至少不再招致公开的评论。
 
@@ -1463,7 +1463,7 @@ The great obstacle to illicit enjoyment at Beckford was the four o’clock roll-
 The obstacle of roll-call he managed also to surmount. Some reckless and penniless friend was generally willing, for a consideration, to answer his name for him. And so most Saturday afternoons would find Farnie leaving behind him the flannelled fools at their various wickets, and speeding out into the country on his bicycle in the direction of the village of Biddlehampton, where mine host of the “Cow and Cornflower,” in addition to other refreshment for man and beast, advertised that ping-pong and billiards might be played on the premises. It was not the former of these games that attracted Farnie. He was no pinger. Nor was he a pongster. But for billiards he had a decided taste, a genuine taste, not the pumped-up affectation sometimes displayed by boys of his age. Considering his age he was a remarkable player. Later on in life it appeared likely that he would have the choice of three professions open to him, namely, professional billiard player, billiard marker, and billiard sharp. At each of the three he showed distinct promise. He was not “lured to the green cloth” by Monk or Danvers. Indeed, if there had been any luring to be done, it is probable that he would have done it, and not they. Neither Monk nor Danvers was in his confidence in the matter. Billiards is not a cheap amusement. By the end of his sixth week Farnie was reduced to a single pound, a sum which, for one of his tastes, was practically poverty. And just at the moment when he was least able to bear up against it, Fate dealt him one of its nastiest blows. He was playing a fifty up against a friendly but unskilful farmer at the “Cow and Cornflower.” “Better look out,” he said, as his opponent effected a somewhat rustic stroke, “you’ll be cutting the cloth in a second.” The farmer grunted, missed by inches, and retired, leaving the red ball in the jaws of the pocket, and Farnie with three to make to win.
 
 ===Chinese===
-点名的障碍他也有办法翻越。总有个把胆大妄为又身无分文的朋友，收点好处便肯替他应名。于是大多数星期六下午，法尼把各守各的三柱门、穿法兰绒的傻瓜们抛在身后，骑上自行车一路飞驰出乡间，直奔比德尔汉普顿（Biddlehampton）村——「母牛与矢车菊」酒馆的老板，除了供应人畜各自的其他消遣之外，还贴出告示说本店可打乒乓球与台球。吸引法尼的不是前者。他既不「乒」，也不「乓」。可对台球他有一种斩钉截铁的爱好，一种真正的爱好，并非他这年纪的男孩有时摆出来的那种硬挤出来的附庸风雅。就年龄而论，他是个了不起的球手。往后的人生里，他多半可以在三种职业中任选其一：职业台球手、台球记分员、台球老千。三行他行行都显出可观的前途。他并不是被蒙克或丹弗斯「诱上绿呢台」的。说实在的，若真有诱拐的活儿要干，多半也是他干，轮不到他们。这件事上蒙克和丹弗斯都不在他心腹之列。台球可不是便宜的消遣。到第六个星期结束时，法尼只剩一镑，以他这口味，这点钱实际上就是赤贫。而就在他最扛不住的当口，命运朝他发出了最恶毒的一击。他正在「母牛与矢车菊」同一位和气却不高明的农场主打五十分一局。「留点神，」对手打出一记颇为乡土的杆法时他说，「再这样你就要把台呢划破了。」农场主咕哝一声，差之毫厘地未进，退了下去，把红球留在袋口，让法尼再得三分即可获胜。
+点名的障碍他也有办法翻越。总有个把胆大妄为又身无分文的朋友，收点好处便肯替他应名。于是大多数星期六下午，法尼把各守各的三柱门、穿法兰绒的傻瓜们抛在身后，骑上自行车一路飞驰出乡间，直奔比德尔汉普顿（Biddlehampton）村——“母牛与矢车菊”酒馆的老板，除了供应人畜各自的其他消遣之外，还贴出告示说本店可打乒乓球与台球。吸引法尼的不是前者。他既不“乒”，也不“乓”。可对台球他有一种斩钉截铁的爱好，一种真正的爱好，并非他这年纪的男孩有时摆出来的那种硬挤出来的附庸风雅。就年龄而论，他是个了不起的球手。往后的人生里，他多半可以在三种职业中任选其一：职业台球手、台球记分员、台球老千。三行他行行都显出可观的前途。他并不是被蒙克或丹弗斯“诱上绿呢台”的。说实在的，若真有诱拐的活儿要干，多半也是他干，轮不到他们。这件事上蒙克和丹弗斯都不在他心腹之列。台球可不是便宜的消遣。到第六个星期结束时，法尼只剩一镑，以他这口味，这点钱实际上就是赤贫。而就在他最扛不住的当口，命运朝他发出了最恶毒的一击。他正在“母牛与矢车菊”同一位和气却不高明的农场主打五十分一局。“留点神，”对手打出一记颇为乡土的杆法时他说，“再这样你就要把台呢划破了。”农场主咕哝一声，差之毫厘地未进，退了下去，把红球留在袋口，让法尼再得三分即可获胜。
 
 ===Original===
 It was an absurdly easy stroke, and the Bishop’s uncle took it with an absurd amount of conceit and carelessness. Hardly troubling to aim, he struck his ball. The cue slid off in one direction, the ball rolled sluggishly in another. And when the cue had finished its run, the smooth green surface of the table was marred by a jagged and unsightly cut. There was another young man gone wrong!
@@ -1489,13 +1489,13 @@ Farnie produced his sole remaining sovereign.
 “Don’t you trouble, young feller me lad,” said the marker, who appeared to be a very aggressive and unpleasant sort of character altogether, with meaning, “I know yer name and I knows yer address. Today fortnight at the very latest, if *you* please. You don’t want me to ’ave to go to your master about it, now, do yer? What say? No. Ve’well then. Today fortnight is the time, and you remember it.”
 
 ===Chinese===
-「瞧这儿，」他说着，把一根手指戳进破口里以展示其尺寸，「你自个儿瞧瞧。这可得换块新台呢喽，小伙子俺的哥。就是这么回事儿。那就得麻烦您掏三镑喽，您呐。」
+“瞧这儿，”他说着，把一根手指戳进破口里以展示其尺寸，“你自个儿瞧瞧。这可得换块新台呢喽，小伙子俺的哥。就是这么回事儿。那就得麻烦您掏三镑喽，您呐。”
 
 法尼掏出他仅剩的那枚金镑。
 
-「就这些了。」他说，「我可以留下姓名地址。」
+“就这些了。”他说，“我可以留下姓名地址。”
 
-「您就不用操那份心喽，小伙子俺的哥，」记分员意味深长地说。此人浑身上下透着一股咄咄逼人的讨厌劲儿。「您的大名俺知道，府上的地址俺也知道。最迟两星期后的今天，您呐。您总不想俺为这个去找你们的先生们吧，啊？怎么样？不想吧。那敢情好。两星期后的今天就是期限，您给俺记着。」
+“您就不用操那份心喽，小伙子俺的哥，”记分员意味深长地说。此人浑身上下透着一股咄咄逼人的讨厌劲儿。“您的大名俺知道，府上的地址俺也知道。最迟两星期后的今天，您呐。您总不想俺为这个去找你们的先生们吧，啊？怎么样？不想吧。那敢情好。两星期后的今天就是期限，您给俺记着。”
 
 ===Original===
 What was left of Farnie then rode slowly back to Beckford. Why he went to Monk on his return probably he could not have explained himself. But he did go, and, having told his story in full, wound up by asking for a loan of two pounds. Monk’s first impulse was to refer him back to a previous interview, when matters had been the other way about, that small affair of the pound on the second morning of the term. Then there flashed across his mind certain reasons against this move. At present Farnie’s attitude towards him was unpleasantly independent. He made him understand that he went about with him from choice, and that there was to be nothing of the patron and dependant about their alliance. If he were to lend him the two pounds now, things would alter. And to have got a complete hold over Master Reginald Farnie, Monk would have paid more than two pounds. Farnie had the intelligence to carry through anything, however risky, and there were many things which Monk would have liked to do, but, owing to the risks involved, shirked doing for himself. Besides, he happened to be in funds just now.
@@ -1505,7 +1505,7 @@ What was left of Farnie then rode slowly back to Beckford. Why he went to Monk o
 ===Chinese===
 随后，法尼剩下的那点儿元气慢吞吞地骑车回了贝克福德。回来后他为什么去找蒙克，恐怕连他自己也解释不清。但他确实去了，而且把事情原原本本讲完之后，末了开口要借两镑。蒙克的第一个冲动，是请他回顾先前那场谈话——那时情形正好倒过来，即学期第二天早晨那桩一镑的小事。随即他脑子里闪过几条反对这么做的理由。眼下法尼对他的态度独立得叫人不痛快。法尼让他明白：同他来往是出于自愿，两人的结盟容不得半点恩主与依附的意味。倘若现在借给他这两镑，情形就会改观。而为了把雷金纳德·法尼少爷彻底攥在手心，蒙克出比两镑更高的价钱都愿意。法尼有的是把任何事——多险都行——办到底的脑子，而有许多事蒙克很乐意做，却因风险太大，不愿亲自动手。何况他这会儿手头恰好宽裕。
 
-「这样，听我说，老伙计，」他说，「咱们朋友归朋友，账要算得清清楚楚。学期结束时你还我四镑，这两镑就归你。这条件你觉得如何？」
+“这样，听我说，老伙计，”他说，“咱们朋友归朋友，账要算得清清楚楚。学期结束时你还我四镑，这两镑就归你。这条件你觉得如何？”
 
 ===Original===
 It struck Farnie, as it would have struck most people, that if this was Monk’s idea of strict business, there were the makings of no ordinary financier in him. But to get his two pounds he would have agreed to anything. And the end of term seemed a long way off.
@@ -1517,11 +1517,11 @@ The awkward part of the billiard-playing episode was that the punishment for it,
 ===Chinese===
 这条件给法尼的印象——正如会给大多数人的印象一样——是：倘若这就是蒙克所谓的账目分明，那此人身上着实具备一位非同寻常的金融家的素质。不过为了拿到那两镑，什么条件他都肯答应。何况学期结束看起来还遥远得很。
 
-打台球这桩事不好办的地方在于：一旦败露，惩罚不是开除，而是鞭笞。而法尼很像《英戈尔兹比传奇》（The Ingoldsby Legends）里那位「不怕死、就怕掐」的女士。开除他不在乎——惯了；鞭笞他可爱不了。
+打台球这桩事不好办的地方在于：一旦败露，惩罚不是开除，而是鞭笞。而法尼很像《英戈尔兹比传奇》（The Ingoldsby Legends）里那位“不怕死、就怕掐”的女士。开除他不在乎——惯了；鞭笞他可受不了。
 
-「就这么办。」他说。于是钱易了主。
+“就这么办。”他说。于是钱易了主。
 
-## VI —and Stays There / 六、——并且待在那儿
+## VI —and Stays There / 第六章 ——并且待在那儿
 
 ===Original===
 “I say,” said Baker of Jephson’s excitedly some days later, reeling into the study which he shared with Norris, “*have* you seen the team the M.C.C.’s bringing down?”
@@ -1533,11 +1533,11 @@ At nearly every school there is a type of youth who asks this question on the mo
 But Baker proposed to conduct this business in person. It is ten times more pleasant to administer a series of shocks to a friend than to sit by and watch him administering them to himself. He retained *The Sportsman*, and began to read out the team.
 
 ===Chinese===
-「我说，」几天后，杰夫森宿舍的贝克（Baker）激动地嚷着，一阵风似的冲进他与诺里斯（Norris）合用的书房，「你到底看没看见 M.C.C. 要带来的那支队伍？」
+“我说，”几天后，杰夫森宿舍的贝克（Baker）激动地嚷着，一阵风似的冲进他与诺里斯（Norris）合用的书房，“你到底看没看见 M.C.C. 要带来的那支队伍？”
 
 几乎每所学校里，都有那么一种青年，专在 M.C.C. 比赛当天的早晨问这个问题。诺里斯此刻正忙着给一双雪白的板球靴做最后的修整。
 
-「没看。哟，你从哪儿弄来的那份《体育人报》（The Sportsman）？给我瞧瞧。」
+“没看。哟，你从哪儿弄来的那份《体育人报》（The Sportsman）？给我瞧瞧。”
 
 可贝克打算亲自操办这桩业务。连番震撼由自己亲手施加给朋友，总比坐在一旁看他自己震撼自己痛快十倍。他攥住那份《体育人报》，开始念队伍名单。
 
@@ -1551,11 +1551,11 @@ But Baker proposed to conduct this business in person. It is ten times more plea
 Baker suggested gently that if anybody was going to be fagged out at the end of the day, it would in all probability be the Beckford bowlers, and not a man who, as he was careful to point out, had run up a century a mere three days ago against Yorkshire, and who was apparently at that moment at the very top of his form.
 
 ===Chinese===
-「我还以为米德尔塞克斯（Middlesex）有比赛呢，」诺里斯说。贝克戏剧性地顿了顿，好让那位举世闻名的职业球手的名字渗进对方脑子里。
+“我还以为米德尔塞克斯（Middlesex）有比赛呢，”诺里斯说。贝克戏剧性地顿了顿，好让那位举世闻名的职业球手的名字渗进对方脑子里。
 
-「没有。他们星期一才跟萨里（Surrey）打。」
+“没有。他们星期一才跟萨里（Surrey）打。”
 
-「咳，」诺里斯厌恶地说，「他们星期一既然有跟萨里这样的大赛，今天干吗还放他们最好的球手到这儿来，把力气耗光？」
+“咳，”诺里斯厌恶地说，“他们星期一既然有跟萨里这样的大赛，今天干吗还放他们最好的球手到这儿来，把力气耗光？”
 
 贝克委婉地指出：真要说今天打完谁会累趴下，十有八九是贝克福德的投球手们，而不是那位——他特意点明——三天前刚对约克郡（Yorkshire）砍下一百分、眼下显然正处在巅峰状态的人物。
 
@@ -1573,17 +1573,17 @@ Norris tried to comfort himself by observing that Notts couldn’t bowl for toff
 “Last week, too,” said Baker, “he made a hundred and forty-six not out against Malvern for the Gentlemen of Warwickshire. They couldn’t get him out,” he concluded with unction. In spite of the fact that he himself was playing in the match today, and might under the circumstances reasonably look forward to a considerable dose of leather-hunting, the task of announcing the bad news to Norris appeared to have a most elevating effect on his spirits.
 
 ===Chinese===
-「哼，」诺里斯说，「他说不定会把自己弄伤呢。依我看，这政策糟糕透顶。还有谁？」
+“哼，”诺里斯说，“他说不定会把自己弄伤呢。依我看，这政策糟糕透顶。还有谁？”
 
 贝克接着往下念。一串无名之辈之后，又冒出一位大名人。
 
-「布莱克韦尔？」诺里斯说，「不会是 O. T. 布莱克韦尔（Blackwell）吧？」
+“布莱克韦尔？”诺里斯说，“不会是 O. T. 布莱克韦尔（Blackwell）吧？”
 
-「报上写的是 A. T.。不过，」贝克接着说，又来了精神，「报纸总能把首字母弄错。准是 O. T.。对了，我想你看见了吧，他前几天对诺茨（Notts）拿了八十三分？」
+“报上写的是 A. T.。不过，”贝克接着说，又来了精神，“报纸总能把首字母弄错。准是 O. T.。对了，我想你看见了吧，他前几天对诺茨（Notts）拿了八十三分？”
 
 诺里斯试图自我安慰，说诺茨队的投球根本不入流。
 
-「还有上星期，」贝克说，「他代表沃里克郡（Warwickshire）绅士队对马尔文（Malvern）打了个一百四十六分未出局。他们根本没办法让他出局。」他心满意足地总结道。尽管自己今天也要上场，照这形势满可以预料要在场上大追一阵球皮，可是向诺里斯宣布坏消息这件事，似乎对他的情绪产生了一种极为提神的效果。
+“还有上星期，”贝克说，“他代表沃里克郡（Warwickshire）绅士队对马尔文（Malvern）打了个一百四十六分未出局。他们根本没办法让他出局。”他心满意足地总结道。尽管自己今天也要上场，照这形势满可以预料要在场上大追一阵球皮，可是向诺里斯宣布坏消息这件事，似乎对他的情绪产生了一种极为提神的效果。
 
 ===Original===
 “That’s nothing extra special,” said Norris, in answer to the last item of information, “the Malvern wicket’s like a billiard-table.”
@@ -1599,17 +1599,17 @@ Norris tried to comfort himself by observing that Notts couldn’t bowl for toff
 “Hope so,” said Baker. “I doubt it, though.”
 
 ===Chinese===
-「那没什么了不起，」诺里斯回答最后那条消息说，「马尔文的球道跟台球桌一样平。」
+“那没什么了不起，”诺里斯回答最后那条消息说，“马尔文的球道跟台球桌一样平。”
 
-「我们这个季节的球道也不差，」贝克说，「而且我听说谣言，他们为这场比赛备好了一条破纪录的球道。」
+“我们这个季节的球道也不差，”贝克说，“而且我听说谣言，他们为这场比赛备好了一条破纪录的球道。”
 
-「照我看，」诺里斯说，「今天咱们要想还有击球的份儿，我最好还是赢得掷币。不过萨米（Sammy）、主教和贝恩斯合力，把随便哪支普通队伍收拾出局应该不成问题。」
+“照我看，”诺里斯说，“今天咱们要想还有击球的份儿，我最好还是赢得掷币。不过萨米（Sammy）、主教和贝恩斯合力，把随便哪支普通队伍收拾出局应该不成问题。”
 
-「问题是这可不是普通队伍。这是一支升级版的郡队。」
+“问题是这可不是普通队伍。这是一支升级版的郡队。”
 
-「他们大概有四个人可能发威，不过 M.C.C. 的尾部有时也软。只要咱们赢了掷币，就该有机会。」
+“他们大概有四个人可能发威，不过 M.C.C. 的尾部有时也软。只要咱们赢了掷币，就该有机会。”
 
-「但愿如此，」贝克说，「我可不乐观。」
+“但愿如此，”贝克说，“我可不乐观。”
 
 ===Original===
 At a quarter to eleven the School always went out in a body to inspect the pitch. After the wicket had been described by experts in hushed whispers as looking pretty good, the bell rang, and all who were not playing for the team, with the exception of the lucky individual who had obtained for himself the post of scorer, strolled back towards the blocks. Monk had come out with Waterford, but seeing Farnie ahead and walking alone he quitted Waterford, and attached himself to the genial Reginald. He wanted to talk business. He had not found the speculation of the two pounds a very profitable one. He had advanced the money under the impression that Farnie, by accepting it, was practically selling his independence. And there were certain matters in which Monk was largely interested, connected with the breaking of bounds and the purchase of contraband goods, which he would have been exceedingly glad to have performed by deputy. He had fancied that Farnie would have taken over these jobs as part of his debt. But he had mistaken his man. On the very first occasion when he had attempted to put on the screw, Farnie had flatly refused to have anything to do with what he proposed. He said that he was not Monk’s fag—a remark which had the merit of being absolutely true.
@@ -1625,9 +1625,9 @@ All this, combined with a slight sinking of his own funds, induced Monk to take 
 
 凡此种种，加上自己手头略见拮据，促使蒙克采取措施收回那笔借款。
 
-「我说，法尼，老伙计。」
+“我说，法尼，老伙计。”
 
-「哟！」
+“哟！”
 
 ===Original===
 “I say, do you remember my lending you two quid some time ago?”
@@ -1647,21 +1647,21 @@ Monk smiled. He could afford to be generous towards such witticisms.
 “Awfully hard up, old chap.”
 
 ===Chinese===
-「我说，你还记得前阵子我借给你两镑钱吗？」
+“我说，你还记得前阵子我借给你两镑钱吗？”
 
-「你可没怎么给我忘掉它的机会。」法尼说。
+“你可没怎么给我忘掉它的机会。”法尼说。
 
 蒙克微微一笑。对这类俏皮话，他尽可以宽宏大量。
 
-「我要收回来。」他说。
+“我要收回来。”他说。
 
-「行啊。学期结束你就拿到。」
+“行啊。学期结束你就拿到。”
 
-「我现在就要。」
+“我现在就要。”
 
-「为什么？」
+“为什么？”
 
-「手头紧得厉害，老伙计。」
+“手头紧得厉害，老伙计。”
 
 ===Original===
 “You aren’t,” said Farnie. “You’ve got three pounds twelve and sixpence halfpenny. If you will keep counting your money in public, you can’t blame a chap for knowing how much you’ve got.”
@@ -1677,17 +1677,17 @@ Monk, slightly disconcerted, changed his plan of action. He abandoned skirmishin
 “You can have a pound of it now.”
 
 ===Chinese===
-「你才不紧呢，」法尼说，「你有三镑十二先令六便士半。你既然老爱当众数钱，就怪不得人家知道你有多少家底。」
+“你才不紧呢，”法尼说，“你有三镑十二先令六便士半。你既然老爱当众数钱，就怪不得人家知道你有多少家底。”
 
 蒙克略显狼狈，随即改变行动计划。他放弃了迂回战术。
 
-「那个不用管，」他说，「要点是那四镑我要定了。我一定拿得到。」
+“那个不用管，”他说，“要点是那四镑我要定了。我一定拿得到。”
 
-「我知道。学期结束拿到。」
+“我知道。学期结束拿到。”
 
-「我现在就要拿到。」
+“我现在就要拿到。”
 
-「现在可以先给你一镑。」
+“现在可以先给你一镑。”
 
 ===Original===
 “Not enough.”
@@ -1699,11 +1699,11 @@ Monk, slightly disconcerted, changed his plan of action. He abandoned skirmishin
 Farnie, for one of the few occasions on record, was shaken out of his usual sangfroid. Even in his easy code of morality there had always been one crime which was an anathema, the sort of thing no fellow could think of doing. But it was obviously at this that Monk was hinting.
 
 ===Chinese===
-「不够。」
+“不够。”
 
-「我不明白你怎么指望我再筹出更多的来。我要是筹得出，你以为我还会去借吗？你也换换花样，别再缠人了。」
+“我不明白你怎么指望我再筹出更多的来。我要是筹得出，你以为我还会去借吗？你也换换花样，别再缠人了。”
 
-「这样，你听我说，老伙计，」蒙克道，「我想你总宁愿想方设法筹出那笔钱来，也不愿传出去你在越界区的哪家酒馆里打台球赌钱。对不对？」
+“这样，你听我说，老伙计，”蒙克道，“我想你总宁愿想方设法筹出那笔钱来，也不愿传出去你在越界区的哪家酒馆里打台球赌钱。对不对？”
 
 有记载可查的少数几回里，这是一回：法尼被撼动了一贯的沉着。即便照他那套宽松的道德守则，也始终有一桩罪是绝对的大忌，是任何体面人都想不到去干的事。而蒙克暗指的，明摆着正是这个。
 
@@ -1719,15 +1719,15 @@ Farnie capitulated.
 “Thanks awfully, old chap,” said Monk, “so long!”
 
 ===Chinese===
-「老天爷，你这家伙，」他叫道，「你该不会是想去告密吧？同学们会把你绕着球场踢一圈的。你在这地方连一个星期都待不下去。」
+“老天爷，你这家伙，”他叫道，“你该不会是想去告密吧？同学们会把你绕着球场踢一圈的。你在这地方连一个星期都待不下去。”
 
-「事情传开的法子多得很，」蒙克说，「用不着谁当真去告诉先生们（beaks）。眼下我一个字都没泄露。可是你知道，我要是说给任何人听，他们没准又说给别人听，如此这般。一件事要是人人皆知，先生们迟早总会打听到。你最好还是把那四镑给我，老伙计。」
+“事情传开的法子多得很，”蒙克说，“用不着谁当真去告诉先生们（beaks）。眼下我一个字都没泄露。可是你知道，我要是说给任何人听，他们没准又说给别人听，如此这般。一件事要是人人皆知，先生们迟早总会打听到。你最好还是把那四镑给我，老伙计。”
 
 法尼投降了。
 
-「好吧，」他说，「我总归想办法弄来。」
+“好吧，”他说，“我总归想办法弄来。”
 
-「多谢多谢，老伙计，」蒙克说，「回见！」
+“多谢多谢，老伙计，”蒙克说，“回见！”
 
 ===Original===
 In all Beckford there was only one person who was in the least degree likely to combine the two qualities necessary for the extraction of Farnie from his difficulties. These qualities were—in the first place ability, in the second place willingness to advance him, free of security, the four pounds he required. The person whom he had in his mind was Gethryn. He had reasoned the matter out step by step during the second half of morning school. Gethryn, though he had, as Farnie knew, no overwhelming amount of affection for his uncle, might in a case of great need prove blood to be thicker (as per advertisement) than water. But, he reflected, he must represent himself as in danger of expulsion rather than flogging. He had an uneasy idea that if the Bishop were to discover that all he stood to get was a flogging, he would remark with enthusiasm that, as far as he was concerned, the good work might go on. Expulsion was different. To save a member of his family from expulsion, he might think it worth while to pass round the hat amongst his wealthy acquaintances. If four plutocrats with four sovereigns were to combine, Farnie, by their united efforts, would be saved. And he rather liked the notion of being turned into a sort of limited liability company, like the Duke of Plaza Toro, at a pound a share. It seemed to add a certain dignity to his position.
@@ -1751,7 +1751,7 @@ The Bishop’s study, which Farnie now proceeded to inspect, was not of this kin
 ===Chinese===
 大多数人一旦置身于一间陌生而空寂的房间，便按捺不住想要探个究竟，从内部证据推断主人是何等样人。而人的品性，从没有比私室布置暴露得更清楚的地方了。多少至今受同事敬重的人，只要世人能看上一眼他的房间，便会现出原形、露出真实斤两。因为在那儿他们会看到：此人寡廉鲜耻到了给书包牛皮纸封皮、或用圣诞节增刊附赠的石印画装点墙壁的地步——这两种习惯都表明一种适宜于凶杀、奸计与掠夺的心智。此等人切不可信任。
 
-主教这间此刻由法尼着手考察的书房，不属于此类。这是一间整洁的书房，布置得颇有品位。墙上有球队合影，朴素的橡木相框上刻着学院纹章；还有亲戚的照片，相框努力装出——而且大体成功地装出——绝非圣诞节大减价上四便士三个法寻一件买来的样子。另有若干快照，记录着主教和他的朋友们生涯中种种感人的瞬间：比如马里奥特（Marriott）对「正宗队」（the Authentics）打出轰动一百分后被抬进休息亭时的模样；布莱克宿舍（Blaker’s）的罗伯逊（Robertson）赢下四分之一英里赛跑；约翰·布朗（John Brown）——诺里斯的前任队长，贝克福德史上最优秀的四名击球手之一——在网球场挥棒击球；诺里斯在去年 M.C.C. 比赛中在边界接住高飞球；主教本人在查彻斯特（Charchester）比赛中出场击球；还有许多同类的照片。
+主教这间此刻由法尼着手考察的书房，不属于此类。这是一间整洁的书房，布置得颇有品位。墙上有球队合影，朴素的橡木相框上刻着学院纹章；还有亲戚的照片，相框努力装出——而且大体成功地装出——绝非圣诞节大减价上四便士三个法寻一件买来的样子。另有若干快照，记录着主教和他的朋友们生涯中种种感人的瞬间：比如马里奥特（Marriott）对“正宗队”（the Authentics）打出轰动一百分后被抬进休息亭时的模样；布莱克宿舍（Blaker’s）的罗伯逊（Robertson）赢下四分之一英里赛跑；约翰·布朗（John Brown）——诺里斯的前任队长，贝克福德史上最优秀的四名击球手之一——在击球网前挥棒击球；诺里斯在去年 M.C.C. 比赛中在边界接住高飞球；主教本人在查彻斯特（Charchester）比赛中出场击球；还有许多同类的照片。
 
 ===Original===
 All these Farnie observed with considerable interest, but as he moved towards the bookshelf his eye was caught by an object more interesting still. It was a cashbox, simple and unornamental, but undoubtedly a cashbox, and as he took it up it rattled.
@@ -1763,9 +1763,9 @@ It was at first without any motive except curiosity that Farnie opened the cashb
 ===Chinese===
 这一切法尼都饶有兴味地看在眼里，可当他朝书架走去时，一件更有趣的东西攫住了他的目光。那是一只钱箱，朴素无华，但确凿无疑是只钱箱，他一拿起来，里面便哗啦作响。
 
-钥匙就插在锁眼里。在公学的寄宿宿舍里，照例并不绝对需要把贵重物品时时密封上锁。「你的」与「我的」之间的界限，在这样一种机构的住户中间极少被弄混，于是人就容易大意，时不时便会出点意外。此刻，一桩意外就要发生了。
+钥匙就插在锁眼里。在公学的寄宿宿舍里，照例并不绝对需要把贵重物品时时密封上锁。“你的”与“我的”之间的界限，在这样一种机构的住户中间极少被弄混，于是人就容易大意，时不时便会出点意外。此刻，一桩意外就要发生了。
 
-法尼起先打开钱箱，除好奇之外并无别的动机。他只想看看里面有多少，借以判断向亲戚洽谈借款的前景大概如何。然而等他真看见了，别的情绪便开始取代好奇。他把钱数了一遍。十枚金镑，一枚半金镑，还有不少银币。贝克福德的常设机构之一是一个布道团。全校以（多少算是）自愿捐助的方式，在肯宁顿（Kennington）的蛮荒深处供养着某种「之家」。没人确切知道这个之家是什么、在哪儿，但人人都在学期初尽早缴清捐款，然后努力把它忘掉。盖斯林不但替莱斯特宿舍收款，还替六年级收，因此，哪怕只是代理，也算得上一位资财雄厚的人士了。未免太雄厚了，法尼想。区区四镑，（多半）几乎立刻就能归还，肯定不会被人惦记。他为什么不——
+法尼起先打开钱箱，除好奇之外并无别的动机。他只想看看里面有多少，借以判断向亲戚洽谈借款的前景大概如何。然而等他真看见了，别的情绪便开始取代好奇。他把钱数了一遍。十枚金镑，一枚半金镑，还有不少银币。贝克福德的常设机构之一是一个布道团。全校以（多少算是）自愿捐助的方式，在肯宁顿（Kennington）的蛮荒深处供养着某种“之家”。没人确切知道这个之家是什么、在哪儿，但人人都在学期初尽早缴清捐款，然后努力把它忘掉。盖斯林不但替莱斯特宿舍收款，还替六年级收，因此，哪怕只是代理，也算得上一位资财雄厚的人士了。未免太雄厚了，法尼想。区区四镑，（多半）几乎立刻就能归还，肯定不会被人惦记。他为什么不——
 
 ===Original===
 “Hullo!”
@@ -1783,19 +1783,19 @@ Farnie spun round. Wilson was standing in the doorway.
 “He isn’t here,” said Wilson luminously.
 
 ===Chinese===
-「哟！」
+“哟！”
 
 法尼猛地转过身。威尔逊（Wilson）正站在门口。
 
-「哟，法尼，」他说，「你在这儿搞什么名堂？」
+“哟，法尼，”他说，“你在这儿搞什么名堂？”
 
-「你呢？」法尼客气地回敬。
+“你呢？”法尼客气地回敬。
 
-「来取本书。马里奥特说我可以来。你想干什么？」
+“来取本书。马里奥特说我可以来。你想干什么？”
 
-「哦，闭嘴！」法尼说，「我高兴来就来，凭什么不行？老实说，我是来找盖斯林的。」
+“哦，闭嘴！”法尼说，“我高兴来就来，凭什么不行？老实说，我是来找盖斯林的。”
 
-「他不在。」威尔逊明白晓畅地指出。
+“他不在。”威尔逊明白晓畅地指出。
 
 ===Original===
 “You don’t mean to say you’ve noticed that already? You’ve got an eye like a hawk, Wilson. I was just taking a look round, if you really want to know.”
@@ -1819,13 +1819,13 @@ The workings of the human mind, and especially of the young human mind, are pecu
 However, as the poet says, you can’t think of everything.
 
 ===Chinese===
-「你该不会是已经注意到这一点了吧？你眼睛跟鹰似的，威尔逊。你要真想知道，我不过随便转转。」
+“你该不会是已经注意到这一点了吧？你眼睛跟鹰似的，威尔逊。你要真想知道，我不过随便转转。”
 
-「哼，我可劝你别让马里奥特撞见你乱翻他的书房。见过一本叫《红灯周围》（Round the Red Lamp）的书吗？哦，在这儿呢。去球场吗？」
+“哼，我可劝你别让马里奥特撞见你乱翻他的书房。见过一本叫《红灯周围》（Round the Red Lamp）的书吗？哦，在这儿呢。去球场吗？”
 
-「先不去。我还想再转转。你不用等我。」
+“先不去。我还想再转转。你不用等我。”
 
-「哦，行。」威尔逊拿着书退了出去。
+“哦，行。”威尔逊拿着书退了出去。
 
 此刻威尔逊固然毫无怀疑，因为他并不知道钱箱的存在，可法尼觉得，等钱一旦被发现少了、追查谁来过书房、何时来过的时候，他会记起这场会面。于是他面前只剩两条路：要么把钱整个儿留下，要么把钱带走、把自己撇下。换句话说，跑路。
 
@@ -1839,13 +1839,13 @@ However, as the poet says, you can’t think of everything.
 
 不过，正如诗人所说，人不能事事周全。
 
-## VII The Bishop Goes for a Ride / 七 主教出门骑行
+## VII The Bishop Goes for a Ride / 第七章 主教出门骑行
 
 ===Original===
 The M.C.C. match opened auspiciously. Norris, for the first time that season, won the toss. Tom Brown, we read, in a similar position, “with the usual liberality of young hands,” put his opponents in first. Norris was not so liberal. He may have been young, but he was not so young as that. The sun was shining on as true a wicket as was ever prepared when he cried “Heads,” and the coin, after rolling for some time in diminishing circles, came to a standstill with the dragon undermost. And Norris returned to the Pavilion and informed his gratified team that, all things considered, he rather thought that they would bat, and he would be obliged if Baker would get on his pads and come in first with him.
 
 ===Chinese===
-M.C.C. 之战开局吉利。诺里斯本赛季头一回猜对了硬币。据我们读到的记载，汤姆·布朗（Tom Brown）在类似处境下，「以年轻人惯常的慷慨」，让对手先攻。诺里斯可没这么慷慨。他年纪也许不大，可还没小到那个份上。他喊「正面」时，阳光正照在一条有史以来整备得最规矩的球道上；硬币打着越来越小的圈儿转了一阵，龙纹一面朝下停住。于是诺里斯回到凉棚，向他那欢欣的队伍宣布：通盘考虑，他倾向于本方击球，并请贝克系上护腿，随他首先出场。
+M.C.C. 之战开局吉利。诺里斯本赛季头一回猜对了硬币。据我们读到的记载，汤姆·布朗（Tom Brown）在类似处境下，“以年轻人惯常的慷慨”，让对手先攻。诺里斯可没这么慷慨。他年纪也许不大，可还没小到那个份上。他喊“正面”时，阳光正照在一条有史以来整备得最规矩的球道上；硬币打着越来越小的圈儿转了一阵，龙纹一面朝下停住。于是诺里斯回到凉棚，向他那欢欣的队伍宣布：通盘考虑，他倾向于本方击球，并请贝克系上护腿，随他首先出场。
 
 ===Original===
 The M.C.C. men took the field﻿—O. T. Blackwell, by the way, had shrunk into a mere brother of the century-making A. T.﻿—and the two School House representatives followed them. An amateur of lengthy frame took the ball, a man of pace, to judge from the number of slips. Norris asked for “two leg.” An obliging umpire informed him that he had got two leg. The long bowler requested short slip to stand finer, swung his arm as if to see that the machinery still worked, and dashed wildly towards the crease. The match had begun.
@@ -1853,9 +1853,9 @@ The M.C.C. men took the field﻿—O. T. Blackwell, by the way, had shrunk into 
 There are few pleasanter or more thrilling moments in one’s school career than the first over of a big match. Pleasant, that is to say, if you are actually looking on. To have to listen to a match being started from the interior of a form-room is, of course, maddening. You hear the sound of bat meeting ball, followed by distant clapping. Somebody has scored. But who and what? It may be a four, or it may be a mere single. More important still, it may be the other side batting after all. Some miscreant has possibly lifted your best bowler into the road. The suspense is awful. It ought to be a School rule that the captain of the team should send a message round the form-rooms stating briefly and lucidly the result of the toss. Then one would know where one was. As it is, the entire form is dependent on the man sitting under the window. The form-master turns to write on the blackboard. The only hope of the form shoots up like a rocket, gazes earnestly in the direction of the Pavilion, and falls back with a thud into his seat. “They haven’t started yet,” he informs the rest in a stage whisper. “Si-*lence*,” says the form-master, and the whole business must be gone through again, with the added disadvantage that the master now has his eye fixed coldly on the individual nearest the window, your only link with the outer world.
 
 ===Chinese===
-M.C.C. 众将入场——顺便一提，O. T. 布莱克维尔（O. T. Blackwell）已缩水成打百分的 A. T. 的一个区区兄弟——学校宿舍两名代表随他们之后出场。一位身材细长的业余球员接过球，从身后滑位区的人数判断，是个快球手。诺里斯要求「两个腿侧」。一位殷勤的裁判通知他，腿侧他已经有俩了。高个子投球手请近滑位再站偏一点，摆臂挥了一圈，仿佛查看机器是否运转如常，随即朝击球线狂奔而去。比赛开始了。
+M.C.C. 众将入场——顺便一提，O. T. 布莱克维尔（O. T. Blackwell）已缩水成打百分的 A. T. 的一个区区兄弟——学校宿舍两名代表随他们之后出场。一位身材细长的业余球员接过球，从身后滑位区的人数判断，是个快球手。诺里斯要求“两个腿侧”。一位殷勤的裁判通知他，腿侧他已经有俩了。高个子投球手请近滑位再站偏一点，摆臂挥了一圈，仿佛查看机器是否运转如常，随即朝击球线狂奔而去。比赛开始了。
 
-学生生涯里鲜有比大赛第一回合更惬意、更惊心动魄的时刻。惬意，是说如果你亲临观战的话。若不得不在教室里听比赛开场，那当然能把人逼疯。你听见球拍击球的声响，接着是远处的掌声。有人得分了。可是谁？得的什么？也许是四分，也许不过一分。更要紧的是，说不定击球的根本是对方。说不定哪个恶棍已经把你最好的投球手打到马路上了。这份悬念可怕极了。本该立一条校规：队长应派人到各教室传话，简明扼要地通报掷币结果。这样大家心里就有数了。可如今，全班全指望坐在窗下的那个人。教员转身往黑板上写字。全班唯一的希望火箭般蹿起，朝凉棚方向恳切一望，又扑通栽回座位。「他们还没开场呢，」他以舞台耳语通知大家。「安——*静*，」教员说。于是全套程序必须重来一遍，而且这回多了层不利：教员的目光已冷冷锁定离窗最近的那个人，也就是你与外部世界的唯一联络线。
+学生生涯里鲜有比大赛第一回合更惬意、更惊心动魄的时刻。惬意，是说如果你亲临观战的话。若不得不在教室里听比赛开场，那当然能把人逼疯。你听见球拍击球的声响，接着是远处的掌声。有人得分了。可是谁？得的什么？也许是四分，也许不过一分。更要紧的是，说不定击球的根本是对方。说不定哪个恶棍已经把你最好的投球手打到马路上了。这份悬念可怕极了。本该立一条校规：队长应派人到各教室传话，简明扼要地通报掷币结果。这样大家心里就有数了。可如今，全班全指望坐在窗下的那个人。教员转身往黑板上写字。全班唯一的希望火箭般蹿起，朝凉棚方向恳切一望，又扑通栽回座位。“他们还没开场呢，”他以舞台耳语通知大家。“安——*静*，”教员说。于是全套程序必须重来一遍，而且这回多了层不利：教员的目光已冷冷锁定离窗最近的那个人，也就是你与外部世界的唯一联络线。
 
 ===Original===
 Various masters have various methods under such circumstances. One more than excellent man used to close his book and remark, “I think we’ll make up a little party to watch this match.” And the form, gasping its thanks, crowded to the windows. Another, the exact antithesis of this great and good gentleman, on seeing a boy taking fitful glances through the window, would observe acidly, “You are at perfect liberty, Jones, to watch the match if you care to, but if you do you will come in in the afternoon and make up the time you waste.” And as all that could be seen from that particular window was one of the umpires and a couple of fieldsmen, Jones would reluctantly elect to reserve himself, and for the present to turn his attention to Euripides again.
@@ -1863,7 +1863,7 @@ Various masters have various methods under such circumstances. One more than exc
 If you are one of the team, and watch the match from the Pavilion, you escape these trials, but there are others. In the first few overs of a School match, every ball looks to the spectators like taking a wicket. The fiendish ingenuity of the slow bowler, and the lightning speed of the fast man at the other end, make one feel positively ill. When the first ten has gone up on the scoring-board matters begin to right themselves. Today ten went up quickly. The fast man’s first ball was outside the off-stump and a half-volley, and Norris, whatever the state of his nerves at the time, never forgot his forward drive. Before the bowler had recovered his balance the ball was halfway to the ropes. The umpire waved a large hand towards the Pavilion. The bowler looked annoyed. And the School inside the form-rooms asked itself feverishly what had happened, and which side it was that was applauding.
 
 ===Chinese===
-各教员各有各的对策。有一位再好不过的先生，惯于合上书说：「我看咱们组个小队去看这场比赛吧。」于是全班喘着气谢恩，挤到窗前。另一位，恰是这位伟大善良绅士的反面，见到哪个男孩朝窗外偷瞄，便会刻薄地说：「琼斯，你尽管去看比赛好了，我绝不拦你，不过要是去了，下午你就得进来，把浪费的时间补上。」而那扇窗能看到的不过是一名裁判加两三个守场员，琼斯只得悻悻作罢，眼下暂且把注意力重新转回欧里庇得斯。
+各教员各有各的对策。有一位再好不过的先生，惯于合上书说：“我看咱们组个小队去看这场比赛吧。”于是全班喘着气谢恩，挤到窗前。另一位，恰是这位伟大善良绅士的反面，见到哪个男孩朝窗外偷瞄，便会刻薄地说：“琼斯，你尽管去看比赛好了，我绝不拦你，不过要是去了，下午你就得进来，把浪费的时间补上。”而那扇窗能看到的不过是一名裁判加两三个守场员，琼斯只得悻悻作罢，眼下暂且把注意力重新转回欧里庇得斯。
 
 你若是队中一员，从凉棚里观赛，固然躲开了这些煎熬，可另有别的。校际赛的头几个回合里，每个球在观众眼里都像要拿下一个三柱门。慢球手魔鬼般的诡计，加上另一端快球手的闪电速度，让人简直要犯病。记分牌上第一个十分亮起后，局势才开始回稳。今天十分上得很快。快球手第一球落在外柱外侧，又是个半截好球，诺里斯不论当时神经状态如何，从未忘掉他的前挥击球。投球手还没回过身来，球已行程过半，直奔围绳。裁判朝凉棚挥了挥大手。投球手一脸恼火。而教室里的全校师生正焦灼地自问出了什么事，鼓掌的又是哪一方。
 
@@ -1889,7 +1889,7 @@ A boy of Pringle’s character is exactly the right person to go in in an emerge
 The fast man tried a yorker. Pringle came down hard on it, and forced the ball past the bowler for a single. Then he and Norris settled down to a lengthy stand.
 
 ===Chinese===
-投得正出色的快球手送出一记偏出外柱颇远的球。「主教」的分数多半从偏球上挣来，这一球他出手了。击中时球正在上升，离拍的瞬间快如闪电。要在校际赛里，这是一记边界球。可今天滑位区里人才超常。那位米德尔塞克斯（Middlesex）来的球员横里斜里蹿出，单手在离地两英寸处将球捕获，对随后而来的掌声报以百无聊赖的神情，仿佛在说：「各位仁兄，*何苦*为这点小事大惊小怪！」「主教」慢步走回凉棚，自觉运势不佳，普林格尔登场。
+投得正出色的快球手送出一记偏出外柱颇远的球。“主教”的分数多半从偏球上挣来，这一球他出手了。击中时球正在上升，离拍的瞬间快如闪电。要在校际赛里，这是一记边界球。可今天滑位区里人才超常。那位米德尔塞克斯（Middlesex）来的球员横里斜里蹿出，单手在离地两英寸处将球捕获，对随后而来的掌声报以百无聊赖的神情，仿佛在说：“各位仁兄，*何苦*为这点小事大惊小怪！”“主教”慢步走回凉棚，自觉运势不佳，普林格尔登场。
 
 普林格尔这种性子的男孩，正是眼下这种危局最合适的出场人选。两球连折两柱，快球手明显膨胀着拿下帽子戏法的决心。可普林格尔上场从不背负出局的恐惧。他对自己怀有一种安详而无边的自信。
 
@@ -1901,7 +1901,7 @@ The fast man tried a yorker. Pringle came down hard on it, and forced the ball p
 Pringle had cut a full-pitch from the slow bowler to the ropes. Marriott, who had been silent and apparently in pain for some minutes, now gave out the following homemade effort:
 
 ===Chinese===
-「我就爱看普林格尔击球，」戈斯林说。「他总给你一种感觉：他把你的投球打得七零八落，是赏了你个人的脸面。哦，好球！」
+“我就爱看普林格尔击球，”戈斯林说。“他总给你一种感觉：他把你的投球打得七零八落，是赏了你个人的脸面。哦，好球！”
 
 普林格尔把慢球手的一记不到点的直接球斜切到围绳。沉默且显然痛苦了好几分钟的马里奥特，这时发布了下面这件自制作品：
 
@@ -1917,15 +1917,15 @@ Observed with a smile,
 How science with vigour I mingle.’ ”
 
 ===Chinese===
-> 「有位潇洒的运动少年普林格尔，
+> “有位潇洒的运动少年普林格尔，
 
 破鸭蛋（单分一球）之际乐呵呵，
 
 他含笑说道：
 
-「瞧我这套路多妙，
+‘瞧我这套路多妙，
 
-科学与猛劲一块儿搅和。」」
+科学与猛劲一块儿搅和。’”
 
 ===Original===
 “Little thing of my own,” he added, quoting England’s greatest librettist. “I call it ‘Heart Foam.’ I shall not publish it. Oh, run it out!”
@@ -1933,7 +1933,7 @@ How science with vigour I mingle.’ ”
 Both Pringle and Norris were evidently in form. Norris was now not far from his fifty, and Pringle looked as if he might make anything. The century went up, and a run later Norris off-drove the slow bowler’s successor for three, reaching his fifty by the stroke.
 
 ===Chinese===
-「自己胡诌的小玩意儿，」他补了一句，引用的是英格兰最伟大的歌词作者。「我管它叫《心之泡沫》。我不打算发表。哦，快跑分！」
+“自己胡诌的小玩意儿，”他补了一句，引用的是英格兰最伟大的歌词作者。“我管它叫《心之泡沫》。我不打算发表。哦，快跑分！”
 
 普林格尔和诺里斯显然都在状态。诺里斯此时距五十分不远，普林格尔看着像多少分都拿得出来。百分上去了，再添一分后，诺里斯把慢球手继任者的一球反位击往斜前，三分到手，五十分就此达成。
 
@@ -1951,17 +1951,17 @@ There were no offers. Gethryn got up.
 “He probably wouldn’t know where to find it. I don’t know where it is myself. No, I shall go, but there’s no need to fag about it yet. Hullo! Norris is out.”
 
 ===Chinese===
-「今天守场准是桩热得可以的美差，」里斯说。
+“今天守场准是桩热得可以的美差，”里斯说。
 
-「哎呀！」盖斯林说，「我忘了。我的白帽子落在宿舍了。你们哪位愿意去取？」
+“哎呀！”盖斯林说，“我忘了。我的白帽子落在宿舍了。你们哪位愿意去取？”
 
 无人应征。盖斯林站起身。
 
-「马里奥特，你这懒骨头，跟我去趟宿舍。」
+“马里奥特，你这懒骨头，跟我去趟宿舍。”
 
-「我的好先生，我下一个上场。干嘛不等放学，派个小家伙去取？」
+“我的好先生，我下一个上场。干嘛不等放学，派个小家伙去取？”
 
-「他多半不知道上哪儿找。我自己都不知道搁哪儿了。不，我得去，不过还不急。喂！诺里斯出局了。」
+“他多半不知道上哪儿找。我自己都不知道搁哪儿了。不，我得去，不过还不急。喂！诺里斯出局了。”
 
 ===Original===
 Norris had stopped a straight one with his leg. He had made fifty-one in his best manner, and the School, leaving the form-rooms at the exact moment when the fatal ball was being bowled, were just in time to applaud him and realize what they had missed.
@@ -1975,7 +1975,7 @@ It was, therefore, not for half an hour that the Bishop went at last in search o
 
 盖斯林对帽子的渴望，还没急到让他牺牲观看马里奥特击球的乐趣。马里奥特今天该有一番特别作为。可惜，他打满一个回合、从中轰出两记四分之后，午餐间歇开始了。
 
-因此，直到半小时后，「主教」才终于出发寻找那顶失踪的帽子。运气不错，帽子就在桌上，于是无论他原本有几分可能忽略掉叔叔留在空钱箱上的字条，这点可能也消失了。两样东西同时撞进他的眼帘。他展开字条读了一遍。没必要全文转录这张字条。它算不上文学技巧的杰作。但它有一条优点：不含糊。一读之下，其意立现。
+因此，直到半小时后，“主教”才终于出发寻找那顶失踪的帽子。运气不错，帽子就在桌上，于是无论他原本有几分可能忽略掉叔叔留在空钱箱上的字条，这点可能也消失了。两样东西同时撞进他的眼帘。他展开字条读了一遍。没必要全文转录这张字条。它算不上文学技巧的杰作。但它有一条优点：不含糊。一读之下，其意立现。
 
 ===Original===
 The Bishop’s first feeling was that the bottom had dropped out of everything suddenly. Surprise was not the word. It was the arrival of the absolutely unexpected.
@@ -1985,11 +1985,11 @@ Then he began to consider the position.
 Farnie must be brought back. That was plain. And he must be brought back at once, before anyone could get to hear of what had happened. Gethryn had the very strongest objections to his uncle, considered purely as a human being; but the fact remained that he was his uncle, and the Bishop had equally strong objections to any member of his family being mixed up in a business of this description.
 
 ===Chinese===
-「主教」的第一个感觉是，万事万物的底儿忽然掉了。惊讶已不足以形容。这是绝对意料之外者的降临。
+“主教”的第一个感觉是，万事万物的底儿忽然掉了。惊讶已不足以形容。这是绝对意料之外者的降临。
 
 随后他开始考量局势。
 
-必须把法尼带回来。这很明白。而且必须立刻带回来，赶在任何人听闻此事之前。纯粹作为一个人类来看，盖斯林对他这位叔叔抱着最强烈的反感；可事实终归是事实：他是他叔叔，而「主教」同样强烈地反感自家任何成员搅进这一类勾当。
+必须把法尼带回来。这很明白。而且必须立刻带回来，赶在任何人听闻此事之前。纯粹作为一个人类来看，盖斯林对他这位叔叔抱着最强烈的反感；可事实终归是事实：他是他叔叔，而“主教”同样强烈地反感自家任何成员搅进这一类勾当。
 
 ===Original===
 Having settled that point, he went on to the next. How was he to be brought back? He could not have gone far, for he could not have been gone much more than half an hour. Again, from his knowledge of his uncle’s character, he deduced that he had in all probability not gone to the nearest station, Horton. At Horton one had to wait hours at a time for a train. Farnie must have made his way﻿—on his bicycle﻿—straight for the junction, Anfield, fifteen miles off by a good road. A train left Anfield for London at three-thirty. It was now a little past two. On a bicycle he could do it easily, and get back with his prize by about five, if he rode hard. In that case all would be well. Only three of the School wickets had fallen, and the pitch was playing as true as concrete. Besides, there was Pringle still in at one end, well set, and surely Marriott and Jennings and the rest of them would manage to stay in till five. They couldn’t help it. All they had to do was to play forward to everything, and they must stop in. He himself had got out, it was true, but that was simply a regrettable accident. Not one man in a hundred would have caught that catch. No, with luck he ought easily to be able to do the distance and get back in time to go out with the rest of the team to field.
@@ -2003,7 +2003,7 @@ He ran downstairs and out of the House. On his way to the bicycle-shed he stoppe
 ===Chinese===
 他奔下楼梯，冲出宿舍。去车棚的路上他停下脚，朝球场望了一眼——从他所站的地方能看见球场的一角。比赛重新开始了。快球手正要开跑。他望见他一路狂冲到击球线，将球投出。随后的事他看不见了，隔着他和校场之间的那些树。但他听见了球拍击球的脆响，还有看不见的观众掀起的巨大欢呼。一记边界，显然。对，裁判正在打信号。看来一场长局要开始了。他骑这一趟有的是充裕时间。最早五点之前，诺里斯做梦也不会宣布收盘，而在这等球道上，没有哪个投球手能在这么点时间里拿下七个三柱门。他把自行车从棚里拽出来，朝安菲尔德方向竞速驰去。
 
-## VIII The M.C.C. Match / 第八章 M.C.C.比赛
+## VIII The M.C.C. Match / 第八章 M.C.C. 比赛
 
 ===Original===
 
@@ -2029,7 +2029,7 @@ And now occurred one of those rots which so often happen without any ostensible 
 
 ===Chinese===
 
-接着便发生了那种崩盘——再规矩齐整的校队里也屡见其外、且总是毫无明显来由。普林格尔把这一轮剩下的三球平安送了过去，可轮到快球手投给马里奥特的接替者布鲁斯（Bruce）时，事情开始接二连三。布鲁斯一时神经错乱——兴许是紧张所致——对一记半高球回身防守，三柱门被砸了个正着。希尔上场，两球之后在三柱门后被接杀。这一轮的最后一球，则把已经得了两分的詹宁斯（Jennings）的外柱直接轰出了场地。
+接着便发生了那种崩盘——再规矩齐整的校队里也屡见不鲜、且总是毫无明显来由。普林格尔把这一轮剩下的三球平安送了过去，可轮到快球手投给马里奥特的接替者布鲁斯（Bruce）时，事情开始接二连三。布鲁斯一时神经错乱——兴许是紧张所致——对一记半高球回身防守，三柱门被砸了个正着。希尔上场，两球之后在三柱门后被接杀。这一轮的最后一球，则把已经得了两分的詹宁斯（Jennings）的外柱直接轰出了场地。
 
 “我一到午后就能投得邪门地猛，”快球手对普林格尔说。“我琢磨着，是龙虾沙拉的功劳。”一百五十七分失四门，一轮之间变成了一百五十九分失七门。盖斯林的那些盘算——倘若他能知道的话——此刻真该小小修订一下了。
 
@@ -2046,7 +2046,7 @@ No bowler ever looks on the last man quite in the same light as he does the othe
 
 ===Chinese===
 
-下一个出场的是戈斯林（Gosling）。他打了短短三板，挣了八分，随后上场的是贝恩斯（Baynes）。贝恩斯自己虽然颗粒无收，却帮着普林格尔往总分上添了三分——全是单分——接着便吃了慢速投球手一记约克球（yorker，贴地快球）：这家伙卑鄙狡诈，事前毫无征兆地砸来一记直奔腿柱的快速球。随后里斯上场，守最后一门，崩盘总算止住了。校队的最后一个位置向来留给里斯，校队也因此总觉得一轮打到最后一刻都还有戏。
+下一个出场的是戈斯林（Gosling）。他打了短短三板，挣了八分，随后上场的是贝恩斯（Baynes）。贝恩斯自己虽然颗粒无收，却帮着普林格尔往总分上添了三分——全是单分——接着便吃了慢速投球手一记贴地球（yorker）：这家伙卑鄙狡诈，事前毫无征兆地砸来一记直奔腿柱的快速球。随后里斯上场，守最后一门，崩盘总算止住了。校队的最后一个位置向来留给里斯，校队也因此总觉得一轮打到最后一刻都还有戏。
 
 末门击球员的命，多少有些难熬。因为他打出的最佳局面随时可能因搭档出局而胎死腹中，所以他一般觉得，先稳住状态再去谋分实在不值当，于是逢球就想抢分，能捞着六分八分便自认走运。里斯却把生命看得更严肃些。他把末门击球练成了一门艺术。有一回对蝴蝶队（Butterflies），他一口气拿下六十分保持不离场；他总有再来一场的可能。今天，另一头站着的又是普林格尔，他满心指望在桩门边消磨上愉快的一两个钟头。
 
@@ -2159,7 +2159,7 @@ But this idyllic state of things was not to last. The newcomer, a tall man with 
 
 ===Chinese===
 
-下一位是个牧师，块头不小，一看就颇有几分击球的本钱。可戈斯林锐不可当。这位教士撑过了三球。但这一轮的最后一球——一记直奔腿柱的快速约克球——他实在消受不起，就此退场。
+下一位是个牧师，块头不小，一看就颇有几分击球的本钱。可戈斯林锐不可当。这位教士撑过了三球。但这一轮的最后一球——一记直奔腿柱的快速贴地球——他实在消受不起，就此退场。
 
 两门零分。躺椅里那位评论家觉得，这场比赛已经等于是赢了。
 
@@ -2188,7 +2188,7 @@ Soon it began to occur to Norris that it would be advisable to have a change of 
 
 说到“重炮”二字的同时他又完成了一记抽击，只可惜马里奥特在投球侧内场（mid-off）截得干净漂亮。
 
-很快诺里斯便琢磨起来：换投怕是势在必行了。戈斯林渐显疲态，而在这片完好的球道上，贝恩斯显然难不倒击球员——那位话痨尤其对他痛下杀手。正是在这种关口，“主教”本该顶上来。他是戈斯林的替补。可他人呢？这轮进攻已经打了半个多钟头，还是不见踪影。诺里斯心想，一个能在M.C.C.比赛——天底下的比赛挑哪场不好偏偏这场！——当逃兵、八成是忙他自己那点破事的人，已经出了圈，等他再露面，必须扑上去把他撕个稀碎。他正——这时一个红色的小东西嗖地直奔他面门。他抬手护脸。球撞上双手又弹了出去。快球手在投球而自己守滑位区时，切忌心不在焉。话痨捡回了第一条命，而且，正如他郑重向里斯解释的那样：说来也怪，但每逢一轮之初被人放一马，他总能打出五十分，惯例而言是一百分。戈斯林的战绩统计毁了，比赛十有八九也输了。而诺里斯把这一切统统记在了盖斯林头上。他要是到场，这事故本不会发生。
+很快诺里斯便琢磨起来：换投怕是势在必行了。戈斯林渐显疲态，而在这片完好的球道上，贝恩斯显然难不倒击球员——那位话痨尤其对他痛下杀手。正是在这种关口，“主教”本该顶上来。他是戈斯林的替补。可他人呢？这轮进攻已经打了半个多钟头，还是不见踪影。诺里斯心想，一个能在M.C.C.比赛——天底下的比赛挑哪场不好偏偏这场！——当逃兵、八成是忙他自己那点破事的人，已经越过了底线，等他再露面，必须扑上去把他撕个稀碎。他正——这时一个红色的小东西嗖地直奔他面门。他抬手护脸。球撞上双手又弹了出去。快球手在投球而自己守滑位区时，切忌心不在焉。话痨捡回了第一条命，而且，正如他郑重向里斯解释的那样：说来也怪，但每逢一轮之初被人放一马，他总能打出五十分，惯例而言是一百分。戈斯林的战绩统计毁了，比赛十有八九也输了。而诺里斯把这一切统统记在了盖斯林头上。他要是到场，这事故本不会发生。
 
 
 
@@ -2253,7 +2253,7 @@ As for the conversationalist, he had made thirty or more, and wanted all the bow
 
 这对搭档最终毁在一场走运的意外上。话痨喊搭档跑个短分，等那位倒霉先生冲刺了约莫二十码，又重新斟酌了一下，把他唤了回去。里斯摘下横木的时候，那位牺牲品返程还不到三分之一。
 
-此后一段时间，天平又向校队倾斜。比分一百零五分时，两轮之内连折三人：一个被戈斯林投杀，另两个分别在三切位和外野深处接杀于詹宁斯之手——他已取代了贝恩斯。六门已失，对方还落后一百多分。
+此后一段时间，天平又向校队倾斜。比分一百零五分时，两轮之内连折三人：一个被戈斯林投杀，另两个分别在切位和外野深处接杀于詹宁斯之手——他已取代了贝恩斯。六门已失，对方还落后一百多分。
 
 但M.C.C.打学校比赛自有一样怪癖：无论局面看着多糟，袖子里总还藏着点东西。这回藏着的是一位职业球员，此人神经粗得没天理。他应付投球时的那股木然自信近乎轻蔑，看得校队众投手心里发凉。这还不算，它更诱得众投手专攻击球端的话痨，好让那位职业球员靠着一分三分，不声不响地、飞快地攒起一串分数。
 
@@ -2282,7 +2282,7 @@ He drifted off in the direction of the Pavilion, stopping on the way to ask shor
 
 “我想是把你投杀了，”里斯木着脸说，一边捡起那两根被戈斯林的特快球连根掀翻的柱子。
 
-“是啊。可怎么投杀的？见鬼！什么？我想不通——。我这辈子头一回见这么邪门的——真见鬼，你知道。”
+“是啊。可怎么投杀的？见鬼！什么？我想不通——我这辈子头一回见这么邪门的——真见鬼，你知道。”
 
 他失魂落魄地朝看台飘去，半路还停下来，征求近腿位（short leg）对此事的见解。
 
@@ -2417,7 +2417,7 @@ He was perfectly right. It did.
 
 他说得再对不过。成了。
 
-## IX The Bishop Finishes His Ride / 九 主教结束了他的骑行
+## IX The Bishop Finishes His Ride / 第九章 主教结束了他的骑行
 
 ===Original===
 Gethryn had started on his ride handicapped by two things. He did not know his way after the first two miles, and the hedges at the roadside had just been clipped, leaving the roads covered with small thorns.
@@ -2427,7 +2427,7 @@ It was the former of these circumstances that first made itself apparent. For tw
 ===Chinese===
 盖斯林上路之时背负着两重不利。一是出了头两英里他便不认得路，二是路边的树篱刚修剪过，路面上落满了小刺。
 
-先显形的是前者。头两英里道路笔直，再往前便是未勘之地了。「主教」身兼板球、足球两队队员，骑车的机会寥寥。他每学期总把车带到学校，却极少骑用。
+先显形的是前者。头两英里道路笔直，再往前便是未勘之地了。“主教”身兼板球、足球两队队员，骑车的机会寥寥。他每学期总把车带到学校，却极少骑用。
 
 ===Original===
 At the beginning of the unexplored country, an irresponsible person recommended him to go straight on. He couldn’t miss the road, said he. It was straight all the way. Gethryn thanked him, rode on, and having gone a mile came upon three roads, each of which might quite well have been considered a continuation of the road on which he was already. One curved gently off to the right, the other two equally gently to the left. He dismounted and the feelings of gratitude which he had borne towards his informant for his lucid directions vanished suddenly. He gazed searchingly at the three roads, but to single out one of them as straighter than the other two was a task that baffled him completely. A signpost informed him of three things. By following road one he might get to Brindleham, and ultimately, if he persevered, to Corden. Road number two would lead him to Old Inns, whatever they might be, with the further inducement of Little Benbury, while if he cast in his lot with road three he might hope sooner or later to arrive at Much Middlefold-on-the-Hill, and Lesser Middlefold-in-the-Vale. But on the subject of Anfield and Anfield Junction the board was silent.
@@ -2453,17 +2453,17 @@ The man stopped, apparently rooted to the spot. He surveyed the Bishop with a gl
 “Yes. How do I get there?”
 
 ===Chinese===
-「我说，请问您能告诉我去安菲尔德怎么走吗？」「主教」迎上去说。
+“我说，请问您能告诉我去安菲尔德怎么走吗？”“主教”迎上去说。
 
-那人站住，仿佛在地上扎了根。他目光呆滞而坚决，把「主教」从头到脚打量了一番。然后他恳切地端详那辆自行车，最后，在一片完满的寂静中，又开始检视「主教」本人。
+那人站住，仿佛在地上扎了根。他目光呆滞而坚决，把“主教”从头到脚打量了一番。然后他恳切地端详那辆自行车，最后，在一片完满的寂静中，又开始检视“主教”本人。
 
-「啊？」半晌他说。
+“啊？”半晌他说。
 
-「您能告诉我去安菲尔德的路吗？」
+“您能告诉我去安菲尔德的路吗？”
 
-「安菲尔德？」
+“安菲尔德？”
 
-「对。我怎么才能到那儿？」
+“对。我怎么才能到那儿？”
 
 ===Original===
 The man perpended, and when he replied did so after the style of the late and great Ollendorf.
@@ -2481,15 +2481,15 @@ Gethryn nobly refrained from rending the speaker limb from limb.
 ===Chinese===
 那人沉思半晌，作答时取法于已故的伟人奥伦多夫（Ollendorf）。
 
-「老客栈村，」他悠悠地说，一只手朝他来时的路一挥，「在那边儿。」
+“老客栈村，”他悠悠地说，一只手朝他来时的路一挥，“在那边儿。”
 
-「是，是，我知道，」盖斯林说。
+“是，是，我知道，”盖斯林说。
 
-「俺就是在老客栈村生的，俺是，」那人接着说，谈兴渐浓。「俺在那儿住了五十五年，俺住了。你顺着这条路一直走，你就到老客栈咧。对咧，去老客栈就是这么个走法。」
+“俺就是在老客栈村生的，俺是，”那人接着说，谈兴渐浓。“俺在那儿住了五十五年，俺住了。你顺着这条路一直走，你就到老客栈咧。对咧，去老客栈就是这么个走法。”
 
 盖斯林以贵族气度克制住了把说话人大卸八块的冲动。
 
-「我不想知道去老客栈村的路，」他孤注一掷地说，「我要去的是安菲尔德。安菲尔德，明白吗。我该走哪条道？」
+“我不想知道去老客栈村的路，”他孤注一掷地说，“我要去的是安菲尔德。安菲尔德，明白吗。我该走哪条道？”
 
 ===Original===
 “Anfield?” said the man. Then a brilliant flash of intelligence illumined his countenance. “Whoy, Anfield be same road as Old Inns. Yeou go straight down the road, an’﻿—”
@@ -2497,9 +2497,9 @@ Gethryn nobly refrained from rending the speaker limb from limb.
 “Thanks very much,” said Gethryn, and without waiting for further revelations shot off in the direction indicated. A quarter of a mile farther he looked over his shoulder. The man was still there, gazing after him in a kind of trance.
 
 ===Chinese===
-「安菲尔德？」那人说。随即一道智慧的光芒照亮了他的脸。「嗬，安菲尔德跟老客栈是一条道。你顺着这条路一直走，然后——」
+“安菲尔德？”那人说。随即一道智慧的光芒照亮了他的脸。“嗬，安菲尔德跟老客栈是一条道。你顺着这条路一直走，然后——”
 
-「多谢了，」盖斯林说，不等更多天启降下，便朝所指的方向射了出去。四分之一英里之后他回头一望。那人还站在原地，神情恍惚地目送着他。
+“多谢了，”盖斯林说，不等更多天启降下，便朝所指的方向射了出去。四分之一英里之后他回头一望。那人还站在原地，神情恍惚地目送着他。
 
 ===Original===
 The Bishop passed through Old Inns with some way on his machine. He had much lost time to make up. A signpost bearing the legend “Anfield four miles” told him that he was nearing his destination. The notice had changed to three miles and again to two, when suddenly he felt that jarring sensation which every cyclist knows. His back tyre was punctured. It was impossible to ride on. He got off and walked. He was still in his cricket clothes, and the fact that he had on spiked boots did not make walking any the easier. His progress was not rapid.
@@ -2507,7 +2507,7 @@ The Bishop passed through Old Inns with some way on his machine. He had much los
 Half an hour before his one wish had been to catch sight of a fellow-being. Now, when he would have preferred to have avoided his species, men seemed to spring up from nowhere, and every man of them had a remark to make or a question to ask about the punctured tyre. Reserve is not the leading characteristic of the average yokel.
 
 ===Chinese===
-「主教」一路带速穿过老客栈村。他耽误的时间太多，得补回来。一块写着「安菲尔德四英里」的路牌告诉他，目的地近了。告示先后换成三英里、又换成两英里，突然，每个骑车人都熟识的那种震动感传了上来。他的后胎爆了。没法再骑。他下车推行。他还穿着板球衣，脚上的钉鞋也丝毫没让走路变得轻松。他的行进速度不快。
+“主教”一路带速穿过老客栈村。他耽误的时间太多，得补回来。一块写着“安菲尔德四英里”的路牌告诉他，目的地近了。告示先后换成三英里、又换成两英里，突然，每个骑车人都熟识的那种震动感传了上来。他的后胎爆了。没法再骑。他下车推行。他还穿着板球衣，脚上的钉鞋也丝毫没让走路变得轻松。他的行进速度不快。
 
 半小时前，他唯一的愿望是望见一个同类。如今他巴不得躲开人类，男人们却仿佛从地缝里冒出来，而且人人都要对那条爆胎发表一句评论或提出一个问题。缄默并非寻常乡巴佬的主导性格。
 
@@ -2525,13 +2525,13 @@ He arrived panting.
 ===Chinese===
 然而盖斯林拒绝被拖入有关此事的交谈。终于有一个比其余人更执着的，把他逼到了墙角。
 
-「喂，先生，站住，」一个声音喊道。盖斯林回头。一个人正沿路跑来。
+“喂，先生，站住，”一个声音喊道。盖斯林回头。一个人正沿路跑来。
 
 他跑到跟前，直喘气。
 
-「什么事？」「主教」说。
+“什么事？”“主教”说。
 
-「你的车爆胎了，」那人伸出一根控诉的手指，指着瘪掉的轮胎说。
+“你的车爆胎了，”那人伸出一根控诉的手指，指着瘪掉的轮胎说。
 
 ===Original===
 It was not worth while killing the brute. Probably he was acting from the best motives.
@@ -2543,7 +2543,7 @@ And feeling a little more comfortable after this outburst, he wheeled his bicycl
 ===Chinese===
 犯不着宰了这畜生。他多半是出于一片好意。
 
-「不，」盖斯林疲惫地说，「不是爆胎。我骑车向来把气放掉。这样看着体面多了，你觉不觉得？他们怎么把你放出来的？再见。」
+“不，”盖斯林疲惫地说，“不是爆胎。我骑车向来把气放掉。这样看着体面多了，你觉不觉得？他们怎么把你放出来的？再见。”
 
 这一通发作之后心里舒坦了些，他推着自行车进了安菲尔德的大街。
 
@@ -2555,7 +2555,7 @@ He was turning away from the station when he stopped. Something else had caught 
 ===Chinese===
 安菲尔德村里的人脑子转动极快。他向头一个问路的人打听去枢纽站怎么走，那人对这条谜语几乎不假思索便给出了答案。他把车撂在路边，径直走上站台。第一样撞进眼帘的东西便是车站大钟，指针指着四点过五分。待他意识到，叔叔的火车早在整整半小时前就开走了，他这番辛劳全都白费，人生全部的苦涩一齐涌上心头。
 
-他正要转身离开车站，忽然停住了。另一样东西撞进了眼帘。站台最尽头的一条长凳上坐着一个少年。再细看一眼，「主教」便确信，那少年不是别人，正是雷金纳德·法尼小少爷——不久前还在贝克福德，而不久之后——否则他就得知道个缘故——便又要回到贝克福德。看来除他之外，别人也赶得上误火车。
+他正要转身离开车站，忽然停住了。另一样东西撞进了眼帘。站台最尽头的一条长凳上坐着一个少年。再细看一眼，“主教”便确信，那少年不是别人，正是雷金纳德·法尼小少爷——不久前还在贝克福德，而不久之后——否则他就得知道个缘故——便又要回到贝克福德。看来除他之外，别人也赶得上误火车。
 
 ===Original===
 Farnie was reading one of those halfpenny weeklies which﻿—with a nerve which is the only creditable thing about them﻿—call themselves comic. He did not see the Bishop until a shadow falling across his paper caused him to look up.
@@ -2565,11 +2565,11 @@ It was not often that he found himself unequal to a situation. Monk in a recent 
 The Bishop was the first to speak. Indeed, if he had waited for Farnie to break the silence, he would have waited long.
 
 ===Chinese===
-法尼正在读那种半便士的周刊——这类刊物以一股胆气自称「喜剧」，那股胆气也是它们身上唯一可取之处。直到一道影子落在报纸上，他才看见「主教」。
+法尼正在读那种半便士的周刊——这类刊物以一股胆气自称“喜剧”，那股胆气也是它们身上唯一可取之处。直到一道影子落在报纸上，他才看见“主教”。
 
 他很少有力不从心的场面。蒙克最近一次谈话颇让他吃了一惊，可他当时的感受，比起看见自己最不想遇见的人站在身边时的感受，实在不值一提。他的下巴颓然垂下，《瞎扯漫画》（*Comic Blitherings*）飘然落地。
 
-「主教」先开的口。说实在的，他若等法尼来打破沉默，怕是要等到地老天荒。
+“主教”先开的口。说实在的，他若等法尼来打破沉默，怕是要等到地老天荒。
 
 ===Original===
 “Get up,” he said. Farnie got up.
@@ -2579,11 +2579,11 @@ The Bishop was the first to speak. Indeed, if he had waited for Farnie to break 
 “Go and get your machine,” said Gethryn. “Hurry up. And now you will jolly well come back to Beckford, you little beast.”
 
 ===Chinese===
-「站起来。」他说。法尼站了起来。
+“站起来。”他说。法尼站了起来。
 
-「走吧。」法尼走了。
+“走吧。”法尼走了。
 
-「去把你的车取来，」盖斯林说。「快点。这下你乖乖给我回贝克福德去，你这个小畜生。」
+“去把你的车取来，”盖斯林说。“快点。这下你乖乖给我回贝克福德去，你这个小畜生。”
 
 ===Original===
 But before that could be done there was Gethryn’s back wheel to be mended. This took time. It was nearly half past four before they started.
@@ -2597,11 +2597,11 @@ Ten pounds had been the sum Farnie had taken from the study. Six was all he was 
 ===Chinese===
 可在这之前，盖斯林的后轮还得先补好。这费了些工夫。等他们上路，已近四点半。
 
-「哦，」盖斯林跨上车前说，「还有那笔钱。我差点忘了。掏出来。」
+“哦，”盖斯林跨上车前说，“还有那笔钱。我差点忘了。掏出来。”
 
 法尼从书房拿走的总数是十镑。能归还的只有六镑。盖斯林追问差额的下落。
 
-「我给蒙克了，」法尼说。
+“我给蒙克了，”法尼说。
 
 ===Original===
 To Gethryn, in his present frame of mind, the mere mention of Monk was sufficient to uncork the vials of his wrath.
@@ -2617,13 +2617,13 @@ This was not strictly true. Monk had not said. He had hinted. And he had hinted 
 ===Chinese===
 对此刻心境的盖斯林来说，单是提到蒙克这个名字，便足以拔开他怒火的瓶塞。
 
-「你干那个到底是图什么？蒙克跟这事有什么相干？」
+“你干那个到底是图什么？蒙克跟这事有什么相干？”
 
-「他说我要是不给他钱，就设法把我轰出去，」法尼哭腔哭调地说。
+“他说我要是不给他钱，就设法把我轰出去，”法尼哭腔哭调地说。
 
 这话不完全属实。蒙克没有明说，只是暗示过。而且他暗示的是鞭刑，不是开除。
 
-「为什么？」「主教」追问。「你和蒙克干了什么勾当？」
+“为什么？”“主教”追问。“你和蒙克干了什么勾当？”
 
 ===Original===
 Farnie, using his out-of-bounds adventures as a foundation, worked up a highly artistic narrative of doings, which, if they had actually been performed, would certainly have entailed expulsion. He had judged Gethryn’s character correctly. If the matter had been simply a case for a flogging, the Bishop would have stood aside and let the thing go on. Against the extreme penalty of School law he felt bound as a matter of family duty to shield his relative. And he saw a bad time coming for himself in the very near future. Either he must expose Farnie, which he had resolved not to do, or he must refuse to explain his absence from the M.C.C. match, for by now there was not the smallest chance of his being able to get back in time for the visitors’ innings. As he rode on he tried to imagine what would happen in consequence of that desertion, and he could not do it. His crime was, so far as he knew, absolutely without precedent in the School history.
@@ -2631,7 +2631,7 @@ Farnie, using his out-of-bounds adventures as a foundation, worked up a highly a
 As they passed the cricket field he saw that it was empty. Stumps were usually drawn early in the M.C.C. match if the issue of the game was out of doubt, as the Marylebone men had trains to catch. Evidently this had happened today. It might mean that the School had won easily﻿—they had looked like making a big score when he had left the ground﻿—in which case public opinion would be more lenient towards him. After a victory a school feels that all’s well that ends well. But it might, on the other hand, mean quite the reverse.
 
 ===Chinese===
-法尼以他越界游荡的历险为底本，加工出一段高度艺术性的事迹叙述——那些事若果真干过，肯定要吃开除。他把盖斯林的品性估摸对了。倘若事情仅仅是一桩该打鞭子的案子，「主教」本会袖手旁观，任它发展。可面对校规的极刑，他觉得自己有家族义务，非得庇护这位亲戚不可。同时他也看到，自己紧日子眼看就要来了。他要么揭发法尼——这他已打定主意不干——要么就拒绝解释自己在 M.C.C. 比赛中的缺席，因为事到如今，赶回去参加客队局次的可能性已微乎其微。骑行路上，他试着想象这场开小差会有什么后果，可想不出来。据他所知，他的罪案在学校史上绝对空前。
+法尼以他越界游荡的历险为底本，加工出一段高度艺术性的事迹叙述——那些事若果真干过，肯定要吃开除。他把盖斯林的品性估摸对了。倘若事情仅仅是一桩该打鞭子的案子，“主教”本会袖手旁观，任它发展。可面对校规的极刑，他觉得自己有家族义务，非得庇护这位亲戚不可。同时他也看到，自己紧日子眼看就要来了。他要么揭发法尼——这他已打定主意不干——要么就拒绝解释自己在 M.C.C. 比赛中的缺席，因为事到如今，赶回去参加客队局次的可能性已微乎其微。骑行路上，他试着想象这场开小差会有什么后果，可想不出来。据他所知，他的罪案在学校史上绝对空前。
 
 经过板球场时，他看见场子空了。M.C.C. 比赛中，若胜负已无悬念，通常早早拔桩收场，因为玛丽勒本众将要赶火车。今天显然就是这么办的。这或许意味着学校队轻松获胜——他离场时他们正像要刷出大分的样子——果真如此，舆论对他会宽容些。打了胜仗，学校便觉得结局好一切都好。可反过来，这也可能意味着截然相反的局面。
 
@@ -2651,11 +2651,11 @@ Marriott was in the study, reading a book. He was still in flannels, and looked 
 
 马里奥特在书房里读书。他还穿着法兰绒球衣，看样子像刚要换衣服又改变了主意。事实也确是如此。
 
-「喂，」盖斯林一露面他便嚷道，「你整个下午到底死哪儿去了？你干嘛那样一走了之？」
+“喂，”盖斯林一露面他便嚷道，“你整个下午到底死哪儿去了？你干嘛那样一走了之？”
 
-「对不起，老伙计，」「主教」说，「我不能告诉你。我谁也没法告诉。」
+“对不起，老伙计，”“主教”说，“我不能告诉你。我谁也没法告诉。”
 
-「可是，老兄！你倒是想想你干下的事啊。你明不明白，你这一走，让学校在 M.C.C. 比赛里输了，而我们打败 M.C.C. 差不多还是十几年前的事了，而且你要是在场投球，这回我们本可以轻松碾压的？你倒是明白明白这事儿啊。」
+“可是，老兄！你倒是想想你干下的事啊。你明不明白，你这一走，让学校在 M.C.C. 比赛里输了，而我们打败 M.C.C. 差不多还是十几年前的事了，而且你要是在场投球，这回我们本可以轻松碾压的？你倒是明白明白这事儿啊。”
 
 ===Original===
 “Did they win?”
@@ -2667,13 +2667,13 @@ Gethryn sat down.
 “Oh Lord,” he said blankly, “this is awful!”
 
 ===Chinese===
-「他们赢了？」
+“他们赢了？”
 
-「赢了。差一个三柱门。我是说差两个。我们得了 213 分。你的投球本可正好拿下他们。」
+“赢了。差一个三柱门。我是说差两个。我们得了 213 分。你的投球本可正好拿下他们。”
 
 盖斯林坐了下来。
 
-「哦，天哪，」他茫然地说，「这可糟透了！」
+“哦，天哪，”他茫然地说，“这可糟透了！”
 
 ===Original===
 “But, look here, Bishop,” continued Marriott, “this is all rot. You can’t do a thing like this, and then refuse to offer any explanation, and expect things to go on just as usual.”
@@ -2683,11 +2683,11 @@ Gethryn sat down.
 “Oh, as far as I am concerned, it’s all right,” said Marriott. “I know you wouldn’t be ass enough to do a thing like that without a jolly good reason. It’s the other chaps I’m thinking about. You’ll find it jolly hard to put Norris off, I’m afraid. He’s most awfully sick about the match. He fielded badly, which always makes him shirty. Jephson, too. You’ll have a bad time with Jephson. His one wish after the match was to have your gore and plenty of it. Nothing else would have pleased him a bit. And think of the chaps in the House, too. Just consider what a pull this gives Monk and his mob over you. The House’ll want some looking after now, I fancy.”
 
 ===Chinese===
-「可是，听着，主教，」马里奥特接着说，「这也太岂有此理了。你不能干了这么一档子事，又拒绝作出任何解释，还指望一切照旧。」
+“可是，听着，主教，”马里奥特接着说，“这也太岂有此理了。你不能干了这么一档子事，又拒绝作出任何解释，还指望一切照旧。”
 
-「我没指望，」盖斯林说。「我知道准有一场风波，可我解释不了。你们只能信我这个人。」
+“我没指望，”盖斯林说。“我知道准有一场风波，可我解释不了。你们只能信我这个人。”
 
-「哦，就我而言，没关系，」马里奥特说。「我知道你不会蠢到无缘无故干这种事。我担心的是旁人。恐怕你很难把诺里斯那关打发过去。他为这场球窝了一肚子火。他守备守砸了，那总让他冒火。还有杰夫森。你在杰夫森那儿有苦头吃。赛后他唯一的愿望就是要你的血，多多益善。别的事一概不能让他开心。还有宿舍里那帮人，也替他们想想吧。想想这让蒙克和他那伙人抓了你多大的把柄。我看这宿舍往后需要好好看管了。」
+“哦，就我而言，没关系，”马里奥特说。“我知道你不会蠢到无缘无故干这种事。我担心的是旁人。恐怕你很难把诺里斯那关打发过去。他为这场球窝了一肚子火。他守备守砸了，那总让他冒火。还有杰夫森。你在杰夫森那儿有苦头吃。赛后他唯一的愿望就是要你的血，多多益善。别的事一概不能让他开心。还有宿舍里那帮人，也替他们想想吧。想想这让蒙克和他那伙人抓了你多大的把柄。我看这宿舍往后需要好好看管了。”
 
 ===Original===
 “And they’ll get it,” said Gethryn. “If Monk gives me any of his beastly cheek, I’ll knock his head off.”
@@ -2695,11 +2695,11 @@ Gethryn sat down.
 But in spite of the consolation which such a prospect afforded him, he did not look forward with pleasure to the next day, when he would have to meet Norris and the rest. It would have been bad in any case. He did not care to think what would happen when he refused to offer the slightest explanation.
 
 ===Chinese===
-「他们会得到看管的，」盖斯林说。「蒙克要是敢冲我使他那副讨厌的无礼劲儿，我拧下他的脑袋。」
+“他们会得到看管的，”盖斯林说。“蒙克要是敢冲我使他那副讨厌的无礼劲儿，我拧下他的脑袋。”
 
 然而，尽管这一前景给了他些许安慰，第二天要面对诺里斯和其余众人的场面，他依旧不觉得愉快。换哪种情形都够呛。他不敢去想，等他拒绝给出半句解释时会发生什么。
 
-## X In Which a Case Is Fully Discussed / 十、本案得到充分讨论
+## X In Which a Case Is Fully Discussed / 第十章 本案得到充分讨论
 
 ===Original===
 Gethryn was right in thinking that the interviews would be unpleasant. They increased in unpleasantness in arithmetical progression, until they culminated finally in a terrific encounter with the justly outraged Norris.
@@ -2713,11 +2713,11 @@ Reece was the first person to institute inquiries, and if everybody had resemble
 ===Chinese===
 盖斯林（Gethryn）认为那些问话将不会愉快，他没想错。问话的糟糕程度按等差级数递增，最后在一场与义愤填膺（且义愤得理直气壮）的诺里斯（Norris）的可怕交锋中达到顶点。
 
-里斯（Reece）是第一个发起查问的人。倘若人人都像他，盖斯林的处境还不至于那么糟。里斯在「各人自扫门前雪」这件事上天赋异禀。两人碰面时的对话十分简短。
+里斯（Reece）是第一个发起查问的人。倘若人人都像他，盖斯林的处境还不至于那么糟。里斯在“各人自扫门前雪”这件事上天赋异禀。两人碰面时的对话十分简短。
 
-「哟。」里斯说。
+“哟。”里斯说。
 
-「哟。」主教说。
+“哟。”主教说。
 
 ===Original===
 “Where did you get to yesterday?” said Reece.
@@ -2731,15 +2731,15 @@ Gethryn went over to the chapel that morning with an empty sinking feeling insid
 “Be firm, my moral pecker,” thought Gethryn, and braced himself up for conflict.
 
 ===Chinese===
-「你昨天跑哪儿去了？」里斯问。
+“你昨天跑哪儿去了？”里斯问。
 
-「哦，我有点事要去个地方。」主教含含糊糊地说。
+“哦，我有点事要去个地方。”主教含含糊糊地说。
 
-「哦？可惜。比赛不坏。」这就是里斯对整个事态的全部评论。
+“哦？可惜。比赛不坏。”这就是里斯对整个事态的全部评论。
 
 那天早晨去教堂的路上，盖斯林心里空落落地直往下沉。他打定了主意，一个字的解释也不给，而他又觉得这只会让前景愈发不妙。将要发生什么，他心里全无把握。当然，谁也不能真把他怎么样。倒不如真有人朝他动手，反而能让他痛快些——人有时候受了内伤，唯一足以抚平创伤的，就是照准某人结结实实来上一拳。这种时候，拳击吊球往往能派上用场。他路过杰夫森宿舍（Jephson’s）时，差点儿跟一个正往外走的人撞个满怀。
 
-「沉住气，我的胆气。」盖斯林想着，绷紧全身准备应战。
+“沉住气，我的胆气。”盖斯林想着，绷紧全身准备应战。
 
 ===Original===
 “Well, Gethryn?” said Mr. Jephson.
@@ -2753,13 +2753,13 @@ Gethryn attempted no verbal response.
 Mr. Jephson always preferred the rapier of sarcasm to the bludgeon of abuse.
 
 ===Chinese===
-「怎么样，盖斯林？」杰夫森先生（Mr. Jephson）说。
+“怎么样，盖斯林？”杰夫森先生（Mr. Jephson）说。
 
-「怎么样？」这个问题，尤其是老师对学生发出时，属于屈指可数的几种字面上无从作答的问题。你可以摆出讪讪的脸，可以摆出桀骜的脸，也可以视良心的状况摆出惊讶的脸，但任何言语上的回应都绝无可能。
+“怎么样？”这个问题，尤其是老师对学生发出时，属于屈指可数的几种字面上无从作答的问题。你可以摆出讪讪的脸，可以摆出桀骜的脸，也可以视良心的状况摆出惊讶的脸，但任何言语上的回应都绝无可能。
 
 盖斯林未作任何言语回应。
 
-「怎么样，盖斯林，」杰夫森先生接着说，「昨天在河上愉快吗？」
+“怎么样，盖斯林，”杰夫森先生接着说，“昨天在河上愉快吗？”
 
 杰夫森先生向来宁用讥讽的细剑，不用辱骂的大棒。
 
@@ -2775,15 +2775,15 @@ Mr. Jephson always preferred the rapier of sarcasm to the bludgeon of abuse.
 “It is always pleasant up the river on a fine day,” said Gethryn.
 
 ===Chinese===
-「是的，先生，」盖斯林说，「非常愉快。」他可不打算束手就屠。
+“是的，先生，”盖斯林说，“非常愉快。”他可不打算束手就屠。
 
-「什么！」杰夫森先生叫道，「你的意思是说，你当真去了河上？」
+“什么！”杰夫森先生叫道，“你的意思是说，你当真去了河上？”
 
-「没有，先生。」
+“没有，先生。”
 
-「那你是什么意思？」
+“那你是什么意思？”
 
-「晴天的时候，河上向来是很愉快的。」盖斯林说。
+“晴天的时候，河上向来是很愉快的。”盖斯林说。
 
 ===Original===
 His opponent, to use a metaphor suitable to a cricket master, changed his action. He abandoned sarcasm and condescended to direct inquiry.
@@ -2799,13 +2799,13 @@ The Bishop, like Mr. Hurry Bungsho Jabberjee, B.A., became at once the silent to
 ===Chinese===
 用一句适合板球教师的比喻来说，他的对手换了投球姿势。他抛开讥讽，屈尊降贵地改用直截了当的盘问。
 
-「你昨天下午在哪儿？」他说。
+“你昨天下午在哪儿？”他说。
 
 主教立刻像那位文学士赫里·邦格舒·贾伯吉先生（Mr. Hurry Bungsho Jabberjee, B.A.）一样，化作一座缄默的坟墓。
 
-「你听见我的话了吗，盖斯林？」（语气冷冰冰的）「你昨天下午在哪儿？」
+“你听见我的话了吗，盖斯林？”（语气冷冰冰的）“你昨天下午在哪儿？”
 
-「我说不出，先生。」
+“我说不出，先生。”
 
 ===Original===
 These words may convey two meanings. They may imply ignorance, in which case the speaker should be led gently off to the nearest asylum. Or they may imply obstinacy. Mr. Jephson decided that in the present case obstinacy lay at the root of the matter. He became icier than ever.
@@ -2817,7 +2817,7 @@ And Gethryn, feeling that the conference was at an end, proceeded on his way.
 ===Chinese===
 这句话可以有两种含义。可能意味着不知情——倘若如此，说话人就该被轻手轻脚送去最近的精神病院了；也可能意味着顽固。杰夫森先生断定，眼下这桩案子的病根在于顽固。他变得比先前更加冷若冰霜。
 
-「很好，盖斯林，」他说，「我要把这件事报告校长。」
+“很好，盖斯林，”他说，“我要把这件事报告校长。”
 
 盖斯林觉得会议已经结束，便自顾上路了。
 
@@ -2837,13 +2837,13 @@ Norris felt the strain was becoming too much for him.
 ===Chinese===
 礼拜之后，还有诺里斯要应付。诺里斯那天早晨上礼拜堂迟到了，没逮着机会跟主教说话。但仪式一结束、全校人潮涌出教堂奔向各自宿舍时，他在门口截住了主教，要求解释。主教拒绝解释。诺里斯的脾气，在吃下早餐之前从来得不到恢复惯常平静的机会——他恨透了清早的礼拜——于是大发雷霆。主教心里烦恼，立场却很坚定。
 
-「那你的意思是——你不是想说——我是说，你不打算解释了？」诺里斯终于说道，第二十次绕回他的正题。
+“那你的意思是——你不是想说——我是说，你不打算解释了？”诺里斯终于说道，第二十次绕回他的正题。
 
-「我解释不了。」
+“我解释不了。”
 
-「你是说，你不愿解释。」
+“你是说，你不愿解释。”
 
-「对。你若要道歉，我可以道歉，但解释我不给。」
+“对。你若要道歉，我可以道歉，但解释我不给。”
 
 诺里斯觉得这压力实在越来越超负荷了。
 
@@ -2861,15 +2861,15 @@ Norris glared.
 Norris considered, and, as he went in at Jephson’s gate, wound up with this Parthian shaft—
 
 ===Chinese===
-「道歉！」他对着周遭的虚空哀叹道，「道歉！一个人在 M.C.C. 比赛中途开溜，断送了我们整场球，回来居然还提出要道歉。」
+“道歉！”他对着周遭的虚空哀叹道，“道歉！一个人在 M.C.C. 比赛中途开溜，断送了我们整场球，回来居然还提出要道歉。”
 
-「这个提议撤销了。」盖斯林插话说，「道歉与解释一并不给了。」在这种形势下还想息事宁人是无望的，形势不许可。
+“这个提议撤销了。”盖斯林插话说，“道歉与解释一并不给了。”在这种形势下还想息事宁人是无望的，形势不许可。
 
 诺里斯怒目而视。
 
-「我猜，」他说，「你别指望这以后还能进一队打球吧？我们总不能在队里给你留着位子，指望你碰巧没有先前的约会吧。」
+“我猜，”他说，“你别指望这以后还能进一队打球吧？我们总不能在队里给你留着位子，指望你碰巧没有先前的约会吧。”
 
-「那是你的事，」主教说，「你是队长。你的训话完了没有？还有什么要说的吗？」
+“那是你的事，”主教说，“你是队长。你的训话完了没有？还有什么要说的吗？”
 
 诺里斯思量了一下，走进杰夫森宿舍大门时，甩出这支帕提亚式的回马箭——
 
@@ -2881,9 +2881,9 @@ About two hours afterwards Gethryn discovered a suitable retort, but, coming to 
 It was Mr. Jephson’s usual custom to sally out after supper on Sunday evenings to smoke a pipe (or several pipes) with one of the other Housemasters. On this particular evening he made for Robertson’s, which was one of the four Houses on the opposite side of the School grounds. He could hardly have selected a better man to take his grievance to. Mr. Robertson was a long, silent man with grizzled hair, and an eye that pierced like a gimlet. He had the enviable reputation of keeping the best order of any master in the School. He was also one of the most popular of the staff. This was all the more remarkable from the fact that he played no games.
 
 ===Chinese===
-「我只能说，你不配待在公学里。干出这种事的人就该开除。你要是听我的劝，就自己滚蛋。」
+“我只能说，你不配待在公学里。干出这种事的人就该开除。你要是听我的劝，就自己滚蛋。”
 
-大约两小时后，盖斯林想出了一句合适的回敬，但转念想到「迟总比不迟好」这条道理不适用于俏皮话，便忍住没说。
+大约两小时后，盖斯林想出了一句合适的回敬，但转念想到“迟总比不迟好”这条道理不适用于俏皮话，便忍住没说。
 
 星期天晚饭后出门找哪位舍监抽烟斗（或者一连几斗），是杰夫森先生的惯例。这个特定的晚上，他去了罗伯森宿舍（Robertson’s）——校园另一侧四座宿舍之一。要倾诉委屈，他几乎挑不出比这更好的人选。罗伯森先生（Mr. Robertson）是个瘦长沉默的人，头发花白，一双眼睛像手钻一样钻人。他享有全校教师中最会维持秩序的令人艳羡的名声，也是教职员中最得人心者之一。鉴于他不参加任何运动，这一点就愈发难能可贵了。
 
@@ -2901,13 +2901,13 @@ Mr. Robertson nodded.
 ===Chinese===
 杰夫森先生找上门来，满腹委屈充到了爆点。
 
-「出什么事了吗，杰夫森？」罗伯森先生说。
+“出什么事了吗，杰夫森？”罗伯森先生说。
 
-「出事？可不嘛。你昨天碰巧看比赛了吗，罗伯森？」
+“出事？可不嘛。你昨天碰巧看比赛了吗，罗伯森？”
 
 罗伯森先生点点头。
 
-「校队比赛我向来都看。好比赛。诺里斯在滑区漏了一个必接之球。他睡着了。」
+“校队比赛我向来都看。好比赛。诺里斯在滑位区漏了一个必接之球。他睡着了。”
 
 ===Original===
 Mr. Jephson conceded the point. It was trivial.
@@ -2919,9 +2919,9 @@ Mr. Jephson conceded the point. It was trivial.
 ===Chinese===
 杰夫森先生认下了这一点。那只是小事。
 
-「是啊，」他说，「那球他当然该接住。不过那只是细枝末节。我要谈的是盖斯林。你知道他昨天干了什么吗？我平生从未听说过这种事，从未。午饭间歇一声不吭地走了，直到锁门才再露面。现在他又拒绝作出任何解释。我要把整件事报告给贝克特（Beckett）。我今天早晨已经这么警告过盖斯林了。」
+“是啊，”他说，“那球他当然该接住。不过那只是细枝末节。我要谈的是盖斯林。你知道他昨天干了什么吗？我平生从未听说过这种事，从未。午饭间歇一声不吭地走了，直到锁门才再露面。现在他又拒绝作出任何解释。我要把整件事报告给贝克特（Beckett）。我今天早晨已经这么警告过盖斯林了。”
 
-「要是我，就不报。」罗伯森先生说，「我真的认为不该报。贝克特觉得校长的日常公务已经够他消受的了。这档子事根本不归他管。」
+“要是我，就不报。”罗伯森先生说，“我真的认为不该报。贝克特觉得校长的日常公务已经够他消受的了。这档子事根本不归他管。”
 
 ===Original===
 “Not in his province? My dear sir, what is a headmaster for, if not to manage affairs of this sort?”
@@ -2937,17 +2937,17 @@ Mr. Robertson smiled in a sphinx-like manner, and answered, after the fashion of
 “No. Well?”
 
 ===Chinese===
-「不归他管？我亲爱的先生，校长要是连这种事都不管，还要他做什么？」
+“不归他管？我亲爱的先生，校长要是连这种事都不管，还要他做什么？”
 
 罗伯森先生斯芬克斯式地微微一笑，并以苏格拉底的方式，用一个问题作答。
 
-「让我问你两件事，杰夫森。这种事可得谨慎着来。首先，惩罚任何违反校规的行为，是校长的职责，对不对？」
+“让我问你两件事，杰夫森。这种事可得谨慎着来。首先，惩罚任何违反校规的行为，是校长的职责，对不对？”
 
-「怎么样？」
+“怎么样？”
 
-「而级长不参加点名，在越界问题上也不受任何限制，对不对？」
+“而级长不参加点名，在越界问题上也不受任何限制，对不对？”
 
-「对。怎么样？」
+“对。怎么样？”
 
 ===Original===
 “Then perhaps you’ll tell me what School rule Gethryn has broken?” said Mr. Robertson.
@@ -2961,15 +2961,15 @@ Mr. Robertson smiled in a sphinx-like manner, and answered, after the fashion of
 “Well, I know one thing; he won’t play for the team again.”
 
 ===Chinese===
-「那么，也许你能告诉我，盖斯林违反了哪条校规？」罗伯森先生说。
+“那么，也许你能告诉我，盖斯林违反了哪条校规？”罗伯森先生说。
 
-「你看，你说不出来，」他接着说，「当然说不出来。他没违反任何校规。他是级长，课余时间想干什么就可以干什么。他选择打板球，后来改了主意，出于某种目前尚未解释的原因去了某个不为人知的去处。这一切完全合法。行为古怪至极，我承认，但彻头彻尾合法。」
+“你看，你说不出来，”他接着说，“当然说不出来。他没违反任何校规。他是级长，课余时间想干什么就可以干什么。他选择打板球，后来改了主意，出于某种目前尚未解释的原因去了某个不为人知的去处。这一切完全合法。行为古怪至极，我承认，但彻头彻尾合法。”
 
-「那就没办法治他了，」杰夫森先生茫然失措地叫道，「可这太荒唐了。总得想个办法。这件事不能就这么撂着。岂有此理！」
+“那就没办法治他了，”杰夫森先生茫然失措地叫道，“可这太荒唐了。总得想个办法。这件事不能就这么撂着。岂有此理！”
 
-「依我对『人类男孩』这种生物的一知半解，」罗伯森先生说，「我猜想，那位罪人今后的日子会相当不好过。」
+“依我对‘人类男孩’这种生物的一知半解，”罗伯森先生说，“我猜想，那位罪人今后的日子会相当不好过。”
 
-「哼，有一件事我知道：他别想再进队打球了。」
+“哼，有一件事我知道：他别想再进队打球了。”
 
 ===Original===
 “There is something very refreshing about your logic, Jephson. Because a boy does not play in one match, you will not let him play in any of the others, though you admit his absence weakens the team. However, I suppose that is unavoidable. Mind you, I think it is a pity. Of course Gethryn has some explanation, if he would only favour us with it. Personally I think rather highly of Gethryn. So does poor old Leicester. He is the only Head-prefect Leicester has had for the last half-dozen years who knows even the rudiments of his business. But it’s no use my preaching his virtues to you. You wouldn’t listen. Take another cigar, and let’s talk about the weather.”
@@ -2979,7 +2979,7 @@ Mr. Jephson took the proffered weed, and the conversation, though it did not tur
 The general opinion of the School was dead against the Bishop. One or two of his friends still clung to a hope that explanations might come out, while there were also a few who always made a point of thinking differently from everybody else. Of this class was Pringle. On the Monday after the match he spent the best part of an hour of his valuable time reasoning on the subject with Lorimer. Lorimer’s vote went with the majority. Although he had fielded for the Bishop, he was not, of course, being merely a substitute, allowed to bowl, as the Bishop had had his innings, and it had been particularly galling to him to feel that he might have saved the match, if it had only been possible for him to have played a larger part.
 
 ===Chinese===
-「你的逻辑真叫人耳目一新，杰夫森。因为一个男孩一场比赛没打，你就不许他打其余任何一场，尽管你承认他的缺阵削弱了球队。不过我想这也是在所难免。说真的，我觉得很可惜。盖斯林当然有他的解释，只要他肯赏光告诉我们。就我个人而言，我对盖斯林评价相当高。可怜的老莱斯特（Leicester）也是。他是近六七年来莱斯特宿舍唯一一位连本职门道都懂的舍长。不过我向你宣讲他的美德也是白费口舌，你听不进去。再来一支雪茄，咱们聊聊天气吧。」
+“你的逻辑真叫人耳目一新，杰夫森。因为一个男孩一场比赛没打，你就不许他打其余任何一场，尽管你承认他的缺阵削弱了球队。不过我想这也是在所难免。说真的，我觉得很可惜。盖斯林当然有他的解释，只要他肯赏光告诉我们。就我个人而言，我对盖斯林评价相当高。可怜的老莱斯特（Leicester）也是。他是近六七年来莱斯特宿舍唯一一位哪怕懂得一点本职门道的舍长。不过我向你宣讲他的美德也是白费口舌，你听不进去。再来一支雪茄，咱们聊聊天气吧。”
 
 杰夫森先生接过递来的烟卷。谈话虽未转到提议的话题上去，却不再与盖斯林有任何干系了。
 
@@ -2999,17 +2999,17 @@ The general opinion of the School was dead against the Bishop. One or two of his
 “He’d have explained all right if somebody had asked him properly. You get a chap like Norris, who, when he loses his hair, has got just about as much tact as a rhinoceros, going and ballyragging the man, and no wonder he won’t say anything. I shouldn’t myself.”
 
 ===Chinese===
-「这事再嚼舌头也没用，」他说，「替这人连半个字都说不出口。他毫无站得住脚的地方。咳，这种事就算是宿舍赛、班级赛也够恶劣的了，可要是摊到一队赛上——！」话到此，洛里默语塞了。
+“这事再嚼舌头也没用，”他说，“替这人连半个字都说不出口。他毫无站得住脚的地方。咳，这种事就算是宿舍赛、班级赛也够恶劣的了，可要是摊到一队赛上——！”话到此，洛里默语塞了。
 
-「未必，」普林格尔无动于衷地说，「他可能离开的原因多得很，而且都是顶呱呱的好理由。」
+“未必，”普林格尔无动于衷地说，“他可能离开的原因多得很，而且都是顶呱呱的好理由。”
 
-「比如？」洛里默说。
+“比如？”洛里默说。
 
-「嗯，比方说，他可能是被一封电报叫走的。」
+“嗯，比方说，他可能是被一封电报叫走的。”
 
-「胡扯！要是真那么简单，他干吗弄得这么神神秘秘？」
+“胡扯！要是真那么简单，他干吗弄得这么神神秘秘？”
 
-「要是有人好好问他，他早就解释了。偏偏碰上诺里斯这么一号人——他一急起来，随机应变的本事跟犀牛差不多——跑去对人家横加痛骂，那人家当然什么都不肯说了。换了我也不说。」
+“要是有人好好问他，他早就解释了。偏偏碰上诺里斯这么一号人——他一急起来，随机应变的本事跟犀牛差不多——跑去对人家横加痛骂，那人家当然什么都不肯说了。换了我也不说。”
 
 ===Original===
 “Well, go and talk to him decently, then. Let’s see you do it, and I’ll bet it won’t make a bit of difference. What the chap has done is to go and get himself mixed up in some shady business somewhere. That’s the only thing it can be.”
@@ -3023,15 +3023,15 @@ Pringle started. He had not so much as begun that promised epic.
 “I—er—haven’t quite finished it yet. I’m thinking it out, you know. Getting a sort of general grip of the thing.”
 
 ===Chinese===
-「那好啊，你就去好好地跟他说说。倒要看看你去说，能顶什么用。我敢打赌一点儿用都没有。这家伙干的事，就是跑到哪儿卷进了什么见不得人的勾当。只可能是这一种解释。」
+“那好啊，你就去好好地跟他说说。倒要看看你去说，能顶什么用。我敢打赌一点儿用都没有。这家伙干的事，就是跑到哪儿卷进了什么见不得人的勾当。只可能是这一种解释。”
 
-「胡说，」普林格尔说，「主教不是那种人。」
+“胡说，”普林格尔说，“主教不是那种人。”
 
-「这你可说不准。我说，」他猛地转了话头，「你那首诗写完了没有？」
+“这你可说不准。我说，”他猛地转了话头，“你那首诗写完了没有？”
 
 普林格尔吓了一跳。那首许诺的史诗，他连开头都还没开。
 
-「我——呃——还没完全写完。你知道，我正在构思。先把这个东西的整体框架琢磨出来。」
+“我——呃——还没完全写完。你知道，我正在构思。先把这个东西的整体框架琢磨出来。”
 
 ===Original===
 “Oh. Well, I wish you’d buck up with it. It’s got to go in tomorrow week.”
@@ -3045,17 +3045,17 @@ Pringle started. He had not so much as begun that promised epic.
 This was at six twenty-two p.m. By the time six-thirty boomed from the College clock-tower, Pringle was absorbing a thrilling work of fiction, and Dido, her death, and everything connected with her, had faded from his mind like a beautiful dream.
 
 ===Chinese===
-「哦。那我希望你抓紧。下下星期二就得交了。」
+“哦。那我希望你抓紧。下下星期二就得交了。”
 
-「下下星期二。几号星期二来着？二十二号，是吧？好。我记住了。O.B.（老贝克福德校友）赛两天之后。这下忘不掉了。对了，你家里人到时候一定下来，是吧？我是说，我们得开始采办吃食什么的了。」
+“下下星期二。几号星期二来着？二十二号，是吧？好。我记住了。O.B.（老贝克福德校友）赛两天之后。这下忘不掉了。对了，你家里人到时候一定下来，是吧？我是说，我们得开始采办吃食什么的了。”
 
-「来，他们会来。不过那还有的是时间考虑。你眼下该做的，是把心思牢牢粘在狄多（Dido）之死上。」
+“来，他们会来。不过那还有的是时间考虑。你眼下该做的，是把心思牢牢粘在狄多（Dido）之死上。”
 
-「包管不忘，」普林格尔说，「忘不了。」
+“包管不忘，”普林格尔说，“忘不了。”
 
 这是下午六点二十二分的事。等到学院钟楼敲响六点半，普林格尔已沉浸在一部惊险小说之中，而狄多、她的死，以及与她有关的一切，早已像一场美梦似的从他脑海里消散了。
 
-## XI Poetry and Stump-Cricket / 十一 诗歌与残桩板球
+## XI Poetry and Stump-Cricket / 第十一章 诗歌与残桩板球
 
 ===Original===
 The Old Beckfordians’ match came off in due season, and Pringle enjoyed it thoroughly. Though he only contributed a dozen in the first innings, he made up for this afterwards in the second, when the School had a hundred and twenty to get in just two hours. He went in first with Marriott, and they pulled the thing off and gave the School a ten wickets victory with eight minutes to spare. Pringle was in rare form. He made fifty-three, mainly off the bowling of a certain J. R. Smith, whose fag he had been in the old days. When at School, Smith had always been singularly aggressive towards Pringle, and the latter found that much pleasure was to be derived from hitting fours off his bowling. Subsequently he ate more strawberries and cream than were, strictly speaking, good for him, and did the honours at the study tea-party with the grace of a born host. And, as he had hoped, Miss Mabel Lorimer *did* ask what that silver-plate was stuck on to that bat for.
@@ -3091,7 +3091,7 @@ After lunch the Colonel was in the habit of taking Pringle for a stroll in the g
 “Let me see,” said the Colonel, as Pringle finished the description of how point had almost got to the square cut which had given him his century against Charchester, “you’re out of the Upper Fifth now, aren’t you? I always used to think you were going to be a fixture there. You are like your father in that way. I remember him at Rugby spending years on end in the same form. Couldn’t get out of it. But you did get your remove, if I remember?”
 
 ===Chinese===
-「我想想，」上校说。此时普林格尔刚讲究完那个差点被点位守场员够着的斜切球——正是那一击让他在对查彻斯特的比赛中攒下百分。「你已经不在上五年级（Upper Fifth）了吧？我从前总以为你会在那儿扎下根来。这一点你像你父亲。我记得他在拉格比（Rugby）念书时，同一个年级一待就是好几年，怎么也升不上去。不过你倒是升了级，如果我没记错？」
+“我想想，”上校说。此时普林格尔刚讲完那个差点被切位守场员够着的斜切球——正是那一击让他在对查彻斯特的比赛中攒下百分。“你已经不在上五年级（Upper Fifth）了吧？我从前总以为你会在那儿扎下根来。这一点你像你父亲。我记得他在拉格比（Rugby）念书时，同一个年级一待就是好几年，怎么也升不上去。不过你倒是升了级，如果我没记错？”
 
 ===Original===
 “Rather,” said Pringle, “years ago. That’s to say, last term. And I’m jolly glad I did, too.”
@@ -3105,15 +3105,15 @@ Pringle explained the peculiar disadvantages that attended membership of the Upp
 “I don’t think a man ought to be allowed to spend his money in these special prizes,” he concluded; “at any rate they ought to be Sixth Form affairs. It’s hard enough having to do the ordinary work and keep up your cricket at the same time.”
 
 ===Chinese===
-「那还用说，」普林格尔说，「几年前就升了。也就是说，上学期。而且我高兴得很。」
+“那还用说，”普林格尔说，“几年前就升了。也就是说，上学期。而且我高兴得很。”
 
 他那颗游移的记忆又回到了诗歌奖上。
 
-「哦，」上校说，「这是为何？」
+“哦，”上校说，“这是为何？”
 
 普林格尔解释了夏季学期里上五年级成员所承受的特殊苦处。
 
-「我认为不该允许学生在这类专项奖上花钱，」他总结道，「至少该是六年级的事。一边应付日常功课一边维持板球水准，已经够难的了。」
+“我认为不该允许人把钱花在设立这类专项奖上，”他总结道，“至少该是六年级的事。一边应付日常功课一边维持板球水准，已经够难的了。”
 
 ===Original===
 “They are compulsory then?”
@@ -3127,15 +3127,15 @@ Pringle explained the peculiar disadvantages that attended membership of the Upp
 “Dido,” said the Colonel dreamily. “Death of Dido. Where have I heard either a story or a poem or a riddle or something in some way connected with the death of Dido? It was years ago, but I distinctly remember having heard somebody mention the occurrence. Oh, well, it will come back presently, I dare say.”
 
 ===Chinese===
-「这么说报名是强制的？」
+“这么说报名是强制的？”
 
-「没错。我管这叫骗局。在贝克福德跟我合用书房的那家伙就在上五年级，压力之下头发都熬白了。最糟的是，我还答应过帮他，可我好像怎么也挤不出时间来干这件事。要是能偶尔匀出一两个钟头，我能写出一首了不起的诗来。」
+“没错。我管这叫骗局。在贝克福德跟我合用书房的那家伙就在上五年级，压力之下头发都熬白了。最糟的是，我还答应过帮他，可我好像怎么也挤不出时间来干这件事。要是能偶尔匀出一两个钟头，我能写出一首了不起的诗来。”
 
-「今年的题目是什么？」
+“今年的题目是什么？”
 
-「狄多（Dido）之死。他们老是对死亡情有独钟。去年是加图（Cato），前年是尤利乌斯·凯撒（Julius Caesar）。他们的心思未免太阴郁了。我看不妨换个欢快点的题目试试。」
+“狄多（Dido）之死。他们老是对死亡情有独钟。去年是加图（Cato），前年是尤利乌斯·凯撒（Julius Caesar）。他们的心思未免太阴郁了。我看不妨换个欢快点的题目试试。”
 
-「狄多，」上校悠悠说道，「狄多之死。我是在哪儿听过一个故事还是一首诗还是一条谜语，总之和狄多之死沾边的东西来着？那是好几年前了，可我分明记得听人提起过这件事。哦，算了，过一会儿准能想起来。」
+“狄多，”上校悠悠说道，“狄多之死。我是在哪儿听过一个故事还是一首诗还是一条谜语，总之和狄多之死沾边的东西来着？那是好几年前了，可我分明记得听人提起过这件事。哦，算了，过一会儿准能想起来。”
 
 ===Original===
 It did come back presently. The story was this. A friend of Colonel Ashby’s﻿—the onetime colonel of his regiment, to be exact﻿—was an earnest student of everything in the literature of the country that dealt with Sport. This gentleman happened to read in a publisher’s list one day that a limited edition of *The Dark Horse*, by a Mr. Arthur James, was on sale, and might be purchased from the publisher by all who were willing to spend half a guinea to that end.
@@ -3147,9 +3147,9 @@ It did come back presently. The story was this. A friend of Colonel Ashby’s﻿
 ===Chinese===
 不一会儿果然想了起来。故事是这样的。阿什比上校的一位朋友——确切说，是他团里的前任团长——是个孜孜不倦的研究者，专攻本国文学中一切与运动有关的内容。这位先生有一天碰巧在出版社的书目里读到：某位亚瑟·詹姆斯先生（Mr. Arthur James）所著《黑马》（*The Dark Horse*）限量版有售，凡愿意为此花上半几尼（guinea）者，均可向出版社购买。
 
-「于是老马修斯（Matthews），」上校说，「就邮购了这本书。还以为准是本运动小说呢，你懂的。他拆开包裹时的失望，我一辈子忘不了。原来是本诗集。全名是《黑马，及其他悲剧研究》（*The Dark Horse, and Other Studies in the Tragic*）。」
+“于是老马修斯（Matthews），”上校说，“就邮购了这本书。还以为准是本运动小说呢，你懂的。他拆开包裹时的失望，我一辈子忘不了。原来是本诗集。全名是《黑马，及其他悲剧研究》（*The Dark Horse, and Other Studies in the Tragic*）。”
 
-「马修斯这人无论好诗坏诗都一窍不通。《黑马》本身写的是中世纪的一位骑士，你瞧。而且写得荒唐透顶。马修斯从前时常念几段给我听。他离团的时候，把这本书留给我作临别赠礼。他说，我是他认识的人里唯一在这桩事上真正同情他的。我至今还留着。就在藏书室某个地方，你要是想看的话。让我想起它来的，正是你提到的狄多。据我记忆所及，第二首诗写的正是狄多之死。我鉴赏不了诗，但我可不觉得它有多好。不过嘛，你或许能从里头捡出一两个窍门。进门右手边下面两层书架的某一层应该就有。除非被人拿走了。不过那不太可能。我们这儿的人读诗都不怎么热心。」
+“马修斯这人无论好诗坏诗都一窍不通。《黑马》本身写的是中世纪的一位骑士，你瞧。而且写得荒唐透顶。马修斯从前时常念几段给我听。他离团的时候，把这本书留给我作临别赠礼。他说，我是他认识的人里唯一在这桩事上真正同情他的。我至今还留着。就在藏书室某个地方，你要是想看的话。让我想起它来的，正是你提到的狄多。据我记忆所及，第二首诗写的正是狄多之死。我鉴赏不了诗，但我可不觉得它有多好。不过嘛，你或许能从里头捡出一两个窍门。进门右手边下面两层书架的某一层应该就有。除非被人拿走了。不过那不太可能。我们这儿的人读诗都不怎么热心。”
 
 ===Original===
 Pringle thanked him for his information, and went back to the stable-yard, where he lost the fourth test match by sixteen runs, owing to preoccupation. You can’t play a yorker on the leg-stump with a thin walking-stick if your mind is occupied elsewhere. And the leg-stump yorkers of James, the elder (by a minute) of the two Ashbys, were achieving a growing reputation in Charchester cricket circles.
@@ -3179,11 +3179,11 @@ But Beckford’s star was to ascend again. Pringle’s mind was made up. He woul
 And the teams went in to tea.
 
 ===Chinese===
-「这位年轻击球手坚到最后一刻不曾出局，一走进凉棚，」普林格尔一边穿上外套一边说，「迎接他的便是经久不息、震耳欲聋的欢呼声。他那二十三分未出局，是在查彻斯特所能拿出的最凶悍的投球面前、在一条始终奸诈的球道上（顶头那端有块砖松了）攒下的，是一番英勇绝伦、独一无二的壮举。」
+“这位年轻击球手坚到最后一刻不曾出局，一走进凉棚，”普林格尔一边穿上外套一边说，“迎接他的便是经久不息、震耳欲聋的欢呼声。他那二十三分未出局，是在查彻斯特所能拿出的最凶悍的投球面前、在一条始终奸诈的球道上（顶头那端有块砖松了）攒下的，是一番英勇绝伦、独一无二的壮举。”
 
-「哦，*行了*吧，」败方球队说。
+“哦，*行了*吧，”败方球队说。
 
-「你要是靠运气捡了一场，」詹姆斯说，「也没什么了不起。等着下个探访星期日吧。」
+“你要是靠运气捡了一场，”詹姆斯说，“也没什么了不起。等着下个探访星期日吧。”
 
 于是两队人马进去喝茶。
 
@@ -3217,13 +3217,13 @@ Lorimer perused it hastily.
 It seemed to strike him as quite a novel idea. “Yes, not bad, is it?”
 
 ===Chinese===
-「给你，」普林格尔说，「只是份草稿，不过反正*在这儿*了。」
+“给你，”普林格尔说，“只是份草稿，不过反正*在这儿*了。”
 
 洛里默匆匆览了一遍。
 
-「可是，我说，」他以惊讶且敬畏的口吻评论道，「这诗相当不赖啊。」
+“可是，我说，”他以惊讶且敬畏的口吻评论道，“这诗相当不赖啊。”
 
-这念头似乎让他觉得很新鲜。「是啊，不坏，对吧？」
+这念头似乎让他觉得很新鲜。“是啊，不坏，对吧？”
 
 ===Original===
 “But it’ll get the prize.”
@@ -3239,19 +3239,19 @@ He did not mention how, and Lorimer did not ask.
 He thus, it will be noticed, concluded a painful and immoral scene by speaking perfect truth. A most gratifying reflection.
 
 ===Chinese===
-「可它会得奖的。」
+“可它会得奖的。”
 
-「哦，那咱们得想点什么法子阻止它。」
+“哦，那咱们得想点什么法子阻止它。”
 
 他没说怎么阻止，洛里默也没问。
 
-「呃，不管怎么说，」洛里默道，「多谢了。你没为这个折腾得太苦吧？」
+“呃，不管怎么说，”洛里默道，“多谢了。你没为这个折腾得太苦吧？”
 
-「哦不，」普林格尔轻飘飘地说，「哪儿的话。一点儿不费事。」
+“哦不，”普林格尔轻飘飘地说，“哪儿的话。一点儿不费事。”
 
 由此可见，他就这样以一句大实话，给这幕痛苦而不道德的场景画上了句号。着实令人欣慰。
 
-## XII “We, the Undersigned—” / 第十二章 “我们，签名者如下—”
+## XII “We, the Undersigned—” / 第十二章 “我们，签名者如下——”
 
 ===Original===
 
@@ -3325,7 +3325,7 @@ And Marriott went off raging, and did not recover until late in the afternoon, w
 
 “好吧，哪天真让你吃上了冰，听我一句，用手帕仔细裹住，扎在脑袋上。那样你说不定就能看明白，盖斯林为什么星期六不打校友队了。”
 
-马里奥特怒冲冲地走了，直到下午晚些时候才缓过来——他在一场练习赛里替莱斯特舍一小时内拿下八十三分。
+马里奥特怒冲冲地走了，直到下午晚些时候才缓过来——他在一场练习赛里替莱斯特宿舍一小时内拿下八十三分。
 
 
 
@@ -3340,7 +3340,7 @@ There was a great deal of interest in the School about the House cup. The keenes
 
 ===Chinese===
 
-十一间宿舍里，真心指望赛季末能看到宿舍板球杯蹲在自家餐厅壁炉台上的，统共三间：学校宿舍（School House）、杰夫森舍、莱斯特舍。鉴于普林格尔整学期惊天动地的战绩，懂行的都认为杯子归校舍，莱斯特舍屈居第二。一队队员在三间宿舍里分布得相当均匀。莱斯特舍有盖斯林、里斯和马里奥特。杰夫森舍指望诺里斯、布鲁斯和贝克。校舍的王牌是普林格尔，投球靠洛里默和贝恩斯，击球一栏由一队的希尔加二队的基纳斯顿（Kynaston）和兰代尔（Langdale）为他压阵。一队另两名队员都是走读生。
+十一间宿舍里，真心指望赛季末能看到宿舍板球杯蹲在自家餐厅壁炉台上的，统共三间：学校宿舍（School House）、杰夫森宿舍、莱斯特宿舍。鉴于普林格尔整学期惊天动地的战绩，懂行的都认为杯子归学校宿舍，莱斯特宿舍屈居第二。一队队员在三间宿舍里分布得相当均匀。莱斯特宿舍有盖斯林、里斯和马里奥特。杰夫森宿舍指望诺里斯、布鲁斯和贝克。学校宿舍的王牌是普林格尔，投球靠洛里默和贝恩斯，击球一栏由一队的希尔加二队的基纳斯顿（Kynaston）和兰代尔（Langdale）为他压阵。一队另两名队员都是走读生。
 
 不管哪间宿舍的十一人名单里有戈斯林——哪怕纸面上再弱——都能给杯赛平添一份看点；因为宿舍赛里家家都有长短不等的尾巴，一个真正过硬的快球投手，足以让一支队伍脱胎换骨到惊人的程度。
 
@@ -3357,7 +3357,7 @@ House fielding before breakfast is one of the things which cannot be classed und
 
 ===Chinese===
 
-既然不再为一队出战，“主教”便能一门心思按正道调教宿舍队了。被一队除名还意味着：除非他冷静到近乎天才的境界，否则没法再在一队练习网露面。此情此景之下，莱斯特舍的练习网向他发出了召唤。正像菲尔·梅（Phil May）笔下那位被酒吧侍者（以完全正当的手段）轰出门去的女士，他找了个能受尊重的地方。于是他把身心献给了宿舍，练习赛和早餐前的防守训练成了每日的必修课。
+既然不再为一队出战，“主教”便能一门心思按正道调教宿舍队了。被一队除名还意味着：除非他冷静到近乎天才的境界，否则没法再在一队练习网露面。此情此景之下，莱斯特宿舍的练习网向他发出了召唤。正像菲尔·梅（Phil May）笔下那位被酒吧侍者（以完全正当的手段）轰出门去的女士，他找了个能受尊重的地方。于是他把身心献给了宿舍，练习赛和早餐前的防守训练成了每日的必修课。
 
 早餐前的宿舍防守训练，属于没法归入“板球轻快面”名下的事物。你在凌晨惨淡的钟点里被人从舒适的被窝里拖起来，动手的是某位运动狂，你觉得此人的热忱已经越过了美德的边界、进入了扰民的领域。你套上法兰绒裤，半睡半醒地挪到场上，一个雇来的壮汉朝天上给你抡高飞球，接起来如蛇咬、如蝰蜇。他还时不时往伤口上撒盐，大喝“上啊！”“上啊！”——这话在英语里只有一个难兄难弟，就是橄榄球队长的“跑起来别停！”。总而言之，比清早防守训练惬意的营生多得是，要把受害者撑过这些课目而不彻底酸化他的性情、不叫他对舍长滋生不厚道的念头，需要相当剂量的热忱。
 
@@ -3374,7 +3374,7 @@ Monk, moreover, had another reason for disliking the field-outs. Gethryn, as cap
 
 ===Chinese===
 
-莱斯特舍的J. 蒙克（J. Monk）发现这番加码的活跃实在不合胃口。他体内并无真正的集体荣誉感。他板球打得好，但完完全全是为自己打。
+莱斯特宿舍的J. 蒙克（J. Monk）发现这番加码的活跃实在不合胃口。他体内并无真正的集体荣誉感。他板球打得好，但完完全全是为自己打。
 
 譬如说，他若在一场比赛里得了五十分——这种事发生得相当频繁——他宁愿全队其余人合起来凑十分，也不愿记分纸上再出现半个五十分，哪怕以输掉比赛为代价。因此，指望他心悦诚服地接受这种苦修肉体——其唯一宗旨是让每个人都跟别人一样显眼——是不大可能的。何况，防守一途，他自认再无可学，而正如欧几里得会说的，此论荒谬。防守属于永远无法臻于完美的事物。
 
@@ -3393,7 +3393,7 @@ The Bishop opened the door. Etiquette did not compel the head of the House to kn
 
 ===Chinese===
 
-换了平常，“主教”多半径直走过，不予查究。一舍之长最怕的，莫过于落个在小事上多管闲事的名声。这样的名声，等他要在大事上踩下脚定时会拖他后腿。闯进高年级活动室、叫停一场高年级活动室约定俗成的“闹腾”，无异于干涉公民最珍视的权利，干涉可以说每个英国人与生俱来的自由。
+换了平常，“主教”多半径直走过，不予查究。一舍之长最怕的，莫过于落个在小事上多管闲事的名声。这样的名声，等他要在大事上硬起手腕时会拖他后腿。闯进高年级活动室、叫停一场高年级活动室约定俗成的“闹腾”，无异于干涉公民最珍视的权利，干涉可以说每个英国人与生俱来的自由。
 
 可他走过那扇刚在自由搏击选手们身后砰然关上的门时，听见了屋里蒙克的声音，紧接着是丹弗斯的声音，于是他停下了。第一，他心中推理道，蒙克和丹弗斯若在干什么，那多半不是好事，应当制止。盖斯林始终觉得，自己有义务去看看蒙克和丹弗斯在干什么，并告知他们不许干。他对这两人不可救药的恶性怀有坚定不移的信念。第二，他们各自有书房，压根不该出现在高年级活动室。书房人士踏入高年级活动室，有违宿舍的礼法，且高年级活动室照例对此深恶痛绝。眼下他们既然毫无憎恶之相，显而易见的结论便是：正在进行的某事，应当立刻停止。
 
@@ -3437,7 +3437,7 @@ Monk began to shuffle.
 
 ===Chinese===
 
-“主教”的面色开始显得危险。这事从各方面看都像一桩霸凌。雷诺兹治下的莱斯特舍曾把霸凌经营得颇具规模，“主教”一直如饥似渴地等着机会，逮一个现行，好重重落到那人头上，让他日子不好过。
+“主教”的面色开始显得危险。这事从各方面看都像一桩霸凌。雷诺兹治下的莱斯特宿舍曾把霸凌经营得颇具规模，“主教”一直如饥似渴地等着机会，逮一个现行，好重重落到那人头上，让他日子不好过。
 
 “说吧，”他转向蒙克，“道来。到底怎么回事，跟你又有什么相干？”
 
@@ -3610,7 +3610,7 @@ And a deputation, consisting of Danvers, Waterford, and Monk, duly waited upon R
 
 于是，一支由丹弗斯、沃特福德和蒙克组成的代表团，如期到里斯书房觐见，向他抛出了这个计划。
 
-## XIII Leicester’s House Team Goes Into a Second Edition / 十三、莱斯特宿舍队出了第二版
+## XIII Leicester’s House Team Goes Into a Second Edition / 第十三章 莱斯特宿舍队出了第二版
 
 ===Original===
 Reece was working when the deputation entered. He looked up enquiringly, but if he was pleased to see his visitors he managed to conceal the fact.
@@ -3624,9 +3624,9 @@ This might have discouraged some people, but Nature had equipped Monk with a tou
 ===Chinese===
 代表团进来的时候，里斯正在做功课。他询问地抬眼看了看，不过倘若见到来客令他高兴，他倒也把这层高兴藏得严严实实。
 
-「哦，我说，里斯，」蒙克开了腔——他已自封为这趟远征的发言人，「你忙吗？」
+“哦，我说，里斯，”蒙克开了腔——他已自封为这趟远征的发言人，“你忙吗？”
 
-「忙。」里斯言简意赅地说，笔下不停。
+“忙。”里斯言简意赅地说，笔下不停。
 
 这话足以让某些人知难而退，但造物主给蒙克装备了一张厚皮，什么暗示都扎不透。他一屁股坐进椅子，翘起二郎腿，咳嗽了一声。丹弗斯和沃特福德则以种种生动的姿势斜倚着门和壁炉架。沉默持续了一分钟，其间里斯始终不为所动地写他的字。
 
@@ -3642,15 +3642,15 @@ This might have discouraged some people, but Nature had equipped Monk with a tou
 “What’s Gethryn been doing?”
 
 ===Chinese===
-「坐吧，蒙克。」他终于开口，头也不抬。
+“坐吧，蒙克。”他终于开口，头也不抬。
 
-「哦，呃，多谢，已经坐了。」蒙克说，「我说，里斯，我们想跟你谈谈。」
+“哦，呃，多谢，已经坐了。”蒙克说，“我说，里斯，我们想跟你谈谈。”
 
-「那就谈吧。」里斯说，「我能一边听一边写。我这篇散文作业是掐着钟点赶的。」
+“那就谈吧。”里斯说，“我能一边听一边写。我这篇散文作业是掐着钟点赶的。”
 
-「是关于盖斯林的事。」
+“是关于盖斯林的事。”
 
-「盖斯林干了什么？」
+“盖斯林干了什么？”
 
 ===Original===
 “Oh, I don’t know. Nothing special. It’s about his being captain of the House team. The chaps seem to think he ought to resign.”
@@ -3662,13 +3662,13 @@ This might have discouraged some people, but Nature had equipped Monk with a tou
 “Why don’t they think he ought to be captain? The head of the House is always captain of the House team unless he’s too bad to be in it at all. Don’t the chaps think Gethryn’s good at cricket?”
 
 ===Chinese===
-「哦，说不上来。没什么特别的。是他当宿舍队队长的事。弟兄们似乎觉得他该辞职。」
+“哦，说不上来。没什么特别的。是他当宿舍队队长的事。弟兄们似乎觉得他该辞职。”
 
-「哪些弟兄？」里斯问道，放下笔，连人带椅子转了过来。
+“哪些弟兄？”里斯问道，放下笔，连人带椅子转了过来。
 
-「队里其余的人，你知道的。」
+“队里其余的人，你知道的。”
 
-「他们凭什么觉得他不该当队长？宿舍舍长照例就是宿舍队队长，除非他球打得烂到根本上不了场。弟兄们难道觉得盖斯林板球不行？」
+“他们凭什么觉得他不该当队长？宿舍舍长照例就是宿舍队队长，除非他球打得烂到根本上不了场。弟兄们难道觉得盖斯林板球不行？”
 
 ===Original===
 “Oh, he’s good enough,” said Monk. “It’s more about this M.C.C. match business, you know. His cutting off like that in the middle of the match. The chaps think the House ought to take some notice of it. Express its disapproval, and that sort of thing.”
@@ -3684,17 +3684,17 @@ Reece perused the document gravely. Then he handed it back to its owner.
 “What rot,” said he.
 
 ===Chinese===
-「哦，他球倒是够好，」蒙克说，「主要是 M.C.C. 比赛那档子事，你知道的。他那样在比赛半截儿开溜。弟兄们觉得宿舍方面应该有所表示。表达一下异议，如此种种。」
+“哦，他球倒是够好，”蒙克说，“主要是 M.C.C. 比赛那档子事，你知道的。他那样在比赛半截儿开溜。弟兄们觉得宿舍方面应该有所表示。表达一下异议，如此种种。”
 
-「那弟兄们打算怎么表示？」
+“那弟兄们打算怎么表示？”
 
 蒙克把一只手伸进胸前口袋，掏出那份联署书（round-robin）。他把它抚平，递给里斯。
 
-「我们起草了这份声明，」他说，「来是想看看你肯不肯签。队里其余的人差不多都签了。」
+“我们起草了这份声明，”他说，“来是想看看你肯不肯签。队里其余的人差不多都签了。”
 
 里斯郑重其事地研读了这份文件。然后把它交还物主。
 
-「一派胡言。」他说。
+“一派胡言。”他说。
 
 ===Original===
 “I don’t think so at all,” said Monk.
@@ -3708,15 +3708,15 @@ Reece perused the document gravely. Then he handed it back to its owner.
 “That’s a matter of opinion. I don’t suppose everyone thinks him a cad. I don’t, personally.”
 
 ===Chinese===
-「我一点儿也不这么想。」蒙克说。
+“我一点儿也不这么想。”蒙克说。
 
-「我也不。」丹弗斯头一回开口，插话道，「不然还能怎么办？总不能让盖斯林这么一号人把着队长位子不放吧。」
+“我也不。”丹弗斯头一回开口，插话道，“不然还能怎么办？总不能让盖斯林这么一号人把着队长位子不放吧。”
 
-「为什么不能？」
+“为什么不能？”
 
-「那样一个下流坯！」
+“那样一个下流坯！”
 
-「见仁见智罢了。我看未必人人觉得他下流。至少我个人不觉得。」
+“见仁见智罢了。我看未必人人觉得他下流。至少我个人不觉得。”
 
 ===Original===
 “Well, anyway,” asked Waterford, “are you going to sign?”
@@ -3728,13 +3728,13 @@ Reece perused the document gravely. Then he handed it back to its owner.
 “Then you’ll be making fools of yourselves. I’ll tell you exactly what’ll happen, if you care to know. Gethryn will read this rot, and simply cut everybody whose name appears on the list out of the House team. I don’t know if you’re aware of it, but there are several other fellows besides you in the House. And if you come to think of it, you aren’t so awfully good. You three are in the Second. The other five haven’t got colours at all.”
 
 ===Chinese===
-「那不管怎么说，」沃特福德问，「你到底签不签？」
+“那不管怎么说，”沃特福德问，“你到底签不签？”
 
-「我的好先生，我当然不签。你该不会是说，你们当真打算把那通废话递给盖斯林吧？」
+“我的好先生，我当然不签。你该不会是说，你们当真打算把那通废话递给盖斯林吧？”
 
-「当真。」蒙克说。
+“当真。”蒙克说。
 
-「那你们可就要出自己的洋相了。你要是想知道，我可以原原本本告诉你会有什么后果。盖斯林会读完这通胡话，然后干脆把名单上出现的每一个名字统统从宿舍队里剔除出去。我不知道你们是否晓得，宿舍里除了你们几个，还有好些别的人。再者，细想想，你们也没有强到哪里去。你们三个是二队的，其余五个连队色都没摸过。」
+“那你们可就要出自己的洋相了。你要是想知道，我可以原原本本告诉你会有什么后果。盖斯林会读完这通胡话，然后干脆把名单上出现的每一个名字统统从宿舍队里剔除出去。我不知道你们是否晓得，宿舍里除了你们几个，还有好些别的人。再者，细想想，你们也没有强到哪里去。你们三个是二队的，其余五个连队色都没摸过。”
 
 ===Original===
 “Anyhow, we’re all in the House team,” said Monk.
@@ -3746,11 +3746,11 @@ Reece perused the document gravely. Then he handed it back to its owner.
 When they had gone, Reece made his way to the Bishop’s study. It was not likely that the deputation would deliver their ultimatum until late at night, when the study would be empty. From what Reece knew of Monk, he judged that it would be pleasanter to him to leave the document where the Bishop could find it in the morning, rather than run the risks that might attend a personal interview. There was time, therefore, to let Gethryn know what was going to happen, so that he might not be surprised into doing anything rash, such as resigning the captaincy, for example. Not that Reece thought it likely that he would, but it was better to take no risks.
 
 ===Chinese===
-「不管怎么说，我们都在宿舍队里。」蒙克说。
+“不管怎么说，我们都在宿舍队里。”蒙克说。
 
-「这个就不必操心了，」里斯说，「你们要是把那份有趣的文件拿给盖斯林看，也待不了多久了。还有什么要我效劳的吗？」
+“这个就不必操心了，”里斯说，“你们要是把那份有趣的文件拿给盖斯林看，也待不了多久了。还有什么要我效劳的吗？”
 
-「没了，谢了。」蒙克说。代表团退场了。
+“没了，谢了。”蒙克说。代表团退场了。
 
 他们走后，里斯去了主教的书房。代表团多半要到深夜才会递出他们的最后通牒，那时书房准是空的。凭里斯对蒙克的了解，他断定此人更乐意把文件留在主教明早能发现的地方，而不愿冒险当面递交。因此还有时间让盖斯林知道将要发生的事，免得他措手不及，干出什么鲁莽勾当——比方说，辞掉队长职务。倒不是里斯认为他真会辞职，不过小心为上，总归不错。
 
@@ -3766,11 +3766,11 @@ Reece helped himself, and gave them a brief description of the late interview.
 ===Chinese===
 他到的时候，马里奥特和盖斯林都在书房里。
 
-「哟，里斯，」马里奥特说，「进来坐它几把椅子。来块饼干？来两块。来个十块八块。」
+“哟，里斯，”马里奥特说，“进来坐它几把椅子。来块饼干？来两块。来个十块八块。”
 
 里斯自己动手拿了饼干，然后把方才那场会见简述了一遍。
 
-「我不意外，」盖斯林说，「我早料到蒙克很快就会想出什么法子来整我。这家伙总有一天我得宰了。你看我该怎么办？」
+“我不意外，”盖斯林说，“我早料到蒙克很快就会想出什么法子来整我。这家伙总有一天我得宰了。你看我该怎么办？”
 
 ===Original===
 “My dear chap,” said Marriott, “there’s only one thing you can do. Cut the lot of them out of the team, and fill up with substitutes.”
@@ -3784,15 +3784,15 @@ Reece nodded approval.
 Reece nodded again. “Great minds think alike. Exactly what I told them, only they wouldn’t listen.”
 
 ===Chinese===
-「我亲爱的伙计，」马里奥特说，「你只有一条路可走。把他们整伙儿从队里剔出去，拿替补填满空缺。」
+“我亲爱的伙计，”马里奥特说，“你只有一条路可走。把他们整伙儿从队里剔出去，拿替补填满空缺。”
 
 里斯点头称是。
 
-「当然。你就该这么办。不瞒你说，我跟他们讲了你准会这么干。我替你把名声扬出去了，你就得活出名副其实的样子来。」
+“当然。你就该这么办。不瞒你说，我跟他们讲了你准会这么干。我替你把名声扬出去了，你就得活出名副其实的样子来。”
 
-「再说了，」马里奥特接着说，「细想起来，这其实算不上多沉重的打击。他们中间真正稳坐主力的只有四个：蒙克、丹弗斯、沃特福德，还有桑德斯（Saunders）。其余纯粹是尾部。」
+“再说了，”马里奥特接着说，“细想起来，这其实算不上多沉重的打击。他们中间真正稳坐主力的只有四个：蒙克、丹弗斯、沃特福德，还有桑德斯（Saunders）。其余纯粹是尾部。”
 
-里斯又点了点头。「英雄所见略同。我跟他们讲的一字不差，可惜他们不肯听。」
+里斯又点了点头。“英雄所见略同。我跟他们讲的一字不差，可惜他们不肯听。”
 
 ===Original===
 “Well, whom do you suggest instead of them? Some of the kids are jolly keen and all that, but they wouldn’t be much good against Baynes and Lorimer, for instance.”
@@ -3804,13 +3804,13 @@ Reece nodded again. “Great minds think alike. Exactly what I told them, only t
 “Gregson’s good,” said Reece, “put him down. That makes five. You might have young Lee in too. I’ve seen him play like a book at his form net once or twice.”
 
 ===Chinese===
-「那你说换谁上？有些小的倒是热乎劲儿十足什么的，可碰上贝恩斯和洛里默这样的，就不顶用了。」
+“那你说换谁上？有些小的倒是热乎劲儿十足什么的，可碰上贝恩斯和洛里默这样的，就不顶用了。”
 
-「我要是你，」马里奥特说，「根本不去琢磨他们的击球。一门心思放在守场上就行。守场过硬的队伍，咱们就大有可为。你和里斯俩人光头一档合作拿下足够的分赢下全部比赛，这在道理上没有任何障碍。前人干过。你不记得四年前特威斯（Twiss）当队长时学校宿舍捧杯的事了？他们除特威斯和伯奇（Birch）之外没一个真正拿得出手的，而那两位每场合计能拿下一百五十分上下。再说，几个小的里头有几个击球相当不坏。威尔逊就是一个。他还能投球。」
+“我要是你，”马里奥特说，“根本不去琢磨他们的击球。一门心思放在守场上就行。守场过硬的队伍，咱们就大有可为。你和里斯俩人光头一档合作拿下足够的分赢下全部比赛，这在道理上没有任何障碍。前人干过。你不记得四年前特威斯（Twiss）当队长时学校宿舍捧杯的事了？他们除特威斯和伯奇（Birch）之外没一个真正拿得出手的，而那两位每场合计能拿下一百五十分上下。再说，几个小的里头有几个击球相当不坏。威尔逊就是一个。他还能投球。”
 
-「行，」主教说，「好。写上威尔逊。还有谁？格雷格森（Gregson）不赖。他能在滑区守场，这一手好多人都赶不上。」
+“行，”主教说，“好。写上威尔逊。还有谁？格雷格森（Gregson）不赖。他能在滑位区守场，这一手好多人都赶不上。”
 
-「格雷格森不错，」里斯说，「记上。这就五个了。小李（Lee）也可以考虑拉进来。我不止一次见他在班级球网上打得有板有眼。」
+“格雷格森不错，”里斯说，“记上。这就五个了。小李（Lee）也可以考虑拉进来。我不止一次见他在班级球网上打得有板有眼。”
 
 ===Original===
 “Lee—six. Five more wanted. Where’s a House list? Here we are. Now. Adams, Bond, Brown, Burgess. Burgess has his points. Shall I stick him down?”
@@ -3824,15 +3824,15 @@ Reece nodded again. “Great minds think alike. Exactly what I told them, only t
 “We’ll have both of them in, then. Plenty of room. This is the team so far. Wilson, Gregson, Lee, Adams, and Burgess, with Marriott, Reece, and Gethryn. Jolly hot stuff it is, too, by Jove. We’ll simply walk that tankard. Now, for the last places. I vote we each select a man, and nobody’s allowed to appeal against the other’s decision. I lead off with Crowinshaw. Good name, Crowinshaw. Look well on a score sheet.”
 
 ===Chinese===
-「李——六个。还差五个。宿舍名单在哪儿？在这儿。来。亚当斯（Adams）、邦德（Bond）、布朗（Brown）、伯吉斯（Burgess）。伯吉斯有他的长处。记上他吗？」
+“李——六个。还差五个。宿舍名单在哪儿？在这儿。来。亚当斯（Adams）、邦德（Bond）、布朗（Brown）、伯吉斯（Burgess）。伯吉斯有他的长处。记上他吗？”
 
-「不敢僭越指点江山，」马里奥特说，「不过论守场，亚当斯比伯吉斯高出一大截，击球又一样好。」
+“不敢僭越指点江山，”马里奥特说，“不过论守场，亚当斯比伯吉斯高出一大截，击球又一样好。”
 
-「哦，你什么时候见过他打球？」
+“哦，你什么时候见过他打球？”
 
-「他们班跟别的班打过一场临时凑的比赛。他把球打得满场飞。拿了三十几分。」
+“他们班跟别的班打过一场临时凑的比赛。他把球打得满场飞。拿了三十几分。”
 
-「那就两个都要。名额有的是。目前队形如下：威尔逊、格雷格森、李、亚当斯、伯吉斯，加马里奥特、里斯、盖斯林。天哪，这阵容也够辣的。那座奖杯咱们简直走着就能领走。现在，剩最后几个名额。我提议一人选一个，谁也不许对别人的决定提出申诉。我先来：克劳因肖（Crowinshaw）。好名字，克劳因肖。写在记分板上也体面。」
+“那就两个都要。名额有的是。目前队形如下：威尔逊、格雷格森、李、亚当斯、伯吉斯，加马里奥特、里斯、盖斯林。天哪，这阵容也够辣的。那座奖杯咱们简直走着就能领走。现在，剩最后几个名额。我提议一人选一个，谁也不许对别人的决定提出申诉。我先来：克劳因肖（Crowinshaw）。好名字，克劳因肖。写在记分板上也体面。”
 
 ===Original===
 “Heave us the list,” said Marriott. “Thanks. My dear sir, there’s only one man in the running at all, which his name’s Chamberlain. Shove down Joseph, and don’t let me hear anyone breathe a word against him. Come on, Reece, let’s have your man. I bet Reece selects some weird rotter.”
@@ -3852,21 +3852,21 @@ Reece pondered.
 “Ripping. We can smash Webster’s. They’ve got nobody. It’ll be rather a good thing having an easy time in our first game. We shall be able to get some idea about the team’s play. I shouldn’t think we could possibly get beaten by Webster’s.”
 
 ===Chinese===
-「把名单扔过来。」马里奥特说，「谢了。我亲爱的先生，够格入选的只有一位，此人姓张伯伦（Chamberlain）。写上约瑟夫（Joseph），谁也别让我听见讲他半句坏话。来吧，里斯，说说你的人。我打赌里斯准会挑个怪里怪气的废物。」
+“把名单扔过来。”马里奥特说，“谢了。我亲爱的先生，够格入选的只有一位，此人姓张伯伦（Chamberlain）。写上约瑟夫（Joseph），谁也别让我听见讲他半句坏话。来吧，里斯，说说你的人。我打赌里斯准会挑个怪里怪气的废物。”
 
 里斯沉吟。
 
-「卡斯泰尔斯（Carstairs）。」他说。
+“卡斯泰尔斯（Carstairs）。”他说。
 
-「哦，我亲爱的人哪！卡斯泰尔斯！」
+“哦，我亲爱的人哪！卡斯泰尔斯！”
 
-「批评一律禁止。」主教说。
+“批评一律禁止。”主教说。
 
-「失敬。对了，第一轮我们抽的是跟哪个宿舍打？」
+“失敬。对了，第一轮我们抽的是跟哪个宿舍打？”
 
-「韦伯斯特宿舍（Webster’s）。」
+“韦伯斯特宿舍（Webster’s）。”
 
-「妙极了。韦伯斯特宿舍可以往死里打。他们没一个能打的。头一场轻省点儿倒是好事，正好摸摸这支队伍的底。我看我们怎么也不至于输给韦伯斯特宿舍。」
+“妙极了。韦伯斯特宿舍可以往死里打。他们没一个能打的。头一场轻省点儿倒是好事，正好摸摸这支队伍的底。我看我们怎么也不至于输给韦伯斯特宿舍。”
 
 ===Original===
 There was a knock at the door. Wilson came in with a request that he might fetch a book that he had left in the study.
@@ -3882,13 +3882,13 @@ He had spent days in working out on little slips of paper during school his exac
 ===Chinese===
 这时有人敲门。威尔逊进来，请求取回他落在书房里的一本书。
 
-「哦，威尔逊，正想找你。」主教说，「威尔逊，下星期对韦伯斯特宿舍，你上场。」
+“哦，威尔逊，正想找你。”主教说，“威尔逊，下星期对韦伯斯特宿舍，你上场。”
 
-「天哪，」威尔逊说，「真的吗？」
+“天哪，”威尔逊说，“真的吗？”
 
 好多天来，他上课时一直在小纸片上演算自己入选宿舍队的确切概率。不过近来他已几乎不再抱希望。他原本估计，至少得有八个高年级书房的人排在他前面入选。
 
-「真的，」主教说，「你得加把劲。课余每一分钟都拿来练守场。想练接高球，你开口的话，谁都愿意给你打几个。」
+“真的，”主教说，“你得加把劲。课余每一分钟都拿来练守场。想练接高球，你开口的话，谁都愿意给你打几个。”
 
 ===Original===
 “Right,” said Wilson, “I will.”
@@ -3902,15 +3902,15 @@ He had spent days in working out on little slips of paper during school his exac
 “Yes. Buck up with your fielding.”
 
 ===Chinese===
-「好。」威尔逊说，「我练。」
+“好。”威尔逊说，“我练。”
 
-「那就这样。去吧，告诉李，说我找他。」
+“那就这样。去吧，告诉李，说我找他。”
 
-「李，」等这位可敬的人物露面后，主教说，「我找你，是要告诉你，对韦伯斯特宿舍那场你代表宿舍上场。想着你或许乐意知道。」
+“李，”等这位可敬的人物露面后，主教说，“我找你，是要告诉你，对韦伯斯特宿舍那场你代表宿舍上场。想着你或许乐意知道。”
 
-「天哪，」李说，「真的吗？」
+“天哪，”李说，“真的吗？”
 
-「真的。守场给我加紧练。」
+“真的。守场给我加紧练。”
 
 ===Original===
 “Right,” said Lee.
@@ -3922,13 +3922,13 @@ For a quarter of an hour the Bishop interviewed the junior members of his team, 
 “Well, they’re keen enough anyway,” said Marriott, as the door closed behind Carstairs, the last of the new recruits, “and that’s the great thing. Hullo, who’s that? I thought you had worked through the lot. Come in!”
 
 ===Chinese===
-「好。」李说。
+“好。”李说。
 
-「没别的事了。你要是下楼，顺便叫亚当斯上来一趟。」
+“没别的事了。你要是下楼，顺便叫亚当斯上来一趟。”
 
 一刻钟之内，主教接连召见了队里的低年级队员，向每一位谆谆告诫加紧练习守场的绝对必要性。而每一位都郑重保证，此事必将得到本人的最高审议。
 
-「嗯，不管怎么说，他们干劲十足，」最后一名新兵卡斯泰尔斯身后门刚关上，马里奥特说道，「这就是顶要紧的。哟，谁呀？我以为你已经见完全部人了。进来！」
+“嗯，不管怎么说，他们干劲十足，”最后一名新兵卡斯泰尔斯身后门刚关上，马里奥特说道，“这就是顶要紧的。哟，谁呀？我以为你已经见完全部人了。进来！”
 
 ===Original===
 A small form appeared in the doorway, carrying in its right hand a neatly-folded note.
@@ -3944,13 +3944,13 @@ A small form appeared in the doorway, carrying in its right hand a neatly-folded
 ===Chinese===
 一个小小的身影出现在门口，右手拿着一张叠得整整齐齐的字条。
 
-「蒙克叫我把这个交给你，盖斯林。」
+“蒙克叫我把这个交给你，盖斯林。”
 
-「等一下，」见那少年径直要走，主教说，「说不定要回条。」
+“等一下，”见那少年径直要走，主教说，“说不定要回条。”
 
-「蒙克说不会有的。」
+“蒙克说不会有的。”
 
-「哦。没，没事。没有回条。」
+“哦。没，没事。没有回条。”
 
 ===Original===
 The door closed. The Bishop laughed, and threw the note over to Reece.
@@ -3968,13 +3968,13 @@ He read extracts from the ultimatum.
 ===Chinese===
 门关上了。主教笑出声来，把字条抛给里斯。
 
-「眼熟吗？」
+“眼熟吗？”
 
 里斯查验了那张纸。
 
-「这是誊清稿。蒙克给我看的那张邋遢得多。我猜他们是怕你收到一份墨迹斑斑的联署书会伤心。蒙克真是个体贴人的人儿。」
+“这是誊清稿。蒙克给我看的那张邋遢得多。我猜他们是怕你收到一份墨迹斑斑的联署书会伤心。蒙克真是个体贴人的人儿。”
 
-「给我瞧瞧，」马里奥特说，「天哪。我说，听听这段。简直赶上麦考莱（Macaulay）了，是不是？」
+“给我瞧瞧，”马里奥特说，“天哪。我说，听听这段。简直赶上麦考莱（Macaulay）了，是不是？”
 
 他朗读起那份最后通牒的若干选段。
 
@@ -3994,21 +3994,21 @@ When he had returned to the study, Monk and Danvers came quietly downstairs to l
 “’M, yes,” said Monk doubtfully.
 
 ===Chinese===
-「给我。」盖斯林说着伸出手去。
+“给我。”盖斯林说着伸出手去。
 
-「想得美。我要留着它，装个框挂起来。」
+“想得美。我要留着它，装个框挂起来。”
 
-「行。我现在下去贴名单。」
+“行。我现在下去贴名单。”
 
 他回到书房之后，蒙克和丹弗斯蹑手蹑脚地下楼来看布告栏。过道里很暗，蒙克得划根火柴才看得清。
 
-「我的天，」火柴腾地亮起时他说，「里斯说得对。他真剔了。」
+“我的天，”火柴腾地亮起时他说，“里斯说得对。他真剔了。”
 
-「哼，好歹还有个安慰，」丹弗斯恶狠狠地评论道，「这下他们休想拿那个杯了。过不了多久就得把咱们重新弄进队里，不信你瞧着。」
+“哼，好歹还有个安慰，”丹弗斯恶狠狠地评论道，“这下他们休想拿那个杯了。过不了多久就得把咱们重新弄进队里，不信你瞧着。”
 
-「嗯……是啊。」蒙克将信将疑地说。
+“嗯……是啊。”蒙克将信将疑地说。
 
-## XIV Norris Takes a Short Holiday / 十四 诺里斯度了个短假
+## XIV Norris Takes a Short Holiday / 第十四章 诺里斯度了个短假
 
 ===Original===
 “It’s all rot,” observed Pringle, “to say that they haven’t a chance, because they have.”
@@ -4020,13 +4020,13 @@ He and Lorimer were passing through the cricket-field on their way back from an 
 “Oh, everybody. The chaps call them the Kindergarten and the Kids’ Happy League, and things of that sort. Rot, I call it. They seem to forget that you only want two or three really good men in a team if the rest can field. Look at our crowd. They’ve all either got their colours, or else are just outside the teams, and I swear you can’t rely on one of them to hold the merest sitter right into his hands.”
 
 ===Chinese===
-「说他们没戏纯属胡扯，」普林格尔（Pringle）发表高见，「因为他们明明有戏。」
+“说他们没戏纯属胡扯，”普林格尔（Pringle）发表高见，“因为他们明明有戏。”
 
 他和洛里默（Lorimer）清早去浴场泡了个澡，正穿过板球场往回走，停下来观看莱斯特宿舍（Leicester's）球队（修订版）进行每日一小时的守备训练。两人像潜入敌营的密探，热切而挑剔地注视着这场表演。
 
-「谁说他们没戏？」洛里默说，「我可没说。」
+“谁说他们没戏？”洛里默说，“我可没说。”
 
-「哦，人人都在说。伙计们管他们叫『幼儿园』『快乐儿童联盟』之类的名号。依我看全是胡扯。他们好像忘了，一支球队里只要有两三个真正的好手，其余的人守备过得去就行。看看我们这帮人：他们要么已经戴上了校队色帽，要么就差一步入选校队，可我敢发誓，哪怕最十拿九稳的高飞球正正落进怀里，你也指望不上其中任何一个把它接住。」
+“哦，人人都在说。伙计们管他们叫‘幼儿园’‘快乐儿童联盟’之类的名号。依我看全是胡扯。他们好像忘了，一支球队里只要有两三个真正的好手，其余的人守备过得去就行。看看我们这帮人：他们要么已经拿到校队队色，要么就差一步入选校队，可我敢发誓，哪怕最十拿九稳的高飞球正正落进怀里，你也指望不上其中任何一个把它接住。”
 
 ===Original===
 On the subject of fielding in general, and catching in particular, Pringle was feeling rather sore. In the match which his House had just won against Browning’s, he had put himself on to bowl in the second innings. He was one of those bowlers who manage to capture from six to ten wickets in the course of a season, and the occasions on which he bowled really well were few. On this occasion he had bowled excellently, and it had annoyed him when five catches, five soft, gentle catches, were missed off him in the course of four overs. As he watched the crisp, clean fielding which was shown by the very smallest of Leicester’s small “tail,” he felt that he would rather have any of that despised eight on his side than any of the School House lights except Baynes and Lorimer.
@@ -4036,11 +4036,11 @@ On the subject of fielding in general, and catching in particular, Pringle was f
 “Doubt it,” replied Pringle. “It’s all very well for you. You bowl to hit the sticks. I don’t. Now just watch these kids for a moment. Now! Look! No, he couldn’t have got to that. Wait a second. Now!”
 
 ===Chinese===
-说起守备，尤其是接球这个话题，普林格尔心里正憋着火。他的宿舍刚赢了对抗布朗宁宿舍（Browning's）的比赛，他在第二局亲自上阵投球。他属于那种一个赛季下来总能拿下六到十个三柱门的投球手，真正投得漂亮的时候屈指可数。这一回他投得极为出色，可四个回合之内，竟有五个接球机会——五个软绵绵、轻飘飘的接球机会——从他手里被漏掉，这让他大为恼火。看着莱斯特宿舍那条弱得不值一提的「尾巴」里最小不点儿们干净利落的守备，他觉得宁肯要那备受轻视的八人组里随便哪一个入伙，也不要学校宿舍（School House）那帮明星——贝恩斯（Baynes）和洛里默除外。
+说起守备，尤其是接球这个话题，普林格尔心里正憋着火。他的宿舍刚赢了对抗布朗宁宿舍（Browning's）的比赛，他在第二局亲自上阵投球。他属于那种一个赛季下来总能拿下六到十个三柱门的投球手，真正投得漂亮的时候屈指可数。这一回他投得极为出色，可四个回合之内，竟有五个接球机会——五个软绵绵、轻飘飘的接球机会——从他手里被漏掉，这让他大为恼火。看着莱斯特宿舍那条弱得不值一提的“尾巴”里最小不点儿们干净利落的守备，他觉得宁肯要那备受轻视的八人组里随便哪一个入伙，也不要学校宿舍（School House）那帮明星——贝恩斯（Baynes）和洛里默除外。
 
-「我们那帮人其实没问题，」洛里默回应普林格尔这番一竿子全打翻的判词，「谁都有状态不佳的日子。下一场比赛他们就好了。」
+“我们那帮人其实没问题，”洛里默回应普林格尔这番一竿子全打翻的判词，“谁都有状态不佳的日子。下一场比赛他们就好了。”
 
-「我看悬，」普林格尔回答，「你倒是站着说话不腰疼。你投球是专奔着砸门柱去的，我可不。来，看一会儿这帮小家伙。瞧！看！不，那个球他够不着。等一下。瞧！」
+“我看悬，”普林格尔回答，“你倒是站着说话不腰疼。你投球是专奔着砸门柱去的，我可不。来，看一会儿这帮小家伙。瞧！看！不，那个球他够不着。等一下。瞧！”
 
 ===Original===
 Gethryn had skied one into the deep. Wilson, Burgess, and Carstairs all started for it.
@@ -4054,11 +4054,11 @@ The other two stopped dead. Burgess ran on and made the catch.
 ===Chinese===
 盖斯林（Gethryn）打出一个高飞球直上外野深处，威尔逊（Wilson）、伯吉斯（Burgess）和卡斯泰尔斯（Carstairs）一齐朝球奔去。
 
-「伯吉斯，」「主教」（the Bishop）喊道。
+“伯吉斯，”“主教”（the Bishop）喊道。
 
 另外两人立刻原地刹住。伯吉斯继续奔跑，把球接住。
 
-「瞧见没有，」普林格尔趁势点题，「看见盖斯林一喊，那两个小家伙就停住了吧。这要发生在我们的比赛里，准有半打人围着球底下打转，互相碍手碍脚，最后八成是人人指望别人去接，结果谁也不接。」
+“瞧见没有，”普林格尔趁势点题，“看见盖斯林一喊，那两个小家伙就停住了吧。这要发生在我们的比赛里，准有半打人围着球底下打转，互相碍手碍脚，最后八成是人人指望别人去接，结果谁也不接。”
 
 ===Original===
 “Oh, come on,” said Lorimer, “you’re getting morbid. Why the dickens didn’t you think of having our fellows out for fielding practice, if you’re so keen on it?”
@@ -4074,17 +4074,17 @@ The other two stopped dead. Burgess ran on and made the catch.
 “Not a chance,” said Pringle complacently, “you’re all right. Don’t you worry yourself.”
 
 ===Chinese===
-「行了行了，」洛里默说，「你这是钻牛角尖。你既然这么看重守备，怎么就没想过把咱们的人拉出来练练？」
+“行了行了，”洛里默说，“你这是钻牛角尖。你既然这么看重守备，怎么就没想过把咱们的人拉出来练练？”
 
-「叫也不会来。一个人一旦拿到色帽，就仿佛觉得自己把学校买下来了。你没法在早饭前把一个二队队员从床上拖起来加练守备。他认定自己的守备没什么可提高的。这帮人真让人心灰意冷。」
+“叫也不会来。一个人一旦拿到队色，就仿佛觉得自己把学校买下来了。你没法在早饭前把一个二队队员从床上拖起来加练守备。他认定自己的守备没什么可提高的。这帮人真让人心灰意冷。”
 
-「好啊，」洛里默说，「我猜这话把我也算在内？」
+“好啊，”洛里默说，“我猜这话把我也算在内？”
 
-「不算。你是模范人物。我倒见过你时不时接住一个球。」
+“不算。你是模范人物。我倒见过你时不时接住一个球。”
 
-「多谢。哦对了，我昨天把诗交上去了。千万祈祷它别得奖。也祈祷他们看不出那玩意儿不是我写的。」
+“多谢。哦对了，我昨天把诗交上去了。千万祈祷它别得奖。也祈祷他们看不出那玩意儿不是我写的。”
 
-「绝无可能，」普林格尔得意洋洋地说，「你尽管放心。甭操心。」
+“绝无可能，”普林格尔得意洋洋地说，“你尽管放心。甭操心。”
 
 ===Original===
 Webster’s, against whom Leicester’s had been drawn in the opening round of the House matches, had three men in their team, and only three, who knew how to hold a bat. It was the slackest House in the School, and always had been. It did not cause any overwhelming surprise, accordingly, when Leicester’s beat them without fatigue by an innings and a hundred and twenty-one runs. Webster’s won the toss, and made thirty-five. For Leicester’s, Reece and Gethryn scored fifty and sixty-two respectively, and Marriott fifty-three not out. They then, with two wickets down, declared, and rattled Webster’s out for seventy. The public, which had had its eye on the team, in order to see how its tail was likely to shape, was disappointed. The only definite fact that could be gleaned from the match was that the junior members of the team were not to be despised in the field. The early morning field-outs had had their effect. Adams especially shone, while Wilson at cover and Burgess in the deep recalled Jessop and Tyldesley.
@@ -4092,9 +4092,9 @@ Webster’s, against whom Leicester’s had been drawn in the opening round of t
 The School made a note of the fact. So did the Bishop. He summoned the eight juniors *seriatim* to his study, and administered much praise, coupled with the news that fielding before breakfast would go on as usual.
 
 ===Chinese===
-宿舍对抗赛首轮，莱斯特宿舍抽中的对手是韦伯斯特宿舍（Webster's）。韦伯斯特队里会握球拍的只有三个人，而且也只有这三个人。这是全校最松垮的宿舍，历来如此。因此，当莱斯特宿舍毫不费力地以一局又一百二十一分击败他们时，谁也没有大惊小怪。韦伯斯特猜对了硬币，先攻得三十五分。莱斯特这边，里斯（Reece）和盖斯林分别拿下五十分和六十二分，马里奥特（Marriott）五十三分未出局。随后他们在只失两个三柱门时宣布收盘，把韦伯斯特打得落花流水，仅得七十分。众人一直盯着这支队伍，想看看那条「尾巴」成色如何，结果大失所望。从这场比赛里能得出的唯一确切结论是：队里的小队员们守备不可小觑。清晨的守备操练见了成效。亚当斯（Adams）尤为出彩，卡佛位上的威尔逊与外野深处的伯吉斯，让人想起了杰索普（Jessop）与蒂尔兹利（Tyldesley）。
+宿舍对抗赛首轮，莱斯特宿舍抽中的对手是韦伯斯特宿舍（Webster's）。韦伯斯特队里会握球拍的只有三个人，而且也只有这三个人。这是全校最松垮的宿舍，历来如此。因此，当莱斯特宿舍毫不费力地以一局又一百二十一分击败他们时，谁也没有大惊小怪。韦伯斯特猜对了硬币，先攻得三十五分。莱斯特这边，里斯（Reece）和盖斯林分别拿下五十分和六十二分，马里奥特（Marriott）五十三分未出局。随后他们在只失两个三柱门时宣布收盘，把韦伯斯特打得落花流水，仅得七十分。众人一直盯着这支队伍，想看看那条“尾巴”成色如何，结果大失所望。从这场比赛里能得出的唯一确切结论是：队里的小队员们守备不可小觑。清晨的守备操练见了成效。亚当斯（Adams）尤为出彩，掩切位上的威尔逊与外野深处的伯吉斯，让人想起了杰索普（Jessop）与蒂尔兹利（Tyldesley）。
 
-全校都记下了这个事实，「主教」也不例外。他把八名小队员*逐一*召到书房，大大褒奖一番，同时宣布消息：早饭前的守备训练照常进行。
+全校都记下了这个事实，“主教”也不例外。他把八名小队员*逐一*召到书房，大大褒奖一番，同时宣布消息：早饭前的守备训练照常进行。
 
 ===Original===
 Leicester’s had drawn against Jephson’s in the second round. Norris’s lot had beaten Cooke’s by, curiously enough, almost exactly the same margin as that by which Leicester’s had defeated Webster’s. It was generally considered that this match would decide Leicester’s chances for the cup. If they could beat a really hot team like Jephson’s, it was reasonable to suppose that they would do the same to the rest of the Houses, though the School House would have to be reckoned with. But the School House, as Pringle had observed, was weak in the field. It was not a coherent team. Individually its members were good, but they did not play together as Leicester’s did.
@@ -4118,11 +4118,11 @@ Merely to pay a flying visit there would be good. But his uncle held out an addi
 “This,” thought Norris, “is Fame. This is where I spread myself. I must be in this at any price.”
 
 ===Chinese===
-这位叔叔是个有钱人。在证券交易所两度发财又两度赔光之后，他终于攒下第三份家业，携之凯旋归隐乡间，任由思罗格莫顿街（Throgmorton Street）在没他的日子里自求多福。他在贝克福德（Beckford）以东铁路行程二十英里的村子里买下了一处「观光名宅」，诺里斯一直盼着去见识见识——据说这座宅子集最古色古香的陈年旧物与各式现代舒适设施于一身。
+这位叔叔是个有钱人。在证券交易所两度发财又两度赔光之后，他终于攒下第三份家业，携之凯旋归隐乡间，任由思罗格莫顿街（Throgmorton Street）在没他的日子里自求多福。他在贝克福德（Beckford）以东铁路行程二十英里的村子里买下了一处“观光名宅”，诺里斯一直盼着去见识见识——据说这座宅子集最古色古香的陈年旧物与各式现代舒适设施于一身。
 
-光是去匆匆走一遭就已够好，何况叔叔还抛出了额外的诱饵。只要诺里斯赶得上了霍顿（Horton）一点四十分的火车，就能不早不晚赶上参加一场板球赛——那天正是一年一度与邻村帕德福德（Pudford）交锋的日子。叔叔在信里写道：帕德福德的教区牧师，也就是对方队长，已用不正当手段从牛津诱来三位确实有两下子的球员——够不上「蓝袍」（Blues），可也相差无几——他们名义上是来村里跟着牧师攻读古典文学，实则专程为的是抢走小宾德尔伯里（Little Bindlebury，叔叔自己的村子）去年光荣挣得的桂冠。他听说诺里斯今年担任贝克福德队队长，平均击球得分三十八点零三二，那么，可否请他来为小宾德尔伯里也打出个三十八点零三二？
+光是去匆匆走一遭就已够好，何况叔叔还抛出了额外的诱饵。只要诺里斯赶得上了霍顿（Horton）一点四十分的火车，就能不早不晚赶上参加一场板球赛——那天正是一年一度与邻村帕德福德（Pudford）交锋的日子。叔叔在信里写道：帕德福德的教区牧师，也就是对方队长，已用不正当手段从牛津诱来三位确实有两下子的球员——够不上“蓝袍”（Blues），可也相差无几——他们名义上是来村里跟着牧师攻读古典文学，实则专程为的是抢走小宾德尔伯里（Little Bindlebury，叔叔自己的村子）去年光荣挣得的桂冠。他听说诺里斯今年担任贝克福德队队长，平均击球得分三十八点零三二，那么，可否请他来为小宾德尔伯里也打出个三十八点零三二？
 
-「这就是，」诺里斯想，「名气啊。这正是我大显身手的时候。无论如何我非去不可。」
+“这就是，”诺里斯想，“名气啊。这正是我大显身手的时候。无论如何我非去不可。”
 
 ===Original===
 He showed the letter to Baker.
@@ -4138,13 +4138,13 @@ He showed the letter to Baker.
 ===Chinese===
 他把信拿给贝克（Baker）看。
 
-「真可惜。」贝克说。
+“真可惜。”贝克说。
 
-「什么可惜？」
+“什么可惜？”
 
-「可惜你去不成啊。这机会可是难得。」
+“可惜你去不成啊。这机会可是难得。”
 
-「去不成？」诺里斯说，「亲爱的先生，你这是信口开河。你以为我会拒绝这样的邀请？除非我脑子坏了。我这就溜去找杰夫森请个外宿假，赶那班一点四十的车。要是我不能把帕德福德的投球手打得瘫软，我就自我了断。」
+“去不成？”诺里斯说，“亲爱的先生，你这是信口开河。你以为我会拒绝这样的邀请？除非我脑子坏了。我这就溜去找杰夫森请个外宿假，赶那班一点四十的车。要是我不能把帕德福德的投球手打得瘫软，我就自我了断。”
 
 ===Original===
 “But the House match! Leicester’s! This afternoon!” gurgled the amazed Baker.
@@ -4156,13 +4156,13 @@ He showed the letter to Baker.
 “I must, man. It’s the chance of a lifetime.”
 
 ===Chinese===
-「可是宿舍赛呢！莱斯特宿舍！就在今天下午！」目瞪口呆的贝克倒抽着气说。
+“可是宿舍赛呢！莱斯特宿舍！就在今天下午！”目瞪口呆的贝克倒抽着气说。
 
-「哦，让莱斯特宿舍见鬼去吧。想必你们其余几位不用我帮忙也能摆平『快乐儿童联盟』。要是摆不平，你们就该自己害臊。我还亲手给你们挑了一块球道，打正式国际比赛都够格。」
+“哦，让莱斯特宿舍见鬼去吧。想必你们其余几位不用我帮忙也能摆平‘快乐儿童联盟’。要是摆不平，你们就该自己害臊。我还亲手给你们挑了一块球道，打正式国际比赛都够格。”
 
-「摆平他们当然不成问题。可板球这玩意儿，天知道会出什么岔子。眼下夺杯希望这么大，咱们不该冒任何风险。要知道，咱们有几个世纪没捧过杯了。你别去。」
+“摆平他们当然不成问题。可板球这玩意儿，天知道会出什么岔子。眼下夺杯希望这么大，咱们不该冒任何风险。要知道，咱们有几个世纪没捧过杯了。你别去。”
 
-「非去不可，老兄。这是千载难逢的机会。」
+“非去不可，老兄。这是千载难逢的机会。”
 
 ===Original===
 Baker tried another method of attack.
@@ -4178,13 +4178,13 @@ Baker tried another method of attack.
 ===Chinese===
 贝克换了个进攻的路数。
 
-「再说了，」他道，「宿舍赛当口，你以为杰夫森会放你去打什么讨厌的小村子比赛吗？」
+“再说了，”他道，“宿舍赛当口，你以为杰夫森会放你去打什么讨厌的小村子比赛吗？”
 
-「他绝不能知道！」诺里斯嘶声说道，做派活像萨里剧场那一路的反派。
+“他绝不能知道！”诺里斯嘶声说道，做派活像萨里剧场那一路的反派。
 
-「他准会问你为什么这么早就请假离校。」
+“他准会问你为什么这么早就请假离校。”
 
-「我就告诉他，我叔叔特别希望我早点到。」
+“我就告诉他，我叔叔特别希望我早点到。”
 
 ===Original===
 “Suppose he asks why?”
@@ -4198,13 +4198,13 @@ Baker tried another method of attack.
 Baker gave up the struggle with a sniff. Norris went to Mr. Jephson and got leave to spend the weekend at his uncle’s. The interview went without a hitch, as Norris had prophesied.
 
 ===Chinese===
-「要是他问为什么呢？」
+“要是他问为什么呢？”
 
-「我就说我实在想不出来。」
+“我就说我实在想不出来。”
 
-「哦，好吧，你要是打算撒谎——」
+“哦，好吧，你要是打算撒谎——”
 
-「岂有此理。这不过是外交辞令式的搪塞。我又没义务非得趴在杰夫森的背心上哭诉我的秘密。」
+“岂有此理。这不过是外交辞令式的搪塞。我又没义务非得趴在杰夫森的背心上哭诉我的秘密。”
 
 贝克嗤了一声，放弃了较量。诺里斯去找杰夫森先生（Mr. Jephson），获准去叔叔家度周末。面谈一帆风顺，正如诺里斯所预言。
 
@@ -4222,17 +4222,17 @@ Baker gave up the struggle with a sniff. Norris went to Mr. Jephson and got lea
 “Thank you, sir,” said Norris, wisely refraining from discussing the matter. He had got his exeat, which was what he had come for.
 
 ===Chinese===
-「那你就要错过宿舍赛了，诺里斯？」杰夫森先生说。
+“那你就要错过宿舍赛了，诺里斯？”杰夫森先生说。
 
-「恐怕是这样，先生。不过莱斯特宿舍那边很弱。」
+“恐怕是这样，先生。不过莱斯特宿舍那边很弱。”
 
-「唔。里斯、马里奥特，还有盖斯林，算是个不错的班底。」
+“唔。里斯、马里奥特，还有盖斯林，算是个不错的班底。”
 
-「是的，先生。可他们再没有别人了。尾巴打那三人之后就露出来了。」
+“是的，先生。可他们再没有别人了。尾巴打那三人之后就露出来了。”
 
-「很好。不过未免可惜。」
+“很好。不过未免可惜。”
 
-「谢谢您，先生。」诺里斯说完，识相地不再深谈。他要的外宿假已经到手，此行目的已达。
+“谢谢您，先生。”诺里斯说完，识相地不再深谈。他要的外宿假已经到手，此行目的已达。
 
 ===Original===
 In all the annals of Pudford and Little Bindlebury cricket there had never been such a match as that year’s. The rector of Pudford and his three Oxford experts performed prodigies with the bat, prodigies, that is to say, judged from the standpoint of ordinary Pudford scoring, where double figures were the exception rather than the rule.
@@ -4250,7 +4250,7 @@ Norris’s contribution of seventy-eight not out was for many a day the sole top
 
 接着便上演了当天最轰动的一幕。三个三柱门倒下时仅得十分，此后诺里斯与小宾德尔伯里的副牧师——一位剑桥老校友——携手稳住阵脚，把失分尽数追平。
 
-诺里斯七十八分未出局的成绩，此后许多天里都是「小宾德尔伯里纹章」酒馆晚间酒桌上唯一的话题。有位不来劲的先生，某回试图把话题引到贾尔斯老农（Farmer Giles）家的灰猪上，结果发现自己成了全村最不受欢迎的人。
+诺里斯七十八分未出局的成绩，此后许多天里都是“小宾德尔伯里纹章”酒馆晚间酒桌上唯一的话题。有位不来劲的先生，某回试图把话题引到贾尔斯老农（Farmer Giles）家的灰猪上，结果发现自己成了全村最不受欢迎的人。
 
 ===Original===
 On the Monday morning Norris returned to Jephson’s, with pride in his heart and a sovereign in his pocket, the latter the gift of his excellent uncle.
@@ -4258,7 +4258,7 @@ On the Monday morning Norris returned to Jephson’s, with pride in his heart an
 He had had, he freely admitted to himself, a good time. His uncle had done him well, exceedingly well, and he looked forward to going to the showplace again in the near future. In the meantime he felt a languid desire to know how the House match was going on. They must almost have finished the first innings, he thought﻿—unless Jephson’s had run up a very big score, and kept their opponents in the field all the afternoon.
 
 ===Chinese===
-星期一早晨，诺里斯回到杰夫森宿舍，心中满怀自豪，兜里揣着一枚沙弗林金币——后者是他那位好得没法说的叔叔的馈赠。
+星期一早晨，诺里斯回到杰夫森宿舍，心中满怀自豪，兜里揣着一枚金镑——后者是他那位好得没法说的叔叔的馈赠。
 
 他坦率地向自己承认，这几天过得着实痛快。叔叔款待得极好，好得无以复加，他指望不久的将来再到那座名宅走一遭。眼下，他心里懒洋洋地生出一丝好奇，想知道宿舍赛进行得如何。第一局想必差不多打完了吧，他想——除非杰夫森宿舍一路狂飙刷出特大高分，害得对手整个下午都耗在外野守场。
 
@@ -4276,17 +4276,17 @@ Baker looked up from the book he was reading.
 “You needn’t be a funny goat,” said Norris complainingly. “You know what I mean. What happened on Saturday?”
 
 ===Chinese===
-「喂，贝克，」他脚步轻快地踏进书房，「我这几天过得痛快极了。棒极了，没得说！再没有第二个词形容。比赛打得怎么样了？」
+“喂，贝克，”他脚步轻快地踏进书房，“我这几天过得痛快极了。棒极了，没得说！再没有第二个词形容。比赛打得怎么样了？”
 
 贝克从他正读的书上抬起头来。
 
-「什么比赛？」他冷冷地问道。
+“什么比赛？”他冷冷地问道。
 
-「当然是宿舍赛，你这疯子。你以为我说的是哪一场？打得怎么样了？」
+“当然是宿舍赛，你这疯子。你以为我说的是哪一场？打得怎么样了？”
 
-「它没在打了，」贝克说，「它结束了。」
+“它没在打了，”贝克说，“它结束了。”
 
-「你犯不着扮滑稽山羊，」诺里斯抱怨道，「你知道我什么意思。星期六出什么事了？」
+“你犯不着扮滑稽山羊，”诺里斯抱怨道，“你知道我什么意思。星期六出什么事了？”
 
 ===Original===
 “They won the toss,” began Baker slowly.
@@ -4298,13 +4298,13 @@ Baker looked up from the book he was reading.
 “Good. I told you they were no use. A hundred and twenty’s rotten.”
 
 ===Chinese===
-「他们猜对了硬币，」贝克慢条斯理地开场。
+“他们猜对了硬币，”贝克慢条斯理地开场。
 
-「然后呢？」
+“然后呢？”
 
-「上去击球，得了一百二十分。」
+“上去击球，得了一百二十分。”
 
-「好嘛。我早说他们不济吧。一百二十分烂透了。」
+“好嘛。我早说他们不济吧。一百二十分烂透了。”
 
 ===Original===
 “Then we went in, and made twenty-one.”
@@ -4316,13 +4316,13 @@ Baker looked up from the book he was reading.
 “But, man! How? Why? How on earth did it happen?”
 
 ===Chinese===
-「然后我们上场，得了二十一分。」
+“然后我们上场，得了二十一分。”
 
-「一百二十一分。」
+“一百二十一分。”
 
-「不。就是简简单单的二十一分，不带任何花哨零头。」
+“不。就是简简单单的二十一分，不带任何花哨零头。”
 
-「可是，老兄！怎么搞的？为什么？这究竟是怎么发生的？」
+“可是，老兄！怎么搞的？为什么？这究竟是怎么发生的？”
 
 ===Original===
 “Gethryn took eight for nine. Does that seem to make it any clearer?”
@@ -4336,15 +4336,15 @@ Baker looked up from the book he was reading.
 “Yes. We also finished it. We scored rather freely in the second innings. Ten was on the board before the fifth wicket fell. In the end we fairly collared the bowling, and ran up a total of forty-eight.”
 
 ===Chinese===
-「盖斯林一人拿下八个三柱门仅失九分。这么说有没有清楚一点？」
+“盖斯林一人拿下八个三柱门仅失九分。这么说有没有清楚一点？”
 
-「八个三柱门九分？扯淡。」
+“八个三柱门九分？扯淡。”
 
-「想看的话给你看记分表。第二局——」
+“想看的话给你看记分表。第二局——”
 
-「哦，你们还打了第二局？」
+“哦，你们还打了第二局？”
 
-「打了。也打完了。我们第二局得分相当奔放。第五个三柱门倒下之前，记分牌上就已经有了十分。最后我们算是彻底压制了对方的投球，一路砍下高达四十八分的总分。」
+“打了。也打完了。我们第二局得分相当奔放。第五个三柱门倒下之前，记分牌上就已经有了十分。最后我们算是彻底压制了对方的投球，一路砍下高达四十八分的总分。”
 
 ===Original===
 Norris took a seat, and tried to grapple with the situation.
@@ -4362,15 +4362,15 @@ Norris looked. He looked long and earnestly. Then he handed the book back.
 ===Chinese===
 诺里斯落座，努力消化这个局面。
 
-「四十八分！听着，贝克，你发誓你不是在耍我。」
+“四十八分！听着，贝克，你发誓你不是在耍我。”
 
 贝克从架子上取下一本绿色记分簿，递给他。
 
-「自己看。」他说。
+“自己看。”他说。
 
 诺里斯看了。看了很久，看得很认真。然后他把簿子递了回去。
 
-「那就是说他们赢了！」他一脸茫然地说。
+“那就是说他们赢了！”他一脸茫然地说。
 
 ===Original===
 “How do you guess these things?” observed Baker with some bitterness.
@@ -4384,15 +4384,15 @@ Norris looked. He looked long and earnestly. Then he handed the book back.
 “If,” said Baker, “you call having holes three inches deep just where every ball pitches being a bit worn, I suppose it was. Anyhow, it would have been almost as well, don’t you think, if you’d stopped and played for the House, instead of going off to your rotten village match? You were sick enough when Gethryn went off in the M.C.C. match.”
 
 ===Chinese===
-「这种事你是怎么猜中的？」贝克语带辛酸地发表评论。
+“这种事你是怎么猜中的？”贝克语带辛酸地发表评论。
 
-「你们这帮人可真有本事，」诺里斯说，「二十一分和四十八分就交代了！我看盖斯林第二局拿的是九个三柱门三十失分。他那天简直神了。我猜是球道正对他的路子。」
+“你们这帮人可真有本事，”诺里斯说，“二十一分和四十八分就交代了！我看盖斯林第二局拿的是九个三柱门三十失分。他那天简直神了。我猜是球道正对他的路子。”
 
-「要是那也配叫球道的话。下回你再特意替宿舍挑球场，麻烦找一块多少还体面点的。」
+“要是那也配叫球道的话。下回你再特意替宿舍挑球场，麻烦找一块多少还体面点的。”
 
-「怎么，那球场有什么毛病？不过有点磨损罢了。」
+“怎么，那球场有什么毛病？不过有点磨损罢了。”
 
-「要是，」贝克说，「每个球落点处都正好有三英寸深的坑也能叫有点磨损，那就算磨损吧。反正，你要是留下来替宿舍打球，而不是跑去打你那讨厌的村级比赛，岂不是好得多？你说是不是？M.C.C. 那场比赛盖斯林开溜的时候，你气得可够呛。」
+“要是，”贝克说，“每个球落点处都正好有三英寸深的坑也能叫有点磨损，那就算磨损吧。反正，你要是留下来替宿舍打球，而不是跑去打你那讨厌的村级比赛，岂不是好得多？你说是不是？M.C.C. 那场比赛盖斯林开溜的时候，你气得可够呛。”
 
 ===Original===
 “Oh, curse,” said Norris.
@@ -4402,7 +4402,7 @@ For he had been hoping against hope that the parallel nature of the two incident
 And so it came about that Leicester’s passed successfully through the first two rounds and soared into the dizzy heights of the semifinal.
 
 ===Chinese===
-「哦，该死。」诺里斯说。
+“哦，该死。”诺里斯说。
 
 因为他一直抱着万一的希望，指望这两桩事的雷同之处在别人眼里不至于像在他自己眼里这样显眼。
 
@@ -4419,7 +4419,7 @@ Norris chose the last method. On the Saturday week following his performance for
 
 ===Chinese===
 
-从他在一场重要比赛的日子里如此卑劣地临阵弃队这一点看，随便哪个旁观者都可能以为，诺里斯并不怎么在乎他的宿舍能不能捧杯。但事实并非如此。实际上，杰夫森舍（Jephson's）的胜利对他是一件极要紧的事。一时心血来潮让他接受了舅舅的邀请，可如今那邀请竟招来这般灾难性的后果，他恨不得按小时雇一名壮实的仆役来踢他，踢到他心里痛快为止。对处于这种心境的人，世上有三条安慰之路。他可以自尽，可以酗酒，也可以让脑子被别的事占住，把注意力稳稳钉在某个目标上，把全部精力投入对该目标的夺取，从而实现自愈。
+从他在一场重要比赛的日子里如此卑劣地临阵弃队这一点看，随便哪个旁观者都可能以为，诺里斯并不怎么在乎他的宿舍能不能捧杯。但事实并非如此。实际上，杰夫森宿舍（Jephson's）的胜利对他是一件极要紧的事。一时心血来潮让他接受了叔叔的邀请，可如今那邀请竟招来这般灾难性的后果，他恨不得按小时雇一名壮实的仆役来踢他，踢到他心里痛快为止。对处于这种心境的人，世上有三条安慰之路。他可以自尽，可以酗酒，也可以让脑子被别的事占住，把注意力稳稳钉在某个目标上，把全部精力投入对该目标的夺取，从而实现自愈。
 
 诺里斯选了第三条。他替小宾德尔伯里（Little Bindlebury）出赛之后的第二个星期六，贝克福德十一人队要远征查彻斯特（Charchester），在对方场地上打回访赛，诺里斯打定主意：这场比赛必须赢。接下来一周，全队苦练，那些没有宿舍赛任务的队员天天下午泡在练习网里。这疗法不是没有效果。这支队伍本来就不弱。如今十一个人个个都像站在自己竞技状态的顶点。新的、前所未见的击球招式纷纷开发出来：腿侧轻擦让人想起霍夫（Hove）球场上的兰吉辛吉（Ranjitsinhji），迟切闪着帕莱雷特（Palairet）式的光辉。总之，可以说大自然一片欣欣向荣，到了周末，诺里斯几乎重新快活起来。然后，就在比赛前的星期一，塞缪尔·威尔伯福斯·戈斯林吊着右胳膊来上学了。诺里斯在校门口撞见他，揉了揉眼睛，看这是不是终究只是一场骇人的视错觉；最后，等严酷的真相扎进心里，他险些当场痛晕过去。
 
@@ -4516,7 +4516,7 @@ Norris agreed with him. It was more than a nuisance. It was a staggerer. Now tha
 
 ===Chinese===
 
-诺里斯深有问题严重性以上之感。这岂止是烦，这是晴天霹雳。如今盖斯林不再为一队出战，戈斯林便是全校独一根救命稻草。贝恩斯在自己的球道上不错，可他中意的球道是泥海型，而今年夏天好天气来得早、持续得久。洛里默也算得力，可跟伟大的塞缪尔相比不足挂齿。前者是已经好，后者是一年半载之后将会好。他合适的用武之地是收拾尾巴。如果第一对投球手能解决掉五名好击球员，洛里默那快速笔直的投球通常能把剩下的包圆。可总得有人替他铺路。他本质上是一名换手投球手。无怪乎诺里斯很快就唉声叹气地想起了“主教”——此人眼下正把球玩得出神入化，却把满身绝技浪费在宿舍比赛的荒漠长空里。请他归队，是否有损自己的尊严？这是个微妙的问题。换某些人，或有风险。可盖斯林，他知之甚深，绝非那种把“校队离了我就转不动”这一无可否认的事实反复揉到你脸上的人。他已基本拿定主意请他出战查彻斯特，恰好此时戈斯林提出了同一个建议。
+诺里斯深以为然。这岂止是烦，这是晴天霹雳。如今盖斯林不再为一队出战，戈斯林便是全校独一根救命稻草。贝恩斯在自己的球道上不错，可他中意的球道是泥海型，而今年夏天好天气来得早、持续得久。洛里默也算得力，可跟伟大的塞缪尔相比不足挂齿。前者是已经好，后者是一年半载之后将会好。他合适的用武之地是收拾尾巴。如果第一对投球手能解决掉五名好击球员，洛里默那快速笔直的投球通常能把剩下的包圆。可总得有人替他铺路。他本质上是一名换手投球手。无怪乎诺里斯很快就唉声叹气地想起了“主教”——此人眼下正把球玩得出神入化，却把满身绝技浪费在宿舍比赛的荒漠长空里。请他归队，是否有损自己的尊严？这是个微妙的问题。换某些人，或有风险。可盖斯林，他知之甚深，绝非那种把“校队离了我就转不动”这一无可否认的事实反复揉到你脸上的人。他已基本拿定主意请他出战查彻斯特，恰好此时戈斯林提出了同一个建议。
 
 
 
@@ -4562,7 +4562,7 @@ Leicester’s were in the middle of their semifinal, and looked like winning it.
 
 “诺里斯老来渐通世故了，”当晚走回宿舍的路上，马里奥特对“主教”说。
 
-莱斯特舍正打半决赛中段，看样子能赢。
+莱斯特宿舍正打半决赛中段，看样子能赢。
 
 
 
@@ -4625,7 +4625,7 @@ From which speech the shrewd reader will infer that Mr. Mortimer Wells was some
 
 这位先生双腿舒展，坐在校长宽大的餐桌下。晚餐已近尾声，一杯咖啡，与数杯波特酒和一支上好雪茄协同作战，激起了他就诗歌奖金问题发表高论的兴致。他发表了高论。
 
-“诗歌奖金制度，”他说——一个平日智力正常的人，饭后能讲出怎样的胡话，实在惊人——“与你在车站上见到的那些投一便士的机器原理一模一样。你塞进你的便士。你设定你的命题。前者，你指望掉出蜡火柴，掉出来的却是奶油太妃糖。后者，你指望至少是能读的东西，得到的却是有史以来写在纸上的最完备、最恐怖、最没有灵气的梦呓。‘男孩的心智’——此时他的雪茄灰落到马甲上——‘纯粹男孩的心智，是写不了诗的。’”
+“诗歌奖金制度，”他说——一个平日智力正常的人，饭后能讲出怎样的胡话，实在惊人——“与你在车站上见到的那些投一便士的机器原理一模一样。你塞进你的便士。你设定你的命题。前者，你指望掉出蜡火柴，掉出来的却是奶油太妃糖。后者，你指望至少是能读的东西，得到的却是有史以来写在纸上的最完备、最恐怖、最没有灵气的梦呓。男孩的心智”——此时他的雪茄灰落到马甲上——“纯粹男孩的心智，是写不了诗的。”
 
 从这番高论，精明的读者自会推断：莫蒂默·威尔斯先生多少是个自命不凡的家伙。而且也许，精明的读者，你全对。
 
@@ -4671,7 +4671,7 @@ He cleared his throat.
 
 他清了清嗓子。
 
-## XVI A Disputed Authorship / 十六、著作权之争
+## XVI A Disputed Authorship / 第十六章 著作权之争
 
 ===Original===
 “One moment,” said Mr. Lawrie, “might I ask what is the subject of the poem?”
@@ -4687,9 +4687,9 @@ Mr. Wells began.
  Whilom mistress of the wave.
 
 ===Chinese===
-「等一下，」劳里（Lawrie）先生说，「我能问问这首诗的主题是什么吗？」
+“等一下，”劳里（Lawrie）先生说，“我能问问这首诗的主题是什么吗？”
 
-「狄多之死，」校长说，「好题目，老掉牙却四季常青，岁月使它愈发醇厚。念吧，威尔斯。」
+“狄多之死，”校长说，“好题目，老掉牙却四季常青，岁月使它愈发醇厚。念吧，威尔斯。”
 
 威尔斯先生念了起来。
 
@@ -4708,11 +4708,11 @@ Mr. Lawrie, who had sunk back into the recesses of his chair in an attitude of a
 ===Chinese===
 劳里先生原本带着专注而安详的神态深深陷进椅子里，此刻猛地一惊，坐直了身子。
 
-「什么！」他叫道。
+“什么！”他叫道。
 
-「哟，」威尔斯先生说，「作品的妙处这就打进您心里去了？」
+“哟，”威尔斯先生说，“作品的妙处这就打进您心里去了？”
 
-「您注意到没有，」他把那两行重念了一遍，说道，「这颗宝石打一开头就现出了裂纹。洛里默（Lorimer）少爷要驾驭这么难的格律，未免太莽撞。勇气可嘉，但确属莽撞。他还是老老实实写素体诗的好。您看，『推罗』（Tyre）两个音节，正好和第三行的『deny her（亏待她）』押韵。『命运何曾亏待过她？她的战士岂非个个英勇？』依我看，最后这行实在软弱无力。不知您觉得如何。」
+“您注意到没有，”他把那两行重念了一遍，说道，“这颗宝石打一开头就现出了裂纹。洛里默（Lorimer）少爷要驾驭这么难的格律，未免太莽撞。勇气可嘉，但确属莽撞。他还是老老实实写素体诗的好。您看，‘推罗’（Tyre）两个音节，正好和第三行的‘deny her’（亏待她）押韵。‘命运何曾亏待过她？她的战士岂非个个英勇？’依我看，最后这行实在软弱无力。不知您觉得如何。”
 
 ===Original===
 “You’re hypercritical, Wells,” said the Head. “Now, for a boy I consider that a very good beginning. What do you say, Lawrie?”
@@ -4728,15 +4728,15 @@ Mr. Lawrie, who had sunk back into the recesses of his chair in an attitude of a
 Mr. Wells walked jauntily out of the room. When the door had shut, Mr. Lawrie coughed nervously.
 
 ===Chinese===
-「你也太苛刻了，威尔斯，」校长说，「就一个孩子而言，我认为这个开头相当不错。你怎么看，劳里？」
+“你也太苛刻了，威尔斯，”校长说，“就一个孩子而言，我认为这个开头相当不错。你怎么看，劳里？”
 
-「我——呃。哦，我想我算不上内行。」
+“我——呃。哦，我想我算不上内行。”
 
-「言归正传，」莫蒂默·威尔斯（Mortimer Wells）先生说。他言归正传，一边点评一边把余下的诗节从头到尾过了一遍。念完之后他表示，依个人浅见，出去透透气于他无损。若是校长不见怪，他想再取一支那种上好的雪茄，到门外去抽。
+“言归正传，”莫蒂默·威尔斯（Mortimer Wells）先生说。他言归正传，一边点评一边把余下的诗节从头到尾过了一遍。念完之后他表示，依个人浅见，出去透透气于他无损。若是校长不见怪，他想再取一支那种上好的雪茄，到门外去抽。
 
-「尽管请便，」校长说，「我就不奉陪了，不过劳里没准儿愿意同去。」
+“尽管请便，”校长说，“我就不奉陪了，不过劳里没准儿愿意同去。”
 
-「不，谢谢。我想我还是留下。对，我还是留下。」
+“不，谢谢。我想我还是留下。对，我还是留下。”
 
 威尔斯先生步履轻快地出了房门。门一关上，劳里先生便不安地咳了一声。
 
@@ -4754,17 +4754,17 @@ The Headmaster laughed.
 “Yours! I don’t understand. How were they yours?”
 
 ===Chinese===
-「再来一支雪茄吗，劳里？」
+“再来一支雪茄吗，劳里？”
 
-「我——呃——不用了，谢谢。我想请教您一个问题。方才威尔斯先生念的那些诗行，您真正的看法如何？」
+“我——呃——不用了，谢谢。我想请教您一个问题。方才威尔斯先生念的那些诗行，您真正的看法如何？”
 
 校长笑了。
 
-「我看威尔斯待它们有失公允。依我之见，它们显出相当的潜力。当然是就一个高五班（Upper Fifth）的学生而言，你明白的。是啊，总体上确实显出可造之才。」
+“我看威尔斯待它们有失公允。依我之见，它们显出相当的潜力。当然是就一个上五年级（Upper Fifth）的学生而言，你明白的。是啊，总体上确实显出可造之才。”
 
-「那是我写的，」劳里先生说。
+“那是我写的，”劳里先生说。
 
-「你写的！我不明白了。怎么会是你写的？」
+“你写的！我不明白了。怎么会是你写的？”
 
 ===Original===
 “I wrote them. Every word of them.”
@@ -4780,17 +4780,17 @@ The Headmaster laughed.
 “Hardly,” said the Head. “Are you certain of this?”
 
 ===Chinese===
-「是我写的。每个字都是我写的。」
+“是我写的。每个字都是我写的。”
 
-「你写的！可是，亲爱的劳里——」
+“你写的！可是，亲爱的劳里——”
 
-「你不吃惊才怪呢。连我自己都惊呆了，简直是惊呆了。那孩子——我连他名字都记不得——究竟是怎么弄到手的，我毫无头绪。但他确实弄到了手，这一点确凿无疑。那首诗一字不差——真的，一字不差——与我当年在剑桥写的一首完全相同。」
+“你不吃惊才怪呢。连我自己都惊呆了，简直是惊呆了。那孩子——我连他名字都记不得——究竟是怎么弄到手的，我毫无头绪。但他确实弄到了手，这一点确凿无疑。那首诗一字不差——真的，一字不差——与我当年在剑桥写的一首完全相同。”
 
-「竟有这种事！」
+“竟有这种事！”
 
-「是啊。这总不会是巧合。」
+“是啊。这总不会是巧合。”
 
-「恐怕不是，」校长说，「你对此有把握吗？」
+“恐怕不是，”校长说，“你对此有把握吗？”
 
 ===Original===
 “Perfectly certain. I am not eager to claim the authorship, I can assure you, especially after Mr. Wells’s very outspoken criticisms, but there is nothing else to be done. The poem appeared more than a dozen years ago, in a small book called *The Dark Horse*.”
@@ -4800,11 +4800,11 @@ The Headmaster laughed.
 “No,” said Mr. Lawrie sharply. “No. Certainly not. They were serious poems, tragical most of them. I had them collected, and published them at my own expense. Very much at my own expense. I used a pseudonym, I am thankful to say. As far as I could ascertain, the total sale amounted to eight copies. I have never felt the very slightest inclination to repeat the performance. But how this boy managed to see the book is more than I can explain. He can hardly have bought it. The price was half-a-guinea. And there is certainly no copy in the School library. The thing is a mystery.”
 
 ===Chinese===
-「十拿九稳。老实说，我并不急于认领这份著作权，尤其是在威尔斯先生那番直言不讳的批评之后，可事已至此，别无他法。那首诗十多年前发表过，收在一本叫《黑马》（The Dark Horse）的小书里。」
+“十拿九稳。老实说，我并不急于认领这份著作权，尤其是在威尔斯先生那番直言不讳的批评之后，可事已至此，别无他法。那首诗十多年前发表过，收在一本叫《黑马》（The Dark Horse）的小书里。”
 
-「啊！我猜是怀特·梅尔维尔（Whyte Melville）那一派的东西？」
+“啊！我猜是怀特·梅尔维尔（Whyte Melville）那一派的东西？”
 
-「不，」劳里先生厉声道，「不是。绝对不是。那些是严肃的诗作，多数还是悲剧性的。我把它们结成集子，自费出版了。自费得非常彻底。所幸我用了笔名。据我所能查证的，总共卖出八本。打那以后，我再没起过丝毫重操旧业的念头。可这孩子究竟从哪儿见到这本书的，我就无从解释了。他总不见得是自己买的吧，定价可是半几尼。学校图书馆里也肯定没有藏本。这件事是个谜。」
+“不，”劳里先生厉声道，“不是。绝对不是。那些是严肃的诗作，多数还是悲剧性的。我把它们结成集子，自费出版了。自费得非常彻底。所幸我用了笔名。据我所能查证的，总共卖出八本。打那以后，我再没起过丝毫重操旧业的念头。可这孩子究竟从哪儿见到这本书的，我就无从解释了。他总不见得是自己买的吧，定价可是半几尼。学校图书馆里也肯定没有藏本。这件事是个谜。”
 
 ===Original===
 “A mystery that must be solved,” said the Headmaster. “The fact remains that he did see the book, and it is very serious. Wholesale plagiarism of this description should be kept for the School magazine. It should not be allowed to spread to poetry prizes. I must see Lorimer about this tomorrow. Perhaps he can throw some light upon the matter.”
@@ -4818,15 +4818,15 @@ There are many ways of inviting a person to seat himself. The genial “take a p
 “Why have I sent for you, Lorimer?”
 
 ===Chinese===
-「一个必须解开的谜，」校长说，「事实摆在那儿：他的确见过这本书，这就非常严重了。这等整篇的抄袭，本该留给校刊去用，可不能任其蔓延到诗歌奖上来。明天我得找洛里默谈谈。兴许他能对这事给出些解释。」
+“一个必须解开的谜，”校长说，“事实摆在那儿：他的确见过这本书，这就非常严重了。这等整篇的抄袭，本该留给校刊去用，可不能任其蔓延到诗歌奖上来。明天我得找洛里默谈谈。兴许他能对这事给出些解释。”
 
-第二天上午课进行到一半，学校的门房走进高五班教室，通知正埋头把普劳图斯（Plautus）口语风格的妙处往高五班脑袋里灌的西姆斯（Sims）先生，说校长要见洛里默。洛里默的良心干净得异乎寻常，打死他也想不出自己为何被召。就记忆所及，校方没有任何途径能抓到他的把柄。他若惯于在越界区的僻静田野和废弃谷仓里抽烟，兴许还会心里发毛。但他纵有千百种毛病，这一条却不在其列。也不可能是越界的事，因为这个学期他忙于板球，根本无暇越界。他走进校长室，浑身散发着问心无愧的光彩。可他人刚进门，校长只用了简简单单三个词，就把他全身上下每一丝挺括抽了个干净。
+第二天上午课进行到一半，学校的门房走进上五年级教室，通知正埋头把普劳图斯（Plautus）口语风格的妙处往上五年级脑袋里灌的西姆斯先生（Mr. Sims），说校长要见洛里默。洛里默的良心干净得异乎寻常，打死他也想不出自己为何被召。就记忆所及，校方没有任何途径能抓到他的把柄。他若惯于在越界区的僻静田野和废弃谷仓里抽烟，兴许还会心里发毛。但他纵有千百种毛病，这一条却不在其列。也不可能是越界的事，因为这个学期他忙于板球，根本无暇越界。他走进校长室，浑身散发着问心无愧的光彩。可他人刚进门，校长只用了简简单单三个词，就把他全身上下每一丝挺括抽了个干净。
 
-「坐下，洛里默。」他说。
+“坐下，洛里默。”他说。
 
-请人落座的方式有很多种。平辈之间亲热的一声「随便坐」令人心安；戏院后排观众怒气冲冲地朝你嚷「前排的坐下」（你站起来想看清舞台时），就不那么愉快了；而最糟的，莫过于被惹恼的校长冷冰冰的一声「坐下」。这话到了他嘴里，便平添出种种不祥的新意味，仿佛指控你犯下了说不出口的罪行，又警告你接下来无论说什么，都将成为呈堂证供。
+请人落座的方式有很多种。平辈之间亲热的一声“随便坐”令人心安；戏院后排观众怒气冲冲地朝你嚷“前排的坐下”（你站起来想看清舞台时），就不那么愉快了；而最糟的，莫过于被惹恼的校长冷冰冰的一声“坐下”。这话到了他嘴里，便平添出种种不祥的新意味，仿佛指控你犯下了说不出口的罪行，又警告你接下来无论说什么，都将成为呈堂证供。
 
-「我为什么叫你来，洛里默？」
+“我为什么叫你来，洛里默？”
 
 ===Original===
 A nasty question that, and a very favourite one of the Rev. Mr. Beckett, Headmaster of Beckford. In nine cases out of ten, the person addressed, paralysed with nervousness, would give himself away upon the instant, and confess everything. Lorimer, however, was saved by the fact that he had nothing to confess. He stifled an inclination to reply “because the woodpecker would peck her,” or words to that effect, and maintained a pallid silence.
@@ -4840,11 +4840,11 @@ The Headmaster, for his part, was also surprised. He had worked for dismay, cons
 Fortunately at this point half-past twelve struck, and the bell rang for the end of morning school. The situation was saved, and the tension relaxed.
 
 ===Chinese===
-这问题够刁钻的，而且深得贝克福德学院（Beckford）校长贝克特牧师（the Rev. Mr. Beckett）的偏爱。十回里有九回，被问的人会紧张得瘫软，当场不打自招，把一切和盘托出。洛里默却因实在无可招供而得救。他强压住想答一句「因为啄木鸟要啄她呀」之类蠢话的冲动，脸色发白地保持着沉默。
+这问题够刁钻的，而且深得贝克福德学院（Beckford）校长贝克特牧师（the Rev. Mr. Beckett）的偏爱。十回里有九回，被问的人会紧张得瘫软，当场不打自招，把一切和盘托出。洛里默却因实在无可招供而得救。他强压住想答一句“因为啄木鸟要啄她呀”之类蠢话的冲动，脸色发白地保持着沉默。
 
-「你听说过一本叫《黑马》的书吗，洛里默？」
+“你听说过一本叫《黑马》的书吗，洛里默？”
 
-洛里默开始觉得这场谈话深不可测。对方开场还是那套「法官宣判、戴上黑色小帽」的架势，忽然却轻飘飘地聊起赛马小说来了。他开始怀疑校长的神智是否正常。就算校长接着坚称自己是秘鲁皇帝、全靠电力开动，他的迷惑也不会再加深多少。
+洛里默开始觉得这场谈话深不可测。对方开场还是那套“法官宣判、戴上黑色小帽”的架势，忽然却轻飘飘地聊起赛马小说来了。他开始怀疑校长的神智是否正常。就算校长接着坚称自己是秘鲁皇帝、全靠电力开动，他的迷惑也不会再加深多少。
 
 校长这边也颇感意外。他预期的是惊慌、心虚、招供之类，等来的却是一片茫然的错愕。他心里也犯起了嘀咕：莫非劳里先生记错了？不太可能，但并非全无可能。倘若如此，这场问话最好戛然而止，等他先查证一番再说。局面就此僵住。
 
@@ -4862,15 +4862,15 @@ He swept out of the room, and Lorimer raced over to the House to inform Pringle 
 “Well, it sounded like it from the title.”
 
 ===Chinese===
-「你可以走了，洛里默，」校长说，「回头我再叫你。」
+“你可以走了，洛里默，”校长说，“回头我再叫你。”
 
 他大步流星地出了房间。洛里默则一路飞奔回宿舍，向普林格尔（Pringle）报告：校长突然疯了，照理该给他套上拘束衣。
 
-「你从没见过这样的人，」他说，「普劳图斯的课上到一半把我拎出教室，把我往椅子上一摁，然后问我读过没读过什么古怪的赛马小说。」
+“你从没见过这样的人，”他说，“普劳图斯的课上到一半把我拎出教室，把我往椅子上一摁，然后问我读过没读过什么古怪的赛马小说。”
 
-「赛马小说！我的老兄！」
+“赛马小说！我的老兄！”
 
-「唔，听那书名像是那么回事。」
+“唔，听那书名像是那么回事。”
 
 ===Original===
 “The title. Oh!”
@@ -4886,15 +4886,15 @@ Pringle had leaped to his feet as if he had suddenly discovered that he was sitt
 Pringle sat down again, relieved.
 
 ===Chinese===
-「书名。哦！」
+“书名。哦！”
 
-「怎么啦？」
+“怎么啦？”
 
 普林格尔霍地跳了起来，仿佛猛然发现自己坐在了烧红的烙铁上。他平日那种高人一等的从容荡然无存，兴奋得上气不接下气。一个念头猝然击中他，力道赛过子弹。
 
-「他问你读没读过的那本书，书名是什么？」他语无伦次地质问道。
+“他问你读没读过的那本书，书名是什么？”他语无伦次地质问道。
 
-「《德比赢家》（The Derby Winner）。」
+“《德比赢家》（The Derby Winner）。”
 
 普林格尔重新坐下，松了口气。
 
@@ -4910,15 +4910,15 @@ Pringle sat down again, relieved.
 “The poem, of course, the prize poem. I forgot, I never told you. I hadn’t time to write anything of my own, so I cribbed it straight out of a book called *The Dark Horse*. Now do you see?”
 
 ===Chinese===
-「哦。你确定？」
+“哦。你确定？”
 
-「不，当然不是那本。我不过逗逗你。真名是《黑马》。喂，这又是怎么了？你也犯病了？」
+“不，当然不是那本。我不过逗逗你。真名是《黑马》。喂，这又是怎么了？你也犯病了？”
 
-「怎么了？我告诉你。咱们完了。彻底栽了。就是这么回事。」
+“怎么了？我告诉你。咱们完了。彻底栽了。就是这么回事。”
 
-「见鬼，哥们儿，也给人一个开口的机会行不行。你倒是解释啊，别坐在那儿净说这些。咱们怎么就完了？咱们到底干了什么？」
+“见鬼，哥们儿，也给人一个开口的机会行不行。你倒是解释啊，别坐在那儿净说这些。咱们怎么就完了？咱们到底干了什么？”
 
-「当然是那首诗，参赛的那首诗。我忘了，一直没跟你说。我来不及自己写，就径直从一本叫《黑马》的书里抄了一首。现在明白了吧？」
+“当然是那首诗，参赛的那首诗。我忘了，一直没跟你说。我来不及自己写，就径直从一本叫《黑马》的书里抄了一首。现在明白了吧？”
 
 ===Original===
 Lorimer saw. He grasped the whole unpainted beauty of the situation in a flash, and for some moments it rendered him totally unfit for intellectual conversation. When he did speak his observation was brief, but it teemed with condensed meaning. It was the conversational parallel to the ox in the teacup.
@@ -4934,17 +4934,17 @@ Lorimer saw. He grasped the whole unpainted beauty of the situation in a flash, 
 It relieved Lorimer to hear Pringle talk about “us.” It meant that he was not to be left to bear the assault alone. Which, considering that the whole trouble was, strictly speaking, Pringle’s fault, was only just.
 
 ===Chinese===
-洛里默明白了。他一瞬间就看透了这局面赤裸裸的全部妙处，有好一阵子完全丧失了进行高级对话的能力。等到终于开口，他的评语极短，内涵却浓缩得满溢出来，堪称「茶杯里的公牛」的对话版。
+洛里默明白了。他一瞬间就看透了这局面赤裸裸的全部妙处，有好一阵子完全丧失了进行高级对话的能力。等到终于开口，他的评语极短，内涵却浓缩得满溢出来，堪称“茶杯里的公牛”的对话版。
 
-「我的老天！」他说。
+“我的老天！”他说。
 
-「这事要闹起来了，」普林格尔说。
+“这事要闹起来了，”普林格尔说。
 
-「今天下午他叫我去的时候，我该说什么？他说了要叫我的。」
+“今天下午他叫我去的时候，我该说什么？他说了要叫我的。”
 
-「全盘托出吧。捂是捂不住的。你要是老实交代，他兴许会从轻发落。」
+“全盘托出吧。捂是捂不住的。你要是老实交代，他兴许会从轻发落。”
 
-听到普林格尔口口声声说「咱们」，洛里默松了口气。这意味着不至于让他独自挨那一顿雷霆。严格说来，整件祸事本是普林格尔捅出来的，如此分担才算公道。
+听到普林格尔口口声声说“咱们”，洛里默松了口气。这意味着不至于让他独自挨那一顿雷霆。严格说来，整件祸事本是普林格尔捅出来的，如此分担才算公道。
 
 ===Original===
 “But how am I to explain? I can’t reel off a long yarn all about how you did it all, and so on. It would be too low.”
@@ -4956,11 +4956,11 @@ It relieved Lorimer to hear Pringle talk about “us.” It meant that he was no
 But as it happened, this crafty scheme was not found necessary. The blow did not fall till after lockup.
 
 ===Chinese===
-「可我怎么解释？我总不能滔滔不绝地讲一大篇你是如何一手操办之类的话。那也太下作了。」
+“可我怎么解释？我总不能滔滔不绝地讲一大篇你是如何一手操办之类的话。那也太下作了。”
 
-「我知道，」普林格尔说，「我有主意了。听着，你去老头子房间的路上要经过低年级班（the Remove）的门口。等你经过时，掉几个钱在地上。我坐在门边，保准听得见。然后我就请假出去，咱们一块儿上去。」
+“我知道，”普林格尔说，“我有主意了。听着，你去老头子房间的路上要经过移级班（the Remove）的门口。等你经过时，掉几个钱在地上。我坐在门边，保准听得见。然后我就请假出去，咱们一块儿上去。”
 
-「好样的，普林格尔，你是个天才。多谢，多谢。」
+“好样的，普林格尔，你是个天才。多谢，多谢。”
 
 然而事有凑巧，这条锦囊妙计并未派上用场。那一击直到锁门熄灯之后才落下来。
 
@@ -4976,11 +4976,11 @@ At first, when he saw two where he had only sent for one, the Headmaster did not
 His astonishment melted before Pringle’s explanation, which was brief and clear, and gave way to righteous wrath. In well-chosen terms he harangued the two criminals. Finally he perorated.
 
 ===Chinese===
-洛里默住的是校长直辖的学校宿舍，找他问话可以不必兴师动众，免去「上课期间被传唤」必然招来的动静与围观。他刚开始做晚自习功课，管家便来传话，说校长在宿舍里他那一侧等他。
+洛里默住的是校长直辖的学校宿舍，找他问话可以不必兴师动众，免去“上课期间被传唤”必然招来的动静与围观。他刚开始做晚自习功课，管家便来传话，说校长在宿舍里他那一侧等他。
 
-「先生要见的只有洛里默先生一位，」管家说。这时普林格尔已起身，要陪他的同案犯一道前往。
+“先生要见的只有洛里默先生一位，”管家说。这时普林格尔已起身，要陪他的同案犯一道前往。
 
-「没关系，」普林格尔说，「校长见了我向来高兴。我有长期邀请。他会明白的。」
+“没关系，”普林格尔说，“校长见了我向来高兴。我有长期邀请。他会明白的。”
 
 起初，看到来了两个而自己只传了一个，校长非但不明白，还把这一点说了出来。他本已备好火力，要把洛里默打个落花流水，因为他此时已经认定：上次问话中，这家伙听到《黑马》二字时装出的茫然错愕，用诗人的话说，纯属一层薄薄的饰面，一种欺瞒的诡计。自上午起他又见过劳里先生一面，并亲眼比对了那两首诗——印的与手写的；应校长的特别请求，作者已从寓所壁橱的最深处翻出一册珍贵著作《黑马》。
 
@@ -4994,7 +4994,7 @@ Extra lesson meant that instead of taking a half-holiday on Saturday like an ord
 But in effect it was serious indeed. It meant that neither Pringle nor Lorimer would be able to play in the final House match against Leicester’s, which was fixed to begin on the next Saturday at two o’clock. Among the rules governing the House matches was one to the effect that no House might start a match with less than eleven men, nor might the Eleven be changed during the progress of the match—a rule framed by the Headmaster, not wholly without an eye to emergencies like the present.
 
 ===Chinese===
-「只有一点对你们有利：你们没有试图隐瞒。」（听到这里，普林格尔悄悄捅了捅洛里默。）「另外我愿意相信，正如你们所说，你们并非当真想用不正当手段夺奖。但这样的过错我不能视而不见。它是严重的，极其严重。本学期剩下的每个星期六，你们两个都去留校补习。」
+“只有一点对你们有利：你们没有试图隐瞒。”（听到这里，普林格尔悄悄捅了捅洛里默。）“另外我愿意相信，正如你们所说，你们并非当真想用不正当手段夺奖。但这样的过错我不能视而不见。它是严重的，极其严重。本学期剩下的每个星期六，你们两个都去留校补习。”
 
 留校补习的意思是：星期六不再像奉公守法的良民那样休半天假，而是把这天当成正式上课日，在校长眼皮底下从两点做到四点。通盘考虑，这惩罚算不得格外严厉，因为离学期结束只剩两个星期六，且判决并未提及星期三的半天假。
 
@@ -5010,13 +5010,13 @@ Lorimer said the point had not escaped his notice.
 “Wouldn’t care if he did. Still, it’s a sickening nuisance. Leicester’s are a cert now.”
 
 ===Chinese===
-「谢天谢地，一队的赛事没有别的了。」普林格尔说，「不过，天哪，眼下这已经够糟的了。我想你也想到了，这一下咱们俩都上不了决赛了？」
+“谢天谢地，一队的赛事没有别的了。”普林格尔说，“不过，天哪，眼下这已经够糟的了。我想你也想到了，这一下咱们俩都上不了决赛了？”
 
 洛里默表示，这一层他并非没有注意到。
 
-「我真希望，」他语带朴素的悲怆，「塞尔泽普尔王公（the Rajah of Seltzerpore）这会儿就在眼前，我非掐死他不可。也不知老头子想到没有，这一下他自家宿舍的奖杯也黄了？」
+“我真希望，”他语带朴素的悲怆，“塞尔泽普尔王公（the Rajah of Seltzerpore）这会儿就在眼前，我非掐死他不可。也不知老头子想到没有，这一下他自家宿舍的奖杯也黄了？”
 
-「他想没想到我才不管呢。可这事实在恶心透了。莱斯特宿舍这下稳赢了。」
+“他想没想到我才不管呢。可这事实在恶心透了。莱斯特宿舍这下稳赢了。”
 
 ===Original===
 “Absolute cert,” said Lorimer; “Baynes can’t do all the bowling, especially on a hard wicket, and there’s nobody else. As for our batting and fielding—”
@@ -5026,9 +5026,9 @@ Lorimer said the point had not escaped his notice.
 On the following Saturday, Leicester’s ran up a total in their first innings which put the issue out of doubt, and finished off the game on the Monday by beating the School House by six wickets.
 
 ===Chinese===
-「稳得不能再稳，」洛里默说，「贝恩斯（Baynes）一个人包揽不了全部投球，尤其在这种硬质球道上，别人又都拿不出手。至于咱们的击球和守场——」
+“稳得不能再稳，”洛里默说，“贝恩斯（Baynes）一个人包揽不了全部投球，尤其在这种硬质球道上，别人又都拿不出手。至于咱们的击球和守场——”
 
-「别说了，」普林格尔阴郁地说，「太惨了。」
+“别说了，”普林格尔阴郁地说，“太惨了。”
 
 到了下个星期六，莱斯特宿舍在第一局便砍下高分，胜负再无悬念；星期一，他们以六个三柱门的优势击败学校宿舍，了结了这场比赛。
 
@@ -5047,7 +5047,7 @@ And to round off the whole thing, when he entered his study he found a letter on
 
 这是冬季学期的第一天。
 
-“主教”坐特快列车返校的路上，不由得感到：归根结底，作为一种制度的人生还是有其可取之处的。学期最后几个礼拜，事态稳步向好。他这个舍长当得毫无瑕疵。莱斯特舍的内务顺滑如油。而且还有板球杯的荣光要传承。没有什么比在球场上痛击各路来敌更能凝聚一间宿舍的了——尤其是以弱胜强，莱斯特舍正是这么干的。然后，蒙克和丹弗斯走了。这给一个漂亮学期的业绩画上了圆满句点。“乌合之众”在这块地界上再成不了气候。沃特福德还留下，却是一个收敛了的、和蔼可亲的沃特福德，对法律与秩序怀有可观的敬意。是的，就宿舍而论，盖斯林毫无忧惧。至于全校层面，事情迟早会拨云见日。学校的记性短得很。何况眼下“主教”身为十五人队的二号人物，有的是在大众眼前洗刷自己的机会。冬季学期里，板球会被忘掉。足球才是唯一算数的运动。
+“主教”坐特快列车返校的路上，不由得感到：归根结底，作为一种制度的人生还是有其可取之处的。学期最后几个礼拜，事态稳步向好。他这个舍长当得毫无瑕疵。莱斯特宿舍的内务顺滑如油。而且还有板球杯的荣光要传承。没有什么比在球场上痛击各路来敌更能凝聚一间宿舍的了——尤其是以弱胜强，莱斯特宿舍正是这么干的。然后，蒙克和丹弗斯走了。这给一个漂亮学期的业绩画上了圆满句点。“乌合之众”在这块地界上再成不了气候。沃特福德还留下，却是一个收敛了的、和蔼可亲的沃特福德，对法律与秩序怀有可观的敬意。是的，就宿舍而论，盖斯林毫无忧惧。至于全校层面，事情迟早会拨云见日。学校的记性短得很。何况眼下“主教”身为十五人队的二号人物，有的是在大众眼前洗刷自己的机会。冬季学期里，板球会被忘掉。足球才是唯一算数的运动。
 
 而给这一切锦上添花的是：他一进书房，就在桌上发现一封信。信是法尼写来的，披露了两桩耐人寻味的奇事。其一，他走了，贝克福德从此与他缘尽。其二——这更加了不得——他居然有良心。
 
@@ -5068,7 +5068,7 @@ Gethryn was distinctly surprised. That all this time remorse like a worm i’ th
 
 信中提到的那笔钱，是一张支票，由老法尼（Farnie senior）签字。
 
-盖斯林着实吃了一惊。这些日子以来，竟有一只懊悔的蛆虫藏于花苞，日日啃食着他舅舅那张粉面——他从未起过此等疑心。M.C.C.比赛之后，他这位亲戚的做派确实收敛了不少，不过他把这归因于自然原因，而非良心这种反自然原因。至于那四镑，他早记成坏账了。失而复得，如同天上突然掉下一注意外之财。他开始觉得法尼骨子里终究还是有几分可取之处的，尽管他不得不承认：不借助显微镜的话，肉眼没能瞧出来，也是情有可原的。
+盖斯林着实吃了一惊。这些日子以来，竟有一只懊悔的蛆虫藏于花苞，日日啃食着他叔叔那张粉面——他从未起过此等疑心。M.C.C.比赛之后，他这位亲戚的做派确实收敛了不少，不过他把这归因于自然原因，而非良心这种反自然原因。至于那四镑，他早记成坏账了。失而复得，如同天上突然掉下一注意外之财。他开始觉得法尼骨子里终究还是有几分可取之处的，尽管他不得不承认：不借助显微镜的话，肉眼没能瞧出来，也是情有可原的。
 
 
 
@@ -5198,7 +5198,7 @@ Marriott pointed significantly at Wilson, whose back was turned.
 
 “不，说正经的，主教，”马里奥特说，“这事你得严肃对待。你得让其他弟兄知道真相。”
 
-“怎么让？贴到布告栏上吗？兹证明，贝克福德莱斯特舍之艾伦·盖斯林（Allan Gethryn）先生，清白无瑕，光荣离任。你这蠢货，我怎么让他们知道？我都能想象自己来那套少年英雄戏码了。朋友们，你们冤枉了我，冤枉得苦大仇深。可我原谅你们。我忍受了你们残酷的鄙夷。我扛住了。我硬起心肠扛住了。如今我大度地原谅你们，一个不落。来拥抱吧。这成何体统。这么多你总该明白。别犯蠢。吐司好了没有，威尔逊？”
+“怎么让？贴到布告栏上吗？兹证明，贝克福德莱斯特宿舍之艾伦·盖斯林（Allan Gethryn）先生，清白无瑕，光荣离任。你这蠢货，我怎么让他们知道？我都能想象自己来那套少年英雄戏码了。朋友们，你们冤枉了我，冤枉得苦大仇深。可我原谅你们。我忍受了你们残酷的鄙夷。我扛住了。我硬起心肠扛住了。如今我大度地原谅你们，一个不落。来拥抱吧。这成何体统。这么多你总该明白。别犯蠢。吐司好了没有，威尔逊？”
 
 
 
@@ -5455,7 +5455,7 @@ After two false starts, Wilson at last managed to get the thread of his story. H
 
 “行啊，说吧。”
 
-威尔逊两次张嘴都没接上茬，第三回总算把话头理顺了。马里奥特关于足球的那番议论他没有提，只把法尼（Farnie）骑车出游的事情原原本本讲了一遍——就是开学第二天晚上他从盖斯林嘴里听来的那个版本。
+威尔逊两次张嘴都没接上茬，第三回总算把话头理顺了。马里奥特关于足球的那番议论他没有提，只把法尼和那趟骑车追人的事情原原本本讲了一遍——就是开学第二天晚上他从盖斯林嘴里听来的那个版本。
 
 
 
@@ -5497,7 +5497,7 @@ There was a long silence. Wilson sat nervously on the edge of his chair, and Nor
 
 ===Chinese===
 
-“哦，呃，盖斯林啊，你知道的，”威尔回答，心里有点发慌。他原本朦朦胧胧地以为，诺里斯会立刻冲出房门，一路飞奔赶到莱斯特宿舍（Leicester's），痛悔交加地扑进“主教（the Bishop）”怀里。可眼前这位未免也太不当回事了。
+“哦，呃，盖斯林啊，你知道的，”威尔逊回答，心里有点发慌。他原本朦朦胧胧地以为，诺里斯会立刻冲出房门，一路飞奔赶到莱斯特宿舍（Leicester's），痛悔交加地扑进“主教”怀里。可眼前这位未免也太不当回事了。
 
 “不，”诺里斯说，“什么也别告诉他。只要我想找他谈，往后有的是机会。又不是从此见不着面了。你最好现在赶紧走，铃马上要响了。晚安。”
 

@@ -402,7 +402,7 @@ Riya nuzzled her foundling. She looked about her at the War Orphans’ Relocatio
 
 ## Blood on My Jets / 我喷流上的血
 
-### I
+### I / 一
 
 ===Original===
 Rocket Row is the Joy Street of three planets. It’s got neon lights, crummy dives, cheap hotels, and women to match. Every man who’s ever rode a ship into space knows about Rocket Row. It runs along the far side of Flushing Spaceport, down toward the Sound.
@@ -410,11 +410,10 @@ Rocket Row is the Joy Street of three planets. It’s got neon lights, crummy di
 The New Shanghai was full of dockworkers and crewmen on liberty. It was noisy. I sat on a bar stool and watched the fog trying to infiltrate the open door. It didn’t have a chance against the tobacco smoke that rolled out to meet it. Outside, the streets and alleys would be choked with wet, creeping darkness, full of quiet footsteps, and the cops would find empty-pocketed corpses behind the ashcans in the morning.
 
 ===Chinese===
+
 火箭街（Rocket Row）是三颗行星共有的欢乐街。霓虹灯、破烂的下等酒馆、廉价旅店，还有与之相配的女人。凡是驾船进过太空的男人，没有不知道火箭街的。它沿着法拉盛太空港（Flushing Spaceport）远端一侧延伸，一直通到海峡（the Sound）边。
 
 「新上海」（the New Shanghai）里挤满了码头工人和上岸休假的船员，人声嘈杂。我坐在吧台凳上，看着雾气试图从敞开的门口渗进来。它根本不是对手——滚滚涌出的烟草烟雾迎面就把它顶了回去。门外，街道和小巷想必正被湿漉漉、悄悄蔓延的黑暗堵死，满是轻手轻脚的脚步声；到了早晨，警察准会在垃圾桶后面发现被掏空了口袋的尸体。
-
----
 
 ===Original===
 But none of that was any of my business. I was sick and tired of fog﻿—the real kind, the kind they grow on Venus﻿—and I was sick of the thought of blood. I’d seen too much of it, soaking into the hot mud, and some of it spilled by my guns. I wanted to forget the night, and fog that gave cover to every kind of dirty deal a man could imagine. I wanted to pull the corners of my world together until all that was left was the drink, the bar stool, and me. But it wasn’t going to work out that way, because I was in the New Shanghai on business.
@@ -448,6 +447,7 @@ Sending regular law enforcement officers or Marines after each one of these boys
 It was a lot more economical to fight one big decisive battle than to endure a series of inconclusive skirmishes. There were a lot of us boys out in space, most of us just drifting from one port to the next, picking up a living by our wits, and by our skill with a gun, some of us. Earth government had quietly picked out the ones they considered trustworthy, sworn us in, and turned us loose with a few standing orders and a lot of dependence on our discretion.
 
 ===Chinese===
+
 「也许吧，阿什，也许吧。」他笑着说。他摇匀酒，倒进我的杯子。「金星那趟活儿怎么样？」
 
 「办完了。」我说。
@@ -459,8 +459,6 @@ It was a lot more economical to fight one big decisive battle than to endure a s
 要对这些家伙一个个派出正规执法官员或海军陆战队，在物理上根本行不通。地球政府想出了一个更妙的主意。
 
 打一场决定性的大仗，比没完没了地忍受一连串不分胜负的小冲突合算得多。太空里有的是我们这种男人，大多数只是从一个港口漂到下一个港口，靠脑子混口饭吃，我们中间有些人，还靠一手好枪法。地球政府悄悄挑出他们认为信得过的人，让我们宣了誓，发几条行动守则就把我们放出去，其余全凭我们自行裁量。
-
----
 
 ===Original===
 Whenever something brewed between two of these minor warlords, we’d come flocking in and hire ourselves out to whichever side we felt had slightly more justice. Sometimes we wound up shooting at each other, but you couldn’t even be sure of that, since most of us didn’t know, beyond a guess or two, who the other D.O.’s were. Usually, though, we had enough brains to pick the right side, and we’d make sure that was the one that came out on top.
@@ -540,13 +538,12 @@ The voice was low, but crisp. It had whispers and murmurs in it, too, and I knew
 I turned my head and looked at her. Her dress, tight as paint from hem to bodice, was mysteriously loose in the sleeves. Ruffles at each shoulder hid bulges that Mother Nature never put there. They looked more like twin shoulder holsters. They were.
 
 ===Chinese===
+
 嗓音低沉，却干脆利落。里面还带着些耳语般的轻柔和呢喃，我知道这声音从前听过。
 
 「我是帕特·麦凯（Pat McKay）。」
 
 我转过头看她。她那条裙子从裙摆到胸衣紧得像刷上去的漆，两只袖子却蹊跷地宽松。两肩的褶边下鼓起一团团东西，那可不是老天爷赐给女人的。看着倒更像一对肩挂枪套。事实上正是。
-
----
 
 ===Original===
 And the last time I’d seen her, she was seventeen﻿—eighteen, maybe﻿—in a ball gown, her hair long then, curling around her shoulders.
@@ -636,6 +633,7 @@ But if it was too late, why did I remember it all now, with Thorsten up in the A
 Why was Pat here? What had she done through the years, while I fought my way from one end of the System to the other, and Harry took the easy way out during the war?
 
 ===Chinese===
+
 「现在来你真正盼着的那一段。」我说。我蹲下身，把她按翻在膝盖上，手掌落了下去。狠狠地。总共三下，每一下都用足了力气。
 
 「好了，」我松手让她起来，「也许你该放过那些家伙了——他们奋斗了一辈子，才挣到这个位置，能出去干他们唯一想干的事业，出一份力——T.S.N.。你掂量掂量，跟这唯一要紧的事业比，你真有半点分量吗？」
@@ -647,8 +645,6 @@ Why was Pat here? What had she done through the years, while I fought my way fro
 可既然都太迟了，为什么我现在偏偏全都想了起来——索斯滕在小行星带（the Asteroids）上，自立门户当了小国王；我坐在「新上海」里，头发间横着一道白色射线灼痕；学院在我们两人身后都已黯淡——还有帕特——
 
 帕特为什么会在这里？这些年，我从太阳系这头一路厮杀到那头，哈里在战争里挑了条省力的路——帕特又做了些什么？
-
----
 
 ===Original===
 “Hello, Pat,” I said. “I haven’t seen you in a long time.” Well, what else was I going to say?
@@ -814,6 +810,7 @@ I swore. I didn’t go for three men gunning one girl. I looked over the top of 
 “Maybe we’d better get out of here,” I said.
 
 ===Chinese===
+
 我左绕右晃地疾冲过街，翻滚着躲到台阶后面。
 
 「怎么回事？」我问。
@@ -823,8 +820,6 @@ I swore. I didn’t go for three men gunning one girl. I looked over the top of 
 我骂了一句。三个人拿枪围攻一个姑娘，这种事我看不惯。我从栏杆顶上望出去。已有一两个人开始从门洞里探头。
 
 「我们最好离开这儿。」我说。
-
----
 
 ===Original===
 We ran up the street to another alley. She re-holstered her guns on the way, revealing a lot of what the dress advertised.
@@ -903,7 +898,7 @@ And all the time, I was wondering about Pat, the job that Transolar was going to
 我小心地跟着她，从一个垃圾桶后面滑到下一个，不时放一枪压住警察。我总算出了巷子上了街，随即闪进一个门洞，一脚踹开门锁，两级一跨奔上屋顶，越过屋脊脱了身。
 
 而这一路，我心里一直在嘀咕帕特，嘀咕特兰索拉就要给我的那份活儿，还有——她怎么会知道它的。
-### II
+### II / 二
 
 ===Original===
 Mort Weidmann was the same Captain Weidmann who’d left an arm in the cockpit of a K class scoutbomber that he’d flown through a formation of Marties while he almost bled to death. He looked very military in his blue and silver uniform. It wasn’t a T.S.N. uniform, of course, but even a Transolar Express rig makes an old soldier feel better.
@@ -985,11 +980,10 @@ Weidmann didn’t show any expression to indicate disappointment or satisfaction
 “No﻿—there isn’t time, and it would be a dead giveaway.” For the first time, I saw something like satisfaction on Weidmann’s face. “And if she explodes﻿ ﻿… well, frankly, Holcomb, that’s your problem.”
 
 ===Chinese===
+
 「那要是她炸了呢？我不能先试飞一下？」
 
 「不能——没时间了，而且一试飞就全露馅了。」我头一回在魏德曼脸上看到近似满意的表情。「至于她要是炸了……嗯，坦率讲，霍尔科姆，那是你的问题。」
-
----
 
 ===Original===
 I spent the afternoon being briefed. One thing was off my mind﻿—if I had official orders to take this job, then the S.B.I. would be keeping a tab on me. It made a difference, knowing that no matter what kind of a mess I got into, somebody would at least know what had happened to me, and, most important, why.
@@ -1029,6 +1023,7 @@ That was how it began. There were endless minutes of silence, and then someone w
 A dot of light flickered from behind a high gutter, and rock chipped off a wall near my head. I ducked, kissed the sidewalk with my belly, slithered down a flight of steps to a basement alcove, rolled over, and slid behind the stone. On the way down, I fired back, and I heard a rasp of metal on stone. Not the momentary rake of a belt buckle or button, but a gun, dragging its muzzle against curbing while the man who’d fired it kicked his life away in the gutter. I heard it drop the last inch to the street.
 
 ===Chinese===
+
 身后街上，我来时的方向，靴底在混凝土上窸窣作响。我回身望去，那里漆黑一片。
 
 什么也看不见。我转回头继续走，听见枪套扣被解开的声音。我停下细听，只有寂静。我一迈步，就有人拨开了保险。
@@ -1038,8 +1033,6 @@ A dot of light flickered from behind a high gutter, and rock chipped off a wall 
 事情就是这样开的头。是无边无际的死寂，偶尔有人拖一下脚跟，或踢一下台阶。我的枪一次次磕在掌心上，而有一次，他们那头的人数从五个变成了四个。
 
 一点光从高处排水槽后面闪了一下，我脑袋旁的墙上崩掉一块石屑。我伏低，肚皮贴着人行道，顺一段台阶溜到地下室的壁龛前，一个翻滚，滑进石壁后面。下滑途中我回了一枪，听见金属刮擦石头的声音。不是皮带扣或纽扣擦过的一瞬间，而是一支枪，枪口蹭着路缘石拖行——开枪那人正在排水沟里蹬掉他最后一点命。我听见那支枪落下最后一寸，磕在街面上。
-
----
 
 ===Original===
 I knew they’d be flanking me pretty soon. I heard cloth whisper as two of them slipped off to each side. The fellow they’d left behind began firing from all angles, weaving back and forth to cover them. He put too much pattern in his weave, though, and that was his mistake. The pattern broke, and became random as the guns spun out of his hands before he could even realize there was a shot coming.
@@ -1073,7 +1066,7 @@ A gun bounced off my head, and I went under﻿—But not before I looked up and 
 
 一支枪磕在我头上，我便沉了下去——但在沉下去之前，我抬头看见了：那是帕特本人。
 
-### III
+### III / 三
 
 ===Original===
 I remember lying on my back for quite awhile before I wanted to open my eyes. I knew I wasn’t on the street. The air was warm, and heated, and I was on a bed, or something like it. My leg was giving me hell where it had been burned, but I could feel the pressure of a bandage. I couldn’t tell about my hand and face﻿—they felt as if something had been done about them, too, but I couldn’t find out for sure without looking or touching them, and I didn’t want to do that yet.
@@ -1147,6 +1140,7 @@ The gun was centered on me again in an instant, but the fire was gone out of her
 “Hold it, Ash!” she said. “You sound too mad to be lying, but you haven’t convinced me yet. Just stay put a minute. You want to know what’s going on? You should have a pretty fair idea by now,” she went on, still keeping the gun on me. “I’m after that power pile you’re supposed to fly out to Titan. Harry needs it.”
 
 ===Chinese===
+
 说话间我一直朝她逼近，火气越蹿越高，也越来越接近扑上去夺枪的临界点。
 
 她的决心开始瓦解。枪口渐渐垂了下去。我伸出手。
@@ -1154,8 +1148,6 @@ The gun was centered on me again in an instant, but the fire was gone out of her
 枪口转瞬间又对准我，但她眼里的火已经熄了。
 
 「别动，阿什！」她说。「你火气这么大，听起来不像撒谎，但你还没说服我。先在原地待一会儿。你想知道出了什么事？到现在你该有个八九不离十的判断了。」她继续说，枪仍对着我。「我盯的就是你那趟要送去泰坦的动力堆燃料。哈里需要它。」
-
----
 
 ===Original===
 I should have known, I suppose. Well, maybe she was still space-struck. Thorsten played rough, and he had some strange friends, but so far he hadn’t earned a full-scale visit from the T.S.N. It didn’t mean as much in this case, though. He would have been a tough nut to crack, sitting out there in the Asteroids with a good-sized fleet behind him. Still﻿—
@@ -1302,7 +1294,7 @@ My own eyes closed.
 我感觉到她的手贴上我的脸，把它扳过来。然后她吻住了我，双唇柔软而清新，泪湿的脸在我目光下，长长的睫毛垂覆在闭着的眼睛上。她的手臂在我背上移动，她的身子在我怀里轻得像一个梦。
 
 我闭上了自己的眼睛。
-### IV
+### IV / 四
 
 ===Original===
 Flight coveralls are designed to be airtight when fully zipped. Hoods with transparent faceplates and oxygen leads can be hermetically sealed to the collars, and every ship has emergency plug-ins for the oxygen tubes. In combat, all spacemen keep their hoods thrown back, like mackinaw hoods, so that if a hole is blown in the hull, they can slip the hoods on and plug into the emergency oxygen supply. Struggling into a full-dress spacesuit is too complicated a job to entrust to the few frantic minutes that spell the difference between life and death, and meanwhile, the coveralls are far more comfortable in flight.
@@ -1338,11 +1330,10 @@ It was a great little plan, all right. It would give S.B.I. the location of Thor
 “Sounds like it’ll work, all right,” she said. “I wish I was surer the S.B.I. didn’t have anything big on me. It’ll be a bad enough stink as it is.” She grinned. “But we’ll make out.”
 
 ===Chinese===
+
 这小计划确实妙。它能把索斯滕基地的位置交给 S.B.I.，堆芯燃料的交付也至多耽搁一个打捞回收的工夫。与此同时，太空里就此少了个哈里。
 
 「听着是行得通。」她说，「只是我希望更有把握 S.B.I. 手里没捏着我的大案底。照现在这样，已经够臭一壶的了。」她咧嘴一笑。「但我们应付得过去。」
-
----
 
 ===Original===
 Weidmann was out at the field, fuming over the fact that I was an hour and a half late.
@@ -1464,6 +1455,7 @@ Sure﻿—what else could it be? Earth was thick with two-bit sneaks and spies w
 Thorsten knew, that was a cinch. He knew so well, that he hadn’t even wanted to chance a fight out in space, where the drive might get shot up. He’d sent Pat out to decoy me into him.
 
 ===Chinese===
+
 他们还给了我一个漂亮的托词。「堆芯燃料！」这批货大到足以说明动用我和一艘专用船的理由，又没有大到让我应付不了小行星带各帮派的阻截——他们当然会为它而战，可比起知道真相后的拼死相搏，他们会卖力得少得多，也会泄气得快得多。
 
 唯一的问题是：他们知道。
@@ -1471,8 +1463,6 @@ Thorsten knew, that was a cinch. He knew so well, that he hadn’t even wanted t
 是啊——不然还能是什么？地球上到处都是不入流的告密者和间谍，谁出价就卖给谁。连地球政府都如此看重他们，炮制出这么大一场戏。其中必有一个，挖得比所有人以为的都深。
 
 索斯滕知道，这是板上钉钉的。他清楚得很，甚至不愿冒险在太空里打一仗——驱动装置可能被击伤。他派帕特出来，把我诱进他的手心。
-
----
 
 ===Original===
 I stood there, cursing, my big fists closed into sledges. Pat﻿—Pat, that beautiful, wonderful actress. Pat, who was death with a gun and arson for me with her lips.
@@ -1546,7 +1536,7 @@ And that one stopped me cold.
 
 *她到底是不是？*
 
-### V
+### V / 五
 
 ===Original===
 What was Pat doing, tied up with Thorsten? She was a high grade operator now, as far from the immature tease I’d known at the Academy as I could imagine. Where had she learned to handle a gun like that? Where had she gotten the experience that let her handle a job this size by herself?
@@ -1578,13 +1568,12 @@ I tried to think of a clever comeback, but I couldn’t. I just said, “Yes.”
 I did like it. And I hated it, at the same time.
 
 ===Chinese===
+
 她低头朝我咧嘴一笑。「喜欢吗？」她轻笑着问。绿眼睛里噼啪闪着光，笑声里藏着小恶魔。
 
 我想找句俏皮话回敬，没找出来。我只说：「喜欢。」
 
 我确实喜欢。同时我也恨。
-
----
 
 ===Original===
 The ship was fast, but space is big. I had a week to plan my next moves while we worked our way through the area between Earth and Mars’ orbit where the T.S.N. kept the raiders down.
@@ -1724,11 +1713,10 @@ She looked up at me. “Harry says there’s another planet out in hyperspace, s
 “He’s my husband.” She didn’t even hesitate.
 
 ===Chinese===
+
 「好，既然你把他看得这么金贵，那不妨告诉我，他现在是你什么人？」我问。
 
 「他是我丈夫。」她连迟疑都没有。
-
----
 
 ===Original===
 I started for her, before I could think of words for the doublecrossing.﻿ ﻿…
@@ -1802,11 +1790,10 @@ She kicked up her knee, and fire exploded in my groin. I fell forward, slamming 
 I didn’t have to. Her head had hit the deck, and she lay unconscious, blood seeping out through her hair.
 
 ===Chinese===
+
 她膝盖猛顶上来，一团火在我裆间炸开。我向前扑倒，把她砸在甲板上，把全部死沉的体重压上她的双肩。
 
 其实我用不着那样。她的头磕在甲板上，人事不省地躺着，血从发间渗出来。
-
----
 
 ===Original===
 She wouldn’t talk to me. She lay on her bunk, her chest rising and falling under the straps I’d buckled around her.
@@ -1839,7 +1826,7 @@ It was a lousy hope. I didn’t even understand her﻿—she was like something 
 我上到控制室，设定了去泰坦的航线。也许到了那边，我就能说服她。
 
 这是个渺茫得可怜的希望。我甚至不理解她——她像我从未见过的什么东西。她怎么会是现在这样？怎么，他妈的，*怎么会*？
-### VI
+### VI / 六
 
 ===Original===
 Titan lay ahead of me, pursuing its track around Saturn.
@@ -1853,6 +1840,7 @@ Part of me sat in the control room, plotting curves, charting fuel consumption f
 And part of me was down in the cabin with Pat, but if I’d let the two parts mix.﻿ ﻿…
 
 ===Chinese===
+
 泰坦在我前方，沿着它绕土星的轨道一路追赶。
 
 我的船朝它猛扑过去，燃料狂烧，我把加速度一路往上灌。我必须尽快赶到。我们与索斯滕的接头时间已经误了两天。他会想明白出了什么事——多半早就想明白了——而且会紧咬在我们后面。我必须赶在他打到之前着陆、装好引擎、载满补给，然后起飞钻进超空间。
@@ -1862,8 +1850,6 @@ And part of me was down in the cabin with Pat, but if I’d let the two parts mi
 我的一部分坐在控制室里画曲线，把燃料消耗数字标上图表，看着黑线一小时一小时地爬向那道红蜡笔画的斜线——到了那儿，就意味着我已竭尽所能。
 
 而我的另一部分在下面舱室里，陪着帕特。可这两部分要是混到一起，那……
-
----
 
 ===Original===
 No ship in the System had ever hit the speed I begged out of my ship’s heaving engines. No human being had ever traveled as fast before, tracing his track across the white stars in the blue fire of his jets.
@@ -2011,6 +1997,7 @@ I was straining to hear the words now, even with his set right next to mine, I k
 But he didn’t strangle. He didn’t choke in his helmet; there was still air in his tanks when he died.
 
 ===Chinese===
+
 「对不住，卢！」
 
 「没事。」他咕噜着气泡笑了一声。「我这台从不失误的 T.S.N. 小仪器告诉我，再过两分钟，我的呼吸原料就要用光了。我无所谓。祝你好运，阿什。」
@@ -2018,8 +2005,6 @@ But he didn’t strangle. He didn’t choke in his helmet; there was still air i
 「嗯。」
 
 可他没有窒息。他没有在头盔里憋死；他死的时候，罐里还剩着空气。
-
----
 
 ===Original===
 I went back to my ship and sat behind the control board, smoking a cigarette. I rubbed a hand across my tired eyes, and wondered what I was going to do next.
@@ -2103,6 +2088,7 @@ What I was saying didn’t match my voice. I was tired, and mad, and I couldn’
 “No﻿—I know you too well, Ash,” she said. “Not the way you’d give it to him.” She pushed herself up and stood in front of me. Her eyes kept getting wider and wider. “Ash! You’re crazy. If you think you can fight your way out of this﻿—” her voice broke. “You know you don’t have a chance. I’ve seen Harry’s fleet in action. This is one ship, Ash﻿—*one ship!*”
 
 ===Chinese===
+
 他们保持着距离。所有船的发射器都对准我，有几艘老式 T Class 舰架式发射架上，我看得见制导鱼雷正伏在扁平的上层甲板上待命。
 
 我回到帕特的舱室。她在铺位上坐直了，盯着我。火埋在她眼睛深处，脸却维持着平静。
@@ -2112,8 +2098,6 @@ What I was saying didn’t match my voice. I was tired, and mad, and I couldn’
 我说的话和我的声音对不上号。我又累又气，不敢看她。我能感觉到自己的下牙在上牙之间来回磨蹭。
 
 「不——我太了解你了，阿什。」她说，「你不会按他想要的方式给他。」她撑起身，站到我面前。她的眼睛越睁越大。「阿什！你疯了。你要是觉得你能杀出去——」她的声音裂了。「你知道你毫无机会。我见过哈里的舰队打起来是什么样。这是一艘船，阿什——*一艘船啊！*」
-
----
 
 ===Original===
 Her entire body was radiating urgency. She was standing stiff-legged, every muscle quivering, trying to get her words through the desperate red haze that was building up in front of my eyes. I couldn’t see her very clearly.
@@ -2235,6 +2219,7 @@ I fed flame into my portside jets, throwing the mike away from me as I grabbed t
 But I was pure metal-jacketed, fireborne death, howling silently toward the sleek cruiser that was Thorsten’s flagship, the best known and most feared silhouette in space.
 
 ===Chinese===
+
 我给左舷喷流喂进火焰，一把撇掉话筒，攥住操纵器。船身拱起一道弧线，唱起她的死亡之歌——支柱崩断，船板呻吟，变流机怒嚎，喷流引擎在灌进来的燃料里咳嗽、呛噎，却依然敞开喉咙，轰鸣如雷。
 
 「阿什！」那是帕特。
@@ -2242,8 +2227,6 @@ But I was pure metal-jacketed, fireborne death, howling silently toward the slee
 「霍尔科姆！」那是索斯滕。
 
 而我已是纯粹的金属披甲、烈火驮载的死亡，无声咆哮着，直扑索斯滕旗舰那艘线条流畅的巡洋舰——太空里最广为人知、最令人胆寒的一道侧影。
-
----
 
 ===Original===
 The gates of Hell opened in space. Every ship in the hemisphere ahead of me vomitted fire as the ones behind me and beside me lanced out of the way of the arrowing missiles.
@@ -2302,7 +2285,7 @@ I never knew what she hit me with, but the back of my skull seemed to explode in
 帕特说：「阿什——对不起。」她声音里带着哭腔。「可你不肯罢手，」她断断续续地说下去，「你永远不肯罢手，除非你和哈里都死了。而你们两个，我一个也承受不起失去。」
 
 我始终不知道她用的是什么砸的我，只觉得后脑壳像向里炸开，我从座椅滑落到甲板上。我开始朝她爬。她抽泣着，又砸了我一下。
-### VII
+### VII / 七
 
 ===Original===
 The fleet had scattered back to the hundreds of hidden berths among the farflung Asteroids. I came awake in a pressurized burrow dug out in the particular rock Thorsten had chosen for himself and his crew. I’d been dropped in a corner and searched down to my shorts. There wasn’t anything on me that I could use for a weapon.
@@ -2362,6 +2345,7 @@ Thorsten’s mess hall was another pocket in the Asteroid. It was connected to t
 As long as I had a functioning mind, I was going to use it. Automatically, a map of as much of the layout as I’d seen was filed away in my brain.
 
 ===Chinese===
+
 他笑了。「老同学的情分啊。」他说。嗓音降了八度。「放松点，霍尔科姆。你暂时还活着。来，弄点吃的。」
 
 他伸手拍了拍我的背。
@@ -2369,8 +2353,6 @@ As long as I had a functioning mind, I was going to use it. Automatically, a map
 索斯滕的食堂是这颗小行星里的又一个洞腔。它与我方才待的地洞之间由一条岩中隧道相连，走过去的路上，我得以飞快瞥见几条岔廊和别的洞腔——机修车间、军械库、给养囤积处和住舱。快拐进食堂时，我瞥见隧道尽头有一道气闸舱门。索斯滕的船必停在那里——要是我没猜错，我那艘也在。
 
 只要脑子还能转，我就得用它。我所看到的这部分布局，不知不觉已画成一张图，归档进了我的脑袋。
-
----
 
 ===Original===
 The mess hall must have been the largest single unit in the entire chain of burrows that honeycombed the Asteroid. It was lit by clamp-on units, like the rest of the place, but the lamps were spread a little farther apart, so it was darker. Even so, I could see that most of the space was filled with men sitting at the long mess tables.
@@ -2428,13 +2410,12 @@ Thorsten stopped next to the chair and laid his hand on its back. It was a signa
 A paradeground voice near the door wiped out every other sound in the hall.
 
 ===Chinese===
+
 索斯滕在椅子边停住，把手搭上椅背。那是个信号。
 
 「*立正！*」
 
 门边一个阅兵场般的嗓音，抹去了大厅里其余的一切声响。
-
----
 
 ===Original===
 There were close to six hundred men in the mess hall. All of them were suddenly on their feet, snapping to, the sound of boots on rock thundering through the burrow. The men faced each other across the long tables, staring straight ahead.
@@ -2490,6 +2471,7 @@ But he was laughing, the sound echoing through the burrow, none of the men payin
 “To Ash Holcomb﻿—hired gun and angel of death!” He was laughing at me, and at Pat. He knew, or guessed, and death was lightly hidden by his laughter.
 
 ===Chinese===
+
 我也喝了。是上好的勃艮第——入口冰凉干冽，咽下去一路暖到胃里。我轻轻放下杯子。索斯滕若指望我有所反应，那他失望了。
 
 可他笑了起来，笑声在洞腔里回荡，没有一个部下对此多看一眼。我望着帕特。
@@ -2497,8 +2479,6 @@ But he was laughing, the sound echoing through the burrow, none of the men payin
 「再干一杯！」索斯滕的杯子已重新斟满。
 
 「敬阿什·霍尔科姆——雇佣枪手，死亡天使！」他在嘲笑我，也在嘲笑帕特。他知道，或者猜到了；杀机薄薄地藏在他的笑声底下。
-
----
 
 ===Original===
 “*Don’t do it, Holcomb!*”
@@ -2586,6 +2566,7 @@ He grinned, “Only they made two mistakes. The first one was in thinking I stil
 He grinned. “Pat was in a Wasp unit attached to the base. I took her along.”
 
 ===Chinese===
+
 那我记得。他们夺得了一处立足点，建起前进基地，地球开始挨原子导弹的轰击。
 
 「一夜之间，凡是能自己走上船、或者能被人抬上船的，全被塞进 T.S.N. 东拼西凑出来的一支杂牌舰队。包括我。」
@@ -2593,8 +2574,6 @@ He grinned. “Pat was in a Wasp unit attached to the base. I took her along.”
 他咧嘴一笑。「只是他们犯了两个错。第一个，是以为我还欠地球什么债。第二个错得更大——他们拨给我的舰员，是从舰队每一间禁闭室和拘押营里耙出来的。我猜，他们认为我已经不配指挥别的什么了。」
 
 他又咧嘴一笑。「帕特在隶属那个基地的一支黄蜂队里。我把她也带上了。」
-
----
 
 ===Original===
 He waved his hand at the men in the mess hall. “Some of my original crew are still with me. I simply headed for the Belt, and sat out the war. The boys didn’t mind one bit. We had plenty of stores, and they knew nobody would bother us while there were more important things going on. Afterwards﻿—well, we’ve done all right.”
@@ -2656,11 +2635,10 @@ The dream was like a banner in his eyes.
 “Right!” the palm went down on the table again. The wine was beginning to loosen him up. His voice was losing the first fine edge of control.
 
 ===Chinese===
+
 「除了你没别人，对吧？」我说。
 
 「对！」手掌又拍上桌面。酒开始让他松开了。他的嗓音正失去起初那层精妙的克制。
-
----
 
 ===Original===
 And I finally understood about Pat. She was looking at Thorsten, and the same dream was plain on her face. That was all she saw﻿—that, and the man. She couldn’t see the gray rockets bellowing above the burning cities.
@@ -2747,7 +2725,7 @@ One slug caught my shoulder. The other plowed through the muscles of my back. I 
 我朝他扑了过去。
 
 一发子弹打中我的肩膀。另一发犁开我背上的肌肉。我躺在桌上，血淌在碎玻璃和碎盘之间。索斯滕朝我头侧短促一拳，笑了。
-### VIII
+### VIII / 八
 
 ===Original===
 The cell was small, dark, and damp. There were stitches across my back, under tape, and a traction splint and bandages on my shoulder. Let’s forget pain. Pain.﻿ ﻿… *Let’s forget it! Forget it!*
@@ -2801,13 +2779,12 @@ I kicked it shut and sprang, wrapping my hands around a dimly seen throat, a thi
 “Pat!” I opened my hands, and she stumbled free. But not for long, because an instant later she was pressed against me again, her mouth over mine.
 
 ===Chinese===
+
 我一脚把门踹上，人随之扑出，双手扼住一条昏暗中依稀可见的喉咙——细而柔软的脖颈。
 
 「阿什！」帕特的声音在我掌下被扼得变了调。
 
 「帕特！」我松开手，她跌开去。但没有多久，转瞬她又贴上我，唇压上了我的唇。
-
----
 
 ===Original===
 We stood together in the darkness and in hunger. Finally, she moved her lips away.
@@ -3016,7 +2993,7 @@ I clamped on my suit helmet and spun the airlock controls. I snapped one quick l
 她看上去美极了。摊坐在隧道地面上，眼里再无他物，只有照门缺口上方的目标，冷静而娴熟地掩护我撤退，任她的心跳一声声慢下去。她用火力灼遍整条隧道，织出一柄死亡的扇面，沿走廊一路推进，罩住那些蜷缩的、被打碎的人，又越过他们，推向更远处。
 
 我扣上宇航服头盔，旋开气闸操纵阀。我飞快地回头看了她一眼。然后气闸舱门在我身后哐当闭锁。片刻之后，我已踏上小行星的表面，朝飞船奔去。
-### IX
+### IX / 九
 
 ===Original===
 Earth lies ahead of me, green and safe. The muted atomics behind me have brought me back from beyond Venus, where the split-second jump into hyperspace threw me.
@@ -3024,11 +3001,10 @@ Earth lies ahead of me, green and safe. The muted atomics behind me have brought
 Let Mort Weidmann have his farther stars﻿—or anyone else who cares to try. I’ve had all I want from the new drive.
 
 ===Chinese===
+
 地球在我前方，青绿而安稳。身后原子引擎低沉的轰鸣，载着我从金星之外归来——那一瞬折入超空间的跳跃，把我甩在了那里。
 
 让莫特·魏德曼去要他更远的星吧——或者让任何愿意一试的人去试。这台新驱动能给我的，我已经要全了。
-
----
 
 ===Original===
 I gave Pat a funeral pyre. And now the lonely Asteroids have a star of their own.
@@ -3088,6 +3064,7 @@ As he sat comfortably in the padded upholstery of the tube car, Merssu smiled ag
 The game had been worth it. Five years ago, he had been a revolutionary, slinking through the alleys at night, always in danger﻿—and always clever. Four years of that, and then﻿—Empire. Absolute rule over the entire Greater Magellanic Cloud. Now he was once again in danger. But it was a danger he had long ago foreseen, and planned for. And the past year had been worth it. He laughed again. Poor, addle-witted Tors! Left with the empty bag in his hands.
 
 ===Chinese===
+
 首相的脚步声重新嗒嗒地敲过地面。房门合上了。
 
 梅苏淡淡一笑。他起身打开座椅后面的暗门，反手掩上，闪进一条无人知晓的通道。十分钟后，他已置身一列专线管道车中，车子横穿半个大陆，直抵一片古老而荒芜的群山腹地。
@@ -3095,8 +3072,6 @@ The game had been worth it. Five years ago, he had been a revolutionary, slinkin
 梅苏惬意地倚在管道车的软垫座榻里，又微笑了。可怜的托尔斯！这样沉不住气。永远是那副歇斯底里的做派——或许是个十足的煽动家，却不是个聪明人。不，从来都不是。聪明人懂得牌局何时终了。于是梅苏笑了起来。
 
 这局牌下得值。五年前，他还是个革命党，夜里贴着小巷的墙根潜行，时时身处险境——却也时时聪明。这样熬了四年，然后——帝国。整个大麦哲伦云的绝对统治。如今他再度身处险境。但这个险局他早已预见，早有安排。而过去这一年，也下得值。他又笑了。可怜的、脑子一团浆糊的托尔斯！到头来只落得两手攥着一只空袋子。
-
----
 
 ===Original===
 The spaceship rested like a crouching bullet in its chamber. As he slid the tubeway door shut behind him, Merssu admired the savage sleekness of its lines once again. Even more, he admired his cleverness in having it built. A clever man always has a back door. He crossed the hangar floor unhurriedly, and climbed into the ship.
@@ -3126,6 +3101,7 @@ He laughed aloud, the deep bass sound echoing through the control chamber. Why n
 Still laughing, he blasted the ship out of its hangar into the darkness of space, and a little later, into hyperspace, while the big blue ships of Earth smashed his discarded Empire behind him.
 
 ===Chinese===
+
 梅苏暗自轻笑。在他身后，飞船的巨大货舱里储藏着大麦哲伦云文明所拥有的每一部机器、每一件武器的可运转模型。还有图纸、手册、说明，全部译成任何智慧生物都能读懂的基础符号。一整个文明就装在这艘船里，随时可以带给梅苏选中的任何族群。他只需进入超空间，把自己隐没在地球人或叛党都无从追踪的地方，在那儿寻到一个刚刚开始从泥沼里爬起的原始种族。他会带给他们文明。而作为回报，他将得到——神格！
 
 那些原始人将会崇拜他。他将是火神梅苏（Merssu the Firegod），挟雷霆自天而降，随身携来文明的馈赠。而馈赠一旦交付，他便会踏着一根火柱重返天穹，许诺在他的子民准备就绪时归来。
@@ -3133,8 +3109,6 @@ Still laughing, he blasted the ship out of its hangar into the darkness of space
 他放声大笑，低沉的声浪在控制室里回荡。有何不可？他可以飞回太空，等上一年，任那原始世界上世纪流转。待他归来，那个世界便是他的了；不久之后，整个宇宙都将向不朽的火神梅苏之名俯首——因为世上再没有更强大的力量、更深厚的忠诚，能与人对其神明的虔敬相比。
 
 他一路笑着，把飞船轰出机库，射入太空的黑暗，不久又驶入超空间。在他身后，地球人的蓝色巨舰正把他弃如敝屣的帝国砸得粉碎。
-
----
 
 ===Original===
 In a month, he had found his planet, and his people. They were almost human in appearance, but shorter. So much the better. He was like them, but just different enough to be a god.
@@ -3246,6 +3220,7 @@ The priest motioned with his hand. The man with him blew Merssu’s head off.
 “Blasphemer!” the priest spat disdainfully, his voice filled with disgust. He and his retainer turned back to the car, leaving the body to be carted away later.
 
 ===Chinese===
+
 「在空气上行走，是吗？靠一条 Mark XI 反重力腰带，没错。焚烧海洋和陆地，嗯？凭一支太阳枪，当然。在火焰的手掌里飞翔？你想把话说得有声有色，也由你——可随便哪个喝得烂醉的宇航员蠢货，都会这一套。」
 
 「我告诉你，我就是梅苏！」梅苏尖声嘶喊。「跪下礼拜！」
@@ -3257,8 +3232,6 @@ The priest motioned with his hand. The man with him blew Merssu’s head off.
 祭司抬手示意。他身旁那人便轰飞了梅苏的脑袋。
 
 「亵渎者！」祭司鄙夷地啐了一口，声音里满是厌恶。他和随从转身回到车上，任那具尸体留在原地，等着稍后被人抬走。
-
----
 
 ===Original===
 Every evening at sunset, the priests of Merssu stand over their altars and intone the words.
@@ -4040,7 +4013,7 @@ He didn’t live too long after that. He never entered a rocket again﻿—he di
 
 ## Citadel / 堡垒
 
-### I
+### I / 一
 
 ===Original===
 The aging man was sweating profusely, and he darted sidelong glances at the windowless walls of the outer office. By turns, he sat stiffly in a corner chair or paced uneasily, his head swiveling constantly.
@@ -4138,7 +4111,7 @@ Mead nodded quickly as he saw his features knot convulsively. “Of course, Mr.�
 
 「我相信一定会的，霍利迪先生。」米德说。
 
-### II
+### II / 二
 
 ===Original===
 Marlowe was obese. He sat behind his desk like a tuskless sea lion crouched behind a rock, and his cheeks merged into jowls and obliterated his neck. His desk was built specially, so that he could get his thighs under it. His office chair was heavier and wider by far than any standard size, its casters rolling on a special composition base that had been laid down over the carpeting, for Marlowe’s weight would have cut any ordinary rug to shreds. His jacket stretched like pliofilm to enclose the bulk of his stooped shoulders, and his eyes surveyed his world behind the battlemented heaviness of the puffing flesh that filled their sockets.
@@ -4254,7 +4227,7 @@ Marlowe switched off and picked up a report which he began to read by the page-b
 
 马洛关掉通话器，拿起一份报告，用整块翻页的法子读了起来，翻页间隙眼睛几乎一眨不眨。「哈里森，嗯？」他咕哝了一句，停下来若有所思地看了看桌面。他轻声笑了。
 
-### III
+### III / 三
 
 ===Original===
 At fifteen-fifteen, the light on his interphone blinked twice, and Marlowe hastily initialed a directive with his right hand while touching the switch with his left.
@@ -4397,7 +4370,7 @@ The light on Marlowe’s interphone blinked once. Marlowe looked at it in moment
 
 「有客到了，克里斯。看我眼色行事。」他一边按开关，一边在心里过了一遍多韦尼利德人（Dovenilid）头衔体系的资料。「请乌德·克拉万进来，呃……玛丽。」
 
-### IV
+### IV / 四
 
 ===Original===
 Dalish ud Klavan was almost a twin for the pictured typical Dovenilid in Marlowe’s library. Since the pictures were usually idealized, it followed that Klavan was an above-average specimen of his people. He stood a full eight feet from fetters to crest, and had not yet begun to thicken his shoes in compensation for the stoop that marked advancing middle age for his race.
@@ -4467,11 +4440,10 @@ Marlowe leaned forward a trifle. “Forgetting exact principles for a moment, ud
 Ud Klavan nodded. “Quite understood, thank you, Marlowe.”
 
 ===Chinese===
+
 马洛微微前倾。「暂且撇开条文化的原则不谈，乌德·克拉万，您想必明白，实际情形有时会偏离理想。譬如，我们的公民并不习惯随身携带武器，除非情况特殊。但这是一种民间禁忌，而非我们宪法的固定修正条款。我毫不怀疑，等民风流转之后，未来某代人会重拾*决斗法*（code duello）。」
 
 乌德·克拉万颔首。「完全明白，谢谢您，马洛。」
-
----
 
 ===Original===
 “Good. Now, to proceed:
@@ -4521,7 +4493,7 @@ Marlowe shrugged helplessly. “I tend to agree with you thoroughly, ud Klavan, 
 
 「正是。」多韦尼利德人答道。
 
-### V
+### V / 五
 
 ===Original===
 Marlowe stared at his irrevocable clock. His interphone light flickered, and he touched the switch absently.
@@ -4562,13 +4534,12 @@ The thought of going home broke out afresh, insidiously avoiding the barriers of
 Finally, he could not delay any longer. Everyone else was out of the building, and the robots were taking over. Metal treads spun along the corridors, bearing brooms, and the robot switchboards guarded the communications of the Ministry. Soon the char-robots would be bustling into this very office. He sighed and walked slowly out, down the empty halls where no human eye could see him waddling.
 
 ===Chinese===
+
 他的厚嘴唇动了动，对自己这番念头作了个讥诮的评语。帝国这个传统的权力宝座，是永远不会有人来迁的。这里积淀的怀旧太多，同湿气一起。总有一天，当联邦的疆域连成整个银河，人们仍会把首都唤作华盛顿——在这颗老旧、偏僻的地球上。人类，作为一个种族，从来不是逻辑严密的种族。
 
 回家的念头又冒了出来，鬼鬼祟祟地绕开他试图筑起的心不在焉的壁垒。他猛地转身离开窗子，靠果断的行动来换取行动本身。他拽开抽屉，往上衣口袋里塞满糖棒，撕开一根的糖纸，嚼着一头，一边往公文包里收拾文件。
 
 终于，他再也拖不下去了。楼里的人都已散尽，机器人来接班了。金属履带拖着扫帚在走廊里转，机器人接线台守卫着部的通讯。不多会儿，清洁机器人就要窸窸窣窣开进这间办公室了。他叹口气，慢慢走出去，走过空无一人的长廊——那里没有一只人眼，看得见他蹒跚的摇摆步态。
-
----
 
 ===Original===
 He stepped into his car, and as he opened the door the automatic recording said “Home, please,” in his own voice. The car waited until he was settled and then accelerated gently, pointing for his apartment.
@@ -4578,6 +4549,7 @@ He would not get an official car and protect himself with its license number. He
 His fingers shaking, he tore the film from another candy bar.
 
 ===Chinese===
+
 他跨进汽车，车门一开，自动录音就用他自己的嗓音说：「回家。」等他坐稳，车子轻柔地加速，朝他的公寓驶去。
 
 这条录音是他不得已而为之的自虐措施。他非这么做不可，因为那种把车开到一个航站、一座机场、一个火箭发射场或火车站——*随便哪里*——的诱惑，已经熬煎得他受不了。
@@ -4587,8 +4559,6 @@ His fingers shaking, he tore the film from another candy bar.
 他不要公车，不要借车牌号码庇护自己。他不要当懦夫。他*绝不*要！
 
 他手指发着抖，又撕开一根糖棒。
-
----
 
 ===Original===
 Marlowe huddled in his chair, the notebook clamped on one broad thigh by his heavy hand, his lips mumbling nervously while his pencil-point checked off meter.
@@ -4703,6 +4673,7 @@ He picked up the notebook, his breath cold in his constricted throat. “All rig
 “If you don’t want to﻿—”
 
 ===Chinese===
+
 「哦。」她绕过椅子，他赶忙用一只手偷偷抹了把面颊。她在他对面坐下，脸上堆着恳求的笑。「那你肯念给我听吗，大卫？好不好，亲爱的？」
 
 「这个，它还没……还没写完——还不成样子。」
@@ -4712,8 +4683,6 @@ He picked up the notebook, his breath cold in his constricted throat. “All rig
 他拿起笔记本，憋紧的喉咙里呵出一口凉气。「好吧。」他说，声音沙哑地挤出来，「我念。可它还没写完。」
 
 「你要是不愿意——」
-
----
 
 ===Original===
 He began to read hurriedly, his eyes locked on the notebook, his voice a suppressed hoarse, spasmodic whisper.
@@ -4923,7 +4892,7 @@ Leonora, recoiling from his cold fury, was a shaking pair of shoulders and a mas
 ===Chinese===
 「晚安，莉奥诺拉。」
 
-### VI
+### VI / 六
 
 ===Original===
 The light flickered on Marlowe’s interphone.
@@ -5070,7 +5039,7 @@ Mead bit his lip. “Yes, sir.”
 
 「是……戴夫。」
 
-### VII
+### VII / 七
 
 ===Original===
 Dalish ud Klavan sat easily in his chair opposite Marlowe. He rested one digit on his notebook and waited.
@@ -5097,6 +5066,7 @@ The secretary chuckled in his mind once more. He doubted if ud Klavan could acce
 “I hope so, ud Klavan,” Marlowe replied. Having exchanged this last friendly lie, they went through the customary Dovenilid formula of leave-taking.
 
 ===Chinese===
+
 多韦尼利德人逼视着他，马洛却摆出一副毫无表情的庞然身墙。
 
 秘书又一次在心里发笑。他怀疑乌德·克拉万能接受这样一个假设：马洛并不知道他是间谍。可这位多韦尼利德人此刻必定一头雾水。
@@ -5104,8 +5074,6 @@ The secretary chuckled in his mind once more. He doubted if ud Klavan could acce
 「谢谢您，马洛。」他终于开口，「我感激不尽，而且我确信，我的人民会把它解读为联邦情谊的又一明证。」
 
 「但愿如此，乌德·克拉万。」马洛答道。交换完这最后一句友好的谎言，两人依惯例行了多韦尼利德人的道别仪轨。
-
----
 
 ===Original===
 Marlowe slapped his interphone switch as soon as the alien was gone. “Uh﻿ ﻿… Mary, what’s the latest on Holliday?”
@@ -5116,6 +5084,7 @@ Mary’s voice was perfectly even, without the slightest hint that there was any
 He picked up the GenSurv on the Dovenil area and began skimming it rapidly.
 
 ===Chinese===
+
 外星人一走，马洛立刻拍下内线通话器的开关。「呃……玛丽，霍利迪的最新情况？」
 
 「他的班机半小时后降落在艾德怀尔德（Idlewild），先生。」
@@ -5127,8 +5096,6 @@ He picked up the GenSurv on the Dovenil area and began skimming it rapidly.
 玛丽的声音平平稳稳，没有一丝一毫发生了什么不寻常之事的迹象。马洛切断通话，扭了扭嘴。
 
 他拿起多韦尼尔地区的总勘测报告，快速浏览起来。
-
----
 
 ===Original===
 He kept his eyes carefully front as he walked out of his office, past the battery of clerks in the outer office, and down the hall. He kept them rigidly fixed on the door of his personal elevator which, during the day, was human-operated under the provisions of the Human Employment Act of 2302. He met Mead in front of the building and did not look into the eyes of Bussard, the man from Emigration, as they shook hands. He followed them down the walk in a sweating agony of obliviousness, and climbed into the car with carefully normal lack of haste.
@@ -5184,7 +5151,7 @@ Marlowe looked at him coldly. “Don’t be an ass,” he snorted.
 
 马洛冷冷地看他。「别当蠢驴。」他嗤了一声。
 
-### VIII
+### VIII / 八
 
 ===Original===
 Martin Holliday climbed slowly out of the shuttle’s lock and moved fumblingly down the stairs, leaning on the attendant’s arm. His face was a mottled gray, and his hands shook uncontrollably. He stepped down to the tarmac and his head turned from side to side as his eyes gulped the field’s distances.
@@ -5258,13 +5225,12 @@ Holliday nodded out of painful politeness, not seeing the connection with himsel
 “We must, somehow, discover what the Dovenilids intend to do next. For this reason, I earnestly request that you accept our offer of another planet than the one you have optioned, closer to the Dovenilid system. We are willing, under these extraordinary circumstances, to consider your credit sufficient for the outright purchase of half the planet, and Mr. Bussard, here, will do his utmost to get you suitable colonists for the other half as rapidly as it can be done. Will you help us, Mr. Holliday?”
 
 ===Chinese===
+
 「您了解我们这个自由放任的社会。您知道联邦政府几乎无能为力，联邦本身不过是一个松散的联盟，由一大批独立国家组成，把它们拴在一起的，除了我们都是地球人这一条，几乎再无别物。
 
 「面对多韦尼利德人这样的国家，我们几乎束手无策。尽管我们竭尽全力，他们已经胜了我们一筹。没有任何迹象表明，他们不能随心所欲再来一次。
 
 「我们必须设法查明多韦尼利德人下一步的图谋。为此，我恳切地请求您接受我们的提议，换一颗行星，不是您已取得期权的那颗，而是一颗更靠近多韦尼利德星系的行星。在此非常情形之下，我们愿认定您的信用金足够直购半颗行星，这边这位巴萨德先生也会竭尽所能，尽快为另外半颗招来合适的殖民者。您愿帮助我们吗，霍利迪先生？」
-
----
 
 ===Original===
 Marlowe sank back in his chair. He became conscious of a messy feeling in his left hand, and looked down to discover the half-eaten candy bar had melted. He tried furtively to wipe his hand clean on the underside of the desk, but he knew Bussard had noticed, and he cringed and cursed himself.
@@ -5290,6 +5256,7 @@ Marlowe wiped his hand on the underside of the desk again, but he only made matt
 “Mr. Mead, will you give Mr. Holliday the details on the new planet?” he said, trying to get his handkerchief out without smearing his suit. He could almost hear Bussard snickering.
 
 ===Chinese===
+
 「是啊。」霍利迪迟疑地说，「这我能明白。我……我不知道。」他又说了一遍。「看着没问题。而且，正如您所说，在我这辈子它无关紧要，这已经超出我真正指望的了。」他紧张地看看米德。「您怎么看，米德先生？您一向尽力于我。」
 
 米德朝马洛飞快瞥了一眼。「我认为马洛先生是在为联邦竭尽全力。」他终于说，「我也知道，他对您的个人利益了然于胸。我认为他在当前情势下的做法合乎情理，他向您提出的方案，正如他所陈述的那样，是您不能不加考虑的。当然，最终决定权在您。」
@@ -5301,8 +5268,6 @@ Marlowe wiped his hand on the underside of the desk again, but he only made matt
 马洛又把手往桌子底面擦，结果越擦越糟，指头反倒沾上了先前蹭掉的一些巧克力。
 
 「米德先生，麻烦你把新行星的详情给霍利迪先生说说？」他说着，想把手帕掏出来，又别弄脏了西装。他几乎听得见巴萨德在窃笑。
-
----
 
 ===Original===
 Holliday signed the new option contract and shook Marlowe’s hand. “I’d like to thank you again, sir. Looking at it from my point of view, it’s something for nothing﻿—at least, while I’m alive. And it’s a very nice planet, too, from the way Mr. Mead described it. Even better than Karlshaven.”
@@ -5329,6 +5294,7 @@ Holliday’s face began to bead with fresh perspiration at the thought of bulkhe
 “Good luck, Mr. Holliday,” Mead said.
 
 ===Chinese===
+
 想到四壁又要围拢过来，霍利迪脸上重新沁出成串的汗珠，但他还是挤出一笑，然后迟疑地问：「我可不可以……可不可以在外面等班机，先生？」
 
 「当然可以。我们会安排好的。那么，再见了，霍利迪先生。」
@@ -5336,8 +5302,6 @@ Holliday’s face began to bead with fresh perspiration at the thought of bulkhe
 「再见，马洛先生。再见，巴萨德先生。还有再见，米德先生。我想，你们不会再见到我了。」
 
 「祝您好运，霍利迪先生。」米德说。
-
----
 
 ===Original===
 Marlowe twisted awkwardly on the car’s back seat, wiping futilely at the long smear of chocolate on his trouser pocket.
@@ -5372,7 +5336,7 @@ Marlowe nodded.
 
 *戴夫*！难道人人都得恨我吗？就没有一个人能理解？连你也一样，呃——信条。连你也一样，米德？
 
-### IX
+### IX / 九
 
 ===Original===
 Dalish ud Klavan, stooped and withered, sat hopelessly, opposite Marlowe, who sat behind his desk like a grizzled polar bear, his thinning mane of white hair unkempt and straggling.
@@ -5462,13 +5426,12 @@ Out of the corner of his eye, he caught a glimpse of another tankette rushing up
 Somehow, no whistling shard of metal actually hit him. But the tankette, sturdy as it was, could not hope to protect him entirely. He was thrown viciously into the air, his ribs first smashing into the side of the hatch, and then he was thrown clear, onto the rocky ground of the foothills; agonized, stunned to semiconsciousness, he lay feebly beating at his smoldering tunic while Dugald spun viciously by him, almost crushing him under one tread. He saw Dugald’s tankette plunge into the rocks after the Barbarian, and then, suddenly, the battle was beyond him. Dugald, the Barbarian; all the thundering might that had clashed here on the eastern seaboard of what had, long ago, been the United States of America﻿—all of this had suddenly, as battles will, whirled off in a new direction and left Giulion Geoffrey to lie hurt and unconscious in the night.
 
 ===Chinese===
+
 就在他看见蛮族将军那辆低矮的黑色小型坦克慌忙扎进一片乱石堆的那一刻，年轻的朱利恩·杰弗里（Giulion Geoffrey）意识到自己被人出卖了。他自己的炮口还因刚刚那发打瘫蛮族炮塔的炮弹而发烫，他已猛拉右履带操纵杆，转车抢占阵位，准备补上最后一击。在他四周，蛮族入侵大军的残部正被海滨联盟（Seaboard League）的装甲战车剁成一条条燃烧的碎带。夜空被一团团炮火穿得千疮百孔，超负荷运转的发动机、火炮与撕裂金属汇成的喧嚣鼎沸，给海滨联盟对内陆入侵者的第一场决定性大胜添上一个刺耳的高潮。年轻的杰弗里满有理由觉得，待他亲手报销掉内陆蛮族中最了不得的人物——蛮族将军本人，就能给这高潮再封上顶。他将瞄准具对准歪斜炮塔侧面漆着的猩红熊掌，手搭上了击发杆。
 
 他眼角的余光瞥见另一辆小型坦克正从左侧疾冲上来。他扫了一眼，看出它手工打造的优美身段，认出这是联盟自家的车。他甚至连那枚徽记都看得清：一只链甲靴的靴跟踏着一丛麦子——是邻地领主哈罗德·杜格尔德（Harolde Dugald）。杰弗里与杜格尔德素来只有冷淡的客气——他看不惯对方对待农奴的那一套——此刻眼见对方企图染指他的荣耀，他感到一阵义愤攻心的刺痛。他看见杜格尔德的炮塔开始转动，急忙想抢在另一位联盟人开火之前，把最后一炮先送进蛮族将军的车里。可杜格尔德瞄的根本不是蛮族。他得先把杰弗里从这个场面上彻底清除掉。当他在几乎贴脸的距离上开炮时，朱利恩眼里的世界仿佛整个炸开了。
 
 不知怎么，竟没有一块呼啸的金属碎片真正打中他。可小型坦克再坚固，也休想保他周全。他被狠狠抛上半空，肋骨先撞上舱口边沿，接着整个人甩了出去，摔在丘陵地带的碎石地上；他痛得死去活来，被震得半昏半醒，躺着无力地拍打阴燃的短袍，而杜格尔德的车从他身边恶狠狠地打着旋碾过，一条履带差点把他卷进去。他看见杜格尔德的小型坦克追着蛮族将军扎进乱石，然后，突然之间，战斗就把他抛在了身后。杜格尔德、蛮族将军，还有曾在这片土地上轰然对撞的全部雷霆之力——这里很久以前曾是美利坚合众国的东海岸——这一切都像所有战役一样，倏地卷向一个新的方向，撇下朱利恩·杰弗里，让他带着伤、昏昏沉沉地躺在黑夜里。
-
----
 
 ===Original===
 He awoke to the trickle of cold water between his teeth. His lips bit into the threaded metal of a canteen top, and a huge arm supported his shoulders. Broad shoulders and a massive head loomed over him against the stars. A rumbling, gentle voice said: “All right, lad, now swallow some before it’s all wasted.”
@@ -5612,11 +5575,10 @@ They set out﻿—none too quietly, with the Barbarian’s heavy bulk lurching a
 The noise and confusion attendant on the dividing of the spoils was an added help; they reached the fringes of the campfire easily.
 
 ===Chinese===
+
 他们上了路——走得可不怎么轻巧，蛮族将军沉重的身躯不时踉跄着撞上杰弗里精瘦的肩膀，两人在黑暗里都踩不稳脚下的路。但他们还是没引人注意地穿了过去——在这片本就该遍地是伤者的野地里，他们不过是再多两个带着战伤的身影——这才是要紧的。
 
 分赃伴随而来的喧闹和混乱又帮了一把忙；他们轻而易举摸到了营火的外缘。
-
----
 
 ===Original===
 It was very interesting, the way history had doubled back on itself, like a worm regrowing part of its body but regrowing it in the wrong place. At one end of the kink﻿—of the fresh, pink scar﻿—was a purulent hell of fire and smoke that no one might have expected to live through. Yet, people had, as they have a habit of doing. And at the other end of the kink in time﻿—Giulion Geoffrey’s end, Harolde Dugald’s time, the Barbarian’s day﻿—there were keeps and moats in Erie, Pennsylvania, vassals in New Brunswick, and a great stinking warren of low, half-timbered houses on the island of Manhattan. If it had taken a few centuries longer to recover from the cauterizing sun bombs, these things might still have been. But they might have had different names, and human history might have been considered to begin only a few hundred years before. Even this had not happened. The link with the past remained. There was a narrow, cobbled path on Manhattan, with sewage oozing down the ditch in its center, which was still Fifth Avenue. It ran roughly along the same directions as old Broadway, not because there was no one who could read the yellowed old maps but because surveying was in its second childhood. There was a barge running between two ropes stretched across the Hudson, and this was the George Washington Bridge ferry. So, it was only a kink in history, not a break.
@@ -5700,6 +5662,7 @@ In spite of the incongruity, Geoffrey asked curiously: “What’s a second?”
 “For getting women out of trailers in a hurry, lad. Now﻿—let’s look for sentries.”
 
 ===Chinese===
+
 他们悄没声地绕过营火，朝蛮族将军被缴获的补给车队停着的地方摸去。地面崎岖，长满灌木。不止一次，蛮族将军踉跄着撞到杰弗里身上，疼得他咬紧牙关抵住胸口的痛。但他觉得这事没什么可说的。
 
 「她在那儿，」蛮族将军用沙哑的低嗓音说。杰弗里透过灌木丛，望见一辆装甲拖车，扁平的车身毫无装点，只有车门上漆着一个猩红熊掌。狭缝车窗后透出提灯的光，蛮族将军满意地哼了一声。「她还在里面。好。这活儿两秒钟就能完事。」
@@ -5711,8 +5674,6 @@ In spite of the incongruity, Geoffrey asked curiously: “What’s a second?”
 「哦。老天，谁会把时间量得那么准？量来做什么？」
 
 「为了赶紧把女人从拖车里弄出来啊，小伙子。好了——看看哨兵在哪儿。」
-
----
 
 ===Original===
 There were two guarding the trailer﻿—men-at-arms from Dugald’s holding, Geoffrey noticed﻿—carrying shotguns and lounging in the shadows. One of them had a wineskin﻿—Geoffrey heard the gurgle plainly﻿—and the other was constantly turning away from the trailer to listen to the shrieks and shouting coming from among the other vehicles of the train, where other guards were not being quite as careful of their masters’ new property.
@@ -5868,13 +5829,12 @@ And then again, maybe they didn’t. The thing to do was to act, to do what woul
 “All right,” he said decisively, “let’s get moving over in that direction, and see if the guards haven’t gotten a little careless.” He motioned to Myka and the Barbarian, and began to lead the way into the underbrush. He thrust out a hand to pull a sapling aside, and almost ran full-tilt into Harolde Dugald.
 
 ===Chinese===
+
 杰弗里不耐烦地摇了摇头，心里恼火。这种日子需要的算计，比他习惯的多得多。这一切不可预测的变数，搅得人头晕。
 
 不过话又说回来，也许没那么难。要紧的是行动，是先做眼下能让他脱身的事，好让明天的他腾出手来，做明天需要的算计。再说，练上一练，动脑筋这种事无疑会越来越顺手。
 
 「好吧，」他斩钉截铁地说，「咱们往那边挪，看看那边的看守是不是有点松懈。」他朝米卡和蛮族将军打了个手势，领头钻进灌木。他伸手去拨开一株小树苗，差点一头撞进哈罗德·杜格尔德的怀里。
-
----
 
 ===Original===
 Dugald was almost exactly Geoffrey’s age and size, but he had something Geoffrey lacked﻿—a thin-lipped look of wolfish wisdom. His dark eyes were habitually slitted, and his mouth oddly off-center, always poised between a mirthless grin and a snarl. His long black hair curled under at the base of his skull, and his hands were covered with heavy gold and silver rings. There was one for each finger and thumb, and all of them were set with knobby precious stones.
@@ -5922,13 +5882,12 @@ He lit the carbide lamp over the panel.
 Geoffrey looked at the crest worked into the metal, and laughed. He had even managed to steal Dugald’s tankette.
 
 ===Chinese===
+
 贵族里没有一个人的车技赶得上杰弗里——更没有人能在黑夜里、在他熟识的地界上跟住他。这一点他大概还是靠得住的。
 
 他点亮了仪表板上方那盏电石灯。
 
 杰弗里看着锻嵌进金属里的纹章，笑出了声。他居然连杜格尔德的小型坦克都偷到手了。
-
----
 
 ===Original===
 By morning, they were a good fifty miles away from where the battle had been fought. They were almost as far as the Delaware River, and the ground was broken into low hills, each a little higher than the last. Geoffrey had only been this far away from his home a few times, before his father’s death, and then never in this direction. Civilization was not considered to extend this far inland. When a young man went on his travels, preparatory for the day when he inherited his father’s holdings and settled down to maintain them, he went along the coast, perhaps as far as Philadelphia or Hartford.
@@ -6028,11 +5987,10 @@ Geoffrey rankled under the Barbarian’s barely concealed amusement. To avoid an
 And at that moment, as though rivetted iron had a dramatic sense of its own, their tankette coughed, spun lazily on one track as the crankshaft paused with a cam squarely between positions, and burned up the last drops of oil and alcohol in its fuel tank.
 
 ===Chinese===
+
 杰弗里被蛮族将军那几乎不加掩饰的逗趣弄得心头火起。为了躲开更多这类难堪，他故意转过身去，朝他们身后的地形望去——这件事他本该早一点做。三辆小型坦克已经进入视野，就在身后几英里外，正吃力地驶下一道山坡。
 
 就在这一刻，仿佛铆死的铁块也有自己的戏剧感，他们的小型坦克咳嗽了一声，曲轴恰好在凸轮卡在两个位置正中时停了摆，坦克懒洋洋地靠一条履带原地打转，把油箱里最后几滴油和酒精烧了个干净。
-
----
 
 ===Original===
 Geoffrey and Myka crouched down in a brushy hollow. The Barbarian had crawled up to the lip of the depression, and was peering through a clump of weeds at the oncoming trio. “That seems to be all of them,” he said with a turn of his head. “It’s possible they kept their speed down and nursed themselves along to save fuel. They might even have a fuel wagon coming up behind them. That’s the way I’d do it. It would mean these three are all we can expect for a few hours, anyway, but that they’ll be heavily reinforced some time later.”
@@ -6216,11 +6174,10 @@ The tribesman nodded. “I figured, from the way he was actin’.” He seemed t
 Geoffrey and Dugald stared expressionlessly at each other. The Barbarian kept his eyes on Geoffrey’s face. “That’s right,” he said. “Can’t have two men fight to the death without one of them coming out alive, usually.”
 
 ===Chinese===
+
 「今天瞧瞧他能不能给自己挣个印记，」韦瑟比说。他朝左边望去，那边另有几个人正把杜格尔德往他们围成的圈子里推。「既然有两个，咋说也该有一个能成。」
 
 杰弗里和杜格尔德面无表情地对视着。蛮族将军的目光一直停在杰弗里脸上。「正是，」他说，「两个人拼死搏斗，总不能一个都不活着出来——通常来说。」
-
----
 
 ===Original===
 The tribesmen lived in wooden cabins tucked away among trees and hidden in narrow little valleys. Geoffrey was surprised to see windmills, and wire fencing for the cattle pastures that adjoined their homes. He was even more interested in their rifles, which, the tribesmen told him, were repeaters. He was puzzled by the absence of a cylinder, such as could be found on the generally unreliable revolvers one saw occasionally.
@@ -6280,6 +6237,7 @@ Geoffrey frowned. “You mean﻿—they got those rifles from you?”
 And Geoffrey was left alone.
 
 ===Chinese===
+
 「是吗？听着，好小子——这些人过的日子艰苦。住在山上，是让自己过不舒服的好法子。可只要顶得住那份苦，它也是照自己的活法活的好法子。这些人顶得住。他们个个都顶得住。他们身上的印记就是凭证。他们每一个人都同另一个男人面对面拼过命，证明了自己有资格在这块地界上占一席之地。明白吗——这是一套社会规约。哪个外乡人在来这里的路上没被杀掉，他们就把它延展到哪个外乡人头上。你要是能挣到自己的印记，后半辈子在这里都受欢迎。他们就是靠这个，让氏族的血脉保持新鲜强健。而这一切的好处在于：它是一套统一、公正、不容变通的规约，罩住这个群体里的每一个人。要知道，这些蛮族文化要是没有一套挂自己名号的好规约，从来不会安生。」
 
 「你们的那套倒像是缺了规约。」
@@ -6291,8 +6249,6 @@ And Geoffrey was left alone.
 「当然。我们满肚子机灵劲儿——以蛮族的标准说。当然，比不得你们海滨贵族的档次，可我们也在慢慢往前蹭。」蛮族将军站起身，神色郑重起来。「听着，孩子——还记得我那把刀吗，你借去使过一阵的那把？大约二十分钟后，我得再把它借给你一回。你的朋友杜格尔德会拿到一把一模一样的，你们的左臂将在腕部捆在一起。我希望你记得我碰巧同你讲过的用法，因为按规约的规矩，我不许指点你。」
 
 杰弗里又只剩下一个人。
-
----
 
 ===Original===
 There was a hard-packed area of dirt in front of Weatherby’s home, and now its edges were crowded with tribesmen, many of whom had brought their women and children. Weatherby, together with a spare, capable-looking woman, and with the Barbarian and Myka, sat on his porch. One of the tribesmen was wrapping Geoffrey’s and Dugald’s forearms together. Geoffrey watched him with complete detachment. He stole a glance over toward Weatherby’s porch, and it seemed to him that Myka was tense and anxious. He couldn’t be sure.﻿ ﻿…
@@ -6830,7 +6786,7 @@ So, I can’t say what he ought to be famous for. But I suppose it’s enough to
 
 ## Wall of Crystal, Eye of Night / 水晶之墙，夜之眼
 
-### I
+### I / 一
 
 ===Original===
 Soft as the voice of a mourning dove, the telephone sounded at Rufus Sollenar’s desk. Sollenar himself was standing fifty paces away, his leonine head cocked, his hands flat in his hip pockets, watching the nighted world through the crystal wall that faced out over Manhattan Island. The window was so high that some of what he saw was dimmed by low clouds hovering over the rivers. Above him were stars; below him the city was traced out in light and brimming with light. A falling star﻿—an interplanetary rocket﻿—streaked down toward Long Island Facility like a scratch across the soot on the doors of Hell.
@@ -6880,13 +6836,12 @@ Sollenar completed his latest step, then stopped. He frowned down at his left ha
 The fingers of Sollenar’s right hand shrank into a cone. The connecting door closed. The girl disappeared. The music stopped. “All right. You can tell Mr. Ermine to come up.” Sollenar went to sit behind his desk.
 
 ===Chinese===
+
 索莱纳迈完方才那一步，停住。他低头皱眉看着自己的左手。「厄明先生是 I.A.B. 特别公共关系办公室（Special Public Relations Office）的人？」
 
 「是。」那声音顿了顿，说道。
 
 索莱纳右手的五指缩拢成一个锥形。连通门合上了。姑娘不见了。音乐停了。「好吧。你可以请厄明先生上来了。」索莱纳走过去，坐到办公桌后。
-
----
 
 ===Original===
 The office door chimed. Sollenar crooked a finger of his left hand, and the door opened. With another gesture, he kindled the overhead lights near the door and sat in shadow as Mr. Ermine came in.
@@ -6939,13 +6894,12 @@ Sollenar sat back in his chair. “Are you? Are you, now?” He frowned at Ermin
 “Well, your corporation recently came into control of the patents for a new video system. I understand that this in effect makes your corporation the licensor for an extremely valuable sales and entertainment medium. Fantastically valuable.”
 
 ===Chinese===
+
 「我有一个志向平平的哥哥，在联邦调查局（Federal Bureau of Investigation）当差。我自己入行的时候，他对我说：你尽可以料定，世上人人见了你都会像罪犯一样反应，没错。」厄明说，全不理会索莱纳不由自主的一眨眼。「这在我哥哥那一行，或者我这一行，都是令事情复杂的因素之一。不过我今天来，是给您做参谋的，索莱纳先生。仅此而已。」
 
 「参谋哪一桩，厄明先生？」
 
 「是这样：贵公司近来把一套新视讯系统的专利权收入了掌中。据我理解，这实际上使贵公司成了一种极其值钱的销售与娱乐媒介的专利许可方。值钱得匪夷所思。」
-
----
 
 ===Original===
 “EmpaVid,” Sollenar agreed. “Various subliminal stimuli are broadcast with and keyed to the overt subject matter. The home receiving unit contains feedback sensors which determine the viewer’s reaction to these stimuli, and intensify some while playing down others in order to create complete emotional rapport between the viewer and the subject matter. EmpaVid, in other words, is a system for orchestrating the viewer’s emotions. The home unit is self-contained, semi-portable and not significantly bulkier than the standard TV receiver. EmpaVid is compatible with standard TV receivers﻿—except, of course, that the subject matter seems thin and vaguely unsatisfactory on a standard receiver. So the consumer shortly purchases an E.V. unit.” It pleased Sollenar to spell out the nature of his prize.
@@ -6982,6 +6936,7 @@ Mr. Ermine raised one finger. “First, there was the matter of acquiring the p
 “And so your last difficulties were resolved a few days ago, when your EmpaVid Unlimited﻿—pardon me; when EmpaVid, a subsidiary of the Sollenar Corporation﻿—became a major stockholder in the Transworld TV Network.”
 
 ===Chinese===
+
 「这一层我不打算多作发挥——伯尔先生也是 I.A.B. 成员，名望跟您不相上下，索莱纳先生。总而言之，E.V. 的授权另有一重难处：要让广播电台和电视网的中继设备适配这类传输，改装耗资甚巨。」
 
 「是有这么一重。」
@@ -6991,8 +6946,6 @@ Mr. Ermine raised one finger. “First, there was the matter of acquiring the p
 「正是。」
 
 「于是几天之前，您最后的难题也迎刃而解——您的共情视讯无限公司——恕我失言；是共情视讯，索莱纳公司旗下的一家子公司——成了环球电视网（Transworld TV Network）的大股东。」
-
----
 
 ===Original===
 “I don’t understand, Mr. Ermine,” Sollenar said. “Why are you recounting this? Are you trying to demonstrate the power of your knowledge? All these transactions are already matters of record in the I.A.B. confidential files, in accordance with the By-Laws.”
@@ -7033,7 +6986,7 @@ Mr. Ermine nodded, excused himself and left.
 
 ——片刻之后，厄明先生从索莱纳大楼的步行层踱了出来。他信步穿过景观花园，跨过泛着白沫的溪流，走向沿大道延伸的中央步道。他在一处树篱前驻足，摘下一朵花，把香气深深吸进肺里。他走远了，那朵花就捏在他赤裸的指间。
 
-### II
+### II / 二
 
 ===Original===
 Drifting slowly on the thread of his spinneret, Rufus Sollenar came gliding down the wind above Cortwright Burr’s building.
@@ -7054,6 +7007,7 @@ Burr jolted up behind his desk. The little sphere of orange-gold metal, streaked
 Gasping, Sollenar watched the charge strike Burr. It threw his torso backward faster than his limbs and head could follow without dangling. The choked-down pistol was nearly silent. Burr crashed backward to end, transfixed, against the wall.
 
 ===Chinese===
+
 他扑到伯尔的窗前。那人就在里面，伏在办公桌上。他手里拿的是什么——香丸（pomander）？
 
 索莱纳把背带扣上檐口的边沿。他悬身荡出，海绵底的靴子蹬在玻璃上，左手按住窗户，划出一个圆。他一推；伯尔办公室的地毯上咚地落下一块，眼下再没有什么能拦住索莱纳了。他双膝抵胸，弹身前扑，右手握着防暴手枪。他一个趔趄跪倒在地，可枪口已经抬了起来。
@@ -7061,8 +7015,6 @@ Gasping, Sollenar watched the charge strike Burr. It threw his torso backward fa
 伯尔在办公桌后猛地一惊，直起身来。那颗橙金色的小金属球还攥在他手里，球面上纹着深青铜色的道道，结壳嶙峋，蜿蜒如蛀。「是他！」伯尔失声喊道，索莱纳的枪正好响了。
 
 索莱纳喘着气，眼看弹头命中伯尔。那一击把他的躯干向后掀去，快得四肢和脑袋都跟不上趟，只能悬荡着。消音压制下的手枪几乎无声。伯尔向后轰然撞去，最后被钉在墙上，僵住不动。
-
----
 
 ===Original===
 Pale and sick, Sollenar moved to take the golden ball. He wondered where Shakespeare could have seen an example such as this, to know an old man could have so much blood in him.
@@ -7107,6 +7059,7 @@ He cast off his holds on the window frame and clumsily worked the drifter contro
 And Burr stood in the window, his shattered hands on the edges of the cut circle, raising his distended eyes steadily to watch Sollenar in flight across the enigmatic sky.
 
 ===Chinese===
+
 索莱纳退向窗口，把弹匣里剩下的子弹一一打出去，手枪像撞锤似的反撞着他的手腕和臂肘。
 
 他喘着粗气爬进窗框，把背带扣回身上，扭头越过肩膀向后张望……只见伯尔——已经碎裂，淌着血，淌着比血更糟的东西——正穿过办公室步步进逼。
@@ -7114,8 +7067,6 @@ And Burr stood in the window, his shattered hands on the edges of the cut circle
 他撒开扒着窗框的手，笨拙地摆弄漂浮器的操纵器。头顶高处，挥发性压舱物倾泻而出，还在半空里就散尽了，远远没等到落地。索莱纳升了起来，呜咽着——
 
 而伯尔站在窗洞里，那双打碎的手扒着割开的圆洞边沿，抬起他暴突的双眼，稳稳望住索莱纳飞逃着掠过那片谜一样的天空。
-
----
 
 ===Original===
 Where he landed, on the roof of a building in his possession, Sollenar had a disposal unit for his gun and his other trappings. He deferred for a time the question of why Burr had failed at once to die. Empty-handed, he returned uptown.
@@ -7154,6 +7105,7 @@ He let her draw him out onto the terrace. He leaned on the parapet, his arm arou
 And Cortwright Burr put his hand up over the edge of the parapet, between them.
 
 ===Chinese===
+
 他由着她把自己引到露台上。他倚着矮墙，一条胳膊搂住她微微起伏的腰肢，披风拢上两人的肩头。
 
 「贝丝，我不问你，无论境况怎样，你会不会留在我身边。只是或许会有那么一天，我再也无法忍受住在这座城里。到那时怎么办？」
@@ -7161,8 +7113,6 @@ And Cortwright Burr put his hand up over the edge of the parapet, between them.
 「我不知道。」她老老实实地答。
 
 而科特赖特·伯尔的一只手，从矮墙边沿探了上来，正插在两人中间。
-
----
 
 ===Original===
 Sollenar stared down at the straining knuckles, holding the entire weight of the man dangling against the sheer face of the building. There was a sliding, rustling noise, and the other hand came up, searched blindly for a hold and found it, hooked over the stone. The fingers tensed and rose, their tips flattening at the pressure as Burr tried to pull his head and shoulders up to the level of the parapet.
@@ -7182,7 +7132,7 @@ Bone splintered against the stone. When the knuckles were broken the hands insta
 
 「贝丝，离开我！快离开我，求你了！」鲁弗斯·索莱纳放声喊道。
 
-### III
+### III / 三
 
 ===Original===
 Rufus Sollenar paced his office, his hands held safely still in front of him, their fingers spread and rigid.
@@ -7235,13 +7185,12 @@ Levier’s eyebrows arched. “He holds a little stock. He has entrée. But he�
 “Oh, I’ll do better than that,” Sollenar said. “I’ll go and talk to him a while. Excuse me, Levier.” And only then did he turn around, already started on his first pace toward the man.
 
 ===Chinese===
+
 「趣味不大高，是吧？」
 
 「您自己看吧。」
 
 「哦，那我就不止是看看了，」索莱纳说，「我要过去同他谈上一阵。失陪，勒维耶。」直到这时他才转过身来，第一步已经朝那人迈了出去。
-
----
 
 ===Original===
 But Cortwright Burr was only a pasteboard imitation of himself as Sollenar had come to know him. He stood to one side of the doorway, dressed in black and crimson robes, with black leather gauntlets on his hands, carrying a staff of weathered, natural wood. His face was shadowed by a sackcloth hood, the eyes well hidden. His face was powdered gray, and some blend of livid colors hollowed his cheeks. He stood motionless as Sollenar came up to him.
@@ -7280,6 +7229,7 @@ Someone followed him down the corridor to the elevators. Sollenar did not look b
 “I have another appointment with you now,” Ermine said at his elbow.
 
 ===Chinese===
+
 「哦，不，不，科特赖特，」索莱纳轻声说，「不，你说得对——我招架不住这个。」
 
 他转身，向满堂宾客一躬。「晚安！」他朗声喊道，径直走出舞厅。
@@ -7287,8 +7237,6 @@ Someone followed him down the corridor to the elevators. Sollenar did not look b
 有人跟着他沿走廊走向电梯。索莱纳没有回头。
 
 「我现在和您又有一个预约了。」厄明在他肘边说。
-
----
 
 ===Original===
 They reached the pedestrian level. Sollenar said: “There’s a café. We can talk there.”
@@ -7342,6 +7290,7 @@ Ermine looked up, his eyes twinkling. “Laissez faire? Mr. Sollenar, do you ha
 “Money?” Ermine tittered. “For me? Do you know the conditions of my employment?”
 
 ===Chinese===
+
 「我要你帮忙。你已经参谋过，伯尔得了什么东西。那东西还在他的办公楼里，在哪个角落。你有的是门路。我们把它弄到手。」
 
 「自由放任，索莱纳先生。我到访，是以顾问的身份。再多的，我无能为力。」
@@ -7349,8 +7298,6 @@ Ermine looked up, his eyes twinkling. “Laissez faire? Mr. Sollenar, do you ha
 「若在我这份事业里给你入上一股，你能多出点力吗？」
 
 「钱？」厄明吃吃一笑。「给我？您知道我受雇的条件吗？」
-
----
 
 ===Original===
 If he had thought, Sollenar would have remembered. He reached out tentatively. Ermine anticipated him.
@@ -7382,7 +7329,7 @@ He opened his costume, took out his omnipresent medical kit, and sprayed coagula
 
 他解开化装服，取出那须臾不离身的医药包，往小臂的伤口上喷了凝血剂。收好药包，整了整衣装，他信步走下索莱纳方才狂奔而过的那条梯道。他抬起手臂，一辆出租车翩然降落在他身旁。他向司机亮出一张卡片，车身便载着他腾空而起，车灯打出刺目的优先灯式，速度远超索莱纳那辆车法定限速许可的上限。
 
-### IV
+### IV / 四
 
 ===Original===
 Long Island Facility vaulted at the stars in great kangaroo-leaps of arch and cantilever span, jeweled in glass and metal as if the entire port were a mechanism for navigating interplanetary space. Rufus Sollenar paced its esplanades, measuring his steps, holding his arms still, for the short time until he could board the Mars rocket.
@@ -7464,6 +7411,7 @@ Ermine sighed. “Up to this moment, I had thought perhaps you might still salva
 Sollenar laughed. Then he stole a glance at Burr’s corner.
 
 ===Chinese===
+
 索莱纳朝厄明转过来一个狰狞的笑。「我把他打成了碎片。你要是把他的脸剥下来，就能看见。」
 
 厄明叹了口气。「直到此刻之前，我还以为您的局面或许尚可挽救。」
@@ -7473,8 +7421,6 @@ Sollenar laughed. Then he stole a glance at Burr’s corner.
 「是兴趣。你们的世界的任何一角，我都无从参与。感激吧，索莱纳先生。我早已不是多年前同 I.A.B. 签下合约时那个轻信的人了。」
 
 索莱纳大笑。随后他偷眼瞟了一下伯尔的那个角落。
-
----
 
 ===Original===
 The ship came down at Abernathy Field, in Aresia, the Terrestrial city. Industrialized, prefabricated, jerry-built and clamorous, the storm-proofed buildings huddled, but huddled proudly, at the desert’s edge.
@@ -7540,6 +7486,7 @@ He commandeered a private desk, a firearm and immediate time on the I.A.B. inter
 There was no point in waiting for comment to wend its way back from Earth. Ermine left. He went to a cab rank and paid the exorbitant fee for transportation outside Aresian city limits.
 
 ===Chinese===
+
 片刻之后，厄明站起身来。索莱纳的车已去得远了。厄明耸耸肩，去了本地广播电台。
 
 他征用了一张专用书桌、一支枪，和 I.A.B. 内部专线接往地球的即时通话权。等他那边的办公室把通话确认传回来，他报告道：
@@ -7547,8 +7494,6 @@ There was no point in waiting for comment to wend its way back from Earth. Ermin
 「索莱纳正在去火星人城市的路上。他想要一台伯尔装置的复制品——当然了，他杀伯尔的时候，已经把原件砸了个稀烂。我会跟进去，作最终处置。我先前报告的神志错乱正在急速恶化。如今他的应答，几乎全然错乱失当。来的航班上，他似乎一直盯着一只空座位上的什么东西。旁人同他说话，他明显常听成全然无关的另一回事。我预计搭接下来几班航机之一返回。」
 
 等着地球方面的意见一路迂回传来，毫无意义。厄明离开了。他走到出租车候客处，付下高昂的车资，要去阿雷西亚市界之外。
-
----
 
 ===Original===
 Close at hand, the Martian city was like a welter of broken pots. Shards of wall and roof joined at savage angles and pointed to nothing. Underfoot, drifts of vitreous material, shaped to fit no sane configuration, and broken to fit such a mosaic as no church would contain, rocked and slid under Sollenar’s hurrying feet.
@@ -7580,7 +7525,7 @@ A sounding strip ran down the doorjamb. He scratched his fingernails sharply alo
 
 门柱上垂下来一条传声带。他用指甲在上面狠狠刮了一记，放大了的震动顺着空心的墙壁传遍全屋，把他求入门内的声音震得格格作响。
 
-### V
+### V / 五
 
 ===Original===
 The door opened, and Martians stood looking. They were spindly-limbed and slight, their faces framed by folds of leathery tissue. Their mouths were lipped with horn as hard as dentures, and pursed, forever ready to masticate. They were pleasant neither to look at nor, Sollenar knew, to deal with. But Cortwright Burr had done it. And Sollenar needed to do it.
@@ -7679,6 +7624,7 @@ Sollenar looked closely at the Martian. “What kind of stories?”
 “He stole those patents! He couldn’t have used them on Earth.”
 
 ===Chinese===
+
 「哦，它让人给自己讲故事。」
 
 索莱纳凑近了端详那火星人。「什么样的故事？」
@@ -7686,8 +7632,6 @@ Sollenar looked closely at the Martian. “What kind of stories?”
 「随便哪种。」那火星人不动声色地说。「伯尔把想要的样子告诉了我们。他随身带着一个地球人装置的图纸——那装置靠屏幕上的画面和播出的声响，来传递讲给受众的故事细节。」
 
 「那些专利是他偷的！在地球上他根本用不成。」
-
----
 
 ===Original===
 “And why should he? Our device needs to convey no precise details. Any mind can make its own. It only needs to be put into a situation, and from there it can do all the work. If an auditor wishes a story of contact with other sexes, for example, the projector simply makes it seem to him, the next time he is with the object of his desire, that he is getting positive feedback﻿—that he is arousing a similar response in that object. Once that has been established for him, the auditor may then leave the machine, move about normally, conduct his life as usual﻿—but always in accordance with the basic situation. It is, you see, in the end a means of introducing system into his view of reality. Of course, his society must understand that he is not in accord with reality, for some of what he does cannot seem rational from an outside view of him. So some care must be taken, but not much. If many such devices were to enter his society, soon the circumstances would become commonplace, and the society would surely readjust to allow for it,” said the English-speaking Martian.
@@ -7697,6 +7641,7 @@ Several of the bystanders clacked sounds out to each other. Sollenar looked at t
 “And the device you gave Burr,” he asked the engineer, neither calmly nor hopefully. “What sort of stories could its auditors tell themselves?”
 
 ===Chinese===
+
 「他又何必用得着？我们的装置不需要传递任何精确的细节。随便哪个头脑，都能自己造出细节来。只需把它放进一个情境，从那儿起，余下的活计它全能自己包办。譬如说，受众若想要一个与别的性别接触的故事，投射器只需让他在下一次与心上人相处时，觉得自己正得到正向的反馈——觉得自己正在对方身上激起类似的反应。这一层一旦在他心里立住，受众便可以离开机器，照常走动，照常过日子——只是永远遵照那个基本情境。您看，归根结底，这是一套把秩序引进他现实观的手段。当然，他那个社会必须明白，他与现实并不合拍，因为从旁人眼里看，他做的有些事没法显得合乎理性。所以须得小心一二，但不必太多。倘若许多这样的装置进入他的社会，这样的境况很快就会司空见惯，社会也必定会重新调整，把它容纳进去。」说英语的火星人道。
 
 「这机器能在受众心里造出任何想要的情境？」
@@ -7706,8 +7651,6 @@ Several of the bystanders clacked sounds out to each other. Sollenar looked at t
 几个旁观者彼此咔哒作声。索莱纳眯起眼打量他们。这些人里头，明摆着不止一个会说英语的。
 
 「那么你们给伯尔的那台，」他问那位工程师，语气既不平静，也谈不上指望。「它的受众们，能给自己讲什么样的故事？」
-
----
 
 ===Original===
 The Martian cocked his head again. It gave him the look of an owl at a bedroom window. “Oh, there was one situation we were particularly instructed to include. Burr said he was thinking ahead to showing it to an acquaintance of his.
@@ -7746,6 +7689,7 @@ The Martian engineer cocked his head. “But your dream is over, Mr. Sollenar,�
 “Quite so. But you to your purposes and I to mine. Now give me one of those projectors. And set it to predispose a situation I am about to specify to you. Take however long it needs. The audience is a patient one.” He laughed, and tears gathered in his eyes.
 
 ===Chinese===
+
 索莱纳把双手深深插进口袋，掏出钞夹、零钱、钥匙、镶宝石的收音机；凡在身上的，都翻出来丢在地上，听硬币滚动的声响。
 
 「但愿我带来的还不止这些。」他笑了。「但愿我带的数目，抵得上外头那个人开枪打死我之后，将从我身上起走的那一笔。」
@@ -7753,8 +7697,6 @@ The Martian engineer cocked his head. “But your dream is over, Mr. Sollenar,�
 那火星工程师歪了歪头。「可您的梦已经完了，索莱纳先生。」他干巴巴地咔哒了一声。「不是吗？」
 
 「正是。不过你们有你们的用意，我有我的。现在，给我一台投射器。把它预置成我马上要向你们指定的那个情境。需要多久，尽管花多久。观众是有耐心的。」他笑了，眼泪在眼眶里聚拢来。
-
----
 
 ===Original===
 Mr. Ermine waited, isolated from the cold, listening to hear whether the rifle stock was slipping out of his fingers. He had no desire to go into the Martian building after Sollenar and involve third parties. All he wanted was to put Sollenar’s body under a dated marker, with as little trouble as possible.
@@ -8066,7 +8008,7 @@ Each time the hope dies, I tell my men: “Go home, now. Rest.” And they go ho
 
 ## Die, Shadow! / 死吧，影子！
 
-### I
+### I / 一
 
 ===Original===
 *I’ve come a long, long way to die alone*, David Greaves thought as *Defiance* tumbled through the misty shroud of Venus, hopelessly torn apart by the explosion in her engines. On the console in front of him, the altimeter was one of the last few meaningful instruments, and it told him there were only a few tortured miles remaining before the ship he had brought this far﻿—had spent his fortune in building when no government would yet consider risking a manned rocket on his flight﻿—would smash down to its doom on a planet no man had ever walked.
@@ -8122,7 +8064,7 @@ Of sleep so slow, so majestic, that only the eternally ageless body might testif
 
 那睡眠如此缓慢，如此庄严，唯有那永恒不老的躯体，还能为生命作证。那睡眠没有尽头，没有动弹，直到……
 
-### II
+### II / 二
 
 ===Original===
 The woman﻿—the sensuous ivory-skinned woman with eyes like dark jewels and hair like midnight framing her red-lipped face﻿—kissed him again and then drew back to touch his cheek.
@@ -8283,7 +8225,7 @@ Greaves frowned. “If you were a man, once, you might remember how that feels.�
 
 「哦，我记得，我记得。还有，明天我们就开战，凡人。」梅隆笑着弯下身，拾起他丢弃的那张皮。他攥住皮的腰身处一把团进拳里，朝崇拜者们漫不经心地挥了挥。他大步走向远墙时，他们惊恐地呜咽着缩了回去。到了墙边，他把那件白晃晃、翻飞着的东西往上一抛，自己化作一片云，穿石而过。也许在墙的另一面，他又套上了人形。格里夫斯说不准。太阳已经落了，只有远方地平线上还燃着一点余光。火把在怪兽庭院里摇曳将熄，崇拜者们匆匆拾级而上，出了神庙，四散而去。
 
-### III
+### III / 三
 
 ===Original===
 Greaves, Adelie and Vigil stood beside the beast-couch. “All right,” Greaves said. “Now there are things I want to know, and I want no quarrels, Vigil.”
@@ -8504,7 +8446,7 @@ And that from the old man was enough to bring back the first scarlet edge of the
 
 「闭上嘴！」格里夫斯喝令他。「明天我还得去跟梅隆交手，我不想再从你嘴里听到一个字。找点无用的事做去。阿黛莉，我要洗澡，要吃的喝的。马上！」
 
-### IV
+### IV / 四
 
 ===Original===
 During the night, he asked Adelie: “I’m supposed to fight him with my hands, is that it? Or with simple weapons of some kind? And this will prove to the worshippers all over the Universe or to the Shadows that either my or Mayron’s way of life is right?”

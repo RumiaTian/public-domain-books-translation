@@ -1,12 +1,4 @@
 ## Californian Summer Pictures / 加利福尼亚夏日图景
-===Original===
-
-
-
-===Chinese===
-
-加利福尼亚夏日图景
-
 ### The Foot-Hill Resort / 山麓度假胜地
 ===Original===
 

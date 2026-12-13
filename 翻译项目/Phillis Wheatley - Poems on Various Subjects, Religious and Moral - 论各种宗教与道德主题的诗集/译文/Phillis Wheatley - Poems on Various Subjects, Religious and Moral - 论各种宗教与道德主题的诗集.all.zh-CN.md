@@ -56,7 +56,7 @@ The following poems were written originally for the amusement of the author, as 
 As her attempts in poetry are now sent into the world, it is hoped the critic will not severely censure their defects; and we presume they have too much merit to be cast aside with contempt, as worthless and trifling effusions.
 
 ===Chinese===
-如今这些诗歌习作既已问世，还望批评家不至于严苛地苛责其缺陷；我们相信它们尚有足够的可取之处，不至被视作无谓浅薄的率尔之作，而遭人鄙弃。
+如今这些诗歌习作既已问世，还望批评家不至于严辞苛责其缺陷；我们相信它们尚有足够的可取之处，不至被视作无谓浅薄的率尔之作，而遭人鄙弃。
 
 ===Original===
 As to the disadvantages she has laboured under, with regard to learning, nothing needs to be offered, as her master’s letter in the following page will sufficiently show the difficulties in this respect she had to encounter.
@@ -88,7 +88,7 @@ Phillis was brought from Africa to America, in the year 1761, between seven and 
 As to her writing, her own curiosity led her to it; and this she learnt in so short a time, that in the year 1765, she wrote a letter to the Rev. Mr. Occom, the Indian Minister, while in England.
 
 ===Chinese===
-至于书写，是她自己的好奇心引她入门的；且她在极短的时间内便已学会，以至于 1765 年，正当印第安牧师奥卡姆牧师（the Rev. Mr. Occom）旅居英国之时，她给他写了一封信。
+至于书写，是她自己的好奇心引她入门的；且她在极短的时间内便已学会，以至于 1765 年，正当印第安传道人奥卡姆牧师（the Rev. Mr. Occom）旅居英国之时，她给他写了一封信。
 
 ===Original===
 She has a great inclination to learn the Latin tongue, and has made some progress in it. This relation is given by her master who bought her, and with whom she now lives.
@@ -328,7 +328,7 @@ And in immense perdition sinks the soul.
 慈悲之父啊，正是你恩惠的手
 将我平安地带离那黑暗的居所。
 
-学子们，你们蒙受了天赋，得以测览
+学子们，你们蒙受了天赋，得以观测
 高天，得以遍历寥廓的太空，
 并观察诸旋转世界的体系。
 更有幸的是，科学的子嗣啊，你们领受
@@ -613,8 +613,8 @@ Till life divine re-animates his dust.
 他白白地赐给那熙攘的众人，
 他们曾何等乐于聆听他的唇音。
 
-“接受他吧，你们愁苦的人，作你唯一的善，
-“接受他吧，你们饥馁的罪人，作你的食粮；
+“接受他吧，你们愁苦的人，作你们唯一的善，
+“接受他吧，你们饥馁的罪人，作你们的食粮；
 “干渴的人啊，来这赐生命的活泉，
 “传道人啊，以他作你们欢欣的主题；
 “接受他吧，我亲爱的美洲人，他说，
@@ -707,7 +707,7 @@ Shall join your happy babe to part no more.
 抑住眼泪吧，停了这凄切的悲叹。
 她已脱离这满是罪恶、网罗与苦痛的世界，
 你们为何还愿女儿重回其间？
-不——顺服地躬身吧。让盼望节制你的忧伤，
+不——顺服地躬身吧。让盼望节制你们的忧伤，
 遏住灵魂中翻腾的激荡。
 顺境与逆境中都要安然，
 敬拜那赐予又收取的神；
@@ -820,7 +820,7 @@ And better suited to th’ immortal mind.
 尽管千万人死去，作你统治的臣仆：
 青春不能，学识不能，爱的纽带不能，
 世间任何事物都撼不动你燧石的心。
-要把朋友、把配偶从你致命的镖箭下救出，
+要把朋友、把配偶从他致命的镖箭下救出，
 我们徒然恳求坟墓的君主。
 美丽的哀悼者，看你所爱的伦纳德安卧在那里，
 深沉难透的阴影在他身上铺覆；
@@ -1585,7 +1585,7 @@ What songs should rise, how constant, how divine!
 时而耽于欢愉，时而志在复仇，
 煎熬的情潮挣扎着寻求出口。
 是什么大能，人啊！把你的理性复原，
-它曾在夜的长夜里中断？
+它曾在漫漫长夜里中断？
 是什么隐秘之手把心智的队列交还，
 又把你淬炼一新的活力奉还？
 人啊，你当从心中升起何等的感恩！
@@ -1797,7 +1797,7 @@ To dry thy tears how longs the heav’nly muse!
 安慰我们的忧伤也是你的职分；
 如今忧伤压在你的心头，
 请容缪斯奉上一剂暖心之酒；
-谁能拒绝把你最温柔的扶助相授？
+谁能拒绝向你献上最温柔的扶助？
 天上的缪斯多么渴望拭干你的泪流！
 
 ## An Hymn to the Morning / 晨曦颂
@@ -2048,7 +2048,7 @@ Feels himself shelter’d from the wrath divine!
 缪涅墨在我们夜间的异象里倾出
 她秘密宝库的丰盛珍藏；
 她自高天振起无声的翅翼疾飞，
-掠过菲碧的国度，夜之美丽的执政；
+掠过福柏的国度，夜之美丽的执政；
 她以铺陈的万千意象的盛装，
 援助那心醉神扬的诗人，
 穿过心智的无垠疆域，
@@ -2161,7 +2161,7 @@ Cease then, my song, cease the unequal lay.
 你奇妙的作为以美的次第陈列，
 都见证你的手何等大有能力。
 
-请从赫利孔光辉的高处垂听，
+请从赫利孔山光辉的高处垂听，
 神圣的歌班啊，善待我的尝试：
 要以忠实的舌头传述她的荣光，
 绽放的诸惠德啊，在我的歌中得胜凯旋。
@@ -2210,7 +2210,7 @@ Cease then, my song, cease the unequal lay.
 我或可看见那白昼的君王，
 群山的峰尖都镀着流光的金黄，
 但我依依不舍地离开这悦目的景象，
-那是幻想着意装点、取悦缪斯的衣裳；
+那是幻想为取悦缪斯而着意装点的风光；
 严酷的冬天不许我高翔，
 北方的风暴浇熄升腾的火光；
 它们冻僵幻想之海奔涌的潮水，
@@ -2557,7 +2557,7 @@ With shouts of joy the country rings around.
 用天国的火充满我的胸臆。
 
 看哪，她从牙买加炽热的海岸启程，
-宛如那繁花爱侣的美丽母亲，
+宛如那如花诸爱神的美丽母亲，
 当女神自高天以她的手
 扇起柔风，翩然降临大地；
 她这样斜倚在尼普顿的水国之上
@@ -2703,8 +2703,8 @@ On harps of gold to tune immortal lays,
 And to your God immortal anthems raise.
 
 ===Chinese===
-倾覆的哀伤此刻要我的歌：
-这倾覆的哀伤自死亡而生。
+滔天的哀伤此刻要我的歌：
+这滔天的哀伤自死亡而生。
 何以泪流？何以心被悲伤压重？
 何以声声叹息起伏于慈亲的胸中？
 兄弟哭泣，不幸的姊妹们加入
@@ -2939,7 +2939,7 @@ And own thy work, great Ruler of the skies!
 与浩瀚的大西洋——并非初次扬帆：
 你受损的健康命你起身，
 离别这荒寒的地域与严酷的天穹，
-那里凛冽的风送走逝去的寒冬，
+那里凛冽的风召回逝去的寒冬，
 大自然在狂怒的疾风中战栗。
 
 啊，你这包围大地的惊人大海，
@@ -3164,7 +3164,7 @@ The sire of gods and men address’d,
 并在那里奠立他的王国：
 众神与人之父把他紧拥胸前，
 向他这样说道，
-“我的儿子，我天国的佳丽！
+“我的儿子，我天国的俊彦！
 
 ### III / 三
 
@@ -3235,7 +3235,7 @@ With ev’ry heav’nly Art.
 或这样的友谊难道不能打动
 一颗温柔的人心？
 不朽的友谊戴着月桂冠，
-含笑的三惠神环拥着她，
+含笑的美惠三女神环拥着她，
 带着每一样天国的技艺。
 
 ## To the Honourable T. H. Esq.; On the Death of His Daughter / 致尊敬的T. H.先生，悼其爱女
@@ -3813,7 +3813,7 @@ In her embrace she sees her daughter die.
 “在她僵直的头发上不留痕迹。
 “血色离开了她的脸：在从她双颊
 “涌出的泪洪中，她的眼球完全凝定。
-“她的舌头与上颚都变得顽固，
+“她的舌头与上颚都变得僵硬，
 “凝结的血脉不再知晓动静；
 “颈项、手臂与双脚的功能尽失，
 “连她的脏腑也硬化成石：
@@ -3953,7 +3953,7 @@ That fain thy soul to heav’nly scenes would raise.
 尘世的景象，荣华如何飞逝，
 忘了自己的光彩，俯首就死！
 谁曾逃脱你，除了古时的圣徒5——
-圣史所载洪水之前的那些人，
+圣史所载洪水之前的那一位，
 还有那伟大的先知6，火马火车载他
 离开以利沙的视线，直上天国光明的门庭；
 他惊异地望着那辉煌的车驾，
@@ -3982,7 +3982,7 @@ That fain thy soul to heav’nly scenes would raise.
 我所述说的荣光才会与她错过；
 或她的仁慈才会被人遗忘——
 那曾拭去苦难眼中滚落的泪的仁慈。
-每当逆境的逆风一起吹刮，
+每当命运的逆风吹刮，
 损失迭着损失7、苦难迭着苦难，
 她都安详平静，伏在她父的手下，
 顺服于那神圣的命令。

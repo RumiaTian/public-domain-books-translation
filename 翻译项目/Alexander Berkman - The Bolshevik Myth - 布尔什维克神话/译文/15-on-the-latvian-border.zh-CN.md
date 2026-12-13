@@ -1,11 +1,4 @@
 ## XIV On the Latvian Border / XIV 在拉脱维亚边境
-===Original===
-
-
-
-===Chinese===
-
-​
 
 ### I / I
 

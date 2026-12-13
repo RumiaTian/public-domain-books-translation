@@ -1,4 +1,4 @@
-## XIII
+## XIII / 第十三章
 
 ===Original===
 Ross swayed against a guard, was fended off, and bounced against the wall as the man shouted words Ross could not understand. A determined roar from the leader brought a semblance of order, but it was plain that they had not been expecting this. Ross was hustled out of the room back to his cell. His guards were opening the cell door when a second shock was felt and he was thrust into safekeeping with no ceremony.

@@ -4,7 +4,7 @@
 “Tired,” said Scylla, changing her dress, and leaving that to stare out at the wood﻿—“Tired of your wretched beauty, your rearrangements of light on a leaf.”
 
 ===Chinese===
-“腻了，”斯库拉（Scylla）说，一边换着衣裳，把换下的那件撂在那里，由它去瞪着外面的树林——“腻了你这恼人的美，腻了你把光在一片叶子上排来布去的把戏。”
+“腻了，”斯库拉（Scylla）说，一边换着衣裳，随即停下手，望向窗外的树林——“腻了你这恼人的美，腻了你把光在一片叶子上排来布去的把戏。”
 
 ===Original===
 “Bored,” said Picus, who had gone to meet Clarence and missed him. And he meant sad. And Clarence, giving Nanna a hand skinning the rabbits he had shot, looked at his bloody hands: “I suppose I’ve got a broken heart and these wretched feelings come in through the holes.”

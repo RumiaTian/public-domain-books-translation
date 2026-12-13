@@ -63,9 +63,6 @@ Considerably moved, Mr. Mulliner ordered a hot Scotch with a slice of lemon.
 「你的兄弟威尔弗雷德出了什么事？他被变成龙虾了吗？」
 
 「没有，」穆勒先生说，一双坦率的蓝眼睛盯住发问的人，「他没有。我大可以假装他被变成了龙虾，那再容易不过；可我一向奉行——而且永远奉行——只讲不加粉饰的实话这条原则。我的兄弟威尔弗雷德，只不过是有一段相当离奇的遭遇。」
-
----
-
 ===Original===
 My brother Wilfred (said Mr. Mulliner) is the clever one of the family. Even as a boy he was always messing about with chemicals, and at the University he devoted his time entirely to research. The result was that while still quite a young man he had won an established reputation as the inventor of what are known to the trade as Mulliner’s Magic Marvels﻿—a general term embracing the Raven Gipsy Face-Cream, the Snow of the Mountains Lotion, and many other preparations, some designed exclusively for the toilet, others of a curative nature, intended to alleviate the many ills to which the flesh is heir.
 
@@ -162,7 +159,7 @@ But, some days after his return to London, whither the girl had preceded him, he
 ===Chinese===
 然而，回到伦敦几天之后——姑娘已先他一步回城去了——他有了回味她这番话的机会。他正坐在书房里，琢磨一种专治金丝雀郁悒症的药剂，仆人递进来一张名片。
 
-「贾斯珀·ffinch-ffarrowmere 从男爵（Bart.），」他念道。这名字他感到陌生。
+「贾斯珀·芬奇-法罗米尔（ffinch-ffarrowmere）从男爵（Bart.），」他念道。这名字他感到陌生。
 
 「请这位先生进来，」他说。不一会儿，进来一位极胖的男人，一张宽阔的粉红脸。威尔弗雷德觉得，这张脸天生的表情本该是乐呵呵的，此刻却十分严肃。
 
@@ -293,9 +290,6 @@ It was the sound of a woman sobbing.
 不一会儿，正逡巡间，楼上一扇窗户里传出一阵声音，令他如雕像般僵住，双手紧攥，攥得指节用力到泛白。
 
 那是一个女人的啜泣声。
-
----
-
 ===Original===
 Wilfred spent a sleepless night, but by morning he had formed his plan of action. I will not weary you with a description of the slow and tedious steps by which he first made the acquaintance of Sir Jasper’s valet, who was an *habitué* of the village inn, and then by careful stages won the man’s confidence with friendly words and beer. Suffice it to say that, about a week later, Wilfred had induced this man with bribes to leave suddenly on the plea of an aunt’s illness, supplying﻿—so as to cause his employer no inconvenience﻿—a cousin to take his place.
 
@@ -334,7 +328,7 @@ Lurking in the shadows, he followed the baronet to the top of the house. Sir Jas
 So did Wilfred. He had seen what he had wanted to see, discovered what he had wanted to discover. He returned to the servants’ hall, and under the gloomy eyes of Murgatroyd began to shape his plans.
 
 ===Chinese===
-一天，他正在光线昏暗的过道里潜行，看见贾斯珀爵士双手端着一只满满的托盘上楼来。托盘里有一只烤面包架、白葡萄酒半瓶（bot.）、胡椒、盐、蔬菜（veg.），还有一个盖着盖的碟子，威尔弗雷德小心地嗅了嗅，断定里头是一块肉排。
+一天，他正在光线昏暗的过道里潜行，看见贾斯珀爵士双手端着一只满满的托盘上楼来。托盘里有一只烤面包架、半瓶白葡萄酒、胡椒、盐、蔬菜，还有一个盖着盖的碟子，威尔弗雷德小心地嗅了嗅，断定里头是一块肉排。
 
 他藏身暗影，跟着从男爵一路到了宅子顶层。贾斯珀爵士在三楼一扇门前停下。他敲了敲门。门开了，一只手伸出来，托盘不见了，门又关上，从男爵走开了。
 
@@ -389,9 +383,6 @@ It is not too much to say that Wilfred Mulliner was nonplussed. The brain which 
 那又如何弄到手呢？
 
 可以毫不夸张地说，威尔弗雷德·穆勒一筹莫展了。这颗大脑，曾因一项发现而震动过整个科学界——把稍浓的氧与钾混合，再兑上一泼三硝基甲苯和一丁点陈年白兰地，所得之物便可冒充香槟，在美国以每箱一百五十美元的价钱出售——如今也不得不承认自己束手无策。
-
----
-
 ===Original===
 To attempt to analyse the young man’s emotions, as the next week dragged itself by, would be merely morbid. Life cannot, of course, be all sunshine: and in relating a story like this, which is a slice of life, one must pay as much attention to shade as to light: nevertheless, it would be tedious were I to describe to you in detail the soul-torments which afflicted Wilfred Mulliner as day followed day and no solution to the problem presented itself. You are all intelligent men, and you can picture to yourselves how a high-spirited young fellow, deeply in love, must have felt; knowing that the girl he loved was languishing in what practically amounted to a dungeon, though situated on an upper floor, and chafing at his inability to set her free.
 
@@ -404,7 +395,7 @@ His eyes became sunken. His cheekbones stood out. He lost weight. And so noticea
 “How the devil, Straker,” he said﻿—for this was the pseudonym under which Wilfred was passing﻿—“do you manage to keep so thin? Judging by the weekly books, you eat like a starving Eskimo, and yet you don’t put on weight. Now I, in addition to knocking off butter and potatoes, have started drinking hot unsweetened lemon-juice each night before retiring: and yet, damme,” he said﻿—for, like all baronets, he was careless in his language﻿—“I weighed myself this morning, and I was up another six ounces. What’s the explanation?”
 
 ===Chinese===
-他眼窝深陷，颧骨凸出，体重见轻。体格上的这番变化实在显眼，以致有一天晚上，贾斯珀·ffinch-ffarrowmere 爵士竟以毫不掩饰的艳羡口吻议论起了这件事。
+他眼窝深陷，颧骨凸出，体重见轻。体格上的这番变化实在显眼，以致有一天晚上，贾斯珀·芬奇-法罗米尔爵士竟以毫不掩饰的艳羡口吻议论起了这件事。
 
 「你到底见什么鬼，斯特雷克（Straker），」他说——威尔弗雷德眼下正是顶着这个化名——「能一直保持这么瘦？照每周的伙食账本看，你吃得像个饿慌了的爱斯基摩人，却一点不长肉。再看我，除了戒掉黄油和土豆，每晚睡前还喝热的不加糖柠檬水：可是见鬼，」他说——他和所有从男爵一样，说话不大检点——「今天早晨我称了体重，又涨了六盎司。这作何解释？」
 
@@ -434,14 +425,11 @@ The baronet wheezed plaintively.
 “Well, I’ll tell you one thing,” said the baronet, “I’m getting down one of those indoor Turkish Bath cabinet-affairs from London; and if that doesn’t do the trick, I give up the struggle.”
 
 ===Chinese===
-「这件事我仔细研究过，」他说，「它算得上世界七大奇迹之一。你见过胖的贴身男仆吗？当然没有。别人也没见过。天底下压根儿没有胖男仆这种东西。可是男仆一天到晚，几乎没有一刻不在吃。他六点半起床，七点便在用咖啡和黄油烤面包。八点用早餐：麦片粥、奶油、鸡蛋、咸肉、果酱、面包、黄油、更多的鸡蛋、更多的咸肉、更多的果酱、更多的茶、更多的黄油，末了以一片冷火腿和一条沙丁鱼收尾。十一点用「午前茶」，内容为咖啡、奶油、更多的面包、更多的黄油。一点用午餐——一顿丰盛的饭，各式淀粉食物应有尽有，外加大量啤酒。要是波尔图酒够得着，还要来点波尔图酒。三点，一顿小食。四点，又一顿小食。五点，茶和黄油烤面包。七点——正餐，多半有粉糯的土豆，必定有更多的啤酒。九点，再来一顿小食。十点半上床就寝，随身带一杯牛奶和一碟饼干，以防夜里饿着。可他依旧细得像根豆角，而我呢，节食多年，称起来足有二百一十七磅，下巴还在长出第三个多余的来。这些都是不解之谜呀，斯特雷克。」
+「这件事我仔细研究过，」他说，「它算得上世界七大奇迹之一。你见过胖的贴身男仆吗？当然没有。别人也没见过。天底下压根儿没有胖男仆这种东西。可是男仆一天到晚，几乎没有一刻不在吃。他六点半起床，七点便在用咖啡和黄油烤面包。八点用早餐：麦片粥、奶油、鸡蛋、咸肉、果酱、面包、黄油、更多的鸡蛋、更多的咸肉、更多的果酱、更多的茶、更多的黄油，末了以一片冷火腿和一条沙丁鱼收尾。十一点用『午前茶』，内容为咖啡、奶油、更多的面包、更多的黄油。一点用午餐——一顿丰盛的饭，各式淀粉食物应有尽有，外加大量啤酒。要是波尔图酒够得着，还要来点波尔图酒。三点，一顿小食。四点，又一顿小食。五点，茶和黄油烤面包。七点——正餐，多半有粉糯的土豆，必定有更多的啤酒。九点，再来一顿小食。十点半上床就寝，随身带一杯牛奶和一碟饼干，以防夜里饿着。可他依旧细得像根豆角，而我呢，节食多年，称起来足有二百一十七磅，下巴还在长出第三个多余的来。这些都是不解之谜呀，斯特雷克。」
 
 「是的，贾斯珀爵士。」
 
 「好吧，有一件事我告诉你，」从男爵说，「我要从伦敦弄一台那种家用土耳其浴柜之类的玩意儿下来；要是那玩意儿也不管用，我就放弃这场斗争了。」
-
----
-
 ===Original===
 The indoor Turkish Bath duly arrived and was unpacked; and it was some three nights later that Wilfred, brooding in the servants’ hall, was aroused from his reverie by Murgatroyd.
 
@@ -696,7 +684,7 @@ Wilfred wheeled sharply. In the doorway stood Sir Jasper ffinch-ffarrowmere. He 
 
 「不！」一声雷霆般的怒吼。
 
-威尔弗雷德猛地转身。门口站着贾斯珀·ffinch-ffarrowmere 爵士。他浑身裹着一条浴巾，露在外面的部分红得发亮。他身后站着管家默加特罗伊德，手里摆弄着一根马鞭。
+威尔弗雷德猛地转身。门口站着贾斯珀·芬奇-法罗米尔爵士。他浑身裹着一条浴巾，露在外面的部分红得发亮。他身后站着管家默加特罗伊德，手里摆弄着一根马鞭。
 
 「没想到会看见我吧？」
 
@@ -821,9 +809,6 @@ There is little to add. Murgatroyd is now the most lissom butler in Yorkshire. S
 
 ===Chinese===
 要补充的不多了。默加特罗伊德如今是全约克郡最身轻如燕的管家。贾斯珀爵士的体重降到了十五英石以下，正盘算着重新拾起打猎。威尔弗雷德与安杰拉已结为夫妇；据悉，芬奇村老教堂的婚礼钟声，从来不曾鸣出过比那年六月早晨更欢快的一串钟乐——那天早晨，安杰拉向她的爱人仰起一张脸，脸上的棕色分布得如古董核桃木桌面一般均匀，对牧师的提问「安杰拉，你可愿接受这位威尔弗雷德？」娇羞地答了一声「我愿意」。他们如今有了两个漂亮的娃娃——小号的，也就是珀西瓦尔，在苏塞克斯一所预备学校念书；大号的，也就是费迪南德，在伊顿公学。
-
----
-
 ===Original===
 Here Mr. Mulliner, having finished his hot Scotch, bade us farewell and took his departure.
 

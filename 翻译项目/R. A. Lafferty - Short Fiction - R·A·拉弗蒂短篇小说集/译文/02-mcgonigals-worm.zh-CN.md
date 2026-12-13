@@ -32,8 +32,6 @@ When it did reach the public a week later, though, it was greeted with hoots of 
 
 不过一周后消息当真传到公众那里时，迎接它的是一片哄笑。人们不信。
 
----
-
 ===Original===
 “The cataloguing of evidence becomes tiresome,” said Director Concord of the newly originated Palingenesia Institute. “The facts are incontrovertible. There has been a loss of the power to conceive in sea squirt, lancelet, hag fish, skate, sea cat, fish, frog, alligator, snake, turtle, seal, porpoise, mouse, bat, bird, hog, horse, monkey, and man. It happened suddenly, perhaps instantaneously. We cannot find the cure. Yet it is almost certain that those children already in the womb will be the last ever born on Earth. We do not know whether it is from a natural cause or an enemy has done this to us. We have, for ten months, tested nearly everything in the world and we have found no answer. Yet, oddly enough, there is no panic.”
 
@@ -83,8 +81,6 @@ The Cosmic Causes Council had by no means come to a dead end. It had come to so 
 “那失灵会不会是仇家干的？”有人问。
 
 “可能，当然可能。差不多按定义说，凡能害我们的，我们就得管它叫仇家。可要说那是有意识的仇家，又是另一回事了。谁能说清哪些宇宙力量有意识？甚至，谁能说清‘有意识’是什么意思？”
-
----
 
 ===Original===
 However, the Possibility Searcher Institute had some spotted success. It had worked out a test, a valid test, of determining whether an individual yet remaining had the spark of possible fertility. And in only a few million tests it had found one male shrew, one male gannet, no less than three males of the yellow perch, one female alligator, and one female mud puppy, all of whom still possessed the potential. This was encouraging, but it did not solve the problem. No issue could be obtained from any possible pairing of these; not that it wasn’t tried.
@@ -172,8 +168,6 @@ On hearing of this, Cecilia Clutt was a little uncertain for the only time in he
 
 “哦，那张啊，”塞西莉亚说，“照片其实挺不错。把我照得还略略美了些。可那反应多怪呀。真真是怪透了。”
 
----
-
 ===Original===
 There were repercussions on the economy. The primary schools were now all closed, except for a few turned over to retarded children. In a year or two the high schools would close also. The colleges would perhaps always be maintained, for adult education and for their expanding graduate schools. Yet the zest for the future had diminished, even though the personal future of nobody had been abridged. New construction had almost ceased and multi-bedroom homes became a drug on the market. In a very few years there would be no additions at all to the labor force. Soon there would be no more young soldiers for the armies. And soon the last eyes ever would see the world with the sudden poetic clearness that often comes with adolescence.
 
@@ -186,7 +180,7 @@ Now there as a new hobby, a mania that swept the world, the Last Man Clubs, mill
 
 道德确乎是滑坡了。自打头一代起，道德代代下滑——头一代本身就难说尽善。可这一代新人不同。它是一棵不会结果的树，一棵皮硬心自私的树。可望着它为将来打寒战又有什么用？将来早已经处置完毕了。
 
-如今有了新玩意儿，一场席卷全球的狂热——“末人俱乐部”，成千上万个。谁将是地球上最后活着的一个人？
+如今有了新玩意儿，一场席卷全球的狂热——“末人俱乐部”，数以百万计。谁将是地球上最后活着的一个人？
 
 ===Original===
 But still the institutes labored. The Capsule Institute in particular labored for the codification and preservation of all knowledge. For whom? For those who might come after. Who? Of what species? But still they worked at it.
@@ -209,8 +203,6 @@ There were the insects. Bees and ants were capable of organization, though intel
 这个嘛，其中个头最大的是大王乌贼。可不看好。几千万年了它没显出一点长进；似乎也不堪造就、不堪教化。再说，跟一种只能活在深海里的造物建立交情，难处太多。
 
 还有昆虫。蜜蜂蚂蚁会组织，虽说智慧一向没它们的份。蜘蛛显出几分硬桥硬马的本事，果蝇也是。各有专门委员会受命研究。然后还有跳蚤。跳蚤马戏班的老江湖们被请出养老的日子，授予要职与实权。跳蚤要真能教，这些人就教得了。可是跳蚤虽然教得会戴显微镜片般的小眼镜，却教不会认字。这一切看着都挺徒劳。
-
----
 
 ===Original===
 And there were the crayfish, the snails, the starfish, the sea cucumber. There were the freshwater flat worm and the liver fluke. There were the polyp, the sponge, the cephalopod. But, after all, none of them was of the main line. They were of the ancestry that had failed. And what of the noble genealogy that had succeeded, that which had risen above all and given civilization, the chordata? Of that noble line, was there nothing left? What was the highest form still reproducing?
@@ -270,8 +262,6 @@ Nor was she happy on the job. She was not good at teaching worms. She believed t
 
 干起活来她也不痛快。她不擅长教虫子。她认定虫子又蠢又倔。她待虫子没有半分同情，几个星期下来，虫子们似乎把她弄病了。
 
----
-
 ===Original===
 But her ailment was a mysterious one. None of the young doctors had ever seen anything like it. And it was contagious. Other women in the bright new laboratory began to show similar symptoms. Yet contagion there was impossible, such extreme precautions had been taken for the protection of the worms.
 
@@ -282,7 +272,7 @@ Georgina felt queer now and odd things began to happen to her. Like that very mo
 ===Chinese===
 可她这病来得蹊跷。年轻医生们谁都没见过这等病症。而且它会传染。明亮的新实验室里，别的女人也开始显出相似的症状。可传染在此地根本不可能——为保护虫子，防范已严到极处。
 
-可乔治娜怎么治也不见好。希克尔氏病（Hickle’s Disease）确凿无疑在蔓延。从各大医学院新出炉的、更锋利的年轻医生被请了来。一切新病，该知道的他们全知道。可他们不知道这个。
+可乔治娜怎么治也不见好。希克尔氏病（Hickle’s Disease）确凿无疑在蔓延。从各大医学院新出炉的、更精明的年轻医生被请了来。一切新病，该知道的他们全知道。可他们不知道这个。
 
 乔治娜如今觉得身上怪怪的，怪事也开始找上她。就像那天早晨上班路上，有位老太太直勾勾盯着她。
 
@@ -347,8 +337,6 @@ So Georgina took off at noon to visit a psychiatrist and tell him that she imagi
 “那么希克尔氏病这样的新症，您还能告诉我们什么？”
 
 “只有一句：它算不上真新。而且，严格说，也算不上病。”
-
----
 
 ===Original===
 That is why, even today, there are superstitious persons who keep McGonigal’s Worms in small mesh cages in the belief that they insure fertility. It is rank nonsense and rose only because it was in the M.W. laboratory that the return of pregnancy was first noticed and was named for one of the women working there. It is a belief that dates back to that ancient generation, which very nearly became the last generation.

@@ -58,7 +58,7 @@ Mrs. Stapleton beamed.
 
 她脸上霎时有了光。
 
-「哎呀，那是再高兴不过的了，」她说，「只是那围帐（cabinet）怎么办？」
+「哎呀，那是再高兴不过的了，」她说，「只是那柜棚（cabinet）怎么办？」
 
 「必要的话，我差人送一顶过来。可否容我去安排？」
 
@@ -192,8 +192,6 @@ Lady Laura’s little anxious face did not move. She was staring thoughtfully at
 
 「不；没什么，亲爱的。」劳拉夫人说。
 
----
-
 ===Original===
 Meanwhile the medium was picking his way through the foggy streets. Figures loomed up, sudden and enormous, and vanished again. Smoky flares of flame shone like spots of painted fire, bright and unpenetrating, from windows overhead; and sounds came to him through the woolly atmosphere, dulled and sonorous. It would, so to speak, have been a suitably dramatic setting for his thoughts if he had been thinking in character, vaguely suggestive of presences and hints and peeps into the unknown.
 
@@ -224,8 +222,6 @@ It is necessary, then, to understand that he was not a conscious charlatan; he l
 ===Chinese===
 那么，必须明白：他不是个有意的骗子；他厌恨那些他偶尔见识过的机械把戏；他完完全全、心境坦然地相信，自家所具有的禀赋是真确的，他在灵媒之事中所遇见的那些人物，正是他们所自称的；他们不是幻觉，不是欺瞒的产物，也并非必定为恶。他看待这一宗教，一如看待科学：两者都是进步的，都可能出错，也都能被滥用。然而科学家不会因怕担风险而退缩于实验之外，通灵术者（the Spiritualist）亦然。
 
----
-
 ===Original===
 As he picked his way to his lodgings on the north of the park, he was thinking about Laurie Baxter. That this boy possessed in an unusual degree what he would have called “occult powers” was very evident to him. That these powers involved a certain risk was evident too. He proposed, therefore, to take all reasonable precautions. All the catastrophes he had witnessed in the past were due, he thought, to a too rapid development of those powers, or to inexperience. He determined, therefore, to go slowly.
 
@@ -236,9 +232,11 @@ First, the boy must be convinced; next, he must be attached to the cause; thirdl
 
 头一件，这少年须得信服；其次，他须得归附这桩事业；第三，他的宗教须得从他身上敲出去；第四，他须得受训练、被开发。可眼下，倘若能阻止，便不能容他陷入通灵状态。他心想，劳里与某一个「艾米·纽金特」（Amy Nugent）脱离了肉身的亡灵之间，显然有一种他会称作「亲和」（affinity）的极强关联。他与她的交通，其迅捷与圆满，实在惊人。那么，真正的进展，便可以经由这条道走出来了。
 
----
+===Original===
+(Yes; I am aware that this sounds grotesque nonsense.)
 
-(Yes; I am aware that this sounds grotesque nonsense.) / （不错；我也明白，这听起来简直是荒唐胡话。）
+===Chinese===
+（不错；我也明白，这听起来简直是荒唐胡话。）
 
 ### II / II
 
@@ -264,8 +262,6 @@ He dined out at a restaurant, returned to his rooms, and sat down to arrange his
 
 他在一家饭馆里用了晚饭，回到自家的寓所，坐下来整理自家的思路。
 
----
-
 ===Original===
 These, to be frank, were not very many, nor very profound.
 
@@ -284,9 +280,7 @@ Next, the excitement of the thought of communicating with Amy in particular had 
 He was still very tender towards the thought of her; she had gained too, inevitably, by dying, a dignity she had lacked while living, and it might well be that intercourse with her in the manner proposed would be an extraordinarily sweet experience. But he was no longer excited—passionately and overwhelmingly—by the prospect. It would be delightful? Yes. But.…
 
 ===Chinese===
-他对她的念想仍十分温存；再者，死亡也不可避免地为她添上了一份生前所无的尊严；与她在所议的那般方式下交通，也许会是一种极其甜美的经历也未可知。可那一前景，已不再叫他激动了——不再那种种、铺天盖地地激动了。那会是件乐事么？是的。可是。……
-
----
+他对她的念想仍十分温存；再者，死亡也不可避免地为她添上了一份生前所无的尊严；与她在所议的那般方式下交通，也许会是一种极其甜美的经历也未可知。可那一前景，已不再叫他激动了——不再那般铺天盖地地激动了。那会是件乐事么？是的。可是。……
 
 ===Original===
 Then Laurie began to look at his religion, and at that view he stopped dead. He had no ideas at all on the subject; he had not a notion where he stood. All he knew was that it had become uninteresting. True? Oh, yes, he supposed so. He retained it still as many retain faith in the supernatural—a reserve that could be drawn upon in extremities.
@@ -446,8 +440,6 @@ And in an instant the threshold was vacated; the swift rush asserted itself, and
 
 于是一瞬间那门槛便空了；那急速的坠落自家伸张开来，那一段空间便过去了。
 
----
-
 ===Original===
 Laurie sat up abruptly in his chair.
 ===Chinese===
@@ -505,7 +497,7 @@ Laurie permitted himself to be managed; there was a strong, almost paternal air 
 
 劳里由着他张罗；对方举止间有一种强硬的、几乎如父亲般的气度，难以抗拒。他点起烟，呷了一口威士忌；可他的动作神经质地急促。
 
-「那么。……”他自己打断了自家。「那些是什么，文森特先生？」（他朝书架的第二层点了点头。）
+「那么。……」他自己打断了自家。「那些是什么，文森特先生？」（他朝书架的第二层点了点头。）
 
 ===Original===
 Mr. Vincent turned on the hearthrug.
@@ -643,8 +635,6 @@ Then Laurie began.
 
 于是劳里开了口。
 
----
-
 ===Original===
 For about ten minutes he talked without ceasing. Mr. Vincent smoked tranquilly, putting what seemed to Laurie quite unimportant questions now and again, and nodding gently from time to time.
 
@@ -667,7 +657,7 @@ The other drew a long inhalation through his pipe, expelled it, and leaned back.
 ===Chinese===
 他不歇口地讲了约莫十分钟。文森特先生安静地抽着烟，时不时问上一两句在劳里听来毫不相干的话，又轻轻地点点着头。
 
-「我害怕，」劳里讲完了，「我要您告诉我，这一意味着什么。」
+「我害怕，」劳里讲完了，「我要您告诉我，这一切意味着什么。」
 
 那一位透过烟斗长长吸了一口气，又吐出来，向后一靠。
 
@@ -707,7 +697,7 @@ The medium smiled.
 
 灵媒微微一笑。
 
-「那倒算运气好，」他说，「这词眼下正被人说烂了。……好，我用个不专门的说法来讲。我们身上有那么一部分，是不是，伏在我们寻常的清醒念头之下——梦便住在这部分里，习惯在这里成形，本能、直觉，以及种种，都从这里生出。好，寻常的梦里——我们睡着时——便是这一部分在活跃。那只锅子，可说，自家在那里沸腾，不受理性的管辖。一个疯子，便是一个清醒时这部分也作了主的人。那么，我们便是通过我们身上的这一部分，与灵界相通的。可说，这里面有两扇门——一扇通往我们的感官，清醒时的经历便是从这里下来、积存起来；还有——还有另一扇门。……
+「那倒算运气好，」他说，「这词眼下正被人说烂了。……好，我用个不专门的说法来讲。我们身上有那么一部分，是不是，伏在我们寻常的清醒念头之下——梦便住在这部分里，习惯在这里成形，本能、直觉，以及种种，都从这里生出。好，寻常的梦里——我们睡着时——便是这一部分在活跃。那只锅子，可说，自家在那里沸腾，不受理性的管辖。一个疯子，便是一个清醒时这部分也作了主的人。那么，我们便是通过我们身上的这一部分，与灵界相通的。可说，这里面有两扇门——一扇通往我们的感官，清醒时的经历便是从这里下来、积存起来；还有——还有另一扇门。……」
 
 ===Original===
 “Yes?”
@@ -833,7 +823,7 @@ Outside roared Oxford Street in one long rolling sound as of the sea; but within
 
 「倘若我告诉了您，又待如何？」他用他那慢而雄浑的嗓音说。「您准知道您不会被吓退么？」
 
-「若是它一桩众所周知的危险、且可以小心避开，那我必不退缩。」
+「若它是一桩众所周知的危险、且可以小心避开，那我必不退缩。」
 
 「很好，巴克斯特先生，我便信您的话。……您可曾听过『阈限上的守望者』（The Watcher on the Threshold）这句话？」
 
@@ -873,7 +863,7 @@ The medium smiled a little.
 ===Chinese===
 灵媒点起烟斗，向后一靠。
 
-「我把我们晓得的一概告诉您，」他又平静地说了一遍。「其实不多。方才我用的那句话，差不多已把它概括尽了。我们这些试图走出这感官世界的人，已觉察到一些事实，是世人寻常一无所知的。其中一桩便是：此生与彼生之间的那扇门，由某一个存在把守着；关于他，我们其实一无所知，只除了——他的在场，令那些经历到它的人,生出最骇人的恐惧。他被安置在那里——唯有上帝晓得为什么——而他主要的事，似乎是倘若可能，便要阻止那些已脱离了身体的人重新回到身体里去。只是偶尔，他这边的人也会察觉到他的在场，但不多。可是我也曾侍立在临终的榻前，那里是有人见过他的——」
+「我把我们晓得的一概告诉您，」他又平静地说了一遍。「其实不多。方才我用的那句话，差不多已把它概括尽了。我们这些试图走出这感官世界的人，已觉察到一些事实，是世人寻常一无所知的。其中一桩便是：此生与彼生之间的那扇门，由某一个存在把守着；关于他，我们其实一无所知，只除了——他的在场，令那些经历到它的人，生出最骇人的恐惧。他被安置在那里——唯有上帝晓得为什么——而他主要的事，似乎是倘若可能，便要阻止那些已脱离了身体的人重新回到身体里去。只是偶尔，这边的人也会察觉到他的在场，但不多。可是我也曾侍立在临终的榻前，那里是有人见过他的——」
 
 「见过？」
 
@@ -1043,7 +1033,7 @@ He glanced at the medium, who jerked his head impatiently, as if for silence. Th
 A minute later there was no longer the possibility of a doubt.
 
 ===Chinese===
-圈手椅旁的小桌上，距劳里不过两英尺，摆着那套威士忌家什和一盒香烟。那灵媒并不离座，便把它们一一端起来，搁在自家身旁的地板上，把那张编草桌面的桌面留得光光的。然后他把那杆铅笔轻轻放在正中——这一切全不哼一声。劳里仔细地瞧着。
+圈手椅旁的小桌上，距劳里不过两英尺，摆着那套威士忌家什和一盒香烟。那灵媒并不离座，便把它们一一端起来，搁在自家身旁的地板上，把那张编草面的桌面腾得光光的。然后他把那杆铅笔轻轻放在正中——这一切全不哼一声。劳里仔细地瞧着。
 
 「此刻请别说一个字、也别动一下，」那人命道。「慢着！您确准自家没被催眠，不是那一类胡闹吧？」
 

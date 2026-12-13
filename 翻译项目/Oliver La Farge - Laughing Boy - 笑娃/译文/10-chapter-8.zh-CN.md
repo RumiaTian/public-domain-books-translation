@@ -254,7 +254,7 @@ He felt proud of the part he had played, and wanted to tell her about it.
 “I could hear them shooting at me; I could hear their bullets. I was very much afraid, but there was nothing to do except ride hard.
 
 ===Chinese===
-“我听得见他们朝我放松；听得见子弹飕飕地过。我怕极了，可没有别的法子，只有拼命地跑。
+“我听得见他们朝我放枪；听得见子弹飕飕地过。我怕极了，可没有别的法子，只有拼命地跑。
 
 ===Original===
 “Then I felt something hit me. It made a dull thump; it did not hurt. I thought, ‘I have been hit in the bottom of my spine. In a minute it will hurt. Probably I shall die, I do not want to die.’ That way I thought.

@@ -8,13 +8,12 @@ Out of the corner of his eye, he caught a glimpse of another tankette rushing up
 Somehow, no whistling shard of metal actually hit him. But the tankette, sturdy as it was, could not hope to protect him entirely. He was thrown viciously into the air, his ribs first smashing into the side of the hatch, and then he was thrown clear, onto the rocky ground of the foothills; agonized, stunned to semiconsciousness, he lay feebly beating at his smoldering tunic while Dugald spun viciously by him, almost crushing him under one tread. He saw Dugald’s tankette plunge into the rocks after the Barbarian, and then, suddenly, the battle was beyond him. Dugald, the Barbarian; all the thundering might that had clashed here on the eastern seaboard of what had, long ago, been the United States of America﻿—all of this had suddenly, as battles will, whirled off in a new direction and left Giulion Geoffrey to lie hurt and unconscious in the night.
 
 ===Chinese===
+
 就在他看见蛮族将军那辆低矮的黑色小型坦克慌忙扎进一片乱石堆的那一刻，年轻的朱利恩·杰弗里（Giulion Geoffrey）意识到自己被人出卖了。他自己的炮口还因刚刚那发打瘫蛮族炮塔的炮弹而发烫，他已猛拉右履带操纵杆，转车抢占阵位，准备补上最后一击。在他四周，蛮族入侵大军的残部正被海滨联盟（Seaboard League）的装甲战车剁成一条条燃烧的碎带。夜空被一团团炮火穿得千疮百孔，超负荷运转的发动机、火炮与撕裂金属汇成的喧嚣鼎沸，给海滨联盟对内陆入侵者的第一场决定性大胜添上一个刺耳的高潮。年轻的杰弗里满有理由觉得，待他亲手报销掉内陆蛮族中最了不得的人物——蛮族将军本人，就能给这高潮再封上顶。他将瞄准具对准歪斜炮塔侧面漆着的猩红熊掌，手搭上了击发杆。
 
 他眼角的余光瞥见另一辆小型坦克正从左侧疾冲上来。他扫了一眼，看出它手工打造的优美身段，认出这是联盟自家的车。他甚至连那枚徽记都看得清：一只链甲靴的靴跟踏着一丛麦子——是邻地领主哈罗德·杜格尔德（Harolde Dugald）。杰弗里与杜格尔德素来只有冷淡的客气——他看不惯对方对待农奴的那一套——此刻眼见对方企图染指他的荣耀，他感到一阵义愤攻心的刺痛。他看见杜格尔德的炮塔开始转动，急忙想抢在另一位联盟人开火之前，把最后一炮先送进蛮族将军的车里。可杜格尔德瞄的根本不是蛮族。他得先把杰弗里从这个场面上彻底清除掉。当他在几乎贴脸的距离上开炮时，朱利恩眼里的世界仿佛整个炸开了。
 
 不知怎么，竟没有一块呼啸的金属碎片真正打中他。可小型坦克再坚固，也休想保他周全。他被狠狠抛上半空，肋骨先撞上舱口边沿，接着整个人甩了出去，摔在丘陵地带的碎石地上；他痛得死去活来，被震得半昏半醒，躺着无力地拍打阴燃的短袍，而杜格尔德的车从他身边恶狠狠地打着旋碾过，一条履带差点把他卷进去。他看见杜格尔德的小型坦克追着蛮族将军扎进乱石，然后，突然之间，战斗就把他抛在了身后。杜格尔德、蛮族将军，还有曾在这片土地上轰然对撞的全部雷霆之力——这里很久以前曾是美利坚合众国的东海岸——这一切都像所有战役一样，倏地卷向一个新的方向，撇下朱利恩·杰弗里，让他带着伤、昏昏沉沉地躺在黑夜里。
-
----
 
 ===Original===
 He awoke to the trickle of cold water between his teeth. His lips bit into the threaded metal of a canteen top, and a huge arm supported his shoulders. Broad shoulders and a massive head loomed over him against the stars. A rumbling, gentle voice said: “All right, lad, now swallow some before it’s all wasted.”
@@ -158,11 +157,10 @@ They set out﻿—none too quietly, with the Barbarian’s heavy bulk lurching a
 The noise and confusion attendant on the dividing of the spoils was an added help; they reached the fringes of the campfire easily.
 
 ===Chinese===
+
 他们上了路——走得可不怎么轻巧，蛮族将军沉重的身躯不时踉跄着撞上杰弗里精瘦的肩膀，两人在黑暗里都踩不稳脚下的路。但他们还是没引人注意地穿了过去——在这片本就该遍地是伤者的野地里，他们不过是再多两个带着战伤的身影——这才是要紧的。
 
 分赃伴随而来的喧闹和混乱又帮了一把忙；他们轻而易举摸到了营火的外缘。
-
----
 
 ===Original===
 It was very interesting, the way history had doubled back on itself, like a worm regrowing part of its body but regrowing it in the wrong place. At one end of the kink﻿—of the fresh, pink scar﻿—was a purulent hell of fire and smoke that no one might have expected to live through. Yet, people had, as they have a habit of doing. And at the other end of the kink in time﻿—Giulion Geoffrey’s end, Harolde Dugald’s time, the Barbarian’s day﻿—there were keeps and moats in Erie, Pennsylvania, vassals in New Brunswick, and a great stinking warren of low, half-timbered houses on the island of Manhattan. If it had taken a few centuries longer to recover from the cauterizing sun bombs, these things might still have been. But they might have had different names, and human history might have been considered to begin only a few hundred years before. Even this had not happened. The link with the past remained. There was a narrow, cobbled path on Manhattan, with sewage oozing down the ditch in its center, which was still Fifth Avenue. It ran roughly along the same directions as old Broadway, not because there was no one who could read the yellowed old maps but because surveying was in its second childhood. There was a barge running between two ropes stretched across the Hudson, and this was the George Washington Bridge ferry. So, it was only a kink in history, not a break.
@@ -246,6 +244,7 @@ In spite of the incongruity, Geoffrey asked curiously: “What’s a second?”
 “For getting women out of trailers in a hurry, lad. Now﻿—let’s look for sentries.”
 
 ===Chinese===
+
 他们悄没声地绕过营火，朝蛮族将军被缴获的补给车队停着的地方摸去。地面崎岖，长满灌木。不止一次，蛮族将军踉跄着撞到杰弗里身上，疼得他咬紧牙关抵住胸口的痛。但他觉得这事没什么可说的。
 
 「她在那儿，」蛮族将军用沙哑的低嗓音说。杰弗里透过灌木丛，望见一辆装甲拖车，扁平的车身毫无装点，只有车门上漆着一个猩红熊掌。狭缝车窗后透出提灯的光，蛮族将军满意地哼了一声。「她还在里面。好。这活儿两秒钟就能完事。」
@@ -257,8 +256,6 @@ In spite of the incongruity, Geoffrey asked curiously: “What’s a second?”
 「哦。老天，谁会把时间量得那么准？量来做什么？」
 
 「为了赶紧把女人从拖车里弄出来啊，小伙子。好了——看看哨兵在哪儿。」
-
----
 
 ===Original===
 There were two guarding the trailer﻿—men-at-arms from Dugald’s holding, Geoffrey noticed﻿—carrying shotguns and lounging in the shadows. One of them had a wineskin﻿—Geoffrey heard the gurgle plainly﻿—and the other was constantly turning away from the trailer to listen to the shrieks and shouting coming from among the other vehicles of the train, where other guards were not being quite as careful of their masters’ new property.
@@ -414,13 +411,12 @@ And then again, maybe they didn’t. The thing to do was to act, to do what woul
 “All right,” he said decisively, “let’s get moving over in that direction, and see if the guards haven’t gotten a little careless.” He motioned to Myka and the Barbarian, and began to lead the way into the underbrush. He thrust out a hand to pull a sapling aside, and almost ran full-tilt into Harolde Dugald.
 
 ===Chinese===
+
 杰弗里不耐烦地摇了摇头，心里恼火。这种日子需要的算计，比他习惯的多得多。这一切不可预测的变数，搅得人头晕。
 
 不过话又说回来，也许没那么难。要紧的是行动，是先做眼下能让他脱身的事，好让明天的他腾出手来，做明天需要的算计。再说，练上一练，动脑筋这种事无疑会越来越顺手。
 
 「好吧，」他斩钉截铁地说，「咱们往那边挪，看看那边的看守是不是有点松懈。」他朝米卡和蛮族将军打了个手势，领头钻进灌木。他伸手去拨开一株小树苗，差点一头撞进哈罗德·杜格尔德的怀里。
-
----
 
 ===Original===
 Dugald was almost exactly Geoffrey’s age and size, but he had something Geoffrey lacked﻿—a thin-lipped look of wolfish wisdom. His dark eyes were habitually slitted, and his mouth oddly off-center, always poised between a mirthless grin and a snarl. His long black hair curled under at the base of his skull, and his hands were covered with heavy gold and silver rings. There was one for each finger and thumb, and all of them were set with knobby precious stones.
@@ -468,13 +464,12 @@ He lit the carbide lamp over the panel.
 Geoffrey looked at the crest worked into the metal, and laughed. He had even managed to steal Dugald’s tankette.
 
 ===Chinese===
+
 贵族里没有一个人的车技赶得上杰弗里——更没有人能在黑夜里、在他熟识的地界上跟住他。这一点他大概还是靠得住的。
 
 他点亮了仪表板上方那盏电石灯。
 
 杰弗里看着锻嵌进金属里的纹章，笑出了声。他居然连杜格尔德的小型坦克都偷到手了。
-
----
 
 ===Original===
 By morning, they were a good fifty miles away from where the battle had been fought. They were almost as far as the Delaware River, and the ground was broken into low hills, each a little higher than the last. Geoffrey had only been this far away from his home a few times, before his father’s death, and then never in this direction. Civilization was not considered to extend this far inland. When a young man went on his travels, preparatory for the day when he inherited his father’s holdings and settled down to maintain them, he went along the coast, perhaps as far as Philadelphia or Hartford.
@@ -574,11 +569,10 @@ Geoffrey rankled under the Barbarian’s barely concealed amusement. To avoid an
 And at that moment, as though rivetted iron had a dramatic sense of its own, their tankette coughed, spun lazily on one track as the crankshaft paused with a cam squarely between positions, and burned up the last drops of oil and alcohol in its fuel tank.
 
 ===Chinese===
+
 杰弗里被蛮族将军那几乎不加掩饰的逗趣弄得心头火起。为了躲开更多这类难堪，他故意转过身去，朝他们身后的地形望去——这件事他本该早一点做。三辆小型坦克已经进入视野，就在身后几英里外，正吃力地驶下一道山坡。
 
 就在这一刻，仿佛铆死的铁块也有自己的戏剧感，他们的小型坦克咳嗽了一声，曲轴恰好在凸轮卡在两个位置正中时停了摆，坦克懒洋洋地靠一条履带原地打转，把油箱里最后几滴油和酒精烧了个干净。
-
----
 
 ===Original===
 Geoffrey and Myka crouched down in a brushy hollow. The Barbarian had crawled up to the lip of the depression, and was peering through a clump of weeds at the oncoming trio. “That seems to be all of them,” he said with a turn of his head. “It’s possible they kept their speed down and nursed themselves along to save fuel. They might even have a fuel wagon coming up behind them. That’s the way I’d do it. It would mean these three are all we can expect for a few hours, anyway, but that they’ll be heavily reinforced some time later.”
@@ -762,11 +756,10 @@ The tribesman nodded. “I figured, from the way he was actin’.” He seemed t
 Geoffrey and Dugald stared expressionlessly at each other. The Barbarian kept his eyes on Geoffrey’s face. “That’s right,” he said. “Can’t have two men fight to the death without one of them coming out alive, usually.”
 
 ===Chinese===
+
 「今天瞧瞧他能不能给自己挣个印记，」韦瑟比说。他朝左边望去，那边另有几个人正把杜格尔德往他们围成的圈子里推。「既然有两个，咋说也该有一个能成。」
 
 杰弗里和杜格尔德面无表情地对视着。蛮族将军的目光一直停在杰弗里脸上。「正是，」他说，「两个人拼死搏斗，总不能一个都不活着出来——通常来说。」
-
----
 
 ===Original===
 The tribesmen lived in wooden cabins tucked away among trees and hidden in narrow little valleys. Geoffrey was surprised to see windmills, and wire fencing for the cattle pastures that adjoined their homes. He was even more interested in their rifles, which, the tribesmen told him, were repeaters. He was puzzled by the absence of a cylinder, such as could be found on the generally unreliable revolvers one saw occasionally.
@@ -826,6 +819,7 @@ Geoffrey frowned. “You mean﻿—they got those rifles from you?”
 And Geoffrey was left alone.
 
 ===Chinese===
+
 「是吗？听着，好小子——这些人过的日子艰苦。住在山上，是让自己过不舒服的好法子。可只要顶得住那份苦，它也是照自己的活法活的好法子。这些人顶得住。他们个个都顶得住。他们身上的印记就是凭证。他们每一个人都同另一个男人面对面拼过命，证明了自己有资格在这块地界上占一席之地。明白吗——这是一套社会规约。哪个外乡人在来这里的路上没被杀掉，他们就把它延展到哪个外乡人头上。你要是能挣到自己的印记，后半辈子在这里都受欢迎。他们就是靠这个，让氏族的血脉保持新鲜强健。而这一切的好处在于：它是一套统一、公正、不容变通的规约，罩住这个群体里的每一个人。要知道，这些蛮族文化要是没有一套挂自己名号的好规约，从来不会安生。」
 
 「你们的那套倒像是缺了规约。」
@@ -837,8 +831,6 @@ And Geoffrey was left alone.
 「当然。我们满肚子机灵劲儿——以蛮族的标准说。当然，比不得你们海滨贵族的档次，可我们也在慢慢往前蹭。」蛮族将军站起身，神色郑重起来。「听着，孩子——还记得我那把刀吗，你借去使过一阵的那把？大约二十分钟后，我得再把它借给你一回。你的朋友杜格尔德会拿到一把一模一样的，你们的左臂将在腕部捆在一起。我希望你记得我碰巧同你讲过的用法，因为按规约的规矩，我不许指点你。」
 
 杰弗里又只剩下一个人。
-
----
 
 ===Original===
 There was a hard-packed area of dirt in front of Weatherby’s home, and now its edges were crowded with tribesmen, many of whom had brought their women and children. Weatherby, together with a spare, capable-looking woman, and with the Barbarian and Myka, sat on his porch. One of the tribesmen was wrapping Geoffrey’s and Dugald’s forearms together. Geoffrey watched him with complete detachment. He stole a glance over toward Weatherby’s porch, and it seemed to him that Myka was tense and anxious. He couldn’t be sure.﻿ ﻿…

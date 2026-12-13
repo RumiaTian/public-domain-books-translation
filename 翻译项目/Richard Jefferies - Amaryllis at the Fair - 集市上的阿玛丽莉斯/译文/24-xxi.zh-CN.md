@@ -1,4 +1,4 @@
-## XXI / 第XXI章
+## XXI / 第二十一章
 
 ===Original===
 So Amaryllis went up into the gaunt, cold room at the top of the house, and bent herself seriously to drawing. There was no fireplace, and if there had been they could not have allowed her coals; coals were dear. It was quite an event when the horse and cart went to the wharf for coal. There was plenty of wood for the hearth—wood grew on the farm—but coal was money.
@@ -12,7 +12,7 @@ Sometimes she looked out of the window and watched Iden digging in the garden un
 
 三月的寒风在老茅草屋的角落呼啸，阵阵暴雨不时扑打在她桌子旁边的那扇小小的西窗上。在一月寂静的寒冷中，在二月潮湿的寒意里，在三月的东风和飓风般的暴雨中，阿玛丽莉斯在她的小阁楼里不停地工作，全然不顾冻僵的手指和冰冷的双脚。
 
-她有时会望向窗外，看着艾登（Iden）在下面的花园里挖地，种土豆，修剪树木和灌木，或者在更远处的草地上，清理沟渠，好让水流得更顺畅些——他管这叫"挖沟"。
+她有时会望向窗外，看着艾登（Iden）在下面的花园里挖地，种土豆，修剪树木和灌木，或者在更远处的草地上，清理沟渠，好让水流得更顺畅些——他管这叫“挖沟”。
 
 ===Original===
 The harder it rained the harder he worked at this in the open, with a sack about his shoulders like a cloak; the labourers were under shelter, the master was out in the wet, hoping by guiding the water to the grass to get a larger crop of hay in June.
@@ -84,13 +84,13 @@ Mrs. Iden would come in and shuffle round the room, drawing one foot along the f
 "Ah! you'll never do anything at that. Never do anything. I've seen too much of it. Better come down and warm yourself."
 
 ===Chinese===
-可怜的阿玛丽莉斯！它们说很有前途，而她现在就需要半个英镑。如果一个先知向一个人保证，他现在卖不出去的画五十年后会值一千英镑，那对他有什么安慰呢？
+可怜的阿玛丽莉斯！它们说很有前途，而她现在就需要半枚索维林金币。如果一个先知向一个人保证，他现在卖不出去的画五十年后会值一千英镑，那对他有什么安慰呢？
 
 它们全都是彻底的失败。在那样一个沉闷的地方，收到那么多信，家里其他人不可能不注意到发生了什么。阿玛丽莉斯时不时听到楼梯上传来脚步声——一种拖沓、犹疑的脚步声——她的心跳开始加速，因为她知道那是她的母亲。不知怎么的，尽管她非常爱母亲，但她觉得她们之间并没有多少共鸣。她不理解她的母亲；母亲也不理解女儿。虽然她是为了母亲才工作的，但听到母亲的脚步声时，她对自己的工作感到羞愧。
 
-艾登夫人（Mrs. Iden）会走进来，在房间里拖着脚转悠，用一种烦人的方式拖着一只脚在地上蹭——她并不瘸——然后望望窗外，接着站在阿玛丽莉斯身后，说——
+艾登太太（Mrs. Iden）会走进来，在房间里拖着脚转悠，用一种烦人的方式拖着一只脚在地上蹭——她并不瘸——然后望望窗外，接着站在阿玛丽莉斯身后，说——
 
-"唉！你干这个永远干不出名堂。永远干不出名堂。我见得太多了。还是下来暖和暖和吧。"
+“唉！你干这个永远干不出名堂。永远干不出名堂。我见得太多了。还是下来暖和暖和吧。”
 
 ===Original===
 Now this annoyed Amaryllis so much because it seemed so inconsistent. Mrs. Iden blew up her husband for having no enterprise, and then turned round and discouraged her daughter for being enterprising, and this, too, although she was constantly talking about the superiority of the art employments of the Flammans in London to the clodhopper work around her.
@@ -100,9 +100,9 @@ Amaryllis could never draw a line till her mother had gone downstairs again, and
 If we were to stay to analyse deeply, perhaps we should find that Amaryllis was working for a mother of her own imagination, and not for the mother of fact.
 
 ===Chinese===
-这让阿玛丽莉斯非常恼火，因为这显得如此自相矛盾。艾登夫人指责她丈夫没有进取心，然后转过头来又打击女儿的进取心，而且她还总是在说弗拉曼家（Flammans）在伦敦的艺术工作比她周围的乡下活计要高明得多。
+这让阿玛丽莉斯非常恼火，因为这显得如此自相矛盾。艾登太太指责她丈夫没有进取心，然后转过头来又打击女儿的进取心，而且她还总是在说弗拉曼家（Flammans）在伦敦的艺术工作比她周围的乡下活计要高明得多。
 
-阿玛丽莉斯只有在母亲下楼后才能画上一笔，然后那些话就在她耳边不断重复——"干这个永远干不出名堂，干这个永远干不出名堂。"
+阿玛丽莉斯只有在母亲下楼后才能画上一笔，然后那些话就在她耳边不断重复——“干这个永远干不出名堂，干这个永远干不出名堂。”
 
 如果我们深入分析，也许会发现阿玛丽莉斯是在为一个她想象中的母亲工作，而不是为现实中的母亲。
 
@@ -132,7 +132,7 @@ Nothing so hard as to succeed by merit; no path so full of disappointments; noth
 I would infinitely rather be a tallow-chandler, with a good steady income and no thought, than an author; at the first opportunity I mean to go into the tallow business.
 
 ===Chinese===
-屠夫、面包匠、五金商或蜡烛商是靠个人才华或纯粹的个人能力来做生意的吗？他们靠的是一点资本、信用和大量的推销。律师先是当见习律师，然后做下属，他的"入行"费用要几百英镑，还要多年的辛勤工作。医生得"在医院实习"，如果可能的话，买下一个诊所。他们不靠才华。
+屠夫、面包匠、五金商或蜡烛商是靠个人才华或纯粹的个人能力来做生意的吗？他们靠的是一点资本、信用和大量的推销。律师先是当见习律师，然后做下属，他的“入行”费用要几百英镑，还要多年的辛勤工作。医生得“在医院实习”，如果可能的话，买下一个诊所。他们不靠才华。
 
 三个傻瓜——作家、艺术家和音乐家——在纸上画几条线，就指望世人立刻欣赏他们的聪明才智。
 
@@ -156,9 +156,9 @@ Amaryllis had not even been through the South Kensington "grind," and dared to s
 
 她甚至连一张文凭都没有——一张文凭，或者一张证书，一张南肯辛顿（South Kensington）的证书！想想看，连一张证书都没有！误入歧途的孩子！
 
-他们在博物馆里收藏的那些丑陋破烂玩意儿，足有艾登农场那么大，堆满了各个"时期"的垃圾。那是对真正艺术感受力的多大嘲讽！那里甚至没有一尊雕像。他们会吓得在裸体模特面前缩成一团。是*他们*在教艺术——可悲的冒牌货，他们那可怜的艺术最终不过是一张圣诞贺卡。
+他们在博物馆里收藏的那些丑陋破烂玩意儿，足有艾登农场那么大，堆满了各个“时期”的垃圾。那是对真正艺术感受力的多大嘲讽！那里甚至没有一尊雕像。他们会吓得在裸体模特面前缩成一团。是*他们*在教艺术——可悲的冒牌货，他们那可怜的艺术最终不过是一张圣诞贺卡。
 
-阿玛丽莉斯甚至没有经过南肯辛顿的"磨练"，就敢在没有证书的情况下提交原创画作。你看，无知，纯粹的乡下人的无知。
+阿玛丽莉斯甚至没有经过南肯辛顿的“磨练”，就敢在没有证书的情况下提交原创画作。你看，无知，纯粹的乡下人的无知。
 
 ===Original===
 Failure waited on her labours; the postman brought them all back again.
@@ -185,7 +185,7 @@ It was a complete failure. Once only she had a gleam of success. Iden picked up 
 Still, that was not money. The cold wind and the chill of failure still entered her garret study. But it was neither of these that at length caused the portfolio to be neglected, she would have worked on and on, hoping against hope, undaunted, despite physical cold and moral check. It was the procession of creditors.
 
 ===Chinese===
-农场生活的几乎每一个场景她都画过：割草人拿着宽刀割草；老工人坐在独轮车里嚼着面包奶酪，他的脸可以给特尼尔斯（Teniers）当素材；犁完地回来的耕马——大部分是冬景，因为那是冬天。如今有人愿意出五十英镑买其中一幅素描，尽管它们皱巴巴、脏兮兮、破破烂烂。
+农场生活的几乎每一个场景她都画过：饲牛工拿着宽刀割草；老工人坐在独轮车里嚼着面包奶酪，他的脸可以给特尼尔斯（Teniers）当素材；犁完地回来的耕马——大部分是冬景，因为那是冬天。如今有人愿意出五十英镑买其中一幅素描，尽管它们皱巴巴、脏兮兮、破破烂烂。
 
 那是一次彻底的失败。只有一次她看到了一丝成功的曙光。艾登捡起那幅溪边干芦苇的素描，看了看，把它放在壁炉架上的他的《农家日历》里。阿玛丽莉斯感觉自己像那个终于在学院展出作品的年轻画家。他的意见对她来说就是一切。他珍视她的素描。
 

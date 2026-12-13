@@ -220,7 +220,7 @@ The little man burst into a roar of laughter.
 “Why, you ought to know that it’s impossible. In the first place, they can’t go near each other, lest he should be dried up, or she should be put out. Besides which, our King would never hear of such a thing, as the water King is his bitterest enemy. Every evening after she first saw him, the Princess used to come to the top of the mountain, and the Prince came and sat a little way off, and then they talked together. Ah! the King little thought what mischief was brewing. But when he discovered her one evening, when he came to see her, sitting talking to Prince Fluvius, he was in a rage. He took her home at once, and was anxious to marry her to the fire Prince out of hand. But she grew so thin that the doctors said they feared if she were much excited she would go out altogether. It’s a great pity she should be so silly.”
 
 ===Chinese===
-“嘿，这你总该如何道是办不到的。第一，他们没法靠近彼此，生怕他给烤干了，或者她给浇灭了。再说，我们国王绝听不得这种事，水国国王可是他不共戴天的死对头。打她头一回见他起，每天傍晚公主都到山顶上去，王子也来，坐在离她不远的地方，两人就这样说话。唉！国王哪里想得到正酿着什么样的祸事。可有一天晚上他来看她，撞见她正坐着同弗卢维乌斯王子说话，登时勃然大怒。他立刻把她带回家去，急着马上把她嫁掉，好同那位火国王子了结这事。可她瘦成那个样子，御医们都说，生怕她再受刺激，就会整个儿熄灭掉。她竟这样傻，真是可惜。”
+“嘿，这你总该知道是办不到的。第一，他们没法靠近彼此，生怕他给烤干了，或者她给浇灭了。再说，我们国王绝听不得这种事，水国国王可是他不共戴天的死对头。打她头一回见他起，每天傍晚公主都到山顶上去，王子也来，坐在离她不远的地方，两人就这样说话。唉！国王哪里想得到正酿着什么样的祸事。可有一天晚上他来看她，撞见她正坐着同弗卢维乌斯王子说话，登时勃然大怒。他立刻把她带回家去，急于立即将她嫁给那位火国王子。可她瘦成那个样子，御医们都说，生怕她再受刺激，就会整个儿熄灭掉。她竟这样傻，真是可惜。”
 
 ===Original===
 “Is she pretty?” asked Jack.
@@ -600,8 +600,6 @@ The fire had gone out, and the only light in the room came from the street lamps
 ===Chinese===
 炉火已经熄了，屋里唯一的光亮来自街上的路灯。杰克跳起来，满屋子找小人儿的踪迹，什么也没找着。他跑到壁炉跟前喊，也无人应答。最后他哆哆嗦嗦、浑身冰凉地上床睡了，梦见了公主，梦见了那个谁也不知道的地底下的明亮国度。
 
----
-
 ===Original===
 In the morning he was awoke by his mother placing a little parcel in his hand as she kissed him. Jack was delighted when he opened it and found some crackers and sugar cakes and a wooden soldier off a Christmas-tree. He amused himself all the morning playing with them, but he could not forget the fire-people and the pale pretty Princess. He dared not tell his mother, lest he might make the fireman angry, and prevent his showing himself again. Next evening he was alone again, and sat looking anxiously between the bars, but nothing could he see of the fire-people. Then he ran to the window and looked out, in search of the water Prince or the little wind-fairy, but neither could he see, though it rained hard, and the wind blew loudly. So night after night passed, his mother went out and he was left alone, and yet he saw no trace of him, and he began to fear he should never know more of the fire-people.
 
@@ -852,7 +850,7 @@ Jack did not know what to say, but he looked first at the Prince sitting on the 
 The Princess saw at once that he wavered, and said, smiling, “Then it is settled; you will go for us. And now, dear little Jack, listen very carefully to all the directions we give you, and be sure you do all we tell you. The old man at the North Pole is very mischievous and cunning, and always does his best to deceive anyone who comes to him for help. And there is one thing of which you must be very careful. You must not, whatever happens, ask him more than one question. The first question that he is asked he is bound to answer truthfully, but if you ask him more than one, he will at once seize you and keep you under the ice. He will do all he can to tempt you to ask more than one, but you must not mind him. And be sure to remember exactly what he says about me.”
 
 ===Chinese===
-公主一眼看出他已经动了心，便微笑着说：“那就说定了，你替我们去。好了，亲爱的小杰克，仔细听好我们嘱咐你的每一句话，我们怎么说，你就怎么做。北极的那位老人促狭得很，又狡猾，谁上门求助，他总要千方百计地哄骗。有一件事你务必小心：无论出什么事，你只准问他一个问题。人家问他的头一个问题，他不能不照实回答；可你要是问了第二个，他立刻就会抓住你，把你扣到冰底下。他会想尽法子引你再问，你千万别理会他。还有，他说的关于我的话，你要一字不差地记牢。”
+公主一眼看出他已经动了心，便微笑着说：“那就说定了，你替我们去。好了，亲爱的小杰克，仔细听好我们嘱咐你的每一句话，我们怎么说，你就怎么做。北极老人促狭得很，又狡猾，谁上门求助，他总要千方百计地哄骗。有一件事你务必小心：无论出什么事，你只准问他一个问题。人家问他的头一个问题，他不能不照实回答；可你要是问了第二个，他立刻就会抓住你，把你扣到冰底下。他会想尽法子引你再问，你千万别理会他。还有，他说的关于我的话，你要一字不差地记牢。”
 
 ===Original===
 “What am I to say, then?” asked Jack.
@@ -1194,7 +1192,7 @@ Jack looked away across the ice, and saw a clear pink light that darted up into 
 “All alone, and he quarrels with everyone. He used to be very good friends with the old man at the South Pole, and they often slid up and down the Pole to see each other. But one day they had a quarrel, and now they’re not on speaking terms.”
 
 ===Chinese===
-“就他一个，还跟谁都吵架。他从前同南极的老人是顶要好的朋友，两人常顺着这根柱子滑上滑下，互相串门。可有一天他们吵了一架，如今连话都不说了。”
+“就他一个，还跟谁都吵架。他从前同南极老人是顶要好的朋友，两人常顺着这根柱子滑上滑下，互相串门。可有一天他们吵了一架，如今连话都不说了。”
 
 ===Original===
 “What did they quarrel about?” inquired Jack.
@@ -1434,7 +1432,7 @@ Her hair looked softer and glittered less, and her eyes no longer seemed to burn
 The Princess bent her head with a sob, and this time real tears fell from her eyes. The Prince stooped to kiss them away, and as he did so the clock began to strike twelve, and all the bells in the great city rang out to tell the world that the New Year was born. And as they rang, the room was filled with the strangest forms. Fairies, goblins, elves, beautiful, ugly, and strange, floated in at the open window, and pressed around the Prince and Princess, and filled every nook and corner of the room. But they all looked kindly at Jack, and smiled at him, whilst he sat and cried for joy. With every stroke of the clock, with every clash of the bells, their number increased, but at the sixth stroke, the young couple rose from the ground, and began to float slowly towards the window.
 
 ===Chinese===
-公主低头呜咽了一声，这一回，她眼睛里落下的是真正的眼泪。王子俯下身，去把泪吻干。正在这时，钟开始敲十二点，大城里所有的钟一齐响起来，向世人报知新年降生。钟声里，满屋挤满了最古怪的身影：仙子、妖精、小精灵，美的、丑的、奇形怪状的，从敞开的窗口飘进来，拥在王子和公主周围，挤满了屋里每一个角落。他们都和气地望着杰克，朝他微笑，杰克坐在那儿，喜得哭了。钟每敲一下，钟每和一声，他们的数目就添一分；敲到第六下，这一对年轻人从地上冉冉升起，缓缓向窗口飘去。
+公主低头呜咽了一声，这一回，她眼睛里落下的是真正的眼泪。王子俯下身，去把泪吻干。正在这时，钟开始敲十二点，大城里所有的钟一齐响起来，向世人报知新年降生。钟声里，满屋挤满了最古怪的身影：仙子、妖精、小精灵，美的、丑的、奇形怪状的，从敞开的窗口飘进来，拥在王子和公主周围，挤满了屋里每一个角落。他们都和气地望着杰克，朝他微笑，杰克坐在那儿，喜得哭了。座钟每敲一下，城里的钟每响一声，他们的数目就添一分；敲到第六下，这一对年轻人从地上冉冉升起，缓缓向窗口飘去。
 
 ===Original===
 “Goodbye, little Jack; we shall never forget you,” called the Princess, as she floated away, and she waved her hand and smiled sweetly.
@@ -1447,8 +1445,6 @@ The Princess bent her head with a sob, and this time real tears fell from her ey
 
 ===Chinese===
 “再见，小杰克，”王子应道，“你要用得着我们，我们就来。”钟敲响十二点最后一下时，他们飘出了窗外。公主还回过头来，吻了吻自己的手。方才挤满一屋的那群奇客随即也纷纷升起，围着王子和公主飘走了。屋子空了，冷了，只剩下小杰克独自一个。
-
----
 
 ===Original===
 A whole year had passed away, and Jack was turned seven years old. A whole long year, and he had heard or seen nothing of his fairy friends.

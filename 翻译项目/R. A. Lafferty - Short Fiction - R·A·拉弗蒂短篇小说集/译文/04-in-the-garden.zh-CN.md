@@ -60,8 +60,6 @@ So among the intelligences there was at least one that might be extraordinary, t
 
 这样看来，那些智能里头至少有一个可能是非常的，尽管也许是怪头怪脑的那种非常。凡事有个预警总是好事。
 
----
-
 ===Original===
 “Scan the remainder of the world, Steiner,” said Stark, “and the rest of us will get some sleep. If you find no other spot then we will go down on that one the next time it is in position under us, in about twelve hours.”
 
@@ -163,8 +161,6 @@ It may be that the shining man frowned momentarily at this; but the woman smiled
 “泉水。”
 
 “啊——明白了。”
-
----
 
 ===Original===
 But the crew all drank of the fountain to be sociable. It was water, but water that excelled, cool and with all its original bubbles like the first water ever made.
@@ -298,8 +294,6 @@ They wandered about the place, but they were uneasy. There were the animals. The
 
 “当然。吃吧。那是园中最好的果子。”
 
----
-
 ===Original===
 “Well, the analogy breaks down there,” said Stark. “I was almost beginning to believe in the thing. But if it isn’t that, then what. Father Briton, you are the linguist, but in Hebrew does not Ha-Adamah and Hawwah mean﻿—?”
 
@@ -416,8 +410,6 @@ Then Stark cut in once more: “There must be some one question you could ask hi
 
 “不。那不叫对局。我不愿叫你难堪。”
 
----
-
 ===Original===
 They were there for three days. They were delighted with the place. It was a world with everything, and it seemed to have only two inhabitants. They went everywhere except into the big cave.
 
@@ -455,8 +447,6 @@ They learned no more of the real nature of the sphere in their time there. Yet a
 “我大概是天底下最多疑的人，”大亨卡斯珀·克雷格说，“可我相信自己的眼睛。我去过，看见了。这确是一片未遭玷污的乐园；谁要以任何方式玷污那完美，便是呼请上苍降罚的滔天大罪。
 
 “就说这些。现在谈正事。吉尔伯特，拍一份电讯：现有太初乐园九千万平方英里，出售或出租。宜农宜牧，园艺良机不可多得。金、银、铁，地球型动物群。价格面议。大规模殖民团特别优惠。来函、来电讯，或径往下开各行星办事处面洽。索要手册——伊甸庄园无限公司（Eden Acres Unlimited）。”
-
----
 
 ===Original===
 Down in the great cave that Old Serpent, a two-legged one among whose names were “Snake-Oil Sam,” spoke to his underlings:
@@ -507,8 +497,6 @@ He looked at the three dozen space ships stripped and stacked, and at the rather
 “还有，你不能再调一种发亮的漆吗？这个痒。痒得要命。”
 
 “我正琢磨呢。”
-
----
 
 ===Original===
 Casper Craig was still dictating the gram:

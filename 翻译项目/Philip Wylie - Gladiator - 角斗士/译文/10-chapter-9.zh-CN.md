@@ -8,9 +8,9 @@ In his mind was a sharp picture of himself and the eyes that watched him as he b
 It was not fair. Not right. The old and early glory was ebbing from it. When he put down the ball, safely across the goal for the winning touchdown, he saw three of the men on the opposing team lie down and weep. There he stood, pretending to pant, feigning physical distress, making himself a hero at the expense of innocent victims. Jackstraws for a giant. There was no triumph in that. He could not go on.
 
 ===Chinese===
-雨果独自坐着，惊叹于自己的「世界苦」（Weltschmerz）那精微的煎熬。远处，校园的另一头，传来歌声。从他房间的凸窗望得见的那一方天空上，他能看见他们为庆祝胜利——他一个人的胜利——点起的那堆巨火的光。火光跃入上空的黑暗，像一道巨大的金色幽魂在进行某种奇幻的飞升；他知道，火光底下，一千名学生正在跳舞。他们如同正在向橄榄球之神举行祭典的德鲁伊祭司。他的手指在黑发间挣扎。这一天犹在眼前——咆哮的看台，面对他的那十一个人绷紧的、近乎惊惶的脸，棕色椭圆球的拍击与飞出，众人奔跑时沉重的脚步声，人的喘息的抽吸，以及他们锐利而痛苦的倒地。
+雨果独自坐着，惊叹于自己的“世界苦”（Weltschmerz）那精微的煎熬。远处，校园的另一头，传来歌声。从他房间的凸窗望得见的那一方天空上，他能看见他们为庆祝胜利——他一个人的胜利——点起的那堆巨火的光。火光跃入上空的黑暗，像一道巨大的金色幽魂在进行某种奇幻的飞升；他知道，火光底下，一千名学生正在跳舞。他们如同正在向橄榄球之神举行祭典的德鲁伊祭司。他的手指在黑发间挣扎。这一天犹在眼前——咆哮的看台，面对他的那十一个人绷紧的、近乎惊惶的脸，棕色椭圆球的拍击与飞出，众人奔跑时沉重的脚步声，人的喘息的抽吸，以及他们锐利而痛苦的倒地。
 
-他脑海里有一幅鲜明的画面：他自己，以及他一次又一次以婴孩般轻易的身手甩开众人、抱着那颗宝贵的球时，注视着他的那些眼睛。有一个达阵他本可以阻止，他却放对方达了阵。他自己达了一个阵。然后又一个。韦伯斯特堂（Webster Hall）上的钟正轰鸣着胜利的赞歌。他在那单调不息的钟声下绷紧了身子。他又回想起来。左撇子喊战术口令时嗓音里那种奇异的痛楚。左撇子捶着他的肩膀。「进去吧，雨果，给他们点厉害的。我办不到。」左撇子在恳求。还有队长杰里·佩因特（Jerry Painter），公然出于对雨果的嫉妒而咒骂，绝望地同雨果·丹纳——那个如同神明的人——一较高下。
+他脑海里有一幅鲜明的画面：他自己，以及他一次又一次以婴孩般轻易的身手甩开众人、抱着那颗宝贵的球时，注视着他的那些眼睛。有一个达阵他本可以阻止，他却放对方达了阵。他自己达了一个阵。然后又一个。韦伯斯特堂（Webster Hall）上的钟正轰鸣着胜利的赞歌。他在那单调不息的钟声下绷紧了身子。他又回想起来。左撇子喊战术口令时嗓音里那种奇异的痛楚。左撇子捶着他的肩膀。“进去吧，雨果，给他们点厉害的。我办不到。”左撇子在恳求。还有队长杰里·佩因特（Jerry Painter），公然出于对雨果的嫉妒而咒骂，绝望地同雨果·丹纳——那个如同神明的人——一较高下。
 
 这不公平。不正当。那古老而最初的荣光正从中消退。当他抱着球安全越过球门线、放下制胜的一记达阵时，他看见对方队里有三个人躺倒在地哭泣。他就站在那里，假装喘息，佯装体力不支，靠牺牲无辜的受害者把自己造就成英雄。在巨人眼里，他们不过是挑棍游戏里的小细棒。这里面没有任何胜利可言。他无法再继续下去了。
 
@@ -376,7 +376,7 @@ It was night. Out of deference to the body of the boy lying in the Webster chape
 “Live it down! Do you know what that means—in a college?”
 
 ===Chinese===
-“别让我再听见你这么说，你这个傻子！我告诉你，雨果，你要是趟这摊浑水，我就上证人席去说：我自始至终都知道，我说过一个我确信迟早会杀死人的家伙在我的球队里打球。那我就肯定要蹲监狱了。”
+“别让我再听见你这么说，你这个傻子！我告诉你，雨果，你要是趟这摊浑水，我就上证人席去说：我自始至终都知道，我让一个我确信迟早会杀死人的家伙在我的球队里打球。那我就肯定要蹲监狱了。”
 
 “你真是个好人，伍德曼先生。”
 
@@ -416,6 +416,6 @@ When the campus was still with the quiet of sleep, Hugo crossed it as swiftly as
 “Goodbye, Webster,” he said. He lifted the suitcase and vanished. In a few minutes the campus was five miles behind him—six—ten—twenty. When he saw the first early caravan of produce headed toward the market, he slowed to a walk. The sun came over a hill and sparkled on a billion drops of dew. A bird flew singing from his path. Hugo Danner had fled beyond the gates of Webster.
 
 ===Chinese===
-等校园在睡眠的静寂里沉寂下来，雨果像一道幽灵般飞快地穿过了它。整整一夜，他狠着心在乡间的路上大步疾走。他绷着一张脸。双眼燃烧。他不理会关节的颤抖。天色泛白时，他回去了。他把衣裳装进两只手提箱。提着它们在身侧摇荡，他溜出Psi Delta（ΨΔ）兄弟会的房子，穿过校园，停住了脚步。有长长的一瞬，他凝望着韦伯斯特堂。清晨最初的光正刚刚触到它。为那堆始终没有点燃的篝火收集来的杂物，散在那门大炮四周。他看见一年多前自己在那上面漆下的姓名缩写，仍隐约可辨。一团哽咽涌上他的喉头。
+等校园在睡眠的静寂里沉寂下来，雨果像一道幽灵般飞快地穿过了它。整整一夜，他狠着心在乡间的路上大步疾走。他绷着一张脸。双眼燃烧。他不理会关节的颤抖。天色泛白时，他回去了。他把衣裳装进两只手提箱。提着它们在身侧摇荡，他溜出 Psi Delta（ΨΔ）兄弟会的房子，穿过校园，停住了脚步。有长长的一瞬，他凝望着韦伯斯特堂。清晨最初的光正刚刚触到它。为那堆始终没有点燃的篝火收集来的杂物，散在那门大炮四周。他看见一年多前自己在那上面漆下的姓名缩写，仍隐约可辨。一团哽咽涌上他的喉头。
 
 “再见了，韦伯斯特，”他说。他提起提箱，人就不见了。几分钟工夫，校园已落在他身后五英里——六英里——十英里——二十英里。当他看见头一支赶早运往市场的菜车队时，他放慢成步行。太阳翻过一座小山，在亿万颗露珠上闪耀。一只鸟唱着歌从他的路上飞起。雨果·丹纳已经逃出了韦伯斯特的大门。

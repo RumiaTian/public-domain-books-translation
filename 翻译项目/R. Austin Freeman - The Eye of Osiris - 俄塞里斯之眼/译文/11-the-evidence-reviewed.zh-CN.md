@@ -1,4 +1,5 @@
 ## XI The Evidence Reviewed / 十一 证据之检讨
+
 ===Original===
 “So the game has opened,” observed Thorndyke, as he struck a match. “The play has begun with a cautious lead off by the other side. Very cautious and not very confident.”
 
@@ -163,7 +164,7 @@
 “Ah!” said Thorndyke, “now we are touching on a point of crucial importance. If anyone should ever write a treatise on the art of murder﻿—not an exhibition of literary fireworks like De Quincey’s, but a genuine working treatise﻿—he might leave all other technical details to take care of themselves if he could describe some really practicable plan for disposing of the body. That is, and always has been, the great stumbling-block to the murderer: to get rid of the body. The human body,” he continued, thoughtfully regarding his pipe, just as, in the days of my pupilage, he was wont to regard the blackboard chalk, “is a very remarkable object. It presents a combination of properties, that make it singularly difficult to conceal permanently. It is bulky and of an awkward shape, it is heavy, it is completely incombustible, it is chemically unstable, and its decomposition yields great volumes of highly odorous gases, and it nevertheless contains identifiable structures of the highest degree of permanence. It is extremely difficult to preserve unchanged, and it is still more difficult completely to destroy. The essential permanence of the human body is well shown in the classical case of Eugene Aram; but a still more striking instance is that of Sekenen-Ra the Third, one of the last kings of the seventeenth Egyptian dynasty. Here, after a lapse of four thousand years, it has been possible to determine not only the cause of death and the manner of its occurrence, but the way in which the king fell, the nature of the weapon with which the fatal wound was inflicted, and even the position of the assailant. And the permanence of the body under other conditions is admirably shown in the case of Doctor Parkman, of Boston, U.S.A., in which identification was actually effected by means of remains collected from the ashes of a furnace.”
 
 ===Chinese===
-“啊！”桑代克说，“这就触及一个至关紧要的关节了。倘若有人要写一部论谋杀技艺的专论——不是德·昆西（De Quincey）那种焰火纷飞的文学表演，而是一部真正切实可用的专著——那么，只要他能写出一套真正行得通的毁尸方案，其余的技术细节尽可以听其自便。这一点，向来正是凶手头一块、也是最大的一块绊脚石：怎样脱手这具尸首。”他接着说，一面若有所思地端详着他的烟斗，正如我做学生的年月里，他惯于端详黑板上的粉笔一般，“人体是一件非常独特的物件。它集种种性质于一身，而这些性质使它格外难以永久藏匿。它体积庞大，形状别扭，分量沉重，完全不可焚烧，化学性质又不稳定，腐烂起来要产生大量气味浓烈的气体，然而它又含有一些恒久性极高、可供辨认的结构。要使它原封不动地保全，难乎其难；要把它彻头彻尾地毁掉，更是难上加难。人体这种本质上的恒久，在尤金·艾拉姆（Eugene Aram）那桩经典案件中已表现得一清二楚；而更为触目的一例，是塞格年末拉三世（Sekenen-Ra the Third），埃及第十七王朝末年诸王之一。在他身上，时隔四千年，人们不仅能够断定死因和死亡发生时的情形，还能查明国王倒下的姿态、施加致命伤的那件凶器的性质，甚至凶手当时所处的位置。至于人体在别的条件下如何恒久，美国波士顿的帕克曼医生（Doctor Parkman）一案展示得再精采不过：在那桩案子里，凭从炉膛灰烬中收集起来的残骸，居然当真完成了身份的认定。”
+“啊！”桑代克说，“这就触及一个至关紧要的关节了。倘若有人要写一部论谋杀技艺的专论——不是德·昆西（De Quincey）那种焰火纷飞的文学表演，而是一部真正切实可用的专著——那么，只要他能写出一套真正行得通的毁尸方案，其余的技术细节尽可以听其自便。这一点，向来正是凶手头一块、也是最大的一块绊脚石：怎样脱手这具尸首。”他接着说，一面若有所思地端详着他的烟斗，正如我做学生的年月里，他惯于端详黑板上的粉笔一般，“人体是一件非常独特的物件。它集种种性质于一身，而这些性质使它格外难以永久藏匿。它体积庞大，形状别扭，分量沉重，完全不可焚烧，化学性质又不稳定，腐烂起来要产生大量气味浓烈的气体，然而它又含有一些恒久性极高、可供辨认的结构。要使它原封不动地保全，难乎其难；要把它彻头彻尾地毁掉，更是难上加难。人体这种本质上的恒久，在尤金·艾拉姆（Eugene Aram）那桩经典案件中已表现得一清二楚；而更为触目的一例，是塞格嫩拉三世（Sekenen-Ra the Third），埃及第十七王朝末年诸王之一。在他身上，时隔四千年，人们不仅能够断定死因和死亡发生时的情形，还能查明国王倒下的姿态、施加致命伤的那件凶器的性质，甚至凶手当时所处的位置。至于人体在别的条件下如何恒久，美国波士顿的帕克曼医生（Doctor Parkman）一案展示得再精彩不过：在那桩案子里，凭从炉膛灰烬中收集起来的残骸，居然当真完成了身份的认定。”
 ===Original===
 “Then we may take it,” said Jervis, “that the world has not yet seen the last of John Bellingham.”
 
@@ -188,7 +189,7 @@ Thorndyke smiled at the bluntness of my question.
 “You are asking me for an incriminating statement,” said he, “delivered in the presence of a witness too. But, as a matter of fact, there is no use in speculating *a priori*; we should have to reconstruct a purely imaginary situation, the circumstances of which are unknown to us, and we should almost certainly reconstruct it wrong. What we may fairly assume is that no reasonable person, no matter how immoral, would find himself in the position that you suggest. Murder is usually a crime of impulse, and the murderer a person of feeble self-control. Such persons are most unlikely to make elaborate and ingenious arrangements for the disposal of the bodies of their victims. Even the cold-blooded perpetrators of the most carefully planned murders appear as I have said, to break down at this point. The almost insuperable difficulty of getting rid of the human body is not appreciated until the murderer suddenly finds himself face to face with it.
 
 ===Chinese===
-“你这可是要我招供一篇自证其罪的陈述，”他说，“而且还是当着一位证人的面。不过，说实在的，作 *a priori*（先验式）的凭空推想毫无用处；那样我们就得重建一个纯属虚构的情境，其种种实情我们又全然不知，而重建出来的几乎必然是错的。我们大可这样假定：任何一个头脑清醒的人，无论多么不讲道德，都不会落到你所设想的那种境地。谋杀通常是一桩冲动之罪，凶手多半又是自制力薄弱之辈。这类人极不可能为处置被害者的尸身，预先做出周密而巧妙的安排。即便是精心策划的冷血凶案，其凶手——一如我方才所说——似乎也都在这一关上败下阵来。脱手人体这桩几乎无法克服的难处，不到凶手猛然发觉自己正与它面面相对，是掂不出它的分量的。
+“你这可是要我招供一篇自证其罪的陈述，”他说，“而且还是当着一位证人的面。不过，说实在的，作先验式（*a priori*）的凭空推想毫无用处；那样我们就得重建一个纯属虚构的情境，其种种实情我们又全然不知，而重建出来的几乎必然是错的。我们大可这样假定：任何一个头脑清醒的人，无论多么不讲道德，都不会落到你所设想的那种境地。谋杀通常是一桩冲动之罪，凶手多半又是自制力薄弱之辈。这类人极不可能为处置被害者的尸身，预先做出周密而巧妙的安排。即便是精心策划的冷血凶案，其凶手——一如我方才所说——似乎也都在这一关上败下阵来。脱手人体这桩几乎无法克服的难处，不到凶手猛然发觉自己正与它面面相对，是掂不出它的分量的。
 ===Original===
 “In the case you are suggesting, the choice would seem to lie between burial on the premises or dismemberment and dispersal of the fragments; and either method would be pretty certain to lead to discovery.”
 
@@ -203,7 +204,7 @@ Thorndyke smiled at the bluntness of my question.
 “Exactly,” Thorndyke answered, “though we could hardly imagine a reasonably intelligent criminal adopting a watercress-bed as a hiding place.
 
 ===Chinese===
-“正是，”桑代克答道，“虽说一个头脑还过得去的罪犯，我们很难想象他会挑一片水田芥田来做藏匿之所。
+“正是，”桑代克答道，“虽说一个头脑还过得去的罪犯，我们很难想象他会挑一片水田芥田来做藏匿之所。”
 ===Original===
 “No. That was certainly an error of judgment. By the way, I thought it best to say nothing while you were talking to Bellingham, but I noticed that, in discussing the possibility of those being the bones of his brother, you made no comment on the absence of the third finger of the left hand. I am sure you didn’t overlook it, but isn’t it a point of some importance?”
 

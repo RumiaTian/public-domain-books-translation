@@ -166,7 +166,7 @@ Barakah’s return was hailed with rapture by the hapless girls, who had not ven
 
 “你只管照自己认为对的去做，愿真主保佑你！”巴拉卡答道，话里带着一点讥诮，他却没有察觉。
 
-“我这颗良心放下了，”他喊道。“谢谢你。你知道，打从咱们回来，它一直折磨着我。”
+“我这颗良心放下了，”他喊道。“谢谢你。真主知道，打从咱们回来，它一直折磨着我。”
 
 ===Original===
 

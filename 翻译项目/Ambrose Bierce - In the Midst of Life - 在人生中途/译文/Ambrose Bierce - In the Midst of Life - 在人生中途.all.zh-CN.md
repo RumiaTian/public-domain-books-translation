@@ -763,8 +763,6 @@ At the head of a shallow ravine, a mere depression of the ground, lay a small gr
 等人都走尽了，他便径直朝西边的红光走进森林，那红光染上他的脸，像血。此刻他大步走去的那股自信神气，表明他脚下是熟悉的地界；他已经辨明了方位。一路行去，左右两侧的死者他概不理会。救护队还没走到的某个重伤垂危的可怜虫，不得不顶着干渴作伴，在星空底下熬过一个无处慰藉的夜晚，偶尔发出一声低吟——这声音同样落了个无人理会。说实在的，这位军官又能怎样呢？他不是外科医生，也没有水。
 一道浅沟谷的顶头——不过是一处地面的凹洼——躺着一小片尸体。他看见了，猛然拐离来路，快步向它们走去。经过时逐一利落地扫视，末了在其中一具上方停住：那具离其余的稍稍隔开，挨着一小丛小树。他细细打量。它似乎动了一下。他俯下身，把手放到它脸上。它发出一声惨叫。
 
----
-
 ===Original===
 The officer was Captain Downing Madwell, of a Massachusetts regiment of infantry, a daring and intelligent soldier, an honorable man.
 In the regiment were two brothers named Halcrow﻿—Caffal and Creede Halcrow. Caffal Halcrow was a sergeant in Captain Madwell’s company, and these two men, the sergeant and the captain, were devoted friends. In so far as disparity of rank, difference in duties and considerations of military discipline would permit they were commonly together. They had, indeed, grown up together from childhood. A habit of the heart is not easily broken off. Caffal Halcrow had nothing military in his taste nor disposition, but the thought of separation from his friend was disagreeable; he enlisted in the company in which Madwell was second-lieutenant. Each had taken two steps upward in rank, but between the highest noncommissioned and the lowest commissioned officer the gulf is deep and wide and the old relation was maintained with difficulty and a difference.

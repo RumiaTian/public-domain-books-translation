@@ -26,7 +26,7 @@ I first noticed the “escape tunnels” one day when I had descended to the low
 My attention was attracted to the tunnels by the unusual fact that men were busily entering and leaving them. Almost the entire repair force seemed to be concentrated here. Stocky, muscular men they were, with the same modified Oriental countenances as the rest of the Hans, but with a certain ruggedness about them that was lacking in the rest of the indolent population. They sweated as they labored over the construction of magnetic cars evidently designed to travel down these tunnels, automatically laying pipe lines for ventilation and temperature control. The tunnels themselves appeared to have been driven with disintegrator rays, which could bore rapidly through the solid rock, forming glassy iridescent walls as they bored, and involving no problem of debris removal.
 
 ===Chinese===
-"逃生隧道"是我头一天发现的，那天我下到了最深的一层，电子厂（Electronic Plant）所在的层：那里有一种叫"逆裂解机"（reverse disintegrator）的机器，由自动传送带喂进泥土和碎石，把材料送进裂解射线，将释放出的电子拘在磁场里，再慢慢把它们重塑成一批批金属和其他需要的元素。
+“逃生隧道”是我有一天头一回注意到的，那天我下到了最深的一层，电子厂（Electronic Plant）所在的层：那里有一种叫“逆裂解机”（reverse disintegrator）的机器，由自动传送带喂进泥土和碎石，把材料送进裂解射线，将释放出的电子拘在磁场里，再慢慢把它们重塑成一批批金属和其他需要的元素。
 
 吸引我注意隧道的，是一件反常的事：有许多人正忙着进进出出。几乎全部维修力量好像都集中在这里。他们个个敦实健壮，长相同其余汉人一样是变了样的东方脸，却带着一股懒散的国民身上没有的粗犷。他们一面流汗，一面赶造磁力车，显然是要开进这些隧道里去的，车又自动敷设通风和调温的管线。隧道本身显然是用裂解射线开出来的，射线钻透坚岩极快，钻过便结成玻璃般虹彩的四壁，连出渣的问题都没有。
 
@@ -58,23 +58,23 @@ The supreme ruler of the Hans smiled mockingly.
 
 汉人的至高主宰讥诮地笑了。
 
-"它们的用途，你没有不知道的道理，"他说，"因为你永远拦不住我们使用它们。这些隧道，是通往汉人新纪元的大道。你们的林中人把我们的城变成了陷阱，却困不住我们的头脑，困不住我们驾驭自然的伟力。我们依旧是主人；世界的主人，也是林中人的主人。
+“它们的用途，你没有不知道的道理，”他说，“因为你永远拦不住我们使用它们。这些隧道，是通往汉人新纪元的大道。你们的林中人把我们的城变成了陷阱，却困不住我们的头脑，困不住我们驾驭自然的伟力。我们依旧是主人；世界的主人，也是林中人的主人。
 
-"你们用爆炸的火箭、用躲在几英里外我们光束寻不见的隐蔽阵地里作战的战略，革了战争战术的命。你们把我们的船赶出了天空，你们也许还要毁掉我们的城。可到那时我们早已走了。
+“你们用爆炸的火箭、用躲在几英里外我们光束寻不见的隐蔽阵地里作战的战略，革了战争战术的命。你们把我们的船赶出了天空，你们也许还要毁掉我们的城。可到那时我们早已走了。
 
-"我们就顺着这些隧道，迁往我们的新城，深深藏在地下，远远散布在群山之中。它们如今已近完工。
+“我们就顺着这些隧道，迁往我们的新城，深深藏在地下，远远散布在群山之中。它们如今已近完工。
 
-"你们永远轰不掉它们，哪怕用你们威力最大的炸药，因为找到它们，比我们在绵延多少英里的树叶帷幕下找一个森林枪手还要难，而且它们埋得太深。"
+“你们永远轰不掉它们，哪怕用你们威力最大的炸药，因为找到它们，比我们在绵延多少英里的树叶帷幕下找一个森林枪手还要难，而且它们埋得太深。”
 
-"可是，"我反驳道，"人不能像鼹鼠一样长年脱离天光过活，离了太阳那滋养身心的射线。"
+“可是，”我反驳道，“人不能像鼹鼠一样长年脱离天光过活，离了太阳那滋养身心的射线。”
 
-"不能吗？"圣-兰讥笑。"野部民也许不能，可我们是一个文明。我们要在大地的肚肠里定制自己的日光。必要时，我们还能合成自己的空气——不是大自然那种载满细菌的空气，而是绝对纯净的空气。我们的地下城将按需人工供暖或制冷。我们想住地下，为何住不得？我们的一切所需，本来就是全合成的。
+“不能吗？”圣-兰讥笑道，“野部民也许不能，可我们是一个文明。我们要在大地的肚肠里定制自己的日光。必要时，我们还能合成自己的空气——不是大自然那种载满细菌的空气，而是绝对纯净的空气。我们的地下城将按需人工供暖或制冷。我们想住地下，为何住不得？我们的一切所需，本来就是全合成的。
 
-"你们也没法用电子指示器找到我们的城。
+“你们也没法用电子指示器找到我们的城。
 
-"你瞧，罗杰斯，我知道你打的什么主意。我们的科学家周密筹划过。我们全部的机器和工序都会屏蔽起来，地面上不会存在一丝电子扰动。
+“你瞧，罗杰斯，我知道你打的什么主意。我们的科学家周密筹划过。我们全部的机器和工序都会屏蔽起来，地面上不会存在一丝电子扰动。
 
-"然后，我们将从地下城里从容出动，对你们的林中野人打一场毫不留情的战争，直到完成我们祖先早该完成的事——把他们斩尽杀绝，一个不留。"
+“然后，我们将从地下城里从容出动，对你们的林中野人打一场毫不留情的战争，直到完成我们祖先早该完成的事——把他们斩尽杀绝，一个不留。”
 
 ===Original===
 He thrust his jeering face close to mine. “Have you any answer to that?” he demanded.
@@ -90,13 +90,13 @@ Naturally I was worried. I would have given much if I could have passed this inf
 ---
 
 ===Chinese===
-他把那张讥笑的脸凑到我鼻子前。"对此你有什么话说？"他逼问。
+他把那张讥笑的脸凑到我鼻子前。“对此你有什么话说？”他逼问。
 
 我直想一拳砸在他脸上，此外想不出别的回答。可我按捺住了，还硬挤出一阵开怀大笑，好激怒他。
 
-"好一个妙计，"我承认，"可你们来不及办成。不等你们的新城完工，你们早就完蛋了。"
+“好一个妙计，”我承认，“可你们来不及办成。不等你们的新城完工，你们早就完蛋了。”
 
-"本星期之内即可完工，"他得意洋洋地答道，"我们并没有睡觉，我们的机械与科学资源使我们既是大地之主，也是时间之主。你等着瞧。"
+“本星期之内即可完工，”他得意洋洋地答道，“我们并没有睡觉，我们的机械与科学资源使我们既是大地之主，也是时间之主。你等着瞧。”
 
 我自然忧心忡忡。这情报要是能传给我们的人，叫我付出什么都行。
 
@@ -114,7 +114,7 @@ Members of Strategy Board, Base Commanders of military units, and San-Lan himsel
 ===Chinese===
 但两天之后，我心里猛地涌起一阵狂喜：东边远处、南边远处，都传来了火箭炮火连绵不断的滚雷。当时我在自己的公寓里。看守我的汉人上尉照例陪着我，两名卫兵就站在门内，其余的在外面走廊上。我一听见，便用眼色询问我的狱卒。他点头认可，我便做了洛-坦城里每一个闲人此刻都在做的事：调到军事总部视野与控制室的本地广播。
 
-仿佛我公寓的一面墙消融了，我们望进了一间没有墙壁也没有天花板的大厅——取代它们的是一个半球体的内面，那其实是一面巨大的视屏，屋里的人从它可以望见四面八方。厅里摆着约 200 名参谋军官的办公桌。每张桌子配着自己的一套小视屏，每名军官负责"地图"上一个指定的方向扇区，各自埋头用远程投射镜巡查，全不管穹屏上投出的全景。
+仿佛我公寓的一面墙消融了，我们望进了一间没有墙壁也没有天花板的大厅——取代它们的是一个半球体的内面，那其实是一面巨大的视屏，屋里的人从它可以望见四面八方。厅里摆着约 200 名参谋军官的办公桌。每张桌子配着自己的一套小视屏，每名军官负责“地图”上一个指定的方向扇区，各自埋头用远程投射镜巡查，全不管穹屏上投出的全景。
 
 正中一张抬高的圆形桌——整张桌子全由视屏拼成——坐着执政元帅（Executive Marshal），扫视着半球面，不时唤出某一扇区的望远景到他的桌屏上，还留意着防区观察员呼唤时闪起的一盏盏淡绿色小信号灯。
 
@@ -136,7 +136,7 @@ Somewhere on the floor of the Observation room, of course, was a Sector Observer
 
 战场显然在这道岭之外，还远在其外，因为屏上什么也看不见，只有一片被连绵不定的光脉动浸透的迷蒙雾霭，那道低矮的山岭衬在雾前，轮廓鲜明地凸出来。
 
-观测室地板上某个位置，自然坐着一名防区观察员，正眺望那道岭的背后，多半是透过第二或第三"环"上的一座投射镜站——那环也许就设在那道岭上，也许在更远处。
+观测室地板上某个位置，自然坐着一名防区观察员，正眺望那道岭的背后，多半是透过第二或第三“环”上的一座投射镜站——那环也许就设在那道岭上，也许在更远处。
 
 ===Original===
 At the very moment I was wishing for his facilities the Executive Marshal leaned over to a microphone and gave an order in a low tone. The hemispherical view dissolved, and another took its place, from the third circle. And the view was now that which would be seen by a man standing on the low distant ridge.
@@ -154,11 +154,11 @@ There was another broad valley, a wide and deep canyon, in fact, and beyond this
 
 又是一条宽阔的山谷，其实是一道又宽又深的峡谷，峡谷之外又有一道山岭，岭的轮廓已开始渐渐隐入弹幕缓缓漫来的雾霭。巨大火箭爆裂的闪光，一刻比一刻鲜明。
 
-"那是戈克-曼岭，"公寓里我身旁的汉人军官沉吟道，"林中人必定还在那岭五十多英里之外。"
+“那是戈克-曼岭，”公寓里我身旁的汉人军官沉吟道，“林中人必定还在那岭五十多英里之外。”
 
-"你怎么算的？"我好奇地问。
+“你怎么算的？”我好奇地问。
 
-"因为显然他们还没穿透我们的斥候线。瞧离穹屏最近的那圈观察员，一个个都忙着看桌屏。他们同斥候线保持着联络。斥候线的广播还在运转。看样子那条线还没被洞穿，只是部民的火箭正越线飞过来，落在这一侧。"
+“因为显然他们还没穿透我们的斥候线。瞧离穹屏最近的那圈观察员，一个个都忙着看桌屏。他们同斥候线保持着联络。斥候线的广播还在运转。看样子那条线还没被洞穿，只是部民的火箭正越线飞过来，落在这一侧。”
 
 ===Original===
 All through the night the barrage continued. At times it seemed to creep closer and then recede again. Finally it withdrew, pulling back to the American lines, to alternately advance and recede. At last I went to sleep. The Han officer seemed to be a relatively good-natured fellow, for one of his race, and he promised to awake me if anything further of interest took place.

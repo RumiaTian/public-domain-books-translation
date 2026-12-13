@@ -256,7 +256,7 @@ Ann Chester, Mr. Pett’s niece, looked her best when she smiled. Although her h
 
 佩特先生置身其中的这间屋子小巧而安逸，而这安逸——考虑到主人的性别，说来奇怪——竟带着通常唯有男人的书房才有的那种独特气质。一面墙几乎被一只大书架占满，那些红的蓝的棕的书脊，笑吟吟地迎着每位来客。墙上悬挂着几幅版画，挑选与排布皆见匠心。左边一扇窗，下半扇健康地敞着，阳光倾泻而入，把大道上汽车那悦耳的低鸣一并捎了进来。与这扇窗成直角摆着一张书桌，桌前坐着方才打字的姑娘，一头鲜亮的红金色头发在河风里微微荡漾。佩特先生进来时，她转过身，隔着肩头嫣然一笑。
 
-安·切斯特（Ann Chester）——佩特先生的侄女——笑起来的时候最好看。虽说她的头发是她容貌上最抢眼的特征，她的嘴才真是她脸上最具个性之物。那是一张暗示着种种冒险可能的嘴。静默时，它带着一种刚说完一句俏皮话的神情，一种矜持的自得。它一笑，便闪出一排皓齿；若双唇不启，右颊便现出一个酒窝，教整张脸透出促狭的亲切。这是一张雄心勃勃、纵横捭阖的嘴，是其主人那种会笑着说笑着率人打一场九死一生的冲锋、或兴味盎然地密谋一桩离经叛道之阴谋的嘴。在它的嘴角和它下方下颌的坚毅线条里，还潜伏着远不止一丝的专断。相面先生若见了，必能——而且断得不错——得出结论：安·切斯特喜欢自行其是，而且向来如愿以偿。
+安·切斯特（Ann Chester）——佩特先生的侄女——笑起来的时候最好看。虽说她的头发是她容貌上最抢眼的特征，她的嘴才真是她脸上最具个性之物。那是一张暗示着种种冒险可能的嘴。静默时，它带着一种刚说完一句俏皮话的神情，一种矜持的自得。它一笑，便闪出一排皓齿；若双唇不启，右颊便现出一个酒窝，教整张脸透出促狭的亲切。这是一张雄心勃勃、纵横捭阖的嘴，是其主人那种会谈笑间率人打一场九死一生的冲锋、或兴味盎然地密谋一桩离经叛道之阴谋的嘴。在它的嘴角和它下方下颌的坚毅线条里，还潜伏着远不止一丝的专断。相面先生若见了，必能——而且断得不错——得出结论：安·切斯特喜欢自行其是，而且向来如愿以偿。
 
 ===Original===
 “Hello, uncle Peter,” she said. “What’s the trouble?”
@@ -1496,7 +1496,7 @@ London brooded under a grey sky. There had been rain in the night, and the trees
 Mr. Crocker was about fifty years of age, clean-shaven and of a comfortable stoutness. He was frowning as he read. His smooth, good-humoured face wore an expression which might have been disgust, perplexity, or a blend of both. His wife, on the other hand, was looking happy. She extracted the substance from her correspondence with swift glances of her compelling eyes, just as she would have extracted guilty secrets from Bingley, if he had had any. This was a woman who, like her sister Nesta, had been able all her life to accomplish more with a glance than other women with recrimination and threat. It had been a popular belief among his friends that her late husband, the well-known Pittsburg millionaire G. G. van Brunt, had been in the habit of automatically confessing all if he merely caught the eye of her photograph on his dressing table.
 
 ===Chinese===
-伦敦顶着一片灰蒙蒙的天，郁郁地出神。夜里下过一场雨，树上的水还没滴尽。不过片刻之后，铅灰色的雾霭里渐渐洇出一块水汪汪的蓝天：太阳便打这道云缝里探头下来，起初还羞羞答答，不多时胆气渐壮，俯瞰起格罗夫纳广场（Grosvenor Square）那片时髦而讲究身份的草坪来。阳光蹑手蹑脚溜过广场，爬上德雷斯代尔府（Drexdale House）厚重的石墙——直到不久前，这里还是同名伯爵的伦敦宅邸——接着又穿过早餐室的窗子，轻轻逗弄起宾利·克罗克先生（Mr. Bingley Crocker）那半秃的头顶；这位先生不久前才离开美利坚合众国的纽约，正埋头读着晨报。至于在桌子那一头忙着拆阅信件的克罗克太太，阳光却没敢招惹。倘若真招惹了，她准会摇铃把管家贝利斯（Bayliss）叫来放下遮帘，因为无论放肆来自人类还是来自大自然，她一概概不接受。
+伦敦顶着一片灰蒙蒙的天，郁郁地出神。夜里下过一场雨，树上的水还没滴尽。不过片刻之后，铅灰色的雾霭里渐渐洇出一块水汪汪的蓝天：太阳便打这道云缝里探头下来，起初还羞羞答答，不多时胆气渐壮，俯瞰起格罗夫纳广场（Grosvenor Square）那片时髦而讲究身份的草坪来。阳光蹑手蹑脚溜过广场，爬上德雷斯代尔府（Drexdale House）厚重的石墙——直到不久前，这里还是同名伯爵的伦敦宅邸——接着又穿过早餐室的窗子，轻轻逗弄起宾利·克罗克先生（Mr. Bingley Crocker）那半秃的头顶；这位先生不久前才离开美利坚合众国的纽约，正埋头读着晨报。至于在桌子那一头忙着拆阅信件的克罗克太太，阳光却没敢招惹。倘若真招惹了，她准会摇铃把管家贝利斯（Bayliss）叫来放下遮帘，因为无论放肆来自人类还是来自大自然，她一概不接受。
 
 克罗克先生年约五十，脸刮得干干净净，身材发福得舒舒服服。他读着报，眉头拧了起来。那张光滑和气的脸上挂着一副表情——你既可以管它叫嫌恶，也可以管它叫困惑，还可以说它是二者的合金。他太太却恰恰相反，满面喜色。她那双有慑服力的眼睛只消疾扫几眼，便从往来信函里榨出了实质内容，正如当年宾利肚里倘若藏过什么亏心的秘密，她也能照此办理。这是一个这样的女人：跟她妹妹内斯塔一样，一辈子都靠一瞥成事，换别的女人，就得靠反唇相讥加威吓。他的朋友们当中一度流传着一个说法：她那位已故的前夫、赫赫有名的匹兹堡百万富翁 G. G. 范布伦特（G. G. van Brunt），只要在梳妆台上跟她照片的目光一碰，就会条件反射似的全盘招供。
 
@@ -1824,7 +1824,7 @@ Mr. Crocker breathed heavily through his nose.
 “Yes, sir.”
 
 ===Chinese===
-「简单得很，先生。萨里掷币获胜，先攻。海沃德和霍布斯打头阵。海沃德喊霍布斯跑个短打，后者没来得及赶过去，被中路野手传杀出局。下一个上的是海斯。他出了击球线，被截杀。杜卡特和海沃德顾念着球道发黏，打出一段漂亮的搭档，直到杜卡特被一记落点极刁的内转折球投杀，海沃德又在二号截击位吃了一记 googly 变向球被接杀。此后哈里森和桑德姆便磨光了时辰。」
+「简单得很，先生。萨里掷币获胜，先攻。海沃德和霍布斯打头阵。海沃德喊霍布斯跑个短打，后者没来得及赶过去，被中路野手传杀出局。下一个上的是海斯。他出了击球线，被截杀。杜卡特和海沃德顾念着球道发黏，打出一段漂亮的搭档，直到杜卡特被一记落点极刁的内转折球投杀，海沃德又在二号截击位吃了一记变向球（googly）被接杀。此后哈里森和桑德姆便磨光了时辰。」
 
 克罗克先生从鼻孔里沉重地呼了口气。
 
@@ -1908,11 +1908,11 @@ He removed a roll from the basket.
 
 「爱怎么叫怎么叫。这也是比赛的一部分。喏，这块是投手区，我抹了这一坨橘子酱的地方，这位是投手，正要绕臂。」
 
-「投手想必就相当于我们的 bowler（投球员）了？」
+「投手想必就相当于我们的投球员（bowler）了？」
 
-「大概是吧，不过你们干嘛偏偏管他叫 bowler，我可就纳闷了。」
+「大概是吧，不过你们干嘛偏偏管他叫投球员，我可就纳闷了。」
 
-「那么投手区，便是 bowler 的球道（wicket）了？」
+「那么投手区，便是投球员的球道（wicket）了？」
 
 ===Original===
 “Have it your own way. Now pay attention. Play ball! Pitcher’s winding up. Put it over, Mike, put it over! Some speed, kid! Here it comes, right in the groove. Bing! Batter slams it and streaks for first. Outfielder—this lump of sugar—boots it. Bonehead! Batter touches second. Third? No! Get back! Can’t be done. Play it safe. Stick around the sack, old pal. Second batter up. Pitcher getting something on the ball now besides the cover. Whiffs him. Back to the bench, Cyril! Third batter up. See him rub his hands in the dirt. Watch this kid. He’s good! He lets two alone, then slams the next right on the nose. Whizzes around to second. First guy, the one we left on second, comes home for one run. That’s a game! Take it from me, Bill, that’s a *game*!”
@@ -2004,7 +2004,7 @@ An exile from home splendour dazzles in vain.
 Mr. Crocker had never lived in a thatched cottage, nor had his relations with the birds of his native land ever reached the stage of intimacy indicated by the poet; but substitute “Lambs Club” for the former and “members” for the latter, and the parallel becomes complete.
 
 ===Chinese===
-克罗克先生的这桩案子，倘若有位牧师正想给一群囊中羞涩、满腹疑窦的教友灌输「金钱未必附带幸福」的道理，拿去当个「实例」再妙不过。而诗歌早已把他的处境凝练成了下面这一节：
+宾利·克罗克先生的这桩案子，倘若有位牧师正想给一群囊中羞涩、满腹疑窦的教友灌输「金钱未必附带幸福」的道理，拿去当个「实例」再妙不过。而诗歌早已把他的处境凝练成了下面这一节：
 
 背井离乡的人，眼前繁华徒然晃眼；
 
@@ -2066,7 +2066,7 @@ Mr. Crocker said nothing. Constant practice had made him an adept at saying noth
 
 「还使球拍，」克罗克先生说。
 
-「请你留意听我说话，宾利。我说的是詹姆斯。他身上有一股粗鄙的美国血脉，非但不见收敛，反倒愈演愈烈。昨天我在卡尔顿饭店（the Carlton）同德拉菲尔德夫妇（the Delafields）吃午饭，隔着没几张桌子就是詹姆斯，同一个不成体统的青年坐在一起，那身穿着简直骇人听闻。詹姆斯居然被人撞见在公开场合同这号人厮混，真是岂有此理。那人塌了半边鼻子，说话全打鼻孔里出。他正扯着个大嗓门，嚷得人人回头，嚷的似乎是他的什么『左剪钩拳』——天知道那是路数。后来我才打听明白，他是纽约来的下三滥职业拳师——名叫斯派克·狄龙（Spike Dillon），我记得是罗克斯顿上尉（Captain Wroxton）说的。而吉米居然请他吃午饭——还是在 *卡尔顿* 饭店！」
+「请你留意听我说话，宾利。我说的是詹姆斯。他身上有一股粗鄙的美国血脉，非但不见收敛，反倒愈演愈烈。昨天我在卡尔顿饭店（the Carlton）同德拉菲尔德夫妇（the Delafields）吃午饭，隔着没几张桌子就是詹姆斯，同一个不成体统的青年坐在一起，那身穿着简直骇人听闻。詹姆斯居然被人撞见在公开场合同这号人厮混，真是岂有此理。那人塌了半边鼻子，说话全打鼻孔里出。他正扯着个大嗓门，嚷得人人回头，嚷的似乎是他的什么『左剪钩拳』——天知道那是什么路数。后来我才打听明白，他是纽约来的下三滥职业拳师——名叫斯派克·狄龙（Spike Dillon），我记得是罗克斯顿上尉（Captain Wroxton）说的。而吉米居然请他吃午饭——还是在 *卡尔顿* 饭店！」
 
 克罗克先生一言未发。勤学苦练之下，他早已修成一门绝技：太太说话的时候，一言不发。
 
@@ -2248,7 +2248,7 @@ The female member of the party took advantage of his dumbness﻿—which, as she
 
 ===Chinese===
 人心有这么一桩怪脾气：无论它对遥远的未来怀着多大的忧惧，过不了多久，总得回过头来，应付那迫在眉睫的未来的种种小麻烦。今天下午要去看牙医的前景，能叫我们一时忘却明年彻底破产的前景。于是，克罗克先生拿爵位问题把自己煎熬了一刻钟左右之后，便被猛地拽回一场比名字登上「诞辰授勋名录」更迫近的灾殃面前——多半今天上午他又要被押去观赏那场该死板球赛的下文，而且注定要把今天的大半天，像昨天的大半天一样，消磨在罗兹板球场（Lord's）的看台棚里，无聊得直逼油尽灯枯的边缘。
-唯有一线希望独自亮着。跟棒球一样，板球这项消遣看来也吃雨水的摆布——倘若雨下得够多的话。他记得夜里似乎下了不少雨，可那雨到底够不够，能让萨里郡（Surrey）和肯特郡（Kent）两队把他们那部连载长战的第二回顺延？他从餐桌旁起身，走进门厅。他打算冲到格罗夫纳广场（Grosvenor Square），用鞋跟检验广场中央的草皮，以测定三柱门到底是黏还是不黏。他朝前门走去，心里专往好里盼，刚到门前，门铃响了。
+唯有一线希望独自亮着。跟棒球一样，板球这项消遣看来也吃雨水的摆布——倘若雨下得够多的话。他记得夜里似乎下了不少雨，可那雨到底够不够，能让萨里郡（Surrey）和肯特郡（Kent）两队把他们那部连载长战的第二回顺延？他从餐桌旁起身，走进门厅。他打算冲到格罗夫纳广场（Grosvenor Square），用鞋跟检验广场中央的草皮，以测定球道到底是黏还是不黏。他朝前门走去，心里专往好里盼，刚到门前，门铃响了。
 这些年来，克罗克先生被太太治好的坏毛病之一，便是亲自跑去应门的毛病。他从小生长在人人自任门房的环境里，因此「完美的绅士不开门，只等合宜的仆役前来代劳」这一课，是他修得最吃力的功课之一。他总算修成了这条伟大的真理，如今已很少再犯。可是今天早晨，他的脑子叫烦恼搅浑了，本能又同机会暗中勾结，他招架不住。铃响时他的手指本就搭在门把上，于是他拧了下去。
 在德雷斯代尔府（Drexdale House）正门与便道之间的台阶顶上，站着三个人。一位是高挑个子、俊美得咄咄逼人的女人，四十岁刚出头，那模样不知怎的透着眼熟。第二位是个矮胖滚圆、浑身鼓胀的男孩，嘴里正嚼着什么。第三位怯生生地缩在后头，是个同克罗克先生年纪相仿的小个子男人，头发花白，身形清瘦，一双棕色眼睛隔着无边眼镜温顺地望着人。
 天底下再没有比此人更不惹眼的人了，然而偏偏是他攫住了克罗克先生的注意力，害得这位害思乡病的受难者心口几乎发疼地一跳。因为他身上套的是那种肩方袖宽的宽大西服——在识货的眼里，它和星条旗一样共和得地道。他那双圆头黄皮鞋快活地唱着家乡的歌。他头上那顶物件，与其说是帽子，不如说是「哥谭」（Gotham，纽约的别名）寄来的一封热情洋溢的问候信。克罗克先生已经很久没见过一只如此提神醒脑的美国两足动物了，狂喜攫住了他，叫他哑口无言，恰如久客异邦的游子蓦然望见童年的旧地标。
@@ -2298,7 +2298,7 @@ No sense of anything strange or untoward about the situation came to mar the per
 「没有。不过这事说不准。赛季还早着呢。我见过那帮小子一路领先到八月底，末了差一口气被人家挤下去。」
 「说的是啊。」管家悲从中来地说。
 「马蒂（Matty）状态正好。」
-「是吗？那锅老汤还熬得滚吧？」
+「是吗？他那条老投球臂还灵光吧？」
 「跟机器似的。我开船前一天，他把小熊队（the Cubs）完封了！」
 「好极了！」
 
@@ -2354,11 +2354,9 @@ Bayliss was coming along the hall, hurrying more than his wont. The ring at the 
 Mr. Crocker passed on to his den with a lighter heart.
 
 ===Chinese===
-「罗兹的三柱门今天会不会黏得没法接着赛？」
+「罗兹的球道今天会不会黏得没法接着赛？」
 「我看多半赛不成了，先生。夜里雨下得可不少。」
 克罗克先生心头一轻，往他的私室去了。
-
----
 
 ===Original===
 It was Mrs. Crocker’s habit, acquired after years of practice and a sedulous study of the best models, to conceal beneath a mask of well-bred indifference any emotion which she might chance to feel. Her dealings with the aristocracy of England had shown her that, while the men occasionally permitted themselves an outburst, the women never did, and she had schooled herself so rigorously that nowadays she seldom even raised her voice. Her bearing, as she approached the morning-room was calm and serene, but inwardly curiosity consumed her. It was unbelievable that Nesta could have come to try to effect a reconciliation, yet she could think of no other reason for her visit.
@@ -2565,7 +2563,7 @@ Mrs. Pett started.
 「你认识威斯比奇勋爵？」她说。
 「哦，认识。」佩特太太答道，自觉元气稍有恢复。「我们天天见得着他。他总说，他把我的宅子当成个家一样看待。他在纽约认得的人实在太少。我想，认得了我们，对他是个莫大的安慰。」
 此刻，克罗克太太已重新稳住了阵脚。
-「可怜的、亲爱的小威齐！」她懒洋洋地说。
+「可怜的、亲爱的威兹！」她懒洋洋地说。
 佩特太太悚然一惊。
 
 ===Original===
@@ -3393,7 +3391,7 @@ She rubbed the arm which he had seized with rather a rueful expression. She was 
 
 「希望我没弄疼你。」吉米说。
 
-「疼，疼得很。可出租车站我身上碾过去，只会更疼。」
+「疼，疼得很。可出租车从我身上碾过去，只会更疼。」
 
 ===Original===
 She laughed. She looked very attractive when she laughed. She had a small, piquant, vivacious face. Jimmy, as he looked at it, had an odd feeling that he had seen her before﻿—when and where he did not know. That mass of red-gold hair seemed curiously familiar. Somewhere in the hinterland of his mind there lurked a memory, but he could not bring it into the open. As for the girl, if she had ever met him before, she showed no signs of recollecting it. Jimmy decided that, if he had seen her, it must have been in his reporter days. She was plainly an American, and he occasionally had the feeling that he had seen everyone in America when he had worked for the *Chronicle*.
@@ -3767,7 +3765,7 @@ Jimmy clove the crowd like a one-man flying-wedge. Two fruit and bun boys who im
 
 「哥伦布的主意也突然。你知道他吧？他瞧见一只鸡蛋倒立着，立马像只长耳兔似的窜出去了。」
 
-「恕我冒昧，詹姆斯先生，这是不是有欠仓促——？」
+「恕我冒昧，詹姆斯先生，这是不是未免太仓促了——？」
 
 「别夺走生活的乐趣，贝利斯。我兴许是个蠢货，可请设法忘掉这一点。动用你的意志力。」
 
@@ -3917,11 +3915,11 @@ And now she had dropped down on him from heaven. They were alone together with t
 
 “I love rough weather,” said Ann, lifting her face to the wind. Her eyes were very bright. She was beyond any doubt or question the only girl on earth. “Poor aunt Nesta doesn’t. She was bad enough when it was quite calm, but this storm has finished her. I’ve just been down below, trying to cheer her up.”
 ===Chinese===
-启航以来，他几乎没有跟她攀谈的机会。她不是在陪罗洛散步，就是在跟图姆布尔玩沙狐球，再不就是在下层舱里照料一位晕船晕成慢性的姨妈——言谈之间称作「可怜的内斯塔姨妈」。吉米有时在吸烟室里瞧见那位小个子男人——想必是她的姨父——还有一回在艇甲板一个僻静角落撞见那胖小子，正从一支雪茄的余威里缓过劲儿来。可除了这些照面，这一家人疏远得就好像他压根儿没见过安似的——更别提救过她的命了。
+启航以来，他几乎没有跟她攀谈的机会。她不是在陪罗洛散步，就是在跟图姆布尔玩沙狐球，再不就是在下层舱里照料一位晕船晕成慢性的婶婶——言谈之间称作「可怜的内斯塔婶婶」。吉米有时在吸烟室里瞧见那位小个子男人——想必是她的叔叔——还有一回在艇甲板一个僻静角落撞见那胖小子，正从一支雪茄的余威里缓过劲儿来。可除了这些照面，这一家人疏远得就好像他压根儿没见过安似的——更别提救过她的命了。
 
 而现在，她竟从天上降落到了他身边。他们俩单独待在一起，守着这又好又干净的风和提神的浪沫。罗洛、克拉伦斯、德怀特和图姆布尔，更不必说埃德加或者说不定是泰迪，统统待在下面——他希望，正在咽气。整个世界归他们俩独享。
 
-「我爱恶劣的天气，」安迎着风仰起脸说。她的眼睛亮极了。她毫无疑问、无可争议地是世上独一无二的姑娘。「可怜的内斯塔姨妈可不爱。风平浪静的时候她就够受的了，这场风暴干脆把她了结了。我刚从下面上来，正试着给她打气。」
+「我爱恶劣的天气，」安迎着风仰起脸说。她的眼睛亮极了。她毫无疑问、无可争议地是世上独一无二的姑娘。「可怜的内斯塔婶婶可不爱。风平浪静的时候她就够受的了，这场风暴干脆把她了结了。我刚从下面上来，正试着给她打气。」
 
 ===Original===
 Jimmy thrilled at the picture. Always fascinating, Ann seemed to him at her best in the role of ministering angel. He longed to tell her so, but found no words. They reached the end of the deck, and turned. Ann looked up at him.
@@ -4571,7 +4569,7 @@ Ann was severe.
 
 「你叫我恶心！」她说。「我从没听见过这么彻头彻尾下作的话。你就是*需要*工作！」
 
-「等哪一天，」吉米哭丧着脸说，「我会提着饭桶坐在路边，你坐着你的豪华大桥车打我跟前过，我抬头望着你说：『*是你*把我撵到这步田地的！』那时候你心里什么滋味？」
+「等哪一天，」吉米哭丧着脸说，「我会提着饭桶坐在路边，你坐着你的豪华大轿车打我跟前过，我抬头望着你说：『*是你*把我撵到这步田地的！』那时候你心里什么滋味？」
 
 「为自己骄傲得很呐。」
 
@@ -4625,11 +4623,11 @@ The waiter returned, bearing a red book. Jimmy thanked him and opened it at the 
 ===Chinese===
 「调整什么的师？」
 
-「书上没说。它只是大而化之地——以一种海阔天空的口气——印着『调整师』三个字。我琢磨着，等你拿定主意当了调整师，再坐下来慢慢决定你想调整什么。比方说，可以当一名芦笋调整师。」
+「书上没说。它只是大而化之地——以一种海阔天空的口气——印着『调整师』三个字。我琢磨着，等你拿定主意当了调整师，再坐下来慢慢决定你想调整什么。比方说，可以当一名芦笋调校师。」
 
 「一名什么？」
 
-「这你还能不知道？芦笋调整师，就是卖那种绳索滑轮装置的家伙们——上流社会靠这套家伙把芦笋卸进嘴里——不，说得更准确些，当然是由男仆弗朗西斯替他们操作。进餐的往椅背上一仰，底下人在后头摇动器械。这套办法正在全面淘汰那种把菜拿起来啃一口的老式作风。不过我疑心，要当一名成功的芦笋调整师，得有资本。现在咱们翻到『遮阳篷摇柄与弹簧卷筒』了。这个我看不合适。在我看来，把一生之春花用来卷遮阳篷摇柄，未免可怜。咱们试试 B 字部吧。」
+「这你还能不知道？芦笋调校师，就是卖那种绳索滑轮装置的家伙们——上流社会靠这套家伙把芦笋卸进嘴里——不，说得更准确些，当然是由男仆弗朗西斯替他们操作。进餐的往椅背上一仰，底下人在后头摇动器械。这套办法正在全面淘汰那种把菜拿起来啃一口的老式作风。不过我疑心，要当一名成功的芦笋调校师，得有资本。现在咱们翻到『遮阳篷摇柄与弹簧卷筒』了。这个我看不合适。在我看来，把一生之春花用来卷遮阳篷摇柄，未免可怜。咱们试试 B 字部吧。」
 
 ===Original===
 “Let’s try this omelette. It looks delicious.” Jimmy shook his head.
@@ -4807,11 +4805,11 @@ Jimmy was now feeling completely out of his depth.
 
 「什么！」
 
-「我不是说*我*去弄。我是说，我是跟着我姨父姨妈一道去的，他们想劝他搬来跟他们同住。」
+「我不是说*我*去弄。我是说，我是跟着我叔叔婶婶一道去的，他们想劝他搬来跟他们同住。」
 
 吉米此刻只觉得自己完全踩不着底了。
 
-「你的姨父姨妈？为什么？」
+「你的叔叔婶婶？为什么？」
 
 ===Original===
 “I ought to have explained that they are his uncle and aunt, too. My aunt’s sister married his father.”
@@ -4821,11 +4819,11 @@ Jimmy was now feeling completely out of his depth.
 “It’s quite simple, though it doesn’t sound so. Perhaps you haven’t read the *Sunday Chronicle* lately? It has been publishing articles about Jimmy Crocker’s disgusting behaviour in London﻿—they call him Piccadilly Jim, you know﻿—”
 
 ===Chinese===
-「我早该交代明白，他们也是他的姨父姨妈。我姨妈的姐姐嫁给了他父亲。」
+「我早该交代明白，他们也是他的姨父姨妈。我婶婶的姐姐嫁给了他父亲。」
 
 「可是——」
 
-「事情其实简单，只是听上去不简单。你近来到《星期日纪事报》没有？它一直连篇累牍地登吉米·克罗克在伦敦的恶心行径——他们管他叫皮卡迪利·吉姆，你是知道的——」
+「事情其实简单，只是听上去不简单。你近来看过《星期日纪事报》没有？它一直连篇累牍地登吉米·克罗克在伦敦的恶心行径——他们管他叫皮卡迪利·吉姆，你是知道的——」
 
 ===Original===
 In print, that name had shocked Jimmy. Spoken, and by Ann, it was loathly. Remorse for his painful past tore at him.
@@ -4853,7 +4851,7 @@ Ann turned her head to address an imaginary companion.
 Jimmy eyed her fixedly. He disapproved of this frivolity.
 
 ===Chinese===
-「哦，是吗？正好让你领教领教吉米·克罗克是号什么人：他在俱乐部里揍的那位珀西·惠普尔勋爵，正是他顶顶要好的朋友。这是他继母亲口告诉我姨妈的。他这人看来是彻底没救了。」她微微一笑。「你瞧着怪难过的，贝利斯先生。打起精神来！你尽管长得像他，可你不是他——是『他』么？——唔——不，用『他』就对了。要紧的是灵魂。只要你揣着一颗善良、贞洁、阿尔杰农式的灵魂，哪怕你像吉米·克罗克像得他的朋友都会走进餐馆来找你搭话，也不碍事。说实在的，这没准儿还是桩便宜。我敢担保，你要是上我姨妈那儿去，冒充吉米·克罗克，就说到底还是良心发现、痛改前非过来了，她一欢喜，天下就没有她不肯为你办的事。你那叫百万富翁收养的宏图，说不定就实现了。干吗不去试试？我保管不拆穿你。」
+「哦，是吗？正好让你领教领教吉米·克罗克是号什么人：他在俱乐部里揍的那位珀西·惠普尔勋爵，正是他顶顶要好的朋友。这是他继母亲口告诉我婶婶的。他这人看来是彻底没救了。」她微微一笑。「你瞧着怪难过的，贝利斯先生。打起精神来！你尽管长得像他，可你不是他——是『他』么？——唔——不，用『他』就对了。要紧的是灵魂。只要你揣着一颗善良、贞洁、阿尔杰农式的灵魂，哪怕你像吉米·克罗克像得他的朋友都会走进餐馆来找你搭话，也不碍事。说实在的，这没准儿还是桩便宜。我敢担保，你要是上我婶婶那儿去，冒充吉米·克罗克，就说到底还是良心发现、痛改前非过来了，她一欢喜，天下就没有她不肯为你办的事。你那叫百万富翁收养的宏图，说不定就实现了。干吗不去试试？我保管不拆穿你。」
 
 「趁他们还没把我查出来、押去蹲大狱，我总还能挨着你过上一段日子。我本可以跟你同住一座宅子，跟你说话——！」吉米的声音发颤了。
 
@@ -5036,7 +5034,7 @@ Ann laughed.
 ===Chinese===
 「老皮特呢？这种盛大的联欢他不来吗？」
 安笑了。
-「可怜的彼得姨父！要是他从事务所回来时这帮人还没走，他就会溜回自己房间，一直待到出来安全了为止。上回我拉他来参加这种聚会，他被一位太太扑了个正着，人家跟他聊了一个钟头金融界的道德问题，而且似乎认定百万富翁是全天下的渣滓。」
+「可怜的彼得叔叔！要是他从事务所回来时这帮人还没走，他就会溜回自己房间，一直待到出来安全了为止。上回我拉他来参加这种聚会，他被一位太太扑了个正着，人家跟他聊了一个钟头金融界的道德问题，而且似乎认定百万富翁是全天下的渣滓。」
 「他就是从来不肯为自己挺身而出。」切斯特先生的目光在屋里转来转去，忽然停住了。「那家伙是谁？我好像从前在哪儿见过。」
 
 ===Original===
@@ -5056,9 +5054,9 @@ Ann followed her father’s gaze.
 “I remember now. I ran across him in British Columbia. We camped together one night. I’d never seen him before and I didn’t see him again. He said he wanted a letter to old Pete for some reason, so I scribbled him one in pencil on the back of an envelope. I’ve never met anyone who played a better game of draw poker. He cleaned me out. There’s a lot in that fellow, in spite of his looking like a musical comedy dude. He’s clever.”
 
 ===Chinese===
-「你是说在跟内斯塔姨妈说话的那个人？瞧，他们走过去跟威利·帕特里奇说话了。你是指他吗？」
+「你是说在跟内斯塔婶婶说话的那个人？瞧，他们走过去跟威利·帕特里奇说话了。你是指他吗？」
 「是。他是谁？」
-「哟，这话说的！」安说。「想想看，还是您把他介绍给我们的呢！那是威斯比奇勋爵，拿着您写的介绍信来找彼得姨父的。您是在加拿大认识他的。」
+「哟，这话说的！」安说。「想想看，还是您把他介绍给我们的呢！那是威斯比奇勋爵，拿着您写的介绍信来找彼得叔叔的。您是在加拿大认识他的。」
 「我现在想起来了。我是在不列颠哥伦比亚（British Columbia）碰上他的。我们一起宿了一夜营。之前我从没见过他，之后也没再见过。他说因为某种缘故，想要封给老皮特的介绍信，我就用铅笔在一个信封背面给他涂了一封。打五张抽牌的扑克，我从没见过比他更高明的手。他把我赢了个精光。那家伙肚子里有货，别看他一副歌舞喜剧花花公子的做派。他聪明。」
 
 ===Original===
@@ -5096,10 +5094,10 @@ Mr. Chester looked at his watch.
 She paused at the door to cast a fleeting glance over her shoulder at the fair-haired Lord Wisbeach, who was now in animated conversation with her aunt and Willie Partridge; then she followed her father down the stairs. She was a little thoughtful as she took her place at the wheel of her automobile. It was not often that her independent nature craved outside support, but she was half conscious of wishing at the present juncture that she possessed a somewhat less casual father. She would have liked to ask him to help her decide a problem which had been vexing her for nearly three weeks now, ever since Lord Wisbeach had asked her to marry him and she had promised to give him his answer on her return from England. She had been back in New York several days now, but she had not been able to make up her mind. This annoyed her, for she was a girl who liked swift decisiveness of thought and action both in others and in herself. She was fond of Mr. Chester in much the same unemotional, detached way that he was fond of her, but she was perfectly well aware of the futility of expecting counsel from him. She said goodbye to him at the boat, fussed over his comfort for awhile in a motherly way, and then drove slowly back. For the first time in her life she was feeling uncertain of herself. When she had left for England, she had practically made up her mind to accept Lord Wisbeach, and had only deferred actual acceptance of him because in her cool way she wished to reexamine the position at her leisure. Second thoughts had brought no revulsion of feeling. She had not wavered until her arrival in New York. Then, for some reason which baffled her, the idea of marrying Lord Wisbeach had become vaguely distasteful. And now she found herself fluctuating between this mood and her former one.
 
 ===Chinese===
-「就在外头等着。您不去跟内斯塔姨妈道个别吗？」
+「就在外头等着。您不去跟内斯塔婶婶道个别吗？」
 「老天爷，不去！」切斯特先生真心实意地骇然嚷道。「什么！一头扎进那群郊狼里，一路厮杀着杀到她跟前！我会叫那群野诗人撕成碎片的。再说，我只不过离开一小阵子，郑重其事地道别未免可笑。这趟我最多到哥伦比亚（Colombia）为止。」
 「那您还能赶回来过周末呢，」安说。
-她在门口驻了驻，回头朝金发的威斯比奇勋爵投去匆匆一瞥——他此刻正同她姨妈和威利·帕特里奇谈得眉飞色舞——随后便跟着父亲下楼去了。她在自己汽车的驾驶座上坐定时，略略出了会儿神。她那独立的天性难得渴求外援，可在此刻，她也半自觉地希望父亲别这么大大咧咧。她本想请他帮着拿捏一个近三周来一直折磨着她的问题——自从威斯比奇勋爵向她求婚、她答应从英国回来后给他答复的时候起。如今回纽约已经好几天了，她却仍旧拿不定主意。这让她恼火，因为她是个无论对别人还是对自己，都崇尚思路和行动雷厉风行的姑娘。她以同他疼爱她差不多的那种不动感情、超然物外的方式喜欢着切斯特先生，但也完全明白，指望他出主意是徒劳的。她在码头上跟他道了别，以一副慈母的架势对他的旅途舒适啰嗦了一阵，然后缓缓开车回去。有生以来头一遭，她对自己失去了把握。动身去英国的时候，她其实已经打定主意接受威斯比奇勋爵，之所以没有当场应允，不过是想以她冷静的做派，从容地重新审度一番局势。再三思量并没有带来感情的翻悔。直到抵达纽约之前，她都没有动摇过。然后，出于某种令她自己莫名其妙的缘故，嫁给威斯比奇勋爵的念头变得隐隐地倒起胃口来。而此刻，她发觉自己就在这种心境和先前那种心境之间摇摆不定。
+她在门口驻了驻，回头朝金发的威斯比奇勋爵投去匆匆一瞥——他此刻正同她婶婶和威利·帕特里奇谈得眉飞色舞——随后便跟着父亲下楼去了。她在自己汽车的驾驶座上坐定时，略略出了会儿神。她那独立的天性难得渴求外援，可在此刻，她也半自觉地希望父亲别这么大大咧咧。她本想请他帮着拿捏一个近三周来一直折磨着她的问题——自从威斯比奇勋爵向她求婚、她答应从英国回来后给他答复的时候起。如今回纽约已经好几天了，她却仍旧拿不定主意。这让她恼火，因为她是个无论对别人还是对自己，都崇尚思路和行动雷厉风行的姑娘。她以同他疼爱她差不多的那种不动感情、超然物外的方式喜欢着切斯特先生，但也完全明白，指望他出主意是徒劳的。她在码头上跟他道了别，以一副慈母的架势对他的旅途舒适啰嗦了一阵，然后缓缓开车回去。有生以来头一遭，她对自己失去了把握。动身去英国的时候，她其实已经打定主意接受威斯比奇勋爵，之所以没有当场应允，不过是想以她冷静的做派，从容地重新审度一番局势。再三思量并没有带来感情的翻悔。直到抵达纽约之前，她都没有动摇过。然后，出于某种令她自己莫名其妙的缘故，嫁给威斯比奇勋爵的念头变得隐隐地倒起胃口来。而此刻，她发觉自己就在这种心境和先前那种心境之间摇摆不定。
 
 ===Original===
 She reached the house on Riverside Drive, but did not slacken the speed of the machine. She knew that Lord Wisbeach would be waiting for her there, and she did not wish to meet him just yet. She wanted to be alone. She was feeling depressed. She wondered if this was because she had just departed from her father, and decided that it was. His swift entrances into and exits from her life always left her temporarily restless. She drove on up the river. She meant to decide her problem one way or the other before she returned home.
@@ -5140,7 +5138,7 @@ Lord Wisbeach seemed to hesitate for a moment.
 「那当然！」
 「——可你知道世界各地的官僚是什么德行。他们疑心那么重，手脚又那么慢。」
 「我知道。我们国内那帮人照例也是一路货。我有个朋友发明了个什么玩意儿，我忘了是什么了，反正是个顶体面的小巧装置，还挺有用什么的；可他就是没法让他们给句痛快话，行还是不行。不过话又说回来，奇怪的是你在伦敦那阵子，居然没有他们中的哪一位朝你伸触角试探。」
-「哦，我们在伦敦只待了几个钟头。对了，威斯比奇勋爵，我妹妹——」佩特太太顿了顿；她不愿意提起她妹妹，也根本不愿意触及这个话题，可是好奇心驱使着她——「我妹妹说，你是她继子詹姆斯·克罗克的好朋友。我原先不知道你认识他。」
+「哦，我们在伦敦只待了几个钟头。对了，威斯比奇勋爵，我姐姐——」佩特太太顿了顿；她不愿意提起她姐姐，也根本不愿意触及这个话题，可是好奇心驱使着她——「我姐姐说，你是她继子詹姆斯·克罗克的好朋友。我原先不知道你认识他。」
 威斯比奇勋爵似乎迟疑了一刹那。
 
 ===Original===
@@ -5220,7 +5218,7 @@ Lord Wisbeach laughed softly.
 ===Chinese===
 「他三天前才从英格兰过来。」
 「从英格兰来？他怎么进府的？我是说，是谁的引荐？」
-「是在伦敦我妹妹家碰到他时，佩特先生给他这个职位的。我们过去看望我妹妹尤金妮娅——克罗克太太。这个人就是开门迎我们进去的管家。他向佩特先生请教了几句棒球的事，佩特先生高兴得不得了，就提出他若愿意过来，府里给他留个位子。当时那人没给什么确切的答复，可他显然搭了下一班船，在我们回来几天之后找上门来了。」
+「是在伦敦我姐姐家碰到他时，佩特先生给他这个职位的。我们过去看望我姐姐尤金妮娅——克罗克太太。这个人就是开门迎我们进去的管家。他向佩特先生请教了几句棒球的事，佩特先生高兴得不得了，就提出他若愿意过来，府里给他留个位子。当时那人没给什么确切的答复，可他显然搭了下一班船，在我们回来几天之后找上门来了。」
 威斯比奇勋爵轻轻地笑了。
 「非常高明。他们当然是有意把他安插在那里的。」
 「我该怎么办？」佩特太太心慌意乱地问。
@@ -5390,7 +5388,7 @@ Jerry Mitchell breathed in a laboured way.
 
 米切尔先生毫不理会。奥格登默默冥想了一阵，又回到他原先的思路上去了。
 
-「前几天我在一本杂志上看见一幅广告，卖一种能改变鼻子形状的机器。上床睡觉的时候绑上就成。你该叫你老子掏腰包给你置一个。」
+「前几天我在一本杂志上看见一幅广告，卖一种能改变鼻子形状的机器。上床睡觉的时候绑上就成。你该叫老头儿掏腰包给你置一个。」
 
 杰里·米切尔吃力地喘着气。
 
@@ -6404,7 +6402,7 @@ There was a silence, the paralysing effects of which Mr. Pett vainly tried to m
 
 「詹姆斯，我希望你既然来了，就打算安顿下来，踏踏实实地苦干。」
 
-「毋庸置疑。像河狸一样卖力。」吉米说，心里记着佩特先生方才的警告。「唯一的麻烦在于，我究竟最适合哪一行，眼下似乎还颇有些悬而未决。我们在彼得叔叔的办公室里把这问题议了个遍，未能得出任何结论。」
+「毋庸置疑。像河狸一样卖力。」吉米说，心里记着佩特先生方才的警告。「唯一的麻烦在于，我究竟最适合哪一行，眼下似乎还颇有些悬而未决。我们在皮特叔叔的办公室里把这问题议了个遍，未能得出任何结论。」
 
 「你自己就想不出一样来？」佩特先生说。
 
@@ -6498,7 +6496,7 @@ Mrs. Pett said nothing. She was watching Jimmy with a keen and suspicious eye.
 
 「克罗克先生，你也是搭*大西洋号*过来的？」她说，「不会吧？我们自己渡海搭的就是那班船。我们本该撞见才是。」
 
-「别叫我克罗克先生，」吉米说，「叫我吉米。你母亲的哥哥的太太的妹妹的第二任丈夫，就是我父亲。血浓于水嘛。不是那班船，我搭的是*卡罗尼亚号*。我们今天早上进的港。」
+「别叫我克罗克先生，」吉米说，「叫我吉米。你母亲的哥哥的太太的姐姐的第二任丈夫，就是我父亲。血浓于水嘛。不是那班船，我搭的是*卡罗尼亚号*。我们今天早上进的港。」
 
 「可*大西洋号*上分明有个家伙，跟你像一个模子刻出来的。」佩特先生坚持己见。
 
@@ -6546,7 +6544,7 @@ Mrs. Pett said nothing. She was watching Jimmy with a keen and suspicious eye.
 
 ===Chinese===
 
-「彼得叔叔，我陪你走一段，」吉米说，「我得去张罗一下，把行李快运到这儿来。」
+「皮特叔叔，我陪你走一段，」吉米说，「我得去张罗一下，把行李快运到这儿来。」
 
 「何不打电话到旅馆？」佩特先生说。在吉米和安看来，他干这等事简直像是成心的。「你把行李寄存在哪家旅馆了？」
 
@@ -6824,7 +6822,7 @@ Jimmy was frankly puzzled.
 
 ===Chinese===
 
-「啊，这可戳到我良心上了。恐怕我对奥格登是有点失于欠考虑。那是你进屋之前的事。我猜祸根出在这儿？」
+「啊，这可戳到我良心上了。恐怕我对奥格登是有点欠考虑。那是你进屋之前的事。我猜祸根出在这儿？」
 
 「跟那桩不相干，」安不耐烦地说，「事情糟得多。内斯塔婶婶起了疑心。她已经猜到你并不是真的吉米·克罗克。」
 
@@ -7406,7 +7404,7 @@ Lord Wisbeach ignored the question.
 
 威斯比奇勋爵不理会这个问题。
 
-「我眼下跟着伯克（Burke）那伙干。我说，这事儿咱们理智点儿办。我对你坦白，直得像根弦。」
+「我眼下跟着伯克（Burke）那伙干。我说，这事儿咱们理智点儿办。我对你直截了当，直得像根拉紧的弦。」
 
 「你说的是弦，还是弹簧？」
 
@@ -7754,7 +7752,7 @@ Mrs. Pett thrilled all down her spine. She had been right.
 
 「可是斯金纳——那管家——认出了他呀？」
 
-「一点不错。这恰好证明我对斯金纳的评断不差。他们俩是一伙的。此事不言自明。您从自己的角度瞧瞧，这多简单。这人装出一副同斯金纳过从甚密的样子。您便拿它当斯金纳为人诚实的凭证。斯金纳认出了这人。您便拿它当这人确系您外甥的铁证。斯金纳把一个并非吉米·克罗克的人认成了吉米·克罗克——单凭这一条，便足已定他的罪。」
+「一点不错。这恰好证明我对斯金纳的评断不差。他们俩是一伙的。此事不言自明。您从自己的角度瞧瞧，这多简单。这人装出一副同斯金纳过从甚密的样子。您便拿它当斯金纳为人诚实的凭证。斯金纳认出了这人。您便拿它当这人确系您外甥的铁证。斯金纳把一个并非吉米·克罗克的人认成了吉米·克罗克——单凭这一条，便足以定他的罪。」
 
 「可您方才为何——？」
 
@@ -7986,7 +7984,7 @@ Jimmy did not know this. He thought that she eyed him a trifle frostily, but he 
 
 吉米走进客厅时，先前那阵短暂搅乱了此间安宁的风波，已寻不见半点痕迹。电话听筒回了钩，佩特太太回了座，博美犬阿伊达回了筐。佩特太太既已迈出传唤斯特吉斯先生这一步，心中安然，正读着一本书——她自己写的一本——读得入神。博美犬阿伊达呼噜呼噜地打着鼾。
 
-然而，吉米这一露面，便把佩特太太从文学的恬静里惊了起来。在她眼里，经威斯比奇勋爵那一番揭底，这人走进房间的那副做派本身就透着凶险。他叫她皮肉发麻。在*《上流社会恶棍》*（莫布斯与斯蒂芬出版社，实价 1.35 美元，一切翻译版权均予保留，包括斯堪的纳维亚诸语）中，她刻画过恰恰这样一号人物——圆滑、巧言、厉害。她望着吉米，心思本能地飘回她自己笔下马斯登·图克那彻头彻尾的劣迹（直到倒数第二章，众人才总算挫败了他那骇人听闻的阴谋诡计），在她看来，眼前这位就是图克的血肉之躯。她记得，她把他描画成一付讨人喜欢的外表，好教他更能蒙骗、坑害良善；而吉米偏偏生得一表人才，这在她眼里只显得他愈发邪恶。一言以蔽之：要她此刻和颜悦色地受理此人任何形式的请求，她的心境简直再不合适不过了。哪怕他只问问现在几点钟，她都要疑心他别有用心。
+然而，吉米这一露面，便把佩特太太从文学的恬静里惊了起来。在她眼里，经威斯比奇勋爵那一番揭底，这人走进房间的那副做派本身就透着凶险。他叫她皮肉发麻。在*《上流社会恶棍》*（莫布斯与斯蒂芬出版社，实价 1.35 美元，一切翻译版权均予保留，包括斯堪的纳维亚诸语）中，她刻画过恰恰这样一号人物——圆滑、巧言、厉害。她望着吉米，心思本能地飘回她自己笔下马斯登·图克那彻头彻尾的劣迹（直到倒数第二章，众人才总算挫败了他那骇人听闻的阴谋诡计），在她看来，眼前这位就是图克的血肉之躯。她记得，她把他描画成一副讨人喜欢的外表，好教他更能蒙骗、坑害良善；而吉米偏偏生得一表人才，这在她眼里只显得他愈发邪恶。一言以蔽之：要她此刻和颜悦色地受理此人任何形式的请求，她的心境简直再不合适不过了。哪怕他只问问现在几点钟，她都要疑心他别有用心。
 
 这些吉米一概不知。他只觉得她看他的眼神略微带霜，却没往疑心自己那上头归。他堆起一脸和气的笑容，想讨好讨好她。这一着再糟不过了。马斯登·图克那和气的笑容，正是他最致命的武器。在那笑容的熏染下，受骗的人们曾放心地把首饰等等交他一个人看管。
 
@@ -8014,7 +8012,7 @@ Mrs. Pett was now absolutely appalled. The conspiracy seemed to grow more compl
 
 佩特太太这下子彻底吓坏了。这场阴谋似乎一刻比一刻复杂。它的枝蔓如今已经网住了眼前这个人、一位深受信任的管家、还有她丈夫那位前任健身教练。谁说得准它到哪儿才算完？她从来就不喜欢杰里·米切尔，可从没疑心过他是同党。然而，这个自称吉米·克罗克的人既然是他的老朋友，他还能不是吗？
 
-「米切尔，」吉米接着说，浑然不觉他的每一个字都在听众胸口激起怎样的波澜，「把昨天的事告诉我了。他消沉得很。他说想不通自己怎么会那样可恶地撒野。他恳求我在您跟前替他说句好话。他求我告诉您，他对那场毒打多么悔恨，还让我提一句，他此前记录清白，无可指摘。」吉米顿住。他没得到半点鼓励，似乎也丝毫不见成效。佩特太太直挺挺地端坐椅中，一付严防死守的架势，那模样全然不为他的雄辩所动。「总之，」他无力地收尾道，「他很后悔。」
+「米切尔，」吉米接着说，浑然不觉他的每一个字都在听众胸口激起怎样的波澜，「把昨天的事告诉我了。他消沉得很。他说想不通自己怎么会那样可恶地撒野。他恳求我在您跟前替他说句好话。他求我告诉您，他对那场毒打多么悔恨，还让我提一句，他此前记录清白，无可指摘。」吉米顿住。他没得到半点鼓励，似乎也丝毫不见成效。佩特太太直挺挺地端坐椅中，一副严防死守的架势，那模样全然不为他的雄辩所动。「总之，」他无力地收尾道，「他很后悔。」
 
 ===Original===
 
@@ -8230,7 +8228,7 @@ Mr. Sturgis nodded.
 
 「您的外甥？您从来没见过您这外甥？」
 
-「从没见过。我应当告诉您，几年前我姐姐第二次结婚。我不赞成那门婚事，拒不与她丈夫和他儿子来往——他是丧妻再娶。几个星期前，因私事缘故，我去了他们居住的英国，求我姐姐放那孩子来我丈夫的事务所做事。她不肯，我和丈夫便回了纽约。今天早上，佩特先生从事务所打来电话，说詹姆斯·克罗克到底还是不期而至、此刻正在事务所，把我惊得不轻。他们俩一道上了这儿，那青年瞧着倒挺像真的。说实在的，他身上那股子惹人厌的贫嘴劲儿，同我听闻的正牌詹姆斯·克罗克的做派倒是十足相称。」
+「从没见过。我应当告诉您，几年前我姐姐第二次结婚。我不赞成那门婚事，拒不与她丈夫和他儿子来往——他是丧妻再娶。几个星期前，因私事缘故，我去了他们居住的英格兰，求我姐姐放那孩子来我丈夫的事务所做事。她不肯，我和丈夫便回了纽约。今天早上，佩特先生从事务所打来电话，说詹姆斯·克罗克到底还是不期而至、此刻正在事务所，把我惊得不轻。他们俩一道上了这儿，那青年瞧着倒挺像真的。说实在的，他身上那股子惹人厌的贫嘴劲儿，同我听闻的正牌詹姆斯·克罗克的做派倒是十足相称。」
 
 斯特吉斯先生点了点头。
 
@@ -9641,7 +9639,7 @@ The door slammed. Lord Wisbeach had restrained his feelings successfully during 
 
 「那么我想，就到这里。脸上缠一副笑容，退下吧。」
 
-门砰然关上。面谈全程，威斯比奇勋爵一直克制得体，但这一点点情绪的宣泄，他还是不肯亏待自己的。
+门砰然关上。面谈全程，威斯比奇勋爵一直克制得体，但这一点点情绪的宣泄，他还是不肯亏待自己的。吉米穿过房间，从对方丢放上衣的椅子上拿起自己的外套。就在这时，一个声音响了起来。
 
 ===Original===
 
@@ -10480,8 +10478,6 @@ It was dusty in the gallery, and a smell of old leather enveloped him. He hoped 
 
 楼廊里灰尘扑扑，一股旧皮革的气味将他裹住。他但愿父亲别耽搁太久。他小心翼翼地放低身子坐到地板上，脑袋往近便的一个书架上一靠，开始琢磨芝加哥·埃德与他的猎物之间的会谈进展如何。
 
----
-
 ===Original===
 
 Mr. Crocker, meanwhile, masked to the eyes, had crept in fearful silence to the door which Jimmy had indicated. A good deal of the gay enthusiasm with which he had embarked on this enterprise had ebbed away from him. Now that he had become accustomed to the novelty of finding himself once more playing a character part, his intimate respectability began to assert itself. It was one thing to play Chicago Ed. at a Broadway theatre, but quite another to give a benefit performance like this. As he tiptoed along the passage, the one thing that presented itself most clearly to him was the appalling outcome of this act of his, should anything go wrong. He would have turned back, but for the thought that Jimmy was depending on him and that success would mean Jimmy’s happiness. Stimulated by this reflection, he opened Ogden’s door inch by inch and went in. He stole softly across the room.
@@ -11030,7 +11026,7 @@ He turned his head. A curious procession was filing in through the open French w
 
 正这时，背后有个声音开了腔。
 
-「这……这是怎么了？」
+「这咋回事？」
 
 他扭过头去。一支古怪的队伍正从敞开的落地长窗鱼贯而入。头里是克罗克先生，脸上还罩着那副狰狞的面具；随后是一个大胡子、圆眼镜的人物，那模样活像一辆刚从干草堆里拱出来的汽车；再后是奥格登·福特；压尾是一位结结实实、神情果决的妇人，一双眼睛精光四射，只是两只不大听调遣，右手稳稳端着一柄大号左轮，通身俨然是「绝不容人废话」的现代女性之化身。这天夜里仿佛有一层梦魇般的气氛，执拗地盘踞在一切之上——其中一桩便是：此人在吉米眼里，活脱脱就是先前应铃到这间屋里来过、又把他父亲给他打发来的那个客厅侍女。可她又怎么会是她呢？客厅侍女的习性，吉米所知寥寥，但她们总不至于深更半夜提着左轮枪到处巡游吧？
 
@@ -11052,11 +11048,11 @@ Somebody shut the door.
 
 那位持枪的妇人，当仁不让、不容分说地接管了全场的统治权，厉声喝出一道命令。
 
-「关……关上门！」
+「关上门！」
 
 有人把门关上了。
 
-「好了，这……这到底是怎么回事？」她转向「绅士杰克」，说道。
+「好了，这到底咋回事？」她转向「绅士杰克」，说道。
 
 ## XXIII / 二十三
 
@@ -11156,7 +11152,7 @@ A low gurgle proceeded from the open mouth of little Ogden. The proceedings bewi
 
 「这位不是詹姆斯·克罗克，安！这人是个冒名顶替的骗子，进这个家门，图的就是偷威利的发明。」她慈爱地望着「绅士杰克」。「威斯比奇勋爵亲口告诉我的。今天下午，他不过是装作认出了他。」
 
-小奥格登张着嘴，喉咙里发出一声低低的咕噜。眼下的种种，把他闹糊涂了。他在书房里偷听到那两个月人的一场对话，早让他心里透亮：吉米是真货，威斯比奇勋爵是假货；他不明白的是，吉米怎么不像先前那样拿出证据来。他不知道，吉米的脑袋挨了下巴上那一拳，药劲儿这才刚开始散去。万一吉米点他出来作证，奥格登已打定主意，撒谎撒到底。只是他那桩小小的生意筹划，他可不想叫人拖到大庭广众之下去。
+小奥格登张着嘴，喉咙里发出一声低低的咕噜。眼下的种种，把他闹糊涂了。他在书房里偷听到那两个男人的一场对话，早让他心里透亮：吉米是真货，威斯比奇勋爵是假货；他不明白的是，吉米怎么不像先前那样拿出证据来。他不知道，吉米的脑袋挨了下巴上那一拳，药劲儿这才刚开始散去。万一吉米点他出来作证，奥格登已打定主意，撒谎撒到底。只是他那桩小小的生意筹划，他可不想叫人拖到大庭广众之下去。
 
 ===Original===
 
@@ -11616,7 +11612,7 @@ Miss Trimble uttered an ejaculation of supreme contempt.
 
 特琳布尔小姐发出一声轻蔑到极点的感叹。
 
-「我这辈子也没见过这么一窝子嚼舌根的骗子！你们扯这套淡，图个什么，我真纳闷。哎！」她指了指克罗克先生。「这位爷，在英国犯了事儿，正被查拿。他的照片，我们事务所里存着呢。要叫我说，他是卷了人家几把银汤匙什么的跑的路。哎！」她那双不由分说的眼睛，钉住了其中一位天才。「也该轮到你派上点儿用场了。去，打电话到阿斯托比尔特饭店。那儿有位太太，一直在打听这位爷的下落。她托付过安德森事务所——安德森事务所又转到了我们手上——说是无论白天黑夜，几点找到人都给去个电话。你去把她接上线，叫她立马坐出租车上这儿来，认一认人。」
+「我这辈子也没见过这么一窝子嚼舌根的骗子！你们扯这套淡，图个什么，我真纳闷。哎！」她指了指克罗克先生。「这位爷，在英格兰犯了事儿，正被查拿。他的照片，我们事务所里存着呢。要叫我说，他是卷了人家几把银汤匙什么的跑的路。哎！」她那双不由分说的眼睛，钉住了其中一位天才。「也该轮到你派上点儿用场了。去，打电话到阿斯托比尔特饭店。那儿有位太太，一直在打听这位爷的下落。她托付过安德森事务所——安德森事务所又转到了我们手上——说是无论白天黑夜，几点找到人都给去个电话。你去把她接上线，叫她立马坐出租车上这儿来，认一认人。」
 
 ===Original===
 
@@ -11844,7 +11840,7 @@ Miss Trimble stood her ground. She watched Mrs. Pett pass away with Ogden, and 
 
 佩特先生发出一声凄厉的嚎叫。他抡起攥紧的双拳捶打空气。瞧那架势，像是怒火攻了心窍。
 
-「这个——这条*鱼*，一直赖在我身上白吃白住——这些年我供养着锦衣玉食的，就是这——这只*秃鹫*？供养他瞎摆弄一种炸不响的炸药！」他伸出一根指头，控诉般地指向那位发明家。「明天研究，是吧？对，明天六点以后你尽管研究！在那之前你得干活——你这辈子头一回——在我的办公室里干活，你打一开始就该待在那儿。」他剑拔弩张地扫视满屋子的人。「现在，各位请回床上去，让人睡一小会儿觉行不行？回家去吧！」他对侦探说。
+「这个——这条*呆鱼*，一直赖在我身上白吃白住——这些年我锦衣玉食地供养着的，就是这——这只*老秃鹫*？供养他瞎摆弄一种炸不响的炸药！」他伸出一根指头，控诉般地指向那位发明家。「明天研究，是吧？对，明天六点以后你尽管研究！在那之前你得干活——你这辈子头一回——在我的办公室里干活，你打一开始就该待在那儿。」他剑拔弩张地扫视满屋子的人。「现在，各位请回床上去，让人睡一小会儿觉行不行？回家去吧！」他对侦探说。
 
 特琳布尔小姐岿然不动。她眼看着佩特太太带着奥格登退场，威利·帕特里奇领着一众天才夺路而散，自己却拒不移步。
 
@@ -11964,9 +11960,12 @@ A strange light was shining in Mr. Crocker’s mild eyes. He had seen a miracle
 ===Chinese===
 
 克罗克太太转向丈夫。
+
 「怎么样，宾利？」她说道，嗓音里带着钢铁相击般的叮当声。
+
 「怎么样，尤金妮娅？」克罗克先生说。
-克罗克先生那双温良的眼睛里，正闪耀着一道异样的光。这一晚，他亲眼见证了一桩奇迹。他看见一个比他妻子更厉害的女人，被一个比他自己更温良的男人镇得服服帖帖，这场面叫他又是惊叹又是心折。这事他此前连想都不曾往那上头想过，可看样子，居然是办得到的。只消一点决断，一点狠劲……此外再不需要什么。他望着佩特先生。而佩特先生，竟只用了大约三句斩钉截铁的话，就把尤金妮娅的姐姐收拾得偃旗息鼓。这是办得到的。……
+
+克罗克先生那双温良的眼睛里，正闪耀着一道异样的光。这一晚，他亲眼见证了一桩奇迹。他看见一个比他妻子更厉害的女人，被一个比他自己更温良的男人镇得服服帖帖，这场面叫他又是惊叹又是心折。这事他此前连想都不曾往那上头想过，可看样子，居然是办得到的。只消一点决断，一点狠劲……此外再不需要什么。他望着佩特先生。而佩特先生，竟只用了大约三句斩钉截铁的话，就把尤金妮娅的妹妹收拾得偃旗息鼓。这是办得到的。……
 
 ===Original===
 
@@ -11979,9 +11978,13 @@ Mrs. Crocker opened her mouth to speak, closed it, reopened it. Then she found 
 ===Chinese===
 
 「你有什么话说，宾利？」
+
 克罗克先生挺了挺胸。
+
 「就这一句！」他说。「我是个美国公民，我左算右算，结论是我的地盘就在美国。说再多也没用，尤金妮娅。要是这搅了你的计划，我很抱歉，可是我——不——回——伦——敦——了！」他毫不客气地打量着哑口无言的妻子。「我要在这儿扎下根来，把锦旗赛看到底。看完之后，我还要再把世界大赛也领略一番。」
+
 克罗克太太张开嘴要说话，又闭上，再张开。随后她发现自己无话可说。
+
 「我希望你放明白些，尤金妮娅，留在这边，那咱们就都能快快活活。我很抱歉不得不端出这个架势，可你把我逼得太狠了。你是个女人，不懂一连五年看不上一场球赛是什么滋味；可你信我一句，这超出了任何一个真球迷受得了的限度。那几乎要了我的命，我可不打算再冒一回险。佩特先生要是肯留我继续当他的管家，我就待在这座宅子里。他若不肯，我就到别处另谋一份差事。可不管怎么样，我死守这边！」
 
 ===Original===
@@ -11994,8 +11997,11 @@ Mr. Pett uttered a whoop of approval.
 ===Chinese===
 
 佩特先生欢呼一声，以示赞许。
+
 「我这宅子里一向留着你的位置，老伙计！」他嚷道。「想我居然请到一位管家，他还能——」
+
 「可是，宾利！你怎么能当管家呢？」
+
 「你真该瞧瞧他！」佩特先生热情地说。「他是个奇才！那套端足架子的功夫，他使得仿佛过去四十年一直在某某公爵府里当差，转过身来却又径直抄起汽水瓶掷向裁判！他实在没得说的！」
 
 ===Original===
@@ -12009,9 +12015,13 @@ Mr. Crocker stared.
 ===Chinese===
 
 这番颂扬对克罗克太太全然白费。她放声大哭起来。这于她丈夫是平生头一遭，他手足无措地望着她，那一副决绝的气概，在这场出其不意的攻势之下节节瓦解。
+
 「尤金妮娅！」
+
 克罗克太太拭了拭眼睛。
+
 「我受不住啦！」她抽噎道。「这些年我操劳了又操劳，如今眼看成功就要到手——宾利，你*千万*回来吧！用不了多久的，就再一小阵子。」
+
 克罗克先生瞪眼瞧着。
 
 ===Original===
@@ -12024,8 +12034,11 @@ Jimmy was deeply touched. He had not suspected such a sporting spirit in his ant
 ===Chinese===
 
 「就一小阵子？哎呀，那桩珀西·惠普尔勋爵的公案——吉米，我知道你揍他必定有极充分的理由，可那到底把盖子扣死了——经过了珀西勋爵那一场，想必再没有指望——？」
+
 「有指望！有指望！那事一点儿也没碍着！珀西勋爵第二天就带着一只乌青眼登门来拜，可怜的孩子！——还说詹姆斯是个有体育精神的人，他想跟他进一步结交！他说他这辈子从没对哪个人这么心生亲近，还想请他演示一下他管它叫『右勾拳』的那一记是怎么打的。这一整场风波简直让詹姆斯在他心里愈发可亲可爱，科斯托芬夫人说，德维泽斯公爵当天晚上就把那场打斗的报道念给首相听，两人笑得险些中了风。」
+
 吉米深受感动。他万不曾料到，他的对手竟有这般体育精神。
+
 「珀西是个好样的，」他热诚地说。「爸，你该回去。这才公平。」
 
 ===Original===
@@ -12039,9 +12052,13 @@ Mr. Crocker capitulated.
 ===Chinese===
 
 「可是，吉米！*你*总该明白吧？巨人队和费城人队如今只差一场，勇士队又在后头步步进逼。何况赛季才刚过半呢！」
+
 克罗克太太哀恳地望着他。
+
 「就再一小阵子，宾利。科斯托芬夫人有门路知道消息，她说你的名字笃定会列入下一份授勋名录。在那之后，你爱回来多少回就回来多少回。咱们可以夏天待在这边，冬天住在英格兰，或者随你怎么乐意。」
+
 克罗克先生竖白旗了。
+
 「好吧，尤金妮娅。我回去。」
 
 ===Original===
@@ -12054,8 +12071,11 @@ Mr. Pett offered a word of consolation.
 ===Chinese===
 
 「宾利！咱们得搭下一班船回去，亲爱的。人家都开始纳闷你上哪儿去了。我跟他们说你正在乡间静养。可你要是不马上回去，他们就要起疑心了。」
+
 克罗克先生脸上带出一副愁苦之色。他从未像此刻这样眷恋自己的妻子——她淌着这出乎意料的泪，嗓音里带着那陌生的哽咽向他恳求。可另一方面……一幅幻象在他眼前升起：一个暖洋洋午后的波罗球场。……他把它按了下去。
+
 「好吧。」他说。
+
 佩特先生献上一句宽慰。
 
 ===Original===
@@ -12069,9 +12089,13 @@ Mrs. Crocker looked at him with a touch of disapproval clouding the happiness o
 ===Chinese===
 
 「兴许你还能赶过来看世界大赛呢？」
+
 克罗克先生的脸豁然开朗。
+
 「这话不假。」
+
 「而且我天天拍电报把比分报给你，爸。」吉米说。
+
 克罗克太太望着他，一丝不以为然的阴云，罩上了她满脸的喜色。
 
 ===Original===
@@ -12084,8 +12108,11 @@ Mr. Pett yapped with rapture. He was experiencing something of the emotion of t
 ===Chinese===
 
 「你要留在这边吗，詹姆斯？你也完全可以一起回来。只要你下定决心改掉你那些积习——」
+
 「我已经下定决心改了。不过我要在纽约改。佩特先生要在他公司里给我一个职位。我打算从最底层干起，再接再厉，一路向下。」
+
 佩特先生欢喜得汪汪直叫。他此刻的心境，颇似野营布道会上那位眼见罪人席渐渐坐满的布道师。能把威利·帕特里奇招致麾下——他本打算领着这孩子从写信封入手，循序渐进，引入高级金融的堂奥——已是了不得的收获。而吉米明明去留可以自便，竟甘愿选中了公司，这份满足直灌他的心田，他好不容易才忍住，没用那只坏脚跳起舞来。
+
 「别替我操心，爸。我会干出一番名堂来的。发大财实在容易。今天上午我在皮特叔叔的办公室里瞧着他办事，他成天干的无非是坐在红木大桌后头，吩咐办公室的小杂役去告诉来客，说他今儿已经出门去了。我想在这一行里，我理应扶摇直上。就我浅见所及，这一行简直像是专为我量身设的！」
 
 ## XXVI / 二十六
@@ -12104,10 +12131,15 @@ Ann stopped.
 ===Chinese===
 
 吉米望着安。屋里只剩下他们两人。佩特先生回床上去了，克罗克太太回旅馆去了，克罗克先生正在自己房里卸妆。他们一走，随之而来的是一片寂静。
+
 「这完美的一天，就此落幕了！」吉米说。
+
 安朝门口迈了一步。
+
 「别走！」
+
 安停住了脚。
+
 「克罗克先生！」她说。
 
 ===Original===
@@ -12122,10 +12154,15 @@ Ann stopped.
 ===Chinese===
 
 「叫吉米。」他纠正道。
+
 「克罗克先生！」安斩钉截铁地又说了一遍。
+
 「你若更喜欢，叫阿尔杰农也行。」
+
 「我可以请问——」安定定地注视着他。「我可以请问。」
+
 「十之八九，」吉米说，「人们一拿这话起头，接下去准没什么中听的。」
+
 「我可以请问：你何苦费这么大的周章来愚弄我？为什么不从一开始就告诉我你是谁？」
 
 ===Original===
@@ -12139,9 +12176,13 @@ Ann stopped.
 ===Chinese===
 
 「你难道忘了，你从前时不时对我数落的那些关于吉米·克罗克的难听话？我原以为，你要是知道了我是什么人，就再也不会同我来往了。」
+
 「你想得一点没错。」
+
 「不过话说回来，五年前的一桩旧事，你总不至于让它起这么大的作用吧？」
+
 「我永远不会原谅你！」
+
 「可是方才，威利的炸弹眼看要炸的时候，你可是扑进了我怀里！」
 
 ===Original===
@@ -12155,9 +12196,13 @@ Ann bit her lip.
 ===Chinese===
 
 安的脸腾地烧红了。
+
 「我一时没站稳。」
+
 「那又何必非要站稳呢？」
+
 安咬住了嘴唇。
+
 「你干下的是一件残酷无情的事。事情隔了多久又有什么要紧？你当时既然干得出来——」
 
 ===Original===
@@ -12171,9 +12216,13 @@ Jimmy went to the writing-desk and took up a small book.
 ===Chinese===
 
 「讲点道理嘛。你难道不承认人有改过自新的可能？就拿你自己的情形来说：五年前，你是个无足轻重的小诗人；如今你成了业余绑匪——一个聪明可爱、人还未到家家便锁起孩子、坐上钥匙的姑娘。再说我：五年前，我是个没心肝的恶棍；如今我是个清醒严肃的生意人，还是你叔叔特意请来、给那摇摇欲坠的公司支千斤顶的。何不把死去的往事埋葬了呢？再者——我不想自吹自擂，只想请你留意这个事实——想想我为你做了多少。你自己也承认过，正是我的影响使你改头换面。倘若没有我，你如今干的事会比写诗更糟——你会去写*自由体诗*。是我把你从那深渊里救出来的。而你竟把我一脚踢开！」
+
 「我恨你！」安说。
+
 吉米走到写字台前，拿起一本小书。
+
 「把书放下！」
+
 「我不过想给你念念《爱的葬礼》！它正好印证我的论点。想想你如今这副模样，并且记住，这份长进全亏了我。找着了。《爱的葬礼》。『我心已死。……』」
 
 ===Original===
@@ -12188,10 +12237,15 @@ Ann was at the door.
 ===Chinese===
 
 安一把从他手里夺过书，甩了出去。那书腾空飞起，越过楼廊栏杆，啪的一声闷响落在楼廊地板上。她面对着他站定，双眼灼灼发亮。随后她走开了。
+
 「请原谅，」她生硬地说。「我失态了。」
+
 「这得怪你的头发，」吉米抚慰道。「顶着一头那样红得光彩夺目的头发，脾气急是在所难免的。你一定得嫁一个正派而有决断的人：蓝眼睛，黑头发，脸刮得干干净净，身高五英尺十一英寸上下，在商界大有前程。他会把你管教得服服帖帖。」
+
 「克罗克先生！」
+
 「当然是温柔地管。和蔼地——怜爱地。要天鹅绒的那什么，不要铁打的那玩意儿。不过仍旧要坚定不移。」
+
 安已经到了门口。
 
 ===Original===
@@ -12206,10 +12260,15 @@ Of all the things which Ann had been trying to say during this discourse, only o
 ===Chinese===
 
 「以你这样热烈的天性，一个能跟你吵架的人实在是生活的绝对必需品。你我二人正是天造地设的一对。我们的婚姻将是一场理想的美满婚姻。倘若你得跟一个身上印着『欢迎光临』字样的人形门垫厮守一生，那你才叫可怜。你要的是一个用更硬扎的材料造就的人。可以说，你要的是一位陪练搭档，一个能让你开开心心吵架的对象，而且你尽可放心：他绝不会蜷缩成一团任你踢，他必定原样奉还一记重拳。我或许自有种种缺点——」他满怀期待地停了停。安一声不吭。「不，不！」他继续说道。「但我正是这样一个人。爽利的你来我往，正是美满婚姻的地基。你可记得丁尼生那行美妙的诗——『我们吵翻了，我和我妻子』？它总在我心头唤起一幅妙不可言的家庭幸福图景。我仿佛看见我们到了垂暮之年，你坐在暖气片的这一边，我坐在那一边，烘着我们老迈的四肢，各自琢磨些俏皮话递给对方——依旧是一对恩爱情侣！若是我此刻从你的生活里退场，你可就要痛苦了。你将无人可吵。你的处境将等同印度丛林中的母美洲豹——想必你知道，她向配偶表达爱意的方式，是照着他腿上多肉的地方狠狠咬上一口——倘若有一天她侧头咬去，却发现那里空空如也。」
+
 在他发表这番宏论期间，安想说的许多话里，只有一句成功地冲出了口。令她羞恼的是，那一句恰是全部存货中最不济的一件。
+
 「你这是在向我求婚吗？」
+
 「正是。」
+
 「我不答应！」
+
 「你现在这样想，是因为我未将最佳状态示人。你眼里的我紧张、怯场、张口结舌。不过这一切都会消退，等你开始领会真正的我时，你自会又惊又喜。在这层皮相底下——我说得保守些——我可是个响当当的妙人！」
 
 ===Original===
@@ -12223,9 +12282,13 @@ He leaped up again, and looked wildly round. Then he looked up. Ann was leaning 
 ===Chinese===
 
 门在安身后砰然关上。吉米发觉自己孤零零一人。他心事重重地踱到佩特先生的扶手椅前，坐了下来。一阵凄凉之感笼罩着他。他点燃一支香烟，开始闷闷地抽。方才那样讲话，他真是头号蠢驴！稍有几分志气的姑娘怎么受得了？倘若世上有过一个时刻，最该温存体贴、一本正经、低声下气，那便是方才那几分钟。而他偏偏那样讲话！
+
 十分钟过去了。吉米从椅子里蹦起来。他觉得自己听见了脚步声。他猛地推开门。过道里空无一人。他灰溜溜地回到椅子上。她当然没有回来。她凭什么回来？
+
 一个声音响了。
+
 「吉米！」
+
 他又一跃而起，慌乱地环顾四周。随后他抬起头来。安正俯身倚在楼廊栏杆上。
 
 ===Original===
@@ -12240,10 +12303,15 @@ He leaped up again, and looked wildly round. Then he looked up. Ann was leaning 
 ===Chinese===
 
 「吉米，我把这事通盘想过了。有个问题要问你。你承不承认，五年前你的行为恶劣透顶？」
+
 「承认！」吉米高声道。
+
 「承不承认，打那以后你一直表现得同样恶劣？」
+
 「承认！」
+
 「承不承认，你实在是个糟糕透顶的家伙？」
+
 「承认！」
 
 ===Original===
@@ -12258,8 +12326,13 @@ At the further end of the gallery a musical laugh sounded, and a door closed. An
 ===Chinese===
 
 「那就妥了。你罪有应得！」
+
 「罪有应得？」
+
 「该当娶一个我这样的姑娘。我先前还为这事担忧来着，如今可看明白了：这是唯一罚得够重、配得上你的惩罚！」她扬起手臂。
+
 「这就是那死去的往事，吉米！拿去埋了吧！晚安！」
+
 一本小书啪唧一声落在吉米脚边。他怔怔地望了它片刻。随后，他发出一声狂呼，朝楼廊楼梯纵身奔去——那声狂呼甚至直透佩特先生的卧室，在那位受害者当夜第三次正要朦胧入睡之际将他惊醒。
+
 楼廊尽头响起一串音乐般的笑声，一扇门随即关上。安走了。

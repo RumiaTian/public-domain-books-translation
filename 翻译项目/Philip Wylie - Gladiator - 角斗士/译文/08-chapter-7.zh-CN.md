@@ -279,8 +279,6 @@ Hugo looked at her tensely. He laughed then, with a harsh sound. She flew into h
 “到啦。坐吧。”
 
 雨果紧张地望着她。随即他笑了，笑声粗厉。她扑进他怀里，以惊人的坦率回应他探询的爱抚。不久，两人移步穿过房间。街上的声响隔上好久才闷闷地传来一阵，热烘烘的。
-
----
 ===Original===
 Hugo opened his eyes and the light smote them with pain. He raised his head wonderingly. His stomach crawled with a foul nausea. He saw the dirty room. Bessie was not in it. He staggered to the washbowl and was sick. He noticed then that her clothes were missing. The fact impressed him as one that should have significance. He rubbed his head and eyes. Then he thought accurately. He crossed the room and felt in his trousers pockets. The money was gone.
 

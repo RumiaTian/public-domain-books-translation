@@ -4,7 +4,7 @@
 The golden stillness of a perfect summer morning brooded over Blandings Castle and its adjacent pleasure-grounds. From a sky of unbroken blue the sun poured down its heartening rays on all those roses, pinks, pansies, carnations, hollyhocks, columbines, larkspurs, London pride and Canterbury bells which made the gardens so rarely beautiful. Flannelled youths and maidens in white serge sported in the shade; gay cries arose from the tennis-courts behind the shrubbery; and birds, bees, and butterflies went about their business with a new energy and zip. In short, the casual observer, assuming that he was addicted to trite phrases, would have said that happiness reigned supreme.
 
 ===Chinese===
-一个完美夏日清晨的金色静谧，笼罩着布兰丁斯城堡及其左近的园林。太阳从万里无云的碧空倾下暖人的光芒，照拂着玫瑰、石竹、三色堇、康乃馨、蜀葵、耧斗菜、飞燕草、虎耳草和坎特伯雷钟——正是它们把花园妆点得这般罕有的美丽。法兰绒装的青年与白呢料的姑娘们在树荫里嬉戏；灌木网球场后欢声四起；鸟、蜂、蝶以崭新的劲头与锐气各忙各的营生。总而言之，一个爱用俗套话的随便什么旁观者，就会说：幸福君临一切。
+一个完美夏日清晨的金色静谧，笼罩着布兰丁斯城堡及其左近的园林。太阳从万里无云的碧空倾下暖人的光芒，照拂着玫瑰、石竹、三色堇、康乃馨、蜀葵、耧斗菜、飞燕草、虎耳草和坎特伯雷钟——正是它们把花园妆点得这般罕有的美丽。法兰绒装的青年与白呢料的姑娘们在树荫里嬉戏；灌木丛后的网球场欢声四起；鸟、蜂、蝶以崭新的劲头与锐气各忙各的营生。总而言之，一个爱用俗套话的随便什么旁观者，就会说：幸福君临一切。
 
 ===Original===
 But happiness, even on the finest mornings, is seldom universal. The strolling youths and maidens were happy; the tennis-players were happy; the birds, bees, and butterflies were happy. Eve, walking in pleasant meditation on the terrace, was happy. Freddie Threepwood was happy as he lounged in the smoking-room and gloated over the information, received from Psmith in the small hours, that his thousand pounds was safe. Mr. Keeble, writing to Phyllis to inform her that she might clinch the purchase of the Lincolnshire farm, was happy. Even Head-gardener Angus McAllister was as happy as a Scotsman can ever be. But Lord Emsworth, drooping out of the library window, felt only a nervous irritation more in keeping with the blizzards of winter than with the only fine July that England had known in the last ten years.
@@ -496,7 +496,7 @@ His lordship’s mouth opened feebly.
 “I’ve been meaning to tell you about that,” said Psmith amiably. “It is quite true. I am not Ralston McTodd.”
 
 ===Chinese===
-「我一直打算把这事告诉你来着，」皮史密斯和蔼地说。千真万确。我不是拉尔斯顿·麦克托德。」
+「我一直打算把这事告诉你来着，」皮史密斯和蔼地说。「千真万确。我不是拉尔斯顿·麦克托德。」
 
 ===Original===
 “You﻿—you admit it!”
@@ -838,7 +838,7 @@ Freddie’s tone was cordiality itself. As far as Freddie was concerned, all tha
 “I’ve just seen Uncle Joe. He’s going to cough up the money he promised me.”
 
 ===Chinese===
-「我刚见了乔姨父。他答应我的钱，要掏了。」
+「我刚见了乔叔。他答应我的钱，要掏了。」
 
 ===Original===
 “I congratulate you.”

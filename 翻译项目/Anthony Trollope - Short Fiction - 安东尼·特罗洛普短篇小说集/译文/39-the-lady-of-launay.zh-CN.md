@@ -1,11 +1,4 @@
 ## The Lady of Launay / 劳奈府的贵妇
-===Original===
-
-
-
-===Chinese===
-
-​
 
 ## I How Bessy Pryor Became a Young Lady of Importance / 一 贝西·普赖尔如何成了要紧的闺秀
 

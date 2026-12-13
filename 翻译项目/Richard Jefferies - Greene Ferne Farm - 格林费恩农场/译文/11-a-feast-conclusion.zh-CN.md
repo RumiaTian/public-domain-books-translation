@@ -8,11 +8,11 @@ It was fortunate that Basset’s dislike of meeting Squire Thorpe caused Geoffre
 
 ===Chinese===
 
-幸亏巴塞特不愿撞见索普乡绅，杰弗里这才被送到了格林费恩，因为菲利克斯正在那里，他有足够的外科知识，能止住伤口的血。担架抬进家门，全家的震惊自然非同小可。梅（May）晕了过去；玛格丽特也险些晕倒，但她竭力稳住自己，硬撑着去给菲利克斯打下手。是爱情给她的支撑让她能直面眼前的景象；可等到再没有什么可做的了，她便泪如泉涌，却仍不肯离开房间。菲利克斯请仍是晕头晕脑、举止迟钝的瓦伦丁派巴塞特——他骑术最好——进城去请医生。巴塞特上马时，问瓦伦丁身上有没有零钱或雪茄。瓦伦丁机械地把身上的钱尽数给了他，连雪茄盒也一并递上；这位老兵即便在最激动的时刻也不忘把自己照顾周全，随即嗒嗒地一路疾驰而去。医生来了，查验过菲利克斯的处置，又加以完善，断定杰弗里的伤口疼归疼，却无大碍。奥古斯塔斯揣着瓦伦丁给他的银钱，在金斯伯里（Kingsbury）接连抿了几口烈酒，不久便回到村子，在“花斑母牛”（Spotted Cow）酒馆歇脚——不出他所料，本地一群爱嚼舌根的正聚在那里。他一时成了当红的英雄，喷云吐雾地抽着雪茄，花钱花得豪气十足。可是大家对他的想象力早有长久的切身体会，如今他说了真话，反倒死活没人肯信。听说杰弗里和瓦伦丁是故意朝对方开枪，他们咧嘴直笑；对他添油加醋的那一段——说自己如何冒性命之险，挺身挡在两支平举的枪管之间——更是嗤笑不已。他们太了解他了。
+幸亏巴塞特不愿撞见索普乡绅，杰弗里这才被送到了格林费恩，因为菲利克斯正在那里，他有足够的外科知识，能止住伤口的血。担架抬进家门，全家的震惊自然非同小可。梅（May）晕了过去；玛格丽特也险些晕倒，但她竭力稳住自己，硬撑着去给菲利克斯打下手。是爱情给她的支撑让她能直面眼前的景象；可等到再没有什么可做的了，她便泪如泉涌，却仍不肯离开房间。菲利克斯请仍是晕头晕脑、举止迟钝的瓦伦丁派巴塞特——他骑术最好——进城去请医生。巴塞特上马时，问瓦伦丁身上有没有零钱或雪茄。瓦伦丁机械地把身上的钱尽数给了他，连雪茄盒也一并递上；这位老兵即便在最激动的时刻也不忘把自己照顾周全，随即嗒嗒地一路疾驰而去。医生来了，查验过菲利克斯的处置，又加以完善，断定杰弗里的伤口疼归疼，却无大碍。奥古斯塔斯揣着瓦伦丁给他的银钱，在金斯伯里（Kingsbury）接连抿了几口烈酒，不久便回到村子，在“花斑牛”（Spotted Cow）酒馆歇脚——不出他所料，本地一群爱嚼舌根的正聚在那里。他一时成了当红的英雄，喷云吐雾地抽着雪茄，花钱花得豪气十足。可是大家对他的想象力早有长久的切身体会，如今他说了真话，反倒死活没人肯信。听说杰弗里和瓦伦丁是故意朝对方开枪，他们咧嘴直笑；对他添油加醋的那一段——说自己如何冒性命之险，挺身挡在两支平举的枪管之间——更是嗤笑不已。他们太了解他了。
 
 “那当然是个意外，”他们说。“俺告诉你们，他们可是真刀真枪干了一仗，”奥古斯塔斯勃然大怒地说。“你们就是一帮大笨蛋！”
 
-“他们要真打了，”店老板慢悠悠地说，“你敢保巴塞特没把他的 yod（脑袋）塞进兔子洞里躲枪子儿？——他咋能晓得？”
+“他们要真打了，”店老板慢悠悠地说，“你敢保巴塞特没把他的脑袋瓜（yod）塞进兔子洞里躲枪子儿？——他咋能晓得？”
 
 “哈，哈！”这便是众人一致的裁决。
 
@@ -53,7 +53,7 @@ As the time fixed approached the older men began to stroll up, and after them th
 
 奥古斯塔斯·巴塞特在这些筹备中帮了大忙——只要有望放开肚皮吃喝，他向来肯出力。他也不忘到厨房里张一眼，看看那口大铜锅装满了土豆没有——寻常锅盆可盛不下需要的分量——再看看卷心菜切得够不够装满几只蒲式耳大筐。
 
-约定的时辰临近，上年纪的男人先踱了上来，随后是女人们——总是不和丈夫同行；男人与男人一道来，女人与女人一道来，哪怕同住一间小屋，也不并作一路。来客中有老“手枪腿”老爹（Gaffer Pistol-legs）、牧羊人杰贝兹（Jabez）和他的侄子，还有沃伦农场的挤奶女工珍妮（Jenny）——特意打发了一辆轻便马车去接她。农场里那些照看牲口、不得不干到最后一刻的男人们，这时来到院子里的水泵旁，哗啦哗啦地冲洗，惹得周围闲汉们粗声大气地打趣。
+约定的时辰临近，上年纪的男人先踱了上来，随后是女人们——总是不和丈夫同行；男人与男人一道来，女人与女人一道来，哪怕同住一间小屋，也不并作一路。来客中有老“手枪腿”老爹（Gaffer Pistol-legs）、牧羊人杰贝兹（Jabez）和他的侄子，还有沃伦的挤奶女工珍妮（Jenny）——特意打发了一辆轻便马车去接她。农场里那些照看牲口、不得不干到最后一刻的男人们，这时来到院子里的水泵旁，哗啦哗啦地冲洗，惹得周围闲汉们粗声大气地打趣。
 
 ===Original===
 By-and-by, Squire Thorpe and Mrs. Estcourt, Farmer Ruck and Farmer Hedges, and several more farmers who had been invited came across from the house, and immediately old and young began to take their places. The Squire said the shortest of graces, the covers were lifted, and the smoke and steam from yards of solid beef and mutton rose into the lofty roof. At the cross-table at the top a plentiful supply of game appeared, from Thorpe Wood. Now the solid beef began to gape as slice after slice was cut and piled upon the plates that came faster and faster, till the carvers, standing up to their work, were forced to take off their jackets to have their arms at greater liberty. The clatter of knives and forks reverberated in the hollow barn﻿—the men ate steadily on with a calm persistent thoroughness, like the mill-wheel at the Warren, their chins wagged without haste and without rest. The process was only varied by a momentary pause while the two-pronged forks were stuck into the potatoes in the dish, a much more effectual plan than bothering with a spoon, or while a goodly load of salt was shovelled from the saltcellar with the tip of the knife. Meantime Augustus, happy as a king, with the can of ale in his hands, went round and round and up and down the long tables, filling the mugs and glasses, never weary of well-doing. No one can understand the latent possibilities of physical development he possesses till he has seen the agricultural labourer eat. It is indeed a goodly spectacle, and for my part I own I love to see it, and wish them all, great and small, plenty wherewith to heartily satisfy those honest appetites. But it is easy to see how we English conquered the world, since
@@ -66,7 +66,7 @@ This poor old man, humble as he was, had many friends, both of his own class and
 
 ===Chinese===
 
-不多时，索普乡绅和埃斯特科特太太、农场主拉克和农场主赫奇斯，还有另几位应邀的农场主从宅子那边走了过来，老老少少随即纷纷入座。乡绅作了世上最短的谢饭祷告，盖子掀开，一码又一码实打实的牛羊肉腾起的烟雾热气，直冲高高的屋顶。上首的横桌上摆出丰盛的野味，都出自索普林地。这会儿，大块的牛肉开始“张口”了，一片又一片切下来，堆在越递越快的盘子里，到后来掌刀的人只得站起身来干活，脱掉外套，好让两条胳膊活动自如。刀叉的铿锵在空阔的谷仓里回荡——人们沉着地吃个不停，那份不慌不忙又彻底扎实的劲头，就像沃伦农场的水车轮，下巴一开一合，不疾不徐，永不停歇。这过程只有两种短暂的变奏：或是把两齿叉往盘里的土豆上一戳——这可比费劲巴力使勺子高明多了——或是用刀尖从盐缸里铲起满满一撮盐。这其间，奥古斯塔斯快活得赛过国王，提着一大罐麦酒，绕着长桌前前后后、上上下下，给大杯小杯一一斟满，行起善来不知疲倦。谁若没见过农业雇工吃饭，就无从明白自己在体格发育上还潜藏着多少可能。这实在是一派好景象；就我而言，我承认自己爱看，并愿他们无论老小，人人都有充足的吃食，好让那些诚实的胃口痛痛快快地得到满足。不过也不难明白我们英国人是怎么征服世界的，既然——
+不多时，索普乡绅和埃斯特科特太太、农场主拉克和农场主赫奇斯，还有另几位应邀的农场主从宅子那边走了过来，老老少少随即纷纷入座。乡绅作了世上最短的谢饭祷告，盖子掀开，一码又一码实打实的牛羊肉腾起的烟雾热气，直冲高高的屋顶。上首的横桌上摆出丰盛的野味，都出自索普林地。这会儿，大块的牛肉开始“张口”了，一片又一片切下来，堆在越递越快的盘子里，到后来掌刀的人只得站起身来干活，脱掉外套，好让两条胳膊活动自如。刀叉的铿锵在空阔的谷仓里回荡——人们沉着地吃个不停，那份不慌不忙又彻底扎实的劲头，就像沃伦磨坊的水车轮，下巴一开一合，不疾不徐，永不停歇。这过程只有两种短暂的变奏：或是把两齿叉往盘里的土豆上一戳——这可比费劲巴力使勺子高明多了——或是用刀尖从盐缸里铲起满满一撮盐。这其间，奥古斯塔斯快活得赛过国王，提着一大罐麦酒，绕着长桌前前后后、上上下下，给大杯小杯一一斟满，行起善来不知疲倦。谁若没见过农业雇工吃饭，就无从明白自己在体格发育上还潜藏着多少可能。这实在是一派好景象；就我而言，我承认自己爱看，并愿他们无论老小，人人都有充足的吃食，好让那些诚实的胃口痛痛快快地得到满足。不过也不难明白我们英国人是怎么征服世界的，既然——
 
 > 帝国之座，在于肚腹。
 
@@ -93,7 +93,7 @@ The bats had now left the tiles of the barn, and were wheeling to and fro. But t
 
 过了些时候，乡绅的猎场看守夹着枪过来瞧热闹，奥古斯塔斯·巴塞特怀着一份绝妙的宽宏气度，提着酒罐迎上去，给他斟了满满一杯泛着泡沫的麦酒。可是等他到宅子里去续酒时，还是忍不住自个儿咕哝：“我就不明白，*他*干吗要把*他*那张脸露到这儿来。”
 
-蝙蝠这时已离开谷仓的瓦缝，出来来回盘旋。乐队有奥古斯塔斯的酒罐频频滋润，吹得更响，拉得更欢，跳舞的人也旋转得愈发急切狂热。不过，狡黠的成对男女偶尔溜到一旁，去谈情说爱。图马斯（Tummas）和罗丝（Rause）沿着树篱慢悠悠地逛到一处栅门前，朝外一望，正看见一轮满月那宽宽的圆脸安详地照着。
+蝙蝠这时已离开谷仓的瓦缝，出来来回盘旋。乐队有奥古斯塔斯的酒罐频频滋润，吹得更响，拉得更欢，跳舞的人也旋转得愈发急切狂热。不过，狡黠的成对男女偶尔溜到一旁，去谈情说爱。图马斯（Tummas）和劳斯（Rause）沿着树篱慢悠悠地逛到一处栅门前，朝外一望，正看见一轮满月那宽宽的圆脸安详地照着。
 
 ===Original===
 “Aw, thur be the moon, you; a’ be as big as a wagon-wheel,” said Tummas, putting his arm as far round her plump waist as it would go.
@@ -106,7 +106,7 @@ There was some struggling, but Tummas succeeded with less difficulty than he exp
 
 “呀，月亮在那儿呢，你瞅；它有大车轱辘那么大，”图马斯说着，把胳膊尽量往她那丰满的腰肢上搂。
 
-“放开设着，”罗丝说。
+“别碰俺，”劳斯说。
 
 “俺就是要亲你，”图马斯倔头倔脑地说。
 
@@ -121,11 +121,11 @@ In the barn the sweet fresh scent of flowers and wheat had long since been overc
 
 ===Chinese===
 
-“唉，”罗丝终于开口，一副慵倦倦怠、火候恰到好处的神气，仿佛实在被缠得吃不消了——这副做派即便搁在客厅里也无可挑剔——“唉，那咱就依了吧，你哪。你既一门心思要干，*俺*有啥法子，是不？”
+“唉，”劳斯终于开口，一副慵懒倦怠、火候恰到好处的神气，仿佛实在被缠得吃不消了——这副做派即便搁在客厅里也无可挑剔——“唉，那咱就依了吧，你哪。你既一门心思要干，*俺*有啥法子，是不？”
 
 美丽的月光就这样静静地泻下来，照着白色的干草垛，照着装得满满登登的白色大车，照着微微隆起的地上的白色麦茬。铜管乐的喧声仍从宅子那头回响过来，鼓声咚咚，提琴的高音飘过草场，白裙子在那一圈一圈地闪动。而那位母亲的心——她独自在卧房里伫立片刻，凝望窗外的夜色——早已飞到很远很远、女儿的身边去了，也几乎同样飞到另一个姑娘身边；那姑娘于她，如同第二个孩子。
 
-谷仓里，鲜花和麦子清甜的新鲜气息，早已让烟草的烟气压了下去。谷仓虽大，此刻满是烟雾，满是烟斗和麦酒的气味。赫奇斯和拉克跳不动多少舞，早回来了，坐在门口的椅子里，同奥古斯塔斯你来我往地碰杯，好不快活。然而到最后，也不知是那不惯的旋转舞蹈闹的，还是那 xxxx 麦酒闹的，这对老伙计翻了脸，互相骂将起来——只有老伙计才骂得出那个水平——把旁观的人逗得不亦乐乎。人们围拢上来，听他们互相揭短。
+谷仓里，鲜花和麦子清甜的新鲜气息，早已让烟草的烟气压了下去。谷仓虽大，此刻满是烟雾，满是烟斗和麦酒的气味。赫奇斯和拉克跳不动多少舞，早回来了，坐在门口的椅子里，同奥古斯塔斯你来我往地碰杯，好不快活。然而到最后，也不知是那不惯的旋转舞蹈闹的，还是那四星特烈麦酒（XXXX ale）闹的，这对老伙计翻了脸，互相骂将起来——只有老伙计才骂得出那个水平——把旁观的人逗得不亦乐乎。人们围拢上来，听他们互相揭短。
 
 ===Original===
 “Thee shaved the brook,” said Ruck, shaking his fist. “Thee scooped out the ground on the Squire’s side, wur the bend wur, and put the mud on thy side. I’ll warn thee took nigh three lug of land.”

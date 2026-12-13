@@ -24,7 +24,7 @@ Not I.
 有人爱喝酒，
 品脱大杯装，
 有人爱琢磨；
-有人却不尝。
+有人却不爱。
 
 醇厚的荷兰奶酪，
 陈年肯塔基黑麦酒，
@@ -34,7 +34,7 @@ Not I.
 有人爱读坡，
 也有爱读司各特，
 有人爱斯托夫人；
-有人却不。
+有人却不爱。
 
 有人爱欢笑，
 有人爱哭泣。
@@ -218,7 +218,7 @@ Look on this emblem and be brave
 事实与事实相映何其贴切：
 英雄与雄鹰，高山与长空。
 
-你们这些蔑养肥了的奴隶的人，
+你们这些蔑视养肥了的奴隶的人，
 请看这徽记，鼓起勇气吧。
 
 ## See in the Print, How Moved by Whim / 看画中，因一时兴起
@@ -238,7 +238,7 @@ Joys to observe his bold resistance.
 要把那人的帽子套个结实。
 
 远处那神圣的朱鹭，
-欣然观赏它顽强的抗争。
+欣然观赏他顽强的抗争。
 
 ## Mark, Printed on the Opposing Page / 且看对面页上所印
 
@@ -338,7 +338,7 @@ Never go walking in a wood.
 
 那标枪，或是投枪，
 你瞧，扎得何等英勇漂亮，
-你甚至能听见那兵器"砰"的一声，
+你甚至能听见那兵器“砰”的一声，
 正中他后背的当中央。
 
 由此我们当可领悟：
@@ -550,10 +550,10 @@ With this estate of mine."
 头顶挂钩上挂着的火腿，
 也歪歪扭扭地晃个不停。
 
-"哎呀，"他摇头叹气连连，
-"我看种种征兆都已分明，
+“哎呀，”他摇头叹气连连，
+“我看种种征兆都已分明，
 这桩产业很快就要大难临头，
-叫我如何收拾得清。"
+叫我如何收拾得清。”
 
 ## The Disputatious Pines / 爱争吵的松树
 
@@ -583,20 +583,20 @@ Sometime their course they watched; and then
 They nodded off to sleep again.
 ===Chinese===
 第一棵松对第二棵松说：
-"我的针叶乌黑，枝干赤红；
+“我的针叶乌黑，枝干赤红；
 我伫立在这片属于我的荒原上，
-是一棵苍老、不可征服的松。"
+是一棵苍老、不可征服的松。”
 
-第二棵嗤之以鼻答道："呸，
-我是松树，和你一样不亏不亏。"
+第二棵嗤之以鼻答道：“呸，
+论当松树，我绝不输给你。”
 
-"无礼的树，"第一棵反驳道，
-"暴风雨曾在我的枝头呼啸，
+“无礼的树，”第一棵反驳道，
+“暴风雨曾在我的枝头呼啸，
 猎人在我的树荫下安睡，
-那是一百年前，你还未曾生就。"
+那是一百年前，你还未曾生就。”
 
 第二棵微微一笑，回敬道：
-"等你被烧成灰，我仍在此矗立。"
+“等你被烧成灰，我仍在此矗立。”
 
 争端至此主宰了这一对，
 彼此虎着脸、怒目相对，
@@ -687,7 +687,7 @@ Demands indulgence for his pard!
 很快，在荒漠寂静的安歇中，
 他将用鼻子吹响号角般的鼾声！
 
-哎呀，糊涂啊！那鼻中的"歌"
+哎呀，糊涂啊！那鼻中的“歌”
 将化作雪豹进餐的钟声！
 
 ---
@@ -725,13 +725,13 @@ He sees him cast his engine in.
 他又是点头又是咧嘴嬉笑，
 眼看他把钓具抛进了水波。
 
-"你钓着什么啦？"庄稼汉喊道。
+“你钓着什么啦？”庄稼汉喊道。
 
-"这会儿还什么都没有。"傻瓜答道。
+“这会儿还什么都没有。”傻瓜答道。
 
 ## Robin and Ben / 罗宾与本
 
-*Or, The Pirate and the Apothecary*
+### *Or, The Pirate and the Apothecary* / *或：海盗与药剂师*
 
 ===Original===
 Come lend me an attentive ear
@@ -1002,12 +1002,12 @@ Dead and rotten, there and then.
 英勇的罗宾回归故土；
 他明智地料理好一切事务，
 回到了他出生的山谷。
-布里斯托尔的"燕子号"*载他
+布里斯托尔的“燕子号”*载他
 降落在那座记忆犹新的小镇。
 他叹气，他吐痰，他打量眼前的景象，
 他骄傲地踏上村中的草地；
 他胸怀坦荡，不带半点芥蒂与怨怼，
-径直在"王冠与船锚"客栈住了下来。
+径直在“王冠与船锚”客栈住了下来。
 
 奇怪啊，一个如此伟大、如此善良的人，
 重新屹立于他的故乡之土，
@@ -1040,15 +1040,15 @@ Dead and rotten, there and then.
 而罗宾，像个爱吹嘘的水手，
 蔑视对方，视其为裁缝之流。
 
-"瞧，"他说，"且怀着艳羡瞧一瞧，
+“瞧，”他说，“且怀着艳羡瞧一瞧，
 一个长着这样一双重拳的人！
 胡须满脸，戒指满手，又高又黑，
 我坐在这儿，把烈酒一杯杯灌下。
 听我钱袋里的金币叮当作响——
-都是在骷髅旗下赢来的赏银！"
+都是在骷髅旗下赢来的赏银！”
 
 本却摇摇头，搬出一番大道理：
-"你们这些浪迹天涯的人，挣了面包也吃了面包。
+“你们这些浪迹天涯的人，挣了面包也吃了面包。
 找到了敌人，或打败对方，或被对方打败，
 无论如何，那点酬劳都被吃个精光。
 任凭你们在甲板上吆五喝六，
@@ -1082,12 +1082,12 @@ Dead and rotten, there and then.
 我既没有黄金，也没有大理石矿，
 我曾是个穷光蛋药剂师，
 可如今我站在这里，三十八岁，
-是一个身家稳固的有产者。"
+是一个身家稳固的有产者。”
 
-"好吧，"罗宾答道——"好吧，然后呢？"
+“好吧，”罗宾答道——“好吧，然后呢？”
 
 那笑容可掬的药剂师敲了敲自己的额头。
-"罗伯，"他答道，"这颗砰砰跳动的大脑
+“罗伯，”他答道，“这颗砰砰跳动的大脑
 从不歇息，一味渴求着钱财。
 日日夜夜，为遂我心愿，
 它像火药磨坊般轰隆作响；
@@ -1096,7 +1096,7 @@ Dead and rotten, there and then.
 这便是辨别是非善恶的钥匙：
 偷得少一点，但要整天偷个不停；
 而这套无价之宝般的计划，
-恰恰造就了所谓"老实人"。
+恰恰造就了所谓”老实人“。
 当初我跟着皮尔大夫学徒的时候，
 我的手就没离开过钱箱。
 如今我自己当了老板，
@@ -1105,16 +1105,16 @@ Dead and rotten, there and then.
 有个姑娘循着生意上门。
 她的母亲，一个老农的妻子，
 急需一味药来救命。
-'马上就来，亲爱的，马上就来，'我说，
+‘马上就来，亲爱的，马上就来，’我说，
 一边拍了拍那孩子的头，
 嘱咐她要继续做个孝顺女儿，
-然后我把瓶子里灌满了清水。"
+然后我把瓶子里灌满了清水。”
 
-"那么，那位母亲呢？"罗宾喊道。
+“那么，那位母亲呢？”罗宾喊道。
 
-"哦，她呀！"本说，"我想她是死了。"
+“哦，她呀！”本说，“我想她是死了。”
 
-"刀光剑影、鲜血淋漓、死亡与疫病，
+“刀光剑影、鲜血淋漓、死亡与疫病，
 在那污浊的热带海洋之上——
 那些埋头反刍的随行鲨鱼——
 那些令人作呕、喷着血水的排水孔——
@@ -1123,7 +1123,7 @@ Dead and rotten, there and then.
 那帮杀人越货的亡命徒——船长的咒骂——
 那愈刮愈烈、狂暴不堪的风暴——
 这些我都见识过，这些我都挺得住，
-可你这种人，我当下就了断！"
+可你这种人，我当下就了断！”
 
 弯刀一出鞘，扑通一声，
 当场倒下，死透烂透。
@@ -1317,25 +1317,25 @@ All were not builders at the dinner.
 在这一方有谁能与他相比——
 论折磨砖瓦泥灰的本事，
 论偷梁换柱、以板条灰膏蒙混过关，
-从而把那几个零碎银币揣进腰包？
+从而把那几个零碎皮阿斯特银币揣进腰包？
 他一手拿着图纸，一手拿着两英尺长的矩尺，
 往工头身旁一站，
 嗓门粗豪，目光如鹰，
 专门压制一切铺张浪费。
-他对砖块的吝惜和对镀金匠的贪婪，无人能及，
+他对砖块的吝惜和对金钱的贪婪，无人能及，
 他是建筑界的拿破仑。
 
 那工头，一个垂头丧气的可怜虫，
 对这样那样的细节提出异议：
-"先生，恕我直言——冒昧得很——
-这儿，先生，主隔墙里头该用砖头……"
+“先生，恕我直言——冒昧得很——
+这儿，先生，主隔墙里头该用砖头……”
 建筑商瞪眼、咽口水、目瞪口呆，
 工头随即被解雇了事。
 锡恩不愿在他的麾下
 留用一个信奉卫斯理宗的人。
 
-"钱就是钱，"他如是说。
-"新月楼就是新月楼，生意就是生意。
+“钱就是钱，”他如是说。
+“新月楼就是新月楼，生意就是生意。
 历代的法老和帝王，在他们的时节里，
 我相信，是出于不同的缘由而大兴土木——
 为了行善、为了荣耀、为了虔诚、为了骄傲——
@@ -1357,7 +1357,7 @@ All were not builders at the dinner.
 死神藏在管子里，死神藏在龙头里，
 死神藏在要命的马桶里！
 万物皆有一死：
-*货品售出，概不退换！*关我何事？"
+*货品售出，概不退换！*关我何事？”
 
 正如安菲翁悠扬的里拉琴声
 唤起了特洛伊，城池环绕、巍然耸立；
@@ -1418,7 +1418,7 @@ All were not builders at the dinner.
 看哪，祝酒的嘴唇还未干透，
 执事大人已经起身答谢！
 
-"在这座房子里——它曾由我亲手建造，
+“在这座房子里——它曾由我亲手建造，
 裱糊、油漆、雕花、贴金，
 而我从中，心满意足地
 净赚了百分之七十五的利润；
@@ -1441,7 +1441,7 @@ All were not builders at the dinner.
 总之，从头到尾只有我一个功臣——
 而我，就是这座城市的恩人！
 打那以后，唉！无论是物还是名，
-那种叫'劣质再生毛'的东西漂洋过海传了过来——
+那种叫‘劣质再生毛’的东西漂洋过海传了过来——
 那种东西能把人的眼睛都看花，
 让我如今羞于见同行！
 要是这座好房子，无论是在骨架上还是在装修上，
@@ -1450,7 +1450,7 @@ All were not builders at the dinner.
 我们今天还能在这里调配热潘趣酒吗？
 还能在它那永恒不朽的屋梁之下，
 尽情地载歌载舞、欢声笑语吗？
-决不至于此！"执事大人高声道。
+决不至于此！”执事大人高声道。
 
 那座宅邸
 印证了他那荒唐的膨胀。
@@ -1471,7 +1471,7 @@ All were not builders at the dinner.
 
 ## To Alison Cunningham / 致艾莉森·坎宁安
 
-*From Her Boy / 她的孩子敬献*
+### *From Her Boy* / *她的孩子敬献*
 
 ===Original===
 For the long nights you lay awake
@@ -1979,7 +1979,7 @@ Shall bring my boats ashore.
 一直流向小山脚下。
 
 顺流而下，远远地，
-一百多里地之外，
+一百多英里之外，
 会有别的小孩子，
 把我的小船带上岸来。
 
@@ -2077,7 +2077,7 @@ The curious music that I hear.
 
 那里有最稀奇古怪的东西，
 有吃的，也有看的，
-还有许多吓人的景象出外头游荡，
+还有许多吓人的景象在外头游荡，
 直到瞌睡乡里天亮。
 
 不管我怎么找路回去，
@@ -2151,7 +2151,7 @@ Or else his dear papa is poor.
 饭后橘子就奖给我啦。
 
 孩子若是不干又不净，
-玩具零食数也数不清；
+也没数不清的玩具和零食；
 
 他准是个淘气小坏蛋，
 不然就是他爹穷没钱。
@@ -2227,7 +2227,7 @@ And the stars going round in my head.
 它们在天上闪耀，墙边水桶看看，
 会盛上满满半桶水、半桶星海。
 
-它们终于发现了我，叫嚷着来把我追赶，
+他们终于发现了我，叫嚷着来把我追赶，
 没多会儿就把我打发上了小床；
 可那辉煌的光芒还在我眼里闪亮好看，
 满脑袋的星星团团转、好不忙。
@@ -2423,7 +2423,7 @@ Here we shall meet and remember the past.
 你带着我吵架时给的那颗豆，
 我带着你上星期六的那颗弹珠，
 庄重又老旧，一身盛装锦绣，
-我们要在这儿相见，把往事故重温述。
+我们要在这儿相见，把往事重温细述。
 
 ## Good and Bad Children / 好孩子和坏孩子
 
@@ -2595,7 +2595,7 @@ O Leerie, see a little child and nod to him tonight!
 因为我们真有福气，门前有一盏灯立，
 利里停下来把它点亮，像点亮许多盏一样；
 哦！在你扛着梯、提着灯匆匆走过之前，
-哦利里，看看这小孩，今晚对他点点头眼！
+哦利里，看看这小孩，今晚对他点点头吧！
 
 ## My Bed Is a Boat / 我的床是条小船
 
@@ -2661,7 +2661,7 @@ Till up in the morning the sun shall arise.
 月亮有一张脸，像门厅里的钟一样；
 她照着花园墙上的小偷、过往，
 照着街道、田野和港口的码头，
-还有树杈里睡着的小鸟儿头。
+还有树杈里睡着的小鸟儿。
 
 那尖叫的猫、吱吱叫的老鼠，
 房门前嚎叫的那条狗子，
@@ -2717,7 +2717,7 @@ Cocked his shining eye and said:
 一只小鸟黄嘴巴，
 蹦到窗台上去啦，
 顶着一颗亮眼睛说道：
-"你不害臊吗，小懒猫？"
+“你不害臊吗，小懒猫？”
 
 ## Looking-Glass River / 镜面河
 
@@ -2932,8 +2932,8 @@ The happy hills of hay.
 在这儿堆成了一座座山头，
 好让登山家们来攀爬。
 
-这儿是"清山"、"锈钉山"、
-"鹰山"和"高山"；——
+这儿是“清山”、“锈钉山”、
+“鹰山”和“高山”；——
 住在这群山里的小老鼠，
 也不见得比我更快乐！
 
@@ -3188,7 +3188,7 @@ And to fire the penny cannon in the bow.
 在水面上扬帆远航，当快活的风儿吹起，
 小船就一蹦一蹦地往下栽。
 
-啊，到那时你就会看见我穿过灯心和芦苇，
+啊，到那时你就会看见我穿过灯芯草和芦苇，
 你就会听见水在船头唱歌；
 因为在那娃娃水手身旁，我要去远航、去探险，
 登上一个娃娃从未到过的岛屿，
@@ -3862,7 +3862,7 @@ Plodding and walking.
 它们比我们还要小，
 孩子们啊，也还要娇弱，
 不久便要翱翔在蓝天中，
-一个是歌手，一个是水手。
+既是歌手，又是水手。
 
 我们呢，年纪大得多，
 个儿也更高，力气也更壮，
@@ -4134,7 +4134,7 @@ To play at Indian wars with me!
 而当他收拾好工具，
 他便锁上门，把钥匙带走。
 
-在那排茶藿子灌木后面，
+在那排茶藨子灌木后面，
 除了厨娘谁也不许去的地方，
 在花圃的深处，我看见他在挖土，
 又老又严肃，皮肤黝黑，身形粗壮。
@@ -4446,7 +4446,7 @@ These rhymes for old acquaintance’ sake.
 那些印度的百宝柜，
 羚羊的角骨、信天翁的翅膀，
 花花绿绿的鸟儿和豆荚，
-小船、手镯、珠子和屏风，
+中国式帆船、手镯、珠子和屏风，
 那些神像和神圣的铃铛，
 还有那些嗡嗡作响、扭扭弯弯的海螺？
 那客厅地板的水平面，
@@ -4528,10 +4528,10 @@ Some one thought of Louis on the beach of Monterey!
 去看那被海风半掩埋的一根根巨大的鲸骨，
 看小小的沙鹬，还有浩瀚的太平洋。
 
-而在你玩耍的时候，请记着——当一团团海雾向你滚滚滚来——
+而在你玩耍的时候，请记着——当一团团海雾向你滚滚涌来——
 早在你能读懂这本书之前，我就早已叮嘱过你该怎么做；
 还要记着：当你谁也不想的时候，在近半个世界之外，
-正有人在那蒙特雷的海滩上，想念着小路易呢！
+正有人想念着蒙特雷海滩上的小路易呢！
 
 ## To Any Reader / 致读者
 
@@ -4992,7 +4992,7 @@ Of country wine, divinely sup.
 La Solitude, Hyères.
 ===Chinese===
 朋友，在我那依山的领地上，
-在我那质朴可亲、明媚青翠、
+在我那遥望平原、明媚青翠、
 朱雀栖息的园子里，
 可还要让那些菜蔬繁茂生长。
 且让洋葱先在那里兴旺，
@@ -5027,7 +5027,7 @@ La Solitude, Hyères.
 
 ## To Minnie / 致明妮
 
-*(With a Hand-Glass)*
+### *(With a Hand-Glass)* / *（随赠手镜一面）*
 
 ===Original===
 A picture-frame for you to fill,
@@ -5288,7 +5288,7 @@ Nor find one jewel but the blazing log.
 
 ## To H. F. Brown / 致 H. F. 布朗
 
-*(Written During a Dangerous Sickness)*
+### *(Written During a Dangerous Sickness)* / *（重病期间作）*
 
 ===Original===
 I sit and wait a pair of oars
@@ -5360,7 +5360,7 @@ Light at your pipe my cigarette.
 
 也许，待我痊愈复元，我仍能
 奔赴你那大海铺地的城市，
-有朝一日，在一顶 *felze* 船篷里，
+有朝一日，在一顶贡多拉船篷（*felze*）里，
 借你的烟斗点燃我的香烟。
 
 ## To Andrew Lang / 致安德鲁·朗
@@ -5414,7 +5414,8 @@ And your ink sings of Helicon.
 和缪斯所辖的土地前行；
 纵然你置身于人烟稠密的街市，置身于
 那可憎的迂腐学究的公会之中，
-四处漫游，清晨的气息、山间的气息，
+命中注定你须四处漫游，仍有
+清晨的气息、山间的气息，
 那杓鹬啼鸣的森林与
 拍打着赫布里底群岛的海洋，
 仍会追随你越过田野与平原，
@@ -5428,14 +5429,14 @@ And your ink sings of Helicon.
 带着白日的清辉——无论你此刻
 经过的是青葱还是灰暗；
 无论你栖身于三月还是五月；
-也无论你笔下写的是钓竿与卷舞曲，
+也无论你笔下写的是卷线轮与钓竿，
 还是那些古老而不幸的神祇：
 你的书页始终像一条溪水般闪亮，
 而你的墨水唱的总是赫利孔山。
 
 ## Et Tu in Arcadia Vixisti / 你也曾居于阿卡迪亚
 
-*(To R. A. M. S.)*
+### *(To R. A. M. S.)* / *（致 R. A. M. S.）*
 
 ===Original===
 In ancient tales, O friend, thy spirit dwelt;
@@ -5812,8 +5813,8 @@ Your flowers and thorns you bring with you!
 抑或忧伤，没有一样白白流过；
 
 正如某个在林间独自漫游的孩子，
-在温和的薄暮时分把家中
-那一整片荒野的荆棘与花朵一并带回，
+在温和的薄暮时分带回家中
+那一整片荒野的荆棘与花朵，
 从你整个的一生，啊，美好而真挚的人，
 你也把你的花与刺一并携来！
 
@@ -5842,7 +5843,7 @@ Hyères, May 1884.
 水手回家了，从海上归家，
 猎人也从山间回到了家。
 
-耶尔，一八八四年五月。
+耶尔，1884 年五月。
 
 ## The Celestial Surgeon / 天上之外科医
 
@@ -5979,8 +5980,8 @@ With careless looks may pass you by.
 重新裹上那令人痛苦的血肉之躯；
 清澈的双眼仍殷殷相诱，
 召唤意志作出果敢的进发，
-而当空灵的"幻想"远远在前，
-沉思的"坚守记忆之门"
+而当空灵的“幻想”远远在前，
+沉思的“坚守记忆之门”
 时而邀人赴英勇之死，
 时而又拉开帘幕，现出新的欢愉：
 啊，这样独居在
@@ -6031,7 +6032,7 @@ With careless looks may pass you by.
 他们从容顶住那将坠的苍穹，
 是眉也不皱的女像柱。
 祂所赞许的，是那些勤勉营生的人，
-是那些抚摇篮中的孩子、为少女主婚的人，
+是那些摇着摇篮中的孩子、迎娶少女的人，
 是以薄弱的德行、更薄弱的双手，
 在人群熙攘的大地上播撒欢乐的人。
 他们仍以欢笑、歌声与呼喊，
@@ -6334,7 +6335,7 @@ Davos, 1881.
 在这里，他曾以少年之身，住过整个莺啼花开的时节，
 而在悲伤之日来临之前，他如同来时一般离去。
 
-达沃斯，一八八一年。
+达沃斯，1881 年。
 
 ## To My Father / 致父亲
 
@@ -6396,7 +6397,7 @@ Some lost, complaining seaman pilot home.
 最早向天空吐出一缕炊烟的小镇，
 粗野的榛树沿着海滩攀援而上。
 对那吱呀摇曳的桨，远方的回声作答。
-那艘船安歇着停泊，在那里，凭着暗礁与栖鸟之所，
+那艘船安歇着停泊，在那里，在暗礁与急流之旁，
 你和你的灯火如牵引孩子一般，引领了她。
 
 这一切你都已做成，而我——我岂能卑怯？
@@ -6478,7 +6479,7 @@ Shall bag, me—all the world shall say:
 做出一副谢饭祷告的模样，
 却把那只餐盘玷污得肮脏。
 
-我是那"含笑操刀"的人，
+我是那“含笑操刀”的人，
 那饱食污秽之物的便是我——
 亲爱的天哪，过这样一种腐臭的人生，
 岂不是死了反倒痛快得多？
@@ -6491,7 +6492,7 @@ Shall bag, me—all the world shall say:
 直到终于有某个金光灿烂的日子，
 那位百发百中的猎手，瞄准了，
 把我装进猎袋——全天下的人都要说：
-"感谢上帝，这下总算完了吧！"
+“感谢上帝，这下总算完了吧！”
 
 ## Sing Clearlier, Muse, or Evermore Be Still / 唱得更清澈些吧，缪斯，否则就永远噤声
 
@@ -6573,7 +6574,7 @@ The name of a strong tower.
 
 ## Skerryvore / 斯凯里沃尔
 
-*The Parallel / 比照*
+### *The Parallel* / *比照*
 
 ===Original===
 Here all is sunny, and when the truant gull
@@ -6600,7 +6601,7 @@ Immovable, immortal, eminent.
 闪烁玻璃的冠顶，在长风的扫荡之中，
 岿然不动，不朽，超然挺立。
 
-## "My House," I Say. But Hark to the Sunny Doves / "我的房子，"我说。且听那阳光下的鸽子
+## "My House," I Say. But Hark to the Sunny Doves / “我的房子，”我说。且听那阳光下的鸽子
 
 ===Original===
 "My house," I say. But hark to the sunny doves
@@ -6616,13 +6617,13 @@ Our whilome gardener, called the garden his;
 Who now, deposed, surveys my plain abode
 And his late kingdom, only from the road.
 ===Chinese===
-"我的房子，"我说。但听那阳光下的鸽子，
+“我的房子，”我说。但听那阳光下的鸽子，
 把我的屋顶当作它们求爱的竞技场，
 它们终日绕着山墙盘旋，
 用低柔的歌声灌满烟囱：
-"我们的房子，"它们说；"我的，"猫宣告，
+“我们的房子，”它们说；“我的，”猫宣告，
 把它金色的绒毛铺展在椅子上；
-"我的，"狗也说，一旦陌生的脚
+“我的，”狗也说，一旦陌生的脚
 亵渎了这条小径，便挺直身躯怒气冲冲。
 那头修剪过我阶前草坪的公鹿也是如此，
 我们昔日的园丁，把花园称作它的；
@@ -6721,17 +6722,17 @@ Around the fire addressed its evening hours."
 祖辈的劳作，逃避了大海，
 逃避了我们奠基的塔台与点亮的灯火，
 却像孩童般在家中玩弄纸片。
-倒不如说："在时光的午后，
+倒不如说：“在时光的午后，
 一个勤勉的家族从手上
 掸去了花岗岩的沙粒，遥遥望见
 沿回响的海岸，它所建的金字塔
 和高耸的纪念碑接住将逝的夕阳，
 含笑知足，于是把夜晚的光阴
-围着炉火，交付给了这孩童般的活计。"
+围着炉火，交付给了这孩童般的活计。”
 
 ## The Song of Rahéro / 拉埃罗之歌
 
-*A Legend of Tahiti / 塔希提传说*
+### *A Legend of Tahiti* / *塔希提传说*
 
 ===Original===
 To
@@ -6760,7 +6761,7 @@ Teriitera.
 
 ### I / 一
 
-*The Slaying of Támatéa / 塔马蒂亚之死*
+#### *The Slaying of Támatéa* / *塔马蒂亚之死*
 
 ===Original===
 It fell in the days of old, as the men of Taiárapu tell,
@@ -6786,12 +6787,12 @@ And woe to him that comes short, and woe to him that delayed!"
 为这少年充当眼睛，自己则活在他的命里。
 俊朗的塔马蒂亚独自从海上捕鱼归来，
 把小船推向岸边，母亲正等在那里。
-——"愿你长寿！"她说，"你这趟渔获正合心意。
+——“愿你长寿！”她说，“你这趟渔获正合心意。
 如今让我们从你所有的鱼里，挑最美的献给国王。
 因为恐惧盘踞在王宫，怨怼在国中滋生，
 懒怠的脚步有人盯，吝啬的手掌有人盯，
 时辰与里程都被计数，贡品被点数、被称量，
-分量不足的人有祸了，拖延迟误的人也有祸了！"
+分量不足的人有祸了，拖延迟误的人也有祸了！”
 
 ===Original===
 So spoke on the beach the mother, and counselled the wiser thing.
@@ -6878,7 +6879,7 @@ Ahupu, the woman of song, walked on high on the hills.
 任信风的雨浇淋，把头发在泥泞里结成块；
 在那里，他双手如此有力，能把树木扳到脚下——
 饥饿的催迫如此锐利，他把树上的果子摘得精光。
-在那里，仰望云天、思忿着灾祸将至的阴影，
+在那里，仰望云天、思忖着灾祸将至的阴影，
 阿胡普，那位歌之女，在高高的山岭上行走。
 
 ===Original===
@@ -6902,10 +6903,10 @@ Belov'd of all my fathers, more belov'd by me!
 Vale of the strong Honoura, deep ravine of Pai,
 Again in your woody summits I hear the trade-wind cry."
 ===Chinese===
-"我的房屋"（歌中唱道），"海上的房屋，
+“我的房屋”（歌中唱道），“海上的房屋，
 我历代先人所钟爱，我更钟爱于你！
 强者的奥努拉之谷，帕伊的深壑，
-我又在你们林莽的峰顶，听见信风的呼啸。"
+我又在你们林莽的峰顶，听见信风的呼啸。”
 
 ===Original===
 "House of mine, in your walls, strong sounds the sea,
@@ -6913,10 +6914,10 @@ Of all sounds on earth, dearest sound to me.
 I have heard the applause of men, I have heard it arise and die:
 Sweeter now in my house I hear the trade-wind cry."
 ===Chinese===
-"我的房屋，在你的四壁之中，海声雄壮，
+“我的房屋，在你的四壁之中，海声雄壮，
 那是世间一切声响里，我最亲切的声响。
 我听过世人的喝彩，听过它升起又消亡：
-如今在我的屋里，听信风呼啸，更觉甘香。"
+如今在我的屋里，听信风呼啸，更觉甘香。”
 
 ===Original===
 These were the words of his singing, other the thought of his heart;
@@ -6976,12 +6977,12 @@ And behold how fitting the time! for here do I cover my fire."
 ===Chinese===
 他走上前去；拉住少年的手，把他留住；
 盛赞肉食之乐，与这国度古朴的习俗：
-——"我们塔亚拉普的先祖，那创族的先人，
+——“我们塔亚拉普的先祖，那创族的先人，
 总是手不释食，不拘地点与时辰，
 在船上摇桨时吃，在路上徒步时吃；夜里
 还从梦中翻身而起，翻找屋里找一口吃食。
 少年人理当承继父辈之风，这才相宜；
-且看此时多么凑巧！我这里正掩着我的灶火。"
+且看此时多么凑巧！我这里正掩着我的灶火。”
 
 ===Original===
 —"I see the fire for the cooking, but never the meat to cook,"
@@ -6993,14 +6994,14 @@ Crayfish crowding the river, sea-fish thronging the sea."
 Fain would I eat, but alas! I have needful matter in hand,
 Since I carry my tribute of fish to the jealous king of the land."
 ===Chinese===
-——"我看见生火的灶，却看不见下锅的肉。"
-塔马蒂亚说。——"啐！"拉埃罗说，"这溪里，
-还有那边翻腾的海里，鱼多得分分像苍蝇，
+——“我看见生火的灶，却看不见下锅的肉。”
+塔马蒂亚说。——“啐！”拉埃罗说，“这溪里，
+还有那边翻腾的海里，鱼多得密密麻麻像苍蝇，
 像壮健的人一样饥肠辘辘，像猪一样肥美有味：
-河里挤满了鳌虾，海里拥满了海鱼。"
-——"也罢，也许如此，"那一位答道，"但与我不相干。
+河里挤满了鳌虾，海里拥满了海鱼。”
+——“也罢，也许如此，”那一位答道，“但与我不相干。
 我倒乐意吃一顿，可惜啊！我手头有要紧的差事，
-因为我正挑着鱼之贡品，去献给那多疑的国王。"
+因为我正挑着鱼之贡品，去献给那多疑的国王。”
 
 ===Original===
 Now at the word a light sprang in Rahéro's eyes.
@@ -7014,14 +7015,14 @@ But come, and sit in the house and laugh with the women awhile;
 And I will but drop my hook, and behold! the dinner made."
 ===Chinese===
 话音一落，一道光在拉埃罗眼中亮起。
-"我要为自己挣一顿饭，"他心想，"还要借机让国王吃一惊。"
+“我要为自己挣一顿饭，”他心想，“还要借机让国王吃一惊。”
 于是他挽起少年的手臂，两人在路边站立，
 又笑，又打趣，又奉承，把他推前又拉后。
-一会儿是"你唱歌像鸟儿，我可还从没听你唱过"，
-一会儿是"我少年时的少年们，可没这样怕国王。
+一会儿是“你唱歌像鸟儿，我可还从没听你唱过”，
+一会儿是“我少年时的少年们，可没这样怕国王。
 心里没有鬼，一个时辰又算得了什么？
 来吧，进屋坐坐，和女人们笑一会儿；
-我只消下一下钩，看哪！饭就备好了。"
+我只消下一下钩，看哪！饭就备好了。”
 
 ===Original===
 So Támatéa the pliable hung up his fish in the shade
@@ -7063,9 +7064,9 @@ And hung the basket again in the shade, in a cloud of flies;
 他用一片叶子包起，放到火上烤熟，
 又埋了起来；接着拿起那被毁剩下的贡品，
 把它们对折、塞实，把篮子盖得严严实实。
-——"这一记耳光，我的国王，"他道，"外加一服令人作呕的药！"——
+——“这一记耳光，我的国王，”他道，“外加一服令人作呕的药！”——
 又把篮子重新挂回阴凉里，一团苍蝇嗡嗡围绕；
-——"再给你的晚餐添一味酱料，你这双狡黠眼睛的国王！"
+——“再给你的晚餐添一味酱料，你这双狡黠眼睛的国王！”
 
 ===Original===
 Soon as the oven was open, the fish smelt excellent good.
@@ -7082,7 +7083,7 @@ And "Támatéa," quoth he, "it is time to be jogging, my lad."
 端起椰壳碗，把脸埋进去，痛饮一气。
 但他们多半默默进食；饭一吃完，
 拉埃罗装作忽然记起，对着日头量了量时辰，
-说道："塔马蒂亚，孩子，该上路啦。"
+说道：“塔马蒂亚，孩子，该上路啦。”
 
 ===Original===
 So Támatéa arose, doing ever the thing he was bade,
@@ -7185,13 +7186,13 @@ The loaded end of the ómare fell and laid him dead.
 而塔马蒂亚的影子，已经在他家门上盘桓。
 忽然，一阵来人的足音，轻得像浪沫一般，
 撞击他的耳鼓；他一回头，看哪！一个人正追踪而来，
-腰间带、手持奥马雷，紧紧地追在他身后。
+束着腰带、手持奥马雷，紧紧地追在他身后。
 那人一个纵身便扑到他身上；——还来不及说出一句话，
 奥马雷那沉甸甸的末端落下，便将他击毙在地。
 
 ### II / 二
 
-*The Venging of Támatéa / 塔马蒂亚之仇*
+#### *The Venging of Támatéa* / *塔马蒂亚之仇*
 
 ===Original===
 Thus was Rahéro's treason; thus and no further it sped.
@@ -7243,10 +7244,9 @@ From end to end of the island, thought not the distance long,
 But forth from king to king carried the tale of her wrong.
 ===Chinese===
 她在这片土地的处处海岸来回奔走。
-人们传说，她不怕在死寂的深夜里，
-独自在受诅咒之地安睡；她目睹那道光带
-从一座神庙旋向另一座，而神色不稍变；
-她引着险象环生的小舟渡水，
+人们传说，她不怕在死寂的深夜里独自安睡，
+在受诅咒之地；她目睹那道光带而神色不稍变，
+看它从一座神庙旋向另一座；她引着险象环生的小舟渡水，
 不避山间的幽径，行走于悬崖之缘；
 从海岛一端到另一端，不嫌路途遥远，
 从一个国王到另一个国王，传诉她的冤情。
@@ -7303,8 +7303,8 @@ In green continuous forests. Strong is the wind, and strong
 And fruitful and hardy the race, famous in battle and feast,
 Marvellous eaters and smiters: the men of Vaiau not least.
 ===Chinese===
-"在这海岛背风的一面，我们住在一个避风处，"
-他对那女子说，"安然度日，是一个弱小、和平的部族。
+“在这海岛背风的一面，我们住在一个避风处，”
+他对那女子说，“安然度日，是一个弱小、和平的部族。
 但在远远迎风的方向，高耸的塔亚拉普横卧；
 信风猛烈地吹在它向海的那一面，呼啸
 在险峻的群峰之巅，把它的歌声
@@ -7334,7 +7334,7 @@ There shall the eye of the morn enlighten the feasters dead.
 So be it done; for I have a heart that pities your state,
 And Nateva and Námunu-úra are fire and water for hate."
 ===Chinese===
-"如今听我说，女儿，听一句智者的话：
+“如今听我说，女儿，听一句智者的话：
 一种力量总与一种弱点相连，两两成对，正如一双眼睛。
 他们能使奥马雷，也能把投枪掷得老远；
 但他们也贪婪、也软弱，和猪、和孩子一般无二。
@@ -7353,7 +7353,7 @@ And Nateva and Námunu-úra are fire and water for hate."
 在那里，等猪群一路小跑而来，宴席便在那里铺开，
 那里，清晨的眼目将照亮那些赴宴的死者。
 就这样办吧；因为我有一颗怜悯你处境的心，
-而纳特瓦与纳穆努-乌拉之间，是水火不容的仇恨。"
+而纳特瓦与纳穆努-乌拉之间，是水火不容的仇恨。”
 
 ===Original===
 All was done as he said, and the gardens prospered; and now
@@ -7386,13 +7386,13 @@ And at length, when their bellies are full, overboard with the store!"
 长者们则惊视、议论、惊叹、互相打趣，
 可一有客人路过，便急切地向客人盘问；
 一点一点地，从一人传到另一人，流言传开了：
-"帕埃阿四境之内，吃食烂在地里，
+“帕埃阿四境之内，吃食烂在地里，
 猪多得像老鼠一样。如今，当他们出海，
 纳穆努-乌拉的人从树下拾取，
 把独木舟装到齐舷，全是可口的东西；
 整日在海上，颚骨嘎吱嘎吱地嚼着肉食，
 舵手在舵旁吃，桨手在桨边啃，
-最后，肚子填饱了，便把剩下的统统抛下海去！"
+最后，肚子填饱了，便把剩下的统统抛下海去！”
 
 ===Original===
 Now was the word made true, and soon as the bait was bare,
@@ -7406,8 +7406,8 @@ And hie to the Námunu-úra even as a friend to a friend."
 塔亚拉普所有的猪都仰起了鼻子。
 人们诵唱歌谣，攀叙亲谊，讲述旧事，
 诉说近来战争如何割裂，而昔日和平又如何弥合
-这海岛上的部族。"我们从此结束战争，"他们说，
-"前往纳穆努-乌拉之地，正如朋友拜访朋友。"
+这海岛上的部族。“我们从此结束战争，”他们说，
+“前往纳穆努-乌拉之地，正如朋友拜访朋友。”
 
 ===Original===
 So judged, and a day was named; and soon as the morning broke,
@@ -7472,7 +7472,7 @@ Mounted and wavered and died in the gold of the setting sun,
 他们越过了部族领地的边界，进入异族的疆土。
 就在那里，从岸边棕榈的幽影里，一道烟柱
 升起，摇曳，消散在落日的金辉里，
-"帕埃阿！"他们喊道，"是帕埃阿。"航程就此完结。
+“帕埃阿！”他们喊道，“是帕埃阿。”航程就此完结。
 
 ===Original===
 In the early fall of the night Hiopa came to the shore,
@@ -7527,12 +7527,12 @@ Tomorrow, in order due, shall sit with me in the feast."
 又郑重地款待拉埃罗；凡能战善歌之人，
 凡在国中有名望者，都奉上得体的赞辞：
 而对所有名门之后，则与之谈论往昔。
-"诚然，"他说，"帕埃阿的吃食烂在地里；
+“诚然，”他说，“帕埃阿的吃食烂在地里；
 但朋友们，你们人多；猪要去猎取、去寻觅，
 小伙子们要结伙上山，把费伊果搬下来，
 城里的姑娘们要在卡瓦碗旁聚集。
 所以，今夜就在此安歇；而国王、平民与祭司，
-明日，按各自的座次，与我同赴盛宴。"
+明日，按各自的座次，与我同赴盛宴。”
 
 ===Original===
 Sleepless the live-long night, Hiopa's followers toiled.
@@ -7588,7 +7588,7 @@ And many, but never a feast like that of the folk of Vaiau.
 在每个座位前堆成小山；还有烤的、生的香蕉，
 以慷慨之手堆起，如同马厩里
 为马匹堆放的干草与稻草；还有鱼——令人垂涎之食——
-还有 plentiful 的酱料碗，还有在火中烤得金黄的面包果；——
+还有丰盛的酱料碗，还有在火中烤得金黄的面包果；——
 卡瓦像水一样常见。从前也有过宴席，
 也很多，但从没有一场像维亚乌人这一场。
 
@@ -7646,7 +7646,7 @@ And within, in the house beleaguered, slumbered the forty score.
 唯有塔马蒂亚的母亲立在希奥帕身旁，
 因恐惧与欢喜而颤栗，像一个做新娘的姑娘，
 夜色降临到这些劳作者身上，智者希奥帕
-先巡视了那些水管，用眼睛逐一查看；
+先绕屋巡视一周，用眼睛逐一查看；
 一切都堆到了屋檐，柴薪堵死了门户；
 里面那座被围困的屋里，四十个二十的人在酣睡。
 
@@ -7659,11 +7659,11 @@ Is quenched, and the smoke of cooking; the roof-tree decays and falls
 On the empty lodge, and the winds subvert deserted walls."
 ===Chinese===
 于是派去一名艾托，他手持火种而来，
-希奥帕接了过去。——"里面，"他说，"是一个国度的命脉；
+希奥帕接了过去。——“里面，”他说，“是一个国度的命脉；
 看哪！我对这炭火吹气，我对东方的溪谷吹气，
 于是森林与海岸归于沉寂；宴席之声
 熄灭了，炊烟也熄灭了；屋梁朽坏、坍落，
-压在空空荡荡的茅舍之上，狂风颠覆着无人居住的墙垣。"
+压在空空荡荡的茅舍之上，狂风颠覆着无人居住的墙垣。”
 
 ===Original===
 Therewithal, to the fuel, he laid the glowing coal;
@@ -7700,7 +7700,7 @@ Heaped in a common shambles; and already, borne by the trade,
 The smoke of your dissolution darkens the stars of night."
 ===Chinese===
 但塔马蒂亚的母亲把双臂向四面张开，
-"我儿的柴堆，"她高呼，"上帝欠下的、迟来的复仇，
+“我儿的柴堆，”她高呼，“上帝欠下的、迟来的复仇，
 迟啊，迟啊，我才看见你们，可我终究看见了，
 并且荣耀地看见！因为我受苦的日子如今已到尽头，
 那饥渴我灵魂的欲望，如今在痛饮大快其馋，
@@ -7711,7 +7711,7 @@ The smoke of your dissolution darkens the stars of night."
 ——看哪，你们整个种族都在焚毁，筋与骨，
 连同受煎熬的血肉，一同化作灰烬：男人、母亲与少女，
 堆在一处共同的屠场里；而这时，被信风所送，
-你们消亡的浓烟，已遮暗了夜空的星辰。"
+你们消亡的浓烟，已遮暗了夜空的星辰。”
 
 ===Original===
 Thus she spoke, and her stature grew in the people's sight.
@@ -7720,7 +7720,7 @@ Thus she spoke, and her stature grew in the people's sight.
 
 ### III / 三
 
-*Rahéro / 拉埃罗*
+#### *Rahéro* / *拉埃罗*
 
 ===Original===
 Rahéro was there in the hall asleep: beside him his wife,
@@ -7764,8 +7764,8 @@ Or only the voice of the gusts of the fire, and nothing beside.
 拉埃罗心头豁然清明；他放开喉咙；
 正如一阵狂风骤起，绷紧的船帆
 轰然一响、迸裂，这人的声音也这般轰鸣。
-——"风雨来了！"他喊道，这是部族召集的号令，
-又说"起来！""维亚乌的男儿，拿起武器！"但回答他的是沉默，
+——“风雨来了！”他喊道，这是部族召集的号令，
+又说“起来！”“维亚乌的男儿，拿起武器！”但回答他的是沉默，
 只有火的阵阵呼啸，再无别的。
 
 ===Original===
@@ -7781,8 +7781,8 @@ And about the strength of his neck he knotted the burden well.
 但火与卡瓦的浓烟已熄灭了她们的心智，
 她们像柱子一样横陈；他的手碰到了男孩，
 于是在他灵魂的幽暗里，一道喜悦的闪电骤然亮起。
-"这个我还救得！"他心想，"只要我够快。"
-他从腰间解下布,用那块布把孩裹了起来：
+“这个我还救得！”他心想，“只要我够快。”
+他从腰间解下布，用那块布把孩子裹了起来：
 用孩子的襁褓绕着颈项的筋肉，结结实实地系牢。
 
 ===Original===
@@ -7858,7 +7858,7 @@ Ah, never to climb again!"
 便朝那边去，终于到了海边。
 他四肢完好：眼眶无泪；却浑身灼痛；
 他那肋骨的大牢笼，压在紧绷的心上起伏，
-充满悲伤与愤怒。"蠢货！"他喊，"维亚乌的蠢货，
+充满悲伤与愤怒。“蠢货！”他喊，“维亚乌的蠢货，
 猪脑袋——饕餮——唉！他们如今在哪里？
 那些与我一同玩耍的，那些抚育我的，那些我抚育过的？
 天哪，竟然是我比他们活得更长！我，最渺小、最不堪的我——
@@ -7868,7 +7868,7 @@ Ah, never to climb again!"
 涌向议事会的银发，那些奔向敞开的门、
 用天真的声音呼喊、抱住父亲膝盖的孩子们！
 还有我的，我的妻——我的女儿——我那健壮的爬树的孩子，
-啊，再也不能爬了！"
+啊，再也不能爬了！”
 
 ===Original===
 Thus in the dusk of the night
@@ -7937,7 +7937,7 @@ And the man came slack in his hands and tumbled a lump at his feet.
 那渔人行走之处，他高举着火把。
 海浪轰然拍在礁石之墩；就在那人
 背后，拉埃罗在珊瑚上爬到他膝边，
-蓦地一跃而起抓住他，一只较年长的手
+蓦地一跃而起抓住他，一手
 掐住他喉咙的关节，另一只手在火把
 还来不及落地之前，把它抄住，稳稳地高高举起。
 那渔人有力、有胆，眼疾手快——
@@ -7968,9 +7968,9 @@ Like a man that was done with its use, tossed the torch in the sea.
 像一个在家只顾晚饭、要吃一顿好菜的人。
 因为那女人又能看见什么呢？一个拿火把的人——然后
 眼睛一花——又是一个拿火把的人。
-火把几乎没怎么晃动。"想必，"拉埃罗心想，
-"她会以为只是眼花，是脑中升起的幻象；
-但要给这呆子一点时间，让她的呆想扎下根。"
+火把几乎没怎么晃动。“想必，”拉埃罗心想，
+“她会以为只是眼花，是脑中升起的幻象；
+但要给这呆子一点时间，让她的呆想扎下根。”
 于是有一阵子，他装成一个勤勉的渔人，走在礁石上，
 时而驻足凝望，时而以叉刺鱼：
 ——最后，发出一声招呼；正当小舟驶近，
@@ -7998,12 +7998,12 @@ Drove her, the little fitted, forth on the open deep.
 因为火把既已熄灭，夜色便黑如深渊。
 拉埃罗开始划桨，一言不发，
 船在他有力的划动催促下，在水上歌唱。
-——"你怎么啦？"那女子问，"为什么把火把扔了？
-我们一上岸，再点一支就是。"
+——“你怎么啦？”那女子问，“为什么把火把扔了？
+我们一上岸，再点一支就是。”
 拉埃罗一言不发，只顾催舟前行。
-一阵寒意袭上那女子心头。——"阿塔！说话！是你吗？
+一阵寒意袭上那女子心头。——“阿塔！说话！是你吗？
 说话！你怎么不作声？为什么偏了方向？
-为什么朝海那边驶？"她这样喘着、喊着。
+为什么朝海那边驶？”她这样喘着、喊着。
 桨手在黑暗中劳作，一言不答；
 只是径直朝着礁石的一个豁口，默默地把船头掉过去，
 挥动着那支单桨，一下又一下充满激情地划，
@@ -8084,7 +8084,7 @@ Broken between these hands:—yourself to be severed from all,
 The places, the people, you love—home, kindred, and clan—
 And to dwell in a desert and bear the babes of a kinless man."
 ===Chinese===
-"女子，"他说，"昨夜你族中的男人——
+“女子，”他说，“昨夜你族中的男人——
 男女老少，用烟闷杀了我整个种族。
 他们干得像懦夫；而我，一个有力的汉子，
 只身逃脱；如今我要驶向我族人
@@ -8093,15 +8093,15 @@ And to dwell in a desert and bear the babes of a kinless man."
 你已被选中：——你的丈夫，徒劳挣扎，要
 碎在这双手之间：——你则要与一切
 所钟爱之地、之人割断——故乡、亲属、部族——
-住到一片荒原里，为一个无亲无故的男人生养子女。"
+住到一片荒原里，为一个无亲无故的男人生养子女。”
 
 ## The Feast of Famine / 饥荒之宴
 
-*Marquesan Manners / 马克萨斯群岛的风俗*
+### *Marquesan Manners* / *马克萨斯群岛的风俗*
 
 ### I / 一
 
-*The Priest's Vigil / 祭司的守夜*
+#### *The Priest's Vigil* / *祭司的守夜*
 
 ===Original===
 In all the land of the tribe was neither fish nor fruit,
@@ -8121,7 +8121,7 @@ The lads that went to forage returned not with the night.
 如今都给雕花的木棒上了油，把匕首擦得锃亮；
 他们钻进丛林，钻到最深的阴凉里，
 睁着不眠的眼睛，埋伏在致命的伏击点。
-繁星的夜晚，常常升起清晨般的歌声，
+繁星的夜晚，常常升起哀歌，
 那时敌人的灶上正冒着炊烟；
 因为常常，那些出去觅食的小伙子，
 再没能随夜色归来，回到痴心等候的耳目之前。
@@ -8181,8 +8181,8 @@ He is going to name the victims; he is going to help us at last."
 部族的男女们出门到暮色里沐浴，
 一个词开始在人群中传开，一个词、一声低语、一阵骚动：
 希望跃上心头，恐惧叩响心扉：
-"看哪，祭司还没有起来——看哪，他的门还紧闭！
-他要指名牺牲了；他终于要来帮助我们了。"
+“看哪，祭司还没有起来——看哪，他的门还紧闭！
+他要指名牺牲了；他终于要来帮助我们了。”
 
 ===Original===
 Thrice rose the sun to noon; and ever, like one of the dead,
@@ -8263,7 +8263,7 @@ Sat in their stated seats and talked of the morrow apart.
 
 ### II / 二
 
-*The Lovers / 恋人*
+#### *The Lovers* / *恋人*
 
 ===Original===
 Hark! away in the woods—for the ears of love are sharp—
@@ -8309,10 +8309,10 @@ And clasp and sunder and kiss, with lovely laughter and sighs,
 "Rua!"—"Taheia, my love,"—"Rua, star of my night,
 Clasp me, hold me, and love me, single spring of delight."
 ===Chinese===
-"鲁阿，"——"塔希娅，"他们呼唤——"我的心，我的灵魂，我的眼，"
+“鲁阿，”——“塔希娅，”他们呼唤——“我的心，我的灵魂，我的眼，”
 相拥、又分开、相吻，伴着可爱的笑与叹息，
-"鲁阿！"——"塔希娅，我的爱，"——"鲁阿，我夜里的星，
-抱紧我，搂住我，爱我吧，我唯一的欢乐之泉。"
+“鲁阿！”——“塔希娅，我的爱，”——“鲁阿，我夜里的星，
+抱紧我，搂住我，爱我吧，我唯一的欢乐之泉。”
 
 ===Original===
 And Rua folded her close, he folded her near and long,
@@ -8327,10 +8327,10 @@ Night, night it is, the land-wind has blown.
 Starry, starry night, over deep and height;
 Love, love in the valley, love all alone."
 ===Chinese===
-"夜，夜已至，夜落棕榈。
+“夜，夜已至，夜落棕榈。
 夜，夜已至，陆风已起。
 星，星之夜，漫深谷与高巅；
-爱，爱在山谷里，爱唯有你我。"
+爱，爱在山谷里，爱唯有你我。”
 
 ===Original===
 "Taheia, heavy of hair, a foolish thing have we done,
@@ -8338,10 +8338,10 @@ To bind what gods have sundered unkindly into one.
 Why should a lowly lover have touched Taheia's skirt,
 Taheia the well-descended, and Rua child of the dirt?"
 ===Chinese===
-"塔希娅，秀发沉沉的塔希娅，我们做了一件傻事，
+“塔希娅，秀发沉沉的塔希娅，我们做了一件傻事，
 把神明无情分开的，硬绑作了一对。
 一个卑贱的恋人，怎配去碰塔希娅的衣角，
-出身名门的塔希娅，与泥尘之子鲁阿？"
+出身名门的塔希娅，与泥尘之子鲁阿？”
 
 ===Original===
 —"On high with the haka-ikis my father sits in state,
@@ -8355,7 +8355,7 @@ For a crest and a fair adornment go dainty lines of blue.
 Love, love, beloved Rua, love levels all degrees,
 And the well-tattooed Taheia clings panting to your knees."
 ===Chinese===
-——"在高处，与我父那些哈卡-伊基们，我父端坐受礼，
+——“在高处，与我父那些哈卡-伊基们，我父端坐受礼，
 十乘五十的亲眷在门口向他致敬；
 环绕他武人的身躯，一道道横过他的脸，
 刺青师留下的印记，彰显他崇高的身份。
@@ -8364,7 +8364,7 @@ And the well-tattooed Taheia clings panting to your knees."
 在我半边娇嫩的身上——除你之外无人可抱的半边——
 作为冠冕与美丽的装饰，刺着一道道纤细的蓝。
 爱，爱，心爱的鲁阿，爱拉平了一切尊卑，
-刺青满身的塔希娅，正喘息着紧抱你的双膝。"
+刺青满身的塔希娅，正喘息着紧抱你的双膝。”
 
 ===Original===
 —"Taheia, song of the morning, how long is the longest love?
@@ -8380,7 +8380,7 @@ For him to the sacred High-place the chanting people throng,
 For him the oven smoke as for a speechless beast,
 And the sire of my Taheia come greedy to the feast."
 ===Chinese===
-——"塔希娅，清晨之歌，最长久的爱情又能有多长？
+——“塔希娅，清晨之歌，最长久的爱情又能有多长？
 一声喊，一握手，一颗星从天而降！
 清晨在蔚蓝之中，夜晚在漆黑之时，
 它永远躲躲闪闪、颤颤巍巍，身后跟着猎人——死亡。
@@ -8391,7 +8391,7 @@ And the sire of my Taheia come greedy to the feast."
 为他，鼓要敲响；为他，歌要高唱；
 为他，要诵唱的人群涌向神圣的高地；
 为他，灶要冒烟，像对一头不会说话的牲畜，
-而我塔希娅的父亲，要贪婪地来赴这宴席。"
+而我塔希娅的父亲，要贪婪地来赴这宴席。”
 
 ===Original===
 "Rua, be silent, spare me. Taheia closes her ears.
@@ -8399,10 +8399,10 @@ Pity my yearning heart, pity my girlish years!
 Flee from the cruel hands, flee from the knife and coal,
 Lie hid in the deeps of the woods, Rua, sire of my soul!"
 ===Chinese===
-"鲁阿，别说了，饶了我吧。塔希娅捂住了耳朵。
+“鲁阿，别说了，饶了我吧。塔希娅捂住了耳朵。
 可怜我这渴望的心，可怜我这少女的年华！
 逃离那残忍的手，逃离那刀与火炭，
-藏到林子最深处去吧，鲁阿，我灵魂之父！"
+藏到林子最深处去吧，鲁阿，我灵魂之父！”
 
 ===Original===
 "Whither to flee, Taheia, whither in all of the land?
@@ -8412,12 +8412,12 @@ Eyes in the trees above, arms in the brush beneath.
 Patience to lie in wait, cunning to follow the sleuth,
 Abroad the foes I have fought, and at home the friends of my youth."
 ===Chinese===
-"逃往何方，塔希娅，在这片土地上能逃到哪里？
+“逃往何方，塔希娅，在这片土地上能逃到哪里？
 血腥厨房的灶火，已从四面升起；
 岛上四面八方，都是饥饿的磨牙声，
 头顶树上有眼，脚下灌木里有手。
 他们有耐心设伏，有机敏追迹，
-在外是我交战过的仇敌，在家是我少年时的朋友。"
+在外是我交战过的仇敌，在家是我少年时的朋友。”
 
 ===Original===
 "Love, love, beloved Rua, love has a clearer eye,
@@ -8439,7 +8439,7 @@ And whenever the land-wind blows and the woods are heavy with dew,
 Alone through the horror of night, with food for the soul of her love,
 Taheia the undissuaded will hurry true as the dove."
 ===Chinese===
-"爱，爱，心爱的鲁阿，爱有更清明的眼，
+“爱，爱，心爱的鲁阿，爱有更清明的眼，
 所以从爱的怀抱里，你不会去送死。
 那里，在那断山直坠入幽谷之处，
 你将找到一处藏身之所，连最胆大的猎人也寻不到；
@@ -8456,7 +8456,7 @@ Taheia the undissuaded will hurry true as the dove."
 睡吧，梦见塔希娅，塔希娅会为你守候；
 每当陆风吹起、林间沾满露水，
 塔希娅便独自穿过夜的恐怖，带着她爱人灵魂的口粮，
-百劝不回的塔希娅，会像鸽子一般无误地飞去。"
+百劝不回的塔希娅，会像鸽子一般无误地飞去。”
 
 ===Original===
 "Taheia, the pit of the night crawls with treacherous things,
@@ -8464,10 +8464,10 @@ Spirits of ultimate air and the evil souls of things;
 The souls of the dead, the stranglers, that perch in the trees of the wood,
 Waiters for all things human, haters of evil and good."
 ===Chinese===
-"塔希娅，夜的深渊里爬满了诡诈之物，
+“塔希娅，夜的深渊里爬满了诡诈之物，
 有终极空气的精灵，有万物的邪魂；
 有死者的灵魂、勒颈者，栖息在林间的树上，
-等待着一切人之物，既恨恶、又喜爱。"
+等待着一切人之物，无论善恶一概憎恨。”
 
 ===Original===
 "Rua, behold me, kiss me, look in my eyes and read;
@@ -8475,10 +8475,10 @@ Are these the eyes of a maid that would leave her lover in need?
 Brave in the eye of day, my father ruled in the fight;
 The child of his loins, Taheia, will play the man in the night."
 ===Chinese===
-"鲁阿，看着我，吻我，看着我的眼睛读出答案；
+“鲁阿，看着我，吻我，看着我的眼睛读出答案；
 这双眼睛，像是个会让情人陷于危难的少女吗？
 白日里我父勇武，曾在战阵之中称雄；
-他腰间所生的孩子塔希娅，在黑夜里也要做一回男儿。"
+他腰间所生的孩子塔希娅，在黑夜里也要做一回男儿。”
 
 ===Original===
 So it was spoken, and so agreed, and Taheia arose
@@ -8500,12 +8500,12 @@ Tomorrow in all your valleys the drum of death shall beat."
 忽然爆发出阵阵笑声，伴着单调的歌吟；
 他头顶的树上，有灵魂悄然经过；
 而从港湾四面，传来大海崩塌般的雷鸣。
-"别了，我的家，"鲁阿说。"别了，啊，宁静的居所！
-明天，在你所有的山谷里，死亡的鼓声将敲响。"
+“别了，我的家，”鲁阿说。“别了，啊，宁静的居所！
+明天，在你所有的山谷里，死亡的鼓声将敲响。”
 
 ### III / 三
 
-*The Feast / 宴*
+#### *The Feast* / *宴*
 
 ===Original===
 Dawn as yellow as sulphur leaped on the naked peak,
@@ -8627,9 +8627,9 @@ Rua must die tomorrow, since Rua is gone today."
 每颗心都有欢乐，每个头都有花环，
 活人都安好，那死了的八人也算安好。
 唯有酋长与祭司，商议了一会儿：
-"明天，"他们说，又说"明天"，点头，似乎在笑：
-"泥尘之子鲁阿，那平凡泥土造的生灵，
-鲁阿明天必死，因为鲁阿今日已经逃了。"
+“明天，”他们说，又说“明天”，点头，似乎在笑：
+“泥尘之子鲁阿，那平凡泥土造的生灵，
+鲁阿明天必死，因为鲁阿今日已经逃了。”
 
 ===Original===
 Out of the groves of the valley, where clear the blackbirds sang,
@@ -8657,7 +8657,7 @@ On a stone in the midst of a river, Rua sat and was cold.
 或有溪流银色的胡须，在微风中悬挂、摇摆，
 高高的头顶之上，急流呼啸着跃向主流，
 在下方静默地洒成稀薄的常年之雨。
-灼灼正午里也是幽暗，鲁阿的 ravine 是幽暗，
+灼灼正午里也是幽暗，鲁阿的幽谷是幽暗，
 空气潮湿而冷，崖壁的面孔是绿的。
 这里，在岩石的坑底，一个早已被诅咒之地，
 在河心的一块石头上，鲁阿坐着，发着冷。
@@ -8668,10 +8668,10 @@ Rua sang, and his voice went hollow about the walls,
 "Valley of shadow and rock, a doleful prison to me,
 What is the life you can give to a child of the sun and the sea?"
 ===Chinese===
-"正午阴影之谷，沉默瀑布之谷，"
+“正午阴影之谷，沉默瀑布之谷，”
 鲁阿歌唱，他的声音在崖壁间空洞地回响，
-"阴影与岩石之谷，我一座悲凄的囚牢，
-你能给一个太阳与大海之子的，是怎样的生活？"
+“阴影与岩石之谷，我一座悲凄的囚牢，
+你能给一个太阳与大海之子的，是怎样的生活？”
 
 ===Original===
 And Rua arose and came to the open mouth of the glen,
@@ -8705,15 +8705,15 @@ No more shall Rua return; no more as the evening ends,
 To crowded eyes of welcome, to the reaching hands of friends."
 ===Chinese===
 如燕翼之疾，鼓上那勤勉的手
-扑闪、急促、搏动。"唉，听见你们来了，我多哀伤，"
-鲁阿在悲恸中呼喊，"这声音对我何其可悲，
+扑闪、急促、搏动。“唉，听见你们来了，我多哀伤，”
+鲁阿在悲恸中呼喊，“这声音对我何其可悲，
 远远地、隐隐地从回响的海岸上升起！
 歌中有祸！因为坟墓的气息，就在歌者的呼吸里，
 而我从鼓的跫音中，听出了死亡之心的跳动。
 我青春的家啊！在今后漫长的岁月里，
 我再也不能，再也不能回到那早年欢笑
 与泪水回荡之地；我再也不能，
-在黄昏将尽之时，回到众目迎迓之中，朋友伸出的双手之间。"
+在黄昏将尽之时，回到众目迎迓之中，朋友伸出的双手之间。”
 
 ===Original===
 All day long from the High-place the drums and the singing came,
@@ -8744,7 +8744,7 @@ Taheia leaped to his clasp, and was folded in from alarms.
 传的是树间有影之手，草皮里有影之陷；
 在夜的鼻息之前，那战栗的猎食人
 匆匆地，胡须搭在肩头，奔回他那点灯的巢穴。
-"塔希娅，到我身边来！"——"鲁阿，我的鲁阿，是你！"
+“塔希娅，到我身边来！”——“鲁阿，我的鲁阿，是你！”
 塔希娅从恐惧的攫握中脱身，带着露水的寒凉，
 秀发沉沉的塔希娅，穿过黑暗跃入他的怀抱；
 塔希娅跃入他的搂抱，被护住，免于一切惊扰。
@@ -8759,12 +8759,12 @@ Taheia must sit in her place in the crowded bench of the feast."
 So it was spoken; and she, girding her garment high,
 Fled and was swallowed of woods, swift as the sight of an eye.
 ===Chinese===
-"鲁阿，心爱的，这里，看你的爱带来了什么；
+“鲁阿，心爱的，这里，看你的爱带来了什么；
 来时——唉！归时——迅疾如思想的梭子；
 归去了，唉！因为今夜，伴着鼓声和人声，
 在无数火把的光里，不眠的部族要欢庆；
 而出身名门的塔希娅，酋长与祭司的女儿，
-塔希娅必须坐在她那席位上，在那拥挤的宴席长凳上。"
+塔希娅必须坐在她那席位上，在那拥挤的宴席长凳上。”
 如此说罢；她把衣裳高高束起，
 便逃开，被树林吞没，迅疾如一瞬之眼。
 
@@ -8797,7 +8797,7 @@ So it staggered and drooped, and droned in the morning light.
 
 ### IV / 四
 
-*The Raid / 突袭*
+#### *The Raid* / *突袭*
 
 ===Original===
 It chanced that as Rua sat in the valley of silent falls
@@ -8822,12 +8822,12 @@ And he was aware of a ledge and of things that moved thereon.
 "What manner of things are these? Are they spirits abroad by day?
 Or the foes of my clan that are come, bringing death by a perilous way?"
 ===Chinese===
-"树在信风中摇摆，"鲁阿说道，言辞犹疑，
-"太阳也从天上凝视，可是什么惊扰了鸟儿？"
+“树在信风中摇摆，”鲁阿说道，言辞犹疑，
+“太阳也从天上凝视，可是什么惊扰了鸟儿？”
 他从阴处仰望，那高高的雉堞闪闪发亮，
 他察觉一道岩架，和上面移动的东西。
-"这是些什么？是白昼出行的鬼魂？
-还是我族的仇敌来了，循着一条险路带来死亡？"
+“这是些什么？是白昼出行的鬼魂？
+还是我族的仇敌来了，循着一条险路带来死亡？”
 
 ===Original===
 The valley was gouged like a vessel, and round like the vessel's lip,
@@ -8843,10 +8843,10 @@ Swung in the loop of a rope, is he making a bridge of the air?"
 山侧伸出一个海角，如船首一般探出。
 海角的正面被一轮日光直射，
 而那海角如一下颏，凌空悬于无日的空气深渊之上。
-"安静，我的心！那是什么？——那闪光一闪，
+“安静，我的心！那是什么？——那闪光一闪，
 闪入阳光一瞬，便在一瞬之间消失？
 那是武士的羽饰，是武士的发编腰带吗？
-荡在绳套里，他是在以空气搭一座桥吗？"
+荡在绳套里，他是在以空气搭一座桥吗？”
 
 ===Original===
 Once and again Rua saw, in the trenchant edge of the sky,
@@ -8887,12 +8887,12 @@ Counts it honour to hate you, honour to fall by your spears."
 ===Chinese===
 鲁阿又把目光投向那令人目眩的飞檐，
 又看见人在天空的腋下穿过。
-"我族的仇敌！"鲁阿喊道，"鲁阿之口句句实在：
+“我族的仇敌！”鲁阿喊道，“鲁阿之口句句实在：
 深海里没有一条鲨鱼，比你们灵魂更高贵。
 从来没有更壮烈的奔袭，从来没有更大胆的计谋；
 世人所行的路上，从来没有更令人目眩的途径；
 而鲁阿，这个你们要加害的人，在他有生之年，
-都以恨你们为荣，以倒在你们的矛下为荣。"
+都以恨你们为荣，以倒在你们的矛下为荣。”
 
 ===Original===
 And Rua straightened his back. "O Vais, a scheme for a scheme!"
@@ -8910,7 +8910,7 @@ But the right is the right," thought Rua, and ran like the wind on the foam,
 For what though the oven smoke? And what though I die ere morn?
 There was I nourished and tended, and there was Taheia born."
 ===Chinese===
-鲁阿挺直了脊背。"瓦伊人，一计换一计！"
+鲁阿挺直了脊背。“瓦伊族，一计换一计！”
 鲁阿喊道，转身走下溪流那湍急的阶梯，
 从一块岩石跳到另一块岩石，像家里的水鸲
 在回声的谷里穿飞，掠过巨石与浪沫。
@@ -8919,11 +8919,11 @@ There was I nourished and tended, and there was Taheia born."
 他奔逃的脚跟何其迅疾，身后何其响亮，
 他一路长奔所过之处，跳跃的石子叮当作响。
 他边跑边想，喘息着，
-"鲁阿这个呆子，鲁阿在跑向自己的死！
-但是对的，终归是对的，"鲁阿心想，如风一般掠过浪沫，
-"对的永远是对的，家永远是家。
+“鲁阿这个呆子，鲁阿在跑向自己的死！
+但是对的，终归是对的，”鲁阿心想，如风一般掠过浪沫，
+“对的永远是对的，家永远是家。
 纵然灶上冒烟又如何？纵然我天亮前就死又如何？
-我是在那里被养大、被抚育的，塔希娅也是在那里出生。"
+我是在那里被养大、被抚育的，塔希娅也是在那里出生。”
 
 ===Original===
 Noon was high on the High-place, the second noon of the feast;
@@ -8966,7 +8966,7 @@ And quiet amongst the quiet, and fairer than all the fair,
 Taheia, the well-descended, Taheia, heavy of hair.
 ===Chinese===
 鲁阿看着、惊奇；他在心里自语：
-"生的欢乐何其可怜，死才是更好的那一份。"
+“生的欢乐何其可怜，死才是更好的那一份。”
 但看哪！在较高的座席上，有一群宁静的人
 独坐着，既不抬那严肃的眼，也不言语：
 妇人们衣袍不乱，花环端正，
@@ -9005,7 +9005,7 @@ Till lo! in front of the terrace, Rua pierced with a dart.
 颤抖之手投来的飞器，在他脚下乱颤；
 塔希娅从座位上一跃而起；那红宝石眼的祭司，
 跑到阶地前沿，挥舞双臂高喊：
-"住手，蠢货们，他带来了消息！"又喊"住手，他是我心头之爱！"
+“住手，蠢货们，他带来了消息！”又喊“住手，他是我心头之爱！”
 直到看哪！阶地之前，鲁阿被一支飞镖刺中。
 
 ===Original===
@@ -9022,25 +9022,25 @@ Thick and silent like ants, the warriors swarm in the land."
 ===Chinese===
 塔希娅把他的头抱在怀里，年迈的祭司站在一旁，
 用红宝石的眼睛，凝视鲁阿渐渐黯淡的眼。
-"塔希娅，这就是结局，我死得像个男子汉。
+“塔希娅，这就是结局，我死得像个男子汉。
 我已经献出灵魂的生命，去救一个不可救药的部族。
 看他们，那一滩瘫软的腿！看哪，那群眨巴眼的蠢货；
 他们掷了五十支矛，五十支里只有一支中的！
 而你，祭司，那预言之者，你若有本事就为自己预言吧，
-预言瓦伊人何日何时，将突袭你的部族！
+预言瓦伊族何日何时，将突袭你的部族！
 从塔布裂口之首，手持死亡与烈火，
-像蚂蚁一样密密麻麻、悄无声息，武士们正涌入此地。"
+像蚂蚁一样密密麻麻、悄无声息，武士们正涌入此地。”
 
 ===Original===
 And they tell that when next the sun had climbed to the noonday skies,
 It shone on the smoke of feasting in the country of the Vais.
 ===Chinese===
 人们传说，等太阳再度爬上正午的天空，
-它照耀的是瓦伊人国中，那宴席的炊烟。
+它照耀的是瓦伊族国中，那宴席的炊烟。
 
 ## Ticonderoga / 提康德罗加
 
-*A Legend of the West Highlands / 西部高地传说*
+### *A Legend of the West Highlands* / *西部高地传说*
 
 ===Original===
 This is the tale of the man
@@ -9071,7 +9071,7 @@ The utterance of the dead.
 
 ### I / 一
 
-*The Saying of the Name / 名字之出*
+#### *The Saying of the Name* / *名字之出*
 
 ===Original===
 On the loch-sides of Appin,
@@ -9098,7 +9098,7 @@ O, what have I done to mysel',
 That he should be cold and dead,
 And I in the danger of all?
 ===Chinese===
-"啊，我对朋友做了什么，
+“啊，我对朋友做了什么，
 啊，我对自己做了什么，
 他竟这样冰凉地死了，
 而我陷入万般的险境？
@@ -9113,14 +9113,14 @@ And death at each of the fords,
 Camerons priming gun-locks
 And Camerons sharpening swords."
 ===Chinese===
-"我四围 nothing but 危险，
+“我四围尽是危险，
 前前后后都是危险，
 死神在阿平和马莫尔的
 石楠丛中潜伏等候，
 所有的渡口都有仇恨，
 所有的浅滩都有死神，
 卡梅隆们在给枪机装药，
-卡梅隆们在磨刀霍霍。"
+卡梅隆们在磨刀霍霍。”
 
 ===Original===
 But this was a man of counsel,
@@ -9178,14 +9178,14 @@ For I know your hands are leal;
 And be you my targe and bulwark
 From the bullet and the steel."
 ===Chinese===
-"我杀了一个，惹了危险上身，
+“我杀了一个，惹了危险上身，
 我杀了一个，要搭上自己的命。
-我把我的灵魂交在你手里，"
+我把我的灵魂交在你手里，”
 气喘吁吁的斯图亚特说道。
-"我把它赤裸地交在你手里，
+“我把它赤裸地交在你手里，
 因为我知道你的手忠诚；
 请你做我的盾与屏障，
-挡住那子弹与刀锋。"
+挡住那子弹与刀锋。”
 
 ===Original===
 Then up and spoke the Cameron,
@@ -9203,7 +9203,7 @@ To see you safe from all."
 ===Chinese===
 于是卡梅隆开口，
 重新把他的手伸给他：
-"在苏格兰，永不会有人
+“在苏格兰，永不会有人
 对我寄予信任而落空；
 无论你杀的是什么人，
 无论他姓甚名谁、出自何族，
@@ -9212,7 +9212,7 @@ To see you safe from all."
 我请你进我的炉边，
 我与你有难同当、共享厅堂；
 我的荣誉系于此——
-要保你万全，免遭一切祸殃。"
+要保你万全，免遭一切祸殃。”
 
 ===Original===
 It fell in the time of midnight,
@@ -9243,14 +9243,14 @@ My soul is spilled in the air;
 And the man that has undone me
 Sleeps in my brother's care."
 ===Chinese===
-"我的血洒在石楠上，
+“我的血洒在石楠上，
 我的骨头在山上；
 渡鸦之家里一片欢腾，
 雏鸟将饱餐一顿。
 我的血倾倒在尘土里，
 我的灵魂飘散在风中；
 而那个毁了我的人，
-却在我兄弟的照看下安睡。"
+却在我兄弟的照看下安睡。”
 
 ===Original===
 "I'm wae for your death, my brother,
@@ -9258,10 +9258,10 @@ But if all of my house were dead,
 I couldna withdraw the plighted hand,
 Nor break the word once said."
 ===Chinese===
-"兄弟，我为你之死而哀伤，
+“兄弟，我为你之死而哀伤，
 但纵使我全家都死绝，
 我也不能收回已许之手，
-也不能食言而肥。"
+也不能食言而肥。”
 
 ===Original===
 "O, what shall I say to our father,
@@ -9273,14 +9273,14 @@ That have lived and died long-syne—
 Is this the word you send them,
 Fause-hearted brother mine?"
 ===Chinese===
-"啊，我将对我们父亲说什么，
+“啊，我将对我们父亲说什么，
 在我前去的那处所在？
 啊，我将对我们母亲说什么，
 她哭着在那边见我？
 又对一切仁厚的卡梅隆们，
 那些早已作古的生者与死者——
 这就是你捎给他们的话吗，
-我那虚假兄弟？"
+我那虚假兄弟？”
 
 ===Original===
 "It's neither fear nor duty,
@@ -9288,10 +9288,10 @@ It's neither quick nor dead,
 Shall gar me withdraw the plighted hand,
 Or break the word once said."
 ===Chinese===
-"无论是恐惧，还是本分，
+“无论是恐惧，还是本分，
 无论是活人，还是死者，
 都不能叫我收回已许之手，
-或食言而肥。"
+或食言而肥。”
 
 ===Original===
 Thrice in the time of midnight,
@@ -9334,7 +9334,7 @@ It shall hum in your waking head,
 The name—Ticonderoga,
 And the warning of the dead."
 ===Chinese===
-"兄弟，你已三次见我，
+“兄弟，你已三次见我，
 但今后再也见不到我了，
 直到你在彼岸
 与你发怒的列祖相会。
@@ -9345,7 +9345,7 @@ And the warning of the dead."
 它要在你睡着的耳中吟唱，
 它要在你醒着的脑中嗡鸣，
 那个名字——提康德罗加，
-以及死者的警诫。"
+以及死者的警诫。”
 
 ===Original===
 Now when the night was over
@@ -9381,10 +9381,10 @@ Never a name like that.
 到了人们心生恐惧之时，
 卡梅隆出门走动，
 那名字仍在他的耳中。
-"我知道许多名字，
+“我知道许多名字，
 但从没有一个像这样的；
 啊，哪里才能找到一个有学问的人，
-告诉我它是什么？"
+告诉我它是什么？”
 他与许多人商议，
 有高位者，也有低位者，
 与山上的牧人，
@@ -9399,7 +9399,7 @@ Never a name like that.
 那个在他耳中回响的名字：
 人与氏族的名字；
 草木的名字，
-山中最小的湖,
+山中最小的湖，
 海中最小的礁：
 高低之处的名字，
 峭壁与平地的名字；
@@ -9408,7 +9408,7 @@ Never a name like that.
 
 ### II / 二
 
-*The Seeking of the Name / 名字之寻*
+#### *The Seeking of the Name* / *名字之寻*
 
 ===Original===
 And now there was speech in the south,
@@ -9474,7 +9474,7 @@ To march away from here,
 Till the cry of the great war-pipe
 Shall drown it in my ear!"
 ===Chinese===
-"啊，我为何还要在此栖身，
+“啊，我为何还要在此栖身，
 我这一生被诅咒压着，
 当氏族之人呐喊着要战斗，
 当战刀在厮杀中铿锵？
@@ -9489,7 +9489,7 @@ Shall drown it in my ear!"
 那么起来吧，随战斗之人
 从这里出征而去，
 直到那大战风笛的呼啸，
-在我的耳中把它淹没！"
+在我的耳中把它淹没！”
 
 ===Original===
 Where flew King George's ensign
@@ -9532,8 +9532,8 @@ With a braw cockade in my hat—
 Many a name have I heard," he thought,
 "But never a name like that."
 ===Chinese===
-"我听过许多名字，"他心想，
-"在世人所有的语言里，
+“我听过许多名字，”他心想，
+“在世人所有的语言里，
 这里那里，听过许多名字，
 古往今来，听过许多名字。
 当我在家、在我父的屋里，
@@ -9542,12 +9542,12 @@ Many a name have I heard," he thought,
 和游在海里的鲱鱼之间，
 而如今我是一个军官，
 帽子上插着漂亮的帽徽——
-我听过许多名字，"他心想，
-"但从没有像那样的一个名字。"
+我听过许多名字，”他心想，
+“但从没有像那样的一个名字。”
 
 ### III / 三
 
-*The Place of the Name / 名字之地*
+#### *The Place of the Name* / *名字之地*
 
 ===Original===
 There fell a war in a woody place,
@@ -9586,14 +9586,14 @@ To see how deep it is."
 将军和他的参谋们站着，
 他站着，东张西望，
 一点也笑不出来。
-"我到过很远，见过很多，
+“我到过很远，见过很多，
 得与失都已尝遍，
 但这里四面都是树林，
 还有一条棘手的水要过。
 我到过很远，见过很多，
 但从没遇过这样的场面；
 得有一个人下到那水边，
-去看看它有多深。"
+去看看它有多深。”
 
 ===Original===
 It fell in the dusk of the night
@@ -9628,10 +9628,10 @@ Both as a man and boy,
 But never have I set forth a foot,
 On so perilous an employ."
 ===Chinese===
-"我到过很远，见过很多，
+“我到过很远，见过很多，
 无论为童为叟，
 但从未曾迈出过一步，
-去赴这样凶险的差事。"
+去赴这样凶险的差事。”
 
 ===Original===
 It fell in the dusk of the night
@@ -9662,14 +9662,14 @@ You of the painted face,
 This is the place of my death;
 Can you tell me the name of the place?"
 ===Chinese===
-"这就是我的劫数，"他说，
-"如今我知道了最坏的；
+“这就是我的劫数，”他说，
+“如今我知道了最坏的；
 明天会有许多人倒下，
 而我会是最先倒下的之一。
 啊，你这异邦语言之人，
 你这涂彩脸的人，
 这就是我赴死之地；
-你能告诉我此地的名字吗？"
+你能告诉我此地的名字吗？”
 
 ===Original===
 "Since the Frenchmen have been here
@@ -9681,14 +9681,14 @@ Quoth he of the shaven head:
 "It was called Ticonderoga
 In the days of the great dead."
 ===Chinese===
-"自从法国人来过这里，
+“自从法国人来过这里，
 他们把它叫做索特-玛丽；
 但那是给教士叫的名字，
 不是给你我叫的。
-它另有一个叫法，"
+它另有一个叫法，”
 那个剃光头的人说：
-"在伟大的死者之世，
-它叫做提康德罗加。"
+“在伟大的死者之世，
+它叫做提康德罗加。”
 
 ===Original===
 And it fell on the morrow's morning,
@@ -9711,7 +9711,7 @@ As it was doomed to be.
 
 ## Heather Ale / 石楠花酿
 
-*A Galloway Legend / 加洛韦传说*
+### *A Galloway Legend* / *加洛韦传说*
 
 ===Original===
 From the bonny bells of heather
@@ -9730,7 +9730,7 @@ In their dwellings underground.
 他们酿它、饮它，
 然后躺在蒙福的昏迷里，
 一日复一日地
-躺在他门地下的居所。
+躺在他们地下的居所。
 
 ===Original===
 There rose a king in Scotland,
@@ -9824,8 +9824,8 @@ For the secret of the drink."
 也回望着国王。
 他把他们带到海岸边；
 就在那令人目眩的悬崖边——
-"我把命给你们，你们这些蝼蚁，
-换取那饮料的秘方。"
+“我把命给你们，你们这些蝼蚁，
+换取那饮料的秘方。”
 
 ===Original===
 There stood the son and father;
@@ -9843,7 +9843,7 @@ A word for the royal ear.
 脚下海涛轰鸣。
 父亲开口说话，
 他的嗓音尖锐刺耳：
-"我有一句私话，
+“我有一句私话，
 一句给王上听的话。
 
 ===Original===
@@ -9856,13 +9856,13 @@ And shrill and wonderful clear;
 "I would gladly sell my secret,
 Only my son I fear.
 ===Chinese===
-"老年人的命是可贵的，
+“老年人的命是可贵的，
 名声却是一件小事；
-我乐意出卖这秘方，"
+我乐意出卖这秘方，”
 皮克特人对国王说。
 他的嗓音像麻雀般细小，
 尖锐，却异常清亮；
-"我乐意出卖我的秘方，
+“我乐意出卖我的秘方，
 只是怕我那儿子。
 
 ===Original===
@@ -9875,14 +9875,14 @@ And cast him far in the deep:
 And it's I will tell the secret,
 That I have sworn to keep."
 ===Chinese===
-"因为性命是小事一桩，
+“因为性命是小事一桩，
 死对年轻人算不得什么；
 我不敢出卖我的名声，
 在我儿子的眼皮底下。
 把他拿下，王上，把他绑起，
 把他远远抛进深海：
 那时我就会说出秘方，
-那我曾发誓保守的秘方。"
+那我曾发誓保守的秘方。”
 
 ===Original===
 They took the son and bound him,
@@ -9913,14 +9913,14 @@ Fire shall never avail;
 Here dies in my bosom
 The secret of Heather Ale."
 ===Chinese===
-"我对你说的那句话不假：
+“我对你说的那句话不假：
 我只是怕我儿子；
 因为我怀疑那初生之犊的勇气，
 那还没长胡子的勇气。
 但如今用刑也是白费，
 烈火也永无用处；
 石楠花酿的秘方，
-就在我胸中一同死去。"
+就在我胸中一同死去。”
 
 ## Christmas at Sea / 海上的圣诞节
 
@@ -10019,9 +10019,9 @@ They lit the high sea-light, and the dark began to fall.
 … "It's the one way or the other, Mr. Jackson," he replied.
 ===Chinese===
 他们点起了高高的航海灯，夜色开始降临。
-"所有人，解开上桅帆，"我听见船长喊。
-"老天，她撑不住的，"我们的大副杰克逊喊道。
-……"不是这条路就是那条路，杰克逊先生，"他回答。
+“所有人，解开上桅帆，”我听见船长喊。
+“老天，她撑不住的，”我们的大副杰克逊喊道。
+……“不是这条路就是那条路，杰克逊先生，”他回答。
 
 ===Original===
 She staggered to her bearings, but the sails were new and good,
@@ -10047,7 +10047,7 @@ Was just that I was leaving home and my folks were growing old.
 
 ## The Vagabond / 流浪者
 
-*(To an Air of Schubert / 配舒伯特一曲)*
+### *(To an Air of Schubert)* / *（配舒伯特一曲）*
 
 ===Original===
 Give to me the life I love,
@@ -10522,7 +10522,7 @@ Of the broad road that stretches and the roadside fire.
 
 ## We Have Loved of Yore / 我们昔日曾爱
 
-*(To an Air of Diabelli / 配迪亚贝利一曲)*
+### *(To an Air of Diabelli)* / *（配迪亚贝利一曲）*
 
 ===Original===
 Berried brake and reedy island,
@@ -10728,7 +10728,7 @@ Life and death.
 
 ## Home No More Home to Me, Whither Must I Wander? / 家不再是家，我该漂向何方？
 
-*(To the Tune of Wandering Willie / 配《流浪的威利》之调)*
+### *(To the Tune of Wandering Willie)* / *（配《流浪的威利》之调）*
 
 ===Original===
 Home no more home to me, whither must I wander?
@@ -10840,8 +10840,8 @@ Blow, blow," I cry, "my love is home again!"
 四壁被炉火映成图画，
 我听见外面的风声，
 我听见阵阵呼啸的飑——
-"吹吧，吹吧，"我喊，"你把腮帮吹破了也徒然！
-吹吧，吹吧，"我喊，"我的爱人已经回家！"
+“吹吧，吹吧，”我喊，“你把腮帮吹破了也徒然！
+吹吧，吹吧，”我喊，“我的爱人已经回家！”
 
 ===Original===
 Yon ship you chase perchance but yesternight
@@ -10859,12 +10859,12 @@ My rescued sailor shares the fire with me!"
 四壁被炉火映成图画，
 他如今听着外面的风声，
 他如今听着阵阵呼啸的飑。
-"吹吧，吹吧，"我喊，"你搅动大海也徒然，
-我那获救的水手，正与我共享这炉火！"
+“吹吧，吹吧，”我喊，“你搅动大海也徒然，
+我那获救的水手，正与我共享这炉火！”
 
 ## To Dr. Hake / 致黑克博士
 
-*(On Receiving a Copy of Verses / 收到一卷诗后)*
+### *(On Receiving a Copy of Verses)* / *（收到一卷诗后）*
 
 ===Original===
 In the belovèd hour that ushers day,
@@ -10874,7 +10874,7 @@ With brief réveillé summons all the brake:
 *Chirp*, *chirp*, it goes; nor waits an answer long;
 And that small signal fills the grove with song.
 ===Chinese===
-在那 usher 白昼的可爱时辰，
+在那迎候白昼的可爱时辰，
 在纯净的露水里，在破晓的灰白之下，
 一只鸟，趁林中的歌队还未醒来，
 以简短的起床号，把整片丛林唤起：
@@ -11345,13 +11345,13 @@ The Fairy Princess Moë stood.35
 我没等多久；不久，
 正午时分，就在我的门槛上，
 那仁慈而乐于助人、聪慧而善良的
-仙国公主莫埃伫立。35
+仙国公主莫埃伫立。
 
 *塔希提，坦蒂拉，1888 年 11 月 5 日。*
 
 ## To Kalakaua / 致卡拉卡瓦
 
-*(With a Present of a Pearl / 随赠珍珠一颗)*
+### *(With a Present of a Pearl)* / *（随赠珍珠一颗）*
 
 ===Original===
 The Silver Ship, my King—that was her name
@@ -11372,9 +11372,9 @@ The ocean jewel to the island king.
 
 *Honolulu, Feb. 3, 1889.*
 ===Chinese===
-"银色之船"，我的王——那是她的名字
-在您先祖所来的那片光明之岛上36——
-"银色之船"，歇息于风浪与潮汐之外，
+“银色之船”，我的王——那是她的名字
+在您先祖所来的那片光明之岛上——
+“银色之船”，歇息于风浪与潮汐之外，
 停泊在您的港湾里、您的宫殿之下：
 航海的人们安然坐在岸上，
 像急切的商人般清点他们的珍藏。
@@ -11392,7 +11392,7 @@ The ocean jewel to the island king.
 
 ## To Princess Kaiulani / 致卡伊乌拉尼公主
 
-*[Written in April to Kaiulani in the April of her age; and at Waikiki, within easy walk of Kaiulani's banyan! When she comes to my land and her father's, and the rain beats upon the window (as I fear it will), let her look at this page; it will be like a weed gathered and pressed at home; and she will remember her own islands, and the shadow of the mighty tree; and she will hear the peacocks screaming in the dusk and the wind blowing in the palms; and she will think of her father sitting there alone.—R. L. S. / 写于四月，寄给正值芳春（生命之四月）的卡伊乌拉尼；写于威基基，距卡伊乌拉尼的那棵榕树不过信步之遥！待她远来我的故土、她父亲的故土，而冷雨敲打着窗棂（我恐怕必会如此），请她翻开这一页；那将像是一株在家乡采来、压干了的野草；她便会想起她自己的岛屿，想起那棵巨树的浓荫；她会听见孔雀在暮色中尖叫，听见风在棕榈间穿行；她会想起她的父亲，独自坐在那里。——R. L. S.]*
+### *[Written in April to Kaiulani in the April of her age; and at Waikiki, within easy walk of Kaiulani's banyan! When she comes to my land and her father's, and the rain beats upon the window (as I fear it will), let her look at this page; it will be like a weed gathered and pressed at home; and she will remember her own islands, and the shadow of the mighty tree; and she will hear the peacocks screaming in the dusk and the wind blowing in the palms; and she will think of her father sitting there alone.—R. L. S.]* / *［写于四月，寄给正值芳春（生命之四月）的卡伊乌拉尼；写于威基基，距卡伊乌拉尼的那棵榕树不过信步之遥！待她远来我的故土、她父亲的故土，而冷雨敲打着窗棂（我恐怕必会如此），请她翻开这一页；那将像是一株在家乡采来、压干了的野草；她便会想起她自己的岛屿，想起那棵巨树的浓荫；她会听见孔雀在暮色中尖叫，听见风在棕榈间穿行；她会想起她的父亲，独自坐在那里。——R. L. S.］*
 
 ===Original===
 Forth from her land to mine she goes,
@@ -11493,7 +11493,7 @@ Shines in the eye of the mind the crown of the silver hair.
 
 ## To My Wife / 致妻子
 
-*(A Fragment / 残篇)*
+### *(A Fragment)* / *（残篇）*
 
 ===Original===
 Long must elapse ere you behold again
@@ -11558,7 +11558,7 @@ Of the wild-swerving cabin, hour by hour.…
 在甲虫出没的、最不像女子闺房的
 那间东摇西晃的船舱里，一时又一刻……
 
-*纵帆船"赤道号"。*
+*纵帆船“赤道号”。*
 
 ## To My Old Familiars / 致故交老友
 
@@ -11780,7 +11780,7 @@ Wander, estranged in body, not in mind.
 渴望着苏醒的车马，振翅的鸟儿，
 渴望那众声齐发的细碎啼鸣——
 它在纪念碑的飞檐之上
-编织出一重转瞬即逝的美之 charm。而最最要紧的，
+编织出一重转瞬即逝的美之魅力。而最最要紧的，
 我渴盼你轻盈的脚步，渴盼你的叩门声——
 那是我一天里最欢欣的起床号。
 看哪，如今，当清晨你穿过柱廊
@@ -11801,7 +11801,7 @@ Wander, estranged in body, not in mind.
 
 ## The House of Tembinoka / 坦比诺卡之家
 
-*[At my departure from the island of Apemama, for which you will look in vain in most atlases, the King and I agreed, since we both set up to be in the poetical way, that we should celebrate our separation in verse. Whether or not his Majesty has been true to his bargain, the laggard posts of the Pacific may perhaps inform me in six months, perhaps not before a year. The following lines represent my part of the contract, and it is hoped, by their pictures of strange manners, they may entertain a civilised audience. Nothing throughout has been invented or exaggerated; the lady herein referred to as the author's muse has confined herself to stringing into rhyme facts or legends that I saw or heard during two months' residence upon the island.—R. L. S. / 在我离开阿皮马马岛（这座岛在大多数地图册上都徒劳地遍寻不着）时，国王和我约定——既然我们俩都自诩为作诗的人——要以诗来纪念我们的分别。陛下是否信守了这笔交易，迟缓的太平洋邮政也许六个月、也许不到一年才能告知于我。下面这些诗行便是我履约的部分，希望借其中所绘的奇异风习，能给文明的读者添些谈助。通篇没有什么杜撰或夸大；被作者称作其缪斯的那位女士，也仅仅把她在我客居该岛两个月期间所见所闻的史实与传说串成了韵文而已。——R. L. S.]*
+### *[At my departure from the island of Apemama, for which you will look in vain in most atlases, the King and I agreed, since we both set up to be in the poetical way, that we should celebrate our separation in verse. Whether or not his Majesty has been true to his bargain, the laggard posts of the Pacific may perhaps inform me in six months, perhaps not before a year. The following lines represent my part of the contract, and it is hoped, by their pictures of strange manners, they may entertain a civilised audience. Nothing throughout has been invented or exaggerated; the lady herein referred to as the author's muse has confined herself to stringing into rhyme facts or legends that I saw or heard during two months' residence upon the island.—R. L. S.]* / *［在我离开阿皮马马岛（这座岛在大多数地图册上都徒劳地遍寻不着）时，国王和我约定——既然我们俩都自诩为作诗的人——要以诗来纪念我们的分别。陛下是否信守了这笔交易，迟缓的太平洋邮政也许六个月、也许不到一年才能告知于我。下面这些诗行便是我履约的部分，希望借其中所绘的奇异风习，能给文明的读者添些谈助。通篇没有什么杜撰或夸大；被作者称作其缪斯的那位女士，也仅仅把她在我客居该岛两个月期间所见所闻的史实与传说串成了韵文而已。——R. L. S.］*
 
 ===Original===
 Envoi
@@ -11989,14 +11989,13 @@ Forever the loud song divert his ear.
 她那严酷的裔孙，其次我来赞颂，
 他是千百场厮杀的幸存者：——
 在众议之厅里，他统御群雄；
-为强者所引领，也为强者所信赖；
+引领着强者，也为强者所信赖；
 而当刀枪在丛林中交锋之时，
 他便如一座居高临下的塔楼矗立：——
 直到七十个春秋飞逝之后，
-他才被那猎人——死亡——追上，
-其时他胸前未留一处伤疤，
-依然昂首挺胸，依然步履轻盈，
-依然目光炯炯。
+胸前未留一处伤疤，依然昂首挺胸，
+依然步履轻盈，依然目光炯炯，
+他才被那猎人——死亡——追上。
 
 三
 
@@ -12042,7 +12041,7 @@ Forever the loud song divert his ear.
 我的坦比诺卡，从这样一些人身上，
 继承了他的宫殿，
 他的统治之权，他的心智之力，
-他那为大海所环抱的可可岛。
+他那为大海所环抱的椰林之岛。
 他是刀剑与皮鞭的严酷执掌者，
 是一位精通治术的大师，
 他不待穷困来催逼，便已学会了
@@ -12077,9 +12076,9 @@ Forever the loud song divert his ear.
 无论读书还是玩牌，无论劳作还是嬉戏，
 愿那穿过宫廷广场的微风
 永远地吹拂着他；愿那越涨越近的
-嘹亮歌声，永远地 diverted 他的双耳。
+嘹亮歌声，永远地愉悦他的双耳。
 
-*纵帆船"赤道号"，海上。*
+*纵帆船“赤道号”，海上。*
 
 ## The Woodman / 伐木人
 
@@ -12250,7 +12249,7 @@ Hail me a warrior fallen in war.
 密如人群，深如大海，
 寂静如永恒。
 
-垂着斧头，仰着脑袋，
+垂着斧头，频频回头，
 不久前我的雇工才从这片景象中逃离，
 带着一串语无伦次的故事，
 回得家来。说什么有地狱里来的居民，
@@ -12277,15 +12276,14 @@ Hail me a warrior fallen in war.
 纷纷撒在土地上，
 让树苗成捆地倒下；
 我从纠缠的荒草中闯出一条
-被我称为"路"的破败，
-一处日后可称"骷髅地"的所在——
+被我称为“路”的破败，
+一处日后可称“骷髅地”的所在——
 待到雨水浇灌，烈日朗照，
 种子使这片土地肥沃，它便会
 生长结实，被称作花园。东一处西一处，
-我揪住一头敌人翠绿的头发
-把它揪拔起来——
-那锯着齿、会伤人、却又敏感的对手，
-它求生的意志更为坚决。
+我揪住翠绿的头发连根拔起
+一个求生意志更为坚决的敌人——
+那生着锯齿、会伤人、却又敏感的含羞草。
 它，半有知觉地，闪避这袭击；
 它瑟缩着，把枝条收拢回去；
 它绷紧了它那锚索般的根，
@@ -12336,7 +12334,7 @@ Hail me a warrior fallen in war.
 成群的人死去，我们既不留意也不哀痛：
 号角吹响——我们只悼念寥寥数人！
 滑铁卢之战，又折了多少区区一小队？
-在那吞食人命的"荒原"之中，
+在那吞食人命的“荒原”之中，
 多几百少几百又有什么要紧？
 德里山脊之上，流的血不过一把？
 ——倒不如看看伦敦，在你那桥上，
@@ -12417,7 +12415,7 @@ And out of the cloud that smites, beneficent rivers of rain.
 *Vailima.*
 ===Chinese===
 正如合金受锤时那独一无二的一击，
-在钟的四围 ringing、绵延、回响不尽，
+在钟的四围鸣响、绵延、回响不尽，
 天上的雷霆也以一条嗓子说话，
 在山的心中，它的轰响翻滚、萦回不去。
 
@@ -12482,8 +12480,7 @@ And the new age forgets us and goes on.
 ===Chinese===
 我们这些无人怜惜的人，没入长夜，
 离开了那喧闹的筵席，临行之际
-在人们的记忆里留下
-一缕颤动，微弱而甘美，
+在人们的记忆里留下一缕颤动，微弱而甘美，
 脆弱如乐声。我们面容的轮廓、
 说话的嗓音、所爱之人的手的触碰，
 都一一从大地上消亡、湮灭：
@@ -12560,7 +12557,7 @@ All that was me is gone.
 
 ## To S. R. Crockett / 致 S. R. 克罗克特
 
-*（On Receiving a Dedication / 收到一卷题献之作时）*
+### *(On Receiving a Dedication)* / *（收到一卷题献之作时）*
 
 ===Original===
 Blows the wind today, and the sun and the rain are flying,
@@ -12917,7 +12914,7 @@ Boulogne-sur-Mer, September 1872.
 也许要非难我，阴沉而尖刻，
 多少个温和的功利主义者，
 或是激动的千禧年信徒，
-——「Pereunt et imputantur」（时日逝去，皆记于账上）——
+——“Pereunt et imputantur”（时日逝去，皆记于账上）——
 你须得对每一个时辰有所交代。
 
 但是（这说法本身就含着欺骗）
@@ -12982,7 +12979,7 @@ Boulogne-sur-Mer, September 1872.
 
 ### I / 之一
 
-*Far Have You Come, My Lady, from the Town / 夫人，你远道自城中而来*
+#### *Far Have You Come, My Lady, from the Town* / *夫人，你远道自城中而来*
 
 ===Original===
 Far have you come, my lady, from the town,
@@ -13014,12 +13011,12 @@ Far have you come, my lady, from the town.
 在这自古闻名的滨海之地，
 在草丛中漫步没膝；
 让你的整个灵魂在单纯的安适中浸润片刻；
-除了大海，没有什么忧伤不能淹灭；
+没有什么忧伤是大海不能淹没的；
 夫人，你远道自城中而来。
 
 ### II / 之二
 
-*Nous N’Irons Plus Au Bois / 我们不再去林中*
+#### *Nous N’Irons Plus Au Bois* / *我们不再去林中*
 
 ===Original===
 *Nous n’irons plus au bois*
@@ -13062,7 +13059,7 @@ Château Renard, August 1875.
 
 ### III / 之三
 
-*Since I Am Sworn to Live My Life / 既然我已发誓要过我的人生*
+#### *Since I Am Sworn to Live My Life* / *既然我已发誓要过我的人生*
 
 ===Original===
 Since I am sworn to live my life
@@ -13099,7 +13096,7 @@ Since I am sworn to live my life.
 
 ### IV / 之四
 
-*Of His Pitiable Transformation / 论他可悲的蜕变*
+#### *Of His Pitiable Transformation* / *论他可悲的蜕变*
 
 ===Original===
 I who was young so long,
@@ -13287,7 +13284,7 @@ Davos, November 1880.
 肚里没半句像样的话可说，
 也没半个能听我说话的人！
 
-地方呢？尽管他们管这儿叫"普拉茨"（Platz），
+地方呢？尽管他们管这儿叫“普拉茨”（Platz），
 我胆敢直陈己见；
 这根本算不上是个地方——而这才是
 最确凿的真理，我的杜老兄。
@@ -13300,7 +13297,7 @@ Davos, November 1880.
 十一个英国牧师，个个
 都毫无攻击性可言；四个
 真正的活人——我所谓的
-"人"——再没有半个多余的数字；
+“人”——再没有半个多余的数字；
 
 一个出奇宜人的气候；
 数不清的爱叫的狗；
@@ -13431,9 +13428,9 @@ Davos, Spring 1881.
 
 达沃斯，1881年春。
 
-## A Lytle Jape of Tusherie / 一则关于「啐」的小趣剧
+## A Lytle Jape of Tusherie / 一则关于“啐”的小趣剧
 
-*A. Tusher（啐者）著*
+### *A. Tusher* / *A. 啐者著*
 
 ===Original===
 The pleasant river gushes
@@ -13475,38 +13472,38 @@ Hyères, May 1883.
 ===Chinese===
 悦目的河水汩汩涌流，
 穿过那青青的草甸；
-在家里的那位"啐"作者，
+在家里的那位“啐”作者，
 却看不见它的容颜。
 
 那丛林中的群鸟，
 可以在枝头恣意嬉闹；
-可对那位"啐"作者而言，
+可对那位“啐”作者而言，
 白日的明丽纯属徒劳！
 
 那芦苇丛中的青蛙，
 坐在蓝天里唱歌。
-老天爷作证！这些"啐"啊，
+老天爷作证！这些“啐”啊，
 做起来真叫人疲乏！
 
 这差事整个儿压垮了
 诗人那一缕心魂：
-上帝怜悯那个"啐"之人吧——
+上帝怜悯那个“啐”之人吧——
 他的活儿实在难捱。
 
 肮脏的阴沟哗哗作响，
 乌云里满满都是雨水，
-可那个"啐"之人是命中注定
-要一"啐"再"啐"地啐下去。
+可那个“啐”之人是命中注定
+要一“啐”再“啐”地啐下去。
 
 清晨他对着发刷，
-仍不住地说着"啐"、流着泪；
-夜里他又"啐"了起来，
-一直"啐"到沉沉入睡。
+仍不住地说着“啐”、流着泪；
+夜里他又“啐”了起来，
+一直“啐”到沉沉入睡。
 
 等到他终于一举
 越过那条幽暗的河流——
-唉，对那位"啐"之人，
-上帝的评语也只是一声"啐"！
+唉，对那位“啐”之人，
+上帝的评语也只是一声“啐”！
 
 耶尔，1883年5月。
 
@@ -13537,13 +13534,13 @@ Hyères, 1883.
 各自向内凝望的群山——它结成了果实。
 回去吧，我的小书！乘着破浪前进的船，
 再借着铁路飞奔，回到故乡去——
-回到故乡，回到那些以你荣耀之名命名的友人那里。
+回到故乡，回到你所承荷荣耀之名的友人身边。
 
 耶尔，1883。
 
 ## Burlesque Sonnet / 谐谑十四行诗
 
-*To Aeneas William Mackintosh / 致埃涅阿斯·威廉·麦金托什*
+### *To Aeneas William Mackintosh* / *致埃涅阿斯·威廉·麦金托什*
 
 ===Original===
 Thee, Mackintosh, artificer of light,
@@ -13578,7 +13575,7 @@ Of light, and light’s purveyance, hail, the king.
 
 ## The Fine Pacific Islands / 美丽的太平洋群岛
 
-*（Heard in a Public-House at Rotherhithe / 在罗瑟希斯一家酒馆里听到的）*
+### *(Heard in a Public-House at Rotherhithe)* / *（在罗瑟希斯一家酒馆里听到的）*
 
 ===Original===
 The jolly English Yellowboy
@@ -13616,15 +13613,15 @@ With the dollars of Peru!
 
 Tahiti, August 1888.
 ===Chinese===
-快活的英国"黄小子"金币，
+快活的英国“黄小子”金币，
 崭新时倒是枚体面的钱币，
-美国佬的"双鹰"金币，
+美国佬的“双鹰”金币，
 个头大得够两人使唤。
 哦，这些钱对付海港小镇倒也使得，
 对付大城也都行；
-但要拿下那些"岛子"的银钱，
+但要拿下那些“岛子”的银钱，
 还得是秘鲁的银元：
-哦，美丽的太平洋"岛子"，
+哦，美丽的太平洋“岛子”，
 哦，秘鲁的银元！
 
 就是在那儿我们买下椰子，
@@ -13633,27 +13630,27 @@ Tahiti, August 1888.
 她们一个个等着水手上岸；
 就是在那儿我们买下商人的朗姆酒，
 那酒能把水手的肠子钻个洞……
-在美丽的太平洋"岛子"上，
+在美丽的太平洋“岛子”上，
 花着秘鲁的银元：
-在美丽的太平洋"岛子"上，
+在美丽的太平洋“岛子”上，
 花着秘鲁的银元！
 
 好了，弟兄们，等我的班值完，
-等我也喝得烂醉如泥，
-我要给"天庭"提个醒儿，
+等我彻底倾覆搁浅，
+我要给“天庭”提个醒儿，
 说一桩体面人该干的事：
 让他们把咱这个水手重新整修一番，
 再把他重新放下水去出航，
-到那些"岛子"之间巡游，
+到那些“岛子”之间巡游，
 花着秘鲁的银元：
-在美丽的太平洋"岛子"上，
+在美丽的太平洋“岛子”上，
 花着秘鲁的银元！
 
 塔希提，1888年8月。
 
 ## The Lesson of the Master / 大师的教诲
 
-*To Henry James / 致亨利·詹姆斯*
+### *To Henry James* / *致亨利·詹姆斯*
 
 ===Original===
 Adela, Adela, Adela Chart,
@@ -13681,7 +13678,7 @@ Vailima, October 1891.
 在所有纸墨写成的女子中间，
 我把你奉为典范，称你为花之魁首。
 你兄长的话如此这般描摹了你：
-"你这发狂的疯子！"阿德拉·查特；
+“你这发狂的疯子！”阿德拉·查特；
 但在所有堆满地皮的疯人院里，
 再找不出一个如此讨人喜欢的疯子。
 
@@ -13698,7 +13695,7 @@ Vailima, October 1891.
 
 ## The Consecration of Braille / 布莱叶盲文的祝圣
 
-*To Mrs. A. Baker / 致 A. 贝克夫人*
+### *To Mrs. A. Baker* / *致 A. 贝克夫人*
 
 ===Original===
 I was a barren tree before,
@@ -13856,7 +13853,7 @@ Crowned with the light of memory.
 你的容颜仍将是一种影响的力量。
 
 纵然别的爱恋来来去去，
-纵然漫长的岁月将我们在地下分离，
+纵然漫长的岁月将我们在尘世分离，
 那结在表面的薄冰，
 难道能冻结爱那幽深的中心之井？
 不，在轻浅的风月之下，你
@@ -15227,7 +15224,7 @@ Of ages since.
 愿人人都有够用的饼——
 好让那饥荒笼罩的城镇里，
 冰冷的饥饿，
-今夜能和"无人"同卧安歇。
+今夜能和“无人”同卧安歇。
 
 我也同样为希望而求，
 筋骨强健的希望啊，主，
@@ -15306,7 +15303,7 @@ I shall never lament for the man.
 我坐在这里，并非毫无陪伴。
 
 我独自一人，是这样说的吗？噢，不，绝非独自，
-有"往昔"暖暖地坐在我膝上，
+有“往昔”暖暖地坐在我膝上，
 和我闲聊那些已经逝去的岁月，
 可对她和我而言，依旧迷人如常。
 有许许多多值得欢欣、也有许多值得哀叹的事，
@@ -15416,8 +15413,8 @@ The King’s highway of choice.
 在这放纵不羁的时节，
 情人节的欢宴之上。
 
-我们此刻不再张扬我们的"本该"
-与"应当"、种种动机和对神的信仰。
+我们此刻不再张扬我们的“本该”
+与“应当”、种种动机和对神的信仰。
 它们的生命都藏在屋内；忧愁的念头
 必须守在家里，而欢乐的念头可以出门远行，
 我们在内室为死去的希望守灵；
@@ -15429,7 +15426,7 @@ The King’s highway of choice.
 可即便是黑人的歌谣和响板、
 老旧的笑话和老生常谈的机锋，
 也胜过那一味的虚荣悔憾的排场。
-让雅各站在那受伤的鹿旁"维特"式地自怜去吧——
+让雅各站在那受伤的鹿旁“维特”式地自怜去吧——
 我们要痛痛快快地作乐，我诚实的朋友们，
 在这放纵不羁的时节，
 情人节的欢宴之上。
@@ -15463,7 +15460,7 @@ The King’s highway of choice.
 
 站在你那些腐烂的废墟之上吧——站着吧，
 戴着白领巾的偏执狂，一成不变地顽固，
-对一切都残忍，唯独那施恩的手除外，
+处处残忍，只差亲自动手，
 对一切都如宗教裁判所的法官，唯独那个名字不在其中。
 退后吧，基督的仆役与恐惧之源——
 我们珍视自由——带着你和你的同道退后吧，
@@ -15579,7 +15576,7 @@ The stronger swimmers coming after.
 噢，衣冠楚楚的、虔诚正派的君子们，
 披着美德那招摇的金黄与猩红，
 我在两缕烟之间嗤笑你们——
-宁要税吏，也要娼妓，给我的是后一种人。
+不如把税吏和娼妓留给我。
 
 你们这些说话文绉绉的、拘谨严厉的、
 迁徙而来的非利士人的后裔，
@@ -16203,7 +16200,7 @@ And our sad spirits turn toward the dead;
 And the tired child, the body, longs for bed.
 ===Chinese===
 死亡啊，对死者永远如此——
-是君王，是神祇，是最后、最挚友：
+是君王，是神祇，是最后、最好的挚友：
 每当这凡尘的旅程走到尽头，
 死亡就像一位主人，微笑着来到门前；
 他微笑着，在那宁静的彼岸迎接我们，
@@ -16213,8 +16210,8 @@ And the tired child, the body, longs for bed.
 我们永永远远地保有那无梦的安息。
 
 因为，正如我们从敞开的窗户
-向外窥望那繁星密布的
-、永远沾湿着露水的夜色；
+向外窥望那繁星密布、
+永远沾湿着露水的夜色；
 我们的灵魂也从这喧嚣的人生里向外窥探；
 看哪！死亡如一座沉睡的城铺展开来，
 城中酣睡者呼吸均匀；看哪！
@@ -16632,7 +16629,7 @@ Bury me low and let me lie.
 请把我浅浅埋葬，让我躺卧。
 
 我的灵魂清明，我的行为磊落，
-"荣誉"便是我的名字，
+“荣誉”便是我的名字，
 我不曾因恐惧而退缩，
 也不曾追逐虚名。
 请把我浅浅埋葬，让我躺卧
@@ -16800,7 +16797,7 @@ Go on from grace to grace.
 如今，纵然我远在天涯，
 我那孤独的灵魂仍听见
 格雷桥边，水流拍击着
-那布满椋鸟的桥墩的声响。
+那桥墩分水尖的声响。
 
 愿那份爱永远
 在生命里保持着均匀的步调；
@@ -16944,7 +16941,7 @@ From that poor prospect turned his face away.
 
 他，也曾在这我们纷争不休的人世，
 短暂地驻足，但也只是短暂，因为他的太阳——
-我们说"母亲"，再不知更温柔的称呼了——
+我们说“母亲”，再不知更温柔的称呼了——
 她那更神圣的光辉
 曾照耀过他的早年时光，
 如今却已开始收敛她的光芒。
@@ -17045,7 +17042,7 @@ Adore with me a common star—
 I value not the rest above
 The ashes of a bad cigar.
 ===Chinese===
-"在阿尔卑斯的雪中"——那旋律
+“在阿尔卑斯的雪中”——那旋律
 和着神圣的和弦如此流淌——而在这里，
 我们栖身于阿尔卑斯的冰雪与阳光里，
 是一群杂色的过客，度过半年的时光：
@@ -17061,7 +17058,7 @@ The ashes of a bad cigar.
 因为，正如那位伟大、古老、敬神的国王
 从人类浑浊的幽谷中呼喊的那样，
 我们所有热爱群山的人也都这样歌唱：
-"我要向群山举目。"
+“我要向群山举目。”
 
 那鸣响的钟声，那耸立的山峰，
 那冻结的雪地上不破的凝乳，
@@ -17072,7 +17069,7 @@ The ashes of a bad cigar.
 既然你说你爱我的生命，
 请相信，我也因为这句话而爱你。
 
-至于"善意"，我在此不置一词——
+至于“善意”，我在此不置一词——
 这世上存在那样一种无爱的善意，
 在那做作的、庸常的世道里，
 在那古老、不受敬重的人情战争中。
@@ -17174,7 +17171,7 @@ Edible, flatter and wholly starve him.
 流逝了，那魔力却丝毫未减。
 
 所以，朋友，老卡马拉尔佐曼的故事，
-阿尤布，"爱之奴"的故事，或是那些卡兰达的故事——
+阿尤布，“爱之奴”的故事，或是那些卡兰达的故事——
 那些双目失明、命运多舛的王子王孙，
 在年迈时仍像童年时一样令我们着迷。
 
@@ -17233,7 +17230,7 @@ And pure in feature and renown.
 
 顷刻之间，在提词人一声咳嗽之际，
 仙女用帽子把它们一点，它们便
-抛下身上那可憎的红宝石，
+抛下身上那可憎的丑陋痈疮，
 如五月的鲜花一般绽放。
 
 ——人类，在天使的眼中，
@@ -17686,7 +17683,7 @@ Support my stumbling footsteps on the hill!
 把你那些该死的缺陷都推到别人身上，
 以你那消沉的性子，你做梦能想到
 仁慈的上帝会把你的路铺得如此平坦吗？
-"主啊，不要归与我们！"啊，愿他仍
+“主啊，不要归与我们！”啊，愿他仍
 在这山岭上，扶持我踉跄的脚步！
 
 ## Before This Little Gift Was Come / 在这件小小的礼物到来之前
@@ -18054,7 +18051,8 @@ Utters the slogan of death.
 节奏恰似一次呼吸。
 就在那轰轰作响的烟囱旁，
 那少年独自伫立，
-脸色变个不停，心跳得厉害，
+听着，脸色变幻不定，
+心跳得厉害，
 他在风暴的盘旋之中，
 听见了爱与死的声音。
 
@@ -18114,11 +18112,11 @@ Read Kindness in our eyes and closed the match.
 执著到近乎过分的爱，与含笑的关切：
 她曾经是怎样，我便怎样，将来也怎样。
 我知道你是乐于助人的，知道你是真诚的，知道你
-与"怜悯"同榻而眠：我听见你的话，
+与“怜悯”同榻而眠：我听见你的话，
 我的心便相应地搏动。在那条
 深、急、清的溪流上，睡莲漂浮；游鱼
 穿过阴影穿梭。在那里，你和我
-在彼此眼中读懂了"善意"，并定下了这盟约。
+在彼此眼中读懂了“善意”，并定下了这盟约。
 
 ## Fixed Is the Doom / 命运已定
 
@@ -18218,7 +18216,7 @@ How far a little virtue goes.
 他们轻松地撑起人世这座戏台，
 是永远不皱眉头的女像柱！
 我呢，为了我的妻子，把太阳托起，
-或者打着盹，把寒冷的季节击退。
+或者一打盹，便让四季骤寒。
 她呢，在她那一边，以仙女般的手段
 经营着更神圣的奥秘，
 用咒语使柴薪燃烧，
@@ -18238,7 +18236,7 @@ How far a little virtue goes.
 怀着感恩的心，手挽着手，
 重新走遍我们所有的耕地，
 惊叹我们这奇异的境遇，
-因为蒙着兜帽的"毁灭"坐在门口，
+因为蒙着兜帽的“毁灭”坐在门口，
 警惕地守望，连天使都害怕
 看见我们在此处走得如此大胆。
 与此同时，我的夏娃啊，在花与草之间，
@@ -18655,7 +18653,7 @@ Followed the car; and I…
 设立他隐秘的教会，无论雨雪，
 他以福音慰藉那蒙选的余民脱离忧患。
 整夜门都敞开，任凭谁来，
-被追猎的奶酪把泥地踩得透湿，整夜不停。
+那被追猎的干酪彻夜溅在泥里。
 也不乏后来的传说；说的是
 查理王子的苏格兰高地人……
 
@@ -18710,9 +18708,8 @@ Followed the car; and I…
 已逝之爱的盛装行列在我眼前
 骄傲地行进，旧日的希望低垂着头，
 如同国王们，在罗马帝国凯旋之时被征服，
-跟在凯旋车后；而我……
+跟在凯旋车后；而我…… *（注：本篇为残篇/草稿，原文多处以省略号示未完成或留白，译文照存。其中 Lazil、Peden 为苏格兰 Covenanting 时期（十七世纪）的野外传道人；kebbock 为苏格兰干酪。）*
 
-*（注：本篇为残篇/草稿，原文多处以省略号示未完成或留白，译文照存。其中 Lazil、Peden 为苏格兰 Covenanting 时期（十七世纪）的野外传道人；kebbock 为苏格兰干酪。）*
 
 ## Since Thou Hast Given Me This Good Hope, O God / 上帝啊，你既赐我这美好盼望
 
@@ -18965,9 +18962,8 @@ And sometimes catch your eye.
 命运苛求一种严格的矜持；
 可当我站着让路给你，
 有时偶然碰到你的手，
-有时撞上你的眼。
+有时撞上你的眼。 *（注：诗题为拉丁文，意为“愿对女仆的爱不致成为你的羞耻”。）*
 
-*（注：诗题为拉丁文，意为"愿对女仆的爱不致成为你的羞耻"。）*
 
 ## To All That Love the Far and Blue / 致所有热爱远方与蔚蓝的人
 
@@ -19059,9 +19055,8 @@ Tern!
 但请留下那真正的诗之血脉，
 罗伯特·彭斯先生的作品，
 还有威廉·华兹华斯写丁——
-寺的诗篇！
+寺的诗篇！ *（注：原诗是一首戏谑的拆名跨行押韵之作。burn 在苏格兰方言中意为“溪流”，又与诗人姓氏 Burn(s) 同音。作者把 Swinburne（斯温伯恩）拆作 Swin-/Burne、把 Robert Burns 拆作 Robert Burn-'、把华兹华斯的名作 Tintern Abbey（《丁登寺赋》）拆作 Tin-/Tern，皆与 burn 押韵，戏仿并调侃斯温伯恩浮夸的诗风。）*
 
-*（注：原诗是一首戏谑的拆名跨行押韵之作。burn 在苏格兰方言中意为"溪流"，又与诗人姓氏 Burn(s) 同音。作者把 Swinburne（斯温伯恩）拆作 Swin-/Burne、把 Robert Burns 拆作 Robert Burn-'、把华兹华斯的名作 Tintern Abbey（《丁登寺赋》）拆作 Tin-/Tern，皆与 burn 押韵，戏仿并调侃斯温伯恩浮夸的诗风。）*
 
 ## To Rosabelle / 致罗莎贝尔
 
@@ -19125,7 +19120,7 @@ To each she ran, and took and gave a kiss.
 她父亲和我，都头疼犯着。
 
 女主人顿时醒悟：她打量这场景，
-从神色看出两个"巨人"的倦怠，
+从神色看出两个“巨人”的倦怠，
 
 	一边带着殷勤的款待，
 	当即去搬一把阿特拉斯般巨大的椅子。
@@ -19135,7 +19130,7 @@ To each she ran, and took and gave a kiss.
 上去；从那儿，像一驾法厄同战车出发，她登上了
 钢琴那片辽阔的高原，找到了
 并挑出一对扇子；如此装备停当，
-我们的小"山民"又溜回平地；
+我们的小“山民”又溜回平地；
 一落地，她便以周全的目光，
 在两位长辈间分发她的双份奖品；
 小的给我，大的给她父亲。
@@ -19143,7 +19138,7 @@ To each she ran, and took and gave a kiss.
 正如画师时而前进时而后退，
 在渐渐成形的画布之前，不一会儿
 又一次走近，画上点睛之笔：
-她也如此退后片刻，端详她的"作品"——
+她也如此退后片刻，端详她的“作品”——
 有半刹那，半以为还不错——
 随即看出了失误，一看清便奔去
 要加以补救；于是用那把大扇子，
@@ -19197,7 +19192,7 @@ In nature’s toilet unsurpassed,
 Forth leaps the laughing girl at last.
 ===Chinese===
 此刻，在观者眼前袒露，
-你刚刚褪下的层层"装帧"摊在那儿，
+你刚刚褪下的层层“装帧”摊在那儿，
 在它们落下的地方缓缓平复，
 一座被解除武装的城堡；
 那固执的紧身胸衣，丘比特的仇敌，
@@ -19207,7 +19202,7 @@ Forth leaps the laughing girl at last.
 
 从这些摊在地上的衣物，
 它们的主人不久前才重新立起；
-暂且放下"淑女"的名号，
+暂且放下“淑女”的名号，
 重新成了一个有血有肉的女子。
 关于她——这些衣物曾从公众眼前
 把她包围、守护起来——
@@ -19216,12 +19211,12 @@ Forth leaps the laughing girl at last.
 讲那更柔软、更隐秘的她，
 她们曾是她一整天的堡垒，
 借着渐渐消散的体温、久久未去的压痕，
-这些如今被弃的"刀鞘"在悄悄暗示。
+这些如今被弃的“刀鞘”在悄悄暗示。
 
 女子们懂得一种两重的变化：
 先是清晨号角吹响，
 她们便披上花朵般的色彩与芬芳，
-驻守她们缀满缎带的"城垛"。
+驻守她们缀满缎带的“城垛”。
 但待星星升起，她们便
 褪去那一身非人性；
 从那变幻无常的时尚之中，看见——
@@ -19264,7 +19259,7 @@ Whom easy Taste, the golden pilot, steered.
 并非只有他，因崇高的成功而受爱戴，
 才能抵达港口；而是那些扬帆者，借着些许微风，
 必以端正的龙骨驶入港湾，
-由"从容的趣味"——那金色的领航员——所引航。
+由“从容的趣味”——那金色的领航员——所引航。
 
 ===Original===
 II
@@ -19404,9 +19399,8 @@ Stands, coolly buried, to the neck in green.
 在那山间松散之地，遥远，不为人见，
 她从高高的树上吐出一缕细细的炊烟
 升向天际；而在闷热的中午，
-她则凉凉地没入绿意，直至颈间。
+她则凉凉地没入绿意，直至颈间。 *（注：O mater pulchra filia pulchrior 为拉丁文，意为“美丽的母亲，更美丽的女儿”，化用古典颂诗套语，咏叹采石场与其间所生的宅子。）*
 
-*（注：O mater pulchra filia pulchrior 为拉丁文，意为"美丽的母亲，更美丽的女儿"，化用古典颂诗套语，咏叹采石场与其间所生的宅子。）*
 
 ===Original===
 VI
@@ -19431,7 +19425,7 @@ With ineffectual ardour sought to rise.
 当我坐在桥边那家客栈里，
 被我一厢情愿以为彻底的冷漠钉在座上，
 （啊，奇异的机缘，悲多于喜）
-那个注定属于我的人的"赝品"，
+那个注定属于我的人的“赝品”，
 穿着同样的衣裳，优雅而沉静，
 沿着空荡荡的村街静静走过去，
 她那双纤足发出的细微声响，
@@ -19509,7 +19503,7 @@ To the twin Gods of mirthful wine and mirth.
 你们在我眼中便是如此，一群无忧的伙伴，
 啊，全心全意转向友善之艺的你们，
 仍守护着一座小小的、神圣的礼拜堂，
-在这片荒凉的大地上，留一隅"圣地"，
+在这片荒凉的大地上，留一隅“圣地”，
 仍与世隔绝（这诚然是我们应尽的敬意！），
 献给欢愉之酒与欢愉，这对孪生之神。
 
@@ -19554,7 +19548,7 @@ Part we deride the child, part dread the antique!
 ===Chinese===
 高大如禁卫军，苍白如破晓的东方，
 是谁穿着奇装异服，在草坪上大步流星？
-大嚷着要早餐？把他的"臣仆"们
+大嚷着要早餐？把他的“臣仆”们
 （像逃学的男孩一样）赶出来，又唱又嚷？
 又慈又厉，是他造物主最后的恶作剧，
 我们一半嘲笑这孩子，一半敬畏这老古董！
@@ -19581,7 +19575,7 @@ And for his music, too, exacts applause.
 盯着他们干活；怀里抱着吉他，
 时而敲响警钟，时而撒下欢愉，
 时而拨一段磕绊的和弦，时而拧一下某个男孩。
-事无巨细都彻头彻尾，我这位果决的"维齐尔"
+事无巨细都彻头彻尾，我这位果决的“维齐尔”
 既是暴君，又是志愿者，
 用罚款来强制他们服从我的法度，
 还为他自己的音乐，强行索要掌声。
@@ -19606,7 +19600,7 @@ From satire up to girlish tears!
 而当一切别的办法都试过无效，
 便见她又一屁股坐下，哭了起来。
 她以哭来征服；
-她对付她的"掷弹兵"们，
+她对付她的“掷弹兵”们，
 从讥讽到少女的泪水，变化无穷！
 
 ===Original===
@@ -19755,7 +19749,7 @@ To prayers and the oft mangled hymn.
 ===Chinese===
 我听见您迈着忙碌的脚步骤然走过
 环绕的长廊，并敲响
-您的铃，高喊"Lotu! Lotu!"；
+您的铃，高喊“礼拜！礼拜！（Lotu! Lotu!）”；
 就这样召集我们这群古怪的人，
 无论在清晨还是昏黄的暮色，
 来做祷告，唱那常常走了调的赞美诗。
@@ -19844,6 +19838,7 @@ Hand to hand and eye to… eye.
 被谷物环绕，被整片天空注视，
 手牵着手，眼对着……眼。
 
+===Original===
 Days of April, airs of Eden,
 Call to mind how bright the vanished angel hours,
 Golden hours of evening,
@@ -19851,7 +19846,6 @@ When our boat drew homeward filled with flowers.
 O darling, call them to mind; love the past, my love.
 Days of April, airs of Eden.
 
-===Original===
 How the glory died through golden hours,
 And the shining moon arising;
 How the boat drew homeward filled with flowers.
@@ -19886,13 +19880,13 @@ How the berries hung in garlands.
 啊，记得啊，记得，
 那浆果如何成串悬挂。
 
+===Original===
 Still in the river see the shallop floats.
 Hark! Chimes the falling oar.
 Still in the mind
 Hark to the song of the past!
 Dream, and they pass in their dreams.
 
-===Original===
 Those that loved of yore, O those that loved of yore!
 Hark through the stillness, O darling, hark!
 Through it all the ear of the mind
@@ -19907,10 +19901,10 @@ Through it all the ear of the mind
 透过寂静倾听吧，啊亲爱的，听啊！
 穿过这一切，心灵的耳朵——
 
+===Original===
 Knows the boat of love. Hark!
 Chimes the falling oar.
 
-===Original===
 O half in vain they grew old.
 ===Chinese===
 认出了爱之舟。听啊！
@@ -19952,12 +19946,12 @@ Hark! in your dreams do you hear?
 看见那滑行的小舟搅碎了溪流。
 听啊！在你们的梦里，你们可听见？
 
+===Original===
 Snow has filled the drifted forest;
 Ice has bound the… stream.
 Frost has bound our flowing river;
 Snow has whitened all our island brake.
 
-===Original===
 Berried brake and reedy island,
 Heaven below and only heaven above azure
 Through the sky’s inverted image
@@ -19995,12 +19989,12 @@ Age and winter close us slowly round.
 如今那……日子已经过去，
 老去与冬日将我们慢慢围拢。
 
+===Original===
 Vainly time departs, and vainly
 Age and winter come and close us round.
 
 Hark the river’s long continuous sound.
 
-===Original===
 Hear the river ripples in the reeds.
 ===Chinese===
 时间徒然流走，也徒然，
@@ -20025,13 +20019,13 @@ And they hear once more,
 幸福往昔归来，今日退去，
 他们便再次听见——
 
+===Original===
 From the old years,
 Yesterday returns, today recedes,
 And they hear with aged hearing warbles
 
 Love’s own river ripple in the weeds.
 
-===Original===
 And again the lover’s shallop;
 Lo, the shallop sheds the streaming weeds;
 And afar in foreign countries
@@ -20044,7 +20038,7 @@ In the ears of aged lovers.
 爱本身的河流在芦苇间潺潺。
 
 于是情人的小舟又一次出现；
-看哪，小舟抖落滴滴滴水的草；
+看哪，小舟抖落滴水的水草；
 而在遥远的异国他乡，
 在年迈的情人们的耳中。
 
@@ -20074,9 +20068,8 @@ And this, in thy green farm, the only grave.
 继我而住进我这乡野田地的人），
 请每年向这小小的亡灵致敬！
 愿你的炉火明亮，愿你的婴孩健壮——我如此祈求——
-并愿在你翠绿的农庄里，这是唯一的坟茔。
+并愿在你翠绿的农庄里，这是唯一的坟茔。 *（注：诗题为拉丁文，Epitaphium Erotii 即“埃罗提翁的墓志铭”。仿罗马诗人马提亚尔悼念幼年女奴 Erotion 之作。）*
 
-*（注：诗题为拉丁文，Epitaphium Erotii 即"埃罗提翁的墓志铭"。仿罗马诗人马提亚尔悼念幼年女奴 Erotion 之作。）*
 
 ## De M. Antonio / 论安东尼
 
@@ -20090,16 +20083,15 @@ Not one but that its memory makes him glad.
 So good men lengthen life; and to recall
 The past is to have twice enjoyed it all.
 ===Chinese===
-如今安东尼尼身处一个祥和的年代，
+如今安东尼努斯身处一个祥和的年代，
 计算着他生命中已完成的第十五个阶段。
 他看到圆满的日子与安稳的岁月，
 也不惧死亡之水涨到膝头。
 对他而言，回首往事，没有哪一天令人悲伤，
 没有哪一天，其回忆不让他欢喜。
 善人如此延长了生命；而回忆
-过去，便是将一切享用了两遍。
+过去，便是将一切享用了两遍。 *（注：诗题为拉丁文，De M. Antonio 即“论安东尼”，仿马提亚尔庆贺七十五岁高龄的安东尼努斯之诗。）*
 
-*（注：诗题为拉丁文，De M. Antonio 即"论安东尼"，仿马提亚尔庆贺少年安东尼尼十五岁之诗。）*
 
 ## Ad Magistrum Ludi / 致校长
 
@@ -20124,9 +20116,8 @@ In summer if the boys be well.
 用西徐亚的皮革熬制成双倍的坚硬，
 如今安眠，直至十月的望日。
 
-若是夏天，男孩们若是乖巧的话。
+若是夏天，男孩们若是乖巧的话。 *（注：诗题为拉丁文，Ad Magistrum Ludi 即“致校长”。此为残篇，原文多处留白。Marsyas 为希腊神话中被阿波罗剥皮的萨提尔，此处戏指受笞的学生；ides 为古罗马历的望日，October ides 即十月十五日。）*
 
-*（注：诗题为拉丁文，Ad Magistrum Ludi 即"致校长"。此为残篇，原文多处留白。Marsyas 为希腊神话中被阿波罗剥皮的萨提尔，此处戏指受笞的学生；ides 为古罗马历的望日，October ides 即十月十五日。）*
 
 ## Ad Nepotem / 致内波斯
 
@@ -20171,9 +20162,8 @@ For Fathers also may enjoy their nights.
 而你，与此同时，趁着这批酒尚醇美，
 与愉悦的友人传杯畅饮吧；
 别让无儿无女的人独享欢愉，
-因为父亲们同样可以享受他们的夜晚。
+因为父亲们同样可以享受他们的夜晚。 *（注：诗题为拉丁文，Ad Nepotem 即“致内波斯”。Flora 为罗马花神；Falernian 为古罗马名酒法勒那酒。）*
 
-*（注：诗题为拉丁文，Ad Nepotem 即"致内波斯"。Flora 为罗马花神；Falernian 为古罗马名酒法勒那酒。）*
 
 ## In Charidemum / 斥查里德穆斯
 
@@ -20202,13 +20192,12 @@ And your own mistress hails me for a man.
 可你威严的眉毛责备地一抽，
 我看得出，你的手指正为那藤条发痒。
 若我穿得稍显讲究出门，
-你便立刻嚷道："你父亲当年可不这样。"
+你便立刻嚷道：“你父亲当年可不这样。”
 又气鼓鼓地数着桌上的酒瓶，
 仿佛我的酒窖是你的私藏。
 够了，终够了：我已竭尽所能，
-而你家主母已认我是个男子汉。
+而你家主母已认我是个男子汉。 *（注：诗题为拉丁文，In Charidemum 即“斥查里德穆斯”，仿马提亚尔戏咏严厉老仆之作。）*
 
-*（注：诗题为拉丁文，In Charidemum 即"斥查里德穆斯"，仿马提亚尔戏咏严厉老仆之作。）*
 
 ## De Ligurra / 论利古拉
 
@@ -20235,9 +20224,8 @@ Immortalise your name for once and all.
 看哪！若这于你如此要紧，
 从某个昏暗的酒馆里，钓出一个醉醺醺的诗人，
 让他用木炭，在茅厕的墙上，
-一次性地、永远地，让你的名字"不朽"。
+一次性地、永远地，让你的名字“不朽”。 *（注：诗题为拉丁文，De Ligurra 即“论利古拉”，仿马提亚尔戏拒求名者之作。）*
 
-*（注：诗题为拉丁文，De Ligurra 即"论利古拉"，仿马提亚尔戏拒求名者之作。）*
 
 ## In Lupum / 斥卢普斯
 
@@ -20274,7 +20262,7 @@ Take back your farm and stand me half a gill!
 城门之外，你给了我一块地耕种；
 我窗台上那块比它还大。
 你管这叫农场？这在你眼里算农场吗——
-这儿我所有的林木只是一簇被阉过的芸香，
+这儿我所有的林木只是一簇隐约可见的芸香，
 而且锈迹斑斑，又那么小，
 一只聒噪的蝉用翅膀就能把它遮住；
 这儿一根黄瓜就盖住了整片平原；
@@ -20298,9 +20286,8 @@ Take back your farm and stand me half a gill!
 收获的庄稼勉强盛满一只汤匙；
 我所有的葡萄汁都滴在一个茧里。
 你算慷慨，可我更慷慨：
-收回你的农场吧，请我喝半吉耳酒就行！
+收回你的农场吧，请我喝半吉耳酒就行！ *（注：诗题为拉丁文，In Lupum 即“斥卢普斯”，仿马提亚尔嘲人赠以微型农园之作。Calydon 为希腊神话卡吕冬野猪所出之地；Priapus 为园艺丰产之神；gill 为古酒量单位，约四分之一品脱。）*
 
-*（注：诗题为拉丁文，In Lupum 即"斥卢普斯"，仿马提亚尔嘲人赠以微型农园之作。Calydon 为希腊神话卡吕冬野猪所出之地；Priapus 为园艺丰产之神；gill 为古酒量单位，约四分之一品脱。）*
 
 ## Ad Quintilianum / 致昆体良
 
@@ -20323,11 +20310,10 @@ Nights filled with slumber, and a quiet life.
 有人热衷于聚敛财富、攫取权柄，
 或用白色雕像填满中庭。
 会说话的炉灶、被烟熏得香甜的屋椽、
-活泼的泉水与粗犷的草地，才是我家系所求：
+活泼的泉水与粗犷的草地，才是我诗行所唤：
 一个壮实的奴隶，一个不甚博学的妻子，
-满满安睡的夜晚，与一种宁静的生活。
+满满安睡的夜晚，与一种宁静的生活。 *（注：诗题为拉丁文，Ad Quintilianum 即“致昆体良”。昆体良为古罗马著名修辞学家、教育家。）*
 
-*（注：诗题为拉丁文，Ad Quintilianum 即"致昆体良"。昆体良为古罗马著名修辞学家、教育家。）*
 
 ## De Hortis Julii Martialis / 论尤利乌斯·马提阿利斯的花园
 
@@ -20392,11 +20378,9 @@ You half imagine all to be your own.
 若这宅子已如此珍稀，那么更珍稀的，
 是其中的盛情与福祉！
 进出如此自由，门扇敞开得如此之宽，
-你几乎以为这一切都是你的。
+你几乎以为这一切都是你的。 *（注：诗题为拉丁文，De Hortis Julii Martialis 即“论尤利乌斯·马提阿利斯的花园”，仿马提亚尔咏友人别墅之作。Hesperides 为希腊神话中看守金苹果的仙女及其果园；Janiculum 为罗马雅尼库卢姆山；seven imperial hills 为罗马七丘；Anna Perenna 为罗马神话的时光/年岁女神；Flaminian/Salarian 为罗马出城的古道；Mulvian Bridge 为台伯河上的马尔维乌斯桥。）*
 
-*（注：诗题为拉丁文，De Hortis Julii Martialis 即"论尤利乌斯·马提阿利斯的花园"，仿马提亚尔咏友人别墅之作。Hesperides 为希腊神话中看守金苹果的仙女及其果园；Janiculum 为罗马雅尼库卢姆山；seven imperial hills 为罗马七丘；Anna Perenna 为罗马神话的时光/年岁女神；Flaminian/Salarian 为罗马出城的古道；Mulvian Bridge 为台伯河上的马尔维乌斯桥。）*
-
-## Ad Martialem / 致马提雅尔
+## Ad Martialem / 致马提亚尔
 
 ===Original===
 Go(d) knows, my Martial, if we two could be
@@ -20416,9 +20400,7 @@ And the good suns we see, that flash and pass
 And perish; and the bell that knells them cries:
 "Another gone: O when will ye arise?"
 ===Chinese===
-*（注：拉丁文题名意为"致马提雅尔"。本诗为 Stevenson 模仿古罗马诗人马提雅尔风格的拉丁文游戏诗，此处原文实以英文拟拉丁诗体写出。）*
-
-天知道，我的马提雅尔，若你我二人能
+天知道，我的马提亚尔，若你我二人能
 自由自在地享受我们的时日；
 一同将心意倾注于真实的生活，
 从那虚假的一类里请上一段长假。
@@ -20433,7 +20415,7 @@ And perish; and the bell that knells them cries:
 如今啊，谁也不再为自己而活，悲夫！
 而我们所见的好太阳，一闪而过、
 随即消逝；那报丧的钟声敲响时喊道：
-"又一个去了：你们何时才能奋起？"
+“又一个去了：你们何时才能奋起？” *（注：拉丁文题名意为“致马提亚尔”。本诗为 Stevenson 模仿古罗马诗人马提亚尔风格的拉丁文游戏诗，此处原文实以英文拟拉丁诗体写出。）*
 
 ## In Maximum / 致马克西穆斯
 
@@ -20450,8 +20432,6 @@ And not to choose a mistress à la mode:
 When thus contained and bridled thou shalt be,
 Then, Maximus, then first shalt thou be free.
 ===Chinese===
-*（注：拉丁文题名意为"致马克西穆斯"。诗为致一位"马克西穆斯"的箴言体短章。）*
-
 你想得到自由吗？我看未必；
 但你若想，就请听这一句简单的劝诫：
 当你心满意足——
@@ -20462,7 +20442,7 @@ Then, Maximus, then first shalt thou be free.
 当你学会了安于窄小的居所，
 也不去赶时髦挑选一位情妇：
 当你如此自持、如此受缰勒节制，
-那时，马克西穆斯，你才头一回成为自由人。
+那时，马克西穆斯，你才头一回成为自由人。 *（注：拉丁文题名意为“致马克西穆斯”。诗为致一位“马克西穆斯”的箴言体短章。）*
 
 ## Ad Olum / 致奥卢斯
 
@@ -20481,8 +20461,6 @@ Those only who desire palatial things
 Do bear the fetters and the frowns of Kings;
 Set free thy slave; thou settest free thyself.
 ===Chinese===
-*（注：拉丁文题名意为"致奥卢斯"。本诗化用古罗马情调，主旨为"释放你的奴隶，就是释放你自己"。）*
-
 不要叫我叛逆，虽然
 在我所歌吟之中
 我若不再称你为王、为主
@@ -20495,7 +20473,7 @@ Set free thy slave; thou settest free thyself.
 我们崇高的欲求造就了我们卑微的运数：
 唯有那些贪恋宫阙华美的人
 才须承受国王的镣铐与君王的怒颜；
-释放你的奴隶吧；你释放的，正是你自己。
+释放你的奴隶吧；你释放的，正是你自己。 *（注：拉丁文题名意为“致奥卢斯”。本诗化用古罗马情调，主旨为“释放你的奴隶，就是释放你自己”。）*
 
 ## De Cœnatione Micæ / 论米卡的晚餐
 
@@ -20505,12 +20483,10 @@ But from my window, lo! great Caesar's tomb!
 And the great dead themselves, with jovial breath
 Bid you be merry and remember death.
 ===Chinese===
-*（注：拉丁文题名意为"论米卡的小晚餐"。诗中以小晚餐室对照凯撒之墓，化马提雅尔式警句。）*
-
 环顾四周：你看见一间小小的晚餐厅；
 可从我的窗口望去，瞧！那是伟大的凯撒之陵！
-而那些伟大的亡灵 themselves，以欢快的气息
-劝你尽情作乐，并牢记死亡将至。
+而那些伟大的亡灵本身，以欢快的气息
+劝你尽情作乐，并牢记死亡将至。 *（注：拉丁文题名意为“论米卡的小晚餐”。诗中以小晚餐室对照凯撒之墓，化马提亚尔式警句。）*
 
 ## De Erotio Puella / 论少女埃罗提翁
 
@@ -20531,8 +20507,6 @@ Her whom the greedy and unequal fates
 On the sixth dawning of her natal day,
 My child-love and my playmate—snatcht away.
 ===Chinese===
-*（注：拉丁文题名意为"论少女埃罗提翁"。化马提雅尔悼亡童挽诗，埃罗提翁为虚拟幼女名。）*
-
 这女孩比天鹅的歌声更甜美，
 比草坪上的羔羊，或库林牡蛎更娇嫩。
 她，群芳之冠，
@@ -20547,7 +20521,7 @@ My child-love and my playmate—snatcht away.
 她——焚她遗骸的柴堆上，青烟仍在徘徊逡巡；
 她——那贪婪而不公的命运
 在她降生之日的第六个清晨，
-把我童年的挚爱、我的玩伴——生生夺去。
+把我童年的挚爱、我的玩伴——生生夺去。 *（注：拉丁文题名意为“论少女埃罗提翁”。化马提亚尔悼亡童挽诗，埃罗提翁为虚拟幼女名。）*
 
 ## Ad Piscatorem / 致钓客
 
@@ -20571,8 +20545,6 @@ Flee swiftly, nor presume to set thy lure;
 Respect these fishes, for their friends are great;
 And in the waters empty all thy bait.
 ===Chinese===
-*（注：拉丁文题名意为"致钓客"。化马提雅尔咏罗马皇帝驯鱼之池典故。）*
-
 因为这些鱼全是神圣之物，
 它们认得那位主宰万有的主；
 它们游到池边，去轻嗅那只友善的手——
@@ -20590,11 +20562,11 @@ And in the waters empty all thy bait.
 那么你啊，趁你的清白尚且无瑕，
 速速逃开，休敢妄自垂下钓饵；
 敬畏这些鱼吧，因为它们的朋友位高势大；
-且把这水里的鱼饵，尽数倾倒抛下。
+且把这水里的鱼饵，尽数倾倒抛下。 *（注：拉丁文题名意为“致钓客”。化马提亚尔咏罗马皇帝驯鱼之池典故。）*
 
 ## The Mill-House / 磨坊小屋
 
-*(A Sick-Bed Fancy / 病榻上的遐思)*
+### *(A Sick-Bed Fancy)* / *（病榻上的遐思）*
 
 ===Original===
 An alley ran across the pleasant wood,
@@ -20880,7 +20852,7 @@ Than not to reach the Lord at all.
 那水，便如这碎石小池中流出的。
 
 可于我，情形却大不相同，
-在这里，啭鸣的麻鹜声声啼唤；
+在这里，啭鸣的麻鹬声声啼唤；
 受造之物不让我看见
 那位创造了它们所有人的造物主。
 
@@ -20971,9 +20943,9 @@ That greater men shall reach.
 他们走得太前，已望不见。
 
 不要追随我，我不过低着头，
-描摹那些人的足迹，
-我们是强健的前驱，而他们
-已被重重黑暗所掩埋。
+追寻那些人的足迹——
+我们那些伟岸的前驱，他们
+已被重重黑暗所笼罩。
 
 我不能引领追随者——我，
 一个还在学习的人，无话可教；
@@ -21118,9 +21090,9 @@ The creature kept so well to heel!
 万物都改变了；而我的怅惘
 正在登报求职呢！
 
-"诚聘病中伴侣一名——
-偏好'勒内'式的那种——体面，
-且正统。"愿它求职顺利——
+“诚聘病中伴侣一名——
+偏好‘勒内’式的那种——体面，
+且正统。”愿它求职顺利——
 这家伙从前跟脚跟得多紧！
 
 ## Death / 死神
@@ -21318,20 +21290,20 @@ Or tell us what they are."
 我想，我可以告诉你们
 它所说的那番话的底蕴：——
 
-"正如病人盼着天明，
+“正如病人盼着天明，
 又盼着再度入夜，
 高尚之人的心，
 也是如此渴慕着高尚的事物。
 
-"他们渴慕着，在身周摸索，
+”他们渴慕着，在身周摸索，
 以滚烫的双手摸索，
 寻找可奋斗的目标，
 寻找让希望施展的用武之地。
 
-"而他们，便将是我们的人间英雄，
+“而他们，便将是我们的人间英雄，
 是化在我们身上的天神降世，
 他们或要亲手够着那些目标，
-或要告诉我们那些目标究竟为何物。"
+或要告诉我们那些目标究竟为何物。”
 
 ## I Am Like One That Has Sat Alone / 我就像一个独坐终日的人
 
@@ -21401,7 +21373,7 @@ Her heart is on the deep.
 ===Chinese===
 我在午夜枯坐于此，
 风正刮过街巷，
-雨 siege 着窗户，
+雨围攻着窗户，
 像无数脚步的声响。
 
 我看见街灯摇曳，
@@ -21727,9 +21699,9 @@ Poor fellow, he's blind of a sympathy!
 I'd rather be blind of an eye.
 ===Chinese===
 他来了，肚里装满了统计数据，
-为那些"事实"焦虑而尖刻。
-他满肚子都是那可思之"形式"——
-而那可感之"实质"，他却没有。
+为那些“事实”焦虑而尖刻。
+他满肚子都是那可思之“形式”——
+而那可感之“实质”，他却没有。
 
 你嫉妒这个长着络腮胡的荒谬家伙吗，
 夹鼻眼镜，系着牧师式的领结？
@@ -21794,7 +21766,7 @@ And all the words of Death are grave and sweet.
 死神的面容既严厉又温和，
 死神的一切言辞都庄重而甘美；
 他把退隐之所的门半推开；
-那扇门，不妨称之为"人生的隐庐"；
+那扇门，不妨称之为“人生的隐庐”；
 他赦免罪人，洗净污浊之人，
 并慈祥地迎接疲惫的双足。
 死神的面容既严厉又温和，
@@ -21921,7 +21893,7 @@ Since I am sworn to live my life.
 有些人尽可独坐独饮——
 而我，要在纷争之中擎起一面旗帜。
 
-有些人尽可娶"静思"为妻——
+有些人尽可娶“静思”为妻——
 而我整日都在击剑的第三式与第四式之中；
 既然我已发誓要过我的人生，
 并不求一颗安逸之心。
@@ -22047,7 +22019,7 @@ Shall rally together to dine.
 
 我们将再也不会只有几个便士当午饭，
 将再也不会被麦克莱恩用皮带抽，
-将再也不会把"绅士们"拉下马来，
+将再也不会把“绅士们”拉下马来，
 再也不会做一回学童。
 
 但仍然，为了过往的缘故，
@@ -22278,7 +22250,7 @@ And still I feel the wandering—40
 
 我的遐思在许多片林子里游荡，
 在许多个难以忘怀的五月里游荡，
-而我仍感觉到那种漫游之感——40
+而我仍感觉到那种漫游之感——
 
 ## The Rain Is Over and Done / 雨既过而止
 
@@ -22483,25 +22455,25 @@ But he's **done** with the Ten Commandments.
 越过那白昼与黑夜的平原，
 我终将抵达一片国土，
 在那里我们一切的罪与愁都已远去，
-我们也与"十诫"两清。
+我们也与“十诫”两清。
 
 那片国土的名字，我绝不能说；
 青草茵茵，井水清冽：
 美德在那里易寻而易守，
 罪人尽可随意躺卧、安然酣睡，
-就在"十诫"的身旁。
+就在“十诫”的身旁。
 
 收入与荣誉、荣耀与黄金，
 漫山遍野的灌木丛上都长着；
 若有人偶尔生出一丝悔意，
 他便吃下一朵金雀花的花，
-让"十诫"见鬼去吧。
+让“十诫”见鬼去吧。
 
 他穿着礼拜日的盛装去做礼拜；
 他尽情地吃喝；
 至于他最终住在天堂还是地狱，
 那可不是你我所能断定；
-但他与"十诫"，是**两清**了。
+但他与“十诫”，是**两清**了。
 
 ## Good Old Ale, Mild or Pale / 好啤酒啊，柔和的或淡色的
 
@@ -22707,7 +22679,7 @@ Where these and their creations lie.
 那也就这样吧；愿我
 和我这窝晚生的海盗崽子们
 无人问津地，躺在先贤们的身旁！
-那就这样吧，开吃吧！若不然——41
+那就这样吧，开吃吧！若不然——
 如果用功的少年们不再馋嘴——
 把先辈们的口味忘了个干净——
 把金士顿、勇敢的巴兰坦，
@@ -22735,8 +22707,6 @@ A plaything for a turf; and for that maid
 That ran so lightly footed in her mirth
 Upon thy breast—lie lightly, mother earth!
 ===Chinese===
-*（注：此为化马提雅尔悼亡童埃罗提翁的拉丁诗之英文拟作。）*
-
 父亲、母亲啊，我把小小的埃罗提翁
 托付给你们，她如今不得不下去，
 一个孩子，走入群影之中，去到
@@ -22751,7 +22721,7 @@ Upon thy breast—lie lightly, mother earth!
 在她这副如此脆弱的骸骨之上，愿有一方
 草皮，权当她的一件玩物；至于那位
 曾经奔跑时脚步轻盈、欢欣雀跃的小姑娘，
-在你的胸膛上——轻轻地覆着她吧，大地母亲！
+在你的胸膛上——轻轻地覆着她吧，大地母亲！ *（注：此为化马提亚尔悼亡童埃罗提翁的拉丁诗之英文拟作。）*
 
 ## To Priapus / 致普里阿普斯
 
@@ -22763,14 +22733,12 @@ The schoolboy, and the golden head
 Of the slim filly twelve years old—
 Let these to enter and to steal be bold!
 ===Chinese===
-*（注：普里阿普斯（Priapus），希腊罗马神话中的果园与生育之神。本诗为化马提雅尔风格的小警句。）*
-
 看哪，在你这青绿的围苑之中，
 请不要让丑陋的或苍老的人出现，
 神圣的普里阿普斯啊；而要请那
 一蹦一跳的学童，还有那
 十二岁苗条小牝马般的金发脑袋——
-让这些人大胆地闯进来、大胆地偷盗吧！
+让这些人大胆地闯进来、大胆地偷盗吧！ *（注：普里阿普斯（Priapus），希腊罗马神话中的果园与生育之神。本诗为化马提亚尔风格的小警句。）*
 
 ## Far Over Seas an Island Is / 远隔重洋有一座岛
 
@@ -22809,7 +22777,7 @@ Down the desired creek.42
 起来吧，懒汉灵魂！远远离开此地，
 去寻我们那山中的森林；
 或者驶近那座施了魔法的岛屿，
-顺着那令人神往的小湾而下。42
+顺着那令人神往的小湾而下。
 
 ## On the Gorgeous Hills of Morning / 在那绚丽的晨山之上
 
@@ -22888,7 +22856,7 @@ Life facing, Death pursuing it.
 河川与风，穿梭于扭曲的群山之间，
 他听见，他的听觉慢慢充盈，
 他倾听，他的面容被照亮，
-面对着生，追逐着他的死。
+直面生命，而死亡紧追其后。
 
 一如分蜂时节堆聚的蜂群
 挤满枝头，一如（破晓之前）
@@ -22901,7 +22869,7 @@ Life facing, Death pursuing it.
 听见——而我的听觉慢慢充盈——
 河川与风，穿梭于扭曲的群山之间，
 倾听——而我的面容被照亮——
-面对着生，追逐着他的死。
+直面生命，而死亡紧追其后。
 
 ## I Am a Hunchback, Yellow Faced / 我是个驼背，面黄肌瘦
 
@@ -22973,4 +22941,4 @@ And growing near your time—43
 你承载着岁月所结的果实。
 
 轻轻落脚吧——你正怀有身孕，
-已临近你的产期——43
+已临近你的产期——

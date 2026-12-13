@@ -4,7 +4,7 @@
 Men only, and they merely on business, came to Barney’s Gap﻿—women tabooed the place. Some of them told me they would come to see me, but not Mrs. M’Swat, as she always allowed the children to be as rude to them as they pleased. With the few individuals who chanced to come M’Swat would sit down, light his pipe, and vulgarly and profusely expectorate on the floor, while they yarned and yarned for hours and hours about the price of wool, the probable breeding capacity of the male stock they kept, and of the want of grass﻿—never a word about their country’s politics or the events of the day; even the news of the “Mountain Murders” by Butler had not penetrated here. I wondered if they were acquainted with the names of their Governor and Prime Minister.
 
 ===Chinese===
-来巴尼山口的只有男人，而且纯粹为着生意——女人们把此地视作禁忌。他们当中有几位对我说，往后要来看我，却不去看望麦斯沃特太太，因为孩子们爱对来客多没礼就多没礼，她从来放任不管。偶或碰上来那么几个人，麦斯沃特便坐下来点着烟斗，粗鄙而痛畅地朝地板上一口接一口地吐痰，他们则闲扯了又闲扯，一连好几个钟头，扯的无非羊毛的行情、自家所养公畜大概的配种能力、草料的短缺——关于本国的政治、时下的世事，从来不曾有过半句话；连巴特勒（Butler）犯下的“山地谋杀案”的新闻，也不曾渗透到这个地方。我不免疑惑，他们究竟晓不晓得本国总督和总理的名姓。
+来巴尼山口的只有男人，而且纯粹为着生意——女人们把此地视作禁忌。她们当中有几位对我说，往后要来看我，却不去看望麦斯沃特太太，因为孩子们爱对来客多没礼就多没礼，她从来放任不管。偶或碰上来那么几个人，麦斯沃特便坐下来点着烟斗，粗鄙而痛畅地朝地板上一口接一口地吐痰，他们则闲扯了又闲扯，一连好几个钟头，扯的无非羊毛的行情、自家所养公畜大概的配种能力、草料的短缺——关于本国的政治、时下的世事，从来不曾有过半句话；连巴特勒（Butler）犯下的“山地谋杀案”的新闻，也不曾渗透到这个地方。我不免疑惑，他们究竟晓不晓得本国总督和总理的名姓。
 
 ===Original===
 It was not the poor food and the filthy way of preparing it that worried me, or that Mr. M’Swat used “damn” on an average twice in five minutes when conversing, or that the children forever nagged about my father’s poverty and tormented me in a thousand other ways﻿—it was the dead monotony that was killing me.
@@ -82,7 +82,7 @@ I was alone in the schoolroom next afternoon when Mr. M’Swat sidled in, and a
 Peter was “tall and freckled and sandy, face of a country lout,” and, like Middleton’s rouse-about, “hadn’t any opinions, hadn’t any ideas,” but possessed sufficient instinct and common bushcraft with which, by hard slogging, to amass money. He was developing a moustache, and had a “gu-r-r-r-l;” he wore tight trousers and long spurs; he walked with a sidling swagger that was a cross between shyness and flashness, and took as much pride in his necktie as any man; he had a kind heart, honest principles, and would not hurt a fly; he worked away from morning till night, and contentedly did his duty like a bullock in the sphere in which God had placed him; he never had a bath while I knew him, and was a man according to his lights. He knew there was such a thing as the outside world, as I know there is such a thing as algebra; but it troubled him no more than algebra troubles me.
 
 ===Chinese===
-小彼得“高个子、雀斑脸、一头黄毛，一副乡下粗坯的面相”，又同米德尔顿（Middleton）笔下的牧场杂工一样，“没有什么主张，没有什么见识”，却凭着足够的本能和寻常的丛林本事，靠死命苦熬去积攒钱财。他正蓄起一撇小胡子，有了一个“姑——娘——”；他穿绷紧的裤子，戴长长的马刺；走起路来带着一种侧身摇摆的大摇大摆，是腼腆与浮滑杂交出来的品种，对领巾的得意不输任何男子；他心地厚道，做人的规矩诚实，连一只苍蝇也不肯伤害；他从早到晚做活不停，像一头公牛，在上帝安放他的那个位置上安分守己地尽他的本分；从我认识他起，他不曾洗过一回澡，并且，照他那盏灯看来，他是条汉子。他知道世上有“外面的世界”这么个东西，好比我知道世上有“代数”这么个东西；可它烦扰他的程度，也并不比代数烦扰我的更多。
+小彼得“高个子、雀斑脸、一头黄毛，一副乡下粗坯的面相”，又同米德尔顿（Middleton）笔下的牧场杂工一样，“没有什么主张，没有什么见识”，却凭着足够的本能和寻常的丛林本事，靠死命苦熬去积攒钱财。他正蓄起一撇小胡子，有了一个“姑——娘——”；他穿绷紧的裤子，戴长长的马刺；走起路来带着一种侧身摇摆的架势，是腼腆与浮滑杂交出来的品种，对领巾的得意不输任何男子；他心地厚道，做人的规矩诚实，连一只苍蝇也不肯伤害；他从早到晚做活不停，像一头公牛，在上帝安放他的那个位置上安分守己地尽他的本分；从我认识他起，他不曾洗过一回澡，并且，照他那盏灯看来，他是条汉子。他知道世上有“外面的世界”这么个东西，好比我知道世上有“代数”这么个东西；可它烦扰他的程度，也并不比代数烦扰我的更多。
 
 ===Original===
 This was my estimation of Peter M’Swat, junior. I respected him right enough in his place, as I trust he respected me in mine, but though fate thought fit for the present to place us in the one groove, yet our lives were unmixable commodities as oil and water, which lay apart and would never meet until taken in hand by the omnipotent leveller﻿—death.
@@ -112,7 +112,7 @@ Consternation and disgust held me speechless, and yet I was half inclined to lau
 “Silence, you ignorant old creature! How dare you have the incomparable impertinence to mention my name in conjunction with that of your boor of a son. Though he were a millionaire I would think his touch contamination. You have fallen through for once if you imagine I go out at night to meet anyone﻿—I merely go away to be free for a few minutes from the suffocating atmosphere of your odious home. You must not think that because you have grasped and slaved and got a little money that it makes a gentleman of you; and never you *dare* to again mention my name in regard to matrimony with anyone about here;” and with my head high and shoulders thrown back I marched to my room, where I wept till I was weak and ill.
 
 ===Chinese===
-“住口，你这个无知的老东西！你哪里来的这份天下无双的胆大包天，竟敢把我的名字同你那乡下粗坯的儿子相提并论。就算他是百万富翁，我也当他一碰便是玷污。你若以为我夜里出门是会什么人，你这回可是失算到家了——我不过是走开几分钟，好从你这可憎的家那闷死人的空气里透一口气。你可休想凭着死抠死熬攒下几个钱，就把自己熬成了一位绅士；你也永远不*敢*再把我的名字，同这一带任何人的婚事扯到一处；”说罢，我昂着头，双肩向后一挺，开步走回我的房间，在那里直哭到浑身发软、遍体不适。
+“住口，你这个无知的老东西！你哪里来的这份天下无双的胆大包天，竟敢把我的名字同你那乡下粗坯的儿子相提并论。就算他是百万富翁，我也当他一碰便是玷污。你若以为我夜里出门是会什么人，你这回可是失算到家了——我不过是走开几分钟，好从你这可憎的家那闷死人的空气里透一口气。你可休想凭着死抠死熬攒下几个钱，就把自己熬成了一位绅士；你也永远休*敢*再把我的名字，同这一带任何人的婚事扯到一处；”说罢，我昂着头，双肩向后一挺，开步走回我的房间，在那里直哭到浑身发软、遍体不适。
 
 ===Original===
 This monotonous sordid life was unhinging me, and there was no legitimate way of escape from it. I formed wild plans of running away, to do what I did not care so long as it brought a little action, anything but this torturing maddening monotony; but my love for my little brothers and sisters held me back. I could not do anything that would put me forever beyond the pale of their society.
@@ -186,7 +186,7 @@ I had a pretty good idea where to find Mr. M’Swat, as he had lately purchased
 “That’s all right, me gu-r-r-r-l. I didn’t take no notice to anything ye might spit out in a rage.”
 
 ===Chinese===
-“没滴事儿，俺滴姑——娘——。你盛头上啐出来滴那些话，俺一点儿也没往心里去。”
+“没滴事儿，俺滴姑——娘——。你气头上啐出来滴那些话，俺一点儿也没往心里去。”
 
 ===Original===
 “But I was not in a rage. I meant every word I said, but I want to apologize for the rude way in which I said it, as I had no right to speak so to my elders. And I want to tell you that you need not fear me running away with Peter, even supposing he should honour me with his affections, as I am engaged to another man.”
@@ -228,7 +228,7 @@ He assured me that he would keep the secret, and I knew I could rely on his word
 “And you’ve got a good lump of a squaw,” I thought to myself.
 
 ===Chinese===
-“好一大团壮实的婆娘，你自己不就到手乐一个，”我心里暗想。
+“好一大团壮实的婆娘，你自己不就到手了一个，”我心里暗想。
 
 ===Original===
 Do not mistake me. I do not for an instant fancy myself above the M’Swats. Quite the reverse; they are much superior to me. Mr. M’Swat was upright and clean in his morals, and in his little sphere was as sensible and kind a man as one could wish for. Mrs. M’Swat was faithful to him, contented and good-natured, and bore uncomplainingly, year after year, that most cruelly agonising of human duties﻿—childbirth, and did more for her nation and her Maker than I will ever be noble enough to do.

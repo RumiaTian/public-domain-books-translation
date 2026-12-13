@@ -66,8 +66,6 @@
 
 “也死了。一个前程无量的年轻人。不过他报告过最有趣的几点：普迪人说我们语言时用的那些迂回说法。出于礼貌，他们不但避用第二人称，某种意义上其他人称也一概回避。他们哪一个也没法直呼您的名字，马洛。他只能这么说：‘闻有闻马洛贵名者。闻此人今现于前者。’”
 
----
-
 ===Original===
 “Yes, that is quite a polite way of saying it. But it would seem that with all their circumlocutions they would be inefficient.”
 
@@ -133,8 +131,6 @@
 “可礼貌之民跟凶杀有什么相干？普迪邦迪亚是不知道犯罪的。”
 
 “恕我顾念他们的感受——我们相信，那儿未必不知道。而我要查明的就是这个：多年来，飞行员们带回了一批又一批普迪人的故事，而今还活着能讲这些故事的年轻飞行员，只剩寥寥几个。我要查明的是，为什么没有一个老飞行员还活着讲这些故事。”
-
----
 
 ===Original===
 It wasn’t much of a trip for a tripper, six weeks. And Marlow was well received. His host also assumed the name of Marlow out of politeness. It would have been impossible to render his own name in human speech, and it would have been impossible for him to conceive of using any name except that of his guest, with its modifiers. Yet there was no confusion. Marlow was Marlow, and his host was the One-Million-Times-Lesser-Marlow.
@@ -213,8 +209,6 @@ The One-Million-Times-Lesser-Marlow (hereafter to be called OMTLM for convenienc
 “咱们就说，它是委婉说法的委婉说法。”
 
 “我想，还是三重婉转的。那其他罪行呢？”
-
----
 
 ===Original===
 Here OMTLM rattled his glottis in a nervous manner, and Marlow hurriedly transferred his deferential ball to the other hand, having nearly forgotten it.
@@ -344,8 +338,6 @@ And how that girl could improvise!
 
 而那姑娘多会即兴发挥啊！
 
----
-
 ===Original===
 Marlow and Mitzi were now buddies. They made a large evening of it. They tied one on; formula of a formula, but they tied one on. They went on a thrice-removed bender. At the Betelgeuse Bar and Grill, they partook of the cousin of the cousin of the alcohol itself in the form of the nono-rhumbezoid, made of nine kinds of rum. At the B-flat Starlight Club, they listened to the newest and most exciting music on all Pudibundia. At Alligator John’s, one checks his inhibitions at the door. Here one also checks his deferential ball. Of course the formulae are built into the walls and at each exchange it is always assumed that they are said.
 
@@ -411,8 +403,6 @@ But still he did not forget the job he was on, and in the midst of his pleasure 
 “礼貌过了某条线就不再是美德了，米茨。”
 
 “我知道。能改的话，我早改了。”
-
----
 
 ===Original===
 So the period of the visit was at an end, and Marlow was at his last conference with OMTLM, following which he would leave Pudibundia, perhaps forever.
@@ -569,8 +559,6 @@ OMTLM took off his purple goggles. His were clear, intelligent eyes and there wa
 “您试了就错了。我们的第二眼，当场毙命。”
 
 “那就看看是它快还是枪快！”
-
----
 
 ===Original===
 But OMTLM had not lied.

@@ -138,7 +138,6 @@ Before doing anything else he drove to the prison, for the time Cara Carozza had
 ===Chinese===
 在做任何别的事情之前，他先驱车去了监狱，因为卡拉·卡罗扎要求的期限现在已经届满，而她可能吐露的话，多半会给他这桩行动的成功盖上最后的印章。
 
----
 ===Original===
 Early that morning, when it was time for the warder of the women’s prison to make his first round, the door of Cara’s cell was opened. The dancer was still asleep. She was shaken by the shoulder and, awaking quickly, found the warder bending over her, yet it was not the warder, it was Spoerri. Surely she was dreaming? But no, she was still in prison. How came Spoerri to her bedside? She put her hand to her eyes to shut out the vision, and yet she knew in her heart it was reality. Spoerri was standing there. He said to her:
 
@@ -151,7 +150,7 @@ Early that morning, when it was time for the warder of the women’s prison to m
 ===Chinese===
 那天清早，到了女子监狱看守查第一遍牢的时候，卡拉的牢门开了。舞女还在酣睡。有人摇她的肩膀，她很快醒了过来，发现看守正俯身对着自己——然而那不是看守，是施佩里。莫非她是在做梦？不，她分明还在牢里。施佩里怎么会到她的床边来？她抬手遮住眼睛，想把幻影挡在外面，可她心里明白，这是现实。施佩里就站在那里。他对她说：
 
-“你总该如何道，我同那看守是串通一气的吧？”她点了点头。“那么你也该如何道，昨天检察官来见你时发生的事，他已经讲给我听了？”
+“你总该知道，我同那看守是串通一气的吧？”她点了点头。“那么你也该知道，昨天检察官来见你时发生的事，他已经讲给我听了？”
 
 “他都对你们说了些什么？”姑娘屏着气问。
 
@@ -311,11 +310,10 @@ She shouted aloud, then she grew fearful lest her cries might endanger the belov
 ===Chinese===
 施佩里匆匆走了，那只小瓶留在卡拉手里。瓶子已被她滚烫的手攥得温热。
 
-“他不相信我，”她浑身发抖地自言自语。“博士再也不会相信我了。奇怪——可是，还能有什么更大的证明，能献出来证明我始终忠于他呢？哦，生命！卑贱的、不可理喻的、烦扰人心的生命！我这可怕的一生！来吧！”她冲着瓶子呼唤道；“我们要让他看看，我没什么可怕。我们要向你证明，你……人中之王……你这迷人的凶手！你这堂皇的毁灭者！我的恐怖，我的至乐！……” 
+“他不相信我，”她浑身发抖地自言自语。“博士再也不会相信我了。奇怪——可是，还能有什么更大的证明，能献出来证明我始终忠于他呢？哦，生命！卑贱的、不可理喻的、烦扰人心的生命！我这可怕的一生！来吧！”她冲着瓶子呼唤道；“我们要让他看看，他不必怕我。我们要向你证明，你……人中之王……你这迷人的凶手！你这堂皇的毁灭者！我的恐怖，我的至乐！……” 
 
 她放声喊了出来，随即又害怕起来，生怕喊声危及那个她挚爱的性命，便一把从瓶口拔出塞子。她笔直地站在牢房中央，喝了下去；片刻之后，瓶子被扔出窗外——窗外，倾泻而入的阳光宣告着崭新一天的早晨。
 
----
 ===Original===
 Wenk faced the curator of the women’s prison.
 

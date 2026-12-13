@@ -126,7 +126,7 @@ When he alighted, his foot caught in a projecting root, and he sprawled gently f
 
 打了几枪之后，他似乎猛然拿定了主意，转身朝着我的方向一跃——令我惊愕的是，他竟从疏落的树木之间凌空飞掠过去，那一跃是我平生从未见过的。那一跳准有足足五十英尺远，尽管在弧线的顶点，他离地也不过十英尺或十二英尺。
 
-他落地时，脚绊在一根凸出的树根上，身子朝前扑倒。我说“轻轻地”，是因为他并没有像我料想的那样重重摔下。唯一能相比的，是慢动作电影，尽管我从没看过哪一种，是水平动作照常速放映、唯独垂直动作放慢的。
+他落地时，脚绊在一根凸出的树根上，身子轻轻地朝前扑倒。我说“轻轻地”，是因为他并没有像我料想的那样重重摔下。唯一能相比的，是慢动作电影，尽管我从没看过哪一种，是水平动作照常速放映、唯独垂直动作放慢的。
 
 ===Original===
 Due to my surprise, I suppose my brain did not function with its normal quickness, for I gazed at the prone figure for several seconds before I saw the blood that oozed out from under the tight green cap. Regaining my power of action, I dragged him out of sight back of the big tree. For a few moments I busied myself in an attempt to staunch the flow of blood. The wound was not a deep one. My companion was more dazed than hurt. But what of the pursuers?
@@ -326,7 +326,7 @@ Her duties alternated between military or police scouting and factory work. For 
 ===Chinese===
 威尔玛告诉我，她是怀俄明帮的成员，这个帮在哈特头领治下，把整条怀俄明谷都算作自家地界。她父母双亡，又未婚，所以算不上“有家室的成员”（family member）。她住在一小片帐篷群里，叫 17 号营，营地头领是位女子，同她一起的还有七个姑娘。
 
-她的差事在军警斥候和工厂活计之间轮换。到明天为止的这两个星期，她一直担任“空巡”。这并不像我起初想象的那样是飞天，而是在怀俄明地界的边远地段了望汉船，大部分时间都栖在树梢上扫视天空。倘若看见一艘，她就该朝侧面几英里外打出一发“降落闪光弹”（drop flare），它要在竖直向地面飘落时才点燃，这样飞艇便猜不出它发射的方位点，也就不会招来她近旁一场裂解射线的轰扫。空巡的其他成员见了她的信号便升火箭，直到最后，由一名带超波电话的斥候——它不像古老的无线电，靠的是以太中的超波振动——把警报同时传到怀俄明帮总部和方圆数百英里的其他社群，更不用说空中那几艘美国火箭船了：它们会立即躲避隐藏，或钻林间空地，或平贴在绿野上，靠颜色多半逃过眼睛。美国人最得意的推进法子叫“火箭推进”（rocketing）。以我对这问题的 20 世纪理解，这“火箭”是一股极其强大的气体喷流，由激发化学作用在原子层面产生。今日的科学家视之为幼稚简单的反应，可恰恰凭着这一点，它最经济、最高效。
+她的差事在军警斥候和工厂活计之间轮换。到明天为止的这两个星期，她一直担任“空巡”。这并不像我起初想象的那样是飞天，而是在怀俄明地界的边远地段瞭望汉船，大部分时间都栖在树梢上扫视天空。倘若看见一艘，她就该朝侧面几英里外打出一发“降落闪光弹”（drop flare），它要在竖直向地面飘落时才点燃，这样飞艇便猜不出它发射的方位点，也就不会招来她近旁一场裂解射线的轰扫。空巡的其他成员见了她的信号便升火箭，直到最后，由一名带超波电话的斥候——它不像古老的无线电，靠的是以太中的超波振动——把警报同时传到怀俄明帮总部和方圆数百英里的其他社群，更不用说空中那几艘美国火箭船了：它们会立即躲避隐藏，或钻林间空地，或平贴在绿野上，靠颜色多半逃过眼睛。美国人最得意的推进法子叫“火箭推进”（rocketing）。以我对这问题的 20 世纪理解，这“火箭”是一股极其强大的气体喷流，由激发化学作用在原子层面产生。今日的科学家视之为幼稚简单的反应，可恰恰凭着这一点，它最经济、最高效。
 
 ===Original===
 But tomorrow, she explained, she would go back to work in the cloth plant, where she would take charge of one of the synthetic processes by which those wonderful substitutes for woven fabrics of wool, cotton and silk are produced. At the end of another two weeks, she would be back on military duty again, perhaps at the same work, or maybe as a “contact guard,” on duty where the territory of the Wyomings merged with that of the Delawares, or the “Susquannas” (Susquehannas) or one of the half dozen other “gangs” in that section of the country which I knew as Pennsylvania and New York States.
@@ -366,9 +366,9 @@ After a little search, we found one of the men I had killed, who had floated dow
 ===Chinese===
 幸亏他们没能偷袭得手，在开枪之前，她同他们周旋了约莫两个钟头——恰好那时我到了现场。
 
-“可咱们不能待在这儿说话，”威尔玛收了话头，“我得把你带回去，再说这回袭击我也必须立刻上报。我看咱们最好溜到山那面去。谁在哪个哨位上，谁就有电话，我可以直接报告。不过你得有条腰带。光我这条，对付咱俩的合重帮不了多大忙，负重跳跃也没多少便宜可占——差不多同走路一样糟。”
+“可咱们不能待在这儿说话，”威尔玛收了话头，“我得把你带回去，再说这回袭击我也必须立刻上报。我看咱们最好溜到山那面去。谁在那个哨位上，谁就有电话，我可以直接报告。不过你得有条腰带。光我这条，对付咱俩的合重帮不了多大忙，负重跳跃也没多少便宜可占——差不多同走路一样糟。”
 
-找了一小阵，我们找到了我击毙的一人，他飘落到相当远的林子里，腰带也没大坏。从我手里往下摘的时候，它险些脱手射上天去。还是威尔玛抓住了它，虽然它把她自己腰带的升力也加大了，逼得她用膝盖勾住一根树枝才按得住自己，她总算保住了它。我爬上树去，加上我的分量，我们便轻轻悠悠地飘了下来。
+找了一小阵，我们找到了我击毙的一人，他飘落到相当远的林子里，腰带也没大坏。从他身上往下摘的时候，它险些脱手射上天去。还是威尔玛抓住了它，虽然它把她自己腰带的升力也加大了，逼得她用膝盖勾住一根树枝才按得住自己，她总算保住了它。我爬上树去，加上我的分量，我们便轻轻悠悠地飘了下来。
 
 ## III Life in the 25th Century / III 25世纪的生活
 
@@ -688,7 +688,7 @@ It couldn’t have been long, however, for the rays had not ploughed more than t
 
 我们知道，就在这短短片刻，多少同伴必定已在我们眼前被扫成绝对的虚无。这一切把我们吓瘫了，身心俱不能动，也不知僵了多久。
 
-不过想来不会太久，因为等我重新控制住自己、用力摇晃威尔玛使她清醒过来时，那些射线在谷中犁出的二十英尺宽的沟还不满三十条左右。
+不过想来不会太久，因为等我重新控制住自己、用力摇晃威尔玛使她清醒过来时，那些射线在谷中犁出的二十英尺宽的沟至多也不过三十来条。
 
 ===Original===
 “How far will this rocket-gun shoot, Wilma?” I demanded, drawing my pistol.
@@ -862,7 +862,7 @@ Wilma and I had received our battle equipment from the Gear boss. It consisted o
 “No,” he said. “There was no time to gather anything. All this stuff we cleared from the Susquannas a few hours ago. I was with the Boss on the way down, and he had me jump on ahead and arrange it. But you two had better be moving. He’s beckoning you now.”
 
 ===Chinese===
-“这回看样子要动真格的了，”威尔玛眼睛亮晶晶地对我说。（这里我不妨提一件怪事。“买卖”（business）这个词从 20 世纪的美国词汇里幸存了下来，却已全无“工业”或“贸易”的意思——那些事纯属社群活动，只叫作“做工”和“领物”（clearing）。买卖单指打仗，如此而已。）
+“这回看样子有买卖可做了，”威尔玛眼睛亮晶晶地对我说。（这里我不妨提一件怪事。“买卖”（business）这个词从 20 世纪的美国词汇里幸存了下来，却已全无“工业”或“贸易”的意思——那些事纯属社群活动，只叫作“做工”和“领物”（clearing）。买卖单指打仗，如此而已。）
 
 “这些装备都是从山谷里带来的？”我问装备头领。
 
@@ -912,7 +912,7 @@ These ultrophones were quite different from the one used by Wilma’s companion 
 The Boss’ set was triple powered, so that his orders would cut in on any local conversations, which were indulged in, however, with great restraint, and only for the purpose of maintaining contacts.
 
 ===Chinese===
-这种超波电话，同我救威尔玛脱匪帮毒手那天、她同哨伙伴用的那部大不相同。那部完全装在一个小小的随身匣子里。而我们如今装备的这种，是一对耳盘，各自是独立成套的接收器。它们嵌进我们布盔上耳部的小袋里，几乎隔绝了一切杂音。胸盘同样是独立成套的发信器，捆在颈下几英寸的胸口，靠声带经肌体组织的振动来激发。这种装置的总有效距离约十八英里。接收异常清晰，全无 20 世纪收音机那种显著的天电干扰，音量则同说话人的距离恰成反比之调整、随远近而增减。
+这种超波电话，同我救威尔玛脱匪帮毒手那天、她同哨伙伴用的那部大不相同。那部完全装在一个小小的随身匣子里。而我们如今装备的这种，是一对耳盘，各自是独立成套的接收器。它们嵌进我们布盔上耳部的小袋里，几乎隔绝了一切杂音。胸盘同样是独立成套的发信器，捆在颈下几英寸的胸口，靠声带经肌体组织的振动来激发。这种装置的总有效距离约十八英里。接收异常清晰，全无 20 世纪收音机那种显著的天电干扰，音量则同说话人的距离成正比。
 
 头领的那部是三倍功率，他的命令随时能插进任何局部交谈——不过众人彼此交谈本来就极有节制，只为保持联络。
 
@@ -1074,7 +1074,7 @@ Peeping through a small fissure between two plates, I saw the vast hulk of the s
 It was so easy that it seemed too good to be true. The Hans who had emerged from the ship walked round the wreckage lazily, talking in guttural tones, keenly interested in the wreck, but quite unsuspicious.
 
 ===Chinese===
-“那就把他们留给我们俩，”我说，因为我心里已草成了一计。“山坡上的，对付上面的船。放弃环形靶。分开来，各自瞄准那些斥力射线演练。山头上的，全都瞄住南面几艘的斥力机。听令再打，不许抢先。
+“那就把他们留给我们俩，”我说，因为我心里已草成了一计。“山坡上的，对付上面的船。放弃环形靶。分开来，各自瞄准那些斥力射线。山头上的，全都瞄住南面几艘的斥力机。听令再打，不许抢先。
 
 “威尔玛，爬到你左边去，从那儿能对准那艘船的门直线一跃。这伙人正成群围着残骸转。等他们转到远侧，我下令，你一跳就穿进那扇门。我跟着。也许不会被发现。我们把里面的守卫制服，但别开枪。咱们或许能躲过这船的人和上面的船两边的眼睛。他们望不见这堆残骸的背后。”
 
@@ -1366,7 +1366,7 @@ In later years, I felt that there was a certain softening of moral fiber among t
 All this, however, is wandering afar from my story, which concerns our early battles against the Hans, and not our more modern problems of self-control.
 
 ===Chinese===
-不过，对这一切我有一点异端之见。我的同仁们一想到这个念头便惊恐万分，恰如 20 世纪的许多正人君子，听到任何异端的说法——说第一部宪法（First Constitution）最初拟定的政府框架，用到 20 世纪已不如用到 19 世纪早期那般合宜——时所感到的那样。
+不过，对这一切我有一点异端之见。我的同仁们一想到这个念头便惊恐万分，恰如 20 世纪的许多正人君子，听到任何异端的说法——说第一宪法（First Constitution）最初拟定的政府框架，用到 20 世纪已不如用到 19 世纪早期那般合宜——时所感到的那样。
 
 汉人连同他们的一切事业终被荡尽之后，我觉得民间的道德骨气有了某种程度的松软，美国人发展出了一种新的奢侈经济。我看到了贪婪、自私重新苏醒的迹象。永恒的循环似乎又在运转。我担心，私财正在缓缓地、却确定地重现，僵硬的规矩正在滋生；接下去便是腐败、堕落；到头来，某场天崩地裂的大事变会终结这个时代，开启一个新的。
 
@@ -1398,7 +1398,7 @@ It was a few weeks later that Big Boss Hart sent for me.
 
 “托尼，”他说，“有两件事我要同你谈谈。其中一件，我想不出几天就要成为公开的事了。咱们再想靠射击斥力射线来击落汉船，是不行了，除非用大得多的火箭弹。他们学乖了。他们正把厚厚的装甲装上船壳，装在斥力机下方的部位。今天早晨，巴-弗洛近旁，一队伊利帮（Eries）的人对一艘开了火，没有得手。爆炸震得它直晃，却穿不透。从他们的报告里我们大致得知，汉人的实验室造出了一种抗拉强度和弹性都极高的新合金，可它对斥力射线却又像筛子一般全放过去。我们的报告说，伊利帮的火箭弹都无害地弹开了。裂解光束一转向他们，那一队人几乎全军覆没。
 
-“这样一来，要不了多久，所有的帮都有硬仗打了。各位大头领刚开完全国超波电话会议，决定美国必须在全国规模上组织起来。第一步是按战区（Zone）建立分区组织。我被任命为中大西洋战区的超级头领（Superboss）。
+“这样一来，要不了多久，所有的帮都要做真买卖了。各位大头领刚开完全国超波电话会议，决定美国必须在全国规模上组织起来。第一步是按战区（Zone）建立分区组织。我被任命为中大西洋战区的超级头领（Superboss）。
 
 ===Original===
 “We’re in for it now. The Hans are sure to launch reprisal expeditions. If we’re to save the race we must keep them away from our camps and plants. I’m thinking of developing a permanent field force, along the lines of the regular armies of the 20th century you told me about. Its business will be twofold: to carry the warfare as much as possible to the Hans, and to serve as a decoy, to beep their attention from our plants. I’m going to need your help in this.
@@ -1892,7 +1892,7 @@ We were almost over the destructive range of the disintegrator-ray wall, a hollo
 
 从后舷窗望出去，我看得见一圈朦胧发光的环，四面八方的大气都泛起淡淡的虹彩。
 
-我们几乎已在裂解射线墙的毁灭射程之上——那是一根中空的湮灭之柱，从环绕全城的发电机实环里直射上天。这是汉人的主防御系统，除定期试机外从未启用过。他们未必疑心有美国火箭船进了圆柱；多半只是防着有船飞临城市上空，出于谨慎才开发了电机。
+我们几乎已在裂解射线墙的毁灭射程之上——那是一根中空的湮灭之柱，从环绕全城的发电机实环里直射上天。这是汉人的主防御系统，除定期试机外从未启用过。他们未必疑心有美国火箭船进了圆柱；多半只是防着有船飞临城市上空，出于谨慎才开了发电机。
 
 ===Original===
 But even at our present great height, we were in great danger. It was a question how much we might have been harmed by the rays themselves, for their effective range was not much more than seven or eight miles. The greater danger lay in the terrific downward rush of air within the cylinder to replace that which was being burned into nothingness by the continual play of the disintegrators. The air fell into the cylinder with the force of a gale. It would be rushing toward the wall from the outside with terrific force also, but, naturally, the effect was intensified on the interior.
@@ -1972,7 +1972,7 @@ I looked around the grim circle of the sub-bosses, and realized the fate of Amer
 
 大头领已把全帮的突袭兵力动员起来，正要亲自统队出征，去把劣血帮斩尽杀绝。
 
-我环视着副头领们那一圈铁青的脸，明白此刻美国的命运正攥在他们手里。他们的情绪，要求立即倾尽全力报复这一袭击。可依我看，战略上的急需，明明白白要求即刻、彻底地剿灭辛辛帮。天知道，也许只差几个钟头，这帮堕落的人就要把美国超波秘密的线索卖给别人，卖给汉人了。
+我环视着副头领们那一圈铁青的脸，明白此刻美国的命运正攥在他们手里。他们的情绪，要求立即倾尽全力报复这一袭击。可依我看，战略上的急需，明明白白要求即刻、彻底地剿灭辛辛帮。天知道，也许只差几个钟头，这帮堕落的人就要把美国超波秘密的线索卖给汉人了。
 
 ===Original===
 “How large a force have we?” I asked Hart.
@@ -2058,7 +2058,7 @@ I received reports from the bosses of the ultrophone unit, and those of food, tr
 My ideas for the campaign, of course, were somewhat tinged with my 20th century experience, and I found myself faced with the task of working out a staff organization that was a composite of the best and most easily applied principles of business and military efficiency, as I knew them from the viewpoint of immediate practicality.
 
 ===Chinese===
-我当场设了一个新职——“管制头领”——委内德·加林（Ned Garlin）充任，把他原先工厂头领（Plants Boss）的担子交给他的副手。我需要一个人，把这场战役各条职能战线的记录归拢起来，替我把这些记录随时刻保持到最新。
+我当场设了一个新职——“管制头领”——委内德·加林（Ned Garlin）充任，把他原先工厂头领（Plants Boss）的担子交给他的副手。我需要一个人，把这场战役各条职能战线的记录归拢起来，替我把这些记录随时保持到最新。
 
 我听取了超波电话单位以及粮秣、运输、作战装备、化学、电子活动与电波情报、超波镜、空巡和交界哨各位头领的报告。
 
@@ -2130,7 +2130,7 @@ We reascended into the swooper as the expedition approached the territory of the
 ===Chinese===
 起初这些“尾巴”垂在下面，可等各艇摆开队形、转向东面的劣血帮地界、越飞越快时，尾巴便在艇后拉直了。每艘艇下，观察员顺着加重的垂线低低荡着，用超波镜、超波电话和直视眼仔细扫视乡野，上面俯冲艇里的情报员则俯在仪表板和视屏前。
 
-我把事务暂交管制头领内德·加林掌管，威尔玛和我从艇上放下一根坠线，滑到下面了望哨那一层——也就是说，约一千英尺的高处。像这样凭对因纳特隆腰带的绝对信任，安然在空中疾飘，那种乐趣对我说来从无厌倦。
+我把事务暂交管制头领内德·加林掌管，威尔玛和我从艇上放下一根坠线，滑到距下面瞭望哨约一半的位置——也就是说，滑下去约一千英尺。像这样凭对因纳特隆腰带的绝对信任，安然在空中疾飘，那种乐趣对我说来从无厌倦。
 
 船队临近劣血帮地界时，我们升回俯冲艇，指挥轰击的准备。我的计划里有一环：要装作照原计划发动那场攻击。
 
@@ -2158,7 +2158,7 @@ The point was this. While the Hans had no such devices as our ultroscopes, with 
 ===Chinese===
 等候难熬，但事情按计划过了关。我们的分舰队飘过航线，高度足以让艇后那串人员和补给箱离得开地面。
 
-可在泽西海滩外横渡第二条船路时，我们躲人耳目就没这么顺了。一艘汉船贴着极低的高度疾驰而来。我们的电子定位定向仪上捕到了它，超波镜也盯住了它，可它来得又快又低，我想最好还是按兵不动——就停在 我们第二次落地的地方，静伏——而不是起飞抢到它前头横穿。
+可在泽西海滩外横渡第二条船路时，我们躲人耳目就没这么顺了。一艘汉船贴着极低的高度疾驰而来。我们的电子定位定向仪上捕到了它，超波镜也盯住了它，可它来得又快又低，我想最好还是按兵不动——就停在我们第二次落地的地方，静伏——而不是起飞抢到它前头横穿。
 
 道理在这里。汉人没有我们超波镜那样的东西（我们靠它能在黑暗中看见，当然有一定限度）；他们的电子仪器也几乎探不着我们的行踪，因为我们的装备里，一切非天然的电子活动都被小心剔除了，只有电波接收器例外（这玩意不容易被察觉）。可汉人确有一些极灵敏的声响装置，天气平静时，对发自空中的声响效率极高。但“地面轰响”大大搅乱了它们，使它们定不准从地面浮上来的具体声响。
 

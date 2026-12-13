@@ -250,7 +250,7 @@ A tiny touch of white brings the red meander to life, and deepens the thunderous
 Navajo women are growing old when Americans are just getting really strong. I am not going to turn into a fat old squaw. My dear, my dear, will you be gay when you are old? Your silver is beautiful. Is anything in the world worth the risk of separating your forge and my loom?
 
 ===Chinese===
-纳瓦霍女人正当美国人才真正强壮起来的年纪，就见老了。我可不打算变成个肥肥胖老的婆娘。亲爱的，亲爱的，你老了还会快活吗？你打的银子是美的。这世上可有什么，值得冒把你的铁匠炉同我的织机拆散的险？
+纳瓦霍女人正当美国人才真正强壮起来的年纪，就见老了。我可不打算变成个又肥又老的婆娘。亲爱的，亲爱的，你老了还会快活吗？你打的银子是美的。这世上可有什么，值得冒把你的铁匠炉同我的织机拆散的险？
 
 ===Original===
 The blue shuttle goes under six warp strands, the black, coming under two, meets it. A close weave looks like a true diagonal.

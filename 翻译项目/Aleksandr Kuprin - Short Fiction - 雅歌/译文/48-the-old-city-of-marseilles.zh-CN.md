@@ -1,12 +1,4 @@
 ## The Old City of Marseilles / 马赛老城
-===Original===
-
-
-
-===Chinese===
-
-​
-
 ### I / 一
 ===Original===
 

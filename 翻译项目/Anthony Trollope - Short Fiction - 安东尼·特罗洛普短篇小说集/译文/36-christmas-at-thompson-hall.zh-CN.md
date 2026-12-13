@@ -1,11 +1,4 @@
 ## Christmas at Thompson Hall / 汤普森府的圣诞节
-===Original===
-
-
-
-===Chinese===
-
-​
 
 ## I Mrs. Brown’s Success / 一 布朗太太的成功
 ===Original===

@@ -116,7 +116,7 @@ Facino’s mind, however, was still entirely absorbed by the main issue.
 “Gabriello, my lord,” said Venegono promptly, “is as much a victim, and has been taken as fully by surprise, as you and every Ghibelline in Milan. It is all the work of della Torre. To what end he strives only himself and Satan know. Perhaps he will lead Gian Maria to destruction in the end. It may be his way of resuming the old struggle for supremacy between Visconti and Torriani. Anyhow, his is the guiding brain.”
 
 ===Chinese===
-韦内戈诺嘴角一扯，露出一个扭曲的苦笑。“到底米兰城里还有的是忠贞不二的气派吉伯林派，肯收留我容身。伯爵大人，我自然处处小心提防，可我从不临阵脱逃。普斯泰尔拉家的人从不逃避险境——正因如此，那头恶犬公爵才杀害了我们这么多族人。”
+韦内戈诺嘴角一扯，露出一个扭曲的苦笑。“到底米兰城里还有的是忠贞不二的吉伯林派，肯收留我容身。伯爵大人，我自然处处小心提防，可我从不临阵脱逃。普斯泰尔拉家的人从不逃避险境——正因如此，那头恶犬公爵才杀害了我们这么多族人。”
 
 法奇诺骇然，沉着浓眉凝视着他。这时他的夫人开了口，苍白的脸上浮起一抹淡淡的辛辣嘲讽。
 
@@ -152,13 +152,13 @@ And then Venegono was speaking.
 “I come to you, Facino, in the name of all the Ghibellines of Milan, who look to you as to their natural leader, who trust you and have no hope save in you. Before this Guelphic outrage they cringe in terror of the doom that creeps upon them. Already Milan is a city of blood and horror. You are our party’s only hope, Milan’s only hope in this dreadful hour.”
 
 ===Chinese===
-“当年与吉安·加莱阿佐并肩作战的那批雇佣兵统帅里，我是硕果仅存的一个；当年助他打下这片大好河山的功臣里，如今只剩我一个——而他那不成器的儿子，却日日在玷污这份基业。那厮背信弃义、反复无常，把其余人一个个逼走，叫他们各自割据一方自立门户！唯独我留了下来，忠心耿耿地效命扶持他那摇摇欲坠的宝座，为了护卫他甚至不惜与昔日袍泽兵戎相见，为他吃苦受累，也受尽他的窝囊气——全是为了他那位与我交厚的伟大父亲，全是为了他父亲临终前托付给我的重任。如今，我总算领到应得的报酬了。我奉命前来，要把好不容易夺回的亚历山德里亚重新送回这帮虚伪的维斯孔蒂毒手之中；而就在我奔走效命之际，我的位置却被全意大利头号归尔甫派篡夺，他们更设下重重机关，断了我回去的路。”说到此处，他的嗓音几近哽咽。
+“当年与吉安·加莱阿佐并肩作战的那批雇佣兵统帅里，我是硕果仅存的一个；当年助他打下这片大好河山的功臣里，如今只剩我一个——而他那不成器的儿子，却日日在玷污这份基业。那厮背信弃义、反复无常，把其余人一个个逼走，叫他们各自割据一方自立门户！唯独我留了下来，忠心耿耿地效命扶持他那摇摇欲坠的宝座，为了护卫他甚至不惜与昔日袍泽兵戎相见，为他吃苦受累，也受尽他的窝囊气——全是为了他那位与我交厚的伟大父亲，全是为了他父亲临终前托付给我的重任。如今，我总算领到应得的报酬了。我奉命前来，要把好不容易夺回的亚历山德里亚重新送回这帮虚伪的维斯孔蒂毒手之中；而就在我奔走效命之际，我的位置却被全意大利头号圭尔夫派篡夺，他们更设下重重机关，断了我回去的路。”说到此处，他的嗓音几近哽咽。
 
 伯爵夫人发出一声长长的叹息。“不必再多说了，”她低喃道，“你终于肯睁开眼，自己亲眼看个明白了。”
 
 紧接着，韦内戈诺再度开口。
 
-“法奇诺，我是代表米兰全体吉伯林派来求您的。大伙儿都奉您为天经地义的领袖，全心信赖您，除您之外再无半分指望。面对归尔甫派这等暴行，众人无不战战兢兢，眼睁睁看着灭顶之灾步步逼近。米兰已然成了一座血流成河的人间地狱。在这生死存亡的紧要关头，您是我党唯一的希望，也是米兰唯一的希望。”
+“法奇诺，我是代表米兰全体吉伯林派来求您的。大伙儿都奉您为天经地义的领袖，全心信赖您，除您之外再无半分指望。面对圭尔夫派这等暴行，众人无不战战兢兢，眼睁睁看着灭顶之灾步步逼近。米兰已然成了一座血流成河的人间地狱。在这生死存亡的紧要关头，您是我党唯一的希望，也是米兰唯一的希望。”
 
 ===Original===
 Facino buried the knife-blade deep in the table with sudden violence, and left it quivering there. He raised at last his eyes. They were blood-injected, and the whole expression of his face had changed. The good-nature of which it habitually wore the stamp had been entirely effaced.

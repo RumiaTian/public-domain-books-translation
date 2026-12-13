@@ -1,11 +1,4 @@
 ## Why Frau Frohmann Raised Her Prices / 弗罗曼太太为什么涨价
-===Original===
-
-
-
-===Chinese===
-
-​
 
 ## I The Brunnenthal Peacock / 
 ===Original===
@@ -39,7 +32,10 @@ But the Peacock is more than a house. It is almost a village; and yet every shed
 ===Chinese===
 
 它的宗旨，是在夏日数月里为一类顾客供休憩与安逸——这些人在世上颇过得去，能暂离城里的营生与宅邸度个短假，在此期间既想赏玩如画的风景、吃可口的饭食、享适度的舒适，也想要几分交际。这类去处如今已司空见惯，没住过、至少没见过的人，几乎没有。欧洲各国无处不有，美洲也极寻常。我们自己的苏格兰（Scotland）就遍地都是。可孔雀旅店初开在布鲁恩塔尔时，还不这样普及。
+
 关于太太的丈夫，左近没有多少记载。寡妇守寡至今至少二十年了；她的儿女——她有一子一女——对父亲也没有活鲜的记忆。这座宅子和宅中一切、毗邻的田庄、林中伐木之权、附近的采石场，全是太太无可争议的产业；她有豪富之名。儿子虽已年近三十，店里事务又极勤勉，却没有真正的权柄。他只算是母亲的「外场右手」；妹妹小他约莫五岁，算是「内场右手」。可他们只是手。运筹布鲁恩塔尔孔雀旅店的脑、智、心、意，全出弗罗曼太太一身。直到今天，无论是儿子彼得还是女儿阿玛莉亚——闺中小名玛尔欣，布鲁恩塔尔上下则称「小姐」——的话头，她都几乎听不得。凡属采买新物类的建议，她一概受不了；虽然宅中各处的日常修缮，她出手颇大方。
+
+可孔雀旅店不只是一栋宅子。它简直是一座村落；然而此地及近旁的每一间棚舍、农屋或谷仓，都归在太太这爿产业名下。居中的主楼是一栋寻常的三层大屋——通往下面一层须踏上半打石阶——覆着红瓦，山墙两端密密匝匝开着数不清的窗。
 
 ===Original===
 
@@ -70,7 +66,10 @@ Whether the buildings are in themselves picturesque I will not pretend to say. I
 ===Chinese===
 
 这座宴会厅，或称 Speise-Saal（餐堂），占去二楼一大半；可这里还有客厅，或照牌子上叫的阅览室——门楣上漆着 Lese-Saal（阅堂）二字，用途不容置疑。只是阅堂无甚可观；客人不赴筵时，光阴大半消磨在户外或卧室里。另有早饭、夜宵两场宴会，不必细表；——只消说一句：夜宵是缩了水的正餐，热肉道数有限，布丁只有一道。
+
 这一层有一两间卧室，楼上还有一窝；但主要客房设在别的屋里：对面一栋更长、却不及正楼高；大路边下去一点、磨坊近旁另有一栋；溪流上头、浴室所在又有一栋——浴室这桩新事物，弗罗曼太太当初应下来，内心着实痛过一番。还有巨大的谷仓和许多马厩；因为太太开着邮政车行，一班公共马车昼夜各过三趟，在孔雀换马；——至少在我所讲的那些年头如此，那已是不久之前。还有铁匠炉，有大木工棚——不但修车修轮，宅中家具也很有些出在那里。还有磨坊，前文说过，磨谷的；有给成了家的人住的三四座小屋；还有一座漂亮的小礼拜堂，太太自建，她心爱的神父每月来做一次弥撒——因为堂区礼拜堂走山道虽不过三里，坐车绕行却足有五里。我想，太太怕是有许多年走不到那里了；她是位身量富态的夫人。
+
+这些屋舍本身是否如画，我不敢妄言。除了那座小礼拜堂，其余怕是哪一处也不曾往这上面着过意。可机缘巧合将它们簇在一起，造化又将它们环抱其间，教人走遍天下也难寻更标致的一方所在。
 
 ===Original===
 
@@ -81,13 +80,15 @@ The Frau herself is what used to be called a personable woman. To say that she i
 
 屋后一座小山拔地而起——山脚到山顶披满松林——只留出一片草场的空子，那草场靠灌溉，四季常青。屋前屋左，地势起伏；而门前正对着一条上侧谷的路，谷里下来一条无名溪，在屋下不远处汇入伊维尔河；那条小河从山间流向旅店，穿流于山与屋之间的草场。就在这条小溪上行约莫四百米、被重重山弯遮住路人的地方，游人们便撞见了那挂瀑布——因斯布鲁克人常拿它作由头出游的那挂瀑布，而那些出游，实为寻弗罗曼太太的正餐。孔雀旅店下游、磨坊所在，山谷收束得紧，幽暗的松林两翼陡起；就在这里、或略往下一点，是那道阴森森、鬼气森森的岩石隘口，人称「地狱门」（Höllenthor）；这名字我就不翻译了。那是一条窄峡，阴天极暗，入夜黑得如漆。山谷里迷信的人们，至今以远年的敬畏看待此地；在如今的游人眼里，它只是如画、只是壮丽。屋上游谷势展开，却攀升得急；现代工程在此盘山绕嘴，绕着山嘴与山嘴层层而上，登临的旅人几乎辨不清自己走向何方。在这几重盘曲中的一两处俯瞰孔雀旅店——连同它各处的附郭、暗红的屋顶、映日生辉的百窗——景色那样迷人，游人心下几乎要疑心：这一切必是照着效果特意安放的。
 
+太太本人，是旧时所谓体面的女人。说她俊俏，传达不出恰当的意思。请读者设想一位五十上下的女人，身量极高，块头极大。说她胖却有失公道；她虽极大，却仍匀停。
+
 ===Original===
 
 When she is dressed in her full Tyrolese costume﻿—which is always the case at a certain hour on Sunday, and on other stated and by no means unfrequent days as to which I was never quite able to learn the exact rule﻿—when she is so dressed her arms are bare down from her shoulders, and such arms I never saw on any human being. Her back is very broad and her bust expansive. But her head stands erect upon it as the head of some old Juno, and in all her motions﻿—though I doubt whether she could climb by the mountain path to her parish church﻿—she displays a certain stately alertness which forbids one to call her fat. Her smile﻿—when she really means to smile and to show thereby her goodwill and to be gracious﻿—is as sweet as Hebe’s. Then it is that you see that in her prime she must in truth have been a lovely woman. There is at these moments a kindness in her eyes and a playfulness about her mouth which is apt to make you think that you can do what you like with the Frau. Who has not at times been charmed by the frolic playfulness of the tiger? Not that Frau Frohmann has aught of the tiger in her nature but its power. But the power is all there, and not unfrequently the signs of power. If she be thwarted, contradicted, counselled by unauthorised counsellors﻿—above all if she be censured﻿—then the signs of power are shown. Then the Frau does not smile. At such times she is wont to speak her mind very plainly, and to make those who hear her understand that, within the precincts and purlieus of the Brunnenthal Peacock, she is an irresponsible despot. There have been guests there rash enough to find some trifling faults with the comforts provided for them﻿—whose beds perhaps have been too hard, or their towels too limited, or perhaps their hours not agreeably arranged for them. Few, however, have ever done so twice, and they who have so sinned﻿—and have then been told that the next diligence would take them quickly to Innsbruck if they were discontented﻿—have rarely stuck to their complaints and gone. The comforts of the house, and the prices charged, and the general charms of the place have generally prevailed﻿—so that the complainants, sometimes with spoken apologies, have in most cases sought permission to remain. In late years the Frau’s certainty of victory has created a feeling that nothing is to be said against the arrangements of the Peacock.
 
 ===Chinese===
 
-太太本人，是旧时所谓体面的女人。说她俊俏，传达不出恰当的意思。请读者设想一位五十上下的女人，身量极高，块头极大。说她胖却有失公道；她虽极大，却仍匀停。
+每当她穿起全套蒂罗尔盛装——礼拜天一到某个钟点总是如此，另有些规定的、决不算稀罕的日子亦然，只是其中确切规矩我总没摸透——每当这样盛装起来，她的双臂自肩头以下全露在外头，那样一双臂膀，我在旁人身上从没见过。她的脊背极宽，胸怀极阔。可她的头昂然立在其上，一如古时的天后朱诺；一举一动之间——虽说走山道去堂区教堂我疑心她未必爬得上去——都透出一股庄严的利落，叫人断不敢说她胖。她的笑——当她存心一笑、借此示好示惠之时——甜美一如青春女神赫柏。恰在这些时刻你才看得见，她盛年时必定真是个美人。这当儿她眼里有一份慈爱、嘴角有一抹俏皮，极易叫人误以为拿这位太太怎样都好。老虎嬉戏起来的俏皮，谁不曾有时为之倾倒？倒不是弗罗曼太太天性里有什么虎气——除了它的威力。可那份威力实实在在全在那里，威力的征兆也时常露出来。她若是受了阻拦、顶撞，或是未经许可的闲人跑来进言——最怕的是受人指责——威力的征兆便立刻显露。那时节太太就不笑了。这种时候，她向来直抒胸臆、毫不含糊，教听见的人都明白：在布鲁恩塔尔孔雀旅店的四至之内，她是不受牵制的专制君主。从前也曾有鲁莽的住客，对店里备下的安适挑些鸡毛蒜皮的毛病——嫌床太硬、嫌手巾太窄、嫌作息钟点不称心。只是敢挑第二回的寥寥无几；犯了这罪的人——随后听她告知，若不满意，下一班公共马车便可火速送他们回因斯布鲁克——也极少当真抱定怨气走掉。屋舍的安适、公道的价码，加上此地的百般迷人之处，往往到底占了上风——结果那些抱怨的人，有时还口头道了歉，十之八九倒来讨情求准留下。这些年来太太必胜的把握，已经造出一种风气：对孔雀旅店的种种安排，一字也说不得。
 
 ===Original===
 
@@ -326,10 +327,18 @@ Fritz, as he said this, seemed to be almost contented with this view of the case
 ===Chinese===
 
 「与其照你祖父那时候的价钱过日子，还不如拿弓箭、拿老式的燧发枪去打仗呢。」年轻律师说着，把烟斗在桌上磕了磕烟灰，往椅背上一仰，满心相信自己说的是金玉良言。
+
 「到头来会怎么样呢，弗里茨？」玛尔欣问这话时，声音里带着真焦急。她不是个不会把两件事联起来想的人。母亲完全可能被骄傲撑着，把买卖赔本做上一阵，赔掉几个钱，最后才算看清自己走的路不对，好在还没伤筋动骨。她的家底太厚实，小亏损断不至于败家。可她在吃败仗的这段日子里，嫁妆那件事，是断断叫她松不开手的。这另一个问题不妥妥帖帖了结，玛尔欣自己的小事情永远落不了定。败落的买卖里出不来嫁妆。倘若买卖再这样败上一两年，玛尔欣那时可怎么办？所以她着急，也就不奇怪了。
+
 「你母亲是个非常精明的女人。」情人说。
+
 「我看她在这件事上蠢得很。」玛尔欣说，她那一刻的孝敬心实在不旺。
+
 「她精明，而且在这世上混得非常之好。这店比她嫁你父亲那会儿值钱一倍。可恰恰是这份成功叫她固执。她以为她看得清路。她自以为能逼人照老价钱给她做工、同她打交道。要她明白这不成了，兴许得两年。等她赔掉三四千弗罗林，她就想通了。」
+
+弗里茨说这话时，对这种前景竟仿佛颇为安然——好似全不关他的痛痒。可在「小姐」这边，这事情实在太切身，她不能容它就此搁下。她原已打定主意要向母亲直说；可对着情人，似乎也非先说几句不可。「那一切对你岂不很不妙么，弗里茨？」
+
+「她托我的公事，照常办就是了。」
 
 ===Original===
 

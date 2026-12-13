@@ -158,8 +158,9 @@ Affably I smile, professionally I rub the hands. “Well, I don’t know that I 
  Sobs on the night; for Cloudesley Shove is dead.…
 
 ===Chinese===
-> 这些卷心菜的回忆顽固如悔恨，
-> 却也预言着日后的盛筵：那时克劳兹利·肖夫太太
+> 这些如悔恨般顽固的回忆，
+> 既是卷心菜的回忆，也预言着
+> 日后的盛筵：那时克劳兹利·肖夫太太
 > 仍将追怀被哀悼的克劳兹利。
 > 依然，
 > 在月光下的雪松间，菲洛墨拉

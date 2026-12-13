@@ -240,7 +240,7 @@ Laurie was silent. He did not quite know what to say; and he almost feared the n
 
 「那是属神的启示，」劳里说，自觉站得稳稳的。
 
-「恕我直言，」那一位说，「我一点也没有说那不是属神的启示——那是另一个问题——可是你之接收「它是属神的启示」这一陈述，凭的是人的话。这不属实么？」
+「恕我直言，」那一位说，「我一点也没有说那不是属神的启示——那是另一个问题——可是你之接受『它是属神的启示』这一陈述，凭的是人的话。这不属实么？」
 
 劳里沉默了。他不太知道该说什么；他几乎有些害怕接下来的一句话。可他惊讶地发现，对方并没有趁势追逼这一点。
 
@@ -268,7 +268,7 @@ Laurie was aware of a rising half-excited interest far beyond the power of the w
 
 他又顿了一顿。
 
-劳里觉察到一种半带兴奋的兴趣正在自己心头升起，那力量远非他所听到的那些话语本身所能及。然而这些话语的风度也是惊人的。那并非他所预想的假 mysticism 假神秘。话语里有几分虔敬，有一种对奥秘的承认，这似乎很难与他原先心目中、这等人的那种独断作风调和起来。
+劳里觉察到一种半带兴奋的兴趣正在自己心头升起，那力量远非他所听到的那些话语本身所能及。然而这些话语的风度也是惊人的。那并非他所预想的那种假神秘。话语里有几分虔敬，有一种对奥秘的承认，这似乎很难与他原先心目中、这等人的那种独断作风调和起来。
 
 ===Original===
 “Now begin again,” continued the quiet, virile voice. “You believe, as a Christian, in the immortality of the soul, in the survival of personality after death. Thank God for that! All do not, in these days. Then I need not labor at that.
@@ -404,7 +404,7 @@ Mr. Vincent rose to his feet.
 
 那年轻的牧师一惊，仿佛从恍惚中醒过来。接着他猛地站起身。
 
-「我——我该走了，劳拉夫人，」他说，「我竟不知已经这样晚了。我——我还有一个坚振礼的查经班。」
+「我——我该走了，劳拉夫人，」他说，「我竟不知已经这样晚了。我——我还有一个坚振礼（confirmation）的学道班。」
 
 转眼之间他便走了。
 
@@ -470,8 +470,6 @@ Then he began to consider what had brought him here; it seemed that he saw himse
 
 然后他开始思量是什么把他带到了这里；他仿佛看见了自己，穿着深色衣裳穿过公园，拐进那条大街，又穿过去。他开始思量艾米；而在这浓烈的、活的寂静之中，他觉着自己竟是十日以来头一回、没有悲伤地意识到了她。他开始思量。
 
----
-
 ===Original===
 Something brought him back in an instant to the room and his perception of it, but he had not an idea what this was, whether a movement or a sound. But on considering it afterwards he remembered that it was as that sound is that wakes a man at the very instant of his falling asleep, a sharp momentary tick, as of a clock. Yet he had not been in the least sleepy.
 
@@ -497,8 +495,6 @@ He thought he understood now what this signified, and that he was experiencing i
 「……可能的话，心也静下来。」
 
 他想他如今懂得这话的意思了，而且他正在经历它。那些在他眼前掠过的景象，他已不再以任何自主的动作品味它、思忖它。倒不如说，是它们从他面前走过，而他只是看着它们，不解地看着。他的知觉飞快地向外奔去，仿佛穿过一圈又一圈同心圆，可他也说不准自己奔的到底是向外还是向内。伦敦的喧腾，连同它那一群飞掠的目中景象，沉到了他身后；他不再有任何心思上跋涉的感觉，便发觉自己正感知着自己的家——是在记忆里、想象里，还是当真如此，他全不知道。可他确实感知到了他的母亲，在那间熟悉的灯火通明的屋子里，低头做着针线；还有玛吉——玛吉正用她那双大眼睛望着他，眼里是一种古怪的、近乎惊恐的神情。接着，这些也消逝了；于是他置身于某一片温暖的寂静里，其中充盈着唯一的一种临在——他所渴望的那一种；他便在那里停了下来。
-
----
 
 ===Original===
 He was not in the least aware of how long this lasted. But he found himself at a certain moment in time, looking steadily at the white paper on the table, from which the hand had gone, again conscious of the sudden passing of some clear sound that left no echo—as sharp as the crack of a whip. Oh! the paper—that was the important point! He bent a little closer, and was aware of a sharp disappointment as he saw it was stainless of writing. Then he was astonished that the hand and pencil had gone from it, and looked up quickly.

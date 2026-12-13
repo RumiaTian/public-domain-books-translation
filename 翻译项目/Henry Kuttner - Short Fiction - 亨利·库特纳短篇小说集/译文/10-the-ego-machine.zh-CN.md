@@ -28,8 +28,6 @@ Martin took his feet off the desk and sat up slowly.
 
 马丁把脚从桌上放下来，慢慢坐直了身子。
 
----
-
 ===Original===
 “It’s quite all right,” the robot said hastily. “You’ve been chosen for an ecological experiment, that’s all. But it won’t hurt. Robots are perfectly normal life forms where I come from, so you needn’t—”
 
@@ -51,8 +49,6 @@ Martin breathed hard, which seemed to confirm the robot’s assumption.
 马丁粗重地喘着气，这似乎证实了机器人的猜想。
 
 “正是，”它说，“生态失衡正逼近一个可能毁灭该生命形态的峰值，除非……嗯。要么您就要被猛犸象踩扁、被锁进铁面具、被黑劳士（helots）暗杀，要么——我这说的是梵文吗？”他摇了摇那颗亮闪闪的头。“也许我该在五十年前就下车的，可我想——抱歉。再见。”眼见马丁怒目而视，他又慌忙补了一句。
-
----
 
 ===Original===
 Then the robot lifted a finger to each corner of his naturally rigid mouth, and moved his fingers horizontally in opposite directions, as though sketching an apologetic smile.
@@ -80,8 +76,6 @@ Then the robot lifted a finger to each corner of his naturally rigid mouth, and 
 
 “还没呢，永远也不会，”马丁的回答言简意赅。电话响了。他一把抓起听筒。
 
----
-
 ===Original===
 “Hello, Nick,” said Erika Ashby’s calm voice. “Something wrong?”
 
@@ -99,8 +93,6 @@ Instantly the fires of rage went out of Martin’s eyes, to be replaced by a ten
 “喂，”埃丽卡又问了一遍，“出什么事了？”
 
 “是的，”马丁说着，深深吸了口气，“圣西尔能逼我娶一个叫阿纳斯塔西娅·扎哈里娜-科什金娜的人吗？”
-
----
 
 ===Original===
 “What a wonderful memory you have,” the robot put in mournfully. “Mine used to be, before I started temporalizing. But even radioactive neurons won’t stand—”
@@ -132,8 +124,6 @@ Instantly the fires of rage went out of Martin’s eyes, to be replaced by a ten
 
 “只要他背后有迪迪撑腰，就不会，”马丁阴郁地说。顶峰制片厂（Summit Studios）宁肯拍一部宣扬无神论的片子，也决不肯得罪他们的头号卖座明星迪迪·弗莱明（DeeDee Fleming）。就连把顶峰制片厂里里外外、彻头彻尾全攥在自己手里的托利弗·瓦特（Tolliver Watt），也因圣西尔死活不肯让美丽的迪迪签一份长期合同而夜夜难眠。
 
----
-
 ===Original===
 “Nevertheless, Watt’s no fool,” Erika said. “I still think we could get him to give you a contract release if we could make him realize what a rotten investment you are. There isn’t much time, though.”
 
@@ -148,19 +138,18 @@ Martin moaned. “Then I’m doomed,” he said. “They’ll pick up my option 
 “See Watt?” Nick hazarded unhappily. “But Erika—”
 
 ===Chinese===
+
 “不过，瓦特不是傻瓜，”埃丽卡说，“我仍旧认为，只要能让他明白你这笔投资有多烂，我们就能让他给你解约。只是时间不多了。”
 
 “为什么？”
 
-“我跟过你——哦，当然了，你还不知道。他明天早上动身去巴黎。”
+“我跟你说过——哦，当然了，你还不知道。他明天早上动身去巴黎。”
 
 马丁呻吟起来。“那我没救了，”他说，“下个星期他们就会自动行使我的优先续约权，我就再也吸不上一口自由的空气了。埃丽卡，想想办法！”
 
 “我正要去办，”埃丽卡说，“我要见你，正是为这个。啊，”她突然补了一句，“现在我明白圣西尔为什么扣下了我的口信。他害怕。尼克，你知道我们必须做什么吗？”
 
 “去见瓦特？”尼克闷闷不乐地猜道，“可是埃丽卡——”
-
----
 
 ===Original===
 “See Watt *alone*,” Erika amplified.
@@ -187,8 +176,6 @@ Martin moaned. “Then I’m doomed,” he said. “They’ll pick up my option 
 “哦，尼克！我一个人可干不了全部。人家会以为你害怕圣西尔呢。”
 
 “我*就是*害怕圣西尔，”马丁说。
-
----
 
 ===Original===
 “Nonsense. What could he actually do to you?”
@@ -224,8 +211,6 @@ Martin moaned. “Then I’m doomed,” he said. “They’ll pick up my option 
 
 “你说海明威？”机器人问道，“现在是金赛-海明威时代吗？那我一定没弄错。你就是尼古拉斯·马丁，下一个受试者。马丁，马丁？让我想想——哦，对了，迪斯累里型（Disraeli type），就是它。”他摩挲着额头，发出一阵摩擦声。“哦，我可怜的神经元阈值！现在我想起来了。”
 
----
-
 ===Original===
 “Nick, can you hear me?” Erika’s voice inquired. “I’m coming over there right away. Brace yourself. We’re going to beard St. Cyr in his den and convince Watt you’ll never make a good screenwriter. Now—”
 
@@ -251,8 +236,6 @@ Martin moaned. “Then I’m doomed,” he said. “They’ll pick up my option 
 “那就这么定了。我这就来。还有别的吗？”
 
 “有！”马丁喊着，深深吸了口气，“有别的！我发疯一样地爱你！”
-
----
 
 ===Original===
 But the words never got past his glottis. Opening and closing his mouth noiselessly, the cowardly playwright finally clenched his teeth and tried again. A faint, hopeless squeak vibrated the telephone’s disk. Martin let his shoulders slump hopelessly. It was clear he could never propose to anybody, not even a harmless telephone.
@@ -283,8 +266,6 @@ Self-stunned by this recapitulation, Martin put his arms on the desk, his head i
 马丁跌回椅子里，用呆滞而绝望的眼睛盯着他的客人。“金刚（King Kong）也不是假货，”他评论道，“别拿圣西尔教你说的那套话来哄我。我知道他是想搞垮我的神经。他说不定真能办到。瞧瞧他对我那出戏都干了些什么。干吗要弗雷德·沃林（Fred Waring）？弗雷德·沃林待在他该待的地方，我不反对。在那儿他挺好。可不能进《安杰丽娜·诺埃尔》。不能让他当一艘渔船上的葡萄牙船长，全乐队充任船员，再加上丹·戴利（Dan Dailey）对着套着美人鱼尾巴的迪迪·弗莱明唱《那不勒斯》（‘Napoli’）——”
 
 被自己这番复述惊得目瞪口呆，马丁把胳膊支上桌子，双手抱头，随即惊恐地发现自己竟在咯咯傻笑。电话响了。马丁没有从半躺的姿势里起身，摸索着去够那台机器。
-
----
 
 ===Original===
 “Who?” he asked shakily. “*Who?* St. Cyr—”
@@ -320,8 +301,6 @@ Martin’s downfall lay partly in the fine print and partly in the fact that Eri
 
 马丁的垮台，一半埋在小字条款里，一半埋在这样一个事实里：当时埃丽卡·阿什比正因一场重流感住院。法律术语的迷宫深处埋着一个条款：一旦制片厂行使优先续约权，马丁就要卖身顶峰五年。下个星期，除非正义得到伸张，他们必定会那么干。
 
----
-
 ===Original===
 “I think I need a drink,” Martin said unsteadily. “Or several.” He glanced toward the robot. “I wonder if you’d mind getting me that bottle of Scotch from the bar over there.”
 
@@ -355,8 +334,6 @@ The robot placed the tip of a finger above each eye and slid the fingers upward,
 “来吧，来一剂猛的，”马丁怂恿道，“还是说，在这种处境下，你不愿意跟我共进饮食？”
 
 “我怎么能呢？”机器人问，“我是个机器人。”他的嗓音听上去有几分怅然。“喝了会怎样？”它问道，“那是润滑机制，还是补充燃料的机制？”
-
----
 
 ===Original===
 Martin glanced at his brimming glass.
@@ -392,8 +369,6 @@ Martin choked. “Have you ever drunk fermented mammoth’s milk?” he inquired
 
 “存在过，”马丁说着又喝了一口，“我是说，现在也存在。你管那个叫什么——猛犸象？”他指了指台灯。
 
----
-
 ===Original===
 The robot’s jaw dropped.
 
@@ -410,6 +385,7 @@ The robot’s jaw dropped.
 “*F(t)*—” he said, and swayed slightly. Then his fingers came up and sketched a smile that seemed, somehow, to express delighted surprise.
 
 ===Chinese===
+
 机器人的下巴掉了下来。
 
 “那个？”他目瞪口呆地问，“哎呀——那么说，我在这个时代注意到的那些电线杆、发电机和照明设备，全都靠电力驱动！”
@@ -420,11 +396,9 @@ The robot’s jaw dropped.
 
 “别装傻了，”马丁说，“你戏演过了。我一会儿就得动身。你到底想不想来一剂？”
 
-“好吧，”机器人说，“我也显得太不合群了。这*应该*管用。”说着，他把手指插进了灯座。一道短促的、噼啪作响的闪光。机器人抽回了手指。
+“好吧，”机器人说，“我也不想显得太不合群。这*应该*管用。”说着，他把手指插进了灯座。一道短促的、噼啪作响的闪光。机器人抽回了手指。
 
 “*F(t)*——”他说，身子微微摇晃。接着他的手指抬起来，描画出一个微笑，那笑容不知怎么竟透着惊喜交加。
-
----
 
 ===Original===
 “*Fff(t)!*” he said, and went on rather thickly, “*F(t)* integral between plus and minus infinity … *a-sub-n* to *e*. …”
@@ -452,8 +426,6 @@ The robot appeared to be smacking his lips, with faint clicking sounds.
 
 “我根本就没活过，”机器人喃喃道，“按你们能理解的说法来讲。啊——多谢这剂电。”
 
----
-
 ===Original===
 Martin stared at the robot with the wildest dawning of surmise.
 
@@ -479,8 +451,6 @@ Moving quite slowly, like a man under water, Martin lifted his glass and drank w
 “*F(t)*——”他说，停了停，打了个哆嗦，又喝了一口。这下成了。“我醉了，”他说，带着一种惊魂未定的宽慰，“准是这么回事。我刚才差一点就要相信——”
 
 “哦，一开始谁都不相信我是个机器人，”机器人说，“您注意到我出现在电影制片厂了，在那儿我不会惹人起疑。我会出现在伊凡·瓦西里耶维奇（Ivan Vasilovich）的炼金术实验室里，他会一口断定我是个自动人偶（automaton）。当然，我*确实是*。我名单上还有一个维吾尔人（Uighur）——我会出现在他的萨满巫师小屋里，他会认定我是个魔鬼。这是个生态逻辑学（ecologicologic）问题。”
-
----
 
 ===Original===
 “Then you’re a devil?” Martin inquired, seizing on the only plausible solution.
@@ -512,8 +482,6 @@ So saying, he unslung a sack from his metallic shoulder and began to rummage out
 
 说着，他从金属肩膀上解下一只背袋，开始往外掏一卷又一卷貌似红丝带的东西，泛着一种古怪的金属光泽。大约掏出四分之一英里之后，一只水晶橄榄球头盔从丝带末端冒了出来。头盔两侧各镶着一颗闪烁红绿光芒的宝石。
 
----
-
 ===Original===
 “Just over the temporal lobes, you see,” the robot explained, indicating the jewels. “Now you just set it on your head, like this—”
 
@@ -539,8 +507,6 @@ So saying, he unslung a sack from his metallic shoulder and began to rummage out
 “嗯，这个嘛，”机器人带着一丝躲闪的口气说，“我本不打算提的，可既然您问了——它还会植入您性格类型的主矩阵。不过，既然那本来就是您这性格的原型，它只会让您把遗传和后天获得的潜在能力发挥到极致。它会让您以最能保障自身生存的方式对环境作出反应。”
 
 “我这儿它可发挥不了，”马丁斩钉截铁地说，“因为你休想把那东西扣到我脑袋上。”
-
----
 
 ===Original===
 The robot sketched a puzzled frown. “Oh,” he said after a pause. “I haven’t explained yet, have I? It’s very simple. Would you be willing to take part in a valuable sociocultural experiment for the benefit of all mankind?”
@@ -576,8 +542,6 @@ Martin laughed hollowly. “Natch,” he said.
 
 “沿着卡尔德库兹时间标度，跟得上，”马丁说。
 
----
-
 ===Original===
 “I was always lucid,” the robot remarked a little vainly, nourishing a swirl of red ribbon.
 
@@ -604,8 +568,6 @@ Martin laughed hollowly. “Natch,” he said.
 
 “我的头*就是*八号半，”马丁郑重其事地抗议。
 
----
-
 ===Original===
 “Can’t be,” the robot said cunningly. “If it were, the helmet would fit, and it doesn’t. Too big.”
 
@@ -618,6 +580,7 @@ Martin laughed hollowly. “Natch,” he said.
 “I erred,” the robot acknowledged, with such a gleam in his eye that Martin, suddenly conscious of his rashness, jerked the helmet from his head and dropped it on the desk. ENIAC quietly picked it up and put it back into his sack, stuffing the red ribbon in after it with rapid motions. Martin watched, baffled, until ENIAC had finished, gathered together the mouth of the sack, swung it on his shoulder again, and turned toward the door.
 
 ===Chinese===
+
 “不可能，”机器人狡黠地说，“要是八号半，头盔就该合头，可它不合。太大了。”
 
 “它就是合，”马丁说。
@@ -626,9 +589,7 @@ Martin laughed hollowly. “Natch,” he said.
 
 “见鬼！”被激怒的马丁喊道，谨慎早就在威士忌和恼火之间丢了个精光。“就是合！瞧着！”他不管不顾地一把抢过头盔，结结实实扣在自己头上。“合适得很！”
 
-“是我失误差了，”机器人承认道，眼中闪过一丝那样的光芒，令马丁猛然意识到自己的鲁莽，一把从头上扯下头盔，撂在桌上。ENIAC不声不响地把它拾起来，放回背袋，又手脚麻利地把红丝带塞了进去。马丁莫名其妙地看着，直到ENIAC收拾停当，拢起袋口，把背袋重新甩上肩头，转身朝门口走去。
-
----
+“是我失误了，”机器人承认道，眼中闪过一丝那样的光芒，令马丁猛然意识到自己的鲁莽，一把从头上扯下头盔，撂在桌上。ENIAC不声不响地把它拾起来，放回背袋，又手脚麻利地把红丝带塞了进去。马丁莫名其妙地看着，直到ENIAC收拾停当，拢起袋口，把背袋重新甩上肩头，转身朝门口走去。
 
 ===Original===
 “Goodbye,” the robot said. “And thank you.”
@@ -650,6 +611,7 @@ Martin made a faint squealing sound, like a stuck but gagged pig.
 *Something was happening inside his head.*
 
 ===Chinese===
+
 “再见，”机器人说，“也谢谢您。”
 
 “谢什么？”马丁质问。
@@ -664,6 +626,6 @@ Martin made a faint squealing sound, like a stuck but gagged pig.
 
 ENIAC把两根食指从嘴角向外移动，描画出一个彬彬有礼的微笑。然后他跨出门去，随手带上了门。
 
-马丁发出一声微弱的尖叫，像一头被卡住却又塞住了嘴的猪。
+马丁发出一声微弱的尖叫，像一头挨了刀却又被塞住嘴的猪。
 
 *他的脑袋里，有什么正在发生。*

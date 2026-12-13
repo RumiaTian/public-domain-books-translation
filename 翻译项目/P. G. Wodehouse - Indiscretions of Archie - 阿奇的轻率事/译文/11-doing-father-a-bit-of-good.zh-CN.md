@@ -86,7 +86,7 @@ Archie was embarrassed. He could, of course, have pointed out that he had merely
 「您出价四十五块买了这把椅子。」
 「我？」
 「您点头了，」威利指控道。「假如，」他接着严密推论，「您不想出价，那您为什么点头？」
-阿奇窘住了。他本来当然可以指出：他方才点头，仅仅是附议「对方长着一张狗脸男孩乔-乔般的脸」这一论断；可是不知怎么，他似乎觉得较真的人恐怕会认为这个借口欠些分寸。他踌躇片刻，然后递过去一张十块的钞票——威利感情的价格。
+阿奇窘住了。他本来当然可以指出：他方才点头，仅仅是附议「对方长着一张狗脸男孩乔-乔般的脸」这一论断；可是不知怎么，他似乎觉得较真的人恐怕会认为这个借口欠些分寸。他踌躇片刻，然后递过去一张十块的钞票——威利感情的价格。威利像头老虎似的，从猎物尸身旁悄然退了下去。
 
 ===Original===
 “I say, old thing,” said Archie to Reggie, “this is a bit thick, you know. No purse will stand this drain.”
@@ -187,7 +187,7 @@ Archie, sitting dazedly, was aware that Reggie van Tuyl had finished his beauty 
 “I married your sister. My name’s Moffam.”
 
 ===Chinese===
-「你好啊。」年轻人说。「说到我姐姐，」他对雷吉说，「你该不会恰好见过她丈夫吧？你总该如何道，她嫁了个可怕的蠢货吧？」
+「你好啊。」年轻人说。「说到我姐姐，」他对雷吉说，「你该不会恰好见过她丈夫吧？你总该知道，她嫁了个可怕的蠢货吧？」
 「正是在下。」阿奇说。
 「怎么讲？」
 「我娶了你姐姐。我姓莫法姆。」

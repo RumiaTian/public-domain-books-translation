@@ -55,9 +55,7 @@ He took out of his pocket a little slip of paper which had been given him only t
 
 > Giuoca il sette e il sedici,
 
-> Uniti al cinquantotto.
-
-（意语大意：同时，你若想博中彩票一大注，就押七和十六，再连上五十八。）
+> Uniti al cinquantotto.<br>（意语大意：同时，你若想博中彩票一大注，就押七和十六，再连上五十八。）
 
 ===Original===
 He read through the verse several times until he had got it by heart; then folded up the paper and put it away again. Seven, sixteen and fifty-eight—there certainly was something very attractive about those numbers.
@@ -74,9 +72,7 @@ He read through the verse several times until he had got it by heart; then folde
 ===Chinese===
 > Giuoca il sette e il sedici
 
-> Uniti al cinquantotto.
-
-（意语：就押七和十六，连上五十八。）
+> Uniti al cinquantotto.<br>（意语：就押七和十六，连上五十八。）
 
 ===Original===
 He had a very good mind to do as the oracle commanded. It was a charm, a spell to bind fate: one couldn’t fail to win with those three numbers. He thought of what he would do when he had won. He had just decided on the make of car he would buy—one of the new 14–40 horsepower Lancias would be more elegant, he thought, than a Fiat and less expensive (for he retained his good sense and his habits of economy even in the midst of overflowing wealth) than an Isotta Fraschini or a Nazzaro—when he found himself at the foot of the steps leading up to the palace door. He leaned his bicycle against the wall and, sighing profoundly, rang the bell. This time the butler only gave him two francs instead of three. Such is life, he thought, as he coasted down through the forest of silver olive trees towards the valley.

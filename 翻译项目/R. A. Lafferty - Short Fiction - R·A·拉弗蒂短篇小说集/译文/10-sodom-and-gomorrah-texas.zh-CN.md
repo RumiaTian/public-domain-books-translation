@@ -106,8 +106,6 @@ The official had given a snap judgement, and it led to disaster. It was not his 
 ===Chinese===
 那位官员随口下了个判断，灾难由此而生。这不怪他。章程本就不清楚。满纸的条条框框里，没有一个字说到：要长到多大，才算作人。
 
----
-
 ===Original===
 Manuel took Mula and went to work. His sector was the Santa Magdalena, a scrap of bald-headed and desolate mountains, steep but not high, and so torrid in the afternoons that it was said that the old lava sometimes began to writhe and flow again from the sun’s heat alone.
 
@@ -171,8 +169,6 @@ Manuel prayed out loud as they climbed the purgatorial scarp above Lost Souls Cr
 他把正在荆棘丛里吃草的穆拉唤来，喂了盐，重新给她上驮。随后他们出发去普查其余的，心里却怕着。差事该办完，这道理明明白白；可这差事里的凶险，上头的人不懂。至于穆拉为什么驮着满满几包普查表格、压得几乎迈不动步——那也是有缘故的。
 
 爬上亡魂溪上方那炼狱般的陡崖时，曼努埃尔出声祷告：“*ruega por nosotros pecadores ahora*——”清晨里连沟壑都僵立着一张怒容——“*y en la hora de neustra muerte.*”
-
----
 
 ===Original===
 Three days later an incredible dwarf staggered into the outskirts of High Plains, Texas, followed by a dying wolf-sized animal that did not look like a wolf.
@@ -290,8 +286,6 @@ They got Marshal there. He was very busy, but he came. He had been given a deadl
 
 “磨得鞍疮都犯啦，马歇尔，别拿这么多问题烦这只小虫子了。你手里攥着一百万个名字呢。盖章！上报！眼下咱们这儿人手就够了。咱们宣布那块地方即刻并入本镇。这一下，高平原就成了整个得克萨斯州最大的镇子。”
 
----
-
 ===Original===
 So Marshal certified them and sent them into Washington. This gave High Plains the largest percentage increase of any city in the nation, but it was challenged. There were some soreheads in Houston who said that it wasn’t possible. They said High Plains had nowhere near that many people and there must have been a miscount.
 
@@ -405,8 +399,6 @@ There wasn’t much of him to bury.
 他们把他埋了，说不准他到底是回来的曼努埃尔，还是别的什么东西。
 
 埋下去的，统共没多少曼努埃尔。
-
----
 
 ===Original===
 It was the same night, very late and after he had been asleep, that Marshal was awakened by the ring of an authoritative voice. He was being harangued by a four-inch tall man on his bedside table, a man of dominating presence and acid voice.
@@ -543,8 +535,6 @@ It may be that Marshal did not believe himself quite awake. He certainly did not
 “你这呆望的傻瓜，我没工夫给你解释。我还得赶去华盛顿。”
 
 也许马歇尔不大相信自己醒着。他显然没把那威胁当回事。因为那位小人儿，当真把它引爆了。
-
----
 
 ===Original===
 When the final count was in, High Plains did not have the highest percentage gain in population in the nation. Actually it showed the sharpest decline, from 7313 to nothing.

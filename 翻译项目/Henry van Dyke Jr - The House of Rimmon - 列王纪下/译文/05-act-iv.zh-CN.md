@@ -222,7 +222,8 @@ Naaman: But did she not have pity when she saw Me smitten? Did she not beseech t
 Saballidin: O master, doubt her not—but know her name; Ruahmah! It was she alone who wrought This wondrous work of love. She won the King By the strong pleading of resistless hope To furnish forth this company. She led Our march, kept us in heart, fought off despair, Offered herself to you as to her god, Watched over you as if you were her child, Prepared your food, your cup, with her own hands, Sang you asleep at night, awake at dawn—
 
 ===Chinese===
-萨巴利丁：主上啊，莫要怀疑她——只是当知晓她的名字；如阿玛！成就这桩奇伟爱行的，唯独是她。她以无可抵御之希望恳切进言，才说动王为我们备齐这支队伍。她率领我们的行程，使我们心存勇气，击退绝望；她将自己如献祭神明一般献与您；她看顾您，犹如看顾自己的孩子；她亲手为您备办饮食、为您斟杯；夜里唱歌哄您入睡，拂晓时率先醒来——
+
+萨巴利丁：主上啊，莫要怀疑她——只是当知晓她的名字；如阿玛！成就这桩奇伟爱行的，唯独是她。她以无可抵御之希望恳切进言，才说动王为我们备齐这支队伍。她率领我们的行程，使我们心存勇气，击退绝望；她将自己如献祭神明一般献与您；她看顾您，犹如看顾自己的孩子；她亲手为您备办饮食、为您斟杯；夜里唱歌哄您入睡，拂晓时唱歌唤您醒来——
 
 ===Original===
 Naaman:（Interrupting.） Enough! I do remember every hour Of that sweet comradeship! And now her voice Wakens the echoes in my lonely breast; The perfume of her presence fills my sense With longing. All my soul cries out in vain For her embracing, satisfying love, her eyes and called her my Ruahmah!
@@ -330,7 +331,8 @@ Shumakim: I remember that she used to wear his name and his jewels. But I though
 Khamma: You must have heard that he went away to Samaria to look for healing. Some say that he died on the journey; but others say he has been cured, and is on his way home to his wife.
 
 ===Chinese===
-罕玛：你总该听说，他往撒马利亚去求医。有人说他死在路上；也有人说他已得痊愈，正踏上归途，要回到妻子身边。
+
+罕玛：你总该听说，他往撒玛利亚去求医。有人说他死在路上；也有人说他已得痊愈，正踏上归途，要回到妻子身边。
 
 ===Original===
 Shumakim: It may be, for this is a mad world, and men never know when they are well off—except us fools. But he must come soon if he would find his wife as he parted from her—or the city where he left it. The Assyrians have returned with a greater army, and this time they will make an end of us. There is no Naaman how, and the Bull will devour Damascus like a bunch of leeks, flowers and all—flowers and all, my double-budded fair one! Are you not afraid?
@@ -444,7 +446,8 @@ Rezon: What treasure? I have stolen none from you.
 Naaman: The very jewel of my soul—Ruahmah! My King, the captive maid of Israel, To whom thou didst commit my broken life With letters to Samaria—my light, My guide, my saviour in this pilgrimage— Dost thou remember?
 
 ===Chinese===
-乃缦：我灵魂的至宝——如阿玛！王啊，那以色列的被掳使女，您曾将她托付我破碎的生命，并赐下送往撒马利亚的御书——她是我的光，我在此朝圣路上的引路人、我的救主——您可记得？
+
+乃缦：我灵魂的至宝——如阿玛！王啊，那以色列的被掳使女，您曾将我破碎的生命托付于她，并赐下送往撒玛利亚的御书——她是我的光，我在此朝圣路上的引路人、我的救主——您可记得？
 
 ===Original===
 Benhadad: I recall the maid— But dimly—for my mind is old and weary. She was a fearless maid, I trusted her And gave thee to her charge. Where is she now?
@@ -486,7 +489,8 @@ Rezon: Behold the sacrifice! Bow down, bow down!
 Naaman:（Stabbing him.） Bow thou, black priest! Down—down to hell! Ruahmah! do not die! I come to thee,
 
 ===Chinese===
-乃缦：（刺他。）你俯伏吧，黑心的祭司！下去——下到地狱去吧！如阿玛！莫要死！我来也，
+
+乃缦：（刺他。）你俯伏吧，黑心的祭司！下去——下到地狱去吧！如阿玛！莫要死！我来了，
 
 ===Original===
 Benhadad: Peace, peace! The King commands all weapons down! O Naaman, what wouldst thou do? Beware Lest thou provoke the anger of a god.

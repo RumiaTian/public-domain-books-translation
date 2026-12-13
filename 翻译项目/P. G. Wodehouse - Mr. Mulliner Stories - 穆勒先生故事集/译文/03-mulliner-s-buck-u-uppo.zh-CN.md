@@ -29,9 +29,6 @@ The village Choral Society had been giving a performance of Gilbert and Sullivan
 「没见过。」
 
 「歌里那副模样跟他简直严丝合缝。你一定是想听听我侄子奥古斯丁的种种了。」
-
----
-
 ===Original===
 At the time of which I am speaking (said Mr. Mulliner) my nephew Augustine was a curate, and very young and extremely pale. As a boy he had completely outgrown his strength, and I rather think at his Theological College some of the wilder spirits must have bullied him; for when he went to Lower Briskett-in-the-Midden to assist the vicar, the Rev. Stanley Brandon, in his cure of souls, he was as meek and mild a young man as you could meet in a day’s journey. He had flaxen hair, weak blue eyes, and the general demeanour of a saintly but timid codfish. Precisely, in short, the sort of young curate who seems to have been so common in the eighties, or whenever it was that Gilbert wrote *The Sorcerer*.
 
@@ -250,7 +247,7 @@ Erasing the words with one strong dash of a thick-leaded pencil, he scribbled in
 
 他写下一则日记。
 
-> 温柔的人必承受地土。我够不够温柔？未可知也。今晚，我因女管家沃德尔太太忘记在我被窝里放热水袋而申斥她时，说话相当凶。挑逗固然严重，但我任凭怒火撒野，理应受责的终究是我。备忘：务须防范此节。
+> 温柔的人必承受地土。我够不够温柔？未可知也。今晚，我因女管家沃德尔太太忘记在我被窝里放热水袋而申斥她时，说话相当凶。挑衅固然严重，但我任凭怒火撒野，理应受责的终究是我。备忘：务须防范此节。
 
 可是第二天早晨醒来，心境已截然不同。他服下早饭前的那一剂Buck-U-Uppo：再看日记里的那则记录，几乎不能相信出自他本人手笔。「相当凶」？他当然是相当凶了。谁要是日日夜夜被这种忘了放热水袋的甲虫脑子纠缠，能不相当凶吗？
 
@@ -397,9 +394,6 @@ He turned away and strolled towards the laurel bushes, which were his customary 
 「真理至大，力冠万物。《以斯拉续篇》（Esdras）4:41。」奥古斯丁说。
 
 他转身走开，朝月桂树丛踱去——那是他与简惯常会面的地方。主教则继续走向正门，按响了门铃。
-
----
-
 ===Original===
 Although they had made no definite appointment, Augustine was surprised when the minutes passed and no Jane appeared. He did not know that she had been told off by her father to entertain the bishop’s wife that morning, and show her the sights of Lower Briskett-in-the-Midden. He waited some quarter of an hour with growing impatience, and was about to leave when suddenly from the house there came to his ears the sound of voices raised angrily.
 
@@ -632,7 +626,7 @@ The two men clasped hands.
 
 「我说了。而且我坚持。」
 
-「是，是，是。可是，」奥古斯丁劝解道，「朋友之间，几条锦带算得了什么？想一想！你和我们这位可敬的教区牧师从前同窗共读。你们被母校神圣的纽带联结着。你曾与他在草坪上嬉戏。你曾与他同挤一张小床、在本该研习法语的时辰里互掷蘸墨的纸镖。这些事对你就毫无意义吗？这些回忆就拨不动你一根心弦吗？」他恳切地从这一个看到那一个。「教区牧师！老主教！」
+「是，是，是。可是，」奥古斯丁劝解道，「朋友之间，几条锦带算得了什么？想一想！你和我们这位可敬的教区牧师从前同窗共读。你们被母校神圣的纽带联结着。你曾与他在草坪上嬉戏。你曾与他共用过作弊小抄、在本该研习法语的时辰里互掷蘸墨的纸镖。这些事对你就毫无意义吗？这些回忆就拨不动你一根心弦吗？」他恳切地从这一个看到那一个。「教区牧师！老主教！」
 
 教区牧师已走到一旁，正在拭眼睛。主教摸索着找手帕。一片沉默。
 
@@ -850,7 +844,7 @@ The bishop clutched at his arm.
 
 「孩子！你要干什么去？」
 
-「我就是去跟您太太说句话，以一个讲理的女性的身份，同她把这件事摆一摆。这样的天儿还穿厚冬季绒线衣！荒唐！」奥古斯丁说。「岂有此理！我从没听过这种混账话。」
+「我就是去跟您太太说句话，把这件事向她这位通情达理的女士摆一摆。这样的天儿还穿厚冬季绒线衣！荒唐！」奥古斯丁说。「岂有此理！我从没听过这种混账话。」
 
 ===Original===
 The bishop gazed after him with a laden heart. Already he had come to love this young man like a son: and to see him charging so light-heartedly into the very jaws of destruction afflicted him with a deep and poignant sadness. He knew what his wife was like when even the highest in the land attempted to thwart her; and this brave lad was but a curate. In another moment she would be looking at him through her lorgnette: and England was littered with the shrivelled remains of curates at whom the lady bishopess had looked through her lorgnette. He had seen them wilt like salted slugs at the episcopal breakfast-table.
@@ -907,9 +901,6 @@ The bishop seized Augustine’s hand.
 主教一把攥住奥古斯丁的手。
 
 「我的孩子，」他哽咽着说，「你要做的可不止是到主教府做客。你要来住进主教府。来做我的秘书吧，穆勒，薪俸你自己开。你既然打算成婚，就需要一份加增的俸禄。来做我的秘书，孩子，永远别离开我身边。像你这样的人，我已寻觅多年。」
-
----
-
 ===Original===
 It was late in the afternoon when Augustine returned to his rooms, for he had been invited to lunch at the vicarage and had been the life and soul of the cheery little party.
 

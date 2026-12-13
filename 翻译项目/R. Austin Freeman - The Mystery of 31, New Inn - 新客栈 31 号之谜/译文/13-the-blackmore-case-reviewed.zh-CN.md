@@ -496,7 +496,7 @@ I took the little “restoration,” and, holding it up before my eyes, moved it
 “Well, I used to occupy my leisure in constructing imaginary cases, mostly criminal, for the purpose of study and for the acquirement of experience. For instance, I would devise an ingenious fraud and would plan it in detail, taking every precaution that I could think of against failure or detection, considering, and elaborately providing for, every imaginable contingency. For the time being, my entire attention was concentrated on it, making it as perfect and secure and undetectable as I could with the knowledge and ingenuity at my command. I behaved exactly as if I were proposing actually to carry it out, and my life or liberty depended on its success﻿—excepting that I made full notes of every detail of the scheme. Then when my plans were as complete as I could make them, and I could think of no way in which to improve them, I changed sides and considered the case from the standpoint of detection. I analysed the case, I picked out its inherent and unavoidable weaknesses, and, especially, I noted the respects in which a fraudulent proceeding of a particular kind differed from the bona fide proceeding that it simulated. The exercise was invaluable to me. I acquired as much experience from those imaginary cases as I should from real ones, and in addition, I learned a method which is the one that I practise to this day.”
 
 ===Chinese===
-喏，我从前惯于把闲暇用来构造虚构案件——多是刑事案件——以作研习、以积阅历。譬如，我会设计一桩巧妙的骗局，把它的细枝末节一一规划停当，凡想得到的防败露、防侦破的手段无不用尽，凡想得到的意外情况无不考虑到，并为之周密布置。一时之间，我的全部注意力都凝聚其上，凭我掌握的知识和机巧，把它弄得尽量完善、稳妥、无迹可寻。我的行事，同我当真打算付诸实施、且性命与自由全系于其成败的人分毫不差——只有一点除外：我对方案的每一细节都做了详尽的笔记。待到方案在我手里完善得无可再完善、我想不出还有什么可改进之处，我便换到另一边，从侦破的立场来考量这桩案子。我把案子加以剖析，挑出它内在的、不可避免的破绽，尤其要记下：某一类诈伪的行径，同它所摹拟的真实行径（bona fide）究竟在哪些方面不同。这种练习于我弥足珍贵。我从那些虚构案件里取得的阅历，不下于从真实案件所能取得的；而且除此之外，我还学得了一种方法，至今奉行的仍是它。
+“喏，我从前惯于把闲暇用来构造虚构案件——多是刑事案件——以作研习、以积阅历。譬如，我会设计一桩巧妙的骗局，把它的细枝末节一一规划停当，凡想得到的防败露、防侦破的手段无不用尽，凡想得到的意外情况无不考虑到，并为之周密布置。一时之间，我的全部注意力都凝聚其上，凭我掌握的知识和机巧，把它弄得尽量完善、稳妥、无迹可寻。我的行事，同我当真打算付诸实施、且性命与自由全系于其成败的人分毫不差——只有一点除外：我对方案的每一细节都做了详尽的笔记。待到方案在我手里完善得无可再完善、我想不出还有什么可改进之处，我便换到另一边，从侦破的立场来考量这桩案子。我把案子加以剖析，挑出它内在的、不可避免的破绽，尤其要记下：某一类诈伪的行径，同它所摹拟的真实行径（bona fide）究竟在哪些方面不同。这种练习于我弥足珍贵。我从那些虚构案件里取得的阅历，不下于从真实案件所能取得的；而且除此之外，我还学得了一种方法，至今奉行的仍是它。”
 
 ===Original===
 “Do you mean that you still invent imaginary cases as mental exercises?”
@@ -526,4 +526,4 @@ I took the little “restoration,” and, holding it up before my eyes, moved it
 I promised to do so, though with no very lively expectations as to the result, and with this, the subject was allowed, for the present, to drop.
 
 ===Chinese===
-我答应照办，虽说对结果不抱多热烈期望；说到这里，这个话题便暂且搁下了。
+我答应照办，虽说对结果不抱多热烈的期望；说到这里，这个话题便暂且搁下了。

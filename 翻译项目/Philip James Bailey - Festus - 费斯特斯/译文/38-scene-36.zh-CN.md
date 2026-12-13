@@ -1,4 +1,4 @@
-## Scene XXXVI / 第三十六章
+## Scene XXXVI / 第三十六幕
 ===Original===
 
 Scene﻿—The Heaven of Heavens.

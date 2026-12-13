@@ -150,7 +150,7 @@ It was a well-built hut beside a corral. Smoke issued from the hole in the roof.
 “To Tlakai.”
 
 ===Chinese===
-“特莱凯。”
+“特奥·特莱凯。”
 
 ===Original===
 “Where’s that?”
@@ -314,7 +314,7 @@ But it was not his dream, there was nothing portentous about this voice. Slim Gi
 Slim Girl reflected. Hashché Lto’i was one of the few real goddesses, but she had nothing at all to do with the Coming Up story. He had covered his slip neatly, that man of hers. He was no child. They two would go far, far, under her direction.
 
 ===Chinese===
-瘦姑娘心里寻思。Hashché Lto’i 本是寥寥可数的几位真女神之一，可她同上升传说毫不相干。他把口误遮掩得干净利落，她这个男人。他可不是个孩子了。他们两个，在她的指引之下，会走得远，远远的。
+瘦姑娘心里寻思。Hashché Lto’i（狩猎女神）本是寥寥可数的几位真女神之一，可她同上升传说毫不相干。他把口误遮掩得干净利落，她这个男人。他可不是个孩子了。他们两个，在她的指引之下，会走得远，远远的。
 
 ===Original===
 The story-telling ended, and the flakes had ceased falling through the smoke-hole. Tomorrow would be clear. The banked fire became a dull redness, scarcely glowing.

@@ -1,4 +1,5 @@
 ## X The New Alliance / 十 新同盟
+
 ===Original===
 The “Great Lexicographer”﻿—tutelary deity of my adopted habitat﻿—has handed down to shuddering posterity a definition of the act of eating which might have been framed by a dyspeptic ghoul. “Eat: to devour with the mouth.” It is a shocking view to take of so genial a function: cynical, indelicate, and finally unforgivable by reason of its very accuracy. For, after all, that is what eating amounts to, if one must needs express it with such crude brutality. But if “the ingestion of alimentary substances”﻿—to ring a modern change upon the older formula﻿—is in itself a process material even unto carnality, it is undeniable that it forms a highly agreeable accompaniment to more psychic manifestations.
 
@@ -21,7 +22,7 @@ The talk flitted from topic to topic, mainly concerning itself with matters arti
 “So you had a visitor last night, Doctor,” said Mr. Bellingham. “I mean my friend Jellicoe. He told us he had seen you, and mighty curious he was about you. I have never known Jellicoe to be so inquisitive before. What did you think of him?”
 
 ===Chinese===
-“这么说，昨晚您有位客人来过了，博士，”贝林厄姆先生说，“我指的是我那位朋友杰利科。他告诉我们说见过您，还对您分外好奇。我以前从没见杰利科这么爱打听过。您对他的观感如何？”
+“这么说，昨晚您有位客人来过了，医生，”贝林厄姆先生说，“我指的是我那位朋友杰利科。他告诉我们说见过您，还对您分外好奇。我以前从没见杰利科这么爱打听过。您对他的观感如何？”
 
 ===Original===
 “A quaint old cock. I found him highly amusing. We entertained one another for quite a long time with cross-questions and crooked answers; I affecting eager curiosity, he replying with a defensive attitude of universal ignorance. It was a most diverting encounter.”
@@ -147,7 +148,7 @@ The talk flitted from topic to topic, mainly concerning itself with matters arti
 “No, I have not. As our friend the Doctor has probably told you, my means﻿—or rather, the lack of them﻿—do not admit of my getting professional advice. Hence my delicacy about discussing the case with you.”
 
 ===Chinese===
-“没有。咱们这位博士朋友多半已经告诉过您，我的财力——或者说，财力的匮乏——不容我请教专业人士。所以我才一直有所顾忌，不便同您讨论这个案子。”
+“没有。咱们这位医生朋友多半已经告诉过您，我的财力——或者说，财力的匮乏——不容我请教专业人士。所以我才一直有所顾忌，不便同您讨论这个案子。”
 
 ===Original===
 “Then do you propose to conduct your case in person?”
@@ -231,13 +232,13 @@ Mr. Bellingham laughed uneasily and again glanced at his daughter, who, however
 “If the choice lay with me,” replied Thorndyke, “I should say ‘yes’ with pleasure. But it does not. The attitude of the profession is very definitely unfavorable to ‘speculative’ practise. You may remember the well-known firm of Dodson and Fogg, who gained thereby much profit, but little credit. But why discuss contingencies of this kind? If I bring your case to a successful issue I shall have done very well for myself. We shall have benefited one another mutually. Come now, Miss Bellingham, I appeal to you. We have eaten salt together, to say nothing of pigeon pie and other cakes. Won’t you back me up, and at the same time do a kindness to Doctor Berkeley?”
 
 ===Chinese===
-“倘若由得我挑，”桑代克答道，“我会欣然说一声‘愿意’。可惜由不得我。法律界对‘投机性’执业的态度是断然不利的。您也许记得那家大名鼎鼎的事务所道森和福格（Dodson and Fogg），他们借此博得了大笔进项，却不曾博得多少令名。不过，何必去讨论这类悬想之数呢？倘若我把您的案子办成了，我自己已大有好处，我们彼此彼此，两受其益。好了，贝林厄姆小姐，我向您求助。我们一同吃过盐——更不必说还分食过鸽肉派和各色糕点。您就不愿替我说句话，顺便也对伯克利博士行个方便么？”
+“倘若由得我挑，”桑代克答道，“我会欣然说一声‘愿意’。可惜由不得我。法律界对‘投机性’执业的态度是断然不利的。您也许记得那家大名鼎鼎的事务所道森和福格（Dodson and Fogg），他们借此博得了大笔进项，却不曾博得多少令名。不过，何必去讨论这类悬想之数呢？倘若我把您的案子办成了，我自己已大有好处，我们彼此彼此，两受其益。好了，贝林厄姆小姐，我向您求助。我们一同吃过盐——更不必说还分食过鸽肉派和各色糕点。您就不愿替我说句话，顺便也对伯克利医生行个方便么？”
 
 ===Original===
 “Why, is Doctor Berkeley interested in our decision?”
 
 ===Chinese===
-“咦，难道伯克利博士还把我们的决定放在心上不成？”
+“咦，难道伯克利医生还把我们的决定放在心上不成？”
 
 ===Original===
 “Certainly he is, as you will appreciate when I tell you that he actually tried to bribe me secretly out of his own pocket.”
@@ -273,7 +274,7 @@ She continued to look at me thoughtfully as I stammered out my excuses, and then
 “Thank you,” said Thorndyke. “You have justified my faith in you, Miss Bellingham, and in the power of Dr. Berkeley’s salt. I understand that you place your affairs in my hands?”
 
 ===Chinese===
-“谢谢你们，”桑代克说。“贝林厄姆小姐，你们没有辜负我对你们的信赖，也没有辜负伯克利博士那一撮盐的效力。这么说，你们是把诸事都交到我手里了？”
+“谢谢你们，”桑代克说。“贝林厄姆小姐，你们没有辜负我对你们的信赖，也没有辜负伯克利医生那一撮盐的效力。这么说，你们是把诸事都交到我手里了？”
 
 ===Original===
 “Entirely and thankfully,” replied Mr. Bellingham. “Whatever you think best to be done we agree to beforehand.”
@@ -303,7 +304,7 @@ She continued to look at me thoughtfully as I stammered out my excuses, and then
 “Did you?” said Thorndyke. “What a small world it is. And what a remarkable affair that was! The intricacies and cross-issues made it quite absorbingly interesting; and it is noteworthy for me in another respect, for it was one of the first cases in which I was associated with Doctor Jervis.”
 
 ===Chinese===
-“是么？”桑代克说。“这世界可真小。那也是一桩多么了不得的奇案！千头万绪，问题交错，迷人到了极处；于我，它另有一层可记之处，因为那是我与杰维斯博士共事的最早几桩案子之一。”
+“是么？”桑代克说。“这世界可真小。那也是一桩多么了不得的奇案！千头万绪，问题交错，迷人到了极处；于我，它另有一层可记之处，因为那是我与杰维斯医生共事的最早几桩案子之一。”
 
 ===Original===
 “Yes, and a mighty useful associate I was,” remarked Jervis, “though I did pick up one or two facts by accident. And, by the way, the Blackmore case had certain points in common with your case, Mr. Bellingham. There was a disappearance and a disputed will, and the man who vanished was a scholar and an antiquarian.”
@@ -363,7 +364,7 @@ We migrated to the cheerfully shabby little apartment, and, when Mrs. Gummer ha
 “My verdict,” said Mr. Bellingham, “is *fiat experimentum*, though I won’t complete the quotation, as that would seem to disparage Doctor Barnard’s piano. But before you begin, Ruth, there is one rather disagreeable matter that I want to dispose of, so that I may not disturb the harmony with it later.”
 
 ===Chinese===
-“我的裁断，”贝林厄姆先生说，“是 *fiat experimentum*（尽管实验）——不过后半句我就不引了，免得似乎贬低了巴纳德博士的钢琴。但在你开场之前，露丝，还有一件颇为不痛快的事，我想先料理清楚，免得待会儿又拿它来搅了和气。”
+“我的裁断，”贝林厄姆先生说，“是“尽管实验”（*fiat experimentum*）——不过后半句我就不引了，免得似乎贬低了巴纳德医生的钢琴。但在你开场之前，露丝，还有一件颇为不痛快的事，我想先料理清楚，免得待会儿又拿它来搅了和气。”
 
 ===Original===
 He paused and we all looked at him expectantly.
@@ -513,7 +514,7 @@ I thought I detected a slight twinkle in Thorndyke’s eye, but he answered quit
 “Exactly. Well, now, after this discovery at Lee it seems that the police set on foot a systematic search of all the ponds and small pieces of water around London, and, on the twenty-third, they found in the Cuckoo Pits in Epping Forest, not far from Woodford, the bones of a right arm (including those of the shoulder, as before), which seem to be part of the same body.”
 
 ===Chinese===
-“正是。嗯，接着说。李的那桩发现之后，警方似乎着手把伦敦四郊所有的池塘和小片积水系统地搜了一遍，到二十三日，他们在埃平森林（Epping Forest）里的‘杜鹃坑’（Cuckoo Pits）——离伍德福德不远——找到了一条右臂的骨头（同先前一样，连肩部的骨头在内），看去同属一具躯体。”
+“正是。嗯，接着说。李的那桩发现之后，警方似乎着手把伦敦四郊所有的池塘和小片积水系统地搜了一遍，到二十三日，他们在埃平森林（Epping Forest）里的‘布谷鸟坑’（Cuckoo Pits）——离伍德福德不远——找到了一条右臂的骨头（同先前一样，连肩部的骨头在内），看去同属一具躯体。”
 
 ===Original===
 “Yes,” said Mr. Bellingham, “I heard of that. Quite close to my old house. Horrible! horrible! It gave me the shudders to think of it﻿—to think that poor old John may have been waylaid and murdered when he was actually coming to see me. He may even have got into the grounds by the back gate, if it was left unfastened, and been followed in there and murdered. You remember that a scarab from his watch-chain was found there? But is it clear that this arm was the fellow of the arm that was found at Sidcup?”
@@ -573,7 +574,7 @@ Mr. Bellingham shuddered.
 “It’s a shocking idea,” he said, “but, of course you are right. You must have the facts if you are to form an opinion. I will write out what you want and send it to you without delay. And now, for God’s sake, let us throw off this nightmare, for a little while, at least! What is there, Ruth, among Doctor Barnard’s music that you can manage?”
 
 ===Chinese===
-“这念头真叫人心惊，”他说，“不过，您当然是对的。要形成见解，必先占有事实。您要的东西，我一经写出，立刻给您送去。而现在，看在上帝份上，让我们把这噩梦甩脱片刻，哪怕一小会儿也好！露丝，巴纳德博士的乐谱里，有哪些是你弹得来的？”
+“这念头真叫人心惊，”他说，“不过，您当然是对的。要形成见解，必先占有事实。您要的东西，我一经写出，立刻给您送去。而现在，看在上帝份上，让我们把这噩梦甩脱片刻，哪怕一小会儿也好！露丝，巴纳德医生的乐谱里，有哪些是你弹得来的？”
 
 ===Original===
 Barnard’s collection in general inclined to the severely classical, but we disinterred from the heap a few lighter works of an old-fashioned kind, including a volume of Mendelssohn’s *Lieder ohne Worte*, and with one of these Miss Bellingham made trial of her skill, playing it with excellent taste and quite adequate execution. That, at least, was her father’s verdict; for, as to me, I found it the perfection of happiness merely to sit and look at her﻿—a state of mind that would have been in no wise disturbed even by “Silvery Waves” or “The Maiden’s Prayer.”

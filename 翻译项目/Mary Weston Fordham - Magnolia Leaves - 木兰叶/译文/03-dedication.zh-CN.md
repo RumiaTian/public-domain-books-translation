@@ -26,15 +26,19 @@ To
 ===Chinese===
 献给
 
-				马萨诸塞州（Massachusetts）的
-
 				S·S·福布斯夫人（Mrs. S. S. Forbes），
+
+				来自
+
+				马萨诸塞州（Massachusetts），
 
 				以及
 
-				南卡罗来纳州（South Carolina）的
-
 				弗洛莉德·坎宁安小姐（Miss Floride Cunningham），
+
+				来自
+
+				南卡罗来纳州（South Carolina），
 
 				谨以此「叶」
 

@@ -38,7 +38,7 @@ Yours ever,
 
 **P. G. 沃德豪斯（P. G. Wodehouse）**。
 
-## I Distressing Scene in a Hotel / 一 旅馆里的恼人一幕
+## I Distressing Scene in a Hotel / I 旅馆里的恼人一幕
 
 ===Original===
 “I say, laddie!” said Archie.
@@ -48,9 +48,9 @@ Yours ever,
 “I want to see the manager.”
 
 ===Chinese===
-「我说，老兄！」阿奇说。
+「我说，小老弟！」阿奇说。
 
-「先生，有何吩咐？」柜台职员应声敏捷。环球大饭店（Hotel Cosmopolis）的雇员个个敏捷，这是老板丹尼尔·布鲁斯特（Daniel Brewster）先生坚持要办到的事项之一；何况他本人总在旅馆大厅里转来转去，亲自盯着各项事务，所以谁也万万松懈不得。
+「先生，有何吩咐？」账台职员机警地应道。环球大饭店（Hotel Cosmopolis）的雇员个个敏捷，这是老板丹尼尔·布鲁斯特（Daniel Brewster）先生坚持要办到的事项之一；何况他本人总在旅馆大厅里转来转去，亲自盯着各项事务，所以谁也一刻松懈不得。
 
 「我要见经理。」
 
@@ -66,7 +66,7 @@ Archie looked at him doubtfully.
 
 阿奇将信将疑地打量他。
 
-「这个嘛，实不相瞒，我亲爱的柜台老兄，」他说，「我想闹出一场惊天动地的大乱子，把你捎带进去未免不太公道。为什么偏偏是你呢，我的意思是说？我想把他的脑袋搁在银盘里端上来的那个混蛋，是那位该死的经理。」
+「这个嘛，实不相瞒，我亲爱的账台老兄，」他说，「我想闹出一场惊天动地的大乱子，把你捎带进去未免不太公道。为什么偏偏是你呢，我的意思是说？我想把他的脑袋搁在银盘里端上来的那个混蛋，是那位该死的经理。」
 
 ===Original===
 At this point a massive, grey-haired man, who had been standing close by, gazing on the lobby with an air of restrained severity, as if daring it to start anything, joined in the conversation.
@@ -625,7 +625,7 @@ Mr. Brewster remained entirely unsoftened by this manly appeal to his better fe
 
 「好了！」他说。
 
-「眼下面这个局面，多少有点儿尴尬，呃！」阿奇打开了话匣子。「我是说，咱们先前就打过照面，只是场合不大愉快，诸如此类。偏偏又撞到一块儿，也是邪门！不如这样，把那把快活的老战斧一埋——从头做人——不念旧恶——学着相亲相爱——还有那一套劳什子，怎么样？您要是干，我就奉陪。怎么说法？一言为定？」
+「眼下这个局面，多少有点儿尴尬，呃！」阿奇打开了话匣子。「我是说，咱们先前就打过照面，只是场合不大愉快，诸如此类。偏偏又撞到一块儿，也是邪门！不如这样，把那把快活的老战斧一埋——从头做人——不念旧恶——学着相亲相爱——还有那一套劳什子，怎么样？您要是干，我就奉陪。怎么说法？一言为定？」
 
 对这一番男子汉气概、直诉衷肠的呼吁，布鲁斯特先生全然不为所动。
 
@@ -763,7 +763,7 @@ Archie smiled a propitiatory smile.
 
 「账单我来签，」阿奇巴结地说。「您不大看得上？哦，好嘞！」
 
-## IV Work Wanted / 四 找工作
+## IV Work Wanted / IV 找工作
 
 ===Original===
 It seemed to Archie, as he surveyed his position at the end of the first month of his married life, that all was for the best in the best of all possible worlds. In their attitude towards America, visiting Englishmen almost invariably incline to extremes, either detesting all that therein is or else becoming enthusiasts on the subject of the country, its climate, and its institutions. Archie belonged to the second class. He liked America and got on splendidly with Americans from the start. He was a friendly soul, a mixer; and in New York, that city of mixers, he found himself at home. The atmosphere of good-fellowship and the openhearted hospitality of everybody he met appealed to him. There were moments when it seemed to him as though New York had simply been waiting for him to arrive before giving the word to let the revels commence.
@@ -791,7 +791,7 @@ Archie, a true philosopher, bore this hostility with fortitude, but it worried L
 ===Chinese===
 「别叫我老兄！」布鲁斯特先生低吼道。
 
-「好嘞，老同伴！」阿奇和气道。
+「好嘞，老伙伴！」阿奇和气道。
 
 阿奇是个名副其实的哲人，把这份敌意坚忍地扛了下来，可露西尔（Lucille）却犯了愁。
 
@@ -889,7 +889,7 @@ Mr. Wheeler consumed eight fried potatoes in quick succession. He was an able t
 
 「而且只要外面看起来像在干活，干什么你都不挑？」
 
-「天底下什么事都行，老兄，天底下什么事都行。」
+「天底下什么事都行，小老弟，天底下什么事都行。」
 
 「那就来给我正在画的一幅画当模特吧，」J. B. 惠勒说，「是给一本杂志画的封面。你正是我要的模特，我按行情付你钱。干不干？」
 
@@ -1856,7 +1856,7 @@ Archie flicked some more ash into the finger-bowl.
 
 「可别泄气呀！」新闻宣传员恳求道。
 
-「哦，好吧。我收下它。对了，且说这饮食大事。我拿什么喂它呢？」
+「哦，好吧。我收下它。对了，且说这吃草与灌酒的大事。我拿什么喂它呢？」
 
 「哦，什么都行。面包泡牛奶啦，水果啦，溏心蛋啦，狗饼干啦，蚁卵啦。你知道的——你自己吃什么就喂什么。好了，多谢盛情款待，下回我也照样款待你。现在我得赶紧去办这件事的实际一环了。对了，她老人家也住在环球大饭店。方便得很。好啦，先这样。回头见。」
 
@@ -2370,7 +2370,7 @@ Much has been written on the subject of bed-books. The general consensus of opin
 ===Chinese===
 这场谈话进行的同时，西克利夫勋爵（Lord Seacliff）正在四楼的房间里享受一场解乏的酣眠。两个钟头过去了。楼下街上的车马喧声渐渐消退。只有偶尔一辆夜归马车的辘辘声打破寂静。饭店里万籁俱寂。布鲁斯特先生已经上床就寝。阿奇在自己房里若有所思地抽着烟。可谓一派太平景象。
 
-两点半，西克利夫勋爵醒了。他的睡眠时辰向来没有定数。他从床上坐起身，拧亮了灯。他是个乱发的年轻人，红脸膛，一只火辣辣的棕色眼睛。他打个哈欠，伸个懒腰。头有点儿疼。他觉着房间里有些闷。他下了床，推开窗子。随后他回到床上，拿起一本书读了起来。他自觉有些心惊肉跳，而读书一般总能送他入梦。
+两点半，西克利夫勋爵醒了。他的睡眠时辰向来没有定数。他从床上坐起身，拧亮了灯。他是个乱发的年轻人，红脸膛，一双火辣辣的棕色眼睛。他打个哈欠，伸个懒腰。头有点儿疼。他觉着房间里有些闷。他下了床，推开窗子。随后他回到床上，拿起一本书读了起来。他自觉有些心惊肉跳，而读书一般总能送他入梦。
 
 关于枕边书，前人已有大量论述。舆论的普遍共识是：温吞舒缓的故事才是最佳安眠剂。倘若当真如此，那么亲爱的老斯奎菲这回挑选的读物就相当失算了。他手头这本是《福尔摩斯冒险史》（*The Adventures of Sherlock Holmes*），而他挑出来细读的偏偏是题为《斑点带子案》的那一篇。他算不上好读书的人，可一旦读起来，就喜欢有点儿劲道的。
 
@@ -2762,7 +2762,7 @@ Archie inspected the envelope. It provided no solution.
 
 “You know,” said Archie, admiringly, “this bird is hot stuff! I mean to say he writes dashed well.”
 ===Chinese===
-> **敬启者**——自具名者有幸与您晤谈至今，已有些时日。然鄙人谨望，一提在下直至近日仍在令尊布鲁斯特先生府上充任贴身男仆一节，您便能将我忆起。缘于一场不幸之误会，鄙人已遭辞退，现下暂时赋闲。「明亮之星，早晨之子啊，你何竟从天坠落！」（《以赛亚书》14:12）
+> **敬启者**——自具名者有幸与您晤谈至今，已有些时日。然鄙人谨望，一提在下直至近日仍在令岳布鲁斯特先生府上充任贴身男仆一节，您便能将我忆起。缘于一场不幸之误会，鄙人已遭辞退，现下暂时赋闲。「明亮之星，早晨之子啊，你何竟从天坠落！」（《以赛亚书》14:12）
 
 「知道吗，」阿奇赞叹道，「这位爷是真有两下子！我是说，他这笔头子漂亮得很。」
 
@@ -2919,7 +2919,7 @@ Archie looked at the waiter closely. His tone had been subdued and sad. Of cours
 
 「明白，先生。」
 
-阿奇凑近细看这位侍者。他的口气又低沉又哀伤。当然啦，你总不能指望一个侍者仅仅因为你叫他上一客薄切牛排，就满脸放光、高呼三声万岁；可萨尔瓦托雷的神态里偏偏有点什么，让阿奇心里发毛。这人看上去蔫头耷脑的。他究竟是纯粹想家，正咀嚼着那阳光普照的故土上失去的种种乐事呢，还是他的烦恼另有确指，唯有开口一问方能查明。于是阿奇问了。
+阿奇凑近细看这位侍者。他的口气又低沉又哀伤。当然啦，你总不能指望一个侍者仅仅因为你叫他上一客薄切牛排，就满脸放光、高呼三声万岁；可萨尔瓦托雷的神态里偏偏有点什么，让阿奇心里不安。这人看上去腻味透了。他究竟是纯粹想家，正咀嚼着那阳光普照的故土上失去的种种乐事呢，还是他的烦恼另有确指，唯有开口一问方能查明。于是阿奇问了。
 
 ===Original===
 “What’s the matter, laddie?” he said sympathetically. “Something on your mind?”
@@ -3037,7 +3037,7 @@ Archie was embarrassed. He could, of course, have pointed out that he had merely
 「您出价四十五块买了这把椅子。」
 「我？」
 「您点头了，」威利指控道。「假如，」他接着严密推论，「您不想出价，那您为什么点头？」
-阿奇窘住了。他本来当然可以指出：他方才点头，仅仅是附议「对方长着一张狗脸男孩乔-乔般的脸」这一论断；可是不知怎么，他似乎觉得较真的人恐怕会认为这个借口欠些分寸。他踌躇片刻，然后递过去一张十块的钞票——威利感情的价格。
+阿奇窘住了。他本来当然可以指出：他方才点头，仅仅是附议「对方长着一张狗脸男孩乔-乔般的脸」这一论断；可是不知怎么，他似乎觉得较真的人恐怕会认为这个借口欠些分寸。他踌躇片刻，然后递过去一张十块的钞票——威利感情的价格。威利像头老虎似的，从猎物尸身旁悄然退了下去。
 
 ===Original===
 “I say, old thing,” said Archie to Reggie, “this is a bit thick, you know. No purse will stand this drain.”
@@ -3138,7 +3138,7 @@ Archie, sitting dazedly, was aware that Reggie van Tuyl had finished his beauty 
 “I married your sister. My name’s Moffam.”
 
 ===Chinese===
-「你好啊。」年轻人说。「说到我姐姐，」他对雷吉说，「你该不会恰好见过她丈夫吧？你总该如何道，她嫁了个可怕的蠢货吧？」
+「你好啊。」年轻人说。「说到我姐姐，」他对雷吉说，「你该不会恰好见过她丈夫吧？你总该知道，她嫁了个可怕的蠢货吧？」
 「正是在下。」阿奇说。
 「怎么讲？」
 「我娶了你姐姐。我姓莫法姆。」
@@ -3411,7 +3411,7 @@ Mr. Brewster’s amiability had vanished.
 
 “Parker, the valet-chappie, you know, wrote me a letter about it.”
 ===Chinese===
-「你*这回*又闹的什么鬼把戏？」他质问道。「我挪一步道能不能不踢到你？你到底是着了什么魔要去抬价？」
+「你*这回*又闹的什么鬼把戏？」他质问道。「我挪一步还能不能不踢到你？你到底是着了什么魔要去抬价？」
 
 「我们当时觉得这主意怪水灵的。商量来商量去，最后一致认定这是只好蛋。想把你这件古灵精怪的小玩意儿弄到手，你懂的，好叫你惊喜惊喜。」
 
@@ -3436,7 +3436,7 @@ Professor Binstead chuckled﻿—the carefree chuckle of a man who sees all thos
 ===Chinese===
 「帕克！他没告诉你，他已经跟我说过那瓷人要出手卖了？」
 
-「压根儿没有！」阿奇心里蓦地起了疑。他平素是个没什么心眼的年轻人，可就连他也看出来了，赫伯特·帕克（Herbert Parker）扮演的角色透着十足的鱼腥味儿。「我说，你晓得，我瞅着这位帕克老兄像是把咱们全都涮了一把，对吧？我是说，给你儿子递暗号的正是快活的赫布（Herb）老兄——比尔（Bill），你晓得——撺掇他去竞那件东西。」
+「压根儿没有！」阿奇心里蓦地起了疑。他平素是个没什么心眼的年轻人，可就连他也看出来了，赫伯特·帕克（Herbert Parker）扮演的角色透着十足的鱼腥味儿。「我说，你晓得，我瞅着这位帕克老兄像是把咱们全都涮了一把，对吧？我是说，给你儿子递暗号的正是快活的老赫布（Herb）——比尔（Bill），你晓得——撺掇他去竞那件东西。」
 
 「比尔！比尔在场？」
 
@@ -3795,7 +3795,7 @@ The room clerk, always of a chatty disposition, was saying something to him, but
 A fussy devil, the room clerk! He knew perfectly well that Archie found his room satisfactory. These chappies gassed on like this so as to try to make you feel that the management took a personal interest in you. It was part of their job. Archie beamed absently and went in to lunch. Lucille’s empty seat stared at him mournfully, increasing his sense of desolation.
 
 ===Chinese===
-阿奇伤心了。这样的误会，偏偏发生在一个顶呱呱的好日子里，又正赶上他们要被迫生生分开大约三十六个钟头的时刻，这让他觉得——唉，让他心里发苦。他隐约觉得，本来有那么几句话，一说出口就能把一切理顺，可惜他不是个能言善辩的年轻人，找不到那几句话。他满腹委屈。照他想，露西尔本该知道，面对眼睛闪闪放光、头发颜色尚在试验阶段的女界人士，他是有免疫力的。嘿，见鬼，他就是一手替克娄巴特拉（Cleopatra）夹眼里的苍蝇、同时另一手替特洛伊的海伦（Helen of Troy）夹，两边同时进行，眼皮都不多眨一下。他就是怀着这样低落的心绪，无精打采地打完了九个洞；两小时后送露西尔上了去纽约的火车、回到旅馆时，日子也没为他亮堂起来。直到今天为止，他们俩还从来没闹过任何勉强称得上吵架的事。生活，阿奇觉得，是有点儿泡汤的。他心烦意乱、坐立不安，一看见西尔弗顿小姐正在旅馆门厅角落的一张长椅上跟什么人说话，顿时一个直角急拐弯，嘭的一声撞上了客房账台职员（room clerk）坐镇其后的那张桌子。
+阿奇伤心了。这样的误会，偏偏发生在一个顶呱呱的好日子里，又正赶上他们要被迫生生分开大约三十六个钟头的时刻，这让他觉得——唉，让他腻味透了。他隐约觉得，本来有那么几句话，一说出口就能把一切理顺，可惜他不是个能言善辩的年轻人，找不到那几句话。他满腹委屈。照他想，露西尔本该知道，面对眼睛闪闪放光、头发颜色尚在试验阶段的女界人士，他是有免疫力的。嘿，见鬼，他就是一手替克娄巴特拉（Cleopatra）夹眼里的苍蝇、同时另一手替特洛伊的海伦（Helen of Troy）夹，两边同时进行，眼皮都不多眨一下。他就是怀着这样低落的心绪，无精打采地打完了九个洞；两小时后送露西尔上了去纽约的火车、回到旅馆时，日子也没为他亮堂起来。直到今天为止，他们俩还从来没闹过任何勉强称得上吵架的事。生活，阿奇觉得，是有点儿泡汤的。他心烦意乱、坐立不安，一看见西尔弗顿小姐正在旅馆门厅角落的一张长椅上跟什么人说话，顿时一个直角急拐弯，嘭的一声撞上了客房账台职员（room clerk）坐镇其后的那张桌子。
 那位客房账台职员生性爱聊天，正对他说着什么，可阿奇没听。他机械地点头。说的是他房间的事。他捕捉到了「满意」这个词。
 「哦，可不，相当满意！」阿奇说。
 真是个瞎操心的小魔鬼，这位客房账台职员！他心知肚明阿奇对他的房间很满意。这类家伙就这么闲扯个没完，为的是让你觉得旅馆当局对你本人关怀备至。这是他们差事的一部分。阿奇心不在焉地堆起笑脸，进去吃午饭。露西尔的空座位凄然凝望着他，愈发加重了他的凄凉。
@@ -3836,7 +3836,7 @@ Archie hastened to try to dispel the idea that he was on any such terms of intim
 「统统讲给我听吧，小老弟，」他说。「放片子吧！她是不是把你甩下跑啦？」
 「甩得我们干干净净！你怎么听说的？哦，当然是她告诉你的？」
 阿奇赶紧设法驱散这个念头——即他与西尔弗顿小姐之间存在着任何此类亲密交情。
-「不，不！是我们看见她进来吃早餐时，我太太说她琢磨着，准是这一性质、这一类别的事。我是说，」阿奇严密地推理道，「一个女人没法既在这儿进早餐、同时又纽约排戏。老伙计，她干吗要冲你们来那么一记响呸？」
+「不，不！是我们看见她进来吃早餐时，我太太说她琢磨着，准是这一性质、这一类别的事。我是说，」阿奇严密地推理道，「一个女人没法既在这儿进早餐、同时又在纽约排戏。老伙计，她干吗要冲你们来那么一记响呸？」
 
 ===Original===
 Mr. Benham helped himself to fish pie, and spoke dully through the steam.
@@ -3950,7 +3950,7 @@ Mr. Benham’s eyes opened behind their zareba of glass.
 “You don’t understand, laddie. You’re not a married man. I mean to say, whatever you say for or against marriage﻿—personally I’m all for it and consider it a ripe egg﻿—the fact remains that it practically makes a chappie a spent force as a cooer. I don’t want to dish you in any way, old bean, but I must firmly and resolutely decline to coo.”
 
 ===Chinese===
-「可是，亲爱的老弟！」朋友拟定的这份骇人听闻的行动方案把阿奇震懵了。「我压根儿办不到！帮忙啦、效劳啦，这类事统统好说，可一到了咕咕这个环节，分明是没戏了（Napoo）！」
+「可是，亲爱的老兄！」朋友拟定的这份骇人听闻的行动方案把阿奇震懵了。「我压根儿办不到！帮忙啦、效劳啦，这类事统统好说，可一到了咕咕这个环节，分明是没戏了（Napoo）！」
 「胡说！咕咕又不难。」
 「你不明白，小老弟。你是个没成家的人。我是说，不管你对婚姻发表什么高见、是赞成还是反对——我个人全力赞成，并且认为它是只熟透的好蛋——事实总归是：它实际上把一个家伙的咕咕功力消耗殆尽了。我不想拆你的台，老伙计，可我必须坚决果断地拒绝咕咕。」
 
@@ -4354,7 +4354,7 @@ Miss Silverton lowered the pistol, sank into a chair, and burst into tears.
 
 「我看你是我这辈子碰见过的最刻薄的男人！」她抽抽搭搭地哭道。「你心里明明白白，枪一响我就会犯病的！」
 
-「既然如此，」阿奇如释重负地说，「回见，祝好运，哔哔，嘟嘟，再见了您呐！我得开路了！」
+「既然如此，」阿奇如释重负地说，「回见，祝好运，再会再会，回头见，再见了您呐！我得开路了！」
 
 「你才不会呢！」西尔弗顿小姐高声叫道，元气淋漓，以惊人的速度从崩溃中缓了过来。「你才不会呢，我半点儿也不信！你以为，就因为我使枪算不上高手，我就没辙了。你等着！珀西（Percy）！」
 
@@ -4380,7 +4380,7 @@ Percy was, indeed, in manifestly bad shape. He seemed quite unable to drag his l
 
 话音未落，这位易动感情的女人已发出一声悲痛的哀号，扑倒在狗身旁的地板上。
 
-珀西的确明显不对劲。他似乎全然拖不动四肢走过房间。背上弓起一道奇怪的弧线，女主人一碰他，他便哀哀地叫出声来，
+珀西的确明显不对劲。他似乎全然拖不动四肢走过房间。背上弓起一道奇怪的弧线，女主人一碰他，他便哀哀地叫出声来。
 
 ===Original===
 “Percy! Oh, what *is* the matter with him? His nose is burning!”
@@ -5032,7 +5032,7 @@ Archie was frankly disturbed. He was no poltroon, and had proved the fact on man
 ===Chinese===
 「我早就盯上你了！」青年说。
 
-他这会儿仍盯着他。那是一只火辣辣、锥子般的眼睛，直扎进阿奇灵魂的深处。他又朝后缩了缩，紧贴住墙壁。
+他这会儿仍盯着他。那是一道火辣辣、锥子般的目光，直扎进阿奇灵魂的深处。他又朝后缩了缩，紧贴住墙壁。
 
 坦白说，阿奇慌了神。他不是懦夫，当年整个德国军队仿佛专拣他一个人欺负的日子里，他曾多次证实过这一点；可他天生厌恶、并且畏缩于任何形式的该死的当众闹剧。
 
@@ -5682,7 +5682,7 @@ Mr. Brewster was silent. Much as it went against the grain to have to admit it,
 “Become a jolly old ambassador. How much did you offer the chappie?”
 
 ===Chinese===
-「对不住！」阿奇说。「全怪我，没错！我欠你一只面包。我这就给它签张账单。哦，说说这位好汉萨尔瓦托雷。呃，事情是这样，你晓得。他跟我是莫逆之交。我认识他许多许多年了。至少，感觉像是许多许多年。露露（Lu）提议我钻进他的兽穴把他寻出来，再用我外交家式的风度、高人一等的脑力什么的把他收服。」
+「对不住！」阿奇说。「全怪我，没错！我欠你一只面包。我这就给它签张账单。哦，说说这位好汉萨尔瓦托雷。呃，事情是这样，你晓得。他跟我是莫逆之交。我认识他许多许多年了。至少，感觉像是许多许多年。露提议我钻进他的兽穴把他寻出来，再用我外交家式的风度、高人一等的脑力什么的把他收服。」
 
 「主意本来就是你出的，宝贝，」露西尔说。
 
@@ -5704,9 +5704,9 @@ Mr. Brewster was silent. Much as it went against the grain to have to admit it,
 ===Chinese===
 「三千美元。比那铺子值的钱翻了一番。他存心跟我耗着，好出这口恶气。」
 
-「啊，可你是怎么向他开的价，嗯？我是说，我敢打赌，你是让律师给他写了封信，满纸『鉴于』『万一』『缔约第一方』等等等等。白搭，老伙计！」
+「啊，可你是怎么向他开的价，嗯？我是说，我敢打赌，你是让律师给他写了封信，满纸『鉴于』『万一』『缔约第一方』等等等等。白搭，老伙伴！」
 
-「别叫我老伙计！」
+「别叫我老伙伴！」
 
 「全错了，小老弟！根本不是那么回事，亲爱的心肝！一点儿用也没有，我年轻时代的朋友！听你阿奇博尔德叔叔（Uncle Archibald）的！我是研究人性的学者，好歹懂个一两样。」
 
@@ -5870,7 +5870,7 @@ There was a pause, while Mr. Brewster chewed three inches off a penholder.
 
 「是啊。老环球有一处栽了大跟头，我要亲眼看着它在我的小棚子里得到纠正。客人们将被恳请在夜里把靴子放在房门外，早晨一睁眼就会发现靴子已经擦得锃亮。好啦，回见回见！我得赶紧开路了。要知道，时间就是金钱，我们干这行的生意人都懂。」
 
-## XVII Brother Bill’s Romance / 十七 弟弟比尔的罗曼史
+## XVII Brother Bill’s Romance / XVII 弟弟比尔的罗曼史
 
 ===Original===
 “Her eyes,” said Bill Brewster, “are like﻿—like﻿—what’s the word I want?”
@@ -5986,7 +5986,7 @@ Archie found himself envying his father-in-law this merciful dispensation of Pro
 「他那个忙碌的脑瓜子从来就没消停过，」露西尔解释道。
 「今天早上在报纸上瞧见的。一本书的广告，你懂吧。」
 「我可没工夫看书。」
-「这一本你可有工夫看，小老弟，因为它你万万错失不得。这是本叫什么来着的书。我的意思是，只要你读了它，把里面的诀窍牢记在心，它保准把你变成一位说话叫人信服的谈吐高手。广告上就是这么说的。广告讲的是一个家伙——名字我忘了——人人都爱戴他，就因为他谈吐出众。而且你注意，在他搞到这本书之前——书名要是我没记错的话，叫《制胜的个性》（The Personality That Wins）——办公室里那帮小子都管他叫‘沉默塞缪尔’（Silent Samuel）什么的。要不就是‘张口结舌托马斯’（Tongue-Tied Thomas）。总之呢，有一天他碰巧走了运，掏出那笔必要的票子，买下了那本老《制胜的个性》，如今呢，每当他们要派人去说动洛克菲勒（Rockefeller）还是别的什么大人物、借上个一百万上下的时候，他们就派人去请塞缪尔。只不过如今他们管他叫‘雄辩家萨米’（Sammy the Spellbinder），对他大献殷勤、殷勤得不得了，等等等等。怎么样，老弟？干还是不干？」
+「这一本你可有工夫看，小老兄，因为它你万万错失不得。这是本叫什么来着的书。我的意思是，只要你读了它，把里面的诀窍牢记在心，它保准把你变成一位说话叫人信服的谈吐高手。广告上就是这么说的。广告讲的是一个家伙——名字我忘了——人人都爱戴他，就因为他谈吐出众。而且你注意，在他搞到这本书之前——书名要是我没记错的话，叫《制胜的个性》（The Personality That Wins）——办公室里那帮小子都管他叫『沉默塞缪尔』（Silent Samuel）什么的。要不就是『张口结舌托马斯』（Tongue-Tied Thomas）。总之呢，有一天他碰巧走了运，掏出那笔必要的票子，买下了那本老《制胜的个性》，如今呢，每当他们要派人去说动洛克菲勒（Rockefeller）还是别的什么大人物、借上个一百万上下的时候，他们就派人去请塞缪尔。只不过如今他们管他叫『雄辩家萨米』（Sammy the Spellbinder），对他大献殷勤、殷勤得不得了，等等等等。怎么样，老弟？干还是不干？」
 
 ===Original===
 “What perfect nonsense,” said Lucille.
@@ -5998,7 +5998,7 @@ Archie found himself envying his father-in-law this merciful dispensation of Pro
 ===Chinese===
 「简直是胡说八道，」露西尔说。
 「那可说不准，」比尔说，显然被打动了。「这里头兴许真有点名堂。」
-「没错！」阿奇说。「我记得上面写着：‘说得叫人信服，就再没有哪个人会对你报以冰冷、毫无回应的漠然。’喏，冰冷、毫无回应的漠然，恰恰是你不愿老爷子用来对付你的东西，对不对，还是不对，还是对，嗯？我是说，到底对不对？」
+「没错！」阿奇说。「我记得上面写着：『说得叫人信服，就再没有哪个人会对你报以冰冷、毫无回应的漠然。』喏，冰冷、毫无回应的漠然，恰恰是你不愿老爷子用来对付你的东西，对不对，还是不对，还是对，嗯？我是说，到底对不对？」
 「听着倒是挺好，」比尔说。
 「岂止是听着好，它*就是*好，」阿奇说。「这是个方案！我还要更进一步——这是个好蛋！」
 
@@ -6146,7 +6146,7 @@ He melted away, a broken man. Archie was not sorry to see him go. Reggie was a g
 
 他销声匿迹了，一个垮掉了的人。他这一走，阿奇并不惋惜。雷吉是个好小伙子，只是在这场重逢里，他毫无疑问会是多余的一位。
 
-「我提议咱们上环球大饭店（Cosmopolis）去，」他说着，引着新找到的朋友穿过人群，「那儿的吃吃喝喝不算差，而且账单我可以签——如今这年月，这可不是个小便利。」
+「我提议咱们上环球大饭店（Cosmopolis）去，」他说着，引着新找到的朋友穿过人群，「那儿的吃草与灌酒不算差，而且账单我可以签——如今这年月，这可不是个小便利。」
 
 ===Original===
 The Sausage Chappie chuckled amusedly.
@@ -6545,7 +6545,7 @@ Bill fastened a gimlet eye upon his brother-in-law and drew a deep breath.
 
 ===Chinese===
 
-比尔把一只锥子似的眼睛钉在姐夫身上，深深吸了一口气。
+比尔把一道锥子似的目光钉在姐夫身上，深深吸了一口气。
 
 「父亲！」他说。「父亲！」
 
@@ -7159,7 +7159,7 @@ Bill looked furtive and harassed.
 
 ===Chinese===
 
-「阿奇，我这回可是麻烦透顶。我不明白是怎么回事，可我一见到她——在英国的时候，一切显得那么不同——我是说。」他一口一口地猛灌冰水。「我估计是因为看见她跟露西尔待在一处吧。老露露可是匹十足的纯种马。有她在旁边，好像就把她照出了原形。就像真珍珠旁边摆上了假珍珠。还有那头绯红头发！简直是给这事钉上了棺材盖。」比尔阴郁地出了会儿神。「女人染头发就该定成刑事罪。尤其是染红的。女人干这种事到底图什么？」
+「阿奇，我这回可是麻烦透顶。我不明白是怎么回事，可我一见到她——在英国的时候，一切显得那么不同——我是说。」他一口一口地猛灌冰水。「我估计是因为看见她跟露西尔待在一处吧。老露可是匹十足的纯种马。有她在旁边，好像就把她照出了原形。就像真珍珠旁边摆上了假珍珠。还有那头绯红头发！简直是给这事钉上了棺材盖。」比尔阴郁地出了会儿神。「女人染头发就该定成刑事罪。尤其是染红的。女人干这种事到底图什么？」
 
 「别怪我，老兄。又不是我的错。」
 
@@ -7415,7 +7415,7 @@ Bill drew a deep breath.
 
 「这股劲头对啦！绝对对啦！头一件事，先替我把这顿午餐账付了！」
 
-## XX The Sausage Chappie Clicks / 二十 香肠家伙走红
+## XX The Sausage Chappie Clicks / XX 香肠家伙走红
 
 ===Original===
 Rendered restless by relief, Bill Brewster did not linger long at the luncheon-table. Shortly after Reggie van Tuyl had retired, he got up and announced his intention of going for a bit of a walk to calm his excited mind. Archie dismissed him with a courteous wave of the hand; and, beckoning to the Sausage Chappie, who in his role of waiter was hovering near, requested him to bring the best cigar the hotel could supply. The padded seat in which he sat was comfortable; he had no engagements; and it seemed to him that a pleasant half-hour could be passed in smoking dreamily and watching his fellow men eat.
@@ -7481,7 +7481,7 @@ Archie was stirred to his depths.
 「好极了！还有别的吗？」
 「可不是，先生！临睡前我把自己的名字也想起来了。」
 阿奇被触动到了灵魂深处。
-「哎呀，这事儿简直是手到擒来！」他欢呼道。「你这头一开，往后就什么也拦不住你了。你叫什么名字？」
+「哎呀，这事儿简直是一边倒地赢！」他欢呼道。「你这头一开，往后就什么也拦不住你了。你叫什么名字？」
 
 ===Original===
 “Why, it’s﻿—That’s funny! It’s gone again. I have an idea it began with an S. What was it? Skeffington? Skillington?”
@@ -7755,7 +7755,7 @@ A look almost of awe came into Mr. Gossett’s face. He had heard the voice of 
 戈塞特先生的脸上浮现出一种近乎敬畏的神情。他听到了大众的声音。他摸到了大众的脉搏。
 「从婴孩和吃奶的口中，」他说着，从右眉毛上摘下一片香蕉，「从婴孩和吃奶的口中。到我办公室来一趟！」
 
-## XXI The Growing Boy / 二十一 长身体的男孩
+## XXI The Growing Boy / XXI 长身体的男孩
 
 ===Original===
 The lobby of the Cosmopolis Hotel was a favourite stamping ground of Mr. Daniel Brewster, its proprietor. He liked to wander about there, keeping a paternal eye on things, rather in the manner of the Jolly Innkeeper (hereinafter to be referred to as Mine Host) of the old-fashioned novel. Customers who, hurrying in to dinner, tripped over Mr. Brewster, were apt to mistake him for the hotel detective﻿—for his eye was keen and his aspect a trifle austere﻿—but, nevertheless, he was being as jolly an innkeeper as he knew how. His presence in the lobby supplied a personal touch to the Cosmopolis which other New York hotels lacked, and it undeniably made the girl at the bookstall extraordinarily civil to her clients, which was all to the good.
@@ -7897,7 +7897,7 @@ He hung up the receiver, and, turning, met the pale eye of the long boy, who had
 
 ===Chinese===
 「简，」阿奇对着电话说，「是一罐子毒药。侍者这会儿正在摆一桌盛筵，每样东西我都得自个儿吃双份。」
-他挂上听筒，一转身，正撞上瘦长男孩那只浅色的眼睛；那孩子已经把自己支撑在门框上了。
+他挂上听筒，一转身，正撞上瘦长男孩那道浅色的目光；那孩子已经把自己支撑在门框上了。
 「您是不是约了人吃饭？」男孩问。
 「呃，是啊，老朋友，约来着。」
 
@@ -8087,7 +8087,7 @@ Mr. Blake relapsed into a tortured silence.
 “But what’s the matter with the blighter? Why can’t he go over the top? Has he got indigestion?”
 
 ===Chinese===
-「跟死了差不多，」这位受创的烟贩答道。他抛开了人为的克制，变得滔滔不绝。阿奇属于那一类富有同情心的人，连陌生人都会乐意向他倾吐最贴心的烦恼。对于心灵正在受难的人，他的作用与猫薄荷之于猫相去无几。「难哪，先生，真叫难哪！这场比赛我本来已经缝进包裹、扎得妥妥帖帖了，偏偏这位小哥儿我的老弟要给我来这最后一记闷棍。我这小子——算是我的一个表亲；跟你我一样，伦敦来的——打从登上这个国家的土地，往肚子里囤口粮的本事就一直惊人。前两三年他在老家那边吃得不太足——赶上粮食管制这一套——所以一到这儿，见了这边的吃食就爱得不得了。拿他跟一只混账鸵鸟对赌，我都敢！鸵鸟！拿他跟半打鸵鸟对赌我都敢——同一天晚上、同一场子，一只接一只上——还能让它们几手！那孩子是块宝。我亲眼见他扫光四磅牛排外加一摊粉糯土豆，然后还狼似的四下里张望，那意思是问正餐几时开张！到今天早上为止，他就是这么一号小子。眼前这位奥多德，他原可以眉毛都不抬一根就吞赢了，只当是喝茶之前的一道开胃小菜！我在他身上押了两百来块美元，还自以为占了赔率的便宜、走了运呢。可是如今——」
+「跟死了差不多，」这位受创的烟贩答道。他抛开了人为的克制，变得滔滔不绝。阿奇属于那一类富有同情心的人，连陌生人都会乐意向他倾吐最贴心的烦恼。对于心灵正在受难的人，他的作用与猫薄荷之于猫相去无几。「难哪，先生，真叫难哪！这场比赛我本来已经缝进包裹、扎得妥妥帖帖了，偏偏这位小老弟要给我来这最后一记闷棍。我这小子——算是我的一个表亲；跟你我一样，伦敦来的——打从登上这个国家的土地，往肚子里囤口粮的本事就一直惊人。前两三年他在老家那边吃得不太足——赶上粮食管制这一套——所以一到这儿，见了这边的吃食就爱得不得了。拿他跟一只混账鸵鸟对赌，我都敢！鸵鸟！拿他跟半打鸵鸟对赌我都敢——同一天晚上、同一场子，一只接一只上——还能让它们几手！那孩子是块宝。我亲眼见他扫光四磅牛排外加一摊粉糯土豆，然后还狼似的四下里张望，那意思是问正餐几时开张！到今天早上为止，他就是这么一号小子。眼前这位奥多德，他原可以眉毛都不抬一根就吞赢了，只当是喝茶之前的一道开胃小菜！我在他身上押了两百来块美元，还自以为占了赔率的便宜、走了运呢。可是如今——」
 布莱克先生重新坠入了受刑一般的沉默。
 「可那小子到底出了什么毛病？他怎么就不能越壕冲锋了？他消化不良吗？」
 
@@ -8124,7 +8124,7 @@ The long boy scanned the poster. A gleam appeared in his rather dull eye.
 
 ===Chinese===
 他们到时，布莱克先生正在空荡荡的店里对着自己的烦恼出神。
-「振作点儿，老兄！」阿奇说。「救场的远征军到了。」他把同伴的视线引向海报。「把你那只眼睛抛过去瞧瞧。觉得怎么样？」
+「振作点儿，老兄！」阿奇说。「救场的远征军到了。」他把同伴的视线引向海报。「把眼睛抛过去瞧瞧。觉得怎么样？」
 瘦长男孩把海报扫了一遍。他那双略显呆滞的眼睛里亮起了一道光。
 「怎么样？」
 「有些人的运气就是全占了！」瘦长男孩感慨系之地说。
@@ -8497,7 +8497,7 @@ It seems almost bizarre now to think that there was a time when even one person 
 
 ===Chinese===
 「我在我叔叔的办公室里做事，真见鬼！」
-「从最底层干起，学做买卖，诸如此类？无疑是一桩高尚的追求，不过我必须说，它准会让我腻烦得毫不含糊。」
+「从最底层干起，学做买卖，诸如此类？无疑是一桩高尚的追求，不过我必须说，它准会让我腻味得毫不含糊。」
 「它让我，」威尔逊·海马克说，「胸腔作痛。我想当作曲家。」
 「作曲家，啊？」
 
@@ -8893,7 +8893,7 @@ As Archie approached his suite on the following afternoon he heard through the c
 
 ===Chinese===
 「要是我有你这么个爸爸——！」
-「啊，可惜你没有，小哥儿我的老弟，麻烦就麻烦在这儿。你要是有，一切都简单了。可是，恕我直言，你的亲生父亲乃是圈养条件下人形吸血蝙蝠的顶尖标本之一，这就总得有人出面想点办法，而你这一角有我坐镇，实在是走了大运——向导、哲人兼朋友，满脑子最水灵的点子。好了，劳驾听我说上一刻——」
+「啊，可惜你没有，小老弟，麻烦就麻烦在这儿。你要是有，一切都简单了。可是，恕我直言，你的亲生父亲乃是圈养条件下人形吸血蝙蝠的顶尖标本之一，这就总得有人出面想点办法，而你这一角有我坐镇，实在是走了大运——向导、哲人兼朋友，满脑子最水灵的点子。好了，劳驾听我说上一刻——」
 「打你进门起我就一直在听你说了。」
 「你要是知道全部内情，就不会用这么狠巴巴的腔调说话了！威廉，我有一个计划！」
 
@@ -8930,7 +8930,7 @@ As Archie approached his suite on the following afternoon he heard through the c
 ===Chinese===
 「打住！」阿奇说，因为他那位受了暗算的内弟发出了一声无言的低吼。「用一分克制给你们的欢腾降降温。这种少女式的轻浮有失体统。呃，我这就去找这家伙聊一聊，把一切安排妥当。」
 「安排什么？」
-「整桩快活的买卖。我要一石二鸟。我有个作曲家家伙在幕后蹦跶，他唯一的宏愿（ambish.）就是让他心爱的歌在一群识货的听众面前唱响。你有一位歌手正拽紧了链子跃跃欲试。我去跟这位领乐队的好蛋谈妥，让你那位姑娘哪天晚饭时分到楼下来唱一首我家伙的歌。怎么样？这主意到底算不算一团烈火？」
+「整桩快活的买卖。我要一石二鸟。我有个作曲家家伙在幕后蹦跶，他唯一的宏愿就是让他心爱的歌在一群识货的听众面前唱响。你有一位歌手正拽紧了链子跃跃欲试。我去跟这位领乐队的好蛋谈妥，让你那位姑娘哪天晚饭时分到楼下来唱一首我家伙的歌。怎么样？这主意到底算不算一团烈火？」
 「这主意不赖，」比尔承认道，脸上明显亮堂起来，「真没想到你肚子里还藏着这一手。」
 
 ===Original===
@@ -9001,7 +9001,7 @@ As Archie approached his suite on the following afternoon he heard through the c
 
 ===Chinese===
 「荒唐透了！」露西尔说。
-「我亲爱的一同甘共苦的老搭档，」阿奇受了伤似的说，「我们欢迎批评，可你这纯属谩骂。症结究竟何在？」
+「我亲爱的同甘共苦的老搭档，」阿奇受了伤似的说，「我们欢迎批评，可你这纯属谩骂。症结究竟何在？」
 「乐队指挥会不敢干的。」
 「十块美金——由这边的威廉出资——递过去吧，比尔老兄——就能治好他的哆嗦。」
 
@@ -9099,7 +9099,7 @@ The nearer Archie got to Mr. Aloysius Connolly the less did he like the looks o
 “Who the devil,” inquired Mr. Connolly, “are you?”
 
 ===Chinese===
-阿奇越走近阿洛伊修斯·康诺利（Aloysius Connolly）先生，就越不喜欢他的尊容。隔着老远，这位劳工领袖就已经一副慑人的气派。凑近了看，他越发不像一张可亲的面孔。他的脸像是整块花岗岩雕出来的；当阿奇挤出一个讨好的笑脸，拖过一把椅子在桌边坐下时，与他撞了个正着的那只眼睛又硬又冷，挂着寒霜。康诺利先生给人的印象是：在码头上或哪个伐木营地里混战一场时，有他这号人物站在你这边倒是桩好事，可他实在不像个能套交情的。
+阿奇越走近阿洛伊修斯·康诺利（Aloysius Connolly）先生，就越不喜欢他的尊容。隔着老远，这位劳工领袖就已经一副慑人的气派。凑近了看，他越发不像一张可亲的面孔。他的脸像是整块花岗岩雕出来的；当阿奇挤出一个讨好的笑脸，拖过一把椅子在桌边坐下时，与他撞了个正着的那道目光又硬又冷，挂着寒霜。康诺利先生给人的印象是：在码头上或哪个伐木营地里混战一场时，有他这号人物站在你这边倒是桩好事，可他实在不像个能套交情的。
 「哈罗，哈罗，哈罗！」阿奇说。
 「你这家伙，」康诺利先生问道，「到底是谁？」
 
@@ -9399,7 +9399,7 @@ J. B. Wheeler was an artist who made a large annual income as an illustrator for
 
 ===Chinese===
 
-这天早晨天气好得明媚耀眼；街上百姓来来往往，脚步轻快又欢畅；人人看上去都十足红光满面，随便哪位纽约城的旁观者都会断言：这是那种皆大欢喜的日子。然而阿奇·莫法姆（Archie Moffam）从洒满阳光的街上拐进那座摇摇欲坠的破楼——三楼上是他画家朋友詹姆斯·B·惠勒（James B. Wheeler）的画室——心里却隐隐压着一种若有若无的感觉：有什么事儿不对劲。他还不至于说自己心里发堵——那更像是一种说不清道不明的不自在。他一边上楼一边追根溯源，最后得出结论：这团影影绰绰的郁结，责任人乃是他的妻子露西尔（Lucille）。在阿奇看来，今天早晨吃早饭时，露西尔的神态隐隐透着古怪。具体哪儿古怪你说不上来，可——就是古怪。
+这天早晨天气好得明媚耀眼；街上百姓来来往往，脚步轻快又欢畅；人人看上去都十足红光满面，随便哪位纽约城的旁观者都会断言：这是那种皆大欢喜的日子。然而阿奇·莫法姆（Archie Moffam）从洒满阳光的街上拐进那座摇摇欲坠的破楼——三楼上是他画家朋友詹姆斯·B·惠勒（James B. Wheeler）的画室——心里却隐隐压着一种若有若无的感觉：有什么事儿不对劲。他还不至于说自己犯了腻味——那更像是一种说不清道不明的不自在。他一边上楼一边追根溯源，最后得出结论：这团影影绰绰的郁结，责任人乃是他的妻子露西尔（Lucille）。在阿奇看来，今天早晨吃早饭时，露西尔的神态隐隐透着古怪。具体哪儿古怪你说不上来，可——就是古怪。
 
 他这么一路琢磨着，到了画室，发现门开着，屋里空无一人。这屋子有股子气味，像是主人冲进来抄起高尔夫球杆便一溜烟跑了——全凭艺术家脾性里那股随性劲儿，连身后随手关门都懒得费。事实也确是如此。这天J. B. 惠勒是再不会踏进这间画室了；可阿奇不知道这一层，只觉得今儿早上正需要找乐天派的惠勒先生聊上一聊，便坐下来等。过了片刻，他的目光在屋里信马由缰地游荡，撞上了一幅装裱精美的画，他便走过去瞧了瞧。
 
@@ -9419,7 +9419,7 @@ Archie’s cigarette smouldered, neglected, between his fingers. His jaw had fal
 
 「哎呀我的圣姑妈呀！」
 
-阿奇的香烟夹在指间无人理会，兀自闷烧。他的下巴耷拉了下来，两眼直勾勾瞪着前方。他吓坏了。他知道自己的记性差；可它还从来没有像这次这样卑劣地坑过他。这是破天荒的纪录。它自成一级，用红墨水印出、外加一颗星标，是这辈子头一号的大乌龙。因为一个男人可以忘掉许多事：他可以忘掉自己的名字、雨伞、国籍、鞋罩和少年时代的朋友：但有一件事，是你这结了婚的人、你这『无论疾病与健康』都耗着的小蜥蜴万万忘不得的：那就是结婚纪念日的日子。
+阿奇的香烟夹在指间无人理会，兀自闷烧。他的下巴耷拉了下来，两眼直勾勾瞪着前方。他吓坏了。他知道自己的记性差；可它还从来没有像这次这样卑劣地坑过他。这是破天荒的纪录。它自成一级，用红墨水印出、外加一颗星标，是这辈子头一号的大乌龙。因为一个男人可以忘掉许多事：他可以忘掉自己的名字、雨伞、国籍、鞋罩和少年时代的朋友：但有一件事，是你这结了婚的人、你这『无论疾病与健康』都耗着的小蜥蜴万万忘不得的：那就是结婚纪念日。
 
 ===Original===
 
@@ -9915,7 +9915,7 @@ Reggie stirred in the slumber which always gripped him in the early afternoon.
 
 雷吉在他午后准时袭来的瞌睡里动了动身子。
 
-「疯子？」他睡意绵绵地咕哝道。「多的是！我叔叔埃德加（Edgar）就认定自己是双胞胎。」
+「疯子？」他睡意绵绵地咕哝道。「多的是！我埃德加叔叔（Edgar）就认定自己是双胞胎。」
 
 ===Original===
 “Twins, eh?”
@@ -9928,7 +9928,7 @@ Reggie stirred in the slumber which always gripped him in the early afternoon.
 ===Chinese===
 「双胞胎，嗯？」
 
-「是啊。糊涂主意！我是说，任谁都会觉得，我叔叔埃德加这一个，对任何人来说都够受的了。」
+「是啊。糊涂主意！我是说，任谁都会觉得，我埃德加叔叔这一个，对任何人来说都够受的了。」
 
 「这事是怎么开始的？」阿奇问。
 
@@ -10001,7 +10001,7 @@ Daniel Brewster had spoken of this matter with strange earnestness, but his word
 ===Chinese===
 令阿奇宽慰的是，岳父的症状并无恶化的迹象。事实上，他的举止重新回归正常，几天之后，他在旅馆门厅里遇见阿奇，看上去还相当愉快。他素来不肯把时间浪费在跟女婿闲扯上，可这一回却同他聊了好几分钟，聊的是当天晨报头版的头条——那桩轰动的名画盗窃案。布鲁斯特先生的看法是，这桩暴行系一个匪帮所为，谁都难保平安。
 
-丹尼尔·布鲁斯特谈起这事时那股异样的郑重劲儿，在当晚阿奇往岳父套房去的路上，早从他脑袋里溜走了。阿奇这会儿情绪高涨。晚饭桌上他得了一桩好消息，正独占着他的全部心思，把别的事一概挤了出去。这消息让他进入了一种对普天之下芸芸众生都和蔼可亲的状态，舒坦，虽说也有点晕乎乎。穿过门厅时，他对客房职员微笑了，而且他当时兜里要真有一块钱，准会塞给送他上楼的电梯小弟。
+丹尼尔·布鲁斯特谈起这事时那股异样的郑重劲儿，在当晚阿奇往岳父套房去的路上，早从他脑袋里溜走了。阿奇这会儿情绪高涨。晚饭桌上他得了一桩好消息，正独占着他的全部心思，把别的事一概挤了出去。这消息让他进入了一种对普天之下芸芸众生都和蔼可亲的状态，舒坦，虽说也有点晕乎乎。穿过门厅时，他对客房账台职员微笑了，而且他当时兜里要真有一块钱，准会塞给送他上楼的电梯小弟。
 
 ===Original===
 He found the door of the Brewster suite unlocked, which at any other time would have struck him as unusual; but tonight he was in no frame of mind to notice these trivialities. He went in, and, finding the room dark and no one at home, sat down, too absorbed in his thoughts to switch on the lights, and gave himself up to dreamy meditation.
@@ -10134,7 +10134,7 @@ A curious change had come over Mr. Brewster. He was one of those men who have t
 
 「这是我这辈子听过最好的消息！」他喃喃道。
 
-「您能这么领受，真是太难为你了，」阿奇热忱地说。「我是说，当祖父这事——」
+「您能这么领受，真是太难为您了，」阿奇热忱地说。「我是说，当祖父这事——」
 
 ===Original===
 Mr. Brewster smiled. Of a man of his appearance one could hardly say that he smiled playfully; but there was something in his expression that remotely suggested playfulness.
@@ -10267,4 +10267,4 @@ He swallowed convulsively. He had never thought to hear these words from Daniel 
 ===Chinese===
 他猛地咽了一口。他从没想过会从丹尼尔·布鲁斯特嘴里听到这样的话。
 
-「您看这样行不行，老兄，」他说话几乎带着哭腔，「咱俩这就溜到楼下去，一人来上一小盅果子露？」
+「您看这样行不行，老兄，」他说话几乎带着哭腔，「咱俩这就溜到楼下酒吧去，一人来上一小盅果子露？」

@@ -8,7 +8,7 @@ You know they's lots o' words that's called fightin' words. Some o' them starts 
 ===Chinese===
 你眼下是没多大指望被请到我们家来吃晚饭的——至少在圆牛排和通用汽车公司的股票卖一个价、普通狗饼干一毛钱一条的当口是甭想了。可没准哪个晚上你实在没体面事可做，凑巧上门来拜访我和媳妇；所以我觉得该给你提个醒，以防万一。
 
-你知道，有一种词叫做"找茬词"。有些词不管对着谁说，都能挑起一场架。你不能管谁叫骗子而不做好掉几颗奶牙的准备——当然，前提是对方血管里流的不是柠檬汁，也没有不幸在潘汉德尔铁路上睡着了、从而与自己最主要的胳膊腿儿分了家。还有一些词，对你本人倒没那么大的杀伤力，却是冲着你的列祖列宗和你的奇能异士来的，你为了荣誉便有义务动怒，把说话那人的脸重新布置一番，好叫他回家时媳妇惊呼：「哎呀孩子们！快来看彩虹！」
+你知道，有一种词叫作「找茬词」。有些词不管对着谁说，都能挑起一场架。你不能管谁叫骗子而不做好掉几颗奶牙的准备——当然，前提是对方血管里流的不是柠檬汁，也没有不幸在潘汉德尔铁路上睡着了、从而与自己最主要的胳膊腿儿分了家。还有一些词，对你本人倒没那么大的杀伤力，却是冲着你的列祖列宗和子孙后代来的，你为了荣誉便有义务动怒，把说话那人的脸重新布置一番，好叫他回家时媳妇惊呼：「哎呀孩子们！快来看彩虹！」
 
 ===Original===
 Then they's other words and terms that you can call 'em to somebody and not get no rise; but call 'em to somebody else and the insurance companies could hold out on your widow by claimin' it was suicide. For instance, they's young Harold Greiner, one o' the bookkeepers down to the office. I could tell him he was an A.P.A., with a few adjectives, and he'd just smile and say: "Quit your flirtin'!" But I wouldn't never try that expression on Dan Cahill, the elevator starter, without bein' well out of his earshots. And I don't know what it means, at that.
@@ -24,6 +24,6 @@ You think I'm stringin' you, and I admit you got cause—that is, till you've he
 
 好吧，你若是当真来了我们家，有一个词，只要媳妇在屋里，你可千万别提。别说：「圣苏西！（San Susie！）」
 
-听起来挺无害的，不是吗？就算从拉丁文翻过来，也不过是"无忧无虑"的意思。可你只要让她听见这个词，你就瞧她抄起手边那两件最致命的家伙吧——一件用来对付你或随便哪个说这话的人，另一件照着一般原则用来对付我。
+听起来挺无害的，不是吗？就算从拉丁文翻过来，也不过是「无忧无虑」的意思。可你只要让她听见这个词，你就瞧她抄起手边那两件最致命的家伙吧——一件用来对付你或随便哪个说这话的人，另一件照着一般原则用来对付我。
 
 你觉得我在蒙你，我承认你有理由这么想——至少在你听过我们最近一次扎进社交界粪坑的详情之前，是有理由的。

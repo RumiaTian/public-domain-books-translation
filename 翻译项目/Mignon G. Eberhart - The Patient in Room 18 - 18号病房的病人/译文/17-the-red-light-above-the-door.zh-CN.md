@@ -9,7 +9,7 @@ He nodded. My mouth open I waited for him to tell me more. In the little silence
 ===Chinese===
 “*镭在您手里！*”
 他点点头。我张着嘴等他往下说。在这小小的静默里，我听见一阵窸窸窣窣的响动，便有些惊慌地四下张望。奥利里也听见了那响动，脸上却是一副得意与焦灼交织的古怪神情。他做了个几乎察觉不到的手势，示意我别作声；恰在此时，太平间从原先当干草棚使的那间棚子上方的豁口里，慢条斯理地跳了下来。它——我是说，*她*——这突如其来的驾到吓了我小小一跳，奥利里却若无其事地开了口。
-“是的，镭在我手里。或者不如说，它在18号病房（Room 18）里——我相信，那是普天之下藏它最稳妥的地方，因为圣安医院里没有一个活人肯自愿踏进那间屋子——兴许除了您这位浑身是胆的角色。”
+“是的，镭在我手里。或者不如说，它在18号病房里——我相信，那是普天之下藏它最稳妥的地方，因为圣安医院里没有一个活人肯自愿踏进那间屋子——兴许除了您这位浑身是胆的角色。”
 “您是怎么找到它的？”
 
 ===Original===
@@ -19,7 +19,7 @@ He nodded. My mouth open I waited for him to tell me more. In the little silence
 “Oh,” I said brilliantly. “Oh.”
 
 ===Chinese===
-“昨夜，是科罗尔把它带回了18号病房（Room 18）。”奥利里的嗓音已经回升到寻常的高度，我记得自己当时还想，他说话该压低些才是。“科罗尔把它装在她的首饰盒里带来的。首饰盒也还在那儿；想必她对您的——呃——盛情款待起过疑心。”
+“昨夜，是科罗尔把它带回了18号病房。”奥利里的嗓音已经回升到寻常的高度，我记得自己当时还想，他说话该压低些才是。“科罗尔把它装在她的首饰盒里带来的。首饰盒也还在那儿；想必她对您的——呃——盛情款待起过疑心。”
 “您是说她竟把那盒镭装在首饰盒里随身带着！”我叫出声来。“还把这一整套东西都撂在那儿，撂在18号病房？”
 “兴许她跟我的看法一致，觉得那是藏它最稳妥的地方。谁也不会疑心镭竟又回到了18号病房。谁也不会自愿走进那间屋子。哦，她还小心谨慎地绕到那口壁橱跟前，把首饰盒一直塞进架子最里头。她干这桩事的时候，您正替她清道，好让她一路穿过走廊去您的房间。她差一点儿就坐到床上等着了，”奥利里干巴巴地接着说，“幸亏您回来得凑巧，那会儿我正竭力把自己扮成一张床垫呢。”
 “哦。”我妙语如珠地应了一声。“哦。”
@@ -31,7 +31,7 @@ He nodded. My mouth open I waited for him to tell me more. In the little silence
 “See you later in the day, Miss Keate. Twelve of the twenty-four hours I gave myself are gone, you know. And by the way, you couldn’t have done better if you had rehearsed.” And with that he was gone, leaving me entirely in the dark as to his meaning and feeling rather irritated. Morgue, who had followed us along the path, brushed against my skirts. She had already lost her air of pride and was taking on a certain harassed appearance besides being very thin. But her yellow eyes raised to mine were still complacent and knowing and so like Corole’s that I thrust her impatiently aside with my foot and closed the door sharply.
 
 ===Chinese===
-“藏过莱瑟尼医生尸体的，正是同一口壁橱。”奥利里若有所思地补上一句。“我要把镭留在18号病房（Room 18），留到今天夜里；它一整天都会受到严密看守，基特小姐。不过我想，还是等到今夜、第二班的时候——看守撤了、病区静了——再取走它更稳妥。盖恩赛把我砸得不省人事那一遭，我可不想再冒第二回。当然，我们得找到科罗尔，等她回来取镭——她准会回来的——把她挡在外头。然后，趁全院熟睡，我再把那玩意儿弄走。”
+“藏过莱瑟尼医生尸体的，正是同一口壁橱。”奥利里若有所思地补上一句。“我要把镭留在18号病房，留到今天夜里；它一整天都会受到严密看守，基特小姐。不过我想，还是等到今夜、第二班的时候——看守撤了、病区静了——再取走它更稳妥。盖恩赛把我砸得不省人事那一遭，我可不想再冒第二回。当然，我们得找到科罗尔，等她回来取镭——她准会回来的——把她挡在外头。然后，趁全院熟睡，我再把那玩意儿弄走。”
 “您觉得这样妥当吗？”我迟疑地问。“您觉得那样子会——”
 “准备回医院了吗？”奥利里打断了我。沿着那条洁净的白色砾石小径走着，他滔滔不绝、不容分说地大谈连绵的雨水对庄稼的影响，叫我一句嘴也插不上。在地坪门前我们停了步，奥利里说了句古怪的话。
 “今天晚些时候再见，基特小姐。我给自己限定的二十四小时，您知道，已经过去了十二个。对了，就是事先排练过，您也未必能演得比方才更出色。”说完他就走了，撇下我对他的用意全然摸不着头脑，心里还相当着恼。一路跟着我们走小径的太平间，蹭了蹭我的裙子。她早先那股傲气已经丢尽，添了几分憔悴仓皇的模样，还瘦得厉害。可她抬眼望我的那双黄眼睛，依旧又自足又通透，与科罗尔的眼睛像得出奇，惹得我不耐烦地一脚把她拨开，砰地关上了门。
@@ -100,7 +100,7 @@ Aside from reading “croked” to be “croaked” and thinking for a wild seco
 
  **赫尔达·汉辛格。**
 
-除了有一霎把她写的『学坏了』（croked）恍惚看成『翘辫子了』（croaked）、还当她是来通报盖恩赛的死讯之外，赫尔达这封惊人的书信，我读来毫无滞碍。这口气一听就是她本人；而赫尔达为人诚实，所以我连怀疑她话真话假的那一点可疑的快意都捞不着。再说，把这东西转交给奥利里是我的本分，倘若找得到他，我本该立刻就交的。可他遍寻不见，我终究揣着一颗愈发沉重的心，下楼吃午饭去了。
+除了有一霎把她写的“学坏了”（croked）恍惚看成“翘辫子了”（croaked）、还当她是来通报盖恩赛的死讯之外，赫尔达这封惊人的书信，我读来毫无滞碍。这口气一听就是她本人；而赫尔达为人诚实，所以我连怀疑她话真话假的那一点可疑的快意都捞不着。再说，把这东西转交给奥利里是我的本分，倘若找得到他，我本该立刻就交的。可他遍寻不见，我终究揣着一颗愈发沉重的心，下楼吃午饭去了。
 
 ===Original===
 The afternoon passed as slowly as the morning. O’Leary stayed out of sight, I heard no news about Corole or the radium, and the note from Huldah was simply burning a hole in my pocket. I tried telephoning to O’Leary but could not even get an answer from his servant. It was while I was in the general office that someone telephoned for Dr. Hajek. Miss Jones was at the telephone and asked me to call him, saying he was in the south wing.
@@ -111,7 +111,7 @@ I found Dr. Hajek in Room 17 changing a dressing. He dropped his forceps and pu
 ===Chinese===
 下午过得同上午一样慢。奥利里踪影全无，科罗尔和镭的消息我一条也没听着，赫尔达那封信简直在我口袋里烧出一个洞来。我想法子给奥利里打电话，可连他仆人的回话都讨不到一句。我在总办公室里的时候，有人打电话来找海耶克医生。琼斯小姐守着电话，请我去叫他，说他人在南翼。
 “是个女的。”她朝我眨眨眼说。“她不肯报姓名，也不肯留号码。”
-我在17号病房（Room 17）找到了海耶克医生，他正在换敷料。他失手掉了镊子，又急急匆匆扯下橡胶手套，扯得一只手掌上都裂开了。
+我在17号病房找到了海耶克医生，他正在换敷料。他失手掉了镊子，又急急匆匆扯下橡胶手套，扯得一只手掌上都裂开了。
 “把镊子捡起来，消消毒。”他吩咐随班护士。“我一会儿就回来。”
 
 ===Original===
@@ -121,7 +121,7 @@ It seemed a singular thing that this man Hajek was at liberty to go about the ho
 And some twenty minutes later I was quite sure that I saw Dr. Hajek going unostentatiously out the grade door toward the garage, though when the bell rang for dinner he was sitting in the general office smoking a forbidden cigar and reading the evening papers with the utmost composure.
 
 ===Chinese===
-想必他看出了我脸上的不以为然，因为出门的时候，他咕哝了句什么正等着一要紧电话、十七号在他回来之前不会有什么事。走廊里，一名警察斜倚在18号病房的门上，懒洋洋地站着。海耶克医生打量了他一眼，一脸琢磨，却对他守在那儿不置一词——依我看，这部署蠢得出奇。要依我说，把镭在严守之下挪到什么保险的地方去，不知要好上多少；可奥利里的事，毕竟是奥利里的。
+想必他看出了我脸上的不以为然，因为出门的时候，他咕哝了句什么正等着一通要紧电话、十七号在他回来之前不会有什么事。走廊里，一名警察斜倚在18号病房的门上，懒洋洋地站着。海耶克医生打量了他一眼，一脸琢磨，却对他守在那儿不置一词——依我看，这部署蠢得出奇。要依我说，把镭在严守之下挪到什么保险的地方去，不知要好上多少；可奥利里的事，毕竟是奥利里的。
 说来也怪，这个姓海耶克的人竟可以满医院自由来去，护士们事事听他的，由他尽责照料病人，而与此同时，他几乎肯定以某种方式搅在我们遭上的这桩丑恶、肮脏的惨剧里。我跟在他那件白大褂后头穿过一道道走廊，想起有一份档案我原打算查一查，便也跟进了总办公室。可是，当我俯身在档案柜上时，他那通简短谈话虽然一字一句都送进我耳朵，我却什么名堂也听不出来。统共三个“是”，一个“不”，末了一句“好的”。说完他便挂上听筒，脚步轻快地朝南翼、朝17号病房去了。琼斯小姐也不比我多知道什么，因为他通话时眼睛一直盯着她，她没敢偷听。
 “有一件事我知道，基特小姐，”我正要走，她说。“电话那头的声音，听上去千真万确就是莱瑟尼小姐的。”
 大约二十分钟后，我相当有把握地看见海耶克医生不事声张地出了地坪门，朝车库去了；可晚饭铃响的时候，他却坐在总办公室里，抽着一支犯禁的雪茄，读着晚报，从容到了极点。
@@ -136,7 +136,7 @@ Once I caught a fragment of conversation from a little group of nurses down at t
 中间那段时光，我大半都在各个大厅里游荡；我心神不定，什么事也安不下心去做，单论有没有什么有趣的事，整个下午算是彻底泡汤，于是吃晚饭时我心绪好不到哪儿去。
 有一回，我捕捉到桌子尽头一小圈护士谈话的碎片。
 “……我就问：‘这么大的雨，那人蹲在外头接骨木丛里到底干什么？’她说：‘他在看守18号病房。’”
-“他们干吗看守18号病房（Room 18）？”弗格森小姐睁圆了眼睛问。
+“他们干吗看守18号病房？”弗格森小姐睁圆了眼睛问。
 
 ===Original===
 “Don’t ask me!” The first girl shrugged her shoulders. “But there have been a couple of men, besides that policeman in the south wing, hanging around all day; I don’t think they are police because they don’t wear uniforms, but they didn’t have their eyes off the windows of Room 18 all day long.”
@@ -146,7 +146,7 @@ Once I caught a fragment of conversation from a little group of nurses down at t
 “Well, whatever it is, I wish it would be settled,” announced Miss Ferguson vigorously. “I’m getting so nervous I drop everything I touch. And my neck is stiff from twisting it to look back over my shoulder.”
 
 ===Chinese===
-“别问我！”头一个说话的姑娘耸了耸肩。“不过除了南翼那个警察，还有两个人转悠了一整天；我看他们不是警察，因为不着制服，可一天到晚，他们眼睛就没离开过18号病房（Room 18）那几扇窗。”
+“别问我！”头一个说话的姑娘耸了耸肩。“不过除了南翼那个警察，还有两个人转悠了一整天；我看他们不是警察，因为不着制服，可一天到晚，他们眼睛就没离开过18号病房那几扇窗。”
 “你们说，这是图什么？”有人耳语道，那声音又紧又尖，全桌都听得真真的。
 “我哪儿知道！”
 “天哪，幸亏我不在南翼当班。”另外有人说，桌上所有的眼睛立刻齐刷刷落到了我身上。
@@ -179,7 +179,7 @@ What was going on in the dark room? What did it mean?
 > 18号病房上方的红灯亮起时，去应答。
 
 我霍然转身，顺着长廊朝尽头那扇关着的、深不可测的门望去。走廊没入暗影里，那扇门本身也已分辨不清；可我恍惚觉得，远处南门的玻璃格上，正闪烁着我头顶灯罩透下的一线绿光。
-“18号病房（Room 18）上方的红灯亮起时，去应答。”
+“18号病房上方的红灯亮起时，去应答。”
 黑屋子里正在发生什么？这话是什么意思？
 
 ===Original===
@@ -190,7 +190,7 @@ When the red light shines﻿ ﻿… After what seemed eons of time I strolled 
 
 ===Chinese===
 幸亏我手下人手充裕，不然脑子里悬着这么一件骇人的事，我根本没法当班办事。事实上，病区里的种种传唤我几乎没放在心上，只把目光在腕表和南翼走廊那片黑影幢幢的尽头之间来回逡巡。
-18号病房（Room 18）上方的红灯亮起时——！
+18号病房上方的红灯亮起时——！
 它几时会亮——推开那扇厚重的桉木门，我将会看到什么？
 红灯亮起时……挨过仿佛万世长的一段时光，我装出偶然路过、力求镇定的样子，朝那边踱去。走近那扇神秘的门时，我的心开始狂跳起来。我在走廊南端停下脚步，假装端详挂在墙上的一支体温计，耳朵却全数竖着，听那扇幽幽泛光的桉木门板。里面没有一丝声响；我在那左近逗留了好一阵，仍旧什么也没听见。
 

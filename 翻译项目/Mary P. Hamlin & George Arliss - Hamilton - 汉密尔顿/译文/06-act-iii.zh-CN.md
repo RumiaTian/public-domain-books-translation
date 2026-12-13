@@ -462,7 +462,7 @@ Scene.﻿—Same as in Act II. In October of the same year. There are flowers ab
 
 **汉密尔顿**：*（拥抱她，吻她）* 今天是你的日子，贝特西，就是套上野马也休想把我从你身边拽走。
 
-**斯凯勒**：*（幕后）* 您稍等，大法官。我去瞧瞧他在不在家。老伯，汉密尔顿先生在家吗？
+**斯凯勒**：*（幕后）* 您稍等，大法官。我去瞧瞧他在不在家。大叔，汉密尔顿先生在家吗？
 
 **泽基尔**：*（幕后）* 您里边请，先生。
 
@@ -655,7 +655,7 @@ Scene.﻿—Same as in Act II. In October of the same year. There are flowers ab
 
 **杰伊**：*（讶然）* 犯嘀咕？为什么？
 
-**汉密尔顿**：杰斐逊先生有难言之隐要同我讲的时候，说的恰恰就是这句话。
+**汉密尔顿**：杰斐逊先生有难听的话要同我讲的时候，说的恰恰就是这句话。
 
 ===Original===
 **Jay**：You are right. I have something that it is not easy to say to you.
@@ -977,7 +977,7 @@ Scene.﻿—Same as in Act II. In October of the same year. There are flowers ab
 **Giles**：Of course I’m sure!
 
 ===Chinese===
-**贾尔斯**：*（火气上来）* 他不是我的朋友！在这些信之前，我从没见过这个人。
+**贾尔斯**：*（火气上来）* 他不是我的朋友！在他拿着这些信找上我之前，我从没见过这个人。
 
 **汉密尔顿**：您肯定？
 
@@ -1283,11 +1283,11 @@ Scene.﻿—Same as in Act II. In October of the same year. There are flowers ab
 **Hamilton**：*（C.）* I think, gentlemen, we will not endeavor to restrain Mr. Giles in the execution of his duty.
 
 ===Chinese===
-**杰伊
-						杰斐逊
-						门罗**：嘘——嘘！
+**杰伊**
+**杰斐逊**
+**门罗**：嘘——嘘！
 
-**贾尔斯**：*（嗓门高大，气势汹汹）* 我不领受谁给我上笼头。我是弗吉尼亚受信赖的代表，为本州谋最大的利益是我的本分。
+**贾尔斯**：*（嗓门高大，气势汹汹）* 我不许谁堵我的嘴。我是弗吉尼亚受信赖的代表，为本州谋最大的利益是我的本分。
 
 **汉密尔顿**：*（台中）* 诸位，我想我们就不必费心阻拦贾尔斯先生履行他的本分了。
 
@@ -1339,7 +1339,7 @@ Scene.﻿—Same as in Act II. In October of the same year. There are flowers ab
 
 **汉密尔顿**：*（望向妻子。她惊得一颤，被斯凯勒扶住）* 眼下，我还不知道我会说什么，贾尔斯先生。
 
-**贾尔斯**：到那时，你的州债法案就再想也别想通了，就算杰斐逊和门罗都站在你背后也没用。舆论会太厉害。
+**贾尔斯**：到那时，你的州债法案就休想通过了，就算杰斐逊和门罗都站在你背后也没用。舆论会太厉害。
 
 ===Original===
 **Jefferson**：*（Coming in between **Hamilton** and **Giles**.）* Citizen Hamilton, you must excuse me. I cannot stand by while Citizen Giles continues in this way. I wish to express my regret that a representative of Virginia should behave in such a deplorable manner. *（Bows to **Hamilton**.）* I take my leave.
@@ -1506,8 +1506,8 @@ Scene.﻿—Same as in Act II. In October of the same year. There are flowers ab
 ===Chinese===
 **贝特西**：*（看看门罗和杰伊）* 他们会说出去吗？
 
-**杰伊
-						门罗**：不会。
+**杰伊**
+**门罗**：不会。
 
 **贝特西**：*（缓缓地）* 那么，这事就永远不必让人知道了。
 

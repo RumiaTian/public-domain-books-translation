@@ -16,7 +16,7 @@ Phillis was brought from Africa to America, in the year 1761, between seven and 
 As to her writing, her own curiosity led her to it; and this she learnt in so short a time, that in the year 1765, she wrote a letter to the Rev. Mr. Occom, the Indian Minister, while in England.
 
 ===Chinese===
-至于书写，是她自己的好奇心引她入门的；且她在极短的时间内便已学会，以至于 1765 年，正当印第安牧师奥卡姆牧师（the Rev. Mr. Occom）旅居英国之时，她给他写了一封信。
+至于书写，是她自己的好奇心引她入门的；且她在极短的时间内便已学会，以至于 1765 年，正当印第安传道人奥卡姆牧师（the Rev. Mr. Occom）旅居英国之时，她给他写了一封信。
 
 ===Original===
 She has a great inclination to learn the Latin tongue, and has made some progress in it. This relation is given by her master who bought her, and with whom she now lives.

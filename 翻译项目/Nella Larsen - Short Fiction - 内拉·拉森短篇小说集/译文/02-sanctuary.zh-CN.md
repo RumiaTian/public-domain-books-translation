@@ -34,7 +34,7 @@ The woman’s brown gaze was immediately on him, though she did not move. She sa
 “W’at you done done now?”
 
 ===Chinese===
-那女人褐色的目光立刻落在他身上，人却一动不动。她说：“你倒是急得很哪，吉姆·哈默（Jim Hammer）？”可这话又不全然是问句。
+那女人褐色的目光立刻落在他身上，人却一动不动。她说：“你倒是一点也不急啊，吉姆·哈默（Jim Hammer）？”可这话又不全然是问句。
 
 “俺摊上麻烦了，普尔太太，”那男人解释道，声音发着抖，手指抽动着。
 
@@ -126,7 +126,7 @@ Annie Poole cut him off. “Dis ain’t no time foh all dat kin’ o’ fiddle-d
 Without further comment the man did as he was told. After he had laid his soiled body and grimy garments between her snowy sheets, Annie Poole carefully rearranged the covering and placed piles of freshly laundered linen on top. Then she gave a pat here and there, eyed the result, and finding it satisfactory, went back to her cooking.
 
 ===Chinese===
-那男人没再多话，照吩咐做了。等他把污脏的身子和平垢的衣裳安置进她那雪白的床单之间，安妮·普尔细心地把被盖重新掖好，在上头又摞上一叠叠刚浆洗过的床单衣物。然后她这儿拍拍、那儿按按，端量了一下成果，觉得满意，便回头继续做饭去了。
+那男人没再多话，照吩咐做了。等他把污脏的身子和满是污垢的衣裳安置进她那雪白的床单之间，安妮·普尔细心地把被盖重新掖好，在上头又摞上一叠叠刚浆洗过的床单衣物。然后她这儿拍拍、那儿按按，端量了一下成果，觉得满意，便回头继续做饭去了。
 
 ### III / 三
 

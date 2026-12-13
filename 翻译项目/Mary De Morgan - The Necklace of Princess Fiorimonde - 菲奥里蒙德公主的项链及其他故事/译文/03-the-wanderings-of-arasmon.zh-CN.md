@@ -66,7 +66,7 @@ When she saw it, Chrysea turned to the woman of the house, who stood beside her,
 The woman turned and pointed towards the moor. “Over yonder,” she said, “dwells a terrible old wizard by whom we are bewitched, and he has a number of little dark elves who are his servants, and these are they who make our village what you see it. You don’t know how sad it is to live here. The elves steal our eggs, and milk, and poultry, so that there is never enough for us to eat, and we are half-starved. They pull down our houses, and undo our work as fast as we do it. They steal our corn when it is standing in sheaves, so that we find nothing but empty husks;” and as she ceased speaking the woman sighed heavily.
 
 ===Chinese===
-妇人转过身，朝荒原那边指去。“就在那边，”她说，“住着一个可怕的老巫师，我们全着了他的魔道。他手下有一大群黑小精灵做仆从，把我们的村子糟蹋成你眼前这模样的，正是他们。你不知道住在这儿有多愁苦：精灵们偷我们的鸡蛋、牛奶、鸡鸭，叫我们总也吃不饱，个个半饥半饿；他们拆我们的房子，我们前脚修好，他们后脚就毁掉；庄稼捆成捆立在地里，他们也要偷走，只剩下空壳给我们。”妇人说完，重重叹了口气。
+妇人转过身，朝荒野那边指去。“就在那边，”她说，“住着一个可怕的老巫师，我们全着了他的魔道。他手下有一大群黑小精灵做仆从，把我们的村子糟蹋成你眼前这模样的，正是他们。你不知道住在这儿有多愁苦：精灵们偷我们的鸡蛋、牛奶、鸡鸭，叫我们总也吃不饱，个个半饥半饿；他们拆我们的房子，我们前脚修好，他们后脚就毁掉；庄稼捆成捆立在地里，他们也要偷走，只剩下空壳给我们。”妇人说完，重重叹了口气。
 
 ===Original===
 “But if they do all this harm,” said Chrysea, “why do not some of you go to the moor and drive them away?”
@@ -74,9 +74,9 @@ The woman turned and pointed towards the moor. “Over yonder,” she said, “d
 “It is part of the spell,” said the woman, “that we can neither hear nor see them. I have heard my grandfather say that in the old time this place was no different to others, but one day this terrible old magician came and offered the villagers a great deal of money if they would let him dwell upon the moor; for before that it was covered with golden gorse and heather, and the country folk held all their merrymakings there, but they were tempted with the gold, and sold it, and from that day the elves have tormented us; and as we cannot see them, we cannot get rid of them, but must just bear them as best we may.”
 
 ===Chinese===
-“可他们既然这样作恶，”克丽西娅说，“你们怎么不有人上荒原去，把他们赶走呢？”
+“可他们既然这样作恶，”克丽西娅说，“你们怎么不有人上荒野去，把他们赶走呢？”
 
-“咒语的厉害就在这里，”妇人说，“我们既听不见他们，也看不见他们。我听我祖父说过，从前这地方同别处没什么两样；有一天，这个可怕的老巫师来了，说要住到荒原上去，肯给村民们许多许多钱。在那以前，荒原上开满金雀花和石楠，乡下人的种种游乐都在那儿举行；可人们受了金钱的诱惑，把它卖了。从那天起，精灵们就折磨起我们来。我们又看不见他们，赶也赶不走，只好尽力忍受着。”
+“咒语的厉害就在这里，”妇人说，“我们既听不见他们，也看不见他们。我听我祖父说过，从前这地方同别处没什么两样；有一天，这个可怕的老巫师来了，说要住到荒野上去，肯给村民们许多许多钱。在那以前，荒野上开满金雀花和石楠，乡下人的种种游乐都在那儿举行；可人们受了金钱的诱惑，把它卖了。从那天起，精灵们就折磨起我们来。我们又看不见他们，赶也赶不走，只好尽力忍受着。”
 
 ===Original===
 “That is a sad way to speak,” said Chrysea. “Cannot you find out what the spell really is and break it?”
@@ -86,7 +86,7 @@ The woman turned and pointed towards the moor. “Over yonder,” she said, “d
 ===Chinese===
 “这样说话，未免太凄惨了，”克丽西娅说，“你们就不能打听清楚那咒语究竟是什么，把它破了吗？”
 
-“那咒语是一支歌，”妇人说，“每天夜里他们都重新唱一遍。据说，若有人能在午夜到天亮之间上荒原去，听他们唱了那支歌，再照他们自己的样子把那曲调从头到尾唱完，魔咒就会破掉，我们也就自由了。可去的必须是从来没有拿过他们钱的人，所以我们去不得——我们既看不见他们，也听不见他们。”
+“那咒语是一支歌，”妇人说，“每天夜里他们都重新唱一遍。据说，若有人能在午夜到天亮之间上荒野去，听他们唱了那支歌，再照他们自己的样子把那曲调从头到尾唱完，魔咒就会破掉，我们也就自由了。可去的必须是从来没有拿过他们钱的人，所以我们去不得——我们既看不见他们，也听不见他们。”
 
 ===Original===
 “But I have not taken their money,” said Chrysea. “And there is no tune I cannot sing when I have heard it once. So I will go to the moor for you and break the spell.”
@@ -94,7 +94,7 @@ The woman turned and pointed towards the moor. “Over yonder,” she said, “d
 “Nay, do not think of such a thing,” cried the woman. “For the elves are most spiteful, and you don’t know what harm they might do to you, even if you set us free.”
 
 ===Chinese===
-“我可没有拿过他们的钱，”克丽西娅说，“而且凡是我听过一遍的曲调，没有不会唱的。我替你们上荒原去，把这咒破了。”
+“我可没有拿过他们的钱，”克丽西娅说，“而且凡是我听过一遍的曲调，没有不会唱的。我替你们上荒野去，把这咒破了。”
 
 “不，千万别打这个主意，”妇人喊道，“那些精灵歹毒得很；就算你救了我们，你也不知道他们会怎么害你。”
 
@@ -108,7 +108,7 @@ Chrysea said no more, but all the evening she thought of what the woman had told
 “Poor bird!” said she gently; “I wish I could give this village its liberty as easily as I can give you yours,” and carrying it with her she walked on towards the moor. It was a large waste piece of land, and looked as though it had been burnt, for the ground was charred and black, and there was no grass or green plant growing on it, but there were some blackened stumps of trees, and to these Chrysea went, and hid herself behind one to wait and see what would come. She watched for a long time without seeing anyone, but at last there rose from the ground not far from her a lurid gleam, which spread and spread until it became a large circle of light, in the midst of which she saw small dark figures moving, like ugly little men. The light was now so bright that she could distinguish each one quite plainly, and never before had she seen anything so ugly, for they were black as ink, and their faces were twisted and looked cruel and wicked.
 
 ===Chinese===
-“可怜的鸟儿！”她轻声说，“但愿我能像给你自由这样容易，也把这村子放了生。”说着，她捧着鸟儿，一路朝荒原走去。那是一大片荒废的土地，像被大火烧过似的：地面焦黑，寸草不生，连一棵绿色的植物也没有，只剩几个烧黑的树桩。克丽西娅走到树桩那里，藏在一个后面，等着看会来些什么。她望了很久很久，什么也没望见；末了，离她不远的地上升起一团阴惨的光，越扩越大，最后成了一个巨大的光环。光环当中，她看见一些黑影在动，像一个个丑陋的小人。这时光已亮得很，她把每一个都看得清清楚楚——她从未见过这样丑恶的东西：他们黑得像墨，脸都扭歪着，一副狠毒邪恶的相貌。
+“可怜的鸟儿！”她轻声说，“但愿我能像给你自由这样容易，也把这村子放了生。”说着，她捧着鸟儿，一路朝荒野走去。那是一大片荒废的土地，像被大火烧过似的：地面焦黑，寸草不生，连一棵绿色的植物也没有，只剩几个烧黑的树桩。克丽西娅走到树桩那里，藏在一个后面，等着看会来些什么。她望了很久很久，什么也没望见；末了，离她不远的地上升起一团阴惨的光，越扩越大，最后成了一个巨大的光环。光环当中，她看见一些黑影在动，像一个个丑陋的小人。这时光已亮得很，她把每一个都看得清清楚楚——她从未见过这样丑恶的东西：他们黑得像墨，脸都扭歪着，一副狠毒邪恶的相貌。
 
 ===Original===
 They joined hands, and, forming a ring, danced slowly round, and, as they did so, the ground opened, and there rose up in their centre a tiny village exactly like the spellbound village, only that the houses were but a few inches high. Round this the elves danced, and then they began to sing. Chrysea listened eagerly to their singing, and no sooner had they done, than she opened her lips and sang the same tune through from beginning to end just as she had heard it.
@@ -178,7 +178,7 @@ Then he called some of the men together and told them that his wife had wandered
 The sun was beginning to set and twilight to cover the land, when Arasmon came on to the moor where Chrysea had met her fate. That, too, was changed. Flowers and grass were already beginning to grow there, and the children of the village, who till now had never dared to venture near it, were playing about it. Arasmon could hear their voices as he came near the tree against which Chrysea had leaned, and on which now hung the golden harp. In the branches above sat the blackbird singing, and Arasmon stopped and listened to its song, and thought he had never heard a bird sing so sweetly before. For it sang the magic song by which Chrysea had broken the elves’ spell, the first tune it had heard since it regained its liberty.
 
 ===Chinese===
-太阳西沉，暮色笼罩大地的时候，阿拉斯蒙走上了那片荒原——克丽西娅就是在这里遭的劫数。荒原也变了样：花草已经开始生长，村里的孩子们——他们从前从不敢走近这儿——正在原上四处玩耍。阿拉斯蒙走近克丽西娅当初倚过的那棵树，听见孩子们的欢声；树上如今挂着一具金竖琴。枝头高处坐着那只乌鸫，正在歌唱。阿拉斯蒙驻足听它唱，心想自己从没听过一只鸟唱得这样甜。它唱的正是那支魔歌——克丽西娅破精灵咒语的那支歌，也是它重获自由以来听到的第一支曲子。
+太阳西沉，暮色笼罩大地的时候，阿拉斯蒙走上了那片荒野——克丽西娅就是在这里遭的劫数。荒野也变了样：花草已经开始生长，村里的孩子们——他们从前从不敢走近这儿——正在荒野上四处玩耍。阿拉斯蒙走近克丽西娅当初倚过的那棵树，听见孩子们的欢声；树上如今挂着一具金竖琴。枝头高处坐着那只乌鸫，正在歌唱。阿拉斯蒙驻足听它唱，心想自己从没听过一只鸟唱得这样甜。它唱的正是那支魔歌——克丽西娅破精灵咒语的那支歌，也是它重获自由以来听到的第一支曲子。
 
 ===Original===
 “Dear blackbird,” said Arasmon, looking up to it, “I wish your singing could tell me where to find my wife Chrysea;” and as he looked up he saw a golden harp hanging upon the branches, and he took it down and ran his fingers over the strings. Never before did harp give forth such music. It was like a woman’s voice, and was most beautiful, but so sad that when Arasmon heard it he felt inclined to cry. It seemed to be calling for help, but he could not understand what it said, though each time he touched the strings it cried, “Arasmon, Arasmon, I am here! It is I, Chrysea;” but though Arasmon listened, and wondered at its tones, yet he did not know what it said.
@@ -206,7 +206,7 @@ But Chrysea was nowhere to be found, and at last the villagers declared she must
 He walked for many, many miles far away from the village and the moor, and when he came to any farmhouses, or met any country people on the road he began to play, and everyone thronged round him and stared, in breathless surprise at his beautiful music. When he had done he would ask them, “Have you seen my wife Chrysea? She is dressed in white and gold, and sings more sweetly than any of the birds of heaven.”
 
 ===Chinese===
-他走了很远很远的路，把村庄和荒原远远抛在身后。每逢走到农舍，或是在路上遇见乡民，他便弹起琴来；人人围拢过来，屏息惊叹这美妙的音乐。弹完了，他便问：“你们见过我的妻子克丽西娅吗？她穿一身白和金的衣裳，唱起歌来，比天上的任何鸟儿都甜。”
+他走了很远很远的路，把村庄和荒野远远抛在身后。每逢走到农舍，或是在路上遇见乡民，他便弹起琴来；人人围拢过来，屏息惊叹这美妙的音乐。弹完了，他便问：“你们见过我的妻子克丽西娅吗？她穿一身白和金的衣裳，唱起歌来，比天上的任何鸟儿都甜。”
 
 ===Original===
 But all shook their heads and said, “No, she had not been there;” and whenever he came to a strange village, where he had not been before, he called, “Chrysea, Chrysea, are you here?” but no Chrysea answered, only the harp in his hands cried whenever he touched its strings, “It is I, Arasmon! It is I, Chrysea!” but though he thought its notes like Chrysea’s voice, he never understood them.
@@ -280,7 +280,7 @@ The fishermen asked who it was who had played the harp; “For,” they said, �
 “Arasmon! Arasmon! listen to me. It is I, Chrysea;” but again no one understood it, and though all pitied him, no one could help him.
 
 ===Chinese===
-“就是这位好心的琴师，在我们守望的时候弹的琴，”渔妇们说。众人不约而同转向阿拉斯蒙，含着泪向他道谢，问他能为她做些什么，或送他什么东西，聊表心意。阿拉斯蒙却摇头说：“你们帮不了我什么，除非你们能告诉我，上哪儿去找我的妻子克丽西娅——我漂泊，就是为了寻她。”渔妇们摇了摇头，再说一遍对她的下落一无所知。他拨动琴弦，琴弦又喊了起来：
+“就是这位好心的琴师，在我们守望的时候弹的琴，”渔妇们说。众人不约而同转向阿拉斯蒙，含着泪向他道谢，问他她们能为他做些什么，或送他什么东西，聊表心意。阿拉斯蒙却摇头说：“你们帮不了我什么，除非你们能告诉我，上哪儿去找我的妻子克丽西娅——我漂泊，就是为了寻她。”渔妇们摇了摇头，再说一遍对她的下落一无所知。他拨动琴弦，琴弦又喊了起来：
 
 “阿拉斯蒙！阿拉斯蒙！听我说。是我呀，克丽西娅！”可是仍旧没有人听得懂。众人虽然都怜悯他，却没有一个能帮上他。
 
@@ -304,7 +304,7 @@ At last he came to the chief city where the King dwelt, and here he found all th
 ===Chinese===
 末了，他来到国王驻跸的都城。这里，人人都在筑城墙、修堡垒，准备守城——他们知道敌人就要来围攻了；可兵士们个个愁眉苦脸，垂头丧气。
 
-“我们打不赢的，”他们说，“敌人一个人对我们三个，他们会攻下我们的城，俘虏我们的国王。”
+“我们打不赢的，”他们说，“他们三个打我们一个，他们会攻下我们的城，俘虏我们的国王。”
 
 ===Original===
 That night as the watchmen looked over the walls, they saw in the distance an immense army marching towards them, and their swords and helmets glittered in the moonlight.
@@ -560,7 +560,7 @@ When she had gone Arasmon sat by the wayside and wept as though his heart would 
 Then he rose. “I will go to the moor,” he said, “and look for the tree on which I found my harp, and that will be my last resting-place, for surely my strength will carry me no farther.” So he tottered slowly on, calling, as he went, in a weak voice, “Chrysea, my Chrysea! are you here? I have sought you over the world since you left me, and now that I am old and like to die, I am come to seek you where we parted.”
 
 ===Chinese===
-随后他站起身来。“我要到荒原去，”他说，“去找那棵我拾到竖琴的树。那就是我最后的安息之地了——我的气力，必定撑不到更远的地方了。”他踉踉跄跄、慢慢走去，一路用微弱的声音唤着：“克丽西娅，我的克丽西娅！你在这儿吗？自从你离开我，我寻遍了全世界；如今我老了，快要死了，我回到我们分手的地方来寻你了。”
+随后他站起身来。“我要到荒野去，”他说，“去找那棵我拾到竖琴的树。那就是我最后的安息之地了——我的气力，必定撑不到更远的地方了。”他踉踉跄跄、慢慢走去，一路用微弱的声音唤着：“克丽西娅，我的克丽西娅！你在这儿吗？自从你离开我，我寻遍了全世界；如今我老了，快要死了，我回到我们分手的地方来寻你了。”
 
 ===Original===
 When he came upon the moor, he wondered again at the change of all the country round. He thought of the charred, blackened waste on which he had stood before, and now he looked with amazement at the golden gorse, the purple heather, so thick that he could scarcely pick his way amongst it.
@@ -568,7 +568,7 @@ When he came upon the moor, he wondered again at the change of all the country r
 “It is a beautiful place now,” he said, “but I liked it better years ago, deserted and desolate though it was, for my Chrysea was here.”
 
 ===Chinese===
-他走上荒原，又惊讶于四野的巨变。他想起先前自己站过的那片焦黑的荒地；如今眼前却是金雀花和紫石楠，开得那样繁盛，他几乎无从下脚，只能惊叹。
+他走上荒野，又惊讶于四野的巨变。他想起先前自己站过的那片焦黑的荒地；如今眼前却是金雀花和紫石楠，开得那样繁盛，他几乎无从下脚，只能惊叹。
 
 “如今这地方真美，”他说，“可我更喜欢它多年前的模样，尽管那时它荒凉冷落——因为我的克丽西娅在过这里。”
 

@@ -246,7 +246,7 @@ Some few lions, tigers, bears, and other animals did indeed escape, together wit
 In the castle yard at Longtover may still be seen the bones of an elephant which was found dying in the woods near that spot.
 
 ===Chinese===
-走兽既已写到这里，林中的飞禽本不必再费笔墨——人人都知道它们并非从来就是野的，而且的确可以拿来同我们围场里养的家禽一比。诸如灌丛母鸡、林火鸡、加莱纳鸡（galenae）、孔雀、白鸭与白鹅，如今虽野得像鹰一样，却尽人皆知，它们都曾是被驯养的。
+走兽既已写到这里，林中的飞禽本不必再费笔墨——人人都知道它们并非从来就是野的，而且的确可以拿来同我们围场里养的家禽一比。诸如林鸡、林火鸡、加莱纳鸡（galenae）、孔雀、白鸭与白鹅，如今虽野得像鹰一样，却尽人皆知，它们都曾是被驯养的。
 
 在极为古老的年代，无数苑囿和猎苑里养着赤鹿与黇鹿，它们逸出之后，有如此广袤的土地可供不受侵扰地漫游，便一路繁衍，至今多得已无法计数，我亲眼见过一千头聚在一处。据我所知，就在这四十年间，狍子也从极北之地南下，如今林中便有了三种鹿。在它们之前，松貂（pine-marten）也从同一方向迁来，虽还不常见，据信正在增多。大变（the change）发生后的头几年，人们一度担忧，那些作为珍奇之物圈在兽苑里的外来猛兽会繁衍开来、盘踞林中。但这样的事并未发生。
 
@@ -364,7 +364,7 @@ Of the sorcerers, and particularly the sorceresses, among them, all have heard, 
 ===Chinese===
 如今常称作罗姆人（Romany）与钦加里人（Zingari）者，古时以吉普赛人（gipsy）之名，早已为人熟知。的确，他们夸耀自家的世系，比我们所能上溯的最古家世还要久远得多——古人于他们，不过是后生晚辈。他们说（这一点无可置疑），即便在那个紧邻当今的文明极盛之世，他们仍保全了种族血液的纯粹无杂；他们从不居于固定的屋顶之下，也从不向当令的宗教屈膝。他们自外于世人；文明既已消散，他们依然如故，与文明肇始之前一模一样。
 
-自那场大变以来，他们的人数大增；倘若不是彼此兵连祸结，他们几乎有望将屋居人（house people）从这片土地上荡涤净尽。但部族如此繁多，各有其国王、女王或公爵，权势遂分，声势遂解。林人各家族的主宰总是男人；而在吉普赛人中，女子、乃至少女，也常常执掌无上权柄，只是必须出自圣血。这些国王与公爵在部族之内是绝对的独裁者，颔首之间，便可将触怒他们的人置于死地。族人自襁褓起便被训以最朴质的服从，此类处决因而罕见；但号令处决的权柄，从来不曾有一刻受人置疑。
+自那场大变以来，他们的人数大增；倘若不是彼此兵连祸结，他们几乎有望将屋居人（house people）从这片土地上荡涤净尽。但部族如此繁多，各有其国王、女王或公爵，权势遂分，声势遂解。林中人各家族的主宰总是男人；而在吉普赛人中，女子、乃至少女，也常常执掌无上权柄，只是必须出自圣血。这些国王与公爵在部族之内是绝对的独裁者，颔首之间，便可将触怒他们的人置于死地。族人自襁褓起便被训以最朴质的服从，此类处决因而罕见；但号令处决的权柄，从来不曾有一刻受人置疑。
 
 他们中间的巫师，尤其是巫婆，无人不晓；的确，他们栖居之地，仿佛处处弥漫着神秘与魔法。他们住帐篷，虽不断从一区迁往另一区，部族之间却从不冲突，也不交错而行，因为各族皆有专属路线，绝不容他人僭入。他们也略事农耕，畜有羊群牛群，但劳作一概由女子承担。男子则总在马上，或在帐篷中酣睡。
 
@@ -698,7 +698,7 @@ Instead of a lock, the chest was fastened by a lengthy thong of oxhide, which no
 ===Original===
 Besides the parchments which were nearest the top, as most in use, there were three books, much worn and decayed, which had been preserved, more by accident than by care, from the libraries of the ancients. One was an abridged history of Rome, the other a similar account of English history, the third a primer of science or knowledge; all three, indeed, being books which, among the ancients, were used for teaching children, and which, by the men of those days, would have been cast aside with contempt.
 ===Chinese===
-最常用、因而搁在最上层的羊皮纸之外，箱里还有三本书，磨损朽坏得厉害，是从古人的藏书里传下来的——与其说靠爱护，不如说靠偶然。一本是罗马史节略，一本是英格兰史的同类简编，第三本是科学或知识的启蒙读本；其实三本都是古人用来教孩子的书，而在今人看来，本该不屑一顾地撇在一边。
+最常用、因而搁在最上层的羊皮纸之外，箱里还有三本书，磨损朽坏得厉害，是从古人的藏书里传下来的——与其说靠爱护，不如说靠偶然。一本是罗马史节略，一本是英格兰史的同类简编，第三本是科学或知识的启蒙读本；其实三本都是古人用来教孩子的书，而在彼时之人看来，本该不屑一顾地撇在一边。
 
 ===Original===
 Exposed for years in decaying houses, rain and mildew had spotted and stained their pages; the covers had rotted away these hundred years, and were now supplied by a broad sheet of limp leather with wide margins far overlapping the edges; many of the pages were quite gone, and others torn by careless handling. The abridgment of Roman history had been scorched by a forest fire, and the charred edges of the leaves had dropped away in semicircular holes. Yet, by pondering over these, Felix had, as it were, reconstructed much of the knowledge which was the common (and therefore unvalued) possession of all when they were printed.
@@ -788,11 +788,11 @@ Upon the right hand, after the dwelling-house, and connected with it, came the s
 ===Chinese===
 不多时，传来一阵车轴吱嘎作响的声音，货车越行越近，响声也越来越大，直到近乎尖啸。睡着的人不安地动了动，但即便在梦中也辨出了这声响，便没有醒。可怕的响声停了；接着是人语声，仿佛墙外一人和墙内一人正在彼此招呼；一扇大门荡开，货车从卧室窗下驶过。响声几乎贴着耳边时，纵然习以为常，费利克斯也招架不住这般刺耳。他坐起来片刻，望了望墙上那块方形光斑，想从它的位置估量时辰。
 
-再过一两分钟，货车到了货栈，车轴的吱嘎声便止了，他随即回到枕上。窗外、就在窗下，有一条道路，把围场部分地分作两半：住屋及其附属屋舍在一侧，谷仓和货栈在另一侧。离他房间不过几码远的左手边，围墙上有一道结实的门，通向这条道路。那门叫枫树门（the Maple Gate），因为门外近旁长着一株小枫树。围墙环绕整个庄场，离各座建筑有八到十码远，是砖砌的，约九英尺高，墙外掘着壕沟。
+再过一两分钟，货车到了货栈，车轴的吱嘎声便止了，他随即回到枕上。窗外、就在窗下，有一条道路，把围场部分地分作两半：住屋及其附属屋舍在一侧，谷仓和货栈在另一侧。离他房间不过几码远的左手边，围墙上有一道结实的门，通向这条道路。那门叫枫门（the Maple Gate），因为门外近旁长着一株小枫树。围墙环绕整个庄场，离各座建筑有八到十码远，是砖砌的，约九英尺高，墙外掘着壕沟。
 
 墙上有些部分筑了垛口，有些部分开着箭孔，墙内侧四周贯着一道夯得坚实的土踏垛，守墙的人可以从垛口里放射镖箭，再退下踏垛隐住身形，装好新的一批。四角各有一座大平台，容得下相当数目的人站立，居高控扼各方来路；只是并无棱堡，也没有侧翼的角楼。住屋顶上另设了一座同样的平台，有矮墙护着；从那个高度望下去，整座围场一览无余。
 
-另一座平台，位置稍低，设在仆从住所的屋顶上，安置得特别便于扼守第二道门。从枫树门进来，住屋在右手，谷仓和各大货栈在左手，后者沿着一个方形院落的三面建成。再往前去，在同一侧，是马厩，近旁是锻坊和工场。越过这些，便是仆从和雇工的住所；住所近旁的墙角上，是南门（the South Gate），南门外的大路通向牛栏和庄田，一直往南去。
+另一座平台，位置稍低，设在仆从住所的屋顶上，安置得特别便于扼守第二道门。从枫门进来，住屋在右手，谷仓和各大货栈在左手，后者沿着一个方形院落的三面建成。再往前去，在同一侧，是马厩，近旁是锻坊和工场。越过这些，便是仆从和雇工的住所；住所近旁的墙角上，是南门（the South Gate），南门外的大路通向牛栏和庄田，一直往南去。
 
 右手边，过了住屋，与它相连的是管家的库房，铁制工具和类似的贵重金属物件都存放在那里。再过去，隔着一条带顶的过道，便是厨房和大厅，与主屋同在一个屋顶下。主屋背对着那条道路；它与围墙（enceinte）之间隔着一片窄窄的绿草坪，大厅和厨房前面是一片铺砾石的院子。院子与草坪之间隔着栅栏，这样主人家既得清静，又离仆役们不远。这地方叫老宅（the Old House），因为它的年代可以上溯到古人之时，阿奎拉家对这座设防宅邸的朴素名号颇为自得。
 
@@ -986,7 +986,7 @@ Oliver searched among the tools in the open box, all rusty and covered with dust
 
 「那边的箱子里，我记得是有的；把工具挪开看看。」
 
-奥利弗便在那只敞开的箱子里，在一堆锈渍斑斑、蒙着灰尘的工具中间翻寻；费利克斯这边穿戴完毕，收起羊皮纸，又把皮索在胸前打了个结。他在箱底找到了几枚鱼钩。早饭之后，两人一同出了门：奥利弗携着钓竿和一杆野猪矛；费利克斯也提一杆野猪矛，另外还挎着一只小小的蒲草篮，里面插着几把凿子和半圆凿。
+奥利弗便在那只敞开的箱子里，在一堆锈渍斑斑、蒙着灰尘的工具中间翻寻；费利克斯这边穿戴完毕，收起羊皮纸，又把皮索缠系在木箱上。他在箱底找到了几枚鱼钩。早饭之后，两人一同出了门：奥利弗携着钓竿和一杆野猪矛；费利克斯也提一杆野猪矛，另外还挎着一只小小的菖蒲编篮，里面插着几把凿子和半圆凿。
 
 ## III / 三
 
@@ -1716,7 +1716,7 @@ Once as they trotted by a pheasant rose screaming from the furze and flew before
 
 「嘘！」费利克斯说着，翻身下马。他那匹马受过狩猎调教，站得纹丝不动，就是在原地几码之内待上几个钟头也不在话下。奥利弗见费利克斯要俯身上弦，便把马勒退了几步。
 
-「林中人。」费利克斯低声道。他已把弦环扣上弓端的角槽，从腰带上抽出一支箭——腰带上插的箭比肩后的箭壶多出两三支，取用更便。「方才我就觉得看见了他们的踪迹，如今差不多可以断定了。在这儿稍等片刻。」
+「林中人。」费利克斯低声道。他已把弦环扣上弓端的角槽，从腰带上抽出一支箭——他在腰带上常插两三支，比肩后的箭壶更顺手。「方才我就觉得看见了他们的踪迹，如今差不多可以断定了。在这儿稍等片刻。」
 
 ===Original===
 He stepped aside from the track in among the firs, which just there were far apart, and went to a willow bush standing by some furze. He had noticed that one small branch on the outer part of the bush was snapped off, though green, and only hung by the bark. The wood cattle, had they browsed upon it, would have nibbled the tenderest leaves at the end of the bough; nor did they usually touch willow, for the shoots are bitter and astringent. Nor would the deer touch it in the spring, when they had so wide a choice of food.
@@ -1794,7 +1794,7 @@ They now rode slowly down the slope, and in a few minutes reached the barrier or
 
 城堡所立的那座孤立圆丘，本身又围着第二道木栅；再往上，丘顶的边沿由一道坚固的高墙环卫，墙以燧石拌灰浆砌成，顶上带着雉堞。没有塔楼，也没有棱堡。墙内立着一座爬满常春藤的古老建筑；那是古人时代的遗物，有好几面山墙，屋顶铺着瓦。这便是宅邸。园圃设在石墙与内木栅之间的坡上。景色尽管一派安宁，可不出几年之前，这里还是恶战的战场。丘原向南延伸，罗姆人和钦加里人就住在那边，所以无论墙上还是墙外的山上，都有人在锐意守望。
 
-两人缓缓驰下坡去，几分钟便到了外木栅的栅门，也就是门洞跟前。他们早被望见，守门人（warden）唤来了卫兵；但等他们走近，来人被认了出来，大门随即在他们面前荡开。他们缓辔而行，穿过场地到丘下，又同样顺当地被放进第二道围栏。在石墙门口他们下了马，等守门人把贵客临门的消息通报进去。片刻之后，男爵的儿子从门廊里迎了出来，男爵夫人和奥萝拉也从敞开的窗口向他们招手。
+两人缓缓驰下坡去，几分钟便到了外木栅的栅门，也就是门洞跟前。他们早被望见，哨官（warden）唤来了卫兵；但等他们走近，来人被认了出来，大门随即在他们面前荡开。他们缓辔而行，穿过场地到丘下，又同样顺当地被放进第二道围栏。在石墙门口他们下了马，等哨官把贵客临门的消息通报进去。片刻之后，男爵的儿子从门廊里迎了出来，男爵夫人和奥萝拉也从敞开的窗口向他们招手。
 
 ## VIII / 八
 
@@ -1854,7 +1854,7 @@ For the form’s sake, indeed, he put his lips to the double-handled cup of fine
 
 费利克斯见她的目光不是低垂，便是偏向身侧的同伴，自始至终不曾转向自己，便——虽非事出无因，却失之仓促——断定她已被杜兰迷住，被与他那豪族联姻的可能迷住了。他是个被弃置的、无用的、无足轻重的人；他只有一柄剑；不，他连剑也没有，他不过是个弓手，一个步卒。愤怒，嫉妒，心头的恼火如焚，既然人人都鄙薄他，他便也鄙薄自己，几乎在桌前坐不下去——费利克斯几乎失了常度，邻座绅士们的言语他一句不答、一概不理，那些人便把他看作一个没有教养的粗汉。
 
-碍于礼数，他也确实把嘴唇凑到那只双耳的麦酒大杯上——杯子在席间不住轮转，绝不容许搁下；有一名仆役别无他事，专管看着它流转不停。可他酒也不饮，饭也不吃；他咽不下去。此刻，独木舟与拟议中的远航，那狂放的计划显得多么虚幻、多么软弱无力！纵使功成，也须熬过许多年头，才能成就任何实在的事业；而眼前这些人，却实实在在拥有他只能想想、只能空盼的东西。
+碍于礼数，他也确实把嘴唇凑到那只双耳的麦芽酒大杯上——杯子在席间不住轮转，绝不容许搁下；有一名仆役别无他事，专管看着它流转不停。可他酒也不饮，饭也不吃；他咽不下去。此刻，独木舟与拟议中的远航，那狂放的计划显得多么虚幻、多么软弱无力！纵使功成，也须熬过许多年头，才能成就任何实在的事业；而眼前这些人，却实实在在拥有他只能想想、只能空盼的东西。
 
 ===Original===
 The silver chain or sword-belt of Durand (the sword and the dagger were not worn at the banquet, nor in the house, they were received by the marshal, and deposited in his care, a precaution against quarrelling), solid silver links passing over his shoulder, were real actual things. All the magnificence that he could call up by the exercise of his imagination, was but imagination; a dream no more to be seen by others than the air itself.
@@ -1867,7 +1867,7 @@ The dessert, the strawberries, the nuts and walnuts, carefully preserved with a 
 
 宴席继续下去，谈笑愈见喧腾。鳟鱼，鸡肉，百里香羊羔（牧人在丘上设陷捕得），鸻鸟蛋，牛里脊，面点（男爵夫人亲自督造）——满桌的丰盛，非但不能引他动箸，反倒使他愈发倒了胃口。席终时分送给每位客人的那一小滴古时白兰地，他也不能饮——那酒贵重如液态的黄金，是古人传下来的，桶里一空，便再无从灌满。
 
-餐后果品——草莓，坚果与胡桃（细心地用一点盐腌存，还不时在篮里颠动，以免发霉），苹果，连巢的蜂蜜配白面包片——没有一样合他的心意。格洛斯特的淡酒，他除了礼数所需的那一小口，也再不多饮——那酒价钱昂贵，产在当地葡萄园里，渡过大湖贩运而来，又因海盗的险阻而愈发金贵。酒盛在枫木酒壶里斟出来；这壶同那只陶制的麦酒杯一样，宴席未毕，绝不允许沾上桌面。
+餐后果品——草莓，坚果与胡桃（细心地用一点盐腌存，还不时在篮里颠动，以免发霉），苹果，连巢的蜂蜜配白面包片——没有一样合他的心意。格洛斯特的淡酒，他除了礼数所需的那一小口，也再不多饮——那酒价钱昂贵，产在当地葡萄园里，渡过大湖贩运而来，又因海盗的险阻而愈发金贵。酒盛在枫木酒壶里斟出来；这壶同那只陶制的麦芽酒杯一样，宴席未毕，绝不允许沾上桌面。
 
 ===Original===
 Wearily the time went on; Felix glanced more and more often at the sky seen through the casement, eagerly desiring to escape, and at least to be alone. At last (how long it seemed!) the Baron rose, and immediately the rest did the same, and they drank the health of the Prince. Then a servitor brought in a pile of cigars upon a carved wooden tray, like a large platter, but with a rim. “These,” said the Baron, again rising (the signal to all to cease conversing and to listen), “are a present from my gracious and noble friend the Earl of Essiton” (he looked towards Durand), “not less kindly carried by Lord Durand. I could have provided only our own coarse tobacco; but these are the best Devon.”
@@ -1938,7 +1938,7 @@ Pushed by the jostling crowd aside from the centre of the floor, Felix presently
 
 他慢慢腾挪，耐着性子，才上了二楼，走进客厅。只有男爵夫人一人坐在桌旁，宾客们则爱站哪儿站哪儿，或是被人潮挤到哪儿算哪儿；他们多半站着，或倚在敞开的窗龛边。茶本身是没有的；五十年来，任你出多大的价钱、费多大的情面也弄不到茶了；要不是宫廷里还存着少许，逢稀罕的大场合才拿出来，茶这东西的用途早已被人忘却，只剩一个名字流传下来。代替它的是专为此目的大田种出的菊苣，取其根调制成的饮料；还有鲜奶、上好的麦芽酒和蜂蜜酒，以及格洛斯特（Gloucester）来的葡萄酒。桌上还摆着黄油、蜂蜜和糕饼。
 
-宾客们自己动手取食，或是等仆人捧着雕花木托盘送到面前。茶点的特别之处正在于无拘无束；人们不必像正餐或晚饭那样端坐席间，也不必随大流行事；各人自便，全无礼数。然而，尽管离奥萝拉这么近，费利克斯却没能同她说上一句话；每逢没有别的夫人同她说话，杜兰（Durand）总占着她的注意力。费利克斯发觉自己同晚饭时一模一样，被完完全全撇在圈子之外。四周是一片谈话的嗡嗡声，却没有一个字是对他说的。裙裾从他身上擦过，可那些裙裾的美丽主人连承认他存在都不屑。
+宾客们自己动手取食，或是等仆人捧着雕花木托盘送到面前。茶点的特别之处正在于无拘无束；人们不必像正餐或晚饭那样端坐席间，也不必随大流行事；各人自便，全无礼数。然而，尽管离奥萝拉这么近，费利克斯却没能同她说上一句话；每逢没有别的夫人同她说话，杜兰（Durand）总占着她的注意力。费利克斯发觉自己同正餐时一模一样，被完完全全撇在圈子之外。四周是一片谈话的嗡嗡声，却没有一个字是对他说的。裙裾从他身上擦过，可那些裙裾的美丽主人连承认他存在都不屑。
 
 被推搡的人群从堂中挤到一旁，费利克斯不久便在敞开的房门后面坐了下来，总算能歇一歇了，他心里暗自欢喜。别人忘了他，他也忘了自己；他仿佛从眼前的一切中抽身而出，坠入辛酸的冥想，几乎不知身在何处，只有听见奥萝拉那熟悉而心爱的声音的片刻例外。过了一会儿，一个仆人托着盘子来到他跟前；他取了些蜂蜜和面包。紧接着另一个仆人又走过来，向他奉上一只盘子，盘中一杯葡萄酒，口中说道：「奉我家夫人的恩爱致意。」
 
@@ -2425,7 +2425,7 @@ Looking now eastwards, across the Lake, he saw a vast and beautiful expanse of w
 Turning now to look back the other way, westward, he was surprised to see a second channel, which came almost to the foot of the hill on which he stood, but there ended and did not connect with the first. The entrance to it was concealed, as he now saw, by an island, past which he must have sailed that afternoon. This second or blind channel seemed more familiar to him than the flat and reedy shore at the mouth of the true strait, and he now recognised it as the one to which he had journeyed on foot through the forest. He had not then struck the true strait at all; he had sat down and pondered beside this deceptive inlet thinking that it divided the mainlands. From this discovery he saw how easy it was to be misled in such matters.
 
 ===Chinese===
-水道在那里收窄，宽度只略多于半英里，但这段狭口延续不远；两岸既然已经彼此靠得这样近，便又迅速退开，不多时便相距至少两英里了。那艘商船借着大桨之助已渡过狭口，但行得缓慢，在他看来颇为吃力。船距他约一英里半，已近海峡的东口。费利克斯正望着，只见那方帆又升了起来，可见她已到了群山不再遮蔽风势的地方。进入开阔的大湖后，她转了航向，朝北北东驶去，沿着北面大陆的岸缘而行。
+水道在那里收窄，宽度只略多于半英里，但这段狭口延续不远；两岸既然已经彼此靠得这样近，便又迅速退开，不多时便相距至少两英里了。那艘商船借着长桨之助已渡过狭口，但行得缓慢，在他看来颇为吃力。船距他约一英里半，已近海峡的东口。费利克斯正望着，只见那方帆又升了起来，可见她已到了群山不再遮蔽风势的地方。进入开阔的大湖后，她转了航向，朝北北东驶去，沿着北面大陆的岸缘而行。
 
 此刻向东望过大湖，他看见一片浩瀚而美丽的水域，没有岛屿，也没有任何间断，一直展到天边。南北两面的陆地迅速低伏远去，照例缀着小岛与浅滩，船只通常就在这些洲岛与湖岸之间航行。他早已听人说起这片开阔的水面，也正有意驶出去探察一番；但此刻太阳已开始西斜，他想不如等到明晨，好有一整日可用。在此期间，他可以先划过水道，把独木舟停在最靠外的那座小岛上，明日一早便清清爽爽地启程。
 
@@ -2485,7 +2485,7 @@ A well-seasoned cowhide is the first possession of every hunter; it keeps him fr
 
 他拾了些枯枝（白蜡树下有的是），拿燧石击打火镰，引燃火绒，不一会儿便生起了一堆火。这并非为了取暖，六月的黄昏温和而暖热，这是猎人的本能。猎人露宿过夜时，只要不疑心附近有林中人，必定要生一堆火，一是做饭，二是——而且往往主要——是让这块地方成为自己的家。炉边即是家，不管它周围有没有墙。只要有了红彤彤的炭火，这地方便不再是荒野，它变得有人气了。费利克斯没有一样东西需要烹煮。他从独木舟里取出牛皮，铺在地上。
 
-一张晾制得法的牛皮是每个猎人的头一件家当；它能替他隔潮；再用第二张，架在插进地里的三根短杆上（前面两根顶端交叉成叉，用皮绳扎紧，第三根搭在这两根上），他便能抵御最猛的雨。这座小帐篷总是背面向风搭的。费利克斯没有再支第二张皮，晚天气这样和暖美好，他用不着，一件斗篷尽够盖了。火堆噼啪作响，不时窜起火苗，离他恰好远到不致被烤得难受。
+一张晾制得法的牛皮是每个猎人的头一件家当；它能替他隔潮；再用第二张，架在插进地里的三根短杆上（前面两根顶端交叉成叉，用皮绳扎紧，第三根搭在这两根上），他便能抵御最猛的雨。这座小帐篷总是背面向风搭的。费利克斯没有再支第二张皮，傍晚天气这样和暖美好，他用不着，一件斗篷尽够盖了。火堆噼啪作响，不时窜起火苗，离他恰好远到不致被烤得难受。
 
 ===Original===
 Thrushes sang in the ash wood all around him, the cuckoo called, and the chiff-chaff never ceased for a moment. Before him stretched the expanse of waters; he could even here see over the low islands. In the sky a streak of cloud was tinted by the sunset, slowly becoming paler as the light departed. He reclined in that idle, thoughtless state which succeeds unusual effort, till the deepening shadow and the sinking fire, and the appearance of a star, warned him that the night was really here. Then he arose, threw on more fuel, and fetched his cloak, his chest, and his boar spear from the canoe. The chest he covered with a corner of the hide, wrapped himself in the cloak, bringing it well over his face on account of the dew; then, drawing the lower corners of the hide over his feet and limbs, he stretched himself at full length and fell asleep, with the spear beside him.
@@ -2510,7 +2510,7 @@ The wind had risen high during the night, and now blew almost a gale, so that he
 
 Should he continue to sail on, he would soon reach that part of the northern continent which was occupied by the Irish outposts. On the other hand, to follow the warship, east by south, would, he knew, bring him by the great city of Aisi, famous for its commerce, its riches, and the warlike disposition of its king, Isembard. He was the acknowledged head of the forces of the League; but yet, with the inconsistency of the age, sometimes attacked other members of it. His furious energy was always disturbing the world, and Felix had no doubt he was now at war with someone or other, and that the warship he had seen was on its way to assist him or his enemies. One of the possibilities which had impelled him to this voyage was that of taking service with some king or commander, and so perhaps gradually rising himself to command.
 ===Chinese===
-费利克斯醒来时，一看太阳的高度，立刻明白早晨已过去多时。他掀开斗篷站起身来，却又随即蹲下——原来一艘船正离岸不远驶过，几乎正对着他的营地。船有两根桅杆；从飘扬的旗帜、众多的方旗，以及船上那么多人的走动，他知道这是一艘战船。他生怕被人瞧见，又懊恼独木舟太过暴露，因为他登陆时依傍的那丛灌木，只能从一面遮住它。这一带岸边光秃开阔，船上的人只要朝这边望上一眼，几乎不可能看不见它，甚至还可能认出他本人来。但不知是他们太忙于自身的事务，还是了望得漫不经心，似乎谁也没有留意，也没有放下一条小艇。
+费利克斯醒来时，一看太阳的高度，立刻明白早晨已过去多时。他掀开斗篷站起身来，却又随即蹲下——原来一艘船正离岸不远驶过，几乎正对着他的营地。船有两根桅杆；从飘扬的旗帜、众多的方旗，以及船上那么多人的走动，他知道这是一艘战船。他生怕被人瞧见，又懊恼独木舟太过暴露，因为他登陆时依傍的那丛灌木，只能从一面遮住它。这一带岸边光秃开阔，船上的人只要朝这边望上一眼，几乎不可能看不见它，甚至还可能认出他本人来。但不知是他们太忙于自身的事务，还是瞭望得漫不经心，似乎谁也没有留意，也没有放下一条小艇。
 
 他守望那艘战船，将近一个钟头才敢挪动身子。它的航路朝东，在岛链内侧。凭船型与旗帜，他确信它既不是爱尔兰人的，也不是威尔士人的；距离太远，旗上的确切图样辨不清楚，却又近得足以让他认出，那并非外邦人所悬的旗。它行得很快，风几乎从船尾送来，正合它那两面横帆。
 
@@ -2548,7 +2548,7 @@ Still further satisfied that his original idea of a castle here was founded on a
 
 从这里，他几乎能望见海峡的全长；朝来路的方向望去，他看见远处有几条船正在横渡。它们行得那样慢，样子又那样宽，他猜想那是些平底渡船；眯细了眼睛，他仿佛辨出船上载着马匹。他看着四条船渡了过去，不多时，头一条渡船又划了回来，像是再去载一程客货。这时他才注意到，有一条陆路，旅人和大车由北边下来，在渡口横渡海峡。这渡口似乎并不在海峡最窄处，而是偏近西口，那里两岸平坦，长满芦苇与菖蒲。他纳闷，自己经过时怎会全然不见泊船的岸埠、渡船，或这条通道的任何踪迹；但转念便断定，小径藏在芦苇菖蒲的茂密丛中，而那些平底渡船那天没有使用，被拖上了岸，或许还盖了青枝绿叶，以避盛夏骄阳的炙晒。
 
-然而，这条通道的存在，使在海峡岸上设立一座城堡——他长久以来所筹划的——更添了几分分量。这时，头一条渡船已又载满，重新横渡水道。显然是来了一队结伴而行的旅人或商贾；这类人通常结成大队而行，以求安全，因此这些通道常常一连数周杳无人迹，忽而又忽然拥满了人。说它们是路径倒不假，却算不得道路；不过是穿林越丘踩出来的痕迹，常常被洪水隔断，无法通行。
+然而，这条通道的存在，使在海峡岸上设立一座城堡——他长久以来所筹划的——更添了几分分量。这时，头一条渡船已又载满，重新横渡水道。显然是来了一队结伴而行的旅人或商贾；这类人通常结成大队而行，以求安全，因此这些通道常常一连数周杳无人迹，转眼又拥满了人。说它们是路径倒不假，却算不得道路；不过是穿林越丘踩出来的痕迹，常常被洪水隔断，无法通行。
 
 他原先想在此地建一座城堡的念头，既然愈发得到印证——它确乎建立在对这处地点价值的正确估量之上——费利克斯便决意把这个构想藏在自己心里，不再轻易向旁人吐露：旁人可能会轻鄙他这个人，却采纳他的设计。他对着那道窄窄的水带——它仿佛是他许多谋划的中枢——久久投下最后一瞥，随后下山，撑起独木舟离岸而去。
 
@@ -2578,7 +2578,7 @@ It was surrounded with a brick wall, and there were two large round brick towers
 ===Chinese===
 歇了一会儿，伸展了在独木舟里蜷得发僵的四肢，他便（只带着那杆猎野猪矛）沿岸出发，因为冷杉长得太密，不容他朝望见塔楼的方向穿行。他只得在冷杉与水边之间蓬勃丛生的芦苇、菖蒲和灌木中硬挤过去。在这重重障碍中行走——与其说走，不如说挤——很是吃力；待到他登上丘原的坡地，那里有一片开阔的草地，只有几丛零散的冷杉，他不由得满心欢喜。这里地面开阔，草又短，一望而知是用来放牧牛羊的。在这里他可以随意行走，不久便到了坡顶。城郭几乎就在他脚下，尽收眼底。
 
-城坐落在一道低窄长岬的根部，岬身远远探入大湖。这条狭窄的岬冈，在将近与大陆相接之处，被一条水道（也可说小湾）穿凿而过，宽约一百码，或者更窄；这水道似乎深入陆地，消失在树木之间。水道之外，另有一条河流注入大湖，城便建在小湾与河流之间那个**Y**形的叉子里。
+城坐落在一道低窄长岬的根部，岬身远远探入大湖。这条狭窄的岬冈，在将近与大陆相接之处，被一条水道（也可说小湾）穿凿而过，宽约一百码，或者更窄；这水道似乎深入陆地，消失在树木之间。水道之外，另有一条河流注入大湖，城便建在小湾与河流之间那个 Y 形的叉子里。
 
 城四周环着一道砖墙，向陆的一面立着两座巨大的圆形砖塔，标示出城堡与宫殿的位置。墙内的地面至多半英里见方，房屋远远占不满它，其间有旷场、园圃，甚至还有几方小小的牧场。房屋没有一栋高过两层；但让生人一眼触目的，是家家屋顶都铺着红瓦——那个年月，多数房屋不是苫茅草，便是盖木瓦。费利克斯后来得知，这是当今国王在位时兴办的，用意在于保护他的城不被燃箭焚毁。环城的墙久经风吹雨打，已呈黯淡的暗红色，屋顶的红却鲜亮得多。两座塔上都没有悬旗，他由此断定，国王此刻不在城中。
 
@@ -2757,7 +2757,7 @@ The carters asked him, in return, whose retainer he was, and he said that he was
 
 车夫们反过来问他，是谁家的门客；他说自己正要去投军效力，眼下还不曾归属任何旗帜。
 
-「那么，」方才请他喝酒的那人说，「你要是这般自由身，顶好去投王家征募军，千万躲开男爵们的部伍。你若投了哪一家男爵的部伍，人家一眼便知你是外来的生人；十有八九，他们见你手脚麻利机敏，就再不肯放你自由；战役过后你若想逃，那可就大错特错了。男爵的带兵官只消一口咬定，说你本来就是他的人；至于你说的话，还不如狗叫两声顶用。再说，你若反抗，把你那部髭须剃个干净、宣布你是奴隶也就是了；营中又没有你的亲朋故旧，你就真得当奴隶了。」
+「那么，」方才请他喝酒的那人说，「你要是这般自由身，顶好去投国王征召军，千万躲开男爵们的部伍。你若投了哪一家男爵的部伍，人家一眼便知你是外来的生人；十有八九，他们见你手脚麻利机敏，就再不肯放你自由；战役过后你若想逃，那可就大错特错了。男爵的带兵官只消一口咬定，说你本来就是他的人；至于你说的话，还不如狗叫两声顶用。再说，你若反抗，把你那部髭须剃个干净、宣布你是奴隶也就是了；营中又没有你的亲朋故旧，你就真得当奴隶了。」
 
 ===Original===
 “That would be very unjust,” said Felix. “Surely the king would not allow it?”
@@ -2772,9 +2772,9 @@ They were now in thick forest, and the track was much narrower, so that it had b
 ===Chinese===
 「那就太不公道了，」费利克斯说。「国王总不会容许这种事吧？」
 
-「他哪里知道？」另一名车夫说。「我兄弟的儿子就是这么落下的。他生来就是自由身，跟我们全家一样，只是他喜欢四处闯荡；他到了昆顿，叫罗伯特男爵（Baron Robert）看见了，那男爵正缺人手，见他是个像样的后生，就把他唇上的髭须剃了，逼他在皮鞭底下做苦工。等他的心气被折服，看上去认了命，才许他重新蓄起髭须；如今他就在那儿当门客，待得也算不坏。可这终归是违背他本意的。杰克说得对；你还是投王家征募军的好。」
+「他哪里知道？」另一名车夫说。「我兄弟的儿子就是这么落下的。他生来就是自由身，跟我们全家一样，只是他喜欢四处闯荡；他到了昆顿，叫罗伯特男爵（Baron Robert）看见了，那男爵正缺人手，见他是个像样的后生，就把他唇上的髭须剃了，逼他在皮鞭底下做苦工。等他的心气被折服，看上去认了命，才许他重新蓄起髭须；如今他就在那儿当门客，待得也算不坏。可这终归是违背他本意的。杰克说得对；你还是投国王征召军的好。」
 
-王家征募军由国王自己领地上的门客、不属于男爵门下的城镇居民，以及甘愿效力的骑士和志愿从军者组成；国王总盼着这支征募军越大越好，因为它能使他震慑住自己的男爵们。男爵们的「部伍」——也就是各自的兵马——聚集在营中时，常常惹是生非，动辄想僭夺权柄。因此，志愿投效的人在王家征募军里总是受欢迎的。
+国王征召军由国王自己领地上的门客、不属于男爵门下的城镇居民，以及甘愿效力的骑士和志愿从军者组成；国王总盼着这支征召军越大越好，因为它能使他震慑住自己的男爵们。男爵们的「部伍」——也就是各自的兵马——聚集在营中时，常常惹是生非，动辄想僭夺权柄。因此，志愿投效的人在国王征召军里总是受欢迎的。
 
 费利克斯谢过他们告知的这些情形，说自己必定听从他们的忠告。这时他已几乎跟不上大车——走了那么多钟头，此前又经了那么多劳顿。他眼见如此，便向他们道了晚安，四下张望想找个遮蔽处。天已擦黑，他知道再也走不动了。车夫们明白他的打算后，彼此商量了一阵，末了索性让他爬上其中一辆车，坐在那装得满满当当、如同柴捆般的一捆捆箭上。他就这样一路颠簸着前行，粗陋的车轮安在轴上松松垮垮，还不时深深陷进车辙。
 
@@ -2820,7 +2820,7 @@ The only sign of discipline he saw was the careful grooming of some horses, whic
 
 这些人身上一概不带兵器，除了那把谁都少不了的刀；他们的兵器都堆在旁边的棚屋边——弓和箭壶、长矛、剑、钩刀和标枪，胡乱扔作一堆，还就是他们随手撂下时的原样，让露水浸得或多或少生了锈。费利克斯心想，敌人若是大举突然杀到，简直可以把整座营地扫荡一空，因为这里没有任何防御——既无胸墙，又无壕沟，也没有固定的哨卫。但他忘了，敌人的组织涣散丝毫不亚于围城的一方；说不定他们还更加混乱，因为伊桑巴德国王（Isembard）被公认为他那时代最伟大的军事统帅之一——若不说就是最伟大的那一个。
 
-他看到的唯一有纪律的迹象，是几匹马被细心刷洗——他猜得不错，那是骑士们的坐骑——还有棚屋门前一件件甲胄被同样细心地擦得锃亮。这时他想向人打听去王家征募军的路，可话到嘴边又咽了回去，想起那几位好心的车夫的告诫。于是他决意在营中四处走走，直到发现什么迹象，表明自己已到了国王近旁。
+他看到的唯一有纪律的迹象，是几匹马被细心刷洗——他猜得不错，那是骑士们的坐骑——还有棚屋门前一件件甲胄被同样细心地擦得锃亮。这时他想向人打听去国王征召军的路，可话到嘴边又咽了回去，想起那几位好心的车夫的告诫。于是他决意在营中四处走走，直到发现什么迹象，表明自己已到了国王近旁。
 
 ===Original===
 He rose, stood about a little while to allay any possible suspicion (quite needless precautions, for the soldiers were far too agreeably engaged to take the least notice of him), and then sauntered off with as careless an air as he could assume. Looking about him, first at a forge where the blacksmith was shoeing a horse, then at a grindstone, where a knight’s sword was being sharpened, he was nearly knocked down by a horse, urged at some speed through the crowds. By a rope from the collar, three dead bodies were drawn along the ground, dusty and disfigured by bumping against stone and clod. They were those of slaves, hanged the preceding day, perhaps for pilfering, perhaps for a mere whim, since every baron had power of the gallows.
@@ -2841,7 +2841,7 @@ The others congratulated him, and asked to share in the reward that would be giv
 
 费利克斯抓住这个机会，提议给这些笨重的巨弩换一种新式弩机。他看出，照眼下的发射法，必得花相当的力气——也许要几个人合力——才能拉开卡栓。这样一使劲，必定扰乱瞄准；这些弩装在车架上发射，即便在低矮的车轮旁打进木桩，车架也难保持安稳。他立刻想到，卡栓可以用一根杠杆压下，这样一个人只消手上一压，便可把弩射出去，还不碍瞄准。那几个人很快就听懂了，承认这将是一大改进。其中一个工头觉得这主意太有价值，当即跑去禀报副将，由副将再转呈攻城器械统领英格尔夫男爵（Baron Ingulph, Master of the Artillery）。
 
-其余的人向他道贺，还要求到时分一份赏钱——这桩发明到时候是要颁赏的。他们问他属于哪家的「部伍」？费利克斯略一迟疑，答道：王家征募军。一听这话，他们便交头接耳起来；费利克斯又记起车夫们的告诫，便说他得先去点个卯（这纯属瞎猜），点完马上回来。他们认定那笔赏钱他是稳拿的，做梦也想不到他会借此溜走，便毫不阻拦；他于是匆匆脱身。他从一堆堆人群里挤过去，全然不知道自己要往哪儿去，最后竟一头撞见了国王的驻所。
+其余的人向他道贺，还要求到时分一份赏钱——这桩发明到时候是要颁赏的。他们问他属于哪家的「部伍」？费利克斯略一迟疑，答道：国王征召军。一听这话，他们便交头接耳起来；费利克斯又记起车夫们的告诫，便说他得先去点个卯（这纯属瞎猜），点完马上回来。他们认定那笔赏钱他是稳拿的，做梦也想不到他会借此溜走，便毫不阻拦；他于是匆匆脱身。他从一堆堆人群里挤过去，全然不知道自己要往哪儿去，最后竟一头撞见了国王的驻所。
 
 ## XVIII / 十八
 
@@ -2879,7 +2879,7 @@ He got up, and returning slowly towards the camp, passed on his way the drinking
 
 从溪边这个地点望去，远处的营盘显得十分美丽。飘动的旗帜，营棚绿色的棚顶（以蕨叶、芦苇和树枝苫成），还有那份流动与生机——一队队士卒正来回行军，服饰鲜丽的骑士们骑着马——在背后森林的映衬下，构成缓坡上一幅悦目的图景。溪流对岸，阳光照亮了那座受威胁的城池的城垣，那里也有许多旗帜在飘扬。费利克斯望着望着，神志渐渐回转，随即承认这只能怪他自己。他分明触犯了一条规矩，而他不知这条规矩并不能开脱，因为凡是有资格待在营盘里的人，照理都该懂得它。
 
-他站起身，慢慢往营盘走回去，半路经过饮马的地方，一个马夫正在那里给几匹马饮水。那人喊他帮忙牵住一匹烈性的战马，费利克斯便机械地照办了。这人的伙伴们把活计都撂给他一个，马太多，他一个人应付不过来。费利克斯替他把战马牵回营盘，作为报答，人家请他喝酒。他更想要吃的，于是面前摆上了丰盛的一餐。马夫一边当差一边闲扯，说他素来欢迎开战，因为太平年月他们常常半饥不饱，只好像狗一样啃骨头。可一旦宣战，大批大批的粮草便聚拢来，人人敞开肚皮尽量吃。连狗都跟着沾光长膘；他指了指六只正撕啃一只生羊肩的狗。等这场战事打完，就是这几只狗说不定也得挨饿。费利克斯编在哪一路「营伍」名下？他答说，编在国王征召军里。
+他站起身，慢慢往营盘走回去，半路经过饮马的地方，一个马夫正在那里给几匹马饮水。那人喊他帮忙牵住一匹烈性的战马，费利克斯便机械地照办了。这人的伙伴们把活计都撂给他一个，马太多，他一个人应付不过来。费利克斯替他把战马牵回营盘，作为报答，人家请他喝酒。他更想要吃的，于是面前摆上了丰盛的一餐。马夫一边当差一边闲扯，说他素来欢迎开战，因为太平年月他们常常半饥不饱，只好像狗一样啃骨头。可一旦宣战，大批大批的粮草便聚拢来，人人敞开肚皮尽量吃。连狗都跟着沾光长膘；他指了指六只正撕啃一只生羊肩的狗。等这场战事打完，就是这几只狗说不定也得挨饿。费利克斯编在哪一路「部伍」名下？他答说，编在国王征召军里。
 
 ===Original===
 The groom said that this was the king’s levy where they were; but under whose command was he? This puzzled Felix, who did not know what to say, and ended by telling the truth, and begging the fellow to advise him, as he feared to lose his liberty. The man said he had better stay where he was, and serve with him under Master Lacy, who was mean enough in the city, but liked to appear liberal when thus consorting with knights and gentlemen.
@@ -3209,7 +3209,7 @@ He awoke as the sun was sinking and sat up, hungry in the extreme, but much refr
 ===Chinese===
 几个钟头之后，暮色四合，费利克斯从那地方悄悄溜走，贴着森林边缘行进，像一头不敢离开藏身之地的野兽，直到他走上通往艾西的小道。他心里只有一个念头：回到他的独木舟那里去。他本想穿林而过，但那不可能。没有斧头或砍刀开路，那纠结盘错的灌木丛他是知道过不去的——来时他已看清它有多么密。他四肢酸痛，浑身发颤，倒不全是皮肉受苦的缘故，更多的倒是那种内里的灼热——不白之冤过后，心神对此的反抗。他顺着小道往前赶，疲乏的身躯容许多快便赶多快。那天他除了国王杯中的那口水，和苏醒过来后从营边流过的溪水里喝下的又一捧水，什么也不曾入口。然而他不停歇地稳步走着；头向前垂着，两条胳膊软软地晃荡，双脚却机械地一步一步向前迈。他实在是凭意志在走，而不是凭筋骨。就这样，像一缕鬼魂——因为他体内已没有一点生气——他穿行了那片幽暗的森林。
 
-黎明来了，他仍继续前行。日头升高时，他已足足走了二十英里，望见小路右边有些房舍。那显然是门客或庄园雇工的住处，因为不远处理着一座城堡。
+黎明来了，他仍继续前行。日头升高时，他已足足走了二十英里，望见小路右边有些房舍。那显然是门客或庄园雇工的住处，因为不远处立着一座城堡。
 
 一个钟头后，他走近艾西的第二座城，也就是那座不设防的城，渡船就在这里横渡海峡。以他眼下的光景，他没法从镇里穿行过去。那里没有人知道他受的羞辱，可在他心里，同他们知道了是一回事。他避开镇子本身，穿过耕种过的田野，一到海峡边便径直下了水，游到对岸去了。水宽不过六十码，可他已是那样疲乏，这一渡几乎耗尽了力气。他坐了下来，但立刻又起身，挣扎着继续前行。
 
@@ -3363,7 +3363,7 @@ Still anxious for water, he proceeded as straight ahead as he could, and shortly
 ===Chinese===
 然而再看一眼便知，那不过是一具骷髅的印痕，真正的骸骨早已化为乌有。肋骨、头颅和四肢，用白色线条勾画在黑地上，仿佛出自一大截粉笔之手。近旁他又见到三四具，纠缠叠压，仿佛这些不幸的人倒下时身子彼此交压，便在那姿势里朽烂净尽，只留下轮廓。散落各处的杂样物件中间，费利克斯拾起一件闪亮的东西：那是一只镶着单颗大钻石的手镯，还有一小方蓝瓷砖，上面绘着一头古怪的纹章兽。这些显然属于那一行丧命者中的这一个或那一个。
 初见固然吃惊，说来奇怪，费利克斯却几乎不觉得恐怖；他全然没有想到，自己也正处在那些人昔日的险境之中。他吸入了泥土中冒出的、也就是黄色雾气里所含的气体，已受了麻醉，行动宛如鸦片支配之下，人却全然醒着，还能举止合乎理性。他的感官钝木了，不再把往常那样鲜明的印象传给心智；他看东西，恍如隔得很远。无意间回头，他发现自己的脚印，凡目力所及，都闪着磷光，像黑暗中「火绒木」的那种微光。近处的脚印并不发亮；要过那么几分钟，这景象才显现出来。他的行迹在身后一路可辨，直到被雾气掩没。入夜渐深，雾气越来越亮，看上去竟有些像极光。
-他仍渴念着水，便尽直往前走，不多时便觉察出一团说不清形貌的云，在他两侧与他齐步并行。他转身去看哪一侧的云，被看的那一侧便消失了。它凝聚得不够，正眼直视反而看不见，可他用眼角余光却能觉出它在。无形无状而含着威胁，这团幽暗浊重的空气在他身侧浮游，宛如梦中一头轮廓模糊的怪物。有时他恍惚觉得在云的褶皱间看见一条手臂或一条腿肢，或是半成的一张脸；目光一及，它便消散。这两团雾气一左一右随行，伴了他一路骇人的旅伴。
+他仍渴念着水，便尽直往前走，不多时便觉察出一团说不清形貌的云，在他两侧与他齐步并行。他转身去看哪一侧的云，被看的那一侧便消失了。它凝聚得不够，正眼直视反而看不见，可他用眼角余光却能觉出它在。无形无状而含着威胁，这团幽暗浊重的空气在他身侧浮游，宛如梦中一头轮廓模糊的怪物。有时他恍惚觉得在云的褶皱间看见一条手臂或一条腿肢，或是半成的一张脸；目光一及，它便消散。这两团雾气一左一右随行，成了他一路骇人的旅伴。
 
 ===Original===
 His brain became unsteady, and flickering things moved about him; yet, though alarmed, he was not afraid; his senses were not acute enough for fear. The heat increased; his hands were intolerably hot as if he had been in a fever, he panted; but did not perspire. A dry heat like an oven burned his blood in his veins. His head felt enlarged, and his eyes seemed alight; he could see these two globes of phosphoric light under his brows. They seemed to stand out so that he could see them. He thought his path straight, it was really curved; nor did he know that he staggered as he walked.
@@ -3416,7 +3416,7 @@ The noise did not recur, nor did any more rollers pass under. Felix felt better 
 
 ===Chinese===
 他两次经过岛屿，认得出它们是一团团有形的黑暗。扭曲的火焰一路蹿到岛岸，发光的雾气低悬在地面之上，岛屿本身便显作一团黑块。风势渐渐稳了，独木舟飞快地掠过水面。他的希望升起来；他坐直身子，更加警醒地眺望前方。冷不防独木舟一震，仿佛撞上了岩石。它从头到尾震颤起来，行进中顿了一顿。费利克斯惊得跳起。同一瞬间，一声吼叫传到他耳中，接着是骇人的喷涌与轰鸣，仿佛水面之下爆发了一座火山；他回头望去，却什么也看不见。独木舟并没有触底；它航行的速度同先前一样快。
-又是一次震荡，又是那可怖的轰鸣，仿佛水底下有什么力量正拼命往上顶，巨大的气泡翻滚着升起来。所幸那是在很远处。第一阵轰响还未止息，第三次又接踵而来。接着费利克斯觉出独木舟被向上托起，他知道一道大涌浪从他船底下滚了过去。跟着是第二道、第三道。这些涌浪没有浪峰，也不是风掀起来的；它们显然是从那场骚动的发端处涌来。此后不久，独木舟走得快了，他察觉出一股强劲的水流，正朝他航行的方向流淌。
+又是一次震荡，又是那可怖的轰鸣，仿佛水底下有什么力量正拼命往上顶，巨大的气泡翻滚着升起来。所幸那是在很远处。这阵轰响还未止息，第三次又接踵而来。接着费利克斯觉出独木舟被向上托起，他知道一道大涌浪从他船底下滚了过去。跟着是第二道、第三道。这些涌浪没有浪峰，也不是风掀起来的；它们显然是从那场骚动的发端处涌来。此后不久，独木舟走得快了，他察觉出一股强劲的水流，正朝他航行的方向流淌。
 吼声没有再起，船底下也不再有涌浪滚过。费利克斯觉得好受了些，不那么昏沉了，可是疲惫与睡意时时刻刻在加深。他恍惚觉得，蛇形的火焰不那么亮了，彼此隔得更远了，发光的雾气也稀薄了。他在舵旁坐了多久，他说不上来；他只留意到天色似乎暗了下来，蛇形的火焰褪尽了，发光的雾气退去，换上了一种近乎天然的黑夜。末了他望见头顶一颗星，满怀欢喜地向它致意。他想起了奥萝拉；下一刻，他向后一倒，在独木舟里沉沉睡熟。
 
 ===Original===
@@ -3457,7 +3457,7 @@ The velocity of the gale which had carried him into the black waters had proved 
 But the great explosions which occurred as he was leaving, and which sent heavy rollers after him, were not easily understood, till he remembered that in Sylvester’s “Book of Natural Things” it was related that “the ancient city had been undermined with vast conduits, sewers, and tunnels, and that these communicated with the sea.” It had been much disputed whether the sea did or did not still send its tides up to the site of the old quays. Felix now thought that the explosions were due to compressed air, or more probably to gases met with by the ascending tide.
 
 ===Chinese===
-回想他进入沼泽时的种种情形，鸟群的迁徙几乎要算最奇异的一桩。它们分明是在躲避某种料想中的危险，而那危险多半是在空气里。可是当时那场大风所刮的方向，照理应能保它们无虞；风是往毒沼里刮的，不是往外刮的。那么，它们可曾预见风会转变？它们可曾料到，这风会像气旋一样调转方向，不多时便掉头向东，以先前刮向西面时同样的猛劲刮起来？那样一来，便会把墨黑水面上的雾气刮出去，罩到大湖的甘水之上，甚至可能叫污水本身一时侵入甜水的地界。他越想越坚信，事情的解释便是如此；而事实上，风停之后也确实重新刮了起来，而且是从东面来的——尽管事有凑巧，势头远不及先前。不久它也落了下去，这于他是万幸。显然，鸟儿们预判到一场气旋将至，预判到转向的风会把毒气刮到它们身上，把它们毁灭。于是它们仓皇遁走，鱼儿们也如法炮制。
+回想他进入沼泽时的种种情形，鸟群的迁徙几乎要算最奇异的一桩。它们分明是在躲避某种料想中的危险，而那危险多半是在空气里。可是当时那场大风所刮的方向，照理应能保它们无虞；风是往毒沼里刮的，不是往外刮的。那么，它们可曾预见风会转变？它们可曾料到，这风会像气旋一样调转方向，不多时便转吹东风，以先前吹西风时同样的猛劲刮起来？那样一来，便会把墨黑水面上的雾气刮出去，罩到大湖的甘水之上，甚至可能叫污水本身一时侵入甜水的地界。他越想越坚信，事情的解释便是如此；而事实上，风停之后也确实重新刮了起来，而且是从东面来的——尽管事有凑巧，势头远不及先前。不久它也落了下去，这于他是万幸。显然，鸟儿们预判到一场气旋将至，预判到转向的风会把毒气刮到它们身上，把它们毁灭。于是它们仓皇遁走，鱼儿们也如法炮制。
 那场把他送进黑水的大风，其迅疾反倒成了他的护佑：风把雾气中更浓稠、最有毒的部分赶到头里，朝东面压缩过去，于是他是在有利的情势下踏进那片令人生畏的禁地的。待他身在黑岛、风势停歇时，他不久便觉出毒气的效应——它们正从泥土里无形无迹地蒸腾上来；若不是他有那样的好运，及早脱身，他无疑早已成了牺牲品。他怎样庆幸自己的好运都不为过。其余种种情形，看来都应归因于故城的朽坏、积年秽物的分解、磷光与气体的蒸腾。一触即碎的黑岩，无疑是被黑水与雾气浸透了的古时建筑的残骸。在内陆，类似的残迹呈白色，形似盐。
 至于他离开时发生的那几场大爆发——那些朝他身后送来沉重涌浪的爆响——却不容易明白；直到他记起，西尔维斯特的《自然万物之书》里讲过：「故城的地底已被巨大的沟渠、阴沟和隧道所掏空，而这些坑道皆通连大海。」海水如今还涨不涨得到故时码头的旧址，本是一桩聚讼纷纭的事。费利克斯此刻认为，那几场爆发是压缩空气所致，或者更可能，是上涌的潮水撞上了聚积的气体。
 
@@ -3552,7 +3552,7 @@ Felix unslung his quiver, and placed it on the ground before him; a second quive
 ===Chinese===
 像这样一连三个早晨，牧人们照原样赶路，随后他们望见一道山岭，高得在费利克斯看来俨然便是群山。部落的家园就在这些山里，一旦到了那里，他们便相对安全，不易遭到攻击。早春时节，丘原上牧草稀薄，羊群便迁往山谷深处那片草场般的土地；夏天，它们回到山上；秋天，又下到谷地里去。第三天午后不久，探子来报：一大队吉普赛人正在移动，其方向恰好截断他们明日进山的去路。
 首领开会议事，决定立刻改走另一条路强行军，偏向左方；众人想着这样到傍晚便可抵达山坡脚下。路程并不远，单教男人们赶，本可以轻易走完；然而羊群牛群却催促不得快。一名信使被派往山中求援，行军随即开始。这是一次沉闷的行进。费利克斯疲惫不堪，昏昏沉沉地走着。照他估计，将近六点钟时，树木开始稀疏，队伍抵达了山间最初的坡地。这里约有三十名牧人来同他们会合，是从最近的营地派出的一支人马。众人都以为危险现在已经过去，吉普赛人不会上山来攻击他们了；然而这是失算。
-一大队人马几乎立刻出现了，沿着右侧山坡行进而来，不下两百人；从他们毫不掩饰的行动和这样的数目看，他们分明是要寻一战。羊群牛群被急急忙忙赶进一道窄谷（combe）里，任它们在那里听天由命。所有持械的男子围成一个圆圈；妇女们占据中央。费利克斯在圈外一棵虬结朽坏的老橡树旁站定了位置。恰在那里，地面微微隆起，他知道这会让放箭时占到几分便宜，也能让他视野清楚。他的朋友们恳切劝他进圈里去，甚至想用强力把他拉进去，直到他向他们解释，若被这样围在当中，他便无法射击，并许诺吉普赛人一旦冲锋，他就冲进圈里。
+一大队人马几乎立刻出现了，沿着右侧山坡行进而来，不下两百人；从他们毫不掩饰的行动和这样的数目看，他们分明是要寻一战。羊群牛群被急急忙忙赶进一道窄谷（coombe）里，任它们在那里听天由命。所有持械的男子围成一个圆圈；妇女们占据中央。费利克斯在圈外一棵虬结朽坏的老橡树旁站定了位置。恰在那里，地面微微隆起，他知道这会让放箭时占到几分便宜，也能让他视野清楚。他的朋友们恳切劝他进圈里去，甚至想用强力把他拉进去，直到他向他们解释，若被这样围在当中，他便无法射击，并许诺吉普赛人一旦冲锋，他就冲进圈里。
 费利克斯解下箭壶，放在身前的地上；又把第二只箭壶摆在旁边；四五支箭直插在草皮里，好让他迅即抓到手里；两支箭握在左手中，另一支已扣上弓弦。如此准备停当，他望着吉普赛人逼近。他们骑着短小精悍的健马，走到半英里之内，才开始顺着山坡小跑而下；由于那道两壁陡立的窄谷和几片丛莽，他们无法包围牧人，只能从两个正面推进。费利克斯很快便紧张激动到这般地步：视力受了影响，脑袋直发晕。他的心跳得那样急，气息仿佛就要断绝。四肢摇摇晃晃，他生怕自己会晕倒。
 
 ===Original===
@@ -3699,7 +3699,7 @@ He convened an assembly of the chief men of the nearest tribes, and addressed th
 
 ===Chinese===
 傍晚时分，他撇下护卫，登上群山最近一道山坡的半腰，好在比低处更确切地辨明海岸的走向。海岸近乎东西横陈；而那内陆湖的湖岸是向西去的，如此看来，两者之间隔着一带宽阔的森林。他必须穿越这片森林；他想，倘若一直向正西走，他终会越过一条想象中的线——一条从他自己的家向南引下、穿过蒂玛城堡的线；那时再折而向北，不久便能抵达那座城堡。可是他何时才越得过这条线、还须走多少天才能到，全然无从悬揣；他只能因势而行——凭乡野的形貌，凭他猎人的直觉。
-回沃尔夫斯特德的一路，费利克斯心里盘算的全是：怎样才能离开朋友们，日后却仍能回到他们中间，重掌今日的地位。他大致的图谋是：在那处令他如此倾心的地方筑起一座设防的宅邸或城堡，把奥萝拉接来。此后他便可专心一意，扩植并巩固他对这些人的统治，假以时日，或许还能缔造出一个王国。可是没有奥萝拉，所需的岁月将不堪忍受；无论如何，他必须把她接来。他一路走，一路想，想了整整一天，想寻出一个能成全这一切的法子；然而越是思量，这些事越显得艰难。似乎没有一个计划有望成功；他所能做的，唯有冒险一试。
+回沃尔夫斯特德的一路，费利克斯心里盘算的全是：怎样才能离开朋友们，日后却仍能回到他们中间，重掌今日的地位。他大致的图谋是：在那处令他如此倾心的地方筑起一座设防的宅邸或城堡，把奥萝拉接来。此后他便可专心一意，扩展并巩固他对这些人的统治，假以时日，或许还能缔造出一个王国。可是没有奥萝拉，所需的岁月将不堪忍受；无论如何，他必须把她接来。他一路走，一路想，想了整整一天，想寻出一个能成全这一切的法子；然而越是思量，这些事越显得艰难。似乎没有一个计划有望成功；他所能做的，唯有冒险一试。
 但从海边归来两天之后，将近午后，他恰巧睡着了，一觉醒来，只觉满心的主意，他确信，只要世上还有能成的事，这些主意便必能成。难题在睡梦中自行解开了；心智如同一根因用力过度而绷乏了的肢体，重又恢复了它的弹性与清新，他清清楚楚地看见了自己该做的事。
 他召集附近诸部落的首领人物，开了一场大会，在圆形堡垒里向他们讲话。他问他们，能否给他足够的信任，助他推行某些计划，尽管他心中的意图，他无法和盘托出。
 

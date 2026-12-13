@@ -343,11 +343,16 @@ She sat down on the rug beside him. Yellow Singer divided the mush in four direc
 
 ===Chinese===
 “黎明之光筑成的屋宇，
-暮色之光筑成的屋宇，
-黑云筑成的屋宇，
-雄雨筑成的屋宇，
-黑雾筑成的屋宇，
-花粉筑成的屋宇……”
+
+						暮色之光筑成的屋宇，
+
+						黑云筑成的屋宇，
+
+						雄雨筑成的屋宇，
+
+						黑雾筑成的屋宇，
+
+						花粉筑成的屋宇……”
 
 ===Original===
 Yellow Singer’s wife, fat and sleepy, sat in the corner. She was vaguely sorry for that young man. She rolled a cigarette, wishing he had not chosen so long a prayer.
@@ -363,7 +368,8 @@ Yellow Singer’s wife, fat and sleepy, sat in the corner. She was vaguely sorry
 
 ===Chinese===
 “在美之中告成，
-在美之中告成。”
+
+						在美之中告成。”
 
 ===Original===
 The confident, solemn voice ceased. He looked at Slim Girl. Now they were married “in a beautiful way.” It might seem a little furtive, that ceremony without relatives, almost without guests, but now the gods had married them. Slim Girl was staring back at him with wide eyes.
@@ -618,7 +624,7 @@ His cigarette was long dead. Boy Chasing His Arrow had moved far across the sky.
 He sat by the hogan fire, and his uncle was telling the end of the Coming Up Story. He did not really see much, but he knew it was his uncle, and he felt angry with him for what he had said about Slim Girl. He knew that the other children were there, and that the snow coming through the smoke-hole melted in the air, and fell on the fire with little hisses. It was his uncle speaking, it was Wind God speaking in his mind; they were the same. None of that was clear; only the old, familiar words came to him, very definitely, spoken with emphasis, as when one wants to impress a lesson upon children.
 
 ===Chinese===
-他坐在霍根屋的火边，伯父正讲到上升传说（Coming Up Story）的结尾。他其实看不大真切，但他知道那是伯父，他还在为伯父说瘦姑娘的那些话生他的气。他知道别的孩子们也在跟前，知道从烟洞里飘进来的雪花在半空中就化了，落在火上，嘶嘶地轻响。是伯父在开口，也是风神（Wind God）在他心里开口；两个本是同一个。这些都不清楚；只有那些老的、熟悉的话来到他耳边，字字分明，带着着重的语气，像要把一个道理深深印进孩子们心里去时那样。
+他坐在霍根屋的火边，舅舅正讲到上升传说（Coming Up Story）的结尾。他其实看不大真切，但他知道那是舅舅，他还在为舅舅说瘦姑娘的那些话生他的气。他知道别的孩子们也在跟前，知道从烟洞里飘进来的雪花在半空中就化了，落在火上，嘶嘶地轻响。是舅舅在开口，也是风神（Wind God）在他心里开口；两个本是同一个。这些都不清楚；只有那些老的、熟悉的话来到他耳边，字字分明，带着着重的语气，像要把一个道理深深印进孩子们心里去时那样。
 
 ===Original===
 “Slayer of Enemy Gods came to the Hunger People, they say﻿ ﻿… He said, ‘Now I am going to kill you, because you are bad for my people.’ Hunger Chief said, ‘If you kill us, nobody will be hungry any more, nobody will care about feasting. They will not go out and hunt for good food, venison, and fat prairie-dog. Nobody will want to go hunting,’ he said,” they say.

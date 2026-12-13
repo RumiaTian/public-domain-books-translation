@@ -18,7 +18,7 @@ But what have I gained? I should need a volume to describe that fairly; so much 
 ===Chinese===
 让我用尽量少的几句话，交代我克里米亚征战的成绩。的确，我回来时身体垮了。我是带着伤回家的，同其他许多人一样。说实话，谁的身子骨经得起塞瓦斯托波尔城前那几个冬天还更好？我操劳过度，不可能不落下印记；如今一点小劳作就叫我不堪疲倦——再不能像从前那样守在病榻边——缺上一星期的觉，就能把我彻底撂倒。其次，我回来时钱财上破了产。别人处在我这位置，或许个个衣锦还乡、富足兴旺，我却发现自己一贫如洗——彻底赤贫。寥寥数语，就道尽了我的所失。
 
-可我得了什么呢？要公道地说清这个，恐怕得写上一整卷书；所得如此之多，而代价不过是比我经历过的苦十倍的苦难——何其廉价。我不止一次听人说，他们甘愿生病，好享受康复的欢愉，好以忍受几日的疼痛，换来亲人的疼爱与朋友的同情。循着这个道理，我为那些磨难而欢喜，正是它们给我带来了如今享受的这些快乐；因为无论走到哪里，我准会撞见一张笑脸；在伦敦拥挤的街头，我每走一步，都可能遇见哪位朋友——或许我已忘了他，他很快便提醒我想起我们在塞瓦斯托波尔城前的旧日生涯；如今想来恍如隔世，那时我于他有助，他于我有用。
+可我得了什么呢？要公道地说清这个，恐怕得写上一整卷书；所得如此之多，即便拿比我经历过重十倍的苦难去换，也堪称廉价。我不止一次听人说，他们甘愿生病，好享受康复的欢愉，好以忍受几日的疼痛，换来亲人的疼爱与朋友的同情。循着这个道理，我为那些磨难而欢喜，正是它们给我带来了如今享受的这些快乐；因为无论走到哪里，我准会撞见一张笑脸；在伦敦拥挤的街头，我每走一步，都可能遇见哪位朋友——或许我已忘了他，他很快便提醒我想起我们在塞瓦斯托波尔城前的旧日生涯；如今想来恍如隔世，那时我于他有助，他于我有用。
 
 ===Original===
 Where, indeed, do I not find friends. In omnibuses, in river steamboats, in places of public amusement, in quiet streets and courts, where taking shortcuts I lose my way ofttimes, spring up old familiar faces to remind me of the months spent on Spring Hill. The sentries at Whitehall relax from the discharge of their important duty of guarding nothing to give me a smile of recognition; the very newspaper offices look friendly as I pass them by; busy Printing-house Yard puts on a cheering smile, and the *Punch* office in Fleet Street sometimes laughs outright. Now, would all this have happened if I had returned to England a rich woman? Surely not.

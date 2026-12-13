@@ -48,8 +48,6 @@ The brown man finished paying for his fresh drink before he answered. “See who
 
 “关于火星人（the Martians）的事。你要是不听，这一切对我们一点好处都没有。兴许怎样都没好处。窍门是抢在他们前面——带着证据。令人信服的证据。以前从没人获准拿出过证据。你*是*个记者，对吧？”
 
----
-
 ===Original===
 Holding his glass, the man in the brown suit nodded reluctantly.
 
@@ -214,8 +212,6 @@ The brown man said something under his breath about a human interest story in a 
 
 “你不可能被催眠去做违背自己道德感的事，”褐衣男人得意地说。
 
----
-
 ===Original===
 Lyman frowned. “Not by another human, but you can by a Martian. I expect they got the upper hand when we didn’t have more than ape-brains, and they’ve kept it ever since. They evolved as we did, and kept a step ahead. Like the sparrow on the eagle’s back who hitchhiked till the eagle reached his ceiling, and then took off and broke the altitude record. They conquered the world, but nobody ever knew it. And they’ve been ruling ever since.”
 
@@ -238,9 +234,10 @@ Lyman frowned. “I don’t like the note of skepticism I detect creeping into t
 “Take wars. Wars don’t make sense from any human viewpoint. Nobody really wants wars. But we go right on having them. From the Martian viewpoint, they’re useful. They give us a spurt in technology, and they reduce the excess population. And there are lots of other results, too. Colonization, for one thing. But mainly technology. In peace time, if a guy invents jet-propulsion, it’s too expensive to develop commercially. In wartime, though, it’s got to be developed. Then the Martians can use it whenever they want. They use us the way they’d use tools or—or limbs. And nobody ever really wins a war—except the Martians.”
 
 ===Chinese===
+
 “听着。火星人凭什么在乎我们住什么样的房子？你倒是说说。”
 
-莱曼皱起眉头。“我不喜欢听出你这番话里悄悄渗进来的怀疑腔调，”他声明道，“他们是在乎的，没错。这一点毫无疑问。他们*住*在我们的房子里。我们不是为自己的方便而建造，我们是奉命为火星人建造，按他们想要的样子。我们对所做的一切都极其上心。而且越是无意义的事，越是上心。
+莱曼皱起眉头。“我不喜欢听出你这番话里悄悄渗进来的怀疑腔调，”他声明道，“他们是在乎的，没错。这一点毫无疑问。他们*住*在我们的房子里。我们不是为自己的方便而建造，我们是奉命为火星人建造，按他们想要的样子。他们对我们所做的一切都极其上心。而且越是无意义的事，越是上心。
 
 “拿战争来说。从任何人类的角度看，战争都毫无道理。没人真正想要战争。可我们照打不误。从火星人的角度看，战争是有用的。它们推动技术的飞跃，又削减过剩的人口。还有许多别的后果。殖民就是其一。但主要是技术。和平年代里，要是有人发明了喷气推进，商业化开发的成本就太高了。可到了战时，就非开发不可。这样火星人想什么时候用就什么时候用。他们使用我们，就像使用工具或者——或者肢体。而且从来没人真正打赢过一场战争——除了火星人。”
 
@@ -297,8 +294,6 @@ The man in the brown suit set down his glass rather suddenly.
 
 ===Chinese===
 “你听着。我也许只是有点醉了，可我的逻辑毫发无损。我还是能把事情串起来推断的。要么你知道火星人的事，要么你不知道。要是你知道，那对我摆出那副‘什么，*我的*火星人？’的架势就毫无意义。我知道你有火星人。你的火星人知道你有火星人。我的火星人也知道。关键在于，*你*知道吗？好好想想，”莱曼关切地敦促道。
-
----
 
 ===Original===
 “No, I haven’t got a Martian,” the reporter said, taking a quick drink. The edge of the glass clicked against his teeth.
@@ -430,8 +425,6 @@ And then he caught the brown man’s gaze and with elaborate unconcern said, “
 
 “是的。他这会儿不想被人看见。再说——”莱曼狡黠地顿了顿。他偷偷瞥了褐衣男人一眼，随即飞快地低头看自己的酒。“再说，你知道，我倒觉得你看得见他——至少能看见一点。”
 
----
-
 ===Original===
 The brown man was perfectly silent for about thirty seconds. He sat quite motionless, not even the ice in the drink he held clinking. One might have thought he did not even breathe. Certainly he did not blink.
 
@@ -546,8 +539,6 @@ The brown man took off his wristwatch and pried up the metal case. Two small, gl
 
 “我只是想确认一件事，”他说，“首先——你为什么挑中我？就在刚才，你说你跟踪了我一整天，要确认。我可没忘。你还知道我是记者。现在，你跟我说实话好不好？”
 
----
-
 ===Original===
 Squirming on his stool, Lyman scowled. “It was the way you looked at things,” he murmured. “On the subway this morning—I’d never seen you before in my life, but I kept noticing the way you looked at things—the wrong things, things that weren’t there, the way a cat does—and then you’d always look away—I got the idea you could see the Martians too.”
 
@@ -620,8 +611,6 @@ The brown man nodded. He took up the prints and returned them to his watch-case.
 
 “那么他们是可以被看见的——被任何人？”
 
----
-
 ===Original===
 “I’ve learned a lot in a few days,” the brown man said. “Since I took those photographs. You have to train yourself. It’s like seeing a trick picture—one that’s really a composite, after you study it. Camouflage. You just have to learn how. Otherwise we can look at them all our lives and never see them.”
 
@@ -640,6 +629,7 @@ And then there was a long, breathless silence.
 The brown man was motionless again. When he moved, it was to swallow the rest of his drink.
 
 ===Chinese===
+
 “几天里我学到了不少，”褐衣男人说，“自从我拍下那些照片之后。你得训练自己。就像看一幅诡画——一幅实际上是复合画的作品，等你仔细研究之后才发现。伪装。你只是得学会怎么看。否则我们就是看上一辈子也看不见他们。”
 
 “可照相机能。”
@@ -652,7 +642,7 @@ The brown man was motionless again. When he moved, it was to swallow the rest of
 
 随后是一阵悠长的、屏息的沉默。
 
-“他回头看我们了，”莱曼极轻地说，“他看我们了……那只第三只眼！”
+“他回头看我们了，”莱曼极轻地说，“他看我们了……那第三只眼！”
 
 褐衣男人又纹丝不动了。待他动了，是仰头把剩下的酒一口吞尽。
 

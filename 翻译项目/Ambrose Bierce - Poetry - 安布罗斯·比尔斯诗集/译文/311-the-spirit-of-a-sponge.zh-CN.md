@@ -23,8 +23,7 @@ Followed his nose and found a place in Hell.
 一天夜里，我梦见斯蒂芬·马塞特（Stephen Massett）死了，
 便向天国申请入场。
 “你是谁？”圣彼得问。马塞特答：
-“皮普斯维尔的吉姆斯·派普斯（Jeems Pipes, of Pipesville）。”
-彼得点了点头，
+“皮普斯维尔的吉姆斯·派普斯（Jeems Pipes, of Pipesville）。”彼得点了点头，
 打开大门说：“认识您很高兴，
 只可惜，先生，我们拿不出更好的东西招待您。”
 “别客气，”斯蒂芬说着，一脸和气，

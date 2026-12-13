@@ -8,7 +8,7 @@ For
 
 			**迈克尔·谢泼德（Michael Shepard）**
 
-## I / 一
+## I / 第一章
 
 ===Original===
 Once upon a time in Colorado lived a man named Abednego Danner and his wife, Matilda. Abednego Danner was a professor of biology in a small college in the town of Indian Creek. He was a spindling wisp of a man, with a nature drawn well into itself by the assaults of the world and particularly of the grim Mrs. Danner, who understood nothing and undertook all. Nevertheless these two lived modestly in a frame house on the hem of Indian Creek and they appeared to be a settled and peaceful couple.
@@ -812,7 +812,7 @@ The motif grew in Mrs. Danner’s thoughts until she sought a definite outlet fo
 
 他的母亲一心热忱地要引导儿子走正路，常常对他谈起他的力气、谈起这力气将来会何等之大、能用它做出何等伟大善良的业绩。那些关于正义征战的训导有两样用处：一是帮她压制儿子身上那些她认为会伤及她自身的冲动，二是帮她渐渐习惯小雨果身上的反常。在她心里，这就好比告诉一个驼背人：他的驼峰是一件乔装打扮的福气。雨果却始终明白，她的话语里暗含着某种潜藏于他天性中的邪恶。
 
-这个念头在丹纳太太心里越长越大，直到她要为它找一个确定的出口。一天，她领着孩子来到一只装满沙子的小桶跟前。“我们所有人，”她对儿子说，“一辈子都得背负重担。你的重担之一，就是你的力气。但「力」也能成「理」。瞧见那只小桶了吗？”
+这个念头在丹纳太太心里越长越大，直到她要为它找一个确定的出口。一天，她领着孩子来到一只装满沙子的小桶跟前。“我们所有人，”她对儿子说，“一辈子都得背负重担。你的重担之一，就是你的力气。但‘力’也能成‘理’。瞧见那只小桶了吗？”
 
 “嗯嗯。”
 
@@ -864,7 +864,7 @@ That made Hugo suddenly angry and he jumped. The woman screamed. Mrs. Nolan ran 
 
 “不。扔一小段就行。你扔得太远，看着不像话。现在——把它装满沙子，咱们再来一遍。”
 
-雨果满心惶惑。他往桶里装沙子时，一股说不清道不明的哭意涌了上来。课程又重复了一遍。丹纳太太有着一流的主日学校本能，尽管她对伦理并无真正的领悟。几天之后，这出「诱惑的重担」又以其全部戏剧性的桥段，对诺兰太太和另一位女士演出了一场。雨果又一次满腹委屈，又一次自觉荒唐。他扔桶的时候，桶碎了。
+雨果满心惶惑。他往桶里装沙子时，一股说不清道不明的哭意涌了上来。课程又重复了一遍。丹纳太太有着一流的主日学校本能，尽管她对伦理并无真正的领悟。几天之后，这出“诱惑的重担”又以其全部戏剧性的桥段，对诺兰太太和另一位女士演出了一场。雨果又一次满腹委屈，又一次自觉荒唐。他扔桶的时候，桶碎了。
 
 “哎呀！”诺兰太太惊愕地叫出声。
 
@@ -1434,7 +1434,7 @@ Hugo was sad. “I’m not lying. I made it. You see—I’m strong.” It was a
 “It isn’t a dolly—whatever you said—it’s a fort and I built it and I’m not lying.”
 
 ===Chinese===
-“啧、啧。”史密斯打断了察看。“是它被你发现的？”
+“啧、啧。”史密斯打断了察看。“是你发现它的？”
 
 “是我建的。”
 
@@ -2341,8 +2341,6 @@ Hugo looked at her tensely. He laughed then, with a harsh sound. She flew into h
 “到啦。坐吧。”
 
 雨果紧张地望着她。随即他笑了，笑声粗厉。她扑进他怀里，以惊人的坦率回应他探询的爱抚。不久，两人移步穿过房间。街上的声响隔上好久才闷闷地传来一阵，热烘烘的。
-
----
 ===Original===
 Hugo opened his eyes and the light smote them with pain. He raised his head wonderingly. His stomach crawled with a foul nausea. He saw the dirty room. Bessie was not in it. He staggered to the washbowl and was sick. He noticed then that her clothes were missing. The fact impressed him as one that should have significance. He rubbed his head and eyes. Then he thought accurately. He crossed the room and felt in his trousers pockets. The money was gone.
 
@@ -2981,7 +2979,7 @@ Hugo thought of his small capital. “No, thanks.”
 He walked away. A warm moon was dimly sensible above the lights of the street. He decided to go to Coney Island and look for the lost Bessie. It would cost him only a dime, and she owed him money. He smiled a little savagely and thought that he would collect its equivalent. Then he boarded the subway, cursing himself for a fool and cursing his appetite for the fool’s master. Why did he chase that particular little harlot on an evening when his mind should be bent toward more serious purposes? Certainly not because he had any intention of getting back his money. Because he wished to surprise her? Because he was angry that she had cheated him? Or because she was the only woman in New York whom he knew? He decided it was the last reason. Finally the train reached Coney Island, and Hugo descended into the fantastic hurly-burly on the street below. He realized the ridiculousness of his quest as he saw the miles of thronging people in the loud streets.
 
 ===Chinese===
-他走开了。一轮暖月隐隐地浮在街灯之上。他决定去康尼岛，找那个下落不明的贝西。路费不过一毛钱，何况她还欠着他的钱。他有些狞地笑了笑，心想他要讨回那笔钱的等价物。随后他上了地铁，一面咒骂自己是傻瓜，一面咒骂自己的欲望是那傻瓜的主子。明明这个晚上他的心思该用在更要紧的正事上，为什么偏偏去追那个小荡妇？当然不是因为他真想讨回那笔钱。是因为他想吓她一跳？是因为她骗了他、他心里有气？还是因为她是整个纽约他唯一认识的女人？他认定是最后那个缘故。火车终于到了康尼岛，雨果走进下面街上那光怪陆离的喧腾之中。望着嘈杂街道上绵延数英里的人潮，他意识到自己此行有多么可笑。
+他走开了。一轮暖月隐隐地浮在街灯之上。他决定去康尼岛，找那个下落不明的贝西。路费不过一毛钱，何况她还欠着他的钱。他有些狰狞地笑了笑，心想他要讨回那笔钱的等价物。随后他上了地铁，一面咒骂自己是傻瓜，一面咒骂自己的欲望是那傻瓜的主子。明明这个晚上他的心思该用在更要紧的正事上，为什么偏偏去追那个小荡妇？当然不是因为他真想讨回那笔钱。是因为他想吓她一跳？是因为她骗了他、他心里有气？还是因为她是整个纽约他唯一认识的女人？他认定是最后那个缘故。火车终于到了康尼岛，雨果走进下面街上那光怪陆离的喧腾之中。望着嘈杂街道上绵延数英里的人潮，他意识到自己此行有多么可笑。
 
 ===Original===
 “See the fat woman, see Esmerelda, the beautiful fat woman, she weighs six hundred pounds, she’s had a dozen lovers, she’s the fattest woman in the world, a sensation, dressed in the robes of Cleopatra, robes that took a bolt of cloth; but she’s so fat they conceal nothing, ladies and gentlemen, see the beautiful fat woman. …” A roller coaster circled through the skies with a noise that was audible above the crowd’s staccato voice and dashed itself at the earth below. A merry-go-round whirled goldenly and a band struck up a strident march. Hugo smelled stale beer and frying food. He heard the clang of a bell as a weight was driven up to it by the shoulders of a young gentleman in a pink shirt.
@@ -3429,7 +3427,7 @@ Two days later, as Hugo worked to prepare the vehicles of his exhibition, he hea
 “To hell wit’ that stuff. Put one there, I says.”
 
 ===Chinese===
-“可你总得给他套上件浴袍哇。我们要的是肌肉。肌肉，小子。要比古往今来任何大力士的画像都更大、更棒。这儿画一块——那儿再画一块——”
+“可你给他穿了件浴袍啊！我们要的是肌肉。肌肉，小子。要比古往今来任何大力士的画像都更大、更棒。这儿画一块——那儿再画一块——”
 
 “可那不符合正确的解剖学。”
 
@@ -3695,7 +3693,7 @@ They waited for him until it was over. They clasped him to their bosoms. They ac
 After that, their silence was worse than any questions. They talked freely and merrily enough, but behind their words was a deep reserve. Lefty broke it when he had an opportunity to take Hugo aside. “What in hell is eating you? Aren’t you coming back to Webster?”
 
 ===Chinese===
-雨果听见左撇子的声音，听出了是他。马被放落到地上。他转过身。一种惊愕错愕的神情掠过他的脸。查克、左撇子、艾瑞丝，还有三个他不认识的人正盯着他。他看见朋友们脸上那呆若木鸡的辨认。他朝夏洛特投去绝望的一瞥，然后继续表演下去。
+雨果听见左撇子的声音，听出了是他。马被放落到地上。他转过身。一种惊愕万分的神情掠过他的脸。查克、左撇子、艾瑞丝，还有三个他不认识的人正盯着他。他看见朋友们脸上那呆若木鸡的辨认。他朝夏洛特投去绝望的一瞥，然后继续表演下去。
 
 他们一直等他演完。他们把他搂进怀里。他们用挑剔的目光朝夏洛特致意。“来吧，入伙一起玩。”他们说。
 
@@ -3813,9 +3811,9 @@ In his mind was a sharp picture of himself and the eyes that watched him as he b
 It was not fair. Not right. The old and early glory was ebbing from it. When he put down the ball, safely across the goal for the winning touchdown, he saw three of the men on the opposing team lie down and weep. There he stood, pretending to pant, feigning physical distress, making himself a hero at the expense of innocent victims. Jackstraws for a giant. There was no triumph in that. He could not go on.
 
 ===Chinese===
-雨果独自坐着，惊叹于自己的「世界苦」（Weltschmerz）那精微的煎熬。远处，校园的另一头，传来歌声。从他房间的凸窗望得见的那一方天空上，他能看见他们为庆祝胜利——他一个人的胜利——点起的那堆巨火的光。火光跃入上空的黑暗，像一道巨大的金色幽魂在进行某种奇幻的飞升；他知道，火光底下，一千名学生正在跳舞。他们如同正在向橄榄球之神举行祭典的德鲁伊祭司。他的手指在黑发间挣扎。这一天犹在眼前——咆哮的看台，面对他的那十一个人绷紧的、近乎惊惶的脸，棕色椭圆球的拍击与飞出，众人奔跑时沉重的脚步声，人的喘息的抽吸，以及他们锐利而痛苦的倒地。
+雨果独自坐着，惊叹于自己的“世界苦”（Weltschmerz）那精微的煎熬。远处，校园的另一头，传来歌声。从他房间的凸窗望得见的那一方天空上，他能看见他们为庆祝胜利——他一个人的胜利——点起的那堆巨火的光。火光跃入上空的黑暗，像一道巨大的金色幽魂在进行某种奇幻的飞升；他知道，火光底下，一千名学生正在跳舞。他们如同正在向橄榄球之神举行祭典的德鲁伊祭司。他的手指在黑发间挣扎。这一天犹在眼前——咆哮的看台，面对他的那十一个人绷紧的、近乎惊惶的脸，棕色椭圆球的拍击与飞出，众人奔跑时沉重的脚步声，人的喘息的抽吸，以及他们锐利而痛苦的倒地。
 
-他脑海里有一幅鲜明的画面：他自己，以及他一次又一次以婴孩般轻易的身手甩开众人、抱着那颗宝贵的球时，注视着他的那些眼睛。有一个达阵他本可以阻止，他却放对方达了阵。他自己达了一个阵。然后又一个。韦伯斯特堂（Webster Hall）上的钟正轰鸣着胜利的赞歌。他在那单调不息的钟声下绷紧了身子。他又回想起来。左撇子喊战术口令时嗓音里那种奇异的痛楚。左撇子捶着他的肩膀。「进去吧，雨果，给他们点厉害的。我办不到。」左撇子在恳求。还有队长杰里·佩因特（Jerry Painter），公然出于对雨果的嫉妒而咒骂，绝望地同雨果·丹纳——那个如同神明的人——一较高下。
+他脑海里有一幅鲜明的画面：他自己，以及他一次又一次以婴孩般轻易的身手甩开众人、抱着那颗宝贵的球时，注视着他的那些眼睛。有一个达阵他本可以阻止，他却放对方达了阵。他自己达了一个阵。然后又一个。韦伯斯特堂（Webster Hall）上的钟正轰鸣着胜利的赞歌。他在那单调不息的钟声下绷紧了身子。他又回想起来。左撇子喊战术口令时嗓音里那种奇异的痛楚。左撇子捶着他的肩膀。“进去吧，雨果，给他们点厉害的。我办不到。”左撇子在恳求。还有队长杰里·佩因特（Jerry Painter），公然出于对雨果的嫉妒而咒骂，绝望地同雨果·丹纳——那个如同神明的人——一较高下。
 
 这不公平。不正当。那古老而最初的荣光正从中消退。当他抱着球安全越过球门线、放下制胜的一记达阵时，他看见对方队里有三个人躺倒在地哭泣。他就站在那里，假装喘息，佯装体力不支，靠牺牲无辜的受害者把自己造就成英雄。在巨人眼里，他们不过是挑棍游戏里的小细棒。这里面没有任何胜利可言。他无法再继续下去了。
 
@@ -4181,7 +4179,7 @@ It was night. Out of deference to the body of the boy lying in the Webster chape
 “Live it down! Do you know what that means—in a college?”
 
 ===Chinese===
-“别让我再听见你这么说，你这个傻子！我告诉你，雨果，你要是趟这摊浑水，我就上证人席去说：我自始至终都知道，我说过一个我确信迟早会杀死人的家伙在我的球队里打球。那我就肯定要蹲监狱了。”
+“别让我再听见你这么说，你这个傻子！我告诉你，雨果，你要是趟这摊浑水，我就上证人席去说：我自始至终都知道，我让一个我确信迟早会杀死人的家伙在我的球队里打球。那我就肯定要蹲监狱了。”
 
 “你真是个好人，伍德曼先生。”
 
@@ -4221,7 +4219,7 @@ When the campus was still with the quiet of sleep, Hugo crossed it as swiftly as
 “Goodbye, Webster,” he said. He lifted the suitcase and vanished. In a few minutes the campus was five miles behind him—six—ten—twenty. When he saw the first early caravan of produce headed toward the market, he slowed to a walk. The sun came over a hill and sparkled on a billion drops of dew. A bird flew singing from his path. Hugo Danner had fled beyond the gates of Webster.
 
 ===Chinese===
-等校园在睡眠的静寂里沉寂下来，雨果像一道幽灵般飞快地穿过了它。整整一夜，他狠着心在乡间的路上大步疾走。他绷着一张脸。双眼燃烧。他不理会关节的颤抖。天色泛白时，他回去了。他把衣裳装进两只手提箱。提着它们在身侧摇荡，他溜出Psi Delta（ΨΔ）兄弟会的房子，穿过校园，停住了脚步。有长长的一瞬，他凝望着韦伯斯特堂。清晨最初的光正刚刚触到它。为那堆始终没有点燃的篝火收集来的杂物，散在那门大炮四周。他看见一年多前自己在那上面漆下的姓名缩写，仍隐约可辨。一团哽咽涌上他的喉头。
+等校园在睡眠的静寂里沉寂下来，雨果像一道幽灵般飞快地穿过了它。整整一夜，他狠着心在乡间的路上大步疾走。他绷着一张脸。双眼燃烧。他不理会关节的颤抖。天色泛白时，他回去了。他把衣裳装进两只手提箱。提着它们在身侧摇荡，他溜出 Psi Delta（ΨΔ）兄弟会的房子，穿过校园，停住了脚步。有长长的一瞬，他凝望着韦伯斯特堂。清晨最初的光正刚刚触到它。为那堆始终没有点燃的篝火收集来的杂物，散在那门大炮四周。他看见一年多前自己在那上面漆下的姓名缩写，仍隐约可辨。一团哽咽涌上他的喉头。
 
 “再见了，韦伯斯特，”他说。他提起提箱，人就不见了。几分钟工夫，校园已落在他身后五英里——六英里——十英里——二十英里。当他看见头一支赶早运往市场的菜车队时，他放慢成步行。太阳翻过一座小山，在亿万颗露珠上闪耀。一只鸟唱着歌从他的路上飞起。雨果·丹纳已经逃出了韦伯斯特的大门。
 
@@ -4241,17 +4239,17 @@ The dorsal fin of a shark rippled momentarily on the surface and dipped beneath 
 The man who had come first from the forecastle leaned his buttocks against the rail. One end of it had been unhooked to permit the discharge of mail. The rail ran, the man fell back, clawing, and then, thinking suddenly of the sharks, he screamed. The third man looked. He saw his fellow-seaman go overboard. He jumped from where he stood, clearing the scuppers and falling through the air before the victim of the slack rail had landed in the water. The two splashes were almost simultaneous. A boatswain, hearing the cry, hastened to the scene. He saw one man lifted clear of the water by the other, who was treading water furiously. He shouted for a rope. He saw the curve and dip of a fin. The first man seized the rope and climbed and was pulled up. The second, his rescuer, dived under water as if aware of something there that required his attention. The men above him could not know that he had felt the rake of teeth across his leg—powerful teeth, which nevertheless did not penetrate his skin. As he dived into the green depths, he saw a body lunge toward him, turn, yawn a white-fringed mouth. He snatched the lower jaw in one hand, and the upper in the other. He exerted his strength. The mouth gaped wider, a tail twelve feet behind it lashed, the thing died with fingers like steel claws tearing at its brain. It floated belly up. The man rose, took the rope, climbed aboard. Other sharks assaulted the dead one.
 
 ===Chinese===
-一年过去了。在克里斯托瓦尔（Cristobal）的港内，船闸的北端，「卡特琳娜」号（*Katrina*）在轻柔的涌浪中拽着锚链，等候天亮，等候那拦断太平洋与大西洋的巨大钢颚开启。几颗星星如液体的亮光，悬在热带的天空上。偶尔从南面吹来的一阵阵小风，把丛林的气味送上船来。船员们正在醒来。
+一年过去了。在克里斯托瓦尔（Cristobal）的港内，船闸的北端，“卡特琳娜”号（*Katrina*）在轻柔的涌浪中拽着锚链，等候天亮，等候那拦断太平洋与大西洋的巨大钢颚开启。几颗星星如液体的亮光，悬在热带的天空上。偶尔从南面吹来的一阵阵小风，把丛林的气味送上船来。船员们正在醒来。
 
 一个提着系绳水桶的男人走到栏杆边，从温暖的海里拽上来满满一桶水。他把脸和手浸进水里扑洗。然后又把水倒回海中，重复舀水的动作。
 
-「嘿！」他说。
+“嘿！”他说。
 
-另一个人凑了过来。「来，擦把汗。瞧那边。」
+另一个人凑了过来。“来，擦把汗。瞧那边。”
 
 一条鲨鱼的背鳍在水面上掠起一阵涟漪，随即沉了下去。第三个人出现了。他接过递来的水，洗了洗。他那逡巡的目光看见了第二次浮上来的鲨鱼。他用毛巾擦干身子。离岸的风吹动他深色的头发。晒黑的下巴和面颊上生着同样深色的胡茬。钢铁般的肌肉在衬衫下隆起。他提起水桶时，前臂的筋腱如缆绳般虬结。厨房里飘出咖啡的气味，厨灶的烟被送上甲板，呛人地停了一瞬。两响船钟敲响。那乐音化作清朗而嗡鸣的波纹，传向水面之外。
 
-最先从船头楼出来的那个男人把身子靠在栏杆上。栏杆的一端为了缷放邮件被摘开了挂钩。栏杆滑脱，那人向后跌去，双手乱抓，随即猛然想起鲨鱼，便尖叫起来。第三个人望过去。他看见同伴落水。他从立足之处纵身跃起，越过排水口，在那截松脱栏杆的受害者落水之前便已穿空而坠。两声水响几乎同时。一名水手长听到喊声，急忙赶到现场。他看见其中一人被另一人完全托出水面，后者正猛烈地踩水。他大喊要绳子。他看见一面鱼鳍拱起又没入。第一个人抓住绳子攀爬，被拽了上来。第二个人，那位救人者，潜入水下，仿佛察觉水下有什么需要他去料理的东西。在他上方的人们无从知道，他已感到一副牙齿刮过他的腿——强健的牙齿，却终究没能咬穿他的皮肤。他潜入绿色深处时，看见一个庞大的身躯朝他猛扑过来，一转身，张开一张白边如须的巨口。他一手擒住下颚，一手擒住上颚。他使出力气。那张嘴豁得更开，十二英尺开外的一条尾巴抽打着，那东西在如钢爪般撕裂它脑髓的手指下断了气。它肚皮朝上浮起。那人浮出水面，抓住绳子，攀上船。其余的鲨鱼扑向了死去的这一条。
+最先从船头楼出来的那个男人把身子靠在栏杆上。栏杆的一端为了卸放邮件被摘开了挂钩。栏杆滑脱，那人向后跌去，双手乱抓，随即猛然想起鲨鱼，便尖叫起来。第三个人望过去。他看见同伴落水。他从立足之处纵身跃起，越过排水口，在那截松脱栏杆的受害者落水之前便已穿空而坠。两声水响几乎同时。一名水手长听到喊声，急忙赶到现场。他看见其中一人被另一人完全托出水面，后者正猛烈地踩水。他大喊要绳子。他看见一面鱼鳍拱起又没入。第一个人抓住绳子攀爬，被拽了上来。第二个人，那位救人者，潜入水下，仿佛察觉水下有什么需要他去料理的东西。在他上方的人们无从知道，他已感到一副牙齿刮过他的腿——强健的牙齿，却终究没能咬穿他的皮肤。他潜入绿色深处时，看见一个庞大的身躯朝他猛扑过来，一转身，张开一张白边如须的巨口。他一手擒住下颚，一手擒住上颚。他使出力气。那张嘴豁得更开，十二英尺开外的一条尾巴抽打着，那东西在如钢爪般撕裂它脑髓的手指下断了气。它肚皮朝上浮起。那人浮出水面，抓住绳子，攀上船。其余的鲨鱼扑向了死去的这一条。
 
 ===Original===
 The dripping sailor clasped his saviour’s hand. “God Almighty, man, you saved my life. Jesus!”
@@ -4267,17 +4265,17 @@ The dripping sailor clasped his saviour’s hand. “God Almighty, man, you save
 “Sure.”
 
 ===Chinese===
-浑身滴水的水手紧紧握住救命恩人的手。「全能的上帝啊，老兄，你救了我的命。老天爷！」
+浑身滴水的水手紧紧握住救命恩人的手。“全能的上帝啊，老兄，你救了我的命。老天爷！”
 
-「这是第四个了。」雨果·丹纳心不在焉地说，随后他笑了。「没事。忘了吧。我跟鲨鱼打过很多交道。」他这辈子此前还从未见过一条鲨鱼。他向船尾走去，人们在那里围拢过来。
+“这是第四个了。”雨果·丹纳心不在焉地说，随后他笑了。“没事。忘了吧。我跟鲨鱼打过很多交道。”他这辈子此前还从未见过一条鲨鱼。他向船尾走去，人们在那里围拢过来。
 
-「你是怎么做到的？」
+“你是怎么做到的？”
 
-「那是个我没法解释得很清楚的技巧，」雨果说。「借它们扑冲的劲道来折断它们的颚。这得有相当大的力气。」
+“那是个我没法解释得很清楚的技巧，”雨果说。“借它们扑冲的劲道来折断它们的颚。这得有相当大的力气。”
 
-「不管怎么说——老兄——多谢了。」
+“不管怎么说——老兄——多谢了。”
 
-「没什么。」
+“没什么。”
 
 ===Original===
 A whistle blew. The ships were lining up in the order of their arrival for admission to the Panama Canal. Gatun loomed in the feeble sun of dawn. The anchor chain rumbled. The *Katrina* edged forward at half speed.
@@ -4289,13 +4287,13 @@ The *Katrina* came to the islands in the South Pacific. Islands that issued from
 At one of the smaller islands an accident to the engine forced the *Katrina* to linger for two weeks. It was during those two weeks, in a rather extraordinary manner, that Hugo Danner laid the first foundation of the fortune that he accumulated in his later life. One day, idling away a leave on shore in the shade of a mighty tree, he saw the outriggers of the natives file away for the oyster beds, and, out of pure curiosity, he followed them. For a whole day he watched the men plunge under the surface in search of pearls. The next day he came back and dove with one of them.
 
 ===Chinese===
-汽笛响了。各船正按抵达的先后次序排成队列，等候进入巴拿马运河。加通（Gatun）在黎明微弱的太阳里隐隐显现。锚链轰隆作响。「卡特琳娜」号以半速缓缓向前蹭动。
+汽笛响了。各船正按抵达的先后次序排成队列，等候进入巴拿马运河。加通（Gatun）在黎明微弱的太阳里隐隐显现。锚链轰隆作响。“卡特琳娜”号以半速缓缓向前蹭动。
 
 大海啊。蓝色的、绿色的、永不安宁的、鬼魅出没的，被乘风疾驰的魔鬼在空旷海域里驱赶着的，深藏秘密的、神秘莫测的，对人类的征服发起最后一场庞大而洪荒的抵抗的，把世界围困并隔绝起来的，美丽的、可怖的，发出万千声音的已死之神，普世的孵化器，普世的坟墓。
 
-「卡特琳娜」号来到了南太平洋的岛屿。那些岛像绿色的花环从水里冒出来，仿佛漂浮在水面上。小艇放了出去，一部分货物被送上摇摇欲坠的码头，白人和棕色皮肤的岛民在那里接了手，把它搬进丰茂植被的边缘。雨果望着那些岛屿，不由得露出微笑。这是破碎之人躲避文明的地方，是被世界遗弃的人们聚集起来、在白人的世界版图上并无特定位置的青翠天堂里溺毙自己耻辱的地方。
+“卡特琳娜”号来到了南太平洋的岛屿。那些岛像绿色的花环从水里冒出来，仿佛漂浮在水面上。小艇放了出去，一部分货物被送上摇摇欲坠的码头，白人和棕色皮肤的岛民在那里接了手，把它搬进丰茂植被的边缘。雨果望着那些岛屿，不由得露出微笑。这是破碎之人躲避文明的地方，是被世界遗弃的人们聚集起来、在白人的世界版图上并无特定位置的青翠天堂里溺毙自己耻辱的地方。
 
-在一座较小的岛上，引擎的一次故障迫使「卡特琳娜」号滞留了两周。正是在那两周里，雨果·丹纳以相当不寻常的方式，为他后半生积累的财富奠定了第一块基石。一天，他在岸上休假，在一棵大树的树荫下消磨时光，看见土著们的支腿独木舟鱼贯驶向牡蛎床，出于纯粹的好奇，他跟了上去。整整一天，他看着那些人潜入水下寻找珍珠。第二天他又来了，跟其中一人一起下了水。
+在一座较小的岛上，引擎的一次故障迫使“卡特琳娜”号滞留了两周。正是在那两周里，雨果·丹纳以相当不寻常的方式，为他后半生积累的财富奠定了第一块基石。一天，他在岸上休假，在一棵大树的树荫下消磨时光，看见土著们的支腿独木舟鱼贯驶向牡蛎床，出于纯粹的好奇，他跟了上去。整整一天，他看着那些人潜入水下寻找珍珠。第二天他又来了，跟其中一人一起下了水。
 
 ===Original===
 On the bizarre floor of the ocean, among the colossal fronds of its flora, the two men swam. They were invaders from the brilliance above the surface, shooting like fish, horizontally, through the murk and shadow, and the denizens of that world resented their coming. Great fish shot past them with malevolent eyes, and the vises of giant clams shut swiftly in attempts to trap their moving limbs. Hugo was entranced. He watched the other man as he found the oyster bed and commenced to fill his basket with frantic haste. When his lungs stung and he could bear the agony no longer, he turned and forged toward the upper air. Then they went down again.
@@ -4311,7 +4309,7 @@ It was, he thought, typical of himself. He had decided to make a fortune of some
 
 雨果的血液天生能从空气中汲取更多的氧，他更大的身体密度也使他天然适合这份活计。水压不叫他痛苦，在这片令人生畏的水元素之下，准予潜水员们的短短片刻，于他却延展成了更长的时间。
 
-潜水的第二天他独自前往。他这外行的尝试竟出奇地多产。他直立于那浩大的孤寂之中，搜寻着海底的丘陵与沟谷。终于，找到一丛有望的贝群，他便开始一只一只地检视，把它们拽下来，在它们柔软的体内摸索那些珍贵的珠子。「卡特琳娜」号在阿皮亚（Apia）候航期间，他孜孜不倦地埋头于此，到停留结束时，他已经采到了六十多颗价值不菲的珍珠和两百颗价值中等的。
+潜水的第二天他独自前往。他这外行的尝试竟出奇地多产。他直立于那浩大的孤寂之中，搜寻着海底的丘陵与沟谷。终于，找到一丛有望的贝群，他便开始一只一只地检视，把它们拽下来，在它们柔软的体内摸索那些珍贵的珠子。“卡特琳娜”号在阿皮亚（Apia）候航期间，他孜孜不倦地埋头于此，到停留结束时，他已经采到了六十多颗价值不菲的珍珠和两百颗价值中等的。
 
 这，他想，正合他的本色。在韦伯斯特那场溃败带来的最初一阵狂怒在他心中平息之后，他就决定要挣下一份家业。他明白，若没有财富，他在这个世界上的处境会比命运所判定的更加艰难、更加徒劳。贫穷，至少，是他不必被迫忍受的。他可以凭自己的伟力向自然夺取财富。他竟以潜水采珠来开始这项事业，正合他的盘算。这是任何旁人都不会想到的方法，而它的成就只使他富足，不掠任何人分毫。
 
@@ -4323,11 +4321,11 @@ One day he had saved a man’s life. The reaction to that was small, but it was 
 He sold his pearls when the ship touched at large cities—a handful here and a dozen there, bargaining carefully and forwarding the profit to a bank in New York. He might have continued that voyage, which was a voyage commenced half in new recognition of his old wish to see and know the world and half in the quest of forgetfulness; but a slip and shifts in the history of the world put an abrupt end to it. When the *Katrina* rounded the Bec d’Aiglon and steamed into the blue and cocoa harbour of Marseilles, Hugo heard that war had been declared by Germany, Austria, France, Russia, England. …
 
 ===Chinese===
-当「卡特琳娜」号再次调转船头向西，雨果与船友们一起干活时，心境已经大变。他心里不再有绝望，几乎没有初出海时那些日子标志他的沉默寡言，也没有了对人类的憎恨。那一切，他已在岸上沉闷的一年劳作和船上颠簸甲板上的一个月苦干里，缓慢而小心地埋葬了。有六个月，他以一种他自己几乎记不清的方式维持着生存。开卡车。在农场做工。在公路上挖土。头脑是一片痛苦的空白，英勇的梦想全部死灭。
+当“卡特琳娜”号再次调转船头向西，雨果与船友们一起干活时，心境已经大变。他心里不再有绝望，几乎没有初出海时那些日子标志他的沉默寡言，也没有了对人类的憎恨。那一切，他已在岸上沉闷的一年劳作和船上颠簸甲板上的一个月苦干里，缓慢而小心地埋葬了。有六个月，他以一种他自己几乎记不清的方式维持着生存。开卡车。在农场做工。在公路上挖土。头脑是一片痛苦的空白，英勇的梦想全部死灭。
 
 有一天，他救了一个人的命。那件事的反响很小，却很确实。能杀戮的力量，也是能救人的力量。过了一阵，他又重复了这个举动。他觉得那是一种赎罪。此后，他便有意地寻那些自己能出上力的场合去。九月，又回到城里时，一辆救火车铿锵呼啸着穿过街道，他跟了上去，如奇迹一般从烈焰腾腾的屋顶上抱下来一个女人。然后是这个水手。到那时他已经数出了四次救援。也许，他对那个倒在韦伯斯特球场上的男孩的自责，终归是可以压下去的。那时，人的生命在雨果看来十分珍贵。
 
-船停靠大城市时，他就卖出珍珠——这儿一小把，那儿十来颗，仔细地讨价还价，把利润汇往纽约的一家银行。他本可以继续那次航行——那次航行动身时，一半是重新认识到自己见识世界、认识世界的旧愿，一半是为了寻求遗忘；但世界史上的一次失足与几番变迁使它戛然而止。当「卡特琳娜」号绕过贝克达格隆角（Bec d’Aiglon）、驶入马赛那蓝色与可可色的港湾时，雨果听说德国、奥地利、法国、俄国、英国已经相互宣战。……
+船停靠大城市时，他就卖出珍珠——这儿一小把，那儿十来颗，仔细地讨价还价，把利润汇往纽约的一家银行。他本可以继续那次航行——那次航行动身时，一半是重新认识到自己见识世界、认识世界的旧愿，一半是为了寻求遗忘；但世界史上的一次失足与几番变迁使它戛然而止。当“卡特琳娜”号绕过贝克达格隆角（Bec d’Aiglon）、驶入马赛那蓝色与可可色的港湾时，雨果听说德国、奥地利、法国、俄国、英国已经相互宣战。……
 
 ## XI / 第十一章
 
@@ -4341,9 +4339,9 @@ The first announcement of the word sent Hugo’s blood racing. War! What war? Wi
 ===Chinese===
 一天之内，那层罩着他的情感与思想、使之麻木而荒芜的雾幕消散了；一天之内，雨果找到了自己——或者自信找到了；一天之内，他的生活变了道，一头扑上那条在很大程度上注定其归宿的轨道。他永远忘不了那一天。
 
-这一天始于清晨，货轮的锚轰然砸进港内的海水。直到正午，船员才获准上岸休假。于是，船长那场神秘的沉默与航向的改变都有了答案。他借三副之口向水手们传话：已经宣战了。海上航道不安全。「卡特琳娜」号将无限期滞留马赛。大家可以上岸。次日回船报到。
+这一天始于清晨，货轮的锚轰然砸进港内的海水。直到正午，船员才获准上岸休假。于是，船长那场神秘的沉默与航向的改变都有了答案。他借三副之口向水手们传话：已经宣战了。海上航道不安全。“卡特琳娜”号将无限期滞留马赛。大家可以上岸。次日回船报到。
 
-「战争」这个词头一回灌进耳朵，雨果的血液便奔腾起来。战争！什么战争？跟谁打？为什么？美国卷进去了吗，还是关心这件事？他踏上岸，急匆匆进了城。民众处在狂热的骚动里。士兵到处都是，仿佛神话里播下的龙种，被施了魔法似的从地里冒出来。雨果在灼人的暑热中穿过一条又一条街。他买了份报纸，读那些关于动员、关于一场迫近之战的法文报道。他到处找一个能给他讲讲的人。他两次走近美国领事馆，馆里却挤满了惊慌失措、只想着逃走的人。雨果的雄心像火一样在胸中越烧越旺，方向恰恰相反。战争！而他，是雨果·丹纳！
+“战争”这个词头一回灌进耳朵，雨果的血液便奔腾起来。战争！什么战争？跟谁打？为什么？美国卷进去了吗，还是关心这件事？他踏上岸，急匆匆进了城。民众处在狂热的骚动里。士兵到处都是，仿佛神话里播下的龙种，被施了魔法似的从地里冒出来。雨果在灼人的暑热中穿过一条又一条街。他买了份报纸，读那些关于动员、关于一场迫近之战的法文报道。他到处找一个能给他讲讲的人。他两次走近美国领事馆，馆里却挤满了惊慌失措、只想着逃走的人。雨果的雄心像火一样在胸中越烧越旺，方向恰恰相反。战争！而他，是雨果·丹纳！
 
 ===Original===
 He sat at a café toward the middle of the afternoon. He was so excited by the contagion in his veins that he scarcely thrilled at the first use of his new and half-mastered tongue. The garçon hurried to his table.
@@ -4355,9 +4353,9 @@ The waiter asked a question which Hugo could not understand, so he repeated his 
 ===Chinese===
 下午三点上下，他在一家咖啡馆坐了下来。血脉里传染来的兴奋太盛，以至于头一回启用他新学了一半的那门语言时，他竟顾不上为之激动。侍者（garçon）快步来到他的桌前。
 
-「*De la bière*（来杯啤酒）。」雨果说。
+“来杯啤酒（*De la bière*）。”雨果说。
 
-侍者问了一句雨果听不懂的话，他便改用全世界通用的度量语言——用双手比出一只大杯的大小——重申了自己的要求。侍者点了点头。雨果端起啤酒，望着外面的人群。人们在人行道上匆匆来去，擦着他坐的桌子走过。他们彼此呼喊，大笑，有时哭泣，一遍又一遍握手。「战争」（*la guerre*）挂在了每一张嘴上。老人们打着手势比画战线方向。年轻人——也许严肃一些，又常常烂醉——随着一道接一道的动员令争先恐后地穿上军装。还有姑娘们，成千上万的，同年轻男人们并肩走着。
+侍者问了一句雨果听不懂的话，他便改用全世界通用的度量语言——用双手比出一只大杯的大小——重申了自己的要求。侍者点了点头。雨果端起啤酒，望着外面的人群。人们在人行道上匆匆来去，擦着他坐的桌子走过。他们彼此呼喊，大笑，有时哭泣，一遍又一遍握手。“战争”（*la guerre*）挂在了每一张嘴上。老人们打着手势比画战线方向。年轻人——也许严肃一些，又常常烂醉——随着一道接一道的动员令争先恐后地穿上军装。还有姑娘们，成千上万的，同年轻男人们并肩走着。
 
 ===Original===
 Hugo wanted to be in it. He was startled by the impact of that desire. All the ferocity of him, all the unleashed wish to rend and kill, was blazing in his soul. But it was a subtle conflagration, which urged him in terms of duty, in words that spoke of the war as his one perfect opportunity to put himself to a use worthy of his gift. A war. In a war what would hold him, what would be superior to him, who could resist him? He swallowed glass after glass of the brackish beer, quenching a mighty thirst and firing a mightier ambition. He saw himself charging into battle, fighting till his ammunition was gone, till his bayonet broke; and then turning like a Titan and doing monster deeds with bare hands. And teeth.
@@ -4369,9 +4367,9 @@ Bands played and feet marched. His blood rose to a boiling-point. A Frenchman fl
 ===Chinese===
 雨果想要投身其中。这愿望来势之猛，连他自己都吃了一惊。他全部的凶性，全部挣脱了缰绳的撕咬杀戮之欲，在他灵魂里熊熊燃烧。可那是一场微妙的烈火，以责任的名义驱策他，用种种说辞把这场战争讲成他唯一完满的机会，好让这份天赋派上配得上它的用场。一场战争。在战争里，还有什么能拦住他，还有什么能胜过他，还有谁能抵挡他？他一杯接一杯灌下微咸的啤酒，浇着强大的渴，点起更强大的野心。他看见自己冲进战场，打到弹药打光，打到刺刀折断；然后像一尊泰坦转过身来，赤手空拳——还有牙齿——建下骇人的功业。
 
-军乐队奏着乐，脚步齐齐行进。他的血升到了沸点。一个法国人扑到雨果的桌前。「那你呢——你怎么还不是个兵？」
+军乐队奏着乐，脚步齐齐行进。他的血升到了沸点。一个法国人扑到雨果的桌前。“那你呢——你怎么还不是个兵？”
 
-「快是了。」雨果回答。
+“快是了。”雨果回答。
 
 ===Original===
 “Bravo! We shall revenge ourselves.” The man gulped a glass of wine, slapped Hugo’s shoulder, and was gone. Then a girl talked to Hugo. Then another man.
@@ -4383,7 +4381,7 @@ While his mind was still leaping and throbbing and his head was whirling, darkne
 The chaos did not diminish at night, but, rather, it increased. He went with milling crowds to a bulletin board. The Germans had commenced to move. They had entered Belgium in violation of treaties long held sacred. Belgium was resisting and Liége was shaking at the devastation of the great howitzers. A terrible crime. Hugo shook with the rage of the crowd. The first outrages and violations, highly magnified, were reported. The blond beast would have to be broken.
 
 ===Chinese===
-「好样的！我们要报仇。」那人灌下一杯葡萄酒，拍了拍雨果的肩膀，走了。接着一个姑娘跟雨果搭话。接着又是一个男人。
+“好样的！我们要报仇。”那人灌下一杯葡萄酒，拍了拍雨果的肩膀，走了。接着一个姑娘跟雨果搭话。接着又是一个男人。
 
 对这场战争的政治与社会因由，雨果只以最敷衍的方式思量过。同盟国（Central Powers）的帝国主义野心，是到头了。为达此目的，一场战争在所难免。法兰西和英格兰遭到了进攻。它们在自卫。他要去助一臂之力。就连投军可能牵扯的国籍问题和官样文书的纠葛，也没能让他皱一皱眉。他看得见战场，听得见炮声轰鸣——一幅由他所知的旧日战争拼出来的图景。他会成为一名怎样的士兵啊！
 
@@ -4403,15 +4401,15 @@ The man turned his head and saw Hugo. He stared at him rather superciliously, at
 “Let’s have a drink.”
 
 ===Chinese===
-「该死。」一个声音在雨果身旁拖长了调子骂道。他回过头。一个瘦高个男人站在那里，一个毫无疑问是美国人的人。雨果顿时兴奋地开了口。
+“该死。”一个声音在雨果身旁拖长了调子骂道。他回过头。一个瘦高个男人站在那里，一个毫无疑问是美国人的人。雨果顿时兴奋地开了口。
 
-「这下可真要天下大乱了。」
+“这下可真要天下大乱了。”
 
-那人转过头，看见了雨果。他颇为高傲地上下打量他，打量他那身略显寒酸的衣服，和他那张坚毅而非凡的脸。「美国人？」
+那人转过头，看见了雨果。他颇为高傲地上下打量他，打量他那身略显寒酸的衣服，和他那张坚毅而非凡的脸。“美国人？”
 
-「是。」
+“是。”
 
-「喝一杯去。」
+“喝一杯去。”
 
 ===Original===
 They separated themselves from the mob and went to a crowded café. The man sat down and Hugo took a chair at his side. “As you put it,” the man said, “there is hell to pay. Let’s drink on the payment.”
@@ -4425,13 +4423,13 @@ Hugo felt in him a certain aloofness, a detachment that checked his desire to th
 Shayne nodded. He was not particularly friendly for a person who had met a countryman in a strange city. Hugo did not realize that Shayne had been besieged all day by distant acquaintances and total strangers for assistance in leaving France, or that he expected a request for money from Hugo momentarily. And Shayne did not seem particularly wrought up by the condition of war. They lifted their glasses and drank. Hugo lost a little of his ardour.
 
 ===Chinese===
-他们从人群里挤出来，走进一家拥挤的咖啡馆。那人坐下，雨果在他旁边拉过一把椅子。「照你的说法，」那人说，「天下是要大乱一场。那就为这笔账干一杯。」
+他们从人群里挤出来，走进一家拥挤的咖啡馆。那人坐下，雨果在他旁边拉过一把椅子。“照你的说法，”那人说，“天下是要大乱一场。那就为这笔账干一杯。”
 
-雨果觉出他身上有种冷淡，一种疏离，压住了他想放开来高谈阔论的兴致。「我姓丹纳。」他说。
+雨果觉出他身上有种冷淡，一种疏离，压住了他想放开来高谈阔论的兴致。“我姓丹纳。”他说。
 
-「我姓谢恩，托马斯·马修·谢恩（Thomas Mathew Shayne）。纽约人。」
+“我姓谢恩，托马斯·马修·谢恩（Thomas Mathew Shayne）。纽约人。”
 
-「怎么说我也算半个。我在一条船上，让战争困在这儿了。眼下闲着没事。」
+“怎么说我也算半个。我在一条船上，让战争困在这儿了。眼下闲着没事。”
 
 谢恩（Shayne）点了点头。对一个在异乡遇见同胞的人来说，他算不得格外热络。雨果不知道，谢恩一整天都被些八竿子打不着的熟人和素不相识的生人缠着，求他帮着离开法国；也不知道他时时刻刻等着雨果开口向他借钱。而且谢恩似乎并不因战局而格外激动。他们举杯喝了。雨果的热切消退了一点。
 
@@ -4447,15 +4445,15 @@ Shayne’s haughty eyebrows lifted. His wide, thin mouth smiled. “Perhaps. I j
 “Not that I don’t believe the Germans are wrong. But war is such—such a damn fool thing.”
 
 ===Chinese===
-「好一个烂摊子。」
+“好一个烂摊子。”
 
-「不过，也到时候了。该给德国人一个回答了。」
+“不过，也到时候了。该给德国人一个回答了。”
 
-谢恩那两道倨傲的眉毛扬了扬。他那宽阔的薄嘴唇笑了。「也许吧。我刚从德国来。三个礼拜前，那儿瞧着还是个安安静静的好国家。」
+谢恩那两道倨傲的眉毛扬了扬。他那宽阔的薄嘴唇笑了。“也许吧。我刚从德国来。三个礼拜前，那儿瞧着还是个安安静静的好国家。”
 
-「哦。」雨果心想，亲德的美国人是不是很多。他的同伴却把他没说出口的心思答了。
+“哦。”雨果心想，亲德的美国人是不是很多。他的同伴却把他没说出口的心思答了。
 
-「倒不是我以为德国人没错。只是战争这东西——这么一件天大的蠢事。」
+“倒不是我以为德国人没错。只是战争这东西——这么一件天大的蠢事。”
 
 ===Original===
 “Well, it can’t be helped.”
@@ -4471,17 +4469,17 @@ Shayne’s haughty eyebrows lifted. His wide, thin mouth smiled. “Perhaps. I j
 Shayne nodded. “I’ve been raised on it. Garçon, *l’addition*, s’il vous plaît.” He reached for his pocketbook simultaneously with Hugo. “I’m sorry you’re stranded,” he said, “and if a hundred francs will help, I’ll be glad to let you have it. I can’t do more.”
 
 ===Chinese===
-「唉，也是没法子的事。」
+“唉，也是没法子的事。”
 
-「是啊，没法子。不过，到头来咱们全都要出去送命。」
+“是啊，没法子。不过，到头来咱们全都要出去送命。”
 
-「咱们？」
+“咱们？”
 
-「当然。美国会卷进去的。这是牌局里注定的一环。美国对德国，比法国更危险——论这一条，比英格兰也危险。」
+“当然。美国会卷进去的。这是牌局里注定的一环。美国对德国，比法国更危险——论这一条，比英格兰也危险。”
 
-「这眼光未免太冷血了。」
+“这眼光未免太冷血了。”
 
-谢恩点点头。「我就是被这套东西喂大的。侍者，结账，劳驾（*Garçon, l’addition, s’il vous plaît*）。」他和雨果同时伸手去摸皮夹。「很遗憾你被困住了，」他说，「要是一百法郎能顶用，我很乐意借你。多的我无能为力。」
+谢恩点点头。“我就是被这套东西喂大的。侍者，结账，劳驾（*Garçon, l’addition, s’il vous plaît*）。”他和雨果同时伸手去摸皮夹。“很遗憾你被困住了，”他说，“要是一百法郎能顶用，我很乐意借你。多的我无能为力。”
 
 ===Original===
 Hugo’s jaw dropped. He laughed a little. “Good lord, man, I said my ship was stuck. Not me. And these drinks are mine.” He reached into his pocket and withdrew a huge roll of American bills and a packet of French notes.
@@ -4493,9 +4491,9 @@ He was an unfamiliar type to Hugo. He represented the American who had been educ
 They had a brace of drinks, two more and two more. All about them was bedlam, as if the emotions of man had suddenly been let loose to sweep him off his feet. Grief, joy, rage, lust, fear were all obviously there in almost equal proportions.
 
 ===Chinese===
-雨果的下巴垂了下来。他有点想笑。「老天爷，老兄，我说的是我那条船搁住了。不是我。再说这几杯酒该我请。」他探进口袋，掏出厚厚一大卷美钞，还有一叠法国纸币。
+雨果的下巴垂了下来。他有点想笑。“老天爷，老兄，我说的是我那条船搁住了。不是我。再说这几杯酒该我请。”他探进口袋，掏出厚厚一大卷美钞，还有一叠法国纸币。
 
-谢恩迟疑了一下。不过他的镇静并未怎么被动摇。「对不起，老伙计。你瞧，我一整天都在应付那些饿着肚子、惊魂未定的美国人，还以为你是其中一个。我为看走眼赔个不是。」他带着多几分兴味地打量雨果。「说实在的，我对爱国主义这玩意儿有点发怵。对战争也一样。当然，我是要入场的。这可是老长时间以来头一桩有趣的事。不过嘛，我在原则上是个良心拒服兵役者。我倒盘算着，明天就去报名参加外籍军团（Foreign Legion）。」
+谢恩迟疑了一下。不过他的镇静并未怎么被动摇。“对不起，老伙计。你瞧，我一整天都在应付那些饿着肚子、惊魂未定的美国人，还以为你是其中一个。我为看走眼赔个不是。”他带着多几分兴味地打量雨果。“说实在的，我对爱国主义这玩意儿有点发怵。对战争也一样。当然，我是要入场的。这可是老长时间以来头一桩有趣的事。不过嘛，我在原则上是个良心拒服兵役者。我倒盘算着，明天就去报名参加外籍军团（Foreign Legion）。”
 
 对雨果来说，这是一种陌生的类型。他代表那类在国内外都受过教育、眼界放得很宽、又对自身生活的刻板日子厌倦透了的美国人。他的衣着考究得无可挑剔。他的脸近乎深不可测。他不过比雨果大几岁，却使雨果自觉年少。
 
@@ -4511,13 +4509,13 @@ Shayne shook his head. “I wouldn’t if I were you. Still, you will probably b
 “I’d like to have dinner with you.”
 
 ===Chinese===
-谢恩伸出手。「他们至少有可为之而战的东西。金钱和荣耀之外的东西。一笔旧仇。我不知道是什么让我也想挤进去？可我确实想。」
+谢恩伸出手。“他们至少有可为之而战的东西。金钱和荣耀之外的东西。一笔旧仇。我不知道是什么让我也想挤进去？可我确实想。”
 
-「我也是。」
+“我也是。”
 
-谢恩摇了摇头。「换了我就不去。不过，过不了多久，你多半也会身不由己。」他看了看表。「愿意同我共进晚餐吗？我本来约了一位姑妈——因为波士顿谢恩家有两个人困在慕尼黑，她都快气中风了。眼下这个时候怎么也不合适。反正我也厌恶她。你说呢？」
+谢恩摇了摇头。“换了我就不去。不过，过不了多久，你多半也会身不由己。”他看了看表。“愿意同我共进晚餐吗？我本来约了一位姑妈——因为波士顿谢恩家有两个人困在慕尼黑，她都快气中风了。眼下这个时候怎么也不合适。反正我也厌恶她。你说呢？”
 
-「我很乐意同你吃饭。」
+“我很乐意同你吃饭。”
 
 ===Original===
 They walked down the Cannebière. At a restaurant on the east side near the foot of the thoroughfare they found a table in the corner. A pair of waiters hastened to take their order. The place was riotous with voices and the musical sounds of dining. On a special table was a great demijohn of 1870 cognac, which was fast being drained by the guests. Shayne consulted with his companion and then ordered in fluent French. The meal that was brought approached a perfection of service and a superiority of cooking that Hugo had never experienced. And always the babble, the blare of bands, the swelling and fading persistence of the stringed orchestra, the stream of purple Châteauneuf du Pape and its flinty taste, the glitter of the lights and the bright colors on the mosaics that represented the principal cities of Europe. It was a splendid meal.
@@ -4531,11 +4529,11 @@ They walked down the Cannebière. At a restaurant on the east side near the foot
 ===Chinese===
 他们沿着卡纳比埃街（Cannebière）走去。在这条大道近末端的东侧一家餐馆里，他们找到了角落的一张桌子。两名侍者赶上来听点菜。满堂人声鼎沸，杯盘交错作响。一张专设的桌上立着一坛 1870 年干邑的大肚坛，正被客人们飞快地喝空。谢恩同雨果商量了几句，随即用流利的法语点了菜。端上来的那一餐，侍应之完美、烹调之上乘，几乎到了雨果从未见识过的地步。还有那不绝于耳的嘈嘈人语、乐队的高奏、弦乐队绵延起伏挥之不去的乐声；那紫红的教皇新堡（Châteauneuf du Pape）酒流不断，带着燧石般的口味；那灯火的辉映、镶嵌画上明丽的色彩——那些画拼出欧洲的各座名城。真是一顿盛馔。
 
-「恐怕我得再问一遍你的名字。」谢恩说。
+“恐怕我得再问一遍你的名字。”谢恩说。
 
-「丹纳。雨果·丹纳。」
+“丹纳。雨果·丹纳。”
 
-「天哪！不是那个打橄榄球的吧？」
+“天哪！不是那个打橄榄球的吧？”
 
 ===Original===
 “I did play football—some time ago.”
@@ -4549,15 +4547,15 @@ They walked down the Cannebière. At a restaurant on the east side near the foot
 “Then I’ll tell you. Why not?” Hugo drank his wine. “I killed a man—in the game—and quit. Beat it.”
 
 ===Chinese===
-「橄榄球是打过——些年头了。」
+“橄榄球是打过——好些年头了。”
 
-「我看过你们对康奈尔（Cornell）那场——哪一年来着？——两年前。你打得太漂亮了。可你怎么会——」
+“我看过你们对康奈尔（Cornell）那场——哪一年来着？——两年前。你打得太漂亮了。可你怎么会——”
 
-「怎么会在这儿？」雨果直直望着谢恩的眼睛。
+“怎么会在这儿？”雨果直直望着谢恩的眼睛。
 
-「呃——我无意打探你的私事。」
+“呃——我无意打探你的私事。”
 
-「那我就告诉你。有何不可？」雨果饮了口酒。「我在比赛里打死了一个人——然后就退了。一走了之。」
+“那我就告诉你。有何不可？”雨果饮了口酒。“我在比赛里打死了一个人——然后就退了。一走了之。”
 
 ===Original===
 Shayne accepted the statement calmly. “That’s tough. I can understand your desire to get out from under. Things like that are bad when you’re young.”
@@ -4569,13 +4567,13 @@ Shayne accepted the statement calmly. “That’s tough. I can understand your d
 “I don’t know,” Hugo answered slowly. “What do you do? What do people generally do?” He felt the question was drunken, but Shayne accepted it at its face value.
 
 ===Chinese===
-谢恩平静地接受了这句话。「那够受的。我明白你想从这个阴影底下钻出去的心情。这种事，人年轻的时候最不好过。」
+谢恩平静地接受了这句话。“那够受的。我明白你想从这个阴影底下钻出去的心情。这种事，人年轻的时候最不好过。”
 
-「不然我还能怎么样？」
+“不然我还能怎么样？”
 
-「没法子。你打算做什么？或者这么说——你本来打算做什么？」
+“没法子。你打算做什么？或者这么说——你本来打算做什么？”
 
-「不知道。」雨果慢吞吞地答。「你是做什么的？人们一般都做什么？」他自觉这问题问得醉意熏人，谢恩却照字面正经接了下去。
+“不知道。”雨果慢吞吞地答。“你是做什么的？人们一般都做什么？”他自觉这问题问得醉意熏人，谢恩却照字面正经接了下去。
 
 ===Original===
 “I’m one of those people who have too much money to be able to do anything I really care about, most of the time. The family keeps me in sight and control. But I’m going to cut away tomorrow.”
@@ -4585,11 +4583,11 @@ Shayne accepted the statement calmly. “That’s tough. I can understand your d
 “Splendid!” They shook hands across the table.
 
 ===Chinese===
-「我属于那种人——钱多得大多数时候反倒干不成一件自己真心想干的事。家里人盯着我、管着我。可我明天就要脱身走人了。」
+“我属于那种人——钱多得大多数时候反倒干不成一件自己真心想干的事。家里人盯着我、管着我。可我明天就要脱身走人了。”
 
-「去外籍军团？我跟你一起去。」
+“去外籍军团？我跟你一起去。”
 
-「妙极了！」他们隔着桌子握了手。
+“妙极了！”他们隔着桌子握了手。
 
 ===Original===
 Three hours later found them at another café. They had been walking part of the time in the throngs on the street. For a while they had stood outside a newspaper office watching the bulletins. They were quite drunk.
@@ -4603,11 +4601,11 @@ Three hours later found them at another café. They had been walking part of the
 ===Chinese===
 三个钟头后，他们已坐在另一家咖啡馆里。中间有一段时候，他们在街上的人潮里走；还有一阵，他们站在一家报馆门外看公告。他们都醉得相当可以了。
 
-「老伙计，」谢恩说，「找见你，我真是高兴透了。」
+“老伙计，”谢恩说，“找见你，我真是高兴透了。”
 
-「我也是，老伙计。下一站去哪儿？」
+“我也是，老伙计。下一站去哪儿？”
 
-「不知道。你顶喜欢哪宗罪？在马赛，咱们都能寻见。」
+“不知道。你顶喜欢哪宗罪？在马赛，咱们都能寻见。”
 
 ===Original===
 Hugo frowned. “Well, vice is so limited in its scope.”
@@ -4617,11 +4615,11 @@ His companion chuckled. “Isn’t it? I’ve always said vice was narrow. The n
 Hugo banged his glass on the table. “Garçon! *Encore deux whiskey à l’eau* and to hell with Aunt Emma.”
 
 ===Chinese===
-雨果皱了皱眉。「唉，罪过这东西，门类实在太窄。」
+雨果皱了皱眉。“唉，罪过这东西，门类实在太窄。”
 
-他的同伴呵呵一笑。「可不是么？我一向就说，罪过的路子窄。下回见着艾玛姑妈（Aunt Emma），我要对她说：『艾玛，罪过的门类变得太窄啦。』她准会大发雷霆，就此早早归天，我再继承一大笔钱——那才是真正的悲剧。她是个没用的老糊涂，我们那位艾玛姑妈。一辈子没干成过一件有价值的事。搞慈善——就跟你我打高尔夫之类一个搞法。唉，算了，让艾玛姑妈见鬼去吧。」
+他的同伴呵呵一笑。“可不是么？我一向就说，罪过的路子窄。下回见着艾玛姑妈（Aunt Emma），我要对她说：‘艾玛，罪过的门类变得太窄啦。’她准会大发雷霆，就此早早归天，我再继承一大笔钱——那才是真正的悲剧。她是个没用的老糊涂，我们那位艾玛姑妈。一辈子没干成过一件有价值的事。搞慈善——就跟你我打高尔夫之类一个搞法。唉，算了，让艾玛姑妈见鬼去吧。”
 
-雨果把杯子往桌上一顿。「侍者！再来两杯掺水威士忌（*encore deux whiskey à l’eau*）——也叫艾玛姑妈见鬼去。」
+雨果把杯子往桌上一顿。“侍者！再来两杯掺水威士忌（*encore deux whiskey à l’eau*）——也叫艾玛姑妈见鬼去。”
 
 ===Original===
 “Like to play roulette?”
@@ -4633,13 +4631,13 @@ They climbed into a taxi. Shayne gave an address and they were driven to another
 “That gives me an idea,” Shayne said. “Let’s find a phone. Maybe we can get Marcelle and Claudine.”
 
 ===Chinese===
-「想玩轮盘赌么？」
+“想玩轮盘赌么？”
 
-「想试试。」
+“想试试。”
 
 他们钻进一辆出租车。谢恩报了个地址，车把他们载到城里另一片街区。在一间挤满晚礼服人群的屋子里，他们玩了一个钟头。有几个人过来同谢恩说话，他把雨果介绍给他们。谢恩赢了，雨果输了。他们出到夜色里。那一带的街道安静些。两个姑娘凑上来搭讪。
 
-「这倒提醒了我，」谢恩说，「找部电话。兴许能把玛塞尔（Marcelle）和克洛蒂娜（Claudine）叫来。」
+“这倒提醒了我，”谢恩说，“找部电话。兴许能把玛塞尔（Marcelle）和克洛蒂娜（Claudine）叫来。”
 
 ===Original===
 Marcelle and Claudine met them at the door of the old house. Their arms were laden with champagne bottles. The interior of the dwelling belied its cold, grey, ancient stones. Hugo did not remember much of what followed that evening. Short, unrelated fragments stuck in his mind—Shayne chasing the white form of Marcelle up and down the stairs; himself in a huge bathtub washing a back in front of him, his surprise when he saw daylight through the wooden shutters of the house.
@@ -4655,13 +4653,13 @@ The girl came with two large glasses of the pick-me-up. Hugo swallowed the bitte
 ===Chinese===
 玛塞尔和克洛蒂娜在那座老宅的门口迎他们。两人怀里抱满了香槟酒瓶。宅子的内部与它那灰暗冰冷的老石墙全然两样。那晚随后的事，雨果记不太清了。只余下些互不相连的零碎片段黏在脑中——谢恩追着玛塞尔雪白的身影在楼梯上跑上跑下；他自己泡在一个大浴缸里，给身前的一具脊背擦洗；还有他从宅子的木百叶窗里望见天光时那一惊。
 
-有人在摇他。「起来，大兵。假满啦。」
+有人在摇他。“起来，大兵。假满啦。”
 
-他睁开眼，把思绪收拢。他冲谢恩咧嘴一笑。「行。可要是这会儿非得自卫不可——来一只健壮的大耗子，我就得败下阵来。」
+他睁开眼，把思绪收拢。他冲谢恩咧嘴一笑。“行。可要是这会儿非得自卫不可——来一只健壮的大耗子，我就得败下阵来。”
 
-「这好办。喂！玛塞尔！有菲奈特-布兰卡（Fernet-Branca）吗？」
+“这好办。喂！玛塞尔！有菲奈特-布兰卡（Fernet-Branca）吗？”
 
-姑娘端来两大杯那种解酒提神的苦饮。雨果把那褐色的苦汁灌下去，打了个寒噤。克洛蒂娜醒了。「亲爱的（*Chéri*）！」她叹了一声，吻了他。
+姑娘端来两大杯那种解酒提神的苦饮。雨果把那褐色的苦汁灌下去，打了个寒噤。克洛蒂娜醒了。“亲爱的（*Chéri*）！”她叹了一声，吻了他。
 
 ===Original===
 They sat on the edge of the bed. “Boy!” Hugo said. “What a binge!”
@@ -4673,13 +4671,13 @@ He took her hand. “Loved it, darling. And now we’re going to war.”
 “Ah!” she said, and, at the door: “Bonne chance!”
 
 ===Chinese===
-两人坐在床沿。「好家伙！」雨果说。「这一场痛饮！」
+两人坐在床沿。“好家伙！”雨果说。“这一场痛饮！”
 
-「你喜欢么？」克洛蒂娜喃喃地问。
+“你喜欢么？”克洛蒂娜喃喃地问。
 
-他握住她的手。「喜欢极了，宝贝。现在，我们要去打仗了。」
+他握住她的手。“喜欢极了，宝贝。现在，我们要去打仗了。”
 
-「啊！」她说；到了门口，又道：「祝好运（*Bonne chance*）！」
+“啊！”她说；到了门口，又道：“祝好运（*Bonne chance*）！”
 
 ===Original===
 Shayne left Hugo, after agreeing on a time and place for their meeting in the afternoon. The hours passed slowly. Hugo took another drink, and then, exerting his judgment and will, he refrained from taking more. At noon he partook of a light meal. He thought, or imagined, that the ecstasy of the day before was showing some signs of decline. It occurred to him that the people might be very sober and quiet before the war was a thing to be written into the history of France.
@@ -4719,7 +4717,7 @@ His heart gave a tremendous surge. It made his hands falter as he reached for th
 “Luck, Tom.”
 
 ===Chinese===
-东方的地平线刚刚透出光来——那光比炮火的闪耀更稳定——命令就下来了。雨果咬着嘴唇，一直咬到渗出血来，血色发暗。他要让他们看看——就是现在。他们尽可以命令他等待——可他再也无法克制自己了。士兵们一直紧张而镇静地站在那里，针一样的刺刀笔直朝天。“En avant！”（前进！）
+东方的地平线刚刚透出光来——那光比炮火的闪耀更稳定——命令就下来了。雨果咬着嘴唇，一直咬到渗出血来，血色发暗。他要让他们看看——就是现在。他们尽可以命令他等待——可他再也无法克制自己了。士兵们一直紧张而镇静地站在那里，针一样的刺刀笔直朝天。“前进（*En avant!*）！”
 
 他的心猛地一阵翻涌。伸手去抓梯级的时候，手都颤了一下。“出发了，雨果。”
 
@@ -4847,7 +4845,7 @@ Men who slept like death were kicked conscious. They rose and fired into the nig
 Hugo lit a cigarette. His eyes moved up and down the shambles. At intervals of two yards a man, his helmet trickling rain, his clothes filthy, his face inscrutable. Shayne was there on sagging knees. Hugo could not understand why he had not been killed.
 
 ===Chinese===
-他们让雨果站岗，因为他看上去仍然精力充沛。那些不必强撑着清醒的人一头栽进泥土里，立刻睡死过去。将近黎明，雨果听见无人地带里有动静。他跃过胸墙，三个纵跳就落进了敌人中间。他们正匍匐着向前摸。雨果又跳了回来。“*Ils viennent!*”（他们来了！）
+他们让雨果站岗，因为他看上去仍然精力充沛。那些不必强撑着清醒的人一头栽进泥土里，立刻睡死过去。将近黎明，雨果听见无人地带里有动静。他跃过胸墙，三个纵跳就落进了敌人中间。他们正匍匐着向前摸。雨果又跳了回来。“他们来了（*Ils viennent!*）！”
 
 睡得如同死人的人们被踢醒。他们爬起来，朝黑夜里开火。偷袭的突然性被粉碎了。敌人继续涌上前来，在黑暗中与精疲力竭的外籍军团士兵接战。两次，当防线眼看要被淹没时，雨果冲进敌群，把枪管当棍子使，横扫四方。他在人群里穿行，又打又砸。两次，他都把自己的突出部从覆灭的边缘救了回来。天色阴沉地亮了。下起雨来。士兵们默默地站在他们的死者中间。
 
@@ -5137,11 +5135,11 @@ His aide, squatted near by, muttered something under his breath. The captain spo
 ===Chinese===
 布莱桑库尔（Blaisencourt）又到了春天。战争打了快一年。布莱桑库尔如今成了一条鬼屋之街，满是瓦砾与尘土，居民换成了士兵。少许新草在各处怄气似的钻出头来；偶尔还有一座房子保留着足够的原形，容得下一桩营生。克鲁昂上尉（Captain Crouan）吊着一条胳膊，正借望远镜察看一堆废墟。
 
-「我看见他了。」他说，手指着那片沸腾的原野上的一处——那里，一团看似土块的东西自己脱开了地面。
+“我看见他了。”他说，手指着那片沸腾的原野上的一处——那里，一团看似土块的东西自己脱开了地面。
 
-「他起来了！他前进了！他来了一个雷霆般的大跳！啊，天主，我要是有整整一连这样的人才好！」
+“他起来了！他前进了！他来了一个雷霆般的大跳！啊，天主，我要是有整整一连这样的人才好！”
 
-他的副官蹲在近旁，压着嗓子咕哝了一句什么。上尉又开口了。「这会儿他离他们那门可恶的小炮很近了。他拿出了绳子。啊哈！他把绳子在空中抡圆了。绳子落下去了。他们大吃一惊。他们从战壕里站起来了。快，菲德尔（Phèdre）！给我一支步枪。」步枪尖利地连叫四五声。一枪命中了目标。接着又是一枪。「啊哈！两个！丹纳先生这会儿把绳子套上那口猪猡炮了。炮起来了。瞧！他把它夹在腋下了！他们正朝他打机枪。他跳进一个弹坑。他中了弹，可他还在笑话他们呢。他跳起来了。当心，菲德尔！」
+他的副官蹲在近旁，压着嗓子咕哝了一句什么。上尉又开口了。“这会儿他离他们那门可恶的小炮很近了。他拿出了绳子。啊哈！他把绳子在空中抡圆了。绳子落下去了。他们大吃一惊。他们从战壕里站起来了。快，菲德尔（Phèdre）！给我一支步枪。”步枪尖利地连叫四五声。一枪命中了目标。接着又是一枪。“啊哈！两个！丹纳先生这会儿把绳子套上那口猪猡炮了。炮起来了。瞧！他把它夹在腋下了！他们正朝他打机枪。他跳进一个弹坑。他中了弹，可他还在笑话他们呢。他跳起来了。当心，菲德尔！”
 
 ===Original===
 Hugo landed behind the debris with a small German trench mortar in his arms. He set it on the floor. The captain opened his mouth, and Hugo waved to him to be silent. Deliberately, Hugo looked over the rickety parapet of loose stones. He elevated the muzzle of the gun and drew back the lanyard. The captain, grinning, watched through his glasses. The gun roared.
@@ -5153,11 +5151,9 @@ Captain Crouan stared at the little gun. “Pig,” he said. “Son of a pig! Fi
 ===Chinese===
 雨果抱着一门小型德军堑壕臼炮，降落在废墟后面。他把炮搁在地上。上尉张口要嚷，雨果挥手叫他别作声。雨果不慌不忙，从那道乱石垒成、摇摇欲坠的胸墙后探头张望。他抬高了炮口，把拉发绳拉了回来。上尉咧着嘴，从望远镜里观瞧。炮轰然一响。
 
-炮弹不多时在敌壕的壕眉上炸开，掀起一根烟和泥土的柱子。「我该随身捎几发炮弹来的。」雨果说。
+炮弹不多时在敌壕的壕眉上炸开，掀起一根烟和泥土的柱子。“我该随身捎几发炮弹来的。”雨果说。
 
-克鲁昂上尉瞪着那门小炮。「猪猡，」他说，「猪崽子！我五个人都进了你这小肚皮！呸！」他踹了它一脚。
-
----
+克鲁昂上尉瞪着那门小炮。“猪猡，”他说，“猪崽子！我五个人都进了你这小肚皮！呸！”他踹了它一脚。
 ===Original===
 Summer in Aix-au-Dixvaches. A tall Englishman addressing Captain Crouan. His voice was irritated by the heat. “Is it true that you French have an Indian scout here who can bash in those Minenwerfers?”
 
@@ -5168,11 +5164,11 @@ He began again in bad French. Captain Crouan smiled. “Ah? You are troubled the
 Hot calm night. The sky pinpricked with stars, the air redolent with the mushy flavour of dead meat. So strong it left a taste in the mouth. So strong that food and water tasted like faintly chlorinated putrescence. Hugo, his blue uniform darker with perspiration, tramped through the blackness to a dugout. Fifteen minutes in candlelight with a man who spoke English in an odd manner.
 
 ===Chinese===
-艾克斯-欧-迪克斯瓦什（Aix-au-Dixvaches）的夏天。一个高个子英国人正对克鲁昂上尉说话。他的嗓音被暑气熏得烦躁。「听说你们法国人这里有个印第安侦察兵，能把那些德军臼炮（Minenwerfer）砸个稀烂，可是真的？」
+艾克斯-欧-迪克斯瓦什（Aix-au-Dixvaches）的夏天。一个高个子英国人正对克鲁昂上尉说话。他的嗓音被暑气熏得烦躁。“听说你们法国人这里有个印第安侦察兵，能把那些德军臼炮（Minenwerfer）砸个稀烂，可是真的？”
 
-「*Pardon, mon colonel, mais je ne comprends pas l’anglais.*（对不起，上校，我听不懂英语。）」
+“对不起，上校，我听不懂英语（*Pardon, mon colonel, mais je ne comprends pas l’anglais.*）。”
 
-他又用蹩脚的法语从头说了一遍。克鲁昂上尉微笑了。「哦？你们自己那段防区吃紧了？你们想借用我们这位惊人的士兵？那将是一桩乐事，我向你保证。」
+他又用蹩脚的法语从头说了一遍。克鲁昂上尉微笑了。“哦？你们自己那段防区吃紧了？你们想借用我们这位惊人的士兵？那将是一桩乐事，我向你保证。”
 
 炎热而平静的夜。天空被繁星扎出细孔，空气里弥漫着腐肉的软烂气味。那气味浓得口中都留下了味道。浓得连食物和水都尝着像掺了淡淡氯气的腐臭。雨果的蓝军装被汗水渍得颜色更深，他一步一步踏过黑暗，走向一处掩蔽部。在烛光下同一个英语说得古里古怪的人待了一刻钟。
 
@@ -5186,13 +5182,13 @@ Hot calm night. The sky pinpricked with stars, the air redolent with the mushy f
 “No, thanks.”
 
 ===Chinese===
-「他们差不多从那儿的一个点上，一直他妈的打得我们鸡飞狗跳。」铅笔在图上点了一下。「老天爷知道，我们对你是没多少信心的——」
+“他们差不多从那儿的一个点上，一直他妈的打得我们鸡飞狗跳。”铅笔在图上点了一下。“老天爷知道，我们对你是没多少信心的——”
 
-「多谢。」
+“多谢。”
 
-「别气鼓鼓的。我们多亏你上尉把你借了来。可我们自己想法子拿下那地方，折损的人手太多，不腻烦才怪。我看你总得要一支突袭队吧？」
+“别气鼓鼓的。我们多亏你上尉把你借了来。可我们自己想法子拿下那地方，折损的人手太多，不腻烦才怪。我看你总得要一支突袭队吧？”
 
-「不用，谢谢。」
+“不用，谢谢。”
 
 ===Original===
 “But, cripes, you can’t make it there alone.”
@@ -5202,13 +5198,11 @@ Hot calm night. The sky pinpricked with stars, the air redolent with the mushy f
 “Very well.”
 
 ===Chinese===
-「可是，老天在上，你一个人可到不了那儿。」
+“可是，老天在上，你一个人可到不了那儿。”
 
-「我能行。」雨果笑了。「再说，你们自己的人已经搭进去那么多了——」
+“我能行。”雨果笑了。“再说，你们自己的人已经搭进去那么多了——”
 
-「那好。」
-
----
+“那好。”
 ===Original===
 Otto Meyer pushed his helmet back on his sandy-haired head and gasped in the feverish air. A noncommissioned officer passing behind him shoved the helmet over his eyes with a muttered word of caution. Otto shrugged. Half a dozen men lounged near by. Beside and above them were the muzzles of four squat guns and the irregular silhouette of a heap of ammunition. Two of the men rolled onto their backs and panted. “I wish,” one said in a soft voice, “that I was back in the Hofbrau at Munich with a tall stein of beer, with that fat Fräulein that kissed me in the Potsdam station last September sitting at my side and the orchestra playing﻿—”
 
@@ -5219,13 +5213,13 @@ Otto scrambled into a sitting posture. “What is that?”
 “Nothing. Even these damned English aren’t low enough to fight us in this weather.”
 
 ===Chinese===
-奥托·迈尔（Otto Meyer）把钢盔往亚麻色头发的脑后一推，在燥热的空气里直喘。一名军士打他身后经过，咕哝着一句告诫，把钢盔扣回他眼睛上。奥托耸耸肩。六个人瘫坐在近旁。他们身边和头顶上，是四门矮墩墩的炮的炮口，和一堆弹药垒出的参差轮廓。有两个人翻过身仰面躺着，直喘气。「我真想，」一个人柔声说，「回到慕尼黑的霍夫布劳啤酒馆（Hofbrau），捧一大杯啤酒，身边坐着去年九月在波茨坦车站亲过我的那个胖乎乎的小姐，乐队奏着乐——」
+奥托·迈尔（Otto Meyer）把钢盔往亚麻色头发的脑后一推，在燥热的空气里直喘。一名军士打他身后经过，咕哝着一句告诫，把钢盔扣回他眼睛上。奥托耸耸肩。六个人瘫坐在近旁。他们身边和头顶上，是四门矮墩墩的炮的炮口，和一堆弹药垒出的参差轮廓。有两个人翻过身仰面躺着，直喘气。“我真想，”一个人柔声说，“回到慕尼黑的霍夫布劳啤酒馆（Hofbrau），捧一大杯啤酒，身边坐着去年九月在波茨坦车站亲过我的那个胖乎乎的小姐，乐队奏着乐——”
 
 奥托朝说话的人扔过去一块湿土坷垃。阴影里响起几声闷笑，那些影子正把腐臭的空气吸进又呼出。在他们趴伏的土坑外面，传来一下轻轻的闷响。
 
-奥托慌忙撑坐起来。「那是什么？」
+奥托慌忙撑坐起来。“那是什么？”
 
-「没什么。就连这帮该死的英国人，也不至于下作到在这种天气跟我们开打。」
+“没什么。就连这帮该死的英国人，也不至于下作到在这种天气跟我们开打。”
 
 ===Original===
 “You can never tell. At night, in the first battle of﻿—listen!”
@@ -5235,11 +5229,11 @@ The thud was repeated, much closer. It was an ominous sound, like the drop of a 
 “You see?”
 
 ===Chinese===
-「这可说不准。夜里，在头一仗的时候——听！」
+“这可说不准。夜里，在头一仗的时候——听！”
 
 闷响又来了，近得多。那是一种凶兆般的声音，像一大袋土从极高的地方坠地。奥托抓起一支枪。他是个动辄出汗的人，而此刻，就在那一分钟里，汗水在他脸上淌成了细流。他把枪口指向空中，扣下了扳机。枪托后坐，震得他胳膊发麻。在随之而来的炫光里，六个人眯着眼透过铁丝网的蛛网张望。他们什么也没看见。
 
-「瞧见了吧？」
+“瞧见了吧？”
 
 ===Original===
 Their eyes smarted with the light and dark, so swiftly exchanged. Came a thud in their midst. A great thud that spattered the dirt in all directions. “Something has fallen.” “A shell!” “It’s a dud!”
@@ -5249,20 +5243,16 @@ The men rose and tried to run. Otto had regained his vision and saw the object t
 His feeble voice was blown to the four winds at that instant. A terrible explosion burst from him, shattering the escaping men, blasting the howitzers into fragments, enlarging the pit to enormous dimensions. Both fronts clattered with machine-gun fire. Flares lit the terrain. Hugo, running as if with seven-league boots, was thrown on his face by the concussion.
 
 ===Chinese===
-光与暗瞬息交割，他们的眼睛刺痛。一声闷响落在他们中间。一声巨大的闷响，泥土朝四面八方飞溅。「有东西掉下来了。」「是炮弹！」「是颗哑弹！」
+光与暗瞬息交割，他们的眼睛刺痛。一声闷响落在他们中间。一声巨大的闷响，泥土朝四面八方飞溅。“有东西掉下来了。”“是炮弹！”“是颗哑弹！”
 
-众人爬起来想跑。奥托已经恢复了视力，看清了落下来的物件。一捆黄色药条，缚在一大块铁上——用铁丝缠着。他非但没有跑，反而一把抓住了它。他的力气不够把它提起来。随后，在一个短促的永恒里，他看见一粒咝咝作响的火星向药条窜去。他伸手去抓。「快来人！炮一定得保住。是炸弹！」他知道自己的双臂正环抱着死亡。「我举不起来——」
+众人爬起来想跑。奥托已经恢复了视力，看清了落下来的物件。一捆黄色药条，缚在一大块铁上——用铁丝缠着。他非但没有跑，反而一把抓住了它。他的力气不够把它提起来。随后，在一个短促的永恒里，他看见一粒咝咝作响的火星向药条窜去。他伸手去抓。“快来人！炮一定得保住。是炸弹！”他知道自己的双臂正环抱着死亡。“我举不起来——”
 
 就在这一瞬，他微弱的喊声被炸散到四面八方。一场骇人的爆炸从他身上迸发，把四散奔逃的人击得粉碎，把榴弹炮炸成齑粉，把土坑扩成一片巨穴。两条战线的机枪都嗒嗒地响成一片。照明弹照亮了地面。雨果正跑得如同脚踩七里靴，也被爆炸的气浪掀翻，摔了个嘴啃泥。
-
----
 ===Original===
 Winter. Mud. A light fall of snow that was split into festers by the guns before it could anneal the ancient sores. Hugo shivered and stared into no man’s land, whence a groan had issued for twenty hours, audible occasionally over the tumult of the artillery. He saw German eyes turned mutely on the same heap of rags that moved pitifully over the snow, leaving a red wake, dragging a bloody thing behind. It rose and fell, moving parallel to the two trenches. Many machine-gun bullets had either missed it or increased its crimson torment. Hugo went out and killed the heap of rags, with a revolver that cracked until the groans stopped in a low moan. Breaths on both sides were bated. The rags had been gray-green. A shout of low, rumbling praise came from the silent enemy trenches. Hugo looked over there for a moment and smiled. He looked down at the thing and vomited. The guns began again.
 
 ===Chinese===
 冬天。泥泞。一层薄雪落下，还没来得及把那些陈年的疮口焐合，就被炮火豁成一道道新的溃烂。雨果打着寒噤，凝望无人地带——二十个钟头以来，那里一直传出呻吟，偶尔能穿透炮火的喧嚣，让人听见。他看见德国人的眼睛也默然望着同一堆破布：它在雪地上可怜巴巴地挪动，拖出一线红痕，身后拽着一件血糊淋剌的东西。它一起一伏，与两条战壕平行地移动。许多机枪子弹要么落了空，要么加重了它猩红的苦刑。雨果走出去，用一把左轮打死了那堆破布，枪声一响再响，直到那呻吟止息成一声低泣。两边的呼吸都屏住了。那堆破布原是灰绿色的。沉寂的敌壕里响起一阵低沉隆隆的喝彩。雨果朝那边望了片刻，笑了。他低头看看那东西，呕吐起来。炮声又开始了。
-
----
 ===Original===
 Another winter. Time had become stagnant. All about it was a pool of mud and suppuration, and shot through it was the sound of guns and the scent of women, the taste of wine and the touch of cold flesh. Somewhere, he could not remember distinctly where, Hugo had a clean uniform, a portfolio of papers, a jewel-case of medals. He was a great man﻿—a man feared. The Colorado in the Foreign Legion. Men would talk about what they had seen him accomplish all through the next fifty years﻿—at watering places in the Sahara, at the crackling fires of country-house parties in Shropshire, on the shores of the South Seas, on the moon, maybe. Old men, at the last, would clear the phlegm from their skinny throats and begin: “When I was a-fightin’ with the Legion in my youngest days, there was a fellow in our company that came from some place in wild America that I disrecollect.” And younger, more sanguine men would listen and shake their heads and wish that there was a war for them to fight.
 
@@ -5271,7 +5261,7 @@ Hugo was not satisfied with that. Still, he could see no decent exit and contriv
 That night he slept with Shayne, a lieutenant now, twice wounded, thrice decorated, and, like Hugo, thinner than he had been, older, with eyes grown bleak, and seldom vehement. He resembled his lean Yankee ancestors after their exhausting campaigns of the wilderness, alive and sentient only through a sheer stubbornness that brooked neither element nor disaster. Only at rare moments did the slight strain of his French blood lift him from that grim posture. Such a moment was afforded by the arrival of Hugo.
 
 ===Chinese===
-又一个冬天。时间凝滞了。它四周是一泓泥浆与溃脓的池沼，其中穿行着炮声与女人的气息、酒的滋味与冷肉的触感。在某个地方——他已记不真切是哪里——雨果存着一身干净的军装、一夹文件、一匣勋章。他成了个大人物——一个令人惧怕的人物。外籍军团里的科罗拉多。往后五十年里，人们会一直谈论他们亲眼见他做下的种种——在撒哈拉的疗养绿洲，在什罗普郡乡间宅邸噼啪作响的炉火边，在南太平洋诸岛的海岸上，说不定还在月球上。到头来，老头子们会清一清精瘦喉管里的黏痰，开口说道：「我年纪最轻那阵子跟着军团打仗，我们连里有个家伙，打美利坚哪个荒僻地方来的，我想不起来了。」而更年轻、血气更旺的人会听着，摇着头，巴不得自己也有一场仗好打。
+又一个冬天。时间凝滞了。它四周是一泓泥浆与溃脓的池沼，其中穿行着炮声与女人的气息、酒的滋味与冷肉的触感。在某个地方——他已记不真切是哪里——雨果存着一身干净的军装、一夹文件、一匣勋章。他成了个大人物——一个令人惧怕的人物。外籍军团里的科罗拉多。往后五十年里，人们会一直谈论他们亲眼见他做下的种种——在撒哈拉的疗养绿洲，在什罗普郡乡间宅邸噼啪作响的炉火边，在南太平洋诸岛的海岸上，说不定还在月球上。到头来，老头子们会清一清精瘦喉管里的黏痰，开口说道：“我年纪最轻那阵子跟着军团打仗，我们连里有个家伙，打美利坚哪个荒僻地方来的，我想不起来了。”而更年轻、血气更旺的人会听着，摇着头，巴不得自己也有一场仗好打。
 
 雨果并不以此为满足。然而他仍旧看不到一条体面的退路，也给自己想不出更好的用场。他发疯似的抱住随身带去的那几个理想，抱住他当初给自己那股从军的狂热所镀上的堂皇宗旨。马赛，和马赛在他胸中激起的情怀，似乎已非常遥远。他朝前线走去，一路想着这些，脑袋顶着狂风，钢盔压低，护住眼睛不受冷雨的蜇刺。
 
@@ -5285,11 +5275,11 @@ Hugo held out his hand. “Been busy. Glad to see you.”
 “Yes. I know how busy you’ve been. Up and down the lines we hear about you. Le Colorado. Damn funny war. You’d think you weren’t human, or anywhere near human, to hear these birds. Wish you’d tell me how you get away with it. Hasn’t one nicked you yet?”
 
 ===Chinese===
-「老天爷，雨果！我们可有年头没见着你了。」别的士兵微笑起来，把烟锈斑斑的香烟拿进掩蔽部，大家坐下抽烟。
+“老天爷，雨果！我们可有年头没见着你了。”别的士兵微笑起来，把烟锈斑斑的香烟拿进掩蔽部，大家坐下抽烟。
 
-雨果伸出手。「一直忙着。很高兴见到你。」
+雨果伸出手。“一直忙着。很高兴见到你。”
 
-「是啊，我知道你有多忙。这条战线上上下下，我们都听着你的消息。科罗拉多。这场仗真他妈邪门。听这帮家伙讲起来，你会当他不是人，或者压根儿跟人不沾边。真希望你能告诉我你是怎么应付过来的。就没有一颗子弹蹭破过你？」
+“是啊，我知道你有多忙。这条战线上上下下，我们都听着你的消息。科罗拉多。这场仗真他妈邪门。听这帮家伙讲起来，倒好像你压根儿不是人，或者跟人挨不上边似的。真希望你能告诉我你是怎么应付过来的。就没有一颗子弹蹭破过你？”
 
 ===Original===
 “Not yet.”
@@ -5301,13 +5291,13 @@ Hugo held out his hand. “Been busy. Glad to see you.”
 “Huh! That you can tell to Sweeny.” The Frenchmen were still sitting politely, listening to a dialogue they could not understand. Hugo and Shayne eyed each other in silence. A long, penetrating silence. At length the latter said soberly: “Still as enthusiastic as you were that night in Marseilles?”
 
 ===Chinese===
-「还没有。」
+“还没有。”
 
-「他妈的。我这里就挨了一下」——他拍拍肩膀——「还有这里」——拍拍大腿。
+“他妈的。我这里就挨了一下”——他拍拍肩膀——“还有这里”——拍拍大腿。
 
-「真够呛。我寻思我干的这类活儿，天生就犯不上像你那样玩命。」雨果说。
+“真够呛。我寻思我干的这类活儿，天生就犯不上像你那样玩命。”雨果说。
 
-「哼！这种话你去讲给斯威尼听吧。」法国兵们仍旧客客气气地坐着，听一段他们听不懂的对话。雨果和谢恩默默对视。长久的、洞穿人心的沉默。末了，后者正色道：「还像马赛那晚一样满腔热忱吗？」
+“哼！这种话你去讲给斯威尼听吧。”法国兵们仍旧客客气气地坐着，听一段他们听不懂的对话。雨果和谢恩默默对视。长久的、洞穿人心的沉默。末了，后者正色道：“还像马赛那晚一样满腔热忱吗？”
 
 ===Original===
 “Are you?”
@@ -5319,13 +5309,13 @@ Hugo held out his hand. “Been busy. Glad to see you.”
 “Oh, well﻿—”
 
 ===Chinese===
-「你呢？」
+“你呢？”
 
-「那时候，我对战争会是什么样子还没多少概念。」
+“那时候，我对战争会是什么样子还没多少概念。”
 
-「我也一样，」雨果答道，「而且我已经不大热忱了。」
+“我也一样，”雨果答道，“而且我已经不大热忱了。”
 
-「哦，这个嘛——」
+“哦，这个嘛——”
 
 ===Original===
 “Exactly.”
@@ -5337,13 +5327,13 @@ Hugo held out his hand. “Been busy. Glad to see you.”
 “Well﻿—”
 
 ===Chinese===
-「正是。」
+“正是。”
 
-「家里有信吗？」
+“家里有信吗？”
 
-「当然。」
+“当然。”
 
-「嗯——」
+“嗯——”
 
 ===Original===
 They relapsed into silence again. By and by they ate a meal of cold food, supplemented by rank, steaming coffee. Then they slept. Before dawn Hugo woke feeling like a man in the mouth of a volcano that had commenced to erupt. The universe was shaking. The walls of the dugout were molting chunks of earth. The scream and burst of shells were constant. He heard Shayne’s voice above the din, issuing orders in French. Their batteries were to be phoned. A protective counter-fire. A barrage in readiness in case of attack, which seemed imminent. Larger shells drowned the voice. Hugo rose and stood beside Shayne.
@@ -5357,11 +5347,11 @@ A shapeless face spoke in the gloom. The voice panted. “We must get out of her
 ===Chinese===
 两人重又归于沉默。过了一阵，他们吃了一顿冷饭，佐以劣质而滚烫的咖啡。然后睡了。拂晓前雨果醒来，觉得自己像个置身于火山口中的人，而火山已经开始喷发。宇宙在震荡。掩蔽部的四壁簌簌剥落大块的泥土。炮弹的呼啸与爆裂连绵不绝。他听见谢恩的声音压过喧嚣，在用法语下命令。要给他们的炮兵通电话。实施掩护性的反击炮火。备妥一道拦阻射击，以防看来迫在眉睫的进攻。更大的炮弹把人声淹没。雨果起身，站到谢恩身边。
 
-「他们要上来了？」
+“他们要上来了？”
 
-「要上来了。」
+“要上来了。”
 
-昏暗中一张辨不出形状的脸开了口。那嗓音喘着。「我们得出去，中尉先生。掩蔽部要被砸塌了。」众人有条不紊地朝洞口攀去。战壕里，地狱正在横冲直撞。炮弹四处落下。谢恩摇了摇头。天色不亮也不黑。那不停的炫目炮火照不亮万物，只照出时间的碎片与光怪陆离的透视。万物在喷吐、在轰鸣、在砸碎大地、在呼啸、在嘶吼。看不出生命如何能在这口大锅里存续，然而整条战线上的人都在镇定地站着。其中几个，这里几个，那里几个，被抹去了。
+昏暗中一张辨不出形状的脸开了口。那嗓音喘着。“我们得出去，中尉先生。掩蔽部要被砸塌了。”众人有条不紊地朝洞口攀去。战壕里，地狱正在横冲直撞。炮弹四处落下。谢恩摇了摇头。天色不亮也不黑。那不停的炫目炮火照不亮万物，只照出时间的碎片与光怪陆离的透视。万物在喷吐、在轰鸣、在砸碎大地、在呼啸、在嘶吼。看不出生命如何能在这口大锅里存续，然而整条战线上的人都在镇定地站着。其中几个，这里几个，那里几个，被抹去了。
 
 ===Original===
 The red sky in the southeast became redder with the rising sun. Hugo remained close to the wall. It was no novelty for him to be under shell fire. But at such times he felt the need of a caution with which he could ordinarily dispense. If one of the steel cylinders found him, even his mighty frame might not contain itself. Even he might be rent asunder. Shayne saw him and smiled. Twenty yards away a geyser of fire sprayed the heavens. Ten feet away a fragment of shell lashed down a pile of sandbags. Shayne’s smile widened. Hugo returned it.
@@ -5375,7 +5365,7 @@ He leaped to the parapet, shaking his fists. “God damn you dirty sons of bitch
 
 随即，赤红的狂怒裹住了两个人。雨果被凶狠地挤压在墙上，又在同一秒钟里被放开。他向前扑倒，耳朵里嗡嗡尖鸣，脑袋发晕。他躺在那里，浑身作痛。深红的血污从他鼻子和耳朵里漫过脸庞。他忍着痛站起来。一个士兵正从远处用惊惶的眼睛望着他。雨果迈了一步。他发现自己还能走动。喧嚣加剧了。喧嚣带来一种疯狂。他记起谢恩。他在冒烟发臭的泥泞里翻寻。他找到了谢恩的双肩和半个头颅。他把它们捧在手里，不顾那块生肉被剁斩的断口。白色的电流在他脑袋里噼啪乱炸。
 
-他跳上胸墙，挥舞双拳。「你们这帮龌龊的狗娘养的，遭天杀的。我要你们血债血偿。你们干掉了他，干掉了他，你们这群畜生！我要把你们的臭皮囊塞进魔鬼的喉咙，再捅穿他的五脏。哦，上帝啊！」他感觉不到同伴们发疯般的拉拽。他跑进那片翻腾着、载满杀机的混沌，挥着双臂，喊出一串串癫狂的咒骂。他被打倒了十几次。弹片砸过的地方，血慢慢渗出来。他冲过无人地带，停在德军的胸墙上。他像一尊钢铁铸成的生灵。子弹朝他泼洒。他的双臂垂下又扬起。带刺铁丝在他身后拖成一串。
+他跳上胸墙，挥舞双拳。“你们这帮龌龊的狗娘养的，遭天杀的。我要你们血债血偿。你们干掉了他，干掉了他，你们这群畜生！我要把你们的臭皮囊塞进魔鬼的喉咙，再捅穿他的五脏。哦，上帝啊！”他感觉不到同伴们发疯般的拉拽。他跑进那片翻腾着、载满杀机的混沌，挥着双臂，喊出一串串癫狂的咒骂。他被打倒了十几次。弹片砸过的地方，血慢慢渗出来。他冲过无人地带，停在德军的胸墙上。他像一尊钢铁铸成的生灵。子弹朝他泼洒。他的双臂垂下又扬起。带刺铁丝在他身后拖成一串。
 
 ===Original===
 Down before him, shoulder to shoulder, the attacking regiments waited for the last crescendo of the bombardment. They saw him come out of the fury and smiled grimly. They knew such madness. They shot. He came on. At last they could hear his voice dimly through the tumult. Someone shouted that he was mad﻿—to beware when he fell. Hugo jumped among them. Bayonets rose. Hugo wrenched three knives from their wielders in one wild clutch. His hands went out, snatching and squeezing. That was all. No weapons, no defence. Just﻿—hands. Whatever they caught they crushed flat, and heads fell into those dreadful fingers, sides, legs, arms, bellies. Bayonets slid from his tawny skin, taking his clothes. By and by, except for his shoes, he was naked. His fingers had made a hundred bunches of clotted pulp and then a thousand as he walked swiftly forward in that trench. Ahead of him was a file of green; behind, a clogged row of writhing men. Scarcely did the occupants of each new traverse see him before they were smitten. The wounds he inflicted were monstrous. On he walked, his voice now stilled, his breath sucking and whistling through his teeth, his hands flailing and pinching and spurting red with every contact. No more formidable engine of desolation had been seen by man, no more titanic fury, no swifter and surer death. For thirty minutes he raged through that line. The men thinned. He had crossed the attacking front.
@@ -5385,7 +5375,7 @@ Then the barrage lifted. But no whistles blew. No soldiers rose. A few raised th
 ===Chinese===
 在他下方，肩并着肩，担任进攻的几个团正等候炮击最后的高潮。他们看见他从那片狂暴中走出，狞笑了。他们认得这种疯狂。他们开枪。他继续进逼。终于，他们能透过喧嚣隐约听见他的声音。有人喊道说他疯了——等他倒下时务须当心。雨果跳进他们中间。刺刀竖起。雨果一把狂抓，从持刀人手里拧下三把刺刀。他的双手伸出去，抓攫，紧捏。仅此而已。没有武器，没有防御。只有——一双手。它们抓住什么就把什么碾扁，脑袋落进那可怕的指间，还有肋腹、大腿、手臂、肚腹。刺刀从他褐黄的皮肤上滑脱，捎带下他的衣裳。渐渐地，除了鞋子，他周身赤裸。他在那条战壕里疾步向前，手指捏出了一百团、继而一千团凝血的烂肉。他身前是一列绿色的人影；身后，是一行壅塞着、翻滚扭动的人。每一段新壕里的守兵几乎还没看见他，就已被击中。他施加的创伤骇人听闻。他继续前行，声音已喑，呼吸从齿缝里抽气作哨，双手挥舞、掐捏，每一下接触都迸出红色。人类还从未见过比这更骇人的蹂躏机器，没有比这更磅礴的泰坦之怒，没有比这更快更确凿的死亡。他在那条战线上肆虐了三十分钟。人渐渐稀薄了。他已经越过了进攻方的整个正面。
 
-随后拦阻炮火延伸了。可是没有哨音吹响。没有士兵跃起。有几个探了探头，又趴了回去。雨果停下，转身回到那座屠宰场里。他跳上胸墙。法军望见他，一个映在天幕上的剪影。德军的第二波，正缓缓翻过一座远丘，也望见了他，迟疑了。没有参差推进的散兵线。没有步枪齐射的嘈杂。只有那个古怪而野蛮的身影。一个浸透猩红的人，赤裸着，滴着血，喘着气。在那段间歇里，他缓缓转过身。他的肺向法军轰鸣。「上啊，你们这帮黑心杂种。我把他们全杀了。上啊。咱们把他们送下地狱。」
+随后拦阻炮火延伸了。可是没有哨音吹响。没有士兵跃起。有几个探了探头，又趴了回去。雨果停下，转身回到那座屠宰场里。他跳上胸墙。法军望见他，一个映在天幕上的剪影。德军的第二波，正缓缓翻过一座远丘，也望见了他，迟疑了。没有参差推进的散兵线。没有步枪齐射的嘈杂。只有那个古怪而野蛮的身影。一个浸透猩红的人，赤裸着，滴着血，喘着气。在那段间歇里，他缓缓转过身。他的肺向法军轰鸣。“上啊，你们这帮黑心杂种。我把他们全杀了。上啊。咱们把他们送下地狱。”
 
 ===Original===
 The officers looked and understood that something phenomenal had happened. No Germans were coming. A man stood above their trench. “Come, quick!” Hugo shouted. He saw that they did not understand. He stood an instant, fell into the trench; and presently a shower of German corpses flung through the air in wide arcs and landed on the very edge of the French position. Then they came, and Hugo, seeing them, went on alone to meet the second line. He might have forged on through that bloody swathe to the heart of the Empire if his vitality had been endless. But, some time in the battle, he fell unconscious on the field, and his forward-leaning comrades, pushing back the startled enemy, found him lying there.
@@ -5395,13 +5385,11 @@ They made a little knot around him, silent, quivering. “It is the Colorado,”
 They shook their heads and felt a strange fear of the unconscious man. “He is breathing.” They called for stretcher-bearers. They faced the enemy again, bent over on the stocks of their rifles, surged forward.
 
 ===Chinese===
-军官们望过去，明白出了异乎寻常的事。没有德国人过来了。一个人站在他们的战壕上方。「快，快来！」雨果喊道。他见他们不明白。他站了一瞬，落进战壕；不多时，一阵德军尸骸的骤雨划出大大的弧线飞过天空，恰恰落在法军阵地的边沿上。于是他们上来了，而雨果一见他们上来，便独自迎向第二道防线。倘若他的生命力无穷无尽，他本可以沿着那条血染的刈痕，直捣帝国的心脏。可是，战斗中的某一刻，他昏倒在了战场上；他那前倾着推进的战友们击退惊惶的敌人，发现他躺在那里。
+军官们望过去，明白出了异乎寻常的事。没有德国人过来了。一个人站在他们的战壕上方。“快，快来！”雨果喊道。他见他们不明白。他站了一瞬，落进战壕；不多时，一阵德军尸骸的骤雨划出大大的弧线飞过天空，恰恰落在法军阵地的边沿上。于是他们上来了，而雨果一见他们上来，便独自迎向第二道防线。倘若他的生命力无穷无尽，他本可以沿着那条血染的刈痕，直捣帝国的心脏。可是，战斗中的某一刻，他昏倒在了战场上；他那前倾着推进的战友们击退惊惶的敌人，发现他躺在那里。
 
-他们围着他结成一小簇，沉默着，颤动着。「是那个科罗拉多，」有人说，「他的朋友谢恩——方才阵亡的那位中尉正是他。」
+他们围着他结成一小簇，沉默着，颤动着。“是那个科罗拉多，”有人说，“他的朋友谢恩——方才阵亡的那位中尉正是他。”
 
-他们摇着头，对这昏迷不醒的人怀着一种莫名的恐惧。「他还有气。」他们喊来担架兵。他们再度面向敌人，弓身抵住枪托，涌向前去。
-
----
+他们摇着头，对这昏迷不醒的人怀着一种莫名的恐惧。“他还有气。”他们喊来担架兵。他们再度面向敌人，弓身抵住枪托，涌向前去。
 ===Original===
 Hugo was washed and dressed in pyjamas. His wounds had healed without the necessity of a single stitch. He was grateful for that. Otherwise the surgeons might have had a surprise which would have been difficult to allay. He sat in a wheel chair, staring across a lawn. An angular woman in an angular hat and tailored clothes was trying to engage him in conversation.
 
@@ -5414,11 +5402,11 @@ Her tongue and saliva made a noise. “Don’t tell me. I know it was. I know ho
 ===Chinese===
 雨果被洗净了身子，穿上睡衣睡裤。他的伤口都已愈合，一针也不必缝。他为此暗自庆幸。否则，外科医生们恐怕要吃一惊，而且那惊惶不易平息。他坐在轮椅里，凝望一片草坪。一个棱角分明的女人，戴一顶棱角分明的帽子，穿一身裁剪笔挺的衣裳，正试图同他攀谈。
 
-「很疼吧，小伙子？」
+“很疼吧，小伙子？”
 
-雨果又看见了那条战壕——那其中的烂肉、鲜血和仇恨。「不太疼。」
+雨果又看见了那条战壕——那其中的烂肉、鲜血和仇恨。“不太疼。”
 
-她的舌头和唾沫出了声响。「别跟我抵赖了。我知道一定疼。我知道你们个个怎样流血、怎样受苦。」
+她的舌头和唾沫出了声响。“别跟我抵赖了。我知道一定疼。我知道你们个个怎样流血、怎样受苦。”
 
 ===Original===
 “Madam, it happens that my wounds were quite superficial.”
@@ -5430,13 +5418,13 @@ Her tongue and saliva made a noise. “Don’t tell me. I know it was. I know ho
 She paused. He saw a gleam in her eye. “I suppose you don’t like to talk﻿—about things. Poor boy! But I imagine your life has been so full of horror that it would be good for you to unburden yourself. Now tell me, just what does it feel like to bayonet a man?”
 
 ===Chinese===
-「夫人，不巧我的伤都十分表浅。」
+“夫人，不巧我的伤都十分表浅。”
 
-「胡说，孩子。要是那样，他们才不会把你送进后方医院呢。你骗不了我。」
+“胡说，孩子。要是那样，他们才不会把你送进后方医院呢。你骗不了我。”
 
-「我只是力竭罢了。」
+“我只是力竭罢了。”
 
-她顿了顿。他看见她眼里闪过一道光。「我猜你不爱谈——谈那些事。可怜的孩子！不过我想，你的生活一定充满了恐怖，把心事倾吐出来对你有好处。现在告诉我，用刺刀捅一个人，究竟是什么滋味？」
+她顿了顿。他看见她眼里闪过一道光。“我猜你不爱谈——谈那些事。可怜的孩子！不过我想，你的生活一定充满了恐怖，把心事倾吐出来对你有好处。现在告诉我，用刺刀捅一个人，究竟是什么滋味？”
 
 ===Original===
 Hugo trembled. He controlled his voice. “Madam,” he replied, “it feels exactly like sticking your finger into a warm, steaming pile of cow-dung.”
@@ -5444,9 +5432,9 @@ Hugo trembled. He controlled his voice. “Madam,” he replied, “it feels exa
 “Oh!” she gasped. And he heard her repeat it again in the corridor.
 
 ===Chinese===
-雨果战栗了一下。他克制住了嗓音。「夫人，」他答道，「那滋味，恰恰就像把你的手指插进一堆热气腾腾的牛粪里。」
+雨果战栗了一下。他克制住了嗓音。“夫人，”他答道，“那滋味，恰恰就像把你的手指插进一堆热气腾腾的牛粪里。”
 
-「哦！」她倒抽一口气。随后他听见她在走廊里又把这句话转述了一遍。
+“哦！”她倒抽一口气。随后他听见她在走廊里又把这句话转述了一遍。
 
 ## XIV / 第十四章
 
@@ -5462,15 +5450,15 @@ Hugo trembled. He controlled his voice. “Madam,” he replied, “it feels exa
 “I realize the slight comfort of these things, and yet I feel bound to tell you of them, because Tom was my friend, and his death is grievous to me as well as to you.
 
 ===Chinese===
-「**拉尔夫·乔丹·谢恩先生暨夫人：**」雨果写道。随即他停下来，凝神思索，又重新落笔。「我在马赛结识令郎，此后与他相处良久，直到他阵亡。」他踌躇了一下。「事实上，他就死在我的怀里，致他于死的是那发同样把我送进这家医院的炮弹。他安葬在卡尔西公墓的南侧。正是为此，我才冒昧修书致意二位。
+“**拉尔夫·乔丹·谢恩先生暨夫人：**”雨果写道。随即他停下来，凝神思索，又重新落笔。“我在马赛结识令郎，此后与他相处良久，直到他阵亡。”他踌躇了一下。“事实上，他就死在我的怀里，致他于死的是那发同样把我送进这家医院的炮弹。他安葬在卡尔西公墓的南侧。正是为此，我才冒昧修书致意二位。
 
-「有些事他没有写信告诉过你们，我想二位会愿意知道。令郎投军从戎，是因为他感到这场战争关乎某些值得捍卫的理想。他为这些理想献出了生命，这想必足以令二位引以为豪。受训时，他始终克制、和善、不与人争、通达事理；作战时，他勇猛锐进、才干出众，比我平生所知的任何人都要英勇。
+“有些事他没有写信告诉过你们，我想二位会愿意知道。令郎投军从戎，是因为他感到这场战争关乎某些值得捍卫的理想。他为这些理想献出了生命，这想必足以令二位引以为豪。受训时，他始终克制、和善、不与人争、通达事理；作战时，他勇猛锐进、才干出众，比我平生所知的任何人都要英勇。
 
-「一年前的十月，他因冒死救回克鲁昂上尉而受勋——上尉在一次被击退的进攻中身负重伤。汤姆顶着密集的炮火，只身闯入无人地带，把那位军官从弹坑里背了出来，而当时他自己也已身负三处创伤。他因指挥进攻与巡逻，屡屡在战报中受到表彰。他还第二次荣获奖章，是因为俘获了一名德军野战军官及其三名幕僚——这一壮举，几乎是令郎只身完成的。
+“一年前的十月，他因冒死救回克鲁昂上尉而受勋——上尉在一次被击退的进攻中身负重伤。汤姆顶着密集的炮火，只身闯入无人地带，把那位军官从弹坑里背了出来，而当时他自己也已身负三处创伤。他因指挥进攻与巡逻，屡屡在战报中受到表彰。他还第二次荣获奖章，是因为俘获了一名德军野战军官及其三名幕僚——这一壮举，几乎是令郎只身完成的。
 
-「他阵亡之后，他所在的连队为替他复仇而发起进攻，一举荡平了正面宽近一公里的整段敌军阵地，为协约国战线赢得了一处持久的优势。这便是官兵上下爱戴他的无声明证。据我所知，没有谁比他更配得上『美国人』之名，也没有哪个美国人比他更配得上『绅士』与『英雄』这两个字眼。
+“他阵亡之后，他所在的连队为替他复仇而发起进攻，一举荡平了正面宽近一公里的整段敌军阵地，为协约国战线赢得了一处持久的优势。这便是官兵上下爱戴他的无声明证。据我所知，没有谁比他更配得上‘美国人’之名，也没有哪个美国人比他更配得上‘绅士’与‘英雄’这两个字眼。
 
-「我明白，这些话慰藉有限，但我仍觉得非向二位奉告不可，因为汤姆是我的朋友，他的死，令我哀恸，也令你们哀恸。
+“我明白，这些话慰藉有限，但我仍觉得非向二位奉告不可，因为汤姆是我的朋友，他的死，令我哀恸，也令你们哀恸。
 
 ===Original===
 “Yours sincerely,
@@ -5480,9 +5468,9 @@ Hugo trembled. He controlled his voice. “Madam,” he replied, “it feels exa
 Hugo posted the letter. When the answer came, he was once again in action, the guns chugging and rumbling, the earth shaking. The reply read:
 
 ===Chinese===
-「谨启，
+“谨启，
 
-「（中尉）雨果·丹纳」
+“（中尉）雨果·丹纳”
 
 雨果把信寄了出去。回信寄到时，他已再度置身战火之中，炮声突突轰鸣，大地颤抖。回信写道：
 
@@ -5498,15 +5486,15 @@ Hugo posted the letter. When the answer came, he was once again in action, the g
 “R. J. Shayne”
 
 ===Chinese===
-「亲爱的丹纳中尉：
+“亲爱的丹纳中尉：
 
-「承蒙来函告知小儿之事，谢谢。我们只知道他投了某支外国军队，并不知道他已经死了。你信中所陈各节，我正在派人核实，因为倘若属实，我将成为世上最幸福的人之一，而他的母亲则会又喜又悲。你说你在小汤姆身上看到的那一面，于我们实在陌生得很。在家时，他向来是个败家子，十足的势利眼，且无从管教。人都死了还说这些，未免刻薄，可他在家中与我们共同度过的岁月里，我实在想不起一桩高尚的举动、一件无私的事。
+“承蒙来函告知小儿之事，谢谢。我们只知道他投了某支外国军队，并不知道他已经死了。你信中所陈各节，我正在派人核实，因为倘若属实，我将成为世上最幸福的人之一，而他的母亲则会又喜又悲。你说你在小汤姆身上看到的那一面，于我们实在陌生得很。在家时，他向来是个败家子，十足的势利眼，且无从管教。人都死了还说这些，未免刻薄，可他在家中与我们共同度过的岁月里，我实在想不起一桩高尚的举动、一件无私的事。
 
-「儿子死了，这件事本身并不使我悲伤。汤姆早已被我们——他的父母——剥夺了继承权。可我这位死去的儿子是个英雄，这使我感到，他终于融入了谢恩家的血统与门楣，赎清了前愆。所以我敬重他。倘若档案证明你所言句句属实，我不但要在这个国家敬重他，还要亲赴法兰西，向他致敬，且是满怀赤诚，并且心知：他没有虚度此生，我也没有。
+“儿子死了，这件事本身并不使我悲伤。汤姆早已被我们——他的父母——剥夺了继承权。可我这位死去的儿子是个英雄，这使我感到，他终于融入了谢恩家的血统与门楣，赎清了前愆。所以我敬重他。倘若档案证明你所言句句属实，我不但要在这个国家敬重他，还要亲赴法兰西，向他致敬，且是满怀赤诚，并且心知：他没有虚度此生，我也没有。
 
-「谨致谢忱，
+“谨致谢忱，
 
-「R·J·谢恩」
+“R·J·谢恩”
 
 ===Original===
 Hugo reread the letter and stood awhile with wistful eyes. He remembered Shayne’s Aunt Emma, Shayne’s bitter calumniation of his family. Well, they had not understood him and he had not wanted them to understand him. Perhaps Shayne had been more content than he admitted in the mud of the trenches. The war had been a real thing to him. Hugo thought of its insufficiencies for himself. The world was not enough for Shayne, but the war had been. Both were insufficient for Hugo Danner. He listened to the thunder in the sky tiredly.
@@ -5520,9 +5508,9 @@ Hugo found himself unexpectedly moved. The man was so eager, so strangely happy.
 ===Chinese===
 雨果把信重读了一遍，怅然伫立良久。他想起谢恩的艾玛姑妈，想起谢恩对自己家人那番怨毒的诋毁。唉，他们不曾理解他，他也从没想让他们理解。也许，在战壕的泥泞里，谢恩比自己肯承认的要知足。这场战争于他是件实实在在的事。雨果想到战争于自己的不足。这个世界满足不了谢恩，战争却满足了他；而对雨果·丹纳，两者都嫌太小。他疲惫地听着天上的雷鸣。
 
-两个月后，雨果奉命从休整营房前往少校的住所。一位中年男子和一位妇人正在那里等他，身旁陪着个油头粉面的法国人。男子仪态庄重、客气周到地上前一步。「我是汤姆·谢恩的父亲。这位是谢恩太太。」
+两个月后，雨果奉命从休整营房前往少校的住所。一位中年男子和一位妇人正在那里等他，身旁陪着个油头粉面的法国人。男子仪态庄重、客气周到地上前一步。“我是汤姆·谢恩的父亲。这位是谢恩太太。”
 
-雨果对他们兴味索然。他们来得太迟了。他的朋友，是他们的儿子。他几乎后悔写了那封信。他与他们握了手。谢恩太太走向一辆汽车，她丈夫请雨果去了一家咖啡馆。几杯酒下肚，他忽然放下了架子，更有人情味了，还近乎可怜。「跟我讲讲他吧，丹纳。你要知道，我从前是疼那孩子的。」
+雨果对他们兴味索然。他们来得太迟了。他的朋友，是他们的儿子。他几乎后悔写了那封信。他与他们握了手。谢恩太太走向一辆汽车，她丈夫请雨果去了一家咖啡馆。几杯酒下肚，他忽然放下了架子，更有人情味了，还近乎可怜。“跟我讲讲他吧，丹纳。你要知道，我从前是疼那孩子的。”
 
 雨果发觉自己竟出乎意料地被打动了。这人是那样急切，那样出奇地快乐。他抚着白胡子，转过湿润的眼睛。于是雨果讲了起来。他滔滔不绝地讲战壕，讲黑暗潮湿的夜晚，讲刺破夜色的炮火。他为朋友虚构了一场场英勇的出击，把他的功绩翻了三倍，还替他说出种种风趣与妙语。那位父亲一字一音都贪婪地喝了下去，仿佛要把整个故事背进记忆，当作余生慰藉的经文。最后，他哭了起来。
 
@@ -5536,13 +5524,13 @@ Hugo found himself unexpectedly moved. The man was so eager, so strangely happy.
 Ralph Jordan Shayne blew his nose unashamedly. He thought of his patiently waiting wife. “I’ve got to go, I suppose. This has been more than kind of you, Mr. Danner﻿—Lieutenant Danner. I’m glad﻿—more glad than I can say﻿—that you were there. I understand from the major that you’re no small shakes in this army yourself.” He smiled deferentially. “I wish there was something we could do for you.”
 
 ===Chinese===
-「我认识的汤姆，就是那样的。」雨果轻声说。
+“我认识的汤姆，就是那样的。”雨果轻声说。
 
-「那也是我当年梦想、盼望并且认定他会长成的那种人——在他还是个小娃娃的时候。唉，他做到了，丹纳。」
+“那也是我当年梦想、盼望并且认定他会长成的那种人——在他还是个小娃娃的时候。唉，他做到了，丹纳。”
 
-「何止做到，他做到了千倍万倍。」
+“何止做到，他做到了千倍万倍。”
 
-拉尔夫·乔丹·谢恩毫不忌讳地擤了擤鼻子。他想起还在耐心等候的妻子。「我想，我该走了。你实在太过客气了，丹纳先生——丹纳中尉。我很庆幸——庆幸得难以言表——当时有你在他身边。听少校说，你本人在这支军队里也不是等闲角色。」他恭谨地笑了笑。「真希望我们能为你做点什么。」
+拉尔夫·乔丹·谢恩毫不忌讳地擤了擤鼻子。他想起还在耐心等候的妻子。“我想，我该走了。你实在太过客气了，丹纳先生——丹纳中尉。我很庆幸——庆幸得难以言表——当时有你在他身边。听少校说，你本人在这支军队里也不是等闲角色。”他恭谨地笑了笑。“真希望我们能为你做点什么。”
 
 ===Original===
 “Nothing. Thank you, Mr. Shayne.”
@@ -5556,15 +5544,15 @@ Ralph Jordan Shayne blew his nose unashamedly. He thought of his patiently waiti
 Hugo shook his head. “That’s very kind of you, sir. But I have some means of my own and, right now, I’m not even thinking of going back to New York.”
 
 ===Chinese===
-「没有什么。谢谢您，谢恩先生。」
+“没有什么。谢谢您，谢恩先生。”
 
-「我要给你留一张名片。在纽约——我的名字并非无足轻重。」
+“我要给你留一张名片。在纽约——我的名字并非无足轻重。”
 
-「这名字我熟得很。还没认识令郎之前就熟了。」
+“这名字我熟得很。还没认识令郎之前就熟了。”
 
-「你若哪天到纽约来——我是说，等你来的时候——一定要来找我们。但凡我们能效劳的——差事啦、职位啦——」他有些语无伦次了。
+“你若哪天到纽约来——我是说，等你来的时候——一定要来找我们。但凡我们能效劳的——差事啦、职位啦——”他有些语无伦次了。
 
-雨果摇了摇头。「您真是太好了，先生。不过我自己还有些资财，而且眼下，我连回纽约的事都还没有想过。」
+雨果摇了摇头。“您真是太好了，先生。不过我自己还有些资财，而且眼下，我连回纽约的事都还没有想过。”
 
 ===Original===
 Mr. Shayne stepped into the car. “I would like to do something.” Hugo realized the sincerity of that desire. He reflected.
@@ -5578,15 +5566,15 @@ Hugo smiled. “My affairs consist of one bank account in the City Loan that wou
 “Why, that’s one of my banks. I’ll arrange it. You know and I know how small the matter of money is. But I’d appreciate your turning over some of your capital to me. I would consider it a blessed opportunity to return a service, a great service with a small one, I’m afraid.”
 
 ===Chinese===
-谢恩先生跨进汽车。「我总想为你做点什么。」雨果觉察出这份心愿的诚挚。他沉吟了一下。
+谢恩先生跨进汽车。“我总想为你做点什么。”雨果觉察出这份心愿的诚挚。他沉吟了一下。
 
-「我想不出有什么——」
+“我想不出有什么——”
 
-「我是个银行家。也许——倘若容我冒昧——你的事务可以交给我代管？」
+“我是个银行家。也许——倘若容我冒昧——你的事务可以交给我代管？”
 
-雨果微微一笑。「我的全部事务，不过是城市贷款银行（City Loan）里的一个户头——在您看来想必微不足道，谢恩先生。」
+雨果微微一笑。“我的全部事务，不过是城市贷款银行（City Loan）里的一个户头——在您看来想必微不足道，谢恩先生。”
 
-「哎呀，那正是我开的银行之一。这事我来安排。你我心里都明白，金钱是何等小事。不过，你若肯把一部分资本移到我名下打理，我将感激不尽。我会把它看作一个天赐良机，得以回报一份恩情——只怕是以小惠报大德了。」
+“哎呀，那正是我开的银行之一。这事我来安排。你我心里都明白，金钱是何等小事。不过，你若肯把一部分资本移到我名下打理，我将感激不尽。我会把它看作一个天赐良机，得以回报一份恩情——只怕是以小惠报大德了。”
 
 ===Original===
 “Thanks,” Hugo said.
@@ -5596,9 +5584,9 @@ The banker scribbled a statement, asked a question, and raised his eyebrows over
 When they had gone, Hugo spent a disturbed afternoon. He had not been so moved in many, many months.
 
 ===Chinese===
-「多谢。」雨果说。
+“多谢。”雨果说。
 
-银行家匆匆写下一纸文书，问了一个问题，听到雨果报出的数目，不禁扬起了眉毛。随后，他又是那位父亲了。「我们去墓地了，丹纳。这份荣幸是拜你所赐。那里用法文写着：『一位为法兰西捐躯的伟大英雄之遗骸。』不是为美国，我的孩子；不过我想，法兰西是一项值得的事业。」
+银行家匆匆写下一纸文书，问了一个问题，听到雨果报出的数目，不禁扬起了眉毛。随后，他又是那位父亲了。“我们去墓地了，丹纳。这份荣幸是拜你所赐。那里用法文写着：‘一位为法兰西捐躯的伟大英雄之遗骸。’不是为美国，我的孩子；不过我想，法兰西是一项值得的事业。”
 
 他们走后，雨果心乱如麻地度过了那个下午。他已经许多许多个月不曾如此动情了。
 
@@ -5616,7 +5604,7 @@ They did not know the hammer and shock of falling shells and the jelly and putty
 
 他们还不知道炮弹坠下时那铁锤般的冲击，不知道人会变成怎样的肉冻和烂泥。他们躁动、打趣，不分彼此、毫无顾忌地闹遍每一家咖啡馆、缠上每一个风尘女子。就连外籍军团也比他们更阴沉、更经得起战争那双铁蹄的践踏。他们操着蹩脚的法语向雨果袭来——是两个想喝点什么却没法让酒保听懂的年轻人。
 
-“嘿，fransay（法国佬），”他们朝他喊，“*comment dire que nous voulez des choses boire?*（‘我们想喝点东西’怎么说？）”
+“嘿，法国佬（fransay），”他们朝他喊，“‘我们想喝点东西’怎么说（*comment dire que nous voulez des choses boire?*）？”
 
 ===Original===
 Hugo smiled. “What do you birds want to drink?”
@@ -5682,7 +5670,7 @@ Hugo shrugged. “There are only four men in service now who started with my com
 
 雨果耸了耸肩。“当初跟我那个连一起入伍的，如今还留着的只剩四个人。”
 
-“哎哟！Garçon（伙计）！Encore（再来）！叫他给我加倍——不，来三倍的——丹，老伙计，这没准儿是我的最后一杯了。”又对雨果说：“行了，也该咱们上这儿来，把这场仗从你们肩上接过去了。你们这帮家伙可真是受够了。我这就要在这儿、就现在，痛痛快快来上一顿。干杯，伙计们。”
+“哎哟！伙计（Garçon）！再来（Encore）！叫他给我加倍——不，来三倍的——丹，老伙计，这没准儿是我的最后一杯了。”又对雨果说：“行了，也该咱们上这儿来，把这场仗从你们肩上接过去了。你们这帮家伙可真是受够了。我这就要在这儿、就现在，痛痛快快来上一顿。干杯，伙计们。”
 
 ===Original===
 Hugo was transferred to an American unit. The officers belittled the recommendations that came with him. They put him in the ranks. He served behind the lines for a week. Then his regiment moved up. As soon as the guns began to rumble, a nervous second lieutenant edged toward the demoted private. “Say, Danner, you’ve been in this before. Do you think it’s all right to keep on along this road the way we are?”
@@ -5874,7 +5862,7 @@ Hugo stalked back on the road. Once he looked over his shoulder. The truck was a
 
 “挺好的。”
 
-他们到了卡车跟前。左撇子叹了口气，在铁车斗上坐下来。“谢了，老伙计。我刚才都快趴窝了。这仗打得真够呛。昨天我才头一回见着炮弹落地。一个德国人都没见着过。一个那种软塌塌的玩意儿飞过来，还没等我明白过来，一颗洋葱就进了我的眼睛当球门。”卡车马达轰响起来。断臂的人被搀到车旁，举到左撇子身边坐下。“好了，雨果，再见。你可真是个雪中送炭的朋友。一辈子忘不了。等德国佬都死绝了，来看看我，行不？”排挡咔啦一响。“再谢一回——还有那口干邑。”他满不在乎地挥挥手。“回头见。”
+他们到了卡车跟前。左撇子叹了口气，在铁车斗上坐下来。“谢了，老伙计。我刚才都快趴窝了。这仗打得真够呛。昨天我才头一回见着炮弹落地。一个德国人都没见着过。一个那种软塌塌的玩意儿飞过来，还没等我明白过来，一颗“洋葱”就把我的眼睛当球门射进去了。”卡车马达轰响起来。断臂的人被搀到车旁，举到左撇子身边坐下。“好了，雨果，再见。你可真是个雪中送炭的朋友。一辈子忘不了。等德国佬都死绝了，来看看我，行不？”排挡咔啦一响。“再谢一回——还有那口干邑。”他满不在乎地挥挥手。“回头见。”
 
 雨果大步走回路上。他回过一次头。卡车已经成了一团模糊的尘影。“回头见。回头见。回头见。”左撇子永远不会有那个“回头见”了——永远再也见不着任何人。
 
@@ -5974,15 +5962,15 @@ There was a pause. Mr. Shayne smiled. “Well, it’s over, eh?”
 “Yes.”
 
 ===Chinese===
-一位男管家打开石砌大宅的门，引雨果进了书房，谢恩先生急忙起身相迎。「你来了，我真高兴。就知道你快回来了。你好吗？」
+一位男管家打开石砌大宅的门，引雨果进了书房，谢恩先生急忙起身相迎。“你来了，我真高兴。就知道你快回来了。你好吗？”
 
-雨果略感意外。主人的举止间带着他随处都能察觉的那种生硬与狂热。「很好，谢谢。」
+雨果略感意外。主人的举止间带着他随处都能察觉的那种生硬与狂热。“很好，谢谢。”
 
-「好极了！上鸡尾酒，史密斯。」
+“好极了！上鸡尾酒，史密斯。”
 
-谈话停了片刻。谢恩先生微微一笑。「呃，结束了，嗯？」
+谈话停了片刻。谢恩先生微微一笑。“呃，结束了，嗯？”
 
-「是的。」
+“是的。”
 
 ===Original===
 “All over. And now we’ve got to beat the spears into plowshares, eh?”
@@ -5992,11 +5980,11 @@ There was a pause. Mr. Shayne smiled. “Well, it’s over, eh?”
 Mr. Shayne chuckled. “Some of my spears were already made into plows, and it was a great season for the harvest, young man﻿—a great season.”
 
 ===Chinese===
-「彻底结束了。如今咱们得把长矛打成犁头了，嗯？」
+“彻底结束了。如今咱们得把长矛打成犁头了，嗯？”
 
-「是啊。」
+“是啊。”
 
-谢恩先生呵呵一笑。「我的有些长矛早就打成犁了，而且正赶上收成的大好年景，年轻人——大好年景啊。」
+谢恩先生呵呵一笑。“我的有些长矛早就打成犁了，而且正赶上收成的大好年景，年轻人——大好年景啊。”
 
 ===Original===
 Hugo was still uncertain of Mr. Shayne’s deepest viewpoint. His uncertainty nettled him. “The grim reaper has done some harvesting on his own account﻿—” He spoke almost rudely.
@@ -6008,13 +5996,13 @@ Mr. Shayne frowned disapprovingly. “I made up my mind to forget, Danner. To f
 The older man shook his head with grotesque coyness. “Not so fast, not so fast. You were particularly eager to hear. We’re getting honest about our emotions in this day and place. You’re eaten with impatience. Well﻿—I won’t hold out. Danner, I’ve made you a million. A clean, cold million.”
 
 ===Chinese===
-雨果仍摸不透谢恩先生最深处的想法。这种捉摸不透让他恼火。「那位冷酷的收割者可也替自己收了一茬——」他说这话时近乎无礼。
+雨果仍摸不透谢恩先生最深处的想法。这种捉摸不透让他恼火。“那位冷酷的收割者可也替自己收了一茬——”他说这话时近乎无礼。
 
-谢恩先生不以为然地皱起眉。「我拿定主意要忘掉，丹纳。忘掉，再埋头苦干。这两样我都做到了。你想知道我替你经手的那些款项的下落——」
+谢恩先生不以为然地皱起眉。“我拿定主意要忘掉，丹纳。忘掉，再埋头苦干。这两样我都做到了。你想知道我替你经手的那些款项的下落——”
 
-「我倒不是特别——」
+“我倒不是特别——”
 
-老人摇了摇头，那副忸怩作态近乎怪诞。「别急，别急。你分明急着要听呢。如今这年头、这地方，咱们对自个儿的感情都坦坦荡荡了。你急得心痒难耐。好吧——我不兜圈子了。丹纳，我替你赚了一百万。干干净净、冷冰冰的一百万。」
+老人摇了摇头，那副忸怩作态近乎怪诞。“别急，别急。你分明急着要听呢。如今这年头、这地方，咱们对自个儿的感情都坦坦荡荡了。你急得心痒难耐。好吧——我不兜圈子了。丹纳，我替你赚了一百万。干干净净、冷冰冰的一百万。”
 
 ===Original===
 Hugo had been struggling in a rising tide of incomprehension; that statement engulfed him. “Me? A million?”
@@ -6024,17 +6012,17 @@ Hugo had been struggling in a rising tide of incomprehension; that statement eng
 “I’m afraid I don’t exactly understand, Mr. Shayne.”
 
 ===Chinese===
-雨果本就在一阵高过一阵的茫然里挣扎；这句话把他整个吞没了。「我？一百万？」
+雨果本就在一阵高过一阵的茫然里挣扎；这句话把他整个吞没了。“我？一百万？”
 
-「存在银行里，用的是你的名字，就等哪位金发姑娘来取了。」
+“存在银行里，用的是你的名字，就等哪位金发姑娘来取了。”
 
-「恐怕我还不太明白，谢恩先生。」
+“恐怕我还不太明白，谢恩先生。”
 
 ===Original===
 The banker readjusted his glasses and swallowed a cocktail by tipping back his head. Then he rose, paced across the broad carpet, and faced Hugo. “Of course you don’t understand. Well, I’ll tell you about it. Once you did a favor for me which has no place in this conversation.” He hesitated; his face seemed to flinch and then to be jerked back to its former expression. “In return I’ve done a little for you. And I want to add a word to the gift of your bank book. You have, if you’re careful, leisure to enjoy life, freedom, the world at your feet. No more strife for you, no worry, and no care. Take it. Be a hedonist. There is nothing else. I’ve lain in bed nights enjoying the life that lies ahead of you, my boy. Vicariously voluptuous. Catchy phrase, isn’t it? My own. I want to see you do it up brown.”
 
 ===Chinese===
-这位银行家扶了扶眼镜，仰头把一杯鸡尾酒一饮而尽。随后他站起身，踱过宽大的地毯，面对雨果站定。「你当然不明白。好吧，我讲给你听。你曾帮过我一个忙——那件事不宜在此谈起。」他迟疑了一下；他的脸似乎瑟缩了一下，随即又被拽回原先的神情。「作为回报，我也为你做了一点事。在奉上你的银行存折之外，我还想再添上一句。只要你处处小心，你便有闲暇去享受人生、享受自由，整个世界都在你脚下。你不必再奋斗，没有忧虑，也无所挂牵。收下吧。做个享乐主义者。除此之外，别无他物。多少个夜晚，我躺在床上，替你品味着铺展在你前方的人生，我的孩子。代人纵欲。这说法够俏皮吧？我的独创。我要看你把日子过得淋漓尽致。」
+这位银行家扶了扶眼镜，仰头把一杯鸡尾酒一饮而尽。随后他站起身，踱过宽大的地毯，面对雨果站定。“你当然不明白。好吧，我讲给你听。你曾帮过我一个忙——那件事不宜在此谈起。”他迟疑了一下；他的脸似乎瑟缩了一下，随即又被拽回原先的神情。“作为回报，我也为你做了一点事。在奉上你的银行存折之外，我还想再添上一句。只要你处处小心，你便有闲暇去享受人生、享受自由，整个世界都在你脚下。你不必再奋斗，没有忧虑，也无所挂牵。收下吧。做个享乐主义者。除此之外，别无他物。多少个夜晚，我躺在床上，替你品味着铺展在你前方的人生，我的孩子。代人纵欲。这说法够俏皮吧？我的独创。我要看你把日子过得淋漓尽致。”
 
 ===Original===
 Hugo rubbed his hand across his forehead. It was not long ago that this same man had sat at an estaminet and wept over snatches of a childhood which death had made sacred. Here he stood now, asking that a life be done up brown, and meaning cheap, obvious things. He wished that he had never called on Tom’s father.
@@ -6044,11 +6032,11 @@ Hugo rubbed his hand across his forehead. It was not long ago that this same man
 “It will be. Forget the war. It was a dream. I realized it suddenly. If I had not, I would still be﻿—just a banker. Not a great banker. The great banker. I saw, suddenly, that it was a dream. The world was mad. So I took my profit from it, beginning on the day I saw.”
 
 ===Chinese===
-雨果抬手抹了抹前额。就在不久之前，这个人还坐在一家咖啡馆里，为死亡镀上神圣之色的童年断片垂泪。而此刻他站在这里，要求把一段人生也这样「过得淋漓尽致」，指的却是些廉价、浅露的东西。雨果但愿自己从未来拜访汤姆的父亲。
+雨果抬手抹了抹前额。就在不久之前，这个人还坐在一家咖啡馆里，为死亡镀上神圣之色的童年断片垂泪。而此刻他站在这里，要求把一段人生也这样“过得淋漓尽致”，指的却是些廉价、浅露的东西。雨果但愿自己从未来拜访汤姆的父亲。
 
-「那不是我理想中的生活——」他缓缓地说。
+“那不是我理想中的生活——”他缓缓地说。
 
-「往后就会是了。忘掉那场战争。那是一场梦。我是突然明白过来的。若不是悟到了这一点，我至今仍只是——区区一个银行家。当不成大银行家，更当不成那独一无二的大银行家。我突然看清了，那是一场梦。整个世界都疯了。于是我从中取利，从我看清的那一天便开始了。」
+“往后就会是了。忘掉那场战争。那是一场梦。我是突然明白过来的。若不是悟到了这一点，我至今仍只是——区区一个银行家。当不成大银行家，更当不成那独一无二的大银行家。我突然看清了，那是一场梦。整个世界都疯了。于是我从中取利，从我看清的那一天便开始了。”
 
 ===Original===
 “How, exactly?”
@@ -6060,13 +6048,13 @@ Hugo rubbed his hand across his forehead. It was not long ago that this same man
 Mr. Shayne smiled expansively. “What was in demand then, my boy? What were the stupid, traduced, misguided people raising billions to get? What? Why, shells, guns, foodstuffs. For six months I had a corner on four chemicals vitally necessary to the government. And the government got them﻿—at my price. I owned a lot of steel. I mixed food and diplomacy in equal parts﻿—and when the pie was opened, it was full of solid gold.”
 
 ===Chinese===
-「具体说来呢？」
+“具体说来呢？”
 
-「嗯？」
+“嗯？”
 
-「我是说——您是怎么从战争里赚到好处的？」
+“我是说——您是怎么从战争里赚到好处的？”
 
-谢恩先生灿然一笑，笑意舒展。「那时候什么东西最抢手，我的孩子？那些愚蠢的、遭人中伤的、误入歧途的民众，募集几十个亿要去买的，是什么？是什么？嘿，是炮弹、枪炮、粮食。有四样政府命脉所系的化学品，被我垄断囤积了六个月。政府终究还是弄到了手——按我开的价钱。我还拥有一大批钢铁。我把粮食和外交对半掺和——馅饼一切开，里头满满都是足赤的黄金。」
+谢恩先生灿然一笑，笑意舒展。“那时候什么东西最抢手，我的孩子？那些愚蠢的、遭人中伤的、误入歧途的民众，募集几十个亿要去买的，是什么？是什么？嘿，是炮弹、枪炮、粮食。有四样政府命脉所系的化学品，被我垄断囤积了六个月。政府终究还是弄到了手——按我开的价钱。我还拥有一大批钢铁。我把粮食和外交对半掺和——馅饼一切开，里头满满都是足赤的黄金。”
 
 ===Original===
 Hugo’s voice was strange. “And that is the way﻿—my money was made?”
@@ -6080,15 +6068,15 @@ In the hall he asked for Mr. Shayne’s secretary. He collected himself in a fe
 A faint “But﻿—” followed him futilely through the door. In the space of a block he had cut a pace that set other pedestrians gaping to a fast walk.
 
 ===Chinese===
-雨果的声音有些异样。「我的钱——就是这么赚来的？」
+雨果的声音有些异样。“我的钱——就是这么赚来的？”
 
-「正是。」谢恩先生察觉雨果动了怒。「嗳，可别伤感起来。把心思放在正事上。我——」话没说完，谢恩太太走进了房间。雨果死死盯着他，脸色铁青，好几秒钟后才意识到她的到来。即便在那时，那也只是隐隐约约的意识。
+“正是。”谢恩先生察觉雨果动了怒。“嗳，可别伤感起来。把心思放在正事上。我——”话没说完，谢恩太太走进了房间。雨果死死盯着他，脸色铁青，好几秒钟后才意识到她的到来。即便在那时，那也只是隐隐约约的意识。
 
 她塞在一件又紧又艳的裙子里。她伸出手来，握住他的手，握得太久。她眼周涂着睫毛膏，那双眼睛忽张忽阖、眨个不停，又痴又媚；她的嗓音甜得像糖浆。她另一只手里端着一杯鸡尾酒——也许他真用力握一下，她才肯撒手。一个高个子、面色蜡黄的年轻人跟着她走了进来；这位是杰罗姆·莱昂纳多·巴托先生，一位顶可爱的人物。谢恩太太还握着雨果的手，喃喃低语；谢恩先生拍着他的肩；巴托先生瞪着眼，目光傲慢而含着妒意。雨果告退了。
 
-在门厅里，他求见谢恩先生的秘书。他定下神来，冷冷地说了几句。「请转告谢恩先生，我非常感激。我想把我全部的财产转给我的父母，他们住在科罗拉多州印第安溪。户名是亚伯尼歌·丹纳。请代为安排一切。」
+在门厅里，他求见谢恩先生的秘书。他定下神来，冷冷地说了几句。“请转告谢恩先生，我非常感激。我想把我全部的财产转给我的父母，他们住在科罗拉多州印第安溪。户名是亚伯尼歌·丹纳。请代为安排一切。”
 
-一声轻弱的「可是——」追出门来，徒劳无用。一个街区的距离内，他已把脚步加成疾走，快得引得别的行人直瞪眼。
+一声轻弱的“可是——”追出门来，徒劳无用。走过一个街区，他已把方才引得路人目瞪口呆的飞奔脚步压了下来，化作了一溜常人的快步疾行。
 
 ## XVII / 第十七章
 
@@ -6118,7 +6106,7 @@ Thence he had gone to the park, and presently he rose. He had seen the clusters 
 
 ===Chinese===
 
-假如你是世上最强的人，世上最强的生灵，比机器还强大，你会做什么？他逼自己为这个修辞性的问句猜出一个个答案。「我会——我会打赢那场战争。可我没有。我要单枪匹马统御宇宙。字面意义的单枪匹马。我要蔑视这个宇宙，把它扭转来为我的目的效力。我要当个罪犯。我要砸开银行，掏空它们。我要杀戮，要毁灭。我要做一场隐秘的、看不见的灾殃。我要动手把罪恶从地面上铲除；我要做个超级侦探，盯住每一个罪犯当场惩办，直到再没有人敢犯一桩重罪。我会做什么？我将要做什么？」
+假如你是世上最强的人，世上最强的生灵，比机器还强大，你会做什么？他逼自己为这个修辞性的问句猜出一个个答案。“我会——我会打赢那场战争。可我没有。我要单枪匹马统御宇宙。字面意义的单枪匹马。我要蔑视这个宇宙，把它扭转来为我的目的效力。我要当个罪犯。我要砸开银行，掏空它们。我要杀戮，要毁灭。我要做一场隐秘的、看不见的灾殃。我要动手把罪恶从地面上铲除；我要做个超级侦探，盯住每一个罪犯当场惩办，直到再没有人敢犯一桩重罪。我会做什么？我将要做什么？”
 
 这时他才发觉自己饿了。前几天他都没有吃饱。以他的食量而论没有吃饱。他离开谢恩先生家时，原带着找工作的几分打算。谢恩先生亲自打来电话、主动提出给他一个职位，把那桩打算敲成了定局。三天下来，他发现了年轻男人的浩浩多势、多得叫人发窘——满街走着找工作的年轻人。他这个一向凭臂膀和肩膀吃饭的人，决心改用头脑谋生。可是白领的行伍早已人满为患、外溢、过饱和。他顺着职员的阶梯一路往下找，找到全无经验的低级职位。没有工作。
 
@@ -6140,13 +6128,13 @@ Hugo looked into his eyes. They were troubled and desirous of companionship. “
 
 走到第四十二街（Forty-second Street），他望得见一群群阴沉而留神的男人。他加入了其中一群。一个关节松散、面色黧黑的人从一段楼梯上下来，用粉笔在黑板上写字，又上去了。那群人里脱离出来几个，跟着他走——去争一个洗窗户的机会。
 
-他身旁一个男人开了腔。「难混，是吧，哥们儿？」
+他身旁一个男人开了腔。“难混，是吧，哥们儿？”
 
-「是啊，难混。」雨果说。
+“是啊，难混。”雨果说。
 
-「我还剩三块钱。想不想搭伙吃一顿，完了再找活儿？」
+“我还剩三块钱。想不想搭伙吃一顿，完了再找活儿？”
 
-雨果看了看他的眼睛。那双眼惶惶不安，巴望着有个伴儿。「不了，谢谢。」他答道。
+雨果看了看他的眼睛。那双眼惶惶不安，巴望着有个伴儿。“不了，谢谢。”他答道。
 
 ===Original===
 
@@ -6162,11 +6150,11 @@ They waited for the man to scribble again in chalk.
 
 两人等着那拿粉笔的人再写。
 
-「他们说打完仗要把大伙儿都安顿得妥妥帖帖。哦，屁话，可不是嘛。」
+“他们说打完仗要把大伙儿都安顿得妥妥帖帖。哦，屁话，可不是嘛。”
 
-「你参过战？」雨果问。
+“你参过战？”雨果问。
 
-「陷到我这该死的脖子根儿了，哥们儿。」
+“陷到我这该死的脖子根儿了，哥们儿。”
 
 ===Original===
 
@@ -6184,17 +6172,17 @@ The man looked after him. “Gosh,” he murmured. “Even guys like that.”
 
 ===Chinese===
 
-「我也是。看来我上去排这一队。」
+“我也是。看来我上去排这一队。”
 
-「我跟你一块儿。」
+“我跟你一块儿。”
 
-「好吧——」
+“好吧——”
 
-他们又等了片刻，拿粉笔的人重新露面了。雨果的同伴哼了一声。「洗窗户，进钢铁厂。不摔断脖子，就烧掉一只耳朵。他们哪管你？」雨果已朝那扇门迈出一步，可那双惶惶眼睛的小伙子一把抓住他的袖子。「别去应那个，小老弟。那号子钢铁厂会把你烧坏的。我见过后来出来的那些人。干上两年，你就整个儿完了。眼下的日子是苦，可那个更苦。我的老天，可不是苦嘛。」
+他们又等了片刻，拿粉笔的人重新露面了。雨果的同伴哼了一声。“洗窗户，进钢铁厂。不摔断脖子，就烧掉一只耳朵。他们哪管你？”雨果已朝那扇门迈出一步，可那双惶惶眼睛的小伙子一把抓住他的袖子。“别去应那个，小老弟。那号子钢铁厂会把你烧坏的。我见过后来出来的那些人。干上两年，你就整个儿完了。眼下的日子是苦，可那个更苦。我的老天，可不是苦嘛。”
 
-雨果挣开他的手。「总得吃饭呀，哥们儿。眼下我连三块钱都凑不出。」
+雨果挣开他的手。“总得吃饭呀，哥们儿。眼下我连三块钱都凑不出。”
 
-那人望着他的背影。「天哪，」他喃喃道，「连这样的汉子也一样。」
+那人望着他的背影。“天哪，”他喃喃道，“连这样的汉子也一样。”
 
 ===Original===
 
@@ -6210,7 +6198,7 @@ Hugo, standing sublimely small in its midst, measured his strength against it, s
 
 ===Chinese===
 
-他站在一间昏暗屋子里，面前是一扇装铁栅的窗。窗后一个声音问他的姓名、年龄、住址、从军履历。有人递给雨果一张纸签字，随后又递来第二张，上头潦草地写着：「联合坩埚钢铁公司（Amalgamated Crucible Steel Corp.），新泽西州哈里森（Harrison, NJ）。」
+他站在一间昏暗屋子里，面前是一扇装铁栅的窗。窗后一个声音问他的姓名、年龄、住址、从军履历。有人递给雨果一张纸签字，随后又递来第二张，上头潦草地写着：“联合坩埚钢铁公司（Amalgamated Crucible Steel Corp.），新泽西州哈里森（Harrison, NJ）。”
 
 走进厂区，雨果的感情生活重新醒转了。他最后一枚五分镍币花掉了。他下错了车站，多走了一英里多的路。他又饿又冷。他仿佛赤身裸体一般来到这头巨怪面前，向它行礼致敬。
 
@@ -6218,7 +6206,7 @@ Hugo, standing sublimely small in its midst, measured his strength against it, s
 
 亮灼灼的金属从另一个孔里涌出来。它青白泛活、半带生气；它是烫的，有气味；它把沉沉压下的黑夜的念头一扫而空。它在巨大的铁水包里积成一泓；它像从地狱的河里舀出的一捧。一座高炉呼出硫磺气，向天空吐出蛇信。厂群轰鸣，大地颤抖。这是兽性的、爬虫般的——是劳动，是创世一般的劳作，而那推动大地轮转的引擎，再没有比它更可畏的了。
 
-雨果站在它正中央，显出一种庄严的渺小，拿自己的气力与它较量，浸透它的暖热，朝它挥舞拳头，用一尺开外便听不见的嗓门喊道：「全能的基督啊！这——才叫名堂！」
+雨果站在它正中央，显出一种庄严的渺小，拿自己的气力与它较量，浸透它的暖热，朝它挥舞拳头，用一尺开外便听不见的嗓门喊道：“全能的基督啊！这——才叫名堂！”
 
 ===Original===
 
@@ -6236,17 +6224,17 @@ Hugo, standing sublimely small in its midst, measured his strength against it, s
 
 ===Chinese===
 
-「姓名？」
+“姓名？”
 
-「雨果·丹纳。」
+“雨果·丹纳。”
 
-「住址？」
+“住址？”
 
-「眼下没有。」
+“眼下没有。”
 
-「经验？」
+“经验？”
 
-「没有。」
+“没有。”
 
 ===Original===
 
@@ -6264,17 +6252,17 @@ Hugo, standing sublimely small in its midst, measured his strength against it, s
 
 ===Chinese===
 
-「成家了吗？」
+“成家了吗？”
 
-「没有。」
+“没有。”
 
-「工会？」
+“工会？”
 
-「什么？」
+“什么？”
 
-「给我看你的工会证。」
+“给我看你的工会证。”
 
-「我不入会。」
+“我不入会。”
 
 ===Original===
 
@@ -6286,7 +6274,7 @@ He ran a wheelbarrow filled with heavy, warm slag for a hundred feet over a walk
 
 ===Chinese===
 
-「那你就得入一个。」
+“那你就得入一个。”
 
 他去了工会总部。那里什么样的男人都有。各厂正在添人手。海外有待重建，钢铁正缺。他们多半来自欧洲。矮壮墩实、方脑袋、小眼睛的男人。面无表情、肌肉虬凸的男人——那身肌肉比多数人的脸面更有内容。他们给他让出一块立足之地，仅此而已。他们回答着与他相同的问话。他同他们一起排进第三条队，肚皮贴着后背，嘴巴紧闭。他被安置进一间寄宿屋，预支了五块钱，并被告知：在职业介绍所抽足佣金、工会收清会费之前，管他伙食、给他一张床，别无其他。他签了一张字。没吃晚饭就上了夜班。
 
@@ -6308,7 +6296,7 @@ They flung themselves on dirty beds in a big room. But Hugo did not sleep for a 
 
 捷克人跟着雨果出了门。新的一班已经上工。他们走了出去。一场橙黑鲜亮的噩梦从雨果眼前退去，他望进黎明那苍白而悠远的明暗里。
 
-「俺累了。」捷克人细声细气、没着没落地说。
+“俺累了。”捷克人细声细气、没着没落地说。
 
 两人在一间大屋的脏床上倒下。可雨果有一阵子睡不着——直到太阳升起、白昼在工棚污黑的内部确凿无疑，他才睡去。
 
@@ -6326,7 +6314,7 @@ His task was changed numerous times. For a while he puddled pig iron with the lo
 
 他的活计换过许多回。有一阵子，他抡着那把长柄锄头似的工具搅炼生铁。
 
-「别滑进去。」他们说。简洁，形象。
+“别滑进去。”他们说。简洁，形象。
 
 ===Original===
 
@@ -6342,7 +6330,7 @@ A tall, lean, acid man. He caught Hugo’s sleeve and turned him round. “You�
 
 雨果把自己的难题抛下了。他放开胆子拼命干。壮丽与喧嚣的笼罩使他心安。这样的日子能过多久，说不准；总不会长久。到他一个班推上去二百零三车的那天，工头在场院里拦住了他。
 
-一个瘦高个儿、言语刻薄的人。他抓住雨果的袖子，把他拧过身来。「你就是炉前线上那帮王八蛋里的一个。」
+一个瘦高个儿、言语刻薄的人。他抓住雨果的袖子，把他拧过身来。“你就是炉前线上那帮王八蛋里的一个。”
 
 ===Original===
 
@@ -6360,17 +6348,17 @@ A tall, lean, acid man. He caught Hugo’s sleeve and turned him round. “You�
 
 ===Chinese===
 
-「是。」
+“是。”
 
-「你今天推了几车？」
+“你今天推了几车？”
 
-「二百零三。」
+“二百零三。”
 
-「你他妈到底把这当成什么地方了？」
+“你他妈到底把这当成什么地方了？”
 
-「我没听明白。」
+“我没听明白。”
 
-「哦，听不明白，是吧？好，你听着，你这他妈的运动健将，你想干什么？你把工友们全惹毛了——一个个累得脱了形。我只好开了三个——为什么？因为他们跟不上你，就这么回事。因为他们绞着肠子想破你的纪录，绞成了一团。你当你在哪儿？赛跑吗？这地方总得有人教你认清自己的斤两，我看我这会儿就该一脚踹出你半扇肺来。」
+“哦，听不明白，是吧？好，你听着，你这他妈的运动健将，你想干什么？你把工友们全惹毛了——一个个累得脱了形。我只好开了三个——为什么？因为他们跟不上你，就这么回事。因为他们绞着肠子想破你的纪录，绞成了一团。你当你在哪儿？赛跑吗？这地方总得有人教你认清自己的斤两，我看我这会儿就该一脚踹出你半扇肺来。”
 
 ===Original===
 
@@ -6384,13 +6372,13 @@ The boss had worked himself into a fury. He became conscious of an audience of w
 
 ===Chinese===
 
-工头把自己撩拨到了狂怒。他发觉四周聚起一圈工人。雨果笑了。「我劝你别试——就算你是个大块头。」
+工头把自己撩拨到了狂怒。他发觉四周聚起一圈工人。雨果笑了。“我劝你别试——就算你是个大块头。”
 
-「你说什么？」这句话是吼出来的。他攒足了架势，可雨果不闪不缩、不备不防，他蓦地心里一惊。他也许想起了那二百零三车。他张开的拳头松开了。「行。我才懒得费神把你这号人调教进这行。滚。」
+“你说什么？”这句话是吼出来的。他攒足了架势，可雨果不闪不缩、不备不防，他蓦地心里一惊。他也许想起了那二百零三车。他松开了拳头。“行。我才懒得费神把你这号人调教进这行。滚。”
 
-「什么？」
+“什么？”
 
-「滚。滚蛋。我开除你。」
+“滚。滚蛋。我开除你。”
 
 ===Original===
 
@@ -6402,11 +6390,11 @@ The workers realized that an event of some magnitude was taking place. They drew
 
 ===Chinese===
 
-「开除我？就因为干活太卖力？」雨果笑了。他笑得直不起腰来。笑声盖过了厂里的雷鸣。「哦，上帝，真可乐。开除我！」他带着威胁朝工头逼近。「我倒有心亲手把你的肝拧下来，给你绕到脖子上去。」
+“开除我？就因为干活太卖力？”雨果笑了。他笑得直不起腰来。笑声盖过了厂里的雷鸣。“哦，上帝，真可乐。开除我！”他带着威胁朝工头逼近。“我倒有心亲手把你的肝拧下来，给你绕到脖子上去。”
 
 工人们看出一桩不小的热闹正在发生。他们围拢过来。雨果又笑了，笑声化作了微笑——一种眼看着冷却下去的情绪。随即他飞快地捋起衬衣袖子。拳头攥紧；手臂弯起；就在工头鼻子底下，他让自己雄伟的二头肌鼓胀起来。他周身发颤。他用另一只手拉过高个儿的手指，把它们按上那块肌肉。
 
-「捏。」他喊道。
+“捏。”他喊道。
 
 ===Original===
 
@@ -6418,7 +6406,7 @@ His words resounded like the crack of doom. “So long!”
 
 工头捏了。他的脸变得煞白，猛地撒了手。他想从发干的嘴里挤出话来，可雨果已经转身走了。他在砖砌的门柱旁停了停，吸了一口气。
 
-他的话响得像末日的霹雳。「再会！」
+他的话响得像末日的霹雳。“再会！”
 
 ## XVIII / 第十八章
 
@@ -6466,15 +6454,15 @@ One day in April when he had returned from lunch and a stroll in the environs of
 The boy nodded rapidly. “Yeah﻿—some talk! Tellin’ him what to try next.”
 
 ===Chinese===
-「是啊，」一个小伙子正说，「这种事以前出过。有过两回了。」
+“是啊，”一个小伙子正说，“这种事以前出过。有过两回了。”
 
-「他们怎么知道他在里头？」
+“他们怎么知道他在里头？”
 
-「他们往里面接了一部电话，正跟他通着话呢。」
+“他们往里面接了一部电话，正跟他通着话呢。”
 
-「活见鬼。」
+“活见鬼。”
 
-小伙子飞快点头。「可不——真有的聊！正告诉他下一步该试什么招呢。」
+小伙子飞快点头。“可不——真有的聊！正告诉他下一步该试什么招呢。”
 
 ===Original===
 “Poor devil!”
@@ -6488,15 +6476,15 @@ The boy was glad of a new and uninformed listener. “Aw, some dumb vault clerk 
 “Naw. The big one’s got pipes for that kinda trouble. The little one they moved from the old building.”
 
 ===Chinese===
-「可怜的家伙！」
+“可怜的家伙！”
 
-「出什么事了？」雨果问。
+“出什么事了？”雨果问。
 
-小伙子很高兴来了个不知情的新听众。「咳，一个蠢头蠢脑的金库管理员把自己锁在里头了，锁又卡死了，弄不出来。」
+小伙子很高兴来了个不知情的新听众。“咳，一个蠢头蠢脑的金库管理员把自己锁在里头了，锁又卡死了，弄不出来。”
 
-「哪个金库？大的那个？」
+“哪个金库？大的那个？”
 
-「不是。大的那个遇上这种麻烦有通气管。是小的那个，从老楼里搬过来的。」
+“不是。大的那个遇上这种麻烦有通气管。是小的那个，从老楼里搬过来的。”
 
 ===Original===
 “It’s not so darn little at that,” someone said.
@@ -6512,17 +6500,17 @@ Another person, a man, chuckled. “Not so darn. But there isn’t air in there 
 “What’s eatin’ you, Danner? Scared?”
 
 ===Chinese===
-「其实也真不算小了。」有人说。
+“其实也真不算小了。”有人说。
 
-另一个人，是个男的，嘿嘿一笑。「是不算小。可里头的空气撑不过三个钟头。科克林说的。」
+另一个人，是个男的，嘿嘿一笑。“是不算小。可里头的空气撑不过三个钟头。科克林说的。”
 
-「千真万确？」
+“千真万确？”
 
-「千真万确。他在里头已经待了一个多钟头了。」
+“千真万确。他在里头已经待了一个多钟头了。”
 
-「我的天！」一阵意味深长、如临其境的沉默。有人朝雨果望过来。
+“我的天！”一阵意味深长、如临其境的沉默。有人朝雨果望过来。
 
-「你犯什么怔，丹纳？吓着了？」
+“你犯什么怔，丹纳？吓着了？”
 
 ===Original===
 His face was tense and his hands were opening and closing convulsively. “No,” he answered. “Guess I’ll go down and have a look.”
@@ -6534,13 +6522,13 @@ One repeated nervously: “Jesus Christ, Jesus Christ, Jesus Christ.”
 “That won’t help, Mr. Quail. I’ve sent for the expert and he will probably have the safe open in a short time.”
 
 ===Chinese===
-他脸色紧绷，双手痉挛地一握一张。「没有，」他答道，「我想我下去看看。」
+他脸色紧绷，双手痉挛地一握一张。“没有，”他答道，“我想我下去看看。”
 
 他在走廊里按铃叫了电梯，被送下地下室。金库门开向的那间小屋里已有五六个人，其中有一个女人，似乎在主持局面。男人们都抽着烟；神态松弛，嗓门压得低低的。
 
-有一个人神经质地反复念叨：「耶稣基督，耶稣基督，耶稣基督。」
+有一个人神经质地反复念叨：“耶稣基督，耶稣基督，耶稣基督。”
 
-「这么念叨没有用，奎尔先生。我已经派人去请开锁专家了，他多半很快就能把保险柜打开。」
+“这么念叨没有用，奎尔先生。我已经派人去请开锁专家了，他多半很快就能把保险柜打开。”
 
 ===Original===
 “Blowtorches?” the swearing man asked abruptly.
@@ -6554,15 +6542,15 @@ One repeated nervously: “Jesus Christ, Jesus Christ, Jesus Christ.”
 Another arrival, who carried a small satchel, talked with her in an undertone and then took off his coat. He went first to a telephone on the wall and said: “Gi’ me the inside of the vault. Hello.﻿ ﻿… Hello? You there? Are you all right?﻿ ﻿… Try that combination again.” The safe-expert held the wire and waited. Not even the faintest sounds of the attempt were audible in the front room. “Hello? You tried it?﻿ ﻿… Well, see if those numbers are in this order.” He repeated a series of complicated directions. Finally he hung up. “Says it’s getting pretty stuffy in there. Says he’s lying down on the floor.”
 
 ===Chinese===
-「用喷灯烧呢？」那个咒骂的人没头没脑地问。
+“用喷灯烧呢？”那个咒骂的人没头没脑地问。
 
-「荒唐。不等他出来就烤熟了。何况那是三英尺厚的钢，后头还有两英尺。」
+“荒唐。不等他出来就烤熟了。何况那是三英尺厚的钢，后头还有两英尺。”
 
-「硝化甘油呢？」
+“硝化甘油呢？”
 
-「把他炸成肉冻吗？」那女人用眼镜轻叩着指甲。
+“把他炸成肉冻吗？”那女人用眼镜轻叩着指甲。
 
-又来了一个人，拎着一只小提包，同她低声交谈几句，随即脱下外衣。他先走到墙边的电话前说：「给我接金库里头。喂。……喂？你在吗？还好吗？……把那组密码再试一遍。」保险柜专家握着听筒等候。哪怕最细微的尝试声息，外间也听不见。「喂？试过了？……那好，看看那些数字是不是照这个顺序。」他又交代了一连串复杂的指令，最后挂上电话。「他说里头越来越闷了。说他已经躺倒在地板上了。」
+又来了一个人，拎着一只小提包，同她低声交谈几句，随即脱下外衣。他先走到墙边的电话前说：“给我接金库里头。喂。……喂？你在吗？还好吗？……把那组密码再试一遍。”保险柜专家握着听筒等候。哪怕最细微的尝试声息，外间也听不见。“喂？试过了？……那好，看看那些数字是不是照这个顺序。”他又交代了一连串复杂的指令，最后挂上电话。“他说里头越来越闷了。说他已经躺倒在地板上了。”
 
 ===Original===
 People came and went. The president himself walked in calmly and occupied a chair. He lit a cigar, puffed on it, and stared with ruminative eyes at the shiny mechanism on the front of the safe.
@@ -6576,9 +6564,9 @@ No one had given Hugo any attention. He stood quietly in the background. The exp
 ===Chinese===
 人们进进出出。行长本人镇定自若地走进来，在一把椅子上落座。他点起一支雪茄，吸着，用沉思的目光端详保险柜正面那亮闪闪的机关。
 
-「我们正在竭尽所能。」那女人对他干脆利落地说。
+“我们正在竭尽所能。”那女人对他干脆利落地说。
 
-「那是自然，」他点点头，「我给保险公司打过电话了。我们保得足足的。」顿了顿。「罗宾逊太太，派一名门卫守在这儿，别让人们跑进跑出。围着的人已经够多了。」
+“那是自然，”他点点头，“我给保险公司打过电话了。我们保得足足的。”顿了顿。“罗宾逊太太，派一名门卫守在这儿，别让人们跑进跑出。围着的人已经够多了。”
 
 谁也没有留意雨果。他静悄悄地站在人后。专家干着活，所有的目光都落在他身上。他不时喃喃自语。电钟的指针一格一格向前走，咔哒有声。将近一个钟头过去，屋里已烟雾迷蒙。在保险柜上忙碌的那个人汗津津的，蓝衬衫的腋窝处洇成了更深的蓝色。他点起一支烟，搁下，又去转那些刻度盘，再点起一支，头一支已烧着了椅子扶手，他把揉皱的空烟盒扔在地上。
 
@@ -6592,13 +6580,13 @@ At last he went to the phone again. He waited for some time before it was answer
 Fifteen minutes more. The expert glanced at the bank’s president, hesitated, struggled frenziedly for a while, and then sighed. “I’m afraid I can’t get him out, sir. The combination is jammed and the time-lock is all off.”
 
 ===Chinese===
-他终于又走到电话跟前。等了好一阵才有人接听，里头那人的话他不得不让人家一遍遍重复。新的一套招数毫无结果。回到活计跟前之前，他对众人说：「我看，空气越来越糟了。」
+他终于又走到电话跟前。等了好一阵才有人接听，里头那人的话他不得不让人家一遍遍重复。新的一套招数毫无结果。回到活计跟前之前，他对众人说：“我看，空气越来越糟了。”
 
-「里头黑吗？」有人颤声问。
+“里头黑吗？”有人颤声问。
 
-「不黑。」
+“不黑。”
 
-又过了十五分钟。专家瞟了一眼行长，迟疑着，狂乱地挣扎了一会儿，终于叹了口气。「恐怕我弄不出他来了，先生。密码锁卡死了，定时锁也全乱了套。」
+又过了十五分钟。专家瞟了一眼行长，迟疑着，狂乱地挣扎了一会儿，终于叹了口气。“恐怕我弄不出他来了，先生。密码锁卡死了，定时锁也全乱了套。”
 
 ===Original===
 The president considered. “Do you know of anyone else who could do this?”
@@ -6610,13 +6598,13 @@ The president took his cigar from his mouth. “Well, go ahead anyway﻿—until
 Hugo stepped away from the wall. “I think I can get him out.”
 
 ===Chinese===
-行长思忖片刻。「你还知道有谁能办成这件事吗？」
+行长思忖片刻。“你还知道有谁能办成这件事吗？”
 
-那人摇头。「不知道。人家都当我是最好的。为这种事把我请出来过——总有六回吧。以前我从没失过手。您瞧，这种保险柜就是我们造的——或者说从前是我们造的。而我是个专家。这回看着悬了。」
+那人摇头。“不知道。人家都当我是最好的。为这种事把我请出来过——总有六回吧。以前我从没失过手。您瞧，这种保险柜就是我们造的——或者说从前是我们造的。而我是个专家。这回看着悬了。”
 
-行长从嘴里拿下雪茄。「那好，接着干吧——干到彻底来不及为止。」
+行长从嘴里拿下雪茄。“那好，接着干吧——干到彻底来不及为止。”
 
-雨果从墙边走上前来。「我想我能把他弄出来。」
+雨果从墙边走上前来。“我想我能把他弄出来。”
 
 ===Original===
 They turned toward him. The president looked at him coldly. “And who are you?”
@@ -6630,15 +6618,15 @@ Hugo stood pensively for a moment. “By methods known only to me. I am certain 
 “Ridiculous!” Mrs. Robinson said.
 
 ===Chinese===
-众人朝他转过身来。行长冷冷地打量他。「你又是谁？」
+众人朝他转过身来。行长冷冷地打量他。“你又是谁？”
 
-罗宾逊太太答话。「他是谢恩先生极力举荐来的新人。」
+罗宾逊太太答话。“他是谢恩先生极力举荐来的新人。”
 
-「哦。那你打算怎么把他弄出来，年轻人？」
+“哦。那你打算怎么把他弄出来，年轻人？”
 
-雨果沉吟地站了片刻。「用只有我一人知道的法子。我肯定办得到——但只有一个条件：你们全体离开这间屋子。」
+雨果沉吟地站了片刻。“用只有我一人知道的法子。我肯定办得到——但只有一个条件：你们全体离开这间屋子。”
 
-「荒唐！」罗宾逊太太说。
+“荒唐！”罗宾逊太太说。
 
 ===Original===
 The president’s mouth worked. He looked more sharply at Hugo. Then he rose. “Come on, everybody.” He spoke quietly to Hugo. “You have a nerve. How much time do you want?”
@@ -6650,11 +6638,11 @@ The president’s mouth worked. He looked more sharply at Hugo. Then he rose. �
 Hugo did not move until they had all gone. Then he locked the door behind them. He walked to the safe and rapped on it tentatively with his knuckles. He removed his coat and vest. He planted his feet against the steel sill under the door. He caught hold of the two handles, fidgeted with his elbows, drew a deep breath, and pulled. There was a resonant, metallic sound. Something gave. The edge of the seven-foot door moved outward and a miasma steamed through the aperture. Hugo changed his stance and took the door itself in his hands. His back bent. He pulled again. With a reverberating clang and a falling of broken steel it swung out. Hugo dragged the man who lay on the floor to a window that gave on a grated pit. He broke the glass with his fist. The clerk’s chest heaved violently; he panted, opened his eyes, and closed them tremblingly.
 
 ===Chinese===
-行长的嘴角抽动了几下。他更加锐利地打量雨果，随即站起身。「走吧，各位。」他又平静地对雨果说：「你倒有胆量。你要多少时间？」
+行长的嘴角抽动了几下。他更加锐利地打量雨果，随即站起身。“走吧，各位。”他又平静地对雨果说：“你倒有胆量。你要多少时间？”
 
-「五分钟。」
+“五分钟。”
 
-「只要五分钟。」行长一面走出这间屋子，一面低声念叨。
+“只要五分钟。”行长一面走出这间屋子，一面低声念叨。
 
 直到众人走净，雨果才动。随后他把他们身后的门锁上。他走到保险柜前，用指节试探地叩了叩。他脱下外衣和马甲，双脚抵住门下的钢槛。他攥住两个把手，胳膊肘挪了挪，深吸一口气，猛地一拉。一声铿然的金属巨响。有什么东西松了。七英尺高的柜门边缘向外挪动，一股浊气从缝隙里蒸腾而出。雨果换了站姿，双手抓住柜门本身。他的背弓起，再次发力。随着一声回荡的铿锵和碎钢的纷纷坠落，柜门整个荡开。雨果把躺在地上的人拖到一扇朝着带栅深坑的窗前，一拳砸碎玻璃。那管理员的胸膛剧烈起伏；他喘息着，睁开眼，又颤巍巍地闭上了。
 
@@ -6670,9 +6658,9 @@ The president was behind her. He looked at the handles of the vault, which had b
 ===Chinese===
 雨果穿回外衣和马甲，开了锁。门外的人一齐朝他涌来。
 
-「没事了，」雨果说，「他出来了。」
+“没事了，”雨果说，“他出来了。”
 
-罗宾逊太太扫了那管理员一眼，走向保险柜。「他把柜子毁了！」她尖声说。
+罗宾逊太太扫了那管理员一眼，走向保险柜。“他把柜子毁了！”她尖声说。
 
 行长跟在她身后。他看着金库那两个已被拗弯得像发夹似的把手，又俯身察看砸碎的门闩。然后他的目光移到雨果身上，眼里是一种深受震动的神情。
 
@@ -6686,13 +6674,13 @@ They indicated Hugo and he crossed the floor on tottering feet. “Thanks, miste
 The president touched his shoulder. “Come up to my office.” A doctor arrived. Several people left. Others stood around the demolished door.
 
 ===Chinese===
-管理员在抽泣。过了一会儿，他停下来。「是谁把我弄出来的？」
+管理员在抽泣。过了一会儿，他停下来。“是谁把我弄出来的？”
 
-众人指了指雨果，他便迈着摇摇晃晃的步子走过去。「多谢您，先生，」他可怜巴巴地说，「噢，我的老天，这是多了不起的事！我——我一看见您的手指头绕过来，就晕死过去了——」
+众人指了指雨果，他便迈着摇摇晃晃的步子走过去。“多谢您，先生，”他可怜巴巴地说，“噢，我的老天，这是多了不起的事！我——我一看见您的手指头绕过来，就晕死过去了——”
 
-「不碍事，」雨果打断他，「没事了，伙计。」
+“不碍事，”雨果打断他，“没事了，伙计。”
 
-行长碰了碰他的肩膀。「上我办公室来。」一位医生到了。几个人走了，其余的人围在那扇被砸烂的柜门旁。
+行长碰了碰他的肩膀。“上我办公室来。”一位医生到了。几个人走了，其余的人围在那扇被砸烂的柜门旁。
 
 ===Original===
 The president was alone when Hugo entered and sat down. He was cold and he eyed Hugo coldly. “How did you do that?”
@@ -6706,15 +6694,15 @@ Hugo shrugged. “That’s my secret, Mr. Mills.”
 “Some new explosive?”
 
 ===Chinese===
-雨果进屋落座时，行长独自一人。他神情冷淡，也用冷淡的目光打量雨果。「你是怎么做到的？」
+雨果进屋落座时，行长独自一人。他神情冷淡，也用冷淡的目光打量雨果。“你是怎么做到的？”
 
-雨果耸耸肩。「那是我的秘密，米尔斯先生。」
+雨果耸耸肩。“那是我的秘密，米尔斯先生。”
 
-「照我看，相当高明。」
+“照我看，相当高明。”
 
-「知道了诀窍就算不上什么。」雨果有些困惑。他对自己的一贯讳莫如深，正和天生的谦逊一起发生作用。
+“知道了诀窍就算不上什么。”雨果有些困惑。他对自己的一贯讳莫如深，正和天生的谦逊一起发生作用。
 
-「某种新炸药？」
+“某种新炸药？”
 
 ===Original===
 “Not exactly.”
@@ -6728,15 +6716,15 @@ Hugo chuckled. “No. All wrong.”
 “I don’t know.”
 
 ===Chinese===
-「不全是。」
+“不全是。”
 
-「电？磁？思维波？」
+“电？磁？思维波？”
 
-雨果轻笑。「不。全猜错了。」
+雨果轻笑。“不。全猜错了。”
 
-「换一只现代化的保险柜，你还办得到吗？」
+“换一只现代化的保险柜，你还办得到吗？”
 
-「不知道。」
+“不知道。”
 
 ===Original===
 President Mills rubbed his fingers on the mahogany desk. “I presume you were planning that for other purposes?”
@@ -6750,15 +6738,15 @@ President Mills rubbed his fingers on the mahogany desk. “I presume you were p
 “Danner. I’ll play up to this assumption of innocence. You have saved a man’s life. You are, of course, blushingly modest. But you have shown your hand rather clearly. Hmmm.” He smiled sardonically. “I read a book about a safecracker who opened a safe to get a child out﻿—at the expense of his liberty and position﻿—or at the hazard of them, anyhow. Maybe you have read the same book.”
 
 ===Chinese===
-米尔斯行长的手指在红木桌面上搓着。「我猜，你原本是打算把这本事派别的用场吧？」
+米尔斯行长的手指在红木桌面上搓着。“我猜，你原本是打算把这本事派别的用场吧？”
 
-「什么！」雨果说。
+“什么！”雨果说。
 
-「演得好。演得真像。我就顺着这套无辜的做派陪你说下去，这位——」
+“演得好。演得真像。我就顺着这套无辜的做派陪你说下去，这位——”
 
-「丹纳。」
+“丹纳。”
 
-「丹纳。我就顺着这套无辜的做派配合下去。你救了一条人命。你呢，当然是红着脸的谦谦君子。可你把自己的底牌亮得相当清楚了。唔。」他讥诮地一笑。「我读过一本书，讲一个撬保险柜的惯盗，为了救出一个孩子把柜子打开——赔上了自己的自由和地位——至少是冒着赔上这两样的风险。也许你也读过同一本书。」
+“丹纳。我就顺着这套无辜的做派配合下去。你救了一条人命。你呢，当然是红着脸的谦谦君子。可你把自己的底牌亮得相当清楚了。唔。”他讥诮地一笑。“我读过一本书，讲一个撬保险柜的惯盗，为了救出一个孩子把柜子打开——赔上了自己的自由和地位——至少是冒着赔上这两样的风险。也许你也读过同一本书。”
 
 ===Original===
 “Maybe,” Hugo answered icily.
@@ -6770,13 +6758,13 @@ President Mills rubbed his fingers on the mahogany desk. “I presume you were p
 “But this new stunt of yours. Well, until we find out what it is, we can’t let you go. This is business, Mr. Danner. It involves money, millions, the security of American finance, of the very nation. You will understand. Society cannot afford to permit a man like you to go at large until it has a thoroughly effective defence against you. Society must disregard your momentary sacrifice, momentary nobleness. Your process, unknown by us, constitutes a great social danger. I do not dare overlook it. I cannot disregard it even after the service you have done﻿—even if I thought you never intended to put it to malicious use.”
 
 ===Chinese===
-「也许吧。」雨果冷冷地答道。
+“也许吧。”雨果冷冷地答道。
 
-「撬保险柜的——搞爆破的，指头玩熟了刻度盘、耳朵听惯了转轮的——这些东西我们都对付得了，这位——」
+“撬保险柜的——搞爆破的，指头玩熟了刻度盘、耳朵听惯了转轮的——这些东西我们都对付得了，这位——”
 
-「丹纳。」
+“丹纳。”
 
-「可你这一手新绝活。这么说吧，在查清它到底是什么之前，我们不能放你走。这是公事，丹纳先生。它牵涉金钱，千百万的金钱，牵涉美国金融乃至整个国家的安全。你会理解的。在社会拥有一套万全之策来防范你之前，它担负不起让你这样的人逍遥法外的后果。社会必须无视你一时的牺牲、一时的高尚。你这套本领，我们一无所知，构成了巨大的社会危险。我不敢等闲视之。哪怕看在你立的这份功劳上——哪怕我认定你从不打算拿它去作恶——我也不能置之不理。」
+“可你这一手新绝活。这么说吧，在查清它到底是什么之前，我们不能放你走。这是公事，丹纳先生。它牵涉金钱，千百万的金钱，牵涉美国金融乃至整个国家的安全。你会理解的。在社会拥有一套万全之策来防范你之前，它担负不起让你这样的人逍遥法外的后果。社会必须无视你一时的牺牲、一时的高尚。你这套本领，我们一无所知，构成了巨大的社会危险。我不敢等闲视之。哪怕看在你立的这份功劳上——哪怕我认定你从不打算拿它去作恶——我也不能置之不理。”
 
 ===Original===
 Hugo’s thoughts were far away﻿—to the fort he had built when he was a child in Colorado, to the wagon he had lifted up, to the long, discouraging gauntlet of hard hearts and frightened eyes that his miracles had met with. His voice was wistful when, at last, he addressed the banker.
@@ -6792,13 +6780,13 @@ Hugo’s thoughts were far away﻿—to the fort he had built when he was a chil
 ===Chinese===
 雨果的思绪飘得很远——飘回他小时候在科罗拉多垒起的那座堡垒，飘回他掀起来的那辆篷车，飘回他的种种奇迹一路遭遇的那道漫长而令人灰心的夹道：一颗颗冷硬的心，一双双惊恐的眼。他终于开口对这位银行家说话时，声音里带着怅惘。
 
-「你打算怎么办？」
+“你打算怎么办？”
 
-「我不跟你绕弯子，丹纳。我打算死死抓住你不放，直到挖出那个秘密。而且我绝对不会有半分慈悲。话说得够直白了吧？」
+“我不跟你绕弯子，丹纳。我打算死死抓住你不放，直到挖出那个秘密。而且我绝对不会有半分慈悲。话说得够直白了吧？”
 
-「够直白了。」
+“够直白了。”
 
-「你可明白『第三级』逼供的分量？」
+“你可明白‘第三级’逼供的分量？”
 
 ===Original===
 “Not clearly.”
@@ -6810,13 +6798,13 @@ Hugo bowed sadly. The president pressed a button. Two policemen came into the ro
 “Come on.” Hugo rose and stood between them. He realized that the whole pantomime of his arrest was in earnest. For one brief instant the president was given a glimpse of a smile, a smile that worried him for a long time. He was so worried that he called McClaren on the telephone and added to his already abundant instructions.
 
 ===Chinese===
-「不很明白。」
+“不很明白。”
 
-「你会领教的——除非你放聪明点。」
+“你会领教的——除非你放聪明点。”
 
-雨果悲哀地躬了躬身。行长按下一个按钮。两名警察走进屋来。「我给麦克拉伦交代过了。」他说。
+雨果悲哀地躬了躬身。行长按下一个按钮。两名警察走进屋来。“我给麦克拉伦交代过了。”他说。
 
-「走吧。」雨果起身，站到两人中间。他明白，自己被逮捕这出哑剧是动真格的。行长在短短一瞬里瞥见了一抹微笑，一抹令他惴惴不安了许久的微笑。他不安到立刻打电话给麦克拉伦，往本来就已详尽万分的指令里又添了几条。
+“走吧。”雨果起身，站到两人中间。他明白，自己被逮捕这出哑剧是动真格的。行长在短短一瞬里瞥见了一抹微笑，一抹令他惴惴不安了许久的微笑。他不安到立刻打电话给麦克拉伦，往本来就已详尽万分的指令里又添了几条。
 
 ===Original===
 A handful of bystanders collected to watch Hugo cross from the bank to the steel patrol wagon. It moved forward and its bell sounded. The policemen had searched Hugo and now they sat dumbly beside him. He was handcuffed to both of them. Once he looked down at the nickel bonds and up at the dull faces. His eyebrows lifted a fraction of an inch.
@@ -6830,7 +6818,7 @@ Early in the evening of the second day the lights in the room were put out, a gl
 
 麦克拉伦队长（Captain McClaren）在一间被铁栅投下阴影的空屋里接了案。他是个肩膀厚实的红头发男人，一张松垮的嘴里叼着一根嚼烂了的湿牙签。他的眼睛是蓝色的，神气温和。他叫雨果脱得赤条条的，丢给他一套脏衣服。雨果独自在那间屋里待了三十个钟头，无食无水。那场煎熬的分量，远非看守们所能想象，但他以彻头彻尾的坚忍承受了下来。
 
-第二天傍晚刚到，屋里的灯被熄灭，一盏刺目的车头灯支在桌上，让他坐在灯前，桌子后面的男人们开始审问，嗓音竭力装出凶恶的腔调。他们问了好些问题，最后归结成一个：「你是怎么把那保险柜弄开的？」这句话冲他吼，又从灯光背后的黑暗里冲他嘶哑地低语，直到这句话在他脑子里嗡嗡震响，直到他发狂似的等着它下一遍砸下来，直到汗水在他额头上闪亮、他虚弱得直想呕吐。他的头炸裂似的疼，心口狂跳。黎明时分他们歇了手，给他一杯水，他一饮而尽，又给他一剂蓖麻油，他任由他们灌进嘴里。几个钟头后，他们重新开始。直到入夜他们才罢休。
+第二天傍晚刚到，屋里的灯被熄灭，一盏刺目的车头灯支在桌上，让他坐在灯前，桌子后面的男人们开始审问，嗓音竭力装出凶恶的腔调。他们问了好些问题，最后归结成一个：“你是怎么把那保险柜弄开的？”这句话冲他吼，又从灯光背后的黑暗里冲他嘶哑地低语，直到这句话在他脑子里嗡嗡震响，直到他发狂似的等着它下一遍砸下来，直到汗水在他额头上闪亮、他虚弱得直想呕吐。他的头炸裂似的疼，心口狂跳。黎明时分他们歇了手，给他一杯水，他一饮而尽，又给他一剂蓖麻油，他任由他们灌进嘴里。几个钟头后，他们重新开始。直到入夜他们才罢休。
 
 ===Original===
 The remnant of Hugo’s clenched sanity was dumbfounded at what followed after that. They beat his face with fists that shot from the blackness. They threw him to the floor and kicked him. When his skin did not burst and he did not bleed, they beat and kicked more viciously. They lashed him with rubber hoses. They twisted his arms as far as they could﻿—until the bones of an ordinary man would have become dislocated.
@@ -6854,15 +6842,15 @@ McClaren put the iron back. “You will, eh?”
 “I shan’t tell you, McClaren; I’ll show you. And may God have mercy on your filthy soul.”
 
 ===Chinese===
-「等等。我说。」
+“等等。我说。”
 
-麦克拉伦放回烙铁。「肯说了，嗯？」
+麦克拉伦放回烙铁。“肯说了，嗯？”
 
-「不。」
+“不。”
 
-「哦，不肯说。」
+“哦，不肯说。”
 
-「我不告诉你，麦克拉伦；我做给你看。愿上帝怜悯你那肮脏的灵魂。」
+“我不告诉你，麦克拉伦；我做给你看。愿上帝怜悯你那肮脏的灵魂。”
 
 ===Original===
 There were six men in the room. Hugo looked from one to another. He could tolerate nothing more; he had followed the course of President Mills’s social theory far enough to be surfeited with it. There was decision in his attitude, and not one of the six men who had worked his torment in relays could have failed to feel the chill of that decision. They stood still. McClaren’s voice rang out: “Cover him, boys.”
@@ -6876,13 +6864,13 @@ Hugo stretched. His bonds burst; the chair on which he sat splintered to kindlin
 McClaren was frozen still. Hugo walked to the wall of the jail and stabbed his fist through it. Brick and mortar burst out on the other side and fell into the cinder yard. Hugo kicked and lashed with his fists. A large hole opened. Then he turned to the men. They broke toward the door, but he caught them one by one﻿—and one by one he knocked them unconscious. That much was for his own soul. Only McClaren was left. He carried McClaren to the hole and dropped him into the yard. He wrenched open the iron gate and walked out on the street, holding the policeman by the arm. McClaren fainted twice and Hugo had to keep him upright by clinging to his collar. It was dark. He hailed a cab and lifted the man in.
 
 ===Chinese===
-屋里有六个人。雨果逐一看过他们。他再也不能忍受任何东西了；米尔斯行长的社会学说这一套，他已经领教到反胃。他的姿态里透着决断，那六个轮班折磨他的人，没有一个感觉不到那决断中的寒意。他们僵立不动。麦克拉伦的声音响了起来：「枪口对准他，弟兄们。」
+屋里有六个人。雨果逐一看过他们。他再也不能忍受任何东西了；米尔斯行长的社会学说这一套，他已经领教到反胃。他的姿态里透着决断，那六个轮班折磨他的人，没有一个感觉不到那决断中的寒意。他们僵立不动。麦克拉伦的声音响了起来：“枪口对准他，弟兄们。”
 
 雨果伸展了一下身躯。绑缚他的绳索应声绷断；他坐着的椅子碎成劈柴。六支左轮同时吐出火舌。雨果只觉子弹的叮刺。六个弹仓打了个空。屋里烟涡回旋。一阵难堪的寂静。
 
-「现在，」雨果温和地说，「我来演示一下我是怎么打开那保险柜的。」
+“现在，”雨果温和地说，“我来演示一下我是怎么打开那保险柜的。”
 
-「基督救救我们。」其中一人划着十字，喃喃低语。
+“基督救救我们。”其中一人划着十字，喃喃低语。
 
 麦克拉伦僵在了原地。雨果走到监狱的墙边，一拳捅穿了它。砖石和灰浆在另一面炸开，落进煤渣场。雨果拳打脚踢。一个大洞豁然而开。随后他转身面向那几个男人。他们夺路冲向房门，却被他一个个抓住——又一个接一个被打得不省人事。这一份，是给他自己的灵魂一个交代。只剩下麦克拉伦。他把麦克拉伦扛到洞口，撂进院子里。他拧开铁门，抓着那警察的胳膊走上大街。麦克拉伦昏过去两回，雨果只得揪住他的领子把他架直。天已黑透。他叫住一辆出租车，把那人塞了进去。
 
@@ -6898,13 +6886,13 @@ McClaren came to. They bumped along for miles and he did not dare to speak. The 
 The taxi was on a smooth turnpike. It made swift time. Twice Hugo satisfied the driver that the direction was all right. At last, on a deserted stretch, Hugo called to the driver to stop. McClaren thought that he was going to die. He did not plead. Hugo still held him by the arm and helped him from the cab.
 
 ===Chinese===
-「往城外开。」雨果说。
+“往城外开。”雨果说。
 
 麦克拉伦缓过神来。车子颠簸着走出好多英里，他不敢开口。公寓楼渐渐稀落。街灯消失了。他们穿过一片林地，又隆隆驶过一座小镇。
 
-「你到底是什么人？」麦克拉伦说。
+“你到底是什么人？”麦克拉伦说。
 
-「我只是个普通人，麦克拉伦——一个要给你上一课的普通人。」
+“我只是个普通人，麦克拉伦——一个要给你上一课的普通人。”
 
 出租车驶上了平坦的收费公路，跑得飞快。雨果两次让司机放心，说方向没错。最后，在一段荒无人迹的路上，雨果招呼司机停车。麦克拉伦以为自己要死了。他没有求饶。雨果仍抓着他的胳膊，扶他下了车。
 
@@ -6920,15 +6908,15 @@ With trembling fingers McClaren produced the bill. He put the remainder of his m
 “McClaren,” he said soberly, “here’s your lesson. I just happen to be the strongest man in the world. Never tell anybody that. And don’t tell anyone where I took you tonight﻿—wherever it is. I shan’t be here anyway. If you tell either of those two things, I’ll eat you. Actually. There was a poor devil smothering in that safe and I yanked it open and dragged him out. As a reward you and your dirty scavengers were put to work on me. If I weren’t as merciful as God Himself, you’d all be dead. Now, that’s your lesson. Keep your mouth shut. Here is the final parable.”
 
 ===Chinese===
-「身上带钱了吗？」雨果问。
+“身上带钱了吗？”雨果问。
 
-「二十块上下。」
+“二十块上下。”
 
-「给我五块。」
+“给我五块。”
 
 麦克拉伦哆哆嗦嗦地掏出那张票子，又下意识地把剩下的钱塞回口袋。出租车司机瞧着这一幕，雨果只当没看见。
 
-「麦克拉伦，」他正色道，「这就是给你的教训。我碰巧是世上最强的人。这话永远别对任何人讲。也别对任何人说今晚我把你带到了哪儿——不管这是哪儿。反正我也不会留在这儿。这两件事你要是说漏一件，我就把你生吞了。真吞。那保险柜里有个可怜的家伙眼看要闷死，我把它拽开，把他拖了出来。作为报答，你和你那群肮脏的食腐走狗被派来收拾我。要不是我像上帝本人一样慈悲，你们早就死绝了。好了，这就是你的教训。管住你的嘴。最后还有一则寓言。」
+“麦克拉伦，”他正色道，“这就是给你的教训。我碰巧是世上最强的人。这话永远别对任何人讲。也别对任何人说今晚我把你带到了哪儿——不管这是哪儿。反正我也不会留在这儿。这两件事你要是说漏一件，我就把你生吞了。真吞。那保险柜里有个可怜的家伙眼看要闷死，我把它拽开，把他拖了出来。作为报答，你和你那群肮脏的食腐走狗被派来收拾我。要不是我像上帝本人一样慈悲，你们早就死绝了。好了，这就是你的教训。管住你的嘴。最后还有一则寓言。”
 
 ===Original===
 Still holding the policeman’s arm, he walked to the taxi and, to the astonishment of the driver, gripped the axle in one hand, lifted up the front end like a derrick, and turned the entire car around. He put McClaren in the back seat.
@@ -6942,11 +6930,11 @@ The red lamp of the cab vanished. Hugo turned in the other direction and began t
 ===Chinese===
 他仍抓着那警察的胳膊，走到出租车前，令司机目瞪口呆的是，他单手攥住车轴，像起重机似的吊起车头，把整辆车调了个方向。他把麦克拉伦放进后座。
 
-「别忘了，麦克拉伦。」又对司机说：「回到你捎我们上车的地方。后座上那位爷会乐意掏钱的。」
+“别忘了，麦克拉伦。”又对司机说：“回到你捎我们上车的地方。后座上那位爷会乐意掏钱的。”
 
 出租车的红色尾灯消失了。雨果转身朝另一个方向，大步腾跃地奔跑起来。到了一座镇子，他才放慢脚步。一家通宵餐馆亮着灯。雨果掏出那张五块的票子。
 
-「给我一桶水——再煎上五块牛排。五块。」
+“给我一桶水——再煎上五块牛排。五块。”
 
 ## XIX / 第十九章
 
@@ -7010,29 +6998,29 @@ Hugo paused. The notion of finding employment somewhere in the country had been 
 
 雨果驻足打量这座安宁的宅邸。一个男人从一扇仓门里快步走出。他看见了雨果，便停下脚步，手里握着一把铁锹。他先是朝屋子那边去，中途却变了主意，撂下铁锹，朝雨果走来。
 
-「找活儿干吗，老弟？」
+“找活儿干吗，老弟？”
 
-雨果笑了。「呃——是啊。」
+雨果笑了。“呃——是啊。”
 
-「懂牛吗？」
+“懂牛吗？”
 
-「我是在农乡长大的。」
+“我是在农乡长大的。”
 
-「好。」他把雨果上上下下细细打量了一番。「我按一星期八块钱试用你，包住，包吃。」他推开了院门。
+“好。”他把雨果上上下下细细打量了一番。“我按一星期八块钱试用你，包住，包吃。”他推开了院门。
 
 雨果迟疑着。到乡间某处找个活计的念头早已在他心里生了根，如今这老庄园的魅力如奇迹一般自己送上门来，他却纳闷自己为何还要观望，哪怕只观望这一下。那人把门整个推开；他干练、沉稳、直率。
 
-「我姓凯恩——拉尔夫·凯恩。我们这儿养的是纯种根西牛。眼下正缺一个帮工。」
+“我姓凯恩——拉尔夫·凯恩。我们这儿养的是纯种根西牛。眼下正缺一个帮工。”
 
-「明白了。」雨果说。
+“明白了。”雨果说。
 
-「要是你干得让人满意，过一个礼拜，我可以把八块加到十块。」
+“要是你干得让人满意，过一个礼拜，我可以把八块加到十块。”
 
-「我倒不是在考虑工钱——」
+“我倒不是在考虑工钱——”
 
-「什么？」
+“什么？”
 
-「我倒不是在考虑工钱。」
+“我倒不是在考虑工钱。”
 
 ===Original===
 “Oh! Come in. Try it.” An eagerness was apparent in his tone. While Hugo still halted on a knoll of indecision, a woman opened the French windows which lined one façade of the house and stepped down from the porch. She was very tall and very slender. Her eyes were slaty blue and there was a delicate suggestion—almost an apparition—of grey in her hair.
@@ -7058,27 +7046,27 @@ She glanced at her husband and returned her attention inquisitively to Hugo. “
 Cane frowned nervously, walked to his wife, and nodded with averted face. Then he addressed Hugo: “You can sleep in the barn. We have quarters there. I don’t think we’ll be in for any more cold weather. If you’ll come with me now, I’ll start you right in.”
 
 ===Chinese===
-「哦！进来吧。试试看。」他的口气里透着明显的热切。雨果还站在犹豫不决的小丘上，一个女人已推开沿房子一面排开的落地长窗，从门廊上走了下来。她个子很高，很瘦。眼睛是板岩般的蓝色，头发里隐隐透出——几乎可说是显形出——一缕灰意。
+“哦！进来吧。试试看。”他的口气里透着明显的热切。雨果还站在犹豫不决的小丘上，一个女人已推开沿房子一面排开的落地长窗，从门廊上走了下来。她个子很高，很瘦。眼睛是板岩般的蓝色，头发里隐隐透出——几乎可说是显形出——一缕灰意。
 
-「什么事，拉尔夫？」她的声音清冷，压得很低。
+“什么事，拉尔夫？”她的声音清冷，压得很低。
 
-「这是我太太。」凯恩说。
+“这是我太太。”凯恩说。
 
-「我姓丹纳。」
+“我姓丹纳。”
 
-凯恩解释道：「我看见这人站在院门边，现在正要雇他。」
+凯恩解释道：“我看见这人站在院门边，现在正要雇他。”
 
-「明白了。」她说。她望着雨果。她眼睛里那清澈的质地倏地闪过一丝内心的什么——或许是惊异，或许是一闪而逝的欢喜。「您是在找活儿干？」
+“明白了。”她说。她望着雨果。她眼睛里那清澈的质地倏地闪过一丝内心的什么——或许是惊异，或许是一闪而逝的欢喜。“您是在找活儿干？”
 
-「是的。」雨果回答。
+“是的。”雨果回答。
 
-凯恩赶忙说：「我给他开了每周八块，外加食宿，罗珊妮。」
+凯恩赶忙说：“我给他开了每周八块，外加食宿，罗珊妮。”
 
-她瞥了丈夫一眼，又把探询的目光转回雨果身上。「您愿意干吗？」
+她瞥了丈夫一眼，又把探询的目光转回雨果身上。“您愿意干吗？”
 
-「我试试吧。」
+“我试试吧。”
 
-凯恩不安地皱起眉，走到妻子身旁，侧着脸点了点头。然后他对雨果说：「你就睡在谷仓里。那儿有住处。我想不会再遇上冷天了。你现在要是跟我来，我这就让你上工。」
+凯恩不安地皱起眉，走到妻子身旁，侧着脸点了点头。然后他对雨果说：“你就睡在谷仓里。那儿有住处。我想不会再遇上冷天了。你现在要是跟我来，我这就让你上工。”
 
 ===Original===
 Until noon Hugo cleaned stables. There were two dozen cows—animals that would have seemed beautiful to a rustic connoisseur—and one lordly bull with malignant horns and bloodshot eyes. He shoveled the pungent and not offensive debris into a wheelbarrow and transferred it to a dung-heap that sweated with internal humidity. At noon Cane came into the barn.
@@ -7098,15 +7086,15 @@ The room in the barn was bare: four board walls, a board ceiling and floor, an i
 ===Chinese===
 直到晌午，雨果都在清理牛棚。棚里有二十四头母牛——在乡间的行家眼里本该算是漂亮的牲口——还有一头气派威严的公牛，生着一双凶恶的角和一双布满血丝的眼。他把那些气味刺鼻却并不讨嫌的污物铲进手推车，运到一堆正冒着内里湿气的粪堆上。晌午时，凯恩走进谷仓。
 
-「不错。」他说，打量着被雨果的勤快刮得近乎精光的地面。「午饭好了。你在厨房吃。」
+“不错。”他说，打量着被雨果的勤快刮得近乎精光的地面。“午饭好了。你在厨房吃。”
 
 雨果又见到了那女人。她正对着炉灶操劳，头发凌乱，一条沾着污渍的围裙罩着她修长的身子。他明白了他们没有仆人，他们三个人便是这庄园的全部人丁——然而这里游荡着久远往昔的层层暗影、数不清的暗影，有几个那样的幽灵已经爬进了罗珊妮板岩色的眼睛。她把自己和丈夫的午饭端进前屋，留他一个人在轻柔的寂静中用餐。
 
-午饭后凯恩又来问他。「会犁地吗？」
+午饭后凯恩又来问他。“会犁地吗？”
 
-「好些年没摸了——不过我想还行。」
+“好些年没摸了——不过我想还行。”
 
-「好。我有一组牲口。咱们上北边地块去。玉米不几天就得下种了。」
+“好。我有一组牲口。咱们上北边地块去。玉米不几天就得下种了。”
 
 谷仓里的那间屋子光秃秃的：四面木板墙，木板的天花板和地板，一张铁架床，几条毯子，脚底下透上来牛的声响和气味。雨果睡得无梦，一觉醒来，饥肠辘辘。
 
@@ -7132,17 +7120,17 @@ That was one thing that would make the tribulation in her eyes. Hugo wished that
 
 凯恩开着旅行车进城，带着要买的物件回来了。他把东西交给雨果。
 
-「谢谢。」雨果说。
+“谢谢。”雨果说。
 
-凯恩呵呵一笑，薄嘴唇咧得老大。「不客气，丹纳。说实在的，这钱等于存进了我的银行。」
+凯恩呵呵一笑，薄嘴唇咧得老大。“不客气，丹纳。说实在的，这钱等于存进了我的银行。”
 
-「存进你的银行？」
+“存进你的银行？”
 
-「当然。我在这儿住了多年，杂货铺给我九折。可我照原价跟你算——自然啰。」
+“当然。我在这儿住了多年，杂货铺给我九折。可我照原价跟你算——自然啰。”
 
-「自然。」雨果附和道。
+“自然。”雨果附和道。
 
-这便是使她眼中含着忧苦的种种缘由之一。雨果但愿自己能与这两个人在另一种境遇里相识，那样他便能得知他们的真相。显而易见，他们受过教育、有学识、有教养。凯恩有次提起过在英国养牛的事，罗珊妮做豌豆的手法则是在法国学的。「Petits pois au beurre（黄油豌豆）。」她当时低声念道——口音无懈可击。
+这便是使她眼中含着忧苦的种种缘由之一。雨果但愿自己能与这两个人在另一种境遇里相识，那样他便能得知他们的真相。显而易见，他们受过教育、有学识、有教养。凯恩有次提起过在英国养牛的事，罗珊妮做豌豆的手法则是在法国学的。“黄油豌豆（*Petits pois au beurre*）。”她当时低声念道——口音无懈可击。
 
 ===Original===
 Then the week had passed and there had been no mention of the advance in wages. For himself, Hugo did not care. But it was easy to see why no one had been working on the place when Hugo arrived, why they were eager to hire a transient stranger.
@@ -7170,29 +7158,29 @@ Later in the day he said to Cane: “If you will want me to drive the station wa
 “I see,” Cane answered calmly. “Trying to get a license out of me. Well, you’re out of luck. You probably won’t be needed as a chauffeur again for the next year. If you are, you’ll drive without a license, and drive damn carefully, too, because any fines or any accidents would come out of your wages.”
 
 ===Chinese===
-接着一星期过去，预支工钱的事却再没人提起。对他自己，雨果并不在意。但为什么雨果来时庄上没有一个雇工、为什么他们急急忙忙雇下一个过路的生人，那是不难看出来的。
+接着一个星期过去了，加工钱的事却再没人提起。对他自己，雨果并不在意。但为什么雨果来时庄上没有一个雇工、为什么他们急急忙忙雇下一个过路的生人，那是不难看出来的。
 
 他从杂货铺一个店员的嘴里，证实了自己早已猜到的一部分。有一头母牛病了。凯恩先生没法自己进城（凯恩太太呢，看样子从不离开那宅子和宅子四围），他们便差了雨果去。
 
-「你在凯恩家干活？」店员曾这样问他。
+“你在凯恩家干活？”店员曾这样问他。
 
-「是。」
+“是。”
 
-「怪人。」
+“怪人。”
 
-雨果拐着弯儿答话。「他们在这儿住得久吗？」
+雨果拐着弯儿答话。“他们在这儿住得久吗？”
 
-「久？罗珊妮·凯恩娘家原是毕晓普家。那栋房子，还有房子前头的那栋，都是毕晓普家盖的——早在十八世纪。他们有的是钱。我猜如今也还有，只是凯恩抠得不肯花。」那小伙子的神气没有一点鬼祟；他讲的显然是村里人尽皆知的闲话。「没错，先生，抠得很。连个女佣都不给她雇。可她爹娘还在的时候，年年去欧洲，一人跟前一个女佣，『哎呀亲爱的，别跟我说这条裙子你已经穿过一回了！赶紧脱下来，再也别穿了。』」这句笑话是讲凯恩家掌故的固定套路，店员心领神会地嗤嗤笑了。「没错，先生。哪天你赶上我不忙着配星期五的订单，下来一趟，我给你讲讲老凯恩的一些事，保准叫你反胃。」
+“久？罗珊妮·凯恩娘家原是毕晓普家。那栋房子，还有房子前头的那栋，都是毕晓普家盖的——早在十八世纪。他们有的是钱。我猜如今也还有，只是凯恩抠得不肯花。”那小伙子的神气没有一点鬼祟；他讲的显然是村里人尽皆知的闲话。“没错，先生，抠得很。连个女佣都不给她雇。可她爹娘还在的时候，年年去欧洲，一人跟前一个女佣，‘哎呀亲爱的，别跟我说这条裙子你已经穿过一回了！赶紧脱下来，再也别穿了。’”这句笑话是讲凯恩家掌故的固定套路，店员心领神会地嗤嗤笑了。“没错，先生。哪天你赶上我不忙着配星期五的订单，下来一趟，我给你讲讲老凯恩的一些事，保准叫你反胃。”
 
 雨果接过他的包裹，放在身旁的座位上，开车回到那栋绿色大宅。
 
-当天晚些时候，他对凯恩说：「要是往后常要我开这辆旅行车，我该有张驾照。」
+当天晚些时候，他对凯恩说：“要是往后常要我开这辆旅行车，我该有张驾照。”
 
-「去办吧。自己办一张。」
+“去办吧。自己办一张。”
 
-「我眼下掏不出这个钱，再说这完全是为了你，我想——」
+“我眼下掏不出这个钱，再说这完全是为了你，我想——”
 
-「明白了。」凯恩不动声色地答道。「想方设法让我出钱给你办驾照。哼，你打错算盘了。往后一年多半用不着你再当司机。真用得着，你就无照开，还得给我小心在意地开，因为不管罚金还是事故，一概从你工钱里扣。」
+“明白了。”凯恩不动声色地答道。“想方设法让我出钱给你办驾照。哼，你打错算盘了。往后一年多半用不着你再当司机。真用得着，你就无照开，还得给我小心在意地开，因为不管罚金还是事故，一概从你工钱里扣。”
 
 ===Original===
 Hugo received the insult unmoved. He wondered what Cane would say if he smashed the car and made an escape. He knew he would not do it; the whole universe appeared so constructed that men like Cane inevitably avoided their desserts.
@@ -7216,13 +7204,13 @@ She glanced in the direction her husband had taken and hurried to the kitchen, r
 
 一天，米德尔敦有个人请凯恩先生过府一叙，说是可能要买三头牛。凯恩的牛，养得人力照管最足、额外开销最少。他在牛身上获利颇丰，平日总是一头一头地出手。一桩三头齐卖的买卖在望，他兴奋得差不多有一整天的欢快，简直称得上慷慨了。他喜滋滋地驾车出发——不坐轿车，坐旅行车，因为旅行车更省油。
 
-对雨果来说，那是充满奇趣的一天。凯恩把车驶出宅子时，罗珊妮正站在车道旁。她走向谷仓，用一种异样激动的声音对雨果说：「丹纳先生，今天上午您能匀出一两个钟头，帮我到林子里采些花儿吗？」
+对雨果来说，那是充满奇趣的一天。凯恩把车驶出宅子时，罗珊妮正站在车道旁。她走向谷仓，用一种异样激动的声音对雨果说：“丹纳先生，今天上午您能匀出一两个钟头，帮我到林子里采些花儿吗？”
 
-「当然可以。」
+“当然可以。”
 
 她朝丈夫离去的方向望了一眼，快步进了厨房，不多时拿着两只篮子和一把小铲子回来。他随她上了大路。他们拐上一条荒草没径的小路，拨开灌木丛，几分钟后到了一口池塘边。塘边密密地长满灌木和水草，上首几棵枯树僵直地举着别扭的臂膀，蜻蜓贴着温热的褐色水面掠过。
 
-「我小时候常来这儿玩。」她说。「还是老样子。」她穿着一身蓝裙子；树枝拂乱了她的头发；她看上去比他以往见到的任何时候都更有生气。
+“我小时候常来这儿玩。”她说。“还是老样子。”她穿着一身蓝裙子；树枝拂乱了她的头发；她看上去比他以往见到的任何时候都更有生气。
 
 ===Original===
 “It’s charming,” Hugo answered.
@@ -7242,21 +7230,21 @@ They sat down. This was a new emotion—a paradoxical emotion for him. He had co
 “You’re a strange man,” she said finally.
 
 ===Chinese===
-「真美。」雨果答道。
+“真美。”雨果答道。
 
-「早先四下里有一条小路能兜一圈——入水口那儿垫着踏脚石过溪。还有那边，那些松树底下，有几株兰花。我一直想把它们移回家去。我想我能养得活。当然，眼下这时节移什么都不是时候——可我难得有这么一回机会。我都记不清上一回是什么时候——什么时候——」
+“早先四下里有一条小路能兜一圈——入水口那儿垫着踏脚石过溪。还有那边，那些松树底下，有几株兰花。我一直想把它们移回家去。我想我能养得活。当然，眼下这时节移什么都不是时候——可我难得有这么一回机会。我都记不清上一回是什么时候——什么时候——”
 
-他一惊，意识到她就要哭了。她把头扭开，凝望那面绿墙。「我想是打这儿走。」她声音发颤地说。
+他一惊，意识到她就要哭了。她把头扭开，凝望那面绿墙。“我想是打这儿走。”她声音发颤地说。
 
 他们沿着一条依稀可辨的小径走；径上有鹿的蹄印，还有别的野兽的痕迹，正是它们的脚把这条路踩得尚可通行。又热又潮，他们只得在纠结的枝条下深深弯着腰往前挪。几乎是一转眼，他们钻进了一片白松林。他们直起身环顾：风在高高的树梢间沙沙作响，脚下的地是一张柔软的地毯；湖水映出的是天空的蓝，而不是湖底软泥的褐。
 
-「咱们歇一会儿吧。」她说。接着又说：「我总觉得松林像座大教堂。我在哪儿读到过，说哥特式建筑就是受了松树的启发。你看是真的吗？」
+“咱们歇一会儿吧。”她说。接着又说：“我总觉得松林像座大教堂。我在哪儿读到过，说哥特式建筑就是受了松树的启发。你看是真的吗？”
 
-「还有莲花与科林斯柱式呢。」雨果答道。
+“还有莲花与科林斯柱式呢。”雨果答道。
 
 他们坐了下来。这是一种新的情感——于他是一种自相矛盾的情感。他来到一座失谐的圣所，尽可以同时期待悲剧与销魂。眼前就是罗珊妮本人，一件藏匿着的美物，其中囚禁着诸般美。她正在丈夫冷霜般的陪伴与幽居中老去。她的胃口还旺盛，吃的却是没有牙齿的梦之食。这层人人得见；唯独缘由隐而不显。他痛切地感到一个时辰正在逼近，一个幻象显现的时刻迫在眉睫。
 
-「你是个怪人。」她终于开口。
+“你是个怪人。”她终于开口。
 
 ===Original===
 That was to be the password. “Yes?”
@@ -7286,37 +7274,37 @@ She laughed. “I knew you could do it! That’s one of them. I found out you ha
 “What is it for, Roseanne?”
 
 ===Chinese===
-这句便是口令。「是吗？」
+这句便是口令。“是吗？”
 
-「我每天都从厨房的窗户看你。」她的郁结此刻散了，说起话来带着一种朦胧的兴奋。
+“我每天都从厨房的窗户看你。”她的郁结此刻散了，说起话来带着一种朦胧的兴奋。
 
-「是吗？」
+“是吗？”
 
-「咱们假装一会儿，你介意吗？」
+“咱们假装一会儿，你介意吗？”
 
-「求之不得。」
+“求之不得。”
 
-「那咱们就假装这是一条魔毯，咱们已经飞离了尘世，除了玩耍再没有别的事可做。玩耍。」她若有所思地重复了一遍。「我来当罗珊妮，你来当雨果。你知道，我是从那些信里查出你名字的。我还查出了你的许多事。不是什么出生、职业、父亲名字之类的硬事实；只是——一些东西。」
+“那咱们就假装这是一条魔毯，咱们已经飞离了尘世，除了玩耍再没有别的事可做。玩耍。”她若有所思地重复了一遍。“我来当罗珊妮，你来当雨果。你知道，我是从那些信里查出你名字的。我还查出了你的许多事。不是什么出生、职业、父亲名字之类的硬事实；只是——一些东西。”
 
-他当时也放开了些。「什么样的东西，罗珊妮？」
+他当时也放开了些。“什么样的东西，罗珊妮？”
 
-她笑了。「我就知道你办得到！这就是其中之一。我发觉你有一个灵魂。灵魂连在牛棚马圈里也藏不住。你有一天对着芍药出神，第二天又逗小狗玩。从某个方面说——雨果——你当农工是失败的。」
+她笑了。“我就知道你办得到！这就是其中之一。我发觉你有一个灵魂。灵魂连在牛棚马圈里也藏不住。你有一天对着芍药出神，第二天又逗小狗玩。从某个方面说——雨果——你当农工是失败的。”
 
-「失败的？」
+“失败的？”
 
-「彻底砸锅的那种。你从来不犯语法错误。」她瞧见他的惊讶，又笑起来。「还有你的做派——还有，你听得懂法文。瞧——魔毯正把咱们越带越高、越带越远。多有意思！你是雇工，我是农妇，一转眼——咱们成了——」
+“彻底砸锅的那种。你从来不犯语法错误。”她瞧见他的惊讶，又笑起来。“还有你的做派——还有，你听得懂法文。瞧——魔毯正把咱们越带越高、越带越远。多有意思！你是雇工，我是农妇，一转眼——咱们成了——”
 
-「王子和公主？」
+“王子和公主？”
 
-「一点儿不错。我不装假，我好奇得很——好奇得近乎病态。可我也不会发问，因为魔毯不是派这个用场的。」
+“一点儿不错。我不装假，我好奇得很——好奇得近乎病态。可我也不会发问，因为魔毯不是派这个用场的。”
 
-「那它派什么用场，罗珊妮？」
+“那它派什么用场，罗珊妮？”
 
 ===Original===
 “To get away from the world, silly. And now—there’s a look about you. When I was a little girl, my father was a great man, and many great men used to come to our house. I know what the frown of power is and the attitude of greatness. You have them—much more than any pompous old magnate I ever laid eyes on. The way you touch things and handle them, the way you square your shoulders. Sometimes I think you’re not real at all and just an imaginary knight come to storm my castle. And sometimes I think you’re a very famous man whose afternoon walk just has been extended for a few months. The first thought frightens me, and the second makes me wonder why I haven’t seen your picture in the Sunday rotogravures.”
 
 ===Chinese===
-「为了逃离尘世呀，傻孩子。再说——你身上有一种气派。我还是小姑娘的时候，我父亲是位大人物，许多大人物常到我们家来。权势的蹙眉是什么样、伟人的仪度是什么样，我都认得。你有这两样——比我见过的任何一位妄自尊大的老财阀都浓得多。你触摸东西、摆弄东西的样子，你端平肩膀的样子。有时候我想，你压根儿不是真的，不过是一位凭空想出来的骑士，前来攻打我的城堡。有时候我又想，你是位鼎鼎大名的人物，午后的一次散步恰好延长了几个月。头一个念头叫我害怕，后一个念头叫我不明白，怎么星期天的画报上从没见过你的照片。」
+“为了逃离尘世呀，傻孩子。再说——你身上有一种气派。我还是小姑娘的时候，我父亲是位大人物，许多大人物常到我们家来。权势的蹙眉是什么样、伟人的仪度是什么样，我都认得。你有这两样——比我见过的任何一位妄自尊大的老财阀都浓得多。你触摸东西、摆弄东西的样子，你端平肩膀的样子。有时候我想，你压根儿不是真的，不过是一位凭空想出来的骑士，前来攻打我的城堡。有时候我又想，你是位鼎鼎大名的人物，午后的一次散步恰好延长了几个月。头一个念头叫我害怕，后一个念头叫我不明白，怎么星期天的画报上从没见过你的照片。”
 
 ===Original===
 Hugo’s shoulders shook. “Poor Princess Roseanne. And what do I think about you, then—”
@@ -7344,29 +7332,29 @@ She took a brittle pine twig and dug in the mould of the needles until it broke.
 “Like the nursery of the Titans, I think,” she said softly, and Hugo shuddered. The instinct had been too true.
 
 ===Chinese===
-雨果的双肩耸动起来。「可怜的罗珊妮公主。那么，我又怎么想你呢——」
+雨果的双肩耸动起来。“可怜的罗珊妮公主。那么，我又怎么想你呢——”
 
-她举起一只手。「别说出来，雨果。我会难过的。毕竟，我这一生——」
+她举起一只手。“别说出来，雨果。我会难过的。毕竟，我这一生——”
 
-「也许并不是看上去的那样。」
+“也许并不是看上去的那样。”
 
-她拈起一根脆生生的松枝，在针叶沤成的腐土里抠挖着，直到枝条折断。「拉尔夫——从前不是这样的。他原本是个化学家。后来——战争来了。他在那边，一发炮弹——」
+她拈起一根脆生生的松枝，在针叶沤成的腐土里抠挖着，直到枝条折断。“拉尔夫——从前不是这样的。他原本是个化学家。后来——战争来了。他在那边，一发炮弹——”
 
-「啊。」雨果说。「在那之前你就爱他了吗？」
+“啊。”雨果说。“在那之前你就爱他了吗？”
 
-「在那之前我已经许配给他了。可战争把他变成了另一个人。日子难过啊。」
+“在那之前我已经许配给他了。可战争把他变成了另一个人。日子难过啊。”
 
-「魔毯。」他温柔地应道。「魔毯——」
+“魔毯。”他温柔地应道。“魔毯——”
 
-「我差点儿从毯子上摔下去，那可就要摔疼了，是不是？」
+“我差点儿从毯子上摔下去，那可就要摔疼了，是不是？”
 
-「一桩恩惠换一桩恩惠。我不是大人物，但我盼着有朝一日成为大人物。我身上有一样东西，我想那算是天赋。就说到这儿为止吧。那些信是我父亲和母亲写来的——在科罗拉多。」
+“一桩恩惠换一桩恩惠。我不是大人物，但我盼着有朝一日成为大人物。我身上有一样东西，我想那算是天赋。就说到这儿为止吧。那些信是我父亲和母亲写来的——在科罗拉多。”
 
-「我从没见过科罗拉多。」
+“我从没见过科罗拉多。”
 
-「那地方大——」
+“那地方大——”
 
-「我想，像泰坦巨神们的育儿室。」她轻声说。雨果打了个寒噤。这直觉太灵验了。
+“我想，像泰坦巨神们的育儿室。”她轻声说。雨果打了个寒噤。这直觉太灵验了。
 
 ===Original===
 Her eyes were suddenly stormy. “I feel old enough to mother you, Hugo. And yet, since you came, I’ve been a little bit in love with you. It doesn’t matter, does it?”
@@ -7396,29 +7384,29 @@ Cane returned late in the day. The cows had been sold—“I even made five hund
 Nothing happened until a hot night in August. The leaves were still and limp, the moon had set. Hugo lay awake and he heard her coming quietly up the stairs.
 
 ===Chinese===
-她的眼睛骤然起了风暴。「我觉得自己老得都能给你当妈了，雨果。可是，自打你来了，我有一点点爱上了你。这不要紧的，是吧？」
+她的眼睛骤然起了风暴。“我觉得自己老得都能给你当妈了，雨果。可是，自打你来了，我有一点点爱上了你。这不要紧的，是吧？”
 
-「我想——我知道——」
+“我想——我知道——”
 
-「那你坐得离我近些，雨果。」
+“那你坐得离我近些，雨果。”
 
-直到太阳过了中天，两人才再连贯通起话来。「魔毯该降落回地上了。」她欢快地说。
+直到太阳过了中天，两人才再连贯地说起话来。“魔毯该降落回地上了。”她欢快地说。
 
-「该了吗？」
+“该了吗？”
 
-「别再摆你那男子汉派头——也别那么霸道地攥着不放。当然该了。你不饿吗？」
+“别再摆你那男子汉派头——也别那么霸道地攥着不放。当然该了。你不饿吗？”
 
-「我是饿了——」他怏怏地开了腔。
+“我是饿了——”他怏怏地开了腔。
 
-「一落地就全部作废啦。来吧。帮我扣扣子。我这样子狼狈吗？」
+“一落地就全部作废啦。来吧。帮我扣扣子。我这样子狼狈吗？”
 
-「我不上这个钩。」
+“我不上这个钩。”
 
-「你倒学会逗趣了。来吧。不——等等。咱们把兰花给忘了。也不知我到底是不是真为兰花来的。要是我说我八成是的，你会气坏吗？」
+“你倒学会逗趣了。来吧。不——等等。咱们把兰花给忘了。也不知我到底是不是真为兰花来的。要是我说我八成是的，你会气坏吗？”
 
-「气得无以复加。」
+“气得无以复加。”
 
-凯恩天色晚了才回来。牛都卖掉了——「那头腿有毛病的，扣掉草料和人工，我还净赚了五百块。它还能下好牛犊。」谷仓干净得像座公园，罗珊妮一边做晚饭一边唱着歌。
+凯恩天色晚了才回来。牛都卖掉了——“那头腿有毛病的，扣掉草料和人工，我还净赚了五百块。它还能下好牛犊。”谷仓干净得像座公园，罗珊妮一边做晚饭一边唱着歌。
 
 此后风平浪静，直到八月里一个炎热的夜晚。树叶静静地蔫垂着，月亮已经落了下去。雨果醒着躺在床上，听见她悄悄地走上楼来。
 
@@ -7446,27 +7434,27 @@ Again she came out to the barn. “You’ve made me a dreadful hypocrite.”
 Hugo smiled broadly. “All aboard the carpet. …”
 
 ===Chinese===
-「拉尔夫头疼，吃了两份三倍剂量的溴剂。当然，我原本随时可以推说听见哪头牛不对劲儿，起来叫醒你。可他是会吃醋的，可怜的人。再说——双份同时成立的不在场证明，谁能抗拒呢？」
+“拉尔夫头疼，吃了两份三倍剂量的溴剂。当然，我原本随时可以推说听见哪头牛不对劲儿，起来叫醒你。可他是会吃醋的，可怜的人。再说——双份同时成立的不在场证明，谁能抗拒呢？”
 
-「谁也不能。」他低声说。她在床沿坐下。他伸臂搂住她，觉出她穿着睡裙。「真希望现在能看看你。」
+“谁也不能。”他低声说。她在床沿坐下。他伸臂搂住她，觉出她穿着睡裙。“真希望现在能看看你。”
 
-「那就拿这支手电——只照一下下。等着。」他听见她衣衫的窸窣声。「好了。」
+“那就拿这支手电——只照一下下。等着。”他听见她衣衫的窸窣声。“好了。”
 
 她听见他倒抽了一口气。随后灯灭了。
 
 秋凉渐近，罗珊妮着了凉。她照旧操持那千头万绪的活计，但他看得出她难受极了。连凯恩都粗声粗气地表示了体恤。纽约牲畜展会那一周到来时，她的感冒更重了，便推掉了随牛车跟牲口一起长途颠簸的差事。他独自带着他最金贵的两头牛出发了，几乎把她忘在脑后，嘴里念念有词，念叨着评审和奖牌。
 
-她又到谷仓里来。「你把我变成了一个可怕的伪君子。」
+她又到谷仓里来。“你把我变成了一个可怕的伪君子。”
 
-「我知道。」
+“我知道。”
 
-「你早就在等我了！男人对什么都自信得叫人恶心！」
+“你早就在等我了！男人对什么都自信得叫人恶心！”
 
-「可是——」
+“可是——”
 
-「我自己装出来的咳嗽和抽鼻子，如今想停都停不下来了。」
+“我自己装出来的咳嗽和抽鼻子，如今想停都停不下来了。”
 
-雨果咧开嘴笑了。「魔毯乘客请上车。……」
+雨果咧开嘴笑了。“魔毯乘客请上车。……”
 
 ===Original===
 They lay in a field that was surrounded by trees. The high weeds hid them. Goldenrod hung over them. “Life can’t go on—”
@@ -7504,39 +7492,39 @@ He nodded. “Different from these other two. That’s because of the tragic for
 “Go on. Say it. I’m so determined to have one.”
 
 ===Chinese===
-他们躺在一片四围是树的田野里。高高的草棵遮住了他们。一枝黄花在他们头顶低垂。「日子不能这样过下去——」
+他们躺在一片四围是树的田野里。高高的草棵遮住了他们。一枝黄花在他们头顶低垂。“日子不能这样过下去——”
 
-「这样过。」他替她说完。
+“这样过。”他替她说完。
 
-「是吗——还能吗？」
+“是吗——还能吗？”
 
-「这全在你，罗珊妮。我从来不知道世上还有这样的女人——」
+“这全在你，罗珊妮。我从来不知道世上还有这样的女人——”
 
-「像我这样的？你该说『曾经有过一个女人』。」
+“像我这样的？你该说‘曾经有过一个女人’。”
 
-「你肯跟我私奔吗？」
+“你肯跟我私奔吗？”
 
-「绝不。」
+“绝不。”
 
-「咱们不就是在猎取一种情感吗？」
+“咱们不就是在猎取一种情感吗？”
 
-「也许吧。因为有过那么一天——只有一天——在松林里——」
+“也许吧。因为有过那么一天——只有一天——在松林里——”
 
-他点点头。「跟其余这两回不一样。那是人生的悲剧性构造使然。第一回只有一次，开端只有一次，贞洁也只有一份。往后——」
+他点点头。“跟其余这两回不一样。那是人生的悲剧性构造使然。第一回只有一次，开端只有一次，贞洁也只有一份。往后——”
 
-「品性便定了型。」
+“品性便定了型。”
 
-「往后就成了过日子。它也许依然美，却再不能崭新如初。」
+“往后就成了过日子。它也许依然美，却再不能崭新如初。”
 
-「跟你过日子会很难。」
+“跟你过日子会很难。”
 
-「为什么，罗珊妮？」
+“为什么，罗珊妮？”
 
-「因为你打定了主意不肯怀抱任何幻觉。」
+“因为你打定了主意不肯怀抱任何幻觉。”
 
-「而你——」
+“而你——”
 
-「说下去。说出来。我正是打定了主意要怀抱一个。」
+“说下去。说出来。我正是打定了主意要怀抱一个。”
 
 ===Original===
 “Are we quarreling? I can fix that. Come closer, Roseanne.” Her face changed through delicate shades of feeling to tenderness and to intensity. Abruptly Hugo leaped to his feet.
@@ -7554,19 +7542,19 @@ She had hunched her shoulders together, and her face was pale. She articulated w
 Her frigidity was worse than any hysteria. “It isn’t natural to be able to do things like that. It isn’t human.”
 
 ===Chinese===
-「咱们这是在吵架吗？我有办法补救。靠过来些，罗珊妮。」她的面容经过一重重细妙的情感色调，转向温存，又转向炽烈。冷不防，雨果一跃而起。
+“咱们这是在吵架吗？我有办法补救。靠过来些，罗珊妮。”她的面容经过一重重细妙的情感色调，转向温存，又转向炽烈。冷不防，雨果一跃而起。
 
 那节奏分明的雷声乘风朝他们压了下来。几码开外，那头大公牛低着头、尾巴笔直，像一场雪崩般碾过地面冲来。罗珊妮抬起身子，正好看见雨果抢上两步，拳头后收，一拳打在牛的两角之间。那真是骇人听闻的一击。公牛被砸得向后翻倒在自己身上。脖颈咔嚓一声响亮地断了。它的四蹄一软，倒地毙命。一侧二十英尺外有一道石墙。雨果提起一只牛蹄，把死牛拖到墙根底下。他用手在石堆上压出一个凹坑，又把牛血泼溅在凹坑的石面上。然后他走向罗珊妮。整场变故前后不过占用了一分钟。
 
-她缩紧了双肩，脸色惨白。她艰难地吐着字。「公牛」——她的双手抽搐着——「闯到这儿来——你打了它。」
+她缩紧了双肩，脸色惨白。她艰难地吐着字。“公牛”——她的双手抽搐着——“闯到这儿来——你打了它。”
 
-「赶得正好，罗珊妮。」
+“赶得正好，罗珊妮。”
 
-「你打死了它。那——为什么把它拖到那边去？」
+“你打死了它。那——为什么把它拖到那边去？”
 
-「因为，」雨果缓缓答道，「我想把它布置成它自己一头撞在墙上、那样撞断了脖子的样子，这样更好。」
+“因为，”雨果缓缓答道，“我想把它布置成它自己一头撞在墙上、那样撞断了脖子的样子，这样更好。”
 
-她那份冰冷比任何歇斯底里都更叫人难受。「能做出这样的事，不是自然的。这不是人。」
+她那份冰冷比任何歇斯底里都更叫人难受。“能做出这样的事，不是自然的。这不是人。”
 
 ===Original===
 He swallowed; those words in that stifled intonation were very familiar. “I know it. I’m very strong.”
@@ -7586,19 +7574,19 @@ He rubbed it in the earth. “You mustn’t be frightened.”
 She gathered her legs under herself and ran. Hugo made no attempt to follow her. He merely watched. Twice she tripped and once she fell. At the stone wall she looked back at him. It was not necessary to be able to see her expression. She went on across the fields—a skinny, flapping thing—at last a mere spot of moving color.
 
 ===Chinese===
-他咽了口唾沫；那几个字、那种憋在喉咙里的语调，他熟悉极了。「我知道。我力气非常大。」
+他咽了口唾沫；那几个字、那种憋在喉咙里的语调，他熟悉极了。“我知道。我力气非常大。”
 
-罗珊妮低头望着草地。「把手擦一擦，行吗？」
+罗珊妮低头望着草地。“把手擦一擦，行吗？”
 
-他在土里搓了搓手。「你千万别害怕。」
+他在土里搓了搓手。“你千万别害怕。”
 
-「别害怕？」她轻笑了一声。「那我该是什么滋味呢？我还活着，我浑身上下爬满了恐惧。别碰我！」她尖叫着直往后缩。
+“别害怕？”她轻笑了一声。“那我该是什么滋味呢？我还活着，我浑身上下爬满了恐惧。别碰我！”她尖叫着直往后缩。
 
-「我能解释。」
+“我能解释。”
 
-「你什么都能解释！可这个不行。」
+“你什么都能解释！可这个不行。”
 
-「偏偏赶在这个时候，出这种荒唐、狂乱、不讲道理的事。」他说。「我这一生就是这样。」他望向她身后。「我一开头就想做惊天动地的大事。越是尝试，越是灰心。你知道，我力气大。也曾有过别的在意义上如同这头公牛的事。可那些事情本身越来越小、越来越荒诞，因为我的雄心和胆气越缩越小。」他垂下头。「总有一天——我会什么都不想再干了。接二连三、异乎寻常的挫败，也许会激得有些人发狠做出一番大事业。它只是把我拖得疲惫。」他悲伤地抬眼望向她的眼睛。「罗珊妮——！」
+“偏偏赶在这个时候，出这种荒唐、狂乱、不讲道理的事。”他说。“我这一生就是这样。”他望向她身后。“我一开头就想做惊天动地的大事。越是尝试，越是灰心。你知道，我力气大。也曾有过别的在意义上如同这头公牛的事。可那些事情本身越来越小、越来越荒诞，因为我的雄心和胆气越缩越小。”他垂下头。“总有一天——我会什么都不想再干了。接二连三、异乎寻常的挫败，也许会激得有些人发狠做出一番大事业。它只是把我拖得疲惫。”他悲伤地抬眼望向她的眼睛。“罗珊妮——！”
 
 她把双腿收拢到身下，爬起来跑了。雨果没有丝毫要去追的意思。他只是望着。她绊了两跤，摔了一跤。到了石墙那儿，她回头看了他一眼。用不着看清她的神情也知道那是什么。她继续穿过田野跑去——一个瘦削的、衣衫翻飞的东西——最后只剩一小点移动的颜色。
 
@@ -7616,9 +7604,9 @@ Hugo read the wire. His father was sick and failing rapidly. “I want my wages,
 
 暮色四合时，他走进谷仓照料奶牛。宅子的门窗都关着。他没有吃晚饭。晚间，凯恩兴高采烈地回来了。他从后门廊把雨果喊了过去。
 
-「有你一封电报。」
+“有你一封电报。”
 
-雨果读了电文。父亲病了，正迅速衰弱下去。「我要我的工钱。」他说。说完便回谷仓去了。他那点微不足道的行装早已打成一个小包。凯恩不情愿地数出了钱。雨果只觉得恶心，浑身发烫。他把钱放进衣袋，把小包夹在腋下；他推开院门，双足在黑暗中踏上了路面松软的泥土。
+雨果读了电文。父亲病了，正迅速衰弱下去。“我要我的工钱。”他说。说完便回谷仓去了。他那点微不足道的行装早已打成一个小包。凯恩不情愿地数出了钱。雨果只觉得恶心，浑身发烫。他把钱放进衣袋，把小包夹在腋下；他推开院门，双足在黑暗中踏上了路面松软的泥土。
 
 ## XX / 第二十章
 
@@ -7638,7 +7626,7 @@ In such a painful and painstaking mood he was carried over the Alleghenies and o
 
 火车开动时，他那一阵迷惘的委顿仍未消退。他手脚冰凉，心跳缓慢。生活已让他惯于挫折与失望，然而命运这一番新添的棒击，吞咽下去仍旧苦不堪言。康涅狄格山中的绿老宅曾是一处避难所；罗珊妮曾是一处避难所。它们俩都是安宁的、随性任情的，而且似乎全然不知大悲大痛为何物。每个男人都梦想着随季换装的乡野，拿它当作逃遁之地；每个男人都梦想着一个女人，可以在她宽阔的胸脯上安歇，在她纷披的长发和飞蛾般轻柔的手下寻得遗忘与自由。有些男人寻到了这类止痛的良药。雨果却能看清一个轮廓分明的事实：因为他就是他自己，这样的寻求注定以失败告终。世上没有一个活着的女人能宽慰他；他那一身烈火，不会向任何尘世的力量低头。
 
-他毫无兴致再深究自己的哲学。凡被命运拨到一旁的人，都掉进同一片泥沼。除了那一身力气，雨果可悲地与常人无异：他的敏感处很容易被撕开伤口；他的道德勇气被一再勒索，也会被逼到两难的边缘；他有时怀着敬畏看他的同类，惊叹他们背着「生而为人」这副沉重枷锁，仍能登上形形色色的高处——有时又满怀憎恶地看他们——而随着年岁渐长，他这样审视同类时，已很少再去琢磨自己的异禀在他们与他之间划出的那道鸿沟了。每当这个念头进入脑海，总会激起种种奇特的玄想。
+他毫无兴致再深究自己的哲学。凡被命运拨到一旁的人，都掉进同一片泥沼。除了那一身力气，雨果可悲地与常人无异：他的敏感处很容易被撕开伤口；他的道德勇气被一再勒索，也会被逼到两难的边缘；他有时怀着敬畏看他的同类，惊叹他们背着“生而为人”这副沉重枷锁，仍能登上形形色色的高处——有时又满怀憎恶地看他们——而随着年岁渐长，他这样审视同类时，已很少再去琢磨自己的异禀在他们与他之间划出的那道鸿沟了。每当这个念头进入脑海，总会激起种种奇特的玄想。
 
 他年近三十了，他想，世上却还没有哪个角落回荡过他的名字；属于他荣耀的号角、旌旗与仪仗，始终只是天上的幻影，日落时分的浮尘，映出些转瞬即逝、无从把捉的颜色。他又想，正是他神力的尽善尽美，造成了它的无处可用；倘若他也有一个阿喀琉斯之踵，让他的伟力偶尔尝一尝力有不逮的强身之苦，那他便能以成功的努力，去迎击可能到来的失败。而更多的时候，他责怪自己的心智与灵魂不够伟大，想不出一桩配得上这一身筋骨的使命。于是他坠入遐想，试图构想出一件造物，能与他不费吹灰之力便能想见的种种毁灭同样壮丽。
 
@@ -7658,13 +7646,13 @@ Hugo’s mother met him at the station. She was unaltered, everything was unalte
 ===Chinese===
 雨果的母亲到车站来接他。她没有变，一切都没有变。在车厢过道里的最后几分钟，往事一连串地闪电般掠过；整个乡野像一座他重新踏进的、荒废已久的屋子。群山先显出熟悉的模样，然后是座座房舍，然后是那座暗红色的旧车站。最后是他的母亲，腰板笔直，冷峻得不留余地，穿着她那身永远不变的黑绸丧服。她认出雨果，只掀起最轻微的一阵悸动，随即便谈起家长里短来。
 
-「你怎么穿着这么一身衣裳回来的？」
+“你怎么穿着这么一身衣裳回来的？”
 
-「我在外头干力气活来着，妈。我一下就上了火车。爸怎么样？」
+“我在外头干力气活来着，妈。我一下就上了火车。爸怎么样？”
 
-「在慢慢沉下去。」
+“在慢慢沉下去。”
 
-「还好我赶得上，我心里就踏实了。」
+“还好我赶得上，我心里就踏实了。”
 
 ===Original===
 “It’s God’s will.” She gazed at him. “You’ve changed a little, son.”
@@ -7678,15 +7666,15 @@ Hugo smiled. “Why—I didn’t need it, mother. And I thought it would make yo
 “Perhaps. Perhaps. It has done some good. I’ve sent four missionaries out in the field and I am thinking of sending two more. I had a new addition put on the church, for the drunkards and the fallen. And we put a bathroom in the house. Your father wanted two, but I wouldn’t hear of it.”
 
 ===Chinese===
-「这是上帝的旨意。」她端详着他。「你变了一点，孩子。」
+“这是上帝的旨意。”她端详着他。“你变了一点，孩子。”
 
-「我上了年纪了。」他感到局促。这个精力充沛、笃信宗教的女人与他之间，已隔起一道巨大的鸿沟。
+“我上了年纪了。”他感到局促。这个精力充沛、笃信宗教的女人与他之间，已隔起一道巨大的鸿沟。
 
-她换了个话头。「你究竟为什么给我们寄来那么多钱？」
+她换了个话头。“你究竟为什么给我们寄来那么多钱？”
 
-雨果笑了。「这个——我用不着那些钱，妈。我想着它能让您和爸高兴。」
+雨果笑了。“这个——我用不着那些钱，妈。我想着它能让您和爸高兴。”
 
-「也许吧。也许吧。它也确实做了些好事。我派出去了四个传教士，还在想着再派两个。我给教堂加盖了一间新偏屋，专为酒鬼和堕落之人用的。家里也装了一间浴室。你爸要装两间，我可没答应。」
+“也许吧。也许吧。它也确实做了些好事。我派出去了四个传教士，还在想着再派两个。我给教堂加盖了一间新偏屋，专为酒鬼和堕落之人用的。家里也装了一间浴室。你爸要装两间，我可没答应。”
 
 ===Original===
 “Have you got a car?”
@@ -7700,13 +7688,13 @@ Now all the years had dropped away and Hugo was a child again, an adolescent aga
 Hugo’s father was lying on the bed watching the door. A little wizened old man with a big head and thin yellow hands. Illness had made his eyes rheumy, but they lighted up when his son entered, and he half raised himself.
 
 ===Chinese===
-「家里买车了吗？」
+“家里买车了吗？”
 
-「车？撒旦的那些个发明，我可用不来。是你爸叫我雇了这一辆来接你的。那是安娜·布莱克家的房子。她嫁给了你离家那阵子她一直眉来眼去的那个男人。咱们家到了。上个月刚刷的漆。」
+“车？撒旦的那些个发明，我可用不来。是你爸叫我雇了这一辆来接你的。那是安娜·布莱克家的房子。她嫁给了你离家那阵子她一直眉来眼去的那个男人。咱们家到了。上个月刚刷的漆。”
 
 此刻，经年的岁月纷纷剥落，雨果又成了孩子，又成了少年。车停下了。
 
-「你直接上楼去吧。他在前屋。我去弄午饭。」
+“你直接上楼去吧。他在前屋。我去弄午饭。”
 
 雨果的父亲躺在床上，望着门口。一个干瘪的小老头，大大的脑袋，一双枯黄瘦削的手。病痛让他的眼睛水汪汪的，但儿子一进门，那双眼便亮了起来，他半支起了身子。
 
@@ -7724,17 +7712,17 @@ Hugo’s father was lying on the bed watching the door. A little wizened old man
 “I can’t believe you came back.” He ruminated. “There were a thousand things I wanted to ask you, son—but they’ve all gone from my mind. I’m not so easy in your presence as I was when you were a little shaver.”
 
 ===Chinese===
-「你好，爸。」
+“你好，爸。”
 
-「雨果！你回来了。」
+“雨果！你回来了。”
 
-「是的，爸。」
+“是的，爸。”
 
-「我一直等着你。坐到床边上来。把我往里挪一挪。把门关上。外头冷吗？我怕你赶不到。我怕你在火车上病倒。人老了就是这个样子，雨果。」他用手遮着眼睛。「你个子并不怎么高大啊，孩子。不知怎么，我一直记着你高高大大的。可是——我想」——他的声音细了下去——「我想你是不愿意谈你自己的。」
+“我一直等着你。坐到床边上来。把我往里挪一挪。把门关上。外头冷吗？我怕你赶不到。我怕你在火车上病倒。人老了就是这个样子，雨果。”他用手遮着眼睛。“你个子并不怎么高大啊，孩子。不知怎么，我一直记着你高高大大的。可是——我想”——他的声音细了下去——“我想你是不愿意谈你自己的。”
 
-「您想听什么，我就讲什么，爸。」
+“您想听什么，我就讲什么，爸。”
 
-「我真不敢相信你回来了。」他咀嚼着往事。「我本来有一千件事要问你，孩子——可它们全都从脑子里溜走了。你在我跟前，我不像你还是个小毛头那时候那么自在了。」
+“我真不敢相信你回来了。”他咀嚼着往事。“我本来有一千件事要问你，孩子——可它们全都从脑子里溜走了。你在我跟前，我不像你还是个小毛头那时候那么自在了。”
 
 ===Original===
 Hugo knew what those questions would be. Here, on his deathbed, his father was still a scientist. His soul flinched from giving its account. He saw suddenly that he could never tell his father the truth; pity, kindredship, kindness, moved him. “I know what you wanted to ask, father. Am I still strong?” It took courage to suggest that. But he was rewarded. The old man sighed ecstatically. “That’s it, Hugo, my son.”
@@ -7750,17 +7738,17 @@ The head nodded on its feeble neck. “You found things to do? I—I hoped you w
 “Well—” Hugo swept his memory back over his career—“so many things, father. It’s hard to recite one’s own—”
 
 ===Chinese===
-雨果知道那些问题会是什么。在这里，在死亡的床边，他的父亲仍然是一个科学家。他的灵魂瑟缩着，不敢交出自己的账目。他蓦然明白，他永远无法对父亲说出真相；怜悯、骨肉之情、慈爱，一齐打动了他。「我知道您想问什么，爸。我是不是还强壮？」主动提起这一句，是需要勇气的。但他得到了报偿。老人喜极而叹。「正是，雨果，我的儿子。」
+雨果知道那些问题会是什么。在这里，在死亡的床边，他的父亲仍然是一个科学家。他的灵魂瑟缩着，不敢交出自己的账目。他蓦然明白，他永远无法对父亲说出真相；怜悯、骨肉之情、慈爱，一齐打动了他。“我知道您想问什么，爸。我是不是还强壮？”主动提起这一句，是需要勇气的。但他得到了报偿。老人喜极而叹。“正是，雨果，我的儿子。”
 
-「那么——爸，我还强壮。离开您以后，我一刻不停地越长越壮。上大学时我强壮。在海上我强壮。在战场上也一样。起初我想在竞技里称雄，我做到了。后来我想做些有益的事。我也做了，因为我有这个能力。」
+“那么——爸，我还强壮。离开您以后，我一刻不停地越长越壮。上大学时我强壮。在海上我强壮。在战场上也一样。起初我想在竞技里称雄，我做到了。后来我想做些有益的事。我也做了，因为我有这个能力。”
 
-那颗头颅在孱弱的脖颈上点动着。「你找到了可做的事？我——我一直盼着你能。可我总为你提心吊胆。每一天，孩子，这些年来的每一天，我拿起报纸，都是满腹疑惧地翻看。『万一，』我对自己说，『万一我的孩子昨夜动了怒。万一有人亏待了他，他要自己去讨还。』我信得过你，雨果。我却不能全然信得过——那样东西。我甚至责备过自己，恨过自己。」他笑了。「可现在都好了——都好了。我太高兴了。那么，告诉我——你做了——做了什么？」
+那颗头颅在孱弱的脖颈上点动着。“你找到了可做的事？我——我一直盼着你能。可我总为你提心吊胆。每一天，孩子，这些年来的每一天，我拿起报纸，都是满腹疑惧地翻看。‘万一，’我对自己说，‘万一我的孩子昨夜动了怒。万一有人亏待了他，他要自己去讨还。’我信得过你，雨果。我却不能全然信得过——那样东西。我甚至责备过自己，恨过自己。”他笑了。“可现在都好了——都好了。我太高兴了。那么，告诉我——你做了——做了什么？”
 
-「我做了什么？」
+“我做了什么？”
 
-「你愿意讲讲吗？毕竟过了这么久，你又去了那么远的地方。」
+“你愿意讲讲吗？毕竟过了这么久，你又去了那么远的地方。”
 
-「好吧——」雨果的记忆扫回了他这一生的经历——「太多了，爸。一个人很难细数自己的——」
+“好吧——”雨果的记忆扫回了他这一生的经历——“太多了，爸。一个人很难细数自己的——”
 
 ===Original===
 “I know. But I’m your father, and my ears ache to hear.”
@@ -7774,15 +7762,15 @@ The head nodded on its feeble neck. “You found things to do? I—I hoped you w
 “There were things, then?”
 
 ===Chinese===
-「我知道。可我是你的父亲，我的耳朵都盼疼了。」
+“我知道。可我是你的父亲，我的耳朵都盼疼了。”
 
-「我救过一个被货车压住的人。我从鲨鱼口中救过一个人。我掰开过一间把人闷得半死的保险库。诸如此类，还有很多。再后来——就是那场战争。」
+“我救过一个被货车压住的人。我从鲨鱼口中救过一个人。我掰开过一间把人闷得半死的保险库。诸如此类，还有很多。再后来——就是那场战争。”
 
-「我知道。我知道。你写信来说你从了军，我又害怕——又高兴。我千方百计地想，也想不出一桩你可以投身的大有建树的事业。我只好这样宽慰自己：你自会找到那样的事业。后来战争来了。你写信说你在其中。我高兴。我老了，雨果，也许我的民族主义和爱国主义都已死灭。战争里站在哪一边，在我看来已无关紧要。要紧的是和平，我想着——我盼着你能催得和平早一天到来。四年啊，雨果。你的信里只字不提。四年。后来就断了。我明白了。战争是财产权在和财产权厮杀，不是大卫对阵歌利亚。如今即便是最伟大的大卫，也无济于事。连你能做的，也实在有限。」
+“我知道。我知道。你写信来说你从了军，我又害怕——又高兴。我千方百计地想，也想不出一桩你可以投身的大有建树的事业。我只好这样宽慰自己：你自会找到那样的事业。后来战争来了。你写信说你在其中。我高兴。我老了，雨果，也许我的民族主义和爱国主义都已死灭。战争里站在哪一边，在我看来已无关紧要。要紧的是和平，我想着——我盼着你能催得和平早一天到来。四年啊，雨果。你的信里只字不提。四年。后来就断了。我明白了。战争是财产权在和财产权厮杀，不是大卫对阵歌利亚。如今即便是最伟大的大卫，也无济于事。连你能做的，也实在有限。”
 
-「也许并没有那么有限，爸。」
+“也许并没有那么有限，爸。”
 
-「这么说，你真做了些事？」
+“这么说，你真做了些事？”
 
 ===Original===
 Hugo could not disappoint his father with the whole formidable truth. “Yes.” He lied with a steady gaze. “I stopped the war.”
@@ -7796,15 +7784,15 @@ The weak old man was transported. He raised himself up on his elbows. “You did
 He repeated his expression of joy until his tongue was weary; then he fell back. Hugo sat with shining eyes during the silence that followed. His father at length groped for a glass of water. Strength returned to him. “I could ask for no more, son. And yet we are petulant, insatiable creatures. What is doing now? The world is wicked. Yet it tries half-heartedly to rebuild itself. One great deed is not enough—or are you tired?”
 
 ===Chinese===
-雨果不忍心用全部骇人的真相，让父亲失望。「是的。」他目光镇定地说了谎。「我结束了那场战争。」
+雨果不忍心用全部骇人的真相，让父亲失望。“是的。”他目光镇定地说了谎。“我结束了那场战争。”
 
-「你！」
+“你！”
 
-「四年之后，我悟出了您方才说的道理。战争是个错误。要紧的不是站在哪一边。战争的目的，本是缔造和平。在一个漆黑的夜里，爸，我独自进了敌军的防线。那一夜，在一百英里的地段上，我掀翻了每一门大炮，捣毁了每一列军火火车，炸飞了每一处弹药堆积场——确切地说，是每一座军械库。是我一个人干的。第二天他们便求和了。还记得那场假停战吗？不知怎么走漏了风声，说第二天夜里就会胜利、就会投降——因为我。只是关于我的真相，从没有人知道。又过了一天——真正的停战来了。」
+“四年之后，我悟出了您方才说的道理。战争是个错误。要紧的不是站在哪一边。战争的目的，本是缔造和平。在一个漆黑的夜里，爸，我独自进了敌军的防线。那一夜，在一百英里的地段上，我掀翻了每一门大炮，捣毁了每一列军火火车，炸飞了每一处弹药堆积场——确切地说，是每一座军械库。是我一个人干的。第二天他们便求和了。还记得那场假停战吗？不知怎么走漏了风声，说第二天夜里就会胜利、就会投降——因为我。只是关于我的真相，从没有人知道。又过了一天——真正的停战来了。”
 
-衰弱的老人欣喜若狂。他用双肘撑起了身子。「那是你干的！那么我毕生的心血没有白费。我的梦和我的祈祷都得了报偿！啊，雨果，你永远不会知道，你回来把这件事讲给我听，我是多么高兴。多么高兴。」
+衰弱的老人欣喜若狂。他用双肘撑起了身子。“那是你干的！那么我毕生的心血没有白费。我的梦和我的祈祷都得了报偿！啊，雨果，你永远不会知道，你回来把这件事讲给我听，我是多么高兴。多么高兴。”
 
-他把那份欢喜翻来覆去地说，直到舌敝唇焦，才重新躺下。随后的沉默里，雨果坐在一旁，双眼发亮。父亲终于伸手去够一杯水。气力又回到了他身上。「我本可以别无所求了，孩子。可我们终究是些任性而不知餍足的造物。如今你在做什么？这个世界邪恶横行。它却也三心二意地想重建自身。一件伟业是不够的——或者说，你累了吗？」
+他把那份欢喜翻来覆去地说，直到舌敝唇焦，才重新躺下。随后的沉默里，雨果坐在一旁，双眼发亮。父亲终于伸手去够一杯水。气力又回到了他身上。“我本可以别无所求了，孩子。可我们终究是些任性而不知餍足的造物。如今你在做什么？这个世界邪恶横行。它却也三心二意地想重建自身。一件伟业是不够的——或者说，你累了吗？”
 
 ===Original===
 Hugo smiled. “Am I ever tired, father? Am I vulnerable?”
@@ -7818,15 +7806,15 @@ Abednego smiled like a happy child. “I do, son. To be you must be splendid.”
 “The most splendid thing on earth! And I have you to thank, you and your genius to tender gratitude to. I am merely the agent. It is you that created and the whole world that benefits.”
 
 ===Chinese===
-雨果笑了。「我几时累过，爸？我会受伤害吗？」
+雨果笑了。“我几时累过，爸？我会受伤害吗？”
 
-「我倒忘了。有限的心灵，总难想到自身以外去。不会累。不会受伤害。是啊。不过还有参孙——那只猫。」他有些窘迫。「叫你难过了？」
+“我倒忘了。有限的心灵，总难想到自身以外去。不会累。不会受伤害。是啊。不过还有参孙——那只猫。”他有些窘迫。“叫你难过了？”
 
-「没有，爸。」他又说了一遍。他口中每一声轻唤的「爸」，父亲口中的每一声「孩子」，对这个老人都是难得的恩宠，是一剂他不曾品尝过的灵药。他新的谎言，正是顺着亚伯尼歌·丹纳的话头编下去的。「我的事业还在继续。如今轮到美国了。我不日就要去华盛顿，匡正政治与政府中的种种不义。狠毒而自私的人，我要把他们从高位上赶下去。心怀理想、勇气充沛的人，我要保全他们。」这是一套他从未想过的理论，一场因需要而生的、可能的实践。「我要施于他们身上的压力，将是肉体的和精神的双重压力。这儿，会有一个人莫名其妙地被逐出家门。那儿，会有一个人无声无息地湮没无踪。再远一点，某个不起眼的小人物会忽然被一股新的勇气撑起来；他的仇人消失了，他的事业再无阻拦地向前推进。我将成为正义的隐形使者——尽我所能看见的正义。您明白吗，爸？」
+“没有，爸。”他又说了一遍。他口中每一声轻唤的“爸”，父亲口中的每一声“孩子”，对这个老人都是难得的恩宠，是一剂他不曾品尝过的灵药。他新的谎言，正是顺着亚伯尼歌·丹纳的话头编下去的。“我的事业还在继续。如今轮到美国了。我不日就要去华盛顿，匡正政治与政府中的种种不义。狠毒而自私的人，我要把他们从高位上赶下去。心怀理想、勇气充沛的人，我要保全他们。”这是一套他从未想过的理论，一场因需要而生的、可能的实践。“我要施于他们身上的压力，将是肉体的和精神的双重压力。这儿，会有一个人莫名其妙地被逐出家门。那儿，会有一个人无声无息地湮没无踪。再远一点，某个不起眼的小人物会忽然被一股新的勇气撑起来；他的仇人消失了，他的事业再无阻拦地向前推进。我将成为正义的隐形使者——尽我所能看见的正义。您明白吗，爸？”
 
-亚伯尼歌笑得像个幸福的孩子。「我明白，孩子。做你这样的人，必定妙极了。」
+亚伯尼歌笑得像个幸福的孩子。“我明白，孩子。做你这样的人，必定妙极了。”
 
-「天底下最妙的事！而这正该感激你，要向你、向你的天才致谢。我不过是个执行者。创造的是你，受益的是整个世界。」
+“天底下最妙的事！而这正该感激您，要向您、向您的天才致谢。我不过是个执行者。创造的是您，受益的是整个世界。”
 
 ===Original===
 Abednego’s face was serene—not smug, but transfigured. “I yearned as you now perform. It is strange that one cloistered mortal can become inspired with the toil and lament of the universe. Yet there is a danger of false pride in that, too. I am apt to fall into the pit because my cup is so full here at the last. And the greatest problem of all is not settled.”
@@ -7836,11 +7824,11 @@ Abednego’s face was serene—not smug, but transfigured. “I yearned as you n
 “Why, the problem that up until now has been with me day and night. Shall there be made more men like you—and women like you?”
 
 ===Chinese===
-亚伯尼歌的面容安详——不是沾沾自喜，而是焕然改容。「我曾那样渴求，正如你如今那般施行。一个离群索居的凡人，竟能为这宇宙的劳苦与哀恸所感召，真是奇事。可这里面也潜着虚妄自尊的危险。到了这最后的关头，我的杯盏盛得太满，我自己反倒容易跌进那个坑里去。何况，最重大的那个问题，还没有解决。」
+亚伯尼歌的面容安详——不是沾沾自喜，而是焕然改容。“我曾那样渴求，正如你如今那般施行。一个离群索居的凡人，竟能为这宇宙的劳苦与哀恸所感召，真是奇事。可这里面也潜着虚妄自尊的危险。到了这最后的关头，我的杯盏盛得太满，我自己反倒容易跌进那个坑里去。何况，最重大的那个问题，还没有解决。”
 
-「什么问题？」雨果诧异地问。
+“什么问题？”雨果诧异地问。
 
-「就是那个至今还日夜萦绕在我心头的问题啊。世上该不该再造出更多像你一样的人——还有像你一样的女人？」
+“就是那个至今还日夜萦绕在我心头的问题啊。世上该不该再造出更多像你一样的人——还有像你一样的女人？”
 
 ===Original===
 The idea staggered Hugo. It paralyzed him and he heard his father’s voice come from a great distance. “Up in the attic in the black trunk are six notebooks wrapped in oilpaper. They were written in pencil, but I went over them carefully in ink. That is my lifework, Hugo. It is the secret—of you. Given those books, a good laboratory worker could go through all my experiments and repeat each with the same success. I tried a little myself. I found out things—for example, the effect of the process is not inherited by the future generations. It must be done over each time. It has seemed to me that those six little books—you could slip them all into your coat pocket—are a terrible explosive. They can rip the world apart and wipe humanity from it. In malicious hands they would end life. Sometimes, when I became nervous waiting for the newspapers, waiting for a letter from you, I have been sorely tempted to destroy them. But now—”
@@ -7854,15 +7842,15 @@ The idea staggered Hugo. It paralyzed him and he heard his father’s voice come
 “You, son. You must take them, and the burden must be yours. You have grown to manhood now and I am proud of you. More than proud. If I were not, I myself would destroy the books here on this bed. Matilda would bring them and I would watch them burn so that the danger would go with—” he cleared his throat—“my dream.”
 
 ===Chinese===
-这个念头把雨果击懵了。他浑身瘫软，听着父亲的声音从极远的地方传来。「阁楼上那只黑箱子里，有六本用油纸包着的笔记。原先是用铅笔写的，后来我又用钢笔仔细誊了一遍。那是我的毕生事业，雨果。那是——你的秘密。有了那几本书，一个合格的实验室人员，就能重做我全部的实验，而且每一个都能同样成功。我自己也稍作过尝试。我弄明白了一些事——比如，那套流程的效果不会遗传给后代。每一次都必须从头再做。我常常觉得，那六本小书——把它们全塞进你的外套口袋都绰绰有余——是一件可怕的炸药。它们能把世界炸得四分五裂，能把人类从世界上抹去。落在歹毒的人手里，它们会终结生命。有些时候，我等报纸等得心神不宁、等你的信等得心焦，曾一次次狠了心，想毁掉它们。可是如今——」
+这个念头把雨果击懵了。他浑身瘫软，听着父亲的声音从极远的地方传来。“阁楼上那只黑箱子里，有六本用油纸包着的笔记。原先是用铅笔写的，后来我又用钢笔仔细誊了一遍。那是我的毕生事业，雨果。那是——你的秘密。有了那几本书，一个合格的实验室人员，就能重做我全部的实验，而且每一个都能同样成功。我自己也稍作过尝试。我弄明白了一些事——比如，那套流程的效果不会遗传给后代。每一次都必须从头再做。我常常觉得，那六本小书——把它们全塞进你的外套口袋都绰绰有余——是一件可怕的炸药。它们能把世界炸得四分五裂，能把人类从世界上抹去。落在歹毒的人手里，它们会终结生命。有些时候，我等报纸等得心神不宁、等你的信等得心焦，曾一次次狠了心，想毁掉它们。可是如今——”
 
-「如今怎样？」雨果嗓音沙哑地应了一声。
+“如今怎样？”雨果嗓音沙哑地应了一声。
 
-「如今我明白了。天下再没有比你更稳妥的保管者了。我把它们交给你。」
+“如今我明白了。天下再没有比你更稳妥的保管者了。我把它们交给你。”
 
-「给我！」
+“给我！”
 
-「给你，孩子。你必须收下它们，这副担子必须由你来挑。你已长大成人，我为你骄傲。何止骄傲。倘若我不是这样，我就要在这张床上亲手毁掉那几本书。让玛蒂尔达拿来，我亲眼看它们烧成灰，好让那危险随同——」他清了清嗓子「——随同我的梦一起去了。」
+“给你，孩子。你必须收下它们，这副担子必须由你来挑。你已长大成人，我为你骄傲。何止骄傲。倘若我不是这样，我就要在这张床上亲手毁掉那几本书。让玛蒂尔达拿来，我亲眼看它们烧成灰，好让那危险随同——”他清了清嗓子“——随同我的梦一起去了。”
 
 ===Original===
 “But—”
@@ -7874,13 +7862,13 @@ The idea staggered Hugo. It paralyzed him and he heard his father’s voice come
 “You have not avoided responsibility. You will not avoid this, the greatest of your responsibilities. Since the days when I made those notes—what days!—biology has made great strides. For a time I was anxious. For a time I thought that my research might be rediscovered. But it cannot be. Theory has swung in a different direction.” He smiled with inner amusement. “The opticians have decided that the microscope I made is impossible. The biochemists, moving through the secretions of such things as hippuric acid in the epithelial cells, to enzymes, to hormones, to chromosomes, have put a false construction on everything. It will take hundreds, thousands of years to see the light. The darkness is so intense and the error so plausible that they may never see again exactly as I saw. The fact of you, at best, may remain always no more than a theory. This is not vanity. My findings were a combination of accidents almost outside the bounds of mathematical probability. It is you who must bear the light.”
 
 ===Chinese===
-「可是——」
+“可是——”
 
-「你不能拒绝我。这是我的心愿。你明白这意味着什么。一个人人突然间变得——和你一样的世界。」
+“你不能拒绝我。这是我的心愿。你明白这意味着什么。一个人人突然间变得——和你一样的世界。”
 
-「我，爸——」
+“我，爸——”
 
-「你从不曾逃避责任。你也不会逃避这一件——你所有责任中最重大的一件。自从我写下那些笔记——那是些什么样的日子啊！——生物学已长足迈进。有一阵我很忧虑。有一阵我以为，我的研究说不定会被别人重新发现。但不会的。理论的潮流，已拐向了另一个方向。」他心里暗觉有趣地笑了。「光学师傅们已经断定，我造的那台显微镜是不可能存在的。生物化学家们，从上皮细胞里马尿酸一类的分泌物，研究到酶，研究到激素，研究到染色体，把一切都解释错了。要重见天日，还得上百年、上千年。这黑暗如此浓重，这谬误又如此貌似有理，他们或许永远再见不到我当年所见的确切真相了。你的存在，往好处说，也许永远不过是一个理论。这并非自负。我的种种发现，是一连串偶然的凑合，几乎越出了数学概率的边界。这盏灯，必须由你来擎。」
+“你从不曾逃避责任。你也不会逃避这一件——你所有责任中最重大的一件。自从我写下那些笔记——那是些什么样的日子啊！——生物学已长足迈进。有一阵我很忧虑。有一阵我以为，我的研究说不定会被别人重新发现。但不会的。理论的潮流，已拐向了另一个方向。”他心里暗觉有趣地笑了。“光学师傅们已经断定，我造的那台显微镜是不可能存在的。生物化学家们，从上皮细胞里马尿酸一类的分泌物，研究到酶，研究到激素，研究到染色体，把一切都解释错了。要重见天日，还得上百年、上千年。这黑暗如此浓重，这谬误又如此貌似有理，他们或许永远再见不到我当年所见的确切真相了。你的存在，往好处说，也许永远不过是一个理论。这并非自负。我的种种发现，是一连串偶然的凑合，几乎越出了数学概率的边界。这盏灯，必须由你来擎。”
 
 ===Original===
 Hugo felt that now, indeed, circumstance had closed around him and left him without succour or recourse. He bowed his head. “I will do it, father.”
@@ -7892,13 +7880,13 @@ With an almost visible wrench Hugo brought himself back to his surroundings. “
 “No, son. I’ve studied the progress of this disease in the lower orders—when I saw it imminent. I shall die—not in pain, but in sleep. But I shall not be dead—because of you.” He held out his hand for Hugo.
 
 ===Chinese===
-雨果感到，此刻，境遇当真已四面合围，把他困在其中，无援无助，无路可退。他低下了头。「我会做到的，爸。」
+雨果感到，此刻，境遇当真已四面合围，把他困在其中，无援无助，无路可退。他低下了头。“我会做到的，爸。”
 
-「这下我能安宁地死去了——欢欢喜喜地死去。」
+“这下我能安宁地死去了——欢欢喜喜地死去。”
 
-雨果几乎是费了一股看得见的力气，才把自己拽回到眼前的环境中来。「胡说，爸。您多半会好起来的。」
+雨果几乎是费了一股看得见的力气，才把自己拽回到眼前的环境中来。“胡说，爸。您多半会好起来的。”
 
-「不会的，孩子。这种病在低等动物身上的进程，我研究过——在我看出它将至的时候。我会死去——没有痛苦，就在睡梦里。但我并不算真正死去——因为你还在。」他向雨果伸出了手。
+“不会的，孩子。这种病在低等动物身上的进程，我研究过——在我看出它将至的时候。我会死去——没有痛苦，就在睡梦里。但我并不算真正死去——因为你还在。”他向雨果伸出了手。
 
 ===Original===
 Some time later the old professor fell asleep and Hugo tiptoed from the room. Food was sizzling downstairs in the kitchen, but he ignored it, going out into the sharp air by the front door. He hastened along the streets and soon came to the road that led up the mountain. He climbed rapidly, and when he dared, he discarded the tedious little steps of all mankind. He reached the side of the quarry where he had built the stone fort, and seated himself on a ledge that hung over it. Trees, creepers, and underbrush had grown over the place, but through the October-stripped barricade of their branches he could see a heap of stones that was his dolmen, on which the hieroglyph of him was inscribed.
@@ -7912,7 +7900,7 @@ Two tears scalded his cheeks; he trembled with the welter of his emotions. He ha
 
 两行热泪烫着他的双颊；他在翻腾的情感中浑身发抖。他辜负了父亲，辜负了父亲的重托，辜负了这个世界；在那悲伤的深渊里，他望不见一丝许诺与希望。他已竭尽全力，却依然一事无成，还得靠撒谎来安顿一个垂死之人的心事。那谎言多么可哀！他为自己描画的那幅画像又是多么荒唐——雨果·丹纳，上帝之鞭；雨果·丹纳，毁灭天使；雨果·丹纳，一段速起速灭的爱情的主角，那爱情像一朵摘下的花，枯黄而死；一个多愁善感的士兵，一个身不由己的厌世者。
 
-「我必须做到！」他狠狠地低声说。残破的石头用一声遥远的、魔鬼般的嘲弄，回响着他的声音。做什么？做什么，大力士？做什么？
+“我必须做到！”他狠狠地低声说。残破的石头用一声遥远的、魔鬼般的嘲弄，回响着他的声音。做什么？做什么，大力士？做什么？
 
 ## XXI / 第二十一章
 
@@ -7955,8 +7943,8 @@ Congressman Hatten, who argued so eloquently for laying down arms and picking up
 ===Chinese===
 他不费什么力气就挑中了一个对象。他结识的人里，有的在参议院，有的在众议院，有的是外交官、报纸记者、随员。每一段结交都经过细心而有的放矢的巩固。他对某一个敌人的了解，得自耳语，得自暗示，得自直截了当的陈述。
 哈滕众议员为放下武器、担起人道的事业而慷慨陈词，他是雨果座上的客人。
-「丹纳，」第三杯高球酒下肚后，他说，「你是个明白人。可你不太看得懂我们。我为裁军而战——」
-「而且打了一场漂亮仗——」
+“丹纳，”第三杯高球酒下肚后，他说，“你是个明白人。可你不太看得懂我们。我为裁军而战——”
+“而且打了一场漂亮仗——”
 
 ===Original===
 The Congressman waved his hand. “Sure. That’s what I mean. You really want this thing for itself. But, between you and me, I don’t give a rap about ships and guns. My district is a farm district. We aren’t interested in paying millions in taxes to the bosses and owners in a coal and iron community. So I’m against it. Dead against it—with my constituency behind me. Nobody really wants to spend the money except the shipbuilders and steel men. Maybe they don’t, theoretically. But the money in it is too big. That’s why I fight.”
@@ -7965,10 +7953,10 @@ The Congressman waved his hand. “Sure. That’s what I mean. You really want t
 “It doesn’t seem like pap to me.”
 
 ===Chinese===
-众议员摆了摆手。「那当然。我就是这个意思。你是真心要办成这件事本身。可是，咱们私下说说，船啊炮啊，我半个子儿也不在乎。我那个选区是农业选区。我们犯不着交上几百万的税，去贴补煤炭钢铁那伙人的老总和业主。所以我反对。坚决反对——有我的选民给我撑腰呢。除了造船商和钢铁商，没有谁真愿意掏这笔钱。兴许连他们也不是真愿意，从理论上说。可这里头的钱太大啦。所以我才斗。」
-「那你的那些演说呢？」
-「哄小孩的奶话，丹纳，纯粹的奶话。连我家乡镇子上的乡巴佬都听得出来。」
-「我听着倒不像是奶话。」
+众议员摆了摆手。“那当然。我就是这个意思。你是真心要办成这件事本身。可是，咱们私下说说，船啊炮啊，我半个子儿也不在乎。我那个选区是农业选区。我们犯不着交上几百万的税，去贴补煤炭钢铁那伙人的老总和业主。所以我反对。坚决反对——有我的选民给我撑腰呢。除了造船商和钢铁商，没有谁真愿意掏这笔钱。兴许连他们也不是真愿意，从理论上说。可这里头的钱太大啦。所以我才斗。”
+“那你的那些演说呢？”
+“哄小孩的奶话，丹纳，纯粹的奶话。连我家乡镇子上的乡巴佬都听得出来。”
+“我听着倒不像是奶话。”
 
 ===Original===
 “That’s politics. In a way it isn’t. Two boys I was fond of are lying over there in France. I don’t want to make any more shells. But I have to think of something else first. If I came from some other district, the case would be reversed. I’d like to change the tariff. But the industrials oppose me in that. So we compromise. Or we don’t. I think I could put across a decent arms-limitation bill right now, for example, if I could get Willard Melcher out of town for a month.”
@@ -7976,9 +7964,9 @@ The Congressman waved his hand. “Sure. That’s what I mean. You really want t
 “You know him, of course—at least, who he is. He spends the steel money here in Washington—to keep the building program going on. Simple thing to do. The Navy helps him. Tell the public about the Japanese menace, the English menace, all the other menaces, and the public coughs up for bigger guns and better ships. Run ’em till they rust and nobody ever really knows what good they could do.”
 
 ===Chinese===
-「这就是政治。可也不全是。我有两个疼爱的孩子，躺在法国那边的土里。我不想再铸炮弹了。可我得先顾别的。我要是出身别的选区，情况就全倒过来了。我还想改关税来着。可实业界在那上头跟我作对。所以我们就妥协。要么就僵着。比方说，眼下我大概就能通过一项像样的军备限制法案——只要我能让威拉德·梅尔彻出城一个月。」
-「梅尔彻？」
-「你总该认识他——至少知道他是谁。他在华盛顿替钢铁业花钱——好让造舰计划一直办下去。这事儿简单。海军给他帮腔。跟公众念叨念叨日本威胁、英国威胁，还有什么什么威胁，公众就掏钱买更大的炮、更好的船。把船开到生锈报废，也没人真正弄明白过它们究竟顶什么用。」
+“这就是政治。可也不全是。我有两个疼爱的孩子，躺在法国那边的土里。我不想再铸炮弹了。可我得先顾别的。我要是出身别的选区，情况就全倒过来了。我还想改关税来着。可实业界在那上头跟我作对。所以我们就妥协。要么就僵着。比方说，眼下我大概就能通过一项像样的军备限制法案——只要我能让威拉德·梅尔彻出城一个月。”
+“梅尔彻？”
+“你总该认识他——至少知道他是谁。他在华盛顿替钢铁业花钱——好让造舰计划一直办下去。这事儿简单。海军给他帮腔。跟公众念叨念叨日本威胁、英国威胁，还有什么什么威胁，公众就掏钱买更大的炮、更好的船。把船开到生锈报废，也没人真正弄明白过它们究竟顶什么用。”
 
 ===Original===
 “And Melcher does that?”
@@ -7987,10 +7975,10 @@ Hugo nodded thoughtfully. “Don’t you think anyone around here works purely f
 “How’s that? Oh—I understand. Sure. The cranks!” And his laughter ended the discussion.
 
 ===Chinese===
-「干这些的就是梅尔彻？」
-众议员咯咯一笑。「他那份收买人心的开支单子，能让你眼珠子鼓出来。可你动不了他。」
-雨果若有所思地点点头。「这儿就没有一个人，是纯粹为一个理念干事的？」
-「怎么说？哦——我明白了。有啊。那些怪人！」他的笑声给这场谈话画上了句号。
+“干这些的就是梅尔彻？”
+众议员咯咯一笑。“他那份收买人心的开支单子，能让你眼珠子鼓出来。可你动不了他。”
+雨果若有所思地点点头。“这儿就没有一个人，是纯粹为一个理念干事的？”
+“怎么说？哦——我明白了。有啊。那些怪人！”他的笑声给这场谈话画上了句号。
 
 ===Original===
 Hugo began. He walked up the brick steps of Melcher’s residence and pulled the glittering brass knob. A servant came to the door.
@@ -8000,9 +7988,9 @@ Hugo’s mouth was firm. “Please tell him that I saw him come in.”
 
 ===Chinese===
 雨果动手了。他走上梅尔彻宅邸的砖阶，拉了拉那颗亮闪闪的黄铜门钮。一个仆人应声来到门前。
-「丹纳先生求见梅尔彻先生。请稍候。」
-在门厅里等了一阵。仆人回来说：「对不起，他不在。」
-雨果的嘴角绷紧了。「请告诉他，我亲眼看见他进去了。」
+“丹纳先生求见梅尔彻先生。请稍候。”
+在门厅里等了一阵。仆人回来说：“对不起，他不在。”
+雨果的嘴角绷紧了。“请告诉他，我亲眼看见他进去了。”
 
 ===Original===
 “I’m sorry, sir, but he is going right out.”
@@ -8011,10 +7999,10 @@ The servant raised his voice. “Harry!” A heavy person with a flattened nose 
 “Run along, fellow.”
 
 ===Chinese===
-「很抱歉，先生，他马上就要出门。」
-「告诉他——说他会见我。」
-仆人提高了嗓门。「哈里！」一个塌鼻梁、菜花耳的大块头跨进门厅。「这位先生要见梅尔彻先生，可梅尔彻先生不在——不接待他。你来打发他，哈里。」仆人退了下去。
-「走吧，小子。」
+“很抱歉，先生，他马上就要出门。”
+“告诉他——说他会见我。”
+仆人提高了嗓门。“哈里！”一个塌鼻梁、菜花耳的大块头跨进门厅。“这位先生要见梅尔彻先生，可梅尔彻先生不在——不接待他。你来打发他，哈里。”仆人退了下去。
+“走吧，小子。”
 
 ===Original===
 Hugo smiled. “Mr. Melcher keeps a bouncer?”
@@ -8023,10 +8011,10 @@ An evil light flickered in the other’s eyes. “Yeah, fellow. And I came up fr
 The man advanced. His voice was throaty. “Git!”
 
 ===Chinese===
-雨果微微一笑。「梅尔彻先生还养着个看门的打手？」
-对方眼里闪过一道凶光。「是吗，小子。老子还是从宾州矿井里爬上来的呢。老子是条硬汉，滚吧。」
-「硬汉硬得连耳朵鼻子都改了模样。」雨果轻飘飘地说。
-那人逼上前来，嗓音闷在喉咙里。「滚！」
+雨果微微一笑。“梅尔彻先生还养着个看门的打手？”
+对方眼里闪过一道凶光。“是吗，小子。老子还是从宾州矿井里爬上来的呢。老子是条硬汉，滚吧。”
+“硬汉硬得连耳朵鼻子都改了模样。”雨果轻飘飘地说。
+那人逼上前来，嗓音闷在喉咙里。“滚！”
 
 ===Original===
 “You go to the devil. I came here to see Melcher and I’m going to see him.”
@@ -8034,9 +8022,9 @@ The man advanced. His voice was throaty. “Git!”
 The tough one drew back his fist, but he never understood afterwards what had taken place. He came to in the kitchen an hour later. Mr. Melcher heard him rumble to the floor and emerged from the library. He was a huge man, bigger than his bouncer; his face was hard and sinister and it lighted with an unpleasant smile when he saw the unconscious thug and measured the size of Hugo. “Pulled a fast one on Harry, eh?”
 
 ===Chinese===
-「你见鬼去吧。我来见梅尔彻，就非见到不可。」
-「是吗？」
-那条硬汉缩回了拳头，可他事后始终没弄明白出了什么事。一个钟头之后，他才在厨房里醒过来。梅尔彻先生听见他轰隆一声栽倒在地，从书房里走了出来。他是个彪形大汉，比他的打手还大一号；那张脸又硬又阴鸷，看见不省人事的恶棍，又打量了一番雨果的块头，脸上便亮起一个不怀好意的笑。「在哈里身上耍了个花招，嗯？」
+“你见鬼去吧。我来见梅尔彻，就非见到不可。”
+“是吗？”
+那条硬汉往后一收拳头准备挥打，可他事后始终没弄明白出了什么事。一个钟头之后，他才在厨房里醒过来。梅尔彻先生听见他轰隆一声栽倒在地，从书房里走了出来。他是个彪形大汉，比他的打手还大一号；那张脸又硬又阴鸷，看见不省人事的恶棍，又打量了一番雨果的块头，脸上便亮起一个不怀好意的笑。“在哈里身上耍了个花招，嗯？”
 
 ===Original===
 “I came to see you, Melcher.”
@@ -8044,9 +8032,9 @@ The tough one drew back his fist, but he never understood afterwards what had ta
 Hugo sat down in a leather chair and lit a cigarette. He was comparatively without emotion. This was his appointed task and he would make short shrift of it. “I came here, Melcher,” he began, “to talk about your part in the arms conferences. It happens that I disagree with you and your propaganda. It happens that I have a method of enforcing my opinion. Disarmament is a great thing for the world, and putting the idea across is the first step toward even bigger things. I know the relative truths of what you say about America’s peril and what you get from saying it. Am I clear?”
 
 ===Chinese===
-「我是来找你的，梅尔彻。」
-「好吧，事到如今，进来也无妨。我也是从矿井里熬出头的，我是个硬壳蛋。你要是跟我来邪的，你就得死。你想要啥？」
-雨果在一张皮椅里坐下，点起一支烟。他大体上不动声色。这是他既定的任务，他要速战速决。「我到这儿来，梅尔彻，」他开口道，「是要谈谈你在军备会议里扮演的角色。碰巧，我不赞成你和你那套宣传。碰巧，我有办法强制推行我的主张。裁军是造福世界的大事，把这件事办成，是迈向更大事业的第一步。你那套美国危殆论里几分是真、你又从那套说辞里捞到什么，我都掂得清清楚楚。我说得够明白了吗？」
+“我是来找你的，梅尔彻。”
+“好吧，事到如今，进来也无妨。我也是从矿井里熬出头的，我是个硬壳蛋。你要是跟我来邪的，你就得死。你想要啥？”
+雨果在一张皮椅里坐下，点起一支烟。他大体上不动声色。这是他既定的任务，他要速战速决。“我到这儿来，梅尔彻，”他开口道，“是要谈谈你在军备会议里扮演的角色。碰巧，我不赞成你和你那套宣传。碰巧，我有办法强制推行我的主张。裁军是造福世界的大事，把这件事办成，是迈向更大事业的第一步。你那套美国危殆论里几分是真、你又从那套说辞里捞到什么，我都掂得清清楚楚。我说得够明白了吗？”
 
 ===Original===
 Melcher had reddened. He nodded. “Perfectly.”
@@ -8055,10 +8043,10 @@ Melcher’s eyes narrowed. “Do you really believe that sending me out of town 
 Hugo did not permit his convictions to be shaken. “There happen to be extenuating circumstances, Melcher.”
 
 ===Chinese===
-梅尔彻的脸涨红了。他点点头。「一清二楚。」
-「我无话可补充。滚出城去。」
-梅尔彻眯起了眼睛。「你当真以为，把我弄出城去能顶什么用？你竟自负到这般地步，以为凭你这么个疯疯癫癫的小虾米，能拧得过千百万人的意志和想法？」
-雨果不容自己的信念动摇。「碰巧还有几分从轻的情节，梅尔彻。」
+梅尔彻的脸涨红了。他点点头。“一清二楚。”
+“我无话可补充。滚出城去。”
+梅尔彻眯起了眼睛。“你当真以为，把我弄出城去能顶什么用？你竟自负到这般地步，以为凭你这么个疯疯癫癫的小虾米，能拧得过千百万人的意志和想法？”
+雨果不容自己的信念动摇。“碰巧还有几分从轻的情节，梅尔彻。”
 
 ===Original===
 “Really? You surprise me.” The broad sarcasm was shaken like a weapon. “And do you honestly think you could chase me—me—out of here?”
@@ -8067,10 +8055,10 @@ Hugo did not permit his convictions to be shaken. “There happen to be extenuat
 Hugo extinguished his cigarette. “I happen to be more than a man. I am—” he hesitated, seeking words—“let us say, a devil, or an angel, or a scourge. I detest you and what you stand for. If you do not leave—I can ruin your house and destroy you. And I will.” He finished his words almost gently.
 
 ===Chinese===
-「是吗？你倒叫我吃了一惊。」那毫不掩饰的讥讽，像武器一样抡了出来。「你还当真以为，你能把我——把我——从这儿撵出去？」
-「我确信无疑。」
-「怎么个撵法？」
-雨果掐灭了香烟。「碰巧，我不只是一个人。我是——」他顿了顿，找着字眼——「不妨说，是个恶魔，或者天使，或者一场天罚。我看你不顺眼，也看不顺你所代表的一切。你要是不走——我能毁掉你的房子，毁掉你。而且我说到做到。」他把话说完的时候，语气近乎温柔。
+“是吗？你倒叫我吃了一惊。”那毫不掩饰的讥讽，像武器一样抡了出来。“你还当真以为，你能把我——把我——从这儿撵出去？”
+“我确信无疑。”
+“怎么个撵法？”
+雨果掐灭了香烟。“碰巧，我不只是一个人。我是——”他顿了顿，找着字眼——“不妨说，是个恶魔，或者天使，或者一场天罚。我看你不顺眼，也看不顺你所代表的一切。你要是不走——我能毁掉你的房子，毁掉你。而且我说到做到。”他把话说完的时候，语气近乎温柔。
 
 ===Original===
 Melcher appeared to hesitate. “All right. I’ll go. Immediately. This afternoon.”
@@ -8079,9 +8067,9 @@ Hugo was astonished. “You will go?”
 Hugo rose and walked toward the door. He was seething with surprise and suspicion. Had he actually intimidated Melcher so easily? His hand touched the knob. At that instant Melcher hit him on the head with a chair. It broke in pieces. Hugo turned around slowly.
 
 ===Chinese===
-梅尔彻像是迟疑了。「行。我走。马上。今天下午就走。」
-雨果吃了一惊。「你会走？」
-「我保证。午安，丹纳先生。」
+梅尔彻像是迟疑了。“行。我走。马上。今天下午就走。”
+雨果吃了一惊。“你会走？”
+“我保证。午安，丹纳先生。”
 雨果起身朝门口走去。他心里翻腾着惊讶与疑窦。他真的这么轻而易举就镇住了梅尔彻？他的手碰到了门钮。就在这一瞬，梅尔彻抡起一把椅子砸在他头上。椅子四分五裂。雨果缓缓转过身来。
 
 ===Original===
@@ -8090,9 +8078,9 @@ Melcher’s jaw sagged in amazement when Hugo did not fall. An instant later he 
 Hugo walked into the hall. “You’re all done for—you cheap swindlers. And I am doom.” The door banged.
 
 ===Chinese===
-「我明白了。你把我错当成危险的疯子了。我方才也懵了一下。现在——」
-见雨果没有倒下，梅尔彻惊得下巴都耷拉了下来。转瞬之间，他整个人猛扑上前，双臂张开，脑袋缩进肩膀当中。雨果一只手钳住了他的双腕。他把梅尔彻从地板上拎起来，摇晃着。「我说的是真格的，梅尔彻。我再给你个凭据。腐烂的政治、贪贿、恶政，都在劫难逃。」梅尔彻瞪圆了眼睛，看着雨果用另一只手飞快地拆了那间屋子。他抡起那张大书桌，砸了个粉碎；他把石头壁炉台连根掰了下来；他把壁炉踢散了架；他在砖墙上撞出一个窟窿——一路走还一路拖着那一大块头的身躯。「记住这个，梅尔彻。普天之下，像我这样的再无第二人——你要是不洗手不干，我就来收拾你。你要是把今天的事嚷嚷出去，我也会来找你——会落得个什么下场，留给你自己去想。」
-雨果走进门厅。「你们全完蛋了——你们这些廉价的骗子。而我，就是劫数。」门砰的一声关上了。
+“我明白了。你把我错当成危险的疯子了。我方才也懵了一下。现在——”
+见雨果没有倒下，梅尔彻惊得下巴都耷拉了下来。转瞬之间，他整个人猛扑上前，双臂张开，脑袋缩进肩膀当中。雨果一只手钳住了他的双腕。他把梅尔彻从地板上拎起来，摇晃着。“我说的是真格的，梅尔彻。我再给你个凭据。腐烂的政治、贪贿、恶政，都在劫难逃。”梅尔彻瞪圆了眼睛，看着雨果用另一只手飞快地拆了那间屋子。他抡起那张大书桌，砸了个粉碎；他把石头壁炉台连根掰了下来；他把壁炉踢散了架；他在砖墙上撞出一个窟窿——一路走还一路拖着那一大块头的身躯。“记住这个，梅尔彻。普天之下，像我这样的再无第二人——你要是不洗手不干，我就来收拾你。你要是把今天的事嚷嚷出去，我也会来找你——会落得个什么下场，留给你自己去想。”
+雨果走进门厅。“你们全完蛋了——你们这些廉价的骗子。而我，就是劫数。”门砰的一声关上了。
 
 ===Original===
 Melcher swayed on his feet, swallowed hard, and ran upstairs. “Pack,” he said to his valet.
@@ -8100,9 +8088,9 @@ He had gone; Hugo had removed the first of the public enemies. Yet Hugo was not 
 But other facts disconcerted Hugo. In the first place, his mind kept reverting to Melcher’s words: “Do you have the conceit to think that one person can buck the will of millions?” No matter how powerful that person, his logic added. Millions of dollars or people? the same logic questioned. After all, did it matter? People could be perjured by subtler influences than gold. Secondly, the parley over arms continued to be an impasse despite the absence of Melcher. Perhaps, he argued, he had not removed Melcher soon enough. A more carefully focused consideration showed that, in spite of what Hatten had said. It was not individuals against whom the struggle was made, but mass stupidity, gigantic bulwarks of human incertitude. And a new man came in Melcher’s place—a man who employed different tactics. Hugo could not exorcise the world.
 
 ===Chinese===
-梅尔彻脚下一个趔趄，艰难地咽了口唾沫，跑上楼去。「收拾行李。」他对贴身男仆说。
+梅尔彻脚下一个趔趄，艰难地咽了口唾沫，跑上楼去。“收拾行李。”他对贴身男仆说。
 他走了；雨果除掉了第一个人民公敌。然而雨果并不满足。他对梅尔彻的这一手，富于戏剧性，骇人听闻，也立竿见影。关于那个狂暴的上午，流言四起。流言说梅尔彻遭了袭击，说他被一笔更大的钱收买了出去，说华盛顿正在出什么蹊跷事。倘若走掉十个、二十个人，这些流言再按几何级数翻涨，单凭威吓，就能成就一桩大大的善举。
-但另一些事实让雨果乱了方寸。首先，他的头脑总在翻回梅尔彻那句话：「你以为凭一个人就能拧得过千万人的意志，你自负到这个地步了吗？」不论那个人多么强大，他的逻辑补上一句。是千百万的美元，还是千百万的人民？同一个逻辑又问。说到底，这有什么要紧？人心可以被比黄金更精巧的手段收买过去。其次，梅尔彻虽然已经不在，军备谈判依旧是一场僵局。也许，他辩解道，是他除掉梅尔彻除得还不够早。更冷静地对准了看的思考表明：尽管哈滕说过那些话，这场斗争要对付的并不是一个个个人，而是群体的愚蠢，是人类犹疑不定垒成的巨大壁垒。梅尔彻的位子上又来了个新人——一个换了手法的角色。雨果没法给整个世界驱邪。
+但另一些事实让雨果乱了方寸。首先，他的头脑总在翻回梅尔彻那句话：“你以为凭一个人就能拧得过千万人的意志，你自负到这个地步了吗？”不论那个人多么强大，他的逻辑补上一句。是千百万的美元，还是千百万的人民？同一个逻辑又问。说到底，这有什么要紧？人心可以被比黄金更精巧的手段收买过去。其次，梅尔彻虽然已经不在，军备谈判依旧是一场僵局。也许，他辩解道，是他除掉梅尔彻除得还不够早。更冷静地对准了看的思考表明：尽管哈滕说过那些话，这场斗争要对付的并不是单个的个体，而是群体的愚蠢，是人类犹疑不定垒成的巨大壁垒。梅尔彻的位子上又来了个新人——一个换了手法的角色。雨果没法给整个世界驱邪。
 
 ===Original===
 A few days later Hugo learned that two radicals had been thrown into jail on a charge of murder. The event had taken place in Newark, New Jersey. A federal officer had attempted to break up a meeting. He had been shot. The men arrested were blamed, although it was evident that they were chance seizures, that their proved guilt could be at most only a social resentfulness. At first no one gave the story much attention. The slow wheels of Jersey justice—printed always in quotation marks by the dailies—began to turn. The men were summarily tried and convicted of murder in the first degree. A mob assaulted the jail where they were confined—without success. Two of the mob were wounded by riot guns.
@@ -8110,9 +8098,9 @@ A meeting was held in Berlin, one in London, another in Paris. Moscow was silent
 It was then that Hugo met Skorvsky. Many people knew him; he was a radical, a writer; he lived in Washington, he styled himself an unofficial ambassador of the world. A small, dark man with a black moustache who attended one of Hugo’s informal afternoon discussions on a vicarious invitation. “Come over and see Hugo Danner. He’s something new in Washington.”
 
 ===Chinese===
-几天以后，雨果听说两个激进分子被以谋杀罪名投进了大牢。事情出在新泽西州的纽瓦克。一名联邦人员试图驱散一场集会，中弹身亡。被捕的两个人被定了罪，尽管明眼人一望便知，他们不过是顺手抓来的顶数，即便坐实罪名，至多也只算一种对社会的怨愤。起初，谁也没把这件事太放在心上。「新泽西司法」——日报上提到这几个字时永远打着引号——那缓慢的轮子开始转动。两人被草草审理，定成一级谋杀。一伙暴徒袭击了关押他们的监狱——没有得手。暴徒里有两个挨了防暴枪的枪子儿。
+几天以后，雨果听说两个激进分子被以谋杀罪名投进了大牢。事情出在新泽西州的纽瓦克。一名联邦人员试图驱散一场集会，中弹身亡。被捕的两个人被定了罪，尽管明眼人一望便知，他们不过是顺手抓来的顶数，即便坐实罪名，至多也只算一种对社会的怨愤。起初，谁也没把这件事太放在心上。“新泽西司法”——日报上提到这几个字时永远打着引号——那缓慢的轮子开始转动。两人被草草审理，定成一级谋杀。一伙暴徒袭击了关押他们的监狱——没有得手。暴徒里有两个挨了防暴枪的枪子儿。
 柏林开了一场大会，伦敦一场，巴黎又一场。莫斯科一言不发，但据报，莫斯科已经群情鼎沸。这场审判一夜之间闹成了国际事件。各地的美国使馆遭到围攻；美国的使团人员被迫登上巡洋舰避难。罢工令下达了；阴沉着脸的男男女女在施粥处前排起长龙。总统就此事向国会递交了咨文。头面人物们在大庭广众之下辩论此事，换来的却是喝彩与倒彩齐飞。落在两个俄国移民头上的判决，震撼了整个世界。在一些城市里，美国游客连上街都不安全。而那两个人，始终在一步一步走近电椅。
-就在此时，雨果认识了斯科尔夫斯基。认识他的人很多；他是个激进分子，一个作家；他住在华盛顿，自称世界的非官方大使。他是个矮小黝黑、蓄着黑髭的男人，凭一张辗转相托的请帖，出席了雨果的一场非正式午后恳谈。「来看看雨果·丹纳吧。他在华盛顿可是件新鲜事物。」
+就在此时，雨果认识了斯科尔夫斯基。认识他的人很多；他是个激进分子，一个作家；他住在华盛顿，自称世界的非官方大使。他是个矮小黝黑、蓄着黑髭的男人，凭一张辗转相托的请帖，出席了雨果的一场非正式午后恳谈。“来看看雨果·丹纳吧。他在华盛顿可是件新鲜事物。”
 
 ===Original===
 “Something new in Washington? I shall omit the obvious sarcasm. I shall go.” Skorvsky went.
@@ -8120,9 +8108,9 @@ Hugo listened to him talk about the two prisoners. He was lucid; he made allowan
 “You have the French taste in wines,” Skorvsky said, “but, as it is to my mind the finest taste in the world, I can say only that.”
 
 ===Chinese===
-「华盛顿的新鲜事物？显而易见的挖苦话，我就不说了。我会去的。」斯科尔夫斯基去了。
+“华盛顿的新鲜事物？显而易见的挖苦话，我就不说了。我会去的。”斯科尔夫斯基去了。
 雨果听他谈那两个囚犯。他条理分明；他对美国式民主作了种种体谅——而这些体谅本身，就是火辣辣的批评。雨果请他吃饭。他们在雨果家里用的晚餐。
-「您品酒有法国人的口味，」斯科尔夫斯基说，「不过，既然这口味在我看来是天下第一的口味，我也就只能说到这儿了。」
+“您品酒有法国人的口味，”斯科尔夫斯基说，“不过，既然这口味在我看来是天下第一的口味，我也就只能说到这儿了。”
 
 ===Original===
 Hugo tried to lead him back to the topic that interested both of them so acutely. Skorvsky shrugged. “You are polite—or else you are curious. I know you—an American business man in Washington with a purpose. Not an apparent purpose—just now. No, no. Just now you are a host, cultivated and genial, and retiring. But at the proper time—ah! A dam somewhere in Arizona. A forest that you covet in Alaska. Is it not so?”
@@ -8130,9 +8118,9 @@ Hugo tried to lead him back to the topic that interested both of them so acutely
 Skorvsky stared at the ceiling. “What then? A secret? Yes, I thought that about you while we were talking to the others today. There is something deep about you, my new friend. You are a power. Possibly you are not even really an American.”
 
 ===Chinese===
-雨果想把他引回两人都急切关注的话题。斯科尔夫斯基耸了耸肩。「您真客气——要不然，就是好奇。我把您看得透——一个身在华盛顿、怀有目的的美国生意人。眼下还看不出来的目的。不，不。眼下您只是一位主人，有教养，和气，深藏不露。可一旦时机到了——啊！亚利桑那的哪一座水坝。阿拉斯加您眼馋的哪一片森林。是不是这么回事？」
-「要是不是这么回事呢？」
-斯科尔夫斯基两眼望着天花板。「不是又怎样？一个秘密？是的，今天跟大家说话的时候，我就对您起过这个疑心。您这个人有深不可测的地方，我的新朋友。您是一种力量。说不定，您根本就不是一个真正的美国人。」
+雨果想把他引回两人都急切关注的话题。斯科尔夫斯基耸了耸肩。“您真客气——要不然，就是好奇。我把您看得透——一个身在华盛顿、怀有目的的美国生意人。眼下还看不出来的目的。不，不。眼下您只是一位主人，有教养，和气，深藏不露。可一旦时机到了——啊！亚利桑那的哪一座水坝。阿拉斯加您眼馋的哪一片森林。是不是这么回事？”
+“要是不是这么回事呢？”
+斯科尔夫斯基两眼望着天花板。“不是又怎样？一个秘密？是的，今天跟大家说话的时候，我就对您起过这个疑心。您这个人有深不可测的地方，我的新朋友。您是一种力量。说不定，您根本就不是一个真正的美国人。”
 
 ===Original===
 “That is wrong.”
@@ -8140,9 +8128,9 @@ Skorvsky stared at the ceiling. “What then? A secret? Yes, I thought that abou
 “Suppose I said it was to set the world aright?”
 
 ===Chinese===
-「这您可说岔了。」
-「您这一保证，倒叫我确信自己没说岔。不过，我愿意依着您。您就算是这样一个人吧——门肯先生和刘易斯先生用那支妙笔给我们描绘过的那种美国人的极致化身。我是俄国人，不可能把整个美国都摸透。您那桩差事，或许可以透个底？」
-「要是我说，是要把这个世界扶正呢？」
+“这您可说岔了。”
+“您这一保证，倒叫我确信自己没说岔。不过，我愿意依着您。您就算是这样一个人吧——门肯先生和刘易斯先生用那支妙笔给我们描绘过的那种美国人的极致化身。我是俄国人，不可能把整个美国都摸透。您那桩差事，或许可以透个底？”
+“要是我说，是要把这个世界扶正呢？”
 
 ===Original===
 Skorvsky laughed lightly. “Then I should throw myself at your feet.”
@@ -8150,9 +8138,9 @@ Both men were in deadly earnest, Hugo not quite willing to adopt the Russian’s
 “Such as?”
 
 ===Chinese===
-斯科尔夫斯基轻轻笑了。「那我就该一头拜倒在您脚下了。」
-两个人都是十二万分的认真。雨果不太情愿迁就俄国人那股近乎脂粉气的细腻劲儿，却又渴望同他、或同他这一类人交谈——一个不单是国家进程里一只硕大而自我为轴的轮子的人。雨果又退让了一步。「然而这正是我的目的。而且，我也并非全然无能为力。有些事，我能做——」他从桌旁站起身，带着猫一般的优雅舒展了一下肢体。
-「比如？」
+斯科尔夫斯基轻轻笑了。“那我就该一头拜倒在您脚下了。”
+两个人都是十二万分的认真。雨果不太情愿迁就俄国人那股近乎脂粉气的细腻劲儿，却又渴望同他、或同他这一类人交谈——一个不单是国家进程里一只硕大而自我为轴的轮子的人。雨果又退让了一步。“然而这正是我的目的。而且，我也并非全然无能为力。有些事，我能做——”他从桌旁站起身，带着猫一般的优雅舒展了一下肢体。
+“比如？”
 
 ===Original===
 “I was thinking of your two compatriots who were recently given such wretched justice. Suppose they were liberated by force. What then?”
@@ -8160,9 +8148,9 @@ Both men were in deadly earnest, Hugo not quite willing to adopt the Russian’s
 “Not even that. Just a friend of progress.”
 
 ===Chinese===
-「我在想您那两位同胞，他们新近领受了那样悲惨的司法。假如他们被人用武力解救出去。那会怎样？」
-「啊！您是个独来独往的共产主义者？」
-「连那个也算不上。只是进步的朋友。」
+“我在想您那两位同胞，他们新近领受了那样悲惨的司法。假如他们被人用武力解救出去。那会怎样？”
+“啊！您是个独来独往的共产主义者？”
+“连那个也算不上。只是进步的朋友。”
 
 ===Original===
 “So. A dreamer. One of the few who have wealth. And you have a plan to free these men?”
@@ -8170,9 +8158,9 @@ Hugo shrugged. “I merely speculated on the possible outcome of such a thing; a
 Skorvsky meditated. “It would be a great victory for the cause, of course. A splendid lift to its morale.”
 
 ===Chinese===
-「原来如此。一个梦想家。有财力的人里头寥寥可数的那种。这么说，您有一套营救这两个人的计划？」
-雨果耸耸肩。「我不过推想了一下这件事可能的结局；假定他们被人从牢里劫走，藏到法律够不着的地方。」
-斯科尔夫斯基沉吟起来。「那自然是一场大胜，对这事业而言。对士气，是一次辉煌的提振。」
+“原来如此。一个梦想家。有财力的人里头寥寥可数的那种。这么说，您有一套营救这两个人的计划？”
+雨果耸耸肩。“我不过推想了一下这件事可能的结局；假定他们被人从牢里劫走，藏到法律够不着的地方。”
+斯科尔夫斯基沉吟起来。“那自然是一场大胜，对这事业而言。对士气，是一次辉煌的提振。”
 
 ===Original===
 “The cause of Bolshevism?”
@@ -8180,9 +8168,9 @@ Skorvsky meditated. “It would be a great victory for the cause, of course. A s
 “I couldn’t tell you. Anyway, you would not believe it. But I could guarantee to deliver those two men anywhere in the country within a few days without leaving a trace of how it was done. What do you think of that, Skorvsky?”
 
 ===Chinese===
-「布尔什维主义的事业？」
-「一个更高的、也不一样的事业。我没法三言两语说清。也许我根本说不清。但帝国的旧世界已经土崩瓦解。民主正走到它滑稽透顶的高处。新世界还没有显出形来。我就直说了吧。您的计划是什么，丹纳先生？」
-「我没法告诉您。反正您也不会信。但我可以担保，不出几天，把那两个人送到国内随便哪个地方，而且不留一丝痕迹。您觉得这话如何，斯科尔夫斯基？」
+“布尔什维主义的事业？”
+“一个更高的、也不一样的事业。我没法三言两语说清。也许我根本说不清。但帝国的旧世界已经土崩瓦解。民主正走到它滑稽透顶的高处。新世界还没有显出形来。我就直说了吧。您的计划是什么，丹纳先生？”
+“我没法告诉您。反正您也不会信。但我可以担保，不出几天，把那两个人送到国内随便哪个地方，而且不留一丝痕迹。您觉得这话如何，斯科尔夫斯基？”
 
 ===Original===
 “I think you are a dangerous and a valuable man.”
@@ -8190,9 +8178,9 @@ Skorvsky meditated. “It would be a great victory for the cause, of course. A s
 “It makes us brothers.” The Russian spoke with force and simplicity. “You, too—”
 
 ===Chinese===
-「我觉得，您是个危险人物，也是个可贵的人物。」
-「这么看的人不多。」雨果的眼里带着忧郁。「这件事我已经想了很久。在我的记忆里，一生中还没有哪一件事，比这两个人的被囚和被判，更让我生出透彻于心的了解。那些投向他们的目光，警察和法庭的愚蠢，那些不问真相、也不想问真相便定他们罪的人脸上那种惊骇之色——这一切，我都钻心刻骨地知道。」他双手掩面，随即又猛地抬起来。「这一切，我都知道得热烈而透彻。我知道这一切生出的那种盲目的狂怒。我恨它。我憎恶它。自私、愚蠢、歹毒。我知道它滋生出的恐惧——一种可怕的、却又事出有因的恐惧。我亲身领受过。这世上能跟它抗衡的东西，少而又少。这么许多感慨，您多包涵，斯科尔夫斯基？」
-「这使我们成了兄弟。」俄国人说得恳切而质朴。「您也——」
+“我觉得，您是个危险人物，也是个可贵的人物。”
+“这么看的人不多。”雨果的眼里带着忧郁。“这件事我已经想了很久。在我的记忆里，一生中还没有哪一件事，比这两个人的被囚和被判，更让我生出透彻于心的了解。那些投向他们的目光，警察和法庭的愚蠢，那些不问真相、也不想问真相便定他们罪的人脸上那种惊骇之色——这一切，我都钻心刻骨地知道。”他双手掩面，随即又猛地抬起来。“这一切，我都知道得热烈而透彻。我知道这一切生出的那种盲目的狂怒。我恨它。我憎恶它。自私、愚蠢、歹毒。我知道它滋生出的恐惧——一种可怕的、却又事出有因的恐惧。我亲身领受过。这世上能跟它抗衡的东西，少而又少。这么许多感慨，您多包涵，斯科尔夫斯基？”
+“这使我们成了兄弟。”俄国人说得恳切而质朴。“您也——”
 
 ===Original===
 Hugo crossed the room restlessly. “I don’t know. I am always losing my grip. I came to Washington with a purpose and I cannot screw myself to it unremittingly. These men seem—”
@@ -8200,9 +8188,9 @@ Skorvsky was thinking. “Your plan for them. What assistance would you need?”
 “None.”
 
 ===Chinese===
-雨果不安地在屋里走来走去。「我不知道。我总是攥不牢自己的劲头。我来华盛顿，是带着一个目的来的，可我没法把自己一刻不停地拧在这上头。这两个人似乎——」
-斯科尔夫斯基在思索。「您为他们定的计划。您需要什么协助？」
-「不需要。」
+雨果不安地在屋里走来走去。“我不知道。我总是攥不牢自己的劲头。我来华盛顿，是带着一个目的来的，可我没法把自己一刻不停地拧在这上头。这两个人似乎——”
+斯科尔夫斯基在思索。“您为他们定的计划。您需要什么协助？”
+“不需要。”
 
 ===Original===
 “None!”
@@ -8210,9 +8198,9 @@ Skorvsky was thinking. “Your plan for them. What assistance would you need?”
 “You have your own organization?”
 
 ===Chinese===
-「不需要！」
-「我干吗要人帮忙？我——罢了。我不需要。」
-「您有自己的组织？」
+“不需要！”
+“我干吗要人帮忙？我——罢了。我不需要。”
+“您有自己的组织？”
 
 ===Original===
 “There is no one but me.”
@@ -8220,8 +8208,8 @@ Skorvsky shook his head. “I cannot—and yet—looking at you—I believe you 
 Hugo allowed himself to be conducted half-dubiously. But what he found was superficially, at least, what he had dreamed for himself. The house to which he was taken was pretentious; the people in its salon were amiable and educated; there was no sign of the red flag, the ragged reformer, the anarchist. The women were gracious; the men witty. As he talked to them, one by one, he began to believe that here was the nucleus around which he could construct his imaginary empire. He became interested; he expanded.
 
 ===Chinese===
-「除我而外，没有别人。」
-斯科尔夫斯基摇了摇头。「我不敢信——可是——再看看您这个人——我相信您办得到。我来告诉您。今晚您跟我走，去见见我的朋友们——那些在切切实实地为一个新美国、一个单单凭智力来治理的美国出力的人。外人极少能进我们的议事圈子。我们全都是——差不多全是——外国人。可是，比起缅因的渔夫、明尼苏达的农夫，我们更算得上美国人。我们背后，是一个正飞速壮大的党。新泽西这件事给它添了力量，正如国会每一次昏聩的咕哝、每一场轰动都市的丑闻调查一样。我去打电话。」
+“除我而外，没有别人。”
+斯科尔夫斯基摇了摇头。“我不敢信——可是——再看看您这个人——我相信您办得到。我来告诉您。今晚您跟我走，去见见我的朋友们——那些在切切实实地为一个新美国、一个单单凭智力来治理的美国出力的人。外人极少能进我们的议事圈子。我们全都是——差不多全是——外国人。可是，比起缅因的渔夫、明尼苏达的农夫，我们更算得上美国人。我们背后，是一个正飞速壮大的党。新泽西这件事给它添了力量，正如国会每一次昏聩的咕哝、每一场轰动都市的丑闻调查一样。我去打电话。”
 雨果半信半疑地由着他领了去。可他所见到的东西——至少在表面上是——正是他为自己梦想过的东西。他被带去的那栋房子气派堂皇；客厅里的人们和蔼而有教养；没有红旗，没有衣衫褴褛的改革家，没有无政府主义者的影子。女人们雍容大方；男人们妙语如珠。同他们一个一个谈过之后，他开始相信：这正是那个核心，他可以绕着它，构筑自己想象中的帝国。他来了兴致；他舒展了开来。
 
 ===Original===
@@ -8230,9 +8218,9 @@ A quick, pregnant pause was followed by excitement. They took Hugo by the hand, 
 “We will make you a great man if you succeed,” Skorvsky said. “Good night, comrade.”
 
 ===Chinese===
-夜深时分，斯科尔夫斯基把嗓音略略一抬，好教人人都听得见，宣布道：「朋友们，我已有幸向各位引见了丹纳先生。现在，我更有幸奉告各位他的目的与誓言。明晚，他就要动身去新泽西」——全场霎时鸦雀无声——「再过两夜，他将亲自把他们从牢房里带到我们中间：达维多夫和普列茨基。」
+夜深时分，斯科尔夫斯基把嗓音略略一抬，好教人人都听得见，宣布道：“朋友们，我已有幸向各位引见了丹纳先生。现在，我更有幸奉告各位他的目的与誓言。明晚，他就要动身去新泽西”——全场霎时鸦雀无声——“再过两夜，他将亲自把他们从牢房里带到我们中间：达维多夫和普列茨基。”
 短促而意味深长的一阵静默过后，是翻腾的兴奋。他们挨个儿握雨果的手，有几个人鼓起掌来，一两个欢呼出声；他们朝他身边挤过来，抛出问题，也道出疑心。待到众人散去，天已大亮。雨果步行回家，一路听着斯科尔夫斯基那长篇大论的狂想曲。
-「您若成功，我们会把您造就成一个伟人。」斯科尔夫斯基说。「晚安，同志。」
+“您若成功，我们会把您造就成一个伟人。”斯科尔夫斯基说。“晚安，同志。”
 
 ===Original===
 “Good night.” Hugo went into the hall and up to his bedroom. He sat on his bed. A dullness overcame him. He had never been patronized quite in the same way as he had that night; it exerted at once a corrosive and a lethargic influence. He undressed slowly, dropping his shoes on the floor. Splendid people they were, he thought. A smaller voice suggested to him that he did not really care to go to New Jersey for the prisoners. They would be hard to locate. There would be a sensation and a mystery again. Still, he had found a purpose.
@@ -8240,9 +8228,9 @@ His telephone rang. He reached automatically from the bed. The room was bright w
 “Hello? Danner, my friend—”
 
 ===Chinese===
-「晚安。」雨果走进门厅，上楼进了卧室。他坐在床沿。一阵沉滞压了上来。他还从来没有被人像那一夜那样抬举过；那滋味立刻生出一种蚀人的、令人萎靡的影响。他慢腾腾地脱衣裳，把鞋撂在地板上。他们都是些出众的人物，他想。一个更细弱的声音向他进言：他其实并不那么想去新泽西救那两个囚犯。他们会很难找。又该有一场轰动、一桩疑案了。话虽如此，他总算找到了一个目的。
-电话铃响了。他从床上机械地伸出手去。房间里阳光灿亮，这就是说，天色已经不早。他的脑子不情愿地攥住了意识。「喂？」
-「喂？丹纳，我的朋友——」
+“晚安。”雨果走进门厅，上楼进了卧室。他坐在床沿。一阵沉滞压了上来。他还从来没有被人像那一夜那样抬举过；那滋味立刻生出一种蚀人的、令人萎靡的影响。他慢腾腾地脱衣裳，把鞋撂在地板上。他们都是些出众的人物，他想。一个更细弱的声音向他进言：他其实并不那么想去新泽西救那两个囚犯。他们会很难找。又该有一场轰动、一桩疑案了。话虽如此，他总算找到了一个目的。
+电话铃响了。他从床上机械地伸出手去。房间里阳光灿亮，这就是说，天色已经不早。他的脑子不情愿地攥住了意识。“喂？”
+“喂？丹纳，我的朋友——”
 
 ===Original===
 “Oh, hello, Skorvsky—”
@@ -8250,9 +8238,9 @@ His telephone rang. He reached automatically from the bed. The room was bright w
 “Sure. I’m still in bed. But come on.”
 
 ===Chinese===
-「哦，喂，斯科尔夫斯基——」
-「我能上来吗？事情要紧。」
-「当然。我还躺在床上呢。上来吧。」
+“哦，喂，斯科尔夫斯基——”
+“我能上来吗？事情要紧。”
+“当然。我还躺在床上呢。上来吧。”
 
 ===Original===
 Hugo was under the shower bath when his visitor arrived. He invited Skorvsky to share his breakfast, but was impatiently refused. “Things have happened since last night, Comrade Danner. For one, I saw the chief.”
@@ -8260,9 +8248,9 @@ Hugo was under the shower bath when his visitor arrived. He invited Skorvsky to 
 “You have not met him as yet. We conferred about your scheme. He—I regret to say—opposed it.”
 
 ===Chinese===
-客人到的当口，雨果正在淋浴。他请斯科尔夫斯基共进早餐，却被不耐烦地回绝了。「昨夜以来出了些事，丹纳同志。头一件，我见了首领。」
-「首领？」
-「您还没有跟他见过面。我们磋商了您的计划。他——我很遗憾——反对。」
+客人到的当口，雨果正在淋浴。他请斯科尔夫斯基共进早餐，却被不耐烦地回绝了。“昨夜以来出了些事，丹纳同志。头一件，我见了首领。”
+“首领？”
+“您还没有跟他见过面。我们磋商了您的计划。他——我很遗憾——反对。”
 
 ===Original===
 Hugo nodded. “I’m not surprised. I’ll tell you what to do. You take me to him—and I’ll prove conclusively that it will be successful. Then, perhaps, he will agree to sanction it. Every time I think of those two poor devils—snatched from a mob—waiting there in the dark for the electric chair—it makes my blood boil.”
@@ -8270,9 +8258,9 @@ Hugo nodded. “I’m not surprised. I’ll tell you what to do. You take me to 
 “He’s afraid I would do it? That doesn’t make sense, Skorvsky.”
 
 ===Chinese===
-雨果点点头。「我不意外。这么说吧。你带我去见他——我会一锤定音地证明这事必成。到那时候，也许他就肯批准了。一想到那两个可怜虫——从暴民手里夺下来的——正在黑地里等着上电椅——我就血往上涌。」
-「可不是嘛。」斯科尔夫斯基附和道。「可您不明白。不是他怀疑您的能力——您纵然失手，也无关紧要。他是怕您办得成。我向他保证了您办得成。我对您有信心。」
-「他怕我办得成？这说不通啊，斯科尔夫斯基。」
+雨果点点头。“我不意外。这么说吧。你带我去见他——我会一锤定音地证明这事必成。到那时候，也许他就肯批准了。一想到那两个可怜虫——从人群里随手抓来顶罪的——正在黑地里等着上电椅——我就血往上涌。”
+“可不是嘛。”斯科尔夫斯基附和道。“可您不明白。不是他怀疑您的能力——您纵然失手，也无关紧要。他是怕您办得成。我向他保证了您办得成。我对您有信心。”
+“他怕我办得成？这说不通啊，斯科尔夫斯基。”
 
 ===Original===
 “It does, I regret to say.” His expressive face stirred with discomfort. “We were too hasty, too precipitate. I see his reason now. We cannot afford as a group to be branded as jail-breakers.”
@@ -8280,9 +8268,9 @@ Hugo nodded. “I’m not surprised. I’ll tell you what to do. You take me to 
 Skorvsky cleared his throat. “There are other matters. Since Davidoff and Pletzky were jailed, the party has grown by leaps and bounds. Money has poured in—”
 
 ===Chinese===
-「很遗憾，说得通。」他那张富于表情的脸因局促而抽动。「我们太急了，太冒失了。如今我明白他的道理了。作为一个团体，我们担不起落下劫狱者同党的名声。」
-「这——太软弱了。」雨果说。
-斯科尔夫斯基清了清嗓子。「还有别的事。自打达维多夫和普列茨基下狱，我们党正一日千里地壮大。钱像潮水一样涌进来——」
+“很遗憾，说得通。”他那张富于表情的脸因局促而抽动。“我们太急了，太冒失了。如今我明白他的道理了。作为一个团体，我们担不起落下劫狱者同党的名声。”
+“这——太软弱了。”雨果说。
+斯科尔夫斯基清了清嗓子。“还有别的事。自打达维多夫和普列茨基下狱，我们党正一日千里地壮大。钱像潮水一样涌进来——”
 
 ===Original===
 “Ah,” Hugo said softly, “money.”
@@ -8290,9 +8278,9 @@ Skorvsky raged. “Go ahead. Be sarcastic. To free those men would cost us a mil
 “Too bad.”
 
 ===Chinese===
-「啊，」雨果轻声说，「钱。」
-斯科尔夫斯基勃然大怒。「说吧。挖苦个够。救那两个人，兴许要花掉我们一百万。」
-「真可惜。」
+“啊，”雨果轻声说，“钱。”
+斯科尔夫斯基勃然大怒。“说吧。挖苦个够。救那两个人，兴许要花掉我们一百万。”
+“真可惜。”
 
 ===Original===
 “With a million—the million their electrocution will bring from the outraged—we can accomplish more than saving two paltry lives. We must be hard, we must think ahead.”
@@ -8300,9 +8288,9 @@ Skorvsky raged. “Go ahead. Be sarcastic. To free those men would cost us a mil
 “For every cause there must be martyrs. Their names will live eternally.”
 
 ===Chinese===
-「有了这一百万——他们一上电椅、义愤填膺的人们就会捐来的那一百万——我们能办成的事，比救两条区区性命多得多。我们必须心硬，我们必须往前想。」
-「往前想的时候，斯科尔夫斯基，您想没想过合上电闸、烧焦人肉的滋味？」
-「每一种事业都必须有殉道者。他们的名字将万世流传。」
+“有了这一百万——他们一上电椅、义愤填膺的人们就会捐来的那一百万——我们能办成的事，比救两条区区性命多得多。我们必须心硬，我们必须往前想。”
+“往前想的时候，斯科尔夫斯基，您想没想过合上电闸、烧焦人肉的滋味？”
+“每一种事业都必须有殉道者。他们的名字将万世流传。”
 
 ===Original===
 “And they themselves—?”
@@ -8310,9 +8298,9 @@ Skorvsky raged. “Go ahead. Be sarcastic. To free those men would cost us a mil
 “Perhaps.” Hugo ate a slice of toast with outward calm. “I was hoping for a government that—did not weigh people against dollars—”
 
 ===Chinese===
-「那他们两位自己呢——？」
-「呸！您太不切实际。」
-「也许吧。」雨果外表平静地吃了一片吐司。「我原指望有一个不把人搁在天平上、同美元称量的政府——」
+“那他们两位自己呢——？”
+“呸！您太不切实际。”
+“也许吧。”雨果外表平静地吃了一片吐司。“我原指望有一个不把人搁在天平上、同美元称量的政府——”
 
 ===Original===
 “Nor do we!”
@@ -8321,10 +8309,10 @@ Skorvsky leaped to his feet. “Fool! Dreamer! Preposterous idealist! I must be 
 Hugo sighed. “Suppose I went ahead?”
 
 ===Chinese===
-「我们也不称量！」
-「不称量？」
-斯科尔夫斯基跳了起来。「傻子！梦想家！荒唐透顶的理想主义者！我该走了。」
-雨果叹了口气。「要是我偏要干下去呢？」
+“我们也不称量！”
+“不称量？”
+斯科尔夫斯基跳了起来。“傻子！梦想家！荒唐透顶的理想主义者！我该走了。”
+雨果叹了口气。“要是我偏要干下去呢？”
 
 ===Original===
 “One thing!” The Russian turned with a livid face. “One thing the chief bade me tell you. If those men escape—you die.”
@@ -8333,10 +8321,10 @@ Skorvsky’s face returned to its look of transfiguration, the look that had acc
 Hugo stood up suddenly. “Get out of here!” His voice was a cosmic menace. “Get out of here, you dirty swine. Get out of here before I break you to matchwood, before I rip out your guts and stuff them back through your filthy, lying throat. Get out, oh, God, get out!”
 
 ===Chinese===
-「有一句话！」俄国人转过身来，脸色铁青。「首领吩咐我转告您一件事。那两个人要是跑了——您就得死。」
-「哦。」雨果说。他望着窗外。「那要是我出一百万——或者将近一百万——向您那位首领买下放人的特权呢？」
-斯科尔夫斯基的脸上，又回到了那种圣容发显似的神色，正是前一夜伴着他最崇高的话语出现过的那种神色。「您当真愿意，同志？」他喃喃道。「您愿意给我们——给这事业——一百万？自从救世主在世的日子以来，还没有一个像您这样的人走过这——」
-雨果霍地站起身。「滚出去！」他的声音，是一场宇宙规模的威吓。「滚出去，你这头肮脏的猪。趁我还没把你劈成引火柴，趁我还没掏出你的肠子、从你那条肮脏的、专会撒谎的喉咙里塞回去，滚出去。滚，哦，上帝啊，滚出去！」
+“有一句话！”俄国人转过身来，脸色铁青。“首领吩咐我转告您一件事。那两个人要是跑了——您就得死。”
+“哦。”雨果说。他望着窗外。“那要是我出一百万——或者将近一百万——向您那位首领买下放人的特权呢？”
+斯科尔夫斯基的脸上，又回到了那种圣容发显似的神色，正是前一夜伴着他最崇高的话语出现过的那种神色。“您当真愿意，同志？”他喃喃道。“您愿意给我们——给这事业——一百万？自从救世主在世的日子以来，还没有一个像您这样的人走过这——”
+雨果霍地站起身。“滚出去！”他的声音，是一场宇宙规模的威吓。“滚出去，你这头肮脏的猪。趁我还没把你劈成引火柴，趁我还没掏出你的肠子、从你那条肮脏的、专会撒谎的喉咙里塞回去，滚出去。滚，哦，上帝啊，滚出去！”
 
 ## XXII / 第二十二章
 
@@ -8427,9 +8415,9 @@ Hugo came directly to the point. “I should like to join your Yucatan expeditio
 
 远征队的筹备事宜正在纽约一间寻常的商务写字楼里进行。一位秘书通报了雨果来见，把他领到教授面前。丹尼尔·哈丁不是那种积满尘灰的学究。他学问渊博而精深，著作具有权威，但他本人属于无论择何为业都注定成功的那一类人。他大半生都耗在田野工作里——在种种奇邦异域辛苦操劳，在那里，性命有时系于手腕的圆融，有时系于军事的韬略。开口之前，他先把雨果精明地打量了一番。
 
-「丹纳先生，我能为您效什么劳？」
+“丹纳先生，我能为您效什么劳？”
 
-雨果开门见山。「我想加入您的尤卡坦远征队。」
+雨果开门见山。“我想加入您的尤卡坦远征队。”
 
 ===Original===
 Professor Hardin smiled. “I’m sorry. We’re full up.”
@@ -8440,13 +8428,13 @@ Professor Hardin smiled. “I’m sorry. We’re full up.”
 
 “No.”
 ===Chinese===
-哈丁教授微微一笑。「抱歉，名额满了。」
+哈丁教授微微一笑。“抱歉，名额满了。”
 
-「我愿意以任何身份前往——」
+“我愿意以任何身份前往——”
 
-「您有什么专长吗？懂那里的语言吗？懂考古学吗？」
+“您有什么专长吗？懂那里的语言吗？懂考古学吗？”
 
-「不懂。」
+“不懂。”
 
 ===Original===
 The professor picked up a tray of letters. “These letters﻿—more than three hundred﻿—are all from young men﻿—and women﻿—who would like to join my expedition.”
@@ -8455,11 +8443,11 @@ The professor picked up a tray of letters. “These letters﻿—more than three
 
 Professor Hardin whistled. Then his eyes narrowed. “What’s your object, young man? Treasure?”
 ===Chinese===
-教授拿起一盘信件。「这些信——三百多封——全是从想加入我远征队的年轻人那儿来的——也有姑娘。」
+教授拿起一盘信件。“这些信——三百多封——全是从想加入我远征队的年轻人那儿来的——也有姑娘。”
 
-「我想我会派得上用场，」雨果说，接着亮出了王牌，「而且，为蒙收录之惠，我愿捐一笔款子——五万美元。」
+“我想我会派得上用场，”雨果说，接着亮出了王牌，“而且，为蒙收录之惠，我愿捐一笔款子——五万美元。”
 
-哈丁教授吹了声口哨。随即他眯起眼睛。「您图的是什么，年轻人？财宝？」
+哈丁教授吹了声口哨。随即他眯起眼睛。“您图的是什么，年轻人？财宝？”
 
 ===Original===
 “No. A life﻿—let us say﻿—with ample means at my disposal and no definite purpose.”
@@ -8468,11 +8456,11 @@ Professor Hardin whistled. Then his eyes narrowed. “What’s your object, youn
 
 Hugo smiled in response. “Then﻿—perhaps﻿—I could organize my own party and camp near you.”
 ===Chinese===
-「不是。是一种——这么说吧——手头宽绰、却无一定目标的人生。」
+“不是。是一种——这么说吧——手头宽绰、却无一定目标的人生。”
 
-「那就是闲得发慌了。」他笑了。「这些年轻人里有好些个都是家财自主，又都闲得发慌。我得说，我真替你们这一代惋惜。不过——不行——我不能收。我们的经费已经很充足了。」
+“那就是闲得发慌了。”他笑了。“这些年轻人里有好些个都是家财自主，又都闲得发慌。我得说，我真替你们这一代惋惜。不过——不行——我不能收。我们的经费已经很充足了。”
 
-雨果报以一笑。「那么——或许——我可以自己组一支队伍，在你们近旁扎营。」
+雨果报以一笑。“那么——或许——我可以自己组一支队伍，在你们近旁扎营。”
 
 ===Original===
 “That would hamper me.”
@@ -8481,11 +8469,11 @@ Hugo smiled in response. “Then﻿—perhaps﻿—I could organize my own party
 
 “Good Lord. You are determined.”
 ===Chinese===
-「那会碍我的事。」
+“那会碍我的事。”
 
-「那么——十万美元。」
+“那么——十万美元。”
 
-「老天爷。您这是铁了心了。」
+“老天爷。您这是铁了心了。”
 
 ===Original===
 “I have decided. I am familiar with the jungle. I am an athlete. I speak a little Spanish﻿—enough to boss a labor gang. I propose to assist you in that way, as well as financially. I will make any contract with you that you desire﻿—and attach no strings whatever to my money.”
@@ -8494,11 +8482,11 @@ Professor Hardin pondered for a long time. His eyes twinkled when he replied. �
 
 “There will be a check in the mail tomorrow,” Hugo answered.
 ===Chinese===
-「我主意已定。我熟悉丛林。我是个运动健将。我会一点西班牙语——支使一支劳工队尽够了。我打算出力也出钱，从这两方面协助您。您愿意立什么样的契约我都依——而且我的钱不带任何附带条件。」
+“我主意已定。我熟悉丛林。我是个运动健将。我会一点西班牙语——支使一支劳工队尽够了。我打算出力也出钱，从这两方面协助您。您愿意立什么样的契约我都依——而且我的钱不带任何附带条件。”
 
-哈丁教授沉吟了好一阵。答话时，他眼里闪着光。「您不会相信的，可我对您的钱毫不在乎。倒不是说它帮不上忙。可是——实情是——我正用得上您这样一个人。谁都用得上。我收下您——钱您自己留着吧。」
+哈丁教授沉吟了好一阵。答话时，他眼里闪着光。“您不会相信的，可我对您的钱毫不在乎。倒不是说它帮不上忙。可是——实情是——我正用得上您这样一个人。谁都用得上。我收下您——钱您自己留着吧。”
 
-「明天邮件里会有一张支票。」雨果答道。
+“明天邮件里会有一张支票。”雨果答道。
 
 ===Original===
 The professor stood. “We’re hoping to get away in three weeks. You’ll leave your address with my secretary and I’ll send a list of the things you’ll want for your kit.” He held out his hand and Hugo shook it. When he had gone, the professor looked over the rooftops and swore gleefully to himself.
@@ -8507,9 +8495,9 @@ Hugo discovered, after the ship sailed, that everyone called Professor Hardin �
 
 The cold Atlantic winds were transformed overnight to the balm of the Gulf stream. Presently they passed the West Indies, which lay on the water like marine jewels. Ages turned back through the days of buccaneering to the more remote times. In the port of Xantl a rickety wharf, a single white man, a zinc bar, and a storehouse filled with chicle blocks marked off the realm of the twentieth century. The ship anchored. During the next year it would make two voyages back to the homeland for supplies. But the explorers would not emerge from the jungle in that time.
 ===Chinese===
-教授站起身。「我们指望三个星期后动身。您把地址留给我的秘书，我会寄一份行装清单给您。」他伸出手来，雨果握了。雨果走后，教授越过屋顶望向远方，独自乐不可支地咒骂了一声。
+教授站起身。“我们指望三个星期后动身。您把地址留给我的秘书，我会寄一份行装清单给您。”他伸出手来，雨果握了。雨果走后，教授越过屋顶望向远方，独自乐不可支地咒骂了一声。
 
-船起锚之后雨果才发现，人人都管哈丁教授叫「丹」，而出海第二天起，大家也叫起雨果的名字来。航行途中丹·哈丁忙得很，同队里谁都谈不上多么亲热，队员们彼此之间却过从甚欢。甲板上有游戏，有牌局；还有一场场冗长而掉书袋的争论，争的是他们即将研究的那个民族。玛雅人的时间周期究竟是什么，它与埃及的索提斯周期、希腊的默冬周期对不对得上？玛雅人的玉是从哪儿来的？他们是从亚洲取道白令海峡而来，还是亚特兰蒂斯（Atlantis）的一支殖民地？他们既然那样通晓工程，为什么不用拱心石拱、不用轮子？为什么他们的文明早已衰颓凋敝，在西班牙征服者（conquistadores）发现它时便已终了？他们究竟多古老——四千年，还是一万两千年？此外还有数不清的辩题，雨果听着，恰似一个初生的婴儿。
+船起锚之后雨果才发现，人人都管哈丁教授叫“丹”，而出海第二天起，大家也叫起雨果的名字来。航行途中丹·哈丁忙得很，同队里谁都谈不上多么亲热，队员们彼此之间却过从甚欢。甲板上有游戏，有牌局；还有一场场冗长而掉书袋的争论，争的是他们即将研究的那个民族。玛雅人的时间周期究竟是什么，它与埃及的索提斯周期、希腊的默冬周期对不对得上？玛雅人的玉是从哪儿来的？他们是从亚洲取道白令海峡而来，还是亚特兰蒂斯（Atlantis）的一支殖民地？他们既然那样通晓工程，为什么不用拱心石拱、不用轮子？为什么他们的文明早已衰颓凋敝，在西班牙征服者（conquistadores）发现它时便已终了？他们究竟多古老——四千年，还是一万两千年？此外还有数不清的辩题，雨果听着，恰似一个初生的婴儿。
 
 大西洋的寒风一夜之间化成了墨西哥湾流的温煦。不多时他们驶过西印度群岛，群岛卧在水上，宛如海中的珠玉。岁月从海盗横行的日子一路倒卷回去，倒回更邈远的时代。在桑特尔（Xantl）港，一座摇摇欲坠的码头、一个白人、一口白铁皮的酒吧、一座堆满糖胶树胶块的货栈，便划出了二十世纪天地的疆界。船抛了锚。来年之内，它还要两次航回本土运送补给。但探险家们在那段时日里不会再从丛林里出来。
 
@@ -8548,13 +8536,13 @@ Hardin was thinking aloud. “That stone must weigh four tons. No man alive can 
 
 Hot, streaming sun. Tumbled debris. This profound question asked again, asked mildly for the first time. “My father﻿—was a biologist. A great biologist. I was﻿—an experiment.”
 ===Chinese===
-雨果抬起头来，心里便明白了。然而令他惊讶的是，哈丁那双蓝眼睛里竟无一丝惧色。有的只是适度的惊异和极浓的兴味。他半晌没有言语。然后他说：「谢谢你，丹纳。我相信你救了我一条命。劳驾把那块石头再举一回，可否？」
+雨果抬起头来，心里便明白了。然而令他惊讶的是，哈丁那双蓝眼睛里竟无一丝惧色。有的只是适度的惊异和极浓的兴味。他半晌没有言语。然后他说：“谢谢你，丹纳。我相信你救了我一条命。劳驾把那块石头再举一回，可否？”
 
 雨果三言两语把印第安人打发开。他又看了哈丁一眼，拿准他神色镇定。然后他把那方石头举起来，放回原处。
 
-哈丁在出声地自思自忖。「那块石头必有四吨重。世上没有一个活人能那样摆布四吨。你是怎么做到的，雨果？」
+哈丁在出声地自思自忖。“那块石头必有四吨重。世上没有一个活人能那样摆布四吨。你是怎么做到的，雨果？”
 
-灼热奔泻的太阳。纷乱的瓦砾。这个深不可测的问题又一次被问了出来，而且是头一回被温和地问了出来。「我父亲——是个生物学家。一位伟大的生物学家。我——是一场实验。」
+灼热奔泻的太阳。纷乱的瓦砾。这个深不可测的问题又一次被问了出来，而且是头一回被温和地问了出来。“我父亲——是个生物学家。一位伟大的生物学家。我——是一场实验。”
 
 ===Original===
 “Good Lord! And﻿—and that’s why you’ve kept your past dark, Hugo?”
@@ -8565,13 +8553,13 @@ Hot, streaming sun. Tumbled debris. This profound question asked again, asked mi
 
 “Perhaps,” Hugo heard himself saying, “I’d like to tell you.”
 ===Chinese===
-「天哪！那——所以你才一直把你的过去瞒着，雨果？」
+“天哪！那——所以你才一直把你的过去瞒着，雨果？”
 
-「当然。没有多少人——」
+“当然。没有多少人——”
 
-「受得住这个打击？你忘了我们——这里的人——都是科学家。我不逼你。」
+“受得住这个打击？你忘了我们——这里的人——都是科学家。我不逼你。”
 
-「也许，」雨果听见自己说，「我倒愿意讲给你听。」
+“也许，”雨果听见自己说，“我倒愿意讲给你听。”
 
 ===Original===
 “In that case﻿—in my room﻿—tonight. I should like to hear.”
@@ -8580,11 +8568,11 @@ That night, after a day of indecision, Hugo sat in a dim light and poured out th
 
 “It isn’t as bad as that﻿—Dan.”
 ===Chinese===
-「那样的话——到我自己房里——今晚。我很想听一听。」
+“那样的话——到我自己房里——今晚。我很想听一听。”
 
-那天夜里，在踌躇了一整日之后，雨果坐在一盏幽暗的灯下，把平生的故事倾倒出来。哈丁从头到尾不打断，不评说，直到结尾。然后他轻声道：「你这可怜的人。唉，你这苦命的可怜虫。」雨果看见他在落泪。他想要笑一笑。
+那天夜里，在踌躇了一整日之后，雨果坐在一盏幽暗的灯下，把平生的故事倾倒出来。哈丁从头到尾不打断，不评说，直到结尾。然后他轻声道：“你这可怜的人。唉，你这苦命的可怜虫。”雨果看见他在落泪。他想要笑一笑。
 
-「没有那么糟——丹。」
+“没有那么糟——丹。”
 
 ===Original===
 “Son”﻿—his voice choked with emotion﻿—“this thing﻿—this is my lifework. This is why you came to my office last winter. This is﻿—the most important thing on earth. What a story! What a man you are!”
@@ -8593,11 +8581,11 @@ That night, after a day of indecision, Hugo sat in a dim light and poured out th
 
 “Don’t be modest. I know. I feel. I understand.”
 ===Chinese===
-「孩子」——他的声音激动得发哽——「这件事——这正是我的毕生事业。这就是去年冬天你上我办公室来的缘由。这是——世上头等重要的大事。何等惊人的故事！你是个何等了不起的人！」
+“孩子”——他的声音激动得发哽——“这件事——这正是我的毕生事业。这就是去年冬天你上我办公室来的缘由。这是——世上头等重要的大事。何等惊人的故事！你是个何等了不起的人！”
 
-「恰恰相反——」
+“恰恰相反——”
 
-「别谦虚了。我知道。我感觉得到。我懂。」
+“别谦虚了。我知道。我感觉得到。我懂。”
 
 ===Original===
 Hugo’s head shook sadly. “Perhaps not. You can see﻿—I have tried everything. In itself, it is great. I can see that. It is, objectively, the most important thing on earth. But the other way﻿—What can I do? Tell me that. You cannot tell me. I can destroy. As nothing that ever came before or will come again, I can destroy. But destruction﻿—as I believe, as you believe﻿—is at best only a step toward recreation. And what can I make afterwards? Think. Think, man! Rack your brains! What?” His hands clenched and unclenched. “I can build great halls and palaces. Futile! I can make bridges. I can rip open mountains and take out the gold. I am that strong. It is as if my metabolism was atomic instead of molecular. But what of it? Stretch your imagination to its uttermost limits﻿—and what can I do that is more than an affair of petty profit to myself? Mankind has already extended its senses and its muscles to their tenth powers. He can already command engines to do what I can do. It is not necessary that he become an engine himself. It is preposterous that he should think of it﻿—even to transcend his engines. I defy you, I defy you with all my strength, to think of what I can do to justify myself!”
@@ -8606,11 +8594,11 @@ The words had been wrung from Hugo. Perspiration trickled down his face. He bit 
 
 “Look at me in another light,” Hugo went on. “I’ve tried to give you an inkling of it. You were the first who saw what I could do﻿—glimpsed a fraction of it, rather﻿—and into whose face did not come fear, loathing, even hate. Try to live with a sense of that. I can remember almost back to the cradle that same thing. First it was envy and jealousy. Then, as I grew stronger, it was fear, alarm, and the thing that comes from fear﻿—hatred. That is another and perhaps a greater obstacle. If I found something to do, the whole universe would be against me. These little people! Can you imagine what it is to be me and to look at people? A crowd at a ball game? A parade? Can you?”
 ===Chinese===
-雨果黯然摇头。「也许你并不懂。你看得出来——我什么都试过了。就其本身而言，它是伟大的。这一点我看得到。客观地说，它是世上头等重要的大事。可是换个方向——我能做什么？你说给我听。你说不出来。我能毁坏。空前绝后，我能毁坏。可是毁坏——如你所信，也如我所信——充其量只是走向再造的一步。而事后我能造出什么？想。想啊，老兄！绞尽你的脑汁！造什么？」他的双手一握一松。「我能建起宏大的厅堂与宫殿。徒劳！我能架桥。我能撕开山岭，掏出黄金。我有的是这样的力气。这就仿佛我的新陈代谢是原子的，而非分子的。可那又怎样？把你的想象力抻到极限——我能做出哪一件超出给我自己赚蝇头小利的事？人类早已把自己的感官与筋肉延展到十次幂。他早已能号令机器去做我能做的一切。他没有必要自己变作一台机器。他竟会动这种念头——哪怕是想着超越他的机器——也是荒诞不经。我倒要难一难你，我拼着全身力气难一难你——想出一件我能做、足以自证其身的事来！」
+雨果黯然摇头。“也许你并不懂。你看得出来——我什么都试过了。就其本身而言，它是伟大的。这一点我看得到。客观地说，它是世上头等重要的大事。可是换个方向——我能做什么？你说给我听。你说不出来。我能毁坏。空前绝后，我能毁坏。可是毁坏——如你所信，也如我所信——充其量只是走向再造的一步。而事后我能造出什么？想。想啊，老兄！绞尽你的脑汁！造什么？”他的双手一握一松。“我能建起宏大的厅堂与宫殿。徒劳！我能架桥。我能撕开山岭，掏出黄金。我有的是这样的力气。这就仿佛我的新陈代谢是原子的，而非分子的。可那又怎样？把你的想象力抻到极限——我能做出哪一件超出给我自己赚蝇头小利的事？人类早已把自己的感官与筋肉延展到十次幂。他早已能号令机器去做我能做的一切。他没有必要自己变作一台机器。他竟会动这种念头——哪怕是想着超越他的机器——也是荒诞不经。我倒要难一难你，我拼着全身力气难一难你——想出一件我能做、足以自证其身的事来！”
 
-这些话是从雨果身上绞榨出来的。汗水顺着他的脸淌。他咬住嘴唇，强自按捺。年长的那位神色凝重。「你全部的情感、你的省思、你的渴慕与热望，归结起来——归结到这一步。然而——」
+这些话是从雨果身上绞榨出来的。汗水顺着他的脸淌。他咬住嘴唇，强自按捺。年长的那位神色凝重。“你全部的情感、你的省思、你的渴慕与热望，归结起来——归结到这一步。然而——”
 
-「再换一面看我，」雨果接着说。「我一直想让你略窥一点端倪。你是头一个看见我能做什么的人——不如说，瞥见了其中一角——而脸上不曾浮出恐惧、憎恶、甚至仇恨的人。带着这份意识过日子试试。几乎从摇篮时代起，我记取的就是这同一件事。起初是艳羡与嫉妒。后来，随着我越长越强，就成了恐惧、惊惶，以及恐惧所生之物——仇恨。这是另一重、也许更大的障碍。纵然我找到可做之事，整个宇宙都会与我为敌。这些小小的人！你能想象身为我、去看人是什么滋味吗？球场上的一群看客？一支游行的队伍？你能吗？」
+“再换一面看我，”雨果接着说。“我一直想让你略窥一点端倪。你是头一个看见我能做什么的人——不如说，瞥见了其中一角——而脸上不曾浮出恐惧、憎恶、甚至仇恨的人。带着这份意识过日子试试。几乎从摇篮时代起，我记取的就是这同一件事。起初是艳羡与嫉妒。后来，随着我越长越强，就成了恐惧、惊惶，以及恐惧所生之物——仇恨。这是另一重、也许更大的障碍。纵然我找到可做之事，整个宇宙都会与我为敌。这些小小的人！你能想象身为我、去看人是什么滋味吗？球场上的一群看客？一支游行的队伍？你能吗？”
 
 ===Original===
 “Great God,” the scientist breathed.
@@ -8621,13 +8609,13 @@ The words had been wrung from Hugo. Perspiration trickled down his face. He bit 
 
 “Shall I walk to my grave afraid that I shall let go of myself, searching everywhere for something to absorb my energy? Shall I?”
 ===Chinese===
-「伟大的上帝啊。」科学家低低吐出一口气。
+“伟大的上帝啊。”科学家低低吐出一口气。
 
-「当我看清他们的本相，当他们把合力的憎厌与否定那庞大的总体压到我身上，当我觉出怒火在自己胸中往上升——你能设想么——？」
+“当我看清他们的本相，当他们把合力的憎厌与否定那庞大的总体压到我身上，当我觉出怒火在自己胸中往上升——你能设想么——？”
 
-「够了。我不想去试。不去想那个。我——」
+“够了。我不想去试。不去想那个。我——”
 
-「难道要我提心吊胆地走向坟墓，生怕自己放开来一发不可收拾，于是四处搜寻些什么来消纳我的精力？难道要这样么？」
+“难道要我提心吊胆地走向坟墓，生怕自己放开来一发不可收拾，于是四处搜寻些什么来消纳我的精力？难道要这样么？”
 
 ===Original===
 “No.”
@@ -8638,13 +8626,13 @@ The professor spoke with a firm concentration. Hugo arrested himself. “Then wh
 
 The words were like cold water to Hugo. He pulled himself together with a physical effort and replied: “You mean﻿—that I have not guessed it so far?”
 ===Chinese===
-「不。」
+“不。”
 
-教授说得沉着而专注。雨果收住了。「那么是什么？」
+教授说得沉着而专注。雨果收住了。“那么是什么？”
 
-「你可曾想到过，你把你的使命整个儿错过了？」
+“你可曾想到过，你把你的使命整个儿错过了？”
 
-这话于雨果如一瓢冷水。他费了把力气才把自己重新拢住，答道：「你是说——迄今我都不曾猜中过它？」
+这话于雨果如一瓢冷水。他费了把力气才把自己重新拢住，答道：“你是说——迄今我都不曾猜中过它？”
 
 ===Original===
 “Precisely.”
@@ -8655,13 +8643,13 @@ The words were like cold water to Hugo. He pulled himself together with a physic
 
 “Then, for the love of God, what is it?”
 ===Chinese===
-「正是。」
+“正是。”
 
-「我从没想到过。没想到竟是整个儿错过了。」
+“我从没想到过。没想到竟是整个儿错过了。”
 
-「你确实错过了。」
+“你确实错过了。”
 
-「那么，看在上帝分上，它究竟是什么？」
+“那么，看在上帝分上，它究竟是什么？”
 
 ===Original===
 Hardin smiled a gentle, wise smile. “Easy there. I’ll tell you. And listen well, Hugo, because tonight I feel inspired. The reason you have missed it is simple. You’ve tried to do everything single-handed﻿—”
@@ -8672,13 +8660,13 @@ Hardin smiled a gentle, wise smile. “Easy there. I’ll tell you. And listen w
 
 “Science?”
 ===Chinese===
-哈丁露出一个温和而睿智的微笑。「别急。我这就告诉你。好好听着，雨果，因为今晚我灵思沛然。你错过它的缘由很简单。你一直想凭一己之力包办一切——」
+哈丁露出一个温和而睿智的微笑。“别急。我这就告诉你。好好听着，雨果，因为今晚我灵思沛然。你错过它的缘由很简单。你一直想凭一己之力包办一切——”
 
-「恰恰相反。我罗致过的每一种助力，无一不彻底辜负了我。」
+“恰恰相反。我罗致过的每一种助力，无一不彻底辜负了我。”
 
-「除了一种。」
+“除了一种。”
 
-「科学？」
+“科学？”
 
 ===Original===
 “No. Your own kind, Hugo.”
@@ -8689,13 +8677,13 @@ The words did not convey their meaning for several seconds. Then Hugo gasped. �
 
 Hugo groaned. “To make a thousand men live my life﻿—”
 ===Chinese===
-「不是。是你自己的同类，雨果。」
+“不是。是你自己的同类，雨果。”
 
-这句话的意思过了好几秒钟才传到他心里。随后雨果倒抽一口气。「你是说——别的同我一样的人？」
+这句话的意思过了好几秒钟才传到他心里。随后雨果倒抽一口气。“你是说——别的同我一样的人？”
 
-「正是。别的同你一样的人。不是一个两个。是几十个、几百个。还有女人。个个都经过极严格的拣选。优生学的后裔。由一个专为此目的而设的社团秘密栽培、秘密抚育。未必是你的孩子，而是最好的父母的孩子。完美的身体，智识的头脑，你的力量。你还不明白么，雨果？你不是旧世界的改良者。你是新世界的开端。我们先从一千个你这样的人着手。你们自聚而居、生息繁衍，创出自己的艺术、自己的工业、自己的理想。新的泰坦（Titans）！然后——慢慢地——你们统治世界。征服并荡尽你我以及一切有识之士所反对的这一切。到头来——你们独尊于世，至高无上。」
+“正是。别的同你一样的人。不是一个两个。是几十个、几百个。还有女人。个个都经过极严格的拣选。优生学的后裔。由一个专为此目的而设的社团秘密栽培、秘密抚育。未必是你的孩子，而是最好的父母的孩子。完美的身体，智识的头脑，你的力量。你还不明白么，雨果？你不是旧世界的改良者。你是新世界的开端。我们先从一千个你这样的人着手。你们自聚而居、生息繁衍，创出自己的艺术、自己的工业、自己的理想。新的泰坦（Titans）！然后——慢慢地——你们统治世界。征服并荡尽你我以及一切有识之士所反对的这一切。到头来——你们独尊于世，至高无上。”
 
-雨果呻吟了一声。「叫一千个人过我这辈子——」
+雨果呻吟了一声。“叫一千个人过我这辈子——”
 
 ===Original===
 “But they will not. Suppose you had been proud of your strength. Suppose you had not been compelled to keep it a secret. Suppose you could have found glorious uses for it from childhood﻿—”
@@ -8706,13 +8694,13 @@ Hugo groaned. “To make a thousand men live my life﻿—”
 
 “Yes, I see. At last, thank God, I do see!”
 ===Chinese===
-「可他们不会的。假想你一向为自己的力气自豪。假想你从不必把它守成秘密。假想你从孩提时起就能为它找到荣耀的用场——」
+“可他们不会的。假想你一向为自己的力气自豪。假想你从不必把它守成秘密。假想你从孩提时起就能为它找到荣耀的用场——”
 
-「在山里，」雨果低声道，眼神如痴如醉，「那里太阳和暖、白昼悠长——这些孩子渐渐长大。甚至就在此地，就在这个地方——」
+“在山里，”雨果低声道，眼神如痴如醉，“那里太阳和暖、白昼悠长——这些孩子渐渐长大。甚至就在此地，就在这个地方——”
 
-「我也正这么想。你还不明白么，雨果？」
+“我也正这么想。你还不明白么，雨果？”
 
-「是的，我明白。终于——感谢上帝——我真的明白了！」
+“是的，我明白。终于——感谢上帝——我真的明白了！”
 
 ===Original===
 For a long time their thoughts ran wild. When they cooled, it was to formulate plans. A child taken here. Another there. A city in the jungle﻿—the jungle had harboured races before: not only these Mayas, but the Incas, Khmers, and others. A modern city for dwellings, and these tremendous ruins would be the blocks for the nursery. They would teach them art and architecture﻿—and science. Engineering, medicine﻿—their own, undiscovered medicine﻿—the new Titans, the sons of dawn﻿—so ran their inspired imaginations.
@@ -8725,7 +8713,7 @@ When the night was far advanced and the camp was wrapped in slumber, they made a
 
 夜已阑珊，营地酣梦四合，他们同这圣火订下了停战之约。他们彼此握了握手。
 
-「晚安，雨果。明天我们把笔记梳理一遍。」
+“晚安，雨果。明天我们把笔记梳理一遍。”
 
 ===Original===
 “I’ll bring them.”
@@ -8734,9 +8722,9 @@ When the night was far advanced and the camp was wrapped in slumber, they made a
 
 Hugo lay on his bed, more ecstatic than he had ever been in his life. By and by he slept. Then, as if the ghosts of Uctotol had risen, his mind was troubled by a host, a pageant of dreams. He turned in his sleep, rending his blankets. He moaned and mumbled. When he woke, he understood that his soul had undergone another of its diametric inversions. The mad fancies of the night before had died and memory could not rekindle them. Little dreads had goaded away their brightness. Conscience was bickering inside him. Humanity was content; it would hate his new race. And the new race, being itself human, might grow top-heavy with power. If his theory about the great builders of the past was true, then perhaps this incubus would explain why the past was no more. If his Titans disagreed and made war on each other﻿—surely that would end the earth. He quailed.
 ===Chinese===
-「我带去。」
+“我带去。”
 
-「那就晚上见。」
+“那就晚上见。”
 
 雨果躺在床上，比平生任何时刻都更加心醉神迷。渐渐地，他睡着了。随后，仿佛乌克托托尔的群鬼一齐升起来了，他的心被一大群、一整列盛会行列般的梦搅扰不休。他在睡梦中翻腾，把毯子都撕破了。他呻吟着，含混地咕哝着。醒来时，他明白自己的灵魂又经历了一次截然的大倒转。昨夜那些疯狂的奇想已经死去，记忆再也点不着它们了。些微的忧惧已把它们的亮光驱散。良知在他心里喋喋争执。人类自安其位；它会恨他的新族类。而新族类本身既是人，也难免被权势压得头重脚轻。倘若他关于往昔伟大建造者的理论是真的，那么这梦魇或许正可解释往昔何以不复存在。倘若他的泰坦们各执己见、彼此开战——那势必要了结这地球。他胆寒了。
 
@@ -8753,9 +8741,9 @@ He sat with his head on his hands until his thoughts were disturbed. A humid bre
 
 他双手抱头坐着，直到思绪受了搅扰。一股湿热的气息已从丛林地表懒懒地升起。太阳黯淡了。朝地平线望去，他望得见一朵乌云。有一瞬他惊住了——这变化何其巨大，又何其无声无息。他心头涌起一阵急切的冲动，想回谷地去。他没有依从，只管望着暴风雨逼近。第一道细剑般的闪电刺进逼近的云腹，又一次向他发出警告。他兀自岿然站着。他是到这儿来思考的。
 
-「我必须回去，着手这项事业，」他对自己说。「我找到一个朋友了！」乌云正在压下来。雷声在天宇的阁楼里反刍。「这是愚妄，」他一遍遍重复，「愚妄，愚妄，当面冒犯上帝的愚妄。」此刻太阳熄了，像一盏吹灭的灯，地平线悄悄爬近。北面垂下了一幅倾盆大雨的帷幕。「他们会把大地装点得很美，」他说，随即又一迭声道：「这件事本身并不美。它是错的。」他的激动迅速高涨。乌云像一只巨手朝山上合拢过来。他腿上的肌肉颤起来。
+“我必须回去，着手这项事业，”他对自己说。“我找到一个朋友了！”乌云正在压下来。雷声在天宇的阁楼里反刍。“这是愚妄，”他一遍遍重复，“愚妄，愚妄，当面冒犯上帝的愚妄。”此刻太阳熄了，像一盏吹灭的灯，地平线悄悄爬近。北面垂下了一幅倾盆大雨的帷幕。“他们会把大地装点得很美，”他说，随即又一迭声道：“这件事本身并不美。它是错的。”他的激动迅速高涨。乌云像一只巨手朝山上合拢过来。他腿上的肌肉颤起来。
 
-「但愿真有一个上帝，」他低声道，「那我要作一篇何等的祷告啊！」随即风来了，像一件看得见摸得着的东西，把手指推过下方的草木，卷着尘土，一路旋上山来。风过了是雨——沉重的、咆哮的雨，落下来不是一滴滴，而是一股股粗流。闪电连绵不绝。它照亮远处白顶的峰峦，那些峰峦在风暴的狂怒里仿佛摇曳。它把云劈开，飓风又把裂缝弥合。一切光都熄灭了。世界裹进了黑暗。
+“但愿真有一个上帝，”他低声道，“那我要作一篇何等的祷告啊！”随即风来了，像一件看得见摸得着的东西，把手指推过下方的草木，卷着尘土，一路旋上山来。风过了是雨——沉重的、咆哮的雨，落下来不是一滴滴，而是一股股粗流。闪电连绵不绝。它照亮远处白顶的峰峦，那些峰峦在风暴的狂怒里仿佛摇曳。它把云劈开，飓风又把裂缝弥合。一切光都熄灭了。世界裹进了黑暗。
 
 ===Original===
 Hugo clutched his precious books in the remnants of his clothing and braced himself on the bare rock. His voice roared back into the storm the sounds it gave. He flung one hand upward.
@@ -8770,10 +8758,10 @@ After three days of frantic searching, Daniel Hardin came upon the incredible pa
 ===Chinese===
 雨果把珍贵的书裹进衣衫的残余里，在光秃的岩石上扎稳了身子。风暴掷来什么声响，他便用自己的嗓音吼还给它什么。他一只手向上猛挥。
 
-「此刻——上帝——哦，上帝——倘若真有上帝——告诉我！我能抗你么？我能抗你的世界么？这是你的旨意么？还是说，你也同全人类一样，是无能的？哦，上帝！」他把手拢到嘴边，像喊一个名字似的，朝头顶的喧嚣喊出上帝。疯狂罩住了他，那使他血液发黑的苦涩讥诮也在他胸中。
+“此刻——上帝——哦，上帝——倘若真有上帝——告诉我！我能抗你么？我能抗你的世界么？这是你的旨意么？还是说，你也同全人类一样，是无能的？哦，上帝！”他把手拢到嘴边，像喊一个名字似的，朝头顶的喧嚣喊出上帝。疯狂罩住了他，那使他血液发黑的苦涩讥诮也在他胸中。
 
 一道闪电向地面刺去。它击中雨果，用火焰勾出他的轮廓。他的手从嘴边滑落。他的声音熄灭了。他倒在地上。
 
 疯狂搜寻了三天之后，丹尼尔·哈丁撞见了那条穿越丛林的、令人难以置信的通道，循着它一路走到山顶。在那里他找到了雨果·丹纳焦黑的尸身，面朝下卧着。他的衣衫已烧成灰烬，一小堆积灰便是那些笔记本的全部遗存。发现这一切之后，哈丁教授禁不住抬头望了一眼太阳和天空。他的面容悲戚而惶惑。
 
-「我们把他运到那边的乌克托托尔安葬，」他终于开口；「然后——工作将继续下去。」
+“我们把他运到那边的乌克托托尔安葬，”他终于开口；“然后——工作将继续下去。”

@@ -74,7 +74,7 @@ The other lowered his revolver in surprise.
 
 对方一惊，放低了左轮枪。
 
-「原来是你呀，你这撒旦的枝条？」他说。「我说呢，你那颗倒霉红毛脑袋怎么那么眼熟。你跑我家里来干什么？」
+「原来是你呀，你这撒旦的孽种？」他说。「我说呢，你那颗倒霉红毛脑袋怎么那么眼熟。你跑我家里来干什么？」
 
 ===Original===
 Spike uttered a moan of self-pity.
@@ -416,4 +416,4 @@ He turned and put his head in at the window again.
 
 他又转过身来，把头探回窗内。
 
-「这一手干得相当漂亮，」他愉快地说。「我看我得把这一行领受成正经营生才行。晚安。」
+「这一手干得相当漂亮，」他愉快地说。「我看我得把这一行当成正经营生才行。晚安。」

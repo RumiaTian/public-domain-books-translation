@@ -1,5 +1,5 @@
 ## Introduction Who Mocquet Was, and How This Tale Became Known to the Narrator / 引言 莫凯是谁，以及这个故事如何传到叙述者耳中
-### I
+### I / 第一节
 ===Original===
 Why, I ask myself, during those first twenty years of my literary life, from 1827 to 1847, did I so rarely turn my eyes and thoughts towards the little town where I was born, towards the woods amid which it lies embowered, and the villages that cluster round it? How was it that during all that time the world of my youth seemed to me to have disappeared, as if hidden behind a cloud, whilst the future which lay before me shone clear and resplendent, like those magic islands which Columbus and his companions mistook for baskets of flowers floating on the sea?
 
@@ -66,7 +66,7 @@ And is our life, then, bounded by a circle like the earth? Do we, unconsciously,
 ===Chinese===
 那么，我们的一生，难道也像大地一样，被一个圆环所框定？我们是否在不知不觉中，一直朝着出发的那个所在走去？而当我们一步步走向坟墓，是否也正一寸寸地，重新靠近那个摇篮？
 
-### II
+### II / 第二节
 ===Original===
 I cannot say. But what happened to myself, that much at any rate I know. At my first halt along the road of life, my first glance backwards, I began by relating the tale of Bernard and his uncle Berthelin, then the story of Ange Pitou, his fair fiancée, and of Aunt Angélique; after that I told of Conscience and Mariette; and lastly of Catherine Blum and Father Vatrin.
 
@@ -121,7 +121,7 @@ Mocquet, however, is the only person that need occupy our attention for the pres
 ===Chinese===
 不过，眼下只有莫凯一个人值得我们关注。让我尽力向你们介绍他，从他的外貌到他的性情。
 
-### III
+### III / 第三节
 ===Original===
 Mocquet was a man of about forty years of age, short, thickset, broad of shoulder, and sturdy of leg. His skin was burnt brown by the sun, his eyes were small and piercing, his hair grizzled, and his black whiskers met under his chin in a half circle.
 
@@ -158,7 +158,7 @@ Such was Mocquet with respect to outward appearance. In the following pages I wi
 ===Chinese===
 这便是莫凯其人的外貌。在以下几页里，我将努力让大家对他的才智与品性略有所知。
 
-### IV
+### IV / 第四节
 ===Original===
 Early one morning, before my father had risen, Mocquet walked into his room, and planted himself at the foot of the bed, stiff and upright as a signpost.
 
@@ -303,7 +303,7 @@ Old mole was an expression that Mocquet had borrowed from his friend Pierre, the
 ===Chinese===
 “老鼹鼠”这个词，是莫凯从他的朋友、园丁皮埃尔那里借来的；皮埃尔因为没有比鼹鼠更可恨的仇敌，便把“鼹鼠”这个名字加诸一切他所格外憎恶的事物和人物。
 
-### V
+### V / 第五节
 ===Original===
 “I must look carefully into this matter”—these words were not said by my father by reason of any belief he had in the truth of Mocquet’s tale about his nightmare; and even the fact of the nightmare being admitted by him, he gave no credence to the idea that it was Mother Durand who had *nightmared* the keeper. Far from it; but my father was not ignorant of the superstitions of the people, and he knew that belief in spells was still widespread among the peasantry in the country districts. He had heard of terrible acts of revenge carried out by the victims on some man or woman who they thought had bewitched them, in the belief that the charm would thus be broken; and Mocquet, while he stood denouncing Mother Durand to my father, had had such an accent of menace in his voice, and had given such a grip to his gun, that my father thought it wise to appear to agree with everything he said, in order to gain his confidence and so prevent him doing anything without first consulting him.
 
@@ -484,7 +484,7 @@ We have interrupted the conversation to give this explanation; but as there was 
 ===Chinese===
 我们这里打断了对话，特作这番交代；但父亲与莫凯之间原无需任何解释，这一点诸位须明白，他们其实就这样不间断地一直谈了下去。
 
-### VI
+### VI / 第六节
 ===Original===
 “And what is it you do, Mocquet, when you want to catch this animal of yours?” asked my father.
 
@@ -845,7 +845,7 @@ An hour later Mocquet was on his way, and, at the end of three weeks, he rejoine
 ===Chinese===
 “嘿，将军，”莫凯兴高采烈地答道，“我甩掉那只老鼹鼠了；看来她的法力只在自己那一带才管用。”
 
-### VII
+### VII / 第七节
 ===Original===
 Twelve years had passed since Mocquet’s nightmare, and I was now over fifteen years of age. It was the winter of 1817 to 1818; ten years before that date I had, alas! lost my father.
 
@@ -1260,7 +1260,7 @@ But Thou, O God, who gavest me that tear, Thou knowest that it was not because o
 ===Chinese===
 可是，主啊，您既赐下那一滴泪给我，您便知道，我落泪，决不是因为寒冷。
 
-### VIII
+### VIII / 第八节
 ===Original===
 It was pitch dark when we reached Mocquet’s house. We had a savoury omelette and stewed rabbit for supper, and then Mocquet made my bed ready for me. He kept his word to my mother, for I had a good mattress, two white sheets and two good warm coverlids.
 
@@ -1519,7 +1519,7 @@ Mocquet went out and brought in an armful of wood from the timber-yard, and thre
 ===Chinese===
 “枪给您，装的是打鸟的霰弹；好了，把枪往肩上一挎，咱们动身。”
 
-### IX
+### IX / 第九节
 ===Original===
 The meeting-place was on the road leading to Chavigny. Here we found the keepers and some of the huntsmen, and within another ten minutes those who were missing had also joined us. Before five o’clock struck, our number was complete, and then we held a council of war to decide our further proceedings. It was finally arranged that we should first take up our position round the Three Oaks Covert at some considerable distance from it, and then gradually advance so as to form a cordon round it. Everything was to be done with the utmost silence, it being well known that wolves decamp on hearing the slightest noise. Each of us was ordered to look carefully along the path he followed, to make quite sure that the wolf had not left the covert. Meanwhile the field-keeper was holding Mocquet’s hounds in leash.
 

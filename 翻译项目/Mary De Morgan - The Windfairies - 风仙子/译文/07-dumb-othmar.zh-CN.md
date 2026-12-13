@@ -10,7 +10,7 @@ Once upon a time there was a village on the top of a mountain, where during the 
 One evening before the winter had set in, or the roads were blocked with ice, there came along the high road into the village, a dwarf in a yellow cap leading a donkey, on whose back were fastened numberless musical instruments. Fiddles of all sorts, and viols, horns, trumpets, and pipes, and a big drum, and a small one with triangles and cymbals. In the middle of the village the little man stopped and looked about him. “Who would like to hear my music?” he cried, and then as the villagers came crowding around him, he bade them all sit down while he unpacked his mule, but he forbade any of them to help him, or to touch one of the instruments. “For mine is no common music,” he quoth; “all these I have made myself, and in each is a machine which makes it go on playing by itself, if once I start it. See here!” and he took up a long pipe and began to blow, and there came forth the sweetest notes that had ever been heard from any pipe. The little man paused for a minute, with the pipe in his hand, and then laid it down on the ground, when, wonderful to relate, it went on playing of itself.
 
 ===Chinese===
-冬天还没来、道路还未封冰的一个傍晚，大路上走进村来一个戴黄帽子的矮人（dwarf），牵着一头驴，驴背上驮着数不清的乐器：各式提琴、维奥尔琴，还有号角、小号、牧笛，一面大鼓、一面小鼓，外加三角铁和钹。到了村子中央，小个子（the little man）站住脚，四下张望。“谁想听听我的音乐？”他喊道。村民们围拢过来，他便叫大家统统坐下，看他卸骡子上的东西，却不许任何人帮忙，也不许碰一件乐器。“因为我的可不是寻常的音乐，”他说，“这些都是我亲手做的，每件里头都装着一个机括，只要我一开动，它就能自己演奏下去。瞧！”他拿起一支长笛吹了起来，那笛声之甜美，是任何笛子从未发出过的。小个子把笛子握在手里停了片刻，然后把它放在地上——说来奇妙，那笛子竟自己接着吹了下去。
+冬天还没来、道路还未封冰的一个傍晚，大路上走进村来一个戴黄帽子的矮人（dwarf），牵着一头驴，驴背上驮着数不清的乐器：各式提琴、维奥尔琴，还有号角、小号、牧笛，一面大鼓、一面小鼓，外加三角铁和钹。到了村子中央，小个子（the little man）站住脚，四下张望。“谁想听听我的音乐？”他喊道。村民们围拢过来，他便叫大家统统坐下，看他卸骡子上的东西，却不许任何人帮忙，也不许碰一件乐器。“因为我的可不是寻常的音乐，”他说，“这些都是我亲手做的，每件里头都装着一个机括，只要我一开动，它就能自己演奏下去。瞧！”他拿起一支牧笛吹了起来，那笛声之甜美，是任何笛子从未发出过的。小个子把笛子握在手里停了片刻，然后把它放在地上——说来奇妙，那笛子竟自己接着吹了下去。
 
 ===Original===
 All the villagers stared with surprise, and some called out that it was magic, and crossed themselves, but the little man took up another pipe, and set that going too, and then the horns and the trumpets, and the drums and the cymbals, and then he took a fiddle and drew the bow across it, and how it played! It made the people weep and laugh. Othmar lay on the ground listening, and it seemed to him as if the sound were made of silver, and when the musician had started them, and all the other fiddles were playing together, he felt as if he should go mad for joy to hear anything so lovely.
@@ -64,7 +64,7 @@ Othmar sprang up, delighted to go with him, but Hulda, who watched from behind, 
 Othmar and the little dwarf started with the mule laden with instruments, and Othmar led the way down the best road. The dwarf did not speak at all, and so they went on in silence till they had got on to the top of a high hill where they could see the country all round for miles, and the moon was beginning to rise. Here the musician stopped his mule, and stood for a while looking all round. Then he turned, and said to Othmar﻿—“I know now where I am, and here will I stay for tonight, but first before you leave me, would you not like to hear my fiddles and horns again?”
 
 ===Chinese===
-奥特玛同小矮人牵着驮乐器的骡子出发了，奥特玛领路，走的是最好的那条道。矮人一言不发，两人便这样默默前行，直到登上一座高山顶上，从那里可以望见方圆数里的原野，月亮正要升起来。乐师在这里勒住骡子，站了一会儿环顾四周，然后回过头对奥特玛说——“我认得路了，今晚我就歇在这儿。不过在你离开我之前，不想再听听我的提琴和号角吗？”
+奥特玛同小矮人牵着驮乐器的骡子出发了，奥特玛领路，走的是最好的那条道。矮人一言不发，两人便这样默默前行，直到登上一座高山顶上，从那里可以望见方圆数英里的原野，月亮正要升起来。乐师在这里勒住骡子，站了一会儿环顾四周，然后回过头对奥特玛说——“我认得路了，今晚我就歇在这儿。不过在你离开我之前，不想再听听我的提琴和号角吗？”
 
 ===Original===
 “That I would,” cried Othmar, and he sat himself down on the ground delighted, while the little man unloaded the mule.
@@ -298,13 +298,13 @@ The old priest looked at her sadly and shook his head. “My child,” he said, 
 The baker stood and stared at her, and seemed to be half angry. At last he said, “I am sure I don’t know anything about fools. You had better go on to the cake-maker, who lives a mile up the hill. He is, to my mind, the biggest fool in these parts.” And tossing his basket about and seeming to be much offended, he went his way. Hulda went on for a mile up the hill, and there she found a little group of cottages, and in their midst was a shop with an open oven, and she could see its owner busy making cakes and sweets. Hulda went in and bought a cake, and as she sat and ate it, she asked the man timidly if he knew many of the people in that neighbourhood, and if any were very ignorant and foolish.
 
 ===Chinese===
-面包师站着直瞪她，似乎有几分恼了。末了他说：“傻瓜的事我一概不知。你最好再往前走，去找做糕点的，他住在往山上去约一公里半的地方。依我看，他是这一带头一号的大傻瓜。”他把篮子一甩，像是大大地生了气，径自走了。胡尔达往山上走了约一公里半，来到一小片村舍中间，有一家带敞口烤炉的铺子，看得见店主正忙着做糕点糖果。胡尔达进去买了一块糕，坐着吃的时候，怯生生地问他认不认识这一带的许多人，其中有没有非常无知、非常傻的。
+面包师站着直瞪她，似乎有几分恼了。末了他说：“傻瓜的事我一概不知。你最好再往前走，去找做糕点的，他住在往山上去一英里的地方。依我看，他是这一带头一号的大傻瓜。”他把篮子一甩，像是大大地生了气，径自走了。胡尔达往山上走了一英里，来到一小片村舍中间，有一家带敞口烤炉的铺子，看得见店主正忙着做糕点糖果。胡尔达进去买了一块糕，坐着吃的时候，怯生生地问他认不认识这一带的许多人，其中有没有非常无知、非常傻的。
 
 ===Original===
 “Indeed,” cried the man, “you may well ask that. Why, a more silly, ignorant set of folk I never knew, quite different from the people in my native town, but that is miles away.”
 
 ===Chinese===
-“可不是，”那人喊道，“你算问着了。嘿，这样一群又蠢又无知的家伙，我从没见过，跟我老家的人全不一样——不过那隔着好几里地呢。”
+“可不是，”那人喊道，“你算问着了。嘿，这样一群又蠢又无知的家伙，我从没见过，跟我老家的人全不一样——不过那隔着好几英里呢。”
 
 ===Original===
 “And who do you think the silliest then?” asked Hulda.
@@ -339,7 +339,7 @@ The baker stood and stared at her, and seemed to be half angry. At last he said,
 The fool looked at her very gravely, but he said nothing; so then she went on to tell him how the little man had come to their village, and how he had stolen Othmar’s voice, and how she had come out to seek it. Just as she finished speaking, there rose from the ground a raven, and soared above their heads. When he saw it the fool pointed to it, and cried out, “The raven, the raven, follow the raven,” and as the raven flew, he ran after him with Hulda following in turn. They ran for a long way, the fool leaping and bounding, and pointing with his finger and crying, “The raven, the raven, do what the raven does.” Then suddenly he turned, giving a wild laugh, and began to run home again, but as he went he nodded and called to Hulda, “Follow the raven, follow it, do what the raven does.”
 
 ===Chinese===
-傻瓜神情很郑重地看着她，却一言不发；于是她接着讲下去，讲那小个子怎样来到他们村子，怎样偷走了奥特玛的嗓音，她又怎样出来寻找。她的话音刚落，地里飞起一只渡鸦，在他们头顶盘旋。傻瓜一见便指着他喊：“渡鸦，渡鸦，跟着渡鸦走！”渡鸦往哪儿飞，他就跟在后面跑，胡尔达又跟着他。他们跑了很远，傻瓜连蹦带跳，用手指着，嘴里喊着：“渡鸦，渡鸦，渡鸦做什么你就做什么！”忽然他转过身，狂笑一声，撒腿往家跑了，一边跑一边朝胡尔达点头喊：“跟着渡鸦，跟着它，渡鸦做什么你就做什么。”
+傻瓜神情很郑重地看着她，却一言不发；于是她接着讲下去，讲那小个子怎样来到他们村子，怎样偷走了奥特玛的嗓音，她又怎样出来寻找。她的话音刚落，地里飞起一只渡鸦，在他们头顶盘旋。傻瓜一见便指着它喊：“渡鸦，渡鸦，跟着渡鸦走！”渡鸦往哪儿飞，他就跟在后面跑，胡尔达又跟着他。他们跑了很远，傻瓜连蹦带跳，用手指着，嘴里喊着：“渡鸦，渡鸦，渡鸦做什么你就做什么！”忽然他转过身，狂笑一声，撒腿往家跑了，一边跑一边朝胡尔达点头喊：“跟着渡鸦，跟着它，渡鸦做什么你就做什么。”
 
 ===Original===
 Hulda felt inclined to burst into tears with disappointment, but still she ran meekly after the bird, murmuring to herself, “He said follow the raven, but what good can that do me?” But when the fool had turned back, the raven slackened his pace, and cawed and lighted on a tree, and Hulda, panting for breath, sat down under it, and looked up at it.
@@ -513,7 +513,7 @@ At this the man started and called out, “Good Lord, she is clean off her head.
 At this the man burst out laughing. “Why, what has that to do with you?” he cried; “a raven will often carry a worm for a bit. Drop this snake at once, you silly lass, or, better still, hold it firm while I crush its head with my poker.” And he seized the poker to kill it with.
 
 ===Chinese===
-那人听了放声大笑。“嗐，那跟你有什么相干？”他喊道，“乌鸦叼条虫，叺一会儿就吞了，常有的事。快把这蛇扔了，傻姑娘；要不，更好些，你攥紧了，我用拨火棍砸烂它的脑袋。”说着他抓起拨火棍要打死它。
+那人听了放声大笑。“嗐，那跟你有什么相干？”他喊道，“乌鸦叼条虫，衔一会儿就吞了，常有的事。快把这蛇扔了，傻姑娘；要不，更好些，你攥紧了，我用拨火棍砸烂它的脑袋。”说着他抓起拨火棍要打死它。
 
 ===Original===
 Then Hulda was frightened lest he might steal the snake from her, or kill it by force, and she ran on; but she ran in such haste that she stumbled against the baker who was just coming out from his shop with his basket of loaves on his arm.
@@ -531,7 +531,7 @@ Then Hulda was frightened lest he might steal the snake from her, or kill it by 
 “It is only a snake I have found,” said Hulda, when she had asked the man’s pardon, and she tried to hide the snake in her skirt, but the baker seized her arm and made her show it to him.
 
 ===Chinese===
-“不过是我捡到的一条蛇。”胡尔达说，先向那人赔了不是。她想方把蛇藏进裙子，面包师却抓住她的胳膊，逼她拿出来给他看。
+“不过是我捡到的一条蛇。”胡尔达说，先向那人赔了不是。她想把蛇藏进裙子，面包师却抓住她的胳膊，逼她拿出来给他看。
 
 ===Original===
 “What on earth are you carrying a live snake with you for?” he asked. “Don’t you know they are venomous beasts, and the bite of one is certain death?” And, like the cake-maker, he tried to wrench the snake from her. At this Hulda was terribly frightened.

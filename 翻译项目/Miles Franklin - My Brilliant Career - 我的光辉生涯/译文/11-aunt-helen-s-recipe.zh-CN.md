@@ -76,7 +76,7 @@ When a woman is separated from her husband it is the religion of the world at la
 Of course I agreed. I took a long and critical survey of myself in the glass. There was reflected a pair of hands, red and coarsened with rough work, a round face, shiny and swollen with crying, and a small round figure enshrouded in masses of hair falling in thick waves to within an inch or two of the knees. A very ugly spectacle, I thought. Aunt Helen turned the face of the large mirror flat against the wall, while I remarked despondently, “you can make me only middling ugly, you must be a magician.”
 
 ===Chinese===
-我自然依了。我对着镜子，把自己久久地、苛刻地端量了一遍。镜中映出一双手，叫粗活磨得又红又糙；一张圆脸，哭得又亮又肿；还有一副圆滚滚的小身材，裹在重重叠叠的浓发里，那头发一波一波厚厚地垂下来，离膝盖只差一两英寸。好丑的一幅景象，我想。海伦姨妈把那面大镜子的镜面平平地扣向墙壁，我只管丧气地嘟囔：“你至多能把我弄成个中等程度的丑，那你准是个魔法师。”
+我自然依了。我对着镜子，把自己久久地、苛刻地端量了一遍。镜中映出一双手，叫粗活磨得又红又糙；一张圆脸，哭得又亮又肿；还有一副圆滚滚的小身材，裹在重重叠叠的浓发里，那头发一波一波厚厚地垂下来，离膝盖只差一两英寸。好丑的一幅景象，我想。海伦姨妈把那面大镜子的镜面平平地扣向墙壁，我只管丧气地嘟囔：“要是你能把我弄得只剩中等程度的丑，那你准是个魔法师。”
 
 ===Original===
 “Come now, part of my recipe is that you must not think of yourself at all. I’ll take you in hand in the morning. I hope you will like your room; I have arranged it on purpose to suit you. And now good night, and happy dreams.”
@@ -137,8 +137,6 @@ Aunt Helen used to mischievously tease me about this attention.
 
 ===Chinese===
 “姨妈，你还是告诉他我有多丑的好，免得他自担干系把苹果驮了十二英里来，一见我人，恼恨自己白忙一场。不过话说回来，还是别把我描画给他的好，不然我连苹果也落不着了。”我总这样回她。
-
----
 
 ===Original===
 Aunt Helen was a clever needlewoman. She made all grannie’s dresses and her own. Now she was making some for me, which, however, I was not to see until I wore them. Aunt Helen had this as a pleasant surprise, and went to the trouble of blindfolding me while I was being fitted. While in bed, grannie and auntie being busy, I was often left hours alone, and during that time devoured the contents of my bookshelf.

@@ -92,8 +92,6 @@ Maggie leaned back with one easy movement in her low chair, clasping her hands b
 
 「我明白了。」姑娘简短地说。于是巴克斯特太太又埋头做起她的针线来。
 
----
-
 ===Original===
 It was indeed a rather trying time for the old lady. She was a tranquil and serene soul; and it seemed as if she were doomed to live over a perpetual volcano. It was as pathetic as an amiable cat trying to go to sleep on a rifle range; she was developing the jumps. The first serious explosion had taken place two years before, when her son, then in his third year at Oxford, had come back with the announcement that Rome was the only home worthy to shelter his aspiring soul, and that he must be received into the Church in six weeks’ time. She had produced little books for his edification, as in duty bound, she had summoned Anglican divines to the rescue; but all had been useless, and Laurie had gone back to Oxford as an avowed proselyte.
 
@@ -118,8 +116,6 @@ Now, therefore, there was a new situation to face, and Mrs. Baxter was regarding
 
 于是如今便有了一桩新的局面要应付，而巴克斯特太太正忧心忡忡地打量着它。
 
----
-
 ===Original===
 It is true that mothers know sometimes more of their sons than their sons know of themselves, but there are certain elements of character that sometimes neither mothers nor sons appreciate. It was one or two of those elements that Maggie Deronnais, with her hands behind her head, was now considering. It seemed to her very odd that neither the boy himself nor Mrs. Baxter in the least seemed to realize the astonishing selfishness of this very boy’s actions.
 
@@ -138,7 +134,7 @@ Mrs. Baxter broke in on her meditations.
 ===Chinese===
 做母亲的有时确实比儿子本人更了解儿子，这话不假；可性格里有某些成分，是连母亲带儿子都往往看不真切的。玛吉·德罗奈（Maggie Deronnais）双手枕在脑后，此刻正在琢磨的，正是那一两种成分。她觉得非常奇怪：这少年自己也好，巴克斯特太太也好，竟丝毫没有察觉他这少年的行事是何等地惊人地自私。
 
-她认识他已有三年；只是这一阵她有时远在法国（France），余下的时日他又在伦敦（London），所以这一桩后来的事她全未与闻。起初她极其喜欢他；在她眼里他热烈、率真、大方。她喜欢他对母亲的深情，以及他把这情意外露的样子；她喜欢他那有教养的得意劲儿，他对仆人的做派，他对她那冲动而周到之礼。看她每日清早穿着灯笼裤和诺福克夹克、或是花呢套装出现，每至傍晚又换上燕尾服、白衬衫，以及那条因他天性中那一抹显而易见的、带几分桀骜的浪漫主义而穿上的及膝马裤和带扣鞋，于她都是一种真正的乐事。后来她才一点一点地看出那更为显眼的自我中心——他的任性、他的阴晴不定、他的锲而不舍。
+她认识他已有三年；只是这一阵她有时远在法国（France），余下的时日他又在伦敦（London），所以这一桩后来的事她全未与闻。起初她极其喜欢他；在她眼里他热烈、率真、大方。她喜欢他对母亲的深情，以及他把这情意外露的样子；她喜欢他那有教养的得意劲儿，他对仆人的做派，他对她那冲动而周到之礼。看他每日清早穿着灯笼裤和诺福克夹克、或是花呢套装出现，每至傍晚又换上燕尾服、白衬衫，以及那条因他天性中那一抹显而易见的、带几分桀骜的浪漫主义而穿上的及膝马裤和带扣鞋，于她都是一种真正的乐事。后来她才一点一点地看出那更为显眼的自我中心——他的任性、他的阴晴不定、他的锲而不舍。
 
 虽说她自然赞成他皈依天主教，可她对他的动机是否纯正并无把握。她原指望圣教会那种惊人的不容置辩的威严，能在道德上也促他一场转变，一如在审美与智识上改变他的见识。然而这似乎并未发生；而艾米·纽金特这最后一场疯狂的事端，已把她心里的非议扇成了愤慨。她并非反对罗曼蒂克——其实她大半就靠它活着——可有的事更要紧，对于这一回自私的最新表现，她已是——在得体的范围内——能有多气就有多气了。
 
@@ -232,8 +228,6 @@ Maggie smiled slowly, showing a row of very white, strong teeth.
 
 「不，亲爱的，他要待到星期四。」
 
----
-
 ===Original===
 There fell again one of those pleasant silences that are possible in the country. Outside the garden, with the meadows beyond the village road, lay in that sweet September hush of sunlight and mellow color that seemed to embalm the house in peace. From the farm beyond the stable-yard came the crowing of a cock, followed by the liquid chuckle of a pigeon perched somewhere overhead among the twisted chimneys. And within this room all was equally at peace. The sunshine lay on table and polished floor, barred by the mullions of the windows, and stained here and there by the little Flemish emblems and coats that hung across the glass; while those two figures, so perfectly in place in their serenity and leisure, sat before the open fireplace and contemplated the very unpeaceful element that had just walked upstairs incarnate in a pale, drawn-eyed young man in black.
 
@@ -259,8 +253,6 @@ With a sudden movement she leaned forward, took up the bellows, and began to blo
 玛吉从踏进这地方的头一瞬起，就爱上了它。在法国的修道院里，人家曾告诫她尘世的浮华欢乐及其诱惑；然而在这新家过了一周之后，她倒觉得尘世未免太遭人诋毁了。这里有一种平和与受庇护的安全感，连在学校里她也几乎不曾体会过；她就这样一点一点地在这里、与那位母亲和那位儿子安顿下来，直到她渐渐觉得：比起这里悠然、温存的生活——在这里读书、祈祷、在安宁中守住自己的灵魂是如此容易——在伦敦或在朋友家消磨的日子，简直不过是些打断和失误。劳里这桩事，几乎是头一回提醒了她一桩她原只在传闻里晓得的事：爱与死与痛，原是捏就了人生的几根骨头。
 
 她忽然一个动作俯身向前，拿起风箱，把那几根将熄未熄的柴吹成了火焰。
-
----
 
 ===Original===
 Meanwhile, upstairs on a long couch beside the fire in his big bed-sitting room lay a young man on his face motionless.
@@ -296,9 +288,9 @@ Or, once more, clearer than all else he remembered how he had watched her, himse
 This, then, had been the dream; and today the awakening and the end.
 
 ===Chinese===
-换了别的光景，这本该是一张极讨人喜欢的脸。在他那微微带金的棕色鬈发之下，探出一双灰眼睛——一周前还亮着，如今已让泪蒙上，下面印着忧愁的纹路。他那轮廓分明、颇具激情的嘴唇，此刻紧抿着，嘴角下垂，抿成了一条愠怒而自持的线，叫人不忍细看；他那净的肤色，仿佛也染了灰、失了光。他有生之日从未梦见过这样的苦楚。
+换了别的光景，这本该是一张极讨人喜欢的脸。在他那微微带金的棕色鬈发之下，探出一双灰眼睛——一周前还亮着，如今已让泪蒙上，下面印着忧愁的纹路。他那轮廓分明、颇具激情的嘴唇，此刻紧抿着，嘴角下垂，抿成了一条愠怒而自持的线，叫人不忍细看；他那洁净的肤色，仿佛也染了灰、失了光。他有生之日从未梦见过这样的苦楚。
 
-他此刻这样躺着，双手松松地垂在身侧，有时在一阵回忆的剧痛里攥紧，眼前却一幕接一幕地浮现，时而又转向对一个黑暗未来的冥想——那未来里没有生、没有爱，也没有希望。他又看见了艾米，一如他头一回见她的那个通明的七月黄昏：头顶繁星点点地探头，西边一片琥珀色，太阳已带着壮丽的余晖落了下去。她戴着遮阳软帽，穿着印花布裙，踏过那刚割去花朵、芟去乱草、散发着清新气息的草地向他走来，用那种奇的、带着敬畏的倾慕望着他——那倾慕里的逢迎曾叫他满心欢喜。她的脸朝着西，落日的反光落在她脸上，轻柔得如同照在一朵花上的光；她那双蓝眼睛，在一圈金发的圣光下凝视着他。
+他此刻这样躺着，双手松松地垂在身侧，有时在一阵回忆的剧痛里攥紧，眼前却一幕接一幕地浮现，时而又转向对一个黑暗未来的冥想——那未来里没有生、没有爱，也没有希望。他又看见了艾米，一如他头一回见她的那个通明的七月黄昏：头顶繁星点点地探头，西边一片琥珀色，太阳已带着壮丽的余晖落了下去。她戴着遮阳软帽，穿着印花布裙，踏过那刚割去花朵、芟去乱草、散发着清新气息的草地向他走来，用那种奇特的、带着敬畏的倾慕望着他——那倾慕里的逢迎曾叫他满心欢喜。她的脸朝着西，落日的反光落在她脸上，轻柔得如同照在一朵花上的光；她那双蓝眼睛，在一圈金发的圣光下凝视着他。
 
 他又看见了她，那是某一个有月光的黄昏，两人一同站在小溪的水闸旁，在村下那片树林的寂静里，四围与心中尽是仙境。她把一方披肩裹在头上，按着约会偷偷摸摸地绕着弯儿来到这里；依着约定，等他从晚餐里出来——他周身带着这大宅子的全部华彩，全套的礼服、带扣鞋、及膝马裤——便迎上他。那一刻她是何等地不可思议啊——一个有血有肉的甜美仙女，被月光升华到一种空灵的娇弱，带着被阳光吻过的肌肤那种活的苍白，她的眼睛在披巾下像星星似的望着他。他们话说得极少；他们就那样站在闸门边，他一只手臂搂着她，她也甘愿偎着他，时不时颤上一颤；望着那缓缓流淌的溪水那绸缎似的水面——在觉察不到的夜风里，一缕又一缕水雾从水面上悄悄溜走，飘荡着，在沉睡的树林里散失了自己。
 
@@ -334,8 +326,6 @@ Again he writhed over, sick with pain and longing; and so lay.
 
 他又翻过身去，痛与思念令他作呕；就这样躺着。
 
----
-
 ===Original===
 It was ten minutes before he moved again, and then he only roused himself as he heard a foot on the stairs. Perhaps it was his mother.
 
@@ -353,8 +343,6 @@ He stepped to the door and opened it.
 他走到门前，把门打开。
 
 「我这就下来。」他对仆人说。
-
----
 
 ===Original===
 He bore himself at lunch with a respectable self-control, though he said little or nothing. His mother’s attitude he found hard to bear, as he caught her eyes once or twice looking at him with sympathy; and he allowed himself internally to turn to Maggie with relief in spite of his meditations just now. She at least respected his sorrow, he told himself. She bore herself very naturally, though with long silences, and never once met his eyes with her own. He made his excuses as soon as he could and slipped across to the stable yard. At least he would be alone this afternoon. Only, as he rode away half an hour later, he caught a sight of the slender little figure of his mother waiting to have one word with him if she could, beyond the hall-door. But he set his lips and would not see her.
@@ -374,8 +362,6 @@ He did not need these things, he said—certainly not now—nor those labels and
 
 他不需要这些东西，他说——如今当然不需要——也不需要通往那片可疑、不可想象之地的那些标签和路标。他需要的是艾米本人，或者，至少，某种暗示、某种声响、某一瞥，好向他表明她确仍如她一向那样；是在尘世还是在天堂，他全不在乎；只要在某处有一样东西还是她自己，有一个明确而具人格的存在，与他所曾相识的那个意识一脉相承，仍带着那些他自以为识得、且确乎爱过的恩赐。唉！他求的不多。这于上帝何等容易！此刻他在这条孤零零的小巷里、在枝柯之下骑马前行，缰绳松松地搭在马颈上，他那双无所见的眼睛掠过矮林与草场，望向那永恒的群山——一张脸，倏地一现，微笑着又隐去；耳畔一声低语，带着那亲爱的、羞怯的结巴；他膝上轻轻一触，是那双他曾于月光下、看它在月色溪水上方的水闸门上轻轻弹动的、涟漪般的手指。……若上帝要它作一桩秘密，他绝不告诉任何人；他要把它整个留给自己。他如今并不求再占有她；只求确知她还活着，确知死亡并非它看起来的那回事。
 
----
-
 ===Original===
 “Is Father Mahon at home?” he asked, as he halted a mile from his own house in the village, where stood the little tin church, not a hundred yards from its elder alienated sister, to which he and Maggie went on Sundays.
 
@@ -388,7 +374,7 @@ Over the mantelpiece hung a large oleograph of Leo XIII, in cope and tiara, bles
 Laurie looked at it all in dumb dismay. He had seen it before, again and again, but had never realized its horror as he realized it now from the depths of his own misery. Was it really true that his religion could emit such results?
 
 ===Chinese===
-「马洪神父在家么？」他问。他在离家一英里的村子里勒住了马，那里立着那座小小的铁皮教堂，离它那位年长而被夺了去的姊妹堂还不到一百码——他跟玛吉星期天便上那座姊妹堂去。
+「马洪神父在家么？」他问。他在离家一英里的村子里勒住了马，那里立着那座小小的铁皮教堂——离它那位年长而被夺了去的姊妹堂还不到一百码——他跟玛吉星期天便上这里去。
 
 女管家在栅栏那头正摘菜，回过头来告诉他，在。他下了马，把缰绳拴在门柱上，走了进去。
 
@@ -526,8 +512,6 @@ Maggie smiled.
 
 「我看还是不告她为好，」姑娘说，「不然她就要跟他讲什么深呼吸啦，念『唵』（om）啦，诸如此类。不，还是别去管劳里了。」
 
----
-
 ===Original===
 It was a little before one o'clock that the motor arrived, and that there descended from it at the iron gate a tall, slender woman, hooded and veiled, who walked up the little path, observed by Maggie from her bedroom, with a kind of whisking step. The motor moved on, wheeled in through the gates at the left, and sank into silence in the stable-yard.
 
@@ -600,7 +584,7 @@ There was a pregnant silence. Mrs. Baxter's fork sank to her plate.
 ===Chinese===
 「您说得多对啊！——还有——您在这里可有过什么体验？」巴克斯特太太惊惶地望着她。玛吉心里压不住地爆出一阵大笑，可她那端庄的面容上却一点也看不出来。她瞟了劳里一眼，他正一脸颓丧地吃着羊肉。
 
-「就在上星期，」对方兴致勃勃地接着说，「我还跟那位了不起的通灵术（Spiritualism）家文森特先生（Mr. Vincent）谈起这事。您听说过他吧，巴克斯特太太？我跟他说，凡是发生过强烈情感的地方，都被那些情感染上了颜色、印上了痕迹，一如老墙被风雨剥蚀得明明白白。关于这事，我还有过一次十分有趣的谈话——是跟纽曼枢机（Cardinal Newman）谈的——」她朝玛吉粲然一笑，仿佛要叫她放心于自己的正统信仰——「那是不到六个星期以前的事。」
+「就在上星期，」对方兴致勃勃地接着说，「我还跟那位了不起的通灵术者（Spiritualist）文森特先生（Mr. Vincent）谈起这事。您听说过他吧，巴克斯特太太？我跟他说，凡是发生过强烈情感的地方，都被那些情感染上了颜色、印上了痕迹，一如老墙被风雨剥蚀得明明白白。关于这事，我还有过一次十分有趣的谈话——是跟纽曼枢机（Cardinal Newman）谈的——」她朝玛吉粲然一笑，仿佛要叫她放心于自己的正统信仰——「那是不到六个星期以前的事。」
 
 接着是一段意味深长的沉默。巴克斯特太太的叉子落到了盘子上。
 
@@ -910,7 +894,7 @@ He had ridden again alone, and his mind had run, to a certain extent, as might b
 ===Chinese===
 天色已经擦黑了，劳里正在花园里漫无目的地踱着，才听见马车在门外的栅栏边停了下来。
 
-他又独自骑了一回马，他的心思，也不出所料地、在某种程度上，转到了那位新近的客人及其骇人听闻的谈话上。他是个有头脑的年轻人，她那套假神秘的言辞一点也没把他蒙住。然而她那种十足的自信里有某种东西打动了，正如一个人听到一个精彩却失于轻佻的故事，也会苦笑一下。事实上，他的态度也正是大多数基督徒（Christians）在这种情形下的态度。他一点也不相信这些事情会真有其事、字字属实，然而要拿出一条绝对无可辩驳的反驳论据来，却又很难。只不过是，这种事从未落到他头上；它们似乎与经验相悖；而它们的鼓吹者，通常又都是斯台普顿太太那一类人。
+他又独自骑了一回马，他的心思，也不出所料地、在某种程度上，转到了那位新近的客人及其骇人听闻的谈话上。他是个有头脑的年轻人，她那套假神秘的言辞一点也没把他蒙住。然而她那种十足的自信里有某种东西打动了他，正如一个人听到一个精彩却失于轻佻的故事，也会苦笑一下。事实上，他的态度也正是大多数基督徒（Christians）在这种情形下的态度。他一点也不相信这些事情会真有其事、字字属实，然而要拿出一条绝对无可辩驳的反驳论据来，却又很难。只不过是，这种事从未落到他头上；它们似乎与经验相悖；而它们的鼓吹者，通常又都是斯台普顿太太那一类人。
 
 ===Original===
 Two things, however, prevailed to keep the matter before his mind. The first was his own sense of loss, his own experience, sore and hot within him, of the unapproachable emptiness of death; the second, Maggie's attitude. When a plainly sensible and controlled young woman takes up a position of superiority, she is apt, unless the young man in her company happens to be in love with her—and sometimes even when he is—to provoke and irritate him into a camp of opposition. She is still more apt to do so if her relations to him have once been in the line of even greater tenderness.
@@ -1338,7 +1322,7 @@ For it opened up to him, beneath all its sham mysticism, its intolerable affecta
 Here, in this book, written by a living man, whose name and address were given, were stories so startling, and theories so apparently consonant with themselves and with other partly known facts—stories and theories, too, which met so precisely his own overmastering desire, that it is little wonder that he was affected by them.
 
 ===Chinese===
-那么，在这一切之下，必须记住，对他而言唯一千真万确之事，就是他失去了那个他自己的灵魂曾全然寄托于她的灵魂——这种失落之感。无论今天下午还是昨天，也无论今天早上他躺在床上醒着的时候，他都意识到一种不可遏制的冲动：要讨一个征兆，要窥见一眼如今已被剥夺给他的那一切。
+那么，在这一切之下，必须记住，对他而言唯一千真万确之事，就是他失去了那个他自己的灵魂曾全然寄托于她的灵魂——这种失落之感。无论今天下午还是昨天，也无论今天早上他躺在床上醒着的时候，他都意识到一种不可遏制的冲动：要讨一个征兆，要窥见一眼如今已向他关闭的那一切。
 
 他正是在这种心境里读了那本书；那么它使他兴奋起来，也就不足为奇了。
 
@@ -1351,8 +1335,6 @@ Naturally, even during his reading, a thousand answers and adverse comments had 
 
 ===Chinese===
 当然，即便在他阅读的时候，成千条反驳和不利的评论也已涌上他的心头——什么骗局啦、谎话啦、幻觉啦——然而，那一种可能性仍然存在。这里有一些活着的男男女女，他们同样具备平常的感官和理性，却一桩桩、一件件、明明白白地宣告：在某年某月某日，在某处某地，在采取了种种防范欺诈的手段之后，他们收到了来自死者的讯息——这些讯息的含义只有他们自己才懂得——他们亲眼见过、在充足的光线下见过他们所爱的死者的真实面貌，他们甚至握过他们的手，与那些他们亲眼看着死去、亲眼看着下葬的人的身体，相拥过一刹那。
-
----
 
 ===Original===
 When the ladies' footsteps had ceased to sound overhead, Laurie went to the French window, opened it, and passed on to the lawn.
@@ -1424,7 +1406,7 @@ For the rest, she was a small, fair-haired woman, with penciled dark eyebrows, a
 
 至于劳拉夫人本人，她还没有完全挣脱朋友们有时所谓的「所谓启示的裹尸布」。在她看来，事物可以同时既真又不真——这一层仿佛是一条深刻的真理：用她自己的话来说，在这边（This Side）成立的，到了那边（the Other）也许便是谎话。因此她惯于上午去卡尔顿花园（Carlton Gardens）的万圣堂（All Saints’），晚上又出入各种通灵客厅或通灵讲堂，并向朋友们宣称，这两方面彼此之间照应发明，是何等美妙。
 
-至于其余，她是个身材娇小、金发白皙的女人，描着黑眉，生一只小小的鹰钩鼻，戴一副金丝夹鼻眼镜，衣着品味极佳。
+至于其余，她是个身材娇小、金发白皙的女人，描着黑眉，生一只小小的鹰钩鼻，戴一副金丝夹鼻眼镜（pince-nez），衣着品味极佳。
 
 ===Original===
 The two were seated this Tuesday evening, a week after Mrs. Stapleton’s visit to the Stantons, in the drawing room of the Queen’s Gate house, over the remnants of what corresponded to five-o’clock tea. I say “corresponded,” since both of them were sufficiently advanced to have renounced actual tea altogether. Mrs. Stapleton partook of a little hot water out of a copper-jacketed jug; her hostess of boiled milk. They shared their Plasmon biscuits together. These things were considered important for those who would successfully find the Higher Light.
@@ -1438,7 +1420,7 @@ At this instant they were discussing Mr. Vincent.
 “And then his powers,” continued Lady Laura—“his powers always seem to me so much greater. The magnetism is so much more evident.”
 
 ===Chinese===
-这个星期二的傍晚，距斯台普顿太太去斯坦顿家已有一周，两人坐在王后门宅子的客厅里，面前摆着某种相当于五点钟茶点的东西的残局。我说「相当于」，因为她们二位都已修炼到相当境界，索性把真正的茶 altogether 戒了。斯台普顿太太从一个铜壳壶里喝一点热水；她的女主人则喝煮过的牛奶。两人一同分享她们的普拉斯蒙（Plasmon）饼干。凡欲成功地寻得那更高之光（the Higher Light）的人，这些都是不可忽视的要务。
+这个星期二的傍晚，距斯台普顿太太去斯坦顿家已有一周，两人坐在王后门宅子的客厅里，面前摆着某种相当于五点钟茶点的东西的残局。我说「相当于」，因为她们二位都已修炼到相当境界，索性把真正的茶彻底戒了。斯台普顿太太从一个铜壳壶里喝一点热水；她的女主人则喝煮过的牛奶。两人一同分享她们的普拉斯蒙（Plasmon）饼干。凡欲成功地寻得那更高之光（the Higher Light）的人，这些都是不可忽视的要务。
 
 此时此刻，她们正在谈论文森特先生（Mr. Vincent）。
 
@@ -1986,7 +1968,7 @@ Laurie was silent. He did not quite know what to say; and he almost feared the n
 
 「那是属神的启示，」劳里说，自觉站得稳稳的。
 
-「恕我直言，」那一位说，「我一点也没有说那不是属神的启示——那是另一个问题——可是你之接收「它是属神的启示」这一陈述，凭的是人的话。这不属实么？」
+「恕我直言，」那一位说，「我一点也没有说那不是属神的启示——那是另一个问题——可是你之接受『它是属神的启示』这一陈述，凭的是人的话。这不属实么？」
 
 劳里沉默了。他不太知道该说什么；他几乎有些害怕接下来的一句话。可他惊讶地发现，对方并没有趁势追逼这一点。
 
@@ -2014,7 +1996,7 @@ Laurie was aware of a rising half-excited interest far beyond the power of the w
 
 他又顿了一顿。
 
-劳里觉察到一种半带兴奋的兴趣正在自己心头升起，那力量远非他所听到的那些话语本身所能及。然而这些话语的风度也是惊人的。那并非他所预想的假 mysticism 假神秘。话语里有几分虔敬，有一种对奥秘的承认，这似乎很难与他原先心目中、这等人的那种独断作风调和起来。
+劳里觉察到一种半带兴奋的兴趣正在自己心头升起，那力量远非他所听到的那些话语本身所能及。然而这些话语的风度也是惊人的。那并非他所预想的那种假神秘。话语里有几分虔敬，有一种对奥秘的承认，这似乎很难与他原先心目中、这等人的那种独断作风调和起来。
 
 ===Original===
 “Now begin again,” continued the quiet, virile voice. “You believe, as a Christian, in the immortality of the soul, in the survival of personality after death. Thank God for that! All do not, in these days. Then I need not labor at that.
@@ -2150,7 +2132,7 @@ Mr. Vincent rose to his feet.
 
 那年轻的牧师一惊，仿佛从恍惚中醒过来。接着他猛地站起身。
 
-「我——我该走了，劳拉夫人，」他说，「我竟不知已经这样晚了。我——我还有一个坚振礼的查经班。」
+「我——我该走了，劳拉夫人，」他说，「我竟不知已经这样晚了。我——我还有一个坚振礼（confirmation）的学道班。」
 
 转眼之间他便走了。
 
@@ -2216,8 +2198,6 @@ Then he began to consider what had brought him here; it seemed that he saw himse
 
 然后他开始思量是什么把他带到了这里；他仿佛看见了自己，穿着深色衣裳穿过公园，拐进那条大街，又穿过去。他开始思量艾米；而在这浓烈的、活的寂静之中，他觉着自己竟是十日以来头一回、没有悲伤地意识到了她。他开始思量。
 
----
-
 ===Original===
 Something brought him back in an instant to the room and his perception of it, but he had not an idea what this was, whether a movement or a sound. But on considering it afterwards he remembered that it was as that sound is that wakes a man at the very instant of his falling asleep, a sharp momentary tick, as of a clock. Yet he had not been in the least sleepy.
 
@@ -2243,8 +2223,6 @@ He thought he understood now what this signified, and that he was experiencing i
 「……可能的话，心也静下来。」
 
 他想他如今懂得这话的意思了，而且他正在经历它。那些在他眼前掠过的景象，他已不再以任何自主的动作品味它、思忖它。倒不如说，是它们从他面前走过，而他只是看着它们，不解地看着。他的知觉飞快地向外奔去，仿佛穿过一圈又一圈同心圆，可他也说不准自己奔的到底是向外还是向内。伦敦的喧腾，连同它那一群飞掠的目中景象，沉到了他身后；他不再有任何心思上跋涉的感觉，便发觉自己正感知着自己的家——是在记忆里、想象里，还是当真如此，他全不知道。可他确实感知到了他的母亲，在那间熟悉的灯火通明的屋子里，低头做着针线；还有玛吉——玛吉正用她那双大眼睛望着他，眼里是一种古怪的、近乎惊恐的神情。接着，这些也消逝了；于是他置身于某一片温暖的寂静里，其中充盈着唯一的一种临在——他所渴望的那一种；他便在那里停了下来。
-
----
 
 ===Original===
 He was not in the least aware of how long this lasted. But he found himself at a certain moment in time, looking steadily at the white paper on the table, from which the hand had gone, again conscious of the sudden passing of some clear sound that left no echo—as sharp as the crack of a whip. Oh! the paper—that was the important point! He bent a little closer, and was aware of a sharp disappointment as he saw it was stainless of writing. Then he was astonished that the hand and pencil had gone from it, and looked up quickly.
@@ -3132,7 +3110,7 @@ Then as the days went by, and he was left in peace, his horror began to pass. He
 Within a week of his original experience, skepticism was dominant. These lines of thought did their work by incessant repetition. The normal life he lived, the large, businesslike face of the lawyer whom he faced day by day, a theatre or two, a couple of dinners—even the noise of London streets and the appearance of workaday persons—all these gradually reassured him.
 
 ===Chinese===
-后来日子一天天过去，相安无事，他的恐惧便开始淡去。他一天在心里把这事翻来覆去想上十来遍，竟觉得它引人入胜。可他渐渐又琢磨起来：说到底，在凭据这件事上，他所得到的并不比先前多。一场催眠的昏睡也许就能解释这整件事。他在无意识中泄露的那一点点——说他坐在紫杉树下——其实很容易解释：他自家原是知道的，这事在他那段经历里原是比他自己所知更深的成分，而他不过把它说出了口罢了。这证明不了别的什么。剩下的便是那叩击声，以及那灵媒（medium）所说的他昏睡中的「显形」（appearance）；可这一切他从前都在书里读到过。凭什么他如今就该比从前更信服呢？况且，那叩击声若真有其事，它会不会不过是木器的寻常爆裂声，只因听的人格外留意而被放大了——这不是大可怀疑的么？又或者它当真不止于此，那又有什么凭据，证明它不会是场中某个活人以极强的意念力（willpower）以某种方式弄出来的呢？这当然是说得通的——比任何别的假设都更说得通。……况且，这整件事又跟艾米有什么相干？
+后来日子一天天过去，相安无事，他的恐惧便开始淡去。他一天在心里把这事翻来覆去想上十来遍，竟觉得它引人入胜。可他渐渐又琢磨起来：说到底，在凭据这件事上，他所得到的并不比先前多。一场催眠的昏睡也许就能解释这整件事。他在无意识中泄露的那一点点——说他坐在紫杉树下——其实很容易解释：他自家原是知道的，这事在他那段经历里原是比他自己所知更深的成分，而他不过把它说出了口罢了。这证明不了别的什么。剩下的便是那叩击声，以及那灵媒（medium）所说的他昏睡中的「模样」；可这一切他从前都在书里读到过。凭什么他如今就该比从前更信服呢？况且，那叩击声若真有其事，它会不会不过是木器的寻常爆裂声，只因听的人格外留意而被放大了——这不是大可怀疑的么？又或者它当真不止于此，那又有什么凭据，证明它不会是场中某个活人以极强的意念力（willpower）以某种方式弄出来的呢？这当然是说得通的——比任何别的假设都更说得通。……况且，这整件事又跟艾米有什么相干？
 
 从最初那番经历算起，不出一周，怀疑已占了上风。这些思绪靠着不歇的重复，完成了它们的功课。他所过的寻常日子，他日复一日面对的那个律师那张阔大而讲求实际的脸，一两家戏院，几顿饭——便连伦敦街头的喧嚷、那些熙来攘往的营营役役的人——这一切渐渐地都叫他安了心。
 
@@ -3428,7 +3406,9 @@ And now Maggie had to be faced.
 ===Chinese===
 那是前一阵的事了，如今劳里坐在早餐桌前，已有了把它想透的工夫，并靠着持久的意志力，把自家判断暂且悬置起来。
 
-他又回到了我所描述过的那种状态——回到神经质的兴味——仅此而已。那恐惧似乎已远去，那怀疑则确乎也远去了。如今他要面对的是玛吉和他母亲，还要去看那座坟。……不知怎的，他已更习惯于这一切底下或许确有坚实真理的念头，熟稔便生出安然。然而一想到要回家，那里头也自有几分紧张。独坐或独行时，他有些心境里会狂热地巴望这一切都是真的；另一些心境里他则只是顺从；可无论哪一种，一想到要见玛吉，便有一缕隐隐的不安，又对她生出一种要去抚慰的本能。玛吉在他心里已渐渐成了某种人生观的化身——那种人生观是健全的、康健的、又有一种说不出的动人；她身上有一种阔大、一种力量、一种如新鲜空气般的气息，叫人愉快。他想，今年夏天吸引他向她的，正是这一类东西。而艾米的影像，经此一番新的联想，如今比从前更代表着某种截然相反的东西——固然是动人，却是一种带着热度、鲜明夺目的动人，与那一位判然不同。用时间来比方，他是在早晨想起玛吉，在黄昏想起艾米，尤其是晚饭之后。玛吉是凉爽而晴朗的；艾米则更合于黄昏的热度与人造的光。
+他又回到了我所描述过的那种状态——回到神经质的兴味——仅此而已。那恐惧似乎已远去，那怀疑则确乎也远去了。如今他要面对的是玛吉和他母亲，还要去看那座坟。……
+
+不知怎的，他已更习惯于这一切底下或许确有坚实真理的念头，熟稔便生出安然。然而一想到要回家，那里头也自有几分紧张。独坐或独行时，他有些心境里会狂热地巴望这一切都是真的；另一些心境里他则只是顺从；可无论哪一种，一想到要见玛吉，便有一缕隐隐的不安，又对她生出一种要去抚慰的本能。玛吉在他心里已渐渐成了某种人生观的化身——那种人生观是健全的、康健的、又有一种说不出的动人；她身上有一种阔大、一种力量、一种如新鲜空气般的气息，叫人愉快。他想，今年夏天吸引他向她的，正是这一类东西。而艾米的影像，经此一番新的联想，如今比从前更代表着某种截然相反的东西——固然是动人，却是一种带着热度、鲜明夺目的动人，与那一位判然不同。用时间来比方，他是在早晨想起玛吉，在黄昏想起艾米，尤其是晚饭之后。玛吉是凉爽而晴朗的；艾米则更合于黄昏的热度与人造的光。
 
 如今玛吉是要面对的了。
 
@@ -3592,8 +3572,6 @@ He started from his prolonged stare downwards.
 
 「哦，是的，是的，」他说，「它们……它们真美。……玛吉，这坟没事吧，我是说，这土墩子？」
 
-起先她几乎没听明白。
-
 ===Original===
 At first she hardly understood.
 
@@ -3624,6 +3602,8 @@ He turned suddenly away and left her. She hurried after him.
 On the way to the house he told her the whole story from beginning to end.
 
 ===Chinese===
+起先她几乎没听明白。
+
 「哦，是没事……你指什么？」
 
 他叹了口气，是松了口气还是别的，她不知道。
@@ -3888,7 +3868,7 @@ He stood up too, stretching. Every sign of nervousness seemed gone.
 
 他也站了起来，伸了个懒腰。一切神经质的迹象似乎都已消失了。
 
-「不看望森特先生？胡说；我当然要去。你不懂，玛吉。」
+「不见文森特先生？胡说；我当然要去。你不懂，玛吉。」
 
 ## VII / VII
 
@@ -3950,7 +3930,7 @@ Mrs. Stapleton beamed.
 
 她脸上霎时有了光。
 
-「哎呀，那是再高兴不过的了，」她说，「只是那围帐（cabinet）怎么办？」
+「哎呀，那是再高兴不过的了，」她说，「只是那柜棚（cabinet）怎么办？」
 
 「必要的话，我差人送一顶过来。可否容我去安排？」
 
@@ -4084,8 +4064,6 @@ Lady Laura’s little anxious face did not move. She was staring thoughtfully at
 
 「不；没什么，亲爱的。」劳拉夫人说。
 
----
-
 ===Original===
 Meanwhile the medium was picking his way through the foggy streets. Figures loomed up, sudden and enormous, and vanished again. Smoky flares of flame shone like spots of painted fire, bright and unpenetrating, from windows overhead; and sounds came to him through the woolly atmosphere, dulled and sonorous. It would, so to speak, have been a suitably dramatic setting for his thoughts if he had been thinking in character, vaguely suggestive of presences and hints and peeps into the unknown.
 
@@ -4116,8 +4094,6 @@ It is necessary, then, to understand that he was not a conscious charlatan; he l
 ===Chinese===
 那么，必须明白：他不是个有意的骗子；他厌恨那些他偶尔见识过的机械把戏；他完完全全、心境坦然地相信，自家所具有的禀赋是真确的，他在灵媒之事中所遇见的那些人物，正是他们所自称的；他们不是幻觉，不是欺瞒的产物，也并非必定为恶。他看待这一宗教，一如看待科学：两者都是进步的，都可能出错，也都能被滥用。然而科学家不会因怕担风险而退缩于实验之外，通灵术者（the Spiritualist）亦然。
 
----
-
 ===Original===
 As he picked his way to his lodgings on the north of the park, he was thinking about Laurie Baxter. That this boy possessed in an unusual degree what he would have called “occult powers” was very evident to him. That these powers involved a certain risk was evident too. He proposed, therefore, to take all reasonable precautions. All the catastrophes he had witnessed in the past were due, he thought, to a too rapid development of those powers, or to inexperience. He determined, therefore, to go slowly.
 
@@ -4128,9 +4104,11 @@ First, the boy must be convinced; next, he must be attached to the cause; thirdl
 
 头一件，这少年须得信服；其次，他须得归附这桩事业；第三，他的宗教须得从他身上敲出去；第四，他须得受训练、被开发。可眼下，倘若能阻止，便不能容他陷入通灵状态。他心想，劳里与某一个「艾米·纽金特」（Amy Nugent）脱离了肉身的亡灵之间，显然有一种他会称作「亲和」（affinity）的极强关联。他与她的交通，其迅捷与圆满，实在惊人。那么，真正的进展，便可以经由这条道走出来了。
 
----
+===Original===
+(Yes; I am aware that this sounds grotesque nonsense.)
 
-(Yes; I am aware that this sounds grotesque nonsense.) / （不错；我也明白，这听起来简直是荒唐胡话。）
+===Chinese===
+（不错；我也明白，这听起来简直是荒唐胡话。）
 
 ### II / II
 
@@ -4156,8 +4134,6 @@ He dined out at a restaurant, returned to his rooms, and sat down to arrange his
 
 他在一家饭馆里用了晚饭，回到自家的寓所，坐下来整理自家的思路。
 
----
-
 ===Original===
 These, to be frank, were not very many, nor very profound.
 
@@ -4176,9 +4152,7 @@ Next, the excitement of the thought of communicating with Amy in particular had 
 He was still very tender towards the thought of her; she had gained too, inevitably, by dying, a dignity she had lacked while living, and it might well be that intercourse with her in the manner proposed would be an extraordinarily sweet experience. But he was no longer excited—passionately and overwhelmingly—by the prospect. It would be delightful? Yes. But.…
 
 ===Chinese===
-他对她的念想仍十分温存；再者，死亡也不可避免地为她添上了一份生前所无的尊严；与她在所议的那般方式下交通，也许会是一种极其甜美的经历也未可知。可那一前景，已不再叫他激动了——不再那种种、铺天盖地地激动了。那会是件乐事么？是的。可是。……
-
----
+他对她的念想仍十分温存；再者，死亡也不可避免地为她添上了一份生前所无的尊严；与她在所议的那般方式下交通，也许会是一种极其甜美的经历也未可知。可那一前景，已不再叫他激动了——不再那般铺天盖地地激动了。那会是件乐事么？是的。可是。……
 
 ===Original===
 Then Laurie began to look at his religion, and at that view he stopped dead. He had no ideas at all on the subject; he had not a notion where he stood. All he knew was that it had become uninteresting. True? Oh, yes, he supposed so. He retained it still as many retain faith in the supernatural—a reserve that could be drawn upon in extremities.
@@ -4338,8 +4312,6 @@ And in an instant the threshold was vacated; the swift rush asserted itself, and
 
 于是一瞬间那门槛便空了；那急速的坠落自家伸张开来，那一段空间便过去了。
 
----
-
 ===Original===
 Laurie sat up abruptly in his chair.
 ===Chinese===
@@ -4397,7 +4369,7 @@ Laurie permitted himself to be managed; there was a strong, almost paternal air 
 
 劳里由着他张罗；对方举止间有一种强硬的、几乎如父亲般的气度，难以抗拒。他点起烟，呷了一口威士忌；可他的动作神经质地急促。
 
-「那么。……”他自己打断了自家。「那些是什么，文森特先生？」（他朝书架的第二层点了点头。）
+「那么。……」他自己打断了自家。「那些是什么，文森特先生？」（他朝书架的第二层点了点头。）
 
 ===Original===
 Mr. Vincent turned on the hearthrug.
@@ -4535,8 +4507,6 @@ Then Laurie began.
 
 于是劳里开了口。
 
----
-
 ===Original===
 For about ten minutes he talked without ceasing. Mr. Vincent smoked tranquilly, putting what seemed to Laurie quite unimportant questions now and again, and nodding gently from time to time.
 
@@ -4559,7 +4529,7 @@ The other drew a long inhalation through his pipe, expelled it, and leaned back.
 ===Chinese===
 他不歇口地讲了约莫十分钟。文森特先生安静地抽着烟，时不时问上一两句在劳里听来毫不相干的话，又轻轻地点点着头。
 
-「我害怕，」劳里讲完了，「我要您告诉我，这一意味着什么。」
+「我害怕，」劳里讲完了，「我要您告诉我，这一切意味着什么。」
 
 那一位透过烟斗长长吸了一口气，又吐出来，向后一靠。
 
@@ -4599,7 +4569,7 @@ The medium smiled.
 
 灵媒微微一笑。
 
-「那倒算运气好，」他说，「这词眼下正被人说烂了。……好，我用个不专门的说法来讲。我们身上有那么一部分，是不是，伏在我们寻常的清醒念头之下——梦便住在这部分里，习惯在这里成形，本能、直觉，以及种种，都从这里生出。好，寻常的梦里——我们睡着时——便是这一部分在活跃。那只锅子，可说，自家在那里沸腾，不受理性的管辖。一个疯子，便是一个清醒时这部分也作了主的人。那么，我们便是通过我们身上的这一部分，与灵界相通的。可说，这里面有两扇门——一扇通往我们的感官，清醒时的经历便是从这里下来、积存起来；还有——还有另一扇门。……
+「那倒算运气好，」他说，「这词眼下正被人说烂了。……好，我用个不专门的说法来讲。我们身上有那么一部分，是不是，伏在我们寻常的清醒念头之下——梦便住在这部分里，习惯在这里成形，本能、直觉，以及种种，都从这里生出。好，寻常的梦里——我们睡着时——便是这一部分在活跃。那只锅子，可说，自家在那里沸腾，不受理性的管辖。一个疯子，便是一个清醒时这部分也作了主的人。那么，我们便是通过我们身上的这一部分，与灵界相通的。可说，这里面有两扇门——一扇通往我们的感官，清醒时的经历便是从这里下来、积存起来；还有——还有另一扇门。……」
 
 ===Original===
 “Yes?”
@@ -4725,7 +4695,7 @@ Outside roared Oxford Street in one long rolling sound as of the sea; but within
 
 「倘若我告诉了您，又待如何？」他用他那慢而雄浑的嗓音说。「您准知道您不会被吓退么？」
 
-「若是它一桩众所周知的危险、且可以小心避开，那我必不退缩。」
+「若它是一桩众所周知的危险、且可以小心避开，那我必不退缩。」
 
 「很好，巴克斯特先生，我便信您的话。……您可曾听过『阈限上的守望者』（The Watcher on the Threshold）这句话？」
 
@@ -4765,7 +4735,7 @@ The medium smiled a little.
 ===Chinese===
 灵媒点起烟斗，向后一靠。
 
-「我把我们晓得的一概告诉您，」他又平静地说了一遍。「其实不多。方才我用的那句话，差不多已把它概括尽了。我们这些试图走出这感官世界的人，已觉察到一些事实，是世人寻常一无所知的。其中一桩便是：此生与彼生之间的那扇门，由某一个存在把守着；关于他，我们其实一无所知，只除了——他的在场，令那些经历到它的人,生出最骇人的恐惧。他被安置在那里——唯有上帝晓得为什么——而他主要的事，似乎是倘若可能，便要阻止那些已脱离了身体的人重新回到身体里去。只是偶尔，他这边的人也会察觉到他的在场，但不多。可是我也曾侍立在临终的榻前，那里是有人见过他的——」
+「我把我们晓得的一概告诉您，」他又平静地说了一遍。「其实不多。方才我用的那句话，差不多已把它概括尽了。我们这些试图走出这感官世界的人，已觉察到一些事实，是世人寻常一无所知的。其中一桩便是：此生与彼生之间的那扇门，由某一个存在把守着；关于他，我们其实一无所知，只除了——他的在场，令那些经历到它的人，生出最骇人的恐惧。他被安置在那里——唯有上帝晓得为什么——而他主要的事，似乎是倘若可能，便要阻止那些已脱离了身体的人重新回到身体里去。只是偶尔，这边的人也会察觉到他的在场，但不多。可是我也曾侍立在临终的榻前，那里是有人见过他的——」
 
 「见过？」
 
@@ -4935,7 +4905,7 @@ He glanced at the medium, who jerked his head impatiently, as if for silence. Th
 A minute later there was no longer the possibility of a doubt.
 
 ===Chinese===
-圈手椅旁的小桌上，距劳里不过两英尺，摆着那套威士忌家什和一盒香烟。那灵媒并不离座，便把它们一一端起来，搁在自家身旁的地板上，把那张编草桌面的桌面留得光光的。然后他把那杆铅笔轻轻放在正中——这一切全不哼一声。劳里仔细地瞧着。
+圈手椅旁的小桌上，距劳里不过两英尺，摆着那套威士忌家什和一盒香烟。那灵媒并不离座，便把它们一一端起来，搁在自家身旁的地板上，把那张编草面的桌面腾得光光的。然后他把那杆铅笔轻轻放在正中——这一切全不哼一声。劳里仔细地瞧着。
 
 「此刻请别说一个字、也别动一下，」那人命道。「慢着！您确准自家没被催眠，不是那一类胡闹吧？」
 
@@ -5272,7 +5242,7 @@ There were two persons standing rather disconsolately on the vacant hearthrug—
 The two men nodded to one another, and an instant later the medium came in.
 
 ===Chinese===
-起居室里的光景，在劳里走进去时显得颇不寻常。所有的小件家具都被挪到朝着街道那几扇窗子的一侧，在那里堆成了一道像是外行搭起的街垒模样。屋子正中、电灯正下方，放着一张结实的小圆桌，四把椅子围着它摆开，仿佛是要打桥牌。在离街较远的那一面，有一个像是前厅的小间，由一道又高又宽的拱门与正屋相通，那拱门几乎与它所通往的小间一般大；这小间里头，一目了然地立着一个奇怪的搭出来的物件，不很像一处告解座，里头只设一个座位，顶、墙、地板都是薄木板做的。它的正面是敞开的，却被两幅帘子半遮着，那帘子像是从里面一根横杆上垂下来的。这额外加出来的小间里其余之处一概空着，只有角落里摆着一架合着盖的钢琴。
+起居室里的光景，在劳里走进去时显得颇不寻常。所有的小件家具都被挪到朝着街道那几扇窗子的一侧，在那里堆成了一道像是外行搭起的街垒模样。屋子正中、电灯正下方，放着一张结实的小圆桌，四把椅子围着它摆开，仿佛是要打桥牌。在离街较远的那一面，有一个像是前厅的小间，由一道又高又宽的拱门与正屋相通，那拱门几乎与它所通往的小间一般大；这小间里头，一目了然地立着一个奇怪的搭出来的物件，颇似一处告解座，里头只设一个座位，顶、墙、地板都是薄木板做的。它的正面是敞开的，却被两幅帘子半遮着，那帘子像是从里面一根横杆上垂下来的。这额外加出来的小间里其余之处一概空着，只有角落里摆着一架合着盖的钢琴。
 
 空空的炉前地毯上，垂头丧气地站着两个人——斯台普顿太太和劳里上回造访此地时见过的那位牧师。杰米森先生（Mr. Jamieson）脸上是通常只有在葬礼上才见得到的那种神情；斯台普顿太太的脸则满是按捺不住的兴奋。
 
@@ -5280,7 +5250,7 @@ The two men nodded to one another, and an instant later the medium came in.
 
 「我想是的。」劳拉夫人说。
 
-两个月彼此点了点头，片刻之后，那灵媒（medium）走了进来。
+两个男人彼此点了点头，片刻之后，那灵媒（medium）走了进来。
 
 ===Original===
 He was in evening clothes; and, more than ever, Laurie thought how average and conventional he looked. His manner was not in the least pontifical, and he shook hands cordially and naturally, but gave one quick glance of approval at Laurie.
@@ -5474,7 +5444,7 @@ Presently he withdrew one claw from the crumbling edge, raising his head delicat
 
 一切都和方才一般寂静；四面八方，窗子都关着；偶尔传来一声人语，不过一两个字，从底下某一口井里说出来又有人答着；绵延不绝的车马轰鸣，远远地在一片屋顶的那一头继续着；可这里，就在近旁，一切都安宁。它对那扇窗子知道得一清二楚；它自己也曾一跃跳上那窗台，不止一次，望见过里头那没有食物的、空空荡荡的地板、地毯与家具。
 
-可它一面守望、一面等候，自家的恐怖也一面在生长。那一种在人身上我们至今还没有名字的东西，在它心里正盛，一如在任何凭知觉而非凭理性活着的走兽心里一样；它也凭这股奇怪的本事清清楚楚地知道：有什么东西出来了，从那一扇寂静的、垂着帘子、看不见的窗子里放射出来——那东西，与狗、与掷过来的鞋、与狂怒的咒骂，截然属于不同的种类——那东西，以一种崭新的、可怖的方式，影响了它体内某些神经。它一生中有过一两回也觉察过这东西，一回在一间空屋子里，一回在一间只租给床单底下一个人形轮廓、又被一道锁着的门关起来的屋子里。
+可它一面守望、一面等候，自家的恐怖也一面在生长。那一种在人身上我们至今还没有名字的东西，在它心里正盛，一如在任何凭知觉而非凭理性活着的走兽心里一样；它也凭这股奇怪的本事清清楚楚地知道：有什么东西出来了，从那一扇寂静的、垂着帘子、看不见的窗子里放射出来——那东西，与狗、与掷过来的鞋、与狂怒的咒骂，截然属于不同的种类——那东西，以一种崭新的、可怖的方式，影响了它体内某些神经。它一生中有过一两回也觉察过这东西，一回在一间空屋子里，一回在一间只住着床单底下一个人形轮廓、又被一道锁着的门关起来的屋子里。
 
 它的心也仿佛在它体内融化了；它的尾巴也软软地拖在拉毛灰泥的栏杆后头，耳畔响过那一声细小的咕噜，它也没作一点回应的动作。
 
@@ -5508,8 +5478,6 @@ As he lay there, quiet indeed, but startlingly alert, he first reviewed the sing
 
 他这样躺着，确是安安静静的，却清醒得惊人，便先把那桩单独的事实重新过了一遍。
 
----
-
 ===Original===
 About an hour or so had passed away before anything particular happened. They had sat there, those four, in complete silence, their hands upon the table, occasionally shifting a little, hearing the sound of one another’s breathing or the faint rustle of one of the ladies’ dresses, in sufficient light from the screened fire and the single heavily shaded electric burner to recognize faces, and even, after the first few minutes, to distinguish even small objects, or to read large print.
 
@@ -5524,15 +5492,13 @@ Now all this, Laurie knew well, meant nothing at all—or rather, it need not. A
 ===Chinese===
 约莫过了一个钟头，才有什么特别的事发生。他们四个就那样坐着，一声不响，手都搁在桌上，偶尔稍稍挪一挪，听得见彼此的呼吸声，或某位太太衣裙上一阵极轻的窸窣声；被屏风遮住的炉火和那唯一一盏罩得严严实实的电灯所提供的光线，足以叫人认出面目，甚至在最初几分钟过去之后，连小物件也能分辨，连大号铅字也能辨认。
 
-多半时候，劳里的目光都落在柜中那灵媒（medium）身上。那人向后靠着，大部分时间看得清清楚楚，连他脸上的苍白和胡须那一块深色印子，在半明半暗中都辨得分明。少年的目光时不时又游移到旁人的脸上——对面那位年轻牧师的低垂着、一动不动的脸，带着几分忧惧之色，又有一股不肯让步的劲头——以及两位太太四分之三的侧脸，还有劳拉·贝塞尔夫人（Lady Laura Bethell）烫卷的头发底下夹鼻眼镜的一闪。
+多半时候，劳里的目光都落在柜棚中那灵媒（medium）身上。那人向后靠着，大部分时间看得清清楚楚，连他脸上的苍白和胡须那一块深色印子，在半明半暗中都辨得分明。少年的目光时不时又游移到旁人的脸上——对面那位年轻牧师的低垂着、一动不动的脸，带着几分忧惧之色，又有一股不肯让步的劲头——以及两位太太四分之三的侧脸，还有劳拉·贝塞尔夫人（Lady Laura Bethell）烫卷的头发底下夹鼻眼镜的一闪。
 
 他就那样坐着，起先念头在脑中飞驰，后来随着时间推移，越动越慢，他自己的脑子也越来越被动，直到末了他不得不稍微提一提神，好抵挡那开始将他裹住的困倦。这样的提神他统共做了三四回，甚至已经开始怀疑自己还能撑多久，忽然桌子一阵颤抖，登时把他惊醒过来，霎时间清醒而警觉，他便坐着，把全副心思都狠狠地盯在接下来要发生的事上。
 
 那阵颤抖在他手底下是一种古怪的感觉。起初，它不过像街上驶过一辆重载货车所能引起的震动罢了；只是并没有货车。可它一阵阵抽搐着、回弹着加剧，到后来便像一具僵硬的活物在持续地颤栗。它也开始这一头那一头地微微翘起来。
 
-这一切，劳里心里雪亮，什么意义也没有——或者说，未必定有意义。而当那运动又循着一切相反的步骤倒退回去，末了沉入完全的寂静时，他觉出了失望。然而过了一瞬，他再抬眼看柜中的灵媒时，猛地吸了一口气，杰米森先生（Mr. Jamieson）听见这声响，也飞快地转过头去看。
-
----
+这一切，劳里心里雪亮，什么意义也没有——或者说，未必定有意义。而当那运动又循着一切相反的步骤倒退回去，末了沉入完全的寂静时，他觉出了失望。然而过了一瞬，他再抬眼看柜棚中的灵媒时，猛地吸了一口气，杰米森先生（Mr. Jamieson）听见这声响，也飞快地转过头去看。
 
 ===Original===
 There, in the cabinet, somewhere overhead behind the curtain, a faint but perfectly distinct radiance was visible. It was no more than a diffused glimmer, but it was unmistakable, and it shone out faintly and clearly upon the medium’s face. By its light Laurie could make out every line and every feature, the drooping clipped moustache, the strong jutting nose, the lines from nostril to mouth, and the closed eyes. As he watched the light deepened in intensity, seeming to concentrate itself in the hidden corner at the top. Then, with a smooth, steady motion it emerged into full sight, in appearance like a softly luminous globe of a pale bluish color, undefined at the edges, floating steadily forward with a motion like that of an air balloon, out into the room. Once outside the cabinet it seemed to hesitate, hanging at about the height of a man’s head—then, after an instant, it retired once more, reentered the cabinet, disappeared in the direction from which it had come, and once more died out.
@@ -5544,15 +5510,13 @@ The clergyman too had seemed affected. He had watched, with turned-back head, th
 Well, the rest had happened comparatively quickly.
 
 ===Chinese===
-只见柜子里、帘子后面、头顶上方的某处，有一团微弱却十分分明的亮光。那不过是一团弥散的微光，却错不了，淡淡而清晰地照在灵媒的脸上。借着它的光，劳里能辨出每一条纹路、每一处五官：那剪得齐齐的、垂下来的髭，那高耸而突出的鼻梁，从鼻翼到嘴角的那几道纹路，还有那双闭着的眼睛。他注视着，那光愈来愈亮，仿佛在顶部那个隐没的角落里凝聚起来。随后，它以一种平稳而沉静的动作整个地浮现在人眼前，形如一只柔和发光的淡蓝色圆球，边缘朦胧，像一只气球那样平稳地向前飘进屋里来。一出柜子，它似乎犹豫了一下，悬在大约与人齐头的高度——然后，过了一瞬，它又退了回去，重入柜中，朝着它出来的方向隐去，再度熄灭了。
+只见柜棚里、帘子后面、头顶上方的某处，有一团微弱却十分分明的亮光。那不过是一团弥散的微光，却错不了，淡淡而清晰地照在灵媒的脸上。借着它的光，劳里能辨出每一条纹路、每一处五官：那剪得齐齐的、垂下来的髭，那高耸而突出的鼻梁，从鼻翼到嘴角的那几道纹路，还有那双闭着的眼睛。他注视着，那光愈来愈亮，仿佛在顶部那个隐没的角落里凝聚起来。随后，它以一种平稳而沉静的动作整个地浮现在人眼前，形如一只柔和发光的淡蓝色圆球，边缘朦胧，像一只气球那样平稳地向前飘进屋里来。一出柜棚，它似乎犹豫了一下，悬在大约与人齐头的高度——然后，过了一瞬，它又退了回去，重入柜棚中，朝着它出来的方向隐去，再度熄灭了。
 
 好啦，它是确确实实在那里的；这一点无可怀疑。……而劳里想不出哪一种机关能弄出它来。
 
 那牧师似乎也受了影响。他仰着头，从头到尾看完了这一幕，到末了，长长吸了一口气，看了劳里一眼，在那深沉的寂静里，用听得见的动作舔了舔发干的嘴唇，又把眼睛垂了下去。两位太太始终不作声，也几乎一动不动。
 
 接下来的一切，发生得就相当快了。
-
----
 
 ===Original===
 Once more, after the lapse of a few minutes, the radiance had begun to reform; but this time it had emerged almost immediately, diffused and misty like a nebula; had hung again before the cabinet, and then, with a strange, gently whirling motion, had seemed to arrange itself in lines and curves.
@@ -5576,7 +5540,7 @@ Well, that had ended it. Laurie scarcely remembered the talking that followed, t
 Now here he was in bed on the following morning, trying to assimilate it once more.
 
 ===Chinese===
-过了几分钟，那亮光又开始重新凝聚；这一回却几乎立刻便现了出来，弥散而朦胧，像一团星云；又在柜前悬住，随即以一种古怪的、轻柔的盘旋动作，似乎自行排成了一道道线与弧。
+过了几分钟，那亮光又开始重新凝聚；这一回却几乎立刻便现了出来，弥散而朦胧，像一团星云；又在柜棚前悬住，随即以一种古怪的、轻柔的盘旋动作，似乎自行排成了一道道线与弧。
 
 他盯着它看，渐渐地，它开始现出一个头的形状与模样来，裹在帷帐之中，那同一片帷帐又仿佛叠成一道道褶子向下垂坠，滴落般地一直拖到地上，在那里没入朦胧。然后，他还在盯着，除了这一桩惊人的事实之外什么也不觉得，五官似乎正在成形——起初是些阴影似的斑点和线条，末了是眼睛、鼻子、嘴巴和下巴，是一个少女的五官。……
 
@@ -5588,15 +5552,13 @@ Now here he was in bed on the following morning, trying to assimilate it once mo
 
 左边有了动静，他听见一声凌厉的女人低语——
 
-「坐下，先生；马上坐下。……
+「坐下，先生；马上坐下。……」
 
 待那牧师带着同样强烈的颤抖重新坐回位子上，那张发光的脸已经散乱了；五官又塌回成斑点和阴影，帷帐正向着它所由来的中央自下而上地收回。星云再一次颤动、后退、消失了。下一瞬，亮光熄灭，仿佛被开关关掉了一样。灵媒轻轻哼了一声，醒了过来。
 
 好啦，这一来便了结了。其后那一番谈话——种种解释、种种道歉、那年轻牧师几乎掩饰不住的恐惧——劳里几乎都记不得了。灵媒随即走了出来，神色茫然而困惑。他们谈了一阵……如此种种。其后劳里便回了家，仍在试着消化那桩惊人的事实，嘴上却说它不会带来什么不同——他亲眼看见了艾米·纽金特死后四个月的脸。
 
 如今，次晨，他便躺在这里，再次试着消化它。
-
----
 
 ===Original===
 It seemed to him as if sleep had done its work—that the subconscious intelligence had been able to take the fact in—and that henceforth it was an established thing in his experience. He was not excited now, but he was intensely and overwhelmingly interested. There the thing was. Now what difference did it make?
@@ -5611,8 +5573,6 @@ Now as to the conduct of that life—what of religion? And here, for a moment or
 首先，他明白了，它叫那些最寻常不过的事物的价值，都天翻地覆地变了样。原来竟是真的——真得如同桌子和椅子一样——这一世之外还有一世，人格是延续不灭的。从此他再也不能怀疑这个了，一瞬也不能，即便在最阴郁的心境下也不能。一个人只要还凭信心行事，只要还接受着人或神的权威，那么从心理上讲，自我的主张、那种「自己未曾亲历的事也许终究可以算作不真」的本能，便始终是可能的。可一旦亲眼见了——只要记忆不曾消失——这种不可知的本能便无从谈起。因此，每一桩单个的行为都有了新的意义。这其中再无冒险可言；的确，连英雄气概的用武之地都已所剩无几。一旦凭感官的证据断定了死亡不过是一段插曲，此生便无非是一段漫长过程的区区一节罢了。……
 
 那么，关于这一世的度过——宗教又如何呢？这一处，劳里一时半刻是当真惊惶了的。因为，当他打量天主教这一信仰时，他发觉整个事情都变了。它不再显得庄严而权威。他回想昨日早晨自己在弥撒（Mass）中的模样，竟觉得自己未免可笑。何必这般周折、这般尽心、这般数不清的信仰的行为和努力呢？倒不是说他的宗教似乎必定不真；一个人同时持守天主教与通灵术的信仰，这原是可能的；昨夜也并无半句针对基督教的微词；然而，在这感官的证据面前，天主教竟似乎成了一桩极缥缈的东西。它尽可以是真的，正如任何哲学尽可以是真的一样，可是——它要紧得很么？为它狂热，无异于一个艺术家的癫狂，爱画像胜过爱本人——而且那画像说不定还是一幅极易引人误入歧途、又极不到家的画像。劳里昨夜亲眼见到了本人；他见到了一具脱离了肉身的灵魂，披着为了让人辨认而临时披上的衣裳。……那么，他还需要一种「宗教」么？他这一番经历，难道不是已然足够？……
-
----
 
 ===Original===
 Then suddenly all speculation fled away in the presence of the personal element.
@@ -5651,8 +5611,6 @@ Laurie and he got on excellently together. The younger man had an admiration for
 莫顿先生本人是个四旬上下、身量敦实的男子，脸刮得干净，面色略白、略胖，五官轮廓深刻，嗓门洪亮，举止爽利而讨人喜欢，正合一个认真做起生意来的、出身大学与公学的人的做派。
 
 劳里和他相处得极好。年轻的一位钦佩年长的一位——后者作为一位颇有名望的律师，这份钦佩也当之无愧——又对之敬畏有加，凡关涉法律的事宜都肯留心听从他的指点。可他们在别的层面上并无多少来往。劳里请他到斯坦顿家（the Stantons）去过一回，作为回报也回请过他三四次饭。他们的交情便到此为止了。
-
----
 
 ===Original===
 This morning, however, the boy’s interested air, with its hints of suppressed excitement and his marked inattention to the books and papers which were his business, at last caused the older man to make a remark. It was in his best manner.
@@ -5714,7 +5672,7 @@ The other got up with an abrupt movement, pushed his books together, selected a 
 
 「什么都好像不大要紧似的。」他说。
 
-这一句最后一个词，他一个钟头之前刚说过，劳里被弄得摸不着头脑，脸上也现出这般神情。
+上一回有人开口说话已是一个钟头之前，劳里被弄得摸不着头脑，脸上也现出这般神情。
 
 「这可不行啊，巴克斯特，」那一位接着说，「今儿一上午你一页书都没翻过。」
 
@@ -5732,7 +5690,7 @@ The other got up with an abrupt movement, pushed his books together, selected a 
 
 那一位猛地一起身，把书往一处一推，挑出一顶帽子戴上。
 
-「我去吃午饭了，」他说，「两点得到法院；而且。……
+「我去吃午饭了，」他说，「两点得到法院；而且。……」
 
 「哦！等一下，」劳里说，「我想我还是得告诉你。」
 
@@ -5747,8 +5705,6 @@ The other got up with an abrupt movement, pushed his books together, selected a 
 「不懂。也不想懂。完了么？」
 
 「那么，你听我说，」劳里说。……「哦！坐下两分钟。」
-
----
 
 ===Original===
 Then he began. He described carefully his experiences of the night before, explaining so much as was necessary of antecedent events. The other during the course of it tilted his hat back, and half leaned, half sat against a side-table, watching the boy at first with a genial contempt, and finally with the same curious interest that one gives to a man with a new disease.
@@ -5830,11 +5786,11 @@ Then he was gone.
 
 「可看见的不止我一个，」劳里急了。
 
-「是啊，确实不止你一个。……听我说，巴克斯特，那种玩意儿最伤神经。趁早一刀两断吧。我从前认识一个家伙，也好上这一口。唉，结局嘛，是人人料得到的那一桩。……
+「是啊，确实不止你一个。……听我说，巴克斯特，那种玩意儿最伤神经。趁早一刀两断吧。我从前认识一个家伙，也好上这一口。唉，结局嘛，是人人料得到的那一桩。……」
 
 「哪一桩？」劳里说。
 
-「疯了，」对方简短地说，「脑浆涂了一地，恶心得很。好了，吃饭去。」
+「疯了，」对方简短地说，「地上弄得一塌糊涂，恶心得很。好了，吃饭去。」
 
 「等一下。你不能以偏概全。那是你认识的唯一一个么？」
 
@@ -5855,8 +5811,6 @@ Then he was gone.
 「老天，」他说，「差十分一点了。」
 
 说完他就走了。
-
----
 
 ===Original===
 Laurie was far too exalted to be much depressed by this counsel’s opinion; and had, indeed, several minutes of delightful meditation on the crass complacency of a clever man when taken off his ground. It was deplorable, he said to himself, that men should be so content with their limitations. But it was always the way, he reflected. To be a specialist in one point involved the pruning of all growth on every other. Here was Morton, almost in the front rank of his particular subject, and, besides, very far from being a bookworm; yet, when taken an inch out of his rut, he could do nothing but flounder. He wondered what Morton would make of these things if he saw them himself.
@@ -5908,11 +5862,9 @@ Laurie sighed elaborately.
 
 「听我说，巴克斯特，」那一位几乎带着几分和气地说，「我劝你把这玩意儿丢开吧。我跟你说过，它最伤神经。瞧瞧你自己，神经绷得像只猫似的。再说，它不值当。要是这里头真有什么名堂，那又是一回事，可……」
 
-「我……我拿全世界来换也不肯丢开，」劳里一腔热切，结结巴巴地说，「你根本不知道自己在说什么。为什么……为什么，我不是个傻瓜……这个我知道。你以为我会蠢到被一手把戏蒙了去么？再说了，在起居室里哪能那样玩把戏！我告诉你，我每一寸地方都察看过。……
+「我……我拿全世界来换也不肯丢开，」劳里一腔热切，结结巴巴地说，「你根本不知道自己在说什么。为什么……为什么，我不是个傻瓜……这个我知道。你以为我会蠢到被一手把戏蒙了去么？再说了，在起居室里哪能那样玩把戏！我告诉你，我每一寸地方都察看过。……」
 
 「听我说，」莫顿说，好奇地看着这少年——因为劳里的神情里有点颇能打动人的东西——「听我说；你还是去见见老卡特卡特吧。认识他么？……好吧，我什么时候给你引见一下。他会给你讲另一番话。当然，他讲的那些鬼话我也并不全信；可不管怎么说，他总算明白事理，把这一切都丢开了。他说他连拿长竿子去碰都不肯。当年在那行里，他倒也算得上一个有头有脸的人物，我相信。」
-
----
 
 ===Original===
 Laurie sneered audibly.
@@ -5959,8 +5911,6 @@ Laurie pursed his lips.
 「改日我也许会请你引见，」他说，「眼下么——」
 
 「眼下，看在老天的分上，把你手头那点活儿干了吧。」
-
----
 
 ===Original===
 Mr. Morton was indeed, as Laurie had reflected, extraordinarily uninterested in things outside his beat; and his beat was not a very extended one. He was a quite admirable barrister, competent, alert, merciless and kindly at the proper times, and, while at his business, thought of hardly anything else at all. And when he was not at his business, he threw himself with equal zest into two or three other occupations—golf, dining out, and the collection of a particular kind of chairs. Beyond these things there was for him really nothing of value.
@@ -6019,8 +5969,6 @@ Laurie smiled.
 「是的。」
 
 「又是那一套老把戏？」
-
----
 
 ===Original===
 Laurie sat down.
@@ -6139,8 +6087,6 @@ Laurie looked at him with a sudden flash of fanaticism.
 「哦，主啊！可别变成救世军（Salvation Army）那一套。……见过卡特卡特了么？」
 
 「没有。我一丝一毫也不愿意见卡特卡特。」
-
----
 
 ===Original===
 Morton rose, put his pens in the drawer, locked it; slid half a dozen papers into a black tin box, locked that too, and went towards his coat and hat, all in silence.
@@ -6478,7 +6424,7 @@ He laughed again, with a resonance that warmed her heart.
 
 「在这里头。……」
 
-他用手指顺着那些沉甸甸的段落一行行往下划，翻过一两页，便边读边讲解边翻译起来：「『Necromantia ex』……『由招唤亡者而生之招魂术』。……让我瞧瞧……对，『通灵术（Spiritism），即为探知隐秘之事——尤其是关乎来世之事——而 consult 灵魂，诚属名副其实的占卜，且……且比磁力（magnetism），或转桌之术，更充满不敬。其缘由，如巴尔的摩教父们所证，盖因此类知识必当归诸撒殚的干预，舍此无从解释。』」
+他用手指顺着那些沉甸甸的段落一行行往下划，翻过一两页，便边读边讲解边翻译起来：「『Necromantia ex』……『由招唤亡者而生之招魂术』。……让我瞧瞧……对，『通灵术（Spiritism），即为探知隐秘之事——尤其是关乎来世之事——而求问灵魂，诚属名副其实的占卜，且……且比磁力（magnetism），或转桌之术，更充满不敬。其缘由，如巴尔的摩教父们所证，盖因此类知识必当归诸撒殚的干预，舍此无从解释。』」
 
 「那么——」玛吉开口。
 
@@ -6488,7 +6434,7 @@ He laughed again, with a resonance that warmed her heart.
 
 他又笑了起来，那笑声的浑厚回响暖了她的心。
 
-「我劝你全不必把这事故在心上。你若愿意，把我方才的话告诉他，告诉他玩弄这等事于他是重罪；可千万别去想什么魔鬼无处不在。」
+「我劝你全不必把这事放在心上。你若愿意，把我方才的话告诉他，告诉他玩弄这等事于他是重罪；可千万别去想什么魔鬼无处不在。」
 
 ===Original===
 Maggie was puzzled.
@@ -6808,7 +6754,7 @@ The old man looked at him with sudden interest, but said nothing.
 “Oh, yes; he’s perfectly honest,” said the other deliberately. “I’ll trouble you for the sugar, Mr. Morton.”
 
 ===Chinese===
-「可不是，」老头儿简短地说。
+「绝非如此，」老头儿简短地说。
 
 劳里把盘子推到一边，把奶酪拉到自己面前。这倒有点意思了，他想，可他仍远远说不上有什么倾谈的兴致。
 
@@ -6916,7 +6862,7 @@ The other nodded, helping himself to cheese.
 
 「是那种到了紧要关头，不会尖叫、也不会晕倒的姑娘？」
 
-「我看恰恰相反。不过你也知道，我几乎没怎么见过她。」
+「我看她正相反，沉着得很。不过你也知道，我几乎没怎么见过她。」
 
 ===Original===
 “Well, well.﻿ ﻿… And the mother?”
@@ -6999,8 +6945,6 @@ The old man paid no attention at all.
 「老天，我哪儿懂得那一套行话。……」
 
 「我亲爱的莫顿，做一个律师，你可真是我见过的最糟糕的证人——好啦，我走了。今儿能做的就这些了。」
-
----
 
 ===Original===
 The other sat on a few minutes over his pipe.
@@ -7086,8 +7030,6 @@ But this other engagement was a very different matter.
 
 可这另一个安排，便完全是另一回事了。
 
----
-
 ===Original===
 They were going to attempt a further advance. It had, indeed, been explained to him that these attempts were but tentative and experimental; it was impossible to dictate exactly what should fall; but the object on Sunday night was to go a step further, and to bring about, if possible, the materialization process to such a point that the figure could be handled, and could speak. And it seemed to Laurie as if this would be final indeed.﻿
 
@@ -7101,8 +7043,6 @@ Then he took up the note and opened it. It was filled with four pages of writing
 于是他这天晚上便这样坐着，离那个关头不到四十八小时，沉稳地想着。也许有五六次，玛吉的影子又回到他心头；可他已经在学着怎样把它赶走了。
 
 然后他拿起那封短信，拆开了。信上写满了整整四页。他翻到末尾，看了落款。然后又翻回头，从头到尾读了一遍。
-
----
 
 ===Original===
 It was very quiet as he sat there thinking over what he had read. The noise of Fleet Street came up here only as the soothing murmur of the sea upon a beach; and he himself sat motionless, the firelight falling upwards upon his young face, his eyes, and his curly hair. About him stood his familiar furniture, the grand piano a pool of glimmering dark wood in the background, the tall curtained windows suggestive of shelter and warmth and protection.
@@ -7138,7 +7078,7 @@ She had come out not long before from All Saints’; she had listened to an exce
 
 这是二月末偶尔会有的那种日子，几乎要叫看的人欢欣起来，相信春天当真开始了。头顶上，天空是一片明净的淡蓝，缀着几朵带着夏日气象的云，轻纱似的，白白的；脚下，整个大地正从一场寒霜里惺忪地醒来——那霜薄得很，反倒把这随之而来的日子的本质的柔和衬得更显：草里的番红花亮了起来，一切有生命的东西上都笼着一层说不出的颜色，像一个初醒的孩子脸上的那一抹红。然而这样的日子好得总不长久，劳拉夫人看过一家星期日报纸上的天气预报，便打定主意一做完礼拜就立刻出门散步。
 
-她方才不多久前才从万圣堂（卡尔顿花园）出来；她听了一篇极好却并不动人的讲道，又听了些极其优美的唱诗；便是此刻，周身浸透了那气氛，又沐在一路令人舒畅的空气里，她的种种忧烦似乎也减轻了些。她的熟人也不少，三三两两地聚在各处——她不得不频频点头微笑——这也使那些忧烦不至于又太厉害地涌上心头。可以想见，每一个瞧见她的人——她戴着极其优雅的帽子和斗篷，浅色的头微微侧着，那副金边夹鼻眼镜（pince-nez）在阳光里柔和地闪着光——竟会丝毫不曾疑心她心里有任何忧烦。
+她不久前才从万圣堂（卡尔顿花园）出来；她听了一篇极好却并不动人的讲道，又听了些极其优美的唱诗；便是此刻，周身浸透了那气氛，又沐在一路令人舒畅的空气里，她的种种忧烦似乎也减轻了些。她的熟人也不少，三三两两地聚在各处——她不得不频频点头微笑——这也使那些忧烦不至于又太厉害地涌上心头。可以想见，每一个瞧见她的人——她戴着极其优雅的帽子和斗篷，浅色的头微微侧着，那副金边夹鼻眼镜（pince-nez）在阳光里柔和地闪着光——竟会丝毫不曾疑心她心里有任何忧烦。
 
 ===Original===
 Yet she felt strangely unwilling even to go home.
@@ -7216,7 +7156,7 @@ She turned, with her key in the door, and there he stood, hat in hand.
 “Have I the pleasure of speaking to Lady Laura Bethell?”
 
 ===Chinese===
-她比先前更慢地，顺着王后门（Queen’s Gate）那宽阔、殷实的石板路走下来，穿过星期天的寂静与空旷——教堂的钟早就不响了——这时她留意到一个老绅士朝她走来，步子闲闲的，穿着双排扣常礼服，戴着 silk hat，式样略古，脚上是鞋罩，手上戴着手套，两手反剪在身后，仿佛在等哪一位朋友从某所宅子里出来与他相会。她留意到他透过眼镜瞧了她一眼，却未多想，直到她转身登上自家门前的台阶。这时一阵急促的脚步声和一个声音把她吓了一跳。
+她比先前更慢地，顺着王后门（Queen’s Gate）那宽阔、殷实的石板路走下来，穿过星期天的寂静与空旷——教堂的钟早就不响了——这时她留意到一个老绅士朝她走来，步子闲闲的，穿着双排扣常礼服，戴着丝绸高帽，式样略古，脚上是鞋罩，手上戴着手套，两手反剪在身后，仿佛在等哪一位朋友从某所宅子里出来与他相会。她留意到他透过眼镜瞧了她一眼，却未多想，直到她转身登上自家门前的台阶。这时一阵急促的脚步声和一个声音把她吓了一跳。
 
 「恕我冒昧，夫人……」
 
@@ -7294,7 +7234,7 @@ Then he came across the room towards her.
 
 「我忘了，」她说，「不过您不介意进这里来吧。……我们……我们今晚要在这里聚一聚。」
 
-她朝壁炉走去，起先没留意他没有跟上来。待她回过身，只见那老绅士——古雅谦恭之态已荡然无存——正站着，带着一种极古怪的神情四下打量。她也懊恼地注意到，那帷帐柜（cabinet）已在那间小前室里安顿就位，而他的目光几乎立刻便落在了它上面。然而他脸上并无惊异之色；倒像是一个人踏访一处人所共知的罪案现场时的那种神情——有兴味，有知悉，也有憎厌。
+她朝壁炉走去，起先没留意他没有跟上来。待她回过身，只见那老绅士——古雅谦恭之态已荡然无存——正站着，带着一种极古怪的神情四下打量。她也懊恼地注意到，那柜棚（cabinet）已在那间小前室里安顿就位，而他的目光几乎立刻便落在了它上面。然而他脸上并无惊异之色；倒像是一个人踏访一处人所共知的罪案现场时的那种神情——有兴味，有知悉，也有憎厌。
 
 「那么就在这里——」他声音极低地说。
 
@@ -7366,7 +7306,7 @@ He waved his hand towards the cabinet.
 
 「那么您是知道——」
 
-他朝那帷帐柜挥了挥手。
+他朝那柜棚挥了挥手。
 
 「我当然知道，」他说，「嗳，我自己就做了十年的通灵术者。不，不是灵媒；我是说，不是职业的那种。文森特先生的事我一清二楚；斯台普顿太太的事、劳拉夫人您的事，也一清二楚。我如今仍旧密切关注着种种消息；我心里雪亮——」
 
@@ -7444,7 +7384,7 @@ He leaned forward a little; and again she felt anxiety, sickening and horrible, 
 The door opened suddenly, and Mr. Vincent came in.
 
 ===Chinese===
-「我看现在怎么可能，」她开口道，「我想我明白您的意思。可是——」
+「我看不出现下怎么还办得到，」她开口道，「我想我明白您的意思。可是——」
 
 「但愿您并不明白，」老绅士叫起来，嗓音里钻出一缕古怪的假声——「一丁点儿也不明白。我仅仅以神经亢奋为由来求您；这正在损伤他的身子，劳拉夫人。」
 
@@ -7650,7 +7590,7 @@ But in spite of his presence, once more a gust of anxiety shook her.
 
 「嗳，也许还有的。我实在记不得了，劳拉夫人。我想是他的神经受过震荡。您自己也看得出，他这人是个狂热之徒。」
 
-然而，尽管有他在场，又一股东风的焦虑袭上了她。
+然而，尽管有他在场，又一阵焦虑袭上了她。
 
 「文森特先生，您确信这是安全的么——我是说，对巴克斯特先生而言？」
 
@@ -7720,8 +7660,6 @@ But young Mr. Baxter was another matter, and there was a deal to say about him.
 
 可年轻的巴克斯特先生就另当别论了，关于他大有可谈之处。他是位绅士——这错不了；瞧着也像是有头脑的人；可惜这阵子为了这档子事，来得这样勤。今儿晚上他脱外套时，对帕克先生半个字也没说；帕克先生觉着他气色不大好。
 
----
-
 ===Original===
 “He was too quiet-like,” said the butler.
 
@@ -7736,8 +7674,6 @@ As for human motives, these were not called in question at all. It appeared to a
 
 至于人情上的动机，那压根儿不在被追究之列。有些人似乎以此等事为乐，正如别的人也许搜集古瓷、或是练习科蒂荣舞（cotillion）。事情就是这样，一桩既成的事实，再没有什么可说的了。帕克先生从前在卡拉登夫人府上做副男仆总管的时候，那位老夫人迷上了养凸胸鸽；贝克小姐也听人说过，有位贵族老爷自家还开着一爿木工铺呢。
 
----
-
 ===Original===
 These things were so, then; and meantime here was a cigar to be smoked by Mr. Parker, and a little weak tea to be taken by the three ladies.
 
@@ -7751,8 +7687,6 @@ But, without, the wind tore unceasingly, laden with rain, through the gusty dark
 大约十点一刻光景，话头又转回到天气上来。在这屋里，一切都舒服到了极点。熊熊炉火前铺着一块黑色呢毯，镶一道红色流苏边，搁脚正合适；厚重的红窗帘把黑暗挡在外面，凡是摆瓷器的玻璃柜让得出的地方，墙上便挂着大幅的合影——成婚的喜宴、贵族的宅邸。另一只玻璃柜里，一只查理王小猎犬以一种永恒的龇牙咧嘴望着在座的诸人，可它那一双褐眼的温和却叫这凶相露了馅；与它遥遥相对、在壁炉另一边的，是一大窝蜂鸟，略微蒙尘、色泽黯淡，永远停驻在一棵生着地衣的树的花枝之上，身后一片火红的落日，把它们的身影衬出来。
 
 可外头呢，风一刻也不停地裹着雨，撕裂那小花园里一阵阵的黑夜；风势稍歇的间隙，屋顶上急促的滴水便一遍又一遍地溅落在石板小径上。这一夜狂暴得很，帕克先生前后说了四回：他只盼没人会要一辆双轮马车。他今夜也真是糊涂，竟自己揽下了送客出门的差事，还准了威廉想睡便去睡。而这种事向来拖得晚，十一点前难得收场，常常要闹到将近午夜。
-
----
 
 ===Original===
 Mrs. Martin, in her blouse, moved a little nearer the fire, and said she must be off soon to bed; Mrs. Mayle, in her black silk, added that there was no telling when her ladyship would get to bed, what with Mrs. Stapleton and all, and commiserated Miss Baker; Miss Baker moaned a little in self-pity; and Mr. Parker remarked for the fifth time that it was a wild night. It was an astonishingly serene and domestic atmosphere: no effort of imagination or wit was required from anybody; it was enough to make observations when they occurred to the brain, and they would meet with a tranquil response.
@@ -7792,8 +7726,6 @@ At the beginning of the séance the medium had repeated his warnings as to Lauri
 
 降神会（séance）伊始，那灵媒又重申了一遍他对劳里不可入出神（trance）状态的告诫，另外又添了一两条防备之策。随后他便进了那柜棚（cabinet）；炉火已被压在灰下，一支蜡烛点着了，搁在隔壁那间小屋的拐角后面，位置恰好，使它那罩着的光只落在柜棚上、落在其中的灵媒身上。
 
----
-
 ===Original===
 When the silence became fixed, Lady Laura for the first time perceived the rage of wind and rain outside. The very intensity of the interior stillness and the rapture of attention emphasized to an extraordinary degree the windy roar without. Yet the silence seemed to her, now as always, to have a peculiar faculty of detaching the psychical from the physical atmosphere. In spite of the batter of rain not ten feet away, the sighing between the shutters, and even the lift now and again of the heavy curtains in the draught, she seemed to herself as remote from it as does a man crouching in the dark under some ruin feels himself at an almost infinite distance from the pick and the hammer of the rescuers. These were in one world, she in another.
 
@@ -7807,8 +7739,6 @@ An endless procession of thoughts defiled before her as she sat, yet these too w
 一个多钟头里，没有任何动静。她自己面朝炉火坐着，劳里在她左侧、背对窗户望向那柜棚，斯台普顿太太坐在她对面。
 
 她坐着，一列无穷无尽的想法从眼前鱼贯而过，可这些也有些隔膜——可以说，远远地浮在意识的表层：它们并不曾接近那个意志的领域——那意志此刻悬着、警醒着，守在另一度存在之上。她偶或不动头，只拿眼角瞟一瞟左侧那张大半侧过去的侧脸，瞟一瞟对面那个有几分祖鲁人似的轮廓；又低下头去，看那张打光的小圆桌，和搁在上头的六只手。与此同时，她脑子里转着的与其说是念头，不如说是些影像；与其说是思量，不如说是些记忆——可以说是些小剪影——老卡特卡特先生穿着他的鞋套和双排扣常礼服；那灵媒听到这位生客的名字时脸上那一现即逝的神色；今晨她面朝的圣坛上那一排雕花橡木座席；那园林的景致；尚未生叶的树上那一层粉霜；那春日蓝天的明光。……
-
----
 
 ===Original===
 It must have been, she thought, after a little over an hour that the first expected movement made itself felt—a long trembling shudder through the wood beneath her hands, followed by a strange sensation of lightness, as if the whole table rose a little from the floor. Then, almost before the movement subsided, a torrent of little taps poured itself out, as delicate and as swift and, it seemed, as perfectly calculated, as the rapping of some minute electric hammer. This was new to her, yet not so unlike other experiences as to seem strange or perturbing in any way.… Again she bent her attention to the table as the vibration ceased.
@@ -7824,8 +7754,6 @@ It must have been about ten minutes later that she became aware of the next phen
 
 约莫十分钟之后，她才察觉到下一个现象；叫她注意到的，是左侧那张侧脸忽地、无声地抬了起来。她把脸转向柜棚望去；那里，清清楚楚地，帷帐之间正有什么动静。有一瞬她能清楚地看见那灵媒——他双臂交叠，由胸前那两道白的袖口标出来，头深深地垂向前，睡得正沉；下一瞬，帷帐啪啪地扇了两三下，像是从里头被猛地一拽，末了便整个儿合拢，不动了。
 
----
-
 ===Original===
 She glanced quickly at the boy on her left, and in the diffused light from the other room could see him distinctly, his eyes open and watching, his lips compressed as if in some tense effort of self-control.
 
@@ -7840,8 +7768,6 @@ When it quieted again the breathing had become a measured moaning, as that which
 
 风再静下来时，那呼吸已变成一种有节律的呜咽，像一条睡梦中的狗在每一口呼气末了发出的那种声息；她自己则吸了一口长长的、发着颤的气——她被一种感觉压住了：这屋里正有一种角力，是她从前不曾经历过的。
 
----
-
 ===Original===
 It was impossible for her to express this even to herself; yet the perception was clear—as clear as some presentment of the senses. She knew during those moments, as she watched the swaying curtains of the cabinet in the shaded light that fell upon them, and heard now and again that low moan from behind them, that some kind of stress lay upon something that was new to her in this connection. For the time she forgot her undertone of anxiety as to this boy at her side, and a curious terrified excitement took its place. Once, even then, she glanced at him again, and saw the motionless profile watching, always watching.…
 
@@ -7851,8 +7777,6 @@ Then in an instant the climax came, and this is what she saw.
 她连对自己都说不清这是怎么回事；可那感知却分外分明——分明得如同感官所现的某种兆象。在那几个瞬间里，她望着罩光下摇撼的柜棚帷帐，听着背后不时传来的那一声低低呜咽，便知道：某一种重压，正压在某个——在这上头——她所全然陌生的东西身上。她一时忘了对身旁这少年那一缕隐隐的忧虑，取而代之的是一种古怪的、叫人害怕的亢奋。有一回，即便在那种时刻，她又瞟了他一眼，瞧见那纹丝不动的侧脸正盯着，永远盯着。……
 
 随后，一瞬间，高潮来了。下面便是她所见的。
-
----
 
 ===Original===
 The commotion of the curtains ceased suddenly, and they hung in straight folds from roof to floor of the little cabinet. Then they gently parted—she saw the long fingers that laid hold of them—and the form of a person came out, descended the single step, and stood on the floor before her eyes, in the plain candlelight, not four steps away.
@@ -7868,8 +7792,6 @@ And so for a few seconds the apparition remained.
 
 那幻影就这样停了几秒钟。
 
----
-
 ===Original===
 It seemed to the watcher that during those seconds the whole world was still. Whether in truth the wind had dropped, or whether the absorbed attention perceived nothing but the marvel before it, yet so it seemed. Even the breathing of the medium had stopped; Lady Laura heard only the ticking of the watch upon her own wrist.
 
@@ -7883,8 +7805,6 @@ She stood so near now, though with her back to the diffused light of the anteroo
 随即，又一阵风从西南方撕裂着卷上来，那人影朝桌子这边向前迈了一步，那动作像是一个活人走出来的，甚至——瞧着——还在地板上引起了一个活人躯体才会引起的那一缕轻颤。
 
 她此刻站得这样近——虽说背对着前室漫过来的散光——五官却比先前更清楚了：那染了色的唇，那双睁着的眼睛，鼻翼和下巴底下的阴影，甚至交叠在胸前的那些白指头。先前有一次在这屋里见过的那种朦胧的雾气，此刻一丝也无；每一道线条都如活人脸上那样分明；便连双手底下那胸脯的起伏、那纤秀斜溜的肩、那从胯到踝一道长长的曲线，全都真真切切、看得见。观望的那一双圆睁的眼又一次收进了、她的心又一次察觉了——那张俏丽的、惹人怜的脸上，那一缕淡淡的面具似的神气。
-
----
 
 ===Original===
 Once again the figure came forward, straight on to the table; and then, so swift that not a motion or a word could check it, the catastrophe fell.
@@ -7944,7 +7864,7 @@ She was out again in the spring sunshine, walking up and down before the house w
 ===Chinese===
 她如今又一次看得清清楚楚了：整件事不过是一场荒唐的妄想，其唯一的害处不过是迷信、令人心神不宁罢了。（她若有所思地望着，撒下一大把玉米粒。）她要以此、且仅以此为由去接近劳里。也许她甚至不必亲自去看他；那样反倒显得她把这事看得过重：一封明智得体的信，也许同样能把事情办妥。……那么，她至少要再等一封卡特卡特先生的来信。第二次邮班大约会带来他的信。（她把碗里的玉米粒倒空了。）
 
-等到第二次邮班该到的时候，她又已在春日的阳光里，拿着一本书在屋前来回踱步了。可这一回，她透过铁门看见那邮差从屋前经过，并未停下。她的心绪又升高一层，这一回可以说升到了顶；于是她进了屋。
+等到第二次邮班该到的时候，她又已在春日的阳光里，拿着一本书在屋前来回踱步了。可这一回，她透过铁门看见那邮差从屋前经过，并未停下。她的心绪又升高一层，这一回可以说恢复如常了；于是她进了屋。
 
 ===Original===
 Her window looked out on to the front; and she moved her writing-table to it to catch as much as possible of the radiant air and light of the spring day. She proposed to begin to sketch out what she would say to Laurie, and suggest, if he wished it, to come up and see him in a week or two. She would apologize for her fussiness, and say that the reason why she was writing was that she did not want his mother to be made anxious.
@@ -7989,8 +7909,6 @@ Maggie nodded.
 玛吉点了点头。
 
 「我去见他，」她说，「记着，对谁也别说半个字。怕只怕是坏消息，我说过了。」
-
----
 
 ===Original===
 As she walked through the hamlet three minutes later, she began to recognize that the news must be really serious; and that beneath all her serenity she had been aware of its possibility. So intense now was that anxiety—though perfectly formless in its details—that all other faculties seemed absorbed into it. She could not frame any imagination as to what it meant; she could form no plan, alternative or absolute, as to what must be done. She was only aware that something had happened, and that she would know the facts in a few seconds.
@@ -8270,7 +8188,7 @@ Maggie roused herself suddenly.
 "Oh! I slept all right," said Maggie vaguely.
 
 ===Chinese===
-巴克斯特太太此刻正全然沉浸在一本新出的虔诚默想录里，那是一位神职人员所著。装帧考究的一册——她是特意定购的——今早由包裹邮班送到了；自那以后她便一直坐在起居室里翻阅，用一杆小小的银铅笔做记号。宗教之于这位太太，正如园艺之于玛吉，只不过——自然——宗教是真正要紧的，而园艺则不是。她时常纳闷，玛吉似乎不甚明白此理：当然，这好姑娘每天早上去望弥撒（Mass）；可宗教 surely 远不止于此吧；人总该能在起居室的炉火前、拿着一杆银铅笔、对着一本书坐上两三个钟头才是。
+巴克斯特太太此刻正全然沉浸在一本新出的虔诚默想录里，那是一位神职人员所著。装帧考究的一册——她是特意定购的——今早由包裹邮班送到了；自那以后她便一直坐在起居室里翻阅，用一杆小小的银铅笔做记号。宗教之于这位太太，正如园艺之于玛吉，只不过——自然——宗教是真正要紧的，而园艺则不是。她时常纳闷，玛吉似乎不甚明白此理：当然，这好姑娘每天早上去望弥撒（Mass）；可宗教无疑远不止于此吧；人总该能在起居室的炉火前、拿着一杆银铅笔、对着一本书坐上两三个钟头才是。
 
 于是午饭时她几乎不停嘴地絮叨着那本书，到末了更觉得玛吉比往常还要不济事：这姑娘神色颇为疲倦而紧绷，老太太想，而且从头到尾几乎没说什么话。
 
@@ -8285,8 +8203,6 @@ Maggie roused herself suddenly.
 「我看你不大舒服呢。你睡得好么？」
 
 「唉！我睡得还好。」玛吉含含糊糊地说。
-
----
 
 ===Original===
 But after tea Mrs. Baxter did not feel very well herself. She said she thought she must have taken a little chill. Maggie looked at her with unperceptive eyes.
@@ -8308,7 +8224,7 @@ Mrs. Baxter's room was so comfortable, and the book so fascinatingly spiritual, 
 
 巴克斯特太太这间屋子如此舒服，那本书又如此地动人地虔诚，她便打定主意照着自己说的、上床去了。她微微发热，恰好热到叫人昏昏欲睡、浑身舒坦的地步。她拉了铃，发布命令。
 
-「来一点 *volaille*，」她说，「先来一勺汤。……不，不要肉；来个把蛋奶羹，再要一点水果。唉！对了，夏洛特，告诉玛吉小姐，晚饭后不必来看我了。」
+「来一点法式禽肉菜（*volaille*），」她说，「先来一勺汤。……不，不要肉；来个把蛋奶羹，再要一点水果。唉！对了，夏洛特，告诉玛吉小姐，晚饭后不必来看我了。」
 
 ===Original===
 It seemed that the message had roused the dear girl at last, for Maggie appeared ten minutes later in quite a different mood. There was really some animation in her face.
@@ -8358,7 +8274,7 @@ Then she left her to a spoonful of soup, a little *volaille*, a custard, some fr
 
 「对不起，姨母，」她说，「我刚才在想一桩事。好好睡；明早别起来了。」
 
-然后她便撇下她——撇给一勺汤、一点 *volaille*、一个蛋奶羹、一些水果、那本虔诚的书，以及一份知足。
+然后她便撇下她——撇给一勺汤、一点法式禽肉菜、一个蛋奶羹、一些水果、那本虔诚的书，以及一份知足。
 
 ===Original===
 Downstairs she dined alone in the green-hung dining room; and she revolved for the twentieth time the thoughts that had been continuously with her since midday, moving before her like a kaleidoscope, incessantly changing their relations, their shapes, and their suggestions. These tended to form themselves into two main alternative classes. Either Mr. Cathcart was a harmless fanatic, or he was unusually sharp. But these again had almost endless subdivisions, for at present she had no idea of what was really in his mind—as to what his hints meant. Either this curious old gentleman with shrewd, humorous eyes was entirely wrong, and Laurie was just suffering from a nervous strain, not severe enough to hinder him from reading law in Mr. Morton's chambers; and this was all the substratum of Mr. Cathcart's mysteries: or else Mr. Cathcart was right, and Laurie was in the presence of some danger called insanity which Mr. Cathcart interpreted in some strange fashion she could not understand. And beneath all this again moved the further questions as to what Spiritualism really was—what it professed to be, or mere superstitious nonsense, or something else.
@@ -8584,8 +8500,6 @@ Mr. Morton made a resigned gesture.
 
 「他不会听我的——如今比从前更不肯了。晚安！」
 
----
-
 ===Original===
 The train slid on again into the darkness; and the lawyer sat for a moment with pursed lips. Yes, of course the boy was overwrought: anyone could see that: he had stammered a little—a sure sign. But why make all this fuss? A week in the country would set him right.
 
@@ -8625,8 +8539,6 @@ Then she advanced a step, her eyes straying from the shrouded bed to the wardrob
 纽金特太太以一种温柔的严正打量着这一切，慢慢地摇着头，锡制烛台微微倾斜。（她是个身段丰腴的太太，身上的衣裳略嫌太紧，上楼之后还有些气喘。）在她看来，这又是一桩天意所为的古怪而不可理喻的乖戾之举——她一向对这天意恭敬有加——竟把如此难以估量的社会阶层的攀升，从她面前夺了去。
 
 接着她向前迈了一步，目光从罩起来的床移到衣柜，又移回来。然后她把烛台放到桌上，转过身去。
-
----
 
 ===Original===
 
@@ -8764,8 +8676,6 @@ But she stood looking on it all for a few moments with an odd emotion. It was fa
 
 可她站在这里，对着这一切看了一会儿，心里涌起一种古怪的情绪。它是那样熟悉、那样家常、那样有居家气——然而又是那样陌生。这一切都笼着一股有所期待的神气。……忽然之间，那些情绪沉淀成了柔情。……唉！可怜的劳里。……
 
----
-
 ===Original===
 “It is all perfectly right,” she said to the old lady.
 
@@ -8827,8 +8737,6 @@ There, then, the two women sat waiting.
 「坐下吧，我最亲爱的，坐几分钟。从这儿就能听见车轮声。……不，别说话，也别念书。」
 
 于是，这两个女人便坐在那里等着。
-
----
 
 ===Original===
 Outside the twilight was falling, layer on layer, over the spring garden, in a great stillness. The chilly wind of the afternoon had dropped, and there was scarcely a sound to be heard from the living things about the house that once more were renewing their strength. Yet over all, to the Catholic’s mind at least, there lay a shadow of death, from associations with that strange anniversary that was passing, hour by hour.…
@@ -9036,7 +8944,7 @@ The maid still paused, eyeing her, as if with an unspoken question. There was te
 
 女仆仍站着不动，眼睛瞅着她，像是有一个没说出口的问题。她的眼里也有恐惧。
 
-「劳里先生不大舒服，」玛吉稳稳地说，「请不要把任何事故在心上。还有……还有，苏珊，我想今晚我独自用餐。就端一个托盘到这儿来就行。要是劳里先生问起什么，只说我得照看巴克斯特太太。还有。……苏珊——」
+「劳里先生不大舒服，」玛吉稳稳地说，「请不要把任何事放在心上。还有……还有，苏珊，我想今晚我独自用餐。就端一个托盘到这儿来就行。要是劳里先生问起什么，只说我得照看巴克斯特太太。还有。……苏珊——」
 
 「是，小姐。」
 
@@ -9172,7 +9080,7 @@ The old man was silent a moment.
 
 （老人话里那些点点滴滴的暗示，她大致都听懂了——无论如何，够她照着行事了。）
 
-「还有，你必须把你对他*本人*的同情，保持到最高的程度。你必须记住，他就在那里的某处，在底层，被锁链锁着；而且，他多半也在挣扎，也需要你。眼下还不是附身：他仍有部分的意识。……他认得你么？」
+「还有，你必须把你对他*本人*的同情，保持到最高的程度。你必须记住，他就在那里的某处，在底层，被锁链锁着；而且，他多半也在挣扎，也需要你。眼下还不是附体：他仍有部分的意识。……他认得你么？」
 
 「认得；他只是刚刚能认出我。我想他是困惑的。」
 
@@ -9436,7 +9344,7 @@ Nearly a couple of hours later the landlord himself came to the door to give the
 
 他的脚步声下楼、走到街上去时，众人静了下来；半小时后他回来时，又静了一次。然后议论又重新开始。
 
-十点钟，店主开始收拾酒杯、看看钟点，大多数男人便走到月光里，四散回家去了。头顶上那扇亮着灯的百叶窗，标出了那位神秘陌生人仍未就寝；马路对面，在那些尚未长叶的树木之后，矗立着巴克斯特太太家那几座扭曲的烟囱。没有人说过一句把这两处联系起来，可有一两个人朝对面望了一眼，心里掠过一丝模糊的猜度。
+十点钟，店主开始收拾酒杯、看看钟点，大多数男人便走到月光里，四散回家去了。头顶上那扇亮着灯的百叶窗，标出了那位神秘陌生人仍未就寝；马路对面，在那些尚未长叶的树木之后，矗立着巴克斯特太太家那几座扭曲的烟囱。没有人说过一句把这两处联系起来的话，可有一两个人朝对面望了一眼，心里掠过一丝模糊的猜度。
 
 将近两个小时之后，店主亲自走到门口，向与他一同坐在里间雅座的、了不起的纽金特先生本人作最后的道别，他也注意到那扇卧室窗仍旧亮着灯。他用手指朝那个方向点了点。
 
@@ -9708,7 +9616,7 @@ With one motion, swift and impetuous, she had thrown herself forward on to her k
 
 这情形太可怜了。那一瞬间，作呕之感消失了，整个儿被一种情绪吞没。为什么……为什么，他这一向都在那里头啊——劳里……亲爱的劳里。……
 
-一个迅疾而猛烈的动作为中，她已扑身向前跪倒下去，一把攥住了那双垂着的手。
+一个迅疾而猛烈的动作间，她已扑身向前跪倒下去，一把攥住了那双垂着的手。
 
 「劳里！劳里！」她喊道，「你没有祈祷……你一直在玩，那机关就把你夹住了。可还不太迟！哦，上帝！还不太迟。跟我一起祈祷！念《天主经》（the Our Father）。……」
 
@@ -9818,7 +9726,7 @@ He was the first to speak.
 “You had better take care,” he said.
 
 ===Chinese===
-他猛烈地向后一缩，那动作之凶，使她的话在了嘴边便咽住了。有一瞬她以为他就要扑过来。他又站了起来，龇牙低吼。一段漫长得仿佛无尽的静默；接着是一连串的话，灼烫而凶悍，像狗的狂怒咆哮般冲她嘶吼而来——一串亵渎与污秽。
+他猛烈地向后一缩，那动作之凶，使她的话到了嘴边便咽住了。有一瞬她以为他就要扑过来。他又站了起来，龇牙低吼。一段漫长得仿佛无尽的静默；接着是一连串的话，灼烫而凶悍，像狗的狂怒咆哮般冲她嘶吼而来——一串亵渎与污秽。
 
 她听明白的，不过如此。然而她稳住了阵脚，说不出话来，只感到对面那张充血的脸朝她涌来的一股语言的洪流，而她听见的，十个字里也懂不了一个。
 
@@ -9853,8 +9761,6 @@ Then suddenly and, as it appeared, inevitably, without movement or sound, she be
 她又刻意地开始试着收拢力量；然而那意志，似乎已失去了对诸般官能的紧张的掌控。它已不再有她起初那种迅疾的握力与号令。看来她的力量，毋宁在于静受，而不在于动作。……
 
 于是忽地，仿佛不可避免地，没有动作、也没有声响，她开始在心里祈祷，闭上了眼，既不在意，其实也无所畏惧。这似乎是她唯一的指望了。而在她那意志的平稳运作——至少还足以发出祈求的功夫——的背后，她的理智观察着千百种意象与念头。她觉察到这宅子的寂静、以及屋外那屏息的春夜；她想到路那边客栈里的卡特卡特先生（Mr. Cathcart），楼上的巴克斯特太太：她思量着明日将会是怎样的未来——明日是复活节主日（Easter Day），不是么？——又想着过去，却几乎不想眼下的此刻。她放下了所有的计划、所有的打算与指望：她只像一个疲倦的孩子，单单纯纯地倚靠在超自然之上，看着一幅幅图画。
-
----
 
 ===Original===
 In remembering it all afterwards, she recalled to herself the fact that this process of prayer seemed strangely tranquil; that there had been in her a consciousness of rest and recuperation as marked as that which a traveler feels who turns into a lighted house from a stormy night. The presence of that other in the room was not even an interruption; the nervous force that the other had generated just now seemed harmless and ineffective.
@@ -9992,8 +9898,6 @@ Then he turned, went back to his couch, and this time lay down on it flat, turni
 
 于是他转过身，回到他的长榻那边，这一回直挺挺地躺了下去，侧过身去背朝着她，像要睡觉。他像一条狗似的在那里安顿下来。她看了他一会儿；随即闭上眼，又重新开始。
 
----
-
 ===Original===
 Five minutes later she understood.
 
@@ -10088,8 +9992,6 @@ For the time no future presented itself to her. The minutes that passed were eno
 
 此刻没有什么「将来」向她显现。正在流逝的这分分秒秒便已够了。她当然想到了客栈里那位熟睡的老人、楼上那位老太太——可她并未在心里预演一会儿该对他们说些什么。她甚至不去想时辰，也不去想自己是不是该过一会儿再去躺一躺。她理不出一脉相连的念头；她几乎不曾向已过去的事瞥上一眼；只有「现在」吸引住了她；便连这「现在」，铺在她注意之前的也不过是一鳞半爪——那湿漉漉的草坪、那渐明的东方、那清凉的空气——这几样，连同随清晨一同到来的那一份欢喜，便已够了。
 
----
-
 ===Original===
 Again came the long sigh behind her; and a moment afterwards there was a step upon the floor, and Laurie himself stood by her. She glanced at him sideways, wondering for an instant whether his mood was as hers; and his grave, tired, boyish face was answer enough. He met her eyes, and then again let his own stray out to the garden.
 
@@ -10119,8 +10021,6 @@ He was the first to speak.
 「当然，一个字也不对我母亲讲。」
 
 「当然不讲。」
-
----
 
 ===Original===
 The two were silent again.
@@ -10196,8 +10096,6 @@ When the tea had been poured out and the plates set ready to hand, Maggie began.
 
 茶沏好、盘子也都摆到手边之后，玛吉开了口。
 
----
-
 ===Original===
 “It seems perfectly dreadful of me to have any doubts at all, after all this; but… but you don’t know how queer it seems. There’s a kind of thick hedge—” she waved a hand illustratively to the hazels beside her—“a kind of thick hedge between me and Easter—I suppose it’s the illness: the nuns tell me so. Well, it’s like that. I can see myself, and Laurie, and Mr. Cathcart, and all the rest of them, like figures moving beyond; and they all seem to me to be behaving rather madly, as if they saw something that I can’t see.… Oh! it’s hopeless.…
 
@@ -10216,7 +10114,7 @@ When the tea had been poured out and the plates set ready to hand, Maggie began.
 
 「而我的下一个理论是这个……是这个——」（玛吉出神地啜了一口茶）——「我的下一个理论是：整件事纯粹是想象，或者说，是想象作用在几桩微不足道的事实与巧合之上，说不定还掺了一点骗术。你可知道那种情形么？当你心怀妒忌或是烦躁易怒的时候，每件事看起来都像是丝丝入扣？你所疑心的那个人嘴里吐出的每一个字，全都严丝合缝地坐实了你的想法。那不单是想象：你有事实，某种意义上的真事实；可毛病出在你偏要朝这一面去理解这些事实，不朝那一面。你一路挑选、一路编排，直到这事变得天衣无缝、叫人深信不疑。然而你知道，十回里倒有九回，那只不过是一个谎言！……唉！我当然没法把所有的事都解释清楚。比方说，那支铅笔的事我就解释不了——它在劳里眼前自己竖了起来；这是说，它到底当真竖起来过没有。他自己也说，整件事如今看起来相当朦胧，仿佛他在一场极逼真的梦里见过似的。（来一块这种糖么？）
 
-「再说，还有劳里看见的那些幻影（apparitions）；以及它们末了在他身上所产生的那个了不得的效果。唉！是的；当时——我是说，在复活节前夕那个晚上——我十拿九稳地断定那是真的，断定他当真被附了身，断定那东西——我是说那个「人格」（the Personality）——转而扑向了我，而不知怎的我胜了。卡特卡特先生对我说我对了——唉；这个我待会儿再说。可假如它不曾发生过，我当然也解释不了到底发生了什么；不过，世上有许许多多的事，人原本也解释不了；可人并不因此就一下子跳到结论，说那是魔鬼干的。人们说，我们对于自己内在的运作，实在所知甚少。比方本能吧。除了知道它存在着，我们对它一无所知。「遗传的经验」不过是个颇为笨拙的说法——一张糊起来盖住墙上裂缝的纸罢了。
+「再说，还有劳里看见的那些幻影（apparitions）；以及它们末了在他身上所产生的那个了不得的效果。唉！是的；当时——我是说，在复活节前夕那个晚上——我十拿九稳地断定那是真的，断定他当真被附了身，断定那东西——我是说那个『人格』（the Personality）——转而扑向了我，而不知怎的我胜了。卡特卡特先生对我说我对了——唉；这个我待会儿再说。可假如它不曾发生过，我当然也解释不了到底发生了什么；不过，世上有许许多多的事，人原本也解释不了；可人并不因此就一下子跳到结论，说那是魔鬼干的。人们说，我们对于自己内在的运作，实在所知甚少。比方本能吧。除了知道它存在着，我们对它一无所知。『遗传的经验』不过是个颇为笨拙的说法——一张糊起来盖住墙上裂缝的纸罢了。
 
 「而这，就把我引到了第三个理论上。」
 
@@ -10244,9 +10142,9 @@ Maggie paused. The girl at her side gave an encouraging murmur.
 
 「这第三个理论，我满心都相当含糊。可我也看得清清楚楚，它说不定才是真的。（请你等我说完了再开口。）
 
-「我们身子里有一些力量，是我们全然不懂的。比方说，思想投射（thought-projection）。这确确实实是有的，毫无疑义。我可以坐在这里，把我心里想的事传一个讯息给你——唉！当然，是隐隐约约的。那不过是我们所说的「同情」与「直觉」的另一种形式罢了。唉，你知道，有些人认为，闹鬼的宅子就可以用这个来解释。谋杀进行的时候，那杀人者与被杀者大概都处于极度的亢奋之中——愤怒、恐惧，等等。这便意味着他们的整个生命被从底到顶地搅动起来，他们那些隐藏的力量活跃到了可怕的地步。那么，这种想法就是：这些隐藏的力量几乎像酸、像气体一样——（这些赫德森〔Hudson〕讲得很清楚）——它们竟能把自己印在这间屋子上，印到如此地步，以至于几年之后——也许几年之后——一个有同情体质的人走进来，便如实地看见全部经过。当然，它是先作用于他的心智，再由内而外透过感官表现出来——恰与我们寻常看东西的顺序相反。
+「我们身子里有一些力量，是我们全然不懂的。比方说，思想投射（thought-projection）。这确确实实是有的，毫无疑义。我可以坐在这里，把我心里想的事传一个讯息给你——唉！当然，是隐隐约约的。那不过是我们所说的『同情』与『直觉』的另一种形式罢了。唉，你知道，有些人认为，闹鬼的宅子就可以用这个来解释。谋杀进行的时候，那杀人者与被杀者大概都处于极度的亢奋之中——愤怒、恐惧，等等。这便意味着他们的整个生命被从底到顶地搅动起来，他们那些隐藏的力量活跃到了可怕的地步。那么，这种想法就是：这些隐藏的力量几乎像酸、像气体一样——（这些赫德森〔Hudson〕讲得很清楚）——它们竟能把自己印在这间屋子上，印到如此地步，以至于几年之后——也许几年之后——一个有同情体质的人走进来，便如实地看见全部经过。当然，它是先作用于他的心智，再由内而外透过感官表现出来——恰与我们寻常看东西的顺序相反。
 
-「唉——这不过是个比方。如今我的想法是这样：我们又怎知道，所发生的这一切——从那支铅笔、那些叩击声、那自动书写（automatic handwriting），一直到劳里所看见的那些幻影——不是这些内在力量的结果呢。你瞧。当一个人把他的思想投射给另一个人时，它传到对方那里，通常像极淡的一个那东西的幽灵。倘若我想的是红桃 A，你看见的便是一个白长方形、中间一个红点。懂了么？那么，把这一切都放大一百倍，便大体能想见：……文森特先生（Mr. Vincent）与劳里两个人的思想合在一起，说不定真能造出一个虚幻的幻影来，也许还能摸得着。……唉！我不知道。」
+「唉——这不过是个比方。如今我的想法是这样：我们又怎知道，所发生的这一切——从那支铅笔、那些叩击声、那自动书写（automatic writing），一直到劳里所看见的那些幻影——不是这些内在力量的结果呢。你瞧。当一个人把他的思想投射给另一个人时，它传到对方那里，通常像极淡的一个那东西的幽灵。倘若我想的是红桃 A，你看见的便是一个白长方形、中间一个红点。懂了么？那么，把这一切都放大一百倍，便大体能想见：……文森特先生（Mr. Vincent）与劳里两个人的思想合在一起，说不定真能造出一个虚幻的幻影来，也许还能摸得着。……唉！我不知道。」
 
 玛吉停住了。身旁的姑娘发出一声鼓励的低语。
 
@@ -10292,7 +10190,7 @@ There was a long pause. A small cat stepped out suddenly from the hazel tangle b
 
 「第一，他信魔鬼，信得颇为不同寻常。……唉！是，我知道我们也信；可是在他那里，这事实在真得很。他相信空气里简直密密匝匝全是它们，个个都在使出浑身解数来攫取世人。是，我想这个我们也信；可我估摸，正因为我们从前以为是魔鬼的那样一大堆东西——比如噩梦——如今看来不过是消化不良罢了，所以我们就未免太不信了。那么，卡特卡特先生呢，可以说他既信消化不良，*又*信魔鬼。他相信那些邪灵无时无刻不在攻击我们，想方设法要从任何一道裂缝里钻进来——在一个人身上它们造成癫狂——（我得说，癫狂之人竟那样常常变得骇人地亵渎神明、以及诸如此类，这事在我看来颇为古怪）——在另一个人身上则不过是神经崩溃，等等。它们，他说，会利用任何地方任何一个薄弱之处。
 
-「而最容易的一条路，便是通灵术（Spiritualism）。通灵术是错的——这个我们够清楚了；它错，是因为它妄图去过一种目前还不该我们过的生活、去打听目前还不该我们打听的事。哪怕从最低的估计上说，它也是「错」的，因为它糟蹋了我们的人性。（是的，玛贝尔，这是他的原话。）所以，好心肠并不能保佑我们分毫。怀着好心肠去赴降神会（séance），就好比……好比……为了一家孤儿院而在火药库里办一场吸烟音乐会。哪怕——（亲爱的，我这可不是亵渎）——哪怕用祈祷来开这个音乐会，也丝毫护不了你。我们压根儿就不该到那种地方去。所以炸起来的时候，照样把我们炸得粉身碎骨。
+「而最容易的一条路，便是通灵术（Spiritualism）。通灵术是错的——这个我们够清楚了；它错，是因为它妄图去过一种目前还不该我们过的生活、去打听目前还不该我们打听的事。哪怕从最低的估计上说，它也是『错』的，因为它糟蹋了我们的人性。（是的，玛贝尔，这是他的原话。）所以，好心肠并不能保佑我们分毫。怀着好心肠去赴降神会（séance），就好比……好比……为了一家孤儿院而在火药库里办一场吸烟音乐会。哪怕——（亲爱的，我这可不是亵渎）——哪怕用祈祷来开这个音乐会，也丝毫护不了你。我们压根儿就不该到那种地方去。所以炸起来的时候，照样把我们炸得粉身碎骨。
 
 ===Original===
 “The danger?… Oh! the danger’s this, Mr. Cathcart says. At séances, if they’re genuine, and with automatic handwriting and all the rest, you deliberately approach those powers in a friendly way, and by the sort of passivity which you’ve got to get yourself into, you open yourself as widely as possible to their entrance. Very often they can’t get in; and then you’re only bothered. But sometimes they can, and then you’re done. It’s particularly hard to get them out again.
@@ -10322,7 +10220,7 @@ Maggie paused again, looking rather serious. Her voice had risen a little, and a
 
 「唉！对了：我差不多说完了，」玛吉利落地说。「也几乎没有多少了。那么，意思就是这样。它们想占据人、操纵人，于是便从那样起手。
 
-「唉；这便是卡特卡特先生所说发生在劳里身上的事。有那一只「兽」（Beast）来冒充了可怜的艾米。它拾起了关于她的若干东西——她的相貌，她结巴与弹手指的小动作，还有她的坟墓等等：然后，末了，便以她的形貌现了身。」
+「唉；这便是卡特卡特先生所说发生在劳里身上的事。有那一只『兽』（Beast）来冒充了可怜的艾米。它拾起了关于她的若干东西——她的相貌，她结巴与弹手指的小动作，还有她的坟墓等等：然后，末了，便以她的形貌现了身。」
 
 「那一段我没听懂，」姑娘低声说。
 
@@ -10412,11 +10310,11 @@ Maggie’s face turned suddenly severe.
 ===Chinese===
 「那岂不是太不求进取了么？」
 
-「一点不错；正因如此我才喜欢它。……唉！玛贝尔，我下半辈子真想做这样一个完完全全的平凡人。你知道，那可是极其难得、极其有创见的事。不是有人说过的么：再没有比常识更不寻常的东西了。那么，那便是我要做的。一个天才！你不懂么？——那种「无限地肯下苦功」的天才，不是另一种。」
+「一点不错；正因如此我才喜欢它。……唉！玛贝尔，我下半辈子真想做这样一个完完全全的平凡人。你知道，那可是极其难得、极其有创见的事。不是有人说过的么：再没有比常识更不寻常的东西了。那么，那便是我要做的。一个天才！你不懂么？——那种『无限地肯下苦功』的天才，不是另一种。」
 
 「另一种是什么？」
 
-「嗳，是「无限地不下苦功也能敷衍过去」。你知道，像瓦格纳（Wagner）那种。唉，我可要做巴赫（Bach）那种——那种谁都应该做得到的事——只是他们都做不到。」
+「嗳，是『无限地不下苦功也能敷衍过去』。你知道，像瓦格纳（Wagner）那种。唉，我可要做巴赫（Bach）那种——那种谁都应该做得到的事——只是他们都做不到。」
 
 玛贝尔将信将疑地笑了笑。
 
@@ -10460,7 +10358,7 @@ There was a perceptible pause.
 
 玛吉点了点头。
 
-「是的；可你知道，这一切你对她也一个字也不能提。事实上她也不许人提。她完完全全地相信，劳里是把自己累坏了——劳里，累坏了！——而且这便算是他全部的病根。姨母是那种被称作「讲道理的女人」的人，你知道，我不得不说，这倒颇叫人省心。这也正是我想做的；可我怕这还是个遥不可及的志向，虽说比起从前，我已经离它近一些了。」
+「是的；可你知道，这一切你对她也一个字也不能提。事实上她也不许人提。她完完全全地相信，劳里是把自己累坏了——劳里，累坏了！——而且这便算是他全部的病根。姨母是那种被称作『讲道理的女人』的人，你知道，我不得不说，这倒颇叫人省心。这也正是我想做的；可我怕这还是个遥不可及的志向，虽说比起从前，我已经离它近一些了。」
 
 「你的意思是，她觉得压根儿就没有发生什么古怪的事？」
 

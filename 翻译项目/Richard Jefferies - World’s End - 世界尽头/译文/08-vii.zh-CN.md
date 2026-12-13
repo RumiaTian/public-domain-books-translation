@@ -114,7 +114,7 @@ The miserable dilemma haunted and worried his already weakened brain and body ti
 
 在这期间，老斯特恩霍尔德终日每时每刻严密窥伺、四处暗查，却始终查不出半点纰漏蛛丝马迹；然而这无可挑剔的铁证事实，反倒被那帮恶魔化身的阿谀小人转变为反戈一击的构陷借口。他们进谗言道，这恰恰彰显了此妇的心机狡狯——她打定主意绝不教老头子抓住哪怕一丝把柄，为的便是教她的宝贝儿子能顺理成章承袭万贯家财。他们提醒斯特恩霍尔德道：即便他无法休妻下堂、解除婚约，但他却握有全权随意修改遗嘱。这一回小人们未免有些聪明过度、弄巧成拙；因为他转念一想：若是自己当真将亲生骨肉一笔勾销、剥夺其继承权，那昔日的梦魇死结便将卷土重来——他这所谓的整座宏伟“城市”，究竟该托付留给何人？
 
-这桩令人窒息的痛楚两难如梦魇般日夜盘桓缠绕，折磨消磨着他本已衰朽赢弱的身躯与心智，直至他形销骨立、瘦削得宛若一具游魂幽灵，甚至让露西娅一度满心巴望他能就此一命呜呼。然而他并未就此撒手人寰；不出短短一两个月（1-2个月），他那秉持天赋的坚韧体魄硬是将他从鬼门关前拉了回来、调理如初。
+这桩令人窒息的痛楚两难如梦魇般日夜盘桓缠绕，折磨消磨着他本已衰朽羸弱的身躯与心智，直至他形销骨立、瘦削得宛若一具游魂幽灵，甚至让露西娅一度满心巴望他能就此一命呜呼。然而他并未就此撒手人寰；不出短短一两个月（1-2个月），他那秉持天赋的坚韧体魄硬是将他从鬼门关前拉了回来、调理如初。
 
 ===Original===
 All this time Lucia was in dread about his will. Aurelian astute and cunning as he was hardly knew what to advise or how to act. He had his spies﻿—for he was wealthy now to a certain degree, and could afford it. He had his strong suspicions that some of the companies who had leased the property for building had a hand in the persecution of Lucia, and in the inflammation of Sternhold’s jealousy. It was certainly their interest to get the boy disinherited. Aurelian began to grow seriously alarmed. Sternhold was stronger and better﻿—perhaps if he had had Aurelian for physician he would not have recovered so fast; but with his distrust of Lucia, came an equal distrust of her brother, and he would not acknowledge him.

@@ -450,7 +450,7 @@ In the two vital chairs sit a boy and a girl. The name of the boy, as we present
 
 **埃德娜**：有家要操持，我不懂她们怎么还能这样。
 
-**弗雷德**：她们要么打扮得花枝招展，每夜拖着丈夫去跳舞、打牌；要么就披件晨袍在屋里躺尸。
+**弗雷德**：她们要么打扮得花枝招展，每夜拖着丈夫去跳舞、打牌；要么就披件晨袍在屋里整天窝着。
 
 **埃德娜**：等我结了婚，我会跟现在一样在意自己的仪表。我相信丈夫是喜欢妻子为他打扮的。
 
@@ -590,9 +590,9 @@ In the two vital chairs sit a boy and a girl. The name of the boy, as we present
 
 **埃德娜**：「六月之月」（June Moon），倒是个上口的名字。我是说，作一首歌的名字。
 
-**弗雷德**：是啊，您还可以配上别的词。调羹（spoon），低唱（croon），还有 不久（soon）。不久成婚，这一类。
+**弗雷德**：是啊，您还可以配上别的词。调羹（spoon），低唱（croon），还有不久（soon）。不久成婚，这一类。
 
-**埃德娜**：还有 杏仁饼（macaroon）。
+**埃德娜**：还有杏仁饼（macaroon）。
 
 **弗雷德**：对。我真要有几块就好了。我饿了。
 

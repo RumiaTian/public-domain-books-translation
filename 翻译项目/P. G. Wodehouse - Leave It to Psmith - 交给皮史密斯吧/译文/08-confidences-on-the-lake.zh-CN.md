@@ -216,7 +216,7 @@ The Efficient Baxter seemed for a moment to find some difficulty in replying.
 Freddie, alarmed, swallowed a mouthful of scrambled egg.
 
 ===Chinese===
-弗雷迪 alarmed 地咽下一口炒蛋。
+弗雷迪惊慌失措地咽下一口炒蛋。
 
 ===Original===
 “Oh, he’s a poet all right,” he said hastily.
@@ -506,7 +506,7 @@ Psmith eyed him patiently.
 “We will assume, for purposes of argument, that she is. Go to her and say, ‘Susan, you are a very pretty girl. What would you do if I were to kiss you?’ If she is a detective, she will reply, ‘How dare you, sir!’ or, possibly, more simply, ‘Sir!’ Whereas if she is the genuine housemaid I believe her to be and only sweeps under bureaux out of pure zeal, she will giggle and remark, ‘Oh, don’t be silly, sir!’ You appreciate the distinction?”
 
 ===Chinese===
-「咱们且为论证起见，假定她俊。走到她跟前说：『苏珊，你是个怪俊的姑娘。要是我吻你，你会怎么样？』她若是个侦探，便会答：『你好大胆，先生！』或者，也许，更简洁些：『先生！』反之，她若是我所相信的 bona fide（如假包换的）女仆，扫写字台底下纯粹出于敬业热忱，她便会咯咯一乐，说：『哦，别傻啦，先生！』个中分别，你品出来了吧？」
+「咱们且为论证起见，假定她俊。走到她跟前说：『苏珊，你是个怪俊的姑娘。要是我吻你，你会怎么样？』她若是个侦探，便会答：『你好大胆，先生！』或者，也许，更简洁些：『先生！』反之，她若是我所相信的 如假包换的女仆，扫写字台底下纯粹出于敬业热忱，她便会咯咯一乐，说：『哦，别傻啦，先生！』个中分别，你品出来了吧？」
 
 ===Original===
 “How do you know?”
@@ -542,7 +542,7 @@ Silence fell upon him for a space, and Psmith was well content to have it so. He
 “You have our ear once more, Comrade Threepwood,” said Psmith politely.
 
 ===Chinese===
-「你的耳朵再次归你了，思里普伍德同志，」皮史密斯彬彬有礼地说。
+「我们在洗耳恭听了，思里普伍德同志，」皮史密斯彬彬有礼地说。
 
 ===Original===
 “I say, what I really came out here to talk about was something else. I say, are you really a pal of Miss Halliday’s?”
@@ -736,7 +736,7 @@ Eve regarded him with frank astonishment.
 “Yes. And what is more, I am the life and soul of the party. Have you anything in the shape of luggage?”
 
 ===Chinese===
-「是啊。而且，我不但住着，还是这儿的 party 的灵魂与核心。你可有形似行李的物件？」
+「是啊。而且，我不但住着，还是这儿聚会的灵魂与核心。你可有形似行李的物件？」
 
 ===Original===
 “I nearly always take luggage when I am going to stay a month or so in the country. It’s at the back somewhere.”
@@ -1364,7 +1364,7 @@ Psmith nodded.
 “Now there,” said Psmith, “I cannot follow you. I wouldn’t call McTodd a bad name, as names go. Don’t you think there is a sort of Highland strength about it? It sounds to me like something out of ‘The Lady of the Lake’ or ‘The Lay of the Last Minstrel.’ ‘The stag at eve had drunk its fill adoon the glen beyint the hill, and welcomed with a friendly nod old Scotland’s pride, young Laird McTodd.’ You don’t think it has a sort of wild romantic ring?”
 
 ===Chinese===
-「这一点，」皮史密斯说，「我跟不上你了。论名字，麦克托德不算坏名字。你不觉得它带着一股高地人的劲道？在我听来像《湖上夫人》或者《最后吟游诗人之歌》里的什么。「暮色中雄鹿饮罢甘泉，下山来穿林过岗，颔首相迎者，苏格兰之骄傲，年轻的麦克托德少爷。」你不觉得它有一种野性的浪漫音响吗？」
+「这一点，」皮史密斯说，「我跟不上你了。论名字，麦克托德不算坏名字。你不觉得它带着一股高地人的劲道？在我听来像《湖上夫人》或者《最后吟游诗人之歌》里的什么。『暮色中雄鹿饮罢甘泉，下山来穿林过岗，颔首相迎者，苏格兰之骄傲，年轻的麦克托德少爷。』你不觉得它有一种野性的浪漫音响吗？」
 
 ===Original===
 “I ought to tell you, Mr. McTodd,” said Eve, “that I was at school with Cynthia.”
@@ -1376,7 +1376,7 @@ Psmith nodded.
 Psmith was not a young man who often found himself at a loss, but this remark gave him a bewildered feeling such as comes in dreams. It was plain to him that this delightful girl thought she had said something serious, even impressive; but for the moment it did not seem to him to make sense. He sparred warily for time.
 
 ===Chinese===
-皮史密斯并非轻易语塞的青年，可这句话给了他一种梦中才有 的茫然。他明明白白看得出，这位可爱的姑娘自以为说了句要紧话，甚至是有分量的话；可眼下这话在他听来全无意义。他谨慎地虚晃一枪，争取时间。
+皮史密斯并非轻易语塞的青年，可这句话给了他一种梦中才有的茫然。他明明白白看得出，这位可爱的姑娘自以为说了句要紧话，甚至是有分量的话；可眼下这话在他听来全无意义。他谨慎地虚晃一枪，争取时间。
 
 ===Original===
 “Indeed? With Cynthia? That must have been jolly.”
@@ -1762,7 +1762,7 @@ Psmith withdrew his ear with a touch of hauteur, but he looked at his companion 
 “Why, that was the biggest bloomer on record, as it has turned out,” said Freddie vehemently. “Baxter apparently keeps every letter that comes to the place on a file, and he’d skewered McTodd’s original letter with the rest. I mean, the one he wrote accepting the invitation to come here. And Baxter compared his handwriting with what you wrote in the Peavey’s album, and, of course, they weren’t a dam’ bit alike. And that put the lid on it.”
 
 ===Chinese===
-「嗐，事后看来，那是有史以来最大的昏招，」弗雷迪激愤地说。巴克斯特那家伙显然把这地方来的每一封信都存档，真麦克托德那封原信也跟他钉在一堆里。我是说，他答复邀请要来做客的那封。巴克斯特把他的笔迹跟你在皮维簿子上写的一对，当然，一丁点也不像。这下就盖棺定论了。」
+「嗐，事后看来，那是有史以来最大的昏招，」弗雷迪激愤地说。「巴克斯特那家伙显然把这地方来的每一封信都存档，真麦克托德那封原信也跟他钉在一堆里。我是说，他答复邀请要来做客的那封。巴克斯特把他的笔迹跟你在皮维簿子上写的一对，当然，一丁点也不像。这下就盖棺定论了。」
 
 ===Original===
 Psmith lit another cigarette and drew at it thoughtfully. He realised that he had made a tactical error in underestimating the antagonism of the Efficient One.

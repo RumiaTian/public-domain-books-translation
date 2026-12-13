@@ -16,13 +16,13 @@ I dozed again. When I wakened Hotchkiss sat alone, and the priest, from a corner
 ===Chinese===
 月桂庄园之夜
 
-去克雷森（Cresson）的路上，我大部分时间都在睡觉，那个小个子侦探对此很不满。最后他跟一个面善的老神父攀谈起来——那位神父正带着一卷舞曲和几包形似糖果盒的神秘包裹，回修道院学校去。从他们零星的对话中，我拼凑出修道院发生了一连串神秘事件——最终以神父含糊其辞所说的"大量衬裙内衣"失窃告终。我到这儿就睡着了，过了一会儿醒来时，谈话已经深入了许多。霍奇基斯（Hotchkiss）在信封上画了张示意图。
+去克雷森（Cresson）的路上，我大部分时间都在睡觉，那个小个子侦探对此很不满。最后他跟一个面善的老神父攀谈起来——那位神父正带着一卷舞曲和几包形似糖果盒的神秘包裹，回修道院学校去。从他们零星的对话中，我拼凑出修道院发生了一连串神秘事件——最终以神父含糊其辞所说的“大量衬裙内衣”失窃告终。我到这儿就睡着了，过了一会儿醒来时，谈话已经深入了许多。霍奇基斯（Hotchkiss）在信封上画了张示意图。
 
-"如果这扇窗户栓上了，那扇够不着，而如果照您说的——呃——那些衣物放在X处的盆里，而您又拿着另一扇门的钥匙——我想您说过修道院的狗没有叫？恕我冒昧问个私人问题——您有梦游的习惯吗？"
+“如果这扇窗户栓上了，那扇够不着，而如果照您说的——呃——那些衣物放在X处的盆里，而您又拿着另一扇门的钥匙——我想您说过修道院的狗没有叫？恕我冒昧问个私人问题——您有梦游的习惯吗？”
 
 神父一脸茫然。
 
-"我告诉您怎么办，"霍奇基斯乐呵呵地向前探身，"在报警之前，您自己先查查。梦游这东西很奇怪。我们睡着的时候究竟比醒着时更像自己，还是反过来？您想过这个没有？白天过着圣洁的生活——祈祷、早课，种种都做了，结果潜意识半夜把你从床上拽起来偷衬裙内衣！可以说是潜意识盗窃。我建议您检查一下屋顶。"
+“我告诉您怎么办，”霍奇基斯乐呵呵地向前探身，“在报警之前，您自己先查查。梦游这东西很奇怪。我们睡着的时候究竟比醒着时更像自己，还是反过来？您想过这个没有？白天过着圣洁的生活——祈祷、早课，种种都做了，结果潜意识半夜把你从床上拽起来偷衬裙内衣！可以说是潜意识盗窃。我建议您检查一下屋顶。”
 
 我又打起了瞌睡。醒来时霍奇基斯独自坐着，那位神父坐在角落里，越过祈祷书茫然地盯着他看。
 
@@ -38,7 +38,7 @@ I was growing steadily more depressed: I loathed my errand and its necessity. I 
 
 我越来越消沉了：我厌恶这趟差事及其必要性。我一直认为，一个对女人做间谍的男人简直不值一提。而且，我承认，我害怕会发现些什么。不过有一段时间，这似乎也不算什么。大雨把这个偏僻的山镇冲刷得空无一人，门窗紧闭，冷冰冰的拒人于外，偶尔从拉下的窗帘缝隙透出几道窄窄的光线，反倒更衬出我们的凄凉。霍奇基斯的伞被吹翻时，我停下了脚步。
 
-"我不知道你要去哪儿，"我恶声恶气地说，"也不在乎。但十秒之内我要找地方躲雨。我又不是两栖动物。"
+“我不知道你要去哪儿，”我恶声恶气地说，“也不在乎。但十秒之内我要找地方躲雨。我又不是两栖动物。”
 
 ===Original===
 I ducked into the next shelter, which happened to be the yawning entrance to a livery stable, and shook myself, dog fashion. Hotchkiss wiped his collar with his handkerchief. It emerged gleaming and unwilted.
@@ -50,7 +50,7 @@ I sat down on the usual chair without a back, just inside the door, and stared o
 ===Chinese===
 我一头钻进最近的避雨处——恰好是一家出租马车行的大敞门——像狗一样甩了甩身上的水。霍奇基斯用手帕擦了擦领子，领子依然光亮如新、笔挺不皱。
 
-"这地方跟哪儿都一样，"他说，盖过了雨声，"总得有个开头。"
+“这地方跟哪儿都一样，”他说，盖过了雨声，“总得有个开头。”
 
 我在门边找了把惯常的无背椅子坐下，望着外面渐暗的街道。整件事透着一股不真实感。事到如今，我开始怀疑这趟旅程的必要性和价值。我浑身湿透，很不舒服。以克雷森为中心，周围是一片不规则的山区，半径大约十英里，而我却要在这片区域里找到一个连名字都不知道的女人的住所，以及一个到目前为止纯属虚无缥缈的男人。
 
@@ -66,11 +66,11 @@ Hotchkiss had penetrated the steaming interior of the cave, and now his voice, p
 ===Chinese===
 霍奇基斯已经走进了那洞穴般的马厩深处，他的话语夹杂着马蹄偶尔踏地的声响传了过来。
 
-"轻便些的就行，"他在说，"一辆轻便马车就好。"他搓着手走过来，身后跟着一个穿工装裤的瘦高个。"佩克先生说，"他开口道——"这是佩克与佩克（Peck and Peck）的佩克先生——说我们要找的地方离镇子大约七英里。天快晴了吧？"
+“轻便些的就行，”他在说，“一辆轻便马车就好。”他搓着手走过来，身后跟着一个穿工装裤的瘦高个。“佩克先生说，”他开口道——“这是佩克与佩克（Peck and Peck）的佩克先生——说我们要找的地方离镇子大约七英里。天快晴了吧？”
 
-"并没有，"我恶声恶气地回答，"我们不要轻便马车，佩克先生。我们需要的是一套密封潜水服。我想这儿弄不到汽车吧？"佩克先生沉默地看着我："机器"在他脑子里可不是机动车的意思。"汽车，"我补了一句。他神色释然。
+“并没有，”我恶声恶气地回答，“我们不要轻便马车，佩克先生。我们需要的是一套密封潜水服。我想这儿弄不到汽车吧？”佩克先生沉默地看着我：“机器”在他脑子里可不是机动车的意思。“汽车，”我补了一句。他神色释然。
 
-"只有私家的。我能给你们一辆带橡胶挡泥板的上等轻便马车。迈克，医生的马在吗？"
+“只有私家的。我能给你们一辆带橡胶挡泥板的上等轻便马车。迈克，医生的马在吗？”
 
 ===Original===
 I am still uncertain as to whether the rawboned roan we took out that night over the mountains was the doctor's horse or not. If it was, the doctor may be a good doctor, but he doesn't know anything about a horse. And furthermore, I hope he didn't need the beast that miserable evening.
@@ -86,9 +86,9 @@ While they harnessed the horse, Hotchkiss told me what he had learned.
 
 他们套马的时候，霍奇基斯告诉了我查到的情况。
 
-"镇上和附近有六个柯蒂斯（Curtis），"他说，"算是这一带的家族姓氏。其中一个在车站当电报员。我们要找的那个人是——曾经是——一位富有的寡妇，她有个兄弟叫沙利文（Sullivan）！据说两人都在'飞驰号'上遇难了。"
+“镇上和附近有六个柯蒂斯（Curtis），”他说，“算是这一带的家族姓氏。其中一个在车站当电报员。我们要找的那个人是——曾经是——一位富有的寡妇，她有个兄弟叫沙利文（Sullivan）！据说两人都在‘华盛顿号特快’上遇难了。”
 
-"她的兄弟，"我呆呆地重复道。
+“她的兄弟，”我呆呆地重复道。
 
 ===Original===
 "You see," Hotchkiss went on, "three people, in one party, took the train here that night, Miss West, Mrs. Curtis and Sullivan. The two women had the drawing-room, Sullivan had lower seven. What we want to find out is just who these people were, where they came from, if Bronson knew them, and how Miss West became entangled with them. She may have married Sullivan, for one thing."
@@ -96,9 +96,9 @@ While they harnessed the horse, Hotchkiss told me what he had learned.
 I fell into gloom after that. The roan was led unwillingly into the weather, Hotchkiss and I in eclipse behind the blanket. The liveryman stood in the doorway and called directions to us. "You can't miss it," he finished. "Got the name over the gate anyhow, 'The Laurels.' The servants are still there: leastways, we didn't bring them down." He even took a step into the rain as Hotchkiss picked up the lines. "If you're going to settle the estate," he bawled, "don't forget us, Peck and Peck. A half-bushel of name and a bushel of service."
 
 ===Chinese===
-"您看，"霍奇基斯接着说，"那天晚上三个人同伙上了火车——韦斯特小姐、柯蒂斯太太和沙利文。两位女士要了包厢，沙利文要了下铺七号。我们要弄清楚的就是这些人到底是谁、从哪儿来的、布朗森（Bronson）是否认识他们，以及韦斯特小姐怎么会跟他们搅在一起。还有，她也许已经嫁给了沙利文。"
+“您看，”霍奇基斯接着说，“那天晚上三个人结伴上了火车——韦斯特小姐、柯蒂斯太太和沙利文。两位女士要了包厢，沙利文要了下铺七号。我们要弄清楚的就是这些人到底是谁、从哪儿来的、布朗森（Bronson）是否认识他们，以及韦斯特小姐怎么会跟他们搅在一起。还有，她也许已经嫁给了沙利文。”
 
-此后我陷入了阴郁。那匹灰褐马不情愿地走进了风雨中，霍奇基斯和我缩在毯子后面。马车行老板站在门口朝我们喊路。"你们不可能走错，"他最后说，"大门上反正有名字——'月桂庄园（The Laurels）'。佣人还在那儿：至少我们没把他们领回来。"霍奇基斯拾起缰绳时，他甚至踏进雨里一步。"你们要是去料理遗产，"他扯着嗓子喊，"别忘了我们佩克与佩克。招牌半蒲式耳，服务一蒲式耳。"
+此后我陷入了阴郁。那匹灰褐马不情愿地走进了风雨中，霍奇基斯和我缩在毯子后面。马车行老板站在门口朝我们喊路。“你们不可能走错，”他最后说，“大门上反正有名字——‘月桂庄园（The Laurels）’。佣人还在那儿：至少我们没把他们领回来。”霍奇基斯拾起缰绳时，他甚至踏进雨里一步。“你们要是去料理遗产，”他扯着嗓子喊，“别忘了我们佩克与佩克。招牌半蒲式耳，服务一蒲式耳。”
 
 ===Original===
 Hotchkiss could not drive. Born a clerk, he guided the roan much as he would drive a bad pen. And the roan spattered through puddles and splashed ink—mud, that is—until I was in a frenzy of irritation.
@@ -110,7 +110,7 @@ The roan fell just then, and we had to crawl out and help him up. By the time we
 ===Chinese===
 霍奇基斯不会赶马车。他生来是个文员，驾驭那匹灰褐马的样子就像在纸上对付一支劣质钢笔。灰褐马在水坑里踏得泥浆四溅——说得雅观些，是墨汁——直到我烦躁得要发疯。
 
-"到了那儿我们怎么说？"我终于用那只完好的手接过缰绳后问道，"大半夜跑出去，告诉佣人我们来打听这家人的事？这趟差事本来就是犯蠢——我还不如待在家里。"
+“到了那儿我们怎么说？”我终于用那只完好的手接过缰绳后问道，“大半夜跑出去，告诉佣人我们来打听这家人的事？这趟差事本来就是犯蠢——我还不如待在家里。”
 
 灰褐马这时摔倒了，我们只好爬下车帮它站起来。等我们勉强把它扶起来，火柴已经用光了，马车上那盏小自行车灯也忽闪忽闪，眼看就要灭了。我们浑身是泥，累得气喘吁吁，连霍奇基斯也显出烦躁的神色。雨一度小了些，此刻又下了起来，闪电劈过，比什么都更清楚地照出我们孤立无援的处境。
 
@@ -138,13 +138,13 @@ We both stood peering into the gloom. The sharp patter of the rain on leaves had
 ===Chinese===
 路很长。小径弯弯曲曲，我们时走时迷，一路上还在爬坡。奇怪的是前方看不到灯光，虽然才十点钟——不会更晚。霍奇基斯走在我前面，时不时撞到树上，但找路的速度比我快了一半。有一次，我在黑暗中摸索着绕过一棵树，手意外地搭上了他的肩，一股寒意顺着脊背蹿了下来。
 
-"你指望我怎么办？"我责怪他时，他抗议道，"打一盏红灯笼？那是什么声音？听。"
+“你指望我怎么办？”我责怪他时，他抗议道，“打一盏红灯笼？那是什么声音？听。”
 
 我们俩同时停下，凝视着黑暗中。雨打树叶的噼啪声停了，就在前方，传来一阵踩在湿土上的窸窣脚步声。我一把抓住霍奇基斯的肩膀，两人警觉地一起倾听。脚步声很近，毫无疑问。下一道闪电劈过时，什么也没照到——房子已经完全展现在眼前，黑黢黢的，阴森可怖，在一片台地上巍然耸立，旁边是一座意大利式花园。然后又是漆黑一片。有人的牙齿在打战：我指控是霍奇基斯，他矢口否认。
 
-"虽然我承认不太舒服，"他坦白道，"不过刚才有什么东西就在我胳膊肘旁边呼吸。"
+“虽然我承认不太舒服，”他坦白道，“不过刚才有什么东西就在我胳膊肘旁边呼吸。”
 
-"胡说！"我拉起他的胳膊肘，拖着他朝我辨认出的意大利式花园台阶方向走去。"上一道闪电时我看见前面有头鹿——那就是你听到的声音。天哪，我听到了马车轮声。"
+“胡说！”我拉起他的胳膊肘，拖着他朝我辨认出的意大利式花园台阶方向走去。“上一道闪电时我看见前面有头鹿——那就是你听到的声音。天哪，我听到了马车轮声。”
 
 ===Original===
 We paused to listen and Hotchkiss put his hand on something close to us. "Here's your deer," he said. "Bronze."
@@ -154,7 +154,7 @@ As we neared the house the sense of surveillance we had had in the park graduall
 It was then that Hotchkiss fell over one of the two stone urns which, with tall boxwood trees in them, mounted guard at each side of the door. He didn't make any attempt to get up. He sat in a puddle on the brick floor of the terrace and clutched his leg and swore softly in Government English.
 
 ===Chinese===
-我们停下脚步细听，霍奇基斯的手碰到了旁边什么东西。"你的鹿在这儿，"他说，"铜的。"
+我们停下脚步细听，霍奇基斯的手碰到了旁边什么东西。“你的鹿在这儿，”他说，“铜的。”
 
 越走近房子，我们在树林中感受到的那种被监视的感觉就渐渐消退了。我们磕磕绊绊地踏过花坛，撞上了日晷，横冲直撞地沿着树篱和荆棘丛摸索前行，最后终于登上台阶，爬上了台地。
 
@@ -170,9 +170,9 @@ The occasional relief of the lightning was gone. I could not see an outline of t
 ===Chinese===
 偶尔带来光亮的闪电也消失了。我连眼前房子的轮廓都看不到。我们没有火柴，稍一探查便发现窗户都封了板，房子门窗紧闭。霍奇基斯仍躺在地上，正小心翼翼地褪下袜子检查伤势。
 
-"老天爷，"他最后说，"我不知道这湿漉漉的是血还是雨。我觉得我摔断了骨头。"
+“老天爷，”他最后说，“我不知道这湿漉漉的是血还是雨。我觉得我摔断了骨头。”
 
-"血浓于水嘛，"我打趣道，"黏不黏？试试看脚趾能不能动。"
+“血浓于水嘛，”我打趣道，“黏不黏？试试看脚趾能不能动。”
 
 ===Original===
 There was a pause: Hotchkiss moved his toes. By that time I had found a knocker and was making the night hideous. But there was no response save the wind that blew sodden leaves derisively in our faces. Once Hotchkiss declared he heard a window-sash lifted, but renewed violence with the knocker produced no effect.
@@ -184,7 +184,7 @@ Hotchkiss sat back in his puddle and said he didn't think he could stir, but for
 ===Chinese===
 一阵沉默——霍奇基斯动了动脚趾。这时我已经找到一只门环，开始制造能毁掉夜晚安宁的巨响。但除了风把湿漉漉的叶子嘲弄般地吹到我们脸上之外，毫无回应。有一次霍奇基斯坚称听到窗扇被推起的声音，但再次猛敲门环依然毫无效果。
 
-"只有一个办法了，"我最后说，"我回去设法把马车赶过来接你。你走不了路，对吧？"
+“只有一个办法了，”我最后说，“我回去设法把马车赶过来接你。你走不了路，对吧？”
 
 霍奇基斯坐回水洼里，说他觉得自己动不了，让我回镇上去别管他——反正他没有家人要养活，要是会得肺炎的话大概已经得了。我把他留在那儿，转身回去找马。
 
@@ -208,9 +208,9 @@ I found Hotchkiss at last around an angle of the stone wall, and told him that t
 
 我终于在石墙的一个转角处找到了霍奇基斯，告诉他马跑了。他很沮丧，但并不认输；坚称那是一种新型绳结不可能松脱，肯定是马把缰绳嚼断了！他对那扇窗户的态度没有我预期的那么热衷。
 
-"这看起来十有八九是个陷阱，"他说，"我告诉你，我们上来的时候下面树林里有人。人有第六感，科学家们却忽略了——一种对万物临近的感觉。而且你不在的这段时间，一直有人在监视我。"
+“这看起来十有八九是个陷阱，”他说，“我告诉你，我们上来的时候下面树林里有人。人有第六感，科学家们却忽略了——一种对万物临近的感觉。而且你不在的这段时间，一直有人在监视我。”
 
-"看不见你，"我坚持道，"我现在也看不见你。你的邻近感也没告诉你那只花盆的事。"
+“看不见你，”我坚持道，“我现在也看不见你。你的邻近感也没告诉你那只花盆的事。”
 
 ===Original===
 In the end, of course, he consented to go with me. He was very lame, and I helped him around to the open window. He was full of moral courage, the little man: it was only the physical in him that quailed. And as we groped along, he insisted on going through the window first.
@@ -226,13 +226,13 @@ When he found I was going first he was rather hurt, but I did not wait for his p
 ===Chinese===
 他最终当然同意跟我一起去。他一瘸一拐的，我扶着他绕到那扇开着的窗前。这小个子满是道义上的勇气，畏缩的只是他的肉体。摸索着走的时候，他坚持要先翻窗进去。
 
-"如果是陷阱，"他低声说，"我有两条胳膊，你只有一条。而且，就像我说过的，你的人生还有很多值得留恋的。至于我，政府不过是失去一个平庸的雇员而已。"
+“如果是陷阱，”他低声说，“我有两条胳膊，你只有一条。而且，就像我说过的，你的人生还有很多值得留恋的。至于我，政府不过是失去一个平庸的雇员而已。”
 
 发现我要先走时，他颇为受伤，但我没有等他抗议。我把脚探出窗台，纵身跳下。发现脚下没有地板时，我用完好的手去抓窗框，但为时已晚。我大概跌落了十英尺，砰的一声着地，震得耳膜快要裂开。我被摔得够呛，但那条绑着绷带的胳膊不知怎么竟毫发无伤。
 
-"老天爷，"霍奇基斯在上面喊道，"你摔断脊梁了没有？"
+“老天爷，”霍奇基斯在上面喊道，“你摔断脊梁了没有？”
 
-"没有，"我尽量镇定地回答，"只是把它摔进了脑壳里。这儿有楼梯。我上去开另一扇窗。"
+“没有，”我尽量镇定地回答，“只是把它摔进了脑壳里。这儿有楼梯。我上去开另一扇窗。”
 
 ===Original===
 It was eerie work, but I accomplished it finally, discovering, not without mishap, a room filled with more tables than I had ever dreamed of, tables that seemed to waylay and strike at me. When I had got a window open, Hotchkiss crawled through, and we were at last under shelter.
@@ -248,9 +248,9 @@ Our first thought was for a light. The same laborious investigation that had lan
 
 我们首先想到的是照明。经过一番辛苦探查——跟之前一样费劲——发现这房子是用电照明的，但发电机没有运转。我碰巧在一个小几上发现了烟草用具，还找到了半打火柴。第一根火柴让我们看清了所在房间的规模，也照出了壁炉旁的一只黄铜烛台——近四英尺高，撑着一根同样巨大的蜡烛。是霍奇基斯发现蜡烛刚点燃不久的。他把火柴凑过去，隔着近视眼镜仔细端详。
 
-"十分钟之内，"他郑重其事地宣布，"这根蜡烛就被点燃了。看这蜡！还有烛芯！都是软的。"
+“十分钟之内，”他郑重其事地宣布，“这根蜡烛就被点燃了。看这蜡！还有烛芯！都是软的。”
 
-"也许是天气潮湿吧，"我试探着说，往光亮处挪近了些。一阵风灌进来，烛焰一歪，眼看就要熄灭。我们慌忙关上窗户、手忙脚乱地抢救那摇曳的火苗，那模样几乎有几分滑稽。
+“也许是天气潮湿吧，”我试探着说，往光亮处挪近了些。一阵风灌进来，烛焰一歪，眼看就要熄灭。我们慌忙关上窗户、手忙脚乱地抢救那摇曳的火苗，那模样几乎有几分滑稽。
 
 ===Original===
 The peculiarly ghostlike appearance of the room added to the uncanniness of the situation. The furniture was swathed in white covers for the winter; even the pictures wore shrouds. And in a niche between two windows a bust on a pedestal, similarly wrapped, one arm extended under its winding sheet, made a most lifelike ghost, if any ghost can be lifelike.
@@ -264,9 +264,9 @@ It seemed to be a living-room, although Hotchkiss remarked that it was much more
 ===Chinese===
 房间里那种怪异的幽灵感更加深了此处的阴森气氛。家具都裹着白色防尘罩过冬；连画框也蒙着裹尸布。两扇窗户之间的壁龛里，一座同样裹着布的半身像立在底座上，一只手臂从裹布下伸出——如果鬼魂也可以栩栩如生的话，它简直是最像真人的鬼。
 
-在烛光下，我们互相打量了一番，都觉得对方可笑至极。霍奇基斯正脱下湿透的鞋，准备让自己舒服些；我把满是泥浆的雨衣搭在角落里那个"鬼"身上。穿戴整齐后，他的形象虽然放荡不羁，但明显舒坦多了。
+在烛光下，我们互相打量了一番，都觉得对方可笑至极。霍奇基斯正脱下湿透的鞋，准备让自己舒服些；我把满是泥浆的雨衣搭在角落里那个“鬼”身上。穿戴整齐后，他的形象虽然放荡不羁，但明显舒坦多了。
 
-"这些人盖房子的时候，"霍奇基斯环顾着这间巨大的房间，说，"肯定买了一整座山，在上面到处盖。好大的房间！"
+“这些人盖房子的时候，”霍奇基斯环顾着这间巨大的房间，说，“肯定买了一整座山，在上面到处盖。好大的房间！”
 
 这似乎是间客厅，虽然霍奇基斯说它更像停尸间。大约五十英尺长、二十五英尺宽，而且很高，穹顶天花板之下，一条回廊环绕整间屋子，距地面约十五英尺。烛光只能照到回廊栏杆模糊的轮廓，但我猜那里墙上挂着些小幅画作。
 

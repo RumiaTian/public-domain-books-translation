@@ -1,6 +1,6 @@
 ## Blood on My Jets / 我喷流上的血
 
-### I
+### I / 一
 
 ===Original===
 Rocket Row is the Joy Street of three planets. It’s got neon lights, crummy dives, cheap hotels, and women to match. Every man who’s ever rode a ship into space knows about Rocket Row. It runs along the far side of Flushing Spaceport, down toward the Sound.
@@ -8,11 +8,10 @@ Rocket Row is the Joy Street of three planets. It’s got neon lights, crummy di
 The New Shanghai was full of dockworkers and crewmen on liberty. It was noisy. I sat on a bar stool and watched the fog trying to infiltrate the open door. It didn’t have a chance against the tobacco smoke that rolled out to meet it. Outside, the streets and alleys would be choked with wet, creeping darkness, full of quiet footsteps, and the cops would find empty-pocketed corpses behind the ashcans in the morning.
 
 ===Chinese===
+
 火箭街（Rocket Row）是三颗行星共有的欢乐街。霓虹灯、破烂的下等酒馆、廉价旅店，还有与之相配的女人。凡是驾船进过太空的男人，没有不知道火箭街的。它沿着法拉盛太空港（Flushing Spaceport）远端一侧延伸，一直通到海峡（the Sound）边。
 
 「新上海」（the New Shanghai）里挤满了码头工人和上岸休假的船员，人声嘈杂。我坐在吧台凳上，看着雾气试图从敞开的门口渗进来。它根本不是对手——滚滚涌出的烟草烟雾迎面就把它顶了回去。门外，街道和小巷想必正被湿漉漉、悄悄蔓延的黑暗堵死，满是轻手轻脚的脚步声；到了早晨，警察准会在垃圾桶后面发现被掏空了口袋的尸体。
-
----
 
 ===Original===
 But none of that was any of my business. I was sick and tired of fog﻿—the real kind, the kind they grow on Venus﻿—and I was sick of the thought of blood. I’d seen too much of it, soaking into the hot mud, and some of it spilled by my guns. I wanted to forget the night, and fog that gave cover to every kind of dirty deal a man could imagine. I wanted to pull the corners of my world together until all that was left was the drink, the bar stool, and me. But it wasn’t going to work out that way, because I was in the New Shanghai on business.
@@ -46,6 +45,7 @@ Sending regular law enforcement officers or Marines after each one of these boys
 It was a lot more economical to fight one big decisive battle than to endure a series of inconclusive skirmishes. There were a lot of us boys out in space, most of us just drifting from one port to the next, picking up a living by our wits, and by our skill with a gun, some of us. Earth government had quietly picked out the ones they considered trustworthy, sworn us in, and turned us loose with a few standing orders and a lot of dependence on our discretion.
 
 ===Chinese===
+
 「也许吧，阿什，也许吧。」他笑着说。他摇匀酒，倒进我的杯子。「金星那趟活儿怎么样？」
 
 「办完了。」我说。
@@ -57,8 +57,6 @@ It was a lot more economical to fight one big decisive battle than to endure a s
 要对这些家伙一个个派出正规执法官员或海军陆战队，在物理上根本行不通。地球政府想出了一个更妙的主意。
 
 打一场决定性的大仗，比没完没了地忍受一连串不分胜负的小冲突合算得多。太空里有的是我们这种男人，大多数只是从一个港口漂到下一个港口，靠脑子混口饭吃，我们中间有些人，还靠一手好枪法。地球政府悄悄挑出他们认为信得过的人，让我们宣了誓，发几条行动守则就把我们放出去，其余全凭我们自行裁量。
-
----
 
 ===Original===
 Whenever something brewed between two of these minor warlords, we’d come flocking in and hire ourselves out to whichever side we felt had slightly more justice. Sometimes we wound up shooting at each other, but you couldn’t even be sure of that, since most of us didn’t know, beyond a guess or two, who the other D.O.’s were. Usually, though, we had enough brains to pick the right side, and we’d make sure that was the one that came out on top.
@@ -138,13 +136,12 @@ The voice was low, but crisp. It had whispers and murmurs in it, too, and I knew
 I turned my head and looked at her. Her dress, tight as paint from hem to bodice, was mysteriously loose in the sleeves. Ruffles at each shoulder hid bulges that Mother Nature never put there. They looked more like twin shoulder holsters. They were.
 
 ===Chinese===
+
 嗓音低沉，却干脆利落。里面还带着些耳语般的轻柔和呢喃，我知道这声音从前听过。
 
 「我是帕特·麦凯（Pat McKay）。」
 
 我转过头看她。她那条裙子从裙摆到胸衣紧得像刷上去的漆，两只袖子却蹊跷地宽松。两肩的褶边下鼓起一团团东西，那可不是老天爷赐给女人的。看着倒更像一对肩挂枪套。事实上正是。
-
----
 
 ===Original===
 And the last time I’d seen her, she was seventeen﻿—eighteen, maybe﻿—in a ball gown, her hair long then, curling around her shoulders.
@@ -234,6 +231,7 @@ But if it was too late, why did I remember it all now, with Thorsten up in the A
 Why was Pat here? What had she done through the years, while I fought my way from one end of the System to the other, and Harry took the easy way out during the war?
 
 ===Chinese===
+
 「现在来你真正盼着的那一段。」我说。我蹲下身，把她按翻在膝盖上，手掌落了下去。狠狠地。总共三下，每一下都用足了力气。
 
 「好了，」我松手让她起来，「也许你该放过那些家伙了——他们奋斗了一辈子，才挣到这个位置，能出去干他们唯一想干的事业，出一份力——T.S.N.。你掂量掂量，跟这唯一要紧的事业比，你真有半点分量吗？」
@@ -245,8 +243,6 @@ Why was Pat here? What had she done through the years, while I fought my way fro
 可既然都太迟了，为什么我现在偏偏全都想了起来——索斯滕在小行星带（the Asteroids）上，自立门户当了小国王；我坐在「新上海」里，头发间横着一道白色射线灼痕；学院在我们两人身后都已黯淡——还有帕特——
 
 帕特为什么会在这里？这些年，我从太阳系这头一路厮杀到那头，哈里在战争里挑了条省力的路——帕特又做了些什么？
-
----
 
 ===Original===
 “Hello, Pat,” I said. “I haven’t seen you in a long time.” Well, what else was I going to say?
@@ -412,6 +408,7 @@ I swore. I didn’t go for three men gunning one girl. I looked over the top of 
 “Maybe we’d better get out of here,” I said.
 
 ===Chinese===
+
 我左绕右晃地疾冲过街，翻滚着躲到台阶后面。
 
 「怎么回事？」我问。
@@ -421,8 +418,6 @@ I swore. I didn’t go for three men gunning one girl. I looked over the top of 
 我骂了一句。三个人拿枪围攻一个姑娘，这种事我看不惯。我从栏杆顶上望出去。已有一两个人开始从门洞里探头。
 
 「我们最好离开这儿。」我说。
-
----
 
 ===Original===
 We ran up the street to another alley. She re-holstered her guns on the way, revealing a lot of what the dress advertised.
@@ -501,7 +496,7 @@ And all the time, I was wondering about Pat, the job that Transolar was going to
 我小心地跟着她，从一个垃圾桶后面滑到下一个，不时放一枪压住警察。我总算出了巷子上了街，随即闪进一个门洞，一脚踹开门锁，两级一跨奔上屋顶，越过屋脊脱了身。
 
 而这一路，我心里一直在嘀咕帕特，嘀咕特兰索拉就要给我的那份活儿，还有——她怎么会知道它的。
-### II
+### II / 二
 
 ===Original===
 Mort Weidmann was the same Captain Weidmann who’d left an arm in the cockpit of a K class scoutbomber that he’d flown through a formation of Marties while he almost bled to death. He looked very military in his blue and silver uniform. It wasn’t a T.S.N. uniform, of course, but even a Transolar Express rig makes an old soldier feel better.
@@ -583,11 +578,10 @@ Weidmann didn’t show any expression to indicate disappointment or satisfaction
 “No﻿—there isn’t time, and it would be a dead giveaway.” For the first time, I saw something like satisfaction on Weidmann’s face. “And if she explodes﻿ ﻿… well, frankly, Holcomb, that’s your problem.”
 
 ===Chinese===
+
 「那要是她炸了呢？我不能先试飞一下？」
 
 「不能——没时间了，而且一试飞就全露馅了。」我头一回在魏德曼脸上看到近似满意的表情。「至于她要是炸了……嗯，坦率讲，霍尔科姆，那是你的问题。」
-
----
 
 ===Original===
 I spent the afternoon being briefed. One thing was off my mind﻿—if I had official orders to take this job, then the S.B.I. would be keeping a tab on me. It made a difference, knowing that no matter what kind of a mess I got into, somebody would at least know what had happened to me, and, most important, why.
@@ -627,6 +621,7 @@ That was how it began. There were endless minutes of silence, and then someone w
 A dot of light flickered from behind a high gutter, and rock chipped off a wall near my head. I ducked, kissed the sidewalk with my belly, slithered down a flight of steps to a basement alcove, rolled over, and slid behind the stone. On the way down, I fired back, and I heard a rasp of metal on stone. Not the momentary rake of a belt buckle or button, but a gun, dragging its muzzle against curbing while the man who’d fired it kicked his life away in the gutter. I heard it drop the last inch to the street.
 
 ===Chinese===
+
 身后街上，我来时的方向，靴底在混凝土上窸窣作响。我回身望去，那里漆黑一片。
 
 什么也看不见。我转回头继续走，听见枪套扣被解开的声音。我停下细听，只有寂静。我一迈步，就有人拨开了保险。
@@ -636,8 +631,6 @@ A dot of light flickered from behind a high gutter, and rock chipped off a wall 
 事情就是这样开的头。是无边无际的死寂，偶尔有人拖一下脚跟，或踢一下台阶。我的枪一次次磕在掌心上，而有一次，他们那头的人数从五个变成了四个。
 
 一点光从高处排水槽后面闪了一下，我脑袋旁的墙上崩掉一块石屑。我伏低，肚皮贴着人行道，顺一段台阶溜到地下室的壁龛前，一个翻滚，滑进石壁后面。下滑途中我回了一枪，听见金属刮擦石头的声音。不是皮带扣或纽扣擦过的一瞬间，而是一支枪，枪口蹭着路缘石拖行——开枪那人正在排水沟里蹬掉他最后一点命。我听见那支枪落下最后一寸，磕在街面上。
-
----
 
 ===Original===
 I knew they’d be flanking me pretty soon. I heard cloth whisper as two of them slipped off to each side. The fellow they’d left behind began firing from all angles, weaving back and forth to cover them. He put too much pattern in his weave, though, and that was his mistake. The pattern broke, and became random as the guns spun out of his hands before he could even realize there was a shot coming.
@@ -671,7 +664,7 @@ A gun bounced off my head, and I went under﻿—But not before I looked up and 
 
 一支枪磕在我头上，我便沉了下去——但在沉下去之前，我抬头看见了：那是帕特本人。
 
-### III
+### III / 三
 
 ===Original===
 I remember lying on my back for quite awhile before I wanted to open my eyes. I knew I wasn’t on the street. The air was warm, and heated, and I was on a bed, or something like it. My leg was giving me hell where it had been burned, but I could feel the pressure of a bandage. I couldn’t tell about my hand and face﻿—they felt as if something had been done about them, too, but I couldn’t find out for sure without looking or touching them, and I didn’t want to do that yet.
@@ -745,6 +738,7 @@ The gun was centered on me again in an instant, but the fire was gone out of her
 “Hold it, Ash!” she said. “You sound too mad to be lying, but you haven’t convinced me yet. Just stay put a minute. You want to know what’s going on? You should have a pretty fair idea by now,” she went on, still keeping the gun on me. “I’m after that power pile you’re supposed to fly out to Titan. Harry needs it.”
 
 ===Chinese===
+
 说话间我一直朝她逼近，火气越蹿越高，也越来越接近扑上去夺枪的临界点。
 
 她的决心开始瓦解。枪口渐渐垂了下去。我伸出手。
@@ -752,8 +746,6 @@ The gun was centered on me again in an instant, but the fire was gone out of her
 枪口转瞬间又对准我，但她眼里的火已经熄了。
 
 「别动，阿什！」她说。「你火气这么大，听起来不像撒谎，但你还没说服我。先在原地待一会儿。你想知道出了什么事？到现在你该有个八九不离十的判断了。」她继续说，枪仍对着我。「我盯的就是你那趟要送去泰坦的动力堆燃料。哈里需要它。」
-
----
 
 ===Original===
 I should have known, I suppose. Well, maybe she was still space-struck. Thorsten played rough, and he had some strange friends, but so far he hadn’t earned a full-scale visit from the T.S.N. It didn’t mean as much in this case, though. He would have been a tough nut to crack, sitting out there in the Asteroids with a good-sized fleet behind him. Still﻿—
@@ -900,7 +892,7 @@ My own eyes closed.
 我感觉到她的手贴上我的脸，把它扳过来。然后她吻住了我，双唇柔软而清新，泪湿的脸在我目光下，长长的睫毛垂覆在闭着的眼睛上。她的手臂在我背上移动，她的身子在我怀里轻得像一个梦。
 
 我闭上了自己的眼睛。
-### IV
+### IV / 四
 
 ===Original===
 Flight coveralls are designed to be airtight when fully zipped. Hoods with transparent faceplates and oxygen leads can be hermetically sealed to the collars, and every ship has emergency plug-ins for the oxygen tubes. In combat, all spacemen keep their hoods thrown back, like mackinaw hoods, so that if a hole is blown in the hull, they can slip the hoods on and plug into the emergency oxygen supply. Struggling into a full-dress spacesuit is too complicated a job to entrust to the few frantic minutes that spell the difference between life and death, and meanwhile, the coveralls are far more comfortable in flight.
@@ -936,11 +928,10 @@ It was a great little plan, all right. It would give S.B.I. the location of Thor
 “Sounds like it’ll work, all right,” she said. “I wish I was surer the S.B.I. didn’t have anything big on me. It’ll be a bad enough stink as it is.” She grinned. “But we’ll make out.”
 
 ===Chinese===
+
 这小计划确实妙。它能把索斯滕基地的位置交给 S.B.I.，堆芯燃料的交付也至多耽搁一个打捞回收的工夫。与此同时，太空里就此少了个哈里。
 
 「听着是行得通。」她说，「只是我希望更有把握 S.B.I. 手里没捏着我的大案底。照现在这样，已经够臭一壶的了。」她咧嘴一笑。「但我们应付得过去。」
-
----
 
 ===Original===
 Weidmann was out at the field, fuming over the fact that I was an hour and a half late.
@@ -1062,6 +1053,7 @@ Sure﻿—what else could it be? Earth was thick with two-bit sneaks and spies w
 Thorsten knew, that was a cinch. He knew so well, that he hadn’t even wanted to chance a fight out in space, where the drive might get shot up. He’d sent Pat out to decoy me into him.
 
 ===Chinese===
+
 他们还给了我一个漂亮的托词。「堆芯燃料！」这批货大到足以说明动用我和一艘专用船的理由，又没有大到让我应付不了小行星带各帮派的阻截——他们当然会为它而战，可比起知道真相后的拼死相搏，他们会卖力得少得多，也会泄气得快得多。
 
 唯一的问题是：他们知道。
@@ -1069,8 +1061,6 @@ Thorsten knew, that was a cinch. He knew so well, that he hadn’t even wanted t
 是啊——不然还能是什么？地球上到处都是不入流的告密者和间谍，谁出价就卖给谁。连地球政府都如此看重他们，炮制出这么大一场戏。其中必有一个，挖得比所有人以为的都深。
 
 索斯滕知道，这是板上钉钉的。他清楚得很，甚至不愿冒险在太空里打一仗——驱动装置可能被击伤。他派帕特出来，把我诱进他的手心。
-
----
 
 ===Original===
 I stood there, cursing, my big fists closed into sledges. Pat﻿—Pat, that beautiful, wonderful actress. Pat, who was death with a gun and arson for me with her lips.
@@ -1144,7 +1134,7 @@ And that one stopped me cold.
 
 *她到底是不是？*
 
-### V
+### V / 五
 
 ===Original===
 What was Pat doing, tied up with Thorsten? She was a high grade operator now, as far from the immature tease I’d known at the Academy as I could imagine. Where had she learned to handle a gun like that? Where had she gotten the experience that let her handle a job this size by herself?
@@ -1176,13 +1166,12 @@ I tried to think of a clever comeback, but I couldn’t. I just said, “Yes.”
 I did like it. And I hated it, at the same time.
 
 ===Chinese===
+
 她低头朝我咧嘴一笑。「喜欢吗？」她轻笑着问。绿眼睛里噼啪闪着光，笑声里藏着小恶魔。
 
 我想找句俏皮话回敬，没找出来。我只说：「喜欢。」
 
 我确实喜欢。同时我也恨。
-
----
 
 ===Original===
 The ship was fast, but space is big. I had a week to plan my next moves while we worked our way through the area between Earth and Mars’ orbit where the T.S.N. kept the raiders down.
@@ -1322,11 +1311,10 @@ She looked up at me. “Harry says there’s another planet out in hyperspace, s
 “He’s my husband.” She didn’t even hesitate.
 
 ===Chinese===
+
 「好，既然你把他看得这么金贵，那不妨告诉我，他现在是你什么人？」我问。
 
 「他是我丈夫。」她连迟疑都没有。
-
----
 
 ===Original===
 I started for her, before I could think of words for the doublecrossing.﻿ ﻿…
@@ -1400,11 +1388,10 @@ She kicked up her knee, and fire exploded in my groin. I fell forward, slamming 
 I didn’t have to. Her head had hit the deck, and she lay unconscious, blood seeping out through her hair.
 
 ===Chinese===
+
 她膝盖猛顶上来，一团火在我裆间炸开。我向前扑倒，把她砸在甲板上，把全部死沉的体重压上她的双肩。
 
 其实我用不着那样。她的头磕在甲板上，人事不省地躺着，血从发间渗出来。
-
----
 
 ===Original===
 She wouldn’t talk to me. She lay on her bunk, her chest rising and falling under the straps I’d buckled around her.
@@ -1437,7 +1424,7 @@ It was a lousy hope. I didn’t even understand her﻿—she was like something 
 我上到控制室，设定了去泰坦的航线。也许到了那边，我就能说服她。
 
 这是个渺茫得可怜的希望。我甚至不理解她——她像我从未见过的什么东西。她怎么会是现在这样？怎么，他妈的，*怎么会*？
-### VI
+### VI / 六
 
 ===Original===
 Titan lay ahead of me, pursuing its track around Saturn.
@@ -1451,6 +1438,7 @@ Part of me sat in the control room, plotting curves, charting fuel consumption f
 And part of me was down in the cabin with Pat, but if I’d let the two parts mix.﻿ ﻿…
 
 ===Chinese===
+
 泰坦在我前方，沿着它绕土星的轨道一路追赶。
 
 我的船朝它猛扑过去，燃料狂烧，我把加速度一路往上灌。我必须尽快赶到。我们与索斯滕的接头时间已经误了两天。他会想明白出了什么事——多半早就想明白了——而且会紧咬在我们后面。我必须赶在他打到之前着陆、装好引擎、载满补给，然后起飞钻进超空间。
@@ -1460,8 +1448,6 @@ And part of me was down in the cabin with Pat, but if I’d let the two parts mi
 我的一部分坐在控制室里画曲线，把燃料消耗数字标上图表，看着黑线一小时一小时地爬向那道红蜡笔画的斜线——到了那儿，就意味着我已竭尽所能。
 
 而我的另一部分在下面舱室里，陪着帕特。可这两部分要是混到一起，那……
-
----
 
 ===Original===
 No ship in the System had ever hit the speed I begged out of my ship’s heaving engines. No human being had ever traveled as fast before, tracing his track across the white stars in the blue fire of his jets.
@@ -1609,6 +1595,7 @@ I was straining to hear the words now, even with his set right next to mine, I k
 But he didn’t strangle. He didn’t choke in his helmet; there was still air in his tanks when he died.
 
 ===Chinese===
+
 「对不住，卢！」
 
 「没事。」他咕噜着气泡笑了一声。「我这台从不失误的 T.S.N. 小仪器告诉我，再过两分钟，我的呼吸原料就要用光了。我无所谓。祝你好运，阿什。」
@@ -1616,8 +1603,6 @@ But he didn’t strangle. He didn’t choke in his helmet; there was still air i
 「嗯。」
 
 可他没有窒息。他没有在头盔里憋死；他死的时候，罐里还剩着空气。
-
----
 
 ===Original===
 I went back to my ship and sat behind the control board, smoking a cigarette. I rubbed a hand across my tired eyes, and wondered what I was going to do next.
@@ -1701,6 +1686,7 @@ What I was saying didn’t match my voice. I was tired, and mad, and I couldn’
 “No﻿—I know you too well, Ash,” she said. “Not the way you’d give it to him.” She pushed herself up and stood in front of me. Her eyes kept getting wider and wider. “Ash! You’re crazy. If you think you can fight your way out of this﻿—” her voice broke. “You know you don’t have a chance. I’ve seen Harry’s fleet in action. This is one ship, Ash﻿—*one ship!*”
 
 ===Chinese===
+
 他们保持着距离。所有船的发射器都对准我，有几艘老式 T Class 舰架式发射架上，我看得见制导鱼雷正伏在扁平的上层甲板上待命。
 
 我回到帕特的舱室。她在铺位上坐直了，盯着我。火埋在她眼睛深处，脸却维持着平静。
@@ -1710,8 +1696,6 @@ What I was saying didn’t match my voice. I was tired, and mad, and I couldn’
 我说的话和我的声音对不上号。我又累又气，不敢看她。我能感觉到自己的下牙在上牙之间来回磨蹭。
 
 「不——我太了解你了，阿什。」她说，「你不会按他想要的方式给他。」她撑起身，站到我面前。她的眼睛越睁越大。「阿什！你疯了。你要是觉得你能杀出去——」她的声音裂了。「你知道你毫无机会。我见过哈里的舰队打起来是什么样。这是一艘船，阿什——*一艘船啊！*」
-
----
 
 ===Original===
 Her entire body was radiating urgency. She was standing stiff-legged, every muscle quivering, trying to get her words through the desperate red haze that was building up in front of my eyes. I couldn’t see her very clearly.
@@ -1833,6 +1817,7 @@ I fed flame into my portside jets, throwing the mike away from me as I grabbed t
 But I was pure metal-jacketed, fireborne death, howling silently toward the sleek cruiser that was Thorsten’s flagship, the best known and most feared silhouette in space.
 
 ===Chinese===
+
 我给左舷喷流喂进火焰，一把撇掉话筒，攥住操纵器。船身拱起一道弧线，唱起她的死亡之歌——支柱崩断，船板呻吟，变流机怒嚎，喷流引擎在灌进来的燃料里咳嗽、呛噎，却依然敞开喉咙，轰鸣如雷。
 
 「阿什！」那是帕特。
@@ -1840,8 +1825,6 @@ But I was pure metal-jacketed, fireborne death, howling silently toward the slee
 「霍尔科姆！」那是索斯滕。
 
 而我已是纯粹的金属披甲、烈火驮载的死亡，无声咆哮着，直扑索斯滕旗舰那艘线条流畅的巡洋舰——太空里最广为人知、最令人胆寒的一道侧影。
-
----
 
 ===Original===
 The gates of Hell opened in space. Every ship in the hemisphere ahead of me vomitted fire as the ones behind me and beside me lanced out of the way of the arrowing missiles.
@@ -1900,7 +1883,7 @@ I never knew what she hit me with, but the back of my skull seemed to explode in
 帕特说：「阿什——对不起。」她声音里带着哭腔。「可你不肯罢手，」她断断续续地说下去，「你永远不肯罢手，除非你和哈里都死了。而你们两个，我一个也承受不起失去。」
 
 我始终不知道她用的是什么砸的我，只觉得后脑壳像向里炸开，我从座椅滑落到甲板上。我开始朝她爬。她抽泣着，又砸了我一下。
-### VII
+### VII / 七
 
 ===Original===
 The fleet had scattered back to the hundreds of hidden berths among the farflung Asteroids. I came awake in a pressurized burrow dug out in the particular rock Thorsten had chosen for himself and his crew. I’d been dropped in a corner and searched down to my shorts. There wasn’t anything on me that I could use for a weapon.
@@ -1960,6 +1943,7 @@ Thorsten’s mess hall was another pocket in the Asteroid. It was connected to t
 As long as I had a functioning mind, I was going to use it. Automatically, a map of as much of the layout as I’d seen was filed away in my brain.
 
 ===Chinese===
+
 他笑了。「老同学的情分啊。」他说。嗓音降了八度。「放松点，霍尔科姆。你暂时还活着。来，弄点吃的。」
 
 他伸手拍了拍我的背。
@@ -1967,8 +1951,6 @@ As long as I had a functioning mind, I was going to use it. Automatically, a map
 索斯滕的食堂是这颗小行星里的又一个洞腔。它与我方才待的地洞之间由一条岩中隧道相连，走过去的路上，我得以飞快瞥见几条岔廊和别的洞腔——机修车间、军械库、给养囤积处和住舱。快拐进食堂时，我瞥见隧道尽头有一道气闸舱门。索斯滕的船必停在那里——要是我没猜错，我那艘也在。
 
 只要脑子还能转，我就得用它。我所看到的这部分布局，不知不觉已画成一张图，归档进了我的脑袋。
-
----
 
 ===Original===
 The mess hall must have been the largest single unit in the entire chain of burrows that honeycombed the Asteroid. It was lit by clamp-on units, like the rest of the place, but the lamps were spread a little farther apart, so it was darker. Even so, I could see that most of the space was filled with men sitting at the long mess tables.
@@ -2026,13 +2008,12 @@ Thorsten stopped next to the chair and laid his hand on its back. It was a signa
 A paradeground voice near the door wiped out every other sound in the hall.
 
 ===Chinese===
+
 索斯滕在椅子边停住，把手搭上椅背。那是个信号。
 
 「*立正！*」
 
 门边一个阅兵场般的嗓音，抹去了大厅里其余的一切声响。
-
----
 
 ===Original===
 There were close to six hundred men in the mess hall. All of them were suddenly on their feet, snapping to, the sound of boots on rock thundering through the burrow. The men faced each other across the long tables, staring straight ahead.
@@ -2088,6 +2069,7 @@ But he was laughing, the sound echoing through the burrow, none of the men payin
 “To Ash Holcomb﻿—hired gun and angel of death!” He was laughing at me, and at Pat. He knew, or guessed, and death was lightly hidden by his laughter.
 
 ===Chinese===
+
 我也喝了。是上好的勃艮第——入口冰凉干冽，咽下去一路暖到胃里。我轻轻放下杯子。索斯滕若指望我有所反应，那他失望了。
 
 可他笑了起来，笑声在洞腔里回荡，没有一个部下对此多看一眼。我望着帕特。
@@ -2095,8 +2077,6 @@ But he was laughing, the sound echoing through the burrow, none of the men payin
 「再干一杯！」索斯滕的杯子已重新斟满。
 
 「敬阿什·霍尔科姆——雇佣枪手，死亡天使！」他在嘲笑我，也在嘲笑帕特。他知道，或者猜到了；杀机薄薄地藏在他的笑声底下。
-
----
 
 ===Original===
 “*Don’t do it, Holcomb!*”
@@ -2184,6 +2164,7 @@ He grinned, “Only they made two mistakes. The first one was in thinking I stil
 He grinned. “Pat was in a Wasp unit attached to the base. I took her along.”
 
 ===Chinese===
+
 那我记得。他们夺得了一处立足点，建起前进基地，地球开始挨原子导弹的轰击。
 
 「一夜之间，凡是能自己走上船、或者能被人抬上船的，全被塞进 T.S.N. 东拼西凑出来的一支杂牌舰队。包括我。」
@@ -2191,8 +2172,6 @@ He grinned. “Pat was in a Wasp unit attached to the base. I took her along.”
 他咧嘴一笑。「只是他们犯了两个错。第一个，是以为我还欠地球什么债。第二个错得更大——他们拨给我的舰员，是从舰队每一间禁闭室和拘押营里耙出来的。我猜，他们认为我已经不配指挥别的什么了。」
 
 他又咧嘴一笑。「帕特在隶属那个基地的一支黄蜂队里。我把她也带上了。」
-
----
 
 ===Original===
 He waved his hand at the men in the mess hall. “Some of my original crew are still with me. I simply headed for the Belt, and sat out the war. The boys didn’t mind one bit. We had plenty of stores, and they knew nobody would bother us while there were more important things going on. Afterwards﻿—well, we’ve done all right.”
@@ -2254,11 +2233,10 @@ The dream was like a banner in his eyes.
 “Right!” the palm went down on the table again. The wine was beginning to loosen him up. His voice was losing the first fine edge of control.
 
 ===Chinese===
+
 「除了你没别人，对吧？」我说。
 
 「对！」手掌又拍上桌面。酒开始让他松开了。他的嗓音正失去起初那层精妙的克制。
-
----
 
 ===Original===
 And I finally understood about Pat. She was looking at Thorsten, and the same dream was plain on her face. That was all she saw﻿—that, and the man. She couldn’t see the gray rockets bellowing above the burning cities.
@@ -2345,7 +2323,7 @@ One slug caught my shoulder. The other plowed through the muscles of my back. I 
 我朝他扑了过去。
 
 一发子弹打中我的肩膀。另一发犁开我背上的肌肉。我躺在桌上，血淌在碎玻璃和碎盘之间。索斯滕朝我头侧短促一拳，笑了。
-### VIII
+### VIII / 八
 
 ===Original===
 The cell was small, dark, and damp. There were stitches across my back, under tape, and a traction splint and bandages on my shoulder. Let’s forget pain. Pain.﻿ ﻿… *Let’s forget it! Forget it!*
@@ -2399,13 +2377,12 @@ I kicked it shut and sprang, wrapping my hands around a dimly seen throat, a thi
 “Pat!” I opened my hands, and she stumbled free. But not for long, because an instant later she was pressed against me again, her mouth over mine.
 
 ===Chinese===
+
 我一脚把门踹上，人随之扑出，双手扼住一条昏暗中依稀可见的喉咙——细而柔软的脖颈。
 
 「阿什！」帕特的声音在我掌下被扼得变了调。
 
 「帕特！」我松开手，她跌开去。但没有多久，转瞬她又贴上我，唇压上了我的唇。
-
----
 
 ===Original===
 We stood together in the darkness and in hunger. Finally, she moved her lips away.
@@ -2614,7 +2591,7 @@ I clamped on my suit helmet and spun the airlock controls. I snapped one quick l
 她看上去美极了。摊坐在隧道地面上，眼里再无他物，只有照门缺口上方的目标，冷静而娴熟地掩护我撤退，任她的心跳一声声慢下去。她用火力灼遍整条隧道，织出一柄死亡的扇面，沿走廊一路推进，罩住那些蜷缩的、被打碎的人，又越过他们，推向更远处。
 
 我扣上宇航服头盔，旋开气闸操纵阀。我飞快地回头看了她一眼。然后气闸舱门在我身后哐当闭锁。片刻之后，我已踏上小行星的表面，朝飞船奔去。
-### IX
+### IX / 九
 
 ===Original===
 Earth lies ahead of me, green and safe. The muted atomics behind me have brought me back from beyond Venus, where the split-second jump into hyperspace threw me.
@@ -2622,11 +2599,10 @@ Earth lies ahead of me, green and safe. The muted atomics behind me have brought
 Let Mort Weidmann have his farther stars﻿—or anyone else who cares to try. I’ve had all I want from the new drive.
 
 ===Chinese===
+
 地球在我前方，青绿而安稳。身后原子引擎低沉的轰鸣，载着我从金星之外归来——那一瞬折入超空间的跳跃，把我甩在了那里。
 
 让莫特·魏德曼去要他更远的星吧——或者让任何愿意一试的人去试。这台新驱动能给我的，我已经要全了。
-
----
 
 ===Original===
 I gave Pat a funeral pyre. And now the lonely Asteroids have a star of their own.

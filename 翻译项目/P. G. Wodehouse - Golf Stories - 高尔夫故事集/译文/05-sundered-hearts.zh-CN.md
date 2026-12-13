@@ -65,9 +65,6 @@ He rang for a waiter and ordered a hot drink. The Oldest Member gave a gracious 
 
 ===Chinese===
 “您有先开球权，”青年说。“请开讲吧！”
-
----
-
 ===Original===
 Some people (began the Oldest Member) considered that Mortimer Sturgis was too wrapped up in golf, and blamed him for it. I could never see eye to eye with them. In the days of King Arthur nobody thought the worse of a young knight if he suspended all his social and business engagements in favour of a search for the Holy Grail. In the Middle Ages a man could devote his whole life to the Crusades, and the public fawned upon him. Why, then, blame the man of today for a zealous attention to the modern equivalent, the Quest of Scratch! Mortimer Sturgis never became a scratch player, but he did eventually get his handicap down to nine, and I honour him for it.
 
@@ -91,9 +88,6 @@ Mortimer Sturgis, as you know, had been engaged before, but Betty Weston had nev
 
 ===Chinese===
 如你所知，莫蒂默·斯特吉斯从前订过婚，可单是望见这位姑娘一眼便在他胸中掀起的万丈情潮，却是当年的贝蒂·韦斯顿（Betty Weston）从未激发过的。他后来告诉我，光是看她把汤匙一勺勺“推进洞”去，他心里便涌起一种感受——就像你的开球撞上乱草丛深处的一块岩石，又弹回球道正中时你体会到的那种。倘若说高尔夫来到莫蒂默·斯特吉斯的生命中已经够迟，爱情来得还要更迟；而正像中年袭击他的高尔夫算是相当可观的高尔夫，这份爱情也可谓分量十足的爱情。莫蒂默神思恍惚地吃完了晚餐——在某些酒店，这是用晚餐的上上之法——随后便满店搜寻肯替他引见的人。他终究找到了一位，于是会面便达成了。
-
----
-
 ===Original===
 She was a small and rather fragile-looking girl, with big blue eyes and a cloud of golden hair. She had a sweet expression, and her left wrist was in a sling. She looked up at Mortimer as if she had at last found something that amounted to something. I am inclined to think it was a case of love at first sight on both sides.
 
@@ -207,9 +201,6 @@ The name will, of course, be familiar to you. In the early rounds of the Ladies�
 
 ===Chinese===
 “乖乖！”莫蒂默叹服道。
-
----
-
 ===Original===
 Their friendship ripened rapidly, as friendships do in the South of France. In that favoured clime, you find the girl and Nature does the rest. On the second morning of their acquaintance Mortimer invited her to walk round the links with him and watch him play. He did it a little diffidently, for his golf was not of the calibre that would be likely to extort admiration from a champion. On the other hand, one should never let slip the opportunity of acquiring wrinkles on the game, and he thought that Miss Somerset, if she watched one or two of his shots, might tell him just what he ought to do. And sure enough, the opening arrived on the fourth hole, where Mortimer, after a drive which surprised even himself, found his ball in a nasty cuppy lie.
 
@@ -383,9 +374,6 @@ She fell into his arms.
 
 ===Chinese===
 “让我扶你进去，亲爱的，”莫蒂默说，“我先把你安置在舒服的椅子里，端上一杯好咖啡，然后我想我真得再出来走走，好好想想这一切是多么完美。”
-
----
-
 ===Original===
 They were married a few weeks later, very quietly, in the little village church of Saint Brule. The secretary of the local golf club acted as best man for Mortimer, and a girl from the hotel was the only bridesmaid. The whole business was rather a disappointment to Mortimer, who had planned out a somewhat florid ceremony at St. George’s, Hanover Square, with the Vicar of Tooting (a scratch player excellent at short approach shots) officiating, and “The Voice That Breathed O’er St. Andrews” boomed from the organ. He had even had the idea of copying the military wedding and escorting his bride out of the church under an arch of crossed cleeks. But she would have none of this pomp. She insisted on a quiet wedding, and for the honeymoon trip preferred a tour through Italy. Mortimer, who had wanted to go to Scotland to visit the birthplace of James Braid, yielded amiably, for he loved her dearly. But he did not think much of Italy. In Rome, the great monuments of the past left him cold. Of the Temple of Vespasian, all he thought was that it would be a devil of a place to be bunkered behind. The Colosseum aroused a faint spark of interest in him, as he speculated whether Abe Mitchell would use a full brassey to carry it. In Florence, the view over the Tuscan Hills from the Torre Rosa, Fiesole, over which his bride waxed enthusiastic, seemed to him merely a nasty bit of rough which would take a deal of getting out of.
 
@@ -397,9 +385,6 @@ And so, in the fullness of time, they came home to Mortimer’s cosy little hous
 
 ===Chinese===
 就这样，时候一到，他们回到了莫蒂默那栋紧邻球场的舒适小宅。
-
----
-
 ===Original===
 Mortimer was so busy polishing his ninety-four clubs on the evening of their arrival that he failed to notice that his wife was preoccupied. A less busy man would have perceived at a glance that she was distinctly nervous. She started at sudden noises, and once, when he tried the newest of his mashie-niblicks and broke one of the drawing-room windows, she screamed sharply. In short her manner was strange, and, if Edgar Allen Poe had put her into “The Fall of the House of Usher,” she would have fitted it like the paper on the wall. She had the air of one waiting tensely for the approach of some imminent doom. Mortimer, humming gaily to himself as he sandpapered the blade of his twenty-second putter, observed none of this. He was thinking of the morrow’s play.
 
@@ -722,10 +707,7 @@ It was a pathetic, a tragic letter, the letter of a woman endeavouring to expres
 Mortimer sank into a chair, and stared blankly before him. She had scratched the match.
 
 ===Chinese===
-莫蒂默跌坐进椅子里，茫然瞪着前方。她把这局 match（比赛／婚事）取消了。
-
----
-
+莫蒂默跌坐进椅子里，茫然瞪着前方。她把这桩婚事／比赛（match）取消了。
 ===Original===
 I am not a married man myself, so have had no experience of how it feels to have one’s wife whizz off silently into the unknown; but I should imagine that it must be something like taking a full swing with a brassey and missing the ball. Something, I take it, of the same sense of mingled shock, chagrin, and the feeling that nobody loves one, which attacks a man in such circumstances, must come to the bereaved husband. And one can readily understand how terribly the incident must have shaken Mortimer Sturgis. I was away at the time, but I am told by those who saw him that his game went all to pieces.
 
@@ -755,9 +737,6 @@ It was Christmas Eve.
 
 ===Chinese===
 那是圣诞前夜。
-
----
-
 ===Original===
 The young man shifted uneasily on his seat. His face was long and sombre.
 
@@ -817,9 +796,6 @@ The Sage resumed.
 
 ===Chinese===
 智者接着讲。
-
----
-
 ===Original===
 It was Christmas Eve. All day the snow had been falling, and now it lay thick and deep over the countryside. Mortimer Sturgis, his frugal dinner concluded﻿—what with losing his wife and not being able to get any golf, he had little appetite these days﻿—was sitting in his drawing-room, moodily polishing the blade of his jigger. Soon wearying of this once congenial task, he laid down the club and went to the front door to see if there was any chance of a thaw. But no. It was freezing. The snow, as he tested it with his shoe, crackled crisply. The sky above was black and full of cold stars. It seemed to Mortimer that the sooner he packed up and went to the South of France, the better. He was just about to close the door, when suddenly he thought he heard his own name called.
 
@@ -855,9 +831,6 @@ The next moment he was racing down the snow-covered path. And then his heart sto
 
 ===Chinese===
 下一刻，他已沿着积雪的小径飞奔而下。随即他的心停跳了。大门里侧的地面上，那团黑乎乎的东西是什么？他朝它扑去。他用手在它上面摸索。是个人。他哆嗦着划了根火柴。灭了。又划一根。也灭了。第三根燃起了稳定的火苗；他俯身望去，躺在那里的，正是他的妻子，冰凉，僵直。她双眼闭着，脸上还留着他记忆犹新的那抹淡淡甜笑。
-
----
-
 ===Original===
 The young man rose with a set face. He reached for his golf bag.
 
@@ -899,9 +872,6 @@ The young man rose with a set face. He reached for his golf bag.
 
 ===Chinese===
 “斯特吉斯太太之所以僵直，是因为时值佳节，火车班次稀烂，她只好从枢纽站一路走回来，足足八英里。坐好，容我继续讲。”
-
----
-
 ===Original===
 Tenderly, reverently Mortimer Sturgis picked her up and began to bear her into the house. Halfway there, his foot slipped on a piece of ice and he fell heavily, barking his shin and shooting his lovely burden out on to the snow.
 
@@ -1056,7 +1026,7 @@ For a moment her face showed rapture that made it almost angelic. She uttered a 
 The jigger which he had been polishing lay on a chair close by. She took it up. From the bowl of golf balls on the mantelpiece she selected a brand new one. She placed it on the carpet. She addressed it. Then, with a merry cry of “Fore!” she drove it hard and straight through the glass of the china-cupboard.
 
 ===Chinese===
-他方才擦拭的那支吉格铁杆就搁在近旁的椅子上。她把它拿起来。她从壁炉台上那钵高尔夫球里挑出一颗崭新的。她把球放在地毯上。她俯身瞄球。随后，随着一声欢快的“Fore!（看球！）”，她一杆又猛又直，把球打穿了瓷器柜的玻璃。
+他方才擦拭的那支吉格铁杆就搁在近旁的椅子上。她把它拿起来。她从壁炉台上那钵高尔夫球里挑出一颗崭新的。她把球放在地毯上。她俯身瞄球。随后，随着一声欢快的“看球！（Fore!）”，她一杆又猛又直，把球打穿了瓷器柜的玻璃。
 
 ===Original===
 “Good God!” cried Mortimer, astounded. It had been a bird of a shot.
@@ -1150,28 +1120,13 @@ He recited the lines softly:
 
 ===Chinese===
 > 我的新娘，
- 
-
- 我的妻，我的生命。啊，我们将同走这林克斯，
- 
-
- 在一切高贵的修习中共轭偕行，
- 
-
- 就这样穿过球场之外那一个个幽暗的沙坑，
- 
-
- 那无人识得的地方。真的，我爱你：来吧，
- 
-
- 把你自己交付于我：我们的差点本为一体；
- 
-
- 成全我的丈夫气概，也成全你自己；
- 
-
- 把你甜美的手放进我手中，信赖我。
-
+> 我的妻，我的生命。啊，我们将同走这林克斯，
+> 在一切高贵的修习中共轭偕行，
+> 就这样穿过球场之外那一个个幽暗的沙坑，
+> 那无人识得的地方。真的，我爱你：来吧，
+> 把你自己交付于我：我们的差点本为一体；
+> 成全我的丈夫气概，也成全你自己；
+> 把你甜美的手放进我手中，信赖我。
 ===Original===
 She laid her hands in his.
 

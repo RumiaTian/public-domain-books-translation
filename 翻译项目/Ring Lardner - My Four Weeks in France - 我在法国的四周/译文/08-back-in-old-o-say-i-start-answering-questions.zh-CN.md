@@ -294,7 +294,7 @@ When we went back on deck, the world’s largest open-face clock was on our left
 At the end of this unequal conflict﻿—the Battle of the Baltic﻿—Rear-Admiral Lardner’s fleet was all shot to pieces, most of them the size of a dime, and when Mr. Brennan of Yonkers announced that his car would meet the ship and that he would gladly give me a ride to my hotel I could have kissed him on both cheeks. It took my customs inspector about a minute to decide that I was poor and honest. The baroness, though, when we left the dock, was engaged in argument with half a dozen officials, who must have been either heartless or blind.
 
 ===Chinese===
-在这场实力悬殊的较量——波罗的海之战——的末尾，拉尔德纳海军少将的舰队被打得粉碎，多数碎片只有一毛钱硬币那么大。这时，扬克斯的布伦南先生（Mr. Brennan of Yonkers）宣布他的汽车会来码头接船，并且乐意捎我去饭店，我恨不得在他两边腮帮子上各亲一口。我的海关关员只花了约莫一分钟，就断定我这个人又穷又老实。倒是我们那位男爵夫人，离码头时还正跟半打官员据理力争，那几位不是没心肝就是没长眼。
+在这场实力悬殊的较量——波罗的海之战——的末尾，拉德纳海军少将的舰队被打得粉碎，多数碎片只有一毛钱硬币那么大。这时，扬克斯的布伦南先生（Mr. Brennan of Yonkers）宣布他的汽车会来码头接船，并且乐意捎我去饭店，我恨不得在他两边腮帮子上各亲一口。我的海关关员只花了约莫一分钟，就断定我这个人又穷又老实。倒是我们那位男爵夫人，离码头时还正跟半打官员据理力争，那几位不是没心肝就是没长眼。
 
 ===Original===
 Mr. Brennan’s chauffeur drove queerly. He insisted on sticking to the right side of the street, and slowed up at busy intersections, and he even paid heed to the traffic signals. In Paris or London he’d have been as much at home as a Mexican at The Hague.
@@ -335,8 +335,6 @@ When he left home in the morning he was always supplied with fifty of these card
 5. 一点儿也不。
 
 他每天早上出门，身上总揣着五十张这种卡片，有时不到上床睡觉，就发了个精光。
-
----
 
 ===Original===
 I departed from New York Wednesday night. Our train picked up the New York Baseball Club at Philadelphia. I was acquainted with about fifteen of the twenty (odd) athletes. Every one of the fifteen, from Mr. Zimmerman down, shot the same queries at me. Every person I’ve encountered here at home too, and usually in the same order:

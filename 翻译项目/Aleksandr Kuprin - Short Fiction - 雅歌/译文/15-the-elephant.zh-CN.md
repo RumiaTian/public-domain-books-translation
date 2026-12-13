@@ -1,12 +1,4 @@
 ## The Elephant / 大象
-===Original===
-
-
-
-===Chinese===
-
-​
-
 ### I / 一
 ===Original===
 

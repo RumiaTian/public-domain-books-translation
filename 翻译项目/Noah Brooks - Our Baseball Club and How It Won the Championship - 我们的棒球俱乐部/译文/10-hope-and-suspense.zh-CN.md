@@ -1,4 +1,4 @@
-## IX Hope and Suspense / 九 希望与悬念
+## IX Hope and Suspense / 第九章 希望与悬念
 
 ===Original===
 It was the custom in Catalpa for the storekeepers to hang out at their doors a little blue flag when they wanted the services of an errand boy. Seeing this signal at the door of Jason Elderkin's dry-goods store, Rough and Ready, wearing in the heats of summer as in winter his coonskin cap, shambled in and asked what was wanted. Jason lifted his spectacles from his nose and said, jocularly: "Why, Rough and Ready, I thought you had gone up to Galena to see the match between the boys and the Galena Club."
@@ -10,7 +10,7 @@ It was the custom in Catalpa for the storekeepers to hang out at their doors a l
 "Seein' as how this bundle is going over to Boardman's, I'll jest drop in at the Jedge's house on my way back, and see if Miss Ally has got any news from the seat of war, as it were, and if she has, she'll be sure to tell me. Oh, she's clear grit, too, is that gal, and she knows that I set a heap by Larry. Larry! why, it was him what give my boy all the points he has got in the game, and you may lay your bottom dollar that that boy is goin' to be the all-firedest batter in the Stone River country; and you put that down to remember."
 
 ===Chinese===
-卡塔帕有个风俗：店家要雇跑腿的小伙计时，就在门口挂出一面小蓝旗。绰号「老硬汉」（Rough and Ready）的老汉看见贾森·埃尔德金（Jason Elderkin）绸布店门口挂出了这个信号，便拖着步子踱了进去，问有什么活计。杰森把眼镜从鼻梁上抬起，打趣道：「哟，老硬汉，我还当你上加利纳（Galena）看咱们小伙子跟加利纳俱乐部的比赛去了呢。」
+卡塔帕有个风俗：店家要雇跑腿的小伙计时，就在门口挂出一面小蓝旗。绰号「老硬汉」（Rough and Ready）的老汉看见贾森·埃尔德金（Jason Elderkin）绸布店门口挂出了这个信号，便拖着步子踱了进去，问有什么活计。贾森把眼镜从鼻梁上抬起，打趣道：「哟，老硬汉，我还当你上加利纳（Galena）看咱们小伙子跟加利纳俱乐部的比赛去了呢。」
 
 「才不呢，先生，」老头儿答道，「我留在家里给镇子维持治安。我跟豪厄尔法官，总得有人看住家里这帮小伙子，您知道的，不然咱们一走，贾斯·艾尔斯（Jase Ayres）那样欢蹦乱跳的小马驹准能把镇子闹个底朝天。」老头儿又嘿嘿一笑，接着说：「希顿上尉爷儿俩一道去了，都说希顿太太气得没法儿——棒球赛季一到，她就没法儿让老头子待在家里。嘿，这不是天下奇事么？阿尔呢，因为希顿太太嫌打球不够体面，被拦在九人队外头；这爷儿俩倒好，双双逛到加利纳看热闹去了。」
 
@@ -30,7 +30,7 @@ The old man paused, when halfway across the bridge, to lift his furry cap from h
 ===Chinese===
 这张嘴闲不住的老头儿一边说，一边把包袱扛上肩，蹭蹬着走过桥街，再穿过镇子到北边去。这天是加利纳冠军赛第一场比赛的日子。烈日火辣辣地倾泻在斯通河谷里，老木桥晒得发白的桥面蒸腾着一道道晃动的热浪，老硬汉吃力地走着路。水坝的轰鸣听上去反倒凉快，上游小洲上那丛三角叶杨和柳树绿得养眼。可是河面上没有一丝风，整个河北岸都泡在明晃晃的日头里，树影纹丝不动，黄土路在晃眼的强光里泛着白。收费亭的阴影里，看桥人的狗吐着舌头直喘，老硬汉打旁边走过，也没停下跟门洞里打盹的看桥人搭话。
 
-走到桥中央，老头儿停下来，把毛皮帽从头上摘下，抹了抹滚烫脑门上的汗珠。他把包袱搁在桥栏杆上歇肩的当口，法官的老姐姐安斯特蕾丝·豪厄尔小姐（Miss Anstress Howell）从北卡塔帕那头碎步走了过来，清清爽爽，干净得仿佛从没出过帽盒似的。
+走到桥中央，老头儿停下来，把毛皮帽从头上摘下，抹了抹滚烫脑门上的汗珠。他把包袱搁在桥栏杆上歇肩的当口，法官的老姐姐安斯特丽丝·豪厄尔小姐（Miss Anstress Howell）从北卡塔帕那头碎步走了过来，清清爽爽，干净得仿佛从没出过帽盒似的。
 
 「找她打听加利纳的消息，保险不保险呢？」老头儿暗自嘀咕。「跟她搭伙计可危险着呢。没准儿她会把我涮了，可我还是要试一试。」
 
@@ -115,7 +115,7 @@ But Lewis forgot his little disappointment when he eagerly scanned the bulletin 
 > *Errors*, **Galenas, 13; Catalpas, 1**.
 
 ===Chinese===
-> 咱们的九人队大获全胜！今日之战，卡塔帕队以 13 比 3 取胜。全场群情振奋，兴奋的民众此刻正在为远道而来的客队欢呼。这一结果令所有人惊讶，最惊讶的莫过于战败的九人队和他们的至交好友。本镇受人敬重的市民老阿尔伯特·希顿先生已将被单局比分拍电报告知《叶报》，如下：
+> 咱们的九人队大获全胜！今日之战，卡塔帕队以 13 比 3 取胜。全场群情振奋，兴奋的民众此刻正在为远道而来的客队欢呼。这一结果令所有人惊讶，最惊讶的莫过于战败的九人队和他们的至交好友。本镇受人敬重的市民老阿尔伯特·希顿先生已将逐局比分拍电报告知《叶报》，如下：
 > 5
 > 4
 > 1
@@ -146,7 +146,7 @@ The fact was that the community of Catalpa was unprepared for any such victory a
 The boys," in Galena, resting from their labors, and withdrawn from the admiring attention of the citizens of the town, lounged in a big bedroom in the Quapaw House, and told, over and over again, the stirring incidents of the day—incidents on which so much depended that they now became almost like ancient history in importance. They were not too tired to play another game right then, so exhilarated were they by their unwonted success. There was no murmuring, no jealousy, and no nagging in the party now. Every man was elated and flushed with a sense of his own value as a factor in the game that had been played, as well as in that which was to be played on the morrow.
 
 ===Chinese===
-「刘易斯·莫里斯来啦！」膀大腰圆的汉克·杰克逊喊道，「这一天的荣耀够受用的！ eh，刘易斯？据说加利纳人人惊掉了下巴，卡塔帕这边又何尝不是。咳，方才我正跟安迪·布鲁贝克在街上走，我们俩正念叨着，咱们九人队要是这回在加利纳被打得落花流水，本赛季会不会干脆撂挑子不打了，就听见唐尼先生跟塞尔比医生说，咱们主队头六局就压过了加利纳队。我就跟他说：『要真是这样，唐尼先生，您干嘛不把它贴上公告板？』可不是嘛，他一步跨五级台阶噔噔噔上了楼去办这事，脚跟还没站稳，就把脑袋探出窗户，扯着嗓子喊：『卡塔帕队十三比三赢了这场比赛！』乖乖！你真该听听小伙子们那一嗓子欢呼！喏，这不，板上写得明明白白、原原本本。」汉克满心喜爱地端详着那块公告板。
+「刘易斯·莫里斯来啦！」膀大腰圆的汉克·杰克逊喊道，「这一天的荣耀够受用的！嗯，刘易斯？据说加利纳人人惊掉了下巴，卡塔帕这边又何尝不是。咳，方才我正跟安迪·布鲁贝克在街上走，我们俩正念叨着，咱们九人队要是这回在加利纳被打得落花流水，本赛季会不会干脆撂挑子不打了，就听见唐尼先生跟塞尔比医生说，咱们主队头六局就压过了加利纳队。我就跟他说：『要真是这样，唐尼先生，您干嘛不把它贴上公告板？』可不是嘛，他一步跨五级台阶噔噔噔上了楼去办这事，脚跟还没站稳，就把脑袋探出窗户，扯着嗓子喊：『卡塔帕队十三比三赢了这场比赛！』乖乖！你真该听听小伙子们那一嗓子欢呼！喏，这不，板上写得明明白白、原原本本。」汉克满心喜爱地端详着那块公告板。
 
 实情是，这样一场胜利从天而降，好似晴空里掉下个炸雷，卡塔帕全镇上下全无防备。布卢福德那一败，早已把大伙儿的锐气泄了个干净，只剩下寥寥几个忠心不改、百折不回的硬骨头；镇上日子又照旧恢复了那种慢吞吞的死水微澜，直到北方传来的这份意外消息，才把镇民惊得重新来了精神。这可是了不起的大捷，因为加利纳队的球技在内场上素负盛名。论九人队中击球手的人数，他们被推为头一份。队里的德沃伊，在全州冠军击球手的榜单上名列前茅；另一位的沙尔克罗斯，总平均分也紧随其后，相去不远。然而卡塔帕队愣是「收拾」了这班名将。消息传遍全镇、飞上大草原，那速度真是神了；等到一轮又红又圆的月亮从卡塔帕上游断崖般的河岸上升起时，在数不清的木屋农舍里，在远处麦田边的农家，在多少顿晚饭桌上，人们正带着一股自豪，或是一股活泛的好奇，谈论着这场大捷的种种细节，掂量着它对「咱们九人队」前程的影响。
 

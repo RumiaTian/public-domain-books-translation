@@ -1,6 +1,6 @@
 ## Die, Shadow! / 死吧，影子！
 
-### I
+### I / 一
 
 ===Original===
 *I’ve come a long, long way to die alone*, David Greaves thought as *Defiance* tumbled through the misty shroud of Venus, hopelessly torn apart by the explosion in her engines. On the console in front of him, the altimeter was one of the last few meaningful instruments, and it told him there were only a few tortured miles remaining before the ship he had brought this far﻿—had spent his fortune in building when no government would yet consider risking a manned rocket on his flight﻿—would smash down to its doom on a planet no man had ever walked.
@@ -56,7 +56,7 @@ Of sleep so slow, so majestic, that only the eternally ageless body might testif
 
 那睡眠如此缓慢，如此庄严，唯有那永恒不老的躯体，还能为生命作证。那睡眠没有尽头，没有动弹，直到……
 
-### II
+### II / 二
 
 ===Original===
 The woman﻿—the sensuous ivory-skinned woman with eyes like dark jewels and hair like midnight framing her red-lipped face﻿—kissed him again and then drew back to touch his cheek.
@@ -217,7 +217,7 @@ Greaves frowned. “If you were a man, once, you might remember how that feels.�
 
 「哦，我记得，我记得。还有，明天我们就开战，凡人。」梅隆笑着弯下身，拾起他丢弃的那张皮。他攥住皮的腰身处一把团进拳里，朝崇拜者们漫不经心地挥了挥。他大步走向远墙时，他们惊恐地呜咽着缩了回去。到了墙边，他把那件白晃晃、翻飞着的东西往上一抛，自己化作一片云，穿石而过。也许在墙的另一面，他又套上了人形。格里夫斯说不准。太阳已经落了，只有远方地平线上还燃着一点余光。火把在怪兽庭院里摇曳将熄，崇拜者们匆匆拾级而上，出了神庙，四散而去。
 
-### III
+### III / 三
 
 ===Original===
 Greaves, Adelie and Vigil stood beside the beast-couch. “All right,” Greaves said. “Now there are things I want to know, and I want no quarrels, Vigil.”
@@ -438,7 +438,7 @@ And that from the old man was enough to bring back the first scarlet edge of the
 
 「闭上嘴！」格里夫斯喝令他。「明天我还得去跟梅隆交手，我不想再从你嘴里听到一个字。找点无用的事做去。阿黛莉，我要洗澡，要吃的喝的。马上！」
 
-### IV
+### IV / 四
 
 ===Original===
 During the night, he asked Adelie: “I’m supposed to fight him with my hands, is that it? Or with simple weapons of some kind? And this will prove to the worshippers all over the Universe or to the Shadows that either my or Mayron’s way of life is right?”

@@ -22,9 +22,10 @@ At the actual performance Lemoyne’s feet were noticed, certainly; though perha
 Just who are those who enjoy the epicene on the stage? Not many women, one prefers to think; and surely it arouses the impatience, if not worse, of many men. Most amateur drama is based, perhaps, on the attempted “escape”: one likes to bolt from his own day, his own usual costume, his own range of ideas, and even from his own sex. Endeavors toward this last are most enjoyable﻿—or least offensive﻿—when they show frank and patent inadequacy. It was Arthur Lemoyne’s fortune﻿—or misfortune﻿—to do his work all too well.
 
 ===Chinese===
+
 「这事非得办得妥帖不可，」勒莫因答道，「脚差不多是他们头一件注意的东西。」
 
-正式演出的时候，勒莫因的那双脚固然被人注意到了；不过惹眼的也许还不如说是他的脑袋。他的假发——头发乌黑的人通常如此——是一顶明媚的金黄色。那一鬈鬈假发，假得露骨，也蓬得可观，衬得他的眼睛比往日更显乌黑，也更显水汪汪的。这番对照够味极了，几乎算得上耸动视听。当然，他一时也牺牲了自己那一撇小胡子。勒莫因并不是《安娜贝拉》本人，不过是她的头号密友；然而短了一截的裙子、短了一截的袖子，加上一副刻意端出来的女儿姿态，都有助于把他同合唱队里那些生龙活虎的棒小伙子们区分开来。
+正式演出的时候，勒莫因的那双脚固然被人注意到了；不过惹眼的也许还不如说是他的脑袋。他的假发——头发乌黑的人通常如此——是一顶明媚的金黄色。那一鬈鬈假发，假得露骨，也蓬得可观，衬得他的眼睛比往日更显乌黑，也更显水汪汪的。这番对照够味极了，几乎算得上耸动视听。当然，他一时也牺牲了自己那一撇小胡子。勒莫因并不是「安娜贝拉」本人，不过是她的头号密友；然而短了一截的裙子、短了一截的袖子，加上一副刻意端出来的女儿姿态，都有助于把他同合唱队里那些生龙活虎的棒小伙子们区分开来。
 
 到底是些什么人，会欣赏舞台上的雌雄莫辨呢？人们宁可相信，没有几个女人；而它无疑会激起许多男人的不耐烦，倘若不是更糟的话。大多数业余演剧，其根基恐怕就在那场企图的「出逃」上：人人都乐意逃离自己的时代、自己惯常的衣着、自己的思想范围，甚至逃离自己的性别。而朝着这最后一项所作的努力，唯有在显出坦白而一望而知的力不从心时，才最叫人受用——或者说最不冒犯人。阿瑟·勒莫因（Arthur Lemoyne）的造化——或者说劫数——恰是把他的活儿干得太好了。
 
@@ -38,7 +39,8 @@ Amy gave a nod of agreement. Yet why this critical zeal? There was but one man t
 “That makeup! That low-cut gown!” said George, in further condemnation. “There’s such a thing as going too far.”
 
 ===Chinese===
-菲利普斯太太（Mrs. Phillips）发觉，他的表演果然同她预料的一样不合自己的口味。卡罗琳·索普（Carolyn Thorpe）从「合唱队姑娘们」的笨拙身段和粗砺嗓音里，得到了她所预期的那么多乐趣，可是谁也不见她对《安娜贝拉》的那位至交热络起来。皮尔逊（Pearson）一家度完蜜月归来，座位紧挨着那幅深红色天鹅绒大幕。皮尔逊本人公然纵情受用两三位裙装上场的高年级旧识那逗笑的笨拙，可是对勒莫因轻细的男高音和忸怩作态却直皱眉头。当然啦，正经人家的好青年，哪怕不得不以最轻飘飘的男高音唱罢独唱，一转入对白，也总会使出他所能召唤出的最粗粝沙哑的嗓音，抱歉似的把自己挽回过来。勒莫因不然：他做的是一件首尾贯通的「人物塑造」，自始至终都是女儿态，甚至是过了头的女儿态。
+
+菲利普斯太太（Mrs. Phillips）发觉，他的表演果然同她预料的一样不合自己的口味。卡罗琳·索普（Carolyn Thorpe）从「合唱队姑娘们」的笨拙身段和粗砺嗓音里，得到了她所预期的那么多乐趣，可是谁也不见她对「安娜贝拉」的那位至交热络起来。皮尔逊（Pearson）一家度完蜜月归来，座位紧挨着那幅深红色天鹅绒大幕。皮尔逊本人公然纵情受用两三位裙装上场的高年级旧识那逗笑的笨拙，可是对勒莫因轻细的男高音和忸怩作态却直皱眉头。当然啦，正经人家的好青年，哪怕不得不以最轻飘飘的男高音唱罢独唱，一转入对白，也总会使出他所能召唤出的最粗粝沙哑的嗓音，抱歉似的把自己挽回过来。勒莫因不然：他做的是一件首尾贯通的「人物塑造」，自始至终都是女儿态，甚至是过了头的女儿态。
 
 「反正我从来就不喜欢他，」乔治（George）对艾米（Amy）说。
 

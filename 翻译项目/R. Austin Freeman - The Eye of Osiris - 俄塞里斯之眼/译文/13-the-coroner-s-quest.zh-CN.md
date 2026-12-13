@@ -1,4 +1,5 @@
 ## XIII The Coroner’s Quest / 十三 验尸官的追查
+
 ===Original===
 The proceedings of that fine old institution, the coroner’s court, are apt to have their dignity impaired by the somewhat unjudicial surroundings amidst which they are conducted. The present inquiry was to be held in a long room attached to the inn, ordinarily devoted, as its various appurtenances testified, to gatherings of a more convivial character.
 
@@ -117,7 +118,7 @@ The cobbler directed an intimidating scowl at the witness and demanded:
 The juryman shook his enormous head dubiously as though implying that he would let it pass this time but it mustn’t happen again; and the examination of the witnesses continued, without eliciting anything that was new to me or giving rise to any incident, until the sergeant had described the finding of the right arm in the Cuckoo Pits.
 
 ===Chinese===
-那位陪审员似信似疑地摇了摇他的大脑袋，那意思仿佛是说：这一回姑且容你过去，下不为例。证人的讯问便如此继续下去，既没有问出什么于我为新的东西，也没有生出任何枝节，直到警佐陈述了在杜鹃坑发现右臂的经过。
+那位陪审员似信似疑地摇了摇他的大脑袋，那意思仿佛是说：这一回姑且容你过去，下不为例。证人的讯问便如此继续下去，既没有问出什么于我为新的东西，也没有生出任何枝节，直到警佐陈述了在布谷鸟坑发现右臂的经过。
 
 ===Original===
 “Was this an accidental discovery?” the coroner asked.
@@ -141,7 +142,7 @@ The coroner discreetly forbore to press this matter any further, but my friend t
 The finding of the lower half of the trunk in Staple’s Pond at Loughton was the inspector’s own achievement, but he was not boastful about it. The discovery, he remarked, followed naturally on the previous one in the Cuckoo Pits.
 
 ===Chinese===
-在洛顿的斯特普尔池里找到躯干的下半截，是探长本人的功绩，但他并不以此自夸。他说，这一发现是杜鹃坑前一次发现之后顺理成章的结果。
+在洛顿的斯特普尔池里找到躯干的下半截，是探长本人的功绩，但他并不以此自夸。他说，这一发现是布谷鸟坑前一次发现之后顺理成章的结果。
 
 ===Original===
 “Had you any private information that led you to search this particular neighborhood?” the cobbler asked.
@@ -603,7 +604,7 @@ All the witnesses having now been examined, the coroner proceeded to sum up and 
 “You have heard the evidence, gentlemen, of the various witnesses, and you will have perceived that it does not enable us to answer either of the questions that form the subject of this inquiry. We now know that the deceased was an elderly man, about sixty years of age, and about five feet eight to nine in height; and that his death took place from eighteen months to two years ago. That is all we know. From the treatment to which the body has been subjected we may form conjectures as to the circumstances of his death. But we have no actual knowledge. We do not know who the deceased was or how he came by his death. Consequently, it will be necessary to adjourn this inquiry until fresh facts are available, and as soon as that is the case, you will receive due notice that your attendance is required.”
 
 ===Chinese===
-“诸位，你们已经听了各位证人的证词，想必也看出来了：凭这些证词，我们回答不了构成本案的两个问题中的任何一个。如今我们知道的是：死者是个上了年纪的男人，约六十岁上下，身高约在五英尺八至九英寸之间；他的死亡发生在大约十八个月到两年之前。我们所知的尽在于此。从这具尸身所受的处置，我们未尝不能对其死亡的种种情由加以推测。但我们并没有确实的知识。我们不知道死者是谁，也不知道他是如何死的。因此，这场审讯必须延期，以待新的事实；一旦有了新的事实，你们将会及时接到通知，前来出席。
+“诸位，你们已经听了各位证人的证词，想必也看出来了：凭这些证词，我们回答不了构成本案的两个问题中的任何一个。如今我们知道的是：死者是个上了年纪的男人，约六十岁上下，身高约在五英尺八至九英寸之间；他的死亡发生在大约十八个月到两年之前。我们所知的尽在于此。从这具尸身所受的处置，我们未尝不能对其死亡的种种情由加以推测。但我们并没有确实的知识。我们不知道死者是谁，也不知道他是如何死的。因此，这场审讯必须延期，以待新的事实；一旦有了新的事实，你们将会及时接到通知，前来出席。”
 
 ===Original===
 The silence of the Court gave place to the confused noise of moving chairs and a general outbreak of eager talk amidst which I rose and made my way out into the street. At the door I encountered Dr. Summers, whose dogcart was waiting close by.

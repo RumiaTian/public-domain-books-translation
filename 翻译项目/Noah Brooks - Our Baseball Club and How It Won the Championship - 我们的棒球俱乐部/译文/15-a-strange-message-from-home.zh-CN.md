@@ -1,4 +1,4 @@
-## XIV A Strange Message from Home / XIV 来自家乡的奇怪消息
+## XIV A Strange Message from Home / 第十四章 来自家乡的奇怪消息
 
 ===Original===
 “Well,” cried Neddie Ellis, cheerily, as the nine filed into Captain Hiram Porter’s room, which had been used as a rallying-place, as it was the largest assigned to any member of the club, “well, we have one more chance at the Calumets, and there is hope while there’s life. Hey, Larry?”

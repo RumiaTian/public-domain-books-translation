@@ -64,11 +64,12 @@ Late that afternoon Cope chanced upon Randolph among the fantastic basins and fl
 "It might be just as beautiful in its own way, here, as we found it yesterday, out there," returned Randolph. "I've asked my brother-in-law, I don't know how many times, why they can't do better by this unfortunate campus and bring it all up to a reasonable level of seemliness. But—"
 
 ===Chinese===
+
 那天傍晚时分，科普在植物学楼前那座庭院的奇趣水池与花圃之间，与伦道夫（Randolph）不期而遇：伦道夫刚为一件小事找过某位院长。两人便一道信步朝湖边走去。他们从崖沿走上混凝土平台，平台下面便是总锅炉房和它的发电机组。平台一旁，为来冬所需的大宗煤炭正开始堆积成山。天气依然和暖晴朗，湖水也一如既往，蓝得昂扬如故。
 
 「这看上去不像同一片水了，是吧？」科普说。
 
-「在这里，它自有它的美处，未必逊于我们昨天在外头所见的那番，」伦道夫答道。「我不知问过我那位内兄多少回，为什么他们就不能善待这块时运不济的校园，把它整个儿提到一份体面合宜的水准上来。可是——」
+「在这里，它自有它的美处，未必逊于我们昨天在外头所见的那番，」伦道夫答道。「我不知问过我那位姐夫多少回，为什么他们就不能善待这块时运不济的校园，把它整个儿提到一份体面合宜的水准上来。可是——」
 
 ===Original===
 "You have a relative among the—?"

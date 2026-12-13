@@ -1,4 +1,4 @@
-## III I Try to Get to the American Camp﻿—But Meet Disaster / III 我想去美军营地——却遭了难
+## III I Try to Get to the American Camp﻿—But Meet Disaster / 三 我想去美军营地——却遭了难
 
 ===Original===
 Wednesday, August 22. Paris.
@@ -402,7 +402,7 @@ Entered, finally, an English-speaking gent who said we might leave the city prov
 Paris sounded the more attractive. They gave us back our car and away we went. It was after twenty o’clock, and it was pitch dark, and it was cold, and it was raining. And the man who had made the machine had forgotten to equip it with headlights.
 
 ===Chinese===
-市政厅里的法国军官们穿着法军各兵种五颜六色的军服，相形之下，彩虹的七色都成了不折不扣的纯白。我们的罪名，好像是缺一张红卡片上的汽车通行证。也可能是蓝的。负责此事的三十位绅士之一说，我们得等他往巴黎打电话。鉴于对法国电话系统的了解，我们询问能否过条街去吃点东西。答复是可以。
+市政厅里的法国军官们穿着法军各兵种五颜六色的军服，相形之下，彩虹的七色都成了地地道道的「西蒙纯白」（Simon Pure White，双关「纯正无瑕」）。我们的罪名，好像是缺一张红卡片上的汽车通行证。也可能是蓝的。负责此事的三十位绅士之一说，我们得等他往巴黎打电话。鉴于对法国电话系统的了解，我们询问能否过条街去吃点东西。答复是可以。
 
 我们过了街，吃了，还是顿有肉的好饭——而这一天巴黎是禁肉日。一位下级军官打断了这场饕餮，说市政厅找我们。回到那儿，得到的惊人消息是：电话那头仍旧一无所得。我们问能不能回咖啡馆去。没人反对。我们打起了皮奇牌（pitch）。成群结队的法国士兵凑过来看。乔私下里觉得，吓他们一跳会是个绝妙的主意。于是我们按一百法郎一手打皮奇，大家心照不宣：钱是不会真给的。可我们确实让他们开了眼。
 

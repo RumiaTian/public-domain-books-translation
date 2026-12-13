@@ -282,7 +282,7 @@ Hugo thought of his small capital. “No, thanks.”
 He walked away. A warm moon was dimly sensible above the lights of the street. He decided to go to Coney Island and look for the lost Bessie. It would cost him only a dime, and she owed him money. He smiled a little savagely and thought that he would collect its equivalent. Then he boarded the subway, cursing himself for a fool and cursing his appetite for the fool’s master. Why did he chase that particular little harlot on an evening when his mind should be bent toward more serious purposes? Certainly not because he had any intention of getting back his money. Because he wished to surprise her? Because he was angry that she had cheated him? Or because she was the only woman in New York whom he knew? He decided it was the last reason. Finally the train reached Coney Island, and Hugo descended into the fantastic hurly-burly on the street below. He realized the ridiculousness of his quest as he saw the miles of thronging people in the loud streets.
 
 ===Chinese===
-他走开了。一轮暖月隐隐地浮在街灯之上。他决定去康尼岛，找那个下落不明的贝西。路费不过一毛钱，何况她还欠着他的钱。他有些狞地笑了笑，心想他要讨回那笔钱的等价物。随后他上了地铁，一面咒骂自己是傻瓜，一面咒骂自己的欲望是那傻瓜的主子。明明这个晚上他的心思该用在更要紧的正事上，为什么偏偏去追那个小荡妇？当然不是因为他真想讨回那笔钱。是因为他想吓她一跳？是因为她骗了他、他心里有气？还是因为她是整个纽约他唯一认识的女人？他认定是最后那个缘故。火车终于到了康尼岛，雨果走进下面街上那光怪陆离的喧腾之中。望着嘈杂街道上绵延数英里的人潮，他意识到自己此行有多么可笑。
+他走开了。一轮暖月隐隐地浮在街灯之上。他决定去康尼岛，找那个下落不明的贝西。路费不过一毛钱，何况她还欠着他的钱。他有些狰狞地笑了笑，心想他要讨回那笔钱的等价物。随后他上了地铁，一面咒骂自己是傻瓜，一面咒骂自己的欲望是那傻瓜的主子。明明这个晚上他的心思该用在更要紧的正事上，为什么偏偏去追那个小荡妇？当然不是因为他真想讨回那笔钱。是因为他想吓她一跳？是因为她骗了他、他心里有气？还是因为她是整个纽约他唯一认识的女人？他认定是最后那个缘故。火车终于到了康尼岛，雨果走进下面街上那光怪陆离的喧腾之中。望着嘈杂街道上绵延数英里的人潮，他意识到自己此行有多么可笑。
 
 ===Original===
 “See the fat woman, see Esmerelda, the beautiful fat woman, she weighs six hundred pounds, she’s had a dozen lovers, she’s the fattest woman in the world, a sensation, dressed in the robes of Cleopatra, robes that took a bolt of cloth; but she’s so fat they conceal nothing, ladies and gentlemen, see the beautiful fat woman. …” A roller coaster circled through the skies with a noise that was audible above the crowd’s staccato voice and dashed itself at the earth below. A merry-go-round whirled goldenly and a band struck up a strident march. Hugo smelled stale beer and frying food. He heard the clang of a bell as a weight was driven up to it by the shoulders of a young gentleman in a pink shirt.
@@ -730,7 +730,7 @@ Two days later, as Hugo worked to prepare the vehicles of his exhibition, he hea
 “To hell wit’ that stuff. Put one there, I says.”
 
 ===Chinese===
-“可你总得给他套上件浴袍哇。我们要的是肌肉。肌肉，小子。要比古往今来任何大力士的画像都更大、更棒。这儿画一块——那儿再画一块——”
+“可你给他穿了件浴袍啊！我们要的是肌肉。肌肉，小子。要比古往今来任何大力士的画像都更大、更棒。这儿画一块——那儿再画一块——”
 
 “可那不符合正确的解剖学。”
 
@@ -996,7 +996,7 @@ They waited for him until it was over. They clasped him to their bosoms. They ac
 After that, their silence was worse than any questions. They talked freely and merrily enough, but behind their words was a deep reserve. Lefty broke it when he had an opportunity to take Hugo aside. “What in hell is eating you? Aren’t you coming back to Webster?”
 
 ===Chinese===
-雨果听见左撇子的声音，听出了是他。马被放落到地上。他转过身。一种惊愕错愕的神情掠过他的脸。查克、左撇子、艾瑞丝，还有三个他不认识的人正盯着他。他看见朋友们脸上那呆若木鸡的辨认。他朝夏洛特投去绝望的一瞥，然后继续表演下去。
+雨果听见左撇子的声音，听出了是他。马被放落到地上。他转过身。一种惊愕万分的神情掠过他的脸。查克、左撇子、艾瑞丝，还有三个他不认识的人正盯着他。他看见朋友们脸上那呆若木鸡的辨认。他朝夏洛特投去绝望的一瞥，然后继续表演下去。
 
 他们一直等他演完。他们把他搂进怀里。他们用挑剔的目光朝夏洛特致意。“来吧，入伙一起玩。”他们说。
 

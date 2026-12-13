@@ -161,9 +161,6 @@ The portrait which he indicated was that of a man in the early thirties. Pale sa
 
 ===Chinese===
 “正是。”智者说。
-
----
-
 ===Original===
 From earliest youth (said the Oldest Member) Ramsden Waters had always been of a shrinking nature. He seemed permanently scared. Possibly his nurse had frightened him with tales of horror in his babyhood. If so, she must have been the Edgar Allan Poe of her sex, for, by the time he reached men’s estate, Ramsden Waters had about as much ferocity and self-assertion as a blanc mange. Even with other men he was noticeably timid, and with women he comported himself in a manner that roused their immediate scorn and antagonism. He was one of those men who fall over their feet and start apologizing for themselves the moment they see a woman. His idea of conversing with a girl was to perspire and tie himself into knots, making the while a strange gurgling sound like the language of some primitive tribe. If ever a remark of any coherence emerged from his tangled vocal cords it dealt with the weather, and he immediately apologized and qualified it. To such a man women are merciless, and it speedily became an article of faith with the feminine population of this locality that Ramsden Waters was an unfortunate incident and did not belong. Finally, after struggling for a time to keep up a connection in social circles, he gave it up and became a sort of hermit.
 
@@ -289,9 +286,6 @@ At the end of the round Ramsden staggered on to the terrace, tripping over his f
 
 ===Chinese===
 这一轮结束，拉姆斯登绊着自己的脚，踉跄走上露台，把威尔伯福斯完好无损地交还。尤妮斯的书正读到男主角决意为爱放弃一切的那一章，头也不抬，敷衍地道了声谢；拉姆斯登·沃特斯平生罗曼史的第一阵痉挛，就此告终。
-
----
-
 ===Original===
 There are few things more tragic than the desire of the moth for the star; and it is a curious fact that the spectacle of a star almost invariably fills the most sensible moth with thoughts above his station. No doubt, if Ramsden Waters had stuck around and waited long enough there might have come his way in the fullness of time some nice, homely girl with a squint and a good disposition who would have been about his form. In his modest day dreams he had aspired to nothing higher. But the sight of Eunice Bray seemed to have knocked all the sense out of the man. He must have known that he stood no chance of becoming anything to her other than a handy means of getting rid of little Wilberforce now and again. Why, the very instant that Eunice appeared in the place, every eligible bachelor for miles around her tossed his head with a loud, snorting sound, and galloped madly in her direction. Dashing young devils they were, handsome, well-knit fellows with the figures of Greek gods and the faces of movie heroes. Any one of them could have named his own price from the advertisers of collars. They were the sort of young men you see standing grandly beside the full-page picture of the seven-seater Magnifico car in the magazines. And it was against this field that Ramsden Waters, the man with the unshuffled face, dared to pit his feeble personality. One weeps.
 
@@ -572,16 +566,13 @@ They walked in silence to where the ball had stopped. It was nicely perched up o
 Ramsden reached for his niblick and plunged into the bushes. And, presently, as if it had been shot up by some convulsion of nature, the ball, accompanied on the early stages of its journey by about a pound of mixed mud, grass, and pebbles, soared through the air and fell on the green. But the mischief had been done. Miss Bingley, putting forcefully, put the opposition ball down for a four and won the hole.
 
 ===Chinese===
-拉姆斯登抽出尼布利克铁杆，一头扎进灌木丛。不多时，那球仿佛被某场大自然痉挛轰上了天，腾空而起，旅程的最初一段还裹着约莫一磅泥、草、碎石的混合物，最后落上了果岭。可损失早已酿成。宾利小姐出手强横，一记推杆把对方的小球撞进洞，令对方以四杆了结此洞，赢下了这一洞。
+拉姆斯登抽出尼布利克铁杆，一头扎进灌木丛。不多时，那球仿佛被某场大自然痉挛轰上了天，腾空而起，旅程的最初一段还裹着约莫一磅泥、草、碎石的混合物，最后落上了果岭。可损失早已酿成。宾利小姐出手强横，一记推杆把对手一方的小球送进洞，以四杆赢下了这一洞。
 
 ===Original===
 Eunice now began to play better, and, as Ramsden was on the top of his game, a ding-dong race ensued for the remainder of the first nine holes. The Bingley-Perkins combination, owing to some inspired work by the female of the species, managed to keep their lead up to the tricky ravine hole, but there George Perkins, as might have been expected of him, deposited the ball right in among the rocks, and Ramsden and Eunice drew level. The next four holes were halved and they reached the clubhouse with no advantage to either side. Here there was a pause while Miss Bingley went to the professional’s shop to have a tack put into the leather of her mashie, which had worked loose. George Perkins and little Wilberforce, who believed in keeping up their strength, melted silently away in the direction of the refreshment bar, and Ramsden and Eunice were alone.
 
 ===Chinese===
 尤妮斯这时渐渐打出了状态，而拉姆斯登又正处在巅峰，前九洞余下的赛程便成了一场你来我往的鏖战。宾利-珀金斯组合，多亏该物种雌性一方的几手神来之笔，把领先优势一直守到了那座刁钻的峡谷洞；可就在那里，乔治·珀金斯不出大家所料，把球稳稳送进了乱石堆，拉姆斯登与尤妮斯扳成平手。接下来四洞双方打平，抵达会所时，两边谁也没占着便宜。这时出现了间歇：宾利小姐去职业球员用品店，往她那松脱的马希铁杆皮握把里钉颗小钉。乔治·珀金斯和小威尔伯福斯这两位坚信要维持体力的选手，无声无息地朝茶点柜台方向消融而去，拉姆斯登和尤妮斯单独留在了一处。
-
----
-
 ===Original===
 The pique which Eunice had felt at the beginning of the game had vanished by now. She was feeling extremely pleased with her performance on the last few holes, and would have been glad to go into the matter fully. Also, she was conscious of a feeling not perhaps of respect so much as condescending tolerance towards Ramsden. He might be a pretty minus quantity in a drawing-room or at a dance, but in a bunker or out in the open with a cleek, Eunice felt, you’d be surprised. She was just about to address him in a spirit of kindliness, when he spoke.
 
@@ -833,9 +824,6 @@ How splendid he looked, she felt, as she watched Ramsden striding up to the club
 
 ===Chinese===
 她望着拉姆斯登大步走向会所，只觉得他何其伟岸——活像《灰眸生辉》（*Gray Eyes That Gleam*）第四十一章里，把厄敏特鲁德·范斯通（Ermyntrude Vanstone）从身边甩开之后的卡拉瑟斯·莫代克（Carruthers Mordyke）。她整个灵魂都飞向了他。这正是她要与之结为人生伴侣的那种男人。由他来教她打高尔夫，将是何等的气派。从前的那些指导老师，先用黏糊糊的颂词垫话，再温和地建议说：有些人觉得，开球时头保持不动颇有好处，她的方法固然出色，不妨一试——这曾让她阵阵作呕。他们谈起让她把眼睛盯在球上，口气仿佛是她赏了球多大的脸。她要的，是一个高大、强壮、粗野的莽汉，直截了当喝令她别动她那颗该死的脑袋；一个粗犷的维京汉子，她若不把眼睛盯牢球，就干脆替她把那只眼打成乌青。而拉姆斯登·沃特斯，正是这样的人。他模样或许不像维京人，可说到底，要紧的是灵魂；而这天下午的经历教会了她：拉姆斯登·沃特斯有一个灵魂，似乎把尼禄（Nero）、野猫，同不定期货轮二副的突出特质，等比例熔于一炉。
-
----
-
 ===Original===
 That night Ramsden Walters sat in his study, a prey to the gloomiest emotions. The gold had died out of him by now, and he was reproaching himself bitterly for having ruined forever his chance of winning the only girl he had ever loved. How could she forgive him for his brutality? How could she overlook treatment which would have caused comment in the stokehold of a cattle ship? He groaned and tried to forget his sorrows by forcing himself to read.
 

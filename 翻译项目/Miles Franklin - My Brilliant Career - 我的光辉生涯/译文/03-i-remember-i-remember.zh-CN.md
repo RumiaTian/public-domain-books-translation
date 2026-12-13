@@ -1,4 +1,4 @@
-## I I Remember, I Remember / 第一章 我记得，我记得
+## I I Remember, I Remember / 第1章 我记得，我记得
 
 ===Original===
 “Boo, hoo! Ow, ow; Oh! oh! Me’ll die. Boo, hoo. The pain, the pain! Boo, hoo!”
@@ -101,8 +101,6 @@ Richard Melvyn, you were a fine fellow in those days! A kind and indulgent paren
 母亲对着我直摇头，为我的前程捏一把汗，父亲却似乎觉得我毫无反常之处。十岁以前，他是我的英雄、知己、百科全书、伙伴，甚至是我的宗教。打那以后，我便一直没了宗教。
 
 理查德·梅尔文（Richard Melvyn），你在那些日子里是条好汉！一位慈爱纵容的父亲，一位侠骨柔情的丈夫，一位顶呱呱的东道主，一个满怀抱负与绅士风度的人。
-
----
 
 ===Original===
 Amid these scenes, and the refinements and pleasures of Caddagat, which lies a hundred miles or so farther Riverinawards, I spent the first years of my childhood.

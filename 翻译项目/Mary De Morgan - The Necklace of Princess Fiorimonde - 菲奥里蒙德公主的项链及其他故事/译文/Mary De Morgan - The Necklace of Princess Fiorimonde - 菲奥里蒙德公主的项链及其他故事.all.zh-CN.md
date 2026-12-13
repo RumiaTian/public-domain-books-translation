@@ -433,7 +433,7 @@ At this the Princess again began to be angry, but she thought of the witch’s w
 “咦，难道是仙女的项链？它有什么用处？求你送给我吧！”菲奥里蒙德喊道，又气又好奇，浑身发抖，心里想道：“说不定它有法力，叫戴它的人变美；说不定他心目中那个比我美的女人戴过它，所以才显得那样美。”
 “来，咱们公平交易，”热尔韦斯说，“把您的项链给我，我的便归您；等它挂上您的脖颈，我就真心实意地说，您是天下最美的女子。不过，我得先拿到您的项链。”
 “那就拿去吧！”公主喊道。她在盛怒与急切之中，把什么都忘了个干净，一把抓住那串珠子，要从脖子上摘下来；可珠串才一落进她手里，便哗啦一声散落在草地上，菲奥里蒙德本人也无影无踪了。热尔韦斯俯身看着躺在草丛里的项链，含笑数了数：十三颗珠子。他知道，那第十三颗正是恶毒的公主——她为那么多人备下的厄运，终究落到了她自己头上。
-“哦，聪明的公主！”他放声笑道，“依我看，你也未必那样聪明——这么容易就着了别人的道儿。”
+“哦，聪明的公主！”他放声笑道，“依我看，你也未必那样聪明——这么容易就着了别人的道儿。”随后他用剑尖挑起项链，挂在剑上带进议事厅——国王正被大臣和廷臣们簇拥着，忙于处理国事。
 “恳请陛下，”热尔韦斯说，“派人去找找菲奥里蒙德公主吧。方才她还在花园里同我玩球，这会儿却不见了踪影。”
 
 ===Original===
@@ -534,7 +534,7 @@ When she saw it, Chrysea turned to the woman of the house, who stood beside her,
 The woman turned and pointed towards the moor. “Over yonder,” she said, “dwells a terrible old wizard by whom we are bewitched, and he has a number of little dark elves who are his servants, and these are they who make our village what you see it. You don’t know how sad it is to live here. The elves steal our eggs, and milk, and poultry, so that there is never enough for us to eat, and we are half-starved. They pull down our houses, and undo our work as fast as we do it. They steal our corn when it is standing in sheaves, so that we find nothing but empty husks;” and as she ceased speaking the woman sighed heavily.
 
 ===Chinese===
-妇人转过身，朝荒原那边指去。“就在那边，”她说，“住着一个可怕的老巫师，我们全着了他的魔道。他手下有一大群黑小精灵做仆从，把我们的村子糟蹋成你眼前这模样的，正是他们。你不知道住在这儿有多愁苦：精灵们偷我们的鸡蛋、牛奶、鸡鸭，叫我们总也吃不饱，个个半饥半饿；他们拆我们的房子，我们前脚修好，他们后脚就毁掉；庄稼捆成捆立在地里，他们也要偷走，只剩下空壳给我们。”妇人说完，重重叹了口气。
+妇人转过身，朝荒野那边指去。“就在那边，”她说，“住着一个可怕的老巫师，我们全着了他的魔道。他手下有一大群黑小精灵做仆从，把我们的村子糟蹋成你眼前这模样的，正是他们。你不知道住在这儿有多愁苦：精灵们偷我们的鸡蛋、牛奶、鸡鸭，叫我们总也吃不饱，个个半饥半饿；他们拆我们的房子，我们前脚修好，他们后脚就毁掉；庄稼捆成捆立在地里，他们也要偷走，只剩下空壳给我们。”妇人说完，重重叹了口气。
 
 ===Original===
 “But if they do all this harm,” said Chrysea, “why do not some of you go to the moor and drive them away?”
@@ -542,9 +542,9 @@ The woman turned and pointed towards the moor. “Over yonder,” she said, “d
 “It is part of the spell,” said the woman, “that we can neither hear nor see them. I have heard my grandfather say that in the old time this place was no different to others, but one day this terrible old magician came and offered the villagers a great deal of money if they would let him dwell upon the moor; for before that it was covered with golden gorse and heather, and the country folk held all their merrymakings there, but they were tempted with the gold, and sold it, and from that day the elves have tormented us; and as we cannot see them, we cannot get rid of them, but must just bear them as best we may.”
 
 ===Chinese===
-“可他们既然这样作恶，”克丽西娅说，“你们怎么不有人上荒原去，把他们赶走呢？”
+“可他们既然这样作恶，”克丽西娅说，“你们怎么不有人上荒野去，把他们赶走呢？”
 
-“咒语的厉害就在这里，”妇人说，“我们既听不见他们，也看不见他们。我听我祖父说过，从前这地方同别处没什么两样；有一天，这个可怕的老巫师来了，说要住到荒原上去，肯给村民们许多许多钱。在那以前，荒原上开满金雀花和石楠，乡下人的种种游乐都在那儿举行；可人们受了金钱的诱惑，把它卖了。从那天起，精灵们就折磨起我们来。我们又看不见他们，赶也赶不走，只好尽力忍受着。”
+“咒语的厉害就在这里，”妇人说，“我们既听不见他们，也看不见他们。我听我祖父说过，从前这地方同别处没什么两样；有一天，这个可怕的老巫师来了，说要住到荒野上去，肯给村民们许多许多钱。在那以前，荒野上开满金雀花和石楠，乡下人的种种游乐都在那儿举行；可人们受了金钱的诱惑，把它卖了。从那天起，精灵们就折磨起我们来。我们又看不见他们，赶也赶不走，只好尽力忍受着。”
 
 ===Original===
 “That is a sad way to speak,” said Chrysea. “Cannot you find out what the spell really is and break it?”
@@ -554,7 +554,7 @@ The woman turned and pointed towards the moor. “Over yonder,” she said, “d
 ===Chinese===
 “这样说话，未免太凄惨了，”克丽西娅说，“你们就不能打听清楚那咒语究竟是什么，把它破了吗？”
 
-“那咒语是一支歌，”妇人说，“每天夜里他们都重新唱一遍。据说，若有人能在午夜到天亮之间上荒原去，听他们唱了那支歌，再照他们自己的样子把那曲调从头到尾唱完，魔咒就会破掉，我们也就自由了。可去的必须是从来没有拿过他们钱的人，所以我们去不得——我们既看不见他们，也听不见他们。”
+“那咒语是一支歌，”妇人说，“每天夜里他们都重新唱一遍。据说，若有人能在午夜到天亮之间上荒野去，听他们唱了那支歌，再照他们自己的样子把那曲调从头到尾唱完，魔咒就会破掉，我们也就自由了。可去的必须是从来没有拿过他们钱的人，所以我们去不得——我们既看不见他们，也听不见他们。”
 
 ===Original===
 “But I have not taken their money,” said Chrysea. “And there is no tune I cannot sing when I have heard it once. So I will go to the moor for you and break the spell.”
@@ -562,7 +562,7 @@ The woman turned and pointed towards the moor. “Over yonder,” she said, “d
 “Nay, do not think of such a thing,” cried the woman. “For the elves are most spiteful, and you don’t know what harm they might do to you, even if you set us free.”
 
 ===Chinese===
-“我可没有拿过他们的钱，”克丽西娅说，“而且凡是我听过一遍的曲调，没有不会唱的。我替你们上荒原去，把这咒破了。”
+“我可没有拿过他们的钱，”克丽西娅说，“而且凡是我听过一遍的曲调，没有不会唱的。我替你们上荒野去，把这咒破了。”
 
 “不，千万别打这个主意，”妇人喊道，“那些精灵歹毒得很；就算你救了我们，你也不知道他们会怎么害你。”
 
@@ -576,7 +576,7 @@ Chrysea said no more, but all the evening she thought of what the woman had told
 “Poor bird!” said she gently; “I wish I could give this village its liberty as easily as I can give you yours,” and carrying it with her she walked on towards the moor. It was a large waste piece of land, and looked as though it had been burnt, for the ground was charred and black, and there was no grass or green plant growing on it, but there were some blackened stumps of trees, and to these Chrysea went, and hid herself behind one to wait and see what would come. She watched for a long time without seeing anyone, but at last there rose from the ground not far from her a lurid gleam, which spread and spread until it became a large circle of light, in the midst of which she saw small dark figures moving, like ugly little men. The light was now so bright that she could distinguish each one quite plainly, and never before had she seen anything so ugly, for they were black as ink, and their faces were twisted and looked cruel and wicked.
 
 ===Chinese===
-“可怜的鸟儿！”她轻声说，“但愿我能像给你自由这样容易，也把这村子放了生。”说着，她捧着鸟儿，一路朝荒原走去。那是一大片荒废的土地，像被大火烧过似的：地面焦黑，寸草不生，连一棵绿色的植物也没有，只剩几个烧黑的树桩。克丽西娅走到树桩那里，藏在一个后面，等着看会来些什么。她望了很久很久，什么也没望见；末了，离她不远的地上升起一团阴惨的光，越扩越大，最后成了一个巨大的光环。光环当中，她看见一些黑影在动，像一个个丑陋的小人。这时光已亮得很，她把每一个都看得清清楚楚——她从未见过这样丑恶的东西：他们黑得像墨，脸都扭歪着，一副狠毒邪恶的相貌。
+“可怜的鸟儿！”她轻声说，“但愿我能像给你自由这样容易，也把这村子放了生。”说着，她捧着鸟儿，一路朝荒野走去。那是一大片荒废的土地，像被大火烧过似的：地面焦黑，寸草不生，连一棵绿色的植物也没有，只剩几个烧黑的树桩。克丽西娅走到树桩那里，藏在一个后面，等着看会来些什么。她望了很久很久，什么也没望见；末了，离她不远的地上升起一团阴惨的光，越扩越大，最后成了一个巨大的光环。光环当中，她看见一些黑影在动，像一个个丑陋的小人。这时光已亮得很，她把每一个都看得清清楚楚——她从未见过这样丑恶的东西：他们黑得像墨，脸都扭歪着，一副狠毒邪恶的相貌。
 
 ===Original===
 They joined hands, and, forming a ring, danced slowly round, and, as they did so, the ground opened, and there rose up in their centre a tiny village exactly like the spellbound village, only that the houses were but a few inches high. Round this the elves danced, and then they began to sing. Chrysea listened eagerly to their singing, and no sooner had they done, than she opened her lips and sang the same tune through from beginning to end just as she had heard it.
@@ -646,7 +646,7 @@ Then he called some of the men together and told them that his wife had wandered
 The sun was beginning to set and twilight to cover the land, when Arasmon came on to the moor where Chrysea had met her fate. That, too, was changed. Flowers and grass were already beginning to grow there, and the children of the village, who till now had never dared to venture near it, were playing about it. Arasmon could hear their voices as he came near the tree against which Chrysea had leaned, and on which now hung the golden harp. In the branches above sat the blackbird singing, and Arasmon stopped and listened to its song, and thought he had never heard a bird sing so sweetly before. For it sang the magic song by which Chrysea had broken the elves’ spell, the first tune it had heard since it regained its liberty.
 
 ===Chinese===
-太阳西沉，暮色笼罩大地的时候，阿拉斯蒙走上了那片荒原——克丽西娅就是在这里遭的劫数。荒原也变了样：花草已经开始生长，村里的孩子们——他们从前从不敢走近这儿——正在原上四处玩耍。阿拉斯蒙走近克丽西娅当初倚过的那棵树，听见孩子们的欢声；树上如今挂着一具金竖琴。枝头高处坐着那只乌鸫，正在歌唱。阿拉斯蒙驻足听它唱，心想自己从没听过一只鸟唱得这样甜。它唱的正是那支魔歌——克丽西娅破精灵咒语的那支歌，也是它重获自由以来听到的第一支曲子。
+太阳西沉，暮色笼罩大地的时候，阿拉斯蒙走上了那片荒野——克丽西娅就是在这里遭的劫数。荒野也变了样：花草已经开始生长，村里的孩子们——他们从前从不敢走近这儿——正在荒野上四处玩耍。阿拉斯蒙走近克丽西娅当初倚过的那棵树，听见孩子们的欢声；树上如今挂着一具金竖琴。枝头高处坐着那只乌鸫，正在歌唱。阿拉斯蒙驻足听它唱，心想自己从没听过一只鸟唱得这样甜。它唱的正是那支魔歌——克丽西娅破精灵咒语的那支歌，也是它重获自由以来听到的第一支曲子。
 
 ===Original===
 “Dear blackbird,” said Arasmon, looking up to it, “I wish your singing could tell me where to find my wife Chrysea;” and as he looked up he saw a golden harp hanging upon the branches, and he took it down and ran his fingers over the strings. Never before did harp give forth such music. It was like a woman’s voice, and was most beautiful, but so sad that when Arasmon heard it he felt inclined to cry. It seemed to be calling for help, but he could not understand what it said, though each time he touched the strings it cried, “Arasmon, Arasmon, I am here! It is I, Chrysea;” but though Arasmon listened, and wondered at its tones, yet he did not know what it said.
@@ -674,7 +674,7 @@ But Chrysea was nowhere to be found, and at last the villagers declared she must
 He walked for many, many miles far away from the village and the moor, and when he came to any farmhouses, or met any country people on the road he began to play, and everyone thronged round him and stared, in breathless surprise at his beautiful music. When he had done he would ask them, “Have you seen my wife Chrysea? She is dressed in white and gold, and sings more sweetly than any of the birds of heaven.”
 
 ===Chinese===
-他走了很远很远的路，把村庄和荒原远远抛在身后。每逢走到农舍，或是在路上遇见乡民，他便弹起琴来；人人围拢过来，屏息惊叹这美妙的音乐。弹完了，他便问：“你们见过我的妻子克丽西娅吗？她穿一身白和金的衣裳，唱起歌来，比天上的任何鸟儿都甜。”
+他走了很远很远的路，把村庄和荒野远远抛在身后。每逢走到农舍，或是在路上遇见乡民，他便弹起琴来；人人围拢过来，屏息惊叹这美妙的音乐。弹完了，他便问：“你们见过我的妻子克丽西娅吗？她穿一身白和金的衣裳，唱起歌来，比天上的任何鸟儿都甜。”
 
 ===Original===
 But all shook their heads and said, “No, she had not been there;” and whenever he came to a strange village, where he had not been before, he called, “Chrysea, Chrysea, are you here?” but no Chrysea answered, only the harp in his hands cried whenever he touched its strings, “It is I, Arasmon! It is I, Chrysea!” but though he thought its notes like Chrysea’s voice, he never understood them.
@@ -748,7 +748,7 @@ The fishermen asked who it was who had played the harp; “For,” they said, �
 “Arasmon! Arasmon! listen to me. It is I, Chrysea;” but again no one understood it, and though all pitied him, no one could help him.
 
 ===Chinese===
-“就是这位好心的琴师，在我们守望的时候弹的琴，”渔妇们说。众人不约而同转向阿拉斯蒙，含着泪向他道谢，问他能为她做些什么，或送他什么东西，聊表心意。阿拉斯蒙却摇头说：“你们帮不了我什么，除非你们能告诉我，上哪儿去找我的妻子克丽西娅——我漂泊，就是为了寻她。”渔妇们摇了摇头，再说一遍对她的下落一无所知。他拨动琴弦，琴弦又喊了起来：
+“就是这位好心的琴师，在我们守望的时候弹的琴，”渔妇们说。众人不约而同转向阿拉斯蒙，含着泪向他道谢，问他她们能为他做些什么，或送他什么东西，聊表心意。阿拉斯蒙却摇头说：“你们帮不了我什么，除非你们能告诉我，上哪儿去找我的妻子克丽西娅——我漂泊，就是为了寻她。”渔妇们摇了摇头，再说一遍对她的下落一无所知。他拨动琴弦，琴弦又喊了起来：
 
 “阿拉斯蒙！阿拉斯蒙！听我说。是我呀，克丽西娅！”可是仍旧没有人听得懂。众人虽然都怜悯他，却没有一个能帮上他。
 
@@ -772,7 +772,7 @@ At last he came to the chief city where the King dwelt, and here he found all th
 ===Chinese===
 末了，他来到国王驻跸的都城。这里，人人都在筑城墙、修堡垒，准备守城——他们知道敌人就要来围攻了；可兵士们个个愁眉苦脸，垂头丧气。
 
-“我们打不赢的，”他们说，“敌人一个人对我们三个，他们会攻下我们的城，俘虏我们的国王。”
+“我们打不赢的，”他们说，“他们三个打我们一个，他们会攻下我们的城，俘虏我们的国王。”
 
 ===Original===
 That night as the watchmen looked over the walls, they saw in the distance an immense army marching towards them, and their swords and helmets glittered in the moonlight.
@@ -1028,7 +1028,7 @@ When she had gone Arasmon sat by the wayside and wept as though his heart would 
 Then he rose. “I will go to the moor,” he said, “and look for the tree on which I found my harp, and that will be my last resting-place, for surely my strength will carry me no farther.” So he tottered slowly on, calling, as he went, in a weak voice, “Chrysea, my Chrysea! are you here? I have sought you over the world since you left me, and now that I am old and like to die, I am come to seek you where we parted.”
 
 ===Chinese===
-随后他站起身来。“我要到荒原去，”他说，“去找那棵我拾到竖琴的树。那就是我最后的安息之地了——我的气力，必定撑不到更远的地方了。”他踉踉跄跄、慢慢走去，一路用微弱的声音唤着：“克丽西娅，我的克丽西娅！你在这儿吗？自从你离开我，我寻遍了全世界；如今我老了，快要死了，我回到我们分手的地方来寻你了。”
+随后他站起身来。“我要到荒野去，”他说，“去找那棵我拾到竖琴的树。那就是我最后的安息之地了——我的气力，必定撑不到更远的地方了。”他踉踉跄跄、慢慢走去，一路用微弱的声音唤着：“克丽西娅，我的克丽西娅！你在这儿吗？自从你离开我，我寻遍了全世界；如今我老了，快要死了，我回到我们分手的地方来寻你了。”
 
 ===Original===
 When he came upon the moor, he wondered again at the change of all the country round. He thought of the charred, blackened waste on which he had stood before, and now he looked with amazement at the golden gorse, the purple heather, so thick that he could scarcely pick his way amongst it.
@@ -1036,7 +1036,7 @@ When he came upon the moor, he wondered again at the change of all the country r
 “It is a beautiful place now,” he said, “but I liked it better years ago, deserted and desolate though it was, for my Chrysea was here.”
 
 ===Chinese===
-他走上荒原，又惊讶于四野的巨变。他想起先前自己站过的那片焦黑的荒地；如今眼前却是金雀花和紫石楠，开得那样繁盛，他几乎无从下脚，只能惊叹。
+他走上荒野，又惊讶于四野的巨变。他想起先前自己站过的那片焦黑的荒地；如今眼前却是金雀花和紫石楠，开得那样繁盛，他几乎无从下脚，只能惊叹。
 
 “如今这地方真美，”他说，“可我更喜欢它多年前的模样，尽管那时它荒凉冷落——因为我的克丽西娅在过这里。”
 
@@ -1498,7 +1498,7 @@ Michael raised the glass and looked at them through it, and then he almost shout
 
 王子谢过巫师，接过玻璃，道了声“再会”，便离开那间亮得出奇的屋子，走下黑楼梯，重新站到外面山上。头顶上一方黑黢黢的天空，缀满了亮晶晶的星。
 
-迈克尔举起玻璃，隔着它望群星，险些惊呼出声——星星们看去奇妙极了，像一颗颗各色的宝石：绿的，蓝的，黄的，粉的。南边有一颗深红的，红得像一朵燃烧的血红玫瑰，迈克尔知道，那正是他必须跟随的星。
+迈克尔举起玻璃，隔着它望群星，险些惊呼出声——星星们看去奇妙极了，像一颗颗各色的宝石：绿的，蓝的，黄的，粉的。南边有一颗深红的，红得深沉发亮，像一朵血红的玫瑰，迈克尔知道，那正是他必须跟随的星。
 
 ===Original===
 Then he looked back towards his father’s palace. “Farewell,” he said; “some day I will return, and bring with me my Princess Joan.” So he set off, and journeyed and journeyed, till he had reached towns and villages which he had never seen before. All that night he travelled while the stars shone, and he could see the rosy star to follow. But when the stars grew pale, and the sun rose, and people began to wake up and turn to their work, he lay down under a tree and slept soundly. When he woke the day was almost done, and the sun was sinking. So he went to a little town near and bought food, and rested till again the stars shone in the sky. Then he rose and went on all night, still following the crimson star. So passed many days and nights, and he journeyed through strange lands, and his heart sank when he thought, “So may I wander all round the world, and come no nearer to the star, or to the castle where they keep the heart of my poor Joan.”
@@ -1506,7 +1506,7 @@ Then he looked back towards his father’s palace. “Farewell,” he said; “s
 At last he came to the seashore, and in front of him lay a great cold sea, and beyond it he saw no sign of land. But the star shone right over it, and he knew that he must cross, if he still would follow it. It was in the evening, the sun had set, but some fishermen still remained on the beach, resting beside their boats. Michael went up to them, and taking some money from his pocket, asked for how much they would sell him one of their boats.
 
 ===Chinese===
-他回头望了望父亲的宫殿。“别了，”他说，“总有一天我要回来，带着我的琼公主一起回来。”于是他动身了，走啊走啊，走到一个个从未见过的城镇和村庄。星光照着，他就赶路，望得见那颗玫瑰色的星在前面引着。星星淡了，太阳升起来，人们醒来开始干活了，他便在树下一躺，酣睡一场。醒来时天色将尽，日头西沉，他便到附近小镇上买了吃食，歇到星星重新上天，再起身走一整夜，仍旧跟着那颗深红的星。这样过了许多天许多夜，他走过一片片陌生的地方。他心往下沉，暗想：“没准儿我就这样绕着世界流浪，却离那颗星越来越远，离那座关着我可怜的琼的心的城堡，也越来越远。”
+他回头望了望父亲的宫殿。“别了，”他说，“总有一天我要回来，带着我的琼公主一起回来。”于是他动身了，走啊走啊，走到一个个从未见过的城镇和村庄。星光照着，他就赶路，望得见那颗玫瑰色的星在前面引着。星星淡了，太阳升起来，人们醒来开始干活了，他便在树下一躺，酣睡一场。醒来时天色将尽，日头西沉，他便到附近小镇上买了吃食，歇到星星重新上天，再起身走一整夜，仍旧跟着那颗深红的星。这样过了许多天许多夜，他走过一片片陌生的地方。他心往下沉，暗想：“没准儿我就这样绕着世界流浪，却离那颗星一点也没更近，离那座关着我可怜的琼的心的城堡，也一点没更近。”
 
 末了，他来到海边。面前横着一片浩大冰冷的海，海那边看不见一丝陆地的影子。可那颗星正悬在海的上空，他知道，只要还想跟着它，就得渡过去。那时正是傍晚，太阳落了，海滩上还留着几个渔夫，在船边歇息。迈克尔走上前去，从口袋里掏出些钱，问他们肯要多少钱，卖他一条船。
 
@@ -1524,7 +1524,7 @@ At this the men looked surprised, and one of them said, “Why do you wish to bu
 Michael steered his boat to shore, and stepped from it, and looked about for some way by which he could cross the moat, and try for entrance to the castle. Then he saw a little hut near, and beside it lay an old man apparently fast asleep. He was small and dark, and his face was gray and wrinkled as a monkey’s, and he had no hair on his head. Close beside him coiled up was a large snake, also asleep. Michael stood watching them both, afraid to wake them, when, without a word, the gray man raised his head, and opening a pair of dull, gray eyes, fixed them on him. Still he did not speak, and at last the Prince, growing impatient, went up to him and said, “Friend, I beg you to tell me how I am to enter the castle; or if you have the key, to give it to me.”
 
 ===Chinese===
-迈克尔把船掌到岸边，跨下来，四下张望，想找条道过那道壕沟，进城堡里试试。他看见近旁有一间小茅屋，屋边躺着一个老人，看样子睡得正酣。老人生得又矮又黑，一张灰脸皱巴巴的，像猴子的一样，头上没有一根头发。紧挨着他，盘着一条大蛇，也睡着。迈克尔站在一旁望着这一人一蛇，不敢惊动。忽然，那灰色的人一言不发地抬起头来，睁开一双昏沉沉的灰眼睛，直勾勾盯住了他。他仍旧不说话。王子等得急了，末了走上前去，说：“朋友，求您告诉我，怎样才能进那座城堡；您若是有钥匙，就把它给我吧。”
+迈克尔把船掌到岸边，跨下来，四下张望，想找条道过那道壕沟，进城堡里试试。他看见近旁有一间小茅屋，屋边躺着一个老人，看样子睡得正酣。老人生得又矮又黑，一张灰脸皱巴巴的，像猴子的一样，头上没有一根头发。紧挨着他，盘着一条大蛇，也睡着。迈克尔站在一旁望着这一人一蛇，不敢惊动。忽然，那灰衣老人一言不发地抬起头来，睁开一双昏沉沉的灰眼睛，直勾勾盯住了他。他仍旧不说话。王子等得急了，末了走上前去，说：“朋友，求您告诉我，怎样才能进那座城堡；您若是有钥匙，就把它给我吧。”
 
 ===Original===
 On this the old man answered, “I have the key, and no one can enter without my leave. What will you give me for it?”
@@ -2118,7 +2118,7 @@ The hedge-sparrow flew to the raven’s side and whispered in his ear, “Please
 “On thinking it over,” said the donkey, “I have come to the conclusion that three pieces of gold are really a great deal too much to give for having a few flies driven away. You must have known that I was only joking when I said it, but I will let you have two, though I consider that it is much more than the job was worth;” and the donkey turned again to the pedlar, saying, “Now, good sir, your two pieces of gold, if you please.”
 
 ===Chinese===
-“我细细掂量过了，”驴说，“得出的结论是：为赶几只苍蝇便付三枚金币，实在太多太多。我说那话时你该如何道，我不过是闹着玩罢了。不过两枚我可以给你——虽说依我看，这活计远远值不上这么多。”说罢，驴又转向小贩，道：“好啦，好心的先生，请把你那两枚金币给我吧。”
+“我细细掂量过了，”驴说，“得出的结论是：为赶几只苍蝇便付三枚金币，实在太多太多。我说那话时你早该知道，我不过是闹着玩罢了。不过两枚我可以给你——虽说依我看，这活计远远值不上这么多。”说罢，驴又转向小贩，道：“好啦，好心的先生，请把你那两枚金币给我吧。”
 
 ===Original===
 “In a moment,” said the pedlar, and turning to the hedge-sparrow, said, “I really must have the money for the blanket at once.”
@@ -2192,7 +2192,7 @@ The mayor did not heed them much, but he eyed the pedlar’s pack, and at length
 “I am convinced that you are a set of good-for-nothing fellows, and one is quite as bad as the other, so I order that the pedlar be locked up in the prison, that the donkey be soundly well thrashed, and that the raven and the hedge-sparrow both have their tail-feathers pulled out, and then be turned out of the town. As for the blanket, it seems to me to be the only good thing in the whole matter, and as I cannot allow you to keep the cause of such a disturbance, I will take it for myself. Beadle, lead the prisoners away.”
 
 ===Chinese===
-“我算看明白了，你们是一伙百无一用的家伙，一个跟一个一样坏。因此我判：小贩关进监狱；驴给我结结实实打一顿；渡鸦和篱雀都拔掉尾巴上的羽毛，然后赶出城去。至于那条毯子嘛——依我看，它是这整桩事情里唯一的好东西；这场祸事的根苗，我不能留给你们，我就自己收下了。差役，把犯人带下去。”
+“我算看明白了，你们是一伙百无一用的家伙，一个跟一个一样坏。因此我判：小贩关进监狱；驴给我结结实实打一顿；渡鸦和篱雀都拔掉尾巴上的羽毛，然后赶出镇去。至于那条毯子嘛——依我看，它是这整桩事情里唯一的好东西；这场祸事的根苗，我不能留给你们，我就自己收下了。差役，把犯人带下去。”
 
 ===Original===
 So the beadle did as he was told, and the pedlar was locked up for many days in the prison.
@@ -2228,7 +2228,7 @@ The raven and the hedge-sparrow hopped out of the town by different roads, and b
 The hedge-sparrow was quite crestfallen, and could scarcely keep from tears. “It all comes of my being so taken in by that raven,” he sighed. “But I should have known that these large birds are never honest. In future I will be wise, and never make a bargain with anything bigger or stronger than myself.”
 
 ===Chinese===
-篱雀垂头丧气，几乎忍不住要掉泪。“都怪我太信那只渡鸦，才落到这步田地，”它叹道，“可我早该如何道，这些大个儿的鸟就没有老实的。往后我要学乖了，凡是比我大、比我强的，一概不同它们做买卖。”
+篱雀垂头丧气，几乎忍不住要掉泪。“都怪我太信那只渡鸦，才落到这步田地，”它叹道，“可我早该知道，这些大个儿的鸟就没有老实的。往后我要学乖了，凡是比我大、比我强的，一概不同它们做买卖。”
 
 ## The Bread of Discontent / 不满面包
 
@@ -2552,7 +2552,7 @@ The baker mended the oven, and from that time forth his bread was just like othe
 Old King Roland lay upon his deathbed, and as he had no son to reign after him he sent for his three nephews, Aldovrand, Aldebert, and Alderete, and addressed them as follows:—
 
 ===Chinese===
-老国王罗兰（Roland）躺在临终的病榻上。他身后没有儿子继位，便把三个侄儿召到跟前——阿尔多夫兰德（Aldovrand）、阿尔德贝特（Aldebert）和阿尔德雷特（Alderete）——对他们说道：
+老罗兰国王（King Roland）躺在临终的病榻上。他身后没有儿子继位，便把三个侄儿召到跟前——阿尔多夫兰德（Aldovrand）、阿尔德贝特（Aldebert）和阿尔德雷特（Alderete）——对他们说道：
 
 ===Original===
 “My dear nephews, I feel that my days are now drawing to an end, and one of you will have to be King when I am dead. But there is no pleasure in being King. My people have been difficult to govern and never content with what I did for them, so that my life has been a hard one, and though I have watched you all closely, still I know not, which is most fit to wear the crown; so my wish is that you should each try it in turn. You, Aldovrand, as you are the oldest, shall be King first, and if you reign happily, all well and good; but if you fail, let Aldebert take your place; and if he fail, let him give it up to Alderete, and then you will know which is the best fitted to govern.”
@@ -2566,7 +2566,7 @@ On this the three young men all thanked their uncle, and each one declared that 
 So now Aldovrand was to be King, and he was crowned, and there were great rejoicings everywhere.
 
 ===Chinese===
-三个年轻人听了，都向伯父道谢，个个表示定当竭尽全力。不久，老国王罗兰驾崩，以极隆重的典礼下了葬。
+三个年轻人听了，都向伯父道谢，个个表示定当竭尽全力。不久，老罗兰国王驾崩，以极隆重的典礼下了葬。
 
 于是轮到阿尔多夫兰德做国王了。他行了加冕礼，举国上下一片欢腾。
 
@@ -2612,7 +2612,7 @@ But next morning there came the Commander-in-Chief and the Lord High Admiral, as
 “Here, let one of my cousins be King, for I will not bear this longer. It is much more trouble than it is worth, so Aldebert or Alderete may try it and see how they like it, but as for me, I have had enough of it,” and he ran downstairs and out of the palace door, leaving the Prime Minister and the Chancellor and the General and Admiral staring at each other in dismay.
 
 ===Chinese===
-“拿去，叫我哪个堂弟来做国王吧，这差事我再也受不了啦！操心受累，实在不值——阿尔德贝特也好，阿尔德雷特也好，谁来试试尝尝滋味。至于我嘛，可受够了。”说完他奔下楼梯，冲出宫门，撇下首相、宰相和将军、海军大臣，四个人面面相觑，惊惶失色。
+“拿去，叫我哪个堂弟来做国王吧，这差事我再也受不了啦！操心受累，实在不值——阿尔德贝特也好，阿尔德雷特也好，谁来试试尝尝滋味。至于我嘛，可受够了。”说完他奔下楼梯，冲出宫门，撇下首相、宰相和总司令、海军大臣，四个人面面相觑，惊惶失色。
 
 ===Original===
 Aldovrand walked out of the town unnoticed, and turned towards the country, whistling cheerily to himself. When he had gone some way in the fields, he came to a farmhouse, and in a meadow near, the farmer stood talking to his men. Aldovrand went straight up to him, and, touching his hat, asked if he could give him any work.
@@ -2874,7 +2874,7 @@ He went out of the back door, and ran, and ran, and ran, till he had left the to
 The sweep looked surprised, but said, “Yes, Alderete could go with him if he chose, and as he was now going on to the farmhouses, on the road, to sweep the chimneys, he could begin at once.” So Alderete went with the sweep, carrying some of his brooms for him.
 
 ===Chinese===
-扫烟囱的满脸讶异，可还是说：“行啊，阿尔德雷特愿意的话就跟他走；他这会儿正要沿路去各家农舍扫烟囱，阿尔德雷特马上就能上手。”于是阿尔德雷特跟扫烟囱的走了，还替他扛了几把扫帚。
+扫烟囱的满脸讶异，可还是说，行啊，阿尔德雷特愿意的话就跟他走；他这会儿正要沿路去各家农舍扫烟囱，阿尔德雷特马上就能上手。于是阿尔德雷特跟扫烟囱的走了，还替他扛了几把扫帚。
 
 ===Original===
 After a time the people outside the palace grew quiet, when they heard that the King would not interfere with them further. And when all was again still, the Prime Minister and Chancellor went to seek the King, but he was nowhere to be found in the palace.
@@ -2932,7 +2932,7 @@ Then the Prime Minister and Chancellor begged him to leave his pots, and come ba
 “Then what can we do?” cried the Prime Minister, “for we don’t know where Alderete has gone.”
 
 ===Chinese===
-“才不呢。去问我那两个堂兄弟吧，他们都比我聪明得多。做国王我实在一窍不通，可锡匠我倒当得满像样，而且我喜欢这行当得多啦。”
+“才不呢。去问我那两个堂兄弟吧，他们都比我聪明得多。做国王我实在一窍不通，可锡匠我倒当得蛮像样，而且我喜欢这行当得多啦。”
 
 “那我们可怎么办呢？”首相嚷道，“阿尔德雷特去了哪儿，我们也不知道哇。”
 
@@ -3215,8 +3215,6 @@ When the Princess saw him, she plunged into the water and swam to where the chil
 
 ===Chinese===
 “这下好了，”他说着，把她拥进怀里，“你想知道的一切，我都教你。”说着他把她曳入水中，她便死去了。
-
----
 
 ===Original===
 The Kings servants found her lying on the shore, with her face white and her lips cold, but smiling as they had never smiled before, and her face was very calm. They carried her home, and she was laid out in great state, covered with gold and silver.

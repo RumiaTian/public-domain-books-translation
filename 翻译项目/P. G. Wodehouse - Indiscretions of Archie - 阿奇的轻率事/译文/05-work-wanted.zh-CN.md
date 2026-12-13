@@ -1,4 +1,4 @@
-## IV Work Wanted / 四 找工作
+## IV Work Wanted / IV 找工作
 
 ===Original===
 It seemed to Archie, as he surveyed his position at the end of the first month of his married life, that all was for the best in the best of all possible worlds. In their attitude towards America, visiting Englishmen almost invariably incline to extremes, either detesting all that therein is or else becoming enthusiasts on the subject of the country, its climate, and its institutions. Archie belonged to the second class. He liked America and got on splendidly with Americans from the start. He was a friendly soul, a mixer; and in New York, that city of mixers, he found himself at home. The atmosphere of good-fellowship and the openhearted hospitality of everybody he met appealed to him. There were moments when it seemed to him as though New York had simply been waiting for him to arrive before giving the word to let the revels commence.
@@ -26,7 +26,7 @@ Archie, a true philosopher, bore this hostility with fortitude, but it worried L
 ===Chinese===
 「别叫我老兄！」布鲁斯特先生低吼道。
 
-「好嘞，老同伴！」阿奇和气道。
+「好嘞，老伙伴！」阿奇和气道。
 
 阿奇是个名副其实的哲人，把这份敌意坚忍地扛了下来，可露西尔（Lucille）却犯了愁。
 
@@ -124,7 +124,7 @@ Mr. Wheeler consumed eight fried potatoes in quick succession. He was an able t
 
 「而且只要外面看起来像在干活，干什么你都不挑？」
 
-「天底下什么事都行，老兄，天底下什么事都行。」
+「天底下什么事都行，小老弟，天底下什么事都行。」
 
 「那就来给我正在画的一幅画当模特吧，」J. B. 惠勒说，「是给一本杂志画的封面。你正是我要的模特，我按行情付你钱。干不干？」
 

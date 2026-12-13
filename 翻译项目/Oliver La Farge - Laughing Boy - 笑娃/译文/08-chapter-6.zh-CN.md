@@ -132,7 +132,7 @@ She thought she had stood for twenty years with a rifle pointed at her breast. H
 I am like Natinesthani and the magician’s daughter, he thought, but I have no sacred tobacco. I have just myself and my bow. I wonder what medicine will she give me? I shall make a bracelet that is like her walking; she is silver strong as iron. When I have horses again, we must both come back to T’o Tlakai. There is good water in Tseya Kien canyon, that is the place for our hogan.
 
 ===Chinese===
-我就像纳蒂内斯塔尼（Natinesthani）和那巫师的女儿，他想，只是我没有神烟。我有的只是我自己和我的弓。不知道她会给我什么药？我要打一只手镯，打得像她走路的样子；她是银子，却硬得像铁。等我再有了马，我们俩一定要回特奥·特莱凯去。特塞亚基恩峡谷（Tseya Kien）里有好水，我们的霍根屋就该安在那儿。
+我就像纳蒂内斯塔尼（Natinesthani）和巫师之女，他想，只是我没有神烟。我有的只是我自己和我的弓。不知道她会给我什么药？我要打一只手镯，打得像她走路的样子；她是银子，却硬得像铁。等我再有了马，我们俩一定要回特奥·特莱凯去。特塞亚基恩峡谷（Tseya Kien）里有好水，我们的霍根屋就该安在那儿。
 
 ===Original===
 He rolled a cigarette. The freshness would leave the air soon. Already he felt tired.
@@ -304,7 +304,7 @@ She did not quite know why she obeyed so immediately. He took off saddle and bri
 She knew by the sun that he had not been gone over half an hour, but it seemed more than she could stand to wait longer. Her feelings alarmed her; was she falling in love? She saw him rounding a butte, trotting, driving two more ponies ahead of him. This, she thought, was madness. Truly, she must take him in hand. She rose as he drew near.
 
 ===Chinese===
-她凭日头知道他走了还不到半个钟头，可再等下去，她觉得自己就受不住了。这份心事叫她自己吃惊：她莫不是在坠入情网？她望见他绕过一座孤丘，小跑着，前头还赶着两匹马。这简直是疯了，她想。说真的，她得把他拿在手里管起来。他走近时，她站起身。
+她凭日头知道他走了还不到半个钟头，可再等下去，她觉得自己就受不住了。这份心事叫她自己吃惊：她莫不是在坠入情网？她望见他绕过一座方山，小跑着，前头还赶着两匹马。这简直是疯了，她想。说真的，她得把他拿在手里管起来。他走近时，她站起身。
 
 ===Original===
 “What have you done? American Chief will put you in jail.”
@@ -316,7 +316,7 @@ She knew by the sun that he had not been gone over half an hour, but it seemed m
 “No; it is all right. That man”﻿—he gestured toward the butte﻿—“I did not hurt him much; besides, he is a Pah-Ute. He took this horse from my brother last year. He is bad, that one. He lives up beyond Oljeto. I saw him at the dance. Now I have something, to come with you. He was a bad shot, look.”
 
 ===Chinese===
-“不怕；没事的。那个人”——他朝那座孤丘一指——“我没怎么伤着他；再说，他是个派尤特人（Pah-Ute）。去年他从我兄弟手里抢走了这匹马。那家伙不是个好东西。他住在奥尔赫托（Oljeto）再往上去的地方。我在舞会上见过他。这下我手里总算有点东西，好来投奔你了。他那枪法不济，你瞧。”
+“不怕；没事的。那个人”——他朝那座方山一指——“我没怎么伤着他；再说，他是个派尤特人（Pah-Ute）。去年他从我兄弟手里抢走了这匹马。那家伙不是个好东西。他住在奥尔赫托（Oljeto）再往上去的地方。我在舞会上见过他。这下我手里总算有点东西，好来投奔你了。他那枪法不济，你瞧。”
 
 ===Original===
 He showed her proudly a long, shallow scratch on his forearm.
@@ -390,7 +390,7 @@ The town of Los Palos shimmered in the heat. A lot of adobe houses and frame sha
 A few yards of concrete and some blistered paint made a gesture of civic pride at the railroad’s edge. A two-story hotel, compounding Spanish mission with cubism, was a monument of the railroad’s profitable beneficence. From a rise where the trail crossed the railroad track, a little way to the west, it all compounded into a picture; the dejected town with its dominant hotel-station, the green strip behind it, yellow-grey sand, and farther, dancing buttes in the mirage.
 
 ===Chinese===
-铁路边上，几码长的水泥地和几片起了泡的油漆，算是摆出一点市民的自豪。一座两层旅馆，西班牙传教式掺和着立体派，是铁路一本万利的善举纪念碑。从小道跨过铁道的一处高坡上，略偏西望过去，这一切合成为一幅画：蔫头耷脑的镇子，压镇的旅馆兼车站，镇子背后那条绿地，黄灰色的沙地，再远处，海市蜃楼里翩然舞动的孤丘。
+铁路边上，几码长的水泥地和几片起了泡的油漆，算是摆出一点市民的自豪。一座两层旅馆，西班牙传教式掺和着立体派，是铁路一本万利的善举纪念碑。从小道跨过铁道的一处高坡上，略偏西望过去，这一切合成为一幅画：蔫头耷脑的镇子，压镇的旅馆兼车站，镇子背后那条绿地，黄灰色的沙地，再远处，海市蜃楼里翩然舞动的方山。
 
 ===Original===
 Laughing Boy’s attention was divided. “Do these iron paths run all the way to Washindon? That is a beautiful place; there must be much water there. I have never seen so many houses; how many are there? Five hundred? I should like to go there. Are there many trading posts, or just one? Those are rich fields. Can one come here and see the iron-fire-drives?” He silenced himself, ashamed at having shown himself so carried away.
@@ -420,7 +420,7 @@ Laughing Boy’s attention was divided. “Do these iron paths run all the way t
 They gave the town a wide berth, trotting east past the end of the irrigated land along a trail between two buttes. About three miles farther on, where the clay walls widened again to face the southern desert, an adobe shack stood in the shadow of one wall. Behind it a tiny spring leaked out. Here they dismounted.
 
 ===Chinese===
-他们远远避开镇子，策着小跑往东，走过灌溉地的尽头，沿一条夹在两座孤丘之间的小道前行。再往前约莫三英里，泥壁又豁然张开，面朝南方的大漠，一座土坯棚屋立在其中一面崖壁的荫里。屋后有一眼小泉渗出水来。他们在这里下了马。
+他们远远避开镇子，策着小跑往东，走过灌溉地的尽头，沿一条夹在两座方山之间的小道前行。再往前约莫三英里，泥壁又豁然张开，面朝南方的大漠，一座土坯棚屋立在其中一面崖壁的荫里。屋后有一眼小泉渗出水来。他们在这里下了马。
 
 ===Original===
 “But this is not a hogan, it is a house. Did an American make it?”
@@ -510,7 +510,7 @@ He thought that something was wrong. Her face was too blank. “Not all missiona
 Her strange, pensive smile troubled him. He thought how beautiful she was. He thought again of the magician’s daughter. He did not care what bad magic she might do to him; just she was worth all other things.
 
 ===Chinese===
-她那古怪而若有所思的笑叫他心乱。他想她有多美。他又想起那巫师的女儿。哪怕她要对他使什么邪法，他都不在乎；单是她这个人，就抵得过世上其余的一切。
+她那古怪而若有所思的笑叫他心乱。他想她有多美。他又想起巫师之女。哪怕她要对他使什么邪法，他都不在乎；单是她这个人，就抵得过世上其余的一切。
 
 ===Original===
 Sprawled out on his saddle-blanket, he watched as she brought food from the house and began to prepare it. Her movements were like grass in the wind. He eyed a banquet of luxury﻿—canned goods, tomatoes, fruit.

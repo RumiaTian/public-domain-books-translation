@@ -171,9 +171,10 @@ Carrington came in. “What have you been doing at the Capitol?” asked Madelei
 
 “I will, and Carrington, and my Pennsylvania Senator. That will do nobly. Remember, Welckley’s, Saturday at seven.”
 ===Chinese===
+
 “那么，”李夫人迟疑着应道，“要是您请到了克林顿夫人，您妹妹又在场的话，兴许——还有谁？”
 
-“宾容您自个儿定。”
+“宾客您自个儿定。”
 
 “我谁也不认识。”
 

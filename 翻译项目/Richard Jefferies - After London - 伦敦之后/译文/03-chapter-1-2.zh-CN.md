@@ -76,7 +76,7 @@ Some few lions, tigers, bears, and other animals did indeed escape, together wit
 In the castle yard at Longtover may still be seen the bones of an elephant which was found dying in the woods near that spot.
 
 ===Chinese===
-走兽既已写到这里，林中的飞禽本不必再费笔墨——人人都知道它们并非从来就是野的，而且的确可以拿来同我们围场里养的家禽一比。诸如灌丛母鸡、林火鸡、加莱纳鸡（galenae）、孔雀、白鸭与白鹅，如今虽野得像鹰一样，却尽人皆知，它们都曾是被驯养的。
+走兽既已写到这里，林中的飞禽本不必再费笔墨——人人都知道它们并非从来就是野的，而且的确可以拿来同我们围场里养的家禽一比。诸如林鸡、林火鸡、加莱纳鸡（galenae）、孔雀、白鸭与白鹅，如今虽野得像鹰一样，却尽人皆知，它们都曾是被驯养的。
 
 在极为古老的年代，无数苑囿和猎苑里养着赤鹿与黇鹿，它们逸出之后，有如此广袤的土地可供不受侵扰地漫游，便一路繁衍，至今多得已无法计数，我亲眼见过一千头聚在一处。据我所知，就在这四十年间，狍子也从极北之地南下，如今林中便有了三种鹿。在它们之前，松貂（pine-marten）也从同一方向迁来，虽还不常见，据信正在增多。大变（the change）发生后的头几年，人们一度担忧，那些作为珍奇之物圈在兽苑里的外来猛兽会繁衍开来、盘踞林中。但这样的事并未发生。
 

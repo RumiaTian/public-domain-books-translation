@@ -1,10 +1,10 @@
-## XXII
+## XXII / 第二十二章
 
 ===Original===
 Steadily they came over from the town, dunning Iden and distracting Amaryllis in her garret. She heard the heavy footsteps on the path to the door, the thump, thump with the fist (there was neither knocker nor bell, country fashion); more thumping, and then her mother's excuses, so oft repeated, so wearisome, so profitless. "But where is he?" the creditor would persist. "He's up at the Hayes," or "He's gone to Green Hills." "Well, when will he be in?" "Don't know." "But I wants to know when this yer little account is going to be settled." Then a long narration of his wrongs, threats of "doing summat," i.e. summoning, grumble, grumble, and so slow, unwilling steps departing.
 
 ===Chinese===
-债主们一个接一个从镇上过来，催逼艾登（Iden），搅得阁楼上的阿玛丽莉斯（Amaryllis）心神不宁。她听见通往门口的小路上沉重的脚步声，拳头砰砰地擂门（乡下既没门环也没门铃）；擂得更响了，接着是母亲一遍又一遍的推托之词，那么令人厌倦，那么徒劳。"可他在哪儿？"债主总是追问。"他在海斯（Hayes），"或者"他去绿丘（Green Hills）了。" "那他什么时候回来？" "不知道。" "可我倒想知道这笔小账什么时候能了结。"然后便是长长一通倾诉冤屈、威胁要"做点什么"——也就是发传票——嘟嘟囔囔，嘟嘟囔囔，终于拖着不情愿的沉重脚步离去。
+债主们一个接一个从镇上过来，催逼艾登（Iden），搅得阁楼上的阿玛丽莉斯（Amaryllis）心神不宁。她听见通往门口的小路上沉重的脚步声，拳头砰砰地擂门（乡下既没门环也没门铃）；擂得更响了，接着是母亲一遍又一遍的推托之词，那么令人厌倦，那么徒劳。“可他在哪儿？”债主总是追问。“他在海斯（Hayes），”或者“他去绿丘（Green Hills）了。” “那他什么时候回来？” “不知道。” “可我倒想知道这笔小账什么时候能了结。”然后便是长长一通倾诉冤屈、威胁要“做点什么”——也就是发传票——嘟嘟囔囔，嘟嘟囔囔，终于拖着不情愿的沉重脚步离去。
 
 ===Original===
 Very rude men came down from the villages demanding payment in their rough way—a raw, crude way, brutally insulting to a lady. Iden had long since exhausted his credit in the town; neither butcher, baker, draper, nor anyone else would let them have a shilling's-worth until the shilling had been placed on the counter. He had been forced lately to deal with the little men of the villages—the little butcher who killed once a fortnight; the petty cottagers' baker, and people of that kind. Inferior meat and inferior bread on credit first; coarse language and rudeness afterwards.
@@ -22,49 +22,49 @@ One day, the village baker, having got inside the door as Mrs. Iden incautiously
 "Mr. Iden will send it up," said her mother.
 
 ===Chinese===
-"艾登先生会送上去的，"她母亲说。
+“艾登先生会送上去的，”她母亲说。
 
 ===Original===
 "Oh, he'll send it up. When will he send it up?"
 
 ===Chinese===
-"噢，他会送上去的。什么时候送？"
+“噢，他会送上去的。什么时候送？”
 
 ===Original===
 "He'll send it up."
 
 ===Chinese===
-"他会送上去的。"
+“他会送上去的。”
 
 ===Original===
 "He've a' said that every time, but it beant come yet. You tell un I be come to vetch it."
 
 ===Chinese===
-"他每回都这么讲，可到现在也没送来。你告诉他我是来拿的。"
+“他每回都这么讲，可到现在也没送来。你告诉他我是来拿的。”
 
 ===Original===
 "Mr. Iden's not in."
 
 ===Chinese===
-"艾登先生不在家。"
+“艾登先生不在家。”
 
 ===Original===
 "I'll bide till he be in."
 
 ===Chinese===
-"我等他回来。"
+“我等他回来。”
 
 ===Original===
 "He'll only tell you he'll send it up."
 
 ===Chinese===
-"他只会跟你说他会送上去的。"
+“他只会跟你说他会送上去的。”
 
 ===Original===
 "I'll bide and see un. You've served I shameful. It's nothing but cheating—that's what I calls it—to have things and never pay for um. It's cheating."
 
 ===Chinese===
-"我等着见他。你们对我太不像话了。拿了东西从来不付钱——这就是我所说的——骗人。就是骗人。"
+“我等着见他。你们对我太不像话了。拿了东西从来不付钱——这就是我所说的——骗人。就是骗人。”
 
 ===Original===
 Amaryllis tore downstairs, flushed with passion.
@@ -76,7 +76,7 @@ Amaryllis tore downstairs, flushed with passion.
 "How dare you say such a thing? How dare you insult my mother? Leave the house this moment!"
 
 ===Chinese===
-"你怎么敢说这种话？你怎么敢侮辱我母亲？立刻给我出去！"
+“你怎么敢说这种话？你怎么敢侮辱我母亲？立刻给我出去！”
 
 ===Original===
 And with both hands she literally pushed the man, unwilling, but not absolutely resisting, outside, grumbling as he moved that he never insulted nobody, only asked for his money.
@@ -112,19 +112,19 @@ The truth was he could not help himself; violence would have availed nothing. Bu
 Waller and Co., the tailor—he was his own Co.—walked over regularly once a week; very civil and very persistent, and persistent in vain. How he came to be a creditor was not easy to see, for Iden's coat was a pattern of raggedness, his trousers bare at the knee, and his shabby old hat rotten. But somehow or other there was a five-pound account two years overdue.
 
 ===Chinese===
-裁缝沃勒公司（Waller and Co.）——他既是沃勒也是那个"公司"——每周雷打不动地来一趟；态度十分客气，但也十分执着，只是执着也白搭。很难看出他怎么会是债主，因为艾登的外套破得堪称典范，裤子膝盖处露着肉，那顶破旧的老帽子都快烂了。但不知怎的，有一笔五英镑的账已经拖了两年。
+裁缝沃勒公司（Waller and Co.）——他既是沃勒也是那个“公司”——每周雷打不动地来一趟；态度十分客气，但也十分执着，只是执着也白搭。很难看出他怎么会是债主，因为艾登的外套破得堪称典范，裤子膝盖处露着肉，那顶破旧的老帽子都快烂了。但不知怎的，有一笔五英镑的账已经拖了两年。
 
 ===Original===
 Cobb, the butcher at Woolhorton, got off his trap as he went by, at least twice a week, to chivey Iden about his money. Though he would not let them have a mutton chop without payment, whenever there was five shillings to spare for meat it was always taken into his shop, as it was better to have good meat there, if you had to pay cash for meat, than inferior in the village. One day, Amaryllis was waiting for some steak, side by side with a poor woman, waiting for scraps, while Cobb served a grand lady of the town. "Yes, m'm—oh, yes, m'm, certainly, m'm," bows, and scrapes, and washing of hands, all the obsequiousness possible. When the fine lady had gone, "Lar, Mr. Cobb," says the poor woman, "how different you do speak to *they* to what you do speak to *me*."
 
 ===Chinese===
-伍尔霍顿（Woolhorton）的肉铺老板科布（Cobb），每次路过至少要下两次马车来纠缠艾登讨钱。虽然他不肯赊一块羊排给人，但只要手头攒出五先令买肉，总归要送到他店里去，因为既然买肉非付现金不可，在他那儿买好肉总比在村里买差肉强。有一天，阿玛丽莉斯在等一块牛排，身旁一个穷妇人在等碎肉，科布正伺候着镇上的一位贵妇人。"好的，夫人——噢，好的，夫人，当然，夫人，"鞠躬、哈腰、洗手，极尽谄媚之能事。贵妇人走后，"哎呀，科布先生，"那穷妇人说，"你跟*她们*说话跟跟我说话，可真是天壤之别啊。"
+伍尔霍顿（Woolhorton）的肉铺老板科布（Cobb），每次路过至少要下两次马车来纠缠艾登讨钱。虽然他不肯赊一块羊排给人，但只要手头攒出五先令买肉，总归要送到他店里去，因为既然买肉非付现金不可，在他那儿买好肉总比在村里买差肉强。有一天，阿玛丽莉斯在等一块牛排，身旁一个穷妇人在等碎肉，科布正伺候着镇上的一位贵妇人。“好的，夫人——噢，好的，夫人，当然，夫人，”鞠躬、哈腰、洗手，极尽谄媚之能事。贵妇人走后，“哎呀，科布先生，”那穷妇人说，“你跟*她们*说话跟跟我说话，可真是天壤之别啊。”
 
 ===Original===
 "Oh, yes," replied Cobb, not in the least abashed at having one manner for the poor and another for the rich. "Yes, you see, these ladies they require such a deal of *homage*."
 
 ===Chinese===
-"噢，是啊，"科布应道，对穷人一副面孔、对富人另一副面孔这件事丝毫不觉难为情。"是啊，你看，这些太太们需要大量的*敬意*。"
+“噢，是啊，”科布应道，对穷人一副面孔、对富人另一副面孔这件事丝毫不觉难为情。“是啊，你看，这些太太们需要大量的*敬意*。”
 
 ===Original===
 There was a long bill at Beavan's the grooter's, but that was not much pressed, only a large blue letter about once a month, as Beavan had a very good profit out of them through the butter. Mrs. Iden made excellent butter, which had a reputation, and Beavan took it all at about half-price. If it had been sold to anyone else he would have insisted on payment. So, by parting with the best butter in the county at half-price, they got their tea and sugar without much dunning.
@@ -148,7 +148,7 @@ This woke up Iden for the moment. First there was a rummaging about in his old b
 Iden walked into Woolhorton, but all these preparations had so consumed the time that the bank was shut, the solicitor's offices closed, and there was no means of raising any money that evening. The son passed the father's doorstep—the worn stone step, ground by the generations of customers—he saw the light behind the blind in the little room where Grandfather Iden sat—he might, had he paused and listened, have heard the old man poke the fire, the twenty-thousand-guinea-man—the son passed on, and continued his lonely walk home, the home that held a bailiff.
 
 ===Chinese===
-艾登步行去了伍尔霍顿，但这一番准备耗尽了时间，银行已经关门，律师事务所也下班了，当晚再无任何途径筹到钱。他经过父亲家门口——那块被几代顾客的脚磨凹了的石阶——看见小屋里百叶窗后透出灯光，艾登爷爷（Grandfather Iden）正坐在里面——他若是停下脚步细听，也许能听见那位坐拥两万基尼的老人拨弄炉火的声音——但他继续往前走了，继续他孤独的归途，回到那个驻着法警的家。
+艾登步行去了伍尔霍顿，但这一番准备耗尽了时间，银行已经关门，律师事务所也下班了，当晚再无任何途径筹到钱。他经过父亲家门口——那块被几代顾客的脚磨凹了的石阶——看见小屋里百叶窗后透出灯光，艾登爷爷（Grandfather Iden）正坐在里面——他若是停下脚步细听，也许能听见那位坐拥两万几尼的老人拨弄炉火的声音——但他继续往前走了，继续他孤独的归途，回到那个驻着法警的家。
 
 ===Original===
 A makeshift bed had to be made up for the bailiff in the kitchen, and there he remained the night, and was up and had lit the fire for Luce the servant before she was down. The man was certainly very civil, but still there was the shock of it.

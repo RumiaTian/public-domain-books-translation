@@ -150,7 +150,7 @@ On hearing this all the elves gave a loud cheer. “You have got it,” they cri
 “With such a mind as that,” said another old lady elf solemnly, “one could rule countries or take cities.”
 
 ===Chinese===
-“有这样的头脑，”另一位精灵太太一本正经地说，“都能安邦，都能攻城呢。”
+“有这样的头脑，”另一位老精灵太太一本正经地说，“都能安邦，都能攻城呢。”
 
 ===Original===
 On this, the old elf who had made the suggestion bowed all round and smiled pleasantly, for he was a great favourite with the lady elves, and prided himself on his good manners.
@@ -402,7 +402,7 @@ Next morning she sprang up when the first rays of the sun shone in at the window
 “I never heard of such an absurd thing!” she sobbed. “Not to be able to see one’s own face in the glass. Either I must be very ill, or else something must be wrong with the glasses. And I dare not tell anyone, for fear they should laugh or think I’m going mad. But I think I’ll go down and tell Erick about it. He won’t laugh at me, at any rate.”
 
 ===Chinese===
-“我从来没听说过这么荒唐的事！”她抽抽搭搭地哭道，“自己的脸，镜子里竟照不见！要么我病得不轻，要么这些镜子出了毛病。可我又不敢告诉人，怕人家笑话，还当我疯了。不过我想，我还是下楼去，把这事告诉埃里克吧。无论如何，他是不会笑话我的。”
+“我从来没听说过这么荒唐的事！”她抽抽搭搭地哭道，“自己的脸，镜子里竟照不见！要么我病得不轻，要么这些镜子出了毛病。可我又不敢告诉人，怕人家笑话，还当我疯了。不过我想，我还是下村去，把这事告诉埃里克吧。无论如何，他是不会笑话我的。”
 
 ===Original===
 So she dressed as quickly as she could; but when she had to do her hair without seeing it she cried again till her eyes were red. She would not look in a glass all day, but when the evening came she went down the village to the cottage where Erick lived. She tapped at the door, and it was opened by Erick’s mother, who stood behind it with a pale face and red eyes.
@@ -576,7 +576,7 @@ When her face was healed she strolled to the water’s edge, and stood looking d
 “If Erick would only come back,” she said as she stood looking at the water, “I should not now be always thinking about my looks, as he talked to me; I would think of him instead.”
 
 ===Chinese===
-“埃里克要是能回来就好了，”她站在水边说，“他若是在身边同我说话，我就不会像现在这样，老想着自己的模样了；我会想着他。”
+“埃里克要是能回来就好了，”她站在水边说，“如今他若同我说话，我就不会再老想着自己的模样了；我会想着他。”
 
 ===Original===
 When the water elves heard her words, they flew to the wise old elf, and said—
@@ -790,7 +790,7 @@ She saw the party of riders coming across the bridge, and they were all splendid
 But none of the party noticed the two girls who stood at the cottage door, and the horses’ feet raised a cloud of dust, which flew into Zaire’s face, and she fell into a passion. “If that is all one gets, forsooth, for opening the gate for the King’s son,” she cried, “I will never do it again.” But Blanchelys stood at the door and watched the party of horsemen till they were quite out of sight, and then she sighed. “I would stand at the gate all day if he would only ride by once,” she said, and her cousin laughed at her scornfully. But when the royal party rode back, Blanchelys opened the gate, and stood and gazed at the King’s son as before, and when she returned into the cottage she wept silently, and when she slept at night she dreamed of the King’s son. Every day he came across the bridge on his snow-white horse as he rode to the hunt, and every day Blanchelys came out and opened the gates and gazed on his face; but he never noticed her, and she sighed as she turned again to the cottage. So the days passed, and Blanchelys grew thin and pale. Zaire laughed at her, and asked what ailed her. “If you lose all your good looks like that,” she said, “you will never get a husband.”
 
 ===Chinese===
-可这一队人马，谁也没有留意站在农舍门口的两个姑娘。马蹄扬起一片尘土，扑了扎伊尔一脸，她顿时大怒。“好啊，给国王的儿子开闸，原来就落得这么个报答！”她嚷道，“往后再也不干了。”布兰雪莉丝却站在门口，望着那队骑手直到完全看不见了，才叹了口气。“只要他能打这儿经过一回，我就是整天站在闸门口也甘心。”她说。扎伊尔听见了，嗤笑她。等王室一行猎罢回程，布兰雪莉丝又开了闸，照旧站在那儿凝望国王的儿子；回到农舍，她暗暗地哭，夜里睡着了，梦见的还是国王的儿子。他每天骑着雪白的马去行猎，每天打桥上过；布兰雪莉丝每天出来开闸，望着他的脸，可他从来不曾留意她，她只好叹着气转回屋去。就这样一天天过去，布兰雪莉丝瘦了，也白了。扎伊尔笑话她，问她哪儿不舒坦。“你要是照这么损下去，”她说，“可就永远嫁不出去啦。”
+可这一队人马，谁也没有留意站在农舍门口的两个姑娘。马蹄扬起一片尘土，扑了扎伊尔一脸，她顿时大怒。“好啊，给国王的儿子开闸，原来就落得这么个报答！”她嚷道，“往后再也不干了。”布兰雪莉丝却站在门口，望着那队骑手直到完全看不见了，才叹了口气。“只要他能打这儿经过一回，我就是整天站在闸门口也甘心。”她说。扎伊尔听见了，嗤笑她。等王室一行猎罢回程，布兰雪莉丝又开了闸，照旧站在那儿凝望国王的儿子；回到农舍，她暗暗地哭，夜里睡着了，梦见的还是国王的儿子。他每天骑着雪白的马去行猎，每天打桥上过；布兰雪莉丝每天出来开闸，望着他的脸，可他从来不曾留意她，她只好叹着气转回屋去。就这样一天天过去，布兰雪莉丝消瘦了，脸色也苍白了。扎伊尔笑话她，问她哪儿不舒坦。“你要是照这么损下去，”她说，“可就永远嫁不出去啦。”
 
 ===Original===
 “I want no husband whom I shall ever wed,” said Blanchelys sadly; and at that Zaire laughed the more.
@@ -1046,7 +1046,7 @@ Next day when Queen Blanchelys came to look at her tree she found it drooping, s
 “Now I will stay here no longer,” she said, “since my tree is dead and my husband no longer loves me. I will go and find Love, and ask him to help me.” So she rose in the night, and wrapped herself in a large cloak, and said goodbye to her baby, and started alone.
 
 ===Chinese===
-第二天，布兰雪莉丝王后来看她的树，见它蔫蔫地垂着头，便叫园丁来浇水；可把天下的水全浇上，也救不活它了。树一天比一天更蔫，花开始枯死、凋落。可怜的布兰雪莉丝王后含泪守着它。她把远近的园丁都请了来，可谁也没有法子。王后心里害了病，人变得又白又瘦，因为她知道，丈夫爱她爱得一天淡似一天。他天天带着扎伊尔骑马行猎，宫里所有的舞会上，他同谁也不跳，只同扎伊尔跳。布兰雪莉丝王后默默哀伤，直到树上最后一片叶子落尽。
+第二天，布兰雪莉丝王后来看她的树，见它蔫蔫地垂着头，便叫园丁来浇水；可把天下的水全浇上，也救不活它了。树一天比一天更蔫，花开始枯死、凋落。可怜的布兰雪莉丝王后含泪守着它。她把远近的园丁都请了来，可谁也没有法子。王后心里害了病，人变得形容消瘦、脸色苍白，因为她知道，丈夫爱她爱得一天淡似一天。他天天带着扎伊尔骑马行猎，宫里所有的舞会上，他同谁也不跳，只同扎伊尔跳。布兰雪莉丝王后默默哀伤，直到树上最后一片叶子落尽。
 
 “我再也不能待在这儿了，”她说，“我的树死了，丈夫也不爱我了。我要去找爱神，求他帮帮我。”于是她趁着夜色起身，裹上一件大斗篷，同小宝宝道了别，独自上路了。
 
@@ -1206,8 +1206,6 @@ But when the rose-tree burst into bloom, the roses, which were white before, wer
 ===Chinese===
 待到玫瑰树繁花盛开，从前的白玫瑰，红得就像从王后心头涌出的血——正是那血，把它们染红了。
 
----
-
 ===Original===
 “Now I call that an uncomfortable story,” said the Brooch, in rather a husky voice. “For my part, I like stories that end up all right.”
 
@@ -1326,7 +1324,7 @@ But some time before the Sun had gone, when it was still shining in a glorious b
 
 “我不恨她们，”小阳光悲哀地说，“她们是什么样的？哪个晚上带我见见她吧，亲爱的夜莺。”
 
-“这会儿我可不能让你见她，”夜莺答道，“她要等太阳落下很久之后才肯出来。可你等几天，等到月亮圆了，她会在太阳落山前一小会儿就到；那时你藏在一片叶子底下，就可以看看她。不过你得答应我，别照到她身上，不然你可能伤了她，或是弄断她的梯子。
+“这会儿我可不能让你见她，”夜莺答道，“她要等太阳落下很久之后才肯出来。可你等几天，等到月亮圆了，她会在太阳落山前一小会儿就到；那时你藏在一片叶子底下，就可以看看她。不过你得答应我，别照到她身上，不然你可能伤了她，或是弄断她的梯子。”
 
 “我答应。”小阳光说。从此他每天日落时分都回到这棵树上，同夜莺谈那位小月光，谈得红腹灰雀恼火极了。
 
@@ -1545,8 +1543,6 @@ Men found it and called it the Opal. But the Nightingale knew that it was the Su
 可就在那两道光曾经栖身的石头里，射出了明亮美丽的光芒，一道银，一道金。他们把石头周身染遍了彩虹的每一种颜色；太阳或月亮用光照暖它时，它便璀璨生辉。就这样，这块全森林最丑的石头，成了最美的石头。
 
 人们找到了它，管它叫蛋白石（the Opal）。只有夜莺知道，是小阳光和小月光临死的时候，把他们交融的颜色和光浸透了这块石头。夜莺永远不会忘记他们，因为他每夜都唱着他们的故事——他的歌所以那样哀伤，原因就在这里。
-
----
 
 ===Original===
 “I like that kind of story,” said the Brooch; “it is instructive as well as amusing. Now we know why the Opal has changing colours.”
@@ -1910,7 +1906,7 @@ Then they turned to the five other little girls, who still sat like marble figur
 When they got to the opening in the forest, they saw that the sun was shining brightly, so that four or five hours had passed since Siegfrid had burnt the shoes, although it had seemed much less.
 
 ===Chinese===
-他们走到森林的洞口，只见太阳已经明晃晃地照着——烧鞋到现在，原来已经过去四五个钟头了，虽然他们觉得没那么久。
+他们走到森林的洞口，只见太阳已经明晃晃地照着——自从齐格弗里德烧了那些鞋到现在，原来已经过去四五个钟头了，虽然他们觉得没那么久。
 
 ===Original===
 He helped all the children out of the hole, and then jumped out himself, but no sooner were his feet again upon the grass than the sandals fell from them and crumbled to bits, as if they too had been burnt to ashes, and at the same moment the hole in the ground closed up, and no mark was left where it had been.
@@ -1982,13 +1978,13 @@ And the old man answered as usual﻿—
 As the miller took up some of the boots to choose a pair, he looked at the old man and said, “Why, friend, what’s wrong? Are you ill? You have grown very pale and thin in the night.”
 
 ===Chinese===
-磨坊主拿起几双靴子挑拣，看看老头，说：“咦，朋友，你怎么了？病了吗？一夜之间，你变得又白又瘦啊。”
+磨坊主拿起几双靴子挑拣，看看老头，说：“咦，朋友，你怎么了？病了吗？一夜之间，你变得脸色苍白、消瘦了许多啊。”
 
 ===Original===
 But the old man said nothing, and the miller chose a pair of boots which he thought likely to fit, and put them on. But no sooner were they on his feet than they crumbled and fell to pieces as if they had been burnt to ashes. At this the miller stared, but the little old man turned paler than before, and he began to shake with fear.
 
 ===Chinese===
-老头一言不发。磨坊主挑了一双觉得合脚的靴子穿上，可靴子刚上脚，就酥了、散了，碎作一片，像烧成了灰似的。磨坊主瞪大了眼，小老头却比先前更白了，吓得直发抖。
+老头一言不发。磨坊主挑了一双觉得合脚的靴子穿上，可靴子刚上脚，就酥了、散了，碎作一片，像烧成了灰似的。磨坊主瞪大了眼，小老头却比先前更苍白了，吓得直发抖。
 
 ===Original===
 “Why, man,” cried the miller, “what ails the boots? They are as rotten as an old potato. Give me another pair.” So he chose another pair, and put them on, but the same thing happened again. The moment they were upon his feet they crumbled and fell away like dry ashes. At this the miller flew into a violent rage.
@@ -2278,7 +2274,7 @@ The King at once called a great meeting of his lords together, and told them the
 Now it chanced that a poor sailor named Rupert saw one of the placards, and stopped to read it. He was a strong young man, but he had neither father nor mother, nor sisters nor brothers, and he felt so lonely that he did not care what became of him.
 
 ===Chinese===
-且说有个穷水手，名叫鲁珀特（Rupert），碰巧看见一张告示，便站住读了起来。他是个结实的小伙子，却无父无母，无姐无妹，孤零零一个人，觉着自己落到什么地步都无所谓。
+且说有个穷水手，名叫鲁珀特（Rupert），碰巧看见一张告示，便站住读了起来。他是个结实的小伙子，却无父无母，无兄无弟，也无姐无妹，孤零零一个人，觉着自己落到什么地步都无所谓。
 
 ===Original===
 So when he saw the placard and the large reward that was offered to anyone who could bring news of the Hair Tree, he began to wonder where it was, and if he could not find it.
@@ -3186,8 +3182,6 @@ Then the eagle turned, and, giving one fearful shriek, rose into the air and fle
 ===Chinese===
 鹰闻言转过身，发一声可怖的长唳，腾空飞去；鲁珀特和特雷维娜从此再没见过它。
 
----
-
 ===Original===
 A whole year had passed away since the Queen had dreamt the strange dream, and still her head was bald; and no one could tell how to make the hair grow again. Men had sought far and wide. The King had sent messengers to every part of the world. All sorts of strange plants had been brought and stranger remedies suggested. But it was quite evident that no one had found the real Hair Tree.
 
@@ -3488,7 +3482,7 @@ Into this shop Taboret flew; and as she was well known there as a good customer,
 “Well, under those circumstances,” said the wizard, “I will do it for four cat’s footfalls, two fish’s screams, and two swan’s songs.”
 
 ===Chinese===
-“好吧，既然这样，”巫师说，“四声猫的脚步、两声鱼的尖叫，再加两支天鹅的歌，我就给您做。”
+“好吧，既然这样，”巫师说，“四声猫的脚步声、两声鱼的尖叫，再加两支天鹅的歌，我就给您做。”
 
 ===Original===
 “It is too much,” cried Taboret. “I’ll give you the footfalls and the screams, but to ask for swans’ songs!”
@@ -3908,7 +3902,7 @@ If she spoke or moved they looked shocked, and at last she was so frightened and
 And all the ladies disliked poor Ursula, and soon showed her their dislike. Before the end of the week, when Taboret was to return, she had grown quite thin and pale, and seemed afraid of speaking above a whisper.
 
 ===Chinese===
-女官们个个讨厌可怜的厄休拉，不多久便把厌烦摆在了脸上。还没到一个礼拜，也就是塔博蕾快回来的时候，她已经变得又瘦又白，说起话来连比耳语高一点的声气都不敢了。
+女官们个个讨厌可怜的厄休拉，不多久便把厌烦摆在了脸上。还没到一个礼拜，也就是塔博蕾快回来的时候，她已经变得形容消瘦、面色苍白，说起话来连比耳语高一点的声气都不敢了。
 
 ===Original===
 “Why, what is wrong?” cried Taboret, when she returned and saw how much poor Ursula had changed. “Don’t you like being here? Aren’t they kind to you?”
@@ -4228,7 +4222,7 @@ The little man burst into a roar of laughter.
 “Why, you ought to know that it’s impossible. In the first place, they can’t go near each other, lest he should be dried up, or she should be put out. Besides which, our King would never hear of such a thing, as the water King is his bitterest enemy. Every evening after she first saw him, the Princess used to come to the top of the mountain, and the Prince came and sat a little way off, and then they talked together. Ah! the King little thought what mischief was brewing. But when he discovered her one evening, when he came to see her, sitting talking to Prince Fluvius, he was in a rage. He took her home at once, and was anxious to marry her to the fire Prince out of hand. But she grew so thin that the doctors said they feared if she were much excited she would go out altogether. It’s a great pity she should be so silly.”
 
 ===Chinese===
-“嘿，这你总该如何道是办不到的。第一，他们没法靠近彼此，生怕他给烤干了，或者她给浇灭了。再说，我们国王绝听不得这种事，水国国王可是他不共戴天的死对头。打她头一回见他起，每天傍晚公主都到山顶上去，王子也来，坐在离她不远的地方，两人就这样说话。唉！国王哪里想得到正酿着什么样的祸事。可有一天晚上他来看她，撞见她正坐着同弗卢维乌斯王子说话，登时勃然大怒。他立刻把她带回家去，急着马上把她嫁掉，好同那位火国王子了结这事。可她瘦成那个样子，御医们都说，生怕她再受刺激，就会整个儿熄灭掉。她竟这样傻，真是可惜。”
+“嘿，这你总该知道是办不到的。第一，他们没法靠近彼此，生怕他给烤干了，或者她给浇灭了。再说，我们国王绝听不得这种事，水国国王可是他不共戴天的死对头。打她头一回见他起，每天傍晚公主都到山顶上去，王子也来，坐在离她不远的地方，两人就这样说话。唉！国王哪里想得到正酿着什么样的祸事。可有一天晚上他来看她，撞见她正坐着同弗卢维乌斯王子说话，登时勃然大怒。他立刻把她带回家去，急于立即将她嫁给那位火国王子。可她瘦成那个样子，御医们都说，生怕她再受刺激，就会整个儿熄灭掉。她竟这样傻，真是可惜。”
 
 ===Original===
 “Is she pretty?” asked Jack.
@@ -4608,8 +4602,6 @@ The fire had gone out, and the only light in the room came from the street lamps
 ===Chinese===
 炉火已经熄了，屋里唯一的光亮来自街上的路灯。杰克跳起来，满屋子找小人儿的踪迹，什么也没找着。他跑到壁炉跟前喊，也无人应答。最后他哆哆嗦嗦、浑身冰凉地上床睡了，梦见了公主，梦见了那个谁也不知道的地底下的明亮国度。
 
----
-
 ===Original===
 In the morning he was awoke by his mother placing a little parcel in his hand as she kissed him. Jack was delighted when he opened it and found some crackers and sugar cakes and a wooden soldier off a Christmas-tree. He amused himself all the morning playing with them, but he could not forget the fire-people and the pale pretty Princess. He dared not tell his mother, lest he might make the fireman angry, and prevent his showing himself again. Next evening he was alone again, and sat looking anxiously between the bars, but nothing could he see of the fire-people. Then he ran to the window and looked out, in search of the water Prince or the little wind-fairy, but neither could he see, though it rained hard, and the wind blew loudly. So night after night passed, his mother went out and he was left alone, and yet he saw no trace of him, and he began to fear he should never know more of the fire-people.
 
@@ -4860,7 +4852,7 @@ Jack did not know what to say, but he looked first at the Prince sitting on the 
 The Princess saw at once that he wavered, and said, smiling, “Then it is settled; you will go for us. And now, dear little Jack, listen very carefully to all the directions we give you, and be sure you do all we tell you. The old man at the North Pole is very mischievous and cunning, and always does his best to deceive anyone who comes to him for help. And there is one thing of which you must be very careful. You must not, whatever happens, ask him more than one question. The first question that he is asked he is bound to answer truthfully, but if you ask him more than one, he will at once seize you and keep you under the ice. He will do all he can to tempt you to ask more than one, but you must not mind him. And be sure to remember exactly what he says about me.”
 
 ===Chinese===
-公主一眼看出他已经动了心，便微笑着说：“那就说定了，你替我们去。好了，亲爱的小杰克，仔细听好我们嘱咐你的每一句话，我们怎么说，你就怎么做。北极的那位老人促狭得很，又狡猾，谁上门求助，他总要千方百计地哄骗。有一件事你务必小心：无论出什么事，你只准问他一个问题。人家问他的头一个问题，他不能不照实回答；可你要是问了第二个，他立刻就会抓住你，把你扣到冰底下。他会想尽法子引你再问，你千万别理会他。还有，他说的关于我的话，你要一字不差地记牢。”
+公主一眼看出他已经动了心，便微笑着说：“那就说定了，你替我们去。好了，亲爱的小杰克，仔细听好我们嘱咐你的每一句话，我们怎么说，你就怎么做。北极老人促狭得很，又狡猾，谁上门求助，他总要千方百计地哄骗。有一件事你务必小心：无论出什么事，你只准问他一个问题。人家问他的头一个问题，他不能不照实回答；可你要是问了第二个，他立刻就会抓住你，把你扣到冰底下。他会想尽法子引你再问，你千万别理会他。还有，他说的关于我的话，你要一字不差地记牢。”
 
 ===Original===
 “What am I to say, then?” asked Jack.
@@ -5202,7 +5194,7 @@ Jack looked away across the ice, and saw a clear pink light that darted up into 
 “All alone, and he quarrels with everyone. He used to be very good friends with the old man at the South Pole, and they often slid up and down the Pole to see each other. But one day they had a quarrel, and now they’re not on speaking terms.”
 
 ===Chinese===
-“就他一个，还跟谁都吵架。他从前同南极的老人是顶要好的朋友，两人常顺着这根柱子滑上滑下，互相串门。可有一天他们吵了一架，如今连话都不说了。”
+“就他一个，还跟谁都吵架。他从前同南极老人是顶要好的朋友，两人常顺着这根柱子滑上滑下，互相串门。可有一天他们吵了一架，如今连话都不说了。”
 
 ===Original===
 “What did they quarrel about?” inquired Jack.
@@ -5442,7 +5434,7 @@ Her hair looked softer and glittered less, and her eyes no longer seemed to burn
 The Princess bent her head with a sob, and this time real tears fell from her eyes. The Prince stooped to kiss them away, and as he did so the clock began to strike twelve, and all the bells in the great city rang out to tell the world that the New Year was born. And as they rang, the room was filled with the strangest forms. Fairies, goblins, elves, beautiful, ugly, and strange, floated in at the open window, and pressed around the Prince and Princess, and filled every nook and corner of the room. But they all looked kindly at Jack, and smiled at him, whilst he sat and cried for joy. With every stroke of the clock, with every clash of the bells, their number increased, but at the sixth stroke, the young couple rose from the ground, and began to float slowly towards the window.
 
 ===Chinese===
-公主低头呜咽了一声，这一回，她眼睛里落下的是真正的眼泪。王子俯下身，去把泪吻干。正在这时，钟开始敲十二点，大城里所有的钟一齐响起来，向世人报知新年降生。钟声里，满屋挤满了最古怪的身影：仙子、妖精、小精灵，美的、丑的、奇形怪状的，从敞开的窗口飘进来，拥在王子和公主周围，挤满了屋里每一个角落。他们都和气地望着杰克，朝他微笑，杰克坐在那儿，喜得哭了。钟每敲一下，钟每和一声，他们的数目就添一分；敲到第六下，这一对年轻人从地上冉冉升起，缓缓向窗口飘去。
+公主低头呜咽了一声，这一回，她眼睛里落下的是真正的眼泪。王子俯下身，去把泪吻干。正在这时，钟开始敲十二点，大城里所有的钟一齐响起来，向世人报知新年降生。钟声里，满屋挤满了最古怪的身影：仙子、妖精、小精灵，美的、丑的、奇形怪状的，从敞开的窗口飘进来，拥在王子和公主周围，挤满了屋里每一个角落。他们都和气地望着杰克，朝他微笑，杰克坐在那儿，喜得哭了。座钟每敲一下，城里的钟每响一声，他们的数目就添一分；敲到第六下，这一对年轻人从地上冉冉升起，缓缓向窗口飘去。
 
 ===Original===
 “Goodbye, little Jack; we shall never forget you,” called the Princess, as she floated away, and she waved her hand and smiled sweetly.
@@ -5455,8 +5447,6 @@ The Princess bent her head with a sob, and this time real tears fell from her ey
 
 ===Chinese===
 “再见，小杰克，”王子应道，“你要用得着我们，我们就来。”钟敲响十二点最后一下时，他们飘出了窗外。公主还回过头来，吻了吻自己的手。方才挤满一屋的那群奇客随即也纷纷升起，围着王子和公主飘走了。屋子空了，冷了，只剩下小杰克独自一个。
-
----
 
 ===Original===
 A whole year had passed away, and Jack was turned seven years old. A whole long year, and he had heard or seen nothing of his fairy friends.

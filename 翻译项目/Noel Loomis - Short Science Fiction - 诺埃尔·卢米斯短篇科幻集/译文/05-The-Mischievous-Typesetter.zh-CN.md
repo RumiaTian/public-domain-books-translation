@@ -122,7 +122,7 @@ The first take went smoothly. High-Pockets could feel a clash of wills, but he w
 
 高袋在排字房里找了把最矮的椅子，好让胳膊垂到键盘附近。他的鼻子还是红的，在椅子里有点摇晃，但他开始把双臂折叠起来，让手悬在键盘上方。
 
-第一 take 排得很顺。高袋能感到意志的较量，但他慢而谨慎。他又排了两 take，什么也没发生，于是他开始放松。第三 take 是二版的一小段电讯稿。他把它放进稿夹，然后决定去喝口水。他撞见几个朋友，他们在饮水机旁耗了五分钟，直到工头经过。
+第一宗稿（take）排得很顺。高袋能感到意志的较量，但他慢而谨慎。他又排了两宗稿，什么也没发生，于是他开始放松。第三宗稿是二版的一小段电讯稿。他把它放进稿夹，然后决定去喝口水。他撞见几个朋友，他们在饮水机旁耗了五分钟，直到工头经过。
 
 ===Original===
 High-Pockets went back to the machine. He sat down and got his arms tucked in, then reached for a slug with his name on it and started to put it in the stick. Then he frowned and rang the bell for the machinist.
@@ -144,11 +144,11 @@ When he got back to the machine he picked up a take slug and pulled back the slu
 
 「除了你没别人，」阿图里乌斯恶声恶气地说。
 
-高袋舔了舔嘴唇。「我敢发誓这一 take 不是我排的。」可阿图里乌斯一脸极度满足地走开了。高袋若有所思地把活字从手托里取出来，放上自己的 take 铅条，送到活版台。等他再坐下，他摇摇头、揉揉眼，才开始干活。「7号准是自己排了那 take，」他嘟囔，「可这不符合工会规矩。」他说这话时自己并不真信。
+高袋舔了舔嘴唇。「我敢发誓这一宗稿不是我排的。」可阿图里乌斯一脸极度满足地走开了。高袋若有所思地把活字从手托里取出来，放上自己的稿号铅条（take slug），送到活版台。等他再坐下，他摇摇头、揉揉眼，才开始干活。「7号准是自己排了那宗稿，」他嘟囔，「可这不符合工会规矩。」他说这话时自己并不真信。
 
-他一切顺利，直到快午饭时。那会儿他又嘴干了，他拿了一 take 长长的明日社论，塞进稿板，然后去饮水机那儿，最后决定去洗手间抽根烟。
+他一切顺利，直到快午饭时。那会儿他又嘴干了，他拿了一宗长长的明日社论稿，塞进稿板，然后去饮水机那儿，最后决定去洗手间抽根烟。
 
-等他回到机器前，他拿起一 take 铅条，拉开堆条器——然后整个人僵住了。
+等他回到机器前，他拿起一根稿号铅条，拉开堆条器——然后整个人僵住了。
 
 ===Original===
 High-Pockets looked a little scared. He licked his lips and took the stick out of the machine. It was a long take, about ten inches of type. He laid it across his knees and compared it with the copy. It checked. He read it over upside down. Not a single error.
@@ -168,7 +168,7 @@ But he got a jolt when he looked at the stick. It was empty.
 High-Pockets nodded wisely. “So it doesn’t like want ads any better than anybody else,” he said to himself. “Now, that’s a dirty shame.”
 
 ===Chinese===
-高袋看上去有点怕。他舔了舔嘴唇，把排字手托从机器里取出来。这是一 take 长稿，大约十英寸活字。他把它横搁在膝盖上，跟原稿对照。对得上。他倒着读了一遍。一个错都没有。
+高袋看上去有点怕。他舔了舔嘴唇，把排字手托从机器里取出来。这是一宗长稿，大约十英寸活字。他把它横搁在膝盖上，跟原稿对照。对得上。他倒着读了一遍。一个错都没有。
 
 「反正不是*我*排的，」他嘟囔，「凭*我*现在的感觉，*根本*不可能排出一份无误的校样。」
 
@@ -178,7 +178,7 @@ High-Pockets nodded wisely. “So it doesn’t like want ads any better than any
 
 高袋一脸受教的样子，但没吭声。
 
-他走到稿台前。眼下除了分类广告什么也没有。他领了一 take，接着冒出个好主意。他把分类广告放到稿板上，去喝了口水。反正他又渴了。他磨蹭了好一会儿，然后回来，胸有成竹地拿起一 take 铅条。
+他走到稿台前。眼下除了分类广告什么也没有。他领了一宗稿，接着冒出个好主意。他把分类广告放到稿板上，去喝了口水。反正他又渴了。他磨蹭了好一会儿，然后回来，胸有成竹地拿起一根稿号铅条。
 
 可他一看手托，就吓了一跳。手托是空的。
 
@@ -206,7 +206,7 @@ Arturius grunted. High-Pockets went to No. 8. He set the want ads with one eye o
 
 「等一下，」阿图里乌斯说，「你没出铅条。」他打开紧版钳。「短行止挡失灵了，」他咆哮，「这机器到底怎么回事？」
 
-高袋面露忧色。「也许她不喜欢分类广告，」他说，「也许我最好换个地方排这 take。」
+高袋面露忧色。「也许她不喜欢分类广告，」他说，「也许我最好换个地方排这宗稿。」
 
 阿图里乌斯哼了一声。高袋去了8号。他一边排分类广告，一边拿一只眼睛盯着7号。这会儿他相当清醒。
 
@@ -222,7 +222,7 @@ He started to lock the spaceband lever, but when he touched the latch, the space
 High-Pockets sighed noisily and got up. Arturius was using some uncomplimentary language, and the gleam of satisfaction was all in High-Pockets’ eyes now.
 
 ===Chinese===
-高袋回到稿台前时，切稿员没在看，高袋干了一件他这辈子从没干过的事。他「偷钩」——他没领分类广告，而是悄悄地拿了一 take minion 字号的稿子，然后心虚地四下张望，看有没有人注意到。
+高袋回到稿台前时，切稿员没在看，高袋干了一件他这辈子从没干过的事。他「偷钩」——他没领分类广告，而是悄悄地拿了一宗七磅小字（minion）的稿子，然后心虚地四下张望，看有没有人注意到。
 
 他绕来绕去回到7号前，准备就绪。阿图里乌斯不在。高袋这会儿意识到，他遇上了旗鼓相当的对手。如果他*确实*触到了7号的灵魂，那也是把她惹毛了。从今往后他得格外小心。
 
@@ -246,9 +246,9 @@ His next take was a nice piece of telegraph on green copy paper. “She ought to
 
 他回到前面，看了看切刀，看了看顶出片，检查了铸口。「这破玩意儿疯了，」他用最酸的腔调说，又加了几句近乎重复的解释性咒骂。他托住顶出凸耳，让高袋拉离合器杆，让机器走过这一圈。
 
-阿图里乌斯只好拧松模盖才把铅条取出来。然后他退开，让高袋坐下。可这会儿高袋已经回过神了。他死死盯着稿子，喃喃自语：「哦哦，难怪。咱们这儿有姑娘家。别怪她。」他告诉阿图里乌斯他得喝口水。等他回来，阿图里乌斯走了，高袋悄悄地挪到8号，把字排了。
+阿图里乌斯只好拧松模盖才把铅条取出来。然后他退开，让高袋坐下。可这会儿高袋已经回过神了。他死死盯着稿子，喃喃自语：「哦哦，难怪。排的是社交版稿子。别怪她。」他告诉阿图里乌斯他得喝口水。等他回来，阿图里乌斯走了，高袋悄悄地挪到8号，把字排了。
 
-他下一 take 是印在绿色稿纸上的一 take 漂亮的电讯。「她应该会喜欢这个。」高袋想，可他脸上带着一种困惑的神情。
+他下一宗稿是印在绿色稿纸上的一宗漂亮电讯。「她应该会喜欢这个。」高袋想，可他脸上带着一种困惑的神情。
 
 ===Original===
 He put the copy in the holder and got ready to massage the keyboard. But he’d just got his arms folded up and his fingers stretched out when the mats began to drop into the assembling elevator. They dropped with perfect timing. The assembling elevator filled and High-Pockets’ eyes began to gleam. “She’ll have to wait for me to send the line in,” he thought. But old No. 7 wouldn’t be denied. The elevator went up, the line went in, the elevator came down, and mats started dropping again. High-Pockets got up and went to a window. He leaned out and breathed the crisp night air.
@@ -266,11 +266,11 @@ He wiped his lips and came back. No. 7 was still running over. He looked at the 
 ===Chinese===
 他把稿子放进稿夹，准备给键盘做「按摩」。可他双臂才折好、手指才伸开，字模就开始落进集模升降机了。它们落得严丝合缝。集模升降机装满了，高袋的眼睛开始发亮。「她总得等我送行进去，」他想。可老7号不肯善罢甘休。升降机升上去，一行送进去，升降机降下来，字模又开始落。高袋起身走到一扇窗前。他探出身子，呼吸夜里的清冽空气。
 
-等他回来，这 take 已经排完了。
+等他回来，这宗稿已经排完了。
 
-他拿了同一报道的第二 take，回到机器前。他把 take 放进稿夹，然后出于习惯，瞄了一眼手托。手托已经半满了活字。他几乎不敢拿去跟稿子对照，但还是照了。
+他拿了同一报道的第二宗稿，回到机器前。他把稿子放进稿夹，然后出于习惯，瞄了一眼手托。手托已经半满了活字。他几乎不敢拿去跟稿子对照，但还是照了。
 
-核对完之后，他起身去了更衣室。没别人在。他从煤袋里掏出那品脱酒瓶，毫不犹豫地又违反了一条严格的社规——他美美地、长长地、健康地喝了一大口波本。
+核对完之后，他起身去了更衣室。没别人在。他从外套口袋里掏出那品脱酒瓶，毫不犹豫地又违反了一条严格的社规——他美美地、长长地、健康地喝了一大口波本。
 
 他抹抹嘴回来。7号还在运转。他看了看活字。有一条导语写着「第三续——纳粹狼人」。高袋转身就回了更衣室。这回他喝了两口，喝完之后晃得更厉害了。
 
@@ -286,13 +286,13 @@ When he got back he had a little trouble with the fluorescent lights. They weave
 When High-Pockets got back to the copy desk, he was pretty fuzzy around the edges. He looked over his first take as soon as he got behind the desk. Then he gave a relieved sigh. This was Editorial. No. 7 wouldn’t be so fussy—he hoped.
 
 ===Chinese===
-他庆幸这则报道只有三 take。起初他想把第三 take 倒进铅锅，可他一拿起来，烫得连他——一个摸了二十年热铅条、指尖起茧的人——都拿不住。于是他把两 take 都倒了，关掉马达，去吃午饭。
+他庆幸这则报道只有三宗稿。起初他想把第三宗稿倒进铅锅，可他一拿起来，烫得连他——一个摸了二十年热铅条、指尖起茧的人——都拿不住。于是他把两宗稿都倒了，关掉马达，去吃午饭。
 
 说是吃午饭，其实就是从主席那儿借了一块钱，往餐馆走。可他路上经过一家酒馆，决定自己更需要喝一杯。
 
 等他回来，他在日光灯上出了点小麻烦。他晃它们也晃，得费点精巧的航行术才能抢到它们前头。幸好灯管牢牢固定在灯座里，也幸好工头已经进办公室查工时卡了。
 
-高袋回到稿台时，整个人已经相当迷糊。他一坐到台后，就看了看自己的第一 take。然后他如释重负地叹了口气。这是社论。7号不会那么挑剔——他希望。
+高袋回到稿台时，整个人已经相当迷糊。他一坐到台后，就看了看自己的第一宗稿。然后他如释重负地叹了口气。这是社论。7号不会那么挑剔——他希望。
 
 ===Original===
 He got four paragraphs through before he ran into trouble. Then some mats jammed up at the top of the assembler entrance cover. High-Pockets started to ring the bell, but decided not to. He could dig it out himself. He’d had enough trouble with Arturius for one night.
@@ -336,7 +336,7 @@ The next take was copy for “Good Morning, Glory,” the paper’s star columni
 
 等那品托彻底壮烈之后，他回来了。机器又安静了，可手托半满。他看都没看。没稿子，但他还是把活字送到了活版台。
 
-下一 take 是本报明星专栏作家「早安，格洛丽（Good Morning, Glory）」的稿子。这 take 似乎进行得很顺。7号也许没太弄明白发生了什么。嗯，这没什么。大多数专栏作家都是这样。
+下一宗稿是本报明星专栏作家「早安，格洛丽（Good Morning, Glory）」的稿子。这宗稿似乎进行得很顺。7号也许没太弄明白发生了什么。嗯，这没什么。大多数专栏作家都是这样。
 
 ===Original===
 Then again there wasn’t any copy. A young fellow came down from the newsroom and spoke to the copy-cutter. “There’ll be a story down for the eleven-fifteen edition,” he said. “‘Two Women Murdered.’ About a column.”
@@ -362,7 +362,7 @@ But nobody would ever give out a long take like that so near closing time. He lo
 
 可高袋心里有数。他把头探过台面，偷瞄了一眼7号。她正埋头苦干。高袋回到活版台，看了看他那没稿子的半手托活字的导语。上面写着：「两女子被杀。」
 
-可没人会在快收工时发这么长一 take。他又看了看。他早该料到。那半手托活字分成了三段，仔细地标注了「第一续」和「第二续」，最后一续的底部是一只翻过来的铅条，外加一行：「待续」。
+可没人会在快收工时发这么长一宗稿。他又看了看。他早该料到。那半手托活字分成了三段，仔细地标注了「第一续」和「第二续」，最后一续的底部是一只翻过来的铅条，外加一行：「待续」。
 
 ===Original===
 The copy tube swished, and a carrier thumped in the box. “Here,” the copy-cutter said, “here’s a precede on that atomic bomb explosion. You might as well set that while we’re waiting.”
@@ -378,7 +378,7 @@ But eventually he had a pileup of mats and had to miss a line. He was crestfalle
 ===Chinese===
 送稿管嗖地一响，一只运送盒砰地落进箱里。「喏，」切稿员说，「这是那起原子弹爆炸的导语稿。等的时候你正好先排这个。」
 
-「好，」高袋说，在他如今迷迷糊糊的脑回里立下了一个豪迈的决心：这 take 他要自己排；让7号见鬼去。
+「好，」高袋说，在他如今迷迷糊糊的脑回里立下了一个豪迈的决心：这宗稿他要自己排；让7号见鬼去。
 
 他径直走到机器前。字模正在落，可高袋只是扬了扬眉，抬手关掉了电源。这能让她停下来。
 
@@ -469,7 +469,7 @@ He was working on his next take when he felt a presence behind him. He revolved 
 
 也许7号同情他。至少她让他毫无麻烦地改完了校样。高袋甚至开始觉得，他们之间流淌着某种友好的情意。
 
-他正在排下一 take，忽然感到背后有人。他在椅子里转过身，再次面对法官大人时，差点没栽过去。法官大人一手拿着一长条剪贴稿，另一手挥着一张校样。「原来，」法官大人恶狠狠地说，「你就是那个诗人。」
+他正在排下一宗稿，忽然感到背后有人。他在椅子里转过身，再次面对法官大人时，差点没栽过去。法官大人一手拿着一长条剪贴稿，另一手挥着一张校样。「原来，」法官大人恶狠狠地说，「你就是那个诗人。」
 
 「您在说什么？」
 
@@ -575,7 +575,7 @@ His long arms moved with astonishing speed. He practically snatched the judge up
 
 他看见紧版钳上有只松动的字模，左手去够。就在那一刻，他的手从控制杆上滑脱，第一升降机头哐当一声砸了下来。
 
-可阿图里乌斯的手指不在那儿。他退开，做了他这些年来最彻头彻尾的人性之举——他冲7号捏了自己的鼻子。法官一脸怀疑。
+可阿图里乌斯的手指不在那儿。他退开，做了他这些年来最彻头彻尾的人性之举——他冲7号把大拇指抵在鼻尖上做了个挑衅的鬼脸。法官一脸怀疑。
 
 「当心！」高袋喊，「她倒转了！」
 

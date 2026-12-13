@@ -19,7 +19,7 @@ There is no Life or Death,
 
 而在绝对之中
 
-并无倾颓。
+并无下倾。
 
 ===Original===
  There is no Love or Lust
@@ -40,7 +40,7 @@ There is no Life or Death,
 
 谁想占有
 
-便是虚无。
+便不成其人。
 
 ===Original===
  There is no First or Last
@@ -82,4 +82,4 @@ There is no Life or Death,
 
 而温驯之物
 
-没有浩瀚。
+不具广袤。

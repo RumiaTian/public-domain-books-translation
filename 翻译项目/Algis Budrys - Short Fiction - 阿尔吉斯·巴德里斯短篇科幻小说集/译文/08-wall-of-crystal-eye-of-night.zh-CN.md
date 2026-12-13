@@ -1,6 +1,6 @@
 ## Wall of Crystal, Eye of Night / 水晶之墙，夜之眼
 
-### I
+### I / 一
 
 ===Original===
 Soft as the voice of a mourning dove, the telephone sounded at Rufus Sollenar’s desk. Sollenar himself was standing fifty paces away, his leonine head cocked, his hands flat in his hip pockets, watching the nighted world through the crystal wall that faced out over Manhattan Island. The window was so high that some of what he saw was dimmed by low clouds hovering over the rivers. Above him were stars; below him the city was traced out in light and brimming with light. A falling star﻿—an interplanetary rocket﻿—streaked down toward Long Island Facility like a scratch across the soot on the doors of Hell.
@@ -50,13 +50,12 @@ Sollenar completed his latest step, then stopped. He frowned down at his left ha
 The fingers of Sollenar’s right hand shrank into a cone. The connecting door closed. The girl disappeared. The music stopped. “All right. You can tell Mr. Ermine to come up.” Sollenar went to sit behind his desk.
 
 ===Chinese===
+
 索莱纳迈完方才那一步，停住。他低头皱眉看着自己的左手。「厄明先生是 I.A.B. 特别公共关系办公室（Special Public Relations Office）的人？」
 
 「是。」那声音顿了顿，说道。
 
 索莱纳右手的五指缩拢成一个锥形。连通门合上了。姑娘不见了。音乐停了。「好吧。你可以请厄明先生上来了。」索莱纳走过去，坐到办公桌后。
-
----
 
 ===Original===
 The office door chimed. Sollenar crooked a finger of his left hand, and the door opened. With another gesture, he kindled the overhead lights near the door and sat in shadow as Mr. Ermine came in.
@@ -109,13 +108,12 @@ Sollenar sat back in his chair. “Are you? Are you, now?” He frowned at Ermin
 “Well, your corporation recently came into control of the patents for a new video system. I understand that this in effect makes your corporation the licensor for an extremely valuable sales and entertainment medium. Fantastically valuable.”
 
 ===Chinese===
+
 「我有一个志向平平的哥哥，在联邦调查局（Federal Bureau of Investigation）当差。我自己入行的时候，他对我说：你尽可以料定，世上人人见了你都会像罪犯一样反应，没错。」厄明说，全不理会索莱纳不由自主的一眨眼。「这在我哥哥那一行，或者我这一行，都是令事情复杂的因素之一。不过我今天来，是给您做参谋的，索莱纳先生。仅此而已。」
 
 「参谋哪一桩，厄明先生？」
 
 「是这样：贵公司近来把一套新视讯系统的专利权收入了掌中。据我理解，这实际上使贵公司成了一种极其值钱的销售与娱乐媒介的专利许可方。值钱得匪夷所思。」
-
----
 
 ===Original===
 “EmpaVid,” Sollenar agreed. “Various subliminal stimuli are broadcast with and keyed to the overt subject matter. The home receiving unit contains feedback sensors which determine the viewer’s reaction to these stimuli, and intensify some while playing down others in order to create complete emotional rapport between the viewer and the subject matter. EmpaVid, in other words, is a system for orchestrating the viewer’s emotions. The home unit is self-contained, semi-portable and not significantly bulkier than the standard TV receiver. EmpaVid is compatible with standard TV receivers﻿—except, of course, that the subject matter seems thin and vaguely unsatisfactory on a standard receiver. So the consumer shortly purchases an E.V. unit.” It pleased Sollenar to spell out the nature of his prize.
@@ -152,6 +150,7 @@ Mr. Ermine raised one finger. “First, there was the matter of acquiring the p
 “And so your last difficulties were resolved a few days ago, when your EmpaVid Unlimited﻿—pardon me; when EmpaVid, a subsidiary of the Sollenar Corporation﻿—became a major stockholder in the Transworld TV Network.”
 
 ===Chinese===
+
 「这一层我不打算多作发挥——伯尔先生也是 I.A.B. 成员，名望跟您不相上下，索莱纳先生。总而言之，E.V. 的授权另有一重难处：要让广播电台和电视网的中继设备适配这类传输，改装耗资甚巨。」
 
 「是有这么一重。」
@@ -161,8 +160,6 @@ Mr. Ermine raised one finger. “First, there was the matter of acquiring the p
 「正是。」
 
 「于是几天之前，您最后的难题也迎刃而解——您的共情视讯无限公司——恕我失言；是共情视讯，索莱纳公司旗下的一家子公司——成了环球电视网（Transworld TV Network）的大股东。」
-
----
 
 ===Original===
 “I don’t understand, Mr. Ermine,” Sollenar said. “Why are you recounting this? Are you trying to demonstrate the power of your knowledge? All these transactions are already matters of record in the I.A.B. confidential files, in accordance with the By-Laws.”
@@ -203,7 +200,7 @@ Mr. Ermine nodded, excused himself and left.
 
 ——片刻之后，厄明先生从索莱纳大楼的步行层踱了出来。他信步穿过景观花园，跨过泛着白沫的溪流，走向沿大道延伸的中央步道。他在一处树篱前驻足，摘下一朵花，把香气深深吸进肺里。他走远了，那朵花就捏在他赤裸的指间。
 
-### II
+### II / 二
 
 ===Original===
 Drifting slowly on the thread of his spinneret, Rufus Sollenar came gliding down the wind above Cortwright Burr’s building.
@@ -224,6 +221,7 @@ Burr jolted up behind his desk. The little sphere of orange-gold metal, streaked
 Gasping, Sollenar watched the charge strike Burr. It threw his torso backward faster than his limbs and head could follow without dangling. The choked-down pistol was nearly silent. Burr crashed backward to end, transfixed, against the wall.
 
 ===Chinese===
+
 他扑到伯尔的窗前。那人就在里面，伏在办公桌上。他手里拿的是什么——香丸（pomander）？
 
 索莱纳把背带扣上檐口的边沿。他悬身荡出，海绵底的靴子蹬在玻璃上，左手按住窗户，划出一个圆。他一推；伯尔办公室的地毯上咚地落下一块，眼下再没有什么能拦住索莱纳了。他双膝抵胸，弹身前扑，右手握着防暴手枪。他一个趔趄跪倒在地，可枪口已经抬了起来。
@@ -231,8 +229,6 @@ Gasping, Sollenar watched the charge strike Burr. It threw his torso backward fa
 伯尔在办公桌后猛地一惊，直起身来。那颗橙金色的小金属球还攥在他手里，球面上纹着深青铜色的道道，结壳嶙峋，蜿蜒如蛀。「是他！」伯尔失声喊道，索莱纳的枪正好响了。
 
 索莱纳喘着气，眼看弹头命中伯尔。那一击把他的躯干向后掀去，快得四肢和脑袋都跟不上趟，只能悬荡着。消音压制下的手枪几乎无声。伯尔向后轰然撞去，最后被钉在墙上，僵住不动。
-
----
 
 ===Original===
 Pale and sick, Sollenar moved to take the golden ball. He wondered where Shakespeare could have seen an example such as this, to know an old man could have so much blood in him.
@@ -277,6 +273,7 @@ He cast off his holds on the window frame and clumsily worked the drifter contro
 And Burr stood in the window, his shattered hands on the edges of the cut circle, raising his distended eyes steadily to watch Sollenar in flight across the enigmatic sky.
 
 ===Chinese===
+
 索莱纳退向窗口，把弹匣里剩下的子弹一一打出去，手枪像撞锤似的反撞着他的手腕和臂肘。
 
 他喘着粗气爬进窗框，把背带扣回身上，扭头越过肩膀向后张望……只见伯尔——已经碎裂，淌着血，淌着比血更糟的东西——正穿过办公室步步进逼。
@@ -284,8 +281,6 @@ And Burr stood in the window, his shattered hands on the edges of the cut circle
 他撒开扒着窗框的手，笨拙地摆弄漂浮器的操纵器。头顶高处，挥发性压舱物倾泻而出，还在半空里就散尽了，远远没等到落地。索莱纳升了起来，呜咽着——
 
 而伯尔站在窗洞里，那双打碎的手扒着割开的圆洞边沿，抬起他暴突的双眼，稳稳望住索莱纳飞逃着掠过那片谜一样的天空。
-
----
 
 ===Original===
 Where he landed, on the roof of a building in his possession, Sollenar had a disposal unit for his gun and his other trappings. He deferred for a time the question of why Burr had failed at once to die. Empty-handed, he returned uptown.
@@ -324,6 +319,7 @@ He let her draw him out onto the terrace. He leaned on the parapet, his arm arou
 And Cortwright Burr put his hand up over the edge of the parapet, between them.
 
 ===Chinese===
+
 他由着她把自己引到露台上。他倚着矮墙，一条胳膊搂住她微微起伏的腰肢，披风拢上两人的肩头。
 
 「贝丝，我不问你，无论境况怎样，你会不会留在我身边。只是或许会有那么一天，我再也无法忍受住在这座城里。到那时怎么办？」
@@ -331,8 +327,6 @@ And Cortwright Burr put his hand up over the edge of the parapet, between them.
 「我不知道。」她老老实实地答。
 
 而科特赖特·伯尔的一只手，从矮墙边沿探了上来，正插在两人中间。
-
----
 
 ===Original===
 Sollenar stared down at the straining knuckles, holding the entire weight of the man dangling against the sheer face of the building. There was a sliding, rustling noise, and the other hand came up, searched blindly for a hold and found it, hooked over the stone. The fingers tensed and rose, their tips flattening at the pressure as Burr tried to pull his head and shoulders up to the level of the parapet.
@@ -352,7 +346,7 @@ Bone splintered against the stone. When the knuckles were broken the hands insta
 
 「贝丝，离开我！快离开我，求你了！」鲁弗斯·索莱纳放声喊道。
 
-### III
+### III / 三
 
 ===Original===
 Rufus Sollenar paced his office, his hands held safely still in front of him, their fingers spread and rigid.
@@ -405,13 +399,12 @@ Levier’s eyebrows arched. “He holds a little stock. He has entrée. But he�
 “Oh, I’ll do better than that,” Sollenar said. “I’ll go and talk to him a while. Excuse me, Levier.” And only then did he turn around, already started on his first pace toward the man.
 
 ===Chinese===
+
 「趣味不大高，是吧？」
 
 「您自己看吧。」
 
 「哦，那我就不止是看看了，」索莱纳说，「我要过去同他谈上一阵。失陪，勒维耶。」直到这时他才转过身来，第一步已经朝那人迈了出去。
-
----
 
 ===Original===
 But Cortwright Burr was only a pasteboard imitation of himself as Sollenar had come to know him. He stood to one side of the doorway, dressed in black and crimson robes, with black leather gauntlets on his hands, carrying a staff of weathered, natural wood. His face was shadowed by a sackcloth hood, the eyes well hidden. His face was powdered gray, and some blend of livid colors hollowed his cheeks. He stood motionless as Sollenar came up to him.
@@ -450,6 +443,7 @@ Someone followed him down the corridor to the elevators. Sollenar did not look b
 “I have another appointment with you now,” Ermine said at his elbow.
 
 ===Chinese===
+
 「哦，不，不，科特赖特，」索莱纳轻声说，「不，你说得对——我招架不住这个。」
 
 他转身，向满堂宾客一躬。「晚安！」他朗声喊道，径直走出舞厅。
@@ -457,8 +451,6 @@ Someone followed him down the corridor to the elevators. Sollenar did not look b
 有人跟着他沿走廊走向电梯。索莱纳没有回头。
 
 「我现在和您又有一个预约了。」厄明在他肘边说。
-
----
 
 ===Original===
 They reached the pedestrian level. Sollenar said: “There’s a café. We can talk there.”
@@ -512,6 +504,7 @@ Ermine looked up, his eyes twinkling. “Laissez faire? Mr. Sollenar, do you ha
 “Money?” Ermine tittered. “For me? Do you know the conditions of my employment?”
 
 ===Chinese===
+
 「我要你帮忙。你已经参谋过，伯尔得了什么东西。那东西还在他的办公楼里，在哪个角落。你有的是门路。我们把它弄到手。」
 
 「自由放任，索莱纳先生。我到访，是以顾问的身份。再多的，我无能为力。」
@@ -519,8 +512,6 @@ Ermine looked up, his eyes twinkling. “Laissez faire? Mr. Sollenar, do you ha
 「若在我这份事业里给你入上一股，你能多出点力吗？」
 
 「钱？」厄明吃吃一笑。「给我？您知道我受雇的条件吗？」
-
----
 
 ===Original===
 If he had thought, Sollenar would have remembered. He reached out tentatively. Ermine anticipated him.
@@ -552,7 +543,7 @@ He opened his costume, took out his omnipresent medical kit, and sprayed coagula
 
 他解开化装服，取出那须臾不离身的医药包，往小臂的伤口上喷了凝血剂。收好药包，整了整衣装，他信步走下索莱纳方才狂奔而过的那条梯道。他抬起手臂，一辆出租车翩然降落在他身旁。他向司机亮出一张卡片，车身便载着他腾空而起，车灯打出刺目的优先灯式，速度远超索莱纳那辆车法定限速许可的上限。
 
-### IV
+### IV / 四
 
 ===Original===
 Long Island Facility vaulted at the stars in great kangaroo-leaps of arch and cantilever span, jeweled in glass and metal as if the entire port were a mechanism for navigating interplanetary space. Rufus Sollenar paced its esplanades, measuring his steps, holding his arms still, for the short time until he could board the Mars rocket.
@@ -634,6 +625,7 @@ Ermine sighed. “Up to this moment, I had thought perhaps you might still salva
 Sollenar laughed. Then he stole a glance at Burr’s corner.
 
 ===Chinese===
+
 索莱纳朝厄明转过来一个狰狞的笑。「我把他打成了碎片。你要是把他的脸剥下来，就能看见。」
 
 厄明叹了口气。「直到此刻之前，我还以为您的局面或许尚可挽救。」
@@ -643,8 +635,6 @@ Sollenar laughed. Then he stole a glance at Burr’s corner.
 「是兴趣。你们的世界的任何一角，我都无从参与。感激吧，索莱纳先生。我早已不是多年前同 I.A.B. 签下合约时那个轻信的人了。」
 
 索莱纳大笑。随后他偷眼瞟了一下伯尔的那个角落。
-
----
 
 ===Original===
 The ship came down at Abernathy Field, in Aresia, the Terrestrial city. Industrialized, prefabricated, jerry-built and clamorous, the storm-proofed buildings huddled, but huddled proudly, at the desert’s edge.
@@ -710,6 +700,7 @@ He commandeered a private desk, a firearm and immediate time on the I.A.B. inter
 There was no point in waiting for comment to wend its way back from Earth. Ermine left. He went to a cab rank and paid the exorbitant fee for transportation outside Aresian city limits.
 
 ===Chinese===
+
 片刻之后，厄明站起身来。索莱纳的车已去得远了。厄明耸耸肩，去了本地广播电台。
 
 他征用了一张专用书桌、一支枪，和 I.A.B. 内部专线接往地球的即时通话权。等他那边的办公室把通话确认传回来，他报告道：
@@ -717,8 +708,6 @@ There was no point in waiting for comment to wend its way back from Earth. Ermin
 「索莱纳正在去火星人城市的路上。他想要一台伯尔装置的复制品——当然了，他杀伯尔的时候，已经把原件砸了个稀烂。我会跟进去，作最终处置。我先前报告的神志错乱正在急速恶化。如今他的应答，几乎全然错乱失当。来的航班上，他似乎一直盯着一只空座位上的什么东西。旁人同他说话，他明显常听成全然无关的另一回事。我预计搭接下来几班航机之一返回。」
 
 等着地球方面的意见一路迂回传来，毫无意义。厄明离开了。他走到出租车候客处，付下高昂的车资，要去阿雷西亚市界之外。
-
----
 
 ===Original===
 Close at hand, the Martian city was like a welter of broken pots. Shards of wall and roof joined at savage angles and pointed to nothing. Underfoot, drifts of vitreous material, shaped to fit no sane configuration, and broken to fit such a mosaic as no church would contain, rocked and slid under Sollenar’s hurrying feet.
@@ -750,7 +739,7 @@ A sounding strip ran down the doorjamb. He scratched his fingernails sharply alo
 
 门柱上垂下来一条传声带。他用指甲在上面狠狠刮了一记，放大了的震动顺着空心的墙壁传遍全屋，把他求入门内的声音震得格格作响。
 
-### V
+### V / 五
 
 ===Original===
 The door opened, and Martians stood looking. They were spindly-limbed and slight, their faces framed by folds of leathery tissue. Their mouths were lipped with horn as hard as dentures, and pursed, forever ready to masticate. They were pleasant neither to look at nor, Sollenar knew, to deal with. But Cortwright Burr had done it. And Sollenar needed to do it.
@@ -849,6 +838,7 @@ Sollenar looked closely at the Martian. “What kind of stories?”
 “He stole those patents! He couldn’t have used them on Earth.”
 
 ===Chinese===
+
 「哦，它让人给自己讲故事。」
 
 索莱纳凑近了端详那火星人。「什么样的故事？」
@@ -856,8 +846,6 @@ Sollenar looked closely at the Martian. “What kind of stories?”
 「随便哪种。」那火星人不动声色地说。「伯尔把想要的样子告诉了我们。他随身带着一个地球人装置的图纸——那装置靠屏幕上的画面和播出的声响，来传递讲给受众的故事细节。」
 
 「那些专利是他偷的！在地球上他根本用不成。」
-
----
 
 ===Original===
 “And why should he? Our device needs to convey no precise details. Any mind can make its own. It only needs to be put into a situation, and from there it can do all the work. If an auditor wishes a story of contact with other sexes, for example, the projector simply makes it seem to him, the next time he is with the object of his desire, that he is getting positive feedback﻿—that he is arousing a similar response in that object. Once that has been established for him, the auditor may then leave the machine, move about normally, conduct his life as usual﻿—but always in accordance with the basic situation. It is, you see, in the end a means of introducing system into his view of reality. Of course, his society must understand that he is not in accord with reality, for some of what he does cannot seem rational from an outside view of him. So some care must be taken, but not much. If many such devices were to enter his society, soon the circumstances would become commonplace, and the society would surely readjust to allow for it,” said the English-speaking Martian.
@@ -867,6 +855,7 @@ Several of the bystanders clacked sounds out to each other. Sollenar looked at t
 “And the device you gave Burr,” he asked the engineer, neither calmly nor hopefully. “What sort of stories could its auditors tell themselves?”
 
 ===Chinese===
+
 「他又何必用得着？我们的装置不需要传递任何精确的细节。随便哪个头脑，都能自己造出细节来。只需把它放进一个情境，从那儿起，余下的活计它全能自己包办。譬如说，受众若想要一个与别的性别接触的故事，投射器只需让他在下一次与心上人相处时，觉得自己正得到正向的反馈——觉得自己正在对方身上激起类似的反应。这一层一旦在他心里立住，受众便可以离开机器，照常走动，照常过日子——只是永远遵照那个基本情境。您看，归根结底，这是一套把秩序引进他现实观的手段。当然，他那个社会必须明白，他与现实并不合拍，因为从旁人眼里看，他做的有些事没法显得合乎理性。所以须得小心一二，但不必太多。倘若许多这样的装置进入他的社会，这样的境况很快就会司空见惯，社会也必定会重新调整，把它容纳进去。」说英语的火星人道。
 
 「这机器能在受众心里造出任何想要的情境？」
@@ -876,8 +865,6 @@ Several of the bystanders clacked sounds out to each other. Sollenar looked at t
 几个旁观者彼此咔哒作声。索莱纳眯起眼打量他们。这些人里头，明摆着不止一个会说英语的。
 
 「那么你们给伯尔的那台，」他问那位工程师，语气既不平静，也谈不上指望。「它的受众们，能给自己讲什么样的故事？」
-
----
 
 ===Original===
 The Martian cocked his head again. It gave him the look of an owl at a bedroom window. “Oh, there was one situation we were particularly instructed to include. Burr said he was thinking ahead to showing it to an acquaintance of his.
@@ -916,6 +903,7 @@ The Martian engineer cocked his head. “But your dream is over, Mr. Sollenar,�
 “Quite so. But you to your purposes and I to mine. Now give me one of those projectors. And set it to predispose a situation I am about to specify to you. Take however long it needs. The audience is a patient one.” He laughed, and tears gathered in his eyes.
 
 ===Chinese===
+
 索莱纳把双手深深插进口袋，掏出钞夹、零钱、钥匙、镶宝石的收音机；凡在身上的，都翻出来丢在地上，听硬币滚动的声响。
 
 「但愿我带来的还不止这些。」他笑了。「但愿我带的数目，抵得上外头那个人开枪打死我之后，将从我身上起走的那一笔。」
@@ -923,8 +911,6 @@ The Martian engineer cocked his head. “But your dream is over, Mr. Sollenar,�
 那火星工程师歪了歪头。「可您的梦已经完了，索莱纳先生。」他干巴巴地咔哒了一声。「不是吗？」
 
 「正是。不过你们有你们的用意，我有我的。现在，给我一台投射器。把它预置成我马上要向你们指定的那个情境。需要多久，尽管花多久。观众是有耐心的。」他笑了，眼泪在眼眶里聚拢来。
-
----
 
 ===Original===
 Mr. Ermine waited, isolated from the cold, listening to hear whether the rifle stock was slipping out of his fingers. He had no desire to go into the Martian building after Sollenar and involve third parties. All he wanted was to put Sollenar’s body under a dated marker, with as little trouble as possible.

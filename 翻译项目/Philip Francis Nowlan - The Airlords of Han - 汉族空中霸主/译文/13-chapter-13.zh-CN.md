@@ -16,7 +16,7 @@ The air balls were simply miniature swoopers of spherical shape, ultronically co
 The Han airship or any other target selected by the operator of such a combination was doomed. There was no escape. The spheres and torpedoes were too small to be hit. They could travel with the speed of bullets. They could trail a ship indefinitely, hover a safe distance from their mark, and strike at will. Finally, neither darkness nor smoke screens were any bar to their ultronic vision. The spheres, which had penetrated and explored Lo-Tan in their search for me, had floated through breaches in the walls and roofs made by their advance torpedoes.
 
 ===Chinese===
-空球不过是球形的微型俯冲艇，由几英里外的操作员在控制台前以超波操控，球上超波电视透镜在预定焦点拍到什么，他们的视屏上便是什么。主推进火箭发动机位于透镜的正对面，因此驾驭它只消让目标的影像始终居中在视屏的十字标线上。外壳对着陀螺稳定的核心，可随意作磁力移动。辅助火箭发动机让操作员能使球体侧移、后退或升降。有些球还装了设备，操作员通过超波广播不但能看，还能听；潜入洛-坦内部的大多数，则装了"话筒"，指望找到我、接上联络。还有一些装了二级控制——也就是说，操作端控制指挥着前面的视球，再透过它监视并驾驭一具走在前面的空中鱼雷（air torpedo）。
+空球不过是球形的微型俯冲艇，由几英里外的操作员在控制台前以超波操控，球上超波电视透镜在预定焦点拍到什么，他们的视屏上便是什么。主推进火箭发动机位于透镜的正对面，因此驾驭它只消让目标的影像始终居中在视屏的十字标线上。外壳对着陀螺稳定的核心，可随意作磁力移动。辅助火箭发动机让操作员能使球体侧移、后退或升降。有些球还装了设备，操作员通过超波广播不但能看，还能听；潜入洛-坦内部的大多数，则装了“话筒”，指望找到我、接上联络。还有一些装了二级控制——也就是说，操作端控制指挥着前面的视球，再透过它监视并驾驭一具走在前面的空中鱼雷（air torpedo）。
 
 汉人的飞艇，或这一组合的操作员选中的任何目标，都难逃一死。没有逃生之路。球和鱼雷小得打不中，飞得同子弹一样快。它们能无限地尾随一条船，在离目标安全距离上悬停，随时出击。何况黑夜也好，烟幕也好，都挡不住它们的超波视觉。潜进洛-坦搜寻我的那些球，就是从先行鱼雷在墙壁和顶盖上轰开的缺口里飘进去的。
 
@@ -32,9 +32,9 @@ Wilma had just finished explaining all this to me when I heard a noise outside m
 ===Chinese===
 威尔玛刚给我讲完这些，我听见门外起了动静。我低声警告了一句，便翻身倒回卧榻，装出不省人事。我不应门，敲门叫开门也无人答，一小队警察便破门而入，粗鲁地摇晃我。
 
-"空球，"我呻吟着，装作慢慢苏醒，"它从走廊进来的。瞧它把卫兵弄的。它准是擦着了我的头。它哪儿去了？"
+“空球，”我呻吟着，装作慢慢苏醒，“它从走廊进来的。瞧它把卫兵弄的。它准是擦着了我的头。它哪儿去了？”
 
-"走了，"那下级军官咕哝道，惊恐地四下张望。"是，八成走了。这些人断气有一阵了。还有这支手枪。球没等他用就结果了他。瞧，光束只在它掉落的地方穿进了墙。你是什么人？看着像个部民。哦对了，你是天生至尊的要犯。兴许我现在就该给你一光束。正好。人人都会当成意外。凭大龙起誓，我说到做到！"
+“走了，”那下级军官咕哝道，惊恐地四下张望，“是，八成走了。这些人断气有一阵了。还有这支手枪。球没等他用就结果了他。瞧，光束只在它掉落的地方穿进了墙。你是什么人？看着像个部民。哦对了，你是天生至尊的要犯。兴许我现在就该给你一光束。正好。人人都会当成意外。凭大龙起誓，我说到做到！”
 
 ---
 
@@ -50,7 +50,7 @@ It returned to me for all the world like an old-fashioned ghost, the blanket sti
 
 冷不防，枕头炸开了，我盖在那东西上面的一条毯子从榻上激射而出，正打在那人的腰眼上。我听得见他的脊梁在撞击下咔嚓断裂。紧接着它朝门口那群士兵飞去，把他们撞得东倒西歪，尖叫着朝走廊两边逃散。它毫不留情、快得惊人，挨个朝他们扑去，直到尸体横七竖八摊了一地，一个也没跑掉。
 
-它回到我跟前，活脱脱像老式故事里的鬼魂，毯子还搭在身上（一点也不碍它的超波视觉），在我面前"站"定。
+它回到我跟前，活脱脱像老式故事里的鬼魂，毯子还搭在身上（一点也不碍它的超波视觉），在我面前“站”定。
 
 ===Original===
 “The yellow devils were going to kill you, Tony,” I heard Wilma’s voice saying. “You’ve got to get out of there, Tony, before you are killed. Besides, we need you at the control boards, where you can make real use of your knowledge of the city. Have you your jumping belt, ultrophone and rocket gun?”
@@ -68,19 +68,19 @@ It returned to me for all the world like an old-fashioned ghost, the blanket sti
 “Good!” Wilma said. “But take that Han’s disintegrator pistol with you. And go right away, Tony. But wrap this ball in something and carry it with you. Just toss it from you if you are attacked. I’ll stay at the control board and operate it in case of emergency.”
 
 ===Chinese===
-"这些黄皮恶鬼正要杀你呢，托尼，"我听见威尔玛的声音说。"你必须趁没被杀先离开那儿，托尼。再说，控制台那边也需要你，你好把对这座城的了解真正派上用场。你的跳跃带、超波电话和火箭枪还在吗？"
+“这些黄皮恶鬼正要杀你呢，托尼，”我听见威尔玛的声音说，“你必须趁没被杀先离开那儿，托尼。再说，控制台那边也需要你，你好把对这座城的了解真正派上用场。你的跳跃带、超波电话和火箭枪还在吗？”
 
-"没了，"我答，"全没了。"
+“没了，”我答，“全没了。”
 
-"想摸到城墙的哪个豁口，或者摸上顶盖，都行不通，"她沉吟道。
+“想摸到城墙的哪个豁口，或者摸上顶盖，都行不通，”她沉吟道。
 
-"不行，守得太严，"我答，"就算你们在预定地点新轰开一个，我怕修理工和巡逻队也会抢在我前头赶到。"
+“不行，守得太严，”我答，“就算你们在预定地点新轰开一个，我怕修理工和巡逻队也会抢在我前头赶到。”
 
-"是啊，不等你也钻进一艘俯冲艇，他们就把你光了。"她补了一句。
+“是啊，不等你钻进一艘俯冲艇，他们一光束就把你化了。”她补了一句。
 
-"我告诉你我能做什么，威尔玛，"我出主意。"这城的路我熟得很。比方我顺一条井道下到山根。我想我出得去。谷里天黑，汉人看不见我，我就站在开阔地里，你们的超波镜能找到我。然后一艘俯冲艇迅速降下来接我。"
+“我告诉你我能做什么，威尔玛，”我出主意，“这城的路我熟得很。比方我顺一条井道下到山根。我想我出得去。谷里天黑，汉人看不见我，我就站在开阔地里，你们的超波镜能找到我。然后一艘俯冲艇迅速降下来接我。”
 
-"好！"威尔玛说。"把那汉人的裂解手枪带上。马上就走，托尼。这球用东西裹一裹，随身带着。遇袭就把它扔出去。我守在控制台前，万一有事就操纵它。"
+“好！”威尔玛说，“把那汉人的裂解手枪带上。马上就走，托尼。这球用东西裹一裹，随身带着。遇袭就把它扔出去。我守在控制台前，万一有事就操纵它。”
 
 ===Original===
 So I picked up ball and pistol, and thrust the hand in which I held it into the loose Han blouse I wore, wrapped the ball in a piece of sheeting, and stepped out in the corridor, hurrying toward the nearest magnetic car station, a couple of hundred feet down the corridor, for I had to cross nearly the entire width of the city to reach the shaft that went to the base of the mountain.
@@ -144,7 +144,7 @@ And her companion, arrogant in his immunity as a repair man, hesitated not a sec
 ===Chinese===
 她一看便倒抽一口冷气，惊惶地缩了回去。隔着面纱我也认出了她。她正是天生至尊本人的宠姬。
 
-"鄂-兰！"我脱口喊了出来，来不及收住。"什么——？"
+“鄂-兰！”我脱口喊了出来，来不及收住，“什么——？”
 
 一听她的名字，那士兵的头猛地抬起，姑娘自己也发出一声恐怖的尖叫，缩到她那壮实的同伴身边。这事若传进她主子的耳朵，她只有死路一条。
 
@@ -202,9 +202,9 @@ As the car glided swiftly along the brilliantly lit but deserted tunnel I conver
 With this the ball shot out of the car and flashed away, down the tunnel ahead of me. I heard a distant metallic thump, and crouched low in the speeding car, clapping my hands to my ears. The heavy detonation which followed, struck me like a blow, and left me gasping for breath. The car staggered like a living thing that had been struck, then gathered speed again and shot forward toward the gaping black hole where the gate had been.
 
 ===Chinese===
-"现在唯一的障碍，"我告诉她，"是隧道尽头那道厚重的闸门。守门的，我看门里门外都有岗。"
+“现在唯一的障碍，”我告诉她，“是隧道尽头那道厚重的闸门。守门的，我看门里门外都有岗。”
 
-"那样的话，托尼，"她答，"我让球先飞过去，把闸门炸掉。你听见它撞上闸门，就伏倒在车里，因为转眼我就引爆它。然后你就冲出闸门，冲进夜色。斥候艇正悬在上空，超波镜看得见你，而黑夜叫汉人看不见你。"
+“那样的话，托尼，”她答，“我让球先飞过去，把闸门炸掉。你听见它撞上闸门，就伏倒在车里，因为转眼我就引爆它。然后你就冲出闸门，冲进夜色。斥候艇正悬在上空，超波镜看得见你，而黑夜叫汉人看不见你。”
 
 话音未落，空球已射出车外，闪着光抢在我前头飞下隧道。我听见远处金属的一声闷响，便在疾驰的车里伏低，双手捂住耳朵。随后那沉重的爆响像一记重拳打在我身上，打得我喘不上气。车像个挨了打的活物般踉跄了一下，又提起速度，朝闸门原来所在处那个张开的黑洞射去。
 

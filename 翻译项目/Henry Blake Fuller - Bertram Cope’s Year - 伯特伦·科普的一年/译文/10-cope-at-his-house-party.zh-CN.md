@@ -92,13 +92,14 @@ Cope shook his head.
 "Why, it’s a sassafras. And this?"﻿—she thrust her toe into a thick, lustrous bed of tiny leaves that hugged the ground. "No, again? That’s kinnikinnick. Oh, my poor boy, you have everything to learn. Brought up in the country, too!"
 
 ===Chinese===
+
 「怕是不知道。」
 
 「那是紫树（tupelo）。还有这丛灌木，就在这儿？」她用手指拈起路旁一棵小树上一片肥大、光洁而带缺刻的叶子。
 
 科普摇了摇头。
 
-「哎呀，这是黄樟（sassafras）。还有这个？」——她把脚尖插进一厚层紧贴地面的、油亮的小叶子里。「又不知道？那是熊果（kinnikinnick）。哦，我可怜的孩子，你有的是要学的。还是在乡下调大的呢！」
+「哎呀，这是黄樟（sassafras）。还有这个？」——她把脚尖插进一厚层紧贴地面的、油亮的小叶子里。「又不知道？那是熊果（kinnikinnick）。哦，我可怜的孩子，你有的是要学的。还是在乡下长大的呢！」
 
 ===Original===
 "But, really," said Cope in defense, "Freeford isn’t so small as *that*. And even in the country one may turn by preference to books. Try me on primroses and date-palms and pomegranates!"

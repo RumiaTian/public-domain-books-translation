@@ -54,7 +54,7 @@ At nine thirty we were ready, stripped to the lightest of necessary equipment. E
 Lieutenant May took us out over the top on schedule time, and we started for the position to be taken. We walked erect but in the strictest silence for about a thousand yards. At that time the distances were great on the Somme, as the Big Push was in full swing, and the advance had been fast. Trench systems had been demolished, and in many places there were only shell holes and isolated pieces of trench defended by machine guns. The whole movement had progressed so far that the lines were far apart and broken, so much so that in many cases the fighting had come back to the open work of early in the war.
 
 ===Chinese===
-整件事听上去简单得跟 ABC 一样。我们只消开过去把地方占了就是。上尉没说那儿会有多少德国佬（Boche），也没说我们动手抢人家那处舒舒服服的小阵地时，他们会干些什么。说实在的，他把德国佬漫不经心地略出了账外。我没有。我知道我们中间有些人——多半是大多数人——回不来了。
+整件事听上去就像一二三一样简单。我们只消开过去把地方占了就是。上尉没说那儿会有多少德国佬（Boche），也没说我们动手抢人家那处舒舒服服的小阵地时，他们会干些什么。说实在的，他把德国佬漫不经心地略出了账外。我没有。我知道我们中间有些人——多半是大多数人——回不来了。
 
 我挑人挑得很仔细，只要最沉着、最稳当、投弹技术最好的。他们大半是当年跟我在多佛一起待过的人。宣布局下人选的时候，我觉得自己像个刽子手。
 
@@ -276,7 +276,7 @@ I was there a week and had a bully time. The place had been a fashionable wateri
 ===Chinese===
 送回医院一查，我得了弹震症。心脏也震离了位。骨头倒一根没断，虽然浑身酸痛，几根肋骨被拽得错了位，每吸一口气都像挨一刀。此外，我的神经垮了。最轻的响动都能吓得我蹦起一尺高，身上还一阵阵地抽搐。
 
-满一星期的时候，我问军医（M.O.）我能不能捞到回布莱蒂（Blighty，英国兵对本土的叫法）的资格，他说看样子不行，至少不会直接回。他倒是觉得，医院会留我观察一两个月，看看结果怎样。这位军官是个加拿大人，有幽默感，和气得很。我告诉他，要是这回的“磕碰”换不来布莱蒂，我宁可回部队去，挣一处真格的。他哈哈大笑，提笔把我批到了法国北部海岸奥尔特-奥尼瓦尔（Ault-Onival）的一处海滨疗养地。
+满一星期的时候，我问军医官（M.O.）我能不能捞到回布莱蒂（Blighty，英国兵对本土的叫法）的资格，他说看样子不行，至少不会直接回。他倒是觉得，医院会留我观察一两个月，看看结果怎样。这位军官是个加拿大人，有幽默感，和气得很。我告诉他，要是这回的“磕碰”换不来布莱蒂，我宁可回部队去，挣一处真格的。他哈哈大笑，提笔把我批到了法国北部海岸奥尔特-奥尼瓦尔（Ault-Onival）的一处海滨疗养地。
 
 我在那儿待了一个星期，快活极了。这地方战前是个时髦的海滨浴场，我去的时候，暂住的人口大半是有钱的比利时人。他们三天两头设宴请客，想方设法让营地四千个小伙子开心。基督教青年会（Y.M.C.A.）支起一座大帐篷，使出浑身解数照料大兵。几乎夜夜有演出、电影和音乐。伙食好得不得了，床铺舒舒服服——对一个刚从前线下来的人来说，这差不多就拼出“天堂”两个字了。
 
@@ -292,7 +292,7 @@ At the end of the week I was better but still shaky. I started pestering the M.O
 
 我想，海滩上那光辉的一星期，险些儿把刚刚抛在身后的前线苦日子都变成值当的了。我的挚友威尔斯下士有一套古怪的伦敦佬哲学，他常说，他喜欢闹胃疼，因为疼停下来的时候实在太舒坦了。本着同一条道理，我几乎相信，在战壕里蹲上一个月也是桩乐事——因为爬出来的那一刻实在太舒坦了。
 
-星期满了我见好，可还是发虚。我开始缠着军医，求他批我去布莱蒂。他不批，我便把对后方医院那位大夫说过的一套原话搬出来——送不了英国，就送我回部队。这狠心货竟拿我的话当了真，把我打发回了营。
+星期满了我见好，可还是发虚。我开始缠着军医官，求他批我去布莱蒂。他不批，我便把对后方医院那位大夫说过的一套原话搬出来——送不了英国，就送我回部队。这狠心货竟拿我的话当了真，把我打发回了营。
 
 ===Original===
 I rejoined on the Somme again just as they were going back for the second time in that most awful part of the line. Many of the old faces were gone. Some had got the wooden cross, and some had gone to Blighty.

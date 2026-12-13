@@ -228,7 +228,7 @@ He bowed gravely, and, after a brief pause, began:
 ===Original===
 “Again, the note was addressed to Dr. Stephen Gray, not to Dr. Cornish. They knew your name and address, although you had only just come there, and they did not know Dr. Cornish, who was an old resident. How was this? The only explanation seemed to be that they had read the report of the inquest, or even been present at it. You there stated publicly that your temporary address was at 61, Mecklenburgh Square; that you were, in fact, a bird of passage; and you gave your full name and your age. Now if any fraud was being carried out, a bird of passage, who might be difficult to find later, and a young one at that, was just the most suitable kind of doctor.
 ===Chinese===
-“再者，那张便条上写的是斯蒂芬·格雷医生，不是康尼什医生。你才到那一带不久，他们就知道了你的姓名住址；而康尼什医生是老住户，他们反倒不认识。这是怎么说？唯一的解释似乎是：他们读过验尸审讯的报道，甚至到过堂。你在堂上公开说过，你的临时住址在梅克伦堡广场61号；也就是说，你是只过路候鸟；你还报了全名和年纪。要知道，倘若正有什么骗局在施行，一只过路候鸟——日后难寻踪迹，何况还是只年轻的候鸟——恰恰是最合式的医生。
+“再者，那张便条上写的是斯蒂芬·格雷医生，不是康尼什医生。你才到那一带不久，他们就知道了你的姓名住址；而康尼什医生是老住户，他们反倒不认识。这是怎么说？唯一的解释似乎是：他们读过验尸审讯的报道，甚至到过堂。你在堂上公开说过，你的临时住址在梅克伦堡广场 61 号；也就是说，你是只过路候鸟；你还报了全名和年纪。要知道，倘若正有什么骗局在施行，一只过路候鸟——日后难寻踪迹，何况还是只年轻的候鸟——恰恰是最合式的医生。
 
 ===Original===
 “To sum up the evidence at this stage: The circumstances, taken as a whole, suggested in the strongest possible manner that there was something fraudulent about this cremation. That fraud must be some kind of substitution or personation with the purpose of obtaining a certificate that some person had been cremated who had, in fact, not been cremated. In that case it was nearly certain that the dead man was not Simon Bendelow; for the certificates would be required to agree with the false appearances, not with the true. There was a suggestion﻿—but only a speculative one﻿—that the deception might have been effected by means of a wax mask.
@@ -288,7 +288,7 @@ He bowed gravely, and, after a brief pause, began:
 ===Original===
 “In the first place,” he replied, “I inferred that he looked on her as a dangerous person who might have some knowledge of his transactions with her father. This was probably the explanation of his attempt when he cut the brake-wire of her bicycle. But the second, more desperate attack, was made, I assume, when he had realized the existence of the plaster mask, and supposed that she knew of it, too. If he had killed her, he would probably have made another search with the studio fully lighted up.
 ===Chinese===
-“首先，”他答道，“我推断他把玛丽昂看作一个危险人物，怕她对她父亲同他之间的交易有所知晓。他剪断她自行车闸线的那次图谋，多半便是这个缘故。而第二次更下狠手的袭击，我推想是在他获知石膏面模的存在、又疑心她也知情之后下的手。他若杀了她，多半还要打着灯、把画室照个通明，再搜上一遍。”
+“首先，”他答道，“我推断他把玛丽昂看作一个危险人物，怕她对她父亲同他之间的交易有所知晓。他剪断她自行车闸线的那次图谋，多半便是这个缘故。而第二次更下狠手的袭击，我推想是在他获知石膏面模的存在、又疑心她也知情之后下的手。他若杀了她，多半还要打着灯、把画室照个通明，再搜上一遍。
 
 ===Original===
 “To return to our inquiry. You see that I had a mass of hypothesis but not a single real fact. But I still had a firm belief that a wax mask had been made and that﻿—if it had not been destroyed﻿—there must be a plaster mask somewhere in the studio. That was what I came to look for that morning; and as it happens that I am some six inches taller than Bendelow was, I was able to see what had been invisible to him. When I discovered that mask, and when Marion had disclaimed all knowledge of it, my hopes began to rise. But when you identified the face as that of Morris, I felt that our problem was solved. In an instant, my card-house of speculative hypothesis was changed into a solid edifice. What had been but bare possibilities had now become so highly probable that they were almost certainties.

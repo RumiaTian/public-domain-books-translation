@@ -58,7 +58,7 @@ It was a truly appalling experience. Utterly unprepared for this awful apparitio
 ===Original===
 Recovering somewhat from the shock of this sudden and fearful encounter, I stood up and rapidly considered what I had better do. It was clearly not for me to make any examination or meddle with the corpse in any way; indeed, when I considered the early hour and the remoteness of this solitary place, it seemed prudent to avoid the possibility of being seen there by any chance stranger. Thus reflecting, with my eyes still riveted on the pallid, impassive face, so strangely sleeping below the glassy surface and conveying to me somehow a dim sense of familiarity, I pocketed my tubes, and, turning back, stole away along the woodland track, treading lightly, almost stealthily, as one escaping from the scene of a crime.
 ===Chinese===
-从这场突然而可怕的相遇的震撼中稍稍定下神来，我站起身，飞快地盘算着下一步该怎么办。显然，不该由我来验看，也不该以任何方式惊动这具尸体；的确，想到时辰尚早、此地又是这般僻静，还是谨慎为妙，免得被哪个偶然路过的陌生人看见我在这里。我一面这样想着，一面目光仍钉在那张苍白、木然的脸——它在玻璃似的水面下奇怪地沉睡着，不知怎的给我一种隐隐的似曾相识之感——一面把管子装进口袋，转身往回走，沿着林中小学蹑足而去，脚步放得极轻，几乎是偷偷摸摸的，像一个人正从犯罪现场逃开。
+从这场突然而可怕的相遇的震撼中稍稍定下神来，我站起身，飞快地盘算着下一步该怎么办。显然，不该由我来验看，也不该以任何方式惊动这具尸体；的确，想到时辰尚早、此地又是这般僻静，还是谨慎为妙，免得被哪个偶然路过的陌生人看见我在这里。我一面这样想着，一面目光仍钉在那张苍白、木然的脸——它在玻璃似的水面下奇怪地沉睡着，不知怎的给我一种隐隐的似曾相识之感——一面把管子装进口袋，转身往回走，沿着林中小径蹑足而去，脚步放得极轻，几乎是偷偷摸摸的，像一个人正从犯罪现场逃开。
 
 ===Original===
 Very different was my mood, as I retraced my steps, from that in which I had come. Gone was all my gaiety and holiday spirit. The dread meeting had brought me into an atmosphere of tragedy, perchance even of something more than tragedy. With death I was familiar enough; death as it comes to men, prefaced by sickness or even by injury. But the dead man who lay in that still and silent pool in the heart of the wood had come there by none of the ordinary chances of normal life. It seemed barely possible that he could have fallen in by mere misadventure, for the pond was too shallow and its bottom shelved too gently for accidental drowning to be conceivable. Nor was the strange, sequestered spot without significance. It was just such a spot as might well be chosen by one who sought to end his life﻿—or another’s.
@@ -173,7 +173,7 @@ She looked up at me, and to my relief answered me with quiet composure:
 ===Original===
 There was nothing more to be said; and loath as I was to leave her alone with the dead, my heart assented to her decision. In her place, I should have had the same feeling. Accordingly, with a promise to return as quickly as I could, I stole away along the woodland track. When I turned to take a last glance at her before plunging into the wood, she was once more leaning over the head that lay in her lap, looking with fond grief into the impassive face and stroking the dank hair.
 ===Chinese===
-再没有别的话可说了；虽然我不忍把她独自留在死者身边，我的内心却赞成她的决定。我若处在她的地位，也会有同样的心情。于是，我答应尽快赶回来，便沿着林中小学悄悄离开了。在我正要没入林中时，回头看了她最后一眼，只见她又俯身对着躺在膝上的那颗头，带着深情的哀恸凝望那张木然的脸，抚着那湿漉漉的头发。
+再没有别的话可说了；虽然我不忍把她独自留在死者身边，我的内心却赞成她的决定。我若处在她的地位，也会有同样的心情。于是，我答应尽快赶回来，便沿着林中小径悄悄离开了。在我正要没入林中时，回头看了她最后一眼，只见她又俯身对着躺在膝上的那颗头，带着深情的哀恸凝望那张木然的脸，抚着那湿漉漉的头发。
 
 ===Original===
 My intention had been to go straight to the police-station, when I had ascertained its whereabouts, and make my report to the officer in charge. But a fortunate chance rendered this proceeding unnecessary, for, at the moment when I emerged from the top of Wood Lane, I saw a police-officer, mounted on a bicycle﻿—a road patrol, as I assumed him to be﻿—approaching along the Archway Road. I hailed him to stop, and as he dismounted and stepped on to the footway I gave him a brief account of the finding of the body and my meeting with the daughter of the dead man. He listened with calm, businesslike interest, and, when I had finished, said:
@@ -188,7 +188,7 @@ My intention had been to go straight to the police-station, when I had ascertain
 ===Original===
 I agreed gladly to this arrangement, and when I had seen him mount his machine and shoot away along the road, I turned back down the Lane and reentered the wood. Before taking up my post, I walked quickly down the path and along the track to the opening by the pond. My new friend was sitting just as I had left her, but she looked up as I emerged from the track and advanced towards her. I told her briefly what had happened and was about to retire when she asked: “Will they take him to our house?”
 ===Chinese===
-我欣然同意了这个安排，看着它跨上车、顺着大路飞驰而去，我便转身走下木巷，重新进了林子。在上岗等候之前，我快步顺着小路沿窄径走到池塘边的空地。我这位新朋友还坐在我离开时的老地方，但我从径口一出来朝她走去时，她抬起了头。我把经过简单告诉了她，正要退开，她问道：“他们会把他抬回我们家吗？”
+我欣然同意了这个安排，看着他跨上车、顺着大路飞驰而去，我便转身走下木巷，重新进了林子。在上岗等候之前，我快步顺着小路沿窄径走到池塘边的空地。我这位新朋友还坐在我离开时的老地方，但我从径口一出来朝她走去时，她抬起了头。我把经过简单告诉了她，正要退开，她问道：“他们会把他抬回我们家吗？”
 
 ===Original===
 “I am afraid not,” I replied. “There will have to be an inquiry by the coroner, and until that is finished his body will have to remain in the mortuary.”
@@ -597,7 +597,7 @@ When we reentered the courtroom, we found our chairs moved up to the table, and 
 “Yes. It is the body which I saw lying in a pond in Churchyard Bottom Wood on the morning of the 16th instant﻿—last Tuesday.”
 
 ===Chinese===
-“看过。那正是本月16日早晨——上星期二——我看见躺在教堂墓场林中一个池塘里的遗体。”
+“看过。那正是本月16日早晨——上星期二——我看见躺在教堂洼林中一个池塘里的遗体。”
 
 ===Original===
 “Can you tell us how long deceased had been dead when you first saw the body?”
@@ -1077,7 +1077,7 @@ When the last witness had been heard, the coroner glanced at his notes and then 
 “Now the person who killed the deceased came to the place where the act was done provided with a solution of a very powerful and uncommon vegetable poison. He was also provided with a very special appliance﻿—to wit, a hypodermic syringe﻿—for injecting it into the body. The fact that he was furnished with the poison and the appliance creates a strong enough presumption that he came to this place with the deliberate intention of killing the deceased. That is to say, this fact constitutes strong evidence of premeditation.
 
 ===Chinese===
-“再说，杀死死者的那个人来到行凶之地时，随身备着一种毒性极烈、极为罕见的植物毒药的溶液。他还备有一件十分特殊的器具——即皮下注射器——以便把它注入人体。他既备有毒药又备有器具，这一事实足以构成很强的推定：他来此地时便怀着杀死死者的蓄意。也就是说，这一事实构成了预谋的有力证据。”
+“再说，杀死死者的那个人来到行凶之地时，随身备着一种毒性极烈、极为罕见的植物毒药的溶液。他还备有一件十分特殊的器具——即皮下注射器——以便把它注入人体。他既备有毒药又备有器具，这一事实足以构成很强的推定：他来此地时便怀着杀死死者的蓄意。也就是说，这一事实构成了预谋的有力证据。
 
 ===Original===
 “As to the motive for this act, we are completely in the dark; nor have we any evidence pointing to the identity of the person who committed that act. But a coroner’s inquest is not necessarily concerned with motives, nor is it our business to fix the act on any particular person. We have to find how and by what means the deceased met his death; and for that purpose we have clear and sufficient evidence. I need say no more, but will leave you to agree upon your finding.”
@@ -1155,7 +1155,7 @@ Suddenly she turned to me and said, abruptly, almost harshly:
 “It is beyond bearing!” she exclaimed. “If his death had been natural, I would have tried to resign myself to it. I would have tried to put my grief away. But to think that his happy, useful life has been snatched from him﻿—that he has been torn from us who loved him by the deliberate act of this murderer﻿—it is unendurable. It will be with me every hour of my life until I die. And every hour I shall call on God for justice against this wretch.”
 
 ===Chinese===
-“这叫人无法承受！”她高声道。“倘若他是自然死亡，我会努力顺从认命。我会努力把哀痛收起来。可一想到他那快乐而有用的生命竟被生生夺去——一想到他竟被这个杀人凶手蓄意从我这些爱他的人身边夺走——这实在叫人忍受不了。直到我死，这创痛将伴随我生命的每一个钟头。而每一个钟头，我都要祈求上帝惩办这个恶棍，还我公道。”
+“这叫人无法承受！”她高声道。“倘若他是自然死亡，我会努力顺从认命。我会努力把哀痛收起来。可一想到他那快乐而有用的生命竟被生生夺去——一想到他竟被这个杀人凶手蓄意从我们这些爱他的人身边夺走——这实在叫人忍受不了。直到我死，这创痛将伴随我生命的每一个钟头。而每一个钟头，我都要祈求上帝惩办这个恶棍，还我公道。”
 
 ===Original===
 I looked at her with a sort of admiring surprise. A quiet, gentle girl as I believed her to be at ordinary times, now, with her flushed cheeks, her flashing eyes and ominous brows, she reminded me of one of the heroines of the French Revolution. Her grief seemed to be merged in a longing for vengeance.
@@ -1203,7 +1203,7 @@ As Miss Boler seemed to confirm this invitation, I thanked them both and took my
 The evidence of the murder, which had fallen like a thunderbolt on us all, had a special significance for me; for I knew that Dr. Thorndyke was behind this discovery, though to what extent I could not judge. The medical witness was an obviously capable man, and it might be that he would have made the discovery without assistance. But a needle-puncture in the back is a very inconspicuous thing. Ninety-nine doctors in a hundred would almost certainly have overlooked it, especially in the case of a body apparently “found drowned,” and seeming to call for no special examination beyond the search for gross injuries. The revelation was very characteristic of Thorndyke’s methods and principles. It illustrated in a most striking manner the truth which he was never tired of insisting on: that it is never safe to accept obvious appearances, and that every case, no matter how apparently simple and commonplace, should be approached with suspicion and scepticism and subjected to the most rigorous scrutiny. That was precisely what had been done in this case; and thereby an obvious suicide had been resolved into a cunningly planned and skilfully executed murder. It was quite possible that, but for my visit to Thorndyke, those cunning plans would have succeeded and the murderer have secured the cover of a verdict of “Death by misadventure” or “Suicide while temporarily insane.” At any rate, the results had justified me in invoking Dr. Thorndyke’s aid; and the question now arose whether it would be possible to retain him for the further investigation of the case.
 
 ===Chinese===
-这项谋杀的证词，如晴天霹雳般落在我们所有人头上，对我却另有一层特殊的意义；因为我知道，这一发现的背后有桑代克博士在，尽管介入多深我无从判断。那位医学证人显然是个干练的人，也许没有外力相助他也能有所发现。可是背上的一个针孔，是件极不显眼的东西。一百个医生里有九十九个几乎必定会把它放过，尤其是面对一具显然“溺毙被发现”的遗体，似乎除了查找重大外伤之外，无须再作任何特别的检验。这一揭秘，极具桑代克手法与信条的本色。它以最触目的方式印证了他不厌其烦谆谆教诲的那条真理：轻信表面现象从来靠不住；任何案件，无论看起来多么简单平常，都应以怀疑与审慎的态度对待，施以最严格的细察。本案正是照此办理的；于是，一桩一目了然的自杀，被解析成了一场谋划狡诈、手法娴熟的谋杀。倘若不是我去拜访了桑代克，那些狡诈的谋划很可能早已得逞，凶手也稳稳当当地拿到了‘意外死亡’或‘一时精神失常下的自杀’裁断的庇护。无论如何，结果证明我求助桑代克博士是求对了；眼下的问题是，能否把他延请下来，对本案作进一步的调查。
+这项谋杀的证词，如晴天霹雳般落在我们所有人头上，对我却另有一层特殊的意义；因为我知道，这一发现的背后有桑代克博士在，尽管介入多深我无从判断。那位医学证人显然是个干练的人，也许没有外力相助他也能有所发现。可是背上的一个针孔，是件极不显眼的东西。一百个医生里有九十九个几乎必定会把它放过，尤其是面对一具显然“溺毙被发现”的遗体，似乎除了查找重大外伤之外，无须再作任何特别的检验。这一揭秘，极具桑代克手法与信条的本色。它以最触目的方式印证了他不厌其烦谆谆教诲的那条真理：轻信表面现象从来靠不住；任何案件，无论看起来多么简单平常，都应以怀疑与审慎的态度对待，施以最严格的细察。本案正是照此办理的；于是，一桩一目了然的自杀，被解析成了一场谋划狡诈、手法娴熟的谋杀。倘若不是我去拜访了桑代克，那些狡诈的谋划很可能早已得逞，凶手也稳稳当当地拿到了“意外死亡”或“一时精神失常下的自杀”裁断的庇护。无论如何，结果证明我求助桑代克博士是求对了；眼下的问题是，能否把他延请下来，对本案作进一步的调查。
 
 ===Original===
 This was the project that had occurred to me as I listened to the evidence and realized how completely the unknown murderer had covered up his tracks. But there were difficulties. Thorndyke might consider such an investigation outside his province. Again, the costs involved might be on a scale entirely beyond my means. The only thing to be done was to call on Thorndyke and hear what he had to say on the subject, and this I determined to do on the first opportunity. And having formed this resolution, I made my way back by the shortest route to Mecklenburgh Square, where the evening consultations were now nearly due.
@@ -1301,7 +1301,7 @@ We proceeded in this funereal manner up the stairs to the first floor on the lan
 ===Original===
 She advanced to the door of a room and opened it softly, and I followed in a somewhat uncomfortable frame of mind. It seemed to me that I had no function but that of a mere figurehead. Dr. Cropper, whom I knew by name as a physician of some reputation, had made the diagnosis and prescribed the treatment, neither of which I, as a mere beginner, would think of contesting. It was an unsatisfactory, even an ignominious, position from which my professional pride revolted. But apparently it had to be accepted.
 ===Chinese===
-她走到一间房的门前，轻轻推开门，我怀着几分不自在的心思跟了进去。依我看，我在这里除了做个幌子，再没有别的职司。克罗珀医生——他的名字我知道，是位颇有声望的内科——诊断已经下了，治法已经定了，这两样，我一个初出茅庐的新手，想也不必想去置喙。这是个叫人丧气、甚至有失体面的位置，我的职业自尊对它大不服气。可是看样子，也只有认了。
+她走到一间房的门前，轻轻推开门，我怀着几分不自在的心思跟了进去。依我看，我在这里除了做个幌子，再没有别的职司。克罗珀医生——他的名字我知道，是位颇有声望的内科医生——诊断已经下了，治法已经定了，这两样，我一个初出茅庐的新手，想也不必想去置喙。这是个叫人丧气、甚至有失体面的位置，我的职业自尊对它大不服气。可是看样子，也只有认了。
 
 ===Original===
 Mr. Bendelow was a most remarkable-looking man. Probably he had always been somewhat peculiar in appearance; but now the frightful emaciation (which strongly confirmed Cropper’s diagnosis) had so accentuated his original peculiarities that he had the appearance of some dreadful, mirthless caricature. Under the influence of the remorseless disease, every structure which was capable of shrinking had shrunk to the vanishing-point, leaving the unshrinkable skeleton jutting out with a most horrible and grotesque effect. His great hooked nose, which must always have been strikingly prominent, stuck out now, thin and sharp, like the beak of some bird of prey. His heavy, beetling brows, which must always have given to his face a frowning sullenness, now overhung sockets which had shrunk away into mere caverns. His naturally high cheekbones were now not only prominent, but exhibited the details of their structure as one sees them in a dry skull. Altogether, his aspect was at once pitiable and forbidding. Of his age I could form no estimate. He might have been a hundred. The wonder was that he was still alive; that there was yet left in that shrivelled body enough material to enable its mechanism to continue its functions.
@@ -1439,7 +1439,7 @@ This conclusion, to which my reflections led again and again, committed me to th
 The train of reflection which brought me to this conclusion had brought me also, by way of Pentonville, to the more familiar neighbourhood of Clerkenwell, and I had just turned into a somewhat squalid bystreet, which seemed to bear in the right direction, when my attention was arrested by a brass plate affixed to the door of one of those hybrid establishments, intermediate between a shop and a private house, known by the generic name of “Open Surgery.” The name upon the plate﻿—“Dr. Solomon Usher”﻿—awakened certain reminiscences. In my freshman days there had been a student of that name at our hospital; a middle-aged man (elderly, we considered him, seeing that he was near upon forty), who, after years of servitude as an unqualified assistant, had scraped together the means of completing his curriculum. I remembered him very well: a facetious, seedy, slightly bibulous but entirely good-natured man, invincibly amiable (as he had need to be), and always in the best of spirits. I recalled the quaint figure that furnished such rich material for our schoolboy wit; the solemn spectacles, the ridiculous side-whiskers, the chimney-pot hat, the formal frock-coat (too often decorated with a label secretly pinned to the coattail, and bearing some such inscription as “This style 10/6,” or other scintillations of freshman humour), and, looking over the establishment, decided that it seemed to present a complete congruity with that well-remembered personality. But the identification was not left to mere surmise, for even as my eye roamed along a range of stoppered bottles that peeped over the wire blind, the door opened and there he was, spectacles, side-whiskers, top-hat, and frock-coat, all complete, plus an œdematous-looking umbrella.
 
 ===Chinese===
-这番思绪引我得出结论，也顺带领我取道佩顿维尔（Pentonville），走进较为熟悉的克莱肯维尔一带。我刚拐进一条似乎方向不差、却有些破烂的小街，注意力便被门上的一块铜牌吸引住了——那宅子介乎店铺与住家之间，通称“开放诊所”（Open Surgery）。牌上的名字——“所罗门（Solomon）·厄舍博士”——唤醒了几分旧忆。我读新生的年月里，我们医院里有个同名的学生；中年人一个（我们都算他老辈，因为他年近四十），做了多年无照助理的苦差之后，才攒凑出修完学业的资费。我记得他很清楚：一个爱打趣、衣衫寒酸、微嗜杯中物却全无恶意的老好人，和气得没有一点脾气（他也非如此不可），而且永远兴致绝佳。我记得那副古怪的身影曾为我们学童式的机智供应过多少上好素材：庄严的眼镜、可笑的连鬓络腮胡、烟囱管帽式的大礼帽、一板一眼的长礼服（后摆上常被人偷偷别上一张标签，写着“此款 10 先令 6 便士”之类的字样，或是新生幽默的其他火花）；我把这宅子上下打量一番，断定它同记忆中那位人物可谓处处相合。何况这认定也并不全凭猜测，因为就在我的目光溜过铁纱窗后探头探脑的一排磨口瓶之际，门开了，他本人就在那儿——眼镜、连鬓胡、大礼帽、长礼服，一应俱全，外加一把浮肿似的雨伞。
+这番思绪引我得出结论，也顺带领我取道佩顿维尔（Pentonville），走进较为熟悉的克莱肯维尔一带。我刚拐进一条似乎方向不差、却有些破烂的小街，注意力便被门上的一块铜牌吸引住了——那宅子介乎店铺与住家之间，通称“开放诊所”（Open Surgery）。牌上的名字——“所罗门·厄舍博士（Dr. Solomon Usher）”——唤醒了几分旧忆。我读新生的年月里，我们医院里有个同名的学生；中年人一个（我们都算他老辈，因为他年近四十），做了多年无照助理的苦差之后，才攒凑出修完学业的资费。我记得他很清楚：一个爱打趣、衣衫寒酸、微嗜杯中物却全无恶意的老好人，和气得没有一点脾气（他也非如此不可），而且永远兴致绝佳。我记得那副古怪的身影曾为我们学童式的机智供应过多少上好素材：庄严的眼镜、可笑的连鬓络腮胡、烟囱管帽式的大礼帽、一板一眼的长礼服（后摆上常被人偷偷别上一张标签，写着“此款 10 先令 6 便士”之类的字样，或是新生幽默的其他火花）；我把这宅子上下打量一番，断定它同记忆中那位人物可谓处处相合。何况这认定也并不全凭猜测，因为就在我的目光溜过铁纱窗后探头探脑的一排磨口瓶之际，门开了，他本人就在那儿——眼镜、连鬓胡、大礼帽、长礼服，一应俱全，外加一把浮肿似的雨伞。
 
 ===Original===
 He did not recognize me at first﻿—naturally, for I had changed a good deal more than he had in the five or six years that had slipped away﻿—but inquired gravely if I wished to see him. I replied that it had been the dearest wish of my heart, now at length gratified. Then, as I grinned in his face, my identity suddenly dawned on him.
@@ -1667,7 +1667,7 @@ I picked it up and turned it over in my fingers. “No,” I said; “it is not 
 “That is hardly a fair way of putting it,” he protested. “The people at Scotland Yard have got their hands pretty full, and they can’t spend their time in speculating about cases in which there is no evidence. They can’t create evidence; and you can see for yourself that there isn’t the ghost of a clue to the identity of the man who committed this murder. But they are keeping the case in mind, and meanwhile we have got to report any new facts that may turn up. Those were our instructions, and when I heard them I decided to do a bit of investigating on my own, with the Superintendent’s permission, of course.
 
 ===Chinese===
-“这么说可不大公道，”他抗议道，“苏格兰场那些人手头的事满得不能再满，总不能把时间耗费在毫无证据的案子上凭空推想。证据是造不出来的；您自己也看得见，对行凶之人的身份，连一丝线索的影子都没有。不过他们把这案子记在心里，而在此期间，凡有新事实冒头，我们都有责任呈报。给我们的指示就是这些；我一听，便决定自己动手做一点侦查——当然是征得了警司的许可。”
+“这么说可不大公道，”他抗议道，“苏格兰场那些人手头的事满得不能再满，总不能把时间耗费在毫无证据的案子上凭空推想。证据是造不出来的；您自己也看得见，对行凶之人的身份，连一丝线索的影子都没有。不过他们把这案子记在心里，而在此期间，凡有新事实冒头，我们都有责任呈报。给我们的指示就是这些；我一听，便决定自己动手做一点侦查——当然是征得了警司的许可。
 
 ===Original===
 “Well, I began by searching the wood thoroughly, but I got nothing out of that excepting Mr. D’Arblay’s hat, which I found in the undergrowth not far from the main path.
@@ -1879,7 +1879,7 @@ I looked at Miss D’Arblay in consternation. “What wretches?” I asked.
 “It was really rather a terrifying experience,” said Miss D’Arblay; “and most mysterious. You know Southwood Lane and the long, steep hill at the bottom of it?” I nodded, and she continued: “I have been going down to the studio every day on my bicycle, just to tidy up, and, of course, I went by Southwood Lane. It is really the only way. But I always put on the brake at the top of the hill and go down quite slowly because of the crossroads at the bottom. Well, three days ago I started as usual and ran down the Lane pretty fast until I got on the hill. Then I put on the brake; and I could feel at once that it wasn’t working.”
 
 ===Chinese===
-“那真是一场吓人的遭遇，”达布雷小姐说，“而且蹊跷极了。你晓得南伍德巷（Southwood Lane），还有巷子尽头那条又长又陡的坡道吧？”我点了点头，她便接着说：“这些天我每天骑车下去到画室，只为收拾归置一番，自然每次都走南伍德巷。那实在是唯一的走法。不过一到坡顶我总先捏上闸，慢慢悠悠地下去，因为坡底是个十字路口。喏，三天前我照常出发，顺着巷子骑得挺快，一直到了坡顶。这时我捏上闸——立刻就觉出闸不管用了。”
+“那真是一场吓人的遭遇，”达布雷小姐说，“而且蹊跷极了。你晓得索斯伍德巷（Southwood Lane），还有巷子尽头那条又长又陡的坡道吧？”我点了点头，她便接着说：“这些天我每天骑车下去到画室，只为收拾归置一番，自然每次都走索斯伍德巷。那实在是唯一的走法。不过一到坡顶我总先捏上闸，慢慢悠悠地下去，因为坡底是个十字路口。喏，三天前我照常出发，顺着巷子骑得挺快，一直到了坡顶。这时我捏上闸——立刻就觉出闸不管用了。”
 
 ===Original===
 “Has your bicycle only one brake?” I asked.
@@ -1897,7 +1897,7 @@ I looked at Miss D’Arblay in consternation. “What wretches?” I asked.
 “However, mercifully the Archway Road was clear when I flew across it, and I steered to run on down Muswell Hill Road, which is nearly in a line with the lane. But suddenly I saw a steam roller and a heavy cart, side by side and taking up the whole of the road. There was no room to pass. The only possible thing was to swerve round, if I could, into Wood Lane. And I just managed it. But Wood Lane is pretty steep, and I flew down it faster than ever. That nearly broke down my nerve; for at the bottom of the lane is the wood﻿—the horrible wood that I can never even think of without a shudder. And there I seemed to be rushing towards it to my death.”
 
 ===Chinese===
-“所幸的是，我飞掠过阿奇韦路时路上空空荡荡，我便把定方向，顺着和巷子几乎连成一线的马斯韦尔山路（Muswell Hill Road）继续往下冲。可冷不丁地，我看见一辆蒸汽压路机和一辆重载货车并排而行，占满了整条路。没有一点可穿的空隙。唯一的指望，就是若还来得及，拐进伍德巷（Wood Lane）去。我总算勉强拐了进去。可伍德巷也陡得很，我顺着它冲得比先前更快。这几乎把我的胆气吓破了；因为巷子的尽头就是那片树林——那片可怖的树林，我如今连想一想都要打个寒噤。而我那时似乎正朝着它、朝着我的死亡飞冲过去。
+“所幸的是，我飞掠过阿奇韦路时路上空空荡荡，我便把定方向，顺着和巷子几乎连成一线的马斯韦尔山路（Muswell Hill Road）继续往下冲。可冷不丁地，我看见一辆蒸汽压路机和一辆重载货车并排而行，占满了整条路。没有一点可穿的空隙。唯一的指望，就是若还来得及，拐进木巷（Wood Lane）去。我总算勉强拐了进去。可木巷也陡得很，我顺着它冲得比先前更快。这几乎把我的胆气吓破了；因为巷子的尽头就是那片树林——那片可怖的树林，我如今连想一想都要打个寒噤。而我那时似乎正朝着它、朝着我的死亡飞冲过去。”
 
 ===Original===
 She paused and drew a deep breath, and her hand shook so that the cup which it held rattled in the saucer.
@@ -1999,7 +1999,7 @@ Miss Boler sniffed. “Looks to me more like deliberate malice,” said she.
 “I hope you will,” said Miss Boler; and this closed the topic so far as conversation went, though I suspect that, in the interval of silence that followed, we all continued to pursue it in our thoughts. And to all of us, doubtless, the mention of Churchyard Bottom Wood had awakened memories of that fatal morning when the pool gave up its dead. No reference to the tragedy had yet been made, but it was inevitable that the thoughts which were at the back of all our minds should sooner or later come to the surface. They were, in fact, brought there by me, though unintentionally; for, as I sat at the table, my eyes had strayed more than once to a bust﻿—or rather a head, for there were no shoulders﻿—which occupied the centre of the mantelpiece. It was apparently of lead, and was a portrait, and a very good one, of Miss D’Arblay’s father. At the first glance I had recognized the face which I had first seen through the water of the pool. Miss D’Arblay, who was sitting facing it, caught my glance, and said: “You are looking at that head of my dear father. I suppose you recognized it?”
 
 ===Chinese===
-“希望你说到做到，”博勒小姐说；话到这儿，这个话题便算谈完了——不过我疑心，在随后那段沉默里，我们三人仍在各自心里把它琢磨下去。而且，教堂墓场林（Churchyard Bottom Wood）这名字一被提起，无疑唤醒了我们每个人对那个致命早晨的记忆——那一天，池水交出了它怀抱的死者。悲剧本身还没有人提及只字，可压在我们所有人心底的念头迟早要浮上表面，这是免不了的。而事实上，把它带上表面的正是我，尽管并非有意；因为我坐在桌旁，目光已不止一次溜到一座半身像上——说得更确切些是一颗头像，因为它没有双肩——那像端踞在壁炉架的正中。它看来是铅制的，是一件肖像，而且是件上好的肖像，塑的是达布雷小姐的父亲。我一眼就认出了那张脸——我最初是在池水里看见它的。达布雷小姐正坐在头像对面，撞见我的目光，便说：“你在瞧我亲爱的父亲的这颗头像。我想你认出它了吧？”
+“希望你说到做到，”博勒小姐说；话到这儿，这个话题便算谈完了——不过我疑心，在随后那段沉默里，我们三人仍在各自心里把它琢磨下去。而且，教堂洼林（Churchyard Bottom Wood）这名字一被提起，无疑唤醒了我们每个人对那个致命早晨的记忆——那一天，池水交出了它怀抱的死者。悲剧本身还没有人提及只字，可压在我们所有人心底的念头迟早要浮上表面，这是免不了的。而事实上，把它带上表面的正是我，尽管并非有意；因为我坐在桌旁，目光已不止一次溜到一座半身像上——说得更确切些是一颗头像，因为它没有双肩——那像端踞在壁炉架的正中。它看来是铅制的，是一件肖像，而且是件上好的肖像，塑的是达布雷小姐的父亲。我一眼就认出了那张脸——我最初是在池水里看见它的。达布雷小姐正坐在头像对面，撞见我的目光，便说：“你在瞧我亲爱的父亲的这颗头像。我想你认出它了吧？”
 
 ===Original===
 “Yes, instantly. I should take it to be an excellent likeness.”
@@ -3036,12 +3036,12 @@ This, however, was unnecessary, as there was only one staircase, and I was not a
 ===Original===
 The filling-up of the forms was a portentous business which was carried out in the drawing-room under the superintendence of Mrs. Morris, and was watched with respectful interest by the two spinsters. When it was finished and I had handed the registration certificate to Mrs. Morris, Cropper gathered up the forms “B” and “C,” and slipped them into a long envelope on which the Medical Referee’s address was printed.
 ===Chinese===
-填写那些表格是煞有介事的一桩大事，在客厅里、莫里斯太太的监督之下进行，两位独身女士怀着恭敬的兴味在旁观看。填完之后，我把登记证明书交到莫里斯太太手里；克罗珀把“B”表和“C”表收拢，塞进一只长信封——信封上印着医学督察（Medical Referee）的地址。
+填写那些表格是煞有介事的一桩大事，在客厅里、莫里斯太太的监督之下进行，两位独身女士怀着恭敬的兴味在旁观看。填完之后，我把登记证明书交到莫里斯太太手里；克罗珀把 B 表和 C 表收拢，塞进一只长信封——信封上印着医学督察（Medical Referee）的地址。
 
 ===Original===
 “I will post this off tonight,” said he; “and you will send in Form A, Mrs. Morris, when you have filled it in.”
 ===Chinese===
-“这个我今晚就寄出去，”他说；“至于“A”表（Form A），莫里斯太太，你填好之后递上去就是。”
+“这个我今晚就寄出去，”他说；“至于 A 表（Form A），莫里斯太太，你填好之后递上去就是。”
 
 ===Original===
 “I have sent it off already,” she replied.
@@ -3505,7 +3505,7 @@ I agreed readily, only too glad to take an active part in the investigation; and
 The mist, which had been gathering since the early afternoon, began to thicken ominously as I approached Abbey Road, Hornsey, from Crouch End Station, causing me to quicken my pace so that I might make my destination before the fog closed in; for this was my first visit to Marion D’Arblay’s studio, and the neighbourhood was strange to me. And in fact I was none too soon; for hardly had I set my hand on the quaint bronze knocker above the plate inscribed “Mr. J. D’Arblay,” when the adjoining houses grew pale and shadowy and then vanished altogether.
 
 ===Chinese===
-午后便开始积聚的薄雾，在我从克劳奇末端站（Crouch End Station）走向霍恩西（Hornsey）的艾比路（Abbey Road）时，不祥地浓了起来，催得我加快脚步，好赶在大雾合拢之前到达目的地；因为这是我初次造访玛丽昂·达布雷的画室，这一带我并不熟。而事实上我也几乎不曾早到；我的手才搭上那方镌着“J. D'Arblay 先生”的门牌上方的古雅青铜门环，两旁的房屋便已变得灰白朦胧，随即整个儿隐没了。
+午后便开始积聚的薄雾，在我从克劳奇恩德站（Crouch End Station）走向霍恩西（Hornsey）的艾比路（Abbey Road）时，不祥地浓了起来，催得我加快脚步，好赶在大雾合拢之前到达目的地；因为这是我初次造访玛丽昂·达布雷的画室，这一带我并不熟。而事实上我也几乎不曾早到；我的手才搭上那方镌着“J. D'Arblay 先生”的门牌上方的古雅青铜门环，两旁的房屋便已变得灰白朦胧，随即整个儿隐没了。
 
 ===Original===
 My elaborate knock﻿—in keeping with the distinguished knocker﻿—was followed by soft, quick footsteps, the sound whereof set my heart ticking in double-quick time; the door opened, and there stood Miss D’Arblay, garbed in a most alluring blue smock or pinafore, with sleeves rolled up to the elbow, with a smile of friendly welcome on her comely face, and looking so sweet and charming that I yearned then and there to take her in my arms and kiss her. This, however being inadmissible, I shook her hand warmly and was forthwith conducted through the outer lobby into the main studio, where I stood looking about me with amused surprise. She looked at me inquiringly as I emitted an audible chuckle.
@@ -3553,7 +3553,7 @@ She glanced smilingly round the studio, and for the first time, apparently, the 
 “Now you are being foolish,” she replied; “wilfully and deliberately foolish. You know very well that all these heads have got to be fitted with wigs; and you couldn’t fit a wig to a head that already had a fine covering of plaster curls. But I must admit that it rather detracts from the beauty of a girl’s head if you represent it without hair. The models used to hate it when they were shown with heads like old gentlemen’s, and so did poor Daddy; in fact, he usually rendered the hair in the clay, just sketchily, for the sake of the model’s feelings and his own, and took it off afterwards with a wire tool. But there is the kettle boiling over. I must make the tea.”
 
 ===Chinese===
-“你这会儿是成心犯傻了，”她答道，“存心又故意地傻。你心里明白得很，这些头颅统统都要配上假发；一尊头上若已顶着满头漂亮的石膏卷发，假发可就扣不上去了。不过我得承认，把一位姑娘的头塑成秃子，实在有损她的美貌。模特儿们从前就不乐意被翻成老绅士似的脑袋，可怜的爸爸也不乐意；实际上，他通常会在黏土上把头发做出来——只是草草几笔——好顾全模特儿的情绪，也顾全他自己的，过后再用钢丝刮刀把它刮掉。可是壶里的水开得都溢出来了。我得沏茶了。
+“你这会儿是成心犯傻了，”她答道，“存心又故意地傻。你心里明白得很，这些头颅统统都要配上假发；一尊头上若已顶着满头漂亮的石膏卷发，假发可就扣不上去了。不过我得承认，把一位姑娘的头塑成秃子，实在有损她的美貌。模特儿们从前就不乐意被翻成老绅士似的脑袋，可怜的爸爸也不乐意；实际上，他通常会在黏土上把头发做出来——只是草草几笔——好顾全模特儿的情绪，也顾全他自己的，过后再用钢丝刮刀把它刮掉。可是壶里的水开得都溢出来了。我得沏茶了。”
 
 ===Original===
 While this ceremony was being performed I strolled round the studio and inspected the casts, more particularly the heads and faces. Of these latter the majority were obviously modelled, but I noticed a number with closed eyes, having very much the appearance of death masks. When we had taken our places at the little table near the great gas-ring I inquired what they were.
@@ -3613,7 +3613,7 @@ While this ceremony was being performed I strolled round the studio and inspecte
 “Yes,” she said; “only a few weeks old. But I have the same feeling. I seem to have known you for years, and as for Arabella, she speaks of you as if she had nursed you from infancy. You have a very insinuating way with you.”
 
 ===Chinese===
-“是啊，”她说，“不过才几个星期的交情。可我有同样的感觉。我仿佛已经认识你许多年了；至于阿拉贝拉，她讲起诉你来，就像她是从襁褓里把你奶大似的。你身上自有一种悄没声儿溜进人心里去的做派。”
+“是啊，”她说，“不过才几个星期的交情。可我有同样的感觉。我仿佛已经认识你许多年了；至于阿拉贝拉，她讲起你来，就像她是从襁褓里把你奶大似的。你身上自有一种悄没声儿溜进人心里去的做派。”
 
 ===Original===
 “Oh, don’t spoil it by calling me insinuating!” I protested.
@@ -4165,7 +4165,7 @@ I pressed her hand and felt her fingers close on mine. Then I turned away, and w
 Of my cautious statement and her keen cross-examination I will say nothing. I made the proceedings as short as was decent, for I wanted, if possible, to take counsel with Thorndyke. On my explaining this, the brevity of my account was condoned, and even my refusal of food.
 
 ===Chinese===
-至于我那番字斟句酌的陈述和她那场厉害的盘诘，我这里一概不表。我把这番经过压缩到体面所许的最短，因为如果办得到，我想去同桑代克商议。经我这么一解释，我叙述的简短得了宽宥，连我连一点吃食都回绝，也一并受了原谅。
+至于我那番字斟句酌的陈述和她那场厉害的盘诘，我这里一概不表。我把这番经过压缩到体面所许的最短，因为如果办得到，我想去同桑代克商议。经我这么一解释，我叙述的简短得了宽宥，连我回绝吃食，也一并受了原谅。
 
 ===Original===
 “But remember, Arabella,” I said, as she escorted me to the gate, “she has had a very severe shock. The less you say to her about the affair for the present the quicker will be her recovery.”
@@ -4177,7 +4177,7 @@ Of my cautious statement and her keen cross-examination I will say nothing. I ma
 With this warning I set forth through the rapidly thinning fog to catch the first conveyance that I could find to bear me southward.
 
 ===Chinese===
-叮咐了这一番，我便动身走进迅速变薄的雾里，去赶我能寻到的头一件载我南行的车马。
+叮嘱了这一番，我便动身走进迅速变薄的雾里，去赶我能寻到的头一件载我南行的车马。
 
 ## XI Arms and the Man / 第十一章 武器与人
 
@@ -4724,10 +4724,10 @@ He regarded me for some moments with a strangely intent expression. Then he aske
 
 ===Chinese===
 “怎么回事，格雷？”桑代克问，他显然已经瞧出了我的惊愕。
-“这真是天下少有的巧事！”我叫道，“你还记不记得我跟你提起过一位莫里斯先生？”
+“这真是天下少有的巧事！”我叫道，“您还记不记得我跟您提起过一位莫里斯先生？”
 “那个做古董生意的？”他问。
 “对。喏，这就是他的脸。”
-他以一种异样专注的神情注视了我片刻，然后问道：“您说这是莫里斯的脸，是讲它长得像他的脸呢，还是您能确切指认？”
+他以一种异样专注的神情注视了我片刻，然后问道：“你说这是莫里斯的脸，是讲它长得像他的脸呢，还是你能确切指认？”
 
 ===Original===
 “I identify it positively. I can swear to the identity. It isn’t a face that one would forget. And if any doubt were possible, there is this harelip scar, which you can see quite plainly on the cast.”
@@ -4749,8 +4749,8 @@ He regarded me for some moments with a strangely intent expression. Then he aske
 
 ===Chinese===
 “它重要在哪儿呢？”我问。
-“重要在这里，”他答道，“这个莫里斯，达布雷小姐并不认识；可她父亲并非不认识他。这就证明，达布雷先生曾同一些他女儿毫不知情的人有过来往。这桩凶案的种种情形本已表明必然存在这样的人；如今我们掌握了他们存在的实证，还能给其中一位‘安个住处、起个名字’了。而且您会注意到，这个人是个做古玩生意的商贩，做的说不定还有更可疑的营生。恰好有一丝迹象暗示，他结交的熟人里恐怕有些相当蹊跷的人物。”
-“他生前似乎对石膏面模颇有几分嗜好，”我说，“我记得他店里的橱窗上就摆着一只。”
+“重要在这里，”他答道，“这个莫里斯，达布雷小姐并不认识；可她父亲并非不认识他。这就证明，达布雷先生曾同一些他女儿毫不知情的人有过来往。这桩凶案的种种情形本已表明必然存在这样的人；如今我们掌握了他们存在的实证，还能给其中一位‘安个住处、起个名字’了。而且你会注意到，这个人是个做古玩生意的商贩，做的说不定还有更可疑的营生。恰好有一丝迹象暗示，他结交的熟人里恐怕有些相当蹊跷的人物。”
+“他似乎对石膏面模颇有几分嗜好，”我说，“我记得他店里的橱窗上就摆着一只。”
 “您父亲受人委托，做过许多活人面模或遗容面模吗，达布雷小姐？”桑代克问。
 
 ===Original===
@@ -5621,7 +5621,7 @@ As soon as he was gone I looked out from my hiding-place and listened attentivel
 The second man was some considerable distance ahead, for his footsteps came to me but faintly, and I did not seem to be gaining on him; and I took it that his speed was a fair measure of that of the man in front. Keeping thus within hearing of my quarry, I sped on, turning over the amazing situation in my bewildered mind. The first man was a mystery to me, though apparently not to Thorndyke. Who could he be, and why on earth was he taking this prodigious amount of trouble to get rid of a harmless person like myself? For there could be no mistake as to the magnitude of the efforts that he was making. He must have waited outside the studio; followed Marion and me to her home, and there kept a patient vigil of over two hours, waiting for me to come out. It was a stupendous labour. And what was it all about? I could not form the most shadowy guess; while as to the other man, the very thought of him reduced me to a state of hopeless bewilderment.
 
 ===Chinese===
-第二个人已在前头相当远的地方了，因为他的脚步声传到我耳中已很微弱，我似乎也追不近他；由此我推断，他的速度大抵是前头那人速度的一个可靠尺度。我就这样保持在我那“猎物”的耳程之内，一路疾行，脑子里翻来覆去地琢磨这匪夷所思的局面。第一个人对我是个谜，虽然对桑代克显然不是。他能是谁呢？又究竟为什么要费这么惊天动地的气力，来甩掉我这样一个无害的人？因为他所下功夫之巨，是无可置疑的。他必定在画室外守候过；跟踪玛丽昂和我到她家，又在那里耐心守了两个多钟头，专等我出来。这是一桩浩大的苦役。而这一切究竟是为了什么？我连最渺茫的猜测都无从形成；至于另一个人，单是想到他，就教我陷入一种无可救药的迷乱。
+第二个人已在前头相当远的地方了，因为他的脚步声传到我耳中已很微弱，我似乎也追不近他；由此我推断，他的速度大抵是前头那人速度的一个可靠尺度。我就这样保持在我那“猎物”的耳程之内，一路疾行，脑子里翻来覆去地琢磨这匪夷所思的局面。第一个人对我是个谜，虽然对桑代克显然不是。他能是谁呢？又究竟为什么要费这么惊天动地的气力，来除掉我这样一个无害的人？因为他所下功夫之巨，是无可置疑的。他必定在画室外守候过；跟踪玛丽昂和我到她家，又在那里耐心守了两个多钟头，专等我出来。这是一桩浩大的苦役。而这一切究竟是为了什么？我连最渺茫的猜测都无从形成；至于另一个人，单是想到他，就教我陷入一种无可救药的迷乱。
 
 ===Original===
 As my reflections petered out to this rather nebulous conclusion, I halted for a moment to listen for the footsteps ahead. They were still audible, though they sounded somewhat farther away. But now I caught the sound of other footsteps, approaching from behind. Someone else was coming down the lane. Of course, there was nothing surprising in that circumstance, for, after all, this was a public thoroughfare, little frequented as it was, especially after dark. Nevertheless, something in the character of those footsteps put me on the qui vive. For this man, too, was walking quickly﻿—very quickly﻿—and with a certain stealthiness, as if he had rubber-soled boots, and, like the rest of us, was making as little noise as possible.
@@ -5639,7 +5639,7 @@ I walked on at my previous rapid pace, keeping my ears cocked now both fore and 
 I looked back from time to time, but without stopping or slackening my pace, trying to pierce the deep obscurity of the narrow, closed-in lane. But it was a dark winter’s night, and the high fences shut out even the glimmer from the murky sky. It was not until the approaching footfalls sounded quite near that I was able, at length, to make out a smear of deeper darkness on the general obscurity. Then I drew out my pistol and, withdrawing the safety catch, put my hand, grasping it, into my overcoat pocket. Having thus made ready for possible contingencies, I watched the black shape emerge from the darkness until it developed into a tall, portly man, bearing down on me with long, swinging strides, when I halted and drew back against the fence to let him pass.
 
 ===Chinese===
-我不时回头张望，但脚下一停不停、一步不缓，想看穿这条夹墙窄巷深处的浓暗。可那是个漆黑的冬夜，高高的围栏连浑浊天际透出的一点微光也遮了个严实。直到逼近的脚步声听上去已经相当近了，我才终于在那片朦胧里辨出一团更深的暗影。于是我拔出手枪，打开保险，握着它的手插进大衣口袋。这样为可能的变故备好后，我便望着那团黑影从黑暗里显现出来，逐渐化做一个高大魁伟的男人，迈着大幅摆荡的步子朝我直压过来；这时我停住脚，退到围栏边，给他让路。
+我不时回头张望，但脚下一停不停、一步不缓，想看穿这条夹墙窄巷深处的浓暗。可那是个漆黑的冬夜，高高的围栏连浑浊天际透出的一点微光也遮了个严实。直到逼近的脚步声听上去已经相当近了，我才终于在那片朦胧里辨出一团更深的暗影。于是我拔出手枪，打开保险，握着它的手插进大衣口袋。这样为可能的变故备好后，我便望着那团黑影从黑暗里显现出来，逐渐化作一个高大魁伟的男人，迈着大幅摆荡的步子朝我直压过来；这时我停住脚，退到围栏边，给他让路。
 
 ===Original===
 But he had no intention of passing. As he came up to me, he, too, halted, and, looking into my face with undissembled curiosity, he addressed me in a brusque though not uncivil tone.
@@ -5984,12 +5984,12 @@ The officer nodded, and, having been inducted into an easy chair, by the side of
 ===Original===
 “I take it,” said Thorndyke, “that probate of the will had been granted.”
 ===Chinese===
-“是的；那一类手续都已办结。于是威尔逊转而去寻那两位见证人，这回运气好些。那是两位上了年纪的老小姐，同住在霍恩西特恩派克巷（Turnpike Lane）的一所宅子里。她们对本德洛所知不多，因为是在他卧床之后才结识的他。引荐的是他的朋友兼房东太太莫里斯太太，她常领她们上楼到他房里，陪他说说话、宽宽心。不过对于他的死，她们知之甚详：她们见过棺中的他，还一路把他送到了伊尔福德火葬场（Ilford Crematorium）。”
+“我料想，”桑代克说，“遗嘱认证已经核准了。”
 
 ===Original===
 “Yes; everything in that way had been finished up. Well, on this, Wilson went off in search of the witnesses, and he had better luck this time. They were two elderly spinsters who lived together in a house in Turnpike Lane, Hornsey. They didn’t know much about Bendelow, for they had only made his acquaintance after he had taken to his bed. They were introduced to him by his friend and landlady, Mrs. Morris, who used to take them up to his room to talk to him and cheer him up a bit. However, they knew all about his death, for they had seen him in his coffin and they followed him to the Ilford Crematorium.”
 ===Chinese===
-“我料想，”桑代克说，“遗嘱认证已经核准了。”
+“是的；那一类手续都已办结。于是威尔逊转而去寻那两位见证人，这回运气好些。那是两位上了年纪的老小姐，同住在霍恩西特恩派克巷（Turnpike Lane）的一所宅子里。她们对本德洛所知不多，因为是在他卧床之后才结识的他。引荐的是他的朋友兼房东太太莫里斯太太，她常领她们上楼到他房里，陪他说说话、宽宽心。不过对于他的死，她们知之甚详：她们见过棺中的他，还一路把他送到了伊尔福德火葬场（Ilford Crematorium）。”
 
 ===Original===
 “Ha!” said Thorndyke. “So he was cremated.”
@@ -6029,12 +6029,12 @@ The officer nodded, and, having been inducted into an easy chair, by the side of
 ===Original===
 “Oh, yes. The old ladies told him that. But he went to Somerset House and got a copy of the death certificate. I haven’t got that, as he took it back with him; but the cause of death was cancer of the pylorus﻿—that’s some part of the gizzard, I believe, but you’ll know all about it. At any rate, there was no doubt on the subject, as the two doctors made a postmortem before they signed the death certificate. It was all perfectly plain and straightforward.
 ===Chinese===
-“哦，查了。两位老太太对他讲了。不过他还是去了萨默塞特宫，调了死亡证明书的副本。这份东西不在我手里，他带回去了；死因是幽门癌——我想那是胃上的什么部位吧，这些您自然门儿清。反正这一节毫无疑义，因为两位医生签署死亡证明书之前，做过尸体剖检。一切明明白白、规规矩矩。”
+“哦，查了。两位老太太对他讲了。不过他还是去了萨默塞特宫，调了死亡证明书的副本。这份东西不在我手里，他带回去了；死因是幽门癌——我想那是胃上的什么部位吧，这些您自然门儿清。反正这一节毫无疑义，因为两位医生签署死亡证明书之前，做过尸体剖检。一切明明白白、规规矩矩。
 
 ===Original===
 “Well, so much for Mr. Bendelow. When Wilson had done with him, he turned his attention to Crile. And then he really did get a proper shakeup. When he was at Somerset House, looking up Bendelow’s death certificate, it occurred to him just to run his eye down the list and make sure that Crile was still in the land of the living. And there, to his astonishment, he found Crile’s name. He was dead, too! And not only was he dead: he, also, had died of cancer﻿—it was the pancreas this time; another part of the gizzard﻿—and he had died at Hoxton, too, and he had died just four days before Bendelow. The thing was ridiculous. It looked like a conspiracy. But here again everything was plain and aboveboard. Wilson got a copy of the certificate and called on the doctor who had signed it, a man named Usher. Of course, Dr. Usher remembered all about the case as it had occurred quite recently. There was not a shadow of doubt that Crile was dead. Usher had helped to put him in his coffin and had attended at his funeral; and he, too, had no difficulty in picking out Crile’s photograph, and he had no doubt at all as to what Crile died of. So there it was. Queer as it looked, there was no denying the plain facts. Those two crooks had slipped through the fingers of the law, so far as it was possible to see.
 ===Chinese===
-“得，本德洛先生的事便是这些。威尔逊把他办结之后，便把心思转到了克赖尔身上。这一回，他可是结结实实吓了一跳。原来他在萨默塞特宫查本德洛的死亡证明书时，忽然想到顺着名单扫上一眼，好确证克赖尔还在人世。岂料一扫之下，他惊呆了：克赖尔的名字赫然在列。他也死了！而且不光是死：他也死于癌症——这回是胰腺，胃上的又一处——而且也死在霍克斯顿，还恰恰比本德洛早死四天。这事简直荒唐，瞧着倒像一场串通。可到了这一步，一切又都是明白敞亮的。威尔逊调了证明书副本，去拜访签署它的医生——一个名叫厄舍的人。自然，厄舍博士对这桩案子记得清清楚楚，因为事情就出在不久之前。克赖尔死了，这一点没有一丝可疑：厄舍亲手帮着把他装殓入棺，还亲临了葬礼；他也能毫不费力地从照片中挑出克赖尔，而对克赖尔死于何症，更是没有半点疑问。喏，就是这样。瞧着再蹊跷，明白的事实也无从抵赖。这两个歹徒，就眼面前所能看到的而言，已经从法网的指缝里溜了过去。”
+“得，本德洛先生的事便是这些。威尔逊把他办结之后，便把心思转到了克赖尔身上。这一回，他可是结结实实吓了一跳。原来他在萨默塞特宫查本德洛的死亡证明书时，忽然想到顺着名单扫上一眼，好确证克赖尔还在人世。岂料一扫之下，他惊呆了：克赖尔的名字赫然在列。他也死了！而且不光是死：他也死于癌症——这回是胰腺，胃上的又一处——而且也死在霍克斯顿，还恰恰比本德洛早死四天。这事简直荒唐，瞧着倒像一场串通。可到了这一步，一切又都是明白敞亮的。威尔逊调了证明书副本，去拜访签署它的医生——一个名叫厄舍的人。自然，厄舍博士对这桩案子记得清清楚楚，因为事情就出在不久之前。克赖尔死了，这一点没有一丝可疑：厄舍亲手帮着把他装殓入棺，还亲临了葬礼；他也能毫不费力地从照片中挑出克赖尔，而对克赖尔死于何症，更是没有半点疑问。喏，就是这样。瞧着再蹊跷，明白的事实也无从抵赖。这两个歹徒，就眼面前所能看到的而言，已经从法网的指缝里溜了过去。
 
 ===Original===
 “But I must admit that I was not quite satisfied; the circumstances were so remarkably odd. I told Wilson so, and I advised him to look further into the matter. I reminded him of the D’Arblay murder and the finding of that guinea, but he said that the murder was our affair, that the men he had come to look for were dead, and that was all that concerned him. So back he went to New York, taking with him the death certificates and the two photographs with the certificates of recognition on the backs of them. But he left the notes of the case with me, on the chance that they might be useful to me, and the two sets of fingerprints, which certainly don’t seem likely to be of much use under the circumstances.”
@@ -6234,7 +6234,7 @@ The Superintendent scratched his chin thoughtfully. “It’s a bit of a job to 
 ===Original===
 “It is my opinion,” replied Thorndyke﻿—“of course, I may be wrong﻿—but it is my considered opinion that the Crile who is in that coffin is not the Crile whose fingerprints are in your possession.”
 ===Chinese===
-“依我之见——当然，我也许错了——但这是我深思熟虑后的意见：棺中那个克赖尔，并非您手中握有指纹的那个克赖尔。”
+“依我之见，”桑代克答道，“当然，我也许错了——但这是我深思熟虑后的意见：棺中那个克赖尔，并非您手中握有指纹的那个克赖尔。”
 
 ===Original===
 “Very well, Doctor,” said Miller, rising and picking up his hat, “that is good enough for me. I won’t ask you for your reasons because I know you won’t give them. But I have known you long enough to feel sure that you wouldn’t give a definite opinion like that unless you had got something pretty solid to go on. And I don’t think we shall have any difficulty about the exhumation order after what you have said.”
@@ -6462,7 +6462,7 @@ Thorndyke shook his head. “If I had known,” he replied, “I should have tol
 “Perfectly,” the latter replied, a little glumly, I thought, “and you may rely on us both to do everything that we can to keep the affair secret.”
 
 ===Chinese===
-“明白得很，”后者答道，我觉得语气里透着几分阴沉，“这事您尽可能赖我们两个，我们必竭尽所能，把事情瞒住。”
+“明白得很，”后者答道，我觉得语气里透着几分阴沉，“这事您大可信赖我们两个，我们必竭尽所能，把事情瞒住。”
 
 ===Original===
 With this we all emerged from the screen and walked back slowly towards the gate; and as we went, I strove vainly to get my ideas into some kind of order. But the more I considered the astonishing event which had just happened the more incomprehensible did it appear. And yet I saw plainly that it could not really be incomprehensible since Thorndyke had actually arrived at its probability in advance. The glaring discrepancies and inconsistencies which chased one another through my mind could not be real. They must be susceptible of reconciliation with the observed facts. But by no effort was I able to reconcile them.
@@ -6993,11 +6993,11 @@ Thorndyke shook his head. “No,” he replied. “I have not been able to get a
 “No,” was the reply. “I have no description of him at all.”
 
 ===Chinese===
-“可是，”米勒不依不饶，“笼统地说说，我们到底来干什么？我了解的是，那两位女士——本德洛（Bendelow）遗嘱的见证人——马上就要到了。她们来干什么？你指望从她们那里问出什么来吗？”
+“可是，”米勒不依不饶，“笼统地说说，我们到底来干什么？我了解的是，那两位女士——本德洛（Bendelow）遗嘱的见证人——马上就要到了。她们来干什么？您指望从她们那里问出什么来吗？”
 “我抱有几分希望，”他答道，“能从她们那里了解到一点东西。尤其是，我要检验一下她们对本德洛的辨认。”
-“哈！这么说，你弄到他的照片了？”
+“哈！这么说，您弄到他的照片了？”
 桑代克摇了摇头。“没有，”他答道，“我一直没能弄到他的照片。”
-“那你有他相貌的准确描述？”
+“那您有他相貌的准确描述？”
 “也没有，”这就是回答，“关于他的相貌，我手头没有任何描述。”
 
 ===Original===
@@ -7008,9 +7008,9 @@ The Superintendent turned sharply to confront my fellow apprentice, whose eyes t
 “It’s no use asking me, sir,” said he. “I’m only an accessory before the fact, so to speak. But you’ll know all about it when the ladies arrive﻿—and I rather think I hear ’em coming now.”
 
 ===Chinese===
-警司把帽子往桌上一掼。“那你到底有什么呀，先生？”他心烦意乱地喝问道，“你知道，要就辨认的事检验这两位证人，你总得有点什么才行。你没有照片，没有相貌描述，也不可能把本人带来，因为眼下的他，正以骨灰的形态安息在一只小小的陶罐里。那么请问，你到底有什么？”
+警司把帽子往桌上一掼。“那您到底有什么呀，先生？”他心烦意乱地喝问道，“您知道，要就辨认的事检验这两位证人，您总得有点什么才行。您没有照片，没有相貌描述，也不可能把本人带来，因为眼下的他，正以骨灰的形态安息在一只小小的陶罐里。那么请问，您到底有什么？”
 桑代克面带高深莫测的微笑，望着这位怒不可遏的警司，又朝波尔顿瞟了一眼。波尔顿刚刚蹑手蹑脚地溜进屋来，正听得满面皱纹笑开了花，那副神情夸张得很，我当场便断定此人是同谋。
-“你最好问问波尔顿，”桑代克说，“这一回的舞台监督是他。”
+“您最好问问波尔顿，”桑代克说，“这一回的舞台监督是他。”
 警司猛地转过身来，面对我这位学徒同伴，后者的双眼随即隐没进鱼尾纹的重重迷宫之中。
 “问我也是白问，先生，”他说，“可以这么说，我不过是事前从犯罢了。等两位女士一到，您就全知道了——而且我好像已经听见她们上楼来了。”
 
@@ -7147,10 +7147,10 @@ As neither of the ladies raised any objection to this programme, we all took our
 “The next move on my part is to lay a sworn information against him as the murderer of Julius D’Arblay; which I will do now, if you will administer the oath and witness my signature.” As he spoke Thorndyke produced a paper from his pocket and laid it on the coffin.
 
 ===Chinese===
-“原来这就是本德洛先生，”他说，“我看他也不过如此，而且我看不出他能帮上我们什么忙。不过你倒是让那两位老太太结结实实吓了一大跳，这我一点也不奇怪。当然，这口棺材里装的不会是真尸首，可这东西做得惟妙惟肖，把那两个可怜的老太婆糊弄得够呛。博士，这件事你有什么要跟我们讲的？我看得出，你不管搞的什么计划，反正又得手了。你的计划从来都会得手。可这究竟算什么？这个实验证明了什么？”
+“原来这就是本德洛先生，”他说，“我看他也不过如此，而且我看不出他能帮上我们什么忙。不过您倒是让那两位老太太结结实实吓了一大跳，这我一点也不奇怪。当然，这口棺材里装的不会是真尸首，可这东西做得惟妙惟肖，把那两个可怜的老太婆糊弄得够呛。博士，这件事您有什么要跟我们讲的？我看得出，您不管搞的什么计划，反正又得手了。您的计划从来都会得手。可这究竟算什么？这个实验证明了什么？”
 回答是：“它把一个空洞的名字，变成了一个实实在在的人。”
 “是，这我知道，”米勒应道，“也确实有意思。现在我们总算知道他到底长什么模样了。可这又能怎样？下一步怎么走？”
-“我的下一步，是以谋杀尤利乌斯·达布雷（Julius D'Arblay）的罪名，对他提出经宣誓的控告；此事现在就可以办，只要你为我监誓，并见证我签名。”说话间，桑代克从口袋里掏出一份文书，搁在棺材上。
+“我的下一步，是以谋杀尤利乌斯·达布雷（Julius D'Arblay）的罪名，对他提出经宣誓的控告；此事现在就可以办，只要您为我监誓，并见证我签名。”说话间，桑代克从口袋里掏出一份文书，搁在棺材上。
 
 ===Original===
 The Superintendent looked at the paper with a surprised grin.
@@ -7162,11 +7162,11 @@ Thorndyke smiled at him indulgently. “Now, Miller,” said he, “don’t pret
 
 ===Chinese===
 警司望着那份文书，咧嘴一笑，颇感意外。
-“这会儿才来宣誓控告，是不是有点儿迟了？”他说，“你愿意的话当然可以办；可办完之后，又怎样呢？”
-“那时，”桑代克答道，“就轮到你去逮捕他，把他送上法庭受审了。”
+“这会儿才来宣誓控告，是不是有点儿迟了？”他说，“您愿意的话当然可以办；可办完之后，又怎样呢？”
+“那时，”桑代克答道，“就轮到您去逮捕他，把他送上法庭受审了。”
 听了这句回答，警司的眼睛越睁越大，整张脸俨然成了一副象征惊愕的面具。他双手揪住头发，缓缓从椅子上站起身，直勾勾地瞪着桑代克，仿佛瞪着什么骇人的鬼影。
-“你会把我吓死的，博士！”他叫道，“真的会把我吓死的。我这把年纪，经不起这种打击了。你要我干什么？要我逮捕这个人！哪个人？棺材里躺着这么一位蜡人绅士——至少我估摸着他是蜡做的——简直像是从杜莎夫人蜡像馆（Madame Tussaud's）直接抬来的。我能逮捕他吗？还有不知哪儿的一满匣骨灰，我能逮捕那匣骨灰吗？还是说，要么我疯了，要么我在做梦？”
-桑代克宽容地朝他微微一笑。“好了，米勒，”他说，“别装傻了，你并不傻。你要逮捕的那个人是个大活人，而且，只要你愿意伸手，随时都能拿获他。”
+“您会把我吓死的，博士！”他叫道，“真的会把我吓死的。我这把年纪，经不起这种打击了。您要我干什么？要我逮捕这个人！哪个人？棺材里躺着这么一位蜡人绅士——至少我估摸着他是蜡做的——简直像是从杜莎夫人蜡像馆（Madame Tussaud's）直接抬来的。我能逮捕他吗？还有不知哪儿的一满匣骨灰，我能逮捕那匣骨灰吗？还是说，要么我疯了，要么我在做梦？”
+桑代克宽容地朝他微微一笑。“好了，米勒，”他说，“别装傻了，您并不傻。您要逮捕的那个人是个大活人，而且，只要您愿意伸手，随时都能拿获他。”
 
 ===Original===
 “Do you know where to find him?”
@@ -7175,10 +7175,10 @@ I gave a gasp of amazement on hearing this, which directed the Superintendent’
 “Very well, Doctor,” he said, “I will take your information, but you needn’t swear to it: just sign your name. I must be off now, but I will look in tonight about nine, if that will do, to get the necessary particulars and settle the arrangements with you. Probably tomorrow afternoon will be a good time to make the arrest. What do you think?”
 
 ===Chinese===
-“你知道上哪儿去找他吗？”
-“知道，”桑代克答道，“我将亲自带你去他家。他家在霍恩西（Hornsey）的艾比路（Abbey Road），几乎正对着达布雷小姐的画室。”
+“您知道上哪儿去找他吗？”
+“知道，”桑代克答道，“我将亲自带您去他家。他家在霍恩西（Hornsey）的艾比路（Abbey Road），几乎正对着达布雷小姐的画室。”
 我听了这话，惊得倒抽一口气，这便把警司的注意力引到了我身上。
-“很好，博士，”他说，“你的控告状我收下，不过不必宣誓了：签个名就行。我现在必须走了；如果合适，今晚九点左右我再来一趟，取必要的细节，同你把各项安排定下来。逮捕行动大概明天下午动手为好。你看呢？”
+“很好，博士，”他说，“您的控告状我收下，不过不必宣誓了：签个名就行。我现在必须走了；如果合适，今晚九点左右我再来一趟，取必要的细节，同您把各项安排定下来。逮捕行动大概明天下午动手为好。您看呢？”
 
 ===Original===
 “I should think it would be an excellent time,” Thorndyke replied; “but we can settle definitely tonight.”
@@ -7214,7 +7214,7 @@ I considered for a few moments and then replied: “I have no evidence that they
 “显然不是，因为帮你们把尸体放进去的正是他。”
 “再说，”我追问，“如果我们放进棺材的那具尸体不是被火化的那具，那它哪儿去了？它没有被下葬，因为另一口棺材是空的。那两位女士准是在哪儿弄错了。”
 他摇了摇头。“谜底正明摆在你眼前瞪着你呢，”他说，“它明明白白，一望即知，我现在不会再给你进一步的提示。等我们完成了逮捕，你会得到整个案子的完整剖析。不过现在告诉我：那两位女士见过莫里斯吗？”
-我寻思了片刻，然后答道：“我没有证据表明她们见过他。至少当着我的面，她们肯定没见过。不过即便见过，她们也几乎不可能认出他便是今天她们辨认出的这个人。你总还记得，他那时留起了大胡子，相貌同我初见他时已大不相同。”
+我寻思了片刻，然后答道：“我没有证据表明她们见过他。至少当着我的面，她们肯定没见过。不过即便见过，她们也几乎不可能认出他便是今天她们辨认出的这个人。您总还记得，他那时留起了大胡子，相貌同我初见他时已大不相同。”
 
 ===Original===
 Thorndyke nodded. “It would be,” he agreed. Then, turning to another subject, he said: “I am afraid it will be necessary for you to be present at the arrest. I would much rather that you were not, for he is a dangerous brute and will probably fight like a wild cat; but you are the only one of us who really knows him by sight in his present state.”
@@ -7492,7 +7492,7 @@ I had, of course, expected to recognize Mrs. Morris. But this was evidently not
 “I recognize the man,” I replied, “and I believe I have seen the woman before, but they aren’t the people I expected to see.”
 
 ===Chinese===
-“男的我认为得，”我答道，“女的我想我也见过，可他们不是我希望见到的那些人。”
+“男的我认得，”我答道，“女的我想我也见过，可他们不是我希望见到的那些人。”
 
 ===Original===
 “Oh, dear!” said he. “That’s a bad lookout. Because I don’t think there is anybody else there.”
@@ -7792,7 +7792,7 @@ He stooped over the corpse, and with a small ivory paper-knife scraped from the 
 “Not after that very instructive demonstration that Miss D’Arblay gave us with the clay and the plaster mask?” he asked with a smile.
 
 ===Chinese===
-“达布雷小姐拿黏土和石膏面模给我们做过的那番极有教益的演示，您难道忘了吗？”他含笑问道。
+“达布雷小姐拿黏土和石膏面模给我们做过的那番极有教益的演示，你难道忘了吗？”他含笑问道。
 
 ===Original===
 I smiled sheepishly in return. “I told you I was a fool, Sir;” and then, as a new idea burst upon me, I asked: “And that other man﻿—the hook-nosed man?”
@@ -7852,7 +7852,7 @@ The detective saluted and retired, and in a few minutes a stretcher dismounted f
 “Well, Doctor,” said the Superintendent, when the wounded and the dead had been borne away and we were alone in the studio, “you have done your part to a finish, as usual, but ours is a bit of a failure. I *should* have liked to bring that fellow to trial.”
 
 ===Chinese===
-“唉，博士，”伤者与死者都被抬走、画室里只剩我们两人的时候，警司开口道，“您这一头照例办得善始善终，我们那一头却砸了锅。我*本来*很想把那家伙送上法庭的。”
+“唉，博士，”伤者与死者都被抬走、画室里再无旁人的时候，警司开口道，“您这一头照例办得善始善终，我们那一头却砸了锅。我*本来*很想把那家伙送上法庭的。”
 
 ===Original===
 “I sympathize with you,” replied Thorndyke. “The gallows ought to have had him. But yet I am not sure that what has happened is not all for the best. The evidence in both cases﻿—the D’Arblay and the Van Zellen murders﻿—is entirely circumstantial and extremely intricate. That is not good evidence for a jury. A conviction would not have been a certainty either here or in America, and an acquittal would have been a disaster that I don’t dare to think of. No, Miller, I think that, on the whole, I am satisfied, and I think that you ought to be, too.”
@@ -7894,7 +7894,7 @@ As he returned with them I heard Marion cross-examining him with regard to my in
 “That is very good of you,” said Thorndyke, “and perhaps you might look after him during his convalescence. But for the present he needs skilled surgical treatment. If it should not be necessary for him to stay in the hospital after the wound has been attended to, it would be best for him to occupy one of the spare bedrooms at my chambers, where he can be seen daily by the surgeon, and I can keep an eye on him. Come,” he added coaxingly, “let us make a compromise. You or Miss Boler shall come to the Temple every day for as long as you please and do what nursing is necessary. There is a spare room, of which you can take possession; and as to your work here, Polton will give you any help that he can. How will that do?”
 
 ===Chinese===
-“你们真是太好了，”桑代克说，“或许在他养病期间，就由你们来照看他。但眼下他需要专门的外科治疗。等伤口处理完毕，如果不必住院，那他最好住进我寓所里的一间空卧室，外科医生可以每天来看他，我也能就近照看。来，”他劝哄道，“咱们折中一下。您或博勒小姐可以天天到内殿来，爱待多久待多久，做必要的护理。那儿有一间空房，你们可以住下；至于你们这边的活计，波尔顿能帮多少忙就会帮多少。这样安排如何？”
+“你们真是太好了，”桑代克说，“或许在他养病期间，就由你们来照看他。但眼下他需要专门的外科治疗。等伤口处理完毕，如果不必住院，那他最好住进我寓所里的一间空卧室，外科医生可以每天来看他，我也能就近照看。来，”他劝哄道，“咱们折中一下。你或博勒小姐可以天天到内殿来，爱待多久待多久，做必要的护理。那儿有一间空房，你们可以住下；至于你们这边的活计，波尔顿能帮多少忙就会帮多少。这样安排如何？”
 
 ===Original===
 Marion accepted the offer gratefully (with my concurrence), but begged to be allowed to accompany me to the hospital.
@@ -8144,7 +8144,7 @@ He bowed gravely, and, after a brief pause, began:
 ===Original===
 “Again, the note was addressed to Dr. Stephen Gray, not to Dr. Cornish. They knew your name and address, although you had only just come there, and they did not know Dr. Cornish, who was an old resident. How was this? The only explanation seemed to be that they had read the report of the inquest, or even been present at it. You there stated publicly that your temporary address was at 61, Mecklenburgh Square; that you were, in fact, a bird of passage; and you gave your full name and your age. Now if any fraud was being carried out, a bird of passage, who might be difficult to find later, and a young one at that, was just the most suitable kind of doctor.
 ===Chinese===
-“再者，那张便条上写的是斯蒂芬·格雷医生，不是康尼什医生。你才到那一带不久，他们就知道了你的姓名住址；而康尼什医生是老住户，他们反倒不认识。这是怎么说？唯一的解释似乎是：他们读过验尸审讯的报道，甚至到过堂。你在堂上公开说过，你的临时住址在梅克伦堡广场61号；也就是说，你是只过路候鸟；你还报了全名和年纪。要知道，倘若正有什么骗局在施行，一只过路候鸟——日后难寻踪迹，何况还是只年轻的候鸟——恰恰是最合式的医生。
+“再者，那张便条上写的是斯蒂芬·格雷医生，不是康尼什医生。你才到那一带不久，他们就知道了你的姓名住址；而康尼什医生是老住户，他们反倒不认识。这是怎么说？唯一的解释似乎是：他们读过验尸审讯的报道，甚至到过堂。你在堂上公开说过，你的临时住址在梅克伦堡广场 61 号；也就是说，你是只过路候鸟；你还报了全名和年纪。要知道，倘若正有什么骗局在施行，一只过路候鸟——日后难寻踪迹，何况还是只年轻的候鸟——恰恰是最合式的医生。
 
 ===Original===
 “To sum up the evidence at this stage: The circumstances, taken as a whole, suggested in the strongest possible manner that there was something fraudulent about this cremation. That fraud must be some kind of substitution or personation with the purpose of obtaining a certificate that some person had been cremated who had, in fact, not been cremated. In that case it was nearly certain that the dead man was not Simon Bendelow; for the certificates would be required to agree with the false appearances, not with the true. There was a suggestion﻿—but only a speculative one﻿—that the deception might have been effected by means of a wax mask.
@@ -8204,7 +8204,7 @@ He bowed gravely, and, after a brief pause, began:
 ===Original===
 “In the first place,” he replied, “I inferred that he looked on her as a dangerous person who might have some knowledge of his transactions with her father. This was probably the explanation of his attempt when he cut the brake-wire of her bicycle. But the second, more desperate attack, was made, I assume, when he had realized the existence of the plaster mask, and supposed that she knew of it, too. If he had killed her, he would probably have made another search with the studio fully lighted up.
 ===Chinese===
-“首先，”他答道，“我推断他把玛丽昂看作一个危险人物，怕她对她父亲同他之间的交易有所知晓。他剪断她自行车闸线的那次图谋，多半便是这个缘故。而第二次更下狠手的袭击，我推想是在他获知石膏面模的存在、又疑心她也知情之后下的手。他若杀了她，多半还要打着灯、把画室照个通明，再搜上一遍。”
+“首先，”他答道，“我推断他把玛丽昂看作一个危险人物，怕她对她父亲同他之间的交易有所知晓。他剪断她自行车闸线的那次图谋，多半便是这个缘故。而第二次更下狠手的袭击，我推想是在他获知石膏面模的存在、又疑心她也知情之后下的手。他若杀了她，多半还要打着灯、把画室照个通明，再搜上一遍。
 
 ===Original===
 “To return to our inquiry. You see that I had a mass of hypothesis but not a single real fact. But I still had a firm belief that a wax mask had been made and that﻿—if it had not been destroyed﻿—there must be a plaster mask somewhere in the studio. That was what I came to look for that morning; and as it happens that I am some six inches taller than Bendelow was, I was able to see what had been invisible to him. When I discovered that mask, and when Marion had disclaimed all knowledge of it, my hopes began to rise. But when you identified the face as that of Morris, I felt that our problem was solved. In an instant, my card-house of speculative hypothesis was changed into a solid edifice. What had been but bare possibilities had now become so highly probable that they were almost certainties.

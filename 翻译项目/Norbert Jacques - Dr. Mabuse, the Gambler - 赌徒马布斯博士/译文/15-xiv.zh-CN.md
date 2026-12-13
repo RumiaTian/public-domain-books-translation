@@ -64,8 +64,6 @@ When he had left her, leaving behind nothing but the impression of his dominatin
 
 他走后，除了他那统辖一切的意志留下的印迹，什么也没留下；她却觉得房间里像缺了点什么。她倒宁愿他仍旧站在那里，她的孤寂之感漫无边际，把她整个人淹没了。无底的深渊在她面前张开，幽灵般的身影朝她做着哀告的手势。可她不能纵身跳下去；她攀着一根纤细的须根；她知道，那是往日生活残留给她的最后一点残余。她甚至巴望这根须根也被扯断，因为她宁可直面完整的死亡，也不愿悬在虚空之上。
 
----
-
 ===Original===
 Mabuse went backwards and forwards in his room. He was like a caged beast, caught between his rage for vengeance and lust of domination on the one hand and the resistance raised to the attainment of his goal on the other. That which baffled him was such a trifle, merely the memories binding a wife to the hours she has passed with her husband, either alone or in company, and because it was so slight an obstacle, the desire to remove and destroy it utterly possessed him with fury such as he had not known till now.
 
@@ -164,8 +162,6 @@ But Spoerri did not understand him. He looked up at his master with glassy eyes,
 
 “*我*就行！而且我一定要做到！……睡！”他忽然说道，随即站起身，一脚把对方踹开。他朝前走了几步，不得不寻个支撑。然后他打起精神，意志力仿佛被夹在一只铁的老虎钳里。他挺得笔直，纹丝不晃，酒意烧身、亢奋已极，走进伯爵夫人住的那个房间，一言不发地留在她那里。而从那屈辱的时刻起，这个女人也承认了他的至高地位。她忘掉了自己的过去，忘掉了自身，心甘情愿地顺从了自己的主人。
 
----
-
 ===Original===
 During the night Mabuse started for Lake Constance. Just as he was approaching the villa at Schachen, having extinguished his lights, he narrowly missed a collision with the engine of the steamroller which was standing in the road a few yards from the garden entrance. It was directly in front of him when he applied his brakes, and he therefore did not drive up to the house, but continued along the road for another kilometre, then left the car standing and went back to the house by the shore-path.
 
@@ -175,8 +171,6 @@ During the night Mabuse started for Lake Constance. Just as he was approaching t
 夜里，马布斯动身前往博登湖。他熄了车灯，正驶近沙兴的别墅时，险些撞上那台停在路上、离花园入口只有几码远的蒸汽压路机的机身。他踩下刹车时，它正好横在眼前，于是他没有把车开到宅子跟前，而是沿路又驶出一公里，把车撂下，再从湖岸小径走回宅子。
 
 “你怎么不告诉我压路机在这儿？”他专横地质问乔治。“哪怕一只火柴盒撂在街上，都可能出卖我们。去把汽车取回来，快！它停在瓦瑟堡（Wasserburg）附近的公路上。把它藏好，立刻回到这儿来。”
-
----
 
 ===Original===
 Next morning the telephone bell woke Wenk from his sleep. “News from the steamroller,” he heard, and was at once wide awake.
@@ -195,8 +189,6 @@ Next morning the telephone bell woke Wenk from his sleep. “News from the steam
 “昨夜两点钟左右来了一辆汽车，正停在我们压路机跟前，随后又开走了。因为它没开车灯，我派施米德（Schmied）骑自行车跟了上去。他在约莫一公里外发现了它，孤零零撂在路边，便立刻回来报告。我潜进别墅的花园，可是狗叫了起来，我只得到外头绕着湖岸走。我看见一个男人从湖那边走来，进了宅子。等我和施米德回去找那辆车，它已经无影无踪。今天早上什么异常也没有！”
 
 “谢谢。今天你们就能见到我到场。”
-
----
 
 ===Original===
 An hour before this conversation took place on the telephone, while still dark, Mabuse left the villa. He was wearing women’s clothes and was rowed across to Nonnenhorn. A motorboat approached, and in it was a fisherman returning from a smuggling expedition. Mabuse accosted him, but the man said he was in a hurry, for he must take his fish home. Then Mabuse at one bound sprang into his boat, overpowered him, threw him down and gagged him, and then transferred him to the rowing-boat. He took off his female garments, beneath which he was dressed as a fisherman, and making a wide detour, he returned to shore and went to the farm where in a barn the car was concealed. George was lying in it asleep.
@@ -221,8 +213,6 @@ When once again in his house at Munich he went straight to bed. He controlled hi
 当晚，马布斯正坐在赌台前，眼前忽然浮现出那台蒸汽压路机——就是他踩下刹车时赫然横在面前的那个庞然大物。那台巨大的机器在黑暗中显出轮廓，仿佛正要朝他压下来；在他的幻想里，它渐渐变成一副奇形怪状，最后露出了检察官的五官。他一回想起它，它便像某种洪荒巨兽般矗立在眼前，长着文克的脸，眼看就要扑上来把他碾碎。马布斯感到一阵莫名的不安，突然离开了正输着钱的赌台，连夜驱车赶回慕尼黑。一路上，他觉得自己这一举动可笑，仿佛这阵冲动全无道理。“我对那个女人的欲望，会压倒对那个该死律师的任何恐惧，”他想，然而文克似乎仍旧挡在他的路上，比以往任何时候更加强大。他怎么还在？难道马布斯下的命令还不够分明吗？若是不够，他会再下一道！
 
 重新回到慕尼黑的宅邸后，他径直上床。他克制住去伯爵夫人那里的欲望，转眼便沉沉睡去。
-
----
 
 ===Original===
 When the road-menders in Schachen returned to work after their midday rest, a man who had come out of the inn attached himself to their party, saying that he wanted to speak to the overseer. Was it likely he could find a job? he asked them.

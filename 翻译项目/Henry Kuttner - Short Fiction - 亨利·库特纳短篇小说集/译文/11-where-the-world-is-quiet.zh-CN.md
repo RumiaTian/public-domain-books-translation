@@ -18,8 +18,6 @@ I didn’t answer, so he went on: “Three months ago it began, after the earthq
 
 我没有作答，他便继续说了下去：“三个月前，地震之后，事情开始了。一个土著姑娘失踪了。有人看见她进了山，沿着山口朝瓦斯坎去了，再没有回来。我派人去找她。他们沿山口而上，发觉雾越来越浓，直到他们睁着眼却什么也看不见。恐惧攫住了他们，他们逃下了山。一周后，又一个姑娘不见了。我们找到了她的脚印。”
 
----
-
 ===Original===
 “The same canyon?”
 
@@ -42,8 +40,6 @@ I nodded. “I can see the difficulty now, though.”
 
 “你们走了多远？”我问。
 
----
-
 ===Original===
 “A few miles, not more than that. The fog grew thicker, until we were blinded by it, and the way was dangerous. I could not make the men go on.” Fra Rafael closed his eyes wearily. “They talked of old Inca gods and devils﻿—Manco Capac and Oello Huaco, the Children of the Sun. They are very much afraid, Señor White. They huddle together like sheep and believe that an ancient god has returned and is taking them away one by one. And﻿—one by one they *are* taken.”
 
@@ -61,8 +57,6 @@ I nodded. “I can see the difficulty now, though.”
 “除了野生骆马和神鹰，什么也没有。还有雪、寒冷、荒凉。这里是安第斯山脉，我的朋友。”
 
 “好吧，”我说，“听着挺有意思。作为人类学家，我有义务替基金会去查探一番。再说，我也好奇。表面上看，这件事没什么特别古怪的地方。七个姑娘在地震以来异常浓重的大雾里失踪了。仅此而已。”
-
----
 
 ===Original===
 I smiled at him. “However, I think I’ll take a look around and see what’s so attractive about Huascan.”
@@ -85,8 +79,6 @@ The priest sighed. “I suppose you are right. When﻿—”
 神父叹了口气。“我想你是对的。什么时候——”
 
 “现在。我的驴已经驮好行李了。”
-
----
 
 ===Original===
 “Your porters?”
@@ -114,8 +106,6 @@ White Huascan towered far away. A shadow fell on me as I entered the Pass. The b
 
 白色的瓦斯坎远远矗立。走进山口时，一片阴影落在我身上。驴子迈着沉稳的步子，耐心而驯顺地前行。我感到一丝寒意；雾开始变浓了。
 
----
-
 ===Original===
 Yes, the Indios had talked to me. I knew their language, their old religion. Bastard descendants of the Incas, they still preserved a deep-rooted belief in the ancient gods of their ancient race, who had fallen with Huayna Capac, the Great Inca, a year before Pizarro came raging into Peru. I knew the Quichua﻿—the old tongue of the mother race﻿—and so I learned more than I might have otherwise.
 
@@ -133,8 +123,6 @@ I was young. Therefore, somewhat of a fool.﻿ ﻿…
 唔，我是个人类学家，知道即便这般微末的线索也有价值。何况我替基金会做的工作已经完成。我的标本已由驮队送往卡亚俄（Callao），笔记也安然存放在拉斐尔神父处。再说，我还年轻，远方及其秘奇的诱惑在我血液里发烫。我盼望在瓦斯坎找到些古怪的东西——哪怕是危险的东西。
 
 我还年轻。所以，多少是个傻瓜。……
-
----
 
 ===Original===
 The first night I camped in a little cave, sheltered from the wind and snug enough in my fleece-lined sleeping-bag. There were no insects at this height. It was impossible to make a fire for there was no wood. I worried a bit about the burro freezing in the night.
@@ -154,8 +142,6 @@ And then I was moving blind. I had to feel my way, step by step, leading the bur
 
 接着，我便是在盲目行走了。我只好牵着驴，一步一步摸索前行。雾中偶尔露出些足迹，表明那土著姑娘走得飞快——有些地方是在跑——于是我猜想，她经过这条路时，雾还没有这么浓。事实证明，这一点我错得离谱。……
 
----
-
 ===Original===
 We were on a narrow path above a gorge when I lost the burro. I heard a scrambling and clashing of hoofs on rock behind me. The rope jerked out of my hand and the animal cried out almost articulately as it went over. I stood frozen, pressing against the stone, listening to the sound of the burro’s fall. Finally the distant noise died in a faint trickling of snow and gravel that faded into utter silence. So thick was the fog that I had seen nothing.
 
@@ -173,8 +159,6 @@ Then they vanished without warning, those prints, and I stood hesitant, staring 
 于是我继续走，在浓密无声的雾里摸索。一连好几个钟头，我只能看见身前几英寸的东西。后来，小径陡然清晰起来。直到最后，我行走在无影无形的、非尘世的雾霭里，脚下是踩实的积雪，循着一个姑娘的凉鞋留下的清晰足印。
 
 后来，那些脚印毫无预兆地消失了，我迟疑地站住，四下张望。我什么也看不见，唯有头顶雾幕上一团较亮的光晕，标示着太阳的方位。
-
----
 
 ===Original===
 I knelt and brushed away the snow with my hands, hoping to undo the wind’s concealing work. But I found no more footprints. Finally I took my bearings as well as I could and ploughed ahead in the general direction the girl had been traveling.
@@ -198,8 +182,6 @@ I began to move toward the images﻿—and suddenly the fog was gone!
 
 我朝那些影像走去——雾突然不见了！
 
----
-
 ===Original===
 Before me lay a valley. Blue-white moss carpeted it except where reddish boulders broke the blueness. Here and there were trees﻿—at least I assumed they were trees, despite their unfamiliar outline. They were like banyans, having dozens of trunks narrow as bamboo. Blue-leafed, they stood like immense birdcages on the pallid moss. The fog closed in behind the valley and above it. It was like being in a huge sunlit cavern.
 
@@ -217,8 +199,6 @@ There was no sign of the native girl, and the resilient moss retained no tracks.
 一场奇异而骤然的巨变。奇异得不可思议！我朝其中一棵树走去，在一块红褐色的巨砾前停下细看。惊讶扼住了我的喉咙。那是一件人工造物——一处崩碎的废墟，一座远古建筑的残段，原本的模样已无从揣想。那石头似铁一般坚硬。上面有铭文的痕迹，但已剥蚀得无法辨认。而那些谜样废墟的历史，我终究没能弄清。……它们并非起源于地球。
 
 土著姑娘毫无踪影，那富有弹性的苔藓也留不下足迹。我站在那里环顾四周，不知接下来该怎么办。我兴奋得浑身发紧。可并没什么可看的。只有那片山谷，方圆约半英里，四周便为雾所围。
-
----
 
 ===Original===
 Beyond that﻿—I did not know what lay beyond that.
@@ -238,8 +218,6 @@ My vision reached a half-mile, no farther. As I went on, the misty horizon reced
 
 我的视界达半英里，再远便没有了。我往前走，雾蒙蒙的地平线随之退去。山谷比我想象的大。它像至福乐土（Elysium），亡魂在普洛塞庇娜（Proserpine）的花园里徜徉。溪流间隔着淌过蓝苔，带着雾中雪原那死一般的寒意。“一个睡意沉沉的溪流世界。……”
 
----
-
 ===Original===
 The ruins altered in appearance as I went on. The red blocks were still present, but there were now also remnants of other structures, made by a different culture, I thought.
 
@@ -254,8 +232,6 @@ The Thing came out of a tree-hut and halted, watching me. I *felt* it watching m
 
 那东西从一间树屋里出来，停住，注视着我。我*感觉*到它在注视我——尽管*它没有眼睛*！
 
----
-
 ===Original===
 It was a sphere of what seemed to be translucent plastic, glowing with shifting rainbow colors. And I sensed sentience﻿—intelligence﻿—in its horribly human attitude of watchful hesitation. Four feet in diameter it was, and featureless save for three ivory elastic tentacles that supported it and a fringe of long, whip-like cilia about its diameter﻿—its waist, I thought.
 
@@ -268,6 +244,7 @@ It stopped, quite as though it understood my words or the gesture of menace. The
 Abruptly it came forward again purposefully. I tensed and stepped back, holding the gun aimed. My finger was tightening on the trigger when the Thing stopped.
 
 ===Chinese===
+
 那是一只球体，像是半透明的塑料，流转着变幻的虹彩。而在它那可怖地人性化的、警惕而迟疑的姿态里，我觉察到了灵性——智能。它直径四英尺，别无特征，只有三根象牙色的弹性触手撑着它，以及绕着周身——我该说是它的腰——一圈长长的、鞭子似的纤毛。
 
 它望着我，无眼而莫测。变幻的色彩在那塑料球体上爬行。然后，它开始靠三根支撑的触手向前滚动，动作古怪，滑行迅疾。我退后一步，猛地拔出枪，端平了。
@@ -276,9 +253,7 @@ Abruptly it came forward again purposefully. I tensed and stepped back, holding 
 
 它停下了，倒像是听懂了我的话，或那威胁的手势。纤毛绕着它球形的身子扑动。莹亮的色带闪烁着。我摆脱不掉那种古怪的确信：它在试图与我交流。
 
-蓦地，它又带着目地向前逼来。我绷紧了，退后一步，枪口指着它。我的手指正扣紧扳机，那东西停住了。
-
----
+蓦地，它又带着目的向前逼来。我绷紧了，退后一步，枪口指着它。我的手指正扣紧扳机，那东西停住了。
 
 ===Original===
 I backed off, nervously tense, but the creature did not follow. After I had got about fifty yards away it turned back and retreated into the hut-like structure in the banyan tree. After that I watched the trees warily as I passed them, but there were no other visitations of that nature.
@@ -298,8 +273,6 @@ I did, at last, find them. Six of them, anyway. They were sitting in a row on th
 
 我终于找到了她们。不管怎样，找到了六个。她们在蓝苔上一字排开坐着，面对一块红色的巨石，背朝着我。我登上一道小小的隆起，看见了她们，一动不动，宛如青铜塑像，也一样僵直。
 
----
-
 ===Original===
 I went down toward them, tense with excitement, expectancy. Odd that six native girls, sitting in a row, should fill me with such feeling. They were so motionless that I wondered as I approached them, if they were dead.﻿ ﻿…
 
@@ -317,8 +290,6 @@ Indian style, she squatted cross-legged, like the others. As I pulled her around
 我攥住其中一个裸露的肩膀，发觉那皮肉冷得出奇，而姑娘似乎感觉不到我的触碰。我把她扳过来面对我，她那双黑色、空洞的眼睛望向远方。她双唇紧抿，微微发绀。瞳孔扩得异乎寻常地大，仿佛被下了药。
 
 按印第安人的姿势，她像其余人一样盘腿蹲坐着。我把她扳过来时，她朝苔藓上倒了下去，毫不设法撑住自己。有一阵子她躺在那里。然后，用缓慢的、木偶似的动作，她回到了原先的姿势，恢复了那种空洞的凝望。
-
----
 
 ===Original===
 I looked at the others. They were alike in their sleep-like withdrawal. It seemed as if their minds had been sucked out of them, that their very selves were elsewhere. It was a fantastic diagnosis, of course. But the trouble with those girls was nothing a physician could understand. It was psychic in nature, obviously.
@@ -342,8 +313,6 @@ Over the blue moss the seventh Indio girl was coming toward us. “Miranda!” I
 
 第七个印第安姑娘正越过蓝苔朝我们走来。“米兰达（Miranda）！”我说，“你听得见我吗？”拉斐尔神父告诉过我她的名字。我看见她的双脚赤裸着，上面斑斑点点尽是冻疮的白痕。可她走路时似乎不觉得疼。
 
----
-
 ===Original===
 Then I became aware that this was not a simple Indio girl. Something deep within my soul suddenly shrank back with instinctive revulsion. My skin seemed to crawl with a sort of terror. I began to shake so that it was difficult to draw my gun from its holster.
 
@@ -361,8 +330,6 @@ Some distant, skeptical corner of my brain told me that this was pure insanity, 
 她体内燃烧的火焰，不是在这个地球上、这个宇宙中、乃至这个时空连续体（space-time continuum）里点燃的。曾经是米兰达·瓦列（Miranda Valle）的姑娘体内有着生命——但那不是*人类*的生命！
 
 我头脑里某个遥远而怀疑的角落告诉我，这纯粹是疯了，我被蒙蔽了，产生了幻觉。是的，这我知道。可这似乎无关紧要。那个正安静走过柔韧蓝苔的姑娘，身上裹着一层无形无质的纱——那种人类亘古以来唤作神性的异质之物。我想，凡人触不得她。
-
----
 
 ===Original===
 But I felt fear, loathing﻿—emotions not associated with divinity. I watched, knowing that presently she would look at me, would realize my presence. Then﻿—well, my mind would not go beyond that point.﻿ ﻿…
@@ -382,8 +349,6 @@ And this second body was as dreadful to my senses as the first had been. In some
 
 而这第二具躯体给我的感官带来的可怖，不亚于第一具。它以某种微妙而骇人的方式把恐怖烙进我的脑子，尽管自始至终没有任何露骨的、*看得见的*异样。这片以雾为界的奇景，就其地处安第斯高处而言，实在算不上反常。蓝苔，怪树；它们古怪，却并非不可能。连那七个土著姑娘，也是这幅景象中寻常的一部分。令我恐怖的，是那异类临在之感——一种对未知的恐惧。……
 
----
-
 ===Original===
 As the newly “possessed” girl rose, I turned and fled, deathly sick, feeling caught in the grip of nightmare. Once I stumbled and fell. As I scrambled wildly to my feet I looked back.
 
@@ -402,8 +367,6 @@ I was flung aside as the psychic grip that held me relaxed. I could not think cl
 
 那摄住我的精神之力一松，我便被甩在了一旁。我无法清晰地思考。那场对我头脑的远程探掘，使我盲目、恶心、狂乱。我记得自己在跑。……
 
----
-
 ===Original===
 But I remember very little of what followed. There are vague pictures of blue moss and twisted trees, of coiling fog that wrapped itself about me, trying futilely to hold me back. And always there was the sense of a dark and nameless horror just beyond vision, hidden from me﻿—though I was not hidden from its eyeless gaze!
 
@@ -414,15 +377,14 @@ When I regained complete consciousness I was with Lhar.
 A coolness as of limpid water moved through my mind, cleansing it, washing away the horror, soothing and comforting me. I was lying on my back looking up at an arabesque pattern of blue and saffron; gray-silver light filtered through a lacy, filigree. I was still weak but the blind terror no longer gripped me.
 
 ===Chinese===
-可随后的情形，我记得很少。只剩下些模糊的画面：蓝苔与扭曲的树，缠上我身、徒劳想拖住我的盘绕的雾。而始终有一种黑暗而无名的恐怖之感，就在视线之外，藏着我——尽管在它无眼的凝视之下，我无所遁形！
+
+可随后的情形，我记得很少。只剩下些模糊的画面：蓝苔与扭曲的树，缠上我身、徒劳想拖住我的盘绕的雾。而始终有一种黑暗而无名的恐怖之感，就在视线之外，隐匿不让我见——尽管在它无眼的凝视之下，我无所遁形！
 
 我记得自己冲到雾墙跟前，看它耸立在身前，一头扎了进去，奔过冰冷的灰暗，靴底踩得积雪嘎吱作响。我记得自己再度冒出雾墙，回到了那片亚巴顿（Abaddon）般的迷雾山谷。……
 
 等我完全恢复知觉时，我已和拉尔（Lhar）在一起。
 
 一种清冽如澄水的凉意流过我的心智，涤净它，洗去恐怖，抚慰着我，宽慰着我。我仰面躺着，仰望一幅蓝与藏红的阿拉伯式花纹；灰银色的光透过一层蕾丝似的金丝细工滤下来。我仍然虚弱，但那盲目的恐怖已不再攥住我。
-
----
 
 ===Original===
 I was inside a hut formed by the trunks of one of the banyan-like trees. Slowly, weakly I rose on one elbow. The room was empty except for a curious flower that grew from the dirt floor beside me. I looked at it dazedly.
@@ -441,8 +403,6 @@ I was not afraid of her. She had saved me, I knew, and I felt complete trust in 
 我不怕她。她救了我，我知道，我对她怀有全然的信任。我躺回去，听她以心灵传语，她的话语与思绪直接在我脑中成形。……
 
 “你现在好了，尽管还虚弱。可你想逃出这山谷，是徒劳的。谁也逃不出去。异者（the Other）有一些我不知道的力量，那些力量会把你留在这里。”
-
----
 
 ===Original===
 I said, “You are﻿—?”
@@ -465,8 +425,6 @@ Behind me a clicking sounded. I turned, saw the many-colored sphere force itself
 我身后响起咔嗒声。我转过身，看见那只多彩的球体从榕树干之间挤过来。我的手下意识地摸向枪。可拉尔传来的一个念头止住了我。
 
 “它不会伤害你。它是我的仆役。”她迟疑着，摸索一个词。“一台机器。一个机器人（robot）。它不会伤害你。”
-
----
 
 ===Original===
 I said, “Is it intelligent?”
@@ -498,8 +456,6 @@ That shocked me. “Dying? No!”
 
 “是真的。在这个陌生的世界里，我得不到我惯常的食物。所以我会死。要活下去，我需要哺乳动物的血。可这里没有，除了异者掳去的那七个。而我不能用她们，因为她们已经被毁了。”
 
----
-
 ===Original===
 I didn’t ask Lhar what sort of mammals she had in her own world. “That’s what the robot wanted when it tried to stop me before, isn’t it?”
 
@@ -529,8 +485,6 @@ The robot clicked and chattered, shifting on its tentacle legs. I watched it, sa
 “你现在必须歇息，”拉尔说，“我要走开一阵，但不会太久。”
 
 机器人咔嗒咔嗒地说个不停，在触手腿上挪动着。我望着它，说：“拉尔，这不可能是真的。为什么我——会相信这些不可能的事？”
-
----
 
 ===Original===
 “I have given you peace,” she told me. “Your mind was dangerously close to madness. I have drugged you a little, physically; so your emotions will not be strong for a while. It was necessary to save your sanity.”
@@ -562,8 +516,6 @@ It was true that my mind felt﻿—was drugged the word? My thoughts were clear 
  
  沉入可疑的梦中之梦。……
 
----
-
 ===Original===
 “What is this place?” I asked.
 
@@ -590,8 +542,6 @@ I remembered what Fra Rafael had said about an earthquake, three months before. 
 
 我想起拉斐尔神父说过的三个月前那场地震。拉尔朝我点了点头。
 
----
-
 ===Original===
 “But this was a time-slip. The space-time continuum is also subject to great strains and stresses. It buckled, and strata﻿—Time-sectors﻿—were thrust up to mingle with others. This valley belongs to another age, as do I and the machine, and also﻿—the Other.”
 
@@ -600,13 +550,12 @@ She told me what had happened.﻿ ﻿… There had been no warning. One moment
 “I do not know the origin of the Other. I may have lived in either your future or your past. This valley, with its ruined stone structures, is probably part of your future. I had never heard of such a place before. The Other may be of the future also. Its shape I do not know.﻿ ﻿…”
 
 ===Chinese===
+
 “可这是一场时间滑移（time-slip）。时空连续体也会承受巨大的应变与应力。它弯折了，于是地层——时间区段——被推挤上来，与其他区段混杂。这片山谷属于另一个时代，我也是，这台机器也是，还有——异者。”
 
 她把发生的事告诉了我。……事先毫无征兆。前一刻，她还在自己的世界、自己的时间里。下一刻，她就在这里了，带着她的机器人。也带着异者。……
 
-“我不知道异者的来历。它生活的时代，可能在你们的未来，也可能在过去。这片山谷，连同那些石造建筑的废墟，多半是你们未来的一部分。我从前从未听说过这样一个地方。异者或许也来自未来。它的形状，我不知道。……
-
----
+“我不知道异者的来历。我生活的时代，可能在你们的未来，也可能在过去。这片山谷，连同那些石造建筑的废墟，多半是你们未来的一部分。我从前从未听说过这样一个地方。异者或许也来自未来。它的形状，我不知道。……”
 
 ===Original===
 She told me more, much more. The Other, as she called it﻿—giving the entity a thought-form that implied complete alienage﻿—had a strangely chameleon-like method of feeding. It lived on life-force, as well as I could understand, draining the vital powers of a mammal vampirically. And it assumed the shape of its prey as it fed. It was not possession, in the strict sense of the word. It was a sort of merging.﻿ ﻿…
@@ -625,8 +574,6 @@ Sitting there in the filigreed, silver twilight beside Lhar, I had a concept of 
 所以，直到现在，我也不明了那秘鲁山谷中恐怖背后的一切。这么多是我知道的：异者，像拉尔和她的机器人一样，被一场时间滑移抛掷出来，就此搁浅在这里。它没有办法回到自己正常的时间区段。它造出雾墙来护住自己，避开威胁它存在的太阳直射。
 
 坐在那金丝细工般的银色暮光里、拉尔身旁，我心头涌起一个概念：时空宇宙纷然林立，生命与文明、种族与文化盘成一条浩瀚的螺旋，覆盖着无穷的宇宙。然而——发生了什么呢？在那不可思议的无限里，不过尔尔。时间的一道裂缝，一次维度滑移——一方土地连同其上的三个存在，便从它们在时间中的位置被生生拧了下来，挪到了*我们的*时间层。
-
----
 
 ===Original===
 A robot, a flower that was alive and intelligent﻿—and feminine﻿—and the Other.﻿ ﻿…
@@ -653,8 +600,6 @@ The shining velvety calyx swayed. “I shall die soon. For a little while I thou
 那丝绒般莹洁的花萼摇曳着。“我不久就会死。有一小会儿，我还以为自己能撑过去，在这陌生的世界、这陌生的时代里活下去。你的血帮了忙。”冰凉的触手从我手臂上缩了回去。“可我生活在一个更年轻的时代，那时的空间里充满了——充满某些赋予活力的振动原理。”
 
 “如今它们已衰退到近乎于无，成了你们所说的宇宙射线。而这些太弱了，养不活我的生命。不，我必须死。然后，我可怜的机器人就要孤单了。”那最后的念头里，带着一丝精灵似的谐趣。“你会觉得，我对一台机器怀着爱意，未免荒唐。可在我们的世界里，机器人与活物之间有一种默契——一种精神上的共生。”
-
----
 
 ===Original===
 There was a silence. After a while I said, “I’d better get out of here. Get help﻿—to end the menace of the other.﻿ ﻿…” What sort of help I did not know. Was the Other vulnerable?
@@ -690,8 +635,6 @@ I closed my eyes, trying to think. Surely it should not be difficult for me to r
 
 “不能让你的机器人给我引路吗？”我坚持道。
 
----
-
 ===Original===
 “He will not leave my side. Perhaps﻿—” Lhar turned to the sphere, and the cilia fluttered excitedly. “No,” she said, turning back to me. “Built into his mind is one rule﻿—never to leave me. He cannot disobey that.”
 
@@ -714,8 +657,6 @@ Lhar was right. Each time I went into that cloudy fog barrier I was blinded. I c
 
 拉尔说得对。每次我走进那云雾的障壁，就什么都看不见了。我一步一步往前蹭，回头望着雪地里的脚印，竭力走成直线。而过不多时，我就会发现自己又回到了山谷里。……
 
----
-
 ===Original===
 I must have tried a dozen times before giving up. There were no landmarks in that all-concealing grayness, and only by sheerest chance would anyone blunder into this valley﻿—unless hypnotically summoned, like the Indio girls.
 
@@ -730,6 +671,7 @@ The white flame of the flower was motionless, but the robot’s cilia moved in q
 “Killed?” I felt a sense of horror at the thought of killing those poor simple native girls.
 
 ===Chinese===
+
 放弃之前，我大约试了十几次。在那遮蔽一切的灰色里没有任何地标，任何人也只有靠十足的运气，才会误打误撞闯进这山谷——除非被催眠召唤，像那些印第安姑娘一样。
 
 我明白自己被困住了。最后我回到拉尔那里。自离开后，她一寸也没有动过，机器人显然也是。
@@ -738,11 +680,9 @@ The white flame of the flower was motionless, but the robot’s cilia moved in q
 
 那花的白焰纹丝不动，机器人的纤毛却在急速打出信号。拉尔终于动了。
 
-“也许，”她的念头传来，“除非归纳与演绎双双失灵，我的机器人已为你找到了一线机会。异者能借情绪操控你的心智。可我对你的心智，也有一些力量。若我给你力量，给你围上一面抵御入侵的精神之盾，你或许能直面异者。但除非它现出本来形状，否则你无法消灭它。得先杀死那些印第安姑娘。……
+“也许，”她的念头传来，“除非归纳与演绎双双失灵，我的机器人已为你找到了一线机会。异者能借情绪操控你的心智。可我对你的心智，也有一些力量。若我给你力量，给你围上一面抵御入侵的精神之盾，你或许能直面异者。但除非它现出本来形状，否则你无法消灭它。得先杀死那些印第安姑娘。……”
 
 “杀死？”一想到要杀那些可怜单纯的土著姑娘，我便感到一阵恐怖。
-
----
 
 ===Original===
 “They are not actually alive now. They are now a part of the Other. They can never be restored to their former life.”
@@ -754,15 +694,14 @@ Again Lhar consulted the robot. “The Other will be driven from their bodies. I
 Lhar swayed and curtseyed away. “Come,” she said. “It is in my mind that the Other must die. It is evil, ruthlessly selfish, which is the same thing. Until now I have not realized the solution to this evil being. But seeing into your thoughts has clarified my own. And my robot tells me that unless I aid you, the Other will continue ravening into your world. If that happens, the time-pattern will be broken.﻿ ﻿… I do not quite understand, but my robot makes no mistakes. The Other must die.﻿ ﻿…”
 
 ===Chinese===
+
 “她们如今并不真的活着。她们如今是异者的一部分。她们永远无法恢复原先的生命了。”
 
 “可是——毁了她们——怎么帮得了我？”我问。
 
 拉尔又征询了机器人。“异者会被从她们的身体里驱赶出去。那时它便无处藏身，必须恢复它自己的形体。那时，它就可以被杀掉了。”
 
-拉尔摇曳着，屈膝退开。“来，”她说，“我心里已认定，异者必须死。它是恶的，无情地自私，而这两者本是一回事。直到现在，我才看清对付这邪恶存在的办法。而看进你的思绪，也廓清了我自己的念头。我的机器人告诉我，除非我援手，异者将继续侵噬你们的世界。倘若那样，时间的图样就会被打破。……我不十分明白，可我的机器人从不出错。异者必须死。……
-
----
+拉尔摇曳着，屈膝退开。“来，”她说，“我心里已认定，异者必须死。它是恶的，无情地自私，而这两者本是一回事。直到现在，我才看清对付这邪恶存在的办法。而看进你的思绪，也廓清了我自己的念头。我的机器人告诉我，除非我援手，异者将继续侵噬你们的世界。倘若那样，时间的图样就会被打破。……我不十分明白，可我的机器人从不出错。异者必须死。……”
 
 ===Original===
 She was outside of the banyan now, the sphere gliding after her. I followed. The three of us moved swiftly across the blue moss, guided by the robot.
@@ -785,8 +724,6 @@ From the tip of that great blossom a fountain of white dust spurted up. Spores o
 拉尔朝姑娘们走去时，机器人拦住了我，她基部那裙状的褶边随着动作盘旋起伏。她在她们身旁停下，花瓣颤动，开始舒展。
 
 从那大花苞的顶端，一股白色的粉尘喷薄而起。像是孢子，或是花粉。空气中白蒙蒙一片。
-
----
 
 ===Original===
 The robot drew me back, back again. I sensed danger.﻿ ﻿…
@@ -822,8 +759,6 @@ Lhar swayed toward me. A cool tentacle swept out, pressing lightly on my forehea
 
 “我把我的力量分给你，”拉尔说，“它将作你的大盾与小盾。余下的路，你必须独自走完。……”
 
----
-
 ===Original===
 Into me tides of power flowed. I sank into cool depths, passionless and calm. Something was entering my body, my mind and soul, drowning my fears, stiffening my resolve.
 
@@ -850,8 +785,6 @@ I had no doubt now of my ability to do that. A new power seemed to lift me from 
 
 此刻，我对自己的能力再无怀疑。一股新的力量仿佛把我从地上托起，送我奔过苔藓。我回头望了一次，看见拉尔和她的机器人一动不动地站着，望着我。
 
----
-
 ===Original===
 The temple enlarged as I came nearer. It was built of the same reddish stone as the other ruined blocks I had seen. But erosion had weathered its harsh angles till nothing now remained but a rounded, smoothly sculptured monolith, twenty feet tall, shaped like a rifle shell.
 
@@ -874,8 +807,6 @@ The life in the girl was certainly not human!
 
 “毁掉她！”我的心智警告道，“毁掉她！快！”
 
----
-
 ===Original===
 But as I hesitated a veil of darkness seemed to fall upon me. Utter cold, a frigidity as of outer space, lanced into my brain. My senses reeled under the assault. Desperately, blind and sick and giddy, I called on the reserve strength Lhar had given me. Then I blacked out.﻿ ﻿…
 
@@ -893,8 +824,6 @@ The power of the Other struck me like a tangible blow. I have no words to tell o
 我的目光被引向远端的那面墙。那里豁开一道拱门。我穿过屋子，从拱门下走过。霎时间，我陷入了彻底的、冥渊般的黑暗。但我不是独自一人！
 
 异者的力量击中我，像一记有形的重击。我无法用言语讲述一段与人类记忆全然脱节的经历。我只记得这些：我的心智与灵魂被吸进一个黑色的深渊，在那里，我没有意志，没有意识。那是心智的另一重维度，我的感官在其中全然改易。……
-
----
 
 ===Original===
 Nothing existed there but the intense blackness beyond time and space. I could not see the Other nor conceive of it. It was pure intelligence, stripped of flesh. It was alive and it had power﻿—power that was godlike.
@@ -926,8 +855,6 @@ The pistol in my hand thundered, bucking against my palm. Echoes roared against 
 
 我手中的手枪轰鸣，枪身撞着我的掌心向后猛坐。回声在四壁间咆哮。我一枪接一枪地打，直到枪膛打空。……
 
----
-
 ===Original===
 “It is dead,” Lhar’s thought entered my mind.
 
@@ -957,8 +884,6 @@ From the outer door of the temple I could see the fog being driven away by a swi
 “如今这山谷再也挡不住风霜了。异者造出雾与温暖来保护自己。如今它死了，你们的世界收回了它自己的东西。”
 
 从神庙的外门望出去，我看见雾正被一阵疾风驱散。雪缓缓落着，大片大片的雪花，给蓝苔盖上毯子，像帽子一样扣在点缀山谷的红色碎块上。
-
----
 
 ===Original===
 “I shall die swiftly and easily now, instead of slowly, by starvation,” Lhar said.

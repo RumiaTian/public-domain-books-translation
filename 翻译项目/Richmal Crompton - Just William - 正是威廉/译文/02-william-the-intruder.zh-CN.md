@@ -148,8 +148,6 @@ Robert gave a sardonic laugh.
 
 「可怜的孩子总得跟我们一起喝茶呀，亲爱的。我保证他会乖乖的。到时候埃塞尔在家，她会帮着照应。我会嘱咐威廉不许搅扰你。我保证他会乖乖的。」
 
----
-
 ===Original===
 William had received specific instructions. He was not to come into the house till the tea-bell rang, and he was to go out and play in the garden again directly after tea. He was perfectly willing to obey them. He was thrilled by the thought of Robert in the role of the lovelorn hero. He took the situation quite seriously.
 
@@ -236,9 +234,9 @@ Miss Cannon dropped on to her knees.
 
 「万分谦卑、感激不尽，伟大的红手，」她说，「我心甘情愿做您的婆娘。」
 
-「俺这儿周围生着火呢。」威廉骄傲地说，领着她绕到棚屋后头。那儿一小堆柴火有气无力地闷烧着，火上坐着一只装满深色液体的大铁皮罐，把火都压得喘不上气来。
+「我这边儿生着火呢。」威廉骄傲地说，领着她绕到棚屋后头。那儿一小堆柴火有气无力地闷烧着，火上坐着一只装满深色液体的大铁皮罐，把火都压得喘不上气来。
 
-「那个，噢，婆娘，」红手煞有介事地一挥手，「是俺们昨晚抓到的一个白脸人！」
+「那个，噢，婆娘，」红手煞有介事地一挥手，「是我们昨晚抓到的一个白脸人！」
 
 ===Original===
 The squaw clasped her hands together.
@@ -628,7 +626,7 @@ They saw nothing of Miss Cannon in the interval, but Thursday dawned bright and 
 They met Mrs. Clive and Miss Cannon at the station and took tickets to a village a few miles away whence they had decided to walk to a shady spot on the river bank.
 
 ===Chinese===
-他们竭尽所能抚慰罗伯特受伤的感情，但最终让他振作起来的妙计是埃塞尔想出来的。她提议下星期四去野餐——那天恰好是罗伯特的生日，又碰巧是卡农小姐做客的最后一天——野餐队的成员是：罗伯特、埃塞尔、克莱夫太太和卡农小姐，而且连野餐的地点都不打算告诉威廉。邀请当晚就送了出去，那一整个星期罗伯特都做着野餐午餐的美梦，一会儿提议一种厨师闻所未闻的刁钻点心，直到厨师扬言要辞工不干，他才勉强同意把筹备事宜交给她。他把白法兰绒裤子（本来就干干净净）送去洗衣店，附上一张字条，阴沉沉地暗示：要是星期四早上不送回来、不雪白锃亮，就要诉诸法律。他皱着眉头走东走西，一脸破釜沉舟的庄严使命。威廉被他彻底无视。他在旧书店买了一本诗集，搁在床边的桌上。
+他们竭尽所能抚慰罗伯特受伤的感情，但最终让他振作起来的妙计是埃塞尔想出来的。她提议下星期四去野餐——那天恰好是罗伯特的生日，又碰巧是卡农小姐做客的最后一天——野餐队的成员是：罗伯特、埃塞尔、克莱夫太太和卡农小姐，而且连野餐的地点都不打算告诉威廉。邀请当晚就送了出去，那一整个星期罗伯特都做着野餐午餐的美梦，一会儿提议一种厨娘闻所未闻的刁钻点心，直到厨娘扬言要辞工不干，他才勉强同意把筹备事宜交给她。他把白法兰绒裤子（本来就干干净净）送去洗衣店，附上一张字条，阴沉沉地暗示：要是星期四早上不送回来、不雪白锃亮，就要诉诸法律。他皱着眉头走东走西，一脸破釜沉舟的庄严使命。威廉被他彻底无视。他在旧书店买了一本诗集，搁在床边的桌上。
 
 这中间他们没再见到卡农小姐，但星期四天一亮便是个晴朗清澈的好日子，罗伯特焦灼的心绪也随之昂扬。父亲送了他一块怀表和表链，母亲送了他一辆自行车，威廉送了他一罐太妃糖（送得并非不怀私心）。
 
@@ -724,7 +722,7 @@ Just as Robert was taking up a plate of sandwiches to hand them with a courteous
 
 他的幸福之杯已斟得满满当当。这将是他的机会——与她结下终生友谊，安排起固定的通信，并暗示自己的最终意向。他必须告诉她：当然，他还在念大学，尚不能向她献上自己的一颗心和一只手，可要是她肯等——他开始在脑子里起草起演说词来。
 
-他们到了河岸，打开午餐篮。没了罗伯特指手画脚，厨师超水平发挥。他们铺开白桌布，在树荫下围着桌布各就各位。
+他们到了河岸，打开午餐篮。没了罗伯特指手画脚，厨娘超水平发挥。他们铺开白桌布，在树荫下围着桌布各就各位。
 
 罗伯特正端起一盘三明治，要彬彬有礼地递给卡农小姐，目光却落在了从村庄通向河边那条长长的白色大道上，僵住不动了，脸因恐惧而冻结。端盘子的手有气无力地垂了回去，盘子又落回桌布上。众人的目光顺着他的看去。一个奇怪的身影正沿着大路骑过来——黑脸、头顶几根耷拉下来的羽毛、门垫迎风飞舞的身影。一群小孩子欢呼着跟在后面跑。那身影让所有人都有种莫名的眼熟。
 
@@ -749,8 +747,6 @@ William came to the end of the road. He did not turn aside to either of the road
 「威廉！」四个声音同时倒抽一口冷气。
 
 威廉骑到了大路的尽头。他没有拐向河边那两条小道中的任何一条。他甚至没有认出他们，也没看他们一眼。他板着一张毫无血色的脸，径直骑上河岸，直直冲进他们中间。众人四散奔逃，躲避他的冲杀。他碾过桌布，碾过三明治、肉馅饼、小圆面包和蛋糕，冲下堤岸，一头扎进河里。
-
----
 
 ===Original===
 They rescued him and the bicycle. Fate was against Robert even there. It was a passing boatman who performed the rescue. William emerged soaked to the skin, utterly exhausted, but feeling vaguely heroic. He was not in the least surprised to see them. He would have been surprised at nothing. And Robert wiped and examined his battered bicycle in impotent fury in the background while Miss Cannon pillowed William’s dripping head on her arm, fed him on hot coffee and sandwiches and called him “My poor darling Red Hand!”

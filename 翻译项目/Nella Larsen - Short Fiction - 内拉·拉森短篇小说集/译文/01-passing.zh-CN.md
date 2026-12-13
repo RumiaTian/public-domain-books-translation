@@ -544,7 +544,7 @@ All indication of tears had gone from her eyes and voice, and Irene Redfield, se
 ===Chinese===
 但克莱尔摇了摇头。“说真的，我很想去，琳妮，”她说，声音里带着一点哀伤，“再没有比这更叫我向往的了。可我去不成。你知道，我不可以去。那根本行不通。我相信你明白。我简直想去得要发疯，可我去不了。”那双深色的眼睛湿润发亮，微哑的嗓音里有了一丝颤音。“相信我，琳妮，谢谢你邀请我。别以为我全然忘了，如果我去了，对你意味着什么。就是说，倘若你还在乎这些的话。”
 
-泪意已从她的眼睛和嗓音里褪尽。艾琳·雷德菲尔德端详着她的脸，有一种被冒犯的感觉：如今只是一副象牙色面具的背后，潜藏着汕笑。她把目光移开，投向克莱尔身后远处的墙壁。她受这一记也是活该，因为正如她自己承认的，她*确实*松了口气，而且正是因为克莱尔暗示的那个缘故。不过，克莱尔猜中了她的心乱，丝毫不曾减轻这份轻松。让她恼火的是被人看穿了一副近乎虚伪的做派；仅此而已。
+泪意已从她的眼睛和嗓音里褪尽。艾琳·雷德菲尔德端详着她的脸，有一种被冒犯的感觉：如今只是一副象牙色面具的背后，潜藏着讪笑。她把目光移开，投向克莱尔身后远处的墙壁。她受这一记也是活该，因为正如她自己承认的，她*确实*松了口气，而且正是因为克莱尔暗示的那个缘故。不过，克莱尔猜中了她的心乱，丝毫不曾减轻这份轻松。让她恼火的是被人看穿了一副近乎虚伪的做派；仅此而已。
 
 ===Original===
 The waiter came with Clare’s change. Irene reminded herself that she ought immediately to go. But she didn’t move.
@@ -594,9 +594,9 @@ Clare paused in her narrative to light another cigarette. Her smile, her express
 
 “不。她们不是。她们是白人。”
 
-“哦！”紧接着艾琳想起来了，这事她从前听说过；是父亲说的，更可能是母亲。她们是鲍勃·肯德里的姨妈。他是她们兄弟的儿子——左手边上结的果。一桩风流孽债。
+“哦！”紧接着艾琳想起来了，这事她从前听说过；是父亲说的，更可能是母亲。她们是鲍勃·肯德里的姑妈。他是她们兄弟的儿子——左手边上结的果。一桩风流孽债。
 
-“她们是两位和善的老太太，”克莱尔解释道，“非常虔诚，穷得像教堂里的老鼠。她们那位心肝宝贝兄弟，就是我的外祖父，把自己那一点家当折腾光之后，把她们的每一个铜板也折腾了个精光。”
+“她们是两位和善的老太太，”克莱尔解释道，“非常虔诚，穷得像教堂里的老鼠。她们那位心肝宝贝兄弟，就是我的祖父，把自己那一点家当折腾光之后，把她们的每一个铜板也折腾了个精光。”
 
 克莱尔叙说到这里停下来，又点了支烟。艾琳注意到，她的微笑、她的神情里含着淡淡的怨愤。
 
@@ -654,7 +654,7 @@ Clare Kendry’s eyes were bright with tears that didn’t fall. “Oh, how love
 An amused smile lit the lovely face for the smallest fraction of a second. After a little silence she said soberly: “But I’m sorry if they told your father so. That was something I hadn’t counted on.”
 
 ===Chinese===
-“是啊，我看得出，这对你确实容易得很。对了！我不明白，她们为什么没有告诉你父亲你结婚的事。你不来我们家之后，他特地过去打听你的下落。我肯定她们没告诉他。没告诉他你结了婚。”
+“是啊，我看得出，这对你确实容易得很。对了！我不明白，她们为什么没有告诉我父亲你结婚的事。你不来我们家之后，他特地过去打听你的下落。我肯定她们没告诉他。没告诉他你结了婚。”
 
 克莱尔·肯德里的眼睛亮着不肯落下的泪。“哦，多好啊！他那样惦记我，还特意为我跑了那一趟。多好多体贴的人！唉，她们没法告诉他，因为她们不知道。这一点我早防好了，因为我拿不准，她们那两副良心事后会不会发作，会不会叫她们把兜底的事捅出去。那两个老家伙多半在想，不管我流落在哪里，准是在跟人姘居。那也正合她们的料。”
 
@@ -770,8 +770,6 @@ Irene gathered up her gloves and bag. They stood up. She put out her hand. Clare
 
 “那就星期二见，”克莱尔·肯德里答道，“从现在起，我要把每一分钟都用来盼着再见到你。再见，亲爱的琳妮。替我问你父亲好，这个吻是带给他的。”
 
----
-
 ===Original===
 The sun had gone from overhead, but the streets were still like fiery furnaces. The languid breeze was still hot. And the scurrying people looked even more wilted than before Irene had fled from their contact.
 
@@ -838,7 +836,7 @@ But at noon, her nerves frayed and her conscience smiting her at the reproachful
 
 电话。好几个钟头了，它响得像着了魔。从九点起，她就听着它执拗的叮铃乱响。有一阵子她很坚决，每次都斩钉截铁地说：“不在家，莉莎（Liza），记下口信。”而每一次，女仆都回来禀报：“还是那位太太，太太；她说她过会儿再打。”
 
-到了中午，她的神经磨毛了，良心又在莉莎转身再去回绝时那张乌木色脸上的责备神色的刺戳下，艾琳缴械了。
+到了中午，她的神经磨毛了，又被莉莎转身再去回绝时那张乌木色脸上的责备神色戳痛了良心，艾琳终于缴械了。
 
 ===Original===
 “Oh, never mind. I’ll answer this time, Liza.”
@@ -1136,7 +1134,7 @@ Clare handed her husband his tea and laid her hand on his arm with an affectiona
 Bellew put out his hand in a repudiating fling, definite and final. “Oh, no, Nig,” he declared, “nothing like that with me. I know you’re no nigger, so it’s all right. You can get as black as you please as far as I’m concerned, since I know you’re no nigger. I draw the line at that. No niggers in my family. Never have been and never will be.”
 
 ===Chinese===
-他放声大笑。克莱尔那铃铛般清亮的笑声加入了进去。格特鲁德又在座位上不安地挪了一挪，才添上她那尖尖的一声。一直紧抿着嘴唇坐着的艾琳忽然喊出一句：“妙！”接着便纵声大笑起来。她笑了又笑，笑了又笑。眼泪顺着面颊往下淌。两肋笑得生疼。喉咙都笑哑了。别人早已平息下去，她还笑个不停，一直笑个没完。直到瞥见克莱尔的脸——这张无价的笑话，须得更安静地受用，也须得谨慎——她才猛地收住。
+他放声大笑。克莱尔那铃铛般清亮的笑声加入了进去。格特鲁德又在座位上不安地挪了一挪，才添上她那尖尖的一声。一直紧抿着嘴唇坐着的艾琳忽然喊出一句：“妙！”接着便纵声大笑起来。她笑了又笑，笑了又笑。眼泪顺着面颊往下淌。两肋笑得生疼。喉咙都笑哑了。别人早已平息下去，她还笑个不停，一直笑个没完。直到瞥见克莱尔的脸，她猛然意识到，这个无价的笑话须得更安静地受用，也须得谨慎。她立刻收住了。
 
 克莱尔把茶递给丈夫，一只手带着爱意轻轻搭上他的胳膊。她带着自信、也带着逗趣说：“天哪，杰克！这么多年都过来了，就算你发现我有百分之一二的黑人血统，又有什么要紧？”
 
@@ -1658,15 +1656,15 @@ Brian interrupted: “It’s always that way. Never known it to fail. Remember A
 “Yes,” Brian agreed, “you certainly would think so. But, the fact remains, they aren’t. Not satisfied, I mean. I think they’re scared enough most of the time, when they give way to the urge and slip back. Not scared enough to stop them, though. Why, the good God only knows.”
 
 ===Chinese===
-布莱恩打断她：“从来都是这样。就没见过例外。记得阿尔伯特·哈蒙德（Albert Hammond）吗？从前他没完没了地在第七大道、勒诺克斯大道和那些舞场里转悠，直到哪个‘黑小伙’朝他开了一枪——谁叫他朝人家的‘黑美人’抛媚眼来着。她们总要回来的。这样的事我见了一回又一回。”
+布莱恩打断她：“从来都是这样。就没见过例外。记得阿尔伯特·哈蒙德（Albert Hammond）吗？从前他没完没了地在第七大道、勒诺克斯大道和那些舞场里转悠，直到哪个‘黑小伙’朝他开了一枪——谁叫他朝人家的‘黑美人’抛媚眼来着。他们总要回来的。这样的事我见了一回又一回。”
 
 “可为什么？”艾琳想知道，“为什么？”
 
 “我要是知道这个，我就知道种族是什么了。”
 
-“可你不觉得，她们既然把想要的东西、那些东西弄到了手，又是冒那么大风险弄到手的，总该满足了吧？要不就是害怕？”
+“可你不觉得，他们既然把想要的东西、那些东西弄到了手，又是冒那么大风险弄到手的，总该满足了吧？要不就是害怕？”
 
-“是啊，”布莱恩同意，“你当然会这么想。可是事实呢，她们不满足。我是说，不满足。我想，她们屈从于那股冲动、偷偷溜回来的时候，多半时候是怕的。可怕也怕不到收手的地步。为什么，只有善良的上帝知道。”
+“是啊，”布莱恩同意，“你当然会这么想。可是事实呢，他们不满足。我是说，不满足。我想，他们屈从于那股冲动、偷偷溜回来的时候，多半时候是怕的。可怕也怕不到收手的地步。为什么，只有善良的上帝知道。”
 
 ===Original===
 Irene leaned forward, speaking, she was aware, with a vehemence absolutely unnecessary, but which she could not control.
@@ -1914,13 +1912,11 @@ Most likely she and Clare would never meet again. Well, she, for one, could endu
 
 这下艾琳恼了，对这个人的鄙夷和轻蔑又深了一层。
 
-她把信撕作两半，摔进了字纸篓。倒不全是克莱尔的细心、她对他们之间往来保密的需要——这一层艾琳明白——而是克莱尔竟疑心起她的分寸，暗示她回信的措辞和投递信箱的拣择上可能不够谨慎。艾琳对自己良好的判断和手腕向来抱着全然的自信，受不了任何人显得置疑它们。克莱尔·肯德里就更不行了。
+她把信撕作两半，摔进了字纸篓。倒不全是克莱尔的细心、她对她们之间往来保密的需要——这一层艾琳明白——而是克莱尔竟疑心起她的分寸，暗示她回信的措辞和投递信箱的拣择上可能不够谨慎。艾琳对自己良好的判断和手腕向来抱着全然的自信，受不了任何人显得质疑它们。克莱尔·肯德里就更不行了。
 
 换一个心平气和的时刻，她断定，终究还是什么都不回的好：什么都不解释，什么都不拒绝，干脆用彻底不写信来了结这件事。克莱尔——不能说她蠢——不会错解这沉默的含义。她可能——艾琳确信她会——选择装聋作哑再写来，可那不要紧。整件事会非常容易。信，一律进纸篓；回信，一律是沉默。
 
 多半她和克莱尔从此再不会相见。好吧，至少她受得了。从童年起，她们的生活就没有真正交集过。说实在的，她们是陌生人。生活方式和谋生手段上的陌生人。欲望和抱负上的陌生人。甚至连种族意识上的陌生人。横在她们之间的那道屏障，同克莱尔血管里若是不流着那滴黑血时的屏障一样高、一样宽、一样坚实。说真的，还更高、更宽、更坚实；因为对她来说，还有种种危险，是那些没有秘密傍身、不必提心吊胆的人所不知道、也想象不到的。
-
----
 
 ===Original===
 The day was getting on toward evening. It was past the middle of October. There had been a week of cold rain, drenching the rotting leaves which had fallen from the poor trees that lined the street on which the Redfelds’ house was located, and sending a damp air of penetrating chill into the house, with a hint of cold days to come. In Irene’s room a low fire was burning. Outside, only a dull grey light was left of the day. Inside, lamps had already been lighted.
@@ -2008,7 +2004,7 @@ Clare went on: “Every day I went to that nasty little post-office place. I’m
 
 艾琳把目光移开了。她有那种叫人不舒服的感觉——自己不曾全然厚道、不曾全然真实的时候，正是那种感觉。
 
-克莱尔接着说：“我天天跑到那家讨厌的小邮局去。我敢说，他们准都开始疑心我有一桩见不得人的私情，男的把我甩了。每天早晨都是同一句答话：‘没有你的信。’我吓坏了，生怕你的信、或者我的信出了什么岔子。半个半个的夜晚，我睁着眼躺着，望着水汪汪的星星——星星这东西，多叫人绝望——又急又疑。可后来我终于回过味来：你没有写，也不打算写。于是呢——等我一送走杰克上佛罗里达去，我就径直来了。现在，琳妮，请你痛痛快快告诉我，为什么不回我的信。”
+克莱尔接着说：“我天天跑到那家讨厌的小邮局去。我敢说，他们准都开始疑心我有一桩见不得人的私情，男的把我甩了。每天早晨都是同一句答话：‘没有你的信。’我吓坏了，生怕你的信、或者我的信出了什么岔子。多少个夜晚，我半宿半宿睁着眼躺着，望着水汪汪的星星——星星这东西，多叫人绝望——又急又疑。可后来我终于回过味来：你没有写，也不打算写。于是呢——等我一送走杰克上佛罗里达去，我就径直来了。现在，琳妮，请你痛痛快快告诉我，为什么不回我的信。”
 
 ===Original===
 “Because, you see﻿—” Irene broke off and kept Clare waiting while she lit a cigarette, blew out the match, and dropped it into a tray. She was trying to collect her arguments, for some sixth sense warned her that it was going to be harder than she thought to convince Clare Kendry of the folly of Harlem for her. Finally she proceeded: “I can’t help thinking that you ought not to come up here, ought not to run the risk of knowing Negroes.”
@@ -2250,7 +2246,7 @@ Claire’s face looked strange, as if she wanted to cry again. One of her satin-
 
 克莱尔的脸色看上去怪怪的，像是要再哭一场。她一只裹着缎面鞋的脚不安地前后晃着。她说得激烈，几乎狂暴：“该死的杰克！他把我挡在一切外面。我想要的一切。我能杀了他！我看我早晚会的。”
 
-“我才不呢，”艾琳劝她，“你要知道，死刑还没废除，至少这个州没有。说真的，克莱尔，千说万说，我看你不能把账全算在他头上。你得承认，这件事也有他的一面。你没有告诉他你是有色人，所以他无从知道你这份对黑人的惦念，也无从知道，听见人家骂他们黑鬼、黑魔鬼，会把你气成什么样。照我看，你只好忍下一些，再舍掉一些。我们从前说过的，一切都要付出代价。千万讲点道理。”
+“我要是你可不这么干，”艾琳劝她，“你要知道，死刑还没废除，至少这个州没有。说真的，克莱尔，千说万说，我看你不能把账全算在他头上。你得承认，这件事也有他的一面。你没有告诉他你是有色人，所以他无从知道你这份对黑人的惦念，也无从知道，听见人家骂他们黑鬼、黑魔鬼，会把你气成什么样。照我看，你只好忍下一些，再舍掉一些。我们从前说过的，一切都要付出代价。千万讲点道理。”
 
 ===Original===
 But Clare, it was plain, had shut away reason as well as caution. She shook her head. “I can’t, I can’t,” she said. “I would if I could, but I can’t. You don’t know, you can’t realize how I want to see Negroes, to be with them again, to talk with them, to hear them laugh.”
@@ -2303,8 +2299,6 @@ Junior said nothing, did nothing, merely stood there waiting.
 朱尼尔一言不发，一动不动，只是站在那里等着。
 
 “起来，泰德！没规矩。这是西奥多，贝柳太太。原谅他没有礼貌。他其实懂的。这是布莱恩·朱尼尔。贝柳太太是妈妈的老朋友。我们小时候常在一起玩。”
-
----
 
 ===Original===
 Clare had gone and Brian had telephoned that he’d been detained and would have his dinner downtown. Irene was a little glad for that. She was going out later herself, and that meant she wouldn’t, probably, see Brian until morning and so could put off for a few more hours speaking of Clare and the N.W.L. dance.
@@ -2904,7 +2898,7 @@ Yes, life went on precisely as before. It was only she that had changed. Knowing
 
 隔壁房里，一座钟敲响了。一响。五点一刻。不过如此！然而就在短短半个钟头之内，整个生活变了样，褪了色，失了鲜活，丢了全部意义。不，她反省道，并不是那么回事。她周围的生活，表面上照旧运转，分毫不差。
 
-“哦，鲁尼恩太太。……见到您真高兴。……两位？……真的？……多叫人兴奋！……是啊，我看星期二行。……”
+“哦，鲁尼恩太太。……见到您真高兴。……两块糖？……真的？……多叫人兴奋！……是啊，我看星期二行。……”
 
 是的，生活分毫不差地照旧。变的只是她。知道了、在这桩事上绊了一跤，把她变了。仿佛一幢久暗的屋子里划亮了一根火柴，原先只是模糊阴影的地方，照出了狰狞的形状。
 
@@ -2996,7 +2990,7 @@ There was a slight crash. On the floor at her feet lay the shattered cup. Dark s
 ===Chinese===
 在接下来的一刻钟里，她把自己许给了三处：六十二街的比安卡·温特沃斯，第七大道一百五十街口的简·坦南特（Jane Tenant），还有布鲁克林的达希尔兹家的晚饭——全在同一个晚上，几乎同一个钟点。
 
-唉，有什么要紧？她如今什么念头都没有了，只觉得一阵大大的疲乏。在她疲倦的眼睛前面，克莱尔·肯德里正在跟戴夫·弗里兰（Dave Freeland）说话。她们谈话的只言片语，用克莱尔微哑的嗓音，飘到她这边来：“……一直仰慕您……早就听说过您那么多……大家都这么说……除您再无二人。……”诸如此类，还有更多。那男人听得入迷——虽说他是菲莉斯·弗里兰的丈夫，是那样一位小说家，作品里透出一个有眼力、有诛心之讽刺的人。他竟吃这一套浅薄的废话！全因为克莱尔有一手绝活：让象牙色的眼睑滑下来，盖住惊人的黑眼睛，随后倏地抬起，转出一个含情脉脉的微笑。戴夫·弗里兰这样的男人吃这一套。还有布莱恩。
+唉，有什么要紧？她如今什么念头都没有了，只觉得一阵大大的疲乏。在她疲倦的眼睛前面，克莱尔·肯德里正在跟戴夫·弗里兰（Dave Freeland）说话。他们谈话的只言片语，用克莱尔微哑的嗓音，飘到她这边来：“……一直仰慕您……早就听说过您那么多……大家都这么说……除您再无二人。……”诸如此类，还有更多。那男人听得入迷——虽说他是菲莉斯·弗里兰的丈夫，是那样一位小说家，作品里透出一个有眼力、有诛心之讽刺的人。他竟吃这一套浅薄的废话！全因为克莱尔有一手绝活：让象牙色的眼睑滑下来，盖住惊人的黑眼睛，随后倏地抬起，转出一个含情脉脉的微笑。戴夫·弗里兰这样的男人吃这一套。还有布莱恩。
 
 她身心的委顿退去了。布莱恩。这意味着什么？会怎样落在她和孩子们身上？孩子们！她心头涌上一阵宽慰。又退了，没了。随之而来的是一种绝对无足轻重的感觉。实际上，她算不得数。在他那里，她只是他儿子的母亲。仅此而已。孤身一人，她什么也不是。更糟。一个障碍。
 
@@ -3036,9 +3030,9 @@ Hugh nodded and his frosty smile spread over his features. Had she convinced him
 
 休点了点头，他那冷冰冰的微笑在脸上漾开。她把他哄住了吗？
 
-“不过，”她接着说，伴着一声小小的笑——她确信，那笑声听不出半点勉强——“我完全乐意让你担这个罪名，承认你 timing 不对推了我一下。朋友是干什么的？不就是要替我们分担罪过嘛。布莱恩那边，肯定会被告知是你的错。
+“不过，”她接着说，伴着一声小小的笑——她确信，那笑声听不出半点勉强——“我完全乐意让你担这个罪名，承认你时机不对推了我一下。朋友是干什么的？不就是要替我们分担罪过嘛。布莱恩那边，肯定会被告知是你的错。
 
-“再来点茶，克莱尔？……我还没跟你搭上一句话。……是啊，茶会不错。……你要留下来吃晚饭，我希望。……哦，太遗憾！……我就跟孩子们俩。……他们会惋惜的。布莱恩有个医学会，还是什么。……你这裙子好看。……谢谢。……那好，再见；盼着很快再见。”
+“再来点茶，克莱尔？……我还没跟你搭上一句话。……是啊，茶会不错。……你要留下来吃晚饭，我希望。……哦，太遗憾！……就剩我和孩子们了。……他们会惋惜的。布莱恩有个医学会，还是什么。……你这裙子好看。……谢谢。……那好，再见；盼着很快再见。”
 
 ===Original===
 The clock chimed. One. Two, Three. Four. Five. Six. Was it, could it be, only a little over an hour since she had come down to tea? One little hour.
@@ -3089,8 +3083,6 @@ And if, perchance, there were some small something﻿—well, what could it mean
 她必须，她对自己说，讲公平。婚后这些年，她没有一丝一毫的缘由疑心丈夫有过任何不忠，连像样的一回调情也没有。倘若——她对此存疑——他有过几段在外放荡的时辰，那也是她不知道的。为什么如今倒要臆想起来？而且凭着的无非一个念头，只因他说他请了一位朋友、她的朋友，来自己家里赴一个茶会。还是在那样一个多半睡多于醒的时刻。她怎么能，什么也没做、什么也没说、也没有什么没做没说，就这样轻易信他有罪？怎么能这样随随便便，就弃绝对他们共同生活之价值的全部信心？
 
 倘若，万万一，真有小小的一点什么——那又能意味着什么？什么也不意味。还有孩子们。还有约翰·贝柳。这三样的念头给了她一点小小的宽慰。可她不敢正视未来。她什么都不要感，什么都不要想；只求相信这一切全是她自己愚蠢的虚构。可她做不到。不完全做得到。
-
----
 
 ===Original===
 Christmas, with its unreality, its hectic rush, its false gaiety, came and went. Irene was thankful for the confused unrest of the season. Its irksomeness, its crowds, its inane and insincere repetitions of genialities, pushed between her and the contemplation of her growing unhappiness.
@@ -3196,7 +3188,7 @@ Felise drawled: “Aha! Been ‘passing,’ have you? Well, I’ve queered that.
 
 “哎呀，艾琳·雷德菲尔德！听你这口气，好像心疼得不得了呢。对不住。”
 
-“我是心疼，可不是你想的那个缘故。我这辈子恐怕只有图方便的时候冒充过白人——餐馆、戏票，那一类的事。从没有在社交上过，我是说，只有一回。你刚打身边过去的那个人，是我这辈子遇见过的唯一一个扮成白人女人的。”
+“我是心疼，可不是你想的那个缘故。我这辈子恐怕只有图方便的时候冒充过白人——餐馆、戏票，那一类的事。从没有在社交上过，我是说，只有一回。你刚打身边过去的那个人，是我扮成白人女人时遇见过的唯一一个人。”
 
 “实在对不住。记住吧，你的罪总会把你查出来，诸如此类。讲给我听听。”
 
@@ -3231,8 +3223,6 @@ Irene was thinking: “I had my chance and didn’t take it. I had only to speak
 “我知道，可满城跑太冷了。你要愿意，就待在城里。”
 
 “那我就待着，你不介意吧。”
-
----
 
 ===Original===
 And now another problem confronted Irene. She must tell Clare of this meeting. Warn her. But how? She hadn’t seen her for days. Writing and telephoning were equally unsafe. And even if it was possible to get in touch with her, what good would it do? If Bellew hadn’t concluded that he’d made a mistake, if he was certain of her identity﻿—and he was nobody’s fool﻿—telling Clare wouldn’t avert the results of the encounter. Besides, it was too late. Whatever was in store for Clare Kendry had already overtaken her.
@@ -3684,8 +3674,6 @@ Irene walked beside them on the cleared cement path that split the whiteness of 
 
 “别傻了！”艾琳没好气地说。
 
----
-
 ===Original===
 The party began gaily.
 
@@ -3824,7 +3812,7 @@ But she mustn’t, she warned herself, think of that. She was too tired, and too
 
 别人会怎么想？说克莱尔是跌下去的？说她存心朝后仰？必是两者之一。不是——
 
-可她不能，她警告自己，去想那个。她太累了，也太震了。而且，说实在的，两者都是真的。她疲惫已极，她天旋地转。可她的思绪还在打转。但愿她精神上的气力也像肉体的一样用尽；但愿能把那只手搭在克莱尔胳膊上的幻影，从记忆里赶出去！
+可她不能，她警告自己，去想那个。她太累了，也太震惊了。而且，说实在的，两者都是真的。她疲惫已极，她天旋地转。可她的思绪还在打转。但愿她精神上的气力也像肉体的一样用尽；但愿能把那只手搭在克莱尔胳膊上的幻影，从记忆里赶出去！
 
 “是意外，一个可怕的意外，”她激烈地喃喃道。“*是*意外。”
 
@@ -3872,7 +3860,7 @@ She felt nauseated, as much at the idea of the glorious body mutilated as from f
 
 下去，下去，下去，她一层层地走，布莱恩的大衣攥在打颤的臂弯里，在身后的每一级台阶上稍稍拖曳着。
 
-等她终于走完那没完没了的楼梯，她对她们说什么？她本该跟他们一起冲出去的。她磨蹭在后面，能拿出什么理由？连她自己也不知道为什么那样做。还会被问什么？曾有那么一只手，朝克莱尔伸过去。那个怎么说？
+等她终于走完那没完没了的楼梯，她对他们说什么？她本该跟他们一起冲出去的。她磨蹭在后面，能拿出什么理由？连她自己也不知道为什么那样做。还会被问什么？曾有那么一只手，朝克莱尔伸过去。那个怎么说？
 
 正在她又疑又问的当口，来了一个念头，可怕至极，凶残至极，逼得她一把抓住栏杆，才没有栽下去。冷汗浸透了她发抖的身子。她的呼吸短促，一阵阵尖锐地抽痛。
 
@@ -3922,7 +3910,7 @@ It was Brian who spoke in that frenzied hoarse voice, which Irene had never hear
 
 “不可能，我告诉你！绝对不可能！”
 
-用那狂乱的嘶哑嗓音说话的是布莱恩——这嗓音艾琳从未听见过。她的双膝在他身下打颤。
+用那狂乱的嘶哑嗓音说话的是布莱恩——这嗓音艾琳从未听见过。她的双膝在身下打颤。
 
 ===Original===
 Dave Freeland said: “Just a minute, Brian. Irene was there beside her. Let’s hear what she has to say.”

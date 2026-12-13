@@ -268,7 +268,7 @@ He waved me to a chair and began his offensive.
 
 「坐下！」他喝道，「现在说吧，你还有什么要解释的。」
 
-「除了昨天说的，没什么了。我来这儿是为了写作。我要去巴黎，到了那儿，自然会打听清楚还准我去别处。」
+「除了昨天说的，没什么了。我来这儿是为了写作。我要去巴黎，到了那儿，自然会打听清楚还准我去哪儿。」
 
 「你一点证明文件都没有，这在我看来非常蹊跷。」
 
@@ -344,7 +344,7 @@ I shared a compartment on the train with a native of the Bronx, and a French lad
 Our train crew, with the possible exception of the engineer and fireman whom I didn’t see, was female, and, thinking I might some time require the services of the porter, I looked in my dictionary for the feminine of George.
 
 ===Chinese===
-楼下的人群还是那么多，还是那么吓。我昂首挺胸、侧身其间挤了出去——一个自由人。
+楼下的人群还是那么多，还是那么吓得够呛。我昂首挺胸、侧身其间挤了出去——一个自由人。
 
 从饭店去车站，我决定改乘出租马车（fiacre）。我想总稳妥些吧。可在这段没完没了的路途上我才领教：波尔多街头的防御性作战，比出租车那种进攻性打法吓人得多，也凶险得多。我们被人撞了两次，险些被撞的次数多到我数不过来，外加我这辆车驾随时处在精神崩溃的边缘。任凭人家把潜望镜和潜艇吹得天花乱坠，比起我在波尔多坐的这趟马车，横渡大洋充其量算是客厅里玩门球。
 
@@ -435,7 +435,7 @@ Went down to the express office and cashed a large part of my order. Friends wer
 ===Chinese===
 8 月 20 日，星期一（Lundi, 20 Août）。巴黎。
 
-下楼去了汇兑处，把汇款单兑现了大半。朋友们陪我同志，旋即替我卸下了大半负担。我没吃早饭，饿着肚子巴望午饭。我想吃的是肉，偏吃不着的就是肉。这就促使我研究起巴黎的生活规则（Rules *de la vie*）来。
+下楼去了汇兑处，把汇款单兑现了大半。朋友们陪我同去，旋即替我卸下了大半负担。我没吃早饭，饿着肚子巴望午饭。我想吃的是肉，偏吃不着的就是肉。这就促使我研究起巴黎的生活规则（Rules *de la vie*）来。
 
 1. 星期一、星期二是无肉日。
 2. 除星期六、星期日外均为无暖日。星期一、二、三、四、五洗不成热水澡。

@@ -78,7 +78,7 @@ The pleasant-faced young woman whom he addressed laid down her knitting.
 “Mister Blooming Baxter. When you’ve been here a little longer you’ll know that he’s the feller that owns the place. How he got it I don’t know. Found it,” said Thomas satirically, “in his Christmas stocking, I expect. Anyhow, you’re to go up.”
 
 ===Chinese===
-「 开花儿的巴克斯特先生。你在这儿待久点就知道，这地方归他所有。怎么到手的我不清楚。圣诞袜子里捡的，」托马斯讥诮地说，「八成。总之，让你上去。」
+「开花儿的巴克斯特先生。你在这儿待久点就知道，这地方归他所有。怎么到手的我不清楚。圣诞袜子里捡的，」托马斯讥诮地说，「八成。总之，让你上去。」
 
 ===Original===
 Thomas’s fellow-footman, Stokes, a serious-looking man with a bald forehead, shook that forehead solemnly.
@@ -670,7 +670,7 @@ Day dawns early in the summer months, and already a sort of unhealthy pallor had
 There they stood, side by side, round and inviting, each with a geranium in its bed of mould. Fifteen flowerpots. There had originally been sixteen, but Baxter knew nothing of that. All he knew was that he was on the trail.
 
 ===Chinese===
-它们列队立在那里，只挨肩并肩，圆滚滚，惹人下手，每盆土床上各栽着一株天竺葵。十五只花盆。原本是十六只，但这巴克斯特无从知晓。他只知道：线索到了他手上。
+它们列队立在那里，挨肩并肩，圆滚滚，惹人下手，每盆土床上各栽着一株天竺葵。十五只花盆。原本是十六只，但这巴克斯特无从知晓。他只知道：线索到了他手上。
 
 ===Original===
 The quest for buried treasure is one which right through the ages has exercised an irresistible spell over humanity. Confronted with a spot where buried treasure may lurk, men do not stand upon the order of their digging; they go at it with both hands. No solicitude for his employer’s geraniums came to hamper Rupert Baxter’s researches. To grasp the first flowerpot and tilt out its contents was with him the work of a moment. He scrabbled his fingers through the little pile of mould﻿ ﻿…
@@ -724,7 +724,7 @@ All that Rupert Baxter wanted in this world now was bed. The clock over the stab
 Nothing happened. Whoever was sleeping up there continued to sleep. The sky had turned pink, birds were twittering in the ivy, other birds had begun to sing in the bushes. All Nature, in short, was waking﻿—except the unseen sluggard up in that room.
 
 ===Chinese===
-毫无动静。上头睡着的那位照睡。天已转粉，常春藤里鸟声啁啾，灌木丛里又有别的鸟开了腔。总而言之，整个大自然都醒了一只除了那屋里那位看不见的懒虫。
+毫无动静。上头睡着的那位照睡。天已转粉，常春藤里鸟声啁啾，灌木丛里又有别的鸟开了腔。总而言之，整个大自然都醒了——除了那屋里那位看不见的懒虫。
 
 ===Original===
 He threw another pebble﻿ ﻿…

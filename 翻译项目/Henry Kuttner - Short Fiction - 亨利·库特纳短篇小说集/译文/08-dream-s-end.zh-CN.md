@@ -14,8 +14,6 @@ Under apomorphine, Gregson subsided. After a few days he would be at the bottom 
 
 阿扑吗啡（apomorphine）作用下，格雷格森安静了下来。再过几天，他便会沉到精神曲线的谷底，沉默、一动不动、对一切漠然。那时，至少在一段时日里，什么也无法再唤醒他。
 
----
-
 ===Original===
 Dr. Robert Bruno, Chief of Staff, waited till the nurse had gone out with the no longer sterile hypodermic. Then he nodded at the orderly.
 
@@ -54,8 +52,6 @@ Morrissey didn’t answer. Bruno laughed a little.
 
 “什么事让你不安，肯（Ken）？”
 
----
-
 ===Original===
 “It’s the word experiment,” Morrissey said.
 
@@ -89,8 +85,6 @@ They stepped into the elevator.
 “进来。”布鲁诺领着路，从电梯走进一间检查室。“我要做最后一次体检。量量我的血压。”他脱下白大褂，利落地把橡胶气囊缠到手臂上。
 
 “我把全部情况都对格雷格森的妻子讲清楚了。”布鲁诺接着说，莫里西正捏着气球。“她签了授权书。她知道这是治愈格雷格森的唯一机会。毕竟，肯，这人疯了已经七年了。脑退化已经开始出现了。”
-
----
 
 ===Original===
 “Cellular, you mean? Um‑m. I’m not worried about that. Blood-pressure okay. Heart﻿—”
@@ -126,8 +120,6 @@ Bruno chuckled. “Witchcraft, Ken﻿—pure witchcraft! The germ theory of psyc
 
 “经验主义！”
 
----
-
 ===Original===
 “Compare not the brain, but the mind itself, to a uranium pile,” Bruno said. “The potentialities for atomic explosion are in the mind because you can’t make a high-specialized colloid for thinking without approaching the danger level. It’s the price humans pay for being *Homo sapiens*. In a uranium pile you’ve got boron-steel bars as dampers, to absorb the neutrons before they can get out of control. In the mind, those dampers are purely psychic, naturally﻿—but they’re what keep a man sane.”
 
@@ -153,8 +145,6 @@ Morrissey grimaced and followed the Chief of Staff out.
 “思想是什么？”布鲁诺问。
 
 莫里西做了个苦脸，跟着科主任走了出去。
-
----
 
 ===Original===
 “You can chart a thought on the encephalograph﻿—” he said stubbornly.
@@ -185,8 +175,6 @@ Morrissey’s shoulders slumped. Bruno smiled slightly and opened the door. His 
 “当然想过，”布鲁诺说，“不然你以为我干吗一直在对自己做那么详尽的心理测试？我的定向力完全正常，我正常得脑子里一定塞满了硼阻尼。”他在自己办公室门前停了停。“芭芭拉（Barbara）来了。我在手术室等你。”
 
 莫里西的肩膀耷拉下来。布鲁诺微微一笑，推开门。他的妻子正坐在一张皮沙发上，漫不经心地翻着一本精神病学评论刊物。
-
----
 
 ===Original===
 “Studying?” Bruno said. “Want a job as a nurse?”
@@ -226,8 +214,6 @@ Now﻿—the experiment.﻿ ﻿…
 
 现在——实验。……
 
----
-
 ===Original===
 Surgery Three had some new equipment for the experiment. Bruno’s collaborator, Andrew Parsons, the atomic physicist, was there, small and untidy, with a scowling, wrinkled face that looked incongruous under the surgeon’s cap. There was to be no real surgery; trepanning wasn’t necessary, but aseptic precautions were taken as a matter of course.
 
@@ -241,8 +227,6 @@ Ferguson and Dale, two other doctors, were present. At worst quick cerebral surg
 麻醉师和另外两名护士严阵以待，莫里西穿着白大褂，似乎已忘却了自己的忧虑，沉静下来，恢复了他平日那份从容的干练。格雷格森躺在其中一张手术台上，已做好术前准备，陷于昏迷。静脉麻醉稍后将为格雷格森体内的阿扑吗啡作补充——同样，也将施用于布鲁诺本人。
 
 弗格森（Ferguson）和戴尔（Dale），另外两名医生，也在场。最坏的情况下，万一出了大岔子，或许需要紧急的脑部手术。但不会出岔子的，布鲁诺想。绝不可能出岔子。
-
----
 
 ===Original===
 He glanced at the sleek, shining machines, with their attachments and registering dials. Not medical equipment, of course. They were in Parsons’ line; he had planned and built them. But the idea had been Bruno’s to begin with, and Bruno’s psychiatric knowledge had complemented Parsons’ technology. Two branches of science had met, and the result would be﻿—a specific for insanity.
@@ -278,8 +262,6 @@ He felt the sting of the needle. Automatically he began counting. One. Two. Thre
 
 他感到针尖的一刺。他不由自主地开始计数。一。二。三。……
 
----
-
 ===Original===
 He opened his eyes. The face of Morrissey, intent and abstracted, hung over him. Beyond Morrissey was the bright ceiling fluorescent, glaring down with a brilliance that made Bruno blink. His arm stung slightly but otherwise there were no after effects.
 
@@ -305,8 +287,6 @@ Down and down, faster and faster, with the white walls fading to gray and to bla
 他令人目眩地急速坠下去。白色的墙壁向上掠过他身旁。莫里西的脸退到极高远处，缩成一个闪亮的点。他愈坠愈暗。狂风尖啸，还有一种缓慢而逐渐增强的轰鸣，仿佛从这巨怪般的深渊之底激荡而起的回声。
 
 向下，再向下，愈来愈快，白色的墙褪成灰色，又褪成黑色，直到他什么都看不见，直到他被那轰响的回声震得失聪。
-
----
 
 ===Original===
 Visibility returned. Everything was out of focus. He blinked, swallowed, and made out the rectangular shape of a bedside screen. There was something else, white and irregular.
@@ -362,8 +342,6 @@ Morrissey laughed. “Don’t tell me you weren’t sure!”
 
 “当然。”
 
----
-
 ===Original===
 The physicist must have been near the door, for he appeared almost instantly.
 
@@ -393,8 +371,6 @@ Bruno lay back on his pillow.
 布鲁诺靠回枕头上。
 
 “我明天就能下床走动，”他说，“到时我要给格雷格森做几项检查。眼下嘛，我要放松一下——换换口味。这地方有一样好处：这里的常规流程无懈可击，你想的话，尽可以把自己彻底解开手，让自己歇着。靠得住的班底。”
-
----
 
 ===Original===
 The Venetian blind clattered in the wind. Parsons grunted and went toward it, taking hold of the cord.
@@ -462,8 +438,6 @@ The bed fell. It spilled Bruno out. He saw the oblong of the window opening like
 
 床坠落下去。它把布鲁诺抛了出来。他看见那长方形的窗洞像一张嘴似地张开，要吞下他。他一头栽了进去，栽进彻底的黑暗，栽进一个回声轰响、雷声怒吼的黑夜与雷霆的地狱。……
 
----
-
 ===Original===
 “Oh, good heavens!” Bruno moaned. “What a dream! Morrissey, get me a sedative!”
 
@@ -522,8 +496,6 @@ Bruno accepted the capsules from the nurse and washed them down with water.
 
 “就歇着。”布鲁诺犹豫了一下。“哦——有件事。”他伸出一只手臂。“掐我一下。”
 
----
-
 ===Original===
 Morrissey stared and chuckled.
 
@@ -561,8 +533,6 @@ In Nurse Harwood’s office he telephoned Morrissey, exchanged brief greetings, 
 他打起了盹。仿佛只过了一瞬，他便睁眼看见窗外的阳光。一阵短暂的惊慌袭来，可他看了看手表，见上面指着十一点钟，便放了心。他能听见门外窗外，那寻常的医院常规工作正发出沉闷的声响。过了一会儿，他神清气爽地起身穿衣。
 
 在哈伍德护士的办公室里，他给莫里西打了个电话，简短地互致问候，然后去自己办公室淋浴、刮脸。
-
----
 
 ===Original===
 He telephoned Barbara.
@@ -650,8 +620,6 @@ Bruno checked himself. “No. It’s too soon. But﻿—”
 
 “那些阻尼棒——”布鲁诺笑了，“嗯，我们还得等着瞧。我们还写不出报告。他的定向力肯定是完整的。我们让他歇一歇。以后再做更多检查。我不想操之过急。”
 
----
-
 ===Original===
 But with Barbara he let himself be more enthusiastic.
 
@@ -690,8 +658,6 @@ She leaned across the table to pour coffee.
 
 “再过几个礼拜，我就差不多了。我得整理我的笔记。这个节骨眼上我不能甩下帕森斯。但很快，我保证。”
 
----
-
 ===Original===
 He looked up to see her smile. Suddenly he stiffened. Her smile was broadening, stretching, the lower lip dropping till all her teeth showed. The lower lids of her eyes hung﻿ ﻿… stretched.﻿ ﻿…
 
@@ -726,8 +692,6 @@ The winds bellowed.﻿ ﻿… The empty drop closed around him.﻿ ﻿… He
 
 狂风怒号。……那空洞的坠落合拢在他四周。……他在黑暗中坠落。……
 
----
-
 ===Original===
 This time, when he woke, he wasn’t sure. The panic had not left him. He learned, later, that he had been semi-delirious for eight days, and only Morrissey’s unceasing attention had kept him reasonably quiet. Then there were weeks of convalescence, and a vacation, and it seemed a long time before he came back from Florida, tanned and healthy, to resume his duties.
 
@@ -753,8 +717,6 @@ Parsons was displeased. He was anxious to chart a graph on the process, and one 
 格雷格森痊愈了。他仍处于预防性观察之下，但精神病的所有迹象似乎都已消失。仍有一些轻微的神经症——这是过去六年反常禁闭的自然结果——但它们在适当的治疗下正逐渐消退。共情替代体疗法是成功的。然而有一阵子，布鲁诺拒绝再做更多实验。
 
 帕森斯很不痛快。他急于为这一过程绘出一张图表，而一次试验提供的证据远远不够。布鲁诺一味用承诺把这位物理学家搪塞过去。末了演变成一场小小的口角，还是莫里西出面叫停的——他指出，严格说来，罗伯特·布鲁诺博士就是他自己的病人，眼下还不宜就这个危险的课题再做进一步的研究。
-
----
 
 ===Original===
 Parsons, furious, went off. Bruno followed Morrissey into the latter’s office and sat down in one of the more comfortable chairs. It was mid-afternoon, and beyond the windows the drowsy hum of summer made a peaceful counterpoint to the conversation.
@@ -830,8 +792,6 @@ Morrissey moistened his lips. “Remember, I’m the psychiatrist and you’re t
 
 “说下去，”布鲁诺慢慢地说。
 
----
-
 ===Original===
 Morrissey tapped the papers on his desk.
 
@@ -893,8 +853,6 @@ The words came out in great whirling shining globes. They raced past Bruno’s h
 “**Byzinderkona repstilling，永远，永远，永远不知道，永远不知道，永远不知道——**”
 
 那些字眼化作一个个巨大、旋转、闪光的圆球滚落出来。它们发出尖啸的嘶声，从布鲁诺头边疾掠而过。它们轰击着他。它们把他重新带进了一个雷鸣、风啸的黑暗与恐怖的深渊。
-
----
 
 ===Original===
 Morrissey stepped back from the bed and asked:

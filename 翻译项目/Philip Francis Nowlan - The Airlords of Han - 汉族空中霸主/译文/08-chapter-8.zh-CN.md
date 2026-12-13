@@ -24,7 +24,7 @@ Nor was there any sheen of shimmering disintegrator rays surrounding it, to inte
 I spent two months as a prisoner in Lo-Tan. I can honestly say that during that entire time every attention was paid to my physical comfort. Luxuries were showered upon me. But I was almost continuously subjected to some form of mental torture or moral assault. Most elaborately staged attempts at seduction were made upon me with drugs, with women. Hypnotism was resorted to. Viewplates were faked to picture to me the complete rout of American forces all over the continent. With incredible patience, and laboring under great handicaps, in view of the vigor of the American offensive, the Han intelligence department dug up the fact that somewhere in the forces surrounding Nu-Yok, I had left behind me Wilma, my bride of less than a year. In some manner, I will never tell how, they discovered some likeness of her, and faked an electronoscopic picture of her in the hands of torturers in Nu-Yok, in which she was shown holding out her arms piteously toward me, as though begging me to save her by surrender.
 
 ===Chinese===
-我在洛-坦做了两个月的囚徒。我可以凭良心说，那整段日子里，我的身体舒适被照料得无微不至。奢侈品雨点般落到我身上。可我几乎无时不遭受着某种形式的精神酷刑或道义强袭。他们用毒品、用女人，对我施展布置得极精心的诱惑。催眠也用上了。视屏被做了假，向我播映美军在全大陆一败涂地的景象。汉人情报部门凭着难以置信的耐心、顶着美国攻势正猛的巨大不利，挖出了这样一件事：在围困纽-约的部队里某处，我留下了威尔玛——我成婚不满一年的新娘。他们用什么法子打探到她的一点容貌，我永远不说，但他们据此伪造了一幅电子镜图像：她落在纽-约的酷刑犯手里，正可怜巴巴地朝我伸出双臂，仿佛哀求我投降救她。
+我在洛-坦做了两个月的囚徒。我可以凭良心说，那整段日子里，我的身体舒适被照料得无微不至。奢侈品雨点般落到我身上。可我几乎无时不遭受着某种形式的精神酷刑或道义强袭。他们用毒品、用女人，对我施展布置得极精心的诱惑。催眠也用上了。视屏被做了假，向我播映美军在全大陆一败涂地的景象。汉人情报部门凭着难以置信的耐心、顶着美国攻势正猛的巨大不利，挖出了这样一件事：在围困纽-约的部队里某处，我留下了威尔玛——我成婚不满一年的新娘。不知通过什么法子——我始终猜不透——他们竟弄到了她的一张容貌，据此伪造了一幅电子镜图像：她落在纽-约的施刑者手里，正可怜巴巴地朝我伸出双臂，仿佛哀求我投降救她。
 
 ===Original===
 Surrender of what? Strangely enough, they never indicated that to me directly, and to this day I do not know precisely what they expected or hoped to get out of me. I surmise that it was information regarding the American sciences.
@@ -34,7 +34,7 @@ There was, however, something about the picture of Wilma in the hands of the tor
 ===Chinese===
 投降什么？说来奇怪，他们从没有直接向我说明，到今天我也不确切知道他们指望从我身上得到什么。我揣测，是关于美国诸科学的情报。
 
-然而，那幅威尔玛落在酷刑犯手里的图像，总有哪个地方在我眼里不真，我的心还在抵抗。我记得自己瞪着眼睛盯住那幅图像，汗顺着脸往下淌，急切地想找到一点看得出的作假痕迹，却找不到。那是威尔玛丝毫不差的容貌。倘若我对她的爱不那么深，我也许就垮了。可我自始至终下意识地知道，这不是威尔玛。她是这健旺、坚毅的美国种族最高贵品性的产物，哪怕受上比这些恶毒的汉人科学家所会的更惨烈的酷刑，她也会死掉，绝不会这样哀求我背叛我的种族和她的名誉。
+然而，那幅威尔玛落在施刑者手里的图像，总有哪个地方在我眼里不真，我的心还在抵抗。我记得自己瞪着眼睛盯住那幅图像，汗顺着脸往下淌，急切地想找到一点看得出的作假痕迹，却找不到。那是威尔玛丝毫不差的容貌。倘若我对她的爱不那么深，我也许就垮了。可我自始至终下意识地知道，这不是威尔玛。她是这健旺、坚毅的美国种族最高贵品性的产物，哪怕受上比这些恶毒的汉人科学家所会的更惨烈的酷刑，她也会死掉，绝不会这样哀求我背叛我的种族和她的名誉。
 
 ===Original===
 But these were things that not even the most skilled of the Han hypnotists and psychoanalysts could drag from me. Their intelligence division also failed to pick up the fact that I was myself the product of the Twentieth Century and not the Twenty-fifth. Had they done so, it might have made a difference. I have no doubt that some of their most subtle mental assaults missed fire because of my own Twentieth Century “denseness.” Their hypnotists inflicted many horrifying nightmares on me, and made me do and say many things that I would not have done in my right senses. But even in the Twentieth Century we had learned that hypnotism cannot make a person violate his fundamental concepts of morality against his will, and steadfastly I steeled my will against them.
@@ -48,7 +48,7 @@ And so they failed.
 ---
 
 ===Chinese===
-但这些，连汉人最高明的催眠师和精神分析家也未能从我这里拖出来。他们的情报部门也没能查明，我自己是 20 世纪的产物，而非 25 世纪的。倘若查明了，局面也许不同。我不怀疑，他们的某些最精微的精神强袭之所以哑火，正是亏了我这份 20 世纪的"迟钝"。他们的催眠师给我制造了许多骇人的梦魇，逼我做了许多、说了许多神志清明时绝不做、绝不说的事。但早在 20 世纪我们就已懂得，催眠无法叫人违背自己的根本道德信念，我便把意志死死顶住，寸步不让。
+但这些，连汉人最高明的催眠师和精神分析家也未能从我这里拖出来。他们的情报部门也没能查明，我自己是 20 世纪的产物，而非 25 世纪的。倘若查明了，局面也许不同。我不怀疑，他们的某些最精微的精神强袭之所以哑火，正是亏了我这份 20 世纪的“迟钝”。他们的催眠师给我制造了许多骇人的梦魇，逼我做了许多、说了许多神志清明时绝不做、绝不说的事。但早在 20 世纪我们就已懂得，催眠无法叫人违背自己的根本道德信念，我便把意志死死顶住，寸步不让。
 
 我后来常想，我大大得益于自己对这个时代的新鲜。说实话，我从未完全同它合拍。到今天我也承认，心里还存着一缕渴望，盼人能逆着时间旅行，如同顺着时间旅行一样。如今我的威尔玛已安息多年，我真想回到 1927 年，回到斯克兰顿附近那座废矿，从我搁下的地方接起我的旧日子。
 
@@ -80,7 +80,7 @@ I think San-Lan held something of real affection for this sprightly little mite,
 
 倘若圣-兰懂得，他原本有更好的机会，可以借他家中另一个女子攻破我的抵抗——九岁的小公主露-燕（Lu-Yan），他的女儿。
 
-我想，圣-兰对这个伶俐的小家伙倒是怀着几分真情。她尽管小小年纪就已沾了一身令人作呕的腐朽见闻，却是我 在洛-坦见到的最接近无邪的生命。可他意识不到这一点，也不可能意识到；因为连人类最自然、最根本的亲情——父母对子女的亲情——在这罪恶的汉人文明里，也早被糟践、压抑得认不出来了。圣-兰自然不能理解我怜悯这可怜孩子的情意，更想不到它也许正是我甲胄上一处软点。可他若想到了，我真心相信，他会毫不犹豫把凌辱、酷刑乃至死亡加到她身上，好逼我交出他要的情报。
+我想，圣-兰对这个伶俐的小家伙倒是怀着几分真情。她尽管小小年纪就已沾了一身令人作呕的腐朽见闻，却是我在洛-坦见到的最接近无邪的生命。可他意识不到这一点，也不可能意识到；因为连人类最自然、最根本的亲情——父母对子女的亲情——在这罪恶的汉人文明里，也早被糟践、压抑得认不出来了。圣-兰自然不能理解我怜悯这可怜孩子的情意，更想不到它也许正是我甲胄上一处软点。可他若想到了，我真心相信，他会毫不犹豫把凌辱、酷刑乃至死亡加到她身上，好逼我交出他要的情报。
 
 ===Original===
 Yet this man, perverted product of a morally degraded race, had about him something of true dignity; something of sincerity, in a warped, twisted way. There were times when he seemed to sense vaguely, gropingly, wonderingly, that he might have a soul.
@@ -112,6 +112,6 @@ This particular reflection of mine proved unpopular with them, for it stabbed th
 ===Chinese===
 话说回来，20 世纪那些杰出的科学家，难道不是也常常露出同样的不讲逻辑？古希腊罗马的史家、哲人，难道不也正是同后世一样的敏锐观察家，同样是逻辑的行家、非逻辑的奴隶？
 
-我想来想去，人在自身之内进步甚微。一代又一代，他堆高的是身外之物：手中的工具，脑子用的知识库——羊皮卷也好，印刷书也好，电子记录仪（electronorecordograph）也好。至于别的，他今天降生，同古希腊时一样带着一副白板似的脑子，跌跌撞撞走向坟墓，理解力蒙着或多或少的雾，而且那座我们从前叫作"脑库"的玩意儿，天生带着分明的局限。
+我想来想去，人在自身之内进步甚微。一代又一代，他堆高的是身外之物：手中的工具，脑子用的知识库——羊皮卷也好，印刷书也好，电子记录仪（electronorecordograph）也好。至于别的，他今天降生，同古希腊时一样带着一副白板似的脑子，跌跌撞撞走向坟墓，理解力蒙着或多或少的雾，而且那座我们从前叫作“脑库”的玩意儿，天生带着分明的局限。
 
-我这番高论在他们那里不受欢迎，它戳了他们的虚荣，我的威望加上见解的新奇，也不足以敷成药膏。这几个世纪的汉人一直信着、也教给子孙：他们是超等的种族，天命的种族。命定于谁、命定于什么，他们自己也说不清楚；但总归命定要"提升"人类到某种超等的层面。可恰恰在这几个世纪里，他们忙着灭绝"弱者"——正是他们的迫害，把这些弱者炼成了"超人"，如今正带着雷霆之怒起来消灭他们——同时把自己泡进软化人的罪恶和疲软的道德筋骨里。当我在他们最郑重的玄思当中放声大笑时，他们瞪着我、惊诧莫名，这又何足为怪？
+我这番高论在他们那里不受欢迎，它戳了他们的虚荣，我的威望加上见解的新奇，也不足以敷成药膏。这几个世纪的汉人一直信着、也教给子孙：他们是超等的种族，天命的种族。命定于谁、命定于什么，他们自己也说不清楚；但总归命定要“提升”人类到某种超等的层面。可恰恰在这几个世纪里，他们忙着灭绝“弱者”——正是他们的迫害，把这些弱者炼成了“超人”，如今正带着雷霆之怒起来消灭他们——同时把自己泡进软化人的罪恶和疲软的道德筋骨里。当我在他们最郑重的玄思当中放声大笑时，他们瞪着我、惊诧莫名，这又何足为怪？

@@ -244,7 +244,7 @@ Thorndyke paused, and Mr. Marchmont, who had listened with close attention, nod
 “However, we entered the house and explored. I have told you about the massive bolts and fastenings that we found on the bedroom doors and window, showing that the room had been used as a prison. I have told you of the objects that we picked out of the dust-heap under the grate. Of the obvious suggestion offered by the Japanese brush and the bottle of ‘spirit gum’ or cement, I need not speak now; but I must trouble you with some details concerning the broken spectacles. For here we had come upon the crucial fact to which, as I have said, all sound inductive reasoning brings one sooner or later.
 
 ===Chinese===
-“不过，我们还是进了宅子，搜查了一番。卧室门上和窗户上那些粗大的门闩锁扣，说明那房间曾被当作囚室使用，这我已经对你们讲过。我们从炉栅下的灰堆里捡出的那些东西，也讲过了。日本毛刷和那瓶‘胶水’即粘合剂所给出的明白提示，眼下不必去说；但那副碎眼镜的几处细节，却须烦请诸位听我一叙。因为我们在这里碰上的，正是那个决定性的事实——如我所说，一切可靠的归纳推理，迟早会把人引到这样的事实跟前。
+“不过，我们还是进了宅子，搜查了一番。卧室门上和窗户上那些粗大的门闩锁扣，说明那房间曾被当作囚室使用，这我已经对你们讲过。我们从炉栅下的灰堆里捡出的那些东西，也讲过了。日本毛笔和那瓶‘胶水’即粘合剂所给出的明白提示，眼下不必去说；但那副碎眼镜的几处细节，却须烦请诸位听我一叙。因为我们在这里碰上的，正是那个决定性的事实——如我所说，一切可靠的归纳推理，迟早会把人引到这样的事实跟前。
 
 ===Original===
 “The spectacles were of a rather peculiar pattern. The frames were of the type invented by Mr. Stopford of Moorfields and known by his name. The right eyepiece was fitted with plain glass, as is usual in the case of a blind, or useless, eye. It was very much shattered, but its character was obvious. The glass of the left eye was much thicker and fortunately less damaged, so that I was able accurately to test its refraction.
@@ -320,7 +320,7 @@ Thorndyke paused, and Mr. Marchmont, who had listened with close attention, nod
 “Here, then, we have three important facts. One is that the spectacles found by us at Kennington Lane were undoubtedly Jeffrey’s; for it is as unlikely that there exists another pair of spectacles exactly identical with those as that there exists another face exactly like Jeffrey’s face. The second fact is that the description of Jeffrey tallies completely with that of the sick man, Graves, as given by Dr. Jervis; and the third is that when Jeffrey was seen by Mr. Hindley, there was no sign of his being addicted to the taking of morphine. The first and second facts, you will agree, constitute complete identification.”
 
 ===Chinese===
-“这样，我们就有了三桩要紧的事实。其一：我们在肯宁顿巷发现的那副眼镜，毫无疑问是杰弗里的；因为世上若还存在另一副与它分毫不差的眼镜，就如同世上还存在另一张同杰弗里一模一样的脸，殊难置信。其二：对杰弗里的描述，与杰维斯医生所述病人格雷夫斯的模样完全吻合。其三：杰弗里就诊于欣德利先生的时候，毫无服吗啡成瘾的迹象。第一、第二两桩，诸位会同意，已构成完全的身份认定。
+“这样，我们就有了三桩要紧的事实。其一：我们在肯宁顿巷发现的那副眼镜，毫无疑问是杰弗里的；因为世上若还存在另一副与它分毫不差的眼镜，就如同世上还存在另一张同杰弗里一模一样的脸，殊难置信。其二：对杰弗里的描述，与杰维斯医生所述病人格雷夫斯的模样完全吻合。其三：杰弗里就诊于欣德利先生的时候，毫无服吗啡成瘾的迹象。第一、第二两桩，诸位会同意，已构成完全的身份认定。”
 
 ===Original===
 “Yes,” said Marchmont; “I think we must admit the identification as being quite conclusive, though the evidence is of a kind that is more striking to the medical than to the legal mind.”
@@ -332,7 +332,7 @@ Thorndyke paused, and Mr. Marchmont, who had listened with close attention, nod
 “You will not have that complaint to make against the next item of evidence,” said Thorndyke. “It is after the lawyer’s own heart, as you shall hear. A few days ago I wrote to Mr. Stephen asking him if he possessed a recent photograph of his uncle Jeffrey. He had one, and he sent it to me by return. This portrait I showed to Dr. Jervis and asked him if he had ever seen the person it represented. After examining it attentively, without any hint whatever from me, he identified it as the portrait of the sick man, Graves.”
 
 ===Chinese===
-“下一件证据，你们可就没有这种话好说了，”桑代克说。“它正投律师的心意，诸位听着。几天前我写信给斯蒂芬先生，问他手里有没有他叔父杰弗里近年的照片。他有一张，随即给我寄了来。我把这张肖像拿给杰维斯医生看，问他可曾见过画上的人。他对着照片细细端详——我没有给他丝毫提示——认出这正是那位病人格雷夫斯的肖像。
+“下一件证据，你们可就没有这种话好说了，”桑代克说。“它正投律师的心意，诸位听着。几天前我写信给斯蒂芬先生，问他手里有没有他叔父杰弗里近年的照片。他有一张，随即给我寄了来。我把这张肖像拿给杰维斯医生看，问他可曾见过画上的人。他对着照片细细端详——我没有给他丝毫提示——认出这正是那位病人格雷夫斯的肖像。”
 
 ===Original===
 “Indeed!” exclaimed Marchmont. “This is most important. Are you prepared to swear to the identity, Dr. Jervis?”
@@ -356,7 +356,7 @@ Thorndyke paused, and Mr. Marchmont, who had listened with close attention, nod
 “That,” said Thorndyke, “completes the first part of my investigation. We had now reached a definite, demonstrable fact; and that fact, as you see, disposed at once of the main question﻿—the genuineness of the will. For if the man at Kennington Lane was Jeffrey Blackmore, then the man at New Inn was not. But it was the latter who had signed the will. Therefore the will was not signed by Jeffrey Blackmore; that is to say, it was a forgery. The case was complete for the purposes of the civil proceedings; the rest of my investigations had reference to the criminal prosecution that was inevitable. Shall I proceed, or is your interest confined to the will?”
 
 ===Chinese===
-“这一件，”桑代克说，“完成了我的调查的第一部分。至此我们得到了一个明确的、可以演示的事实；而这个事实，诸位可以看到，一下子了结了那个主要问题——遗嘱的真伪。因为，肯宁顿巷那人若是杰弗里·布莱克莫尔，新客栈那人便不是。而签署遗嘱的，却是后一位。所以，遗嘱并非杰弗里·布莱克莫尔所签；这就是说，那是一件伪造品。用于民事诉讼，案子至此已经完备；我其余的调查，都关系着那场势必到来的刑事追诉。我是接着讲呢，还是诸位的心思只在遗嘱上？
+“这一件，”桑代克说，“完成了我的调查的第一部分。至此我们得到了一个明确的、可以演示的事实；而这个事实，诸位可以看到，一下子了结了那个主要问题——遗嘱的真伪。因为，肯宁顿巷那人若是杰弗里·布莱克莫尔，新客栈那人便不是。而签署遗嘱的，却是后一位。所以，遗嘱并非杰弗里·布莱克莫尔所签；这就是说，那是一件伪造品。用于民事诉讼，案子至此已经完备；我其余的调查，都关系着那场势必到来的刑事追诉。我是接着讲呢，还是诸位的心思只在遗嘱上？”
 
 ===Original===
 “Hang the will!” exclaimed Stephen. “I want to hear how you propose to lay hands on the villain who murdered poor old uncle Jeffrey﻿—for I suppose he did murder him?”
@@ -518,7 +518,7 @@ Mr. Winwood grunted a grudging assent, and Thorndyke resumed:
 “Thus all the general probabilities are in favour of the hypothesis that this woman was Jeffrey Blackmore. There is, however, an item of positive evidence that strongly supports this view. When I examined the clothing of the deceased, I found on the trousers a horizontal crease on each leg as if the trousers had been turned up halfway to the knees. This appearance is quite understandable if we suppose that the trousers were worn under a skirt and were turned up so that they should not be accidentally seen. Otherwise it is quite incomprehensible.”
 
 ===Chinese===
-“可见种种一般的或然性，都支持‘那女人就是杰弗里·布莱克莫尔’这个假说。此外，还有一件正面的证据，有力地支撑这个见解。我检查死者的衣物时，发现裤子的两条裤腿上各有一道横折痕，好像裤子曾在膝盖上方半途挽起过。倘若设想这裤子是穿在裙子里面、挽起裤脚以免不小心露出来，这外观便完全可以理解。否则，它便无从解释了。”
+“可见种种一般的或然性，都支持‘那女人就是杰弗里·布莱克莫尔’这个假说。此外，还有一件正面的证据，有力地支撑这个见解。我检查死者的衣物时，发现裤子的两条裤腿上各有一道横折痕，好像裤子曾半卷到膝盖。倘若设想这裤子是穿在裙子里面、挽起裤脚以免不小心露出来，这外观便完全可以理解。否则，它便无从解释了。”
 
 ===Original===
 “Is it not rather strange,” said Marchmont, “that Jeffrey should have allowed himself to be dressed up in this remarkable manner?”
@@ -584,7 +584,7 @@ Mr. Winwood grunted a grudging assent, and Thorndyke resumed:
 “There is one little point that strikes me,” said Marchmont. “Is it not rather remarkable that the porter should have noticed no difference between the body of Jeffrey and the living man whom he knew by sight, and who must, after all, have been distinctly different in appearance?”
 
 ===Chinese===
-“有一处小地方令我纳闷，”马奇蒙特说。“门房认得那个活人，而尸身同他毕竟面目有别，门房竟没有觉察出一点差异来，这岂不是相当可怪么？”
+“有一处小地方令我纳闷，”马奇蒙特说。“门房认得那个活人，而杰弗里的尸身同他毕竟面目有别，门房竟没有觉察出一点差异来，这岂不是相当可怪么？”
 
 ===Original===
 “I am glad you raised that question,” Thorndyke replied, “for that very difficulty presented itself to me at the beginning of the case. But on thinking it over, I decided that it was an imaginary difficulty, assuming, as we do, that there was a good deal of resemblance between the two men. Put yourself in the porter’s place and follow his mental processes. He is informed that a dead man is lying on the bed in Mr. Blackmore’s rooms. Naturally, he assumes that the dead man is Mr. Blackmore﻿—who, by the way, had hinted at suicide only the night before. With this idea he enters the chambers and sees a man a good deal like Mr. Blackmore and wearing Mr. Blackmore’s clothes, lying on Mr. Blackmore’s bed. The idea that the body could be that of some other person has never entered his mind. If he notes any difference of appearance he will put that down to the effects of death; for everyone knows that a man dead looks somewhat different from the same man alive. I take it as evidence of great acuteness on the part of John Blackmore that he should have calculated so cleverly, not only the mental process of the porter, but the erroneous reasoning which everyone would base on the porter’s conclusions. For, since the body was actually Jeffrey’s, and was identified by the porter as that of his tenant, it has been assumed by everyone that no question was possible as to the identity of Jeffrey Blackmore and the tenant of New Inn.”
@@ -722,7 +722,7 @@ The superintendent seated himself with the manner of a man who has had a long an
 “However, nothing happened until we stopped at Southampton West. There, I need not say, we lost no time in hopping out, for we naturally expected our friends to make a rush for the exit. But they didn’t. Badger watched the platform, and I kept a lookout to see that they didn’t slip away across the line from the offside. But still there was no sign of them. Then I walked up the train to the compartment which I had seen them enter. And there they were, apparently fast asleep in the corner by the offside window, the man leaning back with his mouth open and the woman resting against him with her head on his shoulder. She gave me quite a turn when I went in to look at them, for she had her eyes half-closed and seemed to be looking round at me with a most horrible expression; but I found afterwards that the peculiar appearance of looking round was due to the cast in her eye.”
 
 ===Chinese===
-“不过，一直到车停南安普敦西站，什么事也没有。到了那里，不必说，我们一刻也不耽搁就跳下了车，因为我们满以为那两位朋友要夺路抢出出口。可是他们没有。巴杰守住月台，我在这一侧瞭望，提防他们从铁道那一面溜走。可还是不见他们的影子。于是我沿着列车，走向我看见他们钻进去的那节车厢。他们就在那里，靠外侧车窗的角落里，看样子睡得死沉；男人仰着头，张着嘴；女人偎着他，头枕在他的肩上。我走进去端详他们的时候，她着实吓了我一跳：她两眼半阖，似乎正回头瞪着我，那副神情可怕极了；不过我后来才明白，那副回头张望的模样，原是她眼睛斜视的缘故。
+“不过，一直到车停南安普敦西站，什么事也没有。到了那里，不必说，我们一刻也不耽搁就跳下了车，因为我们满以为那两位朋友要夺路抢出出口。可是他们没有。巴杰守住月台，我在这一侧瞭望，提防他们从铁道那一面溜走。可还是不见他们的影子。于是我沿着列车，走向我看见他们钻进去的那节车厢。他们就在那里，靠外侧车窗的角落里，看样子睡得死沉；男人仰着头，张着嘴；女人偎着他，头枕在他的肩上。我走进去端详他们的时候，她着实吓了我一跳：她两眼半阖，似乎正回头瞪着我，那副神情可怕极了；不过我后来才明白，那副回头张望的模样，原是她眼睛斜视的缘故。”
 
 ===Original===
 “They were dead, I suppose?” said Thorndyke.
@@ -740,7 +740,7 @@ The superintendent seated himself with the manner of a man who has had a long an
 He held up two tiny yellow glass tubes, each labelled “Hypodermic tabloids. Aconitine Nitrate gr. ¹⁄₆₄₀.”
 
 ===Chinese===
-他举起两只小小的黄色玻璃管，标签上都是：“皮下注射片。硝酸乌头碱 gr. ¹⁄₆₄₀。”
+他举起两只小小的黄色玻璃管，标签上都是：“皮下注射片。硝酸乌头碱，每片 1/640 格令（gr. ¹⁄₆₄₀）。”
 
 ===Original===
 “Ha!” exclaimed Thorndyke, “this fellow was well up in alkaloidal poisons, it seems; and they appear to have gone about prepared for emergencies. These tubes each contained twenty tabloids, a thirty-second of a grain altogether, so we may assume that about twelve times the medicinal dose was swallowed. Death must have occurred in a few minutes, and a merciful death too.”

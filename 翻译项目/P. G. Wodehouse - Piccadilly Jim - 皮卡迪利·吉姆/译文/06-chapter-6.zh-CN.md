@@ -108,7 +108,7 @@ She rubbed the arm which he had seized with rather a rueful expression. She was 
 
 「希望我没弄疼你。」吉米说。
 
-「疼，疼得很。可出租车站我身上碾过去，只会更疼。」
+「疼，疼得很。可出租车从我身上碾过去，只会更疼。」
 
 ===Original===
 She laughed. She looked very attractive when she laughed. She had a small, piquant, vivacious face. Jimmy, as he looked at it, had an odd feeling that he had seen her before﻿—when and where he did not know. That mass of red-gold hair seemed curiously familiar. Somewhere in the hinterland of his mind there lurked a memory, but he could not bring it into the open. As for the girl, if she had ever met him before, she showed no signs of recollecting it. Jimmy decided that, if he had seen her, it must have been in his reporter days. She was plainly an American, and he occasionally had the feeling that he had seen everyone in America when he had worked for the *Chronicle*.
@@ -482,7 +482,7 @@ Jimmy clove the crowd like a one-man flying-wedge. Two fruit and bun boys who im
 
 「哥伦布的主意也突然。你知道他吧？他瞧见一只鸡蛋倒立着，立马像只长耳兔似的窜出去了。」
 
-「恕我冒昧，詹姆斯先生，这是不是有欠仓促——？」
+「恕我冒昧，詹姆斯先生，这是不是未免太仓促了——？」
 
 「别夺走生活的乐趣，贝利斯。我兴许是个蠢货，可请设法忘掉这一点。动用你的意志力。」
 

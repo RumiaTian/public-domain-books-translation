@@ -16,8 +16,6 @@ For a time space held its secret. And then the Varra spoke to us, warned us, tol
 
 有一段时间，太空守住了它的秘密。后来，瓦拉（the Varra）对我们开口了，警告我们，告诉我们太空为何成为禁地。
 
----
-
 ===Original===
 The Varra﻿—glowing balls of light that hung in the void, vortices of electromagnetic energy, alive and intelligent. For generations, they said, they had tried to communicate with us. But they could not exist except in airless space, or under specialized conditions. They were not protoplasmic in nature; they were beings of pure energy. But they were intelligent and friendly.
 
@@ -35,8 +33,6 @@ But the Varra they could not touch or harm. The peculiar physical structure of t
 生命的吸血鬼。
 
 可瓦拉，它们既无法触及，也无法伤害。瓦拉独特的物理结构，使它们在冥王星生物面前安然无恙。
-
----
 
 ===Original===
 A World Fleet was sent out to subdue Pluto, against the advice of the Varra. It did not return.

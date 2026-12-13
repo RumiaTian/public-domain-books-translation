@@ -24,7 +24,7 @@ She felt the inquiry in the shuttered eyes. For some reason this dissipated her 
 
 “早安，克雷恩小姐，安德森博士过一会儿就见你。就在这儿坐吧。”
 
-她感觉到那双遮掩着的眼睛里的探问。不知怎么，这倒驱散了她的忸怩，还了她一份镇定。她道了谢，坐了下来，此刻当真不在乎那些速记员、账房、文书们的目光了。她们的好奇和微微掩着的敌意再也触不着她了。即将来临的离去，把她从那困扰她许久的、非要讨好不可的需要里解放了出来。海尔加·克雷恩能够安安静静地坐着，望向窗外平整的草坪——几张过早飘落的叶子点点缀在草上——平生头一回不在乎身上这条裙子招来的是非议还是艳羡，这对她是一件愉快的事。
+她感觉到那双遮掩着的眼睛里的探问。不知怎么，这倒驱散了她的忸怩，还了她一份镇定。她道了谢，坐了下来，此刻当真不在乎那些速记员、账房、文书们的目光了。她们的好奇和微微掩着的敌意再也触不着她了。即将来临的离去，把她从那困扰她许久的、非要讨好不可的需要里解放了出来。海尔加·克雷恩能够安安静静地坐着，望向窗外平整的草坪——几片过早飘落的叶子点缀在草上——平生头一回不在乎身上这条裙子招来的是非议还是艳羡，这对她是一件愉快的事。
 
 ===Original===
 Turning from the window, her gaze wandered contemptuously over the dull attire of the women workers. Drab colors, mostly navy blue, black, brown, unrelieved, save for a scrap of white or tan about the hands and necks. Fragments of a speech made by the dean of women floated through her thoughts﻿—“Bright colors are vulgar”﻿—“Black, gray, brown, and navy blue are the most becoming colors for colored people”﻿—“Dark-complected people shouldn’t wear yellow, or green or red.”﻿—The dean was a woman from one of the “first families”﻿—a great “race” woman; she, Helga Crane, a despised mulatto, but something intuitive, some unanalyzed driving spirit of loyalty to the inherent racial need for gorgeousness told her that bright colours were fitting and that dark-complexioned people should wear yellow, green, and red. Black, brown, and gray were ruinous to them, actually destroyed the luminous tones lurking in their dusky skins. One of the loveliest sights Helga had ever seen had been a sooty black girl decked out in a flaming orange dress, which a horrified matron had next day consigned to the dyer. Why, she wondered, didn’t someone write *A Plea for Color*?

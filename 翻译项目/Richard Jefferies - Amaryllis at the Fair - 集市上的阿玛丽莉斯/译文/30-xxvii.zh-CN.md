@@ -1,4 +1,4 @@
-## XXVII
+## XXVII / 第二十七章
 
 ===Original===
 By no possible means could Alere Flamma work himself into a dress coat. The clubs, the houses of the great, the mutual admiration dinners﻿—those great institutions of the day﻿—were all closed to him because of the Dress Coat.
@@ -18,7 +18,7 @@ For a week's work﻿—say half-an-hour a day﻿—he got perhaps about ten poun
 
 在里面，他本可以每月画一幅肖像，收一千几尼——一年十二幅就是一万两千几尼；你看，我正在查阅乘法表，准备投身油脂生意呢。
 
-他实际上做的是设计书封——那些华丽的书封有朝一日能卖出与自身等重的钞票——大部分手工活他自己做——"烫金"——为贵族鉴赏家们的私人图书馆效力。这些作品不逊于巴黎的任何杰作。
+他实际上做的是设计书封——那些华丽的书封有朝一日能卖出与自身等重的钞票——大部分手工活他自己做——“烫金”——为贵族鉴赏家们的私人图书馆效力。这些作品不逊于巴黎的任何杰作。
 
 干一周的活——比方说每天半小时——他大概能挣十英镑左右。十英镑他便心满意足——十英镑能买不少白兰地，或者黑啤，甚至葡萄酒，大约是一个人一次能灌下去的量；此外还有烟草、剧院的画廊票，以及诸如此类数不清的小开销。十英镑代表着丰富的街头生活。
 
@@ -32,7 +32,7 @@ Smoking was forbidden in the old House of Flamma because of the worm-eaten beams
 But Alere, being a son of the house, though not in command, did not choose to be amenable to rules and orders in fact, in fiction he was. He smoked and kept the glue-pot ready on the stove; if a certain step was known to be approaching the pipe was thrust out of sight, and some dry glue set melting, the powerful incense quite hiding the flavour of tobacco. A good deal of dry glue is used in London in this way.
 
 ===Chinese===
-有时他画——还雕刻——书籍插图，用雕刻刀和用铅笔一样娴熟；有时他刻出那些古怪奇特的"首字母"、"装饰"、"顶饰"，如今在出版物中随处可见，完美地捕捉了文艺复兴时期的古典怪诞风格，连行家都被骗过；有时他在舰队街（Fleet Street）弗拉玛家族的印刷室里干活，拉艺术家样张，或者印制精美的插图藏书——限量编号，印版销毁——那是真正的体力活，穿着衬衫袖子干。
+有时他画——还雕刻——书籍插图，用雕刻刀和用铅笔一样娴熟；有时他刻出那些古怪奇特的“首字母”、“装饰”、“顶饰”，如今在出版物中随处可见，完美地捕捉了文艺复兴时期的古典怪诞风格，连行家都被骗过；有时他在舰队街（Fleet Street）弗拉玛家族的印刷室里干活，拉艺术家样张，或者印制精美的插图藏书——限量编号，印版销毁——那是真正的体力活，穿着衬衫袖子干。
 
 他想停就停，灌一口黑啤。这就是阿莱尔的做派。
 
@@ -80,7 +80,7 @@ Views in English country lanes, views on the Danube, bands playing in band-lovin
 
 在他租住的房间里，真的有几百幅素描，画在各种大小的纸上，从匆忙撕开的信封内页到象开纸。写字台塞满了这些画，胡乱塞进去，既未分类也未整理；当然要用的时候什么也找不到。书柜的抽屉——那是他自己的家具——里也塞满了；书桌的抽屉；角落里的一只盒子；有些搁在壁炉架上，被烟熏得积满灰尘；有些夹在他的书里，大部分书都这样夹着画稿；真的是几百幅素描，题材丰富多样。
 
-英国乡间小路的风景、多瑙河畔的景色、在嗜好音乐的维也纳演奏的乐队、古老的海格特拱门（Highgate Archway）、坎特伯雷大教堂的写生、卢浮宫的雕塑、北海里与北风搏斗的船只——帆与风暴之间的一场恶战——草地上的马匹、一个年迈的管家、一个抽陀螺的男孩、黑森林里的烧炭工、裸体写生——巴黎模特、犹太女子，几乎真人大小，一个运货马车夫举起一只巨大的酒罐，酒罐的影子盖住了他的脸，像阿特拉斯山（Mount Atlas）翻过拇指一般，阐释古典神话的图稿、表达歌德思想的轮廓——玫瑰丛中玛格丽特（Marguerite）与浮士德（Faust）的轮廓——"他爱我；他不爱我"，壮硕的佛兰芒美女，双臂粗壮，胸脯宽阔如祖德海（Zuyder-Zee）在歌中唱的那般深邃，纽伦堡的屋顶，革命英雄在一八四八年那个著名的年份给步枪上膛——阿莱尔的帽子被子弹打穿，我想是在维也纳；这些素描无穷无尽。
+英国乡间小路的风景、多瑙河畔的景色、在嗜好音乐的维也纳演奏的乐队、古老的海格特拱门（Highgate Archway）、坎特伯雷大教堂的写生、卢浮宫的雕塑、北海里与北风搏斗的船只——帆与风暴之间的一场恶战——草地上的马匹、一个年迈的管家、一个抽陀螺的男孩、黑森林里的烧炭工、裸体写生——巴黎模特、犹太女子，几乎真人大小，一个运货马车夫举起一只巨大的酒罐，酒罐的影子盖住了他的脸，像阿特拉斯山（Mount Atlas）翻过拇指一般，阐释古典神话的图稿、表达歌德思想的轮廓——玫瑰丛中玛格丽特（Marguerite）与浮士德（Faust）的轮廓——“他爱我；他不爱我”，壮硕的佛兰芒美女，双臂粗壮，胸脯宽阔如须德海（Zuyder-Zee）在歌中唱的那般深邃，纽伦堡的屋顶，革命英雄在一八四八年那个著名的年份给步枪上膛——阿莱尔的帽子被子弹打穿，我想是在维也纳；这些素描无穷无尽。
 
 ===Original===
 Sometimes when Alere had done no work for a month or two, and his ten pounds were spent, if he wanted a few guineas he would take a small selection of these round to the office of a certain illustrated paper; the Editor would choose, and hand over the money at once, well aware that it was ready money his friend needed. They were not exactly friends﻿—there are no friends in London, only acquaintances﻿—but a little chummy, because the Editor himself had had a fiery youth, and they had met in sunny Wien. That was the only paper that ever got sketches out of Alere.
@@ -122,7 +122,7 @@ These flowers the Editor bought eagerly, and the little landscapes. From a stile
 ===Chinese===
 唯有野花永远不会变得平庸。橡树下的白酢浆草、山谷篱笆旁的紫罗兰、风掠过的丘陵上的百里香，它们今年和去年一样清新，今天和二十年前一样可爱，甚至更可爱了，因为如今它们仿佛生长在我们用希望、祈祷、情感和思绪为它们造就的泥土里。
 
-阿莱尔房间里一摞摞的速写本里满是野花，画的是他在库姆橡树（Coombe Oaks）的小路和树林里发现的样子——沿着小径、湖边和小池塘旁、山坡上——如实画下的样子，没有刻意排列成人工的图案，没有连根拔起，也没有为了写生而修剪摆布——完完全全是它们映入他眼帘时的模样。这是一件很难做的事，但阿莱尔做到了。
+阿莱尔房间里一摞摞的速写本里满是野花，画的是他在库姆橡树庄（Coombe Oaks）的小路和树林里发现的样子——沿着小径、湖边和小池塘旁、山坡上——如实画下的样子，没有刻意排列成人工的图案，没有连根拔起，也没有为了写生而修剪摆布——完完全全是它们映入他眼帘时的模样。这是一件很难做的事，但阿莱尔做到了。
 
 画报杂志在印刷花卉版画时常犯两个错误之一；要么花朵不加任何背景衬托地印出来，显得单薄乏味，无论画得多精巧都引不起兴趣；要么给花朵盖上一块厚重的黑色墨幕，将它完全抹去。
 

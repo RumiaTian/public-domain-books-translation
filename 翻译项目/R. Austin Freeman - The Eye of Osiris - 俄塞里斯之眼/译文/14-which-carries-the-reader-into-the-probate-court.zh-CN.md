@@ -1,4 +1,5 @@
 ## XIV Which Carries the Reader Into the Probate Court / 十四 领读者进入遗嘱检验法院
+
 ===Original===
 The Probate Court wore an air of studious repose when I entered with Miss Bellingham and her father. Apparently the great and inquisitive public had not become aware of the proceedings that were about to take place, or had not realized their connection with the sensational “Mutilation Case”; but barristers and Pressmen, better informed, had gathered in some strength, and the hum of their conversation filled the air like the droning of the voluntary that ushers in a cathedral service.
 
@@ -609,7 +610,7 @@ Mr. Loram bowed, and as the Judge subsided into his normal state of coma he tur
 “ ‘Mr. Bellingham!’ says he. ‘I didn’t know he was here. Why didn’t you tell me?’ he says. ‘I thought he was with you, sir,’ I said. ‘I showed him into the study,’ I said. ‘Well, he wasn’t there when I came in,’ he said, ‘and he isn’t there now,’ he said. ‘Perhaps he has gone to wait in the drawing-room,’ he said. So he went and looked in the drawing-room, but he wasn’t there. Then Mr. Hurst said he thought Mr. Bellingham must have got tired of waiting and gone away; but I told him I was quite sure he hadn’t, because I had been watching all the time. Then he asked me if Mr. Bellingham was alone or whether his daughter was with him, and I said that it wasn’t Mr. Bellingham at all, but Mr. John Bellingham, and then he was more surprised than ever. I said we had better search the house to make sure whether he was there or not, and Mr. Hurst said he would come with me; so we all went over the house and looked in all the rooms, but there was not a sign of Mr. Bellingham in any of them. Then Mr. Hurst got very nervous and upset, and when he had just snatched a little dinner he ran off to catch the six thirty-one train up to town.”
 
 ===Chinese===
-“ ‘贝林厄姆先生！’他说。‘我不知道他在这儿。你怎么不告诉我？’他说。‘我以为他跟您在一块儿呢，先生，’我说。‘是我把他领进了书房，’我说。‘嗐，我进家门的时候他不在书房，’他说，‘现在也不在，’他说。‘也许他到客厅等着去了，’他说。于是他到客厅里看了看，人不在。这时赫斯特先生说，他猜贝林厄姆先生准是等得不耐烦、自己走了；可我对他说，我敢肯定他没有走，因为我一直盯着呢。他又问我，来的是贝林厄姆先生一个人呢，还是带着他女儿；我说来的根本不是贝林厄姆先生，是约翰·贝林厄姆先生，这一下他愈发吃惊了。我说，我们最好把宅子搜一遍，看看他到底在不在；赫斯特先生说他跟我一块儿去；于是我们把整座宅子走了一遍，每个房间都看了看，可哪里都没有贝林厄姆先生的一点影子。赫斯特先生这才慌了神，坐立不安，匆匆扒了几口晚饭，便跑去赶六点三十一分进城的火车了。”
+“‘贝林厄姆先生！’他说。‘我不知道他在这儿。你怎么不告诉我？’他说。‘我以为他跟您在一块儿呢，先生，’我说。‘是我把他领进了书房，’我说。‘嗐，我进家门的时候他不在书房，’他说，‘现在也不在，’他说。‘也许他到客厅等着去了，’他说。于是他到客厅里看了看，人不在。这时赫斯特先生说，他猜贝林厄姆先生准是等得不耐烦、自己走了；可我对他说，我敢肯定他没有走，因为我一直盯着呢。他又问我，来的是贝林厄姆先生一个人呢，还是带着他女儿；我说来的根本不是贝林厄姆先生，是约翰·贝林厄姆先生，这一下他愈发吃惊了。我说，我们最好把宅子搜一遍，看看他到底在不在；赫斯特先生说他跟我一块儿去；于是我们把整座宅子走了一遍，每个房间都看了看，可哪里都没有贝林厄姆先生的一点影子。赫斯特先生这才慌了神，坐立不安，匆匆扒了几口晚饭，便跑去赶六点三十一分进城的火车了。”
 
 ===Original===
 “You say that Mr. Bellingham could not have left the house because you were watching all the time. Where were you while you were watching?”

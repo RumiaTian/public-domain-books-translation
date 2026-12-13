@@ -101,7 +101,8 @@ Mr. Gore was so much out of temper that after this piece of extravagance he was
 
 Then he rapidly changed the subject, saying that he hoped Mrs. Lee was soon going northward again, and that they might meet at Newport.
 ===Chinese===
-戈尔先生火气太大，这一番高论发过之后，不得不停一停，缓过神来。然后他接着说道：——
+
+戈尔先生火气太大，这一番高论发过之后，不得不停一停，缓过神来。然后他接着说道：
 
 “你说得一点不错，总统也没有错。我本来就不该到政治里头搅和。这不是我的位子。下回你再听到我的消息，我担保，绝不会是又一个跑官要官的。”
 

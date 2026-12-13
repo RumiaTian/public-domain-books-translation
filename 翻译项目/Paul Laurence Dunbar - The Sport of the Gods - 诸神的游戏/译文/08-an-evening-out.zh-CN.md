@@ -88,6 +88,7 @@ One brief bit of conversation which the mother overheard especially troubled her
 The fellow gave a horse laugh and replied, “Well, you’re doing a great piece of work, Miss Hamilton, whenever you can keep old Bill from goin’ out an’ lushin’ between acts. Say, you got a good thing; push it along.”
 
 ===Chinese===
+
 头二两幕之间，托马斯的一帮朋友踱到他座位跟前攀谈起来，一个个通名报姓，基蒂的窘态又冒了上来。他们对她半客气半随便，客气和随便掺在一起，臊得她满脸通红。女儿交上的这许多相识，母亲看不顺眼，若不是琼斯太太打包票，说围在他们东道座位边的这班男子是“城里顶有头脸的人物”，她早就出面拦阻了。乔眼巴巴地望着他们，可前头陪着妹妹的那位先生觉得，把做哥哥的、把这一行人等捎进他东拉西扯的引荐里，实无必要。
 
 母亲无意间听来的一小段对话，尤其叫她心里不安。
@@ -96,7 +97,7 @@ The fellow gave a horse laugh and replied, “Well, you’re doing a great piece
 
 “不了，今晚我就不出去了。我那份归你。”
 
-那家伙放声一笑，答道：“好啊，‘汉密尔顿小姐’，您可真立得大功——居然管得住老比尔，不叫他幕间溜出去灌黄汤。我说，你捞着个好宝贝，可得攥紧了往前推。”
+那家伙放声一笑，答道：“好啊，汉密尔顿小姐，您可真立得大功——居然管得住老比尔，不叫他幕间溜出去灌黄汤。我说，你捞着个好宝贝，可得攥紧了往前推。”
 
 ===Original===
 The girl’s mother half rose, but she resumed her seat, for the man was going away. Her mind was not quiet again, however, until the people were all in their seats and the curtain had gone up on the second act. At first she was surprised at the enthusiasm over just such dancing as she could see any day from the loafers on the street corners down home, and then, like a good, sensible, humble woman, she came around to the idea that it was she who had always been wrong in putting too low a value on really worthy things. So she laughed and applauded with the rest, all the while trying to quiet something that was tugging at her away down in her heart.

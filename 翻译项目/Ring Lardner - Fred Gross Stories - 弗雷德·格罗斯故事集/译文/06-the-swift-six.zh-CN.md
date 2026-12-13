@@ -30,7 +30,7 @@ In the 1st place Im going to cut down on smokeing because I figgure where I smok
 The $600.00 thats in the bank is what Grace give me to keep for her and she says she was scarred to trust herself with that amt. in her own name or she would be blowing it in for cloths. I never seen the woman yet that could hold on to a chunk of money but they got to throw it to the birds as soon is they get there hands on it. So Grace used good judgement turning it over to me and they couldent no body get it away from me with a crow bar unlest its to pay honest dedts or some thing.
 
 ===Chinese===
-那六百块钱是格蕾丝（Grace）交给我替她保管的，她说她不敢把这么一笔数目的钱放在自个儿名下，怕一不留神就买咧衣裳。我还没见过哪个女人攥得住一沓钞票的，一到手就非得撒给鸟儿似的撒光。所以格蕾丝把它交给我，算她有脑子，谁也别想拿撬棍从我手里撬走，除非是还正经欠账啥的。
+那六百块钱是格蕾丝交给我替她保管的，她说她不敢把这么一笔数目的钱放在自个儿名下，怕一不留神就买咧衣裳。我还没见过哪个女人攥得住一沓钞票的，一到手就非得撒给鸟儿似的撒光。所以格蕾丝把它交给我，算她有脑子，谁也别想拿撬棍从我手里撬走，除非是还正经欠账啥的。
 
 ===Original===
 Of coarse the $600.00 was part of Graces berthday present from her old man and she can do what she please with it but she turning it over to me looks like she had better sence about money then the 1st few yrs. we was married.
@@ -296,13 +296,13 @@ Well Charley if you was here tonight I could give you a little ride and I wisht 
 They called me up as soon is I got back from lunch today and told me my car was in town and I ast the chief to leave me beat it for the p.m. and I got there and was going to take her right home but when I give them the $60.00 that I borried off of the chief to pay the bal. what I owed they says it would be $20.00 dollars more. I ast what for and they says to pay for the freight from Detroit to Chi. So I says I bought the car in Chi and not in no Detroit or no other place. So they says Yes but the cars made in Detroit and when a man in Chi gets 1 he pays the freight. So I says Yes and stamps is made in Washington but they cost 2 cts. weather you buy them here or there so we argude back and 4th and they says I couldent have the car unlest I payed for the freight and I finally got tired of argueing and ast them if theyd leave me take the car and they could charge the freight to me and Id pay it next month and they says that was OK. So then they ast me did I want a extra tire so I says yes and they hung 1 on the back of the car and the man says that would be $16.00 more so I says they could take it right off again so by the time I finely got started it was dark and I hadent never handled a car in the dark before but I got along great but my hands got pretty near froze and I had to stop in a salloon and get them thawed out.
 
 ===Chinese===
-今儿我午饭一回来他们就打电话告诉我，车进城咧。我跟头儿请假歇下半天，赶到那儿，本想直接把车开回家。可我把跟头儿借来付尾款的六十块给他们，他们却说还得再加二十块。我问做啥的，他们说付底特律到芝加哥的运费。我说：「我车是在芝加哥买的，又不是在底特律、也不是在啥别处买的。」他们说：「是呀，可车是底特律造的，芝加哥的人买一辆，就得出运费。」我说：「是啊，邮票是华盛顿造的，可你在哪儿买都是两分钱一枚。」我们就这么来回掰扯，他们说我不付运费就不能把车开走。我末咧掰扯烦咧，问他们能不能让我先把车开走、运费记我账上、下个月再付。他们说成。接着他们问我要不要加一个备胎，我说要，他们就给车后头挂了一个，那伙计说再加十六块。我说那就给我摘下来。等我好歹上路的时候天都黑咧，我从没在黑夜里摸过车，可我开得呱呱叫，就是手差点冻僵咧，只好进一家酒馆暖和过来。
+今儿我午饭一回来他们就打电话告诉我，车进城咧。我跟局长请假歇下半天，赶到那儿，本想直接把车开回家。可我把跟局长借来付尾款的六十块给他们，他们却说还得再加二十块。我问做啥的，他们说付底特律到芝加哥的运费。我说：「我车是在芝加哥买的，又不是在底特律、也不是在啥别处买的。」他们说：「是呀，可车是底特律造的，芝加哥的人买一辆，就得出运费。」我说：「是啊，邮票是华盛顿造的，可你在哪儿买都是两分钱一枚。」我们就这么来回掰扯，他们说我不付运费就不能把车开走。我末咧掰扯烦咧，问他们能不能让我先把车开走、运费记我账上、下个月再付。他们说成。接着他们问我要不要加一个备胎，我说要，他们就给车后头挂了一个，那伙计说再加十六块。我说那就给我摘下来。等我好歹上路的时候天都黑咧，我从没在黑夜里摸过车，可我开得呱呱叫，就是手差点冻僵咧，只好进一家酒馆暖和过来。
 
 ===Original===
 I wasent thinking when I got to the house and I run right passed and I forgot for a min. how to back up so I run a round the blk. and the 2nd time I stopped OK in front of the house and then I tuted the horn and that was for Grace to come out but she was puting the kids to bed and so I finely got out of the car and went in and it was 7:30 and Grace heard me open the door and she come downstares and says Well I thought you was on the wagon. So I says I am on the wagon. Well she says what are you getting home this time of night for. So I told her to come out in front and Id show her. So she come to the door and seen the lights on the car and she was so exited she couldent hardley talk and then she says I would half to take her for a ride before I ett supper or done anything so I was going to take her and she happened to think about the girl not being there so she couldent go and she was about ready to cry but I told her she should run out and set in the car a min. so she did and she dident set there only a min. on acct. of how cold it was.
 
 ===Chinese===
-我开到家那会儿没走神，一冲就冲过头咧，又一时忘咧咋倒车，就绕着街区又转了一圈，第二回才稳稳当当停在屋前。然后我按喇叭——那是叫格蕾丝出来的——可她正哄娃儿睡觉，末咧我只好下车进屋。那会儿七点半，格蕾丝听见我开门，下楼来说：「嘿，我还当你戒酒咧。」我说我是在戒酒。她说：「那你这大半夜的才回家是咋回事？」我叫她到屋前来看看，我就给她看。她到门口一瞧见车灯，激动得几乎说不出话，接着说我非得先带她兜一圈风、才能吃饭或干别的。我正要带她去，她忽然想起来那看孩子的丫头不在，去不咧，差点哭出来。我叫她出去在车里坐一会儿，她就出去咧，可坐不到一会儿就进屋咧，因为外头实在太冷。
+我开到家那会儿走了神，一冲就冲过头咧，又一时忘咧咋倒车，就绕着街区又转了一圈，第二回才稳稳当当停在屋前。然后我按喇叭——那是叫格蕾丝出来的——可她正哄娃儿睡觉，末咧我只好下车进屋。那会儿七点半，格蕾丝听见我开门，下楼来说：「嘿，我还当你戒酒咧。」我说我是在戒酒。她说：「那你这大半夜的才回家是咋回事？」我叫她到屋前来看看，我就给她看。她到门口一瞧见车灯，激动得几乎说不出话，接着说我非得先带她兜一圈风、才能吃饭或干别的。我正要带她去，她忽然想起来那看孩子的丫头不在，去不咧，差点哭出来。我叫她出去在车里坐一会儿，她就出去咧，可坐不到一会儿就进屋咧，因为外头实在太冷。
 
 ===Original===
 But she was tickeled to death when she seen we realy had our car and she couldent hardley beleive I knowed how to run it and she says I must lay off tomorrow and I and her and the babys and all of us would have a ride 1st thing in the a.m. So Im going to give them a ride 1st before I go down town to the office.
@@ -342,7 +342,7 @@ Well Charley the cars down to the town garrage here in Allison and Grace aint ha
 
 亲爱的查利：
 
-嘿查利，车这会儿在阿利森镇上的修理厂里搁着咧，格蕾丝到这会儿还没坐它兜过一圈风。那伙计说今儿夜里就好、明儿一早就成——可他要是跟那帮人一样不说实话，那他嘴里的「明儿」其实就是下个新年。他们这会儿在拾掇电池呢，好叫那自启装置灵光。我本想把它弄进城叫迅捷的人白给修修，可我给他们打咧电话说这事儿，他们说忙得很，这个礼拜弄不咧。
+嘿查利，车这会儿在阿利森镇上的修理厂里搁着咧，格蕾丝到这会儿还没坐它兜过一圈风。那伙计说明儿一早就成——可他要是跟那帮人一样不说实话，那他嘴里的「明儿」其实就是下个新年。他们这会儿在拾掇电池呢，好叫那自启装置灵光。我本想把它弄进城叫迅捷的人白给修修，可我给他们打咧电话说这事儿，他们说忙得很，这个礼拜弄不咧。
 
 ===Original===
 The batery died on me when I was trying to start her yesterday a.m. and I made a mistake leaveing her out the doors in cold weather like it was but how did I know what would happen. I guess they think a man should ought to know all about a car if he seen 1 before or dident see 1 before.
@@ -354,7 +354,7 @@ The batery died on me when I was trying to start her yesterday a.m. and I made a
 Well Charley the night I left her stand out all night the engine froze up and it took the garrage man pretty near 2 hrs. to get her runing again and in the mean wile Grace was about ready to cry and the kids was balling so loud you could hear them in Kansas city and all of them standing there in the window waiting for us to get the engine started and me freezeing to death out on the st. You see when I 1st went out there in the a.m. and tride to work the self starting peddle it dident do nothing so I was afrade I wasent pressing hard enough so I give her all the weight I got and nothing doing and finely they wasent even no more noise when I pressed on the peddle and I pressed and pressed for a ½ hr. and then I went in the house and set on the kichen stove till my legs was so as I could stand up and then I called up the chief and ast him to leave me stay home and he says nothing doing I would half to come down so then I called up the garrage and they sent there man over and he seen that the thing was froze up and I staved there and helped him as long is I could and then I had to go and now there chargeing the baterys up because it seems like I done wrong standing on the peddle so hard and besides they aint nothing a garrage can do as good as it can charge.
 
 ===Chinese===
-嘿查利，我那夜把它搁在外头一整夜，发动机就冻上咧，修理厂那伙计费咧差不多两个钟头才把它弄转。这当儿格蕾丝都快哭咧，几个娃嚎得堪萨斯城（Kansas city）都能听见，一伙人全挤在窗户那儿等我们把发动机弄着，我在街上冻得快死过去。事情是这样的：我一早出去踩那自启踏板，一点反应没有；我怕是踩得不够狠，就使出全身分量压上去——还是不动；末咧我踩下去连点儿响动都没咧。我踩呀踩，踩咧半个钟头，然后进屋坐在厨房炉子上头，直等到腿子能站得起来。我给头儿打电话想请一天假，他说不成，我非来不可。我就给修理厂打电话，他们派伙计过来，一瞧那玩意儿冻上咧。我在那儿帮他帮到我帮不动为止，就只好走咧。这会儿他们正给电池充电呢——看样子是我踩踏板踩得太狠闯的祸；再说咧，修理厂嘛，啥也赶不上它充电在行。
+嘿查利，我那夜把它搁在外头一整夜，发动机就冻上咧，修理厂那伙计费咧差不多两个钟头才把它弄转。这当儿格蕾丝都快哭咧，几个娃嚎得堪萨斯城（Kansas city）都能听见，一伙人全挤在窗户那儿等我们把发动机弄着，我在街上冻得快死过去。事情是这样的：我一早出去踩那自启踏板，一点反应没有；我怕是踩得不够狠，就使出全身分量压上去——还是不动；末咧我踩下去连点儿响动都没咧。我踩呀踩，踩咧半个钟头，然后进屋坐在厨房炉子上头，直等到腿子能站得起来。我给局长打电话想请一天假，他说不成，我非来不可。我就给修理厂打电话，他们派伙计过来，一瞧那玩意儿冻上咧。我在那儿帮他帮到我帮不动为止，就只好走咧。这会儿他们正给电池充电呢——看样子是我踩踏板踩得太狠闯的祸；再说咧，修理厂嘛，啥本事也赶不上它「充电/收费」（charge）在行。
 
 ===Original===
 And today wile I was down town Grace called up from home and says I would half to buy a couple robes to help keep the kids warm in the car and I ast her what was the matter with useing blankets off of the bed and she says all right go ahead and use them but I wont ride with you. So it cost me $11.00 for the 2 cheapest blankets I could get a hold of and the next thing is build a garrage because the garrage man says the car will freeze up every night I leave it out the doors and if you keep your car in the town garrage its $10.00 per mo.
@@ -372,7 +372,7 @@ Your Bro.
 
 查利，要是这车养起来一文钱不花，那我可真庆幸没去买道奇（dodge）、萨克森六型（saxon 6）或者那些别的大娃娃。
 
-替我跟你自个儿向玛丽问好。
+替我向玛丽和你问好。
 
 你的老哥
 
@@ -396,7 +396,7 @@ Give me what this here Swift Six has cost me all ready Charley and I will sell i
 Im staying home this a.m. and Grace called the chief up and told him I was sick and when she told him that she wasent springing no automobile story but she was telling him the truth.
 
 ===Chinese===
-我今儿上午歇在家。格蕾丝给头儿打电话说我病咧。这回她跟他说这话，可不是编汽车那套瞎话，她说的是真话。
+我今儿上午歇在家。格蕾丝给局长打电话说我病咧。这回她跟他说这话，可不是编汽车那套瞎话，她说的是真话。
 
 ===Original===
 After the garrage had a hold of the car fixing it for pretty near a wk. and promiseing every day that I could have it tomorrow they finely give it to me yesterday and give me a bill for $7.50. So I says I would settle the 1 of next month and I got in and drove her out to see how she run a minute and it was such a nice day that I says why shouldent I drive down town and so I started and got along fine and of coarse I was a little shakey going in the loop the 1st time but I was OK till I got to 5th ave. and Washington st. and then 1 of the traffic men hollered at me. It was Jerry Donahue. So I says Hello Jerry and kept on going but he hollered for me to stop and when I stopped I was right in the middle of the car tracks. So he come up to the side of the car and then he sees who I was and I says Whats the matter with you stopping a old pal and he says I dident know you at 1st but I jest noticed you was driveing without no lisence. Well Charley that was the 1st time I thought about a lisence. So I told Jerry Id forgot about it and he says You better get 1 or all the boys will be stopping you so he says your blocking up the traffic so beat it. So then I found out all of a sudden that my engine wasent runing and it had died on me and I stuck my ft. on the starter peddle and Id forgot to stick the gear in neutruls and the min. the engine started I shot ahead and run right at a crowd of people that was crossing the st. Well I felt for my horn and it dident make no sound and I thought it was good night but Jerry seen what was going to happen and yelled to the people to duck so I jest missed them and by the time I got to LaSalle st. I had her under controls.
@@ -474,7 +474,7 @@ An other thing I had to pay for was the lisence and its costing me $3.00 for a l
 The Swift people called up today and says I could come and get the car tomorrow. Well as far is Im conserned they could keep it a wile longer but Grace aint had no ride in it yet so she says for heavens sake hurry up and get it so as your present to your famly will do them some good. Well I says I guess my presents doing as much good is your present thats rented the hole liveing rm.
 
 ===Chinese===
-迅捷那边今儿打电话说，我明儿可以去拿车咧。嘿，要说我的话，他们再多留一阵也成，可格蕾丝还没坐它兜过风，她就说：「老天爷，你倒是麻利儿把它拿回来呀，也好叫你这给全家的礼物件点儿用。」我说：「我估摸着我这礼物，跟你那把整个起居室都租出去咧的礼物，干的好事差不多。」
+迅捷那边今儿打电话说，我明儿可以去拿车咧。嘿，要说我的话，他们再多留一阵也成，可格蕾丝还没坐它兜过风，她就说：「老天爷，你倒是麻利儿把它拿回来呀，也好叫你这给全家的礼物派点儿用。」我说：「我估摸着我这礼物，跟你那把整个起居室都租出去咧的礼物，干的好事差不多。」
 
 ===Original===
 Any way if the cars ready tomorrow I will go and get it and give Grace and the kids a ride before some thing else happens but I guess its pretty near time for the luck to brake the other way hay Charley. Thats what I told a fellow today that come in and tride to sell me some insurence. What kind of insurence I ast him. He says automobile insurence. No I says my cars cost me enough all ready with out it costing me no more So he says its libel to cost you a hole lot more before your threw if you dont have no insurence. He says its libel to burn up or run in to some body and kill them or some bodys libel to help them self to it when its laying in the st. Yes I says theyd be libel to steal a car that bellonged to 1 of the detective bureau. So he says No probily not because it would be like stealing pennys from a blind man. But anyway he says the fire insurence and libilty insurence would cost $40.00 dollars per annum and $40.00 dollar bills is jest as plenty a round me these days is whiskers on a flute.
@@ -542,7 +542,7 @@ I stood out there getting a little wetter then I was and then finely I turned a 
 You certainly take good care of your beat I says. So he ast me what was the trouble and I told him and who I was and he was scarred pretty bad but that dident get me nothing so I called him every thing I could lay tungue to and then I phoned the chief and when I got threw phoneing the turk had snuck out and I hope he drownded.
 
 ===Chinese===
-我说：「你这地片儿你可真看得够好的呀。」他问我出咧啥事，我告诉咧他、还报咧身份。他吓得够呛，可这对我没半点儿用。我就把能想到的所有词儿都骂咧他一遍，然后给头儿打电话。等我打完电话，那土耳其人早溜咧——我盼着他淹死。
+我说：「你这地片儿你可真看得够好的呀。」他问我出咧啥事，我告诉咧他、还报咧身份。他吓得够呛，可这对我没半点儿用。我就把能想到的所有词儿都骂咧他一遍，然后给局长打电话。等我打完电话，那土耳其人早溜咧——我盼着他淹死。
 
 ===Original===
 Well Charley they wasent nothing to do but brake the news to Grace and she got hystericks and the kids was pretty near as bad and I got exited and begin kicking things a round and finely the prop come back and told us to cut out the noise or he would call a policeman so I says they aint nothing you can call him that I aint called him all ready so I and the prop had a few words and I dont half to tell you who got the worst of that. Well any way Charley when it stopped raining and the kids cloths wasent so wet no more we went home on the st. car and dident only half to transfer twice.
@@ -608,7 +608,7 @@ Theys an other interest day on our morgage comeing the 1st of July and how wear 
 Well Charley I bet youll be suprised to hear that Im a piano player now and I picked it up myself without nobody showing me nothing and I got so now I can sing a couple songs and company myself with cords and of coarse I cant play the hard cords yet but only on the black keys but I will be a reglar Crusoe when Ive had plenty of practice.
 
 ===Chinese===
-嘿查利，你准得吃惊——我这会儿是个弹琴的咧。我自个儿摸会的，没人教。这会儿我能一边唱两首歌、一边用和弦（cords）给自个儿伴奏咧。当然咧，难和弦我还弹不来，只会黑键上的那些；可等我练上够多的工夫，我就是个地道的鲁滨逊（Crusoe）咧。
+嘿查利，你准得吃惊——我这会儿是个弹琴的咧。我自个儿摸会的，没人教。这会儿我能一边唱两首歌、一边用和弦（cords）给自个儿伴奏咧。当然咧，难和弦我还弹不来，只会黑键上的那些；可等我练上够多的工夫，我就是个地道的鲁滨逊（原文 Crusoe，实为把著名男高音卡鲁索 Caruso 说差咧）咧。
 
 ===Original===
 Theys a hole lot of things Charley that makes a piano better then a auto mobile and 1 thing is that you can leave all the keys on the piano and go in a salloon and they wont nobody steal the piano and you can put your ft. down as hard is you want to on the peddle with out unchargeing no baterys and you dont half to buy no license for it and dont half to buy new tires for it and you can leave it any wheres all night and it will start up next a.m. and you dont half to pour water in them all the wile to keep them from catching on fire and they dont take no gasoline or they dont get stalled in the middle of a st. car track.

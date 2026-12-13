@@ -93,7 +93,7 @@ Of those who study Nature’s wonders.
 
 它们无比新奇，又经精挑细选，
 
-里面有开在鹳背的花、鸟中的福禄考（Phlox），
+里面有长在鹳（Storks，谐音茎秆 stalks）上的花、成群的福禄考（Phlox，谐音鸟群 flocks）鸟，
 
 还附上几句说明的文字。
 
@@ -684,7 +684,7 @@ We make such errors now and then,
 A sort of cow slip of the pen.
 
 ===Chinese===
-虽然这植物上的「牛唇」（Cow’s’lips），
+虽然这植物上的「牛唇」（Cow’slips），
 
 或许让人联想到反——刍——动——物（ru-min-ant），
 
@@ -726,7 +726,7 @@ Its song is reproduced below.
 
 从早到晚唱个不停歇。
 
-而「黄油球」鸭（Butter-ball）的嘎嘎叫，
+而黄油球鸭（Butter-ball）的嘎嘎叫，
 
 实在算不上什么歌调。
 
@@ -1067,7 +1067,7 @@ And bears no marks of veneration.
 也全无受人膜拜的记号。
 
 
-## The Pipe; The Snipe / 烟斗草；鹬
+## The Pipe; The Snipe / 水晶兰；鹬
 
 ===Original===
 Observe the hybrid Indian Pipe,
@@ -1158,7 +1158,7 @@ Most openly invite attentions.
 （因此被恰如其分地唤作「绅士龙胆」（Gent-ians）。）
 
 
-## Puffin; Nuffin / 海鹦；空空如也
+## Puffin; Nuffin / 海鹦；没影
 
 ===Original===
 Upon this cake of ice is perched,
@@ -1250,7 +1250,7 @@ Because the Bunnies have their heads where Tunnies have their tails.
 兔子（Bunny）安放脑袋的位置，恰是金枪鱼（Tunny）安放尾巴的一端。
 
 
-## The Puss; The Octo‑pus / 猫；章鱼
+## The Puss; The Octo‑pus / 猫咪；章鱼
 
 ===Original===
 The Octopus or Cuttle‑fish!
@@ -1593,7 +1593,7 @@ I’m sure we all prefer the Raven.
 我敢说我们都更偏爱渡鸦。
 
 
-## The Ape; The Grape / 猿；葡萄
+## The Ape; The Grape / 猿猴；葡萄
 
 ===Original===
 The Apes, from whom we are descended,
@@ -1626,7 +1626,7 @@ To Bacchanalian abuses.
 
 而既然在树梢上能寻见它们，
 
-我们便称它们作「树——栖——原——住——民」（arbor-ig-ines，即 aborigines）。
+我们便称它们作「树——栖——原——住——民」（arbor-ig-i-nes，即 aborigines）。
 
 这就完全解释了那些恶作剧
 
@@ -1715,7 +1715,7 @@ To smoke your after‑dinner fish.
 务必将这一条记在心头。
 
 
-## The Elk; The Whelk / 麋鹿；海螺
+## The Elk; The Whelk / 麋鹿；峨螺
 
 ===Original===
 A roar of welkome through the welkin
@@ -1736,7 +1736,7 @@ And hear a roar, beyond a doubt
 It indicates the Whelk is out.
 
 ===Chinese===
-一阵「峨——迎」（welkcome，即 welcome）的吼声穿过「天——穹」（welkin），
+一阵「峨——迎」（welkome，即 welcome）的吼声穿过「天——穹」（welkin），
 
 便确凿证明麋鹿（Elk）就在其中；
 
@@ -1818,7 +1818,7 @@ To treat the gin most gingerly.
 
 它被捕兽夹（gin）夹住了身：
 
-不过这 gin 可不是那种杜松子酒（gin），
+不过这「夹子」（gin）可不是那种杜松子酒（gin），
 
 我们有时会把黑刺李（Sloe）泡进后一种里。
 
@@ -2034,7 +2034,7 @@ Is just “O possum”2 (I am able).
 
 而这种蔬菜的家训
 
-正是「啊，负鼠」（O possum，双关 opossum 负鼠）2（我办得到）。
+正是「啊，负鼠」（O possum，双关拉丁语 possum「我能」与 opossum 负鼠）2（我办得到）。
 
 
 ## The Pitcher Plant; The Fly‑catcher / 猪笼草；捕蝇鸟
@@ -2072,7 +2072,7 @@ Whatever comes in his direction.
 
 因为猪笼草有时也接杀飞蝇；
 
-而捕蝇鸟（“Fly”-Catcher），我们则训练它
+而捕蝇鸟（Fly-Catcher，双关棒球接杀高飞球 fly 的捕手），我们则训练它
 
 稳稳当当地站在本垒板后面，
 
@@ -2144,11 +2144,11 @@ Of fishy Yellow-journalism.”
 
 我才不信你见过
 
-锯鳐（Saw-fish）长这副模样，哎呀喂！」
+锯鳐（Saw-fish）长这副模样，哎呀喂！
 
 这里头准是出了差错，
 
-这是一把锯——大自然果真造了假（saw-did 谐音 so did），
+这是一桩「锯」劣的自然造假（saw-did，谐音 sordid 卑劣的），
 
 简直是一场十全十美的「巨——变」（cata-clysm），
 

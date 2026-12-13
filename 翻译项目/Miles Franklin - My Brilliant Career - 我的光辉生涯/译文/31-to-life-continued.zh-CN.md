@@ -460,7 +460,7 @@ My curious ideas regarding human equality gave me confidence. My theory is that 
 The fact of not only my own but my family’s dependence on M’Swat﻿—sank into oblivion. I merely recognized that she was one human being and I another. Should I have been deferential to her by reason of her age and maternity, then from the vantage which this gave her, she should have been lenient to me on account of my chit-ship and inexperience. Thus we were equal.
 
 ===Chinese===
-我本人乃至全家都仰仗着麦斯沃特这一事实——沉入了遗忘。我只认得她是一个人，我是另一个人。倘若我该因她的年岁和做母亲的身分而敬她三分，那么她也该凭这一重便宜，看在我黄毛丫头、没经见过世面的分上宽让我三分。如此，我们便是平等的。
+我本人乃至全家都仰仗着麦斯沃特这一事实——沉入了遗忘。我只认得她是一个人，我是另一个人。倘若我该因她的年岁和做母亲的身份而敬她三分，那么她也该凭这一重便宜，看在我黄毛丫头、没经见过世面的分上宽让我三分。如此，我们便是平等的。
 
 ===Original===
 Jimmy hollered with renewed energy to attract his mother, and I continued to rain blows across his shoulders. Mrs. M’Swat approached to within a foot of the door, and then, as though changing her mind, retraced her steps and entered the hot low-roofed kitchen. I knew I had won, and felt disappointed that the conquest had been so easy. Jimmy, seeing he was worsted, ceased his uproar, cleaned his copybook on his sleeve, and sheepishly went on with his writing.

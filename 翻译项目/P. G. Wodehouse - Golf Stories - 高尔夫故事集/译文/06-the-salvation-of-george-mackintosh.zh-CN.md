@@ -65,14 +65,11 @@ The Oldest Member sighed.
 
 ===Chinese===
 “他的病例，”智者（the Sage）说，“是我平生所知的高尔夫多话症中唯一一例得到根治的。你要是有兴致听听——？”
-
----
-
 ===Original===
 George Mackintosh (said the Oldest Member), when I first knew him, was one of the most admirable young fellows I have ever met. A handsome, well-set-up man, with no vices except a tendency to use the mashie for shots which should have been made with the light iron. And as for his positive virtues, they were too numerous to mention. He never swayed his body, moved his head, or pressed. He was always ready to utter a tactful grunt when his opponent foozled. And when he himself achieved a glaring fluke, his self-reproachful click of the tongue was music to his adversary’s bruised soul. But of all his virtues the one that most endeared him to me and to all thinking men was the fact that, from the start of a round to the finish, he never spoke a word except when absolutely compelled to do so by the exigencies of the game. And it was this man who subsequently, for a black period which lives in the memory of all his contemporaries, was known as Gabby George and became a shade less popular than the germ of Spanish Influenza. Truly, *corruptio optimi pessima!*
 
 ===Chinese===
-乔治·麦金托什（老会员开讲道），我初识他时，是我平生所见最可钦佩的青年之一。一表人才，身姿挺拔，全无恶习——只有一点，凡本该用轻铁杆打的球，他总爱动用马希铁杆。至于他的正面美德，更是多到不胜枚举。他从不摇晃身体，不乱动脑袋，也不发力过猛。对手打砸时，他总能及时发出一声得体的咕哝。而他自己打出明晃晃的侥幸球时，那一声自责的咂舌，在对手受创的心灵听来不啻仙乐。而在他全部美德之中，最令我以及一切有识之士倾心的一条是：从一轮开球到收杆，除非情势所迫，他绝不多吐一个字。而正是这个人，后来在一段令全体同代人记忆犹存的黑暗岁月里，得了个诨名“多嘴乔治”（Gabby George），人缘竟比西班牙流感的病菌还低上一线。诚哉，*corruptio optimi pessima*（至善者的败坏最为可怕）！
+乔治·麦金托什（老会员开讲道），我初识他时，是我平生所见最可钦佩的青年之一。一表人才，身姿挺拔，全无恶习——只有一点，凡本该用轻铁杆打的球，他总爱动用马希铁杆。至于他的正面美德，更是多到不胜枚举。他从不摇晃身体，不乱动脑袋，也不发力过猛。对手打砸时，他总能及时发出一声得体的咕哝。而他自己打出明晃晃的侥幸球时，那一声自责的咂舌，在对手受创的心灵听来不啻仙乐。而在他全部美德之中，最令我以及一切有识之士倾心的一条是：从一轮开球到收杆，除非情势所迫，他绝不多吐一个字。而正是这个人，后来在一段令全体同代人记忆犹存的黑暗岁月里，得了个诨名“多嘴乔治”（Gabby George），人缘竟比西班牙流感的病菌还低上一线。诚哉，至善者的败坏最为可怕（*corruptio optimi pessima*）！
 
 ===Original===
 One of the things that sadden a man as he grows older and reviews his life is the reflection that his most devastating deeds were generally the ones which he did with the best motives. The thought is disheartening. I can honestly say that, when George Mackintosh came to me and told me his troubles, my sole desire was to ameliorate his lot. That I might be starting on the downward path a man whom I liked and respected never once occurred to me.
@@ -415,9 +412,6 @@ Those were his words. A man who had once done the lake-hole in one. A man whom t
 
 ===Chinese===
 这便是他说的原话。说这话的，是一个曾在湖洞（lake-hole）一杆进洞的人。一个被委员会栽培着去冲击业余锦标赛的人。我并非弱不禁风之辈，但我承认，这些话让我脊背上蹿过一股寒颤。
-
----
-
 ===Original===
 George Mackintosh did not, I am glad to say, carry out his mad project to the letter. He did not altogether sever himself from golf. He was still to be seen occasionally on the links. But now﻿—and I know of nothing more tragic that can befall a man﻿—he found himself gradually shunned, he who in the days of his sanity had been besieged with more offers of games than he could manage to accept. Men simply would not stand his incessant flow of talk. One by one they dropped off, until the only person he could find to go round with him was old Major Moseby, whose hearing completely petered out as long ago as the year ’98. And, of course, Celia Tennant would play with him occasionally; but it seemed to me that even she, greatly as no doubt she loved him, was beginning to crack under the strain.
 
@@ -428,7 +422,7 @@ George Mackintosh did not, I am glad to say, carry out his mad project to the le
 So surely had I read the pallor of her face and the wild look of dumb agony in her eyes that I was not surprised when, as I sat one morning in my garden reading *Ray on Taking Turf*, my man announced her name. I had been half expecting her to come to me for advice and consolation, for I had known her ever since she was a child. It was I who had given her her first driver and taught her infant lips to lisp “Fore!” It is not easy to lisp the word “Fore!” but I had taught her to do it, and this constituted a bond between us which had been strengthened rather than weakened by the passage of time.
 
 ===Chinese===
-她脸上的苍白、她眼中那无言苦楚的狂乱神色，我读得那样确凿，以致一天早晨我坐在花园里读《雷论取草皮》（*Ray on Taking Turf*）、仆人来报她名字的时候，我并不意外。我早半猜着她会上我这儿讨主意、寻安慰，因为她自孩提时代起我就认识。她人生的第一支开球木杆是我给的，她婴孩的嘴唇第一次咿出“Fore!（看球）”也是我教的。“Fore!”这个词要咿出婴语腔可不容易，但我教会了她，这便在我们之间结成了一条纽带，而且岁月流转，此纽带有增无减。
+她脸上的苍白、她眼中那无言苦楚的狂乱神色，我读得那样确凿，以致一天早晨我坐在花园里读《雷论取草皮》（*Ray on Taking Turf*）、仆人来报她名字的时候，我并不意外。我早半猜着她会上我这儿讨主意、寻安慰，因为她自孩提时代起我就认识。她人生的第一支开球木杆是我给的，她婴孩的嘴唇第一次咿出“看球！（Fore!）”也是我教的。“看球！（Fore!）”这个词要咿出婴语腔可不容易，但我教会了她，这便在我们之间结成了一条纽带，而且岁月流转，此纽带有增无减。
 
 ===Original===
 She sat down on the grass beside my chair, and looked up at my face in silent pain. We had known each other so long that I know that it was not my face that pained her, but rather some unspoken malaise of the soul. I waited for her to speak, and suddenly she burst out impetuously as though she could hold back her sorrow no longer.
@@ -573,9 +567,6 @@ I patted her hand again.
 
 ===Chinese===
 “我明白，”我温言道。“我明白。”
-
----
-
 ===Original===
 The steady drone of a baritone voice as I alighted from my car and approached the first tee told me that George had not forgotten the tryst. He was sitting on the stone seat under the chestnut-tree, speaking a few well-chosen words on the Labour Movement.
 
@@ -1127,9 +1118,6 @@ I said nothing, but I clasped his hand; and then, taking my clubs, I retired. Wh
 
 ===Chinese===
 我什么也没说，只紧紧握了握他的手；然后提起球杆，退了出来。回头望时，她仍在他怀里。我把他们留在那儿，双双留在大寂静里。
-
----
-
 ===Original===
 And so (concluded the Oldest Member) you see that a cure is possible, though it needs a woman’s gentle hand to bring it about. And how few women are capable of doing what Celia Tennant did. Apart from the difficulty of summoning up the necessary resolution, an act like hers requires a straight eye and a pair of strong and supple wrists. It seems to me that for the ordinary talking golfer there is no hope. And the race seems to be getting more numerous every day. Yet the finest golfers are always the least loquacious. It is related of the illustrious Sandy McHoots that when, on the occasion of his winning the British Open Championship, he was interviewed by reporters from the leading daily papers as to his views on Tariff Reform, Bimetallism, the Trial by Jury System, and the Modern Craze for Dancing, all they could extract from him was the single word “Mphm!” Having uttered which, he shouldered his bag and went home to tea. A great man. I wish there were more like him.
 

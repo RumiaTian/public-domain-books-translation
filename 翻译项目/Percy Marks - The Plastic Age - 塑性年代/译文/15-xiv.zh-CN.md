@@ -82,7 +82,8 @@ Nice! Hugh felt as if she had slapped his face. Then he knew that she didn’t u
 He began to visit the lake less often and to wish that September and the opening of college would arrive. When the day finally came to return, he was almost as much excited as he had been the year before. Gosh! it would be good to see Carl again. The bum had written only once. Yeah, and Pudge Jamieson, too, and Larry Stillwell, and Bill Freeman, and﻿—yes, by golly! Merton Billings. He’d be glad to see old Fat Billings. He wondered if Merton was as fat as ever and as pure. And all the brothers at the Nu Delta house. He’d been too busy to get really acquainted with them last year; but this year, by gosh, he’d get to know all of them. It certainly would be great to be back and be a sophomore and make the little frosh stand around.
 
 ===Chinese===
-他去湖边的次数渐渐少了，开始盼望九月和开学。回校的日子终于来到时，他兴奋得几乎同前一年一样。天哪！又能见到卡尔，该有多好。那懒虫统共才来过一封信。是啊，还有帕奇·贾米森（Pudge Jamieson），还有拉里·斯蒂尔韦尔（Larry Stillwell）、比尔·弗里曼（Bill Freeman），还有——对，没错！默顿·比林斯。见到老肥比林斯，他会很高兴的。他不知道默顿是不是还像从前那么胖、还那么纯洁。还有“纽德尔塔”宅子里所有的兄弟。去年他太忙，没能真正同他们熟络起来；可今年，老天作证，他要认识他们每一个人。能回来当个二年级生，支使小新生们团团转，那才叫痛快。
+
+他去湖边的次数渐渐少了，开始盼望九月和开学。回校的日子终于来到时，他兴奋得几乎同前一年一样。天哪！又能见到卡尔，该有多好。那懒虫统共才来过一封信。是啊，还有帕吉·贾米森，还有拉里·斯蒂尔韦尔（Larry Stillwell）、比尔·弗里曼（Bill Freeman），还有——对，没错！默顿·比林斯。见到老肥比林斯，他会很高兴的。他不知道默顿是不是还像从前那么胖、还那么纯洁。还有“纽德尔塔”宅子里所有的兄弟。去年他太忙，没能真正同他们熟络起来；可今年，老天作证，他要认识他们每一个人。能回来当个二年级生，支使小新生们团团转，那才叫痛快。
 
 ===Original===
 He didn’t carry his suitcase up the hill this time; he checked it and sent a freshman for it later. When he arrived at Surrey 19 Carl was already there﻿—and he was kneeling before a trunk when Hugh walked into the room. Both of them instantly remembered the identical scene of the year before.
@@ -142,9 +143,8 @@ The freshman came on a run. “Yes﻿—yes, sir?”
 Hugh and Carl grinned at each other, linked arms again, and continued their way across the campus. When they entered the Nu Delta house a shout went up. “Hi, Carl! Hi, Hugh! Glad to see you back. Didya have a good summer? Put it there, ol’ kid”﻿—and they shook hands, gripping each other’s forearm at the same time.
 
 ===Chinese===
-休和卡尔相视而笑，重新挽起胳膊，继续穿过校园走去。他们走进“纽德尔塔”宅子时，一片欢呼炸开了。“嗨，卡尔！嗨，休！回来啦，真高兴。夏天过得咋样？来握一个，老伙计”——于是握手，同时各自一把攥住对方的小臂。
 
----
+休和卡尔相视而笑，重新挽起胳膊，继续穿过校园走去。他们走进“纽德尔塔”宅子时，一片欢呼炸开了。“嗨，卡尔！嗨，休！回来啦，真高兴。夏天过得咋样？来握一个，老伙计”——于是握手，同时各自一把攥住对方的小臂。
 
 ===Original===
 Hugh tried hard to become a typical sophomore and failed rather badly. He retained much of the shyness and diffidence that gives the freshman his charm, and he did not succeed very well in acquiring the swagger, the cocky, patronizing manner, the raucous self-assurance that characterize the true sophomore.

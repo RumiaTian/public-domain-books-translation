@@ -262,7 +262,7 @@ Thorndyke looked at me in surprise. “I don’t know what you would have, Jervi
 “And so would most people; especially in the case of a squint of that kind. We can all squint towards our noses, but no normal person can turn his eyes away from one another. My impression is that the presence or absence, as the case might be, of a divergent squint would be accepted as absolute disproof of identity. But here we are.”
 
 ===Chinese===
-“多数人也会这么想；尤其是那一类的斜视。人人都能把眼珠往鼻梁上斗，可没有哪个正常人能叫两颗眼珠各自朝外分飞。我的感想是：外斜视之有无——各随其例——都会被奉为对身份的绝对否证。好了，我们到了。”
+“多数人也会这么想；尤其是那一类的斜视。人人都能把眼珠往鼻梁上斗，可没有哪个正常人能叫两颗眼珠各自朝外分飞。我的感想是：散开性斜视之有无——各随其例——都会被奉为对身份的绝对否证。好了，我们到了。”
 
 ===Original===
 He inserted the key into the wicket of the large gate, and, when we had stepped through into the covered way, he locked it from the inside.
@@ -334,7 +334,7 @@ He produced from his pocket a little electric lamp fitted with a bull’s-eye, a
 “Herrn Dr. H. Weiss,” Thorndyke read aloud. “German stamp, postmark apparently Darmstadt. You notice that the ‘Herrn Dr.’ is printed and the rest written. What do you make of that?”
 
 ===Chinese===
-“‘Herrn Dr. H. Weiss’（H. 韦斯博士先生收），”桑代克朗声念道，“德国邮票，邮戳看去是达姆施塔特（Darmstadt）。你留意到‘Herrn Dr.’是印上去的，其余是手写的。这你怎么解释？”
+“‘H. 韦斯博士先生收’（Herrn Dr. H. Weiss），”桑代克朗声念道，“德国邮票，邮戳看去是达姆施塔特（Darmstadt）。你留意到前面的‘博士先生’（Herrn Dr.）是印上去的，其余是手写的。这你怎么解释？”
 
 ===Original===
 “I don’t quite know. Do you think he is really a medical man?”
@@ -388,7 +388,7 @@ I replied that I had no recollection of ever having heard the name before.
 “Neither have I,” said he; “but I think we may form a pretty shrewd guess as to his avocation. As you saw, the words ‘Herrn Dr.’ were printed on the envelope, leaving the rest of the address to be written by hand. The plain inference is that he is a person who habitually addresses letters to medical men, and as the style of the envelope and the lettering﻿—which is printed, not embossed﻿—is commercial, we may assume that he is engaged in some sort of trade. Now, what is a likely trade?”
 
 ===Chinese===
-“我也不认得，”他说，“不过对他的营生，我想我们不妨作个相当在行的猜测。你方才看见，信封上‘Herrn Dr.’几个字是印好的，地址的其余部分留待手写。明白的推论是：此人惯于给医生们寄信。再者，信封的样式和那些字样——是印的，不是压凸的——都带着买卖气，我们可以假定他从事某一门生意。那么，是哪一门生意的可能大呢？”
+“我也不认得，”他说，“不过对他的营生，我想我们不妨作个相当在行的猜测。你方才看见，信封上‘博士先生’（Herrn Dr.）几个字是印好的，地址的其余部分留待手写。明白的推论是：此人惯于给医生们寄信。再者，信封的样式和那些字样——是印的，不是压凸的——都带着买卖气，我们可以假定他从事某一门生意。那么，是哪一门生意的可能大呢？”
 
 ===Original===
 “He might be an instrument maker or a drug manufacturer; more probably the latter, as there is an extensive drug and chemical industry in Germany, and as Mr. Weiss seemed to have more use for drugs than instruments.”
@@ -550,7 +550,7 @@ We looked at one another for awhile without speaking; and I fancy that if Mr. H
 I looked at Thorndyke with something akin to awe. In the quiet unemotional tone of his voice, in his unruffled manner and the stony calm of his face, there was something much more impressive, more fateful, than there could have been in the fiercest threats or the most passionate denunciations. I felt that in those softly spoken words he had pronounced the doom of the fugitive villain.
 
 ===Chinese===
-我望着桑代克，心头近乎敬畏。他那平静无波的语调，他那毫澜不惊的仪态和石像般沉静的面容，自有一种东西，比最凶狠的威吓、最激愤的痛斥所能有的，更慑人心魄，更带命运的分量。我感到，在这几句轻声吐出的话里，他已对那亡命的恶徒宣了判。
+我望着桑代克，心头近乎敬畏。他那平静无波的语调，他那波澜不惊的仪态和石像般沉静的面容，自有一种东西，比最凶狠的威吓、最激愤的痛斥所能有的，更慑人心魄，更带命运的分量。我感到，在这几句轻声吐出的话里，他已对那亡命的恶徒宣了判。
 
 ===Original===
 He turned away from the window and glanced round the empty room. It seemed that our discovery of the fastenings had exhausted the information that it had to offer.
@@ -730,7 +730,7 @@ The box was empty.
 Thorndyke regarded me with a grim smile. “We have been caught on the hop, Jervis, I suspect,” said he.
 
 ===Chinese===
-桑代克望着我，脸上挂着一丝狞笑。“我疑心咱们叫人打了个措手不及，杰维斯，”他说。
+桑代克望着我，脸上挂着一丝冷峻的微笑。“我疑心咱们叫人打了个措手不及，杰维斯，”他说。
 
 ===Original===
 “It is queer,” I replied. “I didn’t hear any sound of the opening or closing of the door; did you?”

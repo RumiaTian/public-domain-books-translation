@@ -798,8 +798,6 @@ And, by his side, sat down a slight un-German figure﻿—the figure of the stra
 
 而就在他身旁，坐下了那个瘦削的、不像德国人的身影——客栈里那个陌生人的身影——那个有着“相当奇妙的眼睛”的人。
 
----
-
 ===Original===
 When Harris came to himself he felt cold. He was lying under the open sky, and the cool air of field and forest was blowing upon his face. He sat up and looked about him. The memory of the late scene was still horribly in his mind, but no vestige of it remained. No walls or ceiling enclosed him; he was no longer in a room at all. There were no lamps turned low, no cigar smoke, no black forms of sinister worshippers, no tremendous grey Figure hovering beyond the windows.
 

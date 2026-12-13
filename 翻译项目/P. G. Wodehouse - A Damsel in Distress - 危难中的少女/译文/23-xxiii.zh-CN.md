@@ -22,11 +22,12 @@ The voice of Keggs at his elbow broke in on his reverie.
 “Sherry or ’ock, sir?”
 
 ===Chinese===
+
 与此同时，桌子那头的乔治，也一样有点儿回不过神来，脑瓜跟不上事态的进展。他已经不再费神去想自己凭什么受邀赴宴，眼下正努力找一套说法，好解释比莉·多尔怎么会在城堡里。这个钟点，按理说，比莉该在雷加尔剧院二楼一间化妆室里给妆容收尾才对。可她就坐在那儿，在这一屋子贵族中间安然自得，一身黑料子衣裳穿得那么素净、毫不招摇，起初他差点儿没认出来。她正在同主教攀谈……
 
 凯格斯的声音在肘边响起，把他的出神打断了。
 
-“雪莉酒还是霍克酒（hock），先生？”
+“雪利酒还是霍克酒（hock），先生？”
 
 ===Original===
 George could not have explained why this reminder of the butler’s presence should have made him feel better, but it did. There was something solid and tranquilizing about Keggs. He had noticed it before. For the first time the sensation of having been smitten over the head with some blunt instrument began to abate. It was as if Keggs by the mere intonation of his voice had said, “All this no doubt seems very strange and unusual to you, but feel no alarm! I am here!”
@@ -50,9 +51,10 @@ He sought assistance from the girl he had taken in to dinner. She appeared, as f
 “I wish you would tell me who some of these people are,” he said, as she turned from talking to the man on her other-side. “Who is the man over there?”
 
 ===Chinese===
-清点的结果是一败涂地。满座宾客里，他敢拍胸脯担保的，只有他自家那几个小玩伴——在别的场合同他嬉闹过的那几位。比方说贝尔弗勋爵，正拿一种说‘掩藏’都算客气的敌意瞪着他。再比方说坐在主位的马什莫顿勋爵，正愁眉苦脸地听一位戴珍珠项链的胖夫人说话——可那位夫人是谁？是简·艾伦比夫人（Lady Jane Allenby）、伊迪丝·韦德-贝弗利夫人（Lady Edith Wade-Beverly），还是帕特里夏·福尔斯夫人（Lady Patricia Fowles）？最要紧的是，跟莫德说话的那个蓄着小胡子的大饼脸家伙，又是谁？
 
-他向伴他入席的姑娘讨救兵。就初识这短短一刻判断，这姑娘像是个和和气气的小东西。她娇小、年轻、蓬松可爱；引见的那一瞬，她的姓名他总算逮住了个尾巴，知道她是位普普通通的某某‘小姐’——这个事实在他看来一下子把两人拉近了。
+清点的结果是一败涂地。满座宾客里，他敢拍胸脯担保的，只有他自家那几个小玩伴——在别的场合同他嬉闹过的那几位。比方说贝尔弗勋爵，正拿一种说“掩藏”都算客气的敌意瞪着他。再比方说坐在主位的马什莫顿勋爵，正愁眉苦脸地听一位戴珍珠项链的胖夫人说话——可那位夫人是谁？是简·艾伦比夫人（Lady Jane Allenby）、伊迪丝·韦德-贝弗利夫人（Lady Edith Wade-Beverly），还是帕特里夏·福尔斯夫人（Lady Patricia Fowles）？最要紧的是，跟莫德说话的那个蓄着小胡子的大饼脸家伙，又是谁？
+
+他向伴他入席的姑娘讨救兵。就初识这短短一刻判断，这姑娘像是个和和气气的小东西。她娇小、年轻、蓬松可爱；引见的那一瞬，她的姓名他总算逮住了个尾巴，知道她是位普普通通的某某“小姐”——这个事实在他看来一下子把两人拉近了。
 
 “劳驾你给我讲讲，这儿这些人都是谁，”趁她同另一侧的先生谈完话转过头来，他开口道，“那边那位先生是谁？”
 
@@ -452,7 +454,8 @@ But his discomfort at that moment was as nothing to the agony which rent his tor
 “Er.﻿ ﻿…” he said.
 
 ===Chinese===
-人人显得又高兴又起劲。人人——就是说，除开卡罗琳夫人和贝尔弗勋爵。珀西只觉得自己叫人耍了。他咒骂凯格斯出的那个蠢主意：居然提议请这个人来赴晚宴。事情全砸了锅。乔治大获成功，无可置疑。满座多半死心塌地站在他那一边。就‘在莫德眼前揭他的老底’这一桩而言，这顿晚饭败得干干净净。还不如听任他窝在他那幢见鬼的小屋里好。贝尔弗勋爵闷闷地把杯中酒一饮而尽。他心里着实乱了套。
+
+人人显得又高兴又起劲。人人——就是说，除开卡罗琳夫人和贝尔弗勋爵。珀西只觉得自己叫人耍了。他咒骂凯格斯出的那个蠢主意：居然提议请这个人来赴晚宴。事情全砸了锅。乔治大获成功，无可置疑。满座多半死心塌地站在他那一边。就“在莫德眼前揭他的老底”这一桩而言，这顿晚饭败得干干净净。还不如听任他窝在他那幢见鬼的小屋里好。贝尔弗勋爵闷闷地把杯中酒一饮而尽。他心里着实乱了套。
 
 可他此刻的不自在，比起片刻之后撕扯他受难灵魂的那阵剧痛，又算不得什么了。马什莫顿勋爵听着这喝彩的声浪，兴致越来越高，竟从座位上站了起来。他清了清嗓子。明摆着，勋爵大人有心事要说。
 

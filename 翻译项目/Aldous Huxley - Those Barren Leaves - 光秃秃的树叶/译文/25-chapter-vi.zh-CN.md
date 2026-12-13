@@ -88,9 +88,7 @@ The two silhouettes, meanwhile, had halted at a little distance. When Mr. Carda
 ===Chinese===
 > 「*Nel mezzo del cammin di nostra vita*，」他起了头，
 > 「*mi ritrovai per una selva oscura*，
-> *che la diritta via era smarrita*.」
-
-（意语大意：在人生旅程的中途，我发现自己置身一座幽暗的森林，正道已然迷失。）
+> *che la diritta via era smarrita*.」<br>（意语大意：在人生旅程的中途，我发现自己置身一座幽暗的森林，正道已然迷失。）
 
 但丁在 624 年前居然也迷过路，何等凑巧！「一句话，」卡登先生接着说，「*ho perso la mia strada*（意语：我迷了路）——不过我疑心这话地道不地道。*Forse potrebbero darmi qualche indicazione*（意语：诸位也许能给我指点一二）。」当着生人的面，听着自己交谈的嗓音，卡登先生的愁绪一扫而空。这场交谈才一开头，就被他引上了这么个奇妙的路子，他不由得心花怒放。只要再动点小脑筋，兴许还能找个由头，请他们领受一小段莱奥帕尔迪。惊吓当地人，多有趣啊。
 

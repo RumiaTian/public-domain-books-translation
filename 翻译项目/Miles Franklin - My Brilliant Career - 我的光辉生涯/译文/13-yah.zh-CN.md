@@ -208,7 +208,7 @@ I was always desirous of enjoying the company of society people who were well br
 Lifting my skirt at either side, I bowed several times very low in what I called my stage bow, and called into requisition my stage smile, which displayed two rows of teeth as white and perfect as any twenty-guinea set turned out on a gold plate by a fashionable dentist.
 
 ===Chinese===
-我提起两侧的裙裾，用我自己称作“舞台式”的那一屈膝礼，深深行了几回，又征调出我的“舞台式”微笑，亮出两排牙齿，又白又齐整，赛得过时兴牙医装在金盘子里呈上的二十几尼一副的假牙。
+我提起两侧的裙裾，用我自己称作“舞台式”的那一屈膝礼，深深行了几回，又征调出我的“舞台式”微笑，亮出两排牙齿，又白又齐整，赛得过时兴牙医装在金盘子里呈上的二十基尼一副的假牙。
 
 ===Original===
 “The handsome gentleman is very kind to amuse himself at the expense of a little country bumpkin, but he would do well to ascertain if his flattery would go down before administering it next time,” I said sarcastically, and I heard him calling to me as I abruptly went off to shut myself in my room.
@@ -238,7 +238,7 @@ Presently they left off singing and commenced talking. Under the same circumstan
 “My word, didn’t gran make a to-do this morning when I proposed to train Sybylla for the stage! Do you know that girl is simply reeking with talent; I must have her trained. I will keep bringing the idea before gran until she gets used to it. I’ll work the we-should-use-the-gifts-God-has-given-us racket for all it is worth, and you might use your influence too, Helen.”
 
 ===Chinese===
-“哎呀，今早我提出来要把西比拉调教成个演戏的，外婆可闹出好一场乱子！你可知道，那姑娘浑身上下都在往外冒才气；我一定得让她受些科班的训练。我要把这个念头一遍遍送到外婆跟前，直到她听惯了为止。我还要把“上帝赏的禀赋咱们就该用足”那一套鼓吹个淋漓尽致，海伦，你也替我敲敲边鼓。”
+“哎呀，今早我提出来要把西比拉调教成个演戏的，外婆可闹出好一场乱子！你可知道，那姑娘浑身上下都在往外冒才气；我一定得让她受些科班的训练。我要把这个念头一遍遍送到外婆跟前，直到她听惯了为止。我还要把‘上帝赏的禀赋咱们就该用足’那一套鼓吹个淋漓尽致，海伦，你也替我敲敲边鼓。”
 
 ===Original===
 “No, Everard; there are very few who succeed on the stage. I would not use my influence, as it is a life of which I do not approve.”

@@ -1,4 +1,5 @@
 ## VIII A Museum Idyll / 八 博物馆牧歌
+
 ===Original===
 Whether it was that practise revived a forgotten skill on my part, or that Miss Bellingham had overestimated the amount of work to be done, I am unable to say. But whichever may have been the explanation, the fact is that the fourth afternoon saw our task so nearly completed that I was fain to plead that a small remainder might be left over to form an excuse for yet one more visit to the reading-room.
 
@@ -159,7 +160,7 @@ This last addition she made hastily, seeing, I suppose, that I looked rather glu
 I strolled on by her side, speculating a little anxiously on the coming introduction. Was I being conducted to the lair of one of the savants attached to the establishment? and would he add a superfluous third to our little party of two, so complete and companionable, *solus cum sola*, in this populated wilderness? Above all, would he turn out to be a young man, and bring my aerial castles tumbling about my ears? The shy look and the blush with which she had suggested the introduction were ominous indications, upon which I mused gloomily as we ascended the stairs and passed through the wide doorway. I glanced apprehensively at my companion, and met a quiet, inscrutable smile; and at that moment she halted opposite a wall-case and faced me.
 
 ===Chinese===
-我在她身旁踱着，对这番即将到来的引见颇有些忐忑地揣想。莫非我正被领去本馆某位学者的巢穴？他会不会给我们这支圆满而融洽的两人小队——在这片人烟稠密的荒野里*solus cum sola*（男子与女子单独相处）的小队——添上一个多余的第三者？尤其是，万一他是个年轻人，把我半空中的楼阁撞塌在我头顶呢？她提议引见时那羞怯的神情和脸上的红晕，都是不祥之兆；我们拾级而上、穿过宽阔门洞时，我就为这些念头郁郁出神。我惴惴地瞟了同伴一眼，迎面碰上一个沉静而莫测的微笑；便在那一刻，她在一座壁柜前停了步，向我转过身来。
+我在她身旁踱着，对这番即将到来的引见颇有些忐忑地揣想。莫非我正被领去本馆某位学者的巢穴？他会不会给我们这支圆满而融洽的两人小队——在这片人烟稠密的荒野里男女独处（*solus cum sola*）的小队——添上一个多余的第三者？尤其是，万一他是个年轻人，把我半空中的楼阁撞塌在我头顶呢？她提议引见时那羞怯的神情和脸上的红晕，都是不祥之兆；我们拾级而上、穿过宽阔门洞时，我就为这些念头郁郁出神。我惴惴地瞟了同伴一眼，迎面碰上一个沉静而莫测的微笑；便在那一刻，她在一座壁柜前停了步，向我转过身来。
 
 ===Original===
 “This is my friend,” she said. “Let me present you to Artemidorus, late of the Fayyum. Oh, don’t smile!” she pleaded. “I am quite serious. Have you never heard of pious Catholics who cherish a devotion to some long-departed saint? That is my feeling toward Artemidorus, and if you only knew what comfort he has shed into the heart of a lonely woman; what a quiet, unobtrusive friend he has been to me in my solitary, friendless days, always ready with a kindly greeting on his gentle, thoughtful face, you would like him for that alone. And I want you to like him and to share our silent friendship. Am I very silly, very sentimental?”
@@ -249,7 +250,7 @@ I suspected that a good many men would have developed this precious quality unde
 “Here is Ahkhenaten﻿—or Khu-en-aten, as the authorities here render the hieroglyphics. She indicated a fragment of a colored relief labeled: ‘Portion of a painted stone tablet with a portrait figure of Amenhotep IV,’ and we stopped to look at the frail, effeminate figure of the great king, with his large cranium, his queer, pointed chin, and the Aten rays stretching out their weird hands as if caressing him.
 
 ===Chinese===
-“这里就是阿肯那顿——或者按本馆诸公对圣书体的译读，叫库恩阿顿（Khu-en-aten）。她指着一帧彩绘浮雕的残片，标牌写着：‘彩绘石碑残段，饰阿蒙霍特普四世（Amenhotep IV）立像，’我们便停下来，端详这位大王的身形：纤弱而脂粉气，颅骨硕大，下巴尖得出奇，阿顿（Aten）的光芒伸出一双双向怪异的手，仿佛正爱抚着他。
+“这里就是阿肯那顿——或者按本馆诸公对圣书体的译读，叫库恩阿顿（Khu-en-aten）。”她指着一帧彩绘浮雕的残片，标牌写着：“彩绘石碑残段，饰阿蒙霍特普四世（Amenhotep IV）立像”，我们便停下来，端详这位大王的身形：纤弱而脂粉气，颅骨硕大，下巴尖得出奇，阿顿（Aten）的光芒伸出一双双怪异的手，仿佛正爱抚着他。
 
 ===Original===
 “We mustn’t stay here if you want to see my uncle’s gift, because this room closes at four today.” With this admonition she moved on to the other end of the room, where she halted before a large floor-case containing a mummy and a large number of other objects. A black label with white lettering set forth the various contents with a brief explanation as follows:

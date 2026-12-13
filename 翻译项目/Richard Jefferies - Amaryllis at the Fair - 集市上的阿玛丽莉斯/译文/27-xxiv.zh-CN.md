@@ -10,19 +10,19 @@ But all these shocks and worries and trampling upon her emotions made the pencil
 One day, as she was returning from Woolhorton, Iden's solicitor, from whom he had borrowed money, overtook her, walked his horse, and began to talk to her in his perky, affected, silly way. Of all the fools in Woolhorton town there was none equal in pure idiotcy to this namby-pamby fellow—it was wonderful how a man of Iden's intelligence could trust his affairs to such a man, the more so as there was at least one good lawyer in the place. This is very characteristic of the farming race; they will work like negroes in the field, and practise the utmost penury to save a little, and be as cautious over a groat as the keenest miser, and then go and trust their most important affairs to some perfect fool of a solicitor. His father, perhaps, or his uncle, or somebody connected with the firm, had a reputation about the era of Waterloo, and upon this tradition they carry their business to a man whom they admit themselves "doan't seem up to much, yon." In the same way, or worse, for there is no tradition even in this case, they will consign a hundred pounds' worth of milk to London on the mere word of a milkman's agent, a man of straw for all they know, and never so much as go up to town to see if there is such a milk business in existence.
 
 ===Chinese===
-一天，阿玛丽莉斯从伍尔霍顿往回走，艾登的律师——他就是从这位律师那儿借的钱——骑马追上了她，放慢马速，用他那副轻浮、做作、愚蠢的腔调跟她攀谈起来。伍尔霍顿镇上所有蠢人之中，论纯粹的白痴程度，没有一个比得上这个扭捏作态的家伙。令人难以置信的是，以艾登那样的精明人，竟会把事务托付给这样的人，况且本地至少还有一位好律师。这就是庄稼人的典型做派：他们在地里像黑奴一样卖力干活，省吃俭用一文钱掰成两半花，对一枚四便士银币精打细算堪比最抠门的守财奴，然后转头就把最要紧的事务交给一个十足的傻瓜律师去办。或许他父亲，或者他叔叔，或者什么跟那事务所有渊源的人，在滑铁卢战役那会儿有点名气，他们就凭这层老关系把生意送到一个连他们自己都承认"那家伙看起来不太行"的人手上。同样地，或者更糟——因为这回连老关系都没有了——他们仅凭牛奶代理人的一句话，就把价值一百英镑的牛奶托付运往伦敦，那人搞不好就是个空架子，他们连伦敦是否有这家牛奶行都没去核实过。
+一天，阿玛丽莉斯从伍尔霍顿往回走，艾登的律师——他就是从这位律师那儿借的钱——骑马追上了她，放慢马速，用他那副轻浮、做作、愚蠢的腔调跟她攀谈起来。伍尔霍顿镇上所有蠢人之中，论纯粹的白痴程度，没有一个比得上这个扭捏作态的家伙。令人难以置信的是，以艾登那样的精明人，竟会把事务托付给这样的人，况且本地至少还有一位好律师。这就是庄稼人的典型做派：他们在地里像黑奴一样卖力干活，省吃俭用一文钱掰成两半花，对一枚四便士银币精打细算堪比最抠门的守财奴，然后转头就把最要紧的事务交给一个十足的傻瓜律师去办。或许他父亲，或者他叔叔，或者什么跟那事务所有渊源的人，在滑铁卢战役那会儿有点名气，他们就凭这层老关系把生意送到一个连他们自己都承认“那家伙看起来不太行”的人手上。同样地，或者更糟——因为这回连老关系都没有了——他们仅凭牛奶代理人的一句话，就把价值一百英镑的牛奶托付运往伦敦，那人搞不好就是个空架子，他们连伦敦是否有这家牛奶行都没去核实过。
 
 ===Original===
 This jackanapes began to talk to Amaryllis about her father. "Now, don't you think, Miss Iden, you could speak to your father about these money matters; you know he's getting into a pound, he really is (the jackanapes pretended to hunt); he'll be pounded. Now, don't you think you could talk to him, and persuade him to be more practical?"
 
 ===Chinese===
-这个小丑开始跟阿玛丽莉斯谈论起她父亲来。"我说，艾登小姐，您看是不是跟您父亲谈谈这些钱财的事儿；您知道他正往困境里钻呢，真的（这小丑装模作样地打猎）；他会被困住的。您看是不是跟他说说，劝他实际一点？"
+这个小丑开始跟阿玛丽莉斯谈论起她父亲来。“我说，艾登小姐，您看是不是跟您父亲谈谈这些钱财的事儿；您知道他正往困境里钻呢，真的（这小丑装模作样地打猎）；他会被困住的。您看是不是跟他说说，劝他实际一点？”
 
 ===Original===
 The chattering of this tomtit upset Amaryllis more than the rudeness of the gruff baker who forced his way in, and would not go. That such a contemptible nincompoop should dare to advise her father to be practical! The cleverest man in the world—advise him to be practical; as if, indeed, he was not practical and hardworking to the very utmost.
 
 ===Chinese===
-这只山雀的聒噪，比那个粗暴的面包匠硬闯进来赖着不走的无礼行径更让阿玛丽莉斯心烦。这样一个可鄙的蠢货居然敢建议她父亲"实际一点"！世界上最聪明的人——劝他实际一点；好像他还不够实际、不够拼命似的。
+这只山雀的聒噪，比那个粗暴的面包匠硬闯进来赖着不走的无礼行径更让阿玛丽莉斯心烦。这样一个可鄙的蠢货居然敢建议她父亲“实际一点”！世界上最聪明的人——劝他实际一点；好像他还不够实际、不够拼命似的。
 
 ===Original===
 To her it was a bitter insult. The pencil trembled in her hand.
@@ -76,13 +76,13 @@ On butter-making mornings, once a week, there was always a great to-do; Mrs. Ide
 "Better drow that there fool stuff in the vire, and zee if you can't help your mother. Better do zummat to be some use on. Pity as you wasn't a boy chap to go out and yarn summat. Humph! humph!" growl, mutter, growl. "Drow" was local for throw, "summat" for something, "yarn" for earn. Unless I give you a vocabulary you may not be able to follow him.
 
 ===Chinese===
-"莫不如把那些个傻东西扔进火里，看看你能不能帮帮你妈。干点有用的事强些。可惜你不是个男娃子，出去挣几个钱。哼！哼！"咕哝着，嘟囔着，又咕哝。"drow"是方言里的"扔"，"summat"是"什么"，"yarn"是"挣"。不给你列个词汇表，你恐怕听不懂他在说什么。
+“莫不如把那些个傻东西扔进火里，看看你能不能帮帮你妈。干点有用的事强些。可惜你不是个男娃子，出去挣几个钱。哼！哼！”咕哝着，嘟囔着，又咕哝。“drow”是方言里的“扔”，“summat”是“什么”，“yarn”是“挣”。不给你列个词汇表，你恐怕听不懂他在说什么。
 
 ===Original===
 The contemptuous allusion to her sketches as fool stuff, contrasted with the benefit and advantage of earning something—something real and solid—hit the artist very hard. That was the thought that troubled her so much, and paralysed her imagination. They were unsaleable—she saw the worthlessness of them far more than Iden. They were less in value than the paper on which they were traced; fool stuff, fit for the fire only.
 
 ===Chinese===
-那番轻蔑的言辞，把她的画稿贬为"傻东西"，与"挣点钱——实实在在的东西"形成鲜明对比，重重地击中了这位画师。这正是最令她困扰、最令她想象力瘫痪的那个念头。它们卖不出去——她比艾登更清楚它们一文不值。它们连画在上面的纸都不如；不过是傻东西，只配扔进火里。
+那番轻蔑的言辞，把她的画稿贬为“傻东西”，与“挣点钱——实实在在的东西”形成鲜明对比，重重地击中了这位画师。这正是最令她困扰、最令她想象力瘫痪的那个念头。它们卖不出去——她比艾登更清楚它们一文不值。它们连画在上面的纸都不如；不过是傻东西，只配扔进火里。
 
 ===Original===
 That was the very thought that troubled her so, and Iden hit the nail home with his rude speech. That was the material view; unless a thing be material, or will fetch something material, it is good for the fire only.
@@ -106,13 +106,13 @@ The drawings were so unreal, and a sovereign so real. Nothing in all the world a
 Did you ever read Al Hariri? That accomplished scholar, the late Mr. Chenery (of The Times), translated twenty-six of his poems from the Arabic, and added most interesting notes. This curious book is a fusion of the Arabian Nights, Ecclesiastes, and Rabelais. There is the magical unexpectedness of the Arabian Nights, the vanity of vanities, all is vanity, of the Preacher, and the humour of the French satificer. Wisdom is scattered about it; at one moment you acknowledge a great thought, the next you are reproached for a folly, and presently laugh at a deep jest.
 
 ===Chinese===
-你可曾读过哈里里（Al Hariri）？已故的钱纳里先生（Chenery）——《泰晤士报》的那位才子——从阿拉伯语翻译了他的二十六首诗，并附上了极为有趣的注释。这部奇特的书是《一千零一夜》、《传道书》和拉伯雷（Rabelais）的融合。其中有《一千零一夜》般的奇幻出人意料，有传道者"虚空的虚空，凡事皆虚空"的感叹，还有那位法国讽刺作家的幽默。智慧散落其间；上一刻你还在颔首赞叹一个伟大的思想，下一刻便被嘲弄了一番愚行，转眼又为一句深妙的笑话忍俊不禁。
+你可曾读过哈里里（Al Hariri）？已故的钱纳里先生（Chenery）——《泰晤士报》的那位才子——从阿拉伯语翻译了他的二十六首诗，并附上了极为有趣的注释。这部奇特的书是《一千零一夜》、《传道书》和拉伯雷（Rabelais）的融合。其中有《一千零一夜》般的奇幻出人意料，有传道者“虚空的虚空，凡事皆虚空”的感叹，还有那位法国讽刺作家的幽默。智慧散落其间；上一刻你还在颔首赞叹一个伟大的思想，下一刻便被嘲弄了一番愚行，转眼又为一句深妙的笑话忍俊不禁。
 
 ===Original===
 Al Hariri has a bearing upon Amaryllis, because he sang of the dinar, the Arabian sovereign, the double-faced dinar, the reverse and the obverse, head and tail, one side giving everything good, and the other causing all evil. For the golden disk has two sides, and two Fates belong to it. First he chants its praises:—
 
 ===Chinese===
-哈里里与阿玛丽莉斯有某种关联，因为他歌咏了迪纳尔（dinar），那阿拉伯的金币，那双面的迪纳尔——正面与反面，正面与反面——一面赐予一切美好，另一面招致一切灾祸。因为金色的圆盘有两面，两重命运附于其上。他先吟咏了它的赞歌：
+哈里里与阿玛丽莉斯有某种关联，因为他歌咏了迪纳尔（dinar），那阿拉伯的金币，那双面的迪纳尔——正面与反面，人头与字面——一面赐予一切美好，另一面招致一切灾祸。因为金色的圆盘有两面，两重命运附于其上。他先吟咏了它的赞歌：
 
 ===Original===
 > How noble is that yellow one, whose yellowness is pure,
@@ -364,13 +364,13 @@ But the golden coin has another side—the obverse—another Fate, for evil, cli
 > "I have no mind for intimacy with thee—begone!"
 
 ===Chinese===
-> "我不愿与你亲近——滚开！"
+> “我不愿与你亲近——滚开！”
 
 ===Original===
 "The worst quality that it possesses" remains to this day, and could Amaryllis have obtained the sovereign, still it would only have helped her by passing from her, from her hand to that of the creditor's, fleeing like a runaway slave.
 
 ===Chinese===
-"它所具有的最坏品质"至今未变，即便阿玛丽莉斯能得到那枚金币，它也只是从她手中转到债权人手里，像逃奴一样从她身边溜走——这就是它帮助她的唯一方式。
+“它所具有的最坏品质”至今未变，即便阿玛丽莉斯能得到那枚金币，它也只是从她手中转到债权人手里，像逃奴一样从她身边溜走——这就是它帮助她的唯一方式。
 
 ===Original===
 But Amaryllis surrounded with the troubles of her father and mother, saw only the good side of the golden sovereign, only that it was all powerful to bless.

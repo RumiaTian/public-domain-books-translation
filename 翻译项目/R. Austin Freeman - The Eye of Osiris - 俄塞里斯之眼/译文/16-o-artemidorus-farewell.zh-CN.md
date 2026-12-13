@@ -1,4 +1,5 @@
 ## XVI O Artemidorus, Farewell! / 十六 啊，阿耳忒弥多鲁斯，永别了！
+
 ===Original===
 Whether or not Mr. Jellicoe was surprised to see us, it is impossible to say. His countenance (which served the ordinary purposes of a face, inasmuch as it contained the principal organs of special sense, with inlets to the alimentary and respiratory tracts) was, as an apparatus for the expression of the emotions, a total failure. To a thought-reader it would have been about as helpful as the face carved upon the handle of an umbrella; a comparison suggested, perhaps, by a certain resemblance to such an object. He advanced, holding open his notebook and pencil, and having saluted us with a stiff bow and an old-fashioned flourish of his hat, shook hands rheumatically and waited for us to speak.
 
@@ -81,7 +82,7 @@ Whether or not Mr. Jellicoe was surprised to see us, it is impossible to say. H
 “No, not at all,” replied Miss Bellingham (which was grossly untrue; he was interrupting *me* most intolerably); “we were going to the British Museum and just looked in here on our way.”
 
 ===Chinese===
-“哪里，一点也不，”贝林厄姆小姐答道（这话纯属不实；他把我*打搅得简直忍无可忍）；“我们正要去大英博物馆，顺路进来看看。”
+“哪里，一点也不，”贝林厄姆小姐答道（这话纯属不实；他把*我*打搅得简直忍无可忍）；“我们正要去大英博物馆，顺路进来看看。”
 
 ===Original===
 “Ha,” said Mr. Jellicoe, “now, I happen to be going to the Museum too, to see Doctor Norbury. I suppose that is another coincidence?”
@@ -159,7 +160,7 @@ The lawyer looked at me suspiciously for a few moments and then remarked:
 “Oh, hasn’t my father told you? It occurred while he was staying with us. He slipped from a curb and broke one of the bones of the left ankle﻿—somebody’s fracture﻿—”
 
 ===Chinese===
-“哦，我父亲没跟您说过么？那是在他住到我们家的时候出的岔子。他在路边石上滑了一跤，摔断了左踝的一块骨头——某某氏骨折——”
+“哦，我父亲没跟你说过么？那是在他住到我们家的时候出的岔子。他在路边石上滑了一跤，摔断了左踝的一块骨头——某某氏骨折——”
 
 ===Original===
 “Pott’s?”
@@ -339,7 +340,7 @@ Insensibly, as we talked, we had drawn near to the mummy of Artemidorus, and now
 Could the change be due to our friendship? As I asked myself the question, my heart leaped with a new hope. I yearned to tell her all that she was to me﻿—all that I hoped we might be to one another in the years to come.
 
 ===Chinese===
-这变化，莫非是我们的友谊所致？当我这样自问时，我的心因一线新的希望而悸动。我渴望告诉她，她于我是怎样的一切——渴望告诉我们，在未来的岁月里，彼此或许能成为怎样的一切。
+这变化，莫非是我们的友谊所致？当我这样自问时，我的心因一线新的希望而悸动。我渴望告诉她，她于我是怎样的一切——渴望告诉她，在未来的岁月里，我盼望我们彼此能成为怎样的一切。
 
 ===Original===
 At length I ventured to break in upon her reverie.
@@ -405,7 +406,7 @@ She laughed gaily. “Then,” said she, “I am satisfied, for I am sure you kn
 “I know because it is he who gave you to me to be my friend. Don’t you remember?”
 
 ===Chinese===
-“我知道，因为正是他把你说给我、要你做我朋友的。你不记得了么？”
+“我知道，因为正是他把你交给我、要你做我朋友的。你不记得了么？”
 
 ===Original===
 “Yes, I remember,” she answered softly. “It was when you were so sympathetic with my foolish whim that I felt we were really friends.”

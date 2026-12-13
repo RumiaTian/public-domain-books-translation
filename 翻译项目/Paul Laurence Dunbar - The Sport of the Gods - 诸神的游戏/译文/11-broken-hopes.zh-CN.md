@@ -18,7 +18,8 @@ Joe’s mind was filled with bitter thoughts. How long had he been away from hom
 What would Thomas say when he heard it? What would the other fellows think? And Hattie? It was plain that she would never notice him again. He had no doubt but that the malice of Minty Brown would prompt her to seek out all of his friends and make the story known. Why had he not tried to placate her by disavowing sympathy with his mother? He would have had no compunction about doing so, but he had thought of it too late. He sat brooding over his trouble until the bartender called with respectful sarcasm to ask if he wanted to lease the glass he had.
 
 ===Chinese===
-到了旗帜俱乐部，他独自拣了个座，要了杯鸡尾酒，阴沉沉地瞪着另外几个碰巧进门的落单会员。人不多，一屋子人都染上了不搭腔的病。人们散坐在各张桌子旁，全不理会酒保；酒保压着嗓子咒他们，怨他们不肯“凑成堆儿”。
+
+到了旗帜报俱乐部，他独自拣了个座，要了杯鸡尾酒，阴沉沉地瞪着另外几个碰巧进门的落单会员。人不多，一屋子人都染上了不搭腔的病。人们散坐在各张桌子旁，全不理会酒保；酒保压着嗓子咒他们，怨他们不肯“凑成堆儿”。
 
 乔满脑子苦涩的念头。离家多久了？他问自己。快一年了。在纽约差不多过了一年，他终于混成了他朝思暮想的东西——这纸醉金迷生活的一份子——如今一转眼的工夫，一个老太婆的犟劲儿，就把他垒起来的一切全毁了。
 
@@ -62,6 +63,7 @@ Joe started and gave a gasp of horror.
 “Oh, yes, but it was done with a very good rope and by the best citizens of Texas, so it seems that I really ought to be very grateful to them for the distinction they conferred upon my family, but I am not. I am ungratefully sad. A man must be very high or very low to take the sensible view of life that keeps him from being sad. I must confess that I have aspired to the depths without ever being fully able to reach them.”
 
 ===Chinese===
+
 “那就倒出来吧。什么事？没闯什么祸吧？”
 
 乔起了个念头：把实情原原本本告诉这个人，到底出了什么事，也好给心口松松绑。他一时冲动，果真说了。若说他指望从“忧伤”那里得到什么，那他失望了——从头讲到尾，那人脸上连一块肌肉都没动。
@@ -70,7 +72,7 @@ Joe started and gave a gasp of horror.
 
 乔一激灵，惊得倒抽一口气。
 
-“哦，是真的，不过用的是一条上好的绳子，动手的又是得克萨斯最体面的公民们。照理说，他们赏给我家的这份殊荣，我实在该感激不尽，可我不。我不识好歹地忧伤着。一个人要么站得极高，要么跌得极低，才能拿出那份叫他伤不起心的通达人生观。我必须招认：我向深渊攀过，只是始终没能完全够着。
+“哦，是真的，不过用的是一条上好的绳子，动手的又是得克萨斯最体面的公民们。照理说，他们赏给我家的这份殊荣，我实在该感激不尽，可我不。我不识好歹地忧伤着。一个人要么站得极高，要么跌得极低，才能拿出那份叫他伤不起心的通达人生观。我必须招认：我向深渊攀过，只是始终没能完全够着。”
 
 ===Original===
 “Now look around a bit. See that little girl over there? That’s Viola. Two years ago she wrenched up an iron stool from the floor of a lunchroom, and killed another woman with it. She’s nineteen—just about your age, by the way. Well, she had friends with a certain amount of pull. She got out of it, and no one thinks the worse of Viola. You see, Hamilton, in this life we are all suffering from fever, and no one edges away from the other because he finds him a little warm. It’s dangerous when you’re not used to it; but once you go through the parching process, you become inoculated against further contagion. Now, there’s Barney over there, as decent a fellow as I know; but he has been indicted twice for pocket-picking. A half-dozen fellows whom you meet here every night have killed their man. Others have done worse things for which you respect them less. Poor Wallace, who is just coming in, and who looks like a jaunty ragpicker, came here about six months ago with about two thousand dollars, the proceeds from the sale of a house his father had left him. He’ll sleep in one of the club chairs tonight, and not from choice. He spent his two thousand learning. But, after all, it was a good investment. It was like buying an annuity. He begins to know already how to live on others as they have lived on him. The plucked bird’s beak is sharpened for other’s feathers. From now on Wallace will live, eat, drink, and sleep at the expense of others, and will forget to mourn his lost money. He will go on this way until, broken and useless, the poorhouse or the potter’s field gets him. Oh, it’s a fine, rich life, my lad. I know you’ll like it. I said you would the first time I saw you. It has plenty of stir in it, and a man never gets lonesome. Only the rich are lonesome. It’s only the independent who depend upon others.”
@@ -210,6 +212,7 @@ His heart seemed to stand still. She did know, then.
 When they reached the Banner, they found Minty still there. She tried on the two the same tactics that she had employed so successfully upon Joe alone. She nudged her companion and tittered. But she had another person to deal with. Hattie Sterling stared at her coldly and indifferently, and passed on by her to a seat. Joe proceeded to order supper and other things in the nonchalant way that the woman had enjoined upon him. Minty began to feel distinctly uncomfortable, but it was her business not to be beaten. She laughed outright. Hattie did not seem to hear her. She was beckoning Sadness to her side. He came and sat down.
 
 ===Chinese===
+
 “哦，我就是普普通通的哈蒂·斯特林，一个不扔朋友的人。走，吃点东西去。那玩意儿要是还在俱乐部，咱们就上那儿去，让她瞧瞧她那番话到底值几个钱。她当自己是全局输赢的庄家，可我能把她点出来，再让她明白，她连一二三都数不上。”
 
-两人到旗帜俱乐部时，明蒂果然还在。对付乔一个人时那一套战术大获全胜，如今她照方抓药，对这两人也来了一下：胳膊肘捅捅同伴，嗤嗤一笑。可这回她碰上的是另一个人。哈蒂·斯特林冷冷淡淡地盯了她一眼，从她身边径直走过去落了座。乔照那女人嘱咐他的那副漫不经心的做派，点起夜宵和旁的东西来。明蒂开始明明白白地不自在了，可她的行当就是不能认输。她干脆笑出了声。哈蒂像没听见，正朝“忧伤”招手，叫他到身边来。他过来坐下了。
+两人到旗帜报俱乐部时，明蒂果然还在。对付乔一个人时那一套战术大获全胜，如今她照方抓药，对这两人也来了一下：胳膊肘捅捅同伴，嗤嗤一笑。可这回她碰上的是另一个人。哈蒂·斯特林冷冷淡淡地盯了她一眼，从她身边径直走过去落了座。乔照那女人嘱咐他的那副漫不经心的做派，点起夜宵和旁的东西来。明蒂开始明明白白地不自在了，可她的行当就是不能认输。她干脆笑出了声。哈蒂像没听见，正朝“忧伤”招手，叫他到身边来。他过来坐下了。

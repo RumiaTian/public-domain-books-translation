@@ -62,7 +62,7 @@ Mr. Mulliner sighed a little. He seemed to be wondering if I was always as brig
 
 「唔，现实生活中嘛——唔，这么说吧，事实上，我还真认识一个人，这个人又认识一个家伙……」
 
-「我的远房堂弟詹姆斯·罗德曼，就在一座闹鬼的宅子里住过几个星期，」穆勒先生说——他这个人若说有什么短处，就是不大善于倾听。「那宅子害他破费了五千英镑。或者说，他为了不从那儿继续待下去，牺牲了五千英镑。」他问道——在我看来已经扯离了正题，「你听说过蕾拉·J·平克尼吗？」
+「我的远房堂弟詹姆斯·罗德曼，就在一座闹鬼的宅子里住过几个星期，」穆勒先生说——他这个人若说有什么短处，就是不大善于倾听。「那宅子害他破费了五千英镑。或者说，他为了不在那儿继续待下去，牺牲了五千英镑。」他问道——在我看来已经扯离了正题，「你听说过蕾拉·J·平克尼吗？」
 
 ===Original===
 Naturally I had heard of Leila J. Pinckney. Her death some years ago has diminished her vogue, but at one time it was impossible to pass a bookshop or a railway bookstall without seeing a long row of her novels. I have never myself actually read any of them, but I knew that in her particular line of literature, the Squashily Sentimental, she had always been regarded by those entitled to judge as preeminent. The critics usually headed their reviews of her stories with the words:
@@ -137,9 +137,6 @@ And once, dealing with, I think, *The Love Which Prevails*, the literary expert 
 「文学在这两个人心里意味着如此不同的东西，我相信，这曾在他们姑侄之间造成过几分冷淡，而詹姆斯做梦也没想过，自己会被姑妈写进遗嘱。因为他从不掩饰自己的看法：蕾拉·J·平克尼的文笔令他作呕，无论它在她的广大读者心里多么可亲。他对小说艺术持有一套铁一般的见解，一贯主张一个真正敬畏本行的艺术家，不该降格去写黏糊糊的爱情故事，而应苦守着手枪、夜半呼号、失踪的文件、神秘的中国人和死尸——喉头上有没有豁口都行。哪怕是想到姑妈在他襁褓之时曾把他放在膝上颠弄，也不能诱使他昧下文学良心，昧到假装欣赏她作品的地步。从头到尾、自始至终，詹姆斯·罗德曼都抱着一个见解——而且毫不畏惧地公开发表——那就是：蕾拉·J·平克尼写的是馊水。
 
 「因此，当发现姑妈居然留了他一份遗产时，他吃了一惊。自然，是惊喜。詹姆斯靠他每年出品的三部小说和十八个短篇，收入已相当可观，但一位作家对五千英镑总是找得出用场的。至于那座小屋，他收到律师来信的那一刻，恰恰正在乡下寻摸一处小小的住处。不出一个星期，他便在新居安顿下来了。」
-
----
-
 ===Original===
 James’s first impressions of Honeysuckle Cottage were, he tells me, wholly favourable. He was delighted with the place. It was a low, rambling, picturesque old house with funny little chimneys and a red roof, placed in the middle of the most charming country. With its oak beams, its trim garden, its trilling birds and its rose-hung porch, it was the ideal spot for a writer. It was just the sort of place, he reflected whimsically, which his aunt had loved to write about in her books. Even the apple-cheeked old housekeeper who attended to his needs might have stepped straight out of one of them.
 
@@ -240,7 +237,7 @@ She was an extraordinarily pretty girl. Very sweet and fragile she looked as she
 
 「你想见什么人吗？」他生硬地问。
 
-「只想看看房子，」姑娘说，「如果不至于添麻烦的话。我太想看看平克尼小姐写书的那间屋子了。这里就是蕾拉·J·平克尼从前往的地方，对吧？」
+「只想看看房子，」姑娘说，「如果不至于添麻烦的话。我太想看看平克尼小姐写书的那间屋子了。这里就是蕾拉·J·平克尼从前住的地方，对吧？」
 
 「对；我是她的侄子。我叫詹姆斯·罗德曼。」
 
@@ -429,9 +426,6 @@ He pottered off down the garden, still babbling, and James stood staring after h
 「一个小精灵般的孩子；一个娇柔的、仙子般的造物。方才我看着她的时候，罗德曼，我差点失声痛哭。她的小手搁在被子上，宛如一朵白百合浮在静水面上，她那双亲爱的、全然信赖的眼睛仰望着我。」
 
 他嘴里念念有词，慢腾腾地沿花园走远了；詹姆斯站在原地，怔怔地目送他。缓缓地，像夏日晴空上掠过的一片云，一股无名恐惧的寒意，悄悄爬上了詹姆斯的心头。
-
----
-
 ===Original===
 It was about a week later that Mr. Andrew McKinnon, the senior partner in the well-known firm of literary agents, McKinnon & Gooch, sat in his office in Chancery Lane, frowning thoughtfully over a telegram. He rang the bell.
 
@@ -453,9 +447,6 @@ Mr. Gooch read the telegram.
 「落笔时显然处在某种强烈的精神亢奋之下，」他附和道。「奇怪的是，他这么急着见你，为什么不上事务所来。」
 
 「他在拼命赶工，替普罗德与威格斯（Prodder & Wiggs）出版社赶完那部小说呢。想必离不开。好在天气不错。你照看一下这儿，我想我开车下去，让他管我一顿午饭。」
-
----
-
 ===Original===
 As Mr. McKinnon’s car reached the crossroads a mile from Honeysuckle Cottage, he was aware of a gesticulating figure by the hedge. He stopped the car.
 
@@ -472,7 +463,7 @@ Mr. McKinnon alighted; and James, as he glanced at him, felt cheered and encour
 
 「谢天谢地，你可来了！」詹姆斯说。在麦金农先生看来，这年轻人脸色更苍白了，人也更瘦了。「剩下的路，可否劳驾步行？我有件事要跟您说。」
 
-麦金农先生下了车；詹姆斯瞥了他一眼，光是看见这个人，便觉精神一振、勇气倍增。这位文学经纪人是个面目冷峻、饱经风霜的角色；每当他登门商谈条件，编辑们个个把脸扭到一边，好歹还能保住后领上的领扣。安德鲁·麦金农身上没有一丝感伤的细胞。社交报纸的女编辑们对他百般献媚，全属徒劳；多少出版商夜里尖叫着吓醒，梦见自己正在签一份麦金农经手的合同。
+麦金农先生下了车；詹姆斯瞥了他一眼，光是看见这个人，便觉精神一振、勇气倍增。这位文学经纪人是个面目冷峻、饱经风霜的角色；每当他登门商谈条件，编辑们个个始终正脸对着他，好歹还能保住后领上的领扣。安德鲁·麦金农身上没有一丝感伤的细胞。社交报纸的女编辑们对他百般献媚，全属徒劳；多少出版商夜里尖叫着吓醒，梦见自己正在签一份麦金农经手的合同。
 
 ===Original===
 “Well, Rodman,” he said, “Prodder & Wiggs have agreed to our terms. I was writing to tell you so when your wire arrived. I had a lot of trouble with them, but it’s fixed at twenty percent, rising to twenty-five, and two hundred pounds advance royalties on day of publication.”
@@ -663,9 +654,6 @@ The car rolled off down the road. Mr. McKinnon, seated in the back, was blowing
 汽车沿路驶远了。麦金农先生坐在后座上，正猛烈地擤着鼻子。
 
 「这下全完了！」詹姆斯说。
-
----
-
 ===Original===
 It is necessary at this point to pause and examine James Rodman’s position with an unbiased eye. The average man, unless he puts himself in James’s place, will be unable to appreciate it. James, he will feel, was making a lot of fuss about nothing. Here he was, drawing daily closer and closer to a charming girl with big blue eyes, and surely rather to be envied than pitied.
 
@@ -723,9 +711,6 @@ It was some small consolation to James that the mushy physician immediately afte
 「又一星期。」布雷迪医生说。他淘气地捅了捅詹姆斯的肚皮。「祝你好运，我的孩子，祝你好运。」他说。
 
 稍能让詹姆斯聊以自慰的是，这位软心肠的大夫紧接着就在小路上让威廉绊了一跤，摔坏了听诊器。一个人到了詹姆斯这般山穷水尽的地步，一点小甜头也不无小补。
-
----
-
 ===Original===
 He was walking dismally back to the house after this conversation when he was met by the apple-cheeked housekeeper.
 
@@ -880,7 +865,7 @@ The girl seemed to wake from a reverie.
 
 姑娘猛吸了一口气。
 
-「英勇，见鬼！老天在上！天哪！没错，英勇，千真万确！」那位军人风度的男子赞叹道。
+「英勇，见鬼！老天在上！天哪！没错，英勇，圣乔治作证！」那位军人风度的男子赞叹道。
 
 姑娘仿佛从梦境中醒来。
 
@@ -891,9 +876,6 @@ The girl seemed to wake from a reverie.
 「是的，您真勇敢——勇敢。」姑娘低声说。
 
 「我是湿了——湿透了。」詹姆斯说完，上楼换衣裳去了。
-
----
-
 ===Original===
 When he came down for lunch, he found to his relief that the girl had decided not to join them, and Colonel Carteret was silent and preoccupied. James, exerting himself in his capacity of host, tried him with the weather, golf, India, the Government, the high cost of living, first-class cricket, the modern dancing craze, and murderers he had met, but the other still preserved that strange, absentminded silence. It was only when the meal was concluded and James had produced cigarettes that he came abruptly out of his trance.
 
@@ -1242,7 +1224,7 @@ And yet James walks daily with him in Piccadilly. It is surely significant.
 ===Chinese===
 这就是（穆勒先生收尾道）我远房堂弟詹姆斯·罗德曼的故事。至于它是真是假，那当然是个见仁见智的问题。我个人认为是真的。毫无疑问，詹姆斯确实搬到忍冬小屋去住过，而且在居住期间经历了某段遭遇，给他留下了磨灭不掉的印记。他如今的眼神里，带着那种错不了的独特神色——只在那类铁杆单身汉的眼中才见得到：脚已被拖到了深渊的极边缘上，又曾近距离逼视过婚姻的赤裸面容。
 
-倘若还需要进一步的证据，还有威廉在。它如今是詹姆斯形影不离的伙伴。若不是对他怀有某种实实在在的感激之由——若不是被某段深挚而不朽的记忆连在一起——哪个男人会心甘情愿时常带着威廉这样一条狗在公开场合露面？我看不会。就我自己而言，每逢瞧见威廉沿街走来，我便横穿马路，盯着一家商店的橱窗看，等它走过去。我并非势利眼，可我不敢拿我在上流社会里的地位冒险，让人瞧见我跟那样一个古怪的混合体说话。
+倘若还需要进一步的证据，还有威廉在。它如今是詹姆斯形影不离的伙伴。若不是对它怀有某种实实在在的感激之由——若不是被某段深挚而不朽的记忆连在一起——哪个男人会心甘情愿时常带着威廉这样一条狗在公开场合露面？我看不会。就我自己而言，每逢瞧见威廉沿街走来，我便横穿马路，盯着一家商店的橱窗看，等它走过去。我并非势利眼，可我不敢拿我在上流社会里的地位冒险，让人瞧见我跟那样一个古怪的混合体说话。
 
 这层防备也绝非多余。威廉身上有一种对阶级差别无耻的漠视，令人想起法国大革命最恶劣的暴行。我亲眼见过它把一条博美犬——主人是一位凭自身爵衔的男爵夫人——从阿喀琉斯像（Achilles Statue）附近，一路追撵到离大理石拱门（Marble Arch）只有几码的地方。
 

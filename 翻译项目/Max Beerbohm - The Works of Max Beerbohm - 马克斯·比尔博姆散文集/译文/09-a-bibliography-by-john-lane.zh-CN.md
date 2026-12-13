@@ -60,7 +60,7 @@ Although it was my privilege on one occasion to meet Mr. Beerbohm﻿—at five-
 
 ===Chinese===
 
-可是，「往昔」又能有多遥远呢？1894 年，凭那篇《为化妆品一辩》（“Defence of Cosmetics”），比尔博姆先生还不过是个写小册子的。到了 1895 年，他已是名声赫赫的史家，因为正是在那一年，他最早的两部精深的历史研究问世：《一八八〇年史》（The History of the Year 1880），和他论乔治四世（King George the Fourth）的著作。在这两部杰作孕育成长期间，他是大英博物馆（British Museum）和档案馆（Record Office）里一张熟面孔；据传闻，后一座馆舍不久之后的扩建，主要就是亏得他的奔走出力。
+可是，「往昔」又能有多遥远呢？1894 年，凭那篇《为化妆品一辩》（「Defence of Cosmetics」），比尔博姆先生还不过是个写小册子的。到了 1895 年，他已是名声赫赫的史家，因为正是在那一年，他最早的两部精深的历史研究问世：《一八八〇年史》（The History of the Year 1880），和他论乔治四世（King George the Fourth）的著作。在这两部杰作孕育成长期间，他是大英博物馆（British Museum）和档案馆（Record Office）里一张熟面孔；据传闻，后一座馆舍不久之后的扩建，主要就是亏得他的奔走出力。
 
 由他的异母兄特里先生（Mr. Tree）偕特里太太并一大批戏剧界随从陪同，他于 1895 年 1 月 16 日扬帆赴美——据说意在到那片土地上去建立君主政体。这一图谋比尔博姆先生似乎并未得手，尽管合众国的许多报纸都采访过他。三个月后，他一事无成（*re infecta*），回到了生身的故土。
 
@@ -138,9 +138,9 @@ J. L.
 1894
 
 - A Defence of Cosmetics（为化妆品一辩）。*The Yellow Book*（《黄皮书》），Vol. I，April 1894，pp. 65–82。
- 收入「文集」时改题 “The Pervasion of Rouge”（《胭脂的弥漫》）重印。
+ 收入「文集」时改题「The Pervasion of Rouge」（《胭脂的弥漫》）重印。
 
-- Lines suggested by Miss Cissy Loftus（因茜西·洛夫特斯〔Cissy Loftus〕小姐而生的诗行）。*The Sketch*（《速写》），May 9, 1894，p. 71。漫画像一幅。〔未重印〕
+- Lines suggested by Miss Cissy Loftus（因西西·洛夫特斯〔Cissy Loftus〕小姐而生的诗行）。*The Sketch*（《速写》），May 9, 1894，p. 71。漫画像一幅。〔未重印〕
 
 - Mr. Phil May and Mr. Aubrey Beardsley（菲尔·梅先生与奥布里·比亚兹莱先生）。*The Pall Mall Budget*（《蓓尔美尔周报》），June 7, 1894。漫画像两幅。〔未重印〕
 
@@ -193,8 +193,8 @@ J. L.
 - A Caricature of George the Fourth（乔治四世漫画像一幅）。*The Yellow Book*，Vol. III，Oct. 1894。〔未重印〕
 
 - A Note on George the Fourth（乔治四世小识）。*The Yellow Book*，Vol. III，Oct. 1894，pp. 247–269。
- 收入「文集」时改题 “King George the Fourth”（《乔治四世》）重印。
- 本文的一篇仿作，题为 “A Phalse Note on George the Fourth”（《乔治四世伪识》），载《笨拙》（*Punch*），October 27, 1894，p. 204。
+ 收入「文集」时改题「King George the Fourth」（《乔治四世》）重印。
+ 本文的一篇仿作，题为「A Phalse Note on George the Fourth」（《乔治四世伪识》），载《笨拙》（*Punch*），October 27, 1894，p. 204。
 
 ===Original===
 
@@ -258,7 +258,7 @@ J. L.
 
 1895
 
-- Character Sketches of “The Chieftain” at the Savoy（《首领》在萨伏伊剧院演出时的人物速写）
+- Character Sketches of 「The Chieftain」 at the Savoy（《首领》在萨伏伊剧院演出时的人物速写）
  
  
  库尔蒂斯·庞兹先生（Mr. Courtice Pounds）
@@ -297,10 +297,10 @@ J. L.
 
 - Personal Remarks（个人按语）：亨利·欧文（Henry Irving），漫画像。*Pick-Me-Up*，Jan. 5, 1895。
 
-- “1880.”（《一八八〇年》）*The Yellow Book*，Vol. IV，Jan. 1895，pp. 275–283。已收入「文集」重印。
- 本文的一篇仿作，题为 “1894”，署名马克斯·米尔布姆（Max Mereboom），载《笨拙》（*Punch*），February 2, 1895，p. 58。
+- 「1880.」（《一八八〇年》）*The Yellow Book*，Vol. IV，Jan. 1895，pp. 275–283。已收入「文集」重印。
+ 本文的一篇仿作，题为「1894」，署名马克斯·米尔布姆（Max Mereboom），载《笨拙》（*Punch*），February 2, 1895，p. 58。
 
-- Character Sketches of “An Ideal Husband” at the Haymarket（《理想丈夫》在干草市场剧院演出时的人物速写）
+- Character Sketches of 「An Ideal Husband」 at the Haymarket（《理想丈夫》在干草市场剧院演出时的人物速写）
  
  
  毕晓普先生（Mr. Bishop）
@@ -414,9 +414,9 @@ J. L.
 - Notes in Foppery（《纨绔琐记》）。*The Unicorn*（《独角兽》），Sept. 18, 1895。
 
 - Notes in Foppery（《纨绔琐记》）。*The Unicorn*，Sept. 25, 1895。
- 以上两篇已增补改订，以 “Dandies and Dandies”（《纨绔子与纨绔子》）为题收入「文集」。
+ 以上两篇已增补改订，以「Dandies and Dandies」（《纨绔子与纨绔子》）为题收入「文集」。
 
-- Press Notices on “Punch and Judy”（《〈庞奇与朱迪〉报评》），由马克斯·比尔博姆选辑。*The Sketch*，Oct. 16, 1895 (p. 644)。〔未重印〕
+- Press Notices on 「Punch and Judy」（《〈庞奇与朱迪〉报评》），由马克斯·比尔博姆选辑。*The Sketch*，Oct. 16, 1895 (p. 644)。〔未重印〕
 
 ===Original===
 
@@ -433,8 +433,8 @@ J. L.
 ===Chinese===
 
 - Be it Cosiness（《且论安逸》）。*The Pageant*（《盛会》），Christmas, 1895，pp. 230–235。
- 收入「文集」时改题 “Diminuendo”（《渐弱》）重印。
- 本文的一篇仿作，题为 “Be it Cosiness”，署名马克斯·米尔布姆（Max Mereboom），载《笨拙》（*Punch*），Dec. 21, 1895，p. 297。
+ 收入「文集」时改题「Diminuendo」（《渐弱》）重印。
+ 本文的一篇仿作，题为「Be it Cosiness」，署名马克斯·米尔布姆（Max Mereboom），载《笨拙》（*Punch*），Dec. 21, 1895，p. 297。
 
 1896
 
@@ -454,7 +454,7 @@ J. L.
 ===Chinese===
 
 - De Natura Barbatulorum（拉丁语，「论胡子佬之本性」）。*The Chap-Book*（《小册子》），Feb. 15, 1896，pp. 305–312。
- 上篇已增补改订，以 “Dandies and Dandies”（《纨绔子与纨绔子》）为题收入「文集」。
+ 上篇已增补改订，以「Dandies and Dandies」（《纨绔子与纨绔子》）为题收入「文集」。
 
 - Poor Romeo!（《可怜的罗密欧！》）*The Yellow Book*，Vol. IX，April ’96，pp. 169–181。〔已收入「文集」重印〕
 
@@ -498,7 +498,7 @@ J. L.
 
 ===Chinese===
 
-- Max Beerbohm in “Boyhood”（少年时代的马克斯·比尔博姆）。*The Sketch*，Jan. 2, 1895，p. 439。
+- Max Beerbohm in 「Boyhood」（少年时代的马克斯·比尔博姆）。*The Sketch*，Jan. 2, 1895，p. 439。
 
 - Max Beerbohm。载《牛津人物》（*Oxford Characters*）。威尔·罗森斯坦（Will Rothenstein）作石版画。Part 6（第 6 辑）。
  

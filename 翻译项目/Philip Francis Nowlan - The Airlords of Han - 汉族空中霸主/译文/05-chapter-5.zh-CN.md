@@ -8,7 +8,7 @@ Hence also, come our relatively simple and beautifully efficient ultrophones and
 Static disturbance, I should explain, is negligible in the sub-electronic order, and nonexistent in the ultronic.
 
 ===Chinese===
-我们自己的工程师，在深深地下的屏蔽实验室里工作，对"脱原子的"电子建立了这样的控制，以至能进而把它们解剖成亚电子。不但如此，他们对这一"阶"的研究一路推进，最终把亚电子也"解剖"成了组成它的超子（ultron），因为层层往下的这些"阶"，其基本定律并非根本不同。随着研究的进展，他们发展出建设性的实践，同破坏性的并驾齐驱。于是有了乌尔特隆和因纳特隆这两大胜利——我们神奇的两种合成元素，从超平衡和亚平衡的超波涡起，穿过亚电子阶，构筑到原子阶和分子阶。
+我们自己的工程师，在深深地下的屏蔽实验室里工作，对“脱原子的”电子建立了这样的控制，以至能进而把它们解剖成亚电子。不但如此，他们对这一“阶”的研究一路推进，最终把亚电子也“解剖”成了组成它的乌尔特隆微粒（ultron），因为层层往下的这些“阶”，其基本定律并非根本不同。随着研究的进展，他们发展出建设性的实践，同破坏性的并驾齐驱。于是有了乌尔特隆和因纳特隆这两大胜利——我们神奇的两种合成元素，从超平衡和亚平衡的超波涡起，穿过亚电子阶，构筑到原子阶和分子阶。
 
 于是也有了我们的超波电话和超波镜，比较简单又优美高效的两种仪器，声音的和视觉的运转都能穿透物质性、电子性、亚电子性的障碍，通行无阻，耗电却微乎其微。
 
@@ -26,7 +26,7 @@ And it is a curious parallel that just as there were many mysteries connected wi
 Thus a simple battery may be used either as a sender or receiver of current. Two batteries adjusted to the same center line become connected in series just as if they were connected by ultron wires.
 
 ===Chinese===
-还有一桩奇巧的平行：正如 20 世纪的电本性带着许多谜（这些谜，我倒要提一句，至今*没有*解开，尽管我们已深入诸"亚"阶），超波电流也有它的谜。比如，它会顺着乌尔特隆导线，从卡特隆片流向梅特隆片，正如电流顺铜线流动。因纳特隆绝缘不完善，它便在两片之间短路。可绝缘一旦完善，乌尔特隆金属回路又不通，那股"电流"（同金属回路里会流的那股显然是一回事）便从卡特隆片笔直射进空间，成一条绝对的直线，由同一直线上的梅特隆片从空间接收回来。这条线，是穿过两片质心的那条理论直线。片的形状和角度同它毫无关系，只有片缘到质心线的垂直距离，决定平行电流射线束的粗细。
+还有一桩奇巧的平行：正如 20 世纪的电本性带着许多谜（这些谜，我倒要提一句，至今*没有*解开，尽管我们已深入诸“亚”阶），超波电流也有它的谜。比如，它会顺着乌尔特隆导线，从卡特隆片流向梅特隆片，正如电流顺铜线流动。因纳特隆绝缘不完善，它便在两片之间短路。可绝缘一旦完善，乌尔特隆金属回路又不通，那股“电流”（同金属回路里会流的那股显然是一回事）便从卡特隆片笔直射进空间，成一条绝对的直线，由同一直线上的梅特隆片从空间接收回来。这条线，是穿过两片质心的那条理论直线。片的形状和角度同它毫无关系，只有片缘到质心线的垂直距离，决定平行电流射线束的粗细。
 
 这样，一只简单的电池既可用作电流的发送器，也可用作接收器。两只电池调到同一条中心线上，便串联起来，同用乌尔特隆导线接着一般无二。
 
@@ -38,7 +38,7 @@ Foco batteries are twin batteries, arranged to shoot a positive and a negative b
 ===Chinese===
 但实际应用中，电池用两类：聚焦电池（foco battery）和广播电池（broadcast battery）都用。
 
-聚焦电池是孪生电池，安排得朝同一方向射出一正一负两道束。这两道束以光的频率做成断续（虽然它们不是光波，同光波也不同阶），又在给定的一点会聚即聚焦时，它们交叉的那片空间便向四面八方辐射出交变的超波电流。这辐射出的超光（ultralight），只要交叉光束以光频振动，行为便同真光一样，只有三点例外：第一，肉眼看不见；第二，它的"颜色"完全取决于聚焦束的频率，聚焦束决定了交变辐射的频率。看来物质表面对它们一概等值反射，所得图像的颜色取决于聚焦频率的颜色。调一调频率，便能看出偏红、偏黄或偏蓝的图像。实际应用中，用一种正色性的频率配比，得出黑、灰、白的图像。第三点区别是：顺着直线朝任何乌尔特隆物体脉动的射线——只要那物体经整流器接着孪生电池的后片——不能被物质物体反射，因为它们似乎受着一种"引力"，被径直拉过物质物体；那物质物体在某种意义上被"磁化"了，在此状态下不生阻拦。
+聚焦电池是孪生电池，安排得朝同一方向射出一正一负两道束。这两道束以光的频率做成断续（虽然它们不是光波，同光波也不同阶），又在给定的一点会聚即聚焦时，它们交叉的那片空间便向四面八方辐射出交变的超波电流。这辐射出的超光（ultralight），只要交叉光束以光频振动，行为便同真光一样，只有三点例外：第一，肉眼看不见；第二，它的“颜色”完全取决于聚焦束的频率，聚焦束决定了交变辐射的频率。看来物质表面对它们一概等值反射，所得图像的颜色取决于聚焦频率的颜色。调一调频率，便能看出偏红、偏黄或偏蓝的图像。实际应用中，用一种正色性的频率配比，得出黑、灰、白的图像。第三点区别是：顺着直线朝任何乌尔特隆物体脉动的射线——只要那物体经整流器接着孪生电池的后片——不能被物质物体反射，因为它们似乎受着一种“引力”，被径直拉过物质物体；那物质物体在某种意义上被“磁化”了，在此状态下不生阻拦。
 
 ===Original===
 Ultron, when so connected with battery terminals, glows with true light under the impact of ultralight, and if in the form of a lens or set of lenses, may be made to deliver a picture in any telescopic degree desired.
@@ -58,11 +58,11 @@ To look through a substance at an object, one has only to focus the glow-spot be
 A complete apparatus may be “set” for “penetrative,” “distance” and “normal vision.”
 
 ===Chinese===
-这样，一只超波镜的主要部件便是：带焦点控制和频率控制的孪生电池；一块接着电池、可调的乌尔特隆遮板，用来拦住"辉点"直射来的射线，它同透镜之间再隔一道普通的遮光板；还有透镜本身，接着电池，配着或多或少的望远组件。
+这样，一只超波镜的主要部件便是：带焦点控制和频率控制的孪生电池；一块接着电池、可调的乌尔特隆遮板，用来拦住“辉点”直射来的射线，它同透镜之间再隔一道普通的遮光板；还有透镜本身，接着电池，配着或多或少的望远组件。
 
 要透过一样物质看一件东西，只消把辉点聚焦在那物质的后面、对象的前面，位置稍高一点。
 
-一整套仪器可以调到"透视""远视"和"常规视觉"几档。
+一整套仪器可以调到“透视”“远视”和“常规视觉”几档。
 
 ===Original===
 In the first, which one would use to look through the forest screen from the air, or in examining the interior of a Han ship or any opaque structure, the glow-spot is brought low, at only a tiny angle above the vision line, and the shield, of course, must be very carefully adjusted.
@@ -76,7 +76,7 @@ In the “normal” setting the foco rays are brought together close overhead, a
 
 远视档用于，比如，察看山丘或大山那边的山谷：辉点抛得高高的，照亮整个场景。
 
-"常规"档里，聚焦束就在头顶近处会聚，照亮场景，恰如一盏超强亮度的灯摆在同一位置。
+“常规”档里，聚焦束就在头顶近处会聚，照亮场景，恰如一盏超强亮度的灯摆在同一位置。
 
 ===Original===
 For phonic communication a spherical sending battery is a ball of metultron, surrounded by an insulating shell of inertron, and this in turn by a spherical shell of katultron, from which the current radiates in every direction, tuning being accomplished by frequency of intermissions, with audio-frequency modulation. The receiving battery has a core pole of katultron and an outer shell of metultron. The receiving battery, of course, picks up all frequencies, the undesired ones being tuned out in detection.

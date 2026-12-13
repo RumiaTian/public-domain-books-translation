@@ -122,7 +122,7 @@ And it will be used back in Australia some day to illustrate the story, which by
 
 到了主管长官跟前，弗里茨的脾气好得像头该死的狗熊。这可让主管长官纳闷了，因为当德国佬的俘虏，那是天大的恩典。
 
-一连十几个问题弗里茨一概拒不回答，长官便问：「你哪儿犯拧？你又不是我们抓来的头一个该死的德国佬军官。」（原文带伦敦土腔讹音）
+一连十几个问题弗里茨一概拒不回答，长官便问：「你哪儿犯拧啦？你又不是咱抓来的头一个该死的德国佬军官。」（原文「iles / ine’t / tiken」系伦敦土腔讹音）
 
 于是弗里茨倒出了苦水。他说，当俘虏他不在乎，扎心的是抓他的人那副尺寸。「看在上帝份上，」他补了一句，「叫他把我头盔还来。」
 
@@ -139,7 +139,7 @@ And it will be used back in Australia some day to illustrate the story, which by
 ===Chinese===
 「可弗里茨怎么办？」我问，「等他回了家，讲起同一段故事，可就拿不出什么凭据了。」
 
-「他是不会去讲同一段故事的。」（原话照旧是伦敦土腔：He ine’t agoin’ to tell the sime story）
+「他才不会去讲同一段故事哩。」（原话照旧是伦敦土腔：He ine’t agoin’ to tell the sime story）
 
 ===Original===
 We were welcomed at our destination by a captain, another regular correspondent, and two good English cars. The captain said he was expecting another guest on this train, a Harvard professor on research work bent.
@@ -306,7 +306,7 @@ Out of a bunch of approximately two hundred only two went through the drill perf
 
 九点钟离开城堡，一小时后抵达训练营。
 
-我们看见一队「不够格者」在操练——些个没到兵役年龄、离家出走来赶这场大场面的男孩。他们的父母已向当局申报他们不够龄，当局拒绝收录。男孩们又拒绝回家，于是安排是：留在此地操练，练到够年龄上前线。其中有几位离年限还差着整整三岁。
+我们看见一队「不够格者」在操练——一些没到兵役年龄、离家出走来赶这场大场面的男孩。他们的父母已向当局申报他们不够龄，当局拒绝收录。男孩们又拒绝回家，于是安排是：留在此地操练，练到够年龄上前线。其中有几位离年限还差着整整三岁。
 
 操练办得尽可能有趣。教官用的是我们那套「西蒙（Simon）说：『立大拇指。』」的变体，由「奥格雷迪」（O'Grady）顶替西蒙上场。比如教官喊：「奥格雷迪说：『向右看齐。』向左看齐。」哪个小子没等奥格雷迪发话就「向左看齐」了，便丢人现眼地被打发进笨拙班。
 

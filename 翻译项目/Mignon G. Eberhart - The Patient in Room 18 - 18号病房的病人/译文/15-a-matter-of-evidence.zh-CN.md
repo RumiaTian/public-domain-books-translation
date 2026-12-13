@@ -16,7 +16,7 @@ I must say that I was considerably relieved to see O’Leary’s eyelids flutter
 
 “我不知道，”奥利里答道，还带着几分恍惚，“我只记得有什么东西照着我脑袋砸了下来。你们是什么时候发现我的？”
 
-“约莫一刻钟之前。海耶克医生和我正要下楼。那——可把我们吓了一跳，不轻。您知道自己为什么挨打吗？”
+“约莫一刻钟之前。海耶克医生和我正要下楼。走廊里光线不大亮，您就躺在楼梯那边的暗影里。那——可把我们吓了一跳，不轻。您知道自己为什么挨打吗？”
 
 ===Original===
 O’Leary flicked a warning glance at me and shook his head.
@@ -118,7 +118,7 @@ I was left to wait, always a difficult task for one of my temperament and partic
 
 “镭的事她怎么说？”
 
-“说是她在18号病房（Room 18）外走廊上的一盆半边莲里发现的。她看出花蔫了、该浇水了，便把它端到配膳室去浇，又发觉盆里被动过手脚——于是发现了藏在植株底下的镭！她把镭拿回自己房里，直到能同我接上头。她说，验尸审讯之后并不知道我还在医院里，直到看见我离开才晓得。”
+“说是她在18号病房外走廊上的一盆半边莲里发现的。她看出花蔫了、该浇水了，便把它端到配膳室去浇，又发觉盆里被动过手脚——于是发现了藏在植株底下的镭！她把镭拿回自己房里，直到能同我接上头。她说，验尸审讯之后并不知道我还在医院里，直到看见我离开才晓得。”
 
 “这是真的，”我赶紧说，“那盆半边莲我也记得。只是——”我思索着皱起额头，“怪了，我末一次看见它的时候，那东西明明还在18号病房里！根本就不在走廊上！”
 
@@ -138,7 +138,7 @@ He looked at me soberly.
 
 他神色凝重地望着我。
 
-“那么昨晚18号病房（Room 18）里的那个人——如果那真是个男人——必定是怕带着那只能定罪的盒子被人当场拿住，才把镭藏了起来。他想必是慌里慌张把它塞进了花盆，又连盆带花丢在走廊上，指望日后把它弄到手，总比再撂回18号病房里容易。当然，这得以我们相信戴小姐的陈述为前提。千真万确，希金斯死后我几乎是马上搜查了那个房间，那盆半边莲*当时绝不在18号病房里*！一寸见方的地方我都没有漏过！”
+“那么昨晚18号病房里的那个人——如果那真是个男人——必定是怕带着那只能定罪的盒子被人当场拿住，才把镭藏了起来。他想必是慌里慌张把它塞进了花盆，又连盆带花丢在走廊上，指望日后把它弄到手，总比再撂回18号病房里容易。当然，这得以我们相信戴小姐的陈述为前提。千真万确，希金斯死后我几乎是马上搜查了那个房间，那盆半边莲*当时绝不在18号病房里*！一寸见方的地方我都没有漏过！”
 
 ===Original===
 I was still thinking of Maida.
@@ -202,7 +202,7 @@ I read the thing, read it again and raised my eyes to O’Leary’s.
 “It was found in Miss Day’s room,” he explained. “In a pocket of a uniform, in fact; when I asked her to explain it she said at first that it was a message of a personal nature and that she would not explain it. I was forced to urge and she finally admitted exactly three things. First, that the note was written by Jim Gainsay. Second, that *C* referred to Corole Letheny. And third﻿—” He paused as if to give the coming words more emphasis.
 
 ===Chinese===
-落款是一个笔力遒劲、潦潦草草的‘J. G.’。
+落款是一个笔力遒劲、潦潦草草的“J. G.”。
 
 我读了一遍，又读一遍，抬眼望向奥利里。
 
@@ -356,7 +356,7 @@ I nodded.
 
 我点了点头。
 
-“据说，那是他在去见莱瑟尼医生的路上，在南门近旁停下歇脚时听来的。我想，正是这段对话，比什么都更叫他起了疑心，觉出18号病房（Room 18）里正在闹什么名堂。据说他当下就听出了那丛接骨木那一侧是谁：是科罗尔和海耶克医生。据希金斯说，科罗尔道：‘现在，跟上去是容易的。’海耶克道：‘等他出来。’随后科罗尔又说了句这事并不难，海耶克道：‘交给我。’接着希金斯想，自己准是弄响了树叶，因为科罗尔低低‘嘘’了一声，他便听见他们悄悄溜走了。希金斯跟了上去，可不多时就在黑暗里丢了人，自己也回到了18号病房那耐人寻味的左近。”他停了下来。
+“据说，那是他在去见莱瑟尼医生的路上，在南门近旁停下歇脚时听来的。我想，正是这段对话，比什么都更叫他起了疑心，觉出18号病房里正在闹什么名堂。据说他当下就听出了那灌木丛另一侧是谁：是科罗尔和海耶克医生。据希金斯说，科罗尔道：‘现在，跟上去是容易的。’海耶克道：‘等他出来。’随后科罗尔又说了句这事并不难，海耶克道：‘交给我。’接着希金斯想，自己准是弄响了树叶，因为科罗尔低低‘嘘’了一声，他便听见他们悄悄溜走了。希金斯跟了上去，可不多时就在黑暗里丢了人，自己也回到了18号病房那耐人寻味的左近。”他停了下来。
 
 ===Original===
 “Go on,” said O’Leary grimly.
@@ -408,7 +408,7 @@ Jim Gainsay paused for a moment outside the door and I saw him look carefully up
 “Nothing, Miss Keate, but what you heard,” he said rather wearily. “His explanation of the note to Miss Day and his activities during the night of the murders are identical with what Miss Day tells us. He sticks to the story of his telegram to his business associates that he told at the inquest. He says he took Dr. Letheny’s car and left the grounds of St. Ann’s very soon after you met him in the dark. And that he was at a ‘corner about half a mile from St. Ann’s’ when the storm broke﻿—which does not coincide with what we know. That is, if the lights you saw were the lights of the car he was driving, and it seems reasonable to believe that they were.”
 
 ===Chinese===
-“可怜的希金斯，”吉姆·盖恩赛正色道，“我费了好大的劲，才让他说出这么多。至于他在18号病房（Room 18）里看见的是谁的脸，他到末了也不肯告诉我。”
+“可怜的希金斯，”吉姆·盖恩赛正色道，“我费了好大的劲，才让他说出这么多。至于他在18号病房里看见的是谁的脸，他到末了也不肯告诉我。”
 
 “可他分明有理由认定镭正在被人搬走，却没能喊响警报。”奥利里低声道，“好了，现在就这些，谢谢你，盖恩赛。”
 
@@ -622,7 +622,7 @@ It was then that O’Leary held before her eyes the small gold sequin.
 ===Chinese===
 接下来那一个钟头，我不会轻易忘记。我从未见过兰斯·奥利里这样毫不容情地专注。我看得又是着迷，又是心慑：他一路剖开科罗尔的矫饰与做态、她猫儿似的躲闪和她那圆滑的微笑，全凭意志之力，逼得她对他的讯问给出虽不全然真实、却直截了当的回答。
 
-他从那把左轮手枪问起，可验尸审讯时她怎么说的，如今照旧怎么说：对它怎会出现在18号病房（Room 18），一概不知。至于18号病房收住那位脾气暴烈的病人加斯廷先生的那晚、她的那次造访，任凭追问下去，她也把当时那套站不住脚的解释照样重复了一遍。她相当冷静地承认，皮下注射的一整套器械她会摆弄；也同样冷静地——只是恶狠狠地瞥了我一眼——承认一听到莱瑟尼医生的死讯，她便穿过果园走了一遭；她恬不知耻地说，是想见海耶克医生，同他谈谈这一惨案的消息。
+他从那把左轮手枪问起，可验尸审讯时她怎么说的，如今照旧怎么说：对它怎会出现在18号病房，一概不知。至于18号病房收住那位脾气暴烈的病人加斯廷先生的那晚、她的那次造访，任凭追问下去，她也把当时那套站不住脚的解释照样重复了一遍。她相当冷静地承认，皮下注射的一整套器械她会摆弄；也同样冷静地——只是恶狠狠地瞥了我一眼——承认一听到莱瑟尼医生的死讯，她便穿过果园走了一遭；她恬不知耻地说，是想见海耶克医生，同他谈谈这一惨案的消息。
 
 就在这时，奥利里把那一小枚金色亮片举到了她眼前。
 
@@ -634,7 +634,7 @@ Corole stared blankly from the gold sequin to O’Leary, but back of those queer
 “Well,” she said finally, “I *was* near Room 18. In fact, I went as far as the window sill. You see, I was walking in the orchard. I was near the porch of the south wing when I heard something﻿—a sort of noise, there at the window of the corner room.” She stopped and ran a quick, catlike tongue over her lips. “Room 18, that is. I was rather curious so I crept up nearer the window. A man was opening the screen and crawling into Room 18. He left the screen up and I slipped quietly up to the window. I am rather tall, you know, and as I leaned for a moment on the sill I suppose the sequin got detached from my gown.”
 
 ===Chinese===
-“够了，莱瑟尼小姐，”他冷冷地说，“您还是对我推心置腹为好。上星期四夜里，您在18号病房（Room 18）的窗前做什么？这片饰物是在窗台上发现的。它是怎么到那里的？”
+“够了，莱瑟尼小姐，”他冷冷地说，“您还是对我推心置腹为好。上星期四夜里，您在18号病房的窗前做什么？这片饰物是在窗台上发现的。它是怎么到那里的？”
 
 科罗尔的目光茫然地从那枚金色亮片移到奥利里脸上，可我感觉得到，那双古怪的托帕石眼睛背后，她正在拼命盘算。
 
@@ -658,7 +658,7 @@ She moistened her lips again; they were taking on a bluish tinge.
 
 “我——我在黑暗里，看得比多数人清楚。”（这一点，至少我个人毫不怀疑。）“况且不管怎样，我还听得见，您知道的。”
 
-“您能听见什么？您凭什么认为，听见的响动是一个男人爬进18号病房（Room 18）窗户弄出来的？这就未免有点牵强了，莱瑟尼小姐。”
+“您能听见什么？您凭什么认为，听见的响动是一个男人爬进18号病房窗户弄出来的？这就未免有点牵强了，莱瑟尼小姐。”
 
 “反正这是真的，”她怏怏地说，“他拉起纱窗时卡扣的响动，我听见了；他弄出的那种——手脚并用的爬动声，我也听见了；我还望得见他衬衫前襟那一方光斑。”
 
@@ -694,9 +694,9 @@ In the twinkling of an eye Corole had become saffron yellow, the dabs of orange 
 ===Chinese===
 “自然，”科罗尔接着说，带着几分恶毒的快意，“我自然不能惊动全院，去张扬一院之长刚刚从窗户里爬进来这个事实。莱瑟尼医生的用意是什么，我凭什么知道？”
 
-“您在撒谎，”奥利里说，“我警告过您，别撒谎。您看见爬进18号病房（Room 18）窗户的那个男人，不是莱瑟尼医生。那天夜里，您和海耶克医生一道在果园里，您也确实倚在那处窗台边，存心要进18号病房，可莱瑟尼医生已经先在18号病房里了。您和海耶克医生商量的，是等莱瑟尼医生从18号病房出来为好，还是由海耶克医生跟进那间屋里去为好。”
+“您在撒谎，”奥利里说，“我警告过您，别撒谎。您看见爬进18号病房窗户的那个男人，不是莱瑟尼医生。那天夜里，您和海耶克医生一道在果园里，您也确实倚在那处窗台边，存心要进18号病房，可莱瑟尼医生已经先在18号病房里了。您和海耶克医生商量的，是等莱瑟尼医生从18号病房出来为好，还是由海耶克医生跟进那间屋里去为好。”
 
-一眨眼间，科罗尔已变成一番藏红花似的黄色；颊上那一抹抹橘红胭脂凸显出来，把她高高的颧骨衬得可怖地分明；她的眼睛扁平面放光，嘴唇微微咧开、露出了牙齿，那件刺目的中式外套愈发凸显了她那难看的苍白。
+一眨眼间，科罗尔已变成一番藏红花似的黄色；颊上那一抹抹橘红胭脂凸显出来，把她高高的颧骨衬得可怖地分明；她的眼睛扁平而放光，嘴唇微微咧开、露出了牙齿，那件刺目的中式外套愈发凸显了她那难看的苍白。
 
 ===Original===
 “Who told you that?” she whispered through those hideous lips.
@@ -734,7 +734,7 @@ In the twinkling of an eye Corole had become saffron yellow, the dabs of orange 
 ===Chinese===
 “往下说。”
 
-“然后——像我说的——我们听见18号病房（Room 18）里有个男人，就想知道他在那儿做什么。我想，这总在情理之中。”她停了停。
+“然后——像我说的——我们听见18号病房里有个男人，就想知道他在那儿做什么。我想，这总在情理之中。”她停了停。
 
 “也许吧，”奥利里说，“那你们为什么不等等，等这个——这个男人——从那间病房里出来？”
 
@@ -760,7 +760,7 @@ In the twinkling of an eye Corole had become saffron yellow, the dabs of orange 
 
 “穿过苹果园。”
 
-“那么甩开了这位——呃——不明人士之后，您又回到了18号病房（Room 18）那耐人寻味的左近？”
+“那么甩开了这位——呃——不明人士之后，您又回到了18号病房那耐人寻味的左近？”
 
 “没有，”科罗尔断然说，“我径直回家了。”
 
@@ -812,7 +812,7 @@ She leaned back on the cushions, her eyes puzzled and her swinging rhinestone he
 ===Chinese===
 科罗尔朝前探过身来。
 
-“你听着，我*知道*那天夜里路易斯·莱瑟尼就在18号病房（Room 18）里！”
+“你听着，我*知道*那天夜里路易斯·莱瑟尼就在18号病房里！”
 
 “这一点我也知道。”奥利里平静地表示同意。
 

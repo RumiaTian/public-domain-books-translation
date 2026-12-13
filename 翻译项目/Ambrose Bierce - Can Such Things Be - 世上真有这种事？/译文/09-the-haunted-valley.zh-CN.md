@@ -166,9 +166,8 @@ The grave—a rather short one—was in somewhat better repair than was consiste
 
 > **阿威——中国人**。
 > 年龄不详。为乔·邓弗工作。
-> 此纪念碑由乔所立，
-> 以纪念此中国佬。
-> 兼告诫天朝人等
+> 此纪念碑由乔所立，以令此中国佬
+> 永志不忘。兼告诫天朝人等
 > 不要摆臭架子。让魔鬼抓他们去！
 > 她是个好蛋。
 

@@ -106,7 +106,7 @@ On hearing this all the elves gave a loud cheer. “You have got it,” they cri
 “With such a mind as that,” said another old lady elf solemnly, “one could rule countries or take cities.”
 
 ===Chinese===
-“有这样的头脑，”另一位精灵太太一本正经地说，“都能安邦，都能攻城呢。”
+“有这样的头脑，”另一位老精灵太太一本正经地说，“都能安邦，都能攻城呢。”
 
 ===Original===
 On this, the old elf who had made the suggestion bowed all round and smiled pleasantly, for he was a great favourite with the lady elves, and prided himself on his good manners.
@@ -358,7 +358,7 @@ Next morning she sprang up when the first rays of the sun shone in at the window
 “I never heard of such an absurd thing!” she sobbed. “Not to be able to see one’s own face in the glass. Either I must be very ill, or else something must be wrong with the glasses. And I dare not tell anyone, for fear they should laugh or think I’m going mad. But I think I’ll go down and tell Erick about it. He won’t laugh at me, at any rate.”
 
 ===Chinese===
-“我从来没听说过这么荒唐的事！”她抽抽搭搭地哭道，“自己的脸，镜子里竟照不见！要么我病得不轻，要么这些镜子出了毛病。可我又不敢告诉人，怕人家笑话，还当我疯了。不过我想，我还是下楼去，把这事告诉埃里克吧。无论如何，他是不会笑话我的。”
+“我从来没听说过这么荒唐的事！”她抽抽搭搭地哭道，“自己的脸，镜子里竟照不见！要么我病得不轻，要么这些镜子出了毛病。可我又不敢告诉人，怕人家笑话，还当我疯了。不过我想，我还是下村去，把这事告诉埃里克吧。无论如何，他是不会笑话我的。”
 
 ===Original===
 So she dressed as quickly as she could; but when she had to do her hair without seeing it she cried again till her eyes were red. She would not look in a glass all day, but when the evening came she went down the village to the cottage where Erick lived. She tapped at the door, and it was opened by Erick’s mother, who stood behind it with a pale face and red eyes.
@@ -532,7 +532,7 @@ When her face was healed she strolled to the water’s edge, and stood looking d
 “If Erick would only come back,” she said as she stood looking at the water, “I should not now be always thinking about my looks, as he talked to me; I would think of him instead.”
 
 ===Chinese===
-“埃里克要是能回来就好了，”她站在水边说，“他若是在身边同我说话，我就不会像现在这样，老想着自己的模样了；我会想着他。”
+“埃里克要是能回来就好了，”她站在水边说，“如今他若同我说话，我就不会再老想着自己的模样了；我会想着他。”
 
 ===Original===
 When the water elves heard her words, they flew to the wise old elf, and said—

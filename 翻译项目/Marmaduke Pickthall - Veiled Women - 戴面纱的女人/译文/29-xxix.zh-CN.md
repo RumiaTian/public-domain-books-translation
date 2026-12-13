@@ -62,7 +62,7 @@ A number of the loyal Turks were also flying. Amînah Khânum and Bedr-ul-Budûr
 
 “They are vanquished,” he remarked. “But would to Allah that we had more Turks on our side. These fellahin, though braggarts, are great cowards. They need the whip to urge them into battle. I, who am half a Turk and half an Englishman, cannot endure the sluggishness of this Nile mud.”
 ===Chinese===
-“天大的喜信，母亲大人！法兰克人全在逃命啦！我和阿里到火车站看他们来着。好大的一群人！信士们在坦塔（Tantah）和伊斯肯德利耶（Iskenderîyeh，即亚历山大港）忍无可忍，奋起暴动，杀掉了他们好几千人。”
+“天大的喜信，母亲大人！法兰克人全在逃命啦！我和阿里到火车站看他们来着。好大的一群人！信士们在坦塔（Tantah）和亚历山大城（Iskenderîyeh）忍无可忍，奋起暴动，杀掉了他们好几千人。”
 
 一批效忠王室的土耳其人也在逃。阿米娜·哈努姆和白德尔-布杜尔来向巴拉卡辞行。她们要随赫迪夫的行列前往亚历山大港，倘若时局不见好转，再从那里搭船去君士坦丁堡。穆罕默德得悉她们要走，口口声声赞美安拉。
 
@@ -86,7 +86,7 @@ One afternoon Muhammad came in with a mien of wild excitement and, having kissed
 ===Chinese===
 一天下午，穆罕默德带着狂热的兴奋神色走进来，吻过母亲的手，大声嚷道：
 
-“最可怕的消息！哦，可恨！哦，报仇啊！英国人用他们狠毒的炮火毁了伊斯肯德利耶！只英国人一家干的，法国人还要些脸面，含着羞愧的眼泪躲开了那可憎的场面。就因为炮台正在修缮，他们下了命令，工事也没有停。可是，赞美安拉，咱们也伤了他们：他们整整一半的舰队，叫咱们英勇的炮火给报销了。从此以后，咱们绝不留情——不，凭安拉！这是圣战。穆罕默德·陶菲克被宣布为恶棍。咱们的阿拉比做了独裁者。军队要用强征扩充四倍。我碰上一个年纪不比我大的男孩，就要上阵去了。我这会儿就去求父亲，让他准我也一样投军出征。”
+“最可怕的消息！哦，可恨！哦，报仇啊！英国人用他们狠毒的炮火毁了亚历山大城！只英国人一家干的，法国人还要些脸面，含着羞愧的眼泪躲开了那可憎的场面。就因为炮台正在修缮，他们下了命令，工事也没有停。可是，赞美安拉，咱们也伤了他们：他们整整一半的舰队，叫咱们英勇的炮火给报销了。从此以后，咱们绝不留情——不，凭安拉！这是圣战。穆罕默德·陶菲克被宣布为恶棍。咱们的阿拉比做了独裁者。军队要用强征扩充四倍。我碰上一个年纪不比我大的男孩，就要上阵去了。我这会儿就去求父亲，让他准我也一样投军出征。”
 ===Original===
 “Thy age is but fifteen. O Lord, he must not go!” cried out his mother in an agony of apprehension.
 

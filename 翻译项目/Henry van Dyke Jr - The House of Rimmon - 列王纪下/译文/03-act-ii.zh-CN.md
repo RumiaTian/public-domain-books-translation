@@ -54,7 +54,8 @@ Hazael: Here is Saballidin, we'll question him; He was enflamed by Naaman's fier
 Saballidin: He comes but now, returning from the field Where he hath gained a crown of deathless fame! Three times he led the charge; three times he fell Wounded, and the Assyrians beat us back. Yet every wound was but a spur to urge His valour onward. In the last attack He rode before us as the crested wave That heads the flood; and lo, our enemies Were broken like a dam of river-reeds, Burst by the torrent, scattered, swept away! But look! the Assyrian king in wavering flight Is lodged like driftwood on a little hill, Encircled by his guard, and stands at bay. Then Naaman, followed hotly by a score Of whirlwind riders, hammers through the hedge Of spearmen, brandishing the golden yoke: "Take back this gift," he cries; and shatters it On Shalmaneser's helmet. So the fight Dissolves in universal rout: the king, His chariots and his horsemen melt away; Our captain stands the master of the field, And saviour of Damascus! Now he brings, First to the king, report of this great triumph.
 
 ===Chinese===
-萨巴利丁：他此刻便到，从那片为他赢得不朽荣冠的战场归来！他三次率军冲锋；三次负伤倒下，亚述人将我们击退。然而每一处伤口都只是一根马刺，催逼他的英勇更进一步。在最后一次进攻中，他策马奔在我们最前，犹如洪流之上浪头高耸的卷浪；看哪，我们的敌军如同一道河苇筑成的堤坝，被洪流冲决、溃散、席卷一空！可是看！那亚述王在飘摇奔逃之中，像一块浮木搁浅在一座小丘上，被卫兵环绕，作困兽之斗。于是乃缦率领二十名旋风骑手紧追不舍，挥舞着那副金轭砸穿了矛兵的阵栅："收回此礼！"他高喊，将金轭在撒缦以色的头盔上砸得粉碎。战局于是化为全线溃败：那国王、他的战车与骑兵尽数消融；我们的元帅屹立战场，成为主宰，大马士革的拯救者！此刻他先来向王禀报这场大捷。
+
+萨巴利丁：他此刻便到，从那片为他赢得不朽荣冠的战场归来！他三次率军冲锋；三次负伤倒下，亚述人将我们击退。然而每一处伤口都只是一根马刺，催逼他的英勇更进一步。在最后一次进攻中，他策马奔在我们最前，犹如洪流之上浪头高耸的卷浪；看哪，我们的敌军如同一道河苇筑成的堤坝，被洪流冲决、溃散、席卷一空！可是看！那亚述王在飘摇奔逃之中，像一块浮木搁浅在一座小丘上，被卫兵环绕，作困兽之斗。于是乃缦率领二十名旋风骑手紧追不舍，挥舞着那副金轭砸穿了矛兵的阵栅：“收回此礼！”他高喊，将金轭在撒缦以色的头盔上砸得粉碎。战局于是化为全线溃败：那国王、他的战车与骑兵尽数消融；我们的元帅屹立战场，成为主宰，大马士革的拯救者！此刻他先来向王禀报这场大捷。
 
 ===Original===
 Ruahmah: (Coming close to Saballidin,) But what of him who won it? Fares he well? My mistress would receive some word of him.
@@ -64,11 +65,12 @@ Saballidin: Hath she not heard?
 Ruahmah: But one brief message came: A tablet saying, "We have fought and conquered," No word of his own person. Fares he well?
 
 ===Chinese===
+
 如阿玛：（凑近萨巴利丁。）但赢得此胜的人怎样了？他可安好？我家主母想得他一点消息。
 
 萨巴利丁：她未曾听闻吗？
 
-如阿玛：只来了短短一信：一方书版写着"我等已战而胜之"，对他本人只字未提。他可安好？
+如阿玛：只来了短短一信：一方书版写着“我等已战而胜之”，对他本人只字未提。他可安好？
 
 ===Original===
 Saballidin: Alas, most ill! For he is like a man Consumed by some strange sickness: wasted, wan— His eyes are dimmed so that scarce can see; His ears are dulled; his fearless face is pale As one who walks to meet a certain doom Yet will not flinch. It is most pitiful— But you shall see.
@@ -170,9 +172,10 @@ Naaman: What word is that? The leper has no hope.
 Ruahmah: Dear lord, the mark upon thy brow is yet No broader than my little fingernail. Thy force is not abated, and thy step Is firm. Wilt thou surrender to the enemy Before thy strength is touched? Why, let me put A drop of courage from my breast in thine. There is a hope for thee. The captive maid Of Israel who dwelt within thy house Knew of a god very compassionate, Long-suffering, slow to anger, one who heals The sick, hath pity on the fatherless, And saves the poor and him who has no helper. His prophet dwells nigh to Samaria; And I have heard that he hath brought the dead To life again. We'll go to him. The King, If I beseech him, will appoint a guard Of thine own soldiers and Saballidin, Thy friend, to convoy us upon our journey. He'll give us royal letters to the king Of Israel to make our welcome sure; And we will take the open road, beneath The open sky, tomorrow, and go on Together till we find the door of hope. Come, come with me!
 
 ===Chinese===
+
 乃缦：那是什么话？大麻风的人没有希望。
 
-如阿玛：亲爱的主上，你额上的印记尚不及我小指甲那般宽。你的气力未减，步伐依然稳健。你岂可在力气尚未受损之前便向敌人投降？来，让我从胸中取一滴勇气注入你心。你是有一线希望的。那住在你家中的以色列被掳使女，知道一位极富怜悯的神——恒久忍耐、不轻易发怒，医治病人、怜恤孤儿、拯救穷苦和无人救助者。他的先知就住在撒马利亚附近；我曾听说他使死人复活。我们去找他。王若经我恳求，必会派一队你自己的兵卒和你的朋友萨巴利丁护送我们上路。他会给我们致以色列王的御书，确保我们受到礼遇；明日我们便走上去，顶着开阔的天空，踏上大路，一同前行，直到找到希望之门。来，跟我来！
+如阿玛：亲爱的主上，你额上的印记尚不及我小指甲那般宽。你的气力未减，步伐依然稳健。你岂可在力气尚未受损之前便向敌人投降？来，让我从胸中取一滴勇气注入你心。你是有一线希望的。那住在你家中的以色列被掳使女，知道一位极富怜悯的神——恒久忍耐、不轻易发怒，医治病人、怜恤孤儿、拯救穷苦和无人救助者。他的先知就住在撒玛利亚附近；我曾听说他使死人复活。我们去找他。王若经我恳求，必会派一队你自己的兵卒和你的朋友萨巴利丁护送我们上路。他会给我们致以色列王的御书，确保我们受到礼遇；明日我们便启程，顶着开阔的天空，踏上大路，一同前行，直到找到希望之门。来，跟我来！
 
 ===Original===
 Naaman: (Drawing back.) Thou must not touch me!

@@ -16,7 +16,7 @@
 - Yes, bring-him, we will cup a steak put a nappe clothe upon this table.
 
 ===Chinese===
-- 好，把它拿来；我们要切一块肉排，往这张桌子上铺一块餐布。
+- 好，把他拿来；我们要杯剪一块肉排，往这张桌子上铺一块餐布。
 
 ===Original===
 - I you do not eat?

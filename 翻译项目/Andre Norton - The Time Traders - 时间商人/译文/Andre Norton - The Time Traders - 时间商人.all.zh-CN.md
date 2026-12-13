@@ -1,4 +1,4 @@
-## I
+## I / 第一章
 
 ===Original===
 To anyone who glanced casually inside the detention room the young man sitting there did not seem very formidable. In height he might have been a little above average, but not enough to make him noticeable. His brown hair was cropped conservatively; his unlined boy's face was not one to be remembered﻿—unless one was observant enough to note those light-gray eyes and catch a chilling, measuring expression showing now and then for an instant in their depths.
@@ -384,7 +384,7 @@ Soon another man, dressed much like the first, but with a rust-brown cloak, came
 ===Chinese===
 不久，另一个穿着类似但披着锈棕色斗篷的男人走过来，身后拽着两头极不情愿的驴子，那两头畜生一看到死狼就惊恐地翻着白眼。两头驴的背上都用拧成绳的生皮捆扎着驮包。接着又来了一个男人，同样牵着两头驴。最后，一个穿着兽皮、脸颊和下巴上长着浓密胡须的男人出现了。他没有戴帽子，一头蓬乱的亚麻色头发在跪到死兽旁边时闪着灰白的光。他手里拿着一把刀刃灰暗的刀，开始以相当娴熟的技艺给狼剥皮。又有三对驮着沉重货物的驴子从现场走过，他才完成手头的活。最后，他把血淋淋的狼皮卷成一个捆包，踢了一脚被剥光皮的狼尸，然后轻快地跑着追上了正在远去的驮队。
 
-## II
+## II / 第二章
 
 ===Original===
 Ross, absorbed in the scene before him, was not prepared for the sudden and complete darkness which blotted out not only the action but the light in his own room as well.
@@ -822,7 +822,7 @@ Ross, finding it difficult to shake off the illusion which had held him entrance
 
 “今晚见。”男孩的嘴唇几乎没动，这是罗斯自己过去也掌握的把戏。是的，他今晚*会*见库尔特，或者只要有机会就去见。他要弄清楚，这个古怪的团体似乎决心保守的私人秘密到底是什么。
 
-## III
+## III / 第三章
 
 ===Original===
 Ross stood cautiously against the wall of his darkened room, his head turned toward the slightly open door. A slight shuffling sound had awakened him, and he was now as ready as a cat before her spring. But he did not hurl himself at the figure now easing the door farther open. He waited until the visitor was approaching the bunk before he slid along the wall, closing the door and putting his shoulders against it.
@@ -1178,7 +1178,7 @@ The light which had guided them was still on. Would reversing its process take h
 
 那盏引导他们的灯还亮着。逆转它的程序会把他带回基地吗？迷失在这无边的寒冷荒野中，他别无选择，只能再次踩下油门。
 
-## IV
+## IV / 第四章
 
 ===Original===
 Once again Ross sat waiting for others to decide his future. He was as outwardly composed as he had been in Judge Rawle's chambers, but inwardly he was far more apprehensive. Out in the wilderness of the polar night he had had no chance for escape. Heading away from Kurt's rendezvous, Ross had run straight into the search party from the base, had seen in action that mechanical hound that Kurt had said they would put on the fugitives' trail—the thing which would have gone on hunting them until its metal rusted into powder. Kurt's boasted immunity to that tracker had not been as good as he had believed, though it had won them a start.
@@ -1518,7 +1518,7 @@ He caught that glance Ashe shot at him, but he could not read its meaning. Annoy
 
 他捕捉到了阿什投来的那一瞥，却读不懂其中的含义。是恼怒？是不耐烦？他还满心疑惑时，对方已经猛地转身，留他独自一人了。
 
-## V
+## V / 第五章
 
 ===Original===
 He might have said yes, but that didn’t mean, Ross discovered, that he was to be shipped off at once to early Britain. Ashe’s "tomorrow" proved to be several days later. The cover was that of a Beaker trader, and Ross’s impersonation was checked again and again by experts, making sure that the last detail was correct and that no suspicion of a tribesman, no mistake on Ross’s part would betray him.
@@ -1896,7 +1896,7 @@ He turned back the way they had come, and Ross fell in beside him as the woman w
 
 他转身朝来时的路走去，罗斯跟在他身旁，那女人目送他们消失在视野中。
 
-## VI
+## VI / 第六章
 
 ===Original===
 "That bird of Lurgha's﻿—" said Ross, once they were out of sight of Cassca and Lal, "could it have been a plane?"
@@ -2216,7 +2216,7 @@ The tribesman did not try to struggle against Ross's hold, and Ross, gripping hi
 
 部落人没有试图挣脱罗斯的控制。罗斯抓着他的后颈，穿过一道灌木屏风来到一处凹地。幸好那里没有积水，因为麦克尼尔就躺在那个洼地的底部，双臂被紧紧反绑在身后，脚踝也绑在了一起，丝毫不顾他那条烧伤的腿的疼痛。
 
-## VII
+## VII / 第七章
 
 ===Original===
 Ross whirled the rope which had been meant to bring him down around Lal. He lashed the tribesman's arms tight to his body before he knelt to cut loose his fellow time traveler. Lal now huddled against the far wall of the cup, fear in every line of his small body. So apparent was this fear that Ross felt no satisfaction at turning the tables on him. Instead he felt increasingly uneasy.
@@ -2586,7 +2586,7 @@ Cassca paced back into the heart of the green tunnel, and Ross and McNeil came o
 她耸了耸肩，厚重的斗篷随之翻动。“该怎样便怎样，阿莎。现在走吧，任何人来此都不好。”
 卡斯卡走回绿色隧道的深处，罗斯和麦克尼尔从隐蔽处走出来。麦克尼尔面向她所指的方向。“东北方——“他若有所思地说，“波罗的海（Baltic）就在那个方向。”
 
-## VIII
+## VIII / 第八章
 
 ===Original===
 "… and that is about all." Ten days later Ashe, a dressing on his leg and a few of the pain lines smoothed from his face, sat on a bunk in the arctic time post nursing a mug of coffee in his hands and smiling, a little crookedly, at Nelson Millaird.
@@ -3074,7 +3074,7 @@ Perhaps because he was trying so hard, he noted the faint noise. His hand touche
 ===Chinese===
 “也许他们的运气和我们的要一起转了，“阿什说，示意罗斯牵驴上前。”我们绕过他们到河边去，以后再设法交易。但我确实想跟他们建立接触。”
 
-## IX
+## IX / 第九章
 
 ===Original===
 "Not to be too hopeful—" McNeil rubbed his arm across his hot face—"so far, so good." After kicking from his path some of the branches Ross had lopped from the trees they had been felling, he went to help his companion roll another small log up to a shelter which was no longer temporary. If there had been any eyes other than the woodland hunters' to spy upon them, they would have seen only the usual procedure of the Beaker traders, busily constructing one of their posts.
@@ -3502,7 +3502,7 @@ His unease grew stronger with every moment he watched, but it was the oddness he
 ===Chinese===
 他越看越不安，但困扰他的是那座城镇散发出的怪异气息，而非自己身处危险的任何预警。他正跪起身想要看得更清楚，一条绳索毫无征兆地破空飞来，狠狠一收便勒住了他的胸口，不仅挤出了他肺里的空气，还将他的双臂紧紧箍在了身侧。
 
-## X
+## X / 第十章
 
 ===Original===
 Having been cuffed and battered into submission more quickly than would have been possible three weeks earlier, Murdock now stood sullenly surveying the man who, though he dressed like a Beaker trader, persisted in using a language Ross did not know.
@@ -3810,7 +3810,7 @@ Finally, they went down a narrow room filled with bulky metal objects of bright 
 ===Chinese===
 最后，他们进入了一个狭窄的房间，里面堆满了亮猩红色或紫色的笨重金属物件，散发着诡异的光泽，上面装着环绕彩虹全部色彩的杆状物。这里有一扇圆形的门，当一个看守双手用力拉开它时，灌进来的寒气如同一股冰冷的呼吸，碰到裸露的皮肤便灼烧般刺痛。
 
-## XI
+## XI / 第十一章
 
 ===Original===
 It took Ross a while to learn that the dirty-white walls of this tunnel which were almost entirely opaque, with dark objects showing dimly through them here and there, were of solid ice. A black wire was hooked overhead and at regular intervals hung with lights which did nothing to break the sensation of glacial cold about them.
@@ -4036,7 +4036,7 @@ Ross sat down in one of the uncomfortable seats to think and thus avoided immedi
 ===Chinese===
 罗斯在一张不舒服的座椅上坐下来思考，因此躲过了一场即刻的灾难，因为楼梯上传来靴子的敲击声，他被遮挡住了。一个攀爬者——也许两个——正在上行，而控制舱没有其他出口。
 
-## XII
+## XII / 第十二章
 ===Original===
 Ross dropped from the web-slung chair to the floor and made himself as small as possible under the platform at the front of the cabin. Here, where there was a smaller control board and two seats placed closely together, the odd, unpleasant odor clung and became stronger to Ross’s senses as he waited tensely for the climbers to appear. Though he had searched, there was nothing in sight even faintly resembling a weapon. In a last desperate bid for freedom he crept back to the stairwell.
 
@@ -4349,7 +4349,7 @@ There was a distant boom, hollow and thunderous. Underneath and around them the 
 ===Chinese===
 远处传来一声轰鸣，沉闷如雷。在他们脚下和周围，房间的地板、墙壁和天花板都在移动，仿佛它们已从冰层的镶嵌中被撬了出来，正被某个不耐烦的巨人的拇指和食指翻来拨去。
 
-## XIII
+## XIII / 第十三章
 
 ===Original===
 Ross swayed against a guard, was fended off, and bounced against the wall as the man shouted words Ross could not understand. A determined roar from the leader brought a semblance of order, but it was plain that they had not been expecting this. Ross was hustled out of the room back to his cell. His guards were opening the cell door when a second shock was felt and he was thrust into safekeeping with no ceremony.
@@ -4699,7 +4699,7 @@ The proposal sounded impossible to Ross, but so many impossible things had happe
 
 这个提议听起来不可能实现，但近来发生了太多不可能的事，罗斯愿意跟着这个念头走——只要他还走得动。他又抓了几把雪塞进嘴里，然后追上已经走远的麦克尼尔。
 
-## XIV
+## XIV / 第十四章
 
 ===Original===
 "… that's my half of it. The rest of it you know." Ross held his hands close to the small fire sheltered in the pit he had helped dig and flexed his cold-numbed fingers in the warmth.
@@ -5029,7 +5029,7 @@ Ross heard a confused murmur of voices broken by the clamor of the dogs. Then th
 
 罗斯听到一片混乱的低语声，被狗的喧闹打断。接着火把被举高，离开了刺痛他双眼的视线。他看到上方一个模糊的身影打了一下狗，转身走开，叫猎犬跟上。狗不情愿地、仍然吠叫着跟着走了。罗斯轻轻抽泣了一声，无力地瘫倒在树根那不舒服的网中，仍然没有被发现。
 
-## XV
+## XV / 第十五章
 ===Original===
 It was such a small thing, a tag of ragged stuff looped about a length of splintered sapling. Ross climbed stiffly over the welter of drift caught on the sand spit and pulled it loose, recognizing the string even before he touched it. That square knot was of McNeil’s tying, and as Murdock sat down weakly in the sand and mud, nervously fingering the twisted cord, staring vacantly at the river, his last small hope died. The raft must have broken up, and neither Ashe nor McNeil could have survived the ultimate disaster.
 
@@ -5438,7 +5438,7 @@ Fingers clawed viciously at his eyes, and Ross did what he had never thought to 
 ===Chinese===
 手指凶狠地抠向他的眼睛，罗斯做出了他从未在任何打斗中想到过的事——他像狼一样猛地咬了下去，牙齿陷入皮肉，同时抬起膝盖，狠狠撞进在他身上扭动的躯体。一股灼热的气息喷在他脸上，罗斯耗尽最后几丝力气，挣脱了对方松开的钳制。他挣扎着单膝跪起。恩纳尔也跪着，像一头准备扑击的四足野兽一样蹲伏着。罗斯孤注一掷，押上最后的赌注。他双手紧扣，尽可能高地举起，然后猛击在对方的后颈上。恩纳尔向前扑倒在尘土里，几秒钟后，罗斯也倒在他身边。
 
-## XVI
+## XVI / 第十六章
 
 ===Original===
 Murdock lay on his back, gazing up at the laced hides which stretched to make the tent roofing. Having been battered just enough to feel all one aching bruise, Ross had lost interest in the future. Only the present mattered, and it was a dark one. He might have fought Ennar to a standstill, but in the eyes of the horsemen he had also been beaten, and he had not impressed them as he had hoped. That he still lived was a minor wonder, but he deduced that he continued to breathe only because they wanted to exchange him for the reward offered by the aliens from out of time, an unpleasant prospect to contemplate.
@@ -5742,7 +5742,7 @@ He did not touch Ross, but there was no doubt in Ross's mind that he meant every
 
 他没有碰罗斯，但罗斯心中毫不怀疑他说的每一个字都是认真的。
 
-## XVII
+## XVII / 第十七章
 
 ===Original===
 The preparations for Foscar's funeral went on through the night. A wooden structure, made up of tied fagots dragged in from the woodland, grew taller beyond the big tribal camp. The constant crooning wail of the women in the tents produced a minor murmur of sound, enough to drive a man to the edge of madness. Ross had been left under guard where he could watch it all, a refinement of torture which he would earlier have believed too subtle for Ennar. Though the older men carried minor commands among the horsemen, because Ennar was the closest of blood kin among the adult males, he was in charge of the coming ceremony.
@@ -6074,7 +6074,7 @@ The blow was not physical, but came instead as a tearing, red pain in his head, 
 ===Chinese===
 这一击并非来自肉体，而是一阵撕裂般的、猩红的剧痛在他脑中炸开，压力如此可怕，他无法动弹。他立刻知道，那终极的危险此刻正潜伏在他身后。
 
-## XVIII
+## XVIII / 第十八章
 
 ===Original===
 Ross fought to break that hold, to turn his head, to face the peril which crept upon him now. Unlike anything he had ever met before in his short lifetime, it could only have come from some alien source. This strange encounter was a battle of will against will! The same rebellion against authority which had ruled his boyhood, which had pushed him into the orbit of the project, stiffened him to meet this attack.

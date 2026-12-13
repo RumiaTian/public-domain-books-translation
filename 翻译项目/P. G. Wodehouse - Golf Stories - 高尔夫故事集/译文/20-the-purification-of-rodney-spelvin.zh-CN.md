@@ -197,9 +197,6 @@ The story which I am about to relate (said the Oldest Member) begins at a time w
 
 ===Chinese===
 我要讲的这个故事（老会员说道），始于简和威廉结婚约莫七年的当口。简的差点是十一，威廉的是十二，他们的小儿子布雷德·瓦尔登刚过完六岁生日。
-
----
-
 ===Original===
 Ever since that dreadful time, two years before, when, lured by the glamour of Rodney Spelvin, she had taken a studio in the artistic quarter, dropped her golf, and practically learned to play the ukelele, Jane had been unremitting in her efforts to be a good mother and to bring up her son on the strictest principles. And, in order that his growing mind might have every chance, she had invited William’s younger sister, Anastatia, to spend a week or two with them and put the child right on the true functions of the mashie. For Anastatia had reached the semifinals of the last Ladies’ Open Championship and, unlike many excellent players, had the knack of teaching.
 
@@ -402,7 +399,7 @@ Remorse gnawed at Jane’s vitals. She had never deceived William before. She ki
 “Rodney?” she said, and held her breath, fearful at this breaking of a two years’ silence and yet loath to hear another strange voice say “Wadnumjerwant?” “Is that you, Rodney?”
 
 ===Chinese===
-“罗德尼？”她说，屏住了呼吸，既惴惴于就这样打破两年的沉默，又生怕听见另一个陌生嗓音说“娃找你有啥事？”（Wadnumjerwant?）“是你吗，罗德尼？”
+“罗德尼？”她说，屏住了呼吸，既惴惴于就这样打破两年的沉默，又生怕听见另一个陌生嗓音说“您要几号啊？”（Wadnumjerwant?）“是你吗，罗德尼？”
 
 ===Original===
 “Yes. Who is that?”
@@ -445,9 +442,6 @@ The impression came to Jane, when she entered the lobby of the restaurant and sa
 
 ===Chinese===
 简走进餐馆门厅、望见等候的罗德尼·斯佩尔文时，得到一个印象：他跟她记忆中的那个罗德尼不知怎么有些不同了。他那张英俊的脸上有了一种更深沉、更若有所思的表情，仿佛经历过某种使人格升华的事。
-
----
-
 ===Original===
 “Well, here I am,” she said, going to him and affecting a jauntiness which she did not feel.
 
@@ -609,9 +603,6 @@ Jane was reading in the drawing-room when William reached home that night.
 
 ===Chinese===
 那天夜里威廉到家时，简正在客厅里看书。
-
----
-
 ===Original===
 “Had a nice day?” asked William.
 
@@ -689,9 +680,6 @@ There is nothing sadder in this life than the spectacle of a husband and wife wi
 
 ===Chinese===
 人世间再没有比一对差点几乎一模一样的夫妻渐行渐远更可悲的景象了；而无谓地在这景象上流连，在我看来未免有食尸鬼气。所以，我无意用这对昔日理想眷属之间裂缝逐时加宽的详细描述来烦扰诸位。只需说一句：上面那段谈话过后不出几天，这个幸福家庭的整个气氛就彻底变了。星期二，威廉推掉了上午那一轮，借口答应了彼得·威拉德（Peter Willard）一场比赛，简说真遗憾！星期二下午，威廉说头疼，简说那不是太糟了吗。星期三早晨，威廉说他腰疼，简——她敏感的感情此刻已深受创伤——说哦，是吗？自那以后，两人达成心照不宣的默契：再也不一起打球了。
-
----
-
 ===Original===
 Also, they began to avoid one another in the house. Jane would sit in the drawing-room, while William retired down the passage to his den. In short, if you had added a couple of icons and a photograph of Trotsky, you would have had a mise-en-scène which would have fitted a Russian novel like the paper on the wall.
 
@@ -877,9 +865,6 @@ Anastatia came back from her visit late that night. She took her letter, and rea
 
 ===Chinese===
 那天夜里很晚，阿纳斯塔西娅才做客回来。她取走那封信，读了，未加任何评论。第二天早晨吃早饭时，她说她那天不得不进城。
-
----
-
 ===Original===
 “I want to see my dressmaker,” she said.
 
@@ -975,9 +960,6 @@ So Jane had a quiet little woman’s lunch at a confectioner’s alone with Anas
 
 ===Chinese===
 于是简独自陪着阿纳斯塔西娅，在一家糖果点心店里吃了一顿安安静静的女人家小午饭。简点了牛舌生菜三明治、两块蛋白杏仁饼、棉花糖、姜汁汽水和可可；阿纳斯塔西娅点了掼奶油菠萝块、甜菜填番茄、三根莳萝腌黄瓜、一份树莓坚果圣代和热巧克力。而在把这些垃圾吃食塞下肚的当口，她们照女人惯常的样子兴致勃勃地聊着，唯独不聊真正占据她们心思的那个话题。阿纳斯塔西娅起身道别、临走又提了一句裁缝时，简为现代姑娘堕入的欺瞒之深而战栗。
-
----
-
 ===Original===
 It was now about a quarter to three, so Jane had an hour to kill before going to the rendezvous. She wandered about the streets, and never had time appeared to her to pass so slowly, never had a city been so congested with hard-eyed and suspicious citizens. Every second person she met seemed to glare at her as if he or she had guessed her secret.
 
@@ -1373,9 +1355,6 @@ William was silent and thoughtful for a few moments.
 
 ===Chinese===
 威廉沉默而深思了片刻。
-
----
-
 ===Original===
 “It all sounds very nice and plausible,” he said, “but there’s just one thing wrong. I’m not a very clever sort of bird, but I can see where your story slips up. If what you say is true, where is Anastatia?”
 
@@ -1506,7 +1485,7 @@ William was standing there, a menacing figure. The two detectives had left the a
 “I don’t get it,” he said. “Why is it wrong to hold the dam’ thing tight?” He looked up and perceived his visitors. “Ah, Bates,” he said, absently. He turned to Anastatia again. “I should have thought that the tighter you held it, the more force you would get into the shot.”
 
 ===Chinese===
-“我不明白，”他说，“攥紧这该死的东西怎么就不对了？”他抬起头，看见了来访的众人。“啊，贝茨，”他心不在焉地说。他又转向阿纳斯塔西娅。“我本该想到，攥得越紧，你往击球里灌的力道就越大。”
+“我不明白，”他说，“攥紧这该死的东西怎么就不对了？”他抬起头，看见了来访的众人。“啊，贝茨，”他心不在焉地说。他又转向阿纳斯塔西娅。“我原以为，攥得越紧，你往击球里灌的力道就越大。”
 
 ===Original===
 “But don’t you see, you poor zimp,” replied Anastatia, “that you’ve got to keep the ball straight. If you grip the shaft as if you were a drowning man clutching at a straw and keep your fingers under like that, you’ll pull like the dickens and probably land out of bounds or in the rough. What’s the good of getting force into the shot if the ball goes in the wrong direction, you cloth-headed goof?”
@@ -1633,9 +1612,6 @@ Rodney Spelvin drew himself up, and in spite of her loathing for his villainy Ja
 
 ===Chinese===
 罗德尼·斯佩尔文挺直了身子；简尽管厌恶他的恶行，仍不禁感到他这一立，身影是何等高贵而浪漫。他脸色苍白，声音却不见颤抖。
-
----
-
 ===Original===
 “You are right,” he said. “I am not a golfer. But with the help of this splendid girl here, I hope humbly to be one some day. Ah, I know what you are going to say,” he went on, raising a hand. “You are about to ask how a man who has wasted his life as I have done can dare to entertain the mad dream of ever acquiring a decent handicap. But never forget,” proceeded Rodney, in a low, quivering voice, “that Walter J. Travis was nearly forty before he touched a club, and a few years later he won the British Amateur.”
 
@@ -1845,9 +1821,6 @@ Their hands met in a brotherly clasp.
 
 ===Chinese===
 “就这样，”老会员总结道，“皆大欢喜。威廉·贝茨、简·帕卡德和罗德尼·斯佩尔文这几番颠簸于风浪的生命，终于平平安安驶进了港湾。在随后举行的婚礼上，威廉与简送的贺礼——一整套高尔夫行头，包括八打新球、一顶布帽和一双钉鞋——在招待会上观礼的宾客无不称羡。
-
----
-
 ===Original===
 “From that time forward the four of them have been inseparable. Rodney and Anastatia took a little cottage close to that of William and Jane, and rarely does a day pass without a close foursome between the two couples. William and Jane being steady tens and Anastatia scratch and Rodney a persevering eighteen, it makes an ideal match.”
 
@@ -1883,5 +1856,3 @@ Their hands met in a brotherly clasp.
 
 ===Chinese===
 “我要讲的这个故事”（老会员说道）“始于这样一个时期——”
-
----

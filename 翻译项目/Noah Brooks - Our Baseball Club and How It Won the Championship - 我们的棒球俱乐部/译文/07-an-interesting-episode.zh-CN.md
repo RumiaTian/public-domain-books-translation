@@ -1,4 +1,4 @@
-## VI An Interesting Episode / 六 一段有趣的插曲
+## VI An Interesting Episode / 第六章 一段有趣的插曲
 
 ===Original===
 Although the stock of the Catalpa Baseball Club was divided among many shareholders in the town of Catalpa, it was evident that the mere holding, or non-holding, of shares made no difference with those who were engaged in the active duties of playing. To be sure, the nine had not yet begun their summer campaign. The first of April was early enough for the beginning of outdoor practice, and active work in the field would not open until the first of May; but enough had been done, in the preliminary organization and preparing for the summer's work, to test the temper of the members of the club. It was not a purely businesslike venture into which these young men had gone for the purpose of making capital or money for themselves. They were burning to retrieve the reputation of "Old Catalpa" as they called their town, albeit it was one of the youngest in Northern Illinois.

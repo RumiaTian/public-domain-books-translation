@@ -328,7 +328,7 @@ As soon as the meal was finished and the reckoning paid, we trooped out of Wine 
 “Some two years ago, Jeffrey Blackmore executed a will by which he made his nephew Stephen his executor and sole legatee; and a few months later he added a codicil giving two hundred and fifty pounds to his brother John.”
 
 ===Chinese===
-“大约两年前，杰弗里·布莱克莫尔立下一份遗嘱，指定他的侄子斯蒂芬为遗嘱执行人兼唯一受遗赠人；数月之后，又添了一纸遗嘱附录（codicil），赠他兄弟约翰二百五十镑。
+“大约两年前，杰弗里·布莱克莫尔立下一份遗嘱，指定他的侄子斯蒂芬为遗嘱执行人兼唯一受遗赠人；数月之后，又添了一纸遗嘱附录（codicil），赠他兄弟约翰二百五十镑。”
 
 ===Original===
 “What was the value of the estate?” Thorndyke asked.

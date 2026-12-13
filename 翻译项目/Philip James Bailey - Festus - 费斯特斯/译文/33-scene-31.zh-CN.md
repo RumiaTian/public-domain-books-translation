@@ -1,4 +1,4 @@
-## Scene XXXI / 第三十一章
+## Scene XXXI / 第三十一幕
 ===Original===
 
 Scene﻿—The skies.

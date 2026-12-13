@@ -56,8 +56,6 @@ From a plump billfold the man drew a clipping and waved it toward his seat mate.
 
 「不明白你怎么帮得上忙？很简单，费瑟斯通上尉。我需要飞行员。可惜战争把大多数飞行员都消耗掉了。能联系上您这样的一位，算是我的运气——」
 
----
-
 ===Original===
 And it was as simple as that. But Garin didn’t really believe that it was more than a dream until they touched the glacial shores of the polar continent some months later. As they brought ashore the three large planes, he began to wonder at the driving motive behind Farson’s vague plans.
 
@@ -67,8 +65,6 @@ When the supply ship sailed, not to return for a year, Farson called them togeth
 事情就这么简单。可直到几个月后船队抵达极地大陆的冰岸，加林才真正相信这不只是一场梦。当他们把三架大型飞机运上岸时，他开始暗自揣摩：法尔森那套语焉不详的计划背后，究竟藏着什么执念。
 
 补给船启航离去——一年之内不会再回来——法尔森把众人召集到一起。队伍里有三名飞行员，全是打过仗的老兵；还有两名工程师，醒着的大半时间都埋首在法尔森拿出来的地图里。
-
----
 
 ===Original===
 “Tomorrow,” the leader glanced from face to face, “we start inland. Here—” On a map spread before him he indicated a line marked in purple.
@@ -157,8 +153,6 @@ On the ship hurtled through the thickening mist. He lost sight of Farson’s pla
 陡然间，加林察觉自己已不是孤身一人。在他身后空荡荡的机舱里，有个东西——另一种智慧，一股掂量着他的力量。他拼命抗拒——连这念头本身也抗拒。可是，经过仿佛漫长得骇人的一瞬，那东西端详够了，便夺取了控制权。他的手脚仍在操纵飞机，可驾驶飞机的是*它*！
 
 飞机继续在愈来愈浓的雾中狂飙。法尔森的飞机从他视野里消失了。尽管他仍在对抗那股压倒自己意志的力量，挣扎却越来越微弱。接着，一道命令传来：俯冲，扎进紫色雾霭黑暗的中心。
-
----
 
 ===Original===
 Down they whirled. Once, as the haze opened, Garin caught a glimpse of tortured gray rock seamed with yellow. Farson had been right: here the ice crust was broken.
@@ -449,8 +443,6 @@ The mirror misted and then he was looking, as if through a window, into a room w
 镜面泛起薄雾，随即，他仿佛隔着一扇窗，望进一间四壁与穹顶皆由玫瑰石英砌成的屋子。地上铺着厚厚的银红双色地毯，正中一大堆软垫拼成一张矮榻。
 
 「这是光之女的内室。」塞拉说道。
-
----
 
 ===Original===
 A circular panel in the wall opened and a woman slipped through. She was very young, little more than a girl. There were happy curves in her full crimson lips, joyous lights in her violet eyes.
@@ -2119,8 +2111,6 @@ Dandtan’s face was livid, and his hands, resting on the table, trembled. One b
 「而我竟要下令处死你。」丹德坦从干涩的唇间挤出的低语沙哑不堪。「加林，我们都以为你知道了——知道之后，才拒绝了她。」
 
 「知道什么？」
-
----
 
 ===Original===
 “That I am Thran’s son—and Thrala’s brother.”

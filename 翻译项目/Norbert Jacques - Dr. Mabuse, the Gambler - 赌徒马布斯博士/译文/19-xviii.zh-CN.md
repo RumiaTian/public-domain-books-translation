@@ -126,8 +126,6 @@ Perhaps it only wanted to keep between them and Switzerland. The searchlights fr
 
 也许它只想卡在他们与瑞士之间。两艘追艇的探照光在马布斯的艇上方交会。天边已隐隐透出最初的曙色。他们背后传来了枪声。其中一艘艇此刻跟进了他们的尾流，但落后一小段距离。两艘追艇彼此打着摩尔斯信号。
 
----
-
 ===Original===
 For a time George steered a zigzag course, the vehicle swaying hither and thither with the constantly changing displacement of the rudder. George wanted to make it appear that he was trying to break through to the Swiss shore, but he, too, was excited by the searchlights. He did not succeed in getting out of their glare for more than a few moments at a time. The boat which was astern only went so slowly now because it was solely concerned with keeping them under view and cutting off their retreat to the German shore. The Morse signals used were secret ones, and neither Mabuse nor George could make them out although, through their frequent trips by water, they were fairly well acquainted with such things.
 
@@ -218,8 +216,6 @@ The inspector said to himself, “Thank God, we have caught him at last, and in 
 
 督察暗自念叨：“感谢上帝，我们总算抓到他了，还正穿着他那身警服！感谢上帝！”
 
----
-
 ===Original===
 At five o’clock that morning Wenk left Munich in a hydroplane, landing two hours later at Schachen. He flew up the stairs of the Villa Elise to reach the room where the imprisoned robber-king was waiting﻿ ﻿… waiting for *him*, the conqueror!
 
@@ -237,8 +233,6 @@ Wenk, jubilant, victorious, and intoxicated with success, entered the room and s
 文克欢欣鼓舞、大获全胜、陶醉在成功里，走进房间，看见那个穿警服的人被牢牢捆在椅子上。
 
 “他在哪儿？”他问。
-
----
 
 ===Original===
 “There﻿ ﻿… on that chair!”

@@ -330,7 +330,7 @@ They rode under the gloomy archway and the jagged teeth of the portcullis, acros
 
 行至宫门前，法奇诺抬起眼，恰与上方窗口公爵投下的目光撞个正着。那眼神中透出的森然恶意，瞬间将他心头方才升起的暖意浇了个透凉。他更瞥见吉安·玛丽亚肩头后面，德拉托雷那张黝黑阴鸷的面孔也正探头张望。
 
-众人策马穿过幽暗的拱门洞与吊闸门森然如锯齿的铁栅，横穿阿伦戈庭院，转入圣哥达庭院。一行人在此勒马停驻；这时，一位米兰贵族绅士——素属归尔甫派的阿利普兰迪（Aliprandi）家族成员——竟抢步上前，亲自替吉伯林派的守护者法奇诺扶住了马镫。
+众人策马穿过幽暗的拱门洞与吊闸门森然如锯齿的铁栅，横穿阿伦戈庭院，转入圣哥达庭院。一行人在此勒马停驻；这时，一位米兰贵族绅士——素属圭尔夫派的阿利普兰迪（Aliprandi）家族成员——竟抢步上前，亲自替吉伯林派的守护者法奇诺扶住了马镫。
 
 ===Original===
 Facino went in his turn to assist his Countess to alight. She leaned on his arm more heavily than was necessary. She raised her eyes to his, and he saw that they were aswim in tears. In a subdued but none the less vehement voice she spoke to him.

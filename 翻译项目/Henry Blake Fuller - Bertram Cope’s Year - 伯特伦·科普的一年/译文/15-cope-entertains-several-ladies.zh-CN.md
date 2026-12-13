@@ -8,9 +8,10 @@ Randolph did not meet this relative, but he heard about her; and her coming, as 
 The one who met Aunt Harriet was Medora Phillips, and the meeting was brief. Medora had heard from Amy Leffingwell of Cope’s absence from his classroom. She herself became concerned; she felt more or less responsible and possibly a bit conscience-stricken. “Next time,” she said, “I shall try to have the ventilation right; and I think that, after this, I shall keep to birch beer.”
 
 ===Chinese===
+
 科普（Cope）先前那个托词——说是有位亲戚要来探望——未必全然出于真心，不过一星期上下，这托词竟得到了事实的切实佐证：果真来了位亲戚。是位姑妈——他父亲的姐妹——她是应一位忧心的房东太太之请而来的。这位房东太太被一个恹恹无力的年轻人弄得焦灼不安：他告了课假，往后恐怕需要人照料，远非她那点可怜的闲暇余裕所能应付；她甚至提议，趁他眼下还挪得动、去得起，索性先进医院去。科普虽说打算不久便离开她，可要他走得这么快，也未免不合他的心意；于是哈丽雅特姑妈（Aunt Harriet）从弗里福德（Freeford）赶来，看看情形如何，必要时搭上一把手。她以临时房客的价钱在一间空屋里歇了两夜；好不容易才获准在厨房里为他调制他所谓的「汤汤水水」；也有工夫让自己放了心：毕竟没有什么大不了的毛病。
 
-伦道夫（Randolph）没有见到这位亲戚，只是听说了她；她作为家族的一位代表前来，越发帮他补足了心目中那幅小镇人家 *res angusta*（家计窘迫）的图景：一位父亲被事务所或仓库拴得死死的——不管是他自己的还是别人的；一个妹妹圈在教室里；一位母亲觉得家常事务的种种要求太过严苛，连进一趟城三个钟头也匀不出来；还有一个兄弟——这个人物，是伦道夫凭着一副活跃的想象，外加一股打定主意不肯让这一家子任何一位经受当面结识之考验的执念，全然凭空添上的——这兄弟说不定正在外头什么地方「跑码头」呢。
+伦道夫（Randolph）没有见到这位亲戚，只是听说了她；她作为家族的一位代表前来，越发帮他补足了心目中那幅小镇人家 *res angusta*（家计窘迫）的图景：一位父亲被事务所或仓库拴得死死的——不管是他自己的还是别人的；一位姐妹圈在教室里；一位母亲觉得家常事务的种种要求太过严苛，连进一趟城三个钟头也匀不出来；还有一个兄弟——这个人物，是伦道夫凭着一副活跃的想象，外加一股打定主意不肯让这一家子任何一位经受当面结识之考验的执念，全然凭空添上的——这兄弟说不定正在外头什么地方「跑码头」呢。
 
 见到哈丽雅特姑妈的是梅多拉·菲利普斯（Medora Phillips），会面很简短。梅多拉已从艾米·莱芬韦尔（Amy Leffingwell）那里听说科普缺课的事。她自己也不免挂起心来；她自觉多少有些责任，说不定还有几分良心不安。「下一回，」她说，「我可得把通风弄妥帖；而且我想，经过这一遭，我就只喝桦树啤酒了。」
 
@@ -76,7 +77,8 @@ To Amy Leffingwell he seemed pale, and she felt him as glad to sit down at once 
 “That’s very nice of you,” he rejoined, flattered. “But within a couple of months,” he went on, with a lowered voice and an eye on the parlor door, “I shall be living in a different place and in quite a different way. Until then.…” He shrugged. His shrug was meant to include the scanty, unpretending furnishings of the room, and also the rough casual fare provided by many houses of entertainment out of present sight.
 
 ===Chinese===
-科普得了通报，便裹着一件浴衣下楼来——他把浴衣权当晨衣使。他一阵风似的奔下楼梯，到客厅门口绽出一个热切的微笑，握手也握得格外用力。「多谢两位光来看我，」他对菲利普斯太太（Mrs. Phillips）说。「多谢两位光来看我，」他又对艾米·莱芬韦尔说了一遍。
+
+科普得了通报，便裹着一件浴衣下楼来——他把浴衣权当晨衣使。他一阵风似的奔下楼梯，到客厅门口绽出一个热切的微笑，握手也握得格外用力。「多谢两位来看我，」他对菲利普斯太太（Mrs. Phillips）说。「多谢两位来看我，」他又对艾米·莱芬韦尔说了一遍。
 
 得，他可是已经站起来了。没机会满怀焦虑地去摸一摸病榻上可怜男孩的额头了，也没机会问一问窗子开得对不对、想不想呷一口水了。人生的小小失意……！
 
@@ -98,7 +100,8 @@ Amy Leffingwell tempered her look of general commiseration with a slight lapse i
 “Do you know,” said Cope, with a sort of embarrassed laugh, “I feel as if I were letting myself become the focus of interest. Oughtn’t I to do something to make the talk less personal?”
 
 ===Chinese===
-「我简直想干脆把你自己收留到我家来，」梅多拉大胆宣称。
+
+「我简直想干脆亲自把你收留到我家来，」梅多拉大胆宣称。
 
 「那更是太太您的好心了，」他毫不迟疑地说，笑容又添了几分。「不过我正走着上坡路呢，用不了多久，事事都会顺遂得像丝绸一样溜滑。假期我要回家过上十天；往后呢，就是新格局了。」
 
@@ -364,8 +367,9 @@ He picked up his pen for a fresh paragraph.
 “B.”
 
 ===Chinese===
+
 他提起笔来，续写新的一段。
 
-> 「新寄到的照片——添在我原有的那些上头——来得正凑巧。方才还帮我招待了两位来客呢。今天这一带女人简直多得成灾：佩克太太（Mrs. Peck），比平日更是忙得团团转；一位家里来的姑妈，带着行李动身了——行李带得比需要的还多；再有就是刚走的那两位。这一切害得我直想上场去赛一场田径、或打一场球——不过照我眼下这副样子，哪一样恐怕也撑不过两分钟。来访的那位太太是菲利普斯太太。我想不妨让她知道知道你要来的事。当然，她家早已把你邀了个十足十。翻翻旧歌本，看能不能找着《左舷值班》。要是假期*之前*就能抽开身，就先到我这边来，然后同我一道回弗里福德过圣诞。我这几日有过几段相当阴郁的时辰，比以往任何时候都更想念你。我曾在大学一位董事的一臂之遥之内（他如今*多半*能给我安插个位置了！）——不过这究竟能指望上多少——若说指望得上什么的话——我可说不准。你自己现身吧——那自有帮助。
+> 「新寄到的照片——添在我原有的那些上头——来得正凑巧。方才还帮我招待了两位来客呢。今天这一带女人简直多得成灾：佩克太太（Mrs. Peck），比平日更是忙得团团转；一位家里来的姑妈，带着行李动身了——行李带得比需要的还多；再有就是刚走的那两位。这一切害得我直想上场去赛一场田径、或打一场球——不过照我眼下这副样子，哪一样恐怕也撑不过两分钟。来访的那位太太是菲利普斯太太。我想不妨让她知道知道你要来的事。当然，她家早已把你邀了个十足十。翻翻旧歌本，看能不能找着《左舷值班》。要是假期*之前*就能抽开身，就先到我这边来，然后同我一道回弗里福德过圣诞。我这几日有过几段相当阴郁的时辰，比以往任何时候都更想念你。我曾在大学一位校董的一臂之遥之内（他如今*多半*能认得我了！）——不过这究竟能指望上多少——若说指望得上什么的话——我可说不准。你自己现身吧——那自有帮助。
 
 「B.」

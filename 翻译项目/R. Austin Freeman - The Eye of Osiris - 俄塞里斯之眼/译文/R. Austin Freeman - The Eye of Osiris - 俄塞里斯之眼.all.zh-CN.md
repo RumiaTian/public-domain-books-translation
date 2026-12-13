@@ -848,7 +848,7 @@ I turned swiftly and rather fiercely, and looked into the face of my old friend 
 “My dear fellow,” said Jervis, “Thorndyke never forgets a likely case. He is a sort of medico-legal camel. He gulps down the raw facts from the newspapers or elsewhere, and then, in his leisure moments, he calmly regurgitates them and has a quiet chew at them. It is a quaint habit. A case crops up in the papers or in one of the courts, and Thorndyke swallows it whole. Then it lapses and everyone forgets it. A year or two later it crops up in a new form, and, to your astonishment, you find that Thorndyke has got it all cut and dried. He has been ruminating on it periodically in the interval.
 
 ===Chinese===
-“亲爱的伙计，”杰维斯说，“凡是日后可能有点苗头的案子，桑代克从来不忘。他算得上一头法医学的骆驼。他把报纸上或别处的生料事实囫囵吞下，然后到了闲暇时分，再从容不迫地反刍上来，慢慢咀嚼一番。这是个古怪的习惯。一件案子在报上或某个法院里冒了头，桑代克便把它整个儿吞了下去。随后案子沉寂下去，人人都把它忘了。一两年后它换了个面目重新冒头，你会惊讶地发现，桑代克早已把一切料理得妥妥帖帖。原来这段空当里，他一直在周期性地对它反刍呢。
+“亲爱的伙计，”杰维斯说，“凡是日后可能有点苗头的案子，桑代克从来不忘。他算得上一头法医学的骆驼。他把报纸上或别处的生料事实囫囵吞下，然后到了闲暇时分，再从容不迫地反刍上来，慢慢咀嚼一番。这是个古怪的习惯。一件案子在报上或某个法院里冒了头，桑代克便把它整个儿吞了下去。随后案子沉寂下去，人人都把它忘了。一两年后它换了个面目重新冒头，你会惊讶地发现，桑代克早已把一切料理得妥妥帖帖。原来这段空当里，他一直在周期性地对它反刍呢。”
 
 ===Original===
 “You notice,” said Thorndyke, “that my learned friend is pleased to indulge in mixed metaphors. But his statement is substantially true, though obscurely worded. You must tell us more about the Bellinghams when we have fortified you with a cup of tea.”
@@ -932,7 +932,7 @@ The little man smiled a quaint, crinkly smile of gratification as he explained:
 “That is awkward for him if the other interested parties have. There will probably be legal proceedings of some kind, and as the law takes no account of poverty, he is likely to go to the wall. He ought to have advice of some sort.”
 
 ===Chinese===
-“如果其他的利害当事人手头有钱，那他就被动了。这案子多半会闹出某种法律程序，而法律是不管穷人死活的，他多半要吃败仗。他总该得到某种出主意的行家才是。”
+“如果其他的利害当事人手头有钱，那他就被动了。这案子多半会闹出某种法律程序，而法律是不管穷人死活的，他多半要吃败仗。他总该找人出出主意才是。”
 
 ===Original===
 “I don’t see how he is to get it,” said I.
@@ -1288,7 +1288,7 @@ Half-past eight found me ascending the great, dim staircase of the house in Nevi
 Mr. Bellingham chuckled grimly. “You make me feel like a microbe,” he said. “However, if you would care to take a peep at me through your microscope, I will crawl on to the stage for your inspection, though it is not *my* actions that furnish the materials for your psychological studies. It is my poor brother who is the *Deus ex machina*, who, from his unknown grave, as I fear, pulls the strings of this infernal puppet-show.”
 
 ===Chinese===
-贝林厄姆先生苦笑了一声。“您让我觉得自己像只微生物，”他说，“不过，您既然肯透过显微镜窥我一眼，我就自己爬上载物台听凭检验吧——只是为您的心理研究供给材料的，并不是*我*的行止。那*Deus ex machina*（解围之神）的角色，是由我那可怜的哥哥充当的——他，我恐怕，正从那座无人知晓的坟墓里，牵动着这出可恶傀儡戏的提线。”
+贝林厄姆先生苦笑了一声。“您让我觉得自己像只微生物，”他说，“不过，您既然肯透过显微镜窥我一眼，我就自己爬上载物台听凭检验吧——只是为您的心理研究供给材料的，并不是*我*的行止。那“解围之神”（*Deus ex machina*）的角色，是由我那可怜的哥哥充当的——他，我恐怕，正从那座无人知晓的坟墓里，牵动着这出可恶傀儡戏的提线。”
 
 ===Original===
 He paused and for a space gazed thoughtfully into the grate as if he had forgotten my presence. At length he looked up and resumed:
@@ -2178,7 +2178,7 @@ The statement lacked anatomical precision and merely excluded the domain of the 
 This picturesque description of her sensations﻿—not wholly inconsistent with her figure﻿—gave the clue to Mrs. Jablett’s sufferings. Resisting a frivolous impulse to reassure her as to the elasticity of the human integument, I considered her case in exhaustive detail, coasting delicately round the subject of “unsweetened” and finally sent her away, revived in spirits and grasping a bottle of *Mist. Sodae cum Bismutho* from Barnard’s big stock-jar. Then I went back to investigate the Horrible Discovery; but before I could open the paper, another patient arrived (*Impetigo contagiosa*, this time, affecting the “wide and arched-front sublime” of a juvenile Fetter Laner), and then yet another, and so on through the evening until at last I forgot the watercress-beds altogether. It was only when I had purified myself from the evening consultations with hot water and a nailbrush and was about to sit down to a frugal supper, that I remembered the newspaper and fetched it from the drawer of the consulting-room table, where it had been hastily thrust out of sight. I folded it into a convenient form, and, standing it upright against the water-jug, read the report at my ease as I supped.
 
 ===Chinese===
-她对自身感觉的这番绘声绘色的描述——同她的身段倒也并不全然脱节——点出了贾布利特太太病痛的线索。我按下一个轻佻的冲动，没有就人体皮肤的弹性向她宽心安抚，只把她的病例不厌其详地斟酌了一番，在“不加糖”这个话题外围小心翼翼地绕行，末了打发她走时，她精神已然一振，手里攥着一瓶从巴纳德的大储药坛里取出的苏打铋合剂（*Mist. Sodae cum Bismutho*）。随后我回头去查究那桩恐怖发现；可是报纸还没能打开，又来了一位病人（这回是*触染性脓疱疮*，长在菲特巷一个少年那“宽广而拱起的堂皇前额”上），接着又来一位，如此这般地过了一晚上，到末了我把水田芥田忘了个干净。直到我用热水和指甲刷把一身晚间诊病的秽气洗净、正要坐下用一顿清简的晚饭时，才记起那份报纸，把它从诊室桌子的抽屉里取了出来——方才它是被匆匆塞进那里避人耳目的。我把它折成顺手的形状，竖着支在水壶旁边，一边吃一边从容地读那篇报道。
+她对自身感觉的这番绘声绘色的描述——同她的身段倒也并不全然脱节——点出了贾布利特太太病痛的线索。我按下一个轻佻的冲动，没有就人体皮肤的弹性向她宽心安抚，只把她的病例不厌其详地斟酌了一番，在“不加糖”这个话题外围小心翼翼地绕行，末了打发她走时，她精神已然一振，手里攥着一瓶从巴纳德的大储药坛里取出的苏打铋合剂（*Mist. Sodae cum Bismutho*）。随后我回头去查究那桩恐怖发现；可是报纸还没能打开，又来了一位病人（这回是触染性脓疱疮，即 *Impetigo contagiosa*，长在菲特巷一个少年那“宽广而拱起的堂皇前额”上），接着又来一位，如此这般地过了一晚上，到末了我把水田芥田忘了个干净。直到我用热水和指甲刷把一身晚间诊病的秽气洗净、正要坐下用一顿清简的晚饭时，才记起那份报纸，把它从诊室桌子的抽屉里取了出来——方才它是被匆匆塞进那里避人耳目的。我把它折成顺手的形状，竖着支在水壶旁边，一边吃一边从容地读那篇报道。
 
 ===Original===
 There was plenty of it. Evidently the reporter had regarded it as a “scoop,” and the editor had backed him up with ample space and hair-raising headlines.
@@ -2214,7 +2214,7 @@ There was plenty of it. Evidently the reporter had regarded it as a “scoop,”
 > The cycle of transformation begins with the deposit of the eggs of the fluke in some shallow stream or ditch running through pasture lands. Now each egg has a sort of lid, which presently opens and lets out a minute, hairy creature who swims away in search of a particular kind of water-snail﻿—the kind called by naturalists *Limnoea truncatula*. If he finds a snail, he bores his way into its flesh and soon begins to grow and wax fat. Then he brings forth a family﻿—of tiny worms quite unlike himself, little creatures called rediae, which soon give birth to families of young rediae. So they go on for several generations, but at last there comes a generation of rediae which, instead of giving birth to fresh rediae, produce families of totally different offspring; big-headed, long-tailed creatures like miniature tadpoles, called by the learned cercariae. The cercariae soon wriggle their way out of the body of the snail, and then complications arise: for it is the habit of this particular snail to leave the water occasionally and take a stroll in the fields. Thus the cercariae, escaping from the snail find themselves on the grass whereupon they promptly drop their tails and stick themselves to the grass-blades. Then comes the unsuspecting sheep to take his frugal meal, and, cropping the grass swallows it, cercariae and all. But the latter, when they find themselves in the sheep’s stomach, make their way straight to the bile-ducts, up which they travel to the liver. Here, in a few weeks, they grow up into full-blown flukes and begin the important business of producing eggs.
 
 ===Chinese===
-> 这一番变态的轮回，始于肝蛭把卵产在某条流经牧场的浅溪或沟渠之中。每粒卵上有一个小小的盖，不久便会开启，放出一个小小的、周身纤毛的家伙，游开去寻找一种特定的水螺——就是博物学家称作 *Limnoea truncatula*（截形泥蜗螺）的那一种。它若寻得一只螺，便钻进螺肉里去，不久便开始滋长、养肥。随后它养育出一窝儿女——一群同它自己全然不似的小虫，小家伙们唤作雷蚴（rediae）；雷蚴不久又生出一窝窝小雷蚴。如此绵延数代，末了终于有一代雷蚴，不再生育新的雷蚴，而是产下全然不同的后裔：大脑袋、长尾巴、形似微型蝌蚪的小东西，学者们称之为尾蚴（cercariae）。尾蚴不久便从螺体里扭摆而出，这时节外生枝了：因为这种水螺素有偶尔离水登岸、到田野间遛弯的习性。于是，逃出螺体的尾蚴发觉自己落在了草上，便当机立断甩掉尾巴，把自己粘在草叶上。接着，毫无戒心的羊来用它那顿清简的饭食，一口把草啃下，连草带尾蚴吞进肚去。而尾蚴一发觉自己身处羊胃，便径直奔赴胆管，溯管而上，进入肝脏。在这里，不出几个星期，它们便长成发育完全的肝蛭，着手进行产卵这桩重大的事业。
+> 这一番变态的轮回，始于肝蛭把卵产在某条流经牧场的浅溪或沟渠之中。每粒卵上有一个小小的盖，不久便会开启，放出一个小小的、周身纤毛的家伙，游开去寻找一种特定的水螺——就是博物学家称作截形泥蜗螺（*Limnoea truncatula*）的那一种。它若寻得一只螺，便钻进螺肉里去，不久便开始滋长、养肥。随后它养育出一窝儿女——一群同它自己全然不似的小虫，小家伙们唤作雷蚴（rediae）；雷蚴不久又生出一窝窝小雷蚴。如此绵延数代，末了终于有一代雷蚴，不再生育新的雷蚴，而是产下全然不同的后裔：大脑袋、长尾巴、形似微型蝌蚪的小东西，学者们称之为尾蚴（cercariae）。尾蚴不久便从螺体里扭摆而出，这时节外生枝了：因为这种水螺素有偶尔离水登岸、到田野间遛弯的习性。于是，逃出螺体的尾蚴发觉自己落在了草上，便当机立断甩掉尾巴，把自己粘在草叶上。接着，毫无戒心的羊来用它那顿清简的饭食，一口把草啃下，连草带尾蚴吞进肚去。而尾蚴一发觉自己身处羊胃，便径直奔赴胆管，溯管而上，进入肝脏。在这里，不出几个星期，它们便长成发育完全的肝蛭，着手进行产卵这桩重大的事业。
 
 ===Original===
 > Such is the pathological romance of the liver-rot; and now what is its connection with this mysterious discovery? It is this. After the outbreak of liver-rot above referred to, the ground landlord, a Mr. John Bellingham, instructed his solicitor to insert a clause in the lease of the beds directing that the latter should be periodically cleared and examined by an expert to make sure that they were free from the noxious water-snails. The last lease expired about two years ago, and since then the beds have been out of cultivation; but, for the safety of the adjacent pastures, it was considered necessary to make the customary periodical inspection, and it was in the course of cleaning the beds for this purpose that the present discovery was made.
@@ -2232,7 +2232,7 @@ There was plenty of it. Evidently the reporter had regarded it as a “scoop,”
 > The divisional surgeon, Dr. Brandon, in an interview with our representative, made the following statements:
 
 ===Chinese===
-> 警区医生布兰登（Brandon）接受本报代表采访时，作了如下陈述：
+> 警区医生、布兰登医生（Dr. Brandon）接受本报代表采访时，作了如下陈述：
 
 ===Original===
 > “The bones are those of the left arm of a middle-aged or elderly man about five feet eight inches in height. All the bones of the arm are present, including the scapula, or shoulder-blade, and the clavicle, or collarbone, but the three bones of the third finger are missing.”
@@ -2325,6 +2325,7 @@ Then, too, there was the missing finger. No reference to any such deformity had 
 再说，还有那根缺失的手指。当初关于失踪案的原始报道里，全然不曾提及这等残缺，尽管按理它很难被人忽略。可是，没有事实而凭空推想终究无用。这几天里我总要见到桑代克的，毫无疑问，倘若这项发现同约翰·贝林厄姆的失踪有什么牵连，我自会听到消息。怀着这样一番思量，我从桌边起身，依照那句托名约翰逊（Johnson）博士的伪格言所含的劝告，在安顿下来过夜之前，先去“到舰队街（Fleet Street）上散一回步”。
 
 ## VI Sidelights / 六 侧闻
+
 ===Original===
 The association of coal with potatoes is one upon which I have frequently speculated, without arriving at any more satisfactory explanation than that both products are of the earth, earthy. Of the connection itself Barnard’s practise furnished several instances besides Mrs. Jablett’s establishment in Fleur-de-Lys Court, one of which was a dark and mysterious cavern a foot below the level of the street, that burrowed under an ancient house on the west side of Fetter Lane﻿—a crinkly, timber house of the three-decker type that leaned back drunkenly from the road as if about to sit down in its own back yard.
 
@@ -2665,7 +2666,7 @@ When I called for her a couple of hours later I found her waiting in the garden 
 As I walked up the court with this wonderful maid by my side I could hardly believe in my good fortune. By her presence and my own resulting happiness the mean surroundings became glorified and the commonest objects transfigured into things of beauty. What a delightful thoroughfare, for instance, was Fetter Lane, with its quaint charm and medieval grace! I snuffed the cabbage-laden atmosphere and seemed to breathe the scent of the asphodel. Holborn was even as the Elysian Fields; the omnibus that bore us westward was a chariot of glory; and the people who swarmed verminously on the pavements bore the semblance of the children of light.
 
 ===Chinese===
-同这位奇妙的小姐并肩走上巷子时，我几乎不敢相信自己的好运。有她在身旁，加上我自己随之而来的幸福，鄙陋的环境全都变得辉煌，最寻常的物件也化成了美的东西。譬如菲特巷，多么可喜的一条通衢，带着它古雅的情致和中世纪的风韵！我吸着满载白菜味的空气，却仿佛吸到了日光兰（asphodel）的芬芳。霍尔本（Holborn）直如极乐野（Elysian Fields）一般；载着我们西去的公共马车是一辆荣耀的战车；人行道上虫豸般糜集的人们，也都俨然光明之子的模样。
+同这位奇妙的小姐并肩走上巷子时，我几乎不敢相信自己的好运。有她在身旁，加上我自己随之而来的幸福，鄙陋的环境全都变得辉煌，最寻常的物件也化成了美的东西。譬如菲特巷，多么可喜的一条通衢，带着它古雅的情致和中世纪的风韵！我吸着满载白菜味的空气，却仿佛吸到了日光兰（asphodel）的芬芳。霍尔本（Holborn）直如极乐野（Elysian Fields）一般；载着我们西去的公共马车是一辆荣耀的战车；人行道上虫豸般麇集的人们，也都俨然光明之子的模样。
 
 ===Original===
 Love is a foolish thing judged by workaday standards, and the thoughts and actions of lovers foolish beyond measure. But the workaday standard is the wrong one, after all; for the utilitarian mind does but busy itself with the trivial and transitory interests of life, behind which looms the great and everlasting reality of the love of man and woman. There is more significance in a nightingale’s song in the hush of a summer night than in all the wisdom of Solomon (who, by the way, was not without his little experiences of the tender passion).
@@ -3028,6 +3029,7 @@ She took the tickets from me, and, thanking me yet again, retired into the court
 她从我手里接过索书单，再次向我道谢，便转身进巷去了。
 
 ## VII John Bellingham’s Will / 七 约翰·贝林厄姆的遗嘱
+
 ===Original===
 The task upon which I had embarked so light-heartedly, when considered in cold blood, did certainly appear, as Miss Bellingham had said, rather appalling. The result of two and a half hours’ pretty steady work at an average speed of nearly a hundred words a minute, would take some time to transcribe into longhand; and if the notes were to be delivered punctually on the morrow, the sooner I got to work the better.
 
@@ -3056,7 +3058,7 @@ The evening wore on without any sign from Nevill’s Court, and I began to fear 
 “I’ve brought you this from Mr. Bellingham,” she said. “There’s a note inside.”
 
 ===Chinese===
-“这是贝林厄姆先生叫我带给您的，”她说。“里面有张便条。”
+“这是贝林厄姆先生叫我带给您的，”她说，“里面有张便条。”
 
 ===Original===
 “May I read the note, Miss Oman?” I asked.
@@ -3251,11 +3253,11 @@ He provided himself with a writing-pad, and, when we had seated ourselves and go
 > “**James Barber**, 32 Wadbury Crescent, London, S.W., clerk.”
 
 ===Chinese===
-> “以上帝之名，阿门。本文件为我约翰·贝林厄姆之最后遗嘱及遗言，我为米德尔塞克斯郡伦敦市布卢姆斯伯里圣乔治（St. George）堂区皇后广场 141 号绅士，本遗嘱订立于我主一千八百九十二年九月二十一日。
+> “以上帝之名，阿门。本文件为我约翰·贝林厄姆之最后遗嘱及遗言，我为米德尔塞克斯郡伦敦市布鲁姆斯伯里圣乔治（St. George）堂区皇后广场 141 号绅士，本遗嘱订立于我主一千八百九十二年九月二十一日。
 > “1. 我将本人收藏之印章与圣甲虫全部，连同本人标有 A、B、D 字样之柜橱及其中物件，以及两千英镑之金额，免征遗产税，赠与并遗赠予米德尔塞克斯郡伦敦林肯律师学院新广场 184 号之律师阿瑟·杰利科（Arthur Jellicoe）。
 > “本人古物收藏之其余部分，赠予大英博物馆之受托人。
 > “本人赠予肯特郡埃尔瑟姆白杨居之本人表亲乔治·赫斯特五千英镑，免征遗产税；并将本人不动产与动产之余产，赠予本人之弟戈弗雷·贝林厄姆，倘其先于本人身故，则赠予其女露丝·贝林厄姆，惟须遵从下文所载之条件，即：
-> “2. 本人遗体应安放于殉道者圣乔治（St. George the Martyr）教堂及其堂区所辖墓园，与本人列祖列宗同处；如无可能，则应安放于下列堂区之内或所辖之其他教堂墓园、坟场、墓地、教堂或礼拜堂，或收殓死者遗体之其他获准场所：即栏上圣安德鲁（St. Andrew above the Bars）与殉道者圣乔治两堂区，或布卢姆斯伯里圣乔治与田野圣吉尔斯（St. Giles in the Fields）两堂区。但若本条款所载条件未获履行，则——
+> “2. 本人遗体应安放于殉道者圣乔治（St. George the Martyr）教堂及其堂区所辖墓园，与本人列祖列宗同处；如无可能，则应安放于下列堂区之内或所辖之其他教堂墓园、坟场、墓地、教堂或礼拜堂，或收殓死者遗体之其他获准场所：即栏上圣安德鲁（St. Andrew above the Bars）与殉道者圣乔治两堂区，或布鲁姆斯伯里圣乔治与田野圣吉尔斯（St. Giles in the Fields）两堂区。但若本条款所载条件未获履行，则——
 > “3. 本人将上述本人产业与财物之余产，赠与并转让予前述本人表亲乔治·赫斯特；本人谨此撤销本人以往任何时刻所立之一切遗嘱及遗嘱附件；并指定前述阿瑟·杰利科与主要受益人兼余产受遗赠人共同为本遗嘱之执行人，即：若前文第二条所载条件获得正当履行，则与前述戈弗雷·贝林厄姆共同执行；若该第二条所载条件未获履行，则与前述乔治·赫斯特共同执行。
 > “**约翰·贝林厄姆**。
 > “本遗嘱由上述立遗嘱人约翰·贝林厄姆签署，其时我等同时在场，应其请求、当其面并当彼此之面，作为见证人签押于下。
@@ -3554,7 +3556,7 @@ Thorndyke smiled dryly. “Now you are asking a very pretty conundrum. The decis
 “H’m,” grunted Thorndyke, “that’s awkward. But we can’t allow the case to go ‘by default,’ so to speak﻿—to fail for the mere lack of technical assistance. Besides, it is one of the most interesting cases that I have ever met with, and I am not going to see it bungled. He couldn’t object to a little general advice in a friendly, informal way﻿—*amicus curiae*, as old Brodribb is so fond of saying; and there is nothing to prevent us from pushing forward the preliminary inquiries.”
 
 ===Chinese===
-“唔，”桑代克哼了一声，“这就难办了。可咱们不能听任这案子——这么说吧——‘缺席’败诉，仅仅因为缺少技术性的协助。再说，这也是我平生所遇到的最有兴味的案子之一，我可不愿眼看它被人办砸。以友好而非正式的方式给他一点泛泛的忠告，他总不至于见怪——用老布罗德里布（Brodribb）爱挂在嘴上的话说，*amicus curiae*（“法院之友”）；而且没有什么能拦着咱们把初步的调查推向前去。”
+“唔，”桑代克哼了一声，“这就难办了。可咱们不能听任这案子——这么说吧——‘缺席’败诉，仅仅因为缺少技术性的协助。再说，这也是我平生所遇到的最有兴味的案子之一，我可不愿眼看它被人办砸。以友好而非正式的方式给他一点泛泛的忠告，他总不至于见怪——用老布罗德里布（Brodribb）爱挂在嘴上的话说，“法院之友”（*amicus curiae*）；而且没有什么能拦着咱们把初步的调查推向前去。”
 
 ===Original===
 “Of what nature would they be?”
@@ -3620,7 +3622,7 @@ Thorndyke smiled dryly. “Now you are asking a very pretty conundrum. The decis
 “Yes,” said Jervis. “Or old Brodribb, if we put it to him *amicus curia*.”
 
 ===Chinese===
-“是啊，”杰维斯说。“要不就找老布罗德里布，只要咱们拿 *amicus curia*（“法院之友”）的名义同他开个口。”
+“是啊，”杰维斯说。“要不就找老布罗德里布，只要咱们拿“法院之友”（*amicus curia*）的名义同他开个口。”
 
 ===Original===
 “It is excessively kind of both of you to take this benevolent interest in the case of my friends,” I said; “and it is to be hoped that they won’t be foolishly proud and stiff-necked about it. It’s rather the way with poor gentlefolk.”
@@ -3689,6 +3691,7 @@ As I walked homeward I speculated cheerfully on the prospect of entertaining my 
 一路步行回家，我兴致勃勃地盘算着款待朋友的前景：倘若能把他们从隐士式的退隐里诱出来，在我自己的——说得更确切些，巴纳德的——屋檐下招待他们。这主意其实我早已动过，只是被巴纳德那位管家婆的古怪脾气吓退了。因为古默太太（Mrs. Gummer）属于那一类主妇：出品的做法古拙简朴，预备的阵仗却铺张骇人，以后者补前者之不足。可这一回，我不打算再退缩了。只要能把客人诱进我这寒陋的巢穴，宴席的生材料尽可以从外面置办来；这一路的盘算办法与手段，使我心境舒畅，直到不知不觉又坐回自己的写字台前，面对着那几大册关于北叙利亚战争（North Syrian War）战事的浩繁笔记。
 
 ## VIII A Museum Idyll / 八 博物馆牧歌
+
 ===Original===
 Whether it was that practise revived a forgotten skill on my part, or that Miss Bellingham had overestimated the amount of work to be done, I am unable to say. But whichever may have been the explanation, the fact is that the fourth afternoon saw our task so nearly completed that I was fain to plead that a small remainder might be left over to form an excuse for yet one more visit to the reading-room.
 
@@ -3849,7 +3852,7 @@ This last addition she made hastily, seeing, I suppose, that I looked rather glu
 I strolled on by her side, speculating a little anxiously on the coming introduction. Was I being conducted to the lair of one of the savants attached to the establishment? and would he add a superfluous third to our little party of two, so complete and companionable, *solus cum sola*, in this populated wilderness? Above all, would he turn out to be a young man, and bring my aerial castles tumbling about my ears? The shy look and the blush with which she had suggested the introduction were ominous indications, upon which I mused gloomily as we ascended the stairs and passed through the wide doorway. I glanced apprehensively at my companion, and met a quiet, inscrutable smile; and at that moment she halted opposite a wall-case and faced me.
 
 ===Chinese===
-我在她身旁踱着，对这番即将到来的引见颇有些忐忑地揣想。莫非我正被领去本馆某位学者的巢穴？他会不会给我们这支圆满而融洽的两人小队——在这片人烟稠密的荒野里*solus cum sola*（男子与女子单独相处）的小队——添上一个多余的第三者？尤其是，万一他是个年轻人，把我半空中的楼阁撞塌在我头顶呢？她提议引见时那羞怯的神情和脸上的红晕，都是不祥之兆；我们拾级而上、穿过宽阔门洞时，我就为这些念头郁郁出神。我惴惴地瞟了同伴一眼，迎面碰上一个沉静而莫测的微笑；便在那一刻，她在一座壁柜前停了步，向我转过身来。
+我在她身旁踱着，对这番即将到来的引见颇有些忐忑地揣想。莫非我正被领去本馆某位学者的巢穴？他会不会给我们这支圆满而融洽的两人小队——在这片人烟稠密的荒野里男女独处（*solus cum sola*）的小队——添上一个多余的第三者？尤其是，万一他是个年轻人，把我半空中的楼阁撞塌在我头顶呢？她提议引见时那羞怯的神情和脸上的红晕，都是不祥之兆；我们拾级而上、穿过宽阔门洞时，我就为这些念头郁郁出神。我惴惴地瞟了同伴一眼，迎面碰上一个沉静而莫测的微笑；便在那一刻，她在一座壁柜前停了步，向我转过身来。
 
 ===Original===
 “This is my friend,” she said. “Let me present you to Artemidorus, late of the Fayyum. Oh, don’t smile!” she pleaded. “I am quite serious. Have you never heard of pious Catholics who cherish a devotion to some long-departed saint? That is my feeling toward Artemidorus, and if you only knew what comfort he has shed into the heart of a lonely woman; what a quiet, unobtrusive friend he has been to me in my solitary, friendless days, always ready with a kindly greeting on his gentle, thoughtful face, you would like him for that alone. And I want you to like him and to share our silent friendship. Am I very silly, very sentimental?”
@@ -3939,7 +3942,7 @@ I suspected that a good many men would have developed this precious quality unde
 “Here is Ahkhenaten﻿—or Khu-en-aten, as the authorities here render the hieroglyphics. She indicated a fragment of a colored relief labeled: ‘Portion of a painted stone tablet with a portrait figure of Amenhotep IV,’ and we stopped to look at the frail, effeminate figure of the great king, with his large cranium, his queer, pointed chin, and the Aten rays stretching out their weird hands as if caressing him.
 
 ===Chinese===
-“这里就是阿肯那顿——或者按本馆诸公对圣书体的译读，叫库恩阿顿（Khu-en-aten）。她指着一帧彩绘浮雕的残片，标牌写着：‘彩绘石碑残段，饰阿蒙霍特普四世（Amenhotep IV）立像，’我们便停下来，端详这位大王的身形：纤弱而脂粉气，颅骨硕大，下巴尖得出奇，阿顿（Aten）的光芒伸出一双双向怪异的手，仿佛正爱抚着他。
+“这里就是阿肯那顿——或者按本馆诸公对圣书体的译读，叫库恩阿顿（Khu-en-aten）。”她指着一帧彩绘浮雕的残片，标牌写着：“彩绘石碑残段，饰阿蒙霍特普四世（Amenhotep IV）立像”，我们便停下来，端详这位大王的身形：纤弱而脂粉气，颅骨硕大，下巴尖得出奇，阿顿（Aten）的光芒伸出一双双怪异的手，仿佛正爱抚着他。
 
 ===Original===
 “We mustn’t stay here if you want to see my uncle’s gift, because this room closes at four today.” With this admonition she moved on to the other end of the room, where she halted before a large floor-case containing a mummy and a large number of other objects. A black label with white lettering set forth the various contents with a brief explanation as follows:
@@ -4212,6 +4215,7 @@ Now I didn’t want to discuss the matter here, and, besides, there was not time
 “呃，是这样，”我含糊其辞地开口，“事情本身很简单，可我不大好——不，天哪！”我看了看表，补充道，“我得跑了，不然要让大众久等了。”说罢我便匆匆而去，撇下她直被好奇心撩得手舞足蹈。
 
 ## IX The Sphynx of Lincoln’s Inn / 九 林肯律师学院的斯芬克斯
+
 ===Original===
 At the age of twenty-six one cannot claim to have attained to the position of a person of experience. Nevertheless, the knowledge of human nature accumulated in that brief period sufficed to make me feel confident that, at some time during the evening, I should receive a visit from Miss Oman. And circumstances justified my confidence; for the clock yet stood at two minutes to seven when a premonitory tap at the surgery door heralded her arrival.
 
@@ -4546,7 +4550,7 @@ He turned his spectacles full on me with a keen, suspicious glance. “What make
 “You understood! Now from whom did you ‘understand’ that? From Godfrey Bellingham? H’m! And how did he know what I believe? I never told him. It is a very unsafe thing, my dear sir, to expound another man’s beliefs.”
 
 ===Chinese===
-“你听出了！那么您这是打谁那里‘听出来’的？打戈弗雷·贝林厄姆那里？哼！他又怎么会知道我相信什么？我可从来没有告诉过他。亲爱的先生，阐发别人的信念，是件很不稳妥的事。”
+“您听出了！那么您这是打谁那里‘听出来’的？打戈弗雷·贝林厄姆那里？哼！他又怎么会知道我相信什么？我可从来没有告诉过他。亲爱的先生，阐发别人的信念，是件很不稳妥的事。”
 
 ===Original===
 “Then you think that John Bellingham is alive?”
@@ -4978,7 +4982,7 @@ I suppose I must have reddened﻿—I certainly resented the remark﻿—for he 
 “Yes; she seems to know a great deal about the antiquities of Egypt, and I may as well admit that your surmise was correct. It was she who showed me her uncle’s collection.”
 
 ===Chinese===
-“是啊；她似乎对埃及的古物所知极多，我不妨承认，您的猜测没有错。正是她领我看了她叔父的收藏。”
+“是啊；她似乎对埃及的古物所知极多，我不妨承认，您的猜测没有错。正是她领我看了她伯父的收藏。”
 
 ===Original===
 “So I had supposed,” said Mr. Jellicoe. “And a very instructive collection it is, in a popular sense; very suitable for exhibition in a public museum, though there is nothing in it of unusual interest to the expert. The tomb furniture is excellent of its kind and the cartonnage case of the mummy is well made and rather finely decorated.”
@@ -5020,7 +5024,7 @@ I suppose I must have reddened﻿—I certainly resented the remark﻿—for he 
 “Yes, I think it has. I have heard of instances in which the bitumen coatings have softened under certain circumstances and become quite ‘tacky.’ But, bless my soul! here am I gossiping with you and wasting your time, and it is nearly a quarter to nine!”
 
 ===Chinese===
-“有，我想是有的。我听说过一些实例，沥青涂层在某些情形之下软化了，变得相当‘发黏’。可是，哎呀我的天！瞧我在这儿同你闲扯，白糟蹋你的工夫——都快差一刻九点了！”
+“有，我想是有的。我听说过一些实例，沥青涂层在某些情形之下软化了，变得相当‘发黏’。可是，哎呀我的天！瞧我在这儿同您闲扯，白糟蹋您的工夫——都快差一刻九点了！”
 
 ===Original===
 My guest rose hastily, and I, with many apologies for having detained him, proceeded to fulfil my promise to guide him to his destination. As we sallied forth together the glamour of Egypt faded by degrees, and when he shook my hand stiffly at the gate of the Bellinghams’ house, all his vivacity and enthusiasm had vanished, leaving the taciturn lawyer, dry, uncommunicative, and not a little suspicious.
@@ -5029,6 +5033,7 @@ My guest rose hastily, and I, with many apologies for having detained him, proce
 我的客人急忙起身，我连声为羁留他而告罪，随即履行前约，引路送他前往。我们一同出门上路，埃及的魅力渐渐淡去；待他在贝林厄姆家的大门口同我硬邦邦地握手时，他那一团的生气与热忱已消散净尽，剩下的仍是那个寡言的律师：干燥、缄口，而且不无猜疑之心。
 
 ## X The New Alliance / 十 新同盟
+
 ===Original===
 The “Great Lexicographer”﻿—tutelary deity of my adopted habitat﻿—has handed down to shuddering posterity a definition of the act of eating which might have been framed by a dyspeptic ghoul. “Eat: to devour with the mouth.” It is a shocking view to take of so genial a function: cynical, indelicate, and finally unforgivable by reason of its very accuracy. For, after all, that is what eating amounts to, if one must needs express it with such crude brutality. But if “the ingestion of alimentary substances”﻿—to ring a modern change upon the older formula﻿—is in itself a process material even unto carnality, it is undeniable that it forms a highly agreeable accompaniment to more psychic manifestations.
 
@@ -5051,7 +5056,7 @@ The talk flitted from topic to topic, mainly concerning itself with matters arti
 “So you had a visitor last night, Doctor,” said Mr. Bellingham. “I mean my friend Jellicoe. He told us he had seen you, and mighty curious he was about you. I have never known Jellicoe to be so inquisitive before. What did you think of him?”
 
 ===Chinese===
-“这么说，昨晚您有位客人来过了，博士，”贝林厄姆先生说，“我指的是我那位朋友杰利科。他告诉我们说见过您，还对您分外好奇。我以前从没见杰利科这么爱打听过。您对他的观感如何？”
+“这么说，昨晚您有位客人来过了，医生，”贝林厄姆先生说，“我指的是我那位朋友杰利科。他告诉我们说见过您，还对您分外好奇。我以前从没见杰利科这么爱打听过。您对他的观感如何？”
 
 ===Original===
 “A quaint old cock. I found him highly amusing. We entertained one another for quite a long time with cross-questions and crooked answers; I affecting eager curiosity, he replying with a defensive attitude of universal ignorance. It was a most diverting encounter.”
@@ -5177,7 +5182,7 @@ The talk flitted from topic to topic, mainly concerning itself with matters arti
 “No, I have not. As our friend the Doctor has probably told you, my means﻿—or rather, the lack of them﻿—do not admit of my getting professional advice. Hence my delicacy about discussing the case with you.”
 
 ===Chinese===
-“没有。咱们这位博士朋友多半已经告诉过您，我的财力——或者说，财力的匮乏——不容我请教专业人士。所以我才一直有所顾忌，不便同您讨论这个案子。”
+“没有。咱们这位医生朋友多半已经告诉过您，我的财力——或者说，财力的匮乏——不容我请教专业人士。所以我才一直有所顾忌，不便同您讨论这个案子。”
 
 ===Original===
 “Then do you propose to conduct your case in person?”
@@ -5261,13 +5266,13 @@ Mr. Bellingham laughed uneasily and again glanced at his daughter, who, however
 “If the choice lay with me,” replied Thorndyke, “I should say ‘yes’ with pleasure. But it does not. The attitude of the profession is very definitely unfavorable to ‘speculative’ practise. You may remember the well-known firm of Dodson and Fogg, who gained thereby much profit, but little credit. But why discuss contingencies of this kind? If I bring your case to a successful issue I shall have done very well for myself. We shall have benefited one another mutually. Come now, Miss Bellingham, I appeal to you. We have eaten salt together, to say nothing of pigeon pie and other cakes. Won’t you back me up, and at the same time do a kindness to Doctor Berkeley?”
 
 ===Chinese===
-“倘若由得我挑，”桑代克答道，“我会欣然说一声‘愿意’。可惜由不得我。法律界对‘投机性’执业的态度是断然不利的。您也许记得那家大名鼎鼎的事务所道森和福格（Dodson and Fogg），他们借此博得了大笔进项，却不曾博得多少令名。不过，何必去讨论这类悬想之数呢？倘若我把您的案子办成了，我自己已大有好处，我们彼此彼此，两受其益。好了，贝林厄姆小姐，我向您求助。我们一同吃过盐——更不必说还分食过鸽肉派和各色糕点。您就不愿替我说句话，顺便也对伯克利博士行个方便么？”
+“倘若由得我挑，”桑代克答道，“我会欣然说一声‘愿意’。可惜由不得我。法律界对‘投机性’执业的态度是断然不利的。您也许记得那家大名鼎鼎的事务所道森和福格（Dodson and Fogg），他们借此博得了大笔进项，却不曾博得多少令名。不过，何必去讨论这类悬想之数呢？倘若我把您的案子办成了，我自己已大有好处，我们彼此彼此，两受其益。好了，贝林厄姆小姐，我向您求助。我们一同吃过盐——更不必说还分食过鸽肉派和各色糕点。您就不愿替我说句话，顺便也对伯克利医生行个方便么？”
 
 ===Original===
 “Why, is Doctor Berkeley interested in our decision?”
 
 ===Chinese===
-“咦，难道伯克利博士还把我们的决定放在心上不成？”
+“咦，难道伯克利医生还把我们的决定放在心上不成？”
 
 ===Original===
 “Certainly he is, as you will appreciate when I tell you that he actually tried to bribe me secretly out of his own pocket.”
@@ -5303,7 +5308,7 @@ She continued to look at me thoughtfully as I stammered out my excuses, and then
 “Thank you,” said Thorndyke. “You have justified my faith in you, Miss Bellingham, and in the power of Dr. Berkeley’s salt. I understand that you place your affairs in my hands?”
 
 ===Chinese===
-“谢谢你们，”桑代克说。“贝林厄姆小姐，你们没有辜负我对你们的信赖，也没有辜负伯克利博士那一撮盐的效力。这么说，你们是把诸事都交到我手里了？”
+“谢谢你们，”桑代克说。“贝林厄姆小姐，你们没有辜负我对你们的信赖，也没有辜负伯克利医生那一撮盐的效力。这么说，你们是把诸事都交到我手里了？”
 
 ===Original===
 “Entirely and thankfully,” replied Mr. Bellingham. “Whatever you think best to be done we agree to beforehand.”
@@ -5333,7 +5338,7 @@ She continued to look at me thoughtfully as I stammered out my excuses, and then
 “Did you?” said Thorndyke. “What a small world it is. And what a remarkable affair that was! The intricacies and cross-issues made it quite absorbingly interesting; and it is noteworthy for me in another respect, for it was one of the first cases in which I was associated with Doctor Jervis.”
 
 ===Chinese===
-“是么？”桑代克说。“这世界可真小。那也是一桩多么了不得的奇案！千头万绪，问题交错，迷人到了极处；于我，它另有一层可记之处，因为那是我与杰维斯博士共事的最早几桩案子之一。”
+“是么？”桑代克说。“这世界可真小。那也是一桩多么了不得的奇案！千头万绪，问题交错，迷人到了极处；于我，它另有一层可记之处，因为那是我与杰维斯医生共事的最早几桩案子之一。”
 
 ===Original===
 “Yes, and a mighty useful associate I was,” remarked Jervis, “though I did pick up one or two facts by accident. And, by the way, the Blackmore case had certain points in common with your case, Mr. Bellingham. There was a disappearance and a disputed will, and the man who vanished was a scholar and an antiquarian.”
@@ -5393,7 +5398,7 @@ We migrated to the cheerfully shabby little apartment, and, when Mrs. Gummer ha
 “My verdict,” said Mr. Bellingham, “is *fiat experimentum*, though I won’t complete the quotation, as that would seem to disparage Doctor Barnard’s piano. But before you begin, Ruth, there is one rather disagreeable matter that I want to dispose of, so that I may not disturb the harmony with it later.”
 
 ===Chinese===
-“我的裁断，”贝林厄姆先生说，“是 *fiat experimentum*（尽管实验）——不过后半句我就不引了，免得似乎贬低了巴纳德博士的钢琴。但在你开场之前，露丝，还有一件颇为不痛快的事，我想先料理清楚，免得待会儿又拿它来搅了和气。”
+“我的裁断，”贝林厄姆先生说，“是“尽管实验”（*fiat experimentum*）——不过后半句我就不引了，免得似乎贬低了巴纳德医生的钢琴。但在你开场之前，露丝，还有一件颇为不痛快的事，我想先料理清楚，免得待会儿又拿它来搅了和气。”
 
 ===Original===
 He paused and we all looked at him expectantly.
@@ -5543,7 +5548,7 @@ I thought I detected a slight twinkle in Thorndyke’s eye, but he answered quit
 “Exactly. Well, now, after this discovery at Lee it seems that the police set on foot a systematic search of all the ponds and small pieces of water around London, and, on the twenty-third, they found in the Cuckoo Pits in Epping Forest, not far from Woodford, the bones of a right arm (including those of the shoulder, as before), which seem to be part of the same body.”
 
 ===Chinese===
-“正是。嗯，接着说。李的那桩发现之后，警方似乎着手把伦敦四郊所有的池塘和小片积水系统地搜了一遍，到二十三日，他们在埃平森林（Epping Forest）里的‘杜鹃坑’（Cuckoo Pits）——离伍德福德不远——找到了一条右臂的骨头（同先前一样，连肩部的骨头在内），看去同属一具躯体。”
+“正是。嗯，接着说。李的那桩发现之后，警方似乎着手把伦敦四郊所有的池塘和小片积水系统地搜了一遍，到二十三日，他们在埃平森林（Epping Forest）里的‘布谷鸟坑’（Cuckoo Pits）——离伍德福德不远——找到了一条右臂的骨头（同先前一样，连肩部的骨头在内），看去同属一具躯体。”
 
 ===Original===
 “Yes,” said Mr. Bellingham, “I heard of that. Quite close to my old house. Horrible! horrible! It gave me the shudders to think of it﻿—to think that poor old John may have been waylaid and murdered when he was actually coming to see me. He may even have got into the grounds by the back gate, if it was left unfastened, and been followed in there and murdered. You remember that a scarab from his watch-chain was found there? But is it clear that this arm was the fellow of the arm that was found at Sidcup?”
@@ -5603,7 +5608,7 @@ Mr. Bellingham shuddered.
 “It’s a shocking idea,” he said, “but, of course you are right. You must have the facts if you are to form an opinion. I will write out what you want and send it to you without delay. And now, for God’s sake, let us throw off this nightmare, for a little while, at least! What is there, Ruth, among Doctor Barnard’s music that you can manage?”
 
 ===Chinese===
-“这念头真叫人心惊，”他说，“不过，您当然是对的。要形成见解，必先占有事实。您要的东西，我一经写出，立刻给您送去。而现在，看在上帝份上，让我们把这噩梦甩脱片刻，哪怕一小会儿也好！露丝，巴纳德博士的乐谱里，有哪些是你弹得来的？”
+“这念头真叫人心惊，”他说，“不过，您当然是对的。要形成见解，必先占有事实。您要的东西，我一经写出，立刻给您送去。而现在，看在上帝份上，让我们把这噩梦甩脱片刻，哪怕一小会儿也好！露丝，巴纳德医生的乐谱里，有哪些是你弹得来的？”
 
 ===Original===
 Barnard’s collection in general inclined to the severely classical, but we disinterred from the heap a few lighter works of an old-fashioned kind, including a volume of Mendelssohn’s *Lieder ohne Worte*, and with one of these Miss Bellingham made trial of her skill, playing it with excellent taste and quite adequate execution. That, at least, was her father’s verdict; for, as to me, I found it the perfection of happiness merely to sit and look at her﻿—a state of mind that would have been in no wise disturbed even by “Silvery Waves” or “The Maiden’s Prayer.”
@@ -5624,6 +5629,7 @@ When Mr. and Miss Bellingham departed, Thorndyke and Jervis would have gone too
 贝林厄姆先生父女告辞之后，桑代克和杰维斯本也要走；但见我这副如丧考妣的凄凉光景，又兼两人心地慈悲柔软，经我一劝，便留了下来，陪我抽一斗宽慰的烟。
 
 ## XI The Evidence Reviewed / 十一 证据之检讨
+
 ===Original===
 “So the game has opened,” observed Thorndyke, as he struck a match. “The play has begun with a cautious lead off by the other side. Very cautious and not very confident.”
 
@@ -5788,7 +5794,7 @@ When Mr. and Miss Bellingham departed, Thorndyke and Jervis would have gone too
 “Ah!” said Thorndyke, “now we are touching on a point of crucial importance. If anyone should ever write a treatise on the art of murder﻿—not an exhibition of literary fireworks like De Quincey’s, but a genuine working treatise﻿—he might leave all other technical details to take care of themselves if he could describe some really practicable plan for disposing of the body. That is, and always has been, the great stumbling-block to the murderer: to get rid of the body. The human body,” he continued, thoughtfully regarding his pipe, just as, in the days of my pupilage, he was wont to regard the blackboard chalk, “is a very remarkable object. It presents a combination of properties, that make it singularly difficult to conceal permanently. It is bulky and of an awkward shape, it is heavy, it is completely incombustible, it is chemically unstable, and its decomposition yields great volumes of highly odorous gases, and it nevertheless contains identifiable structures of the highest degree of permanence. It is extremely difficult to preserve unchanged, and it is still more difficult completely to destroy. The essential permanence of the human body is well shown in the classical case of Eugene Aram; but a still more striking instance is that of Sekenen-Ra the Third, one of the last kings of the seventeenth Egyptian dynasty. Here, after a lapse of four thousand years, it has been possible to determine not only the cause of death and the manner of its occurrence, but the way in which the king fell, the nature of the weapon with which the fatal wound was inflicted, and even the position of the assailant. And the permanence of the body under other conditions is admirably shown in the case of Doctor Parkman, of Boston, U.S.A., in which identification was actually effected by means of remains collected from the ashes of a furnace.”
 
 ===Chinese===
-“啊！”桑代克说，“这就触及一个至关紧要的关节了。倘若有人要写一部论谋杀技艺的专论——不是德·昆西（De Quincey）那种焰火纷飞的文学表演，而是一部真正切实可用的专著——那么，只要他能写出一套真正行得通的毁尸方案，其余的技术细节尽可以听其自便。这一点，向来正是凶手头一块、也是最大的一块绊脚石：怎样脱手这具尸首。”他接着说，一面若有所思地端详着他的烟斗，正如我做学生的年月里，他惯于端详黑板上的粉笔一般，“人体是一件非常独特的物件。它集种种性质于一身，而这些性质使它格外难以永久藏匿。它体积庞大，形状别扭，分量沉重，完全不可焚烧，化学性质又不稳定，腐烂起来要产生大量气味浓烈的气体，然而它又含有一些恒久性极高、可供辨认的结构。要使它原封不动地保全，难乎其难；要把它彻头彻尾地毁掉，更是难上加难。人体这种本质上的恒久，在尤金·艾拉姆（Eugene Aram）那桩经典案件中已表现得一清二楚；而更为触目的一例，是塞格年末拉三世（Sekenen-Ra the Third），埃及第十七王朝末年诸王之一。在他身上，时隔四千年，人们不仅能够断定死因和死亡发生时的情形，还能查明国王倒下的姿态、施加致命伤的那件凶器的性质，甚至凶手当时所处的位置。至于人体在别的条件下如何恒久，美国波士顿的帕克曼医生（Doctor Parkman）一案展示得再精采不过：在那桩案子里，凭从炉膛灰烬中收集起来的残骸，居然当真完成了身份的认定。”
+“啊！”桑代克说，“这就触及一个至关紧要的关节了。倘若有人要写一部论谋杀技艺的专论——不是德·昆西（De Quincey）那种焰火纷飞的文学表演，而是一部真正切实可用的专著——那么，只要他能写出一套真正行得通的毁尸方案，其余的技术细节尽可以听其自便。这一点，向来正是凶手头一块、也是最大的一块绊脚石：怎样脱手这具尸首。”他接着说，一面若有所思地端详着他的烟斗，正如我做学生的年月里，他惯于端详黑板上的粉笔一般，“人体是一件非常独特的物件。它集种种性质于一身，而这些性质使它格外难以永久藏匿。它体积庞大，形状别扭，分量沉重，完全不可焚烧，化学性质又不稳定，腐烂起来要产生大量气味浓烈的气体，然而它又含有一些恒久性极高、可供辨认的结构。要使它原封不动地保全，难乎其难；要把它彻头彻尾地毁掉，更是难上加难。人体这种本质上的恒久，在尤金·艾拉姆（Eugene Aram）那桩经典案件中已表现得一清二楚；而更为触目的一例，是塞格嫩拉三世（Sekenen-Ra the Third），埃及第十七王朝末年诸王之一。在他身上，时隔四千年，人们不仅能够断定死因和死亡发生时的情形，还能查明国王倒下的姿态、施加致命伤的那件凶器的性质，甚至凶手当时所处的位置。至于人体在别的条件下如何恒久，美国波士顿的帕克曼医生（Doctor Parkman）一案展示得再精彩不过：在那桩案子里，凭从炉膛灰烬中收集起来的残骸，居然当真完成了身份的认定。”
 ===Original===
 “Then we may take it,” said Jervis, “that the world has not yet seen the last of John Bellingham.”
 
@@ -5813,7 +5819,7 @@ Thorndyke smiled at the bluntness of my question.
 “You are asking me for an incriminating statement,” said he, “delivered in the presence of a witness too. But, as a matter of fact, there is no use in speculating *a priori*; we should have to reconstruct a purely imaginary situation, the circumstances of which are unknown to us, and we should almost certainly reconstruct it wrong. What we may fairly assume is that no reasonable person, no matter how immoral, would find himself in the position that you suggest. Murder is usually a crime of impulse, and the murderer a person of feeble self-control. Such persons are most unlikely to make elaborate and ingenious arrangements for the disposal of the bodies of their victims. Even the cold-blooded perpetrators of the most carefully planned murders appear as I have said, to break down at this point. The almost insuperable difficulty of getting rid of the human body is not appreciated until the murderer suddenly finds himself face to face with it.
 
 ===Chinese===
-“你这可是要我招供一篇自证其罪的陈述，”他说，“而且还是当着一位证人的面。不过，说实在的，作 *a priori*（先验式）的凭空推想毫无用处；那样我们就得重建一个纯属虚构的情境，其种种实情我们又全然不知，而重建出来的几乎必然是错的。我们大可这样假定：任何一个头脑清醒的人，无论多么不讲道德，都不会落到你所设想的那种境地。谋杀通常是一桩冲动之罪，凶手多半又是自制力薄弱之辈。这类人极不可能为处置被害者的尸身，预先做出周密而巧妙的安排。即便是精心策划的冷血凶案，其凶手——一如我方才所说——似乎也都在这一关上败下阵来。脱手人体这桩几乎无法克服的难处，不到凶手猛然发觉自己正与它面面相对，是掂不出它的分量的。
+“你这可是要我招供一篇自证其罪的陈述，”他说，“而且还是当着一位证人的面。不过，说实在的，作先验式（*a priori*）的凭空推想毫无用处；那样我们就得重建一个纯属虚构的情境，其种种实情我们又全然不知，而重建出来的几乎必然是错的。我们大可这样假定：任何一个头脑清醒的人，无论多么不讲道德，都不会落到你所设想的那种境地。谋杀通常是一桩冲动之罪，凶手多半又是自制力薄弱之辈。这类人极不可能为处置被害者的尸身，预先做出周密而巧妙的安排。即便是精心策划的冷血凶案，其凶手——一如我方才所说——似乎也都在这一关上败下阵来。脱手人体这桩几乎无法克服的难处，不到凶手猛然发觉自己正与它面面相对，是掂不出它的分量的。
 ===Original===
 “In the case you are suggesting, the choice would seem to lie between burial on the premises or dismemberment and dispersal of the fragments; and either method would be pretty certain to lead to discovery.”
 
@@ -5828,7 +5834,7 @@ Thorndyke smiled at the bluntness of my question.
 “Exactly,” Thorndyke answered, “though we could hardly imagine a reasonably intelligent criminal adopting a watercress-bed as a hiding place.
 
 ===Chinese===
-“正是，”桑代克答道，“虽说一个头脑还过得去的罪犯，我们很难想象他会挑一片水田芥田来做藏匿之所。
+“正是，”桑代克答道，“虽说一个头脑还过得去的罪犯，我们很难想象他会挑一片水田芥田来做藏匿之所。”
 ===Original===
 “No. That was certainly an error of judgment. By the way, I thought it best to say nothing while you were talking to Bellingham, but I noticed that, in discussing the possibility of those being the bones of his brother, you made no comment on the absence of the third finger of the left hand. I am sure you didn’t overlook it, but isn’t it a point of some importance?”
 
@@ -6021,6 +6027,7 @@ Jervis grinned and was silent for awhile, refilling his pipe thoughtfully; but w
 “贝林厄姆小姐是一位非常迷人的年轻小姐，”桑代克答道。“她父亲和她本人都给我留下了极好的印象，我只盼我们能为他们效上一番劳。”说完这番庄重的小小致辞，桑代克与我握了握手；我便望着我那两位朋友上路而去，直到他们渐淡的身影，被菲特巷的黑暗吞没。
 
 ## XII A Voyage of Discovery / 十二 发现之旅
+
 ===Original===
 It was two or three mornings after my little supper party that, as I stood in the consulting-room brushing my hat preparatory to starting on my morning round, Adolphus appeared at the door to announce two gentlemen waiting in the surgery. I told him to bring them in, and a moment later Thorndyke entered, accompanied by Jervis. I noted that they looked uncommonly large in that little apartment, especially Thorndyke, but I had no time to consider this phenomenon, for the latter, when he had shaken my hand, proceeded at once to explain the object of their visit.
 
@@ -6152,7 +6159,7 @@ These were my instructions, and, considering that I was going merely to inspect 
 As I approached the mortuary it became evident that some, at least, of Thorndyke’s admonitions were by no means unnecessary. The place was in charge of a police sergeant, who watched my approach suspiciously; and some half-dozen men, obviously newspaper reporters, hovered about the entrance like a pack of jackals. I presented the coroner’s order which Mr. Marchmont had obtained, and which the sergeant read with his back against the wall, to prevent the newspaper men from looking over his shoulder.
 
 ===Chinese===
-待我走近停尸房，事情已经分明：桑代克的某些告诫，绝非无的放矢。那地方由一名警佐看管，他用怀疑的目光望着我走近；还有五六个汉子，一望便知是报记者，像一群豺狗似的在门口打转。我出示了验尸官的手令——那是马奇蒙特先生设法弄来的；警佐背抵着墙读完它，免得被报记者们从肩后偷看。
+待我走近停尸房，事情已经分明：桑代克的某些告诫，绝非无的放矢。那地方由一名警佐看管，他用怀疑的目光望着我走近；还有五六个汉子，一望便知是报社记者，像一群豺狗似的在门口打转。我出示了验尸官的手令——那是马奇蒙特先生设法弄来的；警佐背抵着墙读完它，免得被报社记者们从肩后偷看。
 ===Original===
 My credentials being found satisfactory, the door was unlocked and I entered, accompanied by three enterprising reporters, whom, however, the sergeant summarily ejected and locked out, returning to usher me into the presence and to observe my proceedings with intelligent but highly embarrassing interest.
 
@@ -6575,6 +6582,7 @@ But as I retraced my steps along the shady path I speculated profoundly on the o
 可是，当我沿着那条浓荫小径信步折返时，我对这位警官的行止作了一番深深的推想。我对那只残手的查验，得出的结论是：手指是死后、或至多临死前不久被截去的，而更可能在死后。显然另有一个人得出了同样的结论，并且把他的见解告知了巴杰探长；因为事情很明白，那位先生正穷追猛赶地觅那根失踪的手指。可是，那只手既是在锡德卡普发现的，他却为何偏偏到这里来搜寻？找到了它，他又指望从它身上问出些什么？一根手指本没有什么特别可供辨认之处——至少，指骨是没有的；而眼下这番勘查的目的，正是要判定这些遗骨所属的那个人的身份。这件事里透着神秘，透着一种意味，仿佛巴杰探长手里握着某种私下的消息。可他能有什么消息呢？又可能从哪里得来呢？这些问题我寻不出答案；直到我抵达那家就要开庭验尸审讯的简朴小客栈——我打算在那里用一顿同样简朴的午饭，好提起精神出席这场审讯——我还在徒然绕着圈子琢磨它们。
 
 ## XIII The Coroner’s Quest / 十三 验尸官的追查
+
 ===Original===
 The proceedings of that fine old institution, the coroner’s court, are apt to have their dignity impaired by the somewhat unjudicial surroundings amidst which they are conducted. The present inquiry was to be held in a long room attached to the inn, ordinarily devoted, as its various appurtenances testified, to gatherings of a more convivial character.
 
@@ -6693,7 +6701,7 @@ The cobbler directed an intimidating scowl at the witness and demanded:
 The juryman shook his enormous head dubiously as though implying that he would let it pass this time but it mustn’t happen again; and the examination of the witnesses continued, without eliciting anything that was new to me or giving rise to any incident, until the sergeant had described the finding of the right arm in the Cuckoo Pits.
 
 ===Chinese===
-那位陪审员似信似疑地摇了摇他的大脑袋，那意思仿佛是说：这一回姑且容你过去，下不为例。证人的讯问便如此继续下去，既没有问出什么于我为新的东西，也没有生出任何枝节，直到警佐陈述了在杜鹃坑发现右臂的经过。
+那位陪审员似信似疑地摇了摇他的大脑袋，那意思仿佛是说：这一回姑且容你过去，下不为例。证人的讯问便如此继续下去，既没有问出什么于我为新的东西，也没有生出任何枝节，直到警佐陈述了在布谷鸟坑发现右臂的经过。
 
 ===Original===
 “Was this an accidental discovery?” the coroner asked.
@@ -6717,7 +6725,7 @@ The coroner discreetly forbore to press this matter any further, but my friend t
 The finding of the lower half of the trunk in Staple’s Pond at Loughton was the inspector’s own achievement, but he was not boastful about it. The discovery, he remarked, followed naturally on the previous one in the Cuckoo Pits.
 
 ===Chinese===
-在洛顿的斯特普尔池里找到躯干的下半截，是探长本人的功绩，但他并不以此自夸。他说，这一发现是杜鹃坑前一次发现之后顺理成章的结果。
+在洛顿的斯特普尔池里找到躯干的下半截，是探长本人的功绩，但他并不以此自夸。他说，这一发现是布谷鸟坑前一次发现之后顺理成章的结果。
 
 ===Original===
 “Had you any private information that led you to search this particular neighborhood?” the cobbler asked.
@@ -7179,7 +7187,7 @@ All the witnesses having now been examined, the coroner proceeded to sum up and 
 “You have heard the evidence, gentlemen, of the various witnesses, and you will have perceived that it does not enable us to answer either of the questions that form the subject of this inquiry. We now know that the deceased was an elderly man, about sixty years of age, and about five feet eight to nine in height; and that his death took place from eighteen months to two years ago. That is all we know. From the treatment to which the body has been subjected we may form conjectures as to the circumstances of his death. But we have no actual knowledge. We do not know who the deceased was or how he came by his death. Consequently, it will be necessary to adjourn this inquiry until fresh facts are available, and as soon as that is the case, you will receive due notice that your attendance is required.”
 
 ===Chinese===
-“诸位，你们已经听了各位证人的证词，想必也看出来了：凭这些证词，我们回答不了构成本案的两个问题中的任何一个。如今我们知道的是：死者是个上了年纪的男人，约六十岁上下，身高约在五英尺八至九英寸之间；他的死亡发生在大约十八个月到两年之前。我们所知的尽在于此。从这具尸身所受的处置，我们未尝不能对其死亡的种种情由加以推测。但我们并没有确实的知识。我们不知道死者是谁，也不知道他是如何死的。因此，这场审讯必须延期，以待新的事实；一旦有了新的事实，你们将会及时接到通知，前来出席。
+“诸位，你们已经听了各位证人的证词，想必也看出来了：凭这些证词，我们回答不了构成本案的两个问题中的任何一个。如今我们知道的是：死者是个上了年纪的男人，约六十岁上下，身高约在五英尺八至九英寸之间；他的死亡发生在大约十八个月到两年之前。我们所知的尽在于此。从这具尸身所受的处置，我们未尝不能对其死亡的种种情由加以推测。但我们并没有确实的知识。我们不知道死者是谁，也不知道他是如何死的。因此，这场审讯必须延期，以待新的事实；一旦有了新的事实，你们将会及时接到通知，前来出席。”
 
 ===Original===
 The silence of the Court gave place to the confused noise of moving chairs and a general outbreak of eager talk amidst which I rose and made my way out into the street. At the door I encountered Dr. Summers, whose dogcart was waiting close by.
@@ -7296,6 +7304,7 @@ This was highly flattering and quite atoned for the small disappointment; with d
 这实在是一份莫大的荣宠，足以补偿方才那点小小的失望了；桑代克对我如此信托，我深感快慰，于是把信揣进衣袋，把笔记交与波尔顿，向他道了一声“晚上好”，便取路回菲特巷去了。
 
 ## XIV Which Carries the Reader Into the Probate Court / 十四 领读者进入遗嘱检验法院
+
 ===Original===
 The Probate Court wore an air of studious repose when I entered with Miss Bellingham and her father. Apparently the great and inquisitive public had not become aware of the proceedings that were about to take place, or had not realized their connection with the sensational “Mutilation Case”; but barristers and Pressmen, better informed, had gathered in some strength, and the hum of their conversation filled the air like the droning of the voluntary that ushers in a cathedral service.
 
@@ -7906,7 +7915,7 @@ Mr. Loram bowed, and as the Judge subsided into his normal state of coma he tur
 “ ‘Mr. Bellingham!’ says he. ‘I didn’t know he was here. Why didn’t you tell me?’ he says. ‘I thought he was with you, sir,’ I said. ‘I showed him into the study,’ I said. ‘Well, he wasn’t there when I came in,’ he said, ‘and he isn’t there now,’ he said. ‘Perhaps he has gone to wait in the drawing-room,’ he said. So he went and looked in the drawing-room, but he wasn’t there. Then Mr. Hurst said he thought Mr. Bellingham must have got tired of waiting and gone away; but I told him I was quite sure he hadn’t, because I had been watching all the time. Then he asked me if Mr. Bellingham was alone or whether his daughter was with him, and I said that it wasn’t Mr. Bellingham at all, but Mr. John Bellingham, and then he was more surprised than ever. I said we had better search the house to make sure whether he was there or not, and Mr. Hurst said he would come with me; so we all went over the house and looked in all the rooms, but there was not a sign of Mr. Bellingham in any of them. Then Mr. Hurst got very nervous and upset, and when he had just snatched a little dinner he ran off to catch the six thirty-one train up to town.”
 
 ===Chinese===
-“ ‘贝林厄姆先生！’他说。‘我不知道他在这儿。你怎么不告诉我？’他说。‘我以为他跟您在一块儿呢，先生，’我说。‘是我把他领进了书房，’我说。‘嗐，我进家门的时候他不在书房，’他说，‘现在也不在，’他说。‘也许他到客厅等着去了，’他说。于是他到客厅里看了看，人不在。这时赫斯特先生说，他猜贝林厄姆先生准是等得不耐烦、自己走了；可我对他说，我敢肯定他没有走，因为我一直盯着呢。他又问我，来的是贝林厄姆先生一个人呢，还是带着他女儿；我说来的根本不是贝林厄姆先生，是约翰·贝林厄姆先生，这一下他愈发吃惊了。我说，我们最好把宅子搜一遍，看看他到底在不在；赫斯特先生说他跟我一块儿去；于是我们把整座宅子走了一遍，每个房间都看了看，可哪里都没有贝林厄姆先生的一点影子。赫斯特先生这才慌了神，坐立不安，匆匆扒了几口晚饭，便跑去赶六点三十一分进城的火车了。”
+“‘贝林厄姆先生！’他说。‘我不知道他在这儿。你怎么不告诉我？’他说。‘我以为他跟您在一块儿呢，先生，’我说。‘是我把他领进了书房，’我说。‘嗐，我进家门的时候他不在书房，’他说，‘现在也不在，’他说。‘也许他到客厅等着去了，’他说。于是他到客厅里看了看，人不在。这时赫斯特先生说，他猜贝林厄姆先生准是等得不耐烦、自己走了；可我对他说，我敢肯定他没有走，因为我一直盯着呢。他又问我，来的是贝林厄姆先生一个人呢，还是带着他女儿；我说来的根本不是贝林厄姆先生，是约翰·贝林厄姆先生，这一下他愈发吃惊了。我说，我们最好把宅子搜一遍，看看他到底在不在；赫斯特先生说他跟我一块儿去；于是我们把整座宅子走了一遍，每个房间都看了看，可哪里都没有贝林厄姆先生的一点影子。赫斯特先生这才慌了神，坐立不安，匆匆扒了几口晚饭，便跑去赶六点三十一分进城的火车了。”
 
 ===Original===
 “You say that Mr. Bellingham could not have left the house because you were watching all the time. Where were you while you were watching?”
@@ -8737,17 +8746,18 @@ The decision was a great relief to me, and also, I think, to Miss Bellingham; bu
 “这样看来，我们到底不至于沦为绝对的赤贫。在‘不测之祸’的一章里，我们仍有一线生机——说不定，连可怜的约翰伯伯也还有一线生机呢。”
 
 ## XV Circumstantial Evidence / 十五 间接证据
+
 ===Original===
 The morning after the hearing saw me setting forth on my round in more than usually good spirits. The round itself was but a short one, for my list contained only a couple of “chronics,” and this, perhaps, contributed to my cheerful outlook on life. But there were other reasons. The decision of the Court had come as an unexpected reprieve and the ruin of my friends’ prospects was at least postponed. Then, I had learned that Thorndyke was back from Bristol and wished me to look in on him; and, finally, Miss Bellingham had agreed to spend this very afternoon with me, browsing round the galleries at the British Museum.
 
 ===Chinese===
-开庭次日清晨，我出门巡诊，心绪比平日格外轻快。这趟巡诊本身不过短短一程，因为名单上只有两三名“老病号”，这或许也给我的人生观添了几分亮色。但还有别的缘故。法院的裁决竟成了一场出乎意料的缓刑，至少，朋友们前景的倾覆是被推迟了。再者，我已得知桑代克从布里斯托尔回来了，要我过去看他；最后，贝林厄姆小姐已经应允，就在今天下午陪我一同去大英博物馆的展厅里浏览盘桓。
+开庭次日清晨，我出门巡诊，心绪比平日格外轻快。这趟巡诊本身不过短短一程，因为名单上只有两名“老病号”，这或许也给我的人生观添了几分亮色。但还有别的缘故。法院的裁决竟成了一场出乎意料的缓刑，至少，朋友们前景的倾覆是被推迟了。再者，我已得知桑代克从布里斯托尔回来了，要我过去看他；最后，贝林厄姆小姐已经应允，就在今天下午陪我一同去大英博物馆的展厅里浏览盘桓。
 
 ===Original===
 I had disposed of my two patients by a quarter to eleven, and three minutes later was striding down Mitre Court, all agog to hear what Thorndyke had to say with reference to my notes on the inquest. The “oak” was open when I arrived at his chambers, and a modest flourish on the little brass knocker of the inner door was answered by my quondam teacher himself.
 
 ===Chinese===
-十点三刻之前，我已经把两三名病人打发停当；三分钟后，便大步流星地下了米特巷（Mitre Court），心急火燎地想听听桑代克对我的验尸记录有何见教。来到他的寓所，外层那道“橡木门”开着，我在内门那只小铜门环上斯斯文文地叩了一记，前来应门的，正是我昔日的老师本人。
+十点三刻之前，我已经把两名病人打发停当；三分钟后，便大步流星地下了米特巷（Mitre Court），心急火燎地想听听桑代克对我的验尸记录有何见教。来到他的寓所，外层那道“橡木门”开着，我在内门那只小铜门环上斯斯文文地叩了一记，前来应门的，正是我昔日的老师本人。
 
 ===Original===
 “How good of you, Berkeley,” he said, shaking hands genially, “to look me up so early. I am alone, just looking through the report of the evidence of yesterday’s proceedings.”
@@ -9029,7 +9039,7 @@ A minute or two later we went our respective ways, Thorndyke toward Lombard Stre
 There was only one message awaiting me, and when Adolphus had delivered it (amidst mephitic fumes that rose from the basement, premonitory of fried plaice), I pocketed my stethoscope and betook myself to Gunpowder Alley, the aristocratic abode of my patient, joyfully threading the now familiar passages of Gough Square and Wine Office Court, and meditating pleasantly on the curious literary flavor that pervades these little-known regions. For the shade of the author of *Rasselas* still seems to haunt the scenes of his Titanic labors and his ponderous but homely and temperate rejoicings. Every court and alley whispers of books and of the making of books: forms of type, trundled noisily on trolleys by ink-smeared boys, salute the wayfarer at odd corners; piles of strawboard, rolls or bales of paper, drums of printing-ink or roller composition stand on the pavement outside dark entries; basement windows give glimpses into Hadean caverns tenanted by legions of printer’s devils; and the very air is charged with the hum of press and with odors of glue and paste and oil. The entire neighborhood is given up to the printer and binder; and even my patient turned out to be a guillotine-knife grinder﻿—a ferocious and revolutionary calling strangely at variance with his harmless appearance and meek bearing.
 
 ===Chinese===
-只有一张留言条等着我。阿道弗斯把它交到我手里（其时地下室正腾起一股恶臭的烟气，预示着炸鲽鱼将上灶），我便揣起听诊器，往火药巷（Gunpowder Alley）——我那位高贵病人的府邸——去；一路欢欢喜喜，穿行高夫广场（Gough Square）和酒务巷（Wine Office Court）这些如今已走熟了的巷弄，悠然玩味着弥漫在这些僻静角落里的奇特书香。因为《拉塞拉斯》（*Rasselas*）作者的幽魂，似乎仍在这些旧址间流连——流连他那些泰坦式的浩大劳作，和他那笨重而家常、有节制的欢庆。每一条院落与巷子，都在悄声议论着书、议论着书的制作：浑身墨污的少年推着小车，把一版版活字轰隆隆地运过，在古怪的拐角向行人致意；草纸板的堆垛、成卷成捆的纸张、一桶桶的印刷油墨或墨辊胶，陈列在黑洞洞的门户旁的人行道上；地下室的窗口里，可以瞥见一座座冥府般的窟穴，穴中糜集着成群的印刷小鬼；连空气里都饱含着印刷机的嗡鸣，饱含着胶水、糨糊和油料的气味。整个街坊全交给了印刷匠与装订匠；连我这位病人，到头来也查出是一位闸刀磨刀匠——一门凶悍而革命的营生，同他那无害的相貌与温顺的举止奇怪地不相称。
+只有一张留言条等着我。阿道弗斯把它交到我手里（其时地下室正腾起一股恶臭的烟气，预示着炸鲽鱼将上灶），我便揣起听诊器，往火药巷（Gunpowder Alley）——我那位高贵病人的府邸——去；一路欢欢喜喜，穿行高夫广场（Gough Square）和酒务巷（Wine Office Court）这些如今已走熟了的巷弄，悠然玩味着弥漫在这些僻静角落里的奇特书香。因为《拉塞拉斯》（*Rasselas*）作者的幽魂，似乎仍在这些旧址间流连——流连他那些泰坦式的浩大劳作，和他那笨重而家常、有节制的欢庆。每一条院落与巷子，都在悄声议论着书、议论着书的制作：浑身墨污的少年推着小车，把一版版活字轰隆隆地运过，在古怪的拐角向行人致意；草纸板的堆垛、成卷成捆的纸张、一桶桶的印刷油墨或墨辊胶，陈列在黑洞洞的门户旁的人行道上；地下室的窗口里，可以瞥见一座座冥府般的窟穴，穴中麇集着成群的印刷小鬼；连空气里都饱含着印刷机的嗡鸣，饱含着胶水、糨糊和油料的气味。整个街坊全交给了印刷匠与装订匠；连我这位病人，到头来也查出是一位闸刀磨刀匠——一门凶悍而革命的营生，同他那无害的相貌与温顺的举止奇怪地不相称。
 
 ===Original===
 I was in good time at my tryst, despite the hindrances of fried plaice and invalid guillotinists; but, early as I was, Miss Bellingham was already waiting in the garden﻿—she had been filling a bowl with flowers﻿—ready to sally forth.
@@ -9266,6 +9276,7 @@ Simultaneously we uttered an exclamation of surprise; for the investigator was M
 我们不约而同地发出一声惊呼；因为那位查勘者，竟是杰利科先生。
 
 ## XVI O Artemidorus, Farewell! / 十六 啊，阿耳忒弥多鲁斯，永别了！
+
 ===Original===
 Whether or not Mr. Jellicoe was surprised to see us, it is impossible to say. His countenance (which served the ordinary purposes of a face, inasmuch as it contained the principal organs of special sense, with inlets to the alimentary and respiratory tracts) was, as an apparatus for the expression of the emotions, a total failure. To a thought-reader it would have been about as helpful as the face carved upon the handle of an umbrella; a comparison suggested, perhaps, by a certain resemblance to such an object. He advanced, holding open his notebook and pencil, and having saluted us with a stiff bow and an old-fashioned flourish of his hat, shook hands rheumatically and waited for us to speak.
 
@@ -9348,7 +9359,7 @@ Whether or not Mr. Jellicoe was surprised to see us, it is impossible to say. H
 “No, not at all,” replied Miss Bellingham (which was grossly untrue; he was interrupting *me* most intolerably); “we were going to the British Museum and just looked in here on our way.”
 
 ===Chinese===
-“哪里，一点也不，”贝林厄姆小姐答道（这话纯属不实；他把我*打搅得简直忍无可忍）；“我们正要去大英博物馆，顺路进来看看。”
+“哪里，一点也不，”贝林厄姆小姐答道（这话纯属不实；他把*我*打搅得简直忍无可忍）；“我们正要去大英博物馆，顺路进来看看。”
 
 ===Original===
 “Ha,” said Mr. Jellicoe, “now, I happen to be going to the Museum too, to see Doctor Norbury. I suppose that is another coincidence?”
@@ -9426,7 +9437,7 @@ The lawyer looked at me suspiciously for a few moments and then remarked:
 “Oh, hasn’t my father told you? It occurred while he was staying with us. He slipped from a curb and broke one of the bones of the left ankle﻿—somebody’s fracture﻿—”
 
 ===Chinese===
-“哦，我父亲没跟您说过么？那是在他住到我们家的时候出的岔子。他在路边石上滑了一跤，摔断了左踝的一块骨头——某某氏骨折——”
+“哦，我父亲没跟你说过么？那是在他住到我们家的时候出的岔子。他在路边石上滑了一跤，摔断了左踝的一块骨头——某某氏骨折——”
 
 ===Original===
 “Pott’s?”
@@ -9606,7 +9617,7 @@ Insensibly, as we talked, we had drawn near to the mummy of Artemidorus, and now
 Could the change be due to our friendship? As I asked myself the question, my heart leaped with a new hope. I yearned to tell her all that she was to me﻿—all that I hoped we might be to one another in the years to come.
 
 ===Chinese===
-这变化，莫非是我们的友谊所致？当我这样自问时，我的心因一线新的希望而悸动。我渴望告诉她，她于我是怎样的一切——渴望告诉我们，在未来的岁月里，彼此或许能成为怎样的一切。
+这变化，莫非是我们的友谊所致？当我这样自问时，我的心因一线新的希望而悸动。我渴望告诉她，她于我是怎样的一切——渴望告诉她，在未来的岁月里，我盼望我们彼此能成为怎样的一切。
 
 ===Original===
 At length I ventured to break in upon her reverie.
@@ -9672,7 +9683,7 @@ She laughed gaily. “Then,” said she, “I am satisfied, for I am sure you kn
 “I know because it is he who gave you to me to be my friend. Don’t you remember?”
 
 ===Chinese===
-“我知道，因为正是他把你说给我、要你做我朋友的。你不记得了么？”
+“我知道，因为正是他把你交给我、要你做我朋友的。你不记得了么？”
 
 ===Original===
 “Yes, I remember,” she answered softly. “It was when you were so sympathetic with my foolish whim that I felt we were really friends.”
@@ -9885,17 +9896,18 @@ Presently I raised my eyes and met those of the portrait. The sweet, pensive fac
 终于，我抬起眼睛，迎上了画像的那双眼睛。那位古希腊老移民的甜美而忧郁的脸，正怅然望着我，仿佛要给我安慰；仿佛要告诉我，当年他在阳光和煦的法尤姆过活时，也曾识得忧愁。一缕细微的慰藉，仿佛干玫瑰叶的一丝幽香，从那张友善的脸上散发出来——这张脸见过我的幸福的降生，也眼看着它凋萎、消逝。我终于转过身去，向他默然道别；待我回首再望，他仿佛正以一声温柔的诀别，送我上路。
 
 ## XVII The Accusing Finger / 十七 指控的手指
+
 ===Original===
 Of my wanderings after I left the Museum on that black and dismal *dies irae*, I have but a dim recollection. But I must have traveled a quite considerable distance, since it wanted an hour or two to the time for returning to the surgery, and I spent the interval walking swiftly through streets and squares, unmindful of the happenings around, intent only on my present misfortune, and driven by a natural impulse to seek relief in bodily exertion. For mental distress sets up, as it were, a sort of induced current of physical unrest; a beneficent arrangement, by which a dangerous excess of emotional excitement may be transformed into motor energy, and so safely got rid of. The motor apparatus acts as a safety-valve to the psychical; and if the engine races for a while, with the onset of a bodily fatigue the emotional pressure-gauge returns to a normal reading.
 
 ===Chinese===
-在那个阴沉晦暗的*dies irae*（震怒之日）离开博物馆之后，我一路如何游荡，如今只余模糊的记忆。但想必走了颇远的一段路，因为离回诊所应诊的时辰还差一两个钟头，我便把这段光阴消磨在疾行于街衢广场之间，对周遭发生的一切浑不在意，一心只念着眼下的不幸，又受着天性冲动的驱使，想借身体的操劳寻求排遣。原来精神上的痛苦，好比诱发出一股肉体不安的感应电流；这是一种仁慈的安排，凭着它，情绪亢奋那危险的超载得以转化为运动的能量，从而安然消解。运动器官之于心灵，恰似一只安全阀；引擎纵然轰鸣狂转一阵，待到肉体疲劳袭来，情绪的压力表也就回落到正常的读数上了。
+在那个阴沉晦暗的“震怒之日”（*dies irae*）离开博物馆之后，我一路如何游荡，如今只余模糊的记忆。但想必走了颇远的一段路，因为离回诊所应诊的时辰还差一两个钟头，我便把这段光阴消磨在疾行于街衢广场之间，对周遭发生的一切浑不在意，一心只念着眼下的不幸，又受着天性冲动的驱使，想借身体的操劳寻求排遣。原来精神上的痛苦，好比诱发出一股肉体不安的感应电流；这是一种仁慈的安排，凭着它，情绪亢奋那危险的超载得以转化为运动的能量，从而安然消解。运动器官之于心灵，恰似一只安全阀；引擎纵然轰鸣狂转一阵，待到肉体疲劳袭来，情绪的压力表也就回落到正常的读数上了。
 
 ===Original===
 And so it was with me. At first I was conscious of nothing but a sense of utter bereavement, of the shipwreck of all my hopes. But, by degrees, as I threaded my way among the moving crowds, I came to a better and more worthy frame of mind. After all, I had lost nothing that I had ever had. Ruth was still all that she had ever been to me﻿—perhaps even more; and if that had been a rich endowment yesterday, why not today also? And how unfair it would be to her if I should mope and grieve over a disappointment that was no fault of hers and for which there was no remedy? Thus I reasoned with myself, and to such purpose that, by the time I reached Fetter Lane, my dejection had come to quite manageable proportions and I had formed the resolution to get back to the *status quo ante bellum* as soon as possible.
 
 ===Chinese===
-我便是如此。起初我只觉万般失落，所有希望尽数倾覆。然而，在熙攘人流中穿行渐久，我的心境也渐渐好转，变得较为达观。毕竟，我并未失去任何曾经拥有的东西。露丝于我仍是她一向的那样——甚或更有过之；倘若这份丰厚的赐予昨天值得珍视，今天何尝不然？况且，这场失意既非她的过错，又无可挽回，我若为此郁郁寡欢、自伤自怜，对她岂非不公？我如此这般与自己讲理，竟颇见成效：待走到菲特巷时，我的沮丧已缩成相当可控的分量，并且拿定主意，要尽早恢复*status quo ante bellum*（战前原状）。
+我便是如此。起初我只觉万般失落，所有希望尽数倾覆。然而，在熙攘人流中穿行渐久，我的心境也渐渐好转，变得较为达观。毕竟，我并未失去任何曾经拥有的东西。露丝于我仍是她一向的那样——甚或更有过之；倘若这份丰厚的赐予昨天值得珍视，今天何尝不然？况且，这场失意既非她的过错，又无可挽回，我若为此郁郁寡欢、自伤自怜，对她岂非不公？我如此这般与自己讲理，竟颇见成效：待走到菲特巷时，我的沮丧已缩成相当可控的分量，并且拿定主意，要尽早恢复“战前原状”（*status quo ante bellum*）。
 
 ===Original===
 About eight o’clock, as I was sitting alone in the consulting-room, gloomily persuading myself that I was now quite resigned to the inevitable, Adolphus brought me a registered packet, at the handwriting on which my heart gave such a bound that I had much ado to sign the receipt. As soon as Adolphus had retired (with undissembled contempt of the shaky signature) I tore open the packet, and as I drew out a letter a tiny box dropped on the table.
@@ -9919,7 +9931,7 @@ The letter was all too short, and I devoured it over and over again with the eag
 > 我亲爱的保罗：
 > 原谅我今天下午那样突然地离你而去，还让你那样难过。我此刻清醒明理多了，因此向你致意，并求你不要为那永远不能之事悲伤。那是全然不可能的，亲爱的朋友；我恳求你，看在你对我的情分上，永远不要再提起它；永远不要再让我觉得，你给了我那么多，而我所能回报的却这样少。这一阵子也不要设法来看我。我会惦念你的来访，我父亲也会——他是很喜欢你的；不过在我们能重续旧谊之前——如果终究能够的话——还是不相见的好。
 > 随信寄上一件小小的纪念物，以防我们会在人生的洄流中各自漂散。就是我跟你说起过的那枚戒指——我伯父给我的那枚。你的手生得小，兴许戴得进去；但无论如何，请留着它，纪念我们的友谊。戒面上的图纹是俄塞里斯之眼，那是个神秘的象征，我对它怀有一种近乎迷信的深情，我那可怜的伯父亦复如此——他竟真的让它以朱砂纹在自己的胸前。它意味着：亡者的伟大审判者俯视世人，务教正义得伸、真理得胜。所以，我将你托付给善良的俄塞里斯；愿他的眼睛看顾着你，在你那
-> 挚爱你的朋友**露丝**不在跟前的时日里，永远守护着你的安康。
+> 挚爱你的朋友露丝不在跟前的时日里，永远守护着你的安康。
 
 ===Original===
 It was a sweet letter, I thought, even if it carried little comfort; quiet and reticent like its writer, but with an undertone of affection. I laid it down at length, and, taking the ring from its box, examined it fondly. Though but a copy, it had all the quaintness and feeling of the antique original, and, above all, it was fragrant with the spirit of the giver. Dainty and delicate, wrought of silver and gold, with an inlay of copper, I would not have exchanged it for the Koh-i-noor; and when I had slipped it on my finger its tiny eye of blue enamel looked up at me so friendly and companionable that I felt the glamour of the old-world superstition stealing over me too.
@@ -9939,13 +9951,13 @@ Not a single patient came in this evening, which was well for me (and also for t
 
 ===Chinese===
 > 如今，最亲爱的，我要说的都已说尽；一次说了，便永远说了，这个话题我绝不再开口（此刻其实也并不在开口）“直到时势改变”。倘若时势永不改变——倘若当真有那么一天，你我白发苍苍、皱着鼻子并肩而坐，把可怜的老下巴拄在手杖上，絮絮叨叨、和和气气地念叨那些“本来或许可以”——只要善良的俄塞里斯当初肯出场应战——我也依然心满意足，因为露丝，你的友谊胜过另一个女人的爱情。你看，我已领受了我那碗麦片粥，仍按时含笑上场——请恕我用拳击的比方——我忠实地向你保证，一切听你的吩咐，再不让你难过。
-> 你忠实而深情的朋友，**保罗**。
+> 你忠实而深情的朋友，保罗。
 
 ===Original===
 This letter I addressed and stamped, and then, with a wry grimace which I palmed off on myself (but not on Adolphus) as a cheerful smile, I went out and dropped it into the postbox; after which I further deluded myself by murmuring *Nunc dimittis* and assuring myself that the incident was now absolutely closed.
 
 ===Chinese===
-我在信封上写好地址、贴上邮票，随即扮出一个扭曲的怪相——我骗自己说（却骗不过阿道弗斯）那是一副愉快的笑容——出门把信投进了邮筒；之后我又低声念着*Nunc dimittis*（西面颂），哄骗自己说这段公案如今已彻底了结。
+我在信封上写好地址、贴上邮票，随即扮出一个扭曲的怪相——我骗自己说（却骗不过阿道弗斯）那是一副愉快的笑容——出门把信投进了邮筒；之后我又低声念着《西面颂》（*Nunc dimittis*），哄骗自己说这段公案如今已彻底了结。
 
 ===Original===
 But despite this comfortable assurance I was, in the days that followed, an exceedingly miserable young man. It is all very well to write down troubles of this kind as trivial and sentimental. They are nothing of the kind. When a man of essentially serious nature has found the one woman of all the world who fulfils his highest ideals of womanhood, who is, in fact, a woman in ten thousand, to whom he has given all that he has to give of love and worship, the sudden wreck of all his hopes is no small calamity. And so I found it. Resign myself as I would to the bitter reality, the ghost of the might-have-been haunted me night and day, so that I spent my leisure wandering abstractedly about the streets, always trying to banish thought and never for an instant succeeding. A great unrest was upon me; and when I received a letter from Dick Barnard announcing his arrival at Madeira, homeward bound, I breathed a sigh of relief. I had no plans for the future, but I longed to be rid of the now irksome, routine of the practise﻿—to be free to come and go when and how I pleased.
@@ -10149,7 +10161,7 @@ Thus encouraged, I poured out the story of my little romance; bashfully at first
 “Oh, come, Berkeley!” he protested, “don’t rate us too low. The humblest of creatures has its uses﻿—‘even the little pismire,’ you know, as Izaak Walton tells us. Why, I have got substantial help from a stamp-collector. And then reflect upon the motor-scorcher and the earthworm and the blowfly. All these lowly creatures play their parts in the scheme of nature; and shall we cast out the medical jurist as nothing worth?”
 
 ===Chinese===
-“哦，得了，伯克利！”他抗议道，“别把咱们估得太低。最卑微的生物也有它的用处——“就连小小的蚂蚁”，你知道，伊萨克·沃尔顿就这样告诉我们。嘿，我还从一位集邮家那里得到过实实在在的帮助呢。再想想飙车的人、蚯蚓和绿头苍蝇吧。这些低微的角色都在大自然的蓝图中各尽其职；难道倒要把法医学家当作一钱不值的东西扫地出门么？”
+“哦，得了，伯克利！”他抗议道，“别把咱们估得太低。最卑微的生物也有它的用处——‘就连小小的蚂蚁’，你知道，伊萨克·沃尔顿就这样告诉我们。嘿，我还从一位集邮家那里得到过实实在在的帮助呢。再想想飙车的人、蚯蚓和绿头苍蝇吧。这些低微的角色都在大自然的蓝图中各尽其职；难道倒要把法医学家当作一钱不值的东西扫地出门么？”
 
 ===Original===
 I laughed dejectedly at my teacher’s genial irony.
@@ -10386,7 +10398,7 @@ The paragraph was only a short one, and I read it through in less than a minute.
 
 ===Chinese===
 > 那具残缺人体遗骸的一部分分别在肯特郡与埃塞克斯郡多处发现，围绕它们的谜团，如今得到了一个局部的、而且极为不祥的解答。警方一直疑心，那些遗骸便是约翰·贝林厄姆先生的——此人大约两年前在颇有几分可疑的情形中失踪。如今这一问题已无可置疑，因为锡德卡普发现的那只手上原先缺失的手指，已在一眼废井的井底寻获，*并且与一枚戒指同在*；该戒指经辨认证实为约翰·贝林厄姆先生素常佩戴之物。
-> 井所在园子的那座宅子，属被害者所有，失踪案发生时由其胞弟戈弗雷·贝林厄姆先生租住。但后者此后不久即行迁出，房子从此空置。近来这宅子开工修缮，那口井也因此得以抽干淘净。据说侦探督察巴杰正在那一带搜寻更多遗骸，听闻淘井之事，便坐着吊桶下到井底查验，在那儿找到了那三根骨头与那枚戒指。
+> 井所在园子的那座宅子，属被害者所有，失踪案发生时由其胞弟戈弗雷·贝林厄姆先生租住。但后者此后不久即行迁出，房子从此空置。近来这宅子开工修缮，那口井也因此得以抽干淘净。据说巴杰探长正在那一带搜寻更多遗骸，听闻淘井之事，便坐着吊桶下到井底查验，在那儿找到了那三根骨头与那枚戒指。
 > 如此，尸身的身份已确凿无疑地认定；剩下的问题便是：是谁杀了约翰·贝林厄姆？人们当还记得，就在他失踪当天，这座宅子的园子里发现过一件小饰物，显系从他的表链上崩落；此后他在人间便再无踪影。这些事实究竟意味着什么，时间自会昭示。
 
 ===Original===
@@ -10432,6 +10444,7 @@ For a moment a blind fury possessed me. An insane impulse urged me to give battl
 一时之间，一股盲目的狂怒攫住了我。一种疯狂的冲动怂恿我向这个闯来的人开战；在这家伙身上，为他人到此出现的侮辱复仇。幸而这冲动只是转瞬即逝，我未及有任何举动便自持住了。可是那两个警察的出现，把危险径直拉到了眼前，赋予它一种可怕的实在。一阵恐怖的冷汗沁出我的额头，两耳嗡嗡作响，我脚步踉跄地走出巷口，到了菲特巷。
 
 ## XVIII John Bellingham / 十八 约翰·贝林厄姆
+
 ===Original===
 The next few days were a very nightmare of horror and gloom. Of course, I repudiated my acceptance of the decree of banishment that Ruth had passed upon me. I was her friend, at least, and in time of peril my place was at her side. Tacitly﻿—though thankfully enough, poor girl!﻿—she had recognized the fact and made me once more free of the house.
 
@@ -10582,7 +10595,7 @@ We walked silently up the court. The lady at the window greeted us with a smilin
 “Yes, I did. And I can’t give you any details now. All I know is that Doctor Norbury has had a letter from a friend of his in Berlin, an Egyptologist, as I understand, named Lederbogen, who refers to an English acquaintance of his and Norbury’s whom he saw in Vienna about a year ago. He cannot remember the Englishman’s name, but from some of the circumstances Norbury seems to think that he is referring to your Uncle John. Of course, if this should turn out to be really the case, it would set everything straight; so Thorndyke was anxious that you and your father should meet Norbury and talk it over.”
 
 ===Chinese===
-“是啊，是匆匆写的。眼下我也说不出什么细节。我只知道诺伯里医生接到他柏林一位朋友的来信，据我理解是位埃及学家，名叫莱德博根，信中提到一位他和诺伯里都认识的英国朋友，说是约一年前在维也纳见过他。他想不起那位英国人的名字，但从某些情形看，诺伯里似乎认为他指的就是你伯父约翰。当然，倘若果真如此，一切便都迎刃而解了；所以桑代克急欲让你和你父亲见见诺伯里，当面商谈。”
+“是啊，是匆匆写的。眼下我也说不出什么细节。我只知道诺伯里博士接到他柏林一位朋友的来信，据我理解是位埃及学家，名叫莱德博根，信中提到一位他和诺伯里都认识的英国朋友，说是约一年前在维也纳见过他。他想不起那位英国人的名字，但从某些情形看，诺伯里似乎认为他指的就是你伯父约翰。当然，倘若果真如此，一切便都迎刃而解了；所以桑代克急欲让你和你父亲见见诺伯里，当面商谈。”
 
 ===Original===
 “I see,” said Ruth. Her tone was thoughtful but by no means enthusiastic.
@@ -10624,7 +10637,7 @@ We walked silently up the court. The lady at the window greeted us with a smilin
 She shook her head. “My dear Paul,” she said quietly, “it is useless to delude ourselves. Every known fact points to the certainty that it is his body. John Bellingham is dead: there can be no doubt of that. And to everyone except his unknown murderer and one or two of my own loyal friends, it must seem that his death lies at my door. I realized from the beginning that the suspicion lay between George Hurst and me; and the finding of the ring fixes it definitely on me. I am only surprised that the police have made no move yet.”
 
 ===Chinese===
-她摇了摇头。“我亲爱的保罗，”她平静地说，“自己骗自己是没用的。每一件已知的事实都指明，那就是他的尸体。约翰·贝林厄姆死了：这一点无可怀疑。在除那不知名的凶手和我自己一两位忠实朋友之外的所有人看来，他的死必定要算在我头上。我从一开始就明白，嫌疑不出乔治·赫斯特和我两人之间；戒指一找到，嫌疑便落定在我身上了。我只是奇怪，警方至今还没有动手。
+她摇了摇头。“我亲爱的保罗，”她平静地说，“自己骗自己是没用的。每一件已知的事实都指明，那就是他的尸体。约翰·贝林厄姆死了：这一点无可怀疑。在除那不知名的凶手和我自己一两位忠实朋友之外的所有人看来，他的死必定要算在我头上。我从一开始就明白，嫌疑不出乔治·赫斯特和我两人之间；戒指一找到，嫌疑便落定在我身上了。我只是奇怪，警方至今还没有动手。”
 
 ===Original===
 The quiet conviction of her tone left me for a while speechless with horror and despair. Then I recalled Thorndyke’s calm, even confident, attitude, and I hastened to remind her of it.
@@ -10702,13 +10715,13 @@ The mystery was solved, when we reached the landing, by a slip of paper fixed by
 At the Temple gate I hailed a hansom, and we were soon speeding westward and north to the soft twinkle of the horse’s bell.
 
 ===Chinese===
-在坦普尔大门口我唤了一辆双轮马车，不多时我们便向西再折北疾驰而去，一路伴着马铃柔和的叮当声。
+在内殿大门口我唤了一辆双轮马车，不多时我们便向西再折北疾驰而去，一路伴着马铃柔和的叮当声。
 
 ===Original===
 “What are these experiments that Doctor Thorndyke refers to?” she asked presently.
 
 ===Chinese===
-“桑代克医生提起的那些实验是怎么回事？”过了一会儿她问。
+“桑代克博士提起的那些实验是怎么回事？”过了一会儿她问。
 
 ===Original===
 “I can only answer you vaguely,” I replied. “Their object, I believe, is to ascertain whether the penetrability of organic substances by the X-rays becomes altered by age; whether, for instance, an ancient block of wood is more or less transparent to the rays than a new block of the same size.”
@@ -11236,7 +11249,7 @@ Dr. Norbury drew his breath in sharply through his teeth. “This is a gruesome
 “Not at all,” replied Thorndyke. “He *was* as matters *stood*; but he is not now. You are forgetting the condition of clause two. That clause sets forth the conditions under which Godfrey Bellingham shall inherit the bulk of the estate and become the co-executor and those conditions are: ‘that the body of the testator shall be deposited in some authorized place for the reception of the bodies of the dead, situate within the boundaries of, or appertaining to some place of worship within, the parish of St. George, Bloomsbury, and St. Giles in the Fields, or St. Andrew above the Bars and St. George the Martyr.’ Now Egyptian mummies are bodies of the dead, and this Museum is an authorized place for their reception; and this building is situate within the boundaries of the parish of St. George, Bloomsbury. Therefore the provisions of clause two have been duly carried out and therefore Godfrey Bellingham is the principal beneficiary under the will, and the co-executor, in accordance with the wishes of the testator. Is that quite clear?”
 
 ===Chinese===
-“完全不是，”桑代克答道。“事态*如彼*之时，他*曾*是；如今已不是了。你忘了第二条的条件。那一条开列了戈弗雷·贝林厄姆继承遗产大宗、并成为共同执行人所须满足的条件，即：‘立遗嘱人之遗体，应安放于布卢姆斯伯里圣乔治与田野圣吉尔斯两堂区、或栏上圣安德鲁与殉道者圣乔治两堂区境内、或其所属礼拜堂之内、经核准收殓死者遗体之场所。’而埃及木乃伊正是死者之遗体，本馆正是经核准收殓它们的场所；本馆又坐落于布卢姆斯伯里圣乔治堂区境内。因此，第二条的规定业已正当履行；因此，戈弗雷·贝林厄姆便是本遗嘱之下的主要受益人，并循立遗嘱人之意愿，成为共同执行人。这样说，清楚了吗？”
+“完全不是，”桑代克答道。“事态*如彼*之时，他*曾*是；如今已不是了。你忘了第二条的条件。那一条开列了戈弗雷·贝林厄姆继承遗产大宗、并成为共同执行人所须满足的条件，即：‘立遗嘱人之遗体，应安放于布鲁姆斯伯里圣乔治与田野圣吉尔斯两堂区、或栏上圣安德鲁与殉道者圣乔治两堂区境内、或其所属礼拜堂之内、经核准收殓死者遗体之场所。’而埃及木乃伊正是死者之遗体，本馆正是经核准收殓它们的场所；本馆又坐落于布鲁姆斯伯里圣乔治堂区境内。因此，第二条的规定业已正当履行；因此，戈弗雷·贝林厄姆便是本遗嘱之下的主要受益人，并循立遗嘱人之意愿，成为共同执行人。这样说，清楚了吗？”
 
 ===Original===
 “Perfectly,” said Dr. Norbury; “and a most astonishing coincidence﻿—but, my dear young lady, had you not better sit down? You are looking very ill.”
@@ -11434,7 +11447,7 @@ I looked at Ruth to see what she wished.
 “Yes, I understand,” I said hastily. And I did. Mr. Bellingham was a man of strong emotions and would probably be somewhat overcome by the sudden change of fortune and the news of his brother’s tragic death.
 
 ===Chinese===
-“是，我明白，”我连忙说。我也确实明白。贝林厄姆先生情感深厚，骤然时来运转、又闻弟弟惨死的噩耗，只怕一时承受不住。
+“是，我明白，”我连忙说。我也确实明白。贝林厄姆先生情感深厚，骤然时来运转、又闻兄长惨死的噩耗，只怕一时承受不住。
 
 ===Original===
 “In that case,” said Thorndyke, “I will bespeak your services. Will you go on and wait for me at my chambers, when you have seen Miss Bellingham home?”
@@ -11503,6 +11516,7 @@ She put up her face frankly to be kissed and then ran up to the ancient door; wh
 她大大方方地仰起脸来领受一吻，随后便奔向那扇古老的门；站在那儿向我挥手，作最后的道别。高墙下那扇破旧的门在我身后合上，把她掩没了；但她爱情的光一路伴着我，把那条晦暗的街道，化作了一条荣耀之路。
 
 ## XIX A Strange Symposium / 十九 奇异的座谈会
+
 ===Original===
 It came upon me with something of a shock of surprise to find the scrap of paper still tacked to the oak of Thorndyke’s chambers. So much had happened since I had last looked on it that it seemed to belong to another epoch of my life. I removed it thoughtfully and picked out the tack before entering, and then, closing the inner door, but leaving the oak open, I lit the gas and fell to pacing the room.
 
@@ -11663,7 +11677,7 @@ Inspector Badger was thunderstruck. Also he was visibly annoyed. The salt which 
 The distance from the Temple to Lincoln’s Inn is not great. In five minutes we were at the gateway in Chancery Lane, and a couple of minutes later saw us gathered round the threshold of the stately old house in New Square.
 
 ===Chinese===
-从坦普尔到林肯律师学院路途不远。五分钟工夫，我们已到大法官巷（Chancery Lane）的院门口；再过两分钟，一行人便齐集在新广场那座气派老宅的门阶前。
+从内殿到林肯律师学院路途不远。五分钟工夫，我们已到大法官巷（Chancery Lane）的院门口；再过两分钟，一行人便齐集在新广场那座气派老宅的门阶前。
 
 ===Original===
 “Seems to be a light in the first-floor front,” said Badger. “You’d better move away before I ring the bell.”
@@ -11891,7 +11905,7 @@ Mr. Jellicoe’s head disappeared and the window closed. After a short pause we
 “They are Doctor Berkeley and Doctor Jervis,” said Thorndyke.
 
 ===Chinese===
-“这两位是伯克利博士和杰维斯博士。”桑代克说。
+“这两位是伯克利医生和杰维斯医生。”桑代克说。
 
 ===Original===
 “Ha!” said Mr. Jellicoe; “very kind and attentive of them to call. Pray, come in, gentlemen. I am sure you will be interested to hear our little discussion.”
@@ -11921,7 +11935,7 @@ He held the door open with a certain stiff courtesy, and we all entered the hall
 “Since last Monday evening, when I had the pleasure of seeing you conversing with my friend Doctor Berkeley at the Inner Temple gate, and then inferred that you were retained in the case. That was a circumstance that had not been fully provided for. May I offer you gentlemen a glass of sherry?”
 
 ===Chinese===
-“从上礼拜一晚上起。那晚我有幸看见您在内殿大门口与敝友伯克利博士交谈，随即推断您已受聘承办此案。这一层情形，原是未曾完全料到的。几位先生可要来一杯雪利酒？”
+“从上礼拜一晚上起。那晚我有幸看见您在内殿大门口与敝友伯克利医生交谈，随即推断您已受聘承办此案。这一层情形，原是未曾完全料到的。几位先生可要来一杯雪利酒？”
 
 ===Original===
 As he spoke he placed on the table a decanter and a tray of glasses, and looked at us interrogatively with his hand on the stopper.
@@ -12173,7 +12187,7 @@ Thorndyke acquiesced with a bow, and Mr. Jellicoe, having seated himself in his
 “Nearly two years had passed before I heard anything more of the case. Then it was brought to my notice by my friend, Doctor Berkeley, and I became acquainted with certain new facts, which I will consider in the order in which they became known to me.
 
 ===Chinese===
-“此后近两年，此案再无音讯。后来，我的朋友伯克利博士把它引到了我的眼前，我这才得知若干新的事实。下面我便按它们为我所知的先后，逐一考量。
+“此后近两年，此案再无音讯。后来，我的朋友伯克利医生把它引到了我的眼前，我这才得知若干新的事实。下面我便按它们为我所知的先后，逐一考量。
 
 ===Original===
 “The first new light on the case came from the will. As soon as I had read the document I felt convinced that there was something wrong. The testator’s evident intention was that his brother should inherit the property, whereas the construction of the will was such as almost certainly to defeat that intention. The devolution of the property depended on the burial clause﻿—clause two; but the burial arrangement would ordinarily be decided by the executor, who happened to be Mr. Jellicoe. Thus the will left the disposition of the property under the control of Mr. Jellicoe, though his action could have been contested.
@@ -12191,7 +12205,7 @@ Thorndyke acquiesced with a bow, and Mr. Jellicoe, having seated himself in his
 “But the most startling peculiarity of the will was the way in which it fitted the circumstances of the disappearance. It looked as if clause two had been drawn up with those very circumstances in view. Since, however, the will was ten years old, this was impossible. But if clause two could not have been devised to fit the disappearance, could the disappearance not have been devised to fit clause two? That was by no means impossible: under the circumstances it looked rather probable. And if it had been so contrived, who was the agent in that contrivance? Hurst stood to benefit, but there was no evidence that he even knew the contents of the will. There only remained Mr. Jellicoe, who had certainly connived at the misdrawing of the will for some purpose of his own﻿—some dishonest purpose.
 
 ===Chinese===
-“但遗嘱最令人骇异之处，在于它与失踪情形丝丝入扣的贴合。第二条仿佛正是照着那些情形拟出来的。然而遗嘱已有十年之龄，这便不可能了。可是，倘若不是第二条为失踪案量身而设，那么，会不会是失踪案为第二条量身而设呢？这绝非不可能：在此情形之下，反倒颇有可能。倘若真是这样筹划的，那筹划之人又是谁？赫斯特可以得利，却无证据表明他连遗嘱的内容都不甚了了。剩下的便只有杰利科先生——他确曾对遗嘱的错拟听之任之，为他自己的某种目的——某种见不得人的目的。
+“但遗嘱最令人骇异之处，在于它与失踪情形丝丝入扣的贴合。第二条仿佛正是照着那些情形拟出来的。然而遗嘱已有十年之龄，这便不可能了。可是，倘若不是第二条为失踪案量身而设，那么，会不会是失踪案为第二条量身而设呢？这绝非不可能：在此情形之下，反倒颇有可能。倘若真是这样筹划的，那筹划之人又是谁？赫斯特可以得利，却无证据表明他甚至知晓遗嘱的内容。剩下的便只有杰利科先生——他确曾对遗嘱的错拟听之任之，为他自己的某种目的——某种见不得人的目的。
 
 ===Original===
 “The evidence of the will, then, pointed to Mr. Jellicoe as the agent in the disappearance, and, after reading it, I definitely suspected him of the crime.
@@ -12293,7 +12307,7 @@ He bowed stiffly to Thorndyke (who returned his bow with equal stiffness), light
 “Doctor Berkeley’s observations,” Thorndyke resumed, “together with the medical evidence at the inquest, led me to certain conclusions.
 
 ===Chinese===
-“伯克利博士的查验所得，”桑代克续道，“连同验尸庭审讯中的医学证词，使我得出了若干结论。
+“伯克利医生的查验所得，”桑代克续道，“连同验尸庭审讯中的医学证词，使我得出了若干结论。
 
 ===Original===
 “Let me state the facts which were disclosed.
@@ -12590,6 +12604,7 @@ He opened the silver case and selected a fresh cigarette, which, however, he did
 他打开银烟盒，拣出一支新烟，却没有点燃。巴杰探长掏出一本丧气沉沉的笔记本，摊开搁在膝上；我们其余诸人也在椅子里各安其位，怀着不小的好奇，只等聆听杰利科先生的陈述。
 
 ## XX The End of the Case / 二十 本案的终结
+
 ===Original===
 A profound silence had fallen on the room and its occupants. Mr. Jellicoe sat with his eyes fixed on the table as if deep in thought, the unlighted cigarette in one hand, the other grasping the tumbler of water. Presently Inspector Badger coughed impatiently and he looked up. “I beg your pardon, gentlemen,” he said. “I am keeping you waiting.”
 
@@ -12726,7 +12741,7 @@ He took a sip from the tumbler, opened a matchbox and took out a match, but appa
 “After careful consideration, I decided to adopt the plan. I went downstairs and sent the caretaker on an errand to the Law Courts. Then I returned and carried the deceased up to one of the third-floor rooms, where I removed his clothes and laid him out on a long packing-case in the position in which he would lie in the mummy-case. I folded his clothes neatly and packed them, with the exception of his boots, in a suitcase that he had been taking to Paris and which contained nothing but his nightclothes, toilet articles, and a change of linen. By the time I had done this and thoroughly washed the oilcloth on the stairs and landing, the caretaker had returned. I informed him that Mr. Bellingham had started for Paris and then I went home. The upper part of the house was, of course, secured by the Chubb lock, but I had also﻿—*ex abundantiâ cautelae*﻿—locked the door of the room in which I had deposited the deceased.
 
 ===Chinese===
-“经过周详的考虑，我决计采纳这个方案。我下楼打发看管人到皇家法院去办一件事。随后我回到楼上，把死者搬进三楼的一个房间，在那里剥去他的衣服，让他照着躺入木乃伊匣时的姿势，直陈在一只长货箱上。我把他的衣服叠得整整齐齐，除靴子外，一并装进他原打算带往巴黎的那只手提箱——箱子里原先只有睡衣、盥洗用具和一套换洗的内衣。等我把这些办完，又把楼梯和平台上的油布彻底冲洗干净，看管人也回来了。我告诉他，贝林厄姆先生已动身去巴黎，随后便回家去了。宅子的楼上自然已由乔布锁锁牢，不过我还——*ex abundantiâ cautelae*（为万全起见）——把存放死者的那间房的房门也上了锁。
+“经过周详的考虑，我决计采纳这个方案。我下楼打发看管人到皇家法院去办一件事。随后我回到楼上，把死者搬进三楼的一个房间，在那里剥去他的衣服，让他照着躺入木乃伊匣时的姿势，直陈在一只长货箱上。我把他的衣服叠得整整齐齐，除靴子外，一并装进他原打算带往巴黎的那只手提箱——箱子里原先只有睡衣、盥洗用具和一套换洗的内衣。等我把这些办完，又把楼梯和平台上的油布彻底冲洗干净，看管人也回来了。我告诉他，贝林厄姆先生已动身去巴黎，随后便回家去了。宅子的楼上自然已由乔布锁锁牢，不过我还——为万全起见（*ex abundantiâ cautelae*）——把存放死者的那间房的房门也上了锁。
 
 ===Original===
 “I had, of course, some knowledge of the methods of embalming, but principally of those employed by the ancients. Hence, on the following day, I went to the British Museum library and consulted the most recent works on the subject; and exceedingly interesting they were, as showing the remarkable improvements that modern knowledge has effected in this ancient art. I need not trouble you with details that are familiar to you. The process that I selected as the simplest for a beginner was that of formalin injection, and I went straight from the Museum to purchase the necessary materials. I did not, however, buy an embalming syringe: the book stated that an ordinary anatomical injecting syringe would answer the same purpose, and I thought it a more discreet purchase.
@@ -12840,7 +12855,7 @@ He took a sip from the tumbler, opened a matchbox and took out a match, but appa
 “The awakening came on that evening when I saw you at the Temple gate talking with Doctor Berkeley. I suspected immediately that something was gone amiss and that it was too late to take any useful action. Since then, I have waited here in hourly expectation of this visit. And now the time has come. You have made the winning move and it remains only for me to pay my debts like an honest gambler.”
 
 ===Chinese===
-“梦醒时分，是在那个傍晚：我看见您在内殿大门口与伯克利博士交谈。我当即疑心事情出了岔子，而且要采取任何有用的措施都已太迟。自那时起，我便在此间时时刻刻等着这次来访。而今，时候到了。你们下出了制胜的一着；余下的，只须我像个规矩的赌徒，把赌债付清便是。”
+“梦醒时分，是在那个傍晚：我看见您在内殿大门口与伯克利医生交谈。我当即疑心事情出了岔子，而且要采取任何有用的措施都已太迟。自那时起，我便在此间时时刻刻等着这次来访。而今，时候到了。你们下出了制胜的一着；余下的，只须我像个规矩的赌徒，把赌债付清便是。”
 
 ===Original===
 He paused and quietly lit his cigarette. Inspector Badger yawned and put away his notebook.

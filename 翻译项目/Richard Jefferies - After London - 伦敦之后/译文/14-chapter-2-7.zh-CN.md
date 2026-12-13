@@ -17,7 +17,7 @@ Once as they trotted by a pheasant rose screaming from the furze and flew before
 
 「嘘！」费利克斯说着，翻身下马。他那匹马受过狩猎调教，站得纹丝不动，就是在原地几码之内待上几个钟头也不在话下。奥利弗见费利克斯要俯身上弦，便把马勒退了几步。
 
-「林中人。」费利克斯低声道。他已把弦环扣上弓端的角槽，从腰带上抽出一支箭——腰带上插的箭比肩后的箭壶多出两三支，取用更便。「方才我就觉得看见了他们的踪迹，如今差不多可以断定了。在这儿稍等片刻。」
+「林中人。」费利克斯低声道。他已把弦环扣上弓端的角槽，从腰带上抽出一支箭——他在腰带上常插两三支，比肩后的箭壶更顺手。「方才我就觉得看见了他们的踪迹，如今差不多可以断定了。在这儿稍等片刻。」
 
 ===Original===
 He stepped aside from the track in among the firs, which just there were far apart, and went to a willow bush standing by some furze. He had noticed that one small branch on the outer part of the bush was snapped off, though green, and only hung by the bark. The wood cattle, had they browsed upon it, would have nibbled the tenderest leaves at the end of the bough; nor did they usually touch willow, for the shoots are bitter and astringent. Nor would the deer touch it in the spring, when they had so wide a choice of food.
@@ -95,4 +95,4 @@ They now rode slowly down the slope, and in a few minutes reached the barrier or
 
 城堡所立的那座孤立圆丘，本身又围着第二道木栅；再往上，丘顶的边沿由一道坚固的高墙环卫，墙以燧石拌灰浆砌成，顶上带着雉堞。没有塔楼，也没有棱堡。墙内立着一座爬满常春藤的古老建筑；那是古人时代的遗物，有好几面山墙，屋顶铺着瓦。这便是宅邸。园圃设在石墙与内木栅之间的坡上。景色尽管一派安宁，可不出几年之前，这里还是恶战的战场。丘原向南延伸，罗姆人和钦加里人就住在那边，所以无论墙上还是墙外的山上，都有人在锐意守望。
 
-两人缓缓驰下坡去，几分钟便到了外木栅的栅门，也就是门洞跟前。他们早被望见，守门人（warden）唤来了卫兵；但等他们走近，来人被认了出来，大门随即在他们面前荡开。他们缓辔而行，穿过场地到丘下，又同样顺当地被放进第二道围栏。在石墙门口他们下了马，等守门人把贵客临门的消息通报进去。片刻之后，男爵的儿子从门廊里迎了出来，男爵夫人和奥萝拉也从敞开的窗口向他们招手。
+两人缓缓驰下坡去，几分钟便到了外木栅的栅门，也就是门洞跟前。他们早被望见，哨官（warden）唤来了卫兵；但等他们走近，来人被认了出来，大门随即在他们面前荡开。他们缓辔而行，穿过场地到丘下，又同样顺当地被放进第二道围栏。在石墙门口他们下了马，等哨官把贵客临门的消息通报进去。片刻之后，男爵的儿子从门廊里迎了出来，男爵夫人和奥萝拉也从敞开的窗口向他们招手。

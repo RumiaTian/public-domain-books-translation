@@ -256,7 +256,7 @@ They stared at Michael, openmouthed and speechless. Lumps of butter and bits of 
 
 「*天哪！*」威廉终于开口了。
 
-「*你*可要挨收拾了。」他家这位小姐妹说道。
+「*你*可要挨收拾了。」他姐姐说道。
 
 ===Original===
 Michael retreated hastily from the scene of his misdeeds.

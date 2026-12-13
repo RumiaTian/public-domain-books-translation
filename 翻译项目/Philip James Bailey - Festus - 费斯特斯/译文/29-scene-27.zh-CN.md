@@ -1,4 +1,4 @@
-## Scene XXVII / 第二十七章
+## Scene XXVII / 第二十七幕
 ===Original===
 
 Scene﻿—Garden and bower by the sea.
@@ -77,7 +77,7 @@ Am I to leave, or thou, then?
 场景——海滨的花园与凉亭。
 埃莉莎：
 
-独白。
+（独白）
 
 来吧，费斯图斯，让我思念你，吾爱！
 将对你的思念深拥进我的灵魂，

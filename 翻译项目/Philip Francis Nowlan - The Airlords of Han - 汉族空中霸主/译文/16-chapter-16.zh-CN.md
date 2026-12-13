@@ -10,7 +10,7 @@ So together we leaped northward again toward the battle. And after a bit we pull
 ===Chinese===
 我走了五英里，在半坡上停了一停，正要定方位，一个身影从背后破空而来，轻轻落在我身旁。是威尔玛。
 
-"我把指挥交给了比尔·赫恩，跟上来了，托尼。我不能让你一个人去闯。你死我也死。别争了，亲爱的。我拿定了主意。"
+“我把指挥交给了比尔·赫恩，跟上来了，托尼。我不能让你一个人去闯。你死我也死。别争了，亲爱的。我拿定了主意。”
 
 于是我们再度并肩朝北，向战场跃去。不多时，我们赶到了弹幕近后。
 
@@ -52,7 +52,7 @@ I thrust with every ounce of my strength. The Han officer, grinning wickedly as 
 And from the corner of my eye I saw Wilma bury her bayonet in her opponent, screaming in ecstatic joy.
 
 ===Chinese===
-我发出一声非圣的狂喜，从一个枪手手里夺过一支刺刀枪——他的一条腿刚被一支手枪光束从身子底下抹掉了——跃上前去投入战斗，直扑一名正从"虫洞"（worm hole）里跨出来的红衣军官。
+我发出一声非圣的狂喜，从一个枪手手里夺过一支刺刀枪——他的一条腿刚被一支手枪光束从身子底下抹掉了——跃上前去投入战斗，直扑一名正从“虫洞”（worm hole）里跨出来的红衣军官。
 
 威尔玛的战号在我耳边响起，宛如瓦尔基里的尖啸，她也像一枚火箭，射向另一个红衣身影。
 
@@ -96,7 +96,7 @@ And so the fall of Lo-Tan was accomplished. Somewhere in the seething activities
 
 但不等科罗拉多联盟了结敌军中路主力，绝望的汉人自己省了这番手脚。他们一连一连的队伍，自知逃生无望，在林间空地和山谷里列队站好，他们的军官用射线手枪成百成百地把他们扫成乌有，然后掉转枪口对准自己。
 
-就这样，洛-坦陷落了。在那几天沸腾的乱局中，"天生至尊"、汉人在美洲的皇帝圣-兰，死了——此后再没有人听说过他；汉人统一的行动也随他一同消散。虽然又过了几年，他们余下的城池才一座座被毁，人口才被搜杀净尽——美洲的光复就此完成，美国种族历史上最辉煌、最高贵的科学文明时代就此开启。
+就这样，洛-坦陷落了。在那几天沸腾的乱局中，“天生至尊”、汉人在美洲的皇帝圣-兰，死了——此后再没有人听说过他；汉人统一的行动也随他一同消散。虽然又过了几年，他们余下的城池才一座座被毁，人口才被搜杀净尽——美洲的光复就此完成，美国种族历史上最辉煌、最高贵的科学文明时代就此开启。
 
 ---
 
@@ -112,7 +112,7 @@ If I, product of the relatively peaceful Twentieth Century, was so completely ca
 
 可这时，记忆里便会闪过威尔玛的身影（她早已安息多年）：她带着全然放纵的无情怒火尖叫着，不管不顾、欢欣鼓舞地扑进那场狂暴无情屠戮的最稠密处；而在她身上，我的心找不出半点野蛮，找不出半点可憎。
 
-我，一个相对和平的 20 世纪的产物，尚且被那场战争的狂怒彻底裹挟——那狂怒，又被这些心智如神、道德如兽的黄人几个世纪说不出的残毒激得倍加炽烈——那么，对于一位伴侣的"嗜血"，我还有什么可震惊的？她不过是那个时代一个寻常的姑娘，而她虽是姑娘，在那份投身战斗的崇高勇气里，却从没有过一刻动摇；那勇气，响应着她血液里对自由的热烈渴望，五百年的非人迫害也压不灭它。
+我，一个相对和平的 20 世纪的产物，尚且被那场战争的狂怒彻底裹挟——那狂怒，又被这些心智如神、道德如兽的黄人几个世纪说不出的残毒激得倍加炽烈——那么，对于一位伴侣的“嗜血”，我还有什么可震惊的？她不过是那个时代一个寻常的姑娘，而她虽是姑娘，在那份投身战斗的崇高勇气里，却从没有过一刻动摇；那勇气，响应着她血液里对自由的热烈渴望，五百年的非人迫害也压不灭它。
 
 ===Original===
 Had the Hans been raging tigers, or slimy, loathsome reptiles, would we have spared them? And when in their centuries of degradation they had destroyed the souls within themselves, were they in any way superior to tigers or snakes? To have extended mercy would have been suicide.
@@ -126,7 +126,7 @@ But that monstrosity among the races of men which originated as a hybrid somewhe
 
 后来那些年，威尔玛和我走遍了地球上几乎每一个成功挣脱汉人统治的国家——它们都是被我们在美国的胜利所激励——我从未见她对任何种族的男女缺少过最深切的体谅与眷顾，无论他们是印度高贵的棕皮肤高加索人、南欧健壮的巴尔干人，还是非洲纯朴而重灵性的黑人——黑人今天是世界的先进种族之一，尽管 20 世纪的我们把他们看作劣等。这份仁厚与温柔，甚至在同日本和中国沿海省份的非汉蒙古人接触时，也不曾稍减。
 
-但对那个人种中的怪物——它发源于亚洲内陆黑暗屏障深处的一次杂交，又像一场非人的黄色瘟疫般涂满了全球的脸面——对这个种族，一如对我们大家，她心里只有恐怖，和一股不可抗拒的、灭绝的冲动。
+但对那个人种中的怪物——它发源于亚洲内陆黑暗屏障深处的一次杂交，又像一场非人的黄色瘟疫般涂满了全球的脸面——对这个种族，同我们大家一样，她心里只有恐怖，和一股不可抗拒的、灭绝的冲动。
 
 ===Original===
 Latterly, our historians and anthropologists find much support for the theory that the Hans sprang from a genus of human-like creatures that may have arrived on this earth with a small planet (or large meteor) which is known to have crashed in interior Asia late in the Twentieth Century, causing certain permanent changes in the earth’s orbit and climate.
@@ -146,11 +146,11 @@ Or, to put it the other way around. These Tibetans, through the injection of thi
 However, through the centuries that followed, as the Hans spread over the face of the earth, this unearthly strain in them not only became more dilute, but lost its potency; and in the end, the poison of it submerged the power of it, and earth’s mankind came again into possession of its inheritance.
 
 ===Chinese===
-这项理论是说，这些生物（在"亚洲盆"里发现过一些古怪的骨骸）心智超常发达，却没有那样一种无形的东西——我们称之为灵魂——只有一个空洞。它们强与藏人交合，把体格强化到近乎常人，让自己适应了地球的语言和习性，又以某种奇异的方式，把心智之力进一步强化。
+这项理论是说，这些生物（在“亚洲盆”里发现过一些古怪的骨骸）心智超常发达，却没有那样一种无形的东西——我们称之为灵魂——只有一个空洞。它们强与藏人交合，把体格强化到近乎常人，让自己适应了地球的语言和习性，又以某种奇异的方式，把心智之力进一步强化。
 
-或者反过来说：这些藏人，注入了这股非尘世的血，体格上略有退化，天性中"灵魂"的那部分丧失净尽，智识却发达得反常地高效。
+或者反过来说：这些藏人，注入了这股非尘世的血，体格上略有退化，天性中“灵魂”的那部分丧失净尽，智识却发达得反常地高效。
 
-然而，在随后的几个世纪里，随着汉人涂满地面，他们身上这股非尘世的血统不但越来越稀，而且渐渐失了效力；到末了，血统之毒沉底，血统之力消散，地球的人类重新继承了自己的遗产。
+然而，在随后的几个世纪里，随着汉人涂满地面，他们身上这股非尘世的血统不但越来越稀，而且渐渐失了效力；到末了，这血统的毒性淹没了它的威力，地球的人类重新继承了自己的遗产。
 
 ===Original===
 How all this may be, I do not know. It is merely a hypothesis over which the learned men of today quarrel.
@@ -164,7 +164,7 @@ There, it is my hope and my conviction that my courageous mate of those bloody d
 ===Chinese===
 这些究竟如何，我不知道。它不过是今天学者们争吵的一桩假说。
 
-但我确实知道，这些汉人身上有种非人的东西。我同他们、同他们在美洲的皇帝，有过好几个月的切近接触。我可以作证：哪怕在他最友善、最有人味的时刻，他身上也有一种非人性，或者该说"反人性"，激得我心里生出杀机。
+但我确实知道，这些汉人身上有种非人的东西。我同他们、同他们在美洲的皇帝，有过好几个月的切近接触。我可以作证：哪怕在他最友善、最有人味的时刻，他身上也有一种非人性，或者该说“反人性”，激得我心里生出杀机。
 
 但无论这些人血管里有没有这颗行星之外的血，事实终究是：他们已被灭绝，一个真正属人的文明重又君临——而我现在是个疲惫不堪的老人，毫无遗憾地等着那一声召唤，它将带我去往另一场存在。
 

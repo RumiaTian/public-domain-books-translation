@@ -160,7 +160,7 @@ I was very proud to call him uncle.
 “Gammon, that’s what makes my kisses so nice!” he answered; and, after holding me at arm’s-length for inspection, “By George, you’re a wonderful-looking girl! You’re surely not done growing yet, though! You are such a little nipper. I could put you in my pocket with ease. You aren’t a scrap like your mother. I’ll give the next shearer who passes a shilling to cut that hair off. It would kill a dog in the hot weather.”
 
 ===Chinese===
-“胡说，正是它才叫我的亲吻这么香呢！”他答道；随后把我伸直了胳膊上下端详：“天哪，你真是个好看得了不得的姑娘！不过你准还没长成个儿吧！你这么个小不点儿，我轻轻松松就能把你揣进兜里。你跟你妈没有一丝儿相像。回头打这儿过的第一个剪羊毛的，我赏他一个先令，叫他把那头铰了。大热天里，它能把一条狗热死。”
+“胡说，正是它才叫我的亲吻这么香呢！”他答道；随后把我伸直了胳膊上下端详：“天哪，你真是个好看得了不得的姑娘！不过你准还没长成个儿吧！你这么个小不点儿，我轻轻松松就能把你揣进兜里。你跟你妈没有一丝儿相像。回头打这儿过的第一个剪羊毛的，我赏他一个先令，叫他把那头发铰了。大热天里，它能把一条狗热死。”
 
 ===Original===
 “Everard, this is my niece, Sybylla” (aunt Helen was introducing us). “You will have to arrange yourselves﻿—what relation you are, and how to address each other.”
@@ -328,7 +328,7 @@ Everard Grey’s opinion on artistic matters was considered worth having. He dab
 I walked away from the piano treading on air. Would I really make a singer? I with the voice which had often been ridiculed; I who had often blasphemously said that I would sell my soul to be able to sing just passably. Everard Grey’s opinion gave me an intoxicated sensation of joy.
 
 ===Chinese===
-我脚踩着云似的从钢琴边走开。我当真能成为一名歌唱家？我——顶着一条件常被人讥笑的嗓子；我——常常大不敬地说，只要能把歌唱得还过得去，我肯把灵魂卖掉。埃弗拉德·格雷这句评语，给了我一种醺醺然的欢天喜地。
+我脚踩着云似的从钢琴边走开。我当真能成为一名歌唱家？我——顶着一条常被人讥笑的嗓子；我——常常大不敬地说，只要能把歌唱得还过得去，我肯把灵魂卖掉。埃弗拉德·格雷这句评语，给了我一种醺醺然的欢天喜地。
 
 ===Original===
 “Can you recite?” he inquired.

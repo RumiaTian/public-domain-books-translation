@@ -250,7 +250,7 @@ Thorndyke smilingly ignored my answer and continued﻿—
 We turned out of Wych Street into the arched passage leading into New Inn, and, halting at the half-door of the lodge, perceived a stout, purple-faced man crouching over the fire, coughing violently. He held up his hand to intimate that he was fully occupied for the moment, and we accordingly waited for his paroxysm to subside. At length he turned towards us, wiping his eyes, and inquired our business.
 
 ===Chinese===
-我们从维奇街（Wych Street）拐进通往新客栈的拱顶通道，在门房的半截门前站定，看见一个红紫脸膛的胖子正伏在炉火边咳得死去活来。他举手示意，表示这会儿实在腾不出空来，我们便等他那阵咳嗽平息下去。末了他抹着眼睛转过身来，问我们有何贵干。
+我们从威奇街（Wych Street）拐进通往新客栈的拱顶通道，在门房的半截门前站定，看见一个红紫脸膛的胖子正伏在炉火边咳得死去活来。他举手示意，表示这会儿实在腾不出空来，我们便等他那阵咳嗽平息下去。末了他抹着眼睛转过身来，问我们有何贵干。
 
 ===Original===
 “Mr. Stephen Blackmore,” said Thorndyke, “has given me permission to look over his chambers. He said that he would mention the matter to you.”
@@ -538,7 +538,7 @@ Thorndyke chuckled. “Some fool,” he replied, “has said that ‘a little kn
 He disengaged the frame from the two nails on which it hung, and, turning it round, glanced at the back; which he then presented for my inspection. A label on the backing paper bore the words, “J. Budge, Frame-maker and Gilder, 16, Gt. Anne Street, W.C.”
 
 ===Chinese===
-他把相框从悬挂的两枚钉子上摘下，翻转过来，朝背面扫了一眼，随即递到我眼前查验。背板纸上贴着一张标签，写着“J. Budge, Frame-maker and Gilder, 16, Gt. Anne Street, W.C.”（J. 布杰，制框与镀金匠，大安妮街16号，西中区）。
+他把相框从悬挂的两枚钉子上摘下，翻转过来，朝背面扫了一眼，随即递到我眼前查验。背板纸上贴着一张标签，写着“J. 布杰，制框与镀金匠，大安妮街16号，西中区”（J. Budge, Frame-maker and Gilder, 16, Gt. Anne Street, W.C.）。
 
 ===Original===
 “Well?” I said, when I had read the label without gathering from it anything fresh.
@@ -694,7 +694,7 @@ He took up the clothes which lay, roughly folded, on a chair and held them up, g
 “These are evidently the trousers,” he remarked, spreading them out on the bed. “Here is a little white spot on the middle of the thigh which looks like a patch of small crystals from a drop of the solution. Just light the lamp, Jervis, and let us examine it with a lens.”
 
 ===Chinese===
-“这分明是那条裤子，”他说着，把它在床上摊开。大腿中段有一个小白点，看去像一滴溶液干后留下的一小片细晶。杰维斯，把灯点上，我们用放大镜查一查。”
+“这分明是那条裤子，”他说着，把它在床上摊开，“大腿中段有一个小白点，看去像一滴溶液干后留下的一小片细晶。杰维斯，把灯点上，我们用放大镜查一查。”
 
 ===Original===
 I lit the lamp, and when we had examined the spot minutely and identified it as a mass of minute crystals, Thorndyke asked:
@@ -1030,7 +1030,7 @@ The porter evidently regarded this question with some disfavour, for he replied 
 Thorndyke cordially agreed with these very proper sentiments and finally wished the porter “good night.” We passed out through the gateway into Wych Street, and, turning our faces eastward towards the Temple, set forth in silence, each thinking his own thoughts. What Thorndyke’s were I cannot tell, though I have no doubt that he was busily engaged in piecing together all that he had seen and heard and considering its possible application to the case in hand.
 
 ===Chinese===
-桑代克对这番十分得体的见识热诚表示赞同，末了向门房道了“晚安”。我们穿过大门洞走进维奇街，掉头朝东往坦普尔而去，一路无言，各想各的心事。桑代克想的是什么，我说不上，不过我毫不怀疑，他正忙着把所见所闻缀合成片，思量它们对于手头这桩案子可能的用处。
+桑代克对这番十分得体的见识热诚表示赞同，末了向门房道了“晚安”。我们穿过大门洞走进威奇街，掉头朝东往坦普尔而去，一路无言，各想各的心事。桑代克想的是什么，我说不上，不过我毫不怀疑，他正忙着把所见所闻缀合成片，思量它们对于手头这桩案子可能的用处。
 
 ===Original===
 As to me, my mind was in a whirl of confusion. All this searching and examining seemed to be the mere flogging of a dead horse. The will was obviously a perfectly valid and regular will and there was an end of the matter. At least, so it seemed to me. But clearly that was not Thorndyke’s view. His investigations were certainly not purposeless; and, as I walked by his side trying to conceive some purpose in his actions, I only became more and more mystified as I recalled them one by one, and perhaps most of all by the cryptic questions that I had just heard him address to the equally mystified porter.

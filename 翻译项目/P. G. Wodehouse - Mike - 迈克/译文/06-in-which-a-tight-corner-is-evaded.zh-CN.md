@@ -55,7 +55,7 @@ Mr. Wain looked out into the garden with an annoyed expression, as if its behav
 “看样子是，先生。”
 “我发现窗户开着。”
 “他多半在花园里，先生。”
-韦恩先生面带愠色望进花园，仿佛它容留窃贼的行径，在它看来有失一个体面花园的身份。
+韦恩先生面带愠色望进花园，仿佛它容留窃贼的行径，在他看来有失一个体面花园的身份。
 
 ===Original===
 

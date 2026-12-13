@@ -596,7 +596,8 @@ They were still side by side on the sofa. Both were cross-kneed, and the tip of 
 Medora Phillips removed her elbow from the back of the sofa, and began to prod up her cushions. “How about your work?” she asked. “What are you doing?”
 
 ===Chinese===
-> 我去了——正像我说过要去的那样。她是个好斗的角色。她跟你交起锋来锤钳齐下——把佯装拌嘴当作款待你的手段……」
+
+> 「我去了——正像我说过要去的那样。她是个好斗的角色。她跟你交起锋来锤钳齐下——把佯装拌嘴当作款待你的手段……」
 
 梅多拉·菲利普斯把臂肘从沙发背上撤下来，开始捣鼓她的靠垫。「你的功课怎么样了？」她问。「眼下在忙什么？」
 
@@ -783,9 +784,12 @@ The youth hastened to get into action. Cope went on with his letter to “Arthur
 > “It was an afternoon in Lesbos﻿—with Sappho and her band of appreciative maidens. Phaon, a poor lad of nineteen, swept some pamphlets and paper-cutters off the center-table, and we all plunged into the ocean of Oolong﻿—the best thing we do on this island.﻿ ﻿…”
 
 ===Chinese===
+
 「他这人多可亲、多逗趣啊！」菲利普斯太太满怀热诚地叹道，仰面向后面的姑娘们递了个眼色。她们得体地微微一笑，仿佛正在心里默默估量这句恭维的诚意。然而其中一位——霍滕丝——把她那两道黑眉拧了起来，若不是她们共同的女恩主递来一瞥，她几乎要出言怨怼了。
 
-「这会儿，来一点茶怎么样？」菲利普斯太太突然问道。「罗迪（Roddy）」——对那个二年级生说——「你帮着把那张桌子清一清。……」那小伙子连忙行动起来。科普则继续写他给「阿瑟」的信：
+「这会儿，来一点茶怎么样？」菲利普斯太太突然问道。「罗迪（Roddy）」——对那个二年级生说——「你帮着把那张桌子清一清。……」
+
+那小伙子连忙行动起来。科普则继续写他给「阿瑟」的信：
 
 > 「那是莱斯博斯（Lesbos）岛上的一个午后——萨福（Sappho）和她那一班善于鉴赏的少女们环侍左右。法翁（Phaon），一个十九岁的穷小子，把茶几上的几本小册子和裁纸刀一扫而开，于是我们全体一头扎进乌龙茶的汪洋——这是我们在这座岛上干得最出色的一件事。……」
 
@@ -1714,8 +1718,9 @@ Cope pulled out his watch. Then he resumed.
 > “We broke up about eleven, and Mr. Randolph suggested that, as we lived in the same general direction, we might walk homeward together. Great heaven! it’s eleven﻿—and five after﻿—now! Enough, in all conscience, for tonight. You shall have the rest tomorrow.”
 
 ===Chinese===
+
 > 「十点半了，不过我想再赶一小会儿。要是写不完，明天再收尾。——伦道夫先生坐在我对面。他频频打量我，我无论说什么他都留神听——无论是对他说的，还是对左右邻座说的，还是对满桌人说的。我不觉得他分外聪明，只觉得他自在、可亲——而且友好。还有几分腼腆——连我们上了楼、进了舞厅之后依旧如此。恐怕这就使我的话比先前更多了；你知道，别的男人一腼腆，我就愈发自信、愈发咋呼。我那副嗓门准是响彻全屋了！不过不是响在歌里。楼上自然有一架钢琴，于是引出了一场小小的舞蹈。不同的人轮流弹奏。我同三位姑娘每人跳了一支——只一支——又同女主人跳了两支；余下的就让赖德和那两位青年商人去效劳吧。伦道夫同菲利普斯太太跳了一支，就此完事。我自己的舞艺，你是知道的，没什么可夸口的：我想几位年轻小姐对我尽的那一点力都已相当满意。我敢说我是满意的。你也知道我对圆舞的见解。为什么跳舞这回事，该专由严格按两性相异搭配起来的一对对人包办……！我想起意大利文艺复兴的那些好日子：那时的女人若想跳舞，起身便跳——独自跳，或者，若不愿独舞，便结伴同跳。我爱看士兵或水手成双起舞，那是过剩体力的一条直截了当的出路。还有，庄户人围成一圈——绕着一根五朔节花柱什么的。还有，我极喜欢方舞和里尔舞。那晚的人数尽够跳一场四对舞，有人弹琴，甚至有人可以『喊拍子』——可如今这年头，谁还见得着一回四对舞呢？不过，这个题目上我可不能再多烧煤气了。
-> 「我在菲利普斯太太与伦道夫先生两人之间坐着，歇了好几支舞。他觉得自己为她效的力已经够了，而她觉得我为他们全体效的力已经够了。两位青年商人中的一位，又为那位脚步有弹性、风韵犹然的赖德太太效够了力。确有一回，菲利普斯太太问我，愿不愿意同她再试第三支舞（她跳起来带着不少旧日的活泼与劲头）；可我告诉她，到这会儿她总该如何道了，我多少是个笨拙的生手。『我倒不至于这么说，』她微笑着回道；可我们仍旧并排坐在靠墙砌起的一条长凳上，而她似乎觉得这样也好、那样也罢，同样称心。不过她倒是提起了一桩小小的歌唱。我告诉她，在那上头她想必也发现我多少是个生手，还提醒她，我那些最得意的歌，伴奏我是一点也弹不来的。阿瑟，我亲爱的孩子，这一层我全指望你，你一定得到这儿来替我弹。于是没有唱歌。可菲利普斯太太还不甚满足。我不肯朗诵一点什么吗？天哪！唉，我自然背得出许许多多的诗——*c'est mon métier*，这本是我的行当。我背诵了一首。接着又点将了别的自愿者——这场余兴可真是够味儿！几位年轻小姐也不得不凑上一份——虽说她们自然是有备而来。两位青年商人中的一位耍了几手巧妙的抛接戏法；赖德太太唱了一小支法国歌谣；伦道夫先生——可怜的人！——被突然从他那份恬静里轰了出来，尽力应付着讲了一两个小故事，不见得多有味，也不见得讲得多好。不过我料想他也并不怎么自命为说故事的好手——他不过是尽量漂亮地缴一笔意外的税罢了。
+> 「我在菲利普斯太太与伦道夫先生两人之间坐着，歇了好几支舞。他觉得自己为她效的力已经够了，而她觉得我为他们全体效的力已经够了。两位青年商人中的一位，又为那位脚步有弹性、风韵犹然的赖德太太效够了力。确有一回，菲利普斯太太问我，愿不愿意同她再试第三支舞（她跳起来带着不少旧日的活泼与劲头）；可我告诉她，到这会儿她总该知道了，我多少是个笨拙的生手。『我倒不至于这么说，』她微笑着回道；可我们仍旧并排坐在靠墙砌起的一条长凳上，而她似乎觉得这样也好、那样也罢，同样称心。不过她倒是提起了一桩小小的歌唱。我告诉她，在那上头她想必也发现我多少是个生手，还提醒她，我那些最得意的歌，伴奏我是一点也弹不来的。阿瑟，我亲爱的孩子，这一层我全指望你，你一定得到这儿来替我弹。于是没有唱歌。可菲利普斯太太还不甚满足。我不肯朗诵一点什么吗？天哪！唉，我自然背得出许许多多的诗——*c'est mon métier*，这本是我的行当。我背诵了一首。接着又点将了别的自愿者——这场余兴可真是够味儿！几位年轻小姐也不得不凑上一份——虽说她们自然是有备而来。两位青年商人中的一位耍了几手巧妙的抛接戏法；赖德太太唱了一小支法国歌谣；伦道夫先生——可怜的人！——被突然从他那份恬静里轰了出来，尽力应付着讲了一两个小故事，不见得多有味，也不见得讲得多好。不过我料想他也并不怎么自命为说故事的好手——他不过是尽量漂亮地缴一笔意外的税罢了。
 > 「嗯，我方才说到，那个坐轮椅的男人进来了。他自然没有下楼来用正餐——我记得看见过一只托盘沿着走廊给他送去。正当他从门口挪进来的时候，想必我正说到最响、笑到最欢处；而那间硬木镶饰、空空荡荡的大房间，又把我衬得愈发喧闹。他仿佛顿了一顿、抽搐了一下，在椅子里似乎朝后一缩：我猜想，我的声浪径直穿透了那可怜的、周身扭曲的病号的脑袋。他准是把我（凭我闹出的这一片声响）当成了某种散漫不羁的赫拉克勒斯（Hercules）（实情不尽如此），再不然，就是当成了整支橄榄球队拧做一人的好汉。他当时或后来究竟看见过我没有，我不知道；他眼睛上罩着一副绿色的遮光罩。我自然循着礼数与他相见。我尽量不去把他那只可怜的手握得太狠（这也是我的坏毛病之一）；可我给的力气他一概领受，甚至还像是攀着不放，想再多讨一点。他安安静静地在一边坐了一阵，我也尽量不再去当一回巴珊的公牛（《圣经》里那些咆哮的壮牛）。总之，他没有再惊跳第二回。不多时，他相当唐突地径自退了出去：两位青年商人已经开场了一种滑稽模仿的凡丹戈舞，两人的脚在光地板上踩得怪响。他朝钢琴那边望了望，又朝我这边望了望，便动身走了；菲利普斯太太的目光四下里扫了一圈，仿佛在示意：无论惊讶还是纵容的表示，此刻都不合时宜。可怜的家伙！——唉，幸亏他没有看见我跳舞。
 > 「我们十一点来钟散了席，伦道夫先生提议，既然我们住的大方向相同，不妨结伴一路走回去。天哪！已经十一点——都过了五分——了！凭良心说，今晚尽够了。其余的，明天奉告。」
 
@@ -2429,13 +2434,14 @@ Cope shook his head.
 "Why, it’s a sassafras. And this?"﻿—she thrust her toe into a thick, lustrous bed of tiny leaves that hugged the ground. "No, again? That’s kinnikinnick. Oh, my poor boy, you have everything to learn. Brought up in the country, too!"
 
 ===Chinese===
+
 「怕是不知道。」
 
 「那是紫树（tupelo）。还有这丛灌木，就在这儿？」她用手指拈起路旁一棵小树上一片肥大、光洁而带缺刻的叶子。
 
 科普摇了摇头。
 
-「哎呀，这是黄樟（sassafras）。还有这个？」——她把脚尖插进一厚层紧贴地面的、油亮的小叶子里。「又不知道？那是熊果（kinnikinnick）。哦，我可怜的孩子，你有的是要学的。还是在乡下调大的呢！」
+「哎呀，这是黄樟（sassafras）。还有这个？」——她把脚尖插进一厚层紧贴地面的、油亮的小叶子里。「又不知道？那是熊果（kinnikinnick）。哦，我可怜的孩子，你有的是要学的。还是在乡下长大的呢！」
 
 ===Original===
 "But, really," said Cope in defense, "Freeford isn’t so small as *that*. And even in the country one may turn by preference to books. Try me on primroses and date-palms and pomegranates!"
@@ -2897,11 +2903,12 @@ Late that afternoon Cope chanced upon Randolph among the fantastic basins and fl
 "It might be just as beautiful in its own way, here, as we found it yesterday, out there," returned Randolph. "I've asked my brother-in-law, I don't know how many times, why they can't do better by this unfortunate campus and bring it all up to a reasonable level of seemliness. But—"
 
 ===Chinese===
+
 那天傍晚时分，科普在植物学楼前那座庭院的奇趣水池与花圃之间，与伦道夫（Randolph）不期而遇：伦道夫刚为一件小事找过某位院长。两人便一道信步朝湖边走去。他们从崖沿走上混凝土平台，平台下面便是总锅炉房和它的发电机组。平台一旁，为来冬所需的大宗煤炭正开始堆积成山。天气依然和暖晴朗，湖水也一如既往，蓝得昂扬如故。
 
 「这看上去不像同一片水了，是吧？」科普说。
 
-「在这里，它自有它的美处，未必逊于我们昨天在外头所见的那番，」伦道夫答道。「我不知问过我那位内兄多少回，为什么他们就不能善待这块时运不济的校园，把它整个儿提到一份体面合宜的水准上来。可是——」
+「在这里，它自有它的美处，未必逊于我们昨天在外头所见的那番，」伦道夫答道。「我不知问过我那位姐夫多少回，为什么他们就不能善待这块时运不济的校园，把它整个儿提到一份体面合宜的水准上来。可是——」
 
 ===Original===
 "You have a relative among the—?"
@@ -3451,7 +3458,8 @@ He spoke like a man who had imagined a full measure of physical powers and had e
 “A guess in the dark,” commented Randolph, and paused. He himself knew little enough of Cope as a complex. He had met him but a few times, and could not associate him with his unknown background. He knew next to nothing of Cope’s family, his connections, his intimates, his early associations and experiences. Nor had he greatly bestirred himself to learn. He had done little more than go to a library in the city and turn over the leaves of the Freeford directory. This publication, like most of those dealing with the smaller cities, gave separately the names of all the members of a family; and repetitions of the same address helped toward the arrangement of these individuals (disposed alphabetically) into family groups. Freeford had no great number of Copes, and several of them lived at 1636 Cedar Street. “Elm, Pine, Locust, Cedar,” had thought Randolph; “the regular set.” And, “One of the good streets,” he surmised, “but rather far out. Cedar!” he repeated, and thought of Lebanon and the Miltonic Adonis. Of these various Copes, “Cope, David L., bookpr.,” might be the father—unless “Cope, Leverett C., mgr.” were the right man. If the former, he was employed by the Martin & Graves Furniture Company, and the Martins were probably important people who lived far out—and handsomely, one might guess—on a Prospect Avenue. … Then there was “Cope, Miss Rosalys M., schooltchr.,” same address as “David”: she was likely his daughter. “H’m!” Randolph had thought, “these pickings are scanty—enough anatomical reconstruction for today. …” And now he was thinking, as he sat opposite Foster, “If I had only picked up another bone or two, I might really have put together the domestic organism. Yet why should I trouble? It would all be plain, humdrum prose, no doubt. Glamour doesn’t spread indefinitely. And then—men’s brothers. …”
 
 ===Chinese===
-「黑地里瞎猜罢了，」伦道夫评了一句，便默然了。说到科普（Cope）这个复合体，他本人所知实在有限。他统共只同他见过几面，没法把他跟他那不为人知的底细关联起来。科普的家世、亲眷、密友、早年的交游与经历，他几乎一无所知；他也谈不上怎样费心去打探。他做过的事，无非是进城到一家图书馆里，把弗里福德（Freeford）的住户名录翻了几页。这类出版物同多数小城名录一样，把一家成员的姓名分列各条；同一地址的反复出现，恰好帮人把这些按字母次序散置的个人归拢成一家一户。弗里福德的科普本没有几条，其中几条都住在雪松街 1636 号。「榆、松、槐、雪松，」伦道夫当时想道，「一整套老花样。」又揣想：「倒是条好街，就是偏远得太了些。雪松！」他重复了一遍，想起黎巴嫩，想起弥尔顿笔下的阿多尼斯。这几条科普里，「科普，大卫·L.，簿记员」，没准儿便是父亲——除非「科普，勒弗雷特·C.，经理」才是正主。若是前者，他受雇于马丁-格雷夫斯家具公司（Martin & Graves Furniture Company），那么马丁家多半是些要紧人物，住得老远——照猜也住得气派——在一条普罗斯佩克特大道上。……此外还有「科普，罗莎莉丝·M.小姐，教员」，与「大卫」同址：多半是他的女儿。「哼！」伦道夫当时想过，「这点点拾掇未免太寒碜——今天的解剖复原，做到这儿也就够了。」……而此刻他坐在福斯特对面，心里正想着：「当初若是再多捡上一两根骨头，说不定真能把这具家宅的机体拼装成形。可是我又何必费这份心？无疑全是平白乏味的散文罢了。魅光这东西，不会漫无止境地铺展开去。再说——男人们的兄弟们。……」
+
+「黑地里瞎猜罢了，」伦道夫评了一句，便默然了。说到科普（Cope）这个复合体，他本人所知实在有限。他统共只同他见过几面，没法把他跟他那不为人知的底细关联起来。科普的家世、亲眷、密友、早年的交游与经历，他几乎一无所知；他也谈不上怎样费心去打探。他做过的事，无非是进城到一家图书馆里，把弗里福德（Freeford）的住户名录翻了几页。这类出版物同多数小城名录一样，把一家成员的姓名分列各条；同一地址的反复出现，恰好帮人把这些按字母次序散置的个人归拢成一家一户。弗里福德的科普本没有几条，其中几条都住在雪松街 1636 号。「榆、松、槐、雪松，」伦道夫当时想道，「一整套老花样。」又揣想：「倒是条好街，就是偏远了些。雪松！」他重复了一遍，想起黎巴嫩，想起弥尔顿笔下的阿多尼斯。这几条科普里，「科普，大卫·L.，簿记员」，没准儿便是父亲——除非「科普，勒弗雷特·C.，经理」才是正主。若是前者，他受雇于马丁-格雷夫斯家具公司（Martin & Graves Furniture Company），那么马丁家多半是些要紧人物，住得老远——照猜也住得气派——在一条普罗斯佩克特大道上。……此外还有「科普，罗莎莉丝·M.小姐，教员」，与「大卫」同址：多半是他的女儿。「哼！」伦道夫当时想过，「这点点拾掇未免太寒碜——今天的解剖复原，做到这儿也就够了。」……而此刻他坐在福斯特对面，心里正想着：「当初若是再多捡上一两根骨头，说不定真能把这具家宅的机体拼装成形。可是我又何必费这份心？无疑全是平白乏味的散文罢了。魅光这东西，不会漫无止境地铺展开去。再说——男人们的兄弟们。……」
 
 ===Original===
 “Well,” asked Foster sharply, “are you mooning? Medora sat in the same place yesterday, and she talked for awhile too and then fell into a moonstruck silence. What’s it all about?”
@@ -3743,9 +3751,10 @@ Randolph did not meet this relative, but he heard about her; and her coming, as 
 The one who met Aunt Harriet was Medora Phillips, and the meeting was brief. Medora had heard from Amy Leffingwell of Cope’s absence from his classroom. She herself became concerned; she felt more or less responsible and possibly a bit conscience-stricken. “Next time,” she said, “I shall try to have the ventilation right; and I think that, after this, I shall keep to birch beer.”
 
 ===Chinese===
+
 科普（Cope）先前那个托词——说是有位亲戚要来探望——未必全然出于真心，不过一星期上下，这托词竟得到了事实的切实佐证：果真来了位亲戚。是位姑妈——他父亲的姐妹——她是应一位忧心的房东太太之请而来的。这位房东太太被一个恹恹无力的年轻人弄得焦灼不安：他告了课假，往后恐怕需要人照料，远非她那点可怜的闲暇余裕所能应付；她甚至提议，趁他眼下还挪得动、去得起，索性先进医院去。科普虽说打算不久便离开她，可要他走得这么快，也未免不合他的心意；于是哈丽雅特姑妈（Aunt Harriet）从弗里福德（Freeford）赶来，看看情形如何，必要时搭上一把手。她以临时房客的价钱在一间空屋里歇了两夜；好不容易才获准在厨房里为他调制他所谓的「汤汤水水」；也有工夫让自己放了心：毕竟没有什么大不了的毛病。
 
-伦道夫（Randolph）没有见到这位亲戚，只是听说了她；她作为家族的一位代表前来，越发帮他补足了心目中那幅小镇人家 *res angusta*（家计窘迫）的图景：一位父亲被事务所或仓库拴得死死的——不管是他自己的还是别人的；一个妹妹圈在教室里；一位母亲觉得家常事务的种种要求太过严苛，连进一趟城三个钟头也匀不出来；还有一个兄弟——这个人物，是伦道夫凭着一副活跃的想象，外加一股打定主意不肯让这一家子任何一位经受当面结识之考验的执念，全然凭空添上的——这兄弟说不定正在外头什么地方「跑码头」呢。
+伦道夫（Randolph）没有见到这位亲戚，只是听说了她；她作为家族的一位代表前来，越发帮他补足了心目中那幅小镇人家 *res angusta*（家计窘迫）的图景：一位父亲被事务所或仓库拴得死死的——不管是他自己的还是别人的；一位姐妹圈在教室里；一位母亲觉得家常事务的种种要求太过严苛，连进一趟城三个钟头也匀不出来；还有一个兄弟——这个人物，是伦道夫凭着一副活跃的想象，外加一股打定主意不肯让这一家子任何一位经受当面结识之考验的执念，全然凭空添上的——这兄弟说不定正在外头什么地方「跑码头」呢。
 
 见到哈丽雅特姑妈的是梅多拉·菲利普斯（Medora Phillips），会面很简短。梅多拉已从艾米·莱芬韦尔（Amy Leffingwell）那里听说科普缺课的事。她自己也不免挂起心来；她自觉多少有些责任，说不定还有几分良心不安。「下一回，」她说，「我可得把通风弄妥帖；而且我想，经过这一遭，我就只喝桦树啤酒了。」
 
@@ -3811,7 +3820,8 @@ To Amy Leffingwell he seemed pale, and she felt him as glad to sit down at once 
 “That’s very nice of you,” he rejoined, flattered. “But within a couple of months,” he went on, with a lowered voice and an eye on the parlor door, “I shall be living in a different place and in quite a different way. Until then.…” He shrugged. His shrug was meant to include the scanty, unpretending furnishings of the room, and also the rough casual fare provided by many houses of entertainment out of present sight.
 
 ===Chinese===
-科普得了通报，便裹着一件浴衣下楼来——他把浴衣权当晨衣使。他一阵风似的奔下楼梯，到客厅门口绽出一个热切的微笑，握手也握得格外用力。「多谢两位光来看我，」他对菲利普斯太太（Mrs. Phillips）说。「多谢两位光来看我，」他又对艾米·莱芬韦尔说了一遍。
+
+科普得了通报，便裹着一件浴衣下楼来——他把浴衣权当晨衣使。他一阵风似的奔下楼梯，到客厅门口绽出一个热切的微笑，握手也握得格外用力。「多谢两位来看我，」他对菲利普斯太太（Mrs. Phillips）说。「多谢两位来看我，」他又对艾米·莱芬韦尔说了一遍。
 
 得，他可是已经站起来了。没机会满怀焦虑地去摸一摸病榻上可怜男孩的额头了，也没机会问一问窗子开得对不对、想不想呷一口水了。人生的小小失意……！
 
@@ -3833,7 +3843,8 @@ Amy Leffingwell tempered her look of general commiseration with a slight lapse i
 “Do you know,” said Cope, with a sort of embarrassed laugh, “I feel as if I were letting myself become the focus of interest. Oughtn’t I to do something to make the talk less personal?”
 
 ===Chinese===
-「我简直想干脆把你自己收留到我家来，」梅多拉大胆宣称。
+
+「我简直想干脆亲自把你收留到我家来，」梅多拉大胆宣称。
 
 「那更是太太您的好心了，」他毫不迟疑地说，笑容又添了几分。「不过我正走着上坡路呢，用不了多久，事事都会顺遂得像丝绸一样溜滑。假期我要回家过上十天；往后呢，就是新格局了。」
 
@@ -4099,9 +4110,10 @@ He picked up his pen for a fresh paragraph.
 “B.”
 
 ===Chinese===
+
 他提起笔来，续写新的一段。
 
-> 「新寄到的照片——添在我原有的那些上头——来得正凑巧。方才还帮我招待了两位来客呢。今天这一带女人简直多得成灾：佩克太太（Mrs. Peck），比平日更是忙得团团转；一位家里来的姑妈，带着行李动身了——行李带得比需要的还多；再有就是刚走的那两位。这一切害得我直想上场去赛一场田径、或打一场球——不过照我眼下这副样子，哪一样恐怕也撑不过两分钟。来访的那位太太是菲利普斯太太。我想不妨让她知道知道你要来的事。当然，她家早已把你邀了个十足十。翻翻旧歌本，看能不能找着《左舷值班》。要是假期*之前*就能抽开身，就先到我这边来，然后同我一道回弗里福德过圣诞。我这几日有过几段相当阴郁的时辰，比以往任何时候都更想念你。我曾在大学一位董事的一臂之遥之内（他如今*多半*能给我安插个位置了！）——不过这究竟能指望上多少——若说指望得上什么的话——我可说不准。你自己现身吧——那自有帮助。
+> 「新寄到的照片——添在我原有的那些上头——来得正凑巧。方才还帮我招待了两位来客呢。今天这一带女人简直多得成灾：佩克太太（Mrs. Peck），比平日更是忙得团团转；一位家里来的姑妈，带着行李动身了——行李带得比需要的还多；再有就是刚走的那两位。这一切害得我直想上场去赛一场田径、或打一场球——不过照我眼下这副样子，哪一样恐怕也撑不过两分钟。来访的那位太太是菲利普斯太太。我想不妨让她知道知道你要来的事。当然，她家早已把你邀了个十足十。翻翻旧歌本，看能不能找着《左舷值班》。要是假期*之前*就能抽开身，就先到我这边来，然后同我一道回弗里福德过圣诞。我这几日有过几段相当阴郁的时辰，比以往任何时候都更想念你。我曾在大学一位校董的一臂之遥之内（他如今*多半*能认得我了！）——不过这究竟能指望上多少——若说指望得上什么的话——我可说不准。你自己现身吧——那自有帮助。
 
 「B.」
 
@@ -4119,7 +4131,7 @@ It was on the last Sunday afternoon in October that Cope and Amy Leffingwell wer
 
 几天之后，科普便恢复了原样。姑妈劝他对起居养生多加讲究；眼看恶劣天气将临，她还更进一步地暗示：就算雨衣他连听都不要听，好歹也给自己置办一双胶鞋、一把雨伞——他把这些统统撇在了一边。「我是钱做的吗？」他问。对于梅多拉·菲利普斯来访时贡献的几点含蓄提点，他也作了同样的处置：他以含笑的、客气的、半带倦怠的耐心来应对——男人有时便用这种态度告诉一个女人：她所谈的事，她自己也不大明白。不久之后，他在校园里、在别处，便照旧活跃地往来周旋，一似往常。少数当真留意他的人得出这样的看法：他锐气有余而耐力不足。他对体育并无特别的爱好；他也很少做什么来保持——更谈不上增益——一个年轻男子天赋的气力与元气。偶尔在教员球场上打打网球，此外便没有什么了。
 
-于是，那座巨大的体育馆于他没有多大用处，宽阔的橄榄球场用处更小，而近在咫尺的大湖则毫无用处。不过这最后一样，在旁人身上也强不了多少。最了解这湖的人，最乐于由它去。作为取乐之源，它凶险太多：「阴险」是人们的通用字眼。它的阴险，当然，是专门留给夏天那满面堆笑的时节的；尤其是在夏天的星期日下午，这头巨兽伏着伺机而动。那时节，太阳照在它辽阔平静的胸襟上，微风轻轻吹拂，引诱泳客游向它的边缘，引诱轻快的游船驶向它的深处。随后，到了下午三点来钟，突来一场灾变；北面疾风乍起，白帽浪大片大片地掀起来；第二天的报纸便报道：泳者溺于回流之中，单薄的独木舟在突堤和防波堤上撞得粉碎，张灯结彩、喜气洋洋的小汽艇在离岸数英里新起的浪涛里没顶沉没：这便是反复无常、酷热过度的八月所收的贡赋。可是到了深秋，这庞大凶蛮的家伙倒更坦白地显出本相：粗鲁、狂暴、专横——不再是一个满面堆笑、心肠冷酷的伪君子。它常常公开向你发出警告，只要你肯领受。
+于是，那座巨大的体育馆于他没有多大用处，宽阔的橄榄球场用处更小，而近在咫尺的大湖则毫无用处。不过这最后一样，在旁人身上也强不了多少。最了解这湖的人，最乐于由它去。作为取乐之源，它凶险太多：「阴险」是人们的通用字眼。它的阴险，当然，是专门留给夏天那满面堆笑的时节的；尤其是在夏天的星期日下午，这头巨兽伏着伺机而动。那时节，太阳照在它辽阔平静的胸襟上，微风轻轻吹拂，引诱泳客游向它的边缘，引诱轻快的游船驶向它的深处。随后，到了午后过半时分，突来一场灾变；北面疾风乍起，白帽浪大片大片地掀起来；第二天的报纸便报道：泳者溺于回流之中，单薄的独木舟在突堤和防波堤上撞得粉碎，张灯结彩、喜气洋洋的小汽艇在离岸数英里新起的浪涛里没顶沉没：这便是反复无常、酷热过度的八月所收的贡赋。可是到了深秋，这庞大凶蛮的家伙倒更坦白地显出本相：粗鲁、狂暴、专横——不再是一个满面堆笑、心肠冷酷的伪君子。它常常公开向你发出警告，只要你肯领受。
 
 正是在十月最后一个星期日的下午，科普和艾米·莱芬韦尔沿着湖滨信步而行。他们是在礼拜堂前偶然相遇的，刚听完一位来自国外的知名伦理教师的一场演讲——或者叫布道——此君是只候鸟，若是还要开口，就非得在这个星期日下午开口不可。科普睡了个晚觉，便拿这场讲演来顶替他错过的上午礼拜。至于艾米·莱芬韦尔嘛，她之所以出门，多少或许是存心要打科普住的那所房子旁边走一遭。
 
@@ -4381,9 +4393,10 @@ Cope was received by his own class with a subdued hilarity. His young people fel
 He had had, for several days, an understanding with Basil Randolph that they were to go together to the next weekly reception of the president’s wife. Randolph wished to push Cope’s fortunes wherever he might, and to make him stand out from the general ranks of the young instructors. He had the entrée to the Thursdays at the president’s house, and he wanted Cope to meet personally and intimately, under the guidance he could provide, a few of the academic dignitaries and some of the wealthier and more prominent townspeople. Notwithstanding Mrs. Phillips’ confident impression, Cope’s exploit at her own table had gained no wide currency. The people she had entertained were people who expected and commanded a succession of daily impressions from one quarter or another. With them, a few light words on Cope’s achievement were sufficient; they walked straight on toward the sensation the next day was sure to bring. But of course the whole University knew about his second performance. Some of its members had witnessed it, and all of them had read about it, next day, in Churchton’s four-page “Index.”
 
 ===Chinese===
+
 科普受到自己班上学生的接待，伴随的是一阵强自按捺的热闹。这些年轻人觉得，他竟然上得了水面，这件事本身便显得判断欠佳——因为依照大学里心照不宣的共识，那片湖是轻易不去招惹的。他们又觉得，他既已出了湖，操舟的身手又笨拙得可观。他们还觉得，他偏偏挑中了一处离得太近、灯火太亮的舞台，来同时展示这两桩。这天上午，「十八世纪小说家」这门课讲到了斯莫利特（Smollett），每逢有涉及水的字眼，会意的眼色便在学生之间往来传递：何况这一班男女同堂，情形便愈发不可收拾。科普的身体状况倒是够好——那只不便明言的小瓶里那口不便明言的烈酒，已确保了这一点——可他感觉得出教室空气里的意味，随之也就相应地局促不安。
 
-几天来，他同巴兹尔·伦道夫（Basil Randolph）有一个默契：两人要一道去赴校长夫人的下一次每周招待会。伦道夫（Randolph）巴不得处处替科普的前程推波助澜，让他从青年教师泛泛的行列中拔萃而出。校长府上的周四聚会，他自有出入的门路；他想让科普在他所能提供的引领之下，亲自而亲近地结识几位学界显要，以及城中几位更有财有势、更显赫的士绅。尽管菲利普斯太太自信不疑地以为，科普在她自家餐桌上的那番壮举早已传扬开去，其实它并未广泛流传。她宴请的那些人，本来就是坐等着、并且呼喝着要从这一方或那一方源源领受每日新鲜印象的人物。对他们来说，关于科普的壮举，轻飘飘几句闲话已尽足够；他们头也不回，径直奔着第二天必会带来的新轰动去了。至于他的第二场表演，全校自然无人不晓。有些人亲眼目睹，而所有人第二天都在丘奇顿（Churchton）那份四版面的《索引报》（The Index）上读到了它。
+几天来，他同巴兹尔·伦道夫（Basil Randolph）有一个默契：两人要一道去赴校长夫人的下一次每周招待会。伦道夫巴不得处处替科普的前程推波助澜，让他从青年教师泛泛的行列中拔萃而出。校长府上的周四聚会，他自有出入的门路；他想让科普在他所能提供的引领之下，亲自而亲近地结识几位学界显要，以及城中几位更有财有势、更显赫的士绅。尽管菲利普斯太太自信不疑地以为，科普在她自家餐桌上的那番壮举早已传扬开去，其实它并未广泛流传。她宴请的那些人，本来就是坐等着、并且呼喝着要从这一方或那一方源源领受每日新鲜印象的人物。对他们来说，关于科普的壮举，轻飘飘几句闲话已尽足够；他们头也不回，径直奔着第二天必会带来的新轰动去了。至于他的第二场表演，全校自然无人不晓。有些人亲眼目睹，而所有人第二天都在丘奇顿（Churchton）那份四版面的《索引报》（The Index）上读到了它。
 
 ===Original===
 The president’s wife was a sprightly lady, who believed in keeping up the social end of things. Her Thursdays offered coffee and chocolate at a handsomely appointed table, and a little dancing, now and then, for the livelier of the young professors and the daughters of the town’s best-known families; above all, she insisted on “receiving”﻿—even on having a “receiving line.” She would summon, for example, the wife of one of the most eminent members of the faculty and the obliging spouse of some educationally-minded banker or manufacturer; and she herself always stood, of course, at the head of her line. When Cope came along with Randolph, she intercepted the flow of material for her several assistants farther on, and carried congestion and impatience into the waiting queue behind by detaining him and “having it out.”
@@ -4887,11 +4900,11 @@ Hortense frowned.
 
 ===Chinese===
 
-「这一等可不短，可她们等了。转年五月——
+「这一等可不短，可她们等了。转年五月——」
 
 艾米此刻不再受乔治·皮尔逊的搅扰，开始抓住了故事的线头。福斯特确信这线会一路纺到底。霍滕丝仍警觉地等着弦外之音。然而可怜的科普，并无雄心去纺什么双股的线——单股的一根，已是他的才力所能及的全部了。
 
-「转年五月，仙子们把大拇指将养了一年之后——
+「转年五月，仙子们把大拇指将养了一年之后——」
 
 霍滕丝皱起了眉。
 
@@ -4907,11 +4920,11 @@ Hortense frowned.
 
 ===Chinese===
 
-「——又回来了；于是在素叶与双裂叶之间，添出了几张新鲜、光亮而平滑的叶子，偏向一侧生着一个单独的裂片——恰是做手套的料子。而且——
+「——又回来了；于是在素叶与双裂叶之间，添出了几张新鲜、光亮而平滑的叶子，偏向一侧生着一个单独的裂片——恰是做手套的料子。而且——」
 
 「成了，他编成了。」福斯特认可道。
 
-「而这就是，」科普收尾道，嗓音颇为尖利，趁着一阵突然而又出乎意料的成功之势起身欲行，「黄樟为何——
+「而这就是，」科普收尾道，嗓音颇为尖利，趁着一阵突然而又出乎意料的成功之势起身欲行，「黄樟为何——」
 
 「——黄樟为何有三种叶子！」梅多拉得意洋洋地喊道。至于仲夏的手套，已不在话下。
 
@@ -5281,7 +5294,7 @@ Cope himself, when his father questioned him, said with frank disconsolateness, 
 
 ===Chinese===
 
-于是第二天，勒莫因施展起他天生的风致与戏剧性的机巧，拉开了那道帷幕。他没有把话说得那么远，说伯特伦是被人诱骗了；他甚至也没有说到那么远，说他拙于应付：他只满足于说，他的朋友过于讲骑士风度，他那高尚的天性多少被人利用了。母亲带着沉默而全无表现的沉思听完了这一切，尽管人人都感觉得出，她不愿她的孩子不幸福。罗莎莉丝呢，倘若对勒莫因又多了一分叹赏，如今却少了一分喜欢。她们的父亲——这番剖白经过二级震荡传到他耳中——确也感到了勒莫因所预期的那种如释重负，并且开始把他看作一个能干的、尽管有些异想天开的年轻人。
+于是第二天，勒莫因施展起他天生的风致与戏剧性的机巧，拉开了那道帷幕。他没有把话说得那么远，说伯特伦是被人诱骗了；他甚至也没有说到那么远，说他拙于应付：他只满足于说，他的朋友过于讲骑士风度，他那高尚的天性多少被人利用了。母亲带着沉默而全无表现的沉思听完了这一切，尽管人人都感觉得出，她不愿她的孩子不幸福。罗莎莉丝呢，倘若对勒莫因又多了一分叹赏，如今却少了一分喜欢。她的父亲——这番剖白经过二级震荡传到他耳中——确也感到了勒莫因所预期的那种如释重负，并且开始把他看作一个能干的、尽管有些异想天开的年轻人。
 
 轮到父亲盘问科普本人时，他带着坦率的凄惶说道：「我痛苦得很！」接着又补上一句：「老天爷，但愿我能脱身出来！」
 
@@ -5519,7 +5532,7 @@ Mrs. Phillips summoned Helga and another maid, who were just on the point of go
 
 「是够别扭的，」勒莫因答道，「可咱们躲不掉了。说到底，这宅子不是*她*的，也不是她娘家的。再说，你不是还有我么。」
 
-菲利普斯太太唤来赫尔加和另一个正要点去睡觉的女仆，指挥她们去收拾印花布卧室。「啊，好嘛，」珀卢斯先生心想，「这么说，未婚夫要在未婚妻的宅子里过夜了！」这事滑稽；不过也有情有可原之处。可是——这般奇特的气候，这般古怪的性情，这般无处不在的寒意！不多时，珀卢斯先生便一头扎进路易十五式房间那殷勤迎候的锦帏陈设之间，不见了踪影。
+菲利普斯太太唤来赫尔加和另一个正要去睡觉的女仆，指挥她们去收拾印花布卧室。「啊，好嘛，」珀卢斯先生心想，「这么说，未婚夫要在未婚妻的宅子里过夜了！」这事滑稽；不过也有情有可原之处。可是——这般奇特的气候，这般古怪的性情，这般无处不在的寒意！不多时，珀卢斯先生便一头扎进路易十五式房间那殷勤迎候的锦帏陈设之间，不见了踪影。
 
 ## XXII Cope Shall Be Rescued / 第二十二章 科普将获拯救
 
@@ -5549,9 +5562,10 @@ They had talked through much of the dead middle of the night. Foster, wakeful an
 Cope had now no self-love to consider, no self-esteem to guard. He did not raise his face from out the pillow to reply. But he found Lemoyne rather drastic. Arthur had shown himself much in earnest, of course; he had the right, doubtless, to be reproachful; and he was fertile in suggestions looking toward his friend’s freedom. Yet his expedients were not always delicate or fair: Cope would have welcomed a lighter hand on his exacerbated spirit, a more disinterested, more impartial touch. He was glad when, one afternoon at five, a few days later, he met Randolph on the steps of the library. Randolph, by his estimate, was disinterested and impartial.
 
 ===Chinese===
+
 「你觉得她怎么样？」科普曾这么问过。随即他把脸埋进枕头，留出一只耳朵来听回答。
 
-「她是个黏人的，」勒莫因答道。「她会一直黏下去，直到有什么事、什么人把她掰开为止。然后她会像黏头一个人那样，狠狠去黏第二个人。我不敢说，她就格外看中你这个人本身。
+「她是个黏人的，」勒莫因答道。「她会一直黏下去，直到有什么事、什么人把她掰开为止。然后她会像黏头一个人那样，狠狠去黏第二个人。我不敢说，她就格外看中你这个人本身。」
 
 科普此刻既没有自负之心要顾惜，也没有自尊之意要维护。他没有从枕头里抬起脸来作答。但他觉得勒莫因未免太狠辣了些。阿瑟（Arthur）当然是一片至诚；无疑也有权苛责有加；而且为了朋友的自由，他出的主意层出不穷。只是那些权宜之计未必都细致公道：科普那颗被磨得焦灼的心，原盼着有一只更轻柔的手、一种更无私也更持平的抚触。因此几天之后，一个下午的五点钟，他在图书馆的台阶上遇见伦道夫（Randolph），心里很是乐意。照他估量，伦道夫便是个无私而持平的人。
 
@@ -6004,7 +6018,8 @@ On the way into town Medora had had Hortense sit in front with Peter. This arran
 
 All this soothed Cope. The easy motion of the luxurious car half-hypnotized him; a scene of unaccustomed splendor and brilliancy lay just ahead﻿ ﻿… What wonder that Medora found him scenically gratifying in her box (the dear creature’s titillation made it seem “hers” indeed), and gave his name with great gusto to the young woman of the notebook and pencil? And the box was not at the back, but well along to one side, where people could better see him. Its number, too, was lower; so that, next morning, he was well up in the list, instead of at the extreme bottom, where two or three of the young men of means and position found themselves. Some of the girls in his class read his name, and had no more to say about wet clothes.
 ===Chinese===
-他身上的什么东西把她「迷住」了呢？是他那清瘦的身量、优雅的风姿？是他那份青春——至今完好无损，还许诺着把种种惬意的可能，延展进一段饶有兴味的未来？还是更大程度上，在于他那种骨子里的冷淡腔调？他又成了一支悬在神庙上的冰凌——这一回，是歌之神庙。「他是熠熠生辉的，」梅多拉说，眼睛专注地望看他那双灼灼放光的蓝眼睛、那口随时预备向众人展笑的漂亮牙齿、那一头莹润地向后梳掠的头发；「而且他并不绵软。」她突然想起阿瑟·勒莫因（Arthur Lemoyne）；两相比较，那人竟像一只黑沉沉、软塌塌的李子布丁。
+
+他身上的什么东西把她「迷住」了呢？是他那清瘦的身量、优雅的风姿？是他那份青春——至今完好无损，还许诺着把种种惬意的可能，延展进一段饶有兴味的未来？还是更大程度上，在于他那种骨子里的冷淡腔调？他又成了一支悬在神庙上的冰凌——这一回，是歌之神庙。「他是熠熠生辉的，」梅多拉说，眼睛专注地望着他那双灼灼放光的蓝眼睛、那口随时预备向众人展笑的漂亮牙齿、那一头莹润地向后梳掠的头发；「而且他并不绵软。」她突然想起阿瑟·勒莫因（Arthur Lemoyne）；两相比较，那人竟像一只黑沉沉、软塌塌的李子布丁。
 
 进城的路上，梅多拉让霍滕丝坐在前排，同彼得（Peter）做一处。这个安排使她得以不止一次把自己的手覆在科普的手上，再次对他说他着实受了亏待，还说艾米细究起来不过是个可怜单薄的孩子，连自己的心思都拿不稳。「但愿她到底没有弄错才好，」梅多拉轻声叹道。
 
@@ -6257,6 +6272,7 @@ Mrs. Phillips reread the closing lines of the first sonnet, and then ran over t
 “Is that quite fair? So many writers think it unjust﻿—and even obtuse and offensive﻿—if the thing is put on too personal a basis. It’s all just an imagined situation, manipulated artistically.﻿ ﻿…”
 
 ===Chinese===
+
 「哎哟，」她倒抽一口气；「这般热烈，这般直白！」
 
 「如今的女诗人就兴这一路，」科普以就事论事的口吻回道。「她们一程一程越走越远，到自己都意识不到究竟走出了多远。您别让她们搅扰了您。」
@@ -6267,7 +6283,7 @@ Mrs. Phillips reread the closing lines of the first sonnet, and then ran over t
 
 「可不是。」她的目光从杂志移向科普。「我倒想知道，那位『唯一的孕育者』会是谁。」
 
-「这么说公平吗？只要把事情放到过于个人的地步，多少作家都要喊冤——甚至觉得您迟钝、觉得您无礼。这一切不过是一个想象出来的情境，靠艺术手法加以调度罢了。……
+「这么说公平吗？只要把事情放到过于个人的地步，多少作家都要喊冤——甚至觉得您迟钝、觉得您无礼。这一切不过是一个想象出来的情境，靠艺术手法加以调度罢了。……」
 
 ===Original===
 Mrs. Phillips looked straight at him. “Bertram Cope, it’s *you*!” She spoke with elation. These sonnets constituted a tribute. Cope, she knew, had never looked three times, all told, at Carolyn Thorpe; yet here was Carolyn saying that she﻿ ﻿…
@@ -6791,13 +6807,14 @@ Cope felt the prick. “Well, we are bidden,” he said; “and we come. Too man
 “Hardly,” he replied. And he felt that this one word sufficed.
 
 ===Chinese===
+
 「你倒真有一副兴致勃勃、自得其乐的好本事，」她说。「大多数男人都同你一个样。尤其是年轻的。他们被逗乐了，被取悦了，被款待得开开心心——也就到此为止了。」
 
 科普觉出了那根刺。「唉，人家相邀，」他说，「我们就来了。我们中间太多的人拿不出多少回报，只有感激和善意。对菲利普斯太太（Mrs. Phillips）这样的好意，除了怀着感激多多领受，还有什么更好的领情方式呢？」（拘板得像习字帖上的套话；这一点他自己心里有数。）
 
 「你近来领受得可不多，」她回敬道，一面试着一支新画笔的笔锋。她开口时，心里正想着那些本可以过得充实、如今却空落落的夜晚。
 
-「是不多，」他答道。他觉得这一个字便尽够了。
+「是不多，」他答道。他觉得这几个字便尽够了。
 
 ===Original===
 “Well, the coast will be clear after the twentieth of April.”
@@ -7131,7 +7148,7 @@ Medora Phillips hushed down her house finally and went thoughtfully upstairs to 
 
 梅多拉·菲利普斯终于让宅子归于安静，思虑重重地上楼回自己房里去了。艾米走了，霍滕丝也被判定了要走。剩下的只有卡罗琳。她和她的那些十四行诗，可藏着什么威胁么？
 
-## XXIX Cope Again in the Country / XXIX 科普重回乡间
+## XXIX Cope Again in the Country / 第二十九章 科普重回乡间
 
 ===Original===
 Medora treated Hortense to a few cautious soundings, decided that another locale was the thing to do her good, and sent her South forthwith.
@@ -7154,9 +7171,10 @@ Thus, when Medora herself went forth to meet the spring among the sandhills, she
 Cope, with the first warm days, had gone back to the blue serge suit of the past autumn, and he filled it even less well than before. And his face was thin to correspond.
 
 ===Chinese===
-「你需要这个，」她直截了当地对他说，「——你需要换换环境，不管多么轻微、多么短暂。你实在是瘦了。你简直让我巴不得那些论文（thesises）——」
-「是 theses，」科普纠正她道，颇有些没精打采。
-「——那就但愿这些 theses 从来没有被发明出来好了。说句家常话，你简直有点『形容枯槁』了。」
+
+「你需要这个，」她直截了当地对他说，「——你需要换换环境，不管多么轻微、多么短暂。你实在是瘦了。你简直让我巴不得那些『论文』（误读作 thesises）——」
+「应作论文复数（theses），」科普纠正她道，颇有些没精打采。
+「——那就但愿这些论文从来没有被发明出来好了。说句家常话，你简直有点『形容枯槁』了。」
 天一转暖，科普便又穿回了去年秋天那套蓝色哔叽西服，而如今把它撑起来，比从前更见空荡。他的脸也相应地清瘦了。
 
 ===Original===
@@ -7214,9 +7232,10 @@ Her elbow was on the back of the settle and close to his shoulder. His face caug
 “And what is Mr. Lemoyne doing this evening?” presently asked Mrs. Phillips in a dreamy undertone. Her manner was casual and negligent; her voice was low and leisurely. She seemed to place Lemoyne at a distance of many, many leagues. “Rehearsing, I suppose?”
 
 ===Chinese===
+
 她的臂肘支在高背长椅的靠背上，紧挨着他的肩头。他的脸上映着火光。
 「哦，我好好的，我向你保证，」他说。
-「你气色确实真的好多了，」卡罗琳自顾自地发表意见。「这空气就是一切。才呼吸了几个钟头——」
+「你气色确实好多了，」卡罗琳自顾自地发表意见。「这空气就是一切。才呼吸了几个钟头——」
 「劳驾，卡罗琳，往火上再添一小块木头，」她的女恩主说道。
 「让我来，」科普说。他敏捷地起身，添上一两根柴，随后便站在火光的边缘不再挪动。他指望再没有人说他看上去多么清瘦苍白。
 「勒莫因先生今晚在做些什么呢？」过了一会儿，菲利普斯太太以一种悠悠的低调问道。她的态度闲散疏懒，嗓音低缓从容，仿佛把勒莫因放在了千山万水之外。「我猜，是在排练吧？」
@@ -7279,9 +7298,10 @@ While Mrs. Phillips and Carolyn were clinging to Cope, who had rushed out in un
 “Some tramp along the beach saw our lights,” suggested Carolyn.
 
 ===Chinese===
+
 十点钟，科普（Cope）发觉自己被安置进了底层的一间小屋。这屋子完全保持着房子原建者当初规划建造时的模样：局促狭窄，天花板低矮，只有一扇小窗。窗子开向一道窄得几乎坐不下人的短短侧廊，而那廊子也衬托不出什么特别的景致。毋庸置疑，在他之前，已有不止一个壮实的小伙子在这屋里睡过——那是一代接一代的农家子弟，白天在辽阔的户外饱餐天光与空旷，短短一夜安眠，这两样所需无几。四月底睡在这里，总比八月中旬来住的客人所觉的要舒服些。
 
-十一点差一刻，他一声嘹亮震耳的喊叫惊醒了整座房子。外面有人从他那扇窄小的窗前经过；后廊上听得见脚步声，厨房门上有一双手在动。彼得（Peter）冲出门的速度不亚于科普本人；几位女士有的穿戴齐整、有的还半更着衣，形态不一，也随即跟了出来。
+十一点前不久，他一声嘹亮震耳的喊叫惊醒了整座房子。外面有人从他那扇窄小的窗前经过；后廊上听得见脚步声，厨房门上有一双手在动。彼得（Peter）冲出门的速度不亚于科普本人；几位女士有的穿戴齐整、有的还半更着衣，形态不一，也随即跟了出来。
 
 菲利普斯太太和卡罗琳（Carolyn）双双攀住科普——他只穿着汗衫长裤便冲了出来——这时彼得已在廊子上同那闯入者短短地扭作了一团。他进屋时脸上带着一两道抓痕，并报告说食品间的窗子被撬开了。
 
@@ -7519,9 +7539,10 @@ At the actual performance Lemoyne’s feet were noticed, certainly; though perha
 Just who are those who enjoy the epicene on the stage? Not many women, one prefers to think; and surely it arouses the impatience, if not worse, of many men. Most amateur drama is based, perhaps, on the attempted “escape”: one likes to bolt from his own day, his own usual costume, his own range of ideas, and even from his own sex. Endeavors toward this last are most enjoyable﻿—or least offensive﻿—when they show frank and patent inadequacy. It was Arthur Lemoyne’s fortune﻿—or misfortune﻿—to do his work all too well.
 
 ===Chinese===
+
 「这事非得办得妥帖不可，」勒莫因答道，「脚差不多是他们头一件注意的东西。」
 
-正式演出的时候，勒莫因的那双脚固然被人注意到了；不过惹眼的也许还不如说是他的脑袋。他的假发——头发乌黑的人通常如此——是一顶明媚的金黄色。那一鬈鬈假发，假得露骨，也蓬得可观，衬得他的眼睛比往日更显乌黑，也更显水汪汪的。这番对照够味极了，几乎算得上耸动视听。当然，他一时也牺牲了自己那一撇小胡子。勒莫因并不是《安娜贝拉》本人，不过是她的头号密友；然而短了一截的裙子、短了一截的袖子，加上一副刻意端出来的女儿姿态，都有助于把他同合唱队里那些生龙活虎的棒小伙子们区分开来。
+正式演出的时候，勒莫因的那双脚固然被人注意到了；不过惹眼的也许还不如说是他的脑袋。他的假发——头发乌黑的人通常如此——是一顶明媚的金黄色。那一鬈鬈假发，假得露骨，也蓬得可观，衬得他的眼睛比往日更显乌黑，也更显水汪汪的。这番对照够味极了，几乎算得上耸动视听。当然，他一时也牺牲了自己那一撇小胡子。勒莫因并不是「安娜贝拉」本人，不过是她的头号密友；然而短了一截的裙子、短了一截的袖子，加上一副刻意端出来的女儿姿态，都有助于把他同合唱队里那些生龙活虎的棒小伙子们区分开来。
 
 到底是些什么人，会欣赏舞台上的雌雄莫辨呢？人们宁可相信，没有几个女人；而它无疑会激起许多男人的不耐烦，倘若不是更糟的话。大多数业余演剧，其根基恐怕就在那场企图的「出逃」上：人人都乐意逃离自己的时代、自己惯常的衣着、自己的思想范围，甚至逃离自己的性别。而朝着这最后一项所作的努力，唯有在显出坦白而一望而知的力不从心时，才最叫人受用——或者说最不冒犯人。阿瑟·勒莫因（Arthur Lemoyne）的造化——或者说劫数——恰是把他的活儿干得太好了。
 
@@ -7535,7 +7556,8 @@ Amy gave a nod of agreement. Yet why this critical zeal? There was but one man t
 “That makeup! That low-cut gown!” said George, in further condemnation. “There’s such a thing as going too far.”
 
 ===Chinese===
-菲利普斯太太（Mrs. Phillips）发觉，他的表演果然同她预料的一样不合自己的口味。卡罗琳·索普（Carolyn Thorpe）从「合唱队姑娘们」的笨拙身段和粗砺嗓音里，得到了她所预期的那么多乐趣，可是谁也不见她对《安娜贝拉》的那位至交热络起来。皮尔逊（Pearson）一家度完蜜月归来，座位紧挨着那幅深红色天鹅绒大幕。皮尔逊本人公然纵情受用两三位裙装上场的高年级旧识那逗笑的笨拙，可是对勒莫因轻细的男高音和忸怩作态却直皱眉头。当然啦，正经人家的好青年，哪怕不得不以最轻飘飘的男高音唱罢独唱，一转入对白，也总会使出他所能召唤出的最粗粝沙哑的嗓音，抱歉似的把自己挽回过来。勒莫因不然：他做的是一件首尾贯通的「人物塑造」，自始至终都是女儿态，甚至是过了头的女儿态。
+
+菲利普斯太太（Mrs. Phillips）发觉，他的表演果然同她预料的一样不合自己的口味。卡罗琳·索普（Carolyn Thorpe）从「合唱队姑娘们」的笨拙身段和粗砺嗓音里，得到了她所预期的那么多乐趣，可是谁也不见她对「安娜贝拉」的那位至交热络起来。皮尔逊（Pearson）一家度完蜜月归来，座位紧挨着那幅深红色天鹅绒大幕。皮尔逊本人公然纵情受用两三位裙装上场的高年级旧识那逗笑的笨拙，可是对勒莫因轻细的男高音和忸怩作态却直皱眉头。当然啦，正经人家的好青年，哪怕不得不以最轻飘飘的男高音唱罢独唱，一转入对白，也总会使出他所能召唤出的最粗粝沙哑的嗓音，抱歉似的把自己挽回过来。勒莫因不然：他做的是一件首尾贯通的「人物塑造」，自始至终都是女儿态，甚至是过了头的女儿态。
 
 「反正我从来就不喜欢他，」乔治（George）对艾米（Amy）说。
 
@@ -8049,11 +8071,12 @@ When, however, she touched on the matter with Basil Randolph she showed more exa
 He felt, in fact, the need of a little soothing. Foster had been taking a farewell shot at Cope and had been rough and vindictive. He had heard something of the antics of “Annabella’s” partner and had magnified characteristically the seriousness of the offense. “What hope for him”﻿—meaning Cope﻿—“so long as he goes on liking and admiring that fellow?”
 
 ===Chinese===
+
 「哼，他若是打算撇开他过日子，」梅多拉自忖，「那于他反倒更好。那个人从来于他无益。」她又补了一句，代词用得随随便便、无所指实。不过她自己心里明白说的是谁，也无须向哪位听众交代。
 
 然而她同巴兹尔·伦道夫谈及此事时，措辞便精确得多了。伦道夫在楼上陪福斯特（Foster）耽搁到很晚，出门时被半路截住，邀他留下用晚餐。「很好，」他说，「辛洛（Sing-Lo）星期一晚上的手艺也并非回回都灵光。我很乐意留下。」
 
-其实，他自己也正需要略略宽慰一番。福斯特方才朝科普放了临别的一炮，言辞粗暴，挟怨带恨。他听说了些「《安娜贝拉》（Annabella）」那位舞伴的荒唐行径，又照他的老脾性，把那桩罪过的轻重放大了几成。「他还有什么指望」——此处的「他」指科普——「只要他照旧喜欢那个家伙、赏识那个家伙？」
+其实，他自己也正需要略略宽慰一番。福斯特方才朝科普放了临别的一炮，言辞粗暴，挟怨带恨。他听说了些「安娜贝拉」（Annabella）那位舞伴的荒唐行径，又照他的老脾性，把那桩罪过的轻重放大了几成。「他还有什么指望」——此处的「他」指科普——「只要他照旧喜欢那个家伙、赏识那个家伙？」
 
 ===Original===
 “Well,” returned Randolph, in an effortless platitude, “liking is the great mystery﻿—whether you take its coming or its going.”
@@ -8271,7 +8294,8 @@ Medora took the leap. “She will marry him, of course,” she said decidedly. �
 “And nothing would rescue you from them but a fourth?”
 
 ===Chinese===
-「没有更好的。有个不一样的。听着——这是你自己常说的话。明年十月，我来拜望你，把手伸进内衣袋，掏出一封信来念给你听。信上会是这样写：『亲爱的伦道夫先生——想必您乐于听闻，我如今在这座宜人的小城里，于大学中得一良好职位。您记得的那位阿瑟·勒莫因（Arthur Lemoyne）在此研习心理学，我们两人同居共爨。他嘱我代为致意。我感谢您的诸多厚谊，』——这一句不过是姑备一说——『并请代向菲利普斯太太暨阖宅诸位致以最良好的问候。您真挚的，伯特伦·L·科普。』」
+
+「没有更好的。有个不一样的。听着——这是你自己常说的话。今年十月，我来拜望你，把手伸进内衣袋，掏出一封信来念给你听。信上会是这样写：『亲爱的伦道夫先生——想必您乐于听闻，我如今在这座宜人的小城里，于大学中得一良好职位。您记得的那位阿瑟·勒莫因（Arthur Lemoyne）在此研习心理学，我们两人同居共爨。他嘱我代为致意。我感谢您的诸多厚谊，』——这一句不过是姑备一说——『并请代向菲利普斯太太暨阖宅诸位致以最良好的问候。您真挚的，伯特伦·L·科普。』」
 
 「我不接受这个！」梅多拉喊道。「他会娶卡罗琳的，我要为她出力的地方，会同我为艾米出过的一样多，也同我指望为霍滕丝出的一样多。」
 

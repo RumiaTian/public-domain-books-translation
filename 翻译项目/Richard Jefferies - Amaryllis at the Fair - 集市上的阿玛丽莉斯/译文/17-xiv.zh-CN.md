@@ -22,13 +22,13 @@ The world gets on with very little amusement somehow. Here were two or three tho
 Rows of booths for the display of "fairings," gingerbread, nuts, cakes, brandy-balls, and sugarplums stood in the gutter each side.
 
 ===Chinese===
-街道两侧的排水沟旁，一排排摊位陈列着"集市糕点"、姜饼、坚果、蛋糕、白兰地糖球和蜜饯糖果。
+街道两侧的排水沟旁，一排排摊位陈列着“集市糕点”、姜饼、坚果、蛋糕、白兰地糖球和蜜饯糖果。
 
 ===Original===
 The "fairings" were sweet biscuits—they have been made every fair this hundred years.
 
 ===Chinese===
-所谓"集市糕点"，不过是甜饼干——一百年来每场集市都在做，从未变过。
+所谓“集市糕点”，不过是甜饼干——一百年来每场集市都在做，从未变过。
 
 ===Original===
 The nuts were dry and hard, just as Spanish nuts always are. The gingerbread was moulded in the same old shapes of clumsy horses outlined with gilt.
@@ -40,7 +40,7 @@ The nuts were dry and hard, just as Spanish nuts always are. The gingerbread was
 There was the same old trumpeting and tootling, tom-tomming, and roaring of showmen's voices. The same old roundabouts, only now they were driven by steam, and short, quick whistles announced that the whirligig caravan was travelling round the world. The fat woman, the strong man, the smashers tapping the "claret," the "Pelican of the Wilderness," that mystic and melancholy bird, the rifle galleries, the popping for nuts—behold these are they our fathers have seen.
 
 ===Chinese===
-同样的老把戏照旧上演：喇叭呜呜、唢呐嘟嘟、咚咚鼓响、叫卖声此起彼伏。旋转木马还是老样子，只不过如今用蒸汽驱动，短促尖利的汽笛宣告着旋转花车正环游世界。胖女人、大力士、敲"红牌"的击球手、"荒野鹈鹕"——那只神秘而忧伤的鸟——射击场、打坚果——瞧吧，这些都是父辈们见过的。
+同样的老把戏照旧上演：喇叭呜呜、唢呐嘟嘟、咚咚鼓响、叫卖声此起彼伏。旋转木马还是老样子，只不过如今用蒸汽驱动，短促尖利的汽笛宣告着旋转花车正环游世界。胖女人、大力士、砸场子打出“血”（claret）来的汉子、“荒野鹈鹕”——那只神秘而忧伤的鸟——射击场、打坚果——瞧吧，这些都是父辈们见过的。
 
 ===Original===
 There is nothing new under the sun—not even at Epsom. The first time I saw the wonderful crowd of the Derby Day—perhaps the largest crowd in the world—I could scarcely believe my eyes, for I found on passing through it that the hundreds of thousands of people there had nothing more to amuse them than they would have found at an ordinary country fair. Swings, roundabouts, cockshies at coconuts, rootletum, tootletum, and beer. That was all. No new amusement whatsoever: a very humdrum sort of world, my masters!
@@ -64,7 +64,7 @@ Xerxes offered a reward to anyone who could invent him a fresh pleasure—the mu
 However, at Woolhorton nobody but the very rawest and crudest folk cared for the shows, all they did care was to alternately stand stock still and then shove. First they shoved as far as the "Lion" and had some beer, then they shoved back to the "Lamb" and had some beer, then they stood stock still in the street and blocked those who were shoving. Several thousand people were thus happily occupied, and the Lion and the Lamb laid down together peacefully that day.
 
 ===Chinese===
-然而在伍尔霍顿（Woolhorton），除了那些最粗鄙、最没见过世面的乡下人，没人对这些表演感兴趣，他们在意的不过是先呆站着，再推搡一阵。先是一路挤到"狮子酒馆"喝上几杯，然后又挤回"羔羊酒馆"再喝几杯，接着又在街上站定不动，挡住了还在挤的人。几千人就这样乐此不疲地消磨着时光，那一天"狮子"和"羔羊"倒是和平共处了。
+然而在伍尔霍顿（Woolhorton），除了那些最粗鄙、最没见过世面的乡下人，没人对这些表演感兴趣，他们在意的不过是先呆站着，再推搡一阵。先是一路挤到“狮子酒馆”喝上几杯，然后又挤回“羔羊酒馆”再喝几杯，接着又在街上站定不动，挡住了还在挤的人。几千人就这样乐此不疲地消磨着时光，那一天“狮子”和“羔羊”倒是和平共处了。
 
 ===Original===
 Amaryllis and old Iden had in like manner to shove, for there was no other way to get through, no one thought of moving, or giving any passage, if you wanted to progress you must shoulder them aside. As Grandfather Iden could not shove very hard they were frequently compelled to wait till the groups opened, and thus it happened that Amaryllis found herself once face to face with Jack Duck.
@@ -76,13 +76,13 @@ Amaryllis and old Iden had in like manner to shove, for there was no other way t
 He kind of sniggered in a foolish way at Amaryllis, and touched his hat to Iden. "You ain't a been over to Coombe lately, Mr. Iden," he said.
 
 ===Chinese===
-他冲着阿玛丽莉斯傻笑了一下，又朝艾登碰了碰帽檐。"您有阵子没去库姆（Coombe）了吧，艾登先生。"他说。
+他冲着阿玛丽莉斯傻笑了一下，又朝艾登碰了碰帽檐。“您有阵子没去库姆（Coombe）了吧，艾登先生。”他说。
 
 ===Original===
 "No," replied the old man sharply, and went on.
 
 ===Chinese===
-"没有。"老头子硬邦邦地答了一声，继续往前走。
+“没有。”老头子硬邦邦地答了一声，继续往前走。
 
 ===Original===
 Jack could hardly have struck a note more discordant to Amaryllis. The father had not been to visit his son for more than a year—she did not want unpleasant memories stirred up.
@@ -100,13 +100,13 @@ Again in another group a sturdy labourer touched his hat and asked her if her fa
 Amaryllis, though put out, stayed to speak kindly to him, for she knew he was always in difficulties. Bill Nye was that contradiction a strong man without work. He wanted to engage for mowing. Bill Nye was a mower at Coombe, and his father, Bill Nye, before him, many a long year before he was discovered in California.
 
 ===Chinese===
-阿玛丽莉斯虽然心里不痛快，还是停下脚步和颜悦色地跟他说话，因为她知道他一直日子不好过。比尔·奈（Bill Nye）是个矛盾的人——身强力壮却找不到活儿干。他想找个割草的差事。比尔·奈在库姆是割草的好手，他父亲也叫比尔·奈，在他之前干了很多很多年，直到被发现去了加利福尼亚。
+阿玛丽莉斯虽然心里不痛快，还是停下脚步和颜悦色地跟他说话，因为她知道他一直日子不好过。比尔·奈（Bill Nye）是个矛盾的人——身强力壮却找不到活儿干。他想找个割草的差事。比尔·奈在库姆是割草的好手，他父亲也叫比尔·奈，在他之前干了许许多多年，早在“比尔·奈”在加利福尼亚扬名之前很久便是如此。
 
 ===Original===
 When she overtook Iden he was struggling to pass the stream of the Orinoco, which set strongly at that moment out of the "Lamb" towards the "Lion." Strong men pushed out from the "Lamb" archway like a river into the sea, thrusting their way into the general crowd, and this mighty current cast back the tottering figure of old Iden as the swollen Orinoco swung the crank old Spanish caravels that tried to breast it.
 
 ===Chinese===
-等她追上艾登时，他正挣扎着要渡过奥里诺科河（Orinoco）般的急流——此刻"羔羊酒馆"那边的人正大股大股地涌向"狮子酒馆"。壮汉们从"羔羊酒馆"的拱门里冲出来，如同河流奔入大海，涌入一般的人潮，这股强大的洪流把老艾登摇摇晃晃的身子推了回来，就像涨水的奥里诺科河摇晃着那些试图逆流而上的破旧西班牙帆船一样。
+等她追上艾登时，他正挣扎着要渡过奥里诺科河（Orinoco）般的急流——此刻“羔羊酒馆”那边的人正大股大股地涌向“狮子酒馆”。壮汉们从“羔羊酒馆”的拱门里冲出来，如同河流奔入大海，涌入一般的人潮，这股强大的洪流把老艾登摇摇晃晃的身子推了回来，就像涨水的奥里诺科河摇晃着那些试图逆流而上的破旧西班牙帆船一样。
 
 ===Original===
 It was as much as Amaryllis and he together could do to hold their ground at the edge of the current. While they were thus battling she chanced to look up.
@@ -118,7 +118,7 @@ It was as much as Amaryllis and he together could do to hold their ground at the
 A large window was open over the archway, and at this window a fellow was staring down at her. He stood in his shirtsleeves with a billiard-cue in his hand waiting his turn to play. It was the same young fellow, gentleman if you like, whose pale face had so displeased her that morning as he rode under when she watched the folk go by to fair. He was certainly the most advanced in civilization of all who had passed Plum Corner, and yet there was something in that pale and rather delicate face which was not in the coarse lineaments of the "varmers" and "drauvers" and "pig-dealers" who had gone by under the wall. Something that insulted her.
 
 ===Chinese===
-拱门上方开着一扇大窗户，窗口有个家伙正居高临下地盯着她看。他只穿了件衬衫，手里攥着一根台球杆，等着轮到自己上场。正是那天早上她看着赶集的人群经过梅子角（Plum Corner）时骑马而过的那个面色苍白的年轻人——你大可以叫他绅士。他无疑是所有经过梅子角的人中最文明的一个，但那苍白而略显精致的脸庞上，有种东西是那些从墙下经过的"庄稼汉"、"赶车人"和"猪贩子"粗犷的五官里所没有的。那是一种冒犯她的东西。
+拱门上方开着一扇大窗户，窗口有个家伙正居高临下地盯着她看。他只穿了件衬衫，手里攥着一根台球杆，等着轮到自己上场。正是那天早上她看着赶集的人群经过梅子角（Plum Corner）时骑马而过的那个面色苍白的年轻人——你大可以叫他绅士。他无疑是所有经过梅子角的人中最文明的一个，但那苍白而略显精致的脸庞上，有种东西是那些从墙下经过的“庄稼汉”、“赶车人”和“猪贩子”粗犷的五官里所没有的。那是一种冒犯她的东西。
 
 ===Original===
 The face at the window was appraising her.
@@ -142,13 +142,13 @@ At the back of his thought lay not the high esteem of the poet-thinker for beaut
 The cynicism that deliberately reckons up things a Shakespeare would admire at their lowest possible sale value. A slow whiff of smoke from a corner of the sneering mouth, an air of intense knowingness, as much as to say, "You may depend upon me—I've been behind the scenes. All this is got up, you know; stage effect in front, pasteboard at the rear; nothing in it."
 
 ===Chinese===
-那种故意把莎士比亚都会赞叹的事物贬到最低贱的出售价格的犬儒主义。嘲笑的嘴角慢悠悠地吐出一口烟，一脸故作高深的模样，仿佛在说："你可以信我——我可是后台的人。这一切都是摆出来的，懂吗？前面是舞台效果，后面全是纸板——没什么真东西。"
+那种故意把莎士比亚都会赞叹的事物贬到最低贱的出售价格的犬儒主义。嘲笑的嘴角慢悠悠地吐出一口烟，一脸故作高深的模样，仿佛在说：“你可以信我——我可是后台的人。这一切都是摆出来的，懂吗？前面是舞台效果，后面全是纸板——没什么真东西。”
 
 ===Original===
 In the sensuality of Nero there may still be found some trace of a higher nature; "What an artist the world has lost!" he exclaimed, dying.
 
 ===Chinese===
-尼禄（Nero）的纵欲之中，尚且能寻到几分高贵天性的遗迹；临终时他还感叹道："这世界失去了一位多伟大的艺术家啊！"
+尼禄（Nero）的纵欲之中，尚且能寻到几分高贵天性的遗迹；临终时他还感叹道：“这世界失去了一位多伟大的艺术家啊！”
 
 ===Original===
 The empress Theodora craved for the applause of the theatre to which she exposed her beauty.
@@ -178,7 +178,7 @@ Amaryllis did not understand the meaning of his glance, but she felt that it was
 By this time, as Ned Marks did not answer, his companions had come to the window to discover what he was staring at. "Oho!" they laughed. "It's Miss Iden. Twenty thousand guineas in the iron box!"
 
 ===Chinese===
-内德·马克斯没有应答，他的同伴们此时都凑到窗前来看他到底在看什么。"嗬！"他们哄笑起来，"是艾登小姐。铁箱子里装着两万几尼（guineas）呢！"
+内德·马克斯没有应答，他的同伴们此时都凑到窗前来看他到底在看什么。“嗬！”他们哄笑起来，“是艾登小姐。铁箱子里装着两万几尼（guineas）呢！”
 
 ===Original===
 Iden's great white hat, which always seemed to sit loosely on his head, was knocked aside by the elbow of a burly butcher struggling in the throng; Amaryllis replaced it upright, and leading him this way, and pushing him that, got at last to the opposite pavement, and so behind the row of booths, between them and the houses where there was less crush. Taking care of him, she forgot to look to her feet and stepped in the gutter where there was a puddle. The cold water came through the crack in her boot.

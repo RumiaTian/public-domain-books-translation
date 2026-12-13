@@ -16,7 +16,7 @@ They was a epidermis of whopping cough all a round town and Grace knowed a bout 
 
 要是格蕾丝早听我一句，咱也不至于摊上一堆病娃娃，我自个儿也不至于跟着倒下——要不是娃娃们先病，我也不会病，因为我这毛病就是夜里躺着睡不着，听他们咳得直倒气，整整两个多礼拜没合过眼，所以撑不住也不奇怪咧。
 
-镇上那一阵百日咳闹得满处都是（他管"流行病"说成 epidermis，其实那是"表皮"的意思咧），格蕾丝心里也有数，要不是我多那句嘴，她没准还真把咱家娃娃关在屋里。可话说回来，我一开口叫她把娃娃关在屋里，她立马气鼓鼓的，反倒把他们往外一轰，由着他们在街坊四邻里乱跑。有一天小弗雷德着凉流清鼻涕，没一两天就开始咳，接着小的那个也染上咧，格蕾丝说咱还是请大夫来瞧瞧吧。我说请啥大夫。他俩得的是啥咱心里有数，办法只有一个，就是随他们把脑袋咳掉、咳到自个儿好为止。可格蕾丝说，没准儿不是百日咳，是比百日咳更要命的玩意儿呢。我就说，对啊，瞧他俩这"征候"（他管"症状"symptoms 叫 simpsons），是不好判断得咧啥病。他俩明明就接触过这一种病，这会儿俩人都咳，跟全镇别家娃娃咳得一模一样，照这么说，我估摸着他们是得咧痛风还是咋的。
+镇上那一阵百日咳闹得满处都是（他管「流行病」说成 epidermis，其实那是「表皮」的意思咧），格蕾丝心里也有数，要不是我多那句嘴，她没准还真把咱家娃娃关在屋里。可话说回来，我一开口叫她把娃娃关在屋里，她立马气鼓鼓的，反倒把他们往外一轰，由着他们在街坊四邻里乱跑。有一天小弗雷德着凉流清鼻涕，没一两天就开始咳，接着小的那个也染上咧，格蕾丝说咱还是请大夫来瞧瞧吧。我说请啥大夫。他俩得的是啥咱心里有数，办法只有一个，就是随他们把脑袋咳掉、咳到自个儿好为止。可格蕾丝说，没准儿不是百日咳，是比百日咳更要命的玩意儿呢。我就说，对啊，瞧他俩这「征候」（他管「症状」symptoms 叫 simpsons），是不好判断得咧啥病。他俩明明就接触过这一种病，这会儿俩人都咳，跟全镇别家娃娃咳得一模一样，照这么说，我估摸着他们是得咧痛风还是咋的。
 
 ===Original===
 So Grace says supose your right for onct and they have got whopping cough what do we do for it. Nothing I says accept wisht we was deef. Well says Grace if Drs. cant do nothing for it why is it that other perants calls them in when there childerns got it. So I says it was because other perants probly had wifes that dident throw all there money a way on close and so 4th and then Grace beggin whinning a bout how carefull she was and how much she had saved up sence we bought the propty out here. So I says all right then go a head and spend what youve saved up on a Dr. to come and tell us it aint leppersy or the hoof and mouth disese that the kids has got. So she says I havent got no money but the way I saved it was not asking you for it. So I says all right get a Dr. that saves his money by not asking for none.
@@ -32,7 +32,7 @@ Thats right I says call the Dr. for the kids when you know what theyve got but l
 
 可我下城里去那会儿，她还是派人请咧大夫，大夫来咧，你猜他咋说。他说两个孩子都是百日咳，好好照看，别放他们出去乱跑传染别家娃，他每天顺道来瞧瞧他们好点没。就这么着，他差不多天天来，来咧两个月，听他们咳上十分钟就要一块五，我一天听他们咳十二个钟头，啥也没落着，连觉都没得睡。
 
-后来总算有一天早上，我正坐在早饭桌前，忽然一阵头晕发沉，啥也吃不下，连站都站不起来，格蕾丝把我拽进客厅，放倒在躺椅上（他管"躺椅"lounge 说成 lunge），我叫她给局长打电话，说我下不去咧，又求她给大夫打电话，她说大夫白天没准儿就顺道来咧，犯不着专程请、多收一笔钱。
+后来总算有一天早上，我正坐在早饭桌前，忽然一阵头晕发沉，啥也吃不下，连站都站不起来，格蕾丝把我拽进客厅，放倒在躺椅上（他管「躺椅」lounge 说成 lunge），我叫她给局长打电话，说我下不去咧，又求她给大夫打电话，她说大夫白天没准儿就顺道来咧，犯不着专程请、多收一笔钱。
 
 我说对啊，孩子得啥病你心里有数你还请大夫，倒把我撂这儿、等大夫来之前让我躺着等死，你都不知道我这是心脏病还是中风。她说你得啥病我心里清楚得很，昨晚你把它带回家那会儿把我吵醒咧。我说你这话啥意思，她说你以后少参加那些个宴会罢。
 
@@ -44,7 +44,7 @@ The next a.m. I felt a little better but it wouldent never done to go to work or
 Well the Dr. sent in a bill the 1 of July and thats the time I ode for my intrust on my lone down to the bank and I had to borry off of the chief to pay the intrust and I desided to leave the Dr. wait a month for his and when the bill come the 1 day of August it was $6.00 more then the 1st 1 and we hadent seen him the hole month of July but he wrote that his bookeeper had made a misstake in the other bill.
 
 ===Chinese===
-你说这叫啥事儿查利——一个男人喝杯啤酒，老婆就恨不得把你送到哪儿去戒酒。我估摸你也清楚，世上还没哪样玩意儿能把我放倒咧，可我只好在那儿痛苦地躺着，一直躺到下午大夫来看孩子，他才说我是胆火旺（他管"胆病"bilious 说成 billius），他这话比说打仗咧还叫我吃惊。他给我几粒药丸，叫我每小时就着半杯水吃一粒，可我每回都把药丸减量，水加倍喝。
+你说这叫啥事儿查利——一个男人喝杯啤酒，老婆就恨不得把你送到哪儿去戒酒。我估摸你也清楚，世上还没哪样玩意儿能把我放倒咧，可我只好在那儿痛苦地躺着，一直躺到下午大夫来看孩子，他才说我是胆火旺（他管「胆病」bilious 说成 billius），他这话比说打仗咧还叫我吃惊。他给我几粒药丸，叫我每小时就着半杯水吃一粒，可我每回都把药丸减量，水加倍喝。
 
 第二天早上我觉得好点儿咧，可这哪能去上班，要不格蕾丝又该拿宴会那套说事，我就在家又躺咧两天，可被那咳声吵得没法歇，末咧我琢磨着还是去上班划算，这样在火车上来回还能补补觉。
 
@@ -112,7 +112,7 @@ Charley. Well Charley I supose you know your own busness best and Im sorry your 
 Graces old man thawed out and come threw with a couple $100 for Graces berth day and helped us out a lot but its jest chickens food with a man like he and he could of trippled the amt. with out never feeling it. Thats the way with some people the more they get the harder it is to pry it off of them. He aint got no wife to buy close for but if it aint that allibi its some thing else.
 
 ===Chinese===
-伊利诺伊州，九月十五日。
+伊利诺伊州，阿利森。九月十五日。
 
 查利。嘿查利，我估摸你最清楚你自个儿的难处，听说你也手头紧，我替你难过，可我猜你压根儿没到我近五个月来这步田地，你也清楚，我要是帮得上你，我准帮。你没答应我求你那点小忙，我替你遗憾，可这事儿咱就翻篇咧查利，不再提咧。旧事还是忘咧好查利，当然，这丝毫不影响我对你和玛丽的情分——不过按理说，玛丽将就着穿她现成的衣裳、帮衬自个儿家里一口人，本来也该撑一阵子才对。不过没啥查利，这事儿咱翻篇，不提咧。
 
@@ -124,7 +124,7 @@ This would of been a grate time to have money Charley. I dont mean no small amt.
 Some of the boys was lucker than me and a lot of them cleaned up good buying on the margins and they kept asking me why dident I get in and I had to tell them I dident beleive in gambolling with stocks though of coarse you couldent hardly call it gambolling when you buy right out because if the stock dont go up like they said it would still its worth what you give for it unlest it gos down a little and they aint no chance of that on the tips we been geting.
 
 ===Chinese===
-这阵子要是有钱，可是个发大财的好时机咧查利。我说的不是一百两百那种小钱，是真金白银。我这位置，能拿到直通总部的股票内线消息，眼下正是一个人能捞上一桶金的当口，可我呢，一个子儿都没有，还愁下个月的账单打哪儿来。要说我上个月手头有四五千块，我准能连眼皮都不眨就把它翻上三倍，我要是肯赌一把——也就是押保证金买，不是掏现钱买断——那我赚的就够我金盆洗手、下半辈子靠利息过活咧。我这不是跟你做噩梦（他管"噩梦"nightmare 叫 night mayor"夜市长"）查利，是正经实话。当然我不冒那风险去押保证金，我会把股票掏现钱买断、攥在手里，等卖出消息来再脱手。
+这阵子要是有钱，可是个发大财的好时机咧查利。我说的不是一百两百那种小钱，是真金白银。我这位置，能拿到直通总部的股票内线消息，眼下正是一个人能捞上一桶金的当口，可我呢，一个子儿都没有，还愁下个月的账单打哪儿来。要说我上个月手头有四五千块，我准能连眼皮都不眨就把它翻上三倍，我要是肯赌一把——也就是押保证金买，不是掏现钱买断——那我赚的就够我金盆洗手、下半辈子靠利息过活咧。我这不是跟你做噩梦（他管「噩梦」nightmare 叫 night mayor「夜市长」）查利，是正经实话。当然我不冒那风险去押保证金，我会把股票掏现钱买断、攥在手里，等卖出消息来再脱手。
 
 有几个哥们儿比我走运，好些人押保证金赚得盆满钵满，他们老追问我咋不进场，我只好跟他们说我信不过炒股票这种赌钱玩意儿——当然，掏现钱买断的那种也算不上赌，因为就算股票不像他们说的那样涨，好歹它还值你买它的那个价，顶多跌一点点，可凭咱拿到的这些内线消息，跌是不可能跌的。
 
@@ -136,11 +136,11 @@ The steal Cos. is the ones thats makeing the most money because they can make bu
 Of coarse the factorys keeps there self garded pretty close and dont leave no strangers hang a round unlest they know them and so far they aint been nothing blew up to speak of and in the mean wile the factorys is working night and day and there stocks is sky high that is some of them and the rest of thems still low yet but bound to go up and it would be a grand time now for the few of us that knows a bout them to get in on the ground flr.
 
 ===Chinese===
-咱拿到热乎内线消息的那些股票，人家叫它"战争贿赂"（war bribes）。它叫这名字，是因为你买股票的那家公司，正给欧洲那头打仗的军队造军火，当然咧，军队得塞给他们大笔贿赂，活儿才干得出来。
+咱拿到热乎内线消息的那些股票，人家叫它「战争贿赂」（war bribes）。它叫这名字，是因为你买股票的那家公司，正给欧洲那头打仗的军队造军火，当然咧，军队得塞给他们大笔贿赂，活儿才干得出来。
 
-钢铁公司是赚钱最多的，因为它们能造子弹、步枪、炮弹啥的，不过也还有别的公司掺和在内，像几家汽车厂、造船厂之类的。当然他们卖的东西要价都高得离谱，因为人家想要多少就能要多少；再说造这些东西还有危险，要是哪个法国间谍撞见某家工厂在给塞尔维亚人造炮弹，没准儿就回报他们国家，他们就会派人拿炸药（他管"炸药"dynamite 叫 dinahmite）把工厂给炸上天。
+钢铁公司是赚钱最多的，因为它们能造子弹、步枪、炮弹啥的，不过也还有别的公司掺和在内，像几家汽车厂、造船厂之类的。当然他们卖的东西要价都高得离谱，因为人家想要多少就能要多少；再说造这些东西还有危险，要是哪个法国间谍撞见某家工厂在给塞尔维亚人造炮弹，没准儿就回报他们国家，他们就会派人拿炸药（他管「炸药」dynamite 叫 dinahmite）把工厂给炸上天。
 
-当然这些工厂自个儿都看得紧紧的，不认识的人不让在附近晃荡，所以这会儿还没听说哪家给炸过。与此同时工厂日夜开工，它们的股价高得顶天——一部分是这样，剩下那些还低着咧，可迟早得涨，眼下正是咱这少数知情的人打地基（他管"地底层"ground floor 叫 ground flr）进场的好时机。
+当然这些工厂自个儿都看得紧紧的，不认识的人不让在附近晃荡，所以这会儿还没听说哪家给炸过。与此同时工厂日夜开工，它们的股价高得顶天——一部分是这样，剩下那些还低着咧，可迟早得涨，眼下正是咱这少数知情的人打地基（他管「地底层」ground floor 叫 ground flr）进场的好时机。
 
 ===Original===
 Look what bethleham steal done. A few mos. a go it was $.50 a share allmost nothing you might say. And now its up a round $500.00. Well supose a man had of knew a bout it and had a $100 dollars to spare. He could of boughten 2 hundred shares right out and now he would be worth a $100 thousend dollars. Pretty rotten hay Charley. I guess I wouldent never reffuse you no lone if Id got in on that and I probly would of to if I hadent of been flat broke at the time. But I wouldent call it no lone Charley but would give you the money for a xmas present.
@@ -182,9 +182,9 @@ Allison. Ill. Oct. 23.
 Laying all jokes to 1 side I stand to make a pretty good peace of money say a bout a $1,000 and may be a hole lot more then that amt. but its pretty near a cinch it will be at least a $1,000.
 
 ===Chinese===
-伊利诺伊州，十月二十三日。
+伊利诺伊州，阿利森。十月二十三日。
 
-**查利老弟**。嘿查利，没准儿过不咧多久，咱就得从这儿搬走，到湖滨大道那一带或者哪儿再买所房子咧。我这会儿是个交易所的人咧查利，等你在报上瞧见摩根、卡莫迪那帮家伙反过来跟我借钱、请教我买啥啥的，可别吃惊。
+**查利老弟**。嘿查利，没准儿过不咧多久，咱就得从这儿搬走，到湖滨大道那一带或者哪儿再买所房子咧。我这会儿是个交易所的人咧查利，等你在报上瞧见摩根（Morgan）、卡莫迪（Carmody）那帮家伙反过来跟我借钱、请教我买啥啥的，可别吃惊。
 
 玩笑归一边，正经说，我这一回稳赚一笔，差不多一千块，没准儿还远不止这个数，可至少一千块是八九不离十的咧。
 
@@ -194,7 +194,7 @@ The other day I figgured out where we was all out of dedt that is accept the int
 Well I looked in the paper and finely found where they had the prices wrote down and I seen that rumley was the cheapest and of coarse a man would be a sucker to buy some thing that was 40 and 50 a peace when you could get a hold of some thing jest as good for 8. Only I thought that the 8 ment 8 cts. a peace and not 8 dollars but when I got up to the brokers office I found out that it was 8 dollars. So I only had a $100 dollars so I told Dick I couldent only buy a bout 12 and ½ shares of Rumley so he says I should ought to buy on margins because that was what evry body was doing so I says how many shares could I get for $100 on margin and he says I could get 10 shares and then whenever the stock moved up a pt. I would make $10.
 
 ===Chinese===
-前两天我算咧一算，咱这会儿除咧房子那笔一月一号才到期的利息和月供，算是没欠账咧，加上我又把欠他那一百块还清咧，所以我拿定主意，不能眼睁睁看着这些"战争贿赂"从我手边溜走，就又跟局长拿咧一百块，问迪克·哈格到底哪支是内线消息——迪克成天在拉萨尔街那一片混，他拿到的都是好货。他说眼下坩埚钢铁（他写成 crucial steal）、麦克斯韦普通股（maxwell commons）、还有鲁姆利（rumley）都有消息，我就问各支价钱多少，他说我自个儿翻报纸就查得着。
+前两天我算咧一算，咱这会儿除咧房子那笔一月一号才到期的利息和月供，算是没欠账咧，加上我又把欠他那一百块还清咧，所以我拿定主意，不能眼睁睁看着这些「战争贿赂」从我手边溜走，就又跟局长拿咧一百块，问迪克·哈格（Dick Harger）到底哪支是内线消息——迪克成天在拉萨尔街那一片混，他拿到的都是好货。他说眼下坩埚钢铁（他写成 crucial steal）、麦克斯韦普通股（maxwell commons）、还有鲁姆利（rumley）都有消息，我就问各支价钱多少，他说我自个儿翻报纸就查得着。
 
 我就翻报纸，总算找着他们把价钱印下来的地儿，一瞧，鲁姆利最便宜。花四五十块买一股那是傻蛋才干的事，一样的货色八块就够咧。我还以为那八块是八分钱一股，不是八块钱，可等我一上经纪人的办公室，才知道是八块。我手里就一百块，就跟迪克说我顶多只能买十二股半鲁姆利，他就说我该押保证金买，因为大伙儿都那么干。我就问一百块押保证金能买几股，他说能买十股，往后股票每涨一点（pt.）我就赚十块。
 
@@ -210,7 +210,7 @@ This rumley is 1 of these here war bribes Charley and its a big factory down in 
 
 我把一百块撂在他那儿，跟迪克喝咧几盅，在局里混到六点才回家。路上我瞧咧一眼晚报，股票还是八块，可我是昨天下午买的，收盘前也没多少工夫涨。这事我没跟格蕾丝吐半个字，我要留着给她一个大惊喜，等我哪天赚足咧，甩一张漂亮的小支票到她腿上。
 
-这支鲁姆利就是那些"战争贿赂"里头的一支查利，是印第安纳州那边某处一家大工厂，他们要给大战造步枪，这消息一见报，大伙儿都抢着要这股票，那它就涨咧。迪克说没几天它涨到一股二十五他都不吃惊，可你放心，我才不会在那种价钱就撒手，我得攥着，万一它跟伯利恒钢铁似的查利，蹭蹭涨到五百开外，那我不就赢下五千块咧。你说美不美嗯查利。
+这支鲁姆利就是那些「战争贿赂」里头的一支查利，是印第安纳州那边某处一家大工厂，他们要给大战造步枪，这消息一见报，大伙儿都抢着要这股票，那它就涨咧。迪克说没几天它涨到一股二十五他都不吃惊，可你放心，我才不会在那种价钱就撒手，我得攥着，万一它跟伯利恒钢铁似的查利，蹭蹭涨到五百开外，那我不就赢下五千块咧。你说美不美嗯查利。
 
 ===Original===
 But Dick says they aint no real chance of it going up that high and I will be OK if it tuches 100 and for me to sell out then and I will be $920 a head of the broker on the deal. I will hold on a day or 2 even after it gets to 100 and see weather it looks like it would go up some more and I dont see why it shouldent because 100 aint only jest par and allmost all the war bribes gos way up over par.
@@ -220,7 +220,7 @@ The way they work this margin busness they aint no chance for me to loose all my
 But I was going to tell you a bout how they work the margins. You see a man pays $100 like I done and that gives him a 10 pt. margin. Then he dont half to worry a bout no more money to put up till the stock falls off 10 pts. Well you can see where I got them nailed Charley because the stock I bought wasent only $8.00 a peace and it couldent fall down 10 pts. because they aint room enough. See Charley. I guess the broker must of been thinking a bout some thing else when he left me have it.
 
 ===Chinese===
-不过迪克说，涨到那么高其实没啥戏，到一百我就行咧，到那会儿叫我抛咧，我就能净赚经纪人九百二十块。可就算到一百，我也要再多攥一两天，瞧瞧还涨不涨，我看没理由不涨，因为一百不过是票面价嘛，差不多所有"战争贿赂"都涨得比票面价高得多咧。
+不过迪克说，涨到那么高其实没啥戏，到一百我就行咧，到那会儿叫我抛咧，我就能净赚经纪人九百二十块。可就算到一百，我也要再多攥一两天，瞧瞧还涨不涨，我看没理由不涨，因为一百不过是票面价嘛，差不多所有「战争贿赂」都涨得比票面价高得多咧。
 
 他们这押保证金的规矩，我一分钱都不会全赔进去。这我一眼就看明白咧，所以我挑的是鲁姆利，没要坩埚钢铁或麦克斯韦普通股，因为那两支都涨到四十、八十上下咧，指不定哪天跌到一文不值，当然那种可能性不大，可我想还是稳当些好。
 
@@ -248,11 +248,11 @@ Allison. Ill. Oct. 28.
 I told you a bout me geting a hold of 10 shares of rumley stock the other day and I payed $8.00 a peace for it and now where do you think its at Charley. Up to $14.00 all ready and that a raze of $6.00 in 5 days and that means $6.00 a peace and not $6.00 all to gather so with me haveing 10 shares that means Im $60.00 a head of the game. Hows that Charley $60.00 in 5 days. Thats $12.00 per day and with out me doing a tap of work. I guess thats better than plane closes work hay Charley. Of coarse I havent no idear how high its going. It hasent realy got started yet and I havent saw nothing in the papers a bout the war orders the companys landed and when that news comes out theyll be a big rush for the stock and it will shoot up like a sky rockit a hole lot more then $12.00 per day probly. But I like to play safe so supose we say it dont only go up $12.00 per day. Well theys 365 days in a yr. and if Id hang on for a yr. that would mean Id be worth pretty clost to $4,500.00 You cant beat that for easy money Charley. I wisht you had some money to spare and you could male it out to me and Id buy some of the stock for you beffore it gets to high up. Id tip Graces old man off only hes got funny idears a bout investing and bessides he would probly tell Grace and I want to keep it for a supprise from her.
 
 ===Chinese===
-伊利诺伊州，十月二十八日。
+伊利诺伊州，阿利森。十月二十八日。
 
 **亲爱的查利**。嘿查利老伙计，这股市的玩意儿这会儿转得欢得很咧，照这么下去，我保不齐哪天就叫他们把那份差事连人带饭碗一起跳湖去，我啥也不干，光买进卖出。
 
-前几天我跟你说过我弄到手十股鲁姆利，一股八块买的，这会儿你猜涨到哪儿去咧查利。已经到十四块咧，五天涨了六块，注意是一股六块、不是一共六块，我手里有十股，那就是说我净赚六十块咧。咋样查利，五天六十块。一天十二块，我连一指头活儿都没干。我估摸这比干缝衣裳那种活儿强多咧嗯查利。当然它能涨多高我心里也没数。它这还没真正动起来呢，公司拿到大战订单那消息报上还没登，等那消息一出，大伙儿一窝蜂抢，它准跟冲天炮（他管"冲天炮"skyrocket 叫 sky rockit）似的往上窜，没准儿一天远不止十二块。可我喜欢稳当些，就算它一天只涨十二块吧，一年三百六十五天，我攥上一年，差不多就值四千五百块咧。这么轻松的钱你上哪儿找去查利。我要是手头有点闲钱就好咧，我给你买它一些，趁还没涨太高。我本想给格蕾丝她爹透个风，可他对投资有他自个儿一套怪主意，再说他多半会告诉格蕾丝，我要给格蕾丝留着当惊喜的。
+前几天我跟你说过我弄到手十股鲁姆利，一股八块买的，这会儿你猜涨到哪儿去咧查利。已经到十四块咧，五天涨了六块，注意是一股六块、不是一共六块，我手里有十股，那就是说我净赚六十块咧。咋样查利，五天六十块。一天十二块，我连一指头活儿都没干。我估摸这比干便衣警察的活儿强多咧嗯查利。当然它能涨多高我心里也没数。它这还没真正动起来呢，公司拿到大战订单那消息报上还没登，等那消息一出，大伙儿一窝蜂抢，它准跟冲天炮（他管「冲天炮」skyrocket 叫 sky rockit）似的往上窜，没准儿一天远不止十二块。可我喜欢稳当些，就算它一天只涨十二块吧，一年三百六十五天，我攥上一年，差不多就值四千五百块咧。这么轻松的钱你上哪儿找去查利。你要是手头有点闲钱就好咧，寄给我，我替你买它一些，趁还没涨太高。我本想给格蕾丝她爹透个风，可他对投资有他自个儿一套怪主意，再说他多半会告诉格蕾丝，我要给格蕾丝留着当惊喜的。
 
 ===Original===
 If you have got a little money say $100 that you want to run up in to some thing big send it a long and I will get some body to place it with the broker for you and I wouldent have the nerve to go in his office again my self because hes probly so sore at me by this time that he would want to fight and of coarse he couldent get nothing but the worst of it but Im not looking for no trouble. Im makeing money to fast. Bessides he probly would say I was a crook on acct. of me getting in on the ground flr. and would reffuse to sell me some more of the stock. But I could get some body else to place it or may be theys an other broker thats got a little of it.
@@ -266,7 +266,7 @@ Your Bro.
 ===Chinese===
 你要是手头有一百来块钱，想把它翻成一笔大的，就寄过来，我找人替你下到经纪人那儿。我自个儿可没脸上他办公室去咧，他这会儿没准儿气得要跟我打一架，当然他只有吃亏的份儿，可我也不想找麻烦。我挣钱太快咧。再说他多半会说我是混混，因为我是打地基就进场的，就再也不肯卖给我咧。可我能另找个人下，没准儿还有别的经纪人手里有点儿货。
 
-赶紧回我话查利。你越拖，你的利钱（他管"利润"profits 叫 prophets"先知"）越小咧。噢，你们这些"战争贿赂"。
+赶紧回我话查利。你越拖，你的利钱（他管「利润」profits 叫 prophets「先知」）越小咧。噢，你们这些「战争贿赂」。
 
 你的老哥
 
@@ -284,11 +284,11 @@ I bet I could sew the papers for dammages Charley and get a verdict to. But of c
 Well Charley rumleys got to start all over again and I figgure it will beggin to go up Mon. a.m. and then keep on going with out no more foolishness because the people will know enough to not beleive evry thing they see in the papers after this and they should ought to knew it a long wile a go. Instead of being $60 a head of the broker like I was when it was $14.00 a peace Im $20.00 to the bad but of coarse it aint only temperary and I guess the broker would be glad to give me a couple $100 now to call all bets off. No chance hay Charley.
 
 ===Chinese===
-伊利诺伊州，十月三十一日。
+伊利诺伊州，阿利森。十月三十一日。
 
 **查利老弟**。嘿查利，报纸这玩意儿就该立个规矩，不许它们登那些影响股市的玩意儿，那这国家就好过得多咧，也没那动不动就恐慌（他写成 panicks）的危险。
 
-昨天他们愣是登咧一大堆乱七八糟的，说一艘美国船叫德国船给击沉咧，瞧着好像咱要跟老家人闹生分（他管"关系紧张"strained relations 叫 strange rellations"古怪关系"）。你咋看这事儿查利，整篇没一句真话，再说了，就算它是真的，他们登出来也是在拿一个人往死里赌。今儿早上他们又登，说是假消息、不属实，可这工夫股市早被打得稀烂，啥都跌咧——伯利恒钢铁、通用汽车、坩埚钢铁，一股脑儿全跌。鲁姆利也跟着大伙儿一块儿跌，因为一支跌，别的就跟着跌，哪怕压根儿没道理跌。
+昨天他们愣是登咧一大堆乱七八糟的，说一艘美国船叫德国船给击沉咧，瞧着好像咱要跟老家人闹生分（他管「关系紧张」strained relations 叫 strange rellations「古怪关系」）。你咋看这事儿查利，整篇没一句真话，再说了，就算它是真的，他们登出来也是在拿一个人往死里赌。今儿早上他们又登，说是假消息、不属实，可这工夫股市早被打得稀烂，啥都跌咧——伯利恒钢铁、通用汽车、坩埚钢铁，一股脑儿全跌。鲁姆利也跟着大伙儿一块儿跌，因为一支跌，别的就跟着跌，哪怕压根儿没道理跌。
 
 我敢说我能告那帮报纸要赔偿查利，还能打赢咧。可话又说回来，一个端着公家饭碗的人，犯不上跟报纸过不去。
 
@@ -318,13 +318,13 @@ I was looking for the stock to start going up again last Mon. but I seen a ticke
 So I talked with him a wile and I ast him what did he think a bout the stock and I allso had a letter from him that I dident understand what is was a bout so he says the letter was jest the reglar statemunt that they send out to there patterns evry month and he told me it was costing me so much per mo. for intrust for owning the stock and allso his ferm got a commision for handeling the stock so I says well do you think the stocks going up and he says he never give advise to no body but it dident look like it could go down much father. So I ast him did he think it was OK to hold on to it and he says well he dident think much of it because the Co. was in the hands of a reciever and wasent doing no war busness that he knowed any thing a bout.
 
 ===Chinese===
-伊利诺伊州，十一月四日。
+伊利诺伊州，阿利森。十一月四日。
 
-**查利老弟**。嘿查利，我这会儿暂时退场咧，退不咧多久，等我一弄到手真有搞头的好货，可不是像这鲁姆利这种破烂货（他管"破烂车"flivver 叫 fliver）。它压根儿算不上啥"战争贿赂"查利，什么接到步枪订单那套，跟那艘船被击沉一样，全是假话。
+**查利老弟**。嘿查利，我这会儿暂时退场咧，退不咧多久，等我一弄到手真有搞头的好货，可不是像这鲁姆利这种破烂货（他管「破烂车」flivver 叫 fliver）。它压根儿算不上啥「战争贿赂」查利，什么接到步枪订单那套，跟那艘船被击沉一样，全是假话。
 
 我原盼着股票上个礼拜一又开始涨，可我中午一瞧行情机，它非但没涨，反倒跌到四块咧。我那天下午就转悠去找那经纪人，他要是敢笑话我，我非揍他不可，可他倒还客气，细问才知道，他自个儿没跟我对赌，不过是替我跟纽约那个卖我股票的人当中介罢咧。
 
-我跟他聊咧一阵，问他咋看这支股票，我手里还有他寄来的一封信，我看不懂写的啥，他就说那封信不过是他们每月照例寄给主顾（他管"主顾"patrons 叫 patterns）的对账单，告诉我持这股票每月还得付多少利息，他那商行经手这股票还要抽一笔佣金。我就说，那你觉得这股票还涨不涨，他说他从不对人下断语，不过瞧着也跌不到哪儿去咧。我又问他，那你看我攥着行不行，他说，呃，他不大看好，因为那公司已经归咧破产接管人，据他所知压根儿没接什么大战的活儿。
+我跟他聊咧一阵，问他咋看这支股票，我手里还有他寄来的一封信，我看不懂写的啥，他就说那封信不过是他们每月照例寄给主顾（他管「主顾」patrons 叫 patterns）的对账单，告诉我持这股票每月还得付多少利息，他那商行经手这股票还要抽一笔佣金。我就说，那你觉得这股票还涨不涨，他说他从不对人下断语，不过瞧着也跌不到哪儿去咧。我又问他，那你看我攥着行不行，他说，呃，他不大看好，因为那公司已经归咧破产接管人，据他所知压根儿没接什么大战的活儿。
 
 ===Original===
 So I seen where it would be a sucker play to hold on to the stock so I called him up next a.m. and told him to sell. Well Charley I thought I was going to get $4.00 a peace and wouldent only loose $40.00 but by the time he got a round to sell it it was down to $3.00 a peace so I loose $50.00 bessides a bout $6.00 extra for commission and so 4th and the $2.00 I give Dick Harger for the tip. What do you think of a man takeing $2.00 for telling you how to loose your money.
@@ -358,9 +358,9 @@ Allison. Ill. Nov. 6.
 This here is the same stock Dick Harger told me a bout it the time I bought the rumley but he dident know nothing a bout it but was jest guessing but this time I got the tip from a man that knows what hes talking a bout.
 
 ===Chinese===
-伊利诺伊州，十一月六日。
+伊利诺伊州，阿利森。十一月六日。
 
-**查利老弟**。嘿查利，这回我可算押上一支活的咧，一支不是破烂货的，照它这么个涨法，没准儿你收到这封信时我已经赚下利钱（他管"利润"叫 prophets"先知"）一小笔咧。这回是麦克斯韦普通股查利，瞧着它好像永远不会停似的涨。
+**查利老弟**。嘿查利，这回我可算押上一支活的咧，一支不是破烂货的，照它这么个涨法，没准儿你收到这封信时我已经赚下利钱（他管「利润」叫 prophets「先知」）一小笔咧。这回是麦克斯韦普通股查利，瞧着它好像永远不会停似的涨。
 
 这正是上回我买鲁姆利那阵迪克·哈格跟我提过的那一支，可那回他自己啥也不懂、净瞎猜，这回给我透消息的人，可是个懂行的。
 
@@ -400,7 +400,7 @@ I guess I told you a bout me buying this here maxwell commons at $85.00 a peace 
 ===Chinese===
 **查利老弟**。这真是个骗人的把戏查利，一个人跟那帮经纪人这种混混搅在一起，纯属犯傻。他们比盖房子的包工头（他写成 contrakters）还黑。
 
-我估摸着跟你说过，我买这支麦克斯韦普通股是一股八十五买的，为咧补保证金我又跟局长借咧一百块。股票一路涨到一股九十二，我本可以卖咧赚七十，可我寻思它当然会涨过票面价、没准儿涨到一百五去，我就攥着没卖。谁知冷不丁报上登出来，说一条美国鱼肚子疼死咧还是咋的，整个股市哗啦就跌，麦克斯韦普通股跟着大伙儿一块儿跌，昨天跌到一股七十四，经纪人办公室打电话来，说要我再添点钱。我说添啥钱，他们说保证金，我说你们那儿不是有一百块我的嘛，他们说那早给抹平咧，我说少跟我来这套，不然我把你们查得比礼拜天还严实。
+我估摸着跟你说过，我买这支麦克斯韦普通股是一股八十五买的，为咧补保证金我又跟局长借咧一百块。股票一路涨到一股九十二，我本可以卖咧赚七十，可我寻思它当然会涨过票面价、没准儿涨到一百五去，我就攥着没卖。谁知冷不丁报上登出来，说一条美国鱼肚子疼死咧还是咋的，整个股市哗啦就跌，麦克斯韦普通股跟着大伙儿一块儿跌，昨天跌到一股七十四，经纪人办公室打电话来，说要我再添点钱。我说添啥钱，他们说保证金，我说你们那儿不是有一百块我的嘛，他们说那早给抹平咧，我说少跟我来这套，不然我把你们查封得比礼拜天还严实。
 
 ===Original===
 So then the broker I know over there come to the phone and ast me would I come over and see him so I says yes I would and I went over there and he explained it out for me and says that my $100.00 was for 10 pts. and now the stock was more than 10 pts. bellow where I bought it at so I would half to come acrost with an other $100.
@@ -452,11 +452,11 @@ Allison. Ill. Nov. 15.
 Well Charley the maxwell commons cost me just a bout $200. Instead of them going up they dropped to $67.00 and the broker called me on the phone again and says he would half to see an other $100. So I says if you can see an other $100 on me its time you consulted a octopus.
 
 ===Chinese===
-伊利诺伊州，十一月十五日。
+伊利诺伊州，阿利森。十一月十五日。
 
-**查利老弟**。查利，这回就短短写几句告诉你一声，我跟这股市玩意儿到此为止咧，他们大可以把他们那些"战争贿赂"和别的股票拿去生一堆"债券火"（bond fire，篝火 bonfire 的谐音——可话说回来，要点"债券火"总得有债券（bond）才点得着，拿股票（stock）可点不着）。你瞧，我还有心思说笑话、逗人乐呢，虽说我自己瞧不出有啥可乐的。
+**查利老弟**。查利，这回就短短写几句告诉你一声，我跟这股市玩意儿到此为止咧，他们大可以把他们那些「战争贿赂」和别的股票拿去生一堆「债券火」（bond fire，篝火 bonfire 的谐音——可话说回来，要点「债券火」总得有债券（bond）才点得着，拿股票（stock）可点不着）。你瞧，我还有心思说笑话、逗人乐呢，虽说我自己瞧不出有啥可乐的。
 
-唉查利，那麦克斯韦普通股这一下差不多吃掉我两百块。它非但没涨，反倒跌到六十七，那经纪人又打电话来，说要再见一百块。我说，你要是能从我身上再见出一百块来，那你也该去瞧瞧章鱼大夫（原文 octopus"章鱼"，是他把眼科大夫 oculist 说走咧嘴）咧。
+唉查利，那麦克斯韦普通股这一下差不多吃掉我两百块。它非但没涨，反倒跌到六十七，那经纪人又打电话来，说要再见一百块。我说，你要是能从我身上再见出一百块来，那你也该去瞧瞧章鱼大夫（原文 octopus「章鱼」，是他把眼科大夫 oculist 说走咧嘴）咧。
 
 ===Original===
 So he says what do you mean so I says I havent got no $100 and cant get no $100 so he says do you want us to sell you out so I says I dont care what you do so he says all right and hung up the phone. What do you think of a cheap stiff like that Charley after all the busness Id gave him and he wouldent carry me a long for a measely $100.
@@ -480,7 +480,7 @@ Grace got a letter from her old man and hes comeing down from Milwaukee to spend
 ===Chinese===
 唉查利，地下室里没煤，我欠局长两百块，圣诞节又快到咧，到一月一号房子的利息和月供又得交一笔，格蕾丝说她跟孩子们全都得置新衣裳。老天知道我也需要新衣裳查利，可我没指望弄到手，除非局长把我派回去巡外勤、再发我一套制服。这个圣诞别指望从我们这儿收到啥查利，除非是一张请帖——请帖是我的葬礼。
 
-格蕾丝收到她爹一封信，他要从密尔沃基下来跟咱住一阵。他大概也就住那么一阵——一个礼拜顶天咧。
+格蕾丝收到她爹一封信，他要从密尔沃基下来跟咱过一个礼拜（spend a week）——他大概也就肯「花」那么一个礼拜，一个子儿也不会多花咧。
 
 ===Original===
 Rgds. to Mary.
@@ -504,7 +504,7 @@ Allison. Ill. Nov. 20.
 I told you I guess that Graces old man was comeing to vissit us. Well he come last night and wile we was seting at the supper table he sprung it. 1st he says he realized that he hadent gave Grace enough for her berth day thats in Sept. and then he says he was waiting till he had some thing to give her that was worth giveing so then he reached down in his pocket and halled out a check and give it to Grace. Well I thought it was probly a $100.00 and she could get her self and the kids some close and may be have enough left over for a ton of coal but when Grace seen the check she screemed like she was shot and I run over to catch a hold of her beffore she fell out of her chair. The check was right where I could see it when I got over there and it was $3,000. There Charley hows that for a supprise.
 
 ===Chinese===
-伊利诺伊州，十一月二十日。
+伊利诺伊州，阿利森。十一月二十日。
 
 **亲爱的查利老弟**。嘿查利，这回我可有正经好消息告诉你咧，我估摸你跟玛丽到底还是能收到咱的圣诞礼物的，你俩都有份。你听到我要说的事保准吃惊，可这事儿出来那会儿，我自己也吃咧一惊。
 
@@ -516,7 +516,7 @@ But that aint all of it. After we had both of us huged and kissed the old man Gr
 So Grace ast him what did he mean and he give us the story. He made $5,000 buying crucial Steal and sold it when it was up. But how he got the other $25,000 was the funny part. He went in a brokers office when bethleham Steal was $550 a peace and he had a hunch that it was going to drop and he pertended like he had 500 shares when he dident realy have a nichols worth. And he had to slip the broker $10,000 temperarly to act it out with him and him and the broker wired to a broker in Chi and says they wanted to sell 500 shares of bethleham Steal and mind you Charley they dident have none of it. But they were up to Milwaukee and the other broker was here in Chi so he couldent tell if they had it or dident have it. So he sold it some wheres at $550 a peace and in less then a wk. the price dropped down to $500 a peace and then what does the old man do but buy 500 shares at $500 and then he delivers it to the guy that bought it off of him at $550 when he dident have it.
 
 ===Chinese===
-可这还不算完。我俩搂着亲了那老头子一阵之后，格蕾丝问他，他真能匀出这么多钱吗，这话我可不问，因为那是冒风险，可他只是笑，说他估摸还出得起，因为他净赚了三万块。格蕾丝就问他是不是把密尔沃基的产业卖咧啥的，他说没，"我一直在向那些'战争贿赂'献殷勤呢。"
+可这还不算完。我俩搂着亲了那老头子一阵之后，格蕾丝问他，他真能匀出这么多钱吗，这话我可不问，因为那是冒风险，可他只是笑，说他估摸还出得起，因为他净赚了三万块。格蕾丝就问他是不是把密尔沃基的产业卖咧啥的，他说没，「我一直在向那些『战争贿赂』献殷勤呢。」
 
 格蕾丝就问他啥意思，他就把来龙去脉讲给我们听。他买坩埚钢铁（他写成 crucial Steal）赚了五千，涨上去就抛咧。可另外那两万五怎么赚的，才是好笑的地方。他进了一家经纪人办公室，那会儿伯利恒钢铁一股五百五，他凭直觉断定它要跌，就装作自个儿手里有五百股，其实他一个子儿的都没有。他还得临时塞给那个经纪人一万块，跟他合演这出戏，两人给芝加哥的一个经纪人拍咧电报，说要卖五百股伯利恒钢铁，你注意咧查利，他俩一股都没有。可他俩在密尔沃基，那个经纪人在芝加哥，人家没法判断他俩有还是没有。他就以一股五百五的价把它卖出去，不到一个礼拜，股价跌到一股五百，这老头子干的头一件事，就是以五百的价买进五百股，再把它交割给那个当初从他手里以五百五买走的人——当初他卖的时候，手里压根儿没有这股票。
 
@@ -544,7 +544,7 @@ Your Bro.
 					**F. A. Gross**.
 
 ===Chinese===
-你就等着瞧吧，等麦克斯韦普通股再涨回八十五，看我卖它一笔、装作我手里有货似的。下一回鲁姆利再涨到十四，我也照这么来一手。这才是治他们的法子查利，稳赚不赔，因为万一你十四块卖咧些鲁姆利，它非但没跌、反倒涨到二十待着不动咧，你大可以说你以为自个儿手里有货可卖，可到处找不着，准是给人偷咧。人家想赢一个这么玩儿的人，门儿都没有。噢，你们这些"战争贿赂"。嗯查利。
+你就等着瞧吧，等麦克斯韦普通股再涨回八十五，看我卖它一笔、装作我手里有货似的。下一回鲁姆利再涨到十四，我也照这么来一手。这才是治他们的法子查利，稳赚不赔，因为万一你十四块卖咧些鲁姆利，它非但没跌、反倒涨到二十待着不动咧，你大可以说你以为自个儿手里有货可卖，可到处找不着，准是给人偷咧。人家想赢一个这么玩儿的人，门儿都没有。噢，你们这些「战争贿赂」。嗯查利。
 
 替我问玛丽好。
 

@@ -20,7 +20,7 @@ Reggie stirred in the slumber which always gripped him in the early afternoon.
 
 雷吉在他午后准时袭来的瞌睡里动了动身子。
 
-「疯子？」他睡意绵绵地咕哝道。「多的是！我叔叔埃德加（Edgar）就认定自己是双胞胎。」
+「疯子？」他睡意绵绵地咕哝道。「多的是！我埃德加叔叔（Edgar）就认定自己是双胞胎。」
 
 ===Original===
 “Twins, eh?”
@@ -33,7 +33,7 @@ Reggie stirred in the slumber which always gripped him in the early afternoon.
 ===Chinese===
 「双胞胎，嗯？」
 
-「是啊。糊涂主意！我是说，任谁都会觉得，我叔叔埃德加这一个，对任何人来说都够受的了。」
+「是啊。糊涂主意！我是说，任谁都会觉得，我埃德加叔叔这一个，对任何人来说都够受的了。」
 
 「这事是怎么开始的？」阿奇问。
 
@@ -106,7 +106,7 @@ Daniel Brewster had spoken of this matter with strange earnestness, but his word
 ===Chinese===
 令阿奇宽慰的是，岳父的症状并无恶化的迹象。事实上，他的举止重新回归正常，几天之后，他在旅馆门厅里遇见阿奇，看上去还相当愉快。他素来不肯把时间浪费在跟女婿闲扯上，可这一回却同他聊了好几分钟，聊的是当天晨报头版的头条——那桩轰动的名画盗窃案。布鲁斯特先生的看法是，这桩暴行系一个匪帮所为，谁都难保平安。
 
-丹尼尔·布鲁斯特谈起这事时那股异样的郑重劲儿，在当晚阿奇往岳父套房去的路上，早从他脑袋里溜走了。阿奇这会儿情绪高涨。晚饭桌上他得了一桩好消息，正独占着他的全部心思，把别的事一概挤了出去。这消息让他进入了一种对普天之下芸芸众生都和蔼可亲的状态，舒坦，虽说也有点晕乎乎。穿过门厅时，他对客房职员微笑了，而且他当时兜里要真有一块钱，准会塞给送他上楼的电梯小弟。
+丹尼尔·布鲁斯特谈起这事时那股异样的郑重劲儿，在当晚阿奇往岳父套房去的路上，早从他脑袋里溜走了。阿奇这会儿情绪高涨。晚饭桌上他得了一桩好消息，正独占着他的全部心思，把别的事一概挤了出去。这消息让他进入了一种对普天之下芸芸众生都和蔼可亲的状态，舒坦，虽说也有点晕乎乎。穿过门厅时，他对客房账台职员微笑了，而且他当时兜里要真有一块钱，准会塞给送他上楼的电梯小弟。
 
 ===Original===
 He found the door of the Brewster suite unlocked, which at any other time would have struck him as unusual; but tonight he was in no frame of mind to notice these trivialities. He went in, and, finding the room dark and no one at home, sat down, too absorbed in his thoughts to switch on the lights, and gave himself up to dreamy meditation.
@@ -239,7 +239,7 @@ A curious change had come over Mr. Brewster. He was one of those men who have t
 
 「这是我这辈子听过最好的消息！」他喃喃道。
 
-「您能这么领受，真是太难为你了，」阿奇热忱地说。「我是说，当祖父这事——」
+「您能这么领受，真是太难为您了，」阿奇热忱地说。「我是说，当祖父这事——」
 
 ===Original===
 Mr. Brewster smiled. Of a man of his appearance one could hardly say that he smiled playfully; but there was something in his expression that remotely suggested playfulness.
@@ -372,4 +372,4 @@ He swallowed convulsively. He had never thought to hear these words from Daniel 
 ===Chinese===
 他猛地咽了一口。他从没想过会从丹尼尔·布鲁斯特嘴里听到这样的话。
 
-「您看这样行不行，老兄，」他说话几乎带着哭腔，「咱俩这就溜到楼下去，一人来上一小盅果子露？」
+「您看这样行不行，老兄，」他说话几乎带着哭腔，「咱俩这就溜到楼下酒吧去，一人来上一小盅果子露？」

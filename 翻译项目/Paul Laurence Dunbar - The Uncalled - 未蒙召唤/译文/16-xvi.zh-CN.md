@@ -121,7 +121,7 @@ He took up a little book which many times that morning he had been attempting to
  But holds, if gods, gods careless of our doom!
 
 ===Chinese===
-哦，倘若事情果然如此，何必还要哄骗我们的青春，
+> 哦，倘若事情果然如此，何必还要哄骗我们的青春，
  
 
 骗走它一晌欢愉、一阵情热、一场好梦，
@@ -258,7 +258,7 @@ The hand relaxed and the eyelids closed. Brent thought that he was dead, and pro
 There were heavy hearts about his bed, but there were no tears, no sorrow for his death﻿—only regret for the manner of his life.
 
 ===Chinese===
-“担子——他们不会——那样说——可说到你——就不同了，我——可怜的——孩子。你是——老汤姆·布伦特——的儿子。我恨不得——把我的名字——和这名下——一切——都带走。可你——答应我——你要——走。答应——”
+“他们议论——他们——不会像——议论你——那样，我——可怜的——孩子。你是——老汤姆·布伦特——的儿子。我恨不得——把我的名字——和这名下——一切——都带走。可你——答应我——你要——走。答应——”
 “只要你这样希望，我就走。”
 “谢谢——你。那么——如今——别了。我——说不动——了。你知道了——我这些——事——我——不敢——再劝你什么；只是要——行善——要行善。”
 那只手松开了，眼皮也阖上了。布伦特以为他死了，凭着一时冲动俯下身，吻了父亲的额头——父亲，毕竟是父亲。一丝笑意掠过那张苍白的脸，眼睛却没有睁开。但他那时并没有死。弗雷德唤来霍奇斯太太，请她守着父亲，自己陪埃利法莱特坐着。直到第二天早晨，空气里满是阳光、鸟鸣和教堂的钟声，老汤姆·布伦特那疲惫的灵魂才出去寻找上帝。同儿子谈过之后，他再没有开口。

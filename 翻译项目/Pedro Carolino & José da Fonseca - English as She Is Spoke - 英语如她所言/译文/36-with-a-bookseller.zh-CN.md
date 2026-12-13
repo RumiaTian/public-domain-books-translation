@@ -28,7 +28,7 @@
 - There is a reason for that, it is that you cannot to sell its. The actual-liking of the public is depraved they does not read who for to amuse one’s self ant but to instruct one’s.
 
 ===Chinese===
-- 这有个缘故，那就是人们没法把它们卖出去。公众当今的嗜好是败坏了的，他们不为了消遣自己一个而读书，而只为教导自己一个。
+- 这有个缘故，那就是人们没法把它们卖出去。公众当今的嗜好是败坏了的，他们读书不为别的，只为了消遣自己一个，而非为了教导自己一个。
 
 ===Original===
 - But the letter’s men who cultivate the arts and the sciences they can’t to pass without the books.

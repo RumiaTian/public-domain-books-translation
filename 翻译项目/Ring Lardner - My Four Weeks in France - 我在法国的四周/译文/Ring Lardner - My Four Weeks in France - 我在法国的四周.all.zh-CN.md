@@ -1,4 +1,4 @@
-## I Dodging Submarines to Cover the Biggest Game of All / I 躲潜艇，去报道天下头号大赛
+## I Dodging Submarines to Cover the Biggest Game of All / 一 躲潜艇，去报道天下头号大赛
 
 ===Original===
 Wednesday, July 18. A Lake Michigan Port.
@@ -120,7 +120,7 @@ Our passenger list includes a general, a congressman, a lady novelist and her ar
 
 与我同舱的一位是哈佛小子，一位是耶鲁小子，不过到目前为止，我总算把谈话维持在中立状态。我们疑心是有人把舱门牌上的「2ème（二等）」改成了「1ère（一等）」，把我们这间升成了一等舱；而我可以拿得十分肯定，我的铺位当初是照「兔子」马拉维尔（Rabbit Maranville）的身材设计的。
 
-乘客名单里有位将军、位国会议员、位法国女小说家和她的画家丈夫；还有一只法国歌鸟；两三位少校，一位索家阔少（a Thaw），外加一大票领事界的先生们。船上绝大多数是去干美国救护队和基督教青年会工作的年轻人。
+乘客名单里有位将军、一位国会议员、一位法国女小说家和她的画家丈夫；还有一只法国歌鸟；两三位少校，一位索家（Thaw）阔少，外加一大票领事界的先生们。船上绝大多数是去干美国救护队和基督教青年会工作的年轻人。
 
 ===Original===
 After breakfast this morning there was lifeboat drill, directed by our purser, who is permanently made up as Svengali. He sent us down to our cabins to get our life-belts and then assigned us to our boats. Mine, No. 12, is as far from my cabin as they could put it without cutting it loose from the ship, and if I happen to be on deck when that old torpedo strikes, believe me, I’m not going to do a Marathon for a life-belt. Shoes off, and a running hop, step and jump looks like the best system. Moreover, I’m going to disobey another of the rules, which is that each passenger must remain calm.
@@ -138,7 +138,7 @@ I am elected to eat at the “second table.” Our bunch has luncheon at twelve-
 
 今天下午在吸烟室（fumoir）里，一位美国小伙子想要根火柴。他查了词典，挖出「allumette（火柴）」。可他以为那两个 t 不发音，就跟奥古斯特（Auguste）要「阿吕梅（allumay）」。奥古斯特退下去，五分钟后端回来一大杯柠檬水。这堂法语小课的学费是两个法郎。
 
-我被分派在「第二席」用膳。我们这一拨十二点半进午餐，七点进晚餐。头席那拨是十一点和五点半。早饭自由入场，座位随挑。与我同槽进食的是两位美国人、一位巴西人和四位法国人。我们那桌是纯爷们桌，这一不幸事态应归咎于女性匮乏——或者按有些人的叫法，「阴性成员」短缺。那位巴西人通晓九到十门语言，但似乎偏爱法语。两位美国人永远忙着低声对谈，四位法国人则同巴西人争夺公海对话速度锦标赛的锦标。这倒让我得以腾出全部时间，专心致志地咀嚼食物。
+我被分派在「第二席」用膳。我们这一拨十二点半进午餐，七点进晚餐。头席那拨是十一点和五点半。早饭自由入场，座位随挑。与我同槽进食的是两位美国人、一位巴西人和四位法国人。我们那桌是纯爷们桌，这一不幸事态应归咎于女性匮乏——或者按有些人的叫法，「红粉佳人」短缺。那位巴西人通晓九到十门语言，但似乎偏爱法语。两位美国人永远忙着低声对谈，四位法国人则同巴西人争夺公海对话速度锦标赛的锦标。这倒让我得以腾出全部时间，专心致志地咀嚼食物。
 
 ===Original===
 Thursday, August 9. Completely at Sea.
@@ -212,7 +212,7 @@ Presumably this bird never allows psychological depression in his business.
 
 「可年纪对我这样的人毫无影响，」他说，「我坚持锻炼，保持坚硬。我的朋友个个又硬又韧。嗐，我有位朋友是开殡仪馆的，长年在靴筒里揣一把剃刀。」
 
-想必备这位爷的买卖里，从不容许心理性消沉。
+想必这位爷的买卖里，从不容许心理性消沉。
 
 ===Original===
 The Gentleman from Louisiana continues:
@@ -310,7 +310,7 @@ All good people attended service this morning, and some bad ones played poker th
 
 船上似乎把生活必需品置办得充裕周到——鸡尾酒、纸牌、筹码之类；可火柴、冰水、肥皂这样的奢侈品，却近乎弄不到手。
 
-耶鲁小子和哈佛小子都懂得自带肥皂，而我以往的海上经历多半是在老Fall River航线（the Old Fall River Line，夜航短程班船）上攒下的，那条线路上根本来不及洗漱。耶鲁和哈佛谁也不接暗示。对着舱房侍者来一句「请给我拿块肥皂来（Apportez-moi du savon, s’il vous plaît）」，同样无济于事。
+耶鲁小子和哈佛小子都懂得自带肥皂，而我以往的海上经历多半是在老 Fall River 航线（the Old Fall River Line，夜航短程班船）上攒下的，那条线路上根本来不及洗漱。耶鲁和哈佛谁也不接暗示。对着舱房侍者来一句「请给我拿块肥皂来（Apportez-moi du savon, s’il vous plaît）」，同样无济于事。
 
 今天早上，好人们都去做了礼拜；下午，部分坏人打起了扑克。
 
@@ -432,7 +432,7 @@ It develops that while first- and second-class passengers were unable to read or
 
 这才查明：头等、二等舱乘客天黑后不能看书吸烟，三等舱的吸烟室却开得热火朝天，希腊人们香烟、美酒、纸牌一样不缺；而无所事事的有钱人们，正靠交谈把彼此烦死。
 
-船上「一位美国人」（Un Américain）眼下正自夸是负重项目的世界冠军。每杯饮料端上来就付钱太费事，他索性赊了两天账。账单共计178 法郎，合 35 美元 60 美分。
+船上「一位美国人」（Un Américain）眼下正自夸是负重项目的世界冠军。每杯饮料端上来就付钱太费事，他索性赊了两天账。账单共计 178 法郎，合 35 美元 60 美分。
 
 ===Original===
 “Who got all the drinks?” he asked Auguste.
@@ -738,7 +738,7 @@ He waved me to a chair and began his offensive.
 
 「坐下！」他喝道，「现在说吧，你还有什么要解释的。」
 
-「除了昨天说的，没什么了。我来这儿是为了写作。我要去巴黎，到了那儿，自然会打听清楚还准我去别处。」
+「除了昨天说的，没什么了。我来这儿是为了写作。我要去巴黎，到了那儿，自然会打听清楚还准我去哪儿。」
 
 「你一点证明文件都没有，这在我看来非常蹊跷。」
 
@@ -814,7 +814,7 @@ I shared a compartment on the train with a native of the Bronx, and a French lad
 Our train crew, with the possible exception of the engineer and fireman whom I didn’t see, was female, and, thinking I might some time require the services of the porter, I looked in my dictionary for the feminine of George.
 
 ===Chinese===
-楼下的人群还是那么多，还是那么吓。我昂首挺胸、侧身其间挤了出去——一个自由人。
+楼下的人群还是那么多，还是那么吓得够呛。我昂首挺胸、侧身其间挤了出去——一个自由人。
 
 从饭店去车站，我决定改乘出租马车（fiacre）。我想总稳妥些吧。可在这段没完没了的路途上我才领教：波尔多街头的防御性作战，比出租车那种进攻性打法吓人得多，也凶险得多。我们被人撞了两次，险些被撞的次数多到我数不过来，外加我这辆车驾随时处在精神崩溃的边缘。任凭人家把潜望镜和潜艇吹得天花乱坠，比起我在波尔多坐的这趟马车，横渡大洋充其量算是客厅里玩门球。
 
@@ -905,7 +905,7 @@ Went down to the express office and cashed a large part of my order. Friends wer
 ===Chinese===
 8 月 20 日，星期一（Lundi, 20 Août）。巴黎。
 
-下楼去了汇兑处，把汇款单兑现了大半。朋友们陪我同志，旋即替我卸下了大半负担。我没吃早饭，饿着肚子巴望午饭。我想吃的是肉，偏吃不着的就是肉。这就促使我研究起巴黎的生活规则（Rules *de la vie*）来。
+下楼去了汇兑处，把汇款单兑现了大半。朋友们陪我同去，旋即替我卸下了大半负担。我没吃早饭，饿着肚子巴望午饭。我想吃的是肉，偏吃不着的就是肉。这就促使我研究起巴黎的生活规则（Rules *de la vie*）来。
 
 1. 星期一、星期二是无肉日。
 2. 除星期六、星期日外均为无暖日。星期一、二、三、四、五洗不成热水澡。
@@ -1032,7 +1032,7 @@ Thanks, gents. It was good for about two thousand words.
 
 多谢各位仁兄。这一段够写两千来个词了。
 
-## III I Try to Get to the American Camp﻿—But Meet Disaster / III 我想去美军营地——却遭了难
+## III I Try to Get to the American Camp﻿—But Meet Disaster / 三 我想去美军营地——却遭了难
 
 ===Original===
 Wednesday, August 22. Paris.
@@ -1436,7 +1436,7 @@ Entered, finally, an English-speaking gent who said we might leave the city prov
 Paris sounded the more attractive. They gave us back our car and away we went. It was after twenty o’clock, and it was pitch dark, and it was cold, and it was raining. And the man who had made the machine had forgotten to equip it with headlights.
 
 ===Chinese===
-市政厅里的法国军官们穿着法军各兵种五颜六色的军服，相形之下，彩虹的七色都成了不折不扣的纯白。我们的罪名，好像是缺一张红卡片上的汽车通行证。也可能是蓝的。负责此事的三十位绅士之一说，我们得等他往巴黎打电话。鉴于对法国电话系统的了解，我们询问能否过条街去吃点东西。答复是可以。
+市政厅里的法国军官们穿着法军各兵种五颜六色的军服，相形之下，彩虹的七色都成了地地道道的「西蒙纯白」（Simon Pure White，双关「纯正无瑕」）。我们的罪名，好像是缺一张红卡片上的汽车通行证。也可能是蓝的。负责此事的三十位绅士之一说，我们得等他往巴黎打电话。鉴于对法国电话系统的了解，我们询问能否过条街去吃点东西。答复是可以。
 
 我们过了街，吃了，还是顿有肉的好饭——而这一天巴黎是禁肉日。一位下级军官打断了这场饕餮，说市政厅找我们。回到那儿，得到的惊人消息是：电话那头仍旧一无所得。我们问能不能回咖啡馆去。没人反对。我们打起了皮奇牌（pitch）。成群结队的法国士兵凑过来看。乔私下里觉得，吓他们一跳会是个绝妙的主意。于是我们按一百法郎一手打皮奇，大家心照不宣：钱是不会真给的。可我们确实让他们开了眼。
 
@@ -1668,7 +1668,7 @@ This officer, another captain, spoke in complimentary terms of the French assist
 ===Chinese===
 「我们有个相当不错的厨子，」他许诺道，「但更要紧的是，我们有位漂亮姑娘伺候用饭。」
 
-我们的下一站是一所战壕学校。美国人法国教官指导下修了一套——据人家说——尽善尽美的堑壕和障碍物体系，在学习这种愉快战法的攻防要点上也显出了天分。他们这会儿正练投弹。有几个试过棒球式投法，但发现手榴弹太沉。胳膊肘拧着甩上几下，肘部可吃不消。不过据军官们说，小子们用保龄球动作投得相当出色，准头让法国人大吃一惊。
+我们的下一站是一所战壕学校。美国人在法国教官指导下修了一套——据人家说——尽善尽美的堑壕和障碍物体系，在学习这种愉快战法的攻防要点上也显出了天分。他们这会儿正练投弹。有几个试过棒球式投法，但发现手榴弹太沉。胳膊肘拧着甩上几下，肘部可吃不消。不过据军官们说，小子们用保龄球动作投得相当出色，准头让法国人大吃一惊。
 
 这位军官，又是一位上尉，对法国的援助赞不绝口。
 
@@ -2198,7 +2198,7 @@ And it will be used back in Australia some day to illustrate the story, which by
 
 到了主管长官跟前，弗里茨的脾气好得像头该死的狗熊。这可让主管长官纳闷了，因为当德国佬的俘虏，那是天大的恩典。
 
-一连十几个问题弗里茨一概拒不回答，长官便问：「你哪儿犯拧？你又不是我们抓来的头一个该死的德国佬军官。」（原文带伦敦土腔讹音）
+一连十几个问题弗里茨一概拒不回答，长官便问：「你哪儿犯拧啦？你又不是咱抓来的头一个该死的德国佬军官。」（原文「iles / ine’t / tiken」系伦敦土腔讹音）
 
 于是弗里茨倒出了苦水。他说，当俘虏他不在乎，扎心的是抓他的人那副尺寸。「看在上帝份上，」他补了一句，「叫他把我头盔还来。」
 
@@ -2215,7 +2215,7 @@ And it will be used back in Australia some day to illustrate the story, which by
 ===Chinese===
 「可弗里茨怎么办？」我问，「等他回了家，讲起同一段故事，可就拿不出什么凭据了。」
 
-「他是不会去讲同一段故事的。」（原话照旧是伦敦土腔：He ine’t agoin’ to tell the sime story）
+「他才不会去讲同一段故事哩。」（原话照旧是伦敦土腔：He ine’t agoin’ to tell the sime story）
 
 ===Original===
 We were welcomed at our destination by a captain, another regular correspondent, and two good English cars. The captain said he was expecting another guest on this train, a Harvard professor on research work bent.
@@ -2382,7 +2382,7 @@ Out of a bunch of approximately two hundred only two went through the drill perf
 
 九点钟离开城堡，一小时后抵达训练营。
 
-我们看见一队「不够格者」在操练——些个没到兵役年龄、离家出走来赶这场大场面的男孩。他们的父母已向当局申报他们不够龄，当局拒绝收录。男孩们又拒绝回家，于是安排是：留在此地操练，练到够年龄上前线。其中有几位离年限还差着整整三岁。
+我们看见一队「不够格者」在操练——一些没到兵役年龄、离家出走来赶这场大场面的男孩。他们的父母已向当局申报他们不够龄，当局拒绝收录。男孩们又拒绝回家，于是安排是：留在此地操练，练到够年龄上前线。其中有几位离年限还差着整整三岁。
 
 操练办得尽可能有趣。教官用的是我们那套「西蒙（Simon）说：『立大拇指。』」的变体，由「奥格雷迪」（O'Grady）顶替西蒙上场。比如教官喊：「奥格雷迪说：『向右看齐。』向左看齐。」哪个小子没等奥格雷迪发话就「向左看齐」了，便丢人现眼地被打发进笨拙班。
 
@@ -2979,7 +2979,7 @@ I had to confess I didn’t know.
 I went to the garage to find out. There was no license.
 
 ===Chinese===
-我请司机师傅送我去一家『*maison du*（售卖）打气筒』的铺子。我们在香榭丽舍大街（Champs Élysées）找到一家。店里发售的其他商品还有手表和香水。随后我便前往法军总司令部。
+我请司机师傅送我去一家「*maison du*（售卖）打气筒」的铺子。我们在香榭丽舍大街（Champs Élysées）找到一家。店里发售的其他商品还有手表和香水。随后我便前往法军总司令部。
 
 那位有权签发轮胎单子的先生热忱地接待了我，而且说的是英语。
 
@@ -3022,19 +3022,19 @@ Monsieur du License surprised me by asking for a picture and taking my descripti
 牌照局先生（Monsieur du License）又要照片又要外貌描述，令我大吃一惊；这份描述到这会儿我几乎都能押着韵背出来了——
 
 > 头发乌黑，可惜所剩不富余；
->
+
 > 额头高耸，堪比埃菲尔铁塔；
->
+
 > 鼻子突出，好在是我自己的，我爱它；
->
+
 > 眼睛棕色，恰似三色堇之花；
->
+
 > 嘴巴中等，接吻并非行家；
->
+
 > 下巴浑圆，赛过台球一颗；
->
+
 > 肤色黝黑——先生啊，这正是
->
+
 > 在下我，身高六英尺还多。
 
 ===Original===
@@ -3603,7 +3603,7 @@ The hope was not realized. I was through and out on deck by the time we docked a
 
 「到了 1918 年，」他信心十足地答道，「我相信我们能放三百六十五天。」
 
-我们花了约莫半个钟头就把战争解决了。然后他邀我同喝一杯威士忌加苏打。我绅士风度过剩，不便拒绝。据查明，酒吧关门了。但餐车里兴许能找到点什么。果然找到了，不过为了合法起见，我们得随酒点些饼干（biscuits，亦即 crackers）。好在不必吃。那些饼干看着已届垂暮之年，就像美国（Les Etats Unis，法语）某些蓝法城市里起同类作用的常年三明治。
+我们花了约莫半个钟头就把战争解决了。然后他邀我同喝一杯威士忌加苏打。我绅士风度过剩，不便拒绝。据查明，酒吧关门了。但餐厅里兴许能找到点什么。果然找到了，不过为了合法起见，我们得随酒点些饼干（biscuits，亦即 crackers）。好在不必吃。那些饼干看着已届垂暮之年，就像美国（Les Etats Unis，法语）某些蓝法城市里起同类作用的常年三明治。
 
 我们把战争又从头解决了一遍，然后各自就寝，上校彬彬有礼地表示，希望明早共进早餐。
 
@@ -3981,7 +3981,7 @@ The major dived for it.
 
 这包裹在伦敦时曾为私人展览之便被打开过，而我捆包裹的本事蹩脚透顶（washout，英国俚语，意即「废物」），就把这活儿交给了旅馆女仆，她把巴黎的包装纸扔了，换了些没有字号的纸包上。
 
-于是，问号先生费力地解开业绳，揭下包装纸和盒盖，让玩具暴露于公众与官方的视野。霎时间两位英国军官——咱们姑且称之为「骨头」将军和「榆木」少校（Bone 与 Thick 皆英俚「蠢材」之意）——翩然扑到检查台前，细审这份罪证。
+于是，问号先生费力地解开麻绳，揭下包装纸和盒盖，让玩具暴露于公众与官方的视野。霎时间两位英国军官——咱们姑且称之为「骨头」将军和「榆木」少校（Bone 与 Thick 皆英俚「蠢材」之意）——翩然扑到检查台前，细审这份罪证。
 
 「这位先生尊姓大名？」将军问。
 
@@ -4003,7 +4003,7 @@ The major dived for it.
 
 「他是记者。」检查员答道。
 
-接下来便是那套熟门熟路的盘问，外加索要我的没有的证明文件。少校问检查员我身上带没带文件。
+接下来便是那套熟门熟路的盘问，外加索要我压根没有的证明文件。少校问检查员我身上带没带文件。
 
 「这些。」后者说着，把那沓空白稿纸呈了上去。
 
@@ -4345,7 +4345,7 @@ When we went back on deck, the world’s largest open-face clock was on our left
 At the end of this unequal conflict﻿—the Battle of the Baltic﻿—Rear-Admiral Lardner’s fleet was all shot to pieces, most of them the size of a dime, and when Mr. Brennan of Yonkers announced that his car would meet the ship and that he would gladly give me a ride to my hotel I could have kissed him on both cheeks. It took my customs inspector about a minute to decide that I was poor and honest. The baroness, though, when we left the dock, was engaged in argument with half a dozen officials, who must have been either heartless or blind.
 
 ===Chinese===
-在这场实力悬殊的较量——波罗的海之战——的末尾，拉尔德纳海军少将的舰队被打得粉碎，多数碎片只有一毛钱硬币那么大。这时，扬克斯的布伦南先生（Mr. Brennan of Yonkers）宣布他的汽车会来码头接船，并且乐意捎我去饭店，我恨不得在他两边腮帮子上各亲一口。我的海关关员只花了约莫一分钟，就断定我这个人又穷又老实。倒是我们那位男爵夫人，离码头时还正跟半打官员据理力争，那几位不是没心肝就是没长眼。
+在这场实力悬殊的较量——波罗的海之战——的末尾，拉德纳海军少将的舰队被打得粉碎，多数碎片只有一毛钱硬币那么大。这时，扬克斯的布伦南先生（Mr. Brennan of Yonkers）宣布他的汽车会来码头接船，并且乐意捎我去饭店，我恨不得在他两边腮帮子上各亲一口。我的海关关员只花了约莫一分钟，就断定我这个人又穷又老实。倒是我们那位男爵夫人，离码头时还正跟半打官员据理力争，那几位不是没心肝就是没长眼。
 
 ===Original===
 Mr. Brennan’s chauffeur drove queerly. He insisted on sticking to the right side of the street, and slowed up at busy intersections, and he even paid heed to the traffic signals. In Paris or London he’d have been as much at home as a Mexican at The Hague.
@@ -4386,8 +4386,6 @@ When he left home in the morning he was always supplied with fifty of these card
 5. 一点儿也不。
 
 他每天早上出门，身上总揣着五十张这种卡片，有时不到上床睡觉，就发了个精光。
-
----
 
 ===Original===
 I departed from New York Wednesday night. Our train picked up the New York Baseball Club at Philadelphia. I was acquainted with about fifteen of the twenty (odd) athletes. Every one of the fifteen, from Mr. Zimmerman down, shot the same queries at me. Every person I’ve encountered here at home too, and usually in the same order:

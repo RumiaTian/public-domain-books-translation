@@ -8,11 +8,12 @@ The little cottage in which he lived with his wife, Fannie, who was housekeeper 
 The first faint signs of recovery were being seen when he came to Maurice Oakley as a servant. Through thick and thin he remained with him, and when the final upward tendency of his employer began his fortunes had increased in like manner. When, having married, Oakley bought the great house in which he now lived, he left the little servant's cottage in the yard, for, as he said laughingly, "There is no telling when Berry will be following my example and be taking a wife unto himself."
 
 ===Chinese===
+
 小说对往昔种植园、监工、主人和奴隶并存的年代已经感喟得太多，因此能遇见贝里·汉密尔顿（Berry Hamilton）这样一户人家，实在令人欣慰——哪怕只因为它能让人从那喋喋不休的单调重复中透一口气。
 
 他同妻子范妮（Fannie）——奥克利家（the Oakleys）的女管家——以及一双儿女乔（Joe）和基特（Kit）所住的小屋，坐落在院子深处，距雇主的宅邸约一百来步。它颇有几分昔日奴隶住区老木屋的样子——那种屋子，无论习俗还是传统，都早让主仆两造见惯不惊。但与旧时代的木屋不同，这是一幢陈设整洁的现代化住宅，是一个典型的、日子过得体面的黑人之家。二十年来，贝里·汉密尔顿一直是莫里斯·奥克利（Maurice Oakley）的管家。他是获得自由之后并未离开南方的那许多黑人中的一个，只是在自己心爱的这片土地上辗转流徙，等待着，劳作着，挣扎着，要随家乡重振的气运一同蒸蒸日上。
 
-他到莫里斯·奥克利家当仆人时，南方复苏的最初微光刚刚显现。他同主人甘苦与共，始终不离左右；待雇主的家业终于开始稳步上升，他的境况也随之水涨船高。奥克利成家后买下如今居住的豪宅，却把院里那间小仆舍留了下来，因为他笑着说："说不准贝里什么时候就会学我的样，也给自己娶一房媳妇呢。"
+他到莫里斯·奥克利家当仆人时，南方复苏的最初微光刚刚显现。他同主人甘苦与共，始终不离左右；待雇主的家业终于开始稳步上升，他的境况也随之水涨船高。奥克利成家后买下如今居住的豪宅，却把院里那间小仆舍留了下来，因为他笑着说：“说不准贝里什么时候就会学我的样，也给自己娶一房媳妇呢。”
 
 ===Original===
 His joking prophecy came true very soon. Berry had long had a tenderness for Fannie, the housekeeper. As she retained her post under the new Mrs. Oakley, and as there was a cottage ready to his hand, it promised to be cheaper and more convenient all around to get married. Fannie was willing, and so the matter was settled.
@@ -22,11 +23,12 @@ Fannie had never regretted her choice, nor had Berry ever had cause to curse his
 As time went on, the little cottage grew in comfort. It was replenished with things handed down from "the house" from time to time and with others bought from the pair's earnings.
 
 ===Chinese===
+
 他这句戏言很快就应验了。贝里对管家范妮早已存了一片柔情。新任奥克利太太（Mrs. Oakley）留她继续任职，小屋又现成在手，算起来结婚处处更省钱也更方便。范妮自己也情愿，事情就这么定了。
 
 范妮从未后悔自己的选择，贝里也从未有理由咒骂自己那套实利主义的算计。岁月之流载着他们平静而愉快地淌过。小小的悲伤有过，欢乐却是数不胜数。
 
-随着时光推移，小屋越住越舒适。屋里不断添置"大宅"里淘汰下来的物件，也有两口子用自家挣的钱购置的东西。
+随着时光推移，小屋越住越舒适。屋里不断添置“大宅”里淘汰下来的物件，也有两口子用自家挣的钱购置的东西。
 
 ===Original===
 Berry had time for his lodge, and Fannie time to spare for her own house and garden. Flowers bloomed in the little plot in front and behind it; vegetables and greens testified to the housewife's industry.
@@ -50,11 +52,12 @@ Kit was the delight of her mother's life. She was a pretty, cheery little thing,
 Her own eyes would follow the boy lovingly and proudly even as she chided. She could not say very much, either, for Berry always had the reply that she was spoiling Kit out of all reason. The girl did have the prettiest clothes of any of her race in the town, and when she was to sing for the benefit of the A.M.E. church or for the benefit of her father's society, the Tribe of Benjamin, there was nothing too good for her to wear. In this too they were aided and abetted by Mrs. Oakley, who also took a lively interest in the girl.
 
 ===Chinese===
-基特是母亲一生的欢欣。她是个漂亮快活的小东西，唱起歌来像云雀一样婉转。乔也生性开朗，只是替贵族老爷们刮脸修面的日子久了，潜移默化地沾染了他们的几分习气，年纪轻轻就显出花花公子的苗头。但他父亲反倒鼓励他，因为他说："伺候上等人的伙计，就得有上等人的做派，穿上等人的衣裳，这才是正经。"
 
-"太惯着那孩子没好处，贝里，"范妮这样回嘴，尽管她自己"惯"起儿子来一点也不比丈夫少，"那准会把他惯得轻狂，一个轻狂的穷黑鬼在主的眼里是可憎之物；可我知道跟你白说，你一门心思全扑在那个乔身上。"
+基特是母亲一生的欢欣。她是个漂亮快活的小东西，唱起歌来像云雀一样婉转。乔也生性开朗，只是替贵族老爷们刮脸修面的日子久了，潜移默化地沾染了他们的几分习气，年纪轻轻就显出花花公子的苗头。但他父亲反倒鼓励他，因为他说：“伺候上等人的伙计，就得有上等人的做派，穿上等人的衣裳，这才是正经。”
 
-她一边数落，自己的眼睛却疼爱而骄傲地追着那孩子转。其实她也说不出什么重话，因为贝里总有话回敬：她把基特惯得没了边。全镇同族的女孩里，数这姑娘的衣裳最漂亮；每逢她要为非洲卫理公会（A.M.E. church）募款献唱，或是为父亲的兄弟会"便雅悯会"（the Tribe of Benjamin）效力演唱，就没有一件衣裳好得配不上她穿似的。这方面他们也得到奥克利太太的怂恿和帮衬——这位太太对姑娘也怀着浓厚的兴致。
+“太惯着那孩子没好处，贝里，”范妮这样回嘴，尽管她自己“惯”起儿子来一点也不比丈夫少，“那准会把他惯得轻狂，一个轻狂的穷黑鬼在主的眼里是可憎之物；可我知道跟你白说，你一门心思全扑在那个乔身上。”
+
+她一边数落，自己的眼睛却疼爱而骄傲地追着那孩子转。其实她也说不出什么重话，因为贝里总有话回敬：她把基特惯得没了边。全镇同族的女孩里，数这姑娘的衣裳最漂亮；每逢她要为非洲卫理公会（A.M.E. church）募款献唱，或是为父亲的兄弟会“便雅悯会”（the Tribe of Benjamin）效力演唱，就没有一件衣裳好得配不上她穿似的。这方面他们也得到奥克利太太的怂恿和帮衬——这位太太对姑娘也怀着浓厚的兴致。
 
 ===Original===
 So the two doting parents had their chats and their jokes at each other's expense and went bravely on, doing their duties and spoiling their children much as white fathers and mothers are wont to do.
@@ -98,7 +101,8 @@ It was true that Francis Oakley was only a half-brother to Maurice, the son of a
 At the first intimation that Francis had artistic ability, his brother had placed him under the best masters in America, and later, when the promise of his youth had begun to blossom, he sent him to Paris, although the expenditure just at that time demanded a sacrifice which might have been the ruin of Maurice's own career. Francis's promise had never come to entire fulfilment. He was always trembling on the verge of a great success without quite plunging into it. Despite the joy which his presence gave his brother and sister-in-law, most of his time was spent abroad, where he could find just the atmosphere that suited his delicate, artistic nature. After a visit of two months he was about returning to Paris for a stay of five years. At last he was going to apply himself steadily and try to be less the dilettante.
 
 ===Chinese===
-他膝下无子，便把本该给儿子的一片热忱，倾注在弟弟弗朗西斯（Francis）身上。妻子对这位小叔子的感情与丈夫如出一辙，同他一道扮演起父母的角色——这份天职，她原本是无缘领受的。
+
+他膝下无子，便把本该给儿子的一片热忱，倾注在弟弟弗朗西斯身上。妻子对这位小叔子的感情与丈夫如出一辙，同他一道扮演起父母的角色——这份天职，她原本是无缘领受的。
 
 诚然，弗朗西斯·奥克利只是莫里斯的同父异母兄弟，是父亲第二次、也说不上美满的婚姻所生；可哥哥从他童年时代起倾注在他身上的爱，却没有打半点折扣。
 
@@ -128,11 +132,12 @@ They made a fine picture as they sat together tonight. One seeing them could har
 Some of these thoughts were in the minds of the brother and sister now.
 
 ===Chinese===
+
 莫里斯夫妇的目光追随着他，两人心里转着同一个念头——这念头也不是今天才起的：弗朗西斯为什么不能娶了克莱尔·莱辛，在美国成家立业，何必一趟又一趟地回去过拉丁区那种日子？他们倒并不认为那是一种坏日子、放荡的日子，只是当年在巴黎，他们从旁窥见了那么一点，便觉得那日子至少太自由、太不拘礼数，不合他们的规矩。何况还有种种诱惑，凡是长着弗朗西斯这副面孔、怀着弗朗西斯这份才情的男人，都在所难免。当然，他们对他做男人的操守有着万全的信心；可倘若由他们做主，他们恨不得在他四围筑起一道篱笆，教一丝邪恶邀诱的气息也挨不着他的身。
 
 可这位弟弟，他们这半个被监护人，偏偏是个不服管教的。他同克莱尔·莱辛谈笑、骑马、散步，还是那样无拘无束，还是那副不带私情、只有要好同伴的姿态，同他们少男少女时代一般无二。他对她的态度，比十五年前不多一丝热度，也不多一分忸怩。非但如此，倒还少些——想当年他六岁、克莱尔三岁，弗朗西斯曾带着成年情人求之而不得的胆气，向克莱尔宣布他长大要娶她。可等到这句话真正有了分量的时候，他却没有再提过。
 
-今晚他们并肩而坐，真是好看的一幅画。见到他们的人，当下便禁不住要想：这两人原是天生的一对。女人脸上有什么——或许是那神色——恰恰补上了男人身上明摆着的欠缺。她嘴角和下颚的坚毅，扶住了他同样的软弱。她是那种女人：他此生若遭逢一场重大的道德关头，只要她在身旁，便救得了他。然而他偏偏要从她身边走开，丢下那颗只消伸一伸手便能拾取的明珠。
+今晚他们并肩而坐，真是好看的一幅画。见到他们的人，当下便禁不住要想：这两人原是天生的一对。女人脸上有什么——或许是那神色——恰恰补上了男人身上明摆着的欠缺。她嘴角和下颚的坚毅，扶住了他嘴角与下颚的软弱。她是那种女人：他此生若遭逢一场重大的道德关头，只要她在身旁，便救得了他。然而他偏偏要从她身边走开，丢下那颗只消伸一伸手便能拾取的明珠。
 
 此刻，这对兄嫂心里便盘桓着这些念头中的一些。
 
@@ -146,13 +151,14 @@ Some of these thoughts were in the minds of the brother and sister now.
 "That is the part that usually falls to a woman's lot. I have no doubt that some dark-eyed mademoiselle is waiting for you now."
 
 ===Chinese===
-"五年确实显得不短，"弗朗西斯正说着，"可一个人只要真做出点事来，回头一望，终究不过短短一瞬。"
 
-"凡是时间，回头望都短。要紧的是朝前望。不过对男人，我想无所谓——他手头总在做着什么。"
+“五年确实显得不短，”弗朗西斯正说着，“可一个人只要真做出点事来，回头一望，终究不过短短一瞬。”
 
-"是啊，男人总有事在做，哪怕只是等待；可等待这营生，太不像英雄干的。"
+“凡是时间，回头望都短。要紧的是朝前望。不过对男人，我想无所谓——他手头总在做着什么。”
 
-"落到女人头上的，通常就是这一份。我毫不怀疑，眼下就有位黑眼睛的法国小姐在等着你呢。"
+“是啊，男人总有事在做，哪怕只是等待；可等待这营生，太不像英雄干的。”
+
+“落到女人头上的，通常就是这一份。我毫不怀疑，眼下就有位黑眼睛的法国小姐在等着你呢。”
 
 ===Original===
 Francis laughed and flushed hotly. Claire noted the flush and wondered at it. Had she indeed hit upon the real point? Was that the reason that he was so anxious to get back to Paris? The thought struck a chill through her gaiety. She did not want to be suspicious, but what was the cause of that telltale flush? He was not a man easily disconcerted; then why so tonight? But her companion talked on with such innocent composure that she believed herself mistaken as to the reason for his momentary confusion.
@@ -168,17 +174,18 @@ Someone cried gayly across the table to her: "Oh, Miss Claire, you will not dare
 "A good bit of generalship, that, Frank," an old military man broke in. "Esterton opened the breach and you at once galloped in. That's the highest art of war."
 
 ===Chinese===
+
 弗朗西斯笑了，脸上一阵发热。克莱尔看在眼里，心里犯疑。难道她真说中了要害？他这般急着回巴黎，莫非就是为了这个？这念头给她的欢快投进一丝寒意。她不愿多心，可那阵不打自招的红晕，又是从何而来？他不是个轻易失态的人，今晚怎么就这样了？可她的同伴接着谈笑下去，那份坦然无辜的样子，让她相信自己把他片刻慌乱的缘由猜错了。
 
-有人隔着桌子朝她快活地喊："嗬，克莱尔小姐，等咱们的朋友戴着绶带奖章回来，你可就不敢再用这么点敬畏的口气同他说话喽。到那时候，咱们全都得向你行礼呢，弗兰克！"
+有人隔着桌子朝她快活地喊：“嗬，克莱尔小姐，等咱们的朋友戴着绶带奖章回来，你可就不敢再用这么点敬畏的口气同他说话喽。到那时候，咱们全都得向你行礼呢，弗兰克！”
 
-"你冤枉我了，埃斯特顿（Esterton），"弗朗西斯说，"什么外国勋赏，在我看来，都抵不上本州佳人们赞许的那一朵鲜花。"
+“你冤枉我了，埃斯特顿（Esterton），”弗朗西斯说，“什么外国勋赏，在我看来，都抵不上本州佳人们赞许的那一朵鲜花。”
 
-"妙啊！"女士们齐声喝彩。
+“妙啊！”女士们齐声喝彩。
 
-"艺术家和诗人就会说漂亮话，我这狡猾的朋友，还要拿我来垫本钱。"
+“艺术家和诗人就会说漂亮话，我这狡猾的朋友，还要拿我来垫本钱。”
 
-"好一手用兵，弗兰克，"一位老军人插进来，"埃斯特顿撕开缺口，你立刻纵马杀入。这是兵法的至高境界。"
+“好一手用兵，弗兰克，”一位老军人插进来，“埃斯特顿撕开缺口，你立刻纵马杀入。这是兵法的至高境界。”
 
 ===Original===
 Claire was looking at her companion. Had he meant the approval of the women, or was it one woman that he cared for? Had the speech had a hidden meaning for her? She could never tell. She could not understand this man who had been so much to her for so long, and yet did not seem to know it; who was full of romance and fire and passion, and yet looked at her beauty with the eyes of a mere comrade. She sighed as she rose with the rest of the women to leave the table.
@@ -190,13 +197,14 @@ Maurice found him standing weakly against the railing of the stairs. Something i
 "What is it, Francis?" he questioned, hurrying to him.
 
 ===Chinese===
+
 克莱尔望着她的同伴。他指的究竟是女人们的赞许，还是他心里只有一个女人？那句话里可藏着说给她听的意思？她永远不得而知。她弄不懂这个男人：这么长久以来，他于她意味着这么多，他自己却仿佛浑然不觉；他满腔的传奇、火焰与热忱，望着她的美貌时，却只用一双同伴的眼睛。她随着众女客起身离席，轻轻叹了口气。
 
 男人们就着雪茄流连不去。酒是陈酒，故事是新故事。他们还能奢求什么？弗朗西斯·奥克利脸上泛着红光，笑声一阵接一阵，爽朗响亮。席间起了什么争执，引得他跑上楼回房去取一件凭证。他下来时，却没有径直回餐厅。他在门厅里站住，打发一个仆人去把他哥哥请来。
 
 莫里斯见他软软地倚着楼梯栏杆站着。他神色里有点什么，让哥哥心头异样。
 
-"怎么了，弗朗西斯？"他一面急急赶过去，一面问。
+“怎么了，弗朗西斯？”他一面急急赶过去，一面问。
 
 ===Original===
 "I have just discovered a considerable loss," was the reply in a grieved voice.
@@ -212,17 +220,18 @@ Maurice found him standing weakly against the railing of the stairs. Something i
 "It's a bad business, but don't let's talk of it now. Come, let's go back to our guests. Don't look so cut up about it, Frank, old man. It isn't as bad as it might be, and you mustn't show a gloomy face tonight."
 
 ===Chinese===
-"我刚发现丢了一笔不小的钱。"回答的声音带着悲戚。
 
-"只要不是比丢钱更糟的事，我就放心了。到底怎么了？"
+“我刚发现丢了一笔不小的钱。”回答的声音带着悲戚。
 
-"我留着办信用证的那笔钱，一分不剩，全从我的五斗柜里没了。"
+“只要不是比丢钱更糟的事，我就放心了。到底怎么了？”
 
-"什么？什么时候没的？"
+“我留着办信用证的那笔钱，一分不剩，全从我的五斗柜里没了。”
 
-"今晚我到五斗柜里拿东西，发现钱没了；这才想起，两天前开柜的时候，八成把钥匙忘在锁上了——今晚我就是在锁眼上找到的。"
+“什么？什么时候没的？”
 
-"这事糟心，可现在先别说它。来，回客人那儿去。别这么愁眉苦脸的，弗兰克，老弟。事情还没有坏到可能的那个地步，今晚你可不能挂一张丧气脸。"
+“今晚我到五斗柜里拿东西，发现钱没了；这才想起，两天前开柜的时候，八成把钥匙忘在锁上了——今晚我就是在锁眼上找到的。”
+
+“这事糟心，可现在先别说它。来，回客人那儿去。别这么愁眉苦脸的，弗兰克，老弟。事情还没有坏到可能的那个地步，今晚你可不能挂一张丧气脸。”
 
 ===Original===
 The younger man pulled himself together, and reentered the room with his brother. In a few minutes his gaiety had apparently returned.
@@ -234,13 +243,14 @@ Then he turned to his brother. "When Leslie is in bed, come into the library. I 
 "Poor, foolish Frank," mused his brother, "as if the loss could matter to him."
 
 ===Chinese===
+
 弟弟打起精神，同哥哥一道回了席。没几分钟，他的欢快显然又回来了。
 
 他们回到女眷中间，就连女士们那双锐眼，也没在他举止里看出那桩败兴事的半点痕迹。直到满口热忱的道贺，送走最后一位客人，他的脸色才变了。
 
-然后他转向哥哥。"等莱斯利（Leslie）睡下了，到书房来一趟。我在那儿等你。"说完，郁郁地走开了。
+然后他转向哥哥。“等莱斯利（Leslie）睡下了，到书房来一趟。我在那儿等你。”说完，郁郁地走开了。
 
-"可怜的傻弗兰克，"哥哥暗自思量，"这点损失，哪至于呢。"
+“可怜的傻弗兰克，”哥哥暗自思量，“这点损失，哪至于呢。”
 
 ## III The Theft / 三 失窃
 
@@ -258,17 +268,18 @@ At the sound of his brother’s voice he started and looked up as though he had 
 “In the oak cabinet and lying in the bureau drawer. Such a thing as a theft seemed so foreign to this place that I was never very particular about the box. But I did not know until I went to it tonight that the last time I had opened it I had forgotten to take the key out. It all flashed over me in a second when I saw it shining there. Even then I didn’t suspect anything. You don’t know how I felt to open that cabinet and find all my money gone. It’s awful.”
 
 ===Chinese===
+
 哥哥终于如约前来相见时，弗兰克脸色煞白。他瘫坐在椅子里，两眼直盯着地板。
 
-"来，打起精神来，弗兰克，把事情跟我说说。"
+“来，打起精神来，弗兰克，把事情跟我说说。”
 
 听见哥哥的声音，他猛地一惊，抬起头来，仿佛从梦中醒转。
 
-"真不知道你会怎么看我，莫里斯，"他说，"我从前还不曾犯过这样近乎犯罪的粗心大意。"
+“真不知道你会怎么看我，莫里斯，”他说，“我从前还不曾犯过这样近乎犯罪的粗心大意。”
 
-"先别忙着数落自己。这件事全指望当机立断。钱原来放在哪儿？"
+“先别忙着数落自己。这件事全指望当机立断。钱原来放在哪儿？”
 
-"在那只橡木小柜里，柜子就搁在五斗柜的抽屉里。偷窃这种事，这地方仿佛素来沾不上边，所以我对那柜子也从没怎么经心。直到今晚去开柜，我才知道上回开过之后忘了把钥匙拔出来。看见钥匙还亮晃晃插在那儿，我一下子全想起来了。即便那时我也没起半点疑心。你不知道，打开柜子发现钱全没了，那是什么滋味。可怕极了。"
+“在那只橡木小柜里，柜子就搁在五斗柜的抽屉里。偷窃这种事，这地方仿佛素来沾不上边，所以我对那柜子也从没怎么经心。直到今晚去开柜，我才知道上回开过之后忘了把钥匙拔出来。看见钥匙还亮晃晃插在那儿，我一下子全想起来了。即便那时我也没起半点疑心。你不知道，打开柜子发现钱全没了，那是什么滋味。可怕极了。”
 
 ===Original===
 “Don’t worry. How much was there in all?”
@@ -282,15 +293,16 @@ The artist shook his head. “No, Maurice,” he said, “I can accept no more f
 “Frank, Frank, be silent. This is nonsense, Give up your art? You shall not do it. You shall go to Paris as usual. Leslie and I have perfect faith in you. You shall not give up on account of this misfortune. What are the few paltry dollars to me or to you?”
 
 ===Chinese===
-"别急。一共多少钱？"
 
-"九百八十六美元。说来惭愧，其中大半还是从你手里拿的。"
+“别急。一共多少钱？”
 
-"你没资格说这种话，弗兰克；你知道，你要的每一个子儿我都不心疼。我一直觉得父亲把家产的大头留给我，未免不甚公道；不过这事现在不谈。我只要你想明白，这钱是你的，也是我的，你什么时候要用都随你。"
+“九百八十六美元。说来惭愧，其中大半还是从你手里拿的。”
 
-艺术家摇了摇头。"不，莫里斯，"他说，"我不能再拿你的钱了。在这场无望的挣扎里，我自己的钱已经花光，你的钱也花去太多了。我恐怕生来就不是当艺术家的料，不然这些年总该做出点真正像样的东西，也不至于成为疼我爱我的人的累赘。不，我放弃去巴黎，找点事做吧。"
+“你没资格说这种话，弗兰克；你知道，你要的每一个子儿我都不心疼。我一直觉得父亲把家产的大头留给我，未免不甚公道；不过这事现在不谈。我只要你想明白，这钱是你的，也是我的，你什么时候要用都随你。”
 
-"弗兰克，弗兰克，别说了。这是胡话。放弃你的艺术？不行。你照旧去巴黎。莱斯利和我对你有万全的信心。你不许为这点不幸就撒手不管。区区几个铜子儿，于我于你算得了什么？"
+艺术家摇了摇头。“不，莫里斯，”他说，“我不能再拿你的钱了。在这场无望的挣扎里，我自己的钱已经花光，你的钱也花去太多了。我恐怕生来就不是当艺术家的料，不然这些年总该做出点真正像样的东西，也不至于成为疼我爱我的人的累赘。不，我放弃去巴黎，找点事做吧。”
+
+“弗兰克，弗兰克，别说了。这是胡话。放弃你的艺术？不行。你照旧去巴黎。莱斯利和我对你有万全的信心。你不许为这点不幸就撒手不管。区区几个铜子儿，于我于你算得了什么？”
 
 ===Original===
 “Nothing, nothing, I know. It isn’t the money, it’s the principle of the thing.”
@@ -306,17 +318,18 @@ The younger man looked up quickly.
 “There is no redeeming of yourself to do, my dear boy; all you have to do is to mature yourself. We’ll have a detective down and see what we can do in this matter.”
 
 ===Chinese===
-"算不了什么，算不了什么，我知道。不是钱的事，是这里头的道理。"
 
-"道理见鬼去吧！你明天就照原定计划回巴黎去。这不是请求，是命令。"
+“算不了什么，算不了什么，我知道。不是钱的事，是这里头的道理。”
+
+“道理见鬼去吧！你明天就照原定计划回巴黎去。这不是请求，是命令。”
 
 弟弟霍地抬起头来。
 
-"原谅我，弗兰克，不该说那种字眼，还挑这种时候。你知道你的成功在我心里占着多重的分量，听你说要把它全放弃，我就忘乎所以了。饶了我吧，可你会回去的，是不是？"
+“原谅我，弗兰克，不该说那种字眼，还挑这种时候。你知道你的成功在我心里占着多重的分量，听你说要把它全放弃，我就忘乎所以了。饶了我吧，可你会回去的，是不是？”
 
-"你太好了，莫里斯，"弗兰克冲动地说，"我会回去的，我要努力挽回自己。"
+“你太好了，莫里斯，”弗兰克冲动地说，“我会回去的，我要努力挽回自己。”
 
-"亲爱的小伙子，你没有什么可挽回的；你要做的只是让自己成熟起来。我们去请个侦探来，看看这件事还能怎么办。"
+“亲爱的小伙子，你没有什么可挽回的；你要做的只是让自己成熟起来。我们去请个侦探来，看看这件事还能怎么办。”
 
 ===Original===
 Frank gave a scarcely perceptible start. “I do so hate such things,” he said; “and, anyway, what’s the use? They’ll never find out where the stuff went to.”
@@ -332,17 +345,18 @@ Frank gave a scarcely perceptible start. “I do so hate such things,” he said
 “Why, he would be out of the question anyway. Who else?”
 
 ===Chinese===
-弗兰克几乎不着痕迹地一怔。"我最讨厌这种事了，"他说，"再说，又有什么用？他们永远查不出那笔钱去了哪儿。"
 
-"哦，这事你不必烦心。我知道这种事必定硌得你那纤敏的性子难受。可我是个直来直去、心肠硬扎的生意人，办起来一点不嫌腻味。"
+弗兰克几乎不着痕迹地一怔。“我最讨厌这种事了，”他说，“再说，又有什么用？他们永远查不出那笔钱去了哪儿。”
 
-"可我不愿把一切讨厌事都推到你身上。我这一辈子干的就是这个。"
+“哦，这事你不必烦心。我知道这种事必定硌得你那纤敏的性子难受。可我是个直来直去、心肠硬扎的生意人，办起来一点不嫌腻味。”
 
-"那个不用管。现在告诉我，你记得最后一个到你房里来的是谁？"
+“可我不愿把一切讨厌事都推到你身上。我这一辈子干的就是这个。”
 
-"哦，饭前埃斯特顿上去待过一阵。可他独自待着连两分钟都不到。"
+“那个不用管。现在告诉我，你记得最后一个到你房里来的是谁？”
 
-"嗐，他反正根本不在考虑之列。还有谁？"
+“哦，饭前埃斯特顿上去待过一阵。可他独自待着连两分钟都不到。”
+
+“嗐，他反正根本不在考虑之列。还有谁？”
 
 ===Original===
 “Hamilton was up yesterday.”
@@ -358,17 +372,18 @@ Frank hesitated.
 “Neither one was left alone, though.”
 
 ===Chinese===
-"汉密尔顿昨天上去过。"
 
-"一个人？"
+“汉密尔顿昨天上去过。”
 
-"是的，独自待了一会儿。他家那孩子乔给我修过面，杰克（Jack）也上来待了一阵，替我刷衣服。"
+“一个人？”
 
-"那就出在杰克和乔两人之间了？"
+“是的，独自待了一会儿。他家那孩子乔给我修过面，杰克（Jack）也上来待了一阵，替我刷衣服。”
+
+“那就出在杰克和乔两人之间了？”
 
 弗兰克犹豫了。
 
-"不过，他们俩谁也没被单独留下过。"
+“不过，他们俩谁也没被单独留下过。”
 
 ===Original===
 “Then only Hamilton and Esterton have been alone for any time in your room since you left the key in your cabinet?”
@@ -384,17 +399,18 @@ Frank hesitated.
 “I would trust Hamilton anywhere,” said Frank stoutly, “and with anything.”
 
 ===Chinese===
-"那么，自从你把钥匙忘在柜子上以后，就只有汉密尔顿和埃斯特顿在你房里单独待过些时候了？"
 
-"我晓得底细的只有这几个人。白天还有什么人进去过，我自然无从知晓。总不会是埃斯特顿，也不会是汉密尔顿。"
+“那么，自从你把钥匙忘在柜子上以后，就只有汉密尔顿和埃斯特顿在你房里单独待过些时候了？”
 
-"不会是埃斯特顿，不会。"
+“我晓得底细的只有这几个人。白天还有什么人进去过，我自然无从知晓。总不会是埃斯特顿，也不会是汉密尔顿。”
 
-"汉密尔顿也无可怀疑。"
+“不会是埃斯特顿，不会。”
 
-"没有哪个仆人是无可怀疑的。"
+“汉密尔顿也无可怀疑。”
 
-"汉密尔顿到哪里我都信得过，"弗兰克斩钉截铁地说，"托付什么都信得过。"
+“没有哪个仆人是无可怀疑的。”
+
+“汉密尔顿到哪里我都信得过，”弗兰克斩钉截铁地说，“托付什么都信得过。”
 
 ===Original===
 “That’s noble of you, Frank, and I would have done the same, but we must remember that we are not in the old days now. The negroes are becoming less faithful and less contented, and more’s the pity, and a deal more ambitious, although I have never had any unfaithfulness on the part of Hamilton to complain of before.”
@@ -408,15 +424,16 @@ Frank hesitated.
 “This spirit of trust does you credit, Frank, and I very much hope that you may be right. But as soon as a negro like Hamilton learns the value of money and begins to earn it, at the same time he begins to covet some easy and rapid way of securing it. The old negro knew nothing of the value of money. When he stole, he stole hams and bacon and chickens. These were his immediate necessities and the things he valued. The present laughs at this tendency without knowing the cause. The present negro resents the laugh, and he has learned to value other things than those which satisfy his belly.”
 
 ===Chinese===
-"你这份心肠见得高尚，弗兰克，换了我也会这样。可我们得记住，如今不是从前那个年月了。黑人越来越不忠实、越来越不知足了——可惜可叹——野心也大得多；虽说汉密尔顿这个人，我从前从没抓到过什么不忠之处可抱怨。"
 
-"那就现在也别给他定罪。"
+“你这份心肠见得高尚，弗兰克，换了我也会这样。可我们得记住，如今不是从前那个年月了。黑人越来越不忠实、越来越不知足了——可惜可叹——野心也大得多；虽说汉密尔顿这个人，我从前从没抓到过什么不忠之处可抱怨。”
 
-"在拿到他确凿的罪证、或者明白到足以说服我理智的旁证之前，我不会给任何人定罪。"
+“那就现在也别给他定罪。”
 
-"我相信，你对老汉密尔顿永远拿不出那种东西来。"
+“在拿到他确凿的罪证、或者明白到足以说服我理智的旁证之前，我不会给任何人定罪。”
 
-"你这份信任之心给你增光，弗兰克，我也非常希望你是对的。可是像汉密尔顿这样的黑人，一旦懂得了钱的价值、开始挣起钱来，同时也就开始觊觎起什么又轻巧又快当的弄钱门路了。老一辈的黑人对钱的价值一无所知。他偷的时候，偷的是火腿、咸肉和鸡。那是他眼前的急需，是他看重的物件。今人嘲笑这种习性，却不知其中缘由。如今的黑人怨恨这种嘲笑，他已经学会看重肚皮之外的东西了。"
+“我相信，你对老汉密尔顿永远拿不出那种东西来。”
+
+“你这份信任之心给你增光，弗兰克，我也非常希望你是对的。可是像汉密尔顿这样的黑人，一旦懂得了钱的价值、开始挣起钱来，同时也就开始觊觎起什么又轻巧又快当的弄钱门路了。老一辈的黑人对钱的价值一无所知。他偷的时候，偷的是火腿、咸肉和鸡。那是他眼前的急需，是他看重的物件。今人嘲笑这种习性，却不知其中缘由。如今的黑人怨恨这种嘲笑，他已经学会看重肚皮之外的东西了。”
 
 ===Original===
 Frank looked bored.
@@ -430,9 +447,10 @@ As Maurice had said, he was a plain, hardheaded business man, and it took very f
 When he came he insisted that if he was to do anything he must question the robbed man and search his room at once. Oakley protested, but the detective was adamant. Even now the presence in the room of a man uninitiated into the mysteries of criminal methods might be destroying the last vestige of a really important clue. The master of the house had no alternative save to yield. Together they went to the artist’s room. A light shone out through the crack under the door.
 
 ===Chinese===
+
 弗兰克露出了不耐烦的神色。
 
-"可是原谅我，讲得叫你腻烦了。我知道你想睡了。去睡吧，一切都交给我。"
+“可是原谅我，讲得叫你腻烦了。我知道你想睡了。去睡吧，一切都交给我。”
 
 年轻人依恋不舍地退了出去，莫里斯走到电话机前，摇通了警察局。
 
@@ -454,17 +472,18 @@ When he came he insisted that if he was to do anything he must question the robb
 “All right in a moment.”
 
 ===Chinese===
-"抱歉又来搅扰你，弗兰克，我们可以进来吗？"
 
-"谁跟你在一起？"
+“抱歉又来搅扰你，弗兰克，我们可以进来吗？”
 
-"侦探。"
+“谁跟你在一起？”
 
-"我原不知道他今晚就来。"
+“侦探。”
 
-"局长认为这样更好。"
+“我原不知道他今晚就来。”
 
-"好，稍等片刻。"
+“局长认为这样更好。”
+
+“好，稍等片刻。”
 
 ===Original===
 There was a sound of moving around, and in a short time the young fellow, partly undressed, opened the door.
@@ -480,17 +499,18 @@ To the detective’s questions he answered in substance what he had told before.
 “No.”
 
 ===Chinese===
+
 房里响起一阵窸窣的走动声，不多时，年轻人衣衫半解地开了门。
 
 对侦探的问话，他答的大体就是先前说过的那些。他还把那只柜子搬了出来。那是一只结实的橡木箱子，不加雕饰，四边包着黄铜。钥匙还插在锁眼里，正是弗兰克发现失窃时留下的原样。他们掀开箱盖。柜内有两个格层，一格放信件，较小的一格放珠宝和小饰物。
 
-"你打开这只柜子的时候，钱就没有了？"
+“你打开这只柜子的时候，钱就没有了？”
 
-"是的。"
+“是的。”
 
-"你的信件动过没有？"
+“你的信件动过没有？”
 
-"没有。"
+“没有。”
 
 ===Original===
 “How about your jewels?”
@@ -504,15 +524,16 @@ The detective examined the room carefully, its approaches, and the hallways with
 “It is almost always so.”
 
 ===Chinese===
-"珠宝呢？"
 
-"我本来就没几件，都放在别处。"
+“珠宝呢？”
+
+“我本来就没几件，都放在别处。”
 
 侦探仔细察看了房间、进房的通道和外头的过道。他在一扇窗前胸有成竹地站住了——窗外正对着一段廊子的平顶。
 
-"这扇窗你常开着吗？"
+“这扇窗你常开着吗？”
 
-"差不多总是开着。"
+“差不多总是开着。”
 
 ===Original===
 “Is this porch on the front of the house?”
@@ -524,13 +545,14 @@ The detective examined the room carefully, its approaches, and the hallways with
 Frank and Maurice looked at each other. The younger man hesitated and put his hand to his head. Maurice answered grimly, “My butler’s cottage is on that side and a little way back.”
 
 ===Chinese===
-"这廊子在房子正面吗？"
 
-"不，在侧面。"
+“这廊子在房子正面吗？”
 
-"那一边还有什么？"
+“不，在侧面。”
 
-弗兰克和莫里斯对望了一眼。弟弟迟疑着，抬手按了按头。莫里斯板着脸答道："我那管家的住处就在那一面，稍稍靠后一点。"
+“那一边还有什么？”
+
+弗兰克和莫里斯对望了一眼。弟弟迟疑着，抬手按了按头。莫里斯板着脸答道：“我那管家的住处就在那一面，稍稍靠后一点。”
 
 ===Original===
 “Uh huh! and your butler is, I believe, the Hamilton whom the young gentleman mentioned some time ago.”
@@ -546,17 +568,18 @@ Frank’s face was really very white now. The detective nodded again.
 “You will hardly be needed, anyway.”
 
 ===Chinese===
-"唔！我想，你的管家就是方才这位年轻先生提到过的那个汉密尔顿吧。"
 
-"正是。"
+“唔！我想，你的管家就是方才这位年轻先生提到过的那个汉密尔顿吧。”
+
+“正是。”
 
 弗兰克的脸此刻真是惨白惨白了。侦探又点了点头。
 
-"我想我摸着一条线索了，"他淡淡地说，"明天上午我再来。"
+“我想我摸着一条线索了，”他淡淡地说，“明天上午我再来。”
 
-"可那时候我已经走了，"弗兰克说。
+“可那时候我已经走了，”弗兰克说。
 
-"反正多半用不着你在场。"
+“反正多半用不着你在场。”
 
 ===Original===
 The artist gave a sigh of relief. He hated to be involved in unpleasant things. He went as far as the outer door with his brother and the detective. As he bade the officer good night and hurried up the hall, Frank put his hand to his head again with a convulsive gesture, as if struck by a sudden pain.
@@ -570,15 +593,16 @@ The artist gave a sigh of relief. He hated to be involved in unpleasant things. 
 They passed into the dining room, where Maurice poured out some brandy for his brother and himself. “Who would have thought it?” he asked, as he tossed his own down.
 
 ===Chinese===
+
 艺术家如释重负地舒了口气。他最怕沾惹不痛快的事。他陪哥哥和侦探一直走到大门口。向那位警官道过晚安、匆匆折回门厅时，弗兰克又猛地抬手按住头，那动作痉挛似的，仿佛突然挨了一记疼痛。
 
-"好了，好了，弗兰克，你得喝口酒，上床去，"奥克利说。
+“好了，好了，弗兰克，你得喝口酒，上床去，”奥克利说。
 
-"我整个人都垮了。"
+“我整个人都垮了。”
 
-"我知道，我受的震动也不比你轻。可咱们得像男子汉那样面对它。"
+“我知道，我受的震动也不比你轻。可咱们得像男子汉那样面对它。”
 
-两人走进餐厅，莫里斯给自己和弟弟各斟了一杯白兰地。"谁能想得到呢？"他一面问，一面把自己那杯一仰而尽。
+两人走进餐厅，莫里斯给自己和弟弟各斟了一杯白兰地。“谁能想得到呢？”他一面问，一面把自己那杯一仰而尽。
 
 ===Original===
 “Not I. I had hoped against hope up until the last that it would turn out to be a mistake.”
@@ -592,13 +616,14 @@ They passed into the dining room, where Maurice poured out some brandy for his b
 Frank Oakley turned away towards his room. His face was haggard, and he staggered as he walked. His brother looked after him with a pitying and affectionate gaze.
 
 ===Chinese===
-"我想不到。直到最后，我还在明知无望地指望，指望到头来只是一场误会。"
 
-"没有什么比被我帮衬过、信任过的人欺骗更叫我恼火的了。倘若贼是外头来的，破门而入抢了我，这口气我还好咽得多；可待了这么多年之后来这一手，太下作了。"
+“我想不到。直到最后，我还在明知无望地指望，指望到头来只是一场误会。”
 
-"别对人家太苛刻，莫里斯；谁也说不上是什么撺掇着一个人干出事来。何况这些证据全是旁证。"
+“没有什么比被我帮衬过、信任过的人欺骗更叫我恼火的了。倘若贼是外头来的，破门而入抢了我，这口气我还好咽得多；可待了这么多年之后来这一手，太下作了。”
 
-"在我看来已经够明白了。你这人心肠实在太软，弗兰克。不过我看这件事把你熬坏了。别站在这儿说话了。去睡吧，明早还要动身去纽约，你得养足精神。"
+“别对人家太苛刻，莫里斯；谁也说不上是什么撺掇着一个人干出事来。何况这些证据全是旁证。”
+
+“在我看来已经够明白了。你这人心肠实在太软，弗兰克。不过我看这件事把你熬坏了。别站在这儿说话了。去睡吧，明早还要动身去纽约，你得养足精神。”
 
 弗兰克·奥克利转身朝自己的房间走去。他面容憔悴，走路直打晃。哥哥目送着他，眼里含着怜惜和慈爱。
 
@@ -610,7 +635,8 @@ He found Mrs. Oakley asleep when he reached the room, but he awakened her to tel
 They fell asleep, he with thoughts of anger and revenge, and she grieved and disappointed.
 
 ===Chinese===
-"可怜的人，"他说，"他这副构造太纤巧了，经不起这样的打击。"接着又补上一句："想想那条黑狗竟这般背信弃义！法律给他定下的，我一样也不会少给他。"
+
+“可怜的人，”他说，“他这副构造太纤巧了，经不起这样的打击。”接着又补上一句：“想想那条黑狗竟这般背信弃义！法律给他定下的，我一样也不会少给他。”
 
 回到房里，他见奥克利太太已睡熟，却还是唤醒她，把事情讲了一遍。她惊骇万分。要她相信一个老仆人干出这样可怕的事，实在难受；可她也赞同丈夫的意见：到时候，非拿汉密尔顿惩一儆百不可。不过在那之前，绝不能让他知道自己受了嫌疑。
 
@@ -648,11 +674,12 @@ Joe did not condescend to join in the conversation, but contented himself with d
 “Well, I got to be goin’,” said Berry, rising. “There’ll be early breakfas’ at de ‘house’ dis mo’nin’, so’s Mistah Frank kin ketch de fus’ train.”
 
 ===Chinese===
+
 “我说真的，”汉密尔顿道，“你们跟昨晚那帮白人一个德行。他们朝那些吃食扑上去的那股猛劲儿，真够瞧的。”他回想着那情景，乐得直笑。
 
 “我琢磨着，人家就是为吃来的。吃食倒没大留心，我光顾着看那些太太小姐的穿戴了。嗬，希尔法官太太（Mis’ Jedge Hill）简直华贵得没法说了。”
 
-“可不是嘛，妈，莱辛小姐（Miss Lessing）也一点儿不输她呢。”基蒂插嘴道。
+“可不是嘛，妈，莱辛小姐也一点儿不输她呢。”基蒂插嘴道。
 
 乔不屑于掺和这种谈话，只顾埋头大嚼那些好东西，一面模仿着他知道昨晚在座的那些年轻绅士的做派。
 
@@ -704,9 +731,10 @@ His brother wrung his hand. “You will always come up to my expectations, Frank
 The young fellow bade them a hearty goodbye, and they, knowing what his feelings must be, spared him the prolonging of the strain. They waited in the carriage, and he waved to them as the train rolled out of the station.
 
 ===Chinese===
+
 “无论我成也罢，败也罢，你总会高看我一眼的，是吗，莫里斯？”临别时他说，“要是我辜负了你的期望，呃——原谅我——就这样。”
 
-哥哥紧紧握住他的手。“你永远不会辜负我的期望，弗兰克，”他说，“你说是不是，莱斯利（Leslie）？”
+哥哥紧紧握住他的手。“你永远不会辜负我的期望，弗兰克，”他说，“你说是不是，莱斯利？”
 
 “他永远是我们的小弗兰克，我们的好孩子，心地宽厚、品格高贵的孩子。上帝保佑他！”
 
@@ -722,7 +750,8 @@ The young fellow bade them a hearty goodbye, and they, knowing what his feelings
 “He is gone and will never know what happens, so I may be as revengeful as I wish.”
 
 ===Chinese===
-“他走得好象挺伤心似的。”奥克利太太说。
+
+“他走得好像挺伤心似的。”奥克利太太说。
 
 “可怜的人，昨晚那桩事把他折磨得不轻。不过我兄弟每受一分煎熬，我都要叫贝里偿还。”
 
@@ -896,9 +925,10 @@ Oakley nodded. Berry was looking distressed and excited. He seemed not to unders
 “Why, I wo’ked fu’ it, o’ co’se, whaih you s’pose I got it? ’Tain’t drappin’ off trees, I reckon, not roun’ dis pa’t of de country.”
 
 ===Chinese===
+
 “您还是让我来跟贝里谈吧，奥克利先生。”警官说。
 
-奥克利点了点头。贝里看上去又惶急又激动，好象全然摸不着头脑。
+奥克利点了点头。贝里看上去又惶急又激动，好像全然摸不着头脑。
 
 “贝里，”警官接着问，“你承认昨天往银行里存了五百美元？”
 
@@ -920,13 +950,14 @@ Oakley nodded. Berry was looking distressed and excited. He seemed not to unders
 “You’re a liar! you’re a liar, you black thief!” Oakley broke in impetuously. “You have learned your lesson well, but you can’t cheat me. I know where that money came from.”
 
 ===Chinese===
+
 “干活挣的？一下子到手这么一大整笔，你那活计可不小吧？”
 
 “可我不是一口气到手的。嗐，老兄，这钱我攒了四年还多呢。”
 
 “四年还多？那怎么不随攒随存银行？”
 
-“嗐，多半是仨瓜俩枣的小钱，我就干脆搁在一只旧袜子里。我跟范妮说过，哪天要是银行没让我先前存的那点钱给撑破，我连这笔也一并存进去。她老念叨，说这么多钱搁在家里不是事儿。我就跟她说，没有哪个贼会费神下楼到院子里来偷一个穷黑鬼——大宅里住着有钱的白人老爷呢。可到末了还是听了她的，昨儿个存了进去。”
+“嗐，多半是仨瓜俩枣的小钱，我就干脆搁在一只旧袜子里。我跟范妮说过，哪天要是银行没让我先前存的那点钱给撑破，我连这笔也一并存进去。她老念叨，说这么多钱搁在家里不是事儿。我就跟她说，没有哪个贼会费神跑到院子深处来偷一个穷黑鬼——大宅里住着有钱的白人老爷呢。可到末了还是听了她的，昨儿个存了进去。”
 
 “你撒谎！你撒谎，你这个黑贼！”奥克利按捺不住，冲口喝道，“你这一课学得倒精，可骗不了我。我知道那钱是打哪儿来的。”
 
@@ -1088,11 +1119,12 @@ The first act of his lodge, “The Tribe of Benjamin,” whose treasurer he was,
 In the black people of the town the strong influence of slavery was still operative, and with one accord they turned away from one of their own kind upon whom had been set the ban of the white people’s displeasure. If they had sympathy, they dared not show it. Their own interests, the safety of their own positions and firesides, demanded that they stand aloof from the criminal. Not then, not now, nor has it ever been true, although it has been claimed, that negroes either harbour or sympathise with the criminal of their kind. They did not dare to do it before the sixties. They do not dare to do it now. They have brought down as a heritage from the days of their bondage both fear and disloyalty. So Berry was unbefriended while the storm raged around him. The cell where they had placed him was kind to him, and he could not hear the envious and sneering comments that went on about him. This was kind, for the tongues of his enemies were not.
 
 ===Chinese===
+
 贝里·汉密尔顿因雇主提出的控告而被捕，在镇上激起一场异乎寻常的骚动。原告与被告，全城的人无论白人黑人都是熟识的——莫里斯·奥克利是个殷实可靠的生意人，贝里则是个诚实懂事的黑人，好仆役里头的尖子。晚报把这桩罪案登了个整版，末尾说道：该犯积攒下一笔可观的钱财，十之八九是长久以来零零星星侵吞来的。
 
-这仿佛是对正直为人之力的一记莫大讽刺：这个人，从未被捕过，甚至连一丁点儿作奸犯科的嫌疑都不曾沾过身，如今竟找不出几个人，肯在乍听之下疑一疑那些说他有罪的话。许多人开始记起他平日行迹中种种大可怀疑之处。另一些人则说："我真想不到他会这样。"敢说一句"我不信他会这样"的，只有寥寥几个。
+这仿佛是对正直为人之力的一记莫大讽刺：这个人，从未被捕过，甚至连一丁点儿作奸犯科的嫌疑都不曾沾过身，如今竟找不出几个人，肯在乍听之下疑一疑那些说他有罪的话。许多人开始记起他平日行迹中种种大可怀疑之处。另一些人则说：“我真想不到他会这样。”敢说一句“我不信他会这样”的，只有寥寥几个。
 
-他所在的兄弟会"便雅悯会"——他还做着会的司库——头一件事便是查他的账，而这会儿他们本该登门慰问才是；待查明账目笔笔清楚，他们竟似还引为憾事。非洲卫理公会——他原是会里一个诚实而热心的教友——急忙声明与他无干，把他革出门墙，以洗净自身的沾染。朋友们不敢登门探望；仇人们扬扬得意的时候，他们也只好缄默。四面八方，你尽可以问一声：爱心何在？——问罢空手而回。
+他所在的兄弟会“便雅悯会”——他还做着会的司库——头一件事便是查他的账，而这会儿他们本该登门慰问才是；待查明账目笔笔清楚，他们竟似还引为憾事。非洲卫理公会——他原是会里一个诚实而热心的教友——急忙声明与他无干，把他革出门墙，以洗净自身的沾染。朋友们不敢登门探望；仇人们扬扬得意的时候，他们也只好缄默。四面八方，你尽可以问一声：爱心何在？——问罢空手而回。
 
 在镇上的黑人中间，奴隶制的强大势力仍在暗中运行，他们便齐心一致掉头而去，躲开这个被白人的不悦打上禁印的族人。即便有同情，也不敢表露。他们自身的利害、自家饭碗与炉灶的安稳，都要求他们远远避开这个罪人。说黑人窝藏或同情本族的罪犯——这话虽常有人挂在嘴上，却无论当年、如今，还是任何时候，都不曾是实情。六十年代以前，他们不敢；如今，他们仍旧不敢。恐惧与背弃，是他们从为奴的岁月里承袭下来的两样遗产。于是，风暴在四围狂啸，贝里孤身无友。牢房待他是仁慈的，他听不见外间那些眼红讥诮的议论。这是仁慈的，因为他仇家的舌头可不仁慈。
 
@@ -1106,11 +1138,12 @@ In the black people of the town the strong influence of slavery was still operat
 The fact of the matter was that Minty Brown was no better than she should have been, and did not deserve to be spoken to. But none of this was taken into account either by the speaker or the hearers. The man was down, it was time to strike.
 
 ===Chinese===
-"你说说，你说说，"一个开了腔，"用不着告诉我什么鸟儿能飞得那么高，早晚就不用落下来。等它真落下来那阵子，乖乖，我的老天爷，瞧它扑腾的那副狼狈样！"
 
-"瞧那位阔气的黑鬼老爷，"另一个说。"他倒想把老婆孩子打扮得跟白人一样，是吧？好啊，他这下明白喽，明白喽。等法官收拾完了他，他就再不会把脑袋昂得那么高喽。"
+“你说说，你说说，”一个开了腔，“用不着告诉我什么鸟儿能飞得那么高，早晚就不用落下来。等它真落下来那阵子，乖乖，我的老天爷，瞧它扑腾的那副狼狈样！”
 
-"嗐，他家那个丫头，"老艾萨克·布朗（Isaac Brown）怒气冲冲地插了进来，"嗐，她在街上迎面碰上我家丫头明蒂（Minty），话都不肯说一句。我瞧她这回也从那高头大马上跌下来了吧。"
+“瞧那位阔气的黑鬼老爷，”另一个说。“他倒想把老婆孩子打扮得跟白人一样，是吧？好啊，他这下明白喽，明白喽。等法官收拾完了他，他就再不会把脑袋昂得那么高喽。”
+
+“嗐，他家那个丫头，”老艾萨克·布朗（Isaac Brown）怒气冲冲地插了进来，“嗐，她在街上迎面碰上我家丫头明蒂（Minty），话都不肯说一句。我瞧她这回也从那高头大马上跌下来了吧。”
 
 实情是，明蒂·布朗（Minty Brown）自己的行止也端正不到哪儿去，本不配人家同她搭话。可是说话的、听话的，谁也不把这些放在心上。这人倒了，正是落井下石的时候。
 
@@ -1126,13 +1159,14 @@ The women too joined their shrill voices to the general cry, and were loud in th
 The women suddenly became interested in this half assertion, and the old hag, seeing that she had made the desired impression, lapsed into silence.
 
 ===Chinese===
+
 女人们也把尖利的嗓音加入这片大合唱，痛骂汉密尔顿一家，把他们那副高华的做派贬得一钱不值。
 
-"我早知道，我早就知道喽，"一个老婆子咕哝道，昏花而含妒的眼珠子欢喜得直转。
+“我早知道，我早就知道喽，”一个老婆子咕哝道，昏花而含妒的眼珠子欢喜得直转，“什么时候你瞧见黑鬼翘尾巴翘到连自己族人都看不上眼了，你就等着瞧吧。”
 
-"嗐哟，克洛伊大娘（Aunt Chloe），我也早看出来了。那家人傲得没了边儿，上教堂都不肯再走到募捐桌跟前去了，老是坐着干等，等奉献的篮子传到面前来。"
+“嗐哟，克洛伊大娘（Aunt Chloe），我也早看出来了。那家人傲得没了边儿，上教堂都不肯再走到募捐桌跟前去了，老是坐着干等，等奉献的篮子传到面前来。”
 
-"这可是千真万确的事儿，我这些日子一路瞧在眼里。我啥也没说，可我早知道要出啥事。克洛伊老婆子活了这么大岁数，不是白活的；她就算真得了那未卜先知的仙通，也不该自己个儿往外说。"
+“这可是千真万确的事儿，我这些日子一路瞧在眼里。我啥也没说，可我早知道要出啥事。克洛伊老婆子活了这么大岁数，不是白活的；她就算真得了那未卜先知的仙通，也不该自己个儿往外说。”
 
 女人们对这半句自许忽然来了兴致，老婆子见已造成想望的印象，便归于沉默。
 
@@ -1142,9 +1176,10 @@ The whites were not neglecting to review and comment on the case also. It had be
 “I tell you,” said old Horace Talbot, who was noted for his kindliness towards people of colour, “I tell you, I pity that darky more than I blame him. Now, here’s my theory.” They were in the bar of the Continental Hotel, and the old gentleman sipped his liquor as he talked. “It’s just like this: The North thought they were doing a great thing when they come down here and freed all the slaves. They thought they were doing a great thing, and I’m not saying a word against them. I give them the credit for having the courage of their convictions. But I maintain that they were all wrong, now, in turning these people loose upon the country the way they did, without knowledge of what the first principle of liberty was. The natural result is that these people are irresponsible. They are unacquainted with the ways of our higher civilisation, and it’ll take them a long time to learn. You know Rome wasn’t built in a day. I know Berry, and I’ve known him for a long while, and a politer, likelier darky than him you would have to go far to find. And I haven’t the least doubt in the world that he took that money absolutely without a thought of wrong, sir, absolutely. He saw it. He took it, and to his mental process, that was the end of it. To him there was no injury inflicted on anyone, there was no crime committed. His elemental reasoning was simply this: This man has more money than I have; here is some of his surplus﻿—I’ll just take it. Why, gentlemen, I maintain that that man took that money with the same innocence of purpose with which one of our servants a few years ago would have appropriated a stray ham.”
 
 ===Chinese===
+
 白人那边对这案子也没有少推究、少议论。黑人身上闹出这么大的一桩劣迹，给他们送来揣测与攻讦的由头，这样的机会已经久违了。
 
-"我告诉你吧，"老霍勒斯·塔尔博特（Horace Talbot）说——他以善待有色人种闻名——"我告诉你，我可怜那个黑仆，胜过怪罪他。听着，这是我的理论。"他们在大陆饭店（Continental Hotel）的酒吧里，老先生边呷着酒边说。"事情是这样的：当年北方人南下，解放了所有的黑奴，自以为干了件了不起的大事。他们自以为干了件了不起的大事，我一个字也不说他们的不是。我承认他们有坚持信念的胆气。可是我主张，他们当年那样把这些人撒放到国中，由着他们连自由的第一条原理都还莫名其妙，那便是全错了。自然而然的结果，就是这些人不负责任。他们不识我们更高文明的门径，要学会还须时日。你知道，罗马不是一天建成的。我认识贝里，认识他好些年了，比他更有礼、更讨人欢喜的黑仆，你走遍天涯也难找出一个。而我毫不怀疑——世上丝毫也不怀疑，先生——他拿那笔钱，心里全没有作恶的念头，全没有。他看见了。他拿了，而在他的心思里，事情就到此为止。对他来说，没有谁受了损伤，没有罪案犯下。他那套原始的推理无非如此：这人钱比我多；这儿是他的一注闲钱——我拿来便是。嗐，先生们，我敢断言，那人拿那笔钱时用心之无辜，同前几年我们家的仆人拾一只走失的火腿，正是一模一样。"
+“我告诉你吧，”老霍勒斯·塔尔博特（Horace Talbot）说——他以善待有色人种闻名——“我告诉你，我可怜那个黑仆，胜过怪罪他。听着，这是我的理论。”他们在大陆饭店（Continental Hotel）的酒吧里，老先生边呷着酒边说。“事情是这样的：当年北方人南下，解放了所有的黑奴，自以为干了件了不起的大事。他们自以为干了件了不起的大事，我一个字也不说他们的不是。我承认他们有坚持信念的胆气。可是我主张，他们当年那样把这些人撒放到国中，由着他们连自由的第一条原理都还莫名其妙，那便是全错了。自然而然的结果，就是这些人不负责任。他们不识我们更高文明的门径，要学会还须时日。你知道，罗马不是一天建成的。我认识贝里，认识他好些年了，比他更有礼、更讨人欢喜的黑仆，你走遍天涯也难找出一个。而我毫不怀疑——世上丝毫也不怀疑，先生——他拿那笔钱，心里全没有作恶的念头，全没有。他看见了。他拿了，而在他的心思里，事情就到此为止。对他来说，没有谁受了损伤，没有罪案犯下。他那套原始的推理无非如此：这人钱比我多；这儿是他的一注闲钱——我拿来便是。嗐，先生们，我敢断言，那人拿那笔钱时用心之无辜，同前几年我们家的仆人拾一只走失的火腿，正是一模一样。”
 
 ===Original===
 “I disagree with you entirely, Mr. Talbot,” broke in Mr. Beachfield Davis, who was a mighty hunter.﻿—“Make mine the same, Jerry, only add a little syrup.﻿—I disagree with you. It’s simply total depravity, that’s all. All niggers are alike, and there’s no use trying to do anything with them. Look at that man, Dodson, of mine. I had one of the finest young hounds in the State. You know that white pup of mine, Mr. Talbot, that I bought from Hiram Gaskins? Mighty fine breed. Well, I was spendin’ all my time and patience trainin’ that dog in the daytime. At night I put him in that nigger’s care to feed and bed. Well, do you know, I came home the other night and found that black rascal gone? I went out to see if the dog was properly bedded, and by Jove, the dog was gone too. Then I got suspicious. When a nigger and a dog go out together at night, one draws certain conclusions. I thought I had heard bayin’ way out towards the edge of the town. So I stayed outside and watched. In about an hour here came Dodson with a possum hung over his shoulder and my dog trottin’ at his heels. He’d been possum huntin’ with my hound﻿—with the finest hound in the State, sir. Now, I appeal to you all, gentlemen, if that ain’t total depravity, what is total depravity?”
@@ -1152,9 +1187,10 @@ The whites were not neglecting to review and comment on the case also. It had be
 “Not total depravity, Beachfield, I maintain, but the very irresponsibility of which I have spoken. Why, gentlemen, I foresee the day when these people themselves shall come to us Southerners of their own accord and ask to be re-enslaved until such time as they shall be fit for freedom.” Old Horace was nothing if not logical.
 
 ===Chinese===
-"我完全不能同意你，塔尔博特先生，"比奇菲尔德·戴维斯（Beachfield Davis）先生插进来——他是位了不起的猎手。——"照老样子给我来一杯，杰里（Jerry），加一点儿糖浆。——我不同意你。这干脆就是彻头彻尾的堕落，仅此而已。黑鬼全是一个模子，跟他们下什么功夫都是白搭。瞧瞧我那个人，多德森（Dodson）。我有过全州数得着的一条年轻猎犬。你知道我那条白小狗吧，塔尔博特先生，从海勒姆·加斯金斯（Hiram Gaskins）手里买的那条？顶好的血统。白天，我把全副工夫和耐性都搭在调教那条狗上；夜里就交给那黑鬼照管，喂食、安窝。好，你道怎么着，前几天夜里我回到家，发现那黑家伙不见了？我出去看看狗睡妥了没有，天哪，狗也不见了。这下我起了疑心。一个黑鬼夜里带着一条狗出门，谁都会得出几分结论。我记得像是听见城边上远远有狗吠。我便守在外头看着。约莫一个钟头，多德森来了，肩上搭着一只负鼠，我的狗跟在他脚跟后小跑。他拉着我的猎犬猎负鼠去了——拉着全州最好的猎犬，先生。先生们，我请诸位评评理：这若不算彻头彻尾的堕落，什么才算彻头彻尾的堕落？"
 
-"不是彻头彻尾的堕落，比奇菲尔德，我坚执己见，那恰恰是我说过的那种不负责任。嗐，先生们，我预见有那么一天，这些人自己会心甘情愿来寻我们南方人，求我们重新奴役他们，直到他们配得上自由为止。"老霍勒斯这个人，别的不讲，逻辑是要讲到底的。
+“我完全不能同意你，塔尔博特先生，”比奇菲尔德·戴维斯（Beachfield Davis）先生插进来——他是位了不起的猎手。——“照老样子给我来一杯，杰里（Jerry），加一点儿糖浆。——我不同意你。这干脆就是彻头彻尾的堕落，仅此而已。黑鬼全是一个模子，跟他们下什么功夫都是白搭。瞧瞧我那个人，多德森（Dodson）。我有过全州数得着的一条年轻猎犬。你知道我那条白小狗吧，塔尔博特先生，从海勒姆·加斯金斯（Hiram Gaskins）手里买的那条？顶好的血统。白天，我把全副工夫和耐性都搭在调教那条狗上；夜里就交给那黑鬼照管，喂食、安窝。好，你道怎么着，前几天夜里我回到家，发现那黑家伙不见了？我出去看看狗睡妥了没有，天哪，狗也不见了。这下我起了疑心。一个黑鬼夜里带着一条狗出门，谁都会得出几分结论。我记得像是听见城边上远远有狗吠。我便守在外头看着。约莫一个钟头，多德森来了，肩上搭着一只负鼠，我的狗跟在他脚跟后小跑。他拉着我的猎犬猎负鼠去了——拉着全州最好的猎犬，先生。先生们，我请诸位评评理：这若不算彻头彻尾的堕落，什么才算彻头彻尾的堕落？”
+
+“不是彻头彻尾的堕落，比奇菲尔德，我坚执己见，那恰恰是我说过的那种不负责任。嗐，先生们，我预见有那么一天，这些人自己会心甘情愿来寻我们南方人，求我们重新奴役他们，直到他们配得上自由为止。”老霍勒斯这个人，别的不讲，逻辑是要讲到底的。
 
 ===Original===
 “Well, do you think there’s any doubt of the darky’s guilt?” asked Colonel Saunders hesitatingly. He was the only man who had ever thought of such a possibility. They turned on him as if he had been some strange, unnatural animal.
@@ -1168,15 +1204,16 @@ The whites were not neglecting to review and comment on the case also. It had be
 “Certainly, certainly,” said the Colonel, “but I thought, of course, he might have saved it. There are several of those people, you know, who do a little business and have bank accounts.”
 
 ===Chinese===
-"那么，你们以为那黑仆有罪这桩事，还有什么可疑吗？"桑德斯上校（Colonel Saunders）迟疑着问。他是唯一起过这种念头的人。众人齐齐转过来瞪他，仿佛他是一头罕见的怪物。
 
-"可疑！"老霍勒斯喊道。
+“那么，你们以为那黑仆有罪这桩事，还有什么可疑吗？”桑德斯上校（Colonel Saunders）迟疑着问。他是唯一起过这种念头的人。众人齐齐转过来瞪他，仿佛他是一头罕见的怪物。
 
-"可疑！"戴维斯先生失声叫道。
+“可疑！”老霍勒斯喊道。
 
-"可疑？"其余的人几乎尖叫起来。"嗐，这还有什么可疑的。嗐，上校，你脑子里想什么呐？你说说，不是他拿的，钱在谁手里？你说说，那黑鬼一笔一笔存进银行的钱，到底打哪儿来的？疑？嗐，这事儿连一丝一毫疑处也没有。"
+“可疑！”戴维斯先生失声叫道。
 
-"是，是，"上校说，"不过我原想着，他总该是攒下的。那种人里头也有几个，你是知道的，做点儿小生意，银行里有户头。"
+“可疑？”其余的人几乎尖叫起来。“嗐，这还有什么可疑的。嗐，上校，你脑子里想什么呐？你说说，不是他拿的，钱在谁手里？你说说，那黑鬼一笔一笔存进银行的钱，到底打哪儿来的？疑？嗐，这事儿连一丝一毫疑处也没有。”
+
+“是，是，”上校说，“不过我原想着，他总该是攒下的。那种人里头也有几个，你是知道的，做点儿小生意，银行里有户头。”
 
 ===Original===
 “Yes, but they are in some sort of business. This man makes only thirty dollars a month. Don’t you see?”
@@ -1184,7 +1221,8 @@ The whites were not neglecting to review and comment on the case also. It had be
 The Colonel saw, or said he did. And he did not answer what he might have answered, that Berry had no rent and no board to pay. His clothes came from his master, and Kitty and Fannie looked to their mistress for the larger number of their supplies. He did not call to their minds that Fannie herself made fifteen dollars a month, and that for two years Joe had been supporting himself. These things did not come up, and as far as the opinion of the gentlemen assembled in the Continental bar went, Berry was already proven guilty.
 
 ===Chinese===
-"不错，可人家好歹做着买卖。这个人一个月只挣三十块钱。你还不明白？"
+
+“不错，可人家好歹做着买卖。这个人一个月只挣三十块钱。你还不明白？”
 
 上校明白了，或者说，口头明白了。他本可以答上一句而没有答：贝里不用付房租，不用付伙食，衣裳是主人家给的，基蒂和范妮的大部分用度也都指望女主人。他没有提醒众人：范妮自己每月挣十五块，而乔两年来一直自食其力。这些话都没有人提起，而就大陆饭店酒吧间里这班绅士的公论而论，贝里已经算是查明有罪的了。
 
@@ -1198,11 +1236,12 @@ Beyond this, apparently, his mind could not go. That his detention was anything 
 Fannie was utterly hopeless. She had laid down whatever pride had been hers and gone to plead with Maurice Oakley for her husband’s freedom, and she had seen his hard, set face. She had gone upon her knees before his wife to cite Berry’s long fidelity.
 
 ===Chinese===
-至于囚徒本人，头一天他申辩"无罪"，被移交大陪审团（Grand Jury）候审，此后便陷入一种茫茫然的平静，像药物致出的昏迷。他对身周的动静很少留意。打击于他来得太突然，他的神志仿佛一时被掀离了座位。幸而不是永远被掀翻——每逢范妮到他跟前来，他便痛醒过来，痛到极处；那时他便翻腾、呻吟，拿激愤的诉冤倾吐他的悲苦。
 
-"我没碰他的钱，范妮，你知道我没碰。那笔钱一个子儿一个子儿都是我挣来的，是我自个儿攒下的。唉，我再也寻不着活儿干喽。我蹲了班房——我，熬了这么些年，落得这个下场！"
+至于囚徒本人，头一天他申辩“无罪”，被移交大陪审团（Grand Jury）候审，此后便陷入一种茫茫然的平静，像药物致出的昏迷。他对身周的动静很少留意。打击于他来得太突然，他的神志仿佛一时被掀离了座位。幸而不是永远被掀翻——每逢范妮到他跟前来，他便痛醒过来，痛到极处；那时他便翻腾、呻吟，拿激愤的诉冤倾吐他的悲苦。
 
-看样子，他的心思再走不出这个圈子了。这拘押不过是一时的事，他仿佛压根儿不曾这样想过。至于他会被定罪判刑，在他看来，就如同天与地那样遥远，全无可能。他若望见长年淹留狱中的景象，那也只当是一场半明半昧的噩梦，挣扎几下，便在醒转之前散去了。
+“我没碰他的钱，范妮，你知道我没碰。那笔钱一个子儿一个子儿都是我挣来的，是我自个儿攒下的。唉，我再也寻不着活儿干喽。我蹲了班房——我，熬了这么些年，落得这个下场！”
+
+看样子，他的心思再走不出这个圈子了。他仿佛压根儿不曾想过，这拘押会不止是暂时的。至于他会被定罪判刑，在他看来，就如同天与地那样遥远，全无可能。他若望见长年淹留狱中的景象，那也只当是一场半明半昧的噩梦，挣扎几下，便在醒转之前散去了。
 
 范妮是全然绝望了。她把自己仅有的那点骄傲抛下，去求莫里斯·奥克利开恩放了她的丈夫，她见到了那张冷酷铁硬的脸。她又跪倒在他妻子面前，数说贝里多年的忠心。
 
@@ -1218,15 +1257,16 @@ Fannie was utterly hopeless. She had laid down whatever pride had been hers and 
 “But I ain’t confessin’! I ain’t! He didn’t﻿—”
 
 ===Chinese===
-"哦，奥克利太太，"她哭喊道，"就算那钱是他偷的，我们攒下的也尽够赔上。放了他吧！放了他吧！"
 
-"这么说，你认了他偷？"奥克利太太尖利地抢白她。
+“哦，奥克利太太，”她哭喊道，“就算那钱是他偷的，我们攒下的也尽够赔上。放了他吧！放了他吧！”
 
-"哦，我没有那么说；我不是那个意思。"
+“这么说，你认了他偷？”奥克利太太尖利地抢白她。
 
-"够了，范妮。我全明白了。这件事你早该招认。"
+“哦，我没有那么说；我不是那个意思。”
 
-"可我没有招认！我没有！他没有——"
+“够了，范妮。我全明白了。这件事你早该招认。”
+
+“可我没有招认！我没有！他没有——”
 
 ===Original===
 “You may go.”
@@ -1234,7 +1274,8 @@ Fannie was utterly hopeless. She had laid down whatever pride had been hers and 
 The stricken woman reeled out of her mistress’s presence, and Mrs. Oakley told her husband that night, with tears in her eyes, how disappointed she was with Fannie﻿—that the woman had known it all along, and had only just confessed. It was just one more link in the chain that was surely and not too slowly forging itself about Berry Hamilton.
 
 ===Chinese===
-"你可以走了。"
+
+“你可以走了。”
 
 这被打垮了的女人踉踉跄跄退出女主人面前。当晚，奥克利太太噙着泪告诉丈夫，她对范妮多么失望——原来那女人从头就知情，到今天方才招出。这不过是又添上的一环锁链，那锁链正稳稳当当、也不算太慢地，往贝里·汉密尔顿身上锻拢过来。
 
@@ -1244,7 +1285,8 @@ Of all the family Joe was the only one who burned with a fierce indignation. He 
 Joe went seldom to see his father. He was not heartless; but the citadel of his long desired and much vaunted manhood trembled before the sight of his father’s abject misery. The lines came round his lips, and lines too must have come round his heart. Poor fellow, he was too young for this forcing process, and in the hothouse of pain he only grew an acrid, unripe cynic.
 
 ===Chinese===
-一家人里，独有乔烧着一腔凶猛的义愤。他知道父亲是无辜的，而这份全然的无能为力，在他灵魂里烧成一场热病。他虽说浮华，却是尽忠的；待他看见母亲的眼泪、姐姐的屈辱，他胸中涌起了一股什么——倘若任它舒展，原可以把他铸成一个男子汉；可是它被压了下去，死了，烂了，而在它沤成的肥料上，他天性里一切的邪恶都长得欣欣向荣。理发馆里同事们递来的眼色和冷嘲，逼得他把那边的活计辞了。基特叫羞耻和悲伤压弯了身子，不敢上街——街上，从前妒忌她的姑娘们如今朝她喝倒彩。于是这小小的一家人闭门自守，隔绝了交往，也隔绝了同情。
+
+一家人里，独有乔烧着一腔凶猛的义愤。他知道父亲是无辜的，而这份全然的无能为力，在他灵魂里烧成一场热病。他虽说浮华，却是尽忠的；待他看见母亲的眼泪、妹妹的屈辱，他胸中涌起了一股什么——倘若任它舒展，原可以把他铸成一个男子汉；可是它被压了下去，死了，烂了，而在它沤成的肥料上，他天性里一切的邪恶都长得欣欣向荣。理发馆里同事们递来的眼色和冷嘲，逼得他把那边的活计辞了。基特叫羞耻和悲伤压弯了身子，不敢上街——街上，从前妒忌她的姑娘们如今朝她喝倒彩。于是这小小的一家人闭门自守，隔绝了交往，也隔绝了同情。
 
 乔难得去看父亲一回。他不是没有心肝；只是他渴慕已久、夸耀已久的男子气概那座堡垒，一见父亲那副一败涂地的惨状便摇摇欲坠。棱纹爬上了他的嘴角，想必也爬上了他的心头。可怜的人，他还太年轻，受不起这样的催逼；在痛苦的暖房里，他只养出一个辛涩的、未熟的愤世之徒。
 
@@ -1256,9 +1298,10 @@ He hardly looked as if he could live out one as he heard his sentence. But Natur
 Maurice Oakley sat in the courtroom, grim and relentless. As soon as the trial was over, he sent for Fannie, who still kept the cottage in the yard.
 
 ===Chinese===
+
 大陪审团开庭，贝里被提起公诉。审判旋即而至，全镇的人都赶来看。有的是来嗤笑嘲弄的，可这些人——他的仇家——也叫他那副悲恸的景象镇得哑了口。他延请的律师表明，控方的证据什么也证明不了——徒劳。他出示凭据，证明那笔钱财如何是经年累月一点点攒下的——徒劳。他申说此人素昔的清名——徒劳。法官与陪审团另有所见。贝里被定了罪，判处十年苦役。
 
-宣判的时候，看他那样子，休说十年，怕是一年也活不满。好在大自然是仁慈的，替他卸下了这重压。他叫了一声，仿佛心都要迸裂，猛然直挺挺向前扑倒，脸面着地，人事不省。有个比旁人更狠些的人说道："黑鬼每晕倒一回，就该罚五块钱。"可是没有一个人笑。这个人身的沦落里，有一种太不祥、太悲惨的东西。
+宣判的时候，看他那样子，休说十年，怕是一年也活不满。好在大自然是仁慈的，替他卸下了这重压。他叫了一声，仿佛心都要迸裂，猛然直挺挺向前扑倒，脸面着地，人事不省。有个比旁人更狠些的人说道：“黑鬼每晕倒一回，就该罚五块钱。”可是没有一个人笑。这个人身的沦落里，有一种太不祥、太悲惨的东西。
 
 莫里斯·奥克利坐在审判庭里，冷面无情，决绝严酷。审判一完，他便叫人去传范妮——她那时还守着院子里的那间小屋。
 
@@ -1270,7 +1313,8 @@ And Fannie bowed her head and went away from him in silence.
 All the night long the women of the Hamilton household lay in bed and wept, clinging to each other in their grief. But Joe did not go to sleep. Against all their entreaties, he stayed up. He put out the light and sat staring into the gloom with hard, burning eyes.
 
 ===Chinese===
-"你必须走，"他说。"这儿你不能再待下去了。我身边不要你们这号人。"
+
+“你必须走，”他说。“这儿你不能再待下去了。我身边不要你们这号人。”
 
 范妮低下头，默默无言地从他面前走开了。
 
@@ -1300,11 +1344,12 @@ Fannie went out with little hope in her heart, and a short while after she was g
 This was something of a condescension for Berry Hamilton’s son. He had never yet shaved a black chin or put shears to what he termed “naps,” and he was proud of it. He thought, though, that after the training he had received from the superior “Tonsorial Parlours” where he had been employed, he had but to ask for a place and he would be gladly accepted.
 
 ===Chinese===
+
 范妮出门时心里没抱什么指望。她走后不多时，乔决计跟出去碰一碰，试试找份活计。
 
-"反正我要出去看看自己能干什么，基特。要进给白人刮脸的理发店，我看没多大指望，如今白人个个跟我们过不去。我试试有色人开的铺子。"
+“反正我要出去看看自己能干什么，基特。要进给白人刮脸的理发店，我看没多大指望，如今白人个个跟我们过不去。我试试有色人开的铺子。”
 
-对贝里·汉密尔顿的儿子来说，这已经是降尊纡贵了。他还从来没有刮过一张黑下巴，也没有让剪子碰过他所谓的"鬈毛"，并且引以为豪。不过他想，自己在受雇的那家高档"理发厅"（Tonsorial Parlours）里受过调教，只消开口讨个位子，人家还不得欢天喜地把他收下。
+对贝里·汉密尔顿的儿子来说，这已经是降尊纡贵了。他还从来没有刮过一张黑下巴，也没有让剪子碰过他所谓的“鬈毛”，并且引以为豪。不过他想，自己在受雇的那家高档“理发厅”（Tonsorial Parlours）里受过调教，只消开口讨个位子，人家还不得欢天喜地把他收下。
 
 ===Original===
 It is strange how all the foolish little vaunting things that a man says in days of prosperity wax a giant crop around him in the days of his adversity. Berry Hamilton’s son found this out almost as soon as he had applied at the first of the coloured shops for work.
@@ -1318,15 +1363,16 @@ It is strange how all the foolish little vaunting things that a man says in days
 “I think,” the proprietor resumed, “that I hyeahed you say you wasn’t fond o’ grape pickin’. Well, Josy, my son, I wouldn’t begin it now, ’specially as anothah kin’ o’ pickin’ seems to run in yo’ fambly.”
 
 ===Chinese===
+
 说来奇怪，一个人得志时说下的那些虚夸的蠢话，到他倒霉的日子里，竟会在他四围疯长成一片高过人的庄稼。贝里·汉密尔顿的儿子刚到第一家有色人开的铺子里求职，几乎立刻就尝到了这个道理。
 
-"哦，不行，先生，"店主说，"我看我们这儿没什么活给你做；你是伺候白人的理发匠。我们这儿剃的清一色是黑鬼，而且是大白天、就在底层明着剃。"
+“哦，不行，先生，”店主说，“我看我们这儿没什么活给你做；你是伺候白人的理发匠。我们这儿剃的清一色是黑鬼，而且是大白天、就在底层明着剃。”
 
-"咦，我可听你说过，一把剪子都豁不进黑鬼的鬈毛里去。你近来没怎么练手吧，是吧？"这话从店铺后头传来，一个咧着嘴的黑人正在那儿给人刮脸。
+“咦，我可听你说过，一把剪子都豁不进黑鬼的鬈毛里去。你近来没怎么练手吧，是吧？”这话从店铺后头传来，一个咧着嘴的黑人正在那儿给人刮脸。
 
-"哦，是了，你如今不伺候刺蓬头了，是吧？可这会儿刺蓬头配你，已经够体面喽。"
+“哦，是了，你如今不伺候刺蓬头了，是吧？可这会儿刺蓬头配你，已经够体面喽。”
 
-"我想，"店主接着说，"我还听你说过，你不爱干摘葡萄的活儿。得嘞，乔西，我的儿，这会儿可别急着上手，尤其是你们家看来还祖传着另一种'摘'的本事呢。"
+“我想，”店主接着说，“我还听你说过，你不爱干摘葡萄的活儿。得嘞，乔西，我的儿，这会儿可别急着上手，尤其是你们家看来还祖传着另一种‘摘’的本事呢。”
 
 ===Original===
 Joe Hamilton never knew how he got out of that shop. He only knew that he found himself upon the street outside the door, tears of anger and shame in his eyes, and the laughs and taunts of his tormentors still ringing in his ears.
@@ -1338,13 +1384,14 @@ He had not the heart to seek another shop, for he knew that what would be known 
 It was too true. He had not known then what would come. He had never dreamed that anything so terrible could overtake him. Even in his straits, however, desperation gave him a certain pluck. He would try for something else for which his own tongue had not disqualified him. With Joe, to think was to do. He went on to the Continental Hotel, where there were almost always boys wanted to “run the bells.” The clerk looked him over critically. He was a bright, spruce-looking young fellow, and the man liked his looks.
 
 ===Chinese===
+
 乔·汉密尔顿始终不知道自己是怎么逃出那家铺子的。他只知道，回过神来时，自己已经站在门外街上，眼里噙着愤怒和羞辱的泪，那帮折磨他的人的哄笑和讥诮还在耳边嗡嗡作响。
 
 这很残忍，这当然是残忍的，是狠毒的。可只有他自己知道，它又是何等公道。那些话都是他得意之时亲口说的，半是玩笑，半是当真；他开始纳闷，自己怎么能傻这么久、傻出这么多样来，竟一直浑然不觉。
 
-他再没有心思去寻第二家铺子了，因为他知道，一家知道的事，其余各家也一概知道得一样清楚。最难堪的是他心里明白：正是他自己，把如今渴望的种种机会统统关在了门外。他心头一酸，想起一个老头儿的话——他曾经对那老头儿出言不逊——"别忙，孩子，别忙，你是生下来了，可你还没死呢！"
+他再没有心思去寻第二家铺子了，因为他知道，一家知道的事，其余各家也一概知道得一样清楚。最难堪的是他心里明白：正是他自己，把如今渴望的种种机会统统关在了门外。他心头一酸，想起一个老头儿的话——他曾经对那老头儿出言不逊——“别忙，孩子，别忙，你是生下来了，可你还没死呢！”
 
-这话应验得再真不过。他那时哪里想得到会有今日。他做梦也不曾想到，这样可怕的事会落到自己头上。然而纵然身处窘境，绝望也给了他一股狠劲。他要去试试别的行当——他那张嘴还没有把那一行也断送掉。乔这个人，想到便做。他接着去了大陆饭店，那里几乎常年缺人手"跑铃"。账房把他上下打量了一番：这是个机灵整洁的小伙子，那人看着中意。
+这话应验得再真不过。他那时哪里想得到会有今日。他做梦也不曾想到，这样可怕的事会落到自己头上。然而纵然身处窘境，绝望也给了他一股狠劲。他要去试试别的行当——他那张嘴还没有把那一行也断送掉。乔这个人，想到便做。他接着去了大陆饭店，那里几乎常年缺人手“跑铃”。账房把他上下打量了一番：这是个机灵整洁的小伙子，那人看着中意。
 
 ===Original===
 “Well, I guess we can take you on,” he said. “What’s your name?”
@@ -1356,13 +1403,14 @@ It was too true. He had not known then what would come. He had never dreamed tha
 Young Hamilton went over and sat down on a bench which ran along the hotel corridor and where the bellmen were wont to stay during the day awaiting their calls. A few of the blue-coated Mercuries were there. Upon Joe’s advent they began to look askance at him and to talk among themselves. He felt his face burning as he thought of what they must be saying. Then he saw the head bellman talking to the clerk and looking in his direction. He saw him shake his head and walk away. He could have cursed him. The clerk called to him.
 
 ===Chinese===
-"好吧，我想我们可以用你，"他说，"你叫什么名字？"
 
-"乔。"回答只有两个字。他不敢多说。
+“好吧，我想我们可以用你，”他说，“你叫什么名字？”
 
-"好，乔，你到那边去，坐在那些穿制服的家伙坐的地方，等我去叫领班。"
+“乔。”回答简短得很。他不敢多说。
 
-小汉密尔顿走过去，在沿饭店走廊摆着的一条长凳上坐下——白天没事的时候，听差们惯常守在那里候传。凳上坐着几个穿蓝制服的"墨丘利"（Mercury，众神的信使）。乔一来，他们便斜着眼打量他，交头接耳起来。他想到他们必是在议论自己，只觉得脸上发烧。随后他看见领班在同账房说话，眼睛朝他这边望；又看见领班摇了摇头，走开了。他恨得简直要咒他。账房唤他过去。
+“好，乔，你到那边去，坐在那些穿制服的家伙坐的地方，等我去叫领班。”
+
+小汉密尔顿走过去，在沿饭店走廊摆着的一条长凳上坐下——白天没事的时候，听差们惯常守在那里候传。凳上坐着几个穿蓝制服的“墨丘利”（Mercury，众神的信使）。乔一来，他们便斜着眼打量他，交头接耳起来。他想到他们必是在议论自己，只觉得脸上发烧。随后他看见领班在同账房说话，眼睛朝他这边望；又看见领班摇了摇头，走开了。他恨得简直要咒他。账房唤他过去。
 
 ===Original===
 “I didn’t know,” he said﻿—“I didn’t know that you were Berry Hamilton’s boy. Now, I’ve got nothing against you myself. I don’t hold you responsible for what your father did, but I don’t believe our boys would work with you. I can’t take you on.”
@@ -1374,11 +1422,12 @@ He hastened out of the hotel, feeling that every eye was upon him, every finger 
 What should he do? He could try no more. He was proscribed, and the letters of his ban were writ large throughout the town, where all who ran might read. For a while he wandered aimlessly about and then turned dejectedly homeward. His mother had not yet come.
 
 ===Chinese===
-"我不知道，"他说，"我不知道你是贝里·汉密尔顿家的孩子。这么着吧，我自己对你没有半点过节。你父亲干下的事，我不记在你头上，可我们这帮孩子未必肯同你共事。我不能用你。"
+
+“我不知道，”他说，“我不知道你是贝里·汉密尔顿家的孩子。这么着吧，我自己对你没有半点过节。你父亲干下的事，我不记在你头上，可我们这帮孩子未必肯同你共事。我不能用你。”
 
 乔转过身，正撞上长凳上那些听差射来的目光，有的咧嘴讪笑，有的满脸鄙夷。若能抓起什么东西朝他们中间掷过去，那才痛快。可他无能为力。
 
-他匆匆逃出饭店，只觉得每一只眼睛都在盯着他，每一根手指都在指着他，每一条舌头都在交头接耳："瞧，那就是乔·汉密尔顿，他爹前几天进了大牢。"
+他匆匆逃出饭店，只觉得每一只眼睛都在盯着他，每一根手指都在指着他，每一条舌头都在交头接耳：“瞧，那就是乔·汉密尔顿，他爹前几天进了大牢。”
 
 他还能怎么办？他再也试不下去了。他已被褫夺了生路，放逐的禁令用大字写遍全城，来往行人个个读得见。他茫然游荡了一阵，才垂头丧气地转上回家的路。母亲还没有回来。
 
@@ -1392,13 +1441,14 @@ What should he do? He could try no more. He was proscribed, and the letters of h
 “I don’t know what they think of ma and you, but they think hard of me, all right.”
 
 ===Chinese===
-"找到活儿了吗？"基特劈头第一句便问。
 
-"没有，"他苦涩地答道，"如今没人要我了。"
+“找到活儿了吗？”基特劈头第一句便问。
 
-"没人要你？哎呀，乔——他们——他们不会把我们往坏处想吧？"
+“没有，”他苦涩地答道，“如今没人要我了。”
 
-"我不知道他们怎么看待你跟妈；反正他们对我绝没有好脸，错不了。"
+“没人要你？哎呀，乔——他们——他们不会把我们往坏处想吧？”
+
+“我不知道他们怎么看待你跟妈；反正他们对我绝没有好脸，错不了。”
 
 ===Original===
 “Oh, don’t you worry; it’ll be all right when it blows over.”
@@ -1408,11 +1458,12 @@ What should he do? He could try no more. He was proscribed, and the letters of h
 “Oh, after a while, when we can show ’em we’re all right.”
 
 ===Chinese===
-"嗐，你别愁；等这阵风头过去，就都好了。"
 
-"是啊，等风头都过去；可那得等到什么时候？"
+“嗐，你别愁；等这阵风头过去，就都好了。”
 
-"嗐，过些日子呗，等咱们能让他们瞧出咱们是好人，就好了。"
+“是啊，等风头都过去；可那得等到什么时候？”
+
+“嗐，过些日子呗，等咱们能让他们瞧出咱们是好人，就好了。”
 
 ===Original===
 Some of the girl’s cheery hopefulness had come back to her in the presence of her brother’s dejection, as a woman always forgets her own sorrow when someone she loves is grieving. But she could not communicate any of her feeling to Joe, who had been and seen and felt, and now sat darkly waiting his mother’s return. Some presentiment seemed to tell him that, armed as she was with money to pay for what she wanted and asking for nothing without price, she would yet have no better tale to tell than he.
@@ -1426,13 +1477,14 @@ The girl stepped back astonished. “Why, why!” and then with a rush of tender
 Fannie sat down and tried to drink her tea, but she could not. It stuck in her throat, and the tears rolled down her face and fell into the shaking cup. Joe looked on silently. He had been out and he understood.
 
 ===Chinese===
+
 眼见哥哥这般消沉，姑娘身上那点乐天的劲头倒回来了几分——女人素来如此，只要她爱的人在伤心，自己的伤心便忘了。可她这份心情，一点也传不到乔身上；他出去过，见过，也领教过，此刻正阴沉沉坐着，等母亲回来。他心里仿佛有种预感：母亲纵然揣着钱，要什么便照价付什么，不白讨一样东西，她要讲回来的遭遇，也未必比他的强。
 
-这些阴郁的预感一点也没沾上基特的心。母亲刚在门口一露面，她就迎上去喊："妈，咱们往后住到哪儿去呀？"
+这些阴郁的预感一点也没沾上基特的心。母亲刚在门口一露面，她就迎上去喊：“妈，咱们往后住到哪儿去呀？”
 
-范妮望了她片刻，随即泪水迸落，答道："老天爷才知道，孩子，老天爷才知道。"
+范妮望了她片刻，随即泪水迸落，答道：“老天爷才知道，孩子，老天爷才知道。”
 
-姑娘惊得倒退一步。"哎呀，这是怎么说的！"随即满心疼惜涌上来，她张开双臂搂住母亲的脖子。"嗐，你是累坏了，"她说，"你就是这么回事。这会儿先别管房子。我给你沏好茶了，你快喝上一杯。"
+姑娘惊得倒退一步。“哎呀，这是怎么说的！”随即满心疼惜涌上来，她张开双臂搂住母亲的脖子。“嗐，你是累坏了，”她说，“你就是这么回事。这会儿先别管房子。我给你沏好茶了，你快喝上一杯。”
 
 范妮坐下来，勉强喝茶，却咽不下去。茶哽在喉咙里，泪珠顺着脸颊滚下来，落进颤巍巍的茶杯。乔默默望着。他出去闯过，他懂得。
 
@@ -1446,13 +1498,14 @@ Then for the first time Joe spoke: “You’d just as well tell Kitty now, ma, f
 “What you know about it? Whaih you been to?”
 
 ===Chinese===
-"明天我出去替你各处瞧瞧房子，妈，你待在家里歇着。"
 
-母亲抬起头来，护犊的天性霎时惊醒。"哦，不行，你可不能去，基蒂。"她说。
+“明天我出去替你各处瞧瞧房子，妈，你待在家里歇着。”
 
-这时乔才头一回开口："妈，你不如现在就跟基蒂说了吧，横竖她早晚要撞上的。"
+母亲抬起头来，护犊的天性霎时惊醒。“哦，不行，你可不能去，基蒂。”她说。
 
-"你知道什么？你上哪儿去来着？"
+这时乔才头一回开口：“妈，你不如现在就跟基蒂说了吧，横竖她早晚要撞上的。”
+
+“你知道什么？你上哪儿去来着？”
 
 ===Original===
 “I’ve been out huntin’ work. I’ve been to Jones’s bahbah shop an’ to the Continental Hotel.” His light-brown face turned brick red with anger and shame at the memory of it. “I don’t think I’ll try any more.”
@@ -1464,13 +1517,14 @@ Kitty was gazing with wide and saddening eyes at her mother.
 “Mean? Oh Kitty! Kitty! you don’t know what it was like. It nigh killed me. Thaih was plenty of houses an’ owned by people I’ve knowed fu’ yeahs, but not one of ’em wanted to rent to me. Some of ’em made excuses ’bout one thing er t’other, but de res’ come right straight out an’ said dat we’d give a neighbourhood a bad name ef we moved into it. I’ve almos’ tramped my laigs off. I’ve tried every decent place I could think of, but nobody wants us.”
 
 ===Chinese===
-"我出去找活儿来着。去了琼斯（Jones）的理发店，又去了大陆饭店。"一想起那些事，他那张浅棕色的脸就又气又臊，涨成了砖红。"我看我不想再试了。"
+
+“我出去找活儿来着。去了琼斯（Jones）的理发店，又去了大陆饭店。”一想起那些事，他那张浅棕色的脸就又气又臊，涨成了砖红。“我看我不想再试了。”
 
 基蒂睁大了眼睛，忧戚地望着母亲。
 
-"他们也给你气受了么，妈？"她屏着气问。
+“他们也给你气受了么，妈？”她屏着气问。
 
-"气受？嗐，基蒂！基蒂！你不知道那是怎么个滋味，差点没要了我的命。房子有的是，房主都是我认识了多少年的人，可一家也没有肯租给我的。有几家支支吾吾，推说这样那样；其余的索性直截了当，说我们要是搬进去，就把一片街坊的名声都带坏了。我这两条腿都快跑断了。能想到的体面地方我都试遍了，可谁也不要我们。"
+“气受？嗐，基蒂！基蒂！你不知道那是怎么个滋味，差点没要了我的命。房子有的是，房主都是我认识了多少年的人，可一家也没有肯租给我的。有几家支支吾吾，推说这样那样；其余的索性直截了当，说我们要是搬进去，就把一片街坊的名声都带坏了。我这两条腿都快跑断了。能想到的体面地方我都试遍了，可谁也不要我们。”
 
 ===Original===
 The girl was standing with her hands clenched nervously before her. It was almost more than she could understand.
@@ -1480,11 +1534,12 @@ The girl was standing with her hands clenched nervously before her. It was almos
 “I’d like to cut the heart out of a few of ’em,” said Joe in his throat.
 
 ===Chinese===
+
 姑娘站在那里，双手紧张地攥在胸前。这情形几乎不是她所能明白得了的。
 
-"可是，咱们又没干什么呀，"她说，"就算他们糊涂到家，信了爸是有罪的，他们总知道咱们什么也没干过。"
+“可是，咱们又没干什么呀，”她说，“就算他们糊涂到家，信了爸是有罪的，他们总知道咱们什么也没干过。”
 
-"我真恨不得挖出他们几个的心肝来，"乔从喉咙底下挤出这句。
+“我真恨不得挖出他们几个的心肝来，”乔从喉咙底下挤出这句。
 
 ===Original===
 “It ain’t goin’ to do no good to look at it thataway, Joe,” his mother replied. “I know hit’s ha’d, but we got to do de bes’ we kin.”
@@ -1496,13 +1551,14 @@ The girl was standing with her hands clenched nervously before her. It was almos
 “Don’t you go anywhaih, child. It ’ud only be worse. De niggah men dat ust to be bowin’ an’ scrapin’ to me an’ tekin’ off dey hats to me laughed in my face. I met Minty﻿—an’ she slurred me right in de street. Dey’d do worse fu’ you.”
 
 ===Chinese===
-"这么看事情没有半点用处，乔，"母亲答道，"我知道这日子难，可咱们只有尽力撑着。"
 
-"那咱们到底怎么办？"男孩狂躁地喊道，"他们不许咱们干活，不许咱们在哪儿落脚。难道要咱们住到河堤上去偷去抢，像他们有些人那样过活么？"
+“这么看事情没有半点用处，乔，”母亲答道，“我知道这日子难，可咱们只有尽力撑着。”
 
-"咱们怎么办呢？"基蒂束手无策地跟着问。"要是我当真找得着什么活干，我也就出去了。"
+“那咱们到底怎么办？”男孩狂躁地喊道，“他们不许咱们干活，不许咱们在哪儿落脚。难道要咱们住到河堤上去偷去抢，像他们有些人那样过活么？”
 
-"你可哪儿也别去，孩子。去了只有更糟。那些黑人男人，从前见了我点头哈腰、连连摘帽，这回当着我的脸笑话我。我碰见了明蒂——她就当街抢白我。他们对你只会更狠。"
+“咱们怎么办呢？”基蒂束手无策地跟着问。“要是我当真找得着什么活干，我也就出去了。”
+
+“你可哪儿也别去，孩子。去了只有更糟。那些黑人男人，从前见了我点头哈腰、连连摘帽，这回当着我的脸笑话我。我碰见了明蒂——她就当街抢白我。他们对你只会更狠。”
 
 ===Original===
 In the midst of the conversation a knock came at the door. It was a messenger from the “House,” as they still called Oakley’s home, and he wanted them to be out of the cottage by the next afternoon, as the new servants were coming and would want the rooms.
@@ -1514,13 +1570,14 @@ The message was so curt, so hard and decisive, that Fannie was startled out of h
 “But where are we goin’?” wailed Kitty in affright. “There’s no place to go to. We haven’t got a house. Where’ll we go?”
 
 ===Chinese===
-正说着话，门上有人敲响了。来的是"大宅"里差出来的人——他们至今仍这样称呼奥克利家的住宅——他要他们最迟明天下午就搬出小屋，因为新仆人就要来了，要用这几间屋子。
+
+正说着话，门上有人敲响了。来的是“大宅”里差出来的人——他们至今仍这样称呼奥克利家的住宅——他要他们最迟明天下午就搬出小屋，因为新仆人就要来了，要用这几间屋子。
 
 这口信这样简慢，这样冷酷、不容分说，范妮竟从悲伤里惊跳起来，立刻动手张罗。
 
-"唉，走是得走了。"她说着，疲惫地起身。
+“唉，走是得走了。”她说着，疲惫地起身。
 
-"可咱们要上哪儿去呀？"基蒂惶恐地哭道，"没有地方可去呀。咱们连房子都没有。往哪儿走呢？"
+“可咱们要上哪儿去呀？”基蒂惶恐地哭道，“没有地方可去呀。咱们连房子都没有。往哪儿走呢？”
 
 ===Original===
 “Out o’ town someplace as fur away from this damned hole as we kin git.” The boy spoke recklessly in his anger. He had never sworn before his mother before.
@@ -1532,13 +1589,14 @@ Joe remained sullenly silent. His mother’s faith was too stalwart for his comp
 “We’ll git de secon’-han’ dealah to tek ouah things tomorrer, an’ then we’ll go away some place, up No’th maybe.”
 
 ===Chinese===
-"出城去，找个离这该死的鬼窝有多远走多远的地方。"男孩正在火头上，说话没了顾忌。他从没当着母亲的面骂过粗话。
 
-她惊恐地望着他。"乔，乔，"她说，"你这是把事情越弄越糟。你这么说话，叫我越发扛不动了。你到底想怎样？你以为老天爷在哪儿？"
+“出城去，找个离这该死的鬼窝有多远走多远的地方。”男孩正在火头上，说话没了顾忌。他从没当着母亲的面骂过粗话。
+
+她惊恐地望着他。“乔，乔，”她说，“你这是把事情越弄越糟。你这么说话，叫我越发扛不动了。你到底想怎样？你以为老天爷在哪儿？”
 
 乔闷着头不吭声。母亲的信仰太坚实了，坚实得他理解不了。他自己的灵魂里没有一丝相似的东西，教他无从领会它。
 
-"明天咱们叫收旧货的来把东西拉走，然后就找个地方远远躲开，兴许往北方去。"
+“明天咱们叫收旧货的来把东西拉走，然后就找个地方远远躲开，兴许往北方去。”
 
 ===Original===
 “Let’s go to New York,” said Joe.
@@ -1552,15 +1610,16 @@ They had heard of New York as a place vague and far away, a city that, like Heav
 “We want to go a long ways off.”
 
 ===Chinese===
-"咱们去纽约吧。"乔说。
 
-"纽约？"
+“咱们去纽约吧。”乔说。
+
+“纽约？”
 
 他们听人说起过纽约，那是个渺茫而遥远的地方，一座像天堂一样、在他们心里单凭信心便存在的城。他们活了一辈子，也听人讲了一辈子，在他们看来，那便是世上一切荣光、一切财富、一切自由的中心。纽约。这两个字有一种诱人的音响。到了那里，谁还认得他们？谁还会小看他们？
 
-"我这个岁数再动身，往那么老远的地方去，可真是远得很呐。"
+“我这个岁数再动身，往那么老远的地方去，可真是远得很呐。”
 
-"咱们就是要去老远的地方。"
+“咱们就是要去老远的地方。”
 
 ===Original===
 “I wonder what pa would think of it if he was here,” put in Kitty.
@@ -1572,11 +1631,12 @@ They had heard of New York as a place vague and far away, a city that, like Heav
 Something akin to joy came into the boy’s heart as he sat down to write the letter. They had taunted him, had they? They had scoffed at him. But he was going where they might never go, and someday he would come back holding his head high and pay them sneer for sneer and jibe for jibe.
 
 ===Chinese===
-"不知道爸要是在这儿，会怎么想。"基蒂插嘴道。
 
-"我猜他会想，咱们已是尽了力了。"
+“不知道爸要是在这儿，会怎么想。”基蒂插嘴道。
 
-"那好，乔，"母亲说，她想到他们就要迈出的这大胆的一步，声音激动得直发颤，"你坐下，给你爸写封信，告诉他说咱们要做什么，明天——明天——咱们就动身。"
+“我猜他会想，咱们已是尽了力了。”
+
+“那好，乔，”母亲说，她想到他们就要迈出的这大胆的一步，声音激动得直发颤，“你坐下，给你爸写封信，告诉他说咱们要做什么，明天——明天——咱们就动身。”
 
 男孩坐下来写信时，心里涌起一种近乎欢喜的东西。他们挖苦过他，是不是？他们嘲弄过他。可他要去的地方，他们怕是一辈子也去不成；有朝一日他会昂着头回来，以讥还讥、以嘲还嘲，分毫不欠。
 
@@ -1592,13 +1652,14 @@ From his window the next morning Maurice Oakley watched the wagon emptying the h
 Despite the fact that his mother carried with her the rest of the money drawn from the bank, Joe had suddenly stepped into the place of the man of the family. He attended to all the details of their getting away with a promptness that made it seem untrue that he had never been more than thirty miles from his native town. He was eager and excited. As the train drew out of the station, he did not look back upon the place which he hated, but Fannie and her daughter let their eyes linger upon it until the last house, the last chimney, and the last spire faded from their sight, and their tears fell and mingled as they were whirled away toward the unknown.
 
 ===Chinese===
+
 当天夜里，他们就把这桩委托交给了家具贩子，由他接管他们的东西，什么时候出手、卖个什么价，全凭他尽力。
 
 第二天早晨，莫里斯·奥克利从窗口望着大车把屋子搬空。随后他看见范妮走出来，在她的小花园里走了一圈，儿女跟在身后。他看见她拭了拭眼睛，领着路朝边门走去。
 
-"好了，他们走了，"他对妻子说，"不知道他们要去哪儿落脚？"
+“好了，他们走了，”他对妻子说，“不知道他们要去哪儿落脚？”
 
-"嗐，自有他们的亲友收留他们。"奥克利太太懒懒地答道。
+“嗐，自有他们的亲友收留他们。”奥克利太太懒懒地答道。
 
 虽说母亲随身带着从银行取出的余款，乔却一步跨进了当家男人的位置。动身的种种细节，他样样料理得干净利落，利落得教人难以相信，他此生从不曾离家门三十英里以外。他满心热切，兴致勃勃。火车驶出站台时，他没有回头看那座他恨透了的小城；范妮和女儿却让目光在那里流连，直到最后一座房屋、最后一根烟囱、最后一角塔尖都从眼中隐去，她们的泪水纷纷落下，交融在一处，而车轮载着她们，向那未知的地方疾驰而去。
 
@@ -1612,11 +1673,12 @@ It was the afternoon of a clear October day that the Hamiltons reached New York.
 They looked about them for some coloured face, and finally saw one among the porters who were handling the baggage. To Joe's inquiry he gave them an address, and also proffered his advice as to the best way to reach the place. He was exceedingly polite, and he looked hard at Kitty. They found the house to which they had been directed, and were a good deal surprised at its apparent grandeur. It was a four-storied brick dwelling on Twenty-seventh Street. As they looked from the outside, they were afraid that the price of staying in such a place would be too much for their pockets. Inside, the sight of the hard, gaudily upholstered instalment-plan furniture did not disillusion them, and they continued to fear that they could never stop at this fine place. But they found Mrs. Jones, the proprietress, both gracious and willing to come to terms with them.
 
 ===Chinese===
+
 初来纽约的外省人，人生地不熟，这座城市在他眼里便呈现出一种明快与阴郁奇妙的交融。只要他对美还有几分眼力，渡船驶过满是往来船只的河面、纽约的尖顶与楼宇第一次映入眼帘时，他不可能不心头一颤。只要他骨子里还有点对的东西，就会有某种东西攫住他——每次重回此地，这东西都要再攫住他一回；一旦离开，又要叫他朝思暮想、饥渴难耐。往后，繁华街市的灯火会叫他眼花缭乱又心痒难搔。在匆匆的人潮里，他会觉得腼腆而无所适从。行人匆匆从他身边掠过，一种新的情绪会攫住他的心——那是孤独感，几乎可以说是哀伤：身边这么多灵魂，他一个也不认识，也没有一个把他放在心上。过一阵子，他会找到一个落脚处，躲在自家的百叶窗后避开城中的声色，长舒一口气。这里多好，那城市又冷酷又冰冷又无情。这份感触他兴许会维持上半个钟头，然后便又要一头扎回那一切中间去。他会乐得同熙攘的人群摩肩接踵，会欢喜于众人对他视若无睹——正好，他可以把他们看个够、琢磨个透。等这一切都过去，等他熬过了最初的生分与乡愁，是的，甚至等他超越了外乡人对大都会的那股新鲜热乎劲儿，对这地方真正的爱的热病才要开始攫住他。纽约那幽微的、无孔不入的酒，才开始把他灌醉。这时，他若聪明，就会抽身走开，去哪儿都行——对，他甚至肯渡河去泽西。他若是犯傻，就会留下，一直留下去，直到这城镇成了他的一切的一切；直到条条街道都成了他的哥们儿，某几座房子、某几个街角成了他顶要好的朋友。到那时他就没救了，去别处活着形同死了。包厘街（The Bowery）是他的传奇，百老汇（Broadway）是他的抒情诗，中央公园是他的田园牧歌，那条河和这一切的荣光是他的史诗，而他会居高临下地怜悯世上其余所有的人。
 
-汉密尔顿一家抵达纽约，是在十月一个晴朗日子的下午。渡河之前范妮心里有些打鼓，可一上了船，那点忐忑便让位给了对彼岸光景的种种猜测。年轻人急着收纳新印象，乔和基特更关心眼前看到的东西，而不是前途如何——虽说他们本也不妨停下来问一问这样的问题。偌大的城市里，他们一个熟人也没有，该往哪边走才找得着落脚的地方，心里全没个数。
+汉密尔顿一家抵达纽约，是在十月一个晴朗日子的下午。渡河之前范妮心里有些打鼓，可一上了船，那点忐忑便让位给了对彼岸光景的种种猜测。年轻人急着收纳新印象，乔和基蒂更关心眼前看到的东西，而不是前途如何——虽说他们本也不妨停下来问一问这样的问题。偌大的城市里，他们一个熟人也没有，该往哪边走才找得着落脚的地方，心里全没个数。
 
-他们四下里寻找有色人种的面孔，终于在搬运行李的搬运工里头看见了一个。乔一打听，他给了他们一个地址，还主动指点去那儿怎么走最合适。他客气极了，眼睛却直勾勾盯着基特。他们照指点找到那幢房子，见它外表竟如此气派，都不免吃了一惊。那是第二十七街上一幢四层砖楼。从外头打量，他们只怕这么体面的地方，房钱要贵得他们的口袋吃不消。进了门，看见那一屋子分期付款置办的硬邦邦、花里胡哨的家具，他们也没回过味来，仍旧担心这等好地方自己住不起。可他们发现房东琼斯太太（Mrs. Jones）既和气，又愿意同他们讲价钱。
+他们四下里寻找有色人种的面孔，终于在搬运行李的搬运工里头看见了一个。乔一打听，他给了他们一个地址，还主动指点去那儿怎么走最合适。他客气极了，眼睛却直勾勾盯着基蒂。他们照指点找到那幢房子，见它外表竟如此气派，都不免吃了一惊。那是第二十七街上一幢四层砖楼。从外头打量，他们只怕这么体面的地方，房钱要贵得他们的口袋吃不消。进了门，看见那一屋子分期付款置办的硬邦邦、花里胡哨的家具，他们也没回过味来，仍旧担心这等好地方自己住不起。可他们发现房东琼斯太太（Mrs. Jones）既和气，又愿意同他们讲价钱。
 
 ===Original===
 As Mrs. Hamilton—she began to be Mrs. Hamilton now, to the exclusion of Fannie—would have described Mrs. Jones, she was a "big yellow woman." She had a broad good-natured face and a tendency to run to bust.
@@ -1630,13 +1692,14 @@ As Mrs. Hamilton—she began to be Mrs. Hamilton now, to the exclusion of Fannie
 It was a relief to the Hamiltons to find Mrs. Jones so gracious and homelike. So the matter was settled, and they took up their abode with her and sent for their baggage.
 
 ===Chinese===
-用汉密尔顿太太的话说——从这时起，大家开始叫她汉密尔顿太太，不再叫她范妮了——琼斯太太是"一个高大壮实的黄皮肤女人"。她生着一张宽厚的和气面孔，胸脯却有越发壮硕之势。
 
-"行啊，"她说，"我想我能安顿你们。先给你们两间屋，厨房也归你们使，等你们定下要不要自己赁一套房。这整幢房子都是我一个人的，我招房客。往后你们要是愿意，我可以腾一腾，把整个三楼都给你们。我那些房客多半是铁路上的先生们。我猜，准是托马斯先生把你们送上来的。"
+用汉密尔顿太太的话说——从这时起，大家开始叫她汉密尔顿太太，不再叫她范妮了——琼斯太太是“一个高大壮实的黄皮肤女人”。她生着一张宽厚的和气面孔，胸脯却有越发壮硕之势。
 
-"是车站上一个精精神神的小个子。"
+“行啊，”她说，“我想我能安顿你们。先给你们两间屋，厨房也归你们使，等你们定下要不要自己赁一套房。这整幢房子都是我一个人的，我招房客。往后你们要是愿意，我可以腾一腾，把整个三楼都给你们。我那些房客多半是铁路上的先生们。我猜，准是托马斯先生把你们送上来的。”
 
-"对，就是他，托马斯先生。他总留心往我这儿荐人，因为他自己在这儿住了三年，信得过我这房子。"
+“是车站上一个精精神神的小个子。”
+
+“对，就是他，托马斯先生。他总留心往我这儿荐人，因为他自己在这儿住了三年，信得过我这房子。”
 
 琼斯太太这般和气，家中有家中的味道，汉密尔顿一家总算松了口气。事情就这样定了，他们在她那里落了脚，又打发人去取行李。
 
@@ -1668,13 +1731,14 @@ Mr. Thomas was a loquacious little man with a confident air born of an intense a
 "Great place," said Joe wisely, in what he thought was quite a man-of-the-world manner. But he burned with shame the next minute because his voice sounded so weak and youthful. Then too the oracle only said "Yes" to him, and went on expatiating to Kitty on the glories of the metropolis.
 
 ===Chinese===
+
 晚些时候，白天好心指路的那位搬运工进来，一介绍，原来是威廉·托马斯先生（Mr. William Thomas）。他毫不掩饰地对基特倾吐倾慕之情；她年纪虽小，接下这份殷勤却十分冷静；反倒是托马斯许诺哪天带乔见识见识这城里的光景时，乔按捺得远没有这么好。
 
-托马斯先生是个话匣子式的小个子，浑身上下一股自负气，全从对自己热烈的倾慕里生出来。他是好些女仆心目中的偶像，总而言之，是个风头十足的"后院唐璜"。
+托马斯先生是个话匣子式的小个子，浑身上下一股自负气，全从对自己热烈的倾慕里生出来。他是好些女仆心目中的偶像，总而言之，是个风头十足的“后院唐璜”。
 
-"我告诉你，基特小姐，"才介绍了几分钟，他就打开了话闸，"没啥可说的，纽约保管给你个下马威，叫你一辈子忘不了。普天之下，就这独一份的城。你拿性命打赌都成，纽约身上挑不出一个毛病。顶好的戏在这儿，顶好的音乐会在这儿——嗐，我干吗一样样报菜名？反正在这儿，样样都是顶好的。"
+“我告诉你，基蒂小姐，”才介绍了几分钟，他就打开了话闸，“没啥可说的，纽约保管给你个下马威，叫你一辈子忘不了。普天之下，就这独一份的城。你拿性命打赌都成，纽约身上挑不出一个毛病。顶好的戏在这儿，顶好的音乐会在这儿——嗐，我干吗一样样报菜名？反正在这儿，样样都是顶好的。”
 
-"好地方。"乔老气横秋地说，自以为颇有一副见过世面的派头。可下一分钟他就臊得脸上发烧，因为自己的嗓音听着那么单薄、那么孩子气。何况这位"先知"只赏了他一个"是"字，接着又向基特大谈起都会的荣华来了。
+“好地方。”乔老气横秋地说，自以为颇有一副见过世面的派头。可下一分钟他就臊得脸上发烧，因为自己的嗓音听着那么单薄、那么孩子气。何况这位“先知”只赏了他一个“是”字，接着又向基蒂大谈起都会的荣华来了。
 
 ===Original===
 "D'jever see the statue o' Liberty? Great thing, the statue o' Liberty. I'll take you 'round someday. An' Cooney Island—oh, my, now that's the place; and talk about fun! That's the place for me."
@@ -1690,17 +1754,18 @@ Mr. Thomas took the pail and went to the corner. As he left the room, Mrs. Jones
 Joe felt distinctly flattered, for he found their new acquaintance charming. His mother was still a little doubtful, and Kitty was sure she found the young man "fresh."
 
 ===Chinese===
-"见过自由女神像没有？了不起的东西，那女神像。哪天我领你们逛逛去。还有康尼岛（Cooney Island）——嗬，老天，那才叫地方；要说痛快玩意儿！我就认那地界。"
 
-"哎呀，托马斯，"琼斯太太插嘴道，"瞧你这张嘴就没个停！人家生客还不得想着，气都没喘匀，就要叫你给说话说死了。"
+“见过自由女神像没有？了不起的东西，那女神像。哪天我领你们逛逛去。还有康尼岛（Cooney Island）——嗬，老天，那才叫地方；要说痛快玩意儿！我就认那地界。”
 
-"嗐，我估摸人家懂我。我这号人，就讲究一上来先把热乎劲儿煽起来。我跟谁也不认生。地道纽约人，我告诉你，打娘胎里就是。我说，琼斯太太，来点啤酒吧，回头咱们再弄点音乐。楼里就住着一位，拉格泰姆弹得没治了。"
+“哎呀，托马斯，”琼斯太太插嘴道，“瞧你这张嘴就没个停！人家生客还不得想着，气都没喘匀，就要叫你给说话说死了。”
+
+“嗐，我估摸人家懂我。我这号人，就讲究一上来先把热乎劲儿煽起来。我跟谁也不认生。地道纽约人，我告诉你，打娘胎里就是。我说，琼斯太太，来点啤酒吧，回头咱们再弄点音乐。楼里就住着一位，拉格泰姆弹得没治了。”
 
 托马斯先生提起提桶，上街角去了。他一出屋，琼斯太太拍着膝盖大笑，笑得胸脯像冻子一样直颤。
 
-"托马斯先生就是个活宝，真的，"她说，"不过他喜欢你们一家子，我高兴着呢。他要是不待见房客，对这房子可就别扭得很。"
+“托马斯先生就是个活宝，真的，”她说，“不过他喜欢你们一家子，我高兴着呢。他要是不待见房客，对这房子可就别扭得很。”
 
-乔分明觉得脸上有光，因为他发现这位新相识很有魅力。母亲还有几分迟疑，基特则拿准了，这年轻人"轻浮"。
+乔分明觉得脸上有光，因为他发现这位新相识很有魅力。母亲还有几分迟疑，基蒂则拿准了，这年轻人“轻浮”。
 
 ===Original===
 He came in pretty soon with his beer, and a half-dozen crabs in a bag.
@@ -1716,17 +1781,18 @@ Mrs. Jones brought in the glasses, and the young man filled one and turned to Ki
 "Kitty don't drink no beer," broke in her mother with mild resentment. "I drinks it sometimes, but she don't. I reckon maybe de chillen better go to bed."
 
 ===Chinese===
+
 不多时他拎着啤酒回来了，袋子里还装着六只螃蟹。
 
-"想着捎点回家嚼的东西。我喝啤酒，总得就点什么吃的。"
+“想着捎点回家嚼的东西。我喝啤酒，总得就点什么吃的。”
 
-琼斯太太端来杯子，年轻人斟满一杯，转向基特。
+琼斯太太端来杯子，年轻人斟满一杯，转向基蒂。
 
-"不，谢谢。"她一脸惊讶地说。
+“不，谢谢。”她一脸惊讶地说。
 
-"怎么，你不喝啤酒？嗐，得了吧，这习惯往后准能改。"
+“怎么，你不喝啤酒？嗐，得了吧，这习惯往后准能改。”
 
-"基蒂不喝啤酒。"母亲带着几分不快插进来，"我有时喝一点，她不喝。我看，孩子们还是上床睡觉去吧。"
+“基蒂不喝啤酒。”母亲带着几分不快插进来，“我有时喝一点，她不喝。我看，孩子们还是上床睡觉去吧。”
 
 ===Original===
 Joe felt as if the "chillen" had ruined all his hopes, but Kitty rose.
@@ -1742,17 +1808,18 @@ The ingratiating "N'Yawker" was aghast.
 "Joe," she cried to him, "you must ricollect you ain't at home. What 'ud yo' pa think?" Then she stopped suddenly, and Joe gulped his beer and Kitty went to the piano to relieve her embarrassment.
 
 ===Chinese===
-乔只觉得"孩子们"三个字把他的指望全毁了，可基蒂还是站起了身。
 
-那位处处讨好的"纽约客"惊得目瞪口呆。
+乔只觉得“孩子们”三个字把他的指望全毁了，可基蒂还是站起了身。
 
-"嗐，让他们待着嘛，"琼斯太太真心实意地说，"一点啤酒坏不了事。老天爷，我打会喝东西起，我爹就给我啤酒喝，我也没见喝出什么毛病来。"
+那位处处讨好的“纽约客”惊得目瞪口呆。
 
-"只要在纽约住着，这习惯保管能改掉。"托马斯先生一面斟酒递给乔，一面说，"你也不喝？"
+“嗐，让他们待着嘛，”琼斯太太真心实意地说，“一点啤酒坏不了事。老天爷，我打会喝东西起，我爹就给我啤酒喝，我也没见喝出什么毛病来。”
 
-"哦，我喝的。"小伙子摆出一副派头说，眼睛却不去看母亲。
+“只要在纽约住着，这习惯保管能改掉。”托马斯先生一面斟酒递给乔，一面说，“你也不喝？”
 
-"乔，"她朝他喊，"你得记着，这可不是在家里。你爸要是知道了，会怎么想？"话到半截她猛地收住，乔一口把啤酒灌了下去，基蒂走到钢琴前，好排解自己的窘迫。
+“哦，我喝的。”小伙子摆出一副派头说，眼睛却不去看母亲。
+
+“乔，”她朝他喊，“你得记着，这可不是在家里。你爸要是知道了，会怎么想？”话到半截她猛地收住，乔一口把啤酒灌了下去，基蒂走到钢琴前，好排解自己的窘迫。
 
 ===Original===
 "Yes, that's it, Miss Kitty, sing us something," said the irrepressible Thomas, "an' after while we'll have that fellah down that plays ragtime. He's out o' sight, I tell you."
@@ -1764,13 +1831,14 @@ With the pretty shyness of girlhood, Kitty sang one or two little songs in the s
 "You ought to git Mr. Thomas to take you to the th'atre some night. He goes lots."
 
 ===Chinese===
-"对喽，就这么着，基特小姐，给我们唱个什么。"那个抑不住话头的托马斯说，"回头咱们再把那位拉格泰姆好手请下楼来。绝了，我告诉你。"
+
+“对喽，就这么着，基蒂小姐，给我们唱个什么。”那个抑不住话头的托马斯说，“回头咱们再把那位拉格泰姆好手请下楼来。绝了，我告诉你。”
 
 基蒂带着少女娇俏的羞怯，用自己会的朴素唱法唱了一两支小曲。她的嗓音饱满圆润，托马斯先生听得好不开心。
 
-"我说，这才叫唱歌呢，我告诉你，"他嚷道，"你该来几支新歌。听过《宝贝，你得走了》（'Baby, you got to leave'）没有？嗐，那可是支火辣辣的。我给你带几份来。凭你这副嗓子，上台谋个位子还不容易？我有个朋友在一个剧团里，我跟他提提你。"
+“我说，这才叫唱歌呢，我告诉你，”他嚷道，“你该来几支新歌。听过《宝贝，你得走了》（'Baby, you got to leave'）没有？嗐，那可是支火辣辣的。我给你带几份来。凭你这副嗓子，上台谋个位子还不容易？我有个朋友在一个剧团里，我跟他提提你。”
 
-"你该叫托马斯先生哪天晚上带你们去趟戏院，他去得可勤。"
+“你该叫托马斯先生哪天晚上带你们去趟戏院，他去得可勤。”
 
 ===Original===
 "Why, yes, what's the matter with tomorrer night? There's a good coon show in town. Out o' sight. Let's all go."
@@ -1786,17 +1854,18 @@ The mother hesitated, and Joe filled the breach.
 "Tired? Pshaw, you'll furgit all about your tiredness when Smithkins gits on the stage. Y'ought to hear him sing, 'I bin huntin' fu' wo'k'! You'd die laughing."
 
 ===Chinese===
-"那可不，明晚怎么样？城里正有一出顶好的黑人歌舞班演出。没治了。咱们全去。"
 
-"俺从没见识过那样的玩意儿，说不准。"汉密尔顿太太说。
+“那可不，明晚怎么样？城里正有一出顶好的黑人歌舞班演出。没治了。咱们全去。”
 
-"嗐，来吧，票我来买，大伙全去。唱得可棒，你是知道的。你说呢？"
+“俺从没见识过那样的玩意儿，说不准。”汉密尔顿太太说。
+
+“嗐，来吧，票我来买，大伙全去。唱得可棒，你是知道的。你说呢？”
 
 母亲还在迟疑，乔把这个空当补上了。
 
-"我们都想去，"他说，"妈，只要您不太累，我们就去。"
+“我们都想去，”他说，“妈，只要您不太累，我们就去。”
 
-"累？呸，等史密金斯（Smithkins）一上台，你们把累全都忘光喽。你们真该听听他唱那支《俺一直在找活儿干》！保管笑死你。"
+“累？呸，等史密金斯（Smithkins）一上台，你们把累全都忘光喽。你们真该听听他唱那支《俺一直在找活儿干》！保管笑死你。”
 
 ===Original===
 Mrs. Hamilton made no further demur, and the matter was closed.
@@ -1806,11 +1875,12 @@ Awhile later the ragtime man came down and gave them a sample of what they were 
 "Say," said Mr. Thomas when they had gone, "that little girl's a peach, you bet; a little green, I guess, but she'll ripen in the sun."
 
 ===Chinese===
+
 汉密尔顿太太不再推辞，事情就这么定了。
 
 过了一阵，那位拉格泰姆琴师下了楼，先让他们尝了尝明晚将听到的东西的滋味。托马斯先生和琼斯太太跳了两步舞，又打发一个小子再去买啤酒。乔觉得这一晚痛快极了，基特和母亲上楼睡觉去的时候，心头却沉甸甸的。
 
-"我说，"他们走后，托马斯先生开了腔，"那小姑娘是颗水蜜桃，错不了；就是还有点青，我估摸着，晒晒太阳就熟了。"
+“我说，”他们走后，托马斯先生开了腔，“那小姑娘是颗水蜜桃，错不了；就是还有点青，我估摸着，晒晒太阳就熟了。”
 
 ## VIII An Evening Out / 八 晚间出游
 
@@ -1902,6 +1972,7 @@ One brief bit of conversation which the mother overheard especially troubled her
 The fellow gave a horse laugh and replied, “Well, you’re doing a great piece of work, Miss Hamilton, whenever you can keep old Bill from goin’ out an’ lushin’ between acts. Say, you got a good thing; push it along.”
 
 ===Chinese===
+
 头二两幕之间，托马斯的一帮朋友踱到他座位跟前攀谈起来，一个个通名报姓，基蒂的窘态又冒了上来。他们对她半客气半随便，客气和随便掺在一起，臊得她满脸通红。女儿交上的这许多相识，母亲看不顺眼，若不是琼斯太太打包票，说围在他们东道座位边的这班男子是“城里顶有头脸的人物”，她早就出面拦阻了。乔眼巴巴地望着他们，可前头陪着妹妹的那位先生觉得，把做哥哥的、把这一行人等捎进他东拉西扯的引荐里，实无必要。
 
 母亲无意间听来的一小段对话，尤其叫她心里不安。
@@ -1910,7 +1981,7 @@ The fellow gave a horse laugh and replied, “Well, you’re doing a great piece
 
 “不了，今晚我就不出去了。我那份归你。”
 
-那家伙放声一笑，答道：“好啊，‘汉密尔顿小姐’，您可真立得大功——居然管得住老比尔，不叫他幕间溜出去灌黄汤。我说，你捞着个好宝贝，可得攥紧了往前推。”
+那家伙放声一笑，答道：“好啊，汉密尔顿小姐，您可真立得大功——居然管得住老比尔，不叫他幕间溜出去灌黄汤。我说，你捞着个好宝贝，可得攥紧了往前推。”
 
 ===Original===
 The girl’s mother half rose, but she resumed her seat, for the man was going away. Her mind was not quiet again, however, until the people were all in their seats and the curtain had gone up on the second act. At first she was surprised at the enthusiasm over just such dancing as she could see any day from the loafers on the street corners down home, and then, like a good, sensible, humble woman, she came around to the idea that it was she who had always been wrong in putting too low a value on really worthy things. So she laughed and applauded with the rest, all the while trying to quiet something that was tugging at her away down in her heart.
@@ -2008,13 +2079,13 @@ With Thomas, the fact that Joe was working put the boy in an entirely new light.
 
 ===Chinese===
 
-"我说啊，"他开言道，"今晚我带了位朋友来。他身上带着钞票。人又嫩，又年轻，好摆弄。"
+“我说啊，”他开言道，“今晚我带了位朋友来。他身上带着钞票。人又嫩，又年轻，好摆弄。”
 
-"嚯！"老板感叹了一声。
+“嚯！”老板感叹了一声。
 
-"是啊，这是桩好买卖，只是先得轻轻推着走；他没准会受惊。"
+“是啊，这是桩好买卖，只是先得轻轻推着走；他没准会受惊。”
 
-"托马斯，让我扑在你怀里哭一场吧，"一个小伙子说。他因为平日总挂着一副无辜的愁容，人送外号"忧伤"。"这正是我找了一个月的东西。我的帽子分明越来越破，快戴不出去了。你说，才头一夜的交情，他吃不吃得消我小小地告个贷？"
+“托马斯，让我扑在你怀里哭一场吧，”一个小伙子说。他因为平日总挂着一副无辜的愁容，人送外号“忧伤”。“这正是我找了一个月的东西。我的帽子分明越来越破，快戴不出去了。你说，才头一夜的交情，他吃不吃得消我小小地告个贷？”
 
 ===Original===
 
@@ -2032,17 +2103,17 @@ With Thomas, the fact that Joe was working put the boy in an entirely new light.
 
 ===Chinese===
 
-"你敢！你想把他吓跑吗？要让他相信你钱多得烧手，同你在一起是桩体面事。"
+“你敢！你想把他吓跑吗？要让他相信你钱多得烧手，同你在一起是桩体面事。”
 
-"可是你知道，他兴许要亲眼看一眼金子。"
+“可是你知道，他兴许要亲眼看一眼金子。”
 
-"精明人什么也不用露。他只要装得像就够了。"
+“精明人什么也不用露。他只要装得像就够了。”
 
-"哦，我装；咱们全都装。"
+“哦，我装；咱们全都装。”
 
-"他敬的酒，你别急着接。"
+“他敬的酒，你别急着接。”
 
-"托马斯，我的好兄弟，你真是个天使。这一点我一天比一天看得清楚。可是你叫我干什么都行，唯独这个不行。这个我拒绝：这违反天性。"于是"忧伤"显得比先前更愁苦了。
+“托马斯，我的好兄弟，你真是个天使。这一点我一天比一天看得清楚。可是你叫我干什么都行，唯独这个不行。这个我拒绝：这违反天性。”于是“忧伤”显得比先前更愁苦了。
 
 ===Original===
 
@@ -2058,15 +2129,15 @@ They went, and Thomas ordered.
 
 ===Chinese===
 
-"放心，老'忧伤'自会当好自己的差，"肥胖的老板说。托马斯便回到那只羊羔那儿去了。
+“放心，老‘忧伤’自会当好自己的差，”肥胖的老板说。托马斯便回到那只羊羔那儿去了。
 
-"这会儿还早，没什么玩意儿，"他说，"走，咱们喝一杯去。"
+“这会儿还早，没什么玩意儿，”他说，“走，咱们喝一杯去。”
 
 两人去了，托马斯要了酒。
 
-"不，不，这回我请，"乔嚷道，欢喜得直发抖。
+“不，不，这回我请，”乔嚷道，欢喜得直发抖。
 
-"呸，你那钱是假的，"他的同伴摆出十足的慷慨说道。"这回我请，说定了。杰克，你自己来点什么？"
+“呸，你那钱是假的，”他的同伴摆出十足的慷慨说道。“这回我请，说定了。杰克，你自己来点什么？”
 
 ===Original===
 
@@ -2080,11 +2151,11 @@ Joe was not quite sure how to take this; but the others laughed and he joined th
 
 ===Chinese===
 
-两人站在吧台前，男人们开始一个接一个地踱过来，挨个儿被介绍给乔。他们都客气得很。他们待他有一种淡淡的、庄重的、高尚其事的敬意——对他的钱夹和随身财物虎视眈眈。老板特纳（Turner）先生问他，从前怎么从来不上这儿来。他看上去当真心痛得很，待听说乔进城才不过两个礼拜，又表示了斩钉截铁的惊讶，甚至不肯相信，还向众人担保，谁都会把汉密尔顿先生当成个地道的纽约老客。
+两人站在吧台前，男人们开始一个接一个地踱过来，挨个儿被介绍给乔。他们都客气得很。他们待他有一种淡淡的、庄重的、高尚其事的敬意——对他的钱夹和随身财物虎视眈眈。老板特纳先生（Mr. Turner）问他，从前怎么从来不上这儿来。他看上去当真心痛得很，待听说乔进城才不过两个礼拜，又表示了斩钉截铁的惊讶，甚至不肯相信，还向众人担保，谁都会把汉密尔顿先生当成个地道的纽约老客。
 
-最后介绍的是"忧伤"。乔道一声"幸会，威廉斯（Williams）先生"，他躬身还了一礼。
+最后介绍的是“忧伤”。乔道一声“幸会，威廉斯先生（Mr. Williams）”，他躬身还了一礼。
 
-"大家更常叫我'忧伤'，"他说，带着一脸深深的阴郁。"我的一位远房亲戚从前遭过大不幸。我至今没有缓过来。"
+“大家更常叫我‘忧伤’，”他说，带着一脸深深的阴郁。“我的一位远房亲戚从前遭过大不幸。我至今没有缓过来。”
 
 乔一时拿不准这话该怎么接；可别人都笑了，他也跟着笑，随后为了遮掩自己的窘态，他做了他心目中唯一得体而有男子气的事——又点了一巡酒。
 
@@ -2104,17 +2175,17 @@ They took a drink. There was quite a line of them. Joe asked the bartender what 
 
 ===Chinese===
 
-"我不知道该不该喝，"忧伤说。
+“我不知道该不该喝，”“忧伤”说。
 
-"嗐，来吧，"同伴们喊道，"对外乡人别端着。要让他觉得像在家里一样。"
+“嗐，来吧，”同伴们喊道，“对外乡人别端着。要让他觉得像在家里一样。”
 
-"汉密尔顿先生一定相信我的话，我绝无端架子的意思，可是本分归本分。我还得下城去付一笔账，要是灌多了，揣着钱到处走可不安全。"
+“汉密尔顿先生一定相信我的话，我绝无端架子的意思，可是本分归本分。我还得下城去付一笔账，要是灌多了，揣着钱到处走可不安全。”
 
-"得了，闭嘴吧，忧伤，"托马斯说。"你不肯陪我的朋友汉密尔顿先生喝一杯，他可要见怪了。"
+“得了，闭嘴吧，忧伤，”托马斯说。“你不肯陪我的朋友汉密尔顿先生喝一杯，他可要见怪了。”
 
-"我当然要见怪的，"乔这句话来得正是时候，他很高兴地看着它叫那位不情愿的人屈服了。
+“我当然要见怪的，”乔这句话来得正是时候，他很高兴地看着它叫那位不情愿的人屈服了。
 
-于是喝了一巡，又是一巡，酒排成了长长的一溜。乔问酒吧侍者他自己想喝点什么。众人对他就热络起来，又陪他连喝了好几杯，他快活极了。"忧伤"搂住他的肩膀，眼里含着泪告诉他，他那模样活像他一个死了的表亲。
+于是喝了一巡，又是一巡，酒排成了长长的一溜。乔问酒吧侍者他自己想喝点什么。众人对他就热络起来，又陪他连喝了好几杯，他快活极了。“忧伤”搂住他的肩膀，眼里含着泪告诉他，他那模样活像他一个死了的表亲。
 
 ===Original===
 
@@ -2128,13 +2199,13 @@ A group of young fellows came in and passed up the stairs. “Shearing another l
 
 ===Chinese===
 
-"哎，闭嘴吧，忧伤！"另一个人说。"放规矩点儿。"
+“哎，闭嘴吧，忧伤！”另一个人说。“放规矩点儿。”
 
-"忧伤"把那双悲戚的眼睛转向说话的人。"我不，"他答道。"做体面人当消遣是挺不错，可要天天做，就腻味了。"乔没太听懂这话，于是又要了一杯。
+“忧伤”把那双悲戚的眼睛转向说话的人。“我不，”他答道。“做体面人当消遣是挺不错，可要天天做，就腻味了。”乔没太听懂这话，于是又要了一杯。
 
-一伙小伙子走进来，上楼去了。"又剪一只羊羔的毛？"其中一个意味深长地说。
+一伙小伙子走进来，上楼去了。“又剪一只羊羔的毛？”其中一个意味深长地说。
 
-"唔，落在那帮人手里，保管剪得干净利落。"
+“唔，落在那帮人手里，保管剪得干净利落。”
 
 ===Original===
 
@@ -2150,9 +2221,9 @@ Joe, charmed and pleased, kept his head well. There is a great deal in heredity,
 
 过了一会儿，托马斯和乔撇下人群上了楼。楼上一个灯火通明的长房间里，摆开了一张张聚饮的桌子。房间一头有架钢琴，一个人坐在琴前，懒洋洋地弹着一支流行的调子。老板不多时便凑了过来，把他们引到正对门的一张桌子。
 
-"您就坐这儿，汉密尔顿先生，"他说，"进来的人一览无余。我们这儿开烟友会的晚上，多的是好客人，尤其是散了戏、姑娘们进来之后。"
+“您就坐这儿，汉密尔顿先生，”他说，“进来的人一览无余。我们这儿开烟友会的晚上，多的是好客人，尤其是散了戏、姑娘们进来之后。”
 
-乔的心猛地一跳，随即沉了下去，凉得像铅。当然，那些姑娘是不会理睬他的。可是老板只管同他一个人攀谈，别谁都不理，他的希望又升了起来。特纳先生总有本事让人觉得，自己在世上颇有些分量，比乔老练得多的男人也上过他那套做派的当。他同人说话软声细语、殷勤亲热，显然把全副心思都放在你身上。他会知己似的拍拍你的肩膀，仿佛在说："亲爱的孩子，我在这个世界上只有两个朋友，而这俩都是你。"
+乔的心猛地一跳，随即沉了下去，凉得像铅。当然，那些姑娘是不会理睬他的。可是老板只管同他一个人攀谈，别谁都不理，他的希望又升了起来。特纳先生总有本事让人觉得，自己在世上颇有些分量，比乔老练得多的男人也上过他那套做派的当。他同人说话软声细语、殷勤亲热，显然把全副心思都放在你身上。他会知己似的拍拍你的肩膀，仿佛在说：“亲爱的孩子，我在这个世界上只有两个朋友，而这俩都是你。”
 
 乔又陶醉又欢喜，头脑倒还清醒得很。遗传的力量大着呢，他父亲给莫里斯·奥克利当了那么多年管家，可不是白当的。
 
@@ -2170,7 +2241,7 @@ Here the rounders congregated, or came and spent the hours until it was time to 
 
 旗帜报俱乐部这样的地方并非独一份。对异乡人和没有门路的男男女女来说，它就代表着全部的社交生活。对许多年轻人而言，它还是家庭生活的替身——平心而论，是个寒酸的替身——而家庭生活，在纽约的某些阶层里本来就是那样欠缺。
 
-浪荡子们在这里麇集，或者来消磨几个钟头，等到该去赴赌局或幽会的时辰才动身。偶尔也有好奇的人到这儿来，想见识见识生活的另一面。这些人里，白人访客并不罕见——有的年纪尚轻，还会被光怪陆离的东西迷住；有的已足够老到，知道这一切不过是局中把戏。纽约《宇宙报》（*Universe*）的斯卡格斯先生（Skaggs）便属于前一类，而且是位常客——同他一起的还有位"女友"，人称"莫迪"（Maudie），她酷爱合着拉格泰姆的曲子跳舞，而那曲子，只有这类俱乐部的"教授"才弹得出那个味道。当然，这地方是个社会的污水坑，蒸腾着毒瘴，弥漫着道德溃烂腐臭的气息。它无辩护可言。可是，当虚妄的理想主义和发烫的野心，迎面撞上专营逢迎的贪欲时，你还能指望什么呢？
+浪荡子们在这里麇集，或者来消磨几个钟头，等到该去赴赌局或幽会的时辰才动身。偶尔也有好奇的人到这儿来，想见识见识生活的另一面。这些人里，白人访客并不罕见——有的年纪尚轻，还会被光怪陆离的东西迷住；有的已足够老到，知道这一切不过是局中把戏。纽约《宇宙报》（*Universe*）的斯卡格斯先生（Skaggs）便属于前一类，而且是位常客——同他一起的还有位“女友”，人称“莫迪”（Maudie），她酷爱合着拉格泰姆的曲子跳舞，而那曲子，只有这类俱乐部的“教授”才弹得出那个味道。当然，这地方是个社会的污水坑，蒸腾着毒瘴，弥漫着道德溃烂腐臭的气息。它无辩护可言。可是，当虚妄的理想主义和发烫的野心，迎面撞上专营逢迎的贪欲时，你还能指望什么呢？
 
 ===Original===
 
@@ -2186,11 +2257,11 @@ Skaggs started to sit down alone at a table, but Thomas called him, “Come over
 
 托马斯把乔这孩子带进的正是这种空气，此刻他就坐在他身旁，指点着进门的各路名人，讲着他们生平行状的浓艳故事，把少年的心思煽得火热。乔听到的事情里，有许多从前连做梦也没有到过他的心里。
 
-"嗬，那不是斯卡格西（Skaggsy）和莫迪嘛——莫迪是他相好的，你知道吧，他在纽约《宇宙报》当记者。好人儿，斯卡格西。"
+“嗬，那不是斯卡格西（Skaggsy）和莫迪嘛——莫迪是他相好的，你知道吧，他在纽约《宇宙报》当记者。好人儿，斯卡格西。”
 
 莫迪——一位丰腴妖娆的黑发女郎——撇下她的男伴，径直走到钢琴旁的空地上，不多时便同进来的一个有色人种姑娘跳起舞来。
 
-斯卡格斯本想独自找张桌子坐下，托马斯却招呼他："到这边来，斯卡格西。"
+斯卡格斯本想独自找张桌子坐下，托马斯却招呼他：“到这边来，斯卡格西。”
 
 ===Original===
 
@@ -2208,13 +2279,13 @@ It was such a supreme moment that Joe could not find words to answer, so he call
 
 在那年轻人走过来的这一小会儿里，乔心里嘀咕着：自己几时才能修炼到那个地步，可以管那个白人叫斯卡格西、管那姑娘叫莫迪。新来的人三言两语便把这些忐忑全打消了。
 
-"我请你认识认识我的朋友汉密尔顿先生，斯卡格斯先生。"
+“我请你认识认识我的朋友汉密尔顿先生，斯卡格斯先生。”
 
-"哎呀，你好呀，汉密尔顿？见到你真高兴。哎，你听着；可别叫老托马斯在这儿蒙你，把我当成什么非称'先生'不可的人物！我是斯卡格斯。在所有的朋友跟前，我都是斯卡格西。我盼着把你也算在他们中间。"
+“哎呀，你好呀，汉密尔顿？见到你真高兴。哎，你听着；可别叫老托马斯在这儿蒙你，把我当成什么非称‘先生’不可的人物！我是斯卡格斯。在所有的朋友跟前，我都是斯卡格西。我盼着把你也算在他们中间。”
 
 这是如此隆重的一个时刻，乔找不出话来回答，只好又叫了一巡酒。
 
-"那可不行，"斯卡格西说，"万万不行。我见了朋友，向来把点第一巡酒的权利留给自己。侍者，这轮我请。两位先生来点什么？"
+“那可不行，”斯卡格西说，“万万不行。我见了朋友，向来把点第一巡酒的权利留给自己。侍者，这轮我请。两位先生来点什么？”
 
 ===Original===
 
@@ -2230,11 +2301,11 @@ He went on: “You see, a lot o’ fellows say to me, ‘What do you want to go 
 
 酒上来了，斯卡格西便推心置腹地凑近身子，开了腔。
 
-"我跟你说，汉密尔顿，我这一身子里，连一盎司的偏见都没有。你信不信？"
+“我跟你说，汉密尔顿，我这一身子里，连一盎司的偏见都没有。你信不信？”
 
 乔说他信。的确，斯卡格西给人的印象是，他那份不带偏见简直咄咄逼人。
 
-他接着说："你瞧，好些人对我说：'你干吗老往那家黑鬼俱乐部跑？'他们就那么叫它——'黑鬼俱乐部'。可我对他们说：'诸位，在那家黑鬼俱乐部——随你们爱怎么叫它——我得到的灵感，比纽约任何一家更大的俱乐部都多。'这儿几家高档俱乐部常常请我入会，我从来不干。老天在上！我宁可上这儿来，同你们弟兄打成一片。再说，我喜欢有色人种。这是天性。你瞧，我父亲有一座大庄园，蓄过许多奴隶——当然无意冒犯，那不过是那时的风俗——我打记事的时候起，就同小黑娃们一块儿玩。"
+他接着说：“你瞧，好些人对我说：‘你干吗老往那家黑鬼俱乐部跑？’他们就那么叫它——‘黑鬼俱乐部’。可我对他们说：‘诸位，在那家黑鬼俱乐部——随你们爱怎么叫它——我得到的灵感，比纽约任何一家更大的俱乐部都多。’这儿几家高档俱乐部常常请我入会，我从来不干。老天在上！我宁可上这儿来，同你们弟兄打成一片。再说，我喜欢有色人种。这是天性。你瞧，我父亲有一座大庄园，蓄过许多奴隶——当然无意冒犯，那不过是那时的风俗——我打记事的时候起，就同小黑娃们一块儿玩。”
 
 ===Original===
 
@@ -2246,7 +2317,7 @@ The truth about the young reporter was that he was born and reared on a Vermont 
 
 这老一套的故事，凡是出于自愿同黑人厮混的白人，为给自己的口味找个说法，通常都要讲上一遍。
 
-这位年轻记者的实情是：他生在佛蒙特（Vermont）州的一座农场上，在那儿长大，早年的光阴全用来为一口饭挣扎。可这从来不曾烦扰过斯卡格西。他是个纪念碑式的说谎家，而他那救人的一点是：说谎的时候，他自己也心平气和地信着，所以谁也不曾受害——骗人的和受骗的一样，都是受害者。最熟识他的哥儿们常说，每逢斯卡格斯撒开一场说谎的豪饮，记录天使总得临时加雇一班文书。
+这位年轻记者的实情是：他生在佛蒙特州（Vermont）的一座农场上，在那儿长大，早年的光阴全用来为一口饭挣扎。可这从来不曾烦扰过斯卡格西。他是个纪念碑式的说谎家，而他那救人的一点是：说谎的时候，他自己也心平气和地信着，所以谁也不曾受害——骗人的和受骗的一样，都是受害者。最熟识他的哥儿们常说，每逢斯卡格斯撒开一场说谎的豪饮，记录天使总得临时加雇一班文书。
 
 ===Original===
 
@@ -2260,11 +2331,11 @@ The boy was distinctly shocked. He wasn’t sure but Thomas was jealous of the a
 
 ===Chinese===
 
-"现在瞧瞧莫迪，"他继续说，"你信不信，她出身富贵人家，如今同她跳舞的那个有色姑娘，从前是她家的使女？在这一点上她同我一模一样。绝对的没有偏见。"
+“现在瞧瞧莫迪，”他继续说，“你信不信，她出身富贵人家，如今同她跳舞的那个有色姑娘，从前是她家的使女？在这一点上她同我一模一样。绝对的没有偏见。”
 
 乔睁大了眼睛，又是惊奇又是仰慕；他不明白托马斯脸上那副忍俊不禁的神情是怎么回事，也不明白他干吗在桌子底下偷偷踢他。
 
-那位记者终于自去了，乔的引路人向他解释说，斯卡格西的话一句也信不得，里面没有一个字是真的。末了他说："莫迪是谁都知道的，那个有色姑娘是玛米·莱西（Mamie Lacey），生平没伺候过谁。斯卡格西是个好哥们儿，这不假，可他是全纽约最大的说谎家。"
+那位记者终于自去了，乔的引路人向他解释说，斯卡格西的话一句也信不得，里面没有一个字是真的。末了他说：“莫迪是谁都知道的，那个有色姑娘是玛米·莱西（Mamie Lacey），生平没伺候过谁。斯卡格西是个好哥们儿，这不假，可他是全纽约最大的说谎家。”
 
 这孩子分明是受了打击。他不敢断定，托马斯是不是嫉妒那位白人对他表示的青睐，想贬它一贬。不管怎样，人家毁了他的罗曼史，这情他是不领的。
 
@@ -2276,7 +2347,7 @@ There was a patter of applause, and a young negro came forward, and in a striden
 
 ===Chinese===
 
-十一点光景，看戏的人们开始三三两两地进来，司仪宣布开场：免费音乐会现在开始，他希望在座诸位，包括各位女士，行事都要像绅士，并且别忘了赏侍者。梅里韦瑟（Meriweather）先生这就将为诸位献上最新的一支浣熊歌，题为《回来吧，回到你宝宝身边，亲爱的》。
+十一点光景，看戏的人们开始三三两两地进来，司仪宣布开场：免费音乐会现在开始，他希望在座诸位，包括各位女士，行事都要像绅士，并且别忘了赏侍者。梅里韦瑟先生（Mr. Meriweather）这就将为诸位献上最新的一支浣熊歌，题为《回来吧，回到你宝宝身边，亲爱的》。
 
 响起一阵噼啪的掌声，一个黑皮肤青年走上前来，用杂耍场子里那种尖利的嗓门，连比带划地唱——不如说是朗诵——完这支小调。他年纪比乔大不了多少，脸上却已让放荡和污浊的世故刻出了硬壳。他把这支歌唱得俚俗淫浪，能塞进去多少暗示就塞了多少。乔把他奉为英雄。接着上场的是个矮小的棕色皮肤的家伙，蓄着一部还没长成的范戴克式短须，说话咬舌。他唱了自己写的歌，逗人发笑；至于比他自己知道或存心的还要可笑多少倍，那就不便明言了。随后，一位仿佛同那架钢琴有仇的乐师正敲出一支进行曲的头几小节，乔的注意力却被一位走进屋来的女人摄了去，从那一刻起，音乐会的其余部分他一概没有听见。就连司仪煞有介事地宣布，承蒙特别点唱，他将亲自献唱一曲《回答》——点唱的正是他自己——也没能把少年的目光从那位浅黄肤色的女神身上引开：她就坐在近旁一张桌旁，喝着不掺水的纯威士忌。
 
@@ -2290,7 +2361,7 @@ Joe, however, saw no fault in her. She was altogether lovely to him, and his del
 
 她是个娇小的姑娘，一头蓬松的黑发，五官端正。一只小巧的脚从窸窣作响的绸裙底下露出来。她是个好看的年轻女人，身段做得秀气，虽然那张脸已不复年轻；人们也不免要惋惜，以她那样的肤色，她不该一味地爱穿品红色的绸衫。
 
-然而在乔眼里，她没有一处毛病。她在他看来从头到脚都可爱，而且他认出她正是两周前他在舞台上见过的姑娘之一，这份欢喜便愈加灼人。既然如此，天底下再没有什么能叫她不在他眼中光彩夺目——连那一块块邋遢地粘在脸上的油彩不能，连她那嗜饮原封不掺的威士忌的口味也不能。他如痴如醉地凝望着她，直到托马斯转过身来看是什么引住了他，笑道："哦，是哈蒂·斯特林（Hattie Sterling）。想认识她吗？"
+然而在乔眼里，她没有一处毛病。她在他看来从头到脚都可爱，而且他认出她正是两周前他在舞台上见过的姑娘之一，这份欢喜便愈加灼人。既然如此，天底下再没有什么能叫她不在他眼中光彩夺目——连那一块块邋遢地粘在脸上的油彩不能，连她那嗜饮原封不掺的威士忌的口味也不能。他如痴如醉地凝望着她，直到托马斯转过身来看是什么引住了他，笑道：“哦，是哈蒂·斯特林（Hattie Sterling）。想认识她吗？”
 
 ===Original===
 
@@ -2306,9 +2377,9 @@ His companion went away laughing.
 
 这年轻人又一次哑口无言。恰在这时，哈蒂也注意到了他热切的注视，朝托马斯点了点头，招了招手。
 
-"走吧。"他说着站起身。
+“走吧。”他说着站起身。
 
-"嗳，她没有请我呀。"乔嚷道，又发颤又急切。
+“嗳，她没有请我呀。”乔嚷道，又发颤又急切。
 
 他的同伴笑着过去了。
 
@@ -2324,13 +2395,13 @@ Joe could hardly believe in his own good luck, and his head, which was getting a
 
 ===Chinese===
 
-"你那位年轻朋友是谁？"哈蒂问。
+“你那位年轻朋友是谁？”哈蒂问。
 
-"南方来的一个小伙子。"
+“南方来的一个小伙子。”
 
-"带他到这儿来。"
+“带他到这儿来。”
 
-乔简直不敢相信自己的好运；他的脑袋本已有点发飘，待到他的女神开口问他喝点什么，更是差点当场垮掉。他刚要推辞，她已经带着发号施令的气派吩咐侍者来一小杯"威士忌"。随后她向他讨了一支烟，一口口喷着烟，和颜悦色、软语温存地同他攀谈起来。
+乔简直不敢相信自己的好运；他的脑袋本已有点发飘，待到他的女神开口问他喝点什么，更是差点当场垮掉。他刚要推辞，她已经带着发号施令的气派吩咐侍者来一小杯“威士忌”。随后她向他讨了一支烟，一口口喷着烟，和颜悦色、软语温存地同他攀谈起来。
 
 ===Original===
 
@@ -2344,13 +2415,13 @@ The concert had long been over and the room was less crowded when Thomas saunter
 
 ===Chinese===
 
-酒端上来时，她对托马斯说："我说，老伙计，你一直殷勤得很，可是等你把你那杯小酒灌下肚，就乖乖地跑开吧。你在这儿是多余的。"
+酒端上来时，她对托马斯说：“我说，老伙计，你一直殷勤得很，可是等你把你那杯小酒灌下肚，就乖乖地跑开吧。你在这儿是多余的。”
 
-托马斯应道："嚯，这话说的。"却还是乖乖地一口灌下威士忌，退了下去；乔笑个不停，直笑得司仪站起身来，板起脸瞪他。
+托马斯应道：“嚯，这话说的。”却还是乖乖地一口灌下威士忌，退了下去；乔笑个不停，直笑得司仪站起身来，板起脸瞪他。
 
 音乐会早已收场，屋里的人也稀了，托马斯才慢悠悠地踱回这一对儿身边。
 
-"那么，晚安，"他说。"回家的路总还认得吧，汉密尔顿先生。"说着，他冲乔久久地眨了眨眼。
+“那么，晚安，”他说。“回家的路总还认得吧，汉密尔顿先生。”说着，他冲乔久久地眨了眨眼。
 
 ===Original===
 
@@ -2362,9 +2433,9 @@ The concert had long been over and the room was less crowded when Thomas saunter
 
 ===Chinese===
 
-"晚、晚安，"乔晕晕乎乎地说，"俺没事儿。晚安。"
+“晚、晚安，”乔晕晕乎乎地说，“俺没事儿。晚安。”
 
-"再来一杯威士忌。"这是哈蒂的告别辞。
+“再来一杯威士忌。”这是哈蒂的告别辞。
 
 ---
 
@@ -2392,13 +2463,14 @@ She showed no particular pleasure when her mother found the sort of place they w
 After Joe’s first night at the Banner Club he had kept his promise to Hattie Sterling and had gone often to meet her. She had taught him much, because it was to her advantage to do so. His greenness had dropped from him like a garment, but no amount of sophistication could make him deem the woman less perfect. He knew that she was much older than he, but he only took this fact as an additional sign of his prowess in having won her. He was proud of himself when he went behind the scenes at the theatre or waited for her at the stage door and bore her off under the admiring eyes of a crowd of gapers. And Hattie? She liked him in a half-contemptuous, half-amused way. He was a good-looking boy and made money enough, as she expressed it, to show her a good time, so she was willing to overlook his weakness and his callow vanity.
 
 ===Chinese===
+
 汉密尔顿太太眼见儿子在外头待的时候一天多似一天，离她和妹妹也越来越远，开始认认真真地盘问起自己来：到纽约这一步，究竟走对了没有。她若知道他那些夜晚是怎么打发、在哪里打发的，只怕更有理由怀疑这趟远行的明智。她知道，他虽说在做工，却从不往家里交一个钱；她也看得出，用不了多久，家里那一点积蓄就不够她和基蒂糊口了。想明白了这一层，她便亲自出门找活儿做。
 
-这可不是件容易事，因为不论上哪儿寻活路，寻的都是她和女儿两个人的份——琼斯太太见得越多，她越觉得不宜把姑娘搁在这种女人的熏染底下。汉密尔顿太太不是个眼光锐利的女人，却有做母亲的直觉，她看出了女儿身上一种细微的变化。起初姑娘只是怅惘，接着便烦躁、忤逆起来。她抱怨乔终日在外逍遥，自己却得像囚徒似的关在屋里。她已丢开先前那份端庄自持，有一个晚上竟两回坐托马斯的车出去兜风；可那位先生发请帖从来想不到捎上母亲一份，汉密尔顿太太便定下不许女儿再去，转而求乔偶尔带妹妹出去走走。他先是推三阻四——城里学到手的诸般本事里，如今又添了一样：对家中女眷的一副精致蔑视。不过他终究还是应了，带基特去了一次戏园子，兜了一次风。每回一出家门，他就把基特扔给托马斯照管，自去寻他亲爱的哈蒂，或是等他亲爱的哈蒂。这些母亲全不知情，基特也不告诉她。周围那种虚浮生活的速效毒药，已经开始侵蚀她的性子。她变得遮遮掩掩、鬼鬼祟祟。头一晚在戏园子里，她一时兴起吐露的那点天真的向往，如今在她心里长成了一桩实实在在的野心；她丢下自己会唱的那些朴素老歌，练起舞台点名要的那种恶俗的黑鬼小调来。
+这可不是件容易事，因为不论上哪儿寻活路，寻的都是她和女儿两个人的份——琼斯太太见得越多，她越觉得不宜把姑娘搁在这种女人的熏染底下。汉密尔顿太太不是个眼光锐利的女人，却有做母亲的直觉，她看出了女儿身上一种细微的变化。起初姑娘只是怅惘，接着便烦躁、忤逆起来。她抱怨乔终日在外逍遥，自己却得像囚徒似的关在屋里。她已丢开先前那份端庄自持，有两回在晚上同托马斯坐车出去兜风；可那位先生发请帖从来想不到捎上母亲一份，汉密尔顿太太便定下不许女儿再去，转而求乔偶尔带妹妹出去走走。他先是推三阻四——城里学到手的诸般本事里，如今又添了一样：对家中女眷的一副精致蔑视。不过他终究还是应了，带基特去了一次戏园子，兜了一次风。每回一出家门，他就把基特扔给托马斯照管，自去寻他亲爱的哈蒂，或是等他亲爱的哈蒂。这些母亲全不知情，基特也不告诉她。周围那种虚浮生活的速效毒药，已经开始侵蚀她的性子。她变得遮遮掩掩、鬼鬼祟祟。头一晚在戏园子里，她一时兴起吐露的那点天真的向往，如今在她心里长成了一桩实实在在的野心；她丢下自己会唱的那些朴素老歌，练起舞台点名要的那种恶俗的黑鬼小调来。
 
 母亲找到了她们想要的那种活计时，她也未见得多么欢喜，只憋着一肚子闷气跟她一起上工。汉密尔顿太太怎么也想不透，多少个夜里，她为这颗心尖上的孩子的变化哭泣祈祷。有几回，她觉得再没有什么可奔可斗的了。狱中的贝里来信越来越稀。他正沉入他那种死水一般的日常。她写给他的信也少了。逼孩子们写信更是难上加难。他们嫌麻烦，她自己又不识字。就这样，在随后的几个星期、几个月里，她同儿女、同丈夫、同她毕生信守的一切规矩，越漂越远了。
 
-乔在旗帜俱乐部（the Banner Club）过了头一个夜晚之后，倒不曾失信于哈蒂·斯特林（Hattie Sterling），时常去会她。她教了他许多东西，因为这样于她有利。他那身乡下气像件衣裳似的从身上褪了下去，可无论沾染上多少世故，也不能叫他把这女人看低半分。他知道她比自己大得多，却只把这一点当作自己本事加一层的凭证——赢得这样一个女人，正见得他的手段。他去戏院后台，或在舞台门口候着她，在一群看客艳羡的目光底下把她带走，这时候他心里得意非凡。那么哈蒂呢？她喜欢他，一半瞧不上，一半觉着好玩。用她自己的话说，这是个漂亮小伙子，挣的钱也够带她寻欢作乐，所以他的软弱、他那乳臭未干的虚荣，她都愿意不计较。
+乔在旗帜报俱乐部过了头一个夜晚之后，倒不曾失信于哈蒂·斯特林，时常去会她。她教了他许多东西，因为这样于她有利。他那身乡下气像件衣裳似的从身上褪了下去，可无论沾染上多少世故，也不能叫他把这女人看低半分。他知道她比自己大得多，却只把这一点当作自己本事加一层的凭证——赢得这样一个女人，正见得他的手段。他去戏院后台，或在舞台门口候着她，在一群看客艳羡的目光底下把她带走，这时候他心里得意非凡。那么哈蒂呢？她喜欢他，一半瞧不上，一半觉着好玩。用她自己的话说，这是个漂亮小伙子，挣的钱也够带她寻欢作乐，所以他的软弱、他那乳臭未干的虚荣，她都愿意不计较。
 
 ===Original===
 “Look here,” she said to him one day, “I guess you’ll have to be moving. There’s a young lady been inquiring for you today, and I won’t stand for that.”
@@ -2412,6 +2484,7 @@ He looked at her, startled for a moment, until he saw the laughter in her eyes. 
 “It’s a girl named Minty Brown from your home.”
 
 ===Chinese===
+
 “听着，”有一天她对他说，“我看你该挪挪窝了。今天有位年轻小姐来打听你，这种事我可不依。”
 
 他望着她，怔了一瞬，直到瞧见她眼里的笑意。他一把搂住她吻她。“你这是逗我呢？”他说。
@@ -2420,7 +2493,7 @@ He looked at her, startled for a moment, until he saw the laughter in her eyes. 
 
 “是谁？”
 
-“一个叫明蒂·布朗（Minty Brown）的姑娘，你们老家来的。”
+“一个叫明蒂·布朗的姑娘，你们老家来的。”
 
 ===Original===
 His face turned brick-red with fear and shame. “Minty Brown!” he stammered.
@@ -2650,13 +2723,14 @@ Then her mother raised her head and almost screamed, “My Gawd, not you, Kit!�
 Joe took his clothes to a lodging house that he knew of, and then went to the club to drink himself up to the point of going to see Hattie after the show.
 
 ===Chinese===
+
 乔赶紧出了这个家。他没跟基特说话，也没看母亲一眼。他觉得自己像条癞皮狗，因为他心底深处明白，他一直在等一个由头，好走出这一步。
 
 他砰的一声摔上门，母亲扑到基特身边，把眼泪同女儿的眼泪流在了一处。可基特不抬头。
 
 “如今就剩你一个人了，基特。”姑娘不吭声，只在一阵阵抽噎里发着抖。
 
-母亲猛地抬起头，几乎尖叫出来：“我的上帝，别连你也是，基蒂！”姑娘站起来，随即昏倒在母亲怀里。
+母亲猛地抬起头，几乎尖叫出来：“我的上帝，别连你也是，基特！”姑娘站起来，随即昏倒在母亲怀里。
 
 乔抱着衣裳，投宿到一家他知道的公寓去，然后上俱乐部，一杯一杯地把自己灌到那份上——散了戏，好去见哈蒂。
 
@@ -2680,7 +2754,8 @@ Joe’s mind was filled with bitter thoughts. How long had he been away from hom
 What would Thomas say when he heard it? What would the other fellows think? And Hattie? It was plain that she would never notice him again. He had no doubt but that the malice of Minty Brown would prompt her to seek out all of his friends and make the story known. Why had he not tried to placate her by disavowing sympathy with his mother? He would have had no compunction about doing so, but he had thought of it too late. He sat brooding over his trouble until the bartender called with respectful sarcasm to ask if he wanted to lease the glass he had.
 
 ===Chinese===
-到了旗帜俱乐部，他独自拣了个座，要了杯鸡尾酒，阴沉沉地瞪着另外几个碰巧进门的落单会员。人不多，一屋子人都染上了不搭腔的病。人们散坐在各张桌子旁，全不理会酒保；酒保压着嗓子咒他们，怨他们不肯“凑成堆儿”。
+
+到了旗帜报俱乐部，他独自拣了个座，要了杯鸡尾酒，阴沉沉地瞪着另外几个碰巧进门的落单会员。人不多，一屋子人都染上了不搭腔的病。人们散坐在各张桌子旁，全不理会酒保；酒保压着嗓子咒他们，怨他们不肯“凑成堆儿”。
 
 乔满脑子苦涩的念头。离家多久了？他问自己。快一年了。在纽约差不多过了一年，他终于混成了他朝思暮想的东西——这纸醉金迷生活的一份子——如今一转眼的工夫，一个老太婆的犟劲儿，就把他垒起来的一切全毁了。
 
@@ -2724,6 +2799,7 @@ Joe started and gave a gasp of horror.
 “Oh, yes, but it was done with a very good rope and by the best citizens of Texas, so it seems that I really ought to be very grateful to them for the distinction they conferred upon my family, but I am not. I am ungratefully sad. A man must be very high or very low to take the sensible view of life that keeps him from being sad. I must confess that I have aspired to the depths without ever being fully able to reach them.”
 
 ===Chinese===
+
 “那就倒出来吧。什么事？没闯什么祸吧？”
 
 乔起了个念头：把实情原原本本告诉这个人，到底出了什么事，也好给心口松松绑。他一时冲动，果真说了。若说他指望从“忧伤”那里得到什么，那他失望了——从头讲到尾，那人脸上连一块肌肉都没动。
@@ -2732,7 +2808,7 @@ Joe started and gave a gasp of horror.
 
 乔一激灵，惊得倒抽一口气。
 
-“哦，是真的，不过用的是一条上好的绳子，动手的又是得克萨斯最体面的公民们。照理说，他们赏给我家的这份殊荣，我实在该感激不尽，可我不。我不识好歹地忧伤着。一个人要么站得极高，要么跌得极低，才能拿出那份叫他伤不起心的通达人生观。我必须招认：我向深渊攀过，只是始终没能完全够着。
+“哦，是真的，不过用的是一条上好的绳子，动手的又是得克萨斯最体面的公民们。照理说，他们赏给我家的这份殊荣，我实在该感激不尽，可我不。我不识好歹地忧伤着。一个人要么站得极高，要么跌得极低，才能拿出那份叫他伤不起心的通达人生观。我必须招认：我向深渊攀过，只是始终没能完全够着。”
 
 ===Original===
 “Now look around a bit. See that little girl over there? That’s Viola. Two years ago she wrenched up an iron stool from the floor of a lunchroom, and killed another woman with it. She’s nineteen—just about your age, by the way. Well, she had friends with a certain amount of pull. She got out of it, and no one thinks the worse of Viola. You see, Hamilton, in this life we are all suffering from fever, and no one edges away from the other because he finds him a little warm. It’s dangerous when you’re not used to it; but once you go through the parching process, you become inoculated against further contagion. Now, there’s Barney over there, as decent a fellow as I know; but he has been indicted twice for pocket-picking. A half-dozen fellows whom you meet here every night have killed their man. Others have done worse things for which you respect them less. Poor Wallace, who is just coming in, and who looks like a jaunty ragpicker, came here about six months ago with about two thousand dollars, the proceeds from the sale of a house his father had left him. He’ll sleep in one of the club chairs tonight, and not from choice. He spent his two thousand learning. But, after all, it was a good investment. It was like buying an annuity. He begins to know already how to live on others as they have lived on him. The plucked bird’s beak is sharpened for other’s feathers. From now on Wallace will live, eat, drink, and sleep at the expense of others, and will forget to mourn his lost money. He will go on this way until, broken and useless, the poorhouse or the potter’s field gets him. Oh, it’s a fine, rich life, my lad. I know you’ll like it. I said you would the first time I saw you. It has plenty of stir in it, and a man never gets lonesome. Only the rich are lonesome. It’s only the independent who depend upon others.”
@@ -2872,9 +2948,10 @@ His heart seemed to stand still. She did know, then.
 When they reached the Banner, they found Minty still there. She tried on the two the same tactics that she had employed so successfully upon Joe alone. She nudged her companion and tittered. But she had another person to deal with. Hattie Sterling stared at her coldly and indifferently, and passed on by her to a seat. Joe proceeded to order supper and other things in the nonchalant way that the woman had enjoined upon him. Minty began to feel distinctly uncomfortable, but it was her business not to be beaten. She laughed outright. Hattie did not seem to hear her. She was beckoning Sadness to her side. He came and sat down.
 
 ===Chinese===
+
 “哦，我就是普普通通的哈蒂·斯特林，一个不扔朋友的人。走，吃点东西去。那玩意儿要是还在俱乐部，咱们就上那儿去，让她瞧瞧她那番话到底值几个钱。她当自己是全局输赢的庄家，可我能把她点出来，再让她明白，她连一二三都数不上。”
 
-两人到旗帜俱乐部时，明蒂果然还在。对付乔一个人时那一套战术大获全胜，如今她照方抓药，对这两人也来了一下：胳膊肘捅捅同伴，嗤嗤一笑。可这回她碰上的是另一个人。哈蒂·斯特林冷冷淡淡地盯了她一眼，从她身边径直走过去落了座。乔照那女人嘱咐他的那副漫不经心的做派，点起夜宵和旁的东西来。明蒂开始明明白白地不自在了，可她的行当就是不能认输。她干脆笑出了声。哈蒂像没听见，正朝“忧伤”招手，叫他到身边来。他过来坐下了。
+两人到旗帜报俱乐部时，明蒂果然还在。对付乔一个人时那一套战术大获全胜，如今她照方抓药，对这两人也来了一下：胳膊肘捅捅同伴，嗤嗤一笑。可这回她碰上的是另一个人。哈蒂·斯特林冷冷淡淡地盯了她一眼，从她身边径直走过去落了座。乔照那女人嘱咐他的那副漫不经心的做派，点起夜宵和旁的东西来。明蒂开始明明白白地不自在了，可她的行当就是不能认输。她干脆笑出了声。哈蒂像没听见，正朝“忧伤”招手，叫他到身边来。他过来坐下了。
 
 ## XII “All the World’s a Stage” / 十二 “全世界是一座舞台”
 
@@ -3024,17 +3101,18 @@ Kit hung her head.
 “Well, ef you have to, I’d ruther see you daid any day. Oh, Kit, my little gal, don’t do it, don’t do it. Don’t you go down lak yo’ brothah Joe. Joe’s gone.”
 
 ===Chinese===
-基蒂揣着一路欢天喜地飞回家，要把自己的大好前程告诉母亲。她闯进屋子就嚷：“哦，妈，妈，哈蒂小姐说我能登台演戏呢。这不是天大的好事吗？”
+
+基特揣着一路欢天喜地飞回家，要把自己的大好前程告诉母亲。她闯进屋子就嚷：“哦，妈，妈，哈蒂小姐说我能登台演戏呢。这不是天大的好事吗？”
 
 母亲的回应却没有她指望的那份热乎。
 
 “我不知道这有什么好的。照我看，那些戏子里头的人成不了什么气候。那些姑娘家那样抛头露面，我看真是糟透了。你也要穿成那天晚上咱们看见的那副打扮吗？”
 
-基蒂低下了头。
+基特低下了头。
 
 “恐怕免不了。”
 
-“唉，要是免不了，那我宁愿哪天看见你死了拉倒。哦，基蒂，我的小闺女，别去，别去。你可不能跟着你哥哥乔那条道往下滑。乔已经完了。”
+“唉，要是免不了，那我宁愿哪天看见你死了拉倒。哦，基特，我的小闺女，别去，别去。你可不能跟着你哥哥乔那条道往下滑。乔已经完了。”
 
 ===Original===
 “Why, ma, you don’t understand. Joe’s somebody now. You ought to’ve heard how Miss Hattie talked about him. She said he’s been her friend for a long while.”
@@ -3050,13 +3128,14 @@ Kit hung her head.
 “I do’ want no sich help. I’d ruther starve.”
 
 ===Chinese===
+
 “哎呀，妈，您不明白。乔如今是有身份的人了。您真该听听哈蒂小姐怎么夸他。她说他做她的朋友都好久了。”
 
-“她的朋友，哼，他自己的仇人。你可别学那个女人的样，基蒂。她毁了乔，这会儿又盯上你了。”
+“她的朋友，哼，他自己的仇人。你可别学那个女人的样，基特。她毁了乔，这会儿又盯上你了。”
 
 “可如今这地方的人，个个都觉得唱戏的是体面人。”
 
-“兴许是我老脑筋，可一个女人家像那些姑娘那样亮出自己，我就没法信她的贵妇体统。哦，基蒂，别去。你还没看够吗？你吃的亏还不够教你离这班人远点儿？他们一心只想把你拖下水，等你叫人拖进泥里，再笑话你。”
+“兴许是我老脑筋，可一个女人家像那些姑娘那样亮出自己，我就没法信她的贵妇体统。哦，基特，别去。你还没看够吗？你吃的亏还不够教你离这班人远点儿？他们一心只想把你拖下水，等你叫人拖进泥里，再笑话你。”
 
 “您可不能这么想，妈。我做这个是为了帮您。”
 
@@ -3072,9 +3151,10 @@ The mother looked up to see just what effect her plea would have on her daughter
 “You want me to ma’y him an’ desert yo’ po’ pa?”
 
 ===Chinese===
-基蒂没回嘴，可那副神气寸步不让。
 
-“基蒂，”母亲接着说，“有件事我从没告诉过你，现在要说了。咱们没搬来这儿之前，吉布森先生（Mr. Gibson）常到琼斯太太家来看我，他跟我提说过好些事。”她迟疑了一下。“他说，我跟我那可怜的丈夫压根儿算不得夫妻；判了大牢就跟离了婚是一回事；万一贝里能活着出来，咱们还得重新办一回婚事。这我倒不介意，基蒂。可他又说，照贝里那个年纪，活着出来的指望不大；这么着，我就得孤零零一个人熬着这些年头，等老了，身边连个照应的人都没有。他要我嫁给他，基蒂。基蒂，我爱你爹；他是我唯一的人。可乔已经完了，你要是也走了，当着上帝我起誓，我就答应汤姆·吉布森。”
+基特没回嘴，可那副神气寸步不让。
+
+“基特，”母亲接着说，“有件事我从没告诉过你，现在要说了。咱们没搬来这儿之前，吉布森先生（Mr. Gibson）常到琼斯太太家来看我，他跟我提说过好些事。”她迟疑了一下。“他说，我跟我那可怜的丈夫压根儿算不得夫妻；判了大牢就跟离了婚是一回事；万一贝里能活着出来，咱们还得重新办一回婚事。这我倒不介意，基特。可他又说，照贝里那个年纪，活着出来的指望不大；这么着，我就得孤零零一个人熬着这些年头，等老了，身边连个照应的人都没有。他要我嫁给他，基特。基特，我爱你爹；他是我唯一的人。可乔已经完了，你要是也走了，当着上帝我起誓，我就答应汤姆·吉布森。”
 
 母亲抬起眼，要看她这一番恳求在女儿身上究竟起了什么效用。她盼着自己说的话能达到目的。可姑娘正对着镜子系领带，这时转过身来，满脸放光。“哎呀，那敢情好。他是那么好的一个人，跑马场上的人差不多回回都有钱。妈，您干嘛不嫁给他呢？那样我就放心您有个着落了，剧团出城巡演的时候，您也不至于一个人冷清。”
 
@@ -3088,11 +3168,12 @@ Her mother dropped her head in her hands. “All right,” she said, “I’ll d
 Kit stood looking after her, fear and grief in her eyes. “Poor ma,” she said, “an’ poor pa. But I know, an’ I know it’s for the best.”
 
 ===Chinese===
+
 “我看他说得在理，妈。咱们怕是再也见不着爹了，您总得有个打算。如今您得为您自己活了。”
 
 母亲把头埋进手里。“好吧，”她说，“我依你；我嫁他。反正一双儿女走的道，我也跟着走吧。可怜的贝里，可怜的贝里。万一你真有出来的一天，上帝啊，求你给他担受的力气，去受他撞见的那一切吧。”汉密尔顿太太站起身，摇摇晃晃出了屋子，仿佛她料想中的那个晚年，已经提前落到了她身上。
 
-基蒂站在原地望着她的背影，眼里又是害怕又是伤心。“可怜的妈，”她说，“还有可怜的爸。可我心里有数，我知道这样是最好的。”
+基特站在原地望着她的背影，眼里又是害怕又是伤心。“可怜的妈，”她说，“还有可怜的爸。可我心里有数，我知道这样是最好的。”
 
 ===Original===
 On the next morning she was up early and practising hard for her interview with the managing star of “Martin’s Blackbirds.”
@@ -3140,13 +3221,14 @@ He disappeared behind a screen, whence he emerged arrayed, or only half arrayed,
 “Now, now,” he would shout, “the left foot on that beat. Bah, bah, stop! You walk like a lot of tin soldiers. Are your joints rusty? Do you want oil? Look here, Taylor, if I didn’t know you, I’d take you for a truck. Pick up your feet, open your mouths, and move, move, move! Oh!” and he would drop his head in despair. “And to think that I’ve got to do something with these things in two weeks—two weeks!” Then he would turn to them again with a sudden reaccession of eagerness. “Now, at it again, at it again! Hold that note, hold it! Now whirl, and on the left foot. Stop that music, stop it! Miss Coster, you’ll learn that step in about a thousand years, and I’ve got nine hundred and ninety-nine years and fifty weeks less time than that to spare. Come here and try that step with me. Don’t be afraid to move. Step like a chicken on a hot griddle!” And some blushing girl would come forward and go through the step alone before all the rest.
 
 ===Chinese===
+
 “哟，别一口把人家脑袋咬下来。这是我一个妹子，想来谋个位置。”哈蒂说。全团只有她敢惹马丁。
 
 “哼。叫她等着。这会儿我没工夫听谁唱。头一场合唱的都给我站好队，趁我换排练衫的工夫。”
 
 他消失在一架屏风后头，再出来时穿上了——或者说只穿了一半——一件厚实的吸汗衫和一条薄毛裤。跟着活儿就开工了。这人不知疲倦，像精力的化身。台上每个角落他同时都在：领着合唱队，示范舞步，把哪个笨手笨脚的姑娘拧出个形来，吼叫，比划，骂琴师。
 
-“喂，喂！”他会吼，“左脚踩那个拍子。呸，呸，停！你们走得像一排锡兵。关节生锈了？要上油吗？听着，泰勒，要不是认得你，我还当你是辆卡车。抬起草脚，张开嘴，动起来，动起来，动起来！哦！”说到绝望处，他一垂脑袋。“想想吧，两个星期，我得拿这些东西排出个名堂来——两个星期！”转脸他又劲头猛地窜上来，冲着众人：“来，再来一遍，再来一遍！那个音拖住，拖住！转，左脚！音乐停下，停！科斯特小姐，你这个舞步得学上一千年，可我只剩九百九十九年零五十个星期不到的工夫。过来，跟我走一遍这个步子。别怕动。迈步要像烫铁板上的小鸡！”于是总有个红着脸的姑娘走到前头，当着全队的面一个人走完那个舞步。
+“喂，喂！”他会吼，“左脚踩那个拍子。呸，呸，停！你们走得像一排锡兵。关节生锈了？要上油吗？听着，泰勒，要不是认得你，我还当你是辆卡车。抬起脚来，张开嘴，动起来，动起来，动起来！哦！”说到绝望处，他一垂脑袋。“想想吧，两个星期，我得拿这些东西排出个名堂来——两个星期！”转脸他又劲头猛地窜上来，冲着众人：“来，再来一遍，再来一遍！那个音拖住，拖住！转，左脚！音乐停下，停！科斯特小姐，你这个舞步得学上一千年，可我只剩九百九十九年零五十个星期不到的工夫。过来，跟我走一遍这个步子。别怕动。迈步要像烫铁板上的小鸡！”于是总有个红着脸的姑娘走到前头，当着全队的面一个人走完那个舞步。
 
 ===Original===
 Kitty contemplated the scene with a mind equally divided between fear and anger. What should she do if he should so speak to her? Like the others, no doubt, smile sheepishly and obey him. But she did not like to believe it. She felt that the independence which she had known from babyhood would assert itself, and that she would talk back to him, even as Hattie Sterling did. She felt scared and discouraged, but every now and then her friend smiled encouragingly upon her across the ranks of moving singers.
@@ -3250,11 +3332,12 @@ The two had frequent questions to answer as to Frank’s doing and prospects, an
 Between Maurice and his brother no word of the guilty servant ever passed. They each avoided it as an unpleasant subject. Frank had never asked and his brother had never proffered aught of the outcome of the case.
 
 ===Chinese===
+
 贝里·汉密尔顿被捕一年之后——也正是在纽约向他一家人展现出许许多多新奇光景的当口——奥克利家这边的事态，却看不出几多变化。莫里斯·奥克利对仆人的疑心或许重了一分，对他们的脾气也就更躁了些。奥克利太太还是那个百依百顺的女人，对丈夫的智慧与判断怀着无限的信任。两人心安理得地各过各的日子，喝他们的酒，做他们的祷告，只盼着弟弟弗兰克那五年早早过去。他不时来信，语调从不十分欢快，字里行间却始终吐露着对他们最深的爱与感激。
 
 做哥哥的从这些书信的语调里，找到了深可庆幸的理由。
 
-"弗兰克沉下心做事了，"他会兴高采烈地喊，"他已经熬过了少年人那阵轻飘飘的热劲。啊，莱斯利，一个男人开始认真起来，才开始成个人物。"而她唯一的回答总是："我不知道，莫里斯，克莱尔·莱辛等得到他吗？"
+“弗兰克沉下心做事了，”他会兴高采烈地喊，“他已经熬过了少年人那阵轻飘飘的热劲。啊，莱斯利，一个男人开始认真起来，才开始成个人物。”而她唯一的回答总是：“我不知道，莫里斯，克莱尔·莱辛等得到他吗？”
 
 两人时常要回答旁人关于弗兰克行止与前途的问询，他们总能讲出他的种种光彩来，哪怕他的来信并没有给他们这样的凭据。对他的爱使他们把字里行间读出许多名堂，而读出来的全是好事。
 
@@ -3270,11 +3353,12 @@ Mrs. Oakley had once suggested it. “Brother ought to know,” she said, “tha
 Their hearts were still steadfastly fixed upon the union of this younger brother with Claire Lessing. She had lately come into a fortune, and there was nothing now to prevent it. They would have written Frank to urge it, but they both believed that to try to woo him away from his art was but to make him more wayward. That any woman could have power enough to take him away from this jealous mistress they very much doubted. But they could hope, and hope made them eager to open every letter that bore the French postmark. Always it might contain news that he was coming home, or that he had made a great success, or, better, some inquiry after Claire. A long time they had waited, but found no such tidings in the letters from Paris.
 
 ===Chinese===
-奥克利太太有一回提起过这事。"弟弟应该知道，"她说，"贝里正在受到应得的惩办。"
 
-"万万不可，"丈夫答道，"你知道那只会伤他。他决不能知道，真到了非说不可的地步，也由我亲口告诉他。"
+奥克利太太有一回提起过这事。“弟弟应该知道，”她说，“贝里正在受到应得的惩办。”
 
-"你说得对，莫里斯，你一向说得对。咱们得护着弗兰克，别让这事伤了他。可怜的人！他那副软心肠。"
+“万万不可，”丈夫答道，“你知道那只会伤他。他决不能知道，真到了非说不可的地步，也由我亲口告诉他。”
+
+“你说得对，莫里斯，你一向说得对。咱们得护着弗兰克，别让这事伤了他。可怜的人！他那副软心肠。”
 
 两人的心仍旧死死系在这位弟弟与克莱尔·莱辛的结合上。她新近继承了一笔财产，如今再没有什么能拦住这桩婚事了。他们本想写信去劝弗兰克，可两人都相信，想把他从艺术身边诱开，只会让他更加任性。至于哪个女人能有足够的魔力，把他从这位善妒的情妇身边夺走，他们是很怀疑的。但他们可以指望，这份指望让他们急不可待地拆开每一封盖着法国邮戳的来信。说不定哪一封里就装着他要回家的消息，或是他大获成功的消息，再好不过的，是问候克莱尔的只言片语。他们等了很久很久，却始终没有在巴黎的来信里盼到这样的音讯。
 
@@ -3286,7 +3370,8 @@ He smiled as he weighed it in his hand and caressed it. Mrs. Oakley was out shop
 It was such a large, interesting-looking package. What might it not contain? It simply reeked of possibilities. Had anyone banteringly told Maurice Oakley that he had such a deep vein of sentiment, he would have denied it with scorn and laughter. But here he found himself sitting with the letter in his hand and weaving stories as to its contents.
 
 ===Chinese===
-终于有一天，莫里斯·奥克利正坐在书房里，仆人送来一封信，分量和模样都比他迄今收到的任何一封厚实。他看邮戳时，眼里闪出喜光。"弗兰克的信，"他喜滋滋地说，"还是封要紧的信，我敢打赌。"
+
+终于有一天，莫里斯·奥克利正坐在书房里，仆人送来一封信，分量和模样都比他迄今收到的任何一封厚实。他看邮戳时，眼里闪出喜光。“弗兰克的信，”他喜滋滋地说，“还是封要紧的信，我敢打赌。”
 
 他把信放在手心里掂着、抚弄着，面带微笑。奥克利太太出门购物去了，他知道她盼信盼得多么殷切，便犹豫着要不要在她回来之前拆开封口。他按捺住天性的渴望，把那只厚厚的信封搁在书桌上。可是猜度信中内容的乐趣，他舍不得不享受。
 
@@ -3298,9 +3383,10 @@ First, now, it might be a notice that Frank had received the badge of the Legion
 “My fancies go on and conquer the world for my brother,” he muttered. “He will follow their flight one day and do it himself.”
 
 ===Chinese===
+
 首先，比方说吧，它或许是通报弗兰克荣获了荣誉军团勋章（Legion of Honour）。不，不，这太大了，他出声笑起自己的痴来，可紧接着又带着几分羞惭，纳闷自己方才笑什么——说到底，他当真相信有什么事对弟弟来说太大了不成？那么，好歹让他从低处起头。譬如就说，信里讲的是一幅大画完工并且售出了。弗兰克卖过小幅的。有这样的消息他会高兴，因为弟弟几次来信，说的都是正在做着的事，还从没说过一件做成了的事。再不然，更好一些，就说信里讲的是某幅早已完成、只因艺术家的骄傲与忐忑而从未提起的画，如今大放异彩，得了它应得的成功。这听着像样，似乎也全然不出可能性的边界。这是一幅诱人的图景。他简直已经看见那幅画了。那是一幕取自生活的场景，细节真实到纤毫毕现，其中却又有一点灵性的东西，使它超脱了对庸常的单纯摹写。在沙龙（the Salon）画展上，它会被挂上视平线，人们站在画前赞叹笔力，打听画家是谁。他调动起旧日阅读的记忆。他仿佛看见弗兰克——或是不自知其伟力，或是谦虚得不肯承认——隐姓埋名地站在围着画作的人群当中，一面盼着、一面怕着他们的褒贬。听见赞美的话时，他看见光彩跃进弟弟的眼睛。被迫承认自己就是这幅画的作者时，他看见他瘦窄的肩膀挺了起来。然后，巴黎的橱窗挂满了他的肖像。报上满纸称颂，勇武的男人们和美丽的女人们聚会向他致敬。美丽的女人们，是啊，而弗兰克会把她们统统看在眼里，从她们身上照见的，不过是一个女人光彩的十分之一——那个女人，便是克莱尔·莱辛。他惊醒过来，又笑了，一面轻轻敲着那只有魔力的信封。
 
-"我的痴想替弟弟一路打头阵，把天下都征服了，"他喃喃自语，"总有一天，他会追着它们的航迹飞，亲手做到这一切。"
+“我的痴想替弟弟一路打头阵，把天下都征服了，”他喃喃自语，“总有一天，他会追着它们的航迹飞，亲手做到这一切。”
 
 ===Original===
 The letter drew his eyes back to it. It seemed to invite him, to beg him even. “No, I will not do it; I will wait until Leslie comes. She will be as glad to hear the good news as I am.”
@@ -3312,13 +3398,14 @@ He turned to look at a picture painted by Frank which hung over the mantel. He d
 “Surely,” he said, “this new picture cannot be greater than that, though it shall hang where kings can see it and this only graces the library of my poor house. It has the feeling of a woman’s soul with the strength of a man’s heart. When Frank and Claire marry, I shall give it back to them. It is too great a treasure for a clod like me. Heigh-ho, why will women be so long a-shopping?”
 
 ===Chinese===
-那封信又把他的眼睛拽了回去。它像是在邀他，简直是在求他。"不，我不干；我要等莱斯利回来。听到这好消息，她会跟我一样高兴的。"
+
+那封信又把他的眼睛拽了回去。它像是在邀他，简直是在求他。“不，我不干；我要等莱斯利回来。听到这好消息，她会跟我一样高兴的。”
 
 他的梦正在他心里渐渐化作真形，凡是他愿意信的，他都已经信了。
 
 他转过身去，端详弗兰克画的一幅画，它挂在壁炉上方。他深情地流连其上，从里头看出天才的笔触。
 
-"当然喽，"他说，"这幅新画总不至于比那一幅更了不起，尽管它将挂得连国王都看得见，而这一幅，不过给我寒素的书房添些雅趣。它有女人灵魂的情致，兼有男人心肠的刚健。等弗兰克和克莱尔成了亲，我就把它还给他们。对像我这样一块顽石来说，它是太贵重的宝贝了。哎呀，女人家买趟东西，怎么去这么半天？"
+“当然喽，”他说，“这幅新画总不至于比那一幅更了不起，尽管它将挂得连国王都看得见，而这一幅，不过给我寒素的书房添些雅趣。它有女人灵魂的情致，兼有男人心肠的刚健。等弗兰克和克莱尔成了亲，我就把它还给他们。对像我这样一块顽石来说，它是太贵重的宝贝了。哎呀，女人家买趟东西，怎么去这么半天？”
 
 ===Original===
 He glanced again at the letter, and his hand went out involuntarily towards it. He fondled it, smiling.
@@ -3328,9 +3415,10 @@ He glanced again at the letter, and his hand went out involuntarily towards it. 
 He essayed to be playful, but he knew that he was trying to make a compromise with himself because his eagerness grew stronger than his gallantry. He laid the letter down and picked it up again. He studied the postmark over and over. He got up and walked to the window and back again, and then began fumbling in his pockets for his knife. No, he did not want it; yes, he did. He would just cut the envelope and make believe he had read it to pique his wife; but he would not read it. Yes, that was it. He found the knife and slit the paper. His fingers trembled as he touched the sheets that protruded. Why would not Leslie come? Did she not know that he was waiting for her? She ought to have known that there was a letter from Paris today, for it had been a month since they had had one.
 
 ===Chinese===
+
 他又瞟了那封信一眼，手不由自主地朝它伸了过去。他微笑着抚弄它。
 
-"啊，莱斯利夫人，我倒有心把它拆了，罚你耽搁这么久。"
+“啊，莱斯利夫人，我倒有心把它拆了，罚你耽搁这么久。”
 
 他试着打趣，可他心里明白，这是在跟自己讨价还价，因为他的急切已经压过了他的殷勤风度。他把信放下，又拿起来。他把邮戳翻来覆去地端详。他站起身，走到窗边又走回来，接着开始在口袋里摸索小刀。不，他不要它；要，他要。他只想割开信封，装作已经读过的样子，好逗一逗妻子；但他不会读它。对，就这么办。他找到小刀，割开了封皮。手指碰到露出来的那几页信纸时，微微发起颤来。莱斯利怎么还不回来？她难道不知道他在等她？她本该料到今天会有巴黎的来信，他们已经整整一个月没收到信了。
 
@@ -3342,7 +3430,8 @@ A carriage rolled up the driveway and he dropped the letter guiltily, as if it w
 He went back to the letter. Well, it was his. Leslie had forfeited her right to see it as soon as he. It might be mean, but it was not dishonest. No, he would not read it now, but he would take it out and show her that he had exercised his self-control in spite of her shortcomings. He laid it on the desk once more. It leered at him. He might just open the sheets enough to see the lines that began it, and read no further. Yes, he would do that. Leslie could not feel hurt at such a little thing.
 
 ===Chinese===
-门外响起脚步声。他一跃而起，喊道："我等你等了好久啦！"开门进来的却是个仆人，来传话的。奥克利没好气地把他打发走了。自己有个弟弟在巴黎当艺术家，弟弟的信还在手里没读，他还要下大陆饭店去干什么，跟一帮脑子一锅粥的蠢货喝酒谈政治？他的耐性和脾气都快耗光了。莱斯利粗心，没心肝。她该回来了；他等得不耐烦了。
+
+门外响起脚步声。他一跃而起，喊道：“我等你等了好久啦！”开门进来的却是个仆人，来传话的。奥克利没好气地把他打发走了。自己有个弟弟在巴黎当艺术家，弟弟的信还在手里没读，他还要下大陆饭店去干什么，跟一帮脑子一锅粥的蠢货喝酒谈政治？他的耐性和脾气都快耗光了。莱斯利粗心，没心肝。她该回来了；他等得不耐烦了。
 
 一辆马车辚辚驶上车道，他心虚地把信丢下，仿佛那不是他自己的。他只打算说，自己等得不耐烦了，就动手读了。可来的不过是戴维斯太太（Mrs. Davis）的听差，给莱斯利留一张便条，说件慈善的事。
 
@@ -3358,9 +3447,10 @@ He lay on the floor staring up at the ceiling, the letter clutched in his hands.
 The letter was in Frank’s neat hand, a little shaken, perhaps, by nervousness.
 
 ===Chinese===
-第一行只有"亲爱的哥哥"。"亲爱的哥哥"！何不再看第二行？第二行总装不下更多东西。可第二行扣住了他，接着第三行、第四行，他一路读下去，此刻早把莱斯利会怎么想、怎么感觉忘在了脑后，脸上的红光——那愉快的焦灼——褪成了悲戚与惊怖的惨白。还没读到一半，门厅里响起奥克利太太的声音，通报她回来了。他没有听见。他坐在那里，死盯着面前的信纸，嘴唇张着，双眼发直。随后，一声喊叫响彻全宅，他手里攥紧揉皱的信纸，向前栽倒，晕倒在地板上——恰在这时，妻子冲进了房间。
 
-"怎么了？"她喊道，"莫里斯！莫里斯！"
+第一行只有“亲爱的哥哥”。“亲爱的哥哥”！何不再看第二行？第二行总装不下更多东西。可第二行扣住了他，接着第三行、第四行，他一路读下去，此刻早把莱斯利会怎么想、怎么感觉忘在了脑后，脸上的红光——那愉快的焦灼——褪成了悲戚与惊怖的惨白。还没读到一半，门厅里响起奥克利太太的声音，通报她回来了。他没有听见。他坐在那里，死盯着面前的信纸，嘴唇张着，双眼发直。随后，一声喊叫响彻全宅，他手里攥紧揉皱的信纸，向前栽倒，晕倒在地板上——恰在这时，妻子冲进了房间。
+
+“怎么了？”她喊道，“莫里斯！莫里斯！”
 
 他躺在地板上，眼睛望着天花板，双手紧攥着那封信。她跑过去抱起他的头，他却全无生命的迹象。仆人们已经拥到门口。她吩咐其中一个快去请医生，几个去拿水和白兰地，其余的都退下。屋里只剩她一人时，她便从他手里解开那几页揉皱的信纸，因为她觉得，丈夫这奇怪的发病必是它引起的。他们夫妻之间没有秘密，她也毫无逾矩之感，只朝开头的几行扫了一眼。随后她便忘了脚边不省人事的人，一口气把信读到了底。
 
@@ -3373,10 +3463,11 @@ The letter was in Frank’s neat hand, a little shaken, perhaps, by nervousness.
 > “Do you remember Claire’s saying at the table that night of the farewell dinner that some dark-eyed mademoiselle was waiting for me? She did not know how truly she spoke, though I fancy she saw how I flushed when she said it: for I was already in love﻿—madly so.
 
 ===Chinese===
-> "**亲爱的哥哥**，"信上写道，"我知道你收到这封信会悲痛，我多想替你承受这份悲痛，却不能够——虽然它将带给你的重担，我自己也挑着同样一副。倘若你当初对我坦白些，今天我的担子或许还会轻一点。不过我不怪你，因为我知道，是我的虚伪使你相信我真是心肠柔软的人，你想护着我。直到昨天，埃斯特顿在信里偶然提起这事，我才知道贝里身陷囹圄，否则这封信早就写出来了。我一直想写它，想了这么久，却终究是个太大的懦夫，不敢落笔。
-> "我知道你会对我失望，这失望会让你付出怎样的代价，我也清楚；可你必须听到真相。我此生再也见不到你的面，否则即便是现在，我也不敢说出来。你总还记得，我曾求你宽待你的仆人。你以为那不过是我心善。不是的；我有更深的缘由。我知道那笔钱去了哪里，却不敢说。贝里和你一样清白——而我——唉，说来话长，且让我讲给你听吧。
-> "你对我寄予了那么多信任，我很不愿告诉你，这信任全给错了地方。若不是苦艾酒喝得够多，给了我这份动情的眼光，我无疑此刻还提不起笔——明天我准会后悔的。我不是说我醉了。我思路还清楚，笔下也清楚，只是我的情感活跃得很。
-> "你可记得饯行宴那晚，克莱尔在席上说，有位黑眼睛的法国小姐正在等我？她不知道自己说得多么真切，不过我想她看见了我当时的脸红：因为我已经堕入情网——疯狂地堕入了。
+
+> “**亲爱的哥哥**，”信上写道，“我知道你收到这封信会悲痛，我多想替你承受这份悲痛，却不能够——虽然它将带给你的重担，我自己也挑着同样一副。倘若你当初对我坦白些，今天我的担子或许还会轻一点。不过我不怪你，因为我知道，是我的虚伪使你相信我真是心肠柔软的人，你想护着我。直到昨天，埃斯特顿在信里偶然提起这事，我才知道贝里身陷囹圄，否则这封信早就写出来了。我一直想写它，想了这么久，却终究是个太大的懦夫，不敢落笔。
+> “我知道你会对我失望，这失望会让你付出怎样的代价，我也清楚；可你必须听到真相。我此生再也见不到你的面，否则即便是现在，我也不敢说出来。你总还记得，我曾求你宽待你的仆人。你以为那不过是我心善。不是的；我有更深的缘由。我知道那笔钱去了哪里，却不敢说。贝里和你一样清白——而我——唉，说来话长，且让我讲给你听吧。
+> “你对我寄予了那么多信任，我很不愿告诉你，这信任全给错了地方。若不是苦艾酒喝得够多，给了我这份动情的眼光，我无疑此刻还提不起笔——明天我准会后悔的。我不是说我醉了。我思路还清楚，笔下也清楚，只是我的情感活跃得很。
+> “你可记得饯行宴那晚，克莱尔在席上说，有位黑眼睛的法国小姐正在等我？她不知道自己说得多么真切，不过我想她看见了我当时的脸红：因为我已经堕入情网——疯狂地堕入了。
 
 ===Original===
 > “I need not describe her. I need say nothing about her, for I know that nothing I say can ever persuade you to forgive her for taking me from you. This has gone on since I first came here, and I dared not tell you, for I saw whither your eyes had turned. I loved this girl, and she both inspired and hindered my work. Perhaps I would have been successful had I not met her, perhaps not.
@@ -3385,10 +3476,11 @@ The letter was in Frank’s neat hand, a little shaken, perhaps, by nervousness.
 > “Tell the truth and have Berry released. I can stand it. Write me but one letter to tell me of this. Do not plead with me, do not forgive me, do not seek to find me, for from this time I shall be as one who has perished from the earth; I shall be no more.
 
 ===Chinese===
-> "我不必描画她。关于她我一个字也不必说，因为我知道，无论我说什么，都休想让你原谅她把你从我身边夺走。这事从我初来此地时就开始了，我一直不敢告诉你，因为我看得出你的眼睛望向了何处。我爱这个姑娘，她既给我的画作以灵感，也拖累了我的工作。倘若没有遇见她，我或许早已功成名就，或许也没有。
-> "我爱她爱得太深，不肯娶她，把我们这份深情变成责任与强制底下一件发霉乏味的俗物。一个男人不娶一个女人，就必须供养她胜过供养妻子。这要花钱。你给我的钱，全都拿去博她的快活了。
-> "后来，就在我即将动身离开你们的时候，大祸临头了。我想多带些钱回去给她。我去赌博，想多赢一些。我要给她一个惊喜。运气背了。一夜又一夜，我输个精光。就在晚宴前不久，我才从狂热中醒过来，发现自己已一无所有。我本可以再向你要，你也会给我；可就是那桩古怪可笑、被我们错唤作南方荣誉的东西——那种滤出蠓虫、倒吞骆驼的荣誉——拦住了我，我宁可去干更坏的事。于是我对你撒了谎。柜子里的那笔钱不是被偷走的，偷它的贼正是我自己。我是个骗子，是个贼，但不许你的眼睛对我说出这话。
-> "说出真相，放贝里出狱。我受得住。只须给我写一封信，告诉我这事办妥了。不要劝我，不要原谅我，也不要来找我，因为从今往后，我便如从世上消逝之人；我将不复存在。
+
+> “我不必描画她。关于她我一个字也不必说，因为我知道，无论我说什么，都休想让你原谅她把我从你身边夺走。这事从我初来此地时就开始了，我一直不敢告诉你，因为我看得出你的眼睛望向了何处。我爱这个姑娘，她既给我的画作以灵感，也拖累了我的工作。倘若没有遇见她，我或许早已功成名就，或许也没有。
+> “我爱她爱得太深，不肯娶她，把我们这份深情变成责任与强制底下一件发霉乏味的俗物。一个男人不娶一个女人，就必须供养她胜过供养妻子。这要花钱。你给我的钱，全都拿去博她的快活了。
+> “后来，就在我即将动身离开你们的时候，大祸临头了。我想多带些钱回去给她。我去赌博，想多赢一些。我要给她一个惊喜。运气背了。一夜又一夜，我输个精光。就在晚宴前不久，我才从狂热中醒过来，发现自己已一无所有。我本可以再向你要，你也会给我；可就是那桩古怪可笑、被我们错唤作南方荣誉的东西——那种滤出蠓虫、倒吞骆驼的荣誉——拦住了我，我宁可去干更坏的事。于是我对你撒了谎。柜子里的那笔钱不是被偷走的，偷它的贼正是我自己。我是个骗子，是个贼，但不许你的眼睛对我说出这话。
+> “说出真相，放贝里出狱。我受得住。只须给我写一封信，告诉我这事办妥了。不要劝我，不要原谅我，也不要来找我，因为从今往后，我便如从世上消逝之人；我将不复存在。
 
 ===Original===
 > “Your brother,
@@ -3397,8 +3489,9 @@ The letter was in Frank’s neat hand, a little shaken, perhaps, by nervousness.
 By the time the servants came they found Mrs. Oakley as white as her lord. But with firm hands and compressed lips she ministered to his needs pending the doctor’s arrival. She bathed his face and temples, chafed his hands, and forced the brandy between his lips. Finally he stirred and his hands gripped.
 
 ===Chinese===
-> "你的弟弟，
-> "**弗兰克。**"
+
+> “你的弟弟，
+> **弗兰克。**”
 
 仆人们回来时，只见奥克利太太已同老爷一样面无血色。但她双手沉稳，嘴唇紧抿，在医生到来之前悉心照料着他。她为他擦洗脸面和额角，揉搓他的双手，把白兰地强灌进他嘴里。终于，他动了动，双手抓握起来。
 
@@ -3416,17 +3509,18 @@ By the time the servants came they found Mrs. Oakley as white as her lord. But w
 “Oh, my God, I did not intend that you should see it. I wanted the secret for my own. I wanted to carry it to my grave with me. Oh, Frank, Frank, Frank!”
 
 ===Chinese===
-"信！"他喘着气说。
 
-"在呢，亲爱的，我收着呢；我收着呢。"
+“信！”他喘着气说。
 
-"给我，"他喊道。她把信递给他。他一把抓过去，塞进怀里。
+“在呢，亲爱的，我收着呢；我收着呢。”
 
-"你——你——读了它吗？"
+“给我，”他喊道。她把信递给他。他一把抓过去，塞进怀里。
 
-"读了，我不知道——"
+“你——你——读了它吗？”
 
-"噢，我的上帝，我本不想让你看见它的。这秘密我想独自占着。我想把它带进我的坟墓。噢，弗兰克，弗兰克，弗兰克！"
+“读了，我不知道——”
+
+“噢，我的上帝，我本不想让你看见它的。这秘密我想独自占着。我想把它带进我的坟墓。噢，弗兰克，弗兰克，弗兰克！”
 
 ===Original===
 “Never mind, Maurice. It is as if you alone knew it.”
@@ -3442,17 +3536,18 @@ He turned upon his face and began to weep passionately, not like a man, but like
 “That’s it, that’s it﻿—that’s what I can’t forget. It’s Frank﻿—Frank, my brother.”
 
 ===Chinese===
-"别往心里去，莫里斯。就当只有你一个人知道它。"
 
-"不是的，我说，不是的！"
+“别往心里去，莫里斯。就当只有你一个人知道它。”
+
+“不是的，我说，不是的！”
 
 他翻身伏下，恸哭起来，不像个男人，倒像个最后一件玩具摔碎了的孩子。
 
-"噢，我的上帝，"他呜咽道，"我的弟弟，我的弟弟！"
+“噢，我的上帝，”他呜咽道，“我的弟弟，我的弟弟！”
 
-"嘘，亲爱的，想想——这是——这是——弗兰克啊。"
+“嘘，亲爱的，想想——这是——这是——弗兰克啊。”
 
-"就是这个，就是这个——这正是我忘不掉的。这是弗兰克——弗兰克，我的弟弟啊。"
+“就是这个，就是这个——这正是我忘不掉的。这是弗兰克——弗兰克，我的弟弟啊。”
 
 ===Original===
 Suddenly he sat up and his eyes stared straight into hers.
@@ -3468,17 +3563,18 @@ Suddenly he sat up and his eyes stared straight into hers.
 “I must carry it with me.”
 
 ===Chinese===
+
 他猛地坐起身，两眼直直盯进她的眼睛。
 
-"莱斯利，这封信里写的，永远不许任何人知道，"他平静地说。
+“莱斯利，这封信里写的，永远不许任何人知道，”他平静地说。
 
-"不会有人知道的，莫里斯；来，咱们把它烧了吧。"
+“不会有人知道的，莫里斯；来，咱们把它烧了吧。”
 
-"烧了它？不，不，"他喊道，双手抓住胸口，"决不能烧。什么！烧掉我弟弟的秘密？不，不，我得随身带着它——带着它进坟墓。"
+“烧了它？不，不，”他喊道，双手抓住胸口，“决不能烧。什么！烧掉我弟弟的秘密？不，不，我得随身带着它——带着它进坟墓。”
 
-"可是，莫里斯——"
+“可是，莫里斯——”
 
-"我必须随身带着它。"
+“我必须随身带着它。”
 
 ===Original===
 She saw that he was overwrought, and so did not argue with him.
@@ -3490,11 +3586,12 @@ When the doctor came, he found Maurice Oakley in bed, but better. The medical ma
 It was soon common talk about the town about Maurice Oakley’s attack. In the seclusion of his chamber he was saying to his wife:
 
 ===Chinese===
+
 她看出他已悲愤失态，便不再同他争。
 
 医生来到时，莫里斯·奥克利已卧在床上，好些了。医生诊察一番，断定他受过某种剧烈的刺激。他又担心他的心脏，因为病人一直把双手紧紧按在胸口。医生好说歹说全然无用；他不肯把手放下来，待妻子也帮着劝，医生只得作罢，开过方子便走了，心里满怀疑团。
 
-"这病真怪，"他说，"让他那样抓着胸口的，除了神经性休克，只怕还有别的缘故；可我又从没看出奥克利有心脏病的征兆。唉，也罢，生意上的烦心事，什么病都能惹出来。"
+“这病真怪，”他说，“让他那样抓着胸口的，除了神经性休克，只怕还有别的缘故；可我又从没看出奥克利有心脏病的征兆。唉，也罢，生意上的烦心事，什么病都能惹出来。”
 
 莫里斯·奥克利这场发作，很快成了满镇的谈资。而在他幽闭的卧室里，他正对妻子说：
 
@@ -3512,15 +3609,16 @@ It was soon common talk about the town about Maurice Oakley’s attack. In the s
 So they wrote a lie to Frank, and buried the secret in their breasts, and Oakley wore its visible form upon his heart.
 
 ===Chinese===
-"啊，莱斯利，你跟我来守着这个秘密。永远不许有人知道。"
 
-"是，亲爱的，可是——可是——贝里怎么办？"
+“啊，莱斯利，你跟我来守着这个秘密。永远不许有人知道。”
 
-"贝里算什么？"他喊道，激动地跳起来，"贝里跟弗兰克有什么相干？那个黑鬼跟我弟弟有什么相干？他受的那些苦，跟我家族和我姓氏的荣誉又有什么相干？"
+“是，亲爱的，可是——可是——贝里怎么办？”
 
-"别说了，莫里斯，别说了，你是对的。"
+“贝里算什么？”他喊道，激动地跳起来，“贝里跟弗兰克有什么相干？那个黑鬼跟我弟弟有什么相干？他受的那些苦，跟我家族和我姓氏的荣誉又有什么相干？”
 
-"我说，这事永远不能让人知道，哪怕贝里烂在牢里。"
+“别说了，莫里斯，别说了，你是对的。”
+
+“我说，这事永远不能让人知道，哪怕贝里烂在牢里。”
 
 于是他们给弗兰克写去一封谎信，把秘密埋进各自的胸中，而奥克利则把它的有形之躯，日夜贴在自己的心口上。
 
@@ -3536,7 +3634,7 @@ Hattie Sterling had given him both his greatest impulse for evil and for good. S
 
 五年，在一个人的一生里不过是短短一截，其间却可能发生许多事。譬如，一家人的整个生活道路可以全然改换。善良的天性可以变作恶劣的天性，信仰的灵魂里可以长出不信的邪念。体面的自恃可以硬化成桀骜的狂妄，羞怯的敏颊可以变成无耻的厚颜。积年的习惯难以更改，这话或许不假；可对一个年轻人生命里头十六七年的岁月，却不能这么说——否则基蒂·汉密尔顿和乔，断不至于这般轻易就变成后来的样子。前后不过五年，他们便完成了心性的全盘蜕变。乔甚至用不着这么久。他早就在往下滑了，只消轻轻一推便能启程；而一旦启动，他内里再没有什么能拦住他坠向深处。因为他的意志同他的良心一样疲软，而他那在某些人身上顶替着良心的自尊心，又没有确定的目标和方向。
 
-哈蒂·斯特林给过他两股最大的推力，一股推向邪恶，一股推向正途。起初那记轻推是她给的；可待她看出他的沉沦会叫她失去一个忠实有用的奴隶，她便设法阻遏他的去路。她以断绝关系相威胁，把他撑持了一阵，她开始相信他又稳妥了。他回到荒疏的工作上，喝酒有节，行事大体像个健全明白的人。忽然之间，他又沉了下去，而且沉得厉害。她履行诺言，把他甩了。于是他成了俱乐部里蹭来蹭去的食客，一个体面的闲汉。他清醒的时候常说，自己终于成了忧伤从前说过的那些小子中的一个。他不上工，却照旧过活吃饭，还为自己的堕落得意。可不久他就耐不住与哈蒂的分离，重新振作起来。她踌躇了一番，又让他回到从前的地位。这只撑了几个月。他再度堕落。这样断断续续，差不多闹了四年。最后他起色了一回，起色得那样持久，久到哈蒂·斯特林又把信心交给了他。于是这女人铸成了大错。她对他动了热。她让他看出，她为他骄傲。他当即出门庆祝自己的胜利，一去三天没回她那儿。回来时，遍体伤痕，蓬头垢面，连话都说不清了。
+哈蒂·斯特林给过他两股最大的推力，一股推向邪恶，一股推向正途。起初那记轻推是她给的；可待她看出他的沉沦会叫她失去一个忠实有用的奴隶，她便设法阻遏他的去路。她以断绝关系相威胁，把他撑持了一阵，她开始相信他又稳妥了。他回到荒疏的工作上，喝酒有节，行事大体像个健全明白的人。忽然之间，他又沉了下去，而且沉得厉害。她履行诺言，把他甩了。于是他成了俱乐部里蹭来蹭去的食客，一个体面的闲汉。他清醒的时候常说，自己终于成了“忧伤”从前说过的那些小子中的一个。他不上工，却照旧过活吃饭，还为自己的堕落得意。可不久他就耐不住与哈蒂的分离，重新振作起来。她踌躇了一番，又让他回到从前的地位。这只撑了几个月。他再度堕落。这样断断续续，差不多闹了四年。最后他起色了一回，起色得那样持久，久到哈蒂·斯特林又把信心交给了他。于是这女人铸成了大错。她对他动了热。她让他看出，她为他骄傲。他当即出门庆祝自己的胜利，一去三天没回她那儿。回来时，遍体伤痕，蓬头垢面，连话都说不清了。
 
 ===Original===
 
@@ -3562,7 +3660,7 @@ She laughed meanly and began to sing, “You’ll have to find another baby now.
 
 他这副无助相没有换来她的怜悯，反倒点着了她一腔无情的怒火，迸作劈头盖脸的连片奚落。
 
-“我撇下自个儿所有的前程，就换回来你这么个东西——你，一个可怜的醉花花公子，连花花公子那点体面都没有。在我把你拾起来之前，压根儿没人正眼瞧过你；打那以后，你倒到处昂首阔步，仗着我待你好四处显摆，如今你就这么报答我。一半时间烂醉，另一半时间半醉。好啊，上回你‘喝高’了的时候我怎么跟你说的，还记得吧？我这回可是当真的。眼跟前又不止你一颗星，懂吗？”
+“我撇下自个儿所有的前程，就换回来你这么个东西——你，一个可怜的醉土包子，连土包子那点体面都没有。在我把你拾起来之前，压根儿没人正眼瞧过你；打那以后，你倒到处昂首阔步，仗着我待你好四处显摆，如今你就这么报答我。一半时间烂醉，另一半时间半醉。好啊，上回你‘喝高’了的时候我怎么跟你说的，还记得吧？我这回可是当真的。眼跟前又不止你一颗星，懂吗？”
 
 她阴损地笑了笑，开口唱起来：“你如今得另找个小乖乖喽。”
 
@@ -3614,13 +3712,13 @@ Someone was playing ragtime on the piano, and the dancers were wheeling in time 
 
 ===Chinese===
 
-那天夜里，忧伤和斯卡格西正一同在俱乐部里。五年光阴没有改掉后者的钱财、地位或者心性，他照旧是旗帜报俱乐部的常客。只是如今他总一个人来，因为莫迪已经走上了半上流社会女人人人在走的那条路，堕到了某种深处——斯卡格斯先生的职业不容他跟下去。不过，对这位失去的伴儿，他倒真心哀悼；今晚他就格外地心事重重。
+那天夜里，“忧伤”和斯卡格西正一同在俱乐部里。五年光阴没有改掉后者的钱财、地位或者心性，他照旧是旗帜报俱乐部的常客。只是如今他总一个人来，因为莫迪已经走上了半上流社会女人人人在走的那条路，堕到了某种深处——斯卡格斯先生的职业不容他跟下去。不过，对这位失去的伴儿，他倒真心哀悼；今晚他就格外地心事重重。
 
 有人在钢琴上弹着拉格泰姆，跳舞的人们合着乐声旋转。斯卡格西呷着酒，怅然望着他们。这光景让他想起了莫迪。他叹了口气，把脸掉了过去。
 
 “我跟你说，忧伤，”他一时冲动，脱口道，“舞蹈是动作的诗。”
 
-“是啊，”忧伤答道，“合着拉格泰姆跳的舞，就是方言诗。”
+“是啊，”“忧伤”答道，“合着拉格泰姆跳的舞，就是方言诗。”
 
 ===Original===
 
@@ -3636,9 +3734,9 @@ They drank, and then, as if the whiskey had done him good, Joe sat up in his cha
 
 ===Chinese===
 
-这位记者听着不受用。这话透着轻佻，他正要着手一场论证，证明忧伤是没有灵魂的，恰在此时，乔进来了——眼睛通红，衣衫凌乱，踉踉跄跄，一路歪向他们这边。
+这位记者听着不受用。这话透着轻佻，他正要着手一场论证，证明“忧伤”是没有灵魂的，恰在此时，乔进来了——眼睛通红，衣衫凌乱，踉踉跄跄，一路歪向他们这边。
 
-“又醉了，”忧伤说。“说真的，乔醒酒纯粹是白费工夫。喂，你好啊！”年轻人一头撞在他身上，他说着“坐吧”，把他安置在桌边一把椅子上。“又灌了几口，嗯？”
+“又醉了，”“忧伤”说。“说真的，乔醒酒纯粹是白费工夫。喂，你好啊！”年轻人一头撞在他身上，他说着“坐吧”，把他安置在桌边一把椅子上。“又灌了几口，嗯？”
 
 “给……给我来点喝的。”
 
@@ -3670,7 +3768,7 @@ Skaggs smoked in silence and looked at Joe.
 
 “我要杀了她。”
 
-“换了我就不这么干。听老忧伤一句劝，谢天谢地你总算摆脱她了。”
+“换了我就不这么干。听老‘忧伤’一句劝，谢天谢地你总算摆脱她了。”
 
 “我要杀了她。”他顿了顿，睡眼惺忪地望着他们。随即又强打起精神，突然嚷道：“哎，跟你们讲过老家伙的事吗？那笔钱不是他偷的。我知道不是他。”
 
@@ -3716,7 +3814,7 @@ The drink seemed to revive the young man again, and by bits Skaggs was able to p
 
 “他知道。醉汉嘴里吐真言。”
 
-“某些情形下罢了。”忧伤说。
+“某些情形下罢了。”“忧伤”说。
 
 “得了，别搅我，老兄。多少年来我一直在给我的报纸寻一条轰动的大新闻，这条要真算一条，我这个人就算成了。”
 
@@ -3732,11 +3830,11 @@ The drink seemed to revive the young man again, and by bits Skaggs was able to p
 
 ===Chinese===
 
-“怎么样，”忧伤讥笑道，“你瞧，醉汉吐真言，可从咱们这位年轻朋友身上，你似乎没掏出多少罪状来。你失望了，是不是？”
+“怎么样，”“忧伤”讥笑道，“你瞧，醉汉吐真言，可从咱们这位年轻朋友身上，你似乎没掏出多少罪状来。你失望了，是不是？”
 
 “我承认是失望了，不过照样，我有了个主意。”
 
-“哦，是吗？那好，可别毛手毛脚地摆弄它，小心走火。”忧伤说着站起身。记者坐着想了一阵，也随他去了，把乔留在桌边醉睡。他在那儿一躺就是两个多钟头。末了他终于醒来，猛地坐起，仿佛睡梦里有什么决心钻进了他的身子。醉态里的瘫软已经去了几分，可他醒来头一件事，还是叫威士忌。一杯下肚，接着又是一杯、再一杯。有一阵子他呆立不动，默默出神，红红的眼睛对着灯光直眨。然后他猛地转身，出了俱乐部。
+“哦，是吗？那好，可别毛手毛脚地摆弄它，小心走火。”“忧伤”说着站起身。记者坐着想了一阵，也随他去了，把乔留在桌边醉睡。他在那儿一躺就是两个多钟头。末了他终于醒来，猛地坐起，仿佛睡梦里有什么决心钻进了他的身子。醉态里的瘫软已经去了几分，可他醒来头一件事，还是叫威士忌。一杯下肚，接着又是一杯、再一杯。有一阵子他呆立不动，默默出神，红红的眼睛对着灯光直眨。然后他猛地转身，出了俱乐部。
 
 ===Original===
 
@@ -3750,7 +3848,7 @@ It was very late when he reached Hattie’s door, but he opened it with his latc
 
 ===Chinese===
 
-他走到哈蒂门前时，夜已经深透，他却用弹簧锁钥匙开了门，一如惯常所为。他停下来给自己斟了杯白兰地，这也是他干过不知多少回的事。然后他径直朝她的房间走去。她睡觉惊醒，他的脚步把她弄醒了。
+他走到哈蒂门前时，夜已经深透，他却用弹簧锁钥匙开了门，一如惯常所为。他停下来给自己斟了杯白兰地，这也是他干过不知多少回的事。然后他径直朝她的房间走去。她一向睡得浅，他的脚步把她惊醒了。
 
 “是谁？”她惊惶地喊道。
 
@@ -3822,7 +3920,7 @@ He moved a step nearer her. His eyes fell to her throat. For an instant she lost
 
 他又朝她挪近一步。他的目光落到她的咽喉上。有一瞬，她挣脱了那逼视，随即找回了声音。尖叫才起了头，就被掐断了。他的手指已经扣上她的咽喉，恰恰扣在睡衣退开、袒露得诱人的地方。那十指给它的是死亡的抚摩。她挣扎。十指攥住不放。她的眼睛向他哀求。他的眼睛却是地狱之火。她无声地倒回枕上。他一个字也没有说。他攥着她。末了，他把她像一块破布似的摔开，自己跌坐进一把椅子。待到哈蒂·斯特林的失踪成了一桩离奇的事，警官们就是在那里找到他的。
 
-## XV "Dear, Damned, Delightful Town" / 十五 "亲爱的、该死的、迷人的城市"
+## XV "Dear, Damned, Delightful Town" / 十五 “亲爱的、该死的、迷人的城市”
 
 ===Original===
 When Joe was taken, there was no spirit or feeling left in him. He moved mechanically, as if without sense or volition. The first impression he gave was that of a man overacting insanity. But this was soon removed by the very indifference with which he met everything concerned with his crime. From the very first he made no effort to exonerate or to vindicate himself. He talked little and only in a dry, stupefied way. He was as one whose soul is dead, and perhaps it was; for all the little soul of him had been wrapped up in the body of this one woman, and the stroke that took her life had killed him too.
@@ -3832,11 +3930,12 @@ The men who examined him were irritated beyond measure. There was nothing for th
 Sadness saw him and came back to the Banner, torn and unnerved by the sight. "I saw him," he said with a shudder, "and it'll take more whiskey than Jack can give me in a year to wash the memory of him out of me. Why, man, it shocked me all through. It's a pity they didn't send him to the chair. It couldn't have done him much harm and would have been a real mercy."
 
 ===Chinese===
+
 乔被捕的时候，浑身已经没了魂儿，也没了知觉。他机械地挪动，仿佛既无意识，也无所谓意愿。他给人的第一印象，是一个把疯癫演过了头的人。但他对与自己罪行相关的一切都漠然置之，这份冷淡很快便消除了上述印象。从一开始，他就不曾试图为自己开脱或辩白。他话很少，说起来也只是干巴巴、呆滞滞的几句。他就像一个灵魂已死的人——或许灵魂确实死了；因为他那一点点灵魂，全都寄在这个女人的身体里，夺走她性命的那一击，也把他杀死了。
 
 审问他的人恼怒到了极点。他们没有任何可以施展心智的地方。他没给他们留下任何可搜求的东西。对他们最致命的讯问，他也只以漠不关心作答，对这桩案子全无半点兴致，仿佛是一个与他毫不相干的人犯了罪，他不过被传来作个证。他唯一还留意的、似乎还怀有感情的，是一只小小的爱犬——那狗原是她的；无期徒刑宣判之后、等候押解走之前，他们有时允许那狗陪着他。他会一连几个钟头把那小东西抱在膝上，无言地抚弄。人和狗的眼睛里都有一种无声的悲恸，彼此的陪伴似乎给了双方慰藉。他们之间无需任何暗号。他们都爱过她，不是吗？所以他们彼此心照。
 
-"忧伤"（Sadness）去看过他，回到《旗帜报》（the Banner）时，那景象搅得他心碎神颓。"我见着他了，"他打了个寒颤说，"要把他的影子从我心里洗掉，杰克（Jack）一年里肯给我的威士忌也不够。老天，伙计，我浑身都震透了。可惜没送他上电椅。那也伤不了他什么，倒真正是发慈悲。"
+“忧伤”去看过他，回到旗帜报俱乐部时，那景象搅得他心碎神颓。“我见着他了，”他打了个寒颤说，“要把他的影子从我心里洗掉，杰克一年里肯给我的威士忌也不够。老天，伙计，我浑身都震透了。可惜没送他上电椅。那也伤不了他什么，倒真正是发慈悲。”
 
 ===Original===
 And so Sadness and all the club, with a muttered "Poor devil!" dismissed him. He was gone. Why should they worry? Only one more who had got into the whirlpool, enjoyed the sensation for a moment, and then swept dizzily down. There were, indeed, some who for an earnest hour sermonised about it and said, "Here is another example of the pernicious influence of the city on untrained negroes. Oh, is there no way to keep these people from rushing away from the small villages and country districts of the South up to the cities, where they cannot battle with the terrible force of a strange and unusual environment? Is there no way to prove to them that woollen-shirted, brown-jeaned simplicity is infinitely better than broadclothed degradation?" They wanted to preach to these people that good agriculture is better than bad art—that it was better and nobler for them to sing to God across the Southern fields than to dance for rowdies in the Northern halls. They wanted to dare to say that the South has its faults—no one condones them—and its disadvantages, but that even what they suffered from these was better than what awaited them in the great alleys of New York. Down there, the bodies were restrained, and they chafed; but here the soul would fester, and they would be content.
@@ -3846,7 +3945,8 @@ This was but for an hour, for even while they exclaimed they knew that there was
 There was one heart, though, that neither dismissed Joe with gratuitous pity nor sermonised about him. The mother heart had only room for grief and pain. Already it had borne its share. It had known sorrow for a lost husband, tears at the neglect and brutality of a new companion, shame for a daughter's sake, and it had seemed already filled to overflowing. And yet the fates had put in this one other burden until it seemed it must burst with the weight of it.
 
 ===Chinese===
-于是"忧伤"和俱乐部里的所有人咕哝一声"可怜的家伙！"便把他丢开了。人已经完了，何必再操心？不过是又一个卷进漩涡的人，尝了一阵子天旋地转的快意，便晕头转向地被卷了下去。的确也有人当真像布道似的郑重其事了一阵子，说："这又是城市对毫无历练的黑人为害至深的又一例。唉，就没有法子拦住这些人，别让他们从南方的小村庄和乡野仓皇涌向城市吗？在陌生而非常的环境里，他们斗不过那可怕的力量。就没有法子向他们证明，羊毛衬衫、棕色粗布裤的朴素，远远胜过细呢衣衫下的堕落吗？"他们想向这些人大声疾呼：好好务农强过蹩脚从艺——在南方的田野上向上帝歌唱，胜过在北方的舞厅里为流氓恶少献舞，更美善，也更高尚。他们想放胆说：南方自有它的弊病——谁也不宽宥——也自有它的不利，但人们从这些弊病里受的苦，也比不上纽约的大街小巷里等着他们的东西。在南方，身子受拘束，人会愤懑；在这里，灵魂要溃烂，人却还心满意足。
+
+于是“忧伤”和俱乐部里的所有人咕哝一声“可怜的家伙！”便把他丢开了。人已经完了，何必再操心？不过是又一个卷进漩涡的人，尝了一阵子天旋地转的快意，便晕头转向地被卷了下去。的确也有人当真像布道似的郑重其事了一阵子，说：“这又是城市对毫无历练的黑人为害至深的又一例。唉，就没有法子拦住这些人，别让他们从南方的小村庄和乡野仓皇涌向城市吗？在陌生而非常的环境里，他们斗不过那可怕的力量。就没有法子向他们证明，羊毛衬衫、棕色粗布裤的朴素，远远胜过细呢衣衫下的堕落吗？”他们想向这些人大声疾呼：好好务农强过蹩脚从艺——在南方的田野上向上帝歌唱，胜过在北方的舞厅里为流氓恶少献舞，更美善，也更高尚。他们想放胆说：南方自有它的弊病——谁也不宽宥——也自有它的不利，但人们从这些弊病里受的苦，也比不上纽约的大街小巷里等着他们的东西。在南方，身子受拘束，人会愤懑；在这里，灵魂要溃烂，人却还心满意足。
 
 不过这一阵也就持续个把钟头，因为就在他们慨叹的时候，自己也明白毫无办法：黑人青年的生命之流依旧会从南方不断涌上来，撞在城市严酷的生存法则上，像浪涛撞上礁石般粉身碎骨——在诸神厌倦了他们残酷的游戏之前，总还会有祭品献给虚妄的理想与不实的野心。
 
@@ -3860,11 +3960,12 @@ The pretty Miss Kitty Hamilton was less deeply impressed. The arrest and subsequ
 For a long time she and her brother had scarcely been upon speaking terms. During Joe's frequent lapses from industry he had been prone to "touch" his sister for the wherewithal to supply his various wants. When, finally, she grew tired and refused to be "touched," he rebuked her for withholding that which, save for his help, she would never have been able to make. This went on until they were almost entirely estranged. He was wont to say that "now his sister was up in the world, she had got the big head," and she to retort that her brother "wanted to use her for a 'soft thing.'"
 
 ===Chinese===
+
 在范妮·汉密尔顿心里，儿子的一切过错如今都算不得什么了。他不是她那个任性、犯错、堕入罪恶的儿子。她只记得他是她的儿子，只为这样一个儿子哭泣。她忘掉了他的咒骂，记忆却回到他婴儿时牙牙学语的甜音，回到他少年温柔的话语。直到最后她都紧紧抓住他不放，认定他清白无辜；在她想来，他们押进监狱的不是乔·汉密尔顿这个定了罪的犯人，而是乔伊（Joey），乔伊，她的孩子，她的头生子——一个殉道者。
 
 漂亮的基蒂·汉密尔顿小姐受到的触动就没有那么深。哥哥被捕、随后定罪，对她不啻一个打击。她尖锐地感到其中的羞耻，也感到几分悲痛。这事偏偏赶在剧团扩充班底、她的名头前所未有地响亮的时候，实在来得太不是时候，因为谁都无法不把她的名字同这桩案子联系起来。
 
-有很长一段时间，她和哥哥几乎连话都不说。乔时常荒废正业，手头一紧便爱向妹妹"打秋风"，讨钱满足种种花销。等到她终于腻烦、不肯再被"打秋风"时，他反倒责备她昧了良心——若不是靠他帮衬，她哪能挣得下这份名气。这样闹下去，两人几乎彻底疏远。他惯常说"如今妹妹攀了高枝，眼界高了"；她则回敬说，哥哥"想拿她当棵'摇钱树'使唤"。
+有很长一段时间，她和哥哥几乎连话都不说。乔时常荒废正业，手头一紧便爱向妹妹“打秋风”，讨钱满足种种花销。等到她终于腻烦、不肯再被“打秋风”时，他反倒责备她昧了良心——若不是靠他帮衬，她哪能挣得下这份名气。这样闹下去，两人几乎彻底疏远。他惯常说“如今妹妹攀了高枝，眼界高了”；她则回敬说，哥哥“想拿她当棵‘摇钱树’使唤”。
 
 ===Original===
 From the time that she went on the stage she had begun to live her own life, a life in which the chief aim was the possession of good clothes and the ability to attract the attention which she had learned to crave. The greatest sign of interest she showed in her brother's affair was, at first, to offer her mother money to secure a lawyer. But when Joe confessed all, she consoled herself with the reflection that perhaps it was for the best, and kept her money in her pocket with a sense of satisfaction. She was getting to be so very much more Joe's sister. She did not go to see her brother. She was afraid it might make her nervous while she was in the city, and she went on the road with her company before he was taken away.
@@ -3874,7 +3975,8 @@ Miss Kitty Hamilton had to be very careful about her nerves and her health. She 
 Berry Hamilton in his Southern prison knew nothing of all this, for no letters had passed between him and his family for more than two years. The very cruelty of destiny defeated itself in this and was kind.
 
 ===Chinese===
-自从登上舞台，她便开始过自己的日子——这日子的头等目标，就是置办漂亮衣裳，练就引人瞩目的本事；这种注目她已渴求成癖。她对哥哥案子所能表示的最大关切，起初是拿钱给母亲延请律师。但乔全部招认之后，她便自我宽慰，心想这兴许是最好的结局，于是把钱揣回口袋，心里还颇为受用。她越来越只是"乔的妹妹"了。她不去看哥哥。她怕这事害得自己在城里心神不宁，而且在哥哥被押走之前，她就随剧团出门巡演去了。
+
+自从登上舞台，她便开始过自己的日子——这日子的头等目标，就是置办漂亮衣裳，练就引人瞩目的本事；这种注目她已渴求成癖。她对哥哥案子所能表示的最大关切，起初是拿钱给母亲延请律师。但乔全部招认之后，她便自我宽慰，心想这兴许是最好的结局，于是把钱揣回口袋，心里还颇为受用。她越来越只是“乔的妹妹”了。她不去看哥哥。她怕这事害得自己在城里心神不宁，而且在哥哥被押走之前，她就随剧团出门巡演去了。
 
 基蒂·汉密尔顿小姐不得不处处小心保养神经和身体。她阅历已多，嗓子不比从前，容貌也要靠脂粉帮衬。于是她离开了纽约，后来发生的种种，也只有等别人指给她看报时，才略读一二。
 
@@ -3898,18 +4000,17 @@ There was, perhaps, more depth to Mr. Skaggs than most people gave him credit f
 
 ===Chinese===
 
-斯卡格斯先生这个人，也许比多数人给他估量的更有深度。不管怎么说，他脑子里一旦装进一个念头，无论那念头疯狂与否，他咬住不放的劲头都实在顽强。他宣布乔醉后讲的那番父亲遭难的事给了他一个灵感，"忧伤"听了只想笑话他。可那灵感千真万确，而且穿过那致命一夜之后接连发生的种种惊心动魄的事件，一直跟着他。他想着它，梦着它，直到把它琢磨成一套行得通的理论。终于有一天，他大着胆子——在那位圣上面前，他难得有这份胆量——走进办公室，把计划摆到了主编面前。两人谈了好一阵，主编似乎很难被说服。
+斯卡格斯先生这个人，也许比多数人给他估量的更有深度。不管怎么说，他脑子里一旦装进一个念头，无论那念头疯狂与否，他咬住不放的劲头都实在顽强。他宣布乔醉后讲的那番父亲遭难的事给了他一个灵感，“忧伤”听了只想笑话他。可那灵感千真万确，而且穿过那致命一夜之后接连发生的种种惊心动魄的事件，一直跟着他。他想着它，梦着它，直到把它琢磨成一套行得通的理论。终于有一天，他大着胆子——在那位圣上面前，他难得有这份胆量——走进办公室，把计划摆到了主编面前。两人谈了好一阵，主编似乎很难被说服。
 
-"这事若是真办成了，对报纸是件大事，"他说，"可这实在是个异想天开、莽莽撞撞的主意。普天之下，除了你斯卡格斯，谁也想不出这一手。"
+“这事若是真办成了，对报纸是件大事，”他说，“可这实在是个异想天开、莽莽撞撞的主意。普天之下，除了你斯卡格斯，谁也想不出这一手。”
 
-"嗐，准能成。这件事我看得再清楚不过，就像大白天一样。这是绕不过去的。"
+“嗐，准能成。这件事我看得再清楚不过，就像大白天一样。这是绕不过去的。”
 
-"是啊，看着挺可信，可天下的小说看着也都可信。你这是在碰运气。你在浪费时间。万一砸了——"
+“是啊，看着挺可信，可天下的小说看着也都可信。你这是在碰运气。你在浪费时间。万一砸了——”
 
-"可要是成了呢？"
+“可要是成了呢？”
 
-"好吧，去带一篇报道回来。带不回来，你可得当心。反正我是拗着自己的清醒判断答应的。记住，这话是我说的。"
-
+“好吧，去带一篇报道回来。带不回来，你可得当心。反正我是拗着自己的清醒判断答应的。记住，这话是我说的。”
 
 ===Original===
 
@@ -3929,16 +4030,15 @@ The reporter opened his eyes and his ears. He had stumbled upon something, at an
 
 斯卡格斯蹿出办公室，不出一个半钟头，已经登上了一列南下的快车。
 
-斯卡格斯究竟真有一套理论，还是给自己编了个动听的故事、又照例信以为真，这几乎是个疑问。主编说得不错。这位记者脑子里那件荒唐事，换了谁也想不出来。五年前的侦探没有想到过，莫里斯·奥克利和他的朋友们也毫无察觉，而纽约《宇宙报》（*Universe*）的一名年轻人，竟肯跑上老远的路，去证实一个与自己毫不相干的想法。
+斯卡格斯究竟真有一套理论，还是给自己编了个动听的故事、又照例信以为真，这几乎是个疑问。主编说得不错。这位记者脑子里那件荒唐事，换了谁也想不出来。五年前的侦探没有想到过，莫里斯·奥克利和他的朋友们也毫无察觉，而纽约《宇宙报》的一名年轻人，竟肯跑上老远的路，去证实一个与自己毫不相干的想法。
 
 斯卡格斯到了汉密尔顿一家故居所在的那座镇子，径直去了大陆饭店。他这时还没有定下什么立时行动的计划，便怀着傻子或者天才才有的那种对自家命数的信念，坐下来静待事态演变。他的第一步是先结识几位身边的邻人。这不难：大陆饭店的酒吧，依旧是城中旧日治下几位风流名士聚会的去处。他便往那儿去，他那乐呵呵的酒兴，很快就让他同许多同类人平起平坐、打成一片。
 
-他放出风声，暗示自己正在四处物色生意上的机会。这话成了他的芝麻开门。五年过去，大陆饭店的常客没怎么变，斯卡格斯的来意立刻引得比奇菲尔德·戴维斯凑了上来："一个人要是想进一行生意，做绅士做的生意，先生，天哪，天底下就再没有比育养良种犬更体面、更来钱的了——当然，这是说，您得找一位有经验的人合伙。"
+他放出风声，暗示自己正在四处物色生意上的机会。这话成了他的芝麻开门。五年过去，大陆饭店的常客没怎么变，斯卡格斯的来意立刻引得比奇菲尔德·戴维斯凑了上来：“一个人要是想进一行生意，做绅士做的生意，先生，天哪，天底下就再没有比育养良种犬更体面、更来钱的了——当然，这是说，您得找一位有经验的人合伙。”
 
-"狗啊，狗啊，"老霍勒斯·塔尔博特胡里胡涂地念叨，"比奇菲尔德三句话不离狗。我记得那天晚上，大家正议论那个汉密尔顿黑鬼被捕的事，比奇菲尔德就说，这足见彻头彻尾的堕落，因为他家的仆人竟拿他的猎犬去猎负鼠。"老头儿痴痴地笑了。大陆饭店的威士忌正在他神经上作怪。
+“狗啊，狗啊，”老霍勒斯·塔尔博特胡里糊涂地念叨，“比奇菲尔德三句话不离狗。我记得那天晚上，大家正议论那个汉密尔顿黑鬼被捕的事，比奇菲尔德就说，这足见彻头彻尾的堕落，因为他家的仆人竟拿他的猎犬去猎负鼠。”老头儿痴痴地笑了。大陆饭店的威士忌正在他神经上作怪。
 
 记者睁开了眼睛，竖起了耳朵。无论如何，他总算是撞见了一点东西。
-
 
 ===Original===
 
@@ -3956,18 +4056,17 @@ The reporter opened his eyes and his ears. He had stumbled upon something, at an
 
 ===Chinese===
 
-"先生，是哪桩黑鬼被捕的事？"他恭恭敬敬地问。
+“先生，是哪桩黑鬼被捕的事？”他恭恭敬敬地问。
 
-"嗐，没什么大不了的。不过是一个受信任的老仆人偷了主人的钱，而我的理论——"
+“嗐，没什么大不了的。不过是一个受信任的老仆人偷了主人的钱，而我的理论——”
 
-"可您总还记得吧，塔尔博特先生，"戴维斯插进来，"我当年就证明您的理论站不住，还举出了一个决定性的实例。"
+“可您总还记得吧，塔尔博特先生，”戴维斯插进来，“我当年就证明您的理论站不住，还举出了一个决定性的实例。”
 
-"是啊，一条猎负鼠的狗。"
+“是啊，一条猎负鼠的狗。”
 
-"不过，那桩偷窃案我倒真想听一听。一个黑人偷这么大一笔钱，似乎是很少见的事。"
+“不过，那桩偷窃案我倒真想听一听。一个黑人偷这么大一笔钱，似乎是很少见的事。”
 
-"正是这样，这也正是我理论里的一章。且说——"
-
+“正是这样，这也正是我理论里的一章。且说——”
 
 ===Original===
 
@@ -3985,18 +4084,17 @@ The reporter opened his eyes and his ears. He had stumbled upon something, at an
 
 ===Chinese===
 
-"那是桩旧事了，说来话长，斯卡格斯先生，也不过是本地有点名声的事，"桑德斯上校插话道，"我想它未必能引起您的兴趣——您见惯了纽约那样的大城里真正大案的记录。"
+“那是桩旧事了，说来话长，斯卡格斯先生，也不过是本地有点名声的事，”桑德斯上校插话道，“我想它未必能引起您的兴趣——您见惯了纽约那样的大城里真正大案的记录。”
 
-"可这类事我偏偏非常感兴趣。我多少算得上半个心理学家，常发现最细小、最不起眼的细节里孕育着意味深长的东西。上校，能不能让我听听这个故事？"
+“可这类事我偏偏非常感兴趣。我多少算得上半个心理学家，常发现最细小、最不起眼的细节里孕育着意味深长的东西。上校，能不能让我听听这个故事？”
 
-"哦，可以，只是其中可讲的不多——唯有一样：我是本地少数几个渐渐相信黑人贝里·汉密尔顿并非罪人的人。"
+“哦，可以，只是其中可讲的不多——唯有一样：我是本地少数几个渐渐相信黑人贝里·汉密尔顿并非罪人的人。”
 
-"胡说！胡说！"塔尔博特说，"贝里当然有罪，不过，正如我先前说的，我不怪他。黑人嘛——"
+“胡说！胡说！”塔尔博特说，“贝里当然有罪，不过，正如我先前说的，我不怪他。黑人嘛——”
 
-"彻头彻尾的堕落，"戴维斯说，"你且瞧瞧我这条狗——"
+“彻头彻尾的堕落，”戴维斯说，“你且瞧瞧我这条狗——”
 
-"您若肯同我挪到那边远些的桌子去，我便把想得起的事实都说给您听。"
-
+“您若肯同我挪到那边远些的桌子去，我便把想得起的事实都说给您听。”
 
 ===Original===
 
@@ -4016,16 +4114,15 @@ As unobtrusively as they could, they drew apart from the others and seated thems
 
 两人尽量不惹眼地从旁人中间退出来，拣了一张僻静些的桌子坐下，任塔尔博特同戴维斯照旧为各自的理论争吵不休。酒斟满了，烟点上了，上校便讲起他的故事，还不时夹进自己的评点。
 
-故事讲完，他说："那么，首先，斯卡格斯先生，我好歹算懂些法律，自己就看得出给那黑人定罪所凭的证据何等薄弱，而后来的种种事变，又大大坐实了我认定他无辜的看法。"
+故事讲完，他说：“那么，首先，斯卡格斯先生，我好歹算懂些法律，自己就看得出给那黑人定罪所凭的证据何等薄弱，而后来的种种事变，又大大坐实了我认定他无辜的看法。”
 
-"后来的事变？"
+“后来的事变？”
 
-"是的。"上校隔着桌子俯过身来，声音低成了耳语。"四年前，莫里斯·奥克利身上起了一场大变。这变化是在一天之内来的，谁也不知道缘故。一个喜好交游、和蔼可亲的人，变成了隐士，避不见客，惧怕人群。一个坦率无疑的邻居，变得守口藏舌，连自己的朋友也不敢信了。一个活跃的生意人，变成了闭门枯坐的愁思者。能不见人，他就不见人。信也不写，信也不收——据说连他弟弟的信也不收。而这一切，都是在二十四小时之内发生的。"
+“是的。”上校隔着桌子俯过身来，声音低成了耳语。“四年前，莫里斯·奥克利身上起了一场大变。这变化是在一天之内来的，谁也不知道缘故。一个喜好交游、和蔼可亲的人，变成了隐士，避不见客，惧怕人群。一个坦率无疑的邻居，变得守口藏舌，连自己的朋友也不敢信了。一个活跃的生意人，变成了闭门枯坐的愁思者。能不见人，他就不见人。信也不写，信也不收——据说连他弟弟的信也不收。而这一切，都是在二十四小时之内发生的。”
 
-"可这变故是怎么开头的呢？"
+“可这变故是怎么开头的呢？”
 
-"没人知道，只知道有一天他发了一阵什么神经性的毛病。等医生请到，他已经好些了，却还一直用手紧紧捂着心口。医生自然想在那里给他查一查，可光是一提这话，就像要把他逼疯似的；他妻子也央告那位医生——他是这家相交多年的老朋友——不要再坚持。莫里斯·奥克利原先身子骨结实得很，家里人也从没有谁沾过心脏病的边。"
-
+“没人知道，只知道有一天他发了一阵什么神经性的毛病。等医生请到，他已经好些了，却还一直用手紧紧捂着心口。医生自然想在那里给他查一查，可光是一提这话，就像要把他逼疯似的；他妻子也央告那位医生——他是这家相交多年的老朋友——不要再坚持。莫里斯·奥克利原先身子骨结实得很，家里人也从没有谁沾过心脏病的边。”
 
 ===Original===
 
@@ -4043,18 +4140,17 @@ As unobtrusively as they could, they drew apart from the others and seated thems
 
 ===Chinese===
 
-"真是奇怪。"
+“真是奇怪。”
 
-"奇怪是奇怪，可我有我的理论。"
+“奇怪是奇怪，可我有我的理论。”
 
-"他这些行径，倒像是一个守着秘密的人。"
+“他这些行径，倒像是一个守着秘密的人。”
 
-"嘘！他家的黑人洗衣妇说，他的贴身汗衫里缝着一个暗袋。"
+“嘘！他家的黑人洗衣妇说，他的贴身汗衫里缝着一个暗袋。”
 
-"暗袋？"
+“暗袋？”
 
-"是的。"
-
+“是的。”
 
 ===Original===
 
@@ -4068,14 +4164,13 @@ The Colonel dropped his voice lower.
 
 ===Chinese===
 
-"做什么用的？"斯卡格斯急得直发抖。
+“做什么用的？”斯卡格斯急得直发抖。
 
 上校把声音压得更低。
 
-"我们只能推测，"他说，"不过我说过了，我有我的理论。奥克利是个讲公道的人，因那桩想当然的偷窃而惩办老仆，显然是出于原则。可他也是个骄傲的人，最恨承认自己错了。所以我认定，他头一回受的打击，起因正是发现了他以为失窃的那笔钱。他不肯认这个错，便任由这场误会继续下去；正是他揣在暗袋里的那笔钱，加上生怕被人发觉的病态恐惧，弄得他辞退仆人、丢下生意、闭门谢客。"
+“我们只能推测，”他说，“不过我说过了，我有我的理论。奥克利是个讲公道的人，因那桩想当然的偷窃而惩办老仆，显然是出于原则。可他也是个骄傲的人，最恨承认自己错了。所以我认定，他头一回受的打击，起因正是发现了他以为失窃的那笔钱。他不肯认这个错，便任由这场误会继续下去；正是他揣在暗袋里的那笔钱，加上生怕被人发觉的病态恐惧，弄得他辞退仆人、丢下生意、闭门谢客。”
 
-"这个结论合情合理，上校，而且我得说，我信了。奇怪的是，别人怎么就没有像您这样看出来，把这件事公之于世。"
-
+“这个结论合情合理，上校，而且我得说，我信了。奇怪的是，别人怎么就没有像您这样看出来，把这件事公之于世。”
 
 ===Original===
 
@@ -4093,18 +4188,17 @@ Accordingly he went about nine o’clock the next morning to Oakley’s house. A
 
 ===Chinese===
 
-"这个嘛，您瞧，斯卡格斯先生，世上再没有比那些自以为在思考的人更迟钝的了。我可以放胆说一句：这座镇上再没有第二个人碰到了这件事的真答案，尽管它已经被公开谈论了这么久。至于把它揭出来，谁也不会想到去做。那必定要伤奥克利的感情，他可是我们本地最好的人家之一。"
+“这个嘛，您瞧，斯卡格斯先生，世上再没有比那些自以为在思考的人更迟钝的了。我可以放胆说一句：这座镇上再没有第二个人碰到了这件事的真答案，尽管它已经被公开谈论了这么久。至于把它揭出来，谁也不会想到去做。那必定要伤奥克利的感情，他可是我们本地最好的人家之一。”
 
-"啊，是，说得千真万确。"
+“啊，是，说得千真万确。”
 
 斯卡格斯得到了他想要的一切；事实上，远比他预想的多。上校还拉住他好一阵，把方才阐发的见解又细细铺陈了一番。
 
-记者最后脱身离去时，快快活活地撂下一句："晚安，上校。我要是个罪犯，准得怕您这副善于剖析的头脑！"
+记者最后脱身离去时，快快活活地撂下一句：“晚安，上校。我要是个罪犯，准得怕您这副善于剖析的头脑！”
 
-他咯咯笑着上了楼。"老傻瓜！"他一屁股跌进椅子，喊道，"到手了！到手了！莫里斯·奥克利非见我不可，然后呢？"他坐下来盘算明天该做的事。接着又拿出那套对方式方法满不在乎的气派，决定一切听凭运气——用他自己的话说，去"会一会老奥克利"。
+他咯咯笑着上了楼。“老傻瓜！”他一屁股跌进椅子，喊道，“到手了！到手了！莫里斯·奥克利非见我不可，然后呢？”他坐下来盘算明天该做的事。接着又拿出那套对方式方法满不在乎的气派，决定一切听凭运气——用他自己的话说，去“会一会老奥克利”。
 
 于是第二天早上九点来钟，他去了奥克利家。一个头发花白、眼神悲戚的女人问他来意。
-
 
 ===Original===
 
@@ -4122,18 +4216,17 @@ Accordingly he went about nine o’clock the next morning to Oakley’s house. A
 
 ===Chinese===
 
-"我要见奥克利先生。"他说。
+“我要见奥克利先生。”他说。
 
-"您见不着他。奥克利先生身体不适，不见客。"
+“您见不着他。奥克利先生身体不适，不见客。”
 
-"可我非见他不可，太太；我来是有一桩要紧的公事。"
+“可我非见他不可，太太；我来是有一桩要紧的公事。”
 
-"跟我说同跟他说一样。我是他的妻子，他的一切事务都由我来办。"
+“跟我说同跟他说一样。我是他的妻子，他的一切事务都由我来办。”
 
-"这话我只能对这宅子的主人本人讲。"
+“这话我只能对这宅子的主人本人讲。”
 
-"您见不着他。这是他的吩咐。"
-
+“您见不着他。这是他的吩咐。”
 
 ===Original===
 
@@ -4151,18 +4244,17 @@ It would have been hard to recognise in the Oakley of the present the man of a f
 
 ===Chinese===
 
-"好吧，"斯卡格斯答道，退下了一级台阶，"那是他的损失，不是我的。我尽了本分，没有办到。只消告诉他一句，我是从巴黎来的。"
+“好吧，”斯卡格斯答道，退下了一级台阶，“那是他的损失，不是我的。我尽了本分，没有办到。只消告诉他一句，我是从巴黎来的。”
 
-"巴黎？"女人背后响起一个怨声怨气的嗓音。"莱斯利，你怎么让先生在门口站着？快请他进来。"
+“巴黎？”女人背后响起一个怨声怨气的嗓音。“莱斯利，你怎么让先生在门口站着？快请他进来。”
 
 奥克利太太从门口让开，斯卡格斯走了进去。倘若他从前见过奥克利，此刻定会为这容貌上的变化大吃一惊；但眼前这个神色躲闪、头发花白的男人，并没有让他读出那桩久随身畔、啮人心魄的秘密。那人的脸灰败而枯槁，一双瞪着的、鱼似的眼睛底下刻着深深的纹路。一头白发乱蓬蓬地堆在他苍白的额上，一开口嘴唇就直抽动。
 
-"您是从巴黎来的，先生，巴黎来的？"他说，"进来，进来。"
+“您是从巴黎来的，先生，巴黎来的？”他说，“进来，进来。”
 
 他的动作慌慌张张，没个定准。斯卡格斯跟着他进了书房，那位妻子则朝另一个方向走开了。
 
 如今这个奥克利，很难认出就是几年前的那个人了。强壮的身架消磨得只剩一把骨头，那副额头和下颏上，再也寻不出当年威势的半点踪影。他就像一个立在疯狂边缘发抖的人。那桩负罪的秘密压得他受不住了；眼看主人的手隔不了一会儿就往外套前襟上摸，斯卡格斯自己的手指也不由得抽动起来。
-
 
 ===Original===
 
@@ -4180,18 +4272,17 @@ The reporter looked steadily at the man. He knew that he was in his power, that 
 
 ===Chinese===
 
-"秘密就藏在那里，"他心里说，"不管它是什么，我非到手不可。可是怎么拿——怎么拿？总不能把这人打翻在地，在他自己家里打劫。"可奥克利自己接着就给了他第一个提示。
+“秘密就藏在那里，”他心里说，“不管它是什么，我非到手不可。可是怎么拿——怎么拿？总不能把这人打翻在地，在他自己家里打劫。”可奥克利自己接着就给了他第一个提示。
 
-"您——您——或许带了我弟弟的信儿——我在巴黎的那个弟弟。我有些时候没听到他的音信了。"
+“您——您——或许带了我弟弟的信儿——我在巴黎的那个弟弟。我有些时候没听到他的音信了。”
 
-斯卡格斯的脑筋转得飞快。他记起上校的故事。显然，那位弟弟同这秘密有干系。"机不可失，"他想。于是他大着胆子说："是的，我带了你弟弟的信儿。"
+斯卡格斯的脑筋转得飞快。他记起上校的故事。显然，那位弟弟同这秘密有干系。“机不可失，”他想。于是他大着胆子说：“是的，我带了你弟弟的信儿。”
 
-那人一下子跳起来，又一把抓住自己的胸口。"您带了？您带了？给我。隔了四年，他到底给我捎信儿来了！给我！"
+那人一下子跳起来，又一把抓住自己的胸口。“您带了？您带了？给我。隔了四年，他到底给我捎信儿来了！给我！”
 
 记者目不转睛地盯着这个人。他知道对方已在自己掌中——他那急切劲儿，恰恰会出卖他的克制。
 
-"你弟弟让我告诉你：你怀着一个可怕的秘密，你把它揣在胸口——就在那儿——那儿。我是他的信使。他吩咐你把它交给我。"
-
+“你弟弟让我告诉你：你怀着一个可怕的秘密，你把它揣在胸口——就在那儿——那儿。我是他的信使。他吩咐你把它交给我。”
 
 ===Original===
 
@@ -4211,16 +4302,15 @@ Skaggs seized him. Oakley struggled weakly, but he had no strength. The reporter
 
 奥克利缩了回去，仿佛挨了一击。
 
-"不，不！"他喘着气说，"不，不！我没有秘密。"
+“不，不！”他喘着气说，“不，不！我没有秘密。”
 
 记者朝他逼近一步。斯卡格斯越逼越近，老人抵着墙缩成一团，嘴唇痉挛地蠕动，一只手死命撕扯着自己的胸口。他想尖叫，嗓音却喑哑了，断在一阵喘息的低语里。
 
-"把它给我，照你弟弟的吩咐。"
+“把它给我，照你弟弟的吩咐。”
 
-"不，不，不！那不是他的秘密；是我的。我必须永远把它揣在这儿，你听见没有？揣到死为止。走开！走开！"
+“不，不，不！那不是他的秘密；是我的。我必须永远把它揣在这儿，你听见没有？揣到死为止。走开！走开！”
 
 斯卡格斯一把抓住他。奥克利软弱地挣扎，却毫无力气。记者的手摸向那个暗袋。指尖下触到了一张纸。他把纸抽出来时，奥克利嘶哑地喘了一声，随即提起嗓音发出一声惨痛欲绝的喊叫，倒在地板上，口吐白沫。喊声一起，门厅里响起急促的脚步，奥克利太太猛地推开了门。
-
 
 ===Original===
 
@@ -4236,16 +4326,15 @@ Skaggs had not reckoned on this, but his wits came to the rescue.
 
 ===Chinese===
 
-"出什么事了？"她喊道。
+“出什么事了？”她喊道。
 
-"我捎的信儿让您丈夫受了点震动。"回答是冷冷的。
+“我捎的信儿让您丈夫受了点震动。”回答是冷冷的。
 
-"可他的衣襟敞开了。你的手伸进过他的怀里。你从他身上拿走了东西。还给我，不然我就喊人了。"
+“可他的衣襟敞开了。你的手伸进过他的怀里。你从他身上拿走了东西。还给我，不然我就喊人了。”
 
 斯卡格斯没料到这一手，好在急智救了他。
 
-"你不敢喊人，"他说，"不然全世界都会知道！"
-
+“你不敢喊人，”他说，“不然全世界都会知道！”
 
 ===Original===
 
@@ -4257,11 +4346,11 @@ He moved towards the door, but she sprang in front of him with the fierceness of
 
 ===Chinese===
 
-她无可奈何地绞着双手，哭喊道："啊，还给我，还给我。我们从来没有伤害过你。"
+她无可奈何地绞着双手，哭喊道：“啊，还给我，还给我。我们从来没有伤害过你。”
 
-"可你们伤害了别人；这就够了。"
+“可你们伤害了别人；这就够了。”
 
-他朝门口走去，她却带着护崽母虎般的凶猛扑到他面前。她用牙齿和指甲攻击他。她气得脸色惨白，他竭力招架，又不敢伤她。终于，等怒火烧尽了她最后一分力气，他得以脱身而出。他飞奔着穿过门厅，冲出前门，女人的尖叫声一路追在他身后。直到安然回到大陆饭店自己的房里，他才停下来读那封宝贵的信。随即他一跃而起，喊道："谢天谢地！谢天谢地！我是对的，《宇宙报》要有一场轰动了。贼是那做弟弟的，贝里·汉密尔顿是无辜的人。好哇！现在倒要问问，是谁跑出去追了趟野鹅、白忙一场？是谁该把自己的主意小心轻放？嗬嗬，我的桑德斯老伙计，这顿酒钱记在你账上，老斯卡格西总算在世上做了件好事。"
+他朝门口走去，她却带着护崽母虎般的凶猛扑到他面前。她用牙齿和指甲攻击他。她气得脸色惨白，他竭力招架，又不敢伤她。终于，等怒火烧尽了她最后一分力气，他得以脱身而出。他飞奔着穿过门厅，冲出前门，女人的尖叫声一路追在他身后。直到安然回到大陆饭店自己的房里，他才停下来读那封宝贵的信。随即他一跃而起，喊道：“谢天谢地！谢天谢地！我是对的，《宇宙报》要有一场轰动了。贼是那做弟弟的，贝里·汉密尔顿是无辜的人。好哇！现在倒要问问，是谁跑出去追了趟野鹅、白忙一场？是谁该把自己的主意小心轻放？嗬嗬，我的桑德斯老伙计，这顿酒钱记在你账上，老斯卡格西总算在世上做了件好事。”
 
 ## XVII A Yellow Journal / 十七 黄色报纸
 
@@ -4275,9 +4364,10 @@ He told his story well, with an eye to every one of its salient points. He sent 
 When the editor first got hold of it he said “Huh!” over the opening lines—a few short sentences that instantly pricked the attention awake. He read on with increasing interest. “This is good stuff,” he said at the last page. “Here’s a chance for the *Universe* to look into the methods of Southern court proceedings. Here’s a chance for a spread.”
 
 ===Chinese===
-斯卡格斯先生（Mr. Skaggs）对于自己弄到对莫里斯·奥克利不利的证据所使的那番手段，良心上没有半点不安。东西到了手，这就够了。他振振有词：公司没有灵魂，因此也就没有良心；像他这样一个大公司里的小小零件，又何苦指望它长着这两样东西呢？
 
-他的报道到手了。它鲜活、有味、够戏剧性。它意味着主编的青睐，意味着《宇宙报》（the Universe）的一桩大事，还意味着自己口袋里更厚的一层衬里。他把庆祝的冲动死死按住，先坐下来把他的发现落到纸上，别的都往后靠。
+斯卡格斯先生对于自己弄到对莫里斯·奥克利不利的证据所使的那番手段，良心上没有半点不安。东西到了手，这就够了。他振振有词：公司没有灵魂，因此也就没有良心；像他这样一个大公司里的小小零件，又何苦指望它长着这两样东西呢？
+
+他的报道到手了。它鲜活、有味、够戏剧性。它意味着主编的青睐，意味着《宇宙报》的一桩大事，还意味着自己口袋里更厚的一层衬里。他把庆祝的冲动死死按住，先坐下来把他的发现落到纸上，别的都往后靠。
 
 这篇东西他写得漂亮，每一处要害都照顾到了。他寄去一张据称是贝里·汉密尔顿被捕当时的照片，寄去奥克利宅邸的照片，还有那座仆人一家曾过得那般快活的小屋。他以犀利的笔力描画奥克利这个人——揣着罪孽的秘密，熬得形容枯槁、阴郁乖戾；被人当面说破时，又是何等张皇失措。那座南方老城也得到了描写，城中人士对此案的种种议论一并奉上。文章就摆在那里——清晰，有味，有力。字字句句都像在你眼前一幕幕搬演。斯卡格斯超水平发挥。
 
@@ -4311,13 +4401,14 @@ Meanwhile in the house of Maurice Oakley there were sad times. From the moment t
 Colonel Saunders was distinctly hurt to think that his confidence had been imposed on, and that he had been instrumental in bringing shame upon a Southern name.
 
 ===Chinese===
+
 随后斯卡格斯收到一封电报，乐得他跳了起来。这事归他干了。他要到州首府去，要闯进州长的巢穴虎口拔须，背靠一家大报的全副声势，替人民要求释放一个无辜的人。接下来还会有续篇，有数不尽的风光，还有更多的进账。收到电报一个钟头后，他已经上了南下的路，直奔州首府。
 
 ---
 
 与此同时，莫里斯·奥克利家里正是一片愁云惨雾。打从一家之主在那无力回天的恐惧与疯狂中栽倒在地，这宅门里就没再有太平。起先他妻子还想独自一人驾驭他，顺着他在昏厥醒来时那些疯言疯语哄他。可这些渐渐变成了尖叫、哭喊和咒骂，她不得不敞开久闭的大门，唤人相助。邻居和旧友们赶来帮衬，记者那篇报道没能做到的事，这男人的疯话做到了；因为带着一股无与伦比的狡黠劲，他不停地抓着胸口，大笑，把自己的秘密明明白白嚷出来。即便到这个地步，为着本地上等人家体面，人们原本还想把这事捂进沉默里；无奈听见的耳朵太多，跟着那份黄色报纸又杀到了，把全部新闻顶着烫金大标题端了出来。
 
-桑德斯上校（Colonel Saunders）一想到自己的信任竟遭人利用，自己还亲手给南方人的名声抹了黑，心里着实受了伤。
+桑德斯上校一想到自己的信任竟遭人利用，自己还亲手给南方人的名声抹了黑，心里着实受了伤。
 
 ===Original===
 “To think, suh,” he said generally to the usual assembly of choice spirits—“to think of that man’s being a reporter, suh, a common, ordinary reporter, and that I sat and talked to him as if he were a gentleman!”
@@ -4327,9 +4418,10 @@ Colonel Saunders was distinctly hurt to think that his confidence had been impos
 Old Horace was inanely eloquent for an hour over his pet theory. But there were some in the town who thought differently about the matter, and it was their opinions and murmurings that backed up Skaggs and made it easier for him when at the capital he came into contact with the official red tape.
 
 ===Chinese===
+
 “想想吧，先生，”他照例对着那班高朋雅集慨叹——“想想那个人竟是记者，先生，一个平平常常、普普通通的记者，而我居然坐下来同他攀谈，还当他是位绅士！”
 
-“这不怪您，上校，”老霍勒斯·塔尔博特（Horace Talbot）说，“您做的，不过是任何一位绅士都会做的事。麻烦在于北边人普遍没有荣誉感，先生，没有荣誉感。这位仁兄但凡有点荣誉感，就该把嘴闭上，一切照旧安安稳稳地过下去。如今倒好，一个体面人家蒙了羞，图的是什么？图的是多给一个黑鬼几年自由，而他八成还不稀罕；贝里·汉密尔顿在狱中的日子，比解放以来他尝过的任何日子都更接近奴隶制达到的理想境界。哎呀，先生们，我简直看得见他离开监狱时，眼里噙着悔恨的泪水呢。”
+“这不怪您，上校，”老霍勒斯·塔尔博特说，“您做的，不过是任何一位绅士都会做的事。麻烦在于北边人普遍没有荣誉感，先生，没有荣誉感。这位仁兄但凡有点荣誉感，就该把嘴闭上，一切照旧安安稳稳地过下去。如今倒好，一个体面人家蒙了羞，图的是什么？图的是多给一个黑鬼几年自由，而他八成还不稀罕；贝里·汉密尔顿在狱中的日子，比解放以来他尝过的任何日子都更接近奴隶制达到的理想境界。哎呀，先生们，我简直看得见他离开监狱时，眼里噙着悔恨的泪水呢。”
 
 老霍勒斯就他那套心爱的宏论空洞无物地滔滔了一个钟头。可城里也有些人对此事另有想法，正是这些人的议论和嘀咕给斯卡格斯撑了腰，等他在州首府一头撞上官场的文牍主义时，事情好办了许多。
 
@@ -4341,9 +4433,10 @@ The trial was reviewed; the evidence again brought up and examined. The dignity 
 Berry heard the news with surprise and a half-bitter joy. He had long ago lost hope that justice would ever be done to him. He marvelled at the word that was brought to him now, and he could not understand the strange cordiality of the young white man who met him at the warden’s office. Five years of prison life had made a different man of him. He no longer looked to receive kindness from his fellows, and he blinked at it as he blinked at the unwonted brightness of the sun. The lines about his mouth where the smiles used to gather had changed and grown stern with the hopelessness of years. His lips drooped pathetically, and hard treatment had given his eyes a lowering look. His hair, that had hardly shown a white streak, was as white as Maurice Oakley’s own. His erstwhile quick wits were dulled and imbruted. He had lived like an ox, working without inspiration or reward, and he came forth like an ox from his stall. All the higher part of him he had left behind, dropping it off day after day through the wearisome years. He had put behind him the Berry Hamilton that laughed and joked and sang and believed, for even his faith had become only a numbed fancy.
 
 ===Chinese===
+
 人家告诉他，程序自有定规，什么事也有定的时候。可他抡起锤子一记一记死敲，他背后的嘀咕声越聚越响，《宇宙报》的主编则在自己的编辑室里对着“暴政”与“高压专横”大放雷霆。别的报纸也接了上去，质问凭什么再剥夺此人的自由？对方答复说，此人已经定罪，法律的巨轮岂能因一个浪漫艺术家的书信或一个疯子的呓语就停下、倒转——话音未落，针对此案里上演的那出司法闹剧，一场声势浩大的抗议轰然而起。
 
-庭审被重新翻检，证据重新提出、重新查验。州的尊严受到了威胁。这时候，州做了那件为挽救它摇摇欲坠的体面而非做不可的事。它不肯投降，但它投降了——贝里·汉密尔顿获得特赦。
+庭审被重新翻检，证据重新提出、重新查验。州的尊严受到了威胁。这时候，州做了那件为挽救它摇摇欲坠的体面而非做不可的事。它不肯屈服，却终究妥协了——贝里·汉密尔顿获得特赦。
 
 贝里听到消息，又惊又喜，喜里还掺着苦。他早已断了伸冤有望的念想。如今传到他耳朵里的这个字眼叫他纳罕，典狱长办公室里那个年轻白人待他的那股异样热络，他也琢磨不透。五年铁窗生涯把他变成了另一个人。他不再指望从同类身上得到善意，见了善意他直眨眼，就像见了久违的、过分明亮的太阳直眨眼一样。嘴角那些当年聚拢笑纹的地方变了样，岁岁年年的无望把它们刻得又冷又硬。他的嘴唇可怜巴巴地耷拉着，苛虐的待遇给他的眼睛添上一股阴沉气。他那把本来难得见几根白丝的头发，如今白得赛过莫里斯·奥克利本人。他从前的机灵已经磨钝、磨木了。他活得像头牛，干活既无奔头也无报偿，出得门来，也像头牛从牛栏里走出来。他身上一切高些的东西都留在了身后，在那望不到头的年月里一天一天蜕落。那个会笑、会打趣、会唱歌、会信人的贝里·汉密尔顿，已经被他丢在了身后——因为就连他的信仰，也只剩下一段麻木的空想。
 
@@ -4411,7 +4504,7 @@ When they were within the room he turned and held out his arms to her again, but
 
 ===Chinese===
 
-若不是多年的牢狱生活让贝里把认得的那一点儿字忘了个干净，他本可以在那块门牌上认出吉布森（Gibson）这个姓氏——人家叫他到这扇门前来，拉铃找他的妻子。可他对等着自己的一切一无所知，满怀信心地拉响了门铃。来开门的正是范妮本人。报纸上登的消息她一条也没有漏看，只是一直默默忍着，指望贝里能免掉找着她的这份痛楚。如今他站在她面前，尽管面容枯槁，她还是一眼就认出了他。
+若不是多年的牢狱生活让贝里把认得的那一点儿字忘了个干净，他本可以在那块门牌上认出吉布森这个姓氏——人家叫他到这扇门前来，拉铃找他的妻子。可他对等着自己的一切一无所知，满怀信心地拉响了门铃。来开门的正是范妮本人。报纸上登的消息她一条也没有漏看，只是一直默默忍着，指望贝里能免掉找着她的这份痛楚。如今他站在她面前，尽管面容枯槁，她还是一眼就认出了他。
 
 “范妮，”他说着向她张开双臂，声音里含着长久渴念的全部辛酸哀楚，“你不认得我了？”
 
@@ -4561,7 +4654,7 @@ He staggered down the steps, blinded by his emotions, and set his face towards t
 
 “是啊，我们不明白，”他一边走出门去一边笑道，“我们不明白。”
 
-他跌跌撞撞地下了台阶，情绪迷乱得两眼发花，把脸朝着那处暂时租下的小寓所走去。人生看来再没有一件事可做了。然而他知道，要活就得做工，尽管这份力气似乎已不值得花费。他这时才想起，《宇宙报》（*Universe*）曾把报馆大楼里副门房的差事许给他。他要去接下这份差事，将来有一天，也许——那个“也许”究竟是什么意思，他自己也拿不准。可是随着头脑渐渐清醒，他终于明白了：一股阴沉而凶狠的怒火，正在他心里对那个用谎言偷走他妻子的男人闷烧。这怒火来得很慢，却越烧越烈。
+他跌跌撞撞地下了台阶，情绪迷乱得两眼发花，把脸朝着那处暂时租下的小寓所走去。人生看来再没有一件事可做了。然而他知道，要活就得做工，尽管这份力气似乎已不值得花费。他这时才想起，《宇宙报》曾把报馆大楼里副门房的差事许给他。他要去接下这份差事，将来有一天，也许——那个“也许”究竟是什么意思，他自己也拿不准。可是随着头脑渐渐清醒，他终于明白了：一股阴沉而凶狠的怒火，正在他心里对那个用谎言偷走他妻子的男人闷烧。这怒火来得很慢，却越烧越烈。
 
 ===Original===
 
@@ -4615,8 +4708,6 @@ The gamblers who were sitting up with the dead wondered who the old fool was who
 
 守着死人守灵的赌徒们暗自纳闷：这个老傻瓜是谁——他望着他们那不再作声的伙伴，然后抬起眼睛，像是在祷告。
 
----
-
 ===Original===
 
 When Gibson was laid away, there were no formalities between Berry and his wife; they simply went back to each other. New York held nothing for them now but sad memories. Kit was on the road, and the father could not bear to see his son; so they turned their faces southward, back to the only place they could call home. Surely the people could not be cruel to them now, and even if they were, they felt that after what they had endured no wound had power to give them pain.
@@ -4629,6 +4720,6 @@ It was not a happy life, but it was all that was left to them, and they took it 
 
 吉布森落葬之后，贝里和他妻子之间没有再讲什么虚礼；他们只是回到了彼此身边。纽约如今留给他们的一切，只有伤心的记忆。基特随戏班跑码头去了，做父亲的不忍再见儿子；于是他们掉头向南，回到那唯一还能称作家的地方。那些人如今总不至于再狠心待他们了；即便还要狠心，他们也觉得，经过这一场劫难之后，再没有什么伤口伤得了他们了。
 
-莱斯利·奥克利（Leslie Oakley）听说他们回来了，便亲自动手，把院子里的那间小屋重新收拾布置一番，留给他们住。这位白发妇人恳求他们在那小屋里安度余年，享一份安宁舒适。这是她所能作出的唯一补偿。他们也依了她，一半为安她的心，一半为安顿自己，住进了那间小屋。此后，多少个夜晚，他们紧握着双手对坐，听着隔着院子传来的疯人嘶喊，想着他给他们、也给他自己带来的一切。
+莱斯利·奥克利听说他们回来了，便亲自动手，把院子里的那间小屋重新收拾布置一番，留给他们住。这位白发妇人恳求他们在那小屋里安度余年，享一份安宁舒适。这是她所能作出的唯一补偿。他们也依了她，一半为安她的心，一半为安顿自己，住进了那间小屋。此后，多少个夜晚，他们紧握着双手对坐，听着隔着院子传来的疯人嘶喊，想着他给他们、也给他自己带来的一切。
 
 这算不上幸福的日子，但已是留给他们的全部，他们毫无怨言地领受了，因为他们知道，面对一种比自己的意志强大得无限的意志，他们是无力抗争的。

@@ -1,4 +1,4 @@
-## III
+## III / 第三章
 
 ===Original===
 Ross stood cautiously against the wall of his darkened room, his head turned toward the slightly open door. A slight shuffling sound had awakened him, and he was now as ready as a cat before her spring. But he did not hurl himself at the figure now easing the door farther open. He waited until the visitor was approaching the bunk before he slid along the wall, closing the door and putting his shoulders against it.

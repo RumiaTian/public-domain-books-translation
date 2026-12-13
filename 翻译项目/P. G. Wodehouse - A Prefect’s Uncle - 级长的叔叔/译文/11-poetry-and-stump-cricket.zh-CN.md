@@ -1,4 +1,4 @@
-## XI Poetry and Stump-Cricket / 十一 诗歌与残桩板球
+## XI Poetry and Stump-Cricket / 第十一章 诗歌与残桩板球
 
 ===Original===
 The Old Beckfordians’ match came off in due season, and Pringle enjoyed it thoroughly. Though he only contributed a dozen in the first innings, he made up for this afterwards in the second, when the School had a hundred and twenty to get in just two hours. He went in first with Marriott, and they pulled the thing off and gave the School a ten wickets victory with eight minutes to spare. Pringle was in rare form. He made fifty-three, mainly off the bowling of a certain J. R. Smith, whose fag he had been in the old days. When at School, Smith had always been singularly aggressive towards Pringle, and the latter found that much pleasure was to be derived from hitting fours off his bowling. Subsequently he ate more strawberries and cream than were, strictly speaking, good for him, and did the honours at the study tea-party with the grace of a born host. And, as he had hoped, Miss Mabel Lorimer *did* ask what that silver-plate was stuck on to that bat for.
@@ -34,7 +34,7 @@ After lunch the Colonel was in the habit of taking Pringle for a stroll in the g
 “Let me see,” said the Colonel, as Pringle finished the description of how point had almost got to the square cut which had given him his century against Charchester, “you’re out of the Upper Fifth now, aren’t you? I always used to think you were going to be a fixture there. You are like your father in that way. I remember him at Rugby spending years on end in the same form. Couldn’t get out of it. But you did get your remove, if I remember?”
 
 ===Chinese===
-「我想想，」上校说。此时普林格尔刚讲究完那个差点被点位守场员够着的斜切球——正是那一击让他在对查彻斯特的比赛中攒下百分。「你已经不在上五年级（Upper Fifth）了吧？我从前总以为你会在那儿扎下根来。这一点你像你父亲。我记得他在拉格比（Rugby）念书时，同一个年级一待就是好几年，怎么也升不上去。不过你倒是升了级，如果我没记错？」
+“我想想，”上校说。此时普林格尔刚讲完那个差点被切位守场员够着的斜切球——正是那一击让他在对查彻斯特的比赛中攒下百分。“你已经不在上五年级（Upper Fifth）了吧？我从前总以为你会在那儿扎下根来。这一点你像你父亲。我记得他在拉格比（Rugby）念书时，同一个年级一待就是好几年，怎么也升不上去。不过你倒是升了级，如果我没记错？”
 
 ===Original===
 “Rather,” said Pringle, “years ago. That’s to say, last term. And I’m jolly glad I did, too.”
@@ -48,15 +48,15 @@ Pringle explained the peculiar disadvantages that attended membership of the Upp
 “I don’t think a man ought to be allowed to spend his money in these special prizes,” he concluded; “at any rate they ought to be Sixth Form affairs. It’s hard enough having to do the ordinary work and keep up your cricket at the same time.”
 
 ===Chinese===
-「那还用说，」普林格尔说，「几年前就升了。也就是说，上学期。而且我高兴得很。」
+“那还用说，”普林格尔说，“几年前就升了。也就是说，上学期。而且我高兴得很。”
 
 他那颗游移的记忆又回到了诗歌奖上。
 
-「哦，」上校说，「这是为何？」
+“哦，”上校说，“这是为何？”
 
 普林格尔解释了夏季学期里上五年级成员所承受的特殊苦处。
 
-「我认为不该允许学生在这类专项奖上花钱，」他总结道，「至少该是六年级的事。一边应付日常功课一边维持板球水准，已经够难的了。」
+“我认为不该允许人把钱花在设立这类专项奖上，”他总结道，“至少该是六年级的事。一边应付日常功课一边维持板球水准，已经够难的了。”
 
 ===Original===
 “They are compulsory then?”
@@ -70,15 +70,15 @@ Pringle explained the peculiar disadvantages that attended membership of the Upp
 “Dido,” said the Colonel dreamily. “Death of Dido. Where have I heard either a story or a poem or a riddle or something in some way connected with the death of Dido? It was years ago, but I distinctly remember having heard somebody mention the occurrence. Oh, well, it will come back presently, I dare say.”
 
 ===Chinese===
-「这么说报名是强制的？」
+“这么说报名是强制的？”
 
-「没错。我管这叫骗局。在贝克福德跟我合用书房的那家伙就在上五年级，压力之下头发都熬白了。最糟的是，我还答应过帮他，可我好像怎么也挤不出时间来干这件事。要是能偶尔匀出一两个钟头，我能写出一首了不起的诗来。」
+“没错。我管这叫骗局。在贝克福德跟我合用书房的那家伙就在上五年级，压力之下头发都熬白了。最糟的是，我还答应过帮他，可我好像怎么也挤不出时间来干这件事。要是能偶尔匀出一两个钟头，我能写出一首了不起的诗来。”
 
-「今年的题目是什么？」
+“今年的题目是什么？”
 
-「狄多（Dido）之死。他们老是对死亡情有独钟。去年是加图（Cato），前年是尤利乌斯·凯撒（Julius Caesar）。他们的心思未免太阴郁了。我看不妨换个欢快点的题目试试。」
+“狄多（Dido）之死。他们老是对死亡情有独钟。去年是加图（Cato），前年是尤利乌斯·凯撒（Julius Caesar）。他们的心思未免太阴郁了。我看不妨换个欢快点的题目试试。”
 
-「狄多，」上校悠悠说道，「狄多之死。我是在哪儿听过一个故事还是一首诗还是一条谜语，总之和狄多之死沾边的东西来着？那是好几年前了，可我分明记得听人提起过这件事。哦，算了，过一会儿准能想起来。」
+“狄多，”上校悠悠说道，“狄多之死。我是在哪儿听过一个故事还是一首诗还是一条谜语，总之和狄多之死沾边的东西来着？那是好几年前了，可我分明记得听人提起过这件事。哦，算了，过一会儿准能想起来。”
 
 ===Original===
 It did come back presently. The story was this. A friend of Colonel Ashby’s﻿—the onetime colonel of his regiment, to be exact﻿—was an earnest student of everything in the literature of the country that dealt with Sport. This gentleman happened to read in a publisher’s list one day that a limited edition of *The Dark Horse*, by a Mr. Arthur James, was on sale, and might be purchased from the publisher by all who were willing to spend half a guinea to that end.
@@ -90,9 +90,9 @@ It did come back presently. The story was this. A friend of Colonel Ashby’s﻿
 ===Chinese===
 不一会儿果然想了起来。故事是这样的。阿什比上校的一位朋友——确切说，是他团里的前任团长——是个孜孜不倦的研究者，专攻本国文学中一切与运动有关的内容。这位先生有一天碰巧在出版社的书目里读到：某位亚瑟·詹姆斯先生（Mr. Arthur James）所著《黑马》（*The Dark Horse*）限量版有售，凡愿意为此花上半几尼（guinea）者，均可向出版社购买。
 
-「于是老马修斯（Matthews），」上校说，「就邮购了这本书。还以为准是本运动小说呢，你懂的。他拆开包裹时的失望，我一辈子忘不了。原来是本诗集。全名是《黑马，及其他悲剧研究》（*The Dark Horse, and Other Studies in the Tragic*）。」
+“于是老马修斯（Matthews），”上校说，“就邮购了这本书。还以为准是本运动小说呢，你懂的。他拆开包裹时的失望，我一辈子忘不了。原来是本诗集。全名是《黑马，及其他悲剧研究》（*The Dark Horse, and Other Studies in the Tragic*）。”
 
-「马修斯这人无论好诗坏诗都一窍不通。《黑马》本身写的是中世纪的一位骑士，你瞧。而且写得荒唐透顶。马修斯从前时常念几段给我听。他离团的时候，把这本书留给我作临别赠礼。他说，我是他认识的人里唯一在这桩事上真正同情他的。我至今还留着。就在藏书室某个地方，你要是想看的话。让我想起它来的，正是你提到的狄多。据我记忆所及，第二首诗写的正是狄多之死。我鉴赏不了诗，但我可不觉得它有多好。不过嘛，你或许能从里头捡出一两个窍门。进门右手边下面两层书架的某一层应该就有。除非被人拿走了。不过那不太可能。我们这儿的人读诗都不怎么热心。」
+“马修斯这人无论好诗坏诗都一窍不通。《黑马》本身写的是中世纪的一位骑士，你瞧。而且写得荒唐透顶。马修斯从前时常念几段给我听。他离团的时候，把这本书留给我作临别赠礼。他说，我是他认识的人里唯一在这桩事上真正同情他的。我至今还留着。就在藏书室某个地方，你要是想看的话。让我想起它来的，正是你提到的狄多。据我记忆所及，第二首诗写的正是狄多之死。我鉴赏不了诗，但我可不觉得它有多好。不过嘛，你或许能从里头捡出一两个窍门。进门右手边下面两层书架的某一层应该就有。除非被人拿走了。不过那不太可能。我们这儿的人读诗都不怎么热心。”
 
 ===Original===
 Pringle thanked him for his information, and went back to the stable-yard, where he lost the fourth test match by sixteen runs, owing to preoccupation. You can’t play a yorker on the leg-stump with a thin walking-stick if your mind is occupied elsewhere. And the leg-stump yorkers of James, the elder (by a minute) of the two Ashbys, were achieving a growing reputation in Charchester cricket circles.
@@ -122,11 +122,11 @@ But Beckford’s star was to ascend again. Pringle’s mind was made up. He woul
 And the teams went in to tea.
 
 ===Chinese===
-「这位年轻击球手坚到最后一刻不曾出局，一走进凉棚，」普林格尔一边穿上外套一边说，「迎接他的便是经久不息、震耳欲聋的欢呼声。他那二十三分未出局，是在查彻斯特所能拿出的最凶悍的投球面前、在一条始终奸诈的球道上（顶头那端有块砖松了）攒下的，是一番英勇绝伦、独一无二的壮举。」
+“这位年轻击球手坚到最后一刻不曾出局，一走进凉棚，”普林格尔一边穿上外套一边说，“迎接他的便是经久不息、震耳欲聋的欢呼声。他那二十三分未出局，是在查彻斯特所能拿出的最凶悍的投球面前、在一条始终奸诈的球道上（顶头那端有块砖松了）攒下的，是一番英勇绝伦、独一无二的壮举。”
 
-「哦，*行了*吧，」败方球队说。
+“哦，*行了*吧，”败方球队说。
 
-「你要是靠运气捡了一场，」詹姆斯说，「也没什么了不起。等着下个探访星期日吧。」
+“你要是靠运气捡了一场，”詹姆斯说，“也没什么了不起。等着下个探访星期日吧。”
 
 于是两队人马进去喝茶。
 
@@ -160,13 +160,13 @@ Lorimer perused it hastily.
 It seemed to strike him as quite a novel idea. “Yes, not bad, is it?”
 
 ===Chinese===
-「给你，」普林格尔说，「只是份草稿，不过反正*在这儿*了。」
+“给你，”普林格尔说，“只是份草稿，不过反正*在这儿*了。”
 
 洛里默匆匆览了一遍。
 
-「可是，我说，」他以惊讶且敬畏的口吻评论道，「这诗相当不赖啊。」
+“可是，我说，”他以惊讶且敬畏的口吻评论道，“这诗相当不赖啊。”
 
-这念头似乎让他觉得很新鲜。「是啊，不坏，对吧？」
+这念头似乎让他觉得很新鲜。“是啊，不坏，对吧？”
 
 ===Original===
 “But it’ll get the prize.”
@@ -182,14 +182,14 @@ He did not mention how, and Lorimer did not ask.
 He thus, it will be noticed, concluded a painful and immoral scene by speaking perfect truth. A most gratifying reflection.
 
 ===Chinese===
-「可它会得奖的。」
+“可它会得奖的。”
 
-「哦，那咱们得想点什么法子阻止它。」
+“哦，那咱们得想点什么法子阻止它。”
 
 他没说怎么阻止，洛里默也没问。
 
-「呃，不管怎么说，」洛里默道，「多谢了。你没为这个折腾得太苦吧？」
+“呃，不管怎么说，”洛里默道，“多谢了。你没为这个折腾得太苦吧？”
 
-「哦不，」普林格尔轻飘飘地说，「哪儿的话。一点儿不费事。」
+“哦不，”普林格尔轻飘飘地说，“哪儿的话。一点儿不费事。”
 
 由此可见，他就这样以一句大实话，给这幕痛苦而不道德的场景画上了句号。着实令人欣慰。

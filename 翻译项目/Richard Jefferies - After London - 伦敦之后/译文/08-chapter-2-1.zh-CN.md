@@ -25,7 +25,7 @@ Instead of a lock, the chest was fastened by a lengthy thong of oxhide, which no
 ===Original===
 Besides the parchments which were nearest the top, as most in use, there were three books, much worn and decayed, which had been preserved, more by accident than by care, from the libraries of the ancients. One was an abridged history of Rome, the other a similar account of English history, the third a primer of science or knowledge; all three, indeed, being books which, among the ancients, were used for teaching children, and which, by the men of those days, would have been cast aside with contempt.
 ===Chinese===
-最常用、因而搁在最上层的羊皮纸之外，箱里还有三本书，磨损朽坏得厉害，是从古人的藏书里传下来的——与其说靠爱护，不如说靠偶然。一本是罗马史节略，一本是英格兰史的同类简编，第三本是科学或知识的启蒙读本；其实三本都是古人用来教孩子的书，而在今人看来，本该不屑一顾地撇在一边。
+最常用、因而搁在最上层的羊皮纸之外，箱里还有三本书，磨损朽坏得厉害，是从古人的藏书里传下来的——与其说靠爱护，不如说靠偶然。一本是罗马史节略，一本是英格兰史的同类简编，第三本是科学或知识的启蒙读本；其实三本都是古人用来教孩子的书，而在彼时之人看来，本该不屑一顾地撇在一边。
 
 ===Original===
 Exposed for years in decaying houses, rain and mildew had spotted and stained their pages; the covers had rotted away these hundred years, and were now supplied by a broad sheet of limp leather with wide margins far overlapping the edges; many of the pages were quite gone, and others torn by careless handling. The abridgment of Roman history had been scorched by a forest fire, and the charred edges of the leaves had dropped away in semicircular holes. Yet, by pondering over these, Felix had, as it were, reconstructed much of the knowledge which was the common (and therefore unvalued) possession of all when they were printed.

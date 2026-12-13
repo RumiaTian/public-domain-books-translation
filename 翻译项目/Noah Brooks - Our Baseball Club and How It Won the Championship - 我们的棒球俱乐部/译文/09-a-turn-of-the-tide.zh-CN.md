@@ -1,4 +1,4 @@
-## VIII A Turn of the Tide / VIII 潮势逆转
+## VIII A Turn of the Tide / 第八章 潮势逆转
 
 ===Original===
 Defeat, utter and overwhelming, followed the Catalpas to Bluford, where they played the “Zoo-Zoo Nine” of that city. The “Zoo-Zoos” were picked players, the lineal descendants of a company of Illinois Zouaves renowned in the Civil War for their bravery, dash, and skill as skirmishers. The original founders of the club had long since disappeared from the field of action, but their successors bore up the banner of their illustrious namesakes with infinite credit. None of the Catalpa people had gone to Bluford to witness the game, Al Heaton being sick at home and the other immediate friends of the Nine being too busy with their farms and merchandise. And so it happened that the only news that came to the town from Bluford dribbled in from the Keokuck evening papers, sent by wire to the editor of *The Catalpa Leaf*, late at night. Mr. Downey did not think it worth while to post on his bulletin board the discouraging news that the “Zoo-Zoo Nine” had beaten the Catalpas by a score of eleven to one. But the news got out, of course, for the whole town was on the alert to hear the result from Bluford.
@@ -32,7 +32,7 @@ Something of this talk reached the ears of Al Heaton, who was still suffering fr
 Little Dan promised stoutly that he would give Tom the message. Whether he did or not, it came to pass that Henry Jackson and Thomas Selby had a discussion, that very night, and that Dr. Selby sent his son home with strict injunctions to cover his face with brown paper and vinegar, while the big-fisted Henry went to bed with a bit of raw beef on his eye.
 
 ===Chinese===
-这些闲话有几句传到了阿尔·希顿的耳朵里，他的寒热病还没有好利索。他抓起那瓶驱胆药水，朝吓坏了的小弟弟晃着（这孩子是被打发去药店办事的，把那边的闲话学舌了回来），说：「丹（Dan），你要是在街上再听见这种混账胡话，就去告诉汤姆·塞尔比，我要他狠揍第一个说咱们九人队坏话的家伙。听明白了没有？」
+这些闲话有几句传到了阿尔·希顿的耳朵里，他的寒热病还没有好利索。他抓起那瓶利胆药水，朝吓坏了的小弟弟晃着（这孩子是被打发去药店办事的，把那边的闲话学舌了回来），说：「丹（Dan），你要是在街上再听见这种混账胡话，就去告诉汤姆·塞尔比，我要他狠揍第一个说咱们九人队坏话的家伙。听明白了没有？」
 
 小丹一口应承，说一定把话带到。不管他带没带到，反正当天夜里，亨利·杰克逊（Henry Jackson）和托马斯·塞尔比（Thomas Selby）果然「理论」了一番：塞尔比医生严令儿子回家用棕纸蘸醋敷脸，而那位拳头硕大的亨利则贴着一片生牛肉上了床，敷在眼睛上。
 

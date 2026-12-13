@@ -1,4 +1,4 @@
-## XXIX Cope Again in the Country / XXIX 科普重回乡间
+## XXIX Cope Again in the Country / 第二十九章 科普重回乡间
 
 ===Original===
 Medora treated Hortense to a few cautious soundings, decided that another locale was the thing to do her good, and sent her South forthwith.
@@ -21,9 +21,10 @@ Thus, when Medora herself went forth to meet the spring among the sandhills, she
 Cope, with the first warm days, had gone back to the blue serge suit of the past autumn, and he filled it even less well than before. And his face was thin to correspond.
 
 ===Chinese===
-「你需要这个，」她直截了当地对他说，「——你需要换换环境，不管多么轻微、多么短暂。你实在是瘦了。你简直让我巴不得那些论文（thesises）——」
-「是 theses，」科普纠正她道，颇有些没精打采。
-「——那就但愿这些 theses 从来没有被发明出来好了。说句家常话，你简直有点『形容枯槁』了。」
+
+「你需要这个，」她直截了当地对他说，「——你需要换换环境，不管多么轻微、多么短暂。你实在是瘦了。你简直让我巴不得那些『论文』（误读作 thesises）——」
+「应作论文复数（theses），」科普纠正她道，颇有些没精打采。
+「——那就但愿这些论文从来没有被发明出来好了。说句家常话，你简直有点『形容枯槁』了。」
 天一转暖，科普便又穿回了去年秋天那套蓝色哔叽西服，而如今把它撑起来，比从前更见空荡。他的脸也相应地清瘦了。
 
 ===Original===
@@ -81,9 +82,10 @@ Her elbow was on the back of the settle and close to his shoulder. His face caug
 “And what is Mr. Lemoyne doing this evening?” presently asked Mrs. Phillips in a dreamy undertone. Her manner was casual and negligent; her voice was low and leisurely. She seemed to place Lemoyne at a distance of many, many leagues. “Rehearsing, I suppose?”
 
 ===Chinese===
+
 她的臂肘支在高背长椅的靠背上，紧挨着他的肩头。他的脸上映着火光。
 「哦，我好好的，我向你保证，」他说。
-「你气色确实真的好多了，」卡罗琳自顾自地发表意见。「这空气就是一切。才呼吸了几个钟头——」
+「你气色确实好多了，」卡罗琳自顾自地发表意见。「这空气就是一切。才呼吸了几个钟头——」
 「劳驾，卡罗琳，往火上再添一小块木头，」她的女恩主说道。
 「让我来，」科普说。他敏捷地起身，添上一两根柴，随后便站在火光的边缘不再挪动。他指望再没有人说他看上去多么清瘦苍白。
 「勒莫因先生今晚在做些什么呢？」过了一会儿，菲利普斯太太以一种悠悠的低调问道。她的态度闲散疏懒，嗓音低缓从容，仿佛把勒莫因放在了千山万水之外。「我猜，是在排练吧？」

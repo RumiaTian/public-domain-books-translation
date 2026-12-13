@@ -14,8 +14,6 @@ Grape juice, pineapple juice, orange juice, apple juice﻿ … why did people lo
 
 葡萄汁、菠萝汁、橙汁、苹果汁……不过是早餐要了四五种果汁，人们凭什么就用那种眼神看他？
 
----
-
 ===Original===
 “Agnes, it was ghastly. I was built like a sack. A sackful of skunk cabbage, I swear. And I was a green-brown color and had hair like a latrine mop. Agnes, I was sick with misery. It just isn’t possible for anybody to feel so low. I can’t shake it at all. And the whole world was like the underside of a log. It wasn’t that, though. It wasn’t just one bunch of things. It was everything. It was a world where things just weren’t worth living. I can’t come out of it.﻿ …”
 
@@ -25,8 +23,6 @@ Grape juice, pineapple juice, orange juice, apple juice﻿ … why did people lo
 “阿格尼丝，太可怕了。我的身架活像一条口袋。一条装满臭菘的口袋，我发誓。我还是绿不楞登的褐色，头发活像茅厕里的拖把。阿格尼丝，我愁得要吐。人不可能情绪低到这个地步，根本不可能。我一点儿也缓不过来。整个世界就像一根烂木头翻过来的底面。还不止呢。不是单单哪一路事情不对，是样样都不对。那是一个什么都活不下去的世界。我出不来呀……”
 
 “特蕾莎，那不过是个梦。”
-
----
 
 ===Original===
 Sausage, only four little links for an order. Did people think he was a glutton because he had four orders of sausage? It didn’t seem like very much.
@@ -42,15 +38,11 @@ Sausage, only four little links for an order. Did people think he was a glutton 
 
 “特蕾莎，那不过是个梦。忘了吧。”
 
----
-
 ===Original===
 The stares a man must suffer just to get a dozen pancakes on his plate! What was the matter with people who called four pancakes a tall stack? And what was odd about ordering a quarter of a pound of butter? It was better than having twenty of those little pats each on its coaster.
 
 ===Chinese===
 不过是往盘子里要了一打薄煎饼，一个男人就得承受多少白眼！把四张饼称作“高摞”，这帮人是什么毛病？要四分之一磅黄油又有什么好大惊小怪的？总比要二十小块、每块单垫一个小碟儿的强吧。
-
----
 
 ===Original===
 “Agnes, we all of us had eyes that bugged out. And we stank! We were bloated, and all the time it rained a dirty green rain that smelled like a four letter word. Good grief, girl! We had hair all over us where we weren’t warts. And we talked like cracked crows. We had crawlers. I itch just from thinking about it. And the dirty parts of the dream I won’t even tell you. I’ve never felt so blue in my life. I just don’t know how I’ll make the day through.”
@@ -61,8 +53,6 @@ The stares a man must suffer just to get a dozen pancakes on his plate! What was
 “阿格尼丝，我们一个个眼睛都暴凸出来。而且臭！我们浑身浮肿，天上一直下着污绿的雨，那味儿闻着像个四字母的脏字。老天爷，姑娘！我们浑身长毛，没长毛的地方全是疣子。说起话来像破了嗓的乌鸦。我们身上还养着爬虫。光想想我就痒。梦里那些腌臜部分我都不好意思跟你说。我这辈子没这么丧过。真不知道这一天怎么熬过去。”
 
 “特蕾莎，宝贝儿，一个梦怎么就让你难受成这样？”
-
----
 
 ===Original===
 There isn’t a thing wrong with ordering three eggs sunny-side up, and three over easy, and three poached ever so soft, and six of them scrambled. What law says a man should have all of his eggs fixed alike? Nor is there anything wrong with ordering five cups of coffee. That way the girl doesn’t have to keep running over with refills.
@@ -174,8 +164,6 @@ Bascomb ran out into the street.
 
 “看来我和那位小姐做了同一个丧气的梦，每个细节都一模一样。”
 
----
-
 ===Original===
 Not knowing what dreams are (and we do not know) we should not find it strange that two people might have the same dream. There may not be enough of them to go around, and most dreams are forgotten in the morning.
 
@@ -230,8 +218,6 @@ Nervous disorders took a fearful rise as people tried to stay awake to avoid the
 
 人们强撑着不睡以躲避这可憎之物，又身不由己地睡去、蒙受那场糟践——神经官能症的发病率骇人地蹿升。
 
----
-
 ===Original===
 It is no joke to experience the same loathsome dream all night every night. It had actually come to that. *All* the people were dreaming it *all* night *every* night. It had passed from being a joke to being a universal menace. Even the sudden new millionaires who rushed their cures to the market were not happy. They also suffered whenever they slept, and they knew that their cures were not cures.
 
@@ -273,8 +259,6 @@ The mad dream disappeared as suddenly as it had appeared. The world came back to
 而这，或许正是转折点。
 
 疯狂的梦消失得同它降临一样突然。世界带着一声讪笑回归正常。一切结束了。从发端到收场，共六个星期。
-
----
 
 ===Original===
 Bascomb Swicegood, a morning type, felt excellent this morning. He breakfasted at Cahill’s, and he ordered heavily as always. And he listened with half an ear to the conversation of two girls at the table next to his.

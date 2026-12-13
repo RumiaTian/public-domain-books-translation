@@ -6,7 +6,7 @@ London brooded under a grey sky. There had been rain in the night, and the trees
 Mr. Crocker was about fifty years of age, clean-shaven and of a comfortable stoutness. He was frowning as he read. His smooth, good-humoured face wore an expression which might have been disgust, perplexity, or a blend of both. His wife, on the other hand, was looking happy. She extracted the substance from her correspondence with swift glances of her compelling eyes, just as she would have extracted guilty secrets from Bingley, if he had had any. This was a woman who, like her sister Nesta, had been able all her life to accomplish more with a glance than other women with recrimination and threat. It had been a popular belief among his friends that her late husband, the well-known Pittsburg millionaire G. G. van Brunt, had been in the habit of automatically confessing all if he merely caught the eye of her photograph on his dressing table.
 
 ===Chinese===
-伦敦顶着一片灰蒙蒙的天，郁郁地出神。夜里下过一场雨，树上的水还没滴尽。不过片刻之后，铅灰色的雾霭里渐渐洇出一块水汪汪的蓝天：太阳便打这道云缝里探头下来，起初还羞羞答答，不多时胆气渐壮，俯瞰起格罗夫纳广场（Grosvenor Square）那片时髦而讲究身份的草坪来。阳光蹑手蹑脚溜过广场，爬上德雷斯代尔府（Drexdale House）厚重的石墙——直到不久前，这里还是同名伯爵的伦敦宅邸——接着又穿过早餐室的窗子，轻轻逗弄起宾利·克罗克先生（Mr. Bingley Crocker）那半秃的头顶；这位先生不久前才离开美利坚合众国的纽约，正埋头读着晨报。至于在桌子那一头忙着拆阅信件的克罗克太太，阳光却没敢招惹。倘若真招惹了，她准会摇铃把管家贝利斯（Bayliss）叫来放下遮帘，因为无论放肆来自人类还是来自大自然，她一概概不接受。
+伦敦顶着一片灰蒙蒙的天，郁郁地出神。夜里下过一场雨，树上的水还没滴尽。不过片刻之后，铅灰色的雾霭里渐渐洇出一块水汪汪的蓝天：太阳便打这道云缝里探头下来，起初还羞羞答答，不多时胆气渐壮，俯瞰起格罗夫纳广场（Grosvenor Square）那片时髦而讲究身份的草坪来。阳光蹑手蹑脚溜过广场，爬上德雷斯代尔府（Drexdale House）厚重的石墙——直到不久前，这里还是同名伯爵的伦敦宅邸——接着又穿过早餐室的窗子，轻轻逗弄起宾利·克罗克先生（Mr. Bingley Crocker）那半秃的头顶；这位先生不久前才离开美利坚合众国的纽约，正埋头读着晨报。至于在桌子那一头忙着拆阅信件的克罗克太太，阳光却没敢招惹。倘若真招惹了，她准会摇铃把管家贝利斯（Bayliss）叫来放下遮帘，因为无论放肆来自人类还是来自大自然，她一概不接受。
 
 克罗克先生年约五十，脸刮得干干净净，身材发福得舒舒服服。他读着报，眉头拧了起来。那张光滑和气的脸上挂着一副表情——你既可以管它叫嫌恶，也可以管它叫困惑，还可以说它是二者的合金。他太太却恰恰相反，满面喜色。她那双有慑服力的眼睛只消疾扫几眼，便从往来信函里榨出了实质内容，正如当年宾利肚里倘若藏过什么亏心的秘密，她也能照此办理。这是一个这样的女人：跟她妹妹内斯塔一样，一辈子都靠一瞥成事，换别的女人，就得靠反唇相讥加威吓。他的朋友们当中一度流传着一个说法：她那位已故的前夫、赫赫有名的匹兹堡百万富翁 G. G. 范布伦特（G. G. van Brunt），只要在梳妆台上跟她照片的目光一碰，就会条件反射似的全盘招供。
 
@@ -334,7 +334,7 @@ Mr. Crocker breathed heavily through his nose.
 “Yes, sir.”
 
 ===Chinese===
-「简单得很，先生。萨里掷币获胜，先攻。海沃德和霍布斯打头阵。海沃德喊霍布斯跑个短打，后者没来得及赶过去，被中路野手传杀出局。下一个上的是海斯。他出了击球线，被截杀。杜卡特和海沃德顾念着球道发黏，打出一段漂亮的搭档，直到杜卡特被一记落点极刁的内转折球投杀，海沃德又在二号截击位吃了一记 googly 变向球被接杀。此后哈里森和桑德姆便磨光了时辰。」
+「简单得很，先生。萨里掷币获胜，先攻。海沃德和霍布斯打头阵。海沃德喊霍布斯跑个短打，后者没来得及赶过去，被中路野手传杀出局。下一个上的是海斯。他出了击球线，被截杀。杜卡特和海沃德顾念着球道发黏，打出一段漂亮的搭档，直到杜卡特被一记落点极刁的内转折球投杀，海沃德又在二号截击位吃了一记变向球（googly）被接杀。此后哈里森和桑德姆便磨光了时辰。」
 
 克罗克先生从鼻孔里沉重地呼了口气。
 
@@ -418,11 +418,11 @@ He removed a roll from the basket.
 
 「爱怎么叫怎么叫。这也是比赛的一部分。喏，这块是投手区，我抹了这一坨橘子酱的地方，这位是投手，正要绕臂。」
 
-「投手想必就相当于我们的 bowler（投球员）了？」
+「投手想必就相当于我们的投球员（bowler）了？」
 
-「大概是吧，不过你们干嘛偏偏管他叫 bowler，我可就纳闷了。」
+「大概是吧，不过你们干嘛偏偏管他叫投球员，我可就纳闷了。」
 
-「那么投手区，便是 bowler 的球道（wicket）了？」
+「那么投手区，便是投球员的球道（wicket）了？」
 
 ===Original===
 “Have it your own way. Now pay attention. Play ball! Pitcher’s winding up. Put it over, Mike, put it over! Some speed, kid! Here it comes, right in the groove. Bing! Batter slams it and streaks for first. Outfielder—this lump of sugar—boots it. Bonehead! Batter touches second. Third? No! Get back! Can’t be done. Play it safe. Stick around the sack, old pal. Second batter up. Pitcher getting something on the ball now besides the cover. Whiffs him. Back to the bench, Cyril! Third batter up. See him rub his hands in the dirt. Watch this kid. He’s good! He lets two alone, then slams the next right on the nose. Whizzes around to second. First guy, the one we left on second, comes home for one run. That’s a game! Take it from me, Bill, that’s a *game*!”
@@ -514,7 +514,7 @@ An exile from home splendour dazzles in vain.
 Mr. Crocker had never lived in a thatched cottage, nor had his relations with the birds of his native land ever reached the stage of intimacy indicated by the poet; but substitute “Lambs Club” for the former and “members” for the latter, and the parallel becomes complete.
 
 ===Chinese===
-克罗克先生的这桩案子，倘若有位牧师正想给一群囊中羞涩、满腹疑窦的教友灌输「金钱未必附带幸福」的道理，拿去当个「实例」再妙不过。而诗歌早已把他的处境凝练成了下面这一节：
+宾利·克罗克先生的这桩案子，倘若有位牧师正想给一群囊中羞涩、满腹疑窦的教友灌输「金钱未必附带幸福」的道理，拿去当个「实例」再妙不过。而诗歌早已把他的处境凝练成了下面这一节：
 
 背井离乡的人，眼前繁华徒然晃眼；
 
@@ -576,7 +576,7 @@ Mr. Crocker said nothing. Constant practice had made him an adept at saying noth
 
 「还使球拍，」克罗克先生说。
 
-「请你留意听我说话，宾利。我说的是詹姆斯。他身上有一股粗鄙的美国血脉，非但不见收敛，反倒愈演愈烈。昨天我在卡尔顿饭店（the Carlton）同德拉菲尔德夫妇（the Delafields）吃午饭，隔着没几张桌子就是詹姆斯，同一个不成体统的青年坐在一起，那身穿着简直骇人听闻。詹姆斯居然被人撞见在公开场合同这号人厮混，真是岂有此理。那人塌了半边鼻子，说话全打鼻孔里出。他正扯着个大嗓门，嚷得人人回头，嚷的似乎是他的什么『左剪钩拳』——天知道那是路数。后来我才打听明白，他是纽约来的下三滥职业拳师——名叫斯派克·狄龙（Spike Dillon），我记得是罗克斯顿上尉（Captain Wroxton）说的。而吉米居然请他吃午饭——还是在 *卡尔顿* 饭店！」
+「请你留意听我说话，宾利。我说的是詹姆斯。他身上有一股粗鄙的美国血脉，非但不见收敛，反倒愈演愈烈。昨天我在卡尔顿饭店（the Carlton）同德拉菲尔德夫妇（the Delafields）吃午饭，隔着没几张桌子就是詹姆斯，同一个不成体统的青年坐在一起，那身穿着简直骇人听闻。詹姆斯居然被人撞见在公开场合同这号人厮混，真是岂有此理。那人塌了半边鼻子，说话全打鼻孔里出。他正扯着个大嗓门，嚷得人人回头，嚷的似乎是他的什么『左剪钩拳』——天知道那是什么路数。后来我才打听明白，他是纽约来的下三滥职业拳师——名叫斯派克·狄龙（Spike Dillon），我记得是罗克斯顿上尉（Captain Wroxton）说的。而吉米居然请他吃午饭——还是在 *卡尔顿* 饭店！」
 
 克罗克先生一言未发。勤学苦练之下，他早已修成一门绝技：太太说话的时候，一言不发。
 

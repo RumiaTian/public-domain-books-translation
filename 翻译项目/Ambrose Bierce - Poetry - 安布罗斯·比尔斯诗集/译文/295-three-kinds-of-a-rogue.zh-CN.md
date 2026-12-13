@@ -1,12 +1,4 @@
 ## Three Kinds of a Rogue / 一个恶棍的三副面孔
-===Original===
-
-
-
-===Chinese===
-
-一个恶棍的三副面孔
-
 ### I / 一
 ===Original===
 

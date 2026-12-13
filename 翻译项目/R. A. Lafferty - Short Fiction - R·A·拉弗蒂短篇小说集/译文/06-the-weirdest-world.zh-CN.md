@@ -32,13 +32,11 @@ What a terrible thing it is to be marooned!
 
 后来。他们只会让我带着基本的求生行装下去：一具弹射迫击炮（ejection mortar）和球体，好把我的绝笔送入轨道、射向银河漂流带（galactic drift）；一具小型宇宙定位仪（cosmoscope），好歹让我有个方位；一份换用的血液；一部简本通用语言关联器；一册一千则未解哲学问题汇编，供我磨砺心智；一小瓶杀虫药；还有厚厚一摞色情杂志……
 
-后来。星球选定了我。但我的心气已溃散至此，竟认不出这是哪个星系了——这一带从前本是我的专长。这颗星球宜居。会有可供呼吸的大气，省得我携带许多麻烦的装备。这里填充用的是氮气，但也无妨。我从前就呼吸过氮气。有水，大部分是咸的，甜水也足够。食物不成问题；放逐之前我会接受注射，药效能撑到我大概不长的一生的尽头。重力在我体格的承受范围之内。
+后来。星球已经选定了。但我的心气已溃散至此，竟认不出这是哪个星系了——这一带从前本是我的专长。这颗星球宜居。会有可供呼吸的大气，省得我携带许多麻烦的装备。这里填充用的是氮气，但也无妨。我从前就呼吸过氮气。有水，大部分是咸的，甜水也足够。食物不成问题；放逐之前我会接受注射，药效能撑到我大概不长的一生的尽头。重力在我体格的承受范围之内。
 
 会缺什么呢？只缺我同类的陪伴——而那便是一切。
 
 被放逐是何等可怕的事！
-
----
 
 ===Original===
 One of my teachers used to say that the only unforgivable sin in the universe is ineptitude. That I should be the first to succumb to space-ineptitude and be an awkward burden on the rest of them! But it would be disastrous for them to try to travel any longer with a sick man, particularly as their nominal leader. I would be a shadow over them. I hold them no rancor.
@@ -79,8 +77,6 @@ They say that neither they nor the myopic quadrupeds are the dominant race here,
 但它们还是设法给我讲了些逗乐的逸闻。它们脾性和善，虽然低智。
 
 它们说，此地的统治种族既不是它们，也不是近视的四足兽，而是一种缺少完整外壳的大型蛆状生物（grub）。从它们能传达的关于这一族的情形看，那是种噩梦般的造物。有只飞行动物甚至告诉我，那些大蛆用一条分叉的尾巴直立行走，但这很难令人置信。何况我相信，幽默至少是我这些空中朋友心智中一个小小的成分。我就管它们叫鸟吧，虽然它们不过是家乡鸟类的拙劣漫画……
-
----
 
 ===Original===
 Later. I am being hunted. I am being hunted by the giant grubs. Doubling back, I have seen them on my trail, examining it with great curiosity.
@@ -148,8 +144,6 @@ I was surprised and shocked at the sound of my own voice. It nearly as harsh as 
 
 “嘿，软团，刚才是你不？你会说话不，软团？”
 
----
-
 ===Original===
 “Certainly I can talk,” I responded. “I am not an infant. Nor am I a blob. I am a creature superior to your own kind, if you are examples. Or it may be that you are only children. Perhaps you are still in the pupa stage. Tell me, is yours an early stage, or an arrested development, or are you indeed adult?”
 
@@ -162,7 +156,7 @@ I was surprised and shocked at the sound of my own voice. It nearly as harsh as 
 “Gentlemen, perhaps I can set you straight,” I said. “That is my tail you are thwacking with that stick, and I am warning you to stop it. Of course I was talking with my tail. I was only doing it in imitation of you. I am new at the language and its manner of speaking. Yet it may be that I have made a grotesque mistake. Is that your *heads* that you are waving in the air? Well, then, I will talk with my head, if that is the custom. But I warn you again not to hit me on either end with those sticks.”
 
 ===Chinese===
-“我当然会说话，”我答道。“我不是婴孩。也不是什么软团。我是比你们这一族更高级的生物——如果你们二位算得样本的话。又或者，你们只不过是孩童。也许你们还处在蛹期。告诉我，你们这是早期阶段，是发育停滞，还是当真已届成年？”
+“我当然会说话，”我答道。“我不是婴孩。也不是什么软团。我是比你们这一族更高级的生物——如果你们算得样本的话。又或者，你们只不过是孩童。也许你们还处在蛹期。告诉我，你们这是早期阶段，是发育停滞，还是当真已届成年？”
 
 “嘿，伙计们，一个软团敢这么呛咱们。俺把它那该死的脑袋砸瘪。”
 
@@ -292,8 +286,6 @@ It wasn’t that I was naive or hadn’t seen bipeds before. But I don’t belie
 
 “甚好。我就用它。”
 
----
-
 ===Original===
 I talked to the turtles while Eustace was painting my portrait on tent canvas.
 
@@ -384,7 +376,7 @@ But when Billy Wilkins returned and heard the report that I had been flying abou
 
 “俺会一点儿，”尤斯塔斯说。“俺不知道别人也会。”
 
-可比利·威尔金斯回来听说我到处飞的事之后，我就被挪进了蛇馆，关进一只顶上和四边都罩着密网的笼子。我的同牢是条件子乖戾的蟒蛇，名叫皮特（Pete）。
+可比利·威尔金斯回来听说我到处飞的事之后，我就被挪进了蛇馆，关进一只顶上和四边都罩着密网的笼子。我的同牢是一条性子乖戾的蟒蛇，名叫皮特（Pete）。
 
 ===Original===
 “See you stay on that side,” said Pete. “You’re too big for me to swallow. But I might try.”
@@ -415,8 +407,6 @@ But when Billy Wilkins returned and heard the report that I had been flying abou
 “皮特，也许你该找谁讨个指点。”
 
 “俺倒寻思，正是当年谁的花言巧语，把俺们害到这步田地。他一套话，说得俺们把腿都丢了。”
-
----
 
 ===Original===
 Billy Wilkins came to the cage with another “man,” as the walking grubs call themselves.
@@ -632,8 +622,6 @@ She came back to my cage.
 
 “我也看上你了，软团。你是我的伙计。妙不妙——全世界我唯一的伙计，竟是个软团？可你要是见过我嫁过的那几个男人——乖乖！我管他们叫软团，都嫌脏了你的名。得走了。明晚见——要是他们把咱俩都留下的话。”
 
----
-
 ===Original===
 Now there was a problem to face. It was necessary that I establish control over my environment, and at once. How else could I aspire to Margaret?
 
@@ -705,8 +693,6 @@ I had begun to establish control over my environment…
 那晚还没过完，我已经拥有了一座赛马场、一家海滨旅馆，还有一处叫纽约（New York）的地方的一家剧院。
 
 我已着手建立对环境的掌控……
-
----
 
 ===Original===
 Later. Now started the golden days. I increased my control and did what I could for my friends.
@@ -835,8 +821,6 @@ And she was gone forever.
 可她只说了一句“回见”。
 
 她就这样一去不返。
-
----
 
 ===Original===
 I am desolate and my old space-ineptitude has returned. My recovery was an illusion. I am so ill with awkwardness that I can no longer fly. I must walk on the ground like one of the giant grubs. A curse on this planet Florida and all its sister orbs! What a miserable world this is!

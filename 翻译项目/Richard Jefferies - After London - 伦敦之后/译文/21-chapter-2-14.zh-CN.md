@@ -10,7 +10,7 @@ Looking now eastwards, across the Lake, he saw a vast and beautiful expanse of w
 Turning now to look back the other way, westward, he was surprised to see a second channel, which came almost to the foot of the hill on which he stood, but there ended and did not connect with the first. The entrance to it was concealed, as he now saw, by an island, past which he must have sailed that afternoon. This second or blind channel seemed more familiar to him than the flat and reedy shore at the mouth of the true strait, and he now recognised it as the one to which he had journeyed on foot through the forest. He had not then struck the true strait at all; he had sat down and pondered beside this deceptive inlet thinking that it divided the mainlands. From this discovery he saw how easy it was to be misled in such matters.
 
 ===Chinese===
-水道在那里收窄，宽度只略多于半英里，但这段狭口延续不远；两岸既然已经彼此靠得这样近，便又迅速退开，不多时便相距至少两英里了。那艘商船借着大桨之助已渡过狭口，但行得缓慢，在他看来颇为吃力。船距他约一英里半，已近海峡的东口。费利克斯正望着，只见那方帆又升了起来，可见她已到了群山不再遮蔽风势的地方。进入开阔的大湖后，她转了航向，朝北北东驶去，沿着北面大陆的岸缘而行。
+水道在那里收窄，宽度只略多于半英里，但这段狭口延续不远；两岸既然已经彼此靠得这样近，便又迅速退开，不多时便相距至少两英里了。那艘商船借着长桨之助已渡过狭口，但行得缓慢，在他看来颇为吃力。船距他约一英里半，已近海峡的东口。费利克斯正望着，只见那方帆又升了起来，可见她已到了群山不再遮蔽风势的地方。进入开阔的大湖后，她转了航向，朝北北东驶去，沿着北面大陆的岸缘而行。
 
 此刻向东望过大湖，他看见一片浩瀚而美丽的水域，没有岛屿，也没有任何间断，一直展到天边。南北两面的陆地迅速低伏远去，照例缀着小岛与浅滩，船只通常就在这些洲岛与湖岸之间航行。他早已听人说起这片开阔的水面，也正有意驶出去探察一番；但此刻太阳已开始西斜，他想不如等到明晨，好有一整日可用。在此期间，他可以先划过水道，把独木舟停在最靠外的那座小岛上，明日一早便清清爽爽地启程。
 
@@ -70,7 +70,7 @@ A well-seasoned cowhide is the first possession of every hunter; it keeps him fr
 
 他拾了些枯枝（白蜡树下有的是），拿燧石击打火镰，引燃火绒，不一会儿便生起了一堆火。这并非为了取暖，六月的黄昏温和而暖热，这是猎人的本能。猎人露宿过夜时，只要不疑心附近有林中人，必定要生一堆火，一是做饭，二是——而且往往主要——是让这块地方成为自己的家。炉边即是家，不管它周围有没有墙。只要有了红彤彤的炭火，这地方便不再是荒野，它变得有人气了。费利克斯没有一样东西需要烹煮。他从独木舟里取出牛皮，铺在地上。
 
-一张晾制得法的牛皮是每个猎人的头一件家当；它能替他隔潮；再用第二张，架在插进地里的三根短杆上（前面两根顶端交叉成叉，用皮绳扎紧，第三根搭在这两根上），他便能抵御最猛的雨。这座小帐篷总是背面向风搭的。费利克斯没有再支第二张皮，晚天气这样和暖美好，他用不着，一件斗篷尽够盖了。火堆噼啪作响，不时窜起火苗，离他恰好远到不致被烤得难受。
+一张晾制得法的牛皮是每个猎人的头一件家当；它能替他隔潮；再用第二张，架在插进地里的三根短杆上（前面两根顶端交叉成叉，用皮绳扎紧，第三根搭在这两根上），他便能抵御最猛的雨。这座小帐篷总是背面向风搭的。费利克斯没有再支第二张皮，傍晚天气这样和暖美好，他用不着，一件斗篷尽够盖了。火堆噼啪作响，不时窜起火苗，离他恰好远到不致被烤得难受。
 
 ===Original===
 Thrushes sang in the ash wood all around him, the cuckoo called, and the chiff-chaff never ceased for a moment. Before him stretched the expanse of waters; he could even here see over the low islands. In the sky a streak of cloud was tinted by the sunset, slowly becoming paler as the light departed. He reclined in that idle, thoughtless state which succeeds unusual effort, till the deepening shadow and the sinking fire, and the appearance of a star, warned him that the night was really here. Then he arose, threw on more fuel, and fetched his cloak, his chest, and his boar spear from the canoe. The chest he covered with a corner of the hide, wrapped himself in the cloak, bringing it well over his face on account of the dew; then, drawing the lower corners of the hide over his feet and limbs, he stretched himself at full length and fell asleep, with the spear beside him.

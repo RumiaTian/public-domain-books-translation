@@ -232,7 +232,7 @@ That reminded me that I’d came home before the final extras was out; so I put 
 
 「我真不敢相信。」媳妇说。
 
-「行。」我说。「等他明天把贝丝从球场送回来，我当着你的面跟他把这事儿挑明了。」
+「行。」我说。「等他明天把贝西从球场送回来，我当着你的面跟他把这事儿挑明了。」
 
 「不行！你不能这么干！」她说。「我不许他受这个辱。」
 
@@ -250,9 +250,9 @@ Well, the next mornin’ I got to thinkin’ over what I’d said and wonderin�
 The Missus had picked him out for Bess the minute she seen him. Bessie herself had fell for him strong. To keep ’em both from droppin’ cyanide in my gruel, I’d took him along with us to see *The Love o’ Three Kings*, besides buyin’ his groceries and provisions for pretty near a week and standin’ for the upkeep on the davenport where him and Bess held hands. Finally, after he’d went six days without submittin’ even circumstantial evidence that he’d ever had a dime, I bullied him into sayin’ he’d give us a party.
 
 ===Chinese===
-到了第二天早上，我把昨儿那番话又过了一遍，琢磨自己是不是说过头了。可我看不出哪儿过了。这号人物是个花花公子，去年冬天贝丝上咱们这儿来的路上，他在火车上跟她搭上的。她住在咱家那阵子，他简直像瘟疫一样缠在这屋子里不走。他给咱们编了那一万年薪的瞎话，说他靠写电影剧本挣的，可咱们从来没见哪部片子打他的招牌，也碰不上一个听说过他大名的人。
+到了第二天早上，我把昨儿那番话又过了一遍，琢磨自己是不是说过头了。可我看不出哪儿过了。这号人物是个花花公子，去年冬天贝西上咱们这儿来的路上，他在火车上跟她搭上的。她住在咱家那阵子，他简直像瘟疫一样缠在这屋子里不走。他给咱们编了那一万年薪的瞎话，说他靠写电影剧本挣的，可咱们从来没见哪部片子打他的招牌，也碰不上一个听说过他大名的人。
 
-媳妇第一眼瞧见他，就替贝丝相中了他。贝丝自己呢，也是一门心思栽在他手里。为了不叫这俩往我的麦片粥里滴氰化钾，我只好带他一块儿去看《三王之恋》（The Love o’ Three Kings），还替他买了将近一个礼拜的菜肉杂货，并承担下他和贝丝手拉手腻着的那张长沙发的磨损费。最后，他一连六天拿不出一丝半点能证明自己身上有过一毛钱的蛛丝马迹，我这才连哄带逼，要他答应请咱们一回客。
+媳妇第一眼瞧见他，就替贝丝相中了他。贝西自己呢，也是一门心思栽在他手里。为了不叫这俩往我的麦片粥里滴氰化钾，我只好带他一块儿去看《三王之恋》（The Love o’ Three Kings），还替他买了将近一个礼拜的菜肉杂货，并承担下他和贝丝手拉手腻着的那张长沙发的磨损费。最后，他一连六天拿不出一丝半点能证明自己身上有过一毛钱的蛛丝马迹，我这才连哄带逼，要他答应请咱们一回客。
 
 ===Original===
 Then they’d been an argument over where he’d take us. He’d suggested a vaudeville show, but I jumped on that with both feet. Bessie held out for a play, but I told her they wasn’t none that I’d leave a young unmarried sister-in-law o’ mine go to.
@@ -276,7 +276,7 @@ But no; he wouldn’t see me put to all that trouble for the world; he’d do th
 So *Ada* was what he took us to on a Sunday night, when the seats was cut to half price. And when I and him went out between acts to try the limes he catched me with my guard down and frisked the twenty.
 
 ===Chinese===
-接着便是该带咱们上哪儿的那场争论了。他提议去看杂耍，我一听就双脚跳起来反对。贝丝非要看正经话剧，可我告诉她，没有哪一部是我肯让我这位年轻未嫁的小姨子去看的。
+接着便是该带咱们上哪儿的那场争论了。他提议去看杂耍，我一听就双脚跳起来反对。贝西非要看正经话剧，可我告诉她，没有哪一部是我肯让我这位年轻未嫁的小姨子去看的。
 
 「哟，」贝丝当时说，「总该有几部是规规矩矩、体体面面的吧。」
 
@@ -306,7 +306,7 @@ Here, though, was Bess back in town and Old Man Short makin’ up to her again. 
 If I’d thought for a minute that they’d leave us out of it and go away somewhere by themself and live—the North Side, or one o’ the suburbs, or Wabash—I wouldn’t of cared how many times they married each other. But I had him spotted for a loafer that couldn’t earn a livin’, and I knowed what the maritile nuptials between Bess and he meant—it meant that I and the Missus would have all the pleasures o’ conductin’ a family hotel without the pain o’ makin’ out receipts.
 
 ===Chinese===
-原来贝丝早就向媳妇透底说过，她和毕晓普基本上已经订了婚；可看完《阿达》那晚，是她这趟的最后一天，毕晓普却始终没露面。于是贝丝哭了一整夜，第二天临走前又一遍遍打电话找他；可这两手都没派上用场。看样子他是彻底拉倒了。去火车站的路上，贝丝和媳妇糟蹋了三四条手帕，把那号人物所能想到的每一个下流花心的骂名全安在了他头上。我呢，一言不发；也犯不上拿咸眼泪去熏香我的衬衣。
+原来贝丝早就向媳妇透底说过，她和毕晓普基本上已经订了婚；可看完《阿达》那晚，是她这趟的最后一天，毕晓普却始终没露面。于是贝西哭了一整夜，第二天临走前又一遍遍打电话找他；可这两手都没派上用场。看样子他是彻底拉倒了。去火车站的路上，贝丝和媳妇糟蹋了三四条手帕，把那号人物所能想到的每一个下流花心的骂名全安在了他头上。我呢，一言不发；也犯不上拿咸眼泪去熏香我的衬衣。
 
 ---
 
@@ -320,7 +320,7 @@ Now I always wanted a boy and a girl, but I wanted ’em to be kind o’ youngis
 It wasn’t just Bishop, with his quaint habit o’ never havin’ car fare. Bess, in her way, was as much of a liability. You couldn’t look at her without a slight relapse. She had two complexions—a.m. and p.m. The p.m. wasn’t so bad, but she could of put the other in her vanity box for a mirror. Her nose curved a little away from the batsman and wasn’t no wider than a Julienne potato, and yet it had to draw in to get between her eyes. Her teeth was real pretty and she always kept her lips ajar. But the baseball reporters named Matty’s favorite delivery after her chin, and from there down the curves was taboo.
 
 ===Chinese===
-我一直都想要一儿一女，可我希望领到手的时候，他们多少还年幼些。我从没眼馋过要给自家添一对已婚夫妇——哪怕他们爱打拉米牌（rummy）爱得发狂、账账都结清，也不成。至于毕晓普和贝丝嘛，他俩在我家的『大受欢迎』程度，跟维拉（Villa）和他那一窝小维林（villains）没什么两样。
+我一直都想要一儿一女，可我希望领到手的时候，他们多少还年幼些。我从没眼馋过要给自家添一对已婚夫妇——哪怕他们爱打拉米牌（rummy）爱得发狂、账账都结清，也不成。至于毕晓普和贝丝嘛，他俩在我家的「大受欢迎」程度，跟维拉（Villa）和他那一窝小维林（villains）没什么两样。
 
 不光是毕晓普，他有个古怪癖好，叫作从来身上没有车钱。贝丝呢，按她那路数，也是个累赘。你瞧她一眼，多少都要犯点小恶心。她有两副面孔——上午一副、下午一副。下午那副还凑合，上午那副她大可以收进化妆匣里当镜子照。她的鼻子朝击球手那一边微微打着弯，宽不过一根薯条，可就这么根鼻梁，挤进她两只眼睛之间时还得收一收。她那口牙倒是真齐整，于是她总是把嘴半张着。不过呢，棒球记者们是照着她的下巴，给马蒂（Matty）最拿手的那一记投球命名的；从下巴往下，曲线就免谈了。
 
@@ -338,9 +338,9 @@ And I seen my duty all the more clear when the pair come home from the ball game
 
 按一般的道理，我并不觉得一个人有资格去干涉别人成亲的打算；可一旦这打算要把你自个儿的家变成地狱，那就是另一码事了。
 
-该由我来立案动议，赶在这两只咕咕求偶的小鸽子展翅飞去、坐着黄色小福特（flivver）钻进克朗波因特（Crown Point）成亲之前，截住它们的航程。
+该由我来立案动议，赶在这两只咕咕求偶的小鸽子展翅飞去、坐着黄色小破车（flivver）钻进克朗波因特（Crown Point）成亲之前，截住它们的航程。
 
-而这一对在贝丝到达的第二天从球场回来，不但告诉我白袜队又挨了一顿揍，说的时候还笑嘻嘻的——到这份上，我是越发看明白自己该干什么了。
+而这一对在贝西到达的第二天从球场回来，不但告诉我白袜队又挨了一顿揍，说的时候还笑嘻嘻的——到这份上，我是越发看明白自己该干什么了。
 
 ===Original===
 “Well, Bishop,” I says when we set down to supper, “how many six-reelers are you turnin’ out a day?”
@@ -454,7 +454,7 @@ My first idea was to slip this dope to the Wife and Bess both. But what’d be t
 
 「干一天五块，不干活的日子一个子儿没有。」这一句答得真叫人荡气回肠。
 
-我的头一个念头，是把这份底细透给媳妇和贝丝俩人。可这又有什么用呢？哪怕她们自个儿打电话查证了，也不会信；就算信了，贝丝也会说，在『真爱』面前，男人挣多少都不打紧；媳妇自然会帮她腔；然后俩人掉上几滴眼泪；末了，为了赶在毕晓普丢掉这份五块钱差事、一命呜呼之前把喜事办了，她们会派人去把毕晓普和一位牧师一同请来。
+我的头一个念头，是把这份底细透给媳妇和贝丝俩人。可这又有什么用呢？哪怕她们自个儿打电话查证了，也不会信；就算信了，贝西也会说，在「真爱」面前，男人挣多少都不打紧；媳妇自然会帮她腔；然后俩人掉上几滴眼泪；末了，为了赶在毕晓普丢掉这份五块钱差事、一命呜呼之前把喜事办了，她们会派人去把毕晓普和一位牧师一同请来。
 
 ===Original===
 Then I thought o’ forbiddin’ him the hospitality o’ my abode. But that’d be just as useless. They’d meet somewheres else, and if I threatened to lock Bess out, the Wife’d come back with a counter-proposition to not give me no more stewed beets or banana soufflés. Besides that, strong-arm methods don’t never kill sweet love, but act just the opposite and make the infected parties more set on gettin’ each other. This here case was somethin’ delicate, and if a man didn’t handle it exactly right you wouldn’t never get over bein’ sorry.
@@ -480,15 +480,15 @@ It was one night at supper, after Bessie’d been with us about a month, when th
 So they went on talkin’ about somethin’ else. I don’t know what, because the minute she mentioned *Ada* I was all set.
 
 ===Chinese===
-七月里我们过了一阵子骇人的酷暑，打牌啦、看电影啦，什么都不带动儿。星期六下午和星期天，我跟媳妇就上湖边去扑腾水。贝丝只跟了我们两回；那是因为她拽不动毕晓普同去。他总推说自己忙，要不就是感冒了、怕加重。至于我嘛，他俩不去，我反倒把澡洗得一样尽兴——贝丝穿泳衣那副样子，足以把游泳带来的兴致扫个精光。她在水里一站起来，那些小鱼准以为是两个人在下竿钓静鱼呢。
+七月里我们过了一阵子骇人的酷暑，打牌啦、看电影啦，什么都不带动儿。星期六下午和星期天，我跟媳妇就上湖边去扑腾水。贝丝只跟了我们两回；那是因为她拽不动毕晓普同去。他总推说自己忙，要不就是感冒了、怕加重。至于我嘛，他俩不去，我反倒把澡洗得一样尽兴——贝西穿泳衣那副样子，足以把游泳带来的兴致扫个精光。她在水里一站起来，那些小鱼准以为是两个人在下竿钓静鱼呢。
 
-就是贝丝来咱家约莫一个月之后，一天晚饭时，那个主意冒出来了。当时毕晓普也在，我瞧着他跟贝丝俩，心里纳闷他俩到底看中了对方哪一点。媳妇问他们要不要上哪儿去转转。
+就是贝西来咱家约莫一个月之后，一天晚饭时，那个主意冒出来了。当时毕晓普也在，我瞧着他跟贝丝俩，心里纳闷他俩到底看中了对方哪一点。媳妇问他们要不要上哪儿去转转。
 
-「不去，」贝丝说，「天太热了，也没地方可去。」
+「不去，」贝西说，「天太热了，也没地方可去。」
 
 「能去的地方多着呢。」媳妇说，「比方说，拉维尼亚公园（Ravinia Park）正在演大歌剧。」
 
-「我花一毛钱也不想看什么大歌剧，」贝丝说，「除非是去年冬天埃尔默领咱们去听的那部《阿达》。」
+「我花五分钱也不想看什么大歌剧，」贝丝说，「除非是去年冬天埃尔默领咱们去听的那部《阿达》。」
 
 于是他们就接着聊别的去了。聊的是什么我不知道，因为《阿达》二字一出口，我心里就已经有谱了。
 
@@ -512,13 +512,13 @@ A boat trip to St. Joe! I and the Missus and the two love birds. And I’d see t
 ===Chinese===
 您瞧，您品出味儿来了吗？市长小姐要是聪明的话，就该早把男高音和阿达锁到一块儿去，而不是拦着不让他们在一起——这么一锁，不出多时，他俩便会彼此生厌；等到临死之前，她再把他们放出来，那男高音便毫无异议地归她了。
 
-同一套法子用在毕晓普和贝丝身上，照样使得。在他俩相互求好的整段日子里，他们从没有一次凑在一起超过五六个钟头，而且从来都是在其中一方腻了、能一溜了之的场合。要是逼着他俩形影不离地待上一天，或者两天，又无处可分——那保管有只闹钟，会一头撞进这『爱情年少的梦』里。
+同一套法子用在毕晓普和贝丝身上，照样使得。在他俩相互求好的整段日子里，他们从没有一次凑在一起超过五六个钟头，而且从来都是在其中一方腻了、能一溜了之的场合。要是逼着他俩形影不离地待上一天，或者两天，又无处可分——那保管有只闹钟，会一头撞进这「爱情年少的梦」里。
 
 可出于这样那样的原因，我手头并没有什么保险库，公寓里也没有哪一间屋子是不能跳窗逃生的。
 
 那这事儿怎么着手呢？我左思右想；前前后后地盘算；直到上了床，办法才冒出来。
 
-坐船到圣乔（St. Joe）去！我、媳妇、外加那两只爱情鸟。而且我要叫两位监护人离得远远的，由着大自然走它自己的路。我们某个星期六下午过湖，第二天晚上回来。这样一来，星期六能给他们七八个钟头，星期天再给十二到十六个钟头，让他们好好『相认相认』。要是这么一通下来，他俩还能相安无事地说话，那这桩案子我就当是不治之症，撒手不管了。
+坐船到圣乔（St. Joe）去！我、媳妇、外加那两只爱情鸟。而且我要叫两位监护人离得远远的，由着大自然走它自己的路。我们某个星期六下午过湖，第二天晚上回来。这样一来，星期六能给他们八九个钟头，星期天再给十二到十六个钟头，让他们好好「相认相认」。要是这么一通下来，他俩还能相安无事地说话，那这桩案子我就当是不治之症，撒手不管了。
 
 ===Original===
 You see, I had it doped that Bishop was afraid o’ water or else he wouldn’t of turned down all our swimmin’ parties. I wouldn’t leave him a chance to duck out o’ this because I wouldn’t tell nobody where we was goin’. It’d be a surprise trip. And they was a good chance that they’d both be sick if it was the least bit rough, and that’d help a lot. I thought of Milwaukee first, but picked St. Joe because it’s dry. A man might stand for Bess a whole day and more if he was a little blear-eyed from Milwaukee’s favorite food.
@@ -590,7 +590,7 @@ For a minute I hoped he wouldn’t say yes; but he did. Then I told ’em that t
 
 「保密。」我说，「等动身你们才知道。我只透一句底：从星期六下午出门，一直到星期一早上才回来。」
 
-「哟，太棒啦！」贝丝说，「你想想看，连要去哪儿都不知道，多浪漫哪！」
+「哟，太棒啦！」贝西说，「你想想看，连要去哪儿都不知道，多浪漫哪！」
 
 「我不知道抽不抽得开身。」毕晓普说。
 
@@ -600,7 +600,7 @@ For a minute I hoped he wouldn’t say yes; but he did. Then I told ’em that t
 
 「你不去，这一趟就吹了。」我说。
 
-「你要是不点头，我往后再也不跟你讲话了。」贝丝说。
+「你要是不点头，我往后再也不跟你讲话了。」贝西说。
 
 我有一阵子真巴望他不点头；可他还是点了。于是我告诉他们，星期六差一刻一点从我家出发，叫他们把运动行头打包带上。那晚上剩下的工夫，全花在他们猜我们要去哪儿上了。可这是白费劲，因为他们猜什么，我也不肯点头摇头、哼一声是或不是。
 
@@ -636,7 +636,7 @@ And I buried my good ear in the feathers.
 
 「说吧，你打的是什么主意？」
 
-「没打什么主意，」我说，「只不过是咱们上回那趟棕榈滩蜜月旅行黄了，我觉得该给你补上这么一回。再者，贝丝是咱家的客人，我也该为她跟她那位朋友做点好事。」
+「没打什么主意，」我说，「只不过是咱们上回那趟棕榈滩蜜月旅行黄了，我觉得该给你补上这么一回。再者，贝西是咱家的客人，我也该为她跟她那位朋友做点好事。」
 
 「要不是我深知你的底细，我准以为你喝多了。」她说。
 
@@ -692,7 +692,7 @@ So that settled Bishop, and he had to walk up the gangplank with the rest of us.
 
 「开船前你还来得及给他们打个电话。」我说。
 
-「不成，他没那工夫。」贝丝说，「他才不会冒错失这条船的风险呢。等开船了，他可以给他们发无线电。」
+「不成，他没那工夫。」贝西说，「他才不会冒错失这条船的风险呢。等开船了，他可以给他们发无线电。」
 
 毕晓普就这么被定了下来，只好跟着我们其余的人一同走上舷梯。他那一脸神情，就像人家把他送洗的衣裳弄丢了一样喜气洋洋。
 
@@ -816,7 +816,7 @@ I found ’em standin’ in front o’ one o’ the lifeboats.
 
 「我一直这么劝他们来着。」媳妇说，「可毕晓普先生活像跟这块地儿成了亲似的。」
 
-「我这是替您太太和贝丝着想。」毕晓普说，「万一出点什么事，我希望她们离救生艇近一些。」
+「我这是替您太太和贝西着想。」毕晓普说，「万一出点什么事，我希望她们离救生艇近一些。」
 
 「什么也不会出。」我说，「这湖上一个多月没出过沉船的事了。再说这艘船，『本顿港市号』（City o’ Benton Harbor），打生下来就没沉过。」
 
@@ -874,7 +874,7 @@ I found ’em standin’ in front o’ one o’ the lifeboats.
 
 「这湖上凡是出过的沉船，」我说，「都是在今天这样的好天里发生的。离这个七月正好三年前，」我说，「『伊普斯兰蒂市号』（City of Ypsilanti）从大黑文（Grand Haven）启航，乘客人数跟今天差不多。湖面平得跟台球桌似的，谁也没想到有危险。哪知道离岸大约三英里的地方有一棵泡在水里的橡树，按说应当绕着它走的。可那个领航员从前没跑过这条线，再说他还喝得烂醉；于是你猜怎么着——他一头撞个正着，船翻了个底朝天，除了一个叫斯旺森的裁缝，乘客全栽了。」
 
-「可那不过是个不靠谱的船员。」贝丝说，「他一定是疯了。」
+「可那不过是个不靠谱的船员。」贝西说，「他一定是疯了。」
 
 「疯了！」我说，「不疯的人，谁会上这些船上来干活？这一行注定要把人逼疯。」
 
@@ -986,7 +986,7 @@ We left the deck and went downstairs. They was two or three people peerin’ in 
 
 「我再不必担心你会饿死了。」我说，「凭你方才学来的那点学问，我敢说你轻而易举就能在这些船上谋个工程师的差事。」
 
-「我去干，不见得比你强不了多少。」她说。
+「我去干，大概也跟你差不多。」她说。
 
 「那当然；因为我又没学过。」我说，「那你说，船靠什么开？」
 
@@ -1044,7 +1044,7 @@ A little way off from us was four other political enemies o’ J. Frank Hanly, t
 “Too rough; too rough!” he says; and in the twenty minutes I stood there with him, findin’ out whether they was really a bar, he didn’t say nothin’ except that he had the mon’, and he didn’t have to work, and somethin’ was too rough.
 
 ===Chinese===
-我们走进酒吧隔壁的一间屋子。一个小子坐在钢琴前，弹着《月光谷的甜苹果酒时节》，外加几首由一位不肯参战的匈牙利侍者作曲的夏威夷土风曲。三四对在跳舞，可惜没一个是脖子拧到了位、能摆出正确姿势的。姑娘们看着还挺不赖，多半是『四百人圈』里头在『博览会』（The Fair）那家百货公司做事的闺秀们。小伙子们呢，要不是洗衣房没能及时把他们另一件衬衫送回来，本可以更俊俏些。
+我们走进酒吧隔壁的一间屋子。一个小子坐在钢琴前，弹着《月光谷的甜苹果酒时节》，外加几首由一位不肯参战的匈牙利侍者作曲的夏威夷土风曲。三四对在跳舞，可惜没一个是脖子拧到了位、能摆出正确姿势的。姑娘们看着还挺不赖，多半是「四百人圈」里头在「博览会」（The Fair）那家百货公司做事的闺秀们。小伙子们呢，要不是洗衣房没能及时把他们另一件衬衫送回来，本可以更俊俏些。
 
 一个穿制服的大块头从旁边经过，走进了隔壁那间。「那是船长吗？」媳妇问。
 
@@ -1058,7 +1058,7 @@ A little way off from us was four other political enemies o’ J. Frank Hanly, t
 
 「你在这儿等一会儿，我去把实情摸清。」我说着，把她领到一把椅子前，让她能瞧人家摔跤。
 
-在隔壁屋里，我站在一个希腊人旁边，他擦鞋逢上星期天节假日收一毛。他浑身上下亮闪闪，跟市政码头一个德行。
+在隔壁屋里，我站在一个希腊人旁边，他擦鞋逢上星期天节假日收一毛。他喝得醉醺醺、浑身放光，跟市政码头一个德行。
 
 「这趟玩得还尽兴？」我问他。
 
@@ -1126,7 +1126,7 @@ That idear scared Bishop more’n the thought of a wreck.
 ===Chinese===
 我跟媳妇重新上到甲板。我朝离我们撇下贝丝和毕晓普的那一头尽量走远些，可他们已经坐不住了，结果跟我们迎面撞上——他俩正在散步。
 
-「你们上哪儿去了？」贝丝问。
+「你们上哪儿去了？」贝西问。
 
 「下楼看人家跳舞去了。」媳妇说。
 
@@ -1186,7 +1186,7 @@ So for about half an hour we had ’em with us; and they’d of stuck the rest o
 But he didn’t take my word; and when he’d talked to the clerk himself, and found out that he could have his room right away, they wasn’t no arguin’ with him. Off he went to bed at eight p.m., leavin’ the Missus and I to entertain the Belle o’ Wabash.
 
 ===Chinese===
-我们靠了岸，爬上密歇根州最高的那座山，进了旅馆。我留意到贝丝小姐自己提着她那只手提箱。
+我们靠了岸，爬上密歇根州最高的那座山，进了旅馆。我留意到贝西小姐自己提着她那只手提箱。
 
 「这个嘛，」我说，「我想你们两个孩子兴许更愿意自个儿吃晚饭，我跟媳妇坐另一桌。」
 
@@ -1234,7 +1234,7 @@ But I cut the film short so’s I could get ’em back to the hotel and leave th
 They didn’t blush when I pulled that; they turned pale, both o’ them, and I seen that I was goin’ to win, sure.
 
 ===Chinese===
-星期天早上，我又给我的投资添了一笔——雇了一辆小福特，把我们拉到埃奇沃特俱乐部（Edgewater Club）。
+星期天早上，我又给我的投资添了一笔——雇了一辆小破车，把我们拉到埃奇沃特俱乐部（Edgewater Club）。
 
 「这下，」我说，「咱们租几身泳衣，凉快凉快。」
 
@@ -1258,7 +1258,7 @@ They didn’t blush when I pulled that; they turned pale, both o’ them, and I 
 
 「可在这破镇子上，我们一整天能干些什么？」他说。
 
-「能干的事儿多着呢。」我说，「你可以上那边坐到那排长椅上，瞧城际电车一辆辆从南本德（South Bend）和奈尔斯（Niles）开进来；你可以租条船出海兜一圈；你可以去钓大海鲢；你可以搭电车去本顿港（Benton Harbor）；你也可以坐在沙滩上卿卿我我。这地方没人管你——只要别一屁股坐进人家的午餐篮子就行，听说蒜渍是洗不掉的。还有一桩事你也可以做，」我说，「这镇子就是那种格雷特纳格林（Gretna Green）。随便哪熟食店你都能领到结婚证，电车售票员也被授权主持婚礼。」
+「能干的事儿多着呢。」我说，「你可以上那边坐到那排长椅上，瞧城际电车一辆辆从南本德（South Bend）和奈尔斯（Niles）开进来；你可以租条船出海兜一圈；你可以去钓大海鲢；你可以搭电车去本顿港（Benton Harbor）；你也可以坐在沙滩上卿卿我我。这地方没人管你——只要别一屁股坐进人家的午餐篮子就行，听说蒜渍是洗不掉的。还有一桩事你也可以做，」我说，「这镇子就是那种格雷特纳格林（Gretna Green）。随便哪家熟食店你都能领到结婚证，电车售票员也被授权主持婚礼。」
 
 我抛出这一手的时候，他俩没脸红；他俩脸都白了，两个人都白，我一看就明白，赢定了。
 
@@ -1300,7 +1300,7 @@ We left ’em before they could stop us and walked acrost the street and along t
 
 「她这话可真不地道，」我说，「我这么费心费力讨她欢心！」
 
-「我还听见埃尔默，」媳妇说，「向一个侍者生打听哪儿能弄到点喝的；那侍者问他要哪一种，他说，威士忌也行、毒药也行——不拘哪种。」
+「我还听见埃尔默，」媳妇说，「向一个侍者打听哪儿能弄到点喝的；那侍者问他要哪一种，他说，威士忌也行、毒药也行——不拘哪种。」
 
 「要是能保证他喝的是毒药，我倒乐意替他弄去。」我说。
 
@@ -1322,9 +1322,9 @@ It ain’t a regular amusement park, but fifty-fifty between that and a kind o�
 They wouldn’t nobody of ever mistook the women for *Follies* chorus girls. They looked like they was havin’ a prize contest to see which could dress the homeliest; and if I’d been one o’ the judges I’d of split the first prize as many ways as they was women.
 
 ===Chinese===
-公园的草地和长椅上，我们瞧见了几位跟我们同船过来的同伴。看样子他们仿佛在那儿躺了一整夜，娃娃们哭得比先前更响。除了他们，我们还瞧见几十对年轻情侣，彼此还在搭得上话的阶段，因为他们凑到一起不过一两个钟头。姑娘们穿着漂漂亮亮、干干净净的白裙子和白鞋子，打扮得花枝招展，仿佛正玩着这辈子最痛快的时光。等到下午四点钟，她们的手指就要被爆米花糖黏在一处，裙子上要缀满巧克力浆，护花使节对她们说话的腔调，也要像工头对手下那帮外籍劳工一样了。
+公园的草地和长椅上，我们瞧见了几位跟我们同船过来的同伴。看样子他们仿佛在那儿躺了一整夜，娃娃们哭得比先前更响。除了他们，我们还瞧见几十对年轻情侣，彼此还在搭得上话的阶段，因为他们凑到一起不过一两个钟头。姑娘们穿着漂漂亮亮、干干净净的白裙子和白鞋子，打扮得花枝招展，仿佛正玩着这辈子最痛快的时光。等到下午四点钟，她们的手指就要被爆米花糖黏在一处，裙子上要缀满巧克力浆，护花使者对她们说话的腔调，也要像工头对手下那帮外籍劳工一样了。
 
-我们四处游荡到晚饭时分，然后钻进一家小馆子，那儿三毛五就给你一整套套餐，还能净赚你三毛五。我们扛着这顿饭的分量踉跄出来时，一辆电车正停在那儿，上面写着它可以送我们去大卫之家（House of David）。
+我们四处游荡到午饭时分，然后钻进一家小馆子，那儿三毛五就给你一整套套餐，还能净赚你三毛五。我们扛着这顿饭的分量踉跄出来时，一辆电车正停在那儿，上面写着它可以送我们去大卫之家（House of David）。
 
 「上车！」我说着，把媳妇领了上去。
 
@@ -1334,7 +1334,7 @@ They wouldn’t nobody of ever mistook the women for *Follies* chorus girls. The
 
 结果那地方比路边旅店还精彩。你买不着什么喝的，可看的有、听的也有——男子乐队和女子乐队的演奏、电影、一所动物园、一条保龄球道；至于模样古怪的人，比我以往在任何一家游乐园所见都多。
 
-这不算一家正经游乐园，一半算游乐园，另一半算一个自称『神圣旱冰徒』（Holy Roller Skaters）之类的宗教教派。所有胡子够长的男人都蓄着胡子；有一阵子我真以为我们一头撞进了参演《阿达》那帮人的避暑山庄。
+这不算一家正经游乐园，一半算游乐园，另一半算一个自称「神圣旱冰徒」（Holy Roller Skaters）之类的宗教教派。所有胡子够长的男人都蓄着胡子；有一阵子我真以为我们一头撞进了参演《阿达》那帮人的避暑山庄。
 
 至于那些女人，谁也不会把她们错认成《富丽秀》（Follies）里的歌舞女郎。她们看上去像是在比谁能穿得最土；我要是评委，头奖我就照女人头的数目均分给所有参赛者。
 
@@ -1460,7 +1460,7 @@ She turned up her nose.
 
 「那你可把我蒙住了。」我说，「我本可以起誓，你跟毕晓普就跟一个人似的。」
 
-「你大错特错了。」贝丝说，「我从没把他放在心上，他也从没把我放在心上，因为他压根儿没能力把任何东西放在心上——除了他自己。」
+「你大错特错了。」贝西说，「我从没把他放在心上，他也从没把我放在心上，因为他压根儿没能力把任何东西放在心上——除了他自己。」
 
 「哎，贝丝，」媳妇说，「就昨天早上你还跟我说，你们俩已经基本订婚了呢！」
 
@@ -1552,7 +1552,7 @@ At supper Monday night, which was the first meal the Missus could face, she says
 
 我倒不觉得是颠得我难受的。叫我难受的是只瞥了一眼——所有那些珍妮和她们的小崽子、那些阔佬一般的希腊擦鞋匠、那些百万富翁一般的卡车司机、那些花边部出身的女继承人们——横七竖八躺在船舱和甲板上，一口气喘不上来了。一想到他们为爆米花和苹果所掏的那笔钱全打了水漂，他们心里该是什么滋味儿啊！
 
-可毕晓普没病。我把船从船尾搜到船头，他并不在船上。我猜他多半是摸清了世上还有『佩雷·马凯特号』（Père Marquette）这么一号线——它开进芝加哥不必经过那些凶险的铜矿区。可他到底有没有平安抵达，我不晓得，因为打那天起直到今天，我再没见过他，而我自此以后一直过得快快活活。
+可毕晓普没病。我把船从船后头搜到船尾，他并不在船上。我猜他多半是摸清了世上还有「佩雷·马凯特号」（Père Marquette）这么一号线——它开进芝加哥不必经过那些凶险的铜矿区。可他到底有没有平安抵达，我不晓得，因为打那天起直到今天，我再没见过他，而我自此以后一直过得快快活活。
 
 而我这一笔投资——总额加起来恰好约莫等于他欠我的那笔——回报得比我希望的还要好。那个星期一下午，贝丝回沃巴什去了。
 

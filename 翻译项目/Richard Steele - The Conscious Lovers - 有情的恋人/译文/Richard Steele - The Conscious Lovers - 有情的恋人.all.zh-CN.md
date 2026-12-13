@@ -54,9 +54,10 @@ The chief design of this was to be an innocent performance, and the audience hav
 But this incident, and the case of the father and daughter, are esteemed by some people no subjects of comedy; but I cannot be of their mind, for anything that has its foundation in happiness and success must be allowed to be the object of comedy; and sure it must be an improvement of it to introduce a joy too exquisite for laughter, that can have no spring but in delight, which is the case of this young lady. I must, therefore, contend that the tears which were shed on that occasion flowed from reason and good sense, and that men ought not to be laughed at for weeping till we are come to a more clear notion of what is to be imputed to the hardness of the head and the softness of the heart; and I think it was very politely said of Mr. Wilks, to one who told him there was a General3 weeping for Indiana, “I’ll warrant he’ll fight ne’er the worse for that.” To be apt to give way to the impressions of humanity, is the excellence of a right disposition and the natural working of a well-turned spirit. But as I have suffered by critics who have got no farther than to inquire whether they ought to be pleased or not,4 I would willingly find them properer matter for their employment, and revive here a song which was omitted for want of a performer, and designed for the entertainment of Indiana. Signor Carbonelli,5 instead of it, played6 on the fiddle, and it is for want of a singer that such advantageous things are said of an instrument which were designed for a voice. The song is the distress of a lovesick maid, and may be a fit entertainment for some small critics7 to examine whether the passion is just or the distress male or female.
 
 ===Chinese===
+
 这部喜剧受到了普遍的欢迎，因为各处都演得极为出色；对演员们无须另有赞辞，只消说一句：他们各按所扮人物的身份与难度，皆臻于极致。然而，演出给予这部作品的厚爱，反使人们对作者的期望更增一层，指望他也能在书斋的搬演中——无论读者独处抑或与友共读——保持这股精神；对此我只能说：必须记住，戏剧本是给人观看的，本是要借表演之利搬上舞台，若离了表演，至多只能显出一半的精神。因为阅读中一出戏最大的效用，便是激起读者前去观看；待他果真前去，戏剧这才发挥出典范与训诲的作用。
 本剧的主要意图在于成为一出无邪的作品，而观众已充分表明，凡显然以此为目标之作，他们是何等乐于扶助。我亦毫不迟疑地承认，全剧正是为第四幕那一场戏而写——贝维尔先生在那一幕里避开了与友人的争执，2并希望它或能对常出入剧院的哥特人与汪达尔人生出几分效用，再不然，更文雅的观众也自可补其缺位。
-然而，这一情节，连同那对父女的境遇，在有些人看来竟算不得喜剧的题材；我却不能苟同，因为凡以幸福与圆满为根基的事物，都须承认可以成为喜剧的对象；何况，引入一种精致得容不下欢笑的喜悦——它只能发源于欢愉，正如这位少女的情形——想必更算得喜剧的一种精进。因此我必得坚持：那一场合所洒的泪，是发自理性与良知的；人们不该因流泪而遭哂笑，除非我们先对何者当归之于头脑之硬、何者当归之于心肠之软，有了更明白的见解。记得有人告诉威尔克斯先生（Mr. Wilks），说有一位将军3正为印第安娜落泪，他的答话极为文雅：“我敢担保，他打起仗来绝不会因此稍逊。”易受人情之所感，正是良好性情的卓越之处，也是一副陶冶得宜的心灵的自然运化。只是我既已受过批评家们的苦——他们的本领止于追问自己该不该喜欢4——我便甘愿为他们寻些更相宜的事做，在此重刊一支歌：它因缺少演唱者而被删去，原是为娱悦印第安娜而设的。卡博内利先生（Signor Carbonelli）5临场代之，奏6了小提琴；只因缺一位歌者，才把原为歌喉而设的种种美誉，都加在了一件乐器身上。这首歌写一位害相思病的少女的愁苦，或正可供某些小小的批评家7消遣，去考究那情感真不真，那愁苦的主角是男是女。
+然而，这一情节，连同那对父女的境遇，在有些人看来竟算不得喜剧的题材；我却不能苟同，因为凡以幸福与圆满为根基的事物，都须承认可以成为喜剧的对象；何况，引入一种精致得容不下欢笑的喜悦——它只能发源于欢愉，正如这位少女的情形——想必更算得喜剧的一种精进。因此我必得坚持：那一场合所洒的泪，是发自理性与良知的；人们不该因流泪而遭哂笑，除非我们先对何者当归之于头脑之硬、何者当归之于心肠之软，有了更明白的见解。记得有人告诉威尔克斯先生（Mr. Wilks），说有一位将军3正为印第安娜落泪，他的答话极为文雅：「我敢担保，他打起仗来绝不会因此稍逊。」易受人情之所感，正是良好性情的卓越之处，也是一副陶冶得宜的心灵的自然运化。只是我既已受过批评家们的苦——他们的本领止于追问自己该不该喜欢4——我便甘愿为他们寻些更相宜的事做，在此重刊一支歌：它因缺少演唱者而被删去，原是为娱悦印第安娜而设的。卡博内利先生（Signor Carbonelli）5临场代之，奏6了小提琴；只因缺一位歌者，才把原为歌喉而设的种种美誉，都加在了一件乐器身上。这首歌写一位害相思病的少女的愁苦，或正可供某些小小的批评家7消遣，去考究那情感真不真，那愁苦的主角是男是女。
 
 ===Original===
 > From place to place forlorn I go,
@@ -108,7 +109,8 @@ But this incident, and the case of the father and daughter, are esteemed by some
 It remains to say a word concerning Terence, and I am extremely surprised to find what Mr. Cibber told me prove a truth:8 that what I valued myself so much upon﻿—the translation of him9﻿—should be imputed to me as a reproach. Mr. Cibber’s zeal for the work, his care and application in instructing the actors and altering the disposition of the scenes, when I was, through sickness, unable to cultivate such things myself, has been a very obliging favour and friendship to me. For this reason I was very hardly persuaded10 to throw away Terence’s celebrated funeral, and take only the bare authority of the young man’s character; and how I have worked it into an Englishman, and made use of the same circumstances of discovering a daughter when we least hoped for one, is humbly submitted to the learned reader.
 
 ===Chinese===
-临了，还须就泰伦斯（Terence）说上一句。西伯先生（Mr. Cibber）曾对我说过一桩事，如今眼见它应验成真，8我惊讶至极：我最引以自矜的——对他作品的翻译9——竟被归到我头上，成了一桩罪责。西伯先生为本剧的热忱，他在教习演员、改动场次安排上的尽心与勤勉——当其时我因病已无力亲自打理这些——于我是极可感的厚意与情谊。正因如此，我是被万般劝说不过，10才舍弃了泰伦斯那场著名的葬礼，只保留“这位青年品格”这一层孤本的依据；至于我如何把他改造成一个英国人，又如何沿用“在最不敢指望之处认出一位女儿”的同样情节，谨恭呈博学的读者垂鉴。
+
+临了，还须就泰伦提乌斯（Terence）说上一句。西伯先生（Mr. Cibber）曾对我说过一桩事，如今眼见它应验成真，8我惊讶至极：我最引以自矜的——对他作品的翻译9——竟被归到我头上，成了一桩罪责。西伯先生为本剧的热忱，他在教习演员、改动场次安排上的尽心与勤勉——当其时我因病已无力亲自打理这些——于我是极可感的厚意与情谊。正因如此，我是被万般劝说不过，10才舍弃了泰伦提乌斯那场著名的葬礼，只保留「这位青年品格」这一层孤本的依据；至于我如何把他改造成一个英国人，又如何沿用「在最不敢指望之处认出一位女儿」的同样情节，谨恭呈博学的读者垂鉴。
 
 ## Epigraph / 题词
 
@@ -365,10 +367,11 @@ John Bevil
 You are right. He came to me yesterday and said he thought himself disengaged from the bargain; being credibly informed my son was already married, or worse, to the lady at the masquerade. I palliated matters, and insisted on our agreement; but we parted with little less than a direct breach between us.16
 
 ===Chinese===
+
 汉弗莱
 我知道他就要说到那一节了。*旁白。*
 约翰·贝维尔
-是啊，他一路跟着我们，直到那位搀着披印度披肩的小姐的绅士，把那位姣艳的人儿引见给这乡巴佬，叫他（像寓言里的西蒙（Cymon）一样）因恋爱而变得文雅，放过那位可敬的老先生——说的就是我。那乡下人并不收敛，反而无礼地纠缠不休，竟要强扯我的假面；那绅士当即摘下自己的假面，原来正是我儿子；他情急护父，又扯下了那位贵族的假面；两人随即扭作一团；众人喊来卫兵，慌乱之中那位小姐晕了过去；我儿子撇了对手，此刻一心只有那位小姐了。他把她抱在怀里扶起来，喊道："你这就去了么——永远去了么？——上天不容！"她听出是他熟悉的声音，悠悠醒转，带着一种最亲昵却又最端庄的姿态，伏在他肩头安然哭泣——哭得就像倚在一个可以纵情一恸的人怀里，若不是众人围着看的话；她把脸埋进他的颈窝，他则小心地把她从人群中护送出去。
+是啊，他一路跟着我们，直到那位搀着披印度披肩的小姐的绅士，把那位姣艳的人儿引见给这乡巴佬，叫他（像寓言里的西蒙（Cymon）一样）因恋爱而变得文雅，放过那位可敬的老先生——说的就是我。那乡下人并不收敛，反而无礼地纠缠不休，竟要强扯我的假面；那绅士当即摘下自己的假面，原来正是我儿子；他情急护父，又扯下了那位贵族的假面；两人随即扭作一团；众人喊来卫兵，慌乱之中那位小姐晕了过去；我儿子撇了对手，此刻一心只有那位小姐了。他把她抱在怀里扶起来，喊道：「你这就去了么——永远去了么？——上天不容！」她听出是他熟悉的声音，悠悠醒转，带着一种最亲昵却又最端庄的姿态，伏在他肩头安然哭泣——哭得就像倚在一个可以纵情一恸的人怀里，若不是众人围着看的话；她把脸埋进他的颈窝，他则小心地把她从人群中护送出去。
 汉弗莱
 我看得出，这桩意外一直在您心里盘桓不去。
 约翰·贝维尔
@@ -393,6 +396,7 @@ Well, though this father and son live as well together as possible, yet their fe
 *Enter **Tom**, singing.*
 
 ===Chinese===
+
 汉弗莱
 那么，老爷；这些情由您对小主人提过一个字吗？
 约翰·贝维尔
@@ -403,7 +407,7 @@ Well, though this father and son live as well together as possible, yet their fe
 我从那小子的眉眼里就看得出来。不过这些事我耽搁得太久了；我这就去我儿子那儿，趁我不在，你的差事是叫他那个滑头汤姆（Tom）相信，我这话是当真的。——他交给你了。
 *约翰·贝维尔爵士下。*
 汉弗莱
-唉，这父子俩相处得再好不过了，可他们彼此都怕叫对方难过，反倒落得个长年互相提心吊胆。我呢，要做人诚实，又要两边都讨好，这份差事也真够我受的。好在他们知道我爱他们，这样那差事不管怎样总好受些。噢，可怜的纨绔王子来了，一切"喂养有余、教养不足"之辈的代表。嗬！嗬！汤姆，今儿早上这么神气、这么轻快，上哪儿去呀？
+唉，这父子俩相处得再好不过了，可他们彼此都怕叫对方难过，反倒落得个长年互相提心吊胆。我呢，要做人诚实，又要两边都讨好，这份差事也真够我受的。好在他们知道我爱他们，这样那差事不管怎样总好受些。噢，可怜的纨绔王子来了，一切「喂养有余、教养不足」之辈的代表。嗬！嗬！汤姆，今儿早上这么神气、这么轻快，上哪儿去呀？
 *汤姆上，唱着歌。*
 
 ===Original===
@@ -473,6 +477,7 @@ Tom
 The poor fool is so tender, and loves to hear me talk of the world, and the plays, operas, and ridottos18 for the winter, the parks and Belsize19 for our summer diversions; and “Lard!” says she, “you are so wild, but you have a world of humour.”
 
 ===Chinese===
+
 汉弗莱
 嗬，这是什么世道！
 汤姆
@@ -480,11 +485,11 @@ The poor fool is so tender, and loves to hear me talk of the world, and the play
 汉弗莱
 小子，你这份荒唐真叫人受不了；我不再听你胡扯了。我找你来，是想打听打听你主人的事，就你所知道的办到了哪一步；我想他知道今儿就要成婚了吧。
 汤姆
-是，老爷，他知道，衣裳也穿得像太阳一样光鲜；可是咱们私下说，亲爱的，那一身光鲜底下，他揣着一颗沉重的心。他一穿戴齐整我便退了出来，却听见他重重地叹气。他在屋里来回踱步，若有所思，随后进了小书房；出来的时候，把这个交给我叫他送到他小姐那儿，她那位贴身丫头，你知道——
+是，老爷，他知道，衣裳也穿得像太阳一样光鲜；可是咱们私下说，亲爱的，那一身光鲜底下，他揣着一颗沉重的心。他一穿戴齐整我便退了出来，却听见他重重地叹气。他在屋里来回踱步，若有所思，随后进了小书房；出来的时候，把这个交给我，叫我送到他小姐那儿，她那位贴身丫头，你知道——
 汉弗莱
 正痴痴地迷着你这份好模样呢。
 汤姆
-那可怜的傻人儿心肠那样软，最爱听我讲世面：冬天的戏文、歌剧、里多托舞会，18 夏天寻乐去的公园和贝尔塞斯（Belsize）；19 她还说："天哪！你可真野，可你这一肚子风趣。"
+那可怜的傻人儿心肠那样软，最爱听我讲世面：冬天的戏文、歌剧、里多托舞会，18 夏天寻乐去的公园和贝尔赛兹（Belsize）；19 她还说：「天哪！你可真野，可你这一肚子风趣。」
 
 ===Original===
 Humphry
@@ -631,12 +636,13 @@ Phillis
 Don’t think to put that upon me. You say this, because I wrung you to the heart when I touched your guilty conscience about Judy.
 
 ===Chinese===
+
 菲利斯
-多谢您了，少爷，那个"整个儿"里就有我一份。
+多谢您了，少爷，那个「整个儿」里就有我一份。
 汤姆
 别错怪我，好菲利斯。
 菲利斯
-"好菲利斯"！嘴上倒甜。不过——
+「好菲利斯」！嘴上倒甜。不过——
 汤姆
 我说的是：正因为你身在其中，那整个儿的情形才叫我痛心。您得知道，小姐，说正经的，我骨子里是个极其讲究名誉的人。在贵府上，你抛头露面得太厉害了。直说了吧，那么多想当你小姐情人的家伙凑在你耳边嘀咕，我不喜欢。
 菲利斯
@@ -653,12 +659,13 @@ Phillis
 What, do you think I’m to be fobbed off with a song? I don’t question but you have sung the same to Mrs. Judy too.
 
 ===Chinese===
+
 汤姆
 唉，菲利斯！菲利斯！你要是知道我的心就好了！
 菲利斯
 我知道得太多了。
 汤姆
-唉，这么说，可怜的克里斯波（Crispo）22 的命运同我的就是一样了。所以请容我学他在这同一场合的样子，说一句，或者至少唱一句——"*Se vedette*"，等等。*唱。*
+唉，这么说，可怜的克里斯波（Crispo）22 的命运同我的就是一样了。所以请容我学他在这同一场合的样子，说一句，或者至少唱一句——「*Se vedette*」，等等。*唱。*
 菲利斯
 什么，你当一支歌就能把我打发掉？我不怀疑这支歌你也给朱迪姑娘唱过。
 
@@ -675,10 +682,11 @@ Tom
 As thus: there are hours, you know, when a lady is neither pleased or displeased; neither sick or well; when she lolls or loiters; when she’s without desires﻿—from having more of everything than she knows what to do with.
 
 ===Chinese===
+
 汤姆
 好菲利斯，别为那么个不值一提的东西吃醋，反倒屈了您的魅力；再说，她不过是个可怜的傻丫头，倘若您信不过我爱情的真诚，总还承认我对自己的利害是真心实意的。菲利斯，你是一份财产啊。
 菲利斯
-这花花公子如今又要干什么？好啊，真是的，您倒做起"一份财产"的主意来了！
+这花花公子如今又要干什么？好啊，真是的，您倒做起「一份财产」的主意来了！
 汤姆
 亲爱的菲利斯女士，您有这么一副心性，咱们将来凑成一家，日子绝不会闷。可我告诉你，你就是一份财产，而且你在我手里就有一宗产业。*他掏出一只钱袋，她盯着看。*
 菲利斯
@@ -756,8 +764,9 @@ Bevil Jr.
 Dunce! Why did not you bring him in?
 
 ===Chinese===
+
 第二场　小贝维尔寓所。
-*小贝维尔（Bevil Jr.）在读信。*
+*小贝维尔（Bevil Jr.）在读书。*
 小贝维尔
 这些道德作家，人死了德行才见功效。米尔扎（Mirza）的这幅迷人幻景！23 这样的书清晨一读，为人应付这一天的世变沉浮养足心神，胜过镜子为人的仪容做的准备。可我今天要挨过的是怎样一天！心头作痛，还得挂一副轻松的面孔！倘若父亲逼我娶的这位小姐竟不拒绝我，我可就进退两难、无地自容了。可我何必怕这个？她不是同我一样为难么？我今天早晨送去的那封信，不是已经招认了我的心另有所属么？再说，她同我朋友默特尔（Myrtle）的婚约，这层我不是也有充分的德行上的把据么？她不可能不点头成全；因为被拒，原是任何人都可以指望的一件恩惠。必然如此——那么，既然笃定要吃闭门羹，我想我不妨放心对父亲说：我随时可以娶她。接下来就得打定主意，使出我并不擅长的本领——一种诚实的佯装。
 *汤姆上。*
@@ -1011,8 +1020,9 @@ Humphry
 ’Twas Providence, indeed. But pray, sir, after all this trouble, how came this lady at last to England?
 
 ===Chinese===
+
 小贝维尔
-她姨母还活着，便担起了照看她的责任。那位船长也见得有仁心，做了她的父亲；他自己娶的是英国女子，又没有儿女，便把她——他的这位小同乡——带回土伦家中，连同她亡母全部值钱的动产，一并交给他妻子，当作自家养女来教养。
+她姑母还活着，便担起了照看她的责任。那位船长也见得有仁心，做了她的父亲；他自己娶的是英国女子，又没有儿女，便把她——他的这位小同乡——带回土伦家中，连同她亡母全部值钱的动产，一并交给他妻子，当作自家养女来教养。
 汉弗莱
 命运到这里似乎又对她笑了。
 小贝维尔
@@ -1039,8 +1049,9 @@ Humphry
 Now, sir, I have but one material question﻿—
 
 ===Chinese===
+
 小贝维尔
-那位失望的律师见她竟有这样意想不到的靠山，冷静下来，屈尊同了和解；那笔款子，是我背着她，悄悄替她付清的。
+那位失望的律师见她竟有这样意想不到的靠山，冷静下来，屈尊同意了和解；那笔款子，是我背着她，悄悄替她付清的。
 汉弗莱
 那慷慨的隐瞒，使这份恩情加倍了。
 小贝维尔
@@ -1067,10 +1078,11 @@ Humphry
 Well, sir, to your praise be it spoken, you are certainly the most unfashionable lover in Great Britain.
 
 ===Chinese===
+
 小贝维尔
 但问无妨。
 汉弗莱
-那么，叫您这般厌恶令尊提的这门亲的，究竟是你对这位密不告人的小姐的痴情，还是她对您的痴情？
+那么，叫您这般厌恶令尊提的这门亲的，究竟是您对这位密不告人的小姐的痴情，还是她对您的痴情？
 小贝维尔
 汉弗莱，我这回答，要比我故事的全部其余部分更显得荒唐浪漫；因为尽管我爱她爱到命里去，也颇有理由相信她对我怀有同样的心思，可在我同她的全部交往、至深的亲昵里，我从不曾有一回直截了当地告诉她：我爱她。
 汉弗莱
@@ -1147,6 +1159,7 @@ Myrtle
 Escape? Sir, neither her merit or her fortune are below your acceptance—Escaping do you call it?
 
 ===Chinese===
+
 第一场　小贝维尔寓所。
 *小贝维尔（Bevil Jr.）与汤姆（Tom）上。*
 汤姆
@@ -1162,7 +1175,7 @@ Escape? Sir, neither her merit or her fortune are below your acceptance—Escapi
 小贝维尔
 你听来的消息不假。——别忙，先别摆出一副情敌的惊惶，且听我把话说完。我若不显出随时愿意迎娶露辛达的样子，就要开罪天下最好的父亲；你也知道，我一向同你说过：我私下打定主意永不娶她，这个秘密你尽管随意拿去为你自己效力；可如今我已被逼到绝地，不当场回绝、便当场依从——除非你帮我脱出这门亲事。
 默特尔
-脱身？先生，论人品、论家财，她都没有一样配你嫌弃——这在你也配叫“脱身”？
+脱身？先生，论人品、论家财，她都没有一样配你嫌弃——这在你也配叫「脱身」？
 
 ===Original===
 Bevil Jr.
@@ -1207,10 +1220,11 @@ Myrtle
 I own the man is not a natural; he has a very quick sense, though very slow understanding. He says, indeed, many things that want only the circumstances of time and place to be very just and agreeable.
 
 ===Chinese===
+
 小贝维尔
 可这一路你都没有留意、都没有提防另一个人——他的家财抵得上你我两人加起来翻一倍。
 默特尔
-辛伯顿（Cimberton）！25 去他的，一个拘谨刻板、满口哲理、迂腐学究气的花花公子；因为那蠢货，肚里装着一堆生吞活剥的杂驳见识，由着极大的虚荣和极小的判断力领路，处处露出他最硬的偏向是贪财；这毛病在他身上占了绝对的上风，以致他打量他情妇的四肢，会像马贩子相马一样仔细掂量，对她的姿色魅力半点不讲情面，只当她是头配种的牲口。
+辛伯顿（Cimberton）！25 去他的，一个拘谨刻板、满口哲理、迂腐学究气的花花公子；因为那蠢货，肚里装着一堆生吞活剥的杂驳见识，由着极大的虚荣和极小的判断力领路，处处露出他最硬的偏向是贪财；这毛病在他身上占了绝对的上风，以致他打量他意中人的四肢，会像马贩子相马一样仔细掂量，对她的姿色魅力半点不讲情面，只当她是头配种的牲口。
 小贝维尔
 你拿得准那不是装出来的？我见过有的女人，偏是这一路怠慢，比旁的什么——更容易叫她们着起火来。
 默特尔
@@ -1233,12 +1247,13 @@ Bevil Jr.
 Yes, for your service I have found out that, too. They are Serjeant Bramble and Old Target—by the way, they are neither of them known in the family. Now, I was thinking why you might not put a couple of false counsel upon her to delay and confound matters a little; besides, it may probably let you into the bottom of her whole design against you.
 
 ===Chinese===
+
 小贝维尔
 那么，只要你能搅黄他，我这边你只管放心；可我得的线报说，那位母亲已经当真遣人去请产权转让律师，来草拟他同露辛达的婚书条款了——虽然我同她的那一份，奉她父亲的吩咐，早已备好待签；只是这桩事，她似乎觉得犯不着去请教她丈夫，也犯不着请教他女儿。
 默特尔
 呸！一个可怜又难缠的女人。露辛达和她父亲都断断不会被她逼得点头。再说，我拿得稳，辛伯顿没有他那位住在西部的叔祖杰弗里爵士（Sir Geoffry）点头应承，一分产业也立不到她名下。
 小贝维尔
-是么，先生，我正可以告诉你：眼下摆到她那几位律师面前的，恰恰就是这一条——不经他叔祖先自到场连署，立不立得起一份牢靠的婚产契约。现在请你想一想，先生，待我同露辛达的亲事不久必然闹到公开决裂，你怎保得准到那时，辛伯顿的家财不会也勾得她父亲肯去听听他的提亲？
+是么，先生，我正可以告诉你：眼下摆到她那几位律师面前的，恰恰就是这一条——不经他叔祖亲自到场连署，立不立得起一份牢靠的婚产契约。现在请你想一想，先生，待我同露辛达的亲事不久必然闹到公开决裂，你怎保得准到那时，辛伯顿的家财不会也勾得她父亲肯去听听他的提亲？
 默特尔
 这话你说得实在对；这一点不可不防。你知道她的律师是哪几位？
 小贝维尔
@@ -1331,6 +1346,7 @@ Isabella
 Ah! you need not; I imagine all this for you.
 
 ===Chinese===
+
 第二场　印第安娜寓所。
 *伊莎贝拉（Isabella）与印第安娜上。*
 伊莎贝拉
@@ -1348,9 +1364,9 @@ Ah! you need not; I imagine all this for you.
 伊莎贝拉
 那他——他——他——
 印第安娜
-好了，别这么急赤白脸。他若真是个歹人，咱们就来查验查验他的伎俩。这就是又一桩。*出示一封信。*这里是二百五十镑的银行钞票，附着这样一句话：“支付明日送上门的那套梳妆银器。”嗐，亲爱的姑妈，您瞧，这又是一手妙棋，我承认我参它不透；可听见您说贝维尔先生半句不是，我这边心都在滴血。他在跟前时，我把他看作我的救命恩人、我活命的倚靠；转念又看作那个以真诚和体面爱着我的人。等他的眼光转开去，我才敢细细端详他，我这颗心便在羞怯与爱恋之间痛苦地撕扯。噢！我要是能告诉您——
+好了，别这么急赤白脸。他若真是个歹人，咱们就来查验查验他的伎俩。这就是又一桩。*出示一封信。*这里是二百五十镑的银行钞票，附着这样一句话：「支付明日送上门的那套梳妆银器。」嗐，亲爱的姑妈，您瞧，这又是一手妙棋，我承认我参它不透；可听见您说贝维尔先生半句不是，我这边心都在滴血。他在跟前时，我把他看作我的救命恩人、我活命的倚靠；转念又看作那个以真诚和体面爱着我的人。等他的眼光转开去，我才敢细细端详他，我这颗心便在羞怯与爱恋之间痛苦地撕扯。噢！我要是能告诉您——
 伊莎贝拉
-啊！不必了；这一切我都替你想像得到。
+啊！不必了；这一切我都替你想象得到。
 
 ===Original===
 Indiana
@@ -1383,10 +1399,11 @@ Isabella
 This it is to Bevil and all mankind. Trust not those who will think the worse of you for your confidence in them; serpents who lie in wait for doves. Won’t you be on your guard against those who would betray you? Won’t you doubt those who would contemn you for believing ’em? Take it from me, fair and natural dealing is to invite injuries; ’tis bleating to escape wolves who would devour you! Such is the world—*Aside.* and such (since the behaviour of one man to myself) have I believed all the rest of the sex.
 
 ===Chinese===
+
 印第安娜
 那就说下去吧，横竖说什么也驳不倒您；您爱怎么说他便怎么说。唉嗬！唉嗬！
 伊莎贝拉
-“唉嗬！唉嗬！”倒也是。像你如今这样叹口气说说，总强似许多旁人的下场。在那些坑害女人的人里头，有温柔的、慷慨的、和气的、殷勤的、卑逊的，一朝计谋得逞，个个都翻出同这些品性相反的脸来。我姑且认给你听：论装模作样，贝维尔先生举世无双；可他终究是个男人，因此终究是个伪君子。他们僭占了一项特权：无论对我们使多大的下作、多大的狠辣，都豁免于羞耻。他们拥抱而心里无爱；他们盟誓而全无践约的良心；那桩罪里他们分明是同伙，不，是引诱教唆的人，却偏装作罪过轻些的一方。
+「唉嗬！唉嗬！」倒也是。像你如今这样叹口气说说，总强似许多旁人的下场。在那些坑害女人的人里头，有温柔的、慷慨的、和气的、殷勤的、卑逊的，一朝计谋得逞，个个都翻出同这些品性相反的脸来。我姑且认给你听：论装模作样，贝维尔先生举世无双；可他终究是个男人，因此终究是个伪君子。他们僭占了一项特权：无论对我们使多大的下作、多大的狠辣，都豁免于羞耻。他们拥抱而心里无爱；他们盟誓而全无践约的良心；那桩罪里他们分明是同伙，不，是引诱教唆的人，却偏装作罪过轻些的一方。
 印第安娜
 这话说得真切。*旁白。*——可这同贝维尔什么相干？
 伊莎贝拉
@@ -1521,8 +1538,9 @@ Indiana
 Now I think they are greater still, that can so charitably part with it.
 
 ===Chinese===
+
 印第安娜
-我若有您那份本事或权柄，叫我的行事替我说话，我倒真能沉默，而您也可以自诩比“投契”更进一步了。
+我若有您那份本事或权柄，叫我的行事替我说话，我倒真能沉默，而您也可以自诩比「投契」更进一步了。
 小贝维尔
 小姐，若许我拿力所能及的任何一件事自负，那便是：我的见识，从你们整个女性里，单把您挑了出来，当作我最当敬重的人。
 印第安娜
@@ -1725,8 +1743,9 @@ Indiana
 Well! the more you argue against it the more I shall admire the generosity.
 
 ===Chinese===
+
 小贝维尔
-那么请信我这句：倘若您倾慕的这位英雄沾不上这几样嗜好的一星半点，这中间也绝没有您想像的那般超群。不，您说的这种花法，反倒抬高、成全那有此雅趣的人；而且与此同时，他的快乐不知餍足、不生厌腻、不落悔恨。
+那么请信我这句：倘若您倾慕的这位英雄沾不上这几样嗜好的一星半点，这中间也绝没有您想象的那般超群。不，您说的这种花法，反倒抬高、成全那有此雅趣的人；而且与此同时，他的快乐不知餍足、不生厌腻、不落悔恨。
 印第安娜
 可我还是咬定：他行事全无一己的私利，这才叫它出奇，几乎叫人不敢信。
 小贝维尔
@@ -1780,10 +1799,11 @@ So conscious innocence dispels my fears.
 *Exeunt.*
 
 ===Chinese===
+
 伊莎贝拉
 但愿我对这一头同那一头一样有把握。奏乐那会儿您撞见他凝望您时，我看见他那眼光恭恭敬敬地垂了下去。他呀，我担保，吃了一惊，活像偷您怀表时被人拿了现行。噢！那副不加掩饰的心虚神色！
 印第安娜
-可您真留意到这些了么？我倒觉得他那样子俊雅极了！男人家的腼腆多么动人，当人知道那里面藏着一副伟大的心智。那样一付温柔的慌乱！而在其余各方面，又那样是他自己，那样凝定，那样无畏，那样决然！
+可您真留意到这些了么？我倒觉得他那样子俊雅极了！男人家的腼腆多么动人，当人知道那里面藏着一副伟大的心智。那样一副温柔的慌乱！而在其余各方面，又那样是他自己，那样凝定，那样无畏，那样决然！
 伊莎贝拉
 啊！侄女！有一种羞怯，恰是推进无耻图谋的最好机器。有些人的端庄侍奉着他们的邪恶，正如伪善骗得敬虔才配享的敬意。可我也得向您认一句：倘若世上真有所谓无私的情人，眼下倒有一桩可喜的征兆。只是这团乱麻——要等——要等——要等——
 印第安娜
@@ -1829,10 +1849,11 @@ Tom
 Ah, Phillis! can you doubt, after what you have seen?
 
 ===Chinese===
+
 菲利斯
 这话说得多漂亮！可我还得多磨一阵，才肯吐一个字。*旁白。*
 汤姆
-倘若我不是她的同等身份，恐怕会蠢得高攀不起她；而正因不是她的同等身份，才有了做她奴仆的机会。我给主人当差是为受雇——我给这位小姐当差是出于拣选，只要她肯见怜我这份情意。
+倘若我不与她身份平起平坐，恐怕倒会蠢得自命高她一等；而不与她平起平坐，我也就绝无机会做她的奴仆了。我给主人当差是为受雇——我给这位小姐当差是出于拣选，只要她肯见怜我这份情意。
 菲利斯
 我记得这还是头一遭，听你说起这事时真带着几分痛苦的滋味——倘若你果真痛苦的话。
 汤姆
@@ -1949,12 +1970,13 @@ No, prithee, Tom, mind your business. We must follow that interest which will ta
 *Enter **Lucinda**.*
 
 ===Chinese===
+
 菲利斯
 好吧，既然你这般谦恭，或者这般冷静，只消受我的手，我便像位贵妇人似的与你道别，你也做位有身份的绅士。*二人郑重见礼。*
 汤姆
 这套虚礼真该死。*欲更亲近地吻她。*
 菲利斯
-别，求你了汤姆，管你的正事。咱们得跟着能成事的那条线走，可也得奔着于咱们最有利、咱们最中意的那条使劲。噢，我们小姐来了！***汤姆**在她颈后轻拍一下，吻自己的手指。*去你的，馋嘴的蠢货。
+别，求你了汤姆，管你的正事。咱们得跟着能成事的那条线走，可也得奔着于咱们最有利、咱们最中意的那条使劲。噢，我们小姐来了！*汤姆在她颈后轻拍一下，吻自己的手指。*去你的，馋嘴的蠢货。
 *汤姆下。*
 *露辛达（Lucinda）上。*
 
@@ -2049,12 +2071,13 @@ Phillis
 That is more than the severity of a nun, for not to see when one may is hardly possible; not to see when one can’t is very easy. At this rate, madam, there are a great many whom you have not seen who﻿—
 
 ===Chinese===
+
 露辛达
 啐！我对贝维尔先生极有好感，可在方才托你转交的那封信里，我已断然了结了他的指望。只是我父亲心里仍属意于他，若不是为了他们传说的那个女人；我倒倾向于想，他不是已同她结了婚，就是压根儿不打算结婚。
 菲利斯
 那么默特尔先生——
 露辛达
-他得了爹娘的许可向我求亲，凭这一条，他已赢得了我和我的情意；至于谁要连情意带身子一起娶我，似乎与我毫不相干。我母亲说，让心思在丈夫身上流连，有失体统；她还说，一个严守闺训的少女，纵然到过情人所在之处一千回，也不该观察得那样细，以致在第三个地方见着他时，能把他从别的男人里认出来。
+他得了爹娘的许可向我求亲，凭这一条，他已赢得了我和我的情意；至于谁要撇开我的情意、单单占有我这具躯壳，似乎竟与我毫不相干。我母亲说，让心思在丈夫身上流连，有失体统；她还说，一个严守闺训的少女，纵然到过情人所在之处一千回，也不该观察得那样细，以致在第三个地方见着他时，能把他从别的男人里认出来。
 菲利斯
 这可比修女的清规还严了；能看的时候不看，几乎办不到；不能看的时候不看，那才容易。照这个规矩，小姐，天下多的是您没见过的人，他们——
 
@@ -2149,9 +2172,10 @@ And yet, poor woman, she has gone through the whole ceremony, and here I stand a
 Mrs. Sealand
 
 ===Chinese===
+
 噢，辛伯顿表亲！辛伯顿表亲！您对事物的见识何等玄虚、何等精微！不过说真的，确是如此：再没有比这更寻常的话了——在顶有规矩的人家，人们也照样说：老爷和夫人已经安寝了；谁知道这话会不会也曾说到自己头上呢。*以扇遮面。*
 辛伯顿
-吕库古（Lycurgus）立法可不然，夫人；在拉克代蒙人中间，整个女性世界都怀了孕，可除了母亲们自己，谁也不知道孩子的父亲是谁；他们的相会隐秘，欢爱的结合总是偷偷摸摸；绝没有像我们中间这样，在“婚姻”这个放肆字眼的庇护下男女公开行之的那等勾当。
+吕库古（Lycurgus）立法可不然，夫人；在拉克代蒙人中间，整个女性世界都怀了孕，可除了母亲们自己，谁也不知道孩子的父亲是谁；他们的相会隐秘，欢爱的结合总是偷偷摸摸；绝没有像我们中间这样，在「婚姻」这个放肆字眼的庇护下男女公开行之的那等勾当。
 西兰夫人
 噢，倘使我生在那些岁月、做斯巴达的主妇，照那知耻的制度养下十个孩子，也比照我们如今这不顾脸面的路数养一个，少些不雅。
 露辛达
@@ -2189,9 +2213,10 @@ The pretty enough﻿—pant of her bosom.
 Lucinda
 
 ===Chinese===
+
 露辛达，别跟他说话，你不是他的对手；等你嫁了人，这样的丈夫向你开口时，你才可以答话。不过我这是把你许配得处处高攀了。
 辛伯顿
-夫人，您不会看不出，我这是自甘种种不便，指望您家小姐做我这更高一半的配偶。至于这位年轻姑娘，对于一位文人、一位思想家，她毋宁是个累赘而非帮手。夫人，任何深思、任何哲学，都不能时时降伏这感性生命，兽性有时是会把人携带着跑的。哈！是的，她嘴唇的朱红。
+夫人，您不会看不出，我这是自甘种种不便，指望夫人您做我这更高一半的伴侣。至于这位年轻姑娘，对于一位文人、一位思想家，她毋宁是个累赘而非帮手。夫人，任何深思、任何哲学，都不能时时降伏这感性生命，兽性有时是会把人携带着跑的。哈！是的，她嘴唇的朱红。
 露辛达
 求您了，别这样谈论我。
 辛伯顿
@@ -2269,7 +2294,8 @@ Monster! there’s no bearing it. The hideous sot! there’s no enduring it, to 
 Cimberton
 
 ===Chinese===
-她身段那会说话的邀请，她全身的收束挺立，还有你这小人儿一脸的嗔怒——眼下在这场合，我只把她当作一个将要受孕的人来考量。
+
+她身段那会说话的邀请，她全身的收束挺立，还有您在这俏丽的小人儿脸上见着的嗔怒——眼下在这场合，我只把她当作一个将要受孕的人来考量。
 露辛达
 好个亲昵、博学、不合时宜的小狗才！*旁白。*
 辛伯顿
@@ -2330,11 +2356,12 @@ Mrs. Sealand
 The same. Show in the gentlemen.
 
 ===Chinese===
+
 辛伯顿
 这话千真万确，夫人。
 *一仆人上，与西兰夫人耳语。*
 西兰夫人
-律师们到了，如今咱们就要听听他们对这一点的裁断：杰弗里爵士是否必须联名入契——因为用他们的话说，他是“剩余继承”中的人。不过，好表亲，您得容让他们些。听说这两位律师不是一路人：一位是所谓坐堂顾问，一位是出庭讼师。那位立契律师口齿有毛病，说话慢，因此回避了出庭一途，性子却极火爆，受不得半句反驳。另一位同他一样急躁；只是那条舌头太伶俐，那颗脑袋太自负，除他自己之外谁也不许开口。
+律师们到了，如今咱们就要听听他们对这一点的裁断：杰弗里爵士是否必须联名入契——因为用他们的话说，他是「剩余继承」中的人。不过，好表亲，您得容让他们些。听说这两位律师不是一路人：一位是所谓坐堂顾问，一位是出庭讼师。那位立契律师口齿有毛病，说话慢，因此回避了出庭一途，性子却极火爆，受不得半句反驳。另一位同他一样急躁；只是那条舌头太伶俐，那颗脑袋太自负，除他自己之外谁也不许开口。
 辛伯顿
 您是说老塔吉特（Serjeant Target）高级律师和布兰布尔（Counsellor Bramble）律师吧？我听说过他们。
 西兰夫人
@@ -2431,8 +2458,9 @@ Cimberton
 But I would have it, sir, without delay.
 
 ===Chinese===
+
 布兰布尔
-我让给您便是，塔吉特律师；可要成您所主张的那种产权，契上必得有“继承人永享”的字样。
+我让给您便是，塔吉特律师；可要成您所主张的那种产权，契上必得有「继承人永享」的字样。
 辛伯顿
 我必须秉公而论，虽然你们是我这一方的律师。若不是您好心替他说了他不曾说的话，我简直要说：不听他讲完便作答，未免太强横——不过，两位先生，我相信你们都已斟酌过此事，各自的意见也拿得牢靠。那么不如各按各的见解行事，把你们的意思分别写明。还有，两位可听真了：请给我一份你们所讲内容的英文文本。
 布兰布尔
@@ -2561,6 +2589,7 @@ Well, but the postscript—*Reads.*
 “I won’t, upon second thoughts, hide anything from you. But my reason for concealing this is, that Mr. Myrtle has a jealousy in his temper which gives me some terrors; but my esteem for him inclines me to hope that only an ill effect which sometimes accompanies a tender love, and what may be cured by a careful and unblameable conduct.”
 
 ===Chinese===
+
 汤姆
 问了，先生；我这会儿想起来了。我们从西兰先生府上坐出租马车回来的路上，他说：汤姆，今早我进你主人屋里的时候，他吩咐你去取一封他发出的信的回音。请问你给他带回回音了没有？我说：啊！先生，老爷您这是拿我打趣呢；您是想瞧瞧我嘴严不严吧？
 小贝维尔
@@ -2574,7 +2603,7 @@ Well, but the postscript—*Reads.*
 小贝维尔
 很好；你把我的回信送去时，他说了什么？
 汤姆
-他脸色有些不痛快，先生，只说了声“很好”。
+他脸色有些不痛快，先生，只说了声「很好」。
 小贝维尔
 我就知道他要在这一节上端起架子；去外头候着。
 汤姆
@@ -2582,11 +2611,11 @@ Well, but the postscript—*Reads.*
 *汤姆下。*
 小贝维尔
 当着仆人的面，我撑出一副安然的神色；可我心里从没有这样翻腾过。这个性子火暴的人！我明明自称是他的朋友，他却疑我弄虚作假，竟向我下起战书来！没有荣耀，我尚能心安度日；羞辱，我却受不得。可怎么办才好？且先让我把露辛达的信再掂量一遍。*读信。*
-“先生：
+「先生：
 但愿一个女子理应加诸自身的律条，容得我承认：您回绝我们府上这门亲事的方式，以及恳请让回绝出自我的口中，比那位——恐怕将落到我头上的求婚者——的追求，别有一种动人心处；除非您的朋友为我们共同的安全与幸福奋力一搏。我有缘由，但愿默特尔先生且待日后再知晓此信。您最感恩戴德的卑微仆人，
-露辛达·西兰”
+露辛达·西兰」
 好了，还有那附言——*读信。*
-“再思之后，我不愿向您隐瞒任何事。我先前隐瞒的缘由是：默特尔先生性情里带着一样多疑的毛病，叫我不免有些心惊；可是我对他的敬重，又叫我情愿把这一点只当作深情有时伴生的恶果，当作一样可以用审慎无瑕的言行医好的东西。”
+「再思之后，我不愿向您隐瞒任何事。我先前隐瞒的缘由是：默特尔先生性情里带着一样多疑的毛病，叫我不免有些心惊；可是我对他的敬重，又叫我情愿把这一点只当作深情有时伴生的恶果，当作一样可以用审慎无瑕的言行医好的东西。」
 
 ===Original===
 Bevil Jr.
@@ -2610,12 +2639,12 @@ Bevil Jr.
 —Well, Mr. Myrtle, your commands with me?
 
 ===Chinese===
+
 小贝维尔
-这位小姐就这样把我变成了她的朋友和心腹，也可说是把自己托付到了我的羽翼之下。我不能立刻把信中的要旨告诉他，除非我能医好他那股暴烈难驯的醋意——这样，我在保密这一条上违逆她，反倒比遵她的吩咐更能成全他、成全她。——可是还有决斗这一关：习俗把它强加给每一个想在世界上了名誉、存体面地活下去的汉子——这上头我怎样保全自己不受非议？若我不肯动手、只肯把话说开，他偏要把它叫作怯懦、想成怯懦。——且看他的信——我再读一遍——
-“先生：
-你在自己亲口说过无心无绪的一桩亲事里，暗中通信、一手操办，实在卑鄙地欺了我。自上次见你，我已换过一柄剑；这层知会，我以为理当预先奉达，以备你与受辱的
-查尔斯·默特尔
-下回相会之需。”
+这位小姐就这样把我变成了她的朋友和心腹，也可说是把自己托付到了我的羽翼之下。我不能立刻把信中的要旨告诉他，除非我能医好他那股暴烈难驯的醋意——这样，我在保密这一条上违逆她，反倒比遵她的吩咐更能成全他、成全她。——可是还有决斗这一关：习俗把它强加给每一个想在世上保名誉、存体面地活下去的汉子——这上头我怎样保全自己不受非议？若我不肯动手、只肯把话说开，他偏要把它叫作怯懦、想成怯懦。——且看他的信——我再读一遍——
+「先生：
+你在自己亲口说过无心无绪的一桩亲事里，暗中通信、一手操办，实在卑鄙地欺了我。自上次见你，我已换过一柄剑；这层知会，我以为理当预先奉达，以备你与受辱之人下回相会之需。
+查尔斯·默特尔」
 *汤姆上。*
 汤姆
 默特尔先生到了，先生。老爷您可愿见他？
@@ -2640,8 +2669,9 @@ Myrtle
 This cool manner is very agreeable to the abuse you have already made of my simplicity and frankness; and I see your moderation tends to your own advantage and not mine—to your own safety, not consideration of your friend.
 
 ===Chinese===
+
 默特尔
-时局、地点、我们的多年交情，还有此刻牵动着我的种种情由，容不得我再讲客套、再作周旋，只得请你不但照你已经做的那样认下收到我的信，还须依信中所请而行。我那封信念得有个像样的下文，不能只那几个半截句——“信已收悉”“我在家中候教”。
+时局、地点、我们的多年交情，还有此刻牵动着我的种种情由，容不得我再讲客套、再作周旋，只得请你不但照你已经做的那样认下收到我的信，还须依信中所请而行。我那封信总得有个像样的下文，不能只那几个半截句——「信已收悉」「我在家中候教」。
 小贝维尔
 先生，我认账，是收到过你一封信，措辞十分特别；只是这桩事里的一切，我都打定主意须全然出于你自己的举动、你自己的主动，所以凡不是你乐意当面坐实的，我一概不予理会，你那封信里写了什么，我已经忘干净了。
 默特尔
@@ -2690,12 +2720,13 @@ Bevil Jr.
 You have touched me beyond the patience of a man; and I’m excusable, in the guard of innocence (or from the infirmity of human nature, which can bear no more), to accept your invitation, and observe your letter—Sir, I’ll attend you.
 
 ===Chinese===
+
 默特尔
 贝维尔先生，我须告诉你：这份冷静、这份道貌、这份良心的排场，休想骗走我的心上人。你手里确实握着全天下最好的惜命借口——占有露辛达的指望。可是想想吧，先生，倘若我注定失去她，我同样有的是厌倦此生的理由；我夺回她的头一步，就要让她瞧瞧那个将做她守护人、保护者的无畏汉子。
 小贝维尔
-先生，只消指给我看一星半点的道理，证明我这只手有权惩处这等无法无天的冒犯，我便做给你看——不过，惩戒你这样的人实在当不起“勇气”二字——轻率、不知深思的人！——默特尔先生，一时的急怒里并没有那样可怕的威势；你会不知其所以然地冷静下来，正如你先前不知其所以然地发起热来。
+先生，只消指给我看一星半点的道理，证明我这只手有权惩处这等无法无天的冒犯，我便做给你看——不过，惩戒你这样的人实在当不起「勇气」二字——轻率、不知深思的人！——默特尔先生，一时的急怒里并没有那样可怕的威势；你会不知其所以然地冷静下来，正如你先前不知其所以然地发起热来。
 默特尔
-一个男人所爱的女人，竟就这样不值得一怒吗？或许是你，从来不知道爱是什么滋味：手里现成供着一件又便利又是外路货的小玩物，打发你闲散的时辰；仗着家财、体面的外表做派，再搭上种种凑巧的情势，通向一位有身份的女人的路，于你也是现成好走；你自然无从知晓那种警惧——怕失去比性命还要紧的东西，那份焦灼与惶乱是什么滋味。你的婚事，幸福的人，办得同寻常买卖一般四平八稳，其间又有你那飘泊的俘虏、你那印度公主，供你温存旖旎的时刻，你那便利现成的印第安娜（Indiana）。
+一个男人所爱的女人，竟就这样不值得一怒吗？或许是你，从来不知道爱是什么滋味：手里现成供着一件又便利又是外路货的小玩物，打发你闲散的时辰；仗着家财、体面的外表做派，再搭上种种凑巧的情势，通向一位有身份的女人的路，于你也是现成好走；你自然无从知晓那种警惧——怕失去比性命还要紧的东西，那份焦灼与惶乱是什么滋味。你的婚事，幸福的人，办得同寻常买卖一般四平八稳，其间又有你那漂泊的俘虏、你那印度公主，供你温存旖旎的时刻，你那便利现成的印第安娜（Indiana）。
 小贝维尔
 你把话说得超出一个男子汉忍耐的限度了；那么，为护卫清白之身（或者说，出于血肉之躯的软弱——它再也承受不住），我接受你的邀约、遵办你信中所请，也就情有可原——先生，我奉陪。
 
@@ -2762,8 +2793,9 @@ Myrtle
 Let me reflect how many friends have died, by the hands of friends, for want of temper; and you must give me leave to say again, and again, how much I am beholden to that superior spirit you have subdued me with. What had become of one of us, or perhaps both, had you been as weak as I was, and as incapable of reason?
 
 ===Chinese===
+
 默特尔
-他好高高在上的一副手段，倒把欺凌之罪转嫁到我这个受害人的头上！我开始怕自己实在是失态过了头——“我们府上的一门亲事”！这话难道不是说得太重了？我又要犯老毛病了。——可我（从那附言里）咂摸出一股醋味。我这副面皮，还有什么脸去见我的恩人、我的辩护人——我竟拿他当卖友之人相待！*旁白。*——啊！贝维尔，我该拿什么样的话——
+他以何等超拔的气度，反倒把侵害之咎归到了我头上，显出我才是个挑衅者！我开始怕自己实在是失态过了头——「我们府上的一门亲事」！这话难道不是说得太重了？我又要犯老毛病了。——可我（从那附言里）咂摸出一股醋味。我这副面皮，还有什么脸去见我的恩人、我的辩护人——我竟拿他当卖友之人相待！*旁白。*——啊！贝维尔，我该拿什么样的话——
 小贝维尔
 什么话也不必；使人信服，远胜过使人降服。
 默特尔
@@ -2915,14 +2947,15 @@ Poor spouse at home as ragged as a colt is.”
 Now, in plain terms, sir, I shall not care to have my poor girl turned a-grazing, and that must be the case when—
 
 ===Chinese===
+
 西兰先生
 除了这位陌生的贵妇，这位隐了名姓的小姐，再没有什么可对他挑剔的了。世上也确实间或有个把男人，爱上个工于心计的尤物，把生平一切的志趣都断送给那一段痴情。
 约翰·贝维尔
 像我儿子这样见识的人，总不至于被当成那一路人。
 西兰先生
-顶有智慧的男人也照样做过这样的奴隶；一个男人手里养着这么一位，再行娶亲——不论是为着世人的体面，还是更轻飘的缘由——这样的丈夫，同妻子阴沉着脸厮守个把月——然后就“夫人，您也好走”，戏文散场——啊！约翰·德莱顿（John Dryden）把这样的丈夫刻画得毫厘不爽，他说——
-“那蠢材在外头挥金似土讲排场，
-可怜的太太在家褴褛得像匹光背马驹。”
+顶有智慧的男人也照样做过这样的奴隶；一个男人手里养着这么一位，再行娶亲——不论是为着世人的体面，还是更轻飘的缘由——这样的丈夫，同妻子阴沉着脸厮守个把月——然后就「夫人，您也好走」，戏文散场——啊！约翰·德莱顿（John Dryden）把这样的丈夫刻画得毫厘不爽，他说——
+「那蠢材在外头挥金似土讲排场，
+可怜的太太在家褴褛得像匹光背马驹。」
 如今说白了，先生，我可不愿我那苦命闺女被撵得出去吃草，而事情必然落到这一步，一旦——
 
 ===Original===
@@ -2988,6 +3021,7 @@ Humphry
 His words were, looking upon me steadfastly: “Humphry,” says he, “that woman is a woman of honour.”
 
 ===Chinese===
+
 约翰·贝维尔
 然而，我虽对他动怒，却不愿叫他在任何事情上遭人打个措手不及。这个买卖人出身的粗豪汉子，查究起这事来兴许粗手粗脚，同那位夫人说话说到那个地步，以致——
 汉弗莱
@@ -2999,7 +3033,7 @@ His words were, looking upon me steadfastly: “Humphry,” says he, “that wom
 约翰·贝维尔
 你竟说到这一步？好，他听了怎么说？
 汉弗莱
-他一双眼睛定定地望着我，原话是：“汉弗莱，”他说，“那位女子是位有身份的贵妇。”
+他一双眼睛定定地望着我，原话是：「汉弗莱，」他说，「那位女子是位有身份的贵妇。」
 
 ===Original===
 John Bevil
@@ -3164,13 +3198,14 @@ Is to relieve her in her hours of care.
 *Exit.*
 
 ===Chinese===
+
 默特尔
 我亲爱的菲利斯！*一把搂住她亲吻，又给她钱。*
 菲利斯
 哎哟，羞不羞！我的吻不归我自己做主；你这可是行了强；可我会把它们捎给它们正主。*汤姆吻她。*——来，送我下楼去，*向汤姆。*把这位情人留下，好让他去盘算争夺彩头的最后一局。
 *汤姆与菲利斯同下。*
 默特尔
-我看，我就即刻去试这条狂荡的奇计。它越是荒唐出格，越没人疑心；它还能给我一个机会，去主张我对露辛达名正言顺的权利——没有她，我活不成。可我一想到自己这般对待可怜的贝维尔，就羞愧难当。他必定把你看轻了——我不知怎样才能重新挺起腰身、提起足够的精神，来闯这样一场奇险；可我必须一试，哪怕只为在露辛达眼下这重困境里守在她近旁；况且，想必——
+我看，我就即刻去试这条狂荡的奇计。它越是荒唐出格，越没人疑心；它还能给我一个机会，去主张我对露辛达名正言顺的权利——没有她，我活不成。可我一想到自己这般对待可怜的贝维尔，就羞愧难当。他必定把我看轻了——我不知怎样才能重新挺起腰身、提起足够的精神，来闯这样一场奇险；可我必须一试，哪怕只为在露辛达眼下这重困境里守在她近旁；况且，想必——
 伴着心上的美人神魂颠倒，是头一桩欢愉；
 其次一桩，是在她愁烦的时刻出手相济。
 *下。*
@@ -3201,13 +3236,14 @@ Cimberton
 Yes, sir.
 
 ===Chinese===
+
 第一场　西兰家。
 *菲利斯（Phillis）执灯前导；默特尔（Myrtle）扮作老杰弗里爵士（Sir Geoffry）模样上，由西兰夫人（Mrs. Sealand）、露辛达（Lucinda）与辛伯顿（Cimberton）左右搀扶。*
 西兰夫人
 杰弗里爵士，我把您陪到这儿，可否恕我失陪片刻，容我去吩咐安顿您起居的必要事务？
 *西兰夫人下。*
 默特尔
-侄孙辛伯顿，自打你十岁上，我就没见过你了；既然振兴咱们姓氏与门楣的重担落在你肩上，我愿以十分公道的条件，同你订立一份以此为目的的产业协议。不过我须告诉你，侄孙，这是头一个娶进咱们家门的大商人。
+侄孙辛伯顿，自打你十岁上，我就没见过你了；既然振兴咱们姓氏与门楣的重担落在你肩上，我愿以十分公道的条件，同你订立一份以此为目的的产业协议。不过我须告诉你，侄孙，这是头一个同咱们家联姻的大商人。
 露辛达
 见他们的鬼！我父亲是商人，难道我就是商人？*旁白。*
 默特尔
@@ -3292,12 +3328,13 @@ Lucinda
 As willingly as his heart could wish it.
 
 ===Chinese===
+
 默特尔
 小姐，若不是怕缠得您心烦，虽则眼下只有我们两人，仍有一句要紧话，我想拣个更稳当、不愁人听见的地方说。
 露辛达
 *旁白。*我觉得这老头儿身上有股什么，勾起了我的好奇。
 默特尔
-恕我直言，小姐，我同您一样，打心底里瞧不上我这门亲；眼看这样多的美貌与人品，竟叫令尊令堂许给这样一个不解风情的占有人，我也替你惋惜。
+恕我直言，小姐，我同您一样，打心底里瞧不上我这位族亲；眼看这样多的美貌与人品，竟叫令尊令堂许给这样一个不解风情的占有人，我也替您惋惜。
 露辛达
 好生奇怪！——那么先生，我希望，任凭您家族有什么利害牵涉，您既慨然怜惜这桩委屈，总不至于再出手助成它。
 默特尔
@@ -3395,10 +3432,11 @@ Thou shalt, Phillis, and I’ll place thee then more about me—But order chairs
 *Exeunt.*
 
 ===Chinese===
+
 菲利斯
 可是请问，夫人，您当真有意让辛伯顿先生到头来娶我家小姐么？我看他并不喜欢她。
 西兰夫人
-那不打紧！他那种好玄思的男人，早已凌驾于欲望之上——不过随它去吧。如今我既劳动了老杰弗里爵士上楼来签字画押，再叫我怎么抹得开脸反悔？
+那不打紧！他那种好玄思的男人，早已凌驾于欲望之上——不过随它去吧。如今我既劳动了老杰弗里爵士进城来签字画押，再叫我怎么抹得开脸反悔？
 菲利斯
 就同先前二十回一样抹得开，夫人。一份大家财的光荣体面，正在于不断议亲、又不断回绝：这才显得气派，夫人。
 西兰夫人
@@ -3462,6 +3500,7 @@ Boy
 Nay, nay! that’s neither here nor there: what’s matter whether she is within or no, if she has not a mind to see anybody?
 
 ===Chinese===
+
 西兰先生
 我想就是这扇门。*敲门。*我要摆出一副威严的架势来办这件事，虽是借个由头，也好开口搭话。*再敲门；一小僮上。*喂，年轻人！你家夫人在家么？
 小僮
@@ -3469,11 +3508,11 @@ Nay, nay! that’s neither here nor there: what’s matter whether she is within
 西兰先生
 嗬，小家伙，你虽是乡下孩子，眼睛总看得见，是不是？亲眼瞧见她在家里，你总知道她在家，是不是？
 小僮
-嗐，嗐，少爷，俺也没有乡下到那个地步，会以为瞧见她，她就算在家了。俺进城才个把月，就已经因为信了自家眼睛，丢了一份差事啦。
+嗐，嗐，老爷，俺也没有乡下到那个地步，会以为瞧见她，她就算在家了。俺进城才个把月，就已经因为信了自家眼睛，丢了一份差事啦。
 西兰先生
 嗬，小家伙！你已经学会撒谎了？
 小僮
-唉，少爷！在乡下算撒谎的，到了伦敦就不算撒谎了。俺的本事已经比那长进些了——您请里头坐，俺去给您唤一位太太来，她能说得准——她敢直接去问夫人本人。
+唉，老爷！在乡下算撒谎的，到了伦敦就不算撒谎了。俺的本事已经比那长进些了——您请里头坐，俺去给您唤一位太太来，她能说得准——她敢直接去问夫人本人。
 西兰先生
 哦！这么说，她是在家的，我看得出来，只是你不敢说罢了。
 小僮
@@ -3697,6 +3736,7 @@ Alas! too well! Oh, could I be any other thing than what I am—I’ll tear away
 *In her disorder she throws away a bracelet, which **Sealand** takes up, and looks earnestly on it.*
 
 ===Chinese===
+
 印第安娜
 我所有的安慰，只能是癫狂中抗争，用狂乱纾解我的绝望，尖声呼号着质问命运，为什么——为什么我生下来要遭这样多样的苦难。
 西兰先生
@@ -3718,7 +3758,7 @@ Alas! too well! Oh, could I be any other thing than what I am—I’ll tear away
 西兰先生
 别这样想。请回答我：贝维尔知道您的姓名与家世么？
 印第安娜
-唉！知道得太清楚了！啊，但愿我能是现在的我以外的任何人——我要撕去从前我的一切痕迹，我的小件饰物，我最初身分的残余，那些提示我本该如何的旧物——
+唉！知道得太清楚了！啊，但愿我能是现在的我以外的任何人——我要撕去从前我的一切痕迹，我的小件饰物，我最初身份的残余，那些提示我本该如何的旧物——
 *她神思错乱间掷落一只手镯；西兰拾起，凝神细看。*
 
 ===Original===
@@ -3837,7 +3877,8 @@ O, sir, I am not in haste.
 *During this, **Bevil Jr.**, presents **Lucinda** to **Indiana**.*
 
 ===Chinese===
-约翰·贝维尔爵士
+
+约翰·贝维尔
 *进门。*在哪儿，这幕奇景在哪儿？西兰先生，值此良机，我祝贺我们两家的喜事——先生，你那位好妹妹，用令媛身世的奇遇，叫我们又惊又喜。如今一切障碍都已除去；我儿已公开表明了他的爱情，把从前种种猜忌与疑虑都化成了赞许；而且听说，你的厚意已应允给他酬报。
 西兰先生
 先生，倘若一份抵得上他父亲期望的财产，能使这个对象配得上他的接受。
@@ -3845,7 +3886,7 @@ O, sir, I am not in haste.
 先生，听您提起财产，我心中欢喜，只因它或许能成为使最好的父亲回心转意、成全我的爱情的手段。让他去深谋远虑，只要让我幸福。——我命定已久、如今明认的妻子！*拥抱印第安娜。*
 印第安娜
 妻子！啊，我一向挚爱的人！我的夫君！我的主人！
-约翰·贝维尔爵士
+约翰·贝维尔
 我祝贺你，也同样祝贺我自己，幸而有这样一个儿子，能在那样不利的境况下，识得你这般的大贤大德。
 西兰先生
 啊，约翰爵士！人的智谋是多么虚空、多么软弱！怎样的操心、怎样的先见、怎样的想象，能筹画出这样美满的机缘，叫我们的儿女得到幸福，像天意在一个短短的时辰里摆到我们眼前的这样？
@@ -3919,8 +3960,9 @@ The secret care of Providence supplies.
 *Exeunt.*
 
 ===Chinese===
+
 默特尔
-我也求满座诸位原谅，我冒认了杰弗里爵士的身分，只为守在这位小姐险些被人许掉的关口，好在她最紧要的关头主张我对她的权利；这权利，倘若她的父母肯批准——他们从前也曾看好我的求婚——纵使财产折损，也减不了她在我心里的分量。
+我也求满座诸位原谅，我冒认了杰弗里爵士的身份，只为守在这位小姐险些被人许掉的关口，好在她最紧要的关头主张我对她的权利；这权利，倘若她的父母肯批准——他们从前也曾看好我的求婚——纵使财产折损，也减不了她在我心里的分量。
 露辛达
 高尚的人！
 西兰先生
@@ -3935,7 +3977,7 @@ The secret care of Providence supplies.
 默特尔，从今不再是情敌，而是兄弟！
 默特尔
 亲爱的贝维尔，你生来就胜我一筹！可如今我们的较量结束了；你的美德占尽上风，我为你欢喜；同你结亲，更给露辛达添了光彩。
-约翰·贝维尔爵士
+约翰·贝维尔
 诸位女士、诸位先生，你们给世人立下了一个美好的榜样：你们的幸福，得自你们的坚贞与人品；你们闯过的重重难关，分明昭示——
 高尚的心凡自身所甘愿割舍的，
 天意暗中的眷顾必如数补足。
@@ -4129,9 +4171,10 @@ A nation will behold with Bevil’s eyes.
 20. Among the Blenheim papers is a fragment, in Steele’s writing, of a dialogue between two servants, Parmeno and Pythias—names taken, no doubt, from Terence’s *Eunuchus*. The pair discuss the charm of the soft moments of servants in love, free from their usual restraints. Why should any man usurp more than his share of the atmosphere? The whole art of a serving-man is “to be here and there, and everywhere, unheard and unseen till you are wanted, and never absent when you are. This gives our masters and mistresses the free room and scope to do and act as they please—they are to make all the bustle, all the show—we are like convenient demons or apparitions about ’em, never to take up space or fill the air nor be heard of or seen but when commanded.” Pythias remarks how much she learns from Parmeno’s conversation, and produces a little collation from the last night’s supper which she has prepared for him. Parmeno eats the eggs, gorges, sings a song, and says kind things between whiles to Pythias. ↩︎
 
 ===Chinese===
+
 16. 这段以及约翰·贝维尔爵士随后的两段台词均借用自泰伦提乌斯。 ↩︎
 
-17. 在威斯敏斯特旧王宫里，上议院由古老的请愿法院改建而成，古老的彩绘厅则将上院与下院隔开。斯梯尔曾描述（《旁观者》（*Spectator*）第 88 期）威斯敏斯特一家酒馆里等候主人的仆人们如何议论公共事务，彼此以各自雇主的名字相称。 ↩︎
+17. 在威斯敏斯特旧王宫里，上议院由古老的请愿厅（Court of Requests）改建而成，古老的彩绘厅则将上院与下院隔开。斯梯尔曾描述（《旁观者》（*Spectator*）第 88 期）威斯敏斯特一家酒馆里等候主人的仆人们如何议论公共事务，彼此以各自雇主的名字相称。 ↩︎
 
 18. 里多托（ridotto）舞会上先有音乐，继以舞蹈；乐声一止，宾客便从池座走上舞台。据伯尼说，这种意大利式娱乐于 1722 年——即斯梯尔推出《有情的恋人》之年——首次传入英格兰。 ↩︎
 
@@ -4151,11 +4194,12 @@ A nation will behold with Bevil’s eyes.
 25. This character has no prototype in Terence’s *Andria*. ↩︎
 
 ===Chinese===
+
 21. Leer，抛送媚眼。 ↩︎
 
 22. 参见本书「格丽泽尔达」条。 ↩︎
 
-23. 在《米尔扎的幻象》（《旁观者》第 159 期）中，艾迪生描绘了好人死后栖居的极乐诸岛。「倘若一生给了你挣得这般报偿的机会，它还会显得悲惨吗？」 ↩︎
+23. 在《米尔扎的幻景》（《旁观者》第 159 期）中，艾迪生描绘了好人死后栖居的极乐诸岛。「倘若一生给了你挣得这般报偿的机会，它还会显得悲惨吗？」 ↩︎
 
 24. 在泰伦提乌斯笔下，格莉塞里乌姆（Glycerium）与克吕西斯（Chrysis）——一个妓女、她名义上的姐姐——一同来到雅典，潘菲卢斯是在克吕西斯家中与她结识的。 ↩︎
 

@@ -10,13 +10,14 @@ She showed no particular pleasure when her mother found the sort of place they w
 After Joe’s first night at the Banner Club he had kept his promise to Hattie Sterling and had gone often to meet her. She had taught him much, because it was to her advantage to do so. His greenness had dropped from him like a garment, but no amount of sophistication could make him deem the woman less perfect. He knew that she was much older than he, but he only took this fact as an additional sign of his prowess in having won her. He was proud of himself when he went behind the scenes at the theatre or waited for her at the stage door and bore her off under the admiring eyes of a crowd of gapers. And Hattie? She liked him in a half-contemptuous, half-amused way. He was a good-looking boy and made money enough, as she expressed it, to show her a good time, so she was willing to overlook his weakness and his callow vanity.
 
 ===Chinese===
+
 汉密尔顿太太眼见儿子在外头待的时候一天多似一天，离她和妹妹也越来越远，开始认认真真地盘问起自己来：到纽约这一步，究竟走对了没有。她若知道他那些夜晚是怎么打发、在哪里打发的，只怕更有理由怀疑这趟远行的明智。她知道，他虽说在做工，却从不往家里交一个钱；她也看得出，用不了多久，家里那一点积蓄就不够她和基蒂糊口了。想明白了这一层，她便亲自出门找活儿做。
 
-这可不是件容易事，因为不论上哪儿寻活路，寻的都是她和女儿两个人的份——琼斯太太见得越多，她越觉得不宜把姑娘搁在这种女人的熏染底下。汉密尔顿太太不是个眼光锐利的女人，却有做母亲的直觉，她看出了女儿身上一种细微的变化。起初姑娘只是怅惘，接着便烦躁、忤逆起来。她抱怨乔终日在外逍遥，自己却得像囚徒似的关在屋里。她已丢开先前那份端庄自持，有一个晚上竟两回坐托马斯的车出去兜风；可那位先生发请帖从来想不到捎上母亲一份，汉密尔顿太太便定下不许女儿再去，转而求乔偶尔带妹妹出去走走。他先是推三阻四——城里学到手的诸般本事里，如今又添了一样：对家中女眷的一副精致蔑视。不过他终究还是应了，带基特去了一次戏园子，兜了一次风。每回一出家门，他就把基特扔给托马斯照管，自去寻他亲爱的哈蒂，或是等他亲爱的哈蒂。这些母亲全不知情，基特也不告诉她。周围那种虚浮生活的速效毒药，已经开始侵蚀她的性子。她变得遮遮掩掩、鬼鬼祟祟。头一晚在戏园子里，她一时兴起吐露的那点天真的向往，如今在她心里长成了一桩实实在在的野心；她丢下自己会唱的那些朴素老歌，练起舞台点名要的那种恶俗的黑鬼小调来。
+这可不是件容易事，因为不论上哪儿寻活路，寻的都是她和女儿两个人的份——琼斯太太见得越多，她越觉得不宜把姑娘搁在这种女人的熏染底下。汉密尔顿太太不是个眼光锐利的女人，却有做母亲的直觉，她看出了女儿身上一种细微的变化。起初姑娘只是怅惘，接着便烦躁、忤逆起来。她抱怨乔终日在外逍遥，自己却得像囚徒似的关在屋里。她已丢开先前那份端庄自持，有两回在晚上同托马斯坐车出去兜风；可那位先生发请帖从来想不到捎上母亲一份，汉密尔顿太太便定下不许女儿再去，转而求乔偶尔带妹妹出去走走。他先是推三阻四——城里学到手的诸般本事里，如今又添了一样：对家中女眷的一副精致蔑视。不过他终究还是应了，带基特去了一次戏园子，兜了一次风。每回一出家门，他就把基特扔给托马斯照管，自去寻他亲爱的哈蒂，或是等他亲爱的哈蒂。这些母亲全不知情，基特也不告诉她。周围那种虚浮生活的速效毒药，已经开始侵蚀她的性子。她变得遮遮掩掩、鬼鬼祟祟。头一晚在戏园子里，她一时兴起吐露的那点天真的向往，如今在她心里长成了一桩实实在在的野心；她丢下自己会唱的那些朴素老歌，练起舞台点名要的那种恶俗的黑鬼小调来。
 
 母亲找到了她们想要的那种活计时，她也未见得多么欢喜，只憋着一肚子闷气跟她一起上工。汉密尔顿太太怎么也想不透，多少个夜里，她为这颗心尖上的孩子的变化哭泣祈祷。有几回，她觉得再没有什么可奔可斗的了。狱中的贝里来信越来越稀。他正沉入他那种死水一般的日常。她写给他的信也少了。逼孩子们写信更是难上加难。他们嫌麻烦，她自己又不识字。就这样，在随后的几个星期、几个月里，她同儿女、同丈夫、同她毕生信守的一切规矩，越漂越远了。
 
-乔在旗帜俱乐部（the Banner Club）过了头一个夜晚之后，倒不曾失信于哈蒂·斯特林（Hattie Sterling），时常去会她。她教了他许多东西，因为这样于她有利。他那身乡下气像件衣裳似的从身上褪了下去，可无论沾染上多少世故，也不能叫他把这女人看低半分。他知道她比自己大得多，却只把这一点当作自己本事加一层的凭证——赢得这样一个女人，正见得他的手段。他去戏院后台，或在舞台门口候着她，在一群看客艳羡的目光底下把她带走，这时候他心里得意非凡。那么哈蒂呢？她喜欢他，一半瞧不上，一半觉着好玩。用她自己的话说，这是个漂亮小伙子，挣的钱也够带她寻欢作乐，所以他的软弱、他那乳臭未干的虚荣，她都愿意不计较。
+乔在旗帜报俱乐部过了头一个夜晚之后，倒不曾失信于哈蒂·斯特林，时常去会她。她教了他许多东西，因为这样于她有利。他那身乡下气像件衣裳似的从身上褪了下去，可无论沾染上多少世故，也不能叫他把这女人看低半分。他知道她比自己大得多，却只把这一点当作自己本事加一层的凭证——赢得这样一个女人，正见得他的手段。他去戏院后台，或在舞台门口候着她，在一群看客艳羡的目光底下把她带走，这时候他心里得意非凡。那么哈蒂呢？她喜欢他，一半瞧不上，一半觉着好玩。用她自己的话说，这是个漂亮小伙子，挣的钱也够带她寻欢作乐，所以他的软弱、他那乳臭未干的虚荣，她都愿意不计较。
 
 ===Original===
 “Look here,” she said to him one day, “I guess you’ll have to be moving. There’s a young lady been inquiring for you today, and I won’t stand for that.”
@@ -30,6 +31,7 @@ He looked at her, startled for a moment, until he saw the laughter in her eyes. 
 “It’s a girl named Minty Brown from your home.”
 
 ===Chinese===
+
 “听着，”有一天她对他说，“我看你该挪挪窝了。今天有位年轻小姐来打听你，这种事我可不依。”
 
 他望着她，怔了一瞬，直到瞧见她眼里的笑意。他一把搂住她吻她。“你这是逗我呢？”他说。
@@ -38,7 +40,7 @@ He looked at her, startled for a moment, until he saw the laughter in her eyes. 
 
 “是谁？”
 
-“一个叫明蒂·布朗（Minty Brown）的姑娘，你们老家来的。”
+“一个叫明蒂·布朗的姑娘，你们老家来的。”
 
 ===Original===
 His face turned brick-red with fear and shame. “Minty Brown!” he stammered.
@@ -268,12 +270,13 @@ Then her mother raised her head and almost screamed, “My Gawd, not you, Kit!�
 Joe took his clothes to a lodging house that he knew of, and then went to the club to drink himself up to the point of going to see Hattie after the show.
 
 ===Chinese===
+
 乔赶紧出了这个家。他没跟基特说话，也没看母亲一眼。他觉得自己像条癞皮狗，因为他心底深处明白，他一直在等一个由头，好走出这一步。
 
 他砰的一声摔上门，母亲扑到基特身边，把眼泪同女儿的眼泪流在了一处。可基特不抬头。
 
 “如今就剩你一个人了，基特。”姑娘不吭声，只在一阵阵抽噎里发着抖。
 
-母亲猛地抬起头，几乎尖叫出来：“我的上帝，别连你也是，基蒂！”姑娘站起来，随即昏倒在母亲怀里。
+母亲猛地抬起头，几乎尖叫出来：“我的上帝，别连你也是，基特！”姑娘站起来，随即昏倒在母亲怀里。
 
 乔抱着衣裳，投宿到一家他知道的公寓去，然后上俱乐部，一杯一杯地把自己灌到那份上——散了戏，好去见哈蒂。

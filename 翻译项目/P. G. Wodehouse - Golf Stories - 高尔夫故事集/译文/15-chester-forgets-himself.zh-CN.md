@@ -58,7 +58,7 @@ The other stopped, wiping a heated brow. He lowered himself into the adjoining c
 “That was the vicar smashing his putter. He had a two-foot putt to halve the hole and match, and he missed it. Poor old chap, he had rotten luck all the way round, and it didn’t seem to make it any better for him that he wasn’t able to relieve his feelings in the ordinary way.
 
 ===Chinese===
-“那是牧师在摔他的推杆。他有一记两英尺的推杆，推进去便能平分此洞、平分全场，结果推丢了。可怜的老伙计，一整轮都倒透了霉，而他又没法照寻常路数痛快发泄一通，这在他似乎更难熬了。
+“那是牧师在摔他的推杆。他有一记两英尺的推杆，推进去便能平分此洞、平分全场，结果推丢了。可怜的老伙计，一整轮都倒透了霉，而他又没法照寻常路数痛快发泄一通，这在他似乎更难熬了。”
 
 ===Original===
 “I suspected some such thing,” said the Oldest Member, “from the look of his back as he was leaving the green. His walk was the walk of an overwrought soul.”
@@ -101,9 +101,6 @@ A snore proceeded from the next chair.
 
 ===Chinese===
 “那好，”老会员说，“我就讲讲。”
-
----
-
 ===Original===
 Chester Meredith (said the Oldest Member) was one of the nicest young fellows of my acquaintance. We had been friends ever since he had come to live here as a small boy, and I had watched him with a fatherly eye through all the more important crises of a young man’s life. It was I who taught him to drive, and when he had all that trouble in his twenty-first year with shanking his short approaches, it was to me that he came for sympathy and advice. It was an odd coincidence, therefore, that I should have been present when he fell in love.
 
@@ -355,9 +352,6 @@ Chester gave vent to a few manly oaths.
 
 ===Chinese===
 “你听着，这可不是桩轻松差事，”切斯特若有所思地说。“我会干，因为爱她；可除了这个，天底下再没有任何东西能让我为那只蜱虫说半句好话。好，一言为定。引见的事就拜托了，成不成？我赶时间。”
-
----
-
 ===Original===
 One of the privileges of age is that it enables a man to thrust his society on a beautiful girl without causing her to draw herself up and say “Sir!” It was not difficult for me to make the acquaintance of Miss Blakeney, and, this done, my first act was to unleash Chester on her.
 
@@ -429,9 +423,6 @@ I thought the best thing to do was to leave them alone together to get acquainte
 
 ===Chinese===
 我想，最好的办法是留他们俩单独熟悉熟悉。没准儿，我想，正是我在场才拘住了切斯特的发挥。我告了声便，退了下去。
-
----
-
 ===Original===
 It was some days before I saw Chester again. He came round to my cottage one night after dinner and sank into a chair, where he remained silent for several minutes.
 
@@ -490,7 +481,7 @@ Chester came out of his trance.
 “Love her?” he cried, his voice vibrating with emotion. “Of course I love her. Who wouldn’t love her? I’d be a silly chump not loving her. Do you know,” the boy went on, a look in his eyes like that of some young knight seeing the Holy Grail in a vision, “do you know, she is the only woman I ever met who didn’t overswing. Just a nice, crisp, snappy half-slosh, with a good full follow-through. And another thing. You’ll hardly believe me, but she waggled almost as little as George Duncan. You know how women waggle as a rule, fiddling about for a minute and a half like kittens playing with a ball of wool. Well, she just makes one firm pass with the club and then *bing*! There is none like her, none.”
 
 ===Chinese===
-“爱她？”他喊道，声音激动得发颤。“我当然爱她。谁会不爱她？不爱她我才是个大傻瓜呢。你知道吗，”小伙子接着往下说，眼里透着光，像哪位年轻骑士在幻象中望见了圣杯（Holy Grail），“你知道吗，她是我平生遇到的唯一一个不上杆过度（overswing）的女人。就是那么漂亮、干脆、利索的半抡（half-slosh），随挥（follow-through）饱满完整。还有一桩。你多半不肯信，她击球前的预摆（waggle）少得几乎赶上乔治·邓肯（George Duncan）了。你知道女人家预摆起来一般什么样——像小猫玩毛线球似的拨弄上一分半钟。她呢，持杆干脆一挥，然后“*嘭*”！举世无双，举世无双。”
+“爱她？”他喊道，声音激动得发颤。“我当然爱她。谁会不爱她？不爱她我才是个大傻瓜呢。你知道吗，”小伙子接着往下说，眼里透着光，像哪位年轻骑士在幻象中望见了圣杯（Holy Grail），“你知道吗，她是我平生遇到的唯一一个不上杆过度（overswing）的女人。就是那么漂亮、干脆、利索的半抡（half-slosh），随挥（follow-through）饱满完整。还有一桩。你多半不肯信，她击球前的预摆（waggle）少得几乎赶上乔治·邓肯（George Duncan）了。你知道女人家预摆起来一般什么样——像小猫玩毛线球似的拨弄上一分半钟。她呢，持杆干脆一挥，然后‘*嘭*’！举世无双，举世无双。”
 
 ===Original===
 “Then you have been playing golf with her?”
@@ -605,9 +596,6 @@ I was relieved.
 
 ===Chinese===
 “祝你好运，孩子，”我说。
-
----
-
 ===Original===
 And what of Felicia, meanwhile? She was, alas, far from returning the devotion which scorched Chester’s vital organs. He seemed to her precisely the sort of man she most disliked. From childhood up Felicia Blakeney had lived in an atmosphere of highbrowism, and the type of husband she had always seen in her daydreams was the man who was simple and straightforward and earthy and did not know whether Artbashiekeff was a suburb of Moscow or a new kind of Russian drink. A man like Chester, who on his own statement would rather read one of her mother’s novels than eat, revolted her. And his warm affection for her brother Crispin set the seal on her distaste.
 
@@ -757,9 +745,6 @@ He nodded.
 
 ===Chinese===
 “看我的！”切斯特·梅雷迪思言简意赅地说。
-
----
-
 ===Original===
 It was about two weeks after this that I happened to look in on Chester at his house one morning. I found him about to start for the links. As he had foreshadowed in the conversation which I have just related, he now spent most of the daylight hours on the course. In these two weeks he had gone about his task of achieving perfection with a furious energy which made him the talk of the club. Always one of the best players in the place, he had developed an astounding brilliance. Men who had played him level were now obliged to receive two and even three strokes. The pro himself, conceding one, had only succeeded in halving their match. The struggle for the President’s Cup came round once more, and Chester won it for the second time with ridiculous ease.
 
@@ -807,9 +792,6 @@ Again I was doubtful what view to take. It was a pretty, poetic idea, not unlike
 
 ===Chinese===
 我又拿不准该作何感想了。这主意挺美，挺有诗意，与布朗宁（Browning）的《最后的同骑》（“The Last Ride Together”）不无神似，只是不知是否全然明智。不过这不关我的事，于是我仅仅拍了拍他的肩膀，他便收拾起球包走了。
-
----
-
 ===Original===
 Owing to motives of delicacy I had not offered to accompany him on his round, and it was not till later that I learned the actual details of what occurred. At the start, it seems, the spiritual anguish which he was suffering had a depressing effect on his game. He hooked his drive off the first tee and was only enabled to get a five by means of a strong niblick shot out of the rough. At the second, the lake hole, he lost a ball in the water and got another five. It was only at the third that he began to pull himself together.
 
@@ -820,7 +802,7 @@ Owing to motives of delicacy I had not offered to accompany him on his round, an
 The test of a great golfer is his ability to recover from a bad start. Chester had this quality to a preeminent degree. A lesser man, conscious of being three over bogey for the first two holes, might have looked on his round as ruined. To Chester it simply meant that he had to get a couple of “birdies” right speedily, and he set about it at once. Always a long driver he excelled himself at the third. It is, as you know, an uphill hole all the way, but his drive could not have come far short of two hundred and fifty yards. A brassie-shot of equal strength and unerring direction put him on the edge of the green, and he holed out with a long putt two under bogey. He had hoped for a “birdie” and he had achieved an “eagle.”
 
 ===Chinese===
-伟大球手的试金石，是走出糟糕开局的能力。这一条，切斯特造诣超群。差一档的男人，头两洞高出柏忌三杆，多半就当这一轮泡了汤。对切斯特来说，这不过意味着得麻利抓两个‘小鸟’球（birdie），他当即动手。他本是长打的好手，第三洞更是超水平发挥。这洞你也知道，一路上坡，可他那记开球，距离离两百五十码不远。一记同样有力、方向分毫不差的布拉西把他送上果岭边缘，一记长推落洞，低于柏忌两杆收洞。他指望的是‘小鸟’，抓到手的却是‘老鹰’（eagle）。
+伟大球手的试金石，是走出糟糕开局的能力。这一条，切斯特造诣超群。差一档的男人，头两洞高出柏忌三杆，多半就当这一轮泡了汤。对切斯特来说，这不过意味着得麻利抓两个“小鸟”球（birdie），他当即动手。他本是长打的好手，第三洞更是超水平发挥。这洞你也知道，一路上坡，可他那记开球，距离离两百五十码不远。一记同样有力、方向分毫不差的布拉西把他送上果岭边缘，一记长推落洞，低于柏忌两杆收洞。他指望的是“小鸟”，抓到手的却是“老鹰”（eagle）。
 
 ===Original===
 I think that this splendid feat must have softened Felicia’s heart, had it not been for the fact that misery had by this time entirely robbed Chester of the ability to smile. Instead, therefore, of behaving in the wholesome, natural way of men who get threes at bogey five holes, he preserved a drawn, impassive countenance; and as she watched him tee up her ball, stiff, correct, polite, but to all outward appearance absolutely inhuman, the girl found herself stifling that thrill of what for a moment had been almost adoration. It was, she felt, exactly how her brother Crispin would have comported himself if he had done a hole in two under bogey.
@@ -880,10 +862,7 @@ Chester started. So great had been his preoccupation that he had not given a tho
 He spoke absently﻿—and, as it seemed to her, primly and without enthusiasm﻿—for the flaming idea of having a go at the course record had only just occurred to him. Once before he had done the first nine in thirty-four, but on that occasion he had not felt that curious feeling of irresistible force which comes to a golfer at the very top of his form. Then he had been aware all the time that he had been putting chancily. They had gone in, yes, but he had uttered a prayer per putt. Today he was superior to any weak doubtings. When he tapped the ball on the green, he knew it was going to sink. The course record? Why not? What a last offering to lay at her feet! She would go away, out of his life forever; she would marry some other bird; but the memory of that supreme round would remain with her as long as she breathed. When he won the Open and Amateur for the second﻿—the third﻿—the fourth time, she would say to herself, “I was with him when he dented the record for his home course!” And he had only to pick up a couple of strokes on the last nine, to do threes at holes where he was wont to be satisfied with fours. Yes, by Vardon, he would take a whirl at it.
 
 ===Chinese===
-他说话时心不在焉——而且在她听来，拘谨而没精打采——因为‘冲击球场纪录’这个灼热的念头，才刚刚在他脑中点着。从前他也有一回打出过前九三十四杆，可那一回，他没有这种登峰造极的球手才有的、那股势不可挡的奇异的力感。那时他全程心里有数：推杆全凭侥幸。球是都进了，可他一推配一段祷告。今天，他凌驾于一切软弱的疑虑之上。果岭上一碰球，他就知道它必进无疑。球场纪录？有何不可？这是献在她脚前何等极致的祭礼！她要走了，从此走出他的生命；她会嫁给别的什么鸟人；可那至高一轮的记忆，将与她的呼吸同寿。待他第二次——第三次——第四次捧起英国公开赛和业余锦标赛的桂冠时，她会对自己说：‘他在主场球场创下纪录那天，我就在他身边！’而他要做的，不过是后九再净赚两杆，在素来满足于四杆的洞上打出三杆。是的，凭哈里·瓦尔登（Harry Vardon）起誓，他要放开手脚试一把。
-
----
-
+他说话时心不在焉——而且在她听来，拘谨而没精打采——因为“冲击球场纪录”这个灼热的念头，才刚刚在他脑中点着。从前他也有一回打出过前九三十四杆，可那一回，他没有这种登峰造极的球手才有的、那股势不可挡的奇异的力感。那时他全程心里有数：推杆全凭侥幸。球是都进了，可他一推配一段祷告。今天，他凌驾于一切软弱的疑虑之上。果岭上一碰球，他就知道它必进无疑。球场纪录？有何不可？这是献在她脚前何等极致的祭礼！她要走了，从此走出他的生命；她会嫁给别的什么鸟人；可那至高一轮的记忆，将与她的呼吸同寿。待他第二次——第三次——第四次捧起英国公开赛和业余锦标赛的桂冠时，她会对自己说：“他在主场球场创下纪录那天，我就在他身边！”而他要做的，不过是后九再净赚两杆，在素来满足于四杆的洞上打出三杆。是的，凭哈里·瓦尔登（Harry Vardon）起誓，他要放开手脚试一把。
 ===Original===
 You, who are acquainted with these links, will no doubt say that the task which Chester Meredith had sketched out for himself﻿—cutting two strokes off thirty-five for the second nine﻿—was one at which Humanity might well shudder. The pro himself, who had finished sixth in the last Open Championship, had never done better than a thirty-five, playing perfect golf and being one under bogey. But such was Chester’s mood that, as he teed up on the tenth, he did not even consider the possibility of failure. Every muscle in his body was working in perfect coordination with its fellows, his wrists felt as if they were made of tempered steel, and his eyes had just that hawk-like quality which enables a man to judge his short approaches to the inch. He swung forcefully, and the ball sailed so close to the direction-post that for a moment it seemed as if it had hit it.
 
@@ -900,7 +879,7 @@ You, who are acquainted with these links, will no doubt say that the task which 
 Chester did not speak. He was following the flight of the ball. It sailed over the brow of the hill, and with his knowledge of the course he could tell almost the exact patch of turf on which it must have come to rest. An iron would do the business from there, and a single putt would give him the first of the “birdies” he required. Two minutes later he had holed out a six-foot putt for a three.
 
 ===Chinese===
-切斯特没有作声。他正追踪球的飞行。球掠过山坡的棱线，凭他对球场的熟稔，他几乎说得出球落定的那块草皮。从那儿一记铁杆便可成事，再一推进洞，他所需要的第一只‘小鸟’便到手了。两分钟后，他一记六英尺推杆落洞，三杆收局。
+切斯特没有作声。他正追踪球的飞行。球掠过山坡的棱线，凭他对球场的熟稔，他几乎说得出球落定的那块草皮。从那儿一记铁杆便可成事，再一推进洞，他所需要的第一只“小鸟”便到手了。两分钟后，他一记六英尺推杆落洞，三杆收局。
 
 ===Original===
 “Oo!” said Felicia again.
@@ -924,7 +903,7 @@ Chester walked to the eleventh tee in silence.
 “Oh, that you could watch me through life!” said Chester, but he said it to himself. His actual words were “Very well!” and he spoke them with a stiff coldness which chilled the girl.
 
 ===Chinese===
-“唉，但愿你能看我打完这一辈子！”切斯特说——不过这话是对自己说的。他实际出口的字眼是‘很好！’，而且说得又僵又冷，把姑娘凉得透透的。
+“唉，但愿你能看我打完这一辈子！”切斯特说——不过这话是对自己说的。他实际出口的字眼是“很好！”，而且说得又僵又冷，把姑娘凉得透透的。
 
 ===Original===
 The eleventh is one of the trickiest holes on the course, as no doubt you have found out for yourself. It looks absurdly simple, but that little patch of wood on the right that seems so harmless is placed just in the deadliest position to catch even the most slightly sliced drive. Chester’s lacked the austere precision of his last. A hundred yards from the tee it swerved almost imperceptibly, and, striking a branch, fell in the tangled undergrowth. It took him two strokes to hack it out and put it on the green, and then his long putt, after quivering on the edge of the hole, stayed there. For a swift instant red-hot words rose to his lips, but he caught them just as they were coming out and crushed them back. He looked at his ball and he looked at the hole.
@@ -948,10 +927,7 @@ Felicia uttered a deep sigh. That niblick-shot out of the rough had impressed he
 But could a girl pay such a price? When he had got that “eagle” on the third, he had looked bored. When he had missed this last putt, he had not seemed to care. “Tut!” What a word to use at such a moment! No, she felt sadly, it could not be done. To marry Chester Meredith, she told herself, would be like marrying a composite of Soames Forsyte, Sir Willoughby Patterne, and all her brother Crispin’s friends. She sighed and was silent.
 
 ===Chinese===
-可是，一个姑娘能付这样的代价吗？他在第三洞抓下‘老鹰’时，一脸的无聊。他方才丢了这记推杆，竟像全不在乎。‘啧！’这种时刻用的什么字眼！不行，她黯然想道，行不通。嫁切斯特·梅雷迪思，她对自己说，就像嫁给索米斯·福赛特（Soames Forsyte）、威洛比·帕特恩爵士（Sir Willoughby Patterne），再加上她哥哥克里斯平一干朋友的合体。她叹了口气，不再言语。
-
----
-
+可是，一个姑娘能付这样的代价吗？他在第三洞抓下“老鹰”时，一脸的无聊。他方才丢了这记推杆，竟像全不在乎。“啧！”这种时刻用的什么字眼！不行，她黯然想道，行不通。嫁切斯特·梅雷迪思，她对自己说，就像嫁给索米斯·福赛特（Soames Forsyte）、威洛比·帕特恩爵士（Sir Willoughby Patterne），再加上她哥哥克里斯平一干朋友的合体。她叹了口气，不再言语。
 ===Original===
 Chester, standing on the twelfth tee, reviewed the situation swiftly, like a general before a battle. There were seven holes to play, and he had to do these in two better than bogey. The one that faced him now offered few opportunities. It was a long, slogging, dogleg hole, and even Ray and Taylor, when they had played their exhibition game on the course, had taken fives. No opening there.
 
@@ -975,9 +951,6 @@ To the unthinking man, not acquainted with the layout of our links, this would n
 
 ===Chinese===
 在不了解我们球场布局、又不爱动脑子的人看来，这无疑是一桩惊天伟业。可实情是，果岭委员会（Green Committee）——多半出于对大团圆结局一种失之滥情的偏爱——给球场安排了一个相对轻松的收尾。第十六洞是再平常不过的一洞，球道（fairway）宽阔，一路下坡；第十七洞，一杆可及，打得直便毫无难处；至于第十八洞，尽管上坡的路程会蒙蔽生客、诱得不设防者第二杆误取马希铁杆而不用轻铁杆，它骨子里毫无真正的毒性。就连彼得·威拉德也偶尔能用六杆、五杆、七杆，像赛马场上轻骑缓辔那样跑完最后三洞，其中还只有两记八英尺推杆是免推落袋的。我想，正是这条硬球场的温柔尾巴，使我们球会的茶点室以满堂笑脸闻名。酒吧里天天挤满欢天喜地的男人，忘掉前十五洞的种种酷刑，喋喋不休吹嘘自己在最后三洞的作为。第十七洞尤其抚慰人心——在那儿，第二杆即便削顶滚地（topped），都有滚进洞的可能。
-
----
-
 ===Original===
 Chester Meredith was not the man to top his second on any hole, so this supreme bliss did not come his way; but he laid a beautiful mashie-shot dead and got a three; and when with his iron he put his first well on the green at the seventeenth and holed out for a two, life, for all his broken heart, seemed pretty tolerable. He now had the situation well in hand. He had only to play his usual game to get a four on the last and lower the course record by one stroke.
 
@@ -994,7 +967,7 @@ It was at this supreme moment of his life that he ran into the Wrecking Crew.
 You doubtless find it difficult to understand how it came about that if the Wrecking Crew were on the course at all he had not run into them long before. The explanation is that, with a regard for the etiquette of the game unusual in these miserable men, they had for once obeyed the law that enacts that foursomes shall start at the tenth. They had begun their dark work on the second nine, accordingly, at almost the exact moment when Chester Meredith was driving off at the first, and this had enabled them to keep ahead until now. When Chester came to the eighteenth tee, they were just leaving it, moving up the fairway with their caddies in mass formation and looking to his exasperated eye like one of those great race-migrations of the Middle Ages. Wherever Chester looked he seemed to see human, so to speak, figures. One was doddering about in the long grass fifty yards from the tee, others debouched to left and right. The course was crawling with them.
 
 ===Chinese===
-你八成纳闷：既然拆迁队也在球场上，他怎么会直到这会儿才撞上。解释是这样的：这伙悲惨人物难得顾念一回球场礼仪，那天竟破天荒遵守了‘四人组须自第十洞出发’的规矩。于是，差不多就在切斯特从第一洞开球的同一刻，他们在后九洞开工了他们的阴暗作业，这才得以一直保持在他前头。切斯特来到第十八洞发球台时，他们正要离开，带着各自的球童以密集队形沿球道推进，在他冒火的眼睛里，活脱脱中世纪哪一场民族大迁徙。切斯特放眼四望，似乎处处都是——姑且这么说吧——人形。一个在离发球台五十码的深草里摇摇晃晃地磨蹭，其余的向左右两翼涌开。整座球场上爬满了他们。
+你八成纳闷：既然拆迁队也在球场上，他怎么会直到这会儿才撞上。解释是这样的：这伙悲惨人物难得顾念一回球场礼仪，那天竟破天荒遵守了“四人组须自第十洞出发”的规矩。于是，差不多就在切斯特从第一洞开球的同一刻，他们在后九洞开工了他们的阴暗作业，这才得以一直保持在他前头。切斯特来到第十八洞发球台时，他们正要离开，带着各自的球童以密集队形沿球道推进，在他冒火的眼睛里，活脱脱中世纪哪一场民族大迁徙。切斯特放眼四望，似乎处处都是——姑且这么说吧——人形。一个在离发球台五十码的深草里摇摇晃晃地磨蹭，其余的向左右两翼涌开。整座球场上爬满了他们。
 
 ===Original===
 Chester sat down on the bench with a weary sigh. He knew these men. Self-centred, remorseless, deaf to all the promptings of their better nature, they never let anyone through. There was nothing to do but wait.
@@ -1037,20 +1010,17 @@ Chester drew a deep breath. His ordeal was over. That third shot, which would la
 
 ===Chinese===
 切斯特深深吸了口气。他的考验结束了。接下来那第三杆——把球径直送到洞口边的那种杆——正是他最拿手的活计。差不多从少年时代起，他就是短切击的奇才。这会儿，他就是左耳贴地也能两杆收洞。他大步上山，走到球旁。球位好得不能再好。两英寸外，草皮上有个讨厌的坑洼；球躲开了它，端端正正高踞着，向马希-尼布利克铁杆（mashie-niblick）发出微笑的邀约。切斯特蹭了蹭站位，锐利地盯住旗杆。随后他俯身击球，费利西娅屏息凝望。她整个的存在仿佛都凝在了他身上。她什么都忘了，只记得自己正在亲眼目睹一项球场纪录被打破。倘若她在这局上押了大笔银子，牵挂得也不过如此了。
-
----
-
 ===Original===
 The Wrecking Crew, meanwhile, had come to life again. They had stopped twittering about Chester’s brassie-shot and were thinking of resuming their own game. Even in foursomes where fifty yards is reckoned a good shot somebody must be away, and the man whose turn it was to play was the one who had acquired from his brother-members of the club the nickname of the First Gravedigger.
 
 ===Chinese===
-与此同时，拆迁队又还了魂。他们已不再为切斯特那记布拉西叽叽喳喳，开始寻思恢复自己的球局。即便在五十码便算好球的四人组里，也总得轮到一位先打，而此刻轮到打的那位，正是从球会同仁手里挣下‘第一掘墓人’（the First Gravedigger）诨名的那一位。
+与此同时，拆迁队又还了魂。他们已不再为切斯特那记布拉西叽叽喳喳，开始寻思恢复自己的球局。即便在五十码便算好球的四人组里，也总得轮到一位先打，而此刻轮到打的那位，正是从球会同仁手里挣下“第一掘墓人”（the First Gravedigger）诨名的那一位。
 
 ===Original===
 A word about the human wen. He was﻿—if there can be said to be grades in such a subspecies﻿—the star performer of the Wrecking Crew. The lunches of fifty-seven years had caused his chest to slip down into the mezzanine floor, but he was still a powerful man, and had in his youth been a hammer-thrower of some repute. He differed from his colleagues﻿—the Man With the Hoe, Old Father Time, and Consul, the Almost Human﻿—in that, while they were content to peck cautiously at the ball, he never spared himself in his efforts to do it a violent injury. Frequently he had cut a blue dot almost in half with his niblick. He was completely muscle-bound, so that he seldom achieved anything beyond a series of chasms in the turf, but he was always trying, and it was his secret belief that, given two or three miracles happening simultaneously, he would one of these days bring off a snifter. Years of disappointment had, however, reduced the flood of hope to a mere trickle, and when he took his brassie now and addressed the ball he had no immediate plans beyond a vague intention of rolling the thing a few yards farther up the hill.
 
 ===Chinese===
-关于这枚人身赘疣，得说上两句。他是——倘若这类亚种内部也分高下的话——拆迁队的头牌。五十七年的午饭，把他的胸膛压塌到了夹层楼面，但他仍是个有膀子力气的男人，年轻时还是个薄有声名的掷锤手。他与同僚们——‘扛锄人’（the Man With the Hoe）、‘时间老人’（Old Father Time），还有那位差点就算人的‘领事’（Consul, the Almost Human）——的不同之处在于：他们满足于小心翼翼地啄球，他却从不吝惜气力，务求对球施以暴烈的伤害。他不止一回用尼布利克把一颗带蓝点的球劈得几乎一分为二。他浑身肌肉彻底僵死，以致成就极少越出草皮上的一道道沟壑，但他始终在试，而且他心底暗暗相信：只消两三个奇迹同时发生，他总有一天能轰出惊天的一杆（snifter）。然而，经年的失望已把希望的洪流冲成一线细流，此刻他举起布拉西俯身对球，除了把那玩意往山上多滚几码的模糊意向之外，并无别的近期规划。
+关于这枚人身赘疣，得说上两句。他是——倘若这类亚种内部也分高下的话——拆迁队的头牌。五十七年的午饭，把他的胸膛压塌到了夹层楼面，但他仍是个有膀子力气的男人，年轻时还是个薄有声名的掷锤手。他与同僚们——“扛锄人”（the Man With the Hoe）、“时间老人”（Old Father Time），还有那位差点就算人的“领事”（Consul, the Almost Human）——的不同之处在于：他们满足于小心翼翼地啄球，他却从不吝惜气力，务求对球施以暴烈的伤害。他不止一回用尼布利克把一颗带蓝点的球劈得几乎一分为二。他浑身肌肉彻底僵死，以致成就极少越出草皮上的一道道沟壑，但他始终在试，而且他心底暗暗相信：只消两三个奇迹同时发生，他总有一天能轰出惊天的一杆（snifter）。然而，经年的失望已把希望的洪流冲成一线细流，此刻他举起布拉西俯身对球，除了把那玩意往山上多滚几码的模糊意向之外，并无别的近期规划。
 
 ===Original===
 The fact that he had no business to play at all till Chester had holed out did not occur to him; and even if it had occurred he would have dismissed the objection as finicking. Chester, bending over his ball, was nearly two hundred yards away﻿—or the distance of three full brassie-shots. The First Gravedigger did not hesitate. He whirled up his club as in distant days he had been wont to swing the hammer, and, with the grunt which this performance always wrung from him, brought it down.
@@ -1074,10 +1044,7 @@ For a moment his only emotion was one of dreamlike amazement. He stood looking a
 Chester, always a concentrated golfer when there was man’s work to do, had scarcely heard the crack of the brassie behind him. Certainly he had paid no attention to it. His whole mind was fixed on his stroke. He measured with his eye the distance to the pin, noted the down-slope of the green, and shifted his stance a little to allow for it. Then, with a final swift waggle, he laid his club-head behind the ball and slowly raised it. It was just coming down when the world became full of shouts of “Fore!” and something hard smote him violently on the seat of his plus-fours.
 
 ===Chinese===
-切斯特这人，碰上男子汉的活计便全神贯注，身后布拉西的爆响，他几乎没听见。自然更谈不上留意。他全部的心神都钉在那一杆上。他用眼睛丈量到旗杆的距离，记下果岭的下坡，稍稍挪了挪站姿，以作补正。然后，最后一次利落的预摆，他把杆头搁到球后，缓缓举起。杆头正落下来的当口，世界骤然充满了“Fore!（看球）”的喊声，一个硬邦邦的东西，重重砸在他灯笼裤（plus-fours）的臀位上。
-
----
-
+切斯特这人，碰上男子汉的活计便全神贯注，身后布拉西的爆响，他几乎没听见。自然更谈不上留意。他全部的心神都钉在那一杆上。他用眼睛丈量到旗杆的距离，记下果岭的下坡，稍稍挪了挪站姿，以作补正。然后，最后一次利落的预摆，他把杆头搁到球后，缓缓举起。杆头正落下来的当口，世界骤然充满了“看球！（Fore!）”的喊声，一个硬邦邦的东西，重重砸在他灯笼裤（plus-fours）的臀位上。
 ===Original===
 The supreme tragedies of life leave us momentarily stunned. For an instant which seemed an age Chester could not understand what had happened. True, he realized that there had been an earthquake, a cloudburst, and a railway accident, and that a high building had fallen on him at the exact moment when somebody had shot him with a gun, but these happenings would account for only a small part of his sensations. He blinked several times, and rolled his eyes wildly. And it was while rolling them that he caught sight of the gesticulating Wrecking Crew on the lower slopes and found enlightenment. Simultaneously, he observed his ball only a yard and a half from where it had been when he addressed it.
 
@@ -1160,7 +1127,7 @@ Quite suddenly, without knowing that she had moved, she found herself at his sid
 “Oh, to think how I misjudged you!” she wailed. “I thought you cold, stiff, formal, precise. I hated the way you sniggered when you foozled a shot. I see it all now! You were keeping it in for my sake. Can you ever forgive me?”
 
 ===Chinese===
-“哦，想想我多么错看了你！”她哭道。“我从前往了你冷淡、僵硬、拘谨、刻板。我看不惯你打砸了一杆还吃吃窃笑。如今我全明白了！你全是为了我强忍着。你能原谅我吗？”
+“哦，想想我多么错看了你！”她哭道。“我从前以为你冷淡、僵硬、拘谨、刻板。我看不惯你打砸了一杆还吃吃窃笑。如今我全明白了！你全是为了我强忍着。你能原谅我吗？”
 
 ===Original===
 Chester, as I have said, was not a very quick-minded young man, but it would have taken a duller youth than he to fail to read the message in the girl’s eyes, to miss the meaning of the pressure of her hand on his.
@@ -1245,9 +1212,6 @@ And, carelessly addressing the ball, he holed out with a light flick of his mash
 
 ===Chinese===
 说罢，他漫不经心地俯身对球，马希-尼布利克铁杆轻轻一弹，推球入洞。
-
----
-
 ===Original===
 “Chester, darling!” said Felicia.
 

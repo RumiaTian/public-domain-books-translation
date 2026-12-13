@@ -110,7 +110,7 @@ He rested his cue against the table and put on his coat. Jimmy followed him out 
 “No hurry,” said Jimmy; “plenty more in the old oak chest.”
 
 ===Chinese===
-「咦，有；天哪！经你一提，是有的——整整五镑。还有——呃——对了，老哥，实话实说，我这会儿手头窘得不得了——。你身上不会碰巧带着五镑吧？实话是——」
+「咦，有；天哪！经你一提，是有的——整整五镑。还有——呃——对了，老哥，实话实说，我这会儿手头窘得不得了——你身上不会碰巧带着五镑吧？实话是——」
 
 「亲爱的老伙计，自然有。我这就去替你把账结了，好不好？」
 

@@ -144,7 +144,7 @@ The old man looked at him with sudden interest, but said nothing.
 “Oh, yes; he’s perfectly honest,” said the other deliberately. “I’ll trouble you for the sugar, Mr. Morton.”
 
 ===Chinese===
-「可不是，」老头儿简短地说。
+「绝非如此，」老头儿简短地说。
 
 劳里把盘子推到一边，把奶酪拉到自己面前。这倒有点意思了，他想，可他仍远远说不上有什么倾谈的兴致。
 
@@ -252,7 +252,7 @@ The other nodded, helping himself to cheese.
 
 「是那种到了紧要关头，不会尖叫、也不会晕倒的姑娘？」
 
-「我看恰恰相反。不过你也知道，我几乎没怎么见过她。」
+「我看她正相反，沉着得很。不过你也知道，我几乎没怎么见过她。」
 
 ===Original===
 “Well, well.﻿ ﻿… And the mother?”
@@ -335,8 +335,6 @@ The old man paid no attention at all.
 「老天，我哪儿懂得那一套行话。……」
 
 「我亲爱的莫顿，做一个律师，你可真是我见过的最糟糕的证人——好啦，我走了。今儿能做的就这些了。」
-
----
 
 ===Original===
 The other sat on a few minutes over his pipe.
@@ -422,8 +420,6 @@ But this other engagement was a very different matter.
 
 可这另一个安排，便完全是另一回事了。
 
----
-
 ===Original===
 They were going to attempt a further advance. It had, indeed, been explained to him that these attempts were but tentative and experimental; it was impossible to dictate exactly what should fall; but the object on Sunday night was to go a step further, and to bring about, if possible, the materialization process to such a point that the figure could be handled, and could speak. And it seemed to Laurie as if this would be final indeed.﻿
 
@@ -437,8 +433,6 @@ Then he took up the note and opened it. It was filled with four pages of writing
 于是他这天晚上便这样坐着，离那个关头不到四十八小时，沉稳地想着。也许有五六次，玛吉的影子又回到他心头；可他已经在学着怎样把它赶走了。
 
 然后他拿起那封短信，拆开了。信上写满了整整四页。他翻到末尾，看了落款。然后又翻回头，从头到尾读了一遍。
-
----
 
 ===Original===
 It was very quiet as he sat there thinking over what he had read. The noise of Fleet Street came up here only as the soothing murmur of the sea upon a beach; and he himself sat motionless, the firelight falling upwards upon his young face, his eyes, and his curly hair. About him stood his familiar furniture, the grand piano a pool of glimmering dark wood in the background, the tall curtained windows suggestive of shelter and warmth and protection.

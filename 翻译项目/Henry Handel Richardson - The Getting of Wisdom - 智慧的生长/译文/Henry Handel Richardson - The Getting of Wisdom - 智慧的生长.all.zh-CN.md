@@ -497,11 +497,12 @@ The boys announced the coming of the coach with shrill cries, and simultaneously
 The ramshackle old vehicle, one of Cobb’s Royal Mail Coaches, big-bodied, lumbering, scarlet, pulled by two stout horses, drew up before the door, and the driver climbed down from his seat.
 
 ===Chinese===
+
 这时传来萨拉的喊声，男孩子们跑到大路上去张望马车。劳拉这回的梳洗穿戴成了桩旷日持久的工程，是在一阵忙乱、一阵数落，外加萍几句打圆场的话里完成的；因为那天早上她一时慌张，忘了换上妈妈搁在床边的干净内衣，这会儿只好脱个精光，从头再来。
 
 男孩子们尖着嗓子喊马车来了，与此同时，车轮的辘辘声也听见了。萨拉从厨房出来，正在擦手，萍放声哭了起来。
 
-「行了，闭嘴，小东西！」萨拉粗声粗气地说，她自己的眼睛也湿润了。「你瞧劳拉小姐都没有这么傻里傻气。人家还当要走的是你，不是她呢。」
+「行了，闭嘴，『雷索沃』！」萨拉粗声粗气地说，她自己的眼睛也湿润了。「你瞧劳拉小姐都没有这么傻里傻气。人家还当要走的是你，不是她呢。」
 
 这辆摇摇晃晃的破旧车子，是科布皇家邮车（Cobb’s Royal Mail Coaches）里的一辆，车身宽大、笨重，通体猩红，由两匹壮马拉着，在门前停住，车夫从座位上爬了下来。
 
@@ -829,7 +830,8 @@ Godmother was driving herself﻿—a low basket-carriage, harnessed to two buff-
 “Tut, tut!” said Godmother: she did not understand the allusion, which referred to a former ambition of Laura’s. “Don’t talk such nonsense to the child.”
 
 ===Chinese===
-教母亲自驾车——一辆低低的篮式马车，套着两匹浅黄褐色的小马。劳拉背对着马坐在车上。教母抖了抖缰绳，喝一声：「驾！」可她还在为那只箱子烦心，小马倌正在车后按着它呢。她说，这箱子但凡再大一寸，就只好撂下不带了。劳拉不安地打量着箱子四壁磕碰的痕迹。她心想，教母可别忘了，那里头装的是她的全部行头；她又纳闷，教母自己那些肥大的长裙，能有几条塞进这么小的一方空间里去。
+
+教母自己驾车——一辆低低的篮式马车，套着两匹浅黄褐色的小马。劳拉背对着马坐在车上。教母抖了抖缰绳，喝一声：「驾！」可她还在为那只箱子烦心，小马倌正在车后按着它呢。她说，这箱子但凡再大一寸，就只好撂下不带了。劳拉不安地打量着箱子四壁磕碰的痕迹。她心想，教母可别忘了，那里头装的是她的全部行头；她又纳闷，教母自己那些肥大的长裙，能有几条塞进这么小的一方空间里去。
 
 「我的衣裳全在里头，」她解释道，「往后好几个月要穿的全在这儿了。」
 
@@ -937,6 +939,7 @@ Laura glowed with pleasure. Now at least the awful personage would know that she
 She escorted the other to the front door, and held it open for them to pass out. Then, however, her pretence of affability faded clean away: turning her head just so far that she could look down her nose at her own shoulder, she said: “Follow me!”﻿—in a tone Mother would not have used even to Sarah.
 
 ===Chinese===
+
 接着是一段长长的、令人心慌的静默。
 
 「我敢打赌，教母这会儿正求她别太常揍你呢，」这番取笑才刚重新开了个头，门一开，硬生生逼得她把话咽了半截。
@@ -945,9 +948,9 @@ She escorted the other to the front door, and held it open for them to pass out.
 
 「好了，劳拉。做个乖孩子，好好念书，让你妈妈得到安慰。倒也不用怎么催她用功，」教母说到一半，转过身去对格利太太说，「她亲爱的妈妈一向操心的，从来是怎么把她从书本上拽开。」
 
-劳拉喜得脸上放光。这下，那位可怕的人物总算要知道她聪明、爱学习了。可格利太太回了一个想得出的顶冷的领首微笑，一个字也没答。
+劳拉喜得脸上放光。这下，那位可怕的人物总算要知道她聪明、爱学习了。可格利太太回了一个想得出的顶冷的颔首微笑，一个字也没答。
 
-她把教母送到大门口，拉开门送她们出去。可就在这时，她和颜悦色的做派褪得干干净净：她把头偏偏到恰好能越过自己的肩膀、从鼻尖往下瞧的地方，说：「跟我来！」——那腔调，连妈妈对萨拉都不曾用过。
+她把教母送到大门口，拉开门送她们出去。可就在这时，她和颜悦色的做派褪得干干净净：她把头偏到恰好能越过自己的肩膀、从鼻尖往下瞧的地方，说：「跟我来！」——那腔调，连妈妈对萨拉都不曾用过。劳拉觉得自己渺小得无以言表，正要遵命跟上，忽然一个叫人心痛的念头袭上心头。
 
 ===Original===
 “Oh please, I had a box﻿—with my clothes in it!” she cried. “Oh, I hope they haven’t forgotten and taken it away again.”
@@ -1597,9 +1600,10 @@ Elderly Miss Chapman twiddled her chain. “I hope I did right Mrs. Gurley. She 
 “I don’t think she’s lazy,” said Miss Chapman. “At least she takes great pains with her lessons at night.”
 
 ===Chinese===
+
 年长的查普曼小姐捻动她的金链。「但愿我没做错，格利太太。她轮过一个星期的清晨练琴，可那天过后她一整天都白着一张脸，我就没再把她排进去。但愿我没做错吧？」
 
-「哦，这个嘛，咱们总不想把她们弄出病来，你是知道的，」格利太太答道，用的是她对查普曼小姐惯常的那副受理不理的口气。「只要不是光偷懒就好。」
+「哦，这个嘛，咱们总不想把她们弄出病来，你是知道的，」格利太太答道，用的是她对查普曼小姐惯常的那副爱理不理的口气。「只要不是光偷懒就好。」
 
 「我看她不懒，」查普曼小姐说。「至少夜里做功课，她是很下苦功的。」
 
@@ -1687,13 +1691,14 @@ Here Bertha’s chum, a girl called Inez, chimed in from the other side.
 “It’s all very well for you,” she said to Bertha, in a deep, slow voice. “You’re a weekly boarder.”
 
 ===Chinese===
+
 劳拉艳羡地望着那满满一盒，谦逊地挑了最短的一支。伯莎·拉姆齐画完了自己的地图，往椅背上一靠。
 
 「还有，下回你要是想在茶桌上呜呜地哭鼻子，就按住你的眉毛，唱《统治吧，不列颠尼亚》（Rule Britannia）去。——它*当真*想它的妈妈了呀，可怜的小东西？」
 
 这时，伯莎的死党、一个名叫伊内兹（Inez）的姑娘从另一边搭了腔。
 
-「你说起来自然轻巧，」她用低沉迟缓的嗓音对伯莎说。「你是每个礼拜都回家住的。」
+「你说起来自然轻巧，」她用低沉迟缓的嗓音对伯莎说。「你是每周回家的寄宿生。」
 
 ===Original===
 Laura had the wish to be very pleasant, in return for the pencil. So she drew a sigh, and said, with overemphasis: “How nice for your mother to have you home every week!”
@@ -1705,9 +1710,10 @@ Bertha only laughed at this, in a teasing way: “Yes, isn’t it?” But Inez l
 “Who’s talking down there?” came the governess’s cry. “Here you, the new girl, Laura what’s-your-name, come up to the map.”
 
 ===Chinese===
+
 劳拉有心报答这支铅笔，想显得格外亲热。于是她叹了口气，加重语气说：「你妈妈每个礼拜都能接你回家，多好呀！」
 
-伯莎听了只是逗弄似的笑道：「可不是嘛！」伊内兹却从她背后探讨身来，捅了劳拉一下。
+伯莎听了只是逗弄似的笑道：「可不是嘛！」伊内兹却从她背后探过身来，捅了劳拉一下。
 
 「闭嘴！」她用眼色传话。
 
@@ -2153,7 +2159,8 @@ Now, however, he stood there affable and smiling, endeavouring to put a handful 
 Though the youngest of the party, Laura was the least embarrassed: she had never known a nursery, but had mixed with her elders since her babyhood. And she was not of a shy disposition; indeed, she still had to be reminded daily that shyness was expected of her. So she sat and looked about her. It was an interesting room in which she found herself. Low bookshelves, three shelves high, ran round the walls, and on the top shelf were many outlandish objects. What an evening it would have been had Mr. Strachey invited them to examine these ornaments, or to handle the books, instead of having to pick up a title here and there by chance. From the shelves, her eyes strayed to the pictures on the walls; one, in particular struck her fancy. It hung over the mantelpiece, and was a man’s head seen in profile, with a long hooked nose, and wearing a kind of peaked cap. But that was not all: behind this head were other profiles of the same face, and seeming to come out of clouds. Laura stared hard, but could make nothing of it. And meanwhile her companions were rising with sickly smiles, to seat themselves, red as turkey-cocks’ combs, on the piano stool, where with cold, stiff fingers they stumbled through the movement of a sonata or sonatina.
 
 ===Chinese===
-然而此刻，他却站在那里和蔼可亲、面带笑容，努力让一小群局促不安的姑娘放松下来。但无论他的还是斯特雷奇太太的努力，都不见效。学生们没法说甩就甩掉那股辖制着他们与校长关系的、叫人手脚发软的畏惧。在他们看来，他的和蔼好比一头脾气阴晴不定的大象耍把戏，跟它在一起你永远踏实不了。何况这一回又是一批年纪小的，出身又格外参差。于是一打十二岁到十五岁的姑娘，个个坐在椅子最靠外沿的地方，喉咙发干地应答着人家向她们说的话。
+
+然而此刻，他却站在那里和蔼可亲、面带笑容，努力让一小群局促不安的姑娘放松下来。但无论他的还是斯特雷奇太太的努力，都不见效。学生们没法说甩就甩掉那股辖制着她们与校长关系的、叫人手脚发软的畏惧。在她们看来，他的和蔼好比一头脾气阴晴不定的大象耍把戏，跟它在一起你永远踏实不了。何况这一回又是一批年纪小的，出身又格外参差。于是一打十二岁到十五岁的姑娘，个个坐在椅子最靠外沿的地方，喉咙发干地应答着人家向她们说的话。
 
 虽是这一伙里年纪最小的，劳拉却是局促得最轻的：她从来不知道育儿室是什么，打襁褓时候起就混在大人堆里。她也不是腼腆的性子；说真的，人家还得天天提醒她，姑娘家原是该害臊的。于是她坐着，四下打量。她置身其中的这间屋子真有意思。齐墙一圈矮书柜，三层高，最上一层摆着许多域外来的稀奇物件。倘若斯特雷奇先生请她们赏玩这些摆设，或者让她们把书拿到手里，而不是只好东一处西一处碰巧认个书名，那会是多么美妙的一个晚上啊。她的目光从书架上溜到墙上的画；有一幅尤其中她的意。它挂在壁炉台上方，是一幅男人的侧脸头像，长着一只钩鼻，头上戴着一顶尖帽。可还不止于此：这颗头颅后面还有同一张脸的别的侧影，仿佛正从云雾里浮现出来。劳拉使劲盯着看，却怎么也看它不懂。与此同时，她的同伴们正挂着惨兮兮的笑脸站起来，红得像火鸡冠子似的坐上琴凳，用冰冷僵硬的手指，磕磕绊绊地弹一首奏鸣曲或小奏鸣曲的乐章。
 
@@ -2383,7 +2390,8 @@ After her first dismayed inspection, she retreated to the bottom of the garden t
 “I did, Laura!” asseverated Pin, on the brink of tears. “There was a nice dark brown and I said take that, you would like it better, and she said hold your tongue, and did I think she was going to dress you as if you were your own grandmother.”
 
 ===Chinese===
-「这件裙子我永远也没法穿，」她呜咽道。「噢，她*怎么*能买这么个东西？可我多多少、多么需要一件新裙子啊，急得不得了、不得了。」
+
+「这件裙子我永远也没法穿，」她呜咽道。「噢，她*怎么*能买这么个东西？可我多么、多么需要一件新裙子啊，急得不得了、不得了。」
 
 「其实没那么糟，劳拉，」萍央告道。「我敢说，你穿在身上会显得深一些——只要别到太阳底下去。」
 
@@ -2477,13 +2485,14 @@ Miss Day sniffed audibly. “So I should think. To cobble like that!”
 They were Mother’s dams, hastily made, late at night, and with all Mother’s genial impatience at useful sewing as opposed to beautiful. Laura’s intention had been to shield Mother from criticism, as well as to spare Miss Day’s feelings. But to have done it so clumsily as this! To have had to wince under Miss Day’s scepticism! It was only a wonder the governess had not there and then taxed her with the fib. For who believed in old nurses nowadays? They were a stock property, borrowed on the spur of the moment from readings in *The Family Herald*, from Tennyson’s “Lady Clare.” Why on earth had such a far-fetched excuse leapt to her tongue? Why could she not have said Sarah, the servant, the maid-of-all-work? Then Miss Day would have had no chance to sniff, and she, Laura, could have believed herself believed, instead of having to fret over her own stupidity. But what she would like more than anything to know was, why the mending of the stockings at home should *not* be Sarah’s work? Why must it just be Mother﻿—her mother alone﻿—who made herself so disagreeably conspicuous, and not merely by darning the stockings, but, what was a still greater grievance, by not even darning them well?
 
 ===Chinese===
+
 「这是谁补的？都是你离校以后补的。这样的补丁，我可是决不会验收的。」
 
 劳拉涨红了脸。「那些呀？噢，是家里的一位老奶妈。我们用她好多好多年了——不过她如今眼力渐渐不济了。」
 
 戴小姐响亮地嗤了一下鼻子。「可不是嘛。竟缝补得这般粗陋，跟鞋匠似的！」
 
-补丁都是妈妈的活计——深更半夜里匆匆赶出来的，带着妈妈对实用针线活一贯的、和和气气的不耐烦；对待漂亮的针线，她可就另当别论了。劳拉的本意，既是替妈妈挡开指摘，也是顾全戴小姐的心情。可竟办得这样笨拙！竟不得不在戴小姐的怀疑底下畏缩！这位女教师竟没有当场拿这瞎话跟她对质，只怕才算一桩奇事。如今这年头，谁还信什么老奶妈？那不过是个现成的老套角色，一时情急，从《家庭先驱》（The Family Herald）的读物里、从丁尼生的《克莱尔小姐》（“Lady Clare”）里借来的。这么不着边际的托词，究竟怎么会一下蹦上她的舌尖？她怎么就不能说是萨拉——那个女仆，那个什么活计都揽的女佣？那样一来，戴小姐就没机会嗤鼻子了，她劳拉也可以相信自己被人信了，而不必为自己的愚蠢干着急。可是她比什么都想弄明白的是：在家里，补袜子的活计凭什么就*不*该归萨拉做？为什么偏偏是妈妈——单单是她一个人的妈妈——把自己弄得那样扎眼、那样叫人不痛快？不光是亲手上手补袜子，更委屈的是，连补都补不好。
+补丁都是妈妈的活计——深更半夜里匆匆赶出来的，带着妈妈对实用针线活一贯的、和和气气的不耐烦；对待漂亮的针线，她可就另当别论了。劳拉的本意，既是替妈妈挡开指摘，也是顾全戴小姐的心情。可竟办得这样笨拙！竟不得不在戴小姐的怀疑底下畏缩！这位女教师竟没有当场拿这瞎话跟她对质，只怕才算一桩奇事。如今这年头，谁还信什么老奶妈？那不过是个现成的老套角色，一时情急，从《家庭先驱》（The Family Herald）的读物里、从丁尼生的《克莱尔小姐》（Lady Clare）里借来的。这么不着边际的托词，究竟怎么会一下蹦上她的舌尖？她怎么就不能说是萨拉——那个女仆，那个什么活计都揽的女佣？那样一来，戴小姐就没机会嗤鼻子了，她劳拉也可以相信自己被人信了，而不必为自己的愚蠢干着急。可是她比什么都想弄明白的是：在家里，补袜子的活计凭什么就*不*该归萨拉做？为什么偏偏是妈妈——单单是她一个人的妈妈——把自己弄得那样扎眼、那样叫人不痛快？不光是亲手补袜子，更委屈的是，连补都补不好。
 
 ## XI / 十一
 
@@ -2683,13 +2692,14 @@ She yawned again, and gazing round the room for fresh food for talk, caught Miss
 “Holy Moses, what a life!” ejaculated Miss Snodgrass, and yawned again, in a kind of furious desperation. “I swear I’ll marry the first man that asks me, to get away from it. As long as he has money enough to keep me decently.”
 
 ===Chinese===
+
 她又打了个呵欠，眼睛在屋里四下扫视，搜寻新的谈资，一下子落在了齐林斯基小姐身上。「嘿，齐莉（Ziely），你在埋头钻研什么呢？」她伸出胳膊搂住对方的脖子，不容分说一把抓住她的书。「你个淘气丫头，又在看奥依达（Ouida）了！成天把鼻子埋在什么垃圾小说里。」
 
 「你就别来缠我了。」齐林斯基小姐抓着书不放，赌气地说；可她没有抬眼，因为眼睛已经湿了。
 
 「明儿个你点数衣裳保准又点得一塌糊涂，满脑子都塞着那些玩意儿。」
 
-「可不是，该走了，姑娘们；明天是星期六。」查普曼小姐叹了口气；因为星期六早晨六点到八点之间，五十五份换洗衣裳得分捡出来，一堆一堆码放停当。
+「可不是，该走了，姑娘们；明天是星期六。」查普曼小姐叹了口气；因为星期六早晨六点到八点之间，五十五份换洗衣裳得分拣出来，一堆一堆码放停当。
 
 「老天爷哪，这过的是什么日子！」斯诺德格拉斯小姐脱口喊道，又打了个呵欠，带着一种狂躁的绝望。「我发誓，谁第一个向我求婚我就嫁给谁，好躲开这一切。只要他钱够，养得起我个体面日子。」
 
@@ -3484,7 +3494,8 @@ When, however, the first smart had passed and she was able to go back on what ha
 
 Her hurt was not relieved by the knowledge that she had done nothing to deserve it. For she had never asked for Bob’s notice or admiration, had never thought of him but as a handsome cousin of Tilly’s who sat in a distant pew at St. Stephen’s-on-the-Hill; and the circumstance that, because he had singled her out approvingly, she was expected to worm herself into his favour, seemed to her of a monstrous injustice. But, all the same, had she possessed the power to captivate him, she would cheerfully have put her pride in her pocket. For, having once seen him close at hand, she knew how desirable he was. Having been the object of glances from those liquid eyes, of smiles from those blanched-almond teeth, she found it hard to dismiss them from her mind. How the other girls would have boasted of it, had they been chosen by such a one as Bob!﻿—they who, for the most part, were satisfied with blotchy-faced, red-handed youths, whose lean wrists dangled from their retreating sleeves. But then, too, they would have known how to keep him. Oh, those lucky other girls!
 ===Chinese===
-接连好几天，劳拉连想都不肯去想这趟倒霉的做客。她私下里向自己宣告：蒂莉那家阔亲戚是『一伙粗鲁的蠢货』；随即把手指堵上耳朵，用一种足以麻瘪思绪的速度，一页接一页地死记硬背。
+
+接连好几天，劳拉连想都不肯去想这趟倒霉的做客。她私下里向自己宣告：蒂莉那家阔亲戚是『一伙粗鲁的蠢货』；随即把手指堵上耳朵，用一种足以麻痹思绪的速度，一页接一页地死记硬背。
 
 然而，等最初的刺痛过去，她能回头细想发生过的事了，留下的却是对自己失败的一股经久不散的隐痛：虽然蒂莉发了慈悲，没把鲍勃那句终审判决——『乏味得像沟里的死水』——学给她听。可是那邀请再没有第二回，这对劳拉已经说明了一切。
 
@@ -3574,7 +3585,8 @@ Looking round her, she saw mainly experts. To take the example nearest at hand: 
 ===Original===
 Laura was not, of course, the sole outsider in these things; sprinkled through the College were various others, older, too, than she, who by reason of demureness of temperament, or immersion in their work, stood aloof. But they were lost in the majority, and, as it chanced, none of them belonged to Laura’s circle. Except Chinky﻿—and Chinky did not count. So, half-fascinated, half-repelled, Laura set to studying her friends with renewed zeal. She could not help admiring their proficiency in the art of pleasing, even though she felt a little abashed by the open pride they took in their growing charms. There was Bertha, for instance, Bertha who had one of the nicest minds of them all; and yet how frankly gratified she was, by the visible rounding of her arms and the curving of her bust. She spoke of it to Laura with a kind of awe; and her voice seemed to give hints of a coming mystery. Tilly, on the other hand, lived to reduce her waist-measure: she was always sucking at lemons, and she put up with the pains of indigestion as well as a red tip to her nose; for no success in school meant as much to Tilly as the fact that she had managed to compress herself a further quarter of an inch, no praise on the part of her teachers equalled the compliments this earned her from dressmaker and tailor. As for Inez, who had not only a pretty face but was graceful and slender-limbed as a greyhound, Inez no longer needed to worry over artificial charms, or to dwell self-consciously on her development; serious admirers were not lacking, and with one of these, a young man some eight years older than herself, she had had for the past three months a sort of understanding. For her, as for so many others, the time she had still to spend at school was as purgatory before paradise. To top all, one of the day-scholars in Laura’s class was actually engaged to be married; and in no boy-and-girl fashion, but to a doctor who lived and practised in Emerald Hill: he might sometimes be seen, from a peephole under the stairs, waiting to escort her home from school. This fiancée was looked up to by the class with tremendous reverence, as one set apart, oiled and anointed. You really could not treat her as a comrade﻿—her, who had reached the goal. For this *was* the goal; and the thoughts of all were fixed, with an intentness that varied only in degree, on the great consummation which, as planned in these young minds, should come to pass without fail directly the college-doors closed behind them. And here again Laura was a heretic. For she could not contemplate the future that was to be hers when she had finished her education, but with a feeling of awe: it was still so distant as to be one dense blue haze; it was so vast, that thinking of it took your breath away: there was room in it for the most wonderful miracles that had ever happened; it might contain anything﻿—from golden slippers to a Jacob’s ladder, by means of which you would scale the skies; and with these marvellous perhapses awaiting you, it was impossible to limit your hopes to one single event, which, though it saved you from derision, would put an end, forever, to all possible, exciting contingencies.
 ===Chinese===
-当然，在这些事情上，劳拉并不是唯一的局外人；学院里星星点点还散布着另外几个这样的人，有的年纪也比她大，只因性子端凝，或者埋头功课，便置身事外。可她们淹没在大多数人里，而且碰巧，没有一个在劳拉的圈子里。中国眼除外——中国眼不算数。于是，劳拉半是着迷、半是发怵，重新燃起热情，着手研究起她的朋友们来。她们那身讨人欢心的本事，她不由得不佩服，尽管见她们公然为自己日渐长成的姿色得意洋洋，她又觉得有点儿难为情。比如伯莎——伯莎的头脑是她们所有人中间最灵秀的一个；可对于胳膊眼见得圆浑起来、胸脯弯出曲线，她又是多么坦白地心满意足。她带着一种敬畏对劳拉说起这件事；她的嗓音里仿佛隐隐透着一个即将降临的奥秘。蒂莉呢，活着就为了缩小腰围：她成天嘬着柠檬，消化不良的苦楚也忍了，鼻尖熬得发红也忍了；因为学校里的任何成就，在蒂莉心中的分量都及不上她又把腰身束细了四分之一英寸这件事，任何教师的夸奖，都抵不上这一成就替她从女裁缝和男裁缝嘴里换来的恭维。至于伊内兹——她不但有一张漂亮脸蛋，还像灵缇犬一样身姿轻盈、四肢修长——伊内兹已经不必再为人工的魅术操心，也不必忸忸怩怩地惦记自己的发育了；正经的倾慕者不乏其人，而且同其中一个比她大着八岁光景的青年，三个月来她已经有了某种默契。对她来说，也和对许多别的人一样，在学校还得熬过的那段时光，不过是天堂之前的炼狱。更了不得的是，劳拉班上一个走读生竟然已经订了婚；而且不是小孩子过家家，是许给了一位在绿宝石山（Emerald Hill）居住行医的医生：有时从楼梯底下的窥孔望出去，还能看见他等在那儿，预备护送她放学回家。全班怀着莫大的敬意仰望着这位未婚妻，视她为被分别出来的人，膏过圣油、受过祝圣的。你实在没法再把她当同伴看待——她，那个已经到达终点的人。因为这『就是』终点；所有人的心思都专注地钉在那上面，所差的只是专注的深浅：那场大团圆，照这些年轻头脑里的筹划，一等学院大门在他们身后哐当关上，就万无一失地要应验。而在这里，劳拉又是一个异端。因为一想到学业结束后等着她的那个未来，她便不能不心怀敬畏：它还那么遥远，远得只是浓重的一团蓝色雾霭；它那么浩大，想起来叫人屏住呼吸：里面装得下自古以来的最神奇的奇迹；它什么都可以容纳——从金拖鞋到一架雅各的天梯，顺着那梯子你就能登天；有这许多奇妙的『也许』在前面等着你，谁也不可能把希望拴死在单单一件事情上——那件事固然能使你免遭讪笑，却会永远终结掉一切可能的、叫人心跳的意外。
+
+当然，在这些事情上，劳拉并不是唯一的局外人；学院里星星点点还散布着另外几个这样的人，有的年纪也比她大，只因性子端凝，或者埋头功课，便置身事外。可她们淹没在大多数人里，而且碰巧，没有一个在劳拉的圈子里。中国眼除外——中国眼不算数。于是，劳拉半是着迷、半是发怵，重新燃起热情，着手研究起她的朋友们来。她们那身讨人欢心的本事，她不由得不佩服，尽管见她们公然为自己日渐长成的姿色得意洋洋，她又觉得有点儿难为情。比如伯莎——伯莎的头脑是她们所有人中间最灵秀的一个；可对于胳膊眼见得圆浑起来、胸脯弯出曲线，她又是多么坦白地心满意足。她带着一种敬畏对劳拉说起这件事；她的嗓音里仿佛隐隐透着一个即将降临的奥秘。蒂莉呢，活着就为了缩小腰围：她成天嘬着柠檬，消化不良的苦楚也忍了，鼻尖熬得发红也忍了；因为学校里的任何成就，在蒂莉心中的分量都及不上她又把腰身束细了四分之一英寸这件事，任何教师的夸奖，都抵不上这一成就替她从女裁缝和男裁缝嘴里换来的恭维。至于伊内兹——她不但有一张漂亮脸蛋，还像灵缇犬一样身姿轻盈、四肢修长——伊内兹已经不必再为人工的魅术操心，也不必忸忸怩怩地惦记自己的发育了；正经的倾慕者不乏其人，而且同其中一个比她大着八岁光景的青年，三个月来她已经有了某种默契。对她来说，也和对许多别的人一样，在学校还得熬过的那段时光，不过是天堂之前的炼狱。更了不得的是，劳拉班上一个走读生竟然已经订了婚；而且不是小孩子过家家，是许给了一位在绿宝石山（Emerald Hill）居住行医的医生：有时从楼梯底下的窥孔望出去，还能看见他等在那儿，预备护送她放学回家。全班怀着莫大的敬意仰望着这位未婚妻，视她为被分别出来的人，膏过圣油、受过祝圣的。你实在没法再把她当同伴看待——她，那个已经到达终点的人。因为这『就是』终点；所有人的心思都专注地钉在那上面，所差的只是专注的深浅：那场大团圆，照这些年轻头脑里的筹划，一等学院大门在她们身后哐当关上，就万无一失地要应验。而在这里，劳拉又是一个异端。因为一想到学业结束后等着她的那个未来，她便不能不心怀敬畏：它还那么遥远，远得只是浓重的一团蓝色雾霭；它那么浩大，想起来叫人屏住呼吸：里面装得下自古以来的最神奇的奇迹；它什么都可以容纳——从金拖鞋到一架雅各的天梯，顺着那梯子你就能登天；有这许多奇妙的『也许』在前面等着你，谁也不可能把希望拴死在单单一件事情上——那件事固然能使你免遭讪笑，却会永远终结掉一切可能的、叫人心跳的意外。
 
 ===Original===
 These thoughts came and went. In the meantime, despite her apelike study of her companions, she remained where the other sex was concerned a disheartening failure. A further incident drove this home anew.
@@ -3583,11 +3595,12 @@ One Saturday afternoon, those boarders who had not been invited out were taken t
 
 Arrived at the cricket ground, they climbed the Grand Stand and sat down in one of the back rows, to the rear of the other spectators. Before them sloped a steep bank of hats﻿—gaily-flowered and ribbon-banded hats﻿—of light and dark shoulders, of alert, boyish profiles and pale, pretty faces﻿—a representative gathering of young Australia, bathed in the brilliant March light.
 ===Chinese===
+
 这些念头来了又去。与此同时，尽管她对同伴们做了猿猴似的观摩，在异性的问题上，她依然是个令人丧气的失败者。又出了一桩事，把这层道理重新敲进她心里。
 
 一个星期六的下午，没被人邀请出去的寄宿生被带去看板球赛。总共不过一小撮，至多八九个，带队的只有斯诺德格拉斯小姐一个人。那天劳拉的朋友都不在，她只好同这位外聘女教师和一个小姑娘一起殿后。一路虽然穿过几座宜人的园林，她还是巴望早点走到头；因为斯诺德格拉斯小姐的陪伴实在无趣。她不是这位口角尖刻、字字带刺的外聘女教师的对手，只得时时刻刻提防着。因为斯诺德格拉斯小姐不但话多，还长着一副孜孜探问的头脑，仿佛总在设法掘出那些你正不愿说的事——比如你家房子有多大，你们在所住的镇子上是什么身份地位。
 
-到了板球场，他们登上大看台，在后排拣了个位子坐下，处在其他观众的后面。面前一道陡坡下去，是密密层层一大片帽子——缀着艳丽花朵、扎着缎带的帽子——是深深浅浅的肩膀、机灵的男孩子气概的侧影和苍白秀丽的面孔——好一场年轻的澳大利亚的代表性聚会，沐浴在三月份明亮的阳光里。
+到了板球场，她们登上大看台，在后排拣了个位子坐下，处在其他观众的后面。面前一道陡坡下去，是密密层层一大片帽子——缀着艳丽花朵、扎着缎带的帽子——是深深浅浅的肩膀、机灵的男孩子气概的侧影和苍白秀丽的面孔——好一场年轻的澳大利亚的代表性聚会，沐浴在三月份明亮的阳光里。
 
 ===Original===
 Laura’s seat was between her two companions, and it was here the malheur occurred. During an interval in the game, one of the girls asked the governess’s leave to speak to her cousin; and thereupon a shy lad was the target for twenty eyes. He was accompanied by a friend, who, in waiting, sat down just behind Laura. This boy was addressed by Miss Snodgrass; but he answered awkwardly, and after a pause, Laura felt herself nudged.
@@ -4461,7 +4474,7 @@ Then, without the slightest warning, the blow fell.
 
 ===Chinese===
 
-她没让斯诺德格拉斯小姐记下的这一笔扰乱自己。琴刚练上手，她就又埋头干起那个占尽她闲暇时刻的主题——它眼看要胀成一部维多利亚时代早期小说的体量了。不过如今她营造她那座头重脚轻的大厦，是为了自己受用；撒谎撒得皮实的家伙命中注定的下场，也落到她头上了：她开始相信起自己的谎来。但她始终不敢松懈那分批判的警觉、那分对细节的仔细督查。因为就在一两天前，她亲眼看见一星疑火的苗头倏地窜上蒂莉的脸，而蹊跷的是，这偏偏发生在她拿一件事实、一件简简单单的小事实、一桩真正发生过的小事去试探听众的时候。她当即用一个虚构，把那点疑心当场闷死了；可它存在过，这她忘不掉。这事真叫人挠头；因为除此之外，她的听众对再要命的东西也不曾打个怯；她想把他们往哪儿赶、怎么赶，就能往哪儿赶。
+她没让斯诺德格拉斯小姐记下的这一笔扰乱自己。琴刚练上手，她就又埋头干起那个占尽她闲暇时刻的主题——它眼看要胀成一部维多利亚时代早期小说的体量了。不过如今她营造她那座头重脚轻的大厦，是为了自己受用；撒谎撒得皮实的家伙命中注定的下场，也落到她头上了：她开始相信起自己的谎来。但她始终不敢松懈那分批判的警觉、那分对细节的仔细督查。因为就在一两天前，她亲眼看见一星疑火的苗头倏地窜上蒂莉的脸，而蹊跷的是，这偏偏发生在她拿一件事实、一件简简单单的小事实、一桩真正发生过的小事去试探听众的时候。她当即用一个虚构，把那点疑心当场闷死了；可它存在过，这她忘不掉。这事真叫人挠头；因为除此之外，她的听众对再要命的东西也不曾打个怯；她想把她们往哪儿赶、怎么赶，就能往哪儿赶。
 
 眼下她正筹划着一桩大手笔：不多不少，正是一次被人挫败的、对她贞操的强暴。它差不多已经成形，可以呈交听众了——假期里她曾怀着满心的兴味读过《帕梅拉》（Pamela）——只欠几个衔接的环节，好把她这桩案子办齐全。
 
@@ -4861,11 +4874,12 @@ Hence, when speech day was over, instead of setting out on an upcountry railway 
 Laura dutifully waved her handkerchief from the deck of the *Silver Star*; and the paddles began to churn. As Miss Snodgrass’s back retreated down the pier, and the breach between ship and land widened, she settled herself on her seat with a feeling of immense relief. At last﻿—at last she was off. The morning had been a sore trial to her: in all the noisy and effusive leave-taking, she was odd man out; no one had been sorry to part from her; no one had extracted a promise that she would write. Her sole valediction had been a minatory shaft from Maria: if she valued her skin, to learn to stop telling crams before she showed up there again. Now, she was free of them; she would not be humiliated afresh, would not need to stand eye to eye with anyone who knew of her disgrace, for weeks to come; perhaps never again, if Mother agreed. Her heart grew momentarily lighter. And the farther they left Melbourne behind them, the higher her spirits rose.
 
 ===Chinese===
+
 于是，结业典礼一过，劳拉没有动身去坐回内地的火车，而是在斯诺德格拉斯小姐的护送下，登上了一艘犁开海湾水面的轮船。
 
 「我看海边的空气对你有好处——能叫你精神精神。」驱车赶路的当儿，女教师和和气气地说：一想到有那么一阵子看不见那五十五个人，她的心情好得很。「你这些日子，好像老是蔫头蔫脑的。」
 
-劳拉在「银星号」（*Silver Star*）的甲板上规规矩矩挥了挥手帕；明轮开始搅水。斯诺德格拉斯小姐的背影沿着码头越退越远，船与岸之间的豁口越拉越宽，她在座位上落了座，心头涌起一阵巨大的轻松。终于——终于她脱身了。这天上午对她是场难堪的考验：在满耳喧腾、热烈的话别声里，唯独她是个多出来的人；没有一个人为跟她分手感到难过；没有一个人非要逼她许下写信的诺言。给她送行的唯一临别赠言，是玛丽亚放来的一支恫吓的冷箭：她若还惜命，趁没再回去露面之前，先学会改掉扯瞎话的毛病。眼下，她把他们甩脱了；往后的几个星期，她不会再受新的羞辱，不必跟任何知道她丑事的人眼对眼站着；要是妈妈点了头，兴许永远都不必了。她的心一分一分地轻快起来。墨尔本被甩得越远，她的兴头就涨得越高。
+劳拉在「银星号」（*Silver Star*）的甲板上规规矩矩挥了挥手帕；明轮开始搅水。斯诺德格拉斯小姐的背影沿着码头越退越远，船与岸之间的豁口越拉越宽，她在座位上落了座，心头涌起一阵巨大的轻松。终于——终于她脱身了。这天上午对她是场难堪的考验：在满耳喧腾、热烈的话别声里，唯独她是个多出来的人；没有一个人为跟她分手感到难过；没有一个人非要逼她许下写信的诺言。给她送行的唯一临别赠言，是玛丽亚放来的一支恫吓的冷箭：她若还惜命，趁没再回去露面之前，先学会改掉扯瞎话的毛病。眼下，她把她们甩脱了；往后的几个星期，她不会再受新的羞辱，不必跟任何知道她丑事的人眼对眼站着；要是妈妈点了头，兴许永远都不必了。她的心一分一分地轻快起来。墨尔本被甩得越远，她的兴头就涨得越高。
 
 ===Original===
 But then, too, was it possible, on this radiant December day, long to remain in what Miss Snodgrass had called “the dumps”?﻿—The sea was a blue-green mirror, on the surface of which they swam. The sky was a stretched sheet of blue, in which the sun hung a very ball of fire. But the steamer cooled the air as it moved; and none of the white-clad people who, under the stretched white awnings, thronged the deck, felt oppressed by the great heat. In the middle of the deck, a brass band played popular tunes.
@@ -5363,7 +5377,7 @@ Laura was unconscious of having sinned in this way. But it might quite well be s
 
 这一天，早饭后，格利太太一句话把她碾成了齑粉：「劳拉·拉姆博瑟姆，弹音阶弹出了个新式的、而且我得说是极其有趣的花样——把强音踏板从头到尾踩住不撒脚！」
 
-劳拉并不觉得自己犯了这个过错。不过也很可能真是这样。因为她度过了一个天翻地覆、却又引人入胜之极的钟头。打开书，等着的不是她指望的儿童故事，她发现自己迎面撞上的，是生平在印刷品里见过的最古怪的东西。从开篇第一句起就是如此。首先，它是个剧本——劳拉从前可从没拿过一本现代散文剧——再者，它写的全是些顶古怪、却又顶平常的人物。在她看来假得出奇——这些人说话行事的做派——她从没认识过这样的人；可另一方面又真得很，连日常琐事也被它生拉硬拽进来，鸡毛蒜皮的事渲染得那么细碎，叫她既迷惑又反感：嗐，人家还不如干脆拿妈妈或者萨拉写本书呢！她那颗年轻浪漫的灵魂揭竿而起，反抗这它与写实主义（realism）头一回硬邦邦的交手，反抗这样一种叫人丧气的清醒眼界。她一路读，心里有什么东西想喊出抗议——因为读她确实是读了，一连三天，怀着一种她自己也无法解释的兴趣。这还不算。更糟的是书里这些人——那个结了婚、生着孩子，却还偷偷从纸袋里掏饼干吃、被人一问又一口咬定没吃的怪人；那个一口一个他的云雀、他的松鼠地叫她的男人——好像世上真有男人这么称呼自己老婆似的！——这些人仿佛永远话里有话，说的跟指的不是一个意思；那层意思永远躲着她，溜着走。真是气人。何况整整三幕戏里，压根儿没提一座玩偶之家。
+劳拉并不觉得自己犯了这个过错。不过也很可能真是这样。因为她度过了一个天翻地覆、却又引人入胜之极的钟头。打开书，等着的不是她指望的儿童故事，她发现自己迎面撞上的，是生平在印刷品里见过的最古怪的东西。从开篇第一句起就是如此。首先，它是个剧本——劳拉从前可从没拿过一本现代散文剧——再者，它写的全是些顶古怪、却又顶平常的人物。在她看来假得出奇——这些人说话行事的做派——她从没认识过这样的人；可另一方面又真得很，连日常琐事也被它生拉硬拽进来，鸡毛蒜皮的事渲染得那么细碎，叫她既迷惑又反感：嗐，人家还不如干脆拿妈妈或者萨拉写本书呢！她那颗年轻浪漫的灵魂揭竿而起，反抗着它与写实主义（realism）头一回硬邦邦的交手，反抗这样一种叫人丧气的清醒眼界。她一路读，心里有什么东西想喊出抗议——因为读她确实是读了，一连三天，怀着一种她自己也无法解释的兴趣。这还不算。更糟的是书里这些人——那个结了婚、生着孩子，却还偷偷从纸袋里掏饼干吃、被人一问又一口咬定没吃的怪人；那个一口一个他的云雀、他的松鼠地叫她的男人——好像世上真有男人这么称呼自己老婆似的！——这些人仿佛永远话里有话，说的跟指的不是一个意思；那层意思永远躲着她，溜着走。真是气人。何况整整三幕戏里，压根儿没提一座玩偶之家。
 
 ===Original===
 
@@ -5391,7 +5405,7 @@ Laura rose to her feet and, trembling with nervousness, stuttered forth her pros
 
 劳拉是社里最年幼的社员，她的节目排在单子最末：她只好坐在那儿听别人一个个念完，脸颊滚烫，两只手冰凉。不久全都念完了，于是担任主席的丘比特点名：「有请新作家拉姆博瑟姆——希望此人将被证明是本社一笔宝贵的新增力量——为我们朗读他的处女作。」
 
-劳拉站起身，紧张得直发抖，结结巴巴念出她的散文。三小页像一道闪光飞掠而过；她才刚站起来，就不得不重新坐下，留下一屋子方才重新摆好听讲姿势的听众，个个惊得张大了嘴。这场 malheur 招来的讥笑，她本可以沉着气忍下；更难下咽的是，她纸上的英雄气概压根儿没给人留下半点印象。一场软塌塌的惨败该有的羞辱，她一样不落地受了，直到就寝，都躲着两位朋友绕道走。
+劳拉站起身，紧张得直发抖，结结巴巴念出她的散文。三小页像一道闪光飞掠而过；她才刚站起来，就不得不重新坐下，留下一屋子方才重新摆好听讲姿势的听众，个个惊得张大了嘴。这场倒霉事（malheur）招来的讥笑，她本可以沉着气忍下；更难下咽的是，她纸上的英雄气概压根儿没给人留下半点印象。一场软塌塌的惨败该有的羞辱，她一样不落地受了，直到就寝，都躲着两位朋友绕道走。
 
 ===Original===
 
@@ -5883,9 +5897,9 @@ Directly, however, the bedroom door shut behind them, she fell into a tantrum, a
 
 从这一刻起，劳拉对那个价钱昂贵的座位、对那座漂亮的蓝色剧院和它的活动屋顶、对《日本天皇》（The Mikado）里种种花哨的噱头所感到的乐趣，慢慢地泄了气。伊芙琳心里再没有她了。诚然，她时不时还会带着她那亲热的劲儿回过头来，问劳拉好不好，就像人稳稳一个小孩子是不是开心那样——可她真正的注意力，全在她身旁那个男人身上。幕间休息时，两人絮絮地聊个没完，只被伊芙琳低低的笑声打断。劳拉被撂在一边，坐得僵僵的、冷冷的，满心失望，一大股苦水直往上冒。戏还没拖拖拉拉地演到头，她就恨不得把头埋下去哭一场。
 
-「累了？」坐四轮敞座马车回程时，伊芙琳注意到她那副苦巴巴的小脸，问道。可是妈妈也在车上，劳拉便说了声不累。
+「累了？」坐四轮敞座马车回程时，伊芙琳注意到她那副苦巴巴的小脸，问道。可是伊芙琳的母亲也在车上，劳拉便说了声不累。
 
-然而，寝室的门刚在两人身后合上，她就使起性子来，一阵闷声不响的狂怒，而且愈发发作愈大，直到伊芙琳不能不察觉。
+然而，寝室的门刚在两人身后合上，她就使起性子来，一阵闷声不响的狂怒，而且越发加重声势，直到伊芙琳不能不察觉。
 
 「你是怎么了？玩得不痛快吗？」
 

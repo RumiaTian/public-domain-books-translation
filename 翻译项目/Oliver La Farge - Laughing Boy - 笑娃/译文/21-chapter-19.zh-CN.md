@@ -272,7 +272,7 @@ She stared into the fire as she took a sip of liquor.
 “ ‘I am going to have a child. It is that man’s. He will not marry me.
 
 ===Chinese===
-“‘我有了身子。是那个男人的。他不会娶我。
+“‘我有了身子。是那个男人的。他不会娶我。’
 
 ===Original===
 “They were astonished; then the preacher looked angry. He called me bad. He asked what good all my training had done me; he called me ungrateful. He said a lot of things. If I had waited until he got through, his wife would have spoken, and they would have taken care of me, I think. But I was finding out that everyone said one thing and did another. The Jesus trail seemed to be a lie, too. I told him that. I threw his religion at him. Then he said all sorts of things about me, and ordered me out of his house.
@@ -452,7 +452,7 @@ She paused. “Roll me a cigarette.” She smoked it through, then resumed:
 “And I did not want to herd sheep and grow heavy and ugly early from work, as Navajo women do. I wanted much money, and then to go North and have children with you and stay beautiful until I am old, as American women do. I was foolish.
 
 ===Chinese===
-“再说，我也不想放羊，不想像纳瓦霍女人们那样，早早叫活计压得又粗笨又丑。我想要许多钱，然后到北方去，同你生儿育女，像美国女人那样，一直到老都保得住好看。我那时真傻。
+“再说，我也不想放羊，不想象纳瓦霍女人们那样，早早叫活计压得又粗笨又丑。我想要许多钱，然后到北方去，同你生儿育女，像美国女人那样，一直到老都保得住好看。我那时真傻。
 
 ===Original===
 “Then I saw your face in the window, and the world turned to ashes, and I knew that there were things that were worse than death. That is all, that is the truth. I have spoken.”

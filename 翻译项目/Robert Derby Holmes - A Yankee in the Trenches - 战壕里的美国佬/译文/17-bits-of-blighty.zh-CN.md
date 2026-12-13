@@ -82,7 +82,7 @@ I eventually brought up in a Convalescent Hospital in Brentford, Middlesex, and 
 
 伦敦待伤兵不薄，人人都有消遣。不少轻伤员抱怨喝不着一口酒，可这无疑对他们最有好处。给穿伤兵蓝制服的人卖酒是违法的。穿卡其军装的想买多少酒都行，酒馆营业时间从中午到两点半、傍晚六点到九点半。请人喝酒也在禁止之列。总的说来效果很好，士兵里头几乎见不着醉鬼。
 
-我最后辗转到来德尔塞克斯郡（Middlesex）布伦特福德（Brentford）的一所疗养医院，在那儿住了三个星期。期满时，我被列入 C 3 类。
+我最后辗转到米德尔塞克斯郡（Middlesex）布伦特福德（Brentford）的一所疗养医院，在那儿住了三个星期。期满时，我被列入 C 3 类。
 
 ===Original===
 The system of marking the men in England is by categories, A, B, and C. A 1, 2, and 3 are for active service. A 4 is for the under-aged. B categories are for base service, and C is for home service. C 3 was for clerical duty, and as I was not likely to become efficient again as a soldier, it looked like some kind of bookkeeping for me for the duration of the war.
@@ -134,7 +134,7 @@ The papers read in part, “He is discharged in consequence of paragraph 392, Ki
 Once free, I lost no time in getting my passport into shape and engaged a passage on the *St. Paul*, to sail on the second of June. Since my discharge is dated the twenty-eighth of May, you can see that I didn’t waste any time. My friends at Southall thought I was doing things in a good deal of a hurry. The fact is, I was fed up on war. I had had a plenty. And I was going to make my getaway before the British War Office changed its mind and got me back in uniform. Mrs. Puttee and her eldest son saw me off at Euston Station. Leaving them was the one wrench, as they had become very dear to me. But I had to go. If Blighty had looked good, the thought of the U.S.A. was better.
 
 ===Chinese===
-又过了几个星期，最后的例行手续才办完。抚恤金委员会审了我的案子，发给我一笔了不起的巨款：每周十六先令六便士，合 3.75 美元。接下来几个星期我四处访友，最后在伦敦贝蒙德赛（Bermondsey）的第 22 总部，领到了那几纸文书——它们让我重新做回了自由人。
+又过了几个星期，最后的例行手续才办完。抚恤金委员会审了我的案子，发给我一笔了不起的巨款：每周十六先令六便士，合 3.75 美元。接下来几个星期我四处访友，最后在伦敦伯蒙德赛（Bermondsey）的第 22 总部，领到了那几纸文书——它们让我重新做回了自由人。
 
 文书上写道：“兹依据《国王条例与规程》第 392 条令其退伍。不再适合服役。”本书另一处印有同时发给的品行退伍证明的复制件。退伍的人还会领到一枚小银章，上面镌着：“为国王与帝国，效劳已尽”（For King and Empire, Services Rendered）。我想，我珍视这枚徽章，胜过其他任何一件财物。
 

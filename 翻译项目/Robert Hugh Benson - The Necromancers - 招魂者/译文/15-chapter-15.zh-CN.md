@@ -28,8 +28,6 @@ Then she advanced a step, her eyes straying from the shrouded bed to the wardrob
 
 接着她向前迈了一步，目光从罩起来的床移到衣柜，又移回来。然后她把烛台放到桌上，转过身去。
 
----
-
 ===Original===
 
 It must now be premised that Mrs. Nugent was utterly without a trace of what is known as superstition; for the whole evidential value of what follows, such as it is, depends upon that fact. She would not, by preference, sleep in a room immediately after a death had taken place in it, but solely for the reason of certain ill-defined physical theories which she would have summed up under the expression that “it was but right that the air should be changed.” Her views on human nature and its component parts were undoubtedly practical and commonsense. To put it brutally, Amy’s body was in the churchyard and Amy’s soul, crowned and robed, in heaven; so there was no more to account for. She knew nothing of modern theories, nothing of the revival of ancient beliefs; she would have regarded with kindly compassion, and met with practical comments, that unwilling shrinking from scenes of death occasionally manifested by certain kind of temperaments.

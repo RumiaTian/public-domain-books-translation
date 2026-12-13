@@ -30,7 +30,7 @@ There was once a windmill which stood on the downs by the sea, far from any town
 “I will not cry one bit,” said Lucilla, and she sprang up, and held out her arms.
 
 ===Chinese===
-“我们吹动风儿，扫过大地。我们许多聚在一起，就能刮起一场大飓风，吓得凡人心惊胆战。替你们推动磨盘的，正是我们；海上那些小小的浪花，也是我们造出来的。瞧，要是你肯跟我们走，我们就带你到你们磨车的一块翼板上去兜一圈。当然啦，前提是你得胆子大，不许哭。”
+“我们吹动风儿，扫过大地。我们许多聚在一起，就能刮起一场大飓风，吓得凡人心惊胆战。替你们推动磨盘的，正是我们；海上那些小小的浪花，也是我们造出来的。瞧，要是你肯跟我们走，我们就带你到你们风车的一块翼板上去兜一圈。当然啦，前提是你得胆子大，不许哭。”
 
 “我一点儿也不哭，”露西娅说着一跃而起，张开了双臂。
 
@@ -100,7 +100,7 @@ When the miller came up to her, he was angry with her for being out on the grass
 Years passed, and Lucilla never saw the windfairies again, though she watched for them every night. She grew up to be a beautiful young woman, and her father was very proud of her. She was as tall and as lithe as a willow wand, and when she ran or danced it seemed as if she were as light as a feather blown in the wind. There were few people to see her, or tell her she was beautiful, for save the fisher folk who lived in little cottages on the beach, scarce anybody came to the downs. But all who saw her admired her beauty, and most of all her wonderful dancing. Sometimes she would go out on the downs, and dance and run there by herself, and her father would look at her and say: “Heaven help the maid! I don’t know whom she has learned it from, but I have never seen a dancer who can come nigh her.” Then sometimes she would go down to the seashore, and this she loved to do best of all, and there she would dance with the waves, and move with them as they slid up to her feet and drew back, and to those who watched, it seemed as if she and they were one together.
 
 ===Chinese===
-一年年过去，露西娅再没见过风仙子，尽管她夜夜守望着。她长成了美丽的少妇，父亲为她深感骄傲。她身量高挑，腰肢柔软如柳条，跑起来、跳起来，仿佛一根迎风飘舞的羽毛。能看到她的人很少，能夸她美貌的人更少，因为除了住在海滩小屋里的渔家，几乎没有人到丘原来。但凡见过她的，无不赞叹她的美貌，更赞叹她妙不可言的舞姿。有时她会到丘原上去，独自又跳又舞，父亲望着她便说：“上天保佑这丫头！不知道她这是跟谁学的，反正跳得能同她比肩的人，我还没见过呢。”有时她又下到海边去——这是她最最爱做的事——在浪花间起舞，随着涌到脚边又退去的海浪一同起伏；在旁观的人眼里，她和海浪简直融为了一体。
+一年年过去，露西娅再没见过风仙子，尽管她夜夜守望着。她长成了美丽的少女，父亲为她深感骄傲。她身量高挑，腰肢柔软如柳条，跑起来、跳起来，仿佛一根迎风飘舞的羽毛。能看到她的人很少，能夸她美貌的人更少，因为除了住在海滩小屋里的渔家，几乎没有人到丘原来。但凡见过她的，无不赞叹她的美貌，更赞叹她妙不可言的舞姿。有时她会到丘原上去，独自又跳又舞，父亲望着她便说：“上天保佑这丫头！不知道她这是跟谁学的，反正跳得能同她比肩的人，我还没见过呢。”有时她又下到海边去——这是她最最爱做的事——在浪花间起舞，随着涌到脚边又退去的海浪一同起伏；在旁观的人眼里，她和海浪简直融为了一体。
 
 ===Original===
 The time came when her father wished her to be married, and among the young fishermen and the country folk who came to the mill from the farms across the country, she had suitors enough, but always she said when a young man came to woo her, “First let me see how you can dance, for as dancing is the thing I love best in the world, it would be a pity that I and my husband should not be able to dance together,” and as none of them could dance as she did, she sent them all away, saying she would wait for a husband till she could find a man who could dance to her liking.
@@ -260,7 +260,7 @@ Meantime Lucilla went back to her little house, and wept bitterly. “Would that
 Next evening Lucilla went again before the King, and he said to her, “Well, now will you tell us what we asked you last night, so that we may send for your teachers, and have others taught to dance as you do?”
 
 ===Chinese===
-第二天晚上，露西娅又被带到国王面前，国王对她说：“怎么样，昨夜问你的话，如今肯说了么？我们也好运你的师傅来，教旁人跳得同你一样。”
+第二天晚上，露西娅又被带到国王面前，国王对她说：“怎么样，昨夜问你的话，如今肯说了么？我们也好请你的师傅来，教旁人跳得同你一样。”
 
 ===Original===
 “My gracious liege,” answered Lucilla, “I can tell you nothing that I have not told you before. Since I was a child I have danced as I dance now, and I watched the sails of my father’s windmill, and I danced in time to the waves, and perhaps that is what taught me to keep time and step so well. I was dancing by the seashore when the travellers who brought me here found me, and they promised me a bag of gold to take home to my husband if I would come and dance at your Majesty’s court; and now you have seen me dance, and I have done all I can do, so I entreat you to give me the bag of gold, and let me go home again.”
@@ -380,7 +380,7 @@ Then the executioner lifted the axe in the air, but before it fell, there came a
 Then Lucilla lifted her head and looked out to sea, and saw the big ship coming in, and she heard the sailors cry, “Heyday, these poor folk are in a sad plight, we had better go and help them,” and they all trooped up into the marketplace, and the wind troubled them no more than it had troubled their ship. But when Lucilla looked at them, the first whom she saw was her husband, and she gave a great cry, and held out her arms, and called out, “Now, dear windfairies, do I indeed know that you have kept faith with me, and saved me in my direst hour of need.”
 
 ===Chinese===
-露西娅抬起头来，望向大海，看见那条大船正驶进来。她听见水手们喊：“嘿，这些可怜人遭了大难，咱们快去帮他们一把！”他们成群结队走上集市广场，风搅扰他们，不比搅扰他们的船更多。露西娅望过去，头一个看见的，正是她的丈夫。她大叫一声，张开双臂，呼喊道：“亲爱的风仙子，如今我真真切切知道，你们守信于我，在我最危难的时辰救了我！”
+露西娅抬起头来，望向大海，看见那条大船正驶进来。她听见水手们喊：“嘿，这些可怜人遭了大难，咱们快去帮他们一把！”他们成群结队走上集市广场，风对他们并无妨碍，正如对他们的船一样。露西娅望过去，头一个看见的，正是她的丈夫。她大叫一声，张开双臂，呼喊道：“亲爱的风仙子，如今我真真切切知道，你们守信于我，在我最危难的时辰救了我！”
 
 ===Original===
 Then she told her husband all that had happened, and showed him the bag of gold, and prayed him take her back to her little cottage and her babies by the sea; and she knew that it was the windfairies that had brought her husband to her, for he told her that whatever way they steered the ship it would only take one course, and the wind had blown it without their guidance straight to the town where she was to be killed.

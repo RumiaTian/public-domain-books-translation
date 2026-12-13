@@ -10,9 +10,9 @@ The first announcement of the word sent Hugo’s blood racing. War! What war? Wi
 ===Chinese===
 一天之内，那层罩着他的情感与思想、使之麻木而荒芜的雾幕消散了；一天之内，雨果找到了自己——或者自信找到了；一天之内，他的生活变了道，一头扑上那条在很大程度上注定其归宿的轨道。他永远忘不了那一天。
 
-这一天始于清晨，货轮的锚轰然砸进港内的海水。直到正午，船员才获准上岸休假。于是，船长那场神秘的沉默与航向的改变都有了答案。他借三副之口向水手们传话：已经宣战了。海上航道不安全。「卡特琳娜」号将无限期滞留马赛。大家可以上岸。次日回船报到。
+这一天始于清晨，货轮的锚轰然砸进港内的海水。直到正午，船员才获准上岸休假。于是，船长那场神秘的沉默与航向的改变都有了答案。他借三副之口向水手们传话：已经宣战了。海上航道不安全。“卡特琳娜”号将无限期滞留马赛。大家可以上岸。次日回船报到。
 
-「战争」这个词头一回灌进耳朵，雨果的血液便奔腾起来。战争！什么战争？跟谁打？为什么？美国卷进去了吗，还是关心这件事？他踏上岸，急匆匆进了城。民众处在狂热的骚动里。士兵到处都是，仿佛神话里播下的龙种，被施了魔法似的从地里冒出来。雨果在灼人的暑热中穿过一条又一条街。他买了份报纸，读那些关于动员、关于一场迫近之战的法文报道。他到处找一个能给他讲讲的人。他两次走近美国领事馆，馆里却挤满了惊慌失措、只想着逃走的人。雨果的雄心像火一样在胸中越烧越旺，方向恰恰相反。战争！而他，是雨果·丹纳！
+“战争”这个词头一回灌进耳朵，雨果的血液便奔腾起来。战争！什么战争？跟谁打？为什么？美国卷进去了吗，还是关心这件事？他踏上岸，急匆匆进了城。民众处在狂热的骚动里。士兵到处都是，仿佛神话里播下的龙种，被施了魔法似的从地里冒出来。雨果在灼人的暑热中穿过一条又一条街。他买了份报纸，读那些关于动员、关于一场迫近之战的法文报道。他到处找一个能给他讲讲的人。他两次走近美国领事馆，馆里却挤满了惊慌失措、只想着逃走的人。雨果的雄心像火一样在胸中越烧越旺，方向恰恰相反。战争！而他，是雨果·丹纳！
 
 ===Original===
 He sat at a café toward the middle of the afternoon. He was so excited by the contagion in his veins that he scarcely thrilled at the first use of his new and half-mastered tongue. The garçon hurried to his table.
@@ -24,9 +24,9 @@ The waiter asked a question which Hugo could not understand, so he repeated his 
 ===Chinese===
 下午三点上下，他在一家咖啡馆坐了下来。血脉里传染来的兴奋太盛，以至于头一回启用他新学了一半的那门语言时，他竟顾不上为之激动。侍者（garçon）快步来到他的桌前。
 
-「*De la bière*（来杯啤酒）。」雨果说。
+“来杯啤酒（*De la bière*）。”雨果说。
 
-侍者问了一句雨果听不懂的话，他便改用全世界通用的度量语言——用双手比出一只大杯的大小——重申了自己的要求。侍者点了点头。雨果端起啤酒，望着外面的人群。人们在人行道上匆匆来去，擦着他坐的桌子走过。他们彼此呼喊，大笑，有时哭泣，一遍又一遍握手。「战争」（*la guerre*）挂在了每一张嘴上。老人们打着手势比画战线方向。年轻人——也许严肃一些，又常常烂醉——随着一道接一道的动员令争先恐后地穿上军装。还有姑娘们，成千上万的，同年轻男人们并肩走着。
+侍者问了一句雨果听不懂的话，他便改用全世界通用的度量语言——用双手比出一只大杯的大小——重申了自己的要求。侍者点了点头。雨果端起啤酒，望着外面的人群。人们在人行道上匆匆来去，擦着他坐的桌子走过。他们彼此呼喊，大笑，有时哭泣，一遍又一遍握手。“战争”（*la guerre*）挂在了每一张嘴上。老人们打着手势比画战线方向。年轻人——也许严肃一些，又常常烂醉——随着一道接一道的动员令争先恐后地穿上军装。还有姑娘们，成千上万的，同年轻男人们并肩走着。
 
 ===Original===
 Hugo wanted to be in it. He was startled by the impact of that desire. All the ferocity of him, all the unleashed wish to rend and kill, was blazing in his soul. But it was a subtle conflagration, which urged him in terms of duty, in words that spoke of the war as his one perfect opportunity to put himself to a use worthy of his gift. A war. In a war what would hold him, what would be superior to him, who could resist him? He swallowed glass after glass of the brackish beer, quenching a mighty thirst and firing a mightier ambition. He saw himself charging into battle, fighting till his ammunition was gone, till his bayonet broke; and then turning like a Titan and doing monster deeds with bare hands. And teeth.
@@ -38,9 +38,9 @@ Bands played and feet marched. His blood rose to a boiling-point. A Frenchman fl
 ===Chinese===
 雨果想要投身其中。这愿望来势之猛，连他自己都吃了一惊。他全部的凶性，全部挣脱了缰绳的撕咬杀戮之欲，在他灵魂里熊熊燃烧。可那是一场微妙的烈火，以责任的名义驱策他，用种种说辞把这场战争讲成他唯一完满的机会，好让这份天赋派上配得上它的用场。一场战争。在战争里，还有什么能拦住他，还有什么能胜过他，还有谁能抵挡他？他一杯接一杯灌下微咸的啤酒，浇着强大的渴，点起更强大的野心。他看见自己冲进战场，打到弹药打光，打到刺刀折断；然后像一尊泰坦转过身来，赤手空拳——还有牙齿——建下骇人的功业。
 
-军乐队奏着乐，脚步齐齐行进。他的血升到了沸点。一个法国人扑到雨果的桌前。「那你呢——你怎么还不是个兵？」
+军乐队奏着乐，脚步齐齐行进。他的血升到了沸点。一个法国人扑到雨果的桌前。“那你呢——你怎么还不是个兵？”
 
-「快是了。」雨果回答。
+“快是了。”雨果回答。
 
 ===Original===
 “Bravo! We shall revenge ourselves.” The man gulped a glass of wine, slapped Hugo’s shoulder, and was gone. Then a girl talked to Hugo. Then another man.
@@ -52,7 +52,7 @@ While his mind was still leaping and throbbing and his head was whirling, darkne
 The chaos did not diminish at night, but, rather, it increased. He went with milling crowds to a bulletin board. The Germans had commenced to move. They had entered Belgium in violation of treaties long held sacred. Belgium was resisting and Liége was shaking at the devastation of the great howitzers. A terrible crime. Hugo shook with the rage of the crowd. The first outrages and violations, highly magnified, were reported. The blond beast would have to be broken.
 
 ===Chinese===
-「好样的！我们要报仇。」那人灌下一杯葡萄酒，拍了拍雨果的肩膀，走了。接着一个姑娘跟雨果搭话。接着又是一个男人。
+“好样的！我们要报仇。”那人灌下一杯葡萄酒，拍了拍雨果的肩膀，走了。接着一个姑娘跟雨果搭话。接着又是一个男人。
 
 对这场战争的政治与社会因由，雨果只以最敷衍的方式思量过。同盟国（Central Powers）的帝国主义野心，是到头了。为达此目的，一场战争在所难免。法兰西和英格兰遭到了进攻。它们在自卫。他要去助一臂之力。就连投军可能牵扯的国籍问题和官样文书的纠葛，也没能让他皱一皱眉。他看得见战场，听得见炮声轰鸣——一幅由他所知的旧日战争拼出来的图景。他会成为一名怎样的士兵啊！
 
@@ -72,15 +72,15 @@ The man turned his head and saw Hugo. He stared at him rather superciliously, at
 “Let’s have a drink.”
 
 ===Chinese===
-「该死。」一个声音在雨果身旁拖长了调子骂道。他回过头。一个瘦高个男人站在那里，一个毫无疑问是美国人的人。雨果顿时兴奋地开了口。
+“该死。”一个声音在雨果身旁拖长了调子骂道。他回过头。一个瘦高个男人站在那里，一个毫无疑问是美国人的人。雨果顿时兴奋地开了口。
 
-「这下可真要天下大乱了。」
+“这下可真要天下大乱了。”
 
-那人转过头，看见了雨果。他颇为高傲地上下打量他，打量他那身略显寒酸的衣服，和他那张坚毅而非凡的脸。「美国人？」
+那人转过头，看见了雨果。他颇为高傲地上下打量他，打量他那身略显寒酸的衣服，和他那张坚毅而非凡的脸。“美国人？”
 
-「是。」
+“是。”
 
-「喝一杯去。」
+“喝一杯去。”
 
 ===Original===
 They separated themselves from the mob and went to a crowded café. The man sat down and Hugo took a chair at his side. “As you put it,” the man said, “there is hell to pay. Let’s drink on the payment.”
@@ -94,13 +94,13 @@ Hugo felt in him a certain aloofness, a detachment that checked his desire to th
 Shayne nodded. He was not particularly friendly for a person who had met a countryman in a strange city. Hugo did not realize that Shayne had been besieged all day by distant acquaintances and total strangers for assistance in leaving France, or that he expected a request for money from Hugo momentarily. And Shayne did not seem particularly wrought up by the condition of war. They lifted their glasses and drank. Hugo lost a little of his ardour.
 
 ===Chinese===
-他们从人群里挤出来，走进一家拥挤的咖啡馆。那人坐下，雨果在他旁边拉过一把椅子。「照你的说法，」那人说，「天下是要大乱一场。那就为这笔账干一杯。」
+他们从人群里挤出来，走进一家拥挤的咖啡馆。那人坐下，雨果在他旁边拉过一把椅子。“照你的说法，”那人说，“天下是要大乱一场。那就为这笔账干一杯。”
 
-雨果觉出他身上有种冷淡，一种疏离，压住了他想放开来高谈阔论的兴致。「我姓丹纳。」他说。
+雨果觉出他身上有种冷淡，一种疏离，压住了他想放开来高谈阔论的兴致。“我姓丹纳。”他说。
 
-「我姓谢恩，托马斯·马修·谢恩（Thomas Mathew Shayne）。纽约人。」
+“我姓谢恩，托马斯·马修·谢恩（Thomas Mathew Shayne）。纽约人。”
 
-「怎么说我也算半个。我在一条船上，让战争困在这儿了。眼下闲着没事。」
+“怎么说我也算半个。我在一条船上，让战争困在这儿了。眼下闲着没事。”
 
 谢恩（Shayne）点了点头。对一个在异乡遇见同胞的人来说，他算不得格外热络。雨果不知道，谢恩一整天都被些八竿子打不着的熟人和素不相识的生人缠着，求他帮着离开法国；也不知道他时时刻刻等着雨果开口向他借钱。而且谢恩似乎并不因战局而格外激动。他们举杯喝了。雨果的热切消退了一点。
 
@@ -116,15 +116,15 @@ Shayne’s haughty eyebrows lifted. His wide, thin mouth smiled. “Perhaps. I j
 “Not that I don’t believe the Germans are wrong. But war is such—such a damn fool thing.”
 
 ===Chinese===
-「好一个烂摊子。」
+“好一个烂摊子。”
 
-「不过，也到时候了。该给德国人一个回答了。」
+“不过，也到时候了。该给德国人一个回答了。”
 
-谢恩那两道倨傲的眉毛扬了扬。他那宽阔的薄嘴唇笑了。「也许吧。我刚从德国来。三个礼拜前，那儿瞧着还是个安安静静的好国家。」
+谢恩那两道倨傲的眉毛扬了扬。他那宽阔的薄嘴唇笑了。“也许吧。我刚从德国来。三个礼拜前，那儿瞧着还是个安安静静的好国家。”
 
-「哦。」雨果心想，亲德的美国人是不是很多。他的同伴却把他没说出口的心思答了。
+“哦。”雨果心想，亲德的美国人是不是很多。他的同伴却把他没说出口的心思答了。
 
-「倒不是我以为德国人没错。只是战争这东西——这么一件天大的蠢事。」
+“倒不是我以为德国人没错。只是战争这东西——这么一件天大的蠢事。”
 
 ===Original===
 “Well, it can’t be helped.”
@@ -140,17 +140,17 @@ Shayne’s haughty eyebrows lifted. His wide, thin mouth smiled. “Perhaps. I j
 Shayne nodded. “I’ve been raised on it. Garçon, *l’addition*, s’il vous plaît.” He reached for his pocketbook simultaneously with Hugo. “I’m sorry you’re stranded,” he said, “and if a hundred francs will help, I’ll be glad to let you have it. I can’t do more.”
 
 ===Chinese===
-「唉，也是没法子的事。」
+“唉，也是没法子的事。”
 
-「是啊，没法子。不过，到头来咱们全都要出去送命。」
+“是啊，没法子。不过，到头来咱们全都要出去送命。”
 
-「咱们？」
+“咱们？”
 
-「当然。美国会卷进去的。这是牌局里注定的一环。美国对德国，比法国更危险——论这一条，比英格兰也危险。」
+“当然。美国会卷进去的。这是牌局里注定的一环。美国对德国，比法国更危险——论这一条，比英格兰也危险。”
 
-「这眼光未免太冷血了。」
+“这眼光未免太冷血了。”
 
-谢恩点点头。「我就是被这套东西喂大的。侍者，结账，劳驾（*Garçon, l’addition, s’il vous plaît*）。」他和雨果同时伸手去摸皮夹。「很遗憾你被困住了，」他说，「要是一百法郎能顶用，我很乐意借你。多的我无能为力。」
+谢恩点点头。“我就是被这套东西喂大的。侍者，结账，劳驾（*Garçon, l’addition, s’il vous plaît*）。”他和雨果同时伸手去摸皮夹。“很遗憾你被困住了，”他说，“要是一百法郎能顶用，我很乐意借你。多的我无能为力。”
 
 ===Original===
 Hugo’s jaw dropped. He laughed a little. “Good lord, man, I said my ship was stuck. Not me. And these drinks are mine.” He reached into his pocket and withdrew a huge roll of American bills and a packet of French notes.
@@ -162,9 +162,9 @@ He was an unfamiliar type to Hugo. He represented the American who had been educ
 They had a brace of drinks, two more and two more. All about them was bedlam, as if the emotions of man had suddenly been let loose to sweep him off his feet. Grief, joy, rage, lust, fear were all obviously there in almost equal proportions.
 
 ===Chinese===
-雨果的下巴垂了下来。他有点想笑。「老天爷，老兄，我说的是我那条船搁住了。不是我。再说这几杯酒该我请。」他探进口袋，掏出厚厚一大卷美钞，还有一叠法国纸币。
+雨果的下巴垂了下来。他有点想笑。“老天爷，老兄，我说的是我那条船搁住了。不是我。再说这几杯酒该我请。”他探进口袋，掏出厚厚一大卷美钞，还有一叠法国纸币。
 
-谢恩迟疑了一下。不过他的镇静并未怎么被动摇。「对不起，老伙计。你瞧，我一整天都在应付那些饿着肚子、惊魂未定的美国人，还以为你是其中一个。我为看走眼赔个不是。」他带着多几分兴味地打量雨果。「说实在的，我对爱国主义这玩意儿有点发怵。对战争也一样。当然，我是要入场的。这可是老长时间以来头一桩有趣的事。不过嘛，我在原则上是个良心拒服兵役者。我倒盘算着，明天就去报名参加外籍军团（Foreign Legion）。」
+谢恩迟疑了一下。不过他的镇静并未怎么被动摇。“对不起，老伙计。你瞧，我一整天都在应付那些饿着肚子、惊魂未定的美国人，还以为你是其中一个。我为看走眼赔个不是。”他带着多几分兴味地打量雨果。“说实在的，我对爱国主义这玩意儿有点发怵。对战争也一样。当然，我是要入场的。这可是老长时间以来头一桩有趣的事。不过嘛，我在原则上是个良心拒服兵役者。我倒盘算着，明天就去报名参加外籍军团（Foreign Legion）。”
 
 对雨果来说，这是一种陌生的类型。他代表那类在国内外都受过教育、眼界放得很宽、又对自身生活的刻板日子厌倦透了的美国人。他的衣着考究得无可挑剔。他的脸近乎深不可测。他不过比雨果大几岁，却使雨果自觉年少。
 
@@ -180,13 +180,13 @@ Shayne shook his head. “I wouldn’t if I were you. Still, you will probably b
 “I’d like to have dinner with you.”
 
 ===Chinese===
-谢恩伸出手。「他们至少有可为之而战的东西。金钱和荣耀之外的东西。一笔旧仇。我不知道是什么让我也想挤进去？可我确实想。」
+谢恩伸出手。“他们至少有可为之而战的东西。金钱和荣耀之外的东西。一笔旧仇。我不知道是什么让我也想挤进去？可我确实想。”
 
-「我也是。」
+“我也是。”
 
-谢恩摇了摇头。「换了我就不去。不过，过不了多久，你多半也会身不由己。」他看了看表。「愿意同我共进晚餐吗？我本来约了一位姑妈——因为波士顿谢恩家有两个人困在慕尼黑，她都快气中风了。眼下这个时候怎么也不合适。反正我也厌恶她。你说呢？」
+谢恩摇了摇头。“换了我就不去。不过，过不了多久，你多半也会身不由己。”他看了看表。“愿意同我共进晚餐吗？我本来约了一位姑妈——因为波士顿谢恩家有两个人困在慕尼黑，她都快气中风了。眼下这个时候怎么也不合适。反正我也厌恶她。你说呢？”
 
-「我很乐意同你吃饭。」
+“我很乐意同你吃饭。”
 
 ===Original===
 They walked down the Cannebière. At a restaurant on the east side near the foot of the thoroughfare they found a table in the corner. A pair of waiters hastened to take their order. The place was riotous with voices and the musical sounds of dining. On a special table was a great demijohn of 1870 cognac, which was fast being drained by the guests. Shayne consulted with his companion and then ordered in fluent French. The meal that was brought approached a perfection of service and a superiority of cooking that Hugo had never experienced. And always the babble, the blare of bands, the swelling and fading persistence of the stringed orchestra, the stream of purple Châteauneuf du Pape and its flinty taste, the glitter of the lights and the bright colors on the mosaics that represented the principal cities of Europe. It was a splendid meal.
@@ -200,11 +200,11 @@ They walked down the Cannebière. At a restaurant on the east side near the foot
 ===Chinese===
 他们沿着卡纳比埃街（Cannebière）走去。在这条大道近末端的东侧一家餐馆里，他们找到了角落的一张桌子。两名侍者赶上来听点菜。满堂人声鼎沸，杯盘交错作响。一张专设的桌上立着一坛 1870 年干邑的大肚坛，正被客人们飞快地喝空。谢恩同雨果商量了几句，随即用流利的法语点了菜。端上来的那一餐，侍应之完美、烹调之上乘，几乎到了雨果从未见识过的地步。还有那不绝于耳的嘈嘈人语、乐队的高奏、弦乐队绵延起伏挥之不去的乐声；那紫红的教皇新堡（Châteauneuf du Pape）酒流不断，带着燧石般的口味；那灯火的辉映、镶嵌画上明丽的色彩——那些画拼出欧洲的各座名城。真是一顿盛馔。
 
-「恐怕我得再问一遍你的名字。」谢恩说。
+“恐怕我得再问一遍你的名字。”谢恩说。
 
-「丹纳。雨果·丹纳。」
+“丹纳。雨果·丹纳。”
 
-「天哪！不是那个打橄榄球的吧？」
+“天哪！不是那个打橄榄球的吧？”
 
 ===Original===
 “I did play football—some time ago.”
@@ -218,15 +218,15 @@ They walked down the Cannebière. At a restaurant on the east side near the foot
 “Then I’ll tell you. Why not?” Hugo drank his wine. “I killed a man—in the game—and quit. Beat it.”
 
 ===Chinese===
-「橄榄球是打过——些年头了。」
+“橄榄球是打过——好些年头了。”
 
-「我看过你们对康奈尔（Cornell）那场——哪一年来着？——两年前。你打得太漂亮了。可你怎么会——」
+“我看过你们对康奈尔（Cornell）那场——哪一年来着？——两年前。你打得太漂亮了。可你怎么会——”
 
-「怎么会在这儿？」雨果直直望着谢恩的眼睛。
+“怎么会在这儿？”雨果直直望着谢恩的眼睛。
 
-「呃——我无意打探你的私事。」
+“呃——我无意打探你的私事。”
 
-「那我就告诉你。有何不可？」雨果饮了口酒。「我在比赛里打死了一个人——然后就退了。一走了之。」
+“那我就告诉你。有何不可？”雨果饮了口酒。“我在比赛里打死了一个人——然后就退了。一走了之。”
 
 ===Original===
 Shayne accepted the statement calmly. “That’s tough. I can understand your desire to get out from under. Things like that are bad when you’re young.”
@@ -238,13 +238,13 @@ Shayne accepted the statement calmly. “That’s tough. I can understand your d
 “I don’t know,” Hugo answered slowly. “What do you do? What do people generally do?” He felt the question was drunken, but Shayne accepted it at its face value.
 
 ===Chinese===
-谢恩平静地接受了这句话。「那够受的。我明白你想从这个阴影底下钻出去的心情。这种事，人年轻的时候最不好过。」
+谢恩平静地接受了这句话。“那够受的。我明白你想从这个阴影底下钻出去的心情。这种事，人年轻的时候最不好过。”
 
-「不然我还能怎么样？」
+“不然我还能怎么样？”
 
-「没法子。你打算做什么？或者这么说——你本来打算做什么？」
+“没法子。你打算做什么？或者这么说——你本来打算做什么？”
 
-「不知道。」雨果慢吞吞地答。「你是做什么的？人们一般都做什么？」他自觉这问题问得醉意熏人，谢恩却照字面正经接了下去。
+“不知道。”雨果慢吞吞地答。“你是做什么的？人们一般都做什么？”他自觉这问题问得醉意熏人，谢恩却照字面正经接了下去。
 
 ===Original===
 “I’m one of those people who have too much money to be able to do anything I really care about, most of the time. The family keeps me in sight and control. But I’m going to cut away tomorrow.”
@@ -254,11 +254,11 @@ Shayne accepted the statement calmly. “That’s tough. I can understand your d
 “Splendid!” They shook hands across the table.
 
 ===Chinese===
-「我属于那种人——钱多得大多数时候反倒干不成一件自己真心想干的事。家里人盯着我、管着我。可我明天就要脱身走人了。」
+“我属于那种人——钱多得大多数时候反倒干不成一件自己真心想干的事。家里人盯着我、管着我。可我明天就要脱身走人了。”
 
-「去外籍军团？我跟你一起去。」
+“去外籍军团？我跟你一起去。”
 
-「妙极了！」他们隔着桌子握了手。
+“妙极了！”他们隔着桌子握了手。
 
 ===Original===
 Three hours later found them at another café. They had been walking part of the time in the throngs on the street. For a while they had stood outside a newspaper office watching the bulletins. They were quite drunk.
@@ -272,11 +272,11 @@ Three hours later found them at another café. They had been walking part of the
 ===Chinese===
 三个钟头后，他们已坐在另一家咖啡馆里。中间有一段时候，他们在街上的人潮里走；还有一阵，他们站在一家报馆门外看公告。他们都醉得相当可以了。
 
-「老伙计，」谢恩说，「找见你，我真是高兴透了。」
+“老伙计，”谢恩说，“找见你，我真是高兴透了。”
 
-「我也是，老伙计。下一站去哪儿？」
+“我也是，老伙计。下一站去哪儿？”
 
-「不知道。你顶喜欢哪宗罪？在马赛，咱们都能寻见。」
+“不知道。你顶喜欢哪宗罪？在马赛，咱们都能寻见。”
 
 ===Original===
 Hugo frowned. “Well, vice is so limited in its scope.”
@@ -286,11 +286,11 @@ His companion chuckled. “Isn’t it? I’ve always said vice was narrow. The n
 Hugo banged his glass on the table. “Garçon! *Encore deux whiskey à l’eau* and to hell with Aunt Emma.”
 
 ===Chinese===
-雨果皱了皱眉。「唉，罪过这东西，门类实在太窄。」
+雨果皱了皱眉。“唉，罪过这东西，门类实在太窄。”
 
-他的同伴呵呵一笑。「可不是么？我一向就说，罪过的路子窄。下回见着艾玛姑妈（Aunt Emma），我要对她说：『艾玛，罪过的门类变得太窄啦。』她准会大发雷霆，就此早早归天，我再继承一大笔钱——那才是真正的悲剧。她是个没用的老糊涂，我们那位艾玛姑妈。一辈子没干成过一件有价值的事。搞慈善——就跟你我打高尔夫之类一个搞法。唉，算了，让艾玛姑妈见鬼去吧。」
+他的同伴呵呵一笑。“可不是么？我一向就说，罪过的路子窄。下回见着艾玛姑妈（Aunt Emma），我要对她说：‘艾玛，罪过的门类变得太窄啦。’她准会大发雷霆，就此早早归天，我再继承一大笔钱——那才是真正的悲剧。她是个没用的老糊涂，我们那位艾玛姑妈。一辈子没干成过一件有价值的事。搞慈善——就跟你我打高尔夫之类一个搞法。唉，算了，让艾玛姑妈见鬼去吧。”
 
-雨果把杯子往桌上一顿。「侍者！再来两杯掺水威士忌（*encore deux whiskey à l’eau*）——也叫艾玛姑妈见鬼去。」
+雨果把杯子往桌上一顿。“侍者！再来两杯掺水威士忌（*encore deux whiskey à l’eau*）——也叫艾玛姑妈见鬼去。”
 
 ===Original===
 “Like to play roulette?”
@@ -302,13 +302,13 @@ They climbed into a taxi. Shayne gave an address and they were driven to another
 “That gives me an idea,” Shayne said. “Let’s find a phone. Maybe we can get Marcelle and Claudine.”
 
 ===Chinese===
-「想玩轮盘赌么？」
+“想玩轮盘赌么？”
 
-「想试试。」
+“想试试。”
 
 他们钻进一辆出租车。谢恩报了个地址，车把他们载到城里另一片街区。在一间挤满晚礼服人群的屋子里，他们玩了一个钟头。有几个人过来同谢恩说话，他把雨果介绍给他们。谢恩赢了，雨果输了。他们出到夜色里。那一带的街道安静些。两个姑娘凑上来搭讪。
 
-「这倒提醒了我，」谢恩说，「找部电话。兴许能把玛塞尔（Marcelle）和克洛蒂娜（Claudine）叫来。」
+“这倒提醒了我，”谢恩说，“找部电话。兴许能把玛塞尔（Marcelle）和克洛蒂娜（Claudine）叫来。”
 
 ===Original===
 Marcelle and Claudine met them at the door of the old house. Their arms were laden with champagne bottles. The interior of the dwelling belied its cold, grey, ancient stones. Hugo did not remember much of what followed that evening. Short, unrelated fragments stuck in his mind—Shayne chasing the white form of Marcelle up and down the stairs; himself in a huge bathtub washing a back in front of him, his surprise when he saw daylight through the wooden shutters of the house.
@@ -324,13 +324,13 @@ The girl came with two large glasses of the pick-me-up. Hugo swallowed the bitte
 ===Chinese===
 玛塞尔和克洛蒂娜在那座老宅的门口迎他们。两人怀里抱满了香槟酒瓶。宅子的内部与它那灰暗冰冷的老石墙全然两样。那晚随后的事，雨果记不太清了。只余下些互不相连的零碎片段黏在脑中——谢恩追着玛塞尔雪白的身影在楼梯上跑上跑下；他自己泡在一个大浴缸里，给身前的一具脊背擦洗；还有他从宅子的木百叶窗里望见天光时那一惊。
 
-有人在摇他。「起来，大兵。假满啦。」
+有人在摇他。“起来，大兵。假满啦。”
 
-他睁开眼，把思绪收拢。他冲谢恩咧嘴一笑。「行。可要是这会儿非得自卫不可——来一只健壮的大耗子，我就得败下阵来。」
+他睁开眼，把思绪收拢。他冲谢恩咧嘴一笑。“行。可要是这会儿非得自卫不可——来一只健壮的大耗子，我就得败下阵来。”
 
-「这好办。喂！玛塞尔！有菲奈特-布兰卡（Fernet-Branca）吗？」
+“这好办。喂！玛塞尔！有菲奈特-布兰卡（Fernet-Branca）吗？”
 
-姑娘端来两大杯那种解酒提神的苦饮。雨果把那褐色的苦汁灌下去，打了个寒噤。克洛蒂娜醒了。「亲爱的（*Chéri*）！」她叹了一声，吻了他。
+姑娘端来两大杯那种解酒提神的苦饮。雨果把那褐色的苦汁灌下去，打了个寒噤。克洛蒂娜醒了。“亲爱的（*Chéri*）！”她叹了一声，吻了他。
 
 ===Original===
 They sat on the edge of the bed. “Boy!” Hugo said. “What a binge!”
@@ -342,13 +342,13 @@ He took her hand. “Loved it, darling. And now we’re going to war.”
 “Ah!” she said, and, at the door: “Bonne chance!”
 
 ===Chinese===
-两人坐在床沿。「好家伙！」雨果说。「这一场痛饮！」
+两人坐在床沿。“好家伙！”雨果说。“这一场痛饮！”
 
-「你喜欢么？」克洛蒂娜喃喃地问。
+“你喜欢么？”克洛蒂娜喃喃地问。
 
-他握住她的手。「喜欢极了，宝贝。现在，我们要去打仗了。」
+他握住她的手。“喜欢极了，宝贝。现在，我们要去打仗了。”
 
-「啊！」她说；到了门口，又道：「祝好运（*Bonne chance*）！」
+“啊！”她说；到了门口，又道：“祝好运（*Bonne chance*）！”
 
 ===Original===
 Shayne left Hugo, after agreeing on a time and place for their meeting in the afternoon. The hours passed slowly. Hugo took another drink, and then, exerting his judgment and will, he refrained from taking more. At noon he partook of a light meal. He thought, or imagined, that the ecstasy of the day before was showing some signs of decline. It occurred to him that the people might be very sober and quiet before the war was a thing to be written into the history of France.

@@ -64,7 +64,7 @@ And both the young women knew that this meeting if inevitable was unfortunate, t
 The husband came in. Knocked over his wife’s book with a movie paper, and began to talk about himself. A row at the garage and how he had scored. Lydia frowned.
 
 ===Chinese===
-丈夫进来了。用一份电影画报打翻了太太的书，便开始谈他自己。车行里吵了一架，他如何大获全胜。
+丈夫进来了。用一份电影画报打翻了太太的书，便开始谈他自己。车行里吵了一架，他如何大获全胜。莉迪亚蹙起了眉头。
 
 ===Original===
 “Phil, Scylla is here.” He kissed Scylla several times, while she stared up to see what the prettier woman could do with her eyes; while she was loathing him because he had taken her friend away from her. To use Lydia’s practical brain and her unpractised love for his own little ends, to betray her, mishandle her, exploit her. And be dreadfully punished when Lydia recovered from her passion because he had laid familiar paws on her pride. Her heaven-born pride which might as easily move to hell. In a timeless instant she saw the woman Lydia would be, when she would punish her fancy-boy for being the slick little animal he was. And, during the transition, break both hearts.
@@ -106,7 +106,7 @@ A new aspect of the worst had arrived. They were already too accustomed to it. H
 “What happened down South?” said Lydia. “London makes me ache for it. I hear the waves turning over﻿—don’t interrupt, Phil﻿—and the branches turning round in the wood.” Scylla thought: Concentrate on Carston. Make him funny﻿—with the fun left out. Nothing that she said held together, who had Picus and under Gault to tell to the proper person to hear it, *sœur douce amie*. Lydia must know that because of Philip she could not tell. Lydia had refused to dine alone with her. Scylla did not know the stupid scene he had made when Lydia had tried to go, until he had made love to her, and snatched a promise she did not dare break.
 
 ===Chinese===
-“南方那边怎么样了？”莉迪亚说。“伦敦想得我心口发疼。我听得见浪头翻着身——菲尔，别打岔——听得见林子里的枝条打着旋儿。”斯库拉心想：专讲卡斯顿（Carston）。把他讲得滑稽——只是把乐趣抽掉的那种滑稽。她说什么都串不成篇，她本是有皮库斯、有高尔特土层（Gault）之下的那件东西要讲的，讲给那配听的人，*sœur douce amie*（温柔亲密的姊妹）。莉迪亚一定知道，只因菲利普在，她才讲不得。莉迪亚拒绝过单独同她吃饭。斯库拉却不知道，先前莉迪亚想走的时候，他闹过怎样一场蠢戏——直到向她求了欢，又攫去她一个不敢反悔的诺言方才罢休。
+“南方那边怎么样了？”莉迪亚说。“伦敦想得我心口发疼。我听得见浪头翻着身——菲尔，别打岔——听得见林子里的枝条打着旋儿。”斯库拉心想：专讲卡斯顿（Carston）。把他讲得滑稽——只是把乐趣抽掉的那种滑稽。她说什么都串不成篇，她本是有皮库斯、有高尔特崖（Gault）下的那件事要讲的，讲给那配听的人，*sœur douce amie*（温柔亲密的姊妹）。莉迪亚一定知道，只因菲利普在，她才讲不得。莉迪亚拒绝过单独同她吃饭。斯库拉却不知道，先前莉迪亚想走的时候，他闹过怎样一场蠢戏——直到向她求了欢，又攫去她一个不敢反悔的诺言方才罢休。
 
 ===Original===
 Lydia knew and was not consoled. There might be news of Clarence. She was a jealous woman. Scylla had had Clarence to herself: had looked up at Philip, smiling. Already she knew what she had married, what they would become. Soon she would not be with Scylla’s people, or even in their world. And Scylla stayed in and walked out of it so airily. Soft, bitter, little laps of farseeing. The quickest thing to do was hate, before it was taken out of her in sorrow. Hadn’t Scylla come to triumph? Her husband’s delicious voice and vulgar accent enchanted and fretted her. His words and the beauty of his wrist as he lit Scylla’s cigarette. How could she keep him? And keep him Phil? Be sure of him and improve him? Possible or impossible, it was not her job. Who should have been advising Scylla, correcting and fortifying her.
@@ -247,13 +247,13 @@ So attractive﻿—”
  
  
 
- 不像话。**”
+ **不像话。**”
 **菲利普与斯库拉。** *二重唱。*“这些男人于你有什么好处？”
  
 
  “那我于他们又有什么好处？”
 **菲利普与莉迪亚。** *急板宣叙。*“可你就不能想一想，人人都当你们轮流同彼此睡觉？”
-**菲利普、莉迪亚与斯库拉。** *三重唱。*“连我哥哥也算在内？”
+**菲利普、莉迪亚与斯库拉。** *三重唱。*“连我弟弟也算在内？”
 “行了，斯库拉，放规矩点儿！”
 “我正跟你们学规矩呢。”
 “你这么年轻，
@@ -266,7 +266,7 @@ So attractive﻿—”
 Philip really said that, and when Scylla giggled, the string that tied them burned through and snapped. She remembered Picus at home: under Gault. A cup in a well: in a house. Out of India: in a book out of no man’s land.
 
 ===Chinese===
-菲利普还真说了这话；斯库拉噗嗤一笑，维系着他们的那根弦便烧穿、绷断了。她想起在家乡的皮库斯：高尔特土层之下。井里的一只杯：在一座宅子里。来自印度：在一本出自无人之地的书里。
+菲利普还真说了这话；斯库拉噗嗤一笑，维系着他们的那根弦便烧穿、绷断了。她想起在家乡的皮库斯：高尔特崖下。井里的一只杯：在一座宅子里。来自印度：在一本出自无人之地的书里。
 
 ===Original===
 > A shore like that, my dear,
@@ -410,7 +410,7 @@ Insolent little cub. She had a last look at Lydia, twisting her wedding-ring.
 “Of course, I am,” she said. “I know something about it. Very naturally, now. I’ve been trying to tell you. We have all separated now because (not my brother, of course) we can’t decide which one of them shall marry me, and we’ve run away to think; I can’t make up my mind. Not Ross, or Picus. But I’ve decided not to look outside our set.”
 
 ===Chinese===
-“我当然是，”她说。“这个嘛，我还略知一二。眼下再自然不过。我一直想告诉你们来着。我们现在全都散伙了，就因为（我哥哥当然不算）我们定不下他们当中哪一位该娶我，于是各自跑开去想一想；我拿不定主意。不是罗斯，也不是皮克（Pic）。不过我已经拿定主意，决不到我们这个圈子以外去找。”
+“我当然是，”她说。“这个嘛，我还略知一二。眼下再自然不过。我一直想告诉你们来着。我们现在全都散伙了，就因为（我弟弟当然不算）我们定不下他们当中哪一位该娶我，于是各自跑开去想一想；我拿不定主意。不是罗斯，也不是皮库斯。不过我已经拿定主意，决不到我们这个圈子以外去找。”
 
 ===Original===
 She saw the blood rising in Lydia’s face. Not a blush, a tide to the brain.
@@ -440,7 +440,7 @@ Lydia was saying:
 A gulf had opened between them, on whose widening edge they shouted brutal farewells. They were telling her that her brother had given dishonoured cheques: that Picus had syphilis: Carston blackmailed: Ross was a satyr and a stunt painter. And Philip that Clarence had shown cowardice at the front. Then his wife turned on him a look of insanity, and Scylla saw a tiny thread of blood run out of her nostril. A posy stood in Felix’s wedding-present, a bowl of flint glass. Philip dashed the water of it on her forehead, and held the sweet scented names to her nose. Lydia struggled up and the bowl was knocked out of his hands and splintered. Scylla had to force herself to laugh, and not to say: “It’s a camp story I told you: invented it, spite for spite.” “I’m going,” she said.
 
 ===Chinese===
-一道鸿沟在他们之间裂开，他们站在愈裂愈宽的沟沿上，吼着残忍的道别。他们告诉她：她哥哥开过空头支票：皮库斯得了梅毒：卡斯顿遭人敲诈：罗斯是个色情狂，外加一个耍噱头的画匠。菲利普还说克拉伦斯在前线上怯过阵。随后他妻子朝他转过一记癫狂的眼色，斯库拉看见一线细细的血从她鼻孔里淌出来。一小束花插在菲利克斯的结婚礼物——一只燧石玻璃碗——里。菲利普把碗里的水泼在她额头上，把那束甜香扑鼻的名字举到她鼻子底下。莉迪亚挣扎着起身，碗从他手里被打落，摔得粉碎。斯库拉只得逼着自己发笑，忍住不说：“那是我讲给你听的一个军营传闻：现编的，以毒攻毒。”“我走了。”她说。
+一道鸿沟在他们之间裂开，他们站在愈裂愈宽的沟沿上，吼着残忍的道别。他们告诉她：她弟弟开过空头支票：皮库斯得了梅毒：卡斯顿遭人敲诈：罗斯是个色情狂，外加一个耍噱头的画匠。菲利普还说克拉伦斯在前线上怯过阵。随后他妻子朝他转过一记癫狂的眼色，斯库拉看见一线细细的血从她鼻孔里淌出来。一小束花插在菲利克斯的结婚礼物——一只燧石玻璃碗——里。菲利普把碗里的水泼在她额头上，把那束甜香扑鼻的名字举到她鼻子底下。莉迪亚挣扎着起身，碗从他手里被打落，摔得粉碎。斯库拉只得逼着自己发笑，忍住不说：“那是我讲给你听的胡诌的戏话：现编的，以毒攻毒。”“我走了。”她说。
 
 ===Original===
 Lydia cried: “Is that all that happened?”

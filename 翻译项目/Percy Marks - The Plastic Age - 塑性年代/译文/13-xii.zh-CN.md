@@ -532,9 +532,8 @@ Carl stopped suddenly. “God, Hugh,” he exclaimed. “Just suppose I had offe
 “Aw, go to hell.”
 
 ===Chinese===
-“去你的吧。”
 
----
+“去你的吧。”
 
 ===Original===
 The initiation season lasted two weeks, and the neophytes found that the dormitory initiations had been merely child’s play. They had to account for every hour, and except for a brief time allowed every day for studying, they were kept busy making asses of themselves for the delectation of the upper-classmen.
@@ -546,13 +545,15 @@ The initiation season lasted two weeks, and the neophytes found that the dormito
 In the Nu Delta house a freshman had to be on guard every hour of the day up to midnight. He was forced to dress himself in some outlandish costume, the more outlandish the better, and announce everyone who entered or left the house. “Mr. Standish entering,” he would bawl, or, “Mr. Kerwin leaving.” If he bawled too loudly, he was paddled; if he didn’t bawl loudly enough, he was paddled; and if there was no fault to be found with his bawling; he was paddled anyway. Every freshman had to supply his own paddle, a broad, stout oak affair sold at the cooperative store at a handsome profit.
 
 ===Chinese===
-在“纽德尔塔”宅子里，新生每天从早到午夜，每时每刻都得站岗值勤。他被迫穿上某种奇装异服，越古怪越好，通报每一个进出宅子的人。“斯坦迪什先生到！”他会扯着嗓子喊，或者，“柯文先生离去！”喊得太响，挨板子；喊得不够响，也挨板子；就算他的喊通报不出一点毛病，照样挨板子。每个新生都得自备板子——一柄宽大结实的橡木家伙，合作社里出售，利润可观。
+
+在“纽德尔塔”宅子里，新生每天从早到午夜，每时每刻都得站岗值勤。他被迫穿上某种奇装异服，越古怪越好，通报每一个进出宅子的人。“斯坦迪什先生到！”他会扯着嗓子喊，或者，“柯文先生离去！”喊得太响，挨板子；喊得不够响，也挨板子；就算他的通报挑不出一点毛病，照样挨板子。每个新生都得自备板子——一柄宽大结实的橡木家伙，合作社里出售，利润可观。
 
 ===Original===
 If a freshman reported for duty one minute late, he was paddled; if he reported one minute early, he was paddled. There was no end to the paddling. “Assume the angle,” an upper-classman would roar. The unfortunate freshman then humbly bent forward, gripped his ankles with his hands﻿—and waited. The worst always happened. The upper-classman brought the paddle down with a resounding whack on the seat of the freshman’s trousers.
 
 ===Chinese===
-新生报到迟了一分钟，挨板子；到早了一分钟，也挨板子。板子没完没了。“摆好角度！”哪个高年级生会大吼一声。倒霉的新生于是谦卑地俯下身去，双手扣住脚踝——等着。最坏的事总会发生。高年级生抡起板子，啪的一声脆响，落在新生裤子的后档上。
+
+新生报到迟了一分钟，挨板子；到早了一分钟，也挨板子。板子没完没了。“摆好角度！”哪个高年级生会大吼一声。倒霉的新生于是谦卑地俯下身去，双手扣住脚踝——等着。最坏的事总会发生。高年级生抡起板子，啪的一声脆响，落在新生裤子的后裆上。
 
 ===Original===
 “Does it hurt?”

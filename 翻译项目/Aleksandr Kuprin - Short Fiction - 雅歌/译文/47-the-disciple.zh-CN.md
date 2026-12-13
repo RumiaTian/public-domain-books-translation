@@ -1,12 +1,4 @@
 ## The Disciple / 门徒
-===Original===
-
-
-
-===Chinese===
-
-​
-
 ### I / 一
 
 ===Original===

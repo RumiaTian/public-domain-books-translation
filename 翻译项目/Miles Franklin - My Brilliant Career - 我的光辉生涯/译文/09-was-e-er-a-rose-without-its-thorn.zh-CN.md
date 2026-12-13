@@ -18,7 +18,7 @@ However, the few shillings I had obtained at odd times I spent on paper, and in 
 ===Original===
 My mother knew not what to make of it. At first she thought I was lazy and bad, and punished me in various ways; but while my book occupied my mind I was not cross, gave her no impudence, and did not flare up. Then she began to fear I must be ill, and took me to a doctor, who said I was much too precocious for my years, and would be better when the weather got warmer. He gave me a tonic, which I threw out the window. I heard no more of going out as nurse-girl: father had joined a neighbour who had taken a road contract, and by this means the pot was kept, if not quite, at least pretty near, boiling.
 ===Chinese===
-母亲摸不清这其中的路数。起初她当我又懒又坏，变着法儿罚我；可只要我的书占住了我的心，我就不闹性子，不冲她顶嘴，也不一点就着。后来她又开始疑心我是病了，带我去看医生。医生说我相对年纪太过年早熟，等天气转暖自会好起来。他给我开了一剂补药，我抬手就从窗户扔了出去。再没人提让我出去当保姆的话了：父亲搭了一个邻居的伙，那人揽下一份修路的合同；靠这个进项，家里的锅纵然烧不到滚沸，至少也一直咝咝地热着。
+母亲摸不清这其中的路数。起初她当我又懒又坏，变着法儿罚我；可只要我的书占住了我的心，我就不闹性子，不冲她顶嘴，也不一点就着。后来她又开始疑心我是病了，带我去看医生。医生说我相对年纪太过早熟，等天气转暖自会好起来。他给我开了一剂补药，我抬手就从窗户扔了出去。再没人提让我出去当保姆的话了：父亲搭了一个邻居的伙，那人揽下一份修路的合同；靠这个进项，家里的锅纵然烧不到滚沸，至少也一直咝咝地热着。
 
 ===Original===
 Life jogged along tamely, and, as far as I could see, gave promise of going to the last slip-rails without a canter, until one day in July 1896 mother received a letter from her mother which made a pleasant change in my life, though, like all sweets, that letter had its bitter drop. It ran as follows:﻿—
@@ -32,7 +32,7 @@ Life jogged along tamely, and, as far as I could see, gave promise of going to t
 ===Chinese===
 > 这回只写短短几行。我正赶时间，刚来了四五个过路的生人，求在此借宿一夜，偏巧有个女仆又不在，铺盖都得我来张罗。我要说的是西比拉的事。听说她竟成了你这样一桩伤心事、一个烦恼根子，我实在难过。这孩子准是身子有病，不然决计不会像你描述的那样行事。她还小，往后兴许能安顿下来、慢慢见好。我们只能把她托付给时刻在近旁的仁慈上帝。你尽早送她上我这儿来。一切盘缠我全数承付。换个环境对她有好处；她若行事见好，你愿意留她多久，我就留她多久。论说亲，她还小；可再过一年，她就同我出嫁那年一般年纪了，若嫁得早，兴许倒成就了她。无论如何，如今她将成个大姑娘，离袋熊谷远些总是好事，不然恐怕有结下低于她身份的情缘的危险。她到这儿来，兴许能为自家谋点好处：倒不是我存一分一毫做媒的心，只是格蒂眼看着也要到年纪了，西比拉生得又这么平常，能争取的时日都得争取才是。
 > 爱你的母亲，
-> L. Bossier.
+> L. 博西耶（L. Bossier）
 
 ===Original===
 My mother gave me this letter to read, and, when I had finished perusing it, asked me would I go. I replied coldly:

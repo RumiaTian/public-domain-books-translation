@@ -202,8 +202,6 @@ The Count answered quickly, reddening as he spoke, “Yes, I want to speak to my
 
 “我也会去见她。”文克说。
 
----
-
 ===Original===
 The Privy Councillor received Wenk at once. As amiably as he could, and in the pleasantly sarcastic tone which distinguished him on all occasions, he told Wenk that his opinion was that the Count had been anxious to adventure something that might raise him in his wife’s esteem. The force of her personality stood far above his own, and he hoped to attain to it by undertaking so hazardous a scheme as to “pack” the cards and win the game. It was not on account of the money, he was convinced of that. He merely wanted to exercise his imagination in adventure as his wife did, but her strength of character always ensured a safe way of escape. For the more feeble personality the first attempt had ended in misfortune. His fantasies had been excited by the current stories of the thieving band of gambling cheats, and the whole affair was mainly due to his neighbour at the table, whose own desire for gain influenced a weaker character and thus paved the way to a society scandal.
 

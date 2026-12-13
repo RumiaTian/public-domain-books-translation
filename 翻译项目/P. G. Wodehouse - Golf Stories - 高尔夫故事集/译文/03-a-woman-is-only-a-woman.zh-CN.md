@@ -10,10 +10,7 @@ On a fine day in the spring, summer, or early autumn, there are few spots more d
 It is on this terrace that the Oldest Member sits, watching the younger generation knocking at the divot. His gaze wanders from Jimmy Fothergill’s two-hundred-and-twenty-yard drive down the hill to the silver drops that flash up in the sun, as young Freddie Woosley’s mashie-shot drops weakly into the waters of the lake. Returning, it rests upon Peter Willard, large and tall, and James Todd, small and slender, as they struggle up the fairway of the ninth.
 
 ===Chinese===
-老会员正是坐在这座平台上，望着年轻一代敲打草皮断片。他的目光先追着吉米·福瑟吉尔（Jimmy Fothergill）那记沿山坡打出去二百二十码的开球，又游移到小弗莱迪·伍斯利（Freddie Woosley）那记软弱无力的马希铁杆击球上——眼见它化作几点银色的水花，在阳光里闪了一闪，便沉入湖水。目光收回来，又落在彼得·威拉德（Peter Willard）与詹姆斯·托德（James Todd）身上——一个高大魁伟，一个瘦小精干——两人正沿着第九洞的球道苦苦往上挣扎。
-
----
-
+老会员正是坐在这座平台上，望着年轻一代敲打草皮断片。他的目光先追着吉米·福瑟吉尔（Jimmy Fothergill）那记沿山坡打出去二百二十码的开球，又游移到小弗雷迪·伍斯利（Freddie Woosley）那记软弱无力的马希铁杆击球上——眼见它化作几点银色的水花，在阳光里闪了一闪，便沉入湖水。目光收回来，又落在彼得·威拉德（Peter Willard）与詹姆斯·托德（James Todd）身上——一个高大魁伟，一个瘦小精干——两人正沿着第九洞的球道苦苦往上挣扎。
 ===Original===
 Love (says the Oldest Member) is an emotion which your true golfer should always treat with suspicion. Do not misunderstand me. I am not saying that love is a bad thing, only that it is an unknown quantity. I have known cases where marriage improved a man’s game, and other cases where it seemed to put him right off his stroke. There seems to be no fixed rule. But what I do say is that a golfer should be cautious. He should not be led away by the first pretty face. I will tell you a story that illustrates the point. It is the story of those two men who have just got on to the ninth green﻿—Peter Willard and James Todd.
 
@@ -156,7 +153,7 @@ It is not my purpose to weary you by a minute recital of the happenings of each 
 It so happened, as it sometimes will on these occasions, for Fate is a dramatist who gets his best effects with a small cast, that Peter Willard and James Todd were the only visible aspirants for the hand of Miss Forrester. Right at the beginning young Freddie Woosley had seemed attracted by the girl, and had called once or twice with flowers and chocolates, but Freddie’s affections never centred themselves on one object for more than a few days, and he had dropped out after the first week. From that time on it became clear to all of us that, if Grace Forrester intended to marry anyone in the place, it would be either James or Peter; and a good deal of interest was taken in the matter by the local sportsmen. So little was known of the form of the two men, neither having figured as principal in a love-affair before, that even money was the best you could get, and the market was sluggish. I think my own flutter of twelve golf balls, taken up by Percival Brown, was the most substantial of any of the wagers. I selected James as the winner. Why, I can hardly say, unless that he had an aunt who contributed occasional stories to the *Woman’s Sphere*. These things sometimes weigh with a girl. On the other hand, George Lucas, who had half-a-dozen of ginger-ale on Peter, based his calculations on the fact that James wore knickerbockers on the links, and that no girl could possibly love a man with calves like that. In short, you see, we really had nothing to go on.
 
 ===Chinese===
-事有凑巧——命运的剧作家向来惯用小班底出大戏——彼得·威拉德和詹姆斯·托德，是福雷斯特小姐芳心仅有的两位看得见的竞争者。起初，小弗莱迪·伍斯利似乎也被这位姑娘吸引，还带着鲜花和巧克力登门过一两回，但弗莱迪的感情从不在一个对象上停留超过几天，头一个礼拜一过，他便退出了竞争。自此，我们大家都看得分明：格雷丝·福雷斯特若有意嫁在此地，新郎官不是詹姆斯，便是彼得；本地的体育爱好者们遂对此事投以浓厚兴趣。两位当事人此前谁也没在情场上挂过头牌，行情全无资料可考，至多给出平赔，市场疲软已极。我那注十二只高尔夫球、由珀西瓦尔·布朗（Percival Brown）接下的彩头，想来是诸般赌注里最有分量的。我押詹姆斯得手。缘由难说，除非因为他有位姑妈，偶尔给《女性天地》（*Woman’s Sphere*）投投稿。这类事有时能在姑娘心里压上砝码。另一方面，乔治·卢卡斯（George Lucas）拿六瓶姜汁汽水押彼得，他的盘算依据是：詹姆斯在球场上穿灯笼裤，而没有一个姑娘可能爱上长着那样一对小腿肚的男人。总而言之，诸位看得出，我们实在没有任何凭据。
+事有凑巧——命运的剧作家向来惯用小班底出大戏——彼得·威拉德和詹姆斯·托德，是福雷斯特小姐芳心仅有的两位看得见的竞争者。起初，小弗雷迪·伍斯利似乎也被这位姑娘吸引，还带着鲜花和巧克力登门过一两回，但弗雷迪的感情从不在一个对象上停留超过几天，头一个礼拜一过，他便退出了竞争。自此，我们大家都看得分明：格雷丝·福雷斯特若有意嫁在此地，新郎官不是詹姆斯，便是彼得；本地的体育爱好者们遂对此事投以浓厚兴趣。两位当事人此前谁也没在情场上挂过头牌，行情全无资料可考，至多给出平赔，市场疲软已极。我那注十二只高尔夫球、由珀西瓦尔·布朗（Percival Brown）接下的彩头，想来是诸般赌注里最有分量的。我押詹姆斯得手。缘由难说，除非因为他有位姑妈，偶尔给《女性天地》（*Woman’s Sphere*）投投稿。这类事有时能在姑娘心里压上砝码。另一方面，乔治·卢卡斯（George Lucas）拿六瓶姜汁汽水押彼得，他的盘算依据是：詹姆斯在球场上穿灯笼裤，而没有一个姑娘可能爱上长着那样一对小腿肚的男人。总而言之，诸位看得出，我们实在没有任何凭据。
 
 ===Original===
 Nor had James and Peter. The girl seemed to like them both equally. They never saw her except in each other’s company. And it was not until one day when Grace Forrester was knitting a sweater that there seemed a chance of getting a clue to her hidden feelings.
@@ -282,7 +279,7 @@ The idea which now came to James was that he and Peter should settle their rival
 James was breakfasting next morning, preparatory to going round to disclose his plan to Peter, when Peter walked in, looking happier than he had done for days.
 
 ===Chinese===
-第二天早晨，詹姆斯正用早餐，预备饭后绕到彼得那里透露他的计划，彼得却走了进来，气色之多日来未有地愉快。
+第二天早晨，詹姆斯正用早餐，预备饭后绕到彼得那里透露他的计划，彼得却走了进来，气色是多日来未有的愉快。
 
 ===Original===
 “ ’Morning,” said James.
@@ -451,9 +448,6 @@ They shook hands without more words. And presently Peter walked out, and James, 
 
 ===Chinese===
 两人握手，别无他言。随后彼得出门走了，詹姆斯回头心虚地望了一眼，从书架上取下桑迪·麦克宾的皇皇巨著，开始研读那帧短切击的分解照片：麦克宾先生自 A 点起杆，循虚线 B–C 而进，直抵 D 点，与此同时，头部始终僵钉在画着叉号的位置上。他略感心虚地觉得，自己已抢了朋友的先手，这场比赛差不多算是打完了。
-
----
-
 ===Original===
 I cannot recall a lovelier summer day than that on which the great Todd-Willard eighteen-hole match took place. It had rained during the night, and now the sun shone down from a clear blue sky on to turf that glistened more greenly than the young grass of early spring. Butterflies flitted to and fro; birds sang merrily. In short, all Nature smiled. And it is to be doubted if Nature ever had a better excuse for smiling﻿—or even laughing outright; for matches like that between James Todd and Peter Willard do not occur every day.
 
@@ -518,7 +512,7 @@ The third hole is another bogey four, up the hill and past the tree that serves 
 It was now that the rigid rules governing this contest began to take their toll. Had they been playing an ordinary friendly round, each would have teed up on some convenient hillock and probably been past the tree with their second, for James would, in ordinary circumstances, have taken his drive back and regarded the strokes he had made as a little preliminary practice to get him into midseason form. But today it was war to the niblick, and neither man asked nor expected quarter. Peter’s seventh shot dislodged the stone, leaving him a clear field, and James, with his eleventh, extricated himself from the furrow. Fifty feet from the tree James was eighteen, Peter twelve; but then the latter, as every golfer does at times, suddenly went right off his game. He hit the tree four times, then hooked into the sand-bunkers to the left of the hole. James, who had been playing a game that was steady without being brilliant, was on the green in twenty-six, Peter taking twenty-seven. Poor putting lost James the hole. Peter was down in thirty-three, but the pace was too hot for James. He missed a two-foot putt for the half, and they went to the fourth tee all square.
 
 ===Chinese===
-至此，主宰这场比赛的铁面规则开始索取买路钱了。倘是寻常的友谊之局，两人都会在哪个方便的土丘上重新架球，第二杆多半便过了树；因为按常情，詹姆斯原可以把开球拉回来重打，把先前那几杆视为找回赛季状态的小小预习。可今天是一场“打到尼布利克见血”的恶战（war to the niblick），谁也不乞饶，也不指望饶。彼得第七杆搬开了那块石头，眼前豁然开朗；詹姆斯第十一杆方才从犁沟里脱身。离树五十英尺时，詹姆斯十八杆，彼得十二杆；可随后彼得——正如每个高尔夫球手时不时会遇到的那样——忽然球技全失。他连敲了树四杆，接着一记左曲，进了个洞左的沙坑。詹姆斯打的是一场平稳而不出彩的球，第二十六杆上果岭，彼得第二十七杆。糟糕的推杆叫詹姆斯丢了这个洞。彼得三十三杆完成，而这样的火力对詹姆斯未免太烫：两英尺的平洞推杆失手，两人以平局走向第四发球台。
+至此，主宰这场比赛的铁面规则开始索取买路钱了。倘是寻常的友谊之局，两人都会在哪个方便的土丘上重新架球，第二杆多半便过了树；因为按常情，詹姆斯原可以把开球拉回来重打，把先前那几杆视为找回赛季状态的小小预习。可今天是一场“打到尼布利克见血”的恶战（war to the niblick），谁也不乞饶，也不指望饶。彼得第七杆搬开了那块石头，眼前豁然开朗；詹姆斯第十一杆方才从犁沟里脱身。离树五十英尺时，詹姆斯十八杆，彼得十二杆；可随后彼得——正如每个高尔夫球手时不时会遇到的那样——忽然球技全失。他连敲了树四杆，接着一记左曲，进了洞左的沙坑。詹姆斯打的是一场平稳而不出彩的球，第二十六杆上果岭，彼得第二十七杆。糟糕的推杆叫詹姆斯丢了这个洞。彼得三十三杆完成，而这样的火力对詹姆斯未免太烫：两英尺的平洞推杆失手，两人以平局走向第四发球台。
 
 ===Original===
 The fourth hole follows the curve of the road, on the other side of which are picturesque woods. It presents no difficulties to the expert, but it has pitfalls for the novice. The dashing player stands for a slice, while the more cautious are satisfied if they can clear the bunker that spans the fairway and lay their ball well out to the left, whence an iron shot will take them to the green. Peter and James combined the two policies. Peter aimed to the left and got a slice, and James, also aiming to the left, topped into the bunker. Peter, realizing from experience the futility of searching for his ball in the woods, drove a second, which also disappeared into the jungle, as did his third. By the time he had joined James in the bunker he had played his sixth.
@@ -567,9 +561,6 @@ I regret to say that James was lying. His mashie was in excellent repair, and he
 
 ===Chinese===
 我很遗憾地说，詹姆斯撒了谎。他的马希铁杆完好无损，球包里还足足剩着一打球——他素来谨慎，出门必带十八只。不！他那番话纯属托辞。他是想去自己的更衣柜那里，同桑迪·麦克宾的《如何凭研读照片在首个赛季成为平标准杆球手》偷得几分钟。他确信，把麦克宾先生那帧开球照片再瞄上一眼，这门功夫便归他掌握了，比赛也就赢定了。在这一点上，我以为他未免乐观了些。桑迪·麦克宾教学法的难处在于：他谆谆告诫，球必须正对球员后颈正中央的那一点连成一线；而詹姆斯迄今力求同时盯住球与自己的后颈，尚未取得任何令人满意的成果。
-
----
-
 ===Original===
 It seemed to James, when he joined Peter on the tenth tee, that the latter’s manner was strange. He was pale. There was a curious look in his eye.
 
@@ -803,9 +794,6 @@ He spoke cheerily, but, when the other had turned to go, he stood looking after 
 
 ===Chinese===
 他话说得爽朗，可等对方转身走去，他却立在原地，若有所思地望着那背影。然后，他沉沉地叹了一声。
-
----
-
 ===Original===
 James approached Miss Forrester with a beating heart. She made a charming picture as she stood there in the sunlight, one hand on her hip, the other swaying a tennis racket.
 
@@ -906,7 +894,7 @@ James was astonished.
 “You don’t understand. I mean I did it in one better than even the finest player is supposed to do it. It’s a mashie-shot, you know. You mustn’t play too light, or you fall in the lake; and you mustn’t play it too hard, or you go past the hole into the woods. It requires the nicest delicacy and judgment, such as I gave it. You might have to wait a year before seeing anyone do it in two again. I doubt if the ‘pro’ often does it in two. Now, directly we came to this hole today, I made up my mind that there was going to be no mistake. The great secret of any shot at golf is ease, elegance, and the ability to relax. The majority of men, you will find, think it important that their address should be good.”
 
 ===Chinese===
-“你没听懂。我的意思是，我用的杆数，比最顶尖的球手理应使用的还少一杆。那是记马希铁杆击球，你知道。打轻了不行，要落进湖里；打重了也不行，要冲过洞口钻进树林。它要求最精细的分寸与判断，譬如我方才那一记。再想看人两杆打完这洞，你怕要等上一年。我看“职业球员”也未必常能两杆过。今天一到这洞跟前，我便打定了主意：绝不容有半点差池。高尔夫一切击球的最大诀窍，在于从容、优雅，以及放松的能力。你会发现，大多数男人都认为，自己的 address（击球准备姿势）讲究一点很要紧。”
+“你没听懂。我的意思是，我用的杆数，比最顶尖的球手理应使用的还少一杆。那是记马希铁杆击球，你知道。打轻了不行，要落进湖里；打重了也不行，要冲过洞口钻进树林。它要求最精细的分寸与判断，譬如我方才那一记。再想看人两杆打完这洞，你怕要等上一年。我看‘职业球员’也未必常能两杆过。今天一到这洞跟前，我便打定了主意：绝不容有半点差池。高尔夫一切击球的最大诀窍，在于从容、优雅，以及放松的能力。你会发现，大多数男人都认为，自己的击球准备姿势（address）讲究一点很要紧。”
 
 ===Original===
 “How snobbish! What does it matter where a man lives?”
@@ -967,9 +955,6 @@ There was a tense silence. The listening world stood still. Then, without a word
 
 ===Chinese===
 一阵紧绷的沉默。侧耳倾听的整个世界都停摆了。然后，詹姆斯·托德一言不发，转身踉跄而去。
-
----
-
 ===Original===
 Peter was working moodily in the twelfth bunker when his friend arrived. He looked up with a start. Then, seeing that the other was alone, he came forward hesitatingly.
 
@@ -1137,9 +1122,6 @@ Silently the two men clasped hands. James Todd and Peter Willard were themselves
 
 ===Chinese===
 两人默默地执手相握。詹姆斯·托德与彼得·威拉德，又恢复了本来面目。
-
----
-
 ===Original===
 And so (said the Oldest Member) we come back to our original starting-point﻿—to wit, that, while there is nothing to be said definitely against love, your golfer should be extremely careful how he indulges in it. It may improve his game or it may not. But, if he finds that there is any danger that it may not﻿—if the object of his affections is not the kind of girl who will listen to him with cheerful sympathy through the long evenings, while he tells her, illustrating stance and grip and swing with the kitchen poker, each detail of the day’s round﻿—then, I say unhesitatingly, he had better leave it alone. Love has had a lot of press-agenting from the oldest times; but there are higher, nobler things than love. A woman is only a woman, but a hefty drive is a slosh.
 

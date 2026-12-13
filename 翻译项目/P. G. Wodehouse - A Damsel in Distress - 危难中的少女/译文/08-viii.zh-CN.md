@@ -8,13 +8,12 @@ Keggs, the butler, always looked forward to Thursdays with pleasurable anticipat
 Possibly the only member of the castle community who was absolutely indifferent to these public visits was Lord Marshmoreton. He made no difference between Thursday and any other day. Precisely as usual he donned his stained corduroys and pottered about his beloved garden; and when, as happened on an average once a quarter, some visitor, strayed from the main herd, came upon him as he worked and mistook him for one of the gardeners, he accepted the error without any attempt at explanation, sometimes going so far as to encourage it by adopting a rustic accent in keeping with his appearance. This sort of thing tickled the simple-minded peer.
 
 ===Chinese===
+
 第二天是个星期四；而每逢星期四，前文已经交代过，贝尔弗城堡在下午两点到四点之间要向普通公众敞开大门。这定期撤下栅栏的规矩，是一项由来已久的传统，自打马什莫顿勋爵承袭爵位以来，他始终恪守不渝。城堡里的常住居民对这一天的心情却五味杂陈。贝尔弗勋爵在理论上赞成它，如同他赞成一切家族传统——他是一切封建事物的热心拥护者，对自己身为不列颠世袭贵族之一的地位看得极其郑重——可在实践上却把它恨到了骨子里。不止一回，他不得不匆匆从另一头的门里退出去，免得叫一大伙专心要参观图书室或大客厅的游客撞见；如今他立下了惯例：一吃过午饭就退回卧室，非等到入侵的潮水退净，绝不出来露面。
 
 管家凯格斯却总是怀着愉悦的期盼等候星期四。他喜欢那份威风：把这些可怜的外来客赶来赶去，转悠在他自己看得稀松平常的境地之间。他也爱听自己的嗓音——用一串串圆转的长句，把沿途的名胜一桩桩讲演出来。可是就连凯格斯，甜里也掺着苦。没有人比他更清楚：他那高贵的气派，拿去震慑群氓是妙极，一到了小费的节骨眼上，反倒跟他作对。他不止一回被这样的景象剜心：游客们像绵羊似的挤作一堆，神经紧张地窃窃私议，商量能不能把半克朗这样寒碜的东西，单独奉送给这位大人物本人；议来议去，认定这种羞辱断断使不得。因此他悉心修炼一种风度——尤其在参观快要收场的时候——把与他身份相称的威严，同阳光一般和煦的亲切揉作一处，好安抚游客胆怯的疑心，向他示意：这主意看上去再古怪，也断没有什么能拦着他，把他那几个可怜的银币，送进更配得上的手掌心。
 
 城堡上下，对这些公众参观全然无动于衷的，大约只有马什莫顿勋爵一位。星期四与别的日子，在他眼里毫无分别。他照旧穿上沾满污渍的灯芯绒裤，在他心爱的园子里转悠忙活；平均每个季度总有一回，哪个游客从大队人马里掉了队，撞见他正在干活，把他错认作园丁之一，他便照单全收这个误会，绝无解释之意，有时甚至还推波助澜，操起一副同他这身行头正相配的乡土腔。这类把戏，最合这位头脑简单的勋爵的胃口。
-
----
 
 ===Original===
 George joined the procession punctually at two o’clock, just as Keggs was clearing his throat preparatory to saying, “We are now in the main ’all, and before going any further I would like to call your attention to Sir Peter Lely’s portrait of﻿—” It was his custom to begin his Thursday lectures with this remark, but today it was postponed; for, no sooner had George appeared, than a breezy voice on the outskirts of the throng spoke in a tone that made competition impossible.
@@ -40,11 +39,12 @@ And Billie Dore detached herself from the group, a trim vision in blue. She wore
 This aspect of the matter had not occurred to George till now. His sudden descent on Belpher had seemed to him the only natural course to pursue. He had not realized that he would be missed, and that his absence might have caused grave inconvenience to a large number of people.
 
 ===Chinese===
+
 “我的老天，乔治，你跑到这儿来干什么？”
 
 “我还正想拿这句话问你呢。”
 
-“哦，我搭一个熟识的小伙子的汽车下来的。刚出大门车就抛了锚。我们本是去布莱顿（Brighton）吃午饭的。他说，趁他修那链轮还是差速器什么的当口，我正好逛逛看看，消磨消磨工夫。他修好了就来接我。可是说正经的，乔治，你是怎么搞到这儿来的？你偷偷溜出城，把戏撂在那儿晾着，谁都不知道你在哪儿。咳，我们都商量着要登报找你，再不然就去报警什么的。照大家伙儿的想法，你八成是叫人拿闷棍打了，要么就是叫人丢进河里去了。”
+“哦，我搭一个熟识的小伙子的汽车下来的。就在这大门口外头车抛了锚。我们本是去布莱顿（Brighton）吃午饭的。他说，趁他修那链轮还是差速器什么的当口，我正好逛逛看看，消磨消磨工夫。他修好了就来接我。可是说正经的，乔治，你是怎么搞到这儿来的？你偷偷溜出城，把戏撂在那儿晾着，谁都不知道你在哪儿。咳，我们都商量着要登报找你，再不然就去报警什么的。照大家伙儿的想法，你八成是叫人拿闷棍打了，要么就是叫人丢进河里去了。”
 
 事情的这一面，乔治到这会儿才想到。他突然杀到贝尔弗来，在他自己看来本是再自然不过的行止。他没想到会有人惦记他，更没想到他这一缺席，会给许许多多的人造成天大的不便。
 

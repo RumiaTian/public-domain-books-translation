@@ -1,4 +1,5 @@
 ## XX The End of the Case / 二十 本案的终结
+
 ===Original===
 A profound silence had fallen on the room and its occupants. Mr. Jellicoe sat with his eyes fixed on the table as if deep in thought, the unlighted cigarette in one hand, the other grasping the tumbler of water. Presently Inspector Badger coughed impatiently and he looked up. “I beg your pardon, gentlemen,” he said. “I am keeping you waiting.”
 
@@ -135,7 +136,7 @@ He took a sip from the tumbler, opened a matchbox and took out a match, but appa
 “After careful consideration, I decided to adopt the plan. I went downstairs and sent the caretaker on an errand to the Law Courts. Then I returned and carried the deceased up to one of the third-floor rooms, where I removed his clothes and laid him out on a long packing-case in the position in which he would lie in the mummy-case. I folded his clothes neatly and packed them, with the exception of his boots, in a suitcase that he had been taking to Paris and which contained nothing but his nightclothes, toilet articles, and a change of linen. By the time I had done this and thoroughly washed the oilcloth on the stairs and landing, the caretaker had returned. I informed him that Mr. Bellingham had started for Paris and then I went home. The upper part of the house was, of course, secured by the Chubb lock, but I had also﻿—*ex abundantiâ cautelae*﻿—locked the door of the room in which I had deposited the deceased.
 
 ===Chinese===
-“经过周详的考虑，我决计采纳这个方案。我下楼打发看管人到皇家法院去办一件事。随后我回到楼上，把死者搬进三楼的一个房间，在那里剥去他的衣服，让他照着躺入木乃伊匣时的姿势，直陈在一只长货箱上。我把他的衣服叠得整整齐齐，除靴子外，一并装进他原打算带往巴黎的那只手提箱——箱子里原先只有睡衣、盥洗用具和一套换洗的内衣。等我把这些办完，又把楼梯和平台上的油布彻底冲洗干净，看管人也回来了。我告诉他，贝林厄姆先生已动身去巴黎，随后便回家去了。宅子的楼上自然已由乔布锁锁牢，不过我还——*ex abundantiâ cautelae*（为万全起见）——把存放死者的那间房的房门也上了锁。
+“经过周详的考虑，我决计采纳这个方案。我下楼打发看管人到皇家法院去办一件事。随后我回到楼上，把死者搬进三楼的一个房间，在那里剥去他的衣服，让他照着躺入木乃伊匣时的姿势，直陈在一只长货箱上。我把他的衣服叠得整整齐齐，除靴子外，一并装进他原打算带往巴黎的那只手提箱——箱子里原先只有睡衣、盥洗用具和一套换洗的内衣。等我把这些办完，又把楼梯和平台上的油布彻底冲洗干净，看管人也回来了。我告诉他，贝林厄姆先生已动身去巴黎，随后便回家去了。宅子的楼上自然已由乔布锁锁牢，不过我还——为万全起见（*ex abundantiâ cautelae*）——把存放死者的那间房的房门也上了锁。
 
 ===Original===
 “I had, of course, some knowledge of the methods of embalming, but principally of those employed by the ancients. Hence, on the following day, I went to the British Museum library and consulted the most recent works on the subject; and exceedingly interesting they were, as showing the remarkable improvements that modern knowledge has effected in this ancient art. I need not trouble you with details that are familiar to you. The process that I selected as the simplest for a beginner was that of formalin injection, and I went straight from the Museum to purchase the necessary materials. I did not, however, buy an embalming syringe: the book stated that an ordinary anatomical injecting syringe would answer the same purpose, and I thought it a more discreet purchase.
@@ -249,7 +250,7 @@ He took a sip from the tumbler, opened a matchbox and took out a match, but appa
 “The awakening came on that evening when I saw you at the Temple gate talking with Doctor Berkeley. I suspected immediately that something was gone amiss and that it was too late to take any useful action. Since then, I have waited here in hourly expectation of this visit. And now the time has come. You have made the winning move and it remains only for me to pay my debts like an honest gambler.”
 
 ===Chinese===
-“梦醒时分，是在那个傍晚：我看见您在内殿大门口与伯克利博士交谈。我当即疑心事情出了岔子，而且要采取任何有用的措施都已太迟。自那时起，我便在此间时时刻刻等着这次来访。而今，时候到了。你们下出了制胜的一着；余下的，只须我像个规矩的赌徒，把赌债付清便是。”
+“梦醒时分，是在那个傍晚：我看见您在内殿大门口与伯克利医生交谈。我当即疑心事情出了岔子，而且要采取任何有用的措施都已太迟。自那时起，我便在此间时时刻刻等着这次来访。而今，时候到了。你们下出了制胜的一着；余下的，只须我像个规矩的赌徒，把赌债付清便是。”
 
 ===Original===
 He paused and quietly lit his cigarette. Inspector Badger yawned and put away his notebook.

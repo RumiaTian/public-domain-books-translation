@@ -1,4 +1,4 @@
-## II “The Sweet New Grass with Flowers.” / II 「开满花儿的甜新草」
+## II “The Sweet New Grass with Flowers.” / 二 “开满花儿的甜新草”
 
 ===Original===
 *Baa﻿—baa!* A long-drawn pettish bleating that sometimes sounded absurdly like the “Ma﻿—ma!” of a spoilt child. The lambs gambolled in the genial sunshine over the daisies; the ewes, arrived at the age of common sense, fed steadily on the young sweet grass, and did not notice the flowers.
@@ -13,13 +13,13 @@ Geoffrey Newton looked at them from the other side of the hedge, where indeed he
 
  As on creation’s day they rose.
 ===Chinese===
-*咩——咩！*一声拖长的、撒娇似的羊啼，有时听来荒唐得像极了娇惯孩子的「妈——妈！」。羊羔们在和煦的阳光里绕着雏菊撒欢；母羊们已到了懂事的年纪，安安稳稳地啃着甜嫩的青草，并不理会那些花儿。
+*咩——咩！*一声拖长的、撒娇似的羊啼，有时听来荒唐得像极了娇惯孩子的“妈——妈！”。羊羔们在和煦的阳光里绕着雏菊撒欢；母羊们已到了懂事的年纪，安安稳稳地啃着甜嫩的青草，并不理会那些花儿。
 
 杰弗里·牛顿（Geoffrey Newton）从树篱的另一边望着它们——他本来确实不该待在那儿。他做着白日梦，心不在焉地从田间小径上走岔了，此刻正置身于一片割草地中央；在割草地里行走，是违背乡村生活不成文之法的，因为草一经踩倒便难于下镰。可在其间蹚行自有大乐趣——高高的草茎、草穗和酸模的梗子直没到膝——连狗都乐此不疲。瞧一条刚撒开的西班牙猎犬；它兜着圈儿，在草浪里翻腾扑滚！——纵身跃起时还看得见，转眼便没进纠缠的草丛；草越高它越欢喜。
 
 *咩——嘛！*
 
-「羊羔们在春光里欢腾，已经欢腾了几千个千年？」杰弗里想。「可人们还说世界在衰老！大自然永远年轻。大地从没有比今天更年轻过。歌德（Goethe）在这一点上说得对：」
+“羊羔们在春光里欢腾，已经欢腾了几千个千年？”杰弗里想。“可人们还说世界在衰老！大自然永远年轻。大地从没有比今天更年轻过。歌德（Goethe）在这一点上说得对：”
 
 > 你的巍巍造化，如今依然皎洁
 
@@ -36,7 +36,7 @@ So he dreamed of Margaret, and saw and did not see the beauty around him. His fe
 
 *Crake﻿—crake!* from the thickest of the grass where the bird crept concealed. Butterflies fluttered from flower to flower in their curious sidelong way. Every branch and bush and blade of grass﻿—the air above where the swallow floated, the furrow in the earth where the mice ran﻿—all instinct with life; the glamour of the sunshine filling the field with a magic spell.
 ===Chinese===
-「要是我们能把那永恒的青春设法搬进自己的生命里就好了——要是！浓荫下的露水还未散。才早晨就这么催人入睡！看不见的莲花在春光里开放，香气熏得人昏昏沉沉。」
+“要是我们能把那永恒的青春设法搬进自己的生命里就好了——要是！浓荫下的露水还未散。才早晨就这么催人入睡！看不见的莲花在春光里开放，香气熏得人昏昏沉沉。”
 
 他一边走一边眼皮发沉，迟缓的脚步领着他，爱到哪儿便到哪儿。
 
@@ -81,13 +81,13 @@ Then he made a detour, and stepped into the green footpath thirty or forty yards
 ===Chinese===
 *啾格——啾格——啾格！*近旁山楂丛里的夜莺唱着——夜里悲切的夜莺，清晨心里却盛满欢喜。红额金翅雀掠过头顶，翅膀闪过一线色彩，一路调笑着飞向苹果树。
 
-太阳以辉煌的目光注视着世界。一缕阳光，温暖而不炽烈，斜斜地从头顶大橡枝的叶隙间落下，照亮了一只精巧的耳朵——小小的、白白的，耳内泛着粉红，像贝雕匠人用刻刀在贝壳里雕出的凹雕；或者说，粉得像苹果花——花中最可爱的一种——因为它正像一朵花，从她棕色波浪般的发下探出头来。她的双唇微微启开：「你的牙齿如一群剪齐了毛的绵羊，刚从洗濯中上来。」因为它们的齿背平整而洁白，还闪着水光。高高拱起的黛眉在笔直的鼻梁上方并不相连，中间留出一段空隙。他在一本古老的魔法书里读到过，那空隙正是爱之女王（Queen of Love）的专属禁地。一茎野蔷薇嫉妒地勾住她垂着的右臂的宽松衣袖，露出手腕——一条圆润、柔嫩、白皙的手臂，青色的血管隐约可见，肌肤莹泽生光。手指纤长，微透红润；几朵花从指间落在了摊开的书页上。
+太阳以辉煌的目光注视着世界。一缕阳光，温暖而不炽烈，斜斜地从头顶大橡枝的叶隙间落下，照亮了一只精巧的耳朵——小小的、白白的，耳内泛着粉红，像贝雕匠人用刻刀在贝壳里雕出的凹雕；或者说，粉得像苹果花——花中最可爱的一种——因为它正像一朵花，从她棕色波浪般的发下探出头来。她的双唇微微启开：“你的牙齿如一群剪齐了毛的绵羊，刚从洗濯中上来。”因为它们的齿背平整而洁白，还闪着水光。高高拱起的黛眉在笔直的鼻梁上方并不相连，中间留出一段空隙。他在一本古老的魔法书里读到过，那空隙正是爱之女王（Queen of Love）的专属禁地。一茎野蔷薇嫉妒地勾住她垂着的右臂的宽松衣袖，露出手腕——一条圆润、柔嫩、白皙的手臂，青色的血管隐约可见，肌肤莹泽生光。手指纤长，微透红润；几朵花从指间落在了摊开的书页上。
 
 他静立得那般出神，一只鼬顺着绿径走来，脖子像草中的蛇一样挺着，停住，直直望进他的眼睛，又毫无惧色地走开了。他凝望着，沉醉于献身艺术般的虔诚里，直到一种感觉攫住了他，如同希腊人化作刑罚的那种心情——谁若未经召唤而瞻望不朽的神明，便要遭殃。正是那激情的力量与至纯，一方面把他钉在原地，一方面又催他退去。他缓缓地、悄无声息地向后挪动，挪到足够远处才起身站直，又犹豫起来。
 
 于是他绕了个弯，在离她的宝座三四十码外踏进那条绿径，一边走近一边故意弄出声响。他用脚蹚响蕨草；他抓住一根树枝，猛地折断，发出一声脆响。一只啄木鸟受了惊，*嘟克！*一声刺耳地飞走；斑鸠不再咕咕；褐色的夜莺静了下来，寻远处的榛丛去了。他放开嗓子唱起来——他天生一副好嗓子——唱了一段心爱的老歌谣，他最喜欢的一支：
 
-> 「她若死了，就把我的马牵去，
+> “她若死了，就把我的马牵去，
 
 ===Original===
  My saddle and bridle also;
@@ -104,7 +104,7 @@ Off came his hat﻿—she had risen and faced him, blushing faintly. Her deep gr
 
 　　因为我要去那遥远的异乡，
 
-　　到没有人认得我的地方。」
+　　到没有人认得我的地方。”
 
 他赶紧脱帽——她已经起身面对着他，微微红了脸。她伸出一只手，深深的灰眼睛垂着，长长的睫毛覆在眼上。
 
@@ -119,15 +119,15 @@ Now Margaret had roamed out into the fields under the influence of a dawning fee
 
 “We were coming to find you,” said May. “We have lost you all the morning.”
 ===Chinese===
-「我正要去格林费恩（Greene Ferne），」他说，「在矮林里迷了路。」
+“我正要去格林费恩（Greene Ferne），”他说，“在矮林里迷了路。”
 
-「那你准是绕了好大一个远儿。」
+“那你准是绕了好大一个远儿。”
 
-「不碍事——我的本能领对了路；」随即，见这话背后藏着的意思愈发弄得她心慌，他又添一句，「纯属偶然。」
+“不碍事——我的本能领对了路；”随即，见这话背后藏着的意思愈发弄得她心慌，他又添一句，“纯属偶然。”
 
 原来玛格丽特是受一种初萌的心绪驱使，才漫游到野外来的；这心绪她自己还几乎不肯承认，却偏偏渴求独处。而他撞见的，正是她梦着他的一幕。于是她默默走在他前头——小径很窄——庆幸他瞧不见自己的脸，一路领着往农庄去。出了矮林，他挨到她身边，又毫不留情地踩倒割草地。邻地里牛群微微一动，他们望见几个人影走近了。是梅·费舍尔（May Fisher）、瓦伦丁·布朗（Valentine Browne）、牧师菲利克斯·圣比斯（Felix St. Bees），还有一个高高的、衣冠不整、拖着脚步吊在末尾的家伙——他们管他叫奥古斯塔斯（Augustus）。玛格丽特心里立刻想到：他们准会一口断定，她与杰弗里的相遇是事先约好的。
 
-「我们正要去找你呢，」梅说。「一上午都寻不见你。」
+“我们正要去找你呢，”梅说。“一上午都寻不见你。”
 
 ===Original===
 Valentine looked sharply from one to the other, jealously suspicious, and barely acknowledged Geof’s greeting. So Felix and he fell into the rear, Margaret went on with May, and Valentine accompanied them.
@@ -144,11 +144,11 @@ Passing into the highway road that ran through the hamlet, Valentine, as he went
 
 圣比斯是个举止利落的小个子，属于那可以说是在为他人舍命的高贵一群。他私产优厚，却接受了金斯伯里（Kingsbury）的副牧师之职并安于其位，那职位的俸禄不过徒有其名。城里许多工匠每天从各村徒步来上工，菲利克斯便到他们家里探访；还时常替巴兹尔·索普（Basil Thorpe）在米尔伯恩（Millbourne）讲道——格林费恩便是米尔伯恩属下的一个小庄子。他和牛顿是老朋友——他自己对梅的爱慕也不是什么秘密。奥古斯塔斯·巴塞特（Augustus Basset）是大农庄上并不罕见的一种人物标本——没落世家的最后一缕游丝，半个管事、半个食客、半个猎场看守、半个偷猎者，样样沾一半，唯有一件事从头至尾——醉酒。他当过兵（在近卫骑兵团当过骑兵），烟瘾无穷大，一边走一边自言自语，越哼哼越大声，末了壮起胆子向杰弗里讨雪茄。牛顿立刻把烟盒递了过去；埃斯特科特太太（Mrs. Estcourt）正巧从宅子里出来，撞见这桩讨要，便打发他去张罗雇几个割草工——眼看就要用得着了。
 
-「雇不着割草工，一个也雇不着，」奥古斯塔斯拖着脚步走开时嘟哝道。「您不当心点儿，庄上就一个人也不剩了；要罢工哩。倒好像人家进不得地窖似的，钥匙还揣在她自己兜里！」满腔的愤懑。
+“雇不着割草工，一个也雇不着，”奥古斯塔斯拖着脚步走开时嘟哝道。“您不当心点儿，庄上就一个人也不剩了；要罢工哩。倒好像人家进不得地窖似的，钥匙还揣在她自己兜里！”满腔的愤懑。
 
 他们在农庄用了些午饭；随后杰弗里和瓦伦丁觉得再没有借口多留，便一道告辞。可是走出三块地远，瓦伦丁说必须下去瞧瞧自己的小屋——无非是分道扬镳的托辞。两人便各自赶各自的路。
 
-瓦伦丁上了穿过庄子的大道，路过「花斑牛」（Spotted Cow）——一家路边小酒馆——时，看见拉克（Ruck）和赫奇斯（Hedges）同旁人坐在馆子外头，在挂着招牌的榆树底下抽烟闲磕牙。面前的粗木桌上摆着几只大酒杯。瓦伦丁朝拉克招招手，拉克走了过来。
+瓦伦丁上了穿过庄子的大道，路过“花斑牛”（Spotted Cow）——一家路边小酒馆——时，看见拉克（Ruck）和赫奇斯（Hedges）同旁人坐在馆子外头，在挂着招牌的榆树底下抽烟闲磕牙。面前的粗木桌上摆着几只大酒杯。瓦伦丁朝拉克招招手，拉克走了过来。
 
 ===Original===
 “Have you sent up the clover?”
@@ -161,15 +161,15 @@ Passing into the highway road that ran through the hamlet, Valentine, as he went
 
 “My trainer said your last hay was not so good.”
 ===Chinese===
-「三叶草送过去了？」
+“三叶草送过去了？”
 
-「送了，送了。」
+“送了，送了。”
 
-「燕麦呢？」
+“燕麦呢？”
 
-「今儿后晌就送去，先生。」
+“今儿后晌就送去，先生。”
 
-「我的驯马师说，你上一茬干草不怎么样。」
+“我的驯马师说，你上一茬干草不怎么样。”
 
 ===Original===
 “Did a’? Then he doan’t knaw good clauver when a’ sees it. This be vine tackle, I can tell ee.”
@@ -182,15 +182,15 @@ Passing into the highway road that ran through the hamlet, Valentine, as he went
 
 “Aw, we shall zee. I’ve got half a mind to tell un; but he won’t take no notiss of such as we.”
 ===Chinese===
-「他说哩？那他是见了好三叶草也不认得。这可是上好的草料，俺告诉恁。」
+“他说哩？那他是见了好三叶草也不认得。这可是上好的草料，俺告诉恁。”
 
-「呃，但愿是吧。再会。」
+“呃，但愿是吧。再会。”
 
-「他惦记他那几匹马，精得很，」老头回到座上说；「不过俺寻思，有时候有人比他还精哩。」
+“他惦记他那几匹马，精得很，”老头回到座上说；“不过俺寻思，有时候有人比他还精哩。”
 
-「你说的是谁？」他的老搭子赫奇斯农夫问。
+“你说的是谁？”他的老搭子赫奇斯农夫问。
 
-「啊，走着瞧。俺有半个心眼儿想告诉他；可他那种人，拿俺们的话不当回事。」
+“啊，走着瞧。俺有半个心眼儿想告诉他；可他那种人，拿俺们的话不当回事。”
 
 ===Original===
 “Not a mossel of use,” said Hedges sententiously. “These yer quality be such a akkerd lot;” and he knocked the ashes out of his pipe on the iron-bound edge of the trestle-table. The object of this armour was to prevent the labourers sticking their billhooks into it when they called for a quart, for hedge-cutters are apt to strike their tools into the nearest piece of wood when they want their hands free. Having filled the pipe again, and finding he had no match, he stepped into the inn-kitchen to light it at the fire, and instantly noticed a large red-hot nail in a log of burning wood.
@@ -203,15 +203,15 @@ Passing into the highway road that ran through the hamlet, Valentine, as he went
 
 “I minds un,” said Farmer Ruck.
 ===Chinese===
-「一星半点儿用也没有，」赫奇斯煞有介事地说。「这帮上等人，别扭得很；」说着他在支架桌包铁的桌沿上磕出烟斗里的灰。桌沿包铁，是为了防雇工们来打一夸脱酒时把钩刀戳进桌面——割篱人要腾出手来的时候，总爱把家什扎进手边最近的一块木头。重新装满烟斗，一摸没带火柴，他便踱进酒馆厨房凑火点烟，一眼瞥见一块烧着的木柴里有根烧红的大铁钉。
+“一星半点儿用也没有，”赫奇斯煞有介事地说。“这帮上等人，别扭得很；”说着他在支架桌包铁的桌沿上磕出烟斗里的灰。桌沿包铁，是为了防雇工们来打一夸脱酒时把钩刀戳进桌面——割篱人要腾出手来的时候，总爱把家什扎进手边最近的一块木头。重新装满烟斗，一摸没带火柴，他便踱进酒馆厨房凑火点烟，一眼瞥见一块烧着的木柴里有根烧红的大铁钉。
 
-「老板娘，老板娘！」老板娘跑了过来。「恁瞧那儿——那块柴里有根弯钉子。拔出来——可别糟蹋了。钉子这物件，用处大着哩。」
+“老板娘，老板娘！”老板娘跑了过来。“恁瞧那儿——那块柴里有根弯钉子。拔出来——可别糟蹋了。钉子这物件，用处大着哩。”
 
-「可不是，」拉克农夫说。「早年间人家都攒着哩。俺认得有人攒了一加仑斗的旧马蹄钉：那是顶韧的铁，打的枪管顶好。」
+“可不是，”拉克农夫说。“早年间人家都攒着哩。俺认得有人攒了一加仑斗的旧马蹄钉：那是顶韧的铁，打的枪管顶好。”
 
-「那些机制切钉，烂得跟火柴杆儿似的，」捕鼹人比尔（Bill）——所谓「捕地耗子的」，也就是捕鼹人——撂下他的木头夹子说道。「老板娘，问恁好；」隔着酒杯朝她点头，意思是祝她康健。「恁这辈子见过顶好的枪，就是沃伦（Warren）那杆长的。恁还记得看守马修（Mathew）不？」
+“那些机制切钉，烂得跟火柴杆儿似的，”捕鼹人比尔（Bill）——所谓“捕地耗子的”，也就是捕鼹人——撂下他的木头夹子说道。“老板娘，问恁好；”隔着酒杯朝她点头，意思是祝她康健。“恁这辈子见过顶好的枪，就是沃伦（Warren）那杆长的。恁还记得看守马修（Mathew）不？”
 
-「记得哩，」拉克农夫说。
+“记得哩，”拉克农夫说。
 
 ===Original===
 “Thuck gun would kill your chain. Thur wur a hole in the barrel as yer med put yer vinger in. Mathew, he squints along at the geame, and I holds a dock-leaf1 auver this yer hole, and he lets vly, and kills half a score o’ quests,” (wood-pigeons).
@@ -224,13 +224,13 @@ This was addressed to an aged man who had crawled up on two sticks. His legs, be
 
 A labourer leaning against the elm handed him his quart.
 ===Chinese===
-「那杆枪，隔着锁链都能打穿。枪管上有个窟窿，手指头都塞得进。马修眯起眼瞄那猎物，俺就揪片酸模叶1捂住这个窟窿，他一放枪，撂倒十来只『咕咕』，」（就是林鸽）。
+“那杆枪，隔着锁链都能打穿。枪管上有个窟窿，手指头都塞得进。马修眯起眼瞄那猎物，俺就揪片酸模叶1捂住这个窟窿，他一放枪，撂倒十来只‘咕咕’，”（就是林鸽）。
 
-「他是个拉提琴的好手，」赫奇斯说。「他自己做了把提琴，用的是小弗隆（Little Furlong）树篱里长的那棵枫树。喂，手枪腿！」
+“他是个拉提琴的好手，”赫奇斯说。“他自己做了把提琴，用的是小弗隆（Little Furlong）树篱里长的那棵枫树。喂，手枪腿！”
 
 这话是对一个拄着两根棍子挪过来的老头说的。他的两条腿往外弯——弯得像手枪把——这绰号便由此得来。
 
-「天干得邪乎，」老人家费劲地抬起头说。「给俺一口。」
+“天干得邪乎，”老人家费劲地抬起头说。“给俺一口。”
 
 一个倚着榆树的雇工把自己的大杯递给了他。
 
@@ -245,15 +245,15 @@ A labourer leaning against the elm handed him his quart.
 
 “I minds when the new waterwheel wur put in Fisher’s mill.”
 ===Chinese===
-「可不是，可不是；如今的麦酒不比从前喽；」——这是他灌足了之后说的。
+“可不是，可不是；如今的麦酒不比从前喽；”——这是他灌足了之后说的。
 
-「俺说，老爷子，」另一个伙计说——是个车夫，把马撂在水槽边——「俺说，手枪腿老爷子，恁多大岁数啦？」
+“俺说，老爷子，”另一个伙计说——是个车夫，把马撂在水槽边——“俺说，手枪腿老爷子，恁多大岁数啦？”
 
-「啊，」老寿星摇着头说，「俺老得吓人喽，俺。过了圣诞，俺就八十五啦。」
+“啊，”老寿星摇着头说，“俺老得吓人喽，俺。过了圣诞，俺就八十五啦。”
 
-「那恁记性准好得很吧？」
+“那恁记性准好得很吧？”
 
-「俺记得费舍尔家磨坊装新水轮那阵子。」
+“俺记得费舍尔家磨坊装新水轮那阵子。”
 
 ===Original===
 “When wur thuck?”
@@ -266,15 +266,15 @@ A labourer leaning against the elm handed him his quart.
 
 “Ha, ha! and after all your ’sperience, Pistol-legs, what do ee think be the best theng of all?” said Hedges.
 ===Chinese===
-「那是啥时候的事？」
+“那是啥时候的事？”
 
-「啊，约莫六十年前。」
+“啊，约莫六十年前。”
 
-「还有别的没，老爷子？」
+“还有别的没，老爷子？”
 
-「有哩；俺还记得恁爷爷上足枷那回事。」
+“有哩；俺还记得恁爷爷上足枷那回事。”
 
-「哈哈！恁活了这一辈子，见识了这许多，手枪腿，恁说说，顶好的东西到底是啥？」赫奇斯说。
+“哈哈！恁活了这一辈子，见识了这许多，手枪腿，恁说说，顶好的东西到底是啥？”赫奇斯说。
 
 ===Original===
 “Aw,” said the ancient, picking up his sticks, and delivering his philosophy of the summum bonum with intense gusto. “The vinest theng of all be a horn o’ ale and a lardy-cake!”
@@ -289,15 +289,15 @@ By a stile the two farmers thus careful of their fuel were gossiping before part
 
 Then they parted, and a curious sight it was. First one would go a few paces, and then stop and talk, and presently come back to the stile again. Then both would walk away, and turn when ten yards distant and gossip, till by degrees they met at the stile once more. Not till this process had been repeated at least five times did they finally separate.
 ===Chinese===
-「啊，」老人家拄起双棍，以十足的兴致发表他那至善之学的哲学。「顶好的东西，就是一角杯麦酒加一块板油蛋糕！」
+“啊，”老人家拄起双棍，以十足的兴致发表他那至善之学的哲学。“顶好的东西，就是一角杯麦酒加一块板油蛋糕！”
 
-「俺看得动身了，」过一会儿赫奇斯说；他把蹭出来的干草重新塞回靴筒——他不穿袜子，拿草当袜子——站起身，同拉克一道顺着大路走去。
+“俺看得动身了，”过一会儿赫奇斯说；他把蹭出来的干草重新塞回靴筒——他不穿袜子，拿草当袜子——站起身，同拉克一道顺着大路走去。
 
-「一对抠死虱子的，」捕鼹人望着他们的背影说。「有天夜里在西农场（West Farm），他俩正谈一桩买卖。地上积着雪，屋里便生了火。拉克说：『生火可是天大的糟蹋，你。咱把它熄了吧。』他俩就把火弄灭了，两人的脚一并塞进一条麻袋里。」
+“一对抠死虱子的，”捕鼹人望着他们的背影说。“有天夜里在西农场（West Farm），他俩正谈一桩买卖。地上积着雪，屋里便生了火。拉克说：‘生火可是天大的糟蹋，你。咱把它熄了吧。’他俩就把火弄灭了，两人的脚一并塞进一条麻袋里。”
 
-在一处栅栏梯旁，这两位如此爱惜柴火的农夫临别又攀谈起来。「告诉恁，」拉克神秘兮兮地说，「瓦尔·布朗秋天要训的那匹黑马，成不了事。他自己不知道，告诉他也白搭——这帮上等人架子大着哩。可这里头总有地方不对劲；他那驯马师不是好货。恁可别在他身上押一个克朗。」
+在一处栅栏梯旁，这两位如此爱惜柴火的农夫临别又攀谈起来。“告诉恁，”拉克神秘兮兮地说，“瓦尔·布朗秋天要训的那匹黑马，成不了事。他自己不知道，告诉他也白搭——这帮上等人架子大着哩。可这里头总有地方不对劲；他那驯马师不是好货。恁可别在他身上押一个克朗。”
 
-「啊，可不，」赫奇斯说。「那个古斯·巴塞特（Guss Basset），早晚有他好受的。乡绅家的看守说，他老是泡在林子里偷猎。」
+“啊，可不，”赫奇斯说。“那个古斯·巴塞特（Guss Basset），早晚有他好受的。乡绅家的看守说，他老是泡在林子里偷猎。”
 
 随后两人分手，那场面煞是有趣。先是一个走出几步，停下说上几句，不久又踱回梯子边。然后两人各自走开，走出十码又都回头搭话，渐渐又凑到栅栏梯跟前。这套程式至少重演了五回，他们才算真正分开。
 
@@ -312,13 +312,13 @@ Presently he became aware of a heavy footstep approaching; the massive trunk of 
 
 Then he began to sing, as milkers do to their cows.
 ===Chinese===
-午后晚些时候，杰弗里从索普庄（Thorpe Hall）踱进园子，在林边一棵大山毛榉的荫下坐了，从那里刚好望得见下方远处草场上格林费恩的屋顶。他斜倚着，反复思量——「你的财宝在哪里，你的心也在哪里。」
+午后晚些时候，杰弗里从索普庄（Thorpe Hall）踱进园子，在林边一棵大山毛榉的荫下坐了，从那里刚好望得见下方远处草场上格林费恩的屋顶。他斜倚着，反复思量——“你的财宝在哪里，你的心也在哪里。”
 
 *噝啦——噝啦！*山下草场里传来磨镰刀的声音。
 
 不多时，他觉察到一阵沉重的脚步声走近；山毛榉粗大的树干把他遮得严实。是个挤奶的去牛栏。杰弗里听见他把奶桶倒扣过来，坐在了上面。
 
-「俺数得一清二楚，是四只，准是的，」他咕哝道。「日头过了金斯伯里的教堂尖顶了。劳斯（Rause，即萝丝）呢：她还不来？」
+“见鬼，准是四点钟了，俺敢说，”他咕哝道。“日头过了金斯伯里的教堂尖顶了。劳斯（Rause，即萝丝）呢：她还不来？”
 
 接着他唱了起来，挤奶的都这么对着牛唱。
 
@@ -335,7 +335,7 @@ Geoffrey peeped round the tree, and saw a stout girl in short petticoats, cordur
 
 *Rause*: I’ll zee thee in the pond vust with thee gurt vetlocks uppermost.
 ===Chinese===
-「恁这嗓子，活脱一只林鸽，」一个女人的声音说——杰弗里听见她从林子角上的栅门翻了过来。「恁那哼哼，图马斯（Tummas，即托马斯），活像瓮里的大熊蜂！」
+“恁这嗓子，活脱一只林鸽，”一个女人的声音说——杰弗里听见她从林子角上的栅门翻了过来。“恁那哼哼，图马斯（Tummas，即托马斯），活像瓮里的大熊蜂！”
 
 杰弗里从树后探头一望，看见一个结实的姑娘，短短的裙子，灯芯绒绑腿，棕色头发，黑眼睛。
 
@@ -443,7 +443,7 @@ Off went Rause at a run, and Tummas clattering after. Thought the listener, “W
 
 *图马斯*：肯，还是不肯？
 
-劳斯撒腿就跑，图马斯踢踢踏踏追去。听的人心想：「那重大的问题，可曾有过比这更直截了当的问法？肯，还是不肯？你愿意，还是不愿意？」
+劳斯撒腿就跑，图马斯踢踢踏踏追去。听的人心想：“那重大的问题，可曾有过比这更直截了当的问法？肯，还是不肯？你愿意，还是不愿意？”
 
 *噝啦——噝啦！*镰刀稳稳地挥动，割下的草条一排排倒落在它身后。
 

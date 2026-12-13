@@ -99,9 +99,6 @@ The quaint old idiom is almost untranslatable, but one sees what he means.
 
 ===Chinese===
 这句古雅的老成语几乎无法移译，但其意自明。
-
----
-
 ===Original===
 As the King stood sombrely surveying the garden, his attention was attracted by a small, bearded man with bushy eyebrows and a face like a walnut, who stood not far away on a gravelled path flanked by rose bushes. For some minutes he eyed this man in silence, then he called to the Grand Vizier, who was standing in the little group of courtiers and officials at the other end of the terrace. The bearded man, apparently unconscious of the Royal scrutiny, had placed a rounded stone on the gravel, and was standing beside it making curious passes over it with his hoe. It was this singular behaviour that had attracted the King’s attention. Superficially it seemed silly, and yet Merolchazzar had a curious feeling that there was a deep, even a holy, meaning behind the action.
 
@@ -154,7 +151,7 @@ The Vizier was a kindhearted man, and he hesitated for a moment.
 “Fo-o-ore!” called a gruff voice from below.
 
 ===Chinese===
-“Fo-o-ore！（看球！）”下方一个粗哑的嗓音喊道。
+“看——球——！（Fo-o-ore！）”下方一个粗哑的嗓音喊道。
 
 ===Original===
 “And every now and again,” went on the Vizier, “they would utter the strange melancholy cry which you have just heard. It is a species of chant.”
@@ -323,9 +320,6 @@ The first golf lesson ever seen in the kingdom of Oom had begun.
 
 ===Chinese===
 乌姆王国有史以来第一堂高尔夫课，就此开讲。
-
----
-
 ===Original===
 Up on the terrace, meanwhile, in the little group of courtiers and officials, a whispered consultation was in progress. Officially, the King’s unfortunate love affair was supposed to be a strict secret. But you know how it is. These things get about. The Grand Vizier tells the Lord High Chamberlain; the Lord High Chamberlain whispers it in confidence to the Supreme Hereditary Custodian of the Royal Pet Dog; the Supreme Hereditary Custodian hands it on to the Exalted Overseer of the King’s Wardrobe on the understanding that it is to go no farther; and, before you know where you are, the varlets and scurvy knaves are gossiping about it in the kitchens, and the Society journalists have started to carve it out on bricks for the next issue of *Palace Prattlings*.
 
@@ -469,9 +463,6 @@ That night it was all over the city that the King had gone crazy over a new reli
 
 ===Chinese===
 当夜，国王迷上一门新宗教的消息传遍全城，正统派纷纷摇头。
-
----
-
 ===Original===
 We of the present day, living in the midst of a million marvels of a complex civilization, have learned to adjust ourselves to conditions and to take for granted phenomena which in an earlier and less advanced age would have caused the profoundest excitement and even alarm. We accept without comment the telephone, the automobile, and the wireless telegraph, and we are unmoved by the spectacle of our fellow human beings in the grip of the first stages of golf fever. Far otherwise was it with the courtiers and officials about the Palace of Oom. The obsession of the King was the sole topic of conversation.
 
@@ -501,9 +492,6 @@ But it was from the priesthood that the real, serious opposition was to be expec
 
 ===Chinese===
 然而，真正严重的抵抗，料想当出自祭司阶层。乌姆六十七位神的祭司们已然群情激愤。白须皑皑的赫克大祭司——凭其圣职，被公推为该行会的领袖——在祭司权益公会（Priests’ Equity Association）的一次特别会议上发表了热情洋溢的演说：他一向反对“封闭工会”（Closed Shop）的原则，然而总有那样的时刻，每个有头脑的人都不得不承认够了便是足够，而据他愚见，这样的时刻业已到来。此言博得的欢呼表明，他把民意拿捏得何其精准。
-
----
-
 ===Original===
 Of all those who had listened to the High Priest’s speech, none had listened more intently than the King’s half-brother, Ascobaruch. A sinister, disappointed man, this Ascobaruch, with mean eyes and a crafty smile. All his life he had been consumed with ambition, and until now it had looked as though he must go to his grave with this ambition unfulfilled. All his life he had wanted to be King of Oom, and now he began to see daylight. He was sufficiently versed in Court intrigues to be aware that the priests were the party that really counted, the source from which all successful revolutions sprang. And of all the priests the one that mattered most was the venerable High Priest of Hec.
 
@@ -629,9 +617,6 @@ The High Priest pondered.
 
 ===Chinese===
 “包在我身上，凭赫克起誓！”大祭司阴恻恻地说，手指抚弄着他的兵器。
-
----
-
 ===Original===
 The High Priest was as good as his word. Early on the morrow he made his way to the Linx, and found the King holing-out on the second green. Merolchazzar was in high good humour.
 
@@ -660,7 +645,7 @@ The High Priest had not the advantage of understanding one word of what the King
 “I tee it up that it may fly the fairer. If I did not, then would it be apt to run along the ground like a beetle instead of soaring like a bird, and mayhap, for thou seest how rough and tangled is the grass before us, I should have to use a niblick for my second.”
 
 ===Chinese===
-“我给它架球，好教它飞得更漂亮。若不如此，它便会像甲虫一般贴地乱爬，而不能如鸟儿般扶摇直上，而万一——您瞧我们面前的草何其粗粈纠结——我的第二杆便只好动用尼布利克铁杆了。”
+“我给它架球，好教它飞得更漂亮。若不如此，它便会像甲虫一般贴地乱爬，而不能如鸟儿般扶摇直上，而万一——您瞧我们面前的草何其粗糙纠结——我的第二杆便只好动用尼布利克铁杆了。”
 
 ===Original===
 The High Priest groped for his meaning.
@@ -739,9 +724,6 @@ The High Priest was forced to comply. Had they been alone, it is possible that h
 
 ===Chinese===
 “现在，”梅罗尔查扎尔说，“慢慢往回引，把你那眼珠子钉在球上！”
-
----
-
 ===Original===
 A month later, Ascobaruch returned from his trip. He had received no word from the High Priest announcing the success of the revolution, but there might be many reasons for that. It was with unruffled contentment that he bade his charioteer drive him to the palace. He was glad to get back, for after all a holiday is hardly a holiday if you have left your business affairs unsettled.
 
@@ -776,7 +758,7 @@ The charioteer seemed surprised at the question.
 “Yon’s the muneecipal linx,” he replied.
 
 ===Chinese===
-“俺们这儿是市政林克斯（muneecipal linx）咧。”他答道。
+“那边是市政林克斯（muneecipal linx）咧。”他答道。
 
 ===Original===
 “The what?”
@@ -855,9 +837,6 @@ Ascobaruch tottered to the chariot.
 
 ===Chinese===
 “带我回去，”他面无人色地咕哝道，“我落了件东西！”
-
----
-
 ===Original===
 And so golf came to Oom, and with it prosperity unequalled in the whole history of the land. Everybody was happy. There was no more unemployment. Crime ceased. The chronicler repeatedly refers to it in his memoirs as the Golden Age. And yet there remained one man on whom complete felicity had not descended. It was all right while he was actually on the Linx, but there were blank, dreary stretches of the night when King Merolchazzar lay sleepless on his couch and mourned that he had nobody to love him.
 
@@ -929,9 +908,6 @@ King Merolchazzar was groping wildly for his robes.
 
 ===Chinese===
 “叫她稍候！”他喊道。“去逗她开心。给她出谜语！给她讲趣闻轶事！千万别放她走。就说我随后便到。以琐罗亚斯德（Zoroaster）之名，我们御用的网眼针织内衣上哪儿去了？”
-
----
-
 ===Original===
 A fair and pleasing sight was the Princess of the Outer Isles as she stood on the terrace in the clear sunshine of the summer morning, looking over the King’s gardens. With her delicate little nose she sniffed the fragrance of the flowers. Her blue eyes roamed over the rose bushes, and the breeze ruffled the golden curls about her temples. Presently a sound behind her caused her to turn, and she perceived a godlike man hurrying across the terrace pulling up a sock. And at the sight of him the Princess’s heart sang within her like the birds down in the garden.
 

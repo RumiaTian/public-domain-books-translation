@@ -286,7 +286,7 @@ It wasn’t long till half the dancers crowded around admiring, clapping their h
 
 他起手跳得又端庄又俊逸。进退往返，侧步转身；交叉换位，再往前去；一手叉腰，棍子自在地转着花；侧步向前；再交叉换位；向舞伴一鞠躬，然后鞋跟把地板敲得山响。
 
-没多会儿，一半的舞客就围拢过来喝彩，拍手的拍手，叫好的叫好。老国王激动得放下风笛，抄起提琴，从宝座上下来，站到达比对面对面，拉起一支比先前更妙的曲子。
+没多会儿，一半的舞客就围拢过来喝彩，拍手的拍手，叫好的叫好。老国王激动得放下风笛，抄起提琴，从宝座上下来，站到达比对面，拉起一支比先前更妙的曲子。
 
 ===Original===
 The dancing lasted a whole hour, no one speaking a word except to cry out, “Foot it, ye divil!” “Aisy now, he’s threading on flowers!” “Hooroo! Hooroo! Hooray!” Then the King stopped and said:
@@ -330,7 +330,7 @@ If it weren’t for Maureen McGibney, Darby would be in Sleive-na-mon at this ho
 
 “你说到我心坎里了！”达比呻吟道，“我的心就为看不上布丽奇特和孩子们一眼，快要裂成两半了。可咒我哪天瞎了眼，把一颗心拴在一头脏兮兮、忘恩负义、没良心的牛身上！”
 
-“你的心事我明白得很，”莫琳说，“为了能跟鲍勃·布罗德里克（Bob Broderick）说上三句话，我拿整个世界换都情愿——你告诉过我，他因为伤心，到今天也没再跟哪个姑娘好过。可那是万万不能了，”她说，“因为我得在这儿一直待到审判日，到时候还得去———”她说着哭起来，“可你要是出去了，兴许肯替我捎句话给鲍勃？”她说。
+“你的心事我明白得很，”莫琳说，“为了能跟鲍勃·布罗德里克（Bob Broderick）说上三句话，我拿整个世界换都情愿——你告诉过我，他因为伤心，到今天也没再跟哪个姑娘好过。可那是万万不能了，”她说，“因为我得在这儿一直待到审判日，到时候还得去——”她说着哭起来，“可你要是出去了，兴许肯替我捎句话给鲍勃？”她说。
 
 ===Original===
 “It’s aisy to talk about going out, but how can it be done?” asked Darby.
@@ -872,7 +872,7 @@ As for his wife’s people, the O’Hagans and the O’Shaughnessys, well—they
 ===Chinese===
 不管怎么说，达比知道威廉叔叔说得没错，因为他常在自己身上觉出伟大的征兆。这会儿他独自坐在草地上，便高声说道：
 
-“我要是拿回我名分里的东西，成天就什么也不干，只坐在宝座上，跟我的总督大人和几位将军玩‘四十五’纸牌。天底下还没出过哪位老爷，比我又好吃又好喝，也没有哪位老爷比我最恨一大清早起床。后面这一条恨，听说全世界都认，是货真价实的贵族血统的大征兆。”他说。
+“我要是拿回我名分里的东西，成天就什么也不干，只坐在宝座上，跟我的总督大人和几位将军玩‘四十五’纸牌。天底下还没出过哪位老爷，比我又好吃又好喝，也没有哪位老爷比我更恨一大清早起床。后面这一条恨，听说全世界都认，是货真价实的贵族血统的大征兆。”他说。
 
 至于他老婆娘家那些人，奥哈根家（the O'Hagans）和奥肖内西家（the O'Shaughnessys）——嗐——他心里琢磨，至少就长相而论，实在算不得什么。达比家孩子们那点俊俏，全是从他这一边的血里来的。连卡西迪神父都说，孩子们随奥吉尔家。
 
@@ -1311,9 +1311,7 @@ Tears of gladness crept into Darby’s eyes as he looked in upon her. “God ble
 ===Original===
 “I tould you how on cowld winther nights whin Bridget and the childher were in bed, ould Brian Connors, King of the Fairies, used to sit visitin’ at Darby O’Gill’s own fireside. But I never tould you of the wild night whin the King faced Father Cassidy there.
 ===Chinese===
-「我给你们讲过，寒冬夜里，等布丽奇特（Bridget）和孩子们都上了床，老布莱恩·康纳斯，精灵们的王，常到达比·奥吉尔家的炉火边来串门。可我还从没讲过那个疯狂的夜晚——那晚，王在达比家当面会上了卡西迪神父。」
-
----
+“我给你们讲过，寒冬夜里，等布丽奇特（Bridget）和孩子们都上了床，老布莱恩·康纳斯，精灵们的王，常到达比·奥吉尔家的炉火边来串门。可我还从没讲过那个疯狂的夜晚——那晚，国王在达比家当面会上了卡西迪神父。”
 
 ===Original===
 Darby O’Gill sat at his own kitchen fire the night afther Mrs. Morrisey’s burying, studyin’ over a gr‑r‑reat daybate that was heldt at her wake.
@@ -1322,7 +1320,7 @@ At that the dayliberations started.
 ===Chinese===
 莫里西太太（Mrs. Morrisey）下葬后的那个晚上，达比·奥吉尔坐在自家厨房炉火边，琢磨着守灵夜上那场了不——起的大辩论。
 
-半憨不俏的「红毛」杜根（Red Durgan）起的头，他冲着满屋子人突然大声发问：「古往今来，普天之下，顶顶伟大的人是谁？我要问个明白，而且马上就想知道。」他说。
+半憨不俏的“红毛”杜根（Red Durgan）起的头，他冲着满屋子人突然大声发问：“古往今来，普天之下，顶顶伟大的人是谁？我要问个明白，而且马上就想知道。”他说。
 
 这一下，讨论就开了锅。
 
@@ -1331,7 +1329,7 @@ Big Joey Hooligan, the smith, hildt out for Julius Sayser, bekase Sayser had thr
 Maurteen Cavanaugh, the little schoolmaster, stood up for Bonyparte, an’ wanted to fight Dinnis Moriarity for disputin’ agin the Frenchman.
 Howsumever, the starter of the rale excitement was ould Mrs. Clancy. She was not what you’d call a great histhorian, but the parish thought her a foine, sinsible woman. She said that the greatest man was Nebbycodnazer, the King of the Jews, who ate grass like a cow and grew fat on it.
 ===Chinese===
-铁匠大个子乔伊·胡利根（Joey Hooligan）力挺尤利乌斯·凯撒，因为凯撒把寡妇克利奥帕特拉打得落花流水。
+铁匠大个子乔伊·胡利根（Joey Hooligan）力挺尤利乌斯·恺撒，因为恺撒把寡妇克娄巴特拉打得落花流水。
 
 小个子校长莫尔廷·卡瓦纳（Maurteen Cavanaugh）替波拿巴辩护，还差点要跟丹尼斯·莫里亚蒂（Dinnis Moriarity）干一架，因为他敢跟这法国人过不去。
 
@@ -1342,7 +1340,7 @@ Howsumever, the starter of the rale excitement was ould Mrs. Clancy. She was no
 Well, purty soon everyone was talking at once, hurling at aich other, as they would pavin’-stones, the names of poets an’ warriors an’ scholars.
 But afther all was said an’ done, the mourners wint away in the morning with nothing settled.
 ===Chinese===
-「尤利乌斯·凯撒或拿破仑·波拿巴做得到吗？」她问。
+“尤利乌斯·恺撒或拿破仑·波拿巴做得到吗？”她问。
 
 好嘛，眨眼间人人都开了腔，把诗人、勇士、学问家的名字当铺路石块，你一句我一句地互相砸。
 
@@ -1355,20 +1353,20 @@ So the night afther, while Darby was warming his shins before his own turf fire 
 ===Chinese===
 于是第二天夜里，达比正对着泥炭火烤着小腿，为那些高深的谈话深深冥想、明智思索、静静参详，好人们的头领怒气冲冲地飞进了厨房。
 
-「达比·奥吉尔，你瞧你老婆布丽奇特干的好事！」他气势汹汹地说。
+“达比·奥吉尔，你瞧你老婆布丽奇特干的好事！”他气势汹汹地说。
 
-「说真的，她具体干了件什么事，我还不知道，」达比搓着小腿、一脸愁容说，「可我猜得出准是件顶顶不痛快的事。今儿早上她出门穿的是蓝衬裙、棕披肩，她一穿上那套衣裳，我就等着出乱子。再者，她回来那会儿，那张脸又酸又得意，我心里就七上八下；别看她安安静静的，她有本事把日子弄得多别扭，您是不知道。」他说。
+“说真的，她具体干了件什么事，我还不知道，”达比搓着小腿、一脸愁容说，“可我猜得出准是件顶顶不痛快的事。今儿早上她出门穿的是蓝衬裙、棕披肩，她一穿上那套衣裳，我就等着出乱子。再者，她回来那会儿，那张脸又酸又得意，我心里就七上八下；别看她安安静静的，她有本事把日子弄得多别扭，您是不知道。”他说。
 
 ===Original===
 “And well you may be worried, dacint man!” says the ruler of Sleive-na-mon; “you’ll rage and you’ll roar whin ye hear me. She wint this day to Father Cassidy and slandhered me outrageous,” he says. “She tould him that you and Maureen were colloguing with a little ould, wicked, thieving fairy-man, and that if something wasn’t done at once agin him the sowls of both of ye would be desthroyed entirely.”
 Whin Darby found ’twas not himself that was being bothered, but only the King, he grew aisier in his feelings. “Sure you wouldn’t mind women’s talk,” says he, waving his hand in a lofty way. “Many a good man has been given a bad name by them before this, and will be agin﻿—you’re not the first by any manes,” says he. “If Bridget makes you a bad repitation, think how many years you have to live it down in. Be sinsible, King!” he says.
 “But I do mind, and I must mind!” bawled the little fairy-man, every hair and whusker bristling, “for this minute Father Cassidy is putting the bridle and saddle on his black hunter, Terror; he has a prayerbook in his pocket, and he’s coming to read prayers over me and to banish me into the say. Hark! listen to that,” he says.
 ===Chinese===
-「你担心得有道理，老实人！」斯利夫纳蒙的主人说；「等听了我的话，你又该暴跳如雷、大吼大叫了。她今天跑到卡西迪神父那儿，把我糟蹋得不成样子，」他说。「她告诉神父，说你和莫琳（Maureen）成天跟一个小老头儿、一个邪恶的、偷东西的精灵厮混，还说要是不马上想法子对付他，你们俩的灵魂就全完了。」
+“你担心得有道理，老实人！”斯利夫纳蒙的主人说；“等听了我的话，你又该暴跳如雷、大吼大叫了。她今天跑到卡西迪神父那儿，把我糟蹋得不成样子，”他说。“她告诉神父，说你和莫琳（Maureen）成天跟一个小老头儿、一个邪恶的、偷东西的精灵厮混，还说要是不马上想法子对付他，你们俩的灵魂就全完了。”
 
-达比一听，遭殃的不是自己，只是王一个，心里顿时松快了。「您哪，女人的闲话何必往心里去，」他大模大样地一挥手说。「多少好汉子都叫她们说坏过名声，往后还会有——论排队，您怎么也排不上头一个。」他说。「要是布丽奇特败坏了您的名声，您就想想，您还有多少年的工夫可以慢慢洗刷。放明白点儿，王！」他说。
+达比一听，遭殃的不是自己，只是国王一个，心里顿时松快了。“您哪，女人的闲话何必往心里去，”他大模大样地一挥手说。“多少好汉子都叫她们说坏过名声，往后还会有——论排队，您怎么也排不上头一个。”他说。“要是布丽奇特败坏了您的名声，您就想想，您还有多少年的工夫可以慢慢洗刷。放明白点儿，国王！”他说。
 
-「可我偏要往心里去，非往心里去不可！」小精灵扯着嗓子吼，胡子头发根根倒竖，「因为此时此刻，卡西迪神父正在给他那匹黑马猎马煞星备鞍勒缰；他兜里揣着祈祷书，就要来对着我念经，把我驱逐到海里去。听！你听。」他说。
+“可我偏要往心里去，非往心里去不可！”小精灵扯着嗓子吼，胡子头发根根倒竖，“因为此时此刻，卡西迪神父正在给他那匹黑猎马煞星备鞍勒缰；他兜里揣着祈祷书，就要来对着我念经，把我驱逐到海里去。听！你听。”他说。
 
 ===Original===
 As he spoke, a shrill little voice broke into singing outside the window.
@@ -1380,15 +1378,15 @@ As he spoke, a shrill little voice broke into singing outside the window.
 ===Chinese===
 他话音未落，窗外一个尖细的小嗓门唱了起来。
 
-> 「哎，壶开了水直冒，你可怎么办好？
+> “哎，壶开了水直冒，你可怎么办好？
 
  当然，你只好再把它添满就是了；
 
  啊，你要是嫁了个当兵的汉，你可怎么办好？
 
- 只好打点衣裳，跟着他行军去喽。」
+ 只好打点衣裳，跟着他行军去喽。”
 
-「这是信号！」王激动万分地说；「他来了，我就在这炉膛跟前会他；可他休想——一根脚趾头都休想迈过那道门槛，除非我放他进来。然后咱们就像好汉一样，隔着这炉火面对面把话说个明白！」
+“这是信号！”国王激动万分地说；“他来了，我就在这炉膛跟前会他；可他休想——一根脚趾头都休想迈过那道门槛，除非我放他进来。然后咱们就像好汉一样，隔着这炉火面对面把话说个明白！”
 
 ===Original===
 Whin Darby heard those words great fright struck him.
@@ -1397,7 +1395,7 @@ While Darby spoke, the fairy-man was fixing one stool on top of another undher t
 ===Chinese===
 达比一听这话，吓得魂飞魄散。
 
-「神父大人头上要是伤着一根毫毛，」他说，「人家怪罪的不是您，是我和我的子子孙孙。行行好，今晚您就回斯利夫纳蒙去吧，图个清净太平！」他央求道。
+“神父大人头上要是伤着一根毫毛，”他说，“人家怪罪的不是您，是我和我的子子孙孙。行行好，今晚您就回斯利夫纳蒙去吧，图个清净太平！”他央求道。
 
 达比说话的工夫，精灵在窗下把一条板凳摞到了另一条上。
 
@@ -1406,9 +1404,9 @@ While Darby spoke, the fairy-man was fixing one stool on top of another undher t
 Faith, thin, your Honour, the King spoke no less than the truth, for at that very minute Terror, as foine a horse as ever followed hounds, was galloping down the starlit road to Darby’s house, and over Terror’s mane bent as foine a horseman as ever took a six-bar gate﻿—Father Cassidy.
 On and on through the moonlight they clattered, till they came in sight of Darby’s gate, where, unseen and onwisible, a score of the Good People, with thorns in their fists, lay sniggering and laughing, waiting for the horse. Of course the fairies couldn’t harm the good man himself, but Terror was complately at their marcy.
 ===Chinese===
-「我就坐在这窗台上，」好人们的头领说着，威吓地晃着脑袋，「打这儿发号施令。他想加在别人身上的麻烦，就是我用来麻烦他的麻烦。他体体面面地来，就体体面面地走；他要是不识相来搅扰，走的时分也得带着一身搅扰。」他说。
+“我就坐在这窗台上，”好人们的头领说着，威吓地晃着脑袋，“打这儿发号施令。他想加在别人身上的麻烦，就是我用来麻烦他的麻烦。他体体面面地来，就体体面面地走；他要是不识相来搅扰，走的时分也得带着一身搅扰。”他说。
 
-说真的，您老，王这话一点儿不假，因为就在那一分钟，煞星——一匹跟过猎狗的数一数二的好马——正顺着星光大道朝达比家飞奔，伏在煞星鬃毛上的，是一位翻得起六杠栅栏的数一数二的好骑手——卡西迪神父。
+说真的，您老，国王这话一点儿不假，因为就在那一分钟，煞星——一匹跟过猎狗的数一数二的好马——正顺着星光大道朝达比家飞奔，伏在煞星鬃毛上的，是一位翻得起六杠栅栏的数一数二的好骑手——卡西迪神父。
 
 马蹄踏月，嘚嘚嘚一路响到望得见达比家院门的地方；那儿，二十个好人们隐形匿迹，拳头里攥着荆棘刺，正憋着笑等着马儿。当然，精灵们伤不了好人儿本人分毫，可煞星就完全捏在他们手心里了。
 
@@ -1417,7 +1415,7 @@ On and on through the moonlight they clattered, till they came in sight of Darby
 Well, sir, the priest riz in his stirrups, lifted the rein, and Terror crouched for the spring, whin, with a sudden snort of pain, the baste whirled round and started like the wind back up the road.
 His Riverence pulled the horse to its haunches and swung him round once more facing the cottage. Up on his hind feet went Terror and stood crazy for a second, pawing the air, then with a cry of rage and pain in his throat, the baste turned, made a rush for the hedge at the roadside, and cleared it like an arrow.
 ===Chinese===
-「咱们不停下来开门啦，煞星，」神父大人拍着牲口的脖子说。「我用缰绳给你助一把力，再往肋上那么一催，你就一口气跃过去，我的小燕子。」
+“咱们不停下来开门啦，煞星，”神父大人拍着牲口的脖子说。“我用缰绳给你助一把力，再往肋上那么一催，你就一口气跃过去，我的小燕子。”
 
 哪知，您猜怎么着，神父在马镫上立起身，扬起缰绳，煞星也屈身蓄势正要腾跃，那畜生突然痛得一声喷鼻，猛地掉转屁股，顺着来路顶风似的往回跑。
 
@@ -1430,7 +1428,7 @@ Darby’s heart began hammerin’ agin his ribs as though it were making heavy h
 ===Chinese===
 说不巧也不巧，树篱那头是一片泥沼，稀得鹅都不肯在上面走，稠得鸭子又没法在里面游。扑通一声巨响，煞星一头栽进了那口凉泥塘的正中央。
 
-这一分王就笑着从窗台上爬了下来，笑得肚肠都要裂了。「达比，」他拍着膝盖说，「卡西迪神父正在外头泥沼里扑腾呢。人没伤着，就是又冷又不受用。你去让他起个誓，今晚不再念经，再把他领进来。告诉他，他要是赌咒不肯，凭摩西之前吹过笛子的那位笛师起誓，他就在泥塘里念他的经一直念到天亮吧，因为我的人不进去搭把手，他是休想出来的！」王说。
+这一分国王就笑着从窗台上爬了下来，笑得肚肠都要裂了。“达比，”他拍着膝盖说，“卡西迪神父正在外头泥沼里扑腾呢。人没伤着，就是又冷又不受用。你去让他起个誓，今晚不再念经，再把他领进来。告诉他，他要是赌咒不肯，凭摩西之前吹过笛子的那位笛师起誓，他就在泥塘里念他的经一直念到天亮吧，因为我的人不进去搭把手，他是休想出来的！”国王说。
 
 达比的心口咚咚咚撞起肋骨来，像是在打一副分量沉沉的马掌。
 
@@ -1439,18 +1437,18 @@ Darby’s heart began hammerin’ agin his ribs as though it were making heavy h
 The disthracted lad put his hat on to go out, an’ thin he took it off to stay in. He let a groan out of him that shook all his bones.
 “You may save him or lave him,” says the King, turning to the window. “I’m going to lave the priest see in a minute what’s bothering him. If he’s not out of the bog be that time, I’d adwise you to lave the counthry. Maybe you’ll only have a pair of cow’s horns put on ye, but I think ye’ll be kilt,” he says. “My own mind’s aisy. I wash my hands of him!
 ===Chinese===
-「要是这样，我可完蛋了！」他说。「这会儿要去见他的面，给我二十镑我都不干！」他说。
+“要是这样，我可完蛋了！”他说。“这会儿要去见他的面，给我二十镑我都不干！”他说。
 
 这慌了神的小子戴上帽子要出去，又摘下帽子想留在屋里。他放声一叹，叹得浑身骨头都跟着颤。
 
-「救不救随你的便，」王说着转向窗口。「我这就让神父看明白，是什么在作弄他。到那会儿他要还没从泥塘里出来，我劝你还是背井离乡吧。兴许你顶多被安上一对牛角，可我看你这命是保不住了。」他说。「我自个儿心里踏实。他的事我撒手不管了！
+“救不救随你的便，”国王说着转向窗口。“我这就让神父看明白，是什么在作弄他。到那会儿他要还没从泥塘里出来，我劝你还是背井离乡吧。兴许你顶多被安上一对牛角，可我看你这命是保不住了。”他说。“我自个儿心里踏实。他的事我撒手不管了！
 
 ===Original===
 “That’s the great comfort and adwantage of having your sowl’s salwation fixed and sartin one way or the other,” says the King, peering out. “Whin you do a thing, bad as it is or good as it may be, your mind is still aisy, bekase﻿—” he turned from the window to look at Darby, but the lad was gone out into the moonlight, and was shrinkin’ an’ cringin’ up toward the bog, as though he were going to meet and talk with the ghost of a man he’d murdhered. ’Twas a harsher an’ angrier woice than that of any ghost that came out of a great flopping and splashin’ in the bog.
 Father Cassidy sat with his feet dhrawn up on Terror, and the horse was half sunk in the mire. At times he urged Terror over to the bank, an’ just as the baste was raising to step out, with a snort, it’d whirl back agin.
 He’d thry another side, but spur as he might, and whip as he would, the horse’d turn shivering back to the middle of the bog.
 ===Chinese===
-「灵魂得救的事儿一旦板上钉钉、有了定数，不管定在哪一边，都有这样的好处和安慰，」王朝外张望着说。「人做了件事，不管多坏或多好，心里照样踏实，因为——」他从窗口转回头找达比，那小子已经没影了，出了门走进月光里，缩头缩脑、哆哆嗦嗦地往泥沼那边蹭，倒像是要去见一个被他害死的人的鬼魂，跟鬼魂搭话。可是从泥沼一大片扑腾声、溅水声里传出来的，却是一个比什么鬼魂都更凶、更冲的声音。
+“灵魂得救的事儿一旦板上钉钉、有了定数，不管定在哪一边，都有这样的好处和安慰，”国王朝外张望着说。“人做了件事，不管多坏或多好，心里照样踏实，因为——”他从窗口转回头找达比，那小子已经没影了，出了门走进月光里，缩头缩脑、哆哆嗦嗦地往泥沼那边蹭，倒像是要去见一个被他害死的人的鬼魂，跟鬼魂搭话。可是从泥沼一大片扑腾声、溅水声里传出来的，却是一个比什么鬼魂都更凶、更冲的声音。
 
 卡西迪神父缩着脚坐在煞星背上，马半个身子陷在泥浆里。他不时催着煞星往岸边去，可那畜生刚抬腿要迈上岸，鼻子里一喷气，又打着旋儿缩回去了。
 
@@ -1461,9 +1459,9 @@ He’d thry another side, but spur as he might, and whip as he would, the horse�
 “What right has anyone to go trespassin’ in my bog, mussing it all up an’ spiling it?” says Darby, purtendin’ not to raycognise the priest; “I keep it private for my ducks and geese, and I’ll have the law on you, so I will﻿—Oh, be the powers of pewther, ’tis me own dear Father Cassidy!” he cried.
 Father Cassidy, as an answer, raiched for a handful of mud, which he aimed and flung so fair an’ thrue that three days afther Darby was still pulling bits of it from his hair.
 ===Chinese===
-「是达比·奥吉尔你小子吗，你这个二流子？」神父大人嚷道。「快把我弄到干地上，好让我取你小命！」他喊。
+“是达比·奥吉尔你小子吗，你这个二流子？”神父大人嚷道。“快把我弄到干地上，好让我取你小命！”他喊。
 
-「谁给了谁的权利，跑到我的泥沼里乱闯，搅得一塌糊涂、糟蹋得不成样子？」达比装作不认得神父，「我这是自家留着养鸭养鹅的私塘，我要跟你打官司，我一定打——哦，以白锡的魔力起誓，这不是我亲爱的卡西迪神父本人嘛！」他喊。
+“谁给了谁的权利，跑到我的泥沼里乱闯，搅得一塌糊涂、糟蹋得不成样子？”达比装作不认得神父，“我这是自家留着养鸭养鹅的私塘，我要跟你打官司，我一定打——哦，以白锡的魔力起誓，这不是我亲爱的卡西迪神父本人嘛！”他喊。
 
 卡西迪神父算是回敬，抓起一把泥，瞄得又准又稳，一甩手扔了过去；三天之后，达比头发里还抠得出那泥的碎渣。
 
@@ -1472,9 +1470,9 @@ Father Cassidy, as an answer, raiched for a handful of mud, which he aimed and f
 “Faith,” says Darby, “if I was with the fairies, ’tis no less than you are this minute, an’ if you eggspose me, I’ll eggspose you!” With that Darby up and tould what was the cause of the whole botheration.
 His Riverence, afther the telling, waited not a minute, but kicked the spurs into Terror, and the brave horse headed once more for shore. ’Twas no use. The poor baste turned at last with a cry and floundhered back agin into the mire.
 ===Chinese===
-「我还有条鞭子，专门留着伺候你那两条好腿！」神父大人嚷道；「你四处跟乡里人胡说你跟精灵在一块儿，还哄骗你自己那可怜的老婆，我要好好教教你做人的道理。我今晚下来，就是要揭穿你。可现在嘛，这还只是给你开个头！」
+“我还有条鞭子，专门留着伺候你那两条好腿！”神父大人嚷道；“你四处跟乡里人胡说你跟精灵在一块儿，还哄骗你自己那可怜的老婆，我要好好教教你做人的道理。我今晚下来，就是要揭穿你。可现在嘛，这还只是给你开个头！”
 
-「说真的，」达比说，「我要是跟精灵在一块儿，那这会儿你也没比我强哪儿去；你要揭穿我，我就揭穿你！」说着，达比就把这场祸事的来龙去脉一五一十讲了出来。
+“说真的，”达比说，“我要是跟精灵在一块儿，那这会儿你也没比我强哪儿去；你要揭穿我，我就揭穿你！”说着，达比就把这场祸事的来龙去脉一五一十讲了出来。
 
 听罢，神父大人一分钟也不肯耽搁，马刺往煞星身上一磕，那勇敢的马儿再一次朝岸边冲。没用。可怜的畜生终于一声悲鸣，又扑腾着退回了泥浆里。
 
@@ -1483,11 +1481,11 @@ His Riverence, afther the telling, waited not a minute, but kicked the spurs int
 “You dundherheaded Booligadhaun!” says Father Cassidy, turning all the blame on Darby; “you mayandherin’ Mayrauder of the Sivin Says!” he says. “You big-headed scorpion of the worruld, with bowlegs!” cried he﻿—an’ things like that.
 “Oh, my! Oh, my! Oh, my!” says Darby, purtendin’ to be shocked, “to think that me own pasture should use sich terrible langwidge! That me own dear Father Cassidy could spake blaggard words like thim! Every dhrop of blood in me is biling with scandalation. Let me beg of you and implore your Riverence never agin to make use of talk like that. It breaks my heart to hear you!” says the villian.
 ===Chinese===
-「您可出不来喽，我的心肝神父，」达比说，「除非您清清楚楚、板上钉钉地起誓：今晚不对好人们念经，而且无论怎样也再不伤害、不再搅扰我本人。这后一条誓，王看得特别、特别重。」
+“您可出不来喽，我的心肝神父，”达比说，“除非您清清楚楚、板上钉钉地起誓：今晚不对好人们念经，而且无论怎样也再不伤害、不再搅扰我本人。这后一条誓，国王看得特别、特别重。”
 
-「你这个雷打的牛脑袋憨包！」卡西迪神父把一肚子火全撒到达比头上；「你这晃晃悠悠的七海大海盗！」他说。「你这个顶着大脑壳、罗圈腿的天下大蝎子！」他嚷——诸如此类，不一而足。
+“你这个雷打的牛脑袋憨包！”卡西迪神父把一肚子火全撒到达比头上；“你这晃晃悠悠的七海大海盗！”他说。“你这个顶着大脑壳、罗圈腿的天下大蝎子！”他嚷——诸如此类，不一而足。
 
-「哎哟！哎哟！哎哟！」达比装出一副吓坏了的样子，「想想吧，我自个儿的本堂神父竟然满口这样的浑话！我亲爱的卡西迪神父，竟能说出这等流氓言语！我浑身的血一滴一滴全气得滚开，尽是丑闻。让我求告您、恳请神父大人，往后千万再别说这样的话了。听着您这样，我的心都要碎了！」这坏小子说。
+“哎哟！哎哟！哎哟！”达比装出一副吓坏了的样子，“想想吧，我自个儿的本堂神父竟然满口这样的浑话！我亲爱的卡西迪神父，竟能说出这等流氓言语！我浑身的血一滴一滴全气得滚开，尽是丑闻。让我求告您、恳请神父大人，往后千万再别说这样的话了。听着您这样，我的心都要碎了！”这坏小子说。
 
 ===Original===
 For a few minutes afther that Darby was doin’ nothing but dodging handfuls of mud.
@@ -1509,7 +1507,7 @@ At that Father Cassidy gave up. “I surrender,” he said, “an’ I promise f
 
 明明已经斗得没了指望，这场较量还继续了好久，直到那可怜的畜生浑身发抖、心灰意冷，再也不肯理会马刺。
 
-到这个份上，卡西迪神父认输了。「我投降，」他说，「看在我这马的份上，我起誓。」他说。
+到这个份上，卡西迪神父认输了。“我投降，”他说，“看在我这马的份上，我起誓。”他说。
 
 ===Original===
 The baste himself undherstood the worruds, for with that he waded ca’m an’ quiet to the dhry land and stood shaking himself there among the pack of fairies.
@@ -1520,16 +1518,16 @@ It was not long till Terror was nibbling comfortably in a stall, Father Cassidy 
 
 一行人往达比家的马棚去，小人儿们安安静静、规规矩矩跟在后头，达比和煞星的骑手之间，话少得可怜。
 
-没多大工夫，煞星已在隔栏里舒舒服服地嚼草料，卡西迪神父在厨房炉火前烤衣裳，王和达比坐在炉边，四十个披绿斗篷的小人儿们散坐在厨房各处，等着那场必定要来的大辩论——神父大人和好人们的头领既然碰了面，还能少得了这一场吗？
+没多大工夫，煞星已在隔栏里舒舒服服地嚼草料，卡西迪神父在厨房炉火前烤衣裳，国王和达比坐在炉边，四十个披绿斗篷的小人儿们散坐在厨房各处，等着那场必定要来的大辩论——神父大人和好人们的头领既然碰了面，还能少得了这一场吗？
 
 ===Original===
 So full was the room that some of the Good People sat on the shelves of the dhresser, others lay on the table, their chins in their fists, whilst little Phelim Beg was perching himself on a picture above the hearth. He’d no sooner touched the picture-frame than he let a howl out of him and jumped to the floor. “I’m burned to the bone!” says he.
 “No wondher,” says the King, looking up; “ ’twas a picture of St. Patrick you were sitting on.”
 Phadrig Oge, swinging his heels, balanced himself on the edge of a churn filled with buttermilk, but everyone of them kept wondhering eyes fastened on the priest.
 ===Chinese===
-屋里挤得满满当当，有的好人坐在碗柜的隔板上，有的趴在桌上，下巴颏拄着拳头，小个子费利姆·贝格（Phelim Beg）则往炉台上方一张画儿上凑。他刚一碰画框就嗷一声蹦到地上。「我骨头都烧焦了！」他说。
+屋里挤得满满当当，有的好人们坐在碗柜的隔板上，有的趴在桌上，下巴颏拄着拳头，小个子费利姆·贝格（Phelim Beg）则往炉台上方一张画儿上凑。他刚一碰画框就嗷一声蹦到地上。“我骨头都烧焦了！”他说。
 
-「不奇怪，」王抬头说；「你坐的那张，是圣帕特里克（St. Patrick）的画像。」
+“不奇怪，”国王抬头说；“你坐的那张，是圣帕特里克（St. Patrick）的画像。”
 
 帕德里格·奥格（Phadrig Oge）荡着两条腿，在满装酪乳的搅奶桶边上找了个平衡坐定，可他们一个个都把好奇的眼睛钉在神父身上。
 
@@ -1540,9 +1538,9 @@ And to tell the truth, Father Cassidy at first was more scornful and unpolite th
 ===Chinese===
 说句实话，卡西迪神父起先那份轻慢无礼，实在超出了必要的分寸。
 
-「我猜啊，」神父大人说，「最后审判过后你们要去的那个地方，你们这些日子愁得不轻吧？」他说，话里带着三分讥诮。
+“我猜啊，”神父大人说，“最后审判过后你们要去的那个地方，你们这些日子愁得不轻吧？”他说，话里带着三分讥诮。
 
-「哎呀，这就说来话了，」王从嘴里拔出烟斗，直勾勾盯着神父，「该琢磨这个问题的人，可不止我一个。我认得一位堂区神父，住得离这儿不远，打下一个米迦勒节算起三年前，他在守斋日吃了肉，他老人家对那个地方才该多上点儿心呢。」王说。
+“哎呀，这就说来话长了，”国王从嘴里拔出烟斗，直勾勾盯着神父，“该琢磨这个问题的人，可不止我一个。我认得一位堂区神父，住得离这儿不远，打下一个米迦勒节算起三年前，他在守斋日吃了肉，他老人家对那个地方才该多上点儿心呢。”国王说。
 
 ===Original===
 The laughing and tittering that follyed this hit lasted a minute.
@@ -1551,9 +1549,9 @@ Father Cassidy turned scarlet. “When I ate it I forgot the day!” he cried.
 ===Chinese===
 这一记敲打引来的哄笑和窃笑，足足闹了一分钟。
 
-卡西迪神父涨红了脸。「吃的时候我把日子给忘了！」他嚷道。
+卡西迪神父涨红了脸。“吃的时候我把日子给忘了！”他嚷道。
 
-「你当时是这么交代的，」王笑得蜜一样甜，「可这话帮不了你多少忙。兴许前年的那个复活节星期一夜里，你忘了做晚祷，也是同一个缘故？」王问道，凉悠悠的。
+“你当时是这么交代的，”国王笑得蜜一样甜，“可这话帮不了你多少忙。兴许前年的那个复活节星期一夜里，你忘了做晚祷，也是同一个缘故？”国王问道，凉悠悠的。
 
 ===Original===
 At this the laughing broke out agin, uproarious, some of the little men houlding their sides and tears rowling down their cheeks; two lads begun dancing together before the chiny dishes upon the dhresser. But at the height of the merriment there was a cry and a splash, for Phadrig Oge had fallen into the churn.
@@ -1562,53 +1560,53 @@ Before anyone could help him Phadrig had climbed bravely up the churn-dash, hand
 ===Chinese===
 这一下笑声又炸开了，闹翻了天，有的小人捂着腰，眼泪顺着腮帮子往下淌；两个小子干脆在碗柜上那排细瓷盘子前头跳起舞来。可是热闹到兴头上，一声惊叫夹着扑通水响——帕德里格·奥格掉进搅奶桶里去了。
 
-没等人伸手，帕德里格已经好汉似的攀着搅奶杆，手脚倒换像水手爬桅杆，白花花、水淋淋地翻了出来。「别管我，」他说；「接着辩论！」他嚷着，抖了抖身子。好人们的首领脸沉了下来。
+没等人伸手，帕德里格已经好汉似的攀着搅奶杆，手脚倒换像水手爬桅杆，白花花、水淋淋地翻了出来。“别管我，”他说；“接着辩论！”他嚷着，抖了抖身子。好人们的首领脸沉了下来。
 
-「你们真让我开了眼，也真叫我害臊！」他说。「要是连这个花言巧语的家伙我自个儿都对付不下来，你们瞎嚷嚷、瞎胡闹也帮不上忙。再说，公道是块宝，二对一也不像话，」王说。「你们哪个再敢吱一声，就给我回斯利夫纳蒙去，仰面朝天躺在那儿，脚丫子翘在半空里，一躺就是一年零十天！
+“你们真让我开了眼，也真叫我害臊！”他说。“要是连这个花言巧语的家伙我自个儿都对付不下来，你们瞎嚷嚷、瞎胡闹也帮不上忙。再说，公道是块宝，二对一也不像话，”国王说。“你们哪个再敢吱一声，就给我回斯利夫纳蒙去，仰面朝天躺在那儿，脚丫子翘在半空里，一躺就是一年零十天！
 
 ===Original===
 “You were about to obsarve, Father Cassidy,” says his Majesty, bowing low﻿—“your most obaydient sir!”
 “I was about to say,” cried his Riverence, “that you’re a friend of Sattin!”
 “I’ll not deny that,” says the King; “what have you to say agin him?”
 ===Chinese===
-「您方才正要高见呢，卡西迪神父，」陛下深深一躬——「您最恭顺的仆人在洗耳恭听！」
+“您方才正要高见呢，卡西迪神父，”陛下深深一躬——“您最恭顺的仆人在洗耳恭听！”
 
-「我方才正要说，」神父大人嚷道，「你是撒旦的朋友！」
+“我方才正要说，”神父大人嚷道，“你是撒旦的朋友！”
 
-「这个我不否认，」王说；「说他什么呢，你倒说说看？」
+“这个我不否认，”国王说；“说他什么呢，你倒说说看？”
 
 ===Original===
 “He’s a rogue and a rapscallion and the inemy of mankind!” tundered Father Cassidy.
 “Prove he’s a rogue!” cries the King, slapping one hand on the other; “and why shouldn’t he be the inemy of mankind? What has mankind iver done for him except to lay the blame of every mane, cowardly thrick of its own on his chowlders. Wasn’t it on their account he was put inside of the swine and dhrove into the say? Wasn’t it bekase of them he spint sivin days and sivin nights in the belly of a whale, wasn’t it﻿—”
 “Stop there, now!” says Father Cassidy, pinting his finger; “hould where you are﻿—that was Jonah.”
 ===Chinese===
-「他是个恶棍，是无赖，是全人类的仇敌！」卡西迪神父雷霆大怒。
+“他是个恶棍，是无赖，是全人类的仇敌！”卡西迪神父雷霆大怒。
 
-「拿出证据来，证明他是恶棍！」王嚷着，一只手拍着另一只手；「再说，他就是人类的仇敌，又有什么不应该？人类几时为他做过一件好事？不过是把自己干下的每一件下作、怯懦的勾当，统统栽到他肩膀上罢了。当年不是为了那些人，他才被赶进猪身里、轰下大海的吗？不是为了他们，他才在鲸鱼肚子里熬了七天七夜吗，是不是——」
+“拿出证据来，证明他是恶棍！”国王嚷着，一只手拍着另一只手；“再说，他就是人类的仇敌，又有什么不应该？人类几时为他做过一件好事？不过是把自己干下的每一件下作、怯懦的勾当，统统栽到他肩膀上罢了。当年不是为了那些人，他才被赶进猪身里、轰下大海的吗？不是为了他们，他才在鲸鱼肚子里熬了七天七夜吗，是不是——”
 
-「打住，打住！」卡西迪神父伸手指着他说；「你可站稳了——那是约拿。」
+“打住，打住！”卡西迪神父伸手指着他说；“你可站稳了——那是约拿。”
 
 ===Original===
 “You’re working meracles to make me forget!” shouted the King.
 “I’m not!” cried the priest, “and what’s more, if you’ll agree not to use charms of the black art to help yourself, I’ll promise not to work meracles agin you.”
 “Done! I’ll agree,” says the King, “and with that bargain I’ll go on first, and I’ll prove that mankind is the inemy of Sattin.”
 ===Chinese===
-「你这是在显奇迹，好让我忘记！」王吼道。
+“你这是在显奇迹，好让我忘记！”国王吼道。
 
-「我才没有！」神父嚷道，「再者说，你要是答应不使黑魔法的邪术帮自己，我也保证不显奇迹跟你作对。」
+“我才没有！”神父嚷道，“再者说，你要是答应不使黑魔法的邪术帮自己，我也保证不显奇迹跟你作对。”
 
-「成交！我答应，」王说，「按这个约定，我先来，我要证明，人类才是撒旦的仇敌。」
+“成交！我答应，”国王说，“按这个约定，我先来，我要证明，人类才是撒旦的仇敌。”
 
 ===Original===
 “Who begun the inmity?” intherrupted his Riverence; “who started in be tempting our first parents?”
 “Not wishing to make little of a man’s relaytions in his own house or to his own face, but your first parents were a poor lot,” said the King. “Didn’t your first parent turn quane’s evidence agin his own wife? Answer me that!”
 “Undher the sarcumstances, would ye have him tell a lie whin he was asked?” says the priest right back.
 ===Chinese===
-「那仇是谁先结下的？」神父大人插话；「是谁一开始就去诱惑我们人类的始祖？」
+“那仇是谁先结下的？”神父大人插话；“是谁一开始就去诱惑我们人类的始祖？”
 
-「倒不是想当着面、在人家自己屋里贬低人家的亲眷，可你们那对始祖实在不怎么样，」王说。「你们那位始祖，不是临了倒戈、出面指证自个儿的老婆吗？回答我！」
+“倒不是想当着面、在人家自己屋里贬低人家的亲眷，可你们那对始祖实在不怎么样，”国王说。“你们那位始祖，不是临了倒戈、出面指证自个儿的老婆吗？回答我！”
 
-「在那样的情势下，人家问上门来，难道要他说谎吗？」神父当场顶了回去。
+“在那样的情势下，人家问上门来，难道要他说谎吗？”神父当场顶了回去。
 
 ===Original===
 Well, the argyment got hotter and hotter until Darby’s mind was in splinthers. Sometimes he sided with Ould Nick, sometimes he was agin him. Half of what they said he didn’t undherstand. They talked Tayology, Conchology, and Distrology, they hammered aich other with Jayography, Orthography, and Misnography, they welted aich other with Hylosophy, Philosophy, and Thrimosophy. They bounced up and down in their sates, they shouted and got purple in the face. But every argyment brought out another nearly as good and twict as loud.
@@ -1617,7 +1615,7 @@ Darby, looking from one to the other of them for help to undherstand the thrayme
 ===Chinese===
 好家伙，这场论战越烧越旺，达比的脑子成了满地碎片。他一会儿向着老尼克，一会儿又反对老尼克。他们说的话他一多半听不懂。两人大谈神学、贝类学、星命学，又拿地理学、正字学、讹字学互相抡锤，再拿玄智学、哲学、精妙学互相抽鞭。他们在座位上蹦上蹦下，吼得脸红脖子紫。可每抛出一个论点，对方就回敬一个几乎同样精彩、嗓门却大出一倍的论点。
 
-这期间，王的随从们或蹲在高处，或趴在桌上，一动不动，活像一群画了绿斗篷、棕帽子的木头小偶像。
+这期间，国王的随从们或蹲在高处，或趴在桌上，一动不动，活像一群画了绿斗篷、棕帽子的木头小偶像。
 
 达比左看看、右看看，指望这些小人帮着消化这场天大的论战，只觉得脑子越来越木。到后来，它像沙默斯·弗里（Shamus Free）家的驴一样犯了犟，任凭他怎么赶，就是一步也不肯跟着两位大英雄往前挪。末了它干脆掉转屁股，一路小跑回莫里西太太的守灵夜去了。
 
@@ -1626,9 +1624,9 @@ Now, thin, the thought that came into Darby’s head as he sat there ferninst Fa
 “The two wisest persons in Ireland are this minute shouting and disputing before me own turf fire. If I ax them those questions, I’ll be wiser than Maurteen Cavanaugh, the schoolmaster, an’ twict as wise as any other man in this parish. I’ll do it,” he says to himself.
 He raised the tongs and struck them so loud and quick against the hearth that the two daybaters stopped short in their talk to look at him.
 ===Chinese===
-于是，达比坐在那儿、对着卡西迪神父和王两位，脑子里冒出来的是这样一个念头：
+于是，达比坐在那儿、对着卡西迪神父和国王两位，脑子里冒出来的是这样一个念头：
 
-「全爱尔兰最有学问的两个人，这会儿正在我家泥炭火前头嚷嚷争辩。我要是把那些问题问出来，我就比校长莫尔廷·卡瓦纳还聪明，比本堂区随便哪个男人聪明一倍。就这么办。」他暗自拿定主意。
+“全爱尔兰最有学问的两个人，这会儿正在我家泥炭火前头嚷嚷争辩。我要是把那些问题问出来，我就比校长莫尔廷·卡瓦纳还聪明，比本堂区随便哪个男人聪明一倍。就这么办。”他暗自拿定主意。
 
 他抄起火钳，叮叮当当连着往炉台上磕，磕得又急又响，两位辩手说到半截都停了口，一齐看他。
 
@@ -1637,11 +1635,11 @@ He raised the tongs and struck them so loud and quick against the hearth that th
 At that a surprising thing happened. Brian Connors and Father Cassidy, aich striving to speak first, answered in the same breath and gave the same name.
 “Dan’le O’Connell,” says they.
 ===Chinese===
-「告诉我，」他说——「别吵了，告诉我，古往今来谁是最伟大的人？」他说。
+“告诉我，”他说——“别吵了，告诉我，古往今来谁是最伟大的人？”他说。
 
 这一下，怪事出现了。布莱恩·康纳斯和卡西迪神父抢着开口，异口同声，说出了同一个名字。
 
-「丹尼尔·奥康内尔（Dan'le O'Connell）。」两人说。
+“丹尼尔·奥康内尔（Dan'le O'Connell）。”两人说。
 
 ===Original===
 There was at that the instant’s silence an’ stillness which follys a great explosion of gunpowdher.
@@ -1650,9 +1648,9 @@ Thin every subject of the King started to his feet.
 ===Chinese===
 紧接着，屋里静了那么一瞬，就像一大桶火药炸过之后的那一瞬。
 
-随后，王的每一个臣民都腾地站了起来。
+随后，国王的每一个臣民都腾地站了起来。
 
-「为丹尼尔·奥康内尔欢呼三声！」小个子罗德里克·杜（Roderick Dhue）喊道。每一顶棕帽子都抡上了半空。「好哇！好哇！好——哇！」欢呼声响成一片。
+“为丹尼尔·奥康内尔欢呼三声！”小个子罗德里克·杜（Roderick Dhue）喊道。每一顶棕帽子都抡上了半空。“好哇！好哇！好——哇！”欢呼声响成一片。
 
 ===Original===
 His Riverence and the fairy-chief turned sharp about and stared at each other, delighted and wondhering.
@@ -1661,51 +1659,51 @@ Agin the two spoke together. “Tom Moore,” says they. The King rubbed his han
 ===Chinese===
 神父大人和精灵头领霍地转过脸，你望我、我望你，又惊又喜。
 
-达比又磕响火钳。「最伟大的诗人是谁？」他说。
+达比又磕响火钳。“最伟大的诗人是谁？”他说。
 
-两人又不约而同开了腔。「汤姆·穆尔（Tom Moore）。」他们说。王搓着双手，喜滋滋地斜眼看了看神父。达比瞧见一抹友善的光，正悄悄爬进卡西迪神父那双棕眼睛里。碗柜隔板上的好人们中间，掀起了一阵大兴奋。
+两人又不约而同开了腔。“汤姆·穆尔（Tom Moore）。”他们说。国王搓着双手，喜滋滋地斜眼看了看神父。达比瞧见一抹友善的光，正悄悄爬进卡西迪神父那双棕眼睛里。碗柜隔板上的好人们中间，掀起了一阵大兴奋。
 
 ===Original===
 On the table little Nial, the wise, was thrying to start three cheers for Father Cassidy, when Darby said agin: “Who was the greatest warrior?” he says.
 The kitchen grew still as death, aich of the two hayros waiting for the other.
 The King spoke first. “Brian Boru,” says he.
 ===Chinese===
-桌上，聪明的小尼尔（Nial）正想领着大伙给卡西迪神父欢呼三声，达比又开腔了：「最伟大的武士是谁？」他说。
+桌上，聪明的小尼尔（Nial）正想领着大伙给卡西迪神父欢呼三声，达比又开腔了：“最伟大的武士是谁？”他说。
 
 厨房里静得像死了一样，两位大英雄各憋着一口气，等对方先说。
 
-王先开的口。「布莱恩·博鲁（Brian Boru）。」他说。
+国王先开的口。“布莱恩·博鲁（Brian Boru）。”他说。
 
 ===Original===
 “No,” says Father Cassidy, half laughing; “Owen Roe O’Nale.”
 Phadrig Oge jumped from the churn. “Owen Roe forever! I always said it!” cries he. “Look at this man, boys,” he says, pinting up to the priest. “There’s the making of the foinest bishop in Ireland!”
 “The divil a much differ betwixt Owen Roe an’ Brian Boru! ’Tis one of them two, an’ I don’t care which!” says the King.
 ===Chinese===
-「不对，」卡西迪神父半带笑地说；「是欧文·罗·奥尼尔（Owen Roe O'Nale）。」
+“不对，”卡西迪神父半带笑地说；“是欧文·罗·奥尼尔（Owen Roe O'Nale）。”
 
-帕德里格·奥格从搅奶桶上蹦了起来。「欧文·罗万岁！我早就这么说！」他嚷道。「小伙子们，瞧瞧这位，」他抬手指着神父。「他有料，能当全爱尔兰顶出色的主教！」
+帕德里格·奥格从搅奶桶上蹦了起来。“欧文·罗万岁！我早就这么说！”他嚷道。“小伙子们，瞧瞧这位，”他抬手指着神父。“他有料，能当全爱尔兰顶出色的主教！”
 
-「欧文·罗和布莱恩·博鲁也差不到哪儿去！横竖是这两位里的一位，是哪位我都不在乎！」王说。
+“欧文·罗和布莱恩·博鲁也差不到哪儿去！横竖是这两位里的一位，是哪位我都不在乎！”国王说。
 
 ===Original===
 The priest and the King sank back in their chairs, eyeing aich other with admayration.
 Darby powered something out of a jug into three brown stone noggins, and then turned hot wather from the kittle, on top of that agin.
 Says the King to the clargyman, “You’re the cleverest and the knowingest man I’ve met in five thousand years. That joult you gave me about Jonah was a terror!”
 ===Chinese===
-神父和王各自靠回椅背，满眼倾慕地打量着对方。
+神父和国王各自靠回椅背，满眼倾慕地打量着对方。
 
 达比从瓦罐里往三只棕色石头小圆杯里各倒了些东西，接着又照原样把壶里的热水兑了上去。
 
-王对神父说：「五千年了，你是我碰见的顶聪明、顶有学问的人。你拿约拿将我那一军，真是厉害！」
+国王对神父说：“五千年了，你是我碰见的顶聪明、顶有学问的人。你拿约拿将我那一军，真是厉害！”
 
 ===Original===
 “I never saw your ayquil! If we could only send you to Parliament, you’d free Ireland!” says Father Cassidy. “To think,” says he, “that once I used to believe there was no such thing as fairies!”
 “That was bekase you were shuperstitious,” says the King. “Everyone is so, more or less. I am meself﻿—a little,” says he.
 Darby was stirrin’ spoons in the three steaming noggins and Father Cassidy was looking throubled.
 ===Chinese===
-「我从没见过能跟你比的！要是能送你进国会，你准能解放爱尔兰！」卡西迪神父说。「想想看，」他说，「我从前居然认为世上根本没有精灵这回事！」
+“我从没见过能跟你比的！要是能送你进国会，你准能解放爱尔兰！”卡西迪神父说。“想想看，”他说，“我从前居然认为世上根本没有精灵这回事！”
 
-「那是因为你迷信，」王说。「人人都多少迷信点儿。我自己也是——迷信那么一丁点儿。」他说。
+“那是因为你迷信，”国王说。“人人都多少迷信点儿。我自己也是——迷信那么一丁点儿。”他说。
 
 达比往三只冒着热气的小圆杯里搅着勺子，卡西迪神父却面带愁容。
 
@@ -1716,9 +1714,9 @@ His Riverence took a bowl of the punch, for daycency’s sake, and stood quiet a
 ===Chinese===
 要是教民们瞧见他正跟一个小老头异教徒——老尼克的朋友——对饮潘趣酒，会怎么说呢？
 
-「祝你健康！」王举杯说。
+“祝你健康！”国王举杯说。
 
-神父大人看在体面的份上，也端起一碗潘趣酒，静立了片刻。末了他说：「愿你幸福，愿你蒙宽恕，愿我心里的怜悯一路伴着你！」说着，把小圆杯举到唇边。
+神父大人看在体面的份上，也端起一碗潘趣酒，静立了片刻。末了他说：“愿你幸福，愿你蒙宽恕，愿我心里的怜悯一路伴着你！”说着，把小圆杯举到唇边。
 
 ===Original===
 He dhrained the cup thoughtful and solemn, for he didn’t know rightly whether ’twas a vaynial sin or a mortial sin he’d committed by the bad example he was giving Darby.
@@ -1727,7 +1725,7 @@ He turned agin when his hand was on the doorknob, and was going to say something
 ===Chinese===
 他思虑重重、神情庄重地干掉了那杯酒，因为他还拿不准：自己给达比树了这个坏榜样，犯下的到底是可恕的小罪还是不可恕的大罪。
 
-「真希望能为你们做点什么，」他披上斗篷说，「可我拿得出手的，只有怜悯和好心头的祝愿！」
+“真希望能为你们做点什么，”他披上斗篷说，“可我拿得出手的，只有怜悯和好心头的祝愿！”
 
 手搭上门把那会儿他又回过头，还想再说句什么，可话到心头又变了卦，径直出门，走到达比牵马的地方。
 
@@ -1736,18 +1734,18 @@ Manewhile, the Little People were consultin’ eager in a knot beside the firepl
 “Wait a minute!” the fairy says. “There’s somethin’ important your Riverence should know about,” he says. “There’s two speckled hins that sthrayed away from your own door over to the black pond, an’ they’ve been there this twelvemonth. I’m loathe to say it, but in yer own mind your honour a‑ccused Bothered Bill Donahue, the tinker, with takin’ thim. Well, they’ve raised two great clutches of chickens an’ they’re all yours. We thought we’d tell ye,” he says.
 “An’ last Chewsday night Nancy Burke bate her husband Dicky for being ’toxicated. I think she bate him too scan’lous,” says little Nial, the fiddler, comin’ out. “An’ Dicky is too proud to complain of her to your honour. He says ’twould be makin’ a kind of informer out of himself. But maybe she’ll bate him agin, so I thought to mintion it,” he says. With that Phadrig Oge broke in from where he stood on the thrashol’:
 ===Chinese===
-这当口，小人儿们正围成一小堆，在炉边急急地商量着什么，后来王挤出人堆，跟着卡西迪神父出了门。
+这当口，小人儿们正围成一小堆，在炉边急急地商量着什么，后来国王挤出人堆，跟着卡西迪神父出了门。
 
-「且慢！」精灵说。「有件要紧事，神父大人您该知道，」他说。「有两只花斑母鸡，从您家门口走失，跑到黑水塘那边去了，这都一年了。我不大好意思开口，可您心里其实一直怪罪着补锅匠聋子比尔·多纳休（Bothered Bill Donahue），说是他偷的。告诉您吧，它们都孵出两大窝小鸡了，全归您。我们琢磨着总得跟您说一声。」他说。
+“且慢！”精灵说。“有件要紧事，神父大人您该知道，”他说。“有两只花斑母鸡，从您家门口走失，跑到黑水塘那边去了，这都一年了。我不大好意思开口，可您心里其实一直怪罪着补锅匠聋子比尔·多纳休（Bothered Bill Donahue），说是他偷的。告诉您吧，它们都孵出两大窝小鸡了，全归您。我们琢磨着总得跟您说一声。”他说。
 
-「还有，上星期二夜里，南希·伯克（Nancy Burke）又打了她男人迪基（Dicky），因为他喝得烂醉。要我说，她打得太狠了点儿，」拉小提琴的小尼尔边说边走出来。「迪基又太好面子，不肯到您跟前告她的状。他说那等于把自己变成告密的探子。不过她往后兴许还要打，所以我寻思着提一句。」他说。话音未落，帕德里格·奥格在门槛上插了嘴：
+“还有，上星期二夜里，南希·伯克（Nancy Burke）又打了她男人迪基（Dicky），因为他喝得烂醉。要我说，她打得太狠了点儿，”拉小提琴的小尼尔边说边走出来。“迪基又太好面子，不肯到您跟前告她的状。他说那等于把自己变成告密的探子。不过她往后兴许还要打，所以我寻思着提一句。”他说。话音未落，帕德里格·奥格在门槛上插了嘴：
 
 ===Original===
 “Tom Healy’s family, up the mountainy way, is all down with the faver; they have no one to send worrud!” cried Phadrig; “your honour ought to know about it,” he says.
 Be this time the Good People were all outside, crowded about the horse, an’ aich one excited, shouting up some friendly informaytion.
 Father Cassidy, from Terror’s back, sat smilin’ down kind, first on this one, then on that, an’ then on the other.
 ===Chinese===
-「山那边高坡上，汤姆·希利（Tom Healy）一家子全叫热病放倒了；他们连个传口信的人都派不出！」帕德里格喊道；「您老人家应该知道这事儿。」他说。
+“山那边高坡上，汤姆·希利（Tom Healy）一家子全叫热病放倒了；他们连个传口信的人都派不出！”帕德里格喊道；“您老人家应该知道这事儿。”他说。
 
 到这会儿，好人们全出来了，围着马挤作一团，个个兴冲冲地朝上喊着自己知道的好消息。
 
@@ -1758,22 +1756,22 @@ Father Cassidy, from Terror’s back, sat smilin’ down kind, first on this one
 Well, the fairies were splittin’ with laughter as he spoke.
 “No one stole thim at all,” says Shaun Rhue, the tears of merriment rollin’ down his face. “The disraymemberin’ woman only aymagins she counted thim at Mrs. McGee’s an’ felt thim at Mrs. Donovan’s. She was only thinkin’ about the money at thim places, an’ that’s how she got the ideeh. She hid the shillin’s in the blue taypot with the broken spout, that stands in the left-han’ corner of the mayhogany dhresser, an’ thin forgot it entirely,” he says.
 ===Chinese===
-「哎呀呀！」他说，「你们这些心肠热乎的小东西！这五分钟里我听到的本堂区的新闻，比我一年打探到的还多。不过有一件事，我顶想弄个水落石出。兴许你们能告诉我，」他说，「前年圣诞节前，咱们堂区里那桩离奇的案子，是谁作的？是谁偷了弗劳利老太太（Mrs. Frawley）那六先令？她在麦吉太太（Mrs. McGee）家还数过一遍，到了多诺万太太（Mrs. Donovan）家还隔兜摸着来着；教堂门口人挤人，蹭了她一下，打那以后钱就没影了。」他说。
+“哎呀呀！”他说，“你们这些心肠热乎的小东西！这五分钟里我听到的本堂区的新闻，比我一年打探到的还多。不过有一件事，我顶想弄个水落石出。兴许你们能告诉我，”他说，“前年圣诞节前，咱们堂区里那桩离奇的案子，是谁作的？是谁偷了弗劳利老太太（Mrs. Frawley）那六先令？她在麦吉太太（Mrs. McGee）家还数过一遍，到了多诺万太太（Mrs. Donovan）家还隔兜摸着来着；教堂门口人挤人，蹭了她一下，打那以后钱就没影了。”他说。
 
 好嘛，他这么一讲，精灵们个个笑得开了花。
 
-「压根儿没人偷，」肖恩·鲁说，笑出来的泪珠顺着脸往下滚。「那位忘性大的太太，不过是一厢情愿，觉得自己在麦吉太太家数过、在多诺万太太家摸过。她只是在那两处惦记着那笔钱，惦记出这个念头来。那六先令，她自己藏进了那只断嘴儿的蓝茶壶，就立在红木碗柜左手那个角上，藏完就忘了个一干二净。」他说。
+“压根儿没人偷，”肖恩·鲁说，笑出来的泪珠顺着脸往下滚。“那位忘性大的太太，不过是一厢情愿，觉得自己在麦吉太太家数过、在多诺万太太家摸过。她只是在那两处惦记着那笔钱，惦记出这个念头来。那六先令，她自己藏进了那只断嘴儿的蓝茶壶，就立在红木碗柜左手那个角上，藏完就忘了个一干二净。”他说。
 
 ===Original===
 “Well, look at that, now,” says the priest, “an’ all the turmile there’s been about that same six shillin’s, an’ she afther hidin’ them in the taypot herself. Now isn’t there something I can do in rayturn for all your kindness?” he says.
 “There’s one thing,” says King Brian Connors, lookin’ a good dale confuged. “If your Riverence could just as well﻿—if it’d be no positive inconvaynience﻿—we’d like mightilly for ye not to be singin’ pious hymns as you go riding along the highway afther dark. If you’d sing ballads, now, or Tom Moore’s melodies. You mane no harrum, of course, as it is, but last week you broke up a dance we were having at Murray’s rath, an’ Saturday night you put a scatther on a crowd of us as we were coming by McGrath’s meadow,” he says, anxious.
 ’Twas a quare bargain for a clargyman to make, an’ faix it wint agin his conscience, but he hadn’t the heart to rayfuse. So he bint down an’ shook the King’s hand. “I promise,” he says.
 ===Chinese===
-「嘿，瞧瞧这事儿闹的，」神父说，「为那六先令，折腾出多大的风浪，敢情是她自己藏进茶壶里的。如今，你们这么热心肠，我总该能回报点儿什么吧？」他说。
+“嘿，瞧瞧这事儿闹的，”神父说，“为那六先令，折腾出多大的风浪，敢情是她自己藏进茶壶里的。如今，你们这么热心肠，我总该能回报点儿什么吧？”他说。
 
-「还真有一件，」布莱恩·康纳斯王说，神色相当局促。「神父大人要是方便——要是不算太添麻烦的话——我们万分恳求您，天黑以后沿大路骑马的时候，别再唱敬神的圣歌了。您改唱民谣也好啊，或者汤姆·穆尔的情歌。当然，您本意没有一点儿坏心，可上礼拜，您把我们家在默里家仙堡上的舞会搅散了；礼拜六夜里，我们一伙人打麦格拉斯家草地经过，又叫您冲得七零八落。」他说，一脸的不安。
+“还真有一件，”布莱恩·康纳斯王说，神色相当局促。“神父大人要是方便——要是不算太添麻烦的话——我们万分恳求您，天黑以后沿大路骑马的时候，别再唱敬神的圣歌了。您改唱民谣也好啊，或者汤姆·穆尔的情歌。当然，您本意没有一点儿坏心，可上礼拜，您把我们在默里家仙堡上的舞会搅散了；礼拜六夜里，我们一伙人打麦格拉斯家草地经过，又叫您冲得七零八落。”他说，一脸的不安。
 
-让一位神父应下这样的约定，实在是桩怪买卖，说真的，也违背他的良心，可他实在不忍心回绝。于是他弯下腰，握了握王的手。「我答应。」他说。
+让一位神父应下这样的约定，实在是桩怪买卖，说真的，也违背他的良心，可他实在不忍心回绝。于是他弯下腰，握了握国王的手。“我答应。”他说。
 
 ===Original===
 A wild, shrill cheer broke from the throng of Little People.
@@ -1782,11 +1780,9 @@ A wild, shrill cheer broke from the throng of Little People.
 ===Chinese===
 小人儿们的人群里爆出一阵尖利狂热的欢呼。
 
-「现在我要回家啦，留下你们安安生生，」卡西迪神父抓起缰绳说。「我来的时候是你们的对头，如今我皈依了。我要作为你们的朋友回去。」他说。
+“现在我要回家啦，留下你们安安生生，”卡西迪神父抓起缰绳说。“我来的时候是你们的对头，如今我皈依了。我要作为你们的朋友回去。”他说。
 
-「您可不能一个人回家，我们护送您！」帕德里格·奥格喊道。
-
----
+“您可不能一个人回家，我们护送您！”帕德里格·奥格喊道。
 
 ===Original===
 Wullum Fagin, the poacher, was sneakin’ home that night about one o’clock, with a bag full of rabbits undher his arrum, whin hearing behind him the bate of horse’s hoofs and the sound of maylodious music, he jumped into the ditch and lay close within the shadow.
@@ -1803,9 +1799,9 @@ Wullum looked for the musicianers who were singing and playing the enthrancing m
 “ ’Tis the angels guarding the good man,” says Wullum.
 Sure ’twas only the Good People escorching his Riverence from Darby O’Gill’s house, and to cheer him on his way, singing the while, “Believe me, if all those endearing young charms.”
 ===Chinese===
-「是天使在护着这位好人呢。」威廉说。
+“是天使在护着这位好人呢。”威廉说。
 
-其实哪里是天使，不过是好人们把神父大人从达比·奥吉尔家护送回去，一路上给他鼓劲，还唱着歌儿：「相信我，纵然这一切动人的青春魅力……」
+其实哪里是天使，不过是好人们把神父大人从达比·奥吉尔家护送回去，一路上给他鼓劲，还唱着歌儿：“相信我，纵然这一切动人的青春魅力……”
 
 ## How the Fairies Came to Ireland / 精灵们怎样来到爱尔兰
 
@@ -1825,11 +1821,11 @@ The dismal ould mountain glowered toward his Riverence, its dark look saying, pl
 “I wondher,” says Father Cassidy to himself, looking up at the black hill, “if the Good People are fallen angels, as some do be saying.
 “Why were they banished from heaven? It must have been a great sin entirely they committed, at any rate, for at the same time they were banished the power to make a prayer was taken from them. That’s why to say a pious word to a fairy is like trowing scalding wather on him. ’Tis a hard pinnance that’s put on the poor crachures. I wisht I knew what ’twas for,” he says.
 ===Chinese===
-「你怎敢到这儿来；你怎么敢？」
+“你怎敢到这儿来；你怎么敢？”
 
-「我倒想弄明白，」卡西迪神父抬头望着黑黢黢的山，自言自语道，「好人们到底是不是堕落的天使，像有些人常说的那样。
+“我倒想弄明白，”卡西迪神父抬头望着黑黢黢的山，自言自语道，“好人们到底是不是堕落的天使，像有些人常说的那样。
 
-「他们为什么被逐出天堂？不管怎么说，他们犯下的准是一桩天大的罪，因为被逐出天堂的同时，连祷告的本事也给夺走了。所以才说，对精灵念一句敬神的话，就跟朝他泼滚水一样。这苦罚加在这群可怜虫身上，也真是够重的。我倒想知道这到底是为了什么。」他说。
+“他们为什么被逐出天堂？不管怎么说，他们犯下的准是一桩天大的罪，因为被逐出天堂的同时，连祷告的本事也给夺走了。所以才说，对精灵念一句敬神的话，就跟朝他泼滚水一样。这苦罚加在这群可怜虫身上，也真是够重的。我倒想知道这到底是为了什么。”他说。
 
 ===Original===
 He was goin’ on pondherin’ in that way, while Terror was picking his steps, narvous, among the stones of the road, whin suddenly a frowning, ugly rock seemed to jump up and stand ferninst them at a turn of the path.
@@ -1847,7 +1843,7 @@ In a second the priest had leaped to the ground and picked up the horseshoe.
 The horse, for answer, raiched down an’ touched with his soft nose the priest’s cheek; but the good man looked rayproachful into the big brown eyes that turned sorrowful to his own.
 With the shoe in his hand the priest was standin’ fretting and helpless on the lonesome hillside, wondhering what he’d do at all at all, whin a sudden voice spoke up from somewhere near Terror’s knees.
 ===Chinese===
-「哎呀呀！哎呀呀！」他托起那只瘸蹄子说，「你这是何苦呢，小乖乖？到铁匠铺有五英里，回你那暖和的马棚有七英里哪。」
+“哎呀呀！哎呀呀！”他托起那只瘸蹄子说，“你这是何苦呢，小乖乖？到铁匠铺有五英里，回你那暖和的马棚有七英里哪。”
 
 那马儿算是回答，伸下软软的鼻子碰了碰神父的脸颊；可好人儿对着那双转过来看他、满含悲伤的大棕眼睛，目光里带着嗔怪。
 
@@ -1858,31 +1854,31 @@ With the shoe in his hand the priest was standin’ fretting and helpless on the
 Looking down, Father Cassidy saw a little cloaked figure, and caught the glint of a goold crown. ’Twas Brian Connors, the King of the Fairies, himself, that was in it.
 His words had so friendly a ring in them that the clargyman smiled in answering, “Why, thin, good fortune to you, King Brian Connors,” says the good man, “an’ save you kindly. What wind brought you here?” he says.
 ===Chinese===
-「神父大人，晚上好啊，」那声音说，「您走了霉运，我很过意不去。」那声音道。
+“神父大人，晚上好啊，”那声音说，“您走了霉运，我很过意不去。”那声音道。
 
 卡西迪神父往下一看，只见一个披斗篷的小人影，还瞥见金冠一闪。来的不是别人，正是布莱恩·康纳斯（Brian Connors），精灵们的王，他本人。
 
-他话音里透着这样一股亲热劲儿，神父笑眯眯地答道：「哟，那也祝您走运，布莱恩·康纳斯王，」好人儿说，「多谢您好心关照。是什么风把您吹来的呀？」他说。
+他话音里透着这样一股亲热劲儿，神父笑眯眯地答道：“哟，那也祝您走运，布莱恩·康纳斯王，”好人儿说，“多谢您好心关照。是什么风把您吹来的呀？”他说。
 
 ===Original===
 The king spoke back free an’ pleasant. “The boys told me you were comin’ down the mountainy way, and I came up just in time to see your misfortune. I’ve sent for Shaun Rhue, our own farrier﻿—there’s no betther in Ireland; he’ll be here in a minute, so don’t worry,” says the King.
 The priest came so near saying “God bless ye,” that the king’s hair riz on his head. But Father Cassidy stopped in the nick of time, changed his coorse, an’ steered as near a blessing as he could without hurting the Master of the Good People.
 “Well, may you never hear of throuble,” he says, “till you’re wanted to its wake,” says he.
 ===Chinese===
-王也爽爽快快、和和气气地答话：「小伙子们告诉我您走山路下来，我就赶上来，正好赶上瞧见您倒了霉。我已经派人去叫肖恩·鲁（Shaun Rhue），我们自个儿的蹄铁匠——全爱尔兰再没比他好的了；他一会儿就到，您别着急。」王说。
+国王也爽爽快快、和和气气地答话：“小伙子们告诉我您走山路下来，我就赶上来，正好赶上瞧见您倒了霉。我已经派人去叫肖恩·鲁（Shaun Rhue），我们自个儿的蹄铁匠——全爱尔兰再没比他好的了；他一会儿就到，您别着急。”国王说。
 
-神父差一点儿就要说出「上帝保佑你」来，吓得王的头发都竖了起来。好在卡西迪神父话到嘴边急急收住，拐了个弯，在不伤着好人们的头领的前提下，尽量把话拐到一句祝福的边上。
+神父差一点儿就要说出“上帝保佑你”来，吓得国王的头发都竖了起来。好在卡西迪神父话到嘴边急急收住，拐了个弯，在不伤着好人们的头领的前提下，尽量把话拐到一句祝福的边上。
 
-「呃，愿你别听见祸事的音讯，」他说，「除非人家请你上它的守灵席。」他说。
+“呃，愿你别听见祸事的音讯，”他说，“除非人家请你上它的守灵席。”他说。
 
 ===Original===
 “There’s no throuble tonight at any rate,” says the king, “for while Shaun is fixing the baste we’ll sit in the shelter of that rock yonder; there we’ll light our pipes and divart our minds with pleasant discoorsin’ and wise convarsaytion.”
 While the king spoke, two green-cloaked little men were making a fire for the smith out of twigs. So quick did they work, that by the time the priest and the fairy man could walk over to the stone and sit themselves in the shelther, a thousand goold sparks were dancin’ in the wind, and the glimmer of a foine blaze fought with the darkness.
 Almost as soon, clear and purty, rang the cheerful sound of an anvil, and through the swaying shadows a dozen busy little figures were working about the horse. Some wore leather aprons and hilt up the horse’s hoof whilst Shaun fitted the red-hot shoe; others blew the bellows or piled fresh sticks on the fire; all joking, laughing, singing, or thrickin’; one couldn’t tell whether ’twas playing or workin’ they were.
 ===Chinese===
-「反正今晚没什么祸事，」王说，「趁肖恩拾掇这畜生的工夫，咱们坐到那边石头背风的地方去；点上烟斗，说些有趣的话儿、聪明的经儿，散散心。」
+“反正今晚没什么祸事，”国王说，“趁肖恩拾掇这畜生的工夫，咱们坐到那边石头背风的地方去；点上烟斗，说些有趣的话儿、聪明的经儿，散散心。”
 
-王说话的当口，两个披绿斗篷的小人已经在用树枝给铁匠生火了。他们手脚快得很，等神父和精灵走到石头跟前坐下，一千点金色的火星已随风飞舞，好大一团火光和黑暗厮杀起来。
+国王说话的当口，两个披绿斗篷的小人已经在用树枝给铁匠生火了。他们手脚快得很，等神父和精灵走到石头跟前坐下，一千点金色的火星已随风飞舞，好大一团火光和黑暗厮杀起来。
 
 差不多同时，铁砧上叮叮当当的脆响清亮亮地传开来，晃动的影子中间，十来个忙忙碌碌的小身影围着马儿转。有的系着皮围裙，高高抬起马蹄，好让肖恩钉那只烧红的马掌；有的拉风箱，有的往火里添柴；个个都在逗笑、唱歌、闹腾；叫人分不清他们到底是在玩儿还是在干活。
 
@@ -1895,95 +1891,95 @@ The king then tould how at a great hunting meet, whin three magisthrates an’ t
 
 卡西迪神父讲了一件事：内德·布莱兹（Ned Blaze）那匹跳障碍赛的马报名去赛康尼马拉杯，临到最后一刻发现内德不敢在它身上下注，这马觉得主人不信任自己，羞得心口像扎了刀，一个甩身把骑师摔下来，跳过院墙，昂着头一路跑回了家。
 
-王接着讲，有一回大型围猎，三位治安官和两位税务大员都在猎队里，斯基伯贝格狗群的领头狗、那个天下第一贼「记住爱琳」（Let-Erin-Raymimber），放着狐狸不追，倒带着整队人马翻过大山，直奔帕特里克·麦卡弗里（Patrick McCaffrey）家的私酿坊去了。打那以后，整整两个礼拜，全乡的人都渴得嗓子冒烟。
+国王接着讲，有一回大型围猎，三位治安官和两位税务大员都在猎队里，斯基伯贝格狗群的领头狗、那个天下第一贼“记住爱琳”（Let-Erin-Raymimber），放着狐狸不追，倒带着整队人马翻过大山，直奔帕特里克·麦卡弗里（Patrick McCaffrey）家的私酿坊去了。打那以后，整整两个礼拜，全乡的人都渴得嗓子冒烟。
 
 ===Original===
 Their talk in that way dhrifted from one pleasant subject to another, till Father Cassidy, the sly man, says aisy ’an’ careless “I’ve been tould,” says he, “that before the Good People were banished from heaven yez were all angels,” he says.
 The king blew a long thin cloud from betwixt his lips, felt his whuskers thoughtful for a minute, and said:
 “No,” he says, “we were not exactly what you might call angels. A rale angel is taller nor your chapel.”
 ===Chinese===
-两人这样从一个有趣的话题聊到另一个有趣的话题，后来卡西迪神父这个老机灵便轻描淡写、漫不经心地说：「我听人讲过，」他说，「好人们被逐出天堂以前，你们原本个个都是天使。」他说。
+两人这样从一个有趣的话题聊到另一个有趣的话题，后来卡西迪神父这个老机灵便轻描淡写、漫不经心地说：“我听人讲过，”他说，“好人们被逐出天堂以前，你们原本个个都是天使。”他说。
 
-王从嘴唇缝里吐出一道又细又长的烟，若有所思地捋了一分钟胡子，说道：
+国王从嘴唇缝里吐出一道又细又长的烟，若有所思地捋了一分钟胡子，说道：
 
-「不是，」他说，「我们还不完全是你们所说的那种天使。一个真正的天使，比你们那座教堂还要高。」
+“不是，”他说，“我们还不完全是你们所说的那种天使。一个真正的天使，比你们那座教堂还要高。”
 
 ===Original===
 “Will you tell me what they’re like?” axed Father Cassidy, very curious.
 “I’ll give you an idee be comparison what they’re like,” the king says. “They’re not like a chapel, and they’re not like a three, an’ they’re not like the ocean,” says he. “They’re different from a goint﻿—a great dale different﻿—and they’re dissembler to an aygle; in fact you’d not mistake one of them for anything you’d ever seen before in your whole life. Now you have a purty good ideeah what they’re like,” says he.
 “While I think of it,” says the fairy man, a vexed frown wrinkling over his forehead, “there’s three young bachelors in your own parish that have a foolish habit of callin’ their colleens angels whin they’s not the laste likeness﻿—not the laste. If I were you, I’d preach ag’in it,” says he.
 ===Chinese===
-「那您能给我讲讲他们长什么样吗？」卡西迪神父问，好奇得很。
+“那您能给我讲讲他们长什么样吗？”卡西迪神父问，好奇得很。
 
-「我打个比方，你就知道他们像什么了，」王说。「他们不像教堂，不像大树，也不像大海，」他说。「他们跟巨人不一样——大大地不一样——跟老鹰也拉不上边；反正你这辈子见过的东西，哪一样你都不会把他们认错。这下子，他们长什么样，你心里有个八九不离十的谱儿了。」他说。
+“我打个比方，你就知道他们像什么了，”国王说。“他们不像教堂，不像大树，也不像大海，”他说。“他们跟巨人不一样——大大地不一样——跟老鹰也拉不上边；反正你这辈子见过的东西，哪一样你都不会把他们认错。这下子，他们长什么样，你心里有个八九不离十的谱儿了。”他说。
 
-「对了，趁我想起来，」精灵说，恼怒的皱纹在额头上拧成疙瘩，「你们堂区里有三个年轻光棍，有个蠢习惯，管他们的姑娘叫天使，其实一点儿都不像——半点儿都不像。我要是你，就登台讲道，训训这个。」他说。
+“对了，趁我想起来，”精灵说，恼怒的皱纹在额头上拧成疙瘩，“你们堂区里有三个年轻光棍，有个蠢习惯，管他们的姑娘叫天使，其实一点儿都不像——半点儿都不像。我要是你，就登台讲道，训训这个。”他说。
 
 ===Original===
 “Oh, I dunno about that!” says Father Cassidy, fitting a live coal on his pipe. “The crachures must say thim things. If a young bachelor only talks sensible to a sensible colleen he has a good chanst to stay a bachelor. An thin ag’in, a gossoon who’ll talk to his sweetheart about the size of the petatie crop’ll maybe bate her whin they’re both married. But this has nothing to do with your historical obserwaytions. Go on, King,” he says.
 “Well, I hate foolishness, wherever it is,” says the fairy. “Howsumever, as I was saying, up there in heaven they called us the Little People,” he says; “millions of us flocked together, and I was the King of them all. We were happy with one another as birds of the same nest, till the ruction came on betwixt the black and the white angels.
 “How it all started I never rightly knew, nor wouldn’t ask for fear of getting implicayted. I bade all the Little People keep to themselves thin, because we had plenty of friends in both parties, and wanted throuble with nayther of them.
 ===Chinese===
-「哟，这我可不赞成！」卡西迪神父说着，夹了块火炭点烟斗。「可怜人儿总得说说这种话呀。一个年轻光棍要是光跟懂事的姑娘说正经话，那他八成要打一辈子光棍。再说，哪个愣小子要是净跟心上人念叨土豆收成多大，将来成了亲，没准儿还要打老婆呢。不过这话跟您那些高见没什么相干。您接着讲，王。」他说。
+“哟，这我可不赞成！”卡西迪神父说着，夹了块火炭点烟斗。“可怜人儿总得说说这种话呀。一个年轻光棍要是光跟懂事的姑娘说正经话，那他八成要打一辈子光棍。再说，哪个愣小子要是净跟心上人念叨土豆收成多大，将来成了亲，没准儿还要打老婆呢。不过这话跟您那些高见没什么相干。您接着讲，国王。”他说。
 
-「哎，蠢话蠢事，不论出在哪儿我都看不惯，」精灵说。「不过，正像我方才讲的，在天堂那会儿，人家管我们叫小人儿们，」他说；「我们几百万人聚成一群，我就是他们大伙儿的王。我们彼此处得像一窝鸟儿一样快活，直到黑天使和白天使之间闹起那场大乱子。
+“哎，蠢话蠢事，不论出在哪儿我都看不惯，”精灵说。“不过，正像我方才讲的，在天堂那会儿，人家管我们叫小人儿们，”他说；“我们几百万人聚成一群，我就是他们大伙儿的王。我们彼此处得像一窝鸟儿一样快活，直到黑天使和白天使之间闹起那场大乱子。
 
-「这祸事到底怎么起的头，我从没真正弄清楚过，也不敢去问，生怕把自己牵扯进去。当时我就吩咐所有小人儿们都别掺和，因为我们两边都有不少朋友，哪一边的麻烦都不想要。
+“这祸事到底怎么起的头，我从没真正弄清楚过，也不敢去问，生怕把自己牵扯进去。当时我就吩咐所有小人儿们都别掺和，因为我们两边都有不少朋友，哪一边的麻烦都不想要。
 
 ===Original===
 “I knew ould Nick well; a civiler, pleasanter spoken sowl you couldn’t wish to meet﻿—a little too sweet in his ways, maybe. He gave a thousand favors and civilities to my subjects, and now that he’s down, the devil a word I’ll say agin him.”
 “I’m agin him,” says Father Cassidy, looking very stern; “I’m agin him an’ all his pumps an’ worruks. I’ll go bail that in the ind he hurt yez more than he helped yez.”
 “Only one thing I blame him for,” says the king; “he sajooced from the Little People my comrade and best friend, one Thaddeus Flynn be name. And the way that it was, was this. Thaddeus was a warmhearted little man, but monsthrous high-spirited as well as quick-tempered. I can shut me eyes now, and in me mind see him thripping along, his head bent, his pipe in his mouth, his hands behind his back. He never wore a waistcoat, but kept always his green body-coat buttoned. A tall caubeen was set on the back of his head, with a sprig of green shamrock in the band. There was a thin rim of black whiskers undher his chin.”
 ===Chinese===
-「老尼克（Ould Nick）我熟得很；说话再客气再中听的人，你打着灯笼也找不出第二个——就是做派上甜得有点过了头，兴许是。他给过我臣民千百样的好处和殷勤，如今他倒了霉，我一个字的坏话也不说他。」
+“老尼克（Ould Nick）我熟得很；说话再客气再中听的人，你打着灯笼也找不出第二个——就是做派上甜得有点过了头，兴许是。他给过我臣民千百样的好处和殷勤，如今他倒了霉，我一个字的坏话也不说他。”
 
-「我反对他，」卡西迪神父说，脸色十分严厉；「我反对他，也反对他那一套一套的名堂和勾当。我敢打赌，到头来他给你们害处多过好处。」
+“我反对他，”卡西迪神父说，脸色十分严厉；“我反对他，也反对他那一套一套的名堂和勾当。我敢打赌，到头来他给你们害处多过好处。”
 
-「我只怪他一件事，」王说；「他把我的战友、我最要好的朋友从小人儿们中间拐走了，那人名叫塔德乌斯·弗林（Thaddeus Flynn）。事情的原委是这样。塔德乌斯是个热心肠的小个子，可性子出奇地烈，火气也来得快。我如今闭上眼，还能在脑子里看见他一颠一颠走路的模样：低着头，嘴里叼着烟斗，双手背在身后。他从来不穿马甲，那件绿色的长外套总扣得严严实实。一顶高高的破毡帽扣在后脑勺上，帽箍里别着一小枝绿三叶草。下巴底下蓄着一圈黑黑的络腮胡茬。」
+“我只怪他一件事，”国王说；“他把我的战友、我最要好的朋友从小人儿们中间拐走了，那人名叫塔德乌斯·弗林（Thaddeus Flynn）。事情的原委是这样。塔德乌斯是个热心肠的小个子，可性子出奇地烈，火气也来得快。我如今闭上眼，还能在脑子里看见他一颠一颠走路的模样：低着头，嘴里叼着烟斗，双手背在身后。他从来不穿马甲，那件绿色的长外套总扣得严严实实。一顶高高的破毡帽扣在后脑勺上，帽箍里别着一小枝绿三叶草。下巴底下蓄着一圈黑黑的络腮胡茬。”
 
 ===Original===
 Father Cassidy, liftin’ both hands in wondher, said: “If I hadn’t baptized him, and buried his good father before him, I’d swear ’twas Michael Pether McGilligan of this parish you were dayscribin’,” says he.
 “The McGilligans ain’t dacint enough, nor rayfined enough, nor proud enough to be fairies,” says the king, wavin’ his pipe scornful. “But to raysume and to continue,” he says.
 “Thaddeus and I used to frayquint a place they called the battlements or parypets﻿—which was a great goold wall about the edge of heaven, and which had wide steps down on the outside face, where one could sit, pleasant avenings, and hang his feet over, or where one’d stand before going to take a fly in the fresh air for himself.
 ===Chinese===
-卡西迪神父惊得举起双手，说：「要不是我亲手给他施过洗礼、又亲手埋了他那位好父亲，我敢起誓，你说的这准是本堂区的迈克尔·彼得·麦吉利根（Michael Pether McGilligan）。」他说。
+卡西迪神父惊得举起双手，说：“要不是我亲手给他施过洗礼、又亲手埋了他那位好父亲，我敢起誓，你说的这准是本堂区的迈克尔·彼得·麦吉利根（Michael Pether McGilligan）。”他说。
 
-「麦吉利根家的人啊，做精灵还不够体面、不够斯文、气性也不够高，」王说着，轻蔑地挥了挥烟斗。「不过，言归正传，接着往下讲。」他说。
+“麦吉利根家的人啊，做精灵还不够体面、不够斯文、气性也不够高，”国王说着，轻蔑地挥了挥烟斗。“不过，言归正传，接着往下讲。”他说。
 
-「塔德乌斯和我从前常去一个地方，大家管它叫垛口，或者说女儿墙——那是天堂边上的一道大金墙，外墙那一面有宽宽的台阶往下走，晚上坐在那儿怪舒服的，两条腿悬在外面晃荡；或是出门到新鲜空气里飞一圈之前，先在那儿站一站。
+“塔德乌斯和我从前常去一个地方，大家管它叫垛口，或者说女儿墙——那是天堂边上的一道大金墙，外墙那一面有宽宽的台阶往下走，晚上坐在那儿怪舒服的，两条腿悬在外面晃荡；或是出门到新鲜空气里飞一圈之前，先在那儿站一站。
 
 ===Original===
 “Well, agra, the night before the great battle, Thady and I were sitting on the lowest step, looking down into league upon league of nothing, and talking about the world, which was suxty thousand miles below, and hell, which was tunty thousand miles below that ag’in, when who should come blusthering over us, his black wings hiding the sky, and a long streak of lightning for a spear in his fist, but Ould Nick.
 “ ‘Brian Connors, how long are you going to be downthrodden and thrajooced and looked down upon﻿—you and your subjects?’ says he.
 “ ‘Faix, thin, who’s doing that to us?’ asks Thady, standing up and growing excited.
 ===Chinese===
-「唉，亲爱的，大战前头那个晚上，塔迪（Thady）和我坐在最低一级台阶上，望着下面一里格又一里格望不到底的虚空，聊着底下六万英里的人间，还有人间再往下两万英里的地狱，忽然有谁呼啦啦罩到我们头顶上，黑翅膀遮住了天，拳头里攥着一道长长的闪电当长矛——不是别人，正是老尼克。
+“唉，亲爱的，大战前头那个晚上，塔迪（Thady）和我坐在最低一级台阶上，望着下面一里格又一里格望不到底的虚空，聊着底下六万英里的人间，还有人间再往下两万英里的地狱，忽然有谁呼啦啦罩到我们头顶上，黑翅膀遮住了天，拳头里攥着一道长长的闪电当长矛——不是别人，正是老尼克。
 
-「『布莱恩·康纳斯，你和你的人民还要被踩在脚下、遭人作践、让人看低到多久啊？』他说。
+“‘布莱恩·康纳斯，你和你的人民还要被踩在脚下、遭人作践、让人看低到多久啊？’他说。
 
-「『说真的，那是谁在作践我们？』塔迪问，站起身来，越说越激动。
+“‘说真的，那是谁在作践我们？’塔迪问，站起身来，越说越激动。
 
 ===Original===
 “ ‘Why,’ says Ould Nick, ‘were you made little pygmies to be the laugh and the scorn and the mock of the whole world?’ he says, very mad; ‘why weren’t you made into angels, like the rest of us?’ he says.
 “ ‘Musha,’ cries Thady, ‘I never thought of that.’
 “ ‘Are you a man or a mouse; will you fight for your rights?’ says Sattin. ‘If so, come with me and be one of us. For we’ll bate them black and blue tomorrow,’ he says. Thady needed no second axing.
 ===Chinese===
-「『为什么呢，』老尼克说，『造你们出来当小矮子，就是给全世界当笑柄、当嘲弄、当把戏的吗？』他气冲冲地说；『怎么不把你们造成天使，跟我们大伙儿一样？』他说。
+“‘为什么呢，’老尼克说，‘造你们出来当小矮子，就是给全世界当笑柄、当嘲弄、当把戏的吗？’他气冲冲地说；‘怎么不把你们造成天使，跟我们大伙儿一样？’他说。
 
-「『哎呀呀，』塔迪喊道，『这话我可想都没想过。』
+“‘哎呀呀，’塔迪喊道，‘这话我可想都没想过。’
 
-「『你是条汉子还是只耗子？肯为自己的权利打一仗吗？』撒旦（Sattin）说。『要是肯，就跟我来，入我们的伙。明天我们准把他们打得青一块紫一块。』他说。塔迪哪用得着请第二遍。
+“‘你是条汉子还是只耗子？肯为自己的权利打一仗吗？’撒旦（Sattin）说。‘要是肯，就跟我来，入我们的伙。明天我们准把他们打得青一块紫一块。’他说。塔迪哪用得着请第二遍。
 
 ===Original===
 “ ‘I’ll go with ye, Sattin, me dacent man,’ cried he. ‘Wirra! Wirra! To think of how downthrodden we are!’ And with one spring Thady was on Ould Nick’s chowlders, and the two flew away like a hummingbird riding on the back of an aygle.
 “ ‘Take care of yerself, Brian,’ says Thady, ‘and come over to see the fight; I’m to be in it. And I extind you the inwitation,’ he says.
 “In the morning the battle opened; one line of black angels stretched clear across heaven, and faced another line of white angels, with a walley between.
 ===Chinese===
-「『我跟你去，撒旦，我的好人儿，』他嚷道。『哎呀呀！哎呀呀！想想我们被踩得有多惨吧！』塔迪纵身一跳，跳上了老尼克的肩膀，两个就飞走了，活像一只蜂鸟骑在老鹰背上。
+“‘我跟你去，撒旦，我的好人儿，’他嚷道。‘哎呀呀！哎呀呀！想想我们被踩得有多惨吧！’塔迪纵身一跳，跳上了老尼克的肩膀，两个就飞走了，活像一只蜂鸟骑在老鹰背上。
 
-「『你自己保重，布莱恩，』塔迪说，『开打的时候过来看热闹；我要上场呢。我这可是正式邀请你。』他说。
+“‘你自己保重，布莱恩，’塔迪说，‘开打的时候过来看热闹；我要上场呢。我这可是正式邀请你。’他说。
 
-「『第二天一早，大战开场；黑天使一排横贯天堂，隔着中间一道山谷，和白天使一排对峙。
+“第二天一早，大战开场；黑天使一排横贯天堂，隔着中间一道山谷，和白天使一排对峙。
 
 ===Original===
 “Everyone had a spaking trumpet in his hand, like you see in the pictures, and they called aich other hard names across the walley. As the white angels couldn’t swear or use bad langwidge, Ould Nick’s army had at first in that way a great adwantage. But when it came to hurling hills and shying tunderbolts at aich other, the black angels were bate from the first.
@@ -1991,123 +1987,123 @@ Father Cassidy, liftin’ both hands in wondher, said: “If I hadn’t baptized
 “I saw him take off his coat, trow it on the ground, and shake his pipe at a thraymendous angel. ‘You owdacious villain,’ he cried. ‘I dare you to come halfway over!’ he says.”
 “My, oh my, whin the armies met together in the rale handy grips, it must have been an illigent sight,” says Father Cassidy. “ ’Tis a wondher you kep’ out of it,” says he.
 ===Chinese===
-「『人人手里举着一只传声喇叭，就跟画上见的一样，隔着山谷互相对骂。白天使不会咒骂、不会说脏话，这么一来老尼克那队起初占了大便宜。可是等到双方开始扔山头、掷雷锤，黑天使从一开始就落了下风。
+“人人手里举着一只传声喇叭，就跟画上见的一样，隔着山谷互相对骂。白天使不会咒骂、不会说脏话，这么一来老尼克那队起初占了大便宜。可是等到双方开始扔山头、掷雷锤，黑天使从一开始就落了下风。
 
-「『可怜的小塔德乌斯·弗林站在自家人中间，在硝烟、轰响和呐喊里，勇猛得像头狮子。山头他扔不动，闪电锤他也抡不大动，可骂起狠话来，他不输给天底下任何一个。
+“可怜的小塔德乌斯·弗林站在自家人中间，在硝烟、轰响和呐喊里，勇猛得像头狮子。山头他扔不动，闪电锤他也抡不大动，可骂起狠话来，他不输给天底下任何一个。
 
-「『我亲眼见他脱下外套，往地上一摔，冲着一位顶天立地的大天使挥烟斗。『好个大胆的恶棍！』他喊道。『有本事你过来半路！』他说。』」
+“我亲眼见他脱下外套，往地上一摔，冲着一位顶天立地的大天使挥烟斗。‘好个大胆的恶棍！’他喊道。‘有本事你过来半路！’他说。”
 
-「哎呀我的天，等两军人马真正短兵相接、扭作一团的时候，那场面一定体面得很，」卡西迪神父说。「亏得你没掺和进去，真是件怪事。」他说。
+“哎呀我的天，等两军人马真正短兵相接、扭作一团的时候，那场面一定体面得很，”卡西迪神父说。“亏得你没掺和进去，真是件怪事。”他说。
 
 ===Original===
 “I always belayved,” says the King, “that if he can help it, no one should fight whin he’s sure to get hurted, onless it’s his juty to fight. To fight for the mere sport of it, when a throuncin’ is sartin, is wasting your time and hurtin’ your repitation. I know there’s plenty thinks different,” he says, p’inting his pipe. “I may be wrong, an’ I won’t argyfy the matther. ’Twould have been betther for myself that day if I had acted on the other principle.
 “Howsumever, be the time that everybody was sidestepping mountains and dodging tunderbolts, I says to myself, says I, ‘This is no place fer you or the likes of you.’ So I took all me own people out to the battlements and hid them out of the way on the lower steps. We’d no sooner got placed whin﻿—whish! a black angel shot through the air over our heads, and began falling down, down, and down, till he was out of sight. Then a score of his friends came tumbling over the battlements; imagetly hundreds of others came whirling, and purty soon it was raining black wings down into the gulf.
 “In the midst of the turmile, who should come jumping down to me, all out of breath, but Thady.
 ===Chinese===
-「我一向相信，」王说，「人要是准会吃亏，就不该去打，除非那是他的本分。明知必挨一顿狠揍，还为了好玩去打，那是白费工夫，还败坏名声。我知道不少人跟我想的不一样，」他指着烟斗说。「兴许是我错了，这事儿我也不争辩。那天我要是按另一条道理想行事，对自己倒好些。
+“我一向相信，”国王说，“人要是准会吃亏，就不该去打，除非那是他的本分。明知必挨一顿狠揍，还为了好玩去打，那是白费工夫，还败坏名声。我知道不少人跟我想的不一样，”他指着烟斗说。“兴许是我错了，这事儿我也不争辩。那天我要是按另一条道理想行事，对自己倒好些。
 
-「不过，等到大伙儿都在躲山头、闪雷锤的时候，我对自己说：『这地方不是你待的，也不是你们这号人待的。』于是我把自己的人统统带到垛口，藏在下面几级台阶上避开了。我们刚藏好——嗖！一个黑天使从头顶上的空中直穿过去，往下掉啊掉啊掉，掉得没了影儿。跟着他的二十来个朋友翻过垛口栽了下来；立时成百上千个打着旋儿掉下来，没多大工夫，黑翅膀就跟下雨似的往深渊里落。
+“不过，等到大伙儿都在躲山头、闪雷锤的时候，我对自己说：‘这地方不是你待的，也不是你们这号人待的。’于是我把自己的人统统带到垛口，藏在下面几级台阶上避开了。我们刚藏好——嗖！一个黑天使从头顶上的空中直穿过去，往下掉啊掉啊掉，掉得没了影儿。跟着他的二十来个朋友翻过垛口栽了下来；立时成百上千个打着旋儿掉下来，没多大工夫，黑翅膀就跟下雨似的往深渊里落。
 
-「『乱哄哄的当口，谁喘着粗气蹦到我面前来了？不是别人，正是塔迪。
+“乱哄哄的当口，谁喘着粗气蹦到我面前来了？不是别人，正是塔迪。
 
 ===Original===
 “ ‘It’s all over, Brian; we’re bate scandalous,’ he says, swinging his arms for a spring and balancing himself up and down on the edge of the steps. ‘Maybe you wouldn’t think it of me, Brian Connors; but I’m a fallen angel,’ says he.
 “ ‘Wait a bit, Thaddeus Flynn!’ says I. ‘Don’t jump,’ I says.
 “ ‘I must jump,’ he says, ‘or I’ll be trun,’ says he.
 ===Chinese===
-「『全完了，布莱恩；咱们输得狼狈透啦，』他说着，抡起胳膊作势要跳，在台阶边儿上一起一伏地稳住身子。『你兴许想不到我会落得这样，布莱恩·康纳斯；可我如今是个堕落天使了。』他说。
+“‘全完了，布莱恩；咱们输得狼狈透啦，’他说着，抡起胳膊作势要跳，在台阶边儿上一起一伏地稳住身子。‘你兴许想不到我会落得这样，布莱恩·康纳斯；可我如今是个堕落天使了。’他说。
 
-「『慢着点儿，塔德乌斯·弗林！』我说。『别跳，』我说。
+“‘慢着点儿，塔德乌斯·弗林！’我说。‘别跳，’我说。
 
-「『我非跳不可，』他说，『不然就得让人扔下去。』他说。
+“‘我非跳不可，’他说，‘不然就得让人扔下去。’他说。
 
 ===Original===
 “The next thing I knew he was swirling and darting and shooting a mile below me.
 “And I know,” says the King, wiping his eyes with his cloak, “that when the Day of Judgment comes I’ll have at laste one friend waiting for me below to show me the coolest spots and the pleasant places.
 “The next minute up came the white army with presners﻿—angels, black and white, who had taken no side in the battle, but had stood apart like ourselves.
 ===Chinese===
-「『再一眨眼，他已经在下面一英里的地方打着旋儿、蹿着、飞掠下去了。
+“再一眨眼，他已经在下面一英里的地方打着旋儿、蹿着、飞掠下去了。
 
-「而且我知道，」王说着，用斗篷抹了抹眼睛，「等最后审判的日子来到，我在底下至少会有一个朋友等着我，好给我指点顶凉快的地方和顶舒服的去处。
+“而且我知道，”国王说着，用斗篷抹了抹眼睛，“等最后审判的日子来到，我在底下至少会有一个朋友等着我，好给我指点顶凉快的地方和顶舒服的去处。
 
-「『紧接着，白天使的大军押着俘虏上来了——有黑天使也有白天使，都是开战时没站队、像我们一样躲在一旁的。
+“紧接着，白天使的大军押着俘虏上来了——有黑天使也有白天使，都是开战时没站队、像我们一样躲在一旁的。
 
 ===Original===
 “ ‘A man,’ says the Angel Gabriel, ‘who, for fear of his skin, won’t stand for the right when the right is in danger, may not desarve hell, but he’s not fit for heaven. Fill up the stars with these cowards and throw the lavin’s into the say,’ he ordhered.
 “With that he swung a lad in the air, and gave him a fling that sent him ten miles out intil the sky. Every other good angel follyed shuit, and I watched thousands go, till they faded like a stretch of black smoke a hundred miles below.
 “The Angel Gabriel turned and saw me, and I must confess I shivered.
 ===Chinese===
-「『一个汉子，』加百列天使（the Angel Gabriel）说，『要是怕伤着自己的皮肉，在正义危难之际不肯为正义站出来，他兴许不配下地狱，可他也上不了天堂。把这些胆小鬼塞满星星，剩下的统统扔进海里。』他下令道。
+“‘一个汉子，’加百列天使（the Angel Gabriel）说，‘要是怕伤着自己的皮肉，在正义危难之际不肯为正义站出来，他兴许不配下地狱，可他也上不了天堂。把这些胆小鬼塞满星星，剩下的统统扔进海里。’他下令道。
 
-「『说着他把一个小家伙抡到空中，一甩手甩出十英里，甩进了天外。其余的好天使一个个照办，我看着成千上万地飞出去，直到他们像一道黑烟，在百英里底下淡淡消散。
+“说着他把一个小家伙抡到空中，一甩手甩出十英里，甩进了天外。其余的好天使一个个照办，我看着成千上万地飞出去，直到他们像一道黑烟，在百英里底下淡淡消散。
 
-「『加百列天使转过身来看见了我，我得承认，我打了个哆嗦。
+“加百列天使转过身来看见了我，我得承认，我打了个哆嗦。
 
 ===Original===
 “ ‘Well, King Brian Connors,’ says he, ‘I hope you see that there’s such a thing as being too wise and too cute and too ticklish of yourself. I can’t send you to the stars, bekase they’re fun, and I won’t send you to the bottomless pit so long as I can help it. I’ll send yez an down to the world. We’re going to put human beans on it purty soon, though they’re going to turn out to be blaggards, and at last we’ll have to burn the place up. Afther that, if you’re still there, you and yours must go to purdition, for it’s the only place left for you.
 “ ‘You’re too hard on the little man,’ says the Angel Michael, coming up﻿—St. Michael was ever the outspoken, friendly person﻿—‘sure what harm, or what hurt, or what good could he have done us? And can you blame the poor little crachures for not interfering?’
 “ ‘Maybe I was too harsh,’ says the Angel Gabriel, ‘but being saints, when we say a thing we must stick to it. Howsumever, I’ll let him settle in any part of the world he likes, and I’ll send there the kind of human beans he’d wish most for. Now, give your ordher,’ he says to me, taking out his book and pencil, ‘and I’ll make for you the kind of people you’d like to live among.’
 ===Chinese===
-「『听好了，布莱恩·康纳斯王，』他说，『我希望你看明白，人太聪明、太精明、太爱惜自己，也是有过错的。我不能把你们送上星星，因为那儿是好玩的地方；只要我做得了主，我也不把你们送进无底深渊。我把你们放到下界世上去。不久我们要在那上头放进「人豆儿」（human beans），虽说他们将来会变成一帮恶棍，到头来我们非得把那地方烧掉不可。在那之后，你要是还在那儿，你和你的族类就得下地狱，因为那是留给你们的唯一去处。
+“‘听好了，布莱恩·康纳斯王，’他说，‘我希望你看明白，人太聪明、太精明、太爱惜自己，也是有过错的。我不能把你们送上星星，因为那儿是好玩的地方；只要我做得了主，我也不把你们送进无底深渊。我把你们放到下界世上去。不久我们要在那上头放进“人豆儿”（human beans），虽说他们将来会变成一帮恶棍，到头来我们非得把那地方烧掉不可。在那之后，你要是还在那儿，你和你的族类就得下地狱，因为那是留给你们的唯一去处。
 
-「『你对这小个子太狠了，』米迦勒天使（the Angel Michael）走上前来说——圣米迦勒从来就是个有话直说的热心肠——『说到底，他能碍我们什么事、伤我们什么、帮我们什么呢？你能怪这些可怜的小东西没去掺和吗？』
+“‘你对这小个子太狠了，’米迦勒天使（the Angel Michael）走上前来说——圣米迦勒从来就是个有话直说的热心肠——‘说到底，他能碍我们什么事、伤我们什么、帮我们什么呢？你能怪这些可怜的小东西没去掺和吗？’
 
-「『兴许我是狠了点儿，』加百列天使说，『可我们是圣人，话说出口就得作数。这样吧，我随他在世上随便哪块地方安家，他最想要哪种「人豆儿」，我就往那儿送哪种。现在，你下令吧，』他对我说，掏出本子和铅笔，『我来给你造一批你乐意与之同住的人。』
+“‘兴许我是狠了点儿，’加百列天使说，‘可我们是圣人，话说出口就得作数。这样吧，我随他在世上随便哪块地方安家，他最想要哪种“人豆儿”，我就往那儿送哪种。现在，你下令吧，’他对我说，掏出本子和铅笔，‘我来给你造一批你乐意与之同住的人。’
 
 ===Original===
 “ ‘Well,’ says I, ‘I’d like the men honest and brave, and the women good.’
 “ ‘Very well,’ he says, writing it down; ‘I’ve got that﻿—go on.’
 “ ‘And I’d like them fun of jollity and sport, fond of racing and singing and hunting and fighting, and all such innocent divarsions.’
 ===Chinese===
-「『那么，』我说，『我要男人们诚实勇敢，女人们善良。』
+“‘那么，’我说，‘我要男人们诚实勇敢，女人们善良。’
 
-「『很好，』他一边往本子上写一边说，『记下了——接着说。』
+“‘很好，’他一边往本子上写一边说，‘记下了——接着说。’
 
-「『我还要他们满心快活、爱玩爱闹，喜欢赛马、唱歌、打猎、打架，还有种种无伤大雅的消遣。』
+“‘我还要他们满心快活、爱玩爱闹，喜欢赛马、唱歌、打猎、打架，还有种种无伤大雅的消遣。’
 
 ===Original===
 “ ‘You’ll have no complaint about that,’ says he.
 “ ‘And,’ says I, ‘I’d like them poor and parsecuted, bekase when a man gets rich, there’s no more fun in him.’
 “ ‘Yes, I’ll fix that. Thrue for you,’ says the Angel Gabriel, writing.
 ===Chinese===
-「『这一条包你满意。』他说。
+“‘这一条包你满意。’他说。
 
-「『还有，』我说，『我要他们受穷、受欺负，因为人一阔，身上就没乐子了。』
+“‘还有，’我说，‘我要他们受穷、受欺负，因为人一阔，身上就没乐子了。’
 
-「『好说，这条我办。你算说对了，』加百列天使说着，笔下不停。
+“‘好说，这条我办。你算说对了，’加百列天使说着，笔下不停。
 
 ===Original===
 “ ‘And I don’t want them to be Christians,’ says I; ‘make them Haythens or Pagans, for Christians are too much worried about the Day of Judgment.’
 “ ‘Stop there! Say no more!’ says the saint. ‘If I make as fine a race of people as that I won’t send them to hell to plaze you, Brian Connors.’
 “ ‘At laste,’ says I, ‘make them Jews.’
 ===Chinese===
-「『我不要他们当基督徒，』我说；『让他们做异教徒吧，因为基督徒整天为最后审判提心吊胆。』
+“‘我不要他们当基督徒，’我说；‘让他们做异教徒吧，因为基督徒整天为最后审判提心吊胆。’
 
-「『打住！别再说了！』圣人说。『要是我真造出这么好一族人来，我才不会为了讨你布莱恩·康纳斯的欢心，把他们送进地狱呢。』
+“‘打住！别再说了！’圣人说。‘要是我真造出这么好一族人来，我才不会为了讨你布莱恩·康纳斯的欢心，把他们送进地狱呢。’
 
-「『至少，』我说，『让他们做犹太人吧。』
+“‘至少，’我说，‘让他们做犹太人吧。’
 
 ===Original===
 “ ‘If I made them Jews,’ he says, slowly screwing up one eye to think, ‘how could you keep them poor? No, no!’ he said, shutting up the book; ‘go your ways; you have enough.’
 “I clapped me hands, and all the Little People stood up and bent over the edge, their fingers pointed like swimmers going to dive. ‘One, two, three,’ I shouted; and with that we took the leap.
 “We were two years and tunty-six days falling before we raiched the world. On the morning of the next day we began our sarch for a place to live. We thraveled from north to south and from ayst to west. Some grew tired and dhropped off in Spain, some in France, and others ag’in in different parts of the world. But the most of us thraveled ever and ever till we came to a lovely island that glimmered and laughed and sparkled in the middle of the say.
 ===Chinese===
-「『要是把他们造成犹太人，』他眯起一只眼睛慢慢琢磨着说，『那你还怎么让他们受穷呢？不行，不行！』说着他把本子合上了；『去吧，你得到的够多了。』
+“‘要是把他们造成犹太人，’他眯起一只眼睛慢慢琢磨着说，‘那你还怎么让他们受穷呢？不行，不行！’说着他把本子合上了；‘去吧，你得到的够多了。’
 
-「『我拍了拍手，所有小人儿们站起身，在边上俯下腰去，手指并拢前伸，像跳水的人预备入水。『一、二、三！』我大喊一声；说罢我们就纵身跳了下去。
+“我拍了拍手，所有小人儿们站起身，在边上俯下腰去，手指并拢前伸，像跳水的人预备入水。‘一、二、三！’我大喊一声；说罢我们就纵身跳了下去。
 
-「『我们坠落了两年零二十六天，才落到世上。第二天一早，我们开始寻摸安家的地方。我们从北走到南，从东走到西。有的走乏了，半路掉队在西班牙；有的掉在法国；还有些零零散散掉在天下别处。可我们大多数一直走啊走啊，走到一座可爱的海岛跟前，那岛在大海中央，闪闪发亮，眉开眼笑，波光粼粼。
+“我们坠落了两年零二十六天，才落到世上。第二天一早，我们开始寻摸安家的地方。我们从北走到南，从东走到西。有的走乏了，半路掉队在西班牙；有的掉在法国；还有些零零散散掉在天下别处。可我们大多数一直走啊走啊，走到一座可爱的海岛跟前，那岛在大海中央，闪闪发亮，眉开眼笑，波光粼粼。
 
 ===Original===
 “ ‘We’ll stop here,’ I says; ‘we needn’t sarch farther, and we needn’t go back to Italy or Swizzerland, for of all places on the earth, this island is the nearest like heaven; and in it the County Clare and the County Tipperary are the purtiest spots of all.’ So we hollowed out the great mountain Sleive-na-mon for our home, and there we are till this day.”
 The king stopped a while, and sat houldin’ his chin in his hands. “That’s the thrue story,” he says, sighing pitiful. “We took sides with nobody, we minded our own business, and we got trun out for it,” says he.
 So intherested was Father Cassidy in the talk of the king that the singing and hammering had died out without his knowing, and he hadn’t noticed at all how the darkness had thickened in the valley and how the stillness had spread over the hillside. But now, whin the chief of the fairies stopped, the good man, half frightened at the silence, jumped to his feet and turned to look for his horse.
 ===Chinese===
-「『就在这儿落脚，』我说；『不用再往远找了，也不用折回意大利或瑞士去，因为普天之下，就数这座岛最像天堂；岛上又数克莱尔郡和蒂珀雷里郡的角儿最俊。』于是我们把大山斯利夫纳蒙掏空了当家，直到今天还住在那儿。」
+“‘就在这儿落脚，’我说；‘不用再往远找了，也不用折回意大利或瑞士去，因为普天之下，就数这座岛最像天堂；岛上又数克莱尔郡和蒂珀雷里郡的角儿最俊。’于是我们把大山斯利夫纳蒙掏空了当家，直到今天还住在那儿。”
 
-王停了一会儿，双手托着下巴坐着。「事情就是这样，一点儿不假，」他说，叹得可怜。「我们谁也不帮，只管自家的事，到头来倒因此被赶了出来。」他说。
+国王停了一会儿，双手托着下巴坐着。“事情就是这样，一点儿不假，”他说，叹得可怜。“我们谁也不帮，只管自家的事，到头来倒因此被赶了出来。”他说。
 
-卡西迪神父听王的话听得太入神，唱歌声和打铁声什么时候停的都不知道，山谷里的夜色怎么浓起来、山坡上怎么静下来，他也全没留意。这会儿精灵的头领住了口，好人儿被这寂静吓了一跳，跳起身来找他的马。
+卡西迪神父听国王的话听得太入神，唱歌声和打铁声什么时候停的都不知道，山谷里的夜色怎么浓起来、山坡上怎么静下来，他也全没留意。这会儿精灵的头领住了口，好人儿被这寂静吓了一跳，跳起身来找他的马。
 
 ===Original===
 Beyond the dull glow of the dying fire a crowd of Little People stood waiting, patient and quiet, houlding Terror, who champed restless at his bit, and bate impatient with his hoof on the hard ground.
@@ -2118,40 +2114,40 @@ As the priest looked toward them, two of the little men wearing leather aprons m
 
 神父朝他们望过去，两个系皮围裙的小人从人群里走出来，又慢又稳地把牲口牵到好人儿站着的石头边。
 
-「今晚您帮了我一个大忙，」神父一只手抓着缰绳、抚着马鬃说，「可我拿来回礼的东西只会搅扰您、叫您不自在，所以那句话我就不说了。」他说。
+“今晚您帮了我一个大忙，”神父一只手抓着缰绳、抚着马鬃说，“可我拿来回礼的东西只会搅扰您、叫您不自在，所以那句话我就不说了。”他说。
 
 ===Original===
 “No faver at all,” says the king, “but before an hour there’ll be lyin’ on your own threshold a faver in the shape of a bit of as fine bacon as ever laughed happy in the middle of biling turnips. We borryed it last night from a magisthrate named Blake; who lives up in the County Wexford,” he says.
 The clargyman had swung himself into the saddle.
 “I’d be loath to say anything disrayspectful,” he says quick, “or to hurt sensitive feelings, but on account of my soul’s sake I couldn’t ate anything that was come by dishonest,” he says.
 ===Chinese===
-「这算不得什么忙，」王说，「不过不出一个钟头，您家门槛上就会躺下一份谢礼——一块上好的腌肉，好到什么程度呢，就是搁在滚煮的萝卜当中，也会乐得笑出声来。昨晚我们从一位姓布莱克的治安官那儿「借」来的；他住在韦克斯福德郡上头。」他说。
+“这算不得什么忙，”国王说，“不过不出一个钟头，您家门槛上就会躺下一份谢礼——一块上好的腌肉，好到什么程度呢，就是搁在滚煮的萝卜当中，也会乐得笑出声来。昨晚我们从一位姓布莱克的治安官那儿‘借’来的；他住在韦克斯福德郡上头。”他说。
 
 神父已经翻身上鞍。
 
-「我不愿意说不恭敬的话，」他赶忙说，「也不愿伤着人敏感的心，可是为了我灵魂的缘故，来路不正的东西我一口也吃不得。」他说。
+“我不愿意说不恭敬的话，”他赶忙说，“也不愿伤着人敏感的心，可是为了我灵魂的缘故，来路不正的东西我一口也吃不得。”他说。
 
 ===Original===
 “Bother and botheration, look at that now!” says the king. “Every thrade has its drawbacks, but I never rayalized before the hardship of being a parish priest. Can’t we manage it some way? Couldn’t I put it some place where you might find it, or give it to a friend who’d send it to you?”
 “Stop a minute,” says Father Cassidy. “Up at Tim Healy’s I think there’s more hunger than sickness, more nade for petaties than for physic. Now, if you sent that same bit of bacon﻿—”
 “Oh, ho!” says the king, with a dhry cough, “the Healy’s have no sowls to save, the same as parish priests have.”
 ===Chinese===
-「麻烦，真是麻烦，你瞧瞧这算什么事儿！」王说。「行行有行行的难处，可我从前还真不知道当堂区神父有这么难。咱们就不能想个两全的法子？我能不能把它搁在什么您找得着的地方，或者交给一位朋友，让他转送给您？」
+“麻烦，真是麻烦，你瞧瞧这算什么事儿！”国王说。“行行有行行的难处，可我从前还真不知道当堂区神父有这么难。咱们就不能想个两全的法子？我能不能把它搁在什么您找得着的地方，或者交给一位朋友，让他转送给您？”
 
-「且慢，」卡西迪神父说。「我琢磨着，蒂姆·希利（Tim Healy）家那头，饿比病多，缺土豆比缺药紧。您要是把那块腌肉给送去——」
+“且慢，”卡西迪神父说。“我琢磨着，蒂姆·希利（Tim Healy）家那头，饿比病多，缺土豆比缺药紧。您要是把那块腌肉给送去——”
 
-「嗬，嗬！」王干咳一声说，「希利家可没有灵魂要搭救，不像堂区神父有。」
+“嗬，嗬！”国王干咳一声说，“希利家可没有灵魂要搭救，不像堂区神父有。”
 
 ===Original===
 “I’m a poor, wake, miserable sinner,” says the priest, hanging his head; “I fall at the first temptation. Don’t send it,” says he.
 “Since you forbid me, I’ll send it,” says the king, chucklin’. “I’ll not be ruled by you. Tomorrow the Healy’s’ll have five tinder-hearted heads of cabbage, makin’ love in a pot to the finest bit of bacon in Tipperary﻿—that is, unless you do your juty an’ ride back to warn them. Raymember their poor sowls,” says he, “an’ don’t forget your own,” he says.
 The priest sat unaisy in the saddle. “I’ll put all the raysponsibility on Terror,” he says. “The baste has no sowl to lose. I’ll just drop the reins on his neck; if he turns and goes back to Healy’s I’ll warn them; if he goes home let it be on his own conscience.”
 ===Chinese===
-「我是个可怜、软弱、不中用的罪人，」神父垂着脑袋说，「头一回试探就栽了跟头。别送了。」他说。
+“我是个可怜、软弱、不中用的罪人，”神父垂着脑袋说，“头一回试探就栽了跟头。别送了。”他说。
 
-「你越是不许，我越要送，」王吃吃地笑说。「我才不受你管呢。明天希利家就会有五颗嫩心肝的卷心菜，在锅里跟全蒂珀雷里最好的一块腌肉谈情说爱——除非你尽你的本分，骑马回去给他们报个信。记住他们可怜的灵魂，」他说，「也别忘了你自己那个。」他说。
+“你越是不许，我越要送，”国王吃吃地笑说。“我才不受你管呢。明天希利家就会有五颗嫩心肝的卷心菜，在锅里跟全蒂珀雷里最好的一块腌肉谈情说爱——除非你尽你的本分，骑马回去给他们报个信。记住他们可怜的灵魂，”他说，“也别忘了你自己那个。”他说。
 
-神父在鞍上坐得不安生。「责任全推给煞星，」他说。「这畜生没有灵魂可丢。我把缰绳往它脖子上一搭；它要是掉头回希利家，我就给他们报信；它要是自个儿回家，那就凭它的良心去。」
+神父在鞍上坐得不安生。“责任全推给煞星，”他说。“这畜生没有灵魂可丢。我把缰绳往它脖子上一搭；它要是掉头回希利家，我就给他们报信；它要是自个儿回家，那就凭它的良心去。”
 
 ===Original===
 He dhropped the reins, and the dishonest baste started for home imagetly.
@@ -2164,7 +2160,7 @@ But afther a few steps Father Cassidy dhrew up an’ turned in the saddle. Not a
 ===Original===
 “I bid you good night, Brian Connors,” the priest cried. From somewhere out of the darkness a woice called back to him, “Good night, your Riverence.”
 ===Chinese===
-「祝你晚安，布莱恩·康纳斯。」神父喊道。黑暗里不知什么地方，一个声音回答他：「晚安，神父大人。」
+“祝你晚安，布莱恩·康纳斯。”神父喊道。黑暗里不知什么地方，一个声音回答他：“晚安，神父大人。”
 
 ## The Adventures of King Brian Connors / 布莱恩·康纳斯王的奇遇记
 
@@ -2186,66 +2182,66 @@ All the world knows how for months Darby O’Gill an’ his purty sister-in-law,
 One lonesome Decimber night, when Bridget and the childher were away visiting Bridget’s father at Ballingher, and the angry blast was screaming and dhrifting the first white flakes of winther around Darby’s house, thin it was that Darby O’Gill, Brian Connors, the King of the Good People, and Maureen McGibney sat with their heads together before the blazing hearth. The King, being not much higher than your two hands, sat on the child’s stool betwixt the other two, his green cloak flung back from his chowlders, and the goold crown on his head glistening in the firelight.
 It was a pleasant sight to watch them there in the flickering hearth glow. From time to time, as he talked, the ould King patted Maureen’s hands and looked smiling up into her purty gray eyes. They had been discoursing on the subject of Throubles and Thribulations.
 ===Chinese===
-天下人人皆知，达比·奥吉尔和他那标致的小姨子莫琳·麦吉布尼（Maureen McGibney），曾被好人们扣押了好几个月；也知道后来王把他们放了，打那以后，正是那位小个子精灵，布莱恩·康纳斯王，常常上门探望，坐在达比·奥吉尔的厨房里，跟他们谈天、论道、商量事儿。
+天下人人皆知，达比·奥吉尔和他那标致的小姨子莫琳·麦吉布尼（Maureen McGibney），曾被好人们扣押了好几个月；也知道后来国王把他们放了，打那以后，正是那位小个子精灵，布莱恩·康纳斯王，常常上门探望，坐在达比·奥吉尔的厨房里，跟他们谈天、论道、商量事儿。
 
-一个冷清的十二月之夜，布丽奇特带着孩子们去巴林格（Ballingher）看望她父亲了，怒号的朔风卷着入冬的头一场白雪，绕着达比家的房子打转；就在这样一个晚上，达比·奥吉尔、好人们的王布莱恩·康纳斯，还有莫琳·麦吉布尼，围着熊熊的炉火，头凑着头坐着。王的身量比您两只手掌并起来高不了多少，坐在两人中间的儿童小凳上，绿斗篷从肩上甩向背后，头上的金冠在火光里闪闪发亮。
+一个冷清的十二月之夜，布丽奇特带着孩子们去巴林格（Ballingher）看望她父亲了，怒号的朔风卷着入冬的头一场白雪，绕着达比家的房子打转；就在这样一个晚上，达比·奥吉尔、好人们的王布莱恩·康纳斯，还有莫琳·麦吉布尼，围着熊熊的炉火，头凑着头坐着。国王的身量比您两只手掌并起来高不了多少，坐在两人中间的儿童小凳上，绿斗篷从肩上甩向背后，头上的金冠在火光里闪闪发亮。
 
-炉光摇曳里望着他们，是桩叫人心里暖和的事。老王一边说话，一边不时拍拍莫琳的手，笑眯眯地抬头望进她那双漂亮的灰眼睛。他们方才正谈着「苦难与灾殃」这个话题。
+炉光摇曳里望着他们，是桩叫人心里暖和的事。老国王一边说话，一边不时拍拍莫琳的手，笑眯眯地抬头望进她那双漂亮的灰眼睛。他们方才正谈着“苦难与灾殃”这个话题。
 
 ===Original===
 “Arrah! You ought to be the happy man, King,” Darby says, sipping his noggin of punch, “with no silly woman to ordher you or to cross you or to belittle you. Look at meself. Afther all the rayspect I’ve climbed into from being with the fairies, and afther all the knowledge I’ve got from them, there’s one person in this parish who has no more riverence for me now than she had the first day she met me﻿—sometimes not so much, I’m thinking,” he says, hurt-like.
 “I’ve seen the workings of families during more than five thousand years,” says the little King, “so you needn’t tell me who that one person is, me poor man﻿—’tis your own wife, Bridget.”
 “Thrue for you! Whin it’s the proud woman she ought to be this day to have the likes of me for a husband,” says Darby. “Ah, then, you ought to be the happy man, whatever wind blows,” he sighed again; “when you see a fat pig you like, you take it without so much as saying by your lave; if you come upon a fine cow or a good horse, in a twinkling you have it in Sleive-na-mon. A girl has a good song with her, a boy has a nimble foot for a jig, or an ould woman a smooth tongue for a tale, and, whisk! they’re gone into the heart of the mountain to sing or dance for you, or to beguile you with ould tales until the Day of Judgment.”
 ===Chinese===
-「哎呀！您才该是天底下最幸福的人呐，王，」达比啜着一小圆杯潘趣酒说，「没哪个傻娘们儿对您指手画脚、跟您顶着干、贬损您。瞧瞧我。跟精灵们处了这一场，好容易挣来这份体面，又从他们那儿学了这一肚子学问，可堂区里有一个人，如今待我的敬意，跟头一回见我那天分毫不差——有时候我琢磨，还不如那会儿呢。」他说，一脸委屈相。
+“哎呀！您才该是天底下最幸福的人呐，国王，”达比啜着一小圆杯潘趣酒说，“没哪个傻娘们儿对您指手画脚、跟您顶着干、贬损您。瞧瞧我。跟精灵们处了这一场，好容易挣来这份体面，又从他们那儿学了这一肚子学问，可堂区里有一个人，如今待我的敬意，跟头一回见我那天分毫不差——有时候我琢磨，还不如那会儿呢。”他说，一脸委屈相。
 
-「五千多年来，各家各户那点儿事我看得多了，」小个子王说，「所以谁是你说的那个人，用不着你讲，我可怜的人——就是你自家老婆，布丽奇特。」
+“五千多年来，各家各户那点儿事我看得多了，”小个子国王说，“所以谁是你说的那个人，用不着你讲，我可怜的人——就是你自家老婆，布丽奇特。”
 
-「您算说对了！她如今有我这样一个人当丈夫，本该是多骄傲的一个女人呐，」达比说。「唉，您才是走到哪儿都该幸福的人，刮什么风都一样，」他又叹了一声；「瞧上哪头肥猪，您连声「借光」都不用说就牵走了；撞见一头好母牛、一匹好马，一眨眼它就进了斯利夫纳蒙。哪个姑娘揣着一副好嗓子，哪个小子生了一双跳吉格舞的巧脚，或是哪个老太太有一条讲古的巧舌头，嗖！眨眼工夫他们就进了大山的心窝里，给您唱歌跳舞，或者拿老故事哄您开心，一直哄到最后审判那一天。」
+“您算说对了！她如今有我这样一个人当丈夫，本该是多骄傲的一个女人呐，”达比说。“唉，您才是走到哪儿都该幸福的人，刮什么风都一样，”他又叹了一声；“瞧上哪头肥猪，您连声‘借光’都不用说就牵走了；撞见一头好母牛、一匹好马，一眨眼它就进了斯利夫纳蒙。哪个姑娘揣着一副好嗓子，哪个小子生了一双跳吉格舞的巧脚，或是哪个老太太有一条讲古的巧舌头，嗖！眨眼工夫他们就进了大山的心窝里，给您唱歌跳舞，或者拿老故事哄您开心，一直哄到最后审判那一天。”
 
 ===Original===
 The King shook his head slowly, and drew a long face.
 “Maybe we ought to be happy,” says he. “ ’Tis thrue there’s no sickness in Sleive-na-mon, nor worry for tomorrow, nor fret for one’s childher, nor parting from friends, or things like that, but throuble is like the dhrifting snow outside, Darby; it falls on the cottage and it covers the castle with the same touch, and once in a while it sifts into Sleive-na-mon.”
 “In the name of goodness!” cries Darby, surprised, “is there anything in the whole world you can’t have for the wishing it?”
 ===Chinese===
-王缓缓摇头，拉长了脸。
+国王缓缓摇头，拉长了脸。
 
-「也许我们本该知足常乐，」他说。「斯利夫纳蒙里没有病痛，不为明天发愁，不为儿女操心，没有跟亲友生离死别，这些都不假；可烦恼就像外头那漫天飞雪，达比；它落在茅屋上，也落在城堡上，一样轻、一样厚，偶尔呢，也筛进斯利夫纳蒙里来。」
+“也许我们本该知足常乐，”他说。“斯利夫纳蒙里没有病痛，不为明天发愁，不为儿女操心，没有跟亲友生离死别，这些都不假；可烦恼就像外头那漫天飞雪，达比；它落在茅屋上，也落在城堡上，一样轻、一样厚，偶尔呢，也筛进斯利夫纳蒙里来。”
 
-「我的老天爷！」达比惊得叫起来，「普天之下，还有您想什么要什么却要不到的东西？」
+“我的老天爷！”达比惊得叫起来，“普天之下，还有您想什么要什么却要不到的东西？”
 
 ===Original===
 The King took off his goold crown and began polishing it with his sleeve to hide his narvousness. “I’ll tell you a saycret,” he whuspered, bending over toward Darby, and speaking slow. “In Sleive-na-mon our hearts are just breaking for something we can’t get; but that’s one thing we’d give the worruld for.”
 “Oh, King, what in the livin’ worruld can it be?” cried Maureen.
 “I’d give the teeth out of me head if I could only own a goat,” says the King, looking as though he were going to cry.
 ===Chinese===
-王摘下金冠，用袖子擦呀擦，好遮住自己的心慌。「告诉你们一个秘密，」他朝达比俯过身来，慢吞吞地低声说。「在斯利夫纳蒙，我们心里正为一桩得不着的东西发疼呢；为了那件东西，我们肯拿整个世界去换。」
+国王摘下金冠，用袖子擦呀擦，好遮住自己的心慌。“告诉你们一个秘密，”他朝达比俯过身来，慢吞吞地低声说。“在斯利夫纳蒙，我们心里正为一桩得不着的东西发疼呢；为了那件东西，我们肯拿整个世界去换。”
 
-「哎呀王，活世界里，那到底是什么呀？」莫琳喊道。
+“哎呀国王，活世界里，那到底是什么呀？”莫琳喊道。
 
-「要是能有一只属于我们的山羊，我豁得出满口牙，」王说，那模样眼看就要哭了。
+“要是能有一只属于我们的山羊，我豁得出满口牙，”国王说，那模样眼看就要哭了。
 
 ===Original===
 “Man alive!” says Darby, dhropping the poker, “the counthry-side is full of goats, and all you have to do is to take your pick and help yourself. You’re making game of us, King.”
 The King shook his head. “The Good People have been thrying for years to capture one,” says he. “I’ve been bunted into ditches by the villains; I’ve been trun over hedges by them; I had to leap on the back of Anthony Sullivan’s goat, and with two hundred of me subjects in full cry behind, ride him all night long, houlding by his horns to kape him from getting at me and disthroying me entirely. The jumps he took with me that night were thraymendous. It was from the cowshed to the sthraw-stack, from the sthraw-stack to the housetop, and from there down to the ground agin, and then hooraying an’ hoorooing, a race up the mountainside. But,” says the King, kind o’ sniffling an’ turning to the fire, “we love the ground he walks upon,” says he.
 “Tare an’ ouns!” says Darby, “why don’t you put your spell on one of them?”
 ===Chinese===
-「我的活祖宗！」达比失手掉了火钳，「乡下遍地都是山羊，您只管挑只中意的、伸手牵走就是。您这是拿我们打趣呢，王。」
+“我的活祖宗！”达比失手掉了火钳，“乡下遍地都是山羊，您只管挑只中意的、伸手牵走就是。您这是拿我们打趣呢，国王。”
 
-王直摇头。「好人们多年来一直在想法子逮一只，」他说。「我挨过这帮小恶棍的顶，被它们顶进泥沟里；被它们掀过树篱；有一回我不得不跳上安东尼·沙利文那只山羊的背，身后两百来个臣民嗷嗷直叫地追赶，我攥住它的犄角，整整骑了一宿，就为不让它够着我、把我整个儿报销了。那一夜它驮着我蹦的那些地方，可真是惊天动地：从牛棚蹦上草垛，从草垛蹦上房顶，又从房顶蹦回地上，然后欢天喜地、呼哨连声，一路赛着跑上了半山坡。不过，」王说着，有点儿抽鼻子，转身对着炉火，「它踩过的那块地，我们爱着呢。」
+国王直摇头。“好人们多年来一直在想法子逮一只，”他说。“我挨过这帮小恶棍的顶，被它们顶进泥沟里；被它们掀过树篱；有一回我不得不跳上安东尼·沙利文那只山羊的背，身后两百来个臣民嗷嗷直叫地追赶，我攥住它的犄角，整整骑了一宿，就为不让它够着我、把我整个儿报销了。那一夜它驮着我蹦的那些地方，可真是惊天动地：从牛棚蹦上草垛，从草垛蹦上房顶，又从房顶蹦回地上，然后欢天喜地、呼哨连声，一路赛着跑上了半山坡。不过，”国王说着，有点儿抽鼻子，转身对着炉火，“它踩过的那块地，我们爱着呢。”
 
-「活见鬼！」达比说，「您怎么不对它们中的一只念咒？」
+“活见鬼！”达比说，“您怎么不对它们中的一只念咒？”
 
 ===Original===
 “You don’t know them,” says the King. “We can’t put the black spell on thim﻿—they’re not Christian bastes, like pigs or cows. Whin it comes to animals, we can only put our come ’ither on cattle and horses, and such as are Christian animals, ye know. In his mind and in his heart a goat is a pagen. He wouldn’t ask any betther divarsion than for me to thry and lay me hands on him,” says the King, wiping his eyes.
 “But,” says he agin, standing up on the stool and houlding his pipe over his head, “Anthony Sullivan’s goat is the gallusest baste that roams the fields! There’s more fun in him, and no more fear in him, than in a yallow lion. He’d do anything for sport; he’d bunt the King of Russia, he’d ba-a at a parish priest, out of pure, rollicking divilment,” says the King. “If the Good People had a friend, a rale friend,” says he, looking hard at Darby, “that wouldn’t be afeard to go into our home within the mountain once more, just once, and bring with him that goat﻿—”
 “Say no more,” says Darby, hoarsely, and turning white with fear﻿—“say no more, Brian Connors! Not all the goold in Sleive-na-mon would tempt me there agin! It’s make a presner of me forever you would. I know your thricks.”
 ===Chinese===
-「你不懂它们，」王说。「黑咒我们使不到它们身上——它们不是入了教的畜生，不像猪啊牛啊。说到牲口，我们的「过来咒」只使得到牛马身上，就是那些基督教牲口，你明白吧。一头山羊，心思里、心坎上，都是个异教徒。我要是想伸手去抓它，它求之不得呢，天底下没有比这更好玩的乐子了。」王说着，抹了抹眼睛。
+“你不懂它们，”国王说。“黑咒我们使不到它们身上——它们不是入了教的畜生，不像猪啊牛啊。说到牲口，我们的‘迷魂咒’只使得到牛马身上，就是那些基督教牲口，你明白吧。一头山羊，心思里、心坎上，都是个异教徒。我要是想伸手去抓它，它求之不得呢，天底下没有比这更好玩的乐子了。”国王说着，抹了抹眼睛。
 
-「不过，」他又说，站上小凳，烟斗举过头顶，「安东尼·沙利文那只山羊，是满山野里晃荡的畜生里头顶天不怕地不怕的一个！它一身的乐子、一身的大胆，比一头黄毛狮子还足。为了玩，它什么都干得出来；它敢顶俄国沙皇，敢冲堂区神父咩咩叫，全是图个痛快、闹个邪乎，」王说。「要是好人们能有一位朋友，一位真正的朋友，」他死死盯着达比说，「肯再进一趟我们山里的家，就一趟，把那只山羊带上——」
+“不过，”他又说，站上小凳，烟斗举过头顶，“安东尼·沙利文那只山羊，是满山野里晃荡的畜生里头顶天不怕地不怕的一个！它一身的乐子、一身的大胆，比一头黄毛狮子还足。为了玩，它什么都干得出来；它敢顶俄国沙皇，敢冲堂区神父咩咩叫，全是图个痛快、闹个邪乎，”国王说。“要是好人们能有一位朋友，一位真正的朋友，”他死死盯着达比说，“肯再进一趟我们山里的家，就一趟，把那只山羊带上——”
 
-「别说了，」达比嗓音发哑，脸都吓白了——「别说了，布莱恩·康纳斯！把斯利夫纳蒙的金子全堆给我，也别想再把我哄进去！你们这是要把我扣下当一辈子的囚徒。你们的把戏我清楚。」
+“别说了，”达比嗓音发哑，脸都吓白了——“别说了，布莱恩·康纳斯！把斯利夫纳蒙的金子全堆给我，也别想再把我哄进去！你们这是要把我扣下当一辈子的囚徒。你们的把戏我清楚。”
 
 ===Original===
 The look of scorn the little man flung at Darby would have withered the threes.
@@ -2254,20 +2250,20 @@ The look of scorn the little man flung at Darby would have withered the threes.
 ===Chinese===
 小个子甩给达比的那一眼轻蔑，能把树木都蔫死。
 
-「我早该料到的，」他说，败兴地坐下。「我还指望你肯，真是个傻子，」他说。「你的胆气也好，感恩的心也好，不比一只母鸡多。等着瞧！——」他挥起了拳头。
+“我早该料到的，”他说，败兴地坐下。“我还指望你肯，真是个傻子，”他说。“你的胆气也好，感恩的心也好，不比一只母鸡多。等着瞧！——”他挥起了拳头。
 
-「您别怪这小子，」莫琳拍着王的脑袋，好言安抚，「再说了，像您这样的奇人，活了五千年，什么事都通晓，何苦拿您的智慧、您的胆气、您的见识，跟我们这些可怜虫比呢？我们在这世上不过待几个钟头，转眼就永远没了。」她这样嚷着，机灵地给老头子戴高帽。「您就饶了他这回吧，王，我的心肝！」她哄着说。
+“您别怪这小子，”莫琳拍着国王的脑袋，好言安抚，“再说了，像您这样的奇人，活了五千年，什么事都通晓，何苦拿您的智慧、您的胆气、您的见识，跟我们这些可怜虫比呢？我们在这世上不过待几个钟头，转眼就永远没了。”她这样嚷着，机灵地给老头子戴高帽。“您就饶了他这回吧，国王，我的心肝！”她哄着说。
 
 ===Original===
 Well, the little man, being soothered, sat down agin. “Maybe I was too hard,” he says, “but to tell the truth, the life is just bothered out of me, and my temper is runed these days with an omadhaun we’ve taken lately; I don’t know what to do with him. Talk of throuble! He mopes and mourns and moothers in spite of all we can do. I’ve even tould him where the crocks of goold are hid﻿—”
 “You haven’t tould me that,” cries Darby, quickly.
 “No,” says the King, looking at him sideways.
 ===Chinese===
-好说歹说，小个子消了气，又坐下了。「兴许我是狠了点儿，」他说，「可说句实在话，这些天我这条命都快熬没了，脾气也叫我们新近收来的一个憨子（omadhaun）给磨坏了；我真不知道拿他怎么办。都说烦恼！任凭我们想尽法子，他还是蔫头耷脑、长吁短叹、丢魂落魄。我连金子罐子埋在哪儿都告诉他了——」
+好说歹说，小个子消了气，又坐下了。“兴许我是狠了点儿，”他说，“可说句实在话，这些天我这条命都快熬没了，脾气也叫我们新近收来的一个憨子（omadhaun）给磨坏了；我真不知道拿他怎么办。都说烦恼！任凭我们想尽法子，他还是蔫头耷脑、长吁短叹、丢魂落魄。我连金子罐子埋在哪儿都告诉他了——”
 
-「您可没告诉过我这个，」达比急忙喊。
+“您可没告诉过我这个，”达比急忙喊。
 
-「没有么。」王斜着眼看他。
+“没有么。”国王斜着眼看他。
 
 ===Original===
 “At laste not yit,” says Darby, looking sideways at the King.
@@ -2275,79 +2271,79 @@ Well, the little man, being soothered, sat down agin. “Maybe I was too hard,�
 “Well,” said he, paying no more attention to Darby, “this young omadhaun is six feet high in his stockings, and as foine a looking lad as you’ll see in a day’s walk. Now what do you think he’s mourning and crooning for?”
 “Faix, I dunno,” answered Darby. “Maybe it’s a horse or a dog or a cow, or maybe a pair of pigs.”
 ===Chinese===
-「至少眼下还没有。」达比也斜着眼看王。
+“至少眼下还没有。”达比也斜着眼看国王。
 
-「眼下没有，往后很久很久也不会有，你这个眼馋心贪、忘恩负义的小无赖！」精灵厉声道。
+“眼下没有，往后很久很久也不会有，你这个眼馋心贪、忘恩负义的小无赖！”精灵厉声道。
 
-「好了，」他不再理达比的碴儿，「这个年轻的憨子穿袜子量身高六英尺，走一天路也未必碰得上比他更俊的小伙子。你们猜猜，他愁的是什么，哼哼的是什么？」
+“好了，”他不再理达比的碴儿，“这个年轻的憨子穿袜子量身高六英尺，走一天路也未必碰得上比他更俊的小伙子。你们猜猜，他愁的是什么，哼哼的是什么？”
 
-「真的，我猜不着，」达比答道。「兴许是匹马、条狗、头牛，兴许是一对猪。」
+“真的，我猜不着，”达比答道。“兴许是匹马、条狗、头牛，兴许是一对猪。”
 
 ===Original===
 “You’ve not hit it,” said the Ruler of the Good People; “it’s a colleen. And him having a college education, too.”
 “Troth, thin,” said Darby, with a knowledgeable wag of his head, “some of them larned students are as foolish in that way as ignorant people. I once met a tinker named Larry McManus, who knew the jography from cover to cover, and still he had been married three times.”
 “Poor gossoon! Who is the omadhaun?” asked Maureen, not minding Darby.
 ===Chinese===
-「都没猜中，」好人们的首领说；「是个姑娘。他还是个上过大学堂的人呢。」
+“都没猜中，”好人们的首领说；“是个姑娘。他还是个上过大学堂的人呢。”
 
-「那可不，」达比煞有见识地晃着脑袋说，「有些念过书的学生，在这上头跟没见识的人一样傻。我从前认得一个补锅匠，叫拉里·麦克马纳斯（Larry McManus），地理书从头到尾倒背如流，照样结了三回婚。」
+“那可不，”达比煞有见识地晃着脑袋说，“有些念过书的学生，在这上头跟没见识的人一样傻。我从前认得一个补锅匠，叫拉里·麦克马纳斯（Larry McManus），地理书从头到尾倒背如流，照样结了三回婚。”
 
-「可怜的小伙子！那憨子是谁呀？」莫琳问，没搭理达比。
+“可怜的小伙子！那憨子是谁呀？”莫琳问，没搭理达比。
 
 ===Original===
 “He’s no less,” said the King, “than Roger O’Brien, a son of ould Bob O’Brien, who was the richest and proudest man in the County Tipperary. Ould Bob thraces his ancestors for five hundhred years, and he owns a mile of land and has forty tenants. He had no child but this omadhaun.”
 “And who is the colleen? Some grand Princess, I suppose,” said Maureen.
 “There was the whole throuble,” answered the little man. “Why, she’s no one at all, but a little white-cheeked, brown-eyed, black-haired girl named Norah Costello, belonging to one of his own tenants on the domain. It all came from eddicatin’ people above their station.”
 ===Chinese===
-「他不是别人，」王说，「正是罗杰·奥布莱恩（Roger O'Brien），老鲍勃·奥布莱恩的儿子；老鲍勃是蒂珀雷里郡（County Tipperary）最阔、气性最高的男人。老鲍勃的家谱往前数五百年，他名下有一英里见方的地，四十家佃户。膝下就这一个憨子。」
+“他不是别人，”国王说，“正是罗杰·奥布莱恩（Roger O'Brien），老鲍勃·奥布莱恩的儿子；老鲍勃是蒂珀雷里郡（County Tipperary）最阔、气性最高的男人。老鲍勃的家谱往前数五百年，他名下有一英里见方的地，四十家佃户。膝下就这一个憨子。”
 
-「那姑娘是谁呢？我猜，总归是哪位公主之类的贵人吧。」莫琳说。
+“那姑娘是谁呢？我猜，总归是哪位公主之类的贵人吧。”莫琳说。
 
-「祸根全在这儿，」小个子答道。「唉，她什么人都不是，不过是个白脸蛋、棕眼睛、黑头发的小姑娘，名叫诺拉·科斯特洛（Norah Costello），是他家庄子上一家佃户的女儿。全怪让人念书念过了自家的身份。」
+“祸根全在这儿，”小个子答道。“唉，她什么人都不是，不过是个白脸蛋、棕眼睛、黑头发的小姑娘，名叫诺拉·科斯特洛（Norah Costello），是他家庄子上一家佃户的女儿。全怪让人念书念过了自家的身份。”
 
 ===Original===
 “Faix,” Darby says, “there’s Phelem Brady, the stonecutter, a fine, dacint man he was till he made up his mind to larn the history of Ireland from ind to ind. When he got so far as where the Danes killed Brian Boru he took to dhrink, and the divil a ha’porth’s good he’s been ever since. But lade on with your discoorse, King,” says he, waving his noggin of punch.
 At this the King filled his pipe, Maureen threw fresh turf on the fire, and the wind dhrew the sparks dancing up the chimney. Now and thin while the King talked, some of the fairies outside rapped on the windowpanes and pressed their little faces against the glass to smile and nod at those within, thin scurried busily off agin intil the darkness. Once the wail of a child rose above the cry of the storm, and Maureen caught the flash of a white robe against the windowpane.
 “It’s a child we’ve taken this night from one Jude Casey down in Mayo,” says King Brian Connors. “But fill my noggin with fresh punch, Maureen, and dhraw closter till I tell you about the omadhaun.” And the Master of the Good People crossed his legs and settled into telling the story, comfortable as comfortable could be.
 ===Chinese===
-「可不是，」达比说，「有个刻石碑的费勒姆·布雷迪（Phelem Brady），原先多体面、多正经的一个人，后来下决心要把爱尔兰史从头到尾学个通。学到丹麦人杀死布莱恩·博鲁那一段，他就沾上了酒，打那以后，一个铜板的用处都没了。您接着往下讲吧，王。」他晃着那小圆杯潘趣酒说。
+“可不是，”达比说，“有个刻石碑的费勒姆·布雷迪（Phelem Brady），原先多体面、多正经的一个人，后来下决心要把爱尔兰史从头到尾学个通。学到丹麦人杀死布莱恩·博鲁那一段，他就沾上了酒，打那以后，一个铜板的用处都没了。您接着往下讲吧，国王。”他晃着那小圆杯潘趣酒说。
 
-这么着，王装满烟斗，莫琳往火里添了新泥炭，风把火星抽得顺着烟囱直跳舞。王讲话的当儿，外头的精灵时不时敲敲窗玻璃，把小脸贴上来，朝屋里人笑笑、点点头，又忙忙碌碌地窜回黑夜里去。有一回，一声婴孩的啼哭压过了风雪的呼号，莫琳瞥见窗玻璃上白袍一闪。
+这么着，国王装满烟斗，莫琳往火里添了新泥炭，风把火星抽得顺着烟囱直跳舞。国王讲话的当儿，外头的精灵时不时敲敲窗玻璃，把小脸贴上来，朝屋里人笑笑、点点头，又忙忙碌碌地窜回黑夜里去。有一回，一声婴孩的啼哭压过了风雪的呼号，莫琳瞥见窗玻璃上白袍一闪。
 
-「今夜我们从梅奥郡（Mayo）那边一个叫裘德·卡西（Jude Casey）的人家里抱来了一个孩子，」布莱恩·康纳斯王说。「不过先给我的小圆杯满上新潘趣酒，莫琳，再坐近些，听我给你们讲那个憨子。」好人们的首领盘起腿，舒舒服服、要多舒坦有多舒坦地开讲了。
+“今夜我们从梅奥郡（Mayo）那边一个叫裘德·凯西（Jude Casey）的人家里抱来了一个孩子，”布莱恩·康纳斯王说。“不过先给我的小圆杯满上新潘趣酒，莫琳，再坐近些，听我给你们讲那个憨子。”好人们的首领盘起腿，舒舒服服、要多舒坦有多舒坦地开讲了。
 
 ===Original===
 “The way the throuble began was foine and innocent as the day is long,” said the King. “Five or six years ago﻿—it was on the day Roger was first sent to college at Dublin﻿—Misther and Misthress O’Brien, mighty lonesome an’ downhearted, were dhriving over the estate whin who should they spy standing, modest and timid, at her own gate, but purty little Norah Costello. Though the child was only fourteen years old, Misthress O’Brien was so taken with her wise, gentle ways that Norah next day was sint for to come up to the big house to spind an hour amusing the Misthress. There was the rock they all split on.
 “Every day afther for a month the little girl went visiting there. At the end of that time Misthress O’Brien grew so fond of her that Norah was brought to the big house to live. Ould Bob liked the little girl monsthrous well, so they put fine clothes on her until in a couple of years one couldn’t tell her from a rale lady, whether he met her in the house or at the crossroad.
 “Only every Saturday night she’d put on a little brown poplin dhress and go to her father’s cottage, and stay there helping her mother till Monday or maybe Chewsday. ‘For I mustn’t get proud-hearted,’ she’d say, ’or lose the love I was born to, for who can tell whin I’ll need it,’ says she.”
 ===Chinese===
-「这场祸事的起头，倒是又体面又无辜，光明得赛过白昼，」王说。「五六年前——就是罗杰头一回被送去都柏林上学堂的那天——奥布莱恩老爷和太太心里空落落的、蔫头耷脑，坐着马车在庄子上转，忽然瞧见谁家一个小姑娘，正羞羞怯怯、规规矩矩站在自家院门口？不是别人，正是俊俏的小诺拉·科斯特洛。那孩子虽然才十四岁，奥布莱恩太太一眼就喜欢上了她那副懂事温柔的模样，第二天就打发人接诺拉上大宅子，陪太太说笑一个钟头。一家人触礁，就触在这块石头上。
+“这场祸事的起头，倒是又体面又无辜，光明得赛过白昼，”国王说。“五六年前——就是罗杰头一回被送去都柏林上学堂的那天——奥布莱恩老爷和太太心里空落落的、蔫头耷脑，坐着马车在庄子上转，忽然瞧见谁家一个小姑娘，正羞羞怯怯、规规矩矩站在自家院门口？不是别人，正是俊俏的小诺拉·科斯特洛。那孩子虽然才十四岁，奥布莱恩太太一眼就喜欢上了她那副懂事温柔的模样，第二天就打发人接诺拉上大宅子，陪太太说笑一个钟头。一家人触礁，就触在这块石头上。
 
-「打那以后整整一个月，小姑娘天天去那边做客。一个月下来，奥布莱恩太太喜欢她喜欢得离不得身，索性把诺拉接进大宅子一起住。老鲍勃也顶喜欢这小姑娘，于是他们给她置办了绫罗绸缎，不出两年，不管你在大宅里撞见她，还是在十字路口碰上她，都认不出她不是一位货真价实的阔小姐。
+“打那以后整整一个月，小姑娘天天去那边做客。一个月下来，奥布莱恩太太喜欢她喜欢得离不得身，索性把诺拉接进大宅子一起住。老鲍勃也顶喜欢这小姑娘，于是他们给她置办了绫罗绸缎，不出两年，不管你在大宅里撞见她，还是在十字路口碰上她，都认不出她不是一位货真价实的阔小姐。
 
-「只有一样：每逢礼拜六夜里，她总换上一条小小的棕色毛葛裙子，回她爹的茅屋去，帮着娘一直忙到礼拜一，有时忙到礼拜二。『因为我可不能长了骄傲心，』她总说，『也不能丢了我生来就有的这份亲情，谁知道哪一天我会用得着它呢。』她说。」
+“只有一样：每逢礼拜六夜里，她总换上一条小小的棕色毛葛裙子，回她爹的茅屋去，帮着娘一直忙到礼拜一，有时忙到礼拜二。‘因为我可不能长了骄傲心，’她总说，‘也不能丢了我生来就有的这份亲情，谁知道哪一天我会用得着它呢。’她说。”
 
 ===Original===
 “A wise girl,” says Darby.
 “A dear colleen,” says Maureen.
 “Well, every summer me brave Roger came home from college, and the two rode together afther the hounds, or sailed his boat or roved the woods, and the longest summer days were too short entirely to suit the both of them.
 ===Chinese===
-「懂事的姑娘。」达比说。
+“懂事的姑娘。”达比说。
 
-「招人疼的姑娘。」莫琳说。
+“招人疼的姑娘。”莫琳说。
 
-「后来呢，每年夏天，我们那位好汉罗杰从学堂回家，两个年轻人就一起骑马撵猎狗，或驾着他的小船出海，或在林子里游荡；夏天白日再长，对他们俩也短得不像话。
+“后来呢，每年夏天，我们那位好汉罗杰从学堂回家，两个年轻人就一起骑马撵猎狗，或驾着他的小船出海，或在林子里游荡；夏天白日再长，对他们俩也短得不像话。
 
 ===Original===
 “Although she had a dozen young fellows courting her﻿—some of them gentlemen’s sons﻿—the divil an eye she had for anyone except Roger; and although he might pick from twinty of the bluest-blooded ladies in Ireland any day he liked, Norah was his one delight.
 “Every servant on the place knew how things were going, but the ould man was so blind with pride that he saw nothing at all; stranger than all, the two childher believed that ould Bob guessed the way things were with them an’ was plazed with them. A worse mistake was never made. He never dhramed that his son Roger would think of any girl without a fortune or a title.
 “Misthress O’Brien must have known, but, being tendher-hearted and loving and, like all women, a trifle weak-minded, hoped, in spite of rayson, that her husband would consint to let the childher marry. Knowing ould Bob as she knew him, that was a wild thought for Misthress O’Brien to have; for if ever there was a stiffer, bittherer, prouder, more unforgiving, boistherous man I haven’t seen him, and I’ve lived five thousand years.”
 ===Chinese===
-「追她的年轻小伙有一打——里头还有几位绅士老爷的公子——可她眼睛里除罗杰之外，谁也装不进；而他呢，只要乐意，随便哪天都能从爱尔兰二十位最高门第的小姐里挑一位，可他心尖上偏偏只有诺拉。
+“追她的年轻小伙有一打——里头还有几位绅士老爷的公子——可她眼睛里除罗杰之外，谁也装不进；而他呢，只要乐意，随便哪天都能从爱尔兰二十位最高门第的小姐里挑一位，可他心尖上偏偏只有诺拉。
 
-「庄子上的佣人个个心里有数，偏偏老家伙让骄傲糊瞎了眼，什么也没瞧出来；更奇的是，两个年轻人还当老鲍勃早猜中了他们的心思、且乐见其成呢。天底下再没有比这更错的错。他做梦也想不到，他儿子罗杰会看上一个既没财产又没头衔的姑娘。
+“庄子上的佣人个个心里有数，偏偏老家伙让骄傲糊瞎了眼，什么也没瞧出来；更奇的是，两个年轻人还当老鲍勃早猜中了他们的心思、且乐见其成呢。天底下再没有比这更错的错。他做梦也想不到，他儿子罗杰会看上一个既没财产又没头衔的姑娘。
 
-「奥布莱恩太太心里必然有数，可她心软、慈爱，又跟天下女人一样，脑子有那么点儿不清爽，竟不顾情理地盼着她丈夫点头，让两个孩子成亲。像她那样了解老鲍勃的人，还起这种念头，真是异想天开；天底下要还有比他更硬、更毒、更高傲、更不肯饶人、更横的人，我没见过——我可是活了五千年的人。」
+“奥布莱恩太太心里必然有数，可她心软、慈爱，又跟天下女人一样，脑子有那么点儿不清爽，竟不顾情理地盼着她丈夫点头，让两个孩子成亲。像她那样了解老鲍勃的人，还起这种念头，真是异想天开；天底下要还有比他更硬、更毒、更高傲、更不肯饶人、更横的人，我没见过——我可是活了五千年的人。”
 
 ===Original===
 Darby, scowling mighty important, raised his hand. “Whist a bit,” he says; “you raymind me of the ballad about Lord Skipperbeg’s lovely daughter and the farmer’s only son.” Stretching his legs an’ wagging his head, he sang:
@@ -2355,13 +2351,13 @@ Darby, scowling mighty important, raised his hand. “Whist a bit,” he says; �
  Her neck was like the rose.”
 “Oh, my! oh, my!” said the King, surprised, “was her neck as red as that?”
 ===Chinese===
-达比眉头一皱，煞有介事地举起手。「嘘，慢着，」他说；「您让我想起一支歌谣，唱的是斯基珀贝格勋爵（Lord Skipperbeg）家漂亮的女儿和庄稼汉的独子。」他伸开腿，晃着脑袋，唱了起来：
+达比眉头一皱，煞有介事地举起手。“嘘，慢着，”他说；“您让我想起一支歌谣，唱的是斯基珀贝格勋爵（Lord Skipperbeg）家漂亮的女儿和庄稼汉的独子。”他伸开腿，晃着脑袋，唱了起来：
 
-> 「她的脸蛋白得像百合，
+> “她的脸蛋白得像百合，
 
- 她的脖子红得像玫瑰。」
+ 她的脖子红得像玫瑰。”
 
-「哎哟！哎哟！」王吃了一惊，「她脖子红成那样？」
+“哎哟！哎哟！”国王吃了一惊，“她脖子红成那样？”
 
 ===Original===
 “By no manes,” said Darby. “I med a mistake; ’twas this away:
@@ -2375,9 +2371,9 @@ Darby, scowling mighty important, raised his hand. “Whist a bit,” he says; �
  Unto Amer-i﻿—’ ”
 “Have done you’re fooling, Darby,” says Maureen; “you have the King bothered.”
 ===Chinese===
-「哪儿能呢，」达比说。「我唱岔了；该是这样唱：
+“哪儿能呢，”达比说。“我唱岔了；该是这样唱：
 
-> 「她的脖子白得像百合，
+> “她的脖子白得像百合，
 
  她的脸蛋红得像玫瑰，
 
@@ -2385,48 +2381,48 @@ Darby, scowling mighty important, raised his hand. “Whist a bit,” he says; �
 
  换上了一身庄户汉子的行头。
 
-> 「『快起，快起，我的庄稼汉，
+> “‘快起，快起，我的庄稼汉，
 
- 为真爱快起来，』她说，
+ 为真爱快起来，’她说，
 
- 『咱们飞过怒涛滚滚的大海，
+ ‘咱们飞过怒涛滚滚的大海，
 
- 一直飞到美利——』」
+ 一直飞到美利——’”
 
-「别耍宝了，达比，」莫琳说；「你把王都闹糊涂了。」
+“别耍宝了，达比，”莫琳说；“你把国王都闹糊涂了。”
 
 ===Original===
 “I wisht you hadn’t shtopped him, agra,” says the King. “I niver heard that song before, an’ it promised well. I’m fond of love songs,” he says.
 “But the omadhaun,” coaxed the colleen.
 “I forgot where I was,” the King says, scratching his head. “But, spaking of ould Bob,” he wint on, “no one ever thought how evil and bitther he could be, until his son, the foolish lad, a few days before the ind of his schooling, wrote to the father that he wanted to marry Norah whin he came home, and that he would be home in a few days, he thought. He was breaking the news aisy to the family, d’ye see!
 ===Chinese===
-「我倒盼着你别拦他呢，亲爱的，」王说。「这支歌我从来没听过，正听到好地方。我爱听情歌。」他说。
+“我倒盼着你别拦他呢，亲爱的，”国王说。“这支歌我从来没听过，正听到好地方。我爱听情歌。”他说。
 
-「可那憨子呢，」姑娘哄着提醒。
+“可那憨子呢，”姑娘哄着提醒。
 
-「我把讲到哪儿给忘了，」王挠着脑袋说。「不过，说起老鲍勃，」他接着讲，「谁也没想到他能那么歹毒、那么狠，直到他儿子，那个傻小子，在学业快完的前几天写信给父亲，说他回家后就要娶诺拉，还说他琢磨着没几天就能到家。你们瞧，他这是给家里报信儿，一步一步来，怕吓着人呢！
+“我把讲到哪儿给忘了，”国王挠着脑袋说。“不过，说起老鲍勃，”他接着讲，“谁也没想到他能那么歹毒、那么狠，直到他儿子，那个傻小子，在学业快完的前几天写信给父亲，说他回家后就要娶诺拉，还说他琢磨着没几天就能到家。你们瞧，他这是给家里报信儿，一步一步来，怕吓着人呢！
 
 ===Original===
 “ ‘Whew! Hullabaloo! Out of the house with her﻿—the sly, conniving hussy!’ shouted ould Bob, whin he read the letter. ‘Into the road with all we’ve given her! Pull the roof off Costello’s house and dhrive off the place his whole brood of outraygeous villians!’
 “So they packed Norah’s boxes﻿—faix, an’ many a fine dhress was in them, too﻿—and bade her begone. The Misthress slipped a bag of goold sovereigns with a letther into one of the chests. Norah took the letther, but she forbade them sending so much as a handkerchief afther her.
 “She wouldn’t even ride in the coach that the Misthress had waiting for her outside the grand gate; and all alone, in her brown poplin dhress, she marched down the gravel path, proud, like a queen going to be crowned. Nor did she turn her head when the servants called blessings afther her; but oh, asthore, her face was marble white; and whin she was on her way down the lonely high road how she cried!
 ===Chinese===
-「『嚯！了不得啦！把她赶出这个家——那个鬼精鬼精、会算计的小蹄子！』老鲍勃看完信吼道。『把她穿戴的那些玩意儿统统扔到路上！掀了科斯特洛家的房顶，把他那一窝子无法无天的恶棍统统撵出庄子！』
+“‘嚯！了不得啦！把她赶出这个家——那个鬼精鬼精、会算计的小蹄子！’老鲍勃看完信吼道。‘把她穿戴的那些玩意儿统统扔到路上！掀了科斯特洛家的房顶，把他那一窝子无法无天的恶棍统统撵出庄子！’
 
-「于是他们收拾起诺拉的箱子——说真的，箱子里装着多少好衣裳啊——叫她走人。太太偷偷把一袋金镑连同一封信塞进一口箱子里。诺拉收下了信，却不许他们再送一样东西跟在后头，连一方手帕也不行。
+“于是他们收拾起诺拉的箱子——说真的，箱子里装着多少好衣裳啊——叫她走人。太太偷偷把一袋金镑连同一封信塞进一口箱子里。诺拉收下了信，却不许他们再送一样东西跟在后头，连一方手帕也不行。
 
-「她连太太打发在大门外候着的那辆马车都不肯坐；孤零零一个人，穿着那条棕色毛葛裙子，踩着砾石路走下来，昂着头，像一位去加冕的王后。佣人们在她背后喊着祝福，她头也不回；可是啊，心肝儿，她那张脸白得像大理石；等她走上那条冷清清的大道，天哪，她哭得那样伤心！
+“她连太太打发在大门外候着的那辆马车都不肯坐；孤零零一个人，穿着那条棕色毛葛裙子，踩着砾石路走下来，昂着头，像一位去加冕的王后。佣人们在她背后喊着祝福，她头也不回；可是啊，心肝儿，她那张脸白得像大理石；等她走上那条冷清清的大道，天哪，她哭得那样伤心！
 
 ===Original===
 “ ’Twas a bitther time entirely, the night young Roger came home, and, hearing of all this, rushed up the stairs to face his father. What happened betwixt them there no one knows, only they never passed aich other a friendly look nor gave one to the other a pleasant word from that good hour to this.
 “To make matthers worse, that same night young Roger wint and axed Norah Costello to marry him. But all the counthry-side knows how the girl rayfused him, saying she wouldn’t beggar and rune the man she loved.
 “Well, he took her at her word, but disbelieved and mocked at the raysons she gave﻿—the omadhaun!
 ===Chinese===
-「小罗杰到家那晚，才是真正苦涩的时辰。他一听说这些事，就冲上楼去面对面见他父亲。父子俩在楼上说了什么，谁也不知道，只知道打那个时辰起到今天，他们彼此再没好脸色相看，再没一句好话相递。
+“小罗杰到家那晚，才是真正苦涩的时辰。他一听说这些事，就冲上楼去面对面见他父亲。父子俩在楼上说了什么，谁也不知道，只知道打那个时辰起到今天，他们彼此再没好脸色相看，再没一句好话相递。
 
-「更糟的是，就在那天夜里，小罗杰跑去向诺拉·科斯特洛求婚。可全乡的人都知道，姑娘回绝了他，说她不肯拖累她心爱的人，害他穷困潦倒。
+“更糟的是，就在那天夜里，小罗杰跑去向诺拉·科斯特洛求婚。可全乡的人都知道，姑娘回绝了他，说她不肯拖累她心爱的人，害他穷困潦倒。
 
-「唉，他倒把这话当了真，可又信不过她给的情由，还嗤笑人家——真是个憨子！
+“唉，他倒把这话当了真，可又信不过她给的情由，还嗤笑人家——真是个憨子！
 
 ===Original===
 “He wasn’t much good afther that, only for galloping his horse over the counthry like a madman, so I said to meself, says I, that we might as well take him with us into the Sleive-na-mon. I gave the ordhers, and there he is.”
@@ -2434,33 +2430,33 @@ Darby, scowling mighty important, raised his hand. “Whist a bit,” he says; �
 “Not in the laste,” says the King. “You know how it is with us; whinever we take a person we lave one of our own in his place, who looks and acts and talks in a way that the presner’s own mother can’t tell the differ. By-and-by the fairy sickens and purtends to die, and has his wake and his burial. When the funeral’s over he comes back to us hale and spiling for more sport. So the lad the O’Briens put into their tomb was one of our own﻿—Phadrig Oge be name.
 “Many a time Phadrig has taken the place of the genthry and quality in every county of Ireland, and has been buried more than a hundhred times, but he swears he never before had a dacinter funeral nor a rattliner wake.”
 ===Chinese===
-「打那以后他就没个人样了，只知道像个疯子似的骑马在乡野里狂奔，于是我对自己说，干脆把他收进斯利夫纳蒙来吧。我一声令下，他这不就来了。」
+“打那以后他就没个人样了，只知道像个疯子似的骑马在乡野里狂奔，于是我对自己说，干脆把他收进斯利夫纳蒙来吧。我一声令下，他这不就来了。”
 
-「哎，可怜的小伙子！」莫琳说；「老鲍勃疑心过孩子是跟精灵在一起吗？」
+“哎，可怜的小伙子！”莫琳说；“老鲍勃疑心过孩子是跟精灵在一起吗？”
 
-「一点儿也不曾，」王说。「我们的规矩你们是知道的；每抱走一个人，就留下我们自己的一个顶替，那模样、做派、谈吐，亲娘也瞧不出破绽。过些日子，顶替的精灵装病、装死，照样有守灵、有下葬。丧事一完，他活蹦乱跳地回到我们这儿，只盼着下一场热闹。所以奥布莱恩家放进自家坟里的那位，是我们自己人——名叫帕德里格·奥格。
+“一点儿也不曾，”国王说。“我们的规矩你们是知道的；每抱走一个人，就留下我们自己的一个顶替，那模样、做派、谈吐，亲娘也瞧不出破绽。过些日子，顶替的精灵装病、装死，照样有守灵、有下葬。丧事一完，他活蹦乱跳地回到我们这儿，只盼着下一场热闹。所以奥布莱恩家放进自家坟里的那位，是我们自己人——名叫帕德里格·奥格。
 
-「帕德里格替爱尔兰各郡的体面人、上等人顶替过多少回，埋过一百多次，可他赌咒说，从没得过比这更风光的葬礼、更闹热的守灵。」
+“帕德里格替爱尔兰各郡的体面人、上等人顶替过多少回，埋过一百多次，可他赌咒说，从没得过比这更风光的葬礼、更闹热的守灵。”
 
 ===Original===
 “And the girl!” cried Maureen﻿—“Norah, where is she?”
 “Faith, that’s strange, too,” says the King. “She was the first person ould Bob axed for afther the funeral. He begged her to come back to them and forgive him, and the poor girl went agin to live at the big house.”
 “He’ll get her another good husband yet,” said Darby.
 ===Chinese===
-「那姑娘呢！」莫琳喊道——「诺拉，她在哪儿？」
+“那姑娘呢！”莫琳喊道——“诺拉，她在哪儿？”
 
-「说来也怪，」王说。「下葬后，老鲍勃头一个问起的就是她。他求她回来，求她饶恕他，可怜的姑娘就又回了大宅子去住。」
+“说来也怪，”国王说。“下葬后，老鲍勃头一个问起的就是她。他求她回来，求她饶恕他，可怜的姑娘就又回了大宅子去住。”
 
-「他总会再给她寻一门好亲事的。」达比说。
+“他总会再给她寻一门好亲事的。”达比说。
 
 ===Original===
 “Oh, never!” says Maureen, crying like a child. “She’ll die of a broken heart.”
 “I’ve seen in me time,” says the King, “people die from being pushed off houses, from falling in wells, and every manner of death you can mention, and I saw one ould woman die from ating too much treacle,” he says, “but never a person die from a broken heart.”
 This he said to make light of what he had been telling, because he saw by Maureen’s face that she was growing sick with pity. For Maureen was thinking of the black days when she herself was a presner in Sleive-na-mon.
 ===Chinese===
-「噢，不会的！」莫琳哭得像个孩子。「她会心碎而死的。」
+“噢，不会的！”莫琳哭得像个孩子。“她会心碎而死的。”
 
-「我这辈子，」王说，「见过人从房顶上被推下来摔死，掉进井里淹死，你说得出的死法我都见过，还见过一个老太太吃糖浆吃多了撑死，」他说，「可从来没见过谁心碎而死。」
+“我这辈子，”国王说，“见过人从房顶上被推下来摔死，掉进井里淹死，你说得出的死法我都见过，还见过一个老太太吃糖浆吃多了撑死，”他说，“可从来没见过谁心碎而死。”
 
 他这么打趣，是想把方才讲的事往轻里描，因为他瞧莫琳的脸色，知道她怜悯得心里发苦。莫琳想起了自己被囚在斯利夫纳蒙的那些黑日子。
 
@@ -2469,9 +2465,9 @@ For an answer to the jest, the girl, with her clasped hands held up to the King,
 “Don’t bother him,” says Darby; “what right have we to interfere with the Good People?” Though at the same time he took the pipe from his mouth and looked kind of wistful at the little man.
 But Maureen’s tears only fell faster and faster.
 ===Chinese===
-姑娘没接他的玩笑，只把合十的双手举向王，呜咽道：「噢，王啊王，放那可怜的小伙子走吧！放他走吧。解了他的黑咒，送他回家。我求求您放他走吧！」
+姑娘没接他的玩笑，只把合十的双手举向国王，呜咽道：“噢，国王啊国王，放那可怜的小伙子走吧！放他走吧。解了他的黑咒，送他回家。我求求您放他走吧！”
 
-「别缠着他了，」达比说；「我们哪有资格管好人们的事？」话虽这么说，他自己也把烟斗从嘴里拿了下来，眼巴巴地望着小个子。
+“别缠着他了，”达比说；“我们哪有资格管好人们的事？”话虽这么说，他自己也把烟斗从嘴里拿了下来，眼巴巴地望着小个子。
 
 可莫琳的泪掉得越来越急。
 
@@ -2480,18 +2476,18 @@ But Maureen’s tears only fell faster and faster.
 “But what I can do, I will do. I can lift the spell from the omadhaun for one hour, and that hour must be just before cockcrow.”
 “Is that the law now?” asked Darby, curiously. Maureen was sobbing, so she couldn’t spake.
 ===Chinese===
-「你求的这件事，我办不到，小乖乖，」王说着，口气十分慈和。「那天我放你和达比走后，我的族人就把擅自放人的权柄从我手里收走了。如今要彻底解掉哪一个人的咒，得斯利夫纳蒙里每一个精灵点头才行；这个嘛，你也知道，他们死也不会点头的。」他说。
+“你求的这件事，我办不到，小乖乖，”国王说着，口气十分慈和。“那天我放你和达比走后，我的族人就把擅自放人的权柄从我手里收走了。如今要彻底解掉哪一个人的咒，得斯利夫纳蒙里每一个精灵点头才行；这个嘛，你也知道，他们死也不会点头的。”他说。
 
-「可办得到的事，我一定办。我能把憨子身上的咒解开一个钟头，而这个钟头，必须在鸡叫头遍之前。」
+“可办得到的事，我一定办。我能把憨子身上的咒解开一个钟头，而这个钟头，必须在鸡叫头遍之前。”
 
-「这是定的规矩？」达比好奇地问。莫琳还在抽泣，说不出话。
+“这是定的规矩？”达比好奇地问。莫琳还在抽泣，说不出话。
 
 ===Original===
 “It is,” says the Master of the Good People. “And tonight I’ll sind our spy, Sheelah Maguire, to Norah Costello with the message that if Norah has love enough and courage enough in her heart to stand alone at her thrue lover’s grave in Kilmartin churchyard, tomorrow night an hour before cockcrow, she’ll see him plain and talk with him. And let you two be there,” he says, “to know that I keep me word.”
 At that he vanished and they saw him no more that night, nor until two hours afther the next midnight, whin as they were tying the ould horse and cart to the fence outside Kilmartin church, thin they heard him singing. He was sitting on the wall, chanting at the top of his woice a sthrange, wild song, and houlding in his hand a silver-covered noggin. On a fallen tombstone near by lay a white cloth, glimmering in the moonlight, and on the cloth was spread as fine a supper as heart could wish.
 So beside the white rows of silent tombs, under the elm-trees and willows, they ate their fill, and Darby would have ate more if close to them they hadn’t heard a long, deep sigh, and caught a glimpse of a tall man, gliding like a shadow into the shadows that hung around the O’Briens’ family vault.
 ===Chinese===
-「正是规矩，」好人们的首领说。「今夜我就派我们的探子希拉·马圭尔（Sheelah Maguire）去给诺拉·科斯特洛传话：要是诺拉心里的爱和胆量都够，明晚鸡叫头遍前一个钟头，独自一人站到她真心爱人的坟前——基尔马丁（Kilmartin）教堂墓地——她就能清清楚楚见到他，跟他说上话。你们两个也到场去，」他说，「也好知道我说话算话。」
+“正是规矩，”好人们的首领说。“今夜我就派我们的探子希拉·马圭尔（Sheelah Maguire）去给诺拉·科斯特洛传话：要是诺拉心里的爱和胆量都够，明晚鸡叫头遍前一个钟头，独自一人站到她真心爱人的坟前——基尔马丁（Kilmartin）教堂墓地——她就能清清楚楚见到他，跟他说上话。你们两个也到场去，”他说，“也好知道我说话算话。”
 
 说罢他就不见了。那晚他们再没见到他，直到第二天午夜过后两个钟头，他们正把老马和车拴在基尔马丁教堂外头的栅栏上，才听见他唱起歌来。他坐在墙头上，扯开嗓子唱着一支又野又怪的调子，手里端着一只带银盖的小圆杯。旁边一块倒了的墓碑上铺着白布，在月光下微微发亮，布上摆开了一顿心想事成的好夜宵。
 
@@ -2506,7 +2502,7 @@ Out of the darkness before her a low, pleading woice called, “Norah! Norah! Do
 
 他们望着她顺着坟间的小道走来，一只手按在胸口，死死攥着斗篷。她走一走便站住，四下张望，猫头鹰一叫，她便吓得没命地发抖；忽而又快步前行，没入暗影；忽而又见她跑到月光地里，重新站定，攒着勇气。最后她走到她认得的那座坟前一方柔光里。到那儿她力气尽了，双膝跪了下去。
 
-她面前的黑暗里，一个低低的、恳求的声音唤道：「诺拉！诺拉！别怕，我的心尖尖！」
+她面前的黑暗里，一个低低的、恳求的声音唤道：“诺拉！诺拉！别怕，我的心尖尖！”
 
 ===Original===
 Slowly, slowly, with its arm spread, the dim shape of a man glided out of the shadows. At the same instant the girl rose and gave one cry, as she flung herself on his breast. They could see him bending over her, thin, pouring words like rain into her ears, but what he said they couldn’t hear﻿—Darby thinks he whuspered.
@@ -2515,18 +2511,18 @@ Slowly, slowly, with its arm spread, the dim shape of a man glided out of the sh
 ===Chinese===
 慢慢地，慢慢地，一条男人的朦胧身影张开手臂，从暗影里滑了出来。同一瞬间，姑娘起身一声哭喊，扑进他怀里。他们看得见他俯下身去，把话像雨点一样倾进她耳朵里，可说了什么他们听不见——达比琢磨，他是贴着耳朵说的悄悄话。
 
-「我想知道，噢，我多想知道，这最后一个钟头他在跟她说什么！」莫琳说。
+“我想知道，噢，我多想知道，这最后一个钟头他在跟她说什么！”莫琳说。
 
-「这还用猜，」达比说；「除了金子罐子埋在哪儿，他还能跟她说什么。」
+“这还用猜，”达比说；“除了金子罐子埋在哪儿，他还能跟她说什么。”
 
 ===Original===
 “Don’t be watching them, it ain’t dacint,” says the King; “uncultayvation or unpoliteness is ojus; come over here; I’ve a pack of cayrds, Darby,” says he, “and as we have nearly an hour to wait, I challenge you to a game of forty-five.”
 “Sure we may as well,” says Darby. “What can’t be cured must be endured.”
 With that, me two bould hayroes sat asthride the fallen stone, and hammering the rock hard with their knuckles, played the game. Maureen went and, houlding on to the ivy, knelt at the church wall﻿—it’s praying an’ cryin’, too, I think she was. Small blame to her if she was. All through that hour she imagined the wild promisings of the two poor crachures over be the tomb, and this kept burning the heart out of her.
 ===Chinese===
-「别盯着人家看，不像话，」王说；「没教养、没礼貌最招人嫌；到这边来；我这儿有一副牌，达比，」他说，「反正还得等上差不多一个钟头，我向你挑战，来一局「四十五」。」
+“别盯着人家看，不像话，”国王说；“没教养、没礼貌最招人嫌；到这边来；我这儿有一副牌，达比，”他说，“反正还得等上差不多一个钟头，我向你挑战，来一局‘四十五’。”
 
-「来就来呗，」达比说。「治不好的，就只好熬着。」
+“来就来呗，”达比说。“治不好的，就只好熬着。”
 
 于是，我那两位虎胆英雄跨坐在倒地的墓碑上，指关节把石头敲得砰砰响，打起了牌。莫琳走过去，攀着常春藤，跪在教堂墙边——我琢磨她是又祷告又掉泪。就是那样也不怪她。那一个钟头里，她满脑子都是坟边那两个可怜人儿海誓山盟的话，想到一处，心就给烧掉一块。
 
@@ -2535,22 +2531,22 @@ Just as the first glow of gray broke behind the hills the King stood up and said
 The omadhaun, although he couldn’t hear, he felt the charm dhrawing him. He trew a frightened look at the east and held the girl closer. ’Twas their last minute.
 “King! King!” says Maureen, running up, “if I brought Sullivan’s goat into Sleive-na-mon, would ye swear to let me out safe agin?”
 ===Chinese===
-山后刚透出第一线灰白，王便站起身说：「这一局你赢了，达比，运气多过牌技；该走啦。你知道的，我要是鸡叫之后还被抓在外头，一整天的咒法就全没了，再说那时凡人的眼睛都瞧得见我。到那会儿我就像个奶娃娃一样没法子。所以我想带上憨子走。这会儿公鸡说叫就叫了。」他说。
+山后刚透出第一线灰白，国王便站起身说：“这一局你赢了，达比，运气多过牌技；该走啦。你知道的，我要是鸡叫之后还被抓在外头，一整天的咒法就全没了，再说那时凡人的眼睛都瞧得见我。到那会儿我就像个奶娃娃一样没法子。所以我想带上憨子走。这会儿公鸡说叫就叫了。”他说。
 
 憨子虽然听不见，却觉出咒法在拽他。他惊惶地朝东边望了一眼，把姑娘搂得更紧。这是他们最后的时刻了。
 
-「王！王！」莫琳跑上前说，「要是我把沙利文家的山羊带进斯利夫纳蒙，您能起誓放我平平安安出来吗？」
+“国王！国王！”莫琳跑上前说，“要是我把沙利文家的山羊带进斯利夫纳蒙，您能起誓放我平平安安出来吗？”
 
 ===Original===
 “Troth, I would indade, I swear be Child Nick!” (’Tis be him the Good People swear.) “I’ll do that same.”
 “Then let the omadhaun go home. Get the Good People’s consent and I’ll bring you the goat,” says Maureen.
 The King thrembled all over with anxiety and excitement. “Why didn’t you spake sooner? I’m afeard I haven’t time to go to Sleive-na-mon and back before cockcrow,” he stutthered, “and at cockcrow, if the lad was undher the say or in the stars, that spell’d bring him to us, and then he could never agin come out till the Day of Judgment. Howsumever, I’ll go and thry,” he says, houlding tight on to his crown with both hands; and with thim words he vanished.
 ===Chinese===
-「当真，我起誓，凭小尼克起誓！」（好人们起誓，凭的就是他。）「我一定说到做到。」
+“当真，我起誓，凭小尼克起誓！”（好人们起誓，凭的就是他。）“我一定说到做到。”
 
-「那就放憨子回家吧。您去讨个好人们的同意，我把山羊给您带来。」莫琳说。
+“那就放憨子回家吧。您去讨个好人们的同意，我把山羊给您带来。”莫琳说。
 
-王急得、兴奋得浑身直抖。「你怎么不早说？我怕是来不及鸡叫前赶回斯利夫纳蒙了，」他结结巴巴地说，「鸡叫一到，那小子哪怕在海底、在星星上，咒法也会把他拽回我们那儿，那他就再也出不来了，直到最后审判那一天。不过，我这就去试试。」他说着，两手死死按住头上的王冠；话音一落，人就不见了。
+国王急得、兴奋得浑身直抖。“你怎么不早说？我怕是来不及鸡叫前赶回斯利夫纳蒙了，”他结结巴巴地说，“鸡叫一到，那小子哪怕在海底、在星星上，咒法也会把他拽回我们那儿，那他就再也出不来了，直到最后审判那一天。不过，我这就去试试。”他说着，两手死死按住头上的王冠；话音一落，人就不见了。
 
 ===Original===
 Be this and be that, it wasn’t two minutes till he was back and wid not a second to spare, ayther.
@@ -2559,20 +2555,20 @@ Be this and be that, it wasn’t two minutes till he was back and wid not a seco
 ===Chinese===
 说来也玄，不到两分钟他就回来了，而且一秒不多、一秒不少，掐得刚刚好。
 
-「帕德里格·奥格还想要南希·克兰西太太（Mrs. Nancy Clancy）家的母山羊。两只你都肯带来吗，莫琳？」他尖声喊。
+“帕德里格·奥格还想要南希·克兰西太太（Mrs. Nancy Clancy）家的母山羊。两只你都肯带来吗，莫琳？”他尖声喊。
 
-「你这价钱越谈越狠了，王，」达比喊。「别应他，莫琳。」
+“你这价钱越谈越狠了，国王，”达比喊。“别应他，莫琳。”
 
 ===Original===
 “I will!” cried she.
 “Then it’s a bargain!” the fairy shouted, jumping to the top of a headstone. “We all consent,” he says, waving the noggin.
 He yelled to the omadhaun. “Go home, Roger O’Brien! Go back to your father’s house and live your life out to its natural ind. The curse is lifted from you, the black spell is spint and gone. Pick up the girl, ye spalpeen; don’t ye see she’s fainted?”
 ===Chinese===
-「我应！」她喊。
+“我应！”她喊。
 
-「那就成交！」精灵喊着，蹦上一块墓碑顶。「我们全体同意。」他挥着小圆杯说。
+“那就成交！”精灵喊着，蹦上一块墓碑顶。“我们全体同意。”他挥着小圆杯说。
 
-他冲憨子大喊：「回家去吧，罗杰·奥布莱恩！回你父亲家去，好好活完你天定的寿数。咒已经从你身上解了，黑咒使尽了、散光了。把姑娘抱起来呀，你个小呆子；没见她晕过去了吗？」
+他冲憨子大喊：“回家去吧，罗杰·奥布莱恩！回你父亲家去，好好活完你天定的寿数。咒已经从你身上解了，黑咒使尽了、散光了。把姑娘抱起来呀，你个小呆子；没见她晕过去了吗？”
 
 ===Original===
 When O’Brien looked up and saw the Master of the Fairies he staggered like a man that had been sthruck a powerful blow. Thin he caught up the girl in his arms and ran with her down the gravelled path and over the stile.
@@ -2581,15 +2577,15 @@ At that minute the sorest misfortune that can happen to one of the Good People c
 ===Chinese===
 奥布莱恩抬头看见精灵们的首领，踉跄了一下，像挨了狠狠一记闷棍。随即他抱起姑娘，顺着砾石小道一路跑过台阶，出了墓园。
 
-就在那一分钟，好人们可能遭到的最惨的倒霉事发生了。小伙子刚出墓园，全堂区的公鸡一齐啼鸣——活见鬼！一块墓碑上，被鸡叫定住的，正是那吓坏了的可怜的小王！他的金冠远远滑到了后脑勺上，绿斗篷拧到了背后。他一身符咒法力，全没了，要等下一个日落才能回来。
+就在那一分钟，好人们可能遭到的最惨的倒霉事发生了。小伙子刚出墓园，全堂区的公鸡一齐啼鸣——活见鬼！一块墓碑上，被鸡叫定住的，正是那吓坏了的可怜的小国王！他的金冠远远滑到了后脑勺上，绿斗篷拧到了背后。他一身符咒法力，全没了，要等下一个日落才能回来。
 
-「我这回全完了，达比！」他说。「把你的披肩裹到我身上，莫琳小宝贝，把我抱在怀里，就装我是个奶娃娃。我到底、到底该怎么办啊？」他有气无力地说。
+“我这回全完了，达比！”他说。“把你的披肩裹到我身上，莫琳小宝贝，把我抱在怀里，就装我是个奶娃娃。我到底、到底该怎么办啊？”他有气无力地说。
 
 ===Original===
 Taking him at his word, Maureen wrapped the King in her shawl, and carrying him in her arms to the cart, laid him in the sthraw at the bottom, where he curled up, still and frightened, till they were on their way home.
 Omadhaun, a foolish fellow.
 ===Chinese===
-莫琳依言把王裹进披肩，抱他到车上，安置在车斗的稻草里；他蜷在那儿，一声不吭，缩成一团，一直等到他们上路回家。
+莫琳依言把国王裹进披肩，抱他到车上，安置在车斗的稻草里；他蜷在那儿，一声不吭，缩成一团，一直等到他们上路回家。
 
 憨子（omadhaun），即傻瓜、笨蛋之意。
 
@@ -2600,7 +2596,7 @@ Five miles down the road from Kilmartin churchyard, and thin two miles across, l
 Some foolish people whuspered that this lack of family was a punishment for an ould saycret crime. But that saying was nonsense, for an honester couple the sun didn’t shine on. It was only a pinance sint from Heaven as any other pinance is sint; ’twas﻿—like poverty, sickness, or as being born a Connaught man﻿—just to keep them humble-hearted.
 But, oh, it was the sore pinance!
 ===Chinese===
-从基尔马丁教堂墓地顺大路往下五英里，再横着走两英里，住着巴尼·凯西（Barney Casey）和他的妻子朱迪（Judy）——远近闻名的一对，人称「没有孩子的夫妻」。
+从基尔马丁教堂墓地顺大路往下五英里，再横着走两英里，住着巴尼·凯西（Barney Casey）和他的妻子朱迪（Judy）——远近闻名的一对，人称“没有孩子的夫妻”。
 
 有些蠢嘴碎舌的人嘀咕，说他们没儿没女是老天爷对一桩陈年旧罪的惩罚。这话纯属胡说，太阳底下再找不出比他们更老实的一对了。这不过是上天降下的一桩苦罚，跟别的苦罚一样；就跟穷啊、病啊，或是生在康诺特一样——无非是叫人把心放谦卑。
 
@@ -2615,7 +2611,7 @@ Howsumever, the plan at last they settled on was for Judy to slip away to a far 
 
 渐渐地，两口子开始偷偷盘算，怎么神不知鬼不觉地买个孩子，要不就讨一个，甚至偷一个——他们心里就是那么空得慌。
 
-不过，他们最后定下的计策是：朱迪悄悄出远门——我记得是梅奥郡——一家一家跑济贫院，直到寻着一个中意的小子。他们还编好了一套乖巧说辞，好让左邻右舍把这孩子当成他们亲生的——凯西家嫡亲的凯西。「这事交给我，巴尼亲爱的，」朱迪眼里含着泪说，「邻居要是问我去哪儿了，就说我回娘家，陪我老娘住几个月。」她说。
+不过，他们最后定下的计策是：朱迪悄悄出远门——我记得是梅奥郡——一家一家跑济贫院，直到寻着一个中意的小子。他们还编好了一套乖巧说辞，好让左邻右舍把这孩子当成他们亲生的——凯西家嫡亲的凯西。“这事交给我，巴尼亲爱的，”朱迪眼里含着泪说，“邻居要是问我去哪儿了，就说我回娘家，陪我老娘住几个月。”她说。
 
 ===Original===
 Well, Judy stole off sly enough, and ’twas well intil the cowld weather when Barney got word that she had found a parfect angel, that it was the picture of himself, and that she would be home in a few days.
@@ -2635,7 +2631,7 @@ Their ould white horse bobbed up and down through the sticky morning fog, Darby 
 ===Chinese===
 天老爷，这一场祸事闹的！两口子在冷锅冷灶的厨房里对坐了两个钟头，手攥着手，一齐嚎哭，哭到后来巴尼实在熬不住了。他一把抓起破毡帽，赶在即将临头的丢丑和露馅之前逃出家门，一头扎进田野，漫无目的地荡到天亮以后，时不时跺跺脚、晃晃脑袋，或是冲着星星抡拳头。
 
-也就在那个倒霉的时辰，横着过去两英里的大路上，颠颠簸簸赶着一辆马车的会是谁？正是我们三位英雄，莫琳、王，还有达比·奥吉尔，从基尔马丁教堂墓地回家呢！
+也就在那个倒霉的时辰，横着过去两英里的大路上，颠颠簸簸赶着一辆马车的会是谁？正是我们三位英雄，莫琳、国王，还有达比·奥吉尔，从基尔马丁教堂墓地回家呢！
 
 他们那匹老白马在黏糊糊的晨雾里一颠一颠，达比和莫琳在前座上打着哆嗦。精灵们的首领裹着莫琳的披肩，蜷在车斗的稻草里。一见对面来人，精灵头领就爬进莫琳怀里，她便像抱娃娃一样抱住他。
 
@@ -2646,7 +2642,7 @@ Those were the first words he spoke. But it wasn’t in the little man to stay l
 ===Chinese===
 他心里冒酸、脸挂霜，也不算冤！
 
-「瞧瞧我落到什么田地，」他自言自语，「本王陛下，布莱恩·康纳斯，全爱尔兰好人们的王，黑夜时辰的主宰，为王五千多年，日落之后，权柄比希腊皇帝、比蛮邦的土耳其大君还要大——瞧瞧我，」他说，「扮成个奶娃娃，裹在女人的披肩里，身家性命全捏在两个乡下老实人手上——」接着他大声呻吟：「倒八辈子霉，谁叫我头一回见那个憨子！」
+“瞧瞧我落到什么田地，”他自言自语，“本王陛下，布莱恩·康纳斯，全爱尔兰好人们的王，黑夜时辰的主宰，为王五千多年，日落之后，权柄比希腊皇帝、比蛮邦的土耳其大君还要大——瞧瞧我，”他说，“扮成个奶娃娃，裹在女人的披肩里，身家性命全捏在两个乡下老实人手上——”接着他大声呻吟：“倒八辈子霉，谁叫我头一回见那个憨子！”
 
 这是他开口的头一句话。不过这小个子天生记不了多久的仇。走到头一家开着门的私酒铺，莫琳给他买了一瓶烈酒，他立时精神大振。头一口下肚，浑身回暖；第二口下肚，心肠变软；第三口下肚，舌尖上竟挂了调子；等他们到了汤姆·格罗根（Tom Grogan）的酒馆——从巴尼·凯西家横直着过去两英里——那酒劲儿上来，他唱得跟夜莺似的。
 
@@ -2669,15 +2665,15 @@ When she saw it was an infant not much longer than your two hands, “God presar
  How Donnelly fought Cooper on the Curraah of Kildare”
 Prayers were never from Peggy’s heart, so as she listened to the enthrancing song she turned from praying to plotting.
 ===Chinese===
-等她看清那是个身量没你两只手长的奶娃娃，「上帝保佑我们、救救我们！」她倒抽一口冷气，赶忙念起祷文来。王自管唱下去，唱得清亮、哀婉又动听，唱的是唐纳利对库珀（Donnelly and Cooper）那支老谣。
+等她看清那是个身量没你两只手长的奶娃娃，“上帝保佑我们、救救我们！”她倒抽一口冷气，赶忙念起祷文来。国王自管唱下去，唱得清亮、哀婉又动听，唱的是唐纳利对库珀（Donnelly and Cooper）那支老谣。
 
-> 「天下真心生的爱尔兰人啊，不论你们在哪方，
+> “天下真心生的爱尔兰人啊，不论你们在哪方，
 
  请你们竖起耳朵，听我唱一唱——昂——，
 
  只要你们肯侧耳听，我把真相说端详：
 
- 唐纳利怎样在基尔代尔平原，跟库珀干了一仗」
+ 唐纳利怎样在基尔代尔平原，跟库珀干了一仗”
 
 佩吉念祷文从来不是走心的，这会儿听着这勾魂的歌，她从祷告改成了打主意。
 
@@ -2688,15 +2684,15 @@ The King turned to another ditty, and you’d think he was a thrush.
  “They’ll spind your money free,
  But of all the towns in Ire-eland Kilkenny for me‑e‑e‑e.”
 ===Chinese===
-「这娃娃要归了我，」她想，「我就能赶一场集又一场集，赶一个庙会又一个庙会，他这一唱，银角子能装满我的围裙。」
+“这娃娃要归了我，”她想，“我就能赶一场集又一场集，赶一个庙会又一个庙会，他这一唱，银角子能装满我的围裙。”
 
-王换了一支小调，你听了准当他是一只画眉。
+国王换了一支小调，你听了准当他是一只画眉。
 
-> 「她们会亲你，会疼——你，」他唱道。
+> “她们会亲你，会疼——你，”他唱道。
 
- 「她们会大手大脚花你的钱，
+ “她们会大手大脚花你的钱，
 
- 可爱尔兰的大小城镇里呀，还是基尔肯尼最叫我恋——恋恋。」
+ 可爱尔兰的大小城镇里呀，还是基尔肯尼最叫我恋——恋恋。”
 
 ===Original===
 The gray-haired ould rascal, Peggy, by this was creeping ever and ever till she raiched the cart. Up then she popped, and the first thing me poor Captain knew the shawl was slapped fast on his face, and two long, thin arms were dragging him out over the wheel. He thried to cry out, but the shawl choked him, and scrambling and kicking did him no good.
@@ -2707,7 +2703,7 @@ Well, your honour, Peggy ran till there wasn’t a breath in her before she slow
 
 佩吉翻过最近的一道栅栏台阶，一头扎进最近的田里飞跑，衬裙撩着，白发飘着，红斗篷在背后扑扇。她把精灵们的头号人物夹在左边胳膊肘底下，脑袋朝后耷拉着，一点儿不客气——说得难听点儿，就跟夹一只走失的大公鹅差不多。
 
-好家伙，您老，佩吉一口气跑到气都断了，才放慢成走，又把王往右肩上一甩，让他脸贴着她的后背，跟那些毛手毛脚的女人们抱孩子一个样。这么一甩，他的脑袋倒自由了。
+好家伙，您老，佩吉一口气跑到气都断了，才放慢成走，又把国王往右肩上一甩，让他脸贴着她的后背，跟那些毛手毛脚的女人们抱孩子一个样。这么一甩，他的脑袋倒自由了。
 
 ===Original===
 When he saw who it was had stolen him, oh, but he was vexed; for all that he didn’t say a word as they went, but lay there on her collarbone, bobbing up and down, blinking his eyes, and thinking what he should do to her. At last he quietly raiched over with his teeth and took a bite at the back of her neck that she felt to her toes. Wow! Your honour should have heard the screech Peggy let out of her!
@@ -2716,9 +2712,9 @@ That wasn’t the worst of his bad luck. If Peggy had dhropped him at any other 
 ===Chinese===
 等看清偷他的是谁，嘿，那个气啊；话虽如此，一路上他一个字没说，只趴在她锁骨上，一起一伏，眨巴着眼睛，寻思怎么收拾她。末了，他悄悄凑过去，照她后脖颈就是一口，咬得她脚指头都有感觉。嚯！佩吉那一嗓子，您老真该听听！
 
-她这一嗓子喊出来，顺手就拽王的腿，把他扯了下来。他扑通落进她怀里时，还顺手带走了一绺她的头发。有那么一秒钟，那张干瘪老脸上的两粒凶巴巴的小眼睛，从金冠底下仰望着她，吓得她浑身僵直；随即她发出一声比头一声还要响十倍的尖叫，把陛下大人扔出去，摔在硬地上。她自己蹦过一道沟，撒腿横穿草地跑了。王结结实实仰面朝天摔了个莫名其妙的跟头。
+她这一嗓子喊出来，顺手就拽国王的腿，把他扯了下来。他扑通落进她怀里时，还顺手带走了一绺她的头发。有那么一秒钟，那张干瘪老脸上的两粒凶巴巴的小眼睛，从金冠底下仰望着她，吓得她浑身僵直；随即她发出一声比头一声还要响十倍的尖叫，把陛下大人扔出去，摔在硬地上。她自己蹦过一道沟，撒腿横穿草地跑了。国王结结实实仰面朝天摔了个莫名其妙的跟头。
 
-这还不算他倒霉到底。佩吉要是把他扔在田里别的什么地方，他还能爬进沟里藏到日落；可是啊，心肝儿，不出十杆远的地方，瞪着眼、张着嘴站着的，正是巴尼·凯西，「没有孩子的男人」！
+这还不算他倒霉到底。佩吉要是把他扔在田里别的什么地方，他还能爬进沟里藏到日落；可是啊，心肝儿，不出十杆远的地方，瞪着眼、张着嘴站着的，正是巴尼·凯西，“没有孩子的男人”！
 
 ===Original===
 Barney looked from the little bundle on the ground to Peggy as she went skimming, like a big red bird, over the low-lying morning fog. Through his surprise a foine hope slowly dawned for him.
@@ -2727,9 +2723,9 @@ He stood for a minute slyly looking to the north, and the south and the ayst and
 ===Chinese===
 巴尼看看地上那个小包袱，又看看贴着低低的晨雾掠过去的佩吉，活像一只大红鸟。惊愕之中，一线妙极了的希望在他心里慢慢亮起来。
 
-他说：「好运气追着你跑，不管你到哪儿，我的祝福都跟着你，佩吉·波恩（Peggy Bawn），多谢你今天替我卸下了这副担子；你这是给我送来了蒲草里的摩西呢，还是法老的女儿，我一时记不清是哪一位了，上帝饶恕我，竟把自家的教门给忘了！」
+他说：“好运气追着你跑，不管你到哪儿，我的祝福都跟着你，佩吉·波恩（Peggy Bawn），多谢你今天替我卸下了这副担子；你这是给我送来了蒲草里的摩西呢，还是法老的女儿，我一时记不清是哪一位了，上帝饶恕我，竟把自家的教门给忘了！”
 
-他贼忒兮兮站了一分钟，朝北望望，朝南望望，朝东朝西也望望。可等他回头再找那个娃娃，眼前的光景，但凡脑子稍微正常点儿的人，早该念着经文掉头走人了。
+他贼忒兮兮站了一分钟，朝北望望，朝南望望，朝东朝西也望望。可等他回头再找那个娃娃，眼前的光景，但凡换个不是巴尼·凯西那副心肠的人，早该念着经文掉头走人了。
 
 ===Original===
 The baby was gone, but in its place was a little ould man with a goold crown on his head, a silver-covered noggin in his hand, and the most vexed expression in the world on his face, and he thrailing a shawl and throtting toward the ditch.
@@ -2738,18 +2734,18 @@ When Barney was done with bad langwidge, he says: “A second ago, me ould lad, 
 ===Chinese===
 娃娃没了，原地站着的是一个小老头，头上一顶金冠，手里一只带银盖的小圆杯，脸上挂着全世界最气恼的表情，正拖着披肩，一路小跑奔水沟去。
 
-对这位「没有孩子的男人」来说，这一跤跌得够呛，他也着实咽不下。
+对这位“没有孩子的男人”来说，这一跤跌得够呛，他也着实咽不下。
 
-等巴尼把粗话骂完，他说：「刚才一秒钟，老头儿，你还是个，或者装成个，天真无邪的娃娃。好，那你就再变回去，一根头发、一副模样都不许差；你得重新做个笑眯眯、不伤人、俊乎乎的娃娃，不然我得问出个为什么。」他咬着牙说。
+等巴尼把粗话骂完，他说：“刚才一秒钟，老头儿，你还是个，或者装成个，天真无邪的娃娃。好，那你就再变回去，一根头发、一副模样都不许差；你得重新做个笑眯眯、不伤人、俊乎乎的娃娃，不然我得问出个为什么。”他咬着牙说。
 
 ===Original===
 With that he crept over and scooped up the King. There was the struggling and wiggling!
 “Lave me down! Lave me down! You murthering spalpeen!” shouted the King, kicking vicious at Barney’s chist. “I’m Brian Connors, the King of the Good People, and I’ll make you sup sorrow in tay-cups for this!” cries he.
 Well, Casey, his lips shut tight and his eyes grim and cowld, hildt in his two hands, out at arm’s-length, the little man, who was kicking furious. For a minute Barney studied him.
 ===Chinese===
-说着他蹑手蹑脚凑过去，一把捞起王。那一场又踢又扭！
+说着他蹑手蹑脚凑过去，一把捞起国王。那一场又踢又扭！
 
-「放我下来！放我下来！你这杀千刀的小无赖！」王吼着，恶狠狠朝巴尼的胸口踹。「我是布莱恩·康纳斯，好人们的王，这事我要让你拿茶杯一杯一杯把苦水喝回去！」他喊。
+“放我下来！放我下来！你这杀千刀的小无赖！”国王吼着，恶狠狠朝巴尼的胸口踹。“我是布莱恩·康纳斯，好人们的王，这事我要让你拿茶杯一杯一杯把苦水喝回去！”他喊。
 
 凯西呢，嘴唇抿得死紧，眼神又冷又狠，伸直两条胳膊，两手远远提着那小个子，任他拼命蹬腿。巴尼端详了他一分钟。
 
@@ -2758,11 +2754,11 @@ Well, Casey, his lips shut tight and his eyes grim and cowld, hildt in his two h
 There was blazing anger in the King’s eye and withering scorn in his woice.
 “Ignorant man,” he cried, “don’t you know that betwixt cockcrow in the morning and sunset the Good People can work no spell or charm. If you don’t lave me down I’ll have a mark on you and on all your relaytions the world’ll wondher at!”
 ===Chinese===
-「我敢拿灵魂担保，」「没有孩子的男人」说，满口的责备，「你不过是个精灵！可你既是精灵，就必有咒符法术。现在，你马上给我变成一个俊乎乎、不伤人的奶娃娃——头发要红的，就照马利根家孩子那样——不然我把你浑身骨头一根一根拆了！」
+“我敢拿灵魂担保，”“没有孩子的男人”说，满口的责备，“你不过是个精灵！可你既是精灵，就必有咒符法术。现在，你马上给我变成一个俊乎乎、不伤人的奶娃娃——头发要红的，就照马利根家孩子那样——不然我把你浑身骨头一根一根拆了！”
 
-王眼里怒火烧，话里全是冻死人的讥诮。
+国王眼里怒火烧，话里全是冻死人的讥诮。
 
-「无知的人，」他喊道，「你难道不知道，从清早鸡叫到日落，好人们使不得半点咒法。你再不放我下来，我要在你身上、在你全家老小身上做个记号，叫全世界看了都称奇！」
+“无知的人，”他喊道，“你难道不知道，从清早鸡叫到日落，好人们使不得半点咒法。你再不放我下来，我要在你身上、在你全家老小身上做个记号，叫全世界看了都称奇！”
 
 ===Original===
 But the divil a bit frightened was Casey.
@@ -2771,20 +2767,20 @@ What the little King was saying all this time you must guess at, for I’m not b
 ===Chinese===
 可凯西半个胆也没吓着。
 
-他上手帮咒法一把，跟摆弄一块不走的表一个路数。他把王慢慢左右摇，又轻轻上下颠，牙缝里一个劲儿念叨：「走啊，走啊，你这小异教徒，这就变，你这天下大蝎子；变呀，变呀，扭一扭身子呀！」
+他上手帮咒法一把，跟摆弄一块不走的表一个路数。他把国王慢慢左右摇，又轻轻上下颠，牙缝里一个劲儿念叨：“走啊，走啊，你这小异教徒，这就变，你这天下大蝎子；变呀，变呀，扭一扭身子呀！”
 
-这一路小王嘴里在念叨什么，你们只好猜了，我嘴没那么毒，学不来。
+这一路小国王嘴里在念叨什么，你们只好猜了，我嘴没那么毒，学不来。
 
 ===Original===
 Seeing that not a hair changed for all his work, Barney wrapped Maureen’s shawl about the King and started for home, saying: “Hould your whist! It’s a child I must have to be baptised this day. It’ll be hard to manage, but I have a plan! You came as a child, and you’ll be thrated as such﻿—and look, if you don’t quit kicking me in the stomach, I’ll strangle you!”
 As you know, to say pious words to one of the Good People is worse than cutting him with a knife, to show him pious pictures is like burning him, but to baptise a fairy is the most turrible punishment in the whole worruld.
 As they went along, the King argyed, besought and threatened, but he talked to stone.
 ===Chinese===
-眼看折腾半天一根毛也没变，巴尼拿莫琳的披肩把王一裹，抬腿往家走，嘴里说：「闭嘴！我今天非要一个孩子受洗不可。这事难办，可我有主意！你是当娃娃来的，就得当娃娃待——还有，你再往我肚子上踹，我就掐死你！」
+眼看折腾半天一根毛也没变，巴尼拿莫琳的披肩把国王一裹，抬腿往家走，嘴里说：“闭嘴！我今天非要一个孩子受洗不可。这事难办，可我有主意！你是当娃娃来的，就得当娃娃待——还有，你再往我肚子上踹，我就掐死你！”
 
 你们是知道的，对好人们念敬神的话，比拿刀割他还难受；给他看圣像，跟烧他一样；可给精灵施洗礼，是普天之下最毒的刑罚。
 
-一路上，王又是讲理，又是哀求，又是威胁，可他等于在对石头说话。
+一路上，国王又是讲理，又是哀求，又是威胁，可他等于在对石头说话。
 
 ===Original===
 At last, although he had but the strength of a six-year-old child, the Captain of the Good People showed what high spirit was in him.
@@ -2793,20 +2789,20 @@ At last, although he had but the strength of a six-year-old child, the Captain o
 ===Chinese===
 到后来，好人们的头领虽然只剩下六岁孩童的力气，却露出了他那一身傲骨。
 
-「放我下来，你这个贼，」他说。「我向你挑战！你血里要是还有一滴你娘的血，就把我放下，一人手里一根棍，咱们像男子汉一样打出个高低！」
+“放我下来，你这个贼，”他说。“我向你挑战！你血里要是还有一滴你娘的血，就把我放下，一人手里一根棍，咱们像男子汉一样打出个高低！”
 
-「不必了，」巴尼说，凉得像冰；「不过几分钟以后，我要剃光你脑袋上的每一根毛，然后把你造成一个好基督徒。你该高兴、该感恩才是，你这个凶巴巴、丑八怪的小异教恶棍！」
+“不必了，”巴尼说，凉得像冰；“不过几分钟以后，我要剃光你脑袋上的每一根毛，然后把你造成一个好基督徒。你该高兴、该感恩才是，你这个凶巴巴、丑八怪的小异教恶棍！”
 
 ===Original===
 Well, the King let a roar out of him: “You bandy-legged villain!” he cried﻿—and then whirled in to abuse the Man without Childher. He insulted him in English, he jeered him in Irish, he thrajooced him in Latin and Roosian, but the most awful crash of blaggarding that was known in Ireland since the world began was when the King used the Chinayse.
 Casey looked wonder and admiraytion, but made no answer till the little man was out of breath, when he spoke up like a judge.
 “Well, if there’s any crather within the earth’s four corners that needs baptising it’s you, little man. But I’ll not thrajooce you any more, for you’re me own little Romulus or Raymus,” he says, scratching his head. Then of a sudden he broke out excitedly, “Now may four kinds of bad luck fall on your proud head this day, Mrs. Brophy, and four times heavier ones on you, Ann Mulligan, and may the curse of Cromwell light on you now and forever, Ted Murphy, the bachelor, for pushing yerselves here at this early hour in the morning!”
 ===Chinese===
-好家伙，王放声大吼：「你这个罗圈腿的恶棍！」他嚷——随即劈头盖脸把「没有孩子的男人」骂了个透。他用英语辱骂他，用爱尔兰语讥诮他，用拉丁语和俄国话作践他，可自开天辟地以来爱尔兰地面上最惊天动地的一顿臭骂，还是王使出中国话那阵子。
+好家伙，国王放声大吼：“你这个罗圈腿的恶棍！”他嚷——随即劈头盖脸把“没有孩子的男人”骂了个透。他用英语辱骂他，用爱尔兰语讥诮他，用拉丁语和俄国话作践他，可自开天辟地以来爱尔兰地面上最惊天动地的一顿臭骂，还是国王使出中国话那阵子。
 
 凯西看着，又惊奇又佩服，一直等小个子骂到接不上气，才法官似的开了腔。
 
-「唉，天涯地角之内要真有个东西该受洗，那就是你了，小个子。不过我不再作践你了，你是我自个儿的小罗慕路斯，或是小瑞摩斯，」他挠着脑袋说。突然他又炸了：「今儿个就让四种霉运落到你骄傲的脑袋上吧，布罗菲太太！落你头上的是四倍重的，安·马利根！还有克伦威尔的诅咒，现在、永远，都落你头上，单身汉特德·墨菲——谁叫你们一大清早自己挤上门来！」
+“唉，天涯地角之内要真有个东西该受洗，那就是你了，小个子。不过我不再作践你了，你是我自个儿的小罗慕路斯，或是小瑞摩斯，”他挠着脑袋说。突然他又炸了：“今儿个就让四种霉运落到你骄傲的脑袋上吧，布罗菲太太！落你头上的是四倍重的，安·马利根！还有克伦威尔的诅咒，现在、永远，都落你头上，单身汉特德·墨菲——谁叫你们一大清早自己挤上门来！”
 
 ===Original===
 For the sight that met his eyes knocked every plan out of his head.
@@ -2826,29 +2822,29 @@ Well, Barney at once broke into a run so as to get inside the house with the Kin
 ===Chinese===
 门边站着朱迪，伸长脖子想看清巴尼那包袱里藏的是什么，心里怕得要命，怕他是掏了哪家近邻的摇篮。
 
-好嘛，巴尼撒腿就跑，想抱着王抢先进屋，赶在别人到之前把门关上；偏偏运气不帮忙，一行人在门槛上撞了个正着，全跟着他挤了进去。
+好嘛，巴尼撒腿就跑，想抱着国王抢先进屋，赶在别人到之前把门关上；偏偏运气不帮忙，一行人在门槛上撞了个正着，全跟着他挤了进去。
 
-「哟，小亲亲；让我们瞧瞧这可怜的小东西吧，」马利根太太说着，把帕齐放到床上。
+“哟，小亲亲；让我们瞧瞧这可怜的小东西吧，”马利根太太说着，把帕齐放到床上。
 
 ===Original===
 “He’s mine first, if you plaze,” says Mrs. Brophy, the proud woman.
 “He’s sick,” says Barney﻿—“too sick to be uncovered.”
 “Is he too sick to go to church?” broke in Ted Murphy, eagerly, hoping to get rid of his job.
 ===Chinese===
-「对不起，他先归我看，」高傲的布罗菲太太说。
+“对不起，他先归我看，”高傲的布罗菲太太说。
 
-「他病了，」巴尼说——「病得不能见风，不能掀开。」
+“他病了，”巴尼说——“病得不能见风，不能掀开。”
 
-「病得连教堂都去不得吗？」特德·墨菲急着插嘴，一心想甩掉差事。
+“病得连教堂都去不得吗？”特德·墨菲急着插嘴，一心想甩掉差事。
 
 ===Original===
 “He is,” says Barney, catching at a chance for delay.
 “Then,” says Ted, with joy in his woice, “I’ll run and bring Father Scanlan to the house. I’ll be back with him in tunty minutes,” says he.
 Before anyone could stop the gawk, he was flying down the road to the village. Casey felt his bundle shiver.
 ===Chinese===
-「去不得。」巴尼说，逮着个拖延的机会。
+“去不得。”巴尼说，逮着个拖延的机会。
 
-「那么，」特德说，声音里透着欢喜，「我跑去把斯坎兰神父请到家里来。二十分钟就跟他一块儿回来。」他说。
+“那么，”特德说，声音里透着欢喜，“我跑去把斯坎兰神父请到家里来。二十分钟就跟他一块儿回来。”他说。
 
 谁还没来得及拦，这愣小子已经顺路飞奔进村了。凯西觉出手里的包袱抖了一下。
 
@@ -2857,9 +2853,9 @@ Before anyone could stop the gawk, he was flying down the road to the village. C
 “Come out! come out!” cries Casey, spreading his arms and pushing the three women over the threshold before they knew it.
 Then he stood outside, holding the door shut against the three women, thrying to think of a plan, and listening to more blisthering talk than he ever heard on any day before that day, for the three women talked at the same time, aich striving to be more disagreeable than the other. What dhrove him crazy was that his own wife, Judy, was the worst. They threatened him, they wheedled, and they stormed. The priest might ride up at any minute. The sweat rained from Barney’s forehead.
 ===Chinese===
-「这事我要你的血来偿！」王小声说，这时巴尼正把他放到床上，夹在两个娃娃中间。
+“这事我要你的血来偿！”国王小声说，这时巴尼正把他放到床上，夹在两个娃娃中间。
 
-「出去！都出去！」凯西喊着，张开两条胳膊，没等三个女人回过神，就把她们推出了门槛。
+“出去！都出去！”凯西喊着，张开两条胳膊，没等三个女人回过神，就把她们推出了门槛。
 
 然后他站在外头，顶着门不让三个女人进，一面苦想对策，一面听着他有生以来最凶的一场聒噪——三个女人同时开腔，一个比一个难听。最叫他发疯的是，他自家老婆朱迪嗓门最大、话说得最毒。她们又吓唬他，又哄他，又朝他发飙。神父随时可能骑马到。巴尼脑门上的汗跟下雨似的。
 
@@ -2868,18 +2864,18 @@ Once in desperaytion he opened the door to let the women pass, but shut it quick
 Well, the women coaxed till Mrs. Mulligan lost all patience and went and sat sullen on the bench. At that Mrs. Brophy suddenly caught Barney around the waist, and whirling him aside, she and Judy rushed in. Barney, with the fierceness of a tiger, swung shut the door to keep Mrs. Mulligan at bay.
 The other women inside were hopping with joy. Dhressed in Maureen’s shawl, but divil a thing else, lay on the outside edge of the bed poor little Patsy Mulligan. The King, almost smothered, dhressed in Patsy’s clothes, was scrooged in to the wall with a cloth about his head wrapped round and round.
 ===Chinese===
-有一次他豁出去了，开门放女人们进，可一眼看见王正站在床上，把自个儿的衣裳脱下来，去换小帕齐·马利根的那身，又赶紧把门关上了。
+有一次他豁出去了，开门放女人们进，可一眼看见国王正站在床上，把自个儿的衣裳脱下来，去换小帕齐·马利根的那身，又赶紧把门关上了。
 
 女人们好话说尽，马利根太太沉不住气了，赌气坐到长凳上。就在这时，布罗菲太太猛地搂住巴尼的腰，把他旋到一边，她和朱迪冲了进去。巴尼虎劲上来了，抡上门，把马利根太太关在外头。
 
-屋里那两个女人欢喜得直蹦。床外沿躺着可怜的小帕齐，身上只裹着莫琳的披肩，别的什么也没有。王穿着帕齐的小衣裳，差点儿没闷死，被挤到墙根，头上还缠了一圈又一圈的布。
+屋里那两个女人欢喜得直蹦。床外沿躺着可怜的小帕齐，身上只裹着莫琳的披肩，别的什么也没有。国王穿着帕齐的小衣裳，差点儿没闷死，被挤到墙根，头上还缠了一圈又一圈的布。
 
 ===Original===
 “Oh, the little jewel,” says Mrs. Brophy, picking up little Patsy Mulligan, and setting herself on the bed; “he’s the dead cut of his father.”
 In that quare way women have Judy already had half a feeling that the child by some kind of magic was her own. So she spoke up sharp and said that the child was the image of her brother Mike.
 While they were disputing, Mrs. Brophy turned her head and saw the legs of the King below the edge of little Patsy’s dhress﻿—the dhress that he’d stole an’ put on.
 ===Chinese===
-「哟，小宝贝儿，」布罗菲太太抱起小帕齐，在床沿坐下说；「跟他爹一个模子刻的。」
+“哟，小宝贝儿，”布罗菲太太抱起小帕齐·马利根，在床沿坐下说；“跟他爹一个模子刻的。”
 
 女人家就有这么种说不清道不明的怪直觉，朱迪已经隐隐觉得，这娃娃不知怎地施了法术似的，真成了她自个儿的。于是她尖声抢白，说这孩子活脱脱是她兄弟迈克。
 
@@ -2890,9 +2886,9 @@ While they were disputing, Mrs. Brophy turned her head and saw the legs of the 
 Well, at this they laughed and titthered and doubled backward and forward on the bed, sniggering at the King and saying funny things about him, till, mad with the shame of the women looking at his bare knees, and stung be the provoking things they said, he did a very foolish thing;﻿—he took a pin from his clothes and gave Mrs. Brophy so cruel a prod that, big as she was, and proud as she was, it lifted her in three leaps across the floor. “Whoop! whoop!” she says, as she was going. Now, though heavy and haughty, Mrs. Brophy was purty nimble on her feet, for, red and indignant, she whirled in a twinkling. “Judy Casey,” says she, glowering and squaring off, “if that’s your ideeah of a good, funny joke, I’ll taiche you a betther!” she says.
 When Barney, outside listening with his heart in his mouth, heard the angry woices within, a great wakeness came into his chist, for he thought everything was over. Mrs. Mulligan pushed past him﻿—he lost the power to prevent her﻿—and he follyed her into the house with quaking knees. There was the uproar!
 ===Chinese===
-「看在上帝份上，凯西太太！」她把手搭在朱迪肩上说，「两个礼拜大的娃娃，你从前见过长这样一双脚的吗？帕齐·马利根这脚？」
+“看在上帝份上，凯西太太！”她把手搭在朱迪肩上说，“两个礼拜大的娃娃，你从前见过长这样一双脚的吗？帕齐·马利根这脚？”
 
-好家伙，这一来她们笑啊、咯咯啊，在床上前仰后合，冲着王挤眉弄眼，编着他的俏皮话；王呢，女人们盯着他光溜溜的膝盖，臊得他发疯，那些逗弄话又句句扎人，他便干了一件天大的蠢事——他从衣裳上拔下一根别针，照布罗菲太太狠狠一戳，戳得她那样一个大块头、大傲气的人，三蹦两跳蹿过了半间屋。「哎唷！哎唷！」她一路叫着。别看布罗菲太太又重又傲，脚下倒真麻利，只见她红着脸、憋着火，一转眼旋了回来。「朱迪·凯西，」她瞪着眼、叉着腰说，「要是这就是你们娘俩觉得好笑的玩笑，我教你个更好笑的！」她说。
+好家伙，这一来她们笑啊、咯咯啊，在床上前仰后合，冲着国王挤眉弄眼，编着他的俏皮话；国王呢，女人们盯着他光溜溜的膝盖，臊得他发疯，那些逗弄话又句句扎人，他便干了一件天大的蠢事——他从衣裳上拔下一根别针，照布罗菲太太狠狠一戳，戳得她那样一个大块头、大傲气的人，三蹦两跳蹿过了半间屋。“哎唷！哎唷！”她一路叫着。别看布罗菲太太又重又傲，脚下倒真麻利，只见她红着脸、憋着火，一转眼旋了回来。“朱迪·凯西，”她瞪着眼、叉着腰说，“要是这就是你觉得好笑的玩笑，我教你个更好笑的！”她说。
 
 外头的巴尼提心吊胆听着，一听见屋里起了怒声，胸口一软，只当全完了。马利根太太从他身边挤过去——他已经没力气拦了——他两腿打颤，跟着她进了屋。好一场鸡飞狗跳！
 
@@ -2903,7 +2899,7 @@ All turned questioning eyes to Barney, till his mind flutthered like a wounded p
 ===Chinese===
 三个人正劝着怒气冲冲的布罗菲太太，说准是被褥里别着的一根针，特德·墨菲上气不接下气，一把推开门。
 
-「斯坎兰神父要问，」他喊道，「娃娃到底怎么了，怎么抱不来教堂。」他说。
+“斯坎兰神父要问，”他喊道，“娃娃到底怎么了，怎么抱不来教堂。”他说。
 
 所有人都拿质问的眼光望向巴尼，望得他心神乱扑腾，像只受了伤的鹧鸪。这位倒霉汉子情急之下，只想起两种病来。
 
@@ -2912,38 +2908,38 @@ All turned questioning eyes to Barney, till his mind flutthered like a wounded p
 The fright was on. With a great cry, Mrs. Brophy dived for and picked up little Cornaylius and rushed with him out of the door and down the road; Mrs. Mulligan, thinking she had little Patsy, bekase of the clothes, snatched up the King﻿—his head still rowled in the cloth﻿—and darted up the road. She was clucking curses like an angry hen as she went, and hugging the King and coddling him, and crying over him and saying foolish baby langwidge, till he was so disgusted that he daytermined to give her a shock.
 “Oh, me poor little darling!” she sobbed, pressing the King’s head to her bosom﻿—“oh, Patsy, me jewel, have they kilt you entirely?”
 ===Chinese===
-「是半出麻疹，外加一点儿猩红热。」他说。这话再挑不出更糟的说法了。一见马利根太太脸上变色，他又赶紧添一句：「不过我看它不传染，太太。」
+“是半出麻疹，外加一点儿猩红热。”他说。这话再挑不出更糟的说法了。一见马利根太太脸上变色，他又赶紧添一句：“不过我看它不传染，太太。”
 
-恐慌当场炸开。布罗菲太太一声大叫，扑过去抱起小科尼利厄斯，冲出门顺着大路跑了；马利根太太认衣不认人，只当抱着的是小帕齐，一把捞起王——他脑袋上还缠着布——撒腿往路那头奔。她一路像只护崽的老母鸡咯咯地骂，又搂王、又哄王、又对着他抹眼泪、说些咿咿呀呀的娃娃话，腻味得王下了决心，要吓她一跳。
+恐慌当场炸开。布罗菲太太一声大叫，扑过去抱起小科尼利厄斯，冲出门顺着大路跑了；马利根太太认衣不认人，只当抱着的是小帕齐，一把捞起国王——他脑袋上还缠着布——撒腿往路那头奔。她一路像只护崽的老母鸡咯咯地骂，又搂国王、又哄国王、又对着他抹眼泪、说些咿咿呀呀的娃娃话，腻味得国王下了决心，要吓她一跳。
 
-「噢，我可怜的小心肝！」她抽抽搭搭，把王的脑袋按在胸口——「噢，帕齐，我的宝贝儿，他们是不是把你折腾死啦？」
+“噢，我可怜的小心肝！”她抽抽搭搭，把国王的脑袋按在胸口——“噢，帕齐，我的宝贝儿，他们是不是把你折腾死啦？”
 
 ===Original===
 At that the King spoke up in a clear, cowld woice.
 Misdoubting her ears, Mrs. Mulligan stopped and bent her head, listening to her baby.
 “Don’t worry for me, ma’am, thank you kindly,” says the baby, polite and sthrong. “Don’t throuble yourself about the general state of my robustness,” it says, “it’s thraymendous,” says the child﻿—“in fact, I never was betther.”
 ===Chinese===
-这当口，王用清亮冰凉的嗓音开了腔。
+这当口，国王用清亮冰凉的嗓音开了腔。
 
 马利根太太疑心自己耳朵出了毛病，站住脚，低下头听她的娃娃说话。
 
-「不用为我担心，太太，多谢您好意，」娃娃说，又客气又洪亮。「也不必为我的总体健康状态费心，」他说，「好得不得了，」这孩子说——「说实在的，我从没这么好过。」
+“不用为我担心，太太，多谢您好意，”娃娃说，又客气又洪亮。“也不必为我的总体健康状态费心，”他说，“好得不得了，”这孩子说——“说实在的，我从没这么好过。”
 
 ===Original===
 As cautiously as if she was unwrapping a rowl of butther Mrs. Mulligan began to unwind the cloth from about the King’s head.
 When this was done she flung up her face an’ yelled, “Ow! ow! ow!” and then came right up from the ground the second hard joult the King got that day.
 As he lay on his back fastening his strange clothes and thinking what he would do next, he could hear Mrs. Mulligan going down the road. She was making a noise something like a steam whustle.
 ===Chinese===
-马利根太太像剥一卷黄油那样小心翼翼，一圈一圈解开创在王头上的布。
+马利根太太像剥一卷黄油那样小心翼翼，一圈一圈解开缠在国王头上的布。
 
-布一解完，她仰面就是一声「哇！哇！哇！」——紧跟着，王那一天挨的第二个狠跟头，就这么结结实实落在了地上。
+布一解完，她仰面就是一声“哇！哇！哇！”——紧跟着，国王那一天挨的第二个狠跟头，就这么结结实实落在了地上。
 
 他仰面躺在地上，一面系他那身古怪的衣裳，一面寻思下一步，只听得马利根太太顺着大路远去的声音。那动静，活像一记蒸汽哨。
 
 ===Original===
 “Be-gorr,” says the King, sitting up and feeling of his back, “today, with the women, I’m playing the divil entirely!”
 ===Chinese===
-「乖乖，」王坐起身，摸着后腰说，「今儿个，跟这些娘们儿打交道，我可真把魔鬼当到家了！」
+“乖乖，”国王坐起身，摸着后腰说，“今儿个，跟这些娘们儿打交道，我可真把魔鬼当到家了！”
 
 ## III The Luck of the Mulligans / 三、马利根家的好运
 
@@ -2952,18 +2948,18 @@ The wee King of the Fairies sat in the dust of the road where Ann Mulligan had d
 Ow! Ow! Ow! What a terrible joult agin the ground Ann Mulligan gave him when she took the covering from his head and found his own face gazing up at her instead of her baby Patsy’s. He turned to shake his fist up the road, and twishted once more to shake his fist down the road.
 “Be the bones of Pether White,” he says, “what me and me subjects’ll do tonight to this parish’ll make the big wind seem like a cock’s breath!”
 ===Chinese===
-精灵们的小不点儿王，坐在安·马利根摔下他的那片路尘里。金冠上磕出好几个坑，身上还穿着的那件娃娃裙，又脏又破。
+精灵们的小不点儿国王，坐在安·马利根摔下他的那片路尘里。金冠上磕出好几个坑，身上还穿着的那件娃娃裙，又脏又破。
 
 哎唷！哎唷！哎唷！安·马利根解开头上的布，发现仰头望她的不是自家娃娃帕齐、而是他本人那张脸时，摔他摔得那叫一个狠。他转过身，朝路那头挥一拳，又拧回来，朝路这头挥一拳。
 
-「凭着彼得·怀特（Pether White）的骨头起誓，」他说，「今儿夜里我和我的臣民要给这堂区点颜色瞧瞧，叫那场大风灾比起来只算公鸡喘口气！」
+“凭着彼得·怀特（Pether White）的骨头起誓，”他说，“今儿夜里我和我的臣民要给这堂区点颜色瞧瞧，叫那场大风灾比起来只算公鸡喘口气！”
 
 ===Original===
 “But,” he says, again, “how’ll I hide meself till dark? Wirra! Wirra! if it were only sunset﻿—the sun has melted every power and charm and spell out of me﻿—the power has left my four bones. I can be seen and molested by any spalpeen that comes along; what’ll I do at all at all! I think I had best be getting through the fields back to Barney Casey’s. It’s little welcome they have for me there, but they must keep me saycret now for their own sakes.”
 With that he got upon his legs, and houldin’ up his white dhress, climbed through the stile into Casey’s field.
 The first thing he saw there was a thin but jolly-minded looking pig, pushing up roots with her nose and tossing them into the air through sheer divilment.
 ===Chinese===
-「可是，」他又说，「天黑前我往哪儿躲呢？哎呀呀！哎呀呀！这会儿要是日落了多好——太阳把我一身的法力、灵符、咒术全晒化了——力气都离开我这把骨头了。随便过来个什么无赖小贼，都能瞧见我、作践我；我到底、到底怎么办才好！我看，我最好还是穿田野，回巴尼·凯西家去。他们那儿见了我未必待见，可如今为了他们自个儿，也非把我藏着不可。」
+“可是，”他又说，“天黑前我往哪儿躲呢？哎呀呀！哎呀呀！这会儿要是日落了多好——太阳把我一身的法力、灵符、咒术全晒化了——力气都离开我这把骨头了。随便过来个什么无赖小贼，都能瞧见我、作践我；我到底、到底怎么办才好！我看，我最好还是穿田野，回巴尼·凯西家去。他们那儿见了我未必待见，可如今为了他们自个儿，也非把我藏着不可。”
 
 说着他爬起来，提起那身白裙子，钻过栅栏台阶，进了凯西家的田。
 
@@ -2974,22 +2970,22 @@ Dark-eyed Susan was she called, and she belonged to Tom Mulligan, the one-legged
 Mulligan was too tindher-hearted to sell her to be kilt, and too poor to keep her in victuals, so she roamed the fields, a shameless marauder and a nimble-footed freebooter.
 “Be-gorr, here’s luck!” said the little King; “since ’tis in Casey’s field, this must be Casey’s baste. I couldn’t ask betther; whinever a pig is frightened it runs to its own house; so I’ll just get on her back and ride down to Casey’s cabin.”
 ===Chinese===
-它名叫「黑眼苏珊」（Dark-eyed Susan），主人是独腿民谣歌手汤姆·马利根，照着那支有名的歌谣给它起的名。
+它名叫“黑眼苏珊”（Dark-eyed Susan），主人是独腿民谣歌手汤姆·马利根，照着那支有名的歌谣给它起的名。
 
 马利根心太软，不忍卖它换刀下肉；又太穷，供不起它嚼谷；于是它满田野晃荡，成了一员不知羞的劫掠健将、腿脚麻利的女飞贼。
 
-「乖乖，运气来了！」小王说；「它既在凯西家的田里，必是凯西家的畜生。再好不过了；猪一受惊，就往自个儿窝里跑；我骑上它的背，正好一路骑回凯西家的茅屋。」
+“乖乖，运气来了！”小国王说；“它既在凯西家的田里，必是凯西家的畜生。再好不过了；猪一受惊，就往自个儿窝里跑；我骑上它的背，正好一路骑回凯西家的茅屋。”
 
 ===Original===
 The King looked inquirin’ at Susan, and Susan looked impident suspicion at the King.
 “Oh, ho, ye beauty, you know what’s in me mind!” says he, whistlin’ and coaxin’ and sidlin’ up to her. A pig likes a compliment if it’s well tould, so Susan hung her head, grunted coquettish, and looked away. Taking adwantage of her head being turned, without another word, his Rile Highness ran over, laid hould of her ear, and with one graceful jump took an aisy saddle-sate on her back.
 This was the last thing the pig expected, so with one frightened squeal from Susan both of them were off like the wind through the fields toward Mulligan’s house, taking stones, ridges, and ditches like hurdle jumpers till they came in sight of a mud-plasthered cabin which stood on the hillside. A second afther the King’s hair stood straight up and his heart grew cowld, for there, sitting on the thrashold, with her family in a little crowd about her, was the woman who, misconsthruing him for her own child, had fled with him from Barney Casey’s, and, finding her mistake, had trun him into the high road.
 ===Chinese===
-王用征询的眼神看苏珊，苏珊用放肆而狐疑的眼神看王。
+国王用征询的眼神看苏珊，苏珊用放肆而狐疑的眼神看国王。
 
-「嗬，嗬，美人儿，你可知道我心里打的什么算盘！」他说着，吹着口哨，哄着，侧着身子往它跟前蹭。猪也爱听好话，只要说得地道，于是苏珊垂下头，风骚地哼了一声，把脸扭向一边。趁它扭头的空当，殿下大人二话不说，冲过去一把揪住它的耳朵，姿势漂亮地纵身一跳，稳稳当当骑上了猪背。
+“嗬，嗬，美人儿，你可知道我心里打的什么算盘！”他说着，吹着口哨，哄着，侧着身子往它跟前蹭。猪也爱听好话，只要说得地道，于是苏珊垂下头，风骚地哼了一声，把脸扭向一边。趁它扭头的空当，殿下大人二话不说，冲过去一把揪住它的耳朵，姿势漂亮地纵身一跳，稳稳当当骑上了猪背。
 
-这可大大出乎猪的意料，苏珊惊叫一声，两个便乘风而去，穿田越垄直奔马利根家，跳石头、跳田埂、跳沟渠，个个赛过跨栏高手，直到山坡上一座抹着泥巴的茅屋出现在眼前。下一秒，王的头发根根竖起，心里拔凉——那家门口台阶上坐着的，身边围着一小圈家人的，不是别人，正是那个错把他当成自家娃娃、把他从巴尼·凯西家抱走、发现认错了又把他摔上大路的那个女人。
+这可大大出乎猪的意料，苏珊惊叫一声，两个便乘风而去，穿田越垄直奔马利根家，跳石头、跳田埂、跳沟渠，个个赛过跨栏高手，直到山坡上一座抹着泥巴的茅屋出现在眼前。下一秒，国王的头发根根竖起，心里拔凉——那家门口台阶上坐着的，身边围着一小圈家人的，不是别人，正是那个错把他当成自家娃娃、把他从巴尼·凯西家抱走、发现认错了又把他摔上大路的那个女人。
 
 ===Original===
 About the ballad-maker’s door was gathered his whole family, listening to the wondherful tale being tould by Ann Mulligan. A frightened woman she was.
@@ -3001,18 +2997,18 @@ Indade, whin Ann Mulligan, afther dhropping the King in the road, raiched home s
 There she sat wringing her hands and waving back and forth. The fairy-man could aisily guess the story she was telling, and his flying steed was hurrying straight toward the house and nothing could stop it. They’d both be there in tin seconds.
 “Well, this time, anyhow, I’ll be kilt intirely,” says the King.
 ===Chinese===
-说来也是，安·马利根把王摔在路上回到家，当着丈夫和吓坏的孩子们，一头栽倒在门口，人事不省，直到小彼得（Pether）拿小圆杯舀水洒了她一脸才缓过来；她这才睁开眼，讲起老尼克怎么偷走了娃娃，又怎么顶了小帕齐的名儿，钻进她亲怀里的。
+说来也是，安·马利根把国王摔在路上回到家，当着丈夫和吓坏的孩子们，一头栽倒在门口，人事不省，直到小彼得（Pether）拿小圆杯舀水洒了她一脸才缓过来；她这才睁开眼，讲起老尼克怎么偷走了娃娃，又怎么顶了小帕齐的名儿，钻进她亲怀里的。
 
 她坐在那儿绞着手，前摇后晃。精灵一看就猜出她在讲什么故事，可他那匹飞骑直奔那屋子去了，什么也拦不住。十秒钟后，他们俩就到。
 
-「得，这一回横竖是死定了。」王说。
+“得，这一回横竖是死定了。”国王说。
 
 ===Original===
 Mrs. Mulligan turned to pint down the road to the place where she had dhropped the King, when, lo and behold, up the boreen and through the field they saw, coming at a thraymendous pace, Dark-eyed Susan and the King, riding her like a dhragoon.
 Mrs. Mulligan gave one screech and, lifting her petticoats, flew; the childher scurried off afther her like young rabbits.
 Tom, not being able to run bekase of his wooden leg, stood his ground, but at the same time raymembering more prayers an’ raypentin’ of more mane things he’d done than ever before since he was born.
 ===Chinese===
-马利根太太正转身要指大路上她摔下王的那个地方，说时迟那时快，众人看见从小巷里、从田野间，黑眼苏珊驮着王，龙骑兵似的，风驰电掣而来。
+马利根太太正转身要指大路上她摔下国王的那个地方，说时迟那时快，众人看见从小巷里、从田野间，黑眼苏珊驮着国王，龙骑兵似的，风驰电掣而来。
 
 马利根太太一声尖叫，撩起裙子就跑；孩子们像一窝小兔子，撒腿追着她四散奔逃。
 
@@ -3025,7 +3021,7 @@ That howl finished Tom entirely, so that whin his Majesty crawled through the ho
 ===Chinese===
 他笃定，那猪身上驮的不是别人，正是老尼克本尊。
 
-这时新的危险猛地蹿到王面前。猪直奔它在树篱上最熟的那个洞，王一见那洞口的大小，嗷地叫了一声——他知道要被甩下来了。他紧紧贴住猪背，缩起双腿。果不其然，他从猪背上滑脱，一屁股坐在硬地上，那身皇家衣裳，后背撕掉了一半。
+这时新的危险猛地蹿到国王面前。猪直奔它在树篱上最熟的那个洞，国王一见那洞口的大小，嗷地叫了一声——他知道要被甩下来了。他紧紧贴住猪背，缩起双腿。果不其然，他从猪背上滑脱，一屁股坐在硬地上，那身皇家衣裳，后背撕掉了一半。
 
 那一声嗥叫彻底要了汤姆的命，等陛下大人跟着猪从洞里爬出来、朝他走过来时，这位民谣歌手对自个儿灵魂能不能得救，已经连两便士都不肯押了。不过他还是强打精神，在那情势之下装出最好、最亲热的一张脸。他木腿蹭着地，揪着脑门上一撮胡萝卜色头发，汤姆甜甜地开了腔：
 
@@ -3034,22 +3030,22 @@ That howl finished Tom entirely, so that whin his Majesty crawled through the ho
 Hearing them words, the King looked mighty plazed. “If you’re Tom Mulligan, the ballad-maker,” he says, coming over smiling, “it’s proud and happy I am to meet you! I’m no less than Brian Connors, the King of the Good People,” he says, dhrawing himself up and trying to look grand. “It’s many’s the fine ballad of yours we sing in Sleive-na-mon.”
 “But little Patsy,” stammered Tom; “sure your Majesty wouldn’t take him from us; he’s our twelfth and rounds out the dozen, you know.”
 ===Chinese===
-「您老日安。别西卜太太和孩子们都好啊？听说大人府上一门清亮、个个俊俏。哎呀，像我这样的人，可怜的汤姆·马利根，一个唱民谣的，哪配您老人家惦记呢。」
+“您老日安。别西卜太太和孩子们都好啊？听说大人府上一门清亮、个个俊俏。哎呀，像我这样的人，可怜的汤姆·马利根，一个唱民谣的，哪配神父大人惦记呢。”
 
-听了这话，王满脸放光。「你要是民谣歌手汤姆·马利根，」他笑吟吟走上前说，「那见着你，我可是又体面又欢喜！我不是别人，正是布莱恩·康纳斯，好人们的王。」他挺起胸脯，努力摆出威仪。「你那些好歌谣，我们在斯利夫纳蒙唱的可多了。」
+听了这话，国王满脸放光。“你要是民谣歌手汤姆·马利根，”他笑吟吟走上前说，“那见着你，我可是又体面又欢喜！我不是别人，正是布莱恩·康纳斯，好人们的王。”他挺起胸脯，努力摆出威仪。“你那些好歌谣，我们在斯利夫纳蒙唱的可多了。”
 
-「可是小帕齐，」汤姆结结巴巴地说；「陛下总不至于把他从我们身边带走吧；他是我们第十二个，正凑齐一打，您知道的。」
+“可是小帕齐，”汤姆结结巴巴地说；“陛下总不至于把他从我们身边带走吧；他是我们第十二个，正凑齐一打，您知道的。”
 
 ===Original===
 “Have no fear,” says the fairy; “Patsy’ll be here safe and sound at nightfall. If you stand friend to me this day the divil a friend you’ll ever need agin as long as you live!” With that the King up and tould him all the day’s happenin’s and misfortunes. Tom could hardly belave his eyes or his ears. He was so happy he begun in his mind making a ballad about himself and the King that minute.
 “Ow!” says the King, bending his back and houlding his head, “whin I think of the ondacencies I wint true this day!”
 “Your Majesty’ll go through no more,” says Tom. With that he went stumping away to call back the wife and childher.
 ===Chinese===
-「不用怕，」精灵说；「天一擦黑，帕齐就平平安安回来了。你今天只要肯帮我这个忙，往后一辈子，保你再不用求第二个朋友！」说着，王把这全天的事和霉运，原原本本讲给他听。汤姆简直不敢信自己的眼睛和耳朵。他欢喜得当场在心里打起了腹稿，编一支关于他和王的歌谣。
+“不用怕，”精灵说；“天一擦黑，帕齐就平平安安回来了。你今天只要肯帮我这个忙，往后一辈子，保你再不用求第二个朋友！”说着，国王把这全天的事和霉运，原原本本讲给他听。汤姆简直不敢信自己的眼睛和耳朵。他欢喜得当场在心里打起了腹稿，编一支关于他和国王的歌谣。
 
-「哎唷！」王弓着背、抱着头说，「一想起我今天受的那些腌臜气哟！」
+“哎唷！”国王弓着背、抱着头说，“一想起我今天受的那些腌臜气哟！”
 
-「陛下再不用受第二回了，」汤姆说。说着他蹬蹬蹬走开，去把老婆孩子唤回来。
+“陛下再不用受第二回了，”汤姆说。说着他蹬蹬蹬走开，去把老婆孩子唤回来。
 
 ===Original===
 In a few minutes the ruler of the nighttime was sitting on Mulligan’s table ating the last petatie and dhrinking the last sup of new milk that was in the house. The King dhrained the cup an’ smacked his lips. “Now sing us a ballad, Tom Mulligan, my lad,” says he, leaning back against the empty milk-crock and crossing his legs like a tailor. Ann Mulligan nodded approvin’ from where she sat, proud and contented on the bed, the childher smiled up from the mud floor. So Tom, who was a most maylodious man, just as his wife was a most harmonious woman, up and sang the ballad of Hugh Reynolds:
@@ -3059,15 +3055,15 @@ In a few minutes the ruler of the nighttime was sitting on Mulligan’s table at
  My love has been bethrayed, she’s a sore loss to me.”
 There’s most of the time thirty-two varses to that song, and Tom sang them all without skippin’ a word.
 ===Chinese===
-不出几分钟，黑夜的主宰已经坐在马利根家的桌上，吃着屋里最后一个土豆，喝着最后一口鲜奶。王喝干杯底，咂了咂嘴。「现在给我们唱支歌吧，汤姆·马利根，我的小伙子，」他说，往后一靠，倚着空奶罐，像裁缝似的盘起腿。安·马利根坐在床上，一脸的骄傲和满足，赞许地点着头；孩子们在泥地上仰脸笑。于是汤姆——一个顶顶悠扬的男人，正如他老婆是个顶顶婉转的女人——张口唱起了休·雷诺兹（Hugh Reynolds）的歌谣：
+不出几分钟，黑夜的主宰已经坐在马利根家的桌上，吃着屋里最后一个土豆，喝着最后一口鲜奶。国王喝干杯底，咂了咂嘴。“现在给我们唱支歌吧，汤姆·马利根，我的小伙子，”他说，往后一靠，倚着空奶罐，像裁缝似的盘起腿。安·马利根坐在床上，一脸的骄傲和满足，赞许地点着头；孩子们在泥地上仰脸笑。于是汤姆——一个顶顶悠扬的男人，正如他老婆是个顶顶婉转的女人——张口唱起了休·雷诺兹（Hugh Reynolds）的歌谣：
 
-> 「我名叫休·雷诺兹，出身正经人家；
+> “我名叫休·雷诺兹，出身正经人家；
 
  我生在卡文郡（County Cavin），你一望便知。
 
  只因爱上一位姑娘，名叫凯瑟琳·麦凯布（Catherine McCabe），
 
- 我的爱情被人辜负，痛失所爱，伤在心里。」
+ 我的爱情被人辜负，痛失所爱，伤在心里。”
 
 这歌通常有三十二段，汤姆一段没落、一字没跳，从头唱到了尾。
 
@@ -3080,11 +3076,11 @@ Then King Brian trew back his head and, shutting his eyes, sung another ballad o
  He comes from the town of Drumscullen in the County Cavan,
  an’ Hugh Reynolds is his name.”
 ===Chinese===
-「有本事压过它，布莱恩·康纳斯王，」他末了说。「我向你挑战！」
+“有本事压过它，布莱恩·康纳斯王，”他末了说。“我向你挑战！”
 
 于是布莱恩王仰起头，闭上眼，唱起了另一支四十七段的歌谣，正是凯瑟琳·麦凯布回给休·雷诺兹的那一支，开头是这样：
 
-> 「天下标致的姑娘们啊，不论你们在哪方，
+> “天下标致的姑娘们啊，不论你们在哪方，
 
  只要你们肯侧耳，听我细说端详，
 
@@ -3092,7 +3088,7 @@ Then King Brian trew back his head and, shutting his eyes, sung another ballad o
 
  他家在卡文郡的德拉姆斯卡伦（Drumscullen）镇上，
 
- 休·雷诺兹就是他的名和姓。」
+ 休·雷诺兹就是他的名和姓。”
 
 ===Original===
 One song brought out another finer than the first, until the whole family, childher and all, jined in singing “Willie Reilly and His Dear Colleen Bawn.”
@@ -3101,9 +3097,9 @@ The King chose Mrs. Ann Mulligan for a partner.
 ===Chinese===
 一支歌引出另一支更好的，唱到后来，全家老小连娃娃带大人，齐声唱起了《威利·雷利和他心爱的姑娘》。
 
-听着他们唱，你能年轻回二十岁。每段唱到末尾，马利根全家都利利索索收住声，单让王一个人拖着颤音唱完。黑眼苏珊站在关着的门里蹭痒，又欢喜又纳闷；就这样，甜歌和老故事当中，钟头过得跟分钟一样快；末了，民谣歌手把桌子往后一推，给提琴定弦，全家——至少是所有到了能站岁数的——笑吟吟地面对面站好，预备跳舞。
+听着他们唱，你能年轻回二十岁。每段唱到末尾，马利根全家都利利索索收住声，单让国王一个人拖着颤音唱完。黑眼苏珊站在关着的门里蹭痒，又欢喜又纳闷；就这样，甜歌和老故事当中，钟头过得跟分钟一样快；末了，民谣歌手把桌子往后一推，给提琴定弦，全家——至少是所有到了能站岁数的——笑吟吟地面对面站好，预备跳舞。
 
-王挑了安·马利根太太做舞伴。
+国王挑了安·马利根太太做舞伴。
 
 ===Original===
 The fiddle struck a note, the bare, nimble feet raised. “Rocky Roads to Dublin” was the tune.
@@ -3113,20 +3109,20 @@ The twinkling feet fell together. Smiles and laughter and jostling and jollity b
 ===Chinese===
 提琴起了个音，光脚板轻快地抬起。曲子是《通往都柏林的石头路》。
 
-> 「嘀嘚，嘀嘚，嘀；嘀嘚，嘀嘚，滴得嘚。
+> “嘀嘚，嘀嘚，嘀；嘀嘚，嘀嘚，滴得嘚。
 
- 嘀嘚，嘀嘚，嘀，石头路通都柏林。」
+ 嘀嘚，嘀嘚，嘀，石头路通都柏林。”
 
-飞快的脚点齐齐落地。笑闹、推挤、欢腾像一场夏日骤雨，轰隆隆滚过全屋。歌声、踏步、蹦跳，随着疯狂的曲调盘旋直上，直到冷不丁——「笃，笃，笃！」——鞭子把敲在门上，一条条腿齐刷刷僵住。
+飞快的脚点齐齐落地。笑闹、推挤、欢腾像一场夏日骤雨，轰隆隆滚过全屋。歌声、踏步、蹦跳，随着疯狂的曲调盘旋直上，直到冷不丁——“笃，笃，笃！”——鞭子把敲在门上，一条条腿齐刷刷僵住。
 
 ===Original===
 “Murther in Irish,” whispered little Mickey Mulligan, “ ’tis Father Scanlan himself that’s in it!”
 Ochone mavrone! what a change from merrymaking and happiness to fright and scandalation was there! The Master of the Fairies, sure that Father Scanlan had the scent of him, tried to climb up on to the settle-bed, but was too wake from fear, so Mrs. Mulligan histed him and piled three childher on top of the King to hide him just as Father Scanlan pushed open the door.
 The priest stood outside, houlding his horse with one hand and pintin’ his whip with the other.
 ===Chinese===
-「爱尔兰话讲：杀人啦，」小米基·马利根（Mickey Mulligan）悄悄说，「外头正是斯坎兰神父他老人家！」
+“爱尔兰话讲：杀人啦，”小米基·马利根（Mickey Mulligan）悄悄说，“外头正是斯坎兰神父他老人家！”
 
-苦哇苦哇！刚才还是欢喜热闹，转眼成了惊惶失色！精灵们的首领笃定斯坎兰神父闻到他的味儿了，想爬上柜床去，偏偏吓得手脚发软，还是马利根太太把他托上去，又摞了三个孩子压在王身上遮掩，正这时，斯坎兰神父推门进来了。
+苦哇苦哇！刚才还是欢喜热闹，转眼成了惊惶失色！精灵们的首领笃定斯坎兰神父闻到他的味儿了，想爬上柜床去，偏偏吓得手脚发软，还是马利根太太把他托上去，又摞了三个孩子压在国王身上遮掩，正这时，斯坎兰神父推门进来了。
 
 神父站在门外，一手牵着马，一手指着鞭子。
 
@@ -3135,22 +3131,22 @@ The priest stood outside, houlding his horse with one hand and pintin’ his whi
 “Whist!” says Tom Mulligan, hobblin’ over and going outside, with the fiddle undher his arrum, “ ’tis little Patsy, the baby, and he ain’t dressed dacint enough for your riverence to see,” whuspered the villain.
 “Tom Mulligan,” says the priest, shaking his whip, “you’re an idle, shiftless, thriftless man, and a cryin’ shame and a disgrace to my flock; if you had two legs I’d bate you within an inch of your life!” he says, lookin’ stern at the fiddler.
 ===Chinese===
-「床上藏的什么，你这个流浪汉？」他说。
+“床上藏的什么，你这个流浪汉？”他说。
 
-「嘘！」汤姆·马利根一瘸一拐挪出去，胳肢窝里夹着提琴，「是小帕齐，那娃娃，他穿得不够体面，怕污了您老人家的眼。」这坏小子悄声说。
+“嘘！”汤姆·马利根一瘸一拐挪出去，胳肢窝里夹着提琴，“是小帕齐，那娃娃，他穿得不够体面，怕污了神父大人的眼。”这坏小子悄声说。
 
-「汤姆·马利根，」神父抖着鞭子说，「你这个好吃懒做、没出息、不会过日子的家伙，是我教群里的一个哭笑不得的耻辱；你要是有两条腿，我非打得你只剩一口气！」他板着脸瞪着拉琴的说。
+“汤姆·马利根，”神父抖着鞭子说，“你这个好吃懒做、没出息、不会过日子的家伙，是我教群里的一个哭笑不得的耻辱；你要是有两条腿，我非打得你只剩一口气！”他板着脸瞪着拉琴的说。
 
 ===Original===
 “Faith, and it’s sorry I am now for my other leg,” says Tom, “for it’s well I know that whin your riverence scolds and berates a man you only give him half a shilling or so, but if you bate him as well, your riverence sometimes empties your pockets to him.”
 ’Twas hard for the priest to keep an ill-natured face, so he smiled; but as he did, without knowing it, he let fly a shot that brought terror to the heart of the ballad-maker.
 “God help me with you and the likes of you,” says the priest, thrying to look savare; “you keep me from morning till night robbing Pether to pay Paul. Barney Casey, the honest man, gives me a crown for baptising his child, and tin minutes afther I must give that same money to a blaggard!”
 ===Chinese===
-「说真的，我这会儿倒可惜起我那条腿来了，」汤姆说，「因为我太清楚了：您老人家光骂人、数落人，那顶多罚半个先令上下；可要是再打一顿，您老人家有时候就得把人兜里的钱掏给他了。」
+“说真的，我这会儿倒可惜起我那条腿来了，”汤姆说，“因为我太清楚了：神父大人光骂人、数落人，那顶多施舍半个先令上下；可要是再打一顿，神父大人有时候就得掏空自个儿的腰包全给他了。”
 
 神父绷着恶脸可不容易，绷着绷着就笑了；可他一笑，不觉间放出的一箭，直穿民谣歌手的心窝。
 
-「上帝帮我对付你们这路人吧，」神父说，想装出严厉的样子；「你们害我从早到晚拆东墙补西墙。巴尼·凯西，老实人，为孩子受洗给我一克朗；十分钟后，这笔钱原封不动就得送进一个流氓的腰包！」
+“上帝帮我对付你们这路人吧，”神父说，想装出严厉的样子；“你们害我从早到晚拆东墙补西墙。巴尼·凯西，老实人，为孩子受洗给我一克朗；十分钟后，这笔钱原封不动就得送进一个流氓的腰包！”
 
 ===Original===
 Well, whin Mulligan heard that his own little Patsy had been baptised agin at the instigation of that owdacious imposthure, Barney Casey, the ballad-maker’s neck swelled with rage. But worse was to come. Gulping a great lump down his throat he axed:
@@ -3159,7 +3155,7 @@ There was a thremble in the poor man’s woice.
 ===Chinese===
 好家伙，马利根一听说，自个儿的小帕齐竟让那个无法无天的骗子巴尼·凯西撺掇着，又受了一回洗，民谣歌手的脖子都气粗了。可更糟的还在后头。他咽下一大口堵在喉咙里的东西，问：
 
-「您老人家给娃娃起的什么名？」
+“神父大人给娃娃起的什么名？”
 
 可怜人嗓音里带着颤。
 
@@ -3168,9 +3164,9 @@ There was a thremble in the poor man’s woice.
 The groan Tom Mulligan let out of him was heart-rendering. “Bonyface! Oh, my poor little Patsy; bad scran to you, Barney Casey! My own child turned into a German man﻿—oh, Bonyface!”
 The priest was too busy mounting his horse to hear what the ballad-maker said, but just before starting the good man turned in his saddle.
 ===Chinese===
-「博尼法斯，」神父说，脚尖已踩上马镫。「今天是圣博尼法斯（St. Bonyface）节，一位了不——起的主教。他是德国人。」斯坎兰神父说。
+“博尼法斯，”神父说，脚尖已踩上马镫。“今天是圣博尼法斯（St. Bonyface）节，一位了不——起的主教。他是德国人。”斯坎兰神父说。
 
-汤姆·马利根放出的那声哀叹，撕心裂肺。「博尼法斯！噢，我可怜的小帕齐；叫你不得好死，巴尼·凯西！我亲生的娃，变成个德国人——噢，博尼法斯！」
+汤姆·马利根放出的那声哀叹，撕心裂肺。“博尼法斯！噢，我可怜的小帕齐；叫你不得好死，巴尼·凯西！我亲生的娃，变成个德国人——噢，博尼法斯！”
 
 神父忙着上马，没听见民谣歌手嘟囔的什么，可临动身前，好人儿在鞍上回过头来。
 
@@ -3179,18 +3175,18 @@ The priest was too busy mounting his horse to hear what the ballad-maker said, b
 “You’ll find no ignorant person up this road,” called Tom, in a broken woice, “but Felix O’Shaughnessy, and he’s not so bad, only he don’t belave in ghosts,” cried Mulligan.
 Even as the ballad-maker turned to go in the door the sun, shooting one red, angry look at the world, dhropped below the western mountains. The King jumped from the bed.
 ===Chinese===
-「差点儿忘了我的正事，」他说。「有个小老头——他们那号人，人家管叫矮人——从什么跑江湖的班子或是大篷车队走失了，要不就是今儿早上叫老佩吉·柯林斯从什么地方偷出来的——到底哪种我也拿不准。叫孩子们找找他去，好好待他。我这就沿路把消息传开。没见识的人兴许会亏待他。」神父大人说着，动身上路。
+“差点儿忘了我的正事，”他说。“有个小老头——他们那号人，人家管叫矮人——从什么跑江湖的班子或是大篷车队走失了，要不就是今儿早上叫老佩吉·柯林斯从什么地方偷出来的——到底哪种我也拿不准。叫孩子们找找他去，好好待他。我这就沿路把消息传开。没见识的人兴许会亏待他。”神父大人说着，动身上路。
 
-「这条路往上，您找不着没见识的人，」汤姆哑着嗓子喊道，「就一个菲利克斯·奥肖内西（Felix O'Shaughnessy），他也不算坏，就是不信鬼。」马利根喊。
+“这条路往上，您找不着没见识的人，”汤姆哑着嗓子喊道，“就一个菲利克斯·奥肖内西（Felix O'Shaughnessy），他也不算坏，就是不信鬼。”马利根喊。
 
-民谣歌手转身进门那会儿，太阳朝世界射出愤怒的最后一瞥红光，沉下了西边的群山。王从床上跳了起来。
+民谣歌手转身进门那会儿，太阳朝世界射出愤怒的最后一瞥红光，沉下了西边的群山。国王从床上跳了起来。
 
 ===Original===
 “The charms have come back to me. I feel in my four bones the power, for ’tis sunset. I’m a greater man now than any king on his trone,” says he. “Do you sind word to Barney and Judy Casey that if they don’t bring little Patsy and my green velvet cloak and the silver-topped noggin and stand ferninst me on this floor within half an hour, I’ll have the both of thim presners in Sleive-na-mon before midnight, to walk on all-fours the rest of their lives. As for you, my rayspected people,” he says, “a pleasanter afthernoon I seldom spint, and be ready to get your reward.”
 With thim words he vanished. Their surprise at his disappearance was no sooner over than the Mulligans began hunting vessels in which to put the goold the fairy was going to give them.
 Ann Mulligan was dragging in from outside an empty tub when shamefaced Judy Casey passed in, carrying little Patsy Mulligan. Behind her slunk Barney, her husband, houlding the green cloak and the silver-topped noggin.
 ===Chinese===
-「法术回到我身上了。我浑身的骨头都觉出力量来了，因为日落了。这会儿我比任何宝座上的王都大，」他说。「你捎话给巴尼和朱迪·凯西：半个钟头之内，他们要是抱着小帕齐、带上我的绿丝绒斗篷和那只银盖小圆杯，站到我这儿的地面上来，还则罢了；不然，午夜之前，我叫他们两个双双做斯利夫纳蒙的囚徒，下半辈子四肢着地爬着走。至于你们，我尊敬的一家人，」他说，「这么痛快的下半晌我少有消受过，备好了领你们的赏吧。」
+“法术回到我身上了。我浑身的骨头都觉出力量来了，因为日落了。这会儿我比任何宝座上的王都大，”他说。“你捎话给巴尼和朱迪·凯西：半个钟头之内，他们要是抱着小帕齐、带上我的绿丝绒斗篷和那只银盖小圆杯，站到我这儿的地面上来，还则罢了；不然，午夜之前，我叫他们两个双双做斯利夫纳蒙的囚徒，下半辈子四肢着地爬着走。至于你们，我尊敬的一家人，”他说，“这么痛快的下半晌我少有消受过，备好了领你们的赏吧。”
 
 说完这些话，他就不见了。众人对他消失的惊愕还没缓过来，马利根一家已经满屋翻找家伙什，好盛精灵要赏他们的金子。
 
@@ -3201,7 +3197,7 @@ Ann Mulligan was dragging in from outside an empty tub when shamefaced Judy Case
 Whilst she was speaking those words the ruler of the fairies sprung over the threshold and laid a white bundle on the table. The household crowded up close around.
 Without a word the fairy dhrew the cover from the white bundle, an’ there, like a sweet, pink rose, lay sleepin’ on its white pillow the purtiest baby you ever set your two livin’ eyes on.
 ===Chinese===
-「我抱了他一天，安·马利根，」朱迪说着，把小帕齐交还他娘，「虽说撒手离去，我这颗干瘪的可怜心要碎了，可他本是你的，喏，还给你。」
+“我抱了他一天，安·马利根，”朱迪说着，把小帕齐交还他娘，“虽说撒手离去，我这颗干瘪的可怜心要碎了，可他本是你的，喏，还给你。”
 
 她话音未落，精灵们的首领翻过门槛，把一个白包袱放上了桌。全家老小紧紧围拢过来。
 
@@ -3214,7 +3210,7 @@ Barney stood a long time with bowed head, looking at the child and thinking hard
 ===Chinese===
 朱迪倒抽一大口凉气——这正是当年精灵们从梅奥郡她身边偷走的那个孩子，一分不差。
 
-「论理，你们不配从我这里得什么，」王说，「可安·马利根——好女人——开了口，我就赏你们一个情。你们可以领回这娃娃，也可以拿一百镑。自己挑吧，巴尼·凯西。」
+“论理，你们不配从我这里得什么，”国王说，“可安·马利根——好女人——开了口，我就赏你们一个情。你们可以领回这娃娃，也可以拿一百镑。自己挑吧，巴尼·凯西。”
 
 巴尼垂着头站了好半天，望着娃娃，苦苦地想。你们可想而知这是多要紧的一道题。自家的娃娃，比一百镑值钱；可别人家的娃娃有的是，浑身还是毛病。马利根一家仰脸瞅着他，他老婆朱迪一双饥渴的眼睛把他剜来剜去。末了他开了口，慢得很：
 
@@ -3223,11 +3219,11 @@ Barney stood a long time with bowed head, looking at the child and thinking hard
 “Divil a fear of you takin’ the hundhred pounds!” snapped his wife, Judy, grabbing up the child. An’ thin the two women, turning on him, fell to abusin’ and ballyraggin’ the Man without Childher, till sorra bit of courage was left in his heart.
 “I promised you yer choice, and they’ll lave you no choice,” says the King, looking vexed. “Well, here’s the hundhred pounds, and let Judy keep the child.”
 ===Chinese===
-「我改主意了，」他说。「人们老跟我说，孩子是个麻烦、是操心、是拖累，搁昨天，拿克莱尔郡（County Clare）来换那个小家伙我都肯。经过今天这一遭，我知道这话不假，所以——我要那一百镑。」他说。
+“我改主意了，”他说。“人们老跟我说，孩子是个麻烦、是操心、是拖累，搁昨天，拿克莱尔郡（County Clare）来换那个小家伙我都肯。经过今天这一遭，我知道这话不假，所以——我要那一百镑。”他说。
 
-「你要敢拿那一百镑才怪！」他老婆朱迪厉声说，一把抱起娃娃。跟着两个女人掉转炮口，把这个「没有孩子的男人」好一顿臭骂、痛骂，骂得他心里连一星半点的胆气都没剩下。
+“你要敢拿那一百镑才怪！”他老婆朱迪厉声说，一把抱起娃娃。跟着两个女人掉转炮口，把这个“没有孩子的男人”好一顿臭骂、痛骂，骂得他心里连一星半点的胆气都没剩下。
 
-「我答应过让你挑，可她们不给你挑的份儿，」王说，一脸的无奈。「罢了，这是一百镑，娃娃就归朱迪留着吧。」
+“我答应过让你挑，可她们不给你挑的份儿，”国王说，一脸的无奈。“罢了，这是一百镑，娃娃就归朱迪留着吧。”
 
 ===Original===
 Whin the fairy turned to the ballad-maker the hearts of all the Mulligans stopped still.
@@ -3236,20 +3232,20 @@ Whin the fairy turned to the ballad-maker the hearts of all the Mulligans stoppe
 ===Chinese===
 精灵转向民谣歌手时，马利根全家老小的心一齐停了跳。
 
-「好了，我的好汉子，我的独腿天才，」他说，「你要失望了。你以为我会给你荣华富贵，可我不给。」这话一出，汤姆的下巴掉到了胸口，最小的几个马利根哇哇哭起来。
+“好了，我的好汉子，我的独腿天才，”他说，“你要失望了。你以为我会给你荣华富贵，可我不给。”这话一出，汤姆的下巴掉到了胸口，最小的几个马利根哇哇哭起来。
 
-「我不让你富贵，正因为你是个天生的民谣歌手、编好故事的巧手、一个天才——天才一旦富了，他身上的歌就全没了，人也毁了。一个人的心弦，得时常绷到快断，才拉得出好曲子。我不毁你，汤姆·马利根。
+“我不让你富贵，正因为你是个天生的民谣歌手、编好故事的巧手、一个天才——天才一旦富了，他身上的歌就全没了，人也毁了。一个人的心弦，得时常绷到快断，才拉得出好曲子。我不毁你，汤姆·马利根。
 
 ===Original===
 “Besides,” he says, “as you are a natural-born ballad-maker, you’d kill yourself the first year thryin’ to spind all your money at wanst. But I’ll do betther for you than to make you rich. Ann Mulligan, do you clear the table an’ put my silver-topped noggin on the edge of it,” says he.
 When Ann Mulligan did as she was bid the King put the green cloak on his chowlders and, raising his hand, pointed to the silver-covered noggin. Everyone grew still and frightened.
 “Noggin, noggin, where’s your manners?” he says, very solemn.
 ===Chinese===
-「再说了，」他说，「你既是天生唱歌编歌的人，头一年里想把一辈子钱一口气花完，能把自己活活累死。可我不叫你富，我要给你比富贵更好的。安·马利根，把桌子收拾干净，把我的银盖小圆杯搁在桌沿上。」他说。
+“再说了，”他说，“你既是天生唱歌编歌的人，头一年里想把一辈子钱一口气花完，能把自己活活累死。可我不叫你富，我要给你比富贵更好的。安·马利根，把桌子收拾干净，把我的银盖小圆杯搁在桌沿上。”他说。
 
-安·马利根照办之后，王把绿斗篷披上肩，抬手指着那只带银盖的小圆杯。人人都屏住气，又惊又怕。
+安·马利根照办之后，国王把绿斗篷披上肩，抬手指着那只带银盖的小圆杯。人人都屏住气，又惊又怕。
 
-「小圆杯，小圆杯，你的规矩哪儿去了？」他一字一顿地说。
+“小圆杯，小圆杯，你的规矩哪儿去了？”他一字一顿地说。
 
 ===Original===
 At the last word the silver lid flew open, and out of the cup hopped two little men dhressed all in black, dhragging something afther them that began to grow and grow amazing. So quickly did they work, and so swiftly did this thing they brought twirl and change and turn into different articles that the people hadn’t time to mark what form it was at first, only they saw grow before their astonished eyes tay-cups and dishes and great bowls, an’ things like that.
@@ -3260,25 +3256,25 @@ In a minute the table was laid with a white cloth like the quality have, and chi
 
 一分钟后，桌上铺好了白桌布，跟上等人家用的一样，还摆上了细瓷碟子和刀叉。
 
-「小圆杯，小圆杯，你的规矩哪儿去了？」王又说了一遍。小人们又从小圆杯里拖出些东西，长成了一大烤盘羊肉、煮萝卜，白面包和黄油，土豆，还有一壶壶茶。
+“小圆杯，小圆杯，你的规矩哪儿去了？”国王又说了一遍。小人们又从小圆杯里拖出些东西，长成了一大烤盘羊肉、煮萝卜，白面包和黄油，土豆，还有一壶壶茶。
 
 ===Original===
 “Noggin, noggin, where’s your manners?” says the King, for the last time.
 At that the little black men, afther puttin’ a silver shillin’ beside every plate at the table, jumped into the noggin an’ pulled down its lid.
 Whin the ating and drinking and jollity were at their hoight the King arose, drew tight his crown on his head, and pointing once more to the silver-covered noggin, said:
 ===Chinese===
-「小圆杯，小圆杯，你的规矩哪儿去了？」王说了最后一遍。
+“小圆杯，小圆杯，你的规矩哪儿去了？”国王说了最后一遍。
 
 这一声令下，小黑衣人往每只盘子旁边各放了一枚银先令，然后跳回小圆杯里，拉上了盖子。
 
-吃喝笑闹到了顶点，王站起身，把王冠往头上紧了紧，又指向那只银盖小圆杯，说道：
+吃喝笑闹到了顶点，国王站起身，把王冠往头上紧了紧，又指向那只银盖小圆杯，说道：
 
 ===Original===
 “This is my gift to you and your reward, Tom Mulligan, maker of ballads and journeyman worker in fine tales. ’Tis more than your wish was. Nayther you nor anyone who sits at your table, through all your life, will ever want a bite to ate or a sup to dhrink, nor yet a silver shilling to cheer him on his way. Good luck to all here and goodbye!” Even as they looked at the King he was gone, vanished like a light that’s blown out﻿—and they never saw him more.
 But the news spread. Musicianers, poets, and storytellers, and jayniouses flocked to the ballad-maker’s cabin from all over Ireland. Any fine day in the year one might see them gather in a dozen knots before his door and into as many little crowds about the stable. In each crowd, from morning till night, there was a chune being played, a ballad sung, or a story being tould. Always one could find there blacksmiths, schoolmasters, and tinkers, and all trades, but the greater number be far, av coorse, were beggarmen.
 Nor is that same to be wondhered at, bekase every jaynious, if he had his own way and could folly his own heart’s desire’d start tomorrow at daybreak with the beggarman’s staff and bag.
 ===Chinese===
-「这就是我送你的礼物，你的报偿，汤姆·马利根，编民谣的人，做精细故事的手艺人。这比你许的愿还多。这辈子，不管是你，还是坐到你桌前的任何人，永远缺不了一口吃的、一口喝的，也永远有一枚银先令，给他上路壮行。祝这里的各位好运，别了！」众人望着王的当儿，他已没了踪影，像一盏吹灭的灯——从此他们再没见过他。
+“这就是我送你的礼物，你的报偿，汤姆·马利根，编民谣的人，做精细故事的手艺人。这比你许的愿还多。这辈子，不管是你，还是坐到你桌前的任何人，永远缺不了一口吃的、一口喝的，也永远有一枚银先令，给他上路壮行。祝这里的各位好运，别了！”众人望着国王的当儿，他已没了踪影，像一盏吹灭的灯——从此他们再没见过他。
 
 可消息传开了。乐师、诗人、讲故事的人、各路天才，从爱尔兰四面八方涌到民谣歌手的茅屋前。一年里随便哪个好天，都能看见他们在他门口聚成一堆又一堆，在马棚边上围成一圈又一圈。每一圈里，从早到晚，不是有人奏着曲子，就是有人唱着歌谣、讲着故事。那儿总有铁匠、教书先生、补锅匠，五行八作俱全；不过不用说，人数压倒一切的，还是叫花子。
 
@@ -3347,7 +3343,7 @@ At this Margit bristled up like a bantam-hin.
 
 这话一出，玛格丽特炸了毛，活像一只斗架的小母鸡。
 
-“凯西莉亚·克罗，你这话是什么意思，”她说，把正补着的背心撂到膝头上，“你是想一口咬定，我存心想嫁中国皇帝？还是，”她说，嗓门越拔越高，尖得跟东风刮脸一样，“你想推论说，我家丹尼尔要是得了许可，也会‘暧昧不明’？劳你的驾，当着这些朋友街坊的面说说清楚，”她挥着一只手说，“你我两个，你到底是冲哪一个含沙射影？”
+“塞西莉亚·克罗，你这话是什么意思，”她说，把正补着的背心撂到膝头上，“你是想一口咬定，我存心想嫁中国皇帝？还是，”她说，嗓门越拔越高，尖得跟东风刮脸一样，“你想推论说，我家丹尼尔要是得了许可，也会‘暧昧不明’？劳你的驾，当着这些朋友街坊的面说说清楚，”她挥着一只手说，“你我两个，你到底是冲哪一个含沙射影？”
 
 ===Original===
 The attackt was so sudden an’ so unexpected that Misthress Crow was too bewildhered to dayfind herself. The poor woman only sat starin’ stupid at Margit.
@@ -3361,9 +3357,9 @@ At thim worruds, Margit, in her mind’s eye, saw Dan’l John standin’ fernin
 ===Chinese===
 这一下来得又急又猛，克罗太太懵了，傻呆呆坐着，连一句辩解的话都寻不出来，光是瞪着玛格丽特。
 
-其余的人跌回椅子里，惊得张口结舌，还是莫莉·斯坎伦出来收拾局面，朝凯西莉亚友好地挤了挤眼，开口打圆场。
+其余的人跌回椅子里，惊得张口结舌，还是莫莉·斯坎伦出来收拾局面，朝塞西莉亚友好地挤了挤眼，开口打圆场。
 
-“玛格丽特·多伊尔，你这话在理，”她说。“凯西莉亚，你说的这叫什么话？”她说，“假如明天真叫丹尼尔·约翰当上了中国皇帝，他真要往家里领一个‘暧昧不明’的女人来见你和孩子，那他也得犹豫掂量好半天，我敢说。我倒要看看他敢试一试。他要是真敢，那天就是他的苦日子、伤心日子，我是这么看的。”
+“玛格丽特·多伊尔，你这话在理，”她说。“塞西莉亚，你说的这叫什么话？”她说，“假如明天真叫丹尼尔·约翰当上了中国皇帝，他真要往家里领一个‘暧昧不明’的女人来见你和孩子，那他也得犹豫掂量好半天，我敢说。我倒要看看他敢试一试。他要是真敢，那天就是他的苦日子、伤心日子，我是这么看的。”
 
 这几句话一出，玛格丽特眼前活灵活现：丹尼尔·约翰立在她对面，左右一边一个，架着俩异教徒的暧昧女人——这幅画儿把她一腔子的血全撩起来了。
 
@@ -3395,7 +3391,7 @@ That last thrust touched a sore spot in the heart of Bridget. Although Darby O�
 
 布丽奇特心虚地慌了一下，想把那个惹祸的笑收回去，可惜晚了。
 
-“因为，你要是笑话的正是我家男人，”玛格丽特说，“那我把话明明白白撂在这儿：跟他般配的人，整个蒂珀雷里郡都寻不出一个，更别说这个教区了！倒是真的，”她一甩头，“他没跟好人们一块儿混过六个月——精灵的事他一窍不通——可比那些懂行的人更有见识。反正吧，他不像某位我点得上名儿的明白人，怕鬼怕成那样。”
+“因为，你要是笑话的正是我家男人，”玛格丽特说，“那我把话明明白白撂在这儿：跟他般配的人，整个蒂珀雷里郡都寻不出一个，更别说这个教区了！倒是真的，”她一甩头，“他没跟好人们一块儿混过六个月——精灵的事他一窍不通——可比那些懂行的人更有见识。反正吧，他不像某位我点得上名儿的有学问的人，怕鬼怕成那样。”
 
 末了那一戳，正扎在布丽奇特心窝子的痛处上。达比·奥吉尔（Darby O’Gill）这个人，真要动了手，一打十二个活人也使得；可他怕鬼怕得没道理没分寸，这是远近皆知的。于是布丽奇特一声也不言语，只是那双棕眼睛开始噼里冒火星，两片红嘴唇抿呀抿的，抿得只剩纽扣那么一粒大。
 
@@ -3571,7 +3567,7 @@ The other childher by now were sitting boult upright, stiff as ramrods, and star
 
 “可不就是，好孩子；它在拉弗蒂太太家既然只来过一回，咱们就有理由巴望，它不会再到科马克·麦卡锡家去了。”
 
-“少说这不象话的话！”布丽奇特眼刀子直飞；“杰克·杜兰都说了，上拉弗蒂家去的压根儿不是什么报丧女妖，就是他自己赶集多灌了一口，回家路上坐在拉弗蒂家门口歇脚。他说他唱起圣诗来是为了避邪；可谁都知道，这位杰克·杜兰那条唱曲儿的嗓子，比起天底下任何抿过嘴唇的女妖，只难听不会难听少。”她说。
+“少说这不像话的话！”布丽奇特眼刀子直飞；“杰克·杜兰都说了，上拉弗蒂家去的压根儿不是什么报丧女妖，就是他自己赶集多灌了一口，回家路上坐在拉弗蒂家门口歇脚。他说他唱起圣诗来是为了避邪；可谁都知道，这位杰克·杜兰那条唱曲儿的嗓子，比起天底下任何抿过嘴唇的女妖，只更难听，半点也不输。”她说。
 
 这女人专会抬杠，把达比气得攥起拳头直捶膝盖，回她的话：“你总不能不认账吧，”他说，“那回科斯塔·鲍尔（Costa Bower）在庄园大宅门口停了一夜，还有——”
 
@@ -3861,11 +3857,11 @@ Peggy said, “The poor crachures ain’t roamin’ about shakin’ chains an’
 ’Twas a quare idee, but not so onraysonable afther all whin one comes to think of it; an’ the knowledgeable man fell to dayliberatin’ whether he’d have the hardness to folly it out if the chanst came. Sometimes he thought he would, then agin he was sure he wouldn’t. For Darby O’Gill was one who bint quick undher trouble like a young three before a hurrycane, but he only bint﻿—the throuble never broke him. So, at times his courage wint down to a spark like the light of a candle in a gust of wind, but before you could turn on your heel ’twas blazing up sthrong and fiercer than before.
 
 ===Chinese===
-正在这节骨眼上，他那一肚子疑神疑鬼的念头，咚的一声，撞上了老佩吉·奥卡拉汉的一句名言。要知道，奥卡拉罕太太讲精灵故事、鬼故事，那份诚实牢靠的名声，在蒂珀雷里数一数二，说压过最好的那几位也使得。是这样的：佩吉告诉过内德·马林，内德·马林告诉过补锅匠比尔·多纳休，补锅匠又劝过达比——谁都不用怕鬼，只要有胆子迎着它站定。
+正在这节骨眼上，他那一肚子疑神疑鬼的念头，咚的一声，撞上了老佩吉·奥卡拉汉的一句名言。要知道，奥卡拉汉太太讲精灵故事、鬼故事，那份诚实牢靠的名声，在蒂珀雷里数一数二，说压过最好的那几位也使得。是这样的：佩吉告诉过内德·马林，内德·马林告诉过补锅匠比尔·多纳休，补锅匠又劝过达比——谁都不用怕鬼，只要有胆子迎着它站定。
 
 佩吉说：“那些可怜的家伙在外头晃荡，摇着锁链、哼哼唧唧，可不是为了吓人取乐，也不是存心使坏。压在它们心上的，总归是一桩心事——想捎个口信，或者想卸下一桩秘密。所以啊，”她说，“不要像大多数人那样，撒腿躲开这些苦命东西；人应该大大方方朝那显形走过去，管它是文是野，是男是女，开口就问：‘先生，您有什么心事？’或者：‘太太，您哪儿不舒坦？’信我的话，”她说，“保管在你最想不到的时候，你成了它们的恩人。”她说。
 
-这是个古怪主意，可细琢磨琢磨，到底也不算全没道理；这位有学问的人就开了动脑子：真要机会来了，他硬不硬得起这个心肠，照办到底。有时他想他行，转过念，又断定不行。因为达比·奥吉尔这个人，灾祸压下来的时候，会像飓风跟前的小树，唰地弯下去——可他只是弯，灾祸从来没折断过他。所以，有时他的胆气缩下去，缩成一粒火星，像风口上的烛光；可你脚跟还没转过去，它又蹿起来，比先前更旺、更烈。
+这是个古怪主意，可细琢磨琢磨，到底也不算全没道理；这位有学问的人就动开了脑子：真要机会来了，他硬不硬得起这个心肠，照办到底。有时他想他行，转过念，又断定不行。因为达比·奥吉尔这个人，灾祸压下来的时候，会像飓风跟前的小树，唰地弯下去——可他只是弯，灾祸从来没折断过他。所以，有时他的胆气缩下去，缩成一粒火星，像风口上的烛光；可你脚跟还没转过去，它又蹿起来，比先前更旺、更烈。
 
 ===Original===
 Whilst thus contimplatin’ an’ meditaytin’, his foot sthruck the bridge in the hollow just below the berrin’-ground, an’ there as the boy paused a minute, churning up bravery enough to carry him up the hill an’ past the mystarious gravestones, there came a short quiver of lightning, an’ in its sudden flare he was sure he saw not tin yards away, an’ comin’ down the hill toward him, a dim shape that took the breath out of his body.
@@ -3931,7 +3927,7 @@ You may believe me or believe me not, but at thim worruds Solomon sthopped dead 
 
 老爷您信也罢，不信也罢，这话一出，所罗门当场钉在原地，死活不肯再挪一步；直到达比好话哄着，它才肯动：
 
-“哦，那要是你害怕，小家伙，咱们就不走石桥，”他说，“咱们打桥这一头的田埂小路穿过去，从麦卡锡家自家的木便桥上过溪。离他家门口不过二十来步。哦，用不着怕，”他又说；“我亲眼瞧见牛打那上头走过，驮咱们俩两个，保准撑得住。”
+“哦，那要是你害怕，小家伙，咱们就不走石桥，”他说，“咱们打桥这一头的田埂小路穿过去，从麦卡锡家自家的木便桥上过溪。离他家门口不过二十来步。哦，用不着怕，”他又说；“我亲眼瞧见牛打那上头走过，驮咱们两个，保准撑得住。”
 
 ===Original===
 A sudden raymembrance whipped into his mind of how tall the stile was, ladin’ into Nolan’s meadow, an’ the boy was puzzling deep in his mind to know how was Solomon to climb acrost that stile, whin all at once the gloomy western gate of the graveyard rose quick be their side.
@@ -4011,7 +4007,7 @@ He stood dhrippin’ a minute on the threshold, listening; thin, without knockin
 
 平日里，这条溪不过是条安安静静的小水沟，夹在青翠好看的两岸当间，水少得连沙特尔那座破磨坊里的破水轮都带不动；今夜它翻腾成了一条暴怒的河，龇着牙咆哮，漫过堤岸，疯了似的，去拽那些摇摇摆摆的柳树。
 
-借着麦卡锡家侧窗透出来的一窄条光，咱们这位赶路人瞧见发疯的水又撕又拽，要连便桥底下的桩子一块拔走；他过桥的时候，桥板在脚底下直颤，桥当腰直晃悠。“老天，无论如何，回家我可不打着儿过了。”他说，回头望了它一眼。
+借着麦卡锡家侧窗透出来的一窄条光，咱们这位赶路人瞧见发疯的水又撕又拽，要连便桥底下的桩子一块拔走；他过桥的时候，桥板在脚底下直颤，桥当腰直晃悠。“老天，无论如何，回家我可不打这儿过了。”他说，回头望了它一眼。
 
 话音未落，咔嚓一声，便桥的当腰腾空而起，在半空拧了个个儿，一头扎进溪水里，只剩下两头的桥墩，还戳在两岸的原地上。
 
@@ -4041,7 +4037,7 @@ The kneelin’ man gave one swift upward glance, and dhrew his face nearer to th
 
 艾琳侧身躺着，一头亮泽的头发披散在枕头上。她那张烧得红扑扑的俏脸转向科马克；科马克跪着，额头埋进床罩里。姑娘两只小手攥着丈夫那只大拳头，低声说着话，说得那样恳切，每一个字里头，都是她整条性命。
 
-“天主保佑这一家！”达比说着，摘下了帽子，可是没人应声。科马克和艾琳正谈得深，没听见他进来。这位有学问的不知如何是好。他明白：这一对眼看就要永别的夫妻，正望着彼此的心，兴许是最后一眼了。他就那么站着，一只脚倒换着一只脚，望着他们——走也走不得，惊动又惊动不得。
+“天主保佑这一家！”达比说着，摘下了帽子，可是没人应声。科马克和艾琳正谈得深，没听见他进来。这位有学问的人不知如何是好。他明白：这一对眼看就要永别的夫妻，正望着彼此的心，兴许是最后一眼了。他就那么站着，一只脚倒换着一只脚，望着他们——走也走不得，惊动又惊动不得。
 
 “哦，我怕的哪里是死，”艾琳正说着。“不，不，科马克心肝，我犯嘀咕的不是这个；可是，呜呜，我的天，我怕的是你啊！”
 
@@ -4075,7 +4071,7 @@ With her hand on his lips, she sthopped him. “There’ll come on ye by daygree
 
 “你听着，”她说；“往后他们会来撺掇你，左邻右舍，来跟你讲道理。你自家的骨肉会来，不用说，我自家的骨肉也跟着来；他们一股劲儿地，要把我从你心里挤出去，另安一个女人在我的位子上。这些我全知道，全知道；可我喊不应你了，科马克我的心肝，因为我只能一声不响，躺在青草底下，或者教堂后头的雪底下。”
 
-她说这些末了的话时，达比的心虽然为艾琳都化开了，脑子里却已经把这一带的姑娘挨个数了一遍，要挑出末了最有可能嫁给科马克的那一个。您知道，咱们这位有学问的，眼界有多远，心思有多快。他一锤定音，选中了汉隆家那姑娘，当场断定：不出一年，科马克就是她的人了。这种事有伤体统，他冲她好一通冒火。
+她说这些末了的话时，达比的心虽然为艾琳都化开了，脑子里却已经把这一带的姑娘挨个数了一遍，要挑出末了最有可能嫁给科马克的那一个。您知道，咱们这位有学问的人，眼界有多远，心思有多快。他一锤定音，选中了汉隆家那姑娘，当场断定：不出一年，科马克就是她的人了。这种事有伤体统，他冲她好一通冒火。
 
 他半哭腔地自言自语：“嗐，你这个不要脸的、红头发的骚蹄子，布里奇特·汉隆，真是倒了大霉了！人家艾琳坟头的土还没凉呢，你就追着人家男人跑，往人家跟前凑！”他说。
 
@@ -4437,7 +4433,7 @@ Turning toward Chartres’ mill he lifted his hat an’ bowed low. “Thank you 
 
 “这件事，我比你还急。”达比说。“你得替我找回我的石楠根烟斗。”他说。
 
-“你这个傻瓜蛋，”精灵婆子冷笑，“它就别在你帽檐里——你今儿夜里出门的时候，自己插的。不，不，不在前头，”达比抬手去摸，她说。“别在后头。你的帽子拧了个儿。”她说。
+“你这个憨子，”精灵婆子冷笑，“它就别在你帽檐里——你今儿夜里出门的时候，自己插的。不，不，不在前头，”达比抬手去摸，她说。“别在后头。你的破毡帽拧了个儿。”她说。
 
 达比一手攥着梳子，一手攥着烟斗，正笑得见牙不见眼，梳子嗖的一下，从他指头缝里被人夺了去，脑瓜子侧面还挨了拐棍一家什。抬头一看，希拉已经蹿到二十英尺高的半空，直奔沙特尔磨坊去了，一路嘎嘎地尖笑个不停。达比揉着生疼的脑袋，嘴里不干不净地嘟囔着，朝新石桥走去。
 
@@ -4517,7 +4513,7 @@ So, loath enough was our own hayro to face him, an’ hard-hearted enough was th
 ===Chinese===
 他心里压着一块沉甸甸的东西，又说不出个所以然；心里发怵，又寻不出个正当的缘由。他蔫头耷脑，丢魂落魄。有些时候，他想唱苦情小调、唱哭丧调；其余的时候，又憋不住直想哭。饭也吃不香了；可比这一切更叫他糊涂的，是他身上忽然长出来的一股子稀罕劲儿——偏爱干重活计：割泥炭呀，刨土豆呀，诸如此类。
 
-更不凑巧的是，他的朋友、精灵们的王布莱恩·康纳斯（Brian Connors），足有两个多礼拜，没在达比门口露过一回鼻子；这位有学问的，连个商量的人都没有。
+更不凑巧的是，他的朋友、精灵们的王布莱恩·康纳斯（Brian Connors），足有两个多礼拜，没在达比门口露过一回鼻子；这位有学问的人，连个商量的人都没有。
 
 处在这愁云惨雾里，达比憋急了，一天早上套上小马驹克娄巴特拉，赶车上克朗梅尔，去见那位名医——大名鼎鼎的麦克纳马拉。老爷您从这一条，就明白他难受成什么样了：不到差不多叫天天不应、叫地地不灵的地步，谁也不肯去找那个凶巴巴、专扫人兴的老家伙。
 
@@ -4527,7 +4523,7 @@ So, loath enough was our own hayro to face him, an’ hard-hearted enough was th
 
 “就一碗燕麦糊，几个土豆，一条培根，还有几个鸡蛋。”他掰着指头数，“还有——还有样什么来着，忘了。大夫，您瞧我这是不是要虚脱了？”
 
-“哼！呃！呃！”这个眨巴眼的老无赖，给病人的全部安慰，就这么三个音。可他忽地一个转身，奔了药台，研究起药来。台上药多得很，他就是白送人一加仑也瞧不出来。有一只漂亮的大红瓶，达比的眼睛就盯上了它，心想他那副药，管保从里头出。可麦克纳马拉偏偏转向一只帽子大的盒子——满满一盒白色的小圆药片。好嘛，这抠门的老小子数出三片，递给达比，说：“早饭后一片，午饭后一片，末了晚饭前一片，再给我四枚银先令，保你药到病除。”他说。
+“哼！呃！呃！”这个眨巴眼的老无赖，给病人的全部安慰，就这么三个音。可他忽地一个转身，奔了药台，研究起药来。台上药多得很，他就是白送人一加仑也瞧不出来。有一只漂亮的大红瓶，达比的眼睛就盯上了它，心想他那副药，管保从里头出。可麦克纳马拉偏偏转向一只帽子大的盒子——满满一盒白色的小圆药片。好嘛，这抠门的老小子数出三片，递给达比，说：“早饭前一片，午饭前一片，末了晚饭前一片，再给我四枚银先令，保你药到病除。”他说。
 
 ===Original===
 You may be sure that Darby biled up inside with madness at the onraysonableness of the price of the pills, but, houlding himself in, he says, very cool an’ quite: “Will you write me out a rayceipt for the money, Doctor McNamara, if you plaze?” he says. An’, whilst the ould chayter was turned to the writing, be the hokey if our hayro didn’t half fill his pockets with pills from the box. By manes of them, as he dhrove along home, he was able to do a power of good to the neighbour people he met with on the road.
@@ -4541,7 +4537,7 @@ Darby ginerously med ould Peggy O’Callaghan take six of the little round thing
 
 一个人一旦养成了这习惯，人世上再没有一件事，快活得赶上给别人喂药了。
 
-达比大方得很：硬叫老佩吉·奥卡拉汉吞了六粒小圆药；给缺心眼的红头发德根灌了一口；又给害病的可怜的艾琳·麦卡锡，灌了满满一大口（只是她得囫囵吞，可怜的人，没法像别人那样嚼着吃——不过兴许一样管用）。他又给朱迪·拉弗蒂和丹尼斯·霍根，一人赏了一大把；还阔阔气气地请了一位生客——那位老兄，药味刚在嘴里品开，就要跟达比干架。好在俩人只对着骂了一阵难听的，也就完了；随后达比得儿郎当赶车走了，一路上每停一处，就行一桩好，心里越走越亮堂、越走越美。就这么走到基尔坎农太太家门口，冷不丁瞧见谁正贴着墙蹭痒痒？——所罗门！那畜生斜着眼，一肚子苦水没处倒的模样。达比把头扭了过去，臊得不敢正眼看这头受了亏待的驴。更糟的是，所罗门再过去一点，靠着同一堵墙站着的，是聋子补锅匠比尔·多纳休。这一眼，把达比的心彻底凉透了：他跟听了直告一样明白——补锅匠就守在那儿，要搭他的车回家过夜。
+达比大方得很：硬叫老佩吉·奥卡拉汉吞了六粒小圆药；给缺心眼的红头发杜根灌了一口；又给害病的可怜的艾琳·麦卡锡，灌了满满一大口（只是她得囫囵吞，可怜的人，没法像别人那样嚼着吃——不过兴许一样管用）。他又给朱迪·拉弗蒂和丹尼斯·霍根，一人赏了一大把；还阔阔气气地请了一位生客——那位老兄，药味刚在嘴里品开，就要跟达比干架。好在俩人只对着骂了一阵难听的，也就完了；随后达比得儿郎当赶车走了，一路上每停一处，就行一桩好，心里越走越亮堂、越走越美。就这么走到基尔坎农太太家门口，冷不丁瞧见谁正贴着墙蹭痒痒？——所罗门！那畜生斜着眼，一肚子苦水没处倒的模样。达比把头扭了过去，臊得不敢正眼看这头受了亏待的驴。更糟的是，所罗门再过去一点，靠着同一堵墙站着的，是聋子补锅匠比尔·多纳休。这一眼，把达比的心彻底凉透了：他跟听了直告一样明白——补锅匠就守在那儿，要搭他的车回家过夜。
 
 ===Original===
 It wasn’t that Darby objected on his own account to takin’ him home, for a tinker or a beggarman, mind you, has a right, the worruld over, to claim a night’s lodgin’ an’ a bit to ate wherever he goes; an’ well, these honest people pay for it in the gossip an’ news they furnish at the fireside an’ in the good rayport of your family they’ll spread through the counthry aftherwards.
@@ -4645,7 +4641,7 @@ But Bill only cowered down sulky, an’ the pony galloped down the side lane int
 
 “鬼才知道，”补锅匠说，“别人更不知道。只知道上个万圣夜，希拉·马圭尔叫人从头到脚，揍了个青一块紫一块；她把这笔账，记在你头上，达比。”他说。
 
-这位有学问的正张嘴要问，谁知内迪·麦克海尔本人，抱着一抱柴火，横穿过大路，跑他们跟前来了。“回去！回去！”内迪喊，一条胳膊乱挥。“桥的枕木叫大水冲跑了，麦当劳家的桥也塌了！你们只好绕磨坊那边走！”内迪说。
+这位有学问的人正张嘴要问，谁知内迪·麦克海尔本人，抱着一抱柴火，横穿过大路，跑他们跟前来了。“回去！回去！”内迪喊，一条胳膊乱挥。“桥的枕木叫大水冲跑了，麦当劳家的桥也塌了！你们只好绕磨坊那边走！”内迪说。
 
 嗬，这可真是雪上加霜的坏消息！绕沙特尔磨坊，得多走两里地；紧赶慢赶，也保不齐得摸着黑，打那个闹鬼的地方门前过。
 
@@ -4741,7 +4737,7 @@ Well, at all events, there was Darby, his head bint, plodding along through the 
 Only that through the storm in his mind there flared now an’ thin quivers of fear an’ turpitation that sometimes hastened his steps an’ thin again falthered thim. Howsumever, taking it all in all, he was making good pro‑gress, an’ had got to the bunch of willows at the near side of the mill whin one particular raymembrance of Sheelah Maguire and of the banshee’s comb halted the lad in the middle of the road an’ sint him fumblin’ with narvous hands in his weskit pocket. There, sure enough, was the piece of the banshee’s comb. The broken bit had lain forgotten in the lad’s pocket since Halloween; an’ now, as he felt it there next his thumping heart an’ buried undher pipefuls of tobaccy, the rayalisation almost floored him with consthernaytion. All rushed over his sowl like a flood.
 
 ===Chinese===
-话音还没落利索，那个放肆的补锅匠唰地掏出剪刀，照着克娄巴特拉的后胯，就是半寸深的一尖。克娄巴特拉往前一蹿，达比手脚乱舞，翻了个后空翻——他腿脚最灵便的年头也没翻出来过——四仰八叉，正砸在树篱上。克娄巴特拉那一蹦，要是能一路保持下去，库拉格赛马场上都够它跑了。它也当真保持了好一阵子：这位有学问的人手脚并用爬起来的时候，还听得见它的铁蹄，在百码开外的道上疯狂地响。
+话音还没落利索，那个放肆的补锅匠唰地掏出剪刀，照着克娄巴特拉的后胯，就是半寸深的一尖。克娄巴特拉往前一蹿，达比手脚乱舞，翻了个后空翻——他腿脚最灵便的年头也没翻出来过——四仰八叉，正砸在树篱上。克娄巴特拉那一蹦，要是能一路保持下去，克拉格赛马会上都够它跑了。它也当真保持了好一阵子：这位有学问的人手脚并用爬起来的时候，还听得见它的铁蹄，在百码开外的道上疯狂地响。
 
 “拦住它，威廉亲爱的，我方才是说笑的！回来，你这宇宙第一不要脸的流氓，不然我送你去流放！”他喊着，追出去几步。可抽在克娄巴特拉两肋的鞭响，是威廉给他的唯一回音。
 
@@ -4793,7 +4789,7 @@ In spite of the laugh he was almost sure that off in the distance a cry answered
 To make sure he called again, but this time, though he sthrained his ears till their drums ached, he caught no rayply.
 
 ===Chinese===
-好像那一声笑，还不足把人的三魂七魄吓散似的；同一个瞬间，只听刷的一下，老磨坊的每一扇窗子，轰地全亮起一片凶巴巴的蓝光。每一道破裂缝子，都像叫这道光撑爆了似的，足足亮了约莫十秒钟；然后——哦，天大的凶杀哟！——楼上迸出三声人世上听过的最痛、最怕的尖嚎；随着末一声喊，磨坊自己熄了光，重又孤零零、黑沉沉、哑悄悄地戳在那儿，同先前一模一样。雨点噼噼啪啪打在路上，风在树里呜呜地哭——再没有别的动静。
+好像那一声笑，还不足把人的三魂七魄吓散似的；同一个瞬间，只听刷的一下，老磨坊的每一扇窗子，轰地全亮起一片凶巴巴的蓝光。每一道破裂缝子，都像叫这道光撑爆了似的，足足亮了约莫十秒钟；然后——哦，要出人命啦！——楼上迸出三声人世上听过的最痛、最怕的尖嚎；随着末一声喊，磨坊自己熄了光，重又孤零零、黑沉沉、哑悄悄地戳在那儿，同先前一模一样。雨点噼噼啪啪打在路上，风在树里呜呜地哭——再没有别的动静。
 
 这位有学问的人，踮着脚、猫着腰，正要溜；就在这时，一头怪模怪样的黑东西，像条没了脑袋的狗，从传出那声吓人大笑的柳树丛里，慢慢爬了出来，钻进对面树篱的黑影里，站在那儿——专等达比走近。
 
@@ -4847,7 +4843,7 @@ But at that minute there floated from a great way off the faint cry of a woice t
 
 就是这会儿，达比真真儿地要认命了。他觉出眼睛发花，胳膊腿发麻。肺里进不来气——他一张嘴，只是干哈气；他明白，黑咒已经上他身了，留给他的，只剩瘫倒在大路上，然后死。
 
-可就在那一分钟，老远老远的地方，飘来一声哭——一条这绝望的人熟得不能再熟的嗓子。
+可就在那一分钟，老远老远的地方，飘来一声呼喊——一条这绝望的人熟得不能再熟的嗓子。
 
 “撑住，达比·奥吉尔，”布莱恩·康纳斯喊；“我们救你来了。”随着这几句话，田野那头滚过来一阵欢呼。
 
@@ -4869,17 +4865,17 @@ At that the lovely rosy light which, as you may raymember, our hayro first saw i
 As they passed the mill foive dayfiant pipers med the batthered ould windys rattle with “Garry Owen.”
 
 ===Chinese===
-王的话音刚落，达比四周的黑地里，就轰隆隆腾起一阵翅膀的扑打和急流，仿佛大群大群的巨鸟突然惊起、四散飞去；那股压得人喘不上气的沉闷，散了个干净。
+国王的话音刚落，达比四周的黑地里，就轰隆隆腾起一阵翅膀的扑打和急流，仿佛大群大群的巨鸟突然惊起、四散飞去；那股压得人喘不上气的沉闷，散了个干净。
 
 精灵王的大军来得那样快：欢呼声还在树间回荡着没散，布莱恩·康纳斯的金冠，已经从这位有学问的人的膝盖旁边，亮闪闪地升起来了。这个死里逃生的人，喜得呜呜咽咽，扑通跪在泥泞的大路上，同他的朋友——好人们的首领——拉起手来。
 
-布莱恩·康纳斯不是独自来的：围在达比身边陪着他心疼的，有小个子费利姆·贝格，拉琴的尼尔，铁匠肖恩·鲁，还有帕德里克·奥格。同一时刻，还有成群结队披绿斗篷、戴红兜帽的小人儿，一拨一拨从天上飞进大路，跟着王，随时预备干仗。
+布莱恩·康纳斯不是独自来的：围在达比身边陪着他心疼的，有小个子费利姆·贝格，拉琴的尼尔，铁匠肖恩·鲁，还有帕德里格·奥格。同一时刻，还有成群结队披绿斗篷、戴红兜帽的小人儿，一拨一拨从天上飞进大路，跟着国王，随时预备干仗。
 
-“要说这世上有谁正缺一口好威士忌，就是你这条好汉了——眼下正是时候，这儿正是地方，”王说着，递上一只银盖小酒杯。“一口干了，”他说，“回头我们护送你回家。走吧。”他说。
+“要说这世上有谁正缺一口好威士忌，就是你这条好汉了——眼下正是时候，这儿正是地方，”国王说着，递上一只银盖小圆杯。“一口干了，”他说，“回头我们护送你回家。走吧。”他说。
 
 这位黑夜的主宰，转身冲他的臣民吆喝。“弟兄们，”他喊，“咱们现出形来，作个伴儿热闹。你们把光亮起来，叫达比瞧得见，你们都在他身边！”
 
-话音一落，那片可爱的玫瑰色的光——老爷您兴许记得，咱们的英雄在斯利夫纳蒙（Sleive-na-mon）的精灵家里，头一回见过的——把整条大路照亮了；绿叶搭成的拱棚底下，像整整一团兵，一颠一颠开过来足足一千个小矮人，个个绿斗篷、红兜帽，帕德里克·奥格领队，充当将军。
+话音一落，那片可爱的玫瑰色的光——老爷您兴许记得，咱们的英雄在斯利夫纳蒙（Sleive-na-mon）的精灵家里，头一回见过的——把整条大路照亮了；绿叶搭成的拱棚底下，像整整一团兵，一颠一颠开过来足足一千个小人儿，个个绿斗篷、红兜帽，帕德里格·奥格领队，充当将军。
 
 队伍打磨坊前过，五个吹笛的冲着那吓人的老窗户，横眉立目地吹起《加里·欧文》，震得窗格子哗啦啦直响。
 
@@ -4907,9 +4903,9 @@ But the stern-jawed, frowny-eyed Little People for once answered back never a wo
 
 倒是一只麻雀，唤醒她犯困的孩子们，来看这趟好看的行列；一只知更雀激动地叫醒她瞌睡的邻居们——红雀呀、兔子呀、野兔呀；几百个同它们一样的，欢天喜地挤过灌木丛，站在亮晶晶的叶子后头，瞧自家的老相识、好汉们开过去。十二只胆大的小猫头鹰，跟着队伍从这枝飞到那枝，冲它们的朋友精灵们打趣逗乐——嘴上不饶人，心眼里和善。跟着又有各处的鸟儿，打几里外飞来，叽叽喳喳地报喜。
 
-可这帮绷着腮帮子、瞪着眼的狠角色小矮人，这一回破天荒，一声不吭，板板正正、悄没声地开步走——兵，就该这样。老爷您准得赌咒：这是恩尼斯基林兵团开过来了，要不，就是第十八骠骑兵团。
+可这帮绷着腮帮子、瞪着眼的狠角色小人儿，这一回破天荒，一声不吭，板板正正、悄没声地开步走——兵，就该这样。老爷您准得赌咒：这是恩尼斯基林兵团开过来了，要不，就是第十八骠骑兵团。
 
-“领头那个，不就是尤利乌斯·恺撒将军吗？”一只褐色猫头鹰说，放肆地朝帕德里克·奥格扇扇翅膀。
+“领头那个，不就是尤利乌斯·恺撒将军吗？”一只褐色猫头鹰说，放肆地朝帕德里格·奥格扇扇翅膀。
 
 “不对！”它兄弟喊，又一个小愣头青。“那是威灵顿公爵。可你瞧达比·奥吉尔那张苦瓜脸！哎哟，好人们莫不是要把达比吊死？”
 
@@ -4945,13 +4941,13 @@ Now, yer honour, I’ll always blame Darby for not listening to the King’s day
 With that Darby up an’ toult everything that had happened Halloween night an’ since, an’, indeed, be sayin’: “Now, here’s that broken piece of comb in me pocket, an’ what to do with it I don’t know. Will ye take it to the banshee, King?” he says.
 
 ===Chinese===
-说真的，这会儿咱们英雄那张脸上，也确确实实见不着几分喜气。因为他挨着王，一路闷头闷脑往前走，心里正愁得冒苦水：那截女妖的梳子，可怎么打发？他要是在磨坊那会儿，把它扔给鬼们多好！可那声吓人的笑，把他的神智和道理全碾碎了，这么聪明的一招，他偏偏忘了使。呜呼——如今鬼们知道梳子在他手里；再扔，也不顶用了，除非他们自己捡得着。只有一条是铁定的：他总得想法子，把它送回女妖手上；不然，他的后半辈子，就得跟鬼缠上了。
+说真的，这会儿咱们英雄那张脸上，也确确实实见不着几分喜气。因为他挨着国王，一路闷头闷脑往前走，心里正愁得冒苦水：那截女妖的梳子，可怎么打发？他要是在磨坊那会儿，把它扔给鬼们多好！可那声吓人的笑，把他的神智和道理全碾碎了，这么聪明的一招，他偏偏忘了使。呜呼——如今鬼们知道梳子在他手里；再扔，也不顶用了，除非他们自己捡得着。只有一条是铁定的：他总得想法子，把它送回女妖手上；不然，他的后半辈子，就得跟鬼缠上了。
 
-他对王，也存着一肚子委屈，脾气见冲——因为这个小个子人，这么老长时间不登他的门了。
+他对国王，也存着一肚子委屈，脾气见冲——因为这个小个子人，这么老长时间不登他的门了。
 
-到底，这位有学问的开了腔。“老天在上，王啊，”他抱怨，“见着您，我这双眼睛才算开了荤。我要是死了埋了，您还蒙在鼓里呢。”他说，酸溜溜的。
+到底，这位有学问的人开了腔。“老天在上，国王啊，”他抱怨，“见着您，我这双眼睛才算开了荤。我要是死了埋了，您还蒙在鼓里呢。”他说，酸溜溜的。
 
-“我出远门了，走了两个礼拜，”王说。“回到本地，还不到一个钟头。”他说。“我是临时叫请去的，去拦法国精灵和德国精灵之间的一场恶战。我在法兰西和德意志当间那条河里的一座小岛上，待了整整两个礼拜。那条河是照一个爱尔兰人的名字起的，姓瑞安。”
+“我出远门了，走了两个礼拜，”国王说。“回到本地，还不到一个钟头。”他说。“我是临时叫请去的，去拦法国精灵和德国精灵之间的一场恶战。我在法兰西和德意志当间那条河里的一座小岛上，待了整整两个礼拜。那条河是照一个爱尔兰人的名字起的，姓瑞安。”
 
 “你总该捎个信来。”达比说。
 
@@ -4965,15 +4961,15 @@ With that Darby up an’ toult everything that had happened Halloween night an�
 
 “我知道，”达比一脸的不稀罕，“下蛋的母鸡和孵蛋的母鸡，哪一只才算小鸡的妈。”
 
-“可不是就是它！”王喊，又惊又喜。“那你倒说说，我是怎么判的？”他说。
+“可不是就是它！”国王喊，又惊又喜。“那你倒说说，我是怎么判的？”他说。
 
-老爷您听着——达比竟没听王的判决，这一点，我到今天都怪他；因为这桩公案，我自己也下过不少功夫，到今天没个了断。可当时的达比，心乱得很，只回了王这么一句：
+老爷您听着——达比竟没听国王的判决，这一点，我到今天都怪他；因为这桩公案，我自己也下过不少功夫，到今天没个了断。可当时的达比，心乱得很，只回了国王这么一句：
 
 “嗐，我懂得少，也懒得懂。”他说，蔫头蔫脑。“有桩事，比鸡蛋更压我的心，兴许你帮得上。”他说，一脸的焦切。
 
-“嗐，倒出来呀，伙计，”王说。“咱们总寻得出法子来，亲爱的。”他说，欢欢喜喜。
+“嗐，倒出来呀，伙计，”国王说。“咱们总寻得出法子来，亲爱的。”他说，欢欢喜喜。
 
-达比就着竹筒倒豆子，把万圣夜起的、之后的桩桩件件，全倒了出来，末了说：“这不，梳子断掉的那截就在我兜里，怎么打发它，我不知道。王啊，你肯替我送还女妖吗？”他说。
+达比就着竹筒倒豆子，把万圣夜起的、之后的桩桩件件，全倒了出来，末了说：“这不，梳子断掉的那截就在我兜里，怎么打发它，我不知道。国王啊，你肯替我送还女妖吗？”他说。
 
 ===Original===
 The King turned grave as a goat. “I wouldn’t touch that thing in yer pocket, good friends as we are, to save yer life﻿—not for a hundhred pounds. It might give them power over me. Yours is the only mortial hand that ever touched the banshee’s comb, an’ yours is the hand that should raystore it.”
@@ -5017,15 +5013,15 @@ The foive huvering little lads wanished like a candle that’s blown out.
 The worruds wern’t well said till the whole ridgiment had blown itself out, an’ agin the night closed in as black as yer hat. But as it did Darby caught a glimpse from afar of the goolden light of his own open door, an’ he thought he could see on the thrashol the shadow of Bridget, with one of the childher clinging to her skirt, an’ herself watchin’ with a hand shading her eyes.
 
 ===Chinese===
-王的脸，沉得像只老山羊。“你兜里那物件，我不碰——你我交情再好也不碰；救你的命也不碰，一百镑也不碰。它可能给他们拿住我大权的把柄。天底下摸过女妖梳子的，就你这一双凡人的手；还它，也得你这双手。”
+国王的脸，沉得像只老山羊。“你兜里那物件，我不碰——你我交情再好也不碰；救你的命也不碰，一百镑也不碰。它可能给他们拿住我大权的把柄。天底下摸过女妖梳子的，就你这一双凡人的手；还它，也得你这双手。”
 
 “哦，我的天，瞧瞧这事儿闹的。”达比说着，一颗脑袋郑重其事地直点，一脸的绝望。
 
-“再说，”王只管往下说，没理会他，“克罗玛山的鬼，我肯攀交情的，只有一个——就是肖恩。其余的多半没教养，我差点要说：多余。不过，不到万不得已，我不乐意说谁多余。”这位公道的老者说。
+“再说，”国王只管往下说，没理会他，“克罗玛山的鬼，我肯攀交情的，只有一个——就是肖恩。其余的多半没教养，我差点要说：多余。不过，不到万不得已，我不乐意说谁多余。”这位公道的老者说。
 
 “我把它撂这儿大路上，叫他们哪个捡去得啦，”达比豁出去了。“我碰这个运气。”他说。
 
-王吓了一跳，扬起一只手拦他，说：
+国王吓了一跳，扬起一只手拦他，说：
 
 “万万使不得，”精灵说，“你忘了：这帮鬼从前，也是跟你我一样的男男女女；一沾金子的边，他们就信不得了。真叫哪个捡着梳子，他保不齐压根儿不还给女妖——他兴许变着法儿，侵吞了它。不，不，你得亲手交到她本人手上；不然，你、布丽奇特、孩子们，一辈子都要跟鬼纠缠。再说，也耽搁不得了。”他说。
 
@@ -5035,25 +5031,25 @@ The worruds wern’t well said till the whole ridgiment had blown itself out, an
 
 “小马拴在棚里，聋子比尔溜到麦克洛斯基家去了，”小个子人说。“我飞过的时候，瞧见的。”
 
-“帕德里克！”王喊。“唐纳尔！康恩！尼尔！费利姆！”他点将。
+“帕德里格！”国王喊。“唐纳尔！康恩！尼尔！费利姆！”他点将。
 
-话音一落，叫到名字的小个子们，从队列里升起，斗篷一张，像几只大绿蝴蝶飞了回来，停在达比和王头顶的半空里。
+话音一落，叫到名字的小个子们，从队列里升起，斗篷一张，像几只大绿蝴蝶飞了回来，停在达比和国王头顶的半空里。
 
 “有什么吩咐？”费利姆问。
 
-“你们哪个知道，女妖这个钟点该上哪儿当值？”王回问。
+“你们哪个知道，女妖这个钟点该上哪儿当值？”国王回问。
 
 “要是我没记错，她这会儿该在罗斯康芒郡的奥弗林城堡，”拉琴的小个子说。“不过我想，打万圣夜起，她就不大上工了；兴许压根儿离不开克罗玛山。”
 
 “那你们哪个，今晚见过肖恩没有，嗯？”首领问。
 
-“我是一点儿不知。”帕德里克说。“我也没见。”“我也没见。”“我也没见。”一个跟着一个喊。
+“我是一点儿不知。”帕德里格说。“我也没见。”“我也没见。”“我也没见。”一个跟着一个喊。
 
-“好——去打听女妖这会儿待在哪儿，”布莱恩·康纳斯王说。“你们几个，帕德里克不算，去找肖恩，告诉他我有要紧事见他。”王说。
+“好——去打听女妖这会儿待在哪儿，”布莱恩·康纳斯王说。“你们几个，帕德里格不算，去找肖恩，告诉他我有要紧事见他。”国王说。
 
 五个悬着的小个子，说没就没了，像一口吹灭的蜡烛。
 
-“至于你，帕德里克，”精灵首领接着说，“传令全团：今晚守住这片地方，不许一个鬼进来。即刻动手！”他下令。
+“至于你，帕德里格，”精灵首领接着说，“传令全团：今晚守住这片地方，不许一个鬼进来。即刻动手！”他下令。
 
 命令话音未落，全团人马已经吹灯拔蜡，走得精光；夜重又黑得跟您的帽子似的，合拢过来。可就在合拢的当口，达比远远瞅见，自家敞开的门里透出金晃晃的灯光；还仿佛看见，门槛上立着布丽奇特的影子，一个孩子扯着她的裙角，她手搭凉棚，正朝这边张望。
 
@@ -5081,23 +5077,23 @@ I won’t expaytiate to yer honour on how our hayro spint the avenin’ at home,
 Howandever, at length an’ at last, just before midnight our hayro, dhressed once more for the road, wint splashin’ an’ ploddin’ up the lane toward Conroy’s crass-roads.
 
 ===Chinese===
-“你回家吃晚饭去吧，可怜的人，”王说，“这工夫，我去约肖恩，请他给咱们带路找女妖。他是她的老伙计；要说有人劝得住她，就数他。”
+“你回家吃晚饭去吧，可怜的人，”国王说，“这工夫，我去约肖恩，请他给咱们带路找女妖。他是她的老伙计；要说有人劝得住她，就数他。”
 
 亲自结识鬼，还要客客气气、和和美美地同他们打交道——这个新鲜劲，达比可是头一回尝。“那我眼下干什么？”他问。
 
-“回家吃晚饭去，”王说，“十二点整，康罗伊十字路口那棵枯树底下会我。我琢磨，今晚险不到哪儿去；可你真撞上他们哪个小兔崽子，就把那截梳子，朝他扔过去——他兴许肯捎给女妖，兴许不肯。反正，你顶好也就这么办了。”
+“回家吃晚饭去，”国王说，“十二点整，康罗伊十字路口那棵枯树底下会我。我琢磨，今晚险不到哪儿去；可你真撞上他们哪个小兔崽子，就把那截梳子，朝他扔过去——他兴许肯捎给女妖，兴许不肯。反正，你顶好也就这么办了。”
 
 “天塌下来也成，就是别叫我在十字路口干等。”达比叮嘱。
 
-“我尽力而为，”王说。“可我来的时候，你千万认准我；别认岔了，因为得你先开口。”他说。
+“我尽力而为，”国王说。“可我来的时候，你千万认准我；别认岔了，因为得你先开口。”他说。
 
-两人一路走，这会儿已经到了达比自家的栅栏梯凳跟前。汉子望得见，孩子们几颗脑袋挤在窗玻璃上。王停下，一只手搭上达比的胳膊，郑重其事地开了腔：
+两人一路走，这会儿已经到了达比自家的栅栏梯凳跟前。汉子望得见，孩子们几颗脑袋挤在窗玻璃上。国王停下，一只手搭上达比的胳膊，郑重其事地开了腔：
 
-“我要是赶一头角上拴着绳的母牛来，你就牵我，”他说。“我要是备好鞍子的马来，你就骑我，”他说。“可我要是来的一口猪，左后腿上拴着绳，你就赶我。”王说。
+“我要是赶一头角上拴着绳的母牛来，你就牵我，”他说。“我要是备好鞍子的马来，你就骑我，”他说。“可我要是来的一口猪，左后腿上拴着绳，你就赶我。”国王说。
 
 “哎呀，我的天！哎呀，我的老天爷！”达比说。
 
-“不过，”王说着，摆手打断，“为了咱们认得出彼此，得对句暗号。还得是诗。”他说。“为了叫我知道是你，你先说‘卷心菜炖培根’；为了叫你知道是我，我回你，‘管保治好心口疼’。卷心菜炖培根，管保治好心口疼。”王说着，身子渐渐看不见了。“这才叫又好又实在的诗。”他说。可末几句，是从半空的空处响出来的——这位黑夜的主宰，已经没影了。达比这才进屋，吃他的晚饭去了。
+“不过，”国王说着，摆手打断，“为了咱们认得出彼此，得对句暗号。还得是诗。”他说。“为了叫我知道是你，你先说‘卷心菜炖培根’；为了叫你知道是我，我回你，‘管保治好心口疼’。卷心菜炖培根，管保治好心口疼。”国王说着，身子渐渐看不见了。“这才叫又好又实在的诗。”他说。可末几句，是从半空的空处响出来的——这位黑夜的主宰，已经没影了。达比这才进屋，吃他的晚饭去了。
 
 咱们的英雄这一晚在家里是怎么过的；布丽奇特和孩子们睡了以后，一门心思想会会鬼、同鬼拉拉家常的那个念头，怎样同二十样黑漆漆的害怕打架，还差点打赢——这些，我就不给老爷您絮叨了。只是每回他心里一打退堂鼓——一想到科斯塔·鲍尔，他准打退堂鼓——一根指头往背心口袋里那截断梳子上轻轻一戳，天平立马就偏了。
 
@@ -5169,7 +5165,7 @@ And at them words the great blaggard cloud closed in on the moon an’ left the 
 
 他动身下冈。
 
-十字路口那棵枯树——他同王约会的地方——见他过来，挥着焦黑的胳膊，又把胳膊高高举起，警告他；他站在树影里打战的当口，冷冰冰的眼泪，一滴一滴，落在他的破毡帽上，顺着脖梗往下淌。
+十字路口那棵枯树——他同国王约会的地方——见他过来，挥着焦黑的胳膊，又把胳膊高高举起，警告他；他站在树影里打战的当口，冷冰冰的眼泪，一滴一滴，落在他的破毡帽上，顺着脖梗往下淌。
 
 “要是那没脑袋的车夫，在这儿把我拿了，”他哭哭唧唧，“往车里一撂——普天之下，一个魂灵也不会知道我的下落。
 
@@ -5207,7 +5203,7 @@ At the woice of the King﻿—for ’twas the King who spoke﻿—a great wakene
 
 那辆可怕的马车的辘辘声，一路逼近，逼近；他觉出自己，无助得像个奶娃娃。他闭上眼，不去想那没脑袋的车夫，不去想一个个仰靠着车座、可怜的死人。
 
-末了关头，一线飞快的指望救了他：兴许王还在听得见的距离里。他攒起一闪的力气，喊出了暗号。
+末了关头，一线飞快的指望救了他：兴许国王还在听得见的距离里。他攒起一闪的力气，喊出了暗号。
 
 “卷心菜炖培根！”他绝望地喊。“卷心菜炖培根，管保治好心口疼！”他凄凄惨惨地吼。吼完，他倒抽一大口气——树跟前的路上，哗啦一声水响；一辆好大好大的黑马车，四匹高头大马，车夫座上端坐着一个车夫，死一样静，停在了他面前。
 
@@ -5219,9 +5215,9 @@ At the woice of the King﻿—for ’twas the King who spoke﻿—a great wakene
 
 车厢里有什么东西动了一下。“糊涂人啊，”一个嗓音喊，“你不光喊了暗号，连答案，也一嗓子吼出来啦！”
 
-一听王的声音——说话的正是王——达比一阵腿软，瘫靠在了树上。
+一听国王的声音——说话的正是国王——达比一阵腿软，瘫靠在了树上。
 
-“要是你撞上的不是朋友，是仇家呢？”王接着说。“老天爷！暗号叫他听了去，兴许还给你下个迷魂咒呢。肖恩，”他冲车夫座上说，“这就是要随咱们下克罗玛山、去见女妖的那个凡人。”
+“要是你撞上的不是朋友，是仇家呢？”国王接着说。“老天爷！暗号叫他听了去，兴许还给你下个迷魂咒呢。肖恩，”他冲车夫座上说，“这就是要随咱们下克罗玛山、去见女妖的那个凡人。”
 
 ===Original===
 From a place down on the sate on the far side of the dhriver a deep, slow woice, that sounded as though it had fur on it, spoke up:
@@ -5251,9 +5247,9 @@ Darby answered rayluctant an’ haughty, for he had a feeling that the monsther 
 
 “你准是个公爵，要么就是个伯爵，再不济也是位有钱的哲人——不然，天底下顶顶有名的精灵，哪能这么看得上你。”那脑袋接着说。
 
-“你还没瞧够吗？他哪一点不招人稀罕！”王喊，半个身子探出敞开的车窗。“你没瞧见他等你的时候，多镇定、多气派？换了爱尔兰随便哪个别的汉子，这会儿两条腿，早跑到膝盖了！除了达比·奥吉尔，天底下哪位哲人，能猜出车里坐的是我，还能那么轻巧、那么顺溜地，把暗号抛过来？”王喊，一脸的赞叹，脸上直放光。
+“你还没瞧够吗？他哪一点不招人稀罕！”国王喊，半个身子探出敞开的车窗。“你没瞧见他等你的时候，多镇定、多气派？换了爱尔兰随便哪个别的汉子，这会儿两条腿，早跑到膝盖了！除了达比·奥吉尔，天底下哪位哲人，能猜出车里坐的是我，还能那么轻巧、那么顺溜地，把暗号抛过来？”国王喊，一脸的赞叹，脸上直放光。
 
-这几句话，把骄傲灌进了咱们英雄的心里；骄傲这东西，天底下哪儿都一样，是胆量的孪生姐姐。再说，王说话这工夫，那片盖住天空的、又阴又闹腾的大云，从月亮边上滑了下来，急急忙忙赶去同它的伙计们会合——它们在大洋那头等它呢。月亮呢，为着方才的遮遮掩掩，一下子泼下一阵那样欢畅的银光：蔫头耷脑的叶子、亮晶晶的草叶，一下子个个挺了起来，看着又干净、又爱笑。那股欢喜，有一星半点进了达比的胸膛；他对自己这位冠军老王的旧日信心，也跟着悄悄回来了。
+这几句话，把骄傲灌进了咱们英雄的心里；骄傲这东西，天底下哪儿都一样，是胆量的孪生姐姐。再说，国王说话这工夫，那片盖住天空的、又阴又闹腾的大云，从月亮边上滑了下来，急急忙忙赶去同它的伙计们会合——它们在大洋那头等它呢。月亮呢，为着方才的遮遮掩掩，一下子泼下一阵那样欢畅的银光：蔫头耷脑的叶子、亮晶晶的草叶，一下子个个挺了起来，看着又干净、又爱笑。那股欢喜，有一星半点进了达比的胸膛；他对自己这位冠军老国王的旧日信心，也跟着悄悄回来了。
 
 可那没脑袋的车夫，又说话了。“奥吉尔，”那条慢嗓音又说，“我刚才听见你说奥吉尔了，布莱恩·康纳斯？总不会——是巴林图伯的奥吉尔家吧？”
 
@@ -5291,13 +5287,13 @@ The dhriver lifted the tail of his coat an’ wiped the head’s two weepin’ e
 
 车夫掀起大衣的下摆，给脑袋擦了擦两只淌泪的眼睛。“我生在巴林图伯，长在巴林图伯；也正是为了一个漂亮姑娘，我在那儿倒了霉。她叫玛格丽特·爱伦·奥吉尔。这事还编成了歌呢。”他说。
 
-“我从前听过八百回。”王说，点着头，一脸的同病相怜，“只是这一百年，没大听见了。”达比剜了王一眼，满脸的不屑。
+“我从前听过八百回。”国王说，点着头，一脸的同病相怜，“只是这一百年，没大听见了。”达比剜了国王一眼，满脸的不屑。
 
 “喔！喔！喔！”那脑袋嚎，“你活脱脱是她啊。要不是你这头蓬蓬的红头发，要不是她脑门上那颗大棕痣——你们俩，就是两粒豆。”
 
 “嗐，”达比炸了毛，“我真替你臊得慌——好歹你也是个有见识、有身份的人，”他说，“还顶着一脑门子学问——”
 
-“少说两句！”王打断，拽达比的袖子。“进来吧！别的随你，这份痴情你得敬着——鬼也好，凡人也好，咱们活着，不就是靠着这点念想。”他说。
+“少说两句！”国王打断，拽达比的袖子。“进来吧！别的随你，这份痴情你得敬着——鬼也好，凡人也好，咱们活着，不就是靠着这点念想。”他说。
 
 ===Original===
 So, grumbling, Darby took a place within the coach beside his friend. He filled his poipe, an’ was borrying a bit of fire from that of the King, whin looking up he saw just back of the dhriver’s seat, an’ opening into the carriage, a square hole of about the height an’ the width of yer two hands. An’ set agin the hole, starin’ affectionate down at him, was the head, an’ it smiling langwidging.
@@ -5319,21 +5315,21 @@ So, grumbling, Darby took a place within the coach beside his friend. He filled 
 Misthress Tom Grogan was a tall, irritated woman, with sharp corners all over her, an’ a timper that was like an east wind. She was standing at her own door, argyin’ with Garge McGibney an’ Wullum Broderick, an’ daling them out harrud names, whilst her husband, Tom, a mild little man, stood within laning on the bar, smoking saydately. Garge an’ Wullum were argying back at Misthress Grogan, tellin’ her what a foine-looking, rayspectable woman she was, an’ couldn’t they have one dhrop more before going home, whin they saw coming sliding along through the air toward them, about four feet above the ground, a daycint-dhressed man, sitting comfortable, his poipe in his mouth an’ one leg crossed over the other. The sthranger stopped in the air not foive feet away, an’ in the moonlight they saw him plain knock the ashes from his poipe an’ stick it in the rim of his caubeen.
 
 ===Chinese===
-达比嘟嘟囔囔，进车厢在朋友身边坐下了。他装上一斗烟，正凑过去借王的火，一抬头，瞧见车夫座正后头、通着车厢的地方，有这么一个方窟窿，约莫您两只手并起来那么高、那么宽。窟窿口上，贴着一张脸，正慈眉善目地俯视他，笑吟吟地，满眼会人意的神气。
+达比嘟嘟囔囔，进车厢在朋友身边坐下了。他装上一斗烟，正凑过去借国王的火，一抬头，瞧见车夫座正后头、通着车厢的地方，有这么一个方窟窿，约莫您两只手并起来那么高、那么宽。窟窿口上，贴着一张脸，正慈眉善目地俯视他，笑吟吟地，满眼会人意的神气。
 
-“这呀那呀的，”达比低声冲王咕哝，“他要是不把那张脸，从那窟窿口挪开——管他鬼不鬼的，我可要捅他了！”
+“这呀那呀的，”达比低声冲国王咕哝，“他要是不把那张脸，从那窟窿口挪开——管他鬼不鬼的，我可要捅他了！”
 
-“千万别，”王说，急了。“离了他，咱们怎么办？几分钟就到克罗玛山了，到时他就不搅扰你了。”
+“千万别，”国王说，急了。“离了他，咱们怎么办？几分钟就到克罗玛山了，到时他就不搅扰你了。”
 
 “你怎么还不开车？”达比仰起脸，冲那脑袋翻白眼。“怎么还不动身？”
 
 “这三分来钟，我们一直在走哇，”肖恩笑着说；“这就到基尔马丁教堂墓地了。”
 
-“汤姆·格罗根的酒馆，过了没有？”王猛地问，急切切的。
+“汤姆·格罗根的酒馆，过了没有？”国王猛地问，急切切的。
 
 “过了；不过我还能再绕回去。”那张脸来了兴致，亮了。
 
-“这一带，就数他家威士忌最好，”王说。“达比，亲爱的，麻烦你进去，给咱们打一口子来，肯不肯赏脸？”
+“这一带，就数他家威士忌最好，”国王说。“达比，亲爱的，麻烦你进去，给咱们打一口子来，肯不肯赏脸？”
 
 汤姆·格罗根家的老板娘，是个高挑个儿、一点就着的女人，浑身都是尖棱角，脾气跟东风一个样。那会儿她正站在自家门口，跟加奇·麦吉布尼和威廉·布罗德里克吵，一堆难听话往两人头上倒；她男人汤姆，一个温和的小个子，靠在柜台里头，稳稳当当抽着烟斗。加奇和威廉正跟老板娘对吵，一口一个“好模样的、体面的太太”地捧着她，求再赏一口，喝了好回家——正吵着，他们瞧见一个穿得体体面面的男人，坐着，离地四英尺来高，顺着空气，滑滑溜溜朝他们过来，嘴里叼着烟斗，一条腿翘在另一条腿上，好不自在。那生人停在半空，不出五英尺远；月光底下，他们眼睁睁瞧着他，磕净烟斗的灰，把烟斗别在破毡帽的帽檐上。
 
@@ -5357,7 +5353,7 @@ Darby, to improve his informaytion, was sthriving to make the best of the sitiwa
 “Arrah, don’t be talkin’!” says Shaun. “ ’Tis she who can sing them. She has one in purticular﻿—the ballad of ‘Mary McGinnis’﻿—that I wisht ye could hear her at,” he says.
 
 ===Chinese===
-他从半空下来点地，那四个人赶紧抓住彼此，直倒气；他道了句晚上好，擦身过去，大摇大摆走到柜台跟前，脆生生叫了三大杯威士忌。汤姆什么也没瞧见，糊里糊涂把酒递了出来；那生人呢，自然得没法再自然——干了一杯，手背一抹嘴，抬脚往外走，另两杯，还端在手里。
+他从半空下来点地，那三个人赶紧抓住彼此，直倒气；他道了句晚上好，擦身过去，大摇大摆走到柜台跟前，脆生生叫了三大杯威士忌。汤姆什么也没瞧见，糊里糊涂把酒递了出来；那生人呢，自然得没法再自然——干了一杯，手背一抹嘴，抬脚往外走，另两杯，还端在手里。
 
 汤姆自然跟出去，瞧瞧谁在道上；跟着，他也一把薅住了另外三个。四个人，跟锅里煮着的龙虾似的，你钳我、我钳你，晃过来荡过去，一个字也说不出来。
 
@@ -5433,7 +5429,7 @@ Darby, to improve his informaytion, was sthriving to make the best of the sitiwa
 
 “这才叫正经好诗。”达比说。
 
-“再没有更好的了。”王说，站到车座上，满脸放光。
+“再没有更好的了。”国王说，站到车座上，满脸放光。
 
 “下一节，保管叫你们哭出咸眼泪。”肖恩说。他唱得缠缠绵绵：
 
@@ -5469,7 +5465,7 @@ All at once the side of the mountain ferninst them opened with a great crash, an
 ===Chinese===
 “说真的，好歌，苦得叫人心疼，”达比说，“能把它整个儿记下来，出多大代价我都肯。”他说。
 
-“嗐，谁说得准；兴许你能得着呢。”老王挤挤眼说。“你给她捎东西去，兴许也能讨三个愿的好处。”他悄声说。“肖恩！”他出声喊，“你说，女妖肯不肯拿那支歌，换她丢的梳子，嗯？”
+“嗐，谁说得准；兴许你能得着呢。”老国王挤挤眼说。“你给她捎东西去，兴许也能讨三个愿的好处。”他悄声说。“肖恩！”他出声喊，“你说，女妖肯不肯拿那支歌，换她丢的梳子，嗯？”
 
 “我自己也说不好。”那脑袋说，将信将疑。
 
@@ -5477,15 +5473,15 @@ All at once the side of the mountain ferninst them opened with a great crash, an
 
 那脑袋一激灵，眼睛乐得鼓了出来。
 
-“那我可真是天底下头一号走运的人，”它说。“她许过愿：只要我带回梳子的音信，就把我的脑袋给我安上，叫我一劳永逸地戴着。”肖恩说。“她丢了梳子以后，就一直不对劲。您知道，这可怜的家伙，只有梳头的时候，才唱得了歌。梳子一断，她的嗓子劈得不成样子，臊得她呀，她。这不，克罗玛山就到眼前了。二位要不要进去，喝一口什么？”它说。
+“那我可真是天底下头一号走运的人，”它说。“她许过愿：只要我带回梳子的音信，就把我的脑袋给我安上，叫我一劳永逸地戴着。”肖恩说。“她丢了梳子以后，就一直不对劲。您知道，这可怜的家伙，只有梳头的时候，才唱得了歌。梳子一断，她的嗓子劈得不成样子，臊得她苦不堪言，可不是嘛。这不，克罗玛山就到眼前了。二位要不要进去，喝一口什么？”它说。
 
 达比探出脑袋，瞧见夜色沉沉里，矗立着荒凉的克罗玛山——鬼魂们的山；一想到里头成千上万打战的东西，又想到几个钟头前，它们在沙特尔磨坊给他的那些不痛快，他心里犯开了嘀咕：进去，合不合算。兴许进得去，出不来。
 
-好在王开了口：“多谢你的好意，肖恩。可你知道，你同那么一两个，是我肯来往的仅有的鬼。我们这就下车；你自己进去禀报女妖，说我们候着。带着她一块儿回来，肖恩——因为还得你送达比回去呢。”
+好在国王开了口：“多谢你的好意，肖恩。可你知道，你同那么一两个，是我肯来往的仅有的鬼。我们这就下车；你自己进去禀报女妖，说我们候着。带着她一块儿回来，肖恩——因为还得你送达比回去呢。”
 
 说着，两条好汉下了车；达比那双脚，好歹稳稳当当踩回了大路，长长出了一口气。
 
-说时迟那时快，他们面前的山体，轰隆一声敞开了；肖恩连同马车骏马，一阵风卷了进去，叫山吞了，山又阖上了。达比挨着王，正眨眼、正打战——冷不丁，悄没声地，报丧女妖立在了他们跟前。
+说时迟那时快，他们面前的山体，轰隆一声敞开了；肖恩连同马车骏马，一阵风卷了进去，叫山吞了，山又阖上了。达比挨着国王，正眨眼、正打战——冷不丁，悄没声地，报丧女妖立在了他们跟前。
 
 ===Original===
 She was all in white, an’ her yallow hair sthrealed to the ground. The weight an’ sorrow of ages were on her pale face.
@@ -5519,27 +5515,27 @@ The banshee blushed. “I have a cowld,” says she. “ ’Tis the way with s
 
 “是您哪，布莱恩·康纳斯？”她说。“您身边这个，就是那个跟我扑腾的人？”
 
-“您最恭顺的仆人，”王深深一躬；“那是个意外。”他说。
+“您最恭顺的仆人，”国王深深一躬；“那是个意外。”他说。
 
 “好吧，意外不意外的，”她说，声气厉厉的，“他给我惹的好大一堆麻烦；今晚要不是您救了他，他也摊上好大一堆麻烦。”她说。女妖说话瓮声瓮气，时不时，破成一声尖叫。
 
 “过去的事，就让它过去吧，太太，求您了，”达比说，“我把您的梳子带回来了；恳请您开恩，赏我三个愿。”他说。
 
-不知怎么的，有王在身边，他也不怎么怕了；再说，随便什么凶险——哪怕它是个鬼——正正眼、清清凉凉地瞧上一回，惧怕就去了一半。
+不知怎么的，有国王在身边，他也不怎么怕了；再说，随便什么凶险——哪怕它是个鬼——正正眼、清清凉凉地瞧上一回，惧怕就去了一半。
 
-“凡人来的，我只赏得起两样。”她说，“就这两样。”说着，她递给达比两块小小的黑石头，上头刻着物件。
+“凡人来的，我只赏得起两样。”她说，“就这两样。”说着，她递给达比两块小小的黑石头，上头刻着些记号。
 
 “头一块，正面一擦，你就隐形；背面一擦，你就现形。另一块含在嘴里，你就能跨上风、骑着风跑。这样，肖恩也就不用赶车送你们回去了。”她说。
 
-王的脸，喜得放光。
+国王的脸，喜得放光。
 
 “哦，老天在上，达比老弟，”他说，“想想咱们夜里结伴游爱尔兰，多乐子！兴许，还能漂洋过海呢。”他说。
 
 “可精灵过不了活水呀。”达比说，纳着闷。
 
-“那是老迷信，”王说。“瑞安河我不是过了？不过，太太，”他说，“您还有第三样赏赐——一样我自己正眼馋得不得了的：求您教我们那支《玛丽·麦金尼斯》。”
+“那是老迷信，”国王说。“瑞安河我不是过了？不过，太太，”他说，“您还有第三样赏赐——一样我自己正眼馋得不得了的：求您教我们那支《玛丽·麦金尼斯》。”
 
-女妖脸红了。“我着凉了。”她说。“唱曲儿的都这样。”王说，冲达比挤挤眼，“可还是要请太太尽力，我们感激不尽。”他说。
+女妖脸红了。“我着凉了。”她说。“唱曲儿的都这样。”国王说，冲达比挤挤眼，“可还是要请太太尽力，我们感激不尽。”他说。
 
 ===Original===
 Well, the banshee took out her comb, an’ fastening to it the broken ind, she passed it through her hair a few times an’ began the song.
@@ -5557,7 +5553,7 @@ But here’s Kilcuny, an’ there’s the inn, an’﻿—thank ye! God bless ye
 
 起先，她嗓子又细又抖；可她越梳，嗓音越壮，末了拔得又高又亮，又甜又野——同达比那个万圣夜，在麦卡锡家听见的一模一样。
 
-两条好汉立在一棵树的影子里：达比听得入神，王忙着把歌记下来。末一个字落地，她方才站的地方，一闪，空了；达比从此，再没见过她。
+两条好汉立在一棵树的影子里：达比听得入神，国王忙着把歌记下来。末一个字落地，她方才站的地方，一闪，空了；达比从此，再没见过她。
 
 我多想把整支歌都学来，好唱给老爷您听；兴许等您下回打这儿过，我能从达比嘴里学全。我也多想有空，讲给老爷您听：达比有一天使自己隐了形，怎么丢了石头；聋子比尔·多纳休怎么捡着了它；比尔怎么无意一擦，也叫自己隐了形；达比又怎么好一顿折腾，才把他找着。
 

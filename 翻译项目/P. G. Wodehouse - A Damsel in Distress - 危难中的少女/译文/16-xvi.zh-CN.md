@@ -62,7 +62,7 @@ The honest fellow’s rather dour expression seemed to grow a shade bleaker.
 
 老实人那副执拗的面色，似乎又添了几分灰暗。
 
-“倘若您指的是莫德·马什小姐——小女的——”他冷冰冰地答道，“那我可没有！”
+“倘若您指的是莫德·马什小姐——也就是小女——”他冷冰冰地答道，“那我可没有！”
 
 ===Original===
 
@@ -76,9 +76,9 @@ For the past few days George had been no stranger to shocks, and had indeed come
 
 这几天来，打击之于乔治早已不是稀客，他甚至几乎已经把它们看作了日常安生日子的一部分；可这最新的一下还是叫他绊了个趔趄。
 
-“您说什么？”他问。
+“请您原谅，您说什么？”他问。
 
-“你也该问才对。”伯爵回道。
+“你也确实该求我原谅。”伯爵回道。
 
 ===Original===
 
@@ -504,8 +504,6 @@ Lord Marshmoreton coughed. George looked at him with some surprise. He had suppo
 
 “还有——呃——还有一件小事，”马什莫顿勋爵说。他又咳嗽了一声。他觉得不好意思。“就——就一件小事，”他重复道。
 
----
-
 ===Original===
 
 The reason for Lord Marshmoreton’s visit to George had been twofold. In the first place, Lady Caroline had told him to go. That would have been reason enough. But what made the visit imperative was an unfortunate accident of which he had only that morning been made aware.
@@ -533,8 +531,6 @@ It was primarily for the purpose of getting Billie’s name and address from Geo
 打从有了这个发现，又过了好一阵，马什莫顿勋爵心头才重新透出光来。直到他把寻找纸片的事断念死心，他才记起：比莉头一回闯进他的生活，正是在乔治的陪伴之下。那么，在她同他自己之间，乔治是仅存的纽带。
 
 他这趟来小屋，头一条本意便是要从乔治口里问出比莉的姓名住址。可眼下话真要说到题上了，他倒有几分局促起来。
-
----
 
 ===Original===
 
@@ -870,7 +866,7 @@ Lord Marshmoreton hesitated. Then with a rush he unbosomed himself, and made his
 
 ===Chinese===
 
-“我知道你要说什么。让我说完。倘若这桩事只牵涉我一个人，莫德要嫁谁我都不拦，只要那是个好小伙子，又能叫她幸福。可这桩事不光牵涉我一个人。还有我妹妹卡罗琳。还有一大帮叽叽呱呱的蠢货——我的妹妹们——我的女婿们——整整一窝子！倘若我不反对莫德对你这场该死的痴迷——倘若我站在一旁由着她嫁给你——你猜我落个什么下场？——我一辈子也别想有片刻安生！那一大帮呱噪家伙全会缠上我，说我不是。少不了要争，要辩，要开家庭会议！我恨透了争辩！我厌恶透了讨论！家庭会议叫我恶心！我是个爱好安宁的人，我就爱过清静日子！而且，见鬼，这清静日子我是要定了的。事情就这样给你交个底，一个字一个字，说得再浅白不过。你这个人本身我并不讨厌，可我不能再让你这么搅得我不安生。我爽爽快快承认，自打认识你以来，我原先从——从道听途说得来的对你的坏印象，已经改了……”
+“我知道你要说什么。让我说完。倘若这桩事只牵涉我一个人，莫德要嫁谁我都不拦，只要那是个好小伙子，又能叫她幸福。可这桩事不光牵涉我一个人。还有我妹妹卡罗琳。还有一大帮叽叽呱呱的蠢货——我的妹妹们——我的女婿们——整整一窝子！倘若我不反对莫德对你这场该死的痴迷——倘若我站在一旁由着她嫁给你——你猜我落个什么下场？——我一辈子也别想有片刻安生！那一大帮聒噪家伙全会缠上我，说我不是。少不了要争，要辩，要开家庭会议！我恨透了争辩！我厌恶透了讨论！家庭会议叫我恶心！我是个爱好安宁的人，我就爱过清静日子！而且，见鬼，这清静日子我是要定了的。事情就这样给你交个底，一个字一个字，说得再浅白不过。你这个人本身我并不讨厌，可我不能再让你这么搅得我不安生。我爽爽快快承认，自打认识你以来，我原先从——从道听途说得来的对你的坏印象，已经改了……”
 
 “我跟您一模一样，”乔治说。“人家嘴里的话您千万信不得。人人都对我说，您名字中间那一个词是尼禄，还说……”
 
@@ -895,8 +891,6 @@ The door closed. Lord Marshmoreton walked away feeling that he had been commenda
 “你搞的什么鬼——还叫我不说这话！我偏要说！此事根本无从谈起。明白不明白？好，那就这样。再会。”
 
 门关上了。马什莫顿勋爵走远了，自觉这一趟严责得恰到好处，颇堪嘉许。乔治装满烟斗，坐着抽烟出神。他心里在想，这会儿莫德在做什么呢。
-
----
 
 ===Original===
 

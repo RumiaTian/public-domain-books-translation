@@ -1,4 +1,4 @@
-## XXIX
+## XXIX / 第二十九章
 
 ===Original===
 Something in Fleet Street holds tight those who once come within its influence. The cerebellum of the world, the "grey matter" of the world's brain, lies somewhere thereabouts. The thoughts of our time issue thence, like the radiating spokes of a wheel, to all places of the earth. There you have touch of the throbbing pulse of the vast multitudes that live and breathe. Their ideas come from Fleet Street.
@@ -12,7 +12,7 @@ It is joyous to be in the flower-grown meads; it is sweet to be on the hilltop; 
 I am, of course, thinking not only of the thoroughfare, Fleet Street, but of all that the printing-press means.
 
 ===Chinese===
-舰队街（Fleet Street）有某种东西能牢牢抓住每一个踏入它影响范围的人。世界的小脑，世界大脑的"灰质"，就位于那一带。我们这个时代的种种思想从那里发出，如车轮的辐条般辐射到地球的每一个角落。在那里，你能触摸到芸芸众生跳动的脉搏。他们的思想来自舰队街。
+舰队街（Fleet Street）有某种东西能牢牢抓住每一个踏入它影响范围的人。世界的小脑，世界大脑的“灰质”，就位于那一带。我们这个时代的种种思想从那里发出，如车轮的辐条般辐射到地球的每一个角落。在那里，你能触摸到芸芸众生跳动的脉搏。他们的思想来自舰队街。
 
 来自印刷机和雕刻师的木版，来自石版和蚀刻版，来自书籍和杂志、期刊和小册子，来自全世界都在读的报纸。
 
@@ -38,7 +38,7 @@ Sad things happen on the stones of Fleet Street; if I could but get at it all to
 Only those who have shared the struggle literally for bread﻿—for a real, actual loaf﻿—understand the dread realities of man's existence.
 
 ===Chinese===
-阿莱尔并非思想的领袖，但他必须在思想的氛围中生活和呼吸——感受周围的脉动与涌动——靠近世界大脑的"灰质"。
+阿莱尔并非思想的领袖，但他必须在思想的氛围中生活和呼吸——感受周围的脉动与涌动——靠近世界大脑的“灰质”。
 
 一个人一旦走进舰队街，就再也走不出去了。弗拉玛不会为几个月在贵族府邸里的镀金闲暇而离开它。
 
@@ -47,6 +47,7 @@ Only those who have shared the struggle literally for bread﻿—for a real, act
 舰队街的石板路上发生着悲惨的事；倘若我能将这一切都写出来，写下它内部的生活，那确实会是一本书。冰冷彻骨的贫困在周围游荡。富人生活在金钱的愚人天堂里，以为自己懂得生活，但他们不懂，因为正如人们评价大海的那样——
 
 > 只有那些与它共担危险的人
+>
 > 才能理解它的奥秘。
 
 只有那些真正为面包——一块实实在在的面包——挣扎过的人，才能理解人类存在的可怕现实。
@@ -89,7 +90,7 @@ But not every starving girl has the fortune to rouse up sentiment and to be fed.
 The good turn from them with horror﻿—Are they not sin made manifest? The trembling hand of Alere fed them.
 
 ===Chinese===
-严寒对这些人的恐惧实在太大了。霜冻是他们的恐怖之王——不是死亡；他们与死亡同睡同住，死者常常就在活人旁边，还有即将出生的未生者。
+这些人对严寒的恐惧实在大得很。霜冻是他们的恐怖之王——不是死亡；他们与死亡同睡同住，死者常常就在活人旁边，还有即将出生的未生者。
 
 阿莱尔的十英镑帮助了他们。酒鬼的妻子知道弗拉玛这个酒徒一定会把口袋里的银币给她。
 
@@ -135,13 +136,13 @@ In the dog institution they have set up an apparatus specially designed by one o
 Seven thousand dogs were thus happily chloroformed "into eternity" in one season. Jubilant congratulations were exchanged at the success of the apparatus. Better than shooting, drowning, hanging, vivisection, or starvation!
 
 ===Chinese===
-在这座苦难的巨大巴比伦周围，在这个"贫乏"端坐七丘之上——画一幅漫画来表现这个！——的富人们，那些靠股票翻转就收入数百英镑的人，那些在分红日去英格兰银行的人——上过油的门为他们敞开得多轻松啊！——那些在锡德纳姆（Sydenham）、诺伍德（Norwood）、瑟比顿（Surbiton）、斯特里汉姆（Streatham）、布莱顿（布莱顿）、七橡树（Seven-oaks）以及所有空气清新的地方安居享乐的富人们，近来在施舍方面大放异彩，这是他们的主所吩咐的——他们每个星期天都跪在这位主面前，穿着丝绸、猩红和细麻布，在铺着软垫的教堂长椅上。
+在这座苦难的巨大巴比伦周围，在这个“贫乏”端坐七丘之上——画一幅漫画来表现这个！——的富人们，那些靠股票翻转就收入数百英镑的人，那些在分红日去英格兰银行的人——上过油的门为他们敞开得多轻松啊！——那些在锡德纳姆（Sydenham）、诺伍德（Norwood）、瑟比顿（Surbiton）、斯特里汉姆（Streatham）、布莱顿（Brighton）、七橡树（Seven-oaks）以及所有空气清新的地方安居享乐的富人们，近来在施舍方面大放异彩，这是他们的主所吩咐的——他们每个星期天都跪在这位主面前，穿着丝绸、猩红和细麻布，在铺着软垫的教堂长椅上。
 
 他们建立了走失犬之家和走失猫之家，这两样东西都不像人类那样惹人厌烦。
 
 在犬类收容所里，他们安装了一台由这个时代一位顶尖科学家专门设计的仪器。那些在一定时间内无人认领的狗，或者已经生病的狗——就像那些惹人厌烦的人类一样——被放进这台仪器，放进一个舒适的腔室里，去啃它们最后一根骨头。过一会儿，一种科学气体进入腔室，吸入这种气体后，动物平静地死去，无痛地被和平毒死。
 
-一个季节就有七千条狗被这样愉快地氯仿"送入永恒"。仪器的成功令人欢欣鼓舞，人们互相祝贺。比枪杀、溺毙、绞死、活体解剖或饿死好多了！
+一个季节就有七千条狗被这样愉快地氯仿“送入永恒”。仪器的成功令人欢欣鼓舞，人们互相祝贺。比枪杀、溺毙、绞死、活体解剖或饿死好多了！
 
 ===Original===
 Let a dog die in peace. Is not this an age of humanity indeed? To sell all you have and give to the poor was nothing compared to this. We have progressed since Anno Domini I. We know better how to do it now.
@@ -171,9 +172,9 @@ Why not set up the Apparatus? But a man must not die in peace. Starvation is for
 
 一八八二年伦敦有八万两千人死亡，其中一万四千人死在济贫院，六千人死在医院！
 
-这些数字不令人毛骨悚然吗？只需安装几台仪器，就能省去多少痛苦啊，想想看又有多少惹人厌烦的人会被"打发走"！
+这些数字不令人毛骨悚然吗？只需安装几台仪器，就能省去多少痛苦啊，想想看又有多少惹人厌烦的人会被“打发走”！
 
-穷人们有句话说，住过某家医院的人没有活长久的。"他住过那家医院——活不长了。"他们在那里面做些多么了不起的手术啊——人体活体解剖，当然，是在氯仿下严格无痛的——真正的基督教式切割——但人们出来后还是活不长。
+穷人们有句话说，住过某家医院的人没有活长久的。“他住过那家医院——活不长了。”他们在那里面做些多么了不起的手术啊——人体活体解剖，当然，是在氯仿下严格无痛的——真正的基督教式切割——但人们出来后还是活不长。
 
 为什么不安上那台仪器？但人不能平静地死。饥饿是为惹人厌烦的人准备的。
 
@@ -195,11 +196,11 @@ This organization of charity saves such a lot of money: where people used to giv
 Nothing like saving money. And, besides, you walk about with a clear conscience. No matter how many maimed men, or disagreeable women, or ragged boys you see, you can stroll on comfortably and never think about them; your charity is organized.
 
 ===Chinese===
-这些居住在"贫乏"端坐七丘之上的苦难巴比伦周围的富人们，还因另一项发明而大放异彩。那就是慈善的组织化。慈善如此神圣，我们不能将它交给偶然——交给一枚流浪的便士——我们要将它组织起来。这个制度非常简单：用票据操作。你先向某个组织缴纳几先令，这个组织有秘书、职员、办公室、董事会和"机器"。为此你收到一些票据。
+这些居住在“贫乏”端坐七丘之上的苦难巴比伦周围的富人们，还因另一项发明而大放异彩。那就是慈善的组织化。慈善如此神圣，我们不能将它交给偶然——交给一枚流浪的便士——我们要将它组织起来。这个制度非常简单：用票据操作。你先向某个组织缴纳几先令，这个组织有秘书、职员、办公室、董事会和“机器”。为此你收到一些票据。
 
-如果一个抱着婴儿的讨厌女人，或者一个衣衫褴褛的男孩，或者一个残疾人向你要一个"铜板"，你就递给他一张票据。这省去了麻烦和责任。
+如果一个抱着婴儿的讨厌女人，或者一个衣衫褴褛的男孩，或者一个残疾人向你要一个“铜板”，你就递给他一张票据。这省去了麻烦和责任。
 
-乞丐可以把票据拿到"办公室"，让他的案子被"调查"。调查一次，延期一周；再调查一次，再延期一周；第三次调查，第三次延期，然后，如果他品德高尚、有人极力推荐，他或许能吃上一顿饭。
+乞丐可以把票据拿到“办公室”，让他的案子被“调查”。调查一次，延期一周；再调查一次，再延期一周；第三次调查，第三次延期，然后，如果他品德高尚、有人极力推荐，他或许能吃上一顿饭。
 
 这个制度的一大显著优点是：你绝不可能冒风险把一个便士给一个品德不高尚的人，哪怕他正在饿死。
 
@@ -229,7 +230,7 @@ The pavements are covered with expectoration, indicating the chest diseases and 
 
 慈善的组织化！慈善的本质恰恰在于自发性。
 
-你真该听听阿莱尔对这件事的怒斥；他称之为"慈善压制"。
+你真该听听阿莱尔对这件事的怒斥；他称之为“慈善压制”。
 
 你见过初冬清晨的伦敦吗？霜冻沿着路缘蔓延，炉火刚点着时正在融化；寒冷、灰暗、刺骨、石板般的伦敦。
 

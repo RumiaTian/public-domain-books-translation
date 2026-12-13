@@ -342,7 +342,7 @@ Rupert Baxter preserved his calm. There were times when he found his employer a 
 “Lady Constance has long been a great admirer of his work. She wrote inviting him, should he ever come to England, to pay a visit to Blandings. He is now in London and is to come down tomorrow for two weeks. Lady Constance’s suggestion was that, as a compliment to Mr. McTodd’s eminence in the world of literature, you should meet him in London and bring him back here yourself.”
 
 ===Chinese===
-康斯坦丝夫人素来是他作品的热心崇拜者。她曾去信相邀：他若来英格兰，请到布兰丁斯一游。他眼下正在伦敦，明日便下乡小住两星期。康斯坦丝夫人的提议是：为表对麦克托德先生在文学界崇高声望的敬意，您应当到伦敦去迎他，再亲自把他接回来。
+「康斯坦丝夫人素来是他作品的热心崇拜者。她曾去信相邀：他若来英格兰，请到布兰丁斯一游。他眼下正在伦敦，明日便下乡小住两星期。康斯坦丝夫人的提议是：为表对麦克托德先生在文学界崇高声望的敬意，您应当到伦敦去迎他，再亲自把他接回来。」
 
 ===Original===
 Lord Emsworth remembered now. He also remembered that this positively infernal scheme had not been his sister Constance’s in the first place. It was Baxter who had made the suggestion, and Constance had approved. He made use of the recovered pince-nez to glower through them at his secretary; and not for the first time in recent months was aware of a feeling that this fellow Baxter was becoming a dashed infliction. Baxter was getting above himself, throwing his weight about, making himself a confounded nuisance. He wished he could get rid of the man. But where could he find an adequate successor? That was the trouble. With all his drawbacks, Baxter was efficient. Nevertheless, for a moment Lord Emsworth toyed with the pleasant dream of dismissing him. And it is possible, such was his exasperation, that he might on this occasion have done something practical in that direction, had not the library door at this moment opened for the third time, to admit yet another intruder﻿—at the sight of whom his lordship’s militant mood faded weakly.
@@ -812,7 +812,7 @@ He stopped. But he had got the thing out and felt happier. He rattled his keys a
 The sudden opening of the door caused her to break off. Lord Emsworth, mould-stained and wearing a deplorable old jacket, pottered into the room. He peered benevolently at his sister and his brother-in-law, but seemed unaware that he was interrupting a conversation.
 
 ===Chinese===
-门突然打开，断了她的下文。埃姆斯沃思勋爵一身霉渍，穿着一件糟糕透顶的旧上衣，闲逛了进来。他和善地眯眼端详妹妹和妹夫，却似乎浑然不觉自己正打断一场谈话。
+门突然打开，断了她的下文。埃姆斯沃思勋爵沾满泥土，穿着一件糟糕透顶的旧上衣，闲逛了进来。他和善地眯眼端详妹妹和妹夫，却似乎浑然不觉自己正打断一场谈话。
 
 ===Original===
 “*Gardening as a Fine Art*,” he murmured. “Connie, have you seen a book called *Gardening as a Fine Art*? I was reading it in here last night. *Gardening as a Fine Art*. That is the title. Now, where can it have got to?” His dreamy eye flitted to and fro. “I want to show it to McAllister. There is a passage in it that directly refutes his anarchistic views on﻿ ﻿…”

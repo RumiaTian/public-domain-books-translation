@@ -72,7 +72,7 @@ And with that he gave a great kick at the Poet, who sat up suddenly from his lum
 
 可他一面把壶从火上端下来，一面对我说：
 
-「在『尘世之外』那片荒原上，巧姑娘（Master-maid）熬巨魔茶，就是这么个熬法。我去过那儿，所以我懂。」
+「在『尘世之外』那片荒原上，神通女仆（Master-maid）熬巨魔茶，就是这么个熬法。我去过那儿，所以我懂。」
 
 说着，他对诗人狠狠踹了一脚，诗人从他那堆衣裳里猛地坐起来，一时神情茫然，随即认出了身在何处，说了声「哦」。
 
@@ -186,7 +186,7 @@ No exiles who have seen them thus, coming back after many years, and following t
 ===Chinese===
 「你看，」我对灰胡子说，「这话多么在理：恰恰在这一个点上，人可以安下他的座位，从那里礼拜他眼见的万有，和必然造出这万有的上帝。」
 
-「你说得对，」灰胡子说，「我看见面前的威尔德像一座花木纷披的园子，沃尔斯顿伯里（Wolstonbury）在新廷伯（New Timber）之上，再往外是海登（Highden）和拉克姆（Rackham）」（这些都是高丘的名字）「；远远向西，我看见邓克顿（Duncton）山脚下的伊甸园，我想，那正是我们要去的地方。而端坐在正中、加着王冠的，是钱克顿伯里（Chanctonbury）——我想，一个垂死的萨塞克斯人，不管他是阿舍斯特（Ashurst）人、塞克姆（Thakeham）人，还是岩边松林里的人，每逢命途不济、客死他乡之时，记挂得最牢的，就是它这样定定地朝南立着。」
+「你说得对，」灰胡子说，「我看见面前的威尔德像一座花木纷披的园子，沃尔斯顿伯里（Wolstonbury）在新廷伯（New Timber）之上，再往外是海登（Highden）和拉克姆（Rackham）」（这些都是高丘的名字）「；远远向西，我看见邓克斯顿（Duncton）山脚下的伊甸园，我想，那正是我们要去的地方。而端坐在正中、加着王冠的，是钱克顿伯里（Chanctonbury）——我想，一个垂死的萨塞克斯人，不管他是阿舍斯特（Ashurst）人、塞克姆（Thakeham）人，还是岩边松林里的人，每逢命途不济、客死他乡之时，记挂得最牢的，就是它这样定定地朝南立着。」
 
 「告诉我，」水手说，「你能不能在这儿给我们定一定，圣伦纳德把隐修庐建在了哪儿？」
 
@@ -442,8 +442,6 @@ And having said this he beckoned us to follow him, and as we strode down the roa
 
 说完他招手让我们跟上；我们大步下路而行时，听见他们全体在高声欢呼，因为他们以为先知哈巴谷（Habakkuk）预言的那个时辰到了——「穷人得饱足，富人得欢乐」。开天辟地以来，这等事还从来没发生过。
 
----
-
 ===Original===
 As we swung down the road which leads at last to Little Cowfold, Grizzlebeard, thinking about that song, said:
 
@@ -539,8 +537,6 @@ The sky was already of an apple green to the westward, and in the eastern blue t
 我们这样谈着，夜色开始聚拢——因为一路上我们已停了一两回，尤其是在路面上那道小小的隆起处：人在那里穿过一段橡树的山谷，眼前豁然是大片平坦的水草滩，滩后高高的唐斯丘陵近在咫尺。
 
 西边的天已是一色苹果绿，东边的深蓝里有了星。那里还亮着几朵小小的冬云——无风的那一整天里，它们还没有露过面——在天上干净利落、轮廓分明。云的上方，那过了上弦而未及望的月亮，已不再苍白，开始酿出一团冷冷的清辉；我们朝着那场不通往任何去处、只通向远方的奇遇走去，整条阿杜尔河谷，是一片庄严壮伟的景象。我们四个人，彼此谁也说不上认识谁，因缘际会不知怎么凑到了一处，转瞬就要永远分手——这些景象，却是给了我们。我们四个一同领受了那辽阔而静默之美的圣事，而我们也正是默然前行，去领受它的。
-
----
 
 ===Original===
 And so when it was full dark we came to Henfield, and determined that it was time for bread, and for bacon, and for ale﻿—a night meal inspired by the road and by the tang of the cold. For you must know that once again, though it was yet so early in the year, a very slight frost had nipped the ground.
@@ -811,7 +807,7 @@ He said it with such violence and determination that we were all surprised, and 
 
 *我*：「这些客栈，我一家也没提过！」
 
-*水手*：「世上再没有比客栈更好的东西了；可即便在好东西里，也得分个品级。天使们，据说，是一级一级走的，这话我十分乐意相信。客栈也是如此。排定它们的座次，本不该由一个浪游的人来做；可在我年轻的时候，天下客栈中最好的那一家，是被布拉姆伯的树木藏忘了的一家。正因如此，我不回去。托斯卡纳的名店诱惑过许多人去赞美，有些人（我看）夸过了头。至于海港的小客栈，水手们——虽然他们从不用散文或诗来夸——心里都有、嘴上也提：雅茅斯的「星」——我是说大雅茅斯（Great Yarmouth）的；另一座雅茅斯——我是说小雅茅斯（Little Yarmouth）——的「郡客栈」；还有南安普顿的「海豚」，他们夸起来嗓门尤其响——那是一家非常气派的客栈，带凸窗，论给人写出好诗与流利文章的机会，天下没有一家店比得上。再说离海一日行程的内陆，水手们又认得多少客栈！安伯利（Amberley）的「桥畔」，斯托灵顿的「白鹿」，米德赫斯特的「展翅鹰」——这尘寰一切元老客栈中最古老、最受敬重的一家——还有斯泰宁（Steyning）的「白鹿」、斯托灵顿的「白马」、佩特沃思（Petworth）的「天鹅」，这些说不定都是我们此行该去看看的。它们是有死的客栈、人的客栈，盛着一种寻常而合乎情理的好；可布拉姆伯那家客栈周围，我的同伴们，笼着的是另一种迥然不同的空气。记忆浸润着它，还有时间的漂流、青春执拗的萦绕。那么，就让它留在那儿吧。早年恋人的画像，我可以挂起来；灌满我童年的歌，我可以怀着悲喜交集的心情去听；可那件经时间圣化、已经几乎不属尘世的东西，我不肯故意去重看。我不去布拉姆伯的客栈睡觉——诸神不容。
+*水手*：「世上再没有比客栈更好的东西了；可即便在好东西里，也得分个品级。天使们，据说，是一级一级走的，这话我十分乐意相信。客栈也是如此。排定它们的座次，本不该由一个浪游的人来做；可在我年轻的时候，天下客栈中最好的那一家，是被布拉姆伯的树木藏忘了的一家。正因如此，我不回去。托斯卡纳的名店诱惑过许多人去赞美，有些人（我看）夸过了头。至于海港的小客栈，水手们——虽然他们从不用散文或诗来夸——心里都有、嘴上也提：雅茅斯的「星」——我是说大雅茅斯（Great Yarmouth）的；另一座雅茅斯——我是说小雅茅斯（Little Yarmouth）——的「郡客栈」；还有南安普顿的「海豚」，他们夸起来嗓门尤其响——那是一家非常气派的客栈，带凸窗，论给人写出好诗与流利文章的机会，天下没有一家店比得上。再说离海一日行程的内陆，水手们又认得多少客栈！安伯利（Amberley）的「桥畔」，斯托灵顿的「白鹿」，米德赫斯特的「展翅鹰」——这尘寰一切元老客栈中最古老、最受敬重的一家——还有斯蒂宁（Steyning）的「白鹿」、斯托灵顿的「白马」、佩特沃思（Petworth）的「天鹅」，这些说不定都是我们此行该去看看的。它们是有死的客栈、人的客栈，盛着一种寻常而合乎情理的好；可布拉姆伯那家客栈周围，我的同伴们，笼着的是另一种迥然不同的空气。记忆浸润着它，还有时间的漂流、青春执拗的萦绕。那么，就让它留在那儿吧。早年恋人的画像，我可以挂起来；灌满我童年的歌，我可以怀着悲喜交集的心情去听；可那件经时间圣化、已经几乎不属尘世的东西，我不肯故意去重看。我不去布拉姆伯的客栈睡觉——诸神不容。
 
 ===Original===
 “Nay, apart from all of this which you three perhaps (and especially the Poet) are not of a stuff to comprehend, apart from these rare and mysterious considerations, I say, there is an evident and an easy reason for not stirring the leaves of memory. Who knows that we should find it the same? Who knows that the same voices would be heard in that garden, or that the green paint on the tables would still be dusty, blistered, and old? That the chairs would still be rickety, and that cucumber would still be the principal ornament of the feast? Have you not learnt in your lives, you two that are one young, one middle-aged, and you, the third, who are quite old, have you not learnt how everything is a function of motion; how all things only exist because they change? And what purpose would it serve to shock once more that craving of the soul for certitude and for repose? With what poignant and terrible grief should we not wrestle if the contrast of that which was once the inn at Bramber should rise a terrible ghost and challenge that which is the inn at Bramber now! Of what it was and what it has become might there not rise a dual picture before our minds﻿—a picture that should torture us with the doom of time? I will not play with passions that are too strong for men; I will not go sleep tonight at the inn of Bramber.
@@ -850,8 +846,6 @@ This we did, and as we passed the wooden bridge we saw below us my little river,
 *我*：「如今你这番话的矫情也抖搂干净了，我不妨告诉你：你本可以省下这口气的。近在咫尺，我就认得一座小屋，空着，却陈设齐备，满囤着过冬的存粮。水手——这话是冲你说的——巨魔们可不是我的朋友。然而全郡上上下下这一座座小屋，钥匙唯独归我。那么，我们就去我这座小屋，穿过水草滩，用不了一英里。」
 
 我们照办了。过那座木桥时，我们望见脚下我的小河——阿杜尔河，正趁着落潮，悄悄滑向大海。
-
----
 
 ===Original===
 So we went on over the water meadows. It was very cold, and the moon rode over Chanctonbury in a clear heaven. We did not speak. We plodded on all four, in single file, myself leading, along the narrow path by the bare hedge-side. The frost had touched the grass, and the twigs of quickset were sharp in the moonlight like things engraved upon metal. We came out upon the Ashurst road. The mill was all sound in those days, and the arms of it stood against the sky. We walked abreast, but still in silence: the Poet slouched and Grizzlebeard let his stick trail along the ground, and even the Sailor had a melancholy air, though his strong legs carried him well. As for me I still pressed onwards a little ahead of the line, for I knew my goal near at hand, while for my three companions it was but an aimless trudge through the darkness after a long day’s journey. So did we near that little house which God knows I love as well as any six or seven little houses in the world.
@@ -953,7 +947,7 @@ With that he left us, carrying a great two gallon can, and soon returned with it
 
 他站起来说：「在任何一个团体里，倘若发现有这么一个人：比同侪更勇敢、更快活，更有男子气、更公正、更体贴，更强壮、更睿智，而且圣洁得多，还极慷慨，却又坚定不移、目标如一，善于谋划，心地仁厚，胸襟宽而又宽；那么（再提几件小节）倘若他还兼有全伙最敏锐的头脑和最强壮的体魄，那么，被大家抓来当苦力、当笑柄的，必定就是他。」
 
-说罢他提着一只两加仑的大壶走了，很快就拎着满满一壶斯泰宁麦酒回来；放下壶，他说：「这泉流淌着，淌的可不是寻常的水。它必将在诸泉之间成名，因为我要用韵文传扬它。」然后他朝诗人亲亲热热擂了一拳，问他那首诗贵恙。
+说罢他提着一只两加仑的大壶走了，很快就拎着满满一壶斯蒂宁麦酒回来；放下壶，他说：「这泉流淌着，淌的可不是寻常的水。它必将在诸泉之间成名，因为我要用韵文传扬它。」然后他朝诗人亲亲热热擂了一拳，问他那首诗贵恙。
 
 *诗人*：「还没有完全写完。」
 

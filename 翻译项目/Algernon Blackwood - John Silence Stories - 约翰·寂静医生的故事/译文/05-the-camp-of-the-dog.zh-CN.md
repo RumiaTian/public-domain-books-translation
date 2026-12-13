@@ -478,8 +478,6 @@ So completely, too, was she possessed by the strong spirit of the place that the
 
 她也被此地那强悍的精神攫取得如此彻底，以至于她在我们到达时那样奇怪地屈从过的那一丝属于人的恐惧，似乎已被彻底驱逐了。正如我所希望和期待的，她只字未提头一个傍晚我们的谈话。桑格里也没有用什么特别的殷勤来烦扰她，毕竟他们也很少单独在一起。他在这方面的行为无可挑剔，而我也几乎不再把这事放在心上了。琼向来是这种那种鲜明幻想的猎物，这不过是其中之一。所幸，为了所有相关之人的幸福，它已在统御着全岛的那种忙碌、活跃的生活和深深的满足之感的精神面前消融了。人人都生机勃勃，太平笼罩着一切。
 
----
-
 ===Original===
 Meanwhile the effect of the camp life began to tell. Always a searching test of character, its results, sooner or later, are infallible, for it acts upon the soul as swiftly and surely as the hypo bath upon the negative of a photograph. A readjustment of the personal forces takes place quickly; some parts of the personality go to sleep, others wake up: but the first sweeping change that the primitive life brings about is that the artificial portions of the character shed themselves one after another like dead skins. Attitudes and poses that seemed genuine in the city drop away. The mind, like the body, grows quickly hard, simple, uncomplex. And in a camp as primitive and close to nature as ours was, these effects became speedily visible.
 
@@ -801,8 +799,6 @@ This seemed to relieve her mind a little. "I know mother hasn't," she added, as 
 “没有。他要是听见过，会告诉我的。”
 
 这似乎让她心里轻松了些。“我知道母亲没有，”她补了一句，仿佛自言自语，“因为她什么也听不见——从来都听不见。”
-
----
 
 ===Original===
 It was two nights after this conversation that I woke out of deep sleep and heard sounds of screaming. The voice was really horrible, breaking the peace and silence with its shrill clamour. In less than ten seconds I was half dressed and out of my tent. The screaming had stopped abruptly, but I knew the general direction, and ran as fast as the darkness would allow over to the women's quarters, and on getting close I heard sounds of suppressed weeping. It was Joan's voice. And just as I came up I saw Mrs. Maloney, marvellously attired, fumbling with a lantern. Other voices became audible in the same moment behind me, and Timothy Maloney arrived, breathless, less than half dressed, and carrying another lantern that had gone out on the way from being banged against a tree. Dawn was just breaking, and a chill wind blew in from the sea. Heavy black clouds drove low overhead.
@@ -1727,8 +1723,6 @@ He stopped abruptly, and the eyes of the two men met in a single glance of compr
 “琼？”马洛尼压低声音叫道。
 
 “琼！”约翰·寂静答。
-
----
 
 ===Original===
 We all went to bed early. The day had been unusually warm, and after sunset a curious hush descended on the island. Nothing was audible but that faint, ghostly singing which is inseparable from a pinewood even on the stillest day—a low, searching sound, as though the wind had hair and trailed it o'er the world.

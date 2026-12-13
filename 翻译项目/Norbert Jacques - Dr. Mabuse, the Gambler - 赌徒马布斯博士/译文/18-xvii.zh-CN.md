@@ -88,8 +88,6 @@ A quarter of an hour later he threw the motorcycle into the canal and rode away 
 
 一刻钟后，他把摩托车扔进运河，换乘他那辆小赛车绝尘而去，恍如驾着一片云。车头喷管直指西南，欢蹦着沿林荫大道疾驰而去。那是一辆装甲车……
 
----
-
 ===Original===
 “What is the matter?” Wenk asked the police as they rushed past him.
 
@@ -186,7 +184,7 @@ Hergatz rang on the telephone, and the sound of its bell seemed to his ears as i
 
 赫尔加茨的电话铃响了，那铃声在他耳中亲切得宛如在呼唤他自己的名字。
 
-“是啊，”他说，“我是慕尼黑的检察官文克。
+“是啊，”他说，“我是慕尼黑的检察官文克。”
 
 “刚有一辆小型敞篷车飞驰而过，朝林道方向去了。车上有两个人，但没有看清是谁。”
 

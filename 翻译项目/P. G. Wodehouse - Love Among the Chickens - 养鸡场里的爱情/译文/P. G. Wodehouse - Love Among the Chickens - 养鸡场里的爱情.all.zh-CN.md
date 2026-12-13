@@ -40,9 +40,9 @@ You will notice that I have practically rewritten the book. There was some prett
 
 这类献词的人。那腔调听上去未免太没脑子。可是在《养鸡场里的爱情》这件事上，却回避不得。倒不是说你怎么同情了我、鼓励了我——你真正大显身手之处，在于你把素材给了我。我喜欢同情我的人。我感激鼓励我的人。但那位让我为他脱下伍德豪斯帽的人——由于生活费用上涨，仍是我去年那顶棕色旧帽。各界人士都对它啧有烦言，但公众必须像男子汉一般隐忍，直到草帽季节到来——我是说，让我为这顶古老圣物脱帽的人，便是把素材给我的人。
 
-十六年前，我的威廉，那时我们还是年轻雀跃的小伙子；那时你是球风刁钻的中锋，我是出手迅捷的快投手；那时你满头头发，我在《名人录》里的“爱好”一栏还写着拳击；一天早晨，我收到你寄来的约莫三十页写得密密麻麻的大页手稿，向我细述你那位某某朋友在他德文郡养鸡场上的种种奇遇。我围绕这些材料，尽力编出了一个尽量逗笑的故事，但这本书的成败，全系于你给我的关于“厄克里奇”的素材——那些实实在在发生过的事。
+十六年前，我的威廉，那时我们还是年轻雀跃的小伙子；那时你是球风刁钻的中锋，我是出手迅捷的快投手；那时你满头头发，我在《名人录》里的「爱好」一栏还写着拳击；一天早晨，我收到你寄来的约莫三十页写得密密麻麻的大页手稿，向我细述你那位某某朋友在他德文郡养鸡场上的种种奇遇。我围绕这些材料，尽力编出了一个尽量逗笑的故事，但这本书的成败，全系于你给我的关于「厄克里奇」的素材——那些实实在在发生过的事。
 
-你会发现，我其实把这本书差不多重写了一遍。原稿里有些地方写得相当糟糕，而且已经“过时”。要举一个现代文明的进程把 1906 年版远远甩在身后的例子，我只需说：在第二十一页上，我居然能让厄克里奇说什么鸡蛋六个只卖五便士！
+你会发现，我其实把这本书差不多重写了一遍。原稿里有些地方写得相当糟糕，而且已经「过时」。要举一个现代文明的进程把 1906 年版远远甩在身后的例子，我只需说：在第二十一页上，我居然能让厄克里奇说什么鸡蛋六个只卖五便士！
 
 ===Original===
 Yours ever,
@@ -74,17 +74,17 @@ P. G. 伍德豪斯。
 “I said, did he leave a name?”
 
 ===Chinese===
-“您昨晚出门的时候，有位先生来拜访过您，先生。”我的房东梅德利太太一边说，一边撤走最后几样早餐杯盘。
+「您昨晚出门的时候，有位先生来拜访过您，先生。」我的房东梅德利太太一边说，一边撤走最后几样早餐杯盘。
 
-“是吗？”我和颜悦色地说。
+「是吗？」我和颜悦色地说。
 
-“一位先生，”梅德利太太若有所思地说，“嗓门特别洪亮。”
+「一位先生，」梅德利太太若有所思地说，「嗓门特别洪亮。」
 
-“卡鲁索？”
+「卡鲁索？」
 
-“您说什么，先生？”
+「您说什么，先生？」
 
-“我是说，他留名字了吗？”
+「我是说，他留名字了吗？」
 
 ===Original===
 “Yes, sir. Mr. Ukridge.”
@@ -100,15 +100,15 @@ P. G. 伍德豪斯。
 Ukridge! Oh, hang it! I had not met him for years, and, glad as I am, as a general thing, to see the friends of my youth when they drop in for a chat, I doubted whether I was quite equal to Ukridge at the moment. A stout fellow in both the physical and moral sense of the words, he was a trifle too jumpy for a man of my cloistered and intellectual life, especially as just now I was trying to plan out a new novel, a tricky job demanding complete quiet and seclusion. It had always been my experience that, when Ukridge was around, things began to happen swiftly and violently, rendering meditation impossible. Ukridge was the sort of man who asks you out to dinner, borrows the money from you to pay the bill, and winds up the evening by embroiling you in a fight with a cabman. I have gone to Covent Garden balls with Ukridge, and found myself legging it down Henrietta Street in the grey dawn, pursued by infuriated costermongers.
 
 ===Chinese===
-“留了，先生。厄克里奇先生。”
+「留了，先生。厄克里奇先生。」
 
-“哦，我的老天爷！”
+「哦，我的老天爷！」
 
-“您说什么，先生？”
+「您说什么，先生？」
 
-“没什么，没什么。”
+「没什么，没什么。」
 
-“谢谢您，先生。”梅德利太太说着，从御前退了下去。
+「谢谢您，先生。」梅德利太太说着，从御前退了下去。
 
 厄克里奇！哦，要命！我已多年没见过他。虽说一般而言，少年时代的朋友登门闲谈，我总是欢迎的，可眼下我怀疑自己消受不起厄克里奇。此君无论按肉身还是按道义的讲法，都是一条壮汉；对于过我这种隐修式文人生活的人，他未免太蹦跶了些——何况我正构思一部新小说，那是个精细活儿，要求绝对的清静与遁世。我一向的经验是：厄克里奇一在场，事态便开始急转直下、风雷并作，叫人无从静思。厄克里奇是那样一种人：请你出去吃饭，跟你借钱付账单，最后再让你跟马车夫卷进一场恶斗，为这一晚收尾。我同厄克里奇去过考文特花园的舞会，结果在灰白的黎明，发现自己正撒腿狂奔在海丽埃塔街上，身后是怒火中烧的水果贩子们。
 
@@ -128,11 +128,11 @@ The letter was a long one, but it was the postscript which interested me most.
 ===Chinese===
 我正纳闷他怎么弄到我的地址，梅德利太太便立刻为这谜题投下一线光明——她回来了，手里拿着一只信封。
 
-“是早晨邮班送来的，先生，只是错投到了二十号。”
+「是早晨邮班送来的，先生，只是错投到了二十号。」
 
-“哦，谢谢你。”
+「哦，谢谢你。」
 
-“该谢*您*才对，先生。”梅德利太太说。
+「该谢*您*才对，先生。」梅德利太太说。
 
 我认得这笔迹。信上盖着德文郡的邮戳，寄信人是我的一位画家朋友，姓利克福德，眼下正在西部写生旅行。一星期前我到滑铁卢车站为他送行，我记得自己走出车站时一路盼着，盼自己能鼓起劲头，收拾行装，也去乡下什么地方躲一躲。我讨厌七月的伦敦。
 
@@ -150,15 +150,15 @@ I rang the bell.
 “Sir?” said Mrs. Medley.
 
 ===Chinese===
-> “……顺带一提，在约维尔，我竟撞见了咱们的一位老熟人——偏偏是斯坦利·费瑟斯通豪·厄克里奇。还是那副活生生的原样——足足六英尺二，还发福得可观。我以为他还在国外。我最后听到的消息，是他搭一艘运牛船动身去了布宜诺斯艾利斯，全部行李是一支借来的烟斗。看样子他在英国已待了不少日子。我是在约维尔车站的茶点室遇见他的。我在等下行车，他是进城途中换车。一推开门，就听见一条洪亮的大嗓门正恳求柜台后的女士‘把它倒进锡杯里’；S. F. U. 果然就在那儿，穿一身邪门歪道的灰色法兰绒旧衣（我敢起誓，就是我上回见他穿的那身），夹鼻眼镜照例用姜汁汽水的铁丝箍在耳朵上，领子下沿和上衣上沿之间露出两英寸光脖子——你总记得，他从没能让一颗领扣恪尽职守。那天烈日当空，他还罩着一件雨衣。
+> 「……顺带一提，在约维尔，我竟撞见了咱们的一位老熟人——偏偏是斯坦利·费瑟斯通豪·厄克里奇。还是那副活生生的原样——足足六英尺二，还发福得可观。我以为他还在国外。我最后听到的消息，是他搭一艘运牛船动身去了布宜诺斯艾利斯，全部行李是一支借来的烟斗。看样子他在英国已待了不少日子。我是在约维尔车站的茶点室遇见他的。我在等下行车，他是进城途中换车。一推开门，就听见一条洪亮的大嗓门正恳求柜台后的女士『把它倒进锡杯里』；S. F. U. 果然就在那儿，穿一身邪门歪道的灰色法兰绒旧衣（我敢起誓，就是我上回见他穿的那身），夹鼻眼镜照例用姜汁汽水的铁丝箍在耳朵上，领子下沿和上衣上沿之间露出两英寸光脖子——你总记得，他从没能让一颗领扣恪尽职守。那天烈日当空，他还罩着一件雨衣。
 
-> “他大呼小叫地招呼我，热情四溢。我说什么也不肯让我破费，非要尽地主之谊。吃喝完毕，他在口袋里摸索一阵，面露痛楚与讶异，把我拉到一边。‘听我说，利基老马，’他说，‘你知道我从不借钱。这有违我的原则。可我*非*得要两枚先令不可。亲爱的好伙计，能否行个好，借我两先令，撑到下星期二？我告诉你我要怎么办。（声音满怀深情）我把我这个押给你（掏出一枚恶劣的小小三便士，中间还带着窟窿，八成是街上捡的），等我回头还你钱。这东西于我的价值，实非言语所能表达，利基我的孩子。多年前分别时，一位顶顶亲爱的朋友把它送给了我……我真舍不得……不过——不，不成……你必须收下，你必须收下。利基老兄，握个手，老马。握个手，我的孩子。’随后他百感交集，踉跄着走向柜台，用他临时又讨来的五先令付了账。他问起你的近况，还说你是世上最高贵的男子汉之一。我把你的地址给了他——实在推脱不掉——可我要是你，就趁还来得及，赶紧远走高飞。”
+> 「他大呼小叫地招呼我，热情四溢。他说什么也不肯让我破费，非要尽地主之谊。吃喝完毕，他在口袋里摸索一阵，面露痛楚与讶异，把我拉到一边。『听我说，利基老马，』他说，『你知道我从不借钱。这有违我的原则。可我*非*得要两枚先令不可。亲爱的好伙计，能否行个好，借我两先令，撑到下星期二？我告诉你我要怎么办。（声音满怀深情）我把我这个押给你（掏出一枚恶劣的小小三便士，中间还带着窟窿，八成是街上捡的），等我回头还你钱。这东西于我的价值，实非言语所能表达，利基我的孩子。多年前分别时，一位顶顶亲爱的朋友把它送给了我……我真舍不得……不过——不，不成……你必须收下，你必须收下。利基老兄，握个手，老马。握个手，我的孩子。』随后他百感交集，踉跄着走向柜台，用他临时又讨来的五先令付了账。他问起你的近况，还说你是世上最高贵的男子汉之一。我把你的地址给了他——实在推脱不掉——可我要是你，就趁还来得及，赶紧远走高飞。」
 
 我看这忠告很有道理，应当遵行。我正需要换换空气。伦敦或许合约翰逊博士的意，可到了夏天，它不属于寻常人。我需要的——好让我把最好的自己献给大众（某家周刊的评论家评到我上一部作品时，曾客客气气地表示希望我继续如此）——是乡间某处的一个小小避风港。
 
 我按了铃。
 
-“您叫我，先生？”梅德利太太应道。
+「您叫我，先生？」梅德利太太应道。
 
 ===Original===
 “I’m going away for a bit,” I said.
@@ -172,15 +172,15 @@ I rang the bell.
 “And, if Mr. Ukridge calls again﻿ ﻿…”
 
 ===Chinese===
-“我要出门一阵子。”我说。
+「我要出门一阵子。」我说。
 
-“好的，先生。”
+「好的，先生。」
 
-“去哪儿还没定。我会把地址寄来，信件你好转给我。”
+「去哪儿还没定。我会把地址寄来，信件你好转给我。」
 
-“好的，先生。”
+「好的，先生。」
 
-“还有，要是厄克里奇先生再来……”
+「还有，要是厄克里奇先生再来……」
 
 ===Original===
 At this point a thunderous knocking on the front door interrupted me. Something seemed to tell me who was at the end of that knocker. I heard Mrs. Medley’s footsteps pass along the hall. There was the click of the latch. A volume of sound rushed up the stairs.
@@ -196,11 +196,11 @@ Stanley Featherstonehaugh Ukridge was in my midst.
 ===Chinese===
 话说到这儿，前门响起的一阵雷鸣般的敲门声把我打断了。冥冥中似有什么告诉我，门环那头是谁。我听见梅德利太太的脚步声穿过门厅。门闩咔哒一响。一团声浪冲上楼来。
 
-“加尼特先生在家吗？人在哪儿？带我去见那匹老马。震怒之人在哪里？把彼列之子展示出来。”
+「加尼特先生在家吗？人在哪儿？带我去见那匹老马。震怒之人在哪里？把彼列之子展示出来。」
 
 接着是楼梯上一阵天崩地裂的巨响，震得整栋房子直晃。
 
-“加尼特！你在哪儿，小老弟？加尼特！！**加尼特！！！！！**”
+「加尼特！你在哪儿，小老弟？加尼特！！**加尼特！！！！！**」
 
 斯坦利·费瑟斯通豪·厄克里奇，已然置身我等中间。
 
@@ -224,7 +224,7 @@ He seemed in his customary jovial spirits now, as he dashed into the room, cling
 
 可是你到 U 字头里去找**厄克里奇，斯坦利·费瑟斯通豪**——他那风雷激荡的生涯若写出来，必定好看得很——却一字也寻不见。这似有不公，不过我想厄克里奇自有坚忍承之。这位久经磨难的汉子，一辈子受的就是坚忍承之的训练。
 
-此刻他照常兴冲冲的，一阵风闯进屋来，一手揪着那副夹鼻眼镜——连姜汁酒丝做的镜架，也很少能叫它安稳上两分钟。
+此刻他照常兴冲冲的，一阵风闯进屋来，一手揪着那副夹鼻眼镜——连姜汁汽水铁丝做的镜架，也很少能叫它安稳上两分钟。
 
 「亲爱的老伙计，」他嚷道，一蹦而起扑向我，一把握住我的手，那手劲赛过马咬。「你*可*好，老兄弟？太棒了。老天，这真是妙，是不是？」
 
@@ -252,7 +252,7 @@ I bowed awkwardly. The idea of Ukridge married was something too overpowering to
 
 我笨拙地鞠了一躬。厄克里奇居然结了婚——这个概念太过骇人，一时不易消化。
 
-「振作点，老伙计，」厄克里奇鼓励道。他有个令人难堪的习惯，见谁都这么称呼。当年他做教员时——他那多彩生涯中有一段，你我同在一所私立学校的教席上共事——他接见新生家长时也这么叫，家长照例带着一种感觉离去：这要么是天才的随和，要么是喝了酒，只好往好处想。他对街上的生人也这么叫，有一回竟有人听见他用这头衔去称呼一位主教，据巴布·贾伯吉先生（Mr. Baboo Jaberjee）的措辞，那位尊贵者*低声*表示了欣慰。「想不到我结了婚吧，什么？加尼老小子，」——他把声音压到街对面几乎听不见的耳语——「听我一句。你也去跳一回码头吧。保你换了个人。把这光棍营生戒了吧。那是傻瓜的行当。我把你们这帮光棍看作社会机体上的赘疣。老伙计，我把你干脆看成一颗疣子。去结婚吧小老弟，去结婚吧。嚯，我忘了付车夫钱了。借两个先令，加尼老哥。」
+「振作点，老伙计，」厄克里奇鼓励道。他有个令人难堪的习惯，见谁都这么称呼。当年他做教员时——他那多彩生涯中有一段，他和我同在一所私立学校的教席上共事——他接见新生家长时也这么叫，家长照例带着一种感觉离去：这要么是天才的随和，要么是喝了酒，只好往好处想。他对街上的生人也这么叫，有一回竟有人听见他用这头衔去称呼一位主教，据巴布·贾伯吉先生（Mr. Baboo Jaberjee）的措辞，那位尊贵者*低声*表示了欣慰。「想不到我结了婚吧，什么？加尼老小子，」——他把声音压到街对面几乎听不见的耳语——「听我一句。你也去跳一回码头吧。保你换了个人。把这光棍营生戒了吧。那是傻瓜的行当。我把你们这帮光棍看作社会机体上的赘疣。老伙计，我把你干脆看成一颗疣子。去结婚吧小老弟，去结婚吧。嚯，我忘了付车夫钱了。借两个先令，加尼老哥。」
 
 ===Original===
 He was out of the door and on his way downstairs before the echoes of his last remark had ceased to shake the window. I was left to entertain Mrs. Ukridge.
@@ -354,7 +354,7 @@ He sat down on the table, and dragged up a chair as a leg-rest. Then he took off
 
 「嗳，实不相瞒，小老弟，我没读到第三页以后，因为书摊上那个恶棍说，他这儿可不是免费图书馆，一来二去就闹得有点儿不愉快。不过，到第三页为止，似乎又明快又有趣。咱们坐下谈正事吧。我给你备了个方案，加尼老伙计。是，千年一遇的主意。且听我道来。容我把话插进个缝儿。」
 
-他坐上桌子，拖过一把椅子来搁腿。然后摘下夹鼻眼镜，擦了擦，把姜汁酒丝在耳后重新安顿好，又对着灰色法兰绒裤膝上的一块褐斑拍了好几下——显然指望拍掉它——这才继续说：
+他坐上桌子，拖过一把椅子来搁腿。然后摘下夹鼻眼镜，擦了擦，把姜汁汽水铁丝在耳后重新安顿好，又对着灰色法兰绒裤膝上的一块褐斑拍了好几下——显然指望拍掉它——这才继续说：
 
 「关于鸡。」
 
@@ -548,11 +548,11 @@ I entered the compartment, and stood at the door, looking out in the faint hope 
 
 我在 6 号站台找到他。十一点二十分的列车已经进站停靠，不多时，我瞧见我那位搬运工拎着手提箱和高尔夫球袋，在人丛中劈开一条路朝我而来。
 
-“你可来了！”厄克里奇中气十足地吼道。“好样儿的。还当你赶不上了呢。”
+「你可来了！」厄克里奇中气十足地吼道。「好样儿的。还当你赶不上了呢。」
 
 我同笑吟吟的厄克里奇太太握了手。
 
-“我占下一节车厢，抢了两个角座。米莉坐另一节。她出门不爱闻烟味。但愿这车厢能由咱们独享。今儿早上这人可真不少。不过话又说回来，世上人越多，咱们的鸡蛋越好卖。我一眼就看出来，这帮家伙全是铁杆的吃蛋群众。上车吧，小子。我把太太安顿进她的车厢，就回来陪你。”
+「我占下一节车厢，抢了两个角座。米莉坐另一节。她出门不爱闻烟味。但愿这车厢能由咱们独享。今儿早上这人可真不少。不过话又说回来，世上人越多，咱们的鸡蛋越好卖。我一眼就看出来，这帮家伙全是铁杆的吃蛋群众。上车吧，小子。我把太太安顿进她的车厢，就回来陪你。」
 
 我走进车厢，立在门口探头外望，怀着一丝渺茫的希望，想挫败同路人的入侵。随后我猛地缩回头，坐下了。一位老绅士，由一位漂亮姑娘陪伴着，正朝我走来。我本想拒之门外的，可并非这一类型的同路人。在售票处我就注意到这位姑娘了。老绅士奋勇力争车票时，她在一旁的队伍边等着，我得以把她端详了个够。她那头发，究竟该算棕色还是金色，我在心里反复斟酌，最后裁定为棕色。我们的目光只交会过一回，且只一瞬。那双眼睛也许是蓝的，也许是灰的。我没法确定。人生总是充满这类难题。
 
@@ -570,17 +570,17 @@ The inflection of his voice suggested the Irishman. It was not a brogue. There w
 The bustle of the platform had increased momentarily, until now, when, from the snorting of the engine, it seemed likely that the train might start at any minute, the crowd’s excitement was extreme. Shrill cries echoed down the platform. Lost sheep, singly and in companies, rushed to and fro, peering eagerly into carriages in search of seats. Piercing voices ordered unknown “Tommies” and “Ernies” to “keep by aunty, now.” Just as Ukridge returned, that *sauve qui peut* of the railway crowd, the dreaded “Get in anywhere” began to be heard, and the next moment an avalanche of warm humanity poured into the carriage.
 
 ===Chinese===
-“这节车厢看来相当空，亲爱的菲莉斯，”老绅士走到车厢门口，朝里望了望，说道。“你确实不介意吸烟车厢吧？”
+「这节车厢看来相当空，亲爱的菲莉斯，」老绅士走到车厢门口，朝里望了望，说道。「你确实不介意吸烟车厢吧？」
 
-“哦不，爸爸。一点也不。”
+「哦不，爸爸。一点也不。」
 
-“那么我想……”老绅士说着，上了车。
+「那么我想……」老绅士说着，上了车。
 
 他话音的抑扬透着爱尔兰人。倒不是土腔，也没有什么怪词。可整体的效果就是爱尔兰味儿。
 
-“这就好。”他说着安顿下来，掏出一只雪茄烟盒。
+「这就好。」他说着安顿下来，掏出一只雪茄烟盒。
 
-站台上的喧闹一刻比一刻高涨；到这时，从机车喷鼻息的动静听来，列车随时可能开动，人群的亢奋已达极点。尖利的喊声沿站台回荡。迷途的羔羊们，三三两两，来回狂奔，急切地探头张望各节车厢，寻找座位。刺耳的嗓音此起彼伏，喝令素不相识的“汤米”们和“厄尼”们“这会儿可要紧跟阿姨”。厄克里奇刚回来，铁路人群那句人人闻风丧胆的“各自逃命”——*sauve qui peut*（各顾各逃）——便已响起；转瞬间，一大片热气腾腾的人肉雪崩灌进了车厢。
+站台上的喧闹一刻比一刻高涨；到这时，从机车喷鼻息的动静听来，列车随时可能开动，人群的亢奋已达极点。尖利的喊声沿站台回荡。迷途的羔羊们，三三两两，来回狂奔，急切地探头张望各节车厢，寻找座位。刺耳的嗓音此起彼伏，喝令素不相识的「汤米」们和「厄尼」们「这会儿可要紧跟阿姨」。厄克里奇刚回来，铁路人群中那声犹如「各顾各逃」（*sauve qui peut*）般人人闻风丧胆的喊声——「随便上哪节都行」——便已响起；转瞬间，一大片热气腾腾的人肉雪崩灌进了车厢。
 
 ===Original===
 The newcomers consisted of a middle-aged lady, addressed as Aunty, very stout and clad in a grey alpaca dress, skintight; a youth called Albert, not, it was to appear, a sunny child; a niece of some twenty years, stolid and seemingly without interest in life, and one or two other camp-followers and retainers.
@@ -596,17 +596,17 @@ Aunty, meanwhile, was distributing her substantial weight evenly between the fee
 “Wodyer want to sit on my bag for then?” said Albert disagreeably.
 
 ===Chinese===
-新来者包括：一位中年太太，人称“阿姨”，身量极丰，裹一条紧绷绷的灰色羊驼呢裙；一个叫阿尔伯特的少年——日后可见，绝非阳光儿童；一位二十来岁的外甥女，木木呆呆，仿佛对人生毫无兴趣；另外还有一两名随军贩子和仆从之流。
+新来者包括：一位中年太太，人称「阿姨」，身量极丰，裹一条紧绷绷的灰色羊驼呢裙；一个叫阿尔伯特的少年——日后可见，绝非阳光儿童；一位二十来岁的外甥女，木木呆呆，仿佛对人生毫无兴趣；另外还有一两名随军贩子和仆从之流。
 
 厄克里奇溜进他的角落，灵巧地挫败了朝那个方向鱼跃而来的阿尔伯特。阿尔伯特直勾勾地、谴责地盯了他一阵，然后一屁股陷进我旁边的座位，嚼起一样闻起来是茴芹味的东西。
 
 与此同时，阿姨正把她那可观的体重均匀地分摊到爱尔兰绅士和他女儿的双脚上，一面探身车窗外，同一位头戴草帽、发上卷着卷发筒的女友交谈——女友身边还跟着三个脏兮兮、嬉皮笑脸的男孩。她宣称，自己赶上了这班车，实在运气。我不敢苟同。那位棕发、眼睛或蓝或灰的姑娘，我注意到，正以天使般的平静承受着这场磨难。她甚至笑了。那是列车猛一颠簸突然开动、阿姨踉跄倒退、一屁股坐在阿尔伯特放在旁边座位上的食物袋上的时候。
 
-“笨！”阿尔伯特言简意赅地评道。
+「笨！」阿尔伯特言简意赅地评道。
 
-“*阿尔伯特*，不许这样跟阿姨说话！”
+「*阿尔伯特*，不许这样跟阿姨说话！」
 
-“那你干吗坐俺的袋子？”阿尔伯特不耐烦地说。
+「那你干吗坐俺的袋子？」阿尔伯特不耐烦地说。
 
 ===Original===
 They argued the point. Argument in no wise interfered with Albert’s power of mastication. The odour of aniseed became more and more painful. Ukridge had lighted a cigar, and I understood why Mrs. Ukridge preferred to travel in another compartment, for
@@ -624,9 +624,9 @@ The train raced on towards the sea. It was a warm day, and a torpid peace began 
 ===Chinese===
 他们就这一点争论起来。争论丝毫不妨碍阿尔伯特的咀嚼功能。茴芹的气味越来越折磨人。厄克里奇点上了一支雪茄，我顿时明白了厄克里奇太太为何宁可坐另一节车厢，因为——
 
-> “他手中擎着的那支烟，
+> 「他手中擎着的那支烟，
 
- 唯有他本人才配抽。”
+ 唯有他本人才配抽。」
 
 我偷偷横望车厢那头，看那姑娘如何消受这重重灾难的合击，却见她已开始读书。而当她放下书、望向窗外时，我一阵激灵，像一股暖水流下脊背——她那本书，竟是《阿瑟的谋略》。我倒抽一口气。一个姑娘，既能生得那般漂亮，同时又具备读我……读我作品的这份罕见慧根，这似乎几乎是种种美德的超人合体。我在心里比先前更虔诚地诅咒起这帮闯入的外人：他们在最后关头一拥而入，永远毁了我结识这位奇妙姑娘的机会。若不是他们，头半个钟头里我们本可以熟络起来。而如今，我们算什么？夜色里交臂而过的船！她会在某个可恶的小站下车，从我的生命里消失得无影无踪，而我连一句话都不曾同她讲过。
 
@@ -648,17 +648,17 @@ I hated Miss McEachern without further evidence.
 “And what do you think of it?”
 
 ===Chinese===
-“你看的什么书，俺乖囡？”爱尔兰人问道。
+「你看的什么书，我的乖女儿？」爱尔兰人问道。
 
-“《阿瑟的谋略》，爸爸。杰里米·加尼特著。”
+「《阿瑟的谋略》，爸爸。杰里米·加尼特著。」
 
 若非亲耳听见，我决不相信，我的名字竟能发出这般乐音。
 
-“我离开阿比庄园时，莫莉·麦凯克恩送我的。她专备了一架书，送给临行的客人。都是她认为是垃圾、自己不想留的书，你懂的。”
+「我离开阿比庄园时，莫莉·麦凯克恩送我的。她专备了一架书，送给临行的客人。都是她认为是垃圾、自己不想留的书，你懂的。」
 
 无需更多证据，我就恨上了麦凯克恩小姐。
 
-“那你觉得这书怎么样？”
+「那你觉得这书怎么样？」
 
 ===Original===
 “I like it,” said the girl decidedly. The carriage swam before my eyes. “I think it is very clever.”
@@ -674,15 +674,15 @@ This was a blow to me. I had always looked on Pamela as a well-drawn character, 
 This was better. A good chap, Arthur﻿—a very complete and thoughtful study of myself. If she liked Arthur, why, then it followed﻿ ﻿… but what was the use? I should never get a chance of speaking to her. We were divided by a great gulf of Aunties and Alberts and meat sandwiches.
 
 ===Chinese===
-“我喜欢。”姑娘斩钉截铁地说。车厢在我眼前游动起来。“我觉得它非常聪明。”
+「我喜欢。」姑娘斩钉截铁地说。车厢在我眼前游动起来。「我觉得它非常聪明。」
 
-这以后，滑铁卢书报摊那个蠢驴没听说过《阿瑟的谋略》，又有何妨？每当我溜进出版社问销路、他们带着一种庄重的、父亲般的怜悯望着我、说它还没“开始动起来”时，又有何妨？谁都能写一部那种讨好不动脑子的大众的破烂畅销小说；可要弄出一部能博得这样一位姑娘嘉许的作品，却须得是有智识、有教养、有品味云云的人物才行。
+这以后，滑铁卢书报摊那个蠢驴没听说过《阿瑟的谋略》，又有何妨？每当我溜进出版社问销路、他们带着一种庄重的、父亲般的怜悯望着我、说它还没「开始动起来」时，又有何妨？谁都能写一部那种讨好不动脑子的大众的破烂畅销小说；可要弄出一部能博得这样一位姑娘嘉许的作品，却须得是有智识、有教养、有品味云云的人物才行。
 
-“不知这杰里米·加尼特是谁，”她说，“从前从没听说过。我想他是个未老先衰的年轻人，多半夹着单片眼镜，自命不凡。我猜他也不大认识姑娘家。至少，他若是把帕梅拉当成寻常姑娘，那就是了。她是个怪——物。”菲莉斯重重地说。
+「不知这杰里米·加尼特是谁，」她说，「从前从没听说过。我想他是个未老先衰的年轻人，多半夹着单片眼镜，自命不凡。我猜他也不大认识姑娘家。至少，他若是把帕梅拉当成寻常姑娘，那就是了。她真是个货——色。」菲莉斯重重地说。
 
 这对我是一记打击。我一向把帕梅拉看作塑造得很成功的人物，而且是那种非常迷人、小猫般娇俏的可人儿。她同副牧师在温室里的那一幕……还有她在布兰克夏猎队晨猎集合上同阿瑟的谈话……她不喜欢帕梅拉，我很难过。不知怎么，帕梅拉在我心目中的身价随之跌落了。
 
-“不过我喜欢阿瑟。”姑娘说。
+「不过我喜欢阿瑟。」姑娘说。
 
 这就好多了。阿瑟是条好汉——一份以本人为底本的相当完备而体贴的研究。她既然喜欢阿瑟，那么，顺理成章……可说这些又有什么用？我永远得不到同她说话的机会了。横亘在我们之间的，是一道由阿姨们、阿尔伯特们和肉三明治组成的鸿沟。
 
@@ -706,7 +706,7 @@ I suppose what follows shows the vanity that obsesses young authors. It did not 
 
 爱尔兰绅士和女儿也起身下了车。我坚忍地目送他们离去。指望他们再往前坐几站，未免太奢求了。
 
-“咱们到哪儿了？”厄克里奇睡眼惺忪地说。“约维尔？不远了。我跟你说，老马，我真想来杯喝的。”
+「咱们到哪儿了？」厄克里奇睡眼惺忪地说。「约维尔？不远了。我跟你说，老马，我真想来杯喝的。」
 
 丢下这句话，他又阖上眼，回到梦里去了。也就在这时，我的目光不满地扫过车厢，被远远角落里躺着的一件东西勾住了。那是《阿瑟的谋略》。姑娘把它落下了。
 
@@ -726,13 +726,13 @@ I made my way back to the carriage, and lit my pipe in a glow of emotion.
 ===Chinese===
 五秒钟后，我已站在站台上。
 
-“打扰一下，”我说，“我想……？”
+「打扰一下，」我说，「我想……？」
 
-“哦，太感谢您了。”姑娘说。
+「哦，太感谢您了。」姑娘说。
 
 我循原路回到车厢，在一阵情感的暖流中点起了烟斗。
 
-“是蓝的。”我对我不朽的灵魂说。“一种美妙、深沉、温柔、天国似的蓝，像正午的大海。”
+「是蓝的。」我对我不朽的灵魂说。「一种美妙、深沉、温柔、天国似的蓝，像正午的大海。」
 
 ## IV The Arrival / 四 抵达
 
@@ -836,7 +836,7 @@ Ukridge’s eyes gleamed behind their glasses.
 
 ===Chinese===
 
-「米莉，你会生火。加尼特和我去张罗茶杯什么的一阵。等那个恶棍比尔回来，我要把他撕成碎块。竟这么样扔下咱们不管！这家伙准是个彻头彻尾的骗子。他跟我说他当过兵。要是他们团队里平时就这种军纪，感谢上帝咱们还有海军！该死，我碰碎了一只盘子。火生得怎么样了，米莉？我要把比尔剁成肉丁。你手里拿的什么，加尼老马？茶叶？好。面包在哪儿？又去了一只盘子。比尔太太又上哪儿去了？老天，那女人跟她那流氓丈夫一样，也欠收拾。谁听说过有厨子专挑主人夫妇要回来的日子擅离职守？这不要脸的女人。听着，我给那条狗三分钟，到时它要是还挠那扇门，我就抄起擀面杖出去，同它开诚布公地谈一谈。这就有点儿说不过去了。自家的房子，进门头一件事，就是别人家的臭狗在门上抓洞，糟蹋昂贵的油漆。住手，你这畜生！」
+「米莉，你会生火。加尼特和我去张罗茶杯什么的。等那个恶棍比尔回来，我要把他撕成碎块。竟这么样扔下咱们不管！这家伙准是个彻头彻尾的骗子。他跟我说他当过兵。要是他们团队里平时就这种军纪，感谢上帝咱们还有海军！该死，我碰碎了一只盘子。火生得怎么样了，米莉？我要把比尔剁成肉丁。你手里拿的什么，加尼老马？茶叶？好。面包在哪儿？又去了一只盘子。比尔太太又上哪儿去了？老天，那女人跟她那流氓丈夫一样，也欠收拾。谁听说过有厨子专挑主人夫妇要回来的日子擅离职守？这不要脸的女人。听着，我给那条狗三分钟，到时它要是还挠那扇门，我就抄起擀面杖出去，同它开诚布公地谈一谈。这就有点儿说不过去了。自家的房子，进门头一件事，就是别人家的臭狗在门上抓洞，糟蹋昂贵的油漆。住手，你这畜生！」
 
 那狗的回答，是愈发卖力地继续它的事业。
 
@@ -1104,7 +1104,7 @@ On my return, I found Ukridge, in his shirt sleeves and minus a collar, assailin
 “Hullo, old horse,” bellowed Ukridge, “where have you been? Bathing? Hope it’s made you feel fit for work, because we’ve got to buckle to this morning.”
 
 ===Chinese===
-第二天，阳光从敞开的窗口涌进我的卧室，将我唤醒，远处的钟正敲八点。真是个可爱的早晨，凉爽而清新。草坪上的青草沾满露珠，在太阳底下熠熠闪光。一只画眉——对“早起的鸟儿”及其特权素有研究——蹲在灌木丛里，趁虫子还没到岗，先唱上一两支歌消磨时间。常春藤里，一窝麻雀正以轻快的推搡开启新的一天。屋前碎石地上，卧着那条杂种狗博布，懒洋洋地眨着眼。
+第二天，阳光从敞开的窗口涌进我的卧室，将我唤醒，远处的钟正敲八点。真是个可爱的早晨，凉爽而清新。草坪上的青草沾满露珠，在太阳底下熠熠闪光。一只画眉——对「早起的鸟儿」及其特权素有研究——蹲在灌木丛里，趁虫子还没到岗，先唱上一两支歌消磨时间。常春藤里，一窝麻雀正以轻快的推搡开启新的一天。屋前碎石地上，卧着那条杂种狗博布，懒洋洋地眨着眼。
 
 树影间海水的闪光，把我的心思引向了海浴。我匆匆穿好衣服出了门。博布起身迎我，摇着一条长得荒唐的尾巴。战斧如今确确实实埋掉了。那桩水壶的小小过节，也已抛诸脑后。
 
@@ -1114,7 +1114,7 @@ On my return, I found Ukridge, in his shirt sleeves and minus a collar, assailin
 
 回到住处，我看见厄克里奇只穿衬衫、没戴领子，正向一只大火腿发起强攻。厄克里奇太太一身棕色亚麻布裙，显得比往常更年轻、更孩子气，正隔着茶壶朝我微笑。
 
-“喂，老马，”厄克里奇大吼道，“你上哪儿去了？洗海澡？但愿它让你干起活来浑身是劲，因为今天上午咱们可得撸袖子大干了。”
+「喂，老马，」厄克里奇大吼道，「你上哪儿去了？洗海澡？但愿它让你干起活来浑身是劲，因为今天上午咱们可得撸袖子大干了。」
 
 ===Original===
 “The fowls have arrived, Mr. Garnet,” said Mrs. Ukridge, opening her eyes till she looked like an astonished kitten. “*Such* a lot of them. They’re making such a noise.”
@@ -1130,17 +1130,17 @@ To support her statement there floated in through the window a cackling which fo
 “Oh, all sorts. My theory, laddie, is this. It doesn’t matter a bit what kind we get, because they’ll all lay; and if we sell settings of eggs, which we will, we’ll merely say it’s an unfortunate accident if they turn out mixed when hatched. Bless you, people don’t mind what breed a fowl is, so long as it’s got two legs and a beak. These dealer chaps were so infernally particular. ‘Any Dorkings?’ they said. ‘All right,’ I said, ‘bring on your Dorkings.’ ‘Or perhaps you will require a few Minorcas?’ ‘Very well,’ I said, ‘unleash the Minorcas.’ They were going on﻿—they’d have gone on for hours﻿—but I stopped ’em. ‘Look here, my dear old college chum,’ I said kindly but firmly to the manager johnny﻿—decent old buck, with the manners of a marquess﻿—‘look here,’ I said, ‘life is short, and we’re neither of us as young as we used to be. Don’t let us waste the golden hours playing guessing games. I want fowls. You sell fowls. So give me some of all sorts. Mix ’em up, laddie,’ I said, ‘mix ’em up.’ And he has, by Jove. You go into the yard and look at ’em. Beale has turned them out of their crates. There must be one of every breed ever invented.”
 
 ===Chinese===
-“鸡到货了，加尼特先生。”厄克里奇太太说着，把眼睛睁得活像一只惊愕的小猫。“来了*这么*一大群。吵得可厉害啦。”
+「鸡到货了，加尼特先生。」厄克里奇太太说着，把眼睛睁得活像一只惊愕的小猫。「来了*这么*一大群。吵得可厉害啦。」
 
 为给她的说法作证，一阵咯咯哒哒的鸡鸣从窗口飘了进来，论音量、论花样，都盖过我此生所闻的一切。听这动静，仿佛整个英格兰的鸡都被淘换一空，全族都被倾倒进了厄克里奇农场的院子。
 
-“看来是不曾吝惜。”我说。
+「看来是不曾吝惜。」我说。
 
-“数目委实不少，对不对？”厄克里奇扬扬自得地说。“可这正是咱们要的。小家子气地起家，没半点好处。鸡越多，利越大。”
+「数目委实不少，对不对？」厄克里奇扬扬自得地说。「可这正是咱们要的。小家子气地起家，没半点好处。鸡越多，利越大。」
 
-“主要进的些什么品种？”我问，露出一副行家的兴趣。
+「主要进的些什么品种？」我问，露出一副行家的兴趣。
 
-“哦，各色各样。我的理论是这样的，小老弟：进什么品种全不相干，反正它们都要下蛋；咱们将来卖的是种蛋——这是一定的——孵出来若是五花八门，只消说一声‘不巧出了点岔子’便是。老天保佑，人们才不管一只鸡是什么品种呢，只要它长着两条腿一张嘴。那几个贩子老兄偏要打破砂锅：‘有多尔金鸡吗？’‘好啊，’我说，‘把您的多尔金鸡都牵来吧。’‘要不您兴许还要几只米诺卡？’‘很好，’我说，‘把米诺卡也放出来。’他们还待要讲下去——准能一讲几个钟头——叫我打住了。‘听我说，我亲爱的老同学，’我客客气气又斩钉截铁地对那位经理老兄说——是个体面的老好人，做派赛过侯爵——‘听我说，人生苦短，咱们俩都不复当年之少。别把金子般的时光糟蹋在猜谜上。我要鸡。你卖鸡。那么，每样都给我来一些。把它们掺和掺和，小老弟，’我说，‘掺和掺和。’老天在上，他果真掺和了。你到院子里瞧瞧去。比尔已经把它们从板条箱里放出来了。自古发明的每一种鸡，保准这儿都有一只。”
+「哦，各色各样。我的理论是这样的，小老弟：进什么品种全不相干，反正它们都要下蛋；咱们将来卖的是种蛋——这是一定的——孵出来若是五花八门，只消说一声『不巧出了点岔子』便是。老天保佑，人们才不管一只鸡是什么品种呢，只要它长着两条腿一张嘴。那几个贩子老兄偏要打破砂锅：『有多尔金鸡吗？』『好啊，』我说，『把您的多尔金鸡都牵来吧。』『要不您兴许还要几只米诺卡？』『很好，』我说，『把米诺卡也放出来。』他们还待要讲下去——准能一讲几个钟头——叫我打住了。『听我说，我亲爱的老同学，』我客客气气又斩钉截铁地对那位经理老兄说——是个体面的老好人，做派赛过侯爵——『听我说，人生苦短，咱们俩都不复当年之少。别把金子般的时光糟蹋在猜谜上。我要鸡。你卖鸡。那么，每样都给我来一些。把它们掺和掺和，小老弟，』我说，『掺和掺和。』老天在上，他果真掺和了。你到院子里瞧瞧去。比尔已经把它们从板条箱里放出来了。自古发明的每一种鸡，保准这儿都有一只。」
 
 ===Original===
 “Where are you going to put them?”
@@ -1156,15 +1156,15 @@ To support her statement there floated in through the window a cackling which fo
 Ukridge thumped the table with enthusiasm, upsetting his cup.
 
 ===Chinese===
-“你打算把它们安置在哪儿？”
+「你打算把它们安置在哪儿？」
 
-“就咱们在围场旁边选的那块地。就是那儿。泥巴管够，由它们刨个痛快；它们乐意时可以进田里，啄啄虫子什么的——反正它们吃的那路东西。我想今天上午总得给它们草草搭个棚子。咱们这就去镇上关照一声，让他们送些铁丝网之类的上来。”
+「就咱们在围场旁边选的那块地。就是那儿。泥巴管够，由它们刨个痛快；它们乐意时可以进田里，啄啄虫子什么的——反正它们吃的那路东西。我想今天上午总得给它们草草搭个棚子。咱们这就去镇上关照一声，让他们送些铁丝网之类的上来。」
 
-“那咱们还需要鸡笼。这些只怕得自己动手做。”
+「那咱们还需要鸡笼。这些只怕得自己动手做。」
 
-“可不是。正是。米莉，我不是跟你说过吗，老加尼就是那个想得周全的人。鸡笼的事，我就忘了。咱们就不能买现成的吗？赊账便是。”
+「可不是。正是。米莉，我不是跟你说过吗，老加尼特就是那个想得周全的人。鸡笼的事，我就忘了。咱们就不能买现成的吗？赊账便是。」
 
-“自己做便宜。咱们去弄一批箱子来。方糖箱就再好不过。敲敲打打弄几个笼子，费不了多少工夫。”
+「自己做便宜。咱们去弄一批箱子来。方糖箱就再好不过。敲敲打打弄几个笼子，费不了多少工夫。」
 
 厄克里奇热烈地一拳捶在桌上，把茶杯都震翻了。
 
@@ -1182,17 +1182,17 @@ The Hired Man returned towards the end of the morning, preceded by a cart contai
 “That’s the way to do it,” he said, beaming through misty pince-nez over a long glass. “That is the stuff to administer to ’em! At this rate we shall have the place in corking condition before bedtime. Quiet efficiency﻿—that’s the wheeze! What do you think of those for coops, Beale?”
 
 ===Chinese===
-“加尼老马，你真是个奇才。什么事都想得到。咱们这就撸袖子开工，把整个地方拾掇得跟娘亲手笔一模一样。这群鸟吵得可真够邪乎。我猜它们在院里住不惯。等它们见了咱们要给它们盖的甲等紧凑宅邸，再瞧吧。吃完了吗？那就走吧。来，米莉。”
+「加尼老马，你真是个奇才。什么事都想得到。咱们这就撸袖子开工，把整个地方拾掇得跟娘亲手笔一模一样。这群鸟吵得可真够邪乎。我猜它们在院里住不惯。等它们见了咱们要给它们盖的甲等紧凑宅邸，再瞧吧。吃完了吗？那就走吧。来，米莉。」
 
 红头发的比尔，被人发现正倚在院门上作沉思状，饶有兴味地观察着下方那群带羽毛的暴民。他被从沉思中唤醒，派往镇上去买铁丝网和方糖箱。厄克里奇接替他站到门口，以业主的慈爱目光凝视群鸡。
 
-“嗯，就品种多样而论，他们确确实实没辜负你的吩咐。”我说。
+「嗯，就品种多样而论，他们确确实实没辜负你的吩咐。」我说。
 
 那位做派赛过侯爵的老兄，看来是下足了功夫，送来了一批真正有代表性的精选。有蓝的、黑的、白的、灰的、黄的、棕的，有大的、小的，有多尔金、米诺卡、交趾鸡、矮脚鸡、怀恩多特。好一派壮观的景象。
 
 将近晌午，雇来的老家人回来了，前头由一辆板车开道，车上装着必备的铁丝网和箱子；厄克里奇的热情容不得半点耽搁，当即动手打造鸡笼；我则在比尔协助下，把铁丝网披挂到围场旁那块选定的地盘上。小小的不快也有几桩——一回，一声痛苦的怒吼表明厄克里奇的锤子找错了垫木，另一回，我的法兰绒裤子也在铁丝网上挂了彩——但工程稳步推进。到下半晌，诸事已进展到相当地步，足以提醒厄克里奇：暂停犒赏一番，方为上策。
 
-“就得这么干，”他隔着一副蒙雾的夹鼻眼镜，擎着高脚大杯容光焕发地说，“这就是该喂给他们的东西！照这个速度，睡觉之前咱们就能把这地方拾掇得呱呱叫。闷声干活出效率——这才是诀窍！那些笼子你觉得如何，比尔？”
+「就得这么干，」他隔着一副蒙雾的夹鼻眼镜，擎着高脚大杯容光焕发地说，「这就是该喂给他们的东西！照这个速度，睡觉之前咱们就能把这地方拾掇得呱呱叫。闷声干活出效率——这才是诀窍！那些笼子你觉得如何，比尔？」
 
 ===Original===
 The Hired Man examined them woodenly.
@@ -1208,13 +1208,13 @@ He continued his examination.
 ===Chinese===
 雇来的老家人面无表情地检视起笼子来。
 
-“更糟的俺也见过，先生。”
+「更糟的俺也见过，先生。」
 
 他继续检视。
 
-“不过不多。”他补了一句。比尔这份对真理的热忱，曾叫他在三个团里都不得人心。
+「不过不多。」他补了一句。比尔这份对真理的热忱，曾叫他在三个团里都不得人心。
 
-“它们不算太糟，”我说，“可幸亏我不是一只鸡。”
+「它们不算太糟，」我说，「可幸亏我不是一只鸡。」
 
 ===Original===
 “So you ought to be,” said Ukridge, “considering the way you’ve put up that wire. You’ll have them strangling themselves.”
@@ -1228,15 +1228,15 @@ In spite of earnest labour the housing arrangements of the fowls were still in a
 > “So you see things are being managed on the up-to-date chicken farm on good, sound Ukridge principles. It is only the beginning. I look with confidence for further interesting events. I believe if Ukridge kept white mice he would manage to get feverish excitement out of it. He is at present lying on the sofa, smoking one of his infernal brand of cigars, drinking whisky and soda, and complaining with some bitterness because the whisky isn’t as good as some he once tasted in Belfast. From the basement I can hear faintly the murmur of innumerable fowls.”
 
 ===Chinese===
-“你也真该庆幸，”厄克里奇说，“瞧你拉那铁丝网的架势。你这是存心让它们集体自缢。”
+「你也真该庆幸，」厄克里奇说，「瞧你拉那铁丝网的架势。你这是存心让它们集体自缢。」
 
 尽管干得卖力，到天黑收工时，鸡群的住房安排仍处于未竟状态。晚间劳作的种种细节，都保存在我当夜写给朋友利克福德的一封信里。
 
-> “……你玩过一种叫《猪入圈》的游戏吗？我们刚痛痛快快玩了一轮，只是拿母鸡代替了弹珠，前后耗了一个半钟头。除了雇来的老家人，我们都累瘫了——那位老哥仿佛是橡皮做的。他这会儿刚去海滩散步。大概是想锻炼锻炼。至于我，只觉得这辈子再也挪不动窝了。把鸡拢起来、平安送上床，这里面的难处，你毫无概念。没有正经地方安置它们，我们只好把一部分塞进方糖箱，余下的全塞进地窖。直到刚刚我才想到，它们本该有几根栖木才对。先前竟没想到。这话我可不打算对厄克里奇讲，否则那位百折不挠的汉子保准立刻动手做起来，还要把我也拖进去。说到底，一只母鸡挨一晚上粗糙日子不碍事，而我再干半分活儿就要散架了。
+> 「……你玩过一种叫《猪入圈》的游戏吗？我们刚痛痛快快玩了一轮，只是拿母鸡代替了弹珠，前后耗了一个半钟头。除了雇来的老家人，我们都累瘫了——那位老哥仿佛是橡皮做的。他这会儿刚去海滩散步。大概是想锻炼锻炼。至于我，只觉得这辈子再也挪不动窝了。把鸡拢起来、平安送上床，这里面的难处，你毫无概念。没有正经地方安置它们，我们只好把一部分塞进方糖箱，余下的全塞进地窖。直到刚刚我才想到，它们本该有几根栖木才对。先前竟没想到。这话我可不打算对厄克里奇讲，否则那位百折不挠的汉子保准立刻动手做起来，还要把我也拖进去。说到底，一只母鸡挨一晚上粗糙日子不碍事，而我再干半分活儿就要散架了。
 
-> “我的主意，本是按慢而稳的原则来办。也就是说，一只一只地拎，把每只鸟单独送上床。费是费些工夫，但绝无乱子。可你想，这路做派哪能入得了斯坦利·费瑟斯通豪的法眼！他喜欢他的军事行动规模宏大、雷厉风行、一派拿破仑气象。他说：‘打开院门，把这群捣蛋鬼放进开阔地；然后咱们扬帆杀入，把它们成建制地从后门赶进地窖。’主意妙极，只可惜有个致命破绽：它没算到母鸡会四散奔逃。我们开了门，鸡群倾巢而出，活像散场的观众涌出剧院。随即我们收拢包围，要完成这场大驱赶。约莫三十秒工夫，眼看着就要成了。这时博布——雇来的老家人那条狗，一只但凡有热闹必到场的动物——从屋里冲出来，直插鸡群中央，狂吠不止。登时大溃逃，那群鸡有几只如今流落何方，只有天晓得。其中有一只尤其可观，一只黄色大鸡，我料它这会儿已快到伦敦了。我最后一眼见它，它正以全速朝那个方向导航前进，博布在后头拼命吠追。那鸡显出一副罕见的脚力，越跑越远。不多时博布耷拉着舌头回来了，显然已放弃这项事业。与此同时，我们正满花园追捕余下的鸡。事态至此，已归结为我最初提议的那套方案，只是并非从容不迫静静收拢，而是每逮一只得跑上一英里。过了一阵，我们理出些章法。厄克里奇太太把守房门。我们追鸡、递鸡。每送一只进地窖，她便随手关门。我们又把厄克里奇的方糖箱笼子排成一列，逮着一只就塞进一只笼子，再在前面插块木板。靠这些苦办法，我们收拢了大约三分之二。其余的遍布英格兰各地。少数几只或许还在多塞特郡境内，但我可不敢下注。
+> 「我的主意，本是按慢而稳的原则来办。也就是说，一只一只地拎，把每只鸟单独送上床。费是费些工夫，但绝无乱子。可你想，这路做派哪能入得了斯坦利·费瑟斯通豪的法眼！他喜欢他的军事行动规模宏大、雷厉风行、一派拿破仑气象。他说：『打开院门，把这群捣蛋鬼放进开阔地；然后咱们扬帆杀入，把它们成建制地从后门赶进地窖。』主意妙极，只可惜有个致命破绽：它没算到母鸡会四散奔逃。我们开了门，鸡群倾巢而出，活像散场的观众涌出剧院。随即我们收拢包围，要完成这场大驱赶。约莫三十秒工夫，眼看着就要成了。这时博布——雇来的老家人那条狗，一只但凡有热闹必到场的动物——从屋里冲出来，直插鸡群中央，狂吠不止。登时大溃逃，那群鸡有几只如今流落何方，只有天晓得。其中有一只尤其可观，一只黄色大鸡，我料它这会儿已快到伦敦了。我最后一眼见它，它正以全速朝那个方向导航前进，博布在后头拼命吠追。那鸡显出一副罕见的脚力，越跑越远。不多时博布耷拉着舌头回来了，显然已放弃这项事业。与此同时，我们正满花园追捕余下的鸡。事态至此，已归结为我最初提议的那套方案，只是并非从容不迫静静收拢，而是每逮一只得跑上一英里。过了一阵，我们理出些章法。厄克里奇太太把守房门。我们追鸡、递鸡。每送一只进地窖，她便随手关门。我们又把厄克里奇的方糖箱笼子排成一列，逮着一只就塞进一只笼子，再在前面插块木板。靠这些苦办法，我们收拢了大约三分之二。其余的遍布英格兰各地。少数几只或许还在多塞特郡境内，但我可不敢下注。
 
-> “于是你瞧，这座最新式养鸡场里的一切，都照着地道、过硬的厄克里奇原则在运转。这还只是开锣。我满有信心，静候更精彩的事件。我相信厄克里奇哪怕养小白鼠，也能闹出个热火朝天。他此刻正躺在沙发上，抽着他那个邪门牌子的雪茄，喝着威士忌苏打，还愤愤抱怨这威士忌不如他当年在贝尔法斯特喝过的某种。地窖那边，隐隐传来无数只鸡的低吟。”
+> 「于是你瞧，这座最新式养鸡场里的一切，都照着地道、过硬的厄克里奇原则在运转。这还只是开锣。我满有信心，静候更精彩的事件。我相信厄克里奇哪怕养小白鼠，也能闹出个热火朝天。他此刻正躺在沙发上，抽着他那个邪门牌子的雪茄，喝着威士忌苏打，还愤愤抱怨这威士忌不如他当年在贝尔法斯特喝过的某种。地窖那边，隐隐传来无数只鸡的低吟。」
 
 ## VI Mr. Garnet’s Narrative﻿—Has to Do with a Reunion / 六 加尼特的自述——记一场重逢
 
@@ -1410,7 +1410,7 @@ There are times when the most resolute man feels that he can battle no longer wi
 
 ===Chinese===
 
-「我必须为这番擅闯赔罪，」我总算把话说囫囵了。「『狂悖无礼』这个词本可以把句子收得漂漂亮亮，可我不敢冒险。去尝试不必要的五音节词汇，纯属虚张声势。我又吸了口气。「事情是这样的：我原先不——不知道树篱后头还有一座私家花园。要是您肯把我的母鸡还我……」
+「我必须为这番擅闯赔罪，」我总算把话说囫囵了。「狂悖无礼」这个词本可以把句子收得漂漂亮亮，可我不敢冒险。去尝试不必要的五音节词汇，纯属虚张声势。我又吸了口气。「事情是这样的：我原先不——不知道树篱后头还有一座私家花园。要是您肯把我的母鸡还我……」
 
 我住口了。伊丽莎白姨妈正望着别处，仿佛竭力要给人造成一种「与俺无干」的印象。有位行家告诉过我，母鸡扬不起眉毛，因为根本没有眉毛；可我随时愿意起誓，这一刻伊丽莎白姨妈偏偏扬了扬她那对。我还能更进一步：她嗤了一声。
 
@@ -1434,7 +1434,7 @@ Nevertheless, I crawled into the bushes and administered to Aunt Elizabeth a pro
 
 ===Chinese===
 
-那位先生挽救了局面。他身上似乎有一种统摄同侪的磁力，天生领袖的标记。在他的号令下，我们成了一支有组织的军队。共同的目标——追捕狡黠的伊丽莎白姨妈——使我们成了朋友。行动开始不到一分钟，那位爱尔兰人已经「我亲爱的孩子」长「我亲爱的孩子」短地唤我；那位先生——他自我介绍姓蔡斯，我后来得知他是皇家海军的一位上尉——已经指名道躯地朝我发号施令。我从没参加过哪场仪式，礼数省得这么彻底。坚冰何止是破了；它粉成了千千万万块碎片。
+那位先生挽救了局面。他身上似乎有一种统摄同侪的磁力，天生领袖的标记。在他的号令下，我们成了一支有组织的军队。共同的目标——追捕狡黠的伊丽莎白姨妈——使我们成了朋友。行动开始不到一分钟，那位爱尔兰人已经「我亲爱的孩子」长「我亲爱的孩子」短地唤我；那位先生——他自我介绍姓蔡斯，我后来得知他是皇家海军的一位上尉——已经指名道姓地朝我发号施令。我从没参加过哪场仪式，礼数省得这么彻底。坚冰何止是破了；它粉成了千千万万块碎片。
 
 「进去把她轰出来，加尼特，」蔡斯先生喊道。「尽量朝我这边。菲莉斯，盯住左边。」
 
@@ -1486,7 +1486,7 @@ I thanked him, commented on possible inconvenience to his arrangements, was over
 
 「我正想——」我说。「洗一把——要是方便的话——」
 
-「当然，俺的孩子，当然，」教授说。「汤姆，带加尼特先生去你房间，回头咱们吃午饭。您留下吃午饭吧，加尼特先生？」
+「当然，我的孩子，当然，」教授说。「汤姆，带加尼特先生去你房间，回头咱们吃午饭。您留下吃午饭吧，加尼特先生？」
 
 我道了谢，委婉提到怕搅了他们的安排，被一口驳回，便随我这位上尉朋友进了宅子。我们把伊丽莎白姨妈囚进马厩——惹得她老人家义愤填膺——吩咐给她开午饭，然后往蔡斯先生的房间去。
 
@@ -1650,7 +1650,7 @@ I addressed this star.
 
 「她方才对我实在很好。实在很好。」星星一言不发。
 
-「另一方面，我揣想，她既受过体面的教养，那么换成在任何旁人于她父亲家中偶遇，她也会同样客气。再者，我心里对那个海军小子总不很踏实。我怕凶多吉少。」
+「另一方面，我揣想，她既受过体面的教养，那么换成任何旁人在她父亲家中偶遇，她也会同样客气。再者，我心里对那个海军小子总不很踏实。我怕凶多吉少。」
 
 ===Original===
 
@@ -1682,13 +1682,13 @@ The star winked.
 We were finishing breakfast on the second morning after my visit to the Derricks. I had related my adventures to the staff of the farm on my return, laying stress on the merits of our neighbours and their interest in our doings, and the Hired Retainer had been sent off next morning with a note from Mrs. Ukridge inviting them to look over the farm and stay to dinner.
 
 ===Chinese===
-“埃德温今天就到。”厄克里奇太太说。
+「埃德温今天就到。」厄克里奇太太说。
 
-“还有德里克一家。”厄克里奇说着，以他那精力充沛的架势锯着面包。“别忘了德里克一家，米莉。”
+「还有德里克一家。」厄克里奇说着，以他那精力充沛的架势锯着面包。「别忘了德里克一家，米莉。」
 
-“忘不了，亲爱的。比尔太太要给我们做一顿非常丰盛的晚餐。我们昨天商量过了。”
+「忘不了，亲爱的。比尔太太要给我们做一顿非常丰盛的晚餐。我们昨天商量过了。」
 
-“埃德温是谁？”我问。
+「埃德温是谁？」我问。
 
 这是我拜访德里克一家之后的第二个早晨，我们快吃完早饭了。回来时我已把自己那番奇遇向农场全体员工汇报过，着重强调了咱们邻居的人品，以及他们对咱们事业的热心；第二天一早，雇来的老家人便揣着厄克里奇太太的便函被打发出门，邀请他们来参观农场并留下用晚餐。
 
@@ -1704,15 +1704,15 @@ We were finishing breakfast on the second morning after my visit to the Derricks
 “And I hope,” said Ukridge, “the experience will do him good. Sneaked a dog’s dinner, Garnet, under his very nose, if you please. Naturally the dog lodged a protest.”
 
 ===Chinese===
-“埃德温？”厄克里奇说。“哦，是那只畜生猫。”
+「埃德温？」厄克里奇说。「哦，是那只畜生猫。」
 
-“哎呀，斯坦利！”厄克里奇太太委屈地说。“他才不是呢。他可乖啦，加尼特先生。一只漂亮的纯种波斯猫，还得过奖呢。”
+「哎呀，斯坦利！」厄克里奇太太委屈地说。「他才不是呢。他可乖啦，加尼特先生。一只漂亮的纯种波斯猫，还得过奖呢。」
 
-“他老在拿这拿那。所以他才没跟咱们一道下来。”
+「他老在拿这拿那。所以他才没跟咱们一道下来。」
 
-“一条凶神恶煞的*畜生*狗咬了他，加尼特先生。”厄克里奇太太的眼睛瞪圆了，闪着光。“可怜的埃德温只好进了猫医院。”
+「一条凶神恶煞的*畜生*狗咬了他，加尼特先生。」厄克里奇太太的眼睛瞪圆了，闪着光。「可怜的埃德温只好进了猫医院。」
 
-“我还盼着，”厄克里奇说，“这场教训能让他学个乖。你瞧瞧，他竟当着狗的面，把人家的饭偷吃了。狗当然要提出抗议。”
+「我还盼着，」厄克里奇说，「这场教训能让他学个乖。你瞧瞧，他竟当着狗的面，把人家的饭偷吃了。狗当然要提出抗议。」
 
 ===Original===
 “I’m so afraid that he will be frightened of Bob. He will be very timid, and Bob’s so boisterous. Isn’t he, Mr. Garnet?”
@@ -1726,11 +1726,11 @@ Edwin arrived early in the afternoon, and was shut into the kitchen. He struck m
 The Derricks followed two hours later. Mr. Chase was not of the party.
 
 ===Chinese===
-“我真担心他会害怕博布。他胆子会很小，博布又这么闹腾。是不是，加尼特先生？”
+「我真担心他会害怕博布。他胆子会很小，博布又这么闹腾。是不是，加尼特先生？」
 
-“那不碍事，”厄克里奇说，“博布不会伤他——除非他打算偷博布的饭。真到那步田地，咱们就把埃德温做成一张地毯。”
+「那不碍事，」厄克里奇说，「博布不会伤他——除非他打算偷博布的饭。真到那步田地，咱们就把埃德温做成一张地毯。」
 
-“斯坦利不喜欢埃德温。”厄克里奇太太悲哀地说。
+「斯坦利不喜欢埃德温。」厄克里奇太太悲哀地说。
 
 埃德温下午早早就到了，被关进了厨房。在我印象里，他是只漂亮的猫，就是神经紧张。
 
@@ -1748,15 +1748,15 @@ The Derricks followed two hours later. Mr. Chase was not of the party.
 “This is the fowl-run, professor,” I broke in, with a moist, tingling feeling across my forehead and up my spine. I saw the professor stiffen as he walked, while his face deepened in colour. Ukridge’s breezy way of expressing himself is apt to electrify the stranger.
 
 ===Chinese===
-“汤姆不得不去伦敦，”教授解释道，“不然他准会高高兴兴地来。这孩子失望得很，因为他想看看农场。”
+「汤姆不得不去伦敦，」教授解释道，「不然他准会高高兴兴地来。这孩子失望得很，因为他想看看农场。」
 
-“他改日一定要来，”厄克里奇说，“我们欢迎参观。哎对了，”他突然岔开话头——这会儿我们已经走近鸡场，厄克里奇太太同菲莉斯·德里克走在前头——“您从前到过布里斯托尔吗？”
+「他改日一定要来，」厄克里奇说，「我们欢迎参观。哎对了，」他突然岔开话头——这会儿我们已经走近鸡场，厄克里奇太太同菲莉斯·德里克走在前头——「您从前到过布里斯托尔吗？」
 
-“从未去过，先生。”教授说。
+「从未去过，先生。」教授说。
 
-“因为几年前，我在那儿认识过一位跟您一模一样的矮胖小老儿。快活的老家伙，他——”
+「因为几年前，我在那儿认识过一位跟您一模一样的矮胖小老儿。快活的老家伙，他——」
 
-“这就是鸡场了，教授。”我赶紧插话，只觉额头湿漉漉的，一阵麻痒顺着脊梁骨往上爬。我看见教授边走边僵直起来，脸色也沉了下去。厄克里奇那种随口乱飘的说话方式，最容易叫生人触电。
+「这就是鸡场了，教授。」我赶紧插话，只觉额头湿漉漉的，一阵麻痒顺着脊梁骨往上爬。我看见教授边走边僵直起来，脸色也沉了下去。厄克里奇那种随口乱飘的说话方式，最容易叫生人触电。
 
 ===Original===
 “You will notice the able way﻿—ha! ha!﻿—in which the wire-netting is arranged,” I continued feverishly. “Took some doing, that. By Jove, yes. It was hot work. Nice lot of fowls, aren’t they? Rather a mixed lot of course. Ha! ha! That’s the dealer’s fault though. We are getting quite a number of eggs now. Hens wouldn’t lay at first. Couldn’t make them.”
@@ -1770,15 +1770,15 @@ I babbled on, till from the corner of my eye I saw the flush fade from the profe
 “Hang it, you know, nobody likes to be called a fat little buffer to his face.”
 
 ===Chinese===
-“您注意看这铁丝网——哈！哈！——布置得多么能干，”我接着话茬，语速飞快。“那可费了些功夫。老天作证，可不是嘛。干得热火朝天。这批鸡不赖，对不对？当然，品种是杂了点。哈！哈！不过那是贩子的错。如今我们的鸡蛋相当可观了。母鸡起初不肯下蛋。怎么哄也不行。”
+「您注意看这铁丝网——哈！哈！——布置得多么能干，」我接着话茬，语速飞快。「那可费了些功夫。老天作证，可不是嘛。干得热火朝天。这批鸡不赖，对不对？当然，品种是杂了点。哈！哈！不过那是贩子的错。如今我们的鸡蛋相当可观了。母鸡起初不肯下蛋。怎么哄也不行。」
 
 我就这么滔滔不绝，直到眼角瞥见教授脸上的红晕褪了下去，背脊也渐渐从那副烧火棍式的姿势里松开来。局面暂时保住了，可厄克里奇还会干出什么过火的事，谁也说不准。穿过鸡场时，我设法把他拉到一边，好言相劝。
 
-“千万千万嘴下留德，”我低声说，“你不知道他多忌讳。”
+「千万千万嘴下留德，」我低声说，「你不知道他多忌讳。」
 
-“可我什么也没*说*啊。”他答道，一脸惊愕。
+「可我什么也没*说*啊。」他答道，一脸惊愕。
 
-“见鬼，你知道，没人乐意被人当面叫矮胖小老儿。”
+「见鬼，你知道，没人乐意被人当面叫矮胖小老儿。」
 
 ===Original===
 “What! My dear old man, nobody minds a little thing like that. We can’t be stilted and formal. It’s ever so much more friendly to relax and be chummy.”
@@ -1792,13 +1792,13 @@ For the time being, however, all went well. In his role of lecturer he offended 
 Only once, when Ukridge was describing some more than usually original device for the furthering of the interests of his fowls, did a slight spasm disturb Phyllis’s look of attentive reverence.
 
 ===Chinese===
-“什么！我亲爱的老伙计，这点小事谁在乎。咱们总不能拿腔作调、客客气气吧。放松一点、亲热一点，才够朋友得多呢。”
+「什么！我亲爱的老伙计，这点小事谁在乎。咱们总不能拿腔作调、客客气气吧。放松一点、亲热一点，才够朋友得多呢。」
 
 这时我们回到了众人身边，我心里只余下一块铅似的预感，晓得惨事在后头。厄克里奇放松下来、亲热起来是什么做派，我太清楚了。多年的交情，都没能经得起这个考验。
 
 不过，眼下倒还一切太平。他以讲师的身份上场，倒没开罪任何人；菲莉斯和她父亲的仪态也可圈可点。听到他最离奇的高论，两人嘴角都不曾抽动一下。
 
-“哦，”教授总是说，“当真如此吗？实在有趣得很。”
+「哦，」教授总是说，「当真如此吗？实在有趣得很。」
 
 只有一回——厄克里奇正描述某个为增进鸡群福利而设计的、比寻常别致得多的装置——菲莉斯那副专注崇敬的神情，才被一阵轻微的痉挛搅乱了一下。
 
@@ -1814,15 +1814,15 @@ It was while matters were progressing with this beautiful smoothness that I obse
 “Beg pardon, Mr. Ukridge, sir.”
 
 ===Chinese===
-“这么说，您从前真没碰过养鸡这一行？”她说。
+「这么说，您从前真没碰过养鸡这一行？」她说。
 
-“一点没有，”厄克里奇隔着眼镜容光焕发地说，“一丝一毫都没有。不过你知道，我干什么都是一把好手。事情到了我手里，不知怎么的就顺顺当当。”
+「一点没有，」厄克里奇隔着眼镜容光焕发地说，「一丝一毫都没有。不过你知道，我干什么都是一把好手。事情到了我手里，不知怎么的就顺顺当当。」
 
-“原来如此。”菲莉斯说。
+「原来如此。」菲莉斯说。
 
 正当局面以这般美妙的顺滑推进之际，我望见雇来的老家人那方方正正的身形朝我们走来。不知怎的——我说不出为什么——我预感他带来的是坏消息。也许是他那副安安静静、心满意足的神气，在我看来越发像凶兆。
 
-“对不住，打搅了，厄克里奇先生。”
+「对不住，打搅了，厄克里奇先生。」
 
 ===Original===
 Ukridge was in the middle of a very eloquent excursus on the feeding of fowls, a subject on which he held views of his own as ingenious as they were novel. The interruption annoyed him.
@@ -1838,13 +1838,13 @@ Ukridge was in the middle of a very eloquent excursus on the feeding of fowls, a
 ===Chinese===
 厄克里奇正讲到一半——一篇关于喂鸡的雄辩长论；在这题目上，他自有一套见解，既新颖又精巧。这一打搅让他大为光火。
 
-“什么事，比尔？”他说，“说吧。”
+「什么事，比尔？」他说，「说吧。」
 
-“是今天来的那只猫，先生。”
+「是今天来的那只猫，先生。」
 
-“哎呀，比尔，”厄克里奇太太激动地叫起来，“到底*出*了什么事？”
+「哎呀，比尔，」厄克里奇太太激动地叫起来，「到底*出*了什么事？」
 
-“俺有句话要跟太太说——”
+「俺有句话要跟太太说——」
 
 ===Original===
 “What has happened? Oh, Beale, don’t say that Edwin has been hurt? Where is he? Oh, *poor* Edwin!”
@@ -1858,13 +1858,13 @@ Ukridge was in the middle of a very eloquent excursus on the feeding of fowls, a
 Beale’s narrative style closely resembled that of a certain book I had read in my infancy. I wish I could remember its title. It was a well-written book.
 
 ===Chinese===
-“出什么事了？哎呀比尔，可别说埃德温伤着了？他在哪儿？哦，*可怜的*埃德温！”
+「出什么事了？哎呀比尔，可别说埃德温伤着了？他在哪儿？哦，*可怜的*埃德温！」
 
-“俺有句话要跟太太说——”
+「俺有句话要跟太太说——」
 
-“要是博布咬了他，我盼着他把博布的鼻子*好好*抓了一通。”厄克里奇太太狠狠地说。
+「要是博布咬了他，我盼着他把博布的鼻子*好好*抓了一通。」厄克里奇太太狠狠地说。
 
-“俺有句话要跟太太说，”雇来的老家人不动声色地重新开口，“十分钟前，俺就进了厨房。那猫正蹲在垫子上。”
+「俺有句话要跟太太说，」雇来的老家人不动声色地重新开口，「十分钟前，俺就进了厨房。那猫正蹲在垫子上。」
 
 比尔的叙事文风，同我幼年读过的一本书极为相似。可惜我想不起书名了。那是本写得很好的书。
 
@@ -1880,15 +1880,15 @@ The Hired Retainer proceeded in calm, even tones.
 “We was talking there, ma’am, when Bob, what had followed me unknown, trotted in. When the cat ketched sight of ’im sniffing about, there was such a spitting and swearing as you never ’eard; and blowed,” said Mr. Beale amusedly, “blowed if the old cat didn’t give one jump, and move in quick time up the chimley, where ’e now remains, paying no ’eed to the missis’ attempts to get him down again.”
 
 ===Chinese===
-“是啊，比尔，然后呢？”厄克里奇太太说。“哦，快往下讲。”
+「是啊，比尔，然后呢？」厄克里奇太太说。「哦，快往下讲。」
 
-“‘你好啊，猫咪，’俺对他说，‘你*老人家*可好？’‘当心点，’太太说。‘他胆小得很，’她说，‘你不会信的，’她说。‘他这会儿才刚安顿下来，可以说，’她说。‘嗬，你甭操心，’俺对她说，‘俺跟他彼此心照。俺跟他，’俺说，‘是老朋友了。他就是俺亲爱的老伙计，班克斯下士。’太太听了直咧嘴，太太——那位班克斯下士，从前那些日子，俺们没少拿他开怀大笑过。可以说，他是俺俩之间的一个笑话。”
+「『你好啊，猫咪，』俺对他说，『你*老人家*可好？』『当心点，』太太说。『他胆小得很，』她说，『你不会信的，』她说。『他这会儿才刚安顿下来，可以说，』她说。『嗬，你甭操心，』俺对她说，『俺跟他彼此心照。俺跟他，』俺说，『是老朋友了。他就是俺亲爱的老伙计，班克斯下士。』太太听了直咧嘴，太太——那位班克斯下士，从前那些日子，俺们没少拿他开怀大笑过。可以说，他是俺俩之间的一个笑话。」
 
-“哦，往——下——讲啊，比尔。埃德温到底怎么样了？”
+「哦，往——下——讲啊，比尔。埃德温到底怎么样了？」
 
 雇来的老家人以平静匀称的语调继续下去。
 
-“俺们正说着话呢，太太，博布——他悄悄跟着俺，俺不知道——小跑着进来了。那猫一眼瞧见他在四下里嗅，立马炸了毛，又啐又骂，那动静您这辈子没听过；嘿，”比尔先生饶有兴致地说，“嘿，那老猫一纵身，齐步开拔，噌噌就上了烟囱，这会儿还蹲在上头呢，太太怎么哄也不理，就是不肯下来。”
+「俺们正说着话呢，太太，博布——他悄悄跟着俺，俺不知道——小跑着进来了。那猫一眼瞧见他在四下里嗅，立马炸了毛，又啐又骂，那动静您这辈子没听过；嘿，」比尔先生饶有兴致地说，「嘿，那老猫一纵身，齐步开拔，噌噌就上了烟囱，这会儿还蹲在上头呢，太太怎么哄也不理，就是不肯下来。」
 
 ===Original===
 Sensation, as they say in the reports.
@@ -1904,13 +1904,13 @@ There was a pause while one might count three. It was plain that the speaker was
 ===Chinese===
 用法庭报道里的话说：全场哗然。
 
-“可他会被烤熟的。”菲莉斯睁大了眼睛叫道。
+「可他会被烤熟的。」菲莉斯睁大了眼睛叫道。
 
-“不会的。咱们的晚饭也不会。每到下午，比尔太太总让厨房的火熄掉。可她要怎么生火，那只——”
+「不会的。咱们的晚饭也不会。每到下午，比尔太太总让厨房的火熄掉。可她要怎么生火，那只——」
 
 他停顿了一下，够人数到三的工夫。显然，说话的人正在跟自己搏斗。
 
-“——那只猫，”他总算安全收了尾，“蹲在烟囱上头？今儿晚上咱们就只好吃冷餐了，要是那猫再不下来的话。”
+「——那只猫，」他总算安全收了尾，「蹲在烟囱上头？今儿晚上咱们就只好吃冷餐了，要是那猫再不下来的话。」
 
 ===Original===
 The professor’s face fell. I had remarked on the occasion when I had lunched with him his evident fondness for the pleasures of the table. Cold impromptu dinners were plainly not to his taste.
@@ -1928,11 +1928,11 @@ We went to the kitchen in a body. Mrs. Beale was standing in front of the empty
 
 我们一行人浩浩荡荡开进厨房。比尔太太正站在空空的炉膛前，朝着烟囱发出诱哄猫儿的叫声。
 
-“这是怎么回事，比尔太太？”厄克里奇说。
+「这是怎么回事，比尔太太？」厄克里奇说。
 
-“他不肯下来，先生，只要他还当博布在跟前，就不下来。他蹲在烟囱上，俺可怎么做五个人的晚饭，俺想不出来，先生。”
+「他不肯下来，先生，只要他还当博布在跟前，就不下来。他蹲在烟囱上，俺可怎么做五个人的晚饭，俺想不出来，先生。」
 
-“拿扫帚柄捅捅他，比尔太太。”厄克里奇说。
+「拿扫帚柄捅捅他，比尔太太。」厄克里奇说。
 
 ===Original===
 “Oh, don’t hurt poor Edwin,” said Mrs. Ukridge.
@@ -1946,15 +1946,15 @@ We went to the kitchen in a body. Mrs. Beale was standing in front of the empty
 “That will be splendid,” said Phyllis.
 
 ===Chinese===
-“哦，别伤着可怜的埃德温。”厄克里奇太太说。
+「哦，别伤着可怜的埃德温。」厄克里奇太太说。
 
-“俺试过咧，先生，可俺够不着他，反倒把他捅得更上去了。该咋的，”比尔太太豁达地补了一句，“就咋的。夜里没准儿他自己就下来了。饿的。”
+「俺试过咧，先生，可俺够不着他，反倒把他捅得更上去了。该咋的，」比尔太太豁达地补了一句，「就咋的。夜里没准儿他自己就下来了。饿的。」
 
-“那咱们就该这么办，”厄克里奇喜气洋洋地说——至少在我看来未免不合时宜——“正儿八经来一顿痛快的野餐晚饭，怎么样？把食橱里有的全摆出来，吃了它。”
+「那咱们就该这么办，」厄克里奇喜气洋洋地说——至少在我看来未免不合时宜——「正儿八经来一顿痛快的野餐晚饭，怎么样？把食橱里有的全摆出来，吃了它。」
 
-“正儿八经、痛快的野餐晚饭。”教授阴沉沉地重复道。他心里转的念头我读得出来——悔不该来，还有一丝渺茫的希望：如今打道回府，兴许还不算太晚。
+「正儿八经、痛快的野餐晚饭。」教授阴沉沉地重复道。他心里转的念头我读得出来——悔不该来，还有一丝渺茫的希望：如今打道回府，兴许还不算太晚。
 
-“那太妙了。”菲莉斯说。
+「那太妙了。」菲莉斯说。
 
 ===Original===
 “Er, I think, my dear sir,” said her father, “it would be hardly fair of us to give any further trouble to Mrs. Ukridge and yourself. If you will allow me, therefore, I will﻿—”
@@ -1968,15 +1968,15 @@ We strolled out again into the garden, but somehow things seemed to drag. Conver
 The sight of the table, when at length we filed into the dining room, sent a chill through me. It was a meal for the very young or the very hungry. The uncompromising coldness and solidity of the viands was enough to appal a man conscious that his digestion needed humouring. A huge cheese faced us in almost a swashbuckling way. I do not know how else to describe it. It wore a blatant, rakish, *nemo-me-impune-lacessit* air, and I noticed that the professor shivered slightly as he saw it. Sardines, looking more oily and uninviting than anything I had ever seen, appeared in their native tin beyond the loaf of bread. There was a ham, in its third quarter, and a chicken which had suffered heavily during a previous visit to the table. Finally, a black bottle of whisky stood grimly beside Ukridge’s plate. The professor looked the sort of man who drank claret of a special year, or nothing.
 
 ===Chinese===
-“呃，我想，亲爱的先生，”她父亲说，“再给您和厄克里奇太太添麻烦，就太说不过去了。所以，要是您允许的话，我就——”
+「呃，我想，亲爱的先生，」她父亲说，「再给您和厄克里奇太太添麻烦，就太说不过去了。所以，要是您允许的话，我就——」
 
 厄克里奇登时热情好客得如决堤洪水。让客人们饿着肚子离开？他想都不肯想。他说，他准能张罗出些东西来。火腿还剩下不少呢。他敢肯定。他还引我作证，担保还有一罐沙丁鱼、半只冷鸡，外加面包和奶酪管够。
 
-“再说，”他说道，以热心人那种慷慨周全的口气，替全体宾客发了言，“这样的天气，咱们还想怎么样呢？一顿可口、清淡的冷餐，比一堆滚烫的菜对身体好多啦。”
+「再说，」他说道，以热心人那种慷慨周全的口气，替全体宾客发了言，「这样的天气，咱们还想怎么样呢？一顿可口、清淡的冷餐，比一堆滚烫的菜对身体好多啦。」
 
 我们又踱回花园里去，可不知怎么，气氛就是活泛不起来。谈话有一搭没一搭——只有厄克里奇例外，他继续就一切题目侃侃而谈，浑然不觉满座意兴阑珊，至少有一位客人正迅速地火冒三丈。厄克里奇絮絮讲着，我偷偷端详教授，蔡斯先生那句关于四点七英寸大炮的不祥话，一再浮上我的心头。厄克里奇只要踩着他哪颗鸡眼——而这一刻随时可能到来——就要爆炸了。眼看着到嘴的晚饭被夺走，换成面包奶酪加沙丁鱼的菜单，已把他逼到那种心绪：人到了这步田地，是会反转身来撕咬自己至亲至近之人的。
 
-等我们终于鱼贯走进饭厅，桌上的景象叫我不寒而栗。那是给年纪极小或饿极之人吃的一餐。那一片毫不通融的冷与硬，足以吓坏任何自知肠胃需要将就着哄的人。一大块奶酪以近乎剑客寻衅的架势与我们对面而立——除了这么说，我不知道还能怎么形容。它摆出一副嚣张的、放浪的、*nemo-me-impune-lacessit*（谁惹我谁遭殃）的神气；我注意到，教授一眼望见它，微微打了个寒噤。沙丁鱼在面包那头以其原装铁罐登场，油光锃亮，比我有生以来见过的任何东西都更倒人胃口。一条火腿已去了四分之三，一只鸡则在上一轮上桌时创巨痛深。最后，一瓶黑黢黢的威士忌冷冰冰立在厄克里奇的餐盘旁。教授看那样子，是只喝特选年份红葡萄酒、否则滴水不沾的那种人。
+等我们终于鱼贯走进饭厅，桌上的景象叫我不寒而栗。那是给年纪极小或饿极之人吃的一餐。那一片毫不通融的冷与硬，足以吓坏任何自知肠胃需要将就着哄的人。一大块奶酪以近乎剑客寻衅的架势与我们对面而立——除了这么说，我不知道还能怎么形容。它摆出一副嚣张的、放浪的、「谁惹我谁遭殃」（*nemo-me-impune-lacessit*）的神气；我注意到，教授一眼望见它，微微打了个寒噤。沙丁鱼在面包那头以其原装铁罐登场，油光锃亮，比我有生以来见过的任何东西都更倒人胃口。一条火腿已去了四分之三，一只鸡则在上一轮上桌时创巨痛深。最后，一瓶黑黢黢的威士忌冷冰冰立在厄克里奇的餐盘旁。教授看那样子，是只喝特选年份红葡萄酒、否则滴水不沾的那种人。
 
 ===Original===
 We got through the meal somehow, and did our best to delude ourselves into the idea that it was all great fun; but it was a shallow pretence. The professor was very silent by the time we had finished. Ukridge had been terrible. The professor had forced himself to be genial. He had tried to talk. He had told stories. And when he began one﻿—his stories would have been the better for a little more briskness and condensation﻿—Ukridge almost invariably interrupted him, before he had got halfway through, without a word of apology, and started on some anecdote of his own. He furthermore disagreed with nearly every opinion the professor expressed. It is true that he did it all in such a perfectly friendly way, and was obviously so innocent of any intention of giving offence, that another man﻿—or the same man at a better meal﻿—might have overlooked the matter. But the professor, robbed of his good dinner, was at the stage when he had to attack somebody. Every moment I had been expecting the storm to burst.
@@ -1998,7 +1998,7 @@ Ukridge probably knew less about the Irish question than any male adult in the k
 
 关于爱尔兰问题，厄克里奇的知识多半比王国境内任何成年男子都少；可不等我凑近他耳边递一句警告，他已轰隆隆抛出了好几条斩钉截铁的个人见解。等我终于凑近时，我那耳语想必是超出了预想的音量——教授听见了，我的话成了点着火药的那根火柴。
 
-“他忌讳爱尔兰，是吗？”教授雷霆大怒。“闭嘴不谈，是吗？凭什么？凭什么，先生？告诉您，我是都柏林出过的脾气最好的人之一，我绝不留在原地，受人含沙射影的侮辱，影射我不能像场内场外任何人一样心平气和地谈爱尔兰。忌讳爱尔兰，是吗？忌讳——？”
+「他忌讳爱尔兰，是吗？」教授雷霆大怒。「闭嘴不谈，是吗？凭什么？凭什么，先生？告诉您，我是都柏林出过的脾气最好的人之一，我绝不留在原地，受人含沙射影的侮辱，影射我不能像场内场外任何人一样心平气和地谈爱尔兰。忌讳爱尔兰，是吗？忌讳——？」
 
 ===Original===
 “But, professor﻿—”
@@ -2010,13 +2010,13 @@ Ukridge probably knew less about the Irish question than any male adult in the k
 “And let me tell you, Mr. Ukridge, that I consider your opinions poisonous. Poisonous, sir. And you know nothing whatever about the subject, sir. Every word you say betrays your profound ignorance. I don’t wish to see you or to speak to you again. Understand that, sir. Our acquaintance began today, and it will cease today. Good night to you, sir. Come, Phyllis, me dear. Mrs. Ukridge, good night.”
 
 ===Chinese===
-“可是，教授——”
+「可是，教授——」
 
-“把您的手从我胳膊上拿开，加尼特先生。我不容许被人当小孩子哄。告诉您，我同任何人一样，有本事不带火气地讨论爱尔兰事务。”
+「把您的手从我胳膊上拿开，加尼特先生。我不容许被人当小孩子哄。告诉您，我同任何人一样，有本事不带火气地讨论爱尔兰事务。」
 
-“爸爸——”
+「爸爸——」
 
-“还要告诉您，厄克里奇先生，我认为您的见解是毒药。毒药，先生。而且您对这个题目一无所知，先生。您吐出的每个字，都暴露着您深不见底的无知。我不想再见到您，也不想再同您说话。把这话记住，先生。咱们的交情始于今日，也将终于今日。晚安，先生。走吧，菲莉斯，乖囡。厄克里奇太太，晚安。”
+「还要告诉您，厄克里奇先生，我认为您的见解是毒药。毒药，先生。而且您对这个题目一无所知，先生。您吐出的每个字，都暴露着您深不见底的无知。我不想再见到您，也不想再同您说话。把这话记住，先生。咱们的交情始于今日，也将终于今日。晚安，先生。走吧，菲莉斯，乖女儿。厄克里奇太太，晚安。」
 
 ## IX Dies Irae / 九 震怒之日
 
@@ -2207,7 +2207,7 @@ Another day had generally begun before I moved from my hiding place, and started
 ===Chinese===
 球场上这几次不期而遇，教授的举止忠实复刻了他在海滩上的姿态。唯有凭借一番刻意排演的「绝对陌生人」做派，他才透出些许已察觉我在场的意思。
 
-有一两回，晚饭之后，趁厄克里奇抽着他那种特制雪茄、厄克里奇太太看护埃德温（此子如今重出交际场，神智也复了原）的当口，我点上烟斗，穿过凉爽的夏夜，越过田野，一路走到圈着德里克家地界的树篱跟前。不是我头一回翻越的那道，而是另一道，更矮些，也离宅子更近。立在树荫下，望得见客厅里灯火通明的窗户。屋里通常有音乐，又因夜暖开着窗，我便得以及听菲莉斯歌唱，把自己弄得再凄惶几分。流放之感愈见其深了。
+有一两回，晚饭之后，趁厄克里奇抽着他那种特制雪茄、厄克里奇太太看护埃德温（此子如今重出交际场，神智也复了原）的当口，我点上烟斗，穿过凉爽的夏夜，越过田野，一路走到圈着德里克家地界的树篱跟前。不是我头一回翻越的那道，而是另一道，更矮些，也离宅子更近。立在树荫下，望得见客厅里灯火通明的窗户。屋里通常有音乐，又因夜暖开着窗，我便得以听菲莉斯歌唱，把自己弄得再凄惶几分。流放之感愈见其深了。
 
 那些鬼祟的夜访，我终生不忘。夜的死寂，偶被草间或篱间一阵窸窣打破；篱那边园子里的花香；远处海的单调低吟。
 
@@ -2348,7 +2348,7 @@ I had never heard of the disease before, but it sounded bad.
 
 「咱们该怎么办？」厄克里奇问。
 
-「呃，老爷，俺姨妈家的鸡得鸡喉瘟那阵，她给它们闻鼻烟。
+「呃，老爷，俺姨妈家的鸡得鸡喉瘟那阵，她给它们闻鼻烟。」
 
 ===Original===
 “Give them snuff, she did,” he repeated, with relish, “every morning.”
@@ -2606,7 +2606,7 @@ And at the end of half-an-hour he had grasped the salient points of the scheme. 
 
 我说得气派。我雄辩，却又简洁。措辞精美绝伦。我把主意凝炼成孩童也听得懂的警策之句。
 
-半个钟头之后，他总算把握了方案的要点。同时他认定，我是想借教授落水行一个实际的玩笑。他让我明白，这正是伦敦来的绅士们意想之中的那路幽默。我怕是他生涯中的某一时期，准在那种一日游游客麇集的海滨住过。他似乎不大瞧得起伦敦人。
+半个钟头之后，他总算把握了方案的要点。同时他认定，我是想借教授落水开一个恶作剧。他让我明白，这正是伦敦来的绅士们意想之中的那路幽默。我怕是他生涯中的某一时期，准在那种一日游游客麇集的海滨住过。他似乎不大瞧得起伦敦人。
 
 ===Original===
 I let it rest at that. I could not give my true reason, and this served as well as any.
@@ -2766,7 +2766,7 @@ We walked briskly up the hill to the farm.
 
 我说：「教授，错处在我。请你上农庄去换身干衣裳，以示原谅。」
 
-「好主意，俺的小伙子；俺是有点儿湿了。」
+「好主意，我的小伙子；我是有点儿湿了。」
 
 「一点儿，」我附和。
 
@@ -2794,7 +2794,7 @@ He diagnosed the situation rapidly.
 
 「德里克教授碰上了一起不幸的翻船事故，」我解释道。
 
-「加尼特先生穿着一身衣裳英勇跳水，救了俺的命，」教授插话。「一位英雄，先生。一——*嚏*！」
+「加尼特先生穿着一身衣裳英勇跳水，救了我的命，」教授插话。「一位英雄，先生。一——*嚏*！」
 
 ===Original===
 
@@ -2828,7 +2828,7 @@ The professor explained. He was severe in his narration upon the unlucky Mr. Ha
 
 ===Chinese===
 
-「俺正钓着鱼，厄克里奇先生，背朝着船头，忽觉那船剧烈地左右摇晃，晃得俺差点儿失了平衡，跟着船就翻了。这人是个傻瓜，先生。俺背朝着后头，什么也没瞧见，俺说过了。」
+「我正钓着鱼，厄克里奇先生，背朝着船头，忽觉那船剧烈地左右摇晃，晃得我差点儿失了平衡，跟着船就翻了。这人是个傻瓜，先生。我背朝着后头，什么也没瞧见，我说过了。」
 
 「加尼特准看见了。怎么回事，老马？」
 
@@ -2854,11 +2854,11 @@ Golf is a great bond of union. We wandered about the grounds discussing the game
 
 他心绪极佳，我也卖力地让这份好心境维持下去。我的计谋如此成功，成功得我竟不为它的缺德内疚。我注意到这类事情往往如此：招来悔恨的，从来是砸锅的罪行。
 
-「哪天咱们得一道逛逛球场，加尼特先生，」教授说。「我好几回瞧见你在那儿，打得一手硬球。俺近来改用木制推杆了。真神了，差得不是一星半点。」
+「哪天咱们得一道逛逛球场，加尼特先生，」教授说。「我好几回瞧见你在那儿，打得一手硬球。我近来改用木制推杆了。真神了，差得不是一星半点。」
 
 高尔夫是联络感情的一大纽带。我们在宅子四周信步，大谈此道，那份*协约*（entente cordiale）一分钟比一分钟牢固。
 
-「咱们务必安排一回碰面，」教授总结道。「我很想看看咱们俩谁高谁低。自打下山来，俺的球技大有长进。大有长进。」
+「咱们务必安排一回碰面，」教授总结道。「我很想看看咱们俩谁高谁低。自打下山来，我的球技大有长进。大有长进。」
 
 ===Original===
 
@@ -2900,9 +2900,9 @@ I felt more than a little guilty while listening to this duet on the subject of 
 
 「那家伙是个无法无天的恶棍，」他说，「该把他撕成碎块。听我一句，别再跟他出海。让他知道你不是好欺负的。一朝被蛇咬，十年怕井绳，对吧？有霍克这号人满世界晃荡，人命就不安全。」
 
-「您说得完全对，先生。那人无从辩白。俺不会再雇他了。」
+「您说得完全对，先生。那人无从辩白。我不会再雇他了。」
 
-听着这一曲针对那人的二重唱——那人可是被我引诱出正道的——我心里愧疚不轻。可教授什么辩护都听不进。我替他开脱的尝试处处碰壁。的确，教授眼看就要冒火，我当即当机立断，把我这位同谋者抛弃在他自己的命运里。反正，在讲定的报酬之外再添上一笔——来日方长——足以赔偿他因失去教授这位主顾而蒙受的损失。哈里·霍克先生的处境够好的了。我会关照他不吃亏。
+听着这一曲针对那人的二重唱——那人可是被我引诱出正道的——我心里愧疚不轻。可教授什么辩护都听不进。我替他开脱的尝试处处碰壁。的确，教授眼看就要冒火，我便当机立断，把我这位同谋者抛弃在他自己的命运里。反正，在讲定的报酬之外再添上一笔——来日方长——足以赔偿他因失去教授这位主顾而蒙受的损失。哈里·霍克先生的处境够好的了。我会关照他不吃亏。
 
 ===Original===
 
@@ -3096,9 +3096,9 @@ As we wandered down from the garden paths, she gave me her opinion of the book. 
 
 她起身时，我看见她那本书，方才面朝下扣在她身旁的草地上。正是那部久经磨难、屡读不倦的《阿瑟的谋略》。我一阵激动。这份坚韧的耐性，必定意味着什么。她看见我在看它。
 
-「帕米拉是照着什么真人写的吗？」她突然问。
+「帕梅拉是照着什么真人写的吗？」她突然问。
 
-我这会儿庆幸没照真人写。那个可怜的帕米拉，从前是我的骄傲，如今不知怎么，在那位我唯一在乎其意见的批评家那里失了宠，也就相应地从宝座上跌了下来。
+我这会儿庆幸没照真人写。那个可怜的帕梅拉，从前是我的骄傲，如今不知怎么，在那位我唯一在乎其意见的批评家那里失了宠，也就相应地从宝座上跌了下来。
 
 我们顺园中小径一路走下去，她把对这本书的意见说给我听。大体上是嘉许的。黄羽扇豆的香气，从此永远同高层文艺批评连在一起了。
 
@@ -3120,7 +3120,7 @@ And then neither of us seemed to have anything to say. My knees began to tremble
 ===Chinese===
 「是吗？」我的语气暗示——或者我希望它暗示——她是书籍的行家，即便不是也无关紧要。
 
-「不过我觉得，您的女主人公写得不好。我刚拿到《局外人》——」（我的另一部小说。巴斯特布尔与柯比书店出版，六先令。讽刺性的。写的全是上流社会——这个领域，我所知比养鸡还少。《泰晤士报》和《旁观者》猛批。《伦敦邮报》和《赛马邮报》叫好。）「——而且，」菲莉斯接着说，「莫德小姐跟《阿瑟的谋略》里的帕米拉一模一样。我还以为，两个人物您都是照着熟人写的呢。」
+「不过我觉得，您的女主人公写得不好。我刚拿到《局外人》——」（我的另一部小说。巴斯特布尔与柯比书店出版，六先令。讽刺性的。写的全是上流社会——这个领域，我所知比养鸡还少。《泰晤士报》和《旁观者》猛批。《伦敦邮报》和《赛马邮报》叫好。）「——而且，」菲莉斯接着说，「莫德小姐跟《阿瑟的谋略》里的帕梅拉一模一样。我还以为，两个人物您都是照着熟人写的呢。」
 
 「不，」我说，「不。纯属虚构。」
 
@@ -3252,7 +3252,7 @@ Mr. Chase handed in his cup.
 
 「为什么偏偏在马耳他，他们就特别爱故意翻船呢？」菲莉斯问。
 
-「仔细听着，亲爱的，听完你对守卫你等海岸的海军的了解就胜过从前。在马耳他，水兵获准上岸后，舰长有个雅兴：要他们在某个合情合理的钟点安安稳稳回船。过了那个钟点，凡能把他们弄回船上的马耳他警察，即得现洋一镑。可弄人上船这一路的力气，全得他自己出。于是你就看见一条条小艇划向军舰，载着逾期不归的水兵；等靠得够近了，被押的那位壮士一跃而起，掀翻小艇，直奔舷梯游去。警察们——若没淹死的话，淹死也是时有的事——同他赛跑，谁先到谁赢。警察先到，他挣他的一镑。水兵先到，便算他不是在被押解状态中到船的，处分从轻。北卡罗来纳总督对南卡罗来纳总督就两杯酒之间隔多久所发的那句高论，说得多么有见识。麻烦再来一杯，菲莉丝。」
+「仔细听着，亲爱的，听完你对守卫你等海岸的海军的了解就胜过从前。在马耳他，水兵获准上岸后，舰长有个雅兴：要他们在某个合情合理的钟点安安稳稳回船。过了那个钟点，凡能把他们弄回船上的马耳他警察，即得现洋一镑。可弄人上船这一路的力气，全得他自己出。于是你就看见一条条小艇划向军舰，载着逾期不归的水兵；等靠得够近了，被押的那位壮士一跃而起，掀翻小艇，直奔舷梯游去。警察们——若没淹死的话，淹死也是时有的事——同他赛跑，谁先到谁赢。警察先到，他挣他的一镑。水兵先到，便算他不是在被押解状态中到船的，处分从轻。北卡罗来纳总督对南卡罗来纳总督就两杯酒之间隔多久所发的那句高论，说得多么有见识。麻烦再来一杯，菲莉斯。」
 
 ===Original===
 “But how does all that apply?” I asked, dry-mouthed.
@@ -3274,7 +3274,7 @@ Alas, poor Hawk!
 
 「你该不是真觉得——？」我说，自觉像个官司眼看要输的被告。
 
-「我看那位鹰兄，可以这么说吧，是在重温他一去不返的青春乐事。」
+「我看霍克老兄，可以这么说吧，是在重温他一去不返的青春乐事。」
 
 「该把他法办。」菲莉斯说，怒火中烧。
 
@@ -3354,7 +3354,7 @@ I shot out a polite negative. Mr. Chase explained with his mouth full that he h
 
 「五分钟！是整整三刻钟，什么都冻透了。」
 
-「这种天气，冻透了才对呢。你是个习俗的奴隶，菲莉丝。你认为早饭该是热的，于是永远吃热的。我呢，偶尔偏爱冷的。我的才是更高的智慧。你可以替我向厨子致意，菲莉丝，告诉她——婉转着点儿，我不想叫这喜讯冲昏她——说那块蛋糕我吃得满意。就说，我乐于再听到她的消息。来一局网球吗，加尼特？」
+「这种天气，冻透了才对呢。你是个习俗的奴隶，菲莉斯。你认为早饭该是热的，于是永远吃热的。我呢，偶尔偏爱冷的。我的才是更高的智慧。你可以替我向厨子致意，菲莉斯，告诉她——婉转着点儿，我不想叫这喜讯冲昏她——说那块蛋糕我吃得满意。就说，我乐于再听到她的消息。来一局网球吗，加尼特？」
 
 「可惜诺拉不在，」菲莉斯说。「不然可以打双打。」
 
@@ -3498,15 +3498,15 @@ I walked slowly out across the fields. That same star, in which I had confided o
 “Yes,” said Ukridge, “I saw to that.”
 
 ===Chinese===
-“实情是这么回事，”厄克里奇说，“要是事情照眼下这样下去，我的老弟，咱们就要砸锅了。这买卖得打打气。咱们似乎毫无进展。为什么这样，我不知道，可咱们就是*没有*进展。当然，咱们缺的是时间。只要这帮商贩恶棍肯放咱们一马，让咱们喘上一口气，咱们就能把局面好好转动起来。可咱们时时刻刻受人掣肘，叫人吵得六神无主。是不是，米莉？”
+「实情是这么回事，」厄克里奇说，「要是事情照眼下这样下去，我的老弟，咱们就要砸锅了。这买卖得打打气。咱们似乎毫无进展。为什么这样，我不知道，可咱们就是*没有*进展。当然，咱们缺的是时间。只要这帮商贩恶棍肯放咱们一马，让咱们喘上一口气，咱们就能把局面好好转动起来。可咱们时时刻刻受人掣肘，叫人吵得六神无主。是不是，米莉？」
 
-“是的，亲爱的。”
+「是的，亲爱的。」
 
-“你可没让我把事情的银钱这一面看真切，”我抱怨道，“你为什么不随时向我通报详情？我都不知道咱们已经糟到这步田地。鸡瞧着倒是满健壮，埃德温也整整一个礼拜没叼走一只了。”
+「你可没让我把事情的银钱这一面看真切，」我抱怨道，「你为什么不随时向我通报详情？我都不知道咱们已经糟到这步田地。鸡瞧着倒是满健壮，埃德温也整整一个礼拜没叼走一只了。」
 
-“埃德温对自己闯了祸，心里再明白不过，加尼特先生，”厄克里奇太太说，“上回他弄死了那两只以后，可难过哩。”
+「埃德温对自己闯了祸，心里再明白不过，加尼特先生，」厄克里奇太太说，「上回他弄死了那两只以后，可难过哩。」
 
-“可不，”厄克里奇说，“那还是我亲自过问的。”
+「可不，」厄克里奇说，「那还是我亲自过问的。」
 
 ===Original===
 “As far as I can see,” I continued, “we’re going strong. Chicken for breakfast, lunch, and dinner is a shade monotonous, perhaps, but look at the business we’re doing. We sold a whole heap of eggs last week.”
@@ -3520,11 +3520,11 @@ I had a vision of an eggless London. I seemed to see homes rendered desolate and
 Ukridge, having induced himself to be broad-minded for five minutes, now began to slip back to his own personal point of view and became once more the man with a grievance. His fleeting sympathy with the wrongs of Mr. Harrod and Mr. Whiteley disappeared.
 
 ===Chinese===
-“依我看，”我接着说，“咱们势头正猛呢。早中晚三餐全是鸡，或许单调了那么一点，可你瞧瞧咱们的营业额。上礼拜我们卖掉了好大一堆鸡蛋。”
+「依我看，」我接着说，「咱们势头正猛呢。早中晚三餐全是鸡，或许单调了那么一点，可你瞧瞧咱们的营业额。上礼拜我们卖掉了好大一堆鸡蛋。」
 
-“可是不够多，加尼老兄。咱们还没打出威风。英格兰还没有到处回响着咱们的大名。咱们本该论百地卖蛋，一卡车一卡车运去伦敦市场，把交通都堵它一堵，如今却是论打地卖。哈罗德、怀特利，还有他们那一伙，已经开始后腿着地、人立而起，开口发难了。他们正在干的就是这个。那副嘴脸刁钻得叫人不痛快。你瞧，小老弟，这可赖不掉——咱们确实*曾*跟他们赊了一大票东西，他们也答应了拿鸡蛋抵账。可他们到手的，至今只有米莉一封又一封的道歉信。这嘛，我估摸着天底下再没有哪个女人，写道歉信能赛过咱们这位好夫人；可你要是心胸开阔、敢于直面事实，就不能不看到：再肥美的道歉信，也终究不是一枚鸡蛋。我是说，你从他们的角度想想。哈罗德——或者怀特利——清晨走进自己的铺子，搓着双手，满心期盼。‘怎么样，’他说，‘今天库姆里吉斯到了多少蛋？’人家没把他领到堆满胀裂货箱的角落去，反倒递给他一封四页的信，告诉他将来一切都会好起来。我自己没开过铺子，可我想这一下任谁都得心头冒火。反正，这帮混账看来是等得不耐烦了。”
+「可是不够多，加尼老兄。咱们还没打出威风。英格兰还没有到处回响着咱们的大名。咱们本该论百地卖蛋，一卡车一卡车运去伦敦市场，把交通都堵它一堵，如今却是论打地卖。哈罗德、怀特利，还有他们那一伙，已经开始后腿着地、人立而起，开口发难了。他们正在干的就是这个。那副嘴脸刁钻得叫人不痛快。你瞧，小老弟，这可赖不掉——咱们确实*曾*跟他们赊了一大票东西，他们也答应了拿鸡蛋抵账。可他们到手的，至今只有米莉一封又一封的道歉信。这嘛，我估摸着天底下再没有哪个女人，写道歉信能赛过咱们这位好夫人；可你要是心胸开阔、敢于直面事实，就不能不看到：再肥美的道歉信，也终究不是一枚鸡蛋。我是说，你从他们的角度想想。哈罗德——或者怀特利——清晨走进自己的铺子，搓着双手，满心期盼。『怎么样，』他说，『今天库姆里吉斯到了多少蛋？』人家没把他领到堆满胀裂货箱的角落去，反倒递给他一封四页的信，告诉他将来一切都会好起来。我自己没开过铺子，可我想这一下任谁都得心头冒火。反正，这帮混账看来是等得不耐烦了。」
 
-“哈罗德上一封来信，写得怪可怜见的。”厄克里奇太太黯然道。
+「哈罗德上一封来信，写得怪可怜见的。」厄克里奇太太黯然道。
 
 我眼前浮现出一座无蛋可食的伦敦。我仿佛看见家家户户因这场蛋荒而愁云惨淡、生计凋敝，百万富翁们为厄克里奇好不容易发到布朗普顿和贝斯沃特的那寥寥几枚珍品争相竞价。
 
@@ -3542,15 +3542,15 @@ Ukridge, having induced himself to be broad-minded for five minutes, now began t
 “She can’t make omelettes without breaking eggs,” I urged.
 
 ===Chinese===
-“归根结底，”他怨气冲天地说，“就是这帮人蛮不讲理到了极点。凡能做到的，我全都迁就了。我的态度再汉子、再爽直也没有了。我在倒数第四封信里通知他们，我打算按《泰晤士报》分期付款制的办法把鸡蛋拨付给他们，他们反倒说我轻浮儿戏。他们说，送十三枚鸡蛋来抵 25 英镑 1 先令 8 便士半的货款，纯属敷衍搪塞。敷衍搪塞，我请你评评理！他们便是用这种精神来对待我的提议的。干这事的正是哈罗德。我个人从没见过哈罗德，可我倒真想见见，就为问问他，这算不算他巩固友好商务往来的高见。他跟谁都一样明白：没有信用，商业便没有伸缩的余地。这是入门的规矩。我敢打赌，当年他创业时，要是哪位好汉不肯赊他账，他准得气个半死。你以为哈罗德当初下海时，样样东西都现钱现付、分文不欠？才不呢。他满街拽住人家的衣扣，求人家做做好人，宽限到下下个星期三再说。敷衍搪塞！嗐，那十三枚鸡蛋，是比尔太太把厨房要用的拿走之后，咱们压箱底的全部家当了。说实在的，真要怪谁，那就怪比尔太太。那女人简直是拿鸡蛋当饭吃。”
+「归根结底，」他怨气冲天地说，「就是这帮人蛮不讲理到了极点。凡能做到的，我全都迁就了。我的态度再汉子、再爽直也没有了。我在倒数第四封信里通知他们，我打算按《泰晤士报》分期付款制的办法把鸡蛋拨付给他们，他们反倒说我轻浮儿戏。他们说，送十三枚鸡蛋来抵 25 英镑 1 先令 8 便士半的货款，纯属敷衍搪塞。敷衍搪塞，我请你评评理！他们便是用这种精神来对待我的提议的。干这事的正是哈罗德。我个人从没见过哈罗德，可我倒真想见见，就为问问他，这算不算他巩固友好商务往来的高见。他跟谁都一样明白：没有信用，商业便没有伸缩的余地。这是入门的规矩。我敢打赌，当年他创业时，要是哪位好汉不肯赊他账，他准得气个半死。你以为哈罗德当初下海时，样样东西都现钱现付、分文不欠？才不呢。他满街拽住人家的衣扣，求人家做做好人，宽限到下下个星期三再说。敷衍搪塞！嗐，那十三枚鸡蛋，是比尔太太把厨房要用的拿走之后，咱们压箱底的全部家当了。说实在的，真要怪谁，那就怪比尔太太。那女人简直是拿鸡蛋当饭吃。」
 
-“有这习惯的可不止她一个。”我说。
+「有这习惯的可不止她一个。」我说。
 
-“呃，我的意思是说，她简直像是在蛋里洗澡。”
+「呃，我的意思是说，她简直像是在蛋里洗澡。」
 
-“她说做布丁要用这么多呢，亲爱的，”厄克里奇太太说，“昨天我还跟她提过这事。当然啦，咱们也常吃煎蛋卷。”
+「她说做布丁要用这么多呢，亲爱的，」厄克里奇太太说，「昨天我还跟她提过这事。当然啦，咱们也常吃煎蛋卷。」
 
-“她总不能不打破鸡蛋就摊出煎蛋卷吧。”我帮腔道。
+「她总不能不打破鸡蛋就摊出煎蛋卷吧。」我帮腔道。
 
 ===Original===
 “She can’t make them without breaking us, dammit,” said Ukridge. “One or two more omelettes, and we’re done for. No fortune on earth could stand it. We mustn’t have any more omelettes, Millie. We must economise. Millions of people get on all right without omelettes. I suppose there are families where, if you suddenly produced an omelette, the whole strength of the company would get up and cheer, led by father. Cancel the omelettes, old girl, from now onward.”
@@ -3564,15 +3564,15 @@ Ukridge, having induced himself to be broad-minded for five minutes, now began t
 “In short,” I said, “what you propose to do is deliberately to remove from this excellent lady’s life the one remaining element of poetry. You mustn’t do it. Give Mrs. Beale her omelettes, and let’s hope for a larger supply of eggs.”
 
 ===Chinese===
-“她也不能不打破咱们就摊出煎蛋卷哪，见鬼。”厄克里奇说，“再这么一卷两卷地煎下去，咱们就全完了。天大的家私也架不住这么造。往后不许再煎蛋卷了，米莉。咱们得节俭。千千万万的人没有煎蛋卷，不也过得好好的。我料想有些人家里，你要是冷不丁端出一盘煎蛋卷，满座老小全得起立欢呼，由父亲领头。从今往后，把煎蛋卷取消了吧，老姑娘。”
+「她也不能不打破咱们就摊出煎蛋卷哪，见鬼。」厄克里奇说，「再这么一卷两卷地煎下去，咱们就全完了。天大的家私也架不住这么造。往后不许再煎蛋卷了，米莉。咱们得节俭。千千万万的人没有煎蛋卷，不也过得好好的。我料想有些人家里，你要是冷不丁端出一盘煎蛋卷，满座老小全得起立欢呼，由父亲领头。从今往后，把煎蛋卷取消了吧，老姑娘。」
 
-“好的，亲爱的。可是——”
+「好的，亲爱的。可是——」
 
-“可是什么？”
+「可是什么？」
 
-“我*想*比尔太太不会太乐意的，亲爱的。她一直满腹牢骚，嫌顿顿都是鸡。她说，煎蛋卷是她唯一能施展身手的东西。她说，一盘煎蛋卷里永远有大有可为的天地。”
+「我*想*比尔太太不会太乐意的，亲爱的。她一直满腹牢骚，嫌顿顿都是鸡。她说，煎蛋卷是她唯一能施展身手的东西。她说，一盘煎蛋卷里永远有大有可为的天地。」
 
-“总而言之，”我说，“你打算做的，就是存心从这位好太太的生活里夺走仅存的最后一点诗意。这可使不得。把煎蛋卷还给比尔太太吧，咱们还是盼着鸡蛋多下些。”
+「总而言之，」我说，「你打算做的，就是存心从这位好太太的生活里夺走仅存的最后一点诗意。这可使不得。把煎蛋卷还给比尔太太吧，咱们还是盼着鸡蛋多下些。」
 
 ===Original===
 “Another thing,” said Ukridge. “It isn’t only that there’s a shortage of eggs. That wouldn’t matter so much if only we kept hatching out fresh squads of chickens. I’m not saying the hens aren’t doing their best. I take off my hat to the hens. As nice a hardworking lot as I ever want to meet, full of vigour and earnestness. It’s that damned incubator that’s letting us down all the time. The rotten thing won’t work. *I* don’t know what’s the matter with it. The long and the short of it is that it simply declines to incubate.”
@@ -3586,15 +3586,15 @@ Ukridge, having induced himself to be broad-minded for five minutes, now began t
 “Then,” said Ukridge, banging the table with his fist, while his glasses flashed triumph, “we’ve got ’em. The Lord has delivered Harrod’s into our hand. Write and answer that letter of theirs tonight, Millie. Sit on them.”
 
 ===Chinese===
-“还有一桩，”厄克里奇说，“也不单是鸡蛋短缺。只要咱们能源源孵出一批批新鸡，缺蛋倒还罢了。我不是说母鸡们没尽心。我对母鸡们脱帽致敬。多好的一群勤勤恳恳的劳动者，我乐意结识得很，个个劲头十足、认真肯干。坏就坏在那台天杀的孵蛋器，它误了咱们一整路。那破玩意儿就是不肯干活。*我*可不知道它出了什么毛病。长话短说，它干脆拒绝孵蛋。”
+「还有一桩，」厄克里奇说，「也不单是鸡蛋短缺。只要咱们能源源孵出一批批新鸡，缺蛋倒还罢了。我不是说母鸡们没尽心。我对母鸡们脱帽致敬。多好的一群勤勤恳恳的劳动者，我乐意结识得很，个个劲头十足、认真肯干。坏就坏在那台天杀的孵蛋器，它误了咱们一整路。那破玩意儿就是不肯干活。*我*可不知道它出了什么毛病。长话短说，它干脆拒绝孵蛋。」
 
-“兴许坏在你调低温度的那个诀窍上。你可记得，你跟我讲过的？细节我忘了。”
+「兴许坏在你调低温度的那个诀窍上。你可记得，你跟我讲过的？细节我忘了。」
 
-“我亲爱的老弟，”他一脸恳切地说，“我的数字一丝毛病也没有。那是数学上的铁定结论。数学要不是帮你推算这类事情，还有什么用处？不，是机器本身坏得邪门，我多半得向卖它给咱们的那些人投诉。咱们的孵蛋器是在哪儿买的来着，老姑娘？”
+「我亲爱的老弟，」他一脸恳切地说，「我的数字一丝毛病也没有。那是数学上的铁定结论。数学要不是帮你推算这类事情，还有什么用处？不，是机器本身坏得邪门，我多半得向卖它给咱们的那些人投诉。咱们的孵蛋器是在哪儿买的来着，老姑娘？」
 
-“哈罗德，我想是，亲爱的——不错，正是哈罗德。它是跟头一批货色一起运来的。”
+「哈罗德，我想是，亲爱的——不错，正是哈罗德。它是跟头一批货色一起运来的。」
 
-“这就对了，”厄克里奇一拳捶在桌上，眼镜片上闪过胜利的光辉，“咱们把他们拿住了。上帝把哈罗德交到了咱们手里。今晚就写回信答复他们，米莉。劈头盖脸训他们一顿。”
+「这就对了，」厄克里奇一拳捶在桌上，眼镜片上闪过胜利的光辉，「咱们把他们拿住了。上帝把哈罗德交到了咱们手里。今晚就写回信答复他们，米莉。劈头盖脸训他们一顿。」
 
 ===Original===
 “Yes, dear.”
@@ -3608,15 +3608,15 @@ This dashing counter-stroke seemed to relieve Ukridge. His pessimism vanished. H
 “There is certainly a good time coming,” I said. “May it be soon. Meanwhile, what of the local tradesmen?”
 
 ===Chinese===
-“好的，亲爱的。”
+「好的，亲爱的。」
 
-“告诉他们，要不是他们那台烂得掉渣、不值两文半便士的孵蛋器稍稍像样地运转过，他们那批混账鸡蛋早就给送去多时了。”他顿了顿。“还是你来点刻薄的好，加尼老马？不，还是写得让他们看得懂为妙。就说我认定，那东西的制造商理应送进科尔尼哈奇——要是他还没进那儿的话——还说他们是一帮恶棍，竟把那样一台病歪歪的机器糊弄给我。”
+「告诉他们，要不是他们那台烂得掉渣、不值两文半便士的孵蛋器稍稍像样地运转过，他们那批混账鸡蛋早就给送去多时了。」他顿了顿。「还是你来点刻薄的好，加尼老马？不，还是写得让他们看得懂为妙。就说我认定，那东西的制造商理应送进科尔尼哈奇——要是他还没进那儿的话——还说他们是一帮恶棍，竟把那样一台病歪歪的机器糊弄给我。」
 
-“明天早晨哈罗德那边拆阅晨信的仪式，想必一定妙趣横生、激动人心。”我说。
+「明天早晨哈罗德那边拆阅晨信的仪式，想必一定妙趣横生、激动人心。」我说。
 
-这一记漂亮的反击似乎让厄克里奇浑身通泰。他的悲观一扫而空。他看事情的阴暗面，向来看不了多久。此刻他已经开始兴致勃勃地谈起未来。他规划起种种别出心裁的改良。咱们的鸡将要繁衍得又快又稳，不出多久，多塞特郡就要拿它们铺路。咱们的鸡蛋将越长越大，直到打破纪录，在《每日邮报》的“趣闻撷英”栏里赢得三行小讯。简而言之，每只母鸡都将成为兔子与鸵鸟的完美合体。
+这一记漂亮的反击似乎让厄克里奇浑身通泰。他的悲观一扫而空。他看事情的阴暗面，向来看不了多久。此刻他已经开始兴致勃勃地谈起未来。他规划起种种别出心裁的改良。咱们的鸡将要繁衍得又快又稳，不出多久，多塞特郡就要拿它们铺路。咱们的鸡蛋将越长越大，直到打破纪录，在《每日邮报》的「趣闻撷英」栏里赢得三行小讯。简而言之，每只母鸡都将成为兔子与鸵鸟的完美合体。
 
-“好日子肯定要来了，”我说，“但愿来得快。眼下呢，本地的商贩们怎么办？”
+「好日子肯定要来了，」我说，「但愿来得快。眼下呢，本地的商贩们怎么办？」
 
 ===Original===
 Ukridge relapsed once more into gloom.
@@ -3632,11 +3632,11 @@ It may be wondered why, before things came to such a crisis, I had not placed my
 ===Chinese===
 厄克里奇又跌回了阴郁里。
 
-“他们是最难缠的一伙。伦敦那边的我倒不怎么在乎。他们只管写信，一两封信又伤不了人。可要是屠夫、面包师、杂货商、鱼贩子、水果贩，还有诸如此类的人物，一路找上门来，堵在自家花园里跟人讨债——这可就有点吃不消了，你说是不是？”
+「他们是最难缠的一伙。伦敦那边的我倒不怎么在乎。他们只管写信，一两封信又伤不了人。可要是屠夫、面包师、杂货商、鱼贩子、水果贩，还有诸如此类的人物，一路找上门来，堵在自家花园里跟人讨债——这可就有点吃不消了，你说是不是？」
 
-“哦，那么昨天我撞见跟你说话的那几位，都是讨债的？我还当是来听取您家禽饲养高见的庄稼汉呢。”
+「哦，那么昨天我撞见跟你说话的那几位，都是讨债的？我还当是来听取您家禽饲养高见的庄稼汉呢。」
 
-“是哪几位？黑连鬓胡的小个子，还有留胡子的高瘦个儿？那是杂货商道利什和鱼贩柯蒂斯。其余几位在你来之前就走了。”
+「是哪几位？黑连鬓胡的小个子，还有留胡子的高瘦个儿？那是杂货商道利什和鱼贩柯蒂斯。其余几位在你来之前就走了。」
 
 人们也许要奇怪，事情还没闹到这般绝境之前，我怎么不把银行里的存款交由这位大股东支配，充作农场经费。实情是，我那时的存款寥寥。在本篇记述里，我还从未交代过自己的财务状况，不妨在此说明：那状况很叫人尴尬。它远景宏大、机遇无穷，可论现钱，却只有薄薄一份。我父母生前清寒。但我有位阔叔叔。叔叔们向来以漠视侄儿的安乐著称，我这位也未见例外。他自有主张。他是婚姻的大力信徒——连娶过三位太太——并非同时——也确有信的资格。他还认定，年轻的单身汉钱越少越好。于是他宣布：从我成婚那天起，他愿给我一笔可观的津贴，但一刻也不提前。在那大喜的日子到来之前，我只得自谋生计。而且我不得不承认——以一位叔叔而论——这主意出奇地明智。我还认为，我没有立刻把自己摆出去供人抽奖，也没有冲上街头向遇见的头一位女士求婚，足见我品性纯洁、不贪钱财，颇堪自许。不过我靠笔杆子挣的钱，养活自己原本绰绰有余，而且不论多么清苦，单身汉的日子总有它的妙处——至少直到最近，我一直这么以为。
 
@@ -3652,7 +3652,7 @@ In the clubhouse I met the professor, whose demeanour was a welcome contrast to 
 I congratulated him, and left the place.
 
 ===Chinese===
-如此说来，我在厄克里奇的养鸡场里本没押上多少本钱。开办费用我薄薄地认捐过五镑，鸡喉炎风波之后又添了五镑。再往后，为稳妥计，我就不敢奉陪了。一个人的进项既系于编辑与出版商的一念之间，精明人总得在袖子里留一手，防着自己那路货色行情骤跌。我可不想在结婚和济贫院之间被迫仓促二选一。
+如此说来，我在厄克里奇的养鸡场里本没押上多少本钱。开办费用我薄薄地认捐过五镑，鸡喉瘟风波之后又添了五镑。再往后，为稳妥计，我就不敢奉陪了。一个人的进项既系于编辑与出版商的一念之间，精明人总得在袖子里留一手，防着自己那路货色行情骤跌。我可不想在结婚和济贫院之间被迫仓促二选一。
 
 银钱这个题目既已谈透——更确切地说，等我开始觉得被它榨得油尽灯枯——我便扛起球杆，踱上山去高尔夫球场，同村里一位运动健将赛一场球。几天前我报名参加了一场奖杯赛（此处照抄印好的启事），奖品由本地一位高尔夫爱好者捐赠；到眼下为止，我在其中一路顺风。我已熬过了两轮，预计能拿下眼前这位对手，从而挺进半决赛。只要不倒大霉，我自觉理应打入决赛，并捧杯而归。就我观察各路对手的球路所知，教授是其中最强的一位；而我也确信，对付他我不会有困难。可他打高尔夫的运气好得出奇，虽然他自己从不认账。他对对手还有一股说不出的慑人影响。我亲眼见过有人被他的好运搅得完全乱了挥杆。
 
@@ -3676,13 +3676,13 @@ Phyllis was waiting outside. She often went round the course with him.
 ===Chinese===
 菲莉斯在外面等着。她常陪他走完整场球。
 
-“午安，”我说，“您陪教授走完一圈了？”
+「午安，」我说，「您陪教授走完一圈了？」
 
-“是啊。我们想必一直在你们前头。父亲赢了他的比赛。”
+「是啊。我们想必一直在你们前头。父亲赢了他的比赛。」
 
-“他刚跟我提了。听了很替他高兴。”
+「他刚跟我提了。听了很替他高兴。」
 
-“您赢了吗，加尼特先生？”
+「您赢了吗，加尼特先生？」
 
 ===Original===
 “Yes. Pretty easily. My opponent had bad luck all through. Bunkers seemed to have a magnetic attraction for him.”
@@ -3696,15 +3696,15 @@ Phyllis was waiting outside. She often went round the course with him.
 “Really?”
 
 ===Chinese===
-“赢了。赢得很轻松。我那位对手从头倒霉到尾。沙坑对他仿佛有磁石般的引力。”
+「赢了。赢得很轻松。我那位对手从头倒霉到尾。沙坑对他仿佛有磁石般的引力。」
 
-“这么说，您和父亲都进了半决赛？我盼着您打得一塌糊涂。”
+「这么说，您和父亲都进了半决赛？我盼着您打得一塌糊涂。」
 
-“多谢。”我说。
+「多谢。」我说。
 
-“是啊，听上去是够无礼的，对不对？可父亲今年一心要夺魁。您可知道，他已经连着两年打进决赛轮了？”
+「是啊，听上去是够无礼的，对不对？可父亲今年一心要夺魁。您可知道，他已经连着两年打进决赛轮了？」
 
-“当真？”
+「当真？」
 
 ===Original===
 “Both times he was beaten by the same man.”
@@ -3718,15 +3718,15 @@ Phyllis was waiting outside. She often went round the course with him.
 “Yes; but, you see, you were not playing last year, Mr. Garnet.”
 
 ===Chinese===
-“两回都输给了同一个人。”
+「两回都输给了同一个人。」
 
-“是谁？德里克先生的球，比我在这些球场上见过的谁都高明得多。”
+「是谁？德里克先生的球，比我在这些球场上见过的谁都高明得多。」
 
-“不是如今在场的哪一位。是位杰维斯上校。他今年没来库姆里吉斯。所以父亲才抱有指望。”
+「不是如今在场的哪一位。是位杰维斯上校。他今年没来库姆里吉斯。所以父亲才抱有指望。」
 
-“照逻辑讲，”我说，“他理应稳操胜券。”
+「照逻辑讲，」我说，「他理应稳操胜券。」
 
-“是啊；可是您瞧，去年您还没来打球呢，加尼特先生。”
+「是啊；可是您瞧，去年您还没来打球呢，加尼特先生。」
 
 ===Original===
 “Oh, the professor can make rings round me,” I said.
@@ -3740,15 +3740,15 @@ Phyllis was waiting outside. She often went round the course with him.
 “You make me feel a perfect brute. But it’s more than likely, you must remember, that I shall fail miserably if I ever do play your father in the final. There are days when I play golf as badly as I play tennis. You’ll hardly believe me.”
 
 ===Chinese===
-“哦，教授能把我绕得团团转。”我说。
+「哦，教授能把我绕得团团转。」我说。
 
-“您今天一轮打了几杆？”
+「您今天一轮打了几杆？」
 
-“我们打的是比洞赛，只打了头十二个洞；不过我平均一轮下来，总在八十八九杆上下。”
+「我们打的是比洞赛，只打了头十二个洞；不过我平均一轮下来，总在八十八九杆上下。」
 
-“父亲打出的最好成绩是九十杆，还只有那么一回。所以您瞧，加尼特先生，今年又要有一场悲剧了。”
+「父亲打出的最好成绩是九十杆，还只有那么一回。所以您瞧，加尼特先生，今年又要有一场悲剧了。」
 
-“您让我觉得自己活像个恶棍。可您得记住，倘若我真跟令尊在决赛里碰上，我极可能败得一塌糊涂。我有些日子打高尔夫，糟得跟我打网球一个水平。您几乎不会相信。”
+「您让我觉得自己活像个恶棍。可您得记住，倘若我真跟令尊在决赛里碰上，我极可能败得一塌糊涂。我有些日子打高尔夫，糟得跟我打网球一个水平。您几乎不会相信。」
 
 ===Original===
 She smiled reminiscently.
@@ -3764,13 +3764,13 @@ She smiled reminiscently.
 ===Chinese===
 她回忆起什么似的，笑了。
 
-“汤姆的网球可太厉害了。他的发球实在要命。”
+「汤姆的网球可太厉害了。他的发球实在要命。」
 
-“初次领教，确实叫人胆战心惊。”
+「初次领教，确实叫人胆战心惊。」
 
-“不过您打高尔夫比打网球在行，加尼特先生。我倒希望不是这样。”
+「不过您打高尔夫比打网球在行，加尼特先生。我倒希望不是这样。」
 
-“这叫歪理偏袒，”我说，“诉诸我的善心，可不公平，德里克小姐。”
+「这叫歪理偏袒，」我说，「诉诸我的善心，可不公平，德里克小姐。」
 
 ===Original===
 “I didn’t know golfers had any where golf was concerned. Do you really have your off-days?”
@@ -3784,15 +3784,15 @@ She smiled reminiscently.
 “Then I hope it will be on one of those days that you play father.”
 
 ===Chinese===
-“我原不知道打高尔夫的人在高尔夫上还有善心这一说。您真有状态糟透的日子？”
+「我原不知道打高尔夫的人在高尔夫上还有善心这一说。您真有状态糟透的日子？」
 
-“几乎回回如此。有些日子，我一开球就打出右曲球，那支木杆在我手里跟面包刀一个用法。”
+「几乎回回如此。有些日子，我一开球就打出右曲球，那支木杆在我手里跟面包刀一个用法。」
 
-“真的？”
+「真的？」
 
-“还有些日子，我推杆推出去，连干草堆都打不中。”
+「还有些日子，我推杆推出去，连干草堆都打不中。」
 
-“那我就盼着，您跟父亲碰上的，恰是那样一个日子。”
+「那我就盼着，您跟父亲碰上的，恰是那样一个日子。」
 
 ===Original===
 “I hope so, too,” I said.
@@ -3806,15 +3806,15 @@ She smiled reminiscently.
 “I should prefer to please you.”
 
 ===Chinese===
-“我也盼着呢。”我说。
+「我也盼着呢。」我说。
 
-“您也盼着？”
+「您也盼着？」
 
-“是啊。”
+「是啊。」
 
-“可您不想赢吗？”
+「可您不想赢吗？」
 
-“我宁愿讨您的欢心。”
+「我宁愿讨您的欢心。」
 
 ===Original===
 “Really, how very unselfish of you, Mr. Garnet,” she replied, with a laugh. “I had no idea that such chivalry existed. I thought a golfer would sacrifice anything to win a game.”
@@ -3828,13 +3828,13 @@ She smiled reminiscently.
 At this point the professor joined us.
 
 ===Chinese===
-“哎呀，您可真是无私得很，加尼特先生，”她笑着答道，“我全然想不到世间还有这般骑士精神。我原以为打高尔夫的人为了赢一场球，什么都肯牺牲。”
+「哎呀，您可真是无私得很，加尼特先生，」她笑着答道，「我全然想不到世间还有这般骑士精神。我原以为打高尔夫的人为了赢一场球，什么都肯牺牲。」
 
-“多半东西都肯。”
+「多半东西都肯。」
 
-“还不惜把谁的感情都踩在脚下。”
+「还不惜把谁的感情都踩在脚下。」
 
-“倒也不是随便谁。”我说。
+「倒也不是随便谁。」我说。
 
 正说着，教授走了过来。
 
@@ -3872,7 +3872,7 @@ Here Bob, who had been trying for some time to find a decent excuse for getting 
 
 ===Chinese===
 
-「摆出这副百无聊赖的嘴脸也没用，」我接着说，「因为我要谈的是我自己的事，管你腻烦不腻烦。瞧瞧我：壮得赛过职业拳师，在露天里住了不知多少时日，吃的是实惠的粗茶淡饭——天天早晨沐浴——注意，是海水浴——结果怎么样？浑身不自在。
+「摆出这副百无聊赖的嘴脸也没用，」我接着说，「因为我要谈的是我自己的事，管你腻烦不腻烦。瞧瞧我：壮得赛过职业拳师，在露天里住了不知多少时日，吃的是实惠的粗茶淡饭——天天早晨沐浴——注意，是海水浴——结果怎么样？浑身不自在。」
 
 博布打了个哈欠，低低呜了一声。
 
@@ -3980,7 +3980,7 @@ I wanted to get on with my own correspondence, but Ukridge held me with a glitte
 
 我本想接着料理自己的信件，无奈厄克里奇目光灼灼，把我牢牢摄在原地。
 
-「贩鸡的商家，就是做鸡生意的那路人，你懂的，要我付头一批母鸡的钱。想想看，那批鸡无一幸免，全死于鸡疫，何况我原本打算等它们替我孵出几窝小鸡之后统统退货，这份要求未免脸皮太厚。我是说，生意归生意。这帮家伙偏偏不懂这个道理。要我拿出大笔大笔的钞票，去买那些死得比进货还快的鸡，我可供养不起。」
+「贩鸡的商家，就是做鸡生意的那路人，你懂的，要我付头一批母鸡的钱。想想看，那批鸡无一幸免，全死于鸡喉瘟，何况我原本打算等它们替我孵出几窝小鸡之后统统退货，这份要求未免脸皮太厚。我是说，生意归生意。这帮家伙偏偏不懂这个道理。要我拿出大笔大笔的钞票，去买那些死得比进货还快的鸡，我可供养不起。」
 
 「我再也不理伊丽莎白姨妈了，」厄克里奇太太蓦地说。
 
@@ -4212,13 +4212,13 @@ He eyed me owlishly. Even at this early hour, I was grieved to see, he showed si
 
 我迎面堵住了他。
 
-“好啊，”我说，“你可真是个宝贝，不是吗？”
+「好啊，」我说，「你可真是个宝贝，不是吗？」
 
-他猫头鹰似的打量我。我很沉痛地发现，才这么早的时辰，他已显出趁苦啤酒还棕黄的时候就对着它“看”过了的迹象。他两眼蒙着一层薄膜，神态庄严得咄咄逼人。
+他猫头鹰似的打量我。我很沉痛地发现，才这么早的时辰，他已显出趁苦啤酒还棕黄的时候就对着它「看」过了的迹象。他两眼蒙着一层薄膜，神态庄严得咄咄逼人。
 
-“宝贝？”他应声道。
+「宝贝？」他应声道。
 
-“你还有什么好替自己辩解的？”
+「你还有什么好替自己辩解的？」
 
 ===Original===
 “Say f’self.”
@@ -4234,17 +4234,17 @@ He continued to stare at me. Then a sudden flash of intelligence lit up his feat
 “Mr. Garnick,” he said.
 
 ===Chinese===
-“替俺…俺说说。”
+「替俺…俺说说。」
 
 很明显，他正用某种只有他自己才明白的费劲法子，把分散的心智一点点拢到一处。此刻，我的话对他不构成任何意义。他正在努力辨认我。他确信从前在哪儿见过我，但说不出是在哪儿，也想不起我是谁。
 
-“我想知道，”我说，“是什么缘故，让你做了这么个不争气的傻瓜，竟把咱们的约定泄露出去了？”
+「我想知道，」我说，「是什么缘故，让你做了这么个不争气的傻瓜，竟把咱们的约定泄露出去了？」
 
 我说得很平静。我可不想把语言中的精妙花朵，浪费在一个领会不了它们的人身上。等一会儿，等他意识到自己处境不妙，我再真正开始跟他算账。
 
 他继续瞪着我。忽然，一道智力的闪光照亮了他的脸。
 
-“加尼克先生。”他说。
+「加尼克先生。」他说。
 
 ===Original===
 “You’ve got it at last.”
@@ -4260,17 +4260,17 @@ He continued to stare at me. Then a sudden flash of intelligence lit up his feat
 “I want to know,” I said distinctly, “what you’ve got to say for yourself after letting our affair with the professor become public property?”
 
 ===Chinese===
-“你总算想起来了。”
+「你总算想起来了。」
 
-“从养…养鸡场来的。”他接着说，带着一位盘问证人的皇家大律师终于摸到线索时的得意神气。
+「从养…养鸡场来的。」他接着说，带着一位盘问证人的皇家大律师终于摸到线索时的得意神气。
 
-“不错。”我说。
+「不错。」我说。
 
-“在山…山顶上。”他再接再厉，一锤定音。他伸出一只蒲扇大手。
+「在山…山顶上。」他再接再厉，一锤定音。他伸出一只蒲扇大手。
 
-“你…你好？”他咧嘴一笑，友好地问道。
+「你…你好？」他咧嘴一笑，友好地问道。
 
-“我想知道，”我一字一顿地说，“咱们跟教授的那档子事如今闹得尽人皆知，对此你还有什么好替自己辩白的？”
+「我想知道，」我一字一顿地说，「咱们跟教授的那档子事如今闹得尽人皆知，对此你还有什么好替自己辩白的？」
 
 ===Original===
 He paused awhile in thought.
@@ -4288,15 +4288,15 @@ He waved his hand, as who should say, “It’s a stiff job, but I’m going to 
 ===Chinese===
 他沉思了片刻。
 
-“亲爱的先生，”他终于开口，仿佛在口授一封信，“亲爱的先生，俺欠您一个——解——解——”
+「亲爱的先生，」他终于开口，仿佛在口授一封信，「亲爱的先生，俺欠您一个——解——解——」
 
-他挥了挥手，那意思是说：“这活儿棘手，可我横竖要干完它。”
+他挥了挥手，那意思是说：「这活儿棘手，可我横竖要干完它。」
 
-“——解…解释。”他说。
+「——解…解释。」他说。
 
-“你是欠我一个。”我冷冷地说。“我倒想听听。”
+「你是欠我一个。」我冷冷地说。「我倒想听听。」
 
-“亲爱的先生，您听俺说。”
+「亲爱的先生，您听俺说。」
 
 ===Original===
 “Go on, then.”
@@ -4312,15 +4312,15 @@ I did not deny it.
 He waved his hand.
 
 ===Chinese===
-“那就说吧。”
+「那就说吧。」
 
-“您来找俺。您说：‘霍克，霍克，老伙计，听俺说。你把这个老糊涂捅进水里去，’您说，‘俺就给你一张一镑的票子。’您就是这么跟俺说的。难道不是这么跟俺说的吗？”
+「您来找俺。您说：『霍克，霍克，老伙计，听俺说。你把这个老糊涂捅进水里去，』您说，『俺就给你一张一镑的票子。』您就是这么跟俺说的。难道不是这么跟俺说的吗？」
 
 我没有否认。
 
-“‘好…好吧，’俺对您说。‘成，’俺说。俺把那位老先生捅进了水里，俺就拿到了那一镑票子。”
+「『好…好吧，』俺对您说。『成，』俺说。俺把那位老先生捅进了水里，俺就拿到了那一镑票子。」
 
-“是啊，这一桩你倒看得牢。这些全是实话，可尽是题外话。咱们争的不是发生过什么。我想知道——这已是第三回了——是什么让你走了嘴？你怎么就不能缄口不言？”
+「是啊，这一桩你倒看得牢。这些全是实话，可尽是题外话。咱们争的不是发生过什么。我想知道——这已是第三回了——是什么让你走了嘴？你怎么就不能缄口不言？」
 
 他挥了挥手。
 
@@ -4338,7 +4338,7 @@ Now, all this, it seemed, Mr. Hawk would have borne cheerfully and patiently fo
 “I punched Tom Leigh,” observed Mr. Hawk parenthetically. “ ‘So,’ she said me, ‘you can go away, an’ I don’t want to see yeou again!’ ”
 
 ===Chinese===
-“亲爱的先生，”他答道，“是这么回事。您听俺说。”
+「亲爱的先生，」他答道，「是这么回事。您听俺说。」
 
 他讲出的原是一出悲剧。我听着听着，怒气便消退了。说到底，这家伙也怪不得太深。我觉得，换了我处在他的境地，也会照他那么办。这是命运的错，且是命运一家的错。
 
@@ -4346,9 +4346,9 @@ Now, all this, it seemed, Mr. Hawk would have borne cheerfully and patiently fo
 
 话说回来，据我看，这些霍克先生本可以看在我的份上愉快而耐心地忍受下去——或者无论如何，看在我给他的那张脆生生一镑钞票的份上。可是一道新因素掺进了这道难题，把它搅得万分棘手。那就是简·马斯普拉特小姐。
 
-“她跟俺说，”霍克先生凄然解释道，“‘哈利·霍克，’她说，‘你是个大笨蛋，俺才不嫁给自个儿一个人划船都叫人不放心的男人呢，何况还叫那个汤姆·利拿他编笑话！’”
+「她跟俺说，」霍克先生凄然解释道，「『哈里·霍克，』她说，『你是个大笨蛋，俺才不嫁给自个儿一个人划船都叫人不放心的男人呢，何况还叫那个汤姆·利拿他编笑话！』」
 
-“俺把汤姆·利揍了一顿。”霍克先生顺势插了一句。“‘所以，’她跟俺说，‘你可以走了，俺再也不想见你！’”
+「俺把汤姆·利揍了一顿。」霍克先生顺势插了一句。「『所以，』她跟俺说，『你可以走了，俺再也不想见你！』」
 
 ===Original===
 This heartless conduct on the part of Miss Muspratt had had the natural result of making him confess in self-defence; and she had written to the professor the same night.
@@ -4366,11 +4366,11 @@ I wandered on in quite a fervour of self-pity. I was in one of those moods when 
 ===Chinese===
 马斯普拉特小姐这片无情的行径，自然引得他为了自保而全盘招认；当天夜里，她就给教授写去了信。
 
-我原谅了霍克先生。我想他还没清醒到能听懂的地步，因为他毫无情绪流露。“这是命运，霍克，”我说，“纯纯粹粹是命运。冥冥中自有神明塑造我们的结局，任凭我们怎样粗凿乱刻；抱怨也无济于事。”
+我原谅了霍克先生。我想他还没清醒到能听懂的地步，因为他毫无情绪流露。「这是命运，霍克，」我说，「纯纯粹粹是命运。冥冥中自有神明塑造我们的结局，任凭我们怎样粗凿乱刻；抱怨也无济于事。」
 
-“是…是啊，”霍克先生把这句格言默嚼了半晌后说，“她也这么跟俺说，‘霍克，’她说——就是那个调调——‘你是个大笨蛋——’”
+「是…是啊，」霍克先生把这句格言默嚼了半晌后说，「她也这么跟俺说，『霍克，』她说——就是那个调调——『你是个大笨蛋——』」
 
-“这就对了，”我答道，“我完全明白。正如我所说，纯粹是命运。再见。”说罢我便离开了他。
+「这就对了，」我答道，「我完全明白。正如我所说，纯粹是命运。再见。」说罢我便离开了他。
 
 回去的路上，我遇见了教授和菲莉斯。他们打我身边走过，看都没看我一眼。
 
@@ -4388,7 +4388,7 @@ But I doubted it.
 ---
 
 ===Chinese===
-人在这种心绪之下，务必得寻些排遣。哈里·霍克先生那光辉的榜样吸引不了我。纵酒又会惹麻烦。我要的是工作。我要像个挖土工一样，整日在鸡群里卖苦力：它们打架时去拉架，下蛋时去收蛋，跑掉了就满山遍野去追，情势所需时，还得趁它们染上鸡喉炎，用松节油涂抹它们的喉咙。然后，晚饭之后，灯点亮了，厄克里奇太太一边看顾埃德温一边做针线，厄克里奇抽着雪茄、怂恿留声机去谋杀《咕哝的莫斯》，我便悄悄溜回卧室，写啊——写啊——*写*啊。一直写到手指麻木、双眼罢工方休。待时日流转，我说不定会渐渐觉得，这一切原是好事。一个人总得先历过烈火，才写得出他的杰作。我们在苦难中学得的，在歌中传授。秋千上失掉的，旋转木马上补回来。作为“人”的杰里米·加尼特，也许会沦为一副消沉绝望的残躯，灵魂里楔进一块纹丝不动的铁；然而作为“作家”的杰里米·加尼特，却该写出一部如此阴郁的小说，叫铁打的评论家潸然泪下，叫大众挤破门槛抢购，直到马迪图书馆的门前变成一片屠场。
+人在这种心绪之下，务必得寻些排遣。哈里·霍克先生那光辉的榜样吸引不了我。纵酒又会惹麻烦。我要的是工作。我要像个挖土工一样，整日在鸡群里卖苦力：它们打架时去拉架，下蛋时去收蛋，跑掉了就满山遍野去追，情势所需时，还得趁它们染上鸡喉瘟，用松节油涂抹它们的喉咙。然后，晚饭之后，灯点亮了，厄克里奇太太一边看顾埃德温一边做针线，厄克里奇抽着雪茄、怂恿留声机去谋杀《咕哝的莫斯》，我便悄悄溜回卧室，写啊——写啊——*写*啊。一直写到手指麻木、双眼罢工方休。待时日流转，我说不定会渐渐觉得，这一切原是好事。一个人总得先历过烈火，才写得出他的杰作。我们在苦难中学得的，在歌中传授。秋千上失掉的，旋转木马上补回来。作为「人」的杰里米·加尼特，也许会沦为一副消沉绝望的残躯，灵魂里楔进一块纹丝不动的铁；然而作为「作家」的杰里米·加尼特，却该写出一部如此阴郁的小说，叫铁打的评论家潸然泪下，叫大众挤破门槛抢购，直到马迪图书馆的门前变成一片屠场。
 
 这样，有朝一日我便可能觉得，这满腹愁苦实在是一桩福分——只是伪装得颇为到家。
 
@@ -4416,7 +4416,7 @@ Deprived of physical labour, with the exception of golf and bathing﻿—trivial
 
 我们的菜单上，也曾有过一线孤零零的花色。有位编辑寄来一张支票，酬我一组诗。我们兑了那张支票，倾巢而出，成群结队地把钱花遍全城。我们买了一条羊腿、一根口条、沙丁鱼、菠萝块、罐头肉酱，还有许多别的高贵物事，美美地大宴了一场。比尔太太端着大盘进来，脸上挂着一抹初具轮廓的微笑——那是她在这段艰难时世里头一回展颜——又郑重其事地把盖子一揭。
 
-“谢天谢地！”厄克里奇说着，动手切肉。
+「谢天谢地！」厄克里奇说着，动手切肉。
 
 这是我头一回听他念谢饭祷告。倘若说有哪个场合当得起这等破例，那便是这一回了。
 
@@ -4458,13 +4458,13 @@ But now the desire to visit that little clearing again drove me from my room. In
 His instructions include digging with a hoe and a shovel also, but I could omit that. The sun and the wind were what I needed.
 
 ===Chinese===
-> “不久你就会发现，太阳和风
+> 「不久你就会发现，太阳和风
 
  还有园中的魔灵，
 
  都卸下那驼峰，骆驼似的驼峰，
 
- 那乌青斑驳的驼峰。”
+ 那乌青斑驳的驼峰。」
 
 他的方子上还有拿锄头铁锹挖土这一条，不过我可以略去。我需要的，正是太阳和风。
 
@@ -4766,7 +4766,7 @@ I got up.
 
 「您的行为恶劣透了。」她说。
 
-「我玩了一场冒险的赌局，输了。现在我认罚。运气好我本该赢的。我没交上好运，我也不抱怨。但我感激您容我解释。我不愿意您继续以为我拿朋友开实际的玩笑。我要说的就是这些了。承蒙垂听。再见，德里克小姐。」
+「我玩了一场冒险的赌局，输了。现在我认罚。运气好我本该赢的。我没交上好运，我也不抱怨。但我感激您容我解释。我不愿意您继续以为我拿朋友开恶作剧。我要说的就是这些了。承蒙垂听。再见，德里克小姐。」
 
 我站起来。
 
@@ -5212,7 +5212,7 @@ I started.
 
 「谁不会呢？」我说。
 
-「因为，你瞧，诺拉从来不一样。她那么多时间都在外头做客，她同比不上我懂他。她也会努力对他好，可她不像我那样了解他。何况她就要出嫁了，往后陪他的日子更少。」
+「因为，你瞧，诺拉从来不一样。她那么多时间都在外头做客，她同父亲彼此远不如我和他那样默契。她也会努力对他好，可她不像我那样了解他。何况她就要出嫁了，往后陪他的日子更少。」
 
 「可是，听我说，」我道，「这就荒唐了。你说你父亲从此再见不得你，等等等等，要是你嫁了我。为什么？没道理。我又不是什么社会弃儿。在那家伙霍克把我这么一出卖之前，咱们本来是至交。」
 
@@ -5386,7 +5386,7 @@ I stared at him blankly. It was not much good, as he could not see my face, but 
 
 「老头子不肯点头？」
 
-「怕是不肯。我还没开口问，可形势对他不利。」
+「怕是不肯。我还没开口问，可胜算渺茫。」
 
 「可为什么？你有什么毛病？你是条顶好的汉子，筋骨齐全；再说你不是告诉过我，你一结婚就能继承挺可观的一笔钱？」
 
@@ -5500,7 +5500,7 @@ Ukridge tapped me impressively on the shoulder.
 
 ===Chinese===
 
-「哦，那天正逢我的长礼服日。我原是去见一位先生、商量给他儿子当家庭教师的事，而托上天仁慈的安排，同我寄宿在一处的恰有位同我身量相仿、有件长礼服的老兄，他就把它借给我了。至少，算不上正儿八经借，可我知道他搁在哪儿，而他又恰好外出。我那副仪表无一处可挑剔。十足一位年轻公爵，小老弟，我向你担保，连最后一颗纽扣都在。『请问利肯霍尔夫人在府上么？』我问。『不在，』女仆说，『本宅没有这位太太。这里是利肯霍尔夫人的家。』你瞧，我头一步就走了运，两个名字有几分相像。反正我不记得怎么着就叫女仆引了进去，而一旦进了门，你放心，我可着劲儿地神侃。滔滔不绝地解释如何被指错了路、如何走错了门。告辞了，过几天再来拜访。渐渐钻营进去。按期登门。侦察她们的行踪，她们上哪家戏院我上哪家，鞠躬如仪，终于赶在米莉她姨妈弄明白出了什么事、我是什么人、我想干什么，以及其他一切之前，把米莉弄到了手。」
+「哦，那天正逢我的长礼服日。我原是去见一位先生、商量给他儿子当家庭教师的事，而托上天仁慈的安排，同我寄宿在一处的恰有位同我身量相仿、有件长礼服的老兄，他就把它借给我了。至少，算不上正儿八经借，可我知道他搁在哪儿，而他又恰好外出。我那副仪表无一处可挑剔。十足一位年轻公爵，小老弟，我向你担保，连最后一颗纽扣都在。『请问利肯霍尔夫人在府上么？』我问。『不在，』女仆说，『本宅没有这位太太。这里是莱肯希思夫人的家。』你瞧，我头一步就走了运，两个名字有几分相像。反正我不记得怎么着就叫女仆引了进去，而一旦进了门，你放心，我可着劲儿地神侃。滔滔不绝地解释如何被指错了路、如何走错了门。告辞了，过几天再来拜访。渐渐钻营进去。按期登门。侦察她们的行踪，她们上哪家戏院我上哪家，鞠躬如仪，终于赶在米莉她姨妈弄明白出了什么事、我是什么人、我想干什么，以及其他一切之前，把米莉弄到了手。」
 
 「那么，教训何在？」
 
@@ -5556,7 +5556,7 @@ His face was turned in the opposite direction when we came up with him. He was f
 
 第二个错——这一条几乎立刻就得到了证实——是把厄克里奇带了去。其实谈不上我带他，倒不如说是甩他不掉。第二天早晨七点三刻，他在屋外碎石道上同我碰头，身上一件晦暗的雨衣，敞开一晃，露出里面一条紫色泳裤。我承认，我的心往下一沉。不幸的是，我劝他别陪同前往的一切努力，都被他归因于一种情有可原的紧张——用他的话说，怯场了。
 
-“振作点，小老弟！”他打气似的吼道，“这我早料到了。冥冥中似有什么告诉我，事到临头你准会泄气。有你老马这样的汉子在身边，你运气真是好极了。哼，你要是孤身一人，半句整话也说不出口，只会干瞪着人家，嗷嗷干嚎。可有我跟着你呢，小老弟，我跟着你呢。你的话头一断，只管指望我给它续上。”
+「振作点，小老弟！」他打气似的吼道，「这我早料到了。冥冥中似有什么告诉我，事到临头你准会泄气。老马，有我这样的汉子在你身边，你运气真是好极了。哼，你要是孤身一人，半句整话也说不出口，只会干瞪着人家，嗷嗷干嚎。可有我跟着你呢，小老弟，我跟着你呢。你的话头一断，只管指望我给它续上。」
 
 于是事情便成了这样：到了科布防波堤，远远望见教授那颗灰白的脑袋在水面起伏，我们纵身入水，朝他疾游过去。
 
@@ -5578,11 +5578,11 @@ He expelled the last remnant of water from his mouth with a wrathful splutter, a
 
 他怒气冲冲地喷溅着，吐出口中最后一点残水，用手背抹了抹眼睛。迎上他的目光时，我承认心里微微发怵。厄克里奇在后方像头大海豹似的识趣地扑腾，这一景象也没能减轻我的不安。厄克里奇至今一言未发。他入水时姿势拍得极平，我想他那口气还没缓回来。他那副神气，是打算先适应了环境，再放心开口的人。
 
-“这水温宜人极了。”我说。
+「这水温宜人极了。」我说。
 
-“哦，是你！”教授说；他这口气热络不热络，我骗不了自己。厄克里奇在近海处大声喷了个响鼻。教授猛地转身，仿佛急于一睹这海洋奇观；他发出的那声恼怒的咕噜表明，他对厄克里奇也无好感。我自己对厄克里奇也无好感。我巴不得他没来。厄克里奇一入水，便有失体统。我觉得他坏了我的事。
+「哦，是你！」教授说；他这口气热络不热络，我骗不了自己。厄克里奇在近海处大声喷了个响鼻。教授猛地转身，仿佛急于一睹这海洋奇观；他发出的那声恼怒的咕噜表明，他对厄克里奇也无好感。我自己对厄克里奇也无好感。我巴不得他没来。厄克里奇一入水，便有失体统。我觉得他坏了我的事。
 
-“您今早游得真是漂亮。”我锲而不舍地续道，深谙一钱奉承抵得上一磅雄辩的道理。“倘若，”我又补一句，“您容我直言的话。”
+「您今早游得真是漂亮。」我锲而不舍地续道，深谙一钱奉承抵得上一磅雄辩的道理。「倘若，」我又补一句，「您容我直言的话。」
 
 ===Original===
 “I will not!” he snapped. “I﻿—” here a small wave, noticing that his mouth was open, stepped in. “I wish,” he resumed warmly, “as I said in me letter, to have nothing to do with you. I consider that ye’ve behaved in a manner that can only be described as abominable, and I will thank you to leave me alone.”
@@ -5596,15 +5596,15 @@ He expelled the last remnant of water from his mouth with a wrathful splutter, a
 “Go to the devil!” said the professor. “I wish to have nothing to do with either of you. I should be glad if you would cease this persecution. Persecution, sir!”
 
 ===Chinese===
-“不容！”他厉声道。“俺——”话音未落，一个小浪见他的嘴张着，便进去了。“俺希望，”他热烈地续道，“正像俺信里说的，同您一刀两断。俺认为您的行径，只能用恶劣透顶来形容，请您行行好，离俺远点。”
+「不容！」他厉声道。「我——」话音未落，一个小浪见他的嘴张着，便进去了。「我希望，」他热烈地续道，「正像我信里说的，同您一刀两断。我认为您的行径，只能用恶劣透顶来形容，请您行行好，离我远点。」
 
-“可是请容我——”
+「可是请容我——」
 
-“俺不会容您，先生。俺什么都容不得您。俺已经成了全镇的笑柄、笑料，先生，这还不够吗？俺只想安安静静游个泳，您还要这般追赶？”
+「我不会容您，先生。我什么都容不得您。我已经成了全镇的笑柄、笑料，先生，这还不够吗？我只想安安静静游个泳，您还要这般追赶？」
 
-“行了，老弟，老弟，”厄克里奇把一只大手搭上他的肩膀，“这话可就重了！讲点道理！想好了再开口。您哪里知道……”
+「行了，老弟，老弟，」厄克里奇把一只大手搭上他的肩膀，「这话可就重了！讲点道理！想好了再开口。您哪里知道……」
 
-“见鬼去吧！”教授说，“俺跟你们俩哪一个都两不相干。你们若肯停止这场迫害，俺感激不尽。迫害，先生！”
+「见鬼去吧！」教授说，「我跟你们俩哪一个都两不相干。你们若肯停止这场迫害，我感激不尽。迫害，先生！」
 
 ===Original===
 His remarks, which I have placed on paper as if they were continuous and uninterrupted, were punctuated in reality by a series of gasps and puffings, as he received and ejected the successors of the wave he had swallowed at the beginning of our little chat. The art of conducting conversation while in the water is not given to every swimmer. This he seemed to realise, for, as if to close the interview, he proceeded to make his way as quickly as he could to the shore. Unfortunately, his first dash brought him squarely up against Ukridge, who, not having expected the collision, clutched wildly at him and took him below the surface again. They came up a moment later on the worst terms.
@@ -5620,13 +5620,13 @@ His remarks, which I have placed on paper as if they were continuous and uninter
 ===Chinese===
 他这些话，我在纸上写得仿佛一气呵成、绝无中断，实际上却让一阵阵喘息与喷气打着标点——他刚把开场那口浪吞下去，又接连收进吐出它的后继者们。在水里同时进行谈话的艺术，并非人人皆能。他似乎也明白这一点，因为像是要结束会晤似的，他开始竭尽全力往岸边游。不幸，他头一个冲刺便正正撞上厄克里奇；后者没提防这场相撞，慌乱中一把死抱住他，又把他按到了水面之下。片刻后两人浮上来时，关系已坏到了极点。
 
-“您是想淹死俺吗，先生？”教授喝道。
+「您是想淹死我吗，先生？」教授喝道。
 
-“我亲爱的老马，”厄克里奇委屈地说，“这可有点冤。您也该看看自己往哪儿游。”
+「我亲爱的老马，」厄克里奇委屈地说，「这可有点冤。您也该看看自己往哪儿游。」
 
-“是您抱住了俺！”
+「是您抱住了我！」
 
-“您杀了我个措手不及，老弟。请打消您在打水球的错觉。”
+「您杀了我个措手不及，老弟。请打消您在打水球的错觉。」
 
 ===Original===
 “But, professor,” I said, joining the group and treading water, “one moment.”
@@ -5640,15 +5640,15 @@ I was growing annoyed with the man. I could have ducked him, but for the reflect
 “But he has lots to say to you,” said Ukridge. “Now’s the time, old horse,” he added encouragingly to me. “Spill the news!”
 
 ===Chinese===
-“可是，教授，”我加入这堆人，踩着水说，“请稍等片刻。”
+「可是，教授，」我加入这堆人，踩着水说，「请稍等片刻。」
 
 我对这个人渐渐光火。我本可以把他按到水里涮一涮，只是转念一想：这样做，恐怕无助于增进我求得他准婚的前景。
 
-“可是，教授，”我说，“稍等片刻。”
+「可是，教授，」我说，「稍等片刻。」
 
-“走开，先生！俺跟您无话可说。”
+「走开，先生！我跟您无话可说。」
 
-“可他跟您有的是话说，”厄克里奇道，“正是时候，老马，”他又给我打气，“把好消息抖出来！”
+「可他跟您有的是话说，」厄克里奇道，「正是时候，老马，」他又给我打气，「把好消息抖出来！」
 
 ===Original===
 Without preamble I gave out the text of my address.
@@ -5664,13 +5664,13 @@ The professor went under as if he had been seized with cramp. It was a little tr
 ===Chinese===
 我开门见山，端出了我演讲的正文。
 
-“我爱您的女儿菲莉斯，德里克先生。她也爱我。实际上，我们已经订了婚。”
+「我爱您的女儿菲莉斯，德里克先生。她也爱我。实际上，我们已经订了婚。」
 
-“措辞妙极了，小老弟。”厄克里奇赞许道。
+「措辞妙极了，小老弟。」厄克里奇赞许道。
 
 教授沉了下去，仿佛突然抽了筋。同人讲理，而这个人你又没把握担保他哪一刻不待在水下，未免有点折磨人。这容易折损雄辩的流畅。再精彩的论证，听众讲到一半突然没影了，也是白搭。
 
-“咬住不放，老马，”厄克里奇说，“我看你要马到成功了。”
+「咬住不放，老马，」厄克里奇说，「我看你要马到成功了。」
 
 ===Original===
 I stuck to it.
@@ -5686,11 +5686,11 @@ My reply was more gentlemanly, more courteous, on a higher plane altogether.
 ===Chinese===
 我咬住了不放。
 
-“德里克先生，”等他的头冒出来，我说，“您自然是大吃一惊。”
+「德里克先生，」等他的头冒出来，我说，「您自然是大吃一惊。」
 
-“换谁都得惊，”厄克里奇说，“我们不怪您。”他宽宏大量地补了一句。
+「换谁都得惊，」厄克里奇说，「我们不怪您。」他宽宏大量地补了一句。
 
-“你——你——你——”大剂量的水非但没给教授降温，反而似乎叫他愈烧愈旺。“你这无法无天的恶棍！”
+「你——你——你——」大剂量的水非但没给教授降温，反而似乎叫他愈烧愈旺。「你这无法无天的恶棍！」
 
 我的回话则更有君子之风，更加谦恭有礼，格调整体高出一筹。
 
@@ -5706,15 +5706,15 @@ From his remarks I gathered that we could not. I continued. I was under the unfo
 “I learned last night that she loved me. But she will not marry me without your consent. Stretch your arms out straight from the shoulders and fill your lungs well and you can’t sink. So I have come this morning to ask for your consent.”
 
 ===Chinese===
-我动听地说：“过去的，咱们就不能让它过去吗？”
+我动听地说：「过去的，咱们就不能让它过去吗？」
 
 从他的话里我听出：不能。我继续讲。我不幸不得不压缩讲稿。没法像指望的那样纵情挥洒，因为时间是重要考量。照他眼下这个灌水速率，要不了多久，教授就不可避免要泡胀沉底了。
 
-“我自初见令嫒，”我语速飞快地说，“便一往情深……”
+「我自初见令嫒，」我语速飞快地说，「便一往情深……」
 
-“而且他是条顶好的汉子，”厄克里奇插话道，“拔尖的那种。我认识他多年了。您会喜欢他的。”
+「而且他是条顶好的汉子，」厄克里奇插话道，「拔尖的那种。我认识他多年了。您会喜欢他的。」
 
-“我昨夜得知她也爱我。但没有您的应允，她不肯嫁我。把双臂从肩头平直伸出，吸满两肺，您就沉不下去。所以我今早前来，求您应允。”
+「我昨夜得知她也爱我。但没有您的应允，她不肯嫁我。把双臂从肩头平直伸出，吸满两肺，您就沉不下去。所以我今早前来，求您应允。」
 
 ===Original===
 “Give it!” advised Ukridge. “Couldn’t do better. A very sound fellow. Pots of money, too. At least he will have when he marries.”
@@ -5728,13 +5728,13 @@ From his remarks I gathered that we could not. I continued. I was under the unfo
 He reappeared some few feet to the left. I swam up, and resumed.
 
 ===Chinese===
-“答应了吧！”厄克里奇进言道，“再好不过了。一个非常靠谱的汉子。钱也多得是。至少他一结婚就有了。”
+「答应了吧！」厄克里奇进言道，「再好不过了。一个非常靠谱的汉子。钱也多得是。至少他一结婚就有了。」
 
-“我知道近来我们处得不睦。千万老天在上，别开口说话，不然要沉的。错处，”我宽宏地说，“在我……”
+「我知道近来我们处得不睦。千万老天在上，别开口说话，不然要沉的。错处，」我宽宏地说，「在我……」
 
-“说得好。”厄克里奇说。
+「说得好。」厄克里奇说。
 
-“可等您听完我的解释，我确信您会原谅我。瞧，我说什么来着。”
+「可等您听完我的解释，我确信您会原谅我。瞧，我说什么来着。」
 
 他在左边几英尺外重新露头。我游过去，接着讲。
 
@@ -5750,15 +5750,15 @@ He reappeared some few feet to the left. I swam up, and resumed.
 “You see what a fix I was in, don’t you? Keep your arms well out. I thought for hours and hours, to try and find some means of bringing about a reconciliation. You wouldn’t believe how hard I thought.”
 
 ===Chinese===
-“那日小宴之后，您拂袖而去——”
+「那日小宴之后，您拂袖而去——」
 
-“改天夜里请再来，”厄克里奇热忱地说，“路过就好，随时光临。”
+「改天夜里请再来，」厄克里奇热忱地说，「路过就好，随时光临。」
 
-“……您可把我置于十分难堪的境地了。我爱令嫒爱得神魂颠倒，而只要您还抱着拂袖而去时的心绪，我就休想寻到机会向她吐露心迹。”
+「……您可把我置于十分难堪的境地了。我爱令嫒爱得神魂颠倒，而只要您还抱着拂袖而去时的心绪，我就休想寻到机会向她吐露心迹。」
 
-“吐露心迹，用得好，”厄克里奇赞许道，“干净利落。”
+「吐露心迹，用得好，」厄克里奇赞许道，「干净利落。」
 
-“您明白我处境多尴尬，对不对？两臂尽管摊开。我左思右想了许多个钟头，想找出一条重修旧好的路子。我费的那番脑子，您都不会信。”
+「您明白我处境多尴尬，对不对？两臂尽管摊开。我左思右想了许多个钟头，想找出一条重修旧好的路子。我费的那番脑子，您都不会信。」
 
 ===Original===
 “Got as thin as a corkscrew,” said Ukridge.
@@ -5772,13 +5772,13 @@ He reappeared some few feet to the left. I swam up, and resumed.
 Here I paused, and he seized the opportunity to curse me﻿—briefly, with a wary eye on an incoming wavelet.
 
 ===Chinese===
-“人都想瘦成了一根开瓶钻。”厄克里奇说。
+「人都想瘦成了一根开瓶钻。」厄克里奇说。
 
-“末了，一天早晨我在科布防波堤上，望见您在垂钓，忽然灵光一闪……”
+「末了，一天早晨我在科布防波堤上，望见您在垂钓，忽然灵光一闪……」
 
-“那种滋味您是懂的。”厄克里奇说。
+「那种滋味您是懂的。」厄克里奇说。
 
-“……灵光一闪：最好的法子，莫过于安排一场小小的翻船事故。我满有把握，准能把您救起来。”
+「……灵光一闪：最好的法子，莫过于安排一场小小的翻船事故。我满有把握，准能把您救起来。」
 
 讲到这里我停了停，他抓住机会咒骂了我一顿——简短有力，还提防地瞟着一记涌来的小浪。
 
@@ -5794,15 +5794,15 @@ He managed to slip past me, and made for the shore.
 “Look at the thing from the standpoint of a philosopher, old horse,” urged Ukridge, splashing after him. “The fact that the rescue was arranged oughtn’t to matter. I mean to say, you didn’t know it at the time, so, relatively, it was not, and you were genuinely saved from a watery grave and all that sort of thing.”
 
 ===Chinese===
-“若不是上天的安排深不可测——它有个癖好，专爱把一切都掀翻——本来万事大吉。实际上，在您察觉之前，一切本已大吉。”
+「若不是上天的安排深不可测——它有个癖好，专爱把一切都掀翻——本来万事大吉。实际上，在您察觉之前，一切本已大吉。」
 
-“向来如此，”厄克里奇怃然道，“向来如此。”
+「向来如此，」厄克里奇怃然道，「向来如此。」
 
-“你这小恶棍！”
+「你这小恶棍！」
 
 他从我身边挣脱滑过，直奔岸去。
 
-“从哲学家的角度看看这事，老马，”厄克里奇一路泼着水追劝，“救援是预先安排的，这一节无关宏旨。我是说，您当时并不知道，所以，相对而言，它就不算数；您可是货真价实地被人从水坟里救了出来，如此等等。”
+「从哲学家的角度看看这事，老马，」厄克里奇一路泼着水追劝，「救援是预先安排的，这一节无关宏旨。我是说，您当时并不知道，所以，相对而言，它就不算数；您可是货真价实地被人从水坟里救了出来，如此等等。」
 
 ===Original===
 I had not imagined Ukridge capable of such an excursion into metaphysics. I saw the truth of his line of argument so clearly that it seemed to me impossible for anyone else to get confused over it. I had certainly pulled the professor out of the water, and the fact that I had first caused him to be pushed in had nothing to do with the case. Either a man is a gallant rescuer or he is not a gallant rescuer. There is no middle course. I had saved his life﻿—for he would certainly have drowned if left to himself﻿—and I was entitled to his gratitude. That was all there was to be said about it.
@@ -5820,11 +5820,11 @@ He stamped angrily, and his bare foot came down on a small, sharp pebble. With a
 
 这些道理，厄克里奇和我一边游，一边竭力阐明白。可是，不知是他吞下的海水钝化了教授平日敏锐的智力，还是我们陈述案情的功力太弱，事实是：他踏上沙滩时，依然是个未被说服的人。
 
-“那么可否认为，”我说，“您的反对已经撤销？您应允了？”
+「那么可否认为，」我说，「您的反对已经撤销？您应允了？」
 
 他怒冲冲一跺脚，光脚板正踩上一颗小而尖的卵石。他短短惊呼一声，一手攥住脚，单腿蹦上了海滩。蹦跳之间，他发布了最后通牒。做父亲的用这般姿势打发求婚者，有案可稽的，恐怕仅此一例。
 
-“您不可以！”他嚷道，“您什么都不可以认为。俺的反对从未这般斩钉截铁。您把俺扣在水里，先生，扣得俺都发青了，先生，冻得发青，就为听俺此生所闻最荒唐、最放肆的浑话。”
+「您不可以！」他嚷道，「您什么都不可以认为。我的反对从未这般斩钉截铁。您把我扣在水里，先生，扣得我都发青了，先生，冻得发青，就为听我此生所闻最荒唐、最放肆的浑话。」
 
 ===Original===
 This was unjust. If he had listened attentively from the first and avoided interruptions and had not behaved like a submarine we should have got through the business in half the time.
@@ -5842,11 +5842,11 @@ I said so.
 
 我如此说了。
 
-“别跟俺说话，先生，”他答道，一瘸一拐走向更衣帐篷，“俺不听您的。俺跟您两不相干。俺认为您放肆无礼，先生。”
+「别跟我说话，先生，」他答道，一瘸一拐走向更衣帐篷，「我不听您的。我跟您两不相干。我认为您放肆无礼，先生。」
 
-“我向您担保，那绝非有意。”
+「我向您担保，那绝非有意。」
 
-“咄！”他说——这一声奇绝的单音节从人类口中吐出，是我此生所闻的头一遭，也是末一遭。说罢他便隐入帐篷，踪影全无。
+「咄！」他说——这一声奇绝的单音节从人类口中吐出，是我此生所闻的头一遭，也是末一遭。说罢他便隐入帐篷，踪影全无。
 
 ===Original===
 “Laddie,” said Ukridge solemnly, “do you know what I think?”
@@ -5856,11 +5856,11 @@ I said so.
 “You haven’t clicked, old horse!” said Ukridge.
 
 ===Chinese===
-“小老弟，”厄克里奇郑重地说，“你可知道我在想什么？”
+「小老弟，」厄克里奇郑重地说，「你可知道我在想什么？」
 
-“想什么？”
+「想什么？」
 
-“你没戏了，老马！”厄克里奇说。
+「你没戏了，老马！」厄克里奇说。
 
 ## XX Scientific Golf / 二十 科学高尔夫
 
@@ -6094,7 +6094,7 @@ I putted carefully to the very mouth of the hole.
 
 「我亲爱的小伙子——」他开了腔；又猛地煞住，颇有些狼狈。当我们一路把球打上球道、送上果岭，沉默重新笼罩了我们。
 
-他四杆上果岭。我三杆上。第六杆把他打出了局。
+他四杆上果岭。我三杆上。他第六杆才把球打进洞。
 
 我小心地推杆，推到洞口。
 
@@ -6310,7 +6310,7 @@ The Hired Retainer appeared, calm and imperturbable as ever.
 
 「到底为什么不做？」
 
-「俺压根儿没瞧见他们，先生。他们走了之后，俺才咂摸出他们走了。俺顺着『网与鲭鱼』酒馆那头遛弯儿，碰上个海岸警卫队的。『哦，』他说，『你们这是搬家？』『谁搬家？』俺跟他说。『喏，』他跟俺说，『俺瞧见你家厄克里奇先生带着他老婆子，上了三点钟去阿克斯明斯特的火车。俺寻思你们全伙儿都搬呢。』『嚯，』俺说，『嚯，』心里直犯嘀咕，接着走俺的。等俺回去，俺问老婆子瞧见他们打箱子里没有，她说，没，她说，她压根儿不知道他们打过什么箱子。可不嘛，他们真没打，加尼特先生，您哪。」
+「俺压根儿没瞧见他们，先生。他们走了之后，俺才咂摸出他们走了。俺顺着『网与鲭鱼』酒馆那头遛弯儿，碰上个海岸警卫队的。『哦，』他说，『你们这是搬家？』『谁搬家？』俺跟他说。『喏，』他跟俺说，『俺瞧见你家厄克里奇先生带着他老婆子，上了三点钟去阿克斯明斯特的火车。俺寻思你们全伙儿都搬呢。』『嚯，』俺说，『嚯，』心里直犯嘀咕，接着走俺的。等俺回去，俺问老婆子瞧见他们打箱子没有，她说，没，她说，她压根儿不知道他们打过什么箱子。可不嘛，他们真没打，加尼特先生，您哪。」
 
 「什么！没打包！」
 
@@ -6618,7 +6618,7 @@ Other voices chimed in.
 
 别的嗓音也来凑热闹。
 
-「你打了他，查理。说呀。你打了他。」
+「打他，查理。上啊。打他。」
 
 「咱们要告到官府。」
 
@@ -6736,7 +6736,7 @@ At last, in a lull, I managed to catch the Hired Retainer by the arm, as he drew
 
 ===Chinese===
 
-好容易在一间歇里，趁他从最新一位牺牲品的横陈之躯旁退开，我一把攥住受雇忠仆的胳膊。「收手，比尔，」我气急败坏地低声道，「收手。你把人都打跑了，这群人咱们就永远没法对付。进屋去，我同他们讲话的时候，你在里头待着。」
+好容易在一个间歇里，趁他从最新一位牺牲品的横陈之躯旁退开，我一把攥住受雇忠仆的胳膊。「收手，比尔，」我气急败坏地低声道，「收手。你把人都打跑了，这群人咱们就永远没法对付。进屋去，我同他们讲话的时候，你在里头待着。」
 
 「加尼特先生，您哪，」他说，眼里的战火渐渐熄灭，「这事憋屈。憋屈得狠。俺自从兵役期满以来，就没打过一场——够格叫打架的架。俺没真打他们，加尼特先生，您哪，没下死手，真没有。头里那一个，他使阴招，趁俺没瞧见就动的手。他们可不能说是俺挑的头。」
 
@@ -7026,7 +7026,7 @@ Filled with whisky and viciousness, he proposed that the company should sack the
 
 这会儿人人兴致极佳。唯独两个不满分子：比尔，他的心明摆着在为糟蹋上好苏格兰威士忌滴血；还有那位穿礼服的青年，脸依旧煞白。
 
-我正望着这伙狂欢者，暗自庆贺自己下了一着战略妙手，那个恶魔查理——想必他的败绩仍在心里作痛——提了一条建议。从他的观点看，一条及时而巧妙建议。
+我正望着这伙狂欢者，暗自庆贺自己下了一着战略妙手，那个恶魔查理——想必他的败绩仍在心里作痛——提了一条建议。从他的观点看，一条及时而巧妙的建议。
 
 威士忌和恶气灌满了肚皮，他提议把这地方洗劫一空。
 
@@ -7114,13 +7114,13 @@ A yell of welcome drowned the tumult of the looters.
 ===Chinese===
 一声欢呼的呐喊，压过了劫掠者们的喧嚣。
 
-“是你吗，加尼老马？出什么事了？怎么回事？大家都疯了不成？鸡场里那群天杀的恶棍是谁？他们在干什么？出了什么事？”
+「是你吗，加尼老马？出什么事了？怎么回事？大家都疯了不成？鸡场里那群天杀的恶棍是谁？他们在干什么？出了什么事？」
 
-“我刚才正招待着你的债主们开一个小会，”我说，“现在轮到他们自娱自乐了。”
+「我刚才正招待着你的债主们开一个小会，」我说，「现在轮到他们自娱自乐了。」
 
-“可你干吗由着他们胡来？”
+「可你干吗由着他们胡来？」
 
-“寡不敌众，为之奈何？”
+「寡不敌众，为之奈何？」
 
 ===Original===
 “Well, ’pon my Sam,” moaned Ukridge, as, her sardonic calm laid aside, that sinister hen which we called Aunt Elizabeth flashed past us pursued by the whiskered criminal, “it’s a little hard! I can’t go away for a day﻿—”
@@ -7134,15 +7134,15 @@ A yell of welcome drowned the tumult of the looters.
 “The one I left on the dining-room table.”
 
 ===Chinese===
-“唉，我向上天起誓，”厄克里奇哀叹道。恰在此时，那只被我们唤作伊丽莎白姨妈的阴险母鸡，撇开它一惯的讥诮安详，被那个蓄络腮胡的罪犯追着，从我们面前一闪而过。“这可有点儿难受！我才离开一天——”
+「唉，我向上天起誓，」厄克里奇哀叹道。恰在此时，那只被我们唤作伊丽莎白姨妈的阴险母鸡，撇开它一贯的讥诮安详，被那个蓄络腮胡的罪犯追着，从我们面前一闪而过。「这可有点儿难受！我才离开一天——」
 
-“你当然是不能！这话不假。你不能一声不吭就一走了之——”
+「你当然是不能！这话不假。你不能一声不吭就一走了之——」
 
-“一声不吭？你这是什么话？加尼老兄，定定神。你太激动了。你莫不是要告诉我，你没见到我的便条？”
+「一声不吭？你这是什么话？加尼老兄，定定神。你太激动了。你莫不是要告诉我，你没见到我的便条？」
 
-“什么便条？”
+「什么便条？」
 
-“我留在饭厅桌上的那张。”
+「我留在饭厅桌上的那张。」
 
 ===Original===
 “There was no note there.”
@@ -7156,15 +7156,15 @@ I was reminded of the scene that had taken place on the first day of our visit.
 “Why, damme, here it is!” he said in amazement.
 
 ===Chinese===
-“桌上可没有便条。”
+「桌上可没有便条。」
 
-“什么！”
+「什么！」
 
 我想起我们到访头一天发生过的一幕。
 
-“摸摸你的口袋。”我说。
+「摸摸你的口袋。」我说。
 
-“咦，怪了，它在这儿呢！”他惊讶地说。
+「咦，怪了，它在这儿呢！」他惊讶地说。
 
 ===Original===
 “Of course. Where did you expect it would be? Was it important?”
@@ -7178,15 +7178,15 @@ I was reminded of the scene that had taken place on the first day of our visit.
 “That’s good about worrying. You’re a thoughtful chap, Ukridge.”
 
 ===Chinese===
-“可不。你还指望它在哪儿？要紧吗？”
+「可不。你还指望它在哪儿？要紧吗？」
 
-“怎么不要紧，它把一切都说明白了。”
+「怎么不要紧，它把一切都说明白了。」
 
-“那么，”我说，“劳驾让我拜读一下吧。那样的便条，想必值得一读。”
+「那么，」我说，「劳驾让我拜读一下吧。那样的便条，想必值得一读。」
 
-“它让你稳坐钓鱼台，别为我们出门操心——”
+「它让你稳坐钓鱼台，别为我们出门操心——」
 
-“这声操心说得好。你真是个体贴人的人，厄克里奇。”
+「这声操心说得好。你真是个体贴人的人，厄克里奇。」
 
 ===Original===
 “﻿—because we should be back immediately.”
@@ -7200,15 +7200,15 @@ I was reminded of the scene that had taken place on the first day of our visit.
 “You remember Aunt Elizabeth? The old girl who wrote that letter.”
 
 ===Chinese===
-“——因为我们立刻就回来。”
+「——因为我们立刻就回来。」
 
-“那是什么风把你们吹进城去了？”
+「那是什么风把你们吹进城去了？」
 
-“嗨，我们去找米莉的伊丽莎白姨妈敲竹杠去了。”
+「嗨，我们去找米莉的伊丽莎白姨妈敲竹杠去了。」
 
-“哦！”我说，一道光照亮了我懵懂的黑暗。
+「哦！」我说，一道光照亮了我懵懂的黑暗。
 
-“你还记得伊丽莎白姨妈吧？写那封信的老太太。”
+「你还记得伊丽莎白姨妈吧？写那封信的老太太。」
 
 ===Original===
 “I know. She called you a gaby.”
@@ -7222,15 +7222,15 @@ I was reminded of the scene that had taken place on the first day of our visit.
 “Bless her for that!”
 
 ===Chinese===
-“记得。她管你叫傻小子。”
+「记得。她管你叫傻瓜。」
 
-“还叫你老糊涂。”
+「还叫我咕芬。」
 
-“不错。我记得当时就想，这位老太太精明识人，勾勒人物性格的天才着实了得。这么说，你们找她敲竹杠去了？”
+「不错。我记得当时就想，这位老太太精明识人，勾勒人物性格的天才着实了得。这么说，你们找她敲竹杠去了？」
 
-“正是。我们非得再弄点钱。于是我自然想到了她。伊丽莎白姨妈算不上我的崇拜者——”
+「正是。我们非得再弄点钱。于是我自然想到了她。伊丽莎白姨妈算不上我的崇拜者——」
 
-“这一点要为她祝福！”
+「这一点要为她祝福！」
 
 ===Original===
 “﻿—but she’s very fond of Millie, and would do anything if she’s allowed to chuck about a few home-truths before doing it. So we went off together, looked her up at her house, stated our case, and collected the stuff. Millie and I shared the work. She did the asking, while I inquired after the rheumatism. She mentioned the figure that would clear us; I patted the dog. Little beast! Got after me when I wasn’t looking and chewed my ankle!”
@@ -7244,15 +7244,15 @@ I was reminded of the scene that had taken place on the first day of our visit.
 “Twice. And a guffin three times.”
 
 ===Chinese===
-“——可她疼米莉疼得紧，只要允许她先把几句逆耳忠言劈头盖脸扔出来，让她干什么都行。于是我们双双出动，到她府上拜望，陈明来意，把货款收齐了。米莉跟我分工合作。她管开口要钱，我管问候风湿。她报出能解咱们之困的数目，我拍拍那条狗。小畜生！趁我不注意扑上来，啃了我的脚脖子！”
+「——可她疼米莉疼得紧，只要允许她先把几句逆耳忠言劈头盖脸扔出来，让她干什么都行。于是我们双双出动，到她府上拜望，陈明来意，把货款收齐了。米莉跟我分工合作。她管开口要钱，我管问候风湿。她报出能解咱们之困的数目，我拍拍那条狗。小畜生！趁我不注意扑上来，啃了我的脚脖子！」
 
-“谢天谢地！”
+「谢天谢地！」
 
-“最后，米莉拿到了钱，我领到了逆耳忠言。”
+「最后，米莉拿到了钱，我领到了逆耳忠言。」
 
-“她叫你傻小子了吗？”
+「她叫你傻瓜了吗？」
 
-“叫了两回。老糊涂叫了三回。”
+「叫了两回。咕芬叫了三回。」
 
 ===Original===
 “Your Aunt Elizabeth is beginning to fascinate me. She seems just the sort of woman I would like. Well, you got the money?”
@@ -7266,15 +7266,15 @@ Ukridge’s jaw dropped slightly. But he rallied swiftly.
 “Idiot! That wasn’t what she meant. Millie’s an angel!”
 
 ===Chinese===
-“你这位伊丽莎白姨妈开始叫我着迷了。她似乎正是我中意的那类女人。那么，钱到手了？”
+「你这位伊丽莎白姨妈开始叫我着迷了。她似乎正是我中意的那类女人。那么，钱到手了？」
 
-“到手了！再告诉你一件事，老马。临告辞我还大获全胜呢。她那时已进行到引格言的阶段了。‘唉，亲爱的，’她对米莉说，‘匆匆结婚，悠悠后悔。’米莉像条小好汉似的顶了回去。‘恐怕这句格言用不到我头上，伊丽莎白姨妈，’她说，‘因为我压根儿没后悔过！’这个你怎么看，小老弟？”
+「到手了！再告诉你一件事，老马。临告辞我还大获全胜呢。她那时已进行到引格言的阶段了。『唉，亲爱的，』她对米莉说，『匆匆结婚，悠悠后悔。』米莉像条小好汉似的顶了回去。『恐怕这句格言用不到我头上，伊丽莎白姨妈，』她说，『因为我压根儿没后悔过！』这个你怎么看，小老弟？」
 
-“可不，近来她确实*没有*多少闲暇。”我附和道。
+「可不，近来她确实*没有*多少闲暇。」我附和道。
 
 厄克里奇的下巴微微垂了下来。但他随即恢复了元气。
 
-“蠢材！她不是那个意思。米莉是位天使！”
+「蠢材！她不是那个意思。米莉是位天使！」
 
 ===Original===
 “Of course she is,” I said cordially. “She’s a precious sight too good for you, you old rotter. You bear that fact steadily in mind, and we’ll make something of you yet.”
@@ -7288,15 +7288,15 @@ I felt a worm. Had I done as much as I might have done to stem the tide?
 “I’m awfully sorry, Mrs. Ukridge,” I said humbly. “I really don’t think I could have done much more. We tried every method. Beale had seven fights, and I made a speech on the lawn, but it was all no good. Directly they had finished the whisky﻿—”
 
 ===Chinese===
-“她当然是，”我由衷地说，“配你呀，简直是天大的委屈，你这老无赖。你把这一条牢牢记在心里，咱们迟早还能把你造就成个人样。”
+「她当然是，」我由衷地说，「配你呀，简直是天大的委屈，你这老无赖。你把这一条牢牢记在心里，咱们迟早还能把你造就成个人样。」
 
 这时厄克里奇太太来到我们中间。她刚把宅子巡了一遍，清点损失。她那双眼睛瞪到了极限。
 
-“哎呀，加尼特先生，您就*不能*拦住他们吗？”
+「哎呀，加尼特先生，您就*不能*拦住他们吗？」
 
 我自觉形同虫豸。力挽狂澜这件事，我是否已尽了全力？
 
-“实在对不住，厄克里奇太太，”我谦卑地说，“我真觉得已无计可施了。什么法子都试过。比尔打了七架，我还在草坪上发表了一篇演说，可全不顶事。他们一灌完威士忌——”
+「实在对不住，厄克里奇太太，」我谦卑地说，「我真觉得已无计可施了。什么法子都试过。比尔打了七架，我还在草坪上发表了一篇演说，可全不顶事。他们一灌完威士忌——」
 
 ===Original===
 Ukridge’s cry was like that of a lost spirit.
@@ -7312,11 +7312,11 @@ Ukridge preserved a gloomy silence. Of all the disasters of that stricken field,
 ===Chinese===
 厄克里奇的呼号，像出自一个沉沦的亡魂。
 
-“他们没碰威士忌吧！”
+「他们没碰威士忌吧！」
 
-“碰了！依我看，把酒分发下去，兴许能让局面平顺些。那群人已开始有点收不住缰了。”
+「碰了！依我看，把酒分发下去，兴许能让局面平顺些。那群人已开始有点收不住缰了。」
 
-“我还纳闷那些可怕的男人怎么那么吵。”厄克里奇太太说。
+「我还纳闷那些可怕的男人怎么那么吵。」厄克里奇太太说。
 
 厄克里奇阴郁地缄默着。那片劫后战场上所有的灾殃里，我想最扎心刺骨击中他的，还数威士忌的覆灭。那打击对他不啻当头一棒。
 
@@ -7332,13 +7332,13 @@ The Hired Retainer came running out at the sound of the well-remembered voice.
 It was the first time Beale had ever betrayed any real emotion in my presence. To him, I suppose, the return of Ukridge was as sensational and astonishing an event as a reappearance from the tomb. He was not accustomed to find those who had shot the moon revisiting their ancient haunts.
 
 ===Chinese===
-“是不是该把这些人集合起来，把事情讲讲清楚了？”我提议道，“我看他们谁都不知道你回来了。”
+「是不是该把这些人集合起来，把事情讲讲清楚了？」我提议道，「我看他们谁都不知道你回来了。」
 
-“会知道的！”厄克里奇从出神中醒转，狠狠地说，“马上就会知道！比尔呢！比尔！”
+「会知道的！」厄克里奇从出神中醒转，狠狠地说，「马上就会知道！比尔呢！比尔！」
 
 听见这条人人心有余悸的嗓音，雇来的老家人飞跑出来。
 
-“我的老天，厄克里奇先生！”他倒抽着气说。
+「我的老天，厄克里奇先生！」他倒抽着气说。
 
 这是比尔头一回当着我的面流露真情。我猜想，在他看来，厄克里奇的归来，简直同死人还阳一样耸人听闻。夜里卷铺盖逃了债的人，居然还回到老巢来，这种事他可不习惯遇见。
 
@@ -7354,13 +7354,13 @@ It was the first time Beale had ever betrayed any real emotion in my presence. T
 Ukridge groaned.
 
 ===Chinese===
-“比尔，去各处转转，告诉那群恶棍，我回来了，请在草坪上对他们讲几句。还有，碰见偷鸡的，一律撂倒！”
+「比尔，去各处转转，告诉那群恶棍，我回来了，请在草坪上对他们讲几句。还有，碰见偷鸡的，一律撂倒！」
 
-“俺已经撂倒一两个咧，”比尔赞许地说，“那个查理——”
+「俺已经撂倒一两个咧，」比尔赞许地说，「那个查理——」
 
-“比尔，”厄克里奇大为感动，“你是条好汉子！顶顶好的那种。睡觉之前，我一定把欠你的工钱结清。”
+「比尔，」厄克里奇大为感动，「你是条好汉子！顶顶好的那种。睡觉之前，我一定把欠你的工钱结清。」
 
-“那帮家伙，先生，”比尔表达过感激之后说，“他们已经把那些鸡追散了大半咧，先生。这半个钟头一直在撵它们。”
+「那帮家伙，先生，」比尔表达过感激之后说，「他们已经把那些鸡追散了大半咧，先生。这半个钟头一直在撵它们。」
 
 厄克里奇哀叹一声。
 
@@ -7376,11 +7376,11 @@ Mrs. Ukridge went into the house, and the vanguard of the audience began to com
 They assembled on the lawn in the moonlight, and Ukridge, with his cap well over his eyes and his mackintosh hanging round him like a Roman toga, surveyed them sternly, and began his speech.
 
 ===Chinese===
-“恶棍！恶魔！”
+「恶棍！恶魔！」
 
 比尔去了。
 
-“米莉，老姑娘，”厄克里奇说着，扶正耳后箍夹鼻眼镜的姜汁汽水铁丝，又提了提总想往下出溜的灰法兰绒裤子，“你最好先进屋去。我打算同这帮混账痛快聊聊；聊到兴头上，没准会蹦出一两个你不爱听的词儿。你在这儿，会缚住我的手脚。”
+「米莉，老姑娘，」厄克里奇说着，扶正耳后箍夹鼻眼镜的姜汁汽水铁丝，又提了提总想往下出溜的灰法兰绒裤子，「你最好先进屋去。我打算同这帮混账痛快聊聊；聊到兴头上，没准会蹦出一两个你不爱听的词儿。你在这儿，会缚住我的手脚。」
 
 厄克里奇太太进了屋，听众的先头部队开始走上草坪。有几个满面红光、衣衫不整。我疑心比尔已把清醒摇晃进了他们体内。我还注意到，查理乌青了一只眼。
 
@@ -7398,7 +7398,7 @@ Beale at this point came out with the shotgun, and the meeting dispersed without
 ---
 
 ===Chinese===
-“你们——你们——你们——你们这群恶棍！混账！蛆虫！莠草！”
+「你们——你们——你们——你们这群恶棍！混账！蛆虫！莠草！」
 
 我总喜欢照那一刻的模样，去忆想斯坦利·费瑟斯通豪·厄克里奇。多年的交情里，也有几个时候，他的行径叫我不敢恭维。我也不时在他身上看出些瑕疵。可这一回，他发挥得淋漓尽致。他雄辩滔滔。他慑服了全场。离他讲完还早得很，我便庆幸他当机立断把厄克里奇太太打发进了屋；而比尔正一字不漏地听着，眼里有一种我从未见过的神采——崇敬，近乎敬畏，门徒聆听宗师时的神采。
 
@@ -7426,9 +7426,9 @@ The dark moments of optimistic minds are sacred, and I would no more have ventur
 
 乐观心灵的阴郁时刻是神圣的。此时贸然搅扰厄克里奇的思绪，就好比假如我是大军团里的一名将军，绝不会在撤离莫斯科途中上前同拿破仑搭话。我正蹑手蹑脚地退走，脚下却在砾石上一硌。厄克里奇回过头来。
 
-“喂，加尼。”
+「喂，加尼。」
 
-“喂，老兄。”我用临终探视般的嗓音嗫嚅道。
+「喂，老兄。」我用临终探视般的嗓音嗫嚅道。
 
 ===Original===
 He came towards me, Bob trotting at his heels: and, as he came, I saw with astonishment that his mien was calm, even cheerful. I should have known my Ukridge better than to be astonished. You cannot keep a good man down, and already Stanley Featherstonehaugh Ukridge was himself again. His eyes sparkled buoyantly behind their pince-nez.
@@ -7442,8 +7442,8 @@ He came towards me, Bob trotting at his heels: and, as he came, I saw with aston
 ===Chinese===
 他朝我走来，博布小跑着跟在脚跟。他一路走近，我惊讶地发现他神色平静，甚至称得上欢快。我本该更了解我的厄克里奇，不至于大惊小怪。好汉子是压不垮的，斯坦利·费瑟斯通豪·厄克里奇已经又是他自己了。夹鼻眼镜后面，他的双眼轻盈地闪着光。
 
-“加尼老马，我一直在琢磨呢，小老弟！我想到一个主意！一辈子最好的主意。空前绝后，我对天起誓！我要办一个鸭子农场！”
+「加尼老马，我一直在琢磨呢，小老弟！我想到一个主意！一辈子最好的主意。空前绝后，我对天起誓！我要办一个鸭子农场！」
 
-“鸭子农场！”
+「鸭子农场！」
 
-“鸭子农场，小老弟！而且不用水。你听我讲，我的理论是：鸭子之所以瘦，就瘦在锻炼和满世界凫水上。所以，把它们一直圈在旱地上，膘就肥得快一倍——还省心省钱。懂了吗？怎么样？一个破绽也没有，老马！整个事儿我全盘想通了。”他亲热地挽住我的胳膊。“来，听着。咱们就算第一年的利润，按保守估计……”
+「鸭子农场，小老弟！而且不用水。你听我讲，我的理论是：鸭子之所以瘦，就瘦在锻炼和满世界凫水上。所以，把它们一直圈在旱地上，膘就肥得快一倍——还省心省钱。懂了吗？怎么样？一个破绽也没有，老马！整个事儿我全盘想通了。」他亲热地挽住我的胳膊。「来，听着。咱们就算第一年的利润，按保守估计……」

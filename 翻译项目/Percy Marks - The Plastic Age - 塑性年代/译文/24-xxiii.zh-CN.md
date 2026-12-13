@@ -58,7 +58,8 @@ Hugh looked at him wonderingly. He didn’t know this Norry at all. “Yes,” h
 “Well, I know most of the fellows pet and all that sort of thing, and they don’t think anything about it. But you’re different; you love beautiful things as much as I do. You told me yourself that Jimmie Henley said last year that you were gifted. You can write and sing and run, but I’ve just realized that you aren’t proud of those things at all; you just take them for granted. And you’re ashamed that you write poetry. Some of your poems are good, but you haven’t sent any of them to the poetry magazine. You don’t want anybody to know that you write poetry. You’re trying to make yourself like fellows that are inferior to you.” Norry was piteously in earnest. His hero had crumbled into clay before his eyes, and he was trying to patch him together again preparatory to boosting him back upon his pedestal.
 
 ===Chinese===
-“呃，我知道大多数小伙子都亲热啊什么的，他们也不觉得有什么。可你不一样；你同我一样爱美的东西。你自己告诉过我，吉米·亨利去年说你有天分。你能写、能唱、能跑，可我这才明白，这些你根本引以为傲不起来；你全当是理所当然。你还为自己写诗害臊。你的有些诗写得不坏，可你一首也没往那份诗刊投过。你不想叫任何人知道你写诗。你拼命想把自己变得同那些不如你的人一个模样。”诺里恳切得可怜。他的英雄在他眼前碎成了泥土，而他正试着把他重新拼拢起来，好再把他抬回底座上去。
+
+“呃，我知道大多数小伙子都亲热啊什么的，他们也不觉得有什么。可你不一样；你同我一样爱美的东西。你自己告诉过我，吉米·亨利去年说你有天分。你能写、能唱、能跑，可我这才明白，你对这些一点儿也不引以为傲；你全当是理所当然。你还为自己写诗害臊。你的有些诗写得不坏，可你一首也没往那份诗刊投过。你不想叫任何人知道你写诗。你拼命想把自己变得同那些不如你的人一个模样。”诺里恳切得可怜。他的英雄在他眼前碎成了泥土，而他正试着把他重新拼拢起来，好再把他抬回底座上去。
 
 ===Original===
 “Oh, cripes, Norry,” Hugh said a little impatiently, “you exaggerate all my virtues; you always have. I’m not half the fellow you think I am. I do love beautiful things, but I don’t believe my poetry is any good.” He paused a moment and then confessed mournfully: “I’ll admit, though, that I have been going downhill. I’m going to do better from now on. You watch me.”
@@ -100,7 +101,8 @@ Leonard Gates finally settled the whole matter for Hugh. There had been many dis
 “You talk as if everybody at the Prom was lit. Well, I wasn’t lit, and as a matter of fact most of them weren’t lit. Just use a little common sense. There were three hundred and fifty couples at the Prom. Now, not half of them even had a drink. Say that half did. That makes one hundred and seventy-five fellows. If fifty of those fellows were really soused, I’ll eat my hat, but we’ll say that there were fifty. Fifty were quite enough to make the whole Prom look like a longshoreman’s ball. You’ve got to take the music into consideration, too. That orchestra could certainly play jazz; it could play it too damn well. Why, that music was enough to make a saint shed his halo and shake a shimmy.
 
 ===Chinese===
-“你们说起来，倒像舞会上人人都喝醉了。呃，我就没醉，而且说实话，大多数人也没醉。稍稍用点常识吧。正式舞会上有三百五十对。其中连一口酒都没沾的还不到一半。就算沾的一半吧。那就是一百七十五个小伙子。这一百七十五个里要真有五十个烂醉如泥，我把帽子吃下去，可咱们就算它有五十个。五十个就满够叫整场正式舞会看上去像码头工人的舞会了。还有，你们得把音乐也算进去。那支乐队确实会奏爵士；奏得也太他妈好了。嗐，那音乐足够叫圣徒摘下光环、摇起希米舞来。
+
+“你们说起来，倒像舞会上人人都喝醉了。呃，我就没醉，而且说实话，大多数人也没醉。稍稍用点常识吧。正式舞会上有三百五十对。其中沾过酒的还不到一半。就算沾的有一半吧。那就是一百七十五个小伙子。这一百七十五个里要真有五十个烂醉如泥，我把帽子吃下去，可咱们就算它有五十个。五十个就满够叫整场正式舞会看上去像码头工人的舞会了。还有，你们得把音乐也算进去。那支乐队确实会奏爵士；奏得也太他妈好了。嗐，那音乐足够叫圣徒摘下光环、摇起希米舞来。
 
 ===Original===
 “What I’m getting to is this: there are over a thousand fellows in college, and out of that thousand not more than fifty were really soused at the Prom, and not more than a hundred and seventy-five were even a little teed. To go around saying that Sanford men are a lot of muckers just because a small fraction of them acted like gutter-pups is sheer bunk. The Prom was a drunken brawl, but all Sanford men aren’t drunkards﻿—not by a damn sight.”

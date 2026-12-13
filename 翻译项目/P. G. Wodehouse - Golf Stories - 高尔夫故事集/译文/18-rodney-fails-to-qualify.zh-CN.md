@@ -64,7 +64,7 @@ The Oldest Member sighed.
 “I can quite believe that he may have disgraced himself in the manner you describe,” said the Sage, coldly. “I know he plays that noxious game. And it is for that reason that I hate to see a nice girl like Mabel Patmore, who only needs a little more steadiness off the tee to become a very fair golfer, wasting her time on him. I suppose his attraction lies in the fact that he has a great flow of conversation, while poor Ramage is, one must admit, more or less of a dumb Isaac. Girls are too often snared by a glib tongue. Still, it is a pity, a great pity. The whole affair recalls irresistibly to my mind the story﻿—”
 
 ===Chinese===
-“他以你说的这种方式丢人现眼，我完全相信，”智者（the Sage）冷冷地说，“我知道他打那种有毒的游戏。正因为如此，我才不忍看见梅布尔·帕特莫尔这样的好姑娘——她只消发球台上再稳一点，就能成为相当像样的球手——把时间浪费在他身上。我想，他的魅力在于谈锋极健，而可怜的拉米奇呢，不得不承认，多少算个闷葫芦（dumb Isaac）。姑娘们太容易栽在伶牙俐齿上了。不过，可惜，实在可惜。这桩事情让我不由自主地想起那个故事——
+“他以你说的这种方式丢人现眼，我完全相信，”智者（the Sage）冷冷地说，“我知道他打那种有毒的游戏。正因为如此，我才不忍看见梅布尔·帕特莫尔这样的好姑娘——她只消发球台上再稳一点，就能成为相当像样的球手——把时间浪费在他身上。我想，他的魅力在于谈锋极健，而可怜的拉米奇呢，不得不承认，多少算个闷葫芦（dumb Isaac）。姑娘们太容易栽在伶牙俐齿上了。不过，可惜，实在可惜。这桩事情让我不由自主地想起那个故事——”
 
 ===Original===
 The secretary rose with a whir like a rocketing pheasant.
@@ -125,9 +125,6 @@ He tightened his grip on the other’s arm.
 
 ===Chinese===
 他把对方的手臂攥得更紧了。
-
----
-
 ===Original===
 Jane Packard and William Bates (said the Oldest Member) were not, you must understand, officially engaged. They had grown up together from childhood, and there existed between them a sort of understanding﻿—the understanding being that, if ever William could speed himself up enough to propose, Jane would accept him, and they would settle down and live stodgily and happily ever after. For William was not one of your rapid wooers. In his affair of the heart he moved somewhat slowly and ponderously, like a motor-lorry, an object which both in physique and temperament he greatly resembled. He was an extraordinarily large, powerful, ox-like young man, who required plenty of time to make up his mind about any given problem. I have seen him in the club dining-room musing with a thoughtful frown for fifteen minutes on end while endeavouring to weigh the rival merits of a chump chop and a sirloin steak as a luncheon dish. A placid, leisurely man. I might almost call him lymphatic. I *will* call him lymphatic. He was lymphatic.
 
@@ -186,7 +183,7 @@ I said I had not.
 “I got it out of the library yesterday,” said Jane, dreamily, “and finished it at three this morning in bed. It is a very, very beautiful book. It is all about the desert and people riding on camels and a wonderful Arab chief with stern yet tender eyes and a girl called Angela and oases and dates and mirages and all like that. There is a chapter where the Arab chief seizes the girl and clasps her in his arms and she feels his hot breath searing her face and he flings her on his horse and they ride off and all around was sand and night and the mysterious stars. And somehow﻿—oh, I don’t know﻿—”
 
 ===Chinese===
-“我昨天把它从图书馆借了出来，”简如梦似幻地说，“今天凌晨三点在床上读完的。这是一本非常、非常美的书。写的全是沙漠，骑在骆驼上的人，一位妙极了的阿拉伯酋长，眼睛严峻而又温柔，一个叫安吉拉（Angela）的姑娘，还有绿洲、椰枣、海市蜃楼，诸如此类。有一章，阿拉伯酋长一把抓住姑娘，把她紧紧搂进怀里，她感到他灼热的呼吸烤着她的脸，他把她甩上马背，两人绝尘而去，四下里唯有黄沙、黑夜和神秘的星辰。不知怎么——哦，我也说不清——
+“我昨天把它从图书馆借了出来，”简如梦似幻地说，“今天凌晨三点在床上读完的。这是一本非常、非常美的书。写的全是沙漠，骑在骆驼上的人，一位妙极了的阿拉伯酋长，眼睛严峻而又温柔，一个叫安吉拉（Angela）的姑娘，还有绿洲、椰枣、海市蜃楼，诸如此类。有一章，阿拉伯酋长一把抓住姑娘，把她紧紧搂进怀里，她感到他灼热的呼吸烤着她的脸，他把她甩上马背，两人绝尘而去，四下里唯有黄沙、黑夜和神秘的星辰。不知怎么——哦，我也说不清——”
 
 ===Original===
 She gazed yearningly at the chandelier.
@@ -433,9 +430,6 @@ William plunged into silent thought once more.
 
 ===Chinese===
 “这才是真正的威廉·贝茨！”我说，“上吧，小伙子，愿上天助你求婚顺利！”
-
----
-
 ===Original===
 In all human schemes﻿—and it is this that so often brings failure to the subtlest strategists﻿—there is always the chance of the Unknown Factor popping up, that unforeseen X for which we have made no allowance and which throws our whole plan of campaign out of gear. I had not anticipated anything of the kind coming along to mar the arrangements on the present occasion; but when I reached the first tee on the Wednesday afternoon to give William Bates that last word of encouragement which means so much, I saw that I had been too sanguine. William had not yet arrived, but Jane was there, and with her a tall, slim, dark-haired, sickeningly romantic-looking youth in faultlessly-fitting serge. A stranger to me. He was talking to her in a musical undertone, and she seemed to be hanging on his words. Her beautiful eyes were fixed on his face, and her lips slightly parted. So absorbed was she that it was not until I spoke that she became aware of my presence.
 
@@ -614,7 +608,7 @@ I walked away pensively. This Spelvin’s advent, coming immediately on top of t
 “Played the game of my life!” he said. “We didn’t hole out all the putts, but, making allowance for everything, you can chalk me up an eighty-three. Not so bad, eh? You know the eighth hole? Well, I was a bit short with my drive, and found my ball lying badly for the brassy, so I took my driving-iron and with a nice easy swing let the pill have it so squarely on the seat of the pants that it flew﻿—”
 
 ===Chinese===
-“打了我这辈子最好的一场！”他说，“推杆没有全推进，不过方方面面折算下来，你可以给我记个八十三。不赖吧，嗯？你知道第八洞吧？是这样，我开球短了点儿，球停的位置用布拉西木杆很别扭，于是我抽出开球铁杆，潇洒轻松一挥，让那颗小药丸结结实实屁股上挨了一记，它嗖地就飞——
+“打了我这辈子最好的一场！”他说，“推杆没有全推进，不过方方面面折算下来，你可以给我记个八十三。不赖吧，嗯？你知道第八洞吧？是这样，我开球短了点儿，球停的位置用布拉西木杆很别扭，于是我抽出开球铁杆，潇洒轻松一挥，让那颗小药丸结结实实屁股上挨了一记，它嗖地就飞——”
 
 ===Original===
 “Where is Jane?” I interrupted.
@@ -669,9 +663,6 @@ I was to learn but one short week later that Woman is the unfathomable, incalcul
 
 ===Chinese===
 然而仅仅一个星期之后，我便领教了：女人是深不可测、无法逆料的谜，是我们男人永远休想解开的难题。
-
----
-
 ===Original===
 The week that followed was one of much festivity in our village. There were dances, picnics, bathing-parties, and all the other adjuncts of high summer. In these William Bates played but a minor part. Dancing was not one of his gifts. He swung, if called upon, an amiable shoe, but the disposition in the neighbourhood was to refrain from calling upon him; for he had an incurable habit of coming down with his full weight upon his partner’s toes, and many a fair girl had had to lie up for a couple of days after collaborating with him in a foxtrot.
 
@@ -803,9 +794,6 @@ My heart bled for him, but I could not help reminding him that I had anticipated
 
 ===Chinese===
 “那就拜托了，”威廉说，“对了，我说，你该没有什么能把草莓汁从小伙子裤子上除掉的药水吧？”
-
----
-
 ===Original===
 My interview with Jane that evening served only to confirm the bad news. Yes, she was definitely engaged to the man Spelvin. In a burst of girlish confidence she told me some of the details of the affair.
 
@@ -955,9 +943,6 @@ I thought it would be tactful to change the subject.
 
 ===Chinese===
 “是啊。今年我可真要打进正赛了。”
-
----
-
 ===Original===
 The annual Invitation Tournament at Mossy Heath was one of the most important fixtures of our local female golfing year. As is usual with these affairs, it began with a medal-play qualifying round, the thirty-two players with the lowest net scores then proceeding to fight it out during the remainder of the week by match-play. It gratified me to hear Jane speak so confidently of her chances, for this was the fourth year she had entered, and each time, though she had started out with the brightest prospects, she had failed to survive the qualifying round. Like so many golfers, she was fifty percent better at match-play than at medal-play. Mossy Heath, being a championship course, is full of nasty pitfalls, and on each of the three occasions on which she had tackled it one very bad hole had undone all her steady work on the other seventeen and ruined her card. I was delighted to find her so undismayed by failure.
 
@@ -1167,9 +1152,6 @@ Jane walked to the fifth tee in silence.
 
 ===Chinese===
 简一言不发，走向第五洞发球台。
-
----
-
 ===Original===
 The fifth and sixth holes at Mossy Heath are long, but they offer little trouble to those who are able to keep straight. It is as if the architect of the course had relaxed over these two in order to ensure that his malignant mind should be at its freshest and keenest when he came to design the pestilential seventh. This seventh, as you may remember, is the hole at which Sandy McHoots, then Open Champion, took an eleven on an important occasion. It is a short hole, and a full mashie will take you nicely on to the green, provided you can carry the river that frolics just beyond the tee and seems to plead with you to throw it a ball to play with. Once on the green, however, the problem is to stay there. The green itself is about the size of a drawing-room carpet, and in the summer, when the ground is hard, a ball that has not the maximum of backspin is apt to touch lightly and bound off into the river beyond; for this is an island green, where the stream bends like a serpent. I refresh your memory with these facts in order that you may appreciate to the full what Jane Packard was up against.
 
@@ -1210,7 +1192,7 @@ His remark was drowned in a passionate squeal of agony from his betrothed. The m
 There was a silence. Jane’s partner, who was seated on the bench by the sandbox reading a pocket edition in limp leather of Vardon’s *What Every Young Golfer Should Know*, with which she had been refreshing herself at odd moments all through the round, had not observed the incident. William Bates, with the tact of a true golfer, refrained from comment. Jane was herself swallowing painfully. It was left to Rodney Spelvin to break the silence.
 
 ===Chinese===
-一片沉默。简的同组伙伴正坐在沙坑旁的长凳上，读一册软皮袖珍版的瓦尔登（Vardon）著《年轻高尔夫球手须知》（*What Every Young Golfer Should Know*）——这一轮里她一直不时拿它给自己提神——没有看见刚才这一幕。威廉·贝茨以真正球手的分寸感，忍住没有评论。简自己正艰难地咽着唾沫。打破沉默的任务，便落到了罗德尼·斯佩尔文头上。
+一片沉默。简的同组伙伴正坐在沙箱旁的长凳上，读一册软皮袖珍版的瓦尔登（Vardon）著《年轻高尔夫球手须知》（*What Every Young Golfer Should Know*）——这一轮里她一直不时拿它给自己提神——没有看见刚才这一幕。威廉·贝茨以真正球手的分寸感，忍住没有评论。简自己正艰难地咽着唾沫。打破沉默的任务，便落到了罗德尼·斯佩尔文头上。
 
 ===Original===
 “Good!” he said.
@@ -1282,7 +1264,7 @@ The student of Vardon marked the place in her book with her thumb, looked up, no
 “What,” inquired Rodney Spelvin, chattily, lighting a cigarette, “is the record break?”
 
 ===Chinese===
-“话说，”罗德尼·斯佩尔文点起一支烟，没话找话地问，“破纪录要打到多少杆？”
+“话说，”罗德尼·斯佩尔文点起一支烟，没话找话地问，“单杆最高纪录是多少？”
 
 ===Original===
 “Playing *five*,” said Jane, with a dreadful calm, and gripped her mashie.
@@ -1661,9 +1643,6 @@ With painful steps, tripping from time to time and vanishing beneath the surface
 
 ===Chinese===
 他踩着苦楚的步子，时不时绊一下、没入水面之下，扑腾扑腾蹚到了岸上。他在岸上停了一刻，衬着夏日的天空显出一道剪影，然后他走了。
-
----
-
 ===Original===
 Jane Packard and William Bates watched him go with amazed eyes.
 

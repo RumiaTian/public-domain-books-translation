@@ -108,8 +108,6 @@ Taking his morning prowl along the lanes, he was rewarded by the sight of a grey
 
 清晨沿小巷逡巡，眼前的一幕便是给他的犒赏：路边停着一辆灰色赛车。车里空无一人，车底下却戳出一双长腿；车旁站着一位姑娘。乔治一见这位姑娘，心便擂得山响，那位长腿仁兄倘若误以为引擎没等人摇柄就自己发动了，倒也怪他不得。
 
----
-
 ===Original===
 
 Until he spoke the soft grass had kept her from hearing his approach. He stopped close behind her, and cleared his throat. She started and turned, and their eyes met.

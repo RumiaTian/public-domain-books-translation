@@ -72,11 +72,12 @@ When, however, she touched on the matter with Basil Randolph she showed more exa
 He felt, in fact, the need of a little soothing. Foster had been taking a farewell shot at Cope and had been rough and vindictive. He had heard something of the antics of “Annabella’s” partner and had magnified characteristically the seriousness of the offense. “What hope for him”﻿—meaning Cope﻿—“so long as he goes on liking and admiring that fellow?”
 
 ===Chinese===
+
 「哼，他若是打算撇开他过日子，」梅多拉自忖，「那于他反倒更好。那个人从来于他无益。」她又补了一句，代词用得随随便便、无所指实。不过她自己心里明白说的是谁，也无须向哪位听众交代。
 
 然而她同巴兹尔·伦道夫谈及此事时，措辞便精确得多了。伦道夫在楼上陪福斯特（Foster）耽搁到很晚，出门时被半路截住，邀他留下用晚餐。「很好，」他说，「辛洛（Sing-Lo）星期一晚上的手艺也并非回回都灵光。我很乐意留下。」
 
-其实，他自己也正需要略略宽慰一番。福斯特方才朝科普放了临别的一炮，言辞粗暴，挟怨带恨。他听说了些「《安娜贝拉》（Annabella）」那位舞伴的荒唐行径，又照他的老脾性，把那桩罪过的轻重放大了几成。「他还有什么指望」——此处的「他」指科普——「只要他照旧喜欢那个家伙、赏识那个家伙？」
+其实，他自己也正需要略略宽慰一番。福斯特方才朝科普放了临别的一炮，言辞粗暴，挟怨带恨。他听说了些「安娜贝拉」（Annabella）那位舞伴的荒唐行径，又照他的老脾性，把那桩罪过的轻重放大了几成。「他还有什么指望」——此处的「他」指科普——「只要他照旧喜欢那个家伙、赏识那个家伙？」
 
 ===Original===
 “Well,” returned Randolph, in an effortless platitude, “liking is the great mystery﻿—whether you take its coming or its going.”
@@ -294,7 +295,8 @@ Medora took the leap. “She will marry him, of course,” she said decidedly. �
 “And nothing would rescue you from them but a fourth?”
 
 ===Chinese===
-「没有更好的。有个不一样的。听着——这是你自己常说的话。明年十月，我来拜望你，把手伸进内衣袋，掏出一封信来念给你听。信上会是这样写：『亲爱的伦道夫先生——想必您乐于听闻，我如今在这座宜人的小城里，于大学中得一良好职位。您记得的那位阿瑟·勒莫因（Arthur Lemoyne）在此研习心理学，我们两人同居共爨。他嘱我代为致意。我感谢您的诸多厚谊，』——这一句不过是姑备一说——『并请代向菲利普斯太太暨阖宅诸位致以最良好的问候。您真挚的，伯特伦·L·科普。』」
+
+「没有更好的。有个不一样的。听着——这是你自己常说的话。今年十月，我来拜望你，把手伸进内衣袋，掏出一封信来念给你听。信上会是这样写：『亲爱的伦道夫先生——想必您乐于听闻，我如今在这座宜人的小城里，于大学中得一良好职位。您记得的那位阿瑟·勒莫因（Arthur Lemoyne）在此研习心理学，我们两人同居共爨。他嘱我代为致意。我感谢您的诸多厚谊，』——这一句不过是姑备一说——『并请代向菲利普斯太太暨阖宅诸位致以最良好的问候。您真挚的，伯特伦·L·科普。』」
 
 「我不接受这个！」梅多拉喊道。「他会娶卡罗琳的，我要为她出力的地方，会同我为艾米出过的一样多，也同我指望为霍滕丝出的一样多。」
 

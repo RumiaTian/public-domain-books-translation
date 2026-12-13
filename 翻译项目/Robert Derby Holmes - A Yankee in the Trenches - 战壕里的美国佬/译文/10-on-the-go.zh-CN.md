@@ -70,7 +70,7 @@ On the hike, with good roads under foot, the soldier does not mind a little wet 
 ===Chinese===
 三个多星期里，我们一处又一处地转，看不出个明确的目的地，在法兰西北部的乡野间漫无目的地荡来荡去，硬闯进小村庄的百姓家中，在他们耕种的田地里假打仗，在他们的鸡窝里过夜。
 
-那趟行军我记了日记。这是犯禁的事，可我还是办到了。在前线，人总能办成许多事。我刚把那本日记重读了一遍。里面没多少东西，只有一长串地名——维利耶迪布瓦（Villiers du Bois）、梅桑库尔（Maisincourt）、巴尔利（Barly）、奥诺（Oneaux）、康希（Canchy）、亚眠、布尔东（Bourdon）、维利耶波卡日（Villiers Bocage）、阿让维利耶（Agenvillers）、贝昂库尔（Behencourt），还有些我没记下、如今忘了的。我们扫过那片乡野，背着背囊流汗，把筋肉练得更硬，在这儿停一天，在那儿停五天搞疏开队形操练、刺杀和射击练习，再换个地方打一场假仗。我们这是在为开进索姆河做准备。
+那趟行军我记了日记。这是犯禁的事，可我还是办到了。在前线，人总能办成许多事。我刚把那本日记重读了一遍。里面没多少东西，只有一长串地名——维利耶迪布瓦（Villiers du Bois）、梅桑库尔（Maisincourt）、巴尔利（Barly）、奥诺（Oneaux）、康希（Canchy）、亚眠、布尔东（Bourdon）、维利耶波卡日（Villiers Bocage）、阿让维利耶（Agenvilliers）、贝昂库尔（Behencourt），还有些我没记下、如今忘了的。我们扫过那片乡野，背着背囊流汗，把筋肉练得更硬，在这儿停一天，在那儿停五天搞疏开队形操练、刺杀和射击练习，再换个地方打一场假仗。我们这是在为开进索姆河做准备。
 
 也不知是命运存心别扭，那趟行军从头到尾天气晴好。而每逢我住战壕，天必定下雨，不管时节合不合。只有定好翻出壕顶冲锋的日子例外——大概是老天也知道，下雨有时会搅黄一场筹划好的进攻，那些日子天总晴着。
 
@@ -85,7 +85,7 @@ The knight of the Middle Ages was all dressed up like a hardware store with, I s
 
 The modern soldier gets very little help in his war making. He is, in fact, more likely to be helping somebody else than asking for assistance for himself. The soldier has two basic functions: first, to keep himself whole and healthy; second, to kill the other fellow. To the end that he may do these two perfectly simple things, he has to carry about eighty pounds of weight all the time.
 ===Chinese===
-从卡巴雷·鲁日（Cabaret Rouge）交通壕出来头一性行军，我们足足走了十英里光景，到一个叫维利耶迪布瓦的地方。在那之前，我从来没能真正体会，全副重装备上路到底意味着什么。
+从卡巴雷·鲁日（Cabaret Rouge）交通壕出来头一趟行军，我们足足走了十英里光景，到一个叫维利耶迪布瓦的地方。在那之前，我从来没能真正体会，全副重装备上路到底意味着什么。
 
 行军路上，我常拿自己的命，同那些中世纪就在法兰西北部这些田地里打过仗的士兵比。
 

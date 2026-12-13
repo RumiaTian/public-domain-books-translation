@@ -1,12 +1,4 @@
 ## The Army Ensign / 陆军准尉
-===Original===
-
-
-
-===Chinese===
-
-陆军准尉
-
 ### Prologue / 序
 
 

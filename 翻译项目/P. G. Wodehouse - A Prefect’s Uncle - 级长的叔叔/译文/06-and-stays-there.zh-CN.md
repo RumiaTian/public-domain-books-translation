@@ -1,4 +1,4 @@
-## VI —and Stays There / 六、——并且待在那儿
+## VI —and Stays There / 第六章 ——并且待在那儿
 
 ===Original===
 “I say,” said Baker of Jephson’s excitedly some days later, reeling into the study which he shared with Norris, “*have* you seen the team the M.C.C.’s bringing down?”
@@ -10,11 +10,11 @@ At nearly every school there is a type of youth who asks this question on the mo
 But Baker proposed to conduct this business in person. It is ten times more pleasant to administer a series of shocks to a friend than to sit by and watch him administering them to himself. He retained *The Sportsman*, and began to read out the team.
 
 ===Chinese===
-「我说，」几天后，杰夫森宿舍的贝克（Baker）激动地嚷着，一阵风似的冲进他与诺里斯（Norris）合用的书房，「你到底看没看见 M.C.C. 要带来的那支队伍？」
+“我说，”几天后，杰夫森宿舍的贝克（Baker）激动地嚷着，一阵风似的冲进他与诺里斯（Norris）合用的书房，“你到底看没看见 M.C.C. 要带来的那支队伍？”
 
 几乎每所学校里，都有那么一种青年，专在 M.C.C. 比赛当天的早晨问这个问题。诺里斯此刻正忙着给一双雪白的板球靴做最后的修整。
 
-「没看。哟，你从哪儿弄来的那份《体育人报》（The Sportsman）？给我瞧瞧。」
+“没看。哟，你从哪儿弄来的那份《体育人报》（The Sportsman）？给我瞧瞧。”
 
 可贝克打算亲自操办这桩业务。连番震撼由自己亲手施加给朋友，总比坐在一旁看他自己震撼自己痛快十倍。他攥住那份《体育人报》，开始念队伍名单。
 
@@ -28,11 +28,11 @@ But Baker proposed to conduct this business in person. It is ten times more plea
 Baker suggested gently that if anybody was going to be fagged out at the end of the day, it would in all probability be the Beckford bowlers, and not a man who, as he was careful to point out, had run up a century a mere three days ago against Yorkshire, and who was apparently at that moment at the very top of his form.
 
 ===Chinese===
-「我还以为米德尔塞克斯（Middlesex）有比赛呢，」诺里斯说。贝克戏剧性地顿了顿，好让那位举世闻名的职业球手的名字渗进对方脑子里。
+“我还以为米德尔塞克斯（Middlesex）有比赛呢，”诺里斯说。贝克戏剧性地顿了顿，好让那位举世闻名的职业球手的名字渗进对方脑子里。
 
-「没有。他们星期一才跟萨里（Surrey）打。」
+“没有。他们星期一才跟萨里（Surrey）打。”
 
-「咳，」诺里斯厌恶地说，「他们星期一既然有跟萨里这样的大赛，今天干吗还放他们最好的球手到这儿来，把力气耗光？」
+“咳，”诺里斯厌恶地说，“他们星期一既然有跟萨里这样的大赛，今天干吗还放他们最好的球手到这儿来，把力气耗光？”
 
 贝克委婉地指出：真要说今天打完谁会累趴下，十有八九是贝克福德的投球手们，而不是那位——他特意点明——三天前刚对约克郡（Yorkshire）砍下一百分、眼下显然正处在巅峰状态的人物。
 
@@ -50,17 +50,17 @@ Norris tried to comfort himself by observing that Notts couldn’t bowl for toff
 “Last week, too,” said Baker, “he made a hundred and forty-six not out against Malvern for the Gentlemen of Warwickshire. They couldn’t get him out,” he concluded with unction. In spite of the fact that he himself was playing in the match today, and might under the circumstances reasonably look forward to a considerable dose of leather-hunting, the task of announcing the bad news to Norris appeared to have a most elevating effect on his spirits.
 
 ===Chinese===
-「哼，」诺里斯说，「他说不定会把自己弄伤呢。依我看，这政策糟糕透顶。还有谁？」
+“哼，”诺里斯说，“他说不定会把自己弄伤呢。依我看，这政策糟糕透顶。还有谁？”
 
 贝克接着往下念。一串无名之辈之后，又冒出一位大名人。
 
-「布莱克韦尔？」诺里斯说，「不会是 O. T. 布莱克韦尔（Blackwell）吧？」
+“布莱克韦尔？”诺里斯说，“不会是 O. T. 布莱克韦尔（Blackwell）吧？”
 
-「报上写的是 A. T.。不过，」贝克接着说，又来了精神，「报纸总能把首字母弄错。准是 O. T.。对了，我想你看见了吧，他前几天对诺茨（Notts）拿了八十三分？」
+“报上写的是 A. T.。不过，”贝克接着说，又来了精神，“报纸总能把首字母弄错。准是 O. T.。对了，我想你看见了吧，他前几天对诺茨（Notts）拿了八十三分？”
 
 诺里斯试图自我安慰，说诺茨队的投球根本不入流。
 
-「还有上星期，」贝克说，「他代表沃里克郡（Warwickshire）绅士队对马尔文（Malvern）打了个一百四十六分未出局。他们根本没办法让他出局。」他心满意足地总结道。尽管自己今天也要上场，照这形势满可以预料要在场上大追一阵球皮，可是向诺里斯宣布坏消息这件事，似乎对他的情绪产生了一种极为提神的效果。
+“还有上星期，”贝克说，“他代表沃里克郡（Warwickshire）绅士队对马尔文（Malvern）打了个一百四十六分未出局。他们根本没办法让他出局。”他心满意足地总结道。尽管自己今天也要上场，照这形势满可以预料要在场上大追一阵球皮，可是向诺里斯宣布坏消息这件事，似乎对他的情绪产生了一种极为提神的效果。
 
 ===Original===
 “That’s nothing extra special,” said Norris, in answer to the last item of information, “the Malvern wicket’s like a billiard-table.”
@@ -76,17 +76,17 @@ Norris tried to comfort himself by observing that Notts couldn’t bowl for toff
 “Hope so,” said Baker. “I doubt it, though.”
 
 ===Chinese===
-「那没什么了不起，」诺里斯回答最后那条消息说，「马尔文的球道跟台球桌一样平。」
+“那没什么了不起，”诺里斯回答最后那条消息说，“马尔文的球道跟台球桌一样平。”
 
-「我们这个季节的球道也不差，」贝克说，「而且我听说谣言，他们为这场比赛备好了一条破纪录的球道。」
+“我们这个季节的球道也不差，”贝克说，“而且我听说谣言，他们为这场比赛备好了一条破纪录的球道。”
 
-「照我看，」诺里斯说，「今天咱们要想还有击球的份儿，我最好还是赢得掷币。不过萨米（Sammy）、主教和贝恩斯合力，把随便哪支普通队伍收拾出局应该不成问题。」
+“照我看，”诺里斯说，“今天咱们要想还有击球的份儿，我最好还是赢得掷币。不过萨米（Sammy）、主教和贝恩斯合力，把随便哪支普通队伍收拾出局应该不成问题。”
 
-「问题是这可不是普通队伍。这是一支升级版的郡队。」
+“问题是这可不是普通队伍。这是一支升级版的郡队。”
 
-「他们大概有四个人可能发威，不过 M.C.C. 的尾部有时也软。只要咱们赢了掷币，就该有机会。」
+“他们大概有四个人可能发威，不过 M.C.C. 的尾部有时也软。只要咱们赢了掷币，就该有机会。”
 
-「但愿如此，」贝克说，「我可不乐观。」
+“但愿如此，”贝克说，“我可不乐观。”
 
 ===Original===
 At a quarter to eleven the School always went out in a body to inspect the pitch. After the wicket had been described by experts in hushed whispers as looking pretty good, the bell rang, and all who were not playing for the team, with the exception of the lucky individual who had obtained for himself the post of scorer, strolled back towards the blocks. Monk had come out with Waterford, but seeing Farnie ahead and walking alone he quitted Waterford, and attached himself to the genial Reginald. He wanted to talk business. He had not found the speculation of the two pounds a very profitable one. He had advanced the money under the impression that Farnie, by accepting it, was practically selling his independence. And there were certain matters in which Monk was largely interested, connected with the breaking of bounds and the purchase of contraband goods, which he would have been exceedingly glad to have performed by deputy. He had fancied that Farnie would have taken over these jobs as part of his debt. But he had mistaken his man. On the very first occasion when he had attempted to put on the screw, Farnie had flatly refused to have anything to do with what he proposed. He said that he was not Monk’s fag—a remark which had the merit of being absolutely true.
@@ -102,9 +102,9 @@ All this, combined with a slight sinking of his own funds, induced Monk to take 
 
 凡此种种，加上自己手头略见拮据，促使蒙克采取措施收回那笔借款。
 
-「我说，法尼，老伙计。」
+“我说，法尼，老伙计。”
 
-「哟！」
+“哟！”
 
 ===Original===
 “I say, do you remember my lending you two quid some time ago?”
@@ -124,21 +124,21 @@ Monk smiled. He could afford to be generous towards such witticisms.
 “Awfully hard up, old chap.”
 
 ===Chinese===
-「我说，你还记得前阵子我借给你两镑钱吗？」
+“我说，你还记得前阵子我借给你两镑钱吗？”
 
-「你可没怎么给我忘掉它的机会。」法尼说。
+“你可没怎么给我忘掉它的机会。”法尼说。
 
 蒙克微微一笑。对这类俏皮话，他尽可以宽宏大量。
 
-「我要收回来。」他说。
+“我要收回来。”他说。
 
-「行啊。学期结束你就拿到。」
+“行啊。学期结束你就拿到。”
 
-「我现在就要。」
+“我现在就要。”
 
-「为什么？」
+“为什么？”
 
-「手头紧得厉害，老伙计。」
+“手头紧得厉害，老伙计。”
 
 ===Original===
 “You aren’t,” said Farnie. “You’ve got three pounds twelve and sixpence halfpenny. If you will keep counting your money in public, you can’t blame a chap for knowing how much you’ve got.”
@@ -154,17 +154,17 @@ Monk, slightly disconcerted, changed his plan of action. He abandoned skirmishin
 “You can have a pound of it now.”
 
 ===Chinese===
-「你才不紧呢，」法尼说，「你有三镑十二先令六便士半。你既然老爱当众数钱，就怪不得人家知道你有多少家底。」
+“你才不紧呢，”法尼说，“你有三镑十二先令六便士半。你既然老爱当众数钱，就怪不得人家知道你有多少家底。”
 
 蒙克略显狼狈，随即改变行动计划。他放弃了迂回战术。
 
-「那个不用管，」他说，「要点是那四镑我要定了。我一定拿得到。」
+“那个不用管，”他说，“要点是那四镑我要定了。我一定拿得到。”
 
-「我知道。学期结束拿到。」
+“我知道。学期结束拿到。”
 
-「我现在就要拿到。」
+“我现在就要拿到。”
 
-「现在可以先给你一镑。」
+“现在可以先给你一镑。”
 
 ===Original===
 “Not enough.”
@@ -176,11 +176,11 @@ Monk, slightly disconcerted, changed his plan of action. He abandoned skirmishin
 Farnie, for one of the few occasions on record, was shaken out of his usual sangfroid. Even in his easy code of morality there had always been one crime which was an anathema, the sort of thing no fellow could think of doing. But it was obviously at this that Monk was hinting.
 
 ===Chinese===
-「不够。」
+“不够。”
 
-「我不明白你怎么指望我再筹出更多的来。我要是筹得出，你以为我还会去借吗？你也换换花样，别再缠人了。」
+“我不明白你怎么指望我再筹出更多的来。我要是筹得出，你以为我还会去借吗？你也换换花样，别再缠人了。”
 
-「这样，你听我说，老伙计，」蒙克道，「我想你总宁愿想方设法筹出那笔钱来，也不愿传出去你在越界区的哪家酒馆里打台球赌钱。对不对？」
+“这样，你听我说，老伙计，”蒙克道，“我想你总宁愿想方设法筹出那笔钱来，也不愿传出去你在越界区的哪家酒馆里打台球赌钱。对不对？”
 
 有记载可查的少数几回里，这是一回：法尼被撼动了一贯的沉着。即便照他那套宽松的道德守则，也始终有一桩罪是绝对的大忌，是任何体面人都想不到去干的事。而蒙克暗指的，明摆着正是这个。
 
@@ -196,15 +196,15 @@ Farnie capitulated.
 “Thanks awfully, old chap,” said Monk, “so long!”
 
 ===Chinese===
-「老天爷，你这家伙，」他叫道，「你该不会是想去告密吧？同学们会把你绕着球场踢一圈的。你在这地方连一个星期都待不下去。」
+“老天爷，你这家伙，”他叫道，“你该不会是想去告密吧？同学们会把你绕着球场踢一圈的。你在这地方连一个星期都待不下去。”
 
-「事情传开的法子多得很，」蒙克说，「用不着谁当真去告诉先生们（beaks）。眼下我一个字都没泄露。可是你知道，我要是说给任何人听，他们没准又说给别人听，如此这般。一件事要是人人皆知，先生们迟早总会打听到。你最好还是把那四镑给我，老伙计。」
+“事情传开的法子多得很，”蒙克说，“用不着谁当真去告诉先生们（beaks）。眼下我一个字都没泄露。可是你知道，我要是说给任何人听，他们没准又说给别人听，如此这般。一件事要是人人皆知，先生们迟早总会打听到。你最好还是把那四镑给我，老伙计。”
 
 法尼投降了。
 
-「好吧，」他说，「我总归想办法弄来。」
+“好吧，”他说，“我总归想办法弄来。”
 
-「多谢多谢，老伙计，」蒙克说，「回见！」
+“多谢多谢，老伙计，”蒙克说，“回见！”
 
 ===Original===
 In all Beckford there was only one person who was in the least degree likely to combine the two qualities necessary for the extraction of Farnie from his difficulties. These qualities were—in the first place ability, in the second place willingness to advance him, free of security, the four pounds he required. The person whom he had in his mind was Gethryn. He had reasoned the matter out step by step during the second half of morning school. Gethryn, though he had, as Farnie knew, no overwhelming amount of affection for his uncle, might in a case of great need prove blood to be thicker (as per advertisement) than water. But, he reflected, he must represent himself as in danger of expulsion rather than flogging. He had an uneasy idea that if the Bishop were to discover that all he stood to get was a flogging, he would remark with enthusiasm that, as far as he was concerned, the good work might go on. Expulsion was different. To save a member of his family from expulsion, he might think it worth while to pass round the hat amongst his wealthy acquaintances. If four plutocrats with four sovereigns were to combine, Farnie, by their united efforts, would be saved. And he rather liked the notion of being turned into a sort of limited liability company, like the Duke of Plaza Toro, at a pound a share. It seemed to add a certain dignity to his position.
@@ -228,7 +228,7 @@ The Bishop’s study, which Farnie now proceeded to inspect, was not of this kin
 ===Chinese===
 大多数人一旦置身于一间陌生而空寂的房间，便按捺不住想要探个究竟，从内部证据推断主人是何等样人。而人的品性，从没有比私室布置暴露得更清楚的地方了。多少至今受同事敬重的人，只要世人能看上一眼他的房间，便会现出原形、露出真实斤两。因为在那儿他们会看到：此人寡廉鲜耻到了给书包牛皮纸封皮、或用圣诞节增刊附赠的石印画装点墙壁的地步——这两种习惯都表明一种适宜于凶杀、奸计与掠夺的心智。此等人切不可信任。
 
-主教这间此刻由法尼着手考察的书房，不属于此类。这是一间整洁的书房，布置得颇有品位。墙上有球队合影，朴素的橡木相框上刻着学院纹章；还有亲戚的照片，相框努力装出——而且大体成功地装出——绝非圣诞节大减价上四便士三个法寻一件买来的样子。另有若干快照，记录着主教和他的朋友们生涯中种种感人的瞬间：比如马里奥特（Marriott）对「正宗队」（the Authentics）打出轰动一百分后被抬进休息亭时的模样；布莱克宿舍（Blaker’s）的罗伯逊（Robertson）赢下四分之一英里赛跑；约翰·布朗（John Brown）——诺里斯的前任队长，贝克福德史上最优秀的四名击球手之一——在网球场挥棒击球；诺里斯在去年 M.C.C. 比赛中在边界接住高飞球；主教本人在查彻斯特（Charchester）比赛中出场击球；还有许多同类的照片。
+主教这间此刻由法尼着手考察的书房，不属于此类。这是一间整洁的书房，布置得颇有品位。墙上有球队合影，朴素的橡木相框上刻着学院纹章；还有亲戚的照片，相框努力装出——而且大体成功地装出——绝非圣诞节大减价上四便士三个法寻一件买来的样子。另有若干快照，记录着主教和他的朋友们生涯中种种感人的瞬间：比如马里奥特（Marriott）对“正宗队”（the Authentics）打出轰动一百分后被抬进休息亭时的模样；布莱克宿舍（Blaker’s）的罗伯逊（Robertson）赢下四分之一英里赛跑；约翰·布朗（John Brown）——诺里斯的前任队长，贝克福德史上最优秀的四名击球手之一——在击球网前挥棒击球；诺里斯在去年 M.C.C. 比赛中在边界接住高飞球；主教本人在查彻斯特（Charchester）比赛中出场击球；还有许多同类的照片。
 
 ===Original===
 All these Farnie observed with considerable interest, but as he moved towards the bookshelf his eye was caught by an object more interesting still. It was a cashbox, simple and unornamental, but undoubtedly a cashbox, and as he took it up it rattled.
@@ -240,9 +240,9 @@ It was at first without any motive except curiosity that Farnie opened the cashb
 ===Chinese===
 这一切法尼都饶有兴味地看在眼里，可当他朝书架走去时，一件更有趣的东西攫住了他的目光。那是一只钱箱，朴素无华，但确凿无疑是只钱箱，他一拿起来，里面便哗啦作响。
 
-钥匙就插在锁眼里。在公学的寄宿宿舍里，照例并不绝对需要把贵重物品时时密封上锁。「你的」与「我的」之间的界限，在这样一种机构的住户中间极少被弄混，于是人就容易大意，时不时便会出点意外。此刻，一桩意外就要发生了。
+钥匙就插在锁眼里。在公学的寄宿宿舍里，照例并不绝对需要把贵重物品时时密封上锁。“你的”与“我的”之间的界限，在这样一种机构的住户中间极少被弄混，于是人就容易大意，时不时便会出点意外。此刻，一桩意外就要发生了。
 
-法尼起先打开钱箱，除好奇之外并无别的动机。他只想看看里面有多少，借以判断向亲戚洽谈借款的前景大概如何。然而等他真看见了，别的情绪便开始取代好奇。他把钱数了一遍。十枚金镑，一枚半金镑，还有不少银币。贝克福德的常设机构之一是一个布道团。全校以（多少算是）自愿捐助的方式，在肯宁顿（Kennington）的蛮荒深处供养着某种「之家」。没人确切知道这个之家是什么、在哪儿，但人人都在学期初尽早缴清捐款，然后努力把它忘掉。盖斯林不但替莱斯特宿舍收款，还替六年级收，因此，哪怕只是代理，也算得上一位资财雄厚的人士了。未免太雄厚了，法尼想。区区四镑，（多半）几乎立刻就能归还，肯定不会被人惦记。他为什么不——
+法尼起先打开钱箱，除好奇之外并无别的动机。他只想看看里面有多少，借以判断向亲戚洽谈借款的前景大概如何。然而等他真看见了，别的情绪便开始取代好奇。他把钱数了一遍。十枚金镑，一枚半金镑，还有不少银币。贝克福德的常设机构之一是一个布道团。全校以（多少算是）自愿捐助的方式，在肯宁顿（Kennington）的蛮荒深处供养着某种“之家”。没人确切知道这个之家是什么、在哪儿，但人人都在学期初尽早缴清捐款，然后努力把它忘掉。盖斯林不但替莱斯特宿舍收款，还替六年级收，因此，哪怕只是代理，也算得上一位资财雄厚的人士了。未免太雄厚了，法尼想。区区四镑，（多半）几乎立刻就能归还，肯定不会被人惦记。他为什么不——
 
 ===Original===
 “Hullo!”
@@ -260,19 +260,19 @@ Farnie spun round. Wilson was standing in the doorway.
 “He isn’t here,” said Wilson luminously.
 
 ===Chinese===
-「哟！」
+“哟！”
 
 法尼猛地转过身。威尔逊（Wilson）正站在门口。
 
-「哟，法尼，」他说，「你在这儿搞什么名堂？」
+“哟，法尼，”他说，“你在这儿搞什么名堂？”
 
-「你呢？」法尼客气地回敬。
+“你呢？”法尼客气地回敬。
 
-「来取本书。马里奥特说我可以来。你想干什么？」
+“来取本书。马里奥特说我可以来。你想干什么？”
 
-「哦，闭嘴！」法尼说，「我高兴来就来，凭什么不行？老实说，我是来找盖斯林的。」
+“哦，闭嘴！”法尼说，“我高兴来就来，凭什么不行？老实说，我是来找盖斯林的。”
 
-「他不在。」威尔逊明白晓畅地指出。
+“他不在。”威尔逊明白晓畅地指出。
 
 ===Original===
 “You don’t mean to say you’ve noticed that already? You’ve got an eye like a hawk, Wilson. I was just taking a look round, if you really want to know.”
@@ -296,13 +296,13 @@ The workings of the human mind, and especially of the young human mind, are pecu
 However, as the poet says, you can’t think of everything.
 
 ===Chinese===
-「你该不会是已经注意到这一点了吧？你眼睛跟鹰似的，威尔逊。你要真想知道，我不过随便转转。」
+“你该不会是已经注意到这一点了吧？你眼睛跟鹰似的，威尔逊。你要真想知道，我不过随便转转。”
 
-「哼，我可劝你别让马里奥特撞见你乱翻他的书房。见过一本叫《红灯周围》（Round the Red Lamp）的书吗？哦，在这儿呢。去球场吗？」
+“哼，我可劝你别让马里奥特撞见你乱翻他的书房。见过一本叫《红灯周围》（Round the Red Lamp）的书吗？哦，在这儿呢。去球场吗？”
 
-「先不去。我还想再转转。你不用等我。」
+“先不去。我还想再转转。你不用等我。”
 
-「哦，行。」威尔逊拿着书退了出去。
+“哦，行。”威尔逊拿着书退了出去。
 
 此刻威尔逊固然毫无怀疑，因为他并不知道钱箱的存在，可法尼觉得，等钱一旦被发现少了、追查谁来过书房、何时来过的时候，他会记起这场会面。于是他面前只剩两条路：要么把钱整个儿留下，要么把钱带走、把自己撇下。换句话说，跑路。
 

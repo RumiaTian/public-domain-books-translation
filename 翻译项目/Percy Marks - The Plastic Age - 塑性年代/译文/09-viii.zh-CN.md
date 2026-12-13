@@ -124,7 +124,8 @@ Mr. Carver puffed his cigar in great relief. “Well,” he continued, “I don
 “I﻿—er, your mother feels that I ought to say something about the dissipations of college. I﻿—I’m sure that I don’t know what to say. I suppose that there are young men in college who dissipate﻿—remember that I knew one or two﻿—but certainly most of them are gentlemen. Crude men﻿—vulgarians do not commonly go to college. Vulgarity has no place in college. You may, I presume, meet some men not altogether admirable, but it will not be necessary for you to know them. Now, as to the fraternity.﻿ ﻿…”
 
 ===Chinese===
-“我——呃——你母亲觉得，我该说说大学里放纵荒唐的事。我——我实在不知道该说什么好。我想大学里是有荒唐胡闹的年轻人——记住，我也认识过一两个——不过他们当然多半是正人君子。粗野的人——庸俗之辈照例是不上大学的。庸俗的东西在大学里没有立足之地。你大概，我想，会碰上几个并非全然可敬的人，但你没有必要去同他们结交。那么，说到兄弟会。……”
+
+“我——呃——你母亲觉得，我该说说大学里放纵荒唐的事。我——我实在不知道该说什么好。我想大学里是有荒唐胡闹的年轻人——我记得我就认识过一两个——不过他们当然多半是正人君子。粗野的人——庸俗之辈照例是不上大学的。庸俗的东西在大学里没有立足之地。你大概，我想，会碰上几个并非全然可敬的人，但你没有必要去同他们结交。那么，说到兄弟会。……”
 
 ===Original===
 Hugh forgot to pinch his leg and looked up with avid interest in his face. The Nu Deltas!
@@ -154,9 +155,8 @@ He left his father that night feeling closer to him than he ever had before. He 
 He finally fell off to sleep, picturing himself in the doorway of the Nu Delta house welcoming his father to a reunion.
 
 ===Chinese===
-最后他终于睡着了，睡梦里仿佛看见自己站在“纽德尔塔”宅子的门口，迎候父亲来参加校友重聚。
 
----
+最后他终于睡着了，睡梦里仿佛看见自己站在“纽德尔塔”宅子的门口，迎候父亲来参加校友重聚。
 
 ===Original===
 That talk was returning to Hugh repeatedly. He wondered if Sanford had changed since his father’s day or if his father had just forgotten what college was like. Everything seemed so different from what he had been told to expect. Perhaps he was just soft and some of the fellows weren’t as crude as he thought they were.

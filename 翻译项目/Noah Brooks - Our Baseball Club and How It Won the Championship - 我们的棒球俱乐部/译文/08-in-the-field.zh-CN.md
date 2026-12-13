@@ -1,4 +1,4 @@
-## VII In the Field / 七 出征赛场
+## VII In the Field / 第七章 出征赛场
 
 ===Original===
 It was an impressive occasion when the Catalpa club started on their first pilgrimage. They had arranged a practice game with the Black Hawk Nine, of Sandy Key, in the central part of the State, to begin the season with. Other games were arranged for later work, but this match, which was partly for practice, and partly to test the material of the new nine, was felt to be one of the most important. From Sandy Key the Nine were to go to Bluford to play the famous "Zoo-zoo Nine," as they called themselves, of that city, and then they were to begin a struggle for the championship of Northern Illinois with the Red Stockings of Galena. How much depended on the result of the meeting of the Black Hawks and the Catalpas, you who have followed the career of a baseball nine can best reckon.
@@ -113,7 +113,7 @@ Mr. Heaton, having glanced hurriedly over the despatch, cried, "Good news from t
 
 「嘘！」爱丽丝用一种舞台腔的耳语说，「听消息吧。」
 
-希顿先生匆匆扫了一眼电文，喊道：「小伙子们的好消息！听着！」这位红光满面的磨坊主念的时候，报馆里一片死寂：
+希顿先生匆匆扫了一眼电文，喊道：「小伙子们的好消息！听着！」这位红光满面的磨坊主念的时候，电报局里一片死寂：
 
 > 为咱们这边欢呼！头两局打完。卡塔帕队得两分。黑鹰队零分。桑迪基群情激动。万事大吉。
 > 阿尔伯特。
@@ -144,7 +144,7 @@ There was something like a little groan for the discomfited Black Hawks and then
 
 可留守的卡塔帕儿子们的亲朋好友，还有一场大捷在等着呢。就在爱丽丝·豪厄尔还在用「比赛还早着呢」宽慰她丧气的朋友艾达时，《叶报》编辑——电报隔着街由一只挂在钢丝上的飞盒递到他手里——把他那颗头发蓬乱的脑袋探出报馆窗户，激动地喊：「为卡塔帕九人队三呼！第五局，卡塔帕队五分；黑鹰队一分！」
 
-先是为吃了瘪的黑鹰队发出一小声叹息似的呻吟，随即为主队爆出一阵狂呼。小男孩们尖着嗓子拼命欢呼，连街上的狗也分享着普天同庆的欢喜，在人群边上没头没脑地乱吠。安斯特蕾丝·豪厄尔小姐从她兄弟办公室的窗口打量着这群欢喜若狂的乌合之众，愈发酸溜溜地自言自语：眼见爱丽丝混在街上那帮疯子堆里——为一场远在桑加蒙县的讨厌棒球赛丑态百出——真是荒唐透顶。没法理解。
+先是为吃了瘪的黑鹰队发出一小声叹息似的呻吟，随即为主队爆出一阵狂呼。小男孩们尖着嗓子拼命欢呼，连街上的狗也分享着普天同庆的欢喜，在人群边上没头没脑地乱吠。安斯特丽丝·豪厄尔小姐从她兄弟办公室的窗口打量着这群欢喜若狂的乌合之众，愈发酸溜溜地自言自语：眼见爱丽丝混在街上那帮疯子堆里——为一场远在桑加蒙县的讨厌棒球赛丑态百出——真是荒唐透顶。没法理解。
 
 ===Original===
 Judge Howell, sitting on his judicial bench in the courthouse on the hill, heard the pother in the town below and covertly smiled behind his large white hand to think that the home nine was undoubtedly doing well in Sandy Key.
@@ -166,7 +166,7 @@ So when Mr. Heaton, radiant with joy, and without waiting to come down the stair
 
 各局打得飞快。个把钟头还没过；大家对这场球赛的心思太切，都觉着这些电报是你踩着我、我绊着你，抢着跌进卡塔帕来的。天气和暖晴朗，草原的风从镇子上方的山坡轻轻吹下来。看看街角一堆堆站着的人，谁都会当那是八月正午。人人冒着汗。桑迪基那边是一场热战，小伙子们正在为老卡塔帕的荣誉奋力厮杀；可这等着听信儿的镇子里，似乎比那边还热。
 
-于是，当希顿先生喜气洋洋，等不及下电报局的楼梯，先把一条腿、再一颗脑袋伸出那座楼的窗户，喊了一声「又有好消息！」时，人人都屏住了呼吸。用安斯特蕾丝·豪厄尔小姐事后不屑的说法：掉根针都听得见。
+于是，当希顿先生喜气洋洋，等不及下电报局的楼梯，先把一条腿、再一颗脑袋伸出那座楼的窗户，喊了一声「又有好消息！」时，人人都屏住了呼吸。用安斯特丽丝·豪厄尔小姐事后不屑的说法：掉根针都听得见。
 
 ===Original===
 > Victory! victory! Eighth inning, Catalpas, nine; Black Hawks, none. Glory enough for one day. Your loving son,

@@ -157,7 +157,7 @@ An interval and the butler arrived. Unlike Lord Belpher late hours were no hards
 
 “没有，没有，丝毫没有。我不过想知道你认不认得他。人再小心也不为过。”
 
-“的确不认得，勋爵大人。”
+“确实再小心也不为过，勋爵大人。”
 
 ===Original===
 
@@ -309,7 +309,7 @@ A second spasm shook Albert to the core of his being. The double assault was too
 
 ===Chinese===
 
-“好了，”凯格斯说，“我没工夫站在这儿同你闲磕牙。我得回勋爵大人那儿去，把你要的这手恶劣把戏讲给他听。”
+“好了，”凯格斯说，“我没工夫站在这儿同你闲磕牙。我得回勋爵大人那儿去，把你耍的这手恶劣把戏讲给他听。”
 
 第二阵痉挛袭来，把阿尔伯特震到了魂儿的最深处。两面夹攻，他实在招架不住。肉体一倒戈，精神也就降了。
 

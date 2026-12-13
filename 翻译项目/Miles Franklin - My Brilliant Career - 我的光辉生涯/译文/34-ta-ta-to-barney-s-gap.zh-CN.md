@@ -22,7 +22,7 @@ I did not know what ailed me, but learnt subsequently that I laughed and cried v
 “Why, the child is completely run down, and in a fair way to contract brain fever!” he exclaimed. “What has she been doing? It seems as though she had been under some great mental strain. She must have complete rest and change, plenty of diversion and nourishing food, or her mind will become impaired.”
 
 ===Chinese===
-“哎呀，这孩子亏虚到了根子上，眼看就要转成脑炎症了！”他叫道。“她一直在做些什么来着？看她这样子，像是经受了什么了不得的精神重压。她必须彻底休养、改换环境，多多消遣散心、吃滋补助养的饭食，不然脑筋就要受损了。”
+“哎呀，这孩子亏虚到了根子上，眼看就要转成脑炎了！”他叫道。“她一直在做些什么来着？看她这样子，像是经受了什么了不得的精神重压。她必须彻底休养、改换环境，多多消遣散心、吃滋补营养的饭食，不然脑筋就要受损了。”
 
 ===Original===
 He left me a bottle of tonic and Mr. and Mrs. M’Swat many fears. Poor kindhearted souls, they got in a great state, and understood about as much of the cause of my breakdown as I do of the inside of the moon. They ascribed it to the paltry amount of teaching and work I had done.

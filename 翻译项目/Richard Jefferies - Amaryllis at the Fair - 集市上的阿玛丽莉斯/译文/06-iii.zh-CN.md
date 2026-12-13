@@ -1,16 +1,16 @@
-## III / 第III章
+## III / 第三章
 
 ===Original===
 “Forty-folds,” went on the master, “be the best keeping potatoes. Thur be so many new sorts now, but they bean’t no good; they be very good for gentlefolk as doan’t know no better, and poor folk as can’t help theirselves. They won’t grow everywhere neither; there bean’t but one patch in our garden as ull grow ’um well. It’s that’s big middle patch. Summat different in the soil thur. There’s a lot, bless you! to be learned before you can grow a potato, for all it looks such a simple thing. Farty-folds﻿—”
 
 ===Chinese===
-“四十褶（Forty-folds），”艾登继续说道，“是最好的耐储存土豆。如今出了那么多新品种，可都不中用；只有那些不懂好歹的绅士淑女才会觉得它们好，穷苦人更是没法子挑拣。也不是哪儿都能种；咱家园子里就那一小块地能种好。就是中间那块大的。那里的土总归有些不同。种土豆学问大着呢，老天爷！看着简单，里头门道多得很。四十褶——”
+“四十褶，”艾登继续说道，“是最好的耐储存土豆。如今出了那么多新品种，可都不中用；只有那些不懂好歹的绅士淑女才会觉得它们好，穷苦人更是没法子挑拣。也不是哪儿都能种；咱家园子里就那一小块地能种好。就是中间那块大的。那里的土总归有些不同。种土豆学问大着呢，老天爷！看着简单，里头门道多得很。四十褶——”
 
 ===Original===
 “Farty-folds!” said Mrs. Iden, imitating his provincial pronunciation with extreme disgust in her tone.
 
 ===Chinese===
-“四十褶！”艾登夫人模仿他的乡土口音，语气里满是厌恶。
+“四十褶！”艾登太太模仿他的乡土口音，语气里满是厌恶。
 
 ===Original===
 “Aw, yes, too,” said Iden. “Varty-volds be ould potatoes, and thur bean’t none as can beat um.”
@@ -28,7 +28,7 @@ The more she showed her irritation at his speech or ways, the more he accentuate
 “Talking with your mouth full,” said Mrs. Iden. It was true, Iden did talk with his mouth full, very full indeed, for he fed heartily. The remark annoyed him; he grunted and spluttered and choked a little﻿—floury things are choky. He got it down by taking a long draught at his quart of strong ale. Splendid ale it was, too, the stuff to induce you to make faces at Goliath. He soon began to talk again.
 
 ===Chinese===
-“满嘴饭说话，”艾登夫人说。这话不假，艾登确实满嘴饭说话，嘴塞得满满的，因为他吃得实在。这话让他恼了；他咕哝着、喷着饭粒、呛了几口——淀粉类的东西容易噎人。他灌下一大口夸脱装的浓啤酒，总算顺了下去。那啤酒确实了得，喝下去能叫你对着歌利亚（Goliath）做鬼脸。他很快又开始说起来。
+“满嘴饭说话，”艾登太太说。这话不假，艾登确实满嘴饭说话，嘴塞得满满的，因为他吃得实在。这话让他恼了；他咕哝着、喷着饭粒、呛了几口——淀粉类的东西容易噎人。他灌下一大口夸脱装的浓啤酒，总算顺了下去。那啤酒确实了得，喝下去能叫你对着歌利亚（Goliath）做鬼脸。他很快又开始说起来。
 
 ===Original===
 “Th’ ould shepherd fetched me these swede greens; I axed un three days ago; I know’d we was going to have this yer mutton. You got to settle these yer things aforehand.”
@@ -40,7 +40,7 @@ The more she showed her irritation at his speech or ways, the more he accentuate
 “Axed,” muttered Mrs. Iden.
 
 ===Chinese===
-“要了，”艾登夫人嘟囔道。
+“要了，”艾登太太嘟囔道。
 
 ===Original===
 “Th’ pigeons have been at um, they be ’mazing fond of um, so be the larks. These be the best as thur was. They be the best things in the world for the blood. Swede greens be the top of all physic. If you can get fresh swede tops you don’t want a doctor within twenty miles. Their’s nothing in all the chemists’ shops in England equal to swede greens”﻿—helping himself to a large quantity of salt.
@@ -52,7 +52,7 @@ The more she showed her irritation at his speech or ways, the more he accentuate
 “What a lot of salt you *do* eat!” muttered Mrs. Iden.
 
 ===Chinese===
-“你可真能吃盐！”艾登夫人嘟囔道。
+“你可真能吃盐！”艾登太太嘟囔道。
 
 ===Original===
 “Onely you must have the real swedes﻿—not thuck stuff they sells in towns; greens they was once p’rhaps, but they be tough as leather, and haven’t got a drop of sap in um. Swedes is onely to be got about March.”
@@ -64,19 +64,19 @@ The more she showed her irritation at his speech or ways, the more he accentuate
 “Pooh! you can get them at Christmas in London,” said Mrs. Iden.
 
 ===Chinese===
-“哼！伦敦圣诞节都能买到，”艾登夫人说。
+“哼！伦敦圣诞节都能买到，”艾登太太说。
 
 ===Original===
 “Aw, can ’ee? Call they swede tops? They bean’t no good; you might as well eat dried leaves. I tell you these are the young fresh green shoots of spring”﻿—suddenly changing his pronunciation as he became interested in his subject and forgot the shafts of irritation shot at him by his wife. “They are full of sap﻿—fresh sap﻿—the juice which the plant extracts from the earth as the active power of the sun’s rays increases. It is this sap which is so good for the blood. Without it the vegetable is no more than a woody fibre. Why the sap should be so powerful I cannot tell you; no one knows, any more than they know *how* the plant prepares it. This is one of those things which defy analysis﻿—the laboratory is at fault, and can do nothing with it.” (“More salt!” muttered Mrs. Iden. “How can you eat such a quantity of salt?”) “There is something beyond what the laboratory can lay hands on; something that cannot be weighed, or seen, or estimated, neither by quantity, quality, or by any means. They analyse champagne, for instance; they find so many parts water, so much sugar, so much this, and so much that; but out of the hundred parts there remain ten﻿—I think it is ten﻿—at all events so many parts still to be accounted for. They escape, they are set down as volatile﻿—the laboratory has not even a distinct name for this component; the laboratory knows nothing at all about it, cannot even name it. But this unknown constituent is the real champagne. So it is with the sap. In spring the sap possesses a certain virtue; at other times of the year the leaf is still green, but useless to us.”
 
 ===Chinese===
-“哎，真有？那也叫瑞典芜菁尖？不中用；跟吃干树叶没两样。我告诉你，这才是春天的嫩芽嫩叶。”他突然改了口音，话题一扯开就忘了妻子甩过来的冷言冷语。“这里面满是汁水——新鲜的汁水——就是植物趁着日头渐强从泥土里汲取的精华。这汁水对血脉好极了。没有它，蔬菜就只是一团粗纤维。为什么这汁水有这般神效，我说不上来；谁也不知道，就像谁也不知道植物*怎么*制出这汁水似的。这类事就是没法分析——实验室没辙，什么也做不了。”（“又加盐！”艾登夫人嘟囔道，“你怎么吃得了这么多盐？”）“有些东西是实验室够不着的；没法称重、没法看见、没法估量，不管从数量、质量还是什么法子都测不出来。就拿香槟来说吧；他们分析出多少水、多少糖、多少这个、多少那个；可一百份里头还剩十份——我想是十份——反正有好些份还没搞明白。那些成分溜走了，被归为挥发物——实验室连个确切的名字都叫不上来；实验室对它一窍不通，连名字都给不出。可正是这未知成分才是真正的香槟。汁水也是这个理儿。春天的汁水有某种功效；一年里其他时候叶子还是绿的，对我们却没用了。”
+“哎，真有？那也叫瑞典芜菁尖？不中用；跟吃干树叶没两样。我告诉你，这才是春天的嫩芽嫩叶。”他突然改了口音，话题一扯开就忘了妻子甩过来的冷言冷语。“这里面满是汁水——新鲜的汁水——就是植物趁着日头渐强从泥土里汲取的精华。这汁水对血脉好极了。没有它，蔬菜就只是一团粗纤维。为什么这汁水有这般神效，我说不上来；谁也不知道，就像谁也不知道植物*怎么*制出这汁水似的。这类事就是没法分析——实验室没辙，什么也做不了。”（“又加盐！”艾登太太嘟囔道，“你怎么吃得了这么多盐？”）“有些东西是实验室够不着的；没法称重、没法看见、没法估量，不管从数量、质量还是什么法子都测不出来。就拿香槟来说吧；他们分析出多少水、多少糖、多少这个、多少那个；可一百份里头还剩十份——我想是十份——反正有好些份还没搞明白。那些成分溜走了，被归为挥发物——实验室连个确切的名字都叫不上来；实验室对它一窍不通，连名字都给不出。可正是这未知成分才是真正的香槟。汁水也是这个理儿。春天的汁水有某种功效；一年里其他时候叶子还是绿的，对我们却没用了。”
 
 ===Original===
 “I shall have some vinegar,” said Mrs. Iden, defiantly, stretching out her hand to the cruet.
 
 ===Chinese===
-“我要加点醋，”艾登夫人挑衅地伸出手去拿醋瓶。
+“我要加点醋，”艾登太太挑衅地伸出手去拿醋瓶。
 
 ===Original===
 Mr. Iden made a wry face, as if the mere mention of vinegar had set his teeth on edge. He looked the other way and ate as fast as he could, to close his eyes to the spectacle of anyone spoiling the sappy swede greens with nauseous vinegar. To his system of edible philosophy vinegar was utterly antagonistic﻿—destructive of the sap-principle, altogether wrong, and, in fact, wicked, as destroying good and precious food.
@@ -112,7 +112,7 @@ He cut a slice to show her, and then tossed the slice across the table so accura
 “Why ever couldn’t you pass it on the tray?” said Mrs. Iden. “Flinging in that manner! I hate to see it.”
 
 ===Chinese===
-“你用托盘递一下不成吗？”艾登夫人说，“这样甩来甩去！看着就烦。”
+“你用托盘递一下不成吗？”艾登太太说，“这样甩来甩去！看着就烦。”
 
 ===Original===
 Amaryllis, as in duty bound, in appearance took the lesson in bread-cutting to heart, as she had done twenty times before. But she knew she should still cut a loaf in the same dangerous style when out of his sight. She could not do it in the safe way﻿—it was so much easier in the other; and if she did cut her hand she did not greatly care.
@@ -130,7 +130,7 @@ Amaryllis, as in duty bound, in appearance took the lesson in bread-cutting to h
 “Whatever *are* you going to do now?” asked Mrs. Iden, who knew perfectly well.
 
 ===Chinese===
-“你*又要*干什么？”艾登夫人问道，心里其实门儿清。
+“你*又要*干什么？”艾登太太问道，心里其实门儿清。
 
 ===Original===
 “Going to warm the plate.” He went out into the kitchen, sat down by the fire, and carefully warmed his plate for a second helping.
@@ -142,7 +142,7 @@ Amaryllis, as in duty bound, in appearance took the lesson in bread-cutting to h
 “I should think you couldn’t want any more,” said Mrs. Iden when he came back. “You had enough the first time for three.”
 
 ===Chinese===
-“我看你该吃不下了，”他回来时艾登夫人说，“你头一份够三个人吃的。”
+“我看你该吃不下了，”他回来时艾登太太说，“你头一份够三个人吃的。”
 
 ===Original===
 But Iden, who had the appetite of a giant, and had never ruined his digestion with vinegar or sauces, piled another series of thick slices on his plate, now hot to liquefy the gravy, and added to the meat a just proportion of vegetables. In proportion and a just mixture the secret of eating successfully consisted, according to him.
@@ -160,7 +160,7 @@ First he ate a piece of the dark brown mutton, this was immediately followed by 
 This order of mouthfuls had been explained over and over again to the family, and if they felt that he was in a more than usually terrible mood, and if they felt his gaze upon them, the family to some extent submitted. Neither Mrs. Iden nor Amaryllis, however, could ever educate their palates into this fixed sequence of feeding; and, if Iden was not in a very awful and Jovelike mood, they wandered about irregularly in their eating. When the dinner was over (and, indeed, before it began) they had a way of visiting the larder, and “picking” little fragments of pies, or cold fowl, even a cold potato, the smallest mug﻿—a quarter of a pint of the Goliath ale between them, or, if it was to be had, a sip of port wine. These women were very irrational in their feeding; they actually put vinegar on cold cabbage; they gloated over a fragment of pickled salmon about eleven o’clock in the morning. They had a herring sometimes for tea﻿—the smell of it cooking sent the master into fits of indignation, he abominated it so, but they were so hardened and lost to righteousness they always repeated the offence next time the itinerant fish-dealer called. You could not drum them into good solid, straightforward eating.
 
 ===Chinese===
-这套吃法顺序他跟家人翻来覆去讲了多少遍，要是他们觉出他心情格外糟，要是感到他在盯着他们看，一家子多少会顺从些。可艾登夫人和阿玛丽莉斯的舌头怎么也教不会按固定顺序吃；只要艾登没有一副雷霆万钧、天神下凡的架势，她们吃起东西来就乱了套。饭一吃完（其实还没开饭她们就这样），她们总要去食品储藏室转转，"偷"点馅饼渣子、冷鸡肉，哪怕是冷土豆，再分喝一小杯——半品脱歌利亚啤酒，要是有酒的话，就抿一口波特酒。这母女俩吃东西全无章法；她们居然往冷卷心菜上浇醋；上午十一点来钟还对着一小块腌鲑鱼垂涎欲滴。有时候喝茶时还要来条鲱鱼——那鱼一下锅，主人就气得七窍生烟，他最厌恶这个，可她们脸皮厚了，忘了正道，下回鱼贩子一来照买不误。你没法把她们训成规规矩矩、老老实实吃饭的人。
+这套吃法顺序他跟家人翻来覆去讲了多少遍，要是他们觉出他心情格外糟，要是感到他在盯着他们看，一家子多少会顺从些。可艾登太太和阿玛丽莉斯的舌头怎么也教不会按固定顺序吃；只要艾登没有一副雷霆万钧、天神下凡的架势，她们吃起东西来就乱了套。饭一吃完（其实还没开饭她们就这样），她们总要去食品储藏室转转，“偷”点馅饼渣子、冷鸡肉，哪怕是冷土豆，再分喝一小杯——四分之一品脱歌利亚麦酒，要是有酒的话，就抿一口波特酒。这母女俩吃东西全无章法；她们居然往冷卷心菜上浇醋；上午十一点来钟还对着一小块腌鲑鱼垂涎欲滴。有时候喝茶时还要来条鲱鱼——那鱼一下锅，主人就气得七窍生烟，他最厌恶这个，可她们脸皮厚了，忘了正道，下回鱼贩子一来照买不误。你没法把她们训成规规矩矩、老老实实吃饭的人。
 
 ===Original===
 They generally had a smuggled bit of pastry to eat in the kitchen after dinner, for Mr. Iden considered that no one could need a second course after first-rate mutton and forty-folds. A morsel of cheese if you liked﻿—nothing more. In summer the great garden abounded with fruit; he would have nothing but rhubarb, rhubarb, rhubarb, day after day, or else black-currant pudding. He held that black currants were the most wholesome fruit that grew; if he fancied his hands were not quite clean he would rub them with black-currant leaves to give them a pleasant aromatic odour (as ladies use scented soap). He rubbed them with walnut-leaves for the same purpose.
@@ -184,7 +184,7 @@ I assure you it is a very important matter this eating, a man’s fortune depend
 The soundest and most wholesome food in the world was set on Mr. Iden’s table; you may differ from his system, but you would have enjoyed the dark brown mutton, the floury potatoes, the fresh vegetables and fruit and salad, and the Goliath ale.
 
 ===Chinese===
-摆在艾登先生餐桌上的，是世上最地道、最有益的食物；你也许不认同他的理论，但那深褐色的羊肉、粉糯的土豆、新鲜的蔬果沙拉和歌利亚啤酒，你一定吃得开心。
+摆在艾登先生餐桌上的，是世上最地道、最有益的食物；你也许不认同他的理论，但那深褐色的羊肉、粉糯的土豆、新鲜的蔬果沙拉和歌利亚麦酒，你一定吃得开心。
 
 ===Original===
 When he had at last finished his meal he took his knife and carefully scraped his crumbs together, drawing the edge along the cloth, first one way and then the other, till he had a little heap; for, eating so much bread, he made many crumbs. Having got them together, he proceeded to shovel them into his mouth with the end of his knife, so that not one was wasted. Sometimes he sprinkled a little moist sugar over them with his finger and thumb. He then cut himself a slice of bread and cheese, and sat down with it in his armchair by the fire, spreading his large red-and-yellow silk handkerchief on his knee to catch the fragments in lieu of a plate.
@@ -196,4 +196,4 @@ When he had at last finished his meal he took his knife and carefully scraped hi
 “Why can’t you eat your cheese at the table, like other people?” said Mrs. Iden, shuffling her feet with contemptuous annoyance. A deep grunt in the throat was the answer she received; at the same time he turned his armchair more towards the fire, as much as to say, “Other people are nothing to me.”
 
 ===Chinese===
-“你就不能像别人一样在桌上吃奶酪吗？”艾登夫人说，轻蔑地挪了挪脚。她得到的回应是喉咙深处一声闷哼；同时他把扶手椅又转向炉火一些，意思是说："别人管我什么事。"
+“你就不能像别人一样在桌上吃奶酪吗？”艾登太太说，轻蔑地挪了挪脚。她得到的回应是喉咙深处一声闷哼；同时他把扶手椅又转向炉火一些，意思是说：“别人管我什么事。”

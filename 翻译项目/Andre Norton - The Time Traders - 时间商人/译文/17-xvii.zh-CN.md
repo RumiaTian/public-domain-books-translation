@@ -1,4 +1,4 @@
-## XVII
+## XVII / 第十七章
 
 ===Original===
 The preparations for Foscar's funeral went on through the night. A wooden structure, made up of tied fagots dragged in from the woodland, grew taller beyond the big tribal camp. The constant crooning wail of the women in the tents produced a minor murmur of sound, enough to drive a man to the edge of madness. Ross had been left under guard where he could watch it all, a refinement of torture which he would earlier have believed too subtle for Ennar. Though the older men carried minor commands among the horsemen, because Ennar was the closest of blood kin among the adult males, he was in charge of the coming ceremony.

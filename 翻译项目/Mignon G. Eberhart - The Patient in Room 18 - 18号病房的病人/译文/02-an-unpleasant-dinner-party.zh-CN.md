@@ -9,11 +9,11 @@ The south wing is the most recently rebuilt wing of St. Ann’s, and time was w
 
 I do not know whether this situation is due to the patients mysteriously getting wind of Room 18’s history, in spite of the nurses being forbidden to speak of the unfortunate affair, or to the undoubtedly sinister aspect the room has managed to acquire. This latter has puzzled me more than a little. The room has the same hygienic and utilitarian furniture it always had, the same southeast corner location, the same outlook of close-encircling orchard and dense green shrubbery, though, of course, the shades are drawn to a decorous length, and the same rubberized floor covering. It is true that the last item may somewhat induce the atmosphere of the repellent that Eighteen’s very walls seem to exude, because it holds, despite the efforts of various scrubwomen, a certain darkish stain there at the foot of the narrow bed.
 ===Chinese===
-圣安医院是一所老医院，一大片风渍斑驳的红砖与青翠的常春藤堆垒在一起，铺展在撒切尔山的山坡上，位于B——城略偏东南的地方。这座建筑虽经翻修、四下添建，却仍保留着厚重坚固的墙壁、愈疮木与胡桃木的木作、宽大的老式房间，以及那种堂皇威严的总体气派——正是这宅子在那浮夸炫耀的九十年代里号称「撒切尔宅邸」时的风貌。
+圣安医院是一所老医院，一大片风渍斑驳的红砖与青翠的常春藤堆垒在一起，铺展在撒切尔山的山坡上，位于B——城略偏东南的地方。这座建筑虽经翻修、四下添建，却仍保留着厚重坚固的墙壁、桉木与胡桃木的木作、宽大的老式房间，以及那种堂皇威严的总体气派——正是这宅子在那浮夸炫耀的九十年代里号称“撒切尔宅邸”时的风貌。
 
 岁月也带来了改变：一扇扇低矮宽大的窗户、现代化的给排水、电灯、每层楼一部电话，还有后来添建的几片侧翼——砖墙都仔细做旧出风渍的颜色，与原先的墙壁融为一体，这些只是其中几样。正门朝西，好一派气派排场：厚重的门扉、高大的石灰华廊柱、弯月形的车道。但在南面，在南翼的尽头，还有另一个不那么气派的入口：一座半圆形的殖民式小门廊，一扇玻璃格门，从静悄悄的医院走廊径直通向一线窄窄的草地，再往外便是灌木丛、苹果园、柳树和一丛丛茂密的枞树。从这扇门同样有一条小径，盘山而上、绕山而行；而在林木灌丛低处更远的地方，一条尘土飞扬、少有人走的公路蜿蜒而去。
 
-南翼是圣安医院最新翻建的一片病区；曾几何时，18号病房（Room 18）是整片侧翼里最明亮、最向阳的房间。我说的是，曾几何时。如今，18号病房每星期由两名学生护士定期清扫掸尘两次。办公室主管琼斯小姐偶尔也想往18号病房里收病人，可城里的病人对那些报纸标题记得太清楚了——诸如**「18号病房夺走第三条人命」**——一听见那个意味深长的号码便一口回绝。外地来的病人也同样棘手：他们虽然二话不说就住进分派的房间，可不出几个小时，必定要求换房。有一回我们试着给整片侧翼换一套房号，结果毫无区别。18号病房还是18号病房，安排进去的病人除一人之外，从没有一个待过午夜。
+南翼是圣安医院最新翻建的一片病区；曾几何时，18号病房（Room 18）是整片侧翼里最明亮、最向阳的房间。我说的是，曾几何时。如今，18号病房每星期由两名学生护士定期清扫掸尘两次。办公室主管琼斯小姐偶尔也想往18号病房里收病人，可城里的病人对那些报纸标题记得太清楚了——诸如**“18号病房夺走第三条人命”**——一听见那个意味深长的号码便一口回绝。外地来的病人也同样棘手：他们虽然二话不说就住进分派的房间，可不出几个小时，必定要求换房。有一回我们试着给整片侧翼换一套房号，结果毫无区别。18号病房还是18号病房，安排进去的病人除一人之外，从没有一个待过午夜。
 
 我说不准这种局面，究竟是病人神不知鬼不觉地听到了18号病房的往事——尽管护士们都被严禁谈起那桩不幸的事件——还是因为这间病房不知怎么攒下的一副毋庸置疑的阴森面目。后面这一桩更让我百思不解。房间还是原先那些卫生而实用的家具，还是原先那个东南角的位置，还是原先窗外紧逼环抱的果园与浓绿灌木的景致——当然，遮光帘都规规矩矩拉到得体的长度——脚下也还是原先那块橡胶地垫。说句实话，最后这一样，倒确实可能添几分18号病房连四壁都仿佛往外渗的那股可憎气息：任凭清洁女工们怎么擦洗，窄床床脚处那一块颜色暗沉的污渍始终除不掉。
 
@@ -26,7 +26,7 @@ The night it began, Corole Letheny had a dinner party up at the doctor’s cotta
 ===Chinese===
 事实是：在那间死寂得过头的房间里待上五分钟，我的后腰便窜上一阵阵寒意，手心沁出黏湿的冷汗，心里升起一股说不清道不明、却又急不可耐的逃跑欲望。而我这个人，肠胃结实，没有神经质，也几乎没什么想象力。
 
-而在第二班那漫长黑暗的时辰里，从午夜到清晨，我至今仍要躲开18号病房（Room 18）那扇紧闭的、神秘兮兮的房门！
+而在第二班那漫长黑暗的时辰里，从午夜到清晨，我至今仍要躲开18号病房那扇紧闭的、神秘兮兮的房门！
 
 事情开始的那个晚上，科罗尔·莱瑟尼在山坡上的医生小屋里设了一席晚宴——小屋就在南门那条小径的尽头。傍晚较晚的时候，她匆匆打来电话，邀我和梅达·戴去。这场晚宴看来是为莱瑟尼医生的一位朋友、一位年轻的土木工程师设的：他从乌拉圭的一座桥赶往俄国的另一座桥，途中不期而至。平日我不喜欢科罗尔的晚宴，那类宴席总带着一股不合我口味的异国情调；可旅行故事和工程师对我的诱惑不相上下，何况那晚我到午夜才去接班，我便应承下来。梅达费了些口舌才请动，她看上去确实异乎寻常地不情愿；我站在她身旁听她接电话，觉得她的语气实在算不上客气。
 
@@ -43,17 +43,17 @@ Maida nodded, giving me the straight look from her intensely blue eyes that I ha
 
 “Do so, by all means,” she agreed. “And put your hair up high on your head.”
 ===Chinese===
-「算了，」她挂上听筒、科罗尔那副热辣沙哑的嗓音随之消失后，我说。「算了。说不定还挺有意思呢。再说，今晚圣安医院这边可是吃冷烤牛肉的日子。」
+“算了，”她挂上听筒、科罗尔那副热辣沙哑的嗓音随之消失后，我说。“算了。说不定还挺有意思呢。再说，今晚圣安医院这边可是吃冷烤牛肉的日子。”
 
 梅达笑了。
 
-「科罗尔的晚宴常常是——挺有意思，」她话里带着几分刻薄。「我本不该去的，可她这回真是焦头烂额了。那位先生今天下午刚到，明天一早就走。科罗尔也知道，我们俩这两个星期都值第二班，十二点以前都能离开医院。」
+“科罗尔的晚宴常常是——挺有意思，”她话里带着几分刻薄。“我本不该去的，可她这回真是焦头烂额了。那位先生今天下午刚到，明天一早就走。科罗尔也知道，我们俩这两个星期都值第二班，十二点以前都能离开医院。”
 
-「我想，」我们方才被叫到办公室接电话，此刻信步往回走，沿着那条通往南翼的窄走廊，我若有所思地说，「我想我就穿那条银纱裙吧。」
+“我想，”我们方才被叫到办公室接电话，此刻信步往回走，沿着那条通往南翼的窄走廊，我若有所思地说，“我想我就穿那条银纱裙吧。”
 
 梅达点点头，用她那双极蓝的眼睛直直看了我一眼——她在圣安医院当资深护士的这三年里，我早已深深喜欢上这种直率的注视。
 
-「一定穿，」她表示赞成。「再把头发高高地盘到头顶上去。」
+“一定穿，”她表示赞成。“再把头发高高地盘到头顶上去。”
 
 ===Original===
 Maida professes to a great admiration for my hair, and I daresay it is well enough in its way; that is, if you like red hair and plenty of it. I have never cut it; no woman of my years, especially one with a high-bridged nose and inclined to embonpoint, freckles, and ground-grippers, should cut her hair.
@@ -66,11 +66,11 @@ Six caught at a fold of my dress admiringly.
 ===Chinese===
 梅达自称对我的头发极为倾慕；我敢说我的头发也自有可观之处——就是说，假如你喜欢红头发，而且多多益善的话。我从未剪过它；我这个年纪的女人——尤其是一个鼻梁高挺、体态渐趋丰腴、脸上有雀斑、脚踩平底鞋的女人——是不该剪头发的。
 
-后来，我穿上那身银纱裙，外面罩一件深色丝绸外衣压住盛装——六月的夜已经转阴了——又悄悄溜进南翼，最后巡视一遍，确认一切照常。我在这片侧翼当主管护士的年头多得不愿细数，自然而然有一种责任感。我发现晚饭早已开过，七点钟体温量毕，17号病房的伤寒恢复期病人热度略退，6号病房的新打石膏也舒服了些。
+后来，我穿上那身银纱裙，外面罩一件深色丝绸外衣压住盛装——六月的夜已经转阴了——又悄悄溜进南翼，最后巡视一遍，确认一切照常。我在这片侧翼当主管护士的年头多得不愿细数，自然而然有一种责任感。我发现晚饭早已开过，七点钟体温量毕，11号病房的伤寒恢复期病人热度略退，6号病房的新打石膏也舒服了些。
 
 6号病房的小家伙羡慕地一把揪住我的裙褶。
 
-「打扮得这么漂亮？」他说。他是个好孩子，髋骨结核，过去六个月一直打着石膏。
+“打扮得这么漂亮？”他说。他是个好孩子，髋骨结核，过去六个月一直打着石膏。
 
 ===Original===
 “Isn’t she fine?” said Maida from the doorway. I saw the boy’s eyes widen before I turned toward her.
@@ -85,17 +85,17 @@ Maida laughed a little tremulously; the compliment in his eyes was pathetically 
 
 “Oh﻿—all right,” said Sonny gamely.
 ===Chinese===
-「她好看吧？」梅达在门口说道。我还没转身，先看见那孩子的眼睛睁大了。
+“她好看吧？”梅达在门口说道。我还没转身，先看见那孩子的眼睛睁大了。
 
 我早已看惯了那身凛然白色制服的梅达。此刻她乌黑的头发、剑一般锐利的蓝眼睛、还有稍一激动便烧上双颊与嘴唇的灼灼绯红——这一切，衬在一条午夜蓝的轻软贴身晚礼服之上，那裙子又仿佛薄薄结了一层水晶珠子的寒霜——给我的震动，与对那孩子的相差无几。
 
-「嚯！」他终于吁出一口气。
+“嚯！”他终于吁出一口气。
 
 梅达有点发颤地笑了；他眼睛里的赞美真挚得叫人心头发酸。
 
-「别傻了，桑尼，」她说，蓝眼睛却亮闪闪的。「新石膏怎么样？」
+“别傻了，桑尼，”她说，蓝眼睛却亮闪闪的。“新石膏怎么样？”
 
-「哦——还行，」桑尼硬撑着说。
+“哦——还行，”桑尼硬撑着说。
 
 ===Original===
 “I’ll come in and tell you about the party when we get back,” promised Maida (knowing that in the agony of a ten-hour-old cast he would still be awake).
@@ -110,11 +110,11 @@ The path is not wide enough for two abreast, so Maida preceded me and I found my
 
 Well, we found Corole waiting for us and the other guests already having cocktails. Dr. Letheny greeted me as meticulously as if we had not operated together that very morning. He was a tall man, dark and thin, with an extraordinarily precise manner, and was almost too correct as to dress. He lingered a little over taking Maida’s wrap and said something in a low voice that I did not understand, though Maida replied briefly and turned away, her slim black eyebrows registering annoyance.
 ===Chinese===
-「等我们回来，我进来把晚宴的事讲给你听，」梅达许诺道（她知道，石膏打上去才十个钟头，那股难熬的痛劲儿还没过去，他准还醒着）。
+“等我们回来，我进来把晚宴的事讲给你听，”梅达许诺道（她知道，石膏打上去才十个钟头，那股难熬的痛劲儿还没过去，他准还醒着）。
 
-「嚯，」桑尼又说，「真的吗，戴小姐？」
+“嚯，”桑尼又说，“真的吗，戴小姐？”
 
-「真的，」梅达说，带着她那种一本正经的诚恳——那正是她的动人之处之一。「好了吗，萨拉？」
+“真的，”梅达说，带着她那种一本正经的诚恳——那正是她的动人之处之一。“好了吗，萨拉？”
 
 我跟着梅达出了病房，沿走廊往南走到侧翼尽头。一出门，穿过小门廊，便踏上了那条小径——它蜿蜒穿过果园，跨过一座小桥，又穿过一片甜香弥漫的苜蓿地，通向莱瑟尼小屋。
 
@@ -131,7 +131,7 @@ Then my eyes were caught by a blond young giant who advanced as Corole spoke.
 ===Chinese===
 巴尔曼医生——莱瑟尼医生的助手——也在场：中等身材，瘦长条个子，一张清瘦苍白的脸，高高的、一团和气的额头，一双若有所思的眼睛平日总显得心不在焉、迷迷瞪瞪，下巴上一撮尖尖的稀疏胡子照例歪在一边——因为他有用那双细长的、染着酸渍的手指捻胡子的习惯。他那头稀疏的浅色头发乱蓬蓬的，早该理了，领结系得歪歪扭扭，礼服倒是规规矩矩，只是式样陈旧。
 
-弗雷德·海耶克医生也在——姓氏读作「Hiyek」，学生护士们背地里轻佻地拿他叫「Hijack（劫匪）」。他是住在医院里的实习医生，夜里接电话，管换药和处理急症，总之处处得用。他比另外两位医生年轻许多，不过看那成熟结实的身板，谁也猜不出这一点。他长着一颗方脑袋，红彤彤的脸上带出几分外国气，那一撇黑色小胡子更添了这层意思；一双深色眼睛，眼睑略斜，衬得眼睑对眼睛来说小了些，于是透出一种局促、压抑的奇怪印象。不过他举止和气，神色鲜活健旺，倒也不惹人厌。
+弗雷德·海耶克医生也在——姓氏读作“Hiyek”，学生护士们背地里轻佻地拿他叫“Hijack（劫匪）”。他是住在医院里的实习医生，夜里接电话，管换药和处理急症，总之处处得用。他比另外两位医生年轻许多，不过看那成熟结实的身板，谁也猜不出这一点。他长着一颗方脑袋，红彤彤的脸上带出几分外国气，那一撇黑色小胡子更添了这层意思；一双深色眼睛，眼睑略斜，衬得眼睑对眼睛来说小了些，于是透出一种局促、压抑的奇怪印象。不过他举止和气，神色鲜活健旺，倒也不惹人厌。
 
 接着，我的目光被一个金发的年轻巨人攫住了。科罗尔一开口，他便迎上前来。
 
@@ -144,7 +144,7 @@ And just then Huldah, Corole’s one maid, announced dinner somewhat breathlessl
 
 The soup was bad and the fish poorly seasoned, but the Virginia-baked ham was delicious and I found myself warming to the soft, wavering lights, the gleam of silver and glass and flowers, the white and black contrasts presented by the men setting off Maida’s red-and-white beauty and Corole’s rather blatant charm. Corole had charm, in spite of my questionable adjective﻿—charm of a sort rather flagrant and too warm, but still it was difficult not to fall a little under its sway. She sat at the foot of the table with Jim Gainsay on one side and Dr. Hajek on the other. Her hair was arranged in flat, metallic, gold waves and she wore a strange gown of gold sequins with gleams of green showing through. It clung smoothly to her and was extremely low in the back, showing Corole’s brownish skin almost to the waist, and I could not help speculating on the probable reaction of our board of directors to such a gown worn by our head doctor’s housekeeper. Corole was a cousin of Dr. Letheny’s and had kept house for him since the death of old Madame Letheny. We knew little of her history and I should have liked to know more, though I am not inquisitive. I often wondered what circumstances produced the brown-skinned, gold-haired Corole we knew. She was a great deal like a luxuriant Persian cat; she even had topaz eyes and a peculiarly lazy grace.
 ===Chinese===
-「吉姆·盖恩赛，」她一面给梅达递鸡尾酒，一面隔着那奶油般棕色的肩膀，随口咕哝了一声。
+“吉姆·盖恩赛，”她一面给梅达递鸡尾酒，一面隔着那奶油般棕色的肩膀，随口咕哝了一声。
 
 他对我客客气气地应付了一句什么，我却看见他那双锐利的眼睛飞向梅达，在那里流连不去，仿佛再也挪不开；而我呢，正好从容不迫地打量起这个高挑的年轻人——手脸晒成古铜色，在世界各地造桥，看上去倒像刚出大学校门没多久。可不是嘛，他一手托着敞开的白金薄烟盒，盒面上还闪着一枚兄弟会徽记——他敞着盒盖，像是正要抽出一支烟，一见梅达便在半截里定住了。不过细看之下，我不得不修正这仓促的判断。他眼角有了皱纹；晒黑的双眉平平一线，深不可测，几乎在鼻梁上连成一片；下巴瘦削，透着几分狠劲；熨帖的塔士多礼服下面，是肌肉虬结的线条，没有一两多余的肉。这是一个惯于跟男人打交道的人；岂止打交道，还能把人捏塑得合乎自己的用途——否则我真是看走了眼。
 
@@ -165,13 +165,13 @@ The conversation during the dinner was rather languid. Corole did not seem much 
 ===Chinese===
 席间的谈话颇为有气无力。科罗尔似乎并不怎么把这顿晚饭放在心上，只是有些心不在焉，一边机械地——虽说是单方面地——向吉姆·盖恩赛调情，而盖恩赛的眼睛却只装着梅达一个人。这一点我看得清清楚楚，其余人似乎谁也没有察觉——或许莱瑟尼医生是个例外，他隔着那几乎遮住一双细长黑眼睛的缭绕烟幕，什么都看在眼里。巴尔曼医生则一门心思扑在饭菜上，还坦然承认自己先前惦记着一个实验，一整天没顾上吃东西。
 
-「可你还是丢下实验，来赴我的晚宴了，」科罗尔笑着说。
+“可你还是丢下实验，来赴我的晚宴了，”科罗尔笑着说。
 
-「哦，不，」巴尔曼医生平平地说，拌着沙拉，头也不抬。「反正我已经做完了。」
+“哦，不，”巴尔曼医生平平地说，拌着沙拉，头也不抬。“反正我已经做完了。”
 
-「哦，」科罗尔说。莱瑟尼医生薄薄的嘴角弯起一丝几不可察的弧度。
+“哦，”科罗尔说。莱瑟尼医生薄薄的嘴角弯起一丝几不可察的弧度。
 
-「这么说，你一直在乌拉圭造桥？」我向吉姆·盖恩赛发话。他把锐利的目光稳稳转向我。
+“这么说，你一直在乌拉圭造桥？”我向吉姆·盖恩赛发话。他把锐利的目光稳稳转向我。
 
 ===Original===
 “Yes.”
@@ -186,15 +186,15 @@ The conversation during the dinner was rather languid. Corole did not seem much 
 
 Corole’s eyelids flickered.
 ===Chinese===
-「是的。」
+“是的。”
 
-「我猜乌拉圭如今繁荣、欧化、文明了吧？」我接着说，指望引他讲讲那些想必遭遇过的奇险。我有一副探险家的天性和深居简出的习惯，只好借别人的嘴过旅行的瘾。
+“我猜乌拉圭如今繁荣、欧化、文明了吧？”我接着说，指望引他讲讲那些想必遭遇过的奇险。我有一副探险家的天性和深居简出的习惯，只好借别人的嘴过旅行的瘾。
 
-「是的。不过偏远些的地方，在某些方面，还是当年的『东方地带』（Banda Oriental）。」
+“是的。不过偏远些的地方，在某些方面，还是当年的‘东方地带’（Banda Oriental）。”
 
-「东方地带？」科罗尔一脸茫然。
+“东方地带？”科罗尔一脸茫然。
 
-「就是『英格兰失去的那片紫色土地』呀，」梅达轻声说；盖恩赛的眼睛立刻带着兴致迎上她的目光——是兴致，还有点别的什么。
+“就是‘英格兰失去的那片紫色土地’呀，”梅达轻声说；盖恩赛的眼睛立刻带着兴致迎上她的目光——是兴致，还有点别的什么。
 
 科罗尔的眼皮颤了一下。
 
@@ -209,15 +209,15 @@ The night had turned unbelievably sultry while we sat at the table, so hot that 
 
 “On radios,” suggested Gainsay blandly.
 ===Chinese===
-「咖啡就送到医生书房去吧，赫尔达，」她说。「把窗子都打开。」
+“咖啡就送到医生书房去吧，赫尔达，”她说。“把窗子都打开。”
 
 我们坐在餐桌旁的这工夫，夜竟闷热得叫人难以置信，热得连细蜡烛吐出的气息都叫人受不了。所以离开餐桌、到莱瑟尼医生书房里那些厚垫大椅长榻上各自安顿下来时，我想人人都松了口气。桌上那一盏灯就够了，尽管大半个房间都浸在暗影里——一种颇不祥的绿幽幽的暗影，因为灯罩是绿绸的，还垂着流苏。窗子都推到了顶，却没有一丝风动，连在这山的迎风面也是如此；四下静极了，静得能听见山下果园里纺织娘和蟋蟀的鸣声，还有医院敞开的窗口里飘出的隐约无线电乐声——医院的灯火隔着树影，发出滞暗的光。
 
-「医院里还有收音机？」吉姆·盖恩赛觉得有趣，问道。
+“医院里还有收音机？”吉姆·盖恩赛觉得有趣，问道。
 
-「天哪，当然有！」莱瑟尼医生的嗓音紧绷带刺。「吉姆，你脱离尘世太久啦，竟不知道一家时髦医院必须备齐所有最新的花样，包括市面上最好的收音机，还有专线接进每个病房的特制扬声器。这种花样上头糟蹋掉的钱，」他辛酸地补了一句，「若用在别处，不知能派上多少倍的用场。要是我们所有的钱都得扔在——扔在草坪和花卉上——」他不耐烦地朝医院那边一挥手——「扔在我们几乎从来不用的贵重器械上、八千美元一辆的救护车上、做旧的砖墙上，扔在——」
+“天哪，当然有！”莱瑟尼医生的嗓音紧绷带刺。“吉姆，你脱离尘世太久啦，竟不知道一家时髦医院必须备齐所有最新的花样，包括市面上最好的收音机，还有专线接进每个病房的特制扬声器。这种花样上头糟蹋掉的钱，”他辛酸地补了一句，“若用在别处，不知能派上多少倍的用场。要是我们所有的钱都得扔在——扔在草坪和花卉上——”他不耐烦地朝医院那边一挥手——“扔在我们几乎从来不用的贵重器械上、八千美元一辆的救护车上、做旧的砖墙上，扔在——”
 
-「扔在收音机上，」盖恩赛不动声色地替他补全。
+“扔在收音机上，”盖恩赛不动声色地替他补全。
 
 ===Original===
 Dr. Letheny smiled faintly but the hand that lit a fresh cigarette seemed a little unsteady.
@@ -232,13 +232,13 @@ Dr. Letheny smiled faintly but the hand that lit a fresh cigarette seemed a lit
 ===Chinese===
 莱瑟尼医生淡淡一笑，可点起新一支烟的那只手，似乎有些不稳。
 
-「扔在收音机上，」他表示同意。
+“扔在收音机上，”他表示同意。
 
-「不过话说回来，您是对的，莱瑟尼医生。」巴尔曼医生——他方才显然正专心消化晚餐——突然开口，吓了我一跳。他踱到窗前，双手插在口袋里，站在那儿俯望圣安医院的灯火。
+“不过话说回来，您是对的，莱瑟尼医生。”巴尔曼医生——他方才显然正专心消化晚餐——突然开口，吓了我一跳。他踱到窗前，双手插在口袋里，站在那儿俯望圣安医院的灯火。
 
-「您是对的，」他重复道。「哪怕那底下糟蹋的钱给我一半，我今天下午失败的那个实验说不定就成了。」他话音里的怨愤阴沉得厉害，我想我们都有点心惊、有点不自在——所有人，除了科罗尔；她的心绪向来不轻易示人，此刻正在灯旁摆弄煮咖啡的壶。灯光把她那金发一道道扁平的波浪照得分明。
+“您是对的，”他重复道。“哪怕那底下糟蹋的钱给我一半，我今天下午失败的那个实验说不定就成了。”他话音里的怨愤阴沉得厉害，我想我们都有点心惊、有点不自在——所有人，除了科罗尔；她的心绪向来不轻易示人，此刻正在灯旁摆弄煮咖啡的壶。灯光把她那金发一道道扁平的波浪照得分明。
 
-「咖啡好了，」她哑声说。「咖啡就该这样：黑如夜，热如地狱，甜如爱情。」她把那盏小小的杯子递给盖恩赛。
+“咖啡好了，”她哑声说。“咖啡就该这样：黑如夜，热如地狱，甜如爱情。”她把那盏小小的杯子递给盖恩赛。
 
 ===Original===
 Well, the rest of us had heard her say that before and Gainsay did not appear to hear her now. I could see that she was hesitating on the verge of repetition, but she was too wise for that.
@@ -251,11 +251,11 @@ Well, the rest of us had heard her say that before and Gainsay did not appear to
 ===Chinese===
 唉，我们其余人早听她把这套话说过了，而盖恩赛此刻似乎也没听见。我看得出她正踌躇着要不要再来一遍，好在她够精明，没有那样做。
 
-「那些不必要的开支，您就没法叫停吗？」盖恩赛问。
+“那些不必要的开支，您就没法叫停吗？”盖恩赛问。
 
-「叫停？」莱瑟尼医生刻薄地笑了。「这医院是私人捐资供养的，董事会又是一帮无知自负的蠢驴——怎么叫停！就拿镭这件事来说吧。他们非要买整整一克镭不可。他们听说过镭。别的医院有镭。那我们就非有镭不可，于是镭就买下了。可是试着同他们谈谈研究，谈谈为老毛病找一种新药，谈谈实验室、器械、钻研的必要——你想请他们看一眼自家肥肚皮正前方以外的东西，就跟想叫停那场正在逼近的雷雨一样难。」
+“叫停？”莱瑟尼医生刻薄地笑了。“这医院是私人捐资供养的，董事会又是一帮无知自负的蠢驴——怎么叫停！就拿镭这件事来说吧。他们非要买整整一克镭不可。他们听说过镭。别的医院有镭。那我们就非有镭不可，于是镭就买下了。可是试着同他们谈谈研究，谈谈为老毛病找一种新药，谈谈实验室、器械、钻研的必要——你想请他们看一眼自家肥肚皮正前方以外的东西，就跟想叫停那场正在逼近的雷雨一样难。”
 
-「可是镭，」盖恩赛不紧不慢地说，「医院有镭总归是件好事，不是吗？我还当它是个伟大的发现呢。」
+“可是镭，”盖恩赛不紧不慢地说，“医院有镭总归是件好事，不是吗？我还当它是个伟大的发现呢。”
 
 ===Original===
 “Of course, of course!” broke in Dr. Balman. “But we don’t need that much. Half a gram, a fourth of it﻿—even a sixth of it would have served our purpose. But no! We must spend sixty-five thousand dollars for one tiny gram of radium. Sixty-five thousand dollars! And to my plea for half of that﻿—only half of that money﻿—they laughed. Laughed at study! At research! At laboratories and equipment! And called me a visionary. God! A visionary!”
@@ -264,7 +264,7 @@ It must have been that the increasing sultriness of the night and the tension of
 
 Gainsay got up, moved to get an ash tray, and sat down again in another chair. I noted that the move brought him nearer Maida, whose fine white profile was visible in the shadow near the window. She did not smoke﻿—not, I believe, from any fastidious prejudice, but merely from distaste﻿—and her hands, delicate yet strong, lay passively on the carved arms of the chair. She was the kind of person whose silences seem thoughtful and neither flat nor detached; a most companionable person to have around.
 ===Chinese===
-「当然，当然！」巴尔曼医生插了进来。「可我们用不着那么多。半克，四分之一克——哪怕六分之一克就够我们用了。可是不行！我们非得花六万五千美元，买那一小克镭。六万五千美元！我求他们给一半——只求那笔钱的一半——他们笑了。笑什么研究！笑什么科研！笑什么实验室和器械！还管我叫空想家。天哪！空想家！」
+“当然，当然！”巴尔曼医生插了进来。“可我们用不着那么多。半克，四分之一克——哪怕六分之一克就够我们用了。可是不行！我们非得花六万五千美元，买那一小克镭。六万五千美元！我求他们给一半——只求那笔钱的一半——他们笑了。笑什么研究！笑什么科研！笑什么实验室和器械！还管我叫空想家。天哪！空想家！”
 
 想来是这愈来愈闷热的夜，加上渐渐逼近的雷雨绷紧了空气，我们都有点神经过敏、一触即跳。弗朗茨·巴尔曼（Franz Balman）这一通发作过后，随之而来的是一阵古怪的沉默；就在这沉默里，我听见身边海耶克医生粗重的呼吸。我不耐烦地动了动，挪远了些。弗雷德·海耶克这个人，我从说不上喜欢也说不上讨厌，可那天晚上，我突然对他生出一股尖锐的反感。屋里的空气沉重得叫人受不了；我竟不顾闷热打了个寒噤，心里犯嘀咕，不知这顿晚饭会不会跟我过不去。
 
@@ -285,15 +285,15 @@ Corole noted the move, too, for she took my seat next to Hajek and murmured some
 ===Chinese===
 科罗尔也注意到了这一挪，因为她过来坐了我原先的位子，挨着海耶克，压着嗓子对他咕哝了句什么。
 
-「你们俩是在同一个领域里做实验吗？」盖恩赛问。他那寻常随和的口气，倒衬得我的不安纯属多余、可笑至极。
+“你们俩是在同一个领域里做实验吗？”盖恩赛问。他那寻常随和的口气，倒衬得我的不安纯属多余、可笑至极。
 
-「不是，」莱瑟尼医生简短地说。
+“不是，”莱瑟尼医生简短地说。
 
-「不是，」巴尔曼医生说。他猛地转身离开窗子，在长沙发幽暗的一头坐下；衬衫前襟拱起一个难看的鼓包，他却浑不在意。
+“不是，”巴尔曼医生说。他猛地转身离开窗子，在长沙发幽暗的一头坐下；衬衫前襟拱起一个难看的鼓包，他却浑不在意。
 
-「这样吧，」科罗尔说，「我要是个百万富翁，就把钱给你们两位，让你们称心如意地去搞研究。」
+“这样吧，”科罗尔说，“我要是个百万富翁，就把钱给你们两位，让你们称心如意地去搞研究。”
 
-「是吗。」莱瑟尼医生话说得够挖苦的，我真怕女主人发作起来——她的脾气向来算不得好。
+“是吗。”莱瑟尼医生话说得够挖苦的，我真怕女主人发作起来——她的脾气向来算不得好。
 
 ===Original===
 But she surprised me.
@@ -306,11 +306,11 @@ But she surprised me.
 ===Chinese===
 可她让我吃了一惊。
 
-「不给！」她出尔反尔，却坦率得叫人没了脾气。科罗尔惯会面不改色地撒谎，可她一旦想讲真话，又坦白得毫无遮拦。「不给，」她接着说，「我要是有一百万，我就花——哦，我*可*要好好花它一场！丝绸、皮草、珠宝、仆人、汽车、大城市，还有——」
+“不给！”她出尔反尔，却坦率得叫人没了脾气。科罗尔惯会面不改色地撒谎，可她一旦想讲真话，又坦白得毫无遮拦。“不给，”她接着说，“我要是有一百万，我就花——哦，我*可*要好好花它一场！丝绸、皮草、珠宝、仆人、汽车、大城市，还有——”
 
-「等你说完，钱也就没了，」莱瑟尼医生干巴巴地说。
+“等你说完，钱也就没了，”莱瑟尼医生干巴巴地说。
 
-「也许吧，」科罗尔哑着嗓子笑道。「可没得多么风光。」
+“也许吧，”科罗尔哑着嗓子笑道。“可没得多么风光。”
 
 ===Original===
 “I suppose,” began Fred Hajek, with a little of the awkwardness that assails one who has remained silent a long time while others of the group are talking, “I suppose that idea is a sort of unacknowledged fairy dream hidden in everyone’s mind.”
@@ -323,13 +323,13 @@ But she surprised me.
 
 His tone irritated me. It may be true that I am considered something of a martinet, especially among the student nurses, but somebody has to see to things.
 ===Chinese===
-「我猜，」弗雷德·海耶克开了口，带着一点久坐无言、听旁人谈笑的人难免的那份窘迫，「我猜这个念头，算是藏在每个人心里的一个不肯承认的童话梦吧。」
+“我猜，”弗雷德·海耶克开了口，带着一点久坐无言、听旁人谈笑的人难免的那份窘迫，“我猜这个念头，算是藏在每个人心里的一个不肯承认的童话梦吧。”
 
-「当然。」莱瑟尼医生的嗓音在我耳朵里跟锉刀似的。「人人都想要钱。理由嘛，通常就是科罗尔方才如此动人地招认的那几样。」
+“当然。”莱瑟尼医生的嗓音在我耳朵里跟锉刀似的。“人人都想要钱。理由嘛，通常就是科罗尔方才如此动人地招认的那几样。”
 
-「未必，」盖恩赛不同意。「您和——呃——巴尔曼医生方才不是都说了，你们要钱是为了研究。」
+“未必，”盖恩赛不同意。“您和——呃——巴尔曼医生方才不是都说了，你们要钱是为了研究。”
 
-「那也是个自私的理由，」莱瑟尼医生答道。「从治学和科学里，我们得到的那份快感，跟科罗尔从衣裳、珠宝和——总而言之一切丰腴甘美的好东西——里得到的一模一样。那边的基特小姐，」他朝我点点头，「从苦干和一部顺顺当当的医院日常里得到同样的乐子。只不过她的——需求——没那么破费罢了。」
+“那也是个自私的理由，”莱瑟尼医生答道。“从治学和科学里，我们得到的那份快感，跟科罗尔从衣裳、珠宝和——总而言之一切丰腴甘美的好东西——里得到的一模一样。那边的基特小姐，”他朝我点点头，“从苦干和一部顺顺当当的医院日常里得到同样的乐子。只不过她的——需求——没那么破费罢了。”
 
 他那口气惹恼了我。人家或许真把我当成个铁面教官——学生护士中间尤其这么传说——可总得有人管事啊。
 
@@ -346,15 +346,15 @@ And I must say that, in the light of what was to occur, it was remarkable that h
 
 After that I was not going to tell them that above all things I longed to travel and that everybody knows travel costs money. I said curtly:
 ===Chinese===
-「胡说，」我厉声说。「我跟任何人一样想要钱。」
+“胡说，”我厉声说。“我跟任何人一样想要钱。”
 
 想来我的话听着够诚恳，莱瑟尼医生竟坐直了身子。
 
-「你心底压抑着的愿望是什么呀，萨拉·基特？」他质问道，嗓音里那一丝取笑的调子，回回都能把我点着。「来，说出来！你渴望寻欢作乐的夜生活？还是暗地里憋着，想闹上一场头版新闻？」
+“你心底压抑着的愿望是什么呀，萨拉·基特？”他质问道，嗓音里那一丝取笑的调子，回回都能把我点着。“来，说出来！你渴望寻欢作乐的夜生活？还是暗地里憋着，想闹上一场头版新闻？”
 
 而我必须说一句：考虑到后来发生的一切，他偏偏说了这么一句话，实在非同寻常。
 
-「她倒能当一名了不起的女飞行员（aviatrix），」吉姆·盖恩赛说着，朝暮色里微微一笑。
+“她倒能当一名了不起的女飞行员（aviatrix），”吉姆·盖恩赛说着，朝暮色里微微一笑。
 
 事已至此，我更不会告诉他们，我平生最渴望的就是去旅行，而人人都知道，旅行是要花钱的。我简短生硬地说：
 
@@ -371,17 +371,17 @@ Of course, I knew she didn’t mean that. But Dr. Letheny shot her a glance tha
 
 “I haven’t any money,” he said directly and quite as if Maida had asked him a question, though I think the others were too preoccupied to observe this. “I haven’t any money at all.”
 ===Chinese===
-「人人都想要钱。」
+“人人都想要钱。”
 
-「那你呢，梅达？」科罗尔不怀好意地插了进来。
+“那你呢，梅达？”科罗尔不怀好意地插了进来。
 
 梅达这个人，藏掖情绪的功夫向来近乎完美得过了头。也许是房里的半明半暗掩住了她故意摆出的一层轻浮，也许是渐渐逼近的雷雨揪住了她的神经，刺穿了她惯常那身矜持的铠甲。总之，她的回答出人意料。
 
-「钱！」她说。「钱！我想，为了钱，我连自己的魂灵都肯给！」
+“钱！”她说。“钱！我想，为了钱，我连自己的魂灵都肯给！”
 
 我自然知道她不是当真的。可莱瑟尼医生朝她射去的一瞥，硬生生刺穿了暮色；科罗尔轻声荡出一串金属性的笑；吉姆·盖恩赛则当即在椅子里转过身来，正对上梅达那双隐在暗影里的眼睛。
 
-「我没有钱，」他直截了当地说，那样子活像梅达问了他一个问题——虽说我想其余人都心不在焉，没有留意。「我一点钱也没有。」
+“我没有钱，”他直截了当地说，那样子活像梅达问了他一个问题——虽说我想其余人都心不在焉，没有留意。“我一点钱也没有。”
 
 ===Original===
 “And are you happy without it, Jim?” asked Corole, her warm voice caressing.
@@ -396,15 +396,15 @@ He was still speaking to Maida. I believe Dr. Letheny understood that somewhat 
 
 Dr. Letheny laughed﻿—not pleasantly.
 ===Chinese===
-「那没有钱，你也快活吗，吉姆？」科罗尔问，那副热辣辣的嗓音带着爱抚。
+“那没有钱，你也快活吗，吉姆？”科罗尔问，那副热辣辣的嗓音带着爱抚。
 
-「唔……」吉姆·盖恩赛顿了顿。「从前快活——直到近来。」
+“唔……”吉姆·盖恩赛顿了顿。“从前快活——直到近来。”
 
 他这话仍是对着梅达说的。我相信，莱瑟尼医生也领会了这一颇为反常的事实，因为他开口时那样安静，字里行间都透着刻意按捺。
 
-「既然忽然有了这番觉悟，那你打算怎么办呢？」
+“既然忽然有了这番觉悟，那你打算怎么办呢？”
 
-「挣些钱，」吉姆·盖恩赛简单地回答。
+“挣些钱，”吉姆·盖恩赛简单地回答。
 
 莱瑟尼医生笑了——笑得不善。
 
@@ -419,15 +419,15 @@ Dr. Letheny laughed﻿—not pleasantly.
 
 “Fifty thousand dollars,” mused Dr. Letheny softly. “That is quite a lot of money. Many a man has failed for its﻿—inaccessibility.”
 ===Chinese===
-「可是我亲爱的伙计，事情有这么简单吗？」
+“可是我亲爱的伙计，事情有这么简单吗？”
 
-「应该不难。」莱瑟尼医生问话里那分明可辨的讥诮锋芒，似乎并没有搅扰盖恩赛。
+“应该不难。”莱瑟尼医生问话里那分明可辨的讥诮锋芒，似乎并没有搅扰盖恩赛。
 
-「要知道这地球上几十亿人都在朝那个方向白费力气，你能否赐教一下，你打算如何这般神速地马到成功？」
+“要知道这地球上几十亿人都在朝那个方向白费力气，你能否赐教一下，你打算如何这般神速地马到成功？”
 
-「无可奉告。只要我能设法弄到——比方说——五万，我就能挣出——哦，想要多少钱就有多少钱。我办得到。我也一定办到。」他语气郑重，却又满不在乎，不过是说给梅达听的一条信息罢了。她要是要钱，他就负责让她有钱，如此而已！这层意思在我听来再明白不过，弄得我几乎要发窘，可梅达和吉姆·盖恩赛倒都像没事人一般。
+“无可奉告。只要我能设法弄到——比方说——五万，我就能挣出——哦，想要多少钱就有多少钱。我办得到。我也一定办到。”他语气郑重，却又满不在乎，不过是说给梅达听的一条信息罢了。她要是要钱，他就负责让她有钱，如此而已！这层意思在我听来再明白不过，弄得我几乎要发窘，可梅达和吉姆·盖恩赛倒都像没事人一般。
 
-「五万美元，」莱瑟尼医生轻轻咀嚼着这个数目。「那可是相当一大笔钱。多少人栽就栽在它——求而不得上头。」
+“五万美元，”莱瑟尼医生轻轻咀嚼着这个数目。“那可是相当一大笔钱。多少人栽就栽在它——求而不得上头。”
 
 ===Original===
 “I’ll get it all right,” said Jim Gainsay.
@@ -440,15 +440,15 @@ Corole laughed again.
 
 “Funny!” she said. “Every single one of us has confessed to a fervent desire for money. That is, all but Franz and Dr. Hajek. And we all know that Franz would give his very eyes﻿—no, he needs them for experiment﻿—ten years of his life, then, for money to carry on those same precious experiments.”
 ===Chinese===
-「我准能弄到，」吉姆·盖恩赛说。
+“我准能弄到，”吉姆·盖恩赛说。
 
-「那弄到手之后，你打算拿它怎么办？又怎么让它长出你想要的那么多钱？」
+“那弄到手之后，你打算拿它怎么办？又怎么让它长出你想要的那么多钱？”
 
-「承包工程。」这短短的答话底下潜流暗涌，叫莱瑟尼医生知难而退了。
+“承包工程。”这短短的答话底下潜流暗涌，叫莱瑟尼医生知难而退了。
 
 科罗尔又笑了。
 
-「有意思！」她说。「我们每一个都招认了自己对钱的炽热渴望。也就是说，除了弗朗茨和海耶克医生。而我们都知道，弗朗茨肯为钱献出他的眼珠子——不，眼珠子他做实验还用得着——那就折十年阳寿吧，好换钱来继续他那些宝贝实验。」
+“有意思！”她说。“我们每一个都招认了自己对钱的炽热渴望。也就是说，除了弗朗茨和海耶克医生。而我们都知道，弗朗茨肯为钱献出他的眼珠子——不，眼珠子他做实验还用得着——那就折十年阳寿吧，好换钱来继续他那些宝贝实验。”
 
 ===Original===
 “It is a good thing we are all law-abiding citizens,” I remarked drily.
@@ -463,15 +463,15 @@ Corole’s topaz eyes caught a glint of angry green light.
 
 Her somewhat stupid reply did not, to my mind, warrant its effect. Dr. Letheny moved suddenly upright in his chair, his thin lips drawn tight over his teeth.
 ===Chinese===
-「幸亏我们个个都是守法公民，」我干巴巴地说。
+“幸亏我们个个都是守法公民，”我干巴巴地说。
 
-「不过呢，为稳妥起见，我想今晚还是把我的珠宝锁起来吧！」科罗尔说。
+“不过呢，为稳妥起见，我想今晚还是把我的珠宝锁起来吧！”科罗尔说。
 
-「别犯傻，」莱瑟尼医生说。
+“别犯傻，”莱瑟尼医生说。
 
 科罗尔那双黄玉色的眼睛里，掠过一道愠怒的绿光。
 
-「哎呀，说真的，路易斯，天生是什么样就什么样、自己也无可奈何，总归好过巴望自己得不到的东西吧。」
+“哎呀，说真的，路易斯，天生是什么样就什么样、自己也无可奈何，总归好过巴望自己得不到的东西吧。”
 
 依我看，她这句相当蠢笨的答话，实在配不上它激起的反应。莱瑟尼医生猛地在椅子里坐直，薄薄的嘴唇紧紧绷住牙齿。
 
@@ -486,15 +486,15 @@ Dr. Hajek relieved the strained silence that naturally followed the little cont
 
 “Yes.” Dr. Letheny rose and pulled the curtain still farther from the window. “Torrid night, isn’t it? Yes, we are trying it for old Mr. Jackson.” He paused. “I don’t know that it will do any good,” he added callously. “But we may as well try it. By the way, Miss Keate, I shall be in shortly after midnight to see how the patient is getting on. You might leave the south door unlocked for me. Let me see﻿—he is in Room 18, isn’t he?”
 ===Chinese===
-「回头再算账，亲爱的表妹。」这话带着狂怒的利刃。「回头再算。眼下我们有客人。」
+“回头再算账，亲爱的表妹。”这话带着狂怒的利刃。“回头再算。眼下我们有客人。”
 
 我只能猜想，是这窒闷的空气搅扰了莱瑟尼医生那副一贯一触即发的神经。否则，他不至于这样无端地失礼。他是个才华横溢的人，只是舌头伤人；而闲话早就嘀咕过：科罗尔脑子欠够的地方，全拿猫一般的狡诈进攻补了回来。不过，这一对不般配的同宅人闹到公然开战、全无体统，我还是头一回领教。
 
 海耶克医生打破了这场小小龃龉之后自然降临的、紧绷绷的沉默。
 
-「听说你们今天用镭了。」他说话的腔调平板无调，毫无抑扬，显得人又滞重又沉闷。
+“听说你们今天用镭了。”他说话的腔调平板无调，毫无抑扬，显得人又滞重又沉闷。
 
-「用了。」莱瑟尼医生站起身，把窗帘又朝旁边拉开一大截。「闷热难当的夜，是不是？是的，我们在老杰克逊先生身上试用。」他顿了顿。「我不觉得会有什么用处，」他冷冷地补了一句。「不过试试也无妨。对了，基特小姐，午夜刚过我就过来，看看病人情形如何。你可以让南门别上锁，给我留着。我想想——他住的是18号病房（Room 18），对吧？」
+“用了。”莱瑟尼医生站起身，把窗帘又朝旁边拉开一大截。“闷热难当的夜，是不是？是的，我们在老杰克逊先生身上试用。”他顿了顿。“我不觉得会有什么用处，”他冷冷地补了一句。“不过试试也无妨。对了，基特小姐，午夜刚过我就过来，看看病人情形如何。你可以让南门别上锁，给我留着。我想想——他住的是18号病房，对吧？”
 
 ===Original===
 “Yes, Doctor.”
@@ -509,15 +509,15 @@ Dr. Hajek relieved the strained silence that naturally followed the little cont
 
 He spoke in an oddly detached way, as if he were not much interested in the subject, and it was not surprising that the conversation flattened out again. Presently Corole suggested bridge and even made up a table, but Dr. Balman definitely refused to play and Jim Gainsay, being engaged in watching Maida’s eyelashes, did not appear to hear Corole’s suggestion that he make a fourth, so Dr. Letheny made a reluctant partner for me against Corole and Dr. Hajek. However, we played only a few desultory hands until Maida and Gainsay drifted over to the window and fell into a low-voiced conversation, when Dr. Letheny, who had been darting quick glances in that direction, trumped my ace, flung down his cards, said it was too rotten hot to play and, paying no attention to Corole’s protests, went to the piano.
 ===Chinese===
-「是的，医生。」
+“是的，医生。”
 
-「这么说，你要去俄国接另一项造桥工程了，吉姆？」莱瑟尼医生又恢复了对自己的主宰。
+“这么说，你要去俄国接另一项造桥工程了，吉姆？”莱瑟尼医生又恢复了对自己的主宰。
 
-「什么——哦，对！对。」吉姆·盖恩赛微微一怔，仿佛莱瑟尼医生一句话，把他忘在脑后的一件事提了回来。
+“什么——哦，对！对。”吉姆·盖恩赛微微一怔，仿佛莱瑟尼医生一句话，把他忘在脑后的一件事提了回来。
 
-「要去很久吗？」
+“要去很久吗？”
 
-「唔，大概吧。差不多得两三年。那会是桩有意思的差事。前期筹备还相当粗略，不过看样子，中间或许会有些难题。」
+“唔，大概吧。差不多得两三年。那会是桩有意思的差事。前期筹备还相当粗略，不过看样子，中间或许会有些难题。”
 
 他讲得心不在焉，仿佛对这个题目没多大兴致；谈话随之再度蔫了下去，也就不足为奇。过了一会儿，科罗尔提议打桥牌，连牌桌都支起来了，可巴尔曼医生断然不肯玩；吉姆·盖恩赛一心盯着梅达的睫毛，科罗尔要他凑一角，他似乎根本没有听见。于是莱瑟尼医生勉为其难地做了我的搭档，对阵科罗尔和海耶克医生。不过我们只散漫地打了几副，梅达和盖恩赛便踱到窗边，低声絮语起来；一直在朝那边疾速瞟眼的莱瑟尼医生，用王牌压倒了我的爱司，摔下牌，说热得实在没心思打了，不顾科罗尔的抗议，径自走向钢琴。
 
@@ -549,9 +549,9 @@ Up in the everyday surroundings of the nurses’ dormitory I still failed to sha
 ===Chinese===
 我站起身。
 
-「我得走了，」我说，我的声音刺耳地划破寂静。「我得走了。快十二点了。」
+“我得走了，”我说，我的声音刺耳地划破寂静。“我得走了。快十二点了。”
 
-「是啊，」梅达说。「是啊。我们得走了。」
+“是啊，”梅达说。“是啊。我们得走了。”
 
 我们总算脱了身。我记得，吉姆·盖恩赛只照着礼数握了握梅达的手，握了寻常的一瞬，我竟隐约觉得诧异——尽管我敢说，自己也说不清原先指望的究竟是什么。
 
@@ -572,7 +572,7 @@ The two nurses going off duty were very evidently glad to be relieved.
 
 “H’m,” I spoke brusquely. “Likely you have been eating green apples again.” And she flounced indignantly away.
 ===Chinese===
-「我喜欢青金石，」梅达说着，兴致缺缺。「我喜欢实实在在的东西。」她一面说话，一面正了正头上那顶凛然神气的白帽。尽管那一身利落的白布护士服是那样称她，她却依然是那个午夜蓝、水晶珠晚礼服的梅达，那个脸颊烧得红艳鲜活、在吉姆·盖恩赛的注视下眼里升起星光的梅达。我一面往自己头上别帽子，一面叹了口气。我一向觉得，爱情若是落到梅达头上，必定来得迅疾，而且不由分说。
+“我喜欢青金石，”梅达说着，兴致缺缺。“我喜欢实实在在的东西。”她一面说话，一面正了正头上那顶凛然神气的白帽。尽管那一身利落的白布护士服是那样称她，她却依然是那个午夜蓝、水晶珠晚礼服的梅达，那个脸颊烧得红艳鲜活、在吉姆·盖恩赛的注视下眼里升起星光的梅达。我一面往自己头上别帽子，一面叹了口气。我一向觉得，爱情若是落到梅达头上，必定来得迅疾，而且不由分说。
 
 我把帽针戳得太用力，划破了拇指，恼火地叫了一声，抽出手来。我在哪儿读到过：瘦老姑娘可怜，胖老姑娘粗蠢，而天下的老姑娘个个多愁善感；于是我打定主意，这三样我一样也不做。
 
@@ -580,6 +580,6 @@ The two nurses going off duty were very evidently glad to be relieved.
 
 两个交班的护士等来我们接班，显然大大松了口气。
 
-「今晚邪性得很，」其中一个说，是奥尔玛·弗琳。「叫我浑身发毛。」
+“今晚邪性得很，”其中一个说，是奥尔玛·弗琳。“叫我浑身发毛。”
 
-「哼，」我不客气地说。「八成又是青苹果吃多了。」她气鼓鼓地一扭身走了。
+“哼，”我不客气地说。“八成又是青苹果吃多了。”她气鼓鼓地一扭身走了。

@@ -22,7 +22,7 @@ Lydia sat at her writing-table, without her mask, either of love or makeup. Her 
 ===Chinese===
 > 亲爱的克拉伦斯（Clarence）：
 > 你们大家都好吗？
-> 斯库拉已经下床，昨晚还下来用了餐。她看上去很好，还带几分神秘。我了解到——尽管我也许完全会错了意——你们俩是在打算结婚。
+> 斯库拉来伦敦了，昨晚还过来用了餐。她看上去很好，还带几分神秘。我了解到——尽管我也许完全会错了意——你们俩是在打算结婚。
 > 若真有其事，请让我和菲尔（Phil）知道。不能头一个祝你们好运，简直叫人心里不是滋味。
 > 菲尔没再做成几桩买卖，我们就没有脱身的指望；到那时，他还想去伊斯特本（Eastbourne）呢！
 
@@ -36,4 +36,4 @@ She went out herself and posted it to Tollerdown.
 Once, down South, one of the boys had called Scylla “bird-alone.” They had all asked for names. Picus had been cat-by-himself. Felix, *l’œuf sur le toit*. Ross, bird-catcher. They had quarrelled a little that morning, and she had not been pleased when Ross had said, grinning: “If Scylla’s the bird, one might call you ‘wolf-alone.’ ”
 
 ===Chinese===
-有一回在南方，男孩们中的一个管斯库拉叫"孤鸟"。于是人人都讨了自己的诨名。皮库斯（Picus）是"独行猫"。菲利克斯（Felix）是"屋顶上的蛋"（*l’œuf sur le toit*）。罗斯（Ross）是"捕鸟人"。那天早晨他们小小拌了一场嘴；罗斯咧嘴说了句"要是斯库拉是那只鸟，倒尽可以叫你‘孤狼’"，她听了很不受用。
+有一回在南方，男孩们中的一个管斯库拉叫“孤鸟”。于是人人都讨了自己的诨名。皮库斯（Picus）是“独行猫”。菲利克斯（Felix）是“屋顶上的蛋”（*l’œuf sur le toit*）。罗斯（Ross）是“捕鸟人”。那天早晨他们小小拌了一场嘴；罗斯咧嘴说了句“要是斯库拉是那只鸟，倒尽可以叫你‘孤狼’”，她听了很不受用。

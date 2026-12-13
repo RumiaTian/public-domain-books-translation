@@ -146,11 +146,12 @@ Again he felt ashamed. He had pictures of his father and mother, and that was al
 “Sure have. The album of hearts I’ve broken. When I’ve kissed a girl twice I make her give me her picture. I’ve forgotten the names of some of these janes. I collected ten at Bar Harbor this summer and three at Christmas Cove. Say, this kid﻿—” he fished through a pile of pictures﻿—“was the hottest little devil I ever met.” He passed to Hugh a cabinet photograph of a standard flapper. “Pet? My God!” He cast his eyes ceilingward ecstatically.
 
 ===Chinese===
+
 “好一群‘后宫’佳丽，”休答道，满心实打实的惊叹。
 
 他又一次害臊了。他手头只有父亲和母亲的照片，再无其他。他得马上写信向海伦（Helen）要一张。“你这些是从哪儿弄来的？你可是真攒了一大收藏啊。”
 
-“那还用说。这本是我踩碎的心的集子。哪个姑娘我亲过两回，就叫她送我一张照片。这里头几个小妞的名字我都忘了。今年夏天我在巴尔港（Bar Harbor）收了十张，在克里斯马斯科夫（Christmas Cove）又收了三张。我说，这个小东西——”他在一堆照片里翻拣着，“是我这辈子碰上过的最辣的小妖精。”他递给休一张柜式相片，上面是个标准款式的轻佻女郎（flapper）。“小可人儿？我的老天爷！”他心醉神迷地把眼睛翻向天花板。
+“那还用说。这本是我踩碎的心的集子。哪个姑娘我亲过两回，就叫她送我一张照片。这里头几个小妞的名字我都忘了。今年夏天我在巴尔港（Bar Harbor）收了十张，在克里斯马斯科夫（Christmas Cove）又收了三张。我说，这个小东西——”他在一堆照片里翻拣着，“是我这辈子碰上过的最辣的小妖精。”他递给休一张柜式相片，上面是个标准款式的轻佻女郎（flapper）。“跟她亲热？我的老天爷！”他心醉神迷地把眼睛翻向天花板。
 
 ===Original===
 Hugh’s mind was a battlefield of disapproval and envy. Carl dazzled and confused him. He had often listened to the recitals of their exploits by the Merrytown Don Juans, but this good-looking, sophisticated lad evidently had a technique and breadth of experience quite unknown to Merrytown. He wanted badly to hear more, but time was flying and he hadn’t even begun to unpack.
@@ -282,13 +283,12 @@ Finally Hugh realized that darkness had fallen. He drew the yielding girl to her
 He walked home tingling with emotion. He wanted to shout; he felt suddenly grown up. Golly, but Helen was a little peach. He felt her arms around his neck again, her lips pressed maddeningly to his. For an instant he was dizzy.﻿ ﻿…
 
 ===Chinese===
+
 “再见，海伦。给我写信。”他的嗓音沙哑而低沉。
 
 “哦，我会写的。再见——亲爱的。”
 
 他心头发烫、浑身震颤地走回家去。他想放声大喊；他忽然觉得自己长大了。天哪，海伦可真是个小美人儿。他又觉出她的双臂环着自己的脖颈，她的嘴唇令人迷乱地贴在他的唇上。有一瞬间，他头晕目眩。……
-
----
 
 ===Original===
 As he lay in bed in 19 Surrey thinking of Helen, he tried to summon that glorious intoxication again. But he failed. Carl, the college, registration﻿—a thousand thoughts intruded themselves. Already Helen seemed far away, a little nebulous. He wondered why.﻿ ﻿…
@@ -305,11 +305,12 @@ For the next few days Carl and Hugh did little but wait in line. They lined up t
 
 “Well,” Hugh said desperately, “if I have to listen to about two more awfully noble lectures, I’m going to get drunk. I have a hunch that college isn’t anything like what these old birds say it is. I hope not, anyway.”
 ===Chinese===
+
 此后接连几天，卡尔和休除了排队，几乎什么也没干。他们排队注册；排队交学费；排队同卡尔弗校长（President Culver）握手；排队去同新生部主任谈上两分钟毫无用处的话；排队在公共食堂里分派座位。卡尔提议，他和休睡觉前先在书房里排一回队，免得把这门功夫荒疏了。随后，他们还不得不去听各位教员轮番登台的训导，讲大学的习俗、大学的礼数、大学的荣誉、大学的一切一切。听完第六场，休已经疲惫不堪、稀里糊涂，便问卡尔，这会儿他对大学到底是个什么名堂，心里有没有一点数了。
 
 “是啊，”卡尔回答，“这是一所专收乖男孩的青年女子学校。”
 
-“唉，”休绝望地说，“要是再听上两场这种高尚得不得了的训导，我就要去喝个烂醉。我有种预感，大学根本不是这些老家伙说的那个样子。反正，我希望不是。
+“唉，”休绝望地说，“要是再听上两场这种高尚得不得了的训导，我就要去喝个烂醉。我有种预感，大学根本不是这些老家伙说的那个样子。反正，我希望不是。”
 
 ===Original===
 “Course it isn’t. Say, why wait for two more of the damn things to kill you off?” He pulled a flask out of his desk drawer and held it out invitingly.
@@ -387,6 +388,7 @@ Hugh stood up. There were a dozen questions that he wanted to ask. “No, sir,�
 
 Hugh sought the open air and gazed at the hieroglyphics on the card. “Guess they mean something,” he mused, “but how am I going to find out?” A sudden fear made him blanch. “I bet I get into the wrong places. Oh, golly!”
 ===Chinese===
+
 “还有别的事吗？”他问道，那张金发白净、茫无表情的脸这才头一回转向休。
 
 休站起身来。他有一打问题想问。“没有了，先生。”他答道。“那好。我就是你的常任导师。需要帮助的时候就来找我了。再见。”
@@ -394,8 +396,6 @@ Hugh sought the open air and gazed at the hieroglyphics on the card. “Guess th
 “再见，先生。”休走出房门时，那粗嘎的嗓门又吼了起来：“下一位！”离门最近的那个男孩起身，走进了那间“圣室”。
 
 休走到露天里，盯着卡片上那些天书般的符号出神。“想来它们总有番意思，”他暗自琢磨，“可叫我怎么弄明白呢？”一阵突如其来的恐惧使他脸色发白。“我保准会走错地方。哦，天哪！”
-
----
 
 ===Original===
 Then came the upper-classmen, nearly seven hundred of them. The quiet campus became a bedlam of excitement and greetings. “Hi, Jack. Didya have a good summer?”﻿ ﻿… “Well, Tom, ol’ kid, I sure am glad to see you back.”﻿ ﻿… “Put her there, ol’ scout; it’s sure good to see you.” Everywhere the same greetings: “Didya have a good summer? Glad to see you back.” Everyone called everyone else by his first name; everyone shook hands with astonishing vigor, usually clutching the other fellow by the forearm at the same time. How cockily these lads went around the campus! No confusion or fear for them; they knew what to do.
@@ -514,11 +514,12 @@ Cheers of terrifying violence broke loose: “Ray! Ray! Atta girl! Hot dog! Ray,
 “Moosick! Moosick! Moo-*sick*!” The audience stamped and roared, whistled and howled. “Moosick! We want moosick!”
 
 ===Chinese===
+
 姑娘们刚一落座，一个角落里就闹腾起来，一阵兴奋的脚步乱蹬。“逮着了！”一个男孩尖叫道。他站到椅子上，拎着尾巴举起一只活老鼠。全场爆出一片喝彩，接着——“传来传去玩！”
 
 那男孩把扭动挣扎的老鼠丢进一只装花生的纸袋，把敞开的袋口拧得紧紧的，然后把袋子远远扔到场子那头。另一个男孩接住，又扔了出去，这一回是打姑娘们的头顶上飞过去。她们尖叫着跳上椅子，揪着裙子，装出吓坏了的样子又蹦又跳。装在袋子里的老鼠从她们头顶上飞过去，又飞回来，再飞过去，一次又一次，姑娘们尖声叫个不停，小伙子们乐得吼声震天。冷不丁地，其中一个姑娘扬起手臂，利落地一把接住袋子，攥了一秒钟，随即把它甩到了剧场后排。
 
-一阵惊天动地的喝彩炸了开来：“蕾！蕾！好样的，姑娘！好家伙！蕾，蕾！”接着，灯灭了。
+一阵惊天动地的喝彩炸了开来：“好哇！好哇！好样的，姑娘！太棒了！好哇，好哇！”接着，灯灭了。
 
 “哞西克！哞西克！哞—*西克*！”观众又跺脚又吼叫，又是吹口哨又是嚎。“哞西克！我们要哞西克！”
 
@@ -550,7 +551,8 @@ The climactic fight brought shouts of encouragement﻿—to the villain. “Kill
 But it was the love scenes that aroused the greatest ardor and joy. The hero was given careful instructions. “Some neckin’, Harold!”﻿ ﻿… “Kiss her! Kiss her! Ahhh!”﻿ ﻿… “Harold, Harold, you’re getting rough!”﻿ ﻿… “She’s vamping you, Harold!”﻿ ﻿… “Stop it; Gloria; he’s a good boy.” And so on until the picture ended in the usual closeup of the hero and heroine silhouetted in a tender embrace against the setting sun. The boys breathed “Ahhhh” and “Ooooh” ecstatically﻿—and laughed. The meretricious melodrama did not fool them, but they delighted in its absurdities.
 
 ===Chinese===
-接着，“正片”和真正的乐趣一起开场了。每逢纯粹叙事的冗长段落，男孩们就吹口哨；一到真有动静的地方，他们就聊起天来。正像广告所说，这部片子是出一台“爱与恨”的情节剧。
+
+接着，“正片”和真正的乐趣一起开场了。每逢纯粹叙事的冗长段落，男孩们就吹口哨；一到真有动静的地方，他们就聊起天来。正像广告所说，这部片子是一出“爱与恨”的情节剧。
 
 男孩们指点演员们该怎么演，把情节的秘密一股脑儿透露给他们。“她躲在门后头呢，哈罗德（Harold）。不，不！不是那么回事。嘿，笨蛋——门后头。”……“逮住他，格洛丽亚；他不过是害臊！”……“不对，那人不是他！”
 
@@ -935,7 +937,8 @@ The simple greeting completed his happiness. He felt that he belonged, that Sanf
 He climbed the stairs of Surrey slowly, reluctant to reach his room and Carl’s flippancy. He passed an open door and glanced at the men inside the room.
 
 ===Chinese===
-他缓缓地爬上萨里楼的楼梯，不大情愿这么快就到自己的房间，到卡尔的轻嘴薄舌跟前去。
+
+他缓缓地爬上萨里楼的楼梯，不大情愿这么快就到自己的房间，到卡尔的轻嘴薄舌跟前去。他经过一扇敞开的门，朝屋里的人瞥了一眼。
 
 ===Original===
 “Hi, Hugh. Come in and bull a while.”
@@ -1327,7 +1330,8 @@ Carl threw back his head and laughed. “You poor fish; don’t you suppose I kn
 He sat silent for a minute or two and then continued more gently. “My old lady never came to Kane. She never will come here, either. She wants to give me a real chance. See? She knows she isn’t a lady﻿—but﻿—but, oh, God, Hugh, she’s white, white as hell. I guess I think more of her than all the rest of the world put together. That’s why I write to her every night. She writes to me every day, too. The letters have mistakes in them, but﻿—but they keep me straight. That is, they have so far. I know, though, that some night I’ll be out with a bag and get too much liquor in me﻿—and then goodbye, virginity.”
 
 ===Chinese===
-他默默坐了一两分钟，然后又接着说，语气更柔和了。“我家老太太从来没到过凯恩。她也永远不会到这儿来。她要给我一个真正的机会。明白吗？她知道自己不是位淑女——可是——可是，哦，老天，休，她为人清白，清白得无以复加。我想，在我心里，她比全世界其余所有人加在一起还要重。所以我每夜都给她写信。她也每天都给我写信。那些信里尽有写错的地方，可是——可是它们让我守着正道。至少到现在为止是这样。不过我知道，总有一个夜晚，我会揣上一瓶酒出去，灌下太多的酒——那时就跟童子身道永别了。”
+
+他默默坐了一两分钟，然后又接着说，语气更柔和了。“我家老太太从来没到过凯恩。她也永远不会到这儿来。她要给我一个真正的机会。明白吗？她知道自己不是位淑女——可是——可是，哦，老天，休，她为人清白，清白得无以复加。我想，在我心里，她比全世界其余所有人加在一起还要重。所以我每夜都给她写信。她也每天都给我写信。那些信里尽有写错的地方，可是——可是它们让我守着正道。至少到现在为止是这样。不过我知道，总有一个夜晚，我会跟个随便的女人出去鬼混，灌下太多的酒——那时就跟童子身道永别了。”
 
 ===Original===
 “You’re crazy, Carl. You know you won’t.” Carl rose from the chair and stretched hugely. “You’re a good egg, Hugh,” he said in the midst of a yawn, “but you’re a damn fool.”
@@ -1339,9 +1343,8 @@ He sat silent for a minute or two and then continued more gently. “My old lady
 Hugh started. That was just what he had said to Morse.
 
 ===Chinese===
-休怔了一下。这话正是他方才对莫尔斯说过的。
 
----
+休怔了一下。这话正是他方才对莫尔斯说过的。
 
 ===Original===
 He never caught Carl in a confidential mood again. The next morning he was his old flippant self, swearing because he had to study his Latin, which wasn’t “of any damned use to anybody.”
@@ -1647,7 +1650,8 @@ Mr. Carver puffed his cigar in great relief. “Well,” he continued, “I don
 “I﻿—er, your mother feels that I ought to say something about the dissipations of college. I﻿—I’m sure that I don’t know what to say. I suppose that there are young men in college who dissipate﻿—remember that I knew one or two﻿—but certainly most of them are gentlemen. Crude men﻿—vulgarians do not commonly go to college. Vulgarity has no place in college. You may, I presume, meet some men not altogether admirable, but it will not be necessary for you to know them. Now, as to the fraternity.﻿ ﻿…”
 
 ===Chinese===
-“我——呃——你母亲觉得，我该说说大学里放纵荒唐的事。我——我实在不知道该说什么好。我想大学里是有荒唐胡闹的年轻人——记住，我也认识过一两个——不过他们当然多半是正人君子。粗野的人——庸俗之辈照例是不上大学的。庸俗的东西在大学里没有立足之地。你大概，我想，会碰上几个并非全然可敬的人，但你没有必要去同他们结交。那么，说到兄弟会。……”
+
+“我——呃——你母亲觉得，我该说说大学里放纵荒唐的事。我——我实在不知道该说什么好。我想大学里是有荒唐胡闹的年轻人——我记得我就认识过一两个——不过他们当然多半是正人君子。粗野的人——庸俗之辈照例是不上大学的。庸俗的东西在大学里没有立足之地。你大概，我想，会碰上几个并非全然可敬的人，但你没有必要去同他们结交。那么，说到兄弟会。……”
 
 ===Original===
 Hugh forgot to pinch his leg and looked up with avid interest in his face. The Nu Deltas!
@@ -1677,9 +1681,8 @@ He left his father that night feeling closer to him than he ever had before. He 
 He finally fell off to sleep, picturing himself in the doorway of the Nu Delta house welcoming his father to a reunion.
 
 ===Chinese===
-最后他终于睡着了，睡梦里仿佛看见自己站在“纽德尔塔”宅子的门口，迎候父亲来参加校友重聚。
 
----
+最后他终于睡着了，睡梦里仿佛看见自己站在“纽德尔塔”宅子的门口，迎候父亲来参加校友重聚。
 
 ===Original===
 That talk was returning to Hugh repeatedly. He wondered if Sanford had changed since his father’s day or if his father had just forgotten what college was like. Everything seemed so different from what he had been told to expect. Perhaps he was just soft and some of the fellows weren’t as crude as he thought they were.
@@ -2155,9 +2158,10 @@ Hugh jerked the guitar cord from around his neck, banded the instrument to Colli
 The girls gathered around him, praising, demanding more. He flushed scarlet when one enthusiastic maiden forced her way through the ring, looked hard at him, and then announced positively, “I think he’s sweet.” He was intensely embarrassed, in an agony of confusion﻿—but very happy. The girls liked his clean blondness, his blushes, his startled smile. How long they would have held him there in the center of the ring while they admired and teased him, there is no telling; but suddenly the orchestra brought relief by striking up a foxtrot.
 
 ===Chinese===
+
 休唱完，一时悄然。暗影、月光、男孩柔软而稚嫩的嗓音，把人人都打动了。忽然，游廊上一个姑娘喊道：“把他带上来！”霎时间又有五六个姑娘转向各自的男伴，尖声不依不饶：“把他带上来。我们要看看他。”
 
-休猛地把吉他背带从脖子上扯下来，把琴塞给科林斯，拔腿就想跑。新生里爆出一阵大笑。他们逮住他，紧紧按住，直到那些穿燕尾服的高年级学生从游廊上冲下来，一边一只攥住他的胳膊。他一路抗议、一路挣扎，还是叫他们拽上了游廊，拖进了客厅。
+休猛地把吉他背带从脖子上扯下来，把琴塞给科林斯，拔腿就想跑。新生里爆出一阵大笑。他们逮住他，紧紧按住，直到那些穿无尾礼服的高年级学生从游廊上冲下来，一边一只攥住他的胳膊。他一路抗议、一路挣扎，还是叫他们拽上了游廊，拖进了客厅。
 
 姑娘们把他团团围住，赞不绝口，还要他再唱。有一位热情奔放的少女从人圈里硬挤进来，定睛把他打量了一番，然后言之凿凿地宣布：“我觉得他真可爱。”他窘迫至极，慌乱得五脏俱焚——可心里快活极了。姑娘们喜欢他清爽的金发白肤，喜欢他动辄脸红，喜欢他那又惊又喜的笑容。她们本可以把他圈在当中，一边赏玩一边打趣多久，谁也说不上来；幸而乐队及时奏起一支狐步舞曲，替他解了围。
 
@@ -2191,6 +2195,7 @@ Dazed, Hugh gathered her into his arms and kissed her little red mouth. She clun
 He told them most of it, especially about the dance; but he neglected to mention the kiss. Shyness overcame any desire that he had to strut. Besides, there was something about that kiss that made it impossible for him to tell anyone, even Carl. When he went to bed that night, he did not think once about the coming football game. Before his eyes floated the girl in the corn-colored frock. He wished he knew her name.﻿ ﻿… Closer and closer she came to him. He could feel her cool arms around his neck. “What a wonderful, wonderful girl! Sweeter than Helen﻿—lots sweeter.﻿ ﻿… She’s like the night﻿—and moonlight.﻿ ﻿… Like moonlight and﻿—” The music of the “Indian Serenade” began to thrill through his mind:
 
 ===Chinese===
+
 “你真可爱，宝贝儿，”她柔声说。她把那张小小的、烧得发烫的脸仰起来对着他。“亲我，”她命令道。
 
 休晕晕乎乎地把她搂进怀里，吻了她那小小的红嘴唇。她偎依了他一分钟，然后轻轻把他推开。
@@ -2199,7 +2204,7 @@ He told them most of it, especially about the dance; but he neglected to mention
 
 “晚安。”休的嗓音发哑地劈了叉。他转过身，快步顺着门厅走去，走上游廊，走下台阶。同学们正等着他。他们一拥而上，逼他把方才的事一五一十招来。
 
-他把大半都讲了，尤其是跳舞那一段；可那个吻，他略过不提。羞怯压倒了他心里哪怕一丝想炫耀的欲望。再说，那个吻里有一种什么，叫他谁也不能告诉，连卡尔也不能。那天夜里躺到床上，他将临的橄榄球大赛他一次也没有想。在他眼前浮动的，是那个穿玉米色连衣裙的姑娘。他多希望自己知道她的名字。……她离他越来越近，越来越近。他感觉得到她清凉的手臂环在自己颈上。“多好的姑娘啊，多好！比海伦还甜——甜得多。……她像这夜色——像月光。……像月光和——”《印度小夜曲》（Indian Serenade）的乐音，开始在他脑海里嗡嗡震颤：
+他把大半都讲了，尤其是跳舞那一段；可那个吻，他略过不提。羞怯压倒了他心里哪怕一丝想炫耀的欲望。再说，那个吻里有一种什么，叫他谁也不能告诉，连卡尔也不能。那天夜里躺到床上，即将到来的橄榄球大赛他一次也没有想。在他眼前浮动的，是那个穿玉米色连衣裙的姑娘。他多希望自己知道她的名字。……她离他越来越近，越来越近。他感觉得到她清凉的手臂环在自己颈上。“多好的姑娘啊，多好！比海伦还甜——甜得多。……她像这夜色——像月光。……像月光和——”《印度小夜曲》（Indian Serenade）的乐音，开始在他脑海里嗡嗡震颤：
 
 ===Original===
 > “I arise from dreams of thee
@@ -2217,9 +2222,8 @@ He told them most of it, especially about the dance; but he neglected to mention
 Oh, she’s sweet, sweet﻿—like music and moonlight.﻿ ﻿…” He fell asleep, repeating “music and moonlight” over and over again﻿—“music and moonlight.﻿ ﻿…”
 
 ===Chinese===
-哦，她真甜，真甜——像音乐，又像月光。……”他睡着了，一遍又一遍地念叨着“音乐和月光”——“音乐和月光。……”
 
----
+哦，她真甜，真甜——像音乐，又像月光。……”他睡着了，一遍又一遍地念叨着“音乐和月光”——“音乐和月光。……”
 
 ===Original===
 The morning of the “big game” proved ideal, crisp and cold, crystal clear. Indian summer was near its close, but there was still something of its dreamy wonder in the air, and the hills still flamed with glorious autumn foliage. The purples, the mauves, the scarlets, the burnt oranges were a little dimmed, a little less brilliant﻿—the leaves were rustling dryly now﻿—but there was beauty in dying autumn, its splendor slowly fading, as there was in its first startling burst of color.
@@ -2261,7 +2265,8 @@ Sanford immediately took the offensive in the second half. Slade was consistentl
 Quite calmly Slade waited. The center passed the ball neatly. Slade turned it in his hands, paid not the slightest attention to the mad struggle going on a few feet in front of him, dropped the ball﻿—and kicked. The ball rose in a graceful arc and passed safely between the goalposts.
 
 ===Chinese===
-忽然万籁俱寂。掷币已经完毕；两队在场上一各就各位。斯莱德垒好了他那座细巧的泥金字塔，球端端正正立在塔尖上。裁判举起手来。“桑福德，预备好了吗？”沃尔福德示意就绪。“罗利，预备好了吗？”
+
+忽然万籁俱寂。掷币已经完毕；两队在场上各就各位。斯莱德垒好了他那座细巧的泥金字塔，球端端正正立在塔尖上。裁判举起手来。“桑福德，预备好了吗？”沃尔福德示意就绪。“罗利，预备好了吗？”
 
 裁判的哨子尖利一响——比赛开始了。上半场成了来回的拉锯。半场临近结束时，罗利已进抵桑福德球门线二十码之内。“得分！得分！得分！”罗利拥趸的呐喊一浪一浪，铿然有节，咄咄逼人。“顶住！顶住！拼啊！拼啊！拼啊！”桑福德的助威席苦苦哀告，字字几乎带着呜咽。一次干净利落的前传，为罗利净得十六码。“拼啊！拼啊！拼啊！”
 
@@ -2379,7 +2384,8 @@ When Hugh finally calmed down and took stock, he was horrified and frightened to
 The examination flurry passed, and the college was left cold. Nothing seemed to happen. The boys went to the movies every night, had a peanut fight, talked to the shadowy actors; they played cards, pool, and billiards, or shot craps; Saturday nights many of them went to a dance at Hastings, a small town five miles away; they held bull sessions and discussed everything under the sun and some things beyond it; they attended a performance of Shaw’s “Candida” given by the Dramatic Society and voted it a “wet” show; and, incidentally, some of them studied. But, all in all, life was rather tepid, and most of the boys were merely marking time and waiting for Christmas vacation.
 
 ===Chinese===
-考试的骚动过去了，学院冷了下来。似乎什么事都没有。小伙子们夜夜去看电影，打一场花生仗，跟银幕上影影绰绰的演员搭话；他们打牌、打落袋台球、打弹子，或者掷骰子；星期六晚上，不少人到五英里外的小镇黑斯廷斯（Hastings）去跳舞；他们开“闲扯会”，天底下的事无所不谈，还捎带几件天外的事；他们看了戏剧社演的萧伯纳（Shaw）的《康蒂妲》（“Candida”），一致评它是出“荤”戏；顺带一说，他们中间也有那么几个人念书。不过总的说来，日子相当温吞，多数小伙子不过原地踏步，干等着圣诞假期。
+
+考试的骚动过去了，学院冷了下来。似乎什么事都没有。小伙子们夜夜去看电影，打一场花生仗，跟银幕上影影绰绰的演员搭话；他们打牌、打落袋台球、打弹子，或者掷骰子；星期六晚上，不少人到五英里外的小镇黑斯廷斯（Hastings）去跳舞；他们开“闲扯会”，天底下的事无所不谈，还捎带几件天外的事；他们看了戏剧社演的萧伯纳（Shaw）的《康蒂妲》（“Candida”），一致评它是出“逊”戏；顺带一说，他们中间也有那么几个人念书。不过总的说来，日子相当温吞，多数小伙子不过原地踏步，干等着圣诞假期。
 
 ===Original===
 For Hugh the vacation came and went with a rush. It was glorious to get home again, glorious to see his father and mother, and, at first, glorious to see Helen Simpson. But Helen had begun to pall; her kisses hardly compensated for her conversation. She gave him a little feeling of guilt, too, which he tried to argue away. “Kissing isn’t really wrong. Everybody pets; at least, Carl says they do. Helen likes it but.﻿ ﻿…” Always that “but” intruded itself. “But it doesn’t seem quite right when﻿—I don’t really love her.” When he kissed her for the last time before returning to college, he had a distinct feeling of relief: well, that would be off his mind for a while, anyway.
@@ -2553,7 +2559,8 @@ Freddy twisted in his chair, thumped his head with his knuckles, and finally ann
 “Well,” drawled Larry, “I think Jawn Keats wrote it. It’s one of those bedtime stories with a kick. A knight gets picked up by a jane. He puts her on his prancing steed and beats it for the tall timber. Keats isn’t very plain about what happened there, but I suspect the worst. Anyhow, the knight woke up the next morning with an awful rotten taste in his mouth.”
 
 ===Chinese===
-“唔，”拉里拖长了调子，“俺寻思是约翰·济慈写的。是那种带劲儿的睡前故事。一个骑士叫个娘们儿勾上了。他把她抱上自己那匹喷鼻踏跳的骏马，撒腿奔进了深山老林。济慈没把那儿的事交代清楚，可俺疑心最遭的那种。反正啊，骑士第二天一早醒来，嘴里一股子馊味儿。”
+
+“唔，”拉里拖长了调子，“俺寻思是约翰·济慈写的。是那种带劲儿的睡前故事。一个骑士叫个娘们儿勾上了。他把她抱上自己那匹喷鼻踏跳的骏马，撒腿奔进了深山老林。济慈没把那儿的事交代清楚，可俺疑心最糟的那种。反正啊，骑士第二天一早醒来，嘴里一股子馊味儿。”
 
 ===Original===
 “Smack for Larry. Your turn, Carl. Who wrote ‘The West Wind’?”
@@ -2615,7 +2622,8 @@ Freddy groaned. “I know that Wadsworth wrote it, but that is all that I do kno
 “Wordsworth, Freddy,” Carl corrected him. “Wordsworth. Henry W. Wordsworth.”
 
 ===Chinese===
-“是华兹华斯，弗雷迪，”卡尔纠正他，“华兹华斯。亨利·华兹华斯。”
+
+“是华兹华斯，弗雷迪，”卡尔纠正他，“华兹华斯。亨利·W·华兹华斯。”
 
 ===Original===
 “Gee, Carl, thanks. I thought it was William.”
@@ -3473,9 +3481,8 @@ Carl stopped suddenly. “God, Hugh,” he exclaimed. “Just suppose I had offe
 “Aw, go to hell.”
 
 ===Chinese===
-“去你的吧。”
 
----
+“去你的吧。”
 
 ===Original===
 The initiation season lasted two weeks, and the neophytes found that the dormitory initiations had been merely child’s play. They had to account for every hour, and except for a brief time allowed every day for studying, they were kept busy making asses of themselves for the delectation of the upper-classmen.
@@ -3487,13 +3494,15 @@ The initiation season lasted two weeks, and the neophytes found that the dormito
 In the Nu Delta house a freshman had to be on guard every hour of the day up to midnight. He was forced to dress himself in some outlandish costume, the more outlandish the better, and announce everyone who entered or left the house. “Mr. Standish entering,” he would bawl, or, “Mr. Kerwin leaving.” If he bawled too loudly, he was paddled; if he didn’t bawl loudly enough, he was paddled; and if there was no fault to be found with his bawling; he was paddled anyway. Every freshman had to supply his own paddle, a broad, stout oak affair sold at the cooperative store at a handsome profit.
 
 ===Chinese===
-在“纽德尔塔”宅子里，新生每天从早到午夜，每时每刻都得站岗值勤。他被迫穿上某种奇装异服，越古怪越好，通报每一个进出宅子的人。“斯坦迪什先生到！”他会扯着嗓子喊，或者，“柯文先生离去！”喊得太响，挨板子；喊得不够响，也挨板子；就算他的喊通报不出一点毛病，照样挨板子。每个新生都得自备板子——一柄宽大结实的橡木家伙，合作社里出售，利润可观。
+
+在“纽德尔塔”宅子里，新生每天从早到午夜，每时每刻都得站岗值勤。他被迫穿上某种奇装异服，越古怪越好，通报每一个进出宅子的人。“斯坦迪什先生到！”他会扯着嗓子喊，或者，“柯文先生离去！”喊得太响，挨板子；喊得不够响，也挨板子；就算他的通报挑不出一点毛病，照样挨板子。每个新生都得自备板子——一柄宽大结实的橡木家伙，合作社里出售，利润可观。
 
 ===Original===
 If a freshman reported for duty one minute late, he was paddled; if he reported one minute early, he was paddled. There was no end to the paddling. “Assume the angle,” an upper-classman would roar. The unfortunate freshman then humbly bent forward, gripped his ankles with his hands﻿—and waited. The worst always happened. The upper-classman brought the paddle down with a resounding whack on the seat of the freshman’s trousers.
 
 ===Chinese===
-新生报到迟了一分钟，挨板子；到早了一分钟，也挨板子。板子没完没了。“摆好角度！”哪个高年级生会大吼一声。倒霉的新生于是谦卑地俯下身去，双手扣住脚踝——等着。最坏的事总会发生。高年级生抡起板子，啪的一声脆响，落在新生裤子的后档上。
+
+新生报到迟了一分钟，挨板子；到早了一分钟，也挨板子。板子没完没了。“摆好角度！”哪个高年级生会大吼一声。倒霉的新生于是谦卑地俯下身去，双手扣住脚踝——等着。最坏的事总会发生。高年级生抡起板子，啪的一声脆响，落在新生裤子的后裆上。
 
 ===Original===
 “Does it hurt?”
@@ -3849,7 +3858,8 @@ Nice! Hugh felt as if she had slapped his face. Then he knew that she didn’t u
 He began to visit the lake less often and to wish that September and the opening of college would arrive. When the day finally came to return, he was almost as much excited as he had been the year before. Gosh! it would be good to see Carl again. The bum had written only once. Yeah, and Pudge Jamieson, too, and Larry Stillwell, and Bill Freeman, and﻿—yes, by golly! Merton Billings. He’d be glad to see old Fat Billings. He wondered if Merton was as fat as ever and as pure. And all the brothers at the Nu Delta house. He’d been too busy to get really acquainted with them last year; but this year, by gosh, he’d get to know all of them. It certainly would be great to be back and be a sophomore and make the little frosh stand around.
 
 ===Chinese===
-他去湖边的次数渐渐少了，开始盼望九月和开学。回校的日子终于来到时，他兴奋得几乎同前一年一样。天哪！又能见到卡尔，该有多好。那懒虫统共才来过一封信。是啊，还有帕奇·贾米森（Pudge Jamieson），还有拉里·斯蒂尔韦尔（Larry Stillwell）、比尔·弗里曼（Bill Freeman），还有——对，没错！默顿·比林斯。见到老肥比林斯，他会很高兴的。他不知道默顿是不是还像从前那么胖、还那么纯洁。还有“纽德尔塔”宅子里所有的兄弟。去年他太忙，没能真正同他们熟络起来；可今年，老天作证，他要认识他们每一个人。能回来当个二年级生，支使小新生们团团转，那才叫痛快。
+
+他去湖边的次数渐渐少了，开始盼望九月和开学。回校的日子终于来到时，他兴奋得几乎同前一年一样。天哪！又能见到卡尔，该有多好。那懒虫统共才来过一封信。是啊，还有帕吉·贾米森，还有拉里·斯蒂尔韦尔（Larry Stillwell）、比尔·弗里曼（Bill Freeman），还有——对，没错！默顿·比林斯。见到老肥比林斯，他会很高兴的。他不知道默顿是不是还像从前那么胖、还那么纯洁。还有“纽德尔塔”宅子里所有的兄弟。去年他太忙，没能真正同他们熟络起来；可今年，老天作证，他要认识他们每一个人。能回来当个二年级生，支使小新生们团团转，那才叫痛快。
 
 ===Original===
 He didn’t carry his suitcase up the hill this time; he checked it and sent a freshman for it later. When he arrived at Surrey 19 Carl was already there﻿—and he was kneeling before a trunk when Hugh walked into the room. Both of them instantly remembered the identical scene of the year before.
@@ -3909,9 +3919,8 @@ The freshman came on a run. “Yes﻿—yes, sir?”
 Hugh and Carl grinned at each other, linked arms again, and continued their way across the campus. When they entered the Nu Delta house a shout went up. “Hi, Carl! Hi, Hugh! Glad to see you back. Didya have a good summer? Put it there, ol’ kid”﻿—and they shook hands, gripping each other’s forearm at the same time.
 
 ===Chinese===
-休和卡尔相视而笑，重新挽起胳膊，继续穿过校园走去。他们走进“纽德尔塔”宅子时，一片欢呼炸开了。“嗨，卡尔！嗨，休！回来啦，真高兴。夏天过得咋样？来握一个，老伙计”——于是握手，同时各自一把攥住对方的小臂。
 
----
+休和卡尔相视而笑，重新挽起胳膊，继续穿过校园走去。他们走进“纽德尔塔”宅子时，一片欢呼炸开了。“嗨，卡尔！嗨，休！回来啦，真高兴。夏天过得咋样？来握一个，老伙计”——于是握手，同时各自一把攥住对方的小臂。
 
 ===Original===
 Hugh tried hard to become a typical sophomore and failed rather badly. He retained much of the shyness and diffidence that gives the freshman his charm, and he did not succeed very well in acquiring the swagger, the cocky, patronizing manner, the raucous self-assurance that characterize the true sophomore.
@@ -4195,7 +4204,8 @@ The talk became exceedingly nasty, and Hugh was about to leave in disgust when t
 “You’re crazy!” It was Keith Nutter talking, a sophomore notorious for his dissipations. “Hell, I’m out with bags all the time, as you damn well know. My sex instincts don’t need sublimating, or whatever you call it, and I talk smut as much as anybody﻿—more than some.”
 
 ===Chinese===
-“你疯了！”说话的是基思·纳特（Keith Nutter），一个荒唐出了名的二年级生。“见鬼，我成天拎着酒瓶子在外面混，这你们他妈的清楚得很。我的性本能用不着升华，也不用你们叫的那套名堂——讲起荤话来，我不比任何人少——比有些人还多。”
+
+“你疯了！”说话的是基思·纳特（Keith Nutter），一个荒唐出了名的二年级生。“见鬼，我成天跟那些野女人混在一起，这你们他妈的清楚得很。我的性本能用不着升华，也不管你们管它叫什么——讲起荤话来，我不比任何人少——比有些人还多。”
 
 ===Original===
 “Perhaps you’re just naturally dirty,” Burbank said, his voice edged with sarcasm. He didn’t like Nutter. The boy seemed gross to him.
@@ -4878,8 +4888,8 @@ Hugh was more confused than ever and grew steadily more confused as the days pas
 “I know how he feels,” Carl said, “and I’m awfully glad he butted in and pulled you away. I’d hate to see you messing around with bags like that myself, and if I hadn’t been drunk I wouldn’t have let you. I’m more grateful to him than you are. Gee! I’d never have forgiven myself,” he concluded fervently.
 
 ===Chinese===
+
 “我懂他的心思，”卡尔说，“他横插一杠把你拽走，我高兴得很。要瞧着你同那种货色厮混，我自己也看不下去；要不是我醉了，我不会放你去。我比你还感激他。嗐！我一辈子都不会原谅自己的。”他热切地收了尾。
----
 
 ===Original===
 Just when the Incident was beginning to occupy less of Hugh’s thoughts, it was suddenly brought back with a crash. He came home from the gymnasium one afternoon to find Carl seated at his desk writing. He looked up when Hugh came in, tore the paper into fragments, and tossed them info the wastebasket.
@@ -5358,7 +5368,8 @@ In March he angered his fraternity brothers again by refusing a part in the annu
 Bob Tucker took him severely to task. “What do you mean, Hugh,” he demanded, “by turning down the Dramat? Here you’ve got a chance for a lead, and you turn up your nose at it as if you were God Almighty. It seems to me that you are getting gosh-awful high-hat lately. You run around with a bunch of thoroughly wet ones; you never come to fraternity meetings if you can help it; you aren’t half training down at the track; and now you give the Dramat the air just as if an activity or two wasn’t anything in your young life.”
 
 ===Chinese===
-鲍勃·塔克严厉地责备了他。“你这是什么意思，休，”他诘问道，“居然回绝剧社？眼前摆着一个演主角的机会，你却对它嗤之以鼻，倒好像你是全能的上帝似的。照我看，你最近架子摆得也忒大了点儿。你整天同一帮好酒贪杯的家伙厮混；兄弟会开会，你能躲就躲；田径那边你压根儿没好好练；如今又把剧社一脚踢开，倒好像在你这年轻的生涯里，一两项课外活动压根算不上什么似的。”
+
+鲍勃·塔克严厉地责备了他。“你这是什么意思，休，”他诘问道，“居然回绝剧社？眼前摆着一个演主角的机会，你却对它嗤之以鼻，倒好像你是全能的上帝似的。照我看，你最近架子摆得也忒大了点儿。你整天同一帮‘逊’透了的家伙厮混；兄弟会开会，你能躲就躲；田径那边你压根儿没好好练；如今又把剧社一脚踢开，倒好像在你这年轻的生涯里，一两项课外活动压根算不上什么似的。”
 
 ===Original===
 “The Dramat isn’t anything to me,” Hugh replied, trying to keep his temper. Tucker’s arrogance always made him angry. “I can’t act worth a damn. Never could. I tried once in a play at home and made a poor fish of myself, and you can bet your bottom dollar that I’m not going to again.”
@@ -5502,7 +5513,8 @@ They continued walking in silence for a few minutes, and then Norry said: “I�
 “Well, I was afraid the fellows would razz me. But they don’t. They don’t at all. The fellows over at the Delta Sig house are wonderful to me. They don’t think I’m wet. They don’t razz me for not going on wild parties, though I know that some of the fellows are pretty gay themselves. They ask me to fiddle for them nearly every evening, and they sit and listen very, very quietly just as long as I’ll play. I’m glad you told me to go Delta Sig.”
 
 ===Chinese===
-“起先我还怕伙伴们会糗我。可他们不糗。一点儿也不糗。德尔塔西格宅子里的伙伴们待我好极了。他们不觉得我好酒贪杯。我不去参加狂喝乱闹的酒局，他们也不糗我，虽然我知道有些伙伴自己就挺放浪。差不多每天晚上他们都请我给他们拉琴，我肯拉多久，他们就坐着，安安静静地听多久。真高兴你当初叫我进德尔塔西格。”
+
+“起先我还怕伙伴们会糗我。可他们不糗。一点儿也不糗。德尔塔西格宅子里的伙伴们待我好极了。他们不觉得我‘逊’。我不去参加狂喝乱闹的酒局，他们也不糗我，虽然我知道有些伙伴自己就挺放浪。差不多每天晚上他们都请我给他们拉琴，我肯拉多久，他们就坐着，安安静静地听多久。真高兴你当初叫我进德尔塔西格。”
 
 ===Original===
 Norry made Hugh feel very old and a little crude and hard. He realized that there was something rare, almost exquisite, about the boy, and that he lived largely in a beautiful world of his own imagination. It would have surprised Norry if anyone had told him that his fraternity brothers stood in awe of him, that they thought he was a genius. Some of them were built out of pretty common clay, but they felt the almost unearthly purity of the boy they had made a brother; and the hardest of them, the crudest, silently elected himself the guardian of that purity.
@@ -6274,7 +6286,8 @@ As the bets grew larger, the room grew quieter. Everyone was smoking constantly;
 At times there was more than five hundred dollars in a pot, and five times out of seven when the pot was big, Allen won it. Win or lose, he continued cool and calm, at times smoking a pipe, other times puffing nonchalantly at a cigarette.
 
 ===Chinese===
-有时候一个彩池里的钱超过五百块，而彩池一大，十回里有七回是艾伦赢。输也罢赢也罢，他始终冷静沉着，时而抽着烟斗，时而满不在乎地喷着香烟。
+
+有时候一个彩池里的钱超过五百块，而彩池一大，七回里有五回是艾伦赢。输也罢赢也罢，他始终冷静沉着，时而抽着烟斗，时而满不在乎地喷着香烟。
 
 ===Original===
 The acrid smoke cut Hugh’s eyes; they smarted and pained, but he continued to light cigarette after cigarette, drawing the smoke deep into his lungs, hardly aware of the fact that they hurt.
@@ -6715,7 +6728,8 @@ Hugh blushed and shuffled his feet. He knew that he had laid himself open to a �
 Gates grinned at him. “A poor bluff, old man﻿—a darn poor bluff. You’re in love, *pauvre enfant*, and I’m afraid that you’re in a very bad way. Come on, tell us the lady’s name, her pedigree, and list of charms.”
 
 ===Chinese===
-盖茨冲他咧嘴一笑。“唬得太不高明了，老兄﻿——实在不高明。你恋爱了，*可怜的孩子*，而且我怕你已经病得不轻呢。来吧，说说这位小姐的芳名、家世，还有魅力清单。
+
+盖茨冲他咧嘴一笑。“唬得太不高明了，老兄﻿——实在不高明。你恋爱了，*可怜的孩子*，而且我怕你已经病得不轻呢。来吧，说说这位小姐的芳名、家世，还有魅力清单。”
 
 ===Original===
 Hugh grinned back at Gates. “Chase yourself,” he said gaily. “I won’t tell you a blamed thing about her.”
@@ -7603,7 +7617,8 @@ A phrase from the bull sessions rushed into Hugh’s mind. “You mean﻿—sex 
 “Yes, that’s it﻿—and, oh, Hugh, somehow I don’t want that with you. We’re not the same kind at all. I used to think that when I got your letters. Sometimes I hardly understood them, but I’d close my eyes and see you so strong and blond and clean, and I’d imagine you were holding me tight﻿—and﻿—and then I was happy. I guess I did kinda love you, but we’ve spoiled it.” She wanted desperately to cry but bit her lip and held back her tears.
 
 ===Chinese===
-“对，就是这个﻿——还有，哦，休，不知怎么，我不想要你和这样。我们根本不是一路人。从前读你信的时候我就这么想。有时候我几乎读不大懂，可我一闭眼，就看见你那么强壮、金黄、干净，我就想象你正紧紧搂着我﻿——然后﻿——然后我就快活了。我想我真是有点儿爱过你的，可我们把它糟蹋了。”她拼命想哭出来，却咬住嘴唇，忍住了眼泪。
+
+“对，就是这个﻿——还有，哦，休，不知怎么，我不想跟你那样。我们根本不是一路人。从前读你信的时候我就这么想。有时候我几乎读不大懂，可我一闭眼，就看见你那么强壮、金黄、干净，我就想象你正紧紧搂着我﻿——然后﻿——然后我就快活了。我想我真是有点儿爱过你的，可我们把它糟蹋了。”她拼命想哭出来，却咬住嘴唇，忍住了眼泪。
 
 ===Original===
 “I think I know what you mean, Cynthia,” Hugh said softly. “I don’t know much about love and sex attraction and that sort of thing, but I know that I was happier kissing you than I’ve ever been in my life. I﻿—I wish that last night hadn’t happened. I hate myself.”
@@ -7779,7 +7794,8 @@ Hugh looked at him wonderingly. He didn’t know this Norry at all. “Yes,” h
 “Well, I know most of the fellows pet and all that sort of thing, and they don’t think anything about it. But you’re different; you love beautiful things as much as I do. You told me yourself that Jimmie Henley said last year that you were gifted. You can write and sing and run, but I’ve just realized that you aren’t proud of those things at all; you just take them for granted. And you’re ashamed that you write poetry. Some of your poems are good, but you haven’t sent any of them to the poetry magazine. You don’t want anybody to know that you write poetry. You’re trying to make yourself like fellows that are inferior to you.” Norry was piteously in earnest. His hero had crumbled into clay before his eyes, and he was trying to patch him together again preparatory to boosting him back upon his pedestal.
 
 ===Chinese===
-“呃，我知道大多数小伙子都亲热啊什么的，他们也不觉得有什么。可你不一样；你同我一样爱美的东西。你自己告诉过我，吉米·亨利去年说你有天分。你能写、能唱、能跑，可我这才明白，这些你根本引以为傲不起来；你全当是理所当然。你还为自己写诗害臊。你的有些诗写得不坏，可你一首也没往那份诗刊投过。你不想叫任何人知道你写诗。你拼命想把自己变得同那些不如你的人一个模样。”诺里恳切得可怜。他的英雄在他眼前碎成了泥土，而他正试着把他重新拼拢起来，好再把他抬回底座上去。
+
+“呃，我知道大多数小伙子都亲热啊什么的，他们也不觉得有什么。可你不一样；你同我一样爱美的东西。你自己告诉过我，吉米·亨利去年说你有天分。你能写、能唱、能跑，可我这才明白，你对这些一点儿也不引以为傲；你全当是理所当然。你还为自己写诗害臊。你的有些诗写得不坏，可你一首也没往那份诗刊投过。你不想叫任何人知道你写诗。你拼命想把自己变得同那些不如你的人一个模样。”诺里恳切得可怜。他的英雄在他眼前碎成了泥土，而他正试着把他重新拼拢起来，好再把他抬回底座上去。
 
 ===Original===
 “Oh, cripes, Norry,” Hugh said a little impatiently, “you exaggerate all my virtues; you always have. I’m not half the fellow you think I am. I do love beautiful things, but I don’t believe my poetry is any good.” He paused a moment and then confessed mournfully: “I’ll admit, though, that I have been going downhill. I’m going to do better from now on. You watch me.”
@@ -7821,7 +7837,8 @@ Leonard Gates finally settled the whole matter for Hugh. There had been many dis
 “You talk as if everybody at the Prom was lit. Well, I wasn’t lit, and as a matter of fact most of them weren’t lit. Just use a little common sense. There were three hundred and fifty couples at the Prom. Now, not half of them even had a drink. Say that half did. That makes one hundred and seventy-five fellows. If fifty of those fellows were really soused, I’ll eat my hat, but we’ll say that there were fifty. Fifty were quite enough to make the whole Prom look like a longshoreman’s ball. You’ve got to take the music into consideration, too. That orchestra could certainly play jazz; it could play it too damn well. Why, that music was enough to make a saint shed his halo and shake a shimmy.
 
 ===Chinese===
-“你们说起来，倒像舞会上人人都喝醉了。呃，我就没醉，而且说实话，大多数人也没醉。稍稍用点常识吧。正式舞会上有三百五十对。其中连一口酒都没沾的还不到一半。就算沾的一半吧。那就是一百七十五个小伙子。这一百七十五个里要真有五十个烂醉如泥，我把帽子吃下去，可咱们就算它有五十个。五十个就满够叫整场正式舞会看上去像码头工人的舞会了。还有，你们得把音乐也算进去。那支乐队确实会奏爵士；奏得也太他妈好了。嗐，那音乐足够叫圣徒摘下光环、摇起希米舞来。
+
+“你们说起来，倒像舞会上人人都喝醉了。呃，我就没醉，而且说实话，大多数人也没醉。稍稍用点常识吧。正式舞会上有三百五十对。其中沾过酒的还不到一半。就算沾的有一半吧。那就是一百七十五个小伙子。这一百七十五个里要真有五十个烂醉如泥，我把帽子吃下去，可咱们就算它有五十个。五十个就满够叫整场正式舞会看上去像码头工人的舞会了。还有，你们得把音乐也算进去。那支乐队确实会奏爵士；奏得也太他妈好了。嗐，那音乐足够叫圣徒摘下光环、摇起希米舞来。
 
 ===Original===
 “What I’m getting to is this: there are over a thousand fellows in college, and out of that thousand not more than fifty were really soused at the Prom, and not more than a hundred and seventy-five were even a little teed. To go around saying that Sanford men are a lot of muckers just because a small fraction of them acted like gutter-pups is sheer bunk. The Prom was a drunken brawl, but all Sanford men aren’t drunkards﻿—not by a damn sight.”
@@ -8009,7 +8026,8 @@ He met plenty of pretty girls at the lake, but, as he said, he was “off women 
 He thought a lot about girls that summer and even more about his life after graduation from college. What was he going to do? Life stretched ahead of him for one year like a smooth, flowered plain﻿—and then the abyss. He felt prepared to do nothing at all, and he was not swept by an overpowering desire to do anything in particular. Writing had the greatest appeal for him, but he doubted his ability. Teach? Perhaps. But teaching meant graduate work. Well, he would see what the next year at college would show. He was going to take a course in composition with Professor Henley, and if Henley thought his gifts warranted it, he would ask his father for a year or two of graduate work at Harvard.
 
 ===Chinese===
-那个夏天，他想了很多姑娘的事，想得更多的还是大学毕业以后的日子。他要去干什么？生命在他前头铺开，还有一年，像一片平坦的开花原野﻿——再往前，便是深渊。他觉得一事无成也无可无不可，也没有什么压倒一切的欲望，非要他干哪一样不可。写作最叫他动心，可他怀疑自己的才分。教书？也许。可教书意味着要读研究生。好吧，且看在大学的最后一年能见出什么分晓。他要修亨利的作文课；要是亨利认为他的天分配得上，他就求父亲供他去哈佛读一两年研究生。
+
+那个夏天，他想了很多姑娘的事，想得更多的还是大学毕业以后的日子。他要去干什么？生命在他前头铺开，还有一年，像一片平坦的开花原野﻿——再往前，便是深渊。他觉得自己什么也没准备好去干，也没有什么压倒一切的欲望，非要他干哪一样不可。写作最叫他动心，可他怀疑自己的才分。教书？也许。可教书意味着要读研究生。好吧，且看在大学的最后一年能见出什么分晓。他要修亨利的作文课；要是亨利认为他的天分配得上，他就求父亲供他去哈佛读一两年研究生。
 
 ===Original===
 College was pleasant that last year. It was pleasant to wear a blue sweater with an orange S on it; it was pleasant, too, to wear a small white hat that had a blue B on the crown, the insignia of the Boulé and a sign that he was a person to be respected and obeyed; it was pleasant to be spoken to by the professors as one who had reached something approaching manhood; life generally was pleasant, not so exciting as the three preceding years but fuller and richer. Early in the first term he was elected to Helmer, an honor society that possessed a granite “tomb,” a small windowless building in which the members were supposed to discuss questions of great importance and practice secret rites of awe-inspiring wonder. As a matter of fact, the monthly meetings were nothing but “bull fests,” or as one cynical member put it, “We wear a gold helmet on our sweaters and chew the fat once a month.” True enough, but that gold helmet glittered enticingly in the eyes of every student who did not possess one.
@@ -8371,7 +8389,8 @@ English 53 had only a dozen men in it; so Henley conducted the course in a very 
 Nobody was surprised, therefore, when George Winsor asked Henley to express his opinion of the value of a college education. He reminded Henley of what he had said two years before, and rapidly gave a resumé of the discussion that resulted in the question he was asking. “We’d like to know, too,” he concluded, grinning wickedly, “just whom you consider the cream of the earth. You remember you said that if we were you felt sorry for the skimmed milk.”
 
 ===Chinese===
-因此，当乔治·温瑟请亨利谈谈他对大学教育的价值有何看法时，谁也不觉得意外。他提醒亨利两年前说过的话，又飞快地概述了一遍当年那场讨论——正是那场讨论引出了他此刻的这个问题。“我们还想知道，”他末了坏笑着说，“您究竟把谁看作大地的乳脂。您可还记得，您说过，如果我们就是那乳脂，您要替那脱脂奶难过。”
+
+因此，当乔治·温瑟请亨利谈谈他对大学教育的价值有何看法时，谁也不觉得意外。他提醒亨利两年前说过的话，又飞快地概述了一遍引出他此刻这个问题的那场讨论。“我们还想知道，”他末了坏笑着说，“您究竟把谁看作大地的乳脂。您可还记得，您说过，如果我们就是那乳脂，您要替那脱脂奶难过。”
 
 ===Original===
 Henley leaned back in his chair and laughed. “Yes,” he said, “I remember saying that. I didn’t think, though, that you would remember it for two years. You seem to remember most of what I said. I am truly astonished.” He grinned back at Winsor. “The swine seem to have eaten the pearls.”
@@ -8467,13 +8486,15 @@ He paused, and Pudge spoke up. “Perhaps you are right,” he said, “but I do
 “No, I haven’t,” Henley admitted, “and I don’t know that I can prove it. Of course, the colleges aren’t perfect, not by a long way, but as human institutions go, I think they justify their existence. The four years spent at college by an intelligent boy﻿—please notice that I say intelligent﻿—are well spent indeed. They are gloriously worth while. You said that you have had a wonderful time. Not so wonderful as you think. It is a strange feeling that we have about our college years. We all believe that they are years of unalloyed happiness, and the further we leave them behind the more perfect they seem. As a matter of fact, few undergraduates are truly happy. They are going through a period of storm and stress; they are torn by weltschmerz. Show me a nineteen-year-old boy who is perfectly happy and you show me an idiot. I rarely get a cheerful theme except from freshmen. Nine tenths of them are expressions of deep concern and distress. A boy’s college years are the years when he finds out that life isn’t what he thought it, and the finding out is a painful experience. He discovers that he and his fellows are made of very brittle clay: usually he loathes himself; often he loathes his fellows.
 
 ===Chinese===
-“不错，我没有，”亨利承认道，“我也不知道自己是不是证明得了。大学当然不完美——差得远呢；不过就人间的建制而论，我认为它们还是对得起自己的存在的。一个聪明的孩子花在大学里的四年﻿——请注意，我说的是聪明的﻿——确实花得值，而且花得光彩堂皇。你们说这几年过得痛快极了。其实没有你们想的那么痛快。我们对自己的大学岁月，怀着一种奇怪的感情。我们都相信，那是几年纯粹无杂的幸福，而且把它们抛在身后越远，它们就显得越完美。事实上，真正快活的本科生寥寥无几。他们正经历着一段风暴与重压的时期，被“世界苦”（weltschmerz）撕扯着。给我找出一个快活到家的十九岁男孩，你就等于给我找出一个白痴。除了新生，我很少收到一篇快快活活的作文；其中十之八九，倾诉的都是深切的忧虑与愁苦。一个男孩的大学岁月，正是他发现生活并非他所想的那回事的岁月，而这发现是一番痛苦的历练。他发现自己和同伴都是脆泥巴捏成的：他通常厌恶自己，也常常厌恶同伴。”
+
+“不错，我没有，”亨利承认道，“我也不知道自己是不是证明得了。大学当然不完美——差得远呢；不过就人间的建制而论，我认为它们还是对得起自己的存在的。一个聪明的孩子花在大学里的四年﻿——请注意，我说的是聪明的﻿——确实花得值，而且花得光彩堂皇。你们说这几年过得痛快极了。其实没有你们想的那么痛快。我们对自己的大学岁月，怀着一种奇怪的感情。我们都相信，那是几年纯粹无杂的幸福，而且把它们抛在身后越远，它们就显得越完美。事实上，真正快活的本科生寥寥无几。他们正经历着一段风暴与重压的时期，被‘世界苦’（weltschmerz）撕扯着。给我找出一个快活到家的十九岁男孩，你就等于给我找出一个白痴。除了新生，我很少收到一篇快快活活的作文；其中十之八九，倾诉的都是深切的忧虑与愁苦。一个男孩的大学岁月，正是他发现生活并非他所想的那回事的岁月，而这发现是一番痛苦的历练。他发现自己和同伴都是脆泥巴捏成的：他通常厌恶自己，也常常厌恶同伴。”
 
 ===Original===
 “College isn’t the Elysium that it is painted in stories and novels, but I feel sorry for any intelligent man who didn’t have the opportunity to go to college. There is something beautiful about one’s college days, something that one treasures all his life. As we grow older, we forget the hours of storm and stress, the classroom humiliations, the terror of examinations, the awful periods of doubt of God and man﻿—we forget everything but athletic victories, long discussions with friends, campus sings, fraternity life, moonlight on the campus, and everything that is romantic. The sting dies, and the beauty remains.
 
 ===Chinese===
-“大学并不是故事和小说里涂抹的那座极乐世界（Elysium），可要是哪个聪明人没得到过上大学的机会，我倒要替他惋惜。一个人的大学岁月里有一种美好的东西，一种让人珍守一辈子的东西。随着年龄增长，我们忘掉了那些风暴与重压的时辰，忘掉了课堂上的羞辱、考试的恐怖、既怀疑上帝又怀疑人的可怕日子﻿——我们忘掉了一切，只记得体育比赛的胜利、与朋友的长谈、校园“歌会”、兄弟会生活、校园里的月光，和一切带着浪漫色彩的事物。刺痛消逝了，美好留了下来。”
+
+“大学并不是故事和小说里涂抹的那座极乐世界（Elysium），可要是哪个聪明人没得到过上大学的机会，我倒要替他惋惜。一个人的大学岁月里有一种美好的东西，一种让人珍守一辈子的东西。随着年龄增长，我们忘掉了那些风暴与重压的时辰，忘掉了课堂上的羞辱、考试的恐怖、既怀疑上帝又怀疑人的可怕日子﻿——我们忘掉了一切，只记得体育比赛的胜利、与朋友的长谈、校园‘歌会’、兄弟会生活、校园里的月光，和一切带着浪漫色彩的事物。刺痛消逝了，美好留了下来。”
 
 ===Original===
 “Why do men give large sums of money to their colleges when asked? Because they want to help society? Not at all. The average man doesn’t even take that into consideration. He gives the money because he loves his alma mater, because he has beautiful and tender memories of her. No, colleges are far from perfect, tragically far from it, but any institution that commands loyalty and love as colleges do cannot be wholly imperfect. There is a virtue in a college that uninspired administrative officers, stupid professors, and alumni with false ideals cannot kill. At times I tremble for Sanford College; there are times when I swear at it, but I never cease to love it.”
@@ -8613,9 +8634,8 @@ Goodbye, boyhood.﻿ ﻿… Commencement was coming. Hugh hadn’t thought bef
 Henley had advised him to take a year or so at Harvard if his father proved willing, and his father was more than willing, even eager. He guessed that he’d take at least a year in Cambridge. Perhaps he could find himself in that year. Maybe he could learn to write. He hoped to God he could.
 
 ===Chinese===
-亨利劝他，若是他父亲肯，就去哈佛读上一年左右；他父亲岂止肯，简直是热切。他想，自己至少要在坎布里奇（Cambridge）读上一年。也许在那一年里，他能找到自己。也许他能学会写作。他求上天保佑自己能学会。
 
----
+亨利劝他，若是他父亲肯，就去哈佛读上一年左右；他父亲岂止肯，简直是热切。他想，自己至少要在坎布里奇（Cambridge）读上一年。也许在那一年里，他能找到自己。也许他能学会写作。他求上天保佑自己能学会。
 
 ===Original===
 Just before commencement his relations with Cynthia came to a climax. They had been constantly becoming more complicated. She was demanding nothing of him, but her letters were tinged with despair. He felt at last that he must see her. Then he would know whether he loved her or not. A year before she had said that he didn’t. How did she know? She had said that all he felt for her was sex attraction. How did she know that? Why, she had said that was all that she felt for him. And he had heard plenty of fellows argue that love was nothing but sexual attraction anyway, and that all the stuff the poets wrote was pure bunk. Freud said something like that, he thought, and Freud knew a damn sight more about it than the poets.

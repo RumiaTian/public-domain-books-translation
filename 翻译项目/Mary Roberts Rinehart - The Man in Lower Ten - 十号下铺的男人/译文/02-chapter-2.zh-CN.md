@@ -6,13 +6,13 @@
 I lunched alone at the Gilmore house, and went back to the city at once. The sun had lifted the mists, and a fresh summer wind had cleared away the smoke pall. The boulevard was full of cars flying countryward for the Saturday half-holiday, toward golf and tennis, green fields and babbling girls. I gritted my teeth and thought of McKnight at Richmond, visiting the lady with the geographical name. And then, for the first time, I associated John Gilmore’s granddaughter with the “West” that McKnight had irritably flung at me.
 
 ===Chinese===
-我独自在吉尔摩家吃了午饭，然后立刻返回了城里。阳光驱散了晨雾，一阵清新的夏日微风吹散了烟霾。林荫大道上满是朝着乡间疾驰的汽车，人们趁着周六半日假期去打高尔夫球和网球，前往绿油油的田野和叽叽喳喳的姑娘们中间。我咬牙切齿地想着里奇蒙的麦克奈特（McKnight），正去拜访那位名字带有地理特征的女士。接着，我第一次将约翰·吉尔摩（John Gilmore）的孙女与麦克奈特恼火地甩给我的那个“韦斯特（West）”联系了起来。
+我独自在吉尔摩家吃了午饭，然后立刻返回了城里。阳光驱散了晨雾，一阵清新的夏日微风吹散了烟霾。林荫大道上满是朝着乡间疾驰的汽车，人们趁着周六半日假期去打高尔夫球和网球，前往绿油油的田野和叽叽喳喳的姑娘们中间。我咬牙切齿地想着里士满的麦克奈特（McKnight），正去拜访那位名字带有地理特征的女士。接着，我第一次将约翰·吉尔摩（John Gilmore）的孙女与麦克奈特恼火地甩给我的那个“韦斯特（West）”联系了起来。
 
 ===Original===
 I still carried my traveling-bag, for McKnight’s vision at the window of the empty house had not been without effect. I did not transfer the notes to my pocket, and, if I had, it would not have altered the situation later. Only the other day McKnight put this very thing up to me.
 
 ===Chinese===
-我依然提着我的旅行包，因为麦克奈特在空房子窗口看到的景象并非毫无影响。我没有把那些笔记转移到口袋里，即使我这么做了，后来的情况也不会改变。就在前几天，麦克奈特还拿这事质问我。
+我依然提着我的旅行包，因为麦克奈特在空房子窗口看到的景象并非毫无影响。我没有把那些票据转移到口袋里，即使我这么做了，后来的情况也不会改变。就在前几天，麦克奈特还拿这事质问我。
 
 ===Original===
 “I warned you,” he reminded me. “I told you there were queer things coming, and to be on your guard. You ought to have taken your revolver.”
@@ -72,7 +72,7 @@ Neither one was eating. He sat low in his chair, his chin on his chest, ugly fol
 The young woman bent across the table and spoke again quickly. She had unconsciously raised her voice. Not beautiful, in her earnestness and stress she rather interested me. I had an idle inclination to advise the waiter to remove the bottled temptation from the table. I wonder what would have happened if I had? Suppose Harrington had not been intoxicated when he entered the Pullman car Ontario that night!
 
 ===Chinese===
-年轻女人俯身越过桌子，又急切地说了起来。她不自觉地提高了声音。她并不漂亮，但她那专注和焦灼的神情倒是引起了我的兴趣。我一时冲动，想建议侍者把那瓶诱惑从桌上拿开。我想知道如果我那样做了，会发生什么？假如那天晚上哈灵顿（Harrington）进入安大略号（Ontario）普尔曼车厢时没有醉酒呢！
+年轻女人俯身越过桌子，又急切地说了起来。她不自觉地提高了声音。她并不漂亮，但她那专注和焦灼的神情倒是引起了我的兴趣。我一时冲动，想建议侍者把那瓶诱惑从桌上拿开。我想知道如果我那样做了，会发生什么？假如那天晚上哈林顿（Harrington）进入安大略号（Ontario）普尔曼车厢时没有醉酒呢！
 
 ===Original===
 For they were about to make a journey, I gathered, and the young woman wished to go alone. I drank three cups of coffee, which accounted for my wakefulness later, and shamelessly watched the tableau before me. The woman’s protest evidently went for nothing: across the table the man grunted monosyllabic replies and grew more and more lowering and sullen. Once, during a brief unexpected pianissimo in the music, her voice came to me sharply:
@@ -126,13 +126,13 @@ I consented, of course; beyond that I hardly noticed the woman. I had a vague im
 At random I gave her lower eleven, and called a porter to help her with her luggage. I followed them leisurely to the train shed, and ten minutes more saw us under way.
 
 ===Chinese===
-我随手把十一号下铺给了她，叫了一个脚夫来帮她搬行李。我慢悠悠地跟着他们走向车棚，十分钟后我们就出发了。
+我随手把十一号下铺给了她，叫了一个搬运工来帮她搬行李。我慢悠悠地跟着他们走向车棚，十分钟后我们就出发了。
 
 ===Original===
 I looked into my car, but it presented the peculiarly unattractive appearance common to sleepers. The berths were made up; the center aisle was a path between walls of dingy, breeze-repelling curtains, while the two seats at each end of the car were piled high with suitcases and umbrellas. The perspiring porter was trying to be six places at once: somebody has said that Pullman porters are black so they won’t show the dirt, but they certainly show the heat.
 
 ===Chinese===
-我朝我的车厢里看了一眼，但它呈现出卧铺车厢那种特有的、毫无吸引力的样子。铺位已经铺好；中央过道是一条夹在灰暗、挡风的帘子墙壁之间的小径，车厢两端的两个座位上则高高堆满了手提箱和雨伞。那个汗流浃背的脚夫恨不得分身六处：有人说普尔曼的脚夫是黑色的，这样就看不出脏，但他们确实显得很热。
+我朝我的车厢里看了一眼，但它呈现出卧铺车厢那种特有的、毫无吸引力的样子。铺位已经铺好；中央过道是一条夹在灰暗、挡风的帘子墙壁之间的小径，车厢两端的两个座位上则高高堆满了手提箱和雨伞。那个汗流浃背的列车员恨不得分身六处：有人说普尔曼的列车员是黑色的，这样就看不出脏，但他们确实显得很热。
 
 ===Original===
 Nine-fifteen was an outrageous hour to go to bed, especially since I sleep little or not at all on the train, so I made my way to the smoker and passed the time until nearly eleven with cigarettes and a magazine. The car was very close. It was a warm night, and before turning in I stood a short time in the vestibule. The train had been stopping at frequent intervals, and, finding the brakeman there, I asked the trouble.
@@ -144,13 +144,13 @@ Nine-fifteen was an outrageous hour to go to bed, especially since I sleep littl
 It seemed that there was a hotbox on the next car, and that not only were we late, but we were delaying the second section, just behind. I was beginning to feel pleasantly drowsy, and the air was growing cooler as we got into the mountains. I said good night to the brakeman and went back to my berth. To my surprise, lower ten was already occupied—a suitcase projected from beneath, a pair of shoes stood on the floor, and from behind the curtains came the heavy, unmistakable breathing of deep sleep. I hunted out the porter and together we investigated.
 
 ===Chinese===
-似乎是下一节车厢的轴箱过热了，我们不仅晚点了，还耽误了紧随其后的第二趟列车。我开始感到惬意的困倦，随着我们进入山区，空气也变得凉爽起来。我向制动员道了晚安，回到了我的铺位。令我惊讶的是，十号下铺已经被人占了——一只行李箱从下面探出来，一双鞋子摆在地板上，帘子后面传来深沉的、不容置疑的鼾睡声。我找出脚夫，我们一起查看了情况。
+似乎是下一节车厢的轴箱过热了，我们不仅晚点了，还耽误了紧随其后的第二趟列车。我开始感到惬意的困倦，随着我们进入山区，空气也变得凉爽起来。我向制动员道了晚安，回到了我的铺位。令我惊讶的是，十号下铺已经被人占了——一只行李箱从下面探出来，一双鞋子摆在地板上，帘子后面传来深沉的、不容置疑的鼾睡声。我找出列车员，我们一起查看了情况。
 
 ===Original===
 “Are you asleep, sir?” asked the porter, leaning over deferentially. No answer forthcoming, he opened the curtains and looked in. Yes, the intruder was asleep—very much asleep—and an overwhelming odor of whisky proclaimed that he would probably remain asleep until morning. I was irritated. The car was full, and I was not disposed to take an upper in order to allow this drunken interloper to sleep comfortably in my berth.
 
 ===Chinese===
-“先生，您睡着了吗？”脚夫毕恭毕敬地俯身问道。没有回答，他拉开帘子往里看。是的，那个不速之客睡着了——睡得很沉——一股浓烈的威士忌气味表明他大概会一直睡到天亮。我很恼火。车厢满员，我可不想为了这个醉醺醺的闯入者舒舒服服地睡在我的铺位，而去睡上铺。
+“先生，您睡着了吗？”列车员毕恭毕敬地俯身问道。没有回答，他拉开帘子往里看。是的，那个不速之客睡着了——睡得很沉——一股浓烈的威士忌气味表明他大概会一直睡到天亮。我很恼火。车厢满员，我可不想为了这个醉醺醺的闯入者舒舒服服地睡在我的铺位，而去睡上铺。
 
 ===Original===
 “You’ll have to get out of this,” I said, shaking him angrily. But he merely grunted and turned over. As he did so, I saw his features for the first time. It was the quarrelsome man of the restaurant.
@@ -162,19 +162,19 @@ It seemed that there was a hotbox on the next car, and that not only were we lat
 I was less disposed than ever to relinquish my claim, but the porter, after a little quiet investigation, offered a solution of the difficulty. “There’s no one in lower nine,” he suggested, pulling open the curtains just across. “It’s likely nine’s his berth, and he’s made a mistake, owing to his condition. You’d better take nine, sir.”
 
 ===Chinese===
-我比以往任何时候都不想放弃我的权利，但脚夫经过一番小小的私下查看，提出了一个解决难题的办法。“九号下铺没人，”他建议道，拉开了对面的帘子。“很可能九号才是他的铺位，他弄错了，因为他那状况。您最好睡九号吧，先生。”
+我比以往任何时候都不想放弃我的权利，但列车员经过一番小小的私下查看，提出了一个解决难题的办法。“九号下铺没人，”他建议道，拉开了对面的帘子。“很可能九号才是他的铺位，他弄错了，因为他那状况。您最好睡九号吧，先生。”
 
 ===Original===
 I did, with a firm resolution that if nine’s rightful owner turned up later I should be just as unwakable as the man opposite. I undressed leisurely, making sure of the safety of the forged notes, and placing my grip as before between myself and the window.
 
 ===Chinese===
-我照做了，心里打定主意，如果九号铺位的合法主人晚点出现，我就和对面那家伙一样装睡不醒。我不慌不忙地脱了衣服，确认了假钞的安全，然后像之前一样把手提包放在我和窗户之间。
+我照做了，心里打定主意，如果九号铺位的合法主人晚点出现，我就和对面那家伙一样装睡不醒。我不慌不忙地脱了衣服，确认了伪造票据的安全，然后像之前一样把手提包放在我和窗户之间。
 
 ===Original===
 Being a man of systematic habits, I arranged my clothes carefully, putting my shoes out for the porter to polish, and stowing my collar and scarf in the little hammock swung for that purpose.
 
 ===Chinese===
-作为一个有条理的人，我把衣服仔细摆放好，把鞋子拿出来让脚夫擦亮，把衣领和围巾收进专门悬挂的小吊床里。
+作为一个有条理的人，我把衣服仔细摆放好，把鞋子拿出来让列车员擦亮，把衣领和围巾收进专门悬挂的小吊床里。
 
 ===Original===
 At last, with my pillows so arranged that I could see out comfortably, and with the unhygienic-looking blanket turned back—I have always a distrust of those much-used affairs—I prepared to wait gradually for sleep.
@@ -204,7 +204,7 @@ From a berth across, probably lower ten, came that particular aggravating snore 
 I was not clad for dress parade. Is it because the male is so restricted to gloom in his everyday attire that he blossoms into gaudy colors in his pajamas and dressing-gowns? It would take a Turkish to feel at home before an audience in my red and yellow bathrobe, a Christmas remembrance from Mrs. Klopton, with slippers to match.
 
 ===Chinese===
-我的穿着可不适合列队检阅。难道是因为男人在日常服装中如此局限于阴郁的色调，才会在睡衣和晨袍上绽放出艳丽的色彩吗？穿着克洛普顿夫人（Mrs. Klopton）送的这件红黄相间的圣诞礼物——一件浴袍和配套的拖鞋，只有土耳其人才能在观众面前感到自在。
+我的穿着可不适合列队检阅。难道是因为男人在日常服装中如此局限于阴郁的色调，才会在睡衣和晨袍上绽放出艳丽的色彩吗？穿着克洛普顿太太（Mrs. Klopton）送的这件红黄相间的圣诞礼物——一件浴袍和配套的拖鞋，只有土耳其人才能在观众面前感到自在。
 
 ===Original===
 So, naturally, when I saw a feminine figure on the platform, my first instinct was to dodge. The woman, however, was quicker than I; she gave me a startled glance, wheeled and disappeared, with a flash of two bronze-colored braids, into the next car.
@@ -222,7 +222,7 @@ Cigarette box in one hand, match in the other, I leaned against the uncertain fr
 If I had not been afraid of being ridiculous, I would have followed her. But I fancied that the apparition of a man in a red and yellow bathrobe, with an unkempt thatch of hair, walking up to her and assuring her that he would protect her would probably put her into hysterics. I had done that once before, when burglars had tried to break into the house, and had startled the parlor maid into bed for a week. So I tried to assure myself that I had imagined the lady’s distress—or caused it, perhaps—and to dismiss her from my mind. Perhaps she was merely anxious about the unpleasant gentleman of the restaurant. I thought smugly that I could have told her all about him: that he was sleeping the sleep of the justified and the intoxicated in a berth that ought, by all that was fair and right, to have been mine, and that if I were tied to a man who snored like that I should have him anaesthetized and his soft palate put where it would never again flap like a loose sail in the wind.
 
 ===Chinese===
-如果我不是害怕显得可笑，我本会跟上去。但我想象，一个穿着红黄浴袍、头发蓬乱的男人出现在她面前，向她保证会保护她，很可能会让她歇斯底里起来。我以前做过一次这种事，当时窃贼试图闯入房子，结果把客厅女仆吓得在床上躺了一个星期。所以我试图说服自己，我想象了那位女士的痛苦——或者是我造成的——然后把她从我的思绪中赶走。也许她只是在为餐馆里那位令人不快的绅士担心。我自鸣得意地想，我本可以把她的一切都告诉他：他正像个正义又醉醺醺的人一样，在一个本该属于我的铺位上酣睡，如果我跟一个打鼾像他那样的男人绑在一起，我会给他做麻醉，把他的软腭放到一个再也不会像松开的船帆在风中拍打的地方。
+如果我不是害怕显得可笑，我本会跟上去。但我想象，一个穿着红黄浴袍、头发蓬乱的男人出现在她面前，向她保证会保护她，很可能会让她歇斯底里起来。我以前做过一次这种事，当时窃贼试图闯入房子，结果把客厅女仆吓得在床上躺了一个星期。所以我试图说服自己，我想象了那位女士的痛苦——或者是我造成的——然后把她从我的思绪中赶走。也许她只是在为餐馆里那位令人不快的绅士担心。我自鸣得意地想，我本可以把他的一切都告诉她：他正像个正义又醉醺醺的人一样，在一个本该属于我的铺位上酣睡，如果我跟一个打鼾像他那样的男人绑在一起，我会给他做麻醉，把他的软腭放到一个再也不会像松开的船帆在风中拍打的地方。
 
 ===Original===
 We passed Harrisburg as I stood there. It was starlight, and the great crests of the Alleghanies had given way to low hills. At intervals we passed smudges of gray white, no doubt in daytime comfortable farms, which McKnight says is a good way of putting it, the farms being a lot more comfortable than the people on them.
@@ -240,10 +240,10 @@ I was growing drowsy: the woman with the bronze hair and the horrified face was 
 There were only parts of four words on the scrap, but it left me puzzled and thoughtful. It read, “—ower ten, car seve—.”
 
 ===Chinese===
-纸片上只有四个词的一部分，但它让我困惑和深思。上面写着：“——号下铺，七节车厢——。”
+纸片上只有四个词的一部分，但它让我困惑和深思。上面写着：“——号下铺，七号车厢——。”
 
 ===Original===
 “Lower ten, car seven,” was my berth—the one I had bought and found preempted.
 
 ===Chinese===
-“十号下铺，七节车厢，”是我的铺位——那个我买了却发现被占用的铺位。
+“十号下铺，七号车厢，”是我的铺位——那个我买了却发现被占用的铺位。

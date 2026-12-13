@@ -196,7 +196,7 @@ I was no heroine, only a common little bush-girl, so had to make the best of the
 “Child! She is eighteen. More than a year older than I was when you first introduced the subject of matrimony to me, and she is very beautiful, and twenty times as good and lovable as I could ever be even in my best moments.”
 
 ===Chinese===
-“孩子！她都十八了。比你头一回同我提起婚姻大事那阵子，我还大着一岁多哩；何况她生得很美，心肠又好、又惹人疼，哪怕我在自己最好的时刻，也及不上她的二十分之一。”
+“孩子！她都十八了。比你头一回同我提起婚姻大事那阵子的我，还大着一岁多哩；何况她生得很美，心肠又好、又惹人疼，哪怕我在自己最好的时刻，也及不上她的二十分之一。”
 
 ===Original===
 “Yes, I know you are young in years, but there is nothing of the child in you. As for beauty, it is nothing. If beauty was all a man required, he could, if rich, have a harem full of it any day. I want someone to be true.”
@@ -502,4 +502,4 @@ Then I crept into bed beside my little sister, and though the air inside had not
 “Oh, Rory, Rory!” I whispered, raining upon her lonely-hearted tears. “In all the world is there never a comrade strong and true to teach me the meaning of this hollow, grim little tragedy﻿—life? Will it always be this ghastly aloneness? Why am I not good and pretty and simple like other girls? Oh, Rory, Rory, why was I ever born? I am of no use or pleasure to anyone in all the world!”
 
 ===Chinese===
-“啊，罗瑞，罗瑞！”我悄声唤着，把泪珠纷纷洒在她孤寂的心上。“这茫茫世上，就没有一个又强又真的同伴，来教给我这空洞冷酷的小悲剧——人生——的意义吗？这种可怕的孤单，要一直这样下去吗？为什么我不能像别的姑娘那样善良、漂亮、简单？啊，罗瑞，罗瑞，我为什么要生下来？普天之下，没有一个人用得着我，也没有一个人能从我这里得到快乐！”
+“啊，罗瑞，罗瑞！”我悄声唤着，把满怀孤寂的泪珠纷纷洒在她身上。“这茫茫世上，就没有一个又强又真的同伴，来教给我这空洞冷酷的小悲剧——人生——的意义吗？这种可怕的孤单，要一直这样下去吗？为什么我不能像别的姑娘那样善良、漂亮、简单？啊，罗瑞，罗瑞，我为什么要生下来？普天之下，没有一个人用得着我，也没有一个人能从我这里得到快乐！”

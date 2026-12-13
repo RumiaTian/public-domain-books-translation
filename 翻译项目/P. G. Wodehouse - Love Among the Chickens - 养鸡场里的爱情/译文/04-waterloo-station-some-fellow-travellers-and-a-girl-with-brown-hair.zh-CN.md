@@ -18,11 +18,11 @@ I entered the compartment, and stood at the door, looking out in the faint hope 
 
 我在 6 号站台找到他。十一点二十分的列车已经进站停靠，不多时，我瞧见我那位搬运工拎着手提箱和高尔夫球袋，在人丛中劈开一条路朝我而来。
 
-“你可来了！”厄克里奇中气十足地吼道。“好样儿的。还当你赶不上了呢。”
+「你可来了！」厄克里奇中气十足地吼道。「好样儿的。还当你赶不上了呢。」
 
 我同笑吟吟的厄克里奇太太握了手。
 
-“我占下一节车厢，抢了两个角座。米莉坐另一节。她出门不爱闻烟味。但愿这车厢能由咱们独享。今儿早上这人可真不少。不过话又说回来，世上人越多，咱们的鸡蛋越好卖。我一眼就看出来，这帮家伙全是铁杆的吃蛋群众。上车吧，小子。我把太太安顿进她的车厢，就回来陪你。”
+「我占下一节车厢，抢了两个角座。米莉坐另一节。她出门不爱闻烟味。但愿这车厢能由咱们独享。今儿早上这人可真不少。不过话又说回来，世上人越多，咱们的鸡蛋越好卖。我一眼就看出来，这帮家伙全是铁杆的吃蛋群众。上车吧，小子。我把太太安顿进她的车厢，就回来陪你。」
 
 我走进车厢，立在门口探头外望，怀着一丝渺茫的希望，想挫败同路人的入侵。随后我猛地缩回头，坐下了。一位老绅士，由一位漂亮姑娘陪伴着，正朝我走来。我本想拒之门外的，可并非这一类型的同路人。在售票处我就注意到这位姑娘了。老绅士奋勇力争车票时，她在一旁的队伍边等着，我得以把她端详了个够。她那头发，究竟该算棕色还是金色，我在心里反复斟酌，最后裁定为棕色。我们的目光只交会过一回，且只一瞬。那双眼睛也许是蓝的，也许是灰的。我没法确定。人生总是充满这类难题。
 
@@ -40,17 +40,17 @@ The inflection of his voice suggested the Irishman. It was not a brogue. There w
 The bustle of the platform had increased momentarily, until now, when, from the snorting of the engine, it seemed likely that the train might start at any minute, the crowd’s excitement was extreme. Shrill cries echoed down the platform. Lost sheep, singly and in companies, rushed to and fro, peering eagerly into carriages in search of seats. Piercing voices ordered unknown “Tommies” and “Ernies” to “keep by aunty, now.” Just as Ukridge returned, that *sauve qui peut* of the railway crowd, the dreaded “Get in anywhere” began to be heard, and the next moment an avalanche of warm humanity poured into the carriage.
 
 ===Chinese===
-“这节车厢看来相当空，亲爱的菲莉斯，”老绅士走到车厢门口，朝里望了望，说道。“你确实不介意吸烟车厢吧？”
+「这节车厢看来相当空，亲爱的菲莉斯，」老绅士走到车厢门口，朝里望了望，说道。「你确实不介意吸烟车厢吧？」
 
-“哦不，爸爸。一点也不。”
+「哦不，爸爸。一点也不。」
 
-“那么我想……”老绅士说着，上了车。
+「那么我想……」老绅士说着，上了车。
 
 他话音的抑扬透着爱尔兰人。倒不是土腔，也没有什么怪词。可整体的效果就是爱尔兰味儿。
 
-“这就好。”他说着安顿下来，掏出一只雪茄烟盒。
+「这就好。」他说着安顿下来，掏出一只雪茄烟盒。
 
-站台上的喧闹一刻比一刻高涨；到这时，从机车喷鼻息的动静听来，列车随时可能开动，人群的亢奋已达极点。尖利的喊声沿站台回荡。迷途的羔羊们，三三两两，来回狂奔，急切地探头张望各节车厢，寻找座位。刺耳的嗓音此起彼伏，喝令素不相识的“汤米”们和“厄尼”们“这会儿可要紧跟阿姨”。厄克里奇刚回来，铁路人群那句人人闻风丧胆的“各自逃命”——*sauve qui peut*（各顾各逃）——便已响起；转瞬间，一大片热气腾腾的人肉雪崩灌进了车厢。
+站台上的喧闹一刻比一刻高涨；到这时，从机车喷鼻息的动静听来，列车随时可能开动，人群的亢奋已达极点。尖利的喊声沿站台回荡。迷途的羔羊们，三三两两，来回狂奔，急切地探头张望各节车厢，寻找座位。刺耳的嗓音此起彼伏，喝令素不相识的「汤米」们和「厄尼」们「这会儿可要紧跟阿姨」。厄克里奇刚回来，铁路人群中那声犹如「各顾各逃」（*sauve qui peut*）般人人闻风丧胆的喊声——「随便上哪节都行」——便已响起；转瞬间，一大片热气腾腾的人肉雪崩灌进了车厢。
 
 ===Original===
 The newcomers consisted of a middle-aged lady, addressed as Aunty, very stout and clad in a grey alpaca dress, skintight; a youth called Albert, not, it was to appear, a sunny child; a niece of some twenty years, stolid and seemingly without interest in life, and one or two other camp-followers and retainers.
@@ -66,17 +66,17 @@ Aunty, meanwhile, was distributing her substantial weight evenly between the fee
 “Wodyer want to sit on my bag for then?” said Albert disagreeably.
 
 ===Chinese===
-新来者包括：一位中年太太，人称“阿姨”，身量极丰，裹一条紧绷绷的灰色羊驼呢裙；一个叫阿尔伯特的少年——日后可见，绝非阳光儿童；一位二十来岁的外甥女，木木呆呆，仿佛对人生毫无兴趣；另外还有一两名随军贩子和仆从之流。
+新来者包括：一位中年太太，人称「阿姨」，身量极丰，裹一条紧绷绷的灰色羊驼呢裙；一个叫阿尔伯特的少年——日后可见，绝非阳光儿童；一位二十来岁的外甥女，木木呆呆，仿佛对人生毫无兴趣；另外还有一两名随军贩子和仆从之流。
 
 厄克里奇溜进他的角落，灵巧地挫败了朝那个方向鱼跃而来的阿尔伯特。阿尔伯特直勾勾地、谴责地盯了他一阵，然后一屁股陷进我旁边的座位，嚼起一样闻起来是茴芹味的东西。
 
 与此同时，阿姨正把她那可观的体重均匀地分摊到爱尔兰绅士和他女儿的双脚上，一面探身车窗外，同一位头戴草帽、发上卷着卷发筒的女友交谈——女友身边还跟着三个脏兮兮、嬉皮笑脸的男孩。她宣称，自己赶上了这班车，实在运气。我不敢苟同。那位棕发、眼睛或蓝或灰的姑娘，我注意到，正以天使般的平静承受着这场磨难。她甚至笑了。那是列车猛一颠簸突然开动、阿姨踉跄倒退、一屁股坐在阿尔伯特放在旁边座位上的食物袋上的时候。
 
-“笨！”阿尔伯特言简意赅地评道。
+「笨！」阿尔伯特言简意赅地评道。
 
-“*阿尔伯特*，不许这样跟阿姨说话！”
+「*阿尔伯特*，不许这样跟阿姨说话！」
 
-“那你干吗坐俺的袋子？”阿尔伯特不耐烦地说。
+「那你干吗坐俺的袋子？」阿尔伯特不耐烦地说。
 
 ===Original===
 They argued the point. Argument in no wise interfered with Albert’s power of mastication. The odour of aniseed became more and more painful. Ukridge had lighted a cigar, and I understood why Mrs. Ukridge preferred to travel in another compartment, for
@@ -94,9 +94,9 @@ The train raced on towards the sea. It was a warm day, and a torpid peace began 
 ===Chinese===
 他们就这一点争论起来。争论丝毫不妨碍阿尔伯特的咀嚼功能。茴芹的气味越来越折磨人。厄克里奇点上了一支雪茄，我顿时明白了厄克里奇太太为何宁可坐另一节车厢，因为——
 
-> “他手中擎着的那支烟，
+> 「他手中擎着的那支烟，
 
- 唯有他本人才配抽。”
+ 唯有他本人才配抽。」
 
 我偷偷横望车厢那头，看那姑娘如何消受这重重灾难的合击，却见她已开始读书。而当她放下书、望向窗外时，我一阵激灵，像一股暖水流下脊背——她那本书，竟是《阿瑟的谋略》。我倒抽一口气。一个姑娘，既能生得那般漂亮，同时又具备读我……读我作品的这份罕见慧根，这似乎几乎是种种美德的超人合体。我在心里比先前更虔诚地诅咒起这帮闯入的外人：他们在最后关头一拥而入，永远毁了我结识这位奇妙姑娘的机会。若不是他们，头半个钟头里我们本可以熟络起来。而如今，我们算什么？夜色里交臂而过的船！她会在某个可恶的小站下车，从我的生命里消失得无影无踪，而我连一句话都不曾同她讲过。
 
@@ -118,17 +118,17 @@ I hated Miss McEachern without further evidence.
 “And what do you think of it?”
 
 ===Chinese===
-“你看的什么书，俺乖囡？”爱尔兰人问道。
+「你看的什么书，我的乖女儿？」爱尔兰人问道。
 
-“《阿瑟的谋略》，爸爸。杰里米·加尼特著。”
+「《阿瑟的谋略》，爸爸。杰里米·加尼特著。」
 
 若非亲耳听见，我决不相信，我的名字竟能发出这般乐音。
 
-“我离开阿比庄园时，莫莉·麦凯克恩送我的。她专备了一架书，送给临行的客人。都是她认为是垃圾、自己不想留的书，你懂的。”
+「我离开阿比庄园时，莫莉·麦凯克恩送我的。她专备了一架书，送给临行的客人。都是她认为是垃圾、自己不想留的书，你懂的。」
 
 无需更多证据，我就恨上了麦凯克恩小姐。
 
-“那你觉得这书怎么样？”
+「那你觉得这书怎么样？」
 
 ===Original===
 “I like it,” said the girl decidedly. The carriage swam before my eyes. “I think it is very clever.”
@@ -144,15 +144,15 @@ This was a blow to me. I had always looked on Pamela as a well-drawn character, 
 This was better. A good chap, Arthur﻿—a very complete and thoughtful study of myself. If she liked Arthur, why, then it followed﻿ ﻿… but what was the use? I should never get a chance of speaking to her. We were divided by a great gulf of Aunties and Alberts and meat sandwiches.
 
 ===Chinese===
-“我喜欢。”姑娘斩钉截铁地说。车厢在我眼前游动起来。“我觉得它非常聪明。”
+「我喜欢。」姑娘斩钉截铁地说。车厢在我眼前游动起来。「我觉得它非常聪明。」
 
-这以后，滑铁卢书报摊那个蠢驴没听说过《阿瑟的谋略》，又有何妨？每当我溜进出版社问销路、他们带着一种庄重的、父亲般的怜悯望着我、说它还没“开始动起来”时，又有何妨？谁都能写一部那种讨好不动脑子的大众的破烂畅销小说；可要弄出一部能博得这样一位姑娘嘉许的作品，却须得是有智识、有教养、有品味云云的人物才行。
+这以后，滑铁卢书报摊那个蠢驴没听说过《阿瑟的谋略》，又有何妨？每当我溜进出版社问销路、他们带着一种庄重的、父亲般的怜悯望着我、说它还没「开始动起来」时，又有何妨？谁都能写一部那种讨好不动脑子的大众的破烂畅销小说；可要弄出一部能博得这样一位姑娘嘉许的作品，却须得是有智识、有教养、有品味云云的人物才行。
 
-“不知这杰里米·加尼特是谁，”她说，“从前从没听说过。我想他是个未老先衰的年轻人，多半夹着单片眼镜，自命不凡。我猜他也不大认识姑娘家。至少，他若是把帕梅拉当成寻常姑娘，那就是了。她是个怪——物。”菲莉斯重重地说。
+「不知这杰里米·加尼特是谁，」她说，「从前从没听说过。我想他是个未老先衰的年轻人，多半夹着单片眼镜，自命不凡。我猜他也不大认识姑娘家。至少，他若是把帕梅拉当成寻常姑娘，那就是了。她真是个货——色。」菲莉斯重重地说。
 
 这对我是一记打击。我一向把帕梅拉看作塑造得很成功的人物，而且是那种非常迷人、小猫般娇俏的可人儿。她同副牧师在温室里的那一幕……还有她在布兰克夏猎队晨猎集合上同阿瑟的谈话……她不喜欢帕梅拉，我很难过。不知怎么，帕梅拉在我心目中的身价随之跌落了。
 
-“不过我喜欢阿瑟。”姑娘说。
+「不过我喜欢阿瑟。」姑娘说。
 
 这就好多了。阿瑟是条好汉——一份以本人为底本的相当完备而体贴的研究。她既然喜欢阿瑟，那么，顺理成章……可说这些又有什么用？我永远得不到同她说话的机会了。横亘在我们之间的，是一道由阿姨们、阿尔伯特们和肉三明治组成的鸿沟。
 
@@ -176,7 +176,7 @@ I suppose what follows shows the vanity that obsesses young authors. It did not 
 
 爱尔兰绅士和女儿也起身下了车。我坚忍地目送他们离去。指望他们再往前坐几站，未免太奢求了。
 
-“咱们到哪儿了？”厄克里奇睡眼惺忪地说。“约维尔？不远了。我跟你说，老马，我真想来杯喝的。”
+「咱们到哪儿了？」厄克里奇睡眼惺忪地说。「约维尔？不远了。我跟你说，老马，我真想来杯喝的。」
 
 丢下这句话，他又阖上眼，回到梦里去了。也就在这时，我的目光不满地扫过车厢，被远远角落里躺着的一件东西勾住了。那是《阿瑟的谋略》。姑娘把它落下了。
 
@@ -196,10 +196,10 @@ I made my way back to the carriage, and lit my pipe in a glow of emotion.
 ===Chinese===
 五秒钟后，我已站在站台上。
 
-“打扰一下，”我说，“我想……？”
+「打扰一下，」我说，「我想……？」
 
-“哦，太感谢您了。”姑娘说。
+「哦，太感谢您了。」姑娘说。
 
 我循原路回到车厢，在一阵情感的暖流中点起了烟斗。
 
-“是蓝的。”我对我不朽的灵魂说。“一种美妙、深沉、温柔、天国似的蓝，像正午的大海。”
+「是蓝的。」我对我不朽的灵魂说。「一种美妙、深沉、温柔、天国似的蓝，像正午的大海。」

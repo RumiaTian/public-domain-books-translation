@@ -40,7 +40,7 @@ As we went south over those fields, with the new warmth of the hurrying clouds a
 
 *水手*：「诗人，我看你准是个吃素的，而且十有八九（像你这种养尊处优的大多数人一样）还怕着你自己的身体——我承认，那是件瘦长条儿的东西。」
 
-*我*：「把那些怕肉体的人给我烧了吧！还有那些只灌白水的，像猫叫春般乱嚷起哄的，抱着萝卜啃的，牛肉的敌人，背叛太古以来的公牛、背叛人类传统的逆种！一群哼哼唧唧、吸吸溜溜的东西，伺候着众魔鬼里最早贱的那一个，被死死拴在瘸腿的、罗圈腿的巴弗灭（Baphomet）——懦夫的神——身上，又像条癞皮狗拴在瞎子身上那样，被锁在放债人的手里！」
+*我*：「把那些怕肉体的人给我烧了吧！还有那些只灌白水的，像猫叫春般乱嚷起哄的，抱着萝卜啃的，牛肉的敌人，背叛太古以来的公牛、背叛人类传统的逆种！一群哼哼唧唧、吸吸溜溜的东西，伺候着众魔鬼里最卑贱的那一个，被死死拴在瘸腿的、罗圈腿的巴弗灭（Baphomet）——懦夫的神——身上，又像条癞皮狗拴在瞎子身上那样，被锁在放债人的手里！」
 
 *水手*：「来，咱们把这桩公案接过来办！替我吹响号角、放开猎犬，把他们撵过山头去！驱逐他们，追猎他们，围困他们，把他们淹死在河里，从我们被冒犯的土地上替我把他们除干净！他们是基督世界的叛徒！他们是诽谤我们父辈、那些伟人的小人——先辈们正是把餐桌与床榻的木架当作双柱，在上面立起了国家社稷。」
 
@@ -322,7 +322,7 @@ As we so talked there came over the edge of the high hills that stood like a wal
 
 *水手*：「是的，傻小子，当然非走不可！道路生来是为了什么，不就是为了叫人在湿地上走得吃力么？」
 
-*诗人*：「哼，我说凡事都有定时，而下雨天就不是在路上行走的时。」
+*诗人*：「哼，我说凡事都有定时，而下雨天就不是在路上行走的时辰。」
 
 *水手*：「嗬，这么说，像眼下这样的秋日，就不该足量受用，领不到它们的全部好处，我们就该干巴巴地走向死亡，连雨中萨塞克斯空气的滋味都不曾尝过？」
 
@@ -424,8 +424,6 @@ And so it had. To our comfort and the changing of our minds.
 *水手*：「正好，雨也停了。」
 
 雨果然停了。我们宽了心，也换了念头。
-
----
 
 ===Original===
 So all along the road under Chanctonbury, that high hill, we went as the morning broadened: along a way that is much older than anything in the world: a way that leads from old Pevensey Port through the Vale of Glynde and across Cuckmere and across Ouse, and then up to the height of Lewes, and then round the edge of the Combe, and then down on to the ledge below the Downs, making Court House and Plumpton Corner, West Meston, Clinton, and Hollow Pie Combe (though between these two it branches and meets again, making an island of Wolstonbury Hill), and then on by Poynings and Fulking and Edburton, and so to the crossing of the water and the Fort of Bramber, and so along and along all under the Downs until it passes Arun at Houghton Bridge, and so by Bury and Westburton, and Sutton and Duncton, Graffham and Cocking, and Diddling and Harting﻿—all Sussex names and all places where the pure water having dripped through the chalk of the high hills, gushes out in fountains to feed that line of steadings and of human homes. By that way we went, by walls and trees that seemed as old as the old road itself, talking of all those things men talk of, because men were made for speech and for companionship, until we came to the crossroads at Washington; and there, said I to my companions:
@@ -561,7 +559,7 @@ I looked through the window as I so concluded, and there again had come the stor
 
 *水手*：「倒不如说，之所以没有向南并吞，是因为咸涩的海水无物可收，没有什么值得并吞；不过即便如此，萨塞克斯的渔夫们也绝不容外国人到他们的渔场里探头探脑；从奥瓦斯浅滩（Owers Bank）一直到邓杰内斯（Dungeness），你若在夜里向一条渔船招呼，他回你的准是萨塞克斯腔。在那片海面上，外来海岸的人也是不受容忍的。」
 
-*我*：「我还是想请教你，灰胡子，你既是我们中年纪录长的，家里又藏着那么多文书卷册，更不必说你脑子里装着的这方不可侵犯的土地的那么多古老传闻——萨塞克斯的主权，怎么会越过罗瑟河沼泽之外，又越过阿杜尔河（the Adur）、阿伦河和乌斯河发源的那道山脊？因为我常常端详克劳利以外那片自己没有一条边界的平地，地里的人看上去个个像萨里（Surrey）人，可我注意到，地图上偏偏标着萨塞克斯。我们怎么会不但做着自己河流的主人，还做着爱打鼻鼾的莫尔河（Snouzling Mole）、王家的梅德韦河（Royal Medway）以及其他几条小河上游的主人？」
+*我*：「我还是想请教你，灰胡子，你既是我们中年纪最长的，家里又藏着那么多文书卷册，更不必说你脑子里装着的这方不可侵犯的土地的那么多古老传闻——萨塞克斯的主权，怎么会越过罗瑟河沼泽之外，又越过阿杜尔河（the Adur）、阿伦河和乌斯河发源的那道山脊？因为我常常端详克劳利以外那片自己没有一条边界的平地，地里的人看上去个个像萨里（Surrey）人，可我注意到，地图上偏偏标着萨塞克斯。我们怎么会不但做着自己河流的主人，还做着爱打鼻鼾的莫尔河（Snouzling Mole）、王家的梅德韦河（Royal Medway）以及其他几条小河上游的主人？」
 
 ===Original===
 “It so happens,” answered Grizzlebeard, with immense satisfaction, “that I can answer that question. For this great thing was done at about the time when the tyrant Napoleon was pursuing his petty ambitions among the beggarly nations of the Continent, and it had its origin and spring in that most beloved part of this beloved county whence I also take my being, and where I also was born﻿—I mean the parts round about Hailsham, where the flats invite the sea. There has the fate of our county been twice decided. And since also the full story of the Great Fight has been preserved in the diaries and records of my own family, I am well fitted to tell it to you. For the next few hours I will retail it. Though the rain passes over and the sun comes out, still shall I go on, for it is a favourite of mine. I will go on and on, and relate unendingly the same while you yawn and stretch; nay, though you implore me to cease or attempt to coerce me, yet shall I continue the story until I have completed it.
@@ -595,7 +593,7 @@ With this Grizzlebeard, clearing his aged throat, tunefully carolled out the fol
 > 　外带三条火枪，
 > 　轰他个直——见——阎——王。」
 
-「这支歌，」等挑战的长音散尽，灰胡子接着说，「是一支非常高贵、非常提气的歌；拿它一比，《向北去，快活的伙伴们》不过是杂耍场的聒噪，《马赛曲》不过是六便士哨子上的尖叫。
+「这支歌，」等挑战的长音散尽，灰胡子接着说，「是一支非常高贵、非常提气的歌；拿它一比，《向北去，快活的伙伴们》不过是杂耍场的聒噪，《马赛曲》不过是一便士哨子上的尖叫。
 
 ===Original===
 “Now this song,” he continued, “being of its right virtue and glory a hymn that could not but spread far among men, travelled all over our county, being known and commented on in Lewes in the king’s own castle, and eastward all along the beach to Hastings, and beyond that to the banks of Brede and over Brede to Rother, which was in those days the boundary of this land; for we had not then begun to give laws to East Guildford, on the left bank of the river mouth.
@@ -709,7 +707,7 @@ With this Grizzlebeard, clearing his aged throat, tunefully carolled out the fol
 
 「肯特军这等散乱、这等全然不知用兵的惨状，葬送了那支军队，因为一切兵法典籍上都写着：战线一破，锐气尽失。可你们猜也猜得到，兵法全在我们这边，愚蠢与厄运全在他们那边——战神上帝早已注定他们要一败涂地。
 
-「因为他们最先爬上山脊的那批人，一个个气喘吁吁、上气不接不气，有的脸上挨了狠狠一记，有的胁下挨了重重一扫，有的胸口吃了猛力一推，还有的更惨，下巴尖上正正受了一记。又有的被结实的拳头打瞎了眼，有的被巧妙的手刀切在下颌角上、被闷在脑门上，登时变了痴呆，还有旁的战术妙举，多得来不及细数。因为我们这位国王，尤其是他的参谋、将官和军需官们，个个是兵法大家。就这样，凭着这般巧妙的手段，肯特人的前锋被『辩证地』料理了，直到最后，他们整整一伙人（前锋至少有这么些数目）溃散奔逃，找掩护去了；这一跑，又把还在山坡上拖拖拉拉往上蹭的百把来人冲了个晕头转向、人仰马翻。肯特人里再没有剩下半点血气，只剩几张嘴还有（他们的国王便是其中之一）——那几位躲在布里德旁边那家客栈的楼上，喊些鼓励与恫吓混杂的话，叫下面路上打仗的人拿出男子汉的样子来。可下面这些人，掂量掂量自己正在挨的痛揍，再听听上头安全地带里统帅们的高论，便在同一瞬间全体拔腿而逃，挤作一团，魂飞魄散，跑得飞快，一路放出谣言，说追他们的不是人，是魔鬼。他们边跑边扔掉啤酒花杆，好跑得再快些；有的把外套也甩了，更多人跑丢了帽子，总而言之，溃不成军，乱作一团。
+「因为他们最先爬上山脊的那批人，一个个气喘吁吁、上气不接下气，有的脸上挨了狠狠一记，有的胁下挨了重重一扫，有的胸口吃了猛力一推，还有的更惨，下巴尖上正正受了一记。又有的被结实的拳头打瞎了眼，有的被巧妙的手刀切在下颌角上、被闷在脑门上，登时变了痴呆，还有旁的战术妙举，多得来不及细数。因为我们这位国王，尤其是他的参谋、将官和军需官们，个个是兵法大家。就这样，凭着这般巧妙的手段，肯特人的前锋被『辩证地』料理了，直到最后，他们整整一伙人（前锋至少有这么些数目）溃散奔逃，找掩护去了；这一跑，又把还在山坡上拖拖拉拉往上蹭的百把来人冲了个晕头转向、人仰马翻。肯特人里再没有剩下半点血气，只剩几张嘴还有（他们的国王便是其中之一）——那几位躲在布里德旁边那家客栈的楼上，喊些鼓励与恫吓混杂的话，叫下面路上打仗的人拿出男子汉的样子来。可下面这些人，掂量掂量自己正在挨的痛揍，再听听上头安全地带里统帅们的高论，便在同一瞬间全体拔腿而逃，挤作一团，魂飞魄散，跑得飞快，一路放出谣言，说追他们的不是人，是魔鬼。他们边跑边扔掉啤酒花杆，好跑得再快些；有的把外套也甩了，更多人跑丢了帽子，总而言之，溃不成军，乱作一团。
 
 ===Original===
 “As you may imagine, the men of Sussex had by this time the word of command to fall upon them and spare them not at all. Which order they obeyed, belabouring the men of Kent vilely with their ash-plants, and herding and harrying and shepherding them together into the narrow pass of the level-crossing, where they all pushed and screamed, and, especially those on the outermost part who were the recipients of the ash-plant blessing, showed an immoderate eagerness to be off.
@@ -725,7 +723,7 @@ With this Grizzlebeard, clearing his aged throat, tunefully carolled out the fol
 
 「最后，我方才说到的那列火车总算过去了，看道口的绿灯芯绒小老头也总算答应开闸，他们便一股洪流似的涌了过去，没命地奔逃，半数萨塞克斯人在后头追赶，把敌人向四面八方驱散；另外半数留在布里德没动——为着一桩我马上要告诉你们的缘故。
 
-「肯特人既已溃散四乡，有的躲进了埃格姆林（Egham Wood），有的逃往因克平（Inkpin），那些更壮实却不见得更勇敢的，则千方百计绕道奔罗伯茨桥去了，还有一打开外的人在斯泰普尔克罗斯（Staplecross）钻了地洞。于是那一带乡野到处趴着、蹲着藏匿的人，有的逃掉了，有的被俘了，可再没有一个人重整队伍，也没有一个人显得还能集结。
+「肯特人既已溃散四乡，有的躲进了埃格姆林（Egham Wood），有的逃往因克平（Inkpin），那些更壮实却不见得更勇敢的，则千方百计绕道奔罗伯茨桥去了，还有一打有余的人在斯泰普尔克罗斯（Staplecross）钻了地洞。于是那一带乡野到处趴着、蹲着藏匿的人，有的逃掉了，有的被俘了，可再没有一个人重整队伍，也没有一个人显得还能集结。
 
 「与此同时，他们的国王和参谋们被围在那家客栈里，只得有条件投降；萨塞克斯国王本着他那高贵宽宏的心肠，条件定得不算苛刻。
 
@@ -921,8 +919,6 @@ We all went into the house together, and when we got there Grizzlebeard, after d
 
 *水手*：「嘿，谁也骑不了；可咱们还是起身赶路吧。今天可不能再蹉跎了；用不了多久，咱们就能翻过横在咱们和阿伦河之间的那道高坡了。上路吧。」
 
----
-
 ===Original===
 So we went out and took the Amberley road, and we passed the heath that is there, leaving the pond upon our right, and we passed the little wood of pine trees, and Grizzlebeard said:
 
@@ -977,7 +973,7 @@ And the Sailor said, “I know it too.”
 *The Sailor*. “Well, poor men do not seek it, so they are not saddened, but rich men, anyhow, travel to find it and never find it; then if they return to find it in their homes, why of course they will not find it there either, for a man must come back home very weary and after labour, or some journeying to which he was compelled, if he is to taste home.”
 
 ===Chinese===
-*灰胡子*：「告诉我，水手，你说这样回到家园便会满足，你有这么大的把握么？拿我自己来说，我游历得极广，尤其在东方各地（与我们家乡最不相同的地方）；一次又一次——前后加起来足有四十次——我回到自己乡土的平滩，格林德谷以东的平滩。我一次又一次重新望见家乡沉甸甸的云，迎着风，新鲜地掠过平野；从佩文西身后的盐滩滩和围垦地里，我闻到了大海的临近。那时我确实每一次都想起了少年时代，每一次都为回家而欢喜。可我从不曾发现那是一种了局的欢喜。过不多时，我又该动身了，去寻新的地方。这也是为什么，在我们这趟短短的漫游里，我肯随你们大家一道，向西走进郡里那些不属于我的地方。」
+*灰胡子*：「告诉我，水手，你说这样回到家园便会满足，你有这么大的把握么？拿我自己来说，我游历得极广，尤其在东方各地（与我们家乡最不相同的地方）；一次又一次——前后加起来足有四十次——我回到自己乡土的平滩，格林德谷以东的平滩。我一次又一次重新望见家乡沉甸甸的云，迎着风，新鲜地掠过平野；从佩文西身后的盐滩和围垦地里，我闻到了大海的临近。那时我确实每一次都想起了少年时代，每一次都为回家而欢喜。可我从不曾发现那是一种了局的欢喜。过不多时，我又该动身了，去寻新的地方。这也是为什么，在我们这趟短短的漫游里，我肯随你们大家一道，向西走进郡里那些不属于我的地方。」
 
 *水手*：「我说不上来，灰胡子，人在家园里能不能求得圆满。你是个有钱人，你旅行是照有钱人的样子旅的，为的是找乐子——那玩意儿有钱人从来找不着。」
 
@@ -1005,7 +1001,7 @@ And the Sailor said, “I know it too.”
 
 *诗人*：「然而我们在梦里是识得它的。有一些梦，人在其中果真抵达了完全的满足，够着了家园之内的家园，心灵深处的那个地方。写下『我忘了自己家国的名字，寻不到回去的路』的，正是这样一个人，记着这样的梦。可这人心里有一种预感：家国的名字很快就要向他揭晓了；他知道，一听见那名字，他准能把那地方找见；它会立刻回到他心里，就像爱情和多弗雷山（Dovrefjeld）的记忆，回到故事里把神通女仆带回家的那个人心里一样。他从海外把她带回了家；可后来他吃了人间的饭食，便把她忘了。
 
-「这个人说，他预见到一个命定的时刻正在到来，那情景像一幅画似的装在他心里。他会独自坐在一家酒馆里，旁边另有两个人低声交谈，低得叫他听不见。可是那低声交谈的人里，有一个会说出自他家国的名字；而一听见自己家国的名字（他说），他知道，他就会站起来，拄起手杖，上路。
+「这个人说，他预见到一个命定的时刻正在到来，那情景像一幅画似的装在他心里。他会独自坐在一家酒馆里，旁边另有两个人低声交谈，低得叫他听不见。可是那低声交谈的人里，有一个会说出他自己家国的名字；而一听见自己家国的名字（他说），他知道，他就会站起来，拄起手杖，上路。
 
 ===Original===
 > ‘I will go without companions,
@@ -1140,8 +1136,6 @@ Then we looked at that river a little while, and blessed it, and felt each of us
 我们四个全都站在那处高地上，立在雨里；雨并不遮掩我们下方和前方田野上的光亮，我们望见了在水草滩里泛白、闪光的阿伦河——我们跋涉了这许多英里，为的就是见它一面；因为先前我们在它发源之地、林中泉边的那段遭遇，并未断了我们的朝圣。我们此来的正事，是要见阿伦河全盛的伟力，见它在早已灌满咸海潮水的地方，在桥下、在霍顿采石场旁、绕着斯托克树林（Stoke Woods）一带，滚滚推涌那样一股浩大的水，直奔阿伦德尔，奔向大海。
 
 随后我们望着那条河望了一小会儿，祝福了它，每个人都由衷地、深深地感到了还乡的激越，雨仍落在我们身上，一路跟着我们。最后我们过了大白垩采石场，走到铁路边，走到桥畔客栈（the Bridge Inn）——它就在阿伦河渡口的这一侧。
-
----
 
 ===Original===
 When we had all four come in out of the rain into Mr. Duke’s parlour at the Bridge Inn, and when we had ordered beer and had begun to dry ourselves at the fire, the Sailor said:
@@ -1491,8 +1485,6 @@ But Grizzlebeard shook his head and said:
 
 「这些都是痴愚！不过雨既然停了，咱们就再上路吧。已经是十一月了：白昼短得很，天光撑不了多久。让咱们赶到阿伦河对岸去，在山丘底下继续咱们西行的路。」
 
----
-
 ===Original===
 So we did as he bade us, crossing the long bridge and seeing the water swirling through on the strong brown tide, and so along the causeway, and up the first ride into Houghton, where is that little inn, “St. George and the Dragon,” at which King Charles the Second, the first King of England to take a salary and be a servant, drank as he fled from Worcester many years ago. And we went on that ancient way, that hollow way, which the generations and the generations rolling upon wheels and marching upon leather, all on their way to death, have worn down so far below the level of the brown ploughed land. We went past Bury to Westburton, and still onwards to the place where some dead Roman had his palace built, near the soldiers’ road, in a place that looks at a great hollow of the Downs and is haunted by the ruin of fifteen hundred years. But we did not stop to look at the stone pictures there, nor at that sacred head of Winter wherein this southern lord had bidden his slaves express the desolation of our cold and of our leafless trees. We went on through the steep, tumbled land, down the sharp dip of Bignor, and up the sharp bank of Sutton: always westward, following the road. And as we went, with the approach of evening the wind had cleared the sky. There were no more clouds.
 
@@ -1641,7 +1633,7 @@ And he rattled out:
 
 *水手*（*轻轻松松地*）：「我这就应。」
 
-随即便滚瓜溜油地念了出来：
+随即便连珠炮似的念了出来：
 
 ===Original===
 > “When open skies renew the year,
@@ -1893,7 +1885,7 @@ They sat down not very well pleased, but I assured them that when they had heard
 ===Chinese===
 「庄稼人们把他当成了不低于治安法官、地主老爷、说不定还是哪支地方部队上校的人物，恭恭敬敬地依从了他的意愿；等这位人道的法学家为满座众人——连他自己在内——叫来新麦酒时，他们更觉得没有看错人。于是他在炉火前那把带扶手的棕色木椅上坐下，跷起腿，指尖对着指尖，以一种格外庄严的神情面向听众——那神情叫争执双方连同整个长老议事会又敬又迷。
 
-「罗兰和乔治刚开始重新陈述案情，两人同时开口，怒气冲冲——他们不惯法庭那套规矩——法官大白皙的右手一挥，止住他们，随即开腔：
+「罗兰和乔治刚开始重新陈述案情，两人同时开口，怒气冲冲——他们不惯法庭那套规矩——法官又大又白皙的右手一挥，止住他们，随即开腔：
 
 「『我们此处所面临的，』他说，『是律师们所谓的一项争点；也就是关于一项客观事实的见解之争，或者至少是陈述之争。我们把双方意见一致的因素统统剔除，*尤其*是』——说到这里他探身向前，以动人的姿势攥紧拳头——『所有那些主观印象，无论其本身多么重要，都*没有*地位』——说到这里他挥动右臂，划出一个漂亮的弧——『不能见容于一个民事法庭。』
 
@@ -1950,8 +1942,6 @@ They sat down not very well pleased, but I assured them that when they had heard
 「说罢，这位『叫什么来着』爵士霍尼巴布尔（Sir Thingumbob Honeybubble）向在场众人点了点头，抓起手棒，快步穿过店门走了，留下他们全体淹没在一片浩大的寂静里。出门时他还好心惦记着叫人给众人的酒杯续满；随后看了看表，便迈开利落的步子，取道伯顿荒原向车站去了。一路上他穿过黑暗，自始至终独自微笑着，哼着一支小调。
 
 「怎么样，这难道不是一位养得肥肥满满的好法官？难道不配像如今这样，以那道著名的判词名垂整条河谷？」
-
----
 
 ===Original===
 When I had told them all this we took the road again, thinking about lawyers and talking of them, and from that the conversation came by an easy stage to moneylenders, and from them again to traitors, and so we passed in review all the principal activities of mankind in the space of about one mile, until we had exhausted every matter, and there was no more to be said.
@@ -2203,7 +2193,7 @@ To this sort of balance Grizzlebeard, being the oldest of us, would have agreed;
 
 可灰胡子绷着脸，不肯答他；他慢慢消着气，路就显得格外长：尤其因为诗人一味想讨好，开始滔滔不绝地发表起对世界的评断来，说随和是好事，埋头实务也是好事；接着谈到狂热分子，又絮絮叨叨谈开了权威，说人一辈子要过得好，只要有这点见识就够了：往上爬的路上别开罪上司，对上头指望他做的事，也拿得出像样的用心。
 
-这一套四平八稳的话，灰胡子作为我们中年纪录长的，本来会点头；可他的怒气虽在消退，余烬未熄，他偏要抬杠，瓮声瓮气地说：
+这一套四平八稳的话，灰胡子作为我们中年纪最长的，本来会点头；可他的怒气虽在消退，余烬未熄，他偏要抬杠，瓮声瓮气地说：
 
 *灰胡子*：「这就是我们父辈说的『出卖灵魂』。是啊；这是人所能做的最容易、也最坏的一件事。」
 
@@ -2380,8 +2370,6 @@ To this sort of balance Grizzlebeard, being the oldest of us, would have agreed;
 *我*：「很好，随便你；可我希望别是特伦托，那可是顶顶重要的一次，跟它抬杠，是要担大风险的。」
 
 「不是特伦托，」灰胡子说，「康斯坦茨也不是——虽说那一个更叫我犯嘀咕。」
-
----
 
 ===Original===
 Then we fell silent again. The grey evening had advanced as we listened to the Sailor’s story, and it was growing cold. We went through the half light and the gloaming until it was upon the edge of darkness, time for the evening meal. And we were so weary with the many, many miles of that day that we agreed together to sleep if it were possible in the same place we might eat at, that is, in the next inn. For we were now near the end of all the road we had to go, being but a mile or two from the County border. And as we went we debated our last feast and our last conversation, our last songs, and our necessary farewells.

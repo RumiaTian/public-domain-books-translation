@@ -1,4 +1,4 @@
-## XXXIII
+## XXXIII / 第三十三章
 
 ===Original===
 "You must drink it all﻿—every drop," said Amaryllis, masterfully, as Amadis lingered over the glass of milk she had brought him. He had but half finished it; she insisted, "Come, drink it all." Amadis made an effort, and obeyed.
@@ -12,15 +12,15 @@ Rough-headed Jearje, at the churn, ate hard cheese, and drank ale, and turned th
 Round-headed Bill Nye sat on the form, happily munching cheese, oh so happily! Gabriel (of the Koran) would never believe how happily, sipping his tall quart-mug.
 
 ===Chinese===
-"你必须把它喝完——一滴不剩，"阿玛丽莉斯（Amaryllis）命令道，阿马迪斯（Amadis）端着她端来的那杯牛奶磨磨蹭蹭。他只喝了一半；她坚持道："来，喝完它。"阿马迪斯使了使劲，照做了。
+“你必须把它喝完——一滴不剩，”阿玛丽莉斯（Amaryllis）命令道，阿玛迪斯（Amadis）对着她端来的那杯牛奶磨磨蹭蹭。他只喝了一半；她坚持道：“来，喝完它。”阿玛迪斯使了使劲，照做了。
 
 但他的心苦如苦艾酒。
 
 其他人都强壮、硬朗、有男子气概；就连女人们也很有男子气概，能吃能喝。
 
-粗脑袋的吉尔吉（Jearje）在搅乳器旁，一边嚼着硬奶酪、喝着麦芽酒，一边摇着曲柄。
+粗脑袋的杰吉（Jearje）在搅乳器旁，一边嚼着硬奶酪、喝着麦芽酒，一边摇着曲柄。
 
-圆脑袋的比尔·奈（Bill Nye）坐在长凳上，快乐地嚼着奶酪，哦，多么快乐！古兰经里的加百列（Gabriel）也绝不会相信他有多快乐，一边啜饮着他那高高的 quart 大杯。
+圆脑袋的比尔·奈（Bill Nye）坐在长凳上，快乐地嚼着奶酪，哦，多么快乐！古兰经里的加百列（Gabriel）也绝不会相信他有多快乐，一边啜饮着他那高高的夸脱大杯。
 
 ===Original===
 Mrs. Iden bustled to and fro, for all her fifty years, more energetic than all the hamlet put together.
@@ -38,11 +38,11 @@ He alone was weak, pale, contemptible; unable to eat strong meat; unable to drin
 
 女仆露丝（Luce）从六点就开始干活，还要再干好几个小时。
 
-阿莱尔·弗拉玛（Alere Flamma）在凉亭里抽着烟，啜饮着歌利亚（Goliath）黑啤；他能吃、能喝、能像男子汉一样四处走动。
+阿莱尔·弗拉玛（Alere Flamma）在凉亭里抽着烟，啜饮着歌利亚（Goliath）麦酒；他能吃、能喝、能像男子汉一样四处走动。
 
 阿玛丽莉斯壮得像一头小母狮；他见过她转动沉重的奶酪桶，就像转一个小脚凳一样轻松。
 
-唯独他虚弱、苍白、可鄙；吃不了硬实的食物；喝不了烈酒；像婴儿一样被安顿下来啜饮牛奶；走不到花园里 plum 角以外的地方；连骑马都不行；不过是一个影子，一个令人鄙视的东西。
+唯独他虚弱、苍白、可鄙；吃不了硬实的食物；喝不了烈酒；像婴儿一样被安顿下来啜饮牛奶；走不到花园里梅子角以外的地方；连骑马都不行；不过是一个影子，一个令人鄙视的东西。
 
 ===Original===
 They told him he was better. There was just a trifle of pink in his face, and he could walk to Plum Corner in the garden without clinging to Amaryllis's arm, or staying to steady himself and get his balance more than three or four times. He had even ventured a little way up the meadow-path, but it made him giddy to stoop to pick a buttercup. They told him he was better; he could eat a very little more, and sip a wineglassful of Goliath.
@@ -54,7 +54,7 @@ He could not stoop to turn the churn﻿—he had to sip milk in the presence of 
 And before Amaryllis; before whom he wished to appear a man.
 
 ===Chinese===
-他们告诉他，他好多了。他脸上只是泛着一点点红晕，而且他能走到花园里的 plum 角，不再需要紧紧抓住阿玛丽莉斯的胳膊，也不用停下来稳住身子、找回平衡三四次了。他甚至冒险沿着草甸小路走了一小段，但弯腰去摘一朵毛茛就让他头晕目眩。他们告诉他，他好多了；他能再多吃一点点，再啜一小杯歌利亚黑啤。
+他们告诉他，他好多了。他脸上只是泛着一点点红晕，而且他能走到花园里的梅子角，不再需要紧紧抓住阿玛丽莉斯的胳膊，也不用停下来稳住身子、找回平衡三四次了。他甚至冒险沿着草甸小路走了一小段，但弯腰去摘一朵毛茛就让他头晕目眩。他们告诉他，他好多了；他能再多吃一点点，再啜一小杯歌利亚麦酒。
 
 好多了！这对一个曾经能划船、骑马、射击、步行三十英里、在任何运动中都游刃有余的人来说，是多么大的讽刺啊！那对他来说就是苦艾酒。
 
@@ -82,7 +82,7 @@ How should such a chant as this enter a young man's heart who felt himself despi
 ===Chinese===
 而且他满脑子都是想法；他觉得自己有思想，能思考，然而他连一脚踏实了再迈另一脚都做不到，不先想一想、摸索一下就不敢迈步。
 
-粗脑袋的吉尔吉不假思索，却壮得像他赶的马一样。
+粗脑袋的杰吉不假思索，却壮得像他赶的马一样。
 
 圆脑袋的比尔·奈毫无想法，却能在七月的酷暑里割一整天草。
 
@@ -120,22 +120,27 @@ A voice came from the summerhouse; Flamma was shouting an old song, with heavy e
 "Haw! Haw! Haw!" laughed Bill Nye, with his mouth full. "Th' zun do look main red in the marning, surely."
 
 ===Chinese===
-"你还要再来一点吗？"阿玛丽莉斯轻声问道，见他已经听话喝了，语气非常温柔。
+“你还要再来一点吗？”阿玛丽莉斯轻声问道，见他已经听话喝了，语气非常温柔。
 
-"不了，"阿马迪斯说，仍然低着头。
+“不了，”阿玛迪斯说，仍然低着头。
 
 他的日子掺杂着蜜糖和苦艾；因为阿玛丽莉斯而甜蜜，因为自己的虚弱而苦涩。
 
 凉亭里传来一个声音；弗拉玛正高声唱着一首老歌，不时加重语气，还用大写字母标出重音：——
 
 > 快乐的老太阳，夜晚他去了何方？
->  不见踪影时他做了什么？
->  对一切暗讽嗤之以鼻；
->  我不是说他喝得快，
->  我只知道他早上起来时
->  脸红得厉害！
+>
+> 不见踪影时他做了什么？
+>
+> 对一切暗讽嗤之以鼻；
+>
+> 我不是说他喝得快，
+>
+> 我只知道他早上起来时
+>
+> 脸红得厉害！
 
-"哈！哈！哈！"比尔·奈满嘴食物地大笑。"太阳早上确实红得厉害，那是没错的。"
+“哈！哈！哈！”比尔·奈满嘴食物地大笑。“太阳早上确实红得厉害，那是没错的。”
 
 ===Original===
 They heard the front door open and shut; Iden had come in for his lunch, and, by the sound of the footsteps, had brought one of his gossips with him.
@@ -159,13 +164,13 @@ More ale and cheese here, too; Iden and Jack Duck sat in the bow-window and went
 
 艾登走进了乳品间。
 
-"你在这儿没人需要，"她说，"什么都要插一鼻子。奇怪你怎么不去帮露丝铺床扫地！"
+“你在这儿没人需要，”她说，“什么都要插一鼻子。奇怪你怎么不去帮露丝铺床扫地！”
 
-"我能帮你什么吗？"艾登安抚道，"需要什么柴火——或者别的什么？"
+“我能帮你什么吗？”艾登安抚道，“需要什么柴火——或者别的什么？”
 
-"好像露丝搬不了柴火——还劈不了似的，不比你差。你就不能管好自己的事？比尔·奈在这儿等了你两个小时了"——跟着艾登朝起居室走去。"你又带了谁来？当然了，做黄油的早上人人都来，偏偏是最忙的时候！哦！是你啊！坐着别动，达克先生（Mr. Duck）；我不介意*你*。你要点什么？"
+“好像露丝搬不了柴火——还劈不了似的，不比你差。你就不能管好自己的事？比尔·奈在这儿等了你两个小时了”——跟着艾登朝起居室走去。“你又带了谁来？当然了，做黄油的早上人人都来，偏偏是最忙的时候！哦！是你啊！坐着别动，达克先生（Mr. Duck）；我不介意*你*。你要点什么？”
 
-这里又是一轮麦芽酒和奶酪；艾登和杰克·达克（Jack Duck）坐在凸窗前吃起午饭来。他们刚安顿下来，艾登太太就冲进乳品间："这屋里一帮懒骨头——我从没见过这样的！"
+这里又是一轮麦芽酒和奶酪；艾登和杰克·达克（Jack Duck）坐在凸窗前吃起午饭来。他们刚安顿下来，艾登太太就冲进乳品间：“这屋里一帮懒骨头——我从没见过这样的！”
 
 ===Original===
 It was true.
@@ -183,12 +188,12 @@ Homer is thought much of; now, his heroes are always eating. They eat all throug
 ===Chinese===
 这倒是真的。
 
-阿莱尔·弗拉玛在凉亭里唱歌；阿马迪斯·艾登（Amadis Iden）在长凳上休息；阿玛丽莉斯站在他身旁；比尔·奈在嚼奶酪；吉尔吉一只手懒洋洋地转着搅乳器，另一只手往嘴里送食物；露丝在厨房里坐下来吃午饭；艾登在凸窗前举起他的大杯；杰克·达克张着大嘴塞满了食物；八个人——还有四个小孩提着食物篮子在路上小跑。
+阿莱尔·弗拉玛在凉亭里唱歌；阿玛迪斯·艾登（Amadis Iden）在长凳上休息；阿玛丽莉斯站在他身旁；比尔·奈在嚼奶酪；杰吉一只手懒洋洋地转着搅乳器，另一只手往嘴里送食物；露丝在厨房里坐下来吃午饭；艾登在凸窗前举起他的大杯；杰克·达克张着大嘴塞满了食物；八个人——还有四个小孩提着食物篮子在路上小跑。
 
-"这屋里一帮懒骨头；我从没见过这样的。"
+“这屋里一帮懒骨头；我从没见过这样的。”
 
-而这正是这地方的美妙之处，"别操心了"；"安安静静一小把"胜过铺张的宴席；每个人都有一口，知更鸟也有份；"上帝聆听向他祈祷的人。我们吃吧，喝吧，什么也别想；"相信我，一座旧农舍里朴素的丰足、安宁、祥和和阳光，世上没有什么比得上！
+而这正是这地方的美妙之处，“别操心了”；“安安静静一小把”胜过铺张的宴席；每个人都有一口，知更鸟也有份；“上帝聆听向他祈祷的人。我们吃吧，喝吧，什么也别想；”相信我，一座旧农舍里朴素的丰足、安宁、祥和和阳光，世上没有什么比得上！
 
-"我从没见过这样的。什么也没干；什么也没干；上午过去了，什么也没干；黄油还没做出来！"
+“我从没见过这样的。什么也没干；什么也没干；上午过去了，什么也没干；黄油还没做出来！”
 
-荷马（Homer）备受推崇；你看，他的英雄们总是在吃。他们在整部《伊利亚特》（Iliad）中吃，在帕特罗克洛斯（Patroclus）的墓前吃；尤利西斯（Ulysses）在《奥德赛》（Odyssey）中吃得很多：朱庇特（Jupiter）也吃。库姆橡树（Coombe-Oaks）做的不过是奥林匹斯山（Olympus）上的事罢了。
+荷马（Homer）备受推崇；你看，他的英雄们总是在吃。他们在整部《伊利亚特》（Iliad）中吃，在帕特罗克洛斯（Patroclus）的墓前吃；尤利西斯（Ulysses）在《奥德赛》（Odyssey）中吃得很多：朱庇特（Jupiter）也吃。库姆橡树庄（Coombe-Oaks）做的不过是奥林匹斯山（Olympus）上的事罢了。

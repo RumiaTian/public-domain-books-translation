@@ -40,7 +40,7 @@ We were almost over the destructive range of the disintegrator-ray wall, a hollo
 
 从后舷窗望出去，我看得见一圈朦胧发光的环，四面八方的大气都泛起淡淡的虹彩。
 
-我们几乎已在裂解射线墙的毁灭射程之上——那是一根中空的湮灭之柱，从环绕全城的发电机实环里直射上天。这是汉人的主防御系统，除定期试机外从未启用过。他们未必疑心有美国火箭船进了圆柱；多半只是防着有船飞临城市上空，出于谨慎才开发了电机。
+我们几乎已在裂解射线墙的毁灭射程之上——那是一根中空的湮灭之柱，从环绕全城的发电机实环里直射上天。这是汉人的主防御系统，除定期试机外从未启用过。他们未必疑心有美国火箭船进了圆柱；多半只是防着有船飞临城市上空，出于谨慎才开了发电机。
 
 ===Original===
 But even at our present great height, we were in great danger. It was a question how much we might have been harmed by the rays themselves, for their effective range was not much more than seven or eight miles. The greater danger lay in the terrific downward rush of air within the cylinder to replace that which was being burned into nothingness by the continual play of the disintegrators. The air fell into the cylinder with the force of a gale. It would be rushing toward the wall from the outside with terrific force also, but, naturally, the effect was intensified on the interior.

@@ -64,8 +64,6 @@ Maggie smiled.
 
 「我看还是不告她为好，」姑娘说，「不然她就要跟他讲什么深呼吸啦，念『唵』（om）啦，诸如此类。不，还是别去管劳里了。」
 
----
-
 ===Original===
 It was a little before one o'clock that the motor arrived, and that there descended from it at the iron gate a tall, slender woman, hooded and veiled, who walked up the little path, observed by Maggie from her bedroom, with a kind of whisking step. The motor moved on, wheeled in through the gates at the left, and sank into silence in the stable-yard.
 
@@ -138,7 +136,7 @@ There was a pregnant silence. Mrs. Baxter's fork sank to her plate.
 ===Chinese===
 「您说得多对啊！——还有——您在这里可有过什么体验？」巴克斯特太太惊惶地望着她。玛吉心里压不住地爆出一阵大笑，可她那端庄的面容上却一点也看不出来。她瞟了劳里一眼，他正一脸颓丧地吃着羊肉。
 
-「就在上星期，」对方兴致勃勃地接着说，「我还跟那位了不起的通灵术（Spiritualism）家文森特先生（Mr. Vincent）谈起这事。您听说过他吧，巴克斯特太太？我跟他说，凡是发生过强烈情感的地方，都被那些情感染上了颜色、印上了痕迹，一如老墙被风雨剥蚀得明明白白。关于这事，我还有过一次十分有趣的谈话——是跟纽曼枢机（Cardinal Newman）谈的——」她朝玛吉粲然一笑，仿佛要叫她放心于自己的正统信仰——「那是不到六个星期以前的事。」
+「就在上星期，」对方兴致勃勃地接着说，「我还跟那位了不起的通灵术者（Spiritualist）文森特先生（Mr. Vincent）谈起这事。您听说过他吧，巴克斯特太太？我跟他说，凡是发生过强烈情感的地方，都被那些情感染上了颜色、印上了痕迹，一如老墙被风雨剥蚀得明明白白。关于这事，我还有过一次十分有趣的谈话——是跟纽曼枢机（Cardinal Newman）谈的——」她朝玛吉粲然一笑，仿佛要叫她放心于自己的正统信仰——「那是不到六个星期以前的事。」
 
 接着是一段意味深长的沉默。巴克斯特太太的叉子落到了盘子上。
 
@@ -448,7 +446,7 @@ He had ridden again alone, and his mind had run, to a certain extent, as might b
 ===Chinese===
 天色已经擦黑了，劳里正在花园里漫无目的地踱着，才听见马车在门外的栅栏边停了下来。
 
-他又独自骑了一回马，他的心思，也不出所料地、在某种程度上，转到了那位新近的客人及其骇人听闻的谈话上。他是个有头脑的年轻人，她那套假神秘的言辞一点也没把他蒙住。然而她那种十足的自信里有某种东西打动了，正如一个人听到一个精彩却失于轻佻的故事，也会苦笑一下。事实上，他的态度也正是大多数基督徒（Christians）在这种情形下的态度。他一点也不相信这些事情会真有其事、字字属实，然而要拿出一条绝对无可辩驳的反驳论据来，却又很难。只不过是，这种事从未落到他头上；它们似乎与经验相悖；而它们的鼓吹者，通常又都是斯台普顿太太那一类人。
+他又独自骑了一回马，他的心思，也不出所料地、在某种程度上，转到了那位新近的客人及其骇人听闻的谈话上。他是个有头脑的年轻人，她那套假神秘的言辞一点也没把他蒙住。然而她那种十足的自信里有某种东西打动了他，正如一个人听到一个精彩却失于轻佻的故事，也会苦笑一下。事实上，他的态度也正是大多数基督徒（Christians）在这种情形下的态度。他一点也不相信这些事情会真有其事、字字属实，然而要拿出一条绝对无可辩驳的反驳论据来，却又很难。只不过是，这种事从未落到他头上；它们似乎与经验相悖；而它们的鼓吹者，通常又都是斯台普顿太太那一类人。
 
 ===Original===
 Two things, however, prevailed to keep the matter before his mind. The first was his own sense of loss, his own experience, sore and hot within him, of the unapproachable emptiness of death; the second, Maggie's attitude. When a plainly sensible and controlled young woman takes up a position of superiority, she is apt, unless the young man in her company happens to be in love with her—and sometimes even when he is—to provoke and irritate him into a camp of opposition. She is still more apt to do so if her relations to him have once been in the line of even greater tenderness.
@@ -876,7 +874,7 @@ For it opened up to him, beneath all its sham mysticism, its intolerable affecta
 Here, in this book, written by a living man, whose name and address were given, were stories so startling, and theories so apparently consonant with themselves and with other partly known facts—stories and theories, too, which met so precisely his own overmastering desire, that it is little wonder that he was affected by them.
 
 ===Chinese===
-那么，在这一切之下，必须记住，对他而言唯一千真万确之事，就是他失去了那个他自己的灵魂曾全然寄托于她的灵魂——这种失落之感。无论今天下午还是昨天，也无论今天早上他躺在床上醒着的时候，他都意识到一种不可遏制的冲动：要讨一个征兆，要窥见一眼如今已被剥夺给他的那一切。
+那么，在这一切之下，必须记住，对他而言唯一千真万确之事，就是他失去了那个他自己的灵魂曾全然寄托于她的灵魂——这种失落之感。无论今天下午还是昨天，也无论今天早上他躺在床上醒着的时候，他都意识到一种不可遏制的冲动：要讨一个征兆，要窥见一眼如今已向他关闭的那一切。
 
 他正是在这种心境里读了那本书；那么它使他兴奋起来，也就不足为奇了。
 
@@ -889,8 +887,6 @@ Naturally, even during his reading, a thousand answers and adverse comments had 
 
 ===Chinese===
 当然，即便在他阅读的时候，成千条反驳和不利的评论也已涌上他的心头——什么骗局啦、谎话啦、幻觉啦——然而，那一种可能性仍然存在。这里有一些活着的男男女女，他们同样具备平常的感官和理性，却一桩桩、一件件、明明白白地宣告：在某年某月某日，在某处某地，在采取了种种防范欺诈的手段之后，他们收到了来自死者的讯息——这些讯息的含义只有他们自己才懂得——他们亲眼见过、在充足的光线下见过他们所爱的死者的真实面貌，他们甚至握过他们的手，与那些他们亲眼看着死去、亲眼看着下葬的人的身体，相拥过一刹那。
-
----
 
 ===Original===
 When the ladies' footsteps had ceased to sound overhead, Laurie went to the French window, opened it, and passed on to the lawn.

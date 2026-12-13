@@ -15,7 +15,6 @@ Archibald, mark you, whose golf was a kind of blend of hockey, Swedish drill, an
 I know the ordeal I must face when I make such a statement. I see clearly before me the solid phalanx of men from Missouri, some urging me to tell it to the King of Denmark, others insisting that I produce my Eskimos. Nevertheless, I do not shrink. I state once more that in his thirty-first year Archibald Mealing went in for a golf championship, and won it.
 ===Chinese===
 我知道说这话得闯什么关。我分明看见眼前黑压压一片由密苏里来的汉子结成的方阵，有的催我把这事讲给丹麦国王听，有的非逼我交出爱斯基摩人验看。尽管如此，我并不畏缩。我重申一遍：三十一岁那年，阿奇博尔德·米林报名参加了一场高尔夫锦标赛，而且夺了冠。
----
 ===Original===
 Archibald belonged to a select little golf club, the members of which lived and worked in New York, but played in Jersey. Men of substance, financially as well as physically, they had combined their superfluous cash and with it purchased a strip of land close to the sea. This land had been drained﻿—to the huge discomfort of a colony of mosquitoes which had come to look on the place as their private property﻿—and converted into links, which had become a sort of refuge for incompetent golfers. The members of the Cape Pleasant Club were easygoing refugees from other and more exacting clubs, men who pottered rather than raced round the links; men, in short, who had grown tired of having to stop their game and stand aside in order to allow perspiring experts to whiz past them. The Cape Pleasant golfers did not make themselves slaves to the game. Their language, when they foozled, was gently regretful rather than sulphurous. The moment in the day’s play which they enjoyed most was when they were saying: “Well, here’s luck!” in the clubhouse.
 ===Chinese===
@@ -196,7 +195,6 @@ McCay reached out for his glass.
 “Oh, no,” said the paragon modestly. “Have another cigar?”
 ===Chinese===
 “哪里哪里，”这位楷模谦虚地说。“再来支雪茄？”
----
 ===Original===
 In order that the reader may get the mental half-Nelson on the plot of this narrative which is so essential if a short story is to charm, elevate, and instruct, it is necessary now, for the nonce (but only for the nonce), to inspect Archibald’s past life.
 ===Chinese===
@@ -237,12 +235,10 @@ He broke off here to squash a hornet; but Margaret had heard enough. “Are you 
 “Me?” said Archibald fervently. “Me? Why, I eat ’em alive!”
 ===Chinese===
 “我？”阿奇博尔德热切地说。“我？嘿，我把他们生吞活剥！”
----
 ===Original===
 And that was how all the trouble had started. It had meant unremitting toil for Archibald. He felt that he had set himself a standard from which he must not fall. He bought every new volume of poetry which was praised in the press, and learned the reviews by heart. Every evening he read painfully a portion of the classics. He plodded through the poetry sections of Bartlett’s *Familiar Quotations*. Margaret’s devotion to the various bards was so enthusiastic, and her reading so wide, that there were times when Archibald wondered if he could endure the strain. But he persevered heroically, and so far had not been found wanting. But the strain was fearful.
 ===Chinese===
 麻烦的开端便是如此。对阿奇博尔德来说，这意味着没完没了的苦役。他觉得自己立下了一个万不可失守的标准。凡是报端称誉的诗集新著，他本本必买，再把书评背得滚瓜烂熟。每天晚上，他都苦哈哈地啃一段经典。巴特利特《名言警句选》（*Familiar Quotations*）的诗文部分，他一寸一寸地啃了下来。玛格丽特对各路诗仙的热情如此高涨，涉猎又如此渊博，以至于阿奇博尔德有时怀疑自己撑不撑得住这份苦刑。但他英雄般地坚持了下来，至今没有露怯。只是这份煎熬实在骇人。
----
 ===Original===
 The early stages of the Cape Pleasant golf tournament need no detailed description. The rules of match play governed the contests, and Archibald disposed of his first three opponents before the twelfth hole. He had been diffident when he teed off with McCay in the first round, but, finding that he defeated the secretary with ease, he met one Butler in the second round with more confidence. Butler, too, he routed; with the result that, by the time he faced Sigsbee in round three, he was practically the conquering hero. Fortune seemed to be beaming upon him with almost insipid sweetness. When he was trapped in the bunker at the seventh hole, Sigsbee became trapped as well. When he sliced at the sixth tee, Sigsbee pulled. And Archibald, striking a brilliant vein, did the next three holes in eleven, nine, and twelve; and, romping home, qualified for the final.
 ===Chinese===
@@ -283,7 +279,6 @@ Sigsbee drew Gossett aside.
 “Not at all,” said Sigsbee.
 ===Chinese===
 “哪里哪里。”西格斯比说。
----
 ===Original===
 Archibald was now preparing to drive off from the first tee. He did this with great care. Everyone who has seen Archibald Mealing play golf knows that his teeing off is one of the most impressive sights ever witnessed on the links. He tilted his cap over his eyes, waggled his club a little, shifted his feet, waggled his club some more, gazed keenly towards the horizon for a moment, waggled his club again, and finally, with the air of a Strong Man lifting a bar of iron, raised it slowly above his head. Then, bringing it down with a sweep, he drove the ball with a lofty slice some fifty yards. It was rarely that he failed either to slice or pull his ball. His progress from hole to hole was generally a majestic zigzag.
 ===Chinese===
@@ -408,7 +403,6 @@ By the time that Archibald, putting with the care of one brushing flies off a sl
 Just at that moment he happened to look at his watch, and the sight was like a douche of cold water. The hands stood at five minutes to one.
 ===Chinese===
 恰在此时，他偶然看了眼手表，那一眼好比一盆冷水兜头浇下。指针指着差五分一点。
----
 ===Original===
 Let us pause and ponder on this point for a while. Let us not dismiss it as if it were some mere trivial, everyday difficulty. You, dear reader, play an accurate, scientific game and beat your opponent with ease every time you go the links, and so do I; but Archibald was not like us. This was the first occasion on which he had ever felt that he was playing well enough to give him a chance of defeating a really good man. True, he had beaten McCay, Sigsbee, and Butler in the earlier rounds; but they were ignoble rivals compared with Gossett. To defeat Gossett, however, meant the championship. On the other hand, he was passionately devoted to Margaret Milsom, whom he was due to meet at the end of the boardwalk at one sharp. It was now five minutes to one, and the end of the boardwalk still a mile away.
 ===Chinese===
@@ -477,7 +471,6 @@ The first ran: “Good luck. Hope you win. McCay.” The second also ran: “Goo
 As he spoke, Archibald, close beside him, was looking at his watch. The hands stood at a quarter to two.
 ===Chinese===
 他说话的当儿，紧挨着他站着的阿奇博尔德正在看表。指针指着差一刻两点。
----
 ===Original===
 Margaret and her mother were seated in the parlour when Archibald arrived. Mrs. Milsom, who had elicited the fact that Archibald had not kept his appointment, had been saying “I told you so” for some time, and this had not improved Margaret’s temper. When, therefore, Archibald, damp and dishevelled, was shown in, the chill in the air nearly gave him frostbite. Mrs. Milsom did her celebrated imitation of the Gorgon, while Margaret, lightly humming an air, picked up a weekly paper and became absorbed in it.
 ===Chinese===
@@ -558,7 +551,6 @@ He handed Archibald the missing pouch.
 “No, Archibald Mealing, he does *not* mean this afternoon,” said Mrs. Milsom. “Stuyvesant, speak! From what train did that guf﻿—did Mr. Mealing alight when he dropped the tobacco-pouch?”
 ===Chinese===
 “不，阿奇博尔德·米林，他说的*不是*下午，”米尔索姆太太说。“斯泰弗森特，你说！那个憨——那位米林先生掉烟丝袋的时候，是从哪趟火车上下的车？”
----
 ===Original===
 “The ten o’clock, the fellow told me. Said he would have given it back to him then only he sprinted off in the deuce of a hurry.”
 ===Chinese===
@@ -716,13 +708,13 @@ The young man came into the smoking-room of the clubhouse, and flung his bag wit
 “Waiter!”
 
 ===Chinese===
-「侍者！」
+“侍者！”
 
 ===Original===
 “Sir?”
 
 ===Chinese===
-「先生？」
+“先生？”
 
 ===Original===
 The young man pointed at the bag with every evidence of distaste.
@@ -734,7 +726,7 @@ The young man pointed at the bag with every evidence of distaste.
 “You may have these clubs,” he said. “Take them away. If you don’t want them yourself, give them to one of the caddies.”
 
 ===Chinese===
-「这些球杆就归你了。」他说。「拿走吧。要是你自己不要，就送给哪个球童吧。」
+“这些球杆就归你了。”他说。“拿走吧。要是你自己不要，就送给哪个球童吧。”
 
 ===Original===
 Across the room the Oldest Member gazed at him with a grave sadness through the smoke of his pipe. His eye was deep and dreamy﻿—the eye of a man who, as the poet says, has seen Golf steadily and seen it whole.
@@ -746,7 +738,7 @@ Across the room the Oldest Member gazed at him with a grave sadness through the 
 “You are giving up golf?” he said.
 
 ===Chinese===
-「您这是要戒高尔夫了？」他说。
+“您这是要戒高尔夫了？”他说。
 
 ===Original===
 He was not altogether unprepared for such an attitude on the young man’s part: for from his eyrie on the terrace above the ninth green he had observed him start out on the afternoon’s round and had seen him lose a couple of balls in the lake at the second hole after taking seven strokes at the first.
@@ -758,7 +750,7 @@ He was not altogether unprepared for such an attitude on the young man’s part:
 “Yes!” cried the young man fiercely. “Forever, dammit! Footling game! Blanked infernal fatheaded silly ass of a game! Nothing but a waste of time.”
 
 ===Chinese===
-「是的！」年轻人狂怒地喊道。「永远戒了，见鬼！无聊透顶的运动！该死的混账、蠢头蠢脑、傻驴一般的运动！纯粹是浪费时间。」
+“是的！”年轻人狂怒地喊道。“永远戒了，见鬼！无聊透顶的运动！该死的混账、蠢头蠢脑、傻驴一般的运动！纯粹是浪费时间。”
 
 ===Original===
 The Sage winced.
@@ -770,13 +762,13 @@ The Sage winced.
 “Don’t say that, my boy.”
 
 ===Chinese===
-「别这么说，我的孩子。」
+“别这么说，我的孩子。”
 
 ===Original===
 “But I do say it. What earthly good is golf? Life is stern and life is earnest. We live in a practical age. All round us we see foreign competition making itself unpleasant. And we spend our time playing golf! What do we get out of it? Is golf any *use*? That’s what I’m asking you. Can you name me a single case where devotion to this pestilential pastime has done a man any practical good?”
 
 ===Chinese===
-「可我偏要这么说。高尔夫到底有什么实实在在的好处？人生严峻，人生严肃。我们活在一个讲求实际的时代。环顾四周，处处可见外国竞争在作祟添乱。而我们却把时间花在打高尔夫上！我们能从中得到什么？高尔夫有任何*用处*吗？我要问的就是这个。你能否举出哪怕一个例子，说明醉心于这项瘟疫般的消遣，曾给哪个人带来过什么实际的好处？」
+“可我偏要这么说。高尔夫到底有什么实实在在的好处？人生严峻，人生严肃。我们活在一个讲求实际的时代。环顾四周，处处可见外国竞争在作祟添乱。而我们却把时间花在打高尔夫上！我们能从中得到什么？高尔夫有任何*用处*吗？我要问的就是这个。你能否举出哪怕一个例子，说明醉心于这项瘟疫般的消遣，曾给哪个人带来过什么实际的好处？”
 
 ===Original===
 The Sage smiled gently.
@@ -788,34 +780,31 @@ The Sage smiled gently.
 “I could name a thousand.”
 
 ===Chinese===
-「我能举出一千个。」
+“我能举出一千个。”
 
 ===Original===
 “One will do.”
 
 ===Chinese===
-「一个就够了。」
+“一个就够了。”
 
 ===Original===
 “I will select,” said the Sage, “from the innumerable memories that rush to my mind, the story of Cuthbert Banks.”
 
 ===Chinese===
-「那我就从涌上心头、数不胜数的回忆中，」智者说，「挑选卡思伯特·班克斯（Cuthbert Banks）的故事。」
+“那我就从涌上心头、数不胜数的回忆中，”智者说，“挑选卡思伯特·班克斯（Cuthbert Banks）的故事。”
 
 ===Original===
 “Never heard of him.”
 
 ===Chinese===
-「从没听说过他。」
+“从没听说过他。”
 
 ===Original===
 “Be of good cheer,” said the Oldest Member. “You are going to hear of him now.”
 
 ===Chinese===
-「且放宽心，」老会员说。「您马上就要听说了。」
-
----
-
+“且放宽心，”老会员说。“您马上就要听说了。”
 ===Original===
 It was in the picturesque little settlement of Wood Hills (said the Oldest Member) that the incidents occurred which I am about to relate. Even if you have never been in Wood Hills, that suburban paradise is probably familiar to you by name. Situated at a convenient distance from the city, it combines in a notable manner the advantages of town life with the pleasant surroundings and healthful air of the country. Its inhabitants live in commodious houses, standing in their own grounds, and enjoy so many luxuries﻿—such as gravel soil, main drainage, electric light, telephone, baths (h. and c.), and company’s own water, that you might be pardoned for imagining life to be so ideal for them that no possible improvement could be added to their lot. Mrs. Willoughby Smethurst was under no such delusion. What Wood Hills needed to make it perfect, she realized, was Culture. Material comforts are all very well, but, if the *summum bonum* is to be achieved, the Soul also demands a look in, and it was Mrs. Smethurst’s unfaltering resolve that never while she had her strength should the Soul be handed the loser’s end. It was her intention to make Wood Hills a centre of all that was most cultivated and refined, and, golly! how she had succeeded. Under her presidency the Wood Hills Literary and Debating Society had tripled its membership.
 
@@ -868,91 +857,91 @@ That fair, soulful girl could not see him with a spyglass.
 “Mr. Banks,” she said, “I will speak frankly.”
 
 ===Chinese===
-「班克斯先生，」她说，「我要坦率地讲。」
+“班克斯先生，”她说，“我要坦率地讲。”
 
 ===Original===
 “Charge right ahead,” assented Cuthbert.
 
 ===Chinese===
-「你尽管直说。」卡思伯特表示同意。
+“你尽管直说。”卡思伯特表示同意。
 
 ===Original===
 “Deeply sensible as I am of﻿—”
 
 ===Chinese===
-「我深深感念——」
+“我深深感念——”
 
 ===Original===
 “I know. Of the honour and the compliment and all that. But, passing lightly over all that guff, what seems to be the trouble? I love you to distraction﻿—”
 
 ===Chinese===
-「我知道。感念这份荣宠与抬举，等等等等。不过，把这些空话轻轻搁过一边，症结究竟何在？我爱你爱得神魂颠倒——」
+“我知道。感念这份荣宠与抬举，等等等等。不过，把这些空话轻轻搁过一边，症结究竟何在？我爱你爱得神魂颠倒——”
 
 ===Original===
 “Love is not everything.”
 
 ===Chinese===
-「爱情并不是一切。」
+“爱情并不是一切。”
 
 ===Original===
 “You’re wrong,” said Cuthbert, earnestly. “You’re right off it. Love﻿—” And he was about to dilate on the theme when she interrupted him.
 
 ===Chinese===
-「你错了，」卡思伯特恳切地说。「你错到没边儿了。爱情——」他正要就此展开宏论，却被她打断了。
+“你错了，”卡思伯特恳切地说。“你错到没边儿了。爱情——”他正要就此展开宏论，却被她打断了。
 
 ===Original===
 “I am a girl of ambition.”
 
 ===Chinese===
-「我是个有抱负的姑娘。」
+“我是个有抱负的姑娘。”
 
 ===Original===
 “And very nice, too,” said Cuthbert.
 
 ===Chinese===
-「那也很好。」卡思伯特说。
+“那也很好。”卡思伯特说。
 
 ===Original===
 “I am a girl of ambition,” repeated Adeline, “and I realize that the fulfilment of my ambitions must come through my husband. I am very ordinary myself﻿—”
 
 ===Chinese===
-「我是个有抱负的姑娘，」阿德琳重复道，「而我也明白，我抱负的实现必须经由我的丈夫。我本人是十分平凡的——」
+“我是个有抱负的姑娘，”阿德琳重复道，“而我也明白，我抱负的实现必须经由我的丈夫。我本人是十分平凡的——”
 
 ===Original===
 “What!” cried Cuthbert. “You ordinary? Why, you are a pearl among women, the queen of your sex. You can’t have been looking in a glass lately. You stand alone. Simply alone. You make the rest look like battered repaints.”
 
 ===Chinese===
-「什么！」卡思伯特喊道。「你平凡？哎呀，你是女人中的明珠，你们女性中的女王。你准是近来没照过镜子。你独步天下。彻头彻尾的独步天下。你让其余所有人看着，都像重新喷过漆的旧破车。」
+“什么！”卡思伯特喊道。“你平凡？哎呀，你是女人中的明珠，你们女性中的女王。你准是近来没照过镜子。你独步天下。彻头彻尾的独步天下。你让其余所有人看着，都像重新喷过漆的旧破车。”
 
 ===Original===
 “Well,” said Adeline, softening a trifle, “I believe I am fairly good-looking﻿—”
 
 ===Chinese===
-「唔，」阿德琳的语气软化了些许，「我相信自己长得还算标致——」
+“唔，”阿德琳的语气软化了些许，“我相信自己长得还算标致——”
 
 ===Original===
 “Anybody who was content to call you fairly good-looking would describe the Taj Mahal as a pretty nifty tomb.”
 
 ===Chinese===
-「凡是肯说你『长得还算标致』的人，准会把泰姬陵描述成一座怪别致的小坟。」
+“凡是肯说你‘长得还算标致’的人，准会把泰姬陵描述成一座怪别致的小坟。”
 
 ===Original===
 “But that is not the point. What I mean is, if I marry a nonentity I shall be a nonentity myself forever. And I would sooner die than be a nonentity.”
 
 ===Chinese===
-「可那不是关键。我的意思是，如果我嫁了个无名之辈，我自己就永远是个无名之辈。而我宁可死，也不做无名之辈。」
+“可那不是关键。我的意思是，如果我嫁了个无名之辈，我自己就永远是个无名之辈。而我宁可死，也不做无名之辈。”
 
 ===Original===
 “And, if I follow your reasoning, you think that that lets *me* out?”
 
 ===Chinese===
-「那么，如果我没会错你的推论，你认为这一来就把*我*淘汰出局了？」
+“那么，如果我没会错你的推论，你认为这一来就把*我*淘汰出局了？”
 
 ===Original===
 “Well, really, Mr. Banks, *have* you done anything, or are you likely ever to do anything worthwhile?”
 
 ===Chinese===
-「这个嘛，说实在的，班克斯先生，您到底*做*出过什么名堂没有？或者往后可有希望做出什么有价值的名堂？」
+“这个嘛，说实在的，班克斯先生，您到底*做*出过什么名堂没有？或者往后可有希望做出什么有价值的名堂？”
 
 ===Original===
 Cuthbert hesitated.
@@ -964,25 +953,25 @@ Cuthbert hesitated.
 “It’s true,” he said, “I didn’t finish in the first ten in the Open, and I was knocked out in the semifinal of the Amateur, but I won the French Open last year.”
 
 ===Chinese===
-「不错，」他说，「英国公开赛我没打进前十，业余锦标赛的半决赛我也被淘汰了，可去年的法国公开赛（French Open）是我赢的。」
+“不错，”他说，“英国公开赛我没打进前十，业余锦标赛的半决赛我也被淘汰了，可去年的法国公开赛（French Open）是我赢的。”
 
 ===Original===
 “The﻿—what?”
 
 ===Chinese===
-「那个——什么？」
+“那个——什么？”
 
 ===Original===
 “The French Open Championship. Golf, you know.”
 
 ===Chinese===
-「法国公开赛。高尔夫，你知道的。」
+“法国公开赛。高尔夫，你知道的。”
 
 ===Original===
 “Golf! You waste all your time playing golf. I admire a man who is more spiritual, more intellectual.”
 
 ===Chinese===
-「高尔夫！你把全部时间都浪费在打高尔夫上。我欣赏的是更超脱尘俗、更有智识的男人。」
+“高尔夫！你把全部时间都浪费在打高尔夫上。我欣赏的是更超脱尘俗、更有智识的男人。”
 
 ===Original===
 A pang of jealousy rent Cuthbert’s bosom.
@@ -994,67 +983,67 @@ A pang of jealousy rent Cuthbert’s bosom.
 “Like What’s-his-name Devine?” he said, sullenly.
 
 ===Chinese===
-「就像那位什么名字来着的迪瓦恩？」他悻悻地说。
+“就像那位什么名字来着的迪瓦恩？”他悻悻地说。
 
 ===Original===
 “Mr. Devine,” replied Adeline, blushing faintly, “is going to be a great man. Already he has achieved much. The critics say that he is more Russian than any other young English writer.”
 
 ===Chinese===
-「迪瓦恩先生，」阿德琳微红着脸答道，「将要成为一位伟人。他已经成就斐然。评论家们说，他比任何别的年轻英国作家都更俄国。」
+“迪瓦恩先生，”阿德琳微红着脸答道，“将要成为一位伟人。他已经成就斐然。评论家们说，他比任何别的年轻英国作家都更俄国。”
 
 ===Original===
 “And is that good?”
 
 ===Chinese===
-「那是好事吗？」
+“那是好事吗？”
 
 ===Original===
 “Of course it’s good.”
 
 ===Chinese===
-「当然是好事。」
+“当然是好事。”
 
 ===Original===
 “I should have thought the wheeze would be to be more English than any other young English writer.”
 
 ===Chinese===
-「我还当妙策是：比任何别的年轻英国作家都更英国呢。」
+“我还当妙策是：比任何别的年轻英国作家都更英国呢。”
 
 ===Original===
 “Nonsense! Who wants an English writer to be English? You’ve got to be Russian or Spanish or something to be a real success. The mantle of the great Russians has descended on Mr. Devine.”
 
 ===Chinese===
-「胡说！谁要英国作家英国来着？总得是俄国呀西班牙呀什么的，才能真正大红大紫。伟大俄国人的衣钵已经降临到迪瓦恩先生身上。」
+“胡说！谁要英国作家英国来着？总得是俄国呀西班牙呀什么的，才能真正大红大紫。伟大俄国人的衣钵已经降临到迪瓦恩先生身上。”
 
 ===Original===
 “From what I’ve heard of Russians, I should hate to have that happen to *me*.”
 
 ===Chinese===
-「就我对俄国人的耳闻而论，我可不愿那档子事落到*我*头上。」
+“就我对俄国人的耳闻而论，我可不愿那档子事落到*我*头上。”
 
 ===Original===
 “There is no danger of that,” said Adeline scornfully.
 
 ===Chinese===
-「那倒毫无危险。」阿德琳轻蔑地说。
+“那倒毫无危险。”阿德琳轻蔑地说。
 
 ===Original===
 “Oh! Well, let me tell you that there is a lot more in me than you think.”
 
 ===Chinese===
-「哦！好啊，那让我告诉你，我肚子里比你以为的有货得多。」
+“哦！好啊，那让我告诉你，我肚子里比你以为的有货得多。”
 
 ===Original===
 “That might easily be so.”
 
 ===Chinese===
-「那倒说不定。」
+“那倒说不定。”
 
 ===Original===
 “You think I’m not spiritual and intellectual,” said Cuthbert, deeply moved. “Very well. Tomorrow I join the Literary Society.”
 
 ===Chinese===
-「你认为我不够超脱尘俗、没有智识，」卡思伯特大为动容地说。「很好。明天我就加入文学辩论会。」
+“你认为我不够超脱尘俗、没有智识，”卡思伯特大为动容地说。“很好。明天我就加入文学辩论会。”
 
 ===Original===
 Even as he spoke the words his leg was itching to kick himself for being such a chump, but the sudden expression of pleasure on Adeline’s face soothed him; and he went home that night with the feeling that he had taken on something rather attractive. It was only in the cold, grey light of the morning that he realized what he had let himself in for.
@@ -1090,91 +1079,91 @@ One morning, as he tottered down the road for the short walk which was now almos
 “Good morning, Mr. Banks,” said Adeline.
 
 ===Chinese===
-「早安，班克斯先生。」阿德琳说。
+“早安，班克斯先生。”阿德琳说。
 
 ===Original===
 “Good morning,” said Cuthbert hollowly.
 
 ===Chinese===
-「早安。」卡思伯特空落落地应道。
+“早安。”卡思伯特空落落地应道。
 
 ===Original===
 “Such good news about Vladimir Brusiloff.”
 
 ===Chinese===
-「关于弗拉基米尔·布鲁西洛夫，有个天大的好消息。」
+“关于弗拉基米尔·布鲁西洛夫，有个天大的好消息。”
 
 ===Original===
 “Dead?” said Cuthbert, with a touch of hope.
 
 ===Chinese===
-「死了？」卡思伯特带着一丝希望问。
+“死了？”卡思伯特带着一丝希望问。
 
 ===Original===
 “Dead? Of course not. Why should he be? No, Aunt Emily met his manager after his lecture at Queen’s Hall yesterday, and he has promised that Mr. Brusiloff shall come to her next Wednesday reception.”
 
 ===Chinese===
-「死了？当然没有。他凭什么死？不，是艾米莉姨妈昨天在女王音乐厅（Queen's Hall）听他演讲之后，遇上了他的经纪人，经纪人答应让布鲁西洛夫先生出席她下星期三的招待会。」
+“死了？当然没有。他凭什么死？不，是艾米莉姨妈昨天在女王音乐厅（Queen's Hall）听他演讲之后，遇上了他的经纪人，经纪人答应让布鲁西洛夫先生出席她下星期三的招待会。”
 
 ===Original===
 “Oh, ah!” said Cuthbert, dully.
 
 ===Chinese===
-「哦，啊！」卡思伯特呆呆地说。
+“哦，啊！”卡思伯特呆呆地说。
 
 ===Original===
 “I don’t know how she managed it. I think she must have told him that Mr. Devine would be there to meet him.”
 
 ===Chinese===
-「我不知道她是怎么办成的。我想她准是告诉了他，迪瓦恩先生会到场迎见他。」
+“我不知道她是怎么办成的。我想她准是告诉了他，迪瓦恩先生会到场迎见他。”
 
 ===Original===
 “But you said he was coming,” argued Cuthbert.
 
 ===Chinese===
-「可你刚才说的是他要来。」卡思伯特争辩道。
+“可你刚才说的是他要来。”卡思伯特争辩道。
 
 ===Original===
 “I shall be very glad,” said Raymond Devine, “of the opportunity of meeting Brusiloff.”
 
 ===Chinese===
-「我将非常高兴，」雷蒙德·迪瓦恩说，「能有机会结识布鲁西洛夫。」
+“我将非常高兴，”雷蒙德·迪瓦恩说，“能有机会结识布鲁西洛夫。”
 
 ===Original===
 “I’m sure,” said Adeline, “he will be very glad of the opportunity of meeting you.”
 
 ===Chinese===
-「我确信，」阿德琳说，「他也会非常高兴有机会结识你的。」
+“我确信，”阿德琳说，“他也会非常高兴有机会结识你的。”
 
 ===Original===
 “Possibly,” said Mr. Devine. “Possibly. Competent critics have said that my work closely resembles that of the great Russian Masters.”
 
 ===Chinese===
-「也未可知，」迪瓦恩先生说。「也未可知。称职的评论家们说过，我的作品与伟大俄国大师们的作品神似得很。」
+“也未可知，”迪瓦恩先生说。“也未可知。称职的评论家们说过，我的作品与伟大俄国大师们的作品神似得很。”
 
 ===Original===
 “Your psychology is so deep.”
 
 ===Chinese===
-「你的心理描写何等深刻。」
+“你的心理描写何等深刻。”
 
 ===Original===
 “Yes, yes.”
 
 ===Chinese===
-「正是，正是。」
+“正是，正是。”
 
 ===Original===
 “And your atmosphere.”
 
 ===Chinese===
-「还有你的氛围。」
+“还有你的氛围。”
 
 ===Original===
 “Quite.”
 
 ===Chinese===
-「相当到位。」
+“相当到位。”
 
 ===Original===
 Cuthbert in a perfect agony of spirit prepared to withdraw from this love-feast. The sun was shining brightly, but the world was black to him. Birds sang in the treetops, but he did not hear them. He might have been a muzhik for all the pleasure he found in life.
@@ -1186,13 +1175,13 @@ Cuthbert in a perfect agony of spirit prepared to withdraw from this love-feast.
 “You will be there, Mr. Banks?” said Adeline, as he turned away.
 
 ===Chinese===
-「您会到场的吧，班克斯先生？」他转身欲去时，阿德琳说。
+“您会到场的吧，班克斯先生？”他转身欲去时，阿德琳说。
 
 ===Original===
 “Oh, all right,” said Cuthbert.
 
 ===Chinese===
-「哦，行吧。」卡思伯特说。
+“哦，行吧。”卡思伯特说。
 
 ===Original===
 When Cuthbert had entered the drawing-room on the following Wednesday and had taken his usual place in a distant corner where, while able to feast his gaze on Adeline, he had a sporting chance of being overlooked or mistaken for a piece of furniture, he perceived the great Russian thinker seated in the midst of a circle of admiring females. Raymond Parsloe Devine had not yet arrived.
@@ -1210,7 +1199,7 @@ His first glance at the novelist surprised Cuthbert. Doubtless with the best mot
 This was not the case. The latest news which Vladimir Brusiloff had had from Russia had been particularly cheering. Three of his principal creditors had perished in the last massacre of the bourgeoisie, and a man whom he owed for five years for a samovar and a pair of overshoes had fled the country, and had not been heard of since. It was not bad news from home that was depressing Vladimir. What was wrong with him was the fact that this was the eighty-second suburban literary reception he had been compelled to attend since he had landed in the country on his lecturing tour, and he was sick to death of it. When his agent had first suggested the trip, he had signed on the dotted line without an instant’s hesitation. Worked out in roubles, the fees offered had seemed just about right. But now, as he peered through the brushwood at the faces round him, and realized that eight out of ten of those present had manuscripts of some sort concealed on their persons, and were only waiting for an opportunity to whip them out and start reading, he wished that he had stayed at his quiet home in Nijni-Novgorod, where the worst thing that could happen to a fellow was a brace of bombs coming in through the window and mixing themselves up with his breakfast egg.
 
 ===Chinese===
-事实并非如此。弗拉基米尔·布鲁西洛夫从俄国接到的最新消息，其实特别振奋人心。他的三位主要债主，在上一次屠杀资产阶级时命丧黄泉；还有一个欠了他五年茶炊（samovar）钱和一双套鞋钱的家伙，逃出了国境，从此音信全无。叫弗拉基米尔消沉的，并不是家里的噩耗。他的症结在于：这是他随巡回演讲踏上这个国度以来，被迫出席的第八十二场郊区文学招待会，他早已腻烦至死。当初经纪人头一回提起这趟行程，他半秒也没犹豫，就在虚线上签了字。折算成卢布，人家开的酬劳看上去正合适。可如今，当他透过灌木丛窥望四周的面孔、并意识到在场者十之八九身上都藏着这样那样的稿子、只等时机一到便掏出来开读时，他真希望自己一直安安稳稳待在下诺夫哥罗德（Nijni-Novgorod）的家里——在那儿，一个人可能遭到的最倒霉的事，无非是一对炸弹破窗而入、跟他早餐的鸡蛋搅作一堆。
+事实并非如此。弗拉基米尔·布鲁西洛夫从俄国接到的最新消息，其实特别振奋人心。他的三位主要债主，在上一次屠杀资产阶级时命丧黄泉；还有一个他欠了人家五年茶炊（samovar）钱和一双套鞋钱的债主，逃出了国境，从此音信全无。叫弗拉基米尔消沉的，并不是家里的噩耗。他的症结在于：这是他随巡回演讲踏上这个国度以来，被迫出席的第八十二场郊区文学招待会，他早已腻烦至死。当初经纪人头一回提起这趟行程，他半秒也没犹豫，就在虚线上签了字。折算成卢布，人家开的酬劳看上去正合适。可如今，当他透过灌木丛窥望四周的面孔、并意识到在场者十之八九身上都藏着这样那样的稿子、只等时机一到便掏出来开读时，他真希望自己一直安安稳稳待在下诺夫哥罗德（Nijni-Novgorod）的家里——在那儿，一个人可能遭到的最倒霉的事，无非是一对炸弹破窗而入、跟他早餐的鸡蛋搅作一堆。
 
 ===Original===
 At this point in his meditations he was aware that his hostess was looming up before him with a pale young man in horn-rimmed spectacles at her side. There was in Mrs. Smethurst’s demeanour something of the unction of the master-of-ceremonies at the big fight who introduces the earnest gentleman who wishes to challenge the winner.
@@ -1222,7 +1211,7 @@ At this point in his meditations he was aware that his hostess was looming up be
 “Oh, Mr. Brusiloff,” said Mrs. Smethurst, “I do so want you to meet Mr. Raymond Parsloe Devine, whose work I expect you know. He is one of our younger novelists.”
 
 ===Chinese===
-「哦，布鲁西洛夫先生，」斯米瑟斯特太太说，「我极想请您结识一位雷蒙德·帕斯洛·迪瓦恩先生，他的作品想必您是知道的。他是我们的年轻小说家之一。」
+“哦，布鲁西洛夫先生，”斯米瑟斯特太太说，“我极想请您结识雷蒙德·帕斯洛·迪瓦恩先生，他的作品想必您是知道的。他是我们的年轻小说家之一。”
 
 ===Original===
 The distinguished visitor peered in a wary and defensive manner through the shrubbery, but did not speak. Inwardly he was thinking how exactly like Mr. Devine was to the eighty-one other younger novelists to whom he had been introduced at various hamlets throughout the country. Raymond Parsloe Devine bowed courteously, while Cuthbert, wedged into his corner, glowered at him.
@@ -1234,7 +1223,7 @@ The distinguished visitor peered in a wary and defensive manner through the shru
 “The critics,” said Mr. Devine, “have been kind enough to say that my poor efforts contain a good deal of the Russian spirit. I owe much to the great Russians. I have been greatly influenced by Sovietski.”
 
 ===Chinese===
-「评论家们，」迪瓦恩先生说，「厚爱有加，说我不成器的拙作里含有大量俄国精神。我受惠于伟大的俄国人良多。我深受过苏维埃斯基（Sovietski）的影响。」
+“评论家们，”迪瓦恩先生说，“厚爱有加，说我不成器的拙作里含有大量俄国精神。我受惠于伟大的俄国人良多。我深受过苏维埃斯基（Sovietski）的影响。”
 
 ===Original===
 Down in the forest something stirred. It was Vladimir Brusiloff’s mouth opening, as he prepared to speak. He was not a man who prattled readily, especially in a foreign tongue. He gave the impression that each word was excavated from his interior by some up-to-date process of mining. He glared bleakly at Mr. Devine, and allowed three words to drop out of him.
@@ -1246,7 +1235,7 @@ Down in the forest something stirred. It was Vladimir Brusiloff’s mouth openin
 “Sovietski no good!”
 
 ===Chinese===
-「苏维埃斯基，不行！」
+“苏维埃斯基，不行！”
 
 ===Original===
 He paused for a moment, set the machinery working again, and delivered five more at the pithead.
@@ -1258,7 +1247,7 @@ He paused for a moment, set the machinery working again, and delivered five more
 “I spit me of Sovietski!”
 
 ===Chinese===
-「我唾弃那苏维埃斯基（I spit me of Sovietski）！」
+“我唾弃那苏维埃斯基（I spit me of Sovietski）！”
 
 ===Original===
 There was a painful sensation. The lot of a popular idol is in many ways an enviable one, but it has the drawback of uncertainty. Here today and gone tomorrow. Until this moment Raymond Parsloe Devine’s stock had stood at something considerably over par in Wood Hills intellectual circles, but now there was a rapid slump. Hitherto he had been greatly admired for being influenced by Sovietski, but it appeared now that this was not a good thing to be. It was evidently a rotten thing to be. The law could not touch you for being influenced by Sovietski, but there is an ethical as well as a legal code, and this it was obvious that Raymond Parsloe Devine had transgressed. Women drew away from him slightly, holding their skirts. Men looked at him censoriously. Adeline Smethurst started violently, and dropped a teacup. And Cuthbert Banks, doing his popular imitation of a sardine in his corner, felt for the first time that life held something of sunshine.
@@ -1276,7 +1265,7 @@ Raymond Parsloe Devine was plainly shaken, but he made an adroit attempt to reco
 “When I say I have been influenced by Sovietski, I mean, of course, that I was once under his spell. A young writer commits many follies. I have long since passed through that phase. The false glamour of Sovietski has ceased to dazzle me. I now belong wholeheartedly to the school of Nastikoff.”
 
 ===Chinese===
-「当我说我受过苏维埃斯基的影响时，我当然是指，我一度为他所蛊惑。年轻作家少不了干下许多荒唐事。那个阶段我早已走出来。苏维埃斯基虚假的光焰，已不再炫惑我。我如今一心一意归在纳斯蒂科夫（Nastikoff）门下。」
+“当我说我受过苏维埃斯基的影响时，我当然是指，我一度为他所蛊惑。年轻作家少不了干下许多荒唐事。那个阶段我早已走出来。苏维埃斯基虚假的光焰，已不再炫惑我。我如今一心一意归在纳斯蒂科夫（Nastikoff）门下。”
 
 ===Original===
 There was a reaction. People nodded at one another sympathetically. After all, we cannot expect old heads on young shoulders, and a lapse at the outset of one’s career should not be held against one who has eventually seen the light.
@@ -1288,13 +1277,13 @@ There was a reaction. People nodded at one another sympathetically. After all, w
 “Nastikoff no good,” said Vladimir Brusiloff, coldly. He paused, listening to the machinery.
 
 ===Chinese===
-「纳斯蒂科夫，不行。」弗拉基米尔·布鲁西洛夫冷冷地说。他顿了顿，倾听那机器的动静。
+“纳斯蒂科夫，不行。”弗拉基米尔·布鲁西洛夫冷冷地说。他顿了顿，倾听那机器的动静。
 
 ===Original===
 “Nastikoff worse than Sovietski.”
 
 ===Chinese===
-「纳斯蒂科夫比苏维埃斯基更不行。」
+“纳斯蒂科夫比苏维埃斯基更不行。”
 
 ===Original===
 He paused again.
@@ -1306,7 +1295,7 @@ He paused again.
 “I spit me of Nastikoff!” he said.
 
 ===Chinese===
-「我唾弃那纳斯蒂科夫！」他说。
+“我唾弃那纳斯蒂科夫！”他说。
 
 ===Original===
 This time there was no doubt about it. The bottom had dropped out of the market, and Raymond Parsloe Devine Preferred were down in the cellar with no takers. It was clear to the entire assembled company that they had been all wrong about Raymond Parsloe Devine. They had allowed him to play on their innocence and sell them a pup. They had taken him at his own valuation, and had been cheated into admiring him as a man who amounted to something, and all the while he had belonged to the school of Nastikoff. You never can tell. Mrs. Smethurst’s guests were well-bred, and there was consequently no violent demonstration, but you could see by their faces what they felt. Those nearest Raymond Parsloe jostled to get further away. Mrs. Smethurst eyed him stonily through a raised lorgnette. One or two low hisses were heard, and over at the other end of the room somebody opened the window in a marked manner.
@@ -1330,7 +1319,7 @@ Vladimir Brusiloff proceeded to sum up.
 “No novelists any good except me. Sovietski﻿—yah! Nastikoff﻿—bah! I spit me of zem all. No novelists anywhere any good except me. P. G. Wodehouse and Tolstoy not bad. Not good, but not bad. No novelists any good except me.”
 
 ===Chinese===
-「小说家没一个行的，除了我。苏维埃斯基——呸！纳斯蒂科夫——哼！我唾弃他们全体。天底下哪儿都没有行的小说家，除了我。P. G. 沃德豪斯和托尔斯泰不赖。不好，但也不赖。小说家没一个行的，除了我。」
+“小说家没一个行的，除了我。苏维埃斯基——呸！纳斯蒂科夫——哼！我唾弃他们全体。天底下哪儿都没有行的小说家，除了我。P. G. 沃德豪斯和托尔斯泰不赖。不好，但也不赖。小说家没一个行的，除了我。”
 
 ===Original===
 And, having uttered this dictum, he removed a slab of cake from a nearby plate, steered it through the jungle, and began to champ.
@@ -1342,7 +1331,7 @@ And, having uttered this dictum, he removed a slab of cake from a nearby plate, 
 It is too much to say that there was a dead silence. There could never be that in any room in which Vladimir Brusiloff was eating cake. But certainly what you might call the general chitchat was pretty well down and out. Nobody liked to be the first to speak. The members of the Wood Hills Literary Society looked at one another timidly. Cuthbert, for his part, gazed at Adeline; and Adeline gazed into space. It was plain that the girl was deeply stirred. Her eyes were opened wide, a faint flush crimsoned her cheeks, and her breath was coming quickly.
 
 ===Chinese===
-若说当时死一般寂静，未免言过其实。在任何一个弗拉基米尔·布鲁西洛夫吃蛋糕的房间里，都不可能有死一般的寂静。但可以肯定，那种你或可称之为「整体闲谈」的东西，已经衰败得一蹶不振。谁都不愿头一个开口。伍德希尔斯文学辩论会的会员们怯生生地面面相觑。卡思伯特这边只管望着阿德琳；阿德琳只管望着虚空。姑娘显然被深深撼动了。她双眼圆睁，一抹淡淡的红晕染上双颊，呼吸也急促起来。
+若说当时死一般寂静，未免言过其实。在任何一个弗拉基米尔·布鲁西洛夫吃蛋糕的房间里，都不可能有死一般的寂静。但可以肯定，那种你或可称之为“整体闲谈”的东西，已经衰败得一蹶不振。谁都不愿头一个开口。伍德希尔斯文学辩论会的会员们怯生生地面面相觑。卡思伯特这边只管望着阿德琳；阿德琳只管望着虚空。姑娘显然被深深撼动了。她双眼圆睁，一抹淡淡的红晕染上双颊，呼吸也急促起来。
 
 ===Original===
 Adeline’s mind was in a whirl. She felt as if she had been walking gaily along a pleasant path and had stopped suddenly on the very brink of a precipice. It would be idle to deny that Raymond Parsloe Devine had attracted her extraordinarily. She had taken him at his own valuation as an extremely hot potato, and her hero-worship had gradually been turning into love. And now her hero had been shown to have feet of clay. It was hard, I consider, on Raymond Parsloe Devine, but that is how it goes in this world. You get a following as a celebrity, and then you run up against another bigger celebrity and your admirers desert you. One could moralize on this at considerable length, but better not, perhaps. Enough to say that the glamour of Raymond Devine ceased abruptly in that moment for Adeline, and her most coherent thought at this juncture was the resolve, as soon as she got up to her room, to burn the three signed photographs he had sent her and to give the autographed presentation set of his books to the grocer’s boy.
@@ -1360,7 +1349,7 @@ Mrs. Smethurst, meanwhile, having rallied somewhat, was endeavouring to set the
 “And how do you like England, Mr. Brusiloff?” she asked.
 
 ===Chinese===
-「那么，您喜欢英国吗，布鲁西洛夫先生？」她问。
+“那么，您喜欢英国吗，布鲁西洛夫先生？”她问。
 
 ===Original===
 The celebrity paused in the act of lowering another segment of cake.
@@ -1372,31 +1361,31 @@ The celebrity paused in the act of lowering another segment of cake.
 “Dam good,” he replied, cordially.
 
 ===Chinese===
-「好得很（Dam good）。」他热诚地答道。
+“好得很（Dam good）。”他热诚地答道。
 
 ===Original===
 “I suppose you have travelled all over the country by this time?”
 
 ===Chinese===
-「我想您这会儿已经把全国游遍了吧？」
+“我想您这会儿已经把全国游遍了吧？”
 
 ===Original===
 “You said it,” agreed the Thinker.
 
 ===Chinese===
-「您算说对了。」这位思想家表示附议。
+“您算说对了。”这位思想家表示附议。
 
 ===Original===
 “Have you met many of our great public men?”
 
 ===Chinese===
-「您见过我们许多伟大的公众人物吗？」
+“您见过我们许多伟大的公众人物吗？”
 
 ===Original===
 “Yais﻿—Yais﻿—Quite a few of the nibs﻿—Lloyid Gorge, I meet him. But﻿—” Beneath the matting a discontented expression came into his face, and his voice took on a peevish note. “But I not meet your real great men﻿—your Arbmishel, your Arreevadon﻿—I not meet them. That’s what gives me the pipovitch. Have *you* ever met Arbmishel and Arreevadon?”
 
 ===Chinese===
-「是（Yais）——是——见过好几位大人物（nibs）——劳合·乔奇（Lloyid Gorge），我见过他。可是——」毛发垫子底下，一丝不满浮上他的脸，嗓音也带上了愠怒的调子。「可是我没见过你们真正的大人物——你们的阿布米谢尔（Arbmishel），你们的阿雷瓦东（Arreevadon）——我没见过他们。这才叫我心里憋屈维奇（pipovitch）。*您*可曾见过阿布米谢尔和阿雷瓦东？」
+“是（Yais）——是——见过好几位大人物（nibs）——劳合·乔奇（Lloyid Gorge），我见过他。可是——”毛发垫子底下，一丝不满浮上他的脸，嗓音也带上了愠怒的调子。“可是我没见过你们真正的大人物——你们的阿布米谢尔（Arbmishel），你们的阿雷瓦东（Arreevadon）——我没见过他们。这才叫我心里憋屈维奇（pipovitch）。*您*可曾见过阿布米谢尔和阿雷瓦东？”
 
 ===Original===
 A strained, anguished look came into Mrs. Smethurst’s face and was reflected in the faces of the other members of the circle. The eminent Russian had sprung two entirely new ones on them, and they felt that their ignorance was about to be exposed. What would Vladimir Brusiloff think of the Wood Hills Literary Society? The reputation of the Wood Hills Literary Society was at stake, trembling in the balance, and coming up for the third time. In dumb agony Mrs. Smethurst rolled her eyes about the room searching for someone capable of coming to the rescue. She drew blank.
@@ -1408,31 +1397,31 @@ A strained, anguished look came into Mrs. Smethurst’s face and was reflected 
 And then, from a distant corner, there sounded a deprecating, cough, and those nearest Cuthbert Banks saw that he had stopped twisting his right foot round his left ankle and his left foot round his right ankle and was sitting up with a light of almost human intelligence in his eyes.
 
 ===Chinese===
-就在这时，从远处一个角落里，响起一声谦抑的、咳嗽，离卡思伯特·班克斯最近的人们看见：他已不再把右脚绕着左脚踝拧、左脚绕着右脚踝拧，而是坐直了身子，眼里燃着一抹几乎称得上人类智慧的光。
+就在这时，从远处一个角落里，响起一声谦抑的咳嗽，离卡思伯特·班克斯最近的人们看见：他已不再把右脚绕着左脚踝拧、左脚绕着右脚踝拧，而是坐直了身子，眼里燃着一抹几乎称得上人类智慧的光。
 
 ===Original===
 “Er﻿—” said Cuthbert, blushing as every eye in the room seemed to fix itself on him, “I think he means Abe Mitchell and Harry Vardon.”
 
 ===Chinese===
-「呃——」卡思伯特说。满屋的目光似乎一齐钉上了他，他红了脸。「我想他说的是艾伯·米切尔和哈里·瓦尔登。」
+“呃——”卡思伯特说。满屋的目光似乎一齐钉上了他，他红了脸。“我想他说的是艾伯·米切尔和哈里·瓦尔登。”
 
 ===Original===
 “Abe Mitchell and Harry Vardon?” repeated Mrs. Smethurst, blankly. “I never heard of﻿—”
 
 ===Chinese===
-「艾伯·米切尔和哈里·瓦尔登？」斯米瑟斯特太太茫然地复述。「我从没听说过——」
+“艾伯·米切尔和哈里·瓦尔登？”斯米瑟斯特太太茫然地复述。“我从没听说过——”
 
 ===Original===
 “Yais! Yais! Most! Very!” shouted Vladimir Brusiloff, enthusiastically. “Arbmishel and Arreevadon. You know them, yes, what, no, perhaps?”
 
 ===Chinese===
-「是！是！最！非常！」弗拉基米尔·布鲁西洛夫兴高采烈地喊道。「阿布米谢尔和阿雷瓦东。你认识他们，是，什么，不，也许？」
+“是！是！最！非常！”弗拉基米尔·布鲁西洛夫兴高采烈地喊道。“阿布米谢尔和阿雷瓦东。你认识他们，是，什么，不，也许？”
 
 ===Original===
 “I’ve played with Abe Mitchell often, and I was partnered with Harry Vardon in last year’s Open.”
 
 ===Chinese===
-「我常和艾伯·米切尔同场打球，去年的英国公开赛我还和哈里·瓦尔登搭档过。」
+“我常和艾伯·米切尔同场打球，去年的英国公开赛我还和哈里·瓦尔登搭档过。”
 
 ===Original===
 The great Russian uttered a cry that shook the chandelier.
@@ -1444,13 +1433,13 @@ The great Russian uttered a cry that shook the chandelier.
 “You play in ze Open? Why,” he demanded reproachfully of Mrs. Smethurst, “was I not been introducted to this young man who play in opens?”
 
 ===Chinese===
-「你打英国公开赛（ze Open）？为什么，」他责难地质问斯米瑟斯特太太，「没人把我引见给这位打公开赛的年轻人？」
+“你打英国公开赛（ze Open）？为什么，”他责难地质问斯米瑟斯特太太，“没人把我引见给这位打公开赛的年轻人？”
 
 ===Original===
 “Well, really,” faltered Mrs. Smethurst. “Well, the fact is, Mr. Brusiloff﻿—”
 
 ===Chinese===
-「这个，说真的，」斯米瑟斯特太太结结巴巴。「这个，事情是这样，布鲁西洛夫先生——」
+“这个，说真的，”斯米瑟斯特太太结结巴巴。“这个，事情是这样，布鲁西洛夫先生——”
 
 ===Original===
 She broke off. She was unequal to the task of explaining, without hurting anyone’s feelings, that she had always regarded Cuthbert as a piece of cheese and a blot on the landscape.
@@ -1462,13 +1451,13 @@ She broke off. She was unequal to the task of explaining, without hurting anyone
 “Introduct me!” thundered the Celebrity.
 
 ===Chinese===
-「把我引见（Introduct）给他！」这位名人雷鸣般喝道。
+“把我引见（Introduct）给他！”这位名人雷鸣般喝道。
 
 ===Original===
 “Why, certainly, certainly, of course. This is Mr.﻿—.”
 
 ===Chinese===
-「哎呀，当然，当然，一定的。这位是——先生。」
+“哎呀，当然，当然，一定的。这位是——先生。”
 
 ===Original===
 She looked appealingly at Cuthbert.
@@ -1480,31 +1469,31 @@ She looked appealingly at Cuthbert.
 “Banks,” prompted Cuthbert.
 
 ===Chinese===
-「班克斯。」卡思伯特提点道。
+“班克斯。”卡思伯特提点道。
 
 ===Original===
 “Banks!” cried Vladimir Brusiloff. “Not Cootaboot Banks?”
 
 ===Chinese===
-「班克斯！」弗拉基米尔·布鲁西洛夫喊道。「莫不是库塔布特（Cootaboot）·班克斯？」
+“班克斯！”弗拉基米尔·布鲁西洛夫喊道。“莫不是库塔布特（Cootaboot）·班克斯？”
 
 ===Original===
 “*Is* your name Cootaboot?” asked Mrs. Smethurst, faintly.
 
 ===Chinese===
-「您的名字*是*叫库塔布特吗？」斯米瑟斯特太太有气无力地问。
+“您的名字*是*叫库塔布特吗？”斯米瑟斯特太太有气无力地问。
 
 ===Original===
 “Well, it’s Cuthbert.”
 
 ===Chinese===
-「呃，是卡思伯特。」
+“呃，是卡思伯特。”
 
 ===Original===
 “Yais! Yais! Cootaboot!” There was a rush and swirl, as the effervescent Muscovite burst his way through the throng and rushed to where Cuthbert sat. He stood for a moment eyeing him excitedly, then, stooping swiftly, kissed him on both cheeks before Cuthbert could get his guard up. “My dear young man, I saw you win ze French Open. Great! Great! Grand! Superb! Hot stuff, and you can say I said so! Will you permit one who is but eighteen at Nijni-Novgorod to salute you once more?”
 
 ===Chinese===
-「是！是！库塔布特！」一阵横冲直撞的旋风——这位欢腾的莫斯科人从人群里杀出一条路，直冲到卡思伯特落座之处。他亢奋地端详了他片刻，随即迅疾俯身，不等卡思伯特架起防守，在他两颊上各亲了一口。「我亲爱的年轻人，我看过你赢法国公开赛（ze French Open）。伟大！伟大！壮丽！绝伦！火辣辣的棒，你只管说是我说的！您可否容许一个在下诺夫哥罗德差点不过十八的人，再向您致敬一回？」
+“是！是！库塔布特！”一阵横冲直撞的旋风——这位欢腾的莫斯科人从人群里杀出一条路，直冲到卡思伯特落座之处。他亢奋地端详了他片刻，随即迅疾俯身，不等卡思伯特架起防守，在他两颊上各亲了一口。“我亲爱的年轻人，我看过你赢法国公开赛（ze French Open）。伟大！伟大！壮丽！绝伦！火辣辣的棒，你只管说是我说的！您可否容许一个在下诺夫哥罗德差点不过十八的人，再向您致敬一回？”
 
 ===Original===
 And he kissed Cuthbert again. Then, brushing aside one or two intellectuals who were in the way, he dragged up a chair and sat down.
@@ -1516,25 +1505,25 @@ And he kissed Cuthbert again. Then, brushing aside one or two intellectuals who 
 “You are a great man!” he said.
 
 ===Chinese===
-「您是位伟人！」他说。
+“您是位伟人！”他说。
 
 ===Original===
 “Oh, no,” said Cuthbert modestly.
 
 ===Chinese===
-「哦，不敢。」卡思伯特谦逊地说。
+“哦，不敢。”卡思伯特谦逊地说。
 
 ===Original===
 “Yais! Great. Most! Very! The way you lay your approach-putts dead from anywhere!”
 
 ===Chinese===
-「是！伟大。最！非常！您从随便什么地方，都能把长推（approach-putt）停死在洞边的这一手！」
+“是！伟大。最！非常！您从随便什么地方，都能把长推（approach-putt）停死在洞边的这一手！”
 
 ===Original===
 “Oh, I don’t know.”
 
 ===Chinese===
-「哦，哪里。」
+“哦，哪里。”
 
 ===Original===
 Mr. Brusiloff drew his chair closer.
@@ -1546,7 +1535,7 @@ Mr. Brusiloff drew his chair closer.
 “Let me tell you one vairy funny story about putting. It was one day I play at Nijni-Novgorod with the pro against Lenin and Trotsky, and Trotsky had a two-inch putt for the hole. But, just as he addresses the ball, someone in the crowd he tries to assassinate Lenin with a rewolwer﻿—you know that is our great national sport, trying to assassinate Lenin with rewolwers﻿—and the bang puts Trotsky off his stroke and he goes five yards past the hole, and then Lenin, who is rather shaken, you understand, he misses again himself, and we win the hole and match and I clean up three hundred and ninety-six thousand roubles, or fifteen shillings in your money. Some gameovitch! And now let me tell you one other vairy funny story﻿—”
 
 ===Chinese===
-「让我给您讲一个关于推杆的、非常好笑的故事。有一天，我在下诺夫哥罗德同职业球员配对，对阵列宁和托洛茨基，托洛茨基有一记两英寸的推杆进洞。可正当他瞄球，人群里有人要用左轮枪（rewolwer）暗杀列宁——您知道，用左轮枪暗杀列宁，是我们伟大的全民运动——枪声一响，托洛茨基失了准头，球冲过洞口五码；接着列宁呢，他有点受惊，您理解，自己也打丢了；于是我们赢了那一洞和整场比赛，我净赚三十九万六千卢布，折成你们的钱，十五先令。多妙的球局维奇（Some gameovitch）！现在让我再给您讲另一个非常好笑的故事——」
+“让我给您讲一个关于推杆的、非常好笑的故事。有一天，我在下诺夫哥罗德同职业球员配对，对阵列宁和托洛茨基，托洛茨基有一记两英寸的推杆进洞。可正当他瞄球，人群里有人要用左轮枪（rewolwer）暗杀列宁——您知道，用左轮枪暗杀列宁，是我们伟大的全民运动——枪声一响，托洛茨基失了准头，球冲过洞口五码；接着列宁呢，他有点受惊，您理解，自己也打丢了；于是我们赢了那一洞和整场比赛，我净赚三十九万六千卢布，折成你们的钱，十五先令。多妙的球局维奇（Some gameovitch）！现在让我再给您讲另一个非常好笑的故事——”
 
 ===Original===
 Desultory conversation had begun in murmurs over the rest of the room, as the Wood Hills intellectuals politely endeavoured to conceal the fact that they realized that they were about as much out of it at this reunion of twin souls as cats at a dog-show. From time to time they started as Vladimir Brusiloff’s laugh boomed out. Perhaps it was a consolation to them to know that he was enjoying himself.
@@ -1570,19 +1559,19 @@ Half an hour later Vladimir and Cuthbert Banks rose.
 “Goot-a-bye, Mrs. Smet-thirst,” said the Celebrity. “Zank you for a most charming visit. My friend Cootaboot and me we go now to shoot a few holes. You will lend me clobs, friend Cootaboot?”
 
 ===Chinese===
-「古特-阿-拜（Goot-a-bye），斯米特-瑟斯特太太（Mrs. Smet-thirst）。」这位名人说。「多谢您（Zank you）这一场最迷人的款待。我的朋友库塔布特和我，现在要去打几个洞。你肯借我克洛布斯（clobs）吗，朋友库塔布特？」
+“古特-阿-拜（Goot-a-bye），斯米特-瑟斯特太太（Mrs. Smet-thirst）。”这位名人说。“多谢您（Zank you）这一场最迷人的款待。我的朋友库塔布特和我，现在要去打几个洞。你肯借我克洛布斯（clobs）吗，朋友库塔布特？”
 
 ===Original===
 “Any you want.”
 
 ===Chinese===
-「要哪根都行。」
+“要哪根都行。”
 
 ===Original===
 “The niblicksky is what I use most. Goot-a-bye, Mrs. Smet-thirst.”
 
 ===Chinese===
-「尼布利克斯基（niblicksky）是我用得最多的。古特-阿-拜，斯米特-瑟斯特太太。」
+“尼布利克斯基（niblicksky）是我用得最多的。古特-阿-拜，斯米特-瑟斯特太太。”
 
 ===Original===
 They were moving to the door, when Cuthbert felt a light touch on his arm. Adeline was looking up at him tenderly.
@@ -1594,7 +1583,7 @@ They were moving to the door, when Cuthbert felt a light touch on his arm. Adeli
 “May I come, too, and walk round with you?”
 
 ===Chinese===
-「我也可以一起去，陪你们走这一圈吗？」
+“我也可以一起去，陪你们走这一圈吗？”
 
 ===Original===
 Cuthbert’s bosom heaved.
@@ -1606,7 +1595,7 @@ Cuthbert’s bosom heaved.
 “Oh,” he said, with a tremor in his voice, “that you would walk round with me for life!”
 
 ===Chinese===
-「哦，」他说，嗓音里带着颤动，「但愿你能与我同行，走完人生这一整圈！」
+“哦，”他说，嗓音里带着颤动，“但愿你能与我同行，走完人生这一整圈！”
 
 ===Original===
 Her eyes met his.
@@ -1618,18 +1607,12 @@ Her eyes met his.
 “Perhaps,” she whispered, softly, “it could be arranged.”
 
 ===Chinese===
-「也许，」她柔声低语，「可以安排。」
-
----
-
+“也许，”她柔声低语，“可以安排。”
 ===Original===
 “And so,” (concluded the Oldest Member), “you see that golf can be of the greatest practical assistance to a man in Life’s struggle. Raymond Parsloe Devine, who was no player, had to move out of the neighbourhood immediately, and is now, I believe, writing scenarios out in California for the Flicker Film Company. Adeline is married to Cuthbert, and it was only his earnest pleading which prevented her from having their eldest son christened Abe Mitchell Ribbed-Faced Mashie Banks, for she is now as keen a devotee of the great game as her husband. Those who know them say that theirs is a union so devoted, so﻿—”
 
 ===Chinese===
-「于是，」（老会员作结道），「您瞧，高尔夫能在人生的奋斗中，给人帮上多大的实际忙。雷蒙德·帕斯洛·迪瓦恩既然不会打球，只好立刻搬出了这个社区；如今，我相信他正在加利福尼亚为弗利克电影公司（Flicker Film Company）写电影剧本。阿德琳嫁给了卡思伯特，全凭他苦口婆心的恳求，才拦住了她给他们的长子施洗，命名『艾伯·米切尔·棱面马希铁杆·班克斯』（Abe Mitchell Ribbed-Faced Mashie Banks）——因为她如今已是和她丈夫一样热忱的这项伟大赛事的信徒。认识他们的人都说，他们的结合是何等恩爱，何等——」
-
----
-
+“于是，”（老会员作结道），“您瞧，高尔夫能在人生的奋斗中，给人帮上多大的实际忙。雷蒙德·帕斯洛·迪瓦恩既然不会打球，只好立刻搬出了这个社区；如今，我相信他正在加利福尼亚为弗利克电影公司（Flicker Film Company）写电影剧本。阿德琳嫁给了卡思伯特，全凭他苦口婆心的恳求，才拦住了她给他们的长子施洗，命名‘艾伯·米切尔·棱面马希铁杆·班克斯’（Abe Mitchell Ribbed-Faced Mashie Banks）——因为她如今已是和她丈夫一样热忱的这项伟大赛事的信徒。认识他们的人都说，他们的结合是何等恩爱，何等——”
 ===Original===
 The Sage broke off abruptly, for the young man had rushed to the door and out into the passage. Through the open door he could hear him crying passionately to the waiter to bring back his clubs.
 
@@ -1648,10 +1631,7 @@ On a fine day in the spring, summer, or early autumn, there are few spots more d
 It is on this terrace that the Oldest Member sits, watching the younger generation knocking at the divot. His gaze wanders from Jimmy Fothergill’s two-hundred-and-twenty-yard drive down the hill to the silver drops that flash up in the sun, as young Freddie Woosley’s mashie-shot drops weakly into the waters of the lake. Returning, it rests upon Peter Willard, large and tall, and James Todd, small and slender, as they struggle up the fairway of the ninth.
 
 ===Chinese===
-老会员正是坐在这座平台上，望着年轻一代敲打草皮断片。他的目光先追着吉米·福瑟吉尔（Jimmy Fothergill）那记沿山坡打出去二百二十码的开球，又游移到小弗莱迪·伍斯利（Freddie Woosley）那记软弱无力的马希铁杆击球上——眼见它化作几点银色的水花，在阳光里闪了一闪，便沉入湖水。目光收回来，又落在彼得·威拉德（Peter Willard）与詹姆斯·托德（James Todd）身上——一个高大魁伟，一个瘦小精干——两人正沿着第九洞的球道苦苦往上挣扎。
-
----
-
+老会员正是坐在这座平台上，望着年轻一代敲打草皮断片。他的目光先追着吉米·福瑟吉尔（Jimmy Fothergill）那记沿山坡打出去二百二十码的开球，又游移到小弗雷迪·伍斯利（Freddie Woosley）那记软弱无力的马希铁杆击球上——眼见它化作几点银色的水花，在阳光里闪了一闪，便沉入湖水。目光收回来，又落在彼得·威拉德（Peter Willard）与詹姆斯·托德（James Todd）身上——一个高大魁伟，一个瘦小精干——两人正沿着第九洞的球道苦苦往上挣扎。
 ===Original===
 Love (says the Oldest Member) is an emotion which your true golfer should always treat with suspicion. Do not misunderstand me. I am not saying that love is a bad thing, only that it is an unknown quantity. I have known cases where marriage improved a man’s game, and other cases where it seemed to put him right off his stroke. There seems to be no fixed rule. But what I do say is that a golfer should be cautious. He should not be led away by the first pretty face. I will tell you a story that illustrates the point. It is the story of those two men who have just got on to the ninth green﻿—Peter Willard and James Todd.
 
@@ -1794,7 +1774,7 @@ It is not my purpose to weary you by a minute recital of the happenings of each 
 It so happened, as it sometimes will on these occasions, for Fate is a dramatist who gets his best effects with a small cast, that Peter Willard and James Todd were the only visible aspirants for the hand of Miss Forrester. Right at the beginning young Freddie Woosley had seemed attracted by the girl, and had called once or twice with flowers and chocolates, but Freddie’s affections never centred themselves on one object for more than a few days, and he had dropped out after the first week. From that time on it became clear to all of us that, if Grace Forrester intended to marry anyone in the place, it would be either James or Peter; and a good deal of interest was taken in the matter by the local sportsmen. So little was known of the form of the two men, neither having figured as principal in a love-affair before, that even money was the best you could get, and the market was sluggish. I think my own flutter of twelve golf balls, taken up by Percival Brown, was the most substantial of any of the wagers. I selected James as the winner. Why, I can hardly say, unless that he had an aunt who contributed occasional stories to the *Woman’s Sphere*. These things sometimes weigh with a girl. On the other hand, George Lucas, who had half-a-dozen of ginger-ale on Peter, based his calculations on the fact that James wore knickerbockers on the links, and that no girl could possibly love a man with calves like that. In short, you see, we really had nothing to go on.
 
 ===Chinese===
-事有凑巧——命运的剧作家向来惯用小班底出大戏——彼得·威拉德和詹姆斯·托德，是福雷斯特小姐芳心仅有的两位看得见的竞争者。起初，小弗莱迪·伍斯利似乎也被这位姑娘吸引，还带着鲜花和巧克力登门过一两回，但弗莱迪的感情从不在一个对象上停留超过几天，头一个礼拜一过，他便退出了竞争。自此，我们大家都看得分明：格雷丝·福雷斯特若有意嫁在此地，新郎官不是詹姆斯，便是彼得；本地的体育爱好者们遂对此事投以浓厚兴趣。两位当事人此前谁也没在情场上挂过头牌，行情全无资料可考，至多给出平赔，市场疲软已极。我那注十二只高尔夫球、由珀西瓦尔·布朗（Percival Brown）接下的彩头，想来是诸般赌注里最有分量的。我押詹姆斯得手。缘由难说，除非因为他有位姑妈，偶尔给《女性天地》（*Woman’s Sphere*）投投稿。这类事有时能在姑娘心里压上砝码。另一方面，乔治·卢卡斯（George Lucas）拿六瓶姜汁汽水押彼得，他的盘算依据是：詹姆斯在球场上穿灯笼裤，而没有一个姑娘可能爱上长着那样一对小腿肚的男人。总而言之，诸位看得出，我们实在没有任何凭据。
+事有凑巧——命运的剧作家向来惯用小班底出大戏——彼得·威拉德和詹姆斯·托德，是福雷斯特小姐芳心仅有的两位看得见的竞争者。起初，小弗雷迪·伍斯利似乎也被这位姑娘吸引，还带着鲜花和巧克力登门过一两回，但弗雷迪的感情从不在一个对象上停留超过几天，头一个礼拜一过，他便退出了竞争。自此，我们大家都看得分明：格雷丝·福雷斯特若有意嫁在此地，新郎官不是詹姆斯，便是彼得；本地的体育爱好者们遂对此事投以浓厚兴趣。两位当事人此前谁也没在情场上挂过头牌，行情全无资料可考，至多给出平赔，市场疲软已极。我那注十二只高尔夫球、由珀西瓦尔·布朗（Percival Brown）接下的彩头，想来是诸般赌注里最有分量的。我押詹姆斯得手。缘由难说，除非因为他有位姑妈，偶尔给《女性天地》（*Woman’s Sphere*）投投稿。这类事有时能在姑娘心里压上砝码。另一方面，乔治·卢卡斯（George Lucas）拿六瓶姜汁汽水押彼得，他的盘算依据是：詹姆斯在球场上穿灯笼裤，而没有一个姑娘可能爱上长着那样一对小腿肚的男人。总而言之，诸位看得出，我们实在没有任何凭据。
 
 ===Original===
 Nor had James and Peter. The girl seemed to like them both equally. They never saw her except in each other’s company. And it was not until one day when Grace Forrester was knitting a sweater that there seemed a chance of getting a clue to her hidden feelings.
@@ -1920,7 +1900,7 @@ The idea which now came to James was that he and Peter should settle their rival
 James was breakfasting next morning, preparatory to going round to disclose his plan to Peter, when Peter walked in, looking happier than he had done for days.
 
 ===Chinese===
-第二天早晨，詹姆斯正用早餐，预备饭后绕到彼得那里透露他的计划，彼得却走了进来，气色之多日来未有地愉快。
+第二天早晨，詹姆斯正用早餐，预备饭后绕到彼得那里透露他的计划，彼得却走了进来，气色是多日来未有的愉快。
 
 ===Original===
 “ ’Morning,” said James.
@@ -2089,9 +2069,6 @@ They shook hands without more words. And presently Peter walked out, and James, 
 
 ===Chinese===
 两人握手，别无他言。随后彼得出门走了，詹姆斯回头心虚地望了一眼，从书架上取下桑迪·麦克宾的皇皇巨著，开始研读那帧短切击的分解照片：麦克宾先生自 A 点起杆，循虚线 B–C 而进，直抵 D 点，与此同时，头部始终僵钉在画着叉号的位置上。他略感心虚地觉得，自己已抢了朋友的先手，这场比赛差不多算是打完了。
-
----
-
 ===Original===
 I cannot recall a lovelier summer day than that on which the great Todd-Willard eighteen-hole match took place. It had rained during the night, and now the sun shone down from a clear blue sky on to turf that glistened more greenly than the young grass of early spring. Butterflies flitted to and fro; birds sang merrily. In short, all Nature smiled. And it is to be doubted if Nature ever had a better excuse for smiling﻿—or even laughing outright; for matches like that between James Todd and Peter Willard do not occur every day.
 
@@ -2156,7 +2133,7 @@ The third hole is another bogey four, up the hill and past the tree that serves 
 It was now that the rigid rules governing this contest began to take their toll. Had they been playing an ordinary friendly round, each would have teed up on some convenient hillock and probably been past the tree with their second, for James would, in ordinary circumstances, have taken his drive back and regarded the strokes he had made as a little preliminary practice to get him into midseason form. But today it was war to the niblick, and neither man asked nor expected quarter. Peter’s seventh shot dislodged the stone, leaving him a clear field, and James, with his eleventh, extricated himself from the furrow. Fifty feet from the tree James was eighteen, Peter twelve; but then the latter, as every golfer does at times, suddenly went right off his game. He hit the tree four times, then hooked into the sand-bunkers to the left of the hole. James, who had been playing a game that was steady without being brilliant, was on the green in twenty-six, Peter taking twenty-seven. Poor putting lost James the hole. Peter was down in thirty-three, but the pace was too hot for James. He missed a two-foot putt for the half, and they went to the fourth tee all square.
 
 ===Chinese===
-至此，主宰这场比赛的铁面规则开始索取买路钱了。倘是寻常的友谊之局，两人都会在哪个方便的土丘上重新架球，第二杆多半便过了树；因为按常情，詹姆斯原可以把开球拉回来重打，把先前那几杆视为找回赛季状态的小小预习。可今天是一场“打到尼布利克见血”的恶战（war to the niblick），谁也不乞饶，也不指望饶。彼得第七杆搬开了那块石头，眼前豁然开朗；詹姆斯第十一杆方才从犁沟里脱身。离树五十英尺时，詹姆斯十八杆，彼得十二杆；可随后彼得——正如每个高尔夫球手时不时会遇到的那样——忽然球技全失。他连敲了树四杆，接着一记左曲，进了个洞左的沙坑。詹姆斯打的是一场平稳而不出彩的球，第二十六杆上果岭，彼得第二十七杆。糟糕的推杆叫詹姆斯丢了这个洞。彼得三十三杆完成，而这样的火力对詹姆斯未免太烫：两英尺的平洞推杆失手，两人以平局走向第四发球台。
+至此，主宰这场比赛的铁面规则开始索取买路钱了。倘是寻常的友谊之局，两人都会在哪个方便的土丘上重新架球，第二杆多半便过了树；因为按常情，詹姆斯原可以把开球拉回来重打，把先前那几杆视为找回赛季状态的小小预习。可今天是一场“打到尼布利克见血”的恶战（war to the niblick），谁也不乞饶，也不指望饶。彼得第七杆搬开了那块石头，眼前豁然开朗；詹姆斯第十一杆方才从犁沟里脱身。离树五十英尺时，詹姆斯十八杆，彼得十二杆；可随后彼得——正如每个高尔夫球手时不时会遇到的那样——忽然球技全失。他连敲了树四杆，接着一记左曲，进了洞左的沙坑。詹姆斯打的是一场平稳而不出彩的球，第二十六杆上果岭，彼得第二十七杆。糟糕的推杆叫詹姆斯丢了这个洞。彼得三十三杆完成，而这样的火力对詹姆斯未免太烫：两英尺的平洞推杆失手，两人以平局走向第四发球台。
 
 ===Original===
 The fourth hole follows the curve of the road, on the other side of which are picturesque woods. It presents no difficulties to the expert, but it has pitfalls for the novice. The dashing player stands for a slice, while the more cautious are satisfied if they can clear the bunker that spans the fairway and lay their ball well out to the left, whence an iron shot will take them to the green. Peter and James combined the two policies. Peter aimed to the left and got a slice, and James, also aiming to the left, topped into the bunker. Peter, realizing from experience the futility of searching for his ball in the woods, drove a second, which also disappeared into the jungle, as did his third. By the time he had joined James in the bunker he had played his sixth.
@@ -2205,9 +2182,6 @@ I regret to say that James was lying. His mashie was in excellent repair, and he
 
 ===Chinese===
 我很遗憾地说，詹姆斯撒了谎。他的马希铁杆完好无损，球包里还足足剩着一打球——他素来谨慎，出门必带十八只。不！他那番话纯属托辞。他是想去自己的更衣柜那里，同桑迪·麦克宾的《如何凭研读照片在首个赛季成为平标准杆球手》偷得几分钟。他确信，把麦克宾先生那帧开球照片再瞄上一眼，这门功夫便归他掌握了，比赛也就赢定了。在这一点上，我以为他未免乐观了些。桑迪·麦克宾教学法的难处在于：他谆谆告诫，球必须正对球员后颈正中央的那一点连成一线；而詹姆斯迄今力求同时盯住球与自己的后颈，尚未取得任何令人满意的成果。
-
----
-
 ===Original===
 It seemed to James, when he joined Peter on the tenth tee, that the latter’s manner was strange. He was pale. There was a curious look in his eye.
 
@@ -2441,9 +2415,6 @@ He spoke cheerily, but, when the other had turned to go, he stood looking after 
 
 ===Chinese===
 他话说得爽朗，可等对方转身走去，他却立在原地，若有所思地望着那背影。然后，他沉沉地叹了一声。
-
----
-
 ===Original===
 James approached Miss Forrester with a beating heart. She made a charming picture as she stood there in the sunlight, one hand on her hip, the other swaying a tennis racket.
 
@@ -2544,7 +2515,7 @@ James was astonished.
 “You don’t understand. I mean I did it in one better than even the finest player is supposed to do it. It’s a mashie-shot, you know. You mustn’t play too light, or you fall in the lake; and you mustn’t play it too hard, or you go past the hole into the woods. It requires the nicest delicacy and judgment, such as I gave it. You might have to wait a year before seeing anyone do it in two again. I doubt if the ‘pro’ often does it in two. Now, directly we came to this hole today, I made up my mind that there was going to be no mistake. The great secret of any shot at golf is ease, elegance, and the ability to relax. The majority of men, you will find, think it important that their address should be good.”
 
 ===Chinese===
-“你没听懂。我的意思是，我用的杆数，比最顶尖的球手理应使用的还少一杆。那是记马希铁杆击球，你知道。打轻了不行，要落进湖里；打重了也不行，要冲过洞口钻进树林。它要求最精细的分寸与判断，譬如我方才那一记。再想看人两杆打完这洞，你怕要等上一年。我看“职业球员”也未必常能两杆过。今天一到这洞跟前，我便打定了主意：绝不容有半点差池。高尔夫一切击球的最大诀窍，在于从容、优雅，以及放松的能力。你会发现，大多数男人都认为，自己的 address（击球准备姿势）讲究一点很要紧。”
+“你没听懂。我的意思是，我用的杆数，比最顶尖的球手理应使用的还少一杆。那是记马希铁杆击球，你知道。打轻了不行，要落进湖里；打重了也不行，要冲过洞口钻进树林。它要求最精细的分寸与判断，譬如我方才那一记。再想看人两杆打完这洞，你怕要等上一年。我看‘职业球员’也未必常能两杆过。今天一到这洞跟前，我便打定了主意：绝不容有半点差池。高尔夫一切击球的最大诀窍，在于从容、优雅，以及放松的能力。你会发现，大多数男人都认为，自己的击球准备姿势（address）讲究一点很要紧。”
 
 ===Original===
 “How snobbish! What does it matter where a man lives?”
@@ -2605,9 +2576,6 @@ There was a tense silence. The listening world stood still. Then, without a word
 
 ===Chinese===
 一阵紧绷的沉默。侧耳倾听的整个世界都停摆了。然后，詹姆斯·托德一言不发，转身踉跄而去。
-
----
-
 ===Original===
 Peter was working moodily in the twelfth bunker when his friend arrived. He looked up with a start. Then, seeing that the other was alone, he came forward hesitatingly.
 
@@ -2775,9 +2743,6 @@ Silently the two men clasped hands. James Todd and Peter Willard were themselves
 
 ===Chinese===
 两人默默地执手相握。詹姆斯·托德与彼得·威拉德，又恢复了本来面目。
-
----
-
 ===Original===
 And so (said the Oldest Member) we come back to our original starting-point﻿—to wit, that, while there is nothing to be said definitely against love, your golfer should be extremely careful how he indulges in it. It may improve his game or it may not. But, if he finds that there is any danger that it may not﻿—if the object of his affections is not the kind of girl who will listen to him with cheerful sympathy through the long evenings, while he tells her, illustrating stance and grip and swing with the kitchen poker, each detail of the day’s round﻿—then, I say unhesitatingly, he had better leave it alone. Love has had a lot of press-agenting from the oldest times; but there are higher, nobler things than love. A woman is only a woman, but a hefty drive is a slosh.
 
@@ -2887,9 +2852,6 @@ I saw the girl’s eyes flash, and there came into her face that peculiar set ex
 
 ===Chinese===
 我看见姑娘的眼睛寒光一闪，她脸上掠过那种已婚男人都认得的、独特的僵硬神情。转瞬即逝，但它给我的思索素材，足够我从她家门口一路想到自家门口，再想进夜的静更深处。我是喜欢莫蒂默·斯特吉斯的，而我能像一次收费两基尼的看手相先生端详他的手掌那样，清清楚楚看见前面的祸事。世上还有跟莫蒂默翻译的那句斯瓦希里谚语一样明智的谚语，其中顶明智的一条，是那句古怪的东伦敦老话——它在一代代街头果贩中间口耳相传，午夜时分在卖海螺佬的棚子里被压低嗓门念叨——“千万别把你家娘们儿介绍给兄弟。”这七个词里，装着千古的智慧。我把未来看得一清二楚。莫蒂默先用朋友浪漫生涯的故事烧旺了贝蒂的想象，末了又添一把火，把他宣传成仇女之人——此后除了那件事，还能有什么别的结局？他简直不如当场就把戒指要回去。我为莫蒂默心都揉碎了。
-
----
-
 ===Original===
 I happened to call at his house on the second evening of the explorer’s visit, and already the mischief had been done.
 
@@ -2985,9 +2947,6 @@ I could bear no more. I am a tenderhearted man, and I made some excuse and got a
 
 ===Chinese===
 我再也听不下去了。我是个心软的人，便寻了个由头脱身走了。从姑娘脸上的神情看，要不了几天，她就会把一颗心交到这位浪漫的新客手里。
-
----
-
 ===Original===
 As a matter of fact, it was on the following afternoon that she called on me and told me that the worst had happened. I had known her from a child, you understand, and she always confided her troubles to me.
 
@@ -3341,9 +3300,6 @@ She was silent for a moment, and her glance fell on the carpet. That, however, d
 
 ===Chinese===
 “回见，”我答道，“明天六点半我同莫蒂默碰头。八点前后，你就在府上候着我们吧。”
-
----
-
 ===Original===
 Mortimer was punctual at the tryst next morning. When I reached the tenth tee he was already there. We exchanged a brief greeting and I handed him a driver, outlined the essentials of grip and swing, and bade him go to it.
 
@@ -3414,19 +3370,19 @@ He seemed reassured, and began to address the ball. Then he paused again.
 “Isn’t there something you say before you start?” he asked. “ ‘Five,’ or something?”
 
 ===Chinese===
-“开打之前，是不是得喊一声什么？”他问。“‘Five（五）’，还是怎么的？”
+“开打之前，是不是得喊一声什么？”他问。“‘五（Five）’，还是怎么的？”
 
 ===Original===
 “You may say ‘Fore!’ if it makes you feel any easier. But it isn’t necessary.”
 
 ===Chinese===
-“你要是喊一声‘Fore!（看球）’心里能踏实些，倒也不妨喊。不过并无必要。”
+“你要是喊一声‘看球！（Fore!）’心里能踏实些，倒也不妨喊。不过并无必要。”
 
 ===Original===
 “If I am going to learn this silly game,” said Mortimer, firmly, “I am going to learn it *right*. Fore!”
 
 ===Chinese===
-“我既然要学这个傻游戏，”莫蒂默斩钉截铁地说，“就非把它学*到位*不可。Fore！”
+“我既然要学这个傻游戏，”莫蒂默斩钉截铁地说，“就非把它学*到位*不可。看球！（Fore!）”
 
 ===Original===
 I watched him curiously. I never put a club into the hand of a beginner without something of the feeling of the sculptor who surveys a mass of shapeless clay. I experience the emotions of a creator. Here, I say to myself, is a semi-sentient being into whose soulless carcass I am breathing life. A moment before, he was, though technically living, a mere clod. A moment hence he will be a golfer.
@@ -3673,9 +3629,6 @@ He broke off and fell into a reverie.
 
 ===Chinese===
 他收住话头，坠入了遐想。
-
----
-
 ===Original===
 From this point onward Mortimer Sturgis proved the truth of what I said to you about the perils of taking up golf at an advanced age. A lifetime of observing my fellow-creatures has convinced me that Nature intended us all to be golfers. In every human being the germ of golf is implanted at birth, and suppression causes it to grow and grow till﻿—it may be at forty, fifty, sixty﻿—it suddenly bursts its bonds and sweeps over the victim like a tidal wave. The wise man, who begins to play in childhood, is enabled to let the poison exude gradually from his system, with no harmful results. But a man like Mortimer Sturgis, with thirty-eight golfless years behind him, is swept off his feet. He is carried away. He loses all sense of proportion. He is like the fly that happens to be sitting on the wall of the dam just when the crack comes.
 
@@ -3699,9 +3652,6 @@ His golf library kept pace with his collection of clubs. He bought all the stand
 
 ===Chinese===
 他的高尔夫书库同球杆收藏齐头并进。经典著作他买了个遍，高尔夫报刊他订了个全；后来他在一本杂志上读到一小段，说前业余冠军哈钦斯先生（Mr. Hutchings）年过四十方才起步，而他那场决赛的对手 S. H. 弗莱先生（Mr. S. H. Fry）三十五岁以前连球杆都没摸过——他当即把这段话誊上上等羊皮纸，配上镜框，挂在剃须镜旁边。
-
----
-
 ===Original===
 And Betty, meanwhile? She, poor child, stared down the years into a bleak future, in which she saw herself parted forever from the man she loved, and the golf-widow of another for whom﻿—even when he won a medal for lowest net at a weekly handicap with a score of a hundred and three minus twenty-four﻿—she could feel nothing warmer than respect. Those were dreary days for Betty. We three﻿—she and I and Eddie Denton﻿—often talked over Mortimer’s strange obsession. Denton said that, except that Mortimer had not come out in pink spots, his symptoms were almost identical with those of the dreaded *mongo-mongo*, the scourge of the West African hinterland. Poor Denton! He had already booked his passage for Africa, and spent hours looking in the atlas for good deserts.
 
@@ -3923,9 +3873,6 @@ Betty Weston drew herself up. Her face was hard.
 
 ===Chinese===
 “戒指还你！”她说罢，一阵风似的卷出了房间。
-
----
-
 ===Original===
 For a moment after she had gone Mortimer remained very still, looking at the glistening circle in his hand. I stole across the room and patted his shoulder.
 
@@ -4008,10 +3955,7 @@ There was a silence.
 “And yet﻿—” he said, at last, in a low voice. He paused. An odd, bright look had come into his eyes. He seemed suddenly to be himself again, the old, happy Mortimer Sturgis I had known so well. “And yet,” he said, “who knows? Perhaps it is all for the best. They might all have turned out tennis-players!” He raised his niblick again, his face aglow. “Playing thirteen!” he said. “I think the game here would be to chip out through the door and work round the clubhouse to the green, don’t you?”
 
 ===Chinese===
-“可是——”他终于低声开了口。他顿了顿。眼里透出一种异样的亮光。他似乎霎时恢复了本色，又成了那个我熟得不能再熟的、快活的莫蒂默·斯特吉斯。“可是，”他说，“谁知道呢？没准儿这样再好不过。他们兴许一个个全长成了网球选手呢！”他重新举起尼布利克，容光焕发。“打第十三杆喽！”他说。“我琢磨这儿最聪明的打法，是切出门去，绕过会馆奔果岭，你说呢？”
-
----
-
+“可是——”他终于低声开了口。他顿了顿。眼里透出一种异样的亮光。他似乎霎时恢复了本色，又成了那个我熟得不能再熟的、快活的莫蒂默·斯特吉斯。“可是，”他说，“谁知道呢？没准儿这样再好不过。他们兴许一个个全长成了网球选手呢！”他重新举起尼布利克，容光焕发。“打第十三杆喽！”他说。“我琢磨这儿最聪明的打法，是切出门去，绕过会所奔果岭，你说呢？”
 ===Original===
 Little remains to be told. Betty and Eddie have been happily married for years. Mortimer’s handicap is now down to eighteen, and he is improving all the time. He was not present at the wedding, being unavoidably detained by a medal tournament; but, if you turn up the files and look at the list of presents, which were both numerous and costly, you will see﻿—somewhere in the middle of the column, the words:
 
@@ -4093,9 +4037,6 @@ He rang for a waiter and ordered a hot drink. The Oldest Member gave a gracious 
 
 ===Chinese===
 “您有先开球权，”青年说。“请开讲吧！”
-
----
-
 ===Original===
 Some people (began the Oldest Member) considered that Mortimer Sturgis was too wrapped up in golf, and blamed him for it. I could never see eye to eye with them. In the days of King Arthur nobody thought the worse of a young knight if he suspended all his social and business engagements in favour of a search for the Holy Grail. In the Middle Ages a man could devote his whole life to the Crusades, and the public fawned upon him. Why, then, blame the man of today for a zealous attention to the modern equivalent, the Quest of Scratch! Mortimer Sturgis never became a scratch player, but he did eventually get his handicap down to nine, and I honour him for it.
 
@@ -4119,9 +4060,6 @@ Mortimer Sturgis, as you know, had been engaged before, but Betty Weston had nev
 
 ===Chinese===
 如你所知，莫蒂默·斯特吉斯从前订过婚，可单是望见这位姑娘一眼便在他胸中掀起的万丈情潮，却是当年的贝蒂·韦斯顿（Betty Weston）从未激发过的。他后来告诉我，光是看她把汤匙一勺勺“推进洞”去，他心里便涌起一种感受——就像你的开球撞上乱草丛深处的一块岩石，又弹回球道正中时你体会到的那种。倘若说高尔夫来到莫蒂默·斯特吉斯的生命中已经够迟，爱情来得还要更迟；而正像中年袭击他的高尔夫算是相当可观的高尔夫，这份爱情也可谓分量十足的爱情。莫蒂默神思恍惚地吃完了晚餐——在某些酒店，这是用晚餐的上上之法——随后便满店搜寻肯替他引见的人。他终究找到了一位，于是会面便达成了。
-
----
-
 ===Original===
 She was a small and rather fragile-looking girl, with big blue eyes and a cloud of golden hair. She had a sweet expression, and her left wrist was in a sling. She looked up at Mortimer as if she had at last found something that amounted to something. I am inclined to think it was a case of love at first sight on both sides.
 
@@ -4235,9 +4173,6 @@ The name will, of course, be familiar to you. In the early rounds of the Ladies�
 
 ===Chinese===
 “乖乖！”莫蒂默叹服道。
-
----
-
 ===Original===
 Their friendship ripened rapidly, as friendships do in the South of France. In that favoured clime, you find the girl and Nature does the rest. On the second morning of their acquaintance Mortimer invited her to walk round the links with him and watch him play. He did it a little diffidently, for his golf was not of the calibre that would be likely to extort admiration from a champion. On the other hand, one should never let slip the opportunity of acquiring wrinkles on the game, and he thought that Miss Somerset, if she watched one or two of his shots, might tell him just what he ought to do. And sure enough, the opening arrived on the fourth hole, where Mortimer, after a drive which surprised even himself, found his ball in a nasty cuppy lie.
 
@@ -4411,9 +4346,6 @@ She fell into his arms.
 
 ===Chinese===
 “让我扶你进去，亲爱的，”莫蒂默说，“我先把你安置在舒服的椅子里，端上一杯好咖啡，然后我想我真得再出来走走，好好想想这一切是多么完美。”
-
----
-
 ===Original===
 They were married a few weeks later, very quietly, in the little village church of Saint Brule. The secretary of the local golf club acted as best man for Mortimer, and a girl from the hotel was the only bridesmaid. The whole business was rather a disappointment to Mortimer, who had planned out a somewhat florid ceremony at St. George’s, Hanover Square, with the Vicar of Tooting (a scratch player excellent at short approach shots) officiating, and “The Voice That Breathed O’er St. Andrews” boomed from the organ. He had even had the idea of copying the military wedding and escorting his bride out of the church under an arch of crossed cleeks. But she would have none of this pomp. She insisted on a quiet wedding, and for the honeymoon trip preferred a tour through Italy. Mortimer, who had wanted to go to Scotland to visit the birthplace of James Braid, yielded amiably, for he loved her dearly. But he did not think much of Italy. In Rome, the great monuments of the past left him cold. Of the Temple of Vespasian, all he thought was that it would be a devil of a place to be bunkered behind. The Colosseum aroused a faint spark of interest in him, as he speculated whether Abe Mitchell would use a full brassey to carry it. In Florence, the view over the Tuscan Hills from the Torre Rosa, Fiesole, over which his bride waxed enthusiastic, seemed to him merely a nasty bit of rough which would take a deal of getting out of.
 
@@ -4425,9 +4357,6 @@ And so, in the fullness of time, they came home to Mortimer’s cosy little hous
 
 ===Chinese===
 就这样，时候一到，他们回到了莫蒂默那栋紧邻球场的舒适小宅。
-
----
-
 ===Original===
 Mortimer was so busy polishing his ninety-four clubs on the evening of their arrival that he failed to notice that his wife was preoccupied. A less busy man would have perceived at a glance that she was distinctly nervous. She started at sudden noises, and once, when he tried the newest of his mashie-niblicks and broke one of the drawing-room windows, she screamed sharply. In short her manner was strange, and, if Edgar Allen Poe had put her into “The Fall of the House of Usher,” she would have fitted it like the paper on the wall. She had the air of one waiting tensely for the approach of some imminent doom. Mortimer, humming gaily to himself as he sandpapered the blade of his twenty-second putter, observed none of this. He was thinking of the morrow’s play.
 
@@ -4750,10 +4679,7 @@ It was a pathetic, a tragic letter, the letter of a woman endeavouring to expres
 Mortimer sank into a chair, and stared blankly before him. She had scratched the match.
 
 ===Chinese===
-莫蒂默跌坐进椅子里，茫然瞪着前方。她把这局 match（比赛／婚事）取消了。
-
----
-
+莫蒂默跌坐进椅子里，茫然瞪着前方。她把这桩婚事／比赛（match）取消了。
 ===Original===
 I am not a married man myself, so have had no experience of how it feels to have one’s wife whizz off silently into the unknown; but I should imagine that it must be something like taking a full swing with a brassey and missing the ball. Something, I take it, of the same sense of mingled shock, chagrin, and the feeling that nobody loves one, which attacks a man in such circumstances, must come to the bereaved husband. And one can readily understand how terribly the incident must have shaken Mortimer Sturgis. I was away at the time, but I am told by those who saw him that his game went all to pieces.
 
@@ -4783,9 +4709,6 @@ It was Christmas Eve.
 
 ===Chinese===
 那是圣诞前夜。
-
----
-
 ===Original===
 The young man shifted uneasily on his seat. His face was long and sombre.
 
@@ -4845,9 +4768,6 @@ The Sage resumed.
 
 ===Chinese===
 智者接着讲。
-
----
-
 ===Original===
 It was Christmas Eve. All day the snow had been falling, and now it lay thick and deep over the countryside. Mortimer Sturgis, his frugal dinner concluded﻿—what with losing his wife and not being able to get any golf, he had little appetite these days﻿—was sitting in his drawing-room, moodily polishing the blade of his jigger. Soon wearying of this once congenial task, he laid down the club and went to the front door to see if there was any chance of a thaw. But no. It was freezing. The snow, as he tested it with his shoe, crackled crisply. The sky above was black and full of cold stars. It seemed to Mortimer that the sooner he packed up and went to the South of France, the better. He was just about to close the door, when suddenly he thought he heard his own name called.
 
@@ -4883,9 +4803,6 @@ The next moment he was racing down the snow-covered path. And then his heart sto
 
 ===Chinese===
 下一刻，他已沿着积雪的小径飞奔而下。随即他的心停跳了。大门里侧的地面上，那团黑乎乎的东西是什么？他朝它扑去。他用手在它上面摸索。是个人。他哆嗦着划了根火柴。灭了。又划一根。也灭了。第三根燃起了稳定的火苗；他俯身望去，躺在那里的，正是他的妻子，冰凉，僵直。她双眼闭着，脸上还留着他记忆犹新的那抹淡淡甜笑。
-
----
-
 ===Original===
 The young man rose with a set face. He reached for his golf bag.
 
@@ -4927,9 +4844,6 @@ The young man rose with a set face. He reached for his golf bag.
 
 ===Chinese===
 “斯特吉斯太太之所以僵直，是因为时值佳节，火车班次稀烂，她只好从枢纽站一路走回来，足足八英里。坐好，容我继续讲。”
-
----
-
 ===Original===
 Tenderly, reverently Mortimer Sturgis picked her up and began to bear her into the house. Halfway there, his foot slipped on a piece of ice and he fell heavily, barking his shin and shooting his lovely burden out on to the snow.
 
@@ -5084,7 +4998,7 @@ For a moment her face showed rapture that made it almost angelic. She uttered a 
 The jigger which he had been polishing lay on a chair close by. She took it up. From the bowl of golf balls on the mantelpiece she selected a brand new one. She placed it on the carpet. She addressed it. Then, with a merry cry of “Fore!” she drove it hard and straight through the glass of the china-cupboard.
 
 ===Chinese===
-他方才擦拭的那支吉格铁杆就搁在近旁的椅子上。她把它拿起来。她从壁炉台上那钵高尔夫球里挑出一颗崭新的。她把球放在地毯上。她俯身瞄球。随后，随着一声欢快的“Fore!（看球！）”，她一杆又猛又直，把球打穿了瓷器柜的玻璃。
+他方才擦拭的那支吉格铁杆就搁在近旁的椅子上。她把它拿起来。她从壁炉台上那钵高尔夫球里挑出一颗崭新的。她把球放在地毯上。她俯身瞄球。随后，随着一声欢快的“看球！（Fore!）”，她一杆又猛又直，把球打穿了瓷器柜的玻璃。
 
 ===Original===
 “Good God!” cried Mortimer, astounded. It had been a bird of a shot.
@@ -5178,28 +5092,13 @@ He recited the lines softly:
 
 ===Chinese===
 > 我的新娘，
- 
-
- 我的妻，我的生命。啊，我们将同走这林克斯，
- 
-
- 在一切高贵的修习中共轭偕行，
- 
-
- 就这样穿过球场之外那一个个幽暗的沙坑，
- 
-
- 那无人识得的地方。真的，我爱你：来吧，
- 
-
- 把你自己交付于我：我们的差点本为一体；
- 
-
- 成全我的丈夫气概，也成全你自己；
- 
-
- 把你甜美的手放进我手中，信赖我。
-
+> 我的妻，我的生命。啊，我们将同走这林克斯，
+> 在一切高贵的修习中共轭偕行，
+> 就这样穿过球场之外那一个个幽暗的沙坑，
+> 那无人识得的地方。真的，我爱你：来吧，
+> 把你自己交付于我：我们的差点本为一体；
+> 成全我的丈夫气概，也成全你自己；
+> 把你甜美的手放进我手中，信赖我。
 ===Original===
 She laid her hands in his.
 
@@ -5279,14 +5178,11 @@ The Oldest Member sighed.
 
 ===Chinese===
 “他的病例，”智者（the Sage）说，“是我平生所知的高尔夫多话症中唯一一例得到根治的。你要是有兴致听听——？”
-
----
-
 ===Original===
 George Mackintosh (said the Oldest Member), when I first knew him, was one of the most admirable young fellows I have ever met. A handsome, well-set-up man, with no vices except a tendency to use the mashie for shots which should have been made with the light iron. And as for his positive virtues, they were too numerous to mention. He never swayed his body, moved his head, or pressed. He was always ready to utter a tactful grunt when his opponent foozled. And when he himself achieved a glaring fluke, his self-reproachful click of the tongue was music to his adversary’s bruised soul. But of all his virtues the one that most endeared him to me and to all thinking men was the fact that, from the start of a round to the finish, he never spoke a word except when absolutely compelled to do so by the exigencies of the game. And it was this man who subsequently, for a black period which lives in the memory of all his contemporaries, was known as Gabby George and became a shade less popular than the germ of Spanish Influenza. Truly, *corruptio optimi pessima!*
 
 ===Chinese===
-乔治·麦金托什（老会员开讲道），我初识他时，是我平生所见最可钦佩的青年之一。一表人才，身姿挺拔，全无恶习——只有一点，凡本该用轻铁杆打的球，他总爱动用马希铁杆。至于他的正面美德，更是多到不胜枚举。他从不摇晃身体，不乱动脑袋，也不发力过猛。对手打砸时，他总能及时发出一声得体的咕哝。而他自己打出明晃晃的侥幸球时，那一声自责的咂舌，在对手受创的心灵听来不啻仙乐。而在他全部美德之中，最令我以及一切有识之士倾心的一条是：从一轮开球到收杆，除非情势所迫，他绝不多吐一个字。而正是这个人，后来在一段令全体同代人记忆犹存的黑暗岁月里，得了个诨名“多嘴乔治”（Gabby George），人缘竟比西班牙流感的病菌还低上一线。诚哉，*corruptio optimi pessima*（至善者的败坏最为可怕）！
+乔治·麦金托什（老会员开讲道），我初识他时，是我平生所见最可钦佩的青年之一。一表人才，身姿挺拔，全无恶习——只有一点，凡本该用轻铁杆打的球，他总爱动用马希铁杆。至于他的正面美德，更是多到不胜枚举。他从不摇晃身体，不乱动脑袋，也不发力过猛。对手打砸时，他总能及时发出一声得体的咕哝。而他自己打出明晃晃的侥幸球时，那一声自责的咂舌，在对手受创的心灵听来不啻仙乐。而在他全部美德之中，最令我以及一切有识之士倾心的一条是：从一轮开球到收杆，除非情势所迫，他绝不多吐一个字。而正是这个人，后来在一段令全体同代人记忆犹存的黑暗岁月里，得了个诨名“多嘴乔治”（Gabby George），人缘竟比西班牙流感的病菌还低上一线。诚哉，至善者的败坏最为可怕（*corruptio optimi pessima*）！
 
 ===Original===
 One of the things that sadden a man as he grows older and reviews his life is the reflection that his most devastating deeds were generally the ones which he did with the best motives. The thought is disheartening. I can honestly say that, when George Mackintosh came to me and told me his troubles, my sole desire was to ameliorate his lot. That I might be starting on the downward path a man whom I liked and respected never once occurred to me.
@@ -5629,9 +5525,6 @@ Those were his words. A man who had once done the lake-hole in one. A man whom t
 
 ===Chinese===
 这便是他说的原话。说这话的，是一个曾在湖洞（lake-hole）一杆进洞的人。一个被委员会栽培着去冲击业余锦标赛的人。我并非弱不禁风之辈，但我承认，这些话让我脊背上蹿过一股寒颤。
-
----
-
 ===Original===
 George Mackintosh did not, I am glad to say, carry out his mad project to the letter. He did not altogether sever himself from golf. He was still to be seen occasionally on the links. But now﻿—and I know of nothing more tragic that can befall a man﻿—he found himself gradually shunned, he who in the days of his sanity had been besieged with more offers of games than he could manage to accept. Men simply would not stand his incessant flow of talk. One by one they dropped off, until the only person he could find to go round with him was old Major Moseby, whose hearing completely petered out as long ago as the year ’98. And, of course, Celia Tennant would play with him occasionally; but it seemed to me that even she, greatly as no doubt she loved him, was beginning to crack under the strain.
 
@@ -5642,7 +5535,7 @@ George Mackintosh did not, I am glad to say, carry out his mad project to the le
 So surely had I read the pallor of her face and the wild look of dumb agony in her eyes that I was not surprised when, as I sat one morning in my garden reading *Ray on Taking Turf*, my man announced her name. I had been half expecting her to come to me for advice and consolation, for I had known her ever since she was a child. It was I who had given her her first driver and taught her infant lips to lisp “Fore!” It is not easy to lisp the word “Fore!” but I had taught her to do it, and this constituted a bond between us which had been strengthened rather than weakened by the passage of time.
 
 ===Chinese===
-她脸上的苍白、她眼中那无言苦楚的狂乱神色，我读得那样确凿，以致一天早晨我坐在花园里读《雷论取草皮》（*Ray on Taking Turf*）、仆人来报她名字的时候，我并不意外。我早半猜着她会上我这儿讨主意、寻安慰，因为她自孩提时代起我就认识。她人生的第一支开球木杆是我给的，她婴孩的嘴唇第一次咿出“Fore!（看球）”也是我教的。“Fore!”这个词要咿出婴语腔可不容易，但我教会了她，这便在我们之间结成了一条纽带，而且岁月流转，此纽带有增无减。
+她脸上的苍白、她眼中那无言苦楚的狂乱神色，我读得那样确凿，以致一天早晨我坐在花园里读《雷论取草皮》（*Ray on Taking Turf*）、仆人来报她名字的时候，我并不意外。我早半猜着她会上我这儿讨主意、寻安慰，因为她自孩提时代起我就认识。她人生的第一支开球木杆是我给的，她婴孩的嘴唇第一次咿出“看球！（Fore!）”也是我教的。“看球！（Fore!）”这个词要咿出婴语腔可不容易，但我教会了她，这便在我们之间结成了一条纽带，而且岁月流转，此纽带有增无减。
 
 ===Original===
 She sat down on the grass beside my chair, and looked up at my face in silent pain. We had known each other so long that I know that it was not my face that pained her, but rather some unspoken malaise of the soul. I waited for her to speak, and suddenly she burst out impetuously as though she could hold back her sorrow no longer.
@@ -5787,9 +5680,6 @@ I patted her hand again.
 
 ===Chinese===
 “我明白，”我温言道。“我明白。”
-
----
-
 ===Original===
 The steady drone of a baritone voice as I alighted from my car and approached the first tee told me that George had not forgotten the tryst. He was sitting on the stone seat under the chestnut-tree, speaking a few well-chosen words on the Labour Movement.
 
@@ -6341,9 +6231,6 @@ I said nothing, but I clasped his hand; and then, taking my clubs, I retired. Wh
 
 ===Chinese===
 我什么也没说，只紧紧握了握他的手；然后提起球杆，退了出来。回头望时，她仍在他怀里。我把他们留在那儿，双双留在大寂静里。
-
----
-
 ===Original===
 And so (concluded the Oldest Member) you see that a cure is possible, though it needs a woman’s gentle hand to bring it about. And how few women are capable of doing what Celia Tennant did. Apart from the difficulty of summoning up the necessary resolution, an act like hers requires a straight eye and a pair of strong and supple wrists. It seems to me that for the ordinary talking golfer there is no hope. And the race seems to be getting more numerous every day. Yet the finest golfers are always the least loquacious. It is related of the illustrious Sandy McHoots that when, on the occasion of his winning the British Open Championship, he was interviewed by reporters from the leading daily papers as to his views on Tariff Reform, Bimetallism, the Trial by Jury System, and the Modern Craze for Dancing, all they could extract from him was the single word “Mphm!” Having uttered which, he shouldered his bag and went home to tea. A great man. I wish there were more like him.
 
@@ -6369,9 +6256,6 @@ The Oldest Member sighs. His lemonade gives a sympathetic gurgle. He puts it dow
 
 ===Chinese===
 老会员叹了口气。他的柠檬水发出一声同情的咕噜。他把它搁在桌上。
-
----
-
 ===Original===
 How few men, says the Oldest Member, possess the proper golfing temperament! How few indeed, judging by the sights I see here on Saturday afternoons, possess any qualification at all for golf except a pair of baggy knickerbockers and enough money to enable them to pay for the drinks at the end of the round. The ideal golfer never loses his temper. When I played, I never lost my temper. Sometimes, it is true, I may, after missing a shot, have broken my club across my knees; but I did it in a calm and judicial spirit, because the club was obviously no good and I was going to get another one anyway. To lose one’s temper at golf is foolish. It gets you nothing, not even relief. Imitate the spirit of Marcus Aurelius. “Whatever may befall thee,” says that great man in his *Meditations*, “it was preordained for thee from everlasting. Nothing happens to anybody which he is not fitted by nature to bear.” I like to think that this noble thought came to him after he had sliced a couple of new balls into the woods, and that he jotted it down on the back of his scorecard. For there can be no doubt that the man was a golfer, and a bad golfer at that. Nobody who had not had a short putt stop on the edge of the hole could possibly have written the words: “That which makes the man no worse than he was makes life no worse. It has no power to harm, without or within.” Yes, Marcus Aurelius undoubtedly played golf, and all the evidence seems to indicate that he rarely went round in under a hundred and twenty. The niblick was his club.
 
@@ -6382,7 +6266,7 @@ How few men, says the Oldest Member, possess the proper golfing temperament! How
 Speaking of Marcus Aurelius and the golfing temperament recalls to my mind the case of young Mitchell Holmes. Mitchell, when I knew him first, was a promising young man with a future before him in the Paterson Dyeing and Refining Company, of which my old friend, Alexander Paterson, was the president. He had many engaging qualities﻿—among them an unquestioned ability to imitate a bulldog quarrelling with a Pekingese in a way which had to be heard to be believed. It was a gift which made him much in demand at social gatherings in the neighbourhood, marking him off from other young men who could only almost play the mandolin or recite bits of Gunga Din; and no doubt it was this talent of his which first sowed the seeds of love in the heart of Millicent Boyd. Women are essentially hero-worshippers, and when a warmhearted girl like Millicent has heard a personable young man imitating a bulldog and a Pekingese to the applause of a crowded drawing-room, and has been able to detect the exact point at which the Pekingese leaves off and the bulldog begins, she can never feel quite the same to other men. In short, Mitchell and Millicent were engaged, and were only waiting to be married till the former could bite the Dyeing and Refining Company’s ear for a bit of extra salary.
 
 ===Chinese===
-说到马可·奥勒留和高尔夫气质，我便想起年轻人米切尔·福尔摩斯（Mitchell Holmes）的往事。我初识米切尔时，他是个前程似锦的青年，在我老友亚历山大·帕特森（Alexander Paterson）任总裁的帕特森染色精炼公司（Paterson Dyeing and Refining Company）里大有奔头。他有许多讨人喜欢的品质——其中包括一项不容置疑的本事：模仿一条斗牛犬和一只哈巴狗吵架，那声色非亲耳听过不能相信。这门天赋使他在左近的社交聚会上大受欢迎，也让他有别于那些只会勉强弹弹曼陀林、背几句《冈加·丁》（Gunga Din）的年轻人。毫无疑问，正是这门才艺最先在米莉森特·博伊德（Millicent Boyd）心里播下了爱的种子。女人骨子里都是英雄崇拜者。当一个像米莉森特这样热心肠的姑娘，听过一位仪表堂堂的青年在满堂宾客的掌声里模仿斗牛犬和哈巴狗，并且能精确听出哈巴狗在何处收声、斗牛犬从何处开口，她就再也无法对其余男人一视同仁了。总之，米切尔和米莉森特已经订了婚，只等前者能从染色精炼公司啃出一点额外的薪水，便可完婚。
+说到马可·奥勒留和高尔夫气质，我便想起年轻人米切尔·福尔摩斯（Mitchell Holmes）的往事。我初识米切尔时，他是个前程似锦的青年，在我老友亚历山大·帕特森（Alexander Paterson）任总裁的帕特森染色精炼公司（Paterson Dyeing and Refining Company）里大有奔头。他有许多讨人喜欢的品质——其中包括一项不容置疑的本事：模仿一条斗牛犬和一只京巴犬吵架，那声色非亲耳听过不能相信。这门天赋使他在左近的社交聚会上大受欢迎，也让他有别于那些只会勉强弹弹曼陀林、背几句《冈加·丁》（Gunga Din）的年轻人。毫无疑问，正是这门才艺最先在米莉森特·博伊德（Millicent Boyd）心里播下了爱的种子。女人骨子里都是英雄崇拜者。当一个像米莉森特这样热心肠的姑娘，听过一位仪表堂堂的青年在满堂宾客的掌声里模仿斗牛犬和京巴犬，并且能精确听出京巴犬在何处收声、斗牛犬从何处开口，她就再也无法对其余男人一视同仁了。总之，米切尔和米莉森特已经订了婚，只等前者能从染色精炼公司啃出一点额外的薪水，便可完婚。
 
 ===Original===
 Mitchell Holmes had only one fault. He lost his temper when playing golf. He seldom played a round without becoming piqued, peeved, or﻿—in many cases﻿—chagrined. The caddies on our links, it was said, could always worst other small boys in verbal argument by calling them some of the things they had heard Mitchell call his ball on discovering it in a cuppy lie. He had a great gift of language, and he used it unsparingly. I will admit that there was some excuse for the man. He had the makings of a brilliant golfer, but a combination of bad luck and inconsistent play invariably robbed him of the fruits of his skill. He was the sort of player who does the first two holes in one under bogey and then takes an eleven at the third. The least thing upset him on the links. He missed short putts because of the uproar of the butterflies in the adjoining meadows.
@@ -6521,9 +6405,6 @@ When I thought of his rival my heart sank still more. Rupert Dixon was rather an
 
 ===Chinese===
 一想到他的对手，我的心沉得更深了。鲁珀特·迪克森是个相当讨人嫌的年轻人，可就连他的死敌，也无法指责他不具备高尔夫气质。从发球台开出第一杆，到推进最后一记推杆，他自始至终一派温文。
-
----
-
 ===Original===
 When Alexander had gone, I sat in thought for some time. I was faced with a problem. Strictly speaking, no doubt, I had no right to take sides; and, though secrecy had not been enjoined upon me in so many words, I was very well aware that Alexander was under the impression that I would keep the thing under my hat and not reveal to either party the test that awaited him. Each candidate was, of course, to remain ignorant that he was taking part in anything but a friendly game.
 
@@ -6583,9 +6464,6 @@ Mitchell’s eyes met mine, and I have no doubt that mine showed just the same l
 
 ===Chinese===
 “嘘！”米切尔嗓音沙哑地说，拍拍她的手，强压住激动，“嘘，最亲爱的！”
-
----
-
 ===Original===
 Two or three days later I met Millicent coming from the post-office. There was a new light of happiness in her eyes, and her face was glowing.
 
@@ -6609,9 +6487,6 @@ She held out a small volume. I glanced at it. There was a frontispiece showing a
 
 ===Chinese===
 “我打算今天就让米切尔开始读。你看这句好不好？‘尔其知之：人生所需，何其寥寥；苟人能驾驭之，其生便安然流淌，且有神性。’我想，米切尔只花七先令，生命便得以安然流淌且有神性，岂不妙哉，你说呢？”
-
----
-
 ===Original===
 At the clubhouse that evening I encountered Rupert Dixon. He was emerging from a shower-bath, and looked as pleased with himself as usual.
 
@@ -6749,9 +6624,6 @@ There was a silence for a moment.
 
 ===Chinese===
 “想来也是。实不相瞒，我有点神经过敏，不然也不会提这一茬。唉，算了！明天两点见。”
-
----
-
 ===Original===
 The day was bright and sunny, but a tricky crosswind was blowing when I reached the clubhouse. Alexander Paterson was there, practising swings on the first tee; and almost immediately Mitchell Holmes arrived, accompanied by Millicent.
 
@@ -6804,7 +6676,7 @@ It is a method of procedure which proves sometimes a little exasperating to the 
 “Then I’m done for! No human being could play golf against a one-ring circus like that without blowing up!”
 
 ===Chinese===
-“那我可完了！跟这么一座单环马戏团对垒，谁也憋得住不炸锅！”
+“那我可完了！跟这么一座单环马戏团对垒，谁也憋不住不炸锅！”
 
 ===Original===
 I said nothing. It was, I feared, only too true. Well-poised as I am, I had long since been compelled to give up playing with Alexander Paterson, much as I esteemed him. It was a choice between that and resigning from the Baptist Church.
@@ -7455,9 +7327,6 @@ The young man shifted uneasily in his chair.
 
 ===Chinese===
 “不过，我还是从头讲起，”智者说。“我看你正急不可耐，想听全部细节呢。”
-
----
-
 ===Original===
 Ralph Bingham and Arthur Jukes (said the Oldest Member) had never been friends﻿—their rivalry was too keen to admit of that﻿—but it was not till Amanda Trivett came to stay here that a smouldering distaste for each other burst out into the flames of actual enmity. It is ever so. One of the poets, whose name I cannot recall, has a passage, which I am unable at the moment to remember, in one of his works, which for the time being has slipped my mind, which hits off admirably this age-old situation. The gist of his remarks is that lovely woman rarely fails to start something. In the weeks that followed her arrival, being in the same room with the two men was like dropping in on a reunion of Capulets and Montagues.
 
@@ -7475,9 +7344,6 @@ But there they were disappointed. Perfectly friendly though she was to both of t
 
 ===Chinese===
 然而他们失望了。她对两人都客气友好得很，可她那双美眸里偏偏不见爱情的火花。不久，两人便各自独立地参破了这道谜题。他们看得明白：症结全在于彼此抵消了对方的魅力。阿瑟觉得，只要让他独享战场，那么除了发喜帖以外便万事已毕；拉尔夫则认为，只要哪天晚上他能登门拜访那位姑娘，而不至于发现满屋子都被阿瑟塞得水泄不通，他天生的魅力定能马到成功。而说实在的，他们也确实除自己之外再无对手。其时伍德黑文（Woodhaven）的适婚单身汉正闹饥荒。在这处可爱的地方我们都早婚，像样的男人早配了个净光。看来，阿曼达·特里维特若想嫁人，就只能在拉尔夫·宾厄姆与阿瑟·朱克斯之间择一而从。何等可怕的抉择。
-
----
-
 ===Original===
 It had not occurred to me at the outset that my position in the affair would be anything closer than that of a detached and mildly interested spectator. Yet it was to me that Ralph came in his hour of need. When I returned home one evening, I found that my man had brought him in and laid him on the mat in my sitting-room.
 
@@ -7698,7 +7564,7 @@ I considered. After all, the match was likely to be historic, and one always fee
 “Excellent. You will have to keep a sharp eye on Jukes, I need scarcely remind you. You will, of course, carry a book of the rules in your pocket and refer to them when you wish to refresh your memory. We start at daybreak, for, if we put it off till later, the course at the other end might be somewhat congested when we reached it. We want to avoid publicity as far as possible. If I took a full iron and hit a policeman, it would excite a remark.”
 
 ===Chinese===
-“太好了。不用我提醒，你也得对朱克斯严加盯防。当然，你口袋里要揣一本规则书，想查证时随时翻阅。我们拂晓出发，因为若再推迟，等我们抵达终点，那头的“球道”只怕要相当拥堵。我们要尽量避免招摇。要是我一记全挥铁杆砸中个警察，那可要招来议论了。”
+“太好了。不用我提醒，你也得对朱克斯严加盯防。当然，你口袋里要揣一本规则书，想查证时随时翻阅。我们拂晓出发，因为若再推迟，等我们抵达终点，那头的‘球道’只怕要相当拥堵。我们要尽量避免招摇。要是我一记全挥铁杆砸中个警察，那可要招来议论了。”
 
 ===Original===
 “It would. I can tell you the exact remark which it would excite.”
@@ -7711,9 +7577,6 @@ I considered. After all, the match was likely to be historic, and one always fee
 
 ===Chinese===
 “我们将带自行车同行，省得赶路赶得人困马乏。好，很高兴得到你的协助。明日拂晓，第一发球台见，别忘了带你的规则书。”
-
----
-
 ===Original===
 The atmosphere brooding over the first tee when I reached it on the following morning, somewhat resembled that of a duelling-ground in the days when these affairs were sealed with rapiers or pistols. Rupert Bailey, an old friend of mine, was the only cheerful member of the party. I am never at my best in the early morning, and the two rivals glared at each other with silent sneers. I had never supposed till that moment that men ever really sneered at one another outside the movies, but these two were indisputably doing so. They were in the mood when men say “Pshaw!”
 
@@ -7833,9 +7696,6 @@ He addressed his ball, and drove a beauty over the trees. It flashed out of sigh
 
 ===Chinese===
 他俯身对球站位，一记妙球越过树梢，朝第十七洞发球台方向一闪而没。阿瑟和我下山去打我们的第二杆。
-
----
-
 ===Original===
 It is a curious trait of the human mind that, however little personal interest one may have in the result, it is impossible to prevent oneself taking sides in any event of a competitive nature. I had embarked on this affair in a purely neutral spirit, not caring which of the two won and only sorry that both could not lose. Yet, as the morning wore on, I found myself almost unconsciously becoming distinctly pro-Jukes. I did not like the man. I objected to his face, his manners, and the colour of his tie. Yet there was something in the dogged way in which he struggled against adversity which touched me and won my grudging support. Many men, I felt, having been so outmanoeuvred at the start, would have given up the contest in despair; but Arthur Jukes, for all his defects, had the soul of a true golfer. He declined to give up. In grim silence he hacked his ball through the rough till he reached the high road; and then, having played twenty-seven, set himself resolutely to propel it on its long journey.
 
@@ -8624,7 +8484,7 @@ Amanda Trivett listened attentively, but, when I had finished, she shook her hea
 “My fiancé. He has just come back from a golfing holiday. That’s why I’m in town this morning. I’ve been to meet him. He is very good at golf. He won a medal at Little-Mudbury-in-the-Wold the day before he left.”
 
 ===Chinese===
-“我的未婚夫。他刚打完高尔夫假期回来。我今早进城就是为这个，去接他了。他高尔夫打得非常好。动身前两天，他还在荒原小马德伯里（Little-Mudbury-in-the-Wold）赢了一块奖牌。”
+“我的未婚夫。他刚打完高尔夫假期回来。我今早进城就是为这个，去接他了。他高尔夫打得非常好。动身前一天，他还在荒原小马德伯里（Little-Mudbury-in-the-Wold）赢了一块奖牌。”
 
 ===Original===
 There was a tense silence. I had the delicacy not to look at Ralph or Arthur. Then the silence was broken by a sharp crack. Ralph Bingham had broken his mashie-niblick across his knee. From the direction where Arthur Jukes was standing there came a muffled gulp.
@@ -8735,9 +8595,6 @@ The Sage shook his head gravely.
 
 ===Chinese===
 “他打了一个赛季。之后便撂下了，再没碰过球杆。按铃给我来一小杯酸橙汁，我把一切讲给你听。”
-
----
-
 ===Original===
 It was long before your time (said the Oldest Member) that the events which I am about to relate took place. I had just come down from Cambridge, and was feeling particularly pleased with myself because I had secured the job of private and confidential secretary to Vincent Jopp, then a man in the early thirties, busy in laying the foundations of his present remarkable fortune. He engaged me, and took me with him to Chicago.
 
@@ -8977,9 +8834,6 @@ I stared at him in amazement, but he was not looking at me.
 
 ===Chinese===
 “今天就把我入会的事办好。”
-
----
-
 ===Original===
 Sandy McHoots arrived in due course, and was shown into the private office.
 
@@ -9111,9 +8965,6 @@ Mr. McHoots ran through a dozen of the basic rules, and I took them down in sho
 
 ===Chinese===
 “荒谬！”文森特·乔普说。“我既然决意把球打直，球就会直。早安，麦克胡茨先生。恕我少陪。我正忙着逼仓‘编织纺织品’（Woven Textiles）呢。”
-
----
-
 ===Original===
 Golf is in its essence a simple game. You laugh in a sharp, bitter, barking manner when I say this, but nevertheless it is true. Where the average man goes wrong is in making the game difficult for himself. Observe the non-player, the man who walks round with you for the sake of the fresh air. He will hole out with a single carefree flick of his umbrella the twenty-foot putt over which you would ponder and hesitate for a full minute before sending it right off the line. Put a driver in his hands and he pastes the ball into the next county without a thought. It is only when he takes to the game in earnest that he becomes self-conscious and anxious, and tops his shots even as you and I. A man who could retain through his golfing career the almost scornful confidence of the non-player would be unbeatable. Fortunately such an attitude of mind is beyond the scope of human nature.
 
@@ -9155,9 +9006,6 @@ He went on from triumph to triumph. He won the monthly medal in May, June, July,
 
 ===Chinese===
 他从胜利迈向胜利。五月、六月、七月、八月、九月，月度奖牌赛尽数归他。将近五月末，有人听见他抱怨威萨希基峡谷算不上够劲的球场。果岭委员会连夜熬夜开会，试图调整他的差点，好让其他会员对他保有一线胜机。各家日报的高尔夫专家为他的球艺写下连篇累牍的专栏。而全国上下也普遍认为，再有人报名进业余锦标赛与他对阵，纯属走过场——及至他一洞未失杀入决赛，此见更获印证。你准会说，这注押得万无一失。且看后文。
-
----
-
 ===Original===
 The American Amateur Championship was held that year in Detroit. I had accompanied my employer there; for, though engaged on this nerve-wearing contest, he refused to allow his business to be interfered with. As he had indicated in his schedule, he was busy at the time cornering wheat; and it was my task to combine the duties of caddy and secretary. Each day I accompanied him round the links with my notebook and his bag of clubs, and the progress of his various matches was somewhat complicated by the arrival of a stream of telegraph-boys bearing important messages. He would read these between the strokes and dictate replies to me, never, however, taking more than the five minutes allowed by the rules for an interval between strokes. I am inclined to think that it was this that put the finishing touch on his opponents’ discomfiture. It is not soothing for a nervous man to have the game hung up on the green while his adversary dictates to his caddy a letter beginning “Yours of the 11th inst. received and contents noted. In reply would state﻿—” This sort of thing puts a man off his game.
 
@@ -9343,9 +9191,6 @@ The stricken girl uttered a faint moan, and tottered away.
 
 ===Chinese===
 那位伤心欲绝的姑娘发出一声微弱的呻吟，踉踉跄跄地走了。
-
----
-
 ===Original===
 I was in our suite shortly after dinner that night, going over some of the notes I had made that day, when the telephone rang. Jopp was out at the time, taking a short stroll with his after-dinner cigar. I unhooked the receiver, and a female voice spoke.
 
@@ -9489,9 +9334,6 @@ For a moment it seemed to me that the man’s iron repose was shaken.
 
 ===Chinese===
 “唔！”文森特·乔普说。而自我结识他以来，我头一遭觉得他浑身不自在。
-
----
-
 ===Original===
 The day of the final dawned bright and clear. At least, I was not awake at the time to see, but I suppose it did; for at nine o’clock, when I came down to breakfast, the sun was shining brightly. The first eighteen holes were to be played before lunch, starting at eleven. Until twenty minutes before the hour Vincent Jopp kept me busy taking dictation, partly on matters connected with his wheat deal and partly on a signed article dealing with the Final, entitled “How I Won.” At eleven sharp we were out on the first tee.
 
@@ -9616,7 +9458,7 @@ I gathered that this was Mrs. Jane Jukes Jopp, the wife who had divorced him fo
 Vincent Jopp flushed darkly. Even the strongest and most silent of us have our weaknesses, and my employer’s was the rooted idea that he looked well in knickerbockers. It was not my place to try to dissuade him, but there was no doubt that they did not suit him. Nature, in bestowing upon him a massive head and a jutting chin, had forgotten to finish him off at the other end. Vincent Jopp’s legs were skinny.
 
 ===Chinese===
-文森特·乔普涨红了脸，红得发黑。即便最强悍、最沉默的我们之辈，也各有软肋，而我雇主的软肋，是坚不可拔地认定自己穿灯笼裤（knickerbockers）好看。劝他回头不在我的职分，但那裤子确实不衬他，这一点无可怀疑。大自然赋予他一颗堂堂的大头和一支出出的下巴，却忘了在另一端替他收尾。文森特·乔普的两条腿，细得可怜。
+文森特·乔普涨红了脸，红得发黑。即便最强悍、最沉默的我们之辈，也各有软肋，而我雇主的软肋，是坚不可拔地认定自己穿灯笼裤（knickerbockers）好看。劝他回头不在我的职分，但那裤子确实不衬他，这一点无可怀疑。大自然赋予他一颗堂堂的大头和一副突出的下巴，却忘了在另一端替他收尾。文森特·乔普的两条腿，细得可怜。
 
 ===Original===
 “You poor dear man!” went on Mrs. Jane Jukes Jopp. “What practical joker ever lured you into appearing in public in knickerbockers?”
@@ -9791,9 +9633,6 @@ Ten minutes later, he was on his way back to the clubhouse, a beaten man.
 
 ===Chinese===
 十分钟后，他已经走在回会所的路上——一个一败涂地的男人。
-
----
-
 ===Original===
 And so (concluded the Oldest Member) you see that in golf there is no such thing as a soft snap. You can never be certain of the finest player. Anything may happen to the greatest expert at any stage of the game. In a recent competition George Duncan took eleven shots over a hole which eighteen-handicap men generally do in five. No! Back horses or go down to Throgmorton Street and try to take it away from the Rothschilds, and I will applaud you as a shrewd and cautious financier. But to bet at golf is pure gambling.
 
@@ -9963,9 +9802,6 @@ The portrait which he indicated was that of a man in the early thirties. Pale sa
 
 ===Chinese===
 “正是。”智者说。
-
----
-
 ===Original===
 From earliest youth (said the Oldest Member) Ramsden Waters had always been of a shrinking nature. He seemed permanently scared. Possibly his nurse had frightened him with tales of horror in his babyhood. If so, she must have been the Edgar Allan Poe of her sex, for, by the time he reached men’s estate, Ramsden Waters had about as much ferocity and self-assertion as a blanc mange. Even with other men he was noticeably timid, and with women he comported himself in a manner that roused their immediate scorn and antagonism. He was one of those men who fall over their feet and start apologizing for themselves the moment they see a woman. His idea of conversing with a girl was to perspire and tie himself into knots, making the while a strange gurgling sound like the language of some primitive tribe. If ever a remark of any coherence emerged from his tangled vocal cords it dealt with the weather, and he immediately apologized and qualified it. To such a man women are merciless, and it speedily became an article of faith with the feminine population of this locality that Ramsden Waters was an unfortunate incident and did not belong. Finally, after struggling for a time to keep up a connection in social circles, he gave it up and became a sort of hermit.
 
@@ -10091,9 +9927,6 @@ At the end of the round Ramsden staggered on to the terrace, tripping over his f
 
 ===Chinese===
 这一轮结束，拉姆斯登绊着自己的脚，踉跄走上露台，把威尔伯福斯完好无损地交还。尤妮斯的书正读到男主角决意为爱放弃一切的那一章，头也不抬，敷衍地道了声谢；拉姆斯登·沃特斯平生罗曼史的第一阵痉挛，就此告终。
-
----
-
 ===Original===
 There are few things more tragic than the desire of the moth for the star; and it is a curious fact that the spectacle of a star almost invariably fills the most sensible moth with thoughts above his station. No doubt, if Ramsden Waters had stuck around and waited long enough there might have come his way in the fullness of time some nice, homely girl with a squint and a good disposition who would have been about his form. In his modest day dreams he had aspired to nothing higher. But the sight of Eunice Bray seemed to have knocked all the sense out of the man. He must have known that he stood no chance of becoming anything to her other than a handy means of getting rid of little Wilberforce now and again. Why, the very instant that Eunice appeared in the place, every eligible bachelor for miles around her tossed his head with a loud, snorting sound, and galloped madly in her direction. Dashing young devils they were, handsome, well-knit fellows with the figures of Greek gods and the faces of movie heroes. Any one of them could have named his own price from the advertisers of collars. They were the sort of young men you see standing grandly beside the full-page picture of the seven-seater Magnifico car in the magazines. And it was against this field that Ramsden Waters, the man with the unshuffled face, dared to pit his feeble personality. One weeps.
 
@@ -10374,16 +10207,13 @@ They walked in silence to where the ball had stopped. It was nicely perched up o
 Ramsden reached for his niblick and plunged into the bushes. And, presently, as if it had been shot up by some convulsion of nature, the ball, accompanied on the early stages of its journey by about a pound of mixed mud, grass, and pebbles, soared through the air and fell on the green. But the mischief had been done. Miss Bingley, putting forcefully, put the opposition ball down for a four and won the hole.
 
 ===Chinese===
-拉姆斯登抽出尼布利克铁杆，一头扎进灌木丛。不多时，那球仿佛被某场大自然痉挛轰上了天，腾空而起，旅程的最初一段还裹着约莫一磅泥、草、碎石的混合物，最后落上了果岭。可损失早已酿成。宾利小姐出手强横，一记推杆把对方的小球撞进洞，令对方以四杆了结此洞，赢下了这一洞。
+拉姆斯登抽出尼布利克铁杆，一头扎进灌木丛。不多时，那球仿佛被某场大自然痉挛轰上了天，腾空而起，旅程的最初一段还裹着约莫一磅泥、草、碎石的混合物，最后落上了果岭。可损失早已酿成。宾利小姐出手强横，一记推杆把对手一方的小球送进洞，以四杆赢下了这一洞。
 
 ===Original===
 Eunice now began to play better, and, as Ramsden was on the top of his game, a ding-dong race ensued for the remainder of the first nine holes. The Bingley-Perkins combination, owing to some inspired work by the female of the species, managed to keep their lead up to the tricky ravine hole, but there George Perkins, as might have been expected of him, deposited the ball right in among the rocks, and Ramsden and Eunice drew level. The next four holes were halved and they reached the clubhouse with no advantage to either side. Here there was a pause while Miss Bingley went to the professional’s shop to have a tack put into the leather of her mashie, which had worked loose. George Perkins and little Wilberforce, who believed in keeping up their strength, melted silently away in the direction of the refreshment bar, and Ramsden and Eunice were alone.
 
 ===Chinese===
 尤妮斯这时渐渐打出了状态，而拉姆斯登又正处在巅峰，前九洞余下的赛程便成了一场你来我往的鏖战。宾利-珀金斯组合，多亏该物种雌性一方的几手神来之笔，把领先优势一直守到了那座刁钻的峡谷洞；可就在那里，乔治·珀金斯不出大家所料，把球稳稳送进了乱石堆，拉姆斯登与尤妮斯扳成平手。接下来四洞双方打平，抵达会所时，两边谁也没占着便宜。这时出现了间歇：宾利小姐去职业球员用品店，往她那松脱的马希铁杆皮握把里钉颗小钉。乔治·珀金斯和小威尔伯福斯这两位坚信要维持体力的选手，无声无息地朝茶点柜台方向消融而去，拉姆斯登和尤妮斯单独留在了一处。
-
----
-
 ===Original===
 The pique which Eunice had felt at the beginning of the game had vanished by now. She was feeling extremely pleased with her performance on the last few holes, and would have been glad to go into the matter fully. Also, she was conscious of a feeling not perhaps of respect so much as condescending tolerance towards Ramsden. He might be a pretty minus quantity in a drawing-room or at a dance, but in a bunker or out in the open with a cleek, Eunice felt, you’d be surprised. She was just about to address him in a spirit of kindliness, when he spoke.
 
@@ -10635,9 +10465,6 @@ How splendid he looked, she felt, as she watched Ramsden striding up to the club
 
 ===Chinese===
 她望着拉姆斯登大步走向会所，只觉得他何其伟岸——活像《灰眸生辉》（*Gray Eyes That Gleam*）第四十一章里，把厄敏特鲁德·范斯通（Ermyntrude Vanstone）从身边甩开之后的卡拉瑟斯·莫代克（Carruthers Mordyke）。她整个灵魂都飞向了他。这正是她要与之结为人生伴侣的那种男人。由他来教她打高尔夫，将是何等的气派。从前的那些指导老师，先用黏糊糊的颂词垫话，再温和地建议说：有些人觉得，开球时头保持不动颇有好处，她的方法固然出色，不妨一试——这曾让她阵阵作呕。他们谈起让她把眼睛盯在球上，口气仿佛是她赏了球多大的脸。她要的，是一个高大、强壮、粗野的莽汉，直截了当喝令她别动她那颗该死的脑袋；一个粗犷的维京汉子，她若不把眼睛盯牢球，就干脆替她把那只眼打成乌青。而拉姆斯登·沃特斯，正是这样的人。他模样或许不像维京人，可说到底，要紧的是灵魂；而这天下午的经历教会了她：拉姆斯登·沃特斯有一个灵魂，似乎把尼禄（Nero）、野猫，同不定期货轮二副的突出特质，等比例熔于一炉。
-
----
-
 ===Original===
 That night Ramsden Walters sat in his study, a prey to the gloomiest emotions. The gold had died out of him by now, and he was reproaching himself bitterly for having ruined forever his chance of winning the only girl he had ever loved. How could she forgive him for his brutality? How could she overlook treatment which would have caused comment in the stokehold of a cattle ship? He groaned and tried to forget his sorrows by forcing himself to read.
 
@@ -10829,9 +10656,6 @@ The quaint old idiom is almost untranslatable, but one sees what he means.
 
 ===Chinese===
 这句古雅的老成语几乎无法移译，但其意自明。
-
----
-
 ===Original===
 As the King stood sombrely surveying the garden, his attention was attracted by a small, bearded man with bushy eyebrows and a face like a walnut, who stood not far away on a gravelled path flanked by rose bushes. For some minutes he eyed this man in silence, then he called to the Grand Vizier, who was standing in the little group of courtiers and officials at the other end of the terrace. The bearded man, apparently unconscious of the Royal scrutiny, had placed a rounded stone on the gravel, and was standing beside it making curious passes over it with his hoe. It was this singular behaviour that had attracted the King’s attention. Superficially it seemed silly, and yet Merolchazzar had a curious feeling that there was a deep, even a holy, meaning behind the action.
 
@@ -10884,7 +10708,7 @@ The Vizier was a kindhearted man, and he hesitated for a moment.
 “Fo-o-ore!” called a gruff voice from below.
 
 ===Chinese===
-“Fo-o-ore！（看球！）”下方一个粗哑的嗓音喊道。
+“看——球——！（Fo-o-ore！）”下方一个粗哑的嗓音喊道。
 
 ===Original===
 “And every now and again,” went on the Vizier, “they would utter the strange melancholy cry which you have just heard. It is a species of chant.”
@@ -11053,9 +10877,6 @@ The first golf lesson ever seen in the kingdom of Oom had begun.
 
 ===Chinese===
 乌姆王国有史以来第一堂高尔夫课，就此开讲。
-
----
-
 ===Original===
 Up on the terrace, meanwhile, in the little group of courtiers and officials, a whispered consultation was in progress. Officially, the King’s unfortunate love affair was supposed to be a strict secret. But you know how it is. These things get about. The Grand Vizier tells the Lord High Chamberlain; the Lord High Chamberlain whispers it in confidence to the Supreme Hereditary Custodian of the Royal Pet Dog; the Supreme Hereditary Custodian hands it on to the Exalted Overseer of the King’s Wardrobe on the understanding that it is to go no farther; and, before you know where you are, the varlets and scurvy knaves are gossiping about it in the kitchens, and the Society journalists have started to carve it out on bricks for the next issue of *Palace Prattlings*.
 
@@ -11199,9 +11020,6 @@ That night it was all over the city that the King had gone crazy over a new reli
 
 ===Chinese===
 当夜，国王迷上一门新宗教的消息传遍全城，正统派纷纷摇头。
-
----
-
 ===Original===
 We of the present day, living in the midst of a million marvels of a complex civilization, have learned to adjust ourselves to conditions and to take for granted phenomena which in an earlier and less advanced age would have caused the profoundest excitement and even alarm. We accept without comment the telephone, the automobile, and the wireless telegraph, and we are unmoved by the spectacle of our fellow human beings in the grip of the first stages of golf fever. Far otherwise was it with the courtiers and officials about the Palace of Oom. The obsession of the King was the sole topic of conversation.
 
@@ -11231,9 +11049,6 @@ But it was from the priesthood that the real, serious opposition was to be expec
 
 ===Chinese===
 然而，真正严重的抵抗，料想当出自祭司阶层。乌姆六十七位神的祭司们已然群情激愤。白须皑皑的赫克大祭司——凭其圣职，被公推为该行会的领袖——在祭司权益公会（Priests’ Equity Association）的一次特别会议上发表了热情洋溢的演说：他一向反对“封闭工会”（Closed Shop）的原则，然而总有那样的时刻，每个有头脑的人都不得不承认够了便是足够，而据他愚见，这样的时刻业已到来。此言博得的欢呼表明，他把民意拿捏得何其精准。
-
----
-
 ===Original===
 Of all those who had listened to the High Priest’s speech, none had listened more intently than the King’s half-brother, Ascobaruch. A sinister, disappointed man, this Ascobaruch, with mean eyes and a crafty smile. All his life he had been consumed with ambition, and until now it had looked as though he must go to his grave with this ambition unfulfilled. All his life he had wanted to be King of Oom, and now he began to see daylight. He was sufficiently versed in Court intrigues to be aware that the priests were the party that really counted, the source from which all successful revolutions sprang. And of all the priests the one that mattered most was the venerable High Priest of Hec.
 
@@ -11359,9 +11174,6 @@ The High Priest pondered.
 
 ===Chinese===
 “包在我身上，凭赫克起誓！”大祭司阴恻恻地说，手指抚弄着他的兵器。
-
----
-
 ===Original===
 The High Priest was as good as his word. Early on the morrow he made his way to the Linx, and found the King holing-out on the second green. Merolchazzar was in high good humour.
 
@@ -11390,7 +11202,7 @@ The High Priest had not the advantage of understanding one word of what the King
 “I tee it up that it may fly the fairer. If I did not, then would it be apt to run along the ground like a beetle instead of soaring like a bird, and mayhap, for thou seest how rough and tangled is the grass before us, I should have to use a niblick for my second.”
 
 ===Chinese===
-“我给它架球，好教它飞得更漂亮。若不如此，它便会像甲虫一般贴地乱爬，而不能如鸟儿般扶摇直上，而万一——您瞧我们面前的草何其粗粈纠结——我的第二杆便只好动用尼布利克铁杆了。”
+“我给它架球，好教它飞得更漂亮。若不如此，它便会像甲虫一般贴地乱爬，而不能如鸟儿般扶摇直上，而万一——您瞧我们面前的草何其粗糙纠结——我的第二杆便只好动用尼布利克铁杆了。”
 
 ===Original===
 The High Priest groped for his meaning.
@@ -11469,9 +11281,6 @@ The High Priest was forced to comply. Had they been alone, it is possible that h
 
 ===Chinese===
 “现在，”梅罗尔查扎尔说，“慢慢往回引，把你那眼珠子钉在球上！”
-
----
-
 ===Original===
 A month later, Ascobaruch returned from his trip. He had received no word from the High Priest announcing the success of the revolution, but there might be many reasons for that. It was with unruffled contentment that he bade his charioteer drive him to the palace. He was glad to get back, for after all a holiday is hardly a holiday if you have left your business affairs unsettled.
 
@@ -11506,7 +11315,7 @@ The charioteer seemed surprised at the question.
 “Yon’s the muneecipal linx,” he replied.
 
 ===Chinese===
-“俺们这儿是市政林克斯（muneecipal linx）咧。”他答道。
+“那边是市政林克斯（muneecipal linx）咧。”他答道。
 
 ===Original===
 “The what?”
@@ -11585,9 +11394,6 @@ Ascobaruch tottered to the chariot.
 
 ===Chinese===
 “带我回去，”他面无人色地咕哝道，“我落了件东西！”
-
----
-
 ===Original===
 And so golf came to Oom, and with it prosperity unequalled in the whole history of the land. Everybody was happy. There was no more unemployment. Crime ceased. The chronicler repeatedly refers to it in his memoirs as the Golden Age. And yet there remained one man on whom complete felicity had not descended. It was all right while he was actually on the Linx, but there were blank, dreary stretches of the night when King Merolchazzar lay sleepless on his couch and mourned that he had nobody to love him.
 
@@ -11659,9 +11465,6 @@ King Merolchazzar was groping wildly for his robes.
 
 ===Chinese===
 “叫她稍候！”他喊道。“去逗她开心。给她出谜语！给她讲趣闻轶事！千万别放她走。就说我随后便到。以琐罗亚斯德（Zoroaster）之名，我们御用的网眼针织内衣上哪儿去了？”
-
----
-
 ===Original===
 A fair and pleasing sight was the Princess of the Outer Isles as she stood on the terrace in the clear sunshine of the summer morning, looking over the King’s gardens. With her delicate little nose she sniffed the fragrance of the flowers. Her blue eyes roamed over the rose bushes, and the breeze ruffled the golden curls about her temples. Presently a sound behind her caused her to turn, and she perceived a godlike man hurrying across the terrace pulling up a sock. And at the sight of him the Princess’s heart sang within her like the birds down in the garden.
 
@@ -11862,7 +11665,7 @@ The editor pressed a bell, a single ruby set in a fold of the tapestry upon the 
 It was a morning when all Nature shouted “Fore!” The breeze, as it blew gently up from the valley, seemed to bring a message of hope and cheer, whispering of chip-shots holed and brassies landing squarely on the meat. The fairway, as yet unscarred by the irons of a hundred dubs, smiled greenly up at the azure sky; and the sun, peeping above the trees, looked like a giant golf ball perfectly lofted by the mashie of some unseen god and about to drop dead by the pin of the eighteenth. It was the day of the opening of the course after the long winter, and a crowd of considerable dimensions had collected at the first tee. Plus fours gleamed in the sunshine, and the air was charged with happy anticipation.
 
 ===Chinese===
-这是一个万物齐声高喊“Fore！（看球）”的早晨。微风从山谷里轻轻吹上来，仿佛捎来了希望与欢乐的讯息，低语着一颗颗切击入洞的球、一记记稳稳落在甜点上的布拉西木杆好球。球道尚未被一百个拙手（dub）的铁杆划伤，青翠地朝湛蓝的天空微笑；太阳从树梢上探出头来，活像某位看不见的神明用马希铁杆完美抛起的一颗巨型高尔夫球，眼看就要死死落在第十八洞旗杆边。这是漫长冬季过后球场开张的日子，第一洞发球台上聚起了相当可观的一群人。灯笼裤在阳光下闪闪发亮，空气中洋溢着幸福的期待。
+这是一个万物齐声高喊“看球！（Fore!）”的早晨。微风从山谷里轻轻吹上来，仿佛捎来了希望与欢乐的讯息，低语着一颗颗切击入洞的球、一记记稳稳落在甜点上的布拉西木杆好球。球道尚未被一百个拙手（dub）的铁杆划伤，青翠地朝湛蓝的天空微笑；太阳从树梢上探出头来，活像某位看不见的神明用马希铁杆完美抛起的一颗巨型高尔夫球，眼看就要死死落在第十八洞旗杆边。这是漫长冬季过后球场开张的日子，第一洞发球台上聚起了相当可观的一群人。灯笼裤在阳光下闪闪发亮，空气中洋溢着幸福的期待。
 
 ===Original===
 In all that gay throng there was but one sad face. It belonged to the man who was waggling his driver over the new ball perched on its little hill of sand. This man seemed careworn, hopeless. He had the aspect of one who knows that he is shortly about to receive it in the gizzard from a remorseless Fate. He gazed down the fairway, shifted his feet, waggled, gazed down the fairway again, shifted the dogs once more, and waggled afresh. He waggled as Hamlet might have waggled, moodily, irresolutely. Then, at last, he swung, and, taking from his caddie the niblick which the intelligent lad had been holding in readiness from the moment when he had walked on to the tee, trudged wearily off to play his second.
@@ -11916,7 +11719,7 @@ The Oldest Member, who had been observing the scene with a benevolent eye from h
 “A goof,” repeated the Sage. “One of those unfortunate beings who have allowed this noblest of sports to get too great a grip upon them, who have permitted it to eat into their souls like some malignant growth. The goof, you must understand, is not like you and me. He broods. He becomes morbid. His goofery unfits him for the battles of life. Jenkinson, for example, was once a man with a glowing future in the hay, corn, and feed business; but a constant stream of hooks, tops, and slices gradually made him so diffident and mistrustful of himself that he let opportunity after opportunity slip, with the result that other, sterner hay, corn, and feed merchants passed him in the race. Every time he had the chance to carry through some big deal in hay, or to execute some flashing coup in corn and feed, the fatal diffidence generated by a hundred rotten rounds would undo him. I understand his bankruptcy may be expected at any moment.”
 
 ===Chinese===
-“一个傻瓜，”智者重复道。“那种不幸的人——任由这项最最高贵的运动把他们攥得太紧，任由它像某种恶性毒瘤一样啃进他们的灵魂。你必须明白，傻瓜可不像你我。他会郁结于心，会走火入魔。他的傻瓜病（goofery）使他无力应对人生的种种战斗。就拿詹金森来说，他本是干草、谷物、饲料生意界前途光明的一个人；可源源不断的左曲球、削顶球和右曲球渐渐弄得他畏首畏尾、疑忌自己，机会一个接一个地溜走，结果让别的、心肠更硬的干草谷物饲料商在竞赛中把他甩在了身后。每当他有机会做成一笔干草大买卖，或者在谷物饲料上执行一记漂亮的闪电妙手，一百场烂球孕育出的致命怯懦就会把他毁掉。据我所知，他随时可能破产。”
+“一个傻瓜，”智者重复道。“那种不幸的人——任由这项最高贵的运动把他们攥得太紧，任由它像某种恶性毒瘤一样啃进他们的灵魂。你必须明白，傻瓜可不像你我。他会郁结于心，会走火入魔。他的傻瓜病（goofery）使他无力应对人生的种种战斗。就拿詹金森来说，他本是干草、谷物、饲料生意界前途光明的一个人；可源源不断的左曲球、削顶球和右曲球渐渐弄得他畏首畏尾、疑忌自己，机会一个接一个地溜走，结果让别的、心肠更硬的干草谷物饲料商在竞赛中把他甩在了身后。每当他有机会做成一笔干草大买卖，或者在谷物饲料上执行一记漂亮的闪电妙手，一百场烂球孕育出的致命怯懦就会把他毁掉。据我所知，他随时可能破产。”
 
 ===Original===
 “My golly!” said the young man, deeply impressed. “I hope I never become a goof. Do you mean to say there is really no cure except giving up the game?”
@@ -11934,7 +11737,7 @@ The Oldest Member was silent for a while.
 “It is curious that you should have asked that question,” he said at last, “for only this morning I was thinking of the one case in my experience where a goof was enabled to overcome his deplorable malady. It was owing to a girl, of course. The longer I live, the more I come to see that most things are. But as you will no doubt wish to hear the story from the beginning﻿—”
 
 ===Chinese===
-“你偏偏问起这个问题，真是凑巧，”他终于开口，“因为就在今天早晨，我还正想着我经历中唯一一例傻瓜得以克服这可悲痼疾的病例。当然是托了一位姑娘的福。我活得越久，越发现大多数事情都是托姑娘的福。不过，你无疑会希望我从头听起——”
+“你偏偏问起这个问题，真是凑巧，”他终于开口，“因为就在今天早晨，我还正想着我经历中唯一一例傻瓜得以克服这可悲痼疾的病例。当然是托了一位姑娘的福。我活得越久，越发现大多数事情都是托姑娘的福。不过，你无疑会希望从头听起——”
 
 ===Original===
 The young man rose with the startled haste of some wild creature which, wandering through the undergrowth, perceives the trap in his path.
@@ -12007,9 +11810,6 @@ The young man, who had been exhibiting symptoms of feverishness, appeared to bec
 
 ===Chinese===
 “哦，没什么，”年轻人说。“只是忽然想起来罢了。”
-
----
-
 ===Original===
 Golf (resumed the Oldest Member) is the Great Mystery. Like some capricious goddess, it bestows its favours with what would appear an almost fatheaded lack of method and discrimination. On every side we see big two-fisted he-men floundering round in three figures, stopping every few minutes to let through little shrimps with knock knees and hollow cheeks who are tearing off snappy seventy-fours. Giants of finance have to accept a stroke per from their junior clerks. Men capable of governing empires fail to control a small white ball which presents no difficulties whatever to others with one ounce more brain than a cuckoo-clock. Mysterious, but there it is. There was no apparent reason why Ferdinand Dibble should not have been a competent golfer. He had strong wrists and a good eye. Nevertheless, the fact remains that he was a dub. And on a certain evening in June I realized that he was also a goof. I found it out quite suddenly as the result of a conversation which we had on this very terrace.
 
@@ -12146,7 +11946,7 @@ He gnawed his putter again.
 “That surely is encouraging? It suggests that she is not entirely indifferent to your society.”
 
 ===Chinese===
-“那总归是鼓舞人心的吧？这说明她对与你的交往并非全然无动于衷。
+“那总归是鼓舞人心的吧？这说明她对与你的交往并非全然无动于衷。”
 
 ===Original===
 “Yes, but what’s the use? Do you know,” he said, a gleam coming into his eyes for a moment, “I have a feeling that if I could ever beat some really fairly good player﻿—just once﻿—I could bring the thing off.” The gleam faded. “But what chance is there of that?”
@@ -12345,9 +12145,6 @@ And she walked with firm steps back into the clubhouse.
 
 ===Chinese===
 说罢她迈着坚定的步伐走回了会所。
-
----
-
 ===Original===
 It has been well said that there are many kinds of golf, beginning at the top with the golf of professionals and the best amateurs and working down through the golf of ossified men to that of Scotch University professors. Until recently this last was looked upon as the lowest possible depth; but nowadays, with the growing popularity of summer hotels, we are able to add a brand still lower, the golf you find at places like Marvis Bay.
 
@@ -12377,9 +12174,6 @@ He decided, therefore, to wait till she arrived, and meanwhile pursued his conqu
 
 ===Chinese===
 于是他决定等她到了再说，与此同时继续他的征服之旅。从某种角度看，等得越久越好，因为逝去的每个上午和下午，都在给他的自尊添上一层又一层新漆。日复一日，在方方面面，他的胸脯越挺越高。
-
----
-
 ===Original===
 Meanwhile, however, dark clouds were gathering. Sullen mutterings were to be heard in corners of the hotel lounge and the spirit of revolt was abroad. For Ferdinand’s chestiness had not escaped the notice of his defeated rivals. There is nobody so chesty as a normally unchesty man who suddenly becomes chesty, and I am sorry to say that the chestiness which had come to Ferdinand was the aggressive type of chestiness which breeds enemies. He had developed a habit of holding the game up in order to give his opponent advice. The Whip-Cracker had not forgiven, and never would forgive, his well-meant but galling criticism of his backswing. The Scooper, who had always scooped since the day when, at the age of sixty-four, he subscribed to the Correspondence Course which was to teach him golf in twelve lessons by mail, resented being told by a snip of a boy that the mashie-stroke should be a smooth, unhurried swing. The Snake-Killer﻿—But I need not weary you with a detailed recital of these men’s grievances; it is enough to say that they all had it in for Ferdinand, and one night after dinner they met in the lounge to decide what was to be done about it.
 
@@ -12535,9 +12329,6 @@ He was in excellent humour that night, for he had had a letter from Barbara sayi
 
 ===Chinese===
 他那晚心情极佳，因为芭芭拉来了信，说她后天就到。
-
----
-
 ===Original===
 It was Ferdinand’s healthy custom of a morning to get up in good time and take a dip in the sea before breakfast. On the morning of the day of Barbara’s arrival, he arose as usual, donned his flannels, took a good look at the cup, and started out. It was a fine, fresh morning, and he glowed both externally and internally. As he crossed the links, for the nearest route to the water was through the fairway of the seventh, he was whistling happily and rehearsing in his mind the opening sentences of his proposal. For it was his firm resolve that night after dinner to ask Barbara to marry him. He was proceeding over the smooth turf without a care in the world when there was a sudden cry of “Fore!” and the next moment a golf ball, missing him by inches, sailed up the fairway and came to rest fifty yards from where he stood. He looked round and observed a figure coming towards him from the tee.
 
@@ -12585,9 +12376,6 @@ As this was precisely what Ferdinand was afraid was going to happen, he nodded i
 
 ===Chinese===
 而这恰恰是费迪南德担心将要发生的事，于是他惨然点了点头，踉踉跄跄地洗他的海水浴去了。清晨的魔力荡然无存。太阳依旧照耀，却照得傻里傻气、有气无力；一股阴冷压抑的风刮了起来。因为费迪南德那套似乎已被根治的自卑情结又回来了，在老铺子上照常营业。
-
----
-
 ===Original===
 How sad it is in this life that the moments to which we have looked forward with the most glowing anticipation so often turn out on arrival flat, cold, and disappointing! For ten days Barbara Medway had been living for that meeting with Ferdinand, when getting out of the train she would see him popping about on the horizon with the lovelight sparkling in his eyes and words of devotion trembling on his lips. The poor girl never doubted for an instant that he would unleash his pent-up emotions inside the first five minutes, and her only worry was lest he should give an embarrassing publicity to the sacred scene by falling on his knees on the station platform.
 
@@ -12737,9 +12525,6 @@ George Parsloe dined at the Cat-Stroker’s table that night, and it was with Ge
 
 ===Chinese===
 当晚，乔治·帕斯洛在抚猫手的餐桌上用膳；饭后陪芭芭拉在月光中漫步的，也是乔治·帕斯洛。费迪南德在台球桌上白耗了一个钟头，早早回了自己房间。然而，即便是映在他奖杯上闪烁的月光，也平息不了他灵魂里的燥热。他郁郁地朝漱口杯练了一阵推杆，随后上床，总算坠入一场不安的睡眠。
-
----
-
 ===Original===
 Barbara slept late the next morning and breakfasted in her room. Coming down towards noon, she found a strange emptiness in the hotel. It was her experience of summer hotels that a really fine day like this one was the cue for half the inhabitants to collect in the lounge, shut all the windows, and talk about conditions in the jute industry. To her surprise, though the sun was streaming down from a cloudless sky, the only occupant of the lounge was the octogenarian with the ear-trumpet. She observed that he was chuckling to himself in a senile manner.
 
@@ -12895,14 +12680,11 @@ But Barbara had gone.
 
 ===Chinese===
 可芭芭拉已经走了。
-
----
-
 ===Original===
 It was not far to the links, and Barbara covered the distance on flying feet. She reached the clubhouse, but the course was empty except for the Scooper, who was preparing to drive off the first tee. In spite of the fact that something seemed to tell her subconsciously that this was one of the sights she ought not to miss, the girl did not wait to watch. Assuming that the match had started soon after breakfast, it must by now have reached one of the holes on the second nine. She ran down the hill, looking to left and right, and was presently aware of a group of spectators clustered about a green in the distance. As she hurried towards them they moved away, and now she could see Ferdinand advancing to the next tee. With a thrill that shook her whole body she realized that he had the honour. So he must have won one hole, at any rate. Then she saw her uncle.
 
 ===Chinese===
-林克斯球场不远，芭芭拉脚下生风，一路飞奔而去。她赶到会所，球场上却空空荡荡，只有舀汤手正在第一洞发球台准备开球。尽管潜意识里似乎有什么在告诉她，这是她万万不该错过的景观之一，姑娘还是没停下来观看。她估摸比赛早饭后不久便已开打，此刻必定已进行到后九的某一洞。她跑下山坡，左顾右盼，不多时便望见远处女果岭边围着一群观众。她朝他们赶去时，人群移动了，此刻她能看见费迪南德正走向下一个发球台。一阵震彻全身的激动中，她意识到他手握先开球权。这么说，至少有一洞他是赢了的。随后她看见了舅舅。
+林克斯球场不远，芭芭拉脚下生风，一路飞奔而去。她赶到会所，球场上却空空荡荡，只有舀汤手正在第一洞发球台准备开球。尽管潜意识里似乎有什么在告诉她，这是她万万不该错过的景观之一，姑娘还是没停下来观看。她估摸比赛早饭后不久便已开打，此刻必定已进行到后九的某一洞。她跑下山坡，左顾右盼，不多时便望见远处果岭边围着一群观众。她朝他们赶去时，人群移动了，此刻她能看见费迪南德正走向下一个发球台。一阵震彻全身的激动中，她意识到他手握先开球权。这么说，至少有一洞他是赢了的。随后她看见了舅舅。
 
 ===Original===
 “How are they?” she gasped.
@@ -12933,9 +12715,6 @@ Mr. Tuttle seemed moody. It was apparent that things were not going altogether 
 
 ===Chinese===
 “是啊。小帕斯洛，”塔特尔先生朝那位身姿柔韧的运动健将酸溜溜地瞟了一眼，“在果岭上好像什么都干不对。他推杆推得活像一只害了疝气痛的羊。”
-
----
-
 ===Original===
 From the foregoing remark of Mr. Tuttle you will no doubt have gleaned at least a clue to the mystery of how Ferdinand Dibble had managed to hold his long-driving adversary up to the fifteenth green, but for all that you will probably consider that some further explanation of this amazing state of affairs is required. Mere bad putting on the part of George Parsloe is not, you feel, sufficient to cover the matter entirely. You are right. There was another very important factor in the situation﻿—to wit, that by some extraordinary chance Ferdinand Dibble had started right off from the first tee playing the game of a lifetime. Never had he made such drives, never chipped his chips so shrewdly.
 
@@ -12971,9 +12750,6 @@ Nevertheless, he drove steadily and well, and would certainly have won the hole 
 
 ===Chinese===
 尽管如此，他开球开得又稳又好，若不是那软弱而有罪的推杆，这一洞他是笃定要赢的。同样的毛病，害得他在第十七洞两杆上果岭却只打成平手——彼时费迪南德还在荒漠里游荡，第四杆才摸上果岭。不过随后，费迪南德从七码外将球送入洞中，取得一个五杆；而乔治的三推，勉强让他追成了平手。
-
----
-
 ===Original===
 Barbara had watched the proceedings with a beating heart. At first she had looked on from afar; but now, drawn as by a magnet, she approached the tee. Ferdinand was driving off. She held her breath. Ferdinand held his breath. And all around one could see their respective breaths being held by George Parsloe, Mr. Tuttle, and the enthralled crowd of spectators. It was a moment of the acutest tension, and it was broken by the crack of Ferdinand’s driver as it met the ball and sent it hopping along the ground for a mere thirty yards. At this supreme crisis in the match Ferdinand Dibble bad topped.
 
@@ -13057,9 +12833,6 @@ And, so saying, George Parsloe stalked to his ball and found it nestling in the 
 
 ===Chinese===
 “这一洞和这场球，都归你了。”乔治·帕斯洛干瘪地说。
-
----
-
 ===Original===
 Ferdinand Dibble sat beside the glittering ocean. He had hurried off the course with swift strides the moment George Parsloe had spoken those bitter words. He wanted to be alone with his thoughts.
 
@@ -13233,9 +13006,6 @@ Ferdinand uttered a strangled cry.
 
 ===Chinese===
 “亲爱的！”费迪南德喊道。
-
----
-
 ===Original===
 “There is only one thing that bothers me a bit,” said Ferdinand, thoughtfully, as they strolled together over the scented meadows, while in the trees above them a thousand birds trilled Mendelssohn’s “Wedding March.”
 
@@ -13393,9 +13163,6 @@ The young man’s jaw fell a couple of notches.
 
 ===Chinese===
 “行吧，”年轻人认命地说。“那就麻利点讲。”
-
----
-
 ===Original===
 It has been well said﻿—I think by the man who wrote the subtitles for *Cage-Birds of Society* (began the Oldest Member)﻿—that wealth does not always bring happiness. It was so with Bradbury Fisher, the hero of the story which I am about to relate. One of America’s most prominent tainted millionaires, he had two sorrows in life﻿—his handicap refused to stir from twenty-four and his wife disapproved of his collection of famous golf relics. Once, finding him crooning over the trousers in which Ouimet had won his historic replay against Vardon and Ray in the American Open, she had asked him why he did not collect something worthwhile like Old Masters or first editions.
 
@@ -13419,9 +13186,6 @@ The distressing episode had occurred in London, and he was now on his way back t
 
 ===Chinese===
 这桩痛心事故发生在伦敦，如今他把老婆留在英国继续度假，自己踏上了回纽约的归途。一路航程他郁郁寡欢、心不在焉；船上音乐会他被迫主持，有人听见他对事务长说，要是那位刚唱完《我在西部的小灰屋》（“My Little Grey Home in the West”）的所谓女高音竟有天大的胆子再来一段返场，他但愿她被一个高音绊一跤，扭断了脖子。
-
----
-
 ===Original===
 Such was Bradbury Fisher’s mood throughout the ocean journey, and it remained constant until he arrived at his palatial home at Goldenville, Long Island, where, as he sat smoking a moody after-dinner cigar in the Versailles drawing-room, Blizzard, his English butler, informed him that Mr. Gladstone Bott desired to speak to him on the telephone.
 
@@ -13667,9 +13431,6 @@ Bradbury Fisher passed his handkerchief over his streaming brow.
 
 ===Chinese===
 “就这么办吧，”他低声说。
-
----
-
 ===Original===
 The Jones baffy arrived that night, and for some hours Bradbury Fisher gloated over it with the unmixed joy of a collector who has secured the prize of a lifetime. Then, stealing gradually over him, came the realization of what he had done.
 
@@ -13741,9 +13502,6 @@ And then, in the small hours of the morning, as he tossed sleeplessly on his Lou
 
 ===Chinese===
 于是，凌晨时分，他在路易十五式（Louis Quinze）大床上翻来覆去睡不着，那颗巨人般的脑袋想出了一条妙计。
-
----
-
 ===Original===
 On the following afternoon he made his way to the clubhouse, and was informed that Bott was out playing a round with another millionaire of his acquaintance. Bradbury waited, and presently his rival appeared.
 
@@ -13802,7 +13560,7 @@ Bradbury Fisher’s eyes gleamed. His moment had come.
 “Luck?” he said. “What do you mean, luck? Luck has nothing to do with it. You’re always beefing about your luck. The trouble with you is that you play rottenly.
 
 ===Chinese===
-“运气？”他说。“你讲什么运气？跟运气半点关系没有。你老是在那儿嘟囔运气不好。你的毛病是打得稀烂。
+“运气？”他说。“你讲什么运气？跟运气半点关系没有。你老是在那儿嘟囔运气不好。你的毛病是打得稀烂。”
 
 ===Original===
 “What?”
@@ -13947,14 +13705,11 @@ It seemed to him that his troubles were over. Like all twenty-four handicap men,
 
 ===Chinese===
 在他看来，麻烦算是解决了。天下二十四点差点的球手一个样，个个都信心十足，笃定能击败其余所有二十四点差点的球手。至于格拉德斯通·博特，他知道自己只要能把此人诱出会所，随时可以开膛破肚。
-
----
-
 ===Original===
 Nevertheless, as he breakfasted on the morning of the fateful match, Bradbury Fisher was conscious of an unwonted nervousness. He was no weakling. In Wall Street his phlegm in moments of stress was a byword. On the famous occasion when the B. and G. crowd had attacked C. and D., and in order to keep control of L. and M. he had been compelled to buy so largely of S. and T., he had not turned a hair. And yet this morning, in endeavouring to prong up segments of bacon, he twice missed the plate altogether and on a third occasion speared himself in the cheek with his fork. The spectacle of Blizzard, so calm, so competent, so supremely the perfect butler, unnerved him.
 
 ===Chinese===
-尽管如此，到了决定命运那场比赛的早晨，布拉德伯里·费希尔吃早饭时仍觉出一阵反常的心慌。他并非软弱之辈。在华尔街，危急关头的沉着冷静是他的美谈。当年 B. and G. 集团围攻 C. and D.，他为保住 L. and M. 的控制权被迫大手笔吃进 S. and T.，他眉毛都没动一根。可今天早晨，他叉培根片愣是两次整个叉空了盘子，第三次更一叉子叉进了自己腮帮子。布利扎德那副气度——如此沉静，如此干练，如此登峰造极的完美管家——叫他心神不宁。
+尽管如此，到了决定命运那场比赛的早晨，布拉德伯里·费希尔吃早饭时仍觉出一阵反常的心慌。他并非软弱之辈。在华尔街，危急关头的沉着冷静是他的美谈。当年 B 与 G 集团围攻 C 与 D，他为保住 L 与 M 的控制权被迫大手笔吃进 S 与 T，他眉毛都没动一根。可今天早晨，他叉培根片愣是两次整个叉空了盘子，第三次更一叉子叉进了自己腮帮子。布利扎德那副气度——如此沉静，如此干练，如此登峰造极的完美管家——叫他心神不宁。
 
 ===Original===
 “I am jumpy today, Blizzard,” he said, forcing a laugh.
@@ -14045,9 +13800,6 @@ Gladstone Bott was awaiting him on the first tee, in company with two caddies. A
 
 ===Chinese===
 格拉德斯通·博特已在一号发球台候着他，身边带着两名球童。寒暄一句，抛一枚硬币，格拉德斯通·博特赢得先开球权，跨步上场，开始了这场较量。
-
----
-
 ===Original===
 Although there are, of course, endless subspecies in their ranks, not all of which have yet been classified by science, twenty-four handicap golfers may be stated broadly to fall into two classes, the dashing and the cautious﻿—those, that is to say, who endeavour to do every hole in a brilliant one and those who are content to win with a steady nine. Gladstone Bott was one of the cautious brigade. He fussed about for a few moments like a hen scratching gravel, then with a stiff quarter-swing sent his ball straight down the fairway for a matter of seventy yards, and it was Bradbury Fisher’s turn to drive.
 
@@ -14101,9 +13853,6 @@ The seventh was a short hole, guarded by two large bunkers between which ran a n
 
 ===Chinese===
 “差点没进，”格拉德斯通·博特说着，深深吸了一口气。
-
----
-
 ===Original===
 Bradbury Fisher looked out upon a world that swam and danced before his eyes. He had not been prepared for this sort of thing. The way things were shaping, he felt that it would hardly surprise him now if the cups were to start jumping up and snapping at Bott’s ball like starving dogs.
 
@@ -14187,9 +13936,6 @@ The thirteenth and fourteenth were halved, but Bradbury, driving another long ba
 
 ===Chinese===
 第十三、十四洞双双言和，而布拉德伯里又开出一记长球，拿下第十五洞，将比分扳平。
-
----
-
 ===Original===
 It seemed to Bradbury Fisher, as he took his stand on the sixteenth tee, that he now had the situation well in hand. At the thirteenth and fourteenth his drive had flickered, but on the fifteenth it had come back in all its glorious vigour and there appeared to be no reason to suppose that it had not come to stay. He recollected exactly how he had done that last colossal slosh, and he now prepared to reproduce the movements precisely as before. The great thing to remember was to hold the breath on the backswing and not to release it before the moment of impact. Also, the eyes should not be closed until late in the downswing. All great golfers have their little secrets, and that was Bradbury’s.
 
@@ -14207,9 +13953,6 @@ When he opened his eyes, they fell upon a horrid spectacle. Either he had closed
 
 ===Chinese===
 等他睁开眼，一幕惨象映入眼帘。不是眼睛闭得太早，就是气吐得太急——总之不知何故，那颗本该正南直去的球，正全速朝南南东方向飞驰。就在他凝望之际，球划出一道弧线落向地面，栽进了一块他平生钻过的最拒人于千里之外的长草区。而他，可是个在无数长草区里泡过大把光阴的人。
-
----
-
 ===Original===
 Leaving Gladstone Bott to continue his imitation of a spavined octogenarian rolling peanuts with a toothpick, Bradbury Fisher, followed by his caddie, set out on the long trail into the jungle.
 
@@ -14250,7 +13993,7 @@ Bradbury Fisher gazed upon the caddie, whom until now he had not had any occasio
 The caddie was not a boy. He was a man, apparently in the middle forties, with bushy eyebrows and a walrus moustache; and there was something about his appearance which suggested to Bradbury that here was a kindred spirit. He reminded Bradbury a little of Spike Huggins, the safe-blower, who had been a member of his frat at Sing-Sing. It seemed to him that this caddie could be trusted in a delicate matter involving secrecy and silence. Had he been some babbling urchin, the risk might have been too great.
 
 ===Chinese===
-这球童并非少年。是个男子，看摸样四十开外，浓眉，蓄两撇海象胡；他相貌上有某种东西向布拉德伯里暗示：眼前这是位同道中人。他让布拉德伯里隐约想起开保险柜的斯派克·哈金斯（Spike Huggins），当年在新新监狱他俩同属一个兄弟会。这样一位球童，布拉德伯里觉得，凡涉及保密与缄默的细密勾当，尽可托付。倘若换个喋喋不休的小猴崽子，风险兴许就太大了。
+这球童并非少年。是个男子，看模样四十开外，浓眉，蓄两撇海象胡；他相貌上有某种东西向布拉德伯里暗示：眼前这是位同道中人。他让布拉德伯里隐约想起开保险柜的斯派克·哈金斯（Spike Huggins），当年在新新监狱他俩同属一个兄弟会。这样一位球童，布拉德伯里觉得，凡涉及保密与缄默的细密勾当，尽可托付。倘若换个喋喋不休的小猴崽子，风险兴许就太大了。
 
 ===Original===
 “Caddie,” said Bradbury.
@@ -14538,10 +14281,7 @@ Bradbury Fisher covered his face with his hands and uttered a hollow groan.
 “My match,” said Gladstone Bott, with vindictive triumph. “I’ll trouble you to deliver that butler to me f.o.b. at my residence not later than noon tomorrow. Oh, yes, and I was forgetting. You owe me three railroads.”
 
 ===Chinese===
-“比赛是我的了，”格拉德斯通·博特说，挟着泄愤般的得意。“那就劳您大驾，明日正午之前，把那位管家按 f.o.b.（离岸交货）条件送到舍下。哦对了，差点忘了。你还欠我三条铁路。”
-
----
-
+“比赛是我的了，”格拉德斯通·博特说，挟着泄愤般的得意。“那就劳您大驾，明日正午之前，把那位管家按离岸交货（f.o.b.）条件送到舍下。哦对了，差点忘了。你还欠我三条铁路。”
 ===Original===
 Blizzard, dignified but kindly, met Bradbury in the Byzantine hall on his return home.
 
@@ -14643,9 +14383,6 @@ He wondered dully what had caused her change of plans, and came to the conclusio
 
 ===Chinese===
 “好的，先生，”布利扎德说。
-
----
-
 ===Original===
 For a man with anything on his mind, any little trouble calculated to affect the joie de vivre, there are few spots less cheering than the Customs sheds of New York. Draughts whistle dismally there﻿—now to, now fro. Strange noises are heard. Customs officials chew gum and lurk grimly in the shadows like tigers awaiting the luncheon-gong. It is not surprising that Bradbury’s spirits, low when he reached the place, should have sunk to zero long before the gangplank was lowered and the passengers began to stream down it.
 
@@ -14860,7 +14597,7 @@ Bradbury Fisher reeled.
 Bradbury Fisher was thinking﻿—and for the first time in a week without agony.
 
 ===Chinese===
-布拉德伯里·费希尔正在想——而且一周以来头一回，想得不痛不痒。
+布拉德伯里·费希尔正在想——而且一周以来头一回，想得毫不痛苦。
 
 ===Original===
 “Evangeline,” he said, gravely, “this is awkward.”
@@ -15031,8 +14768,6 @@ The Oldest Member nodded gravely.
 
 ===Chinese===
 “是啊，”智者说，“看来你把事实记得分毫不差。我这就讲的，是那故事的一篇续集，情形如下：”
-
----
 ===Original===
 You say (began the Oldest Member) that all ended happily. That was Bradbury Fisher’s opinion, too. It seemed to Bradbury in the days that followed Vosper’s taking of office as though Providence, recognizing his sterling merits, had gone out of its way to smooth the path of life for him. The weather was fine; his handicap, after remaining stationary for many years, had begun to decrease; and his old friend Rupert Worple had just come out of Sing-Sing, where he had been taking a postgraduate course, and was paying him a pleasant visit at his house in Goldenville, Long Island.
 
@@ -15272,8 +15007,6 @@ And with a silent handclasp the two friends parted.
 
 ===Chinese===
 两位朋友默默一握，就此别过。
-
----
 ===Original===
 With the going of Rupert Worple a grey cloud seemed to settle upon the glowing radiance of Bradbury Fisher’s life. Mrs. Lora Smith Maplebury duly arrived; and, having given a series of penetrating sniffs as he greeted her in the entrance-hall, dug herself in and settled down to what looked like the visit of a lifetime. And then, just as Bradbury’s cup seemed to be full to overflowing, Mrs. Fisher drew him aside one evening.
 
@@ -15399,13 +15132,11 @@ Bradbury Fisher breathed tensely.
 
 ===Chinese===
 “哦，那些蠢男人，你早就不稀罕跟他们打了。就咱俩一块儿打，那才叫好呢。”
-
----
 ===Original===
 It has always seemed to me a strange and unaccountable thing that nowadays, when gloom is at such a premium in the world’s literature and all around us stern young pessimists are bringing home the bacon with their studies in the greyly grim, no writer has thought of turning his pen to a realistic portrayal of the golfing wife. No subject could be more poignant, and yet it has been completely neglected. One can only suppose that even modern novelists feel that the line should be drawn somewhere.
 
 ===Chinese===
-在我看来始终是桩奇怪而不可解的事：当今之世，阴郁在世界文坛上如此抢手，我们身边板着脸的年轻悲观主义者们正靠一篇篇灰暗阴森的研究大把地把咸肉挣回家，却始终没有一位作家想到挥笔如实描摹“爱打高尔夫的太太”。没有哪个题材比这更锥心，可它偏偏被冷落得一干二净。只能这样猜想：就连现代小说家也觉得，笔墨总得在某处划下界限。
+在我看来始终是桩奇怪而不可解的事：当今之世，阴郁在世界文坛上如此抢手，我们身边板着脸的年轻悲观主义者们正靠一篇篇灰暗阴森的研究大把地名利双收，却始终没有一位作家想到挥笔如实描摹“爱打高尔夫的太太”。没有哪个题材比这更锥心，可它偏偏被冷落得一干二净。只能这样猜想：就连现代小说家也觉得，笔墨总得在某处划下界限。
 
 ===Original===
 Bradbury Fisher’s emotions, as he stood by the first tee watching his wife prepare to drive off, were far beyond my poor powers to describe. Compared with him at that moment, the hero of a novel of the Middle West would have seemed almost offensively chirpy. This was the woman he loved, and she was behaving in a manner that made the iron sink deep into his soul.
@@ -15520,8 +15251,6 @@ The sun was sinking as they came at last to journey’s end.
 
 ===Chinese===
 “明天下午咱们再打，”他太太说。
-
----
 ===Original===
 Bradbury Fisher was a man of steel. He endured for a week. But on the last day of the week Mrs. Fisher insisted on taking as a companion on the round Alfred, her pet Airedale. In vain Bradbury spoke of the Green Committee and their prejudice against dogs on the links. Mrs. Fisher﻿—and Bradbury, as he heard the ghastly words, glanced involuntarily up at the summer sky, as if preparing to dodge lightening bolt which could scarcely fail to punish such blasphemy﻿—said that the Green Committee were a lot of silly, fussy old men, and she had no patience with them.
 
@@ -15556,7 +15285,7 @@ Mrs. Fisher came panting up, full of concern.
 Bradbury Fisher uttered a low, bleating sound. The water had had the worst effect on the animal. Even when dry, Alfred was always a dog of powerful scent. Wet, he had become definitely one of the six best smellers. His aroma had what the advertisement-writers call “strong memory-value.”
 
 ===Chinese===
-布拉德伯里·费希尔发出一声低低的、羊咩般的声音。泡了水，对这只畜生产生了最恶劣的影响。阿尔弗雷德就算干着的时候，也一直是一身浓烈气味的狗；湿了之后，它更是笃定跻身全国六大嗅觉名犬之列。它那身“芬芳”，具有广告文案写手所谓的“强烈记忆价值”。
+布拉德伯里·费希尔发出一声低低的、羊咩般的声音。泡了水，对这只畜生产生了最恶劣的影响。阿尔弗雷德就算干着的时候，也一直是一身浓烈气味的狗；湿了之后，它更是笃定跻身“六大畅臭榜”（best smellers）之列。它那身“芬芳”，具有广告文案写手所谓的“强烈记忆价值”。
 
 ===Original===
 “Carry him? To the car, do you mean?”
@@ -15581,8 +15310,6 @@ For a long instant Bradbury hesitated. The words “Is zat so?” trembled on hi
 
 ===Chinese===
 “好吧，”他说，连咽了两口唾沫。
-
----
 ===Original===
 That night, in his du Barri bedroom, Bradbury Fisher lay sleepless far into the dawn. A crisis, he realized, had come in his domestic affairs. Things, he saw clearly, could not go on like this. It was not merely the awful spiritual agony of playing these daily rounds of golf with his wife that was so hard to endure. The real trouble was that the spectacle of her on the links was destroying his ideals, sapping away that love and respect which should have been as imperishable as steel.
 
@@ -15936,8 +15663,6 @@ Once again Bradbury felt vaguely uneasy. There was nothing in the actual dialogu
 
 ===Chinese===
 “哈！”门关上后，梅普尔伯里太太说。
-
----
 ===Original===
 Such, then, was the position of affairs in the Fisher home. And now that I have arrived thus far in my story and have shown you this man systematically deceiving the woman he had vowed﻿—at one of the most exclusive altars in New York﻿—to love and cherish, you﻿—if you are the sort of husband I hope you are﻿—must be saying to yourself: “But what of Bradbury Fisher’s conscience?” Remorse, you feel, must long since have begun to gnaw at his vitals; and the thought suggests itself to you that surely by this time the pangs of self-reproach must have interfered seriously with his short game, even if not as yet sufficiently severe to affect his driving off the tee.
 
@@ -16219,8 +15944,6 @@ He leaped from his chair and returned to the boudoir, carrying the paper.
 
 ===Chinese===
 “是啊。”布拉德伯里·费希尔说。
-
----
 ===Original===
 Of all the tainted millionaires who, after years of plundering the widow and the orphan, have devoted the evening of their life to the game of golf, few can ever have been so boisterously exhilarated as was Bradbury Fisher when, two nights later, he returned to his home. His dreams had all come true. He had won his way to the foot of the rainbow. In other words, he was the possessor of a small pewter cup, value three dollars, which he had won by beating a spavined old gentleman with one eye in the final match of the competition for the sixth sixteen at the Squashy Hollow Golf Club Invitation Tournament.
 
@@ -16742,8 +16465,6 @@ But Bradbury Fisher had left the room.
 
 ===Chinese===
 可布拉德伯里·费希尔早已出了房门。
-
----
 ===Original===
 “You rang, sir?” said Vosper, entering the Byzantine smoking-room some few minutes later.
 
@@ -16990,7 +16711,7 @@ The other stopped, wiping a heated brow. He lowered himself into the adjoining c
 “That was the vicar smashing his putter. He had a two-foot putt to halve the hole and match, and he missed it. Poor old chap, he had rotten luck all the way round, and it didn’t seem to make it any better for him that he wasn’t able to relieve his feelings in the ordinary way.
 
 ===Chinese===
-“那是牧师在摔他的推杆。他有一记两英尺的推杆，推进去便能平分此洞、平分全场，结果推丢了。可怜的老伙计，一整轮都倒透了霉，而他又没法照寻常路数痛快发泄一通，这在他似乎更难熬了。
+“那是牧师在摔他的推杆。他有一记两英尺的推杆，推进去便能平分此洞、平分全场，结果推丢了。可怜的老伙计，一整轮都倒透了霉，而他又没法照寻常路数痛快发泄一通，这在他似乎更难熬了。”
 
 ===Original===
 “I suspected some such thing,” said the Oldest Member, “from the look of his back as he was leaving the green. His walk was the walk of an overwrought soul.”
@@ -17033,9 +16754,6 @@ A snore proceeded from the next chair.
 
 ===Chinese===
 “那好，”老会员说，“我就讲讲。”
-
----
-
 ===Original===
 Chester Meredith (said the Oldest Member) was one of the nicest young fellows of my acquaintance. We had been friends ever since he had come to live here as a small boy, and I had watched him with a fatherly eye through all the more important crises of a young man’s life. It was I who taught him to drive, and when he had all that trouble in his twenty-first year with shanking his short approaches, it was to me that he came for sympathy and advice. It was an odd coincidence, therefore, that I should have been present when he fell in love.
 
@@ -17287,9 +17005,6 @@ Chester gave vent to a few manly oaths.
 
 ===Chinese===
 “你听着，这可不是桩轻松差事，”切斯特若有所思地说。“我会干，因为爱她；可除了这个，天底下再没有任何东西能让我为那只蜱虫说半句好话。好，一言为定。引见的事就拜托了，成不成？我赶时间。”
-
----
-
 ===Original===
 One of the privileges of age is that it enables a man to thrust his society on a beautiful girl without causing her to draw herself up and say “Sir!” It was not difficult for me to make the acquaintance of Miss Blakeney, and, this done, my first act was to unleash Chester on her.
 
@@ -17361,9 +17076,6 @@ I thought the best thing to do was to leave them alone together to get acquainte
 
 ===Chinese===
 我想，最好的办法是留他们俩单独熟悉熟悉。没准儿，我想，正是我在场才拘住了切斯特的发挥。我告了声便，退了下去。
-
----
-
 ===Original===
 It was some days before I saw Chester again. He came round to my cottage one night after dinner and sank into a chair, where he remained silent for several minutes.
 
@@ -17422,7 +17134,7 @@ Chester came out of his trance.
 “Love her?” he cried, his voice vibrating with emotion. “Of course I love her. Who wouldn’t love her? I’d be a silly chump not loving her. Do you know,” the boy went on, a look in his eyes like that of some young knight seeing the Holy Grail in a vision, “do you know, she is the only woman I ever met who didn’t overswing. Just a nice, crisp, snappy half-slosh, with a good full follow-through. And another thing. You’ll hardly believe me, but she waggled almost as little as George Duncan. You know how women waggle as a rule, fiddling about for a minute and a half like kittens playing with a ball of wool. Well, she just makes one firm pass with the club and then *bing*! There is none like her, none.”
 
 ===Chinese===
-“爱她？”他喊道，声音激动得发颤。“我当然爱她。谁会不爱她？不爱她我才是个大傻瓜呢。你知道吗，”小伙子接着往下说，眼里透着光，像哪位年轻骑士在幻象中望见了圣杯（Holy Grail），“你知道吗，她是我平生遇到的唯一一个不上杆过度（overswing）的女人。就是那么漂亮、干脆、利索的半抡（half-slosh），随挥（follow-through）饱满完整。还有一桩。你多半不肯信，她击球前的预摆（waggle）少得几乎赶上乔治·邓肯（George Duncan）了。你知道女人家预摆起来一般什么样——像小猫玩毛线球似的拨弄上一分半钟。她呢，持杆干脆一挥，然后“*嘭*”！举世无双，举世无双。”
+“爱她？”他喊道，声音激动得发颤。“我当然爱她。谁会不爱她？不爱她我才是个大傻瓜呢。你知道吗，”小伙子接着往下说，眼里透着光，像哪位年轻骑士在幻象中望见了圣杯（Holy Grail），“你知道吗，她是我平生遇到的唯一一个不上杆过度（overswing）的女人。就是那么漂亮、干脆、利索的半抡（half-slosh），随挥（follow-through）饱满完整。还有一桩。你多半不肯信，她击球前的预摆（waggle）少得几乎赶上乔治·邓肯（George Duncan）了。你知道女人家预摆起来一般什么样——像小猫玩毛线球似的拨弄上一分半钟。她呢，持杆干脆一挥，然后‘*嘭*’！举世无双，举世无双。”
 
 ===Original===
 “Then you have been playing golf with her?”
@@ -17537,9 +17249,6 @@ I was relieved.
 
 ===Chinese===
 “祝你好运，孩子，”我说。
-
----
-
 ===Original===
 And what of Felicia, meanwhile? She was, alas, far from returning the devotion which scorched Chester’s vital organs. He seemed to her precisely the sort of man she most disliked. From childhood up Felicia Blakeney had lived in an atmosphere of highbrowism, and the type of husband she had always seen in her daydreams was the man who was simple and straightforward and earthy and did not know whether Artbashiekeff was a suburb of Moscow or a new kind of Russian drink. A man like Chester, who on his own statement would rather read one of her mother’s novels than eat, revolted her. And his warm affection for her brother Crispin set the seal on her distaste.
 
@@ -17689,9 +17398,6 @@ He nodded.
 
 ===Chinese===
 “看我的！”切斯特·梅雷迪思言简意赅地说。
-
----
-
 ===Original===
 It was about two weeks after this that I happened to look in on Chester at his house one morning. I found him about to start for the links. As he had foreshadowed in the conversation which I have just related, he now spent most of the daylight hours on the course. In these two weeks he had gone about his task of achieving perfection with a furious energy which made him the talk of the club. Always one of the best players in the place, he had developed an astounding brilliance. Men who had played him level were now obliged to receive two and even three strokes. The pro himself, conceding one, had only succeeded in halving their match. The struggle for the President’s Cup came round once more, and Chester won it for the second time with ridiculous ease.
 
@@ -17739,9 +17445,6 @@ Again I was doubtful what view to take. It was a pretty, poetic idea, not unlike
 
 ===Chinese===
 我又拿不准该作何感想了。这主意挺美，挺有诗意，与布朗宁（Browning）的《最后的同骑》（“The Last Ride Together”）不无神似，只是不知是否全然明智。不过这不关我的事，于是我仅仅拍了拍他的肩膀，他便收拾起球包走了。
-
----
-
 ===Original===
 Owing to motives of delicacy I had not offered to accompany him on his round, and it was not till later that I learned the actual details of what occurred. At the start, it seems, the spiritual anguish which he was suffering had a depressing effect on his game. He hooked his drive off the first tee and was only enabled to get a five by means of a strong niblick shot out of the rough. At the second, the lake hole, he lost a ball in the water and got another five. It was only at the third that he began to pull himself together.
 
@@ -17752,7 +17455,7 @@ Owing to motives of delicacy I had not offered to accompany him on his round, an
 The test of a great golfer is his ability to recover from a bad start. Chester had this quality to a preeminent degree. A lesser man, conscious of being three over bogey for the first two holes, might have looked on his round as ruined. To Chester it simply meant that he had to get a couple of “birdies” right speedily, and he set about it at once. Always a long driver he excelled himself at the third. It is, as you know, an uphill hole all the way, but his drive could not have come far short of two hundred and fifty yards. A brassie-shot of equal strength and unerring direction put him on the edge of the green, and he holed out with a long putt two under bogey. He had hoped for a “birdie” and he had achieved an “eagle.”
 
 ===Chinese===
-伟大球手的试金石，是走出糟糕开局的能力。这一条，切斯特造诣超群。差一档的男人，头两洞高出柏忌三杆，多半就当这一轮泡了汤。对切斯特来说，这不过意味着得麻利抓两个‘小鸟’球（birdie），他当即动手。他本是长打的好手，第三洞更是超水平发挥。这洞你也知道，一路上坡，可他那记开球，距离离两百五十码不远。一记同样有力、方向分毫不差的布拉西把他送上果岭边缘，一记长推落洞，低于柏忌两杆收洞。他指望的是‘小鸟’，抓到手的却是‘老鹰’（eagle）。
+伟大球手的试金石，是走出糟糕开局的能力。这一条，切斯特造诣超群。差一档的男人，头两洞高出柏忌三杆，多半就当这一轮泡了汤。对切斯特来说，这不过意味着得麻利抓两个“小鸟”球（birdie），他当即动手。他本是长打的好手，第三洞更是超水平发挥。这洞你也知道，一路上坡，可他那记开球，距离离两百五十码不远。一记同样有力、方向分毫不差的布拉西把他送上果岭边缘，一记长推落洞，低于柏忌两杆收洞。他指望的是“小鸟”，抓到手的却是“老鹰”（eagle）。
 
 ===Original===
 I think that this splendid feat must have softened Felicia’s heart, had it not been for the fact that misery had by this time entirely robbed Chester of the ability to smile. Instead, therefore, of behaving in the wholesome, natural way of men who get threes at bogey five holes, he preserved a drawn, impassive countenance; and as she watched him tee up her ball, stiff, correct, polite, but to all outward appearance absolutely inhuman, the girl found herself stifling that thrill of what for a moment had been almost adoration. It was, she felt, exactly how her brother Crispin would have comported himself if he had done a hole in two under bogey.
@@ -17812,10 +17515,7 @@ Chester started. So great had been his preoccupation that he had not given a tho
 He spoke absently﻿—and, as it seemed to her, primly and without enthusiasm﻿—for the flaming idea of having a go at the course record had only just occurred to him. Once before he had done the first nine in thirty-four, but on that occasion he had not felt that curious feeling of irresistible force which comes to a golfer at the very top of his form. Then he had been aware all the time that he had been putting chancily. They had gone in, yes, but he had uttered a prayer per putt. Today he was superior to any weak doubtings. When he tapped the ball on the green, he knew it was going to sink. The course record? Why not? What a last offering to lay at her feet! She would go away, out of his life forever; she would marry some other bird; but the memory of that supreme round would remain with her as long as she breathed. When he won the Open and Amateur for the second﻿—the third﻿—the fourth time, she would say to herself, “I was with him when he dented the record for his home course!” And he had only to pick up a couple of strokes on the last nine, to do threes at holes where he was wont to be satisfied with fours. Yes, by Vardon, he would take a whirl at it.
 
 ===Chinese===
-他说话时心不在焉——而且在她听来，拘谨而没精打采——因为‘冲击球场纪录’这个灼热的念头，才刚刚在他脑中点着。从前他也有一回打出过前九三十四杆，可那一回，他没有这种登峰造极的球手才有的、那股势不可挡的奇异的力感。那时他全程心里有数：推杆全凭侥幸。球是都进了，可他一推配一段祷告。今天，他凌驾于一切软弱的疑虑之上。果岭上一碰球，他就知道它必进无疑。球场纪录？有何不可？这是献在她脚前何等极致的祭礼！她要走了，从此走出他的生命；她会嫁给别的什么鸟人；可那至高一轮的记忆，将与她的呼吸同寿。待他第二次——第三次——第四次捧起英国公开赛和业余锦标赛的桂冠时，她会对自己说：‘他在主场球场创下纪录那天，我就在他身边！’而他要做的，不过是后九再净赚两杆，在素来满足于四杆的洞上打出三杆。是的，凭哈里·瓦尔登（Harry Vardon）起誓，他要放开手脚试一把。
-
----
-
+他说话时心不在焉——而且在她听来，拘谨而没精打采——因为“冲击球场纪录”这个灼热的念头，才刚刚在他脑中点着。从前他也有一回打出过前九三十四杆，可那一回，他没有这种登峰造极的球手才有的、那股势不可挡的奇异的力感。那时他全程心里有数：推杆全凭侥幸。球是都进了，可他一推配一段祷告。今天，他凌驾于一切软弱的疑虑之上。果岭上一碰球，他就知道它必进无疑。球场纪录？有何不可？这是献在她脚前何等极致的祭礼！她要走了，从此走出他的生命；她会嫁给别的什么鸟人；可那至高一轮的记忆，将与她的呼吸同寿。待他第二次——第三次——第四次捧起英国公开赛和业余锦标赛的桂冠时，她会对自己说：“他在主场球场创下纪录那天，我就在他身边！”而他要做的，不过是后九再净赚两杆，在素来满足于四杆的洞上打出三杆。是的，凭哈里·瓦尔登（Harry Vardon）起誓，他要放开手脚试一把。
 ===Original===
 You, who are acquainted with these links, will no doubt say that the task which Chester Meredith had sketched out for himself﻿—cutting two strokes off thirty-five for the second nine﻿—was one at which Humanity might well shudder. The pro himself, who had finished sixth in the last Open Championship, had never done better than a thirty-five, playing perfect golf and being one under bogey. But such was Chester’s mood that, as he teed up on the tenth, he did not even consider the possibility of failure. Every muscle in his body was working in perfect coordination with its fellows, his wrists felt as if they were made of tempered steel, and his eyes had just that hawk-like quality which enables a man to judge his short approaches to the inch. He swung forcefully, and the ball sailed so close to the direction-post that for a moment it seemed as if it had hit it.
 
@@ -17832,7 +17532,7 @@ You, who are acquainted with these links, will no doubt say that the task which 
 Chester did not speak. He was following the flight of the ball. It sailed over the brow of the hill, and with his knowledge of the course he could tell almost the exact patch of turf on which it must have come to rest. An iron would do the business from there, and a single putt would give him the first of the “birdies” he required. Two minutes later he had holed out a six-foot putt for a three.
 
 ===Chinese===
-切斯特没有作声。他正追踪球的飞行。球掠过山坡的棱线，凭他对球场的熟稔，他几乎说得出球落定的那块草皮。从那儿一记铁杆便可成事，再一推进洞，他所需要的第一只‘小鸟’便到手了。两分钟后，他一记六英尺推杆落洞，三杆收局。
+切斯特没有作声。他正追踪球的飞行。球掠过山坡的棱线，凭他对球场的熟稔，他几乎说得出球落定的那块草皮。从那儿一记铁杆便可成事，再一推进洞，他所需要的第一只“小鸟”便到手了。两分钟后，他一记六英尺推杆落洞，三杆收局。
 
 ===Original===
 “Oo!” said Felicia again.
@@ -17856,7 +17556,7 @@ Chester walked to the eleventh tee in silence.
 “Oh, that you could watch me through life!” said Chester, but he said it to himself. His actual words were “Very well!” and he spoke them with a stiff coldness which chilled the girl.
 
 ===Chinese===
-“唉，但愿你能看我打完这一辈子！”切斯特说——不过这话是对自己说的。他实际出口的字眼是‘很好！’，而且说得又僵又冷，把姑娘凉得透透的。
+“唉，但愿你能看我打完这一辈子！”切斯特说——不过这话是对自己说的。他实际出口的字眼是“很好！”，而且说得又僵又冷，把姑娘凉得透透的。
 
 ===Original===
 The eleventh is one of the trickiest holes on the course, as no doubt you have found out for yourself. It looks absurdly simple, but that little patch of wood on the right that seems so harmless is placed just in the deadliest position to catch even the most slightly sliced drive. Chester’s lacked the austere precision of his last. A hundred yards from the tee it swerved almost imperceptibly, and, striking a branch, fell in the tangled undergrowth. It took him two strokes to hack it out and put it on the green, and then his long putt, after quivering on the edge of the hole, stayed there. For a swift instant red-hot words rose to his lips, but he caught them just as they were coming out and crushed them back. He looked at his ball and he looked at the hole.
@@ -17880,10 +17580,7 @@ Felicia uttered a deep sigh. That niblick-shot out of the rough had impressed he
 But could a girl pay such a price? When he had got that “eagle” on the third, he had looked bored. When he had missed this last putt, he had not seemed to care. “Tut!” What a word to use at such a moment! No, she felt sadly, it could not be done. To marry Chester Meredith, she told herself, would be like marrying a composite of Soames Forsyte, Sir Willoughby Patterne, and all her brother Crispin’s friends. She sighed and was silent.
 
 ===Chinese===
-可是，一个姑娘能付这样的代价吗？他在第三洞抓下‘老鹰’时，一脸的无聊。他方才丢了这记推杆，竟像全不在乎。‘啧！’这种时刻用的什么字眼！不行，她黯然想道，行不通。嫁切斯特·梅雷迪思，她对自己说，就像嫁给索米斯·福赛特（Soames Forsyte）、威洛比·帕特恩爵士（Sir Willoughby Patterne），再加上她哥哥克里斯平一干朋友的合体。她叹了口气，不再言语。
-
----
-
+可是，一个姑娘能付这样的代价吗？他在第三洞抓下“老鹰”时，一脸的无聊。他方才丢了这记推杆，竟像全不在乎。“啧！”这种时刻用的什么字眼！不行，她黯然想道，行不通。嫁切斯特·梅雷迪思，她对自己说，就像嫁给索米斯·福赛特（Soames Forsyte）、威洛比·帕特恩爵士（Sir Willoughby Patterne），再加上她哥哥克里斯平一干朋友的合体。她叹了口气，不再言语。
 ===Original===
 Chester, standing on the twelfth tee, reviewed the situation swiftly, like a general before a battle. There were seven holes to play, and he had to do these in two better than bogey. The one that faced him now offered few opportunities. It was a long, slogging, dogleg hole, and even Ray and Taylor, when they had played their exhibition game on the course, had taken fives. No opening there.
 
@@ -17907,9 +17604,6 @@ To the unthinking man, not acquainted with the layout of our links, this would n
 
 ===Chinese===
 在不了解我们球场布局、又不爱动脑子的人看来，这无疑是一桩惊天伟业。可实情是，果岭委员会（Green Committee）——多半出于对大团圆结局一种失之滥情的偏爱——给球场安排了一个相对轻松的收尾。第十六洞是再平常不过的一洞，球道（fairway）宽阔，一路下坡；第十七洞，一杆可及，打得直便毫无难处；至于第十八洞，尽管上坡的路程会蒙蔽生客、诱得不设防者第二杆误取马希铁杆而不用轻铁杆，它骨子里毫无真正的毒性。就连彼得·威拉德也偶尔能用六杆、五杆、七杆，像赛马场上轻骑缓辔那样跑完最后三洞，其中还只有两记八英尺推杆是免推落袋的。我想，正是这条硬球场的温柔尾巴，使我们球会的茶点室以满堂笑脸闻名。酒吧里天天挤满欢天喜地的男人，忘掉前十五洞的种种酷刑，喋喋不休吹嘘自己在最后三洞的作为。第十七洞尤其抚慰人心——在那儿，第二杆即便削顶滚地（topped），都有滚进洞的可能。
-
----
-
 ===Original===
 Chester Meredith was not the man to top his second on any hole, so this supreme bliss did not come his way; but he laid a beautiful mashie-shot dead and got a three; and when with his iron he put his first well on the green at the seventeenth and holed out for a two, life, for all his broken heart, seemed pretty tolerable. He now had the situation well in hand. He had only to play his usual game to get a four on the last and lower the course record by one stroke.
 
@@ -17926,7 +17620,7 @@ It was at this supreme moment of his life that he ran into the Wrecking Crew.
 You doubtless find it difficult to understand how it came about that if the Wrecking Crew were on the course at all he had not run into them long before. The explanation is that, with a regard for the etiquette of the game unusual in these miserable men, they had for once obeyed the law that enacts that foursomes shall start at the tenth. They had begun their dark work on the second nine, accordingly, at almost the exact moment when Chester Meredith was driving off at the first, and this had enabled them to keep ahead until now. When Chester came to the eighteenth tee, they were just leaving it, moving up the fairway with their caddies in mass formation and looking to his exasperated eye like one of those great race-migrations of the Middle Ages. Wherever Chester looked he seemed to see human, so to speak, figures. One was doddering about in the long grass fifty yards from the tee, others debouched to left and right. The course was crawling with them.
 
 ===Chinese===
-你八成纳闷：既然拆迁队也在球场上，他怎么会直到这会儿才撞上。解释是这样的：这伙悲惨人物难得顾念一回球场礼仪，那天竟破天荒遵守了‘四人组须自第十洞出发’的规矩。于是，差不多就在切斯特从第一洞开球的同一刻，他们在后九洞开工了他们的阴暗作业，这才得以一直保持在他前头。切斯特来到第十八洞发球台时，他们正要离开，带着各自的球童以密集队形沿球道推进，在他冒火的眼睛里，活脱脱中世纪哪一场民族大迁徙。切斯特放眼四望，似乎处处都是——姑且这么说吧——人形。一个在离发球台五十码的深草里摇摇晃晃地磨蹭，其余的向左右两翼涌开。整座球场上爬满了他们。
+你八成纳闷：既然拆迁队也在球场上，他怎么会直到这会儿才撞上。解释是这样的：这伙悲惨人物难得顾念一回球场礼仪，那天竟破天荒遵守了“四人组须自第十洞出发”的规矩。于是，差不多就在切斯特从第一洞开球的同一刻，他们在后九洞开工了他们的阴暗作业，这才得以一直保持在他前头。切斯特来到第十八洞发球台时，他们正要离开，带着各自的球童以密集队形沿球道推进，在他冒火的眼睛里，活脱脱中世纪哪一场民族大迁徙。切斯特放眼四望，似乎处处都是——姑且这么说吧——人形。一个在离发球台五十码的深草里摇摇晃晃地磨蹭，其余的向左右两翼涌开。整座球场上爬满了他们。
 
 ===Original===
 Chester sat down on the bench with a weary sigh. He knew these men. Self-centred, remorseless, deaf to all the promptings of their better nature, they never let anyone through. There was nothing to do but wait.
@@ -17969,20 +17663,17 @@ Chester drew a deep breath. His ordeal was over. That third shot, which would la
 
 ===Chinese===
 切斯特深深吸了口气。他的考验结束了。接下来那第三杆——把球径直送到洞口边的那种杆——正是他最拿手的活计。差不多从少年时代起，他就是短切击的奇才。这会儿，他就是左耳贴地也能两杆收洞。他大步上山，走到球旁。球位好得不能再好。两英寸外，草皮上有个讨厌的坑洼；球躲开了它，端端正正高踞着，向马希-尼布利克铁杆（mashie-niblick）发出微笑的邀约。切斯特蹭了蹭站位，锐利地盯住旗杆。随后他俯身击球，费利西娅屏息凝望。她整个的存在仿佛都凝在了他身上。她什么都忘了，只记得自己正在亲眼目睹一项球场纪录被打破。倘若她在这局上押了大笔银子，牵挂得也不过如此了。
-
----
-
 ===Original===
 The Wrecking Crew, meanwhile, had come to life again. They had stopped twittering about Chester’s brassie-shot and were thinking of resuming their own game. Even in foursomes where fifty yards is reckoned a good shot somebody must be away, and the man whose turn it was to play was the one who had acquired from his brother-members of the club the nickname of the First Gravedigger.
 
 ===Chinese===
-与此同时，拆迁队又还了魂。他们已不再为切斯特那记布拉西叽叽喳喳，开始寻思恢复自己的球局。即便在五十码便算好球的四人组里，也总得轮到一位先打，而此刻轮到打的那位，正是从球会同仁手里挣下‘第一掘墓人’（the First Gravedigger）诨名的那一位。
+与此同时，拆迁队又还了魂。他们已不再为切斯特那记布拉西叽叽喳喳，开始寻思恢复自己的球局。即便在五十码便算好球的四人组里，也总得轮到一位先打，而此刻轮到打的那位，正是从球会同仁手里挣下“第一掘墓人”（the First Gravedigger）诨名的那一位。
 
 ===Original===
 A word about the human wen. He was﻿—if there can be said to be grades in such a subspecies﻿—the star performer of the Wrecking Crew. The lunches of fifty-seven years had caused his chest to slip down into the mezzanine floor, but he was still a powerful man, and had in his youth been a hammer-thrower of some repute. He differed from his colleagues﻿—the Man With the Hoe, Old Father Time, and Consul, the Almost Human﻿—in that, while they were content to peck cautiously at the ball, he never spared himself in his efforts to do it a violent injury. Frequently he had cut a blue dot almost in half with his niblick. He was completely muscle-bound, so that he seldom achieved anything beyond a series of chasms in the turf, but he was always trying, and it was his secret belief that, given two or three miracles happening simultaneously, he would one of these days bring off a snifter. Years of disappointment had, however, reduced the flood of hope to a mere trickle, and when he took his brassie now and addressed the ball he had no immediate plans beyond a vague intention of rolling the thing a few yards farther up the hill.
 
 ===Chinese===
-关于这枚人身赘疣，得说上两句。他是——倘若这类亚种内部也分高下的话——拆迁队的头牌。五十七年的午饭，把他的胸膛压塌到了夹层楼面，但他仍是个有膀子力气的男人，年轻时还是个薄有声名的掷锤手。他与同僚们——‘扛锄人’（the Man With the Hoe）、‘时间老人’（Old Father Time），还有那位差点就算人的‘领事’（Consul, the Almost Human）——的不同之处在于：他们满足于小心翼翼地啄球，他却从不吝惜气力，务求对球施以暴烈的伤害。他不止一回用尼布利克把一颗带蓝点的球劈得几乎一分为二。他浑身肌肉彻底僵死，以致成就极少越出草皮上的一道道沟壑，但他始终在试，而且他心底暗暗相信：只消两三个奇迹同时发生，他总有一天能轰出惊天的一杆（snifter）。然而，经年的失望已把希望的洪流冲成一线细流，此刻他举起布拉西俯身对球，除了把那玩意往山上多滚几码的模糊意向之外，并无别的近期规划。
+关于这枚人身赘疣，得说上两句。他是——倘若这类亚种内部也分高下的话——拆迁队的头牌。五十七年的午饭，把他的胸膛压塌到了夹层楼面，但他仍是个有膀子力气的男人，年轻时还是个薄有声名的掷锤手。他与同僚们——“扛锄人”（the Man With the Hoe）、“时间老人”（Old Father Time），还有那位差点就算人的“领事”（Consul, the Almost Human）——的不同之处在于：他们满足于小心翼翼地啄球，他却从不吝惜气力，务求对球施以暴烈的伤害。他不止一回用尼布利克把一颗带蓝点的球劈得几乎一分为二。他浑身肌肉彻底僵死，以致成就极少越出草皮上的一道道沟壑，但他始终在试，而且他心底暗暗相信：只消两三个奇迹同时发生，他总有一天能轰出惊天的一杆（snifter）。然而，经年的失望已把希望的洪流冲成一线细流，此刻他举起布拉西俯身对球，除了把那玩意往山上多滚几码的模糊意向之外，并无别的近期规划。
 
 ===Original===
 The fact that he had no business to play at all till Chester had holed out did not occur to him; and even if it had occurred he would have dismissed the objection as finicking. Chester, bending over his ball, was nearly two hundred yards away﻿—or the distance of three full brassie-shots. The First Gravedigger did not hesitate. He whirled up his club as in distant days he had been wont to swing the hammer, and, with the grunt which this performance always wrung from him, brought it down.
@@ -18006,10 +17697,7 @@ For a moment his only emotion was one of dreamlike amazement. He stood looking a
 Chester, always a concentrated golfer when there was man’s work to do, had scarcely heard the crack of the brassie behind him. Certainly he had paid no attention to it. His whole mind was fixed on his stroke. He measured with his eye the distance to the pin, noted the down-slope of the green, and shifted his stance a little to allow for it. Then, with a final swift waggle, he laid his club-head behind the ball and slowly raised it. It was just coming down when the world became full of shouts of “Fore!” and something hard smote him violently on the seat of his plus-fours.
 
 ===Chinese===
-切斯特这人，碰上男子汉的活计便全神贯注，身后布拉西的爆响，他几乎没听见。自然更谈不上留意。他全部的心神都钉在那一杆上。他用眼睛丈量到旗杆的距离，记下果岭的下坡，稍稍挪了挪站姿，以作补正。然后，最后一次利落的预摆，他把杆头搁到球后，缓缓举起。杆头正落下来的当口，世界骤然充满了“Fore!（看球）”的喊声，一个硬邦邦的东西，重重砸在他灯笼裤（plus-fours）的臀位上。
-
----
-
+切斯特这人，碰上男子汉的活计便全神贯注，身后布拉西的爆响，他几乎没听见。自然更谈不上留意。他全部的心神都钉在那一杆上。他用眼睛丈量到旗杆的距离，记下果岭的下坡，稍稍挪了挪站姿，以作补正。然后，最后一次利落的预摆，他把杆头搁到球后，缓缓举起。杆头正落下来的当口，世界骤然充满了“看球！（Fore!）”的喊声，一个硬邦邦的东西，重重砸在他灯笼裤（plus-fours）的臀位上。
 ===Original===
 The supreme tragedies of life leave us momentarily stunned. For an instant which seemed an age Chester could not understand what had happened. True, he realized that there had been an earthquake, a cloudburst, and a railway accident, and that a high building had fallen on him at the exact moment when somebody had shot him with a gun, but these happenings would account for only a small part of his sensations. He blinked several times, and rolled his eyes wildly. And it was while rolling them that he caught sight of the gesticulating Wrecking Crew on the lower slopes and found enlightenment. Simultaneously, he observed his ball only a yard and a half from where it had been when he addressed it.
 
@@ -18092,7 +17780,7 @@ Quite suddenly, without knowing that she had moved, she found herself at his sid
 “Oh, to think how I misjudged you!” she wailed. “I thought you cold, stiff, formal, precise. I hated the way you sniggered when you foozled a shot. I see it all now! You were keeping it in for my sake. Can you ever forgive me?”
 
 ===Chinese===
-“哦，想想我多么错看了你！”她哭道。“我从前往了你冷淡、僵硬、拘谨、刻板。我看不惯你打砸了一杆还吃吃窃笑。如今我全明白了！你全是为了我强忍着。你能原谅我吗？”
+“哦，想想我多么错看了你！”她哭道。“我从前以为你冷淡、僵硬、拘谨、刻板。我看不惯你打砸了一杆还吃吃窃笑。如今我全明白了！你全是为了我强忍着。你能原谅我吗？”
 
 ===Original===
 Chester, as I have said, was not a very quick-minded young man, but it would have taken a duller youth than he to fail to read the message in the girl’s eyes, to miss the meaning of the pressure of her hand on his.
@@ -18177,9 +17865,6 @@ And, carelessly addressing the ball, he holed out with a light flick of his mash
 
 ===Chinese===
 说罢，他漫不经心地俯身对球，马希-尼布利克铁杆轻轻一弹，推球入洞。
-
----
-
 ===Original===
 “Chester, darling!” said Felicia.
 
@@ -18379,9 +18064,6 @@ The Oldest Member shook his snowy head sadly.
 
 ===Chinese===
 “不过我看得出来，你已急不可耐地等我开讲，那我便不再赘述开场白。”
-
----
-
 ===Original===
 To the philosophical student of golf like myself (said the Oldest Member) perhaps the most outstanding virtue of this noble pursuit is the fact that it is a medicine for the soul. Its great service to humanity is that it teaches human beings that, whatever petty triumphs they may have achieved in other walks of life, they are after all merely human. It acts as a corrective against sinful pride. I attribute the insane arrogance of the later Roman emperors almost entirely to the fact that, never having played golf, they never knew that strange, chastening humility which is engendered by a topped chip-shot. If Cleopatra had been outed in the first round of the Ladies’ Singles, we should have heard a lot less of her proud imperiousness. And, coming down to modern times, it was undoubtedly his rotten golf that kept Wallace Chesney the nice unspoiled fellow he was. For in every other respect he had everything in the world calculated to make a man conceited and arrogant. He was the best-looking man for miles around; his health was perfect; and in addition to this he was rich; danced, rode, played bridge and polo with equal skill; and was engaged to be married to Charlotte Dix. And when you saw Charlotte Dix you realized that being engaged to her would by itself have been quite enough luck for any one man.
 
@@ -18417,9 +18099,6 @@ Confidence! That was what Wallace Chesney lacked, and that, as he saw it, was th
 
 ===Chinese===
 自信！华莱士·切斯尼缺的正是这个，而照他看来，这正是高尔夫至高无上的秘诀。像追踪贤者之石的炼金术士，他永不停歇地寻求一样真能给他信心的东西。我记得他甚至试过每天早晨对自己默诵五十遍这句话：“每一天，在每一个方面，我都越来越好。”然而这谎撒得太黑，只得作罢。事实是，这人是个空想家，而第三个赛季伊始降临在他身上的那场奇异变化，我将其归因于某种自我催眠。
-
----
-
 ===Original===
 You may have noticed in your perambulations about the City a shop bearing above its door and upon its windows the legend:﻿—
 
@@ -18439,14 +18118,11 @@ a statement which is borne out by endless vistas seen through the door of every 
 
 ===Chinese===
 这句自我介绍，有穿门望去层层无尽的纵深景象为证——形形色色行话所谓“男士服装（Gents’ Wear）”琳琅满目。不过，科恩兄弟虽以各色被主人出于这样那样缘故弃绝的衣物为主要存货，其经营却不止于男士服装。这地方是座无奇不有的弃置物品博物馆。你能买到二手左轮手枪、二手刀剑、二手雨伞。双筒望远镜、衣箱、狗项圈、手杖、相框、公文包乃至养金鱼的玻璃缸，都可廉价成交。而华莱士·切斯尼碰巧经过的那个明媚春晨，橱窗里正展出一支推杆，设计之癫狂登峰造极，令他当场钉在原地，仿佛一头撞上看不见的墙，随即像一条操劳过度的鱼般喘着粗气，冲锋似的闯进了店门。
-
----
-
 ===Original===
 The shop was full of the Cohen family, sombre-eyed, smileless men with purposeful expressions; and two of these, instantly descending upon Wallace Chesney like leopards, began in swift silence to thrust him into a suit of yellow tweed. Having worked the coat over his shoulders with a shoehorn, they stood back to watch the effect.
 
 ===Chinese===
-店里满是科恩家的男丁，个个眼色阴沉、不带笑容、神情果决；其中两位如豹子般即时扑向华莱士·切斯尼，以迅捷的沉默把他往一套黄色粗花呢西装里硬塞。
+店里满是科恩家的男丁，个个眼色阴沉、不带笑容、神情果决；其中两位如豹子般即时扑向华莱士·切斯尼，以迅捷的沉默把他往一套黄色粗花呢西装里硬塞。他们用鞋拔子把上衣硬撬过他的肩膀，随后退后一步端详效果。
 
 ===Original===
 “A beautiful fit,” announced Isidore Cohen.
@@ -18476,7 +18152,7 @@ The shop was full of the Cohen family, sombre-eyed, smileless men with purposefu
 Wallace, when he had struggled out of the coat and was able to breathe, said that he had come in to buy a putter. Isidore thereupon sold him the putter, a dog collar, and a set of studs, and Irving sold him a fireman’s helmet: and he was about to leave when their elder brother Lou, who had just finished fitting out another customer, who had come in to buy a cap, with two pairs of trousers and a miniature aquarium for keeping newts in, saw that business was in progress and strolled up. His fathomless eye rested on Wallace, who was toying feebly with the putter.
 
 ===Chinese===
-华莱士从上衣里挣扎出来、总算能喘上气之后，说自己进来是想买支推杆。伊西多当即把推杆卖给了他，外加一条狗项圈和一副衬衫饰扣；欧文又卖给他一顶消防员头盔：他正要走，他们的大哥卢（Lou）——卢刚打发完另一位客人，那人是进来买便帽的，最终被置办了两条长裤和一座养蝾螈的迷你水族箱——见有生意正在做成，便踱了过来。
+华莱士从上衣里挣扎出来、总算能喘上气之后，说自己进来是想买支推杆。伊西多当即把推杆卖给了他，外加一条狗项圈和一副衬衫饰扣；欧文又卖给他一顶消防员头盔：他正要走，他们的大哥卢（Lou）——卢刚打发完另一位客人，那人是进来买便帽的，最终被置办了两条长裤和一座养蝾螈的迷你水族箱——见有生意正在做成，便踱了过来。他深不可测的目光落在正有气无力把玩推杆的华莱士身上。
 
 ===Original===
 “You play golf?” asked Lou. “Then looka here!”
@@ -18597,9 +18273,6 @@ True, the things might have been a shade less gaudy: they might perhaps have hit
 
 ===Chinese===
 “多少钱？”他口齿含混地咕哝道。科恩兄弟们随即面色凛然地围拢过来，人手一册笔记本、一支铅笔。
-
----
-
 ===Original===
 In predicting a stormy reception for his new apparel, Wallace Chesney had not been unduly pessimistic. The moment he entered the clubhouse Disaffection reared its ugly head. Friends of years’ standing called loudly for the committee, and there was a small and vehement party of the left wing, headed by Raymond Gandle, who was an artist by profession, and consequently had a sensitive eye, which advocated the tearing off and public burial of the obnoxious garment. But, prepared as he had been for some such demonstration on the part of the coarser-minded, Wallace had hoped for better things when he should meet Charlotte Dix, the girl who loved him. Charlotte, he had supposed, would understand and sympathize.
 
@@ -18671,9 +18344,6 @@ Charlotte opened her eyes incredulously.
 
 ===Chinese===
 “那就只剩一个办法：由我来同你打一局，把它们赢过来。来嘛，华利（Wally），拿出点运动家风度。我让你半杆，同你赌你这一整套装束——马裤、红外套、小圆帽，还有那条带蛇头搭扣的腰带。我敢肯定，这些东西当时必是同马裤成套的。成不成交？”
-
----
-
 ===Original===
 Strolling on the clubhouse terrace some two hours later, Raymond Gandle encountered Charlotte and Wallace coming up from the eighteenth green.
 
@@ -18703,9 +18373,6 @@ Strolling on the clubhouse terrace some two hours later, Raymond Gandle encounte
 
 ===Chinese===
 “它们倒叫*我*脖子疼，”雷蒙德·甘德尔说。
-
----
-
 ===Original===
 To the thinking man nothing is more remarkable in this life than the way in which Humanity adjusts itself to conditions which at their outset might well have appeared intolerable. Some great cataclysm occurs, some storm or earthquake, shaking the community to its foundations; and after the first pardonable consternation one finds the sufferers resuming their ordinary pursuits as if nothing had happened. There have been few more striking examples of this adaptability than the behaviour of the members of our golf club under the impact of Wallace Chesney’s Plus Fours. For the first few days it is not too much to say that they were stunned. Nervous players sent their caddies on in front of them at blind holes, so that they might be warned in time of Wallace’s presence ahead and not have him happening to them all of a sudden. And even the pro was not unaffected. Brought up in Scotland in an atmosphere of tartan kilts, he nevertheless winced, and a startled “Hoots!” was forced from his lips when Wallace Chesney suddenly appeared in the valley as he was about to drive from the fifth tee.
 
@@ -18729,9 +18396,6 @@ And yet﻿—
 
 ===Chinese===
 然而——
-
----
-
 ===Original===
 The first inkling I received that anything was wrong came through a chance meeting with Raymond Gandle, who happened to pass my gate on his way back from the links just as I drove up in my taxi: for I had been away from home for many weeks on a protracted business tour. I welcomed Gandle’s advent and invited him in to smoke a pipe and put me abreast of local gossip. He came readily enough﻿—and seemed, indeed, to have something on his mind and to be glad of the opportunity of revealing it to a sympathetic auditor.
 
@@ -18947,9 +18611,6 @@ And the stricken girl burst into an uncontrollable fit of sobbing. And realizing
 
 ===Chinese===
 这位心碎的姑娘随即迸发出一阵无法遏止的抽泣。我明白，事情既已到这步田地，我已无能为力，便默默握了握她的手，离开了她。
-
----
-
 ===Original===
 But though it seemed hopeless I decided to persevere. I turned my steps towards Wallace Chesney’s bungalow, resolved to make one appeal to the man’s better feelings. He was in his sitting-room when I arrived, polishing a putter: and it seemed significant to me even in that tense moment that the putter was quite an ordinary one, such as any capable player might use. In the brave old happy days of his dudhood, the only putters you ever found in the society of Wallace Chesney were patent self-adjusting things that looked like croquet mallets that had taken the wrong turning in childhood.
 
@@ -19093,9 +18754,6 @@ Wallace Chesney shook his head despondently.
 
 ===Chinese===
 “那就无计可施了，”我悲哀地说。
-
----
-
 ===Original===
 All the medal competitions at our club are, as you know, important events; but, as you are also aware, none of them is looked forward to so keenly or contested so hotly as the one in July. At the beginning of the year of which I am speaking, Raymond Gandle had been considered the probable winner of the fixture; but as the season progressed and Wallace Chesney’s skill developed to such a remarkable extent most of us were reluctantly inclined to put our money on the latter. Reluctantly, because Wallace’s unpopularity was now so general that the thought of his winning was distasteful to all. It grieved me to see how cold his fellow-members were towards him. He drove off from the first tee without a preliminary handclap; and, though the drive was of admirable quality and nearly carried the green, there was not a single cheer. I noticed Charlotte Dix among the spectators. The poor girl was looking sad and wan.
 
@@ -19131,9 +18789,6 @@ The couples were now moving off with smooth rapidity, and the course was dotted 
 
 ===Chinese===
 各组此刻正顺畅利落地陆续出发，球场上星罗棋布着球手与随行观众的身影。观众中相当一部分决定追随雷蒙德·甘德尔的战绩，但远为多数的人紧随华莱士——他从第一洞起便表明，甘德尔或随便谁都须交出一张极漂亮的记分卡才能赢他。他前九洞四十一杆，高出柏忌两杆；又借一记精彩的第二杆——球落在距旗杆不足一英尺处——在第十洞以三杆收官，而那洞打四杆已算好成绩。我提这些，是想说明抵达那座短水障洞时，华莱士·切斯尼正处于巅峰状态。甚至彼得·威拉德丢了球、害他不得不放后一组先行这一事实，也不足以搅扰他。
-
----
-
 ===Original===
 The course has been rearranged since, but at that time the lake-hole, which is now the second, was the eleventh, and was generally looked on as the crucial hole in a medal round. Wallace no doubt realized this, but the knowledge did not seem to affect him. He lit his pipe with the utmost coolness; and, having replaced the matchbox in his hip-pocket, stood smoking nonchalantly as he waited for the couple in front to get off the green.
 
@@ -19372,33 +19027,30 @@ Wallace Chesney stood on the tee watching the spot in the water where his third 
 “I’m going to get a ball over if I stay here all night,” cried Wallace Chesney, gaily, and the crowd echoed his mirth. On the face of Charlotte Dix was the look of a mother whose prodigal son has rolled into the old home once more. She caught Wallace’s eyes and gesticulated to him blithely.
 
 ===Chinese===
-“哪怕在这儿耗上一整夜，我也要把一颗球打过水去！”华莱士·切斯尼欢畅地喊道，人群也应和着他的欢腾。
+“哪怕在这儿耗上一整夜，我也要把一颗球打过水去！”华莱士·切斯尼欢畅地喊道，人群也应和着他的欢腾。夏洛特·迪克斯脸上带着这样一种母亲的神情：她的浪子又滚回了老家。她接住华莱士的目光，欢快地朝他打着比划。
 
 ===Original===
 “The cripple says he’ll give you a stroke a hole, Wally!” she shouted.
 
 ===Chinese===
-夏洛特·迪克斯脸上带着这样一种母亲的神情：她的浪子又滚回了老家。她接住华莱士的目光，欢快地朝他打着比划。
+“瘸子说了，他愿意让你每洞一杆了，华利！”她喊道。
 
 ===Original===
 “I’m ready for him!” bellowed Wallace.
 
 ===Chinese===
-“瘸子说了，他愿意让你每洞一杆了，华利！”她喊道。
+“我随时奉陪！”华莱士吼道。
 
 ===Original===
 “Hard *luck*!” said Peter Willard.
 
 ===Chinese===
-“我随时奉陪！”华莱士吼道。
-
----
-
+“真不*走运*！”彼得·威拉德说。
 ===Original===
 Under their bush the Plus Fours, charred and dripping, lurked unnoticed. But Wallace Chesney saw them. They caught his eye as he sliced his eleventh into the marshes on the right. It seemed to him that they looked sullen. Disappointed. Baffled.
 
 ===Chinese===
-灌木丛下，灯笼裤烧得焦黑、滴着水，潜伏在那里无人留意。但华莱士·切斯尼望见了它们。他把第十一洞开球右曲进右侧沼泽时，它们攫住了他的目光。他觉得它们看上去怏怏不乐。失望。受挫。
+灌木丛下，灯笼裤烧得焦黑、滴着水，潜伏在那里无人留意。但华莱士·切斯尼望见了它们。他把第十一杆右曲进右侧沼泽时，它们攫住了他的目光。他觉得它们看上去怏怏不乐。失望。受挫。
 
 ===Original===
 Wallace Chesney was himself again.
@@ -19412,7 +19064,7 @@ Wallace Chesney was himself again.
 Down on the new bowling-green behind the clubhouse some sort of competition was in progress. The seats about the smooth strip of turf were crowded, and the weak-minded yapping of the patients made itself plainly audible to the Oldest Member as he sat in his favourite chair in the smoking-room. He shifted restlessly, and a frown marred the placidity of his venerable brow. To the Oldest Member a golf club was a golf club, and he resented the introduction of any alien element. He had opposed the institution of tennis-courts; and the suggestion of a bowling-green had stirred him to his depths.
 
 ===Chinese===
-会所后面新辟的滚木球草坪（bowling-green）上，正进行着某种比赛。那片平整草带四周的座位座无虚席，那帮头脑简单的「病号」汪汪吠叫般的聒噪，清清楚楚传进了坐在吸烟室心爱座椅里的老会员（Oldest Member）耳中。他不安地挪动着身子，一道皱眉破坏了他那尊贵前额的平和。在老会员看来，高尔夫球会就该是高尔夫球会，他对任何异类因素的引入都心怀不满。修建网球场一事他反对过；而滚木球草坪的提议，更是把他激荡到了心灵深处。
+会所后面新辟的滚木球草坪（bowling-green）上，正进行着某种比赛。那片平整草带四周的座位座无虚席，那帮头脑简单的“病号”汪汪吠叫般的聒噪，清清楚楚传进了坐在吸烟室心爱座椅里的老会员（Oldest Member）耳中。他不安地挪动着身子，一道皱眉破坏了他那尊贵前额的平和。在老会员看来，高尔夫球会就该是高尔夫球会，他对任何异类因素的引入都心怀不满。修建网球场一事他反对过；而滚木球草坪的提议，更是把他激荡到了心灵深处。
 
 ===Original===
 A young man in spectacles came into the smoking-room. His high forehead was aglow, and he lapped up a ginger-ale with the air of one who considers that he had earned it.
@@ -19424,7 +19076,7 @@ A young man in spectacles came into the smoking-room. His high forehead was aglo
 “Capital exercise!” he said, beaming upon the Oldest Member.
 
 ===Chinese===
-「好极了的运动！」他说，满面春风地朝老会员笑着。
+“好极了的运动！”他说，满面春风地朝老会员笑着。
 
 ===Original===
 The Oldest Member laid down his *Vardon on Casual Water*, and peered suspiciously at his companion.
@@ -19436,19 +19088,19 @@ The Oldest Member laid down his *Vardon on Casual Water*, and peered suspiciousl
 “What did you go round in?” he asked.
 
 ===Chinese===
-「你一圈打下来多少杆？」他问。
+“你一圈打下来多少杆？”他问。
 
 ===Original===
 “Oh, I wasn’t playing golf,” said the young man. “Bowls.”
 
 ===Chinese===
-「哦，我没打高尔夫。」年轻人说。「打滚木球（bowls）。」
+“哦，我没打高尔夫。”年轻人说。“打滚木球（bowls）。”
 
 ===Original===
 “A nauseous pursuit!” said the Oldest Member, coldly, and resumed his reading.
 
 ===Chinese===
-「一项令人作呕的营生！」老会员冷冷说完，重新看起书来。
+“一项令人作呕的营生！”老会员冷冷说完，重新看起书来。
 
 ===Original===
 The young man seemed nettled.
@@ -19460,13 +19112,13 @@ The young man seemed nettled.
 “I don’t know why you should say that,” he retorted. “It’s a splendid game.”
 
 ===Chinese===
-「我不明白您凭什么这么说。」他反唇相讥。「这是一项顶呱呱的运动。」
+“我不明白您凭什么这么说。”他反唇相讥。“这是一项顶呱呱的运动。”
 
 ===Original===
 “I rank it,” said the Oldest Member, “with the juvenile pastime of marbles.”
 
 ===Chinese===
-「我把它，」老会员说，「与打弹子这种少儿游戏归作一类。」
+“我把它，”老会员说，“与打弹子这种少儿游戏归作一类。”
 
 ===Original===
 The young man pondered for some moments.
@@ -19478,67 +19130,67 @@ The young man pondered for some moments.
 “Well, anyway,” he said at length, “it was good enough for Drake.”
 
 ===Chinese===
-「反正，」他终于开口，「德雷克（Drake）都觉得它够好呢。」
+“反正，”他终于开口，“德雷克（Drake）都觉得它够好呢。”
 
 ===Original===
 “As I have not the pleasure of the acquaintance of your friend Drake, I am unable to estimate the value of his endorsement.”
 
 ===Chinese===
-「不才与你那位德雷克朋友素昧平生，无从估量他这份认可的分量。」
+“不才与你那位德雷克朋友素昧平生，无从估量他这份认可的分量。”
 
 ===Original===
 “*The* Drake. The Spanish Armada Drake. He was playing bowls on Plymouth Hoe when they told him that the Armada was in sight. ‘There is time to finish the game,’ he replied. That’s what Drake thought of bowls.”
 
 ===Chinese===
-「是*那位*德雷克。大战西班牙无敌舰队（Spanish Armada）的那个德雷克。人家告诉他无敌舰队已经遥遥在望时，他正在普利茅斯高地（Plymouth Hoe）打滚木球。『有的是工夫打完这一局，』他答道。德雷克对滚木球就是这般看法。」
+“是*那位*德雷克。大战西班牙无敌舰队（Spanish Armada）的那个德雷克。人家告诉他无敌舰队已经遥遥在望时，他正在普利茅斯高地（Plymouth Hoe）打滚木球。‘有的是工夫打完这一局，’他答道。德雷克对滚木球就是这般看法。”
 
 ===Original===
 “If he had been a golfer, he would have ignored the Armada altogether.”
 
 ===Chinese===
-「他若是个打高尔夫的，压根就不会把无敌舰队当回事。」
+“他若是个打高尔夫的，压根就不会把无敌舰队当回事。”
 
 ===Original===
 “It’s easy enough to say that,” said the young man, with spirit, “but can the history of golf show a parallel case?”
 
 ===Chinese===
-「这么说当然轻巧。」年轻人斗志昂扬地说，「可高尔夫的历史上拿得出一个类似的例子吗？」
+“这么说当然轻巧。”年轻人斗志昂扬地说，“可高尔夫的历史上拿得出一个类似的例子吗？”
 
 ===Original===
 “A million, I should imagine.”
 
 ===Chinese===
-「我料想有一百万个。」
+“我料想有一百万个。”
 
 ===Original===
 “But you’ve forgotten them, eh?” said the young man, satirically.
 
 ===Chinese===
-「可你都忘光了，嗯？」年轻人讥诮地说。
+“可你都忘光了，嗯？”年轻人讥诮地说。
 
 ===Original===
 “On the contrary,” said the Oldest Member. “As a typical instance, neither more nor less remarkable than a hundred others, I will select the story of Rollo Podmarsh.” He settled himself comfortably in his chair, and placed the tips of his fingers together. “This Rollo Podmarsh﻿—”
 
 ===Chinese===
-「恰恰相反。」老会员说。「作为一桩典型案例——既不比上百个别的例子更出奇，也不比它们逊色——我就挑罗洛·波德马什（Rollo Podmarsh）的故事吧。」他在椅子里舒舒服服坐定，十指指尖对指尖地搭在一起。「这位罗洛·波德马什——」
+“恰恰相反。”老会员说。“作为一桩典型案例——既不比上百个别的例子更出奇，也不比它们逊色——我就挑罗洛·波德马什（Rollo Podmarsh）的故事吧。”他在椅子里舒舒服服坐定，十指指尖对指尖地搭在一起。“这位罗洛·波德马什——”
 
 ===Original===
 “No, I say!” protested the young man, looking at his watch.
 
 ===Chinese===
-「哎呀，这不行吧！」年轻人看了看表，抗议道。
+“哎呀，这不行吧！”年轻人看了看表，抗议道。
 
 ===Original===
 “This Rollo Podmarsh﻿—”
 
 ===Chinese===
-「这位罗洛·波德马什——」
+“这位罗洛·波德马什——”
 
 ===Original===
 “Yes, but﻿—”
 
 ===Chinese===
-「是，可是——」
+“是，可是——”
 
 ===Original===
 This Rollo Podmarsh (said the Oldest Member) was the only son of his mother, and she was a widow; and like other young men in that position he had rather allowed a mother’s tender care to take the edge off what you might call his rugged manliness. Not to put too fine a point on it, he had permitted his parent to coddle him ever since he had been in the nursery; and now, in his twenty-eighth year, he invariably wore flannel next his skin, changed his shoes the moment they got wet, and﻿—from September to May, inclusive﻿—never went to bed without partaking of a bowl of hot arrowroot. Not, you would say, the stuff of which heroes are made. But you would be wrong. Rollo Podmarsh was a golfer, and consequently pure gold at heart; and in his hour of crisis all the good in him came to the surface.
@@ -19562,34 +19214,31 @@ Mary Kent was the daughter of an old schoolfriend of Mrs. Podmarsh, and she had
 “He is a strict teetotaller,” said Mrs. Podmarsh.
 
 ===Chinese===
-「他是个严格的戒酒主义者。」波德马什太太说。
+“他是个严格的戒酒主义者。”波德马什太太说。
 
 ===Original===
 “Really?”
 
 ===Chinese===
-「真的？」
+“真的？”
 
 ===Original===
 “And has never smoked in his life.”
 
 ===Chinese===
-「而且生平从不吸烟。」
+“而且生平从不吸烟。”
 
 ===Original===
 “Fancy that!”
 
 ===Chinese===
-「真想不到！」
+“真想不到！”
 
 ===Original===
 “But here is the dear boy now,” said Mrs. Podmarsh, fondly.
 
 ===Chinese===
-「瞧，宝贝儿子这不来了。」波德马什太太怜爱地说。
-
----
-
+“瞧，宝贝儿子这不来了。”波德马什太太怜爱地说。
 ===Original===
 Down the road towards them was coming a tall, well-knit figure in a Norfolk coat and grey flannel trousers. Over his broad shoulders was suspended a bag of golf clubs.
 
@@ -19600,7 +19249,7 @@ Down the road towards them was coming a tall, well-knit figure in a Norfolk coat
 “Is *that* Mr. Podmarsh?” exclaimed Mary.
 
 ===Chinese===
-「*那位*就是波德马什先生？」玛丽惊呼道。
+“*那位*就是波德马什先生？”玛丽惊呼道。
 
 ===Original===
 She was surprised. After all she had been listening to about the arrowroot and the flannel next the skin and the rest of it, she had pictured the son of the house as a far weedier specimen. She had been expecting to meet a small, slender young man with an eyebrow moustache and pince-nez; and this person approaching might have stepped straight out of Jack Dempsey’s training-camp.
@@ -19612,13 +19261,13 @@ She was surprised. After all she had been listening to about the arrowroot and t
 “Does he play golf?” asked Mary, herself an enthusiast.
 
 ===Chinese===
-「他打高尔夫吗？」玛丽问，她自己就是个狂热的爱好者。
+“他打高尔夫吗？”玛丽问，她自己就是个狂热的爱好者。
 
 ===Original===
 “Oh, yes,” said Mrs. Podmarsh. “He makes a point of going out on the links once a day. He says the fresh air gives him such an appetite.”
 
 ===Chinese===
-「哦，打的。」波德马什太太说。「他坚持每天上一次林克斯球场。他说新鲜空气让他胃口好得不得了。」
+“哦，打的。”波德马什太太说。“他坚持每天上一次林克斯球场。他说新鲜空气让他胃口好得不得了。”
 
 ===Original===
 Mary, who had taken a violent dislike to Rollo on the evidence of his mother’s description of his habits, had softened towards him on discovering that he was a golfer. She now reverted to her previous opinion. A man who could play the noble game from such ignoble motives was beyond the pale.
@@ -19630,13 +19279,13 @@ Mary, who had taken a violent dislike to Rollo on the evidence of his mother’s
 “Rollo is exceedingly good at golf,” proceeded Mrs. Podmarsh. “He scores more than a hundred and twenty every time, while Mr. Jenkinson, who is supposed to be one of the best players in the club, seldom manages to reach eighty. But Rollo is very modest﻿—modesty is one of his best qualities﻿—and you would never guess he was so skilful unless you were told.
 
 ===Chinese===
-「罗洛的高尔夫打得棒极了。」波德马什太太接着说。「他每回都能打出一百二十多杆，而詹金森先生（Mr. Jenkinson）——公认是球会里数一数二的球员——却很少能上到八十杆。不过罗洛十分谦虚——谦虚是他最优秀的品质之一——若不是有人告诉你，你绝对猜不到他有这么高的造诣。」
+“罗洛的高尔夫打得棒极了。”波德马什太太接着说。“他每回都能打出一百二十多杆，而詹金森先生（Mr. Jenkinson）——公认是球会里数一数二的球员——却很少能上到八十杆。不过罗洛十分谦虚——谦虚是他最优秀的品质之一——若不是有人告诉你，你绝对猜不到他有这么高的造诣。”
 
 ===Original===
 “Well, Rollo darling, did you have a nice game? You didn’t get your feet wet, I hope? This is Mary Kent, dear.”
 
 ===Chinese===
-「哎，罗洛宝贝，球打得开心吗？脚没弄湿吧，我希望？这是玛丽·肯特，亲爱的。」
+“哎，罗洛宝贝，球打得开心吗？脚没弄湿吧，我希望？这是玛丽·肯特，亲爱的。”
 
 ===Original===
 Rollo Podmarsh shook hands with Mary. And at her touch the strange dizzy feeling which had come over him at the sight of her suddenly became increased a thousandfold. As I see that you are consulting your watch once more, I will not describe his emotions as exhaustively as I might. I will merely say that he had never felt anything resembling this sensation of dazed ecstasy since the occasion when a twenty-foot putt of his, which had been going well off the line, as his putts generally did, had hit a worm-cast sou’-sou’-east of the hole and popped in, giving him a snappy six. Rollo Podmarsh, as you will have divined, was in love at first sight. Which makes it all the sadder to think Mary at the moment was regarding him as an outcast and a blister.
@@ -19654,7 +19303,7 @@ Mrs. Podmarsh, having enfolded her son in a vehement embrace, drew back with a 
 “Rollo!” she cried. “You smell of tobacco-smoke.”
 
 ===Chinese===
-「罗洛！」她喊道。「你身上有烟草味。」
+“罗洛！”她喊道。“你身上有烟草味。”
 
 ===Original===
 Rollo looked embarrassed.
@@ -19666,7 +19315,7 @@ Rollo looked embarrassed.
 “Well, the fact is, mother﻿—”
 
 ===Chinese===
-「呃，妈，是这样的——」
+“呃，妈，是这样的——”
 
 ===Original===
 A hard protuberance in his coat-pocket attracted Mrs. Podmarsh’s notice. She swooped and drew out a big-bowled pipe.
@@ -19678,46 +19327,43 @@ A hard protuberance in his coat-pocket attracted Mrs. Podmarsh’s notice. She 
 “Rollo!” she exclaimed, aghast.
 
 ===Chinese===
-「罗洛！」她惊骇地叫道。
+“罗洛！”她惊骇地叫道。
 
 ===Original===
 “Well, the fact is, mother﻿—”
 
 ===Chinese===
-「呃，妈，是这样的——」
+“呃，妈，是这样的——”
 
 ===Original===
 “Don’t you know,” cried Mrs. Podmarsh, “that smoking is poisonous, and injurious to health?”
 
 ===Chinese===
-「你难道不知道，」波德马什太太嚷道，「吸烟有毒、有害健康吗？」
+“你难道不知道，”波德马什太太嚷道，“吸烟有毒、有害健康吗？”
 
 ===Original===
 “Yes. But the fact is, mother﻿—”
 
 ===Chinese===
-「知道。可是，妈，是这样的——」
+“知道。可是，妈，是这样的——”
 
 ===Original===
 “It causes nervous dyspepsia, sleeplessness, gnawing of the stomach, headache, weak eyes, red spots on the skin, throat irritation, asthma, bronchitis, heart failure, lung trouble, catarrh, melancholy, neurasthenia, loss of memory, impaired willpower, rheumatism, lumbago, sciatica, neuritis, heartburn, torpid liver, loss of appetite, enervation, lassitude, lack of ambition, and falling out of hair.”
 
 ===Chinese===
-「吸烟会导致神经性消化不良、失眠、胃部啃噬感、头痛、视力衰弱、皮肤红斑、咽喉刺痒、哮喘、支气管炎、心力衰竭、肺疾、黏膜炎、忧郁症、神经衰弱、记忆丧失、意志薄弱、风湿病、腰痛、坐骨神经痛、神经炎、胃灼热、肝倦怠、食欲丧失、元气耗竭、倦怠乏力、缺乏进取心，以及脱发。」
+“吸烟会导致神经性消化不良、失眠、胃部啃噬感、头痛、视力衰弱、皮肤红斑、咽喉刺痒、哮喘、支气管炎、心力衰竭、肺疾、黏膜炎、忧郁症、神经衰弱、记忆丧失、意志薄弱、风湿病、腰痛、坐骨神经痛、神经炎、胃灼热、肝倦怠、食欲丧失、元气耗竭、倦怠乏力、缺乏进取心，以及脱发。”
 
 ===Original===
 “Yes, I know, mother. But the fact is, Ted Ray smokes all the time he’s playing, and I thought it might improve my game.”
 
 ===Chinese===
-「知道，妈，我全知道。可是，是这样的：泰德·雷（Ted Ray）打球时从头到尾烟不离口，我想这兴许能让我的球技长进。」
+“知道，妈，我全知道。可是，是这样的：泰德·雷（Ted Ray）打球时从头到尾烟不离口，我想这兴许能让我的球技长进。”
 
 ===Original===
 And it was at these splendid words that Mary Kent felt for the first time that something might be made of Rollo Podmarsh. That she experienced one-millionth of the fervour which was gnawing at his vitals I will not say. A woman does not fall in love in a flash like a man. But at least she no longer regarded him with loathing. On the contrary, she found herself liking him. There was, she considered, the right stuff in Rollo. And if, as seemed probable from his mother’s conversation, it would take a bit of digging to bring it up, well﻿—she liked rescue-work and had plenty of time.
 
 ===Chinese===
 而正是在这句豪言壮语上，玛丽·肯特头一回觉得，罗洛·波德马什这人是块可以造就的材料。要说她也体会到了正啃啮他脏腑的那股炽情的百万分之一，我不敢讲。女人不像男人，不会电光石火间便堕入情网。但至少她不再用厌恶的眼光看他了。恰恰相反，她发觉自己喜欢上他了。她认定罗洛身上有块真材实料。倘若——从他母亲的谈吐看多半如此——要把这块料挖掘出土还得费一番功夫，唔——她喜欢抢救工程，而且有的是时间。
-
----
-
 ===Original===
 Mr. Arnold Bennett, in a recent essay, advises young bachelors to proceed with a certain caution in matters of the heart. They should, he asserts, first decide whether or not they are ready for love; then, whether it is better to marry earlier or later; thirdly, whether their ambitions are such that a wife will prove a hindrance to their career. These romantic preliminaries concluded, they may grab a girl and go to it. Rollo Podmarsh would have made a tough audience for these precepts. Since the days of Antony and Cleopatra probably no one had ever got more swiftly off the mark. One may say that he was in love before he had come within two yards of the girl. And each day that passed found him more nearly up to his eyebrows in the tender emotion.
 
@@ -19740,7 +19386,7 @@ One evening, when they had gone out into the garden together to look at the new 
 “Talking of earwigs, Miss Kent,” he said, in a low, musical voice, “have you ever been in love?”
 
 ===Chinese===
-「说起蠼螋，肯特小姐，」他用一种低沉悦耳的嗓音说，「你可曾恋爱过？」
+“说起蠼螋，肯特小姐，”他用一种低沉悦耳的嗓音说，“你可曾恋爱过？”
 
 ===Original===
 Mary was silent for a moment before replying.
@@ -19752,58 +19398,55 @@ Mary was silent for a moment before replying.
 “Yes, once. When I was eleven. With a conjurer who came to perform at my birthday-party. He took a rabbit and two eggs out of my hair, and life seemed one grand sweet song.”
 
 ===Chinese===
-「有过，一次。十一岁那年。对象是一位来我生日宴会上表演的魔术师。他从我的头发里变出一只兔子和两个鸡蛋，人生俨然一首宏大而甜美的歌。」
+“有过，一次。十一岁那年。对象是一位来我生日宴会上表演的魔术师。他从我的头发里变出一只兔子和两个鸡蛋，人生俨然一首宏大而甜美的歌。”
 
 ===Original===
 “Never since then?”
 
 ===Chinese===
-「打那以后再没有过？」
+“打那以后再没有过？”
 
 ===Original===
 “Never.”
 
 ===Chinese===
-「再没有。」
+“再没有。”
 
 ===Original===
 “Suppose﻿—just for the sake of argument﻿—suppose you ever did love anyone﻿—er﻿—what sort of man would it be?”
 
 ===Chinese===
-「假如——只是为了便于讨论——假如你当真爱上了什么人——呃——那会是个什么样的男人呢？」
+“假如——只是为了便于讨论——假如你当真爱上了什么人——呃——那会是个什么样的男人呢？”
 
 ===Original===
 “A hero,” said Mary, promptly.
 
 ===Chinese===
-「英雄。」玛丽应声而答。
+“英雄。”玛丽应声而答。
 
 ===Original===
 “A hero?” said Rollo, somewhat taken aback. “What sort of hero?”
 
 ===Chinese===
-「英雄？」罗洛说，多少有些措手不及。「什么样的英雄？」
+“英雄？”罗洛说，多少有些措手不及。“什么样的英雄？”
 
 ===Original===
 “Any sort. I could only love a really brave man﻿—a man who had done some wonderful heroic action.”
 
 ===Chinese===
-「什么样的都行。我只可能爱上一个真正勇敢的男人——一个做出过什么惊天动地的英雄事迹的男人。」
+“什么样的都行。我只可能爱上一个真正勇敢的男人——一个做出过什么惊天动地的英雄事迹的男人。”
 
 ===Original===
 “Shall we go in?” said Rollo, hoarsely. “The air is a little chilly.”
 
 ===Chinese===
-「我们进屋去好吗？」罗洛嗓音沙哑地说。「空气有点凉。」
+“我们进屋去好吗？”罗洛嗓音沙哑地说。“空气有点凉。”
 
 ===Original===
 We have now, therefore, arrived at a period in Rollo Podmarsh’s career which might have inspired those lines of Henley’s about “the night that covers me, black as the pit from pole to pole.” What with one thing and another, he was in an almost Job-like condition of despondency. I say “one thing and another,” for it was not only hopeless love that weighed him down. In addition to being hopelessly in love, he was greatly depressed about his golf.
 
 ===Chinese===
-于是，我们此刻抵达了罗洛·波德马什生涯中的一个时期，这个时期本可以激发出亨利（Henley）那几句诗——「笼罩着我的黑夜，黑得像从一极到一极的深渊」。加上这样那样的事，他正处在一种几乎堪比约伯（Job）的消沉之中。我说「这样那样的事」，因为压垮他的并不单是无望的爱情。除了无可救药地恋爱着，他还为自己的高尔夫球大为忧郁。
-
----
-
+于是，我们此刻抵达了罗洛·波德马什生涯中的一个时期，这个时期本可以激发出亨利（Henley）那几句诗——“笼罩着我的黑夜，黑得像从一极到一极的深渊”。加上这样那样的事，他正处在一种几乎堪比约伯（Job）的消沉之中。我说“这样那样的事”，因为压垮他的并不单是无望的爱情。除了无可救药地恋爱着，他还为自己的高尔夫球大为忧郁。
 ===Original===
 On Rollo in his capacity of golfer I have so far not dwelt. You have probably allowed yourself, in spite of the significant episode of the pipe, to dismiss him as one of those placid, contented﻿—shall I say dilettante?﻿—golfers who are so frequent in these degenerate days. Such was not the case. Outwardly placid, Rollo was consumed inwardly by an ever-burning fever of ambition. His aims were not extravagant. He did not want to become amateur champion, nor even to win a monthly medal; but he did, with his whole soul, desire one of these days to go round the course in under a hundred. This feat accomplished, it was his intention to set the seal on his golfing career by playing a real money-match; and already he had selected his opponent, a certain Colonel Bodger, a tottery performer of advanced years who for the last decade had been a martyr to lumbago.
 
@@ -19832,7 +19475,7 @@ You can fool some of the people all the time, but Lettice Willoughby was not of 
 “Hallo, uncle,” said Lettice.
 
 ===Chinese===
-「喂，舅舅。」莱蒂丝说。
+“喂，舅舅。”莱蒂丝说。
 
 ===Original===
 Rollo looked up wanly.
@@ -19844,55 +19487,55 @@ Rollo looked up wanly.
 “Ah, child!” he said. He was fond of his niece.
 
 ===Chinese===
-「啊，孩子！」他说。他是疼爱这个外甥女的。
+“啊，孩子！”他说。他是疼爱这个外甥女的。
 
 ===Original===
 “Aren’t you feeling well, uncle?”
 
 ===Chinese===
-「您不大舒服吗，舅舅？」
+“您不大舒服吗，舅舅？”
 
 ===Original===
 “Far, far from well.”
 
 ===Chinese===
-「远远算不上舒服。」
+“远远算不上舒服。”
 
 ===Original===
 “It’s old age, I expect,” said Lettice.
 
 ===Chinese===
-「我猜是年纪大了。」莱蒂丝说。
+“我猜是年纪大了。”莱蒂丝说。
 
 ===Original===
 “I feel old,” admitted Rollo. “Old and battered. Ah, Lettice, laugh and be gay while you can.”
 
 ===Chinese===
-「我觉得自己老了。」罗洛承认道。「又老又破败。啊，莱蒂丝，趁还笑得动、乐得动，赶紧欢笑吧。」
+“我觉得自己老了。”罗洛承认道。“又老又破败。啊，莱蒂丝，趁还笑得动、乐得动，赶紧欢笑吧。”
 
 ===Original===
 “All right, uncle.”
 
 ===Chinese===
-「好的，舅舅。」
+“好的，舅舅。”
 
 ===Original===
 “Make the most of your happy, careless, smiling, halcyon childhood.”
 
 ===Chinese===
-「好好珍惜你这幸福、无忧、含笑、静好的童年吧。」
+“好好珍惜你这幸福、无忧、含笑、静好的童年吧。”
 
 ===Original===
 “Right-o, uncle.”
 
 ===Chinese===
-「好嘞，舅舅。」
+“好嘞，舅舅。”
 
 ===Original===
 “When you get to my age, dear, you will realize that it is a sad, hopeless world. A world where, if you keep your head down, you forget to let the club-head lead: where, even if you do happen by a miracle to keep ’em straight with your brassie, you blow up on the green and foozle a six-inch putt.”
 
 ===Chinese===
-「等你到了我这年纪，亲爱的，你就会明白，这是一个悲惨而绝望的世界。一个这样的世界：你只要低着头，就忘了让杆头先行；在那里，即便你如有神助，用布拉西木杆把球杆杆打直，也会在果岭上全线崩溃，把一记六英寸的推杆打砸。」
+“等你到了我这年纪，亲爱的，你就会明白，这是一个悲惨而绝望的世界。一个这样的世界：你只要低着头，就忘了让杆头先行；在那里，即便你如有神助，用布拉西木杆把球杆杆打直，也会在果岭上全线崩溃，把一记六英寸的推杆打砸。”
 
 ===Original===
 Lettice could not quite understand what Uncle Rollo was talking about, but she gathered broadly that she had been correct in supposing him to be in a bad state, and her warm, childish heart was filled with pity for him. She walked thoughtfully away, and Rollo resumed his reverie.
@@ -19904,13 +19547,13 @@ Lettice could not quite understand what Uncle Rollo was talking about, but she g
 Into each life, as the poet says, some rain must fall. So much had recently been falling into Rollo’s that, when Fortune at last sent along a belated sunbeam, it exercised a cheering effect out of all proportion to its size. By this I mean that when, some four days after his conversation with Lettice, Mary Kent asked him to play golf with her, he read into the invitation a significance which only a lover could have seen in it. I will not go so far as to say that Rollo Podmarsh looked on Mary Kent’s suggestion that they should have a round together as actually tantamount to a revelation of undying love; but he certainly regarded it as a most encouraging sign. It seemed to him that things were beginning to move, that Rollo Preferred were on a rising market. Gone was the gloom of the past days. He forgot those sad, solitary wanderings of his in the bushes at the bottom of the garden; he forgot that his mother had bought him a new set of winter woollies which felt like horsehair; he forgot that for the last few evenings his arrowroot had tasted rummy. His whole mind was occupied with the astounding fact that she had voluntarily offered to play golf with him, and he walked out on to the first tee filled with a yeasty exhilaration which nearly caused him to burst into song.
 
 ===Chinese===
-正如诗人所言，每个人的一生总须落进些雨水。近来落进罗洛生命里的雨水委实太多，以致当命运女神终于送来一道迟误的阳光时，它竟发挥了与其尺寸全不相称的振奋功效。我的意思是：与莱蒂丝谈话后约莫四天，玛丽·肯特请他陪她打高尔夫，他却从这份邀约里读出了一种唯有情人才读得出的意义。我不至于说，罗洛·波德马什把玛丽·肯特「一同打一场」的提议当真看作了一份不朽爱情的招供；但他确实把它视为一个极其鼓舞人心的征兆。在他看来，局面开始运转了，罗洛优先股（Rollo Preferred）行情看涨。连日的阴霾一扫而空。他忘了那些悲哀的、独自在花园尽头灌木丛中的徘徊；他忘了母亲给他买的那套新冬季绒衣，摸上去如同马鬃；他忘了最近几个晚上竹芋粉的味道有点怪（rummy）。他整个心神都被那桩惊人的事实占据了：她主动提出和他打高尔夫。他走上一号洞发球台，浑身充盈着一种发面般发酵的欢腾，险些要放声歌唱。
+正如诗人所言，每个人的一生总须落进些雨水。近来落进罗洛生命里的雨水委实太多，以致当命运女神终于送来一道迟误的阳光时，它竟发挥了与其尺寸全不相称的振奋功效。我的意思是：与莱蒂丝谈话后约莫四天，玛丽·肯特请他陪她打高尔夫，他却从这份邀约里读出了一种唯有情人才读得出的意义。我不至于说，罗洛·波德马什把玛丽·肯特“一同打一场”的提议当真看作了一份不朽爱情的招供；但他确实把它视为一个极其鼓舞人心的征兆。在他看来，局面开始运转了，罗洛优先股（Rollo Preferred）行情看涨。连日的阴霾一扫而空。他忘了那些悲哀的、独自在花园尽头灌木丛中的徘徊；他忘了母亲给他买的那套新冬季绒衣，摸上去如同马鬃；他忘了最近几个晚上竹芋粉的味道有点怪（rummy）。他整个心神都被那桩惊人的事实占据了：她主动提出和他打高尔夫。他走上一号洞发球台，浑身充盈着一种发面般发酵的欢腾，险些要放声歌唱。
 
 ===Original===
 “How shall we play?” asked Mary. “I am a twelve. What is your handicap?”
 
 ===Chinese===
-「我们怎么个打法？」玛丽问。「我差点十二。你的差点是多少？」
+“我们怎么个打法？”玛丽问。“我差点十二。你的差点是多少？”
 
 ===Original===
 Rollo was under the disadvantage of not actually possessing a handicap. He had a sort of private system of bookkeeping of his own by which he took strokes over if they did not seem to him to be up to sample, and allowed himself five-foot putts at discretion. So he had never actually handed in the three cards necessary for handicapping purposes.
@@ -19922,25 +19565,25 @@ Rollo was under the disadvantage of not actually possessing a handicap. He had a
 “I don’t exactly know,” he said. “It’s my ambition to get round in under a hundred, but I’ve never managed it yet.”
 
 ===Chinese===
-「我说不准。」他说。「我的雄心是低于一百杆打完整场，可至今还没成功过。」
+“我说不准。”他说。“我的雄心是低于一百杆打完整场，可至今还没成功过。”
 
 ===Original===
 “Never?”
 
 ===Chinese===
-「从来没？」
+“从来没？”
 
 ===Original===
 “Never! It’s strange, but something always seems to go wrong.”
 
 ===Chinese===
-「从来没！说来也怪，可总有哪儿要出岔子。」
+“从来没！说来也怪，可总有哪儿要出岔子。”
 
 ===Original===
 “Perhaps you’ll manage it today,” said Mary, encouragingly, so encouragingly that it was all that Rollo could do to refrain from flinging himself at her feet and barking like a dog. “Well, I’ll start you two holes up, and we’ll see how we get on. Shall I take the honour?”
 
 ===Chinese===
-「也许你今天就能成功呢。」玛丽鼓励道，鼓励得如此恳切，罗洛好不容易才克制住自己，没有扑倒在她脚边学狗叫。「这样吧，我一上来就让你两洞，咱们看看打得怎么样。由我来行使先开球权，如何？」
+“也许你今天就能成功呢。”玛丽鼓励道，鼓励得如此恳切，罗洛好不容易才克制住自己，没有扑倒在她脚边学狗叫。“这样吧，我一上来就让你两洞，咱们看看打得怎么样。由我来行使先开球权，如何？”
 
 ===Original===
 She drove off one of those fair-to-medium balls which go with a twelve handicap. Not a great length, but nice and straight.
@@ -19952,13 +19595,13 @@ She drove off one of those fair-to-medium balls which go with a twelve handicap.
 “Splendid!” cried Rollo, devoutly.
 
 ===Chinese===
-「好极了！」罗洛虔诚地喊道。
+“好极了！”罗洛虔诚地喊道。
 
 ===Original===
 “Oh, I don’t know,” said Mary. “I wouldn’t call it anything special.”
 
 ===Chinese===
-「哦，也谈不上。」玛丽说。「我不觉得这一杆有什么特别。」
+“哦，也谈不上。”玛丽说。“我不觉得这一杆有什么特别。”
 
 ===Original===
 Titanic emotions were surging in Rollo’s bosom as he addressed his ball. He had never felt like this before, especially on the first tee﻿—where as a rule he found himself overcome with a nervous humility.
@@ -19970,13 +19613,13 @@ Titanic emotions were surging in Rollo’s bosom as he addressed his ball. He ha
 “Oh, Mary! Mary!” he breathed to himself as he swung.
 
 ===Chinese===
-「哦，玛丽！玛丽！」他挥杆时对自己轻声念道。
+“哦，玛丽！玛丽！”他挥杆时对自己轻声念道。
 
 ===Original===
 You who squander your golden youth fooling about on a bowling-green will not understand the magic of those three words. But if you were a golfer, you would realize that in selecting just that invocation to breathe to himself Rollo Podmarsh had hit, by sheer accident, on the ideal method of achieving a fine drive. Let me explain. The first two words, tensely breathed, are just sufficient to take a man with the proper slowness to the top of his swing; the first syllable of the second “Mary” exactly coincides with the striking of the ball; and the final “ry!” takes care of the follow-through. The consequence was that Rollo’s ball, instead of hopping down the hill like an embarrassed duck, as was its usual practice, sang off the tee with a scream like a shell, nodded in passing to Mary’s ball, where it lay some hundred and fifty yards down the course, and, carrying on from there, came to rest within easy distance of the green. For the first time in his golfing life Rollo Podmarsh had hit a nifty.
 
 ===Chinese===
-你这等把金色青春挥霍在滚木球草坪上鬼混的人，是领会不了那三个词的魔力的。但你若是个高尔夫球手，就会明白：罗洛·波德马什单单选中那句祷词对自己低诵，纯属偶然地撞上了打出一记漂亮开球的完美方法。容我解释。头两个词，绷紧了缓缓吐出，恰好载着一个人以恰到好处的迟缓到达挥杆顶点；第二个「玛丽」的头一个音节，恰与击球的一瞬重合；而收尾那声「丽！」（ry!）则照管好随挥。其结果是，罗洛的球没有照老习惯、像一只难为情的鸭子那样连蹦带跳滚下山去，而是像一发炮弹似的尖啸着飞离球梯，路过玛丽那颗停在球道下一百五十来码处的球时向它点了点头，并自那里继续前进，停在离果岭近在咫尺处。罗洛·波德马什高尔夫生涯中的头一遭，打出了一记妙球（nifty）。
+你这等把金色青春挥霍在滚木球草坪上鬼混的人，是领会不了那三个词的魔力的。但你若是个高尔夫球手，就会明白：罗洛·波德马什单单选中那句祷词对自己低诵，纯属偶然地撞上了打出一记漂亮开球的完美方法。容我解释。头两个词，绷紧了缓缓吐出，恰好载着一个人以恰到好处的迟缓到达挥杆顶点；第二个“玛丽”的头一个音节，恰与击球的一瞬重合；而收尾那声“丽！”（ry!）则照管好随挥。其结果是，罗洛的球没有照老习惯、像一只难为情的鸭子那样连蹦带跳滚下山去，而是像一发炮弹似的尖啸着飞离球梯，路过玛丽那颗停在球道下一百五十来码处的球时向它点了点头，并自那里继续前进，停在离果岭近在咫尺处。罗洛·波德马什高尔夫生涯中的头一遭，打出了一记妙球（nifty）。
 
 ===Original===
 Mary followed the ball’s flight with astonished eyes.
@@ -19988,7 +19631,7 @@ Mary followed the ball’s flight with astonished eyes.
 “But this will never do!” she exclaimed. “I can’t possibly start you two up if you’re going to do this sort of thing.”
 
 ===Chinese===
-「可这万万使不得！」她惊呼道。「你要是打算来这种球，我就没法让你两洞了。」
+“可这万万使不得！”她惊呼道。“你要是打算来这种球，我就没法让你两洞了。”
 
 ===Original===
 Rollo blushed.
@@ -20000,13 +19643,13 @@ Rollo blushed.
 “I shouldn’t think it would happen again,” he said. “I’ve never done a drive like that before.”
 
 ===Chinese===
-「我想这不会再来一回了。」他说。「我从没打出过那样的开球。」
+“我想这不会再来一回了。”他说。“我从没打出过那样的开球。”
 
 ===Original===
 “But it must happen again,” said Mary, firmly. “This is evidently your day. If you don’t get round in under a hundred today, I shall never forgive you.”
 
 ===Chinese===
-「但它必须再来。」玛丽斩钉截铁地说。「今天显然是你的日子。你今天若不能用低于一百杆打完整场，我永远不会原谅你。」
+“但它必须再来。”玛丽斩钉截铁地说。“今天显然是你的日子。你今天若不能用低于一百杆打完整场，我永远不会原谅你。”
 
 ===Original===
 Rollo shut his eyes, and his lips moved feverishly. He was registering a vow that, come what might, he would not fail her. A minute later he was holing out in three, one under bogey.
@@ -20024,13 +19667,13 @@ The second hole is the short lake-hole. Bogey is three, and Rollo generally did 
 “Ah, Mary!” he breathed as he swung.
 
 ===Chinese===
-「啊，玛丽！」他挥杆时轻声念道。
+“啊，玛丽！”他挥杆时轻声念道。
 
 ===Original===
 These subtleties are wasted on a worm, if you will pardon the expression, like yourself, who, possibly owing to a defective education, is content to spend life’s springtime rolling wooden balls across a lawn; but I will explain that in altering and shortening his soliloquy at this juncture Rollo had done the very thing any good pro would have recommended. If he had murmured, “Oh, Mary! Mary!” as before he would have overswung. “Ah, Mary!” was exactly right for a half-swing with the mashie. His ball shot up in a beautiful arc, and trickled to within six inches of the hole.
 
 ===Chinese===
-这些精微之处，用在像阁下这样——恕我直言——蠕虫一般的人身上纯属白费；阁下多半由于教养有缺，才甘愿把人生的春天消磨在草坪上滚木头球。但我还是要解释一下：罗洛在这个节骨眼上把独白改动缩短，恰恰做对了任何一位好职业球员都会建议的那件事。他若照旧低诵「哦，玛丽！玛丽！」，就会上杆过度。「啊，玛丽！」恰恰配得上马希铁杆的半挥杆。他的球射出一道美妙的弧线，滴溜溜滚到离洞口六英寸之内。
+这些精微之处，用在像阁下这样——恕我直言——蠕虫一般的人身上纯属白费；阁下多半由于教养有缺，才甘愿把人生的春天消磨在草坪上滚木头球。但我还是要解释一下：罗洛在这个节骨眼上把独白改动缩短，恰恰做对了任何一位好职业球员都会建议的那件事。他若照旧低诵“哦，玛丽！玛丽！”，就会上杆过度。“啊，玛丽！”恰恰配得上马希铁杆的半挥杆。他的球射出一道美妙的弧线，滴溜溜滚到离洞口六英寸之内。
 
 ===Original===
 Mary was delighted. There was something about this big, diffident man which had appealed from the first to everything in her that was motherly.
@@ -20042,7 +19685,7 @@ Mary was delighted. There was something about this big, diffident man which had 
 “Marvellous!” she said. “You’ll get a two. Five for the first two holes! Why, you simply must get round in under a hundred now.” She swung, but too lightly; and her ball fell in the water. “I’ll give you this,” she said, without the slightest chagrin, for this girl had a beautiful nature. “Let’s get on to the third. Four up! Why, you’re wonderful!”
 
 ===Chinese===
-「神了！」她说。「你会打出个两杆。头两洞才五杆！哎呀，这下你无论如何也得低于一百杆打完整场了。」她挥了杆，但用力太轻；她的球落进了水里。「这一洞就让给你吧。」她说，没有半分懊恼，因为这姑娘天性淳美。「咱们上第三洞去。领先四洞了！哎呀，你真是太棒了！」
+“神了！”她说。“你会打出个两杆。头两洞才五杆！哎呀，这下你无论如何也得低于一百杆打完整场了。”她挥了杆，但用力太轻；她的球落进了水里。“这一洞就让给你吧。”她说，没有半分懊恼，因为这姑娘天性淳美。“咱们上第三洞去。领先四洞了！哎呀，你真是太棒了！”
 
 ===Original===
 And not to weary you with too much detail, I will simply remark that, stimulated by her gentle encouragement, Rollo Podmarsh actually came off the ninth green with a medal score of forty-six for the half-round. A ten on the seventh had spoiled his card to some extent, and a nine on the eighth had not helped, but nevertheless here he was in forty-six, with the easier half of the course before him. He tingled all over﻿—partly because he was wearing the new winter woollies to which I have alluded previously, but principally owing to triumph, elation, and love. He gazed at Mary as Dante might have gazed at Beatrice on one of his particularly sentimental mornings.
@@ -20060,10 +19703,7 @@ Mary uttered an exclamation.
 “Oh, I’ve just remembered,” she exclaimed. “I promised to write last night to Jane Simpson and give her that new formula for knitting jumpers. I think I’ll phone her now from the clubhouse and then it’ll be off my mind. You go on to the tenth, and I’ll join you there.”
 
 ===Chinese===
-「哎呀，我刚刚想起来了。」她喊道。「我答应过昨晚写信给简·辛普森（Jane Simpson），把织套头毛衣的新花样告诉她。我想现在就从会所给她打个电话，了却这桩心事。你先去第十洞，我在那儿与你会合。」
-
----
-
+“哎呀，我刚刚想起来了。”她喊道。“我答应过昨晚写信给简·辛普森（Jane Simpson），把织套头毛衣的新花样告诉她。我想现在就从会所给她打个电话，了却这桩心事。你先去第十洞，我在那儿与你会合。”
 ===Original===
 Rollo proceeded over the brow of the hill to the tenth tee, and was filling in the time with practice-swings when he heard his name spoken.
 
@@ -20074,7 +19714,7 @@ Rollo proceeded over the brow of the hill to the tenth tee, and was filling in t
 “Good gracious, Rollo! I couldn’t believe it was you at first.”
 
 ===Chinese===
-「天哪，罗洛！起初我简直不敢相信是你。」
+“天哪，罗洛！起初我简直不敢相信是你。”
 
 ===Original===
 He turned, to see his sister, Mrs. Willoughby, the mother of the child Lettice.
@@ -20086,37 +19726,37 @@ He turned, to see his sister, Mrs. Willoughby, the mother of the child Lettice.
 “Hallo!” he said. “When did you get back?”
 
 ===Chinese===
-「喂！」他说。「你什么时候回来的？」
+“喂！”他说。“你什么时候回来的？”
 
 ===Original===
 “Late last night. Why, it’s extraordinary!”
 
 ===Chinese===
-「昨天深夜。哎呀，真是太不可思议了！」
+“昨天深夜。哎呀，真是太不可思议了！”
 
 ===Original===
 “Hope you had a good time. What’s extraordinary? Listen, Enid. Do you know what I’ve done? Forty-six for the first nine! Forty-six! And holing out every putt.”
 
 ===Chinese===
-「愿你玩得尽兴。什么不可思议？听着，伊妮德。你知道我干成了什么吗？前九洞四十六杆！四十六！而且推杆杆杆入洞。」
+“愿你玩得尽兴。什么不可思议？听着，伊妮德。你知道我干成了什么吗？前九洞四十六杆！四十六！而且推杆杆杆入洞。”
 
 ===Original===
 “Oh, then that accounts for it.”
 
 ===Chinese===
-「哦，那就对上号了。」
+“哦，那就对上号了。”
 
 ===Original===
 “Accounts for *what*?”
 
 ===Chinese===
-「对上*什么*号？」
+“对上*什么*号？”
 
 ===Original===
 “Why, your looking so pleased with life. I got an idea from Letty, when she wrote to me, that you were at death’s door. Your gloom seems to have made a deep impression on the child. Her letter was full of it.”
 
 ===Chinese===
-「对上你这副踌躇满志呀。莱蒂给我写信的时候，我还以为你已经站到了鬼门关口。你的愁苦似乎给这孩子留下了极深的印象。她信里满纸都是这事。」
+“对上你这副踌躇满志呀。莱蒂给我写信的时候，我还以为你已经站到了鬼门关口。你的愁苦似乎给这孩子留下了极深的印象。她信里满纸都是这事。”
 
 ===Original===
 Rollo was moved.
@@ -20128,31 +19768,31 @@ Rollo was moved.
 “Dear little Letty! She is wonderfully sympathetic.”
 
 ===Chinese===
-「亲爱的小莱蒂！她的同情心真是了不起。」
+“亲爱的小莱蒂！她的同情心真是了不起。”
 
 ===Original===
 “Well, I must be off now,” said Enid Willoughby. “I’m late. Oh, talking of Letty. Don’t children say the funniest things! She wrote in her letter that you were very old and wretched and that she was going to put you out of your misery.”
 
 ===Chinese===
-「好了，我得走了。」伊妮德·威洛比说。「我要迟到了。哦，说到莱蒂。小孩子说的话可真逗！她在信里写道，说你又老又可怜，还说她打算把你从苦难中解脱出去。」
+“好了，我得走了。”伊妮德·威洛比说。“我要迟到了。哦，说到莱蒂。小孩子说的话可真逗！她在信里写道，说你又老又可怜，还说她打算把你从苦难中解脱出去。”
 
 ===Original===
 “Ha ha ha!” laughed Rollo.
 
 ===Chinese===
-「哈哈哈！」罗洛笑道。
+“哈哈哈！”罗洛笑道。
 
 ===Original===
 “We had to poison poor old Ponto the other day, you know, and poor little Letty was inconsolable till we explained to her that it was really the kindest thing to do, because he was so old and ill. But just imagine her thinking of wanting to end *your* sufferings!”
 
 ===Chinese===
-「前些天我们只好给可怜的老庞托下了毒，你知道，可怜的小莱蒂悲痛欲绝，直到我们向她解释清楚，这实在是最仁慈不过的做法，因为他又老又病。可你想想，她居然动了念头，要终结*你*的苦难！」
+“前些天我们只好给可怜的老庞托下了毒，你知道，可怜的小莱蒂悲痛欲绝，直到我们向她解释清楚，这实在是最仁慈不过的做法，因为他又老又病。可你想想，她居然动了念头，要终结*你*的苦难！”
 
 ===Original===
 “Ha ha!” laughed Rollo. “Ha ha h﻿—﻿—!”
 
 ===Chinese===
-「哈哈！」罗洛笑道。「哈哈哈——！」
+“哈哈！”罗洛笑道。“哈哈哈——！”
 
 ===Original===
 His voice trailed off into a broken gurgle. Quite suddenly a sinister thought had come to him.
@@ -20170,61 +19810,61 @@ His voice trailed off into a broken gurgle. Quite suddenly a sinister thought ha
 “Why, what on earth is the matter?” asked Mrs. Willoughby, regarding his ashen face.
 
 ===Chinese===
-「哎呀，你到底怎么了？」威洛比太太望着他死灰般的脸，问道。
+“哎呀，你到底怎么了？”威洛比太太望着他死灰般的脸，问道。
 
 ===Original===
 Rollo could find no words. He yammered speechlessly. Yes, for several nights the arrowroot had tasted *very* rummy. Rummy! There was no other adjective. Even as he plied the spoon he had said to himself: “This arrowroot tastes rummy!” And﻿—he uttered a sharp yelp as he remembered﻿—it had been little Lettice who had brought it to him. He recollected being touched at the time by the kindly act.
 
 ===Chinese===
-罗洛找不出话来。他无言地嗬嗬乱叫。是啊，接连好几个晚上，那竹芋粉的味道都怪得*很*。怪！再找不出别的形容词了。就连一勺一勺往嘴里送的时候，他都还在对自己说：「这竹芋粉味道怪！」而且——他想起这一点，失声哀叫了一声——把竹芋粉端给他的，正是小莱蒂丝。他还记得自己当时为这番善意感动来着。
+罗洛找不出话来。他无言地嗬嗬乱叫。是啊，接连好几个晚上，那竹芋粉的味道都怪得*很*。怪！再找不出别的形容词了。就连一勺一勺往嘴里送的时候，他都还在对自己说：“这竹芋粉味道怪！”而且——他想起这一点，失声哀叫了一声——把竹芋粉端给他的，正是小莱蒂丝。他还记得自己当时为这番善意感动来着。
 
 ===Original===
 “What *is* the matter, Rollo?” demanded Mrs. Willoughby, sharply. “Don’t stand there looking like a dying duck.”
 
 ===Chinese===
-「你到底*怎么*了，罗洛？」威洛比太太厉声质问。「别站在那儿活像一只垂死的鸭子。」
+“你到底*怎么*了，罗洛？”威洛比太太厉声质问。“别站在那儿活像一只垂死的鸭子。”
 
 ===Original===
 “I *am* a dying duck,” responded Rollo, hoarsely. “A dying man, I mean. Enid, that infernal child has poisoned me!”
 
 ===Chinese===
-「我就*是*一只垂死的鸭子。」罗洛嘶哑地应道。「我是说，一个垂死的人。伊妮德，那个小魔王把我毒死了！」
+“我就*是*一只垂死的鸭子。”罗洛嘶哑地应道。“我是说，一个垂死的人。伊妮德，那个小魔王把我毒死了！”
 
 ===Original===
 “Don’t be ridiculous! And kindly don’t speak of her like that!”
 
 ===Chinese===
-「别荒唐了！也请不要这样说她！」
+“别荒唐了！也请不要这样说她！”
 
 ===Original===
 “I’m sorry. I shouldn’t blame her, I suppose. No doubt her motives were good. But the fact remains.”
 
 ===Chinese===
-「对不起。我想我不该怪她。她的用意无疑是好的。可事实摆在眼前。」
+“对不起。我想我不该怪她。她的用意无疑是好的。可事实摆在眼前。”
 
 ===Original===
 “Rollo, you’re too absurd.”
 
 ===Chinese===
-「罗洛，你真是荒唐透顶。」
+“罗洛，你真是荒唐透顶。”
 
 ===Original===
 “But the arrowroot tasted rummy.”
 
 ===Chinese===
-「可那竹芋粉味道怪呀。」
+“可那竹芋粉味道怪呀。”
 
 ===Original===
 “I never knew you could be such an idiot,” said his exasperated sister with sisterly outspokenness. “I thought you would think it quaint. I thought you would roar with laughter.”
 
 ===Chinese===
-「我从不知道你能蠢成这样。」他那怒气冲冲的姐姐以姐姐式的直率说道。「我还以为你会觉得这事别致有趣。我以为你会放声大笑。」
+“我从不知道你能蠢成这样。”他那怒气冲冲的姐姐以姐姐式的直率说道。“我还以为你会觉得这事别致有趣。我以为你会放声大笑。”
 
 ===Original===
 “I did﻿—till I remembered about the rumminess of the arrowroot.”
 
 ===Chinese===
-「我是笑了——直到我想起竹芋粉那股怪味。」
+“我是笑了——直到我想起竹芋粉那股怪味。”
 
 ===Original===
 Mrs. Willoughby uttered an impatient exclamation and walked away.
@@ -20254,7 +19894,7 @@ He turned to go, and there was Mary Kent standing beside him with her bright, en
 “I’m sorry I kept you so long,” she said. “It’s your honour. Fire away, and remember that you’ve got to do this nine in fifty-three at the outside.”
 
 ===Chinese===
-「抱歉让你久等了。」她说。「该你开球了。打吧，记住，这九洞你顶多只能用五十三杆。」
+“抱歉让你久等了。”她说。“该你开球了。打吧，记住，这九洞你顶多只能用五十三杆。”
 
 ===Original===
 Rollo’s thoughts flitted wistfully to the snug surgery where Dr. Brown was probably sitting at this moment surrounded by the finest antidotes.
@@ -20266,13 +19906,13 @@ Rollo’s thoughts flitted wistfully to the snug surgery where Dr. Brown was pr
 “Do you know, I think I ought to﻿—”
 
 ===Chinese===
-「你知道吗，我想我应当——」
+“你知道吗，我想我应当——”
 
 ===Original===
 “Of course you ought to,” said Mary. “If you did the first nine in forty-six, you can’t possibly take fifty-three coming in.”
 
 ===Chinese===
-「你当然应当。」玛丽说。「你前九洞四十六杆就下来了，回程这九洞怎么也用不了五十三杆。」
+“你当然应当。”玛丽说。“你前九洞四十六杆就下来了，回程这九洞怎么也用不了五十三杆。”
 
 ===Original===
 For one long moment Rollo continued to hesitate﻿—a moment during which the instinct of self-preservation seemed as if it must win the day. All his life he had been brought up to be nervous about his health, and panic gripped him. But there is a deeper, nobler instinct than that of self-preservation﻿—the instinctive desire of a golfer who is at the top of his form to go on and beat his medal-score record. And little by little this grand impulse began to dominate Rollo. If, he felt, he went off now to take antidotes, the doctor might possibly save his life; but reason told him that never again would he be likely to do the first nine in forty-six. He would have to start all over afresh.
@@ -20285,9 +19925,6 @@ Rollo Podmarsh hesitated no longer. With a pale, set face he teed up his ball an
 
 ===Chinese===
 罗洛·波德马什不再踌躇。他板着一张苍白坚决的脸架好球，一杆开了出去。
-
----
-
 ===Original===
 If I were telling this story to a golfer instead of to an excrescence﻿—I use the word in the kindliest spirit﻿—who spends his time messing about on a bowling-green, nothing would please me better than to describe shot by shot Rollo’s progress over the remaining nine holes. Epics have been written with less material. But these details would, I am aware, be wasted on you. Let it suffice that by the time his last approach trickled on to the eighteenth green he had taken exactly fifty shots.
 
@@ -20298,7 +19935,7 @@ If I were telling this story to a golfer instead of to an excrescence﻿—I use
 “Three for it!” said Mary Kent. “Steady now! Take it quite easy and be sure to lay your second dead.”
 
 ===Chinese===
-「还差三杆！」玛丽·肯特说。「稳住！从从容容地打，务必让你的第二杆死死贴住洞口。」
+“还差三杆！”玛丽·肯特说。“稳住！从从容容地打，务必让你的第二杆死死贴住洞口。”
 
 ===Original===
 It was prudent counsel, but Rollo was now thoroughly above himself. He had got his feet wet in a puddle on the sixteenth, but he did not care. His winter woollies seemed to be lined with ants, but he ignored them. All he knew was that he was on the last green in ninety-six, and he meant to finish in style. No tame three putts for him! His ball was five yards away, but he aimed for the back of the hole and brought his putter down with a whack. Straight and true the ball sped, hit the tin, jumped high in the air, and fell into the hole with a rattle.
@@ -20310,7 +19947,7 @@ It was prudent counsel, but Rollo was now thoroughly above himself. He had got h
 “Oo!” cried Mary.
 
 ===Chinese===
-「噢！」玛丽叫出声来。
+“噢！”玛丽叫出声来。
 
 ===Original===
 Rollo Podmarsh wiped his forehead and leaned dizzily on his putter. For a moment, so intense is the fervour induced by the game of games, all he could think of was that he had gone round in ninety-seven. Then, as one waking from a trance, he began to appreciate his position. The fever passed, and a clammy dismay took possession of him. He had achieved his life’s ambition; but what now? Already he was conscious of a curious discomfort within him. He felt as he supposed Italians of the Middle Ages must have felt after dropping in to take potluck with the Borgias. It was hard. He had gone round in ninety-seven, but he could never take the next step in the career which he had mapped out in his dreams﻿—the money-match with the lumbago-stricken Colonel Bodger.
@@ -20328,25 +19965,25 @@ Mary Kent was fluttering round him, bubbling congratulations, but Rollo sighed.
 “Thanks,” he said. “Thanks very much. But the trouble is, I’m afraid I’m going to die almost immediately. I’ve been poisoned!”
 
 ===Chinese===
-「谢谢。」他说。「多谢了。可麻烦在于，我怕我不久就要一命呜呼了。我被人下了毒！」
+“谢谢。”他说。“多谢了。可麻烦在于，我怕我不久就要一命呜呼了。我被人下了毒！”
 
 ===Original===
 “Poisoned!”
 
 ===Chinese===
-「下毒！」
+“下毒！”
 
 ===Original===
 “Yes. Nobody is to blame. Everything was done with the best intentions. But the fact remains.”
 
 ===Chinese===
-「是的。怪不着任何人。每一件事都出于最善良的用意。可事实摆在眼前。」
+“是的。怪不着任何人。每一件事都出于最善良的用意。可事实摆在眼前。”
 
 ===Original===
 “But I don’t understand.”
 
 ===Chinese===
-「可我闹不明白。」
+“可我闹不明白。”
 
 ===Original===
 Rollo explained. Mary listened pallidly.
@@ -20358,19 +19995,19 @@ Rollo explained. Mary listened pallidly.
 “Are you sure?” she gasped.
 
 ===Chinese===
-「你确定吗？」她喘着气问。
+“你确定吗？”她喘着气问。
 
 ===Original===
 “Quite sure,” said Rollo, gravely. “The arrowroot tasted rummy.”
 
 ===Chinese===
-「万分确定。」罗洛神情庄重地说。「那竹芋粉味道怪。」
+“万分确定。”罗洛神情庄重地说。“那竹芋粉味道怪。”
 
 ===Original===
 “But arrowroot always does.”
 
 ===Chinese===
-「可竹芋粉向来都是那个味儿呀。」
+“可竹芋粉向来都是那个味儿呀。”
 
 ===Original===
 Rollo shook his head.
@@ -20382,7 +20019,7 @@ Rollo shook his head.
 “No,” he said. “It tastes like warm blotting-paper, but not rummy.”
 
 ===Chinese===
-「不对。」他说。「它的味道像温热的吸墨纸，但并不怪。」
+“不对。”他说。“它的味道像温热的吸墨纸，但并不怪。”
 
 ===Original===
 Mary was sniffing.
@@ -20394,31 +20031,31 @@ Mary was sniffing.
 “Don’t cry,” urged Rollo, tenderly. “Don’t cry.”
 
 ===Chinese===
-「别哭。」罗洛温柔地劝道。「别哭。」
+“别哭。”罗洛温柔地劝道。“别哭。”
 
 ===Original===
 “But I must. And I’ve come out without a handkerchief.”
 
 ===Chinese===
-「可我忍不住。况且我出来时没带手帕。」
+“可我忍不住。况且我出来时没带手帕。”
 
 ===Original===
 “Permit me,” said Rollo, producing one of her best from his left breast-pocket.
 
 ===Chinese===
-「请容许我。」罗洛说着，从上衣左胸袋里掏出了她最好的一块。
+“请容许我。”罗洛说着，从上衣左胸袋里掏出了她最好的一块。
 
 ===Original===
 “I wish I had a powder-puff,” said Mary.
 
 ===Chinese===
-「真希望我带着粉扑。」玛丽说。
+“真希望我带着粉扑。”玛丽说。
 
 ===Original===
 “Allow me,” said Rollo. “And your hair has become a little disordered. If I may﻿—” And from the same reservoir he drew a handful of hairpins.
 
 ===Chinese===
-「请用这一件。」罗洛说。「还有，您的头发稍稍乱了。容我效劳——」说着，他从同一座宝库里抽出一把发夹。
+“请用这一件。”罗洛说。“还有，您的头发稍稍乱了。容我效劳——”说着，他从同一座宝库里抽出一把发夹。
 
 ===Original===
 Mary gazed at these exhibits with astonishment.
@@ -20430,25 +20067,25 @@ Mary gazed at these exhibits with astonishment.
 “But these are mine,” she said.
 
 ===Chinese===
-「可这些是我的呀。」她说。
+“可这些是我的呀。”她说。
 
 ===Original===
 “Yes. I sneaked them from time to time.”
 
 ===Chinese===
-「是的。我隔三差五地顺手牵羊。」
+“是的。我隔三差五地顺手牵羊。”
 
 ===Original===
 “But why?”
 
 ===Chinese===
-「可为什么呀？」
+“可为什么呀？”
 
 ===Original===
 “Because I loved you,” said Rollo. And in a few moving sentences which I will not trouble you with he went on to elaborate this theme.
 
 ===Chinese===
-「因为我爱你。」罗洛说。接着他又用几句感人的话铺陈了这个主题，我就不拿它们劳你的神了。
+“因为我爱你。”罗洛说。接着他又用几句感人的话铺陈了这个主题，我就不拿它们劳你的神了。
 
 ===Original===
 Mary listened with her heart full of surging emotions, which I cannot possibly go into if you persist in looking at that damned watch of yours. The scales had fallen from her eyes. She had thought slightingly of this man because he had been a little overcareful of his health, and all the time he had had within him the potentiality of heroism. Something seemed to snap inside her.
@@ -20460,19 +20097,19 @@ Mary listened with her heart full of surging emotions, which I cannot possibly g
 “Rollo!” she cried, and flung herself into his arms.
 
 ===Chinese===
-「罗洛！」她喊道，纵身扑入他的怀抱。
+“罗洛！”她喊道，纵身扑入他的怀抱。
 
 ===Original===
 “Mary!” muttered Rollo, gathering her up.
 
 ===Chinese===
-「玛丽！」罗洛喃喃道，将她一把揽住。
+“玛丽！”罗洛喃喃道，将她一把揽住。
 
 ===Original===
 “I told you it was all nonsense,” said Mrs. Willoughby, coming up at this tense moment and going on with the conversation where she had left off. “I’ve just seen Letty, and she said she meant to put you out of your misery but the chemist wouldn’t sell her any poison, so she let it go.”
 
 ===Chinese===
-「我早就说过，那全是无稽之谈。」威洛比太太在这个千钧一发的时刻走了过来，从她先前打住的地方接着往下讲。「我刚见到了莱蒂，她说她本打算把你从苦难中解脱出去，可药剂师不肯把毒药卖给她，她只好罢手。」
+“我早就说过，那全是无稽之谈。”威洛比太太在这个千钧一发的时刻走了过来，从她先前打住的地方接着往下讲。“我刚见到了莱蒂，她说她本打算把你从苦难中解脱出去，可药剂师不肯把毒药卖给她，她只好罢手。”
 
 ===Original===
 Rollo disentangled himself from Mary.
@@ -20484,7 +20121,7 @@ Rollo disentangled himself from Mary.
 “What?” he cried.
 
 ===Chinese===
-「什么？」他喊道。
+“什么？”他喊道。
 
 ===Original===
 Mrs. Willoughby repeated her remarks.
@@ -20496,25 +20133,25 @@ Mrs. Willoughby repeated her remarks.
 “You’re sure?” he said.
 
 ===Chinese===
-「你肯定吗？」他说。
+“你肯定吗？”他说。
 
 ===Original===
 “Of course I’m sure.”
 
 ===Chinese===
-「我当然肯定。」
+“我当然肯定。”
 
 ===Original===
 “Then why did the arrowroot taste rummy?”
 
 ===Chinese===
-「那竹芋粉为什么味道怪？」
+“那竹芋粉为什么味道怪？”
 
 ===Original===
 “I made inquiries about that. It seems that mother was worried about your taking to smoking, and she found an advertisement in one of the magazines about the Tobacco Habit Cured in Three Days by a secret method without the victim’s knowledge. It was a gentle, safe, agreeable method of eliminating the nicotine poison from the system, strengthening the weakened membranes, and overcoming the craving; so she put some in your arrowroot every night.”
 
 ===Chinese===
-「这事我打听过了。原来妈妈忧心你抽上烟，便在一本杂志上寻到一则广告，说什么烟瘾三日根除，秘法行事，本人浑然不觉。此法温和平安、惬意可人，能清除体内尼古丁毒素，强健衰弱的黏膜，克除烟瘾；于是她每晚都往你的竹芋粉里掺上一些。」
+“这事我打听过了。原来妈妈忧心你抽上烟，便在一本杂志上寻到一则广告，说什么烟瘾三日根除，秘法行事，本人浑然不觉。此法温和平安、惬意可人，能清除体内尼古丁毒素，强健衰弱的黏膜，克除烟瘾；于是她每晚都往你的竹芋粉里掺上一些。”
 
 ===Original===
 There was a long silence. To Rollo Podmarsh it seemed as though the sun had suddenly begun to shine, the birds to sing, and the grasshoppers to toot. All Nature was one vast substantial smile. Down in the valley by the second hole he caught sight of Wallace Chesney’s Plus Fours gleaming as their owner stooped to play his shot, and it seemed to him that he had never in his life seen anything so lovely.
@@ -20526,25 +20163,25 @@ There was a long silence. To Rollo Podmarsh it seemed as though the sun had sudd
 “Mary,” he said, in a low, vibrant voice, “will you wait here for me? I want to go into the clubhouse for a moment.”
 
 ===Chinese===
-「玛丽。」他用低沉而颤动的嗓音说。「你愿意在这儿等我一会儿吗？我想去会所里待一小会儿。」
+“玛丽。”他用低沉而颤动的嗓音说。“你愿意在这儿等我一会儿吗？我想去会所里待一小会儿。”
 
 ===Original===
 “To change your wet shoes?”
 
 ===Chinese===
-「去换你那双湿鞋？」
+“去换你那双湿鞋？”
 
 ===Original===
 “No!” thundered Rollo. “I’m never going to change my wet shoes again in my life.” He felt in his pocket, and hurled a box of patent pills far into the undergrowth. “But I *am* going to change my winter woollies. And when I’ve put those dashed barbed-wire entanglements into the clubhouse furnace, I’m going to phone to old Colonel Bodger. I hear his lumbago’s worse than ever. I’m going to fix up a match with him for a shilling a hole. And if I don’t lick the boots off him you can break the engagement!”
 
 ===Chinese===
-「不！」罗洛声若雷霆。「我这一辈子再也不换湿鞋了。」他往口袋里一摸，将一盒专利药丸远远掷入灌木丛。「但我的冬季绒衣*是*要换的。等我把那些该死的带刺铁丝网扔进会所锅炉，我就给老博杰上校打电话。听说他的腰痛比以往任何时候都更厉害了。我要和他敲定一场每洞一先令的比赛。要是我不能把他打得落花流水，你就把婚约解除好了！」
+“不！”罗洛声若雷霆。“我这一辈子再也不换湿鞋了。”他往口袋里一摸，将一盒专利药丸远远掷入灌木丛。“但我的冬季绒衣*是*要换的。等我把那些该死的带刺铁丝网扔进会所锅炉，我就给老博杰上校打电话。听说他的腰痛比以往任何时候都更厉害了。我要和他敲定一场每洞一先令的比赛。要是我不能把他打得落花流水，你就把婚约解除好了！”
 
 ===Original===
 “My hero!” murmured Mary.
 
 ===Chinese===
-「我的英雄！」玛丽喃喃地说。
+“我的英雄！”玛丽喃喃地说。
 
 ===Original===
 Rollo kissed her, and with long, resolute steps strode to the clubhouse.
@@ -20618,7 +20255,7 @@ The Oldest Member sighed.
 “I can quite believe that he may have disgraced himself in the manner you describe,” said the Sage, coldly. “I know he plays that noxious game. And it is for that reason that I hate to see a nice girl like Mabel Patmore, who only needs a little more steadiness off the tee to become a very fair golfer, wasting her time on him. I suppose his attraction lies in the fact that he has a great flow of conversation, while poor Ramage is, one must admit, more or less of a dumb Isaac. Girls are too often snared by a glib tongue. Still, it is a pity, a great pity. The whole affair recalls irresistibly to my mind the story﻿—”
 
 ===Chinese===
-“他以你说的这种方式丢人现眼，我完全相信，”智者（the Sage）冷冷地说，“我知道他打那种有毒的游戏。正因为如此，我才不忍看见梅布尔·帕特莫尔这样的好姑娘——她只消发球台上再稳一点，就能成为相当像样的球手——把时间浪费在他身上。我想，他的魅力在于谈锋极健，而可怜的拉米奇呢，不得不承认，多少算个闷葫芦（dumb Isaac）。姑娘们太容易栽在伶牙俐齿上了。不过，可惜，实在可惜。这桩事情让我不由自主地想起那个故事——
+“他以你说的这种方式丢人现眼，我完全相信，”智者（the Sage）冷冷地说，“我知道他打那种有毒的游戏。正因为如此，我才不忍看见梅布尔·帕特莫尔这样的好姑娘——她只消发球台上再稳一点，就能成为相当像样的球手——把时间浪费在他身上。我想，他的魅力在于谈锋极健，而可怜的拉米奇呢，不得不承认，多少算个闷葫芦（dumb Isaac）。姑娘们太容易栽在伶牙俐齿上了。不过，可惜，实在可惜。这桩事情让我不由自主地想起那个故事——”
 
 ===Original===
 The secretary rose with a whir like a rocketing pheasant.
@@ -20679,9 +20316,6 @@ He tightened his grip on the other’s arm.
 
 ===Chinese===
 他把对方的手臂攥得更紧了。
-
----
-
 ===Original===
 Jane Packard and William Bates (said the Oldest Member) were not, you must understand, officially engaged. They had grown up together from childhood, and there existed between them a sort of understanding﻿—the understanding being that, if ever William could speed himself up enough to propose, Jane would accept him, and they would settle down and live stodgily and happily ever after. For William was not one of your rapid wooers. In his affair of the heart he moved somewhat slowly and ponderously, like a motor-lorry, an object which both in physique and temperament he greatly resembled. He was an extraordinarily large, powerful, ox-like young man, who required plenty of time to make up his mind about any given problem. I have seen him in the club dining-room musing with a thoughtful frown for fifteen minutes on end while endeavouring to weigh the rival merits of a chump chop and a sirloin steak as a luncheon dish. A placid, leisurely man. I might almost call him lymphatic. I *will* call him lymphatic. He was lymphatic.
 
@@ -20740,7 +20374,7 @@ I said I had not.
 “I got it out of the library yesterday,” said Jane, dreamily, “and finished it at three this morning in bed. It is a very, very beautiful book. It is all about the desert and people riding on camels and a wonderful Arab chief with stern yet tender eyes and a girl called Angela and oases and dates and mirages and all like that. There is a chapter where the Arab chief seizes the girl and clasps her in his arms and she feels his hot breath searing her face and he flings her on his horse and they ride off and all around was sand and night and the mysterious stars. And somehow﻿—oh, I don’t know﻿—”
 
 ===Chinese===
-“我昨天把它从图书馆借了出来，”简如梦似幻地说，“今天凌晨三点在床上读完的。这是一本非常、非常美的书。写的全是沙漠，骑在骆驼上的人，一位妙极了的阿拉伯酋长，眼睛严峻而又温柔，一个叫安吉拉（Angela）的姑娘，还有绿洲、椰枣、海市蜃楼，诸如此类。有一章，阿拉伯酋长一把抓住姑娘，把她紧紧搂进怀里，她感到他灼热的呼吸烤着她的脸，他把她甩上马背，两人绝尘而去，四下里唯有黄沙、黑夜和神秘的星辰。不知怎么——哦，我也说不清——
+“我昨天把它从图书馆借了出来，”简如梦似幻地说，“今天凌晨三点在床上读完的。这是一本非常、非常美的书。写的全是沙漠，骑在骆驼上的人，一位妙极了的阿拉伯酋长，眼睛严峻而又温柔，一个叫安吉拉（Angela）的姑娘，还有绿洲、椰枣、海市蜃楼，诸如此类。有一章，阿拉伯酋长一把抓住姑娘，把她紧紧搂进怀里，她感到他灼热的呼吸烤着她的脸，他把她甩上马背，两人绝尘而去，四下里唯有黄沙、黑夜和神秘的星辰。不知怎么——哦，我也说不清——”
 
 ===Original===
 She gazed yearningly at the chandelier.
@@ -20987,9 +20621,6 @@ William plunged into silent thought once more.
 
 ===Chinese===
 “这才是真正的威廉·贝茨！”我说，“上吧，小伙子，愿上天助你求婚顺利！”
-
----
-
 ===Original===
 In all human schemes﻿—and it is this that so often brings failure to the subtlest strategists﻿—there is always the chance of the Unknown Factor popping up, that unforeseen X for which we have made no allowance and which throws our whole plan of campaign out of gear. I had not anticipated anything of the kind coming along to mar the arrangements on the present occasion; but when I reached the first tee on the Wednesday afternoon to give William Bates that last word of encouragement which means so much, I saw that I had been too sanguine. William had not yet arrived, but Jane was there, and with her a tall, slim, dark-haired, sickeningly romantic-looking youth in faultlessly-fitting serge. A stranger to me. He was talking to her in a musical undertone, and she seemed to be hanging on his words. Her beautiful eyes were fixed on his face, and her lips slightly parted. So absorbed was she that it was not until I spoke that she became aware of my presence.
 
@@ -21168,7 +20799,7 @@ I walked away pensively. This Spelvin’s advent, coming immediately on top of t
 “Played the game of my life!” he said. “We didn’t hole out all the putts, but, making allowance for everything, you can chalk me up an eighty-three. Not so bad, eh? You know the eighth hole? Well, I was a bit short with my drive, and found my ball lying badly for the brassy, so I took my driving-iron and with a nice easy swing let the pill have it so squarely on the seat of the pants that it flew﻿—”
 
 ===Chinese===
-“打了我这辈子最好的一场！”他说，“推杆没有全推进，不过方方面面折算下来，你可以给我记个八十三。不赖吧，嗯？你知道第八洞吧？是这样，我开球短了点儿，球停的位置用布拉西木杆很别扭，于是我抽出开球铁杆，潇洒轻松一挥，让那颗小药丸结结实实屁股上挨了一记，它嗖地就飞——
+“打了我这辈子最好的一场！”他说，“推杆没有全推进，不过方方面面折算下来，你可以给我记个八十三。不赖吧，嗯？你知道第八洞吧？是这样，我开球短了点儿，球停的位置用布拉西木杆很别扭，于是我抽出开球铁杆，潇洒轻松一挥，让那颗小药丸结结实实屁股上挨了一记，它嗖地就飞——”
 
 ===Original===
 “Where is Jane?” I interrupted.
@@ -21223,9 +20854,6 @@ I was to learn but one short week later that Woman is the unfathomable, incalcul
 
 ===Chinese===
 然而仅仅一个星期之后，我便领教了：女人是深不可测、无法逆料的谜，是我们男人永远休想解开的难题。
-
----
-
 ===Original===
 The week that followed was one of much festivity in our village. There were dances, picnics, bathing-parties, and all the other adjuncts of high summer. In these William Bates played but a minor part. Dancing was not one of his gifts. He swung, if called upon, an amiable shoe, but the disposition in the neighbourhood was to refrain from calling upon him; for he had an incurable habit of coming down with his full weight upon his partner’s toes, and many a fair girl had had to lie up for a couple of days after collaborating with him in a foxtrot.
 
@@ -21357,9 +20985,6 @@ My heart bled for him, but I could not help reminding him that I had anticipated
 
 ===Chinese===
 “那就拜托了，”威廉说，“对了，我说，你该没有什么能把草莓汁从小伙子裤子上除掉的药水吧？”
-
----
-
 ===Original===
 My interview with Jane that evening served only to confirm the bad news. Yes, she was definitely engaged to the man Spelvin. In a burst of girlish confidence she told me some of the details of the affair.
 
@@ -21509,9 +21134,6 @@ I thought it would be tactful to change the subject.
 
 ===Chinese===
 “是啊。今年我可真要打进正赛了。”
-
----
-
 ===Original===
 The annual Invitation Tournament at Mossy Heath was one of the most important fixtures of our local female golfing year. As is usual with these affairs, it began with a medal-play qualifying round, the thirty-two players with the lowest net scores then proceeding to fight it out during the remainder of the week by match-play. It gratified me to hear Jane speak so confidently of her chances, for this was the fourth year she had entered, and each time, though she had started out with the brightest prospects, she had failed to survive the qualifying round. Like so many golfers, she was fifty percent better at match-play than at medal-play. Mossy Heath, being a championship course, is full of nasty pitfalls, and on each of the three occasions on which she had tackled it one very bad hole had undone all her steady work on the other seventeen and ruined her card. I was delighted to find her so undismayed by failure.
 
@@ -21721,9 +21343,6 @@ Jane walked to the fifth tee in silence.
 
 ===Chinese===
 简一言不发，走向第五洞发球台。
-
----
-
 ===Original===
 The fifth and sixth holes at Mossy Heath are long, but they offer little trouble to those who are able to keep straight. It is as if the architect of the course had relaxed over these two in order to ensure that his malignant mind should be at its freshest and keenest when he came to design the pestilential seventh. This seventh, as you may remember, is the hole at which Sandy McHoots, then Open Champion, took an eleven on an important occasion. It is a short hole, and a full mashie will take you nicely on to the green, provided you can carry the river that frolics just beyond the tee and seems to plead with you to throw it a ball to play with. Once on the green, however, the problem is to stay there. The green itself is about the size of a drawing-room carpet, and in the summer, when the ground is hard, a ball that has not the maximum of backspin is apt to touch lightly and bound off into the river beyond; for this is an island green, where the stream bends like a serpent. I refresh your memory with these facts in order that you may appreciate to the full what Jane Packard was up against.
 
@@ -21764,7 +21383,7 @@ His remark was drowned in a passionate squeal of agony from his betrothed. The m
 There was a silence. Jane’s partner, who was seated on the bench by the sandbox reading a pocket edition in limp leather of Vardon’s *What Every Young Golfer Should Know*, with which she had been refreshing herself at odd moments all through the round, had not observed the incident. William Bates, with the tact of a true golfer, refrained from comment. Jane was herself swallowing painfully. It was left to Rodney Spelvin to break the silence.
 
 ===Chinese===
-一片沉默。简的同组伙伴正坐在沙坑旁的长凳上，读一册软皮袖珍版的瓦尔登（Vardon）著《年轻高尔夫球手须知》（*What Every Young Golfer Should Know*）——这一轮里她一直不时拿它给自己提神——没有看见刚才这一幕。威廉·贝茨以真正球手的分寸感，忍住没有评论。简自己正艰难地咽着唾沫。打破沉默的任务，便落到了罗德尼·斯佩尔文头上。
+一片沉默。简的同组伙伴正坐在沙箱旁的长凳上，读一册软皮袖珍版的瓦尔登（Vardon）著《年轻高尔夫球手须知》（*What Every Young Golfer Should Know*）——这一轮里她一直不时拿它给自己提神——没有看见刚才这一幕。威廉·贝茨以真正球手的分寸感，忍住没有评论。简自己正艰难地咽着唾沫。打破沉默的任务，便落到了罗德尼·斯佩尔文头上。
 
 ===Original===
 “Good!” he said.
@@ -21836,7 +21455,7 @@ The student of Vardon marked the place in her book with her thumb, looked up, no
 “What,” inquired Rodney Spelvin, chattily, lighting a cigarette, “is the record break?”
 
 ===Chinese===
-“话说，”罗德尼·斯佩尔文点起一支烟，没话找话地问，“破纪录要打到多少杆？”
+“话说，”罗德尼·斯佩尔文点起一支烟，没话找话地问，“单杆最高纪录是多少？”
 
 ===Original===
 “Playing *five*,” said Jane, with a dreadful calm, and gripped her mashie.
@@ -22215,9 +21834,6 @@ With painful steps, tripping from time to time and vanishing beneath the surface
 
 ===Chinese===
 他踩着苦楚的步子，时不时绊一下、没入水面之下，扑腾扑腾蹚到了岸上。他在岸上停了一刻，衬着夏日的天空显出一道剪影，然后他走了。
-
----
-
 ===Original===
 Jane Packard and William Bates watched him go with amazed eyes.
 
@@ -22459,9 +22075,6 @@ The secretary drew a deep breath of relief, and the careworn look left his face.
 
 ===Chinese===
 “我如今要讲的，”智者说着，攥紧了对方的衣袖，“是关于威廉·贝茨、简·帕卡德和罗德尼·斯佩尔文的另一个故事。”
-
----
-
 ===Original===
 Inasmuch (said the Oldest Member) as you have not forgotten the events leading up to the marriage of William Bates and Jane Packard, I will not repeat them. All I need say is that that curious spasm of romantic sentiment which had caused Jane to fall temporarily under the spell of a man who was not only a poet but actually a non-golfer appeared to have passed completely away, leaving no trace behind. From the day she broke off her engagement to Spelvin and plighted her troth to young Bates, nothing could have been more eminently sane and satisfactory than her behaviour. She seemed entirely her old self once more. Two hours after William had led her down the aisle, she and he were out on the links, playing off the final of the Mixed Foursomes, which﻿—and we all thought it the best of omens for their married happiness﻿—they won hands down. A deputation of all that was best and fairest in the village then escorted them to the station to see them off on their honeymoon, which was to be spent in a series of visits to well-known courses throughout the country.
 
@@ -22539,9 +22152,6 @@ Before the train left, I took young William aside for a moment. I had known both
 
 ===Chinese===
 “妙极了的计划。”我说，放了心。话音刚落，火车进站。我心安理得地出了车站。在我看来，这对年轻人通往十全十美幸福的唯一可能的障碍，已经排除了。
-
----
-
 ===Original===
 Jane and William returned in due season from their honeymoon, and settled down to the normal life of a healthy young couple. Each day they did their round in the morning and their two rounds in the afternoon, and after dinner they would sit hand in hand in the peaceful dusk, reminding one another of the best shots they had brought off at the various holes. Jane would describe to William how she got out of the bunker on the fifth, and William would describe to Jane the low raking windcheater he did on the seventh, and then for a moment they would fall into that blissful silence which only true lovers know, until William, illustrating his remarks with a walking-stick, would show Jane how he did that pin-splitter with the mashie on the sixteenth. An ideally happy union, one would have said.
 
@@ -22667,9 +22277,6 @@ Jane was a good and dutiful wife. She loved her William, and no others need appl
 
 ===Chinese===
 简是位善良本分的妻子。她爱她的威廉，旁人免谈。尽管如此，她是个女人。她小心翼翼地四下张望。一个人影也没有。她一溜烟跑回自己房间，把紫罗兰插进了水里。当晚就寝之前，她对着那几朵花望了好几分钟，眼睛有点湿润。可怜的罗德尼！如今他于她当然什么也算不上了，不过是一位失落的旧友；可他当年也算个够意思的好汉子。
-
----
-
 ===Original===
 It is not my purpose to weary you with repetitious detail in this narrative. I will, therefore, merely state that the next year and the next year and the year after that precisely the same thing took place in the Bateses’ home. Punctually every September the seventh William placidly forgot, and punctually every September the seventh the sender of the violets remembered. It was about a month after the fifth anniversary, when William had got his handicap down to nine and little Braid Vardon Bates, their only child, had celebrated his fourth birthday, that Rodney Spelvin, who had hitherto confined himself to poetry, broke out in a new place and inflicted upon the citizenry a novel entitled *The Purple Fan*.
 
@@ -22693,9 +22300,6 @@ I had not expected to enjoy it, and I did not. Written in the neodecadent style,
 
 ===Chinese===
 我本没指望喜欢它，我也确实不喜欢。它用如今大行其道的新颓废派笔法写成，那份矫揉造作冒犯了我；尤其让我受不了的是它的女主角——这一类型的年轻女子，倘若在现实生活中遇上，只有根深蒂固的骑士精神才能拦住一个正常男人往死里踹她。草草翻完后，我把我的那本送给了来查看下水道的工人。要说我对这东西还有什么感想，那就是：罗德尼·斯佩尔文倘若非要把一部长篇从肚子里排出去不可，他注定写出来的就是这一种。我记得当时还暗自庆幸，他已彻底退出了简的生活。我知道得多么少啊！
-
----
-
 ===Original===
 Jane, like every other woman in the village, had bought her copy of *The Purple Fan*. She read it surreptitiously, keeping it concealed, when not in use, beneath a cushion on the Chesterfield. It was not its general tone that caused her to do this, but rather the subconscious feeling that she, a good wife, ought not to be deriving quite so much enjoyment from the work of a man who had occupied for a time such a romantic place in her life.
 
@@ -22923,9 +22527,6 @@ Jane gasped.
 
 ===Chinese===
 “我是照着你写她的。”罗德尼·斯佩尔文说。
-
----
-
 ===Original===
 Jane’s mind was in a whirl as she went home in the train. To have met Rodney Spelvin again was enough in itself to stimulate into activity that hidden pulse of romance in her. To discover that she had been in his thoughts so continuously all these years and that she still held such sway over his faithful heart that he had drawn the heroine of his novel from her was simply devastating. Mechanically she got out at the right station and mechanically made her way to the cottage. She was relieved to find that William was still out on the links. She loved William devotedly, of course, but just at the moment he would have been in the way; for she wanted a quiet hour with *The Purple Fan*. It was necessary for her to reread in the light of this new knowledge the more important of the scenes in which Eulalie French figured. She knew them practically by heart already, but nevertheless she wished to read them again. When William returned, warm and jubilant, she was so absorbed that she only just had time to slide the book under the sofa-cushion before the door opened.
 
@@ -22991,9 +22592,6 @@ There comes a moment in married life when every wife gazes squarely at her husba
 
 ===Chinese===
 婚姻生活里总有那么一个时刻：做妻子的直勾勾盯着丈夫，眼前的鳞屑仿佛簌簌剥落，她看清了他的本来面目——老天爷批量出品的甲级大笨蛋之一。已婚男人们幸亏这种清明时刻不长，否则没散伙的家庭可就要所剩无几了。简此刻正是这样瞪着威廉，不幸的是，她认定他是个粗坯蠢货里的加大号，这念头再没有散去。整整一个晚上，它还在加深。那晚上床时，她头一回觉得：当初牧师问“你愿意吗，简？”她应了一声“愿意”，其实是朝一个毫无经验的姑娘下了记阴招。
-
----
-
 ===Original===
 And so began that black period in the married life of Jane and William Bates, the mere recollection of which in after years was sufficient to put them right off their short game and even to affect their driving from the tee. To William, having no clue to the cause of the mysterious change in his wife, her behaviour was inexplicable. Had not her perfect robustness made such a theory absurd, he would have supposed that she was sickening for something. She golfed now intermittently, and often with positive reluctance. She was frequently listless and distrait. And there were other things about her of which he disapproved.
 
@@ -23071,9 +22669,6 @@ William sucked thoughtfully at his pipe. It was a tense moment for a man who hat
 
 ===Chinese===
 “好吧，”威廉和和气气地说，“那咱们下周就走。”
-
----
-
 ===Original===
 William’s forebodings were quickly fulfilled. Before he had been in the Metropolis ten days he realized that he was up against it as he had never been up against it before. He and Jane and little Braid Vardon had established themselves in what the house-agent described as an attractive bijou studio-apartment in the heart of the artistic quarter. There was a nice bedroom for Jane, a delightful cupboard for Braid Vardon, and a cosy corner behind a Japanese screen for William. Most compact. The rest of the place consisted of a room with a large skylight, handsomely furnished with cushions and samovars, where Jane gave parties to the intelligentsia.
 
@@ -23091,9 +22686,6 @@ The strain was frightful, and, apart from the sheer discomfort of it, he found t
 
 ===Chinese===
 这种煎熬可怕至极，而且抛开纯粹的不自在不谈，他惊恐地发现，它开始侵蚀他的高尔夫了。如今每回从艺术区挣扎出去、跑到某座郊区球场，他那被搅得一团乱的神经都让他打不出像样的球。他的球技一点一点离他而去。起初他发现，拿推杆他没法表达自我了。接着，拿马希-尼布利克铁杆他也做不成自己了。等他终于发觉，发球台上每五杆才能实现一回自我，他觉得这日子必须叫停了。
-
----
-
 ===Original===
 The conscientious historian will always distinguish carefully between the events leading up to a war and the actual occurrence resulting in the outbreak of hostilities. The latter may be, and generally is, some almost trivial matter, whose only importance is that it fulfils the function of the last straw. In the case of Jane and William what caused the definite rift was Jane’s refusal to tie a can to Rodney Spelvin.
 
@@ -23104,7 +22696,7 @@ The conscientious historian will always distinguish carefully between the events
 The author of *The Purple Fan* had been from the first a leading figure in Jane’s salon. Most of those who attended these functions were friends of his, introduced by him, and he had assumed almost from the beginning the demeanour of a master of the revels. William, squashed into his corner, had long gazed at the man with sullen dislike, yearning to gather him up by the slack of his trousers and heave him into outer darkness; but it is improbable that he would have overcome his native amiability sufficiently to make any active move, had it not been for the black mood caused by his rotten golf. But one evening, when, coming home after doing the Mossy Heath course in five strokes over the hundred, he found the studio congested with Rodney Spelvin and his friends, many of them playing ukeleles, he decided that flesh and blood could bear the strain no longer.
 
 ===Chinese===
-《紫扇》的作者从第一天起就是简的沙龙里的台柱。出席这些聚会的人多半是他的朋友、由他引荐，而他也差不多打一开始就摆出了狂欢总管的派头。威廉挤在自己的角落里，早就用阴沉的厌恶盯着此人，恨不得拎住他裤腰的松处，一把把他扔进外头的黑暗里去；不过，若不是烂球技惹出的那腔阴郁压过了他天生的和气，这事儿多半也走不到动真格的一步。可有一天晚上，他顶着超一百杆五杆的成绩打完莫西希思球场（Mossy Heath）回到家，发现画室里挤满了罗德尼·斯佩尔文和他那帮助友，好几个还弹着尤克里里，他认定血肉之躯再也无法承受了。
+《紫扇》的作者从第一天起就是简的沙龙里的台柱。出席这些聚会的人多半是他的朋友、由他引荐，而他也差不多打一开始就摆出了狂欢总管的派头。威廉挤在自己的角落里，早就用阴沉的厌恶盯着此人，恨不得拎住他裤腰的松处，一把把他扔进外头的黑暗里去；不过，若不是烂球技惹出的那腔阴郁压过了他天生的和气，这事儿多半也走不到动真格的一步。可有一天晚上，他顶着超一百杆五杆的成绩打完莫西希思球场（Mossy Heath）回到家，发现画室里挤满了罗德尼·斯佩尔文和他那帮朋友，好几个还弹着尤克里里，他认定血肉之躯再也无法承受了。
 
 ===Original===
 As soon as the last guest had gone he delivered his ultimatum.
@@ -23345,9 +22937,6 @@ Through the door there came a sound. It was the sound of a silvery laugh. And as
 
 ===Chinese===
 门后传出一个声音。那是银铃笑声的声音。一听见它，威廉的脸就沉硬了。他一言不发，拎起手提箱和高尔夫球包，咬紧牙关，大步走进了夜色。
-
----
-
 ===Original===
 One of the things that tend to keep the home together in these days of modern unrest is the fact that exalted moods of indignation do not last. William, released from the uncongenial atmosphere of the studio, proceeded at once to plunge into an orgy of golf that for awhile precluded regret. Each day he indulged his starved soul with fifty-four holes, and each night he sat smoking in bed, pleasantly fatigued, reviewing the events of the past twelve hours with complete satisfaction. It seemed to him that he had done the good and sensible thing.
 
@@ -23395,9 +22984,6 @@ On the fifteenth morning it began to rain.
 
 ===Chinese===
 第十五天早晨，下起雨来。
-
----
-
 ===Original===
 Now, William Bates was not one of your fair-weather golfers. It took more than a shower to discourage him. But this was real rain, with which not even the stoutest enthusiast could cope. It poured down all day in a solid sheet and set the seal on his melancholy. He pottered about the house, sinking deeper and deeper into the slough of despond, and was trying to derive a little faint distraction from practising putts into a tooth-glass when the afternoon post arrived.
 
@@ -23427,9 +23013,6 @@ The letter swam before William’s eyes. A wave of tenderness engulfed him. All 
 
 ===Chinese===
 信纸在威廉眼前游动起来。一阵温柔的浪潮把他整个吞没。近来他与简之间发生过的一切全被忘掉了——她的古怪、她要住大都会的愿望、她的银铃笑声——统统忘掉。威廉·贝茨深情地长咽了一口气，抹掉一滴不算有失丈夫气概的眼泪，一把抓起帽子和雨衣，冲出屋子，朝车站一路狂奔。
-
----
-
 ===Original===
 At about the hour when William flung himself into the train, Jane was sitting in her studio-apartment, pensively watching little Braid Vardon as he sported on the floor. An odd melancholy had gripped her. At first she had supposed that this was due to the rain, but now she was beginning to realize that the thing went much deeper than that. Reluctant though she was to confess it, she had to admit that what she was suffering from was a genuine soul-sadness, due entirely to the fact that she wanted William.
 
@@ -24247,9 +23830,6 @@ The story which I am about to relate (said the Oldest Member) begins at a time w
 
 ===Chinese===
 我要讲的这个故事（老会员说道），始于简和威廉结婚约莫七年的当口。简的差点是十一，威廉的是十二，他们的小儿子布雷德·瓦尔登刚过完六岁生日。
-
----
-
 ===Original===
 Ever since that dreadful time, two years before, when, lured by the glamour of Rodney Spelvin, she had taken a studio in the artistic quarter, dropped her golf, and practically learned to play the ukelele, Jane had been unremitting in her efforts to be a good mother and to bring up her son on the strictest principles. And, in order that his growing mind might have every chance, she had invited William’s younger sister, Anastatia, to spend a week or two with them and put the child right on the true functions of the mashie. For Anastatia had reached the semifinals of the last Ladies’ Open Championship and, unlike many excellent players, had the knack of teaching.
 
@@ -24452,7 +24032,7 @@ Remorse gnawed at Jane’s vitals. She had never deceived William before. She ki
 “Rodney?” she said, and held her breath, fearful at this breaking of a two years’ silence and yet loath to hear another strange voice say “Wadnumjerwant?” “Is that you, Rodney?”
 
 ===Chinese===
-“罗德尼？”她说，屏住了呼吸，既惴惴于就这样打破两年的沉默，又生怕听见另一个陌生嗓音说“娃找你有啥事？”（Wadnumjerwant?）“是你吗，罗德尼？”
+“罗德尼？”她说，屏住了呼吸，既惴惴于就这样打破两年的沉默，又生怕听见另一个陌生嗓音说“您要几号啊？”（Wadnumjerwant?）“是你吗，罗德尼？”
 
 ===Original===
 “Yes. Who is that?”
@@ -24495,9 +24075,6 @@ The impression came to Jane, when she entered the lobby of the restaurant and sa
 
 ===Chinese===
 简走进餐馆门厅、望见等候的罗德尼·斯佩尔文时，得到一个印象：他跟她记忆中的那个罗德尼不知怎么有些不同了。他那张英俊的脸上有了一种更深沉、更若有所思的表情，仿佛经历过某种使人格升华的事。
-
----
-
 ===Original===
 “Well, here I am,” she said, going to him and affecting a jauntiness which she did not feel.
 
@@ -24659,9 +24236,6 @@ Jane was reading in the drawing-room when William reached home that night.
 
 ===Chinese===
 那天夜里威廉到家时，简正在客厅里看书。
-
----
-
 ===Original===
 “Had a nice day?” asked William.
 
@@ -24739,9 +24313,6 @@ There is nothing sadder in this life than the spectacle of a husband and wife wi
 
 ===Chinese===
 人世间再没有比一对差点几乎一模一样的夫妻渐行渐远更可悲的景象了；而无谓地在这景象上流连，在我看来未免有食尸鬼气。所以，我无意用这对昔日理想眷属之间裂缝逐时加宽的详细描述来烦扰诸位。只需说一句：上面那段谈话过后不出几天，这个幸福家庭的整个气氛就彻底变了。星期二，威廉推掉了上午那一轮，借口答应了彼得·威拉德（Peter Willard）一场比赛，简说真遗憾！星期二下午，威廉说头疼，简说那不是太糟了吗。星期三早晨，威廉说他腰疼，简——她敏感的感情此刻已深受创伤——说哦，是吗？自那以后，两人达成心照不宣的默契：再也不一起打球了。
-
----
-
 ===Original===
 Also, they began to avoid one another in the house. Jane would sit in the drawing-room, while William retired down the passage to his den. In short, if you had added a couple of icons and a photograph of Trotsky, you would have had a mise-en-scène which would have fitted a Russian novel like the paper on the wall.
 
@@ -24927,9 +24498,6 @@ Anastatia came back from her visit late that night. She took her letter, and rea
 
 ===Chinese===
 那天夜里很晚，阿纳斯塔西娅才做客回来。她取走那封信，读了，未加任何评论。第二天早晨吃早饭时，她说她那天不得不进城。
-
----
-
 ===Original===
 “I want to see my dressmaker,” she said.
 
@@ -25025,9 +24593,6 @@ So Jane had a quiet little woman’s lunch at a confectioner’s alone with Anas
 
 ===Chinese===
 于是简独自陪着阿纳斯塔西娅，在一家糖果点心店里吃了一顿安安静静的女人家小午饭。简点了牛舌生菜三明治、两块蛋白杏仁饼、棉花糖、姜汁汽水和可可；阿纳斯塔西娅点了掼奶油菠萝块、甜菜填番茄、三根莳萝腌黄瓜、一份树莓坚果圣代和热巧克力。而在把这些垃圾吃食塞下肚的当口，她们照女人惯常的样子兴致勃勃地聊着，唯独不聊真正占据她们心思的那个话题。阿纳斯塔西娅起身道别、临走又提了一句裁缝时，简为现代姑娘堕入的欺瞒之深而战栗。
-
----
-
 ===Original===
 It was now about a quarter to three, so Jane had an hour to kill before going to the rendezvous. She wandered about the streets, and never had time appeared to her to pass so slowly, never had a city been so congested with hard-eyed and suspicious citizens. Every second person she met seemed to glare at her as if he or she had guessed her secret.
 
@@ -25423,9 +24988,6 @@ William was silent and thoughtful for a few moments.
 
 ===Chinese===
 威廉沉默而深思了片刻。
-
----
-
 ===Original===
 “It all sounds very nice and plausible,” he said, “but there’s just one thing wrong. I’m not a very clever sort of bird, but I can see where your story slips up. If what you say is true, where is Anastatia?”
 
@@ -25556,7 +25118,7 @@ William was standing there, a menacing figure. The two detectives had left the a
 “I don’t get it,” he said. “Why is it wrong to hold the dam’ thing tight?” He looked up and perceived his visitors. “Ah, Bates,” he said, absently. He turned to Anastatia again. “I should have thought that the tighter you held it, the more force you would get into the shot.”
 
 ===Chinese===
-“我不明白，”他说，“攥紧这该死的东西怎么就不对了？”他抬起头，看见了来访的众人。“啊，贝茨，”他心不在焉地说。他又转向阿纳斯塔西娅。“我本该想到，攥得越紧，你往击球里灌的力道就越大。”
+“我不明白，”他说，“攥紧这该死的东西怎么就不对了？”他抬起头，看见了来访的众人。“啊，贝茨，”他心不在焉地说。他又转向阿纳斯塔西娅。“我原以为，攥得越紧，你往击球里灌的力道就越大。”
 
 ===Original===
 “But don’t you see, you poor zimp,” replied Anastatia, “that you’ve got to keep the ball straight. If you grip the shaft as if you were a drowning man clutching at a straw and keep your fingers under like that, you’ll pull like the dickens and probably land out of bounds or in the rough. What’s the good of getting force into the shot if the ball goes in the wrong direction, you cloth-headed goof?”
@@ -25683,9 +25245,6 @@ Rodney Spelvin drew himself up, and in spite of her loathing for his villainy Ja
 
 ===Chinese===
 罗德尼·斯佩尔文挺直了身子；简尽管厌恶他的恶行，仍不禁感到他这一立，身影是何等高贵而浪漫。他脸色苍白，声音却不见颤抖。
-
----
-
 ===Original===
 “You are right,” he said. “I am not a golfer. But with the help of this splendid girl here, I hope humbly to be one some day. Ah, I know what you are going to say,” he went on, raising a hand. “You are about to ask how a man who has wasted his life as I have done can dare to entertain the mad dream of ever acquiring a decent handicap. But never forget,” proceeded Rodney, in a low, quivering voice, “that Walter J. Travis was nearly forty before he touched a club, and a few years later he won the British Amateur.”
 
@@ -25895,9 +25454,6 @@ Their hands met in a brotherly clasp.
 
 ===Chinese===
 “就这样，”老会员总结道，“皆大欢喜。威廉·贝茨、简·帕卡德和罗德尼·斯佩尔文这几番颠簸于风浪的生命，终于平平安安驶进了港湾。在随后举行的婚礼上，威廉与简送的贺礼——一整套高尔夫行头，包括八打新球、一顶布帽和一双钉鞋——在招待会上观礼的宾客无不称羡。
-
----
-
 ===Original===
 “From that time forward the four of them have been inseparable. Rodney and Anastatia took a little cottage close to that of William and Jane, and rarely does a day pass without a close foursome between the two couples. William and Jane being steady tens and Anastatia scratch and Rodney a persevering eighteen, it makes an ideal match.”
 
@@ -25933,8 +25489,6 @@ Their hands met in a brotherly clasp.
 
 ===Chinese===
 “我要讲的这个故事”（老会员说道）“始于这样一个时期——”
-
----
 
 ## Those in Peril on the Tee / 发球台上的遇险者
 
@@ -26015,9 +25569,6 @@ A wordless exclamation proceeded from the young man. His fresh face had lost som
 
 ===Chinese===
 “约翰·古奇、弗雷德里克·皮尔彻、西德尼·麦克默多，和阿格尼丝·弗拉克。”老会员斩钉截铁地又念了一遍。
-
----
-
 ===Original===
 You may have noticed (said the Oldest Member) how frequently it happens that practitioners of the Arts are quiet, timid little men, shy in company and unable to express themselves except through the medium of the pencil or the pen. John Gooch was like that. So was Frederick Pilcher. Gooch was a writer and Pilcher was an artist, and they used to meet a good deal at the house of Agnes Flack, where they were constant callers. And every time they met John Gooch would say to himself, as he watched the other balancing a cup of tea and smiling his weak, propitiatory smile, “I am fond of Pilcher, but his best friend could not deny that he is a pretty dumb brick.” And Pilcher, as he saw Gooch sitting on the edge of his chair and fingering his tie, would reflect, “Nice fellow as Gooch is, he is certainly a total loss in mixed society.”
 
@@ -26076,7 +25627,7 @@ He had been sitting with his face buried in his hands, but now he looked up; and
 “For two pins,” said Sidney McMurdo, displaying a more mercenary spirit than the Human Gorilla, who had required no cash compensation for his crimes, “I would tear you into shreds.”
 
 ===Chinese===
-“就为芝麻大点事，”西德尼·麦克默多说——比起人形大猩猩，他显出了更市侩的一面，后者行凶作恶从不要现钱报酬——“我也想把你撕成碎片。”
+“就为两根大头针，”西德尼·麦克默多说——比起人形大猩猩，他显出了更市侩的一面，后者行凶作恶从不要现钱报酬——“我也想把你撕成碎片。”
 
 ===Original===
 “Me?” said John Gooch, blankly.
@@ -26137,9 +25688,6 @@ John Gooch stared at him, thoroughly bewildered. The idea of stealing Agnes Flac
 
 ===Chinese===
 “你干吗非要来横插一杠子？”西德尼·麦克默多呻吟道，顺手拿起拨火棍，心不在焉地打了个同心结。“本来一路顺顺当当，直到你们两颗粉刺冒了出来。我在慢慢地、稳稳地教她爱上我，如今再也休想了。我给你捎了个口信。她捎的。今晚我第十一次向她求婚；等她笑够了，她告诉我，她绝不能嫁给一坨纯粹的肌肉。她说她要的是脑子。她还让我转告你，还有皮尔彻那瘟神：她把你们冷眼看了个透，明白你们俩都爱她，只是羞于启齿；她表示体谅，并愿意嫁给你们中的一个。”
-
----
-
 ===Original===
 There was a long silence.
 
@@ -26475,9 +26023,6 @@ John Gooch started.
 
 ===Chinese===
 “皮尔彻，”约翰·古奇冷冷地说，“你就是条猎狗，而且我打一开始就没喜欢过你。”
-
----
-
 ===Original===
 You would have thought that, after the conversation which I have just related, no depth of low cunning on the part of Frederick Pilcher would have had the power to surprise John Gooch. And yet, as he saw the other come out of the clubhouse to join him on the first tee on the Friday morning, I am not exaggerating when I say that he was stunned.
 
@@ -26645,9 +26190,6 @@ The explanation was, of course, simple. Frederick Pilcher was a man who, in his 
 
 ===Chinese===
 缘由当然简单。弗雷德里克·皮尔彻平日一身球装时，惯于上杆过度（overswing）。这毛病，如今叫紧外套治了个绝。而他另一桩宠爱的毛病——抬头——也叫头顶那顶大礼帽镇住了。皮尔彻本打算把脑袋猛甩，甩得脊梁骨咔咔作响；无奈历代祖先的无形之力压倒了他——那些祖先倾尽毕生才智，专心钻研的正是大风天里如何让大礼帽端坐不坠。
-
----
-
 ===Original===
 A minute later the two men had halved the hole in four.
 
@@ -26665,9 +26207,6 @@ And it was as they moved to the fourth tee that a sort of madness came upon both
 
 ===Chinese===
 而就在两人移步第四洞发球台途中，一种疯魔同时附上了弗雷德里克·皮尔彻和约翰·古奇的身。
-
----
-
 ===Original===
 These two, you must remember, were eighteen-handicap men. That is to say, they thought well of themselves if they could get sixes on the first, sevens on the third, and anything from fours to elevens on the second﻿—according to the number of balls they sank in the water. And they had done these three holes in twelve. John Gooch looked at Frederick Pilcher and Frederick Pilcher looked at John Gooch. Their eyes were gleaming, and they breathed a little stertorously through their noses.
 
@@ -26697,9 +26236,6 @@ It was at this point that the madness came upon these two men.
 
 ===Chinese===
 正是在这个当口，疯魔附上了这两位的身。
-
----
-
 ===Original===
 Picture to yourself their position. Each felt that by continuing to play in this form he was running a deadly risk of having to marry Agnes Flack. Each felt that his opponent could not possibly keep up so hot a pace much longer, and the prudent course, therefore, was for himself to ease off a bit before the crash came. And each, though fully aware of all this, felt that he was dashed if he wasn’t going to have a stab at doing the round of his life. It might well be that, having started off at such a clip, he would find himself finishing somewhere in the eighties. And that, surely, would compensate for everything.
 
@@ -26825,9 +26361,6 @@ Agnes emitted another laugh like a steam-riveter at work.
 
 ===Chinese===
 “他逗不逗？”她对约翰·古奇说；后者早已双手抱住头皮死死按住，直挨到那阵震波平息才敢松手。“行吧，这场比赛剩下的赛程，看来只好由我亲自执法了。谁的先开球权？你的？那就开球，动手吧。”
-
----
-
 ===Original===
 The demoralizing effects of his form on the first nine holes had not completely left John Gooch. He drove long and straight, and stepped back appalled. Only a similar blunder on the part of his opponent could undo the damage.
 
@@ -26910,10 +26443,7 @@ The ball was lying in a leathery tuft, and, as Pilcher had predicted, it took th
 But there was good stuff in John Gooch. It is often in times of great peril that the artistic temperament shows up best. Missing the ball altogether with his next three swings, he topped it with his fourth, topped it again with his fifth, and, playing the like, sent a low, skimming shot well over the green into the bunker beyond. Frederick Pilcher, aiming for the same bunker, sliced and landed on the green. The six strokes which it took John Gooch to get out of the sand decided the issue. Frederick Pilcher was one up at the tenth.
 
 ===Chinese===
-但约翰·古奇骨子里有好材料。艺术家气质，往往正是在大难临头的时刻才大放异彩。接下来三杆，他挥杆统统落空；第四杆削了顶，第五杆又削了顶，随后依样画葫芦，送出一记低低擦地的球，远远掠过果岭，进了后头的沙坑。弗雷德里克·皮尔彻瞄准同一座沙坑打去，一记右曲，落上了果岭。约翰·古奇从沙坑里足足刨出六杆，胜负就此定局。第十洞罢，弗雷德里克·皮尔彻领先一洞。
-
----
-
+但约翰·古奇骨子里有好材料。艺术家气质，往往正是在大难临头的时刻才大放异彩。接下来三杆，他挥杆统统落空；第四杆削了顶，第五杆又削了顶，随后在追平杆数的第七杆上，送出一记低低擦地的球，远远掠过果岭，进了后头的沙坑。弗雷德里克·皮尔彻瞄准同一座沙坑打去，一记右曲，落上了果岭。约翰·古奇从沙坑里足足刨出六杆，胜负就此定局。第十洞罢，弗雷德里克·皮尔彻领先一洞。
 ===Original===
 But John Gooch’s advantage was short-lived. On the right, as you approach the eleventh green, there is a deep chasm, spanned by a wooden bridge. Frederick Pilcher, playing twelve, just failed to put his ball into this, and it rolled on to within a few feet of the hole. It seemed to John Gooch that the day was his. An easy mashie-shot would take him well into the chasm, from which no eighteen-handicap player had ever emerged within the memory of man. This would put him two down﻿—a winning lead. He swung jubilantly, and brought off a nicely-lofted shot which seemed to be making for the very centre of the pit.
 

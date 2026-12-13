@@ -1,4 +1,4 @@
-## XII After the Victory / XII 胜利之后
+## XII After the Victory / 第十二章 胜利之后
 
 ===Original===
 “The boss says he would be obliged to you if you would make less noise.”

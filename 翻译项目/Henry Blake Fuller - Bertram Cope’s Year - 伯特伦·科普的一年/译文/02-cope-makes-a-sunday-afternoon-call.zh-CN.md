@@ -238,7 +238,8 @@ They were still side by side on the sofa. Both were cross-kneed, and the tip of 
 Medora Phillips removed her elbow from the back of the sofa, and began to prod up her cushions. “How about your work?” she asked. “What are you doing?”
 
 ===Chinese===
-> 我去了——正像我说过要去的那样。她是个好斗的角色。她跟你交起锋来锤钳齐下——把佯装拌嘴当作款待你的手段……」
+
+> 「我去了——正像我说过要去的那样。她是个好斗的角色。她跟你交起锋来锤钳齐下——把佯装拌嘴当作款待你的手段……」
 
 梅多拉·菲利普斯把臂肘从沙发背上撤下来，开始捣鼓她的靠垫。「你的功课怎么样了？」她问。「眼下在忙什么？」
 

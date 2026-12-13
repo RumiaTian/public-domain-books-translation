@@ -18,8 +18,6 @@ Like the mass of Celtic art. Like, now she considered it, the whole Grail story,
 ===Chinese===
 像凯尔特艺术的大部分。像——如今她细想了——整个圣杯的故事，那篇*绝无仅有*的萨迦故事，从未圆满演成，从未找到它的形式或它的诗人。不像金羊毛，不像喀耳刻（Circe）家的奥德修斯（Odysseus）。他们的生活里有什么东西也是这样被败坏了、悬而不决，像圣杯的故事一样。下一个轮到她受皮库斯的羞辱，正像他对一位外国客人开了一个无谓的玩笑。这个念头引出一串不快的情绪，主要是被搅乱的性的虚荣——天下大乱，正是拜它所赐。生活亮得像冰，又硬得讨厌，像燧石。它是一场自伤自怜的梦。偶然的偶合，小小的心智各自配对起舞。蚂蚁对血肉斯芬克斯的胜利：对鸟的胜利。
 
----
-
 ===Original===
 She watched the flies flashing across the window, a bee searching a flower head in ajar of mixed wild stalks Felix had put there. Then to detach herself she played an old game, that she was lying out on the wood’s roof: translating the stick and leaf that upheld her into herself: into sea: into sky. Sky back again into wood, flesh and sea.
 
@@ -42,7 +40,7 @@ But under Gault Cliff there had been no parody. That she had to love Picus by, a
 As she attended to what she was thinking, she laughed, her immense vitality racing back. Her entry had made his trick glorious. Dinner would be difficult. What had been wrong with Carston? She would go and talk to him. What about? She would propitiate Felix. How? They will all hate me. Without whom Picus would not have turned creator. Woman’s place indeed. Clarence wanted that job. He did the work, and I wear the crown. Not my fault. Chances of the sacred game.
 
 ===Chinese===
-她留意到自己正在想的这些，笑了，那股巨大的活力奔驰着涌了回来。她那一进屋，把他的恶作剧衬得辉煌。晚饭不好办。卡斯顿到底是哪儿不对了？她要去找他谈谈。谈什么？她要安抚菲利克斯。怎么安抚？他们都会恨我。没有我，皮库斯成不了造物者。这可真是「女人的位置」了。克拉伦斯（Clarence）倒想要这份差事。活是他干的，王冠却由我来戴。不怪我。神圣游戏的机缘。
+她留意到自己正在想的这些，笑了，那股巨大的活力奔驰着涌了回来。她那一进屋，把他的恶作剧衬得辉煌。晚饭不好办。卡斯顿到底是哪儿不对了？她要去找他谈谈。谈什么？她要安抚菲利克斯。怎么安抚？他们都会恨我。没有我，皮库斯成不了造物者。这可真是“女人的位置”了。克拉伦斯（Clarence）倒想要这份差事。活是他干的，王冠却由我来戴。不怪我。神圣游戏的机缘。
 
 ===Original===
 Swept off into stadium of the game; which is the pleasure in actions for their own sake. Done for the love of playing. Done for the fun of it. Done for no pompous end.
@@ -156,7 +154,7 @@ She thought: Try and have faith. No. Don’t try and have anything. Be with me.
 And in answer, she told him about the wood. The bird, Picus. *O lady, be good.* Everything. That she could not have told the others. She heard a thought in his head: I shan’t be able to keep this up, but today I am my sister’s.
 
 ===Chinese===
-作为回答，她把那片树林讲给他听。那只鸟，皮库斯。*哦，女士，待我好些。*一切。那些她没法讲给别人听的东西。她听见他脑子里的一个念头：这我撑不长久的，可今天，我是属于我妹妹的。
+作为回答，她把那片树林讲给他听。那只鸟，皮库斯。*哦，女士，待我好些。*一切。那些她没法讲给别人听的东西。她听见他脑子里的一个念头：这我撑不长久的，可今天，我是属于我姐姐的。
 
 ===Original===
 More love for her now, handed back through Carston’s spite; peace in the scullery with her flesh and blood. Fish blood and flesh on a stone between them. In one day, two kinds of perfect love. Life with Picus. Life with him. (He had understood love for Picus. Picus would not understand love for him.) Life without Picus? Life without him? She remade Antigone’s discovery that you can have more lovers and more children. Not another brother, once your people’s bearing days are gone.
@@ -180,4 +178,4 @@ Life with the two gone. Life with Clarence, Carston, Ross? She thought she heard
 Behind this somewhere was an immense discovery, a huge principle which made it immaterial if she could help it or not. She rested in the knowledge that it was there. Their nurse came in, and they thought at once of washing and going away to change. Mounting the stairs, their arms round each other’s shoulders, Carston saw them from his room, and was inexpressibly shocked, unable to understand how Scylla had persuaded her brother that her relations with Picus had been misunderstood.
 
 ===Chinese===
-这话背后某个地方，有一个巨大的发现，一条庞大的原理，她拦得住拦不住，在它面前都成了无关紧要。她安然栖止于「它就在那里」的认知里。他们的老保姆进来了，两人立刻想到洗漱，各自回房更衣。上楼时两人互相搂着肩，卡斯顿从自己房里望见，受到难以言喻的震动，怎么也想不明白：斯库拉是怎么让她哥哥相信，她与皮库斯的关系只是一场误会。
+这话背后某个地方，有一个巨大的发现，一条庞大的原理，她拦得住拦不住，在它面前都成了无关紧要。她安然栖止于“它就在那里”的认知里。他们的老保姆进来了，两人立刻想到洗漱，各自回房更衣。上楼时两人互相搂着肩，卡斯顿从自己房里望见，受到难以言喻的震动，怎么也想不明白：斯库拉是怎么让她弟弟相信，她与皮库斯的关系只是一场误会。

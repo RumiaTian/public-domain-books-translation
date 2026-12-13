@@ -4,7 +4,7 @@
 Felix sobbed in the taxi: “Can’t you see we are all damned.” And that love and death were one.
 
 ===Chinese===
-菲利克斯在出租汽车里呜咽着："难道你们看不见吗，我们全都要下地狱。"还哭诉说，爱与死原是一体。
+菲利克斯在出租汽车里呜咽着：“难道你们看不见吗，我们全都要下地狱。”还哭诉说，爱与死原是一体。
 
 ===Original===
 They had considerably enlivened the cabaret, a sentimental infamy, its men and girls drunker than the clients. Among their slobbering, rapacious familiarity, the three appeared like drunk young gods. And Felix, a young king receiving his subjects, was courtly to the fawning, swarming band of both sexes in changed clothes. Proud of his companions, unconscious that he was paying for the party, he did not know that Boris owed money there, how he balanced the chance of being dunned with his worth as conductor of a rich client, and hoped that his debt would be put on to Felix’s bill. A thing he would not arrange. He had not yet come to that.
@@ -16,13 +16,13 @@ They had considerably enlivened the cabaret, a sentimental infamy, its men and g
 Round their table moved the herd of painted animals, Felix’s subjects, their tongues parting their lips for what they might get out of the flower-skinned, sapphire-eyed boy, who looked at nothing but Boris. Black briar-rose, he called him, who saw Felix an absurd young splendour. Felix noticed him strange, observant, a moon-baby. Not how the infant was putting two and two together. Nor would he have cared, lifted above any complex of the shopkeeper to be paid in any kind of thanks.
 
 ===Chinese===
-围着他们那张桌子打转的，是一群涂了油彩的走兽——菲利克斯的臣民；他们舌头舔开嘴唇，惦着能从这个花般肌肤、蓝宝石眼睛的男孩身上榨出点什么，而这男孩的眼睛里只看得见鲍里斯。菲利克斯唤他"黑刺野蔷薇"；在这位的眼里，菲利克斯不过是一场可笑的年少荣华。菲利克斯觉出他古怪、有眼力，是个月亮婴孩；却没觉出这婴孩正把桩桩件件串到一处，渐渐看出端倪。他也不会在乎——他早已凌驾于小店主那种非得收进某种谢报才安生的心病之上。
+围着他们那张桌子打转的，是一群涂了油彩的走兽——菲利克斯的臣民；他们舌头舔开嘴唇，惦着能从这个花般肌肤、蓝宝石眼睛的男孩身上榨出点什么，而这男孩的眼睛里只看得见鲍里斯。菲利克斯唤他“黑刺野蔷薇”；在这位的眼里，菲利克斯不过是一场可笑的年少荣华。菲利克斯觉出他古怪、有眼力，是个月亮婴孩；却没觉出这婴孩正把桩桩件件串到一处，渐渐看出端倪。他也不会在乎——他早已凌驾于小店主那种非得收进某种谢报才安生的心病之上。
 
 ===Original===
 It was the American, later, who developed an intoxicated conscience about Felix when, in the taxi, romantic metaphysics and song gave way to hysteria. He cuffed him roughly into place. Unfortunately, Felix’s head broke a window, and all he did was lean out and cry: “I want to suffer as you have suffered, Boris﻿—Police! police!”
 
 ===Chinese===
-后来，在出租汽车里，当浪漫的形而上学和歌声让位于歇斯底里，对菲利克斯生出一份醉醺醺良心的，正是那位美国人。他抡起拳头，把他狠狠搡回原位。不巧，菲利克斯的头撞破了一扇车窗，而他做的唯一一件事，就是探出身子喊道："我要像你受过的苦那样受苦，鲍里斯——警察！警察！"
+后来，在出租汽车里，当浪漫的形而上学和歌声让位于歇斯底里，对菲利克斯生出一份醉醺醺良心的，正是那位美国人。他抡起拳头，把他狠狠搡回原位。不巧，菲利克斯的头撞破了一扇车窗，而他做的唯一一件事，就是探出身子喊道：“我要像你受过的苦那样受苦，鲍里斯——警察！警察！”
 
 ===Original===
 The taxi slowed round a corner. He was bleeding from a cut. Boris alone kept his wits. Withdrew Felix’s head delicately from the hole in the glass, shouted in Russian at the chauffeur he had picked. Felix had become merely a thing to get home. They pulled up at the Foyot and got him out. Out but not up. The American retrieved the silk hat rolling on the stones: while Boris extracted three hundred francs, taxi, window money and useful change for the next day.
@@ -40,4 +40,4 @@ Then came the pilgrimage to which they were hardly equal, in the liftless, ancie
 They dumped Felix on the bed. Boris sponged away the blood, and got off the clothes that would hurt. The blood sickened the other and made him fretful. He gave an odd exhibition of nerves. Boris soothed him and they stumbled downstairs. In the street he said: “I have a little money. Let’s go on.” The American refused. Boris circled a little on the pavement, and, finding himself alone, drifted off to his little hotel, and slept face-downwards in his only convincing suit.
 
 ===Chinese===
-他们把菲利克斯撂倒在床上。鲍里斯用海绵揩去血污，脱下那些会磨疼他的衣裳。血腥气让另一个恶心难受、焦躁起来，发作了一通古怪的神经质。鲍里斯安抚住他，两人跌跌撞撞下了楼。到了街上，他说："我还有一点钱。咱们接着玩去。"美国人拒绝了。鲍里斯在人行道上兜了一小圈，发觉只剩自己孤零零一个，便飘回他那家小旅馆，穿着他唯一一套像样的衣服，脸朝下睡着了。
+他们把菲利克斯撂倒在床上。鲍里斯用海绵揩去血污，脱下那些会磨疼他的衣裳。血腥气让另一个恶心难受、焦躁起来，发作了一通古怪的神经质。鲍里斯安抚住他，两人跌跌撞撞下了楼。到了街上，他说：“我还有一点钱。咱们接着玩去。”美国人拒绝了。鲍里斯在人行道上兜了一小圈，发觉只剩自己孤零零一个，便飘回他那家小旅馆，穿着他唯一一套像样的衣服，脸朝下睡着了。

@@ -408,7 +408,7 @@ Hugo was sad. “I’m not lying. I made it. You see—I’m strong.” It was a
 “It isn’t a dolly—whatever you said—it’s a fort and I built it and I’m not lying.”
 
 ===Chinese===
-“啧、啧。”史密斯打断了察看。“是它被你发现的？”
+“啧、啧。”史密斯打断了察看。“是你发现它的？”
 
 “是我建的。”
 

@@ -468,7 +468,7 @@ Lord Dreever entered, with Molly on his arm.
 
 德利弗勋爵走了进来，挽着莫莉。
 
-「哟！」勋爵老爷环顾四周，说。
+「哟！」勋爵大人环顾四周，说。
 
 「哟，皮特！咱们这可全都在场啦；怎么样？」
 
@@ -488,7 +488,7 @@ Jimmy took his lordship by the arm.
 
 「莫莉，我的孩子，」麦克伊彻恩哑着嗓子说，「我要跟你说句话。」
 
-吉米挽住勋爵老爷的胳膊。
+吉米挽住勋爵大人的胳膊。
 
 「来吧，德利弗，」他说。「你可以来陪我坐场子。咱们上露台抽烟去。」
 
@@ -504,13 +504,11 @@ They left the room together.
 ===Chinese===
 他们一道出了房间。
 
-「老家伙要干什么？」勋爵老爷问。「您跟麦克伊彻恩小姐是不是——？」
+「老家伙要干什么？」勋爵大人问。「您跟麦克伊彻恩小姐是不是——？」
 
 「是的，」吉米说。
 
 「哎呀老天！我说，老伙计！千百万个恭喜，还有那一套零碎儿，你知道！」
-
----
 
 ===Original===
 His lordship had to resume his duties in the ballroom after a while; but Jimmy sat on, smoking and thinking.
@@ -520,7 +518,7 @@ In the general stillness the opening of the door at the top of the steps came sh
 Jimmy had recognised them. He got up. He was in the shadow; they could not see him. They began to walk down the terrace. They were quite close now. Neither was speaking, but presently, when they were but a few feet away, they stopped. There was the splutter of a match, and McEachern lit a cigar. In the yellow light his face was clearly visible. Jimmy looked, and was content.
 
 ===Chinese===
-过了一阵，勋爵老爷不得不回舞厅去重理他的职守；吉米却坐着没动，抽着烟，想着心事。
+过了一阵，勋爵大人不得不回舞厅去重理他的职守；吉米却坐着没动，抽着烟，想着心事。
 
 在四下一片岑寂之中，台阶顶上那扇门开动的声响，清晰地传进他的耳朵。他抬起头。两个人影在灯光前映出侧影，一瞬之后，门又合上了。他们开始顺着台阶慢慢走下来。
 

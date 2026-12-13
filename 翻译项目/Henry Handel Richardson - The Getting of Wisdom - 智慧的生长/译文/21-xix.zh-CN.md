@@ -64,11 +64,12 @@ Hence, when speech day was over, instead of setting out on an upcountry railway 
 Laura dutifully waved her handkerchief from the deck of the *Silver Star*; and the paddles began to churn. As Miss Snodgrass’s back retreated down the pier, and the breach between ship and land widened, she settled herself on her seat with a feeling of immense relief. At last﻿—at last she was off. The morning had been a sore trial to her: in all the noisy and effusive leave-taking, she was odd man out; no one had been sorry to part from her; no one had extracted a promise that she would write. Her sole valediction had been a minatory shaft from Maria: if she valued her skin, to learn to stop telling crams before she showed up there again. Now, she was free of them; she would not be humiliated afresh, would not need to stand eye to eye with anyone who knew of her disgrace, for weeks to come; perhaps never again, if Mother agreed. Her heart grew momentarily lighter. And the farther they left Melbourne behind them, the higher her spirits rose.
 
 ===Chinese===
+
 于是，结业典礼一过，劳拉没有动身去坐回内地的火车，而是在斯诺德格拉斯小姐的护送下，登上了一艘犁开海湾水面的轮船。
 
 「我看海边的空气对你有好处——能叫你精神精神。」驱车赶路的当儿，女教师和和气气地说：一想到有那么一阵子看不见那五十五个人，她的心情好得很。「你这些日子，好像老是蔫头蔫脑的。」
 
-劳拉在「银星号」（*Silver Star*）的甲板上规规矩矩挥了挥手帕；明轮开始搅水。斯诺德格拉斯小姐的背影沿着码头越退越远，船与岸之间的豁口越拉越宽，她在座位上落了座，心头涌起一阵巨大的轻松。终于——终于她脱身了。这天上午对她是场难堪的考验：在满耳喧腾、热烈的话别声里，唯独她是个多出来的人；没有一个人为跟她分手感到难过；没有一个人非要逼她许下写信的诺言。给她送行的唯一临别赠言，是玛丽亚放来的一支恫吓的冷箭：她若还惜命，趁没再回去露面之前，先学会改掉扯瞎话的毛病。眼下，她把他们甩脱了；往后的几个星期，她不会再受新的羞辱，不必跟任何知道她丑事的人眼对眼站着；要是妈妈点了头，兴许永远都不必了。她的心一分一分地轻快起来。墨尔本被甩得越远，她的兴头就涨得越高。
+劳拉在「银星号」（*Silver Star*）的甲板上规规矩矩挥了挥手帕；明轮开始搅水。斯诺德格拉斯小姐的背影沿着码头越退越远，船与岸之间的豁口越拉越宽，她在座位上落了座，心头涌起一阵巨大的轻松。终于——终于她脱身了。这天上午对她是场难堪的考验：在满耳喧腾、热烈的话别声里，唯独她是个多出来的人；没有一个人为跟她分手感到难过；没有一个人非要逼她许下写信的诺言。给她送行的唯一临别赠言，是玛丽亚放来的一支恫吓的冷箭：她若还惜命，趁没再回去露面之前，先学会改掉扯瞎话的毛病。眼下，她把她们甩脱了；往后的几个星期，她不会再受新的羞辱，不必跟任何知道她丑事的人眼对眼站着；要是妈妈点了头，兴许永远都不必了。她的心一分一分地轻快起来。墨尔本被甩得越远，她的兴头就涨得越高。
 
 ===Original===
 But then, too, was it possible, on this radiant December day, long to remain in what Miss Snodgrass had called “the dumps”?﻿—The sea was a blue-green mirror, on the surface of which they swam. The sky was a stretched sheet of blue, in which the sun hung a very ball of fire. But the steamer cooled the air as it moved; and none of the white-clad people who, under the stretched white awnings, thronged the deck, felt oppressed by the great heat. In the middle of the deck, a brass band played popular tunes.

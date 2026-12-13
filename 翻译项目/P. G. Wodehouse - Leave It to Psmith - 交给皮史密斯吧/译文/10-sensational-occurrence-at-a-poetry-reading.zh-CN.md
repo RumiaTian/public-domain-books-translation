@@ -240,31 +240,31 @@ Mr. Cootes, his head protruding unhappily from the yew tree, would have given m
 “All right, I know what you’re going to say. What happens after that, and how do I get away with the stuff? Well, the window’ll be open, and I’ll just get to it and fling the necklace out. See? There’ll be a big fuss going on in the room on account of the darkness and all that, and while everybody’s cutting up and what-the-helling, you’ll pick up your dogs and run round as quick as you can make it and pouch the thing. I guess it won’t be hard for you to locate it. The window’s just over the terrace, all smooth turf, and it isn’t real dark nights now, and you ought to have plenty of time to hunt around before they can get the lights going again.﻿ ﻿… Well, what do you think of it?” There was a brief silence.
 
 ===Chinese===
-「行了，我知道你要说什么。那之后呢？东西怎么脱手？这样：窗户开着，我凑过去，把项链往外一扔。明白？屋里那会儿正为着黑灯瞎火闹成一团，趁众人乱蹦乱骂的当口，你抬起狗腿，撒开丫子绕到前头，把货捡走。我谅你找得着。窗下就是露台，一色平草坪，眼下夜里又不算真黑，在他们把灯鼓捣亮之前，你工夫足着呢。……怎么样，你给评评？」
+「行了，我知道你要说什么。那之后呢？东西怎么脱手？这样：窗户开着，我凑过去，把项链往外一扔。明白？屋里那会儿正为着黑灯瞎火闹成一团，趁众人乱蹦乱骂的当口，你抬起狗腿，撒开丫子绕到前头，把货捡走。我谅你找得着。窗下就是露台，一色平草坪，眼下夜里又不算真黑，在他们把灯鼓捣亮之前，你工夫足着呢。……怎么样，你给评评？」一阵短暂的沉默。
 
 ===Original===
 “Liz,” said Mr. Cootes at length.
 
 ===Chinese===
-一阵短暂的沉默。
+「莉兹，」库茨先生终于开口。
 
 ===Original===
 “Is it or is it not,” demanded Miss Peavey, “a ball of fire?”
 
 ===Chinese===
-「莉兹，」库茨先生终于开口。
+「它是不是，」皮维小姐质问，「一团火？」
 
 ===Original===
 “Liz,” said Mr. Cootes, and his voice was husky with such awe as some young officer of Napoleon’s staff might have felt on hearing the details of the latest plan of campaign, “Liz, I’ve said it before, and I’ll say it again. When it comes to the smooth stuff, old girl, you’re the oyster’s eyetooth!”
 
 ===Chinese===
-「它是不是，」皮维小姐质问，「一团火？」
+「莉兹，」库茨先生说，嗓音因敬畏而沙哑，堪比拿破仑帐下某位青年军官聆听最新作战方案时的滋味，「莉兹，这话我说过，还要再说。论玩得漂亮，老姑娘，你是牡蛎的獠牙！」
 
 ===Original===
 And, reaching out an arm from the recesses of the yew, he took Miss Peavey’s hand in his and gave it a tender squeeze. A dreamy look came into the poetess’s fine eyes, and she giggled a little. Dumbbell though he was, she loved this man.
 
 ===Chinese===
-「莉兹，」库茨先生说，嗓音因敬畏而沙哑，堪比拿破仑帐下某位青年军官聆听最新作战方案时的滋味，「莉兹，这话我说过，还要再说。论玩得漂亮，老姑娘，你是牡蛎的獠牙！」说着，他从紫杉深处伸出一条胳膊，把皮维小姐的手握进手里，温柔地捏了捏。女诗人那双秀眼里漾起梦意，她轻轻咯咯了两声。笨蛋归笨蛋，她爱这个男人。
+说着，他从紫杉深处伸出一条胳膊，把皮维小姐的手握进手里，温柔地捏了捏。女诗人那双秀眼里漾起梦意，她轻轻咯咯了两声。笨蛋归笨蛋，她爱这个男人。
 
 ### II / II
 
@@ -494,7 +494,7 @@ She was not looking at him, for she had developed a habit of not looking at him 
 “No, no!” said Freddie despairingly. She was not usually so dense as this. He had always looked on her as a dashed clever girl. “I mean *me*.”
 
 ===Chinese===
-「不不！」弗雷迪绝望地说。她平时没有这么迟钝呀。他一向当地是个聪明透顶的姑娘。「我是说*我*。」
+「不不！」弗雷迪绝望地说。她平时没有这么迟钝呀。他一向当她是个聪明透顶的姑娘。「我是说*我*。」
 
 ===Original===
 Eve sighed. She had hoped to avert the inevitable.
@@ -608,13 +608,13 @@ Freddie repeated the observation. When it had been flashed on the screen as a sp
 “Because, look here, I’m going to have quite a good deal of money at any moment. It’s more or less of a secret, you know﻿—in fact a pretty deadish secret﻿—so keep it dark, but Uncle Joe is going to give me a couple of thousand quid. He promised me. Two thousand of the crispest. Absolutely!”
 
 ===Chinese===
-「因为，你听我说，我不定哪会儿就有一大笔钱了。这事多少算个秘密，你知道——实际上瞒得挺死——所以别外传，乔姨父要给我两千镑。他许了愿的。两千张最脆的票子。妥妥的！」
+「因为，你听我说，我不定哪会儿就有一大笔钱了。这事多少算个秘密，你知道——实际上瞒得挺死——所以别外传，乔叔要给我两千镑。他许了愿的。两千张最脆的票子。妥妥的！」
 
 ===Original===
 “Uncle Joe?”
 
 ===Chinese===
-「乔姨父？」
+「乔叔？」
 
 ===Original===
 “*You* know. Old Keeble. He’s going to give me a couple of thousand quid, and then I’m going to buy a partnership in a bookie’s business and simply coin money. Stands to reason, I mean. You can’t help making your bally fortune. Look at all the mugs who are losing money all the time at the races. It’s the bookies that get the stuff. A pal of mine who was up at Oxford with me is in a bookie’s office, and they’re going to let me in if I﻿ ﻿…”
@@ -868,7 +868,7 @@ Ordinarily Joseph Keeble was accustomed to show an iron front to hairdressers wh
 Mr. Keeble, as he sat in the barber’s chair going over this letter in his mind, had groaned in spirit, while Jno. Banks with gleaming eyes did practically what he liked with the heliotrope bottle. Not for the first time since the formation of their partnership, Joseph Keeble was tormented with doubts as to his wisdom in entrusting a commission so delicate as the purloining of his wife’s diamond necklace to one of his nephew Freddie’s known feebleness of intellect. Here, he told himself unhappily, was a job of work which would have tested the combined abilities of a syndicate consisting of Charles Peace and the James Brothers, and he had put it in the hands of a young man who in all his life had only once shown genuine inspiration and initiative﻿—on the occasion when he had parted his hair in the middle at a time when all the other members of the Bachelors’ Club were brushing it straight back. The more Mr. Keeble thought of Freddie’s chances, the slimmer they appeared. By the time Jno. Banks had released him from the spotted apron he was thoroughly pessimistic, and as he passed out of the door, “so perfumed that the winds were lovesick with him,” his estimate of his colleague’s abilities was reduced to a point where he began to doubt whether the stealing of a mere milk-can was not beyond his scope. So deeply immersed was he in these gloomy thoughts that Eve had to call his name twice before he came out of them.
 
 ===Chinese===
-基布尔先生坐在理发椅里，心里把这封信前后过堂，灵魂里不住呻吟；约·班克斯眼睛雪亮，拿那瓶天芥菜花水由着性子施展。自打合伙以来，约瑟夫·基布尔已经不是头一回犯嘀咕：把偷老婆钻石项链这样一桩精细入微的差事，托付给外甥弗雷迪那众所周知的智力水准，是否失算。他郁郁地想，这活儿拿去考「和平的佩斯」加詹姆斯兄弟帮联营的合力，都算艰险，他却交在了一个青年手里——此人平生只显过一回真正的灵感和魄力，就是全体单身汉俱乐部同好都往后梳头那年，他把头发中分。基布尔先生越掂量弗雷迪的胜算，胜算越薄。到约·班克斯解下他那条斑点围布时，他已经彻底悲观；他跨出门去，「香喷喷地，连风都为他害起相思」，他对同事能力的评估已跌落到怀疑连偷一只奶桶都非其力所能及。他沉在这堆阴郁念头里出不来，伊芙喊了两遍他的名字才把他喊醒。
+基布尔先生坐在理发椅里，心里把这封信前后过堂，灵魂里不住呻吟；约·班克斯眼睛雪亮，拿那瓶天芥菜花水由着性子施展。自打合伙以来，约瑟夫·基布尔已经不是头一回犯嘀咕：把偷老婆钻石项链这样一桩精细入微的差事，托付给外甥弗雷迪那众所周知的智力水准，是否失算。他郁郁地想，这活儿拿去考查尔斯·皮斯加詹姆斯兄弟帮联营的合力，都算艰险，他却交在了一个青年手里——此人平生只显过一回真正的灵感和魄力，就是全体单身汉俱乐部同好都往后梳头那年，他把头发中分。基布尔先生越掂量弗雷迪的胜算，胜算越薄。到约·班克斯解下他那条斑点围布时，他已经彻底悲观；他跨出门去，「香喷喷地，连风都为他害起相思」，他对同事能力的评估已跌落到怀疑连偷一只奶桶都非其力所能及。他沉在这堆阴郁念头里出不来，伊芙喊了两遍他的名字才把他喊醒。
 
 ===Original===
 “Miss Halliday?” he said apologetically. “I beg your pardon. I was thinking.”
@@ -970,7 +970,7 @@ The afternoon was warm, but not warm enough to account for the moistness of Mr.�
 “Yes, Phyllis told me something about that. I can see that it is a difficult position for you. But, Mr. Keeble, surely, surely if you can manage to give Freddie Threepwood two thousand pounds to start a bookmaker’s business﻿ ﻿…”
 
 ===Chinese===
-「是的，菲利斯跟我说了些。我明白您左右为难。可是，基布尔先生， 说真的，说真的，您既然能挤出两千镑给弗雷迪·思里普伍德去开庄家生意……」
+「是的，菲利斯跟我说了些。我明白您左右为难。可是，基布尔先生，说真的，说真的，您既然能挤出两千镑给弗雷迪·思里普伍德去开庄家生意……」
 
 ===Original===
 Her words were cut short by a strangled cry from her companion. Sheer panic was in his eyes now, and in his heart an overwhelming regret that he had ever been fool enough to dabble in crime in the company of a mere animated talking-machine like his nephew Freddie. This girl knew! And if she knew, how many others knew? The young imbecile had probably babbled his hideous secret into the ears of every human being in the place who would listen to him.
@@ -1084,7 +1084,7 @@ Something in Eve’s astonished gaze seemed to smite Mr. Keeble.
 “Don’t you *know*?” he broke off.
 
 ===Chinese===
-「您*不知道*？」他收住话头。
+「你*不知道*？」他收住话头。
 
 ===Original===
 “Know? Know what?”
@@ -1254,7 +1254,7 @@ As far as the darkness would permit, Psmith subjected Eve to an inquiring glance
 It was a change from “Yes,” but that was the best that could be said of it. A good deal of discouragement was always required to damp Psmith, but he could not help feeling a slight diminution of buoyancy. However, he kept on trying.
 
 ===Chinese===
-好歹是从「是」换成了「不」。浇灭皮史密斯向来需要相当剂量的挫折，但他还是觉出 buoyancy 略有折损。然而他接着试。
+好歹是从「是」换成了「不」。浇灭皮史密斯向来需要相当剂量的挫折，但他还是觉出兴致略有折损。然而他接着试。
 
 ===Original===
 “You show your usual sterling good sense,” he said approvingly. “A scalier method of passing the scented summer night could hardly be hit upon.” He abandoned the topic of the reading. It did not grip. That was manifest. It lacked appeal. “I went to Market Blandings this afternoon, too,” he said. “Comrade Baxter informed me that you had gone thither, so I went after you. Not being able to find you, I turned in for half an hour at the local moving-picture palace. They were showing Episode Eleven of a serial. It concluded with the heroine, kidnapped by Indians, stretched on the sacrificial altar with the high-priest making passes at her with a knife. The hero meanwhile had started to climb a rather nasty precipice on his way to the rescue. The final picture was a closeup of his fingers slipping slowly off a rock. Episode Twelve next week.”
@@ -1374,7 +1374,7 @@ Psmith, though obsessed with a disquieting feeling that he was fighting in the l
 Eve drew her hand away. She swung round, and the battery of her indignant gaze raked him furiously.
 
 ===Chinese===
-伊芙把手抽了回去。她猛一转身，愤慨的目光像一排炮， 怒不可遏地把他犁了个遍。
+伊芙把手抽了回去。她猛一转身，愤慨的目光像一排炮，怒不可遏地把他犁了个遍。
 
 ===Original===
 “I saw Cynthia,” she said, “and she told me that her husband was in Paris.”
@@ -1542,7 +1542,7 @@ Eve’s eyes opened wider. She had supposed herself incapable of further astonis
 “I merely say ‘Think it over.’ It is nothing to cause you mental distress. Other men love you. Freddie Threepwood loves you. Just add me to the list. That is all I ask. Muse on me from time to time. Reflect that I may be an acquired taste. You probably did not like olives the first time you tasted them. Now you probably do. Give me the same chance you would an olive. Consider, also, how little you actually have against me. What, indeed, does it amount to, when you come to examine it narrowly? All you have against me is the fact that I am not Ralston McTodd. Think how comparatively few people *are* Ralston McTodd. Let your meditations proceed along these lines and﻿ ﻿…”
 
 ===Chinese===
-「我只说一句：『考虑考虑。』此事不致引起你精神上的痛苦。别的男人也爱你。弗雷迪·思里普伍德爱你。把我添进名单就行。这是我全部的请求。不时把我掂量掂量。想想我也许得像后天后养的那类口味。你头一回吃橄榄多半也不喜欢。如今八成喜欢了。请给我橄榄的同等待遇。再想想，你指控我的事实又有多少。仔细盘点起来，究竟算得了什么呢？你指控我的全部事实，无非我不是拉尔斯顿·麦克托德。想想看，天下*是*拉尔斯顿·麦克托德的人何其少也。让你的沉思沿此推进，那么……」
+「我只说一句：『考虑考虑。』此事不致引起你精神上的痛苦。别的男人也爱你。弗雷迪·思里普伍德爱你。把我添进名单就行。这是我全部的请求。不时把我掂量掂量。想想我也许属于那种后天养成的口味。你头一回吃橄榄多半也不喜欢。如今八成喜欢了。请给我橄榄的同等待遇。再想想，你指控我的事实又有多少。仔细盘点起来，究竟算得了什么呢？你指控我的全部事实，无非我不是拉尔斯顿·麦克托德。想想看，天下*是*拉尔斯顿·麦克托德的人何其少也。让你的沉思沿此推进，那么……」
 
 ===Original===
 He broke off, for at this moment the individual who had come out of the front door a short while back loomed beside them, and the glint of starlight on glass revealed him as the Efficient Baxter.

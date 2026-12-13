@@ -238,7 +238,7 @@ I had, of course, expected to recognize Mrs. Morris. But this was evidently not
 “I recognize the man,” I replied, “and I believe I have seen the woman before, but they aren’t the people I expected to see.”
 
 ===Chinese===
-“男的我认为得，”我答道，“女的我想我也见过，可他们不是我希望见到的那些人。”
+“男的我认得，”我答道，“女的我想我也见过，可他们不是我希望见到的那些人。”
 
 ===Original===
 “Oh, dear!” said he. “That’s a bad lookout. Because I don’t think there is anybody else there.”
@@ -538,7 +538,7 @@ He stooped over the corpse, and with a small ivory paper-knife scraped from the 
 “Not after that very instructive demonstration that Miss D’Arblay gave us with the clay and the plaster mask?” he asked with a smile.
 
 ===Chinese===
-“达布雷小姐拿黏土和石膏面模给我们做过的那番极有教益的演示，您难道忘了吗？”他含笑问道。
+“达布雷小姐拿黏土和石膏面模给我们做过的那番极有教益的演示，你难道忘了吗？”他含笑问道。
 
 ===Original===
 I smiled sheepishly in return. “I told you I was a fool, Sir;” and then, as a new idea burst upon me, I asked: “And that other man﻿—the hook-nosed man?”
@@ -598,7 +598,7 @@ The detective saluted and retired, and in a few minutes a stretcher dismounted f
 “Well, Doctor,” said the Superintendent, when the wounded and the dead had been borne away and we were alone in the studio, “you have done your part to a finish, as usual, but ours is a bit of a failure. I *should* have liked to bring that fellow to trial.”
 
 ===Chinese===
-“唉，博士，”伤者与死者都被抬走、画室里只剩我们两人的时候，警司开口道，“您这一头照例办得善始善终，我们那一头却砸了锅。我*本来*很想把那家伙送上法庭的。”
+“唉，博士，”伤者与死者都被抬走、画室里再无旁人的时候，警司开口道，“您这一头照例办得善始善终，我们那一头却砸了锅。我*本来*很想把那家伙送上法庭的。”
 
 ===Original===
 “I sympathize with you,” replied Thorndyke. “The gallows ought to have had him. But yet I am not sure that what has happened is not all for the best. The evidence in both cases﻿—the D’Arblay and the Van Zellen murders﻿—is entirely circumstantial and extremely intricate. That is not good evidence for a jury. A conviction would not have been a certainty either here or in America, and an acquittal would have been a disaster that I don’t dare to think of. No, Miller, I think that, on the whole, I am satisfied, and I think that you ought to be, too.”
@@ -640,7 +640,7 @@ As he returned with them I heard Marion cross-examining him with regard to my in
 “That is very good of you,” said Thorndyke, “and perhaps you might look after him during his convalescence. But for the present he needs skilled surgical treatment. If it should not be necessary for him to stay in the hospital after the wound has been attended to, it would be best for him to occupy one of the spare bedrooms at my chambers, where he can be seen daily by the surgeon, and I can keep an eye on him. Come,” he added coaxingly, “let us make a compromise. You or Miss Boler shall come to the Temple every day for as long as you please and do what nursing is necessary. There is a spare room, of which you can take possession; and as to your work here, Polton will give you any help that he can. How will that do?”
 
 ===Chinese===
-“你们真是太好了，”桑代克说，“或许在他养病期间，就由你们来照看他。但眼下他需要专门的外科治疗。等伤口处理完毕，如果不必住院，那他最好住进我寓所里的一间空卧室，外科医生可以每天来看他，我也能就近照看。来，”他劝哄道，“咱们折中一下。您或博勒小姐可以天天到内殿来，爱待多久待多久，做必要的护理。那儿有一间空房，你们可以住下；至于你们这边的活计，波尔顿能帮多少忙就会帮多少。这样安排如何？”
+“你们真是太好了，”桑代克说，“或许在他养病期间，就由你们来照看他。但眼下他需要专门的外科治疗。等伤口处理完毕，如果不必住院，那他最好住进我寓所里的一间空卧室，外科医生可以每天来看他，我也能就近照看。来，”他劝哄道，“咱们折中一下。你或博勒小姐可以天天到内殿来，爱待多久待多久，做必要的护理。那儿有一间空房，你们可以住下；至于你们这边的活计，波尔顿能帮多少忙就会帮多少。这样安排如何？”
 
 ===Original===
 Marion accepted the offer gratefully (with my concurrence), but begged to be allowed to accompany me to the hospital.

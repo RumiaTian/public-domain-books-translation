@@ -14,7 +14,7 @@ Allison, Ill., Feb. 3.
 A man name Martin and his wife is the peopl that we got liveing the next door on the left and I and Martins been going down town on the same train to gather and thats the way how we got aquanted so the other night I and him happen to get on the same train comeing home and set in the same seat and I ast him why dident him and his Mrs. come over some night and play cards and he says he dident need nothing to put him to sleep and I guess he ment I would probily fill him up with beer but beffore we got home he promused to bring the Mrs. and come over and last night was the night they come. Well Charley you ought to see this here Mrs. Martin. She aint nothing but a girl you might say and prety as a pitcher and dresses as good is a course girl and you could set down and read the evening paper with out no electrick light if she was in the rm. with her dimonds.
 
 ===Chinese===
-左边紧挨着咱们住的，是一个姓马丁（Martin）的跟他媳妇，我跟马丁俩成天搭同一班火车进城，就这么着熟络起来咧。有一天晚上我跟他恰好搭同一班车回家，又坐一个座儿上，我就问他哪天夜里带媳妇过来打打牌咋样。他说他用不着啥玩意儿来催眠，我估摸着他意思是说我保准会灌他一肚子啤酒。可还没等下车，他就答应咧，说要带媳妇过来坐坐，昨天夜里他俩就上门来咧。嘿查利，你真该瞧瞧这位马丁太太。她说白了还是个丫头片子呢，俊得跟画儿似的，穿得比城里最时髦的姑娘还讲究；她要是戴着那身钻石进屋坐着，你不用点电灯都能凑合着看晚报咧。
+左边紧挨着咱们住的，是一个姓马丁的跟他媳妇，我跟马丁俩成天搭同一班火车进城，就这么着熟络起来咧。有一天晚上我跟他恰好搭同一班车回家，又坐一个座儿上，我就问他哪天夜里带媳妇过来打打牌咋样。他说他用不着啥玩意儿来催眠，我估摸着他意思是说我保准会灌他一肚子啤酒。可还没等下车，他就答应咧，说要带媳妇过来坐坐，昨天夜里他俩就上门来咧。嘿查利，你真该瞧瞧这位马丁太太。她说白了还是个丫头片子呢，俊得跟画儿似的，穿得比城里最时髦的姑娘还讲究；她要是戴着那身钻石进屋坐着，你不用点电灯都能凑合着看晚报咧。
 
 ===Original===
 She took quiet a shine to Grace right a way and ast her did she sew her own close or where did she get them and Grace says no in deed she hadent had no time to sew her own close sence 3 yrs. a go when little Ed was born and Mrs. Martin says she thot may be the close was made beffore that and the reason she thot Grace must of made them was on acct. of she never seen nothing like them in the stores wile she was shopping. So of corse Grace was tickeled to deth like all the wommen when you swell them up a bout there close and her and Mrs. Martin got a long fine but Mrs. Martin dont play cinch so we set down and played rummy and Martin insist it we should play for $.01 a pt. to make it intrusting so we played a wile and I loose $1.60 and Grace loose $.80 but it was worth the money the fun we had.
@@ -26,7 +26,7 @@ She took quiet a shine to Grace right a way and ast her did she sew her own clos
 So after we was threw plain cards and we was seting a round drinking a bottle of beer and all of a sudden they was a crash on the back porch and I and Martin run out there and a cat had knocked the garbidge pale over and I called Grace to see whos cat it was and she says it was Hamiltons cat the peopl that lives the next door to us on the other side then the Martins lives on. And Grace says the same cat had been doing it right a long because all most evry a.m. she found the pale laying on the porch so I says why dont they feed the cat at home and she wouldn’t half to go prolling a round the neighbors hood to get some thing to eat and then Martin says may be the Hamiltons was sore at us and starved there cat on the purpose so as she would come over and undisterb us evry night and he ast me if Id gave Hamilton any reason to get sore at me that would make him pull off a trick like that.
 
 ===Chinese===
-打完牌，我们坐着喝一瓶啤酒，冷不丁后廊上哗啦一响，我跟马丁跑出去一瞧，是只猫把垃圾桶给撞翻咧。我喊格蕾丝来认认是谁家的猫，她说是汉密尔顿（Hamilton）家的——就是马丁家住的那侧再过去一户的人家。格蕾丝说这猫早就这样咧，几乎每天早上她都瞧见垃圾桶倒卧在廊子上。我就说，他们咋不在家把猫喂饱咧，那它也不至于在外头四邻八舍地瞎溜达找食吃。马丁就接话说，没准儿汉密尔顿一家是跟咱们怄着气呢，故意饿着这猫，好让它每夜过来搅咱们；他又问我，是不是我给过汉密尔顿啥由头让他恼咧，能让他使出这么个损招。
+打完牌，我们坐着喝一瓶啤酒，冷不丁后廊上哗啦一响，我跟马丁跑出去一瞧，是只猫把垃圾桶给撞翻咧。我喊格蕾丝来认认是谁家的猫，她说是汉密尔顿家的——就是咱家另一边紧隔壁的人家，跟马丁家相反的那一头。格蕾丝说这猫早就这样咧，几乎每天早上她都瞧见垃圾桶倒卧在廊子上。我就说，他们咋不在家把猫喂饱咧，那它也不至于在外头四邻八舍地瞎溜达找食吃。马丁就接话说，没准儿汉密尔顿一家是跟咱们怄着气呢，故意饿着这猫，好让它每夜过来搅咱们；他又问我，是不是我给过汉密尔顿啥由头让他恼咧，能让他使出这么个损招。
 
 ===Original===
 So I says well may be Hamilton was sore at me but he dident have no more reason to be sore at me then me to be sore at him because it was a horse a peace so Martin ast me to tell him a bout it so I told him that we had gave a party 1 night and hadent ast the Hamiltons on acct. of them not calling on Grace after she had payed them a call when we 1st movved out here so Hamilton and his wife got sore on acct. of us not asking them to our party and 1 of the boys that come to the party got to many drinks under his belt and done the foxy trot out on the side walk and Hamilton sent for the night watch man and had me arested for disterbing the piece and so a little wile latter to get back at him I fixed it up with the sherrifs ofice to send 1 of the deputys out to Hamiltons house 1 p.m. when Mrs. Hamilton was giveing a party and plain action bridge whist for money and the deputy told Mrs. Hamilton she was arested for runing a gambleing house and of corse nothing come out of it accept that they was a peace in the papers a bout it and I onily done it to get even.
@@ -168,7 +168,7 @@ Your Bro.
 					**Fred A. Gross**.
 
 ===Chinese===
-嘿查利，他们真该立个法管管这种寄情人卡的事儿。印着花的漂亮卡寄给女人或许还说得过去，可这种滑稽卡就该禁咧——它滑稽起来跟县监狱里绞刑差不多。开玩笑归开玩笑，可不能存心侮辱人、骂人是骗子。他自己才歪得不行，跟他一块儿你连拔瓶塞子的软木塞都拔不出来咧，你说是不是查利。
+嘿查利，他们真该立个法管管这种寄情人卡的事儿。印着花的漂亮卡寄给女人或许还说得过去，可这种滑稽卡就该禁咧——它滑稽起来跟县监狱里绞刑差不多。开玩笑归开玩笑，可不能存心侮辱人、骂人是骗子。他自个儿才歪得不行（crooked，双关「弯曲」和「不老实」），拿他当开瓶器连软木塞都拔不出来咧，你说是不是查利。
 
 你的老哥
 
@@ -182,7 +182,7 @@ Allison, Ill., March 1.
 ===Chinese===
 伊利诺伊州，阿利森。三月一日。
 
-**查利老弟**：嘿查利，我真盼着你昨儿夜里能跟咱们一块儿——你跟玛丽俩都来。可我不知道玛丽愿不愿意一起来，因为我们是去马丁家咧，跟马丁太太那样打扮的女人同处一屋，一个女人站在她那身衣裳旁边，准得觉着自个儿邋遢得不行。我当然不是玛丽想打扮的时候打扮不好看，可这位马丁太太一说起衣裳来谁都盖不过她；话虽如此，她成天嘴里还念叨着盼着能弄到格蕾丝穿的那种衣裳，就昨儿夜里她还缠着格蕾丝，要借她一件衣裳穿去化装舞会呢。
+**查利老弟**：嘿查利，我真盼着你昨儿夜里能跟咱们一块儿——你跟玛丽俩都来。可我不知道玛丽愿不愿意一起来，因为我们是去马丁家咧，跟马丁太太那样打扮的女人同处一屋，一个女人站在她那身衣裳旁边，准得觉着自个儿邋遢得不行。我当然不是说玛丽想打扮的时候打扮不好看，可这位马丁太太一说起衣裳来谁都盖不过她；话虽如此，她成天嘴里还念叨着盼着能弄到格蕾丝穿的那种衣裳，就昨儿夜里她还缠着格蕾丝，要借她一件衣裳穿去化装舞会呢。
 
 ===Original===
 Well Charley Martin give us some cock tails that he made them up him self and if a man drunk 3 of them you would start down the dranege cannel in a finger bold but he give us 2 of them and a few bottles of beer and beffore the evening was over Mrs. Martin was lerning Grace the ballad dance and you ought to see Mrs. Martin dance Charley and its better than any thing I ever seen down to the columbia but if Grace had to make a liveing ballad danceing she would starv her self to deth for lack of nothing to eat and they wasent nothing in Martins house that she dident run in to it and I bet if the chairs and tables could talk they would of hollered murder.
@@ -258,7 +258,7 @@ Well I guess I aint told you a bout I and Grace is going to give a party and I t
 This here partys going to cost us some money but its like Mrs. Martin told Grace if you want to live right you got to pay for it and they cant no cheap skates get by with the right peopl in a place like this here. Grace is going to serve them with sand witchs and ice cream and coffee and cake only not no cheap home made ice cream but get it from the drug store and they will be 16 of us all to gather the Martins and the Curtis and Carrys and some other nice peopl we met a round here and you might say its the cream of Allison socitey and of corse we got to play auction bridge whist on acct. of that bean the swell game a round here tho it aint near the game like cinch is.
 
 ===Chinese===
-这一场聚会得花咱们一笔银子，可就像马丁太太跟格蕾丝说的——你想过得像样就得花钱，在这种地方，抠门儿的家伙跟体面人堆里混不下去。格蕾丝打算招待三明治、冰淇淋、咖啡和糕点——可不是那种自家做的便宜冰淇淋，得从药店买来。咱们一共十六个人，马丁两口子、柯蒂斯（Curtis）一家、卡里（Carry）一家，还有咱们在这一带结识的其他几位好朋友，可以说全是阿利森上流圈子的精华。当然咱们得玩拍卖桥牌惠斯特，因为这是这一带最体面的玩法，虽说比辛奇牌可差远咧。
+这一场聚会得花咱们一笔银子，可就像马丁太太跟格蕾丝说的——你想过得像样就得花钱，在这种地方，抠门儿的家伙跟体面人堆里混不下去。格蕾丝打算招待三明治、冰淇淋、咖啡和糕点——可不是那种自家做的便宜冰淇淋，得从药店买来。咱们一共十六个人，马丁两口子、柯蒂斯一家、卡里一家，还有咱们在这一带结识的其他几位好朋友，可以说全是阿利森上流圈子的精华。当然咱们得玩拍卖桥牌惠斯特，因为这是这一带最体面的玩法，虽说比辛奇牌可差远咧。
 
 ===Original===
 Well Charley I wisht you and Mary could be here for the party even if it would leave 1 couple out of the card game because with you here they would be 18 of us includeing I and Grace but any way take care of your self and regards to Mary.
@@ -306,7 +306,7 @@ Well Charley we was seting in the parlor I and Grace and waiting for Mr. and Mrs
 Mrs. Martin screamed when they told her a bout it and when her and Martin and the rest of them come back and seen the krape again and Mrs. Martin was pretty near haveing histericks so Martin took her home and Martin says to the other peopl that it looked like some thing awfull had happened and says evry body had better go home and after a wile when Mrs. Martin got back her nerve she would ring us up and find out what could of happened and then she would call the rest of them up and tell them a bout it. Well it wasent till pretty near 10 a clock that she got her nerve up and called up on the phone and then of corse we explained that it was 1 of Hamiltons dirty tricks and Grace wanted Mrs. Martin to come over and have the party and Grace would call up the rest of the peopl and tell them a bout it and we could have the party any way and better have it late then never but Mrs. Martin says her party close was all off and hung up and it would be 2 hrs. beffore she could get drest again so she was sorry that it had happened but they wasent nothing she could do accept tell me that if she was me and any body had put some thing like that over on her she would of shot them full of holes so Grace called up the Curtis and the Carrys and told them about the miss take but some of them was like Mrs. Martin with there party close off of them and hung up all ready and they all says they was so worried a bout seen the krape that they couldent come now even if they was drest and they says theyd been seting up to hear from Mrs. Martin a bout what had happened and they wouldent of never been able to sleep if some thing had of relay happened but now they was so releived that they thot they would try and go to sleep and forget it and so 4th.
 
 ===Chinese===
-他们一跟马丁太太说这事儿，她尖叫一声；等她跟马丁和其余的人再回来一瞧那黑纱，马丁太太差点儿犯了歇斯底里。马丁就先送她回家，跟其他人说，瞧着像是出咧大祸咧，大伙儿还是先各回各家吧，等过一会儿马丁太太缓过劲儿来就给咱们打电话问问到底咋回事，再挨个儿打电话告诉他们。嘿，差不多等到十点她才鼓起劲儿打电话过来。我们当然就解释说这是汉密尔顿使的下作损招。格蕾丝想请马丁太太过来，聚会照办，格蕾丝再挨个儿通知别的人——办总比不办好，晚办也比不办好。可马丁太太说她出门的衣裳都脱下挂起来咧，再穿戴起来得俩钟头，所以这事儿她实在抱歉，可她也没法子，只是跟我说，要是换了她是我，谁这么坑她，她早把人家打成筛子咧。所以格蕾丝就打电话给柯蒂斯一家和卡里一家，告诉他们这是一场误会，可有几家跟马丁太太一样，把赴会的衣裳都脱咧挂起来咧——他们早把电话挂断咧。他们一个个都说，瞧见那块黑纱吓得不行，这会儿就是穿戴整齐也来不了咧。他们还说，自己一直坐着等马丁太太的消息，要是真出啥事儿他们一宿也睡不着；这会儿知道没事儿咧，宽慰得很，打算试试看能不能睡一觉，把这事儿忘咧，等等等等。
+他们一跟马丁太太说这事儿，她尖叫一声；等她跟马丁和其余的人再回来一瞧那黑纱，马丁太太差点儿犯了歇斯底里。马丁就先送她回家，跟其他人说，瞧着像是出咧大祸咧，大伙儿还是先各回各家吧，等过一会儿马丁太太缓过劲儿来就给咱们打电话问问到底咋回事，再挨个儿打电话告诉他们。嘿，差不多等到十点她才鼓起劲儿打电话过来。我们当然就解释说这是汉密尔顿使的下作损招。格蕾丝想请马丁太太过来，聚会照办，格蕾丝再挨个儿通知别的人——办总比不办好，晚办也比不办好。可马丁太太说她出门的衣裳都脱下挂起来咧，再穿戴起来得俩钟头，所以这事儿她实在抱歉，可她也没法子，只是跟我说，要是换了她是我，谁这么坑她，她早把人家打成筛子咧。所以格蕾丝就打电话给柯蒂斯一家和卡里一家，告诉他们这是一场误会，可有几家跟马丁太太一样，早就把赴会的衣裳脱下来挂好咧。他们一个个都说，瞧见那块黑纱吓得不行，这会儿就是穿戴整齐也来不了咧。他们还说，自己一直坐着等马丁太太的消息，要是真出啥事儿他们一宿也睡不着；这会儿知道没事儿咧，宽慰得很，打算试试看能不能睡一觉，把这事儿忘咧，等等等等。
 
 ===Original===
 Well Charley that was all right and nice of them to feel so sorry for us but what a bout the refreshmunts and the 3 qts. of ice cream from the drug store and it was there best stuff 40 cts. a qt. and how a bout the 2 new decks of cards we had boughten for the party and how a bout I and Grace going to all that trubble and dressing up swell and so 4th. Well Charley Mrs. Martin says we should ought to posepone the party and have it some other night but Grace says she was threw with partys and I says the next 1 that says some thing to me a bout a party would get a crack in the jaw.
@@ -364,7 +364,7 @@ Your Brother,
 					**Fred A. Gross**.
 
 ===Chinese===
-嘿查利，马丁把这主意告诉咧我，我这几天干的就是这个：我成天成夜地往汉密尔顿家打电话，他一接电话，我就捏着嗓子改个腔调说话，问他你是谁。等他报出名来，我就问他点儿啥——比如你咋不来把垃圾拉走啊，或者你咋不来干这干那啊，装得跟他是收垃圾的、是修水管的、或者别的啥人似的。我得先跟电话局那位接线姑娘打通关节，让她别告诉汉密尔顿是谁打的电话，就推说忘咧是谁。她一开始不乐意干，末咧还是答应咧，干它两天。因为我跟她说我跟汉密尔顿是最好的朋友，我只是跟他开个小玩笑。可查利，这事儿对我可不是玩笑；要说我跟他算朋友，那两只斗犬也能算朋友咧——其实他算啥斗犬，他就是一条只会哼哼的猎狗。我从窗户里能瞧见他坐下来吃早饭，这时候我就打电话过去，我刚说完要说的就动身去火车站，好让他瞧见我从街上走来，怎么也疑心不到是我打的电话。等回家咧，晚饭时候我再打，一晚上再打两三回，有一回我都觉着他上床睡咧还打咧一通。嘿查利，我估摸着这会儿他已经被我折腾得快疯咧，离服软不远咧——因为最近这两回我打过去，他都不接咧，是他家雇的女佣说他不在家，还说要是这人老打过来，他就要告官咧。告官？想得美，你说是不是查利。可这招也只能玩一会儿，不能玩久咧，因为现在他不接电话咧，那接线姑娘也说闹够咧，再闹她怕丢饭碗。瞧着这光景，我也只好收手咧。可我估摸他也该喊受不咧、求着一切都算咧拉倒咧——这都是他自找的查利。俗话说，恶有恶报，狐狸得给它尾巴。替我向玛丽问好。
+嘿查利，马丁把这主意告诉咧我，我这几天干的就是这个：我成天成夜地往汉密尔顿家打电话，他一接电话，我就捏着嗓子改个腔调说话，问他你是谁。等他报出名来，我就问他点儿啥——比如你咋不来把垃圾拉走啊，或者你咋不来干这干那啊，装得跟他是收垃圾的、是修水管的、或者别的啥人似的。我得先跟电话局那位接线姑娘打通关节，让她别告诉汉密尔顿是谁打的电话，就推说忘咧是谁。她一开始不乐意干，末咧还是答应咧，干它两天。因为我跟她说我跟汉密尔顿是最好的朋友，我只是跟他开个小玩笑。可查利，这事儿对我可不是玩笑；要说我跟他算朋友，那两只斗犬也能算朋友咧——其实他算啥斗犬，他就是一条只会哼哼的猎狗。我从窗户里能瞧见他坐下来吃早饭，这时候我就打电话过去，我刚说完要说的就动身去火车站，好让他瞧见我从街上走来，怎么也疑心不到是我打的电话。等回家咧，晚饭时候我再打，一晚上再打两三回，有一回我都觉着他上床睡咧还打咧一通。嘿查利，我估摸着这会儿他已经被我折腾得快疯咧，离服软不远咧——因为最近这两回我打过去，他都不接咧，是他家雇的女佣说他不在家，还说要是这人老打过来，他就要告官咧。告官？想得美，你说是不是查利。可这招也只能玩一会儿，不能玩久咧，因为现在他不接电话咧，那接线姑娘也说闹够咧，再闹她怕丢饭碗。瞧着这光景，我也只好收手咧。可我估摸他也该喊受不咧、求着一切都算咧拉倒咧——这都是他自找的查利。俗话说，该魔鬼受的就得叫魔鬼受着。替我向玛丽问好。
 
 你的老哥
 

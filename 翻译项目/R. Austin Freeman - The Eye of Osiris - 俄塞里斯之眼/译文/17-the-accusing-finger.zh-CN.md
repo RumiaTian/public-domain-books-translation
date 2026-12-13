@@ -1,15 +1,16 @@
 ## XVII The Accusing Finger / 十七 指控的手指
+
 ===Original===
 Of my wanderings after I left the Museum on that black and dismal *dies irae*, I have but a dim recollection. But I must have traveled a quite considerable distance, since it wanted an hour or two to the time for returning to the surgery, and I spent the interval walking swiftly through streets and squares, unmindful of the happenings around, intent only on my present misfortune, and driven by a natural impulse to seek relief in bodily exertion. For mental distress sets up, as it were, a sort of induced current of physical unrest; a beneficent arrangement, by which a dangerous excess of emotional excitement may be transformed into motor energy, and so safely got rid of. The motor apparatus acts as a safety-valve to the psychical; and if the engine races for a while, with the onset of a bodily fatigue the emotional pressure-gauge returns to a normal reading.
 
 ===Chinese===
-在那个阴沉晦暗的*dies irae*（震怒之日）离开博物馆之后，我一路如何游荡，如今只余模糊的记忆。但想必走了颇远的一段路，因为离回诊所应诊的时辰还差一两个钟头，我便把这段光阴消磨在疾行于街衢广场之间，对周遭发生的一切浑不在意，一心只念着眼下的不幸，又受着天性冲动的驱使，想借身体的操劳寻求排遣。原来精神上的痛苦，好比诱发出一股肉体不安的感应电流；这是一种仁慈的安排，凭着它，情绪亢奋那危险的超载得以转化为运动的能量，从而安然消解。运动器官之于心灵，恰似一只安全阀；引擎纵然轰鸣狂转一阵，待到肉体疲劳袭来，情绪的压力表也就回落到正常的读数上了。
+在那个阴沉晦暗的“震怒之日”（*dies irae*）离开博物馆之后，我一路如何游荡，如今只余模糊的记忆。但想必走了颇远的一段路，因为离回诊所应诊的时辰还差一两个钟头，我便把这段光阴消磨在疾行于街衢广场之间，对周遭发生的一切浑不在意，一心只念着眼下的不幸，又受着天性冲动的驱使，想借身体的操劳寻求排遣。原来精神上的痛苦，好比诱发出一股肉体不安的感应电流；这是一种仁慈的安排，凭着它，情绪亢奋那危险的超载得以转化为运动的能量，从而安然消解。运动器官之于心灵，恰似一只安全阀；引擎纵然轰鸣狂转一阵，待到肉体疲劳袭来，情绪的压力表也就回落到正常的读数上了。
 
 ===Original===
 And so it was with me. At first I was conscious of nothing but a sense of utter bereavement, of the shipwreck of all my hopes. But, by degrees, as I threaded my way among the moving crowds, I came to a better and more worthy frame of mind. After all, I had lost nothing that I had ever had. Ruth was still all that she had ever been to me﻿—perhaps even more; and if that had been a rich endowment yesterday, why not today also? And how unfair it would be to her if I should mope and grieve over a disappointment that was no fault of hers and for which there was no remedy? Thus I reasoned with myself, and to such purpose that, by the time I reached Fetter Lane, my dejection had come to quite manageable proportions and I had formed the resolution to get back to the *status quo ante bellum* as soon as possible.
 
 ===Chinese===
-我便是如此。起初我只觉万般失落，所有希望尽数倾覆。然而，在熙攘人流中穿行渐久，我的心境也渐渐好转，变得较为达观。毕竟，我并未失去任何曾经拥有的东西。露丝于我仍是她一向的那样——甚或更有过之；倘若这份丰厚的赐予昨天值得珍视，今天何尝不然？况且，这场失意既非她的过错，又无可挽回，我若为此郁郁寡欢、自伤自怜，对她岂非不公？我如此这般与自己讲理，竟颇见成效：待走到菲特巷时，我的沮丧已缩成相当可控的分量，并且拿定主意，要尽早恢复*status quo ante bellum*（战前原状）。
+我便是如此。起初我只觉万般失落，所有希望尽数倾覆。然而，在熙攘人流中穿行渐久，我的心境也渐渐好转，变得较为达观。毕竟，我并未失去任何曾经拥有的东西。露丝于我仍是她一向的那样——甚或更有过之；倘若这份丰厚的赐予昨天值得珍视，今天何尝不然？况且，这场失意既非她的过错，又无可挽回，我若为此郁郁寡欢、自伤自怜，对她岂非不公？我如此这般与自己讲理，竟颇见成效：待走到菲特巷时，我的沮丧已缩成相当可控的分量，并且拿定主意，要尽早恢复“战前原状”（*status quo ante bellum*）。
 
 ===Original===
 About eight o’clock, as I was sitting alone in the consulting-room, gloomily persuading myself that I was now quite resigned to the inevitable, Adolphus brought me a registered packet, at the handwriting on which my heart gave such a bound that I had much ado to sign the receipt. As soon as Adolphus had retired (with undissembled contempt of the shaky signature) I tore open the packet, and as I drew out a letter a tiny box dropped on the table.
@@ -33,7 +34,7 @@ The letter was all too short, and I devoured it over and over again with the eag
 > 我亲爱的保罗：
 > 原谅我今天下午那样突然地离你而去，还让你那样难过。我此刻清醒明理多了，因此向你致意，并求你不要为那永远不能之事悲伤。那是全然不可能的，亲爱的朋友；我恳求你，看在你对我的情分上，永远不要再提起它；永远不要再让我觉得，你给了我那么多，而我所能回报的却这样少。这一阵子也不要设法来看我。我会惦念你的来访，我父亲也会——他是很喜欢你的；不过在我们能重续旧谊之前——如果终究能够的话——还是不相见的好。
 > 随信寄上一件小小的纪念物，以防我们会在人生的洄流中各自漂散。就是我跟你说起过的那枚戒指——我伯父给我的那枚。你的手生得小，兴许戴得进去；但无论如何，请留着它，纪念我们的友谊。戒面上的图纹是俄塞里斯之眼，那是个神秘的象征，我对它怀有一种近乎迷信的深情，我那可怜的伯父亦复如此——他竟真的让它以朱砂纹在自己的胸前。它意味着：亡者的伟大审判者俯视世人，务教正义得伸、真理得胜。所以，我将你托付给善良的俄塞里斯；愿他的眼睛看顾着你，在你那
-> 挚爱你的朋友**露丝**不在跟前的时日里，永远守护着你的安康。
+> 挚爱你的朋友露丝不在跟前的时日里，永远守护着你的安康。
 
 ===Original===
 It was a sweet letter, I thought, even if it carried little comfort; quiet and reticent like its writer, but with an undertone of affection. I laid it down at length, and, taking the ring from its box, examined it fondly. Though but a copy, it had all the quaintness and feeling of the antique original, and, above all, it was fragrant with the spirit of the giver. Dainty and delicate, wrought of silver and gold, with an inlay of copper, I would not have exchanged it for the Koh-i-noor; and when I had slipped it on my finger its tiny eye of blue enamel looked up at me so friendly and companionable that I felt the glamour of the old-world superstition stealing over me too.
@@ -53,13 +54,13 @@ Not a single patient came in this evening, which was well for me (and also for t
 
 ===Chinese===
 > 如今，最亲爱的，我要说的都已说尽；一次说了，便永远说了，这个话题我绝不再开口（此刻其实也并不在开口）“直到时势改变”。倘若时势永不改变——倘若当真有那么一天，你我白发苍苍、皱着鼻子并肩而坐，把可怜的老下巴拄在手杖上，絮絮叨叨、和和气气地念叨那些“本来或许可以”——只要善良的俄塞里斯当初肯出场应战——我也依然心满意足，因为露丝，你的友谊胜过另一个女人的爱情。你看，我已领受了我那碗麦片粥，仍按时含笑上场——请恕我用拳击的比方——我忠实地向你保证，一切听你的吩咐，再不让你难过。
-> 你忠实而深情的朋友，**保罗**。
+> 你忠实而深情的朋友，保罗。
 
 ===Original===
 This letter I addressed and stamped, and then, with a wry grimace which I palmed off on myself (but not on Adolphus) as a cheerful smile, I went out and dropped it into the postbox; after which I further deluded myself by murmuring *Nunc dimittis* and assuring myself that the incident was now absolutely closed.
 
 ===Chinese===
-我在信封上写好地址、贴上邮票，随即扮出一个扭曲的怪相——我骗自己说（却骗不过阿道弗斯）那是一副愉快的笑容——出门把信投进了邮筒；之后我又低声念着*Nunc dimittis*（西面颂），哄骗自己说这段公案如今已彻底了结。
+我在信封上写好地址、贴上邮票，随即扮出一个扭曲的怪相——我骗自己说（却骗不过阿道弗斯）那是一副愉快的笑容——出门把信投进了邮筒；之后我又低声念着《西面颂》（*Nunc dimittis*），哄骗自己说这段公案如今已彻底了结。
 
 ===Original===
 But despite this comfortable assurance I was, in the days that followed, an exceedingly miserable young man. It is all very well to write down troubles of this kind as trivial and sentimental. They are nothing of the kind. When a man of essentially serious nature has found the one woman of all the world who fulfils his highest ideals of womanhood, who is, in fact, a woman in ten thousand, to whom he has given all that he has to give of love and worship, the sudden wreck of all his hopes is no small calamity. And so I found it. Resign myself as I would to the bitter reality, the ghost of the might-have-been haunted me night and day, so that I spent my leisure wandering abstractedly about the streets, always trying to banish thought and never for an instant succeeding. A great unrest was upon me; and when I received a letter from Dick Barnard announcing his arrival at Madeira, homeward bound, I breathed a sigh of relief. I had no plans for the future, but I longed to be rid of the now irksome, routine of the practise﻿—to be free to come and go when and how I pleased.
@@ -263,7 +264,7 @@ Thus encouraged, I poured out the story of my little romance; bashfully at first
 “Oh, come, Berkeley!” he protested, “don’t rate us too low. The humblest of creatures has its uses﻿—‘even the little pismire,’ you know, as Izaak Walton tells us. Why, I have got substantial help from a stamp-collector. And then reflect upon the motor-scorcher and the earthworm and the blowfly. All these lowly creatures play their parts in the scheme of nature; and shall we cast out the medical jurist as nothing worth?”
 
 ===Chinese===
-“哦，得了，伯克利！”他抗议道，“别把咱们估得太低。最卑微的生物也有它的用处——“就连小小的蚂蚁”，你知道，伊萨克·沃尔顿就这样告诉我们。嘿，我还从一位集邮家那里得到过实实在在的帮助呢。再想想飙车的人、蚯蚓和绿头苍蝇吧。这些低微的角色都在大自然的蓝图中各尽其职；难道倒要把法医学家当作一钱不值的东西扫地出门么？”
+“哦，得了，伯克利！”他抗议道，“别把咱们估得太低。最卑微的生物也有它的用处——‘就连小小的蚂蚁’，你知道，伊萨克·沃尔顿就这样告诉我们。嘿，我还从一位集邮家那里得到过实实在在的帮助呢。再想想飙车的人、蚯蚓和绿头苍蝇吧。这些低微的角色都在大自然的蓝图中各尽其职；难道倒要把法医学家当作一钱不值的东西扫地出门么？”
 
 ===Original===
 I laughed dejectedly at my teacher’s genial irony.
@@ -500,7 +501,7 @@ The paragraph was only a short one, and I read it through in less than a minute.
 
 ===Chinese===
 > 那具残缺人体遗骸的一部分分别在肯特郡与埃塞克斯郡多处发现，围绕它们的谜团，如今得到了一个局部的、而且极为不祥的解答。警方一直疑心，那些遗骸便是约翰·贝林厄姆先生的——此人大约两年前在颇有几分可疑的情形中失踪。如今这一问题已无可置疑，因为锡德卡普发现的那只手上原先缺失的手指，已在一眼废井的井底寻获，*并且与一枚戒指同在*；该戒指经辨认证实为约翰·贝林厄姆先生素常佩戴之物。
-> 井所在园子的那座宅子，属被害者所有，失踪案发生时由其胞弟戈弗雷·贝林厄姆先生租住。但后者此后不久即行迁出，房子从此空置。近来这宅子开工修缮，那口井也因此得以抽干淘净。据说侦探督察巴杰正在那一带搜寻更多遗骸，听闻淘井之事，便坐着吊桶下到井底查验，在那儿找到了那三根骨头与那枚戒指。
+> 井所在园子的那座宅子，属被害者所有，失踪案发生时由其胞弟戈弗雷·贝林厄姆先生租住。但后者此后不久即行迁出，房子从此空置。近来这宅子开工修缮，那口井也因此得以抽干淘净。据说巴杰探长正在那一带搜寻更多遗骸，听闻淘井之事，便坐着吊桶下到井底查验，在那儿找到了那三根骨头与那枚戒指。
 > 如此，尸身的身份已确凿无疑地认定；剩下的问题便是：是谁杀了约翰·贝林厄姆？人们当还记得，就在他失踪当天，这座宅子的园子里发现过一件小饰物，显系从他的表链上崩落；此后他在人间便再无踪影。这些事实究竟意味着什么，时间自会昭示。
 
 ===Original===

@@ -37,7 +37,7 @@ Ann laughed.
 ===Chinese===
 「老皮特呢？这种盛大的联欢他不来吗？」
 安笑了。
-「可怜的彼得姨父！要是他从事务所回来时这帮人还没走，他就会溜回自己房间，一直待到出来安全了为止。上回我拉他来参加这种聚会，他被一位太太扑了个正着，人家跟他聊了一个钟头金融界的道德问题，而且似乎认定百万富翁是全天下的渣滓。」
+「可怜的彼得叔叔！要是他从事务所回来时这帮人还没走，他就会溜回自己房间，一直待到出来安全了为止。上回我拉他来参加这种聚会，他被一位太太扑了个正着，人家跟他聊了一个钟头金融界的道德问题，而且似乎认定百万富翁是全天下的渣滓。」
 「他就是从来不肯为自己挺身而出。」切斯特先生的目光在屋里转来转去，忽然停住了。「那家伙是谁？我好像从前在哪儿见过。」
 
 ===Original===
@@ -57,9 +57,9 @@ Ann followed her father’s gaze.
 “I remember now. I ran across him in British Columbia. We camped together one night. I’d never seen him before and I didn’t see him again. He said he wanted a letter to old Pete for some reason, so I scribbled him one in pencil on the back of an envelope. I’ve never met anyone who played a better game of draw poker. He cleaned me out. There’s a lot in that fellow, in spite of his looking like a musical comedy dude. He’s clever.”
 
 ===Chinese===
-「你是说在跟内斯塔姨妈说话的那个人？瞧，他们走过去跟威利·帕特里奇说话了。你是指他吗？」
+「你是说在跟内斯塔婶婶说话的那个人？瞧，他们走过去跟威利·帕特里奇说话了。你是指他吗？」
 「是。他是谁？」
-「哟，这话说的！」安说。「想想看，还是您把他介绍给我们的呢！那是威斯比奇勋爵，拿着您写的介绍信来找彼得姨父的。您是在加拿大认识他的。」
+「哟，这话说的！」安说。「想想看，还是您把他介绍给我们的呢！那是威斯比奇勋爵，拿着您写的介绍信来找彼得叔叔的。您是在加拿大认识他的。」
 「我现在想起来了。我是在不列颠哥伦比亚（British Columbia）碰上他的。我们一起宿了一夜营。之前我从没见过他，之后也没再见过。他说因为某种缘故，想要封给老皮特的介绍信，我就用铅笔在一个信封背面给他涂了一封。打五张抽牌的扑克，我从没见过比他更高明的手。他把我赢了个精光。那家伙肚子里有货，别看他一副歌舞喜剧花花公子的做派。他聪明。」
 
 ===Original===
@@ -97,10 +97,10 @@ Mr. Chester looked at his watch.
 She paused at the door to cast a fleeting glance over her shoulder at the fair-haired Lord Wisbeach, who was now in animated conversation with her aunt and Willie Partridge; then she followed her father down the stairs. She was a little thoughtful as she took her place at the wheel of her automobile. It was not often that her independent nature craved outside support, but she was half conscious of wishing at the present juncture that she possessed a somewhat less casual father. She would have liked to ask him to help her decide a problem which had been vexing her for nearly three weeks now, ever since Lord Wisbeach had asked her to marry him and she had promised to give him his answer on her return from England. She had been back in New York several days now, but she had not been able to make up her mind. This annoyed her, for she was a girl who liked swift decisiveness of thought and action both in others and in herself. She was fond of Mr. Chester in much the same unemotional, detached way that he was fond of her, but she was perfectly well aware of the futility of expecting counsel from him. She said goodbye to him at the boat, fussed over his comfort for awhile in a motherly way, and then drove slowly back. For the first time in her life she was feeling uncertain of herself. When she had left for England, she had practically made up her mind to accept Lord Wisbeach, and had only deferred actual acceptance of him because in her cool way she wished to reexamine the position at her leisure. Second thoughts had brought no revulsion of feeling. She had not wavered until her arrival in New York. Then, for some reason which baffled her, the idea of marrying Lord Wisbeach had become vaguely distasteful. And now she found herself fluctuating between this mood and her former one.
 
 ===Chinese===
-「就在外头等着。您不去跟内斯塔姨妈道个别吗？」
+「就在外头等着。您不去跟内斯塔婶婶道个别吗？」
 「老天爷，不去！」切斯特先生真心实意地骇然嚷道。「什么！一头扎进那群郊狼里，一路厮杀着杀到她跟前！我会叫那群野诗人撕成碎片的。再说，我只不过离开一小阵子，郑重其事地道别未免可笑。这趟我最多到哥伦比亚（Colombia）为止。」
 「那您还能赶回来过周末呢，」安说。
-她在门口驻了驻，回头朝金发的威斯比奇勋爵投去匆匆一瞥——他此刻正同她姨妈和威利·帕特里奇谈得眉飞色舞——随后便跟着父亲下楼去了。她在自己汽车的驾驶座上坐定时，略略出了会儿神。她那独立的天性难得渴求外援，可在此刻，她也半自觉地希望父亲别这么大大咧咧。她本想请他帮着拿捏一个近三周来一直折磨着她的问题——自从威斯比奇勋爵向她求婚、她答应从英国回来后给他答复的时候起。如今回纽约已经好几天了，她却仍旧拿不定主意。这让她恼火，因为她是个无论对别人还是对自己，都崇尚思路和行动雷厉风行的姑娘。她以同他疼爱她差不多的那种不动感情、超然物外的方式喜欢着切斯特先生，但也完全明白，指望他出主意是徒劳的。她在码头上跟他道了别，以一副慈母的架势对他的旅途舒适啰嗦了一阵，然后缓缓开车回去。有生以来头一遭，她对自己失去了把握。动身去英国的时候，她其实已经打定主意接受威斯比奇勋爵，之所以没有当场应允，不过是想以她冷静的做派，从容地重新审度一番局势。再三思量并没有带来感情的翻悔。直到抵达纽约之前，她都没有动摇过。然后，出于某种令她自己莫名其妙的缘故，嫁给威斯比奇勋爵的念头变得隐隐地倒起胃口来。而此刻，她发觉自己就在这种心境和先前那种心境之间摇摆不定。
+她在门口驻了驻，回头朝金发的威斯比奇勋爵投去匆匆一瞥——他此刻正同她婶婶和威利·帕特里奇谈得眉飞色舞——随后便跟着父亲下楼去了。她在自己汽车的驾驶座上坐定时，略略出了会儿神。她那独立的天性难得渴求外援，可在此刻，她也半自觉地希望父亲别这么大大咧咧。她本想请他帮着拿捏一个近三周来一直折磨着她的问题——自从威斯比奇勋爵向她求婚、她答应从英国回来后给他答复的时候起。如今回纽约已经好几天了，她却仍旧拿不定主意。这让她恼火，因为她是个无论对别人还是对自己，都崇尚思路和行动雷厉风行的姑娘。她以同他疼爱她差不多的那种不动感情、超然物外的方式喜欢着切斯特先生，但也完全明白，指望他出主意是徒劳的。她在码头上跟他道了别，以一副慈母的架势对他的旅途舒适啰嗦了一阵，然后缓缓开车回去。有生以来头一遭，她对自己失去了把握。动身去英国的时候，她其实已经打定主意接受威斯比奇勋爵，之所以没有当场应允，不过是想以她冷静的做派，从容地重新审度一番局势。再三思量并没有带来感情的翻悔。直到抵达纽约之前，她都没有动摇过。然后，出于某种令她自己莫名其妙的缘故，嫁给威斯比奇勋爵的念头变得隐隐地倒起胃口来。而此刻，她发觉自己就在这种心境和先前那种心境之间摇摆不定。
 
 ===Original===
 She reached the house on Riverside Drive, but did not slacken the speed of the machine. She knew that Lord Wisbeach would be waiting for her there, and she did not wish to meet him just yet. She wanted to be alone. She was feeling depressed. She wondered if this was because she had just departed from her father, and decided that it was. His swift entrances into and exits from her life always left her temporarily restless. She drove on up the river. She meant to decide her problem one way or the other before she returned home.
@@ -141,7 +141,7 @@ Lord Wisbeach seemed to hesitate for a moment.
 「那当然！」
 「——可你知道世界各地的官僚是什么德行。他们疑心那么重，手脚又那么慢。」
 「我知道。我们国内那帮人照例也是一路货。我有个朋友发明了个什么玩意儿，我忘了是什么了，反正是个顶体面的小巧装置，还挺有用什么的；可他就是没法让他们给句痛快话，行还是不行。不过话又说回来，奇怪的是你在伦敦那阵子，居然没有他们中的哪一位朝你伸触角试探。」
-「哦，我们在伦敦只待了几个钟头。对了，威斯比奇勋爵，我妹妹——」佩特太太顿了顿；她不愿意提起她妹妹，也根本不愿意触及这个话题，可是好奇心驱使着她——「我妹妹说，你是她继子詹姆斯·克罗克的好朋友。我原先不知道你认识他。」
+「哦，我们在伦敦只待了几个钟头。对了，威斯比奇勋爵，我姐姐——」佩特太太顿了顿；她不愿意提起她姐姐，也根本不愿意触及这个话题，可是好奇心驱使着她——「我姐姐说，你是她继子詹姆斯·克罗克的好朋友。我原先不知道你认识他。」
 威斯比奇勋爵似乎迟疑了一刹那。
 
 ===Original===
@@ -221,7 +221,7 @@ Lord Wisbeach laughed softly.
 ===Chinese===
 「他三天前才从英格兰过来。」
 「从英格兰来？他怎么进府的？我是说，是谁的引荐？」
-「是在伦敦我妹妹家碰到他时，佩特先生给他这个职位的。我们过去看望我妹妹尤金妮娅——克罗克太太。这个人就是开门迎我们进去的管家。他向佩特先生请教了几句棒球的事，佩特先生高兴得不得了，就提出他若愿意过来，府里给他留个位子。当时那人没给什么确切的答复，可他显然搭了下一班船，在我们回来几天之后找上门来了。」
+「是在伦敦我姐姐家碰到他时，佩特先生给他这个职位的。我们过去看望我姐姐尤金妮娅——克罗克太太。这个人就是开门迎我们进去的管家。他向佩特先生请教了几句棒球的事，佩特先生高兴得不得了，就提出他若愿意过来，府里给他留个位子。当时那人没给什么确切的答复，可他显然搭了下一班船，在我们回来几天之后找上门来了。」
 威斯比奇勋爵轻轻地笑了。
 「非常高明。他们当然是有意把他安插在那里的。」
 「我该怎么办？」佩特太太心慌意乱地问。

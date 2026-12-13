@@ -114,8 +114,6 @@ It was dusty in the gallery, and a smell of old leather enveloped him. He hoped 
 
 楼廊里灰尘扑扑，一股旧皮革的气味将他裹住。他但愿父亲别耽搁太久。他小心翼翼地放低身子坐到地板上，脑袋往近便的一个书架上一靠，开始琢磨芝加哥·埃德与他的猎物之间的会谈进展如何。
 
----
-
 ===Original===
 
 Mr. Crocker, meanwhile, masked to the eyes, had crept in fearful silence to the door which Jimmy had indicated. A good deal of the gay enthusiasm with which he had embarked on this enterprise had ebbed away from him. Now that he had become accustomed to the novelty of finding himself once more playing a character part, his intimate respectability began to assert itself. It was one thing to play Chicago Ed. at a Broadway theatre, but quite another to give a benefit performance like this. As he tiptoed along the passage, the one thing that presented itself most clearly to him was the appalling outcome of this act of his, should anything go wrong. He would have turned back, but for the thought that Jimmy was depending on him and that success would mean Jimmy’s happiness. Stimulated by this reflection, he opened Ogden’s door inch by inch and went in. He stole softly across the room.

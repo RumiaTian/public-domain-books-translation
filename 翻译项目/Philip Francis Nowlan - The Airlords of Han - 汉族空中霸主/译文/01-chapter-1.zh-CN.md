@@ -8,7 +8,7 @@ I explained the part I played in the fall of the year 2419, when the rugged Amer
 I explained how I was adopted into the Wyoming Gang, or clan, descendants of the original populations of Wilkes-Barre, Scranton and the Wyoming Valley in Pennsylvania; how quite by accident I stumbled upon a method of destroying Han aircraft by shooting explosive rockets, not directly at the heavily armored ships, but at the repeller ray columns, which automatically drew the rockets upward where they exploded in the generators of the aircraft; how the Wyomings threw the first thrill of terror into the Airlords by bringing an entire squadron crashing to earth; how a handful of us in a rocketship successfully raided the Han city of Nu-Yok; and how by the application of military principles I remembered from the First World War, I was able to lead the Wyomings to victory over the Sinsings, a Hudson River tribe which had formed a traitorous alliance with the hereditary enemies and oppressors of the White Race in America.
 
 ===Chinese===
-在先前那部关于我第二次独立战争前期历险的记录里，我讲过：我，安东尼·罗杰斯（Anthony Rogers），1927 年如何在斯克兰顿附近一座废矿里被放射性气体熏倒，在假死状态中躺了将近五百年；醒来时却发现，我所认识的那个美国，已被汉人空主（Airlords of Han）的残酷暴政碾在脚下。这些凶悍的蒙古人——如今科学家们断言，他们血液里带着一种并非来自地球的邪质——凭着远超美国的科学与资源，于公元 2270 年自天空倾巢而下：那时的美国，刚同布尔什维克的欧洲打完一连串战争，经济上早已一蹶不振。他们的巨型飞艇乘着"斥力"射线（repeller ray），如皮球骑在喷泉的水柱上；他们用可怕的"裂解"射线（disintegrator ray）毁掉了美国种族的五分之四还多，把余下的五分之一赶进茫茫森林里藏身——那些森林，就长在合众国昔日强盛文明的废墟之上。
+在先前那部关于我第二次独立战争前期历险的记录里，我讲过：我，安东尼·罗杰斯（Anthony Rogers），1927 年如何在斯克兰顿附近一座废矿里被放射性气体熏倒，在假死状态中躺了将近五百年；醒来时却发现，我所认识的那个美国，已被汉人空主（Airlords of Han）的残酷暴政碾在脚下。这些凶悍的蒙古人——如今科学家们断言，他们血液里带着一种并非来自地球的邪质——凭着远超美国的科学与资源，于公元 2270 年自天空倾巢而下：那时的美国，刚同布尔什维克的欧洲打完一连串战争，经济上早已一蹶不振。他们的巨型飞艇乘着“斥力”射线（repeller ray），如皮球骑在喷泉的水柱上；他们用可怕的“裂解”射线（disintegrator ray）毁掉了美国种族的五分之四还多，把余下的五分之一赶进茫茫森林里藏身——那些森林，就长在合众国昔日强盛文明的废墟之上。
 
 我也讲过 2419 年秋自己扮演的角色：坚韧的美国人，在森林营垒里把科学偷偷发展到惊人的高效，猛然转身，向业已孱弱的汉人转取攻势——这些汉人世代龟缩在美洲十五座蒙古大城里，早已废弃了耕种与采矿，因为他们吃的、穿的、住的连同用的机器，全靠电子合成工艺造出来。
 
@@ -26,7 +26,7 @@ We had no more than four long-gunners to the square mile in our first line, but 
 
 这段时期，我们自己围困纽-约汉人的战事，大体上就是全国战局发展的缩影。我们的部队由宾夕法尼亚、泽西和新英格兰大多数帮派的分遣队组成。我们以大半径合围该城，防线大致从斯塔滕岛起，经古城伊丽莎白的林地旧址，到纽瓦克、布卢姆菲尔德、蒙特克莱尔废墟以西的第一山与第二山，再折向东北横跨哈德逊河，直抵海峡。在长岛上，我们的防线推进到了山丘的第一道坡。
 
-我们第一线每平方英里至多四名长枪手，但每一名的火力都抵得上我第一次世界大战时所知的一连重炮。当他们第一次把火力集中到汉人城上时，不等惊慌的黄种工程师开动那一圈发电机——它能在城池四周竖起一道垂直的裂解射线光幕——外层墙壁和上面几层屋顶就被轰成了一片狼藉的废墟。我们的爆炸火箭穿不透这道光幕，因为它能瞬间把火箭化为无害的齑粉；一切其他物质概莫能外，唯一的例外是"因纳特隆"（inertron）——美国人从亚电子阶和超波阶构筑出来的那种合成元素。
+我们第一线每平方英里至多四名长枪手，但每一名的火力都抵得上我第一次世界大战时所知的一连重炮。当他们第一次把火力集中到汉人城上时，不等惊慌的黄种工程师开动那一圈发电机——它能在城池四周竖起一道垂直的裂解射线光幕——外层墙壁和上面几层屋顶就被轰成了一片狼藉的废墟。我们的爆炸火箭穿不透这道光幕，因为它能瞬间把火箭化为无害的齑粉；一切其他物质概莫能外，唯一的例外是“因纳特隆”（inertron）——美国人从亚电子阶和超波阶构筑出来的那种合成元素。
 
 ===Original===
 The continuous operation of the disintegrators destroyed the air and maintained a constant vacuum wherever they played, into which the surrounding air continuously rushed, naturally creating atmospheric disturbances after a time, which resulted in a local storm. This, however, ceased after a number of hours, when the flow of air toward the city became steady.
@@ -50,13 +50,11 @@ The great speed of these craft made it almost impossible to register a direct hi
 But by the same token they were able to do little damage to us. So great was the speed of a drop ship, that the only way in which it could use a disintegrator ray was from a fixed generator in the nose of the structure, as it dropped in a straight line toward its target. But since they could not sight the widely deployed individual gunners in our line, their scouting was just as ineffective as our attempts were to shoot them down.
 
 ===Chinese===
-汉人接着放出来的"俯降艇"（drop ship）就更难对付。这种小巧如弹丸的飞船先升到城墙裂解幕后的极高处，从毁灭之筒的缝隙间溜出来，然后关掉斥力射线，以骇人的速度坠落，直到小小的翼面足以托住它们，盘着大圈滑翔，再从较低的高度钻回城防之内。
+汉人接着放出来的“俯降艇”（drop ship）就更难对付。这种小巧如弹丸的飞船先升到城墙裂解幕后的极高处，从毁灭之筒的缝隙间溜出来，然后关掉斥力射线，以骇人的速度坠落，直到小小的翼面足以托住它们，盘着大圈滑翔，再从较低的高度钻回城防之内。
 
 这些飞船速度极快，用火箭枪几乎不可能直接命中，而它们在我们防线上空时又关着斥力射线，让我们无从瞄准。
 
 不过反过来说，它们也奈何不了我们多少。俯降艇速度太大，唯一能用上裂解射线的法子，是靠艇首一台固定发电机，朝目标径直俯冲时打出去。可他们既瞄不见我们防线上散布四处的单个枪手，他们的侦察便同我们打他们的尝试一样徒劳。
-
----
 
 ===Original===
 For more than a month the situation remained a deadlock, with the Hans locked up in their cities, while we mobilized gunners and supplies.
@@ -66,7 +64,7 @@ Had our stock of inertron been sufficiently great at this period, we could have 
 ===Chinese===
 一个多月里，局面一直僵持着：汉人锁在城里，我们则动员枪手、屯集补给。
 
-倘若这个时期我们的因纳特隆存量够多，战争早就可以速战速决——造出不怕"裂解"射线的飞行器就是了。可因纳特隆的生产是个慢得折磨人的过程：要把这种无重量的元素，从超波振动起，经亚电子态、电子态、原子态，一级级构筑成分子形态。我们的实验室才刚刚开始批量生产，因为我们也是才学会怎么护住它们不被汉人空袭，而新开炉的这批货，还要再等许多个月才能出炉。眼下的存量，只够造几架飞行器、一批跳跃带和少量装甲。
+倘若这个时期我们的因纳特隆存量够多，战争早就可以速战速决——造出不怕“裂解”射线的飞行器就是了。可因纳特隆的生产是个慢得折磨人的过程：要把这种无重量的元素，从超波振动起，经亚电子态、电子态、原子态，一级级构筑成分子形态。我们的实验室才刚刚开始批量生产，因为我们也是才学会怎么护住它们不被汉人空袭，而新开炉的这批货，还要再等许多个月才能出炉。眼下的存量，只够造几架飞行器、一批跳跃带和少量装甲。
 
 ===Original===
 We Wyomings possessed one swooper completely sheathed with inertron and counterweighted with ultron. The Altoonas and the Lycomings also had one apiece. But a shielded swooper, while impervious to the dis ray, was helpless against squadrons of Han aircraft, for the Hans developed a technique of playing their beams underneath the swooper in such fashion as to suck it down flutteringly into the vacuum so created, until they brought it finally, and more or less violently, to earth.
@@ -90,7 +88,7 @@ Several times the Hans drove "air wedges" over our lines in this vertical or "cl
 ===Chinese===
 活着落地的汉人从不曾被留作俘虏。哪怕美国人纪律再好，也压不住几个世纪下流迫害养出来的野性仇恨；汉人若不自己寻死省了我们的事，便一律遭到无情的屠戮。
 
-有好几回，汉人用这种垂直的"云堤"队形把"空中楔阵"压到我们防线上，在我们的阵地里犁出一条一英里多宽的焦痕带。但就算最糟，对我们来说也不过折损十几个男女，而他们每次来袭，照例要赔上一艘或几艘船。他们在地图上切出一道道毁灭之路，却盖不住整个地区；犁过了我们的防线之后，他们无事可做，只好掉头再犁回纽-约去。每次袭后我们的防线重新合拢，继续狠宰船队和来袭舰队。到末了，他们放弃了这套战术。
+有好几回，汉人用这种垂直的“云堤”队形把“空中楔阵”压到我们防线上，在我们的阵地里犁出一条一英里多宽的焦痕带。但就算最糟，对我们来说也不过折损十几个男女，而他们每次来袭，照例要赔上一艘或几艘船。他们在地图上切出一道道毁灭之路，却盖不住整个地区；犁过了我们的防线之后，他们无事可做，只好掉头再犁回纽-约去。每次袭后我们的防线重新合拢，继续狠宰船队和来袭舰队。到末了，他们放弃了这套战术。
 
 ===Original===
 So at the time of which I speak, the spring of 2420 AD, the Americans and the Hans were temporarily at pretty much of a deadlock. But the Hans were as desperate as we were sanguine, for we had time on our side.

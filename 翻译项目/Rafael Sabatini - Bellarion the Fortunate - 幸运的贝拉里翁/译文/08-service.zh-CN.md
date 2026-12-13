@@ -10,7 +10,7 @@ They talked a deal, as such folk will; but on the subject of real means by which
 They gaped and frowned at him, and they exchanged dark glances among themselves, as if each interrogated his neighbour. It was Barbaresco at last who answered, and with some heat.
 
 ===Chinese===
-在这位看似手握公主委任、干劲十足的密使再三催促下，巴巴雷斯科先生第二天上午便在自家府邸召集了六位绅士；这些人全都与他一道卷入了那场颠覆蒙费拉托摄政王的荒唐密谋。其中四人，包括恩佐·斯皮尼奥伯爵（Count Enzo Spigno），皆因信奉归尔甫派而被流放，此次乃是应巴巴雷斯科之召潜回城中。
+在这位看似手握公主委任、干劲十足的密使再三催促下，巴巴雷斯科先生第二天上午便在自家府邸召集了六位绅士；这些人全都与他一道卷入了那场颠覆蒙费拉托摄政王的荒唐密谋。其中四人，包括恩佐·斯皮尼奥伯爵（Count Enzo Spigno），皆因信奉圭尔夫派而被流放，此次乃是应巴巴雷斯科之召潜回城中。
 
 正如这类人一贯的做派，他们高谈阔论了许久；然而一涉及究竟凭借何种实实在在的手段去克敌制胜，众人便含糊其辞起来。贝拉里翁见状，索性大胆反客为主，设法逼他们吐露实情。
 

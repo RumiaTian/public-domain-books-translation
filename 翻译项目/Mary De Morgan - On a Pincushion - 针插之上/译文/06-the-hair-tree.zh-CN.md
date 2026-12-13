@@ -184,7 +184,7 @@ The King at once called a great meeting of his lords together, and told them the
 Now it chanced that a poor sailor named Rupert saw one of the placards, and stopped to read it. He was a strong young man, but he had neither father nor mother, nor sisters nor brothers, and he felt so lonely that he did not care what became of him.
 
 ===Chinese===
-且说有个穷水手，名叫鲁珀特（Rupert），碰巧看见一张告示，便站住读了起来。他是个结实的小伙子，却无父无母，无姐无妹，孤零零一个人，觉着自己落到什么地步都无所谓。
+且说有个穷水手，名叫鲁珀特（Rupert），碰巧看见一张告示，便站住读了起来。他是个结实的小伙子，却无父无母，无兄无弟，也无姐无妹，孤零零一个人，觉着自己落到什么地步都无所谓。
 
 ===Original===
 So when he saw the placard and the large reward that was offered to anyone who could bring news of the Hair Tree, he began to wonder where it was, and if he could not find it.
@@ -1091,8 +1091,6 @@ Then the eagle turned, and, giving one fearful shriek, rose into the air and fle
 
 ===Chinese===
 鹰闻言转过身，发一声可怖的长唳，腾空飞去；鲁珀特和特雷维娜从此再没见过它。
-
----
 
 ===Original===
 A whole year had passed away since the Queen had dreamt the strange dream, and still her head was bald; and no one could tell how to make the hair grow again. Men had sought far and wide. The King had sent messengers to every part of the world. All sorts of strange plants had been brought and stranger remedies suggested. But it was quite evident that no one had found the real Hair Tree.

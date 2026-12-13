@@ -1,4 +1,4 @@
-## IV A Few Days’ Rest in Billets / IV 在宿营地休整的几天
+## IV A Few Days’ Rest in Billets / 四、在宿营地休整的几天
 
 ===Original===
 After the strafing we had given Fritz on the raid, he behaved himself reasonably well for quite a while. It was the first raid that had been made on that sector for a long time, and we had no doubt caught the Germans off their guard.

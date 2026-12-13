@@ -358,7 +358,7 @@ At length he looked up at me. “This is a very extraordinary affair, Jervis,”
 “I am inclined to think not. You have hardly enough facts. Of course, if Mr. Weiss has administered poison ‘unlawfully and maliciously’ he has committed a felony, and is liable under the Consolidation Acts of 1861 to ten years’ penal servitude. But I do not see how you could swear an information. You don’t know that he administered the poison﻿—if poison has really been administered﻿—and you cannot give any reliable name or any address whatever. Then there is the question of sleeping sickness. You reject it for medical purposes, but you could not swear, in a court of law, that this is not a case of sleeping sickness.”
 
 ===Chinese===
-“我倾向于认为不必。你手头的事实还不够。当然，倘若韦斯先生‘不法且恶意地’下了毒，他就犯了重罪，依照1861年的《整合法令》（Consolidation Acts）可判处十年苦役。可我看不出你怎么能宣誓报案。你并不知道是他下的毒——倘若毒确实已经下过——而且你提供不出任何可靠的姓名，也提供不出任何地址。此外还有昏睡病的问题。出于医疗目的你否定了它，可你不能在法庭上宣誓作证，说这绝不是一例昏睡病。”
+“我倾向于认为不必。你手头的事实还不够。当然，倘若韦斯先生‘不法且恶意地’下了毒，他就犯了重罪，依照1861年《整合法令》（Consolidation Acts）可判处十年苦役。可我看不出你怎么能宣誓报案。你并不知道是他下的毒——倘若毒确实已经下过——而且你提供不出任何可靠的姓名，也提供不出任何地址。此外还有昏睡病的问题。出于医疗目的你否定了它，可你不能在法庭上宣誓作证，说这绝不是一例昏睡病。”
 
 ===Original===
 “No,” I admitted, “I could not.”
@@ -514,7 +514,7 @@ and so on. Note every change of direction, with the time; and whenever you hear 
 “That is all perfectly true,” Thorndyke answered. “But you are overlooking certain important facts. The track-chart that you will produce can be checked by other data. The house, for instance, has a covered way by which you could identify it if you knew approximately where to look for it. Then you must remember that your carriage is not travelling over a featureless plain. It is passing through streets which have a determined position and direction and which are accurately represented on the ordnance map. I think, Jervis, that, in spite of the apparent roughness of the method, if you make your observations carefully, we shall have no trouble in narrowing down the inquiry to a quite small area. If we get the chance, that is to say.”
 
 ===Chinese===
-“这些都说得完全对，”桑代克答道，“可你忽略了几个重要的事实。你将绘制出的那张轨迹图（track-chart），可以用别的数据来核验。比如那座宅子有一条带顶的廊道，只要你大致知道往哪儿找，凭它就能认出宅子来。还有，你必须记住，你的马车并不是行进在一片毫无特征的原野上。它穿行的街道各有确定的位置和走向，而且都精确地绘在陆军测量局的地图上。杰维斯，我想，尽管这方法看着粗糙，只要你观察得仔细，我们不难把排查范围缩小到很小的一块地域。当然，前提是我们能得到这个机会。”
+“这些都说得完全对，”桑代克答道，“可你忽略了几个重要的事实。你将绘制出的那张轨迹图（track-chart），可以用别的数据来核验。比如那座宅子有一条带顶的廊道，只要你大致知道往哪儿找，凭它就能认出宅子来。还有，你必须记住，你的马车并不是行进在一片毫无特征的原野上。它穿行的街道各有确定的位置和走向，而且都精确地绘在陆军测量局地图上。杰维斯，我想，尽管这方法看着粗糙，只要你观察得仔细，我们不难把排查范围缩小到很小的一块地域。当然，前提是我们能得到这个机会。”
 
 ===Original===
 “Yes, if we do. I am doubtful whether Mr. Weiss will require my services again, but I sincerely hope he will. It would be rare sport to locate his secret burrow, all unsuspected. But now I must really be off.”

@@ -3,19 +3,19 @@
 ===Original===
 The *Cahawba*﻿—Her arrival﻿—Last night in Havana﻿—Leave-takings﻿—On board the *Cahawba*﻿—Getting underway﻿—Last views of Cuba﻿—Night at sea.
 ===Chinese===
-卡哈瓦号——她的抵达——哈瓦那最后一夜——辞行——登上卡哈瓦号——起锚开航——古巴的最后景色——海上之夜。
+「卡哈巴」号——她的抵达——哈瓦那最后一夜——辞行——登上「卡哈巴」号——起锚开航——古巴的最后景色——海上之夜。
 
 ===Original===
 All day there have been earnest looks to the northwest, for the smoke of the *Cahawba*. We are willing and desirous to depart. Our sights are seen, our business done, and our trunks packed. While we are sitting round our table after dinner, George, Mr. Miller’s servant, comes in, with a bright countenance, and says “There is a steamer off.” We go to the roof, and there, far in the N.W., is a small but unmistakable cloud of steamer’s smoke, just in the course the *Cahawba* would take. “Let us walk down to the Punta, and see her come in.” It is between four and five o’clock, and a pleasant afternoon, (there has been no rain or sign of rain in Cuba since we first saw it﻿—twelve days ago), and we saunter along, keeping in the shade, and sit down on the boards at the wharf, in front of the Presidio, near to where politicians are garroted, and watch the progress of the steamer, amusing ourselves at the same time with seeing the Negroes swimming and washing horses in the shallow water off the bank. A Yankee flag flies from the signal-post of the Morro, but the Punta keeps the steamer from our sight. It draws towards six o’clock, and no vessel can enter after dark. We begin to fear she will not reach the point in season. Her cloud of smoke rises over the Punta, the city clocks strike six, the Morro strikes six, the trumpets bray out, the sun is down, the signals on the Morro are lowering﻿—“She’ll miss it!”﻿—“No﻿—there she is!”﻿—and, round the Punta comes her sharp black head, and then her full body, her toiling engine and smoking chimney and peopled decks, and flying stars and stripes﻿—Good luck to her! and, though the signal is down, she pushes on and passes the forts without objection, and is lost among the shipping.
 ===Chinese===
-整整一天，我们都在朝西北方向焦急张望，盼着卡哈瓦号（*Cahawba*）的烟。我们愿意走，巴望着走。该看的看了，该办的办了，行装也打点好了。饭后我们正围桌而坐，米勒（Miller）先生的仆人乔治走进来，满面光彩，说道：「外海有了一条轮船。」我们登上屋顶，只见西北远处，一小小的、却错不了的轮船烟云，恰在卡哈瓦号该走的航路上。「我们散步到蓬塔去，看她进港罢。」时在四点到五点之间，午后天气晴好（自从我们初见古巴——十二天前——还不曾下过雨，也不见雨意），我们拣着荫凉溜达过去，坐在要塞监狱前面码头的木板上——离那些政客受加罗特刑的地方不远——看轮船的行进，同时看着黑人们在岸边浅水里游泳、洗马，也自有趣。莫罗的信号杆上挂起一面美国旗，只是蓬塔挡着，看不见船身。快到六点了，天黑以后船就不能进口了。我们开始担心她赶不及到达。她的烟云升上蓬塔上空，城里钟敲六下，莫罗也敲六下，号角齐鸣，日落西山，莫罗上的信号正在降下——「她要错过了！」——「不——她来了！」——蓬塔后面转出她尖尖的黑色船头，接着是她的整个船身、辛劳的机器、冒烟的烟囱、满载人影的甲板，和飘扬的星条旗——祝她好运！信号虽已降落，她仍旧前行，毫无阻拦地过了各要塞，消失在船只丛中。
+整整一天，我们都在朝西北方向焦急张望，盼着「卡哈巴」号（*Cahawba*）的烟。我们愿意走，巴望着走。该看的看了，该办的办了，行装也打点好了。饭后我们正围桌而坐，米勒（Miller）先生的仆人乔治走进来，满面光彩，说道：「外海有了一条轮船。」我们登上屋顶，只见西北远处，一小小的、却错不了的轮船烟云，恰在「卡哈巴」号该走的航路上。「我们散步到蓬塔去，看她进港罢。」时在四点到五点之间，午后天气晴好（自从我们初见古巴——十二天前——还不曾下过雨，也不见雨意），我们拣着荫凉溜达过去，坐在要塞监狱前面码头的木板上——离那些政客受加罗特刑的地方不远——看轮船的行进，同时看着黑人们在岸边浅水里游泳、洗马，也自有趣。莫罗的信号杆上挂起一面美国旗，只是蓬塔挡着，看不见船身。快到六点了，天黑以后船就不能进口了。我们开始担心她赶不及到达。她的烟云升上蓬塔上空，城里钟敲六下，莫罗也敲六下，号角齐鸣，日落西山，莫罗上的信号正在降下——「她要错过了！」——「不——她来了！」——蓬塔后面转出她尖尖的黑色船头，接着是她的整个船身、辛劳的机器、冒烟的烟囱、满载人影的甲板，和飘扬的星条旗——祝她好运！信号虽已降落，她仍旧前行，毫无阻拦地过了各要塞，消失在船只丛中。
 
 ===Original===
 My companions are so enthusiastic that they go on board; but I return to my hotel and take a volante, and make my last calls, and take my last looks, and am ready to leave in the morning. In half an hour, the arrival of the *Cahawba* is known over all Havana, and the news of the loss of her consort, the *Black Warrior*, in a fog off New York﻿—passengers and crew and specie safe. My companions come back. They met Capt. Bullock on the pier, and took tea with him in La Dominica. He sails at two o’clock tomorrow.
 
 *Wednesday, March 2, 1859*.﻿—I shall not see them again, but there they will be, day after day, day after day﻿—how long?﻿—aye, how long?﻿—the squalid, degraded chain gang! The horrible prison!﻿—profaning one of the grandest of sites, where city, sea and shore unite as almost nowhere else on earth! These were my thoughts as, in the pink and gray dawn, I walked down the Paseo, to enjoy my last refreshing in the rock-hewn sea baths.
 ===Chinese===
-同伴们兴头十足，径自上了船；我回饭店，雇一辆沃兰特马车，作末次的拜客、末次的游览，预备明晨动身。不到半个钟头，卡哈瓦号抵达的消息传遍哈瓦那，随船带来了她的姊妹船「黑武士」号（*Black Warrior*）在纽约外海雾中失事的消息——旅客、船员和金银都平安。同伴们回来了。他们在码头上遇见布洛克船长（Capt. Bullock），同他在拉多米尼卡喝了茶。他明天两点开船。
+同伴们兴头十足，径自上了船；我回饭店，雇一辆沃兰特马车，作末次的拜客、末次的游览，预备明晨动身。不到半个钟头，「卡哈巴」号抵达的消息传遍哈瓦那，随船带来了她的姊妹船「黑武士」号（*Black Warrior*）在纽约外海雾中失事的消息——旅客、船员和金银都平安。同伴们回来了。他们在码头上遇见布洛克船长（Capt. Bullock），同他在拉多米尼卡喝了茶。他明天两点开船。
 
 1859 年 3 月 2 日，星期三（*Wednesday, March 2, 1859*）。——我不会再见到他们了，可他们还在那里，日复一日，日复一日——要多久？——唉，要多久？——那褴褛委顿的锁链囚队！那可怕的监狱！——它玷污着天下几乎无可比拟的一处胜境：城市、大海和海岸在此汇聚！晨光粉灰之际，我沿着大道走下去，到岩凿的海水浴场享受最后一次清爽，心里想的就是这些。
 
@@ -42,7 +42,7 @@ On board the *Cahawba*, I find my barrel of oranges from Iglesia, and box of swe
 
 The decks are loaded and piled up with oranges:﻿—oranges in barrels and oranges in crates, filling all the wings and gangways, the barrels cut to let in air, and the crates with bars just close enough to keep in the oranges. The delays from want of lighters, and the great amount of freight, keep us through the day; and it is nearly sundown before we get underway. All day the fruit boats are alongside, and passengers and crew lay in stocks of oranges and bananas and sapotes, and little boxes of sweetmeats. At length, the last barrel is on board, the permits and passenger lists are examined, the revenue officers leave us, and we begin to heave up our anchor.
 ===Chinese===
-登上卡哈瓦号，我那从伊格莱西亚（Iglesia）买的一桶橙子、拉多米尼卡的一盒蜜饯、卡瓦尼亚店（Cabaña's）的几盒雪茄，都已准时而至。布洛克又在那里了，欢快而干练。罗杰斯（Rodgers），满怀好意与诙谐；结实可靠的米勒（Miller）；和善而有生气的波特（Porter）；船长的事务侍者亨利（Henry）那张欢喜的脸；其余侍者们熟识的面孔；还有我朋友的公子，他身子安好，见了我极高兴，满口新奥尔良，满口昨夜——他是在哈瓦那岸上过的。人人兴高采烈，因为等着我们的是同老朋友们的一场短程海上旅行；然后——到家！
+登上「卡哈巴」号，我那从伊格莱西亚（Iglesia）买的一桶橙子、拉多米尼卡的一盒蜜饯、卡瓦尼亚店（Cabaña's）的几盒雪茄，都已准时而至。布洛克又在那里了，欢快而干练。罗杰斯（Rodgers），满怀好意与诙谐；结实可靠的米勒（Miller）；和善而有生气的波特（Porter）；船长的事务侍者亨利（Henry）那张欢喜的脸；其余侍者们熟识的面孔；还有我朋友的公子，他身子安好，见了我极高兴，满口新奥尔良，满口昨夜——他是在哈瓦那岸上过的。人人兴高采烈，因为等着我们的是同老朋友们的一场短程海上旅行；然后——到家！
 
 甲板上装载堆满了橙子：——桶装的橙子，篓装的橙子，塞满了船舷两侧和所有过道；桶上开了口透气，篓条的间距恰扣得住橙子。驳船不够用，货运又繁多，耽搁了我们一整天；将近日落才得起航。整日里水果船傍着船舷，旅客和船员成批地囤橙子、香蕉、萨波特果，还有一盒盒的小蜜饯。终于，最后一桶上了船，许可证和旅客名单查验完毕，税务官员离船而去，我们开始绞锚。
 

@@ -4,7 +4,7 @@
 The mist, which had been gathering since the early afternoon, began to thicken ominously as I approached Abbey Road, Hornsey, from Crouch End Station, causing me to quicken my pace so that I might make my destination before the fog closed in; for this was my first visit to Marion D’Arblay’s studio, and the neighbourhood was strange to me. And in fact I was none too soon; for hardly had I set my hand on the quaint bronze knocker above the plate inscribed “Mr. J. D’Arblay,” when the adjoining houses grew pale and shadowy and then vanished altogether.
 
 ===Chinese===
-午后便开始积聚的薄雾，在我从克劳奇末端站（Crouch End Station）走向霍恩西（Hornsey）的艾比路（Abbey Road）时，不祥地浓了起来，催得我加快脚步，好赶在大雾合拢之前到达目的地；因为这是我初次造访玛丽昂·达布雷的画室，这一带我并不熟。而事实上我也几乎不曾早到；我的手才搭上那方镌着“J. D'Arblay 先生”的门牌上方的古雅青铜门环，两旁的房屋便已变得灰白朦胧，随即整个儿隐没了。
+午后便开始积聚的薄雾，在我从克劳奇恩德站（Crouch End Station）走向霍恩西（Hornsey）的艾比路（Abbey Road）时，不祥地浓了起来，催得我加快脚步，好赶在大雾合拢之前到达目的地；因为这是我初次造访玛丽昂·达布雷的画室，这一带我并不熟。而事实上我也几乎不曾早到；我的手才搭上那方镌着“J. D'Arblay 先生”的门牌上方的古雅青铜门环，两旁的房屋便已变得灰白朦胧，随即整个儿隐没了。
 
 ===Original===
 My elaborate knock﻿—in keeping with the distinguished knocker﻿—was followed by soft, quick footsteps, the sound whereof set my heart ticking in double-quick time; the door opened, and there stood Miss D’Arblay, garbed in a most alluring blue smock or pinafore, with sleeves rolled up to the elbow, with a smile of friendly welcome on her comely face, and looking so sweet and charming that I yearned then and there to take her in my arms and kiss her. This, however being inadmissible, I shook her hand warmly and was forthwith conducted through the outer lobby into the main studio, where I stood looking about me with amused surprise. She looked at me inquiringly as I emitted an audible chuckle.
@@ -52,7 +52,7 @@ She glanced smilingly round the studio, and for the first time, apparently, the 
 “Now you are being foolish,” she replied; “wilfully and deliberately foolish. You know very well that all these heads have got to be fitted with wigs; and you couldn’t fit a wig to a head that already had a fine covering of plaster curls. But I must admit that it rather detracts from the beauty of a girl’s head if you represent it without hair. The models used to hate it when they were shown with heads like old gentlemen’s, and so did poor Daddy; in fact, he usually rendered the hair in the clay, just sketchily, for the sake of the model’s feelings and his own, and took it off afterwards with a wire tool. But there is the kettle boiling over. I must make the tea.”
 
 ===Chinese===
-“你这会儿是成心犯傻了，”她答道，“存心又故意地傻。你心里明白得很，这些头颅统统都要配上假发；一尊头上若已顶着满头漂亮的石膏卷发，假发可就扣不上去了。不过我得承认，把一位姑娘的头塑成秃子，实在有损她的美貌。模特儿们从前就不乐意被翻成老绅士似的脑袋，可怜的爸爸也不乐意；实际上，他通常会在黏土上把头发做出来——只是草草几笔——好顾全模特儿的情绪，也顾全他自己的，过后再用钢丝刮刀把它刮掉。可是壶里的水开得都溢出来了。我得沏茶了。
+“你这会儿是成心犯傻了，”她答道，“存心又故意地傻。你心里明白得很，这些头颅统统都要配上假发；一尊头上若已顶着满头漂亮的石膏卷发，假发可就扣不上去了。不过我得承认，把一位姑娘的头塑成秃子，实在有损她的美貌。模特儿们从前就不乐意被翻成老绅士似的脑袋，可怜的爸爸也不乐意；实际上，他通常会在黏土上把头发做出来——只是草草几笔——好顾全模特儿的情绪，也顾全他自己的，过后再用钢丝刮刀把它刮掉。可是壶里的水开得都溢出来了。我得沏茶了。”
 
 ===Original===
 While this ceremony was being performed I strolled round the studio and inspected the casts, more particularly the heads and faces. Of these latter the majority were obviously modelled, but I noticed a number with closed eyes, having very much the appearance of death masks. When we had taken our places at the little table near the great gas-ring I inquired what they were.
@@ -112,7 +112,7 @@ While this ceremony was being performed I strolled round the studio and inspecte
 “Yes,” she said; “only a few weeks old. But I have the same feeling. I seem to have known you for years, and as for Arabella, she speaks of you as if she had nursed you from infancy. You have a very insinuating way with you.”
 
 ===Chinese===
-“是啊，”她说，“不过才几个星期的交情。可我有同样的感觉。我仿佛已经认识你许多年了；至于阿拉贝拉，她讲起诉你来，就像她是从襁褓里把你奶大似的。你身上自有一种悄没声儿溜进人心里去的做派。”
+“是啊，”她说，“不过才几个星期的交情。可我有同样的感觉。我仿佛已经认识你许多年了；至于阿拉贝拉，她讲起你来，就像她是从襁褓里把你奶大似的。你身上自有一种悄没声儿溜进人心里去的做派。”
 
 ===Original===
 “Oh, don’t spoil it by calling me insinuating!” I protested.
@@ -664,7 +664,7 @@ I pressed her hand and felt her fingers close on mine. Then I turned away, and w
 Of my cautious statement and her keen cross-examination I will say nothing. I made the proceedings as short as was decent, for I wanted, if possible, to take counsel with Thorndyke. On my explaining this, the brevity of my account was condoned, and even my refusal of food.
 
 ===Chinese===
-至于我那番字斟句酌的陈述和她那场厉害的盘诘，我这里一概不表。我把这番经过压缩到体面所许的最短，因为如果办得到，我想去同桑代克商议。经我这么一解释，我叙述的简短得了宽宥，连我连一点吃食都回绝，也一并受了原谅。
+至于我那番字斟句酌的陈述和她那场厉害的盘诘，我这里一概不表。我把这番经过压缩到体面所许的最短，因为如果办得到，我想去同桑代克商议。经我这么一解释，我叙述的简短得了宽宥，连我回绝吃食，也一并受了原谅。
 
 ===Original===
 “But remember, Arabella,” I said, as she escorted me to the gate, “she has had a very severe shock. The less you say to her about the affair for the present the quicker will be her recovery.”
@@ -676,4 +676,4 @@ Of my cautious statement and her keen cross-examination I will say nothing. I ma
 With this warning I set forth through the rapidly thinning fog to catch the first conveyance that I could find to bear me southward.
 
 ===Chinese===
-叮咐了这一番，我便动身走进迅速变薄的雾里，去赶我能寻到的头一件载我南行的车马。
+叮嘱了这一番，我便动身走进迅速变薄的雾里，去赶我能寻到的头一件载我南行的车马。

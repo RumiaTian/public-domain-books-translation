@@ -8,11 +8,12 @@ The little cottage in which he lived with his wife, Fannie, who was housekeeper 
 The first faint signs of recovery were being seen when he came to Maurice Oakley as a servant. Through thick and thin he remained with him, and when the final upward tendency of his employer began his fortunes had increased in like manner. When, having married, Oakley bought the great house in which he now lived, he left the little servant's cottage in the yard, for, as he said laughingly, "There is no telling when Berry will be following my example and be taking a wife unto himself."
 
 ===Chinese===
+
 小说对往昔种植园、监工、主人和奴隶并存的年代已经感喟得太多，因此能遇见贝里·汉密尔顿（Berry Hamilton）这样一户人家，实在令人欣慰——哪怕只因为它能让人从那喋喋不休的单调重复中透一口气。
 
 他同妻子范妮（Fannie）——奥克利家（the Oakleys）的女管家——以及一双儿女乔（Joe）和基特（Kit）所住的小屋，坐落在院子深处，距雇主的宅邸约一百来步。它颇有几分昔日奴隶住区老木屋的样子——那种屋子，无论习俗还是传统，都早让主仆两造见惯不惊。但与旧时代的木屋不同，这是一幢陈设整洁的现代化住宅，是一个典型的、日子过得体面的黑人之家。二十年来，贝里·汉密尔顿一直是莫里斯·奥克利（Maurice Oakley）的管家。他是获得自由之后并未离开南方的那许多黑人中的一个，只是在自己心爱的这片土地上辗转流徙，等待着，劳作着，挣扎着，要随家乡重振的气运一同蒸蒸日上。
 
-他到莫里斯·奥克利家当仆人时，南方复苏的最初微光刚刚显现。他同主人甘苦与共，始终不离左右；待雇主的家业终于开始稳步上升，他的境况也随之水涨船高。奥克利成家后买下如今居住的豪宅，却把院里那间小仆舍留了下来，因为他笑着说："说不准贝里什么时候就会学我的样，也给自己娶一房媳妇呢。"
+他到莫里斯·奥克利家当仆人时，南方复苏的最初微光刚刚显现。他同主人甘苦与共，始终不离左右；待雇主的家业终于开始稳步上升，他的境况也随之水涨船高。奥克利成家后买下如今居住的豪宅，却把院里那间小仆舍留了下来，因为他笑着说：“说不准贝里什么时候就会学我的样，也给自己娶一房媳妇呢。”
 
 ===Original===
 His joking prophecy came true very soon. Berry had long had a tenderness for Fannie, the housekeeper. As she retained her post under the new Mrs. Oakley, and as there was a cottage ready to his hand, it promised to be cheaper and more convenient all around to get married. Fannie was willing, and so the matter was settled.
@@ -22,11 +23,12 @@ Fannie had never regretted her choice, nor had Berry ever had cause to curse his
 As time went on, the little cottage grew in comfort. It was replenished with things handed down from "the house" from time to time and with others bought from the pair's earnings.
 
 ===Chinese===
+
 他这句戏言很快就应验了。贝里对管家范妮早已存了一片柔情。新任奥克利太太（Mrs. Oakley）留她继续任职，小屋又现成在手，算起来结婚处处更省钱也更方便。范妮自己也情愿，事情就这么定了。
 
 范妮从未后悔自己的选择，贝里也从未有理由咒骂自己那套实利主义的算计。岁月之流载着他们平静而愉快地淌过。小小的悲伤有过，欢乐却是数不胜数。
 
-随着时光推移，小屋越住越舒适。屋里不断添置"大宅"里淘汰下来的物件，也有两口子用自家挣的钱购置的东西。
+随着时光推移，小屋越住越舒适。屋里不断添置“大宅”里淘汰下来的物件，也有两口子用自家挣的钱购置的东西。
 
 ===Original===
 Berry had time for his lodge, and Fannie time to spare for her own house and garden. Flowers bloomed in the little plot in front and behind it; vegetables and greens testified to the housewife's industry.
@@ -50,11 +52,12 @@ Kit was the delight of her mother's life. She was a pretty, cheery little thing,
 Her own eyes would follow the boy lovingly and proudly even as she chided. She could not say very much, either, for Berry always had the reply that she was spoiling Kit out of all reason. The girl did have the prettiest clothes of any of her race in the town, and when she was to sing for the benefit of the A.M.E. church or for the benefit of her father's society, the Tribe of Benjamin, there was nothing too good for her to wear. In this too they were aided and abetted by Mrs. Oakley, who also took a lively interest in the girl.
 
 ===Chinese===
-基特是母亲一生的欢欣。她是个漂亮快活的小东西，唱起歌来像云雀一样婉转。乔也生性开朗，只是替贵族老爷们刮脸修面的日子久了，潜移默化地沾染了他们的几分习气，年纪轻轻就显出花花公子的苗头。但他父亲反倒鼓励他，因为他说："伺候上等人的伙计，就得有上等人的做派，穿上等人的衣裳，这才是正经。"
 
-"太惯着那孩子没好处，贝里，"范妮这样回嘴，尽管她自己"惯"起儿子来一点也不比丈夫少，"那准会把他惯得轻狂，一个轻狂的穷黑鬼在主的眼里是可憎之物；可我知道跟你白说，你一门心思全扑在那个乔身上。"
+基特是母亲一生的欢欣。她是个漂亮快活的小东西，唱起歌来像云雀一样婉转。乔也生性开朗，只是替贵族老爷们刮脸修面的日子久了，潜移默化地沾染了他们的几分习气，年纪轻轻就显出花花公子的苗头。但他父亲反倒鼓励他，因为他说：“伺候上等人的伙计，就得有上等人的做派，穿上等人的衣裳，这才是正经。”
 
-她一边数落，自己的眼睛却疼爱而骄傲地追着那孩子转。其实她也说不出什么重话，因为贝里总有话回敬：她把基特惯得没了边。全镇同族的女孩里，数这姑娘的衣裳最漂亮；每逢她要为非洲卫理公会（A.M.E. church）募款献唱，或是为父亲的兄弟会"便雅悯会"（the Tribe of Benjamin）效力演唱，就没有一件衣裳好得配不上她穿似的。这方面他们也得到奥克利太太的怂恿和帮衬——这位太太对姑娘也怀着浓厚的兴致。
+“太惯着那孩子没好处，贝里，”范妮这样回嘴，尽管她自己“惯”起儿子来一点也不比丈夫少，“那准会把他惯得轻狂，一个轻狂的穷黑鬼在主的眼里是可憎之物；可我知道跟你白说，你一门心思全扑在那个乔身上。”
+
+她一边数落，自己的眼睛却疼爱而骄傲地追着那孩子转。其实她也说不出什么重话，因为贝里总有话回敬：她把基特惯得没了边。全镇同族的女孩里，数这姑娘的衣裳最漂亮；每逢她要为非洲卫理公会（A.M.E. church）募款献唱，或是为父亲的兄弟会“便雅悯会”（the Tribe of Benjamin）效力演唱，就没有一件衣裳好得配不上她穿似的。这方面他们也得到奥克利太太的怂恿和帮衬——这位太太对姑娘也怀着浓厚的兴致。
 
 ===Original===
 So the two doting parents had their chats and their jokes at each other's expense and went bravely on, doing their duties and spoiling their children much as white fathers and mothers are wont to do.

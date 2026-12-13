@@ -10,9 +10,10 @@ He told his story well, with an eye to every one of its salient points. He sent 
 When the editor first got hold of it he said “Huh!” over the opening lines—a few short sentences that instantly pricked the attention awake. He read on with increasing interest. “This is good stuff,” he said at the last page. “Here’s a chance for the *Universe* to look into the methods of Southern court proceedings. Here’s a chance for a spread.”
 
 ===Chinese===
-斯卡格斯先生（Mr. Skaggs）对于自己弄到对莫里斯·奥克利不利的证据所使的那番手段，良心上没有半点不安。东西到了手，这就够了。他振振有词：公司没有灵魂，因此也就没有良心；像他这样一个大公司里的小小零件，又何苦指望它长着这两样东西呢？
 
-他的报道到手了。它鲜活、有味、够戏剧性。它意味着主编的青睐，意味着《宇宙报》（the Universe）的一桩大事，还意味着自己口袋里更厚的一层衬里。他把庆祝的冲动死死按住，先坐下来把他的发现落到纸上，别的都往后靠。
+斯卡格斯先生对于自己弄到对莫里斯·奥克利不利的证据所使的那番手段，良心上没有半点不安。东西到了手，这就够了。他振振有词：公司没有灵魂，因此也就没有良心；像他这样一个大公司里的小小零件，又何苦指望它长着这两样东西呢？
+
+他的报道到手了。它鲜活、有味、够戏剧性。它意味着主编的青睐，意味着《宇宙报》的一桩大事，还意味着自己口袋里更厚的一层衬里。他把庆祝的冲动死死按住，先坐下来把他的发现落到纸上，别的都往后靠。
 
 这篇东西他写得漂亮，每一处要害都照顾到了。他寄去一张据称是贝里·汉密尔顿被捕当时的照片，寄去奥克利宅邸的照片，还有那座仆人一家曾过得那般快活的小屋。他以犀利的笔力描画奥克利这个人——揣着罪孽的秘密，熬得形容枯槁、阴郁乖戾；被人当面说破时，又是何等张皇失措。那座南方老城也得到了描写，城中人士对此案的种种议论一并奉上。文章就摆在那里——清晰，有味，有力。字字句句都像在你眼前一幕幕搬演。斯卡格斯超水平发挥。
 
@@ -46,13 +47,14 @@ Meanwhile in the house of Maurice Oakley there were sad times. From the moment t
 Colonel Saunders was distinctly hurt to think that his confidence had been imposed on, and that he had been instrumental in bringing shame upon a Southern name.
 
 ===Chinese===
+
 随后斯卡格斯收到一封电报，乐得他跳了起来。这事归他干了。他要到州首府去，要闯进州长的巢穴虎口拔须，背靠一家大报的全副声势，替人民要求释放一个无辜的人。接下来还会有续篇，有数不尽的风光，还有更多的进账。收到电报一个钟头后，他已经上了南下的路，直奔州首府。
 
 ---
 
 与此同时，莫里斯·奥克利家里正是一片愁云惨雾。打从一家之主在那无力回天的恐惧与疯狂中栽倒在地，这宅门里就没再有太平。起先他妻子还想独自一人驾驭他，顺着他在昏厥醒来时那些疯言疯语哄他。可这些渐渐变成了尖叫、哭喊和咒骂，她不得不敞开久闭的大门，唤人相助。邻居和旧友们赶来帮衬，记者那篇报道没能做到的事，这男人的疯话做到了；因为带着一股无与伦比的狡黠劲，他不停地抓着胸口，大笑，把自己的秘密明明白白嚷出来。即便到这个地步，为着本地上等人家体面，人们原本还想把这事捂进沉默里；无奈听见的耳朵太多，跟着那份黄色报纸又杀到了，把全部新闻顶着烫金大标题端了出来。
 
-桑德斯上校（Colonel Saunders）一想到自己的信任竟遭人利用，自己还亲手给南方人的名声抹了黑，心里着实受了伤。
+桑德斯上校一想到自己的信任竟遭人利用，自己还亲手给南方人的名声抹了黑，心里着实受了伤。
 
 ===Original===
 “To think, suh,” he said generally to the usual assembly of choice spirits—“to think of that man’s being a reporter, suh, a common, ordinary reporter, and that I sat and talked to him as if he were a gentleman!”
@@ -62,9 +64,10 @@ Colonel Saunders was distinctly hurt to think that his confidence had been impos
 Old Horace was inanely eloquent for an hour over his pet theory. But there were some in the town who thought differently about the matter, and it was their opinions and murmurings that backed up Skaggs and made it easier for him when at the capital he came into contact with the official red tape.
 
 ===Chinese===
+
 “想想吧，先生，”他照例对着那班高朋雅集慨叹——“想想那个人竟是记者，先生，一个平平常常、普普通通的记者，而我居然坐下来同他攀谈，还当他是位绅士！”
 
-“这不怪您，上校，”老霍勒斯·塔尔博特（Horace Talbot）说，“您做的，不过是任何一位绅士都会做的事。麻烦在于北边人普遍没有荣誉感，先生，没有荣誉感。这位仁兄但凡有点荣誉感，就该把嘴闭上，一切照旧安安稳稳地过下去。如今倒好，一个体面人家蒙了羞，图的是什么？图的是多给一个黑鬼几年自由，而他八成还不稀罕；贝里·汉密尔顿在狱中的日子，比解放以来他尝过的任何日子都更接近奴隶制达到的理想境界。哎呀，先生们，我简直看得见他离开监狱时，眼里噙着悔恨的泪水呢。”
+“这不怪您，上校，”老霍勒斯·塔尔博特说，“您做的，不过是任何一位绅士都会做的事。麻烦在于北边人普遍没有荣誉感，先生，没有荣誉感。这位仁兄但凡有点荣誉感，就该把嘴闭上，一切照旧安安稳稳地过下去。如今倒好，一个体面人家蒙了羞，图的是什么？图的是多给一个黑鬼几年自由，而他八成还不稀罕；贝里·汉密尔顿在狱中的日子，比解放以来他尝过的任何日子都更接近奴隶制达到的理想境界。哎呀，先生们，我简直看得见他离开监狱时，眼里噙着悔恨的泪水呢。”
 
 老霍勒斯就他那套心爱的宏论空洞无物地滔滔了一个钟头。可城里也有些人对此事另有想法，正是这些人的议论和嘀咕给斯卡格斯撑了腰，等他在州首府一头撞上官场的文牍主义时，事情好办了许多。
 
@@ -76,9 +79,10 @@ The trial was reviewed; the evidence again brought up and examined. The dignity 
 Berry heard the news with surprise and a half-bitter joy. He had long ago lost hope that justice would ever be done to him. He marvelled at the word that was brought to him now, and he could not understand the strange cordiality of the young white man who met him at the warden’s office. Five years of prison life had made a different man of him. He no longer looked to receive kindness from his fellows, and he blinked at it as he blinked at the unwonted brightness of the sun. The lines about his mouth where the smiles used to gather had changed and grown stern with the hopelessness of years. His lips drooped pathetically, and hard treatment had given his eyes a lowering look. His hair, that had hardly shown a white streak, was as white as Maurice Oakley’s own. His erstwhile quick wits were dulled and imbruted. He had lived like an ox, working without inspiration or reward, and he came forth like an ox from his stall. All the higher part of him he had left behind, dropping it off day after day through the wearisome years. He had put behind him the Berry Hamilton that laughed and joked and sang and believed, for even his faith had become only a numbed fancy.
 
 ===Chinese===
+
 人家告诉他，程序自有定规，什么事也有定的时候。可他抡起锤子一记一记死敲，他背后的嘀咕声越聚越响，《宇宙报》的主编则在自己的编辑室里对着“暴政”与“高压专横”大放雷霆。别的报纸也接了上去，质问凭什么再剥夺此人的自由？对方答复说，此人已经定罪，法律的巨轮岂能因一个浪漫艺术家的书信或一个疯子的呓语就停下、倒转——话音未落，针对此案里上演的那出司法闹剧，一场声势浩大的抗议轰然而起。
 
-庭审被重新翻检，证据重新提出、重新查验。州的尊严受到了威胁。这时候，州做了那件为挽救它摇摇欲坠的体面而非做不可的事。它不肯投降，但它投降了——贝里·汉密尔顿获得特赦。
+庭审被重新翻检，证据重新提出、重新查验。州的尊严受到了威胁。这时候，州做了那件为挽救它摇摇欲坠的体面而非做不可的事。它不肯屈服，却终究妥协了——贝里·汉密尔顿获得特赦。
 
 贝里听到消息，又惊又喜，喜里还掺着苦。他早已断了伸冤有望的念想。如今传到他耳朵里的这个字眼叫他纳罕，典狱长办公室里那个年轻白人待他的那股异样热络，他也琢磨不透。五年铁窗生涯把他变成了另一个人。他不再指望从同类身上得到善意，见了善意他直眨眼，就像见了久违的、过分明亮的太阳直眨眼一样。嘴角那些当年聚拢笑纹的地方变了样，岁岁年年的无望把它们刻得又冷又硬。他的嘴唇可怜巴巴地耷拉着，苛虐的待遇给他的眼睛添上一股阴沉气。他那把本来难得见几根白丝的头发，如今白得赛过莫里斯·奥克利本人。他从前的机灵已经磨钝、磨木了。他活得像头牛，干活既无奔头也无报偿，出得门来，也像头牛从牛栏里走出来。他身上一切高些的东西都留在了身后，在那望不到头的年月里一天一天蜕落。那个会笑、会打趣、会唱歌、会信人的贝里·汉密尔顿，已经被他丢在了身后——因为就连他的信仰，也只剩下一段麻木的空想。
 

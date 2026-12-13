@@ -22,7 +22,7 @@ To hide it in his baggage. In the house. To put it somewhere﻿—say, in Picus�
 The first would make a fool of him, the second a thief, the third impossible, the fourth a trickster; the fifth might bring him to a bad end. This was what had come of his nosing round for power. Scylla would be coming in, burnt with kisses. Perhaps she had played off this trick on him. How many years had he been living in this Chinese box of tricks? If he could have believed in their belief of the possibility of a possible sanctity, gone down to them and said: “Here is something that may be precious,” he would have walked into their hearts. But that would not have served him, because he did not want their hearts. Did not want hearts. Wanted scalps.
 
 ===Chinese===
-头一样会让他出丑，第二样会让他做贼，第三样根本办不到，第四样会让他做骗子；第五样兴许会送他去一个坏下场。这就是他四处嗅探权力的下场。斯库拉（Scylla）就要进来了，带着一身吻出来的灼痕。说不定这个把戏正是她捉弄他的。他住在这只层层设套的中国魔盒里，住了多少年了？倘若他能够信下他们所信的——那种「可能的圣性之可能」——下楼去对他们说：“这里有样东西，也许很珍贵”，他就走进他们心里去了。可那样对他没用，因为他不要他们的心。不要心。要的是头皮。
+头一样会让他出丑，第二样会让他做贼，第三样根本办不到，第四样会让他做骗子；第五样兴许会送他去一个坏下场。这就是他四处嗅探权力的下场。斯库拉（Scylla）就要进来了，带着一身吻出来的灼痕。说不定这个把戏正是她捉弄他的。他住在这只层层设套的中国魔盒里，住了多少年了？倘若他能够信下他们所信的——那种“可能的圣性之可能”——下楼去对他们说：“这里有样东西，也许很珍贵”，他就走进他们心里去了。可那样对他没用，因为他不要他们的心。不要心。要的是头皮。
 
 ===Original===
 On a final sweep of rage he went downstairs with a cup in his hands to Felix and Clarence and Ross. He said: “Here’s your cup. I should like to know which of you played this off on me. I should like to know who put it in my room.”
@@ -100,7 +100,7 @@ Felix answered: “And we might as well tell the world that your thirst for anti
 Carston looked at the brother; felt like a man pulling up blinds.
 
 ===Chinese===
-卡斯顿看着那位当哥哥的；觉得自己像个正在哗啦拉起百叶窗的人。
+卡斯顿看着那位当弟弟的；觉得自己像个正在哗啦拉起百叶窗的人。
 
 ===Original===
 “Love made them mischievous, I suppose.”
@@ -244,7 +244,7 @@ Carston felt disintegrating, sticky, a loser, afraid. Still standing, he stared 
 Five left, hating each other. Then Felix modestly, like the youngest: “I’ll go down the wood, and see about the dinner fish.” Four left. “Work to do,” said Ross. Three left. “Have you a time table?” said Carston. Clarence said: “Hadn’t you better stay till we know the truth?” Carston turned his back on him, and went out neatly through the library door. Two left.
 
 ===Chinese===
-五个人散了，彼此怀恨。接着菲利克斯谦逊地、像最年幼的那个似的说：“我下树林去，看看晚饭的鱼。”剩下四个。“还有活儿要干。”罗斯说。剩下三个。“你们有列车时刻表吗？”卡斯顿说。克拉伦斯说：“不等弄清真相再走吗？”卡斯顿给他一个脊背，利利索索地从书房那道门出去了。剩下两个。
+剩下五个，彼此怀恨。接着菲利克斯谦逊地、像最年幼的那个似的说：“我下树林去，看看晚饭的鱼。”剩下四个。“还有活儿要干。”罗斯说。剩下三个。“你们有列车时刻表吗？”卡斯顿说。克拉伦斯说：“不等弄清真相再走吗？”卡斯顿给他一个脊背，利利索索地从书房那道门出去了。剩下两个。
 
 ===Original===
 “What is this about you and Scylla?”

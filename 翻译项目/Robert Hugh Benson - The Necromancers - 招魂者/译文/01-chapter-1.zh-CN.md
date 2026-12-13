@@ -92,8 +92,6 @@ Maggie leaned back with one easy movement in her low chair, clasping her hands b
 
 「我明白了。」姑娘简短地说。于是巴克斯特太太又埋头做起她的针线来。
 
----
-
 ===Original===
 It was indeed a rather trying time for the old lady. She was a tranquil and serene soul; and it seemed as if she were doomed to live over a perpetual volcano. It was as pathetic as an amiable cat trying to go to sleep on a rifle range; she was developing the jumps. The first serious explosion had taken place two years before, when her son, then in his third year at Oxford, had come back with the announcement that Rome was the only home worthy to shelter his aspiring soul, and that he must be received into the Church in six weeks’ time. She had produced little books for his edification, as in duty bound, she had summoned Anglican divines to the rescue; but all had been useless, and Laurie had gone back to Oxford as an avowed proselyte.
 
@@ -118,8 +116,6 @@ Now, therefore, there was a new situation to face, and Mrs. Baxter was regarding
 
 于是如今便有了一桩新的局面要应付，而巴克斯特太太正忧心忡忡地打量着它。
 
----
-
 ===Original===
 It is true that mothers know sometimes more of their sons than their sons know of themselves, but there are certain elements of character that sometimes neither mothers nor sons appreciate. It was one or two of those elements that Maggie Deronnais, with her hands behind her head, was now considering. It seemed to her very odd that neither the boy himself nor Mrs. Baxter in the least seemed to realize the astonishing selfishness of this very boy’s actions.
 
@@ -138,7 +134,7 @@ Mrs. Baxter broke in on her meditations.
 ===Chinese===
 做母亲的有时确实比儿子本人更了解儿子，这话不假；可性格里有某些成分，是连母亲带儿子都往往看不真切的。玛吉·德罗奈（Maggie Deronnais）双手枕在脑后，此刻正在琢磨的，正是那一两种成分。她觉得非常奇怪：这少年自己也好，巴克斯特太太也好，竟丝毫没有察觉他这少年的行事是何等地惊人地自私。
 
-她认识他已有三年；只是这一阵她有时远在法国（France），余下的时日他又在伦敦（London），所以这一桩后来的事她全未与闻。起初她极其喜欢他；在她眼里他热烈、率真、大方。她喜欢他对母亲的深情，以及他把这情意外露的样子；她喜欢他那有教养的得意劲儿，他对仆人的做派，他对她那冲动而周到之礼。看她每日清早穿着灯笼裤和诺福克夹克、或是花呢套装出现，每至傍晚又换上燕尾服、白衬衫，以及那条因他天性中那一抹显而易见的、带几分桀骜的浪漫主义而穿上的及膝马裤和带扣鞋，于她都是一种真正的乐事。后来她才一点一点地看出那更为显眼的自我中心——他的任性、他的阴晴不定、他的锲而不舍。
+她认识他已有三年；只是这一阵她有时远在法国（France），余下的时日他又在伦敦（London），所以这一桩后来的事她全未与闻。起初她极其喜欢他；在她眼里他热烈、率真、大方。她喜欢他对母亲的深情，以及他把这情意外露的样子；她喜欢他那有教养的得意劲儿，他对仆人的做派，他对她那冲动而周到之礼。看他每日清早穿着灯笼裤和诺福克夹克、或是花呢套装出现，每至傍晚又换上燕尾服、白衬衫，以及那条因他天性中那一抹显而易见的、带几分桀骜的浪漫主义而穿上的及膝马裤和带扣鞋，于她都是一种真正的乐事。后来她才一点一点地看出那更为显眼的自我中心——他的任性、他的阴晴不定、他的锲而不舍。
 
 虽说她自然赞成他皈依天主教，可她对他的动机是否纯正并无把握。她原指望圣教会那种惊人的不容置辩的威严，能在道德上也促他一场转变，一如在审美与智识上改变他的见识。然而这似乎并未发生；而艾米·纽金特这最后一场疯狂的事端，已把她心里的非议扇成了愤慨。她并非反对罗曼蒂克——其实她大半就靠它活着——可有的事更要紧，对于这一回自私的最新表现，她已是——在得体的范围内——能有多气就有多气了。
 
@@ -232,8 +228,6 @@ Maggie smiled slowly, showing a row of very white, strong teeth.
 
 「不，亲爱的，他要待到星期四。」
 
----
-
 ===Original===
 There fell again one of those pleasant silences that are possible in the country. Outside the garden, with the meadows beyond the village road, lay in that sweet September hush of sunlight and mellow color that seemed to embalm the house in peace. From the farm beyond the stable-yard came the crowing of a cock, followed by the liquid chuckle of a pigeon perched somewhere overhead among the twisted chimneys. And within this room all was equally at peace. The sunshine lay on table and polished floor, barred by the mullions of the windows, and stained here and there by the little Flemish emblems and coats that hung across the glass; while those two figures, so perfectly in place in their serenity and leisure, sat before the open fireplace and contemplated the very unpeaceful element that had just walked upstairs incarnate in a pale, drawn-eyed young man in black.
 
@@ -259,8 +253,6 @@ With a sudden movement she leaned forward, took up the bellows, and began to blo
 玛吉从踏进这地方的头一瞬起，就爱上了它。在法国的修道院里，人家曾告诫她尘世的浮华欢乐及其诱惑；然而在这新家过了一周之后，她倒觉得尘世未免太遭人诋毁了。这里有一种平和与受庇护的安全感，连在学校里她也几乎不曾体会过；她就这样一点一点地在这里、与那位母亲和那位儿子安顿下来，直到她渐渐觉得：比起这里悠然、温存的生活——在这里读书、祈祷、在安宁中守住自己的灵魂是如此容易——在伦敦或在朋友家消磨的日子，简直不过是些打断和失误。劳里这桩事，几乎是头一回提醒了她一桩她原只在传闻里晓得的事：爱与死与痛，原是捏就了人生的几根骨头。
 
 她忽然一个动作俯身向前，拿起风箱，把那几根将熄未熄的柴吹成了火焰。
-
----
 
 ===Original===
 Meanwhile, upstairs on a long couch beside the fire in his big bed-sitting room lay a young man on his face motionless.
@@ -296,9 +288,9 @@ Or, once more, clearer than all else he remembered how he had watched her, himse
 This, then, had been the dream; and today the awakening and the end.
 
 ===Chinese===
-换了别的光景，这本该是一张极讨人喜欢的脸。在他那微微带金的棕色鬈发之下，探出一双灰眼睛——一周前还亮着，如今已让泪蒙上，下面印着忧愁的纹路。他那轮廓分明、颇具激情的嘴唇，此刻紧抿着，嘴角下垂，抿成了一条愠怒而自持的线，叫人不忍细看；他那净的肤色，仿佛也染了灰、失了光。他有生之日从未梦见过这样的苦楚。
+换了别的光景，这本该是一张极讨人喜欢的脸。在他那微微带金的棕色鬈发之下，探出一双灰眼睛——一周前还亮着，如今已让泪蒙上，下面印着忧愁的纹路。他那轮廓分明、颇具激情的嘴唇，此刻紧抿着，嘴角下垂，抿成了一条愠怒而自持的线，叫人不忍细看；他那洁净的肤色，仿佛也染了灰、失了光。他有生之日从未梦见过这样的苦楚。
 
-他此刻这样躺着，双手松松地垂在身侧，有时在一阵回忆的剧痛里攥紧，眼前却一幕接一幕地浮现，时而又转向对一个黑暗未来的冥想——那未来里没有生、没有爱，也没有希望。他又看见了艾米，一如他头一回见她的那个通明的七月黄昏：头顶繁星点点地探头，西边一片琥珀色，太阳已带着壮丽的余晖落了下去。她戴着遮阳软帽，穿着印花布裙，踏过那刚割去花朵、芟去乱草、散发着清新气息的草地向他走来，用那种奇的、带着敬畏的倾慕望着他——那倾慕里的逢迎曾叫他满心欢喜。她的脸朝着西，落日的反光落在她脸上，轻柔得如同照在一朵花上的光；她那双蓝眼睛，在一圈金发的圣光下凝视着他。
+他此刻这样躺着，双手松松地垂在身侧，有时在一阵回忆的剧痛里攥紧，眼前却一幕接一幕地浮现，时而又转向对一个黑暗未来的冥想——那未来里没有生、没有爱，也没有希望。他又看见了艾米，一如他头一回见她的那个通明的七月黄昏：头顶繁星点点地探头，西边一片琥珀色，太阳已带着壮丽的余晖落了下去。她戴着遮阳软帽，穿着印花布裙，踏过那刚割去花朵、芟去乱草、散发着清新气息的草地向他走来，用那种奇特的、带着敬畏的倾慕望着他——那倾慕里的逢迎曾叫他满心欢喜。她的脸朝着西，落日的反光落在她脸上，轻柔得如同照在一朵花上的光；她那双蓝眼睛，在一圈金发的圣光下凝视着他。
 
 他又看见了她，那是某一个有月光的黄昏，两人一同站在小溪的水闸旁，在村下那片树林的寂静里，四围与心中尽是仙境。她把一方披肩裹在头上，按着约会偷偷摸摸地绕着弯儿来到这里；依着约定，等他从晚餐里出来——他周身带着这大宅子的全部华彩，全套的礼服、带扣鞋、及膝马裤——便迎上他。那一刻她是何等地不可思议啊——一个有血有肉的甜美仙女，被月光升华到一种空灵的娇弱，带着被阳光吻过的肌肤那种活的苍白，她的眼睛在披巾下像星星似的望着他。他们话说得极少；他们就那样站在闸门边，他一只手臂搂着她，她也甘愿偎着他，时不时颤上一颤；望着那缓缓流淌的溪水那绸缎似的水面——在觉察不到的夜风里，一缕又一缕水雾从水面上悄悄溜走，飘荡着，在沉睡的树林里散失了自己。
 
@@ -334,8 +326,6 @@ Again he writhed over, sick with pain and longing; and so lay.
 
 他又翻过身去，痛与思念令他作呕；就这样躺着。
 
----
-
 ===Original===
 It was ten minutes before he moved again, and then he only roused himself as he heard a foot on the stairs. Perhaps it was his mother.
 
@@ -353,8 +343,6 @@ He stepped to the door and opened it.
 他走到门前，把门打开。
 
 「我这就下来。」他对仆人说。
-
----
 
 ===Original===
 He bore himself at lunch with a respectable self-control, though he said little or nothing. His mother’s attitude he found hard to bear, as he caught her eyes once or twice looking at him with sympathy; and he allowed himself internally to turn to Maggie with relief in spite of his meditations just now. She at least respected his sorrow, he told himself. She bore herself very naturally, though with long silences, and never once met his eyes with her own. He made his excuses as soon as he could and slipped across to the stable yard. At least he would be alone this afternoon. Only, as he rode away half an hour later, he caught a sight of the slender little figure of his mother waiting to have one word with him if she could, beyond the hall-door. But he set his lips and would not see her.
@@ -374,8 +362,6 @@ He did not need these things, he said—certainly not now—nor those labels and
 
 他不需要这些东西，他说——如今当然不需要——也不需要通往那片可疑、不可想象之地的那些标签和路标。他需要的是艾米本人，或者，至少，某种暗示、某种声响、某一瞥，好向他表明她确仍如她一向那样；是在尘世还是在天堂，他全不在乎；只要在某处有一样东西还是她自己，有一个明确而具人格的存在，与他所曾相识的那个意识一脉相承，仍带着那些他自以为识得、且确乎爱过的恩赐。唉！他求的不多。这于上帝何等容易！此刻他在这条孤零零的小巷里、在枝柯之下骑马前行，缰绳松松地搭在马颈上，他那双无所见的眼睛掠过矮林与草场，望向那永恒的群山——一张脸，倏地一现，微笑着又隐去；耳畔一声低语，带着那亲爱的、羞怯的结巴；他膝上轻轻一触，是那双他曾于月光下、看它在月色溪水上方的水闸门上轻轻弹动的、涟漪般的手指。……若上帝要它作一桩秘密，他绝不告诉任何人；他要把它整个留给自己。他如今并不求再占有她；只求确知她还活着，确知死亡并非它看起来的那回事。
 
----
-
 ===Original===
 “Is Father Mahon at home?” he asked, as he halted a mile from his own house in the village, where stood the little tin church, not a hundred yards from its elder alienated sister, to which he and Maggie went on Sundays.
 
@@ -388,7 +374,7 @@ Over the mantelpiece hung a large oleograph of Leo XIII, in cope and tiara, bles
 Laurie looked at it all in dumb dismay. He had seen it before, again and again, but had never realized its horror as he realized it now from the depths of his own misery. Was it really true that his religion could emit such results?
 
 ===Chinese===
-「马洪神父在家么？」他问。他在离家一英里的村子里勒住了马，那里立着那座小小的铁皮教堂，离它那位年长而被夺了去的姊妹堂还不到一百码——他跟玛吉星期天便上那座姊妹堂去。
+「马洪神父在家么？」他问。他在离家一英里的村子里勒住了马，那里立着那座小小的铁皮教堂——离它那位年长而被夺了去的姊妹堂还不到一百码——他跟玛吉星期天便上这里去。
 
 女管家在栅栏那头正摘菜，回过头来告诉他，在。他下了马，把缰绳拴在门柱上，走了进去。
 

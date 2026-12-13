@@ -1,4 +1,4 @@
-## XIII / 十三
+## XIII / 第十三章
 ===Original===
 
 We got to Melbourne all right, and though it’s a different sort of a place from Sydney, it’s a jolly enough town for a couple of young chaps with money in their pockets. Most towns are, for the matter of that. We took it easy, and didn’t go on the spree or do anything foolish. No, we weren’t altogether so green as that. We looked out for a quiet place to lodge, near the sea﻿—St. Kilda they call it, in front of the beach﻿—and we went about and saw all the sights, and for a time managed to keep down the thought that perhaps sooner or later we’d be caught, and have to stand our trial for this last affair of ours, and maybe one or two others. It wasn’t a nice thing to think of; and now and then it used to make both of us take an extra drop of grog by way of driving the thoughts of it out of our heads. That’s the worst of not being straight and square. A man’s almost driven to drink when he can’t keep from thinking of all sorts of miserable things day and night. We used to go to the horse-yards now and then, and the cattle-yards too. It was like old times to see the fat cattle and sheep penned up at Flemington, and the butchers riding out on their spicy nags or driving trotters. But their cattle-yards was twice as good as ours, and me and Jim used often to wonder why the Sydney people hadn’t managed to have something like them all these years, instead of the miserable cockatoo things at Homebush that we’d often heard the drovers and squatters grumble about.
@@ -34,7 +34,7 @@ Going away was easy enough, in a manner of speaking; but we’d been a month in 
 
 那跟死一样。我们寻思，还在澳大利亚境内再碰碰运气吧。
 恰巧，我们落脚的地方，是吉普斯兰（Gippsland）赶牛人常住的客栈，他们从那边把牛赶进来。牛得在夜里十二点后过斯旺斯顿街（Swanston Street）桥，一路穿城。我们有两回夜游回来碰上，驻足看过：高大沉重的公牛和肥母牛在路灯人行道之间瞪着眼、惊跳着、打着滑，夜街那么生分、那么静，我们想到哪个店主一觉醒来，看见几百头野牛，身后跟着三四个赶牛人，又挤又顶，一阵急步冲过他的店门，或者撒腿跑上一段，禁不住好笑。
-这些家伙见我们是牲口行的，行里的门道懂得不少，便常常打开话匣子，讲他们打哪儿来，讲吉普斯兰是个多好的地方——草场多么壮，河水四季不断，是顶好的催肥乡；背后又靠着雪岭，夏天一片清凉。他们津津乐道的高山地带，像奥米奥（Omeo），听去简直是世上顶偏僻的角落。不止如此，从雪河（Snowy River）还能退回老家新南威尔士，再上莫纳罗。到了那一步，我们就知道自己的斤两了。
+这些家伙见我们是牲口行的，行里的门道懂得不少，便常常打开话匣子，讲他们打哪儿来，讲吉普斯兰是个多好的地方——草场多么壮，河水四季不断，是顶好的催肥乡；背后又靠着雪岭，夏天一片清凉。他们津津乐道的高山地带，像奥米奥（Omeo），听去简直是世上顶偏僻的角落。不止如此，从雪河（Snowy River）还能退回老家新南威尔士，再上莫纳罗。到了那儿，路我们就全熟了。
 走，说起来容易；可我们在墨尔本待了一个月，想想我们哥俩相貌不差，衣着体面，兜里塞满了钱，除了客栈的莫里森太太（Mrs. Morrison）和吉普斯兰的赶牛人，再交上一两个朋友，也是自然不过的事。在墨尔本腾出工夫来，当然要交几个朋友。人不管走到哪儿，除非把自己闭得死紧，不跟人说话，也不让人说话，总能碰上比旁人更投机的。要是上了年纪，欲望只剩下抽烟喝酒，投机的多半是男人。要是年轻，前程万里，投机的就是女人。所以我和吉姆到墨尔本不出一个礼拜，就撞上了两个——嗯，朋友——叫我们割舍不下。
 
 ===Original===
@@ -45,7 +45,7 @@ Well, one day I was strolling along, thinking about these things, and wondering 
 
 ===Chinese===
 
-我有傍晚到海滩散步的习惯，看看湾里的船、打鱼的——有什么看什么。有时一艘大轮船进港，桨轮搅得海水翻腾，像一百个本耶普水怪（bunyip）在湾里折腾。我和吉姆头一回见着螺旋桨船，怎么也猜不透它靠什么走。我们只当轮船都有桨轮。还有帆船，顶着海风飞，像海鸥；要是赶上风浪天，浪头滚上沙滩，擂鼓一般轰鸣。我常常守到星星出来才回旅馆。一个人除了绿树什么也没见过，样样都觉得又生分又新鲜，看不厌，想不完，心里感慨我们这号人活着的世界多么寒碜——一年到头，兴许就守着一座板壁小屋，逢年过节去一趟丛林酒店。
+我有傍晚到海滩散步的习惯，看看湾里的船、打鱼的——有什么看什么。有时一艘大轮船进港，桨轮搅得海水翻腾，像一百个本耶普水怪（bunyip）在湾里折腾。我和吉姆头一回见着螺旋桨船，怎么也猜不透它靠什么走。我们只当轮船都有桨轮。还有帆船，顺着海风飞驰，像海鸥；要是赶上风浪天，浪头滚上沙滩，擂鼓一般轰鸣。我常常守到星星出来才回旅馆。一个人除了绿树什么也没见过，样样都觉得又生分又新鲜，看不厌，想不完，心里感慨我们这号人活着的世界多么寒碜——一年到头，兴许就守着一座板壁小屋，逢年过节去一趟丛林酒店。
 有时我倒觉得，跟这一切一刀两断，我们这一手干得不坏。可跟着，那种可怕的滋味又涌回来——一天安稳日子也没有，说不定哪天被拖走，站上被告席，一关多少年。有时我一头扑倒在沙上，咒骂自己干出亏心事的那个日子，咒骂自己一生一世把自己交到一切凶险邪恶的手里。
 喏，有一天我正沿着海滩溜达，想着这些心事，寻思世上有没有哪一个国家，人到了那里可以安生度日，不必一辈子被人追捕，忽然望见前头沙滩上走着一个女人。不多时我便赶上了她，走过她身边时，她回过头来，我认出她就是有一天下午在客栈女老板客厅里见过的两个姑娘之一。女老板是个正派和善的苏格兰女人，待我们俩都有好感（照例，待吉姆更甚）。她心眼实，只当我们是从什么偏远地方来的内地牧场主，或者管事。干羊行牛行的，人人一望便知，瞒不了。可我们绝口不多谈自己，道理很简单。话说得越少，人家越要猜你、琢磨你。
 
@@ -107,7 +107,9 @@ We didn’t stay more than a day or so in Sale.
 
 这场梦叫那则可恨的广告惊破了。各殖民地的侦探和警察眼见要密起来，我们不能指望自己永不落网，多半撑不过一个礼拜。
 我们翻来覆去地想，怎么想都想到了。越想越觉得，赖在墨尔本太危险。只有一条路：立刻出境。吉普斯兰人是唯一跟我们相熟的丛林人，这一扇门也许很快也要关上。
-于是我们结了账。在旅店眼里，我们是安分、体面的两个正派人，他们死也不肯信别的。随人家怎么讲，有几个朋友肯替你说这样的话，总是天大的好事——“喏，我从来没听说他干过什么坏事；性子再好没有了；我们认得他的这些年，他付账管钱讲究得很，银行家也不过这样规矩。错处他兴许也有，可我们没见过。外头说他的话，我十成里信八成是假的，说什么我也不信。”这样的人一辈子替你撑腰，一直撑到最后一刻，不管你究竟是个什么人。喏，这里头自有它的甜头；叫人觉得，人性还不像某些人描绘的那样下贱卑微。总之，我们走的时候，好心的女老板和她妹妹舍不得我们，那光景，倒像我们是她们的亲骨肉。至于吉姆，他一走，满屋子从猫狗往上都要哭。吉姆到哪一家，哪一家就没有不天生喜欢他的。可怜的老吉姆！
+于是我们结了账。在旅店眼里，我们是安分、体面的两个正派人，他们死也不肯信别的。随人家怎么讲，有几个朋友肯替你说这样的话，总是天大的好事——
+“喏，我从来没听说他干过什么坏事；性子再好没有了；我们认得他的这些年，他付账管钱讲究得很，银行家也不过这样规矩。错处他兴许也有，可我们没见过。外头说他的话，有好些都不是真的，说什么我也不信。”
+这样的人一辈子替你撑腰，一直撑到最后一刻，不管你究竟是个什么人。喏，这里头自有它的甜头；叫人觉得，人性还不像某些人描绘的那样下贱卑微。总之，我们走的时候，好心的女老板和她妹妹舍不得我们，那光景，倒像我们是她们的亲骨肉。至于吉姆，他一走，满屋子从猫狗往上都要哭。吉姆到哪一家，哪一家就没有不天生喜欢他的。可怜的老吉姆！
 我们买了两匹马，跟着那几个刚在墨尔本卖掉牛、正要回家的家伙，一路往塞尔（Sale）去。一路下雨，路糟得是我们生平仅见；可那片土地肥得惊人，草场更是没得说的；我们简直没见过那样的草。几千英亩就能养活我们惯常那半边乡野的牲口。
 塞尔我们只待了一天左右。
 
@@ -147,7 +149,7 @@ So we made up to start for home and chance it. We worked our way by degrees up t
 可这是办不到的。春一来，我们只好动身去赶剪毛。真去了，春天一到，剪毛工正缺，我们从一座大牧场赶到另一座。渐渐地天暖了，十二月头一个礼拜之前，我们剪完了最后一棚。
 这时候，我们再也按捺不住了。
 “我不管了，”吉姆说，“哪怕街口个个站着警察，我也要动身回家。抓就让他们抓，我们的机会不小；与其这样藏头缩尾、在这些人烟断绝的角落里把日子熬烂，倒不如痛痛快快让他们抓了去。”
-于是我们定下回家，听天由命。我们沿着雪河一路往上，经布坎（Buchan）和加兰塔皮（Galantapee），渐渐往巴卢卡（Balooka）和白金汉渡口（Buckley's Crossing）去。一路经过的地方，有几处是我们见过、骑过的顶崎岖的荒山。
+于是我们定下回家，听天由命。我们沿着雪河一路往上，经布坎（Buchan）和加兰塔皮（Galantapee），渐渐往巴卢卡（Balooka）和巴克利渡口（Buckley's Crossing）去。一路经过的地方，有几处是我们见过、骑过的顶崎岖的荒山。
 “乖乖，迪克，”一天我们牵着马步行，吉姆说，“真到了走投无路的地步，这儿能寻出一处跟谷里一样好的藏身地。瞧那片朝黑山（Black Mountain）伸上去的高地，谁要是寻着一条上去的路，在那儿住上一年，全国的警察也拿他没法。”
 “上去吃什么？”
 “我们在瓦古尔梅朗（Wargulmerang）住过的那个瘦高个子说，那些高地上全是野牛。冬天它们常被雪封住，团团转着圈子死去。溪里到处有鱼，老雪河里更多，还有几处南坡，人五年也难得去一回。我看路上我自己也搭个窝棚住下，住到他们把这些该死的牛忘干净。烂了它们的皮！当初叫我们一眼都没看见才好。”

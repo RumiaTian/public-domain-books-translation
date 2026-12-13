@@ -1,4 +1,5 @@
 ## XII A Voyage of Discovery / 十二 发现之旅
+
 ===Original===
 It was two or three mornings after my little supper party that, as I stood in the consulting-room brushing my hat preparatory to starting on my morning round, Adolphus appeared at the door to announce two gentlemen waiting in the surgery. I told him to bring them in, and a moment later Thorndyke entered, accompanied by Jervis. I noted that they looked uncommonly large in that little apartment, especially Thorndyke, but I had no time to consider this phenomenon, for the latter, when he had shaken my hand, proceeded at once to explain the object of their visit.
 
@@ -130,7 +131,7 @@ These were my instructions, and, considering that I was going merely to inspect 
 As I approached the mortuary it became evident that some, at least, of Thorndyke’s admonitions were by no means unnecessary. The place was in charge of a police sergeant, who watched my approach suspiciously; and some half-dozen men, obviously newspaper reporters, hovered about the entrance like a pack of jackals. I presented the coroner’s order which Mr. Marchmont had obtained, and which the sergeant read with his back against the wall, to prevent the newspaper men from looking over his shoulder.
 
 ===Chinese===
-待我走近停尸房，事情已经分明：桑代克的某些告诫，绝非无的放矢。那地方由一名警佐看管，他用怀疑的目光望着我走近；还有五六个汉子，一望便知是报记者，像一群豺狗似的在门口打转。我出示了验尸官的手令——那是马奇蒙特先生设法弄来的；警佐背抵着墙读完它，免得被报记者们从肩后偷看。
+待我走近停尸房，事情已经分明：桑代克的某些告诫，绝非无的放矢。那地方由一名警佐看管，他用怀疑的目光望着我走近；还有五六个汉子，一望便知是报社记者，像一群豺狗似的在门口打转。我出示了验尸官的手令——那是马奇蒙特先生设法弄来的；警佐背抵着墙读完它，免得被报社记者们从肩后偷看。
 ===Original===
 My credentials being found satisfactory, the door was unlocked and I entered, accompanied by three enterprising reporters, whom, however, the sergeant summarily ejected and locked out, returning to usher me into the presence and to observe my proceedings with intelligent but highly embarrassing interest.
 

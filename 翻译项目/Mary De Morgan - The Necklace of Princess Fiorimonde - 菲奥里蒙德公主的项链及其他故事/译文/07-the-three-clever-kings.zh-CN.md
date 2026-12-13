@@ -4,7 +4,7 @@
 Old King Roland lay upon his deathbed, and as he had no son to reign after him he sent for his three nephews, Aldovrand, Aldebert, and Alderete, and addressed them as follows:—
 
 ===Chinese===
-老国王罗兰（Roland）躺在临终的病榻上。他身后没有儿子继位，便把三个侄儿召到跟前——阿尔多夫兰德（Aldovrand）、阿尔德贝特（Aldebert）和阿尔德雷特（Alderete）——对他们说道：
+老罗兰国王（King Roland）躺在临终的病榻上。他身后没有儿子继位，便把三个侄儿召到跟前——阿尔多夫兰德（Aldovrand）、阿尔德贝特（Aldebert）和阿尔德雷特（Alderete）——对他们说道：
 
 ===Original===
 “My dear nephews, I feel that my days are now drawing to an end, and one of you will have to be King when I am dead. But there is no pleasure in being King. My people have been difficult to govern and never content with what I did for them, so that my life has been a hard one, and though I have watched you all closely, still I know not, which is most fit to wear the crown; so my wish is that you should each try it in turn. You, Aldovrand, as you are the oldest, shall be King first, and if you reign happily, all well and good; but if you fail, let Aldebert take your place; and if he fail, let him give it up to Alderete, and then you will know which is the best fitted to govern.”
@@ -18,7 +18,7 @@ On this the three young men all thanked their uncle, and each one declared that 
 So now Aldovrand was to be King, and he was crowned, and there were great rejoicings everywhere.
 
 ===Chinese===
-三个年轻人听了，都向伯父道谢，个个表示定当竭尽全力。不久，老国王罗兰驾崩，以极隆重的典礼下了葬。
+三个年轻人听了，都向伯父道谢，个个表示定当竭尽全力。不久，老罗兰国王驾崩，以极隆重的典礼下了葬。
 
 于是轮到阿尔多夫兰德做国王了。他行了加冕礼，举国上下一片欢腾。
 
@@ -64,7 +64,7 @@ But next morning there came the Commander-in-Chief and the Lord High Admiral, as
 “Here, let one of my cousins be King, for I will not bear this longer. It is much more trouble than it is worth, so Aldebert or Alderete may try it and see how they like it, but as for me, I have had enough of it,” and he ran downstairs and out of the palace door, leaving the Prime Minister and the Chancellor and the General and Admiral staring at each other in dismay.
 
 ===Chinese===
-“拿去，叫我哪个堂弟来做国王吧，这差事我再也受不了啦！操心受累，实在不值——阿尔德贝特也好，阿尔德雷特也好，谁来试试尝尝滋味。至于我嘛，可受够了。”说完他奔下楼梯，冲出宫门，撇下首相、宰相和将军、海军大臣，四个人面面相觑，惊惶失色。
+“拿去，叫我哪个堂弟来做国王吧，这差事我再也受不了啦！操心受累，实在不值——阿尔德贝特也好，阿尔德雷特也好，谁来试试尝尝滋味。至于我嘛，可受够了。”说完他奔下楼梯，冲出宫门，撇下首相、宰相和总司令、海军大臣，四个人面面相觑，惊惶失色。
 
 ===Original===
 Aldovrand walked out of the town unnoticed, and turned towards the country, whistling cheerily to himself. When he had gone some way in the fields, he came to a farmhouse, and in a meadow near, the farmer stood talking to his men. Aldovrand went straight up to him, and, touching his hat, asked if he could give him any work.
@@ -326,7 +326,7 @@ He went out of the back door, and ran, and ran, and ran, till he had left the to
 The sweep looked surprised, but said, “Yes, Alderete could go with him if he chose, and as he was now going on to the farmhouses, on the road, to sweep the chimneys, he could begin at once.” So Alderete went with the sweep, carrying some of his brooms for him.
 
 ===Chinese===
-扫烟囱的满脸讶异，可还是说：“行啊，阿尔德雷特愿意的话就跟他走；他这会儿正要沿路去各家农舍扫烟囱，阿尔德雷特马上就能上手。”于是阿尔德雷特跟扫烟囱的走了，还替他扛了几把扫帚。
+扫烟囱的满脸讶异，可还是说，行啊，阿尔德雷特愿意的话就跟他走；他这会儿正要沿路去各家农舍扫烟囱，阿尔德雷特马上就能上手。于是阿尔德雷特跟扫烟囱的走了，还替他扛了几把扫帚。
 
 ===Original===
 After a time the people outside the palace grew quiet, when they heard that the King would not interfere with them further. And when all was again still, the Prime Minister and Chancellor went to seek the King, but he was nowhere to be found in the palace.
@@ -384,7 +384,7 @@ Then the Prime Minister and Chancellor begged him to leave his pots, and come ba
 “Then what can we do?” cried the Prime Minister, “for we don’t know where Alderete has gone.”
 
 ===Chinese===
-“才不呢。去问我那两个堂兄弟吧，他们都比我聪明得多。做国王我实在一窍不通，可锡匠我倒当得满像样，而且我喜欢这行当得多啦。”
+“才不呢。去问我那两个堂兄弟吧，他们都比我聪明得多。做国王我实在一窍不通，可锡匠我倒当得蛮像样，而且我喜欢这行当得多啦。”
 
 “那我们可怎么办呢？”首相嚷道，“阿尔德雷特去了哪儿，我们也不知道哇。”
 

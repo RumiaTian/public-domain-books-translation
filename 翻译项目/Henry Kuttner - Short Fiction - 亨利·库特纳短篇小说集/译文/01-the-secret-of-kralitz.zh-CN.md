@@ -14,8 +14,6 @@ As I proceeded there rose up in my mind the stern face of my father, and in my e
 
 “什么时候？”我曾这样问过父亲。那时他躺在临终的病榻上，强撑着抵御死期的逼近。
 
----
-
 ===Original===
 “When you are able to understand,” he had told me, watching my face intently from beneath his tufted white brows. “Some are told the secret sooner than others. Since the first Baron Kralitz the secret has been handed down—”
 
@@ -30,8 +28,6 @@ He said at last, “You have seen the ruins of the old monastery near the villag
 
 他终于说道：“弗朗茨（Franz），你见过村旁那座古老修道院的废墟。第一代男爵焚毁了它，把修士们尽数屠戮。大修道院长（Abbot）干涉男爵的任性妄为，次数太多了。一个姑娘前来投奔避难，男爵索人，院长却不肯交出。他的耐性终于耗尽——至今人们还在讲着关于他的那些传说。
 
----
-
 ===Original===
 “He slew the Abbot, burned the monastery, and took the girl. Before he died the Abbot cursed his slayer, and cursed his sons for unborn generations. And it is the nature of this curse that is the secret of our house.
 
@@ -45,8 +41,6 @@ As the last word passed my father’s lips he died, his stern face still set in 
 “我不能告诉你这诅咒究竟是什么。在它自行向你显现之前，不要妄图探求。耐心等着，到了适当的时辰，秘密的看守者们自会领你走下阶梯，深入地底的洞穴。到那时，你便会知晓克拉利茨（Kralitz）的秘密。”
 
 最后一个字离开父亲唇边，他便死了，严峻的面容依旧凝固在那些冷硬的线条里。
-
----
 
 ===Original===
 Deep in my memories, I had not noticed our path, but now the dark forms of my guides paused beside a gap in the stone flagging, where a stairway which I had never seen during my wanderings about the castle led into subterranean depths. Down this stairway I was conducted, and presently I came to realize that there was light of a sort—a dim, phosphorescent radiance that came from no recognizable source, and seemed to be less actual light than the accustoming of my eyes to the near-darkness.
@@ -66,8 +60,6 @@ And suddenly the thick fog began to lift. It was swept raggedly away on the brea
 
 蓦地，浓雾开始升腾消散。一阵阴冷的风吹过，将它撕扯得七零八落地卷走。雾气迅速散尽，洞穴幽远的角落显露出来，我默然伫立，被一股巨大的恐惧攫住，而奇怪的是，还伴着同样强烈、无从解释的一阵狂喜。我心中似乎有一部分在问：“这是什么恐怖？”另一部分却在低语：“你认得这个地方！”
 
----
-
 ===Original===
 But I could never have seen it before. If I had realized what lay far beneath the castle I could never have slept at night for the fear that would have obsessed me. For, standing silent with conflicting tides of horror and ecstasy racing through me, I saw the weird inhabitants of the underground world.
 
@@ -82,8 +74,6 @@ Far away at the bottom of the slope I could see the chill gleam of water, a hidd
 
 在坡底极远处，我能望见水面森冷的微光——一片隐秘的、不见天日的大海。有些形体在那里嬉游啼叫，搅动着湖面，幸而距离与半明半暗几乎将它们遮没；那湖究竟多大，我无从揣度。一个扑翼的活物从我头顶掠过、悬停片刻，革质的双翼像帐篷般罩在我头上，双眼燃着火光盯视着我，随即箭一般窜走，消失在幽暗里。
 
----
-
 ===Original===
 And all the while, as I shuddered with fear and loathing, within me was this evil glee—this voice which whispered, “You know this place! You belong here! Is it not good to be home?”
 
@@ -93,8 +83,6 @@ I glanced behind me. The great door had swung silently shut, and escape was impo
 而自始至终，当我因恐惧与憎恶而战栗时，我内心深处却涌动着这邪恶的欢喜——有个声音在低语：“你认得这个地方！你属于这里！回家的感觉，难道不好么？”
 
 我回头瞥了一眼。巨门已无声地阖上，脱身无路了。这时自尊前来援手。我是克拉利茨家的人。克拉利茨家的人，纵然当着魔鬼本人，也断不认一个怕字！
-
----
 
 ===Original===
 I stepped forward and confronted the warders, who were still seated regarding me intently from eyes in which a smoldering fire seemed to burn. Fighting down an insane dread that I might find before me an array of fleshless skeletons, I stepped to the head of the table, where there was a sort of crude throne, and peered closely at the silent figure on my right.
@@ -110,8 +98,6 @@ This nightmare sense of unreality! I seemed to be in a dream, with a hidden part
 
 这梦魇般的不真实感！我仿佛置身梦中，心智深处有个隐秘的部分正从沉睡里缓缓苏醒，带着邪恶的生机，接管了我的官能。桌上陈设着老式的高脚杯和浅盘，那都是数百年不曾用过的旧物。盘中有肉，嵌宝的杯中盛着猩红的酒。一股醉人的、令人无从招架的香气涌入我的鼻端，混杂着同伴们身上的墓穴气味，以及阴湿不见天日之地的霉味。
 
----
-
 ===Original===
 Every white face was turned to me, faces that seemed oddly familiar, although I did not know why. Each face was alike in its bloodred, sensual lips and its expression of gnawing agony, and burning black eyes like the abysmal pits of Tartarus stared at me until I felt the short hairs stir on my neck. But—I was a Kralitz! I stood up and said boldly in archaic German that somehow came familiarly from my lips, “I am Franz, twenty-first Baron Kralitz. What do you want with me?”
 
@@ -125,8 +111,6 @@ The man spoke in the old guttural German. “We greet you, Franz, Baron Kralitz.
 一阵赞许的低语绕着长桌传开。起了一阵骚动。餐桌末端站起一个蓄须的魁伟汉子，脸上一道可怖的伤疤，愈合的白色瘢痕组织把他左半张脸变作一片骇人。那奇异的熟悉感又一次窜遍我全身；我从前见过那张脸，依稀记得是在昏暗的暮色里注视过它。
 
 那汉子用古旧粗砺的德语开口了：“我们迎候你，弗朗茨，克拉利茨男爵。我们迎候你，向你举杯起誓，弗朗茨——我们也向克拉利茨家族举杯起誓！”
-
----
 
 ===Original===
 With that he caught up the goblet before him and held it high. All along the long table the black-swathed ones arose, and each held high his jeweled cup, and pledged me. They drank deeply, savoring the liquor, and I made the bow custom demanded. I said, in words that sprang almost unbidden from my mouth:
@@ -142,8 +126,6 @@ All about me, to the farthermost reaches of the dim cavern, a hush fell, and the
 
 我四周，直到幽暗洞穴的最远尽头，一片寂静降落下来；吼声、嚎叫，还有那些飞物的痴狂窃笑，都听不见了。同伴们满怀期待地向我倾身。我独自伫立在长桌上首，举杯而饮。那酒上头而振奋，带着一丝淡淡的咸腥味。
 
----
-
 ===Original===
 And abruptly I knew why the pain-racked, ruined face of my companion had seemed familiar; I had seen it often among the portraits of my ancestors, the frowning, disfigured visage of the founder of the House of Kralitz that glared down from the gloom of the great hall. In that fierce white light of revelation I knew my companions for what they were; I recognized them, one by one, remembering their canvas counterparts. But there was a change! Like an impalpable veil, the stamp of ineradicable evil lay on the tortured faces of my hosts, strangely altering their features, so that I could not always be sure I recognized them. One pale, sardonic face reminded me of my father, but I could not be sure, so monstrously altered was its expression.
 
@@ -157,8 +139,6 @@ My cup was still held high, and I drained it, for somehow the grim revelation wa
 我是在与我的先祖们共宴——与整个克拉利茨家族！
 
 我的酒杯仍高举着，我将它一饮而尽——这森然的启示，不知怎地并非全然出乎意料。一股奇异的热流窜过我的血脉，我放声大笑，为我心中那邪恶的欢悦。其余人也笑了，那是一种喉音深重的欢畅，如同狼嚎——是受刑者在拉肢架上挤出的惨笑，是地狱里的狂笑！而整座雾霭茫茫的洞穴里，响彻了魔鬼裔族的喧嚣！高逾数丈的巨影随着雷鸣般的狂乐摇撼，飞物们在头顶狡黠地窃笑。骇人的欢潮席卷过浩渺的旷野，直到黑水中那些半隐半现的东西发出撕扯我耳膜的吼声，直到头顶高不可见的穹顶送回轰响的回声。
-
----
 
 ===Original===
 And I laughed with them, laughed insanely, until I dropped exhausted into my seat and watched the scarred man at the other end of the table as he spoke.
@@ -174,8 +154,6 @@ And we fell to, tearing like hungry beasts at the succulent white meat in the je
 
 于是我们大快朵颐，像饿兽一般撕扯着嵌宝浅盘里多汁的白肉。怪物们侍奉着我们；一阵冰凉的触碰落在我臂上，我回过头，只见一个猩红的骇人之物，宛如剥了皮的孩子，正为我斟满酒杯。奇异，奇异而彻头彻尾渎神的盛宴。我们在朦胧的光里呼喊、大笑、进食，四周轰响着邪恶的群魔。克拉利茨城堡（Castle Kralitz）底下有一座地狱，今夜它正大摆狂欢。
 
----
-
 ===Original===
 Presently we sang a fierce drinking-song, swinging the deep cups back and forth in rhythm with our shouted chant. It was an archaic song, but the obsolete words were no handicap, for I mouthed them as though they had been learned at my mother’s knee. And at the thought of my mother a trembling and a weakness ran through me abruptly, but I banished it with a draft of the heady liquor.
 
@@ -189,8 +167,6 @@ Long, long we shouted and sang and caroused there in the great cavern, and after
 许久，许久，我们在那巨穴中呼喊、歌唱、纵酒狂欢；过了一阵，我们一同起身，成群走向一道狭窄的高拱桥，桥横跨湖水森黑的水面。但桥的另一头有什么，我目睹——并且亲手做下——的那些无可名状之事，我断不能说！我知晓了栖居在遥远寒冷的尤戈斯（Yuggoth）上的那些菌类般的非人之物，知晓了在海底之城侍奉不眠的克苏鲁（Cthulhu）的巨石怪形，知晓了瘴疠遍体、蛰居地底的犹格·索托斯（Yog-Sothoth）的信徒们所能享有的奇诡极乐，还知晓了在至外的星系之外，人们以何等难以置信的方式崇拜着伊奥德，本源（Iod, the Source）。我探入了地狱最黑的渊底，又回来了——一路笑着。我与那些黑暗看守者其余诸人融为一体，同他们一道沉入恐怖的纵狂欢宴，直到那疤面汉子再度向我们开口。
 
 “我们的时辰不多了，”他说，那张带疤蓄须的白脸在微光里宛如一尊石像鬼。“我们很快便要离去了。但你是真正的克拉利茨，弗朗茨，我们还会再见，还会再宴，还会纵欢——比你以为的更久。最后一杯，起誓！”
-
----
 
 ===Original===
 I gave it to him. “To the House of Kralitz! May it never fall!”
@@ -206,8 +182,6 @@ Then a strange lassitude fell upon me. With the others I turned my back on the c
 
 随后一阵奇异的倦怠袭上我身。我随众人转过身，背对那洞穴和其中腾跃、吼叫、爬行的一切，穿过雕凿的石门走了上去。我们鱼贯登上阶梯，向上，再向上，无休无止，直到终于从石板的豁口钻出，又以一支黢黑而沉默的队伍，穿行在那些漫无尽头的长廊之间。四周渐渐变得出奇地眼熟，蓦然间我认出来了。
 
----
-
 ===Original===
 We were in the great burial vaults below the castle, where the Barons Kralitz were ceremoniously entombed. Each Baron had been placed in his stone casket in his separate chamber, and each chamber lay, like beads on a necklace, adjacent to the next, so that we proceeded from the farthermost tombs of the early Barons Kralitz toward the unoccupied vaults. By immemorial custom, each tomb lay bare, an empty mausoleum, until the time had come for its use, when the great stone coffin, with the memorial inscription carved upon it, would be carried to its place. It was fitting, indeed, for the secret of Kralitz to be hidden here.
 
@@ -216,13 +190,12 @@ Abruptly I realized that I was alone, save for the bearded man with the disfigur
 I nodded, for I had already recognized my companions for what they were. I knew that each Baron Kralitz had been laid in his tomb, only to arise as a monstrous thing neither dead nor alive, to descend into the cavern below and take part in the evil saturnalia. I realized, too, that with the approach of dawn they had returned to their stone coffins, to lie in a deathlike trance until the setting sun should bring brief liberation. My own occult studies had enabled me to recognize these dreadful manifestations.
 
 ===Chinese===
-我们正在城堡底下巨大的地下墓室里，历代理克拉利茨男爵都庄严地安葬于此。每一位男爵的石棺各置一室，各室又如项链上的珠子般彼此相邻，因此我们一路走来，是从最早几代克拉利茨男爵最幽深的墓室，走向尚未启用的一列墓室。依照亘古的习俗，每座墓都空置着，只余一座空茔，直到启用之期将至，那口镌刻着铭文的巨大石棺，才会被抬到它的位置上。的确，把克拉利茨的秘密藏在此处，再合适不过。
+
+我们正在城堡底下巨大的地下墓室里，历代克拉利茨男爵都庄严地安葬于此。每一位男爵的石棺各置一室，各室又如项链上的珠子般彼此相邻，因此我们一路走来，是从最早几代克拉利茨男爵最幽深的墓室，走向尚未启用的一列墓室。依照亘古的习俗，每座墓都空置着，只余一座空茔，直到启用之期将至，那口镌刻着铭文的巨大石棺，才会被抬到它的位置上。的确，把克拉利茨的秘密藏在此处，再合适不过。
 
 蓦地我发觉自己已孑然一人，只有那带疤的蓄须汉子还随在身侧。其余的人都不见了，而我沉浸于思绪，竟未察觉。同伴伸出黑衣裹着的手臂，拦住我的去路，我疑问地转向他。他用他那洪亮的嗓音说道：“我得离开你了。我必须回到我自己的位置上去。”说着，他指向我们来时的那条路。
 
 我点了点头，因为我早已看清同伴们的真身。我知道每一位克拉利茨男爵入葬之后，都会作为一件不生不死的怪物复起，降入地底的洞穴，加入那邪恶的纵狂欢宴。我也明白，随着黎明逼近，他们已各自归返石棺，躺入死一般的昏沉，直到日落西沉，带来短暂的解脱。我自己的秘术研究，早使我能够辨认这些骇人的显形。
-
----
 
 ===Original===
 I bowed to my companion and would have proceeded on my way to the upper parts of the castle, but he barred my path. He shook his head slowly, his scar hideous in the phosphorescent gloom.

@@ -398,7 +398,7 @@ Michael raised the glass and looked at them through it, and then he almost shout
 
 王子谢过巫师，接过玻璃，道了声“再会”，便离开那间亮得出奇的屋子，走下黑楼梯，重新站到外面山上。头顶上一方黑黢黢的天空，缀满了亮晶晶的星。
 
-迈克尔举起玻璃，隔着它望群星，险些惊呼出声——星星们看去奇妙极了，像一颗颗各色的宝石：绿的，蓝的，黄的，粉的。南边有一颗深红的，红得像一朵燃烧的血红玫瑰，迈克尔知道，那正是他必须跟随的星。
+迈克尔举起玻璃，隔着它望群星，险些惊呼出声——星星们看去奇妙极了，像一颗颗各色的宝石：绿的，蓝的，黄的，粉的。南边有一颗深红的，红得深沉发亮，像一朵血红的玫瑰，迈克尔知道，那正是他必须跟随的星。
 
 ===Original===
 Then he looked back towards his father’s palace. “Farewell,” he said; “some day I will return, and bring with me my Princess Joan.” So he set off, and journeyed and journeyed, till he had reached towns and villages which he had never seen before. All that night he travelled while the stars shone, and he could see the rosy star to follow. But when the stars grew pale, and the sun rose, and people began to wake up and turn to their work, he lay down under a tree and slept soundly. When he woke the day was almost done, and the sun was sinking. So he went to a little town near and bought food, and rested till again the stars shone in the sky. Then he rose and went on all night, still following the crimson star. So passed many days and nights, and he journeyed through strange lands, and his heart sank when he thought, “So may I wander all round the world, and come no nearer to the star, or to the castle where they keep the heart of my poor Joan.”
@@ -406,7 +406,7 @@ Then he looked back towards his father’s palace. “Farewell,” he said; “s
 At last he came to the seashore, and in front of him lay a great cold sea, and beyond it he saw no sign of land. But the star shone right over it, and he knew that he must cross, if he still would follow it. It was in the evening, the sun had set, but some fishermen still remained on the beach, resting beside their boats. Michael went up to them, and taking some money from his pocket, asked for how much they would sell him one of their boats.
 
 ===Chinese===
-他回头望了望父亲的宫殿。“别了，”他说，“总有一天我要回来，带着我的琼公主一起回来。”于是他动身了，走啊走啊，走到一个个从未见过的城镇和村庄。星光照着，他就赶路，望得见那颗玫瑰色的星在前面引着。星星淡了，太阳升起来，人们醒来开始干活了，他便在树下一躺，酣睡一场。醒来时天色将尽，日头西沉，他便到附近小镇上买了吃食，歇到星星重新上天，再起身走一整夜，仍旧跟着那颗深红的星。这样过了许多天许多夜，他走过一片片陌生的地方。他心往下沉，暗想：“没准儿我就这样绕着世界流浪，却离那颗星越来越远，离那座关着我可怜的琼的心的城堡，也越来越远。”
+他回头望了望父亲的宫殿。“别了，”他说，“总有一天我要回来，带着我的琼公主一起回来。”于是他动身了，走啊走啊，走到一个个从未见过的城镇和村庄。星光照着，他就赶路，望得见那颗玫瑰色的星在前面引着。星星淡了，太阳升起来，人们醒来开始干活了，他便在树下一躺，酣睡一场。醒来时天色将尽，日头西沉，他便到附近小镇上买了吃食，歇到星星重新上天，再起身走一整夜，仍旧跟着那颗深红的星。这样过了许多天许多夜，他走过一片片陌生的地方。他心往下沉，暗想：“没准儿我就这样绕着世界流浪，却离那颗星一点也没更近，离那座关着我可怜的琼的心的城堡，也一点没更近。”
 
 末了，他来到海边。面前横着一片浩大冰冷的海，海那边看不见一丝陆地的影子。可那颗星正悬在海的上空，他知道，只要还想跟着它，就得渡过去。那时正是傍晚，太阳落了，海滩上还留着几个渔夫，在船边歇息。迈克尔走上前去，从口袋里掏出些钱，问他们肯要多少钱，卖他一条船。
 
@@ -424,7 +424,7 @@ At this the men looked surprised, and one of them said, “Why do you wish to bu
 Michael steered his boat to shore, and stepped from it, and looked about for some way by which he could cross the moat, and try for entrance to the castle. Then he saw a little hut near, and beside it lay an old man apparently fast asleep. He was small and dark, and his face was gray and wrinkled as a monkey’s, and he had no hair on his head. Close beside him coiled up was a large snake, also asleep. Michael stood watching them both, afraid to wake them, when, without a word, the gray man raised his head, and opening a pair of dull, gray eyes, fixed them on him. Still he did not speak, and at last the Prince, growing impatient, went up to him and said, “Friend, I beg you to tell me how I am to enter the castle; or if you have the key, to give it to me.”
 
 ===Chinese===
-迈克尔把船掌到岸边，跨下来，四下张望，想找条道过那道壕沟，进城堡里试试。他看见近旁有一间小茅屋，屋边躺着一个老人，看样子睡得正酣。老人生得又矮又黑，一张灰脸皱巴巴的，像猴子的一样，头上没有一根头发。紧挨着他，盘着一条大蛇，也睡着。迈克尔站在一旁望着这一人一蛇，不敢惊动。忽然，那灰色的人一言不发地抬起头来，睁开一双昏沉沉的灰眼睛，直勾勾盯住了他。他仍旧不说话。王子等得急了，末了走上前去，说：“朋友，求您告诉我，怎样才能进那座城堡；您若是有钥匙，就把它给我吧。”
+迈克尔把船掌到岸边，跨下来，四下张望，想找条道过那道壕沟，进城堡里试试。他看见近旁有一间小茅屋，屋边躺着一个老人，看样子睡得正酣。老人生得又矮又黑，一张灰脸皱巴巴的，像猴子的一样，头上没有一根头发。紧挨着他，盘着一条大蛇，也睡着。迈克尔站在一旁望着这一人一蛇，不敢惊动。忽然，那灰衣老人一言不发地抬起头来，睁开一双昏沉沉的灰眼睛，直勾勾盯住了他。他仍旧不说话。王子等得急了，末了走上前去，说：“朋友，求您告诉我，怎样才能进那座城堡；您若是有钥匙，就把它给我吧。”
 
 ===Original===
 On this the old man answered, “I have the key, and no one can enter without my leave. What will you give me for it?”

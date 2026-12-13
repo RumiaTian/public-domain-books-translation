@@ -68,13 +68,14 @@ Cope felt the prick. “Well, we are bidden,” he said; “and we come. Too man
 “Hardly,” he replied. And he felt that this one word sufficed.
 
 ===Chinese===
+
 「你倒真有一副兴致勃勃、自得其乐的好本事，」她说。「大多数男人都同你一个样。尤其是年轻的。他们被逗乐了，被取悦了，被款待得开开心心——也就到此为止了。」
 
 科普觉出了那根刺。「唉，人家相邀，」他说，「我们就来了。我们中间太多的人拿不出多少回报，只有感激和善意。对菲利普斯太太（Mrs. Phillips）这样的好意，除了怀着感激多多领受，还有什么更好的领情方式呢？」（拘板得像习字帖上的套话；这一点他自己心里有数。）
 
 「你近来领受得可不多，」她回敬道，一面试着一支新画笔的笔锋。她开口时，心里正想着那些本可以过得充实、如今却空落落的夜晚。
 
-「是不多，」他答道。他觉得这一个字便尽够了。
+「是不多，」他答道。他觉得这几个字便尽够了。
 
 ===Original===
 “Well, the coast will be clear after the twentieth of April.”

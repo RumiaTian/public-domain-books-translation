@@ -89,8 +89,6 @@ The Oldest Member nodded gravely.
 
 ===Chinese===
 “是啊，”智者说，“看来你把事实记得分毫不差。我这就讲的，是那故事的一篇续集，情形如下：”
-
----
 ===Original===
 You say (began the Oldest Member) that all ended happily. That was Bradbury Fisher’s opinion, too. It seemed to Bradbury in the days that followed Vosper’s taking of office as though Providence, recognizing his sterling merits, had gone out of its way to smooth the path of life for him. The weather was fine; his handicap, after remaining stationary for many years, had begun to decrease; and his old friend Rupert Worple had just come out of Sing-Sing, where he had been taking a postgraduate course, and was paying him a pleasant visit at his house in Goldenville, Long Island.
 
@@ -330,8 +328,6 @@ And with a silent handclasp the two friends parted.
 
 ===Chinese===
 两位朋友默默一握，就此别过。
-
----
 ===Original===
 With the going of Rupert Worple a grey cloud seemed to settle upon the glowing radiance of Bradbury Fisher’s life. Mrs. Lora Smith Maplebury duly arrived; and, having given a series of penetrating sniffs as he greeted her in the entrance-hall, dug herself in and settled down to what looked like the visit of a lifetime. And then, just as Bradbury’s cup seemed to be full to overflowing, Mrs. Fisher drew him aside one evening.
 
@@ -457,13 +453,11 @@ Bradbury Fisher breathed tensely.
 
 ===Chinese===
 “哦，那些蠢男人，你早就不稀罕跟他们打了。就咱俩一块儿打，那才叫好呢。”
-
----
 ===Original===
 It has always seemed to me a strange and unaccountable thing that nowadays, when gloom is at such a premium in the world’s literature and all around us stern young pessimists are bringing home the bacon with their studies in the greyly grim, no writer has thought of turning his pen to a realistic portrayal of the golfing wife. No subject could be more poignant, and yet it has been completely neglected. One can only suppose that even modern novelists feel that the line should be drawn somewhere.
 
 ===Chinese===
-在我看来始终是桩奇怪而不可解的事：当今之世，阴郁在世界文坛上如此抢手，我们身边板着脸的年轻悲观主义者们正靠一篇篇灰暗阴森的研究大把地把咸肉挣回家，却始终没有一位作家想到挥笔如实描摹“爱打高尔夫的太太”。没有哪个题材比这更锥心，可它偏偏被冷落得一干二净。只能这样猜想：就连现代小说家也觉得，笔墨总得在某处划下界限。
+在我看来始终是桩奇怪而不可解的事：当今之世，阴郁在世界文坛上如此抢手，我们身边板着脸的年轻悲观主义者们正靠一篇篇灰暗阴森的研究大把地名利双收，却始终没有一位作家想到挥笔如实描摹“爱打高尔夫的太太”。没有哪个题材比这更锥心，可它偏偏被冷落得一干二净。只能这样猜想：就连现代小说家也觉得，笔墨总得在某处划下界限。
 
 ===Original===
 Bradbury Fisher’s emotions, as he stood by the first tee watching his wife prepare to drive off, were far beyond my poor powers to describe. Compared with him at that moment, the hero of a novel of the Middle West would have seemed almost offensively chirpy. This was the woman he loved, and she was behaving in a manner that made the iron sink deep into his soul.
@@ -578,8 +572,6 @@ The sun was sinking as they came at last to journey’s end.
 
 ===Chinese===
 “明天下午咱们再打，”他太太说。
-
----
 ===Original===
 Bradbury Fisher was a man of steel. He endured for a week. But on the last day of the week Mrs. Fisher insisted on taking as a companion on the round Alfred, her pet Airedale. In vain Bradbury spoke of the Green Committee and their prejudice against dogs on the links. Mrs. Fisher﻿—and Bradbury, as he heard the ghastly words, glanced involuntarily up at the summer sky, as if preparing to dodge lightening bolt which could scarcely fail to punish such blasphemy﻿—said that the Green Committee were a lot of silly, fussy old men, and she had no patience with them.
 
@@ -614,7 +606,7 @@ Mrs. Fisher came panting up, full of concern.
 Bradbury Fisher uttered a low, bleating sound. The water had had the worst effect on the animal. Even when dry, Alfred was always a dog of powerful scent. Wet, he had become definitely one of the six best smellers. His aroma had what the advertisement-writers call “strong memory-value.”
 
 ===Chinese===
-布拉德伯里·费希尔发出一声低低的、羊咩般的声音。泡了水，对这只畜生产生了最恶劣的影响。阿尔弗雷德就算干着的时候，也一直是一身浓烈气味的狗；湿了之后，它更是笃定跻身全国六大嗅觉名犬之列。它那身“芬芳”，具有广告文案写手所谓的“强烈记忆价值”。
+布拉德伯里·费希尔发出一声低低的、羊咩般的声音。泡了水，对这只畜生产生了最恶劣的影响。阿尔弗雷德就算干着的时候，也一直是一身浓烈气味的狗；湿了之后，它更是笃定跻身“六大畅臭榜”（best smellers）之列。它那身“芬芳”，具有广告文案写手所谓的“强烈记忆价值”。
 
 ===Original===
 “Carry him? To the car, do you mean?”
@@ -639,8 +631,6 @@ For a long instant Bradbury hesitated. The words “Is zat so?” trembled on hi
 
 ===Chinese===
 “好吧，”他说，连咽了两口唾沫。
-
----
 ===Original===
 That night, in his du Barri bedroom, Bradbury Fisher lay sleepless far into the dawn. A crisis, he realized, had come in his domestic affairs. Things, he saw clearly, could not go on like this. It was not merely the awful spiritual agony of playing these daily rounds of golf with his wife that was so hard to endure. The real trouble was that the spectacle of her on the links was destroying his ideals, sapping away that love and respect which should have been as imperishable as steel.
 
@@ -994,8 +984,6 @@ Once again Bradbury felt vaguely uneasy. There was nothing in the actual dialogu
 
 ===Chinese===
 “哈！”门关上后，梅普尔伯里太太说。
-
----
 ===Original===
 Such, then, was the position of affairs in the Fisher home. And now that I have arrived thus far in my story and have shown you this man systematically deceiving the woman he had vowed﻿—at one of the most exclusive altars in New York﻿—to love and cherish, you﻿—if you are the sort of husband I hope you are﻿—must be saying to yourself: “But what of Bradbury Fisher’s conscience?” Remorse, you feel, must long since have begun to gnaw at his vitals; and the thought suggests itself to you that surely by this time the pangs of self-reproach must have interfered seriously with his short game, even if not as yet sufficiently severe to affect his driving off the tee.
 
@@ -1277,8 +1265,6 @@ He leaped from his chair and returned to the boudoir, carrying the paper.
 
 ===Chinese===
 “是啊。”布拉德伯里·费希尔说。
-
----
 ===Original===
 Of all the tainted millionaires who, after years of plundering the widow and the orphan, have devoted the evening of their life to the game of golf, few can ever have been so boisterously exhilarated as was Bradbury Fisher when, two nights later, he returned to his home. His dreams had all come true. He had won his way to the foot of the rainbow. In other words, he was the possessor of a small pewter cup, value three dollars, which he had won by beating a spavined old gentleman with one eye in the final match of the competition for the sixth sixteen at the Squashy Hollow Golf Club Invitation Tournament.
 
@@ -1800,8 +1786,6 @@ But Bradbury Fisher had left the room.
 
 ===Chinese===
 可布拉德伯里·费希尔早已出了房门。
-
----
 ===Original===
 “You rang, sir?” said Vosper, entering the Byzantine smoking-room some few minutes later.
 

@@ -97,9 +97,12 @@ The youth hastened to get into action. Cope went on with his letter to “Arthur
 > “It was an afternoon in Lesbos﻿—with Sappho and her band of appreciative maidens. Phaon, a poor lad of nineteen, swept some pamphlets and paper-cutters off the center-table, and we all plunged into the ocean of Oolong﻿—the best thing we do on this island.﻿ ﻿…”
 
 ===Chinese===
+
 「他这人多可亲、多逗趣啊！」菲利普斯太太满怀热诚地叹道，仰面向后面的姑娘们递了个眼色。她们得体地微微一笑，仿佛正在心里默默估量这句恭维的诚意。然而其中一位——霍滕丝——把她那两道黑眉拧了起来，若不是她们共同的女恩主递来一瞥，她几乎要出言怨怼了。
 
-「这会儿，来一点茶怎么样？」菲利普斯太太突然问道。「罗迪（Roddy）」——对那个二年级生说——「你帮着把那张桌子清一清。……」那小伙子连忙行动起来。科普则继续写他给「阿瑟」的信：
+「这会儿，来一点茶怎么样？」菲利普斯太太突然问道。「罗迪（Roddy）」——对那个二年级生说——「你帮着把那张桌子清一清。……」
+
+那小伙子连忙行动起来。科普则继续写他给「阿瑟」的信：
 
 > 「那是莱斯博斯（Lesbos）岛上的一个午后——萨福（Sappho）和她那一班善于鉴赏的少女们环侍左右。法翁（Phaon），一个十九岁的穷小子，把茶几上的几本小册子和裁纸刀一扫而开，于是我们全体一头扎进乌龙茶的汪洋——这是我们在这座岛上干得最出色的一件事。……」
 

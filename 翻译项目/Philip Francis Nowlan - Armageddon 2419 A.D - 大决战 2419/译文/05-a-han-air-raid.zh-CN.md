@@ -136,7 +136,7 @@ It couldn’t have been long, however, for the rays had not ploughed more than t
 
 我们知道，就在这短短片刻，多少同伴必定已在我们眼前被扫成绝对的虚无。这一切把我们吓瘫了，身心俱不能动，也不知僵了多久。
 
-不过想来不会太久，因为等我重新控制住自己、用力摇晃威尔玛使她清醒过来时，那些射线在谷中犁出的二十英尺宽的沟还不满三十条左右。
+不过想来不会太久，因为等我重新控制住自己、用力摇晃威尔玛使她清醒过来时，那些射线在谷中犁出的二十英尺宽的沟至多也不过三十来条。
 
 ===Original===
 “How far will this rocket-gun shoot, Wilma?” I demanded, drawing my pistol.

@@ -146,17 +146,18 @@ Kit hung her head.
 “Well, ef you have to, I’d ruther see you daid any day. Oh, Kit, my little gal, don’t do it, don’t do it. Don’t you go down lak yo’ brothah Joe. Joe’s gone.”
 
 ===Chinese===
-基蒂揣着一路欢天喜地飞回家，要把自己的大好前程告诉母亲。她闯进屋子就嚷：“哦，妈，妈，哈蒂小姐说我能登台演戏呢。这不是天大的好事吗？”
+
+基特揣着一路欢天喜地飞回家，要把自己的大好前程告诉母亲。她闯进屋子就嚷：“哦，妈，妈，哈蒂小姐说我能登台演戏呢。这不是天大的好事吗？”
 
 母亲的回应却没有她指望的那份热乎。
 
 “我不知道这有什么好的。照我看，那些戏子里头的人成不了什么气候。那些姑娘家那样抛头露面，我看真是糟透了。你也要穿成那天晚上咱们看见的那副打扮吗？”
 
-基蒂低下了头。
+基特低下了头。
 
 “恐怕免不了。”
 
-“唉，要是免不了，那我宁愿哪天看见你死了拉倒。哦，基蒂，我的小闺女，别去，别去。你可不能跟着你哥哥乔那条道往下滑。乔已经完了。”
+“唉，要是免不了，那我宁愿哪天看见你死了拉倒。哦，基特，我的小闺女，别去，别去。你可不能跟着你哥哥乔那条道往下滑。乔已经完了。”
 
 ===Original===
 “Why, ma, you don’t understand. Joe’s somebody now. You ought to’ve heard how Miss Hattie talked about him. She said he’s been her friend for a long while.”
@@ -172,13 +173,14 @@ Kit hung her head.
 “I do’ want no sich help. I’d ruther starve.”
 
 ===Chinese===
+
 “哎呀，妈，您不明白。乔如今是有身份的人了。您真该听听哈蒂小姐怎么夸他。她说他做她的朋友都好久了。”
 
-“她的朋友，哼，他自己的仇人。你可别学那个女人的样，基蒂。她毁了乔，这会儿又盯上你了。”
+“她的朋友，哼，他自己的仇人。你可别学那个女人的样，基特。她毁了乔，这会儿又盯上你了。”
 
 “可如今这地方的人，个个都觉得唱戏的是体面人。”
 
-“兴许是我老脑筋，可一个女人家像那些姑娘那样亮出自己，我就没法信她的贵妇体统。哦，基蒂，别去。你还没看够吗？你吃的亏还不够教你离这班人远点儿？他们一心只想把你拖下水，等你叫人拖进泥里，再笑话你。”
+“兴许是我老脑筋，可一个女人家像那些姑娘那样亮出自己，我就没法信她的贵妇体统。哦，基特，别去。你还没看够吗？你吃的亏还不够教你离这班人远点儿？他们一心只想把你拖下水，等你叫人拖进泥里，再笑话你。”
 
 “您可不能这么想，妈。我做这个是为了帮您。”
 
@@ -194,9 +196,10 @@ The mother looked up to see just what effect her plea would have on her daughter
 “You want me to ma’y him an’ desert yo’ po’ pa?”
 
 ===Chinese===
-基蒂没回嘴，可那副神气寸步不让。
 
-“基蒂，”母亲接着说，“有件事我从没告诉过你，现在要说了。咱们没搬来这儿之前，吉布森先生（Mr. Gibson）常到琼斯太太家来看我，他跟我提说过好些事。”她迟疑了一下。“他说，我跟我那可怜的丈夫压根儿算不得夫妻；判了大牢就跟离了婚是一回事；万一贝里能活着出来，咱们还得重新办一回婚事。这我倒不介意，基蒂。可他又说，照贝里那个年纪，活着出来的指望不大；这么着，我就得孤零零一个人熬着这些年头，等老了，身边连个照应的人都没有。他要我嫁给他，基蒂。基蒂，我爱你爹；他是我唯一的人。可乔已经完了，你要是也走了，当着上帝我起誓，我就答应汤姆·吉布森。”
+基特没回嘴，可那副神气寸步不让。
+
+“基特，”母亲接着说，“有件事我从没告诉过你，现在要说了。咱们没搬来这儿之前，吉布森先生（Mr. Gibson）常到琼斯太太家来看我，他跟我提说过好些事。”她迟疑了一下。“他说，我跟我那可怜的丈夫压根儿算不得夫妻；判了大牢就跟离了婚是一回事；万一贝里能活着出来，咱们还得重新办一回婚事。这我倒不介意，基特。可他又说，照贝里那个年纪，活着出来的指望不大；这么着，我就得孤零零一个人熬着这些年头，等老了，身边连个照应的人都没有。他要我嫁给他，基特。基特，我爱你爹；他是我唯一的人。可乔已经完了，你要是也走了，当着上帝我起誓，我就答应汤姆·吉布森。”
 
 母亲抬起眼，要看她这一番恳求在女儿身上究竟起了什么效用。她盼着自己说的话能达到目的。可姑娘正对着镜子系领带，这时转过身来，满脸放光。“哎呀，那敢情好。他是那么好的一个人，跑马场上的人差不多回回都有钱。妈，您干嘛不嫁给他呢？那样我就放心您有个着落了，剧团出城巡演的时候，您也不至于一个人冷清。”
 
@@ -210,11 +213,12 @@ Her mother dropped her head in her hands. “All right,” she said, “I’ll d
 Kit stood looking after her, fear and grief in her eyes. “Poor ma,” she said, “an’ poor pa. But I know, an’ I know it’s for the best.”
 
 ===Chinese===
+
 “我看他说得在理，妈。咱们怕是再也见不着爹了，您总得有个打算。如今您得为您自己活了。”
 
 母亲把头埋进手里。“好吧，”她说，“我依你；我嫁他。反正一双儿女走的道，我也跟着走吧。可怜的贝里，可怜的贝里。万一你真有出来的一天，上帝啊，求你给他担受的力气，去受他撞见的那一切吧。”汉密尔顿太太站起身，摇摇晃晃出了屋子，仿佛她料想中的那个晚年，已经提前落到了她身上。
 
-基蒂站在原地望着她的背影，眼里又是害怕又是伤心。“可怜的妈，”她说，“还有可怜的爸。可我心里有数，我知道这样是最好的。”
+基特站在原地望着她的背影，眼里又是害怕又是伤心。“可怜的妈，”她说，“还有可怜的爸。可我心里有数，我知道这样是最好的。”
 
 ===Original===
 On the next morning she was up early and practising hard for her interview with the managing star of “Martin’s Blackbirds.”
@@ -262,13 +266,14 @@ He disappeared behind a screen, whence he emerged arrayed, or only half arrayed,
 “Now, now,” he would shout, “the left foot on that beat. Bah, bah, stop! You walk like a lot of tin soldiers. Are your joints rusty? Do you want oil? Look here, Taylor, if I didn’t know you, I’d take you for a truck. Pick up your feet, open your mouths, and move, move, move! Oh!” and he would drop his head in despair. “And to think that I’ve got to do something with these things in two weeks—two weeks!” Then he would turn to them again with a sudden reaccession of eagerness. “Now, at it again, at it again! Hold that note, hold it! Now whirl, and on the left foot. Stop that music, stop it! Miss Coster, you’ll learn that step in about a thousand years, and I’ve got nine hundred and ninety-nine years and fifty weeks less time than that to spare. Come here and try that step with me. Don’t be afraid to move. Step like a chicken on a hot griddle!” And some blushing girl would come forward and go through the step alone before all the rest.
 
 ===Chinese===
+
 “哟，别一口把人家脑袋咬下来。这是我一个妹子，想来谋个位置。”哈蒂说。全团只有她敢惹马丁。
 
 “哼。叫她等着。这会儿我没工夫听谁唱。头一场合唱的都给我站好队，趁我换排练衫的工夫。”
 
 他消失在一架屏风后头，再出来时穿上了——或者说只穿了一半——一件厚实的吸汗衫和一条薄毛裤。跟着活儿就开工了。这人不知疲倦，像精力的化身。台上每个角落他同时都在：领着合唱队，示范舞步，把哪个笨手笨脚的姑娘拧出个形来，吼叫，比划，骂琴师。
 
-“喂，喂！”他会吼，“左脚踩那个拍子。呸，呸，停！你们走得像一排锡兵。关节生锈了？要上油吗？听着，泰勒，要不是认得你，我还当你是辆卡车。抬起草脚，张开嘴，动起来，动起来，动起来！哦！”说到绝望处，他一垂脑袋。“想想吧，两个星期，我得拿这些东西排出个名堂来——两个星期！”转脸他又劲头猛地窜上来，冲着众人：“来，再来一遍，再来一遍！那个音拖住，拖住！转，左脚！音乐停下，停！科斯特小姐，你这个舞步得学上一千年，可我只剩九百九十九年零五十个星期不到的工夫。过来，跟我走一遍这个步子。别怕动。迈步要像烫铁板上的小鸡！”于是总有个红着脸的姑娘走到前头，当着全队的面一个人走完那个舞步。
+“喂，喂！”他会吼，“左脚踩那个拍子。呸，呸，停！你们走得像一排锡兵。关节生锈了？要上油吗？听着，泰勒，要不是认得你，我还当你是辆卡车。抬起脚来，张开嘴，动起来，动起来，动起来！哦！”说到绝望处，他一垂脑袋。“想想吧，两个星期，我得拿这些东西排出个名堂来——两个星期！”转脸他又劲头猛地窜上来，冲着众人：“来，再来一遍，再来一遍！那个音拖住，拖住！转，左脚！音乐停下，停！科斯特小姐，你这个舞步得学上一千年，可我只剩九百九十九年零五十个星期不到的工夫。过来，跟我走一遍这个步子。别怕动。迈步要像烫铁板上的小鸡！”于是总有个红着脸的姑娘走到前头，当着全队的面一个人走完那个舞步。
 
 ===Original===
 Kitty contemplated the scene with a mind equally divided between fear and anger. What should she do if he should so speak to her? Like the others, no doubt, smile sheepishly and obey him. But she did not like to believe it. She felt that the independence which she had known from babyhood would assert itself, and that she would talk back to him, even as Hattie Sterling did. She felt scared and discouraged, but every now and then her friend smiled encouragingly upon her across the ranks of moving singers.

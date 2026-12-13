@@ -202,7 +202,7 @@ It wasn’t long till half the dancers crowded around admiring, clapping their h
 
 他起手跳得又端庄又俊逸。进退往返，侧步转身；交叉换位，再往前去；一手叉腰，棍子自在地转着花；侧步向前；再交叉换位；向舞伴一鞠躬，然后鞋跟把地板敲得山响。
 
-没多会儿，一半的舞客就围拢过来喝彩，拍手的拍手，叫好的叫好。老国王激动得放下风笛，抄起提琴，从宝座上下来，站到达比对面对面，拉起一支比先前更妙的曲子。
+没多会儿，一半的舞客就围拢过来喝彩，拍手的拍手，叫好的叫好。老国王激动得放下风笛，抄起提琴，从宝座上下来，站到达比对面，拉起一支比先前更妙的曲子。
 
 ===Original===
 The dancing lasted a whole hour, no one speaking a word except to cry out, “Foot it, ye divil!” “Aisy now, he’s threading on flowers!” “Hooroo! Hooroo! Hooray!” Then the King stopped and said:
@@ -246,7 +246,7 @@ If it weren’t for Maureen McGibney, Darby would be in Sleive-na-mon at this ho
 
 “你说到我心坎里了！”达比呻吟道，“我的心就为看不上布丽奇特和孩子们一眼，快要裂成两半了。可咒我哪天瞎了眼，把一颗心拴在一头脏兮兮、忘恩负义、没良心的牛身上！”
 
-“你的心事我明白得很，”莫琳说，“为了能跟鲍勃·布罗德里克（Bob Broderick）说上三句话，我拿整个世界换都情愿——你告诉过我，他因为伤心，到今天也没再跟哪个姑娘好过。可那是万万不能了，”她说，“因为我得在这儿一直待到审判日，到时候还得去———”她说着哭起来，“可你要是出去了，兴许肯替我捎句话给鲍勃？”她说。
+“你的心事我明白得很，”莫琳说，“为了能跟鲍勃·布罗德里克（Bob Broderick）说上三句话，我拿整个世界换都情愿——你告诉过我，他因为伤心，到今天也没再跟哪个姑娘好过。可那是万万不能了，”她说，“因为我得在这儿一直待到审判日，到时候还得去——”她说着哭起来，“可你要是出去了，兴许肯替我捎句话给鲍勃？”她说。
 
 ===Original===
 “It’s aisy to talk about going out, but how can it be done?” asked Darby.

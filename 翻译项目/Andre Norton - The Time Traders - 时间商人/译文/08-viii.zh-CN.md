@@ -1,4 +1,4 @@
-## VIII
+## VIII / 第八章
 
 ===Original===
 "… and that is about all." Ten days later Ashe, a dressing on his leg and a few of the pain lines smoothed from his face, sat on a bunk in the arctic time post nursing a mug of coffee in his hands and smiling, a little crookedly, at Nelson Millaird.

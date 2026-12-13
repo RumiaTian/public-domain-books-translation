@@ -1,4 +1,4 @@
-## XII “Jumble” / XII 「杂拌儿」
+## XII “Jumble” / 十二 「杂拌儿」
 
 ===Original===
 William’s father carefully placed the bow and arrow at the back of the library cupboard, then closed the cupboard door and locked it in grim silence. William’s eyes, large, reproachful, and gloomy, followed every movement.
@@ -317,7 +317,7 @@ They sat, listening intently. There was a dull grating sound as of the scratchin
 
 「那是什么声音？」埃塞尔说，「听！」
 
-他们坐着，凝神细听。有一种沉闷的刮擦声，像木头在磨牙。
+他们坐着，凝神细听。有一种沉闷的刮擦声，像在抓挠木头。
 
 「在楼上。」罗伯特带着夏洛克·福尔摩斯的派头说。
 
@@ -407,7 +407,7 @@ During the next twenty minutes they taught him to sit up and almost taught him �
 
 「再来一次。」他说，「别那么往后仰。来！给我。来，来，老伙计！对啦！现在待住！待住！好狗！还有吗？咱们再让它来一回。」
 
-接下来的二十分钟里，他们教会了它坐直，还差点教会了它「信赖」和「一命呜呼」。杂拌儿身上自有一股魅力。连罗伯特都感觉到了。这时埃塞尔的声音从楼梯上传了上来。
+接下来的二十分钟里，他们教会了它坐直，还差点教会了它「赊账」和「付清」。杂拌儿身上自有一股魅力。连罗伯特都感觉到了。这时埃塞尔的声音从楼梯上传了上来。
 
 ===Original===
 “Robert! Sydney Bellew’s come for you.”

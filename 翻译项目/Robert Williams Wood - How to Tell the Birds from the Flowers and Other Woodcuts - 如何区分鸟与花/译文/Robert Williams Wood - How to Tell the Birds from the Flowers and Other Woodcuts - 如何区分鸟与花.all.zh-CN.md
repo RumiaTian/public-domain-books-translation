@@ -93,7 +93,7 @@ Of those who study Nature’s wonders.
 
 它们无比新奇，又经精挑细选，
 
-里面有开在鹳背的花、鸟中的福禄考（Phlox），
+里面有长在鹳（Storks，谐音茎秆 stalks）上的花、成群的福禄考（Phlox，谐音鸟群 flocks）鸟，
 
 还附上几句说明的文字。
 
@@ -684,7 +684,7 @@ We make such errors now and then,
 A sort of cow slip of the pen.
 
 ===Chinese===
-虽然这植物上的「牛唇」（Cow’s’lips），
+虽然这植物上的「牛唇」（Cow’slips），
 
 或许让人联想到反——刍——动——物（ru-min-ant），
 
@@ -726,7 +726,7 @@ Its song is reproduced below.
 
 从早到晚唱个不停歇。
 
-而「黄油球」鸭（Butter-ball）的嘎嘎叫，
+而黄油球鸭（Butter-ball）的嘎嘎叫，
 
 实在算不上什么歌调。
 
@@ -1067,7 +1067,7 @@ And bears no marks of veneration.
 也全无受人膜拜的记号。
 
 
-## The Pipe; The Snipe / 烟斗草；鹬
+## The Pipe; The Snipe / 水晶兰；鹬
 
 ===Original===
 Observe the hybrid Indian Pipe,
@@ -1158,7 +1158,7 @@ Most openly invite attentions.
 （因此被恰如其分地唤作「绅士龙胆」（Gent-ians）。）
 
 
-## Puffin; Nuffin / 海鹦；空空如也
+## Puffin; Nuffin / 海鹦；没影
 
 ===Original===
 Upon this cake of ice is perched,
@@ -1250,7 +1250,7 @@ Because the Bunnies have their heads where Tunnies have their tails.
 兔子（Bunny）安放脑袋的位置，恰是金枪鱼（Tunny）安放尾巴的一端。
 
 
-## The Puss; The Octo‑pus / 猫；章鱼
+## The Puss; The Octo‑pus / 猫咪；章鱼
 
 ===Original===
 The Octopus or Cuttle‑fish!
@@ -1593,7 +1593,7 @@ I’m sure we all prefer the Raven.
 我敢说我们都更偏爱渡鸦。
 
 
-## The Ape; The Grape / 猿；葡萄
+## The Ape; The Grape / 猿猴；葡萄
 
 ===Original===
 The Apes, from whom we are descended,
@@ -1626,7 +1626,7 @@ To Bacchanalian abuses.
 
 而既然在树梢上能寻见它们，
 
-我们便称它们作「树——栖——原——住——民」（arbor-ig-ines，即 aborigines）。
+我们便称它们作「树——栖——原——住——民」（arbor-ig-i-nes，即 aborigines）。
 
 这就完全解释了那些恶作剧
 
@@ -1715,7 +1715,7 @@ To smoke your after‑dinner fish.
 务必将这一条记在心头。
 
 
-## The Elk; The Whelk / 麋鹿；海螺
+## The Elk; The Whelk / 麋鹿；峨螺
 
 ===Original===
 A roar of welkome through the welkin
@@ -1736,7 +1736,7 @@ And hear a roar, beyond a doubt
 It indicates the Whelk is out.
 
 ===Chinese===
-一阵「峨——迎」（welkcome，即 welcome）的吼声穿过「天——穹」（welkin），
+一阵「峨——迎」（welkome，即 welcome）的吼声穿过「天——穹」（welkin），
 
 便确凿证明麋鹿（Elk）就在其中；
 
@@ -1818,7 +1818,7 @@ To treat the gin most gingerly.
 
 它被捕兽夹（gin）夹住了身：
 
-不过这 gin 可不是那种杜松子酒（gin），
+不过这「夹子」（gin）可不是那种杜松子酒（gin），
 
 我们有时会把黑刺李（Sloe）泡进后一种里。
 
@@ -2034,7 +2034,7 @@ Is just “O possum”2 (I am able).
 
 而这种蔬菜的家训
 
-正是「啊，负鼠」（O possum，双关 opossum 负鼠）2（我办得到）。
+正是「啊，负鼠」（O possum，双关拉丁语 possum「我能」与 opossum 负鼠）2（我办得到）。
 
 
 ## The Pitcher Plant; The Fly‑catcher / 猪笼草；捕蝇鸟
@@ -2072,7 +2072,7 @@ Whatever comes in his direction.
 
 因为猪笼草有时也接杀飞蝇；
 
-而捕蝇鸟（“Fly”-Catcher），我们则训练它
+而捕蝇鸟（Fly-Catcher，双关棒球接杀高飞球 fly 的捕手），我们则训练它
 
 稳稳当当地站在本垒板后面，
 
@@ -2144,11 +2144,11 @@ Of fishy Yellow-journalism.”
 
 我才不信你见过
 
-锯鳐（Saw-fish）长这副模样，哎呀喂！」
+锯鳐（Saw-fish）长这副模样，哎呀喂！
 
 这里头准是出了差错，
 
-这是一把锯——大自然果真造了假（saw-did 谐音 so did），
+这是一桩「锯」劣的自然造假（saw-did，谐音 sordid 卑劣的），
 
 简直是一场十全十美的「巨——变」（cata-clysm），
 
@@ -2321,7 +2321,7 @@ Upset my ink, and disappear!
 
 ===Chinese===
 19. 左侧是一只牛鹂，画着一张奶牛的脸。右侧是一朵黄花九轮草。牛鹂与黄花九轮草的剪影相似。
-20. 左侧是一只「黄油球」鸭。右侧是一朵金凤花。黄油球鸭与金凤花的剪影相似。
+20. 左侧是一只黄油球鸭。右侧是一朵金凤花。黄油球鸭与金凤花的剪影相似。
 21. 七小节乐谱，带一个弱起小节，记写的是金凤花的歌声。
 22. 左侧是一只嘴里叼着山羊的大鹏。右侧是一株爱尔兰三叶草。大鹏与爱尔兰三叶草的剪影相似。
 23. 左侧是一只头向上仰的麻雀。右侧是一枝芦笋的嫩尖。麻雀与芦笋的剪影相似。
@@ -2371,7 +2371,7 @@ Upset my ink, and disappear!
 42. On the left is a gnu, standing on a hill. On the right is a newt, floating underwater. The gnu and the newt have similar silhouettes.
 
 ===Chinese===
-37. 左侧是一只拱起背、尾巴下垂的猫。右侧是一只露出五条腿的章鱼。猫与章鱼的剪影相似。
+37. 左侧是一只拱起背、尾巴下垂的猫。右侧是一只露出五条腿的章鱼。猫咪与章鱼的剪影相似。
 38. 左侧是一条从上方看的鳗鱼，头朝画面上方。右侧是一头正面朝向观者的大象。鳗鱼与大象的剪影相似。
 39. 左侧是一只面朝左的蚂蚁。右侧是一只同样面朝左的雉鸡，身前的背景里有一株植物。蚂蚁与雉鸡的剪影相似。
 40. 左侧是一只野兔，正追赶着一只鹞向右跃下山坡。野兔与鹞的剪影相似。
@@ -2424,5 +2424,5 @@ Upset my ink, and disappear!
 55. 一只鹦鹉螺漂在水中，壳尖朝下。这只鹦鹉螺被画成一个仰卧之人的模样。
 56. 左侧是一只面朝左的黑水鸡。右侧是一只同样面朝左的袋狸。黑水鸡与袋狸的剪影相似。
 57. 三只袋鼠，背靠着背，腿向外伸，尾巴朝下，合成一棵树的剪影。
-58. 左侧是一株从地里长出的猪笼草。右侧是一只捕蝇鸫，栖在一根从地里长出的枝条上。猪笼草与捕蝇鸫的剪影相似。
+58. 左侧是一株从地里长出的猪笼草。右侧是一只捕蝇鸟（flycatcher thrush），栖在一根从地里长出的枝条上。猪笼草与捕蝇鸟的剪影相似。
 59. 上方是一只黄鹀，喙朝上。下方是一条锯鳐，吻部朝左。黄鹀与锯鳐的剪影相似。

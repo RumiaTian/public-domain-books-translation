@@ -184,7 +184,7 @@ Here are three more letters﻿—and the last I shall print﻿—from a sailor, 
 ===Chinese===
 这里还有三封信——也是我刊出的最后一批——分别出自一名水兵、一名士兵和一位平民：——
 
-> 「兹证明皇家海军「黄蜂」号（H.M.S. *Wasp*）捻缝工、隶属皇家海军旅（Royal Naval Brigade）的威廉·亚当斯（Wm. Adams）突发重症霍乱，数小时内即为西科尔夫人治愈。」
+> 「兹证明皇家海军『黄蜂』号（H.M.S. *Wasp*）捻缝工、隶属皇家海军旅（Royal Naval Brigade）的威廉·亚当斯（Wm. Adams）突发重症霍乱，数小时内即为西科尔夫人治愈。」
 
 > 「本人证明，因在战壕中受寒，我胸部患严重炎症约 4 个月，西科尔夫人之药 1 个月内便将我彻底治愈，愿上帝报答她。
 > 「查尔斯·弗林（Charles Flinn），中士，皇家工矿兵（R.S.M.）第 3 连。」

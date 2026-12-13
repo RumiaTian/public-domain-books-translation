@@ -52,9 +52,8 @@ Goodbye, boyhood.﻿ ﻿… Commencement was coming. Hugh hadn’t thought bef
 Henley had advised him to take a year or so at Harvard if his father proved willing, and his father was more than willing, even eager. He guessed that he’d take at least a year in Cambridge. Perhaps he could find himself in that year. Maybe he could learn to write. He hoped to God he could.
 
 ===Chinese===
-亨利劝他，若是他父亲肯，就去哈佛读上一年左右；他父亲岂止肯，简直是热切。他想，自己至少要在坎布里奇（Cambridge）读上一年。也许在那一年里，他能找到自己。也许他能学会写作。他求上天保佑自己能学会。
 
----
+亨利劝他，若是他父亲肯，就去哈佛读上一年左右；他父亲岂止肯，简直是热切。他想，自己至少要在坎布里奇（Cambridge）读上一年。也许在那一年里，他能找到自己。也许他能学会写作。他求上天保佑自己能学会。
 
 ===Original===
 Just before commencement his relations with Cynthia came to a climax. They had been constantly becoming more complicated. She was demanding nothing of him, but her letters were tinged with despair. He felt at last that he must see her. Then he would know whether he loved her or not. A year before she had said that he didn’t. How did she know? She had said that all he felt for her was sex attraction. How did she know that? Why, she had said that was all that she felt for him. And he had heard plenty of fellows argue that love was nothing but sexual attraction anyway, and that all the stuff the poets wrote was pure bunk. Freud said something like that, he thought, and Freud knew a damn sight more about it than the poets.

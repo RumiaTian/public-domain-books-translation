@@ -12,7 +12,7 @@ Once upon a time there was a wide expanse of utterly useless land, flat as this 
 ===Chinese===
 鲜有人知的是，斯脱明翰（Stirmingham）这座巍然巨邑的肇建与存续，竟源于一只水鼠。斯脱明翰坐拥五十万人口，号称“世界工场”。这座城市向来不可一世，城里的报人更将其起源一路溯回渺远昏暗的悠悠往昔，远至阿尔弗雷德大帝（Alfred the Great）之前，直抵那些远自特洛伊（Troy）渡海而来的君王在位的岁月——关于那些君王的赫赫事迹，霍林谢德（Holinshed）的《编年史》中曾有详尽无遗的记载。
 
-但这全然是一派胡言与鬼话，不过是前述那些精明的主编们耍弄的狡黠伎俩；他们为了自身不可告人的盘算，故意将城市本体与“狼辉地”（Wolf’s Glow）这个弹丸村落混为一谈。这一小片如今沦为该市一部分、且是最肮脏地带的村落屋舍，其渊源确可循着《百户册》（Hundred Rolls）、《末日审判书》（Domesday Book）与《撒克逊特许状》（Saxon Charters），一路追溯至几乎近乎罗马统治的时代。但斯脱明翰——那座繁华煊赫、不可一世的斯脱明翰，自以为若少了它的钟表与枪械、镀银器皿、庞然耸立的工厂与作坊，世界便无法运转；它将一船船货物远销廷巴克图（Timbuktu），为爪哇（Java）和马拉巴尔（Malabar）供应各色神像偶像——这处绰号成了招摇撞骗、金玉其外而全无实物之代名词的庞然之地，其发端确实全拜一只水鼠所赐。此乃无可辩驳的史实。而事情的原委是这样的。
+但这全然是一派胡言与鬼话，不过是前述那些精明的主编们耍弄的狡黠伎俩；他们为了自身不可告人的盘算，故意将城市本体与“狼辉地”（Wolf’s Glow）这个弹丸村落混为一谈。这一小片如今沦为该市一部分、且是最肮脏地带的村落屋舍，其渊源确可循着《百户册》（Hundred Rolls）、《末日审判书》（Domesday Book）与《撒克逊特许状》（Saxon Charters），几乎一路追溯至罗马统治的时代。但斯脱明翰——那座繁华煊赫、不可一世的斯脱明翰，自以为若少了它的钟表与枪械、镀银器皿、庞然耸立的工厂与作坊，世界便无法运转；它将一船船货物远销廷巴克图（Timbuktu），为爪哇（Java）和马拉巴尔（Malabar）供应各色神像偶像——这处绰号成了招摇撞骗、金玉其外而全无实物之代名词的庞然之地，其发端确实全拜一只水鼠所赐。此乃无可辩驳的史实。而事情的原委是这样的。
 
 从前，这里曾是一大片毫无用处的荒地，如这张纸面般平坦，既无半点底土，也没有任何能长出哪怕一根草的土壤。这里干旱贫瘠到了极点——没有一棵树，也没有一丛能为牛马遮阳避风的灌木，人人皆视其为荒芜不毛之地而避之唯恐不及。此地堪称彻头彻尾的“荒凉之可憎”，即便有人看见萨堤尔（satyrs）或其他怪异精怪在上面嬉戏欢闹，也绝不会感到惊奇。沿着这片平原的一侧边缘，流淌着一条细微得让人几乎不配唤作小溪的涓流。来自贝尔格拉维亚（Belgravia）的娇贵淑女，甚至无需弄脏靴底，便能毫不费力地一步跨过。
 
@@ -626,7 +626,7 @@ This place became a crying evil. The papers raved about it, the police (there we
 
 众所周知，此等市井莠民若散居在城市各处、东一撮西一簇地零落分流，倒也造不成多大危害；然而他们一旦扎堆盘踞在一处，局势便立时变得不可收拾。帮派由此纠集成势，行径愈发猖狂胆大；他们公然蔑视警宪，致使全城没有哪一户人家能够安枕无忧。
 
-此地演变成了一处万民痛斥的罪恶毒瘤。各家报纸口诛笔伐、大张挞伐，警察（如今城里已有警队设立）怨声载道，屡屡向总署呈递告急报告。全城舆论一片哗然。此时斯脱明翰已然组建了市政法团（Corporation），设立了市府参事（aldermen）与市长（mayor），他们齐聚在金碧辉煌的市政厅（Guildhall）共商政务，人人皆是精明过人的生意好手。如今市政当局开始在“巴斯克特的蠢事”这一事端上采取动作了。外界民众盛赞他们是恪尽职守的优良市民，出于热忱的爱乡爱城动机，既关切本镇的声誉，又一心除恶禁暴、压制罪行。然而洞若观火之辈心如明镜——市政法团绝不介意顺手捞上一笔绝妙的商业巨利。无论如何，他们的行事手腕如下：历经连篇累牍的高谈阔论与空洞套话，通过了一道道决议，咨询了事务律师，以及经历了只有天晓得的繁文缛节之后，一天清晨，一支代表团前往斯特恩霍尔德·巴斯克特老爷（Sternhold Baskette, Esq.）下榻的旅店拜会（他素来在旅店寓居），并向他呈递了一份优厚体面的方案。方案的大致内容是：由他将所谓的“狂想楼”或曰未竣工的雏形新城，批租给当局若干年期；作为对价，当局将当场支付一笔定金款项，并签约承诺按照双方议定的规划与工程规程建造楼宇，整座新城在七十年（70年）后悉数归还给斯特恩霍尔德或其法定继承人。
+此地演变成了一处万民痛斥的罪恶毒瘤。各家报纸口诛笔伐、大张挞伐，警察（如今城里已有警队设立）怨声载道，屡屡向总署呈递告急报告。全城舆论一片哗然。此时斯脱明翰已然组建了市政法团（Corporation），设立了市府参事（aldermen）与市长（mayor），他们齐聚在金碧辉煌的市政厅（Guildhall）共商政务，人人皆是精明过人的生意好手。如今市政当局开始在“巴斯克特的蠢事”这一事端上采取动作了。外界民众盛赞他们是恪尽职守的优良市民，出于热忱的爱乡爱城动机，既关切本镇的声誉，又一心除恶禁暴、压制罪行。然而洞若观火之辈心如明镜——市政法团绝不介意顺手捞上一笔绝妙的商业巨利。无论如何，他们的行事手腕如下：历经连篇累牍的高谈阔论与空洞套话，通过了一道道决议，咨询了事务律师，以及经历了只有天晓得的繁文缛节之后，一天清晨，一支代表团前往斯特恩霍尔德·巴斯克特老爷（Sternhold Baskette, Esq.）下榻的旅店拜会（他素来在旅店寓居），并向他呈递了一份优厚体面的方案。方案的大致内容是：由他将所谓的“蠢事”或曰未竣工的雏形新城，批租给当局若干年期；作为对价，当局将当场支付一笔定金款项，并签约承诺按照双方议定的规划与工程规程建造楼宇，整座新城在七十年（70年）后悉数归还给斯特恩霍尔德或其法定继承人。
 
 ===Original===
 Sternhold fought hard﻿—he asked for extravagant terms, and had to be brought to reason by a threat of an appeal by the Corporation to Parliament for a private Act.
@@ -692,7 +692,7 @@ The able editor did not confine himself to Stirmingham. Before the book was anno
 ===Chinese===
 他们细细考索了他的身世起源与家世谱系——虽说这后者考据得并不十分精确，却也八九不离十。他们单单为了罗列其名下房舍、街道、广场、会所、剧院、饭店、铁路线路、煤矿、铁厂、制钉厂、庄园地皮、乡间府邸等等财产目录，便耗费了整整 150 页（150 pages）篇幅。他们又挥洒了整整 200 页（200 pages），深入推算这笔滔天产业的实际资产总值；并“谦逊克制”地将最终估值定在“略低于两千万英镑（20,000,000镑），且在十年（10年）之内价值将再翻半番”。他们亦未曾遗漏营造租约；传略声称，一旦这批租约期满收回，他或其法定继承人每年将坐收高达 750,000 英镑（£750,000）的年息地租收入。
 
-他们极其详尽地载明了一桩事实：这位资本巨擘终身未娶，膝下无儿无女，如今已渐趋风烛残年，或者至少已年逾半百，且生平从未承认过任何亲眷族人（实际上，他早已将整个家族全部遣送放逐至美洲）。对于某位幸运儿而言，这该是何等天降洪福的无上荣光！作为全书压轴，他们附上了一张斯特恩霍尔德本人的亲笔肖像照。此物实乃千难万险方才求得。他生性阴郁孤僻、深居简出——据外界所知，他平生从未拍摄过肖像。毫无疑问，任凭如何巧舌如簧，也休想劝诱他端坐照相。然而这位神通广大的主编岂是轻易甘休之辈。他借故找了个由头将斯特恩霍尔德诱至报馆编辑室，趁他坐着同主编交谈之际，摄影师透过主编室与副主编室之间木板隔墙上特意凿出的暗孔，神不知鬼不觉地为他“偷拍”下了尊容。因斯特恩霍尔德浑然不觉，拍出的肖像神态自然、惟妙惟肖，端的是一张上乘之作。霎时间，天下读者皆为一则轰动通告所震撼——《斯脱明翰资本巨擘斯特恩霍尔德·巴斯克特传：其滔天财富、家世谱系考等，全书 500 页，大八开，附插图，售价 7 先令 6 便士》（*Life of Sternhold Baskette, the Capitalist of Stirmingham. His enormous riches, pedigree, etc., 500 pages, post octavo, illustrated, price 7 shillings 6 pence.*）。
+他们极其详尽地载明了一桩事实：这位资本巨擘终身未娶，膝下无儿无女，如今已渐趋风烛残年，或者至少已年逾半百，且生平从未承认过任何亲眷族人（实际上，他早已将整个家族全部遣送放逐至美洲）。对于某位幸运儿而言，这该是何等天降洪福的无上荣光！作为全书压轴，他们附上了一张斯特恩霍尔德本人的肖像照。此物实乃千难万险方才求得。他生性阴郁孤僻、深居简出——据外界所知，他平生从未拍摄过肖像。毫无疑问，任凭如何巧舌如簧，也休想劝诱他端坐照相。然而这位神通广大的主编岂是轻易甘休之辈。他借故找了个由头将斯特恩霍尔德诱至报馆编辑室，趁他坐着同主编交谈之际，摄影师透过主编室与副主编室之间木板隔墙上特意凿出的暗孔，神不知鬼不觉地为他“偷拍”下了尊容。因斯特恩霍尔德浑然不觉，拍出的肖像神态自然、惟妙惟肖，端的是一张上乘之作。霎时间，天下读者皆为一则轰动通告所震撼——《斯脱明翰资本巨擘斯特恩霍尔德·巴斯克特传：其滔天财富、家世谱系考等，全书 500 页，大八开，附插图，售价 7 先令 6 便士》（*Life of Sternhold Baskette, the Capitalist of Stirmingham. His enormous riches, pedigree, etc., 500 pages, post octavo, illustrated, price 7 shillings 6 pence.*）。
 
 这位干练的主编并未将眼界局限于斯脱明翰一隅。在本书正式宣发前，他便妥善办妥了伦敦方面的发行联络，并与各大铁路书摊的承租商订立了契约。在同一时分，一天清晨，斯脱明翰市民一觉醒来，赫然发现全城上下贴满了巨幅黄色海报宣传单（《新闻报》彼时乃属自由党阵营——日后它才倒戈反水变节——当年还曾吹嘘约翰·布莱特〔John Bright〕曾亲临报馆视察指导），报童们满街飞奔向家家户户门缝里塞送传单，壮汉们则驻足于大街小巷的十字街头，向每一位过往行人手中递塞传单。
 
@@ -740,7 +740,7 @@ He really was getting rich now. The houses he had himself completed, with the pr
 There can be no doubt that the editor of the *Stirmingham Daily News*, with the best intentions in the world, dealt his Hero two mortal wounds. In the first place, he drove him mad. Sternhold spent days and nights studying how he could exceed what he had already done.
 
 ===Chinese===
-他并不讲求排场威仪，亦未曾添置四轮马车；他仍旧死守在他常年落脚的小客栈里逼仄狭窄的老套间内；然而在臆想的虚空世界里，他却过着唯我独尊的帝王般的奢豪生活。他言谈举止间俨然以一国之君自居——仿佛自己便是一位独断专行的绝对专制君主，斯脱明翰的全城庶民皆为其治下臣民；他甚至夸下海口妄言，只要自己一声令下，便能教二十万人（200,000人 / two hundred thousand people）倾刻间流离失所、扫地出门。
+他并不讲求排场威仪，亦未曾添置四轮马车；他仍旧死守在他常年落脚的小客栈里逼仄狭窄的老套间内；然而在臆想的虚空世界里，他却过着唯我独尊的帝王般的奢豪生活。他言谈举止间俨然以一国之君自居——仿佛自己便是一位独断专行的绝对专制君主，斯脱明翰的全城庶民皆为其治下臣民；他甚至夸下海口妄言，只要自己一声令下，便能教二十万人（200,000人 / two hundred thousand people）顷刻间流离失所、扫地出门。
 
 说白了，他被利令智昏、冲昏了头脑；再直白些说，他陷入了一种人畜无害的轻度疯癫——倒也未曾疯癫到教身旁任何人胆敢对此哪怕稍加微词的地步。在他的形容面貌与日常起居中，看不出分毫精神失常的癫态；然而在他此生的这一光景里，其精神世界赖以维系的宏大中枢琴弦，毋庸置疑已然全盘错乱崩析。
 
@@ -854,7 +854,7 @@ What had become of Romy’s brother? The probability was that by this time he wa
 
 一位叔父。紧接着便是按正统考据体例罗列的一小段家系谱系图，穿插着破折号、谱系引线等等——其内涵便是：斯特恩霍尔德之父、老罗米·巴斯克特（Romy Baskette），早年曾有一位亲兄弟，当年元祖威尔·巴斯克特（Will Baskette）中弹毙命之际，此人便随同其母遁入了茫茫人海、下落不明。
 
-罗米的兄弟究竟沦落何方？十有八九，此人时至今日早已作古入土。然而同样大有可能的是，他当年业已娶妻成家并育有子嗣。那些骨肉后人倘若尚在人世，毋庸置疑便是如今寄居在南街（South Street）多德旅店（Dodd’s Hotel）的斯特恩霍尔德·巴斯克特阁下无可争议的最亲近合法继承人。为昭示《邮报》竭诚捍卫斯脱明翰名城免遭扬基佬玷污侵蚀之赤忱焦灼，报馆当即开出三项重金悬赏：——其一，提供罗米之兄弟身故真凭实据者，赏银五十镑（50镑 / fifty pounds）；其二，证实罗米之兄弟确曾婚配者，赏银一百镑（100镑 / one hundred pounds）；其三，查明指认其遗腹子嗣身份者，赏银一百五十镑（150镑 / one hundred and fifty pounds）。这则告示随后作为启事刊载于外版副刊，且一连数月保留字模、连篇累牍反复刊发。
+罗米的兄弟究竟沦落何方？十有八九，此人时至今日早已作古入土。然而同样大有可能的是，他当年业已娶妻成家并育有子嗣。那些骨肉后人倘若尚在人世，毋庸置疑便是如今寄居在南街（South Street）多德旅店（Dodd’s Hotel）的斯特恩霍尔德·巴斯克特阁下无可争议的最亲近合法继承人。为昭示《邮报》竭诚捍卫斯脱明翰名城免遭扬基佬玷污侵蚀之赤忱焦灼，报馆当即开出三项重金悬赏：——其一，提供罗米之兄弟身故真凭实据者，赏银五十镑（50镑 / fifty pounds）；其二，证实罗米之兄弟确曾婚配者，赏银一百镑（100镑 / one hundred pounds）；其三，查明指认其子嗣身份者，赏银一百五十镑（150镑 / one hundred and fifty pounds）。这则告示随后作为启事刊载于外版副刊，且一连数月保留字模、连篇累牍反复刊发。
 
 ===Original===
 It deserves notice as being the first advertisement which appeared in the Great Baskette Claim Case﻿—the first of a crop of advertisements which in time became a regular source of income to newspaper proprietors.
@@ -890,7 +890,7 @@ Dodd feared he had an attack of paralysis, and ran for the nearest doctor; but i
 
 整整两个小时（2小时 / two hours）过后，旅店掌柜老多德（Dodd）进屋巡视，赫然发现可怜的老斯特恩霍尔德依旧呆坐在他那张被划得千疮百孔、遍体鳞伤的扶手椅上，两眼发直、死死瞪着面前光秃秃的墙壁。
 
-多德唯恐他是突发中风偏瘫，慌忙拔腿飞奔去延请最近的郎中大夫；然而这实则纯粹是气得彻头彻尾目瞪口呆、万念俱灰的无言之怒。过了好一阵子，他才挣扎着起身在屋中蹒跚踱步，抿了一小口干雪利酒（dry sherry）——这是他生平最为钟爱的琼浆。然而，第二记致命创伤（2号致命创伤 / mortal wound Number 2）已然不可逆转地深深刻下。打这往后，盘踞在斯特恩霍尔德心头挥之不去的头号心病，便唯有承嗣后嗣这一桩大事了。
+多德唯恐他是突发中风偏瘫，慌忙拔腿飞奔去延请最近的郎中大夫；然而这实则纯粹是气得彻头彻尾目瞪口呆、万念俱灰的无言之怒。过了好一阵子，他才挣扎着起身在屋中蹒跚踱步，抿了一小口干雪利酒（dry sherry）——这是他生平最为钟爱的琼浆。然而，第二记致命创伤已然不可逆转地深深刻下。打这往后，盘踞在斯特恩霍尔德心头挥之不去的头号心病，便唯有承嗣后嗣这一桩大事了。
 
 ## VI / 第六章
 
@@ -920,7 +920,7 @@ Nothing was left undone to turn his head. His portrait, life-size, painted in oi
 ===Chinese===
 这个念头一旦挑起，便有大批人顺水推舟、借题发挥。市政法团（Corporation）在例会上顺带提及此事，并委婉含蓄地暗示道：倘若斯特恩霍尔德能立遗嘱将自己的浩瀚地产尽数捐赠给本市，必将为其流芳千古之名冠上无上殊荣。这般一份遗赠不出数年，便能使整座市镇彻底免除一切赋税。仅凭地租房租收益，便足以充抵济贫税（poor’s-rates）、煤气费税、自来水捐、环卫捐税等一应杂捐。一位绅士朗读了一连串精详详尽的统计数据，论证道：有朝一日营造租约（building leases）期满收回，该项产业的丰厚收益不仅能使全城免除地方捐税，甚至足可免去大半乃至全部的帝国国税。历史上君王为褒奖勋劳，下诏特准某些市镇连年免纳钱粮捐税的先例不胜枚举。如此一来，斯特恩霍尔德大可展现出真正堪比帝王至尊的浩荡恩典与慷慨气度。
 
-另一些立场更为激进的绅士则高呼“可耻！”，怒斥单凭一人竟能攫取如此滔天权柄的事实本身。一个人坐拥如此骇人巨富，而数十万（数百千）黎民百姓却过着朝不保夕、饥寒交迫的日子，实乃荒谬绝伦。人民理应共享这笔财富，且绝非出于恩赐，而是基于神圣不可侵犯的权利；理当将其征收没收，以造福整个社群公社。
+另一些立场更为激进的绅士则高呼“可耻！”，怒斥单凭一人竟能攫取如此滔天权柄的事实本身。一个人坐拥如此骇人巨富，而数十万黎民百姓却过着朝不保夕、饥寒交迫的日子，实乃荒谬绝伦。人民理应共享这笔财富，且绝非出于恩赐，而是基于神圣不可侵犯的权利；理当将其征收没收，以造福整个社群公社。
 
 市政法团的头面人物个个精明老练，绝不至于吐露这般言辞。他们自有一套巧妙圆滑的行事手腕。起初，他们处心积虑筹办了一场场盛大宴会，力邀斯特恩霍尔德出席，并将他奉为首席上宾，谀词如潮，将他捧上了九霄云外。接着，他们成立了一个筹备委员会，在城中最显赫的地段为这位斯脱明翰（Stirmingham）之奠基人塑立了一尊铜像，并举行了隆重繁复的揭幕盛典。早先曾有一笔专款被拨出用于筹建公共图书馆；恰在此际该馆竣工落成，便顺势冠名为“斯特恩霍尔德学院”（Sternhold Institute）。而市政法团因城内群氓摩肩接踵、拥挤不堪而不得不拨出的一块开阔空地或曰“公园”，亦被定名为“斯特恩霍尔德市立公园”（Sternhold Public Park）。然而斯特恩霍尔德对这两处举措，哪怕一文法新（farthing）也从未捐认过。
 
@@ -1006,7 +1006,7 @@ This was the very woman Sternhold sought. She was vitality itself impersonified.
 Sternhold went to London, got a special licence, and the pair were married in Sternhold’s private apartments at his hotel in the presence of three people only, one of whom was the astounded Dodd. They left by the next train for London, where the bride went to Regent Street to choose her trousseau, with her husband at her side.
 
 ===Chinese===
-那里有一个姑娘——或者更确切地说是位妇人，因为她足有二十五岁（25岁）年纪——委实称得上人世间行走的最绝妙的一具“*雌性*”人类标本。她身材颀长而不失适度，胸脯、腰肢与四肢展现出极其惊人的丰腴健硕。她的肌肤呈现出一种独特的微暗蜜色——并非黧黑，而是那种透着勃勃蓬勃生命力的暗沉光泽。她的双眸宛如灼灼燃烧的炭火——在浓黑粗重的双眉之下，乌黑硕大、深邃逼人。远远望去，她的一头秀发堪称绝美——色泽如黑夜般深邃，油光水滑，卷曲成丰盈浓密的瀑布。走近细瞧，发丝却粗糙生硬，粗粝宛若铁丝铜线。她的鼻子是容貌上最逊色的败笔；缺乏清晰的轮廓线条。那鼻梁显见是朝天翘鼻（retroussé），且生得*粗拙肥大*；但在她那明艳照人的瑰丽气色与委实威严大气的仪态风姿映衬下，这一缺憾倒也教人忽略不计了。她的双唇猩红鲜艳，微微嘟起，透着一股撩人勾魄的放肆与泼辣。
+那里有一个姑娘——或者更确切地说是位妇人，因为她足有二十五岁（25岁）年纪——委实称得上人世间行走的最绝妙的一具“*雌性*”人类标本。她身材颀长而不失适度，胸脯、腰肢与四肢展现出极其惊人的丰腴健硕。她的肌肤呈现出一种独特的微暗蜜色——并非黧黑，而是那种透着蓬勃生命力的暗沉光泽。她的双眸宛如灼灼燃烧的炭火——在浓黑粗重的双眉之下，乌黑硕大、深邃逼人。远远望去，她的一头秀发堪称绝美——色泽如黑夜般深邃，油光水滑，卷曲成丰盈浓密的瀑布。走近细瞧，发丝却粗糙生硬，粗粝宛若铁丝铜线。她的鼻子是容貌上最逊色的败笔；缺乏清晰的轮廓线条。那鼻梁显见是朝天翘鼻（retroussé），且生得*粗拙肥大*；但在她那明艳照人的瑰丽气色与委实威严大气的仪态风姿映衬下，这一缺憾倒也教人忽略不计了。她的双唇猩红鲜艳，微微嘟起，透着一股撩人勾魄的放肆与泼辣。
 
 这正是斯特恩霍尔德梦寐以求的女人。她简直是蓬勃旺盛的生命力本尊的化身。他见到了她，当面向她求婚，立时便得到了首肯应允。他嘱咐她务必守口如瓶、秘而不宣；尽管她难掩身为女人的狂喜得意，却终究按捺克制住了，致使整个斯脱明翰（Stirmingham）竟无一人能察觉出究竟起了一场怎样的风云变故。
 
@@ -1142,7 +1142,7 @@ The miserable dilemma haunted and worried his already weakened brain and body ti
 
 在这期间，老斯特恩霍尔德终日每时每刻严密窥伺、四处暗查，却始终查不出半点纰漏蛛丝马迹；然而这无可挑剔的铁证事实，反倒被那帮恶魔化身的阿谀小人转变为反戈一击的构陷借口。他们进谗言道，这恰恰彰显了此妇的心机狡狯——她打定主意绝不教老头子抓住哪怕一丝把柄，为的便是教她的宝贝儿子能顺理成章承袭万贯家财。他们提醒斯特恩霍尔德道：即便他无法休妻下堂、解除婚约，但他却握有全权随意修改遗嘱。这一回小人们未免有些聪明过度、弄巧成拙；因为他转念一想：若是自己当真将亲生骨肉一笔勾销、剥夺其继承权，那昔日的梦魇死结便将卷土重来——他这所谓的整座宏伟“城市”，究竟该托付留给何人？
 
-这桩令人窒息的痛楚两难如梦魇般日夜盘桓缠绕，折磨消磨着他本已衰朽赢弱的身躯与心智，直至他形销骨立、瘦削得宛若一具游魂幽灵，甚至让露西娅一度满心巴望他能就此一命呜呼。然而他并未就此撒手人寰；不出短短一两个月（1-2个月），他那秉持天赋的坚韧体魄硬是将他从鬼门关前拉了回来、调理如初。
+这桩令人窒息的痛楚两难如梦魇般日夜盘桓缠绕，折磨消磨着他本已衰朽羸弱的身躯与心智，直至他形销骨立、瘦削得宛若一具游魂幽灵，甚至让露西娅一度满心巴望他能就此一命呜呼。然而他并未就此撒手人寰；不出短短一两个月（1-2个月），他那秉持天赋的坚韧体魄硬是将他从鬼门关前拉了回来、调理如初。
 
 ===Original===
 All this time Lucia was in dread about his will. Aurelian astute and cunning as he was hardly knew what to advise or how to act. He had his spies﻿—for he was wealthy now to a certain degree, and could afford it. He had his strong suspicions that some of the companies who had leased the property for building had a hand in the persecution of Lucia, and in the inflammation of Sternhold’s jealousy. It was certainly their interest to get the boy disinherited. Aurelian began to grow seriously alarmed. Sternhold was stronger and better﻿—perhaps if he had had Aurelian for physician he would not have recovered so fast; but with his distrust of Lucia, came an equal distrust of her brother, and he would not acknowledge him.
@@ -1572,7 +1572,7 @@ As time wore on, however, these benevolent intentions received their first check
 
 这一切资财皆当用于消弭人世间的苦难，用于救济颠沛流离的贫弱，用于扶危济困抚慰罹难生灵，并竭力推进一切得以减免人类生存原罪苦痛的善举良策。
 
-然而光阴茬苒，这些仁慈宽厚的宏愿初初付诸尘世，便迎头撞上了第一道冷酷挫折（第1次碰壁）。
+然而光阴荏苒，这些仁慈宽厚的宏愿初初付诸尘世，便迎头撞上了第一道冷酷挫折（第1次碰壁）。
 
 ===Original===
 He reached his twenty-first birthday. He claimed his birthright, and was refused. Briefly, the reason was because the companies and the American claimants had entered pleas, and because also the property was terribly encumbered, and would require long years of nursing yet before it could be cleared, and this nursing the higher Courts insisted upon.
@@ -1627,7 +1627,7 @@ Like his father Sternhold, he looked upon the undisputed possession of such an e
 His especially favourite study was *The Prince* of Machiavelli, which he always carried with him. His copy was annotated with a scheme for applying the instructions therein given to modern times﻿—the outline of the original requiring much modification to suit the changes in the constitution of society. Some day he hoped to utilise the labours of the man whose name has become the familiar sobriquet of the Devil.
 
 ===Chinese===
-这最后一句慨叹，向来是他长吁短叹收尾的定调之语。在某种意义上，这恰如恺撒（Caesar）瞻仰亚历山大（Alexander）雕像时的扼腕痛惜——慨叹自己在亚历山大早已征服世界的年纪，却仍旧一事无成。他甚至连同那些肆意剥夺自己长子继承权的仇敌决一死战的本钱都没有。这些屈辱不义所孕育的刻骨怨愤，以及对他所痛失前程的日夜反复咀嚼沉吟，彻底蒙蔽了他在历经沧桑沉沦后心头仅存的丁点道德良知；而当年那个温文尔雅的少年，如今已彻底蜕变熟透，随时甘冒天下之大不韪去犯下任何罪孽。暴君常年挂在唇齿间的那两句诗篇，时刻在他脑海中挥之不去，且总在不经意间从他口中脱口而出——
+这最后一句慨叹，向来是他长吁短叹收尾的定调之语。在某种意义上，这恰如凯撒（Caesar）瞻仰亚历山大（Alexander）雕像时的扼腕痛惜——慨叹自己在亚历山大早已征服世界的年纪，却仍旧一事无成。他甚至连同那些肆意剥夺自己长子继承权的仇敌决一死战的本钱都没有。这些屈辱不义所孕育的刻骨怨愤，以及对他所痛失前程的日夜反复咀嚼沉吟，彻底蒙蔽了他在历经沧桑沉沦后心头仅存的丁点道德良知；而当年那个温文尔雅的少年，如今已彻底蜕变熟透，随时甘冒天下之大不韪去犯下任何罪孽。暴君常年挂在唇齿间的那两句诗篇，时刻在他脑海中挥之不去，且总在不经意间从他口中脱口而出——
 
 > 恪守正道，除非王权相诱引；
  
@@ -1724,7 +1724,7 @@ When Sibbold met with his death at the hands of highwaymen, the farm and waste l
 
 因此，世间确曾存在过这么一丝微茫的可能性：因其对长子阿瑟（Arthur）深恶痛绝，他或许曾亲手将这份契据付之一炬、销毁殆尽，以便为次子詹姆斯（James）铺平继承之途。然而与这一推测截然相悖的，乃是此人妇孺皆知的乖戾本性——其为人秉性足以令人断定，纵使教他身首异处，他也绝不肯拱手舍弃名下哪怕丝毫微末之财产。无论如何，这份关键契据终究下落不明、荡然无存；与其一同不翼而飞的，还有数份无甚价值或形同废纸的文书，诸如原本锁在西博尔德挂锁加闩的橡木柜里、早已期满作废的佃农田亩租约。
 
-及至西博尔德惨死于拦路强盗之手后，按照常理天道，那座农场与荒滩泽地本该顺理成章归由长子阿瑟承袭；然而阿瑟早已不知所终、音讯全无，且始终未曾现身声索继承，次子詹姆斯·西博尔德（James Sibbold）遂顺势将整座家产据为己有。坊间绝大多数乡民始终笃信，鉴于阿瑟终生未曾折返认领祖产这一确凿事实，他当年定然参与了屠戮老威尔·巴斯克特的凶残血案，正是内心的负罪良谴将他逼得远遁他乡。
+及至西博尔德惨死于拦路强盗之手后，按照常理天道，那座农场与荒滩泽地本该顺理成章归由长子阿瑟承袭；然而阿瑟早已不知所终、音讯全无，且始终未曾现身声索继承，次子詹姆斯·西博尔德（James Sibbold）遂顺势将整座家产据为己有。坊间绝大多数乡民始终笃信，鉴于阿瑟终生未曾折返认领祖产这一确凿事实，他当年定然参与了屠戮老威尔·巴斯克特的凶残血案，正是内心的良心谴责将他逼得远遁他乡。
 
 ===Original===
 James Sibbold, after a while, married, and had several sons. In time he died, and these sons, though married, still all remained living on the farmstead, or in the outhouses; for as it was known that James’ right was doubtful, they could not agree about the succession, and preferred to live like pigs rather than go to law and have it settled, since the result was so uncertain. At the same time the squatters, basket-makers, reed-cutters, clothes-peg makers, etc., who resided in the Swamp which the rat had caused, had considerably increased in numbers, and were always called, after their former chief, by the name of Baskette.
@@ -1764,7 +1764,7 @@ This little straining was managed in this way. When did the lease commence? Had 
 Of course all such reasoning was nothing but pure sophistry; but then most law is sophistry, and sophistry when supported by a rich body of men and called Vested Interest, is often much stronger than the highly belauded and really feeble truth.
 
 ===Chinese===
-紧接着，他着手排干泽地积水，企图将其蜕变营建为斯脱明翰（Stirmingham）首屈一指的显贵富人区——“贝尔格莱维亚”（Belgravia）。然而这项宏图巨构耗资浩繁无度，恰在彼时，由他斥巨资大力扶持的通往该地的首条铁路（第一条铁路）工程猝然陷入停滞搁浅，将他手头所有的周转本钱吞噬殆尽。因此，当后来的商贸景气重现生机回暖之际，他却赫然发现单凭一己之力，已无论如何也无力独自竣成那幅已然破土动工、纵横交错的连绵街区与广场之宏大版图。
+紧接着，他着手排干泽地积水，企图将其蜕变营建为斯脱明翰（Stirmingham）首屈一指的显贵富人区——“贝尔格拉维亚”（Belgravia）。然而这项宏图巨构耗资浩繁无度，恰在彼时，由他斥巨资大力扶持的通往该地的首条铁路（第一条铁路）工程猝然陷入停滞搁浅，将他手头所有的周转本钱吞噬殆尽。因此，当后来的商贸景气重现生机回暖之际，他却赫然发现单凭一己之力，已无论如何也无力独自竣成那幅已然破土动工、纵横交错的连绵街区与广场之宏大版图。
 
 于是，营建批租方案（building lease）便应运而生了——此举实乃通篇离奇曲折历史的真正核心基石所在。首先，该市的市政自治会（Corporation of the city）以附带年限的营建批租租约形式，从他手中盘下了大片未竣产业；待到租期届满之时，全部地产将无条件归还给他本人或其法定继承人（实际上注定归其继承人所有，因他断不可能长生不死活到 120 岁的高龄）。
 
@@ -1974,7 +1974,7 @@ Nothing, however, came of it. The principal seats of disturbance were America an
 ===Chinese===
 在美洲这支索赔大军之中，汇聚着三教九流、各个社会阶层之徒——下至粗工苦力、酒馆老板等等，上至法官、主编、金融家、富商巨贾；其中不乏精明过人、目光远大之辈，他们对自身嘴上信誓旦旦声称的那些颇为牵强的所谓“权利”其实毫不当真，却始终笃信“这里头大有油水可捞，你懂的”，只要持之以恒地煽风点火、大肆鼓噪，哪怕最终仅仅捞到一笔封口费（hush-money），也能大赚一笔现银。
 
-在民风剽悍激荡的众多州份之中，一度掀起了针对英格兰（England）的极其强烈的敌对情绪（此情绪更为那桩令人不快的“阿拉巴马号”赔偿纠纷案[Alabama business]平添了几分怨毒敌意），斥责英国不公地侵吞霸占了理应归属美洲合众国公民的正当权益。这些协会在斯脱明翰与伦敦（London）均派驻有固定代理人，其职责便是随时通报事态的每一丝风吹草动、案情的每一次微妙变化，并不遗余力地搜集呈堂证供予以传寄汇报。这些情报公报由各处的“党团核心会议”（caucuses）接收审议，有时亦刊载于两派的《公报》（*Gazettes*）之上。
+在民风剽悍激荡的众多州份之中，一度掀起了针对英格兰（England）的极其强烈的敌对情绪（此情绪更为那桩令人不快的“阿拉巴马号”赔偿纠纷案（Alabama business）平添了几分怨毒敌意），斥责英国不公地侵吞霸占了理应归属美洲合众国公民的正当权益。这些协会在斯脱明翰与伦敦（London）均派驻有固定代理人，其职责便是随时通报事态的每一丝风吹草动、案情的每一次微妙变化，并不遗余力地搜集呈堂证供予以传寄汇报。这些情报公报由各处的“党团核心会议”（caucuses）接收审议，有时亦刊载于两派的《公报》（*Gazettes*）之上。
 
 除了这些坐拥充裕活动资金、着实不容小觑的正式正规组织之外，全美各地还活跃着数名独往独来的江湖游侠客（free lances），他们四处招摇撞骗，自诩为当年随吉普赛人远走高飞、下落不明的老罗米·巴斯克特胞兄之子嗣。这伙人是不折不扣的冒牌骗徒，却凭着这桩官司混得风生水起、衣食无忧。另有几位巡回演说家周游各州，通过向市井大众通俗演义这桩传奇故事而大获其利，席间还配有全景移轴画箱（diorama），生动展出各位主要人物生平的精彩变故——从当年威尔·巴斯克特中弹倒地，一直讲到露西娅·马雷斯（Lucia Marese）化身戈黛娃夫人（Lady Godiva）赤身登台。颇为古怪的是，竟无一人出面自称是阿瑟·西博尔德（Arthur Sibbold）的子嗣；此人似乎已被世人彻底遗忘到了九霄云外。美洲的情形便大致如此。
 
@@ -2198,7 +2198,7 @@ Gas had one property which rendered it peculiarly fitted for the purpose in view
 The gas chosen was not in any way explosive; on the contrary, it had the property of extinguishing any light which was placed in it﻿—there was thus no danger of any accidental circumstance causing an explosion at an awkward moment. It was absolutely safe﻿—the operator ran no risk, provided always that he did not inhale the vapour.
 
 ===Chinese===
-尽管在身陷绝境时自绝性命是一种再简便、再显而易见的解脱手段，然而世间仍有数十人（数十乃至成百之人）未曾自尽，不过是因为他们压根未曾往这方面设想过。若是哪位“热心”友人向其递上一柄手枪或利刃加以点拨，他们恐怕立时便会派上用场。
+尽管在身陷绝境时自绝性命是一种再简便、再显而易见的解脱手段，然而世间仍有数十人未曾自尽，不过是因为他们压根未曾往这方面设想过。若是哪位“热心”友人向其递上一柄手枪或利刃加以点拨，他们恐怕立时便会派上用场。
 
 气体具备一种特性，使其极其切合眼下的图谋。因其具有膨胀弹性，能够被极度压缩，从而得以将极其庞大体积的气体容纳进极狭小的空间内。因此，盛装毒气的箱匣或容器全然无需做得体积庞大；而在这一计谋中，这一点可谓至关重要。
 
@@ -2262,7 +2262,7 @@ He called Marese to look over his drawings, and to witness his experiments with 
 Theodore was delighted to have an opportunity of explaining the properties and nature of the vapour to his friend. The peculiarity of this gas was that, although an invisible fluid, it was extremely heavy﻿—it was heavier far than atmospheric air. He easily proved that a gas might be heavier than air by a well-known experiment with a vapour (not the one to be used in this case) which he poured out of a glass phial over a candle. The invisible gas descended and extinguished the candle; There was not the slightest chance of the poison-vapour escaping quickly through ports or up hatchways. It would, as it were, cling to the vessel. The pressure inside the case would cause it to issue rapidly from the aperture eaten out by the acid. It would then diffuse itself laterally, and gradually penetrate into every crevice and corner of the ship. The effect would be that one by one every person on board would inhale it, and in an instant, let the quantity breathed be never so small, down he would drop, or grow rigid as he sat﻿—unconscious was the word Theodore used as an euphemism for death. He did not mention another effect it would have, lest the horror of it should cause even Marese to falter.
 
 ===Chinese===
-他唤来马雷斯过目图纸，并亲眼见证强酸腐蚀的实验。马雷斯激赏不已；他对西奥多科学手段的信赖得到了彻底印证。不过，他依然抛出了一个疑问——这毒气当真如此剧烈猛烈，以至于区区一只三英尺见方（约 3 英尺见方）的箱匣所容纳的微薄剂量，便足以将整条船上的所有人斩尽杀绝？难道毒气不会从舷窗逸散、顺着舱口升腾蒸发，并在甲板之间穿堂风的吹拂稀释下丧失毒性吗？要知道，这些远洋轮船可是极其宽敞阔大的。
+他唤来马雷斯过目图纸，并亲眼见证强酸腐蚀的实验。马雷斯激赏不已；他对西奥多科学手段的信赖得到了彻底印证。不过，他依然抛出了一个疑问——这毒气当真如此剧毒猛烈，以至于区区一只三英尺见方（约 3 英尺见方）的箱匣所容纳的微薄剂量，便足以将整条船上的所有人斩尽杀绝？难道毒气不会从舷窗逸散、顺着舱口升腾蒸发，并在甲板之间穿堂风的吹拂稀释下丧失毒性吗？要知道，这些远洋轮船可是极其宽敞阔大的。
 
 西奥多十分欣喜能有此良机向友人阐述这股毒烟的物理特质与本性。这种气体的奇特之处在于，它虽是一种肉眼难辨的流体，比重却异乎寻常之大——远远重于周围的大气。他借用一项众所周知的实验，轻而易举地证明了气体确实可以重于空气：他将玻璃小药瓶中的某种气体（并非实战中准备使用的那种）倾倒在点燃的蜡烛上方。只见那股看不见的气体沉沉下坠，瞬间扑灭了烛火；因此，毒气决无可能通过舷窗或沿着舱口迅速逃逸。它会如附骨之疽般紧紧依附在船体内部。箱内的巨大气压会驱使它从被强酸蚀穿的孔穴中急剧喷涌而出。随后，它将沿水平方向徐徐扩散，逐步渗透进全船的每一个缝隙与角落。其结果便是，全船人员将一个接一个地吸入毒气，哪怕吸入的分量微乎其微，也会在刹那之间应声倒地，或是当场僵死在座椅之上——西奥多在措辞时委婉地用了“失去知觉”一词，来代指死亡。他并未提及该毒气所附带的另一种可怖效应，以免那等毛骨悚然的惨状连马雷斯听了都会心生犹疑。
 
@@ -2316,9 +2316,9 @@ Thus did two men deliberately plan out the destruction of several hundreds of th
 Well was it suggested by a French thinker that certain natures are incapable of feeling, incapable of remorse so long as they remain “faithful to the logic of their type”﻿—i.e. faithful to their own selfish interests and passions.
 
 ===Chinese===
-马雷斯再度追问，这毒气的威力当真如此霸道？西奥多翻查起自己的笔记薄，向他出示了一份日期距今并不遥远的报纸剪贴摘要；文中所载，欧洲各大列强（European Powers）在一次国际和会上达成决议，严禁在战争中使用某些特定的杀伤性军械——诸如特定尺寸以下的爆破榴弹或枪弹，以及可通过炮弹抛掷投射入要塞或城镇的窒息性毒气与毒烟。马雷斯这才彻底信服，认定这具机械已臻至境。
+马雷斯再度追问，这毒气的威力当真如此霸道？西奥多翻查起自己的笔记本，向他出示了一份日期距今并不遥远的报纸剪贴摘要；文中所载，欧洲各大列强（European Powers）在一次国际和会上达成决议，严禁在战争中使用某些特定的杀伤性军械——诸如特定尺寸以下的爆破榴弹或枪弹，以及可通过炮弹抛掷投射入要塞或城镇的窒息性毒气与毒烟。马雷斯这才彻底信服，认定这具机械已臻至境。
 
-就这样，两个男人处心积虑地策划着对数百名（数百同胞，近几百人）同类血肉生灵的残酷屠戮，却对自身行径即将带来的滔天苦难与浩劫，对其恶贯满盈的灭绝人性本质，未曾有过哪怕一丝一毫的反思与痛悔。
+就这样，两个男人处心积虑地策划着对数百名同类血肉生灵的残酷屠戮，却对自身行径即将带来的滔天苦难与浩劫，对其恶贯满盈的灭绝人性本质，未曾有过哪怕一丝一毫的反思与痛悔。
 
 正如一位法国思想家曾精辟指出的那样：某些天性本就麻木不仁、毫无感知之能，只要他们仍旧“忠于自身类型的逻辑”——亦即死心塌地忠于自身的私利与欲壑——他们便决不可能萌生出半点悔罪之心。
 
@@ -2494,7 +2494,7 @@ Beside these there were a numerous company of lesser men and masculine brutes, a
 End of Volume One.
 
 ===Chinese===
-在这座畸形疯长的庞大巨城地表之下，盘根错节地延伸着一套暗无天日的隧道与地下排污涵渠系统——其中某些宽阔得足以容纳一辆四轮马车并在其中驱驰，另一些则逼仄得仅堪容纳修渠工人的手腕管道。然而它们却无孔不入、四通八达。在车水马龙的繁华街市之下，在唯有鹅毛笔划过纸张的沙沙声或苍蝇撞击“窗玻璃”的嗡鸣声依稀可闻的幽静写字楼之下，在夜夜笙歌的欢畅剧院与高谈阔论的绅士俱乐部之下，整座城市几乎没有任何一寸立足之地未曾被深掘掏空、千疮百孔。
+在这座畸形疯长的庞大巨城地表之下，盘根错节地延伸着一套暗无天日的隧道与地下排污涵渠系统——其中某些宽阔得足以容纳一辆四轮马车并在其中驱驰，另一些则逼仄得仅堪容纳一只手伸入。然而它们却无孔不入、四通八达。在车水马龙的繁华街市之下，在唯有鹅毛笔划过纸张的沙沙声或苍蝇撞击“窗玻璃”的嗡鸣声依稀可闻的幽静写字楼之下，在夜夜笙歌的欢畅剧院与高谈阔论的绅士俱乐部之下，整座城市几乎没有任何一寸立足之地未曾被深掘掏空、千疮百孔。
 
 而在这些阴森的地底墓穴般的迷宫涵洞之中，繁衍生息着一个数量几乎与地表上方熙熙攘攘的人类蜂巢不相上下的庞大族群；它们在不见天日的幽暗中疯狂劳作、四处啃噬；这里已然沦为了当年啃倒古老柳树的那批毛茸茸生灵之后裔的新王国。这种灰色的下水道沟鼠（sewer-rat）在这座巍峨巨城的深渊地底日夜打洞繁衍，数量繁盛暴增到了极点。这种灰色的恶鼠比起昔日的水鼠，不知凶残恶毒了多少倍。
 
@@ -3102,7 +3102,7 @@ Agnes Lechester had returned to England to spend some time at the old Towers, an
 Jason Waldron knew that his daughter loved, and was beloved. He was no ordinary man. His life had been spent far from those moneymaking centres where, in time, the best of natures loses its original bias, and sees nothing but gold. Age, he believed, had given him some power of penetration; and in Aymer he thought he had found one in a thousand﻿—one with whom his darling daughter’s future would be safe. “He will not follow the universal idol,” thought the old man. “He will be content with art and literature, with nature and with Violet. I can see nothing in store for them but the happiest of lives.” He waited long, expecting Aymer to approach the subject in some distant manner. At last he comprehended his reluctance. “He is poor and proud﻿—he is afraid, and no wonder,” he thought. “He shall not suffer for that.”
 
 ===Chinese===
-艾格尼丝·莱切斯特（Agnes Lechester）已重返英格兰，在古老的托尔斯府邸（The Towers）盘桓些时日；她自没有忘记打听那个曾身着粗布衣裳、出现在艺术圣殿之中的年轻朝圣者。她听闻了他与沃尔德隆过从甚密，而她过去也曾同这位老先生交谈过一两回；当这对恋人缓缓策马行经她那座庄严而毫无暖意的府第下方时，她倚坐在窗前，停下手中的画笔，俯瞰着他们，不由自主地发出一声轻叹。她无法不艳羡他们的欢愉与韶华，艳羡他们那条铺满玫瑰、洒满爱意光华的前路。她大可不必嫉妒维奥莱特的美色，因为艾格尼丝·莱切斯特虽已韶华渐逝，却依然是一位雍容端庄的绝代佳人。真正令她无限神往的，是那种鲜活充盈、炽烈燃烧的生命之光。而她也由衷为这位贫苦的朝圣者寻得如此美丽的意中人而感到欣慰。因此，至少有一双眼睛，在埃默浑然不觉中，带着宁静的欣喜与赞许默默注视着他。倘若他能知晓此事，必定会获得巨大的莫大鼓舞。这若能及早促成事态的发展，或许原本可以阻止……然而，且让我们继续说下去吧。
+艾格尼丝·莱切斯特（Agnes Lechester）已重返英格兰，在古老的塔楼庄园（The Towers）盘桓些时日；她自没有忘记打听那个曾身着粗布衣裳、出现在艺术圣殿之中的年轻朝圣者。她听闻了他与沃尔德隆过从甚密，而她过去也曾同这位老先生交谈过一两回；当这对恋人缓缓策马行经她那座庄严而毫无暖意的府第下方时，她倚坐在窗前，停下手中的画笔，俯瞰着他们，不由自主地发出一声轻叹。她无法不艳羡他们的欢愉与韶华，艳羡他们那条铺满玫瑰、洒满爱意光华的前路。她大可不必嫉妒维奥莱特的美色，因为艾格尼丝·莱切斯特虽已韶华渐逝，却依然是一位雍容端庄的绝代佳人。真正令她无限神往的，是那种鲜活充盈、炽烈燃烧的生命之光。而她也由衷为这位贫苦的朝圣者寻得如此美丽的意中人而感到欣慰。因此，至少有一双眼睛，在埃默浑然不觉中，带着宁静的欣喜与赞许默默注视着他。倘若他能知晓此事，必定会获得莫大鼓舞。这若能及早促成事态的发展，或许原本可以阻止……然而，且让我们继续说下去吧。
 
 杰森·沃尔德隆（Jason Waldron）深知爱女正坠入爱河，且同样为人深爱。他绝非凡夫俗子。他毕生远离那些追逐金钱的名利场，在那种地方，再淳良的天性随着岁月流逝也会丧失本真，变得利欲熏心。他相信，阅历与年岁赋予了自己某种洞察人心的敏锐；在埃默身上，他认定自己觅得了一位千里挑一的青年——一个能让自己心爱的掌上明珠终身有托的人。“他绝不会去顶礼膜拜世人盲从的拜金偶像，”老先生心想，“他会心满意足于艺术与文学，陶醉于大自然与维奥莱特。在等待着他们的岁月里，我唯独能预见到最美满幸福的生活。”他等了很久，期盼着埃默能以某种委婉的方式挑起这个话头。最终他领悟了青年的顾虑。“他贫穷又孤傲——他心生退缩畏怯，这毫不奇怪，”他暗忖道，“决不能让他因这份纯良而受委屈。”
 
@@ -3240,7 +3240,7 @@ The breakfast was to be laid out in that very apartment the window of which open
 
 可在“世界尽头”（World’s End），女客们却乐此不疲、翻来覆去地赞颂着绸缎的华彩、蕾丝与薄纱的飘逸。一个笨嘴拙舌、毫不解风情的男子，又怎能描摹出维奥莱特的这身嫁衣在此地所引发的惊艳轰动呢？
 
-这位可人儿喜不自胜。沃尔德隆倾尽了自己的囊中积蓄——连他的老友默顿都不由得微微蹙眉——可老人却执拗地分辩道，这辈子就这么一回——唯独这一回——在大女儿维奥莱特大婚的日子里，必须准许他奢侈放纵一番。
+这位可人儿喜不自胜。沃尔德隆倾尽了自己的囊中积蓄——连他的老友默顿都不由得微微蹙眉——可老人却执拗地分辩道，这辈子就这么一回——唯独这一回——在维奥莱特大婚的日子里，必须准许他奢侈放纵一番。
 
 埃默又遭到了昔日那些折腾他的人的纠缠——如今他们虽不再冷嘲热讽、嗤笑挖苦，他却仍不得不经受一轮又一轮粗俗调侃与乡间浑话的“夹道围攻”。他宽恕了众人，并尽可能多地邀请他们前来参加婚宴早餐。
 
@@ -3318,13 +3318,13 @@ Mr. Waldron, examining the pearls with the eye of a connoisseur, valued them at
 ===Chinese===
 默顿小姐看得如痴如醉；女仆更是昏了头脑，一溜烟飞奔下楼，招呼大伙儿赶紧上楼来瞧瞧维奥莱特小姐戴上“这副亮闪闪的宝贝！”
 
-有那么一会儿，在满心的惊愕与震撼之中，赠珠之人竟被抛诸脑后。项链底下压着一张精致的粉红便笺，上面写着莱切斯特夫人（Lady Lechester）的由衷期许，盼望沃尔德隆小姐能长久佩戴她这件微薄薄礼，并祝愿她福寿安康、诸事顺遂。待到蜜月之行归来后，不知埃默·马利特*太太*（*Mrs.* Aymer Malet）能否赏脸知会一声，以便登门拜访？
+有那么一会儿，在满心的惊愕与震撼之中，赠珠之人竟被抛诸脑后。项链底下压着一张精致的粉红便笺，上面写着莱切斯特夫人（Lady Lechester）的由衷期许，盼望沃尔德隆小姐能长久佩戴她这件薄礼，并祝愿她福寿安康、诸事顺遂。待到蜜月之行归来后，不知埃默·马利特*太太*（*Mrs.* Aymer Malet）能否赏脸知会一声，以便登门拜访？
 
 维奥莱特同世间寻常女子一般，并非绝无瑕疵的完人；她天生带着一抹傲骨与自尊；能得到一位身处莱切斯特夫人这般显赫地位之人的垂青厚爱与隆重敬意，她心底确实涌起了好一阵得意与欢欣。赠予人的尊崇身世，无疑更教这份厚礼平添了数倍的身价。
 
 沃尔德隆先生亦被这份敬意深深打动。然而他却无法向赠予人当面致谢，因为那位信使刚一交托包裹，便已策马绝尘而去。新娘的身价地位本就尊贵非凡，在默顿小姐眼中登时骤升了百分之九十（ninety percent），而在底层下人们的眼里，更是陡然暴涨了一倍半（a hundred and fifty percent）。
 
-沃尔德隆先生以行家里手的眼力细细端详这串珍珠，断定其价值哪怕往最低里估算，也足值两百几尼（two hundred guineas）。昔日那位穷困潦倒的朝圣者在艺术圣殿前情不自禁淌下的斑斑热泪，如今竟当真凝结成了璀璨夺目的宝玉珍珠！
+沃尔德隆先生以行家里手的眼力细细端详这串珍珠，断定其价值哪怕往最低里估算，也足值两百基尼（two hundred guineas）。昔日那位穷困潦倒的朝圣者在艺术圣殿前情不自禁淌下的斑斑热泪，如今竟当真凝结成了璀璨夺目的宝玉珍珠！
 
 ===Original===
 The news flew over the adjacent village of Bury Wick; the servants at The Place spread it abroad, and in ten minutes it was known far and wide. The excitement was intense. Champagne was grand enough﻿—but pearls! World’s End went wild! Champagne and pearls in one day! The whole place turned out to give the bride a triumphant reception.
@@ -3356,7 +3356,7 @@ Bang! clang! shout, and hurrah! The band from Barnham struck up. “See the Conq
 ===Chinese===
 从破晓时分起，伯里教堂（Bury Church）的钟声便时断时续地回荡；每隔片刻，空中就会传来稀稀落落的滑膛枪射击声，听来宛如两军小规模交火；那是年轻的农家小伙与他们的同伴扛着鸟铳赶来，鸣枪向新人致礼敬意。
 
-然而到了十点一刻（quarter-past ten），外头陡然爆发出一阵喧腾。钟声比以往任何时刻都更加欢快欢畅地骤然轰鸣；滑膛枪一排接一排地齐射爆响，欢呼喝彩声甚至穿透了重门，直传入新娘的闺房——此时此刻，她正端坐在梳妆镜前，颈项间挂着那串莹润的珍珠。原来是默顿驾着马车威风凛凛地驰抵庄园，他的灰马鬃毛上扎满了婚礼的五彩缎带结。
+然而到了十点一刻（quarter-past ten），外头陡然爆发出一阵喧腾。钟声比以往任何时刻都更加欢快地骤然轰鸣；滑膛枪一排接一排地齐射爆响，欢呼喝彩声甚至穿透了重门，直传入新娘的闺房——此时此刻，她正端坐在梳妆镜前，颈项间挂着那串莹润的珍珠。原来是默顿驾着马车威风凛凛地驰抵庄园，他的灰马鬃毛上扎满了婚礼的五彩缎带结。
 
 砰！锵！呐喊，欢呼！巴纳姆（Barnham）雇来的管乐队轰然奏响了《看，得胜的英雄归来！》（“See the Conquering Hero comes!”）。无论此前还是此后，“世界尽头”都再未有过如此风光荣耀的良辰吉日。
 
@@ -3408,9 +3408,9 @@ For the moment she barely recognised the handsome, gentlemanly man before her. I
 
 墓园里挤满了孩童，大多是小姑娘，人人都捧着玫瑰与各色鲜花，只待新人喜结连理并肩步出时，便将花瓣撒满锦绣前路。门廊两侧各站了四名（four）鸣钟手，双手紧握着粗绳，随时准备齐声撞响洪钟，向天地宣告大礼告成。那位上了年纪的老执事也身着那套在无数场合派上过用场的黑色正装，肃立在旁。
 
-她跨进了这间小巧玲珑、却古老至极的教堂。她轻移莲步掠过古朴的洗礼盘，轻浅的足音踏过地面上镌刻着昔日骑士平卧英姿的古老黄铜浮雕板。德高望重的堂区老牧师迎上前來，晴和的日光正斜洒在他斑白的发顶。可是埃默（Aymer）身在何处？万事理当顺遂安好才是，然而她一时竟寻不见他的身影。痴情笃爱的维奥莱特原是循着往昔那副熟悉的模样寻找埃默的——那顶破旧的旧呢帽、灯芯绒长裤，以及那件她看惯了的绿外套。
+她跨进了这间小巧玲珑、却古老至极的教堂。她轻移莲步掠过古朴的洗礼盘，轻浅的足音踏过地面上镌刻着昔日骑士平卧英姿的古老黄铜浮雕板。德高望重的堂区老牧师迎上前来，晴和的日光正斜洒在他斑白的发顶。可是埃默（Aymer）身在何处？万事理当顺遂安好才是，然而她一时竟寻不见他的身影。痴情笃爱的维奥莱特原是循着往昔那副熟悉的模样寻找埃默的——那顶破旧的呢帽、灯芯绒长裤，以及那件她看惯了的绿外套。
 
-在这一瞬间，她几乎未能认出眼前这位英俊挺拔、风度翩翩的绅士。那是埃默——噢，千真万确，那就是埃默——如今穿上这身与他身份相衬的华服，他显得何等高贵不凡！她的心陡然又欢快地猛跳了一记——不由自主地迎上前去；在今日这般良辰，她的幸福还能缺少什么呢？委实再难寻出丝毫缺憾——半点也无。教堂的长椅上坐满了各阶层的女客——长座大部分都预先为她们留好——男人们则各显神通挤在站脚之处；待维奥莱特整个人完全映入眼帘时，整座教堂顿时荡漾起一阵抑制不住的由衷赞叹。她的礼服考究典雅——若与贝尔格莱维亚（Belgravia）社交场上的名媛佳丽相比固然算不得惊世骇俗；但在“世界尽头”（World’s End）——天哪，这简直就是巴黎（Paris）的风尚亲临人间！
+在这一瞬间，她几乎未能认出眼前这位英俊挺拔、风度翩翩的绅士。那是埃默——噢，千真万确，那就是埃默——如今穿上这身与他身份相衬的华服，他显得何等高贵不凡！她的心陡然又欢快地猛跳了一记——不由自主地迎上前去；在今日这般良辰，她的幸福还能缺少什么呢？委实再难寻出丝毫缺憾——半点也无。教堂的长椅上坐满了各阶层的女客——长座大部分都预先为她们留好——男人们则各显神通挤在站脚之处；待维奥莱特整个人完全映入眼帘时，整座教堂顿时荡漾起一阵抑制不住的由衷赞叹。她的礼服考究典雅——若与贝尔格拉维亚（Belgravia）社交场上的名媛佳丽相比固然算不得惊世骇俗；但在“世界尽头”（World’s End）——天哪，这简直就是巴黎（Paris）的风尚亲临人间！
 
 ===Original===
 That costume formed the one great topic of conversation for years afterwards. I know nothing of these things; but Miss Merton told me a few days ago that the bride wore a wreath of white rosebuds and myrtle upon her lovely head, and a veil of real Brussels lace. Her earrings were of rubies and diamonds﻿—a present that morning from gallant Mr. Merton. She had a plain locket (with a portrait of Waldron), and wore the splendid necklace of pearls, the gift of Lady Lechester.
@@ -3652,7 +3652,7 @@ Mr. Merton paused, and the next witness was the first person who had seen the d
 His evidence, when reduced to writing, was singularly simple, vague, and unsatisfactory. Why had he not gone to the church to see the wedding, as it appeared every single person had done, not even excepting the dog Dando? He had much desired to see the marriage of his young mistress; but being the only manservant, it was his duty to see to the wines and to the table; and at the time when the carriage started he was in the garden cutting fresh flowers, for the purpose of strewing the lady’s footpath when she returned and descended from the carriage, and also to decorate the breakfast table. How long was it after the carriage started that anything happened? It seemed barely a minute. He was in a remote part of the garden, hastily working, when﻿—almost immediately after the carriage started﻿—he happened to look up, and saw a stranger on the green in front of the house.
 
 ===Chinese===
-默顿先生（Mr. Merton）——他是自愿前來，既为了替维奥莱特看顾案情，也是出于对亡友的深情厚谊——被推选为一众见证人的代表。他宣誓作证称，他在婚礼当日十点四十五分（quarter to eleven / 10:45），即新娘向父亲辞行并领受祝福的那一刻，最后一次见到死者活着。这番简明扼要的陈词在众人心头激起了强烈的震撼。逝者当时万万未曾料到那番辞别竟成永诀，正一如往常般端坐在自己的扶手轮椅里——那轮椅任由他随心摇动——紧靠着敞开的大窗，几乎就贴在窗台上；当证人护送新娘走向马车时，他回眸一望，见死者身子微侧了过去，致使后脑勺正对着窗外。当时他摘下了天鹅绒便帽，证人料想他是在潜心默祷。这番证词自然再度引起了深深的悸动。死者头顶微秃，仅剩的一点稀疏发丝皆已斑白。那一天天气极是炎热闷燥。
+默顿先生（Mr. Merton）——他是自愿前来，既为了替维奥莱特看顾案情，也是出于对亡友的深情厚谊——被推选为一众见证人的代表。他宣誓作证称，他在婚礼当日十点四十五分（quarter to eleven / 10:45），即新娘向父亲辞行并领受祝福的那一刻，最后一次见到死者活着。这番简明扼要的陈词在众人心头激起了强烈的震撼。逝者当时万万未曾料到那番辞别竟成永诀，正一如往常般端坐在自己的扶手轮椅里——那轮椅任由他随心摇动——紧靠着敞开的大窗，几乎就贴在窗台上；当证人护送新娘走向马车时，他回眸一望，见死者身子微侧了过去，致使后脑勺正对着窗外。当时他摘下了天鹅绒便帽，证人料想他是在潜心默祷。这番证词自然再度引起了深深的悸动。死者头顶微秃，仅剩的一点稀疏发丝皆已斑白。那一天天气极是炎热闷燥。
 
 默顿先生稍作停顿，随后的证人则是案发致命袭击后第一个见到死者的人。此人便是园丁。他走上法庭时，浑身肉眼可见地剧烈颤抖，脸上仍残留着方才受惊激动的痕迹。他是一位上了年纪的老人，身着灯芯绒裤和一件磨损严重的灰色外套——并非他在婚礼那天穿的那套行头。他的名字叫爱德华·詹金斯（Edward Jenkins）。他的妻子极力恳求获准进入法庭，却遭到拒绝，只得留在门外，绞着双手不住地啜泣。这位证人心神大乱，问话极难套出清晰回答——并非出于隐瞒抗拒，而是源于惊恐与悸动。他给验尸官留下了极为不佳的印象；在场的医生察觉此情，出言提醒道，自己前不久才受死者所托替这位证人诊治过心脏疾患，死者生前对这位老仆关怀备至。然而即便是这番说辞，也未能彻底化解众人的反感——法庭上下显然已弥漫着一股对他不利的情绪。
 
@@ -3744,7 +3744,7 @@ In conclusion, he would add that the country had been scoured by the police in t
 ===Chinese===
 行医的帕克医生（Dr. Parker）是最后一名证人。他曾详加勘验过死者所受的创口。首先是颅骨顶端有一处长达三英寸（three inches long）的切割伤口，沿着头顶正中延展。这处伤口并不深，虽颇为严重，却未必足以致命。在此处伤口的末端有一小段完好未损的头皮，然而往前一英寸处（an inch farther），恰在额头最顶端，赫然有一处深可见骨的创口，已然贯穿颅骨伤及脑髓，必是在顷刻间便致人立毙。
 
-这两处奇特的创伤，恰如一人自背后悄然贴近死者、手持呈堂的柴刀猛击其光裸头颅所致的形态完全吻合。他推断行凶者所下的并非两刀，而仅是一记重击。他认为死者在挨受重击的当口，必定本能地机械挣扎起身，随即脱力向前栽倒在冰冷的地板上。他不认为死者曾遭受过多大的剧痛煎熬，因其发作迅猛，根本无暇感知。柴刀锋尖的尖端已然深刺入脑髓。他勘验过那柄柴刀，在刀刃上发现了凝结的污血以及几茎斑白的头丝。
+这两处奇特的创伤，恰如一人自背后悄然贴近死者、手持呈堂的柴刀猛击其光裸头颅所致的形态完全吻合。他推断行凶者所下的并非两刀，而仅是一记重击。他认为死者在挨受重击的当口，必定本能地机械挣扎起身，随即脱力向前栽倒在冰冷的地板上。他不认为死者曾遭受过多大的剧痛煎熬，因其发作迅猛，根本无暇感知。柴刀锋尖的尖端已然深刺入脑髓。他勘验过那柄柴刀，在刀刃上发现了凝结的污血以及几茎斑白的头发。
 
 举证环节至此告一段落，法庭随即清场——验尸官先是与在场的数名警员耳语交代了几句。
 
@@ -3782,7 +3782,7 @@ It was a noble thing. It was a truly great spectacle to see that young girl stan
 One juryman, who had served on the jury at the Quarter Sessions, remembered a great counsel in some important case laying it down as an axiom, that if a man made up a story to defend himself it was always too complete, too full of detail. Said the juryman: “If Jenkins had made up his story, he would have told us what the stranger wore, what colour hat, what sort of trousers, and every particular. There was a total absence of motive. Jenkins was a quiet, inoffensive man, whom they had all known for years and years. Very likely, indeed, for strangers to come to The Place on that day, the fame of which had been talked of everywhere. Perhaps the fellow wished to steal the plate on the breakfast table, and was surprised to find the invalid there. Hearing the gardener coming, he would make off at once, which accounted for the fact that not a single thing was stolen. Why should they condemn one of their own parish on such trivial evidence?” This was the right key, the *local* one.
 
 ===Chinese===
-“他是无辜的！”她用那副清润动听的嗓音高声呼喊道，声震屋宇。“他是清白的；放他自由吧！他侍奉亡父整整五十年（fifty years / 50年）；他们从未起过半句龃龉；他们宛如莫逆故交，哪是什么主仆尊卑。我是死者的亲生骨肉。我倾尽全副心魂向你们宣告，那个人*绝无可能*是凶手；你们若冤害了他，你们自己才是真正的杀人凶手！”
+“他是无辜的！”她用那副清润动听的嗓音高声呼喊道，声震屋宇。“他是清白的；放他自由吧！他侍奉亡父整整五十年；他们从未起过半句龃龉；他们宛如莫逆故交，哪是什么主仆尊卑。我是死者的亲生骨肉。我倾尽全副心魂向你们宣告，那个人*绝无可能*是凶手；你们若冤害了他，你们自己才是真正的杀人凶手！”
 
 言毕，她毅然转身步出房间；众人纷纷抢上前欲施以搀扶，她却紧紧依偎在埃默的臂膀上，埃默亦尽其所能以最快步履护送她返回家中。
 
@@ -3802,9 +3802,9 @@ The handcuffs were slipped on the gardener’s wrists and he was led away unresi
 As the jury emerged from the Shepherd’s Bush, which was not till afternoon﻿—for they had stayed to spend their ninepenny fees﻿—there struck on their ears a mournful sound. It was the tolling of the village bell. The medical man had recommended immediate interment. Only three days before those bells had merrily rung for the daughter’s bridal; now they tolled for the father’s burial. They hastened to the church and watched the solemn ceremony. The low broken voice of the vicar failed at the words, as they stood by the open vault﻿—“He cometh up, and is cut down, like a flower; he fleeth as it were a shadow﻿ ﻿… In the midst of life we are in death;” and the rest of the service was nearly inaudible.
 
 ===Chinese===
-待验尸官终于被请回堂前时，陪审团首席团长（foreman）递呈予他的裁决令他瞠目结舌——“遭不明身份之一人或数人蓄意谋杀（Wilful murder against a person, or persons, unknown）”。他苦口婆心地同他们据理力争，却无济于事；十二名陪审员（the twelve）已然心意已决，坚如磐石。验尸官只得无可奈何、老大不情愿地接受了这一裁断！
+待验尸官终于被请回堂前时，陪审团首席团长（foreman）递呈予他的裁决令他瞠目结舌——“遭不明身份之一人或数人蓄意谋杀（Wilful murder against a person, or persons, unknown）”。他苦口婆心地同他们据理力争，却无济于事；十二名陪审员（the twelve）已然铁了心，坚如磐石。验尸官只得无可奈何、老大不情愿地接受了这一裁断！
 
-可怜的萨莉迎來了转瞬即逝的狂喜，一把搂住丈夫的脖颈失声痛哭；然而那喜悦不过是白驹过隙。仅仅一分钟后，在场的巡警警长便伸手拍了拍詹金斯的肩膀，以涉嫌谋杀的罪名当场将他拘押收监。
+可怜的萨莉迎来了转瞬即逝的狂喜，一把搂住丈夫的脖颈失声痛哭；然而那喜悦不过是白驹过隙。仅仅一分钟后，在场的巡警警长便伸手拍了拍詹金斯的肩膀，以涉嫌谋杀的罪名当场将他拘押收监。
 
 这便是英国法律在此类案件中的乖张诡异之处。一名嫌疑犯必须连闯两道关卡（two bodies）——其一是验尸官陪审团；其二则是地方治安法官。不知有多少可怜虫侥幸逃过了前者的裁决，却终究落入了后者的罗网，步向万劫不复的深渊。
 
@@ -3874,7 +3874,7 @@ His sons and daughters gathered round him; all were at hand except the eldest, A
 ===Chinese===
 那天清晨天色阴寒，地面虽未彻底冻硬，局部却结着乡间所谓微带脆冰的“鸭霜”（duck’s frost）。马蹄踩在被平齐锯断的榆树树墩上猛地一滑，连人带马沉重地侧翻摔倒在地。
 
-依常理而言，即便跌了这一跤他也未必会遭大祸——毕竟在猎场上坠马就如同灌木丛里的黑莓一般寻常无奇——若非横亘着那截榆树躯干的话。不知怎的，他的后背狠狠撞在横倒的树干上，身上还死死压着整匹马的重量，脊椎当场断裂折断。人们用一副粗木柴栅（hurdle）将他抬运回家，他人尚有一息存留，神智也十分清醒。
+依常理而言，即便跌了这一跤他也未必会遭大祸——毕竟在猎场上坠马就如同灌木丛里的黑莓一般寻常无奇——若非横亘着那截榆树躯干的话。不知怎的，他的后背狠狠撞在横倒的树干上，身上还死死压着整匹马的重量，脊椎当场折断。人们用一副粗木柴栅（hurdle）将他抬运回家，他人尚有一息存留，神智也十分清醒。
 
 再没有比眼前这幅景象更教人悚然痛心的了：这位平日魁梧壮硕的汉子瘫卧在床榻之上，神智清晰，偶尔微弱地吐出只言片语，周身不见任何显眼的皮肉创口，却已然铁定踏入了死神的幽谷。
 
@@ -3970,7 +3970,7 @@ She shook her head.
 ===Chinese===
 默顿率先赶抵贝尔思罗普农场（Belthrop Farm），却终究迟了一步。约瑟夫·赫林已经气绝身亡。他临终前甚至未能听进牧师的一句悼词——然而在康健之年，他处处显露出的分明是个善良、甚至颇为虔诚的好人。为何在临终的床榻上，他的心智竟会如此怪异地扭曲执拗？
 
-“噢！阿尔伯特——阿尔伯特，我的儿啊，我的儿！你究竟为何拖延耽搁啊？”可怜的赫林太太见他迈进门坎，顿时失声痛哭道。
+“噢！阿尔伯特——阿尔伯特，我的儿啊，我的儿！你究竟为何拖延耽搁啊？”可怜的赫林太太见他迈进门槛，顿时失声痛哭道。
 
 “父亲？”阿尔伯特试探着发问。
 
@@ -4044,7 +4044,7 @@ Once back at Belthrop, a kind of family council was held. Merton was sent for, b
 ===Chinese===
 两兄弟骇得目瞪口呆。他们火速赶回本庄，同打理贝尔思罗普农场的四弟商讨此事。他们实在参不透阿尔伯特究竟从何处弄来如此巨额的现款。最终，一个不容回避的推论逼到了眼前——老父向沃尔德隆借来的那三千镑（three thousand pounds），必定是私下借给了阿尔伯特！他们猛然回想起来，早先曾隐约听闻阿尔伯特打探到一桩门路，打算在他那本就庞大的租约田产之外，再兼并一处新农场。
 
-这便是隐匿的谜底——可怜的老约瑟夫本就不通账务，将钱尽数交到了阿尔伯特手中；老汉压根未料到死期将至，便将订立正式契据之事一拖再拖。兄弟几人片刻也不耽搁，结队直奔阿尔伯特的府邸。阿尔伯特却态度傲慢轻慢，全然矢口否认自己拿过这笔钱，反唇相讥教他们拿出证据来，最后甚至出言恫吓，扬言倘若他们敢在郡里造谣生事，便要告他们诽谤构陷。这简直欺人太甚。
+这便是隐匿的谜底——可怜的老约瑟夫本就不通账务，将钱尽数交到了阿尔伯特手中；老汉压根未料到死期将至，便将订立正式契据之事一拖再拖。兄弟几人片刻也不耽搁，结队直奔阿尔伯特的府邸。阿尔伯特却态度轻慢敷衍，全然矢口否认自己拿过这笔钱，反唇相讥教他们拿出证据来，最后甚至出言恫吓，扬言倘若他们敢在郡里造谣生事，便要告他们诽谤构陷。这简直欺人太甚。
 
 笔录这等骨肉相残的丑事着实令人痛心疾首；然而世情如此，不可不录。恶言相向旋即演变成了老拳相加；长子与次子当场大打出手扭打成一团，二人皆是壮硕的汉子，彼此被揍得鼻青脸肿。其余几位兄弟因痛失家产而怒火中烧，非但不劝阻，反而在旁为次兄摇旗呐喊，甚至脱去上衣摩拳擦掌，只待次兄力竭便要接替轮番上阵。恰在此刻，早料到大难临头的可怜的约瑟夫·赫林老太太驱着一辆小马车飞驰而至，不顾一切地飞身扑入扭打的二人当中。老太太硬生生挨了一记重拳，却终于将二人拉扯开来；弟兄们各自比划着凶狠的恐吓手势悻悻散去。
 
@@ -4074,7 +4074,7 @@ It was a strange and exceptional case, perhaps unequalled. Morally, Violet felt 
 
 或许，他们共同度过的那整个欢悦夏季——漫步林间，在山毛榉与冷杉树下写生作画；那整个欢欣冬季，伴着琴瑟乐音与欢歌笑语；还有那整个明媚春日里的策马徜徉——这一切在二人心间激起的爱意，都比不上这几周悲苦岁月所唤醒的深沉而坚贞的挚爱，而这几周，恰是他们人生岁序中的第一道寒霜。他们朝夕相伴，形影不离；如今二人都已成了孤儿，除了彼此之外别无依傍。在彼此眼中，他们理所当然地化作了对方的一切。
 
-二人之间有一桩话题从未被提及，那便是那场半途腰折的婚礼。这对维奥莱特而言太过痛心，对埃默而言又是个过于微妙敏感而难以启齿的由头。这件事沉甸甸地压在彼此的心头，却谁也没有挑明。他们可以说成了婚，却又算不上真正成婚。从某种意义上而言——就婚告公示（publication of the banns）而言；就结队前往教堂的盛大仪仗、亲友的赞同应允以及乡邻众人的莅临见证而言——从这些意义上说，他们确实已经成婚。然而，那句庄重的誓词“我愿意”（“I will”）却始终未曾从维奥莱特的唇边吐露，尽管那双唇曾无比渴望宣说此誓；尤为要紧的是，那枚结婚戒指从未戴上她的手指。况且，那枚戒指如今也下落不明。他们只算得上成了一半的婚。
+二人之间有一桩话题从未被提及，那便是那场半途夭折的婚礼。这对维奥莱特而言太过痛心，对埃默而言又是个过于微妙敏感而难以启齿的由头。这件事沉甸甸地压在彼此的心头，却谁也没有挑明。他们可以说成了婚，却又算不上真正成婚。从某种意义上而言——就婚告公示（publication of the banns）而言；就结队前往教堂的盛大仪仗、亲友的赞同应允以及乡邻众人的莅临见证而言——从这些意义上说，他们确实已经成婚。然而，那句庄重的誓词“我愿意”（“I will”）却始终未曾从维奥莱特的唇边吐露，尽管那双唇曾无比渴望宣说此誓；尤为要紧的是，那枚结婚戒指从未戴上她的手指。况且，那枚戒指如今也下落不明。他们只算得上成了一半的婚。
 
 这是个奇异而罕见的境况，在世间或许绝无仅有。在道义情分上，维奥莱特深觉自己已然属于他；但在法律名分上，埃默却唯恐她并不属于自己。他之所以心怀忧惧，是因为他深知，在那恐怖之日的惨痛记忆有所缓和、略微褪色之前，绝无可能说动维奥莱特重历一次大婚仪式。那或许需要数月，甚至数年之久。于他而言，这份失落沮丧几乎沉重得教人难以承受。明明近在咫尺，明明已将毕生至宝触手可及，却被命运那只冷酷无情的大手猛然拂落一旁。
 
@@ -4198,7 +4198,7 @@ Esther saw that her mission was accomplished, and the reaction set in. She becam
 
 “断不可如此，”她说，“万万绝不能这样。我定要——我们定要——依照我父亲必会决断的方式去行事。无辜之人绝不可代罪人受过。我们——埃默与我——愿意放弃我们的债权索赔。回你家去告诉他们，教他们宽心，莫要惧怕。”
 
-埃丝特眼见此行不辱使命，紧绷的心弦骤然松懈，随之而来的便是猛烈的虚脱反扑。她登时发起高热病倒了。维奥莱特命人将她抬上楼去悉心照料。屋里只剩下了埃默一人。他缓缓走到窗前，推开百叶护窗，向外凝望。低垂的碎云在天际疾驰掠过，惨淡的孤月时而隐没云间，时而透出一抹苍白虚弱的光芒。他胸膛里的那颗心满是苦楚。他对自己亲口首肯的放弃债权之举未有一丝悔意；他深觉此乃人间正道，至公至义。然而，这无疑是一记毁天灭地的沉重打击。它将他脚底赖以立足的立足之地连根彻底斩断。
+埃丝特眼见此行不辱使命，紧绷的心弦骤然松懈，随之而来的便是猛烈的虚脱反扑。她登时发起高热病倒了。维奥莱特命人将她抬上楼去悉心照料。屋里只剩下了埃默一人。他缓缓走到窗前，推开百叶护窗，向外凝望。低垂的碎云在天际疾驰掠过，惨淡的孤月时而隐没云间，时而透出一抹苍白虚弱的光芒。他胸膛里的那颗心满是苦楚。他对自己亲口首肯的放弃债权之举未有一丝悔意；他深觉此乃人间正道，至公至义。然而，这无疑是一记毁天灭地的沉重打击。它将他脚底赖以立足之地彻底斩断。
 
 ===Original===
 The poor fellow﻿—he was poor Aymer again now﻿—looked forward to the future. What could he do? The talents he possessed were useless, or nearly useless, in a pecuniary sense. Unable to earn sufficient to support himself, how could he marry Violet? The thought was maddening. To continue in the old, old life at Wick Farm without a prospect was impossible. To wander a beggar from door to door would be preferable. When he found that Violet could not leave Esther, he walked home to Wick Farm; over the wild and open Downs, and his heart went up in a great and bitter cry.
@@ -4342,7 +4342,7 @@ He lingered long with her that evening, longer than he had ever done before; it 
 
 埃默听闻事情的来龙去脉后喜出望外，坚决主张维奥莱特接受这份邀请。维奥莱特的孤立无援，以及她日渐尴尬窘迫的处境，曾令他忧心如焚。他不知该如何为她排忧解难。如今总算有了一条出路——至少是一处暂时的避风港湾。顾不得他自己了——想必他时常还能见上她一面；只要她平安顺遂、起居舒适，他便心满意足了，甚至远比他们眼下这般无拘无束的幽会要快慰得多——尽管说出这话时，他禁不住轻叹了一声。
 
-那一晚，他长久地流连在她身边，比以往任何时候都要缠绵长久；这或许是他们在这栋老宅里共度的最后一个夜晚了；尽管这里曾见证过惨烈的惨剧，但对他们而言依然无比珍贵。分别的时刻终究还是到来了。那一夜横穿唐斯丘陵（Downs）的归途，是他有生以来走得最凄楚的一程。山峦笼罩在浓重的雾霭之中——全凭本能与长年的熟稔，他才勉强辨认出小径——难以驱散的阴郁沉沉压在他心头。连冷杉树都陷入了死寂；没有一丝微风拂动树梢，发出那在驻足倾听者耳中意味深长的低低叹息。
+那一晚，他长久地流连在她身边，比以往任何时候都要缠绵长久；这或许是他们在这栋老宅里共度的最后一个夜晚了；尽管这里曾见证过骇人的惨剧，但对他们而言依然无比珍贵。分别的时刻终究还是到来了。那一夜横穿唐斯丘陵（Downs）的归途，是他有生以来走得最凄楚的一程。山峦笼罩在浓重的雾霭之中——全凭本能与长年的熟稔，他才勉强辨认出小径——难以驱散的阴郁沉沉压在他心头。连冷杉树都陷入了死寂；没有一丝微风拂动树梢，发出那在驻足倾听者耳中意味深长的低低叹息。
 
 ===Original===
 The morrow was brighter; there was a little sunshine, clouded and feeble, but still there was a little. It would be difficult to explain the process by which it came about. There are means of communication between persons without direct words. Thus it happened that almost by a species of volition, Agnes Lechester, Violet, and Aymer, before the hour to depart arrived, walked slowly and mournfully to the old, old church, across the meadows by the well-worn path, which the morning’s frost had left hard and dry. Since that terrible day Violet had never been﻿—she could not. But now, somehow, with this newly-found companion, strengthened by two loving hearts, one on either side, it seemed to her as if a holy peace might perhaps descend upon her if she could visit her father’s tomb.
@@ -4393,11 +4393,11 @@ If these were useless, of what good was it to complete this book he was writing?
 He went. Broughton received him kindly, and explained that he wanted a clerk, not so much for technical work as for correspondence, and to give general assistance. Aymer being a novice and completely ignorant of such duties, could not of course expect much salary. However, he would have thirty-five shillings per week. This offer was made partly through Lady Lechester’s influence, partly out of the interest he himself took in Aymer. But a true lawyer, he could not help doing even good as cheaply as possible. Aymer thanked him, and accepted the post.
 
 ===Chinese===
-在先前那笔匿名馈赠的丰厚赠金中，他手头还剩下十五英镑（15 磅）。对此他节俭至极；这是他的本钱，是他的一切。他盘算着用这笔钱前往伦敦（London）谋个差事。他只等眼下正在着手的一部作品完工便启程动身。如今维奥莱特已去，“世界尽头”（World’s End）再无任何留恋之处；莫如毅然走出去直面严酷的现实，将其彻底征服。
+在先前那笔匿名馈赠的丰厚赠金中，他手头还剩下十五英镑。对此他节俭至极；这是他的本钱，是他的一切。他盘算着用这笔钱前往伦敦（London）谋个差事。他只等眼下正在着手的一部作品完工便启程动身。如今维奥莱特已去，“世界尽头”（World’s End）再无任何留恋之处；莫如毅然走出去直面严酷的现实，将其彻底征服。
 
 然而随着日子一天天过去，当书稿完成过半之时，一股致命的绝望仿佛攫住了他。这一切究竟有何用处？每逢那姗姗来迟的邮差抵达这处几乎被世人遗忘的角落，送回来的无一不是被退回、被鄙弃的文稿。人家对他说，他的素描画稿“欠缺神韵”；他的文字作品“不够精到，满是仓促草就的痕迹”。
 
-倘若那些心血皆化作泡影，把手头这部正在写的书稿写完又有何益处？到头来不过又添一桩令人心碎的失望罢了。他不再拆阅来信；随手将其撇在一旁。有一两天工夫他什么也不做——只是在空旷辽阔的唐斯丘陵上漫无目的地游荡，试图从大自然中寻觅藉慰，却一无所获。最后，他自责缺少毅力与气魄，才又重新坐下来伏案工作。因此，直到信函送达两天之后，他才从与其他信件一道被抛置一旁的信堆里，读到了下面这封信函：——
+倘若那些心血皆化作泡影，把手头这部正在写的书稿写完又有何益处？到头来不过又添一桩令人心碎的失望罢了。他不再拆阅来信；随手将其撇在一旁。有一两天工夫他什么也不做——只是在空旷辽阔的唐斯丘陵上漫无目的地游荡，试图从大自然中寻觅慰藉，却一无所获。最后，他自责缺少毅力与气魄，才又重新坐下来伏案工作。因此，直到信函送达两天之后，他才从与其他信件一道被抛置一旁的信堆里，读到了下面这封信函：——
 
 > “尊敬的先生——受布劳顿先生所托，请您在方便之时尽早前去拜会。他手头有一份差事可提供给您。
 > “此致，敬礼，等等。”
@@ -4442,9 +4442,9 @@ Justice meant a decision according to the law, and not according to the right or
 ===Chinese===
 所有这些先例、规则与裁决——这成千上万（10000 种）幽微精细的区分——极像是一局国际象棋的法规与弈则。它们规定着兵卒应当如何走子，或者主教应当如何换位。在他看来，法学之术宛如一场关乎重大的弈局，只不过棋盘上的棋子皆是活生生的人类生灵。
 
-这些微妙的甄别与专门的划分，看似徒具繁文缛节的形式，实则深具深意，且意味深长。随同他的雇主布劳顿先生出入巴纳姆（Barnham）的简易治安法庭，他亲眼目睹了世人的公理与是非、悲苦或欢愉，几乎全系于一字之诡辩，或是笔端的一丝偶然差池。这是一场博弈——一场需要经年研习、过目不忘的铁石记忆、敏锐观察以及更迅疾决断的博弈；而他厌恶它——厌恶它，恰是因为是非曲直在这里仿佛微不足道。真理，以及他素来所坚信的公道与正义，在这里早已被彻底抛诸脑后。
+这些微妙的甄别与专门的划分，看似徒具繁文缛节的形式，实则别具深意，且意味深长。随同他的雇主布劳顿先生出入巴纳姆（Barnham）的简易治安法庭，他亲眼目睹了世人的公理与是非、悲苦或欢愉，几乎全系于一字之诡辩，或是笔端的一丝偶然差池。这是一场博弈——一场需要经年研习、过目不忘的铁石记忆、敏锐观察以及更迅疾决断的博弈；而他厌恶它——厌恶它，恰是因为是非曲直在这里仿佛微不足道。真理，以及他素来所坚信的公道与正义，在这里早已被彻底抛诸脑后。
 
-胜诉获胜的，往往并非占理的一方。倘若公道便能定输赢，世间要律师又有何用？赢家往往是占得律法条文便宜之人，且仅仅依仗条文而已。他甚至亲耳听闻治安推官乃至尊贵的法官当庭喟叹，惋惜律法竟逼迫他们做出悖离眼前讼案真正正义的判决。
+胜诉的，往往并非占理的一方。倘若公道便能定输赢，世间要律师又有何用？赢家往往是占得律法条文便宜之人，且仅仅依仗条文而已。他甚至亲耳听闻治安推官乃至尊贵的法官当庭喟叹，惋惜律法竟逼迫他们做出悖离眼前讼案真正正义的判决。
 
 他渐渐洞悉了一桩耸人听闻的荒谬真相：在法学辞令那浩繁庞杂的体系中——一套庞大到需要专门辞典去索解的体系——竟然没有一个词能够表达他心目中所理解的正义；甚至连一个字眼都找不出来！
 
@@ -4550,7 +4550,7 @@ Albert Herring had the reputation of being a hard master, and it was well deserv
 
 历经饥寒交迫与四处颠沛，终于精疲力竭、走投无路的他，不得不接受了阿尔伯特·赫林（Albert Herring）开出的仅仅相当于童工的微薄工钱，赫林随后派出一辆大车拉走了他的家当。
 
-阿尔伯特·赫林素来以刻薄苛虐的主家闻名遐迩，而这一恶名委实名副其实。沉重的苦役、漫长的工时、微薄的薪资，连这丁点工钱也是给得抠抠搜搜，还动辄找寻微不足道的借口克扣克扣——正是这副做派，让他招致了所有劳苦长工的痛恨。然而令人匪夷所思的是，工人们却总是甘愿去为他卖命。这是世间司空见惯的一桩怪诞景象——最恶劣苛刻的主家，手底下却往往永远不缺蜂拥而来的雇工。
+阿尔伯特·赫林素来以刻薄苛虐的主家闻名遐迩，而这一恶名委实名副其实。沉重的苦役、漫长的工时、微薄的薪资，连这丁点工钱也是给得抠抠搜搜，还动辄找寻微不足道的借口克扣——正是这副做派，让他招致了所有劳苦长工的痛恨。然而令人匪夷所思的是，工人们却总是甘愿去为他卖命。这是世间司空见惯的一桩怪诞景象——最恶劣苛刻的主家，手底下却往往永远不缺蜂拥而来的雇工。
 
 ===Original===
 With Jenkins it was a matter of necessity. If he could not get work he must starve or go into the union﻿—dreaded almost as much as the prison. Albert kept him several days after his application﻿—he would see about it﻿—he was in no hurry. He laid much stress upon the gardener’s age, though the other assured him that willingness would compensate for that Jenkins had been a gardener, not a labourer. It was doubtful if he would understand his duties if he was put on to cut a hedge.
@@ -4588,7 +4588,7 @@ Aymer certainly was not a model young man. Without a doubt, if he had been place
 
 然而，尽管他对法律深恶痛绝，却也身不由己地沾染了些许法律皮毛，而这些微末伎俩在日后倒证明极有用处。从“世界尽头”（World’s End）走出来的这一转变，在另一层面上亦对他大有裨益——这让他大开眼界，见识了许多他此前从未料想过的世态。若换作以往，他的秉性往往是把大多数人的话直截了当地信以为真。这在那时代的年轻男子听来或许显得稚气可笑，那些年轻人惯于出入台球房、赛马场、牌局、酒肆饭庄以及一切游人辐辏之所，自然耳濡目染地积攒了大量人情世故，至少足以让他们的父母为之瞠目结舌。
 
-埃默固然算不上什么典范青年。毫无疑问，倘若他置身于这等享乐俯拾皆是的环境，他多半也会同龄人那般随波逐流；然而造化弄人，他偏偏隐居在“世界尽头”，彻底与社交圈隔绝，全然没有这等机缘。在布劳顿（Broughton）的事务所待了约莫一个月后，他的眼界渐开，看清了世事表象之下与其外露的面目实有天壤之别。他不再轻易相信旁人嘴上说的或做的是出于他们想让外人看到的那番用意，也开始养成一种习惯：凡旁人往自己脸上贴的金，他都要在心底狠狠打上个大大的折扣。
+埃默固然算不上什么典范青年。毫无疑问，倘若他置身于这等享乐俯拾皆是的环境，他多半也会像同龄人那般随波逐流；然而造化弄人，他偏偏隐居在“世界尽头”，彻底与社交圈隔绝，全然没有这等机缘。在布劳顿（Broughton）的事务所待了约莫一个月后，他的眼界渐开，看清了世事表象之下与其外露的面目实有天壤之别。他不再轻易相信旁人嘴上说的或做的是出于他们想让外人看到的那番用意，也开始养成一种习惯：凡旁人往自己脸上贴的金，他都要在心底狠狠打上个大大的折扣。
 
 ===Original===
 He had been three times to see Violet﻿—staying only a few hours﻿—and was agreeably surprised with the pleasant reception he received from Lady Lechester, who took an opportunity of informing him privately that she wished Violet to continue with her. Violet was well, but dull. She was no sentimental heroine to pine away at separation from Aymer; but it was only natural that she should miss the old associations. Particularly she begged Aymer not to overwork himself at night with his private labour.
@@ -4686,7 +4686,7 @@ News came at last that the claimants were assembling at Imola; then the date of 
 ===Chinese===
 召集家族联合大会的日子日益临近，安东尼·巴斯克利特寄来的信函也愈发频繁。埃默如今得以每日读到报章，且读得极为细致；报纸开始辟出专栏刊登筹备盛况的报道，部分报社甚至提前向斯脱明翰派出了特派记者，通过连篇累牍的特写描摹这座城市，将埃默的好奇心撩拨到了顶点。
 
-消息终于传来，各路索赔继承人正在伊莫拉（Imola）集结；随后，“卢卡”号（*Lucca*）起航的预定日期来临并过去了。众人深信轮船必定已在当日准时扬帆，因船东签有契约，须在指定日期前将受托运送的金银硬通货交付至伦敦，而这批巨资即将来临的风声早已在伦敦金融市场上激起了肉眼可见的波澜。七十万英镑（70 万镑 / 700,000 镑）的金币、金条与墨西哥鹰洋（Mexican dollars），绝非能在两国之间骤然调动而不致在交易所引起剧烈动荡的微末之数。若不能如期启航，“卢卡”号的船东依约将承担巨额违约罚金。因此，尽管伦敦方面尚未收到关于启航的确切通报，却无人怀疑“卢卡”号已然出海，盖因适逢大西洋海底电缆发生故障，而当年的电缆线路远不如今日这般纵横密布。即便如此，也绝无人对她在海上破浪航行产生分毫怀疑；一家声名远播的图画报刊甚至刊出预告，称其麾下一名特派画师已随船同行，一俟靠岸登埠，便将向公众呈上海上见闻的速写图绘、索赔人众生相及其他趣味盎然的特写。坊间亦普遍获悉，继承人已驾着自己的游艇从纽约启航，为这艘巨轮护航同行。
+消息终于传来，各路索赔继承人正在伊莫拉（Imola）集结；随后，“卢卡”号（*Lucca*）起航的预定日期来临并过去了。众人深信轮船必定已在当日准时扬帆，因船东签有契约，须在指定日期前将受托运送的金银硬通货交付至伦敦，而这批巨资即将来临的风声早已在伦敦金融市场上激起了肉眼可见的波澜。七十万英镑的金币、金条与墨西哥鹰洋（Mexican dollars），绝非能在两国之间骤然调动而不致在交易所引起剧烈动荡的微末之数。若不能如期启航，“卢卡”号的船东依约将承担巨额违约罚金。因此，尽管伦敦方面尚未收到关于启航的确切通报，却无人怀疑“卢卡”号已然出海，盖因适逢大西洋海底电缆发生故障，而当年的电缆线路远不如今日这般纵横密布。即便如此，也绝无人对她在海上破浪航行产生分毫怀疑；一家声名远播的图画报刊甚至刊出预告，称其麾下一名特派画师已随船同行，一俟靠岸登埠，便将向公众呈上海上见闻的速写图绘、索赔人众生相及其他趣味盎然的特写。坊间亦普遍获悉，继承人已驾着自己的游艇从纽约启航，为这艘巨轮护航同行。
 
 ===Original===
 What was Aymer’s surprise and regret, upon opening the paper on the second morning after, to see the following telegram, one of the cables having got into partial working order again:﻿—
@@ -4730,11 +4730,11 @@ For two days they were without intelligence at Barnham and Stirmingham, the cabl
 Presently the papers came and contained the same announcement, though they one and all expressed a strong doubt as to the accuracy of the news. By-and-by down came a second edition of the *Telegraph*, repeating the former telegram, with additional particulars. By night it was known as a fact over the length and breadth of the world, that the *Lucca* had been found lying like a log upon the waste of waters with a crew of corpses﻿—a veritable ship of the Dead. The ghastly news was only too true. Excitement rose to the highest pitch; edition after edition of the papers sold out; men congregated in groups, discussing this new horror which had saddened civilisation. All were completely in the dark as to how it had happened, and in the eagerness for further insight the brief telegram announcing that the claimants had started on board the *Saskatchewan* was overlooked. There were plenty, however, who pointed out to each other the fortunate escape the claimants had had. If the snow had not fallen on that particular night; if the wires had not been broken by the falling posts; if the pine tree had fallen on one side instead of crossing the line, they would in all human probability have one and all shared the fate of those on board the *Lucca*.
 
 ===Chinese===
-“萨斯喀彻温”号（*Saskatchewan*）定于下周五启航。众索赔人在历经千难万险、绕了一个巨大的大弯之后，终于在周日抵达了纽约。如此一来，家族大会已无法在元旦当天举行第一次会议，预计延期至 1 月 6 日（1月6日，即第十二夜，Twelfth Day）方能正式开议。
+“萨斯喀彻温”号（*Saskatchewan*）定于下周五启航。众索赔人在历经千难万险、绕了一个大弯之后，终于在周日抵达了纽约。如此一来，家族大会已无法在元旦当天举行第一次会议，预计延期至 1 月 6 日（第十二日，Twelfth Day）方能正式开议。
 
-大西洋海底电缆再次发生故障，使得巴纳姆（Barnham）与斯脱明翰（Stirmingham）连续两天（2 天）音讯断绝；直至第三天清晨七点（7 点），埃默（Aymer）被紧急传唤至布劳顿先生（Mr. Broughton）的私宅。彼时伦敦各家日报尚未送达，布劳顿却已接获一封来自肖、肖与辛普森律师行（Shaw, Shaw, and Simson）的私人密电，上面传来了一则极其惊人的骇人消息：马雷斯·巴斯克特先生（Mr. Marese Baskette）的私人游艇，已将沦为无人弃船的“卢卡”号（*Lucca*）蒸汽轮船拖回了港口——那艘巨轮在远洋深海中漂泊待毙时被游艇发现，船上每一位乘客与每一名船员，竟然已全数毙命。
+大西洋海底电缆再次发生故障，使得巴纳姆（Barnham）与斯脱明翰（Stirmingham）连续两天（2 天）音讯断绝；直至第三天清晨七点（7 点），埃默（Aymer）被紧急传唤至布劳顿先生（Mr. Broughton）的私宅。彼时伦敦各家日报尚未送达，布劳顿却已接获一封来自肖、肖与辛普森律师行（Shaw, Shaw, and Simson）的私人密电，上面传来了一则极其骇人的消息：马雷斯·巴斯克特先生（Mr. Marese Baskette）的私人游艇，已将沦为无人弃船的“卢卡”号（*Lucca*）蒸汽轮船拖回了港口——那艘巨轮在远洋深海中漂泊待毙时被游艇发现，船上每一位乘客与每一名船员，竟然已全数毙命。
 
-未几报纸送达，各报皆刊载了同一条通告，尽管字里行间无一例外地对消息的真伪深表怀疑。不久，《每日电讯报》（*Telegraph*）的增刊加印版送至，重申了此前的电报内容，并披露了更多详尽细节。入夜时分，这一惨案已作为无可置疑的事实传遍了全球每一个角落：“卢卡”号宛如一截浮木般横卧在茫茫沧海之上，船上尽是一具具死尸——俨然是一艘名副其实的“幽灵死者之船”。这骇人听闻的噩耗不幸确凿无疑。举世的震惊与激愤达到了顶点；报刊出一版脱销一版；人们三五成群聚在街头巷尾，议论着这桩令整个文明世界为之悲恸沉痛的惨剧。对于惨案究竟因何而生，举世上下全然茫无头绪；而在众人急切渴求进一步内情的狂热之中，那一封宣布众索赔人已搭乘“萨斯喀彻温”号启航的简短电讯，竟被彻底忽视了。然而，仍有许多人互相惊叹众索赔人何其死里逃生。倘若那一夜未降下漫天风雪；倘若电线杆未曾折断压毁电线；倘若那株松树倒向路旁而非横截铁轨，那么依照凡间的一切常理，他们所有人本该全数在劫难逃，沦为与“卢卡”号上冤魂相同的下场。
+未几报纸送达，各报皆刊载了同一条通告，尽管字里行间无一例外地对消息的真伪深表怀疑。不久，《每日电讯报》（*Telegraph*）的增刊加印版送至，重申了此前的电报内容，并披露了更多详尽细节。入夜时分，这一惨案已作为无可置疑的事实传遍了全球每一个角落：“卢卡”号宛如一截浮木般横卧在茫茫沧海之上，船上尽是一具具死尸——俨然是一艘名副其实的“幽灵死者之船”。这骇人听闻的噩耗不幸确凿无疑。举世的震惊与激愤达到了顶点；报刊出一版脱销一版；人们三五成群聚在街头巷尾，议论着这桩令整个文明世界为之悲恸的惨剧。对于惨案究竟因何而生，举世上下全然茫无头绪；而在众人急切渴求进一步内情的狂热之中，那一封宣布众索赔人已搭乘“萨斯喀彻温”号启航的简短电讯，竟被彻底忽视了。然而，仍有许多人互相惊叹众索赔人何其死里逃生。倘若那一夜未降下漫天风雪；倘若电线杆未曾折断压毁电线；倘若那株松树倒向路旁而非横截铁轨，那么依照凡间的一切常理，他们所有人本该全数在劫难逃，沦为与“卢卡”号上冤魂相同的下场。
 
 ===Original===
 Only one circumstance caused any abatement of the intense alarm which this fearful occurrence created. It was this: The greater portion of the space allotted for passenger accommodation on the *Lucca* had been taken by Marese for the claimants, and as it was not certain up to the last moment whether they would come or not, the ship started with less than a third of her full complement of passengers. There was not, therefore, such a death-roll as might have been; but, even as it was, it was extended enough.
@@ -4852,7 +4852,7 @@ Aymer read it with the deepest interest. It ran:﻿—
 
 > “他们确乎照此行事，其间甚至一度以信号呼叫该轮通话，对方应答：‘一切安好。’整整一日，两船相距皆不足半英里（0.5 英里）；入夜后月华如水，‘第戎之荣光’号紧随其尾流破浪前行，直至清晨四点（4 点）光景，海面上如常骤起浓雾。唯恐两船发生相撞，游艇船长遂将航速减缓至约六节（6 节），并将航向略微偏向右舷，稍避开前方的轮船。
 
-> “大雾弥漫极为浓厚，直至过午时分方才豁然消散，众人放眼望去，视线内可见七八艘帆船（7 到 8 艘帆船），其中之一正是在其左舷前方的‘卢卡’号，距其约四英里（4 英里）。她如常保持着极快的航速，加之海面风平浪静，足足跑出了十三节（13 节）的速度。‘第戎之荣光’号旋即加足马力，及至下午三点（3 点）时已逼近至相距一英里半（1.5 英里）之内。其时‘卢卡’号正向正东航行，游艇紧随其尾浪。风向偏西微带南意，而在‘卢卡’号正前方，横陈着一艘扬起满帆的巨型横帆船（square-rigged ship），但因微风轻拂，那船几乎裹足难行。
+> “大雾弥漫极为浓厚，直至过午时分方才豁然消散，众人放眼望去，视线内可见七八艘船只，其中之一正是在其左舷前方的‘卢卡’号，距其约四英里（4 英里）。她如常保持着极快的航速，加之海面风平浪静，足足跑出了十三节（13 节）的速度。‘第戎之荣光’号旋即加足马力，及至下午三点（3 点）时已逼近至相距一英里半（1.5 英里）之内。其时‘卢卡’号正向正东航行，游艇紧随其尾浪。风向偏西微带南意，而在‘卢卡’号正前方，横陈着一艘扬起满帆的巨型横帆船（square-rigged ship），但因微风轻拂，那船几乎裹足难行。
 
 ===Original===
 > “An extraordinary thing now happened. The *Lucca* was observed by the captain of the yacht to be making straight for the sailing ship ahead, and had now got so close that a collision appeared inevitable. He called to Mr. Theodore, who came up from below. The *Lucca* ran dead at the sailing ship, though she was making thirteen knots to the other’s four, and the slightest turn of her wheel would have carried her free. On account of the direction of the wind, the ship was sailing almost right before it, and the steamer appeared to be aiming at her stern.
@@ -4956,13 +4956,13 @@ Aymer read it with the deepest interest. It ran:﻿—
 
 > “大风此刻已然减弱，每一具尸体坠入海水中溅起的水花声，在前方领航的游艇上都能听得清清楚楚。这等行径无论怎样痛惜斥责亦不为过，众人甚至一度谈及要以叛乱罪（mutiny）起诉这些水手；然而换个角度看，身处那等骇人听闻、前所未有的恐怖绝境之中，似乎亦有其情有可原之处。
 
-> “西奥多先生留守在‘卢卡’号上，倾尽医道科学与耐心，全力救治这唯一的幸存者——此人经查系该轮的三副（third officer）。临近破晓拂晓时分，他的神志大有起色，但西奥多先生深知已无力回天、从未抱有生还之望，遂建议船长将其口供（depositions）记录在案，船长依言照办。
+> “西奥多先生留守在‘卢卡’号上，倾尽医道科学与耐心，全力救治这唯一的幸存者——此人经查系该轮的三副（third officer）。临近拂晓时分，他的神志大有起色，但西奥多先生深知已无力回天、从未抱有生还之望，遂建议船长将其口供（depositions）记录在案，船长依言照办。
 
 ===Original===
 > “His name, he said, was William Burrows, of Maine. He could only speak a few sentences at a time, and that very faintly, but the substance of it was that all went well with the *Lucca* up till early that morning, when first the fog came on. Very soon after the mist settled down, and speed was reduced, there was a commotion below, and a report spread through the ship that three men were dying. In ten minutes half a dozen more were taken in this manner. They complained merely of inability to breathe, and of a deadly weakness, and prayed to be taken on deck. This was done; but then ten or twelve more were affected, and those who went below to assist them up on deck fell victims at once to the same strange disorder. Everyone throughout the ship complained of a faint, sickly odour, and no sooner was this inhaled than a deadly lethargy seized upon them, and increased till they fell down and died. He happened to be on deck in the wheelhouse at the time, and saw half a dozen sailors and three of the passengers brought up, but remembered no more, for the sickly smell invaded the deck. He heard a singing in his ears, and the blood seemed to press heavily, as if driven upwards against the roof of his skull. He remembered no more for some hours. Then he, as it were, awoke, and got up on his legs, but again felt the same lethargy, and fell. When the disorder first attacked the ship’s company, the captain talked of stopping the steamer and signalling for assistance; but it appeared to be useless, for the fog was so thick that any flag, or rocket, or light would have been unnoticed at half a cable’s distance. Preparations were made to fire a gun, and the steam blast was ordered, but the engineer was dead, and no one would go below. The captain then descended to go to the engine-room, and was seen no more. Meantime the steamer continued her way. When he got on his legs in the wheelhouse, it was just after the bow of the *Lucca* had carried away the boom of an unknown sailing ship, and he could feel that she was then going at a tremendous speed. The fog had cleared, and if he had had strength enough he could have made signals, but the deadly sleep came over him again, and he was unconscious till picked up by the crew of the *Gloire de Dijon*.
 
 ===Chinese===
-> “据他自述，他名叫威廉·巴罗斯（William Burrows），来自缅因州（Maine）。他每次只能极其微弱地吐出寥寥数语，但其供述要义表明：‘卢卡’号在一路航行中本是一切顺遂，直至那日清晨浓雾骤起。大雾笼罩、船只减速后未过多久，底舱便骚动起来，全船传报说有三名船员已濒临咽气。不出十分钟（10 分钟），又有半打（6 名）船员以同样的情状倒下。他们只是诉苦说喘不过气、浑身虚脱无力，苦苦哀求将他们抬上甲板。众人照办了；然而紧接着又有十来人（10 到 12 人）遭殃，那些步入底舱协助将伤患搀上甲板的人，亦无一幸免，当场沦为这桩怪症的牺牲品。全船上下人人都在抱怨闻到了一股若有若无、令人作呕的怪异甜腥气味；且此气一旦吸入腹中，一股致命的昏聩瘫软之感便如附骨之疽般攫住神经，愈演愈烈，直至倒地气绝身亡。事发之际他恰好在甲板上的操舵室当值，亲眼目睹了半打水手与三名乘客被抬了上来；然而此后之事他便一无所知，盖因那股甜腥怪味已然弥散侵袭到了甲板之上。他只觉两耳嗡嗡作响，周身血液仿佛狂涌上冲，死死压迫着头颅颅骨。此后数小时内他彻底失去了知觉。随后他仿佛悠悠苏醒过来，勉力挣扎着站起身，然而那股致命的昏沉感再次袭来，他旋即颓然倒地。当这桩怪疾最初侵袭全船人员时，船长曾商议停船并打出求援信号；然而此举看似全然无济于事，盖因迷雾重重、浓烈如墨，任何信号旗、求救火箭或灯火，在半链（half a cable）开外便已根本无法察觉。他们曾准备鸣炮示警，并下令鸣响蒸汽汽笛，无奈轮机长已然气绝，底舱更无一人敢于踏足。船长随后亲自下到底舱赶赴轮机舱，自此便一去不返。在此期间，轮船仍在自行盲目飞驰。当他在操舵室中再度挣扎起身之际，恰值‘卢卡’号的船首硬生生撞断削飞了那艘无名帆船的下桁之后，他能切实感受到轮船彼时正以骇人的极速狂飙。浓雾当时已然消散，倘若他彼时尚有一丝余力，本可发出求救信号；然而那股致命的昏睡死死将他吞没，直至被‘第戎之荣光’号（*Gloire de Dijon*）的船员搜救救起，他才重见天日。
+> “据他自述，他名叫威廉·巴罗斯（William Burrows），来自缅因州（Maine）。他每次只能极其微弱地吐出寥寥数语，但其供述要义表明：‘卢卡’号在一路航行中本是一切顺遂，直至那日清晨浓雾骤起。大雾笼罩、船只减速后未过多久，底舱便骚动起来，全船传报说有三名船员已濒临咽气。不出十分钟（10 分钟），又有半打（6 名）船员以同样的情状倒下。他们只是诉苦说喘不过气、浑身虚脱无力，苦苦哀求将他们抬上甲板。众人照办了；然而紧接着又有十来人（10 到 12 人）遭殃，那些步入底舱协助将伤患搀上甲板的人，亦无一幸免，当场沦为这桩怪症的牺牲品。全船上下人人都在抱怨闻到了一股若有若无、令人作呕的怪异甜腥气味；且此气一旦吸入腹中，一股致命的昏聩瘫软之感便如附骨之疽般攫住神经，愈演愈烈，直至倒地气绝身亡。事发之际他恰好在甲板上的操舵室当值，亲眼目睹了半打水手与三名乘客被抬了上来；然而此后之事他便一无所知，盖因那股甜腥怪味已然弥散侵袭到了甲板之上。他只觉两耳嗡嗡作响，周身血液仿佛狂涌上冲，死死压迫着头颅颅骨。此后数小时内他彻底失去了知觉。随后他仿佛悠悠苏醒过来，勉力挣扎着站起身，然而那股致命的昏沉感再次袭来，他旋即颓然倒地。当这桩怪疾最初侵袭全船人员时，船长曾商议停船并打出求援信号；然而此举看似全然无济于事，盖因迷雾重重、浓烈如墨，任何信号旗、求救火箭或灯火，在半链（half a cable）开外便已根本无法察觉。他们曾准备鸣炮示警，并下令鸣响蒸汽汽笛，无奈轮机长已然气绝，底舱更无一人敢于踏足。船长随后亲自下到底舱赶赴轮机舱，自此便一去不返。在此期间，轮船仍在自行盲目飞驰。当他在操舵室中再度挣扎起身之际，恰值‘卢卡’号的船首硬生生撞断削飞了那艘无名帆船的下桁之后，他能切实感受到轮船彼时正以骇人的极速狂飙。浓雾当时已然消散，倘若他彼时尚有一丝余力，本可发出求救信号；然而那股致命的昏睡死死将他吞没，直至被‘第戎之荣光’号（*Gloire de Dijon*）的船员救起，他才重见天日。
 
 ===Original===
 > “This was all he could tell, and it threw no light upon the cause of the disaster. After he had signed this in a shaky hand﻿—I have seen the original document﻿—he sank rapidly, and, despite of every remedy and stimulant, died before noon. His body was the only one brought into port, and it was interred yesterday in the presence of a vast assembly. A postmortem examination failed to detect the slightest trace of poison or indication of disease; and all those who assisted in removing the dead bodies on board the *Lucca*, declare that they presented no known symptoms of any epidemic﻿—for the prevailing belief in New York at first was that some epidemic had broken out﻿—a kind of plague, which destroyed its victims almost as soon as attacked. But for this there seems no foundation whatever. None of the sailors of the yacht caught the epidemic. One or two were unwell for a day or so, but are now well and hearty.
@@ -4986,7 +4986,7 @@ Aymer read it with the deepest interest. It ran:﻿—
 > “When Burrows fell a victim he saw nine or ten men on deck lying prone in a fatal sleep﻿—when the *Gloire de Dijon* sent a boat’s crew on board there were but three bodies on deck; the rest had rolled, or been washed, overboard.
 
 ===Chinese===
-> “由此看来，在轮机长与全船船员陷入致命的昏睡之后，由于锅炉无人看管照料，炉内蒸汽必定已积聚蓄压至近乎爆炸极限的破裂压力（bursting pressure）——而轮机长在仆倒垂死之际，顺势将阀门彻底推至全开，这便完全解释了‘卢卡’号在受到游艇追赶时何以展现出那等不可思议的狂暴航速。由于该轮船身狭长修长且船首极为尖锐，加之以极高的航速飞驰，在无甚风浪阻碍其舵效的情势下，自然能近乎笔直地维持航向。待到炉火燃尽熄灭，引擎遂戛然而止，加上海浪渐起，她便彻底沦为狂涛怒浪任凭摆布的玩偶。
+> “由此看来，在轮机长与全船船员陷入致命的昏睡之后，由于锅炉无人看管照料，炉内蒸汽必定已积聚蓄压至近乎爆炸极限的破裂压力（bursting pressure）——而轮机长在仆倒垂死之际，顺势将阀门彻底推至全开，这便完全解释了‘卢卡’号在受到游艇追赶时何以展现出那等不可思议的狂暴航速。由于该轮船身狭长且船首极为尖锐，加之以极高的航速飞驰，在无甚风浪阻碍其舵效的情势下，自然能近乎笔直地维持航向。待到炉火燃尽熄灭，引擎遂戛然而止，加上海浪渐起，她便彻底沦为狂涛怒浪任凭摆布的玩偶。
 
 > “当巴罗斯遇难不省人事之际，他曾目睹甲板上有九到十人（9 到 10 人）横卧倒地陷入绝命昏眠——而当‘第戎之荣光’号派出水手登船检视时，甲板上却只剩下了三具尸首；其余的人皆已在船身翻滚中滑落坠海，或被滔天巨浪冲卷下海。
 
@@ -5014,7 +5014,7 @@ Aymer was much struck with the contents of this letter of Anthony Baskelette’s
 At the same moment the designer of this horrible event was steaming across the Atlantic in his splendid yacht, gulling weak-minded, simple Baskelette with highest notions of honour, and whatnot. When Marese found that the snow had blocked the line and prevented access to New York, his rage and disappointment knew no bounds; but he was sufficiently master of himself to think and decide upon the course to be pursued.
 
 ===Chinese===
-埃默（Aymer）被安东尼·巴斯克利特（Anthony Baskelette）信中的这番叙述深深震撼。整场惨剧仿佛历历在目地掠过他的脑际；他生动的想象力在眼前勾勒出一幅惊心动魄的图景：‘卢卡’号（*Lucca*）在濒临爆炸极限的蒸汽驱动下全速狂飙，载着满船死尸横渡凛冬苍茫的大海。他从信中誊抄了一段摘录，寄给了维奥莱特（Violet）。次日，他们便启程前往斯脱明翰（Stirmingham）。
+埃默（Aymer）被安东尼·巴斯克利特（Anthony Baskelette）信中的这番叙述深深震撼。整场惨剧仿佛历历在目地掠过他的脑际；他生动的想象力在眼前勾勒出一幅惊心动魄的图景：“卢卡”号（*Lucca*）在濒临爆炸极限的蒸汽驱动下全速狂飙，载着满船死尸横渡凛冬苍茫的大海。他从信中誊抄了一段摘录，寄给了维奥莱特（Violet）。次日，他们便启程前往斯脱明翰（Stirmingham）。
 
 就在同一时刻，这桩耸人听闻惨案的幕后元凶正乘着他华美绝伦的游艇横渡大西洋，用崇高至极的体面操守和种种冠冕堂皇的虚辞，将心智孱弱、质朴单纯的巴斯克利特哄骗得团团乱转。当马雷斯（Marese）最初发觉暴风雪阻断了铁路、断送了索赔人赶抵纽约的通路时，他的狂怒与失望固然无可遏制；但他终究极有城府克制力，足以冷静筹谋并敲定下一步的图谋行径。
 
@@ -5028,7 +5028,7 @@ Nothing more fortunate for the conspirators than this fog could have happened, f
 ===Chinese===
 尽管这桩恶毒阴谋中意图将索赔人群体一网打尽、全盘歼灭的部分宣告落空，但计划的其他各个环节却尽在按部就班地走向成功。金银硬通货（bullion）已然装船，货物丰厚昂贵，轮船本身更是价值连城——再没有比这更诱人的战利品能落入他的股掌之中了。于是，他向西奥多（Theodore）发去密电，令其依原定计划行事。
 
-那台伪装成一只普通结实杉木箱（deal-box）模样的阴险毒机（infernal machine），被顺利送上了‘卢卡’号，一切皆如西奥多事先预料的那般分毫不爽。倘若说阴谋家们的如意算盘曾因暴风雪而横遭些许打乱，那么另一方面，海上突起的浓雾却在暗中襄助了他们的图谋。毫无疑问，这场大雾使从木箱中逸出的有毒气体发挥了更为惊人的效力，盖因浓雾阻遏了毒气的迅速消散，同时也彻底遮蔽了‘卢卡’号本可能打出的一切求救信号。
+那台伪装成一只普通结实杉木箱（deal-box）模样的阴险毒机（infernal machine），被顺利送上了“卢卡”号，一切皆如西奥多事先预料的那般分毫不爽。倘若说阴谋家们的如意算盘曾因暴风雪而横遭些许打乱，那么另一方面，海上突起的浓雾却在暗中襄助了他们的图谋。毫无疑问，这场大雾使从木箱中逸出的有毒气体发挥了更为惊人的效力，盖因浓雾阻遏了毒气的迅速消散，同时也彻底遮蔽了“卢卡”号本可能打出的一切求救信号。
 
 对阴谋家而言，再没有什么比这场大雾更为侥幸的天赐良机了，盖因大雾的效用远不止于此——它恰好为一个本属百思不解的悬案，提供了一套看似天衣无缝、合情合理的借口说辞。
 
@@ -5040,9 +5040,9 @@ Nothing was more natural than that, after this narrow escape, it should be wishe
 The question of salvage bid fair to occupy the Courts in New York for some considerable time, and to be a boon to the lawyers; but the two conspirators were far too keen to let their prize slip from them in that way. They managed to have the matter referred to arbitration, and the final result was that £400,000 was awarded. This amount they at once transferred to London, and with it plunged at once into fresh schemes.
 
 ===Chinese===
-在‘卢卡’号返回港口之后，西奥多轻而易举地设法将那只如今已然空空如也的致命木箱移送到了‘第戎之荣光’号（*Gloire de Dijon*）上。该木箱原系托运前往利物浦（Liverpool）——即‘卢卡’号的原定目的地港口——而此前将其托运于‘卢卡’号的借口早已准备得天衣无缝、滴水不漏：盖因‘第戎之荣光’号的目的地乃是伦敦（London）。
+在“卢卡”号返回港口之后，西奥多轻而易举地设法将那只如今已然空空如也的致命木箱移送到了“第戎之荣光”号（*Gloire de Dijon*）上。该木箱原系托运前往利物浦（Liverpool）——即“卢卡”号的原定目的地港口——而此前将其托运于“卢卡”号的借口早已准备得天衣无缝、滴水不漏：盖因“第戎之荣光”号的目的地乃是伦敦（London）。
 
-在这场大难不死、死里逃生之后，物主急欲将木箱转运至‘第戎之荣光’号上，自是再合情合理不过之举。木箱遂被移运上船；在航行于大洋途中，西奥多趁着夜色悄无声息地取出机械装置将其抛入海中，由于内部衬有铁板，机械装置径直沉入了万丈深渊。
+在这场大难不死、死里逃生之后，物主急欲将木箱转运至“第戎之荣光”号上，自是再合情合理不过之举。木箱遂被移运上船；在航行于大洋途中，西奥多趁着夜色悄无声息地取出机械装置将其抛入海中，由于内部衬有铁板，机械装置径直沉入了万丈深渊。
 
 关于海难救助金（salvage）的讼争原本大有在纽约法院延宕旷日持久之势，注定会成为律师们发家致富的一笔横财；然而这两位同谋者精明过人，绝不肯坐视到手的肥肉以此等方式从指缝间溜走。他们千方百计设法将争议提交仲裁，最终裁决判定支付高达 400,000 英镑（£400,000）的巨额救助金。他们当即把这笔巨款悉数汇往伦敦，随即带着这笔巨资再度投身于崭新的阴谋算计之中。
 
@@ -5186,7 +5186,7 @@ Finally, it was resolved that all the minutes of evidence should be gone through
 
 紧接着便迎来了测量员大显身手的日子。大会定制了一幅巨型地图——只得分段分块绘制——据估算全部拼接展开时长达一英里（1 英里），宽达三百码（300 码）；可即便如此，仍无法令部分索赔人满意。随即围绕着地图爆发了一场骇人听闻的混战。人人都想用红墨水在图上圈划出属于自己的领地，而这些红墨水标线无一例外地彼此重叠交错、互不相让。一位绅士发挥出十足的典型美式巧思，提议将地图划分为若干方格——一如美洲边远拓殖区与穷乡莽原的划界那般——给每个分部分派一个方格！然而这种过于平均主义的分配模式，根本无法满足那些贪得无厌之徒的胃口。
 
-最终，大会决议由中央委员会逐一审查所有的证据细目，并由他们勾勒勾画出各分部有权分得的城市版块。这耗费了相当一段时日。待此项工竣之时，宏伟的斯特恩霍尔德大厅呈现出一幅叹为观止的奇特景象。大厅的四壁，从天花板一直延展到底面，环绕整座大厅，乃至天花板本身，全都被糊满了这些分块地图，每一幅都用红墨水粗暴地标划着一道道显眼界线。在靠近舞台处，赫然耸立起一座浩瀚的图书库，足足堆到了半壁高处；这便是由那些摘要、证据细目等等卷宗堆砌而成的巨山。
+最终，大会决议由中央委员会逐一审查所有的证据细目，并由他们勾画出各分部有权分得的城市版块。这耗费了相当一段时日。待此项工竣之时，宏伟的斯特恩霍尔德大厅呈现出一幅叹为观止的奇特景象。大厅的四壁，从天花板一直延展到底面，环绕整座大厅，乃至天花板本身，全都被糊满了这些分块地图，每一幅都用红墨水粗暴地标划着一道道显眼界线。在靠近舞台处，赫然耸立起一座浩瀚的图书库，足足堆到了半壁高处；这便是由那些摘要、证据细目等等卷宗堆砌而成的巨山。
 
 ===Original===
 All round the room wandered the claimants in knots of two or three, examining their claims as marked upon the sections of the map. Many had opera-glasses to distinguish the claims which were “skyed;” some affected to lie down on their backs and examine the ceiling with telescopes; scores had their volume of evidence in their hands, and were trying to discover upon what principle the central committee had apportioned out the city.
@@ -5210,7 +5210,7 @@ This relieved Aymer from his wearisome task of chronicling the proceedings; but 
 The title of a more modern-looking volume caught Aymer’s eye. It was “A Fortune for a Shilling,” and consisted of a list of unclaimed estates, next of kin, persons advertised for, etc. He weighed it in his hand﻿—it tempted him; yet he despised himself for his weakness. But Violet? He should serve her best by saving his shilling. He put it down, and went his way.
 
 ===Chinese===
-待这些前期问题落定之后，大会终于化身为全院委员会（a committee of the whole house），开始步入正题。首要事务便是核实证据。这便需要亲赴各处教堂以及公共档案局调阅抄录摘记等等，为此专门拨出了两天时间（2 天）。对于斯脱明翰各堂区的干事（parish clerks）而言，这委实是一场丰厚的大丰收，尤其是对于狼辉地那位鸿运当头的干事更是如此。在此之后，大会开始为自身所蒙受的庞大开销感到惶惶不安，遂决意采取实际行动；为此目的，大会决定举行一场秘密闭门会议，将一切非严格意义上的索赔人全数驱逐出场。
+待这些前期问题落定之后，大会终于化身为全院委员会（a committee of the whole house），开始步入正题。首要事务便是核实证据。这便需要亲赴各处教堂以及公共档案局调阅抄录摘记等等，为此专门拨出了两天时间（2 天）。对于斯脱明翰各堂区的干事（parish clerks）而言，这委实是一场大丰收，尤其是对于狼辉地那位鸿运当头的干事更是如此。在此之后，大会开始为自身所蒙受的庞大开销感到惶惶不安，遂决意采取实际行动；为此目的，大会决定举行一场秘密闭门会议，将一切非严格意义上的索赔人全数驱逐出场。
 
 这一决议让埃默从记录会议进程的烦苛劳役中解脱了出来；然而他却无法抽身，也抽不出哪怕一天时间去探望维奥莱特。当他步出大厅时，停下脚步打量了片刻一位流动书贩的摊档家当；自这场家族大会开锣以来，这名小贩便将摊位直接扎在了大厦门前。他的存货主要是些家谱谱牒、古籍文献以及地方志——多半都是些没人会相信值上六便士（6 便士）的陈年废纸，然而在某类特定阶层之中，却颇有销路。
 
@@ -5234,7 +5234,7 @@ The American gentlemen fumed and fussed, and uttered threats of making the Stirm
 
 世上也有人认为，阿尔及利亚理当属于阿拉伯人，非洲理当属于黑人，而印度理当属于印度人。然而，这里同样牵涉到“实际占有”这一棘手的问题。你若想占有，要么花钱把原占有人赎买出局，要么就得动粗把他扫地出门；而眼下这桩案子的难处在于，实际占有人委实太多了。八家公司（8 家公司）外加一个市政法团（a Corporation），可绝不是轻而易举就能被撵走的。
 
-事实真相是，这场盛大的家族大会纯属一场闹剧，最终彻底破产流产了。哪怕单作为一场示威抗议，它也一败涂地。与会成员当初还不如索性待在家里，（照如今流行的风气）向上议院（House of Lords）呈递一份长达数百码的巨型请愿书（monster petition），那样取得的进展恐怕也不相上下。
+事实真相是，这场盛大的家族大会纯属一场闹剧，最终彻底流产了。哪怕单作为一场示威抗议，它也一败涂地。与会成员当初还不如索性待在家里，（照如今流行的风气）向上议院（House of Lords）呈递一份长达数百码的巨型请愿书（monster petition），那样取得的进展恐怕也不相上下。
 
 曾连载过斯特恩霍尔德·巴斯克特（Sternhold Baskette）生平传略并为其嫡系正统血脉百般辩护的《斯脱明翰每日新闻》（*Stirmingham Daily News*），对此大肆施以尖刻辛辣的冷嘲热讽，将整桩勾当尽情奚落嘲弄——这也无可厚非。该报如今已转向了保守党（Conservative）立场。这帮美国佬（Yankees）狂妄自大到了何等极点——居然妄想不声不响地接管一座堂堂英格兰巨城，还要把星条旗（Stars and Stripes）升上斯脱明翰圣乔治大教堂（Saint George’s Cathedral）之顶！
 
@@ -5290,7 +5290,7 @@ Marese Baskette issued his pronunciamento, and at once opened the campaign. Ever
 
 偏巧那个冬季严寒料峭，工活短缺，粮食匮乏昂贵；万事皆不顺遂。正是在这种世道下，全然有违常规常理，那只灰鼠（the grey rat）反倒猖獗滋长起来！
 
-最终，恰在看似稳如泰山之时竟然匪夷所思地让出权柄的那个党派，犯下了一桩罕见地、极度不得人心的蠢行。他们剥夺了穷苦人的啤酒！他们缩短了穷人饮酒的时限，而且从各方面看手段都极其专断武断。风传他们正盘算着与“冷水压水机”（Cold Water Pump）结盟——即那令人谈之色变的妖魔鬼怪：禁酒党（Temperance party）。他们剥夺了穷苦人的啤酒！于是，那只灰鼠露出了狰狞的獠牙。
+最终，恰在看似稳如泰山之时竟然匪夷所思地让出权柄的那个党派，犯下了一桩罕见地、极度不得人心的蠢行。他们剥夺了穷苦人的啤酒！他们缩短了穷人饮酒的时限，而且从各方面看手段都极其专断。风传他们正盘算着与“冷水压水机”（Cold Water Pump）结盟——即那令人谈之色变的妖魔鬼怪：禁酒党（Temperance party）。他们剥夺了穷苦人的啤酒！于是，那只灰鼠露出了狰狞的獠牙。
 
 马雷斯·巴斯克特发表了他的竞选宣言，竞选活动随即全面拉开序幕。从高档绅士会所到最底层酒馆那污渍斑斑的吧台，人人都争相阅读。会所里泛起微笑，赞上一句：“高明”；简陋酒肆里爆发出欢呼，呐喊着：“他是咱们的人！”而他“确实”是他们的人。尽管时隔悠久岁月，平民百姓的脑海中依旧残存着老斯特恩霍尔德·巴斯克特（Sternhold Baskette）时代的清晰记忆——当年这位候选人呱呱坠地降生之时，曾举行过何等盛大的狂欢节庆。
 
@@ -5366,7 +5366,7 @@ Perhaps they gave it one turn too many; at all events the mob set up a yell. The
 
 社会被划分成两大部分——其一浩繁无际，其二寥若晨星——也就是：被死死螺死碾压的受压迫者（the Screwed-down），以及手握螺丝起子施压的压榨者（the Screwdrivers）。如今，市政法团与各家公司便是那群施压的执刀者，他们将这部骇人听闻的压榨绞盘拧得紧而又紧。
 
-或许是他们拧得太紧过头了；无论如何，暴民们爆发出震天的怒吼。他们列队游行，穿街过巷，长杆顶端系着一捆捆像一串串钥匙般串在一起的螺栓螺钉。讽刺短文与打油讽诗满天乱飞——皆因人身攻击意味太浓，在此不便引录。有人根据《约翰·布朗的行囊》（“John Brown’s Knapsack”）填词写了一首仿作讽刺歌——将老斯特恩霍尔德·巴斯克特塑造成了约翰·布朗，唱着他的灵魂依然在前进前行。此曲配上旋律乐曲，在街巷的每一个角落回荡不休。
+或许是他们拧得过头了；无论如何，暴民们爆发出震天的怒吼。他们列队游行，穿街过巷，长杆顶端系着一捆捆像一串串钥匙般串在一起的螺栓螺钉。讽刺短文与打油讽诗满天乱飞——皆因人身攻击意味太浓，在此不便引录。有人根据《约翰·布朗的行囊》（“John Brown’s Knapsack”）填词写了一首仿作讽刺歌——将老斯特恩霍尔德·巴斯克特塑造成了约翰·布朗，唱着他的灵魂依然在前行。此曲配上旋律乐曲，在街巷的每一个角落回荡不休。
 
 ===Original===
 It is sad, but it is true. Everything might still have gone off pretty quiet, had it not been for religion, or rather pseudo-religion. There were in the city vast numbers of workmen of the lowest class from Ireland, and when the watchwords “Orangemen” and “Papists” are mentioned, everyone will understand. Fights occurred hourly﻿—a grand battle-royal was imminent. The grey rats did all they could to foster the animosity, and got up sham quarrels to set fire to the excited passions of the mob. Their game was riot, in order that they might plunder. While the fools were fighting and the wise men trying to put them down, the grey rats meant to make off with all they could get.
@@ -5376,7 +5376,7 @@ Aymer, having by this time made for himself some little reputation for intellige
 The first thing he had to report was that an insinuation which had been spread abroad against Baskette was actually working in his favour. It had been thrown out that he was upon too familiar terms with a certain lady, singer and actress, the fame of whose wonderful beauty was sullied with suspicions of her frailty. With a certain section of the people, who prided themselves upon being “English to the backbone,” this was resented as unfair. With a far larger portion it was at once believed, and, amid sly nods and winks, taken as another proof that Baskette was one of themselves.
 
 ===Chinese===
-这令人扼腕，却是不争的事实。若非因为宗教、或者确切地说是伪宗教，一切原本或许尚能平静收场。城中聚居着大批来自爱尔兰的最底层劳工，只要一提及“奥兰治党人”（Orangemen）与“教皇党人”（Papists）这两个暗号口号，任何人都会心领神会。械斗冲突几乎每小时都在爆发——一场空前惨烈的大混战一触即发。那些灰鼠竭尽所能挑唆煽动仇恨，挑起一桩桩虚假的争端，以点燃暴民已被撩拨得近乎疯狂的激情怒火。他们的把戏就是制造动乱，以便大肆劫掠洗劫。正当蠢人们互相厮杀火并、聪明人竭力弹压平息之际，灰鼠们却打算卷走一切能够捞到手的好处溜之大吉。
+这令人扼腕，却是不争的事实。若非因为宗教、或者确切地说是伪宗教，一切原本或许尚能平静收场。城中聚居着大批来自爱尔兰的最底层劳工，只要一提及“奥兰治党人”（Orangemen）与“教皇党人”（Papists）这两个暗号口号，任何人都会心领神会。械斗冲突几乎每小时都在爆发——一场空前惨烈的大混战一触即发。那些灰鼠竭尽所能挑唆煽动仇恨，挑起一桩桩虚假的争端，以点燃暴民已被撩拨得近乎疯狂的激情怒火。他们的把戏就是制造动乱，以便大肆劫掠。正当蠢人们互相厮杀火并、聪明人竭力弹压平息之际，灰鼠们却打算卷走一切能够捞到手的好处溜之大吉。
 
 埃默此时因聪颖敏锐、善于观察而在小范围内博得了一点名气，遂被以布劳顿为主席的委员会派了出去，负责暗中观察民情民意；深入到所有偏僻暗角与不显眼之处；游离在人群外围，探听民众的期冀与愿望，并不时将触动他眼目的见闻呈报上来。他甚至还得把坊间流传的讽刺文告与打油讽诗搜集带回，如若可能，还要刺探对方阵营的秘密勾当——这道差事赋予了他四处游荡漫步的自由。他本想远走高飞，但这也总好过整日关在逼仄的事务所里埋头案牍。他得以借此管窥真实的人生百态；得以面对面端详活生生的人性。（在金碧辉煌的沙龙与体面的上流社交界，人们所能窥见的充其量不过是侧影——整张面孔总是被刻意回避遮掩的。）他换上了自己最粗陋的一套旧衣服，带上笔记本，信步走进了市井街衢。
 
@@ -5428,7 +5428,7 @@ The grey rats were triumphant.
 
 “哦！我挚爱的维奥莱特，”埃默致信维奥莱特写道，“这委实是一处骇人听闻的鬼地方。我甚至开始对我的同类生出深深的畏惧。无论给我什么代价——不，哪怕给我世间万物，我也绝不愿成为这座城市的主人（正如当下无数人正不择手段争夺的那样），唯恐我有朝一日哪怕只是在部分意义上，也须得为它的苦难、它的罪恶、它的醉生梦死，以及它那无可名状、难以言表的恐怖景象承担罪责。”
 
-参照后来发生的事变再重读这些字句，真可谓耐人寻味。埃默对斯脱明翰最后的记忆景象，依旧是那个男子在一阵比先前响亮十倍（10 倍）的鼎沸呐喊中再次被人拉着马车巡行——“巴斯克特万岁！”他最终以超过 1000 票（1000 多票）的绝对优势领跑票选、当选入局。
+参照后来发生的事变再重读这些字句，真可谓耐人寻味。埃默对斯脱明翰最后的记忆景象，依旧是那个男子在一阵比先前响亮十倍（10 倍）的鼎沸呐喊中再次被人拉着马车巡行——“巴斯克特万岁！”他最终以超过 1000 票的绝对优势领跑票选、当选入局。
 
 那些灰鼠最终大获全胜。
 
@@ -5448,7 +5448,7 @@ There was one topic only which Violet never of her own volition approached, but 
 ===Chinese===
 过往的生活里，她的每一天都在对翌日欢愉的欣然期盼中度过；若换在从前，塔楼庄园（The Towers）那种宁谧幽寂的生活，对维奥莱特（Violet）而言未免显得枯燥而沉闷。然而，紧随沃尔德隆（Waldron）在如此可怖的情形下猝然离世之后，与莱切斯特夫人（Lady Lechester）相伴的日子在她看来——至少在一段时日里——宛如一处避风港湾，任凭外界狂风骤雨也侵扰不得。倘若埃默（Aymer）能伴在身旁，抑或近在咫尺，她本能在一种宁静的淡泊中品味到幸福。
 
-因为莱切斯特夫人待人极其体恤体贴。她从不故作同情之态，也从未像某些虚情假意、殷勤过度的东道主那样，每日清晨都要嘘寒问暖，询问她是否住得舒心、是否诸事顺遂。但艾格尼丝（Agnes）身上自有一种罕见而细腻的敏锐与分寸，能够洞察他人的心绪，预先体察旁人哪怕最微末的心思。
+因为莱切斯特夫人待人极其体贴。她从不故作同情之态，也从未像某些虚情假意、殷勤过度的东道主那样，每日清晨都要嘘寒问暖，询问她是否住得舒心、是否诸事顺遂。但艾格尼丝（Agnes）身上自有一种罕见而细腻的敏锐与分寸，能够洞察他人的心绪，预先体察旁人哪怕最微末的心思。
 
 她主动迁就维奥莱特的性情与起居习惯，两人之间日渐滋生出一段笃厚的友谊，不仅如此，更结成了一种休戚与共的相伴相知。艾格尼丝对维奥莱特毫无隐瞒，维奥莱特对她亦无半点遮掩。
 
@@ -5504,7 +5504,7 @@ The city of Stirmingham was in effect a grander possession than Parma or Milan; 
 ===Chinese===
 维奥莱特展信研读。马雷斯·巴斯克特天赋异禀，极其善于揣摩与自己攀谈或通信之人的喜好痛痒，并顺着对方的心意大加渲染铺陈。正是这一本领，使他在斯脱明翰的竞选演说无往而不利。每当他发表演说时，总在暗暗留心哪些段落与典故能够激起听众的狂热回响。待下一次登台，他便将未能引人注目的观点尽数删削，只专注于那些赢得满堂彩的辞句。不过历经五六次演练试探，他便炮制出了一篇字字句句皆能激起满堂雷鸣喝彩的讲词。
 
-同样地，在与艾格尼丝·莱切斯特的往来交际中，这种洞察他人喜好的本领，使他摒弃了寻常求欢者惯用的那一套套路；他竭力回避、乃至几乎绝口不提爱慕或倾心之词，而是反复拨弄那根他发现最能在她心房激起共鸣的心弦。这一题材辽阔浩荡，而他也毫不迟疑地极尽经营开拓之能事。他将二人联姻且待他合法权益确立之后彼此的地位，比作一百年前（a hundred years ago）意大利那些执掌一国权柄的公侯诸侯——那些公爵的疆土版图虽不算辽阔，但在其领地之内的权力却至高无上、生杀予夺。
+同样地，在与艾格尼丝·莱切斯特的往来交际中，这种洞察他人喜好的本领，使他摒弃了寻常求欢者惯用的那一套套路；他竭力回避、乃至几乎绝口不提爱慕或倾心之词，而是反复拨弄那根他发现最能在她心房激起共鸣的心弦。这一题材辽阔浩荡，而他也毫不迟疑地极尽经营开拓之能事。他将二人联姻且待他合法权益确立之后彼此的地位，比作一百年前（a hundred years ago）意大利那些执掌一国权柄的诸侯公爵——那些公爵的疆土版图虽不算辽阔，但在其领地之内的权力却至高无上、生杀予夺。
 
 斯脱明翰城在实质上乃是一处远比帕尔马（Parma）或米兰（Milan）更为恢宏壮丽的产业；若以金钱衡量，其价值不知要丰厚多少倍；若以商业贸易的广度评估，其权势影响亦更为深远。毫无疑问，一旦他将全部产业据为己有，政府很快便会认可他的主张并向他颁赐贵族冠冕（coronet），除非艾格尼丝更偏好在下议院（House of Commons）谋求一番或许权势更为煊赫的事业。他亦坦率不讳地承认了自己出身的微贱。
 
@@ -5546,7 +5546,7 @@ Scarcely three days after the election, Marese drove up to The Towers, and was r
 Violet looked with interest upon Marese, having heard so much of him from Aymer and Agnes.
 
 ===Chinese===
-随后，一封简短的电报拍发而至，宣告他以领先 1000 票（1000 votes）的优势，一举赢得了斯脱明翰的议员代表席位。艾格尼丝显然欢欣鼓舞。她的步履愈发昂首挺胸、仪态万方——平日苍白的面颊上泛起了一抹淡淡的红晕。这便是他非凡才智的明证——一种能够统御驭御众生的神祇般的绝世才华。他身上具备着那种在逝去岁月中曾令莱切斯特家族跻身统治阶层的相同秉赋。
+随后，一封简短的电报拍发而至，宣告他以领先 1000 票（1000 votes）的优势，一举赢得了斯脱明翰的议员代表席位。艾格尼丝显然欢欣鼓舞。她的步履愈发昂首挺胸、仪态万方——平日苍白的面颊上泛起了一抹淡淡的红晕。这便是他非凡才智的明证——一种能够统御众生的神祇般的绝世才华。他身上具备着那种在逝去岁月中曾令莱切斯特家族跻身统治阶层的相同秉赋。
 
 维奥莱特看出，胜利的天平已然向他倾斜。倘若他趁热打铁亲临造访——而他果真如期而至。
 
@@ -5566,7 +5566,7 @@ Still further, the great family council had blown over without result. The mount
 
 他们丝毫未曾流露出任何意欲单独相处的念头；正相反，艾格尼丝格外叮嘱维奥莱特留在起居室里相伴。他们所谈尽是些无关痛痒的远方见闻，直到话题兜兜转转绕到了马雷斯参选角逐的竞选场面，最终牢牢定格在那桩举世瞩目的大案上。马雷斯言谈之间满怀必胜的信心与乐观，事实上现实中他亦是如此。他说自己已经取得了至关重要的两大突破：首先，各大公司打着改良地产的幌子、在承租期间虚报罗织了巨额开销，并以此提出索赔，他已偿付了其中一部分诉求。这些开支原本开出了一个匪夷所思的荒谬天文数字；他已成功促成了对这些费用的司法核减（taxed），将其大幅削减，并成功从大法官法院（Court of Chancery，衡平法院）取得了一道由其按期分期偿付这笔索赔的法庭法令。他不经意地随口提及，首期 100,000 英镑（£100,000）的分期款项已于昨日如数结清。第二大突破则是他成功跻身议会，只要运作得当，此举将使他能够争取到当前执政党派的鼎力支持。
 
-不仅如此，那场声势浩大的家族大会已然无疾而终、随风飘散。正所谓“大山临盆，产出一鼠”。长久以来笼罩在斯脱明翰城上空的那具幽灵——美洲索赔主张的幽灵——终于露出了真面目，结果却被查实不过是镜花水月、虚妄不堪。他断定那群幽灵索赔大军再无任何可惧之处。就连各大房屋建筑协会（building societies）也对企图通过资助美洲索赔以拖延争端彻底绝望。他们再也不能借口不知谁才是真正的合法继承人而拒绝交出产业的占有权了。谁才是正统继承人，已是不容置疑的铁定事实。
+不仅如此，那场声势浩大的家族大会已然无疾而终、随风飘散。正所谓“大山临盆，产出一鼠”。长久以来笼罩在斯脱明翰城上空的那具幽灵——美洲索赔主张的幽灵——终于露出了真面目，结果却被查实不过是镜花水月、虚妄不堪。他断定那群幽灵索赔大军再无任何可惧之处。就连各大房屋互助协会（building societies）也对企图通过资助美洲索赔以拖延争端彻底绝望。他们再也不能借口不知谁才是真正的合法继承人而拒绝交出产业的占有权了。谁才是正统继承人，已是不容置疑的铁定事实。
 
 ===Original===
 Marese stayed but one afternoon. He was too wise to make himself common. Before he went he formally asked for a private interview. What passed Violet easily gathered from what Agnes said to her afterwards.
@@ -5608,7 +5608,7 @@ The same overmastering pride which was the one fault of her character, lent an a
 
 恰好在他于距斯脱明翰（Stirmingham）不远处购入的土地之中，夹杂着一块占地不过两英亩（2 英亩）稍许的狭小地皮；该地块被囊括在一大片产业之中，买卖协议内并未特意指明。这块地皮原先一直掌握在几名佃户手中，由于他们在上面定居日久，便自以为已凭借时效占有（prescriptive right）取得了产权。他们将这项权利转售给一位我们权且称之为甲（A）的人，而甲又将其连同其他产业一并兜售给了斯特恩霍尔德·巴斯克特。交易就此达成，无人多加质询，表面上看也再无任何人对此心存挂虑。然而，世上又有哪寸土地小到足以逃脱英国律师那双鹰隼般的法眼呢？尤其是当那位律师正是所谓“新官上任三把火”的新人，一个一心要在行内崭露头角、树立声威的后起之秀。
 
-事有凑巧，莱切斯特夫人新聘的事务律师布劳顿先生（Mr. Broughton，亦是其伯父律师业务的继任者）在审阅庄园田产地图并同更早年代的旧图进行比对时，赫然察觉有一处两英亩（2 英亩）的地块不翼而飞；他急于向艾格尼丝夫人（Lady Agnes）这样举足轻重的主顾讨得赏识，便片刻不敢迁延，立时顺藤摸瓜追查起相关线索来。
+事有凑巧，莱切斯特夫人新聘的事务律师布劳顿先生（Mr. Broughton，亦是其叔父律师业务的继任者）在审阅庄园田产地图并同更早年代的旧图进行比对时，赫然察觉有一处两英亩（2 英亩）的地块不翼而飞；他急于向艾格尼丝夫人（Lady Agnes）这样举足轻重的主顾讨得赏识，便片刻不敢迁延，立时顺藤摸瓜追查起相关线索来。
 
 他并未费太大周折便查明了案件事实，但凭借自身的法律造诣，他很快便清醒地意识到：尽管艾格尼丝夫人的文契诉求与道义权益确凿无疑，可倘若试图打官司收回这片小小的产业，诉讼花费恐怕足以将这块产业的全部价值吞噬殆尽。他将这一实情向她陈明，但艾格尼丝夫人却毫不犹豫，当即吩咐他照常起诉。
 
@@ -5630,7 +5630,7 @@ Theodore told him. He knew, because in the asylum at Stirmingham there were two 
 ===Chinese===
 布劳顿先生对簿公堂，很快便发现这是一桩棘手的苦差事，盖因这处产业属于老斯特恩霍尔德当年得以牢牢攥在自己掌心中的少数产业之一，而其子马雷斯亦绝无舍弃退让之意——尤其是随着光阴流转，尽管该地远离市区中心，其市值却已上涨了大约百分之二十五（25%）。
 
-布劳顿奉劝艾格尼丝夫人切勿为了旷日持久的诉讼而徒耗不可避免的巨资；但她态度坚决，于是一场交锋便在法庭上拉开了帷幕。岂料正当大军挺进阵地、交战在即之际，敌手却陡然服软屈服，未发一弹便举白旗投降了。
+布劳顿奉劝艾格尼丝夫人切勿为了旷日持久的诉讼而徒耗不可避免的巨资；但她态度坚决，于是一场交锋便在法庭上拉开了帷幕。岂料正当大军挺进阵地、交战在即之际，敌手却陡然屈服，未发一弹便举白旗投降了。
 
 这全出自主意多端的西奥多（Theodore）之手。他那机敏阴鸷的头脑敏锐地察觉到一种手段：倘若出牌得法，马雷斯完全可以借此斩获胜过这块寸土价值十倍（10 倍）的暴利。为何不迎娶这位莱切斯特夫人呢？她能赋予他梦寐以求的一切——哪怕倾尽老斯特恩霍尔德毕生积攒的万贯家财也休想买到的贵族地位与显赫人脉。
 
@@ -5656,7 +5656,7 @@ At last it came to pass that Broughton was engaged in arranging the clearing off
 
 自那一刻起，马雷斯便成了塔楼庄园备受青睐的座上宾。他极少登门，但每一次造访，其风采余韵总教人久久难忘。作为斯脱明翰首屈一指的继承人，他的大名频繁见诸报端，亦在众人口耳相传中不绝于耳。再加上他自身深沉莫测的心机城府，他的节节进展也就丝毫不教人感到意外了。
 
-终于，事态发展到了布劳顿奉命筹划利用马雷斯打捞“卢卡号”（*Lucca*）所获的巨款，来彻底偿清莱切斯特庄园田产上几笔沉重抵押债务的地步。这样的安排，其深意唯有指向婚姻一途。
+终于，事态发展到了布劳顿奉命筹划利用马雷斯打捞“卢卡”号（*Lucca*）所获的巨款，来彻底偿清莱切斯特庄园田产上几笔沉重抵押债务的地步。这样的安排，其深意唯有指向婚姻一途。
 
 ===Original===
 Not long after Marese’s visit to The Towers, Aymer arrived with Broughton, bringing with him a collection of pictures, old Bibles, and some few bronzes for Lady Lechester, and a heart full of affection for Violet. He was invited to stay several days, and did so, and for that brief time the joys they had shared at The Place seemed to return. The weather of early spring was too chilly for much out-of-door exercise; but they had all the vast structure of The Towers to wander over﻿—galleries and corridors, vast rooms where they were unlikely to be interrupted, for now the new wing had been built, very few of the servants ever entered the old rooms, and Lady Agnes never. Aymer had come with his mind full of a thousand things he had to say﻿—of love, of hope, of projects that he had formed, and yet when they were together, and the silent rooms invited him to speak, he found himself instead listening to Violet’s low voice as she told him all about her life at The Towers, and her feelings for him. It was natural that, the first pleasures of their meeting over, Violet should speak of Lady Agnes, and Aymer of the heir, with whose fortunes he had of late seemed to be mixed up. Violet was full of a subject which she had long wanted to confide to Aymer, and yet hardly liked to write. It was about some singularities of Lady Agnes.
@@ -5666,7 +5666,7 @@ She was very kind, very affectionate and considerate, and yet, Violet said, it s
 At such times she generally used a small room in the new wing, the key of which never left her hands, and which no one entered but herself. Another singular habit which she had was going out at night, or after dusk, into the most unfrequented portion of the park. She would seem to be seized with a sudden desire to escape all notice and observation, would put on her hat, wrap herself in a plain shawl, and let the weather be what it might, go forth alone. The servants were so well acquainted with this habit that they never offered to accompany her﻿—indeed, it was part of the household etiquette to affect not to notice her at these times. Her absence rarely exceeded an hour, but knowing that poachers were often abroad, Violet owned that these nocturnal rambles filled her with alarm while they lasted. Another peculiar thing was that Lady Agnes seemed at times as if she believed there was a third person in the room, invisible to others. Once, Violet going into her apartment, surprised her talking in an excited tone, and found to her astonishment that there was no one near her. She was about to retire, when she was transfixed with astonishment to see that Agnes held a naked sword in her hand, which she would point at some invisible object, and then speak softly in a tongue that Violet did not understand, but believed to be Latin. Violet saw that she was not perceived. Agnes’ eyes were wide open, but fixed and staring, as if she saw and yet did not see. Afraid, and yet unwilling to call assistance, Violet remained in the antechamber, and presently there was a profound silence. She cautiously went in and found the sword returned to its position over the mantelpiece, and Lady Agnes fast asleep in her armchair.
 
 ===Chinese===
-就在马雷斯造访塔楼庄园后不久，埃默（Aymer）随同布劳顿一道抵达，随身携来了一批为莱切斯特夫人采选的画作、古版《圣经》和若干青铜饰件，更揣着一颗对维奥莱特（Violet）满溢爱慕的心。他受邀在此盘桓数日，欣然从命；在那段短暂的时光里，昔日他们在普莱斯庄园（The Place）所共度的欢愉仿佛又重新降临。初春的天气尚自料峭寒凉，不宜过多进行户外漫步；但整座塔楼庄园的宏大宅邸尽可供他们徜徉巡览——楼廊幽径、回廊深邃、厅堂宽广，在此处他们绝无受人惊扰之虞，盖因如今既然落成了新侧翼，仆从们便极少涉足旧楼厅堂，而艾格尼丝夫人更是从不踏足半步。埃默满怀千言万语（a thousand things）而来——倾诉爱意、寄托希望、畅谈自己构想的种种前程宏图；然而当两人独处一处、寂静的厅堂默许他倾吐衷肠之时，他却发现自己反倒静静聆听着维奥莱特轻柔温存的话音，听她细细倾诉在塔楼庄园的起居生活，以及她对他的一片深情。相聚初期的欢悦平息之后，维奥莱特自然而然地谈及艾格尼丝夫人，而埃默则谈起了那位继承人——埃默近来的命运似乎正同此人纠葛在一起。维奥莱特心头蓄满了久欲向埃默倾诉、却又不便形诸笔墨的心事。那是关于艾格尼丝夫人身上某些匪夷所思的古怪言行。
+就在马雷斯造访塔楼庄园后不久，埃默（Aymer）随同布劳顿一道抵达，随身携来了一批为莱切斯特夫人采选的画作、古版《圣经》和若干青铜饰件，更揣着一颗对维奥莱特（Violet）满溢爱慕的心。他受邀在此盘桓数日，欣然从命；在那段短暂的时光里，昔日他们在普莱斯庄园（The Place）所共度的欢愉仿佛又重新降临。初春的天气尚自料峭寒凉，不宜过多进行户外漫步；但整座塔楼庄园的宏大宅邸尽可供他们徜徉巡览——楼廊幽径、回廊深邃、厅堂宽广，在此处他们绝无受人惊扰之虞，盖因如今既然落成了新侧翼，仆从们便极少涉足旧楼厅堂，而艾格尼丝夫人更是从不踏足半步。埃默满怀千言万语（a thousand things）而来——倾诉爱意、寄托希望、畅谈自己构想的种种前程宏图；然而当两人独处一室、寂静的厅堂默许他倾吐衷肠之时，他却发现自己反倒静静聆听着维奥莱特轻柔温存的话音，听她细细倾诉在塔楼庄园的起居生活，以及她对他的一片深情。相聚初期的欢悦平息之后，维奥莱特自然而然地谈及艾格尼丝夫人，而埃默则谈起了那位继承人——埃默近来的命运似乎正同此人纠葛在一起。维奥莱特心头蓄满了久欲向埃默倾诉、却又不便形诸笔墨的心事。那是关于艾格尼丝夫人身上某些匪夷所思的古怪言行。
 
 维奥莱特说道，夫人待人极仁慈和蔼、体贴入微，然而在那些朝夕相处的身边人看来，她心头似乎始终横亘着某种永难释怀的沉重阴影。她常会陷入一阵阵沉默与心神恍惚之中，这种状态总在令人难以索解的时刻骤然袭来；届时她便会霍然起身退避，将自己反锁在深闺独处数小时之久；有一次，她竟这般足不出户地闭门幽居了整整两天（2 天）。
 
@@ -5804,7 +5804,7 @@ There is a sentence in a certain grand old book, which prays that we may be deli
 ===Chinese===
 自那一刻起，她便笃信逝者拥有重返阳世探访生前挚友之能。她并未惊恐慌乱；恰恰相反，这种念头抚慰了她破碎的心。她热切期盼并守候着沃尔特的再次临降，每当他重现之时，她便温言软语地向他倾诉。因为他——抑或是化作他形骸的虚幻幽影——果真一次又一次地再度显现，且总是出现在两处地方中的一处：要么在“蓝厅”，要么在“深壶”旁。那处大自然鬼斧神工的诡奇造化，在逝去的岁月中曾是一对恋人最流连忘返的幽会胜地。艾格尼丝默算着幽灵临近的时刻；伺候她的仆从们只要看到她眼中闪烁的奇异光芒与双颊泛起的红晕，便能知晓她坚信显灵的时刻已然迫近。每逢这种时候，疑神疑鬼的仆役们便慌不择路地逃离房间。过了一段时日，艾格尼丝察觉到这番情状已引起旁人的窥探与非议，从此每当预感到幽灵即将来临，她便退居自己的闺房，反锁房门，这渐渐成了她的惯例。
 
-思忖着自己深信不疑的亡夫恋人幽魂的定期来访，艾格尼丝自然而然地进一步探究起超自然生灵存在的宏大命题。她购置了诸多关于恶魔学（demonology）与巫术的典籍，兼具渊博学养的她并未将研读局限于母语，而是深入钻研了阿格里帕（Agrippa）的论著以及中世纪通灵招魂术士（necromancers）的秘本。有人传言，她在欧洲大陆游历期间曾深陷于这些禁忌秘术，并在异国帝都的僻静幽深处，寻访到了一些仍掌握着御使空中精灵（spirits of the air）秘法之人。这传言一部分确有其事；不论是否出于自欺欺人，确凿无疑的是，艾格尼丝确实深信世间存在着几乎可任由她随心所欲倾谈对话的灵体神祇（genii）。那么，既然她始终对沃伦的现身渴盼不已，又何以会对塔楼庄园（The Towers）深恶痛绝呢？
+思忖着自己深信不疑的已故恋人幽魂的定期来访，艾格尼丝自然而然地进一步探究起超自然生灵存在的宏大命题。她购置了诸多关于恶魔学（demonology）与巫术的典籍，兼具渊博学养的她并未将研读局限于母语，而是深入钻研了阿格里帕（Agrippa）的论著以及中世纪通灵招魂术士（necromancers）的秘本。有人传言，她在欧洲大陆游历期间曾深陷于这些禁忌秘术，并在异国帝都的僻静幽深处，寻访到了一些仍掌握着御使空中精灵（spirits of the air）秘法之人。这传言一部分确有其事；不论是否出于自欺欺人，确凿无疑的是，艾格尼丝确实深信世间存在着几乎可任由她随心所欲倾谈对话的灵体神祇（genii）。那么，既然她始终对沃伦的现身渴盼不已，又何以会对塔楼庄园（The Towers）深恶痛绝呢？
 
 自打她开始钻研这些魔法秘籍、企图穿透遮蔽可怜凡人肉眼的灵界帷幕后不久，她便觉得每逢沃尔特现身，他的面容总笼罩着一层悲戚凄凉的哀容，几乎带着责备的神色。而在他的身侧，竟隐隐升腾起一团“黑暗”（Darkness）：它无形无质、空虚混沌，却又真切盘踞在那处——某种令她浑身血液凝固的冰冷之物。过了一段时日，它渐渐凝聚成一缕纤细的幽暗烟柱之形；即便在光天化日朗朗晴空之下，那块地方亦是寸光不透、漆黑如墨。即便沃尔特未曾现身，它也会不召自来；它便这般凭空耸立在她独坐的房间中央——一个幽暗的实体存在，一抹如影随形、处处纠缠着她的鬼祟暗影。
 
@@ -5970,7 +5970,7 @@ In truth, she wondered why he had never asked her to come to him﻿—to be marr
 
 无论是在“世界尽头”（World’s End）威克农场（Wick Farm）长年累月的清贫与拘管，还是在所有希望眼看就要成真之日所遭遇的那场灭顶般的幻灭，皆无法磨灭他那生机勃勃的丰富想象，也无法教他对为维奥莱特规划的宏伟蓝图做出一丝一毫的让步与退缩。
 
-说实在的，她心底一直暗暗纳罕，他为何从未开口求她来到身旁——与他成婚，在他那位于巴纳姆（Barnham）的简陋陋室中相守度日。只要能在一起，她本会心满意足、甘之如饴。但在埃默看来，这等念头绝无可能。他生命中全部的浪漫与诗意皆萦绕在她的周身；他绝不愿将她带入那些阴暗憋闷的后房陋室，屈居于下等街巷里那逼仄狭窄的岁月之中。那无异于向世人承认他整个人生乃是一场彻头彻尾的溃败，承认他所构筑的希冀与梦寐以求的夙愿早已超出了他所能企及的极限；而他傲岸的灵魂尚未屈从至这般田地。不，为了维奥莱特，他甘愿去拼搏、去劳碌，去忍受世间的一切。唯独忍受不了这种毫无寸进的凄惨沉闷。哪怕前路能有些微寸进，纵使缓慢如蚁行，他或许也能驯服自己急躁的心性，强逼着自己熬下去。
+说实在的，她心底一直暗暗纳罕，他为何从未开口求她来到身旁——与他成婚，在他那位于巴纳姆（Barnham）的简陋居室中相守度日。只要能在一起，她本会心满意足、甘之如饴。但在埃默看来，这等念头绝无可能。他生命中全部的浪漫与诗意皆萦绕在她的周身；他绝不愿将她带入那些阴暗憋闷的后房陋室，屈居于下等街巷里那逼仄狭窄的岁月之中。那无异于向世人承认他整个人生乃是一场彻头彻尾的溃败，承认他所构筑的希冀与梦寐以求的夙愿早已超出了他所能企及的极限；而他傲岸的灵魂尚未屈从至这般田地。不，为了维奥莱特，他甘愿去拼搏、去劳碌，去忍受世间的一切。唯独忍受不了这种毫无寸进的凄惨沉闷。哪怕前路能有些微寸进，纵使缓慢如蚁行，他或许也能驯服自己急躁的心性，强逼着自己熬下去。
 
 ===Original===
 Day after day passed, the nights came and went, and each morning found him precisely in the same position as before. His organisation was too sensitive, too highly wrought, eager, nervous, for the dull plodding of daily life. He chafed against it, till dark circles formed themselves under his eyelids﻿—circles which sleep would not remove. These were partly caused by overwork.
@@ -6028,7 +6028,7 @@ At length the groom, tired of waiting in the rain, and anxious about the time, w
 
 时光飞逝，及至离别之日来临，教人觉得仿佛不过才过去了短短数分钟而已。那日偏巧阴雨绵绵——淅淅沥沥的春雨下个不停，两人无法外出，便在那座幽古的府邸深处漫步闲走，自一间屋子漫游至另一间屋子。
 
-马夫早已接到吩咐，要在特定的时辰备好双轮轻便马车（dogcart），送埃默前往七英里（seven miles）外最近的火车站。那座车站不过是个荒僻小站，全天仅有两班进京列车（up-trains）在此经停停靠——倘若错过了这班车，他今夜便休想抵达伦敦。
+马夫早已接到吩咐，要在特定的时辰备好双轮轻便马车（dogcart），送埃默前往七英里（seven miles）外最近的火车站。那座车站不过是个荒僻小站，全天仅有两班进京列车（up-trains）在此停靠——倘若错过了这班车，他今夜便休想抵达伦敦。
 
 埃默浑然忘却了光阴——抑或大半是故意忘却——依旧徘徊踟蹰，迟迟不忍抽身离去。
 
@@ -6078,7 +6078,7 @@ This process, or pretty much the same process, was repeated for two or three day
 
 布劳顿先生曾给他开具过一封引荐信，介绍他去拜访一家常有业务往来的法律出版商兼文具书商——倒不是说对方本身能帮上他什么大忙，而是指望他们或许在业界有些路子，能为他引荐一二。
 
-次日清晨，他前去拜会了这几位绅士，并受到了相当得体的接待。他们写了张字条，将他引荐给另一家专营大众通俗读物的出版商。埃默一路跋涉赶到那里，却发现这帮人态度轻慢傲慢，且忙得不可开交。他们草草睃了一眼他的手稿——根本不合他们的路子。他手头可有能讨男孩子们欢心的作品？——专供少男少女的插图故事小说销路才最走俏。唉，哎呀！他们委实深表遗憾，且手头忙得焦头烂额。要不他去某某处碰碰运气？
+次日清晨，他前去拜会了这几位绅士，并受到了相当得体的接待。他们写了张字条，将他引荐给另一家专营大众通俗读物的出版商。埃默一路跋涉赶到那里，却发现这帮人态度轻慢，且忙得不可开交。他们草草睃了一眼他的手稿——根本不合他们的路子。他手头可有能讨男孩子们欢心的作品？——专供少男少女的插图故事小说销路才最走俏。唉，哎呀！他们委实深表遗憾，且手头忙得焦头烂额。要不他去某某处碰碰运气？
 
 这般遭遇，或者说大同小异的碰壁过程，接连重演了两三天，直至可怜的埃默理所当然地心灰意冷起来。
 
@@ -6144,7 +6144,7 @@ For a fortnight Aymer worked at the wharf, and had become a favourite with the m
 
 傍晚六点钟，他同其他人一道被唤至一间逼仄的小写字间，领到了当天的血汗工钱——两先令六便士（two shillings and sixpence）。他在一家廉价小饭馆里吃了一顿饭——这是他当天咽下的头一顿热食——随后踏上了返回寒酸寓所的归程；他虽然疲惫不堪、劳顿羸弱、穷愁潦倒，却并未万念俱灰，因为他终于觅得了一条足以赖以维生并支撑自己静候下去的生路——静候着自己的心血之作印行面世。
 
-埃默在码头上苦干了整整两周，渐渐博得了大伙儿的喜爱。工头瞧见他手脚麻利勤快，又见他受过良好教育，便将他擢升至一处略担干系的差事上，专管核对抵岸卸下的货物，并给他每日加薪十八便士（eighteen-pence），使他的日薪跃升至四先令（four shillings）。这看似是一笔天大的改观；但他不得不预先预支了一周的额外薪水去添置一双新靴子，因而手头的拮据境况实则并未得到多少宽裕。
+埃默在码头上苦干了整整两周，渐渐博得了大伙儿的喜爱。工头瞧见他手脚麻利勤快，又见他受过良好教育，便将他擢升至一处略担干系的差事上，专管核对抵岸卸下的货物，并给他每日加薪十八便士（eighteen-pence），使他的日薪跃升至四先令（four shillings）。这看似是一笔天大的改观；但他不得不预支了一周的额外薪水去添置一双新靴子，因而手头的拮据境况实则并未得到多少宽裕。
 
 ===Original===
 Strolling slowly one evening up Cannon Street, Aymer met the great stream of city men and merchants, clerks and agents, which at that time pours out of the warehouses and offices, setting across London Bridge towards the suburbs.
@@ -6154,7 +6154,7 @@ He walked slowly, all but despondently. It was already a week since he had writt
 He could not help thinking that if he had but the money, the value, of a single much-despised pony that drew a greengrocer’s cart he should be almost a prince.
 
 ===Chinese===
-某天傍晚，埃默沿着坎农街（Cannon Street）缓缓漫步踱步，迎面撞上了浩浩荡荡涌向此地的商贾绅士、掌柜商客、办事小吏与经纪人的滚滚人流；每逢这个时辰，这股人潮便会从各大货栈与写字楼中倾泻而出，浩浩荡荡跨过伦敦桥（London Bridge）奔向城郊寓所。
+某天傍晚，埃默沿着坎农街（Cannon Street）缓缓踱步，迎面撞上了浩浩荡荡涌向此地的商贾绅士、掌柜商客、办事小吏与经纪人的滚滚人流；每逢这个时辰，这股人潮便会从各大货栈与写字楼中倾泻而出，浩浩荡荡跨过伦敦桥（London Bridge）奔向城郊寓所。
 
 他步履迟缓沉重，心境近乎陷入绝望。他已有整整一周未曾提笔给维奥莱特写信了——单凭这一点，便足以印证他此刻的心境是何等颓唐。对于那些养尊处优、应有尽有的人而言，每个主日去祈祷告诫自己切莫心存嫉妒，并在听闻“不可贪恋邻人的财物”这道诫命后虔诚动情地齐声应和，自然是轻而易举之事。然而当一个人真正沦为赤贫、家徒四壁之际，情势便全然不同了——此时此刻，贵妇脖颈间那条悬垂得精致玲珑的金项链哪怕微末的分量——甚至暖热她纤柔玉手的那件暖手筒（muff）的市价——便堪比一笔泼天巨款，足以将一颗绝望的灵魂彻底从泥沼深处救拔出来。
 
@@ -6166,7 +6166,7 @@ He passed under Temple Bar, and entered the busy Strand, walking, as it happened
 It was a catching title; he remembered seeing it lying upon the itinerant bookseller’s stall in front of the Sternhold Hall. He looked at it, weighed it in his hand. He smiled sadly at his own folly. He had but fifteen pence in his pocket, and to think of throwing a whole shilling away upon such a lottery! It was absurd﻿—childish; and yet the book fascinated him. The bookseller’s assistant came out, ostensibly to dust the books﻿—really to see that none were pocketed. Aymer ran his eye down the pages of the book, feeling all the while as if he were cheating the bookseller of his money. The assistant said, “Only one shilling, sir; a chance for everybody, sir, in that book.” Aymer shut his eyes to his own folly, paid the money, and returned into the Strand with threepence left.
 
 ===Chinese===
-他穿过圣殿关卡（Temple Bar），踏入了熙熙攘攘的斯特兰德街，凑巧的是——世事无不由巧合所注定，而谁也道不清这个词究竟蕴含着何等深意——他正沿着右侧的人行道面朝西行。他步履艰难而疲惫地行至一座人行道随之迂回绕弯的教堂旁，一时犹疑究竟是该横穿马路去往街对面，还是顺着教堂绕过去；念及路面泥泞污浊，而自己脚上的旧靴子底薄且破洞累累，他决意沿着人行道顺路而行。“非人力所能左右的境遇”——这等机缘际遇往往萌生自最为微末、最不易引人瞩目的琐碎小事。事有凑巧——又是巧合，究竟有谁能解释清楚为何事事皆这般凑巧？——正当他行至圣井街（Holywell Street）街口时，他抬头往街里扫了一眼，生平头一遭见识到了那条林立着旧书肆的长街。文人的直觉驱使他先是伫足停步，随即举步迈了进去——他虽已疲惫至极，却非要走近前去探看一番不可。街巷虽昏暗脏乱，但对于一个当初全靠设铁丝套猎捕野兔换来满架藏书的人而言，此处却有着难以抗拒的诱惑。他长叹一声，暗自思量：倘若当初自己便知晓有这么一处廉价旧书市集存在，抑或当年能有门路踏足此地，凭他那点银钱究竟能多买下多少典籍啊！瞧，眼前这本伯恩版《柏拉图》（Bohn’s Plato）——当年他煞费苦心才凑足三十先令（thirty shillings）买下——如今标价才不过区区十五先令（fifteen shillings），封皮微显污迹确是不假，可那又何足挂齿？眼前这卷泛黄的希罗多德（Herodotus）——亦是伯恩丛书版——标价仅为十八便士（eighteen-pence），而当年包含运费在内却足足耗费了他捕得的三只野兔。书页空白处被涂抹得乱七八糟——用钢笔墨水胡乱勾勒着古怪的面孔与更为滑稽的走兽，显然是哪个顽劣学童留下的字迹课本。可那又何妨，只要正文完好无缺便足够了——他所钟爱的唯有书卷的正文。正当他流连忘返、耳畔传来敲响七点钟（seven o’clock）的悠扬钟声之际，他的目光冷不丁扫见了一本题为《一先令致富》（*A Fortune for a Shilling*）的轻薄小册子。
+他穿过圣殿关卡（Temple Bar），踏入了熙熙攘攘的斯特兰德街，凑巧的是——世事无不由巧合所注定，而谁也道不清这个词究竟蕴含着何等深意——他正沿着右侧的人行道面朝西行。他步履艰难而疲惫地行至一座人行道随之迂回绕弯的教堂旁，一时犹疑究竟是该横穿马路去往街对面，还是顺着教堂绕过去；念及路面泥泞污浊，而自己脚上的旧靴子底薄且破洞累累，他决意沿着人行道顺路而行。“非人力所能左右的境遇”——这等机缘际遇往往萌生自最为微末、最不易引人瞩目的琐碎小事。事有凑巧——又是巧合，究竟有谁能解释清楚为何事事皆这般凑巧？——正当他行至圣井街（Holywell Street）街口时，他抬头往街里扫了一眼，生平头一遭见识到了那条林立着旧书肆的长街。文人的直觉驱使他先是伫足停步，随即举步迈了进去——他虽已疲惫至极，却非要走近前去探看一番不可。街巷虽昏暗脏乱，但对于一个当初全靠设铁丝套猎捕野兔换来满架藏书的人而言，此处却有着难以抗拒的诱惑。他长叹一声，暗自思量：倘若当初自己便知晓有这么一处廉价旧书市集存在，抑或当年能有门路踏足此地，凭他那点银钱究竟能多买下多少典籍啊！瞧，眼前这本伯恩版《柏拉图》（Bohn’s Plato）——当年他煞费苦心才凑足三十先令（thirty shillings）买下——如今标价才不过区区十五先令（fifteen shillings），封皮微显污迹确是不假，可那又何足挂齿？眼前这卷泛黄的希罗多德（Herodotus）——亦是伯恩丛书版——标价仅为十八便士（eighteen-pence），而当年包含运费在内却足足耗费了他捕得的三只野兔。书页空白处被涂抹得乱七八糟——用钢笔墨水胡乱勾勒着古怪的面孔与更为滑稽的走兽，显然是哪个顽劣学童留下的字迹课本。可那又何妨，只要正文完好无缺便足够了——他所钟爱的唯有书卷的正文。正当他流连忘返、耳畔传来敲响七点钟（seven o’clock）的悠扬钟声之际，他的目光冷不丁扫见了一本题为《一先令博万金》（*A Fortune for a Shilling*）的轻薄小册子。
 
 这是一个极具诱惑的书名；他蓦地忆起，当年在斯特恩霍尔德大厅（Sternhold Hall）前那个流动书贩的书摊上，也曾见过这本书横陈在那里。他注视着它，将它拿在手中掂量了一番。他为自己的荒唐痴念露出一抹惨笑。他兜里只剩下区区十五便士（fifteen pence），居然还妄图将整整一先令（one shilling）白白抛掷在这样一场虚妄的摸彩赌博上！这委实荒谬透顶、幼稚至极；然而那本书却犹如施了魔咒般深深蛊惑着他。书肆的伙计踱步走了出来，表面上佯装掸拂书卷上的灰尘——实则是为了盯防有人趁机顺手牵羊顺走书籍。埃默匆匆浏览着书页中的字句，心头却自始至终觉得仿佛在白占书商的便宜、骗取人家的钱财。伙计搭讪道：“只要一先令，先生；这本书里人人都有飞黄腾达的良机，先生。”埃默对自己的这番愚行索性闭目不顾，如数付了铜板，折返回斯特兰德街时，浑身上下已仅剩下孤零零的三便士（threepence）。
 
@@ -6262,7 +6262,7 @@ He was too much excited to sleep. Despite of all these drawbacks﻿—the disapp
 ===Chinese===
 阿瑟·西博尔德及其后人的长久缄默，至此得到了顺理成章、无懈可击的合理解释。埃默继续往后研读，读到了斯特恩霍尔德·巴斯克特与詹姆斯·西博尔德诸子达成的交易，以及将他们一并遣运送往美洲的经过。此时，当年在布劳顿先生事务所里耳濡目染积累的法律学识，使他敏锐地洞悉了若干寻常人断难想到的法律机锋。倘若在那笔交易订立之时，阿瑟·西博尔德本人或其子嗣尚在人世，那么那纸契约在法律上显然自始无效。他们才是狼辉地（Wolf’s Glow）那座古老农场以及凄凉泽地（Dismal Swamp）的合法业权人，詹姆斯·西博尔德的子嗣根本无权将产业转让予旁人。如此一来，眼下唯一亟待证明的，便是维奥莱特系阿瑟·西博尔德的直系后裔，果真如此，她的继承权主张便将所向披靡、坚不可摧。紧接着他又猛然忆起，在那场家族大会上，众人曾屡屡提及一份下落不明的限定继承地契（deed of entail），西博尔德派系的成员甚至曾为此悬出巨赏搜求。
 
-他昔日在斯特恩霍尔德大厅里耗费无休无止的日日夜夜去记录大会议程，当年他对这份苦役深恶痛绝，如今却眨眼间展现出无可估量的价值。他能够一眼洞穿关键所在，敏锐权衡最微小证据链条的轻重分量。眼下显系缺少了一环关键证据——那份契据。倘若没有那份地契，维奥莱特即便被证实是阿瑟·西博尔德的后嗣，其分量亦要大打折扣。在那般情形下，她充其量或可作为共同继承人分得一杯羹；但若缺乏那份明确载明涵盖女性继承人的地契，她便断难独揽这整笔浩瀚家产。即便如此，作为长兄一脉的直系血裔，她的主张依然价值连城，胜诉的把握远非美洲那些西博尔德或巴斯克特族裔的渺茫微几率所能比拟——后者全都受制于一项致命劣势：他们的先祖早已为了一碗红豆汤（a mess of pottage）出卖了长子名分。夜深人静之际，随着他的反复推敲，另一重远为严峻的棘手难关浮出了水面——阿瑟·西博尔德大婚的文书凭证荡然无存。那本点醒他的小册子里的附注已说得明明白白：“世界尽头”伯里威克的教堂名册已被彻底翻查过，全无婚配记录。而他手头摘抄的更名启事备忘录里，将阿瑟·西博尔德注明为米德尔塞克斯郡（Middlesex）人士；因此这场婚事极可能是当年在伦敦城内操办的。多半是西博尔德在城里结识了日后迎娶的沃尔德隆小姐。那么，他究竟该上哪儿去寻觅那纸婚姻登记？米德尔塞克斯的地域何其广袤！整个米德尔塞克斯境内究竟有多少座教堂？要将它们逐一查遍，无异于一项移山倒海般浩繁绝伦的赫拉克勒斯式苦役（Herculean labour）！
+他昔日在斯特恩霍尔德大厅里耗费无休无止的日日夜夜去记录大会议程，当年他对这份苦役深恶痛绝，如今却眨眼间展现出无可估量的价值。他能够一眼洞穿关键所在，敏锐权衡最微小证据链条的轻重分量。眼下显系缺少了一环关键证据——那份契据。倘若没有那份地契，维奥莱特即便被证实是阿瑟·西博尔德的后嗣，其分量亦要大打折扣。在那般情形下，她充其量或可作为共同继承人分得一杯羹；但若缺乏那份明确载明涵盖女性继承人的地契，她便断难独揽这整笔浩瀚家产。即便如此，作为长兄一脉的直系血裔，她的主张依然价值连城，胜诉的把握远非美洲那些西博尔德或巴斯克特族裔的渺茫几率所能比拟——后者全都受制于一项致命劣势：他们的先祖早已为了一碗红豆汤（a mess of pottage）出卖了长子名分。夜深人静之际，随着他的反复推敲，另一重远为严峻的棘手难关浮出了水面——阿瑟·西博尔德大婚的文书凭证荡然无存。那本点醒他的小册子里的附注已说得明明白白：“世界尽头”伯里威克的教堂名册已被彻底翻查过，全无婚配记录。而他手头摘抄的更名启事备忘录里，将阿瑟·西博尔德注明为米德尔塞克斯郡（Middlesex）人士；因此这场婚事极可能是当年在伦敦城内操办的。多半是西博尔德在城里结识了日后迎娶的沃尔德隆小姐。那么，他究竟该上哪儿去寻觅那纸婚姻登记？米德尔塞克斯的地域何其广袤！整个米德尔塞克斯境内究竟有多少座教堂？要将它们逐一查遍，无异于一项移山倒海般浩繁绝伦的赫拉克勒斯式苦役（Herculean labour）！
 
 他心潮澎湃，辗转难眠。尽管横亘着重重不利掣肘——契据失落无踪，结婚证明亦付之阙如——但在情理与事实上已绝无任何合理怀疑：维奥莱特正是斯脱明翰万顷产业的合法女继承人。挡在眼前的一切艰难险阻在他看来皆如草芥；他誓要披荆斩棘、杀出一条坦途。她理应赢回属于自己的权益——届时又该是何等光景！他要把伦敦所有的教堂挨个翻查一遍，直至找出阿瑟·西博尔德的婚姻登记簿为止。那东西必定存留在某个角落。只要它还留在人世间，他就决计能将其挖出来。直到凌晨两点左右，他才昏昏沉沉睡去；其后果便是，次日清晨直至十点他才猛然惊醒。待他气喘吁吁赶赴每日劳作的码头时，迎面而来的便是因怠工招致的白眼与斥骂，他大着胆子据理抗辩了几句，便被当场革职解雇。
 
@@ -6334,7 +6334,7 @@ There was not a shadow of proof, but Aymer rose that morning weighed down with t
 
 给布劳顿的信函，笔调则显得老练公干得多。鉴于对方此前曾信誓旦旦断言他此行必遭惨败，埃默在信中按捺不住流露出一丝扬眉吐气的凯旋意味；他随信亦寄去了一册刚刚印出的第三版新书。然而，他信件的大宗篇幅全都在详述维奥莱特对那份产业的继承权主张，且尽可能详尽地罗列了各项细节。他向布劳顿先生指明了那份刊登阿瑟·西博尔德更名启事的巴纳姆当地报纸的期号与出版日期。他切切垂询：布劳顿先生是否肯出山承办此案？
 
-谁能窥破人类心智那幽微奥妙的运转机理？尤其当这颗心灵历经了非同寻常的风云剧变、罕见的放浪纵情，以及此前旷日持久的殚精竭虑之后？那日向晚，埃默犒赏自己去了一趟剧院，生平头一遭在舞台上观摩了他所挚爱的莎士比亚（Shakespeare）戏剧。上演的正是《哈姆雷特》（*Hamlet*）——那出全人类最伟大的悲剧。谁又能说得清？或许正是戏台上所展演的那一连串错综复杂的罪愆与血腥杀戮，超乎寻常地激发了他的神经，引诱他不由自主去联想此类勾当。抑或是他饮下的那点葡萄酒——虽说量委实微乎其微，但对于平日滴酒不沾的他而言却几同破戒——催化活络了他的神思慧智。无论缘由究竟为何，拂晓破晓时分，埃默做了一场噩梦——那梦境混沌支离、狂乱癫狂、阴森可怖，教人笔墨难描。他在额头渗出的涔涔冷汗中惊醒，浑身依旧被一股巨大的惊悸梦魇紧紧缠绕，他不自觉地向自己逼问出了一个悬疑——究竟是谁谋害了斯脱明翰之城的真正合法继承人杰森·沃尔德隆？他脑海中的法律常识近乎本能地作出了立竿见影的答复：唯有那些在此案中能坐收渔利、握有作案动机之人。而那个坐收渔翁之利的人，正是——约翰·马雷斯·巴斯克特（John Marese Baskette）。
+谁能窥破人类心智那幽微奥妙的运转机理？尤其当这颗心灵历经了非同寻常的风云剧变、罕见的放浪纵情，以及此前旷日持久的殚精竭虑之后？那日向晚，埃默犒赏自己去了一趟剧院，生平头一遭在舞台上观摩了他所挚爱的莎士比亚（Shakespeare）戏剧。上演的正是《哈姆雷特》（*Hamlet*）——那出全人类最伟大的悲剧。谁又能说得清？或许正是戏台上所展演的那一连串错综复杂的罪愆与血腥杀戮，超乎寻常地激发了他的神经，引诱他不由自主去联想此类勾当。抑或是他饮下的那点葡萄酒——虽说量委实微乎其微，但对于平日滴酒不沾的他而言却几同破戒——催化活络了他的神思慧智。无论缘由究竟为何，拂晓时分，埃默做了一场噩梦——那梦境混沌支离、狂乱癫狂、阴森可怖，教人笔墨难描。他在额头渗出的涔涔冷汗中惊醒，浑身依旧被一股巨大的惊悸梦魇紧紧缠绕，他不自觉地向自己逼问出了一个悬疑——究竟是谁谋害了斯脱明翰之城的真正合法继承人杰森·沃尔德隆？他脑海中的法律常识近乎本能地作出了立竿见影的答复：唯有那些在此案中能坐收渔利、握有作案动机之人。而那个坐收渔翁之利的人，正是——约翰·马雷斯·巴斯克特（John Marese Baskette）。
 
 尽管眼下尚无半点真凭实据的蛛丝马迹，但埃默那天清晨起身时，心头却被一股坚不可摧的道德确信压得沉甸甸的：正是此人，且绝非旁人，才是这桩血案的幕后元凶。他脑海中再度翻涌起那桩神秘凶案的种种诡异疑云——一桩至今连冰山一角都未曾真相大白的惨案。他想到了维奥莱特——他的维奥莱特——法定的顺位继承人。上帝啊！倘若她亦惨遭毒手该当如何？他该不该当机立断赶下乡去守在她身旁？不；这不过是他被忧虑折磨的心神所生出的妄念罢了。他必须克制住这股冲动。她在塔楼庄园（The Towers）安如泰山；然而马雷斯有时亦会造访该处。不；置身于那座深宅大院与成群仆役的护卫之中，天下还有何处能比那里更固若金汤？然而，他还是在信中向她隐晦点明了自己的阴暗疑窦，告诫她务必提高警惕。他在信中斩钉截铁地表示，他已然立下宏愿：他不仅要为她争回名分家产，更要亲手将谋害可怜老杰森的真凶绳之以法。而就在当天，他已然迈开步履，在伦敦各座教堂的茫茫卷宗里展开了搜寻。
 
@@ -6370,7 +6370,7 @@ The incident caused a coolness between them﻿—the first that had sprung up si
 
 出于对这位慷慨挚友的谦逊与敬重，维奥莱特极力按捺住心绪，勉强保持着缄默；但她将信反复研读了第三遍，在她看来，不论最终是否有差错，埃默为自己的断言所列出的依据皆是言之凿凿、掷地有声。她的沉默不语反而激惹了艾格尼丝——近来艾格尼丝的言行已不像往昔那般体恤周全。她整个人仿佛正经受着某种内心深处激烈的撕扯与挣扎，乃至扭曲了原有的天性——仿佛她在如此激烈、咄咄逼人地维护马雷斯的同时，实则是在拼命卫护她自己。
 
-这起龃龉在二人之间投下了一层难以言喻的隔阂与冷淡——这是维奥莱特寄居托尔斯府邸（塔楼庄园）以来头一次生出的龃龉。维奥莱特身上固然绝无分毫虚妄的虚荣傲慢，而莱切斯特夫人（Lady Lechester）却恰恰被这种虚荣吞噬殆尽；然而，即便是维奥莱特，脑海中也禁不住屡屡浮现出那个令人沉醉的念头：自己果真是那片辽阔地产的女继承人，抑或至少享有其中的一部分。届时他们该有多么幸福！埃默能够写出怎样传世的著作；他们可以携手周游多少如画的国度；那笔滔天财富的百分之一（one hundredth part），便足以教他们尽情领略人世间多少美妙的欢愉！在这般遐想之中，她的心绪亦全然被斯脱明翰地产的幻梦所浸染浸透。那片产业犹如一个浩瀚无边的巨大漩涡，似乎拥有某种不可抗拒的魔力，能将原本漂浮在看似安全距离之外的微尘微粒一步步吸引过去，并将它们统统吞没入争端与纠葛的汹涌浊流之中。
+这起龃龉在二人之间投下了一层难以言喻的隔阂与冷淡——这是维奥莱特寄居塔楼庄园以来头一次生出的龃龉。维奥莱特身上固然绝无分毫虚妄的虚荣傲慢，而莱切斯特夫人（Lady Lechester）却恰恰被这种虚荣吞噬殆尽；然而，即便是维奥莱特，脑海中也禁不住屡屡浮现出那个令人沉醉的念头：自己果真是那片辽阔地产的女继承人，抑或至少享有其中的一部分。届时他们该有多么幸福！埃默能够写出怎样传世的著作；他们可以携手周游多少如画的国度；那笔滔天财富的百分之一（one hundredth part），便足以教他们尽情领略人世间多少美妙的欢愉！在这般遐想之中，她的心绪亦全然被斯脱明翰地产的幻梦所浸透。那片产业犹如一个浩瀚无边的巨大漩涡，似乎拥有某种不可抗拒的魔力，能将原本漂浮在看似安全距离之外的微尘微粒一步步吸引过去，并将它们统统吞没入争端与纠葛的汹涌浊流之中。
 
 ===Original===
 In the morning came Aymer’s second letter, imputing the worst of all crimes to Marese Baskette, or to his instigation.
@@ -6384,7 +6384,7 @@ A great horror fell upon her﻿—a horror only less great than had fallen that 
 
 展读之下，维奥莱特面色惨白如纸。她的双唇剧烈地颤抖着。当日惨烈至极的全幕惨景再度在眼前翻滚浮现——饭厅里那幕骇人听闻的景象，那张摆满了新婚喜筵佳肴的餐桌——地毯上一大摊触目惊心的浓稠血泊——老杰森（Jason）的头颅无力地颓然瘫倚在安乐椅靠背之上——前额上那道狰狞可怖的致命伤口。可怜的姑娘！接踵而至的猝然剧变、生活境遇的天翻地覆，加之她对艾格尼丝倾注的心思与照料，在某种程度上仿佛暂时驱散了那段阴霾时刻的梦魇。然而此刻，这股惨痛的记忆以排山倒海之势汹涌扑回，她深深自责于自己竟会如此轻易地淡忘——痛责自己竟懈怠了竭力查明真凶这一至高神圣的使命。对她而言，埃默在信中列举的事实证据、利害瓜葛与杀人动机，显得无可辩驳、铁证如山。她没有一丝一毫去怀疑埃默所得出的定论。她蓦地回想起自己与马雷斯仅有过的数小时接触：她记起了当他初次听闻自己姓名时那一刹那的惊愕与震颤——那是内心有鬼、自知罪愆的本能抽搐，绝无二致。
 
-一股排山倒海般的巨大惊骇向她袭来——其骇人程度仅次于那场悲惨婚礼之日的灭顶之灾。她竟然曾经与谋害自己生父的凶手同处一室——她竟然与他在同一张餐桌上共进餐食——她甚至还曾同他握手言欢！在鄙夷、嫌恶、仇恨与痛绝之上，更猛烈腾起的是一种深入骨髓的悚然之感——几乎化作了彻骨的恐惧。除了与死者冰冷的遗体相对，天下再没有比与弑亲仇敌同处一室更教人毛骨悚然的了。她绝不能再在塔楼庄园多呆哪怕片刻——她绝无法继续留在这里，天晓得哪一个时辰凶手便会骤然登门，其良心上乃至双手上犹自沾染着鲜血——那是她深爱、慈祥的父亲的鲜血啊！一股强烈的厌弃与憎恶之情骤然笼罩了整座托尔斯府邸——她对这处宅邸深恶痛绝。她仿佛落入了一张阴差阳错的圈套罗网，被迫与世上所有亲情、责任与信仰都告诫她必须誓死远离的不共戴天之人周旋往来。她必须离开——不论逃向何方。她手头尚存有些许积蓄——那是替老杰森偿清所有债务之后仅剩的一点余资，不过区区五十镑（fifty pounds / 50镑），但已足够维生。各项产业清算完毕之后，默顿先生（Mr. Merton）曾附上一纸公文函件将这笔钱汇寄给了她。起初，她脑海中曾闪过一个念头，打算返回依然归属于自己的普莱斯庄园（The Place）定居；不，这绝计行不通——她无论如何也无法、绝无法在那里生活下去；死者冤屈的亡魂会在每一面墙壁后向她凄厉地哭诉呐喊。她要寻觅一处物价低廉的偏僻村落；在那里租下一间简陋的乡村小屋；靠着这五十镑积蓄，以及普莱斯庄园那片草场佃租所得的区区数镑微薄租金，便足以维系她的生计——直至埃默功成名就，能够为她撑起一个温暖的家园。她犹豫着不敢给他修书寄信——她几乎下定决心要对埃默彻底隐瞒自己的新居所；因为她深知，倘若埃默知晓了她的初衷，定会不惜克扣剥夺自己日常生活的必需之资，也要省下钱来供她享用优渥。
+一股排山倒海般的巨大惊骇向她袭来——其骇人程度仅次于那场悲惨婚礼之日的灭顶之灾。她竟然曾经与谋害自己生父的凶手同处一室——她竟然与他在同一张餐桌上共进餐食——她甚至还曾同他握手言欢！在鄙夷、嫌恶、仇恨与痛绝之上，更猛烈腾起的是一种深入骨髓的悚然之感——几乎化作了彻骨的恐惧。除了与死者冰冷的遗体相对，天下再没有比与弑亲仇敌同处一室更教人毛骨悚然的了。她绝不能再在塔楼庄园多呆哪怕片刻——她绝无法继续留在这里，天晓得哪一个时辰凶手便会骤然登门，其良心上乃至双手上犹自沾染着鲜血——那是她深爱、慈祥的父亲的鲜血啊！一股强烈的厌弃与憎恶之情骤然笼罩了整座塔楼庄园——她对这处宅邸深恶痛绝。她仿佛落入了一张阴差阳错的圈套罗网，被迫与世上所有亲情、责任与信仰都告诫她必须誓死远离的不共戴天之人周旋往来。她必须离开——不论逃向何方。她手头尚存有些许积蓄——那是替老杰森偿清所有债务之后仅剩的一点余资，不过区区五十镑，但已足够维生。各项产业清算完毕之后，默顿先生（Mr. Merton）曾附上一纸公文函件将这笔钱汇寄给了她。起初，她脑海中曾闪过一个念头，打算返回依然归属于自己的普莱斯庄园（The Place）定居；不，这绝计行不通——她无论如何也无法、绝无法在那里生活下去；死者冤屈的亡魂会在每一面墙壁后向她凄厉地哭诉呐喊。她要寻觅一处物价低廉的偏僻村落；在那里租下一间简陋的乡村小屋；靠着这五十镑积蓄，以及普莱斯庄园那片草场佃租所得的区区数镑微薄租金，便足以维系她的生计——直至埃默功成名就，能够为她撑起一个温暖的家园。她犹豫着不敢给他修书寄信——她几乎下定决心要对埃默彻底隐瞒自己的新居所；因为她深知，倘若埃默知晓了她的初衷，定会不惜克扣剥夺自己日常生活的必需之资，也要省下钱来供她享用优渥。
 
 ===Original===
 That very day she set to work to pack her trunk, pausing at times to ask herself if she should, or should not, tell Lady Agnes that her lover was a murderer. Well she knew that Agnes would draw herself up in bitter scorn﻿—would not deign even to listen to her﻿—and yet it was wrong to let her go on in the belief that Marese Baskette was the soul of honour. Clearly it was her duty to warn Agnes of the terrible fate which hung over her﻿—to warn her from accepting a hand stained with the blood of an innocent, unoffending man. One course was open to her, and upon that she finally decided﻿—it was to leave a note for Agnes, enclosing Aymer’s letter.
@@ -6402,7 +6402,7 @@ This incident touched her deeply﻿—she had forgotten that, in leaving The Tow
 
 马夫当即套好了两轮轻便马车（dogcart），不出半小时（half an hour），维奥莱特身后载着行囊箱笼，已然驱车疾驰在驿道之上。她决不回头张望——甚至不愿再向那处阴森可怕的府邸投去最后的顾盼。马夫言辞恭谨，由衷期盼沃尔德隆小姐此去并非永别——塔楼庄园上下所有的仆从，无不对这位温婉的姑娘满怀爱戴之情。维奥莱特答称自己非走不可，并从自己拮据的钱囊中掏出一枚克朗银币（crown）赏予他。马夫恭敬地脱帽致意，却坚辞不受这笔酬钱。
 
-这一幕令她心头百感交集、深受触动——她先前竟未曾料及，在毅然辞别托尔斯庄园的同时，自己抛下的竟还有诸多眷恋疼惜她的人心。马夫原本执意要留在车站替她排队购票，却被她坚决打发离去，她万分焦灼地唯恐被旁人探知了自己的落脚去向。两小时后（Two hours afterwards / 2小时后），她在被乡民俗称为“道口站”（road）的一处偏僻小站下了车。“贝尔思罗普路站”（Belthrop Road）距离贝尔思罗普村（Belthrop）尚有两英里半（two and a half miles / 2.5英里）之遥；她雇了一名半大少年替她扛着沉重的皮箱，抢在暮色四合之前，徒步跋涉赶抵了村落。
+这一幕令她心头百感交集、深受触动——她先前竟未曾料及，在毅然辞别塔楼庄园的同时，自己抛下的竟还有诸多眷恋疼惜她的人心。马夫原本执意要留在车站替她排队购票，却被她坚决打发离去，她万分焦灼地唯恐被旁人探知了自己的落脚去向。两小时后，她在被乡民俗称为“道口站”（road）的一处偏僻小站下了车。“贝尔思罗普路站”（Belthrop Road）距离贝尔思罗普村（Belthrop）尚有两英里半之遥；她雇了一名半大少年替她扛着沉重的皮箱，抢在暮色四合之前，徒步跋涉赶抵了村落。
 
 ===Original===
 On the outskirts of Belthrop dwelt an old woman who in her youth had lived at World’s End, and had carried Violet in her arms many and many a time. She married, and removed to her husband’s parish, and was now a widow.
@@ -6440,7 +6440,7 @@ Hundreds upon hundreds stood looking on, and among them there moved dark figures
 
 维奥莱特被老妇人硬生生拖到了屋外，赫然目睹了一幕壮观恢弘却又凄惨万分的惨烈图景。三十八座草垛（Eight and thirty ricks / 38座草堆）整整齐齐地排成两列，此刻已陷入熊熊烈火之中。当她跑出来定睛观瞧时，约摸已有一半草垛被烈焰彻底吞噬。她肃立凝望，漫天冲天的火光将她的面庞映照得通红；她眼睁睁看着火舌在草堆之间飞速窜跃蔓延，转瞬间整座堆料场（rickyard）已然化作了一片呼啸肆虐、势不可挡的滔天火海。那些披覆着茅草屋顶的各处附设偏厦、马厩与牛棚，旋即亦相继被烈火引燃——最终，这股狂暴的烈焰彻底吞噬了整座主宅居所。
 
-鉴于庄园高耸于唐斯丘陵（Downs）之上，在漆黑沉寂的夜幕之中，熊熊翻滚的火光与腾空飞溅的火星在数英里乃至十几英里开外皆清晰可辨，漫天被映得通红的夜空更是在极远处亦能一览无余。整片乡野四邻在惊骇与惶恐中倾巢而出；成百上千的人群成群结队地翻越丘陵与草甸，火速奔赴火场。数十位自告奋勇的乡民奋力拼搏，试图遏制火势——然而在那阵骇人的狂风面前，这等人力扑救显得如此荒唐可笑、蚍蜉撼树；皆因伴随着炽烈的大火，升腾的灼热空气柱引发了一股强劲的倒灌暴风，其呼啸抽吸的气流宛如一座巨大的炼铁熔炉。任凭谁也休想挽救这片庄园——纵然有充足水源，哪怕调集伦敦全城的全部消防机车（engines in London）亦无济于事；更何况该处地质尽是白垩土层，地势又极为高耸险峻，全庄仅有一口幽深的吊井。现实的境况是，直到大火几乎将一切彻底化为焦炭之后，方才有一辆救火车迟迟赶抵现场——巴纳姆的消防水龙车（Barnham engine）直到黎明拂晓破晓时分才翻越群山赶到，整整飞驰了十五英里（fifteen miles / 15英里）的山路。待其赶抵之时，昔日那座气派宏伟的农庄宅院与整齐的草料堆场，所遗留下的仅仅是约四十堆（twoscore heaps / 约40堆）冒着青烟、阴燃未熄且散发着灼人炽热高温的焦黑残烬。
+鉴于庄园高耸于唐斯丘陵（Downs）之上，在漆黑沉寂的夜幕之中，熊熊翻滚的火光与腾空飞溅的火星在数英里乃至十几英里开外皆清晰可辨，漫天被映得通红的夜空更是在极远处亦能一览无余。整片乡野四邻在惊骇与惶恐中倾巢而出；成百上千的人群成群结队地翻越丘陵与草甸，火速奔赴火场。数十位自告奋勇的乡民奋力拼搏，试图遏制火势——然而在那阵骇人的狂风面前，这等人力扑救显得如此荒唐可笑、蚍蜉撼树；皆因伴随着炽烈的大火，升腾的灼热空气柱引发了一股强劲的倒灌暴风，其呼啸抽吸的气流宛如一座巨大的炼铁熔炉。任凭谁也休想挽救这片庄园——纵然有充足水源，哪怕调集伦敦全城的全部消防机车（engines in London）亦无济于事；更何况该处地质尽是白垩土层，地势又极为高耸险峻，全庄仅有一口幽深的吊井。现实的境况是，直到大火几乎将一切彻底化为焦炭之后，方才有一辆救火车迟迟赶抵现场——巴纳姆的消防水龙车（Barnham engine）直到拂晓时分才翻越群山赶到，整整飞驰了十五英里（fifteen miles / 15英里）的山路。待其赶抵之时，昔日那座气派宏伟的农庄宅院与整齐的草料堆场，所遗留下的仅仅是约四十堆（twoscore heaps / 约40堆）冒着青烟、阴燃未熄且散发着灼人炽热高温的焦黑残烬。
 
 成百上千的乡民静静伫立围观，而在密集的人群当中，依稀有几个身着深色制服的身影四下匆匆穿梭：那是闻讯火速集结赶来的警察们。
 
@@ -6458,7 +6458,7 @@ The gardener, utterly confounded, could not defend himself. The leader of the Un
 Feeling ran high in the neighbourhood, as well it might. There were grievances on both sides, and the great fire had stirred up all uncharitableness. The justices’ room was crowded, and a riot was feared. The Union had taken up poor Jenkins’ defence, and had sent down a shrewd lawyer who put a bold face on it, but had little hope in his heart. Suspicion was so strong against the prisoner.
 
 ===Chinese===
-然而阿尔伯特·赫林此刻又身在何处？他当真就此倾家荡产、万劫不复了吗？在那一刻，他对漫天烈火与化为灰烬的万贯家资全然不闻不顾。在不远处一间简陋矮小的农舍里，他正躬下身躯——痛断肝肠地守候在他唯一的独生爱子身旁，那是一个年仅十岁（a boy of ten / 10岁）的幼童。在主宅居所起火之前，赫林全家老小原本已安然撤离脱险，按理说已然万无一失、平平安安；然而这个小男孩偏偏像寻常顽童那般趁人不备偷偷溜了出来，尾随在父亲身后跑去看大火热闹。不料，偏厦垮塌跌落的一根燃烧着的巨大横梁，不偏不倚当头将他狠狠砸倒在地。阿尔伯特猛然听闻一声凄厉的惨叫；蓦然回首，赫然望见自己的亲骨肉正被死死压在烈焰熊熊、烧得通红的沉重木梁之下。他发出了尖叫——真正是撕心裂肺、声嘶力竭的惨叫——伸出一双已被灼烧得焦黑溃烂的肉掌疯狂地撕扯扒拉着木梁，直抓得十指皮开肉绽、血肉脱落。
+然而阿尔伯特·赫林此刻又身在何处？他当真就此倾家荡产、万劫不复了吗？在那一刻，他对漫天烈火与化为灰烬的万贯家资全然不闻不顾。在不远处一间简陋矮小的农舍里，他正躬下身躯——痛断肝肠地守候在他独生爱子身旁，那是一个年仅十岁（a boy of ten / 10岁）的幼童。在主宅居所起火之前，赫林全家老小原本已安然撤离脱险，按理说已然万无一失、平平安安；然而这个小男孩偏偏像寻常顽童那般趁人不备偷偷溜了出来，尾随在父亲身后跑去看大火热闹。不料，偏厦垮塌跌落的一根燃烧着的巨大横梁，不偏不倚当头将他狠狠砸倒在地。阿尔伯特猛然听闻一声凄厉的惨叫；蓦然回首，赫然望见自己的亲骨肉正被死死压在烈焰熊熊、烧得通红的沉重木梁之下。他发出了尖叫——真正是撕心裂肺、声嘶力竭的惨叫——伸出一双已被灼烧得焦黑溃烂的肉掌疯狂地撕扯扒拉着木梁，直抓得十指皮开肉绽、血肉脱落。
 
 四下的旁观者终于一拥而上，合力将那根横梁抬挪开来。那少年被烧得体无完肤、惨不忍睹——整整半边肩膀似乎已被彻底砸烂烧毁——大夫们当场断言其生还绝无指望。（鉴于笔者后文无暇回溯此节，不妨在此预先交代一句：这孩子终究大难不死并未夭折——他康复的过程极为缓慢漫长，却奇迹般彻底痊愈了。）然而，当这幼小的孩童气若游丝地横陈在寒酸陋舍的床榻上时，那个为人父者内心所遭受的凌迟剧痛该是何等惨烈！任凭烈焰呼啸咆哮，任凭栋梁倾颓、万贯家资灰飞烟灭——生命，那如风中微芒般摇曳的一线生机，比整个世界的一切财富都要宝贵万倍——上苍啊，只要能保住这幼小的一条性命！
 
@@ -6540,9 +6540,9 @@ No sooner was he gone, than Agnes took up her pen and wrote direct to Marese Bas
 ===Chinese===
 艾格尼丝夫人的怒火登时喷薄而出。她厉声责斥他竟敢擅自调查此事——竟敢认为这等荒谬绝伦之事有半分成真的可能。她勒令他立即离开庄园——她深悔自己竟自降身段接见了他这等人物。
 
-这番话激怒了布劳顿先生——他身上同样不乏法律执业者的职业尊严——于是颇为辛辣地反唇相讥道，莱切斯特夫人似乎正在忘却她口口声声标榜的那份高贵体统；他随之补充道，倘若他将埃默的这一发现告知身为他当事人的斯脱明翰建房互助协会，他们至少会认定沃尔德隆小姐的索赔权益极具鼎力扶持的价值。撂下这记反戈一击后，他躬身行礼，退出了房间。
+这番话激怒了布劳顿先生——他身上同样不乏法律执业者的职业尊严——于是颇为辛辣地反唇相讥道，莱切斯特夫人似乎正在忘却她口口声声标榜的那份高贵体统；他随之补充道，倘若他将埃默的这一发现告知身为他当事人的斯脱明翰房屋互助协会，他们至少会认定沃尔德隆小姐的索赔权益极具鼎力扶持的价值。撂下这记反戈一击后，他躬身行礼，退出了房间。
 
-他前脚刚走，艾格尼丝便提笔直接致信马雷斯·巴斯克特（Marese Baskette），随信附上了埃默指控马雷斯为谋杀案主谋的第二封信件，并倾其所忆详尽备述了涉及维奥莱特继承权的第一封信中的诸多细节。她亦未漏掉描摹自己同布劳顿先生会面的经过，更言明了对方声称将由建房互助协会出面接手此事的威胁之词。她在信中向马雷斯赌咒保证，自己全然将此事视为一场恶劣骗局与卑鄙侮辱，之所以将始末原委和盘托出，仅是为了便于他采取正当的法律手段，严惩这起恶意诽谤的始作俑者。
+他前脚刚走，艾格尼丝便提笔直接致信马雷斯·巴斯克特（Marese Baskette），随信附上了埃默指控马雷斯为谋杀案主谋的第二封信件，并倾其所忆详尽备述了涉及维奥莱特继承权的第一封信中的诸多细节。她亦未漏掉描摹自己同布劳顿先生会面的经过，更言明了对方声称将由房屋互助协会出面接手此事的威胁之词。她在信中向马雷斯赌咒保证，自己全然将此事视为一场恶劣骗局与卑鄙侮辱，之所以将始末原委和盘托出，仅是为了便于他采取正当的法律手段，严惩这起恶意诽谤的始作俑者。
 
 ===Original===
 This letter reached Marese at his club in London, and, hardened man that he was, it filled him with well-founded alarm. Till that moment he had believed that no one on earth was aware of the Waldron claims but himself and Theodore, who had learnt it from perusal of his father Aurelian’s papers. As for anyone suspecting him of complicity in the death of Jason Waldron, he had never dreamt that detection was possible.
@@ -6556,7 +6556,7 @@ Aymer must be silenced, and Violet removed; but not like that. The first thing h
 ===Chinese===
 这封信送达马雷斯在伦敦的俱乐部会所时，尽管他素来铁石心肠、老谋深算，此刻亦不由得被一阵合情合理的惊恐攫住了心神。在此之前，他始终深信世间除了自己与西奥多（Theodore）之外，绝无第三人知晓沃尔德隆家族的索赔底细——西奥多亦是通过研读其父奥勒利安（Aurelian）的遗留文卷方才探得内情的。至于说有人竟会怀疑他合谋插手了杰森·沃尔德隆（Jason Waldron）之死，他更是做梦都未曾想过东窗事发的一丝可能。
 
-倘若世间真有天衣无缝的罪案，当年那桩惨案便堪称典范；至于所谓“凶事终必败露”的古老戒谕，在他眼中自然不过是早已破灭的荒诞迷信。倘若追踪其蛛丝马迹的仅有埃默一人，他倒也不至于如此寝食难安；偏偏埃默并未守口如瓶：他致信了一位律师，罗列了手中凭证；而那律师至少已核实了其中一条，马雷斯深谙那些律师是何等难缠的角色。更何况眼下还有建房互助协会的威胁——恰逢他正打算同他们达成一项极其有利的和解方案，且实打实地要在数周之内接管该协会退让的部分地产。他深切体味到了布劳顿那句经艾格尼丝转述之言的千钧分量——身为其客户的建房互助协会，必会不遗余力地支持维奥莱特·沃尔德隆的主张。这是毫无疑问的。一场旷日持久的新诉讼必将全面引爆，他对产业的实际接管将被无限期拖延；而一旦产业受阻，他同莱切斯特夫人的大婚之期亦将被彻底搁浅。
+倘若世间真有天衣无缝的罪案，当年那桩惨案便堪称典范；至于所谓“凶事终必败露”的古老戒谕，在他眼中自然不过是早已破灭的荒诞迷信。倘若追踪其蛛丝马迹的仅有埃默一人，他倒也不至于如此寝食难安；偏偏埃默并未守口如瓶：他致信了一位律师，罗列了手中凭证；而那律师至少已核实了其中一条，马雷斯深谙那些律师是何等难缠的角色。更何况眼下还有房屋互助协会的威胁——恰逢他正打算同他们达成一项极其有利的和解方案，且实打实地要在数周之内接管该协会退让的部分地产。他深切体味到了布劳顿那句经艾格尼丝转述之言的千钧分量——身为其客户的房屋互助协会，必会不遗余力地支持维奥莱特·沃尔德隆的主张。这是毫无疑问的。一场旷日持久的新诉讼必将全面引爆，他对产业的实际接管将被无限期拖延；而一旦产业受阻，他同莱切斯特夫人的大婚之期亦将被彻底搁浅。
 
 然而，尽管前思后想关碍重重，倘若不是因为那桩血腥罪愆的指控——倘若不是因为埃默已隐约窥探到了真相的蛛丝马迹——马雷斯本可对眼前的一切处之泰然。他向来是个杀伐果断、对犯罪未尝有过须臾迟疑也绝无半分悔意之人；然而他却切实体味到了恐惧——恐惧于败露，而他确有理由恐惧，盖因从他如今已然攀上的、且即将登临的权势巅峰跌落下来，那下场必将粉身碎骨。对于艾格尼丝夫人建议他向法院起诉埃默犯有文字诽谤或口头中伤，他不禁付之一笑。在公开法庭上起诉他，无异于瞬间将上万双眼睛引向那段见不得光的阴暗秘辛；甚至招引来上百名急于窥探富豪隐私的密探侦犬，如附骨之疽般紧盯自己的行迹！那委实是愚不可及之举。
 
@@ -6698,7 +6698,7 @@ Meantime Violet was met by Theodore Marese at the railway station; and a message
 
 一名仆役应铃而入，死死盯着他，脸上浮起一丝冷笑说道：“呵，您的疯病总算发作了。”埃默残存的最后一丝神智，只觉自己嘴里语无伦次、语速飞快地说着什么，却完全辨不清自己吐出的字句。此后，眼前便只剩下一片虚无空白。
 
-与此同刻，维奥莱特在火车站迎候到来的却是西奥多·马雷斯；一则密码电报随即顺着电线电波飞驰传向伦敦的某家会所。马雷斯·巴斯克特终于长舒了一口恶气，盖因那密电译文唯有寥寥数字——“俱已在掌中。”简简单单一句话，却已足矣。
+与此同刻，维奥莱特在火车站迎候到来的却是西奥多·马雷斯；一则密码电报随即顺着电报线路飞驰传向伦敦的某家会所。马雷斯·巴斯克特终于长舒了一口恶气，盖因那密电译文唯有寥寥数字——“俱已在掌中。”简简单单一句话，却已足矣。
 
 ## IX / 第九章
 
@@ -6760,7 +6760,7 @@ Marese’s life at this time was one long continued triumph. The only danger tha
 Theodore was still at Stirmingham watching them; perhaps a sterner keeper than Theodore might turn the key upon one or both ere long. He set his teeth firmly with a frown as he thought of that possibility. Marese was not the man to be threatened with impunity. At all events they were quite safe for a good length of time﻿—till long after his marriage. The marriage once over and he feared nothing. No scandal could seriously injure him after that. He should be secured with a triple wall of brass﻿—of wealth, power, position.
 
 ===Chinese===
-按照商定，待蜜月旅行归来，便由莱切斯特夫人为这座豪邸奠下第一块基石。他们将前往意大利（Italy），并乘坐马雷斯的“第戎之荣光号”（*Gloire de Dijon*）游艇在地中海（Mediterranean）巡游，马雷斯如今已将这艘游艇更名为“艾格尼丝号”（*Agnes*）。
+按照商定，待蜜月旅行归来，便由莱切斯特夫人为这座豪邸奠下第一块基石。他们将前往意大利（Italy），并乘坐马雷斯的“第戎之荣光”号（*Gloire de Dijon*）游艇在地中海（Mediterranean）巡游，马雷斯如今已将这艘游艇更名为“艾格尼丝”号（*Agnes*）。
 
 此时此刻，马雷斯的人生堪称一曲接连不断的胜利凯歌。那唯一的威胁隐患已被彻底碾碎；埃默（Aymer）与维奥莱特（Violet）双双都在万无一失的看管之下。
 
@@ -6776,7 +6776,7 @@ Another success came to him. He had delivered his maiden speech in the House, an
 Then came the announcement of the engagement with Lechester, and they went a step further, and said something must be done. Something was forthwith done. An office was offered to him﻿—not a high office, nor very remunerative, but still an office; and one only a degree beneath that of a Minister. It was well understood that no man ever filled that post without subsequently becoming a Minister. It was a kind of political cadetship. Marese accepted the office, and wrote to Lady Lechester, who saw in this a new proof of the career in store for her; and he received in reply the warmest note he had hitherto had.
 
 ===Chinese===
-斯脱明翰的产业宛如熟透的梨子，正稳稳落入他的掌心。任凭那些公司如何挣扎，也再找不出任何推迟移交的托词。来自美国的索赔人早已烟消云散于虚无之中——那一桩心头巨患已彻底荡平。针对建房互助协会因改良地块而向他索赔的款项，他已用真金白银的现款结清了相当大一部分。他已获准法庭裁定，余下的索赔款项可分期偿付；而眼下用不了多久，他便将坐享几乎无限的信贷额度，筹措所需款项绝非难事。
+斯脱明翰的产业宛如熟透的梨子，正稳稳落入他的掌心。任凭那些公司如何挣扎，也再找不出任何推迟移交的托词。来自美国的索赔人早已烟消云散于虚无之中——那一桩心头巨患已彻底荡平。针对房屋互助协会因改良地块而向他索赔的款项，他已用真金白银的现款结清了相当大一部分。他已获准法庭裁定，余下的索赔款项可分期偿付；而眼下用不了多久，他便将坐享几乎无限的信贷额度，筹措所需款项绝非难事。
 
 他与其他协会互通款曲；与市政当局（Corporation）的关系更是如鱼得水，因他早已利用自己在议会（Parliament）的影响力促成了他们的一项私人提案，当局在法律上全无权力阻挠他攫取自身权益。至于其余的债权人，他不仅同他们交情匪浅——对方更是苦苦恳请他多借些款项。当他审视自己的财务账目时，实实在在地感到自己已然是全天下最富有的人。
 
@@ -6836,7 +6836,7 @@ A grey shadow in the form of a man﻿—a crouching, stealthy, gliding approach�
 In the left hand of this shadow was a *tin whistle*.
 
 ===Chinese===
-那古老而久远的魔力再次笼罩了她，她陷入了对周遭一切事物半昏沉的恍惚之中。繁星渐显黯淡，河水的咆哮隐退至辽远的天际，随后，那幽灵冉冉升起。他们之间究竟有何等对话幽会，世人无从知晓：究竟是她半推半就地顺从了超脱尘寰、高飞远举的渴望，迎步向前投向它的怀抱——抑或是因被世俗荣耀晃花了双眼，而急切地为自己的软弱哀求宽恕。
+那古老而久远的魔力再次笼罩了她，她陷入了对周遭一切事物半昏沉的恍惚之中。那颗星辰渐显黯淡，河水的咆哮隐退至辽远的天际，随后，那幽灵冉冉升起。他们之间究竟有何等对话幽会，世人无从知晓：究竟是她半推半就地顺从了超脱尘寰、高飞远举的渴望，迎步向前投向它的怀抱——抑或是因被世俗荣耀晃花了双眼，而急切地为自己的软弱哀求宽恕。
 
 猎犬丹多（Dando）未受斥责，悄然尾随在她身后。在昔日属于埃默与维奥莱特的所有遗存之中，艾格尼丝唯独留下了它。它对这条老路再熟悉不过了。它静静地蜷卧在巨大橡树干的脚下。如此安详，如此漠不关心，全然未曾察觉树丛间的那个人影——那个在山毛榉树下的幽暗中潜行前移的暗影——从一棵树干潜向另一棵树干，从一丛羊齿草潜向一处山楂树丛。
 
@@ -6914,7 +6914,7 @@ The truth flashed into Aymer’s mind in an instant.
 ===Chinese===
 “你的意思是说，我被关进了疯人院？”他语气平静地问道。
 
-“哎，没那么遭，先生，倒也没那么可怕。先生，这儿是一处疗养收容所。”
+“哎，没那么糟，先生，倒也没那么可怕。先生，这儿是一处疗养收容所。”
 
 “我是怎么到这儿来的？”
 
@@ -7172,9 +7172,9 @@ It was evident that the stranger was proud of his white hand and slender finger.
 
 “我和你一样是个囚犯。我的名字是——或者说曾经是，因为于今我早已是个死人了——福尔克·莱切斯特（Fulk Lechester）。”
 
-“福尔克·莱切斯特——艾格尼丝夫人（Lady Agnes）的表兄！啊！我听说过你的名号，”埃默说，“你曾是个绝顶聪明之人，后来却——哎，我的意思是——”
+“福尔克·莱切斯特——艾格尼丝夫人（Lady Agnes）的堂兄！啊！我听说过你的名号，”埃默说，“你曾是个绝顶聪明之人，后来却——哎，我的意思是——”
 
-“哈哈大笑！我自会向你证明，我和你一样神智清醒——甚至比你更清醒；因为你这只呆鹅，竟这般轻易就中了人家的圈套。”
+“哈哈！哈哈！我自会向你证明，我和你一样神智清醒——甚至比你更清醒；因为你这只呆鹅，竟这般轻易就中了人家的圈套。”
 
 “我确乎是太蠢了。”
 
@@ -7202,7 +7202,7 @@ The picture lifted easily, and Aymer was face to face with the stranger. He saw 
 
 “掀不动，是因为先前我把它给卡住了。现在再试。”
 
-那幅画应手轻巧地抬了起来，埃默与那陌生人登时面面相觑。只见眼前是一个身材矮小的男子，比他矮了一个半头，生得体态匀称优雅，衣着考究合乎时尚。他的额头极宽阔高隆，双眸黝黑硕大，眼窝深陷；唇形无可挑剔。他蓄着一撇精修的小胡子，却没有留络腮胡或颊须。他的气色是他仪容中最欠佳之处；面色几乎蜡黄蜡黄的。福尔克微微一笑，露出一口洁白齐整的好牙。
+那幅画应手轻巧地抬了起来，埃默与那陌生人登时面面相觑。只见眼前是一个身材矮小的男子，比他矮了一个半头，生得体态匀称优雅，衣着考究合乎时尚。他的额头极宽阔高隆，双眸黝黑硕大，眼窝深陷；唇形无可挑剔。他蓄着一撇精修的小胡子，却没有留络腮胡或颊须。他的气色是他仪容中最欠佳之处；面色几乎呈蜡黄色。福尔克微微一笑，露出一口洁白齐整的好牙。
 
 “我知道自己面色焦黄，”他说，“倘若你整整两年未曾迈出户外半步，你也这副模样。我知道自己瞧着像四十岁；可我实则才刚满三十三岁。未及盛放便遭残害摧折。哈哈！不过，眼下可没闲工夫耗费——看守就要回来了。吃你的晚饭吧。咱们握个手。”
 
@@ -7230,7 +7230,7 @@ Fulk smiled sadly. “A week ago you believed everybody,” he said; “now you 
 
 “没错；那时我才二十六岁，如今已三十三岁了。唉！我绽放得委实太早了。埃默朋友，倘若人生太早便开遍锦簇繁花，那可绝非祥兆；严霜冷雪迟早会降临的。”
 
-“诚然如此，”埃默说道，心头不由得想起了自己的大婚之日，竟这般诡异、这般可怕地横遭横祸、生生打断。
+“诚然如此，”埃默说道，心头不由得想起了自己的大婚之日，竟这般诡异、这般可怕地横遭惨祸、生生打断。
 
 ===Original===
 “I was a Secretary of State at twenty-six. I had everything﻿—money, youth, power, a career, a loving wife. A few hours changed it.”
@@ -7246,7 +7246,7 @@ Fulk smiled sadly. “A week ago you believed everybody,” he said; “now you 
 
 “请问，究竟发生了何事？”
 
-“自然无妨；同病相怜之人彼此之间无须保留秘密。我的妻子坠马了；她那美丽的颈项被折断。我又膝下无子。我们莱切斯特家族的人，骨子里兴许多少带点狂放不羁。奥多（Odo）确乎是个狂放之徒。而哀恸欲绝令我变得孤僻乖张。我抛弃了仕途。那时我也年轻，和你一般模样。我辞了官；远赴康沃尔（Cornwall）；在岩礁之间搭建了一间茅舍陋棚，扬言要过隐士般的生活。我当真这么做了。我开始感到心境好转。大海抚慰着我的创伤；我从大自然那里体悟良多。你瞧，以往漫长岁月里我终日周旋于世俗人群之中。倘若我能一直在那儿留驻下去，我定能写出旷世巨著。可早已有人暗中盯上了我。你当知晓，我的私产何其丰厚；信托受托人或监护人虽无直接薪俸，但在打理庄园产业之中自有数不尽的隐性油水。我的妻子亡故了；她的亲朋故旧懒得费心护庇我。兴许我当时瞧着确乎行径怪癖。隐士早已不合时宜了。多少年来，将莱切斯特家的人送进收容疯人院早已成了惯例。我被送到了这儿；但绝不像你这般轻易束手就擒。我拼死抗争过；可无济于事。倒不如当初坦然泰然处之。”
+“自然无妨；同病相怜之人彼此之间无须保留秘密。我的妻子坠马了；她那美丽的颈项被折断。我又膝下无子。我们莱切斯特家族的人，骨子里兴许多少带点狂放不羁。奥多（Odo）确乎是个狂放之徒。而哀恸欲绝令我变得孤僻乖张。我抛弃了仕途。那时我也年轻，和你一般模样。我辞了官；远赴康沃尔（Cornwall）；在岩礁之间搭建了一间茅舍陋棚，扬言要过隐士般的生活。我当真这么做了。我开始感到心境好转。大海抚慰着我的创伤；我从大自然那里体悟良多。你瞧，以往漫长岁月里我终日周旋于世俗人群之中。倘若我能一直在那儿留驻下去，我定能写出旷世巨著。可早已有人暗中盯上了我。你当知晓，我的私产何其丰厚；信托受托人或监护人虽无直接薪俸，但在打理庄园产业之中自有数不尽的隐性油水。我的妻子亡故了；她的亲朋故旧懒得费心护庇我。兴许我当时瞧着确乎行径怪癖。隐士早已不合时宜了。多少年来，将莱切斯特家的人送进收容疯人院早已成了惯例。我被送到了这儿；但绝不像你这般轻易束手就擒。我拼死抗争过；可无济于事。倒不如当初泰然处之。”
 
 “你就这么在这儿虚度了这么多年岁？”
 
@@ -7266,7 +7266,7 @@ The picture fell into its place, and Aymer tried to eat the dinner, which had gr
 
 “整整两年。嘘——快吃你的晚饭——戴维森来了。”
 
-画像落回了原处复位，埃默勉力尝试去吃那份早已凉透了的晚餐。
+画像落回了原处，埃默勉力尝试去吃那份早已凉透了的晚餐。
 
 ## XI / 第十一章
 
@@ -7312,7 +7312,7 @@ Aymer did as he was told. Fulk’s head receded. “It is difficult for me to ke
 ===Chinese===
 “墙上怎会凿出这么个洞来？”埃默问道。
 
-“你的大作又是怎生得以出版的？”福尔克说道，“全凭同一种法子——耐心与毅力。不过倒也算不得我有什么能耐。当一个人被关在同一个房间里长达两年（2 年）之久，能有桩事情做做，他便已求之不得了。”
+“你的大作又是怎生得以出版的？”福尔克说道，“全凭同一种法子——耐心与毅力。不过倒也算不得我有什么能耐。当一个人被关在同一个房间里长达两年之久，能有桩事情做做，他便已求之不得了。”
 
 “你为何要凿这么个洞——又是怎么凿出来的？委实太精妙了。”
 
@@ -7390,15 +7390,15 @@ Aymer did as he was told. Fulk’s head receded. “It is difficult for me to ke
 ===Chinese===
 “这么说，你先前曾伙同旁人尝试出逃过了？”
 
-“不错，先后试过三次，而每一次（3 次）皆因横生变故而功亏一篑。正因如此，我才盼你速速养好身子，免得你被转调到别的牢房去——”
+“不错，先后试过三次，而三次皆因横生变故而功亏一篑。正因如此，我才盼你速速养好身子，免得你被转调到别的牢房去——”
 
 “抑或是送进坟墓！”
 
-“咱们还是聊些别的吧。你没问这洞究竟是怎生凿成、又因何而凿。且让我讲予你听。起初凿它，是因为我寄望于穿过你这间屋子逃出生天，那时此屋尚无人关押，房门也敞开着。后来证明全属徒劳，因后来这屋里便有人入住了；于是孔洞被进一步扩凿，以便我能与你的一位前任难友密谈交谈，并好让他钻进我的房间来——正如你稍后也必须依样照办那般。”
+“咱们还是聊些别的吧。你没问这洞究竟是怎生凿成、又因何而凿。且让我讲予你听。起初凿它，是因为我寄望于穿过你这间屋子逃出生天，那时此屋尚无人关押，房门也敞开着。后来证明全属徒劳，因后来这屋里便有人入住了；于是孔洞被进一步扩凿，以便我能与你的一位前任难友密谈，并好让他钻进我的房间来——正如你稍后也必须依样照办那般。”
 
 “为什么非得钻过来？”
 
-“因为你的窗户是法式落地双开窗（French window）；而我的窗户正中横有一根竖铁棂铁栏（bar or upright），这正是越狱出逃至关紧要的一环。”
+“因为你的窗户是法式落地双开窗（French window）；而我的窗户正中立有一根竖铁棂（bar or upright），这正是越狱出逃至关紧要的一环。”
 
 ===Original===
 “Go on﻿—how did you make the hole?”
@@ -7490,7 +7490,7 @@ Fulk mused a little while.
 
 “并非全然陌生，”埃默说道，“到了那儿我便能派上用场了；”于是他向福尔克讲起自己在索赔继承人家族联合大会与议会大选期间寄居斯脱明翰（Stirmingham）的经历。他对城中的街巷了如指掌。
 
-“那当真是万幸之至，”福尔克说道，“你得给我勾勒出一幅路线图来，以防万一咱们中途失散。这么说，你当初也列席了那场家族联合大会——他们在配给我的报纸上，我读到过不少相关报道。顺便提一句，马雷斯·巴斯克特（Marese Baskette）眼下正准备迎娶我的堂姐艾格尼丝。我真纳闷她何以能逍遥至今尚未被送进疯人院——这本是我们可怜的莱切斯特族人（Lechesters）的普遍宿命。现在，快同我讲讲你那位维奥莱特的遗产索赔权吧。”
+“那当真是万幸之至，”福尔克说道，“你得给我勾勒出一幅路线图来，以防万一咱们中途失散。这么说，你当初也列席了那场家族联合大会——他们在配给我的报纸上，我读到过不少相关报道。顺便提一句，马雷斯·巴斯克特（Marese Baskette）眼下正准备迎娶我的堂妹艾格尼丝。我真纳闷她何以能逍遥至今尚未被送进疯人院——这本是我们可怜的莱切斯特族人（Lechesters）的普遍宿命。现在，快同我讲讲你那位维奥莱特的遗产索赔权吧。”
 
 埃默依言倾囊相告。
 
@@ -7540,7 +7540,7 @@ Fulk mused a little while.
 
 “可奥多·莱切斯特明明关在疯人院里，且属顽疾难愈之症呀。”
 
-“奥多·莱切斯特先前正是关在这所疯人院里，但将近一年（1 年）前他便逃了出去。确切地说，他是‘奉准’潜逃的。”
+“奥多·莱切斯特先前正是关在这所疯人院里，但将近一年前他便逃了出去。确切地说，他是‘奉准’潜逃的。”
 
 “我全蒙在鼓里——快讲明白些。”
 
@@ -7560,7 +7560,7 @@ Fulk mused a little while.
 “Silence! Be quiet. She is safe﻿—your cries will ruin all. She is safe in this very building.”
 
 ===Chinese===
-“他是受人指使才动手的。正是你那位好心肠的朋友西奥多——那位殷勤给你开出七百五十英镑（750 镑）年薪聘你当秘书的西奥多，亲自授意他去干的。”
+“他是受人指使才动手的。正是你那位好心肠的朋友西奥多——那位殷勤给你开出七百五十英镑年薪聘你当秘书的西奥多，亲自授意他去干的。”
 
 “为何——怎会——他又怎能——”
 
@@ -7608,7 +7608,7 @@ Davidson smiled. “Still on that, sir? I tell you honestly that no such person 
 ===Chinese===
 “‘卢卡’号——她最终被发现沦为了一艘海上漂流的弃船。”
 
-“不错，我心知肚明；我甚至能讲出她究竟是何以沦为弃船的。但暂且先说奥多。当时我听见他们密商那套图谋。先对他加以暗中唆使授意，随后听任他潜逃出走。他果真逃了出去。我只恨自己不够强壮，无法像他那般攀爬自如。他后来犯下的勾当，你自然一清二楚。倘若他如今仍逍遥法外，我愿押上一百英镑（100 镑）的重注赌我定能寻获他的踪迹。我对他当年的旧巢老窝了如指掌。但我先前始终想不通这般行事的图谋究竟——究竟何在——如今我全然明白了。沃尔德隆乃是阿瑟·西博尔德（Arthur Sibbold）的后裔。你信迷信么？不信。唉，我倒有几分相信。置身此案之中，难道不正像是当年在苹果酒桶旁饮弹身亡的老威尔·巴斯克特（Will Baskette）的鲜血，历经世世代代在索命复仇么？斯脱明翰这座城，简直便是借由鲜血浇铸而成的。你那位可怜的朋友杰森正是当年枪杀盗贼的凶手西博尔德的后嗣；而眼下正有一位巴斯克特在延续着这场血亲复仇（vendetta）。”
+“不错，我心知肚明；我甚至能讲出她究竟是何以沦为弃船的。但暂且先说奥多。当时我听见他们密商那套图谋。先对他加以暗中唆使授意，随后听任他潜逃出走。他果真逃了出去。我只恨自己不够强壮，无法像他那般攀爬自如。他后来犯下的勾当，你自然一清二楚。倘若他如今仍逍遥法外，我愿押上一百英镑的重注赌我定能寻获他的踪迹。我对他当年的旧巢老窝了如指掌。但我先前始终想不通这般行事的图谋究竟——究竟何在——如今我全然明白了。沃尔德隆乃是阿瑟·西博尔德（Arthur Sibbold）的后裔。你信迷信么？不信。唉，我倒有几分相信。置身此案之中，难道不正像是当年在苹果酒桶旁饮弹身亡的老威尔·巴斯克特（Will Baskette）的鲜血，历经世世代代在索命复仇么？斯脱明翰这座城，简直便是借由鲜血浇铸而成的。你那位可怜的朋友杰森正是当年枪杀盗贼的凶手西博尔德的后嗣；而眼下正有一位巴斯克特在延续着这场血亲复仇（vendetta）。”
 
 “看在上帝的份上，快告诉我究竟该如何逃脱吧。”
 
@@ -7708,7 +7708,7 @@ He looked Aymer in the face, and Aymer believed him. Davidson lit the gas, left 
 “No; that is too soon. Say the night after. We must go as early in the evening as is compatible with being unseen, so as to have the whole night to escape in. Now sleep. I shall not say another word.”
 
 ===Chinese===
-“所言非虚——器物全备；然而我却既无充沛的气力，亦乏肉体的胆魄。若无同伴从旁协助，我断难成事。你别忘了我这条腿曾摔断过；至今仍绵软无力。你更别忘了，我已被幽禁在此整整两年（2 年）未曾活动筋骨——这足以销蚀任何壮汉的体魄；况且我向来文弱。昔日我常艳羡奥多那般攀树如履平地，俨然一个浑然天成的山林野人。此外，我更欠缺一往无前的胆量；莫要鄙薄我。我有坚忍的心智魄力，却缺肉身的勇力豪气。昔日我固然曾跳过墙——不假；可那是在情绪激亢到了极致之时——而此番行事必须心平气和、冷静沉着；我根本攀爬不动绳索。你必须先攀上墙顶，再凭一身硬力气将我生生拽上去。”
+“所言非虚——器物全备；然而我却既无充沛的气力，亦乏肉体的胆魄。若无同伴从旁协助，我断难成事。你别忘了我这条腿曾摔断过；至今仍绵软无力。你更别忘了，我已被幽禁在此整整两年未曾活动筋骨——这足以销蚀任何壮汉的体魄；况且我向来文弱。昔日我常艳羡奥多那般攀树如履平地，俨然一个浑然天成的山林野人。此外，我更欠缺一往无前的胆量；莫要鄙薄我。我有坚忍的心智魄力，却缺肉身的勇力豪气。昔日我固然曾跳过墙——不假；可那是在情绪激亢到了极致之时——而此番行事必须心平气和、冷静沉着；我根本攀爬不动绳索。你必须先攀上墙顶，再凭一身硬力气将我生生拽上去。”
 
 “无论如何我定能办到，”埃默说道，“可为何不在绳索上打出一串脚踏与抓握的套环绳圈？绳子够长么？”
 
@@ -7754,7 +7754,7 @@ He withdrew, and nothing now remained between them and the task except the twili
 “*Now*,” said Fulk; “I have got the rope ready. Take the picture down, and scramble through the hole. No; hand me your change of dress first. There is the rope.”
 
 ===Chinese===
-“十点钟（10 点），咱们要么功成脱险，要么同归于尽。我心里盘算着，”他说道，“不如放你一人独自逃生；你比我矫健得多。我的神经脆弱或体魄羸弱，极可能会将全盘大计彻底葬送；而你孤身一人定能万无一失。”
+“十点钟，咱们要么功成脱险，要么同归于尽。我心里盘算着，”他说道，“不如放你一人独自逃生；你比我矫健得多。我的神经脆弱或体魄羸弱，极可能会将全盘大计彻底葬送；而你孤身一人定能万无一失。”
 
 “休得再提这等胡话，”埃默断然答道，“若无你同行，我决计不逃。你当我埃默是贪生怕死的懦夫不成？”
 
@@ -7762,7 +7762,7 @@ He withdrew, and nothing now remained between them and the task except the twili
 
 “真高兴瞧见您身子大好了，老爷，”他谦恭有礼地说道。
 
-他退了出去，在他们与越狱大计之间，如今只余下那一抹苍茫的暮霭微光。埃默按捺不住不住催促动手。福尔克却认为天色尚不够幽暗。及至九点半（9 点半 / 9:30），一团浓云遮蔽了天幕。
+他退了出去，在他们与越狱大计之间，如今只余下那一抹苍茫的暮霭微光。埃默按捺不住催促动手。福尔克却认为天色尚不够幽暗。及至九点半，一团浓云遮蔽了天幕。
 
 “正是此刻，”福尔克说道，“我已将绳索备妥。取下挂画，赶紧从洞口爬过来。且慢；先将你换洗的衣裳递给我。绳子在这儿。”
 
@@ -7780,7 +7780,7 @@ Fulk put the window open, shading the gas by the blind. Aymer coiled up the rope
 
 “那是为了便于向上抛掷用的，”福尔克说道，“好教绳头能顺势垂挂在墙外另一侧。我当初特意藏下它，便是为此用途。”
 
-福尔克轻轻推开窗扉，拉下百叶窗帘遮挡住煤气灯的光晕。埃默将绳圈整齐地盘在左臂上，好让它抛出时能顺畅松散滑出；此刻他由衷庆幸起当年在老马丁·布朗（Martin Brown）农场里身不由己受过的一番苦力锤炼。当年不知有多少回，他曾奋力将捆车草绳（cart-line）一把抛过高高耸立的满载稻草的大车车顶。他探头向外张望，暗暗打量了一番高度，随即奋力将那块大煤球猛力掷出。煤块笔直飞向夜空，宛如向遇难遇险船只抛射缆绳的迫击炮弹一般，承载着两个男人的生死命运。令人屏息凝神的一刹那——它稳稳飞掠过高墙顶端，绳索飞速滑脱延展，直到埃默手中仅剩下区区数英尺。福尔克推开另一半窗扇；绳索绕紧窗心立柱并死死固定系牢。紧接着，必须将救生充气皮囊（air-belt）系在福尔克的胸前并吹满空气。埃默则将两人的换洗衣物紧紧捆扎进另一只气囊中，妥妥背负在自己的后背上。这身累赘令他稍感局促忐忑。他使劲拽了拽绳索——结实得很；直尺已严丝合缝地横卡在雉堞垛口之后。随即又横生出一桩难题：究竟谁该打头阵；埃默暗暗唯恐福尔克临阵胆怯退缩，便坚决强令他先走一步。他在窗前托扶着福尔克，猛然瞥见了一重崭新的险情。两人的身影被煤气灯笔直投射在对面的墙垣之上；倘若此刻有人朝这方向张望，一眼便能察觉出异样。右下方凸出着一扇凸窗（bow window），自那扇凸窗里倾泻出一道灯光，恰好映照在悬空的绳索之上。然而此时此刻容不得分毫犹疑。福尔克像猫儿一般攀附着，直到把一只脚稳稳踏入第一个绳圈套环，随后便攀爬得相当顺当。及至他登顶高墙，埃默隐约能辨出他跨骑在墙脊上的身影，便也即刻动身跟上。攀至半途，埃默俯瞰下方，赫然瞧见凸窗前走来一个人影，顺手拉下了百叶帘。那人适才倘若朝外张望一眼，势必能将悬空的绳索与埃默尽收眼底，但他并未向外窥看。百叶帘一经拉阖，绳索登时湮没于幽暗之中。埃默心如撞鹿般攀上了高墙顶端，双腿跨骑在墙头上，与福尔克面面相觑，福尔克紧紧握了握他的手。
+福尔克轻轻推开窗扉，拉下百叶窗帘遮挡住煤气灯的光晕。埃默将绳圈整齐地盘在左臂上，好让它抛出时能顺畅松散滑出；此刻他由衷庆幸起当年在老马丁·布朗（Martin Brown）农场里身不由己受过的一番苦力锤炼。当年不知有多少回，他曾奋力将捆车草绳（cart-line）一把抛过高高耸立的满载稻草的大车车顶。他探头向外张望，暗暗打量了一番高度，随即奋力将那块大煤球猛力掷出。煤块笔直飞向夜空，宛如向遇险船只抛射缆绳的迫击炮弹一般，承载着两个男人的生死命运。令人屏息凝神的一刹那——它稳稳飞掠过高墙顶端，绳索飞速滑脱延展，直到埃默手中仅剩下区区数英尺。福尔克推开另一半窗扇；绳索绕紧窗心立柱并死死固定系牢。紧接着，必须将救生充气皮囊（air-belt）系在福尔克的胸前并吹满空气。埃默则将两人的换洗衣物紧紧捆扎进另一只气囊中，妥妥背负在自己的后背上。这身累赘令他稍感局促忐忑。他使劲拽了拽绳索——结实得很；直尺已严丝合缝地横卡在雉堞垛口之后。随即又横生出一桩难题：究竟谁该打头阵；埃默暗暗唯恐福尔克临阵胆怯退缩，便坚决强令他先走一步。他在窗前托扶着福尔克，猛然瞥见了一重崭新的险情。两人的身影被煤气灯笔直投射在对面的墙垣之上；倘若此刻有人朝这方向张望，一眼便能察觉出异样。右下方凸出着一扇凸窗（bow window），自那扇凸窗里倾泻出一道灯光，恰好映照在悬空的绳索之上。然而此时此刻容不得分毫犹疑。福尔克像猫儿一般攀附着，直到把一只脚稳稳踏入第一个绳圈套环，随后便攀爬得相当顺当。及至他登顶高墙，埃默隐约能辨出他跨骑在墙脊上的身影，便也即刻动身跟上。攀至半途，埃默俯瞰下方，赫然瞧见凸窗前走来一个人影，顺手拉下了百叶帘。那人适才倘若朝外张望一眼，势必能将悬空的绳索与埃默尽收眼底，但他并未向外窥看。百叶帘一经拉阖，绳索登时湮没于幽暗之中。埃默心如撞鹿般攀上了高墙顶端，双腿跨骑在墙头上，与福尔克面面相觑，福尔克紧紧握了握他的手。
 
 “既然已经动了身，我眼下倒觉得浑身爽利无碍了，”他耳语道，“我估摸着我定能撑过去。”
 
@@ -7798,7 +7798,7 @@ There were no loops for the descent. Aymer, after one glance at the city lights 
 It was useless arguing with him: Fulk was determined.
 
 ===Chinese===
-下墙的绳段上并未备有踏脚绳圈。埃默极目远眺了一眼前方灯火阑珊的城市万家灯火，率先滑了下去，悄无声息地轻缓没入水中。他将后背上的负重妥帖固定在漂浮气囊之上；随后猛拽了几下绳索，向福尔克发出暗号。福尔克前半截滑降得尚算顺利，无奈因神经高度亢奋而乱了方寸，后半截几乎是直挺挺跌落下来而非顺势滑下，伴随着扑通一声溅起一片水花。他的脑袋虽未沉入水底，两人却唯恐这声响动惊动了旁人。过了片刻，见四周寂静如故，埃默便挥臂破水向前游去，身前推着浮水气囊，身后拉拽着福尔克。他无需托举沉重的负荷，只管全力破浪泅渡。河水冰冷沁骨，却远未如他原先预料的那般酷寒。水中散发着一股令人作呕的刺鼻恶臭——乃是某些化工厂向河中排放污水所致。埃默尽管水性颇佳，横渡这条宽阔深沉的运河却也费尽了九牛二虎之力，中途数度停歇以恢复衰竭的气力。历经千辛万苦，他们终于爬上了纤道（towing path），一刻也不敢延误便翻过一道低矮的院墙，潜入某处后花园更换了干爽衣裳，将湿漉漉的衣服裹在墙头拆下的一块松动砖石上，沉入水中销声匿迹。随后他们沿着纤道一路疾行狂奔，埃默在前引路，终于在一座桥头钻出，踏上了一条两旁矗立着煤气路灯却空无一人的宽阔大道。
+下墙的绳段上并未备有踏脚绳圈。埃默极目远眺了一眼前方城市万家灯火，率先滑了下去，悄无声息地轻缓没入水中。他将后背上的负重妥帖固定在漂浮气囊之上；随后猛拽了几下绳索，向福尔克发出暗号。福尔克前半截滑降得尚算顺利，无奈因神经高度亢奋而乱了方寸，后半截几乎是直挺挺跌落下来而非顺势滑下，伴随着扑通一声溅起一片水花。他的脑袋虽未沉入水底，两人却唯恐这声响动惊动了旁人。过了片刻，见四周寂静如故，埃默便挥臂破水向前游去，身前推着浮水气囊，身后拉拽着福尔克。他无需托举沉重的负荷，只管全力破浪泅渡。河水冰冷沁骨，却远未如他原先预料的那般酷寒。水中散发着一股令人作呕的刺鼻恶臭——乃是某些化工厂向河中排放污水所致。埃默尽管水性颇佳，横渡这条宽阔深沉的运河却也费尽了九牛二虎之力，中途数度停歇以恢复衰竭的气力。历经千辛万苦，他们终于爬上了纤道（towing path），一刻也不敢延误便翻过一道低矮的院墙，潜入某处后花园更换了干爽衣裳，将湿漉漉的衣服裹在墙头拆下的一块松动砖石上，沉入水中销声匿迹。随后他们沿着纤道一路疾行狂奔，埃默在前引路，终于在一座桥头钻出，踏上了一条两旁矗立着煤气路灯却空无一人的宽阔大道。
 
 “快赶路，”埃默压低嗓音说道，“火车站就在前头；咱们恰好能赶上上行 10:15 开往伦敦的火车。”
 
@@ -7822,11 +7822,11 @@ Aymer insisted upon dividing the sixty-five pounds he had left. Then they shook 
 ===Chinese===
 “在这座汪洋巨城里，我要藏匿身形易如反掌，”他说道，“咱们正好兵分两路、同时在两地展开监视搜寻——你坐镇贝尔思罗普（Belthrop）与‘世界尽头’（World’s End），而我则坚守此处。快赶路吧。顺便问一句，能否借我一两镑钱盘缠？我身无分文。”
 
-埃默坚执要把自己仅剩的六十五英镑（65 镑）平分一半赠予他。随后两人紧紧握手言别。
+埃默坚执要把自己仅剩的六十五英镑平分一半赠予他。随后两人紧紧握手言别。
 
 “等等，”福尔克唤道，“咱们定在何处碰头？——日后在何地重聚？快！——你的火车要开了。”
 
-“定在‘世界尽头’的普莱斯庄园（The Place, World’s End），”埃默急中生智脱口而出，随后匆匆再次同他握了握手，便撒腿疾奔而去。他分秒不差赶上了火车，及至凌晨一点（1 点），人已安然抵达伦敦。
+“定在‘世界尽头’的普莱斯庄园（The Place, World’s End），”埃默急中生智脱口而出，随后匆匆再次同他握了握手，便撒腿疾奔而去。他分秒不差赶上了火车，及至凌晨一点，人已安然抵达伦敦。
 
 ===Original===
 Poor Fulk, wandering he hardly knew where on the look out for a quiet inn, came suddenly into a crowded street, and amidst a number of carriages evidently waiting. He looked up﻿—it was some theatre or other. There was a large poster announcing that the famous singer Mademoiselle F﻿—﻿—﻿o would perform that evening in the Sternhold Hall, and as he read, he heard a loud encore which reached even to the street.
@@ -7866,9 +7866,9 @@ Whether Theodore had ever used this awful engine was never known; but it existed
 
 在福尔克（Fulk）此前急欲探查的那间实验室里——那是一间看似人畜无害的屋子，室内甚至看不见一只药瓶或一台显微镜——在一个角落里，距壁炉不远处，立着一个从地板直通天花板的高耸直立壁橱。或者确切地说，壁橱只占了下半截的高度，上半截则是一座直抵顶棚的书架。那是一座很浅的壁橱，柜门上并未上锁。任何人皆能随手拉开，看见里面搁着些微不足道的杂物——全都是在任何单身汉房中皆能见到的零碎什物。书架同样很浅，但进深恰好足以摆放几排书籍。那些书籍亦全无古怪——泰半是医学著作，皆是任何有心之人随时皆可买到的普通书册。此处委实毫无足以引人生疑的破绽。然而，在那座壁橱与书架的背后，却隐匿着人类所制造过的最致命、最阴险、最恐怖的机关机械——这等机关其实并无不可告人的秘密，当世之人亦曾目睹其运转操作；报章上对其屡有披露，立法机构亦势必予以取缔或严加规管。
 
-只要移开其中一本书，西奥多只需推开一块看似铰链部件的小铜片，便露出了一个锁孔；钥匙一转，整座壁橱便整个向外旋转、敞入室内。它实际上是一道伪装的障眼掩护，挡在一扇直通天花板的狭窄内门前面。内门一开，赫然显现出一口竖立放置的铁箱，活像一具极长的棺木。这口铁箱上设有一个锁孔——确切地说是两个锁孔（2 个锁孔）。打开第一个锁孔，便是一个硕大的空腔，其高度足以让一个人坐在横贯其中的横木杠上，而头顶丝毫不触及铁顶。在铁顶之上开有一个孔洞，颇似一面小铁栅格。将钥匙插进第一个锁孔上方的第二个锁孔，里面便是一套装置——经西奥多大幅改良，但在实质上与别处所用者无异——那是一套专门用来吸附人体在受热焚化时所散发出的气体臭味的装置。人尽皆知，倘若将烟斗中的烟雾以特定方式穿过清水，它便会洗去辛辣刺鼻之味，吸入时亦愈发舒畅：这便是水烟筒（hookah）的原理。众人亦深知，大城镇的厂矿皆被强制要求自行吸收消纳排出的浓烟，而谁都见过一块方糖是如何瞬间吸干一匙茶汤的。这几重原理融会贯通，便构成了西奥多这台致命的机关——它不折不扣就是一座私设的人体火化焚尸炉。只要摇动安装在壁橱下部、紧挨着容纳尸身的腔室下方的倍速轮绞盘以引风鼓风，那座看似寻常无害的壁炉里燃烧的普通火堆，便能产生充沛的烈焰高温。这具尸体——因浸透了氯仿（chloroform）或强效迷药而彻底失去知觉与意识，或者，倘若你愿意，再加上微量砒霜使其陷入更为彻底的死寂——只需被抬入这具铁棺之中，闭合炉门，通上鼓风；只需约莫两小时（2 小时）光景，内中便只剩下一小撮骨灰，以及少许熔化的金属、铜纽扣、钱币之类——这些碎屑轻易便可抛入运河，而灰烬亦能随手混入壁炉炉箅下方的柴灰之中。到了此刻，关于销毁尸骨难如登天的迷信谰言，又该置于何地？
+只要移开其中一本书，西奥多只需推开一块看似铰链部件的小铜片，便露出了一个锁孔；钥匙一转，整座壁橱便整个向外旋转、敞入室内。它实际上是一道伪装的障眼掩护，挡在一扇直通天花板的狭窄内门前面。内门一开，赫然显现出一口竖立放置的铁箱，活像一具极长的棺木。这口铁箱上设有一个锁孔——确切地说是两个锁孔。打开第一个锁孔，便是一个硕大的空腔，其高度足以让一个人坐在横贯其中的横木杠上，而头顶丝毫不触及铁顶。在铁顶之上开有一个孔洞，颇似一面小铁栅格。将钥匙插进第一个锁孔上方的第二个锁孔，里面便是一套装置——经西奥多大幅改良，但在实质上与别处所用者无异——那是一套专门用来吸附人体在受热焚化时所散发出的气体臭味的装置。人尽皆知，倘若将烟斗中的烟雾以特定方式穿过清水，它便会洗去辛辣刺鼻之味，吸入时亦愈发舒畅：这便是水烟筒（hookah）的原理。众人亦深知，大城镇的厂矿皆被强制要求自行吸收消纳排出的浓烟，而谁都见过一块方糖是如何瞬间吸干一匙茶汤的。这几重原理融会贯通，便构成了西奥多这台致命的机关——它不折不扣就是一座私设的人体火化焚尸炉。只要摇动安装在壁橱下部、紧挨着容纳尸身的腔室下方的倍速轮绞盘以引风鼓风，那座看似寻常无害的壁炉里燃烧的普通火堆，便能产生充沛的烈焰高温。这具尸体——因浸透了氯仿（chloroform）或强效迷药而彻底失去知觉与意识，或者，倘若你愿意，再加上微量砒霜使其陷入更为彻底的死寂——只需被抬入这具铁棺之中，闭合炉门，通上鼓风；只需约莫两小时光景，内中便只剩下一小撮骨灰，以及少许熔化的金属、铜纽扣、钱币之类——这些碎屑轻易便可抛入运河，而灰烬亦能随手混入壁炉炉箅下方的柴灰之中。到了此刻，关于销毁尸骨难如登天的迷信谰言，又该置于何地？
 
-西奥多究竟是否曾启用过这座恐怖的机关，世人不得而知；然而它确凿曾存在过，且在此时此刻，它或许依然潜伏在其他同样不引人生疑的隐秘角落。依我所言，立法机构理当对火葬之事严加接管规管。设若有人被活着关进那具铁箱之中——仅仅被迷药麻痹了数分钟（几分钟），在沉睡中被塞了进去；倘若他们被烧得通红的滚烫铁壁炙醒，他们的凄厉尖叫又能有何用处——声音早已被密闭的铁棺所消解，被厚重的墙壁所隔绝吞没？
+西奥多究竟是否曾启用过这座恐怖的机关，世人不得而知；然而它确凿曾存在过，且在此时此刻，它或许依然潜伏在其他同样不引人生疑的隐秘角落。依我所言，立法机构理当对火葬之事严加接管规管。设若有人被活着关进那具铁箱之中——仅仅被迷药麻痹了数分钟，在沉睡中被塞了进去；倘若他们被烧得通红的滚烫铁壁炙醒，他们的凄厉尖叫又能有何用处——声音早已被密闭的铁棺所消解，被厚重的墙壁所隔绝吞没？
 
 ===Original===
 “I am extremely sorry,” said Theodore Marese, meeting Violet at the railway station, and handing her to a carriage; “I regret very much that Mr. Malet could not come. He has, in fact, gone upon a special mission. A gentleman in the Isle of Man, who owed us a large sum, died suddenly; his affairs are in confusion, and Mr. Malet was obliged to start this afternoon to see to our debt. I am the bearer of his regrets. At all events, he will not be absent more than a week.”
@@ -7880,13 +7880,13 @@ Why it was that she was not confined like Aymer was never wholly explained, but 
 It happened at this time that, on the seventh day after Violet’s arrival, the famous singer, Mademoiselle F﻿—﻿—﻿o, of whom all the world was talking, was to sing for one night only in the Sternhold Hall. Theodore, finding that she was getting restless and thoughtful, seized upon this opportunity to while away her gloom. He proposed that she should accompany him to the theatre or hall, and Violet, who had never heard an opera in her life, was naturally enough delighted to go. They went, and as it chanced it was the very night that Aymer and poor Fulk chose to make their escape. Thus it was that Theodore’s eye caught sight of Fulk, the moment the commotion caused by his late entrance attracted his attention. Violet was extremely pleased; the notes of the music and song filled her with an exquisite enjoyment. She was very beautiful, leaning over the front of her box, and scores of glasses were directed at her. Had she known that at that very moment Aymer was risking his life to escape!
 
 ===Chinese===
-“实在万分抱歉，”西奥多·马雷斯在火车站迎接维奥莱特（Violet）并扶她登上马车时说道；“马利特先生（Mr. Malet）未能亲来迎接，我深表遗憾。实则，他是肩负了一项特殊差使。马恩岛（Isle of Man）的一位绅士欠了我们一大笔款项，却突然暴毙；其身后产业混乱不堪，马利特先生不得不于今日午后紧急启程去料理那笔债务。特由我代为转达他的歉意。无论如何，他外出绝不会超过一个星期（1 个星期）。”
+“实在万分抱歉，”西奥多·马雷斯在火车站迎接维奥莱特（Violet）并扶她登上马车时说道；“马利特先生（Mr. Malet）未能亲来迎接，我深表遗憾。实则，他是肩负了一项特殊差使。马恩岛（Isle of Man）的一位绅士欠了我们一大笔款项，却突然暴毙；其身后产业混乱不堪，马利特先生不得不于今日午后紧急启程去料理那笔债务。特由我代为转达他的歉意。无论如何，他外出绝不会超过一个星期。”
 
-维奥莱特自然大感失望，但转念一想，充其量也不过是一个星期或十天（10 天）光景，况且她在疗养院（asylum）的寓所里受到了极其彬彬有礼的优待。一位女总管（matron）时刻随侍在侧陪伴于她；她的个人私隐未受丝毫侵扰。西奥多偶尔登门拜会，态度极为恭谨庄重。书籍、报章，但凡她流露出丝毫所需之物，无不应声送至。那位举止优雅、颇具淑女风范的女总管还携她进城采买购物。除了迟迟未见埃默（Aymer）的来信之外，一切皆妥帖周全。然而此事亦不难解释——海上邮路向来飘忽不定。西奥多还陪同她参观了疗养院的大半区域；其恢宏的规模以及收容的病患之众，令她惊叹不已。这番景象令她心生凄楚，因而愈发殷切地渴盼着埃默归来。
+维奥莱特自然大感失望，但转念一想，充其量也不过是一个星期或十天光景，况且她在疗养院（asylum）的寓所里受到了极其彬彬有礼的优待。一位女总管（matron）时刻随侍在侧陪伴于她；她的个人私隐未受丝毫侵扰。西奥多偶尔登门拜会，态度极为恭谨庄重。书籍、报章，但凡她流露出丝毫所需之物，无不应声送至。那位举止优雅、颇具淑女风范的女总管还携她进城采买购物。除了迟迟未见埃默（Aymer）的来信之外，一切皆妥帖周全。然而此事亦不难解释——海上邮路向来飘忽不定。西奥多还陪同她参观了疗养院的大半区域；其恢宏的规模以及收容的病患之众，令她惊叹不已。这番景象令她心生凄楚，因而愈发殷切地渴盼着埃默归来。
 
 至于她为何未如埃默那样被严加幽禁，个中缘由从未得到过全然的阐明，但颇有理由推想：马雷斯·巴斯克特（Marese Baskette）隐隐动过亲自迎娶她的念头。正如我们此前所见，他对与莱切斯特夫人（Lady Lechester）的婚事始终忐忑不安，唯恐节外生枝导致婚期阻滞或横遭变故。他心知肚明，维奥莱特这个姑娘对庄园产业拥有极具分量的合法索赔权；假若自己娶了她呢？她不啻是他弓弦上的第二支备用之箭。至于外界风传他是杀害她生父的凶手之流言，他自恃凭着自己的过人机智与英俊面孔足以将其化解摆平。他从不怀疑只要自己愿意便能将她据为己有——只不过莱切斯特夫人须排在首位。因此西奥多接获密令，须优待于她，赐予她表面的自由，尤须竭力教她心绪愉悦。西奥多对吩咐唯命是从。这看来便是解开这一疑窦的合理解释。设若她知晓埃默当时就近在咫尺！
 
-恰在此际，在维奥莱特抵埠后的第七天（第 7 天），举世瞩目热议的著名歌唱家F——o小姐（Mademoiselle F——o）定于在斯特恩霍尔德大厅（Sternhold Hall）仅登台献唱一晚。西奥多见她日渐焦躁善感、若有所思，便趁此良机为她排遣愁绪。他提议由他作陪前往剧场或大厅观演，而平生从未听过一场歌剧的维奥莱特，自然欣然乐从。他们遂行前往，而造化弄人的是，那一夜恰逢埃默与可怜的福尔克决意铤而走险越狱潜逃之夜。正是因此，当福尔克迟到入场所引起的骚动吸引了西奥多的注意时，西奥多的目光瞬间便瞥见了他。维奥莱特满心欢愉；优美绝伦的乐章与歌声令她沉醉于极致的享受之中。她伏在包厢栏杆前，容颜绝美动人，惹得台下数十副观剧镜齐刷刷对准了她。设若她知晓，就在那一刻，埃默正在冒着生命危险死里求生！
+恰在此际，在维奥莱特抵埠后的第七天，举世瞩目热议的著名歌唱家F——o小姐（Mademoiselle F——o）定于在斯特恩霍尔德大厅（Sternhold Hall）仅登台献唱一晚。西奥多见她日渐焦躁善感、若有所思，便趁此良机为她排遣愁绪。他提议由他作陪前往剧场或大厅观演，而平生从未听过一场歌剧的维奥莱特，自然欣然乐从。他们遂行前往，而造化弄人的是，那一夜恰逢埃默与可怜的福尔克决意铤而走险越狱潜逃之夜。正是因此，当福尔克迟到入场所引起的骚动吸引了西奥多的注意时，西奥多的目光瞬间便瞥见了他。维奥莱特满心欢愉；优美绝伦的乐章与歌声令她沉醉于极致的享受之中。她伏在包厢栏杆前，容颜绝美动人，惹得台下数十副观剧镜齐刷刷对准了她。设若她知晓，就在那一刻，埃默正在冒着生命危险死里求生！
 
 ===Original===
 The difficulty in this history-writing is to describe two or three events at the same moment. The eye can only read one line at a time, how then are you to bring two scenes at once before it? Some allowance must be made for the infirmities of the pen. There were two scenes proceeding at the moment that Theodore’s eye fell upon Fulk﻿—three scenes, if you reckon the opera on the stage. First, poor Fulk shivering with terror, struggling to escape, the crowd round execrating him, his mind in a whirl, reproaching himself with his folly, and the tall figure of Theodore, who had come down from the box, pointing him out to an attendant and pushing forward to seize him. On the stage, La Sonnambula was uttering her sweetest trill; Marese Baskette’s mistress in the full height of her glory, with hundreds upon hundreds of the élite of that great city intent upon her every accent﻿—hundreds upon hundreds of well-dressed, fashionable, wealthy ladies and gentlemen, most of whom knew her connection with Marese, the popular M.P., were there. This very knowledge attracted them in shoals. This was scene two.
@@ -7900,15 +7900,15 @@ The one difficulty had been to get the several hundred people there. They had al
 Easy also for me to enter into a catalogue of broken limbs, ribs, fractures, contusions, gashes, etc., etc.﻿—I shall leave it to the surgical imagination. But when hundreds of people, closely packed, are suddenly precipitated eighteen feet, amid splintering planks and crushing beams, it is probable that the hospitals will be full. This was the third scene preparing underneath.
 
 ===Chinese===
-撰述这段历史纪事的艰难之处，在于必须在同一瞬间描摹两三桩（2 到 3 桩）齐头并进的事件。读者的目光一次只能阅读一行文字，又怎能将两幅截然不同的场景同时呈现在眼前？笔墨力有不逮之处，尚祈读者体谅海涵。当西奥多的目光落在福尔克身上的那一刻，正有两幕场景同时在上演——倘若算上舞台上的歌剧，便是三幕场景。第一幕：可怜的福尔克在极度的惊恐中瑟瑟发抖，拼命挣扎着想要脱身，四周的观众对他怒目唾骂，他的脑海一片混乱，痛责自己的愚蠢鲁莽；而身材修长的西奥多已然走下包厢，正指点着他吩咐侍从，一面大步上前欲将他擒获。第二幕：在舞台上，《梦游女》（*La Sonnambula*）正婉转啼唱着她最甜美的颤音；马雷斯·巴斯克特的情妇正处于其荣耀的顶峰，那座伟大城邑的数百成千名名流精英全神贯注地倾听着她的一字一句——成百上千名衣冠楚楚、时髦显贵的仕女与绅士聚集于此，他们大都心知肚明她与风头正劲的下议院议员马雷斯之间的私情。正是这层隐秘的认知，如磁石般吸引着他们纷至沓来。这便是第二幕。
+撰述这段历史纪事的艰难之处，在于必须在同一瞬间描摹两三桩齐头并进的事件。读者的目光一次只能阅读一行文字，又怎能将两幅截然不同的场景同时呈现在眼前？笔墨力有不逮之处，尚祈读者体谅海涵。当西奥多的目光落在福尔克身上的那一刻，正有两幕场景同时在上演——倘若算上舞台上的歌剧，便是三幕场景。第一幕：可怜的福尔克在极度的惊恐中瑟瑟发抖，拼命挣扎着想要脱身，四周的观众对他怒目唾骂，他的脑海一片混乱，痛责自己的愚蠢鲁莽；而身材修长的西奥多已然走下包厢，正指点着他吩咐侍从，一面大步上前欲将他擒获。第二幕：在舞台上，《梦游女》（*La Sonnambula*）正婉转啼唱着她最甜美的颤音；马雷斯·巴斯克特的情妇正处于其荣耀的顶峰，那座伟大城邑的数百成千名名流精英全神贯注地倾听着她的一字一句——成百上千名衣冠楚楚、时髦显贵的仕女与绅士聚集于此，他们大都心知肚明她与风头正劲的下议院议员马雷斯之间的私情。正是这层隐秘的认知，如磁石般吸引着他们纷至沓来。这便是第二幕。
 
-第三幕则发生在脚下。在地窖那一片幽暗森然的阴霾深处，在黏湿泥泞的积水潭、狰狞诡异的菌类、令人作呕的蟾蜍与蠕行爬虫之间，一群灰色的“下水道硕鼠”正在暗中操持勾当。诸君皆见过新船下水——在最后一根木楔被敲掉之前，船体稳如磐石，随即滑入水中。而此时此刻，在数百名血肉之躯的脚底之下，正悄然上演着如出一辙的勾当。斯特恩霍尔德大厅下方这些发霉阴暗、通道逼仄难行的地窖与拱顶库房，终于被出租了出去。一家伦敦行号出了一笔微薄的租金将其租下，设立了一处威士忌酒桶仓库。十来只（12 只左右）威士忌酒桶被滚入地窖，门上挂出了一块商号招牌，报纸上也登出了一则广告。无人能与这家商号做成买卖，因其开出的价码高得离谱。实际上，那些威士忌酒桶里装的全是纯净泉水。然而，这却成了一个冠冕堂皇的幌子，使得那些身着粗布短袄、看似汗流浃背劳作的汉子得以堂而皇之地频繁出入拱顶地窖，随身携带着锯子、凿子、铁锤以及其他看似寻常无害的器具。这家商号实则是由斯脱明翰（Stirmingham）十来名（12 名以上）最狡黠狠辣的下水道恶棍纠集而成。他们的小算盘简单得令人发指——无非就是暗中稍作啃噬而已！此前西奥多与巴斯克特步入此地时，发现地板乃是由粗壮的木柱支撑。他们当时的盘算是引爆火药将其炸毁。这帮下水道恶棍却狡黠得多——他们的主意是将那些木柱暗中锯断，好让顶棚与地板彻底坍塌，连同上方数百名尖叫哀嚎、断肢残躯的活人一同坠入深渊。伟大的巧思一旦被道破，显得是何等简单！这一主意其实亦毫无新意可言：神圣的圣邓斯坦（Saint Dunstan）当年在卡尔恩（Calne）便曾施展过这等手段，且收效卓著。
+第三幕则发生在脚下。在地窖那一片幽暗森然的阴霾深处，在黏湿泥泞的积水潭、狰狞诡异的菌类、令人作呕的蟾蜍与蠕行爬虫之间，一群灰色的“下水道硕鼠”正在暗中操持勾当。诸君皆见过新船下水——在最后一根木楔被敲掉之前，船体稳如磐石，随即滑入水中。而此时此刻，在数百名血肉之躯的脚底之下，正悄然上演着如出一辙的勾当。斯特恩霍尔德大厅下方这些发霉阴暗、通道逼仄难行的地窖与拱顶库房，终于被出租了出去。一家伦敦行号出了一笔微薄的租金将其租下，设立了一处威士忌酒桶仓库。十来只威士忌酒桶被滚入地窖，门上挂出了一块商号招牌，报纸上也登出了一则广告。无人能与这家商号做成买卖，因其开出的价码高得离谱。实际上，那些威士忌酒桶里装的全是纯净泉水。然而，这却成了一个冠冕堂皇的幌子，使得那些身着粗布短袄、看似汗流浃背劳作的汉子得以堂而皇之地频繁出入拱顶地窖，随身携带着锯子、凿子、铁锤以及其他看似寻常无害的器具。这家商号实则是由斯脱明翰（Stirmingham）十来名最狡黠狠辣的下水道恶棍纠集而成。他们的小算盘简单得令人发指——无非就是暗中稍作啃噬而已！此前西奥多与巴斯克特步入此地时，发现地板乃是由粗壮的木柱支撑。他们当时的盘算是引爆火药将其炸毁。这帮下水道恶棍却狡黠得多——他们的主意是将那些木柱暗中锯断，好让顶棚与地板彻底坍塌，连同上方数百名尖叫哀嚎、断肢残躯的活人一同坠入深渊。伟大的巧思一旦被道破，显得是何等简单！这一主意其实亦毫无新意可言：神圣的圣邓斯坦（Saint Dunstan）当年在卡尔恩（Calne）便曾施展过这等手段，且收效卓著。
 
-有人说，在赛马会的看台上，曾因铁螺栓被“无意间”卸去而屡屡发生过离奇的惨祸。试想，当数百名衣着华贵、风度翩翩的仕女与绅士——随身佩戴着金戒钻饰、耳环手镯、怀表金银、钞票巨款，更不消提那一袭袭华美斗篷乃至昂贵皮草——在木梁断裂处锯齿般的松木碎茬刺入肉体之际，尖叫、挣扎、呻吟、残肢碎体、血肉模糊时，倘若有人走入他们中间“仗义施援”，该是何等体贴慈悲的美事啊：托起那只折断的断臂，顺势卸下那只沉甸甸的纯金手镯以“减轻负担”；从伤腿中拔出那根可怖的木刺，顺手牵出那只鼓囊囊的钱夹；抚慰那被砸伤的香肩或折断的脊背之剧痛，顺便取下那件上等的皮草或璀璨的钻石项链！这帮下水道恶棍当真是用心良苦，竟设想出如此一场彰显“基督徒仁爱”的饕餮盛宴！
+有人说，在赛马会的看台上，曾因铁螺栓被“无意间”卸去而屡屡发生过离奇的惨祸。试想，当数百名衣着华贵、风度翩翩的仕女与绅士——随身佩戴着金戒钻饰、耳环手镯、怀表金银、钞票巨款，更不消提那一袭袭华美斗篷乃至昂贵皮草——在木梁断裂处锯齿般的松木碎茬刺入肉体之际，尖叫、挣扎、呻吟、残肢碎体、血肉模糊时，倘若有人走入他们中间“仗义施援”，该是何等体贴慈悲的美事啊：托起那只折断的手臂，顺势卸下那只沉甸甸的纯金手镯以“减轻负担”；从伤腿中拔出那根可怖的木刺，顺手牵出那只鼓囊囊的钱夹；抚慰那被砸伤的香肩或折断的脊背之剧痛，顺便取下那件上等的皮草或璀璨的钻石项链！这帮下水道恶棍当真是用心良苦，竟设想出如此一场彰显“基督徒仁爱”的饕餮盛宴！
 
-唯一的难处，在于如何把数百名看客诱骗至此。几个月来，他们万事俱备，一直在暗中窥伺。早在家族大会开议期间他们便已安排妥当，当时甚至密谋过趁机敲掉最后的木楔；然而思忖再三，那些美国佬随身未必带有多少现钱。最终，一名精明的恶棍灵机一动，想出了重金延请F——o小姐屈尊莅临献唱的主意。他们预先支付了她一百磅定金（100 镑定金），差旅费事后另算；单就这笔营生本身而言便已堪称暴利，因为算上包厢票款，他们总计进账了三百五十磅（350 镑）。然而那些包厢却颇为棘手。包厢无法随地板坠落，因其并非构建在木柱之上；不过，只要将入口处的一扇对开大门悄悄合拢、把门闩死死插进石槽里便轻而易举——只要高喊一声“走水啦！”——大门前那场踩踏惨剧的惨烈便可想而知。
+唯一的难处，在于如何把数百名看客诱骗至此。几个月来，他们万事俱备，一直在暗中窥伺。早在家族大会开议期间他们便已安排妥当，当时甚至密谋过趁机敲掉最后的木楔；然而思忖再三，那些美国佬随身未必带有多少现钱。最终，一名精明的恶棍灵机一动，想出了重金延请F——o小姐屈尊莅临献唱的主意。他们预先支付了她一百镑定金，差旅费事后另算；单就这笔营生本身而言便已堪称暴利，因为算上包厢票款，他们总计进账了三百五十镑。然而那些包厢却颇为棘手。包厢无法随地板坠落，因其并非构建在木柱之上；不过，只要将入口处的一扇对开大门悄悄合拢、把门闩死死插进石槽里便轻而易举——只要高喊一声“走水啦！”——大门前那场踩踏惨剧的惨烈便可想而知。
 
-我本可轻而易举地开列出一份关于断肢、折肋、骨折、挫伤、撕裂深创等等触目惊心的清单——但我宁愿将这番惨状留给外科医学的遐想。然而，当数百名摩肩接踵的看客在迸裂的木板与砸落的横梁间骤然坠落十八英尺（18 英尺）之深时，各大医院势必人满为患。这便是正在脚底之下悄然筹备的第三幕。
+我本可轻而易举地开列出一份关于断肢、折肋、骨折、挫伤、撕裂深创等等触目惊心的清单——但我宁愿将这番惨状留给外科医学的遐想。然而，当数百名摩肩接踵的看客在迸裂的木板与砸落的横梁间骤然坠落十八英尺之深时，各大医院势必人满为患。这便是正在脚底之下悄然筹备的第三幕。
 
 ===Original===
 Just as Fulk felt Theodore close to him﻿—just as F﻿—﻿—﻿o uttered her sweetest trill﻿—just as Violet was in the height of her enjoyment﻿—the grey rat gave his last nibble﻿—the last wedge was knocked away; and the floor went down. Poor Violet saw it all. She saw fourteen hundred hands suddenly thrown up into the air; she heard one awful cry, she felt the box tremble and vibrate, and the whole audience sank﻿—sank as into one great pit. She turned deadly pale; she clung with both hands to the balustrade; but she did not faint. It was all too quick.
@@ -7920,7 +7920,7 @@ The cry that rose up﻿—the shouts, the groans, the shrieks﻿—will ring in 
 It is odd, but the idea since came to me﻿—she was the cheese; the hall, the trap. The simile will hardly bear close investigation.
 
 ===Chinese===
-正当福尔克察觉到西奥多逼近身侧之际——正当F——o小姐婉转吐露出最悦耳的颤音之际——正当维奥莱特沉醉于最高昂的欢悦之际——那只灰色的硕鼠完成了最后一口啃噬——最后一枚木楔被狠狠敲掉；整座大厅的地板骤然轰塌而下。可怜的维奥莱特亲眼目睹了这一切。她看见一千四百只手（1400 只手）猛然齐刷刷绝望地举向空中；她听见一声撕心裂肺的惊天惨嚎，她感到整座包厢在剧烈震颤摇晃，全场观众轰然下沉——宛如全数坠入了一口无底深坑。她的脸色煞白如纸；双手死死抓着栏杆；但她并未昏厥过去。这一切发生得实在太快了。
+正当福尔克察觉到西奥多逼近身侧之际——正当F——o小姐婉转吐露出最悦耳的颤音之际——正当维奥莱特沉醉于最高昂的欢悦之际——那只灰色的硕鼠完成了最后一口啃噬——最后一枚木楔被狠狠敲掉；整座大厅的地板骤然轰塌而下。可怜的维奥莱特亲眼目睹了这一切。她看见一千四百只手猛然齐刷刷绝望地举向空中；她听见一声撕心裂肺的惊天惨嚎，她感到整座包厢在剧烈震颤摇晃，全场观众轰然下沉——宛如全数坠入了一口无底深坑。她的脸色煞白如纸；双手死死抓着栏杆；但她并未昏厥过去。这一切发生得实在太快了。
 
 福尔克当时正弯着身子奋力挣扎逃命。这恰好救了他一命。他的身躯横跌在一根搁栅上，这根搁栅与其余寥寥数根并未被锯断——终归须留下极少数梁木以维持地板表面上的稳固。他的双臂向前伸展扑腾，双腿在后拼命蹬晃；整个人仅靠躯干中央悬空维持着平衡。若在平时，这般狼狈滑稽的模样定会引人发噱。然而在这一恐怖至极的关头，对生命的本能求生欲赋予了他非同寻常的气力。他不知自己究竟是如何做到的，竟然翻身骑跨在搁栅之上；一点一点向前挪动；终于够到了支撑包厢与楼座的一根纤细铁柱。往日里连爬绳索都自认无能为力的他，在这一恐怖时刻，竟借着铁柱上的涡卷浮雕纹饰，轻而易举地攀爬而上。他翻进了维奥莱特端坐的那个包厢——此刻她正圆睁双目，惊恐万状地凝视着那口无底深渊。筋疲力尽的他颓然跪倒在她身旁。精疲力竭中，他听见了“走水啦！”的凄厉呼号——听见了人群向大门疯狂拥挤踩踏的骚动。他就这般跪在地上，同她一样，呆呆俯视着下方的深渊。
 
@@ -7956,7 +7956,7 @@ Fifteen minutes afterwards they were at the “Dragon.” Fortunate, indeed; for
 
 “快帮把手把她抬进去。”
 
-十五分钟（15 分钟）之后，他们便已安抵“天龙”旅店。委实是万幸之至；盖因全城——整座巨大的城邑——正化作滔滔人潮涌向那个可怖的门口；而那些侥幸获救脱困之人，已然寸步难行、极难脱身了。
+十五分钟之后，他们便已安抵“天龙”旅店。委实是万幸之至；盖因全城——整座巨大的城邑——正化作滔滔人潮涌向那个可怖的门口；而那些侥幸获救脱困之人，已然寸步难行、极难脱身了。
 
 ===Original===
 Fulk and Violet were well cared for at the “Dragon,” as, indeed, they would be after so terrible a catastrophe had brought out all the sympathy there was latent in that city. Besides, they were well-dressed, and Fulk was found to have money in his pocket﻿—money, to do them justice, not one farthing of which was touched while he and Violet lay in adjoining rooms helpless﻿—for they were helpless, utterly exhausted for six whole days. When Fulk, conscious that he must be stirring, did pull himself together and got out of bed, and into the sitting apartment, the first thing he saw was a newspaper on the table, the *Stirmingham Daily News*, which had come out with a deep line of black round every page, and in which was a list of the dead and wounded; the killed were very few in proportion to the injured. Fulk looked for Theodore Marese; he found his name among the dead. Theodore was gone to his account; he had been found on the floor of the vault face downwards, quite dead. There was a deep wound in his forehead, and it was thought that, in falling, his head had struck the iron-bound edge of one of the supposed whisky casks.
@@ -7974,7 +7974,7 @@ Violet, when she heard that Fulk was up, came out of her room and held out her h
 “Aymer﻿—what Aymer?”
 
 ===Chinese===
-福尔克与维奥莱特在“天龙”旅店受到了悉心周到的照料，毕竟，如此惨绝人寰的大灾祸激发出这座城邑潜藏的一切怜悯与同情，本自理所应当。况且他们衣着讲究，人们更发现福尔克衣囊里装满了银钱——平心而论，在福尔克与维奥莱特双双瘫卧在相邻房间里动弹不得的整整六天（6 天）里，那笔钱财连一文钱都未曾被人动过——盖因他们委实衰竭无助，整整六日彻底精疲力竭。当福尔克深知自己必须振作行动，强撑着打起精神翻身下床步入起居客厅时，映入眼帘的第一样事物，便是桌上搁着的一份报纸——《斯脱明翰每日新闻》（*Stirmingham Daily News*）。该报每一版页四周皆印着粗黑的黑框，刊载着死伤人员的冗长名录；与重伤者相比，当场丧生的人数相对要少得多。福尔克翻寻着西奥多·马雷斯的名字；赫然在死者名录中见到了他。西奥多已然赴幽冥清算孽账去了；人们在地窖拱顶的地面上发现了他，扑面朝下跌卧，早已气绝身亡。他的前额留有一处极深的创口，据推断是跌落之际，头颅猛烈撞击在了某只所谓的威士忌酒桶的铁皮桶箍边缘所致。
+福尔克与维奥莱特在“天龙”旅店受到了悉心周到的照料，毕竟，如此惨绝人寰的大灾祸激发出这座城邑潜藏的一切怜悯与同情，本自理所应当。况且他们衣着讲究，人们更发现福尔克衣囊里装满了银钱——平心而论，在福尔克与维奥莱特双双瘫卧在相邻房间里动弹不得的整整六天里，那笔钱财连一文钱都未曾被人动过——盖因他们委实衰竭无助，整整六日彻底精疲力竭。当福尔克深知自己必须振作行动，强撑着打起精神翻身下床步入起居客厅时，映入眼帘的第一样事物，便是桌上搁着的一份报纸——《斯脱明翰每日新闻》（*Stirmingham Daily News*）。该报每一版页四周皆印着粗黑的黑框，刊载着死伤人员的冗长名录；与重伤者相比，当场丧生的人数相对要少得多。福尔克翻寻着西奥多·马雷斯的名字；赫然在死者名录中见到了他。西奥多已然赴幽冥清算孽账去了；人们在地窖拱顶的地面上发现了他，扑面朝下跌卧，早已气绝身亡。他的前额留有一处极深的创口，据推断是跌落之际，头颅猛烈撞击在了某只所谓的威士忌酒桶的铁皮桶箍边缘所致。
 
 维奥莱特听闻福尔克已起榻，便步出闺房，伸出了玉手。她面色依然苍白得可怖；但福尔克暗忖自己平生从未见过如此绝美的容颜。她眼中噙着泪花向他致谢；而福尔克徒劳地试图教她相信自己其实什么也没做。“我昨日便已能下床了，”她说道，“但在您身子好转之前，我不能擅自离去。眼下，能否劳烦您送我回疗养院（asylum）去？”
 
@@ -8028,7 +8028,7 @@ Fulk said, “Aymer was doubtless at Belthrop, trying to find her.”
 “I will go and see her,” said Fulk; “certainly I will. But remember that I am in hiding; it must be at night. Wait till tomorrow night. Give Aymer that little time to come, then I will go.”
 
 ===Chinese===
-当晚他们结清了账单——值得称道的是，“天龙”旅店收取的费用极少——随即雇了一辆单马轻便马车赶赴火车站。此前送埃默前往伦敦的那趟列车，如今同样载着他们疾驰而去。当夜他们在一家客栈歇宿，次日下午便乘车南下，抵达了距“世界尽头”最近的小火车站。随后又换乘一辆轻便马车赶赴伯里威克（Bury Wick）村郊；从那里，他们徒步步行至普莱斯庄园（The Place）。维奥莱特的心倏地沉了下去；夜色深沉，窗前不见半点灯火，不见丝毫生人迹象；门户死死紧闭。他们敲碎了一块窗玻璃，福尔克推开窗牖翻身而入，从里面拔下了其中一扇后门的门闩。福尔克早有预先准备，随身携带着少许干粮给养，且顺路买了一份本地报纸——《巴纳姆纪事报》（*The Barnham Chronicle*），与火腿一同塞在篮子里，盖因他急欲探看表妹艾格尼丝夫人（Lady Agnes）婚事的报道。维奥莱特生起了炉火，煮了些热茶：那是她随身预备下的。然而埃默究竟身在何方？
+当晚他们结清了账单——值得称道的是，“天龙”旅店收取的费用极少——随即雇了一辆单马轻便马车赶赴火车站。此前送埃默前往伦敦的那趟列车，如今同样载着他们疾驰而去。当夜他们在一家客栈歇宿，次日下午便乘车南下，抵达了距“世界尽头”最近的小火车站。随后又换乘一辆轻便马车赶赴伯里威克（Bury Wick）村郊；从那里，他们徒步走到普莱斯庄园（The Place）。维奥莱特的心倏地沉了下去；夜色深沉，窗前不见半点灯火，不见丝毫生人迹象；门户死死紧闭。他们敲碎了一块窗玻璃，福尔克推开窗牖翻身而入，从里面拔下了其中一扇后门的门闩。福尔克早有预先准备，随身携带着少许干粮给养，且顺路买了一份本地报纸——《巴纳姆纪事报》（*The Barnham Chronicle*），与火腿一同塞在篮子里，盖因他急欲探看堂妹艾格尼丝夫人（Lady Agnes）婚事的报道。维奥莱特生起了炉火，煮了些热茶：那是她随身预备下的。然而埃默究竟身在何方？
 
 在普莱斯庄园度过的这一夜端的是奇异难言。脱离了城邑的福尔克此刻倍感心安；然而维奥莱特脑海中对往昔的追忆却太过鲜活历历。恰恰在这座曾度过无数欢愉时光的府邸之中，她却同一个全然陌生的男子独处一室——或者说，一个就在不久前尚形同陌路的男子。而埃默呢？
 
@@ -8060,7 +8060,7 @@ The gentle, melancholy music of Mendelssohn filled the room from the long unused
 
 这是实情，却又是一句谎言。他之所以将报纸付之一炬，是为了不让维奥莱特窥见上面的某些字句。埃默根本不在贝尔思罗普。埃默的名字赫然登在报纸之上。
 
-“我该怎生为您解闷呢？”维奥莱特说道，“这是我的家；我总该好好款待排遣您的寂寥。我来为您弹奏一曲埃默素日喜爱的曲调罢。可怜的埃默！”她半自言自语地喃喃补充道。
+“我该怎生为您解闷呢？”维奥莱特说道，“这是我的家；我总该好好款待您、为您排遣寂寥。我来为您弹奏一曲埃默素日喜爱的曲调罢。可怜的埃默！”她半自言自语地喃喃补充道。
 
 门德尔松（Mendelssohn）那轻柔而忧郁的乐音，从那架闲置已久的钢琴中流淌而出，盈满了整间屋室。
 
@@ -8076,7 +8076,7 @@ At twelve o’clock of the night before his wedding-day, Marese Baskette was gal
 Marese reached The Towers about one in the morning. During his ride he had mastered his feelings; he had crushed down the superstitious presentiment which warned him that all was in vain. He had not felt so unusually nervous about this marriage for nothing. But he mastered himself. One of his maxims was never to regret the past, but to apply the mind with iron will to make the best of the present. He called the servants, naturally taking the lead, and made them tell him all they knew. Then for the first time Lady Agnes’ strange visits to “The Pot” became known; and at once the gloomiest forebodings filled the minds of the guests. She was drowned; she had fallen down “The Pot.” The idea grew and grew, till it became the one belief. Marese himself could not doubt it. It was a strange and solemn conclave they held, at that hour of the night, in the hall at The Towers, Marese standing in the midst, his face pale but composed, the guests crowding round him, the servants coming up one by one to be examined. The great clock at The Towers tolled two, and there stepped silently into the room a stranger, plainly dressed, but remarkably upright, with an air of authority﻿—the Superintendent of police from Barnham. A silence followed his entrance. He marked it, and said that he had brought drags to search the river﻿—was there a boat anywhere to be obtained?
 
 ===Chinese===
-就在大婚前夕的子夜十二点（12 点），马雷斯·巴斯克特（Marese Baskette）策马狂奔，任由他最好的纯种马载着他飞驰，从巴纳姆（Barnham）集镇直奔塔楼庄园（The Towers）。他在旅馆里刚刚安顿下来、正欲静思来日的大事，一道紧急口信便催召他速速折返。那是个明媚怡人的良夜——温暖、宁谧，满天繁星闪烁，空气中弥漫着山楂花微淡的幽香。莱切斯特夫人（Lady Lechester）先前瞥见的那缕薄雾，此刻已沉降聚积在低洼沟谷之中；当马雷斯纵马穿行其中时，浓雾直漫到他的马鞍前桥（saddlebow）。战马在覆蔽大地的云雾中疾驰奔腾，隐没了身形；骑手则昂然高坐于迷雾之上。被火速遣来报信的马夫，在远远的后方策马疾驰，马蹄声嘚嘚作响。
+就在大婚前夕的子夜十二点，马雷斯·巴斯克特（Marese Baskette）策马狂奔，任由他最好的纯种马载着他飞驰，从巴纳姆（Barnham）集镇直奔塔楼庄园（The Towers）。他在旅馆里刚刚安顿下来、正欲静思来日的大事，一道紧急口信便催召他速速折返。那是个明媚怡人的良夜——温暖、宁谧，满天繁星闪烁，空气中弥漫着山楂花微淡的幽香。莱切斯特夫人（Lady Lechester）先前瞥见的那缕薄雾，此刻已沉降聚积在低洼沟谷之中；当马雷斯纵马穿行其中时，浓雾直漫到他的马鞍前桥（saddlebow）。战马在覆蔽大地的云雾中疾驰奔腾，隐没了身形；骑手则昂然高坐于迷雾之上。被火速遣来报信的马夫，在远远的后方策马疾驰，马蹄声嘚嘚作响。
 
 “莱切斯特夫人失踪了！”——信使带来的便是这般简短的一句话，任凭马雷斯如何厉声盘诘，亦未能问出更多端倪，原因极简单，仆人们所知也仅限于此。约莫八点钟时，有人看见她走出了宅邸，仆役们并未特别放在心上，只当她会像往常那样稍过片刻便归来。“像往常那样！”——这还是马雷斯平生头一遭听说自己这位未婚妻竟有深夜夜游的癖好。这对他而言是个谜，更激起了他的怒意。他向来是个精于阴谋诡计之辈，对旁人总是满心狐疑、百般防范。一个小时过去了，莱切斯特夫人仍未归返。宾客们——那夜塔楼庄园的宾朋络绎不绝——纷纷探问起夫人的下落；府里的仆人起初还替女主人隐瞒秘密，但有两名仆役按捺不住，斗胆外出寻觅。他们赶到了那处众所周知的旧地，见到了那株橡树树干，听到了河水的怒吼——然而莱切斯特夫人却不在那里。一场惶恐不安的密议随即展开；管家、男仆与高级仆役们压低嗓门低声商榷。最终，他们派人叫来了林苑看守人（gamekeeper）：若是莱切斯特夫人偶然撞见他，倒不致心生愠怒；可若撞见其他任何仆人，疑心他们在暗中窥探监视自己，仆人们便要丢掉饭碗了。宾客们被仆人们用种种借口敷衍搪塞过去。时间分秒流逝，林苑看守人回报称整个林苑已搜寻一空，毫无艾格尼丝夫人（Lady Agnes）的半点踪迹。真相终于再也遮掩不住了。婚礼宾客间的惊骇与骚动可想而知。在座的所有绅士当即戴上帽子，提起风灯、揣上白兰地酒扁壶，四散开来前往林苑各处展开地毯式搜寻。一名使者骑上脚程最快的快马，八百里加急奔赴巴纳姆去报知新郎。另有一位绅士与他一同骑马赶赴巴纳姆，唤醒了警署的警察，叮嘱他们严加戒备，但尽可能莫要声张。他们尤其被叮嘱要留心搜寻那条名叫丹多（Dando）的爱犬——人人都知道它陪同艾格尼丝夫人一同外出，却同样未见归来。
 
@@ -8092,13 +8092,13 @@ By this time the ladies were tired, and shivered in the early morning breeze; th
 Even yet there was one hope as they walked sadly back to The Towers: the dog Dando﻿—where was he? It was reasonable to think that if Lady Lechester had fallen into the river, the dog would presently return to The Towers. If he did not return, there was still hope that she had wandered in some other direction, or had met with an accident﻿—sprained her ankle, or broken her leg in the woods, perhaps. This idea had occurred to the Superintendent and to Marese long before, and the gamekeeper, with eight or ten willing assistants, had been searching the woods for hours. As they neared The Towers it was obvious from the group of people talking excitedly before the entrance that something had happened. A policeman came towards them, leading Dando in a leash.
 
 ===Chinese===
-根本无船可用。艾斯河（Ise）水流湍急，寻常时节水浅石出，且河床深陷于两侧陡岸之间，故而从未有人愿在此备船。方圆内唯一可知的船只，乃是顺流而下四英里（4 英里）外的一艘平底小木船（punt），那里河面开阔蓄成了一方小湖。庄园当即遣派一名男仆前去借船，并命他撑篙逆流溯水而上；然而任凭他如何拼死奋力撑篙，要在湍急的水流中赶抵“深壶”，至少也须耗费三个小时（3 个小时）。所有绅士以及为数不少的女士，皆因激动焦灼而难以在宅内安坐，纷纷尾随警察局长穿过林苑赶往“深壶”，围观铁爪钩的打捞操作。局长请众人暂且退后几步，以便他仔细勘查竖穴漏斗口四周的地面。他勘查得极细致：草地上毫无足迹踩踏的印痕，全无搏斗挣扎的迹象，既无残破衣料挂在树枝荆棘上，亦无半点碎裂的首饰挂饰。随后，打捞铁爪钩被顺着那怪异的深穴漏斗垂入咆哮奔腾的水流中；在寂静的群星之下，婚礼宾客团团围成一圈，眼睁睁看着警察徒劳无功地搜寻着水溶洞。无论是铁爪钩还是长篙，在水底都探摸不到任何异物；就连光束最强的聚光手电（bull’s-eye）灯光，也未能在狭窄的石缝中照出任何曾有尸身跌落的蛛丝马迹；四周既无近期松动滚落的泥石，亦无半片衣裙或披肩的纤屑。
+根本无船可用。艾斯河（Ise）水流湍急，寻常时节水浅石出，且河床深陷于两侧陡岸之间，故而从未有人愿在此备船。方圆内唯一可知的船只，乃是顺流而下四英里外的一艘平底小木船（punt），那里河面开阔蓄成了一方小湖。庄园当即遣派一名男仆前去借船，并命他撑篙逆流溯水而上；然而任凭他如何拼死奋力撑篙，要在湍急的水流中赶抵“深壶”，至少也须耗费三个小时。所有绅士以及为数不少的女士，皆因激动焦灼而难以在宅内安坐，纷纷尾随警察局长穿过林苑赶往“深壶”，围观铁爪钩的打捞操作。局长请众人暂且退后几步，以便他仔细勘查竖穴漏斗口四周的地面。他勘查得极细致：草地上毫无足迹踩踏的印痕，全无搏斗挣扎的迹象，既无残破衣料挂在树枝荆棘上，亦无半点碎裂的首饰挂饰。随后，打捞铁爪钩被顺着那怪异的深穴漏斗垂入咆哮奔腾的水流中；在寂静的群星之下，婚礼宾客团团围成一圈，眼睁睁看着警察徒劳无功地搜寻着水溶洞。无论是铁爪钩还是长篙，在水底都探摸不到任何异物；就连光束最强的牛眼聚光提灯（bull’s-eye）灯光，也未能在狭窄的石缝中照出任何曾有尸身跌落的蛛丝马迹；四周既无近期松动滚落的泥石，亦无半片衣裙或披肩的纤屑。
 
 此时此刻，女士们已疲惫不堪，在清晨料峭的微风中瑟瑟发抖；她们纷纷退回宅邸，而绅士们则依然情绪亢奋，留下来协助沿着艾斯河顺流而下打捞了数英里。按理说遗体必定已被湍流冲走：然而搜寻的结果却是一无所获，毫无踪影。当绚烂的五月清晨升起一轮明艳的旭日时，他们依然在执着地进行着这桩凄苦悲凉的打捞。这本该是婚礼的大喜清晨。画眉鸟破晓欢唱；布谷鸟掠空而过，鸣叫声欢快悦耳；草木灌丛上的露珠如宝石般熠熠生辉，五月盛开的娇艳花朵令清风泛着馨香。委实是一个婚礼的清晨！——可是新娘何在？不止一人曾片刻将目光从浑浊汹涌的河水移向湛蓝深邃的苍穹，其心中随之涌起的感慨自不待言。他们终于与那艘溯流而上的平底小木船相遇了——然而小船亦无济于事。撑篙溯流而上的船夫一路严密盯防监视水面，未曾见有任何物体漂过。
 
 “在山洪退去之前，”警察局长说道，“我们是绝找不到遗体的。”
 
-当他们满怀悲戚怏怏返回塔楼庄园时，心中尚存一线微弱的希望：那条爱犬丹多——它究竟身在何处？按照常理揣测，倘若莱切斯特夫人当真失足坠入河中，那猎犬不久便该自行折回塔楼庄园才是。假使它并未返回，便依然留有一丝希望，说明夫人或许是漫步迷失到了其他方向，亦或是不幸遭遇了意外——或许在密林中扭伤了脚踝，甚或摔断了腿骨。这一念头早在数小时前便已浮现在警察局长与马雷斯的心头，而林苑看守人早已带领着八九个（8 到 10 名）得力的帮手，在树林中连续搜寻了数小时。当他们渐次走近塔楼庄园正门时，只见大门前聚集着一群人正神情激动地议论纷纷，显见是有大事发生了。一名警察迎面向他们走来，手里正用皮带牵着那条猎犬丹多。
+当他们满怀悲戚怏怏返回塔楼庄园时，心中尚存一线微弱的希望：那条爱犬丹多——它究竟身在何处？按照常理揣测，倘若莱切斯特夫人当真失足坠入河中，那猎犬不久便该自行折回塔楼庄园才是。假使它并未返回，便依然留有一丝希望，说明夫人或许是漫步迷失到了其他方向，亦或是不幸遭遇了意外——或许在密林中扭伤了脚踝，甚或摔断了腿骨。这一念头早在数小时前便已浮现在警察局长与马雷斯的心头，而林苑看守人早已带领着八到十名得力的帮手，在树林中连续搜寻了数小时。当他们渐次走近塔楼庄园正门时，只见大门前聚集着一群人正神情激动地议论纷纷，显见是有大事发生了。一名警察迎面向他们走来，手里正用皮带牵着那条猎犬丹多。
 
 ===Original===
 He had but just arrived in a trap from Barnham town. Questions poured out from a hundred lips; it was difficult to get an explanation, but it was understood at last. The Superintendent on leaving Barnham had not omitted to warn the men on their heats in the town to look out for a dog﻿—Lady Lechester’s well-known dog﻿—merely as a forlorn hope, never dreaming that Dando would wander thither. But a little after sunrise, perhaps about six o’clock, the dog Dando walked up the high street of Barnham behind a man wearing a grey suit, who knocked at the door of Mr. Broughton’s private residence. Before the knock was answered the man in the grey suit was in custody, and the dog secured. The man in the grey suit struggled violently﻿—fought like a wild beast, which still further prejudiced the police against him, and was with difficulty handcuffed, manacled, and conveyed to the station-house on a stretcher. No one to look at his slight figure would have thought him capable of such savage battling. He asked perpetually for Mr. Broughton, declared that he was not mad﻿—which was strange, as no one had accused him of that failing, and refused to give his name﻿—another trait that looked ill. When asked if he had seen Lady Lechester he denied all knowledge of such a person. The dog had followed him just as any other dog might. As to the road he had come he was obstinately silent. The police had not waited to waste further inquiries upon him, but hastened to The Towers with the news for their chief.
@@ -8108,7 +8108,7 @@ His face fell immediately. “I fear,” he said, “that Lady Lechester is inde
 Marese gave up all hope; yet with his old cool self-possession before he started with the Superintendent for Barnham, he wrote out a telegram and despatched it to Theodore, briefly acquainting him with what had happened, and asking him to be especially agreeable *to that person*﻿—meaning Violet, whose value as a second string to the bow had risen at once. This telegram was despatched to a dead man: Theodore had been killed the night before in the Sternhold Hall, but in the confusion and the difficulty of at once identifying bodies, no news had been sent to Marese.
 
 ===Chinese===
-那名警察方才乘坐一辆双轮轻便马车（trap）从巴纳姆集镇赶到。上百张嘴里连珠炮似地抛出种种质问；场面一度混乱嘈杂，极难听清解释，但众人最终还是获悉了原委。原来，局长当初离开巴纳姆时，曾特意叮嘱镇上巡逻当值的警员留心搜寻一条狗——莱切斯特夫人尽人皆知的那条爱犬——当时不过抱着万一的渺茫指望，绝未料到丹多竟真会漫游游荡到那座集镇。然而就在破晓日出后不久，约莫清晨六点钟（6 点），猎犬丹多正尾随在一名身穿灰色西装的男子身后，沿着巴纳姆高街款款走来；那名男子随后叩响了布劳顿先生（Mr. Broughton）私人宅邸的大门。尚未等门内有人应答，那名身穿灰西装的男子便已被当场拿下逮捕，猎犬亦被稳妥控制住。那名身着灰西装的男子进行了极其凶猛激烈的抗拒挣扎——打斗起来宛若一头困兽，这反倒进一步加深了警方对他的敌意与偏见；警员们费了九牛二虎之力才将他戴上手铐脚镣，用担架强行押送到了警察分局。单看他那清瘦削瘦的身形，任谁也想不到他竟能爆发出如此狂野凶悍的搏击拼斗。他不停地要求面见布劳顿先生，反反复复赌咒声称自己绝非疯子——这委实怪诞离奇，盖因彼时尚无任何人指控他患有此等疯疾；同时他又拒绝透露自己的姓名——这又是一桩令人疑窦丛生的凶相。当被质问是否见过莱切斯特夫人时，他全然否认认识这号人物。他声称那条狗只是像寻常野犬那般随口跟着他罢了。至于他是从哪条道路前来的，他则顽固地三缄其口、守口如瓶。警察们并未继续在他身上浪费唇舌盘问，而是十万火急赶赴塔楼庄园向局长当面呈报这一重大案情。
+那名警察方才乘坐一辆双轮轻便马车（trap）从巴纳姆集镇赶到。上百张嘴里连珠炮似地抛出种种质问；场面一度混乱嘈杂，极难听清解释，但众人最终还是获悉了原委。原来，局长当初离开巴纳姆时，曾特意叮嘱镇上巡逻当值的警员留心搜寻一条狗——莱切斯特夫人尽人皆知的那条爱犬——当时不过抱着万一的渺茫指望，绝未料到丹多竟真会游荡到那座集镇。然而就在破晓日出后不久，约莫清晨六点钟，猎犬丹多正尾随在一名身穿灰色西装的男子身后，沿着巴纳姆高街款款走来；那名男子随后叩响了布劳顿先生（Mr. Broughton）私人宅邸的大门。尚未等门内有人应答，那名身穿灰西装的男子便已被当场拿下逮捕，猎犬亦被稳妥控制住。那名身着灰西装的男子进行了极其凶猛激烈的抗拒挣扎——打斗起来宛若一头困兽，这反倒进一步加深了警方对他的敌意与偏见；警员们费了九牛二虎之力才将他戴上手铐脚镣，用担架强行押送到了警察分局。单看他那清瘦的身形，任谁也想不到他竟能爆发出如此狂野凶悍的搏击拼斗。他不停地要求面见布劳顿先生，反反复复赌咒声称自己绝非疯子——这委实怪诞离奇，盖因彼时尚无任何人指控他患有此等疯疾；同时他又拒绝透露自己的姓名——这又是一桩令人疑窦丛生的凶相。当被质问是否见过莱切斯特夫人时，他全然否认认识这号人物。他声称那条狗只是像寻常野犬那般随随便便跟着他罢了。至于他是从哪条道路前来的，他则顽固地三缄其口、守口如瓶。警察们并未继续在他身上浪费唇舌盘问，而是十万火急赶赴塔楼庄园向局长当面呈报这一重大案情。
 
 局长的脸色瞬间沉了下来。“我唯恐，”他神色凝重地说道，“莱切斯特夫人果真凶多吉少了。若非如此，这条狗绝不可能擅自离她而去。无论如何，我们如今总算掌握了一条线索。”
 
@@ -8142,7 +8142,7 @@ The magistrates seeing so respectable a solicitor as Mr. Broughton taking an in
 ===Chinese===
 治安法官们在听取了初步证词之后，当即签发了拘押令，将埃默还押候审；与此同时，对遗体的搜寻工作仍在紧锣密鼓地进行，但遗体依然渺无踪迹。然而到了第三天，几项至关重要的有力证词浮出水面，法庭认为最好当着囚犯的面进行听证。埃默随即被带进了警察分局专为此类用途所设的大审讯厅，手上依然戴着手铐，盖因马雷斯早已不遗余力地四处大肆宣扬，将他描绘成一个极度危险的疯子。普通市井公众不得入内旁听；但在场的少数几位绅士之中，赫然坐着布劳顿先生（Mr. Broughton）。尽管埃默此刻形容憔悴狼狈、衣衫褴褛，布劳顿还是一眼便认出了他，当即走上前同他攀谈。埃默恳求布劳顿出面为自己辩护，而布劳顿难能可贵地一口应允了下来。之所以说是难能可贵，乃是因为他在莱切斯特家族产业中本有着庞大的切身利益。
 
-治安法官们见如布劳顿先生这般德高望重的资深事务律师（solicitor）竟主动出面关照这名囚犯，稍加商议之后，便恩准囚犯享有半小时（30 分钟）的时间与自己的律师闭门商榷，这令马雷斯心头涌起极度的厌恶与不快。在短短的半个小时之内，可怜的埃默不得不将自己遭人诱捕幽禁以及死里逃生的始末全盘托出。布劳顿神情专注地侧耳倾听；随后他开口说道——
+治安法官们见如布劳顿先生这般德高望重的资深事务律师（solicitor）竟主动出面关照这名囚犯，稍加商议之后，便恩准囚犯享有半小时的时间与自己的律师闭门商榷，这令马雷斯心头涌起极度的厌恶与不快。在短短的半个小时之内，可怜的埃默不得不将自己遭人诱捕幽禁以及死里逃生的始末全盘托出。布劳顿神情专注地侧耳倾听；随后他开口说道——
 
 “你的这番经历委实离奇罕见，近乎令人难以置信；然而你如今所处的凶险境地，除了倚仗公众舆论之外，旁的一切手段都难以对你有所助益。换作平日，我的常规建议向来是暂且保留辩护意见；但我此刻对你的忠告，却是当着法官席（the Bench）的面，将你方才告知我的一切分毫不爽地全盘讲出，甚至要详尽得多。今日虽无任何报界记者获准入内旁听；但我自会设法将你的陈词公诸于世。我自己是完全相信你的。只要公众舆论表现出半分相信你的倾向，控方起诉便会知难而退、撤回指控。这是你唯一的一线生机；因为坦白讲，眼下的种种证据对你极其不利，可以说是铁证如山。”
 
@@ -8158,9 +8158,9 @@ Point Number 6 was still more convincing. Upon the prisoner being searched, ther
 ===Chinese===
 他们重新回到了法庭审讯室。传唤的第一位证人正是那名在巴纳姆街道上识破截获埃默与猎犬的警员。据他陈述，埃默当时步履匆匆、疾步如飞，在沿街房屋的阴影下闪避穿行，仿佛极力试图避人耳目。这成了针对他的第 1 个要害要点（point Number 1）。紧接着呈堂的，是关于他与警方展开殊死搏斗的证词。其中一名警员几乎无法口齿清晰地吐露言辞；一记迎面击来的结实重拳打落了他的一颗牙齿，令他的说话声听上去含混空洞。这等狂暴激烈的负隅顽抗，显见是做贼心虚、畏罪潜逃的明证。这成了针对他的第 2 个要点（point Number 2）。随后法庭陈述道——且所陈述的字字皆属实情——囚犯此前断然拒绝透露自己的姓名、住址，或任何与自身相关的底细；不仅如此，他甚至彻底矢口否认自己知晓世间竟有莱切斯特夫人这么一号人物。他千方百计隐匿自身身份，蓄意编造谎言，盖因他在“世界尽头”（World’s End）定居了如此漫长的岁月，又岂能对名震一方的莱切斯特夫人一无所知？这成了针对他的第 3 个要点（point Number 3）。再者，关于那条狗究竟是如何一路跟随他的，他给出的交代含糊其辞、破绽百出。他竟声称那条狗对他而言完全是一条生疏野犬——声称自己生平从未见过它。这显然又是一桩彻头彻尾的蓄意谎言。此乃第 4 个要点（Point Number 4）。然而，最具毁灭性、最阴暗致命的证据，却被留到了最后压轴。法警将一名“榆木脑袋”（iron-witted）的农家耕夫带进了法庭，只见此人留着一头蓬乱扎眼的浅色杂毛，小眼睛，下巴肥厚下垂，额头低窄扁平——这恰恰是法庭上最令人闻之色变的证人典型，因为世间绝无任何力量能让这等顽固之徒明白，自己竟然也有可能看走了眼。
 
-这名自称叫作安德鲁·霍恩布洛（Andrew Hornblow）的农夫，其口供交代得倒颇为干脆直爽。他交代说，在那个大祸临头的傍晚收工之后，他曾前往“牧羊人之树旅店”（“Shepherd’s Bush”）；他在那里喝了一品脱半麦芽酒，但神志清醒、绝无丝毫醉意。约莫在七点半（7:30）或者稍早些时候，他离开“牧羊人之树”小客栈，返回供他宿夜的农舍。他徒步穿行过田野与唐斯丘陵（Downs），脚下的路径恰好穿过了塔楼庄园林苑的一角。正当他经过一片冷杉树林时，隐约听见有人用一种极其诡异奇特的手法吹奏着一柄铁皮锡哨（tin whistle）。他心生好奇，欲看看到底是何方神圣，便一头钻进了树林。他的脚步声刚一响起，哨声便戛然而止；但他拨开枝叶，赫然瞥见了一个身形颇高挑的男子，身穿一套灰色西装——一套脏兮兮的灰西装——那人似乎极力躲避窥探，一头扎进了冷杉林幽深幽暗的密处。他当时并未对此深思多想；然而好巧不巧，他撞见那名男子的地点，距离“深壶”（“The Pot”）恰好在一百码（100 码）之内；事后他与自家东家谈及莱切斯特夫人失踪一事，这一端倪便辗转传到了警方的耳中。自那之后他可曾再见过那个男子？直至方才步入这间法庭之前，他从未再见过；言罢，他抬手直指坐在囚席上的犯人——只见埃默身上赫然正穿着一套灰色西装，衣衫因一路风尘仆仆而污迹斑斑，几处衣角磨损破损，显见是在穿行树篱或密林时被枝桠荆棘刮扯所致。
+这名自称叫作安德鲁·霍恩布洛（Andrew Hornblow）的农夫，其口供交代得倒颇为干脆直爽。他交代说，在那个大祸临头的傍晚收工之后，他曾前往“牧羊人之树旅店”（“Shepherd’s Bush”）；他在那里喝了一品脱半麦芽酒，但神志清醒、绝无丝毫醉意。约莫在七点半或者稍早些时候，他离开“牧羊人之树”小客栈，返回供他宿夜的农舍。他徒步穿行过田野与唐斯丘陵（Downs），脚下的路径恰好穿过了塔楼庄园林苑的一角。正当他经过一片冷杉树林时，隐约听见有人用一种极其诡异奇特的手法吹奏着一柄铁皮锡哨（tin whistle）。他心生好奇，欲看看到底是何方神圣，便一头钻进了树林。他的脚步声刚一响起，哨声便戛然而止；但他拨开枝叶，赫然瞥见了一个身形颇高挑的男子，身穿一套灰色西装——一套脏兮兮的灰西装——那人似乎极力躲避窥探，一头扎进了冷杉林幽暗的密处。他当时并未对此深思多想；然而好巧不巧，他撞见那名男子的地点，距离“深壶”（“The Pot”）恰好在一百码之内；事后他与自家东家谈及莱切斯特夫人失踪一事，这一端倪便辗转传到了警方的耳中。自那之后他可曾再见过那个男子？直至方才步入这间法庭之前，他从未再见过；言罢，他抬手直指坐在囚席上的犯人——只见埃默身上赫然正穿着一套灰色西装，衣衫因一路风尘仆仆而污迹斑斑，几处衣角磨损破损，显见是在穿行树篱或密林时被枝桠荆棘刮扯所致。
 
-布劳顿先生以其惯常的精明老练，对这名证人进行了冗长详尽的反诘盘问——然而终归是徒劳无功，那农夫一口咬定囚犯就是那夜林中的男子。从他嘴里唯一能问出的破绽，无非是他当时并未真切看清树林中那名男子的面容，但他身材颇高，且身着一套脏兮兮的灰色西装。这便板上钉钉地坐实了一项事实：在那场神秘失踪案暴发前后半小时（30 分钟）之内，囚犯恰恰就在莱切斯特夫人失踪的凶案现场附近游荡。
+布劳顿先生以其惯常的精明老练，对这名证人进行了冗长详尽的反诘盘问——然而终归是徒劳无功，那农夫一口咬定囚犯就是那夜林中的男子。从他嘴里唯一能问出的破绽，无非是他当时并未真切看清树林中那名男子的面容，但他身材颇高，且身着一套脏兮兮的灰色西装。这便板上钉钉地坐实了一项事实：在那场神秘失踪案暴发前后半小时之内，囚犯恰恰就在莱切斯特夫人失踪的凶案现场附近游荡。
 
 第 6 个要害要点（Point Number 6）更是令人无可辩驳。在对囚犯进行搜身时，警方当场从他身上搜出了一柄铁皮锡哨（tin whistle）。那枚铁哨被呈堂展示，其构造极其奇特罕见：吹响时会发出一种异乎寻常的音调，远比寻常哨子更具旋律乐感。哨管上刻满了猎犬的素描图画——显是用锋利工具精工雕凿而成——其中几幅猎犬的轮廓勾勒得栩栩如生、极其传神。而众所周知，囚犯本人正是一位技艺精湛的素描画手。眼下唯一尚待坐实确立的要害，唯有莱切斯特夫人的确切死讯。遗体尚未被搜寻出水。
 
@@ -8180,7 +8180,7 @@ When Aymer began, Marese objected on the ground that the prisoner was a lunatic 
 
 法官席询问其保释理由为何，这恰好为埃默提供了当庭陈述自身冤情的良机。切莫忘记，在整个审理期间，马雷斯·巴斯克特始终与治安法官们并肩平坐，法官们自然对他的不幸处境深表同情，待他极其礼遇客气。
 
-当埃默开口陈述时，马雷斯当庭提出抗议，理由是囚犯系从斯脱明翰疯人院潜逃出来的精神错乱者，若是让这些狂悖荒谬的言论见诸报端，必将对他本人的声誉造成难以挽回的损害。法官席向他保证，囚犯——其狂乱的容颜早已昭示了他的神志状态——口中的疯话绝不会损害马雷斯在法官们心目中的崇高地位，况且堂上并无报馆记者在场，绝无外泄之虞。让囚犯把原委讲出来反倒更为明智，说不定他会在言谈间无意中走漏关于可怜的莱切斯特夫人下落的蛛丝马迹。诚然，鉴于囚犯身患疯疾，或许能逃脱法律的极刑死罪，但查明可怜的艾格尼丝夫人的一切遭遇实乃当务之急。马雷斯只得作罢，不得不强压怒火听着埃默用清晰明了、铿锵有力的言辞吐露原委：埃默在陈词中直指马雷斯与杰森·沃尔德隆（Jason Waldron）之死脱不了干系，并详述了自己如何落入圈套惨遭幽禁、又如何九死一生逃出生天的始末。法官席满面狐疑不信地听着这一切，这本在情理之中。这人显然是疯了——彻底疯得不可救药。最终，埃默讲到了自己在逃出疯人院次日的傍晚时分赶抵贝尔思罗普（Belthrop）的情形。当得知维奥莱特并不在汉娜·邦德（Hannah Bond）家中时，他惊恐万分，一时不知何去何从。若折返斯脱明翰，恐遭重新诱捕，凶险至极，他因而犹豫徘徊了良久。最终，在匆匆吃下老汉娜递给他的些许充饥干粮之后，他动身赶奔巴纳姆，打算登门拜访布劳顿先生以求指点。在行至巴纳姆中途之际，他忽然心念一动，暗想维奥莱特或许终究是在塔楼庄园（The Towers），于是便偏离了原定路线，约莫在凌晨一点钟赶到了那座庄园府邸附近。他瞧见庄园四处人影幢幢、骚动混乱，唯恐自己被认出拿办，遂再度改变主意，折身穿行唐斯丘陵（Downs）赶赴巴纳姆。他承认在穿行丘陵之际曾途经“深壶”（“The Pot”）附近，但绝非如那农夫所指证的傍晚七点半（7:30），而是在凌晨一点半（1:30）。当他在草丛中漫步穿行时，瞧见地上有某样物事在月下闪闪发亮，便顺手拾起了搜身时搜出的那柄铁皮锡哨。若非见哨管上刻着颇为奇特古怪的图纹——在明朗的夜色下依稀可辨——他本懒得费事将它带走。正当他行至唐斯丘陵的山坡、途经“巨人之环”（The Giant’s Ring）——即一圈耸立立石组成的古遗迹圆环——时，爱犬丹多从身后飞奔追赶上了他，像久别重逢的故友般满心欣喜地围着他欢蹦乱跳、摇尾亲昵，并一路尾随他来到了巴纳姆，直至他被警方擒获。他之所以激烈抗拒警方的抓捕，纯粹是因为他误以为警察受命要将他强行押解回疯人院。猎犬丹多当时行走微跛，他亦曾留意到犬背上留有近期惨遭毒打的严重痕迹。汉娜·邦德完全可以作证，他直至将近八点甚或整整八点钟才离开贝尔思罗普，而在短短三个小时（3 个小时）之内，要徒步穿过崎岖难行的荒原丘陵赶抵十英里（10 英里）开外的“深壶”，根本是绝无可能之事。至于他身上的衣衫之所以污浊破烂，乃是因为他在被捕之际已整整徒步跋涉了二十英里（20 英里），且中途穿行过了数片灌木矮林。据此，布劳顿先生郑重提出保释申请，并表示无论法庭开出何等巨额保释金，他皆愿以自身身家一力担保。然而法官席终究无法忽视他曾身处疯人院这一铁一般的事实——囚犯乃是一个极度危险的疯子；即便他的这套说辞句句属实，他也依旧是个疯子。保释断无可能；囚犯被重新押回牢房，直至莱切斯特夫人的遗体被寻获为止。布劳顿所能做的一切，唯有立刻吩咐套车，亲赴贝尔思罗普去寻访汉娜·邦德。
+当埃默开口陈述时，马雷斯当庭提出抗议，理由是囚犯系从斯脱明翰疯人院潜逃出来的精神错乱者，若是让这些狂悖荒谬的言论见诸报端，必将对他本人的声誉造成难以挽回的损害。法官席向他保证，囚犯——其狂乱的容颜早已昭示了他的神志状态——口中的疯话绝不会损害马雷斯在法官们心目中的崇高地位，况且堂上并无报馆记者在场，绝无外泄之虞。让囚犯把原委讲出来反倒更为明智，说不定他会在言谈间无意中走漏关于可怜的莱切斯特夫人下落的蛛丝马迹。诚然，鉴于囚犯身患疯疾，或许能逃脱法律的极刑死罪，但查明可怜的艾格尼丝夫人的一切遭遇实乃当务之急。马雷斯只得作罢，不得不强压怒火听着埃默用清晰明了、铿锵有力的言辞吐露原委：埃默在陈词中直指马雷斯与杰森·沃尔德隆（Jason Waldron）之死脱不了干系，并详述了自己如何落入圈套惨遭幽禁、又如何九死一生逃出生天的始末。法官席满面狐疑不信地听着这一切，这本在情理之中。这人显然是疯了——彻底疯得不可救药。最终，埃默讲到了自己在逃出疯人院次日的傍晚时分赶抵贝尔思罗普（Belthrop）的情形。当得知维奥莱特并不在汉娜·邦德（Hannah Bond）家中时，他惊恐万分，一时不知何去何从。若折返斯脱明翰，恐遭重新诱捕，凶险至极，他因而犹豫徘徊了良久。最终，在匆匆吃下老汉娜递给他的些许充饥干粮之后，他动身赶奔巴纳姆，打算登门拜访布劳顿先生以求指点。在行至巴纳姆中途之际，他忽然心念一动，暗想维奥莱特或许终究是在塔楼庄园（The Towers），于是便偏离了原定路线，约莫在凌晨一点钟赶到了那座庄园府邸附近。他瞧见庄园四处人影幢幢、骚动混乱，唯恐自己被认出拿办，遂再度改变主意，折身穿行唐斯丘陵（Downs）赶赴巴纳姆。他承认在穿行丘陵之际曾途经“深壶”（“The Pot”）附近，但绝非如那农夫所指证的傍晚七点半，而是在凌晨一点半。当他在草丛中漫步穿行时，瞧见地上有某样物事在月下闪闪发亮，便顺手拾起了搜身时搜出的那柄铁皮锡哨。若非见哨管上刻着颇为奇特古怪的图纹——在明朗的夜色下依稀可辨——他本懒得费事将它带走。正当他行至唐斯丘陵的山坡、途经“巨人之环”（The Giant’s Ring）——即一圈耸立立石组成的古遗迹圆环——时，爱犬丹多从身后飞奔追赶上了他，像久别重逢的故友般满心欣喜地围着他欢蹦乱跳、摇尾亲昵，并一路尾随他来到了巴纳姆，直至他被警方擒获。他之所以激烈抗拒警方的抓捕，纯粹是因为他误以为警察受命要将他强行押解回疯人院。猎犬丹多当时行走微跛，他亦曾留意到犬背上留有近期惨遭毒打的严重痕迹。汉娜·邦德完全可以作证，他直至将近八点甚或整整八点钟才离开贝尔思罗普，而在短短三个小时之内，要徒步穿过崎岖难行的荒原丘陵赶抵十英里开外的“深壶”，根本是绝无可能之事。至于他身上的衣衫之所以污浊破烂，乃是因为他在被捕之际已整整徒步跋涉了二十英里，且中途穿行过了数片灌木矮林。据此，布劳顿先生郑重提出保释申请，并表示无论法庭开出何等巨额保释金，他皆愿以自身身家一力担保。然而法官席终究无法忽视他曾身处疯人院这一铁一般的事实——囚犯乃是一个极度危险的疯子；即便他的这套说辞句句属实，他也依旧是个疯子。保释断无可能；囚犯被重新押回牢房，直至莱切斯特夫人的遗体被寻获为止。布劳顿所能做的一切，唯有立刻吩咐套车，亲赴贝尔思罗普去寻访汉娜·邦德。
 
 ===Original===
 Poor Aymer. It was Violet he thought of still. But events press so quickly, it is impossible to pause and analyse his emotion. The next day about noon, Mr. Broughton came into the cell with a grave look upon his face, and carrying a large parcel in his hand. Aymer begged him to tell him the truth at once. Mr. Broughton told him that first the body of Lady Lechester had been found. A more careful search by boat near “The Pot” had discovered it. Instead of being carried down by the current, an eddy at the cave had thrown it up against the course of the stream a few yards, and lodged it behind a boulder. There were no marks of violence: she had simply been drowned. Secondly, he had been to Belthrop, and found Hannah Bond’s cottage shut up, the old lady gone, and not a trace of her to be found, though he had searched the villages for miles round. Thirdly, the book parcel in his hand had been to London to Aymer’s address there, and had been returned to him, Aymer having left instructions that his letters should be sent to Mr. Broughton. Upon removing the outer wrapper, there was the name and address of Aymer Malet, Esq., written in the handwriting of the dead Lady Lechester.
@@ -8200,7 +8200,7 @@ Then followed an anxious time. Violet grew more and more restless. Although The 
 ===Chinese===
 福尔克（Fulk）面临着一局极其棘手的艰难棋局。首当其冲的是，由于唯恐撞见马雷斯（Marese）派出的密探爪牙，他的行动大受掣肘：唯有在夜幕降临之后方能外出。他既一心想隐瞒维奥莱特（Violet），不让她获悉埃默（Aymer）身陷囹圄的厄运，又必须亲自暗中奔走以设法营救自己的挚友。而当务之急，乃是将汉娜·邦德（Hannah Bond）接到普莱斯庄园（The Place）来，盖因维奥莱特显然不便孤身与他单独留在那座府邸之中。福尔克对当地的地形地貌谙熟于心，在他们抵埠后的次日夜里——恰恰就在埃默·马利特（Aymer Malet）接受初审的当夜——他轻而易举地摸索出了前往贝尔思罗普（Belthrop）的小径。他向汉娜说明了当下的处境，老汉娜当即收拾了几件随身行装，悄无声息地随他一同越过唐斯丘陵（Downs）返回了普莱斯庄园，没有惊动周遭的任何一个邻人。汉娜·邦德便是这般离奇失踪的。
 
-起初，福尔克对埃默被捕的前因后果所知甚微，但到了第三天（第 3 天），《巴纳姆纪事报》（*Barnham Chronicle*）发行出刊，汉娜替他找来了一份报纸。报上刊载了一篇详尽详实、几近逐字记录的初审实录，而这份报道实则是布劳顿先生（Mr. Broughton）暗中一手提供的。在这份报纸前，福尔克耗费了大半夜的时间凝神沉思。他借口需要闭门修书，将自己反锁在普莱斯庄园的一间内室里，字斟句酌、逐行逐字地仔细研读那篇报道。过了一两个小时（1 到 2 个小时）之后，他的目光不由自主地被一行用极小号铅字排印的小段落所吸引，那显然是在报纸付印前的最后一刻才仓促补白上去的。那不过寥寥数行字，通报称那条名叫丹多（Dando）的爱犬再度从塔楼庄园（The Towers）不翼而飞。庄园本以为早已将它稳妥拴牢，岂料它竟在夜间再度遁迹无踪。这一不起眼的小段落骤然牢牢揪住了福尔克的全副注意力。他竭力在脑海中勾勒还原猎犬的行动踪迹。为何当莱切斯特夫人（Lady Lechester）跌入“深壶”（“The Pot”）时，那条狗没有自行折回塔楼庄园？为何它随后会出现在“巨人之环”（The Giant’s Ring），且一条腿一瘸一拐，宛如被人狠狠踢踹过，背脊上还留有遭受毒打的重重伤痕？草丛中那柄诡异奇特的铁哨又是从何而来——为何在案发现场附近竟会先后出现两个身着灰西装的男子，一个在傍晚七点半（7:30），另一个却在凌晨一点半（1:30）？那个耕夫曾听见过奇异的哨音。渐渐地，一个确凿无疑的推断如电光般闯入了他的脑海：那个在傍晚七点半现身的灰衣人，除了他的族兄奥多（Odo）之外，绝不作第二人想！眼前的所有事实无一不契合这一推论：一个身材颇高、吹奏铁皮锡哨（tin whistle）的男子；而那条猎犬——那条狗的品种恰恰正是奥多生前最为痴迷钟爱的一类。至于那顿毒打——毫无疑问，那条狗最初定是被奥多的哨音诱引而来，随后却不肯驯服听命于他，于是遭到了奥多的拳打脚踢与抽打，直至挣脱逃窜，恰巧与埃默狭路相逢。“巨人之环”在奥多当年被强行幽禁之前，本就是他最钟爱流连的隐秘出没地之一。那是一处荒凉孤寂的荒僻之所。福尔克如今把整桩谜团彻底看得一清二楚了。显而易见，奥多至今依然在附近游荡徘徊，或许正苦苦寻找自己遗落的那枚哨子——显而易见，奥多第二次从塔楼庄园窃走了爱犬丹多。只要能寻获丹多，就能顺藤摸瓜逮住奥多；而一旦擒获奥多，埃默冤案昭雪得释便指日可待了。福尔克反复盘算权衡，终于拿定了主意——他要亲自踏访那些他深知奥多往日最爱涉足的秘密幽境。然而奥多生得身形魁梧壮硕，更兼天生拥有一身惊人蛮力；而福尔克身材矮小瘦弱，全然手无缚鸡之力。智谋机变必须战胜匹夫蛮力。福尔克精心备下了一根带有活套的绳索，这一套索技艺是他多年前在远赴南美洲（South America）游历时习得的。说白了，那正是一具精准致命的套索（lasso）。
+起初，福尔克对埃默被捕的前因后果所知甚微，但到了第三天，《巴纳姆纪事报》（*Barnham Chronicle*）发行出刊，汉娜替他找来了一份报纸。报上刊载了一篇详实、几近逐字记录的初审实录，而这份报道实则是布劳顿先生（Mr. Broughton）暗中一手提供的。在这份报纸前，福尔克耗费了大半夜的时间凝神沉思。他借口需要闭门修书，将自己反锁在普莱斯庄园的一间内室里，字斟句酌、逐行逐字地仔细研读那篇报道。过了一两个小时之后，他的目光不由自主地被一行用极小号铅字排印的小段落所吸引，那显然是在报纸付印前的最后一刻才仓促补白上去的。那不过寥寥数行字，通报称那条名叫丹多（Dando）的爱犬再度从塔楼庄园（The Towers）不翼而飞。庄园本以为早已将它稳妥拴牢，岂料它竟在夜间再度遁迹无踪。这一不起眼的小段落骤然牢牢揪住了福尔克的全副注意力。他竭力在脑海中勾勒还原猎犬的行动踪迹。为何当莱切斯特夫人（Lady Lechester）跌入“深壶”（“The Pot”）时，那条狗没有自行折回塔楼庄园？为何它随后会出现在“巨人之环”（The Giant’s Ring），且一条腿一瘸一拐，宛如被人狠狠踢踹过，背脊上还留有遭受毒打的重重伤痕？草丛中那柄诡异奇特的铁哨又是从何而来——为何在案发现场附近竟会先后出现两个身着灰西装的男子，一个在傍晚七点半，另一个却在凌晨一点半？那个耕夫曾听见过奇异的哨音。渐渐地，一个确凿无疑的推断如电光般闯入了他的脑海：那个在傍晚七点半现身的灰衣人，除了他的族兄奥多（Odo）之外，绝不作第二人想！眼前的所有事实无一不契合这一推论：一个身材颇高、吹奏铁皮锡哨（tin whistle）的男子；而那条猎犬——那条狗的品种恰恰正是奥多当年最为痴迷钟爱的一类。至于那顿毒打——毫无疑问，那条狗最初定是被奥多的哨音诱引而来，随后却不肯驯服听命于他，于是遭到了奥多的拳打脚踢与抽打，直至挣脱逃窜，恰巧与埃默狭路相逢。“巨人之环”在奥多当年被强行幽禁之前，本就是他最钟爱流连的隐秘出没地之一。那是一处荒凉孤寂的荒僻之所。福尔克如今把整桩谜团彻底看得一清二楚了。显而易见，奥多至今依然在附近游荡徘徊，或许正苦苦寻找自己遗落的那枚哨子——显而易见，奥多第二次从塔楼庄园窃走了爱犬丹多。只要能寻获丹多，就能顺藤摸瓜逮住奥多；而一旦擒获奥多，埃默冤案昭雪得释便指日可待了。福尔克反复盘算权衡，终于拿定了主意——他要亲自踏访那些他深知奥多往日最爱涉足的秘密幽境。然而奥多生得身形魁梧壮硕，更兼天生拥有一身惊人蛮力；而福尔克身材矮小瘦弱，全然手无缚鸡之力。智谋机变必须战胜匹夫蛮力。福尔克精心备下了一根带有活套的绳索，这一套索技艺是他多年前在远赴南美洲（South America）游历时习得的。说白了，那正是一具精准致命的套索（lasso）。
 
 紧接着便是一段令人如坐针毡的焦灼时光。维奥莱特变得愈发惶恐不安、坐卧不宁。尽管普莱斯庄园地处偏远僻静，但外界四邻已然渐渐察觉到庄园内再度有人起居走动。福尔克风闻有人曾目睹陌生人在庄园附近鬼祟张望，当即猜到这定是马雷斯布下的密探耳目，在暗中追捕搜寻与埃默·马利特一同越狱潜逃的同伙。每天夜里，福尔克都悄然潜出宅邸，执行他那离奇诡谲的使命——在深山老林里搜捕追踪那个林中野人。与此同时，针对可怜的莱切斯特夫人的死因裁决听证如期举行，法庭最终对埃默·马利特做出了谋杀罪成立的正式裁决。数个昼夜悄然流逝，任凭福尔克如何穷搜苦寻，奥多却始终神出鬼没、杳无踪迹。
 
@@ -8214,9 +8214,9 @@ The lasso hissed through the air, the noose dropped round Odo’s neck, and was 
 ===Chinese===
 那是一个温煦怡人的良夜。那一颗在艾格尼丝夫人频频夜访致命“深壶”时曾无数次照拂过她的明亮行星，此刻正闪烁在西面的天穹；然而它的清辉多少被一弯新月所遮蔽，那纤细的月牙正欲隐没在地平线之下。福尔克心头沉郁哀伤，缓缓穿行在树林与灌木丛中，呼吸着松树散发出的清冽芬芳。野兔在他的脚步声中四散惊逃；偶有一只野鸽扑棱棱展翅飞入夜空，拍翅声惊天动地。在林外开阔的空地上天色尚明；树荫掩映下却早已笼罩着一层幽暗的暮色。在远处，他隐约能够听见奔腾的水流声，以及芦苇莺与水雀那焦躁不安的啾啾鸣叫。突然之间，林中响起了一声尖锐刺耳的笛鸣声；福尔克浑身猛地一震，心脏在刹那间仿佛骤停了跳动。他屏息凝神侧耳倾听；随即传来了一阵怪诞离奇的乐音——假使那也能被称作乐曲的话——只因其难以言状的抑扬顿挫，令他猛然联想起多年前在远洋彼岸游历时听闻过的土著蛮民的吹奏。然而只消一瞬，他便辨认出了那阵旋律。孩提时代，他曾听奥多吹奏过这等一模一样的曲调。他小心翼翼、蹑手蹑脚地穿过灌木丛，轻轻拨开眼前的枝条，从高高的河岸俯瞰下方的溪流。溪水潺潺作响、奔流不息，水面上倒映着那颗明亮行星的清辉。莎草与芦苇在微风中沙沙作响；而奥多赫然就坐在那里。溪流横跨着一棵倒伏的老树——那正是奥多少年时代无比依恋的老树——只见这个“兽人”（Beast-Man）正双腿跨骑在那根树干上，双脚几近触及水面，手中正吹奏着一柄铁皮锡哨（tin whistle）。在他眼前，猎犬丹多正后腿直立着站起身子，随着乐曲的节拍做出滑稽怪异的跳跃动作。奥多嘴里呵斥责备着那条狗，嚷嚷着说它远不及它父亲，根本是个不肖之子，跳起舞来连它老子一半的水准都赶不上——难道它这么快就忘了挨打的滋味了吗？不过，这或许全怪他手中的这柄锡哨不中用。唉，他弄丢了自己最好的那柄铁哨——那是他用上好白铁皮精心打造、上面雕琢满自家猎犬图画的哨子——图上刻画的便有丹多的父亲，它老人家当年跳起舞来可要灵动得多。紧接着，他对着猎犬嘟囔出一些语无伦次、半含半混的话语，长长叹息了一声，又重新吹奏起来。可怜的奥多！
 
-福尔克犹豫迟疑了。在他那矮小瘦弱的身躯里，跳动着一颗仁厚博大的心灵——他从心底深处由衷地怜悯起眼前这个可怜的人。这个异乎寻常的怪异生灵，毕生所渴望的无非是广阔的露天天地，以及随心所欲吹奏铁哨、抚弄爱犬、漫游林莽、修补锅碗瓢盆的纯粹自由。倘若世人允许他顺从这些天性生活，他是否会走上作奸犯科之路委实殊难预料；然而文明社会却绝不容许这等存在。在整整一年的光景里（整整 1 年），他从一片树林流浪到另一片树林，从一处荒野辗转到另一处荒野，一路吹着哨子，偶或帮人修修铁锅，始终沉浸在质朴无拘的自由之中、怡然自得。他很可能是为了将那条猎犬据为己有才害死了艾格尼丝夫人——那条狗的先祖在昔日似乎曾是他钟爱无比的心头之好。然而福尔克转念一想：就在自己犹豫不决之际，埃默正在阴冷牢房中受尽煎熬，维奥莱特正在相思与惶恐中肝肠寸断，而他本人的自由亦岌岌可危。不仅如此，他对社会公义亦负有一份不可推卸的责任：这等凶暴不受管束的狂徒绝不能任由其逍遥法外，否则世人将永无宁日。
+福尔克犹豫迟疑了。在他那矮小瘦弱的身躯里，跳动着一颗仁厚博大的心灵——他从心底深处由衷地怜悯起眼前这个可怜的人。这个异乎寻常的怪异生灵，毕生所渴望的无非是广阔的露天天地，以及随心所欲吹奏铁哨、抚弄爱犬、漫游林莽、修补锅碗瓢盆的纯粹自由。倘若世人允许他顺从这些天性生活，他是否会走上作奸犯科之路委实殊难预料；然而文明社会却绝不容许这等存在。在整整一年的光景里，他从一片树林流浪到另一片树林，从一处荒野辗转到另一处荒野，一路吹着哨子，偶或帮人修修铁锅，始终沉浸在质朴无拘的自由之中、怡然自得。他很可能是为了将那条猎犬据为己有才害死了艾格尼丝夫人——那条狗的先祖在昔日似乎曾是他钟爱无比的心头之好。然而福尔克转念一想：就在自己犹豫不决之际，埃默正在阴冷牢房中受尽煎熬，维奥莱特正在相思与惶恐中肝肠寸断，而他本人的自由亦岌岌可危。不仅如此，他对社会公义亦负有一份不可推卸的责任：这等凶暴不受管束的狂徒绝不能任由其逍遥法外，否则世人将永无宁日。
 
-套索在空中呼啸破空而过，活结绳套精准无误地套住了奥多的颈项，并在电光石火间霍然收紧。套索死死勒住了他的脖颈与一侧肩膀。奥多因剧痛与暴怒发出一声狂暴的怒吼，但坚韧的绳索死死扼住了他的咽喉。他双臂胡乱挥舞击打，周遭却空无一物可抓。在眨眼之间，他便被硬生生拖拽上了岸。他拼命挣扎翻滚——一跃而起，随即重重摔倒在地，宛如一头落入罗网陷阱的凶悍困兽般疯狂撕扯着身上的绳索。福尔克手腕灵巧疾速地翻飞缠绕，将绳索层层缚住他的手臂与双腿，宛若一只蜘蛛在蛛网中层层缠裹一只飞蝇；直至奥多瘫倒在草地上呼哧呼哧喘着粗气，动弹不得、无能为力，嘴里却依然发出嘶哑含混的低吼与嘟囔。随后，福尔克稍稍松开勒住他颈项的套索，转而将他的四肢捆绑得愈发严实结实，最终将他结结实实地死死绑缚在了一棵大树上。奥多的身躯不住地剧烈战栗；在昏暗的夜色中，福尔克仿佛瞧见大颗大颗的泪珠涌上了他的眼眶。在绑牢奥多之后，绳索尚余下一截：福尔克便用剩下的这截绳子拴住了那条爱犬——那猎犬此刻已吓得魂飞魄散、惊骇莫名，正畏畏缩缩蜷伏在泥地上。显而易见，丹多对奥多毫无半点眷恋深情：它当初纯粹是被吉普赛人（gypsy）的诡秘驯兽戏法诱拐而去的。随后，福尔克牵引着丹多，拔腿飞奔开来，一路穿林破篱，攀上陡峭险峻的唐斯丘陵，倾尽全身气力疾驰如飞，直奔巴纳姆集镇而去。
+套索在空中呼啸破空而过，活结绳套精准无误地套住了奥多的颈项，并在电光石火间霍然收紧。套索死死勒住了他的脖颈与一侧肩膀。奥多因剧痛与暴怒发出一声狂暴的怒吼，但坚韧的绳索死死扼住了他的咽喉。他双臂胡乱挥舞击打，周遭却空无一物可抓。在眨眼之间，他便被硬生生拖拽上了岸。他拼命挣扎翻滚——一跃而起，随即重重摔倒在地，宛如一头落入罗网陷阱的凶悍困兽般疯狂撕扯着身上的绳索。福尔克手腕灵巧疾速地翻飞缠绕，将绳索层层缚住他的手臂与双腿，宛若一只蜘蛛在蛛网中层层缠裹一只飞蝇；直至奥多瘫倒在草地上呼哧呼哧喘着粗气，动弹不得、无能为力，嘴里却依然发出嘶哑含混的低吼与嘟囔。随后，福尔克稍稍松开勒住他颈项的套索，转而将他的四肢捆绑得愈发严实结实，最终将他结结实实地绑缚在了一棵大树上。奥多的身躯不住地剧烈战栗；在昏暗的夜色中，福尔克仿佛瞧见大颗大颗的泪珠涌上了他的眼眶。在绑牢奥多之后，绳索尚余下一截：福尔克便用剩下的这截绳子拴住了那条爱犬——那猎犬此刻已吓得魂飞魄散、惊骇莫名，正畏畏缩缩蜷伏在泥地上。显而易见，丹多对奥多毫无半点眷恋深情：它当初纯粹是被吉普赛人（gypsy）的诡秘驯兽戏法诱拐而去的。随后，福尔克牵引着丹多，拔腿飞奔开来，一路穿林破篱，攀上陡峭险峻的唐斯丘陵，倾尽全身气力疾驰如飞，直奔巴纳姆集镇而去。
 
 ===Original===
 At that very time, late into the night, Mr. Broughton was conferring with the prisoner in his cell. He had been sent for in haste, and went quickly fearing lest Aymer should be ill. The parcel addressed to Aymer Malet in Lady Lechester’s handwriting was a large antique Bible, which Aymer recognised in a moment as having belonged to old Jenkins, the gardener at The Place. He had seen it lying about, but had taken no notice of it. It was in fact the very Bible Lady Agnes had purchased of the gardener’s wife when left in destitution by her husband’s imprisonment. Inside the Bible was a short formal note, dated the very day in the evening of which Lady Agnes was drowned, stating that the writer when she bought the book was unaware to whom it had belonged, and therefore returned it to Aymer’s address﻿—not knowing Violet’s﻿—as she desired to retain nothing of theirs. She added that she would return the dog Dando if they would receive it, and tell her where to send it. Aymer, having no occupation in his cell but melancholy thoughts and anxious cares about Violet, naturally turned over the leaves of the noble old book, and looking at it closer than before he found at the end, upon one of the spare leaves, a curious inscription which purported to be a copy from a tomb. It was in Latin, English, and Greek﻿—a strange, fantastic mixture﻿—and when translated, read to the effect that Arthur Sibbold Waldron, whilom of Wolf’s Glow, born Sibbold, afterwards Sibbold Waldron, was married at Saint S﻿—﻿— Church, Middlesex, and was buried at Penge in Kent﻿—with dates, and the usual sentiments. The entry in the Bible simply added: “Copy of ye inscription, now defaced. Mem. To have the same re-cut. B. W.” Here was the clue Aymer had searched for in vain, thrown into his hands, by the operation of those strange and mysterious circumstances over which no one has any control. He sent for Mr. Broughton; and so it was that when Fulk found that gentleman it was in the cell. The surprise of Aymer, and his pleasure at seeing Fulk, his still greater joy and relief when Fulk in his first sentence announced that Violet was safe, can easily be imagined. Mr. Broughton had no sooner heard Fulk’s explanation than he at once comprehended the importance of securing Odo. He and Fulk with two assistants drove as near the wood as practicable, and after much trouble safely lodged the unfortunate lunatic in the hands of the police. Fulk remained with Broughton, who very considerately went in his carriage in the morning over to The Place, and brought Violet and Hannah Bond to his own private residence in Barnham.
@@ -8228,13 +8228,13 @@ At the inquiry that followed, the first step was the release of Aymer on bail, o
 The result was, that Marese withdrew; the more he meddled with the matter, the worse it became for him. To add to the evil complexion of affairs, Odo confessed in his cell to the murder of Jason Waldron. He strenuously denied having touched Lady Agnes; he declared that his sole object was the dog. The dog was the descendant of an old favourite, and he had once followed Miss Merton to Torquay to get it. But as he stole round from behind the oak trunk to seize the dog, Lady Agnes saw him, started, missed her footing, and fell down “The Pot.” He knew her﻿—she was his cousin, and he had no feeling against her. In all probability this story was true, as no marks of violence were found on the body. But he frankly confessed hitting Jason Waldron on the head with the billhook; and stated exactly what Fulk had already said﻿—that he was told by Theodore Marese, if he killed that man, *and his daughter* (Aymer shuddered), he should be always free. He had laid in wait for the daughter; but she was out of his reach at The Towers.
 
 ===Chinese===
-恰在那个时刻，时值深夜，布劳顿先生正与关在牢房中的囚犯闭门商榷。他是接到十万火急的口信后被匆匆请来的，因唯恐埃默染病抱恙而火速赶赴狱中。那个以莱切斯特夫人的亲笔手迹题写收件人为埃默·马利特的包裹，乃是一部厚重古雅的大字版古董《圣经》（Bible），埃默一眼便认出那曾是普莱斯庄园的老园丁詹金斯（old Jenkins）之物。他往日曾见过这部经书随意搁置各处，却未曾多加留心。这部书实则是老园丁因身陷牢狱致使家眷陷入赤贫之际，艾格尼丝夫人从园丁妻子手中买下的那一本。翻开《圣经》，里面夹着一纸简短而格式庄重的便笺，落款日期恰恰正是艾格尼丝夫人溺水身亡当天的傍晚；信中声明道，写信人在买下该书时并不知道它原属何人，由于不知道维奥莱特的地址，故而退还至埃默的名下地址——盖因她不愿留存属于他们的任何物事。她还附言说明，倘若他们愿意收留爱犬丹多，她便会将狗送还，只需告知寄送何处即可。埃默被羁押在囚室之中，除了满腹悲戚的愁绪以及对维奥莱特的万般牵挂焦灼之外别无寄托，自然便随手翻阅起这部尊贵古雅的经书来；当他以前所未有的细致目光审视全书时，赫然在卷末的一页空白备用衬页上，发现了一则奇特的题记铭文，据称乃是从一座墓碑上拓抄抄录而来的。那段题记杂糅了拉丁文、英文与希腊文——堪称一种怪诞离奇的奇特大杂烩——译成白话后，其大意为：阿瑟·西博尔德·沃尔德隆（Arthur Sibbold Waldron），原籍狼辉地（Wolf’s Glow），本姓西博尔德，后更名为西博尔德·沃尔德隆，在米德尔塞克斯郡（Middlesex）圣S——教堂（Saint S—— Church）完婚，殁后安葬于肯特郡彭奇（Penge in Kent）——文末附有确切日期与惯常的悼亡铭辞。《圣经》上的批注仅仅补充了一行短字：“碑文抄本，原碑今已漫漶残损。备忘：须命人重新凿刻。B. W.。”这正是埃默此前踏破铁鞋无觅处的关键铁证线索，如今竟在种种无人能掌控的离奇诡谲的机缘巧合下，被硬生生送到了他的掌心之中！他当即派人火速请来布劳顿先生；正因如此，当福尔克寻获这位大律师时，他恰巧正身处这间牢房之内。埃默眼见福尔克赫然现身时的惊诧与狂喜，以及当福尔克开口吐出的第一句话便宣告维奥莱特安然无恙时埃默心中涌起的如释重负与滔天欣喜，自是不难悬想。布劳顿先生一听完福尔克的陈述，当即便洞悉了将奥多缉拿归案的千钧分量。他和福尔克带上两名帮手（2 名帮手），驾车尽可能驶近那片密林，费尽九牛二虎之力，终于将那名不幸的精神错乱者稳妥押交到了警方手中。福尔克随同布劳顿留宿，而布劳顿在清晨极其体贴周到地亲自乘马车前往普莱斯庄园，将维奥莱特与汉娜·邦德接到了自己在巴纳姆的私人宅邸之中。
+恰在那个时刻，时值深夜，布劳顿先生正与关在牢房中的囚犯闭门商榷。他是接到十万火急的口信后被匆匆请来的，因唯恐埃默染病抱恙而火速赶赴狱中。那个以莱切斯特夫人的亲笔手迹题写收件人为埃默·马利特的包裹，乃是一部厚重古雅的大字版古董《圣经》（Bible），埃默一眼便认出那曾是普莱斯庄园的老园丁詹金斯（old Jenkins）之物。他往日曾见过这部经书随意搁置各处，却未曾多加留心。这部书实则是老园丁因身陷牢狱致使家眷陷入赤贫之际，艾格尼丝夫人从园丁妻子手中买下的那一本。翻开《圣经》，里面夹着一纸简短而格式庄重的便笺，落款日期恰恰正是艾格尼丝夫人溺水身亡当天的傍晚；信中声明道，写信人在买下该书时并不知道它原属何人，由于不知道维奥莱特的地址，故而退还至埃默的名下地址——盖因她不愿留存属于他们的任何物事。她还附言说明，倘若他们愿意收留爱犬丹多，她便会将狗送还，只需告知寄送何处即可。埃默被羁押在囚室之中，除了满腹悲戚的愁绪以及对维奥莱特的万般牵挂焦灼之外别无寄托，自然便随手翻阅起这部尊贵古雅的经书来；当他以前所未有的细致目光审视全书时，赫然在卷末的一页空白备用衬页上，发现了一则奇特的题记铭文，据称乃是从一座墓碑上拓抄抄录而来的。那段题记杂糅了拉丁文、英文与希腊文——堪称一种怪诞离奇的奇特大杂烩——译成白话后，其大意为：阿瑟·西博尔德·沃尔德隆（Arthur Sibbold Waldron），原籍狼辉地（Wolf’s Glow），本姓西博尔德，后更名为西博尔德·沃尔德隆，在米德尔塞克斯郡（Middlesex）圣S——教堂（Saint S—— Church）完婚，殁后安葬于肯特郡彭奇（Penge in Kent）——文末附有确切日期与惯常的悼亡铭辞。《圣经》上的批注仅仅补充了一行短字：“碑文抄本，原碑今已漫漶残损。备忘：须命人重新凿刻。B. W.。”这正是埃默此前踏破铁鞋无觅处的关键铁证线索，如今竟在种种无人能掌控的离奇诡谲的机缘巧合下，被硬生生送到了他的掌心之中！他当即派人火速请来布劳顿先生；正因如此，当福尔克寻获这位大律师时，他恰巧正身处这间牢房之内。埃默眼见福尔克赫然现身时的惊诧与狂喜，以及当福尔克开口吐出的第一句话便宣告维奥莱特安然无恙时埃默心中涌起的如释重负与滔天欣喜，自是不难悬想。布劳顿先生一听完福尔克的陈述，当即便洞悉了将奥多缉拿归案的千钧分量。他和福尔克带上两名帮手，驾车尽可能驶近那片密林，费尽九牛二虎之力，终于将那名不幸的精神错乱者稳妥押交到了警方手中。福尔克随同布劳顿留宿，而布劳顿在清晨极其体贴周到地亲自乘马车前往普莱斯庄园，将维奥莱特与汉娜·邦德接到了自己在巴纳姆的私人宅邸之中。
 
-在随后举行的法庭听证调查中，第一步便是准予埃默保释候审——全凭汉娜·邦德出庭作证，证实埃默直至当晚八点钟（8点）方才离开贝尔思罗普的小屋。而那个耕夫在见到奥多之后，当场指认这正是他那夜撞见的男子——“他长着一双要命的大耳朵——俺这会儿全记起来了。”至于马雷斯呢？他的处境霎时间变得极度尴尬难堪。空口指称埃默是个疯子固然轻而易举；然而当福尔克堂堂登庭作证——当两人对那场精妙绝伦的越狱经过的陈述如出一辙、分毫不爽时——当福尔克当庭补充揭露他在墙角偷听到的关于杰森·沃尔德隆（Jason Waldron）遇害惨死的密谋时，马雷斯敏锐地察觉到治安法官们与整座法庭投向他的目光已然变得冰冷严峻。他依然负隅顽抗，一口咬定他们两人皆是从疯人院脱逃的疯癫逃犯。法官席（the Bench）当庭驳斥道——
+在随后举行的法庭听证调查中，第一步便是准予埃默保释候审——全凭汉娜·邦德出庭作证，证实埃默直至当晚八点钟方才离开贝尔思罗普的小屋。而那个耕夫在见到奥多之后，当场指认这正是他那夜撞见的男子——“他长着一双要命的大耳朵——俺这会儿全记起来了。”至于马雷斯呢？他的处境霎时间变得极度尴尬难堪。空口指称埃默是个疯子固然轻而易举；然而当福尔克堂堂登庭作证——当两人对那场精妙绝伦的越狱经过的陈述如出一辙、分毫不爽时——当福尔克当庭补充揭露他在墙角偷听到的关于杰森·沃尔德隆（Jason Waldron）遇害惨死的密谋时，马雷斯敏锐地察觉到治安法官们与整座法庭投向他的目光已然变得冰冷严峻。他依然负隅顽抗，一口咬定他们两人皆是从疯人院脱逃的疯癫逃犯。法官席（the Bench）当庭驳斥道——
 
 “我们看不出你对这二人究竟享有何等管辖处置权。那所疯人疗养院的东家已死。以本庭之见，即便这二人当真是疯子，这两位疯子的谈吐举止未免也太有条有理、神志清醒了。”
 
-听证的结果是，马雷斯不得不灰头土脸地狼狈退场；他在这桩公案里插手越深，自身的境遇便越发万劫不复。更令局势雪上加霜的是，奥多在牢房中供认不讳，坦白了自己谋害杰森·沃尔德隆的罪行。他竭力矢口否认曾加害过艾格尼丝夫人；他赌咒发誓称自己唯一的图谋纯粹是为了那条猎犬。那条狗是他当年最钟爱的一条老猎犬的后裔血脉，他甚至曾一路尾随跟踪默顿小姐（Miss Merton）远赴托基（Torquay），只为将狗偷弄到手。然而，就在他从那棵大橡树后悄悄绕出来欲捕猎犬之际，艾格尼丝夫人撞见了他，骤然大惊失色、脚下一滑失足，失足跌入了“深壶”。他是认得她的——她是他的同族表妹，他与她本无冤无仇。鉴于尸身全无遭受暴力的痕迹，这一供词在极大程度上完全属实。但他毫无保留地坦白交代，自己曾用一把砍柴刀（billhook）狠狠击打了杰森·沃尔德隆的头部；且所交代的情由与福尔克先前的揭发丝毫不差——乃是西奥多·马雷斯（Theodore Marese）亲口授意于他，只要他除掉那个男人“以及他的女儿”（听到此处埃默浑身冷战不寒而栗），便许诺让他永享彻底的自由。他曾暗中设伏企图谋害那个女儿；但维奥莱特深居塔楼庄园，令他鞭长莫及、无从下手。
+听证的结果是，马雷斯不得不灰头土脸地狼狈退场；他在这桩公案里插手越深，自身的境遇便越发万劫不复。更令局势雪上加霜的是，奥多在牢房中供认不讳，坦白了自己谋害杰森·沃尔德隆的罪行。他竭力矢口否认曾加害过艾格尼丝夫人；他赌咒发誓称自己唯一的图谋纯粹是为了那条猎犬。那条狗是他当年最钟爱的一条老猎犬的后裔血脉，他甚至曾一路尾随跟踪默顿小姐（Miss Merton）远赴托基（Torquay），只为将狗偷弄到手。然而，就在他从那棵大橡树后悄悄绕出来欲捕猎犬之际，艾格尼丝夫人撞见了他，骤然大惊失色、脚下一滑，失足跌入了“深壶”。他是认得她的——她是他的同族堂妹，他与她本无冤无仇。鉴于尸身全无遭受暴力的痕迹，这一供词在极大程度上完全属实。但他毫无保留地坦白交代，自己曾用一把砍柴刀（billhook）狠狠击打了杰森·沃尔德隆的头部；且所交代的情由与福尔克先前的揭发丝毫不差——乃是西奥多·马雷斯（Theodore Marese）亲口授意于他，只要他除掉那个男人“以及他的女儿”（听到此处埃默浑身冷战不寒而栗），便许诺让他永享彻底的自由。他曾暗中设伏企图谋害那个女儿；但维奥莱特深居塔楼庄园，令他鞭长莫及、无从下手。
 
 ===Original===
 Odo concluded with a cunning wink, and called Mr. Broughton to come near. He whispered to him that he should be the richest man in the world if he would give him liberty. Broughton humoured the miserable creature, and told the rest to leave the cell.
@@ -8248,9 +8248,9 @@ The lawyer must be forgiven if he told a falsehood, and promised. Odo told him w
 ===Chinese===
 奥多交代完毕后，狡黠地挤了挤眼，招手示意布劳顿先生走近跟前。他附在律师耳边低语道，只要布劳顿肯放他自由，他便能让布劳顿成为这世上腰缠万贯的最富有之人。布劳顿姑且顺着这个可怜生灵的性子虚与委蛇，吩咐旁人尽皆退出牢房。
 
-随后奥多亮出了他用以行贿的筹码。他交代说，早在多年以前，与他厮混结交的吉普赛人（gypsies）曾向他展示过一份地契文件，那帮吉普赛人对这纸契据怀着一种近乎迷信般的敬畏，请他代为辨读，盖因契文全系用古老法律字体与拉丁文写就。那正是一份确立狼辉地（Wolfs Glow）地产限定继承权（entail）的契约地契——“恰恰正是那片产业，”奥多窃窃私语道，“满天下所有人都在争得头破血流的那块宝地。”
+随后奥多亮出了他用以行贿的筹码。他交代说，早在多年以前，与他厮混结交的吉普赛人（gypsies）曾向他展示过一份地契文件，那帮吉普赛人对这纸契据怀着一种近乎迷信般的敬畏，请他代为辨读，盖因契文全系用古老法律字体与拉丁文写就。那正是一份确立狼辉地（Wolfs Glow）地产限定继承权（entail）的地契——“恰恰正是那片产业，”奥多窃窃私语道，“满天下所有人都在争得头破血流的那块宝地。”
 
-奥多查明，这份地契最早乃是被罗米·巴斯克特（Romy Baskette）的胞兄所窃——当年老威尔·巴斯克特（old Will Baskette）饮弹身亡后，正是这名胞兄随其母亲一同逃离了凄凉泽地（the Swamp）——他盗取此物，纯粹是蓄意报复伤害杀父仇人西博尔德家族（Sibbolds）。他曾窥见老西博尔德终日凝神研读这份地契，因而断定此物价值连城，遂伺机下手将其窃走。奥多带着一种兼具精明狡黠与癫狂错乱的极其怪诞的狂乱心性，反过来又从悉心保管这纸契据的吉普赛人手中将地契神不知鬼不觉地偷走，并秘密私藏起来，以备日后倘若不幸失手被捕时作为换取自由的贿赂筹码。如今，他将这份大礼奉到了布劳顿面前，唯一的开价便是要布劳顿放他一条生路。
+奥多查明，这份地契最早乃是被罗米·巴斯克特（Romy Baskette）的胞兄所窃——当年老威尔·巴斯克特（old Will Baskette）饮弹身亡后，正是这名胞兄随其母亲一同逃离了凄凉泽地（the Swamp）——他盗取此物，纯粹是蓄意报复伤害杀父仇人西博尔德家族（Sibbolds）。他曾窥见老西博尔德终日凝神研读这份地契，因而断定此物价值连城，遂伺机下手将其窃走。奥多带着一种兼具精明狡黠与癫狂错乱的怪诞心性，反过来又从悉心保管这纸契据的吉普赛人手中将地契神不知鬼不觉地偷走，并秘密私藏起来，以备日后倘若不幸失手被捕时作为换取自由的贿赂筹码。如今，他将这份大礼奉到了布劳顿面前，唯一的开价便是要布劳顿放他一条生路。
 
 这位大律师即便在此刻违心撒了个谎言、一口应承下来，亦是完全情有可原的。奥多如实交代了地契的隐秘藏匿之处；而当他们依言搜寻时，果真分毫不差地找到了它。在横跨溪流的那根倒伏树干上——亦即奥多往日惯常骑坐着吹奏铁哨的那棵老树——树身中段生着一个树瘿木结（knot）。他用随身工具将这个树结完整旋挖了下来——在树干内部凿挖出一处凹洞，再用那块树结严丝合缝地封堵遮蔽；哪怕是最严苛细致的搜查亦绝难发觉半点端倪。他们果真找到了那棵老树与那处木结。他们撬取出树结；里面赫然藏着一个白铁小盒——系奥多亲手打造的工艺——而在铁盒之内，静静躺着的正是那份遗失已久的祖传契据。
 
@@ -8262,11 +8262,11 @@ By the death of Lady Agnes Lechester, Fulk succeeded to her estates, which, adde
 Aymer and Violet were married in the autumn﻿—married in the quietest manner, and, aided pecuniarily by Fulk, left for the south of France, there to try and efface the memory of the awful event that had embittered the path of their love. Fulk joined them with a yacht two months later on. They are very, very happy, but it is in a subdued and quiet manner. It is hardly possible for them yet, even in the sunny south, to feel so abundantly joyous as would be natural to their youth. But as the time rolls on they will gradually supplant the old unhappy memories with fresh and pleasant pictures.
 
 ===Chinese===
-可怜的奥多自然永远未能重获自由；但有诸位友人的照拂，确保他在彼等境遇下得到了力所能及的最妥善看顾与善待。面对这样一个可悲的生灵，谁又能真个对他心怀报复呢？他充其量不过是受人摆布操弄的爪牙工具，对可怜的杰森（Jason）之死并非真正罪责在身。那笔血债理应算在马雷斯与西奥多的头上。西奥多已然伏诛丧命。若从道德层面而言，是福尔克亲手手刃了马雷斯。他将自己在隔壁窃听到的惊天阴谋撰写成详尽长文，公开发表在了一家伦敦大报上。警方对疯人院展开了全面搜查，果真如实发现了墙上被凿穿的孔洞。凭借这封公开长信，福尔克一举达成了两大夙愿：其一是他本人日后的人生自由——盖因汹涌澎湃的社会公众舆论以势不可挡之势全然倒向支持于他；其二，他彻底在社会与道德上将马雷斯摧毁殆尽。然而，真正给马雷斯带来致命灭顶之灾的，倒并非杰森·沃尔德隆这桩凶案，而是“卢卡号”（*Lucca*）海难巨案。因“卢卡号”惨案而蒙受灭顶惨重损失的苦主们群起而攻之，四处追剿马雷斯·巴斯克特，威胁要对他发起刑事、民事等一切能够动用的法律诉讼。马雷斯仓皇出逃，仅仅提前了几个小时侥幸逃脱了警方的拘捕，席卷带走了五千镑黄金（5000 镑黄金）。据信他已逃窜辗转赶抵了加利福尼亚（California），但自此之后便杳无音讯、下落不明。至于现代社会的复仇女神涅墨西斯（Nemesis）——亦即那些“非人力所能掌控的冥冥命运”——日后是否将他卷入了更万劫不复的惨绝深渊，世人便不得而知了。然而无论如何，他的这番轰然覆灭，委实称得上一场空前绝后的惨烈崩塌。
+可怜的奥多自然永远未能重获自由；但有诸位友人的照拂，确保他在彼等境遇下得到了力所能及的最妥善看顾与善待。面对这样一个可悲的生灵，谁又能真个对他心怀报复呢？他充其量不过是受人摆布操弄的爪牙工具，对可怜的杰森（Jason）之死并非真正罪责在身。那笔血债理应算在马雷斯与西奥多的头上。西奥多已然伏诛丧命。若从道德层面而言，是福尔克亲手手刃了马雷斯。他将自己在隔壁窃听到的惊天阴谋撰写成详尽长文，公开发表在了一家伦敦大报上。警方对疯人院展开了全面搜查，果真如实发现了墙上被凿穿的孔洞。凭借这封公开长信，福尔克一举达成了两大夙愿：其一是他本人日后的人生自由——盖因汹涌澎湃的社会公众舆论以势不可挡之势全然倒向支持于他；其二，他彻底在社会与道德上将马雷斯摧毁殆尽。然而，真正给马雷斯带来致命灭顶之灾的，倒并非杰森·沃尔德隆这桩凶案，而是“卢卡”号（*Lucca*）海难巨案。因“卢卡”号惨案而蒙受灭顶惨重损失的苦主们群起而攻之，四处追剿马雷斯·巴斯克特，威胁要对他发起刑事、民事等一切能够动用的法律诉讼。马雷斯仓皇出逃，仅仅提前了几个小时侥幸逃脱了警方的拘捕，席卷带走了五千镑黄金。据信他已逃窜辗转赶抵了加利福尼亚（California），但自此之后便杳无音讯、下落不明。至于现代社会的复仇女神涅墨西斯（Nemesis）——亦即那些“非人力所能掌控的冥冥命运”——日后是否将他卷入了更万劫不复的惨绝深渊，世人便不得而知了。然而无论如何，他的这番轰然覆灭，委实称得上一场空前绝后的惨烈崩塌。
 
 因艾格尼丝·莱切斯特夫人的辞世，福尔克顺理成章地继承了她的全部产业，加之他原有的祖产，使他一跃成为全郡境内首屈一指的最大地产领主之一。倘若他比奥多更为长寿，日后他还将成为一位更为巨富的大亨。在此期间，他始终须臾不离地陪伴在埃默身旁，直至一切尘埃落定、云开雾散。
 
-埃默与维奥莱特在秋高气爽的秋天喜结连理——婚礼办得极其低调内敛，随后在福尔克的资助襄助下，动身启程赶赴法国南部（south of France），试图在那里抚平抹去那场曾令他们历经磨难的爱情之路浸透苦涩的可怖浩劫的惨痛记忆。两个月后（2 个月后），福尔克驾着一艘游艇赶赴南法与他们汇合。他们生活得极其、极其幸福美满，但那是一种沉静宁谧、波澜不惊的祥和。即便身处这片阳光明媚的南方乐土，要让他们立刻绽放出属于青春韶华的无拘欢愉，在当下而言终究仍是强人所难。然而随着岁月悠悠流转，他们定将用明媚愉悦的崭新画卷，渐渐取代那些阴郁不幸的陈年往事。
+埃默与维奥莱特在秋高气爽的秋天喜结连理——婚礼办得极其低调内敛，随后在福尔克的资助襄助下，动身启程赶赴法国南部（south of France），试图在那里抚平抹去那场曾令他们历经磨难的爱情之路浸透苦涩的可怖浩劫的惨痛记忆。两个月后，福尔克驾着一艘游艇赶赴南法与他们汇合。他们生活得极其、极其幸福美满，但那是一种沉静宁谧、波澜不惊的祥和。即便身处这片阳光明媚的南方乐土，要让他们立刻绽放出属于青春韶华的无拘欢愉，在当下而言终究仍是强人所难。然而随着岁月悠悠流转，他们定将用明媚愉悦的崭新画卷，渐渐取代那些阴郁不幸的陈年往事。
 
 ===Original===
 The last letter from Fulk announced that the sea breezes and the fresh air had begun to work wonders with his complexion, and that he hoped ere long to throw off the horrid yellow produced by his confinement, and resume his proper colour. That was natural in Fulk; the proverb says that little men are often conceited. Yellow or rosy, or brown, he will always be the dearest friend of Aymer and Violet.
@@ -8282,6 +8282,6 @@ Violet and Aymer once a year visit The Place and the tomb of poor Jason. They ha
 
 那么，那一处庞大无比的世袭产业——乃至整座斯脱明翰市（city of Stirmingham）呢？时至今日，那一团纷繁错杂的戈尔迪难解之结（Gordian knot）依然未曾彻底解开；时至今日，依然不时有各路索赔继承人抛出耸人听闻的奇谈怪论震惊世人；而那些坐拥巨资的各大开发公司无事可做，彼此间争执攻讦不休，将大把大把的滚滚横财全挥霍耗费在旷日持久的官司诉讼之中。然而，在福尔克雄厚财力的支持以及其家族显赫人脉声望的庇荫之下，维奥莱特终究依法收回了属于她的一部分合法权益；证实她是阿瑟·西博尔德（Arthur Sibbold）直系后嗣的完整证据链条，严密完备到了最微末纤细的一环。
 
-斯脱明翰市政法团（Corporation of Stirmingham）在经历了无数轮法庭交锋与唇枪舌剑之后，最终不得不被迫正式承认了她的继承产权。经由权威仲裁裁决，市政法团须在十年期限内（10 年），每年向维奥莱特支付八千镑款项（每年 8000 镑）；待十年期满之后，则须按永久地租（perpetual ground rent）的形式，每年向她本人及其法定继承人永久给付一万镑（每年 10000 镑）。各大公司如今尚在负隅顽抗、僵持不下，但争执的焦点不过是它们依照同等方式所需分摊的具体数额而已；它们最终必将乖乖妥协达成和解协议。维奥莱特由此得以坐享一笔极为可观的丰厚年金，而其在法律上特别声明保留的全部产权权益亦丝毫不受削弱妥协。她从未忘却可怜的老园丁詹金斯（Jenkins），正是老人的那部《圣经》为阿瑟·西博尔德的完婚登记册提供了至关重要的铁证线索。这位饱经沧桑的老人经年累月所受的苦难终于得到了丰厚补偿——他的牢狱刑期在届满之日如期结束。他与妻子如今安居在普莱斯庄园的那间旧农舍里，像往昔岁月那样精心侍弄着满园的花木，在维奥莱特所赐予的优渥年金与丰饶给养中安度舒心惬意的晚年。
+斯脱明翰市政法团（Corporation of Stirmingham）在经历了无数轮法庭交锋与唇枪舌剑之后，最终不得不被迫正式承认了她的继承产权。经由权威仲裁裁决，市政法团须在十年期限内，每年向维奥莱特支付八千镑款项；待十年期满之后，则须按永久地租（perpetual ground rent）的形式，每年向她本人及其法定继承人永久给付一万镑。各大公司如今尚在负隅顽抗、僵持不下，但争执的焦点不过是它们依照同等方式所需分摊的具体数额而已；它们最终必将乖乖妥协达成和解协议。维奥莱特由此得以坐享一笔极为可观的丰厚年金，而其在法律上特别声明保留的全部产权权益亦丝毫不受削弱妥协。她从未忘却可怜的老园丁詹金斯（Jenkins），正是老人的那部《圣经》为阿瑟·西博尔德的完婚登记册提供了至关重要的铁证线索。这位饱经沧桑的老人经年累月所受的苦难终于得到了丰厚补偿——他的牢狱刑期在届满之日如期结束。他与妻子如今安居在普莱斯庄园的那间旧农舍里，像往昔岁月那样精心侍弄着满园的花木，在维奥莱特所赐予的优渥年金与丰饶给养中安度舒心惬意的晚年。
 
-维奥莱特与埃默每年都会重返普莱斯庄园一次（每年 1 次），专程祭扫凭吊可怜的杰森之墓。他们如今在坦布里奇韦尔斯（Tunbridge Wells）置办了一座优雅的府邸宅第，但更多时候则是同福尔克一道，流连客居在埃默魂牵梦萦的挚爱之城佛罗伦萨（Florence）。他们深深眷恋着普莱斯庄园那栋历经沧桑的老宅，却终究不愿长居在一处处处都能勾起那般凄风苦雨与阴森回忆的伤心地。
+维奥莱特与埃默每年都会重返普莱斯庄园一次，专程祭扫凭吊可怜的杰森之墓。他们如今在坦布里奇韦尔斯（Tunbridge Wells）置办了一座优雅的府邸宅第，但更多时候则是同福尔克一道，流连客居在埃默魂牵梦萦的挚爱之城佛罗伦萨（Florence）。他们深深眷恋着普莱斯庄园那栋历经沧桑的老宅，却终究不愿长居在一处随处都能勾起那般凄风苦雨与阴森回忆的伤心地。

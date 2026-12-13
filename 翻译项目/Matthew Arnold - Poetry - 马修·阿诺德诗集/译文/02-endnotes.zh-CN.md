@@ -22,7 +22,7 @@
 3. Written in 1847. Printed by permission of Mr. Arthur Galton, to whom the Poem was given in 1886 for publication in *The Hobby Horse*. ↩︎
 
 ===Chinese===
-3. 作于 1847 年。经阿瑟·加尔顿先生（Arthur Galton）许可刊印，此诗于 1886 年交给他在《The Hobby Horse》（《木马》）杂志上发表。 ↩︎
+3. 作于 1847 年。经阿瑟·加尔顿先生（Arthur Galton）许可刊印，此诗于 1886 年交给他在《木马》（*The Hobby Horse*）杂志上发表。 ↩︎
 
 ===Original===
 4. The “Dawn-Goddess” is Aurora, the “fair youth,” Orion; the “Argive Seer” is Tiresias, Zeus’s “tired son,” Hercules, and the “feebler wight,” Eurystheus. ↩︎
@@ -93,7 +93,7 @@
 ===Chinese===
 14. 《奥伯曼》（Obermann）的作者艾蒂安·皮韦尔·德·塞南古（Étienne Pivert de Senancour）在祖国法国声名寥寥，在法国之外更是几乎无人知晓。但其主要作品《奥伯曼》中深刻的内省、严峻的诚挚，它所流露的对自然的细腻感受，以及其中许多篇章那忧郁动人的雄辩，却吸引并迷住了本世纪一些最卓越的心灵，如乔治·桑（George Sand）与圣伯夫（Sainte-Beuve），并且大概永远都能找到一批为之动心、为之关切的心灵。
 
-塞南古生于 1770 年。他自幼被造就神职人员，在圣叙尔皮斯神学院（St. Sulpice）度过了一段时日；后来脱离了神学院，也脱离了法国本身，在瑞士居留数年，并在那里成婚；中年回到法国，从此以笔墨为业，却几乎无名，也无成。1846 年，他以老迈之身辞世，惟愿墓上镌刻这一句话：*Éternité, deviens mon asile!*（“永恒啊，做我的庇护所！”）
+塞南古生于 1770 年。他早年接受神职教育，在圣叙尔皮斯神学院（St. Sulpice）度过了一段时日；后来脱离了神学院，也脱离了法国本身，在瑞士居留数年，并在那里成婚；中年回到法国，从此以笔墨为业，却几乎无名，也无成。1846 年，他以老迈之身辞世，惟愿墓上镌刻这一句话：*Éternité, deviens mon asile!*（“永恒啊，做我的庇护所！”）
 
 卢梭（Rousseau）的影响，以及与他同代那几位更著名、更幸运的作家——夏多布里昂（Chateaubriand）与斯塔尔夫人（Madame de Staël）——的某种亲缘，在塞南古笔下处处可见。不过，尽管他与这些显赫人物一样，可以称作感伤作家，尽管《奥伯曼》——一部写于瑞士的书简集，几乎只谈自然与人的灵魂——可以称作感伤之作，塞南古却自有一种庄重与严峻，使他从感伤派的所有其他作家中间区别出来。独处之时，世界与他的相伴远少于与他们的相伴；在一切作家中，他是被隔离得最纯粹、最少装腔作势的一个。撇开作者的这些品质，他的这部主要作品本身也自有其价值与力量。推动现代生活、昔日与今日一直在驱动它的一切主要力量的激荡，都活在《奥伯曼》的书简里；十八世纪的消解之力、法国大革命的烈火风暴、我们这个时代如今才更充分揭示出来的那个新世界最初隐约的许诺与曙光——这一切都在其中感觉得到，几乎触得到。在我而言，我永远会觉得，这部作品给人的深刻印象，怎样高估都不过分。
 
@@ -173,7 +173,7 @@
 ===Chinese===
 22. “在其舅父、康沃尔（Cornwall）国王马克（King Marc）的宫廷里——国王当时住在廷塔杰尔（Tyntagel）城堡——特里斯坦（Tristram）练就了各项骑士的技艺。——爱尔兰国王经特里斯坦恳求，答应把女儿伊索尔德（Iseult）嫁给马克王。伊索尔德的母亲把一种春药，也就是所谓的爱情魔饮，交给女儿的贴身女伴，嘱咐在她新婚之夜给她服下。在驶往康沃尔的海路上，特里斯坦与伊索尔德不幸饮下了这种饮料。在余下的一生里，它的效力支配了这对恋人的情感与命运。——
 
-“特里斯坦与伊索尔德抵达康沃尔、后者与马克王成婚之后，这部传奇的很大一部分，写的便是二人如何设法密会。——特里斯坦因舅父不悦而被迫离开康沃尔，投奔布列塔尼（Brittany），那里住着“白手”伊索尔德（Iseult with the White Hands）。——他娶了她——多半出于感激，而非爱情。——此后他前往亚瑟（Arthur）的疆土，那里成了他无数功业的舞台。
+“特里斯坦与伊索尔德抵达康沃尔、后者与马克王成婚之后，这部传奇的很大一部分，写的便是二人如何设法密会。——特里斯坦因舅父不悦而被迫离开康沃尔，投奔布列塔尼（Brittany），那里住着‘白手’伊索尔德（Iseult with the White Hands）。——他娶了她——多半出于感激，而非爱情。——此后他前往亚瑟（Arthur）的疆土，那里成了他无数功业的舞台。
 
 “这些事之后，特里斯坦回到布列塔尼，回到久被他冷落的妻子身边。在那里，他伤病缠身，很快就衰弱到了极点。处在这种境地，他派一名心腹去见康沃尔王后，想试试能否劝她随自己到布列塔尼来，等等。”
 ——邓洛普《小说史》（Dunlop’s *History of Fiction*）
@@ -313,15 +313,15 @@
 
 “‘来吧，’洛基说，‘照大家的样子做，把这条细枝朝他扔去，也算给巴尔德尔一份敬意，我会把你的手臂指向他站的地方。’
 
-“于是霍德尔拿起槲寄生，在洛基的指引下朝巴尔德尔掷去；巴尔德尔被穿体而过，倒地气绝。……巴尔德尔倒下时，阿萨众神惊骇得哑口无言，随后他们面面相觑，一心要拿下动手之人，却碍于聚会之地是神圣的所在（和平之境 Peace-stead），只得把复仇暂且按下。他们终于放声哀恸，倾吐悲怀，只是谁也找不出言语，来表达自己心境的锥心刺骨。奥丁（Odin）尤其比众神更痛感这场损失，因为他预见到巴尔德尔之死将给阿萨神族带来多大的损害。待众神定下神来，弗丽嘉问，他们中间谁愿赢得她全部的爱与恩宠；‘谁能骑马前往赫尔（Hel），’她说，‘去寻访巴尔德尔，若死亡女神海拉（Hela）肯放他返回阿斯加德（Asgard），就向她献上赎金，谁便能得到这一切。’于是奥丁之子、诨名‘捷足者’的赫尔莫德（Hermod）自请出行。奥丁的马斯莱普尼尔（Sleipner）牵了上来，赫尔莫德翻身上马，疾驰而去，践行他的使命。
+“于是霍德尔拿起槲寄生，在洛基的指引下朝巴尔德尔掷去；巴尔德尔被穿体而过，倒地气绝。……巴尔德尔倒下时，阿萨神族惊骇得哑口无言，随后他们面面相觑，一心要拿下动手之人，却碍于聚会之地是神圣的所在（“和平之境”，Peace-stead），只得把复仇暂且按下。他们终于放声哀恸，倾吐悲怀，只是谁也找不出言语，来表达自己心境的锥心刺骨。奥丁（Odin）尤其比众神更痛感这场损失，因为他预见到巴尔德尔之死将给阿萨神族带来多大的损害。待众神定下神来，弗丽嘉问，他们中间谁愿赢得她全部的爱与恩宠；‘谁能骑马前往赫尔（Hel），’她说，‘去寻访巴尔德尔，若死亡女神海拉（Hela）肯放他返回阿斯加德（Asgard），就向她献上赎金，谁便能得到这一切。’于是奥丁之子、诨名‘捷足者’的赫尔莫德（Hermod）自请出行。奥丁的马斯莱普尼尔（Sleipner）牵了上来，赫尔莫德翻身上马，疾驰而去，践行他的使命。
 
-“阿萨众神随即抬起遗体，抬到海边，那里停着巴尔德尔的船‘赫灵霍恩’（Hringhorn），世称天下第一巨舰。可是当他们要让船下水，好在船上搭起巴尔德尔的火葬堆时，却怎么也推它不动。正在这为难关头，他们派人去约顿海姆（Jötunheim）请来一位名叫希罗金（Hyrrokin）的女巨人；她骑着一匹狼，笼头是拧成的活蛇。……希罗金走到船边，只一推，船便下了水；可那一推势道猛极，滑轨上火星迸溅，大地四下震颤。托尔（Thor）见状大怒，抓起他的神锤，若不是阿萨众神拦着，准要砸碎那妇人的头颅。随后，巴尔德尔的遗体被抬上船，送上火葬堆；这一幕让尼普（Nep）之女娜娜（Nanna）五内俱摧，心碎而死，遗体与丈夫同焚一堆……巴尔德尔的葬礼上，到场的各色人等浩浩荡荡。走在最前的是奥丁，弗丽嘉、瓦尔基里（Valkyrjor）众女与他的渡鸦随行；随后是弗雷（Frey），驾着那头名叫‘金鬃’（Gullinbursti）或‘锯獠’（Slidrugtanni）的野猪拉的战车；海姆达尔（Heimdall）骑着他那匹‘金顶’（Gulltop）马，弗蕾亚（Freyja）驾着猫儿拉的车。到场的还有许许多多霜巨人和山巨人。奥丁把那枚唤作‘德罗普尼尔’（Draupnir）的金环放上柴堆；这环日后得了灵性，每逢第九夜便滴生出八枚等重的金环。巴尔德尔的马披挂齐全，被牵到柴堆前，在主人遗体旁的同一片烈焰中化为灰烬。
+“阿萨神族随即抬起遗体，抬到海边，那里停着巴尔德尔的船‘赫灵霍恩’（Hringhorn），世称天下第一巨舰。可是当他们要让船下水，好在船上搭起巴尔德尔的火葬堆时，却怎么也推它不动。正在这为难关头，他们派人去约顿海姆（Jötunheim）请来一位名叫希罗金（Hyrrokin）的女巨人；她骑着一匹狼，笼头是拧成的活蛇。……希罗金走到船边，只一推，船便下了水；可那一推势道猛极，滑轨上火星迸溅，大地四下震颤。托尔（Thor）见状大怒，抓起他的神锤，若不是阿萨神族拦着，准要砸碎那妇人的头颅。随后，巴尔德尔的遗体被抬上船，送上火葬堆；这一幕让尼普（Nep）之女娜娜（Nanna）五内俱摧，心碎而死，遗体与丈夫同焚一堆……巴尔德尔的葬礼上，到场的各色人等浩浩荡荡。走在最前的是奥丁，弗丽嘉、瓦尔基里（Valkyrjor）众女与他的渡鸦随行；随后是弗雷（Frey），驾着那头名叫‘金鬃’（Gullinbursti）或‘锯獠’（Slidrugtanni）的野猪拉的战车；海姆达尔（Heimdall）骑着他那匹‘金顶’（Gulltop）马，弗蕾亚（Freyja）驾着猫儿拉的车。到场的还有许许多多霜巨人和山巨人。奥丁把那枚唤作‘德罗普尼尔’（Draupnir）的金环放上柴堆；这环日后得了灵性，每逢第九夜便滴生出八枚等重的金环。巴尔德尔的马披挂齐全，被牵到柴堆前，在主人遗体旁的同一片烈焰中化为灰烬。
 
 “与此同时，赫尔莫德正行在途中。整整九天九夜，他骑行在幽深的峡谷里，谷中漆黑，什么也辨认不出，直到抵达基奥尔河（Gjöll）；他驶过一座铺满灿灿黄金的桥。守桥的少女莫德古德（Modgudur）问他的姓名家世，并告诉他，前一天有五队死人骑马过桥，都不曾像他独一人那样把桥震动得厉害。‘不过，’她又说，‘你脸上并没有死人的颜色，为什么走上了这条通往赫尔的路？’
 
 “‘我正是要往赫尔去，’赫尔莫德答道，‘寻找巴尔德尔。你可曾见他打这条路过去？’
 
-“‘巴尔德尔，’她答道，‘已经骑马过了基奥尔桥；不过在那下头，朝北去，便是通往死亡居所的路。’
+“‘巴尔德尔，’她答道，‘已经骑马过了基奥尔河桥；不过在那下头，朝北去，便是通往死亡居所的路。’
 
 “赫尔莫德于是继续赶路，来到赫尔那紧闭的栅门前。他下了马，把鞍带勒紧，重新上马，双刺齐加；那马凌空前跃，不曾碰着栅门便越了过去。赫尔莫德随即驰抵宫中，见兄长巴尔德尔正坐在大厅最尊贵的座位上，便陪他过了一夜。次日清晨，他恳求海拉放巴尔德尔随他回家，向她保证，众神中间如今只听得见一片哀声。海拉答道，巴尔德尔是否真像传说中那样被人爱戴，如今正好一试。
 
@@ -441,19 +441,19 @@
 49. Daphnis, the ideal Sicilian shepherd of Greek pastoral poetry, was said to have followed into Phrygia his mistress Piplea, who had been carried off by robbers, and to have found her in the power of the king of Phrygia, Lityerses. Lityerses used to make strangers try a contest with him in reaping corn, and to put them to death if he overcame them. Hercules arrived in time to save Daphnis, took upon himself the reaping-contest with Lityerses, overcame him, and slew him. The Lityerses-song connected with this tradition was, like the Linus-song, one of the early plaintive strains of Greek popular poetry, and used to be sung by corn-reapers. Other traditions represented Daphnis as beloved by a nymph who exacted from him an oath to love no one else. He fell in love with a princess, and was struck blind by the jealous nymph. Mercury, who was his father, raised him to Heaven, and made a fountain spring up in the place from which he ascended. At this fountain the Sicilians offered yearly sacrifices. See Servius, *Comment. in Virgil. Bucol.*, 5:20, and 8:68. ↩︎
 
 ===Chinese===
-49. 达佛涅斯（Daphnis），希腊田园诗里那位理想的西西里牧人。传说他的心上人皮普莱亚（Piplea）被强盗劫走，他一路追到弗里吉亚（Phrygia），发现她落在弗里吉亚国王利提尔塞斯（Lityerses）手里。利提尔塞斯惯于逼外乡人与他比赛割麦，凡输给他的都被处死。赫拉克勒斯及时赶到，救下达佛涅斯，亲自接下与利提尔塞斯的割麦比赛，击败了他，杀了他。与这一传说相连的利提尔塞斯之歌，同利诺斯（Linus）之歌一样，是希腊民间诗歌早期哀伤的曲调，从前由割麦人传唱。另一些传说则说，达佛涅斯为一位宁芙所爱，宁芙要他立誓再不爱旁人。他爱上了一位公主，被嫉妒的宁芙刺瞎了双眼。他的父亲墨丘利（Mercury）把他升上天界，又让他飞升之处涌出一眼泉水。西西里人年年在这泉边献祭。参见塞尔维乌斯（Servius）《维尔吉尔〈牧歌〉注》（*Comment. in Virgil. Bucol.*）5:20 与 8:68。 ↩︎
+49. 达佛涅斯（Daphnis），希腊田园诗里那位理想的西西里牧人。传说他的心上人皮普莱亚（Piplea）被强盗劫走，他一路追到弗里吉亚（Phrygia），发现她落在弗里吉亚国王利提尔塞斯（Lityerses）手里。利提尔塞斯惯于逼外乡人与他比赛割麦，凡输给他的都被处死。赫拉克勒斯及时赶到，救下达佛涅斯，亲自接下与利提尔塞斯的割麦比赛，击败了他，杀了他。与这一传说相连的利提尔塞斯之歌，同利诺斯（Linus）之歌一样，是希腊民间诗歌早期哀伤的曲调，从前由割麦人传唱。另一些传说则说，达佛涅斯为一位宁芙所爱，宁芙要他立誓再不爱旁人。他爱上了一位公主，被嫉妒的宁芙刺瞎了双眼。他的父亲墨丘利（Mercury）把他升上天界，又让他飞升之处涌出一眼泉水。西西里人年年在这泉边献祭。参见塞尔维乌斯（Servius）《维吉尔〈牧歌〉注》（*Comment. in Virgil. Bucol.*）5:20 与 8:68。 ↩︎
 
 ===Original===
 50. Probably all who know the Vevey end of the Lake of Geneva, will recollect Glion, the mountain village above the castle of Chillon. Glion now has hotels, *pensions*, and villas; but twenty years ago it was hardly more than the huts of Avant opposite to it﻿—huts through which goes that beautiful path over the Col de Jaman, followed by so many foot-travellers on their way from Vevey to the Simmenthal and Thun. ↩︎
 
 ===Chinese===
-50. 凡是熟悉日内瓦湖（Lake of Geneva）沃韦（Vevey）一端的人，大概都记得希永城堡（Chillon）上方那座山村格里永（Glion）。如今的格里永有了旅馆、寄宿公寓（*pensions*）和别墅；可在二十年前，它比起对岸阿旺（Avant）的那片小屋也强不了多少——一条美丽的小径穿过那些小屋，翻越雅曼山口（Col de Jaman），许多步行旅客从沃韦前往西门塔尔（Simmenthal）与图恩（Thun），走的都是这条路。 ↩︎
+50. 凡是熟悉日内瓦湖（Lake of Geneva）沃韦（Vevey）一端的人，大概都记得希永城堡（Chillon）上方那座山村格里永（Glion）。如今的格里永有了旅馆、寄宿公寓（*pensions*）和别墅；可在二十年前，它比起对面阿旺（Avant）的那片小屋也强不了多少——一条美丽的小径穿过那些小屋，翻越雅曼山口（Col de Jaman），许多步行旅客从沃韦前往西门塔尔（Simmenthal）与图恩（Thun），走的都是这条路。 ↩︎
 
 ===Original===
 51. The blossoms of the *Gentiana lutea*. ↩︎
 
 ===Chinese===
-51. 即 *Gentiana lutea*（黄龙胆）的花。 ↩︎
+51. 即黄龙胆（*Gentiana lutea*）的花。 ↩︎
 
 ===Original===
 52. Montbovon. See Byron’s Journal, in his *Works*, vol. 3 p. 258. The river Saane becomes the Sarine below Montbovon. ↩︎

@@ -14,7 +14,7 @@ And at that instant a vivid flash of lightning lit up the room and I caught a gl
 “Don’t—turn on—the lights! Don’t—” the rest was lost.
 
 ===Chinese===
-接下来我记得的，是自己已经站在18号病房（Room 18）的门口，手指搭在门把手上，喘得气都不匀，一颗心简直提到了嗓子眼。
+接下来我记得的，是自己已经站在18号病房的门口，手指搭在门把手上，喘得气都不匀，一颗心简直提到了嗓子眼。
 
 推开这扇门，会看见什么？
 
@@ -358,7 +358,7 @@ O’Leary glanced about the room in indecision, then he shrugged.
 
 奥利里迟疑不决地朝病房四下里看了看，然后耸了耸肩。
 
-“在哪儿讲都一样。”他说。“我怎么知道是莱瑟尼？希金斯为什么没有惊动全院？因为他看见主治医生进了这间病房。为什么还要搜寻那镭？因为藏镭的人已经死了；莱瑟尼医生为这桩丑事心神不宁，又怕东西在身上、落个人赃俱获，便把那东西藏进了扬声器，以为没人瞧见。而只有希金斯知道它在哪儿；希金斯被自己亲眼所见吓坏了，不敢声张，因为他知道有个人——有*个人*撞见了莱瑟尼、杀了他，而希金斯指望逃过同样的下场。再说，既然还有——别的人也觊觎那镭，搜寻便展开了。一场终于大功告成的搜寻。”他那双清澈的灰眼睛，从科罗尔身上移到海耶克身上。
+“在哪儿讲都一样。”他说。“我怎么知道是莱瑟尼？希金斯为什么没有惊动全院？因为他看见主任医生进了这间病房。为什么还要搜寻那镭？因为藏镭的人已经死了；莱瑟尼医生为这桩丑事心神不宁，又怕东西在身上、落个人赃俱获，便把那东西藏进了扬声器，以为没人瞧见。而只有希金斯知道它在哪儿；希金斯被自己亲眼所见吓坏了，不敢声张，因为他知道有个人——有*个人*撞见了莱瑟尼、杀了他，而希金斯指望逃过同样的下场。再说，既然还有——别的人也觊觎那镭，搜寻便展开了。一场终于大功告成的搜寻。”他那双清澈的灰眼睛，从科罗尔身上移到海耶克身上。
 
 ===Original===
 “But just as Dr. Letheny was about to leave the room another man came upon the scene, determined to take the radium for himself. Then—I don’t know exactly what happened but the two men struggled and in the struggle Dr. Letheny’s head struck with such force that it killed him—*this*”—he crossed the room to the massive, square-cornered lavatory. “I am sure of that,” went on O’Leary, “for I examined it before a thing in the room had been touched. The other man, frightened perhaps, knowing that he was in desperate danger of being charged with murder, dragged Dr. Letheny’s body into that closet, locked the door and got rid of the key, hoping to postpone the discovery of Dr. Letheny’s death for as long as possible and thus cover his own tracks. But first he found that the radium was not to be found and knew that Letheny must have hidden it somewhere in the room. He did not dare search for it then, he would have to return. He retreated by the way he had come, through the window, there, and—and crawled through the window of his own room in the hospital in time to answer Miss Keate who, by that time, was pounding on the door.”
@@ -396,7 +396,7 @@ Without a word Maida nodded assent but her deep, blue eyes shot a glance of grat
 
 梅达一言不发地点头表示认可，但她那双深邃的蓝眼睛，朝年轻的警探投去感激的一瞥。
 
-“随后，他决意实行那个仓促间定下的盗镭计划，窥伺时机，趁戴小姐在配膳室里忙、基特小姐被绊住约莫十五分钟的当口——在11号病房（Room 11）？”
+“随后，他决意实行那个仓促间定下的盗镭计划，窥伺时机，趁戴小姐在配膳室里忙、基特小姐被绊住约莫十五分钟的当口——在11号病房？”
 
 “11号病房。”我说。
 
@@ -410,7 +410,7 @@ There was a moment of tense silence. Then Corole spoke.
 O’Leary turned sharply.
 
 ===Chinese===
-“——他准是悄悄溜过走廊，进了药品间，自取了吗啡药片和皮下注射针，又趁着无人看见，匆匆赶回18号病房（Room 18）。杰克逊先生多半根本不知道出了什么事，而莱瑟尼医生是安全的：首先，杰克逊见到自己的医生在场并不意外，没有理由拒绝一针皮下注射；再者，从药物所致的沉睡中醒来时，入睡之前的印象模糊混乱，几乎没法当作证词。我不认为莱瑟尼医生有意把剂量下成致命的；我相信他只是想让杰克逊对镭被取走一事毫无所觉，可是在那份自然而起的激动里，莱瑟尼医生要么估错了他下的剂量，要么估错了病人的抵抗力，结果就成了我们知道的这个结局。莱瑟尼医生把针从敞开的窗口扔了出去，后来就是在那儿找到的。大体上，我相信我没有说错；细节上或许略有出入。两位——呃——当事人都不在了，谁也没法百分之百地肯定。”
+“——他准是悄悄溜过走廊，进了药品间，自取了吗啡药片和皮下注射针，又趁着无人看见，匆匆赶回18号病房。杰克逊先生多半根本不知道出了什么事，而莱瑟尼医生是安全的：首先，杰克逊见到自己的医生在场并不意外，没有理由拒绝一针皮下注射；再者，从药物所致的沉睡中醒来时，入睡之前的印象模糊混乱，几乎没法当作证词。我不认为莱瑟尼医生有意把剂量下成致命的；我相信他只是想让杰克逊对镭被取走一事毫无所觉，可是在那份自然而起的激动里，莱瑟尼医生要么估错了他下的剂量，要么估错了病人的抵抗力，结果就成了我们知道的这个结局。莱瑟尼医生把针从敞开的窗口扔了出去，后来就是在那儿找到的。大体上，我相信我没有说错；细节上或许略有出入。两位——呃——当事人都不在了，谁也没法百分之百地肯定。”
 
 一阵紧张的沉默。然后科罗尔开了口。
 
@@ -442,7 +442,7 @@ Again Dr. Hajek made an inarticulate murmur which O’Leary silenced.
 “You are perfectly right about that,” said Corole brazenly. “But you are wrong about—”
 
 ===Chinese===
-“从那一夜起，各方角力的就是要找出并占有那镭。知道莱瑟尼医生卷入此案的人，都以为镭还在18号病房（Room 18）里。海耶克铁了心要找到它，甚至不惜偷走南门的钥匙，好随时都能进来。”
+“从那一夜起，各方角力的就是要找出并占有那镭。知道莱瑟尼医生卷入此案的人，都以为镭还在18号病房里。海耶克铁了心要找到它，甚至不惜偷走南门的钥匙，好随时都能进来。”
 
 海耶克医生又含混地咕哝了一声，被奥利里止住。
 
@@ -460,7 +460,7 @@ At a motion from O’Leary, O’Brien stepped closer to Hajek, thrusting the rev
 “But—but the mud on the window casing,” I began, bewildered. “If he used the grade door and came up by the basement—”
 
 ===Chinese===
-“后来有一天夜里，海耶克铤而走险了；他想要那镭，而科罗尔——也就是莱瑟尼小姐——一直在责怪他迟迟找不到。他想起六月七日夜里电灯线路曾被雷击损坏的情形，断定那种状况是个宝贵的助力，若能重演一回，便能帮他把18号病房（Room 18）搜个通透、搜个够。于是他下到地下室，切断电流，从地坪门出去，绕过医院的墙角，由没上锁的南门进了南翼——窗户都上了插销——拉断电闸之后约莫一分半钟，他人已经进了18号病房。也不知是心里想到了这一层，还是其余能藏东西的地方都已搜遍，他径直奔那台扬声器去了——说来也怪，那恰是七日夜里原本放在18号病房里的那台扬声器。可希金斯在地下室看见了他，跟了上来。希金斯在18号病房撞见了他。正如我方才所说，海耶克终于找到了镭，一发觉有人亲眼目睹他的偷窃，便在黑暗中朝那边胡乱开了一枪，子弹当场结果了希金斯。希金斯多半说了句什么，以某种方式示意自己知道海耶克在干什么、知道他从那台扬声器里取走了什么。希金斯怎会鼓起足够的胆子跟踪海耶克、拿揭发来要挟他，我不知道，但他显然是这么做了。海耶克被自己所作所为的后果吓破了胆，全凭原始的冲动行事：倘若在离开医院的半路上被逮住，身上带着镭便是明明白白的罪证，随他怎么辩解也洗刷不掉。他只有几秒钟的工夫好行事，便效法莱瑟尼医生，把镭藏进了手边第一处地方——一只花盆。他掏出盆土，把盒子塞进那个洞口，泥土揣进衣袋，匆匆离开南翼，绕过医院，进了地下室的门，奔回自己房里——后来我们就是在那儿找到他的。他险些就来不及不被察觉地赶回房中。”
+“后来有一天夜里，海耶克铤而走险了；他想要那镭，而科罗尔——也就是莱瑟尼小姐——一直在责怪他迟迟找不到。他想起六月七日夜里电灯线路曾被雷击损坏的情形，断定那种状况是个宝贵的助力，若能重演一回，便能帮他把18号病房搜个通透、搜个够。于是他下到地下室，切断电流，从地坪门出去，绕过医院的墙角，由没上锁的南门进了南翼——窗户都上了插销——拉断电闸之后约莫一分半钟，他人已经进了18号病房。也不知是心里想到了这一层，还是其余能藏东西的地方都已搜遍，他径直奔那台扬声器去了——说来也怪，那恰是七日夜里原本放在18号病房里的那台扬声器。可希金斯在地下室看见了他，跟了上来。希金斯在18号病房撞见了他。正如我方才所说，海耶克终于找到了镭，一发觉有人亲眼目睹他的偷窃，便在黑暗中朝那边胡乱开了一枪，子弹当场结果了希金斯。希金斯多半说了句什么，以某种方式示意自己知道海耶克在干什么、知道他从那台扬声器里取走了什么。希金斯怎会鼓起足够的胆子跟踪海耶克、拿揭发来要挟他，我不知道，但他显然是这么做了。海耶克被自己所作所为的后果吓破了胆，全凭原始的冲动行事：倘若在离开医院的半路上被逮住，身上带着镭便是明明白白的罪证，随他怎么辩解也洗刷不掉。他只有几秒钟的工夫好行事，便效法莱瑟尼医生，把镭藏进了手边第一处地方——一只花盆。他掏出盆土，把盒子塞进那个洞口，泥土揣进衣袋，匆匆离开南翼，绕过医院，进了地下室的门，奔回自己房里——后来我们就是在那儿找到他的。他险些就来不及不被察觉地赶回房中。”
 
 “我没有！你撒谎！我没有！”海耶克医生喊道，脸皮青得吓人，那双怒目从我们一张脸扫到另一张脸。“我告诉你，不是我干的！”
 
@@ -480,7 +480,7 @@ O’Leary interrupted me.
 ===Chinese===
 奥利里打断了我。
 
-“是戴小姐碰巧在那盆半边莲里发现了镭；花盆当时在走廊里，是海耶克慌忙之中搁在那儿的，因为知道18号病房（Room 18）会被彻头彻尾地搜查一遍。至于基特小姐这其间——我想我们就不必细说了。总之，镭就这样到了我手里，可不过一两分钟的工夫，海耶克便把我打得不省人事，把镭夺了去。他在总办公室旁边自己的房间里，设法听到了基特小姐的通报，想必一直守望着，直到她把镭交到我手上——”
+“是戴小姐碰巧在那盆半边莲里发现了镭；花盆当时在走廊里，是海耶克慌忙之中搁在那儿的，因为知道18号病房会被彻头彻尾地搜查一遍。至于基特小姐这其间——我想我们就不必细说了。总之，镭就这样到了我手里，可不过一两分钟的工夫，海耶克便把我打得不省人事，把镭夺了去。他在总办公室旁边自己的房间里，设法听到了基特小姐的通报，想必一直守望着，直到她把镭交到我手上——”
 
 “这个我认！”海耶克医生喊道。“可那件事我不——”
 
@@ -612,7 +612,7 @@ Dr. Balman hesitated.
 
 巴尔曼医生迟疑了。
 
-“我不知道，”他说，一副又困惑又忧心的样子。“我真的不知道。这实在是”——他停下来，抬手在眼睛上抹了一把，又稍稍揉了揉颧骨上那块淤伤，仿佛那儿发痒——“这实在是可怕的责任，奥利里先生。”
+“我不知道，”他说，一副又困惑又忧心的样子。“我真的不知道。这实在是”——他停下来，抬手在眼睛上抹了一把，又稍稍揉了揉颧骨上那块瘀伤，仿佛那儿发痒——“这实在是可怕的责任，奥利里先生。”
 
 ===Original===
 O’Leary nodded.
@@ -658,7 +658,7 @@ O’Leary nodded and there was a quickly subdued growl of dissent from Dr. Hajek
 
 “要的。”奥利里坚持道。“医生，您是圣安医院的院长，凡是我能给出的信息，哪怕一星半点，都理当让您知道。”
 
-“不，不！”巴尔曼医生说。“这叫我太痛苦了。再说，我想我是明白了。海耶克医生进了18号病房（Room 18），就在莱瑟尼医生藏好镭之后不久。是这么回事吧？”
+“不，不！”巴尔曼医生说。“这叫我太痛苦了。再说，我想我是明白了。海耶克医生进了18号病房，就在莱瑟尼医生藏好镭之后不久。是这么回事吧？”
 
 奥利里点了点头，海耶克医生发出一声很快被压下去的异议低吼。
 
@@ -700,7 +700,7 @@ Then Lance O’Leary’s voice broke the silence; it was tight and strange and s
 I was never sure just what happened then. There was a scream as Corole flung herself upon Dr. Hajek. There was another struggle going on somewhere else. Figures blurred in rapid motion—there were outcries—I found myself clutching at Maida—Jim Gainsay’s tall figure flashed before our eyes.
 
 ===Chinese===
-“噢，对了，”巴尔曼医生说。“我现在想起来了。真奇怪，她打开18号病房（Room 18）的门、在那儿站了片刻的时候，竟没有看见、也没有听见这一切。”
+“噢，对了，”巴尔曼医生说。“我现在想起来了。真奇怪，她打开18号病房的门、在那儿站了片刻的时候，竟没有看见、也没有听见这一切。”
 
 说来古怪，病房里竟静成这样。仿佛没有一个人还在呼吸。
 

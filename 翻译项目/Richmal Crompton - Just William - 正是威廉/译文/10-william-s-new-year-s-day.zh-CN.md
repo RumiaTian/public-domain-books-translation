@@ -64,7 +64,7 @@ Mr. Moss shook his head.
 “Well, gimme them now then,” said William.
 
 ===Chinese===
-「现钱，小少爷，」莫斯先生沉甸甸地说，「不过，」他心软了，「等明天称糖的时候，我会多抓几颗给你，算份新年礼物。」
+「现钱，小少爷，」莫斯先生沉甸甸地说，「我的规矩是现钱交易。不过，」他心软了，「等明天称糖的时候，我会多抓几颗给你，算份新年礼物。」
 
 「骗人是小狗？」
 
@@ -241,8 +241,6 @@ Mr. Moss merely sighed and popped a bull’s eye into his mouth with an air of 
 「要我说，」威廉摆出一副明察秋毫的架势，「我才不会吊死在一个人身上问十年呢。我早换别人问了。要是我真想结婚，我就挨个儿问下去。你准能找到一个不嫌弃你的——还是带糖果店的。她准是个软面瓜。她*知道*你有糖果店吗？」
 
 莫斯先生只是叹了口气，带着一种恍恍惚惚的忧郁，往嘴里丢了一颗牛眼糖。
-
----
 
 ===Original===
 The next morning William leapt out of bed with an expression of stern resolve. “I’m goin’ to be p’lite,” he remarked to his bedroom furniture. “I’m goin’ to be p’lite all day.”
@@ -742,7 +740,7 @@ She stopped and kissed her hand.
 
 她走过橱窗时，收获了一张红扑扑的脸上绽开的、热情四溢的笑容。
 
-她停下脚步，吻了吻自己的手。
+她停下脚步，朝他送了个飞吻。
 
 ===Original===
 William blinked with pure emotion.

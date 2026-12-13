@@ -83,9 +83,6 @@ The secretary drew a deep breath of relief, and the careworn look left his face.
 
 ===Chinese===
 “我如今要讲的，”智者说着，攥紧了对方的衣袖，“是关于威廉·贝茨、简·帕卡德和罗德尼·斯佩尔文的另一个故事。”
-
----
-
 ===Original===
 Inasmuch (said the Oldest Member) as you have not forgotten the events leading up to the marriage of William Bates and Jane Packard, I will not repeat them. All I need say is that that curious spasm of romantic sentiment which had caused Jane to fall temporarily under the spell of a man who was not only a poet but actually a non-golfer appeared to have passed completely away, leaving no trace behind. From the day she broke off her engagement to Spelvin and plighted her troth to young Bates, nothing could have been more eminently sane and satisfactory than her behaviour. She seemed entirely her old self once more. Two hours after William had led her down the aisle, she and he were out on the links, playing off the final of the Mixed Foursomes, which﻿—and we all thought it the best of omens for their married happiness﻿—they won hands down. A deputation of all that was best and fairest in the village then escorted them to the station to see them off on their honeymoon, which was to be spent in a series of visits to well-known courses throughout the country.
 
@@ -163,9 +160,6 @@ Before the train left, I took young William aside for a moment. I had known both
 
 ===Chinese===
 “妙极了的计划。”我说，放了心。话音刚落，火车进站。我心安理得地出了车站。在我看来，这对年轻人通往十全十美幸福的唯一可能的障碍，已经排除了。
-
----
-
 ===Original===
 Jane and William returned in due season from their honeymoon, and settled down to the normal life of a healthy young couple. Each day they did their round in the morning and their two rounds in the afternoon, and after dinner they would sit hand in hand in the peaceful dusk, reminding one another of the best shots they had brought off at the various holes. Jane would describe to William how she got out of the bunker on the fifth, and William would describe to Jane the low raking windcheater he did on the seventh, and then for a moment they would fall into that blissful silence which only true lovers know, until William, illustrating his remarks with a walking-stick, would show Jane how he did that pin-splitter with the mashie on the sixteenth. An ideally happy union, one would have said.
 
@@ -291,9 +285,6 @@ Jane was a good and dutiful wife. She loved her William, and no others need appl
 
 ===Chinese===
 简是位善良本分的妻子。她爱她的威廉，旁人免谈。尽管如此，她是个女人。她小心翼翼地四下张望。一个人影也没有。她一溜烟跑回自己房间，把紫罗兰插进了水里。当晚就寝之前，她对着那几朵花望了好几分钟，眼睛有点湿润。可怜的罗德尼！如今他于她当然什么也算不上了，不过是一位失落的旧友；可他当年也算个够意思的好汉子。
-
----
-
 ===Original===
 It is not my purpose to weary you with repetitious detail in this narrative. I will, therefore, merely state that the next year and the next year and the year after that precisely the same thing took place in the Bateses’ home. Punctually every September the seventh William placidly forgot, and punctually every September the seventh the sender of the violets remembered. It was about a month after the fifth anniversary, when William had got his handicap down to nine and little Braid Vardon Bates, their only child, had celebrated his fourth birthday, that Rodney Spelvin, who had hitherto confined himself to poetry, broke out in a new place and inflicted upon the citizenry a novel entitled *The Purple Fan*.
 
@@ -317,9 +308,6 @@ I had not expected to enjoy it, and I did not. Written in the neodecadent style,
 
 ===Chinese===
 我本没指望喜欢它，我也确实不喜欢。它用如今大行其道的新颓废派笔法写成，那份矫揉造作冒犯了我；尤其让我受不了的是它的女主角——这一类型的年轻女子，倘若在现实生活中遇上，只有根深蒂固的骑士精神才能拦住一个正常男人往死里踹她。草草翻完后，我把我的那本送给了来查看下水道的工人。要说我对这东西还有什么感想，那就是：罗德尼·斯佩尔文倘若非要把一部长篇从肚子里排出去不可，他注定写出来的就是这一种。我记得当时还暗自庆幸，他已彻底退出了简的生活。我知道得多么少啊！
-
----
-
 ===Original===
 Jane, like every other woman in the village, had bought her copy of *The Purple Fan*. She read it surreptitiously, keeping it concealed, when not in use, beneath a cushion on the Chesterfield. It was not its general tone that caused her to do this, but rather the subconscious feeling that she, a good wife, ought not to be deriving quite so much enjoyment from the work of a man who had occupied for a time such a romantic place in her life.
 
@@ -547,9 +535,6 @@ Jane gasped.
 
 ===Chinese===
 “我是照着你写她的。”罗德尼·斯佩尔文说。
-
----
-
 ===Original===
 Jane’s mind was in a whirl as she went home in the train. To have met Rodney Spelvin again was enough in itself to stimulate into activity that hidden pulse of romance in her. To discover that she had been in his thoughts so continuously all these years and that she still held such sway over his faithful heart that he had drawn the heroine of his novel from her was simply devastating. Mechanically she got out at the right station and mechanically made her way to the cottage. She was relieved to find that William was still out on the links. She loved William devotedly, of course, but just at the moment he would have been in the way; for she wanted a quiet hour with *The Purple Fan*. It was necessary for her to reread in the light of this new knowledge the more important of the scenes in which Eulalie French figured. She knew them practically by heart already, but nevertheless she wished to read them again. When William returned, warm and jubilant, she was so absorbed that she only just had time to slide the book under the sofa-cushion before the door opened.
 
@@ -615,9 +600,6 @@ There comes a moment in married life when every wife gazes squarely at her husba
 
 ===Chinese===
 婚姻生活里总有那么一个时刻：做妻子的直勾勾盯着丈夫，眼前的鳞屑仿佛簌簌剥落，她看清了他的本来面目——老天爷批量出品的甲级大笨蛋之一。已婚男人们幸亏这种清明时刻不长，否则没散伙的家庭可就要所剩无几了。简此刻正是这样瞪着威廉，不幸的是，她认定他是个粗坯蠢货里的加大号，这念头再没有散去。整整一个晚上，它还在加深。那晚上床时，她头一回觉得：当初牧师问“你愿意吗，简？”她应了一声“愿意”，其实是朝一个毫无经验的姑娘下了记阴招。
-
----
-
 ===Original===
 And so began that black period in the married life of Jane and William Bates, the mere recollection of which in after years was sufficient to put them right off their short game and even to affect their driving from the tee. To William, having no clue to the cause of the mysterious change in his wife, her behaviour was inexplicable. Had not her perfect robustness made such a theory absurd, he would have supposed that she was sickening for something. She golfed now intermittently, and often with positive reluctance. She was frequently listless and distrait. And there were other things about her of which he disapproved.
 
@@ -695,9 +677,6 @@ William sucked thoughtfully at his pipe. It was a tense moment for a man who hat
 
 ===Chinese===
 “好吧，”威廉和和气气地说，“那咱们下周就走。”
-
----
-
 ===Original===
 William’s forebodings were quickly fulfilled. Before he had been in the Metropolis ten days he realized that he was up against it as he had never been up against it before. He and Jane and little Braid Vardon had established themselves in what the house-agent described as an attractive bijou studio-apartment in the heart of the artistic quarter. There was a nice bedroom for Jane, a delightful cupboard for Braid Vardon, and a cosy corner behind a Japanese screen for William. Most compact. The rest of the place consisted of a room with a large skylight, handsomely furnished with cushions and samovars, where Jane gave parties to the intelligentsia.
 
@@ -715,9 +694,6 @@ The strain was frightful, and, apart from the sheer discomfort of it, he found t
 
 ===Chinese===
 这种煎熬可怕至极，而且抛开纯粹的不自在不谈，他惊恐地发现，它开始侵蚀他的高尔夫了。如今每回从艺术区挣扎出去、跑到某座郊区球场，他那被搅得一团乱的神经都让他打不出像样的球。他的球技一点一点离他而去。起初他发现，拿推杆他没法表达自我了。接着，拿马希-尼布利克铁杆他也做不成自己了。等他终于发觉，发球台上每五杆才能实现一回自我，他觉得这日子必须叫停了。
-
----
-
 ===Original===
 The conscientious historian will always distinguish carefully between the events leading up to a war and the actual occurrence resulting in the outbreak of hostilities. The latter may be, and generally is, some almost trivial matter, whose only importance is that it fulfils the function of the last straw. In the case of Jane and William what caused the definite rift was Jane’s refusal to tie a can to Rodney Spelvin.
 
@@ -728,7 +704,7 @@ The conscientious historian will always distinguish carefully between the events
 The author of *The Purple Fan* had been from the first a leading figure in Jane’s salon. Most of those who attended these functions were friends of his, introduced by him, and he had assumed almost from the beginning the demeanour of a master of the revels. William, squashed into his corner, had long gazed at the man with sullen dislike, yearning to gather him up by the slack of his trousers and heave him into outer darkness; but it is improbable that he would have overcome his native amiability sufficiently to make any active move, had it not been for the black mood caused by his rotten golf. But one evening, when, coming home after doing the Mossy Heath course in five strokes over the hundred, he found the studio congested with Rodney Spelvin and his friends, many of them playing ukeleles, he decided that flesh and blood could bear the strain no longer.
 
 ===Chinese===
-《紫扇》的作者从第一天起就是简的沙龙里的台柱。出席这些聚会的人多半是他的朋友、由他引荐，而他也差不多打一开始就摆出了狂欢总管的派头。威廉挤在自己的角落里，早就用阴沉的厌恶盯着此人，恨不得拎住他裤腰的松处，一把把他扔进外头的黑暗里去；不过，若不是烂球技惹出的那腔阴郁压过了他天生的和气，这事儿多半也走不到动真格的一步。可有一天晚上，他顶着超一百杆五杆的成绩打完莫西希思球场（Mossy Heath）回到家，发现画室里挤满了罗德尼·斯佩尔文和他那帮助友，好几个还弹着尤克里里，他认定血肉之躯再也无法承受了。
+《紫扇》的作者从第一天起就是简的沙龙里的台柱。出席这些聚会的人多半是他的朋友、由他引荐，而他也差不多打一开始就摆出了狂欢总管的派头。威廉挤在自己的角落里，早就用阴沉的厌恶盯着此人，恨不得拎住他裤腰的松处，一把把他扔进外头的黑暗里去；不过，若不是烂球技惹出的那腔阴郁压过了他天生的和气，这事儿多半也走不到动真格的一步。可有一天晚上，他顶着超一百杆五杆的成绩打完莫西希思球场（Mossy Heath）回到家，发现画室里挤满了罗德尼·斯佩尔文和他那帮朋友，好几个还弹着尤克里里，他认定血肉之躯再也无法承受了。
 
 ===Original===
 As soon as the last guest had gone he delivered his ultimatum.
@@ -969,9 +945,6 @@ Through the door there came a sound. It was the sound of a silvery laugh. And as
 
 ===Chinese===
 门后传出一个声音。那是银铃笑声的声音。一听见它，威廉的脸就沉硬了。他一言不发，拎起手提箱和高尔夫球包，咬紧牙关，大步走进了夜色。
-
----
-
 ===Original===
 One of the things that tend to keep the home together in these days of modern unrest is the fact that exalted moods of indignation do not last. William, released from the uncongenial atmosphere of the studio, proceeded at once to plunge into an orgy of golf that for awhile precluded regret. Each day he indulged his starved soul with fifty-four holes, and each night he sat smoking in bed, pleasantly fatigued, reviewing the events of the past twelve hours with complete satisfaction. It seemed to him that he had done the good and sensible thing.
 
@@ -1019,9 +992,6 @@ On the fifteenth morning it began to rain.
 
 ===Chinese===
 第十五天早晨，下起雨来。
-
----
-
 ===Original===
 Now, William Bates was not one of your fair-weather golfers. It took more than a shower to discourage him. But this was real rain, with which not even the stoutest enthusiast could cope. It poured down all day in a solid sheet and set the seal on his melancholy. He pottered about the house, sinking deeper and deeper into the slough of despond, and was trying to derive a little faint distraction from practising putts into a tooth-glass when the afternoon post arrived.
 
@@ -1051,9 +1021,6 @@ The letter swam before William’s eyes. A wave of tenderness engulfed him. All 
 
 ===Chinese===
 信纸在威廉眼前游动起来。一阵温柔的浪潮把他整个吞没。近来他与简之间发生过的一切全被忘掉了——她的古怪、她要住大都会的愿望、她的银铃笑声——统统忘掉。威廉·贝茨深情地长咽了一口气，抹掉一滴不算有失丈夫气概的眼泪，一把抓起帽子和雨衣，冲出屋子，朝车站一路狂奔。
-
----
-
 ===Original===
 At about the hour when William flung himself into the train, Jane was sitting in her studio-apartment, pensively watching little Braid Vardon as he sported on the floor. An odd melancholy had gripped her. At first she had supposed that this was due to the rain, but now she was beginning to realize that the thing went much deeper than that. Reluctant though she was to confess it, she had to admit that what she was suffering from was a genuine soul-sadness, due entirely to the fact that she wanted William.
 

@@ -1,4 +1,4 @@
-## XII
+## XII / 第十二章
 ===Original===
 Ross dropped from the web-slung chair to the floor and made himself as small as possible under the platform at the front of the cabin. Here, where there was a smaller control board and two seats placed closely together, the odd, unpleasant odor clung and became stronger to Ross’s senses as he waited tensely for the climbers to appear. Though he had searched, there was nothing in sight even faintly resembling a weapon. In a last desperate bid for freedom he crept back to the stairwell.
 

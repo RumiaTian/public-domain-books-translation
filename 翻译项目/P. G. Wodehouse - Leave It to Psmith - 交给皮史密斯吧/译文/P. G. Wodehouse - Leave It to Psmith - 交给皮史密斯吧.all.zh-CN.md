@@ -342,7 +342,7 @@ Rupert Baxter preserved his calm. There were times when he found his employer a 
 “Lady Constance has long been a great admirer of his work. She wrote inviting him, should he ever come to England, to pay a visit to Blandings. He is now in London and is to come down tomorrow for two weeks. Lady Constance’s suggestion was that, as a compliment to Mr. McTodd’s eminence in the world of literature, you should meet him in London and bring him back here yourself.”
 
 ===Chinese===
-康斯坦丝夫人素来是他作品的热心崇拜者。她曾去信相邀：他若来英格兰，请到布兰丁斯一游。他眼下正在伦敦，明日便下乡小住两星期。康斯坦丝夫人的提议是：为表对麦克托德先生在文学界崇高声望的敬意，您应当到伦敦去迎他，再亲自把他接回来。
+「康斯坦丝夫人素来是他作品的热心崇拜者。她曾去信相邀：他若来英格兰，请到布兰丁斯一游。他眼下正在伦敦，明日便下乡小住两星期。康斯坦丝夫人的提议是：为表对麦克托德先生在文学界崇高声望的敬意，您应当到伦敦去迎他，再亲自把他接回来。」
 
 ===Original===
 Lord Emsworth remembered now. He also remembered that this positively infernal scheme had not been his sister Constance’s in the first place. It was Baxter who had made the suggestion, and Constance had approved. He made use of the recovered pince-nez to glower through them at his secretary; and not for the first time in recent months was aware of a feeling that this fellow Baxter was becoming a dashed infliction. Baxter was getting above himself, throwing his weight about, making himself a confounded nuisance. He wished he could get rid of the man. But where could he find an adequate successor? That was the trouble. With all his drawbacks, Baxter was efficient. Nevertheless, for a moment Lord Emsworth toyed with the pleasant dream of dismissing him. And it is possible, such was his exasperation, that he might on this occasion have done something practical in that direction, had not the library door at this moment opened for the third time, to admit yet another intruder﻿—at the sight of whom his lordship’s militant mood faded weakly.
@@ -812,7 +812,7 @@ He stopped. But he had got the thing out and felt happier. He rattled his keys a
 The sudden opening of the door caused her to break off. Lord Emsworth, mould-stained and wearing a deplorable old jacket, pottered into the room. He peered benevolently at his sister and his brother-in-law, but seemed unaware that he was interrupting a conversation.
 
 ===Chinese===
-门突然打开，断了她的下文。埃姆斯沃思勋爵一身霉渍，穿着一件糟糕透顶的旧上衣，闲逛了进来。他和善地眯眼端详妹妹和妹夫，却似乎浑然不觉自己正打断一场谈话。
+门突然打开，断了她的下文。埃姆斯沃思勋爵沾满泥土，穿着一件糟糕透顶的旧上衣，闲逛了进来。他和善地眯眼端详妹妹和妹夫，却似乎浑然不觉自己正打断一场谈话。
 
 ===Original===
 “*Gardening as a Fine Art*,” he murmured. “Connie, have you seen a book called *Gardening as a Fine Art*? I was reading it in here last night. *Gardening as a Fine Art*. That is the title. Now, where can it have got to?” His dreamy eye flitted to and fro. “I want to show it to McAllister. There is a passage in it that directly refutes his anarchistic views on﻿ ﻿…”
@@ -3208,61 +3208,61 @@ Meanwhile, at the Drones Club, a rather painful scene had been taking place. Psm
 “Mr. Walderwick was in here a moment ago, sir,” said the attendant.
 
 ===Chinese===
-“沃尔德威克（Walderwick）先生刚才来过这儿，先生。”侍者说。
+「沃尔德威克（Walderwick）先生刚才来过这儿，先生。」侍者说。
 
 ===Original===
 “Yes?” said Psmith, mildly interested. “An energetic, bustling soul, Comrade Walderwick. Always somewhere. Now here, now there.”
 
 ===Chinese===
-“是吗？”皮史密斯略感兴味地说。“沃尔德威克同志是个精力充沛、风风火火的灵魂。总归是在什么地方。忽而在此，忽而在彼。”
+「是吗？」皮史密斯略感兴味地说。「沃尔德威克同志是个精力充沛、风风火火的灵魂。总归是在什么地方。忽而在此，忽而在彼。」
 
 ===Original===
 “Asking about his umbrella, he was,” pursued the attendant with a touch of coldness.
 
 ===Chinese===
-“人家是来打听他那把伞的。”侍者带着一丝冷淡继续说。
+「人家是来打听他那把伞的。」侍者带着一丝冷淡继续说。
 
 ===Original===
 “Indeed? Asking about his umbrella, eh?”
 
 ===Chinese===
-“哦？打听他的伞，嗯？”
+「哦？打听他的伞，嗯？」
 
 ===Original===
 “Made a great fuss about it, sir, he did.”
 
 ===Chinese===
-“他可为这事大惊小怪了一通呢，先生，可不。”
+「他可为这事大惊小怪了一通呢，先生，可不。」
 
 ===Original===
 “And rightly,” said Psmith with approval. “The good man loves his umbrella.”
 
 ===Chinese===
-“这就对了，”皮史密斯赞许道。“好人爱自己的伞嘛。”
+「这就对了，」皮史密斯赞许道。「好人爱自己的伞嘛。」
 
 ===Original===
 “Of course I had to tell him that you had took it, sir.”
 
 ===Chinese===
-“我当然只好告诉他，伞是您拿走的，先生。”
+「我当然只好告诉他，伞是您拿走的，先生。」
 
 ===Original===
 “I would not have it otherwise,” assented Psmith heartily. “I like this spirit of candour. There must be no reservations, no subterfuges between you and Comrade Walderwick. Let all be open and aboveboard.”
 
 ===Chinese===
-“我正希望如此，别无他求，”皮史密斯热忱地附和道。“我喜欢这种坦率的精神。您和沃尔德威克同志之间，绝不该有任何保留、任何遁词。让一切都开诚布公、光明磊落。”
+「我正希望如此，别无他求，」皮史密斯热忱地附和道。「我喜欢这种坦率的精神。您和沃尔德威克同志之间，绝不该有任何保留、任何遁词。让一切都开诚布公、光明磊落。」
 
 ===Original===
 “He seemed very put out, sir. He went off to find you.”
 
 ===Chinese===
-“他看样子气得不轻，先生。他找您去了。”
+「他看样子气得不轻，先生。他找您去了。」
 
 ===Original===
 “I am always glad of a chat with Comrade Walderwick,” said Psmith. “Always.”
 
 ===Chinese===
-“同沃尔德威克同志一叙，我随时都是乐意的，”皮史密斯说。“随时。”
+「同沃尔德威克同志一叙，我随时都是乐意的，」皮史密斯说。「随时。」
 
 ===Original===
 He left the cloakroom and made for the hall, where he desired the porter to procure him a cab. This having drawn up in front of the club, he descended the steps and was about to enter it, when there was a hoarse cry in his rear, and through the front door there came bounding a pinkly indignant youth, who called loudly:
@@ -3274,7 +3274,7 @@ He left the cloakroom and made for the hall, where he desired the porter to proc
 “Here! Hi! Smith! Dash it!”
 
 ===Chinese===
-“喂！嘿！史密斯！搞什么！”
+「喂！嘿！史密斯！搞什么！」
 
 ===Original===
 Psmith climbed into the cab and gazed benevolently out at the newcomer.
@@ -3286,43 +3286,43 @@ Psmith climbed into the cab and gazed benevolently out at the newcomer.
 “Ah, Comrade Walderwick!” he said. “What have we on our mind?”
 
 ===Chinese===
-“啊，沃尔德威克同志！”他说。“我们这是有什么心事呀？”
+「啊，沃尔德威克同志！」他说。「我们这是有什么心事呀？」
 
 ===Original===
 “Where’s my umbrella?” demanded the pink one. “The cloakroom waiter says you took my umbrella. I mean, a joke’s a joke, but that was a dashed good umbrella.”
 
 ===Chinese===
-“我的伞呢？”粉红脸的那位质问道。“衣帽间侍者说是你拿了我的伞。我是说，玩笑归玩笑，那可是一把好得没话说的伞啊。”
+「我的伞呢？」粉红脸的那位质问道。「衣帽间侍者说是你拿了我的伞。我是说，玩笑归玩笑，那可是一把好得没话说的伞啊。」
 
 ===Original===
 “It was, indeed,” Psmith agreed cordially. “It may be of interest to you to know that I selected it as the only possible one from among a number of competitors. I fear this club is becoming very mixed, Comrade Walderwick. You with your pure mind would hardly believe the rottenness of some of the umbrellas I inspected in the cloakroom.”
 
 ===Chinese===
-“的确如此，”皮史密斯由衷地表示同意。“您或许有兴趣知道，我是在一批竞争者当中把它遴选出来的——唯它一个堪当此任。依我看，这家俱乐部正变得越来越杂，沃尔德威克同志。以您那颗纯净的心灵，恐怕很难相信我在衣帽间里检阅过的某些雨伞是何等败坏。”
+「的确如此，」皮史密斯由衷地表示同意。「您或许有兴趣知道，我是在一批竞争者当中把它遴选出来的——唯它一个堪当此任。依我看，这家俱乐部正变得越来越杂，沃尔德威克同志。以您那颗纯净的心灵，恐怕很难相信我在衣帽间里检阅过的某些雨伞是何等败坏。」
 
 ===Original===
 “Where is it?”
 
 ===Chinese===
-“它在哪儿？”
+「它在哪儿？」
 
 ===Original===
 “The cloakroom? You turn to the left as you go in at the main entrance and﻿ ﻿…”
 
 ===Chinese===
-“衣帽间？从正门进去往左拐就……”
+「衣帽间？从正门进去往左拐就……」
 
 ===Original===
 “My umbrella, dash it! Where’s my umbrella?”
 
 ===Chinese===
-“我的伞，搞什么！我的伞在哪儿？”
+「我的伞，搞什么！我的伞在哪儿？」
 
 ===Original===
 “Ah, there,” said Psmith, and there was a touch of manly regret in his voice, “you have me. I gave it to a young lady in the street. Where she is at the present moment I could not say.”
 
 ===Chinese===
-“啊，这一问，”皮史密斯说，声音里带着一丝男子汉的憾意，“您可算问着了。我把它送给街上的一位小姐了。她此刻身在何处，我无从奉告。”
+「啊，这一问，」皮史密斯说，声音里带着一丝男子汉的憾意，「您可算问着了。我把它送给街上的一位小姐了。她此刻身在何处，我无从奉告。」
 
 ===Original===
 The pink youth tottered slightly.
@@ -3334,19 +3334,19 @@ The pink youth tottered slightly.
 “You gave my umbrella to a girl?”
 
 ===Chinese===
-“你把我的伞送给了一个姑娘？”
+「你把我的伞送给了一个姑娘？」
 
 ===Original===
 “A very loose way of describing her. You would not speak of her in that light fashion if you had seen her. Comrade Walderwick, she was wonderful! I am a plain, blunt, rugged man, above the softer emotions as a general thing, but I frankly confess that she stirred a chord in me which is not often stirred. She thrilled my battered old heart, Comrade Walderwick. There is no other word. Thrilled it!”
 
 ===Chinese===
-“这个说法未免太随便了。您若见过她，绝不会用这般轻飘飘的口吻谈论她。沃尔德威克同志，她妙极了！我是个朴实、直率、粗犷的人，向来超然于种种柔情之外，但我坦白承认，她拨动了我心中一根不常被拨动的弦。她让我这颗饱经磨砺的老心为之一颤，沃尔德威克同志。舍此别无一词。为之一颤！”
+「这个说法未免太随便了。您若见过她，绝不会用这般轻飘飘的口吻谈论她。沃尔德威克同志，她妙极了！我是个朴实、直率、粗犷的人，向来超然于种种柔情之外，但我坦白承认，她拨动了我心中一根不常被拨动的弦。她让我这颗饱经磨砺的老心为之一颤，沃尔德威克同志。舍此别无一词。为之一颤！」
 
 ===Original===
 “But, dash it!﻿ ﻿…”
 
 ===Chinese===
-“可是，搞什么！……”
+「可是，搞什么！……」
 
 ===Original===
 Psmith reached out a long arm and laid his hand paternally on the other’s shoulder.
@@ -3358,7 +3358,7 @@ Psmith reached out a long arm and laid his hand paternally on the other’s shou
 “Be brave, Comrade Walderwick!” he said. “Face this thing like a man! I am sorry to have been the means of depriving you of an excellent umbrella, but as you will readily understand I had no alternative. It was raining. She was over there, crouched despairingly beneath the awning of that shop. She wanted to be elsewhere, but the moisture lay in wait to damage her hat. What could I do? What could any man worthy of the name do but go down to the cloakroom and pinch the best umbrella in sight and take it to her? Yours was easily the best. There was absolutely no comparison. I gave it to her, and she has gone off with it, happy once more. This explanation,” said Psmith, “will, I am sure, sensibly diminish your natural chagrin. You have lost your umbrella, Comrade Walderwick, but in what a cause! In what a cause, Comrade Walderwick! You are now entitled to rank with Sir Philip Sidney and Sir Walter Raleigh. The latter is perhaps the closer historical parallel. He spread his cloak to keep a queen from wetting her feet. You﻿—by proxy﻿—yielded up your umbrella to save a girl’s hat. Posterity will be proud of you, Comrade Walderwick. I shall be vastly surprised if you do not go down in legend and song. Children in ages to come will cluster about their grandfather’s knees, saying, ‘Tell us how the great Walderwick lost his umbrella, grandpapa!’ And he will tell them, and they will rise from the recital better, deeper, broader children.﻿ ﻿… But now, as I see that the driver has started his meter, I fear I must conclude this little chat﻿—which I, for one, have heartily enjoyed. Drive on,” he said, leaning out of the window. “I want to go to Ada Clarkson’s International Employment Bureau in Shaftesbury Avenue.”
 
 ===Chinese===
-“勇敢些，沃尔德威克同志！”他说。“要像个男子汉那样面对这件事！我很抱歉，自己竟成了令您痛失一把上好雨伞的因由，但您不难理解，我当时别无选择。天正下着雨。她就在街对面，绝望地蜷缩在那家商店的雨棚底下。她想到别处去，可潮气正埋伏在旁，专等毁坏她的帽子。我能怎么办呢？凡配得上‘男子汉’这个名号的人，除了下到衣帽间，把眼前最好的一把伞顺手牵走，再给她送去之外，还能怎么办呢？您那把无疑是最好的，完全无从比较。我把它给了她，她带着它走了，重新快活起来。这番解释，”皮史密斯说，“我相信定能切实纾解您自然而生的懊恼。您失去了您的伞，沃尔德威克同志，可这是为了何等的事业！何等的事业啊，沃尔德威克同志！您如今已有资格与菲利普·西德尼爵士和沃尔特·雷利爵士并肩而立了。后一位或许是更贴切的历史对照：他铺开斗篷，免得一位王后打湿了双脚；您——经由他人代劳——献出了雨伞，保全了一位姑娘的帽子。后世将以您为荣，沃尔德威克同志。您若不能载入传说与歌谣，我将大为诧异。来日方长的岁月里，孩子们会围坐在祖父的膝边，说：‘给我们讲讲伟大的沃尔德威克是怎么丢了伞的吧，爷爷！’他会讲给他们听，而他们听完这段讲述起身时，已然是更好、更深沉、更宽广的孩子了。……不过现在，鉴于我看见司机已经打开了计价器，恐怕我必须结束这场小小的谈话了——就我个人而言，这场谈话实在是令人由衷畅快。开车吧。”他探出车窗说。“我要去沙夫茨伯里大道，艾达·克拉克森（Ada Clarkson）国际职业介绍所。”
+「勇敢些，沃尔德威克同志！」他说。「要像个男子汉那样面对这件事！我很抱歉，自己竟成了令您痛失一把上好雨伞的因由，但您不难理解，我当时别无选择。天正下着雨。她就在街对面，绝望地蜷缩在那家商店的雨棚底下。她想到别处去，可潮气正埋伏在旁，专等毁坏她的帽子。我能怎么办呢？凡配得上『男子汉』这个名号的人，除了下到衣帽间，把眼前最好的一把伞顺手牵走，再给她送去之外，还能怎么办呢？您那把无疑是最好的，完全无从比较。我把它给了她，她带着它走了，重新快活起来。这番解释，」皮史密斯说，「我相信定能切实纾解您自然而生的懊恼。您失去了您的伞，沃尔德威克同志，可这是为了何等的事业！何等的事业啊，沃尔德威克同志！您如今已有资格与菲利普·西德尼爵士和沃尔特·雷利爵士并肩而立了。后一位或许是更贴切的历史对照：他铺开斗篷，免得一位王后打湿了双脚；您——经由他人代劳——献出了雨伞，保全了一位姑娘的帽子。后世将以您为荣，沃尔德威克同志。您若不能载入传说与歌谣，我将大为诧异。来日方长的岁月里，孩子们会围坐在祖父的膝边，说：『给我们讲讲伟大的沃尔德威克是怎么丢了伞的吧，爷爷！』他会讲给他们听，而他们听完这段讲述起身时，已然是更好、更深沉、更宽广的孩子了。……不过现在，鉴于我看见司机已经打开了计价器，恐怕我必须结束这场小小的谈话了——就我个人而言，这场谈话实在是令人由衷畅快。开车吧。」他探出车窗说。「我要去沙夫茨伯里大道，艾达·克拉克森（Ada Clarkson）国际职业介绍所。」
 
 ===Original===
 The cab moved off. The Hon. Hugo Walderwick, after one passionate glance in its wake, realised that he was getting wet and went back into the club.
@@ -3372,19 +3372,21 @@ The cab moved off. The Hon. Hugo Walderwick, after one passionate glance in its
 Arriving at the address named, Psmith paid his cab and, having mounted the stairs, delicately knuckled the ground-glass window of Enquiries.
 
 ===Chinese===
+---
+
 到了所说的地址，皮史密斯付了车钱，上楼之后，用指节轻轻叩了叩问询处的磨砂玻璃窗。
 
 ===Original===
 “My dear Miss Clarkson,” he began in an affable voice, the instant the window had shot up, “if you can spare me a few moments of your valuable time﻿ ﻿…”
 
 ===Chinese===
-“亲爱的克拉克森小姐，”窗子弹起的一瞬间，他便用和蔼可亲的声音开了腔，“您若能从宝贵的时间里赏我几分钟……”
+「亲爱的克拉克森小姐，」窗子弹起的一瞬间，他便用和蔼可亲的声音开了腔，「您若能从宝贵的时间里赏我几分钟……」
 
 ===Original===
 “Miss Clarkson’s engaged.”
 
 ===Chinese===
-“克拉克森小姐正忙着呢。”
+「克拉克森小姐正忙着呢。」
 
 ===Original===
 Psmith scrutinised her gravely through his monocle.
@@ -3396,7 +3398,7 @@ Psmith scrutinised her gravely through his monocle.
 “Aren’t *you* Miss Clarkson?”
 
 ===Chinese===
-“难道*您*不是克拉克森小姐？”
+「难道*您*不是克拉克森小姐？」
 
 ===Original===
 Enquiries said she was not.
@@ -3408,18 +3410,17 @@ Enquiries said she was not.
 “Then,” said Psmith, “there has been a misunderstanding, for which,” he added cordially, “I am to blame. Perhaps I could see her anon? You will find me in the waiting-room when required.”
 
 ===Chinese===
-“那么，”皮史密斯说，“这里头有了一场误会，而这场误会，”他诚恳地补充道，“咎在于我。或许我稍后能见她一面？需要时，您可在等候室寻到我。”
+「那么，」皮史密斯说，「这里头有了一场误会，而这场误会，」他诚恳地补充道，「咎在于我。或许我稍后能见她一面？需要时，您可在等候室寻到我。」
 
 ===Original===
 He went into the waiting-room, and, having picked up a magazine from the table, settled down to read a story in *The Girl’s Pet*﻿—the January number of the year 1919, for Employment Agencies, like dentists, prefer their literature of a matured vintage. He was absorbed in this when Eve came out of the private office.
 
 ===Chinese===
-他走进等候室，从桌上拿起一本杂志，安顿下来读《少女的宠儿》（The Girl’s Pet）上的一篇小说——那是 1919 年的 1 月号，因为职业介绍所跟牙医一样，都偏爱陈年佳酿般的读物。伊芙从里面的私人办公室走出来时，他正读得入神。
+他走进等候室，从桌上拿起一本杂志，安顿下来读《少女的宠儿》（The Girl』s Pet）上的一篇小说——那是 1919 年的 1 月号，因为职业介绍所跟牙医一样，都偏爱陈年佳酿般的读物。伊芙从里面的私人办公室走出来时，他正读得入神。
 
 ## V Psmith Applies for Employment / 皮史密斯求职
 
 ===Original===
-
 Psmith rose courteously as she entered.
 
 “My dear Miss Clarkson,” he said, “if you can spare me a moment of your valuable time﻿ ﻿…”
@@ -3429,17 +3430,15 @@ Psmith rose courteously as she entered.
 “A singular coincidence,” agreed Psmith.
 
 ===Chinese===
-
 她进门时，皮史密斯（Psmith）彬彬有礼地欠身而起。
 
-“亲爱的克拉克森小姐（Miss Clarkson），”他说，“倘蒙拨冗，惠赐片刻……”
+「亲爱的克拉克森小姐（Miss Clarkson），」他说，「倘蒙拨冗，惠赐片刻……」
 
-“天哪！”伊芙（Eve）说，“这也太巧了！”
+「天哪！」伊芙（Eve）说，「这也太巧了！」
 
-“绝非寻常的巧合。”皮史密斯深表赞同。
+「绝非寻常的巧合。」皮史密斯深表赞同。
 
 ===Original===
-
 “You never gave me time to thank you for the umbrella,” said Eve reproachfully. “You must have thought me awfully rude. But you took my breath away.”
 
 “My dear Miss Clarkson, please do not﻿ ﻿…”
@@ -3449,17 +3448,15 @@ Psmith rose courteously as she entered.
 “Aren’t *you* Miss Clarkson either?”
 
 ===Chinese===
+「为了那把伞，你一直没给我道谢的机会，」伊芙微嗔道，「你准以为我失礼透了吧。可你那一下真把我惊得说不出话来。」
 
-“为了那把伞，你一直没给我道谢的机会，”伊芙微嗔道，“你准以为我失礼透了吧。可你那一下真把我惊得说不出话来。”
+「亲爱的克拉克森小姐，请千万别……」
 
-“亲爱的克拉克森小姐，请千万别……”
+「你怎么一口一个这个称呼？」
 
-“你怎么一口一个这个称呼？”
-
-“怎么，*你*也不是克拉克森小姐？”
+「怎么，*你*也不是克拉克森小姐？」
 
 ===Original===
-
 “Of course I’m not.”
 
 “Then,” said Psmith, “I must start my quest all over again. These constant checks are trying to an ardent spirit. Perhaps you are a young bride come to engage her first cook?”
@@ -3471,19 +3468,17 @@ Psmith rose courteously as she entered.
 Eve found his relieved thankfulness a little embarrassing. In the momentary pause which followed his remark, Enquiries entered alertly.
 
 ===Chinese===
+「我当然不是。」
 
-“我当然不是。”
+「那么，」皮史密斯说，「在下只得从头再访。这般接二连三的顿挫，最是磨折一颗热切的心。莫非您是位新嫁娘，来为府上延聘第一任厨娘？」
 
-“那么，”皮史密斯说，“在下只得从头再访。这般接二连三的顿挫，最是磨折一颗热切的心。莫非您是位新嫁娘，来为府上延聘第一任厨娘？”
+「不是。我还没结婚。」
 
-“不是。我还没结婚。”
-
-“太好了！”
+「太好了！」
 
 他那副如释重负、感恩戴德的模样，让伊芙颇觉窘迫。他的话音落下，片刻冷场之间，问询处的姑娘脚步轻快地走了进来。
 
 ===Original===
-
 “Miss Clarkson will see you now, sir.”
 
 “Leave us,” said Psmith with a wave of his hand. “We would be alone.”
@@ -3493,17 +3488,15 @@ Enquiries stared; then, awed by his manner and general appearance of magnificenc
 “I suppose really,” said Eve, toying with the umbrella, “I ought to give this back to you.” She glanced at the dripping window. “But it *is* raining rather hard, isn’t it?”
 
 ===Chinese===
+「克拉克森小姐现在可以见您了，先生。」
 
-“克拉克森小姐现在可以见您了，先生。”
-
-“你且退下，”皮史密斯一挥手，“我们要单独叙话。”
+「你且退下，」皮史密斯一挥手，「我们要单独叙话。」
 
 问询处的姑娘直愣愣地望着他；随即被他那气度与通身的华贵震住，退了出去。
 
-“说实在的，”伊芙手里摆弄着那把伞，“我本该把它还你才对。”她朝雨水直淌的窗户瞥了一眼。“不过这雨*确实*下得不小，你说呢？”
+「说实在的，」伊芙手里摆弄着那把伞，「我本该把它还你才对。」她朝雨水直淌的窗户瞥了一眼。「不过这雨*确实*下得不小，你说呢？」
 
 ===Original===
-
 “Like the dickens,” assented Psmith.
 
 “Then would you mind very much if I kept it till this evening?”
@@ -3515,19 +3508,17 @@ Enquiries stared; then, awed by his manner and general appearance of magnificenc
 Psmith waved his hand deprecatingly.
 
 ===Chinese===
+「下得可凶啦。」皮史密斯深然其说。
 
-“下得可凶啦。”皮史密斯深然其说。
+「那么，借我撑到今晚，你不至于太介意吧？」
 
-“那么，借我撑到今晚，你不至于太介意吧？”
+「请便。」
 
-“请便。”
-
-“真是多谢了。请把姓名住址告诉我，今晚我就把伞给你送回来。”
+「真是多谢了。请把姓名住址告诉我，今晚我就把伞给你送回来。」
 
 皮史密斯连连摆手，谦逊不受。
 
 ===Original===
-
 “No, no. If it is of any use to you, I hope that you will look on it as a present.”
 
 “A present!”
@@ -3539,19 +3530,17 @@ Psmith waved his hand deprecatingly.
 “If you insist, you may send it to the Hon. Hugo Walderwick, Drones Club, Dover Street. But it really isn’t necessary.”
 
 ===Chinese===
+「不，不。这伞于您既有一用，就请您把它当作一件赠礼吧。」
 
-“不，不。这伞于您既有一用，就请您把它当作一件赠礼吧。”
+「赠礼！」
 
-“赠礼！”
+「礼物，」皮史密斯解释道。
 
-“礼物，”皮史密斯解释道。
+「可我实在不能到处收人家贵重的雨伞。该寄到哪儿去？」
 
-“可我实在不能到处收人家贵重的雨伞。该寄到哪儿去？”
-
-“您若执意要还，就寄给多佛街蜂子俱乐部（Drones Club）的雨果·沃尔德威克少爷（the Hon. Hugo Walderwick）吧。不过实在不必。”
+「您若执意要还，就寄给多佛街蜂子俱乐部（Drones Club）的雨果·沃尔德威克少爷（the Hon. Hugo Walderwick）吧。不过实在不必。」
 
 ===Original===
-
 “I won’t forget. And thank you very much, Mr. Walderwick.”
 
 “Why do you call me that?”
@@ -3563,19 +3552,17 @@ Psmith waved his hand deprecatingly.
 Eve’s eyes opened wide.
 
 ===Chinese===
+「我忘不了的。多谢您啦，沃尔德威克先生。」
 
-“我忘不了的。多谢您啦，沃尔德威克先生。”
+「您缘何这般称呼我？」
 
-“您缘何这般称呼我？”
+「咦，您方才不是说……」
 
-“咦，您方才不是说……”
-
-“啊，我明白了。一点小小的概念混淆。不，在下并非沃尔德威克先生。而且说句咱们之间的私房话，叫我做他，我还千般不情愿。他那副智力，顶够上 C3 等（陆军体格分级里最末一档的成色）。沃尔德威克同志不过是这把伞的原主罢了。”
+「啊，我明白了。一点小小的概念混淆。不，在下并非沃尔德威克先生。而且说句咱们之间的私房话，叫我做他，我还千般不情愿。他那副智力，顶够上 C3 等（陆军体格分级里最末一档的成色）。沃尔德威克同志不过是这把伞的原主罢了。」
 
 伊芙的眼睛瞪圆了。
 
 ===Original===
-
 “Do you mean to say you gave me somebody else’s umbrella?”
 
 “I had unfortunately omitted to bring my own out with me this morning.”
@@ -3585,17 +3572,15 @@ Eve’s eyes opened wide.
 “Merely practical Socialism. Other people are content to talk about the Redistribution of Property. I go out and do it.”
 
 ===Chinese===
+「你是说，你把别人的伞给了我？」
 
-“你是说，你把别人的伞给了我？”
+「不巧得很，今晨出门时，在下把自己那把遗忘在了寓所。」
 
-“不巧得很，今晨出门时，在下把自己那把遗忘在了寓所。”
+「这种事我还闻所未闻！」
 
-“这种事我还闻所未闻！”
-
-“区区实践派的社会主义而已。旁人满足于空谈‘财产重新分配’，在下却出门躬行。”
+「区区实践派的社会主义而已。旁人满足于空谈『财产重新分配』，在下却出门躬行。」
 
 ===Original===
-
 “But won’t he be awfully angry when he finds out it has gone?”
 
 “He *has* found out. And it was pretty to see his delight. I explained the circumstances, and he was charmed to have been of service to you.”
@@ -3603,15 +3588,13 @@ Eve’s eyes opened wide.
 The door opened again, and this time it was Miss Clarkson in person who entered. She had found Enquiries’ statement over the speaking-tube rambling and unsatisfactory, and had come to investigate for herself the reason why the machinery of the office was being held up.
 
 ===Chinese===
+「可等他发觉伞没了，岂不是要暴跳如雷？」
 
-“可等他发觉伞没了，岂不是要暴跳如雷？”
-
-“他*已经*发觉了。他那欣喜之态，煞是可观。我将来龙去脉一说，能为姑娘效力，他表示喜不自胜。”
+「他*已经*发觉了。他那欣喜之态，煞是可观。我将来龙去脉一说，能为姑娘效力，他表示喜不自胜。」
 
 门再度打开，这回进来的是克拉克森小姐本人。问询处姑娘通过传话筒所作的那番汇报，在她听来语焉不详、难惬人意，她便亲自前来查究，所中这台公务机器究竟因何搁浅。
 
 ===Original===
-
 “Oh, I must go,” said Eve, as she saw her. “I’m interrupting your business.”
 
 “I’m so glad you’re still here, dear,” said Miss Clarkson. “I have just been looking over my files, and I see that there *is* one vacancy. For a nurse,” said Miss Clarkson with a touch of the apologetic in her voice.
@@ -3621,17 +3604,15 @@ The door opened again, and this time it was Miss Clarkson in person who entered.
 She smiled affectionately upon the proprietress, bestowed another smile upon Psmith as he opened the door for her, and went out. Psmith turned away from the door with a thoughtful look upon his face.
 
 ===Chinese===
+「哎呀，我得走了。」伊芙一见她便说，「我搅扰你们办公了。」
 
-“哎呀，我得走了。”伊芙一见她便说，“我搅扰你们办公了。”
+「你还在这里，我真高兴，亲爱的，」克拉克森小姐说，「我方才查阅了档案，确实有一处空缺。护士一职。」克拉克森小姐补了一句，语气里带着一丝歉意。
 
-“你还在这里，我真高兴，亲爱的，”克拉克森小姐说，“我方才查阅了档案，确实有一处空缺。护士一职。”克拉克森小姐补了一句，语气里带着一丝歉意。
-
-“哦，不必了，没关系，”伊芙说，“我其实什么都不缺。不过多谢你这般费心。”
+「哦，不必了，没关系，」伊芙说，「我其实什么都不缺。不过多谢你这般费心。」
 
 她朝女所长亲亲热热地一笑；皮史密斯为她开门时，又赏了他一笑，这才出门去。皮史密斯从门边转过身来，脸上若有所思。
 
 ===Original===
-
 “Is that young lady a nurse?” he asked.
 
 “Do you want a nurse?” inquired Miss Clarkson, at once the woman of business.
@@ -3641,17 +3622,15 @@ She smiled affectionately upon the proprietress, bestowed another smile upon Psm
 “She is a delightful girl,” said Miss Clarkson with enthusiasm. “There is no one in whom I would feel more confidence in recommending to a position. She is a Miss Halliday, the daughter of a very clever but erratic writer, who died some years ago. I can speak with particular knowledge of Miss Halliday, for I was for many years an assistant mistress at Wayland House, where she was at school. She is a charming, warmhearted, impulsive girl.﻿ ﻿… But you will hardly want to hear all this.”
 
 ===Chinese===
+「那位小姐是位护士？」他问道。
 
-“那位小姐是位护士？”他问道。
+「您想聘护士？」克拉克森小姐诘问，霎时又成了干练的女掌柜。
 
-“您想聘护士？”克拉克森小姐诘问，霎时又成了干练的女掌柜。
+「在下想聘的，正是那位护士。」皮史密斯言之凿凿。
 
-“在下想聘的，正是那位护士。”皮史密斯言之凿凿。
-
-“她是个惹人喜爱的姑娘，”克拉克森小姐满腔热忱地说，“若荐人上任，再没有人比我更放心。她姓哈利迪（Halliday），父亲是位才华横溢却行止无定的作家，数年前已经过世。谈到哈利迪小姐，我尤其知根知底，因为我曾在韦兰德女子学校（Wayland House）当了多年助理教师，她就是在那儿念的书。她是个迷人的姑娘，热心肠，直性子，一点就着。……不过这些您大概懒得听吧。”
+「她是个惹人喜爱的姑娘，」克拉克森小姐满腔热忱地说，「若荐人上任，再没有人比我更放心。她姓哈利迪（Halliday），父亲是位才华横溢却行止无定的作家，数年前已经过世。谈到哈利迪小姐，我尤其知根知底，因为我曾在韦兰德女子学校（Wayland House）当了多年助理教师，她就是在那儿念的书。她是个迷人的姑娘，热心肠，直性子，一点就着。……不过这些您大概懒得听吧。」
 
 ===Original===
-
 “On the contrary,” said Psmith, “I could listen for hours. You have stumbled upon my favourite subject.”
 
 Miss Clarkson eyed him a little doubtfully, and decided that it would be best to reintroduce the business theme.
@@ -3659,15 +3638,13 @@ Miss Clarkson eyed him a little doubtfully, and decided that it would be best to
 “Perhaps, when you say you are looking for a nurse, you mean you need a hospital nurse?”
 
 ===Chinese===
-
-“恰恰相反，”皮史密斯说，“听上几个钟头也不倦。您恰好误打误撞，撞进了在下最心爱的话题。”
+「恰恰相反，」皮史密斯说，「听上几个钟头也不倦。您恰好误打误撞，撞进了在下最心爱的话题。」
 
 克拉克森小姐略带疑虑地端详他，决定还是把话题重新引回生意主题为妙。
 
-“或许，您说想找护士，指的是需要一位医院看护？”
+「或许，您说想找护士，指的是需要一位医院看护？」
 
 ===Original===
-
 “My friends have sometimes suggested it.”
 
 “Miss Halliday’s greatest experience has, of course, been as a governess.”
@@ -3677,17 +3654,15 @@ Miss Clarkson eyed him a little doubtfully, and decided that it would be best to
 Miss Clarkson began to be conscious of a sensation of being out of her depth.
 
 ===Chinese===
+「敝友之中，倒也不时有人作此建议。」
 
-“敝友之中，倒也不时有人作此建议。”
+「哈利迪小姐资历最深的，自然当数家庭教师一职。」
 
-“哈利迪小姐资历最深的，自然当数家庭教师一职。”
-
-“家庭教师亦无不可。”皮史密斯欣然首肯。
+「家庭教师亦无不可。」皮史密斯欣然首肯。
 
 克拉克森小姐渐渐体味到一种力不能及的惶惑之感。
 
 ===Original===
-
 “How old are your children, sir?” she asked.
 
 “I fear,” said Psmith, “you are peeping into Volume Two. This romance has only just started.”
@@ -3697,17 +3672,15 @@ Miss Clarkson began to be conscious of a sensation of being out of her depth.
 Psmith flicked a speck of fluff from his coat-sleeve.
 
 ===Chinese===
+「您的孩子们年方几何，先生？」她问。
 
-“您的孩子们年方几何，先生？”她问。
+「恕我直言，」皮史密斯说，「您这是窥见第二卷了。这部罗曼史方才启幕。」
 
-“恕我直言，”皮史密斯说，“您这是窥见第二卷了。这部罗曼史方才启幕。”
-
-“恐怕，”克拉克森小姐说——此刻她已是彻底如坠云雾——“我不甚明了。您要找的究竟是什么？”
+「恐怕，」克拉克森小姐说——此刻她已是彻底如坠云雾——「我不甚明了。您要找的究竟是什么？」
 
 皮史密斯从衣袖上弹去一星绒絮。
 
 ===Original===
-
 “A job,” he said.
 
 “A job!” echoed Miss Clarkson, her voice breaking in an amazed squeak.
@@ -3717,17 +3690,15 @@ Psmith raised his eyebrows.
 “You seem surprised. Isn’t this a job emporium?”
 
 ===Chinese===
+「差事。」他说。
 
-“差事。”他说。
-
-“差事！”克拉克森小姐应声复述，惊得嗓音劈作一声尖哨。
+「差事！」克拉克森小姐应声复述，惊得嗓音劈作一声尖哨。
 
 皮史密斯扬起双眉。
 
-“您似乎颇为诧异。此地莫非不是一座差事大卖场？”
+「您似乎颇为诧异。此地莫非不是一座差事大卖场？」
 
 ===Original===
-
 “This *is* an Employment Bureau,” admitted Miss Clarkson.
 
 “I knew it, I knew it,” said Psmith. “Something seemed to tell me. Possibly it was the legend ‘Employment Bureau’ over the door. And those framed testimonials would convince the most sceptical. Yes, Miss Clarkson, I want a job, and I feel somehow that you are the woman to find it for me. I have inserted an advertisement in the papers, expressing my readiness to undertake any form of employment, but I have since begun to wonder if after all this will lead to wealth and fame. At any rate, it is wise to attack the great world from another angle as well, so I come to you.”
@@ -3735,15 +3706,13 @@ Psmith raised his eyebrows.
 “But you must excuse me if I remark that this application of yours strikes me as most extraordinary.”
 
 ===Chinese===
+「这里*确实*是一家职业介绍所，」克拉克森小姐承认道。
 
-“这里*确实*是一家职业介绍所，”克拉克森小姐承认道。
+「我就知道，我就知道，」皮史密斯说，「冥冥之中似有神启。或许正是门楣上那块『职业介绍所』的招牌起了作用。再者，那几份镶了框的荐书，最能令疑心最重的人心悦诚服。正是，克拉克森小姐，我要找一份差事，而且不知怎的，我总觉得替我觅得此差的人选，舍您其谁。我已在报端刊出广告，申明本人甘愿承担任何形式的职业；只是此后我又渐生疑虑，不知此路终究能否通向财富与声名。无论如何，再从另一个角度向大千世界发动攻势，总归是明智之举，故而在下这就登门造访。」
 
-“我就知道，我就知道，”皮史密斯说，“冥冥之中似有神启。或许正是门楣上那块‘职业介绍所’的招牌起了作用。再者，那几份镶了框的荐书，最能令疑心最重的人心悦诚服。正是，克拉克森小姐，我要找一份差事，而且不知怎的，我总觉得替我觅得此差的人选，舍您其谁。我已在报端刊出广告，申明本人甘愿承担任何形式的职业；只是此后我又渐生疑虑，不知此路终究能否通向财富与声名。无论如何，再从另一个角度向大千世界发动攻势，总归是明智之举，故而在下这就登门造访。”
-
-“不过恕我直言，您这番求职之举，依我看实属异乎寻常。”
+「不过恕我直言，您这番求职之举，依我看实属异乎寻常。」
 
 ===Original===
-
 “Why? I am young, active, and extremely broke.”
 
 “But your﻿—er﻿—your clothes﻿ ﻿…”
@@ -3751,27 +3720,23 @@ Psmith raised his eyebrows.
 Psmith squinted, not without complacency, down a faultlessly fitting waistcoat, and flicked another speck of dust off his sleeve.
 
 ===Chinese===
+「何以见得？在下年轻，干练，而且穷得叮当响。」
 
-“何以见得？在下年轻，干练，而且穷得叮当响。”
-
-“可是您那——呃——您这一身衣裳……”
+「可是您那——呃——您这一身衣裳……」
 
 皮史密斯眯起眼睛，不无自得地俯视那件剪裁得无可挑剔的马甲，又从袖上弹去一粒微尘。
 
 ===Original===
-
 “You consider me well dressed?” he said. “You find me natty? Well, well, perhaps you are right, perhaps you are right. But consider, Miss Clarkson. If one expects to find employment in these days of strenuous competition, one must be neatly and decently clad. Employers look askance at a baggy trouser-leg. A zippy waistcoat is more to them than an honest heart. This beautiful crease was obtained with the aid of the mattress upon which I tossed feverishly last night in my attic room.”
 
 “I can’t take you seriously.”
 
 ===Chinese===
+「您认为我衣着考究？」他说，「您觉得我入时？好好，或许您说得对，或许您说得对。可是您想想，克拉克森小姐，如今时世，竞争惨烈，要想谋得职业，就必须穿得齐整体面。雇主们见了宽松发胖的裤腿便侧目而视；一件神气的马甲，在他们眼里比一颗诚实的心更为紧要。这条漂亮的裤线，得来全靠那张床垫——昨夜在阁楼斗室里，我就在它上面辗转反侧、心潮澎湃，裤线便这般压了出来。」
 
-“您认为我衣着考究？”他说，“您觉得我入时？好好，或许您说得对，或许您说得对。可是您想想，克拉克森小姐，如今时世，竞争惨烈，要想谋得职业，就必须穿得齐整体面。雇主们见了宽松发胖的裤腿便侧目而视；一件神气的马甲，在他们眼里比一颗诚实的心更为紧要。这条漂亮的裤线，得来全靠那张床垫——昨夜在阁楼斗室里，我就在它上面辗转反侧、心潮澎湃，裤线便这般压了出来。”
-
-“我没法把您的话当真。”
+「我没法把您的话当真。」
 
 ===Original===
-
 “Oh, don’t say that, please.”
 
 “You really want me to find you work?”
@@ -3781,17 +3746,15 @@ Psmith squinted, not without complacency, down a faultlessly fitting waistcoat, 
 Miss Clarkson produced a notebook.
 
 ===Chinese===
+「哎，请千万别这么说。」
 
-“哎，请千万别这么说。”
+「您当真要我替您寻份差事？」
 
-“您当真要我替您寻份差事？”
-
-“我更属意‘职业’一词。”
+「我更属意『职业』一词。」
 
 克拉克森小姐取出一册记事簿。
 
 ===Original===
-
 “If you are really not making this application just as a joke﻿ ﻿…”
 
 “I assure you, no. My entire capital consists, in specie, of about ten pounds.”
@@ -3801,17 +3764,15 @@ Miss Clarkson produced a notebook.
 “Ah! Things are beginning to move. The name is Psmith. P-smith. The *p* is silent.”
 
 ===Chinese===
+「倘若您此番求职，当真并非戏言……」
 
-“倘若您此番求职，当真并非戏言……”
+「我向您保证，绝非戏言。本人全部资产，以现款计，约莫十英镑。」
 
-“我向您保证，绝非戏言。本人全部资产，以现款计，约莫十英镑。”
+「那么，或许您愿以尊姓大名见告。」
 
-“那么，或许您愿以尊姓大名见告。”
-
-“啊！事机开始运转了。敝姓皮史密斯。P-smith。打头的 *p* 不发音。”
+「啊！事机开始运转了。敝姓皮史密斯。P-smith。打头的 *p* 不发音。」
 
 ===Original===
-
 “Psmith?”
 
 “Psmith.”
@@ -3821,29 +3782,25 @@ Miss Clarkson brooded over this for a moment in almost pained silence, then reco
 “I think,” she said, “you had better give me a few particulars about yourself.”
 
 ===Chinese===
+「皮史密斯？」
 
-“皮史密斯？”
-
-“皮史密斯。”
+「皮史密斯。」
 
 克拉克森小姐默然玩味了片刻，神情近乎痛苦，随后重新攥牢了正自指间滑脱的公务缰绳。
 
-“我想，”她说，“您最好还是向我略述几项有关您本人的详情。”
+「我想，」她说，「您最好还是向我略述几项有关您本人的详情。」
 
 ===Original===
-
 “There is nothing I should like better,” responded Psmith warmly. “I am always ready﻿—I may say eager﻿—to tell people the story of my life, but in this rushing age I get little encouragement. Let us start at the beginning. My infancy. When I was but a babe, my eldest sister was bribed with sixpence an hour by my nurse to keep an eye on me and see that I did not raise Cain. At the end of the first day she struck for a shilling, and got it. We now pass to my boyhood. At an early age I was sent to Eton, everybody predicting a bright career for me. Those were happy days, Miss Clarkson. A merry, laughing lad with curly hair and a sunny smile, it is not too much to say that I was the pet of the place. The old cloisters.﻿ ﻿… But I am boring you. I can see it in your eye.”
 
 “No, no,” protested Miss Clarkson. “But what I meant was﻿ ﻿… I thought you might have had some experience in some particular line of﻿ ﻿… In fact, what sort of work﻿ ﻿… ?”
 
 ===Chinese===
+「正中下怀，求之不得，」皮史密斯热忱应道，「向世人讲述生平事迹，我一向奉陪——不妨说求知若渴——只恨这仓促匆忙的世代，少有人肯加以鼓励。那就从头说起。先叙襁褓。当年我尚在乳臭，乳母以每小时六便士的报酬贿赂我大姐，请她看住我，勿使大闹天宫。头一天日终，她便罢工加价，非一先令不可，而且得偿所愿。次叙少年。年方幼冲，我便被送入伊顿公学，人人皆预言我前程似锦。那是何等快活的日子啊，克拉克森小姐。一个笑声朗朗的孩童，鬈发满头，笑靥如晴日，说我是彼处之宠儿，亦不为过。古老的回廊。……可是我把您讲烦了。您眼里写得明明白白。」
 
-“正中下怀，求之不得，”皮史密斯热忱应道，“向世人讲述生平事迹，我一向奉陪——不妨说求知若渴——只恨这仓促匆忙的世代，少有人肯加以鼓励。那就从头说起。先叙襁褓。当年我尚在乳臭，乳母以每小时六便士的报酬贿赂我大姐，请她看住我，勿使大闹天宫。头一天日终，她便罢工加价，非一先令不可，而且得偿所愿。次叙少年。年方幼冲，我便被送入伊顿公学，人人皆预言我前程似锦。那是何等快活的日子啊，克拉克森小姐。一个笑声朗朗的孩童，鬈发满头，笑靥如晴日，说我是彼处之宠儿，亦不为过。古老的回廊。……可是我把您讲烦了。您眼里写得明明白白。”
-
-“不烦，不烦，”克拉克森小姐连忙辩白，“可我的意思是……我以为您或许在某个特定行当里有过些经验……说实在的，您想找的是哪一类工作……？”
+「不烦，不烦，」克拉克森小姐连忙辩白，「可我的意思是……我以为您或许在某个特定行当里有过些经验……说实在的，您想找的是哪一类工作……？」
 
 ===Original===
-
 “Employment.”
 
 “What sort of employment do you require?”
@@ -3853,17 +3810,15 @@ Miss Clarkson brooded over this for a moment in almost pained silence, then reco
 “Fish!” quavered Miss Clarkson, slipping again. “Why fish?”
 
 ===Chinese===
+「职业。」
 
-“职业。”
+「您需要的是哪一类职业？」
 
-“您需要的是哪一类职业？”
+「概括地说，」皮史密斯道，「凡薪俸尚称合理、且与鱼绝无瓜葛的职位，一体欢迎。」
 
-“概括地说，”皮史密斯道，“凡薪俸尚称合理、且与鱼绝无瓜葛的职位，一体欢迎。”
-
-“鱼！”克拉克森小姐颤声道，又一次晕了头。“为何是鱼？”
+「鱼！」克拉克森小姐颤声道，又一次晕了头。「为何是鱼？」
 
 ===Original===
-
 “Because, Miss Clarkson, the fish trade was until this morning my walk in life, and my soul has sickened of it.”
 
 “You are in the *fish* trade?” squeaked Miss Clarkson, with an amazed glance at the knife-like crease in his trousers.
@@ -3873,41 +3828,35 @@ Miss Clarkson brooded over this for a moment in almost pained silence, then reco
 “No?” said Miss Clarkson.
 
 ===Chinese===
+「因为，克拉克森小姐，鱼行买卖直到今晨还是本人的安身立命之业，而我的灵魂早已对它深恶痛绝。」
 
-“因为，克拉克森小姐，鱼行买卖直到今晨还是本人的安身立命之业，而我的灵魂早已对它深恶痛绝。”
+「您是做*鱼*行生意的？」克拉克森小姐失声叫道，一面惊愕地瞥了瞥他裤腿上刀锋似的挺括裤线。
 
-“您是做*鱼*行生意的？”克拉克森小姐失声叫道，一面惊愕地瞥了瞥他裤腿上刀锋似的挺括裤线。
+「这并非我的工作服，」皮史密斯说，一面追随她的目光，并参透了其中意味。「是这样的：敝家族这一支突遭财务剧变，于是直到今晨，我都在听凭一位叔父呼来喝去。不巧此公恰是一位鲭鱼大王（Mackerel Monarch），抑或沙丁鱼苏丹（Sardine Sultan），总之便是那类称霸鱼市的商业帝王。他坚持要我入行学生意，自底层拾级而上，无疑指望我亦步亦趋，终有一日攀上银鱼大法师（Whitebait Wizard）的尊位。呜呼！他过于乐观了。天不遂人愿。」皮史密斯庄重地说，隔着单片眼镜，将一副猫头鹰式的凝视定在克拉克森小姐脸上。
 
-“这并非我的工作服，”皮史密斯说，一面追随她的目光，并参透了其中意味。“是这样的：敝家族这一支突遭财务剧变，于是直到今晨，我都在听凭一位叔父呼来喝去。不巧此公恰是一位鲭鱼大王（Mackerel Monarch），抑或沙丁鱼苏丹（Sardine Sultan），总之便是那类称霸鱼市的商业帝王。他坚持要我入行学生意，自底层拾级而上，无疑指望我亦步亦趋，终有一日攀上银鱼大法师（Whitebait Wizard）的尊位。呜呼！他过于乐观了。天不遂人愿。”皮史密斯庄重地说，隔着单片眼镜，将一副猫头鹰式的凝视定在克拉克森小姐脸上。
-
-“没有吗？”克拉克森小姐说。
+「没有吗？」克拉克森小姐说。
 
 ===Original===
-
 “No. Last night I was obliged to inform him that the fish business was all right, but it wouldn’t do, and that I proposed to sever my connection with the firm for ever. I may say at once that there ensued something in the nature of a family earthquake. Hard words,” sighed Psmith. “Black looks. Unseemly wrangle. And the upshot of it all was that my uncle washed his hands of me and drove me forth into the great world. Hence my anxiety to find employment. My uncle has definitely withdrawn his countenance from me, Miss Clarkson.”
 
 “Dear, dear!” murmured the proprietress sympathetically.
 
 ===Chinese===
+「没有。昨夜我不得不向他进言：鱼行生意固然无可指摘，但于我并不相宜，并表明本人有意与商号永绝干系。可以直说，随之而来的是一场不啻家族地震的事变。恶言，」皮史密斯喟叹道，「冷面。有失体统的口角。而这一切的结局是，叔父对我撒手不管，将我逐入茫茫大千世界。故而本人急欲谋求职业。叔父已断然收回了对我的眷顾，克拉克森小姐。」
 
-“没有。昨夜我不得不向他进言：鱼行生意固然无可指摘，但于我并不相宜，并表明本人有意与商号永绝干系。可以直说，随之而来的是一场不啻家族地震的事变。恶言，”皮史密斯喟叹道，“冷面。有失体统的口角。而这一切的结局是，叔父对我撒手不管，将我逐入茫茫大千世界。故而本人急欲谋求职业。叔父已断然收回了对我的眷顾，克拉克森小姐。”
-
-“哎呀，哎呀！”女所长同情地喃喃道。
+「哎呀，哎呀！」女所长同情地喃喃道。
 
 ===Original===
-
 “Yes. He is a hard man, and he judges his fellows solely by their devotion to fish. I never in my life met a man so wrapped up in a subject. For years he has been practically a monomaniac on the subject of fish. So much so that he actually looks like one. It is as if he had taken one of those autosuggestion courses and had kept saying to himself, ‘Every day, in every way, I grow more and more like a fish.’ His closest friends can hardly tell now whether he more nearly resembles a halibut or a cod.﻿ ﻿… But I am boring you again with this family gossip?”
 
 He eyed Miss Clarkson with such a sudden and penetrating glance that she started nervously.
 
 ===Chinese===
-
-“正是。他是个硬心肠的人，品评他人，唯独看其对鱼的虔诚程度。我生平从未见过哪个人对一门题目如此沉溺。多年来，他在鱼类问题上简直是个偏执狂，以至于如今当真生出了一副鱼相。仿佛他上过哪一期自我暗示课程，日日对自己诵念：‘每一天，在每一方面，我都越来越像一条鱼。’如今他至亲的密友都已说不清，他究竟更像大比目鱼，还是鳕鱼。……可我又拿这些家族闲话把您烦着了？”
+「正是。他是个硬心肠的人，品评他人，唯独看其对鱼的虔诚程度。我生平从未见过哪个人对一门题目如此沉溺。多年来，他在鱼类问题上简直是个偏执狂，以至于如今当真生出了一副鱼相。仿佛他上过哪一期自我暗示课程，日日对自己诵念：『每一天，在每一方面，我都越来越像一条鱼。』如今他至亲的密友都已说不清，他究竟更像大比目鱼，还是鳕鱼。……可我又拿这些家族闲话把您烦着了？」
 
 他朝克拉克森小姐投去如此突兀而犀利的一瞥，惊得她神经质地一哆嗦。
 
 ===Original===
-
 “No, no,” she exclaimed.
 
 “You relieve my apprehensions. I am only too well aware that, when fairly launched on the topic of fish, I am more than apt to weary my audience. I cannot understand this enthusiasm for fish. My uncle used to talk about an unusually large catch of pilchards in Cornwall in much the same awed way as a right-minded curate would talk about the spiritual excellence of his bishop. To me, Miss Clarkson, from the very start, the fish business was what I can only describe as a washout. It nauseated my finer feelings. It got right in amongst my fibres. I had to rise and partake of a simple breakfast at about four in the morning, after which I would make my way to Billingsgate Market and stand for some hours knee-deep in dead fish of every description. A jolly life for a cat, no doubt, but a bit too thick for a Shropshire Psmith. Mine, Miss Clarkson, is a refined and poetic nature. I like to be surrounded by joy and life, and I know nothing more joyless and deader than a dead fish. Multiply that dead fish by a million, and you have an environment which only a Dante could contemplate with equanimity. My uncle used to tell me that the way to ascertain whether a fish was fresh was to peer into its eyes. Could I spend the springtime of life staring into the eyes of dead fish? No!” He rose. “Well, I will not detain you any longer. Thank you for the unfailing courtesy and attention with which you have listened to me. You can understand now why my talents are on the market and why I am compelled to state specifically that no employment can be considered which has anything to do with fish. I am convinced that you will shortly have something particularly good to offer me.”
@@ -3915,27 +3864,23 @@ He eyed Miss Clarkson with such a sudden and penetrating glance that she started
 “I don’t know that I can say that, Mr. Psmith.”
 
 ===Chinese===
+「没有，没有。」她急道。
 
-“没有，没有。”她急道。
+「这就宽慰了。每当鱼这个话题一开讲、渐入佳境，我便极可能令听众倦怠，这一点我知之甚审。这种对鱼的热忱，我委实无从领会。家叔谈起康沃尔一场空前的鳀鱼丰收，那副肃然起敬的口吻，与一位思想端正的副牧师谈论主教大人的属灵美德时如出一辙。而在我这里，克拉克森小姐，打从一开始，鱼行生意便只能以一言蔽之：一败涂地。它玷辱了我精微的情感。它直钻进我的骨血纤维。清晨四点上下，我便须起身草草用些早点，随后赶赴比林斯门市场（Billingsgate Market），在齐膝深的各色死鱼之间一站便是数小时。这般生活，于猫儿无疑快活似神仙，于一位什罗普郡（Shropshire）的皮史密斯却嫌过分了些。克拉克森小姐，在下禀性风雅，富于诗意。我喜欢四周欢欣盎然、生气蓬勃，而我平生所知最无欢无生气之物，莫过于一条死鱼。将这条死鱼增至百万之数，您便得到一片唯有但丁方能临之泰然的环境。家叔曾教导我，验看一鱼是否新鲜，法子是细察其眼。难道我能把生命的春天，尽耗于凝视死鱼之眼吗？不能！」他站起身来。「好了，不再羁留您了。多谢您自始至终以不变的谦和与专注听我陈述。您如今该明白了，为何在下的才华尽数上市待沽，为何我不得不明确声明：凡与鱼有丝毫瓜葛的职业，概不入考虑之列。我深信，您不久便会有一份格外优异的差事要向我奉呈。」
 
-“这就宽慰了。每当鱼这个话题一开讲、渐入佳境，我便极可能令听众倦怠，这一点我知之甚审。这种对鱼的热忱，我委实无从领会。家叔谈起康沃尔一场空前的鳀鱼丰收，那副肃然起敬的口吻，与一位思想端正的副牧师谈论主教大人的属灵美德时如出一辙。而在我这里，克拉克森小姐，打从一开始，鱼行生意便只能以一言蔽之：一败涂地。它玷辱了我精微的情感。它直钻进我的骨血纤维。清晨四点上下，我便须起身草草用些早点，随后赶赴比林斯门市场（Billingsgate Market），在齐膝深的各色死鱼之间一站便是数小时。这般生活，于猫儿无疑快活似神仙，于一位什罗普郡（Shropshire）的皮史密斯却嫌过分了些。克拉克森小姐，在下禀性风雅，富于诗意。我喜欢四周欢欣盎然、生气蓬勃，而我平生所知最无欢无生气之物，莫过于一条死鱼。将这条死鱼增至百万之数，您便得到一片唯有但丁方能临之泰然的环境。家叔曾教导我，验看一鱼是否新鲜，法子是细察其眼。难道我能把生命的春天，尽耗于凝视死鱼之眼吗？不能！”他站起身来。“好了，不再羁留您了。多谢您自始至终以不变的谦和与专注听我陈述。您如今该明白了，为何在下的才华尽数上市待沽，为何我不得不明确声明：凡与鱼有丝毫瓜葛的职业，概不入考虑之列。我深信，您不久便会有一份格外优异的差事要向我奉呈。”
-
-“这我可不敢应承，皮史密斯先生。”
+「这我可不敢应承，皮史密斯先生。」
 
 ===Original===
-
 “The p is silent, as in pshrimp,” he reminded her. “Oh, by the way,” he said, pausing at the door, “there is one other thing before I go. While I was waiting for you to be disengaged, I chanced on an instalment of a serial story in *The Girl’s Pet* for January, 1919. My search for the remaining issues proved fruitless. The title was ‘Her Honour At Stake,’ by Jane Emmeline Moss. You don’t happen to know how it all came out in the end, do you? Did Lord Eustace ever learn that, when he found Clarice in Sir Jasper’s rooms at midnight, she had only gone there to recover some compromising letters for a girl friend? You don’t know? I feared as much. Well, good morning, Miss Clarkson, good morning. I leave my future in your hands with a light heart.”
 
 “I will do my best for you, of course.”
 
 ===Chinese===
+「p 不发音，一如 pshrimp（虾）中的 p，」他提醒道。「哦，对了，」他在门口驻足，又说道，「临行之前尚有一事。方才等候您得空的当儿，我偶然读到《少女的宠儿》（The Girl』s Pet）1919 年 1 月号上一篇连载小说中的一集。余下各期，我遍寻无着。篇名是《名誉攸关》，出自简·埃米琳·莫斯（Jane Emmeline Moss）手笔。您可巧知道故事的最终结局吗？尤斯塔斯勋爵后来可曾得知，他半夜在贾斯珀爵士房中撞见克拉丽丝时，她不过是为替一位闺中密友取回几封干系重大的书信，仅此而已？您不知道？我早有此虑。那么，早安，克拉克森小姐，早安。在下怀着轻快的心情，将前途托付于您手中。」
 
-“p 不发音，一如 pshrimp（虾）中的 p，”他提醒道。“哦，对了，”他在门口驻足，又说道，“临行之前尚有一事。方才等候您得空的当儿，我偶然读到《少女宠儿》（The Girl’s Pet）1919 年 1 月号上一篇连载小说中的一集。余下各期，我遍寻无着。篇名是《名誉攸关》，出自简·埃米琳·莫斯（Jane Emmeline Moss）手笔。您可巧知道故事的最终结局吗？尤斯塔斯勋爵后来可曾得知，他半夜在贾斯珀爵士房中撞见克拉丽丝时，她不过是为替一位闺中密友取回几封干系重大的书信，仅此而已？您不知道？我早有此虑。那么，早安，克拉克森小姐，早安。在下怀着轻快的心情，将前途托付于您手中。”
-
-“我自当为您竭尽绵力。”
+「我自当为您竭尽绵力。」
 
 ===Original===
-
 “And what,” said Psmith cordially, “could be better than Miss Clarkson’s best?”
 
 He closed the door gently behind him, and went out. Struck by a kindly thought, he tapped upon Enquiries’ window, and beamed benevolently as her bobbed head shot into view.
@@ -3943,12 +3888,11 @@ He closed the door gently behind him, and went out. Struck by a kindly thought, 
 “They tell me,” he said, “that Aspidistra is much fancied for the four o’clock race at Birmingham this afternoon. I give the information without prejudice, for what it is worth. Good day!”
 
 ===Chinese===
-
-“再说，”皮史密斯恳切地说，“还有什么，能比克拉克森小姐的竭尽绵力更好呢？”
+「再说，」皮史密斯恳切地说，「还有什么，能比克拉克森小姐的竭尽绵力更好呢？」
 
 他轻轻掩上门，走了出去。忽起一念善心，他叩了叩问询处的窗口，慈眉善目地含笑而视，看那颗剪短发的脑袋倏地探入眼帘。
 
-“听人说，”他道，“今天下午伯明翰四点钟那场马赛，行家们都看好‘阿斯皮迪斯特拉’（Aspidistra）。此讯无偿奉达，不带偏见，可信与否、价值几许，悉听尊便。日安！”
+「听人说，」他道，「今天下午伯明翰四点钟那场马赛，行家们都看好『阿斯皮迪斯特拉』（Aspidistra）。此讯无偿奉达，不带偏见，可信与否、价值几许，悉听尊便。日安！」
 
 ## VI Lord Emsworth Meets a Poet / 埃姆斯沃思勋爵会见诗人
 
@@ -3994,13 +3938,13 @@ Beyond a doubt he had kept the pick of the bunch to the last. Here was something
 > “If R. Psmith will meet the writer in the lobby of the Piccadilly Palace Hotel at twelve sharp, Friday, July 1, business may result if business meant and terms reasonable. R. Psmith will wear a pink chrysanthemum in his buttonhole, and will say to the writer, ‘There will be rain in Northumberland tomorrow,’ to which the writer will reply, ‘Good for the crops.’ Kindly be punctual.”
 
 ===Chinese===
-> 「如 R. 皮史密斯愿于 7 月 1 日（星期五）正午十二点整，在皮卡迪利宫殿酒店（Piccadilly Palace Hotel）大厅与写信人一晤，且双方均怀诚意、条件公道，生意或可谈成。R. 皮史密斯请于钮孔佩戴粉色菊花一朵，并对写信人言道：『明天诺森伯兰有雨。』写信人当答：『于庄稼有益。』务请守时。」
+> 「如 R. 皮史密斯愿于 7 月 1 日（星期五）正午十二点整，在皮卡迪利宫酒店（Piccadilly Palace Hotel）大厅与写信人一晤，且双方均怀诚意、条件公道，生意或可谈成。R. 皮史密斯请于钮孔佩戴粉色菊花一朵，并对写信人言道：『明天诺森伯兰有雨。』写信人当答：『于庄稼有益。』务请守时。」
 
 ===Original===
 A pleased smile played about Psmith’s solemn face as he read this communication for the second time. It was much more the sort of thing for which he had been hoping. Although his closest friend, Mike Jackson, was a young man of complete ordinariness, Psmith’s tastes when he sought companionship lay as a rule in the direction of the bizarre. He preferred his humanity eccentric. And “the writer,” to judge him by this specimen of his correspondence, appeared to be eccentric enough for the most exacting taste. Whether this promising person turned out to be a ribald jester or an earnest crank, Psmith felt no doubt whatever as to the advisability of following the matter up. Whichever he might be, his society ought to afford entertainment during the interval before lunch. Psmith glanced at his watch. The hour was a quarter to twelve. He would be able to secure the necessary chrysanthemum and reach the Piccadilly Palace Hotel by twelve sharp, thus achieving the businesslike punctuality on which the unknown writer seemed to set such store.
 
 ===Chinese===
-皮史密斯把这封通信读了第二遍，庄重的脸上漾起一圈满意的笑意。这才像他一直盼着的东西。皮史密斯虽然最亲近的朋友迈克·杰克逊（Mike Jackson）是个再平常不过的青年，他自己择伴的口味，照例偏向奇诡一路。他更喜欢他的同类古怪些。而这位「写信人」，单凭这封通信的样本推断，其古怪程度似乎足以餍足最挑剔的口味。这位大有可为的人物，到头来究竟是个痞气的滑稽家，还是一位严肃的怪人，皮史密斯对「此事务须跟进」毫无疑虑。无论他是哪一种，在午餐前的空当里，与他的交往理应可供消遣。皮史密斯看了看表。十一点三刻。他来得及置办必需的菊花，并赶在十二点整到达皮卡迪利宫殿酒店，从而达成那位匿名写信人似乎异常看重的、生意人式的守时。
+皮史密斯把这封通信读了第二遍，庄重的脸上漾起一圈满意的笑意。这才像他一直盼着的东西。皮史密斯虽然最亲近的朋友迈克·杰克逊（Mike Jackson）是个再平常不过的青年，他自己择伴的口味，照例偏向奇诡一路。他更喜欢他的同类古怪些。而这位「写信人」，单凭这封通信的样本推断，其古怪程度似乎足以餍足最挑剔的口味。这位大有可为的人物，到头来究竟是个痞气的滑稽家，还是一位严肃的怪人，皮史密斯对「此事务须跟进」毫无疑虑。无论他是哪一种，在午餐前的空当里，与他的交往理应可供消遣。皮史密斯看了看表。十一点三刻。他来得及置办必需的菊花，并赶在十二点整到达皮卡迪利宫酒店，从而达成那位匿名写信人似乎异常看重的、生意人式的守时。
 
 ===Original===
 ---
@@ -4048,7 +3992,7 @@ Psmith regarded the repellent object with disfavour through his eyeglass. Then, 
 Arrived at the hotel and standing in the lobby, he perceived the existence of further complications. The lobby was in its usual state of congestion, it being a recognised meeting-place for those who did not find it convenient to go as far east as that traditional rendezvous of Londoners, the spot under the clock at Charing Cross Station; and “the writer,” while giving instructions as to how Psmith should ornament his exterior, had carelessly omitted to mention how he himself was to be recognised. A rollicking, slapdash conspirator, was Psmith’s opinion.
 
 ===Chinese===
-到了旅馆、在大厅里站定之后，他察觉局面又添了新的纠葛。大厅照例一片拥塞，因为对于那些嫌往东跑到伦敦人的老约会点——查令十字车站（Charing Cross Station）大钟底下那块地方——太不方便的人，这里素来是公认的会面之所；而那位「写信人」，在详尽指示皮史密斯该如何装点仪容之余，偏偏漫不经心，漏说了一句他自己该怎样被人认出来。好一个大大咧咧、毛手毛脚的阴谋家——皮史密斯如是评价。
+到了旅馆、在大厅里站定之后，他察觉局面又添了新的纠葛。大厅照例一片拥塞，因为对于那些嫌往东跑到伦敦人的老约会点——查灵十字车站（Charing Cross Station）大钟底下那块地方——太不方便的人，这里素来是公认的会面之所；而那位「写信人」，在详尽指示皮史密斯该如何装点仪容之余，偏偏漫不经心，漏说了一句他自己该怎样被人认出来。好一个大大咧咧、毛手毛脚的阴谋家——皮史密斯如是评价。
 
 ===Original===
 It seemed best to take up a position as nearly as possible in the centre of the lobby and stand there until “the writer,” lured by the chrysanthemum, should come forward and start something. This he accordingly did, but when at the end of ten minutes nothing had happened beyond a series of collisions with perhaps a dozen hurrying visitors to the hotel, he decided on a more active course. A young man of sporting appearance had been standing beside him for the last five minutes, and ever and anon this young man had glanced with some impatience at his watch. He was plainly waiting for someone, so Psmith tried the formula on him.
@@ -4428,7 +4372,7 @@ Psmith removed the chrysanthemum and dropped it behind his chair. He looked at h
 Whatever decent sympathy and remorse the other might have shown at these words was swept away in the shock resultant on a glance at his watch. Not for an instant during this brief return of his to London had Freddie Threepwood been unmindful of his father’s stern injunction to him to catch the twelve-fifty train back to Market Blandings. If he missed it, there would be the deuce of a lot of unpleasantness, and unpleasantness in the home was the one thing Freddie wanted to avoid nowadays; for, like a prudent convict in a prison, he hoped by exemplary behaviour to get his sentence of imprisonment at Blandings Castle reduced for good conduct.
 
 ===Chinese===
-这些话原本或许能换来对方几分得体的同情与悔意，却在一瞥手表的震荡中荡然无存。弗雷迪·思里普伍德（Freddie Threepwood）此次短暂回伦敦，无时无刻不敢忘记他父亲的严令：务必赶十二点五十分的火车回布兰丁斯集镇。一旦误了车，家里准会闹出天大的不痛快，而「家里不痛快」，正是弗雷迪如今唯恐避之不及的一件事；因为他像狱中一名精打细算的囚犯，指望以模范表现，争取把自己在布莱丁斯城堡服的监禁刑期、因服刑良好而获减刑。
+这些话原本或许能换来对方几分得体的同情与悔意，却在一瞥手表的震荡中荡然无存。弗雷迪·思里普伍德（Freddie Threepwood）此次短暂回伦敦，无时无刻不敢忘记他父亲的严令：务必赶十二点五十分的火车回布兰丁斯集镇。一旦误了车，家里准会闹出天大的不痛快，而「家里不痛快」，正是弗雷迪如今唯恐避之不及的一件事；因为他像狱中一名精打细算的囚犯，指望以模范表现，争取把自己在布兰丁斯城堡服的监禁刑期、因服刑良好而获减刑。
 
 ===Original===
 “Good Lord! I’ve only got about five minutes. Got to talk quick.﻿ ﻿… About this thing. This business. That advertisement of yours.”
@@ -4712,13 +4656,13 @@ The minor problem now presented itself of where to lunch; and with scarcely a mo
 In the days of his prosperity, Psmith’s father, an enthusiastic clubman, had enrolled his son’s name on the list of several institutions: and now, although the lean years had arrived, he was still a member of six, and would continue to be a member till the beginning of the new year and the consequent call for fresh subscriptions. These clubs ranged from the Drones, frankly frivolous, to the Senior Conservative, solidly worthy. Almost immediately Psmith decided that for such a mood as was upon him at the moment, the latter might have been specially constructed.
 
 ===Chinese===
-皮史密斯的父亲当年境况宽裕，又是个热衷俱乐部的热心人，早把儿子的名字登上了好几家机构的会员名册：如今，荒年虽然来了，他仍是六家俱乐部的会员，并将一直是会员，直到新年伊始、催缴新会费的通函随之而来。这几家俱乐部，从坦白轻浮的「蜂子俱乐部」，到端方持重的资深保守俱乐部（Senior Conservative Club），跨度可观。皮史密斯几乎当即断定：以他此刻的心境而论，后者简直像是特为建造的。
+皮史密斯的父亲当年境况宽裕，又是个热衷俱乐部的热心人，早把儿子的名字登上了好几家机构的会员名册：如今，荒年虽然来了，他仍是六家俱乐部的会员，并将一直是会员，直到新年伊始、催缴新会费的通函随之而来。这几家俱乐部，从坦白轻浮的「蜂子俱乐部」，到端方持重的老保守党俱乐部（Senior Conservative Club），跨度可观。皮史密斯几乎当即断定：以他此刻的心境而论，后者简直像是特为建造的。
 
 ===Original===
 Anybody familiar with the interior of the Senior Conservative Club would have applauded his choice. In the whole of London no better haven could have been found by one desirous of staying his interior with excellently-cooked food while passing his soul under a leisurely examination. They fed you well at the Drones, too, no doubt: but there Youth held carnival, and the thoughtful man, examining his soul, was apt at any moment to have his meditations broken in upon by a chunk of bread, dexterously thrown by some bright spirit at an adjoining table. No horror of that description could possibly occur at the Senior Conservative. The Senior Conservative has six thousand one hundred and eleven members. Some of the six thousand one hundred and eleven are more respectable than the others, but they are all respectable﻿—whether they be numbered among the oldest inhabitants like the Earl of Emsworth, who joined as a country member in 1888, or are among the recent creations of the last election of candidates. They are bald, reverend men, who look as if they are on their way to the City to preside at directors’ meetings or have dropped in after conferring with the Prime Minister at Downing Street as to the prospects at the coming by-election in the Little Wabsley Division.
 
 ===Chinese===
-熟悉资深保守俱乐部内情的人，都会为他这一选择鼓掌。在整个伦敦，再寻不出一处更好的港湾，可供一位有心以烹调精良的食物安抚五脏、同时将灵魂付诸从容检视的人栖身。「蜂子俱乐部」的伙食无疑也不赖：但那厢是青春大摆狂欢之地；沉思的人正检视着灵魂，随时可能被邻桌某位活泼分子灵巧掷来的一块面包，打断冥想。此类惨剧在资深保守俱乐部绝无发生之可能。资深保守俱乐部拥有六千一百一十一名会员。这六千一百一十一人中，有的比其余的更可敬，但个个都可敬——无论他们是名列最老住户之列，如 1888 年以乡居会员身份入会的埃姆斯沃思伯爵（Earl of Emsworth），还是属于上届候选人选举新近缔造的那一批。他们个个头顶光秃、道貌俨然，看那样子，不是正在赴金融城主持董事会的路上，便是刚在唐宁街与首相磋商完小沃布斯利选区（the Little Wabsley Division）来届补选的形势，顺脚进来坐坐。
+熟悉老保守党俱乐部内情的人，都会为他这一选择鼓掌。在整个伦敦，再寻不出一处更好的港湾，可供一位有心以烹调精良的食物安抚五脏、同时将灵魂付诸从容检视的人栖身。「蜂子俱乐部」的伙食无疑也不赖：但那厢是青春大摆狂欢之地；沉思的人正检视着灵魂，随时可能被邻桌某位活泼分子灵巧掷来的一块面包，打断冥想。此类惨剧在老保守党俱乐部绝无发生之可能。老保守党俱乐部拥有六千一百一十一名会员。这六千一百一十一人中，有的比其余的更可敬，但个个都可敬——无论他们是名列最老住户之列，如 1888 年以乡居会员身份入会的埃姆斯沃思伯爵（Earl of Emsworth），还是属于上届候选人选举新近缔造的那一批。他们个个头顶光秃、道貌俨然，看那样子，不是正在赴金融城主持董事会的路上，便是刚在唐宁街与首相磋商完小沃布斯利选区（the Little Wabsley Division）来届补选的形势，顺脚进来坐坐。
 
 ===Original===
 With the quiet dignity which atoned for his lack in years in this stronghold of mellow worth, Psmith mounted the steps, passed through the doors which were obligingly flung open for him by two uniformed dignitaries, and made his way to the coffee-room. Here, having selected a table in the middle of the room and ordered a simple and appetising lunch, he gave himself up to thoughts of Eve Halliday. As he had confessed to his young friend Mr. Walderwick, she had made a powerful impression upon him. He was tearing himself from his daydreams in order to wrestle with a mutton chop, when a foreign body shot into his orbit and blundered heavily against the table. Looking up, he perceived a long, thin, elderly gentleman of pleasantly vague aspect, who immediately began to apologise.
@@ -4846,7 +4790,7 @@ The Earl of Emsworth did not see the scowl. He had not really seen Mr. McTodd a
 And, unlike Mr. McTodd, he had been enjoying himself very much. A good listener, this young man, he felt. Very soothing, the way he had constituted himself a willing audience, never interrupting or thrusting himself forward, as is so often the deplorable tendency of the modern young man. Lord Emsworth was bound to admit that, much as he had disliked the idea of going to London to pick up this poet or whatever he was, the thing had turned out better than he had expected. He liked Mr. McTodd’s silent but obvious interest in flowers, his tacit but warmhearted sympathy in the matter of Angus McAllister. He was glad he was coming to Blandings. It would be agreeable to conduct him personally through the gardens, to introduce him to Angus McAllister and allow him to plumb for himself the black abysses of that outcast’s mental processes.
 
 ===Chinese===
-而且，与麦克托德先生相反，他自得其乐得很。这年轻人是位好听众，他有此感觉。他自告奋勇充当热心观众，从不插嘴，从不抢戏——如今的新式青年多有那种令人痛心的习气——实在非常抚慰人心。埃姆斯沃思勋爵不得不承认：尽管他当初极不乐意为了接这位诗人——或不管他是什么——而跑一趟伦敦，事情的进展却比他预想的顺遂。他喜欢麦克托德先生对花卉那种无声却显见的兴味，喜欢他在安格斯·麦卡利斯特一事上心照不宣的热忱同情。他很高兴此人要来布莱丁斯。亲自领他巡一遍园子、把他引见给安格斯·麦卡利斯特、任由他亲自探一探那个堕落者思维过程的黑色深渊，将是一桩赏心乐事。
+而且，与麦克托德先生相反，他自得其乐得很。这年轻人是位好听众，他有此感觉。他自告奋勇充当热心观众，从不插嘴，从不抢戏——如今的新式青年多有那种令人痛心的习气——实在非常抚慰人心。埃姆斯沃思勋爵不得不承认：尽管他当初极不乐意为了接这位诗人——或不管他是什么——而跑一趟伦敦，事情的进展却比他预想的顺遂。他喜欢麦克托德先生对花卉那种无声却显见的兴味，喜欢他在安格斯·麦卡利斯特一事上心照不宣的热忱同情。他很高兴此人要来布兰丁斯。亲自领他巡一遍园子、把他引见给安格斯·麦卡利斯特、任由他亲自探一探那个堕落者思维过程的黑色深渊，将是一桩赏心乐事。
 
 ===Original===
 Meanwhile, he had forgotten all about ordering that cigar﻿ ﻿…
@@ -4894,7 +4838,7 @@ Mr. McTodd had not agreed with him. The grunt which Lord Emsworth had taken for
 “… being, as it were, saturated with the green colour, is the more attuned to receive the others, especially the reds. It was probably some such consideration that influenced the designers of the many old gardens of England in devoting so much attention to the cult of the yew tree. When you come to Blandings, my dear fellow, I will show you our celebrated yew alley. And, when you see it, you will agree that I was right in taking the stand I did against Angus McAllister’s pernicious views.”
 
 ===Chinese===
-「……仿佛被绿色浸了个透，便更能调谐接收其余诸色，尤其红色。英格兰众多古园的设计者们在紫杉栽培上倾注如许心血，所受感召多半正是这层考虑。等你到了布莱丁斯，亲爱的朋友，我领你看我们那条著名的紫杉幽径。等你见了它，你自会承认：我当初挺身对抗安格斯·麦卡利斯特那套有害见解的立场，是站得住的。」
+「……仿佛被绿色浸了个透，便更能调谐接收其余诸色，尤其红色。英格兰众多古园的设计者们在紫杉栽培上倾注如许心血，所受感召多半正是这层考虑。等你到了布兰丁斯，亲爱的朋友，我领你看我们那条著名的紫杉巷。等你见了它，你自会承认：我当初挺身对抗安格斯·麦卡利斯特那套有害见解的立场，是站得住的。」
 
 ===Original===
 “I was lunching in a club yesterday,” said Mr. McTodd, with the splendid McTodd doggedness, “where they had no matches on the tables in the smoking-room. Only spills. It made it very inconvenient﻿ ﻿…”
@@ -4918,7 +4862,7 @@ Mr. McTodd had not agreed with him. The grunt which Lord Emsworth had taken for
 “Moss, for some obscure reason, appears to infuriate them. It rouses their basest passions. Nature intended a yew alley to be carpeted with a mossy growth. The mossy path in the yew alley at Blandings is in true relation for colour to the trees and grassy edges; yet will you credit it that that soulless disgrace to Scotland actually wished to grub it all up and have a rolled gravel path staring up from beneath those immemorial trees! I have already told you how I was compelled to give in to him in the matter of the hollyhocks﻿—head gardeners of any ability at all are rare in these days and one has to make concessions﻿—but this was too much. I was perfectly friendly and civil about it. ‘Certainly, McAllister,’ I said, ‘you may have your gravel path if you wish it. I make but one proviso, that you construct it over my dead body. Only when I am weltering in my blood on the threshold of that yew alley shall you disturb one inch of my beautiful moss. Try to remember, McAllister,’ I said, still quite cordially, ‘that you are not laying out a recreation ground in a Glasgow suburb﻿—you are proposing to make an eyesore of what is possibly the most beautiful nook in one of the finest and oldest gardens in the United Kingdom.’ He made some repulsive Scotch noise at the back of his throat, and there the matter rests.﻿ ﻿… Let me, my dear fellow,” said Lord Emsworth, writhing down into the depths of his chair like an aristocratic snake until his spine rested snugly against the leather, “let me describe for you the Yew Alley at Blandings. Entering from the west﻿ ﻿…”
 
 ===Chinese===
-「青苔，不知出于什么晦暗的缘由，似乎总能激怒他们。它唤起他们最卑贱的激情。造化本意，紫杉幽径便该铺一层苔藓为毯。布莱丁斯紫杉幽径里那条苔径，其色彩与树木草缘正处在真确的呼应之中；然而你可会相信，那个没有灵魂的苏格兰之耻，竟当真想把它统统刨掉，换上一条碾平的砾石路，从那些亘古巨木底下白花花地瞪着眼！蜀葵一事上我如何被迫向他让步，我已经告诉过你——如今有几分本领的首席园丁是稀罕物，人不得不有所迁就——可这一回实在欺人太甚。我的态度自始至终友好而客气。『好啊，麦卡利斯特，』我说，『你若想要你的砾石路，便给你砾石路。我只附一个条件：把它修在我的尸体之上。唯有等我血泊横陈、卧倒在紫杉幽径门槛上的时候，你才可以惊扰我美丽青苔的一寸之地。还请你记牢，麦卡利斯特，』我仍旧十分和气地说，『你整治的可不是格拉斯哥哪个郊区的游乐场——你是在打主意，要把联合王国数一数二精美、数一数二古老的园林里差不多最秀丽的一隅，糟蹋成一件刺眼的丑物。』他在喉咙深处发出了一声可憎的苏格兰噪音，事情便搁在那里。……且容我，亲爱的朋友，」埃姆斯沃思勋爵说——他像一条贵族气派的蛇，缓缓蠕动着沉入座椅深处，直到脊背舒舒服服贴上皮革——「且容我为你描绘一番布莱丁斯的紫杉幽径。从西门进来……」
+「青苔，不知出于什么晦暗的缘由，似乎总能激怒他们。它唤起他们最卑贱的激情。造化本意，紫杉巷便该铺一层苔藓为毯。布兰丁斯紫杉巷里那条苔径，其色彩与树木草缘正处在真确的呼应之中；然而你可会相信，那个没有灵魂的苏格兰之耻，竟当真想把它统统刨掉，换上一条碾平的砾石路，从那些亘古巨木底下白花花地瞪着眼！蜀葵一事上我如何被迫向他让步，我已经告诉过你——如今有几分本领的首席园丁是稀罕物，人不得不有所迁就——可这一回实在欺人太甚。我的态度自始至终友好而客气。『好啊，麦卡利斯特，』我说，『你若想要你的砾石路，便给你砾石路。我只附一个条件：把它修在我的尸体之上。唯有等我血泊横陈、卧倒在紫杉巷门槛上的时候，你才可以惊扰我美丽青苔的一寸之地。还请你记牢，麦卡利斯特，』我仍旧十分和气地说，『你整治的可不是格拉斯哥哪个郊区的游乐场——你是在打主意，要把联合王国数一数二精美、数一数二古老的园林里差不多最秀丽的一隅，糟蹋成一件刺眼的丑物。』他在喉咙深处发出了一声可憎的苏格兰噪音，事情便搁在那里。……且容我，亲爱的朋友，」埃姆斯沃思勋爵说——他像一条贵族气派的蛇，缓缓蠕动着沉入座椅深处，直到脊背舒舒服服贴上皮革——「且容我为你描绘一番布兰丁斯的紫杉巷。从西门进来……」
 
 ===Original===
 Mr. McTodd gave up the struggle and sank back, filled with black and deleterious thoughts, into a tobacco-less hell. The smoking-room was full now, and on all sides fragrant blue clouds arose from the little groups of serious thinkers who were discussing what Gladstone had said in ’78. Mr. McTodd, as he watched them, had something of the emotions of the Peri excluded from Paradise. So reduced was he by this time that he would have accepted gratefully the meanest straight-cut cigarette in place of the Corona of his dreams. But even this poor substitute for smoking was denied him.
@@ -4930,7 +4874,7 @@ Mr. McTodd gave up the struggle and sank back, filled with black and deleteriou
 Lord Emsworth droned on. Having approached from the west, he was now well inside the yew alley.
 
 ===Chinese===
-埃姆斯沃思勋爵嗡嗡地继续着。既已自西门进发，此刻他已深入紫杉幽径腹地。
+埃姆斯沃思勋爵嗡嗡地继续着。既已自西门进发，此刻他已深入紫杉巷腹地。
 
 ===Original===
 “Many of the yews, no doubt, have taken forms other than those that were originally designed. Some are like turned chessmen; some might be taken for adaptations of human figures, for one can trace here and there a hat-covered head or a spreading petticoat. Some rise in solid blocks with rounded roof and stemless mushroom finial. These have for the most part arched recesses, forming arbours. One of the tallest﻿ ﻿… Eh? What?”
@@ -4942,7 +4886,7 @@ Lord Emsworth droned on. Having approached from the west, he was now well inside
 Lord Emsworth blinked vaguely at the waiter who had sidled up. A moment before he had been a hundred odd miles away, and it was not easy to adjust his mind immediately to the fact that he was in the smoking-room of the Senior Conservative Club.
 
 ===Chinese===
-埃姆斯沃思勋爵朝悄悄蹭近的侍者茫然眨眼。片刻之前，他人在一百多英里之外，要即刻把心思调适到「自己正坐在资深保守俱乐部吸烟室里」这一事实上，殊非易事。
+埃姆斯沃思勋爵朝悄悄蹭近的侍者茫然眨眼。片刻之前，他人在一百多英里之外，要即刻把心思调适到「自己正坐在老保守党俱乐部吸烟室里」这一事实上，殊非易事。
 
 ===Original===
 “Eh? What?”
@@ -4984,7 +4928,7 @@ He removed the glasses from their case and placed them on his nose: and instantl
 Then abruptly he sat up, transfixed. The lower smoking-room at the Senior Conservative Club is on the street level, and Lord Emsworth’s chair faced the large window. Through this, as he raised his now spectacled face, he perceived for the first time that among the row of shops on the opposite side of the road was a jaunty new florist’s. It had not been there at his last visit to the metropolis, and he stared at it raptly, as a small boy would stare at a saucer of ice-cream if such a thing had suddenly descended from heaven immediately in front of him. And, like a small boy in such a situation, he had eyes for nothing else. He did not look at his guest. Indeed, in the ecstasy of his discovery, he had completely forgotten that he had a guest.
 
 ===Chinese===
-随即他猛然坐直，僵在原地。资深保守俱乐部的楼下吸烟室与街道齐平，埃姆斯沃思勋爵的椅子正对大窗。透过窗子，当他抬起此时已架上眼镜的脸，他生平头一次发现：马路对面那排铺子中间，新开了一家神气活现的花店。他上次光顾首都时它还不存在，此刻他如痴如醉地凝望着它，好比一小碟冰淇淋若忽然从天而降、端端正正落在眼前，小男孩会有的那种凝望。而且，正如身处此情此景的小男孩，他眼里再容不下别的。他没有看他的客人。的确，在发现的狂喜中，他已全然忘记自己还有客人。
+随即他猛然坐直，僵在原地。老保守党俱乐部的楼下吸烟室与街道齐平，埃姆斯沃思勋爵的椅子正对大窗。透过窗子，当他抬起此时已架上眼镜的脸，他生平头一次发现：马路对面那排铺子中间，新开了一家神气活现的花店。他上次光顾首都时它还不存在，此刻他如痴如醉地凝望着它，好比一小碟冰淇淋若忽然从天而降、端端正正落在眼前，小男孩会有的那种凝望。而且，正如身处此情此景的小男孩，他眼里再容不下别的。他没有看他的客人。的确，在发现的狂喜中，他已全然忘记自己还有客人。
 
 ===Original===
 Any flower shop, however small, was a magnet to the Earl of Emsworth. And this was a particularly spacious and arresting flower shop. Its window was gay with summer blooms. And Lord Emsworth, slowly rising from his chair, “pointed” like a dog that sees a pheasant.
@@ -5086,7 +5030,7 @@ Mr. McTodd barked bitterly.
 “Oh, no. Nothing’s the matter. Nothing whatever, except that that old beaver﻿—”﻿—here he wronged Lord Emsworth, who, whatever his faults, was not a bearded man﻿—“that old beaver invited me to lunch, talked all the time about his infernal flowers, never let me get a word in edgeways, hadn’t the common civility to offer me a cigar, and now has gone off without a word of apology and buried himself in that shop over the way. I’ve never been so insulted in my life!” raved Mr. McTodd.
 
 ===Chinese===
-「哦，没有。没出事。什么都没出，除了那只老海狸——此处他冤枉了埃姆斯沃思勋爵，此人纵有百般不是，却并非蓄须之人——那只老海狸请我吃午饭，满席大谈他那些该死的花，从不容我插进半句嘴，连请我一支雪茄的普通礼貌都没有，如今又一字不道歉就拔腿开溜，把自己埋进对面那家铺子里去了。我这辈子没受过这样的侮辱！」麦克托德先生咆哮道。
+「哦，没有。没出事。什么都没出，除了那只老海狸——」此处他冤枉了埃姆斯沃思勋爵，此人纵有百般不是，却并非蓄须之人——「那只老海狸请我吃午饭，满席大谈他那些该死的花，从不容我插进半句嘴，连请我一支雪茄的普通礼貌都没有，如今又一字不道歉就拔腿开溜，把自己埋进对面那家铺子里去了。我这辈子没受过这样的侮辱！」麦克托德先生咆哮道。
 
 ===Original===
 “Scarcely the perfect host,” admitted Psmith.
@@ -5142,7 +5086,7 @@ Psmith shook his head sadly. These clashings of human temperament were very lame
 The florist who had settled down to ply his trade opposite the Senior Conservative Club was a delightful fellow, thoroughly sound on the hollyhock question and so informative in the matter of delphiniums, achilleas, coreopsis, eryngiums, geums, lupines, bergamot and early phloxes that Lord Emsworth gave himself up wholeheartedly to the feast of reason and the flow of soul; and it was only some fifteen minutes later that he remembered that he had left a guest languishing in the lower smoking-room and that this guest might be thinking him a trifle remiss in the observance of the sacred duties of hospitality.
 
 ===Chinese===
-在资深保守俱乐部对面落座开业的那位花匠，是位可人的人：在蜀葵问题上立场严正可靠，谈起飞燕草、蓍草、金鸡菊、刺芹、水杨梅、羽扇豆、香蜂草和早花福禄考来，又是那样学识丰赡，埃姆斯沃思勋爵不由得全心全意地沉醉于这场智性的盛宴、性灵的流淌；直到一刻来钟之后，他才想起自己把一位客人晾在楼下吸烟室里憔悴，而这位客人说不定正在心里嘀咕，他于待客的神圣义务上，未免略有亏欠。
+在老保守党俱乐部对面落座开业的那位花匠，是位可人的人：在蜀葵问题上立场严正可靠，谈起飞燕草、蓍草、金鸡菊、刺芹、水杨梅、羽扇豆、香蜂草和早花福禄考来，又是那样学识丰赡，埃姆斯沃思勋爵不由得全心全意地沉醉于这场智性的盛宴、性灵的流淌；直到一刻来钟之后，他才想起自己把一位客人晾在楼下吸烟室里憔悴，而这位客人说不定正在心里嘀咕，他于待客的神圣义务上，未免略有亏欠。
 
 ===Original===
 “Bless my soul, yes!” said his lordship, coming out from under the influence with a start.
@@ -5226,7 +5170,7 @@ Lord Emsworth looked at him a little perplexedly, and wondered if he had caught 
 “Nothing to touch mine, though. I wish, my dear fellow, you could have been down at Blandings at the beginning of the month. My roses were at their best then. It’s too bad you weren’t there to see them.”
 
 ===Chinese===
-「不过，哪一样也及不上我的。可惜呀，亲爱的朋友，你没能月初就下到布莱丁斯来。那时我的玫瑰正当全盛。你没赶上观赏，实在太憾。」
+「不过，哪一样也及不上我的。可惜呀，亲爱的朋友，你没能月初就下到布兰丁斯来。那时我的玫瑰正当全盛。你没赶上观赏，实在太憾。」
 
 ===Original===
 “The fault no doubt was mine,” said Psmith.
@@ -5250,7 +5194,7 @@ Lord Emsworth looked at him a little perplexedly, and wondered if he had caught 
 “Still, I shall have plenty of flowers to show you when you are at Blandings. I expect,” said Lord Emsworth, at last showing a host-like disposition to give his guest a belated innings, “I expect you’ll write one of your poems about my gardens, eh?”
 
 ===Chinese===
-「不过，等你在布莱丁斯住下，我有的是花领你看。我料想，」埃姆斯沃思勋爵说，终于显出一点东道主的气度，要让客人补打一局迟来的击球，「我料想你会就我的园子写上一首你的诗，嗯？」
+「不过，等你在布兰丁斯住下，我有的是花领你看。我料想，」埃姆斯沃思勋爵说，终于显出一点东道主的气度，要让客人补打一局迟来的击球，「我料想你会就我的园子写上一首你的诗，嗯？」
 
 ===Original===
 Psmith was conscious of a feeling of distinct gratification. Weeks of toil among the herrings of Billingsgate had left him with a sort of haunting fear that even in private life there clung to him the miasma of the fish market. Yet here was a perfectly unprejudiced observer looking squarely at him and mistaking him for a poet﻿—showing that in spite of all he had gone through there must still be something notably spiritual and unfishy about his outward appearance.
@@ -5340,7 +5284,7 @@ At this moment, when Lord Emsworth was feeling a trifle dizzy, and Psmith, on wh
 “Eh? Ah, yes, of course, of course. I was expecting her. It is a Miss —﻿—﻿— what is the name? Holliday? Halliday. It is a Miss Halliday,” he said in explanation to Psmith, “who is coming down to Blandings to catalogue the library. My secretary, Baxter, told her to call here and see me. If you will excuse me for a moment, my dear fellow?”
 
 ===Chinese===
-「呃？啊，对了，当然，当然。我正等着她呢。是一位姓——那个什么来着？霍利迪？哈利迪。是位哈利迪小姐（Miss Halliday），」他向皮史密斯解释道，「她要来布莱丁斯给藏书编目。我的秘书巴克斯特（Baxter）让她到这儿来见我的。容我失陪片刻，亲爱的朋友？」
+「呃？啊，对了，当然，当然。我正等着她呢。是一位姓——那个什么来着？霍利迪？哈利迪。是位哈利迪小姐（Miss Halliday），」他向皮史密斯解释道，「她要来布兰丁斯给藏书编目。我的秘书巴克斯特（Baxter）让她到这儿来见我的。容我失陪片刻，亲爱的朋友？」
 
 ===Original===
 “Certainly.”
@@ -5376,7 +5320,7 @@ Psmith rose from his chair with a vehemence almost equal to that recently displa
 But when he reached the open air the pavement at the foot of the club steps was empty. The girl was just vanishing round the corner into the Strand, and of Lord Emsworth there was no sign whatever.
 
 ===Chinese===
-可待他赶到露天里，俱乐部台阶下的行人道上已空无一人。姑娘正拐过街角，没入河岸街（the Strand），而埃姆斯沃思勋爵，则连影子也不见一条。
+可待他赶到露天里，俱乐部台阶下的行人道上已空无一人。姑娘正拐过街角，没入河滨街（the Strand），而埃姆斯沃思勋爵，则连影子也不见一条。
 
 ===Original===
 By this time, however, Psmith had acquired a useful working knowledge of his lordship’s habits, and he knew where to look. He crossed the street and headed for the florist’s shop.
@@ -5394,7 +5338,7 @@ By this time, however, Psmith had acquired a useful working knowledge of his lor
 Psmith had come into the shop merely with the intention of asking his lordship if he happened to know Miss Halliday’s address, but these words opened out such a vista of attractive possibilities that he had abandoned this tame programme immediately. He remembered now that among Mr. McTodd’s remarks on things in general had been one to the effect that he had received an invitation to visit Blandings Castle﻿—of which invitation he did not propose to avail himself; and he argued that if he had acted as substitute for Mr. McTodd at the club, he might well continue the kindly work by officiating for him at Blandings. Looking at the matter altruistically, he would prevent his kind host much disappointment by taking this course; and, looking at it from a more personal viewpoint, only by going to Blandings could he renew his acquaintance with this girl. Psmith had never been one of those who hang back diffidently when Adventure calls, and he did not hang back now.
 
 ===Chinese===
-皮史密斯走进这家铺子，本意不过是问问勋爵大人可否碰巧知道哈利迪小姐的住址，可这番话展开了一幅如此诱人的前景，他当即抛弃了这项乏味的计划。他此刻想起来，麦克托德先生泛论天下万物时，曾有一句大意是：他接到了造访布莱丁斯城堡的邀请——而这项邀请，他不打算领受。他推论：既然在俱乐部里已代麦克托德先生受过一场，尽不妨把这桩善举延续下去，到布莱丁斯再代他视事一场。从利他的角度看，走这一步棋，可免好心东道主大大的失望；而从更个人的角度看，唯有去布莱丁斯，他才能与这姑娘重续旧谊。每逢「冒险」扬声召唤，皮史密斯从不属于那类怯生生缩在后头的人，此刻他也不缩。
+皮史密斯走进这家铺子，本意不过是问问勋爵大人可否碰巧知道哈利迪小姐的住址，可这番话展开了一幅如此诱人的前景，他当即抛弃了这项乏味的计划。他此刻想起来，麦克托德先生泛论天下万物时，曾有一句大意是：他接到了造访布兰丁斯城堡的邀请——而这项邀请，他不打算领受。他推论：既然在俱乐部里已代麦克托德先生受过一场，尽不妨把这桩善举延续下去，到布兰丁斯再代他视事一场。从利他的角度看，走这一步棋，可免好心东道主大大的失望；而从更个人的角度看，唯有去布兰丁斯，他才能与这姑娘重续旧谊。每逢「冒险」扬声召唤，皮史密斯从不属于那类怯生生缩在后头的人，此刻他也不缩。
 
 ===Original===
 “At five sharp,” he said. “I will be there.”
@@ -5446,7 +5390,7 @@ The five o’clock train, having given itself a spasmodic jerk, began to move sl
 “I shall look forward to it keenly,” said Psmith. “They are, I can readily imagine, distinctly oojah-cum-spiff.”
 
 ===Chinese===
-「我将热切期待，」皮史密斯说，「我可以想见，它们想必是妙到了 oojah-cum-spiff（好得不能再好）的地步。」
+「我将热切期待，」皮史密斯说，「我可以想见，它们想必是妙到了 好得不能再好（oojah-cum-spiff）的地步。」
 
 ===Original===
 “I beg your pardon?” said Lord Emsworth with a start.
@@ -5928,7 +5872,7 @@ Nothing could have exceeded the raptness of Freddie’s attention as he listened
 “That is the scheme.”
 
 ===Chinese===
-「计画如此。」
+「计划如此。」
 
 ===Original===
 “But why?”
@@ -6000,7 +5944,7 @@ Freddie jumped. For the moment, so tensely had the fact of his companion’s aud
 “Hand it over to my uncle.”
 
 ===Chinese===
-「交给我姨父。」
+「交给我乔叔。」
 
 ===Original===
 “And whom would he hand it over to?”
@@ -6030,7 +5974,7 @@ The speed at which the train was now proceeding had begun to render conversation
 “You see, it’s like this. My uncle, old Joe Keeble﻿ ﻿…”
 
 ===Chinese===
-「是这么回事。我姨父，老乔·基布尔……」
+「是这么回事。我乔叔，老乔·基布尔……」
 
 ===Original===
 “Keeble?” said Psmith. “Why,” he murmured meditatively, “is that name familiar?”
@@ -6054,7 +5998,7 @@ The speed at which the train was now proceeding had begun to render conversation
 “Uncle Joe has a stepdaughter﻿—Phyllis her name is﻿—and some time ago she popped off and married a cove called Jackson﻿ ﻿…”
 
 ===Chinese===
-「乔姨父有个继女——叫菲利斯——前些日子她跟一个姓杰克逊的家伙私奔，成了亲……」
+「乔叔有个继女——叫菲利斯——前些日子她跟一个姓杰克逊的家伙私奔，成了亲……」
 
 ===Original===
 Psmith did not interrupt the narrative again, but as it proceeded his look of interest deepened. And at the conclusion he patted his companion encouragingly on the shoulder.
@@ -6084,7 +6028,7 @@ Psmith did not interrupt the narrative again, but as it proceeded his look of in
 “Absolutely not. Uncle Joe is giving me﻿—er﻿—giving me a bit for myself. Just a small bit, you understand. This is the scheme. You sneak the necklace and hand it over to me. I push the necklace over to Uncle Joe, who hides it somewhere for the moment. There is the dickens of a fuss, and Uncle Joe comes out strong by telling Aunt Constance that he’ll buy her another necklace, just as good. Then he takes the stones out of the necklace, has them reset, and gives them to Aunt Constance. Looks like a new necklace, if you see what I mean. Then he draws a cheque for twenty thousand quid, which Aunt Constance naturally thinks is for the new necklace, and he shoves the money somewhere as a little private account. He gives Phyllis her money, and everybody’s happy. Aunt Constance has got her necklace, Phyllis has got her money, and all that’s happened is that Aunt Constance’s and Uncle Joe’s combined bank balance has had a bit of a hole knocked in it. See?”
 
 ===Chinese===
-「绝不至于。乔姨父会分我——呃——分我一小份。就一小份，你懂的。计画是这样：你把项链顺出来，交给我。我把项链转给乔姨父，他先把它藏个地方。家里闹个天翻地覆，然后乔姨父挺身而出，对康斯坦丝姑妈说他再买条一模一样好的。他把项链上的宝石拆下来，重新镶过，送给康斯坦丝姑妈。看着就跟新的一样，你明白我的意思。然后他开一张两万镑的支票，康斯坦丝姑妈自然当是付新项链的钱，他把这笔钱往哪儿一存，成了笔小小的私房。他把钱给菲利斯，人人皆大欢喜。康斯坦丝姑妈有了项链，菲利斯有了钱，全部损失不过是康斯坦丝姑妈和乔姨父两家的银行存款合计破了个小洞。明白？」
+「绝不至于。乔叔会分我——呃——分我一小份。就一小份，你懂的。计划是这样：你把项链顺出来，交给我。我把项链转给乔叔，他先把它藏个地方。家里闹个天翻地覆，然后乔叔挺身而出，对康斯坦丝姑妈说他再买条一模一样好的。他把项链上的宝石拆下来，重新镶过，送给康斯坦丝姑妈。看着就跟新的一样，你明白我的意思。然后他开一张两万镑的支票，康斯坦丝姑妈自然当是付新项链的钱，他把这笔钱往哪儿一存，成了笔小小的私房。他把钱给菲利斯，人人皆大欢喜。康斯坦丝姑妈有了项链，菲利斯有了钱，全部损失不过是康斯坦丝姑妈和乔叔两家的银行存款合计破了个小洞。明白？」
 
 ===Original===
 “I see. It is a little difficult to follow all the necklaces. I seemed to count about seventeen of them while you were talking, but I suppose I was wrong. Yes, I see, Comrade Threepwood, and I may say at once that you can rely on my cooperation.”
@@ -6168,7 +6112,7 @@ Psmith waved his hand deprecatingly.
 “Even if the little enterprise meets with disaster, the reflection that I did my best for the young couple will be a great consolation to me when I am serving my bit of time in Wormwood Scrubbs. It will cheer me up. The jailers will cluster outside the door to listen to me singing in my cell. My pet rat, as he creeps out to share the crumbs of my breakfast, will wonder why I whistle as I pick the morning’s oakum. I shall join in the hymns on Sundays in a way that will electrify the chaplain. That is to say, if anything goes wrong and I am what I believe is technically termed ‘copped.’ I say ‘if,’ ” said Psmith, gazing solemnly at his companion. “But I do not intend to be copped. I have never gone in largely for crime hitherto, but something tells me I shall be rather good at it. I look forward confidently to making a nice, clean job of the thing. And now, Comrade Threepwood, I must ask you to excuse me while I get the half-nelson on this rather poisonous poetry of good old McTodd’s. From the cursory glance I have taken at it, the stuff doesn’t seem to mean anything. I think the boy’s *non compos*. *You* don’t happen to understand the expression ‘Across the pale parabola of Joy,’ do you?﻿ ﻿… I feared as much. Well, pip-pip for the present, Comrade Threepwood. I shall now ask you to retire into your corner and amuse yourself for a while as you best can. I must concentrate, concentrate.”
 
 ===Chinese===
-「即便这桩小小的事业万一翻了船，想起我已为这对年轻夫妇竭尽绵力，我在沃姆伍德·斯克拉布斯监狱服刑的那段日子里，也可引为莫大慰藉。它会让我打起精神。狱卒们将聚在牢门外，听我在号子里唱歌。我的心爱的老鼠，蹑足出来分食我早餐的面包屑时，会纳闷我理早晨的麻絮怎么还吹口哨。礼拜天唱赞美诗，我的加入将让牧师先生为之触电。当然，这是说万一出了岔子，我成了行话所谓的『栽了』的这种情况。我说『万一』，」皮史密斯庄重地望着同伴。「但我并不打算栽。以往我不大涉足犯罪一行，可冥冥中有个声音告诉我，我于此道颇有天分。我满心期待把这事办得干净漂亮。现在，思里普伍德同志，恕我失陪，我得先把麦克托德老兄这册毒害人的诗拿个擒拿手。粗粗扫了几眼，这些东西似乎不知所云。我看这小子是 *non compos*（神志昏昏）。『穿越欢乐那苍白的抛物线』这个说法，*你* 该不至于懂吧？……果然不出我所料。好吧，回头再见，思里普伍德同志。现在请你退回你的角落，自行寻乐片刻。我必须全神贯注，全神贯注。」
+「即便这桩小小的事业万一翻了船，想起我已为这对年轻夫妇竭尽绵力，我在沃姆伍德·斯克拉布斯监狱服刑的那段日子里，也可引为莫大慰藉。它会让我打起精神。狱卒们将聚在牢门外，听我在号子里唱歌。我的心爱的老鼠，蹑足出来分食我早餐的面包屑时，会纳闷我理早晨的麻絮怎么还吹口哨。礼拜天唱赞美诗，我的加入将让牧师先生为之触电。当然，这是说万一出了岔子，我成了行话所谓的『栽了』的这种情况。我说『万一』，」皮史密斯庄重地望着同伴。「但我并不打算栽。以往我不大涉足犯罪一行，可冥冥中有个声音告诉我，我于此道颇有天分。我满心期待把这事办得干净漂亮。现在，思里普伍德同志，恕我失陪，我得先把麦克托德老兄这册毒害人的诗拿个擒拿手。粗粗扫了几眼，这些东西似乎不知所云。我看这小子是 神志昏昏（*non compos*）。『穿越欢乐那苍白的抛物线』这个说法，*你*该不至于懂吧？……果然不出我所料。好吧，回头再见，思里普伍德同志。现在请你退回你的角落，自行寻乐片刻。我必须全神贯注，全神贯注。」
 
 ===Original===
 And Psmith, having put his feet up on the opposite seat and reopened the mauve volume, began to read. Freddie, his mind still in a whirl, looked out of the window at the passing scenery in a mood which was a nice blend of elation and apprehension.
@@ -6218,7 +6162,7 @@ The slim and willowy female who during this brief conversation had been waiting 
 “*Maître!*”
 
 ===Chinese===
-「*Maître*！（法语：大师！）」
+「大师（*Maître*）！」
 
 ===Original===
 “I beg your pardon?” said Psmith. A young man capable of bearing himself with calm and dignity in most circumstances, however trying, he found his poise wobbling under the impact of Miss Aileen Peavey.
@@ -6314,7 +6258,7 @@ Freddie’s departure had the effect of breaking a spell. Lord Emsworth, who had
 “Don’t be silly, Clarence,” said his sister. “It’s much too dark to see flowers.”
 
 ===Chinese===
-「别傻了，克莱伦斯，」他妹妹说。「这么黑，看什么花。」
+「别傻了，克拉伦斯，」他妹妹说。「这么黑，看什么花。」
 
 ===Original===
 “I could smell ’em,” retorted his lordship argumentatively.
@@ -6494,7 +6438,7 @@ Psmith hesitated no longer. In a firm hand he wrote the words “Across the pale
 “Indeed, yes,” said Psmith. “And also by day. When I am surrounded by flowers, a sort of divine peace floods over me, and the rough, harsh world seems far away. I feel soothed, tranquil. I sometimes think, Miss Peavey, that flowers must be the souls of little children who have died in their innocence.”
 
 ===Chinese===
-「正是，正是，」皮史密斯说。「白天也美。每当身处花丛，一种神圣的安宁便漫过我的全身，粗砺严酷的尘世仿佛远在天边。我感到抚慰，恬静。皮维小姐，我有时想，花朵莫不是那些天折于纯真之中的孩童的灵魂。」
+「正是，正是，」皮史密斯说。「白天也美。每当身处花丛，一种神圣的安宁便漫过我的全身，粗砺严酷的尘世仿佛远在天边。我感到抚慰，恬静。皮维小姐，我有时想，花朵莫不是那些夭折于纯真之中的孩童的灵魂。」
 
 ===Original===
 “What a beautiful thought, Mr. McTodd!” exclaimed Miss Peavey rapturously.
@@ -6798,7 +6742,7 @@ The Efficient Baxter seemed for a moment to find some difficulty in replying.
 Freddie, alarmed, swallowed a mouthful of scrambled egg.
 
 ===Chinese===
-弗雷迪 alarmed 地咽下一口炒蛋。
+弗雷迪惊慌失措地咽下一口炒蛋。
 
 ===Original===
 “Oh, he’s a poet all right,” he said hastily.
@@ -7088,7 +7032,7 @@ Psmith eyed him patiently.
 “We will assume, for purposes of argument, that she is. Go to her and say, ‘Susan, you are a very pretty girl. What would you do if I were to kiss you?’ If she is a detective, she will reply, ‘How dare you, sir!’ or, possibly, more simply, ‘Sir!’ Whereas if she is the genuine housemaid I believe her to be and only sweeps under bureaux out of pure zeal, she will giggle and remark, ‘Oh, don’t be silly, sir!’ You appreciate the distinction?”
 
 ===Chinese===
-「咱们且为论证起见，假定她俊。走到她跟前说：『苏珊，你是个怪俊的姑娘。要是我吻你，你会怎么样？』她若是个侦探，便会答：『你好大胆，先生！』或者，也许，更简洁些：『先生！』反之，她若是我所相信的 bona fide（如假包换的）女仆，扫写字台底下纯粹出于敬业热忱，她便会咯咯一乐，说：『哦，别傻啦，先生！』个中分别，你品出来了吧？」
+「咱们且为论证起见，假定她俊。走到她跟前说：『苏珊，你是个怪俊的姑娘。要是我吻你，你会怎么样？』她若是个侦探，便会答：『你好大胆，先生！』或者，也许，更简洁些：『先生！』反之，她若是我所相信的 如假包换的女仆，扫写字台底下纯粹出于敬业热忱，她便会咯咯一乐，说：『哦，别傻啦，先生！』个中分别，你品出来了吧？」
 
 ===Original===
 “How do you know?”
@@ -7124,7 +7068,7 @@ Silence fell upon him for a space, and Psmith was well content to have it so. He
 “You have our ear once more, Comrade Threepwood,” said Psmith politely.
 
 ===Chinese===
-「你的耳朵再次归你了，思里普伍德同志，」皮史密斯彬彬有礼地说。
+「我们在洗耳恭听了，思里普伍德同志，」皮史密斯彬彬有礼地说。
 
 ===Original===
 “I say, what I really came out here to talk about was something else. I say, are you really a pal of Miss Halliday’s?”
@@ -7318,7 +7262,7 @@ Eve regarded him with frank astonishment.
 “Yes. And what is more, I am the life and soul of the party. Have you anything in the shape of luggage?”
 
 ===Chinese===
-「是啊。而且，我不但住着，还是这儿的 party 的灵魂与核心。你可有形似行李的物件？」
+「是啊。而且，我不但住着，还是这儿聚会的灵魂与核心。你可有形似行李的物件？」
 
 ===Original===
 “I nearly always take luggage when I am going to stay a month or so in the country. It’s at the back somewhere.”
@@ -7946,7 +7890,7 @@ Psmith nodded.
 “Now there,” said Psmith, “I cannot follow you. I wouldn’t call McTodd a bad name, as names go. Don’t you think there is a sort of Highland strength about it? It sounds to me like something out of ‘The Lady of the Lake’ or ‘The Lay of the Last Minstrel.’ ‘The stag at eve had drunk its fill adoon the glen beyint the hill, and welcomed with a friendly nod old Scotland’s pride, young Laird McTodd.’ You don’t think it has a sort of wild romantic ring?”
 
 ===Chinese===
-「这一点，」皮史密斯说，「我跟不上你了。论名字，麦克托德不算坏名字。你不觉得它带着一股高地人的劲道？在我听来像《湖上夫人》或者《最后吟游诗人之歌》里的什么。「暮色中雄鹿饮罢甘泉，下山来穿林过岗，颔首相迎者，苏格兰之骄傲，年轻的麦克托德少爷。」你不觉得它有一种野性的浪漫音响吗？」
+「这一点，」皮史密斯说，「我跟不上你了。论名字，麦克托德不算坏名字。你不觉得它带着一股高地人的劲道？在我听来像《湖上夫人》或者《最后吟游诗人之歌》里的什么。『暮色中雄鹿饮罢甘泉，下山来穿林过岗，颔首相迎者，苏格兰之骄傲，年轻的麦克托德少爷。』你不觉得它有一种野性的浪漫音响吗？」
 
 ===Original===
 “I ought to tell you, Mr. McTodd,” said Eve, “that I was at school with Cynthia.”
@@ -7958,7 +7902,7 @@ Psmith nodded.
 Psmith was not a young man who often found himself at a loss, but this remark gave him a bewildered feeling such as comes in dreams. It was plain to him that this delightful girl thought she had said something serious, even impressive; but for the moment it did not seem to him to make sense. He sparred warily for time.
 
 ===Chinese===
-皮史密斯并非轻易语塞的青年，可这句话给了他一种梦中才有 的茫然。他明明白白看得出，这位可爱的姑娘自以为说了句要紧话，甚至是有分量的话；可眼下这话在他听来全无意义。他谨慎地虚晃一枪，争取时间。
+皮史密斯并非轻易语塞的青年，可这句话给了他一种梦中才有的茫然。他明明白白看得出，这位可爱的姑娘自以为说了句要紧话，甚至是有分量的话；可眼下这话在他听来全无意义。他谨慎地虚晃一枪，争取时间。
 
 ===Original===
 “Indeed? With Cynthia? That must have been jolly.”
@@ -8344,7 +8288,7 @@ Psmith withdrew his ear with a touch of hauteur, but he looked at his companion 
 “Why, that was the biggest bloomer on record, as it has turned out,” said Freddie vehemently. “Baxter apparently keeps every letter that comes to the place on a file, and he’d skewered McTodd’s original letter with the rest. I mean, the one he wrote accepting the invitation to come here. And Baxter compared his handwriting with what you wrote in the Peavey’s album, and, of course, they weren’t a dam’ bit alike. And that put the lid on it.”
 
 ===Chinese===
-「嗐，事后看来，那是有史以来最大的昏招，」弗雷迪激愤地说。巴克斯特那家伙显然把这地方来的每一封信都存档，真麦克托德那封原信也跟他钉在一堆里。我是说，他答复邀请要来做客的那封。巴克斯特把他的笔迹跟你在皮维簿子上写的一对，当然，一丁点也不像。这下就盖棺定论了。」
+「嗐，事后看来，那是有史以来最大的昏招，」弗雷迪激愤地说。「巴克斯特那家伙显然把这地方来的每一封信都存档，真麦克托德那封原信也跟他钉在一堆里。我是说，他答复邀请要来做客的那封。巴克斯特把他的笔迹跟你在皮维簿子上写的一对，当然，一丁点也不像。这下就盖棺定论了。」
 
 ===Original===
 Psmith lit another cigarette and drew at it thoughtfully. He realised that he had made a tactical error in underestimating the antagonism of the Efficient One.
@@ -8426,13 +8370,13 @@ Psmith threw away his cigarette and stretched himself. During the last few momen
 From out of the scented shade of the big cedar on the lawn in front of the castle Psmith looked at the flowerbeds, jaunty and gleaming in the afternoon sun; then he looked back at Eve, incredulity in every feature.
 
 ===Chinese===
-从城堡前草坪上那株大雪树芳香的浓荫里，皮史密斯望着午后天光下明艳照人的花圃；然后他回望伊芙，满脸的不敢置信。
+从城堡前草坪上那株大雪松芳香的浓荫里，皮史密斯望着午后天光下明艳照人的花圃；然后他回望伊芙，满脸的不敢置信。
 
 ===Original===
 “I must have misunderstood you. Surely,” he said in a voice vibrant with reproach, “you do not seriously intend to *work* in weather like this?”
 
 ===Chinese===
-「我一定是听岔了。 surely，」他用饱含责备的震颤嗓音说，「你总不至于当真打算在这种天气里*干活*吧？」
+「我一定是听岔了。 想必，」他用饱含责备的震颤嗓音说，「你总不至于当真打算在这种天气里*干活*吧？」
 
 ===Original===
 “I must. I’ve got a conscience. They aren’t paying me a handsome salary﻿—a fairly handsome salary﻿—to sit about in deck-chairs.”
@@ -8570,7 +8514,7 @@ Psmith watched her disappear into the house, then seated himself once more in th
 Blandings Castle dozed in the midsummer heat like a Palace of Sleep. There had been an exodus of its inmates shortly after lunch, when Lord Emsworth, Lady Constance, Mr. Keeble, Miss Peavey, and the Efficient Baxter had left for the neighbouring town of Bridgeford in the big car, with the Hon. Freddie puffing in its wake in a natty two-seater. Psmith, who had been invited to accompany them, had declined on the plea that he wished to write a poem. He felt but a tepid interest in the afternoon’s programme, which was to consist of the unveiling by his lordship of the recently completed memorial to the late Hartley Reddish, Esq., J.P., for so many years Member of Parliament for the Bridgeford and Shifley Division of Shropshire. Not even the prospect of hearing Lord Emsworth﻿—clad, not without vain protest and weak grumbling, in a silk hat, morning coat, and sponge-bag trousers﻿—deliver a speech, had been sufficient to lure him from the castle grounds.
 
 ===Chinese===
-布兰丁斯城堡在仲夏的暑热里打着盹，活像一座睡宫。午饭刚过，宅中人便倾巢而出：埃姆斯沃思勋爵、康斯坦丝夫人、基布尔先生、皮维小姐，还有能干的巴克斯特，坐大汽车前往邻镇布里奇福德，弗雷迪少爷开着一辆时髦的双座小车，喘着白烟缀在后面。皮史密斯也在被邀之列，却推辞了，理由是要写一首诗。他对下午的节目兴味寥寥：无非是勋爵大人为新近落成的纪念碑揭幕，纪念已故的哈特利·雷迪什绅士，治安官，多年来担任什罗普郡布里奇福德与希夫利选区的下院议员。就连听埃姆斯沃思勋爵演讲的前景——他将头戴大礼帽、身穿晨礼服、足登轻薄裤， protests 与嘟囔均告无效——也不足以把他诱出城堡园子。
+布兰丁斯城堡在仲夏的暑热里打着盹，活像一座睡宫。午饭刚过，宅中人便倾巢而出：埃姆斯沃思勋爵、康斯坦丝夫人、基布尔先生、皮维小姐，还有能干的巴克斯特，坐大汽车前往邻镇布里奇福德，弗雷迪少爷开着一辆时髦的双座小车，喘着白烟缀在后面。皮史密斯也在被邀之列，却推辞了，理由是要写一首诗。他对下午的节目兴味寥寥：无非是勋爵大人为新近落成的纪念碑揭幕，纪念已故的哈特利·雷迪什绅士，治安官，多年来担任什罗普郡布里奇福德与希夫利选区的下院议员。就连听埃姆斯沃思勋爵演讲的前景——他将头戴大礼帽、身穿晨礼服、足登轻薄裤， 抗议与嘟囔均告无效——也不足以把他诱出城堡园子。
 
 ===Original===
 But at the moment when he had uttered his refusal, thereby incurring the ill-concealed envy both of Lord Emsworth and his son Freddie, the latter also an unwilling celebrant, he had supposed that his solitude would be shared by Eve. This deplorable conscientiousness of hers, this morbid craving for work, had left him at a loose end. The time and the place were both above criticism, but, as so often happens in this life of ours, he had been let down by the girl.
@@ -8848,7 +8792,7 @@ Silence reigned for awhile.
 “Nothing, Comrade Cootes. Nothing whatever. You are free to leg it hence whenever you feel disposed. In fact, the sooner you do so, the better I shall be pleased.”
 
 ===Chinese===
-「不怎么办，库茨同志。 absolutely 什么都不办。你想什么时候开溜，随时请便。实话说，你越早走，我越高兴。」
+「不怎么办，库茨同志。 绝对什么都不办。你想什么时候开溜，随时请便。实话说，你越早走，我越高兴。」
 
 ===Original===
 “Say! That’s darned good of you.”
@@ -9170,7 +9114,7 @@ Mr. Cootes started.
 “Not married?” he exclaimed in alarm.
 
 ===Chinese===
-「没嫁人吧？」他 惊慌地问。
+「没嫁人吧？」他惊慌地问。
 
 ===Original===
 “No!” cried Miss Peavey with vehemence, and shot a tender glance up at his face. “And I guess you know why, Ed.”
@@ -9706,7 +9650,7 @@ Her glance showed nothing but tender solicitude, but inwardly Miss Peavey was te
 “You **big stiff**!” said Miss Peavey. But not aloud.
 
 ===Chinese===
-「你这个**大笨蛋**！」皮维小姐说。不过没出声。
+「你这个大笨蛋！」皮维小姐说。不过没出声。
 
 ===Original===
 They walked on a few steps.
@@ -9790,7 +9734,7 @@ With something of the feelings of a long-sentence convict unexpectedly released 
 “I do indeed, Comrade Cootes,” replied Psmith. “And, if it is not an untimely question, what is the idea?”
 
 ===Chinese===
-「瞧见了， indeed，库茨同志，」皮史密斯答道。「若不算不合时宜的话——有何见教？」
+「瞧见了，确实如此，库茨同志，」皮史密斯答道。「若不算不合时宜的话——有何见教？」
 
 ===Original===
 “That,” said Mr. Cootes, “is just in case you try any funny business.” And, replacing the weapon in a handy pocket, he proceeded to slap vigorously at the region between his shoulder blades. He also wriggled with not a little animation.
@@ -10798,31 +10742,31 @@ Mr. Cootes, his head protruding unhappily from the yew tree, would have given m
 “All right, I know what you’re going to say. What happens after that, and how do I get away with the stuff? Well, the window’ll be open, and I’ll just get to it and fling the necklace out. See? There’ll be a big fuss going on in the room on account of the darkness and all that, and while everybody’s cutting up and what-the-helling, you’ll pick up your dogs and run round as quick as you can make it and pouch the thing. I guess it won’t be hard for you to locate it. The window’s just over the terrace, all smooth turf, and it isn’t real dark nights now, and you ought to have plenty of time to hunt around before they can get the lights going again.﻿ ﻿… Well, what do you think of it?” There was a brief silence.
 
 ===Chinese===
-「行了，我知道你要说什么。那之后呢？东西怎么脱手？这样：窗户开着，我凑过去，把项链往外一扔。明白？屋里那会儿正为着黑灯瞎火闹成一团，趁众人乱蹦乱骂的当口，你抬起狗腿，撒开丫子绕到前头，把货捡走。我谅你找得着。窗下就是露台，一色平草坪，眼下夜里又不算真黑，在他们把灯鼓捣亮之前，你工夫足着呢。……怎么样，你给评评？」
+「行了，我知道你要说什么。那之后呢？东西怎么脱手？这样：窗户开着，我凑过去，把项链往外一扔。明白？屋里那会儿正为着黑灯瞎火闹成一团，趁众人乱蹦乱骂的当口，你抬起狗腿，撒开丫子绕到前头，把货捡走。我谅你找得着。窗下就是露台，一色平草坪，眼下夜里又不算真黑，在他们把灯鼓捣亮之前，你工夫足着呢。……怎么样，你给评评？」一阵短暂的沉默。
 
 ===Original===
 “Liz,” said Mr. Cootes at length.
 
 ===Chinese===
-一阵短暂的沉默。
+「莉兹，」库茨先生终于开口。
 
 ===Original===
 “Is it or is it not,” demanded Miss Peavey, “a ball of fire?”
 
 ===Chinese===
-「莉兹，」库茨先生终于开口。
+「它是不是，」皮维小姐质问，「一团火？」
 
 ===Original===
 “Liz,” said Mr. Cootes, and his voice was husky with such awe as some young officer of Napoleon’s staff might have felt on hearing the details of the latest plan of campaign, “Liz, I’ve said it before, and I’ll say it again. When it comes to the smooth stuff, old girl, you’re the oyster’s eyetooth!”
 
 ===Chinese===
-「它是不是，」皮维小姐质问，「一团火？」
+「莉兹，」库茨先生说，嗓音因敬畏而沙哑，堪比拿破仑帐下某位青年军官聆听最新作战方案时的滋味，「莉兹，这话我说过，还要再说。论玩得漂亮，老姑娘，你是牡蛎的獠牙！」
 
 ===Original===
 And, reaching out an arm from the recesses of the yew, he took Miss Peavey’s hand in his and gave it a tender squeeze. A dreamy look came into the poetess’s fine eyes, and she giggled a little. Dumbbell though he was, she loved this man.
 
 ===Chinese===
-「莉兹，」库茨先生说，嗓音因敬畏而沙哑，堪比拿破仑帐下某位青年军官聆听最新作战方案时的滋味，「莉兹，这话我说过，还要再说。论玩得漂亮，老姑娘，你是牡蛎的獠牙！」说着，他从紫杉深处伸出一条胳膊，把皮维小姐的手握进手里，温柔地捏了捏。女诗人那双秀眼里漾起梦意，她轻轻咯咯了两声。笨蛋归笨蛋，她爱这个男人。
+说着，他从紫杉深处伸出一条胳膊，把皮维小姐的手握进手里，温柔地捏了捏。女诗人那双秀眼里漾起梦意，她轻轻咯咯了两声。笨蛋归笨蛋，她爱这个男人。
 
 ### II / II
 
@@ -11052,7 +10996,7 @@ She was not looking at him, for she had developed a habit of not looking at him 
 “No, no!” said Freddie despairingly. She was not usually so dense as this. He had always looked on her as a dashed clever girl. “I mean *me*.”
 
 ===Chinese===
-「不不！」弗雷迪绝望地说。她平时没有这么迟钝呀。他一向当地是个聪明透顶的姑娘。「我是说*我*。」
+「不不！」弗雷迪绝望地说。她平时没有这么迟钝呀。他一向当她是个聪明透顶的姑娘。「我是说*我*。」
 
 ===Original===
 Eve sighed. She had hoped to avert the inevitable.
@@ -11166,13 +11110,13 @@ Freddie repeated the observation. When it had been flashed on the screen as a sp
 “Because, look here, I’m going to have quite a good deal of money at any moment. It’s more or less of a secret, you know﻿—in fact a pretty deadish secret﻿—so keep it dark, but Uncle Joe is going to give me a couple of thousand quid. He promised me. Two thousand of the crispest. Absolutely!”
 
 ===Chinese===
-「因为，你听我说，我不定哪会儿就有一大笔钱了。这事多少算个秘密，你知道——实际上瞒得挺死——所以别外传，乔姨父要给我两千镑。他许了愿的。两千张最脆的票子。妥妥的！」
+「因为，你听我说，我不定哪会儿就有一大笔钱了。这事多少算个秘密，你知道——实际上瞒得挺死——所以别外传，乔叔要给我两千镑。他许了愿的。两千张最脆的票子。妥妥的！」
 
 ===Original===
 “Uncle Joe?”
 
 ===Chinese===
-「乔姨父？」
+「乔叔？」
 
 ===Original===
 “*You* know. Old Keeble. He’s going to give me a couple of thousand quid, and then I’m going to buy a partnership in a bookie’s business and simply coin money. Stands to reason, I mean. You can’t help making your bally fortune. Look at all the mugs who are losing money all the time at the races. It’s the bookies that get the stuff. A pal of mine who was up at Oxford with me is in a bookie’s office, and they’re going to let me in if I﻿ ﻿…”
@@ -11426,7 +11370,7 @@ Ordinarily Joseph Keeble was accustomed to show an iron front to hairdressers wh
 Mr. Keeble, as he sat in the barber’s chair going over this letter in his mind, had groaned in spirit, while Jno. Banks with gleaming eyes did practically what he liked with the heliotrope bottle. Not for the first time since the formation of their partnership, Joseph Keeble was tormented with doubts as to his wisdom in entrusting a commission so delicate as the purloining of his wife’s diamond necklace to one of his nephew Freddie’s known feebleness of intellect. Here, he told himself unhappily, was a job of work which would have tested the combined abilities of a syndicate consisting of Charles Peace and the James Brothers, and he had put it in the hands of a young man who in all his life had only once shown genuine inspiration and initiative﻿—on the occasion when he had parted his hair in the middle at a time when all the other members of the Bachelors’ Club were brushing it straight back. The more Mr. Keeble thought of Freddie’s chances, the slimmer they appeared. By the time Jno. Banks had released him from the spotted apron he was thoroughly pessimistic, and as he passed out of the door, “so perfumed that the winds were lovesick with him,” his estimate of his colleague’s abilities was reduced to a point where he began to doubt whether the stealing of a mere milk-can was not beyond his scope. So deeply immersed was he in these gloomy thoughts that Eve had to call his name twice before he came out of them.
 
 ===Chinese===
-基布尔先生坐在理发椅里，心里把这封信前后过堂，灵魂里不住呻吟；约·班克斯眼睛雪亮，拿那瓶天芥菜花水由着性子施展。自打合伙以来，约瑟夫·基布尔已经不是头一回犯嘀咕：把偷老婆钻石项链这样一桩精细入微的差事，托付给外甥弗雷迪那众所周知的智力水准，是否失算。他郁郁地想，这活儿拿去考「和平的佩斯」加詹姆斯兄弟帮联营的合力，都算艰险，他却交在了一个青年手里——此人平生只显过一回真正的灵感和魄力，就是全体单身汉俱乐部同好都往后梳头那年，他把头发中分。基布尔先生越掂量弗雷迪的胜算，胜算越薄。到约·班克斯解下他那条斑点围布时，他已经彻底悲观；他跨出门去，「香喷喷地，连风都为他害起相思」，他对同事能力的评估已跌落到怀疑连偷一只奶桶都非其力所能及。他沉在这堆阴郁念头里出不来，伊芙喊了两遍他的名字才把他喊醒。
+基布尔先生坐在理发椅里，心里把这封信前后过堂，灵魂里不住呻吟；约·班克斯眼睛雪亮，拿那瓶天芥菜花水由着性子施展。自打合伙以来，约瑟夫·基布尔已经不是头一回犯嘀咕：把偷老婆钻石项链这样一桩精细入微的差事，托付给外甥弗雷迪那众所周知的智力水准，是否失算。他郁郁地想，这活儿拿去考查尔斯·皮斯加詹姆斯兄弟帮联营的合力，都算艰险，他却交在了一个青年手里——此人平生只显过一回真正的灵感和魄力，就是全体单身汉俱乐部同好都往后梳头那年，他把头发中分。基布尔先生越掂量弗雷迪的胜算，胜算越薄。到约·班克斯解下他那条斑点围布时，他已经彻底悲观；他跨出门去，「香喷喷地，连风都为他害起相思」，他对同事能力的评估已跌落到怀疑连偷一只奶桶都非其力所能及。他沉在这堆阴郁念头里出不来，伊芙喊了两遍他的名字才把他喊醒。
 
 ===Original===
 “Miss Halliday?” he said apologetically. “I beg your pardon. I was thinking.”
@@ -11528,7 +11472,7 @@ The afternoon was warm, but not warm enough to account for the moistness of Mr.�
 “Yes, Phyllis told me something about that. I can see that it is a difficult position for you. But, Mr. Keeble, surely, surely if you can manage to give Freddie Threepwood two thousand pounds to start a bookmaker’s business﻿ ﻿…”
 
 ===Chinese===
-「是的，菲利斯跟我说了些。我明白您左右为难。可是，基布尔先生， 说真的，说真的，您既然能挤出两千镑给弗雷迪·思里普伍德去开庄家生意……」
+「是的，菲利斯跟我说了些。我明白您左右为难。可是，基布尔先生，说真的，说真的，您既然能挤出两千镑给弗雷迪·思里普伍德去开庄家生意……」
 
 ===Original===
 Her words were cut short by a strangled cry from her companion. Sheer panic was in his eyes now, and in his heart an overwhelming regret that he had ever been fool enough to dabble in crime in the company of a mere animated talking-machine like his nephew Freddie. This girl knew! And if she knew, how many others knew? The young imbecile had probably babbled his hideous secret into the ears of every human being in the place who would listen to him.
@@ -11642,7 +11586,7 @@ Something in Eve’s astonished gaze seemed to smite Mr. Keeble.
 “Don’t you *know*?” he broke off.
 
 ===Chinese===
-「您*不知道*？」他收住话头。
+「你*不知道*？」他收住话头。
 
 ===Original===
 “Know? Know what?”
@@ -11812,7 +11756,7 @@ As far as the darkness would permit, Psmith subjected Eve to an inquiring glance
 It was a change from “Yes,” but that was the best that could be said of it. A good deal of discouragement was always required to damp Psmith, but he could not help feeling a slight diminution of buoyancy. However, he kept on trying.
 
 ===Chinese===
-好歹是从「是」换成了「不」。浇灭皮史密斯向来需要相当剂量的挫折，但他还是觉出 buoyancy 略有折损。然而他接着试。
+好歹是从「是」换成了「不」。浇灭皮史密斯向来需要相当剂量的挫折，但他还是觉出兴致略有折损。然而他接着试。
 
 ===Original===
 “You show your usual sterling good sense,” he said approvingly. “A scalier method of passing the scented summer night could hardly be hit upon.” He abandoned the topic of the reading. It did not grip. That was manifest. It lacked appeal. “I went to Market Blandings this afternoon, too,” he said. “Comrade Baxter informed me that you had gone thither, so I went after you. Not being able to find you, I turned in for half an hour at the local moving-picture palace. They were showing Episode Eleven of a serial. It concluded with the heroine, kidnapped by Indians, stretched on the sacrificial altar with the high-priest making passes at her with a knife. The hero meanwhile had started to climb a rather nasty precipice on his way to the rescue. The final picture was a closeup of his fingers slipping slowly off a rock. Episode Twelve next week.”
@@ -11932,7 +11876,7 @@ Psmith, though obsessed with a disquieting feeling that he was fighting in the l
 Eve drew her hand away. She swung round, and the battery of her indignant gaze raked him furiously.
 
 ===Chinese===
-伊芙把手抽了回去。她猛一转身，愤慨的目光像一排炮， 怒不可遏地把他犁了个遍。
+伊芙把手抽了回去。她猛一转身，愤慨的目光像一排炮，怒不可遏地把他犁了个遍。
 
 ===Original===
 “I saw Cynthia,” she said, “and she told me that her husband was in Paris.”
@@ -12100,7 +12044,7 @@ Eve’s eyes opened wider. She had supposed herself incapable of further astonis
 “I merely say ‘Think it over.’ It is nothing to cause you mental distress. Other men love you. Freddie Threepwood loves you. Just add me to the list. That is all I ask. Muse on me from time to time. Reflect that I may be an acquired taste. You probably did not like olives the first time you tasted them. Now you probably do. Give me the same chance you would an olive. Consider, also, how little you actually have against me. What, indeed, does it amount to, when you come to examine it narrowly? All you have against me is the fact that I am not Ralston McTodd. Think how comparatively few people *are* Ralston McTodd. Let your meditations proceed along these lines and﻿ ﻿…”
 
 ===Chinese===
-「我只说一句：『考虑考虑。』此事不致引起你精神上的痛苦。别的男人也爱你。弗雷迪·思里普伍德爱你。把我添进名单就行。这是我全部的请求。不时把我掂量掂量。想想我也许得像后天后养的那类口味。你头一回吃橄榄多半也不喜欢。如今八成喜欢了。请给我橄榄的同等待遇。再想想，你指控我的事实又有多少。仔细盘点起来，究竟算得了什么呢？你指控我的全部事实，无非我不是拉尔斯顿·麦克托德。想想看，天下*是*拉尔斯顿·麦克托德的人何其少也。让你的沉思沿此推进，那么……」
+「我只说一句：『考虑考虑。』此事不致引起你精神上的痛苦。别的男人也爱你。弗雷迪·思里普伍德爱你。把我添进名单就行。这是我全部的请求。不时把我掂量掂量。想想我也许属于那种后天养成的口味。你头一回吃橄榄多半也不喜欢。如今八成喜欢了。请给我橄榄的同等待遇。再想想，你指控我的事实又有多少。仔细盘点起来，究竟算得了什么呢？你指控我的全部事实，无非我不是拉尔斯顿·麦克托德。想想看，天下*是*拉尔斯顿·麦克托德的人何其少也。让你的沉思沿此推进，那么……」
 
 ===Original===
 He broke off, for at this moment the individual who had come out of the front door a short while back loomed beside them, and the glint of starlight on glass revealed him as the Efficient Baxter.
@@ -12294,7 +12238,7 @@ The pleasant-faced young woman whom he addressed laid down her knitting.
 “Mister Blooming Baxter. When you’ve been here a little longer you’ll know that he’s the feller that owns the place. How he got it I don’t know. Found it,” said Thomas satirically, “in his Christmas stocking, I expect. Anyhow, you’re to go up.”
 
 ===Chinese===
-「 开花儿的巴克斯特先生。你在这儿待久点就知道，这地方归他所有。怎么到手的我不清楚。圣诞袜子里捡的，」托马斯讥诮地说，「八成。总之，让你上去。」
+「开花儿的巴克斯特先生。你在这儿待久点就知道，这地方归他所有。怎么到手的我不清楚。圣诞袜子里捡的，」托马斯讥诮地说，「八成。总之，让你上去。」
 
 ===Original===
 Thomas’s fellow-footman, Stokes, a serious-looking man with a bald forehead, shook that forehead solemnly.
@@ -12886,7 +12830,7 @@ Day dawns early in the summer months, and already a sort of unhealthy pallor had
 There they stood, side by side, round and inviting, each with a geranium in its bed of mould. Fifteen flowerpots. There had originally been sixteen, but Baxter knew nothing of that. All he knew was that he was on the trail.
 
 ===Chinese===
-它们列队立在那里，只挨肩并肩，圆滚滚，惹人下手，每盆土床上各栽着一株天竺葵。十五只花盆。原本是十六只，但这巴克斯特无从知晓。他只知道：线索到了他手上。
+它们列队立在那里，挨肩并肩，圆滚滚，惹人下手，每盆土床上各栽着一株天竺葵。十五只花盆。原本是十六只，但这巴克斯特无从知晓。他只知道：线索到了他手上。
 
 ===Original===
 The quest for buried treasure is one which right through the ages has exercised an irresistible spell over humanity. Confronted with a spot where buried treasure may lurk, men do not stand upon the order of their digging; they go at it with both hands. No solicitude for his employer’s geraniums came to hamper Rupert Baxter’s researches. To grasp the first flowerpot and tilt out its contents was with him the work of a moment. He scrabbled his fingers through the little pile of mould﻿ ﻿…
@@ -12940,7 +12884,7 @@ All that Rupert Baxter wanted in this world now was bed. The clock over the stab
 Nothing happened. Whoever was sleeping up there continued to sleep. The sky had turned pink, birds were twittering in the ivy, other birds had begun to sing in the bushes. All Nature, in short, was waking﻿—except the unseen sluggard up in that room.
 
 ===Chinese===
-毫无动静。上头睡着的那位照睡。天已转粉，常春藤里鸟声啁啾，灌木丛里又有别的鸟开了腔。总而言之，整个大自然都醒了一只除了那屋里那位看不见的懒虫。
+毫无动静。上头睡着的那位照睡。天已转粉，常春藤里鸟声啁啾，灌木丛里又有别的鸟开了腔。总而言之，整个大自然都醒了——除了那屋里那位看不见的懒虫。
 
 ===Original===
 He threw another pebble﻿ ﻿…
@@ -14127,7 +14071,7 @@ She had, and it was one which had only in this instant come to her. Until now, t
 “Told you all about it?” Freddie was muttering pallidly. He had never had a very high opinion of his Uncle Joseph’s mentality, but he had supposed him capable of keeping a thing like that to himself. He was, indeed, thinking of Mr. Keeble almost the identical thoughts which Mr. Keeble in the first moments of his interview with Eve in Market Blandings had thought of him. And these reflections brought much the same qualms which they had brought to the elder conspirator. Once these things got talked about, mused Freddie agitatedly, you never knew where they would stop. Before his mental eye there swam a painful picture of his Aunt Constance, informed of the plot, tackling him and demanding the return of her necklace. “Told you all about it?” he bleated, and, like Mr. Keeble, mopped his brow.
 
 ===Chinese===
-「原原本本全告诉你了？」弗雷迪面色发白地喃喃。他素来对他舅约瑟夫的脑子估价不高，但总以为他还守得住这样的秘密。的确，他此刻对基布尔先生的所思所想，与基布尔先生在布兰丁斯集镇同伊芙会晤的头几分钟里对他的所思所想，几乎一字不差。而这些念头带来的忐忑，也与年长那位阴谋家当时所差的无几。这些事一旦传开了，弗雷迪激动地寻思，天知道会传到哪步。他眼前浮起一幅痛心的画面：康斯坦丝姑妈获悉了全盘密谋，揪住他讨还项链。「原原本本全告诉你了？」他哀声说，并且同基布尔先生一样，抹起了脑门。
+「原原本本全告诉你了？」弗雷迪面色发白地喃喃。他素来对约瑟夫叔的脑子估价不高，但总以为他还守得住这样的秘密。的确，他此刻对基布尔先生的所思所想，与基布尔先生在布兰丁斯集镇同伊芙会晤的头几分钟里对他的所思所想，几乎一字不差。而这些念头带来的忐忑，也与年长那位阴谋家当时所差的无几。这些事一旦传开了，弗雷迪激动地寻思，天知道会传到哪步。他眼前浮起一幅痛心的画面：康斯坦丝姑妈获悉了全盘密谋，揪住他讨还项链。「原原本本全告诉你了？」他哀声说，并且同基布尔先生一样，抹起了脑门。
 
 ===Original===
 “It’s all right,” said Eve impatiently. “It’s quite all right. He asked me to steal the necklace, too.”
@@ -14379,7 +14323,7 @@ Eve crushed down her impatience once more.
 “Well, then, it’s jolly well the best thing that could possibly have happened, because I got him here to pinch it for Uncle Joseph.”
 
 ===Chinese===
-「那敢情好啊，天底下再顺没有的事了，因为正是我把他弄来替约瑟夫姨父偷的呀。」
+「那敢情好啊，天底下再顺没有的事了，因为正是我把他弄来替约瑟夫叔偷的呀。」
 
 ===Original===
 “What!”
@@ -14481,7 +14425,7 @@ Freddie marshalled his thoughts.
 “Well, let’s see. Well, to start with, I told Uncle Joe I would pinch the necklace and slip it to him, and he said if I did he’d give me a thousand quid. As a matter of fact, he made it two thousand, and very decent of him, I thought it. Is that straight?”
 
 ===Chinese===
-「这个，咱们这么着。首先，我跟乔姨父说我去偷项链、转手给他，他说我办成了就给我一千镑。实际上他给的是两千，我觉得他够意思。这笔账对不？」
+「这个，咱们这么着。首先，我跟乔叔说我去偷项链、转手给他，他说我办成了就给我一千镑。实际上他给的是两千，我觉得他够意思。这笔账对不？」
 
 ===Original===
 “Yes.”
@@ -14995,7 +14939,7 @@ Eve laughed shortly.
 “I took it for granted that you had come to fulfil your kindly promise of doing the place up a bit. Will you be wounded if I say frankly that I preferred it the way it was before? All this may be the last word in ultramodern interior decoration, but I suppose I am old-fashioned. The whisper flies round Shropshire and adjoining counties, ‘Psmith is hidebound. He is not attuned to up-to-date methods.’ Honestly, don’t you think you have rather unduly stressed the bizarre note? This soot﻿ ﻿… these dead bats﻿ ﻿…”
 
 ===Chinese===
-「我本想当然地以为，你是来兑现你好心的承诺，把这地方拾掴拾掴。倘我直言更喜欢原先的样子，你可会见怪？这一切兴许是超现代室内装修的最新境界，但我大概是个老古板。耳语正飞遍什罗普郡及邻近各郡：『皮史密斯脑子僵化。他不合时务。』说老实话，你不觉得这古怪的调子上得太重了吗？这些烟灰……这些死蝙蝠……」
+「我本想当然地以为，你是来兑现你好心的承诺，把这地方拾掇拾掇。倘我直言更喜欢原先的样子，你可会见怪？这一切兴许是超现代室内装修的最新境界，但我大概是个老古板。耳语正飞遍什罗普郡及邻近各郡：『皮史密斯脑子僵化。他不合时务。』说老实话，你不觉得这古怪的调子上得太重了吗？这些烟灰……这些死蝙蝠……」
 
 ===Original===
 “I have come to get that necklace.”
@@ -15271,7 +15215,7 @@ Eve ran her fingers almost lovingly through the jewels as they lay before her on
 “**Hey**!”
 
 ===Chinese===
-「**喂**！」
+「喂！」
 
 ===Original===
 Eve let the necklace fall with a cry. Psmith spun round. In the doorway stood Mr. Edward Cootes, pointing a pistol.
@@ -15543,7 +15487,7 @@ Mr. Cootes’, on the other hand, was beating with a dangerous quickness. Swift
 Mr. Cootes picked himself up painfully. His head was singing. He looked at the revolvers, blinked, opened his mouth and shut it again. He was oppressed with a sense of defeat. Nature had not built him for a man of violence. Peaceful manipulation of a pack of cards in the smoke-room of an Atlantic liner was a thing he understood and enjoyed: rough-and-tumble encounters were alien to him and distasteful. As far as Mr. Cootes was concerned, the war was over.
 
 ===Chinese===
-库茨先生艰难地爬起来。他脑袋嗡嗡作响。他看看双枪，眨眨眼，张开嘴，又合上。他被挫败感压弯了。老天爷没把他造成暴力型人才。在「大西洋」号吸烟室里温文尔雅地摆弄一副纸牌，是他懂行而享受的营生：拳脚相加的混战，于他既陌生又倒胃。就库茨先生而言，战争结束了。
+库茨先生艰难地爬起来。他脑袋嗡嗡作响。他看看双枪，眨眨眼，张开嘴，又合上。他被挫败感压弯了。老天爷没把他造成暴力型人才。在大西洋邮轮的吸烟室里温文尔雅地摆弄一副纸牌，是他懂行而享受的营生：拳脚相加的混战，于他既陌生又倒胃。就库茨先生而言，战争结束了。
 
 ===Original===
 But Miss Peavey was a woman of spirit. Her hat was still in the ring. She clutched the necklace in a grasp of steel, and her fine eyes glared defiance.
@@ -15853,7 +15797,7 @@ Psmith beamed encouragingly.
 The golden stillness of a perfect summer morning brooded over Blandings Castle and its adjacent pleasure-grounds. From a sky of unbroken blue the sun poured down its heartening rays on all those roses, pinks, pansies, carnations, hollyhocks, columbines, larkspurs, London pride and Canterbury bells which made the gardens so rarely beautiful. Flannelled youths and maidens in white serge sported in the shade; gay cries arose from the tennis-courts behind the shrubbery; and birds, bees, and butterflies went about their business with a new energy and zip. In short, the casual observer, assuming that he was addicted to trite phrases, would have said that happiness reigned supreme.
 
 ===Chinese===
-一个完美夏日清晨的金色静谧，笼罩着布兰丁斯城堡及其左近的园林。太阳从万里无云的碧空倾下暖人的光芒，照拂着玫瑰、石竹、三色堇、康乃馨、蜀葵、耧斗菜、飞燕草、虎耳草和坎特伯雷钟——正是它们把花园妆点得这般罕有的美丽。法兰绒装的青年与白呢料的姑娘们在树荫里嬉戏；灌木网球场后欢声四起；鸟、蜂、蝶以崭新的劲头与锐气各忙各的营生。总而言之，一个爱用俗套话的随便什么旁观者，就会说：幸福君临一切。
+一个完美夏日清晨的金色静谧，笼罩着布兰丁斯城堡及其左近的园林。太阳从万里无云的碧空倾下暖人的光芒，照拂着玫瑰、石竹、三色堇、康乃馨、蜀葵、耧斗菜、飞燕草、虎耳草和坎特伯雷钟——正是它们把花园妆点得这般罕有的美丽。法兰绒装的青年与白呢料的姑娘们在树荫里嬉戏；灌木丛后的网球场欢声四起；鸟、蜂、蝶以崭新的劲头与锐气各忙各的营生。总而言之，一个爱用俗套话的随便什么旁观者，就会说：幸福君临一切。
 
 ===Original===
 But happiness, even on the finest mornings, is seldom universal. The strolling youths and maidens were happy; the tennis-players were happy; the birds, bees, and butterflies were happy. Eve, walking in pleasant meditation on the terrace, was happy. Freddie Threepwood was happy as he lounged in the smoking-room and gloated over the information, received from Psmith in the small hours, that his thousand pounds was safe. Mr. Keeble, writing to Phyllis to inform her that she might clinch the purchase of the Lincolnshire farm, was happy. Even Head-gardener Angus McAllister was as happy as a Scotsman can ever be. But Lord Emsworth, drooping out of the library window, felt only a nervous irritation more in keeping with the blizzards of winter than with the only fine July that England had known in the last ten years.
@@ -16345,7 +16289,7 @@ His lordship’s mouth opened feebly.
 “I’ve been meaning to tell you about that,” said Psmith amiably. “It is quite true. I am not Ralston McTodd.”
 
 ===Chinese===
-「我一直打算把这事告诉你来着，」皮史密斯和蔼地说。千真万确。我不是拉尔斯顿·麦克托德。」
+「我一直打算把这事告诉你来着，」皮史密斯和蔼地说。「千真万确。我不是拉尔斯顿·麦克托德。」
 
 ===Original===
 “You﻿—you admit it!”
@@ -16687,7 +16631,7 @@ Freddie’s tone was cordiality itself. As far as Freddie was concerned, all tha
 “I’ve just seen Uncle Joe. He’s going to cough up the money he promised me.”
 
 ===Chinese===
-「我刚见了乔姨父。他答应我的钱，要掏了。」
+「我刚见了乔叔。他答应我的钱，要掏了。」
 
 ===Original===
 “I congratulate you.”

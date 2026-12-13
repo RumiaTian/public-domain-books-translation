@@ -1,4 +1,4 @@
-## Scene XVI / 第十六章
+## Scene XVI / 第十六幕
 ===Original===
 
 Scene﻿—A churchyard.

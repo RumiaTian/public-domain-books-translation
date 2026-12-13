@@ -22,11 +22,11 @@ And now she had dropped down on him from heaven. They were alone together with t
 
 “I love rough weather,” said Ann, lifting her face to the wind. Her eyes were very bright. She was beyond any doubt or question the only girl on earth. “Poor aunt Nesta doesn’t. She was bad enough when it was quite calm, but this storm has finished her. I’ve just been down below, trying to cheer her up.”
 ===Chinese===
-启航以来，他几乎没有跟她攀谈的机会。她不是在陪罗洛散步，就是在跟图姆布尔玩沙狐球，再不就是在下层舱里照料一位晕船晕成慢性的姨妈——言谈之间称作「可怜的内斯塔姨妈」。吉米有时在吸烟室里瞧见那位小个子男人——想必是她的姨父——还有一回在艇甲板一个僻静角落撞见那胖小子，正从一支雪茄的余威里缓过劲儿来。可除了这些照面，这一家人疏远得就好像他压根儿没见过安似的——更别提救过她的命了。
+启航以来，他几乎没有跟她攀谈的机会。她不是在陪罗洛散步，就是在跟图姆布尔玩沙狐球，再不就是在下层舱里照料一位晕船晕成慢性的婶婶——言谈之间称作「可怜的内斯塔婶婶」。吉米有时在吸烟室里瞧见那位小个子男人——想必是她的叔叔——还有一回在艇甲板一个僻静角落撞见那胖小子，正从一支雪茄的余威里缓过劲儿来。可除了这些照面，这一家人疏远得就好像他压根儿没见过安似的——更别提救过她的命了。
 
 而现在，她竟从天上降落到了他身边。他们俩单独待在一起，守着这又好又干净的风和提神的浪沫。罗洛、克拉伦斯、德怀特和图姆布尔，更不必说埃德加或者说不定是泰迪，统统待在下面——他希望，正在咽气。整个世界归他们俩独享。
 
-「我爱恶劣的天气，」安迎着风仰起脸说。她的眼睛亮极了。她毫无疑问、无可争议地是世上独一无二的姑娘。「可怜的内斯塔姨妈可不爱。风平浪静的时候她就够受的了，这场风暴干脆把她了结了。我刚从下面上来，正试着给她打气。」
+「我爱恶劣的天气，」安迎着风仰起脸说。她的眼睛亮极了。她毫无疑问、无可争议地是世上独一无二的姑娘。「可怜的内斯塔婶婶可不爱。风平浪静的时候她就够受的了，这场风暴干脆把她了结了。我刚从下面上来，正试着给她打气。」
 
 ===Original===
 Jimmy thrilled at the picture. Always fascinating, Ann seemed to him at her best in the role of ministering angel. He longed to tell her so, but found no words. They reached the end of the deck, and turned. Ann looked up at him.

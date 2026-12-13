@@ -11,15 +11,14 @@ Jerry Vanning, earth state investigator, moved his stocky body uneasily. He had 
 
 The consul mopped his sweating, beefy face and cursed Venusian air-conditioning units. “Who is this guy Callahan, anyway?” he asked. “I’ve heard a little﻿—but we don’t get much news on the frontier.”
 ===Chinese===
+
 地球领事古德诺（Goodenow）把一叠缩微胶片丢给范宁（Vanning），说道：“你疯了。你要找的人不在这儿。只有十足的蠢货才会来金星——也别问我为什么还待在这儿。你以为能找到一个躲藏在这颗行星上的逃犯，这想法本身就是疯了。”
 
 地球政府调查员杰里·范宁（Jerry Vanning）不安地挪动着他那敦实的身躯。他头疼。自从飞船在金星那豌豆汤般浓稠的大气里、在狂烈的飓风漩涡中惊险降落以来，这头疼就一直缠着他。他费了些力气，才把视线对准古德诺递来的缩微投影仪（micro-projector），拧动那个小小的开关。盒子里，一张脸孔跃然显现。他叹了口气，把另一张护照胶片换上去。他从没见过这个人。
 
 “例行排查，”他耐心地说，“我得到线报，说卡拉汉（Callahan）正往这儿来，我们冒不起这个险。”
 
-领事抹了抹那张汗涔涔的肥脸，咒骂了几句金星人的空调设备。“话说回来，这个卡拉汉到底是个什么人物？”他问，“我略有所闻——不过边疆这地方，消息向来闭塞。”
-
----
+领事抹了抹那张汗涔涔的肥脸，咒骂了几句金星的空调设备。“话说回来，这个卡拉汉到底是个什么人物？”他问，“我略有所闻——不过边疆这地方，消息向来闭塞。”
 
 ===Original===
 “Political refugee,” Vanning said, busy with the projector. “Potentially, one of the most dangerous men in the System. Callahan started his career as a diplomat, but there wasn’t enough excitement for him.”
@@ -46,8 +45,6 @@ Vanning jerked his thumb toward a window. “The jungle﻿—”
 
 “见鬼，才不会！”领事斩钉截铁地说，“金星，范宁先生，*可不是*地球。我们这儿零零星星总共两百来个定居点，其余全是沼泽和山。有人失踪了，我们等上几天，然后开出一张死亡证明。因为地球人一旦离开定居点，死期就到了。”
 
----
-
 ===Original===
 “So?”
 
@@ -73,8 +70,6 @@ Vanning looked up. “I’ve heard of that. Just what﻿—”
 
 “没人知道，”古德诺说着，绝望地耸了耸肩，“是一种病毒。大概，是一种滤过性病毒。自从金星被殖民以来，科学家一直在研究它。土著也会染上。有的得，有的不得。地球人也一样。你会觉得自己正在崩溃——然后，突然之间——你就往北去了。走进沼泽。一去不返。那就是你的下场。”
 
----
-
 ===Original===
 “Funny!”
 
@@ -91,8 +86,6 @@ Vanning looked up. “I’ve heard of that. Just what﻿—”
 “北边有什么？”
 
 “沼泽吧，我猜。我哪儿知道？我们没有任何手段去查证。我们飞不了，而探险队说，那边除了金星惯常的那套地狱景象，什么也没有。但愿——”
-
----
 
 ===Original===
 “Oh-oh!” Vanning sat up, peering into the projector. “Wait a minute, Goodenow. I think﻿—”
@@ -119,8 +112,6 @@ Goodenow blinked. “I’ll be blowed. I’ve seen the man a dozen times, and I�
 
 古德诺直眨眼。“真是活见鬼。这人我见过十几次，本来我都敢发誓……啧！既然你这么肯定——”
 
----
-
 ===Original===
 “I’m sure.” Vanning referred to the records. “Staying at the Star Palace, eh? Okay, I’ll be pushing off.”
 
@@ -141,8 +132,6 @@ Frontier town, Vanning thought, as he glanced around. Chicago must have looked l
 只有头顶那片灰蒙蒙、看久了刺得眼睛发酸的涌动，还有一阵阵扑上你汗湿皮肤的暖湿的风。还有从丛林里飘来的硫磺气味——死水的臭气、腐烂的味道，以及那些长得病态发白的东西散出的气息。
 
 边疆小镇，范宁环顾四周时心想。早年的芝加哥想必就是这副模样——街道未铺路面，买卖是镇子存在的唯一理由。可金星着陆镇（Venus Landing）永远不会长成第二个芝加哥。几千个灵魂，在重重可怕的困境下劳作，永远惧怕着那意味着死亡的北迁热。……
-
----
 
 ===Original===
 Muddy streets, wooden sidewalks already rotting, metal buildings, of two stories at most, long, low hydroponic sheds, a dull, hot apathy that hung over everything﻿—that was Venus Landing. A few natives shuffled past on their snowshoe feet, looking fat and wet, as though made out of wax that had begun to run.
@@ -165,8 +154,6 @@ The Star Palace was a down-at-the-heels plastic building, stained and discolored
 
 “唉，见鬼，”领事绝望地说着，转向范宁。“就是这么回事。热病一旦上身，人就疯了，什么招都使得出来，一门心思要挣脱开往北走。利斯特是个不错的小伙子。本来打算下个圣诞节回地球去的。”
 
----
-
 ===Original===
 Vanning looked at the clerk. “A man named Jerome Bentley’s staying here.”
 
@@ -183,8 +170,6 @@ Vanning looked at the clerk. “A man named Jerome Bentley’s staying here.”
 “好，”领事说，“他要是回来了，就打到我办公室。但别告诉他我们问起过他。”
 
 “好嘞。”办事员重新心不在焉地打量起天花板。范宁和古德诺走了出去。
-
----
 
 ===Original===
 “Where now?”
@@ -211,8 +196,6 @@ They couldn’t find Callahan. A few men said that they had seen him earlier tha
 
 “他——嗯。他看上去……很不对劲。”
 
----
-
 ===Original===
 The consul sucked in his breath. “I wonder. Let’s go out that way, Vanning.”
 
@@ -233,8 +216,6 @@ Goodenow shook his head doubtfully.
 “拿回那份条约之前，销不了，”范宁低吼道。
 
 古德诺将信将疑地摇了摇头。
-
----
 
 ===Original===
 The buildings grew sparser and ceased at the edge of the pale forest. Broad-leafed jungle growths sprang from moist black soil. The ricksha stopped; the native chattered in his own tongue.
@@ -261,8 +242,6 @@ Vanning nodded. “He didn’t come back by this route.”
 
 “他根本就没回来，”古德诺没好气地说，“这是一条有去无回的路。”
 
----
-
 ===Original===
 “Well, I’m going after him.”
 
@@ -287,8 +266,6 @@ Vanning nodded. “He didn’t come back by this route.”
 “不必，”范宁说，“我不想浪费时间。我现在就动身。”他走了几步，被古德诺一把拉住了。
 
 “慢着，”领事说，嗓音里带上了另一种意味。他凑近细看范宁的脸，抿起嘴唇，无声地吹了声口哨。
-
----
 
 ===Original===
 “You’ve got it,” he said. “I should have noticed before.”
@@ -315,8 +292,6 @@ He blinked at Goodenow’s heavy, worried face. “I’m all right. No fever. I 
 
 “鬼才信，”领事冷冷地说，“这些症状我认得。你跟我回去，等好了再说。”
 
----
-
 ===Original===
 “No.”
 
@@ -329,8 +304,6 @@ He lay still.
 古德诺做了个动作，像要把范宁的双手反剪到背后。探长扭身挣脱，一记短促的近身直拳击中古德诺的下颌。那一拳势大力沉。领事仰面栽倒，后脑磕在一根白色的树干上。
 
 他一动不动地躺着。
-
----
 
 ===Original===
 Vanning didn’t look at the motionless body. He turned and began to follow Callahan’s trail. But he wasn’t watching the footprints. Some instinct seemed to guide him.
@@ -349,8 +322,6 @@ Distantly he heard Goodenow’s shout, but ignored it. The consul couldn’t sto
 
 隐隐约约地，他听见古德诺的喊声，但没有理会。领事拦不住他。但领事可能会来试。范宁跑了一阵，脚步轻快，直到金星的荒野把他吞得无影无踪。然后他放慢成步行。稍事歇息本该让他感激不尽，可他停不下来。现在停不下来。……
 
----
-
 ===Original===
 The fog closed in. Silver mist veiled the strange, ghostly forest. Then it was torn away as a gust of wind drove down from the upper air. Above, the clouds twisted in tortured writhings; but Vanning did not look up. Not once did he turn his head. He faced north﻿ ﻿… he plodded north﻿ ﻿… he slogged through mushy, stinking swamp that rose at times to his waist.﻿ ﻿…
 
@@ -367,8 +338,6 @@ In silence the pale forest slipped by in a fantastic procession. Lianas often ma
 恍恍惚惚地，他感觉得到疼。金星那种黏糊糊的软荨麻撕扯着他的衣服和皮肤。蚂蟥叮在腿上，吸饱了血才自行脱落。范宁继续走。他成了一台机器人——一具自动人偶。
 
 苍白的森林默然向后滑退，宛如一场光怪陆离的巡游。藤蔓常常绞成乱糟糟的罗网，范宁要在里面厮挣好几分钟才能脱身。所幸这些藤子没多少韧性，可没过多久，这人已经筋疲力尽，四肢处处作痛。高天之上，云层越积越厚、越变越暗，成了雾锁金星所谓的夜。可树木自己发出磷光。这景象诡异得超乎想象——一个血淋淋、踉踉跄跄的身影，跌跌撞撞地继续向北——
-
----
 
 ===Original===
 North. Ever north. Until overtaxed muscles refused to bear the burden longer, and Vanning collapsed into exhausted unconsciousness.
@@ -387,8 +356,6 @@ Days and nights merged into a fantastic pattern of dull torture. Some distantly 
 
 日日夜夜融成一片光怪陆离、钝刀慢剐似的酷刑。他脑子里有个远远退开、尚存理智的部分在旁观，却帮不上忙。日日夜夜。没有食物。水倒是有的——范宁蹚过浅浅的水洼时，会俯下头去喝那污浊的积水。有一次，他的脚下嘎吱一声，踩上了一副长满绿霉的人骨。在他之前，已经有人走过这条路。……
 
----
-
 ===Original===
 Toward the end, a fleshless, gaunt thing that had once been a man dragged itself laboriously toward a range of mountains that lifted from the swamp toward the north. They extended to left and right as far as he could see, and seemed unscalable. But they were V-shaped, and Vanning headed toward the point of the V﻿—the inner point. The terrible drive within him drove him on relentlessly.
 
@@ -405,8 +372,6 @@ It ended in a sheer cliff of weathered stone. Vanning reeled toward the barrier.
 到了早晨，他又上了路，摇摇晃晃地走进群峰围拢的漏斗。那是光秃秃的岩壁，被亿万年从云头滴淌的水流侵蚀而成。他爬不上去，就算有力气也爬不上去。他只管往前，走进那条越收越窄的山谷。……
 
 山谷尽头，是一面风化的石崖。范宁踉跄着朝那道屏障撞去。他回不了头。北迁热毫不容情地驱赶着他。他必须爬上那面岩壁，否则就是死。而他爬不上去。
-
----
 
 ===Original===
 He fell, rose, and fell again. In the end he crawled. He crawled to the foot of the cliff and dragged himself upright. He fell forward, as though trying to press his body against the towering wall that lifted to the writhing grey clouds﻿—
@@ -429,8 +394,6 @@ The ground dropped from under him. He crashed down on a mound of moulded vegetat
 
 地面在他脚下一空。他轰然砸在一垛发了霉的植物上。
 
----
-
 ===Original===
 Before the shock had passed, the living dead man was moving again. He crawled forward until his way was blocked by a perpendicular wall. Gasping dry-throated sobs, he clawed at the barrier with broken, bleeding fingertips.
 
@@ -447,8 +410,6 @@ Twice again he awoke, each time weaker, and twice again he slept. The fever, hav
 可范宁绕不了。他只能朝一个方向移动。那就是北方。他盲目地在墙上摸索，直到知觉终于弃他而去。……
 
 他又醒了两次，一次比一次虚弱，又两次睡去。热病过了顶峰，迅速消退。
-
----
 
 ===Original===
 At last Vanning awoke, and he was sane. No longer did he feel the relentless urge to turn north. He lay for a little while staring into the blackness, realizing that he was once more in full command of his traitorous body.

@@ -438,7 +438,7 @@ There was a crowd in court that morning, thanks to a news story in the morning H
 ===Chinese===
 唉，他们定下来，赢下这桩案子唯一的办法就是让斯利姆讲述并演示脑波探测仪。斯利姆不愿这么干；可我们需要那五千块。那天下午他讲了。第二天早上我们把它搬进法庭，架在一张桌子上，屏幕朝向法官。
 
-那天法庭里挤满了人，多亏晨《先驱报》上的一篇报道。斯利姆哼了一声；人多对私家侦探没好处。当斯万伯格先生——我们的房东——走进来时，我竖起了耳朵：条纹长裤把他衬得无比肃穆，可他身边挽着一位穿粉裙子的美丽金发女郎，紧紧贴着他，仿佛怕他跑了似的。这叫我开了眼。也许这座老冰山到底是个人，才配得上这种深情。也许他偶尔也有放纵的时刻，会去舔刀上的黄油。要是我们能熬过这一关，我非得查个清楚不可。「那是斯万伯格太太，」扬奎斯特对斯利姆说。
+那天法庭里挤满了人，多亏《先驱晨报》上的一篇报道。斯利姆哼了一声；人多对私家侦探没好处。当斯万伯格先生——我们的房东——走进来时，我竖起了耳朵：条纹长裤把他衬得无比肃穆，可他身边挽着一位穿粉裙子的美丽金发女郎，紧紧贴着他，仿佛怕他跑了似的。这叫我开了眼。也许这座老冰山到底是个人，才配得上这种深情。也许他偶尔也有放纵的时刻，会去舔刀上的黄油。要是我们能熬过这一关，我非得查个清楚不可。「那是斯万伯格太太，」扬奎斯特对斯利姆说。
 
 ===Original===
 I looked his wife over in my best professional style. I thought I’d seen her some place, and a detective is supposed to remember faces, but I couldn’t quite place her. Anyway, there were now three blondes mixed in with that courtroom—and that’s a lot of blondes. Mr. and Mrs. Swanberg sat down at one side opposite the jury-box where they could see the screen of the Brain-Finder as well as the judge. I suppose Swanberg had read the story and wanted to see what we were up to in his building. Mrs. Ellingbery sat across the counsel table from me. She was a winner if there ever was one.

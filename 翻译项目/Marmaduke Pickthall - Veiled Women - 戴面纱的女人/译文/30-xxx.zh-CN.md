@@ -142,7 +142,7 @@ At his own door a man accosted him. It was one of his paid spies. He led the way
 
 “A thousand pounds were not too much to save my life.”
 ===Chinese===
-“很好。明早我去拜会他们。天一亮，你从库房里取出十磅，送给你那位亲戚，预先买下他的好感。”
+“很好。明早我去拜会他们。天一亮，你从库房里取出十镑，送给你那位亲戚，预先买下他的好感。”
 
 “出了什么不顺心的事么？”
 
@@ -150,7 +150,7 @@ At his own door a man accosted him. It was one of his paid spies. He led the way
 
 “慈悲的安拉！这种事怎么会发生？”甘杜尔叫道。“咱们是全国第一等的人家，他们——一群肮脏的暴发户。我的好老爷打算送多少？”
 
-“为救我的命，一千磅也不算多。”
+“为救我的命，一千镑也不算多。”
 ===Original===
 “Deign but to hear my counsel! Give a hundred and ask leave for thy son to join the army. He is prostrated by thy late refusal. His going will prove more than any gift of money that thy heart is with the cause﻿—which, Allah knows, may be the right one, since our lord has chosen to put trust in infidels. His mother even wishes it, to heal his chagrin. She sent for me and asked me to entreat your Excellency. We have good friends within the army who will see that he is kept from fighting. My son shall go along with him, to be his servant.”
 
@@ -162,7 +162,7 @@ Five minutes later he repaired to his son’s room, revived the lad, and passing
 
 Not noticing her dazed condition, for his mind ran still on puzzles of diplomacy, he added:
 ===Chinese===
-“求您屈尊听听我的主意！送上一百磅，再求您开恩，准令郎从军。您前番回绝，他已委顿不堪了。他这一去，比任何金钱的馈赠更能证明您的心同这项事业在一起——这项事业，安拉知道，兴许还是正义的一方，既然咱们的君主大人竟把信任交给了异教徒。他母亲也巴望如此，好消解他的郁愤。她打发人唤我，托我恳求阁下。军队里有咱们的好朋友，自会照应着不让他真上火线。我儿子也随他同去，充当他的仆从。”
+“求您屈尊听听我的主意！送上一百镑，再求您开恩，准令郎从军。您前番回绝，他已委顿不堪了。他这一去，比任何金钱的馈赠更能证明您的心同这项事业在一起——这项事业，安拉知道，兴许还是正义的一方，既然咱们的君主大人竟把信任交给了异教徒。他母亲也巴望如此，好消解他的郁愤。她打发人唤我，托我恳求阁下。军队里有咱们的好朋友，自会照应着不让他真上火线。我儿子也随他同去，充当他的仆从。”
 
 甘杜尔这憨直的人，已经泪眼汪汪。
 

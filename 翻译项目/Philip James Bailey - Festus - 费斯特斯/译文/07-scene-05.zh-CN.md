@@ -1029,7 +1029,7 @@ Is truth; in death’s dark likeness limned﻿—no more.
 克拉拉：
 
 别了！
-请牢记你所言及的繁星。*退场。*
+请牢记你所言及的繁星。（离场）
 
 费斯图斯：
 

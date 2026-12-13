@@ -10,9 +10,9 @@ My position among the Hans, in this period, was a peculiar one. I was at once a 
 ===Chinese===
 这个时期，我在汉人中间的处境很奇特。我既是一个严加看守的囚徒，又是一位受敬的宾客。圣-兰坦白告诉我，只要我对他或他的宫廷还是一件认真研究的对象、一帖动脑子的消遣，我就一直是后者。我壮着胆子问他，等我不再是了，会怎么处置我。
 
-"那还用问，"他说，"自然是消灭。不然呢？看守你前前后后要耗十五个人的差事；而人，你懂的，少说十八年才生得出、养得成。"他皱着眉头沉吟了片刻。"顺便说，这事我得跟生育教育署（Birth and Educational Bureau）提一提。他们得研究出加快生长的法子，哪怕牺牲智力发育也在所不惜。你们这些野林子里的人这样闹翻天，我们的人口家底就得更厚，而且是非厚不可。
+“那还用问，”他说，“自然是消灭。不然呢？看守你前前后后要耗十五个人的差事；而人，你懂的，少说十八年才生得出、养得成。”他皱着眉头沉吟了片刻。“顺便说，这事我得跟生育教育署（Birth and Educational Bureau）提一提。他们得研究出加快生长的法子，哪怕牺牲智力发育也在所不惜。你们这些野林子里的人这样闹翻天，我们的人口家底就得更厚，而且是非厚不可。
 
-"不过，"他的口气松快了些，"眼下你还不必为这前景操心。你确实顶住了我们的精神分析师和催眠师，从军事情报的角度看对我们没价值了；可作为一名哲人，你实在有意思得很。"
+“不过，”他的口气松快了些，“眼下你还不必为这前景操心。你确实顶住了我们的精神分析师和催眠师，从军事情报的角度看对我们没价值了；可作为一名哲人，你实在有意思得很。”
 
 ===Original===
 He broke off to give his attention to a gorgeously uniformed official who suddenly appeared on the large viewplate that formed one wall of the apartment. So perfectly did this mechanism operate, that the man might have been in the room with us. He made a low obeisance, then rose to his full height and looked at his ruler with malicious amusement.
@@ -30,13 +30,13 @@ For an instant San-Lan sat as though paralyzed. Then he leaped to his feet, faci
 ===Chinese===
 他顿住话头，去理会一名华服军官——那人突然出现在构成居室一面墙的大视屏上。这机械运转得太完美，那人简直就像同我们在一间屋里。他深深一躬，随即挺直身子，带着幸灾乐祸的神色望着他的主子。
 
-"天生至尊，"他说，"怀着无上的痛楚，臣向您禀报噩耗。"
+“天生至尊，”他说，“怀着无上的痛楚，臣向您禀报噩耗。”
 
-圣-兰给了他狠狠的一眼。"你要是不让我一边听禀报一边看你的脸，这噩耗还能少难受一点。"
+圣-兰给了他狠狠的一眼。“你要是不让我一边听禀报一边看你的脸，这噩耗还能少难受一点。”
 
 于是那人隐去了，视屏重新映出洛-坦以北群山的寻常景象；话音却继续着：
 
-"天生至尊，纽-约舰队已全军覆没，城市已成废墟，新组建的地面旅残存 10,000 人，退入了伦-达克（Ron-Dak，即阿迪朗达克山）的丘陵，正被部民团团围住，步步紧逼。"
+“天生至尊，纽-约舰队已全军覆没，城市已成废墟，新组建的地面旅残存 10,000 人，退入了伦-达克（Ron-Dak，即阿迪朗达克山）的丘陵，正被部民团团围住，步步紧逼。”
 
 有一瞬，圣-兰僵坐着，仿佛瘫了。随即他一跃而起，直面视屏。
 
@@ -48,11 +48,11 @@ For an instant San-Lan sat as though paralyzed. Then he leaped to his feet, faci
 “Heaven-Born, Lui-Lok committed suicide. He leaped into a ray, when the rockets of the tribesmen began to penetrate the ray-wall. Lip-Hung is in command of the survivors. We have just had a message from him. We could not understand all of it. Reception was very weak because he is operating with emergency apparatus on Bah-Flo power. The Nu-Yok power broadcast plant has been blown up. Lip-Hung begs for a rescue fleet.”
 
 ===Chinese===
-"让我看见你！"他厉声道。山景霎时消失，那情报官重新露面，这一回面有惧色了。
+“让我看见你！”他厉声道。山景霎时消失，那情报官重新露面，这一回面有惧色了。
 
-"卢-洛（Lui-Lok）人在哪里？"他吼道。"把他切到我的北屏上。丢了城的指挥官受酷刑处死。切进来。切进来！"
+“卢-洛（Lui-Lok）人在哪里？”他吼道，“把他切到我的北屏上。丢了城的指挥官受酷刑处死。切进来。切进来！”
 
-"天生至尊，卢-洛自尽了。部民的火箭开始穿透射线墙时，他跳进了一道光束。利-洪（Lip-Hung）现在指挥残部。我们刚收到他一条讯息，没能全听清。接收很弱，因为他用的是应急设备，靠巴-弗洛的电力运转。纽-约的电力广播厂已被炸毁。利-洪恳求一支救援舰队。"
+“天生至尊，卢-洛自尽了。部民的火箭开始穿透射线墙时，他跳进了一道光束。利-洪（Lip-Hung）现在指挥残部。我们刚收到他一条讯息，没能全听清。接收很弱，因为他用的是应急设备，靠巴-弗洛的电力运转。纽-约的电力广播厂已被炸毁。利-洪恳求一支救援舰队。”
 
 ===Original===
 San-Lan, his expression momentarily becoming more vicious, now was striding up and down the room, while the poor wretch in the viewplate, thoroughly scared at last, stood trembling.
@@ -66,9 +66,9 @@ San-Lan waved his hand in dismissal. The officer dissolved from view, and the mo
 ===Chinese===
 圣-兰的脸色霎时更凶了，在屋里大步踱来踱去，视屏里那个可怜虫终于吓破了胆，站在那里发抖。
 
-"什么！"暴君尖声道。"他求救。救什么？救 10,000 个败军之将和一堆破烂的应急家什？没有舰队？没有城？他和他的 10,000 人，我赏给部民了！他们如今对我们毫无用处！滚！消失！不，等等！畜生们的火箭，可曾穿透过别的城的射线墙？"
+“什么！”暴君尖声道，“他求救。救什么？救 10,000 个败军之将和一堆破烂的应急家什？没有舰队？没有城？他和他的 10,000 人，我赏给部民了！他们如今对我们毫无用处！滚！消失！不，等等！畜生们的火箭，可曾穿透过别的城的射线墙？”
 
-"没有，天生至尊，没有。只有在纽-约，部民用了一种裹壳的火箭，同他们那些小飞行器上用的神秘物质一模一样，射线化不掉它。"（他指的当然是因纳特隆。）
+“没有，天生至尊，没有。只有在纽-约，部民用了一种裹壳的火箭，同他们那些小飞行器上用的神秘物质一模一样，射线化不掉它。”（他指的当然是因纳特隆。）
 
 圣-兰挥手屏退。那军官从视界里消散，群山重新浮现，仿佛整面屋墙都是玻璃做的。
 
@@ -84,9 +84,9 @@ Thus confronted, there stole over me that same detached feeling that possessed m
 ===Chinese===
 他放慢了脚步，来回踱着。此刻他成了笼中的老虎，脸上刻满仇恨，刻满厄运预临的绝望。
 
-"被赶进山里了，"他喃喃自语，"剩下不到 10,000 人。像畜生一样被追猎——追猎他们的，恰恰是我们自己追猎了几个世纪的畜生。可咒我们的祖先，竟放过了那窝崽子里的一条活命！"他把紧攥的双拳举过头顶摇晃。忽然想起我来，他转过身，怒目而视。
+“被赶进山里了，”他喃喃自语，“剩下不到 10,000 人。像畜生一样被追猎——追猎他们的，恰恰是我们自己追猎了几个世纪的畜生。可咒我们的祖先，竟放过了那窝崽子里的一条活命！”他把紧攥的双拳举过头顶摇晃。忽然想起我来，他转过身，怒目而视。
 
-"林子里的人，你有什么话说？"他喝问。
+“林子里的人，你有什么话说？”他喝问。
 
 这样被逼到当面，一种超然之感悄悄爬上我心头，同我被立为怀俄明帮头领那天的感觉一模一样。
 
@@ -94,13 +94,13 @@ Thus confronted, there stole over me that same detached feeling that possessed m
 “It is the end of the Air Lords of Han,” I said quietly. “For five centuries command of the air has meant victory. But this is so no longer. For more than three centuries your great, gleaming cities have been impregnable in all their arrogant visibility. But that day is done also. Victory returns once more to the ground, to men invisible in the vast expanse of the forest which covers the ruins of the civilization destroyed by your ancestors. Ye have sown destruction. Ye shall reap it!
 
 ===Chinese===
-"这是汉人空主的末日，"我平静地说。"五个世纪以来，制空权即胜利。如今不是了。三百多年里，你们那些巍峨闪耀的城池，傲然炫目，固若金汤。那样的日子也完了。胜利重又回到地面，回到隐身在茫茫森林里的人们中间——那森林覆盖着被你们祖先毁掉的文明的废墟。你们播下的是毁灭。你们收获的也将是毁灭！
+“这是汉人空主的末日，”我平静地说，“五个世纪以来，制空权即胜利。如今不是了。三百多年里，你们那些巍峨闪耀的城池，傲然炫目，固若金汤。那样的日子也完了。胜利重又回到地面，回到隐身在茫茫森林里的人们中间——那森林覆盖着被你们祖先毁掉的文明的废墟。你们播下的是毁灭。你们收获的也将是毁灭！
 
 ===Original===
 “Your ancestors thought they had made mere beasts of the American race. Physically you did reduce them to the state of beasts. But men do have souls, San-Lan, and in their souls the Americans still cherished the spark of manhood, of honor, of independence. While the Hans have degenerated into a race of sleek, pampered beasts themselves, they have unwittingly bred a race of supermen out of those they sought to make animals. You have bred your own destruction. Your cities shall be blasted from their foundations. Your air fleets shall be brought crashing to earth. You have your choice of dying in the wreckage, or of fleeing to the forests, there to be hunted down and killed as you have sought to destroy us!”
 
 ===Chinese===
-"你们的祖先自以为把美国种族变成了纯粹的畜生。在肉体上，你们确实把他们贬到了畜生的境地。但人是有灵魂的，圣-兰，而在灵魂里，美国人始终珍藏着人之为人的火种，荣誉的火种，独立的火种。汉人自己退化成了一族油光水滑、娇生惯养的畜生，却在不自知之中，把他们想变成动物的那一族，育成了一族超人。你们育出了自己的毁灭。你们的城将被从根基上轰掉。你们的空中舰队将被砸落大地。你们自己挑吧：死在废墟里，或者逃进森林，在那儿被搜出、杀掉，正如你们想毁灭我们一样！"
+“你们的祖先自以为把美国种族变成了纯粹的畜生。在肉体上，你们确实把他们贬到了畜生的境地。但人是有灵魂的，圣-兰，而在灵魂里，美国人始终珍藏着人之为人的火种，荣誉的火种，独立的火种。汉人自己退化成了一族油光水滑、娇生惯养的畜生，却在不自知之中，把他们想变成动物的那一族，育成了一族超人。你们育出了自己的毁灭。你们的城将被从根基上轰掉。你们的空中舰队将被砸落大地。你们自己挑吧：死在废墟里，或者逃进森林，在那儿被搜出、杀掉，正如你们想毁灭我们一样！”
 
 ===Original===
 And the ruler of all the Hans shrank back from my outstretched finger as though it had been in truth the finger of doom.
@@ -116,7 +116,7 @@ But only for a moment. Suddenly he snarled and crouched as though to spring at m
 
 但只缩了一下。他忽然狞笑一声，蹲下身子，像要赤手空拳朝我扑来。然而凭着意志的一阵大力痉挛，他重新控制住自己，摆出一副安静的威仪，甚至还笑了——一个缓慢的、歪歪扭扭的笑。
 
-"不，"他答着自己的心思说，"我现在不杀你。你要继续活下去，我尊贵的客人，亲眼看看我们怎样把你的畜生同胞从他们的森林里斩尽杀绝。亲耳听听他们垂死的哀嚎。汉人的冷科学，胜过你们那套冒牌学问。我们一时大意了。让你们长出了几分脑子，代价不小。但我们仍然占着上风。我们要开进森林，同你们会一会。我们要在你们自己的地界里打败你们。等你亲眼所见、亲耳所闻之后，我的议事会将为你设计一场科学酷刑之死，那是世界史上还没有人享有过的殊荣。"
+“不，”他答着自己的心思说，“我现在不杀你。你要继续活下去，我尊贵的客人，亲眼看看我们怎样把你的畜生同胞从他们的森林里斩尽杀绝。亲耳听听他们垂死的哀嚎。汉人的冷科学，胜过你们那套冒牌学问。我们一时大意了。让你们长出了几分脑子，代价不小。但我们仍然占着上风。我们要开进森林，同你们会一会。我们要在你们自己的地界里打败你们。等你亲眼所见、亲耳所闻之后，我的议事会将为你设计一场科学酷刑之死，那是世界史上还没有人享有过的殊荣。”
 
 ---
 
@@ -128,7 +128,7 @@ Upon my capture by the Hans, my wife, Wilma, courageously had assumed command of
 Boss Handan, of the Winslows, who was directing the American forces investing Nu-Yok, contented himself for several weeks with maintaining our lines, while waiting for the completion of the first supply of inertron-jacketed rockets. At last they arrived with a limited quantity of very high-powered atomic shells, a trifle over a hundred of them to be exact. But this number, it was estimated, would be enough to reduce the city to ruins. The rockets were distributed, and the day for the final bombardment was set.
 
 ===Chinese===
-这里我得暂且岔开自己的历险，简短讲一讲纽-约陷落的经过，这是我当时事后才知道的。
+这里我得暂且岔开自己的历险，简短讲一讲纽-约陷落的经过，这是我事后才知道的。
 
 我被汉人俘走之后，我的妻子威尔玛毅然接过了我的帮——怀俄明帮——的指挥权。
 
@@ -162,11 +162,11 @@ Where an instant before had stood the high-flung masses and towers of Nu-Yok, gl
 Surging billows of debris were hurled skyward on gigantic pulsations of blinding light, to the detonations that shook men from their feet in many sections of the American line seven and eight miles away.
 
 ===Chinese===
-哈丹对着超波电话吼出的命令，城里环形包围圈里的每一名美国长枪手自然都听见了，除了配发因纳特隆火箭的那些，其余几乎全都把火力转向了汉人空舰。
+哈丹对着超波电话吼出的命令，围城环形包围圈里的每一名美国长枪手自然都听见了，除了配发因纳特隆火箭的那些，其余几乎全都把火力转向了汉人空舰。
 
 后者却死咬原定目标，立刻朝城市倾泻了一阵毁灭之雨，裂解射线墙拦也拦不住。那战果，连我们自己队伍里的人也为之生畏。
 
-方才一瞬还矗立着的纽-约那些高耸的楼群与尖塔，在灿烂的阳光里红、蓝、金交相辉映，隔着射线"墙"的虹彩微微闪动——此刻只剩一片巨大爆炸的翻腾乱局。
+方才一瞬还矗立着的纽-约那些高耸的楼群与尖塔，在灿烂的阳光里红、蓝、金交相辉映，隔着射线“墙”的虹彩微微闪动——此刻只剩一片巨大爆炸的翻腾乱局。
 
 滚滚的瓦砾巨浪被一道道炫目的强光抛上天，爆响隔着七、八英里，还把美国防线许多地段的人从脚上震倒。
 
@@ -178,7 +178,7 @@ It was all over in a few seconds. Nu-Yok had ceased to exist, and the waters of 
 Naturally, with the destruction of the city’s power-broadcasting plant the Han air fleet had plunged to earth.
 
 ===Chinese===
-如我所说，美国人手里的因纳特隆火箭只有百来枚，细长形，配普通枪用，但藏在森林底下的原子实验室造它们时超水平发挥。原子力的释放率将近 100%，每一枚都抵得上几百吨三硝基甲苯——五百年前第一次世界大战时，我管它叫"T.N.T."。
+如我所说，美国人手里的因纳特隆火箭只有百来枚，细长形，配普通枪用，但藏在森林底下的原子实验室造它们时超水平发挥。原子力的释放率将近 100%，每一枚都抵得上几百吨三硝基甲苯——五百年前第一次世界大战时，我管它叫“T.N.T.”。
 
 几秒钟便一切告终。纽-约不复存在了，海湾和河里的水，正灌进那个巨坑——片刻之前，那里还是曼哈顿下城底下的岩层。
 

@@ -54,8 +54,6 @@ He reached for the towel and it tore to pieces in his hands like porous wet pape
 
 他伸手去拿毛巾，毛巾却在他手里碎成了片，像多孔的湿纸。
 
----
-
 ===Original===
 Now he became very careful in the way he handled things. Slowly, tenderly, and deftly he took them so that they would not break. He shaved himself without mishap in spite of the slow water in the lavatory also.
 
@@ -110,8 +108,6 @@ Slowly as it was going, and by whatever means it was moving, it should really be
 
 车走得再慢，也不管它是靠什么在动，总该停下来才对。他走过去，拉开车门，拽上了刹车。然后他端详起死人那双眼睛。他真死了吗？难说。摸着还有体温。可就在文森特注视的当口，死人的眼睛开始合拢了。合上，又睁开，前后约莫二十秒。
 
----
-
 ===Original===
 This was weird. The slowly closing and opening eyes sent a chill through Vincent. And the dead man had begun to lean forward in his seat. Vincent put a hand in the middle of the man’s chest to hold him upright, but he found the forward pressure as relentless as it was slow. He was unable to keep the dead man up.
 
@@ -161,8 +157,6 @@ The cashier had the register drawer open and money in her hand, and the hand of 
 出纳拉开着钱柜的抽屉，手里攥着钱，顾客的手正朝它伸过去。到时候，在这份新派头的悠哉时间里的某个当口，两只手终将相遇，零钱终将找清。事情也果真如此。也许过了一分半钟，也许两分钟，也许两分半。判断时间从来不容易，如今更是几乎不可能了。
 
 “我还饿着呢，”查尔斯·文森特说，“可要在这儿等上菜，未免太莽撞。我自己动手拿行不行？他们要是死了，不会见怪。要是没死，反正我瞧着在他们眼里也是个隐形人。”
-
----
 
 ===Original===
 He wolfed several rolls. He opened a bottle of milk and held it upside down over his glass while he ate another roll. Liquids had all become perversely slow.
@@ -240,8 +234,6 @@ Then he went to sleep at his desk.
 
 然后，他趴在桌上睡着了。
 
----
-
 ===Original===
 Jenny came in with a quick click-click-click of high heels, and he wakened to the noise.
 
@@ -303,8 +295,6 @@ But Dr. Mason was an acquaintance of some years, had the reputation of being a g
 “医生，我陷入了一个窘境。我要么得编些症状来交代这次登门，要么找个借口拔腿就跑，要么就把我的心事告诉您——哪怕您会当我是种新式傻瓜。”
 
 “文森特，天天有人编症状来遮掩登门的缘由，我知道他们是没了胆子说真话。也天天有人找借口拔腿就跑。可经验告诉我，你若选第三条路，我的诊金还能多些。还有，文森特，世上没有新式傻瓜。”
-
----
 
 ===Original===
 Vincent said, “It may not sound so silly if I tell it quickly. I awoke this morning to some very puzzling incidents. It seemed that time itself had stopped, or that the whole world had gone into super-slow motion. The water would neither flow nor boil, and fire would not heat food. The clocks, which I first believed had stopped, crept along at perhaps a minute an hour. The people I met in the streets appeared dead, frozen in lifelike attitudes. And it was only by watching them for a very long time that I perceived that they did indeed have motion. One car I saw creeping slower than the most backward snail, and a dead man at the wheel of it. I went to it, opened the door, and put on the brake. I realized after a time that the man was not dead. But he bent forward and broke his face on the steering wheel. It must have taken a full minute for his head to travel no more than ten inches, yet I was unable to prevent his hitting the wheel. I then did other bizarre things in a world that had died on its feet. I walked many miles through the city, and then I sat for hours in the park. I went to the office and let myself in. I accomplished work that must have taken me twenty hours. I then took a nap at my desk. When I awoke on the arrival of the others, it was six minutes to eight in the morning of the same day, today. Not two hours had passed from my rising, and time was back to normal. But the things that happened in that time that could never be compressed into two hours.”
@@ -400,8 +390,6 @@ After this Charles Vincent began to forget about the incident. He only recalled 
 
 “唔，要是积得够呛，我大不了再梦游一回，把活儿赶完。可要是时间当真另有层面，而我又能随意出入，那倒常常用得着。”
 
----
-
 ===Original===
 Charles Vincent never saw his face at all. It is very dark in some of those clubs and the Coq Bleu is like the inside of a tomb. He went to the clubs only about once a month, sometimes after a show when he did not want to go home to bed, sometimes when he was just plain restless.
 
@@ -471,8 +459,6 @@ Vincent hid his misshapen left thumb. Yet it could not have been noticed in that
 “我变得出？你怎么知道我那个漫长的清晨——姑且算有这么回事吧？”
 
 “我看了一阵子。你处于那副形态时，有本事看得见你的，可没有几个。”
-
----
 
 ===Original===
 So they were silent for some time, and Vincent watched the clock and was ready to go.
@@ -624,8 +610,6 @@ So Charles Vincent left him and went home, walking the mile in a little less tha
 
 于是查尔斯·文森特离了他回家去，一英里的路，寻常时间不到十五秒便走完了。可他终究还是没见过那人的脸。
 
----
-
 ===Original===
 There are advantages intellectual, monetary, and amorous in being able to enter the accelerated state at will. It is a fox game. One must be careful not to be caught at it, nor to break or harm that which is in the normal state.
 
@@ -689,8 +673,6 @@ He reset wrist watches on wrists, and played pranks in men’s rooms.
 他把人家腕上的手表偷偷拨改，还在男洗手间里大搞恶作剧。
 
 “我这人心里头一直是个孩子，”查尔斯·文森特说。
-
----
 
 ===Original===
 Also during those first few days of the controlled new state, he established himself materially, acquiring wealth by devious ways, and opening bank accounts in various cities under various names, against a time of possible need.
@@ -770,8 +752,6 @@ It promised more than it delivered, and it intimated more than it said. Its theo
 
 这书许诺的多，兑现的少；暗示的多，明说的少。它的理论冗长而薄弱，靠一座座没消化透的可疑数据撑着。它没能让他信服：天才人物（姑且不论能否就他们是谁、是什么达成一致）常有多指多趾的怪相，或其残迹。而它更让他纳闷：这究竟能有什么干系。
 
----
-
 ===Original===
 Yet there were hints here of a Corsican who commonly kept a hand hidden, or an earlier and more bizarre commander who wore always a mailed glove, of another man with a glove between the two; hints that the multiplex-adept, Leonardo himself, who sometimes drew the hands of men and often those of monsters with six fingers, may himself have had the touch. There was a comment of Caesar, not conclusive, to the same effect. It is known that Alexander had a minor peculiarity; it is not known what it was; this man made it seem that this was it. And it was averred of Gregory and Augustine, of Benedict and Albert and Acquinas. Yet a man with a deformity could not enter the priesthood; if they had it, it must have been in vestigial form.
 
@@ -817,8 +797,6 @@ He had fathered legends of other ghosts, that of the Central Library, that of Un
 他唯一的担心，是他们哪天朝他开枪，试试他是鬼还是人。看得见的枪弹他能躲——子弹来势顶多不过他自身极速的两倍半。可一发没察觉的子弹，等他扭身闪避之前，就能危险地、甚至致命地穿透他。
 
 他还一手炮制了别的鬼的传说：中心图书馆的鬼、大学图书馆的鬼、小约翰·查尔斯·安德伍德技术图书馆（John Charles Underwood Jr. Technical Library）的鬼。鬼一多，便彼此抵消，信的人反落得被人讥笑。连那些见过他显鬼形的人，也不肯承认自己信鬼。
-
----
 
 ===Original===
 He went back to Dr. Mason for his monthly checkup.
@@ -920,8 +898,6 @@ Except that of the man whose face he had never seen.
 
 “等抉择临到我头上，我必得细细掂量。”
 
----
-
 ===Original===
 After that a chill descended on the life of Charles Vincent, for all that he still possessed his exceptional powers. And he seldom now indulged in pranks.
 
@@ -982,8 +958,6 @@ He had received his summons. He chose not to answer it. He did not want to be pr
 
 “我两样都要，”他说。“我已经是一桩矛盾、一桩不可能。谚语不过是道德补偿律的早期表述：‘篮子里有多少，就取不出多少以外。’可我违犯这些法则与平衡，为时已久。‘路没有不拐弯的’，‘跳舞的得付乐师钱’，‘升上去的都要落下来’。可谚语真是普遍法则吗？当然是。一条扎实的谚语，具有普遍法则的效力；它不过是普遍法则的又一种说法。可我已与普遍法则相抵。我是否抵得逍遥法外，且看下文。‘有作用必有反作用。’我若拒绝跟他们打交道，就会激起强烈的反应。那没有脸的人说过，这永远是一场全知与毁灭之间的赛跑。很好，我就同他们赛这一场。”
 
----
-
 ===Original===
 They began to persecute him then. He knew that they were in a state as accelerated from his as his was from the normal. To them he was the almost motionless statue, hardly to be told from a dead man. To him they were by their speed both invisible and inaudible. They hurt him and haunted him. But still he would not answer the summons.
 
@@ -1038,7 +1012,7 @@ When the meeting took place, it was they who had to come to him, and they materi
 
 “也从来没有人全然信过、或全然不信过它，”查尔斯·文森特说。
 
-“至少它无法被证明，”一个无面人说。凡事不到终结，便无从证明。而这一桩，倘若真有终结，那它反倒被证伪了。而在那全部时间里，人岂不总忍不住嘀咕：‘万一下一分钟就到头了呢？’”
+“至少它无法被证明，”一个无面人说，“凡事不到终结，便无从证明。而这一桩，倘若真有终结，那它反倒被证伪了。而在那全部时间里，人岂不总忍不住嘀咕：‘万一下一分钟就到头了呢？’”
 
 ===Original===
 “I imagine that if we survive the flesh we will receive some sort of surety,” said Vincent.
@@ -1065,8 +1039,6 @@ And he now startled Dr. Mason by the medical knowledge he had picked up, the whi
 此后，查尔斯·文森特不知怎的自觉成熟了几分。他知道，自己本不该是深坑里那种六指的东西。他知道，自己赚下的每一分每一时，终须以某种方式偿还。但既已赚下，他就要用个十足。凡是单凭蓄积人类知识所能成就的，他都要一试。
 
 如今他随口露出的医学知识叫梅森医生大吃一惊，而医生对文森特的忧心忡忡，又叫他暗觉好笑。因为他自觉康健。他兴许不如从前好动了些，可那不过因为他对无谓的忙碌起了疑心。他依旧是图书馆与博物馆里的鬼，只是纳闷：公开发表的报道怎么暗示说，一只老鬼接替了一只年轻的鬼。
-
----
 
 ===Original===
 He now paid his mystic visits to Jennifer Parkey less often. For he was always dismayed to hear her exclaim to him in his ghostly form: “Your touch is so changed. You poor thing! Is there anything at all I can do to help you?”
@@ -1113,8 +1085,6 @@ And he died quietly in his chair as he sat there.
 “如今我只消将我的知识付诸实行，将这一事实公之于众，人类头上至少有一道阴影便可揭去。我立刻就办。唔，几乎立刻。寻常世界快天亮了。我先在这儿坐一小会儿，歇一歇。然后我就出门，开始接洽适当的人，安排这桩大事的处置。不过先让我在这儿坐一小会儿，歇一歇。”
 
 他坐在椅子里，就这样安安静静地死了。
-
----
 
 ===Original===
 Dr. Mason made an entry in his private journal: “Charles Vincent, a completely authenticated case of premature aging, one of the most clear-cut in all gerontology. This man was known to me for years, and I here aver that as of one year ago he was of normal appearance and physical state, and that his chronology is also correct, I having also known his father. I examined the subject during the period of his illness, and there is no question at all of his identity, which has also been established for the record by fingerprinting and other means. I aver that Charles Vincent at the age of thirty is dead of old age, having the appearance and organic condition of a man of ninety.”

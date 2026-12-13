@@ -110,7 +110,7 @@ Yet, despite these heartening reflections, Bellarion could not shake off his hor
 That is why he remained on his knees and with joined hands prayed fervently and passionately for the repose of the soul which he had despatched to judgment. So intent was he that he took no heed of the precious time that was meanwhile speeding. For perhaps a quarter of an hour he continued there in prayer, then crossing himself he rose at last and gave thought to his own escape.
 
 ===Chinese===
-杀掉斯皮尼奥伯爵（Count Spigno），是他不得不为的一步；为了他立志效忠的事业，这一刀非落不可。如此一举，他便彻底摧毁了西奥多侯爵（Marquis Theodore）赖以倾覆自己外甥的爪牙；而明天众人一旦在扑朔迷离的情状中发现斯皮尼奥身亡、贝拉里翁又已逃遁，这帮同谋必定会吓得魂飞魄散，那场徒然替摄政王谋私的阴谋多半也就此作罢。
+杀掉斯皮尼奥伯爵（Count Spigno），是他不得不为的一步；为了他立志效忠的事业，这一刀非落不可。如此一举，他便彻底摧毁了西奥多侯爵（Marquis Theodore）赖以倾覆自己侄儿的爪牙；而明天众人一旦在扑朔迷离的情状中发现斯皮尼奥身亡、贝拉里翁又已逃遁，这帮同谋必定会吓得魂飞魄散，那场徒然替摄政王谋私的阴谋多半也就此作罢。
 
 然而，尽管有这些足以宽慰人心的盘算，贝拉里翁却怎么也挥不去心头的骇然。他杀了人，而且是在冷静、蓄意、步步算计之下动的手。更糟糕的是——他在修道院所受的教养此时猛然涌上心头——他让一个人在未及忏悔赦罪的情况下去面见造物主了。他暗自祈望，斯皮尼奥遭此横祸如此猝不及防，或许能在审判的天平上稍稍抵消他尚未赎清便被死神截住的罪孽。
 

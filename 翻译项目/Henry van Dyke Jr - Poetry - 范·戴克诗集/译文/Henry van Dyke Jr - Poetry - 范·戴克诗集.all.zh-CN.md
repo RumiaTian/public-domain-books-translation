@@ -209,6 +209,7 @@ I think the coming sped the parting guest.
 1873.
 
 ===Chinese===
+
 谁看着风烛残年的冬老人死去？
 
 
@@ -265,7 +266,7 @@ I think the coming sped the parting guest.
 一天清晨，沿着村街，
 
 
-“哦，我来了，”我们听见她歌唱——
+「哦，我来了，」我们听见她歌唱——
 
 
 却不曾有人醒来迎接
@@ -458,6 +459,7 @@ And just a day on Nature’s heart.
 1894.
 
 ===Chinese===
+
 I
 
 当郁金香在联合广场（Union Square）绽放，
@@ -550,7 +552,7 @@ III
 在流水淙淙、绿草茵茵的地方，
 
 
-歌雀温柔地唱着：“莫愁。”
+歌雀温柔地唱着：「莫愁。」
 
 而最美的是，穿过暮色的宁谧，
 
@@ -922,6 +924,7 @@ Among the rustling memories of the dead.
 1874.
 
 ===Chinese===
+
 I
 
 以赫赫的军容，旌旗飘扬，
@@ -999,13 +1002,13 @@ II
 破晓时传来一首劲风的歌：
 
 
-“欢呼吧！风势正猛。
+「欢呼吧！风势正猛。
 
 
 树叶的小小族民已经逃散。
 
 
-欢呼吧！秋天已经死亡！”
+欢呼吧！秋天已经死亡！」
 
 III
 
@@ -1464,6 +1467,7 @@ Sing, merry bird, the charm’s complete,
 1895.
 
 ===Chinese===
+
 当五月用流苏与绣饰
 
 
@@ -1482,7 +1486,7 @@ Sing, merry bird, the charm’s complete,
 时而近在耳畔，时而远在天边，
 
 
-“巫奇丽——巫奇丽——巫奇丽。”
+「巫奇丽——巫奇丽——巫奇丽。」
 
 一句如此安详的咒语，
 
@@ -1502,7 +1506,7 @@ Sing, merry bird, the charm’s complete,
 一粒光的火花，闪耀着歌唱
 
 
-“巫奇丽——巫奇丽——巫奇丽。”
+「巫奇丽——巫奇丽——巫奇丽。」
 
 你这顶着悦耳名字的先知，
 
@@ -1522,7 +1526,7 @@ Sing, merry bird, the charm’s complete,
 设法把她唤到这边来，
 
 
-“巫奇丽——巫奇丽——巫奇丽！”
+「巫奇丽——巫奇丽——巫奇丽！」
 
 告诉她丢下那些贝壳花，
 
@@ -1542,7 +1546,7 @@ Sing, merry bird, the charm’s complete,
 因为她所到之处，无不带来
 
 
-“巫奇丽——巫奇丽——巫奇丽！”
+「巫奇丽——巫奇丽——巫奇丽！」
 
 头顶的树林渐渐泛绿，
 
@@ -1562,7 +1566,7 @@ Sing, merry bird, the charm’s complete,
 我就会相信你迷人的歌，
 
 
-“巫奇丽——巫奇丽——巫奇丽！”
+「巫奇丽——巫奇丽——巫奇丽！」
 
 我沿荫翳的小路眺望——
 
@@ -1582,7 +1586,7 @@ Sing, merry bird, the charm’s complete,
 唱吧，快乐的鸟，魔咒已经圆满，
 
 
-“巫奇丽——巫奇丽——巫奇丽！”
+「巫奇丽——巫奇丽——巫奇丽！」
 
 1895 年。
 
@@ -1766,6 +1770,7 @@ A passing thrill﻿—“whippoorwill!”
 1894.
 
 ===Chinese===
+
 你还记得吗，父亲——
 
 
@@ -1787,13 +1792,13 @@ A passing thrill﻿—“whippoorwill!”
 在那里我听见一只隐匿的鸟
 
 
-反复吟唱着“whip-poor-will”，
+反复吟唱着「whip-poor-will」，
 
 
-“Whippoorwill! whippoorwill!”
+「Whippoorwill! whippoorwill!」
 
 
-凄而尖——“whippoorwill!”
+凄而尖——「whippoorwill!」
 
 那地方一片荒寂；
 
@@ -1816,13 +1821,13 @@ A passing thrill﻿—“whippoorwill!”
 四面八方，颤动的空气
 
 
-反复回响着“whip-poor-will!”
+反复回响着「whip-poor-will!」
 
 
-“Whippoorwill! whippoorwill!”
+「Whippoorwill! whippoorwill!」
 
 
-凄而尖——“whippoorwill!”
+凄而尖——「whippoorwill!」
 
 你来得那样迟，
 
@@ -1848,10 +1853,10 @@ A passing thrill﻿—“whippoorwill!”
 那悲切的三声夜鹰（whip-poor-will）。
 
 
-“Whippoorwill! whippoorwill!”
+「Whippoorwill! whippoorwill!」
 
 
-凄而尖——“whippoorwill!”
+凄而尖——「whippoorwill!」
 
 那时我懂得什么忧患？
 
@@ -1874,13 +1879,13 @@ A passing thrill﻿—“whippoorwill!”
 把泪注满我心，而耳畔
 
 
-回荡着“whip-poor-will”。
+回荡着「whip-poor-will」。
 
 
-“Whippoorwill! whippoorwill!”
+「Whippoorwill! whippoorwill!」
 
 
-凄而尖——“whippoorwill!”
+凄而尖——「whippoorwill!」
 
 那不过是一朵愁云，
 
@@ -1906,10 +1911,10 @@ A passing thrill﻿—“whippoorwill!”
 听那三声夜鹰啼鸣。
 
 
-“Whippoorwill! whippoorwill!”
+「Whippoorwill! whippoorwill!」
 
 
-凄而尖——“whippoorwill!”
+凄而尖——「whippoorwill!」
 
 但若你依然记得
 
@@ -1935,10 +1940,10 @@ A passing thrill﻿—“whippoorwill!”
 梦里正听着三声夜鹰啼鸣。
 
 
-“Whippoorwill! whippoorwill!”
+「Whippoorwill! whippoorwill!」
 
 
-一颤而过——“whippoorwill!”
+一颤而过——「whippoorwill!」
 
 1894 年。
 
@@ -2372,6 +2377,7 @@ You have made my life more sweet, on the edge of Claremont Hill?
 December, 1896.
 
 ===Chinese===
+
 城市的喧嚣低沉了，
 
 
@@ -2389,7 +2395,7 @@ December, 1896.
 
 就在河畔那边，克莱蒙特山（Claremont Hill）的边上？
 
-“可我们在那儿能看见什么呢，
+「可我们在那儿能看见什么呢，
 
 
 不过是崭新而光秃的街道，
@@ -2404,7 +2410,7 @@ December, 1896.
 和几棵孤零零伫立的树——
 
 
-为了这些，你肯顶着严寒走到克莱蒙特山边吗？”
+为了这些，你肯顶着严寒走到克莱蒙特山边吗？」
 
 但对我而言，那里有的不止这些，
 
@@ -2506,7 +2512,7 @@ December, 1896.
 胜过这亲爱的孩子的这一句：
 
 
-“你让我的生命更甜美了”，在克莱蒙特山边？
+「你让我的生命更甜美了」，在克莱蒙特山边？
 
 1896 年 12 月。
 
@@ -2799,7 +2805,8 @@ All the blossoms, all the ballads, touched by you, to you belong﻿—
 You, my flower; you, my song!
 
 ===Chinese===
-“路旁的歌与草甸的花；没有完美的，没有珍稀的；
+
+「路旁的歌与草甸的花；没有完美的，没有珍稀的；
 
 
 每位诗人井然有序的花园里，都开着百朵更娇艳的花；
@@ -2813,7 +2820,7 @@ You, my flower; you, my song!
 哼起一支记不全的歌谣，也觉那舒缓的节拍甜美
 
 
-也从脚边的玉米花里，望见天堂本色的蓝。”
+也从脚边的玉米花里，望见天堂本色的蓝。」
 
 因为至高的主宰（Over-Lord）宽宏大量，祂的爱不受高墙圈限；
 
@@ -3056,9 +3063,10 @@ As fair and pure as now.
 1872.
 
 ===Chinese===
+
 I
 
-《一棵枞树》（“Ein Fichtenbaum”）
+《一棵枞树》（「Ein Fichtenbaum」）
 
 一棵枞树孤零零地伫立
 
@@ -3084,7 +3092,7 @@ I
 
 II
 
-《你像一朵花》（“Du Bist Wie Eine Blume”）
+《你像一朵花》（「Du Bist Wie Eine Blume」）
 
 你美如一朵花，
 
@@ -3232,13 +3240,14 @@ Let in nothing from the night﻿—
 Let in every ray of light!
 
 ===Chinese===
+
 这是那扇窗的讯息，
 
 
 默默捎给女王：
 
 
-“你拥有一个双重国度，
+「你拥有一个双重国度，
 
 
 而我被安置在中间：
@@ -3253,7 +3262,7 @@ Let in every ray of light!
 向内看，看爱的光，
 
 
-它永远不会再消亡！”
+它永远不会再消亡！」
 
 卷尾诗（L’Envoi）
 
@@ -3582,10 +3591,11 @@ Some touch of that supernal light
 With which she blossoms in God’s sight.
 
 ===Chinese===
+
 她的孩子们渐渐爱上她的名字——
 
 
-“克里斯蒂娜（Christina），”——那原是唇上的一番爱抚；
+「克里斯蒂娜（Christina），」——那原是唇上的一番爱抚；
 
 
 他们呼唤时，仿佛就在祝福。
@@ -3605,7 +3615,7 @@ With which she blossoms in God’s sight.
 爱的言语已到不了她那里，
 
 
-但如今他们说“克里斯蒂娜”，
+但如今他们说「克里斯蒂娜」，
 
 
 那就像一句祷词，或一个誓愿：
@@ -3656,7 +3666,8 @@ Saying to those whom weary tasks employ:
 “Life is divine when Duty is a Joy.”
 
 ===Chinese===
-“喜乐是一种责任，”——昔年的希伯来拉比
+
+「喜乐是一种责任，」——昔年的希伯来拉比
 
 
 曾以此金玉良言教导，
@@ -3676,7 +3687,7 @@ Saying to those whom weary tasks employ:
 祂对那些被劳役磨得疲乏的人说：
 
 
-“当责任成为喜乐，生命便是神圣的。”
+「当责任成为喜乐，生命便是神圣的。」
 
 ## Love and Light / 爱与光
 
@@ -3741,13 +3752,14 @@ Forgetting all myself, and said,
 And in that moment peace was won.
 
 ===Chinese===
+
 怀着热切的心、燃烧的意志，
 
 
 我奋力去赢取我最大的心愿。
 
 
-“平安必归我所有，”我说；可生命
+「平安必归我所有，」我说；可生命
 
 
 在贫瘠的争斗中日渐苦涩。
@@ -3758,7 +3770,7 @@ And in that moment peace was won.
 深深受创；我向天上呼喊：
 
 
-“上帝啊，赐我平安，否则我必死；”
+「上帝啊，赐我平安，否则我必死；」
 
 
 喑哑的星辰闪烁，不给回答。
@@ -3769,7 +3781,7 @@ And in that moment peace was won.
 忘掉了整个自己，说道：
 
 
-“无论来什么，愿祂的旨意成就；”
+「无论来什么，愿祂的旨意成就；」
 
 
 而就在那一刻，平安赢得了。
@@ -3848,6 +3860,7 @@ Spare us, Thor! Thor!
 From “The Oak of Geismar.”
 
 ===Chinese===
+
 哦，托尔（Thor），雷霆之神，
 
 
@@ -3916,7 +3929,7 @@ From “The Oak of Geismar.”
 
 饶了我们，托尔！托尔！
 
-选自《盖斯马尔橡树》（“The Oak of Geismar”）。
+选自《盖斯马尔橡树》（「The Oak of Geismar」）。
 
 ## Chant of the Magi at the Fire-Altar / 东方博士在火祭坛前的颂歌
 
@@ -3998,6 +4011,7 @@ and the song of our worship receiving.
 From “The Story of the Other Wise Man.”
 
 ===Chinese===
+
 我们敬拜神圣的灵，
 
 
@@ -4072,7 +4086,7 @@ From “The Story of the Other Wise Man.”
 
 连同我们敬拜的歌声，愿你接纳。
 
-选自《第四博士》（“The Story of the Other Wise Man”）。
+选自《第四博士》（「The Story of the Other Wise Man」）。
 
 ## Song of a Pilgrim-Soul / 朝圣之魂之歌
 
@@ -4753,7 +4767,8 @@ Are onward swept, conflicting, to the sea!
 The world is safe because it floats in Thee.
 
 ===Chinese===
-“In la sua volontade è nostra pace.”（在祂的旨意中，便是我们的平安。）
+
+「In la sua volontade è nostra pace.」（在祂的旨意中，便是我们的平安。）
 
 哦，浩瀚的大河！刚强的、永恒的意志，
 
@@ -4815,6 +4830,7 @@ He clad the naked, making life abhorred;
 He saved by slaughter, and denied a grave.
 
 ===Chinese===
+
 I
 
 土耳其人的方式（The Turk’s Way）
@@ -4831,7 +4847,7 @@ I
 而欧洲（Europe）听了他卑劣的号令，
 
 
-便袖手旁观他“医治”自己受创的国土。
+便袖手旁观他「医治」自己受创的国土。
 
 
 透过冬日致盲的风雪，透过焚烧城镇
@@ -4840,7 +4856,7 @@ I
 的滚滚浓烟，她看见他挥下了
 
 
-他仇恨预谋的那残酷“仁慈”的一击。
+他仇恨预谋的那残酷「仁慈」的一击。
 
 
 他给俘虏和病患者的，
@@ -4909,6 +4925,7 @@ To play the Good Samaritan for God.
 1896.
 
 ===Chinese===
+
 II
 
 美国的方式（America’s Way）
@@ -5228,12 +5245,13 @@ Like Cybele, in fadeless light dost wear
 A diadem of turrets strong and fair.
 
 ===Chinese===
+
 III
 
 有一个声音从天上来：
 
 
-“把你的愿望放得更高。
+「把你的愿望放得更高。
 
 
 你的建筑之所以消逝，
@@ -5257,7 +5275,7 @@ III
 在死亡消解的触碰面前必加嗤笑，
 
 
-在纪元滚滚流转之中安然屹立。”
+在纪元滚滚流转之中安然屹立。」
 
 IV
 
@@ -5409,6 +5427,7 @@ Shine on, ye sister-towers, across the night!
 I too will build a lasting house of light.”
 
 ===Chinese===
+
 V
 
 我见你立在一方寂寞的土地上，
@@ -5459,7 +5478,7 @@ V
 圣学火种、传入林中营地之处，
 
 
-老木屋学院（Old Log College）曾映着坦南特（Tennent）的灯发光。
+老木屋学院（Old Log College）曾映着坦南特（Tennant）的灯发光。
 
 
 而属于你的，母校（Alma Mater）啊，是更阔大的眼光，
@@ -5473,7 +5492,7 @@ V
 
 把它更高的家园，筑在普林斯顿（Princeton）山上。
 
-“新光！”人们喊道，又窃窃抱怨它
+「新光！」人们喊道，又窃窃抱怨它
 
 
 来自未获准许的源头，燃着不法的火焰；
@@ -5488,7 +5507,7 @@ V
 但普林斯顿以她更高贵的襟怀回答：
 
 
-“上帝造了光，一切的光都是好的。
+「上帝造了光，一切的光都是好的。
 
 
 旧与新之间并无战争；
@@ -5512,7 +5531,7 @@ V
 照耀下去吧，你们这些姊妹之塔，穿透黑夜！
 
 
-我也要建一座长存的光之屋宇。”
+我也要建一座长存的光之屋宇。」
 
 ===Original===
 VI
@@ -6236,6 +6255,7 @@ To stand unshaken in the swirling strife,
 And guard their country’s honour as her life.
 
 ===Chinese===
+
 IX
 
 那么，请容我们片刻，容我们转过身，
@@ -6259,7 +6279,7 @@ IX
 我们母亲最高学位的荣光，
 
 
-就在那位“自由的崇高之子”身上，
+就在那位「自由的崇高之子」身上，
 
 
 他像一方花岗岩，
@@ -6916,9 +6936,11 @@ A Legend on a New Saying of Jesus
 In the rubbish heaps of the ancient city of Oxyrhynchus, near the River Nile, a party of English explorers, in the winter of 1897, discovered a fragment of a papyrus book, written in the second or third century, and hitherto unknown. This single leaf contained parts of seven short sentences of Christ, each introduced by the words, “Jesus says.” It is to the fifth of these Sayings of Jesus that the following poem refers.
 
 ===Chinese===
+
 关于耶稣一则新语录的传说
 
-在尼罗河（River Nile）畔古城俄克喜林库斯（Oxyrhynchus）的垃圾堆里，一队英国探险者于 1897 年冬天发现了一页纸草书的残片，抄写于二或三世纪，此前无人知晓。这单独一叶载有基督（Christ）七句短语录的部分内容，每句皆以“耶稣说”开头。下面这首诗所咏的，便是这些耶稣语录中的第五句。
+在尼罗河（River Nile）畔古城俄克喜林库斯（Oxyrhynchus）的垃圾堆里，一队英国探险者于 1897 年冬天发现了一页纸草书的残片，抄写于二或三世纪，此前无人知晓。这单独一叶载有基督（Christ）七句短语录的部分内容，每句皆以「耶稣说」开头。下面这首诗所咏的，便是这些耶稣语录中的第五句。
+
 ===Original===
 I
 
@@ -6963,6 +6985,7 @@ Hear the word that Jesus spake!
 Friendship’s food and sweet refreshment, strength and courage, joy and rest.
 
 ===Chinese===
+
 一
 
 序曲
@@ -6979,7 +7002,7 @@ Friendship’s food and sweet refreshment, strength and courage, joy and rest.
 在蓝色提比里亚湖（Tiberian lake）畔：
 
 
-在那里他掰开生命的粮，
+在那里祂掰开生命的粮，
 
 
 穿过收割的田野一路行走，
@@ -7004,6 +7027,7 @@ Friendship’s food and sweet refreshment, strength and courage, joy and rest.
 
 
 是友谊的食粮与甘甜的滋补，是力量与勇气，喜乐与安息。
+
 ===Original===
 But this word the Master said
 
@@ -7121,6 +7145,7 @@ Gospel for the heavy-laden, answer to the labourer’s cry:
 “Raise the stone, and thou shall find me; cleave the wood and there am I.”
 
 ===Chinese===
+
 如今那埋藏的话语
 
 
@@ -7157,7 +7182,8 @@ Gospel for the heavy-laden, answer to the labourer’s cry:
 这是给负重者的福音，是应答劳作者呼求的声音：
 
 
-“举起石头，你必找到我；劈开木头，我就在那里。”
+「举起石头，你必找到我；劈开木头，我就在那里。」
+
 ===Original===
 II
 
@@ -7289,45 +7315,47 @@ Separated from my brothers, I would see Thy face alone.
 Still the veil is never lifted, still Thou leavest me forlorn.
 
 ===Chinese===
+
 他在昏暗的圣殿里流连，趁信仰之灯尚未熄灭，
 
 
 菲利克斯跪在祭坛前，孤独、忧伤、满腹疑虑。
 
-“听我说，哦，我的主，我的主宰，”他在祭坛的台阶上呼喊，
+「听我说，哦，我的主，我的主宰，」他在祭坛的台阶上呼喊，
 
 
-“愿我唯一的愿望得成全，愿我的希冀得满足！
+「愿我唯一的愿望得成全，愿我的希冀得满足！
 
-“我只渴望一次见你，在你丰满的恩典里：
-
-
-“愿你圣容的日出，劈开如今包裹你的云层！
-
-“世人渴望与珍视的一切，我都为你看作亏损；
+「我只渴望一次见你，在你丰满的恩典里：
 
 
-“我离弃了所有的盼望，只留这一个：见我的主。
+「愿你圣容的日出，劈开如今包裹你的云层！
 
-“我解开了友谊的神圣纽带，我的心孤独伫立；
-
-
-“当我照你的本相看见你，你将是我唯一的同伴。
-
-“愿你从远处荣耀的宝座，闪现在我的内视里，
+「世人渴望与珍视的一切，我都为你看作亏损；
 
 
-“以你光辉的华彩，照亮我灵魂的午夜。
+「我离弃了所有的盼望，只留这一个：见我的主。
 
-“你其余的恩赐与福分，寻常的怜悯，我一概不要；
-
-
-“与弟兄们分开，我只要独自见你的圣容。
-
-“我守望等候，如同人等候清晨：
+「我解开了友谊的神圣纽带，我的心孤独伫立；
 
 
-“帕子却从未掀起，你依旧撇下我孤苦。”
+「当我照你的本相看见你，你将是我唯一的同伴。
+
+「愿你从远处荣耀的宝座，闪现在我的内视里，
+
+
+「以你光辉的华彩，照亮我灵魂的午夜。
+
+「你其余的恩赐与福分，寻常的怜悯，我一概不要；
+
+
+「与弟兄们分开，我只要独自见你的圣容。
+
+「我守望等候，如同人等候清晨：
+
+
+「帕子却从未掀起，你依旧撇下我孤苦。」
+
 ===Original===
 “Now I seek Thee in the desert, where the holy hermits dwell;
 
@@ -7370,30 +7398,31 @@ There the tribes of air assemble, once a year, their noisy flock,
 Then, departing, leave a sentinel perched upon the highest rock.
 
 ===Chinese===
-“如今我在旷野寻找你，圣洁的隐士们居住的地方；
+
+「如今我在旷野寻找你，圣洁的隐士们居住的地方；
 
 
-“在圣者塞拉皮翁（Serapion）身旁，我要寻一间孤寂的小屋。
+「在圣者塞拉皮翁（Serapion）身旁，我要寻一间孤寂的小屋。
 
-“在那里你终必施恩；在那里，你久藏的同在，
-
-
-“将在孤寂与静默中，向我心灵显明。
-
-“你必来临，在黎明或暮色里，越过滚滚的沙浪；
+「在那里你终必施恩；在那里，你久藏的同在，
 
 
-“我将看见你在我身旁，我将触到你那带钉痕的手。
+「将在孤寂与静默中，向我心灵显明。
 
-“看哪，你的朝圣者跪在你面前；求你用一句话祝福我的旅程；
+「你必来临，在黎明或暮色里，越过滚滚的沙浪；
 
 
-“现在就告诉我：只要我跟随，我必寻见你，哦，我的主！”
+「我将看见你在我身旁，我将触到你那带钉痕的手。
+
+「看哪，你的朝圣者跪在你面前；求你用一句话祝福我的旅程；
+
+
+「现在就告诉我：只要我跟随，我必寻见你，哦，我的主！」
 
 菲利克斯侧耳倾听：透过黑暗，像一阵风的低语，
 
 
-传来一个温柔而静默的声音：“不要灰心，你必寻见。”
+传来一个温柔而静默的声音：「不要灰心，你必寻见。」
 
 他的旅程漫长而劳苦，穿过酷热沉重的土地，
 
@@ -7409,6 +7438,7 @@ Then, departing, leave a sentinel perched upon the highest rock.
 
 
 离去时，留下一只哨兵，栖在最高的岩石上。
+
 ===Original===
 Far away, on joyful pinions, over land and sea they fly;
 
@@ -7451,6 +7481,7 @@ Then he said, “The saint is silent; he would teach my soul to wait:
 I will tarry here in patience, like a beggar at his gate.”
 
 ===Chinese===
+
 它们飞向远方，振着喜悦的翅膀，越过陆地与海洋；
 
 
@@ -7476,20 +7507,21 @@ I will tarry here in patience, like a beggar at his gate.”
 
 落日的余晖在他四周渐渐深浓，菲利克斯跪了下来。
 
-“神的人，众人中最圣洁的，你的恩赐无可估量！
+「神的人，众人中最圣洁的，你的恩赐无可估量！
 
 
-“求你赐下你最珍贵的酬赏；告诉我怎样寻见基督。”
+「求你赐下你最珍贵的酬赏；告诉我怎样寻见基督。」
 
 菲利克斯屏息俯身聆听，却没有听见回答的声音；
 
 
 黑暗沉默而死寂地合拢，围住鸟山。
 
-于是他说：“圣者默然不语；他要教我的灵魂等候：
+于是他说：「圣者默然不语；他要教我的灵魂等候：
 
 
-“我要在此耐心守候，像一个乞丐守在他门前。”
+「我要在此耐心守候，像一个乞丐守在他门前。」
+
 ===Original===
 Near the dwelling of the hermit Felix found a rude abode,
 
@@ -7537,6 +7569,7 @@ Read! perchance the clue to guide thee hidden in the words may lie:
 “Raise the stone, and thou shalt find me; cleave the wood, and there am I.”
 
 ===Chinese===
+
 在隐士居所的近旁，菲利克斯找到一个粗陋的住处，
 
 
@@ -7580,7 +7613,8 @@ Read! perchance the clue to guide thee hidden in the words may lie:
 读吧！指引你的线索，或许就藏在字句里面：
 
 
-“举起石头，你必找到我；劈开木头，我就在那里。”
+「举起石头，你必找到我；劈开木头，我就在那里。」
+
 ===Original===
 Can it be the mighty Master spake such simple words as these?
 
@@ -7724,6 +7758,7 @@ All the dusty ranks of labour, in the regiment of God,
 Honest toil is holy service; faithful work is praise and prayer.”
 
 ===Chinese===
+
 每一天，血液都更轻快地流过他的四肢，环绕他的心；
 
 
@@ -7747,22 +7782,23 @@ Honest toil is holy service; faithful work is praise and prayer.”
 望着远方的城，庙宇、房屋、穹顶与塔楼，
 
 
-菲利克斯欢呼高喊：“那一切浩大的工程都是我们的。
+菲利克斯欢呼高喊：「那一切浩大的工程都是我们的。
 
-“采石场里的每个劳作者，岸边的每个建造者，
-
-
-“棕榈林中的每个伐木人，桨边的每个筏工，
-
-“砍柴挑水，碎石垦土，
+「采石场里的每个劳作者，岸边的每个建造者，
 
 
-“劳作的整个尘土的行列，都在上帝的军团里，
+「棕榈林中的每个伐木人，桨边的每个筏工，
 
-“一同向着祂的凯旋进军，做祂双手所预备的工：
+「砍柴挑水，碎石垦土，
 
 
-“诚实的劳作就是圣洁的事奉；忠心的工作就是赞美与祈祷。”
+「劳作的整个尘土的行列，都在上帝的军团里，
+
+「一同向着祂的凯旋进军，做祂双手所预备的工：
+
+
+「诚实的劳作就是圣洁的事奉；忠心的工作就是赞美与祈祷。」
+
 ===Original===
 While he bore the heat and burden Felix felt the sense of rest
 
@@ -7871,6 +7907,7 @@ Once upon the flowing water﻿—Nay, I know not; ’twas a dream!
 Though I see Thee not, I love Thee. Let me do Thy humblest task!”
 
 ===Chinese===
+
 终于，工程告成，林中空了，采石场静了；
 
 
@@ -7881,30 +7918,31 @@ Though I see Thee not, I love Thee. Let me do Thy humblest task!”
 
 他像从前那样寻到祭坛，像从前那样跪下祈祷：
 
-“听我说，哦，你这隐藏的主！你已赐给我一句话；
+「听我说，哦，你这隐藏的主！你已赐给我一句话；
 
 
-“它已写下——你的诫命——我忠实地遵守了。
+「它已写下——你的诫命——我忠实地遵守了。
 
-“你吩咐我离开独修生活的种种异象，
-
-
-“在人的劳作中尽我的本分，在人的争斗中担我的份。
-
-“我已遵行你的吩咐，主；举起了岩石，砍倒了树木，
+「你吩咐我离开独修生活的种种异象，
 
 
-“抡过斧，挥过锤，每一天都为你作工。
+「在人的劳作中尽我的本分，在人的争斗中担我的份。
 
-“有一次，我仿佛看见你的同在，透过低垂的棕榈叶闪光；
-
-
-“有一次在流水之上——不，我不知道；那是个梦！
-
-“这一点我知道：你一直在我近旁；再多我不敢求。
+「我已遵行你的吩咐，主；举起了岩石，砍倒了树木，
 
 
-“虽然看不见你，我爱你。让我做你最卑微的工吧！”
+「抡过斧，挥过锤，每一天都为你作工。
+
+「有一次，我仿佛看见你的同在，透过低垂的棕榈叶闪光；
+
+
+「有一次在流水之上——不，我不知道；那是个梦！
+
+「这一点我知道：你一直在我近旁；再多我不敢求。
+
+
+「虽然看不见你，我爱你。让我做你最卑微的工吧！」
+
 ===Original===
 Through the dimness of the temple slowly dawned a mystic light;
 
@@ -7967,6 +8005,7 @@ With thy burden, in thy labour, thou art Felix, doubly blest.
 Raise the stone, and thou shall find me; cleave the wood, and I am there.”
 
 ===Chinese===
+
 透过圣殿的昏暗，一束神秘的光缓缓亮起；
 
 
@@ -7977,55 +8016,56 @@ Raise the stone, and thou shall find me; cleave the wood, and I am there.”
 
 大能的手，带着神圣的温柔；光的额，带着神圣的荣美。
 
-“听着，良善又忠心的仆人，真门徒，忠诚的朋友！
+「听着，良善又忠心的仆人，真门徒，忠诚的朋友！
 
 
-“你跟随了我，寻见了我；我必保守你到底。
+「你跟随了我，寻见了我；我必保守你到底。
 
-“我深知你的劳苦与烦扰；多少次疲乏、晕眩、困顿，
-
-
-“我度过劳作的人生，负过沉重的担子。
-
-“我从未在君王的宫殿里睡过黄金的床，
+「我深知你的劳苦与烦扰；多少次疲乏、晕眩、困顿，
 
 
-“从未在隐士的洞穴里吃过不劳而获的饼。
+「我度过劳作的人生，负过沉重的担子。
 
-“我生在卑贱的马槽里，牲畜在我四围站立，
-
-
-“在拿撒勒（Nazareth）学做木匠，我劳作过，并觉其甘美。
-
-“凡踏着劳作之路前行的人，都行在我脚踪所过之处；
+「我从未在君王的宫殿里睡过黄金的床，
 
 
-“凡毫无怨言作工的人，都遵行上帝圣洁的旨意。
+「从未在隐士的洞穴里吃过不劳而获的饼。
 
-“哪里有许多人一同劳作，那里我就在我的人中间；
-
-
-“哪里疲倦的工人睡着了，那里我就单独与他同在。
-
-“我，那出人意外的平安，居住在日常的纷扰中间；
+「我生在卑贱的马槽里，牲畜在我四围站立，
 
 
-“我，天上的粮，在生命的圣餐礼中被掰开。
+「在拿撒勒（Nazareth）学做木匠，我劳作过，并觉其甘美。
 
-“每一件工作，无论多么平凡，都使做它的灵魂得自由；
-
-
-“每一件仁爱与怜悯的善行，做在人身上，就是做在我身上。
-
-“你已经学会了这公开的秘密；你已经到我这里来得安息；
+「凡踏着劳作之路前行的人，都行在我脚踪所过之处；
 
 
-“带着你的重担，在你的劳作里，你是菲利克斯，双倍蒙福。
+「凡毫无怨言作工的人，都遵行上帝圣洁的旨意。
 
-“你再也不必寻找我；我与你同在，无处不在；
+「哪里有许多人一同劳作，那里我就在我的人中间；
 
 
-“举起石头，你必找到我；劈开木头，我就在那里。”
+「哪里疲倦的工人睡着了，那里我就单独与他同在。
+
+「我，那出人意外的平安，居住在日常的纷扰中间；
+
+
+「我，天上的粮，在生命的圣餐礼中被掰开。
+
+「每一件工作，无论多么平凡，都使做它的灵魂得自由；
+
+
+「每一件仁爱与怜悯的善行，做在人身上，就是做在我身上。
+
+「你已经学会了这公开的秘密；你已经到我这里来得安息；
+
+
+「带着你的重担，在你的劳作里，你是菲利克斯，双倍蒙福。
+
+「你再也不必寻找我；我与你同在，无处不在；
+
+
+「举起石头，你必找到我；劈开木头，我就在那里。」
+
 ===Original===
 III
 
@@ -9106,6 +9146,7 @@ Come in an order sweet as I command you,
 And bring the double gift of speech and hearing.”
 
 ===Chinese===
+
 师尊默默思量，等候良久，
 
 
@@ -9127,7 +9168,7 @@ And bring the double gift of speech and hearing.”
 向薇拉，微笑着，触碰她的耳朵，说道：
 
 
-“开了吧，美丽的门，还有你们，迟疑的门扉，
+「开了吧，美丽的门，还有你们，迟疑的门扉，
 
 
 在耳朵象牙的迷宫里，
@@ -9148,7 +9189,8 @@ And bring the double gift of speech and hearing.”
 照我吩咐的甜美次序进来，
 
 
-带来言语与听觉的双重恩赐。”
+带来言语与听觉的双重恩赐。」
+
 ===Original===
 Vera began to hear. At first the wind
 
@@ -9287,6 +9329,7 @@ And through the calm expectancy of heaven
 A secret voice had said, “Let all things speak.”
 
 ===Chinese===
+
 二
 
 怎样的新生的狂喜，
@@ -9331,7 +9374,8 @@ A secret voice had said, “Let all things speak.”
 穿过天空平静的期待，
 
 
-一个隐秘的声音说：“让万物都说话。”
+一个隐秘的声音说：「让万物都说话。」
+
 ===Original===
 The world responded with an instant joy;
 
@@ -9913,6 +9957,7 @@ And only thus, at last, I shall perceive
 The mystery and the meaning of the world.”
 
 ===Chinese===
+
 于是带着不满的重担，
 
 
@@ -9931,7 +9976,7 @@ The mystery and the meaning of the world.”
 
 
 
-“你的恩赐伟大，亲爱的师尊，我的心
+「你的恩赐伟大，亲爱的师尊，我的心
 
 
 已无数次感谢你，因为我听见了；
@@ -9973,7 +10018,8 @@ The mystery and the meaning of the world.”
 只有这样，我才能最终明白
 
 
-世界的奥秘与意义。”
+世界的奥秘与意义。」
+
 ===Original===
 The Master’s face was turned aside from her;
 
@@ -10032,6 +10078,7 @@ But if thou findest sorrow on this path,
 Come back again﻿—there is a path to peace.”
 
 ===Chinese===
+
 师尊的脸转向了一旁；
 
 
@@ -10050,7 +10097,7 @@ Come back again﻿—there is a path to peace.”
 抚摸她的额头，轻柔地说：
 
 
-“你为自己寻求一件奇妙的恩赐——
+「你为自己寻求一件奇妙的恩赐——
 
 
 第二扇门的开启，一件
@@ -10086,7 +10133,8 @@ Come back again﻿—there is a path to peace.”
 只是你若在这条路上遇见忧伤，
 
 
-就再回来——那里还有一条通向平安的路。”
+就再回来——那里还有一条通向平安的路。」
+
 ===Original===
 III
 
@@ -10502,6 +10550,7 @@ The Master’s parting word﻿—“a path to peace,”﻿—
 And turned again to seek him with her grief.
 
 ===Chinese===
+
 因为她所知道的一切，像一个残缺的字，
 
 
@@ -10516,10 +10565,11 @@ And turned again to seek him with her grief.
 于是在忧伤的不安中，她想起
 
 
-师尊临别的话——“一条通向平安的路”——
+师尊临别的话——「一条通向平安的路」——
 
 
 便又带着她的悲伤转身去寻他。
+
 ===Original===
 She found him in a hollow of the hills,
 
@@ -10557,6 +10607,7 @@ The hidden wishes and desires of men,
 Content with hearing? Art thou satisfied?”
 
 ===Chinese===
+
 她在群山的一处凹地里找到他，
 
 
@@ -10572,10 +10623,10 @@ Content with hearing? Art thou satisfied?”
 目光带着等候，远远迎接她。
 
 
-“我知道你已经听见了，我的孩子，”他说，
+「我知道你已经听见了，我的孩子，」他说，
 
 
-“因为声音世界的一切惊奇
+「因为声音世界的一切惊奇
 
 
 都写在你脸上。可你是否听见，
@@ -10590,7 +10641,8 @@ Content with hearing? Art thou satisfied?”
 听见人隐藏的愿望与欲求，
 
 
-可满足于听见？你可满意？”
+可满足于听见？你可满意？」
+
 ===Original===
 “Nay, Master,” she replied, “thou knowest well
 
@@ -10634,7 +10686,8 @@ One thing torments me, and destroys my rest
 And presses me with dull, unceasing pain.
 
 ===Chinese===
-“不，师尊，”她答道，“你清楚知道
+
+「不，师尊，」她答道，「你清楚知道
 
 
 我并未得安息，也未曾听见
@@ -10674,6 +10727,7 @@ And presses me with dull, unceasing pain.
 
 
 用一种沉钝、不绝的疼痛压迫我。
+
 ===Original===
 For out of all the minds of all mankind,
 
@@ -10792,6 +10846,7 @@ The question echoed.
 Then the Master said:
 
 ===Chinese===
+
 所以，亲爱的师尊，请再关上那些门，
 
 
@@ -10804,7 +10859,7 @@ Then the Master said:
 未开的门，我能从那里领受
 
 
-一个以全然平安之声作出的回答——”
+一个以全然平安之声作出的回答——」
 
 她停住了；在她上扬而颤抖的尾音里
 
@@ -10812,6 +10867,7 @@ Then the Master said:
 
 那问题回响着。
 于是师尊说：
+
 ===Original===
 “There is another gate, not yet unclosed.
 
@@ -10861,7 +10917,8 @@ That closed around thy soul and shut thee in,
 Is open now, and thou shalt truly hear.”
 
 ===Chinese===
-“还有另一扇门，至今未曾开启。
+
+「还有另一扇门，至今未曾开启。
 
 
 因为透过耳朵这道外侧的门，
@@ -10906,7 +10963,8 @@ Is open now, and thou shalt truly hear.”
 三扇隐秘之门中最后的第三扇，
 
 
-如今开了，你将要真正听见。”
+如今开了，你将要真正听见。」
+
 ===Original===
 Then Vera heard. The spiritual gate
 
@@ -11032,16 +11090,17 @@ Lives in the heart of God and hears Him speak.”
 1898.
 
 ===Chinese===
-于是师尊问：“你听见了吗？”
+
+于是师尊问：「你听见了吗？」
 
 
-她回答：“是的，我终于听见了。”于是
+她回答：「是的，我终于听见了。」于是
 
 
-他又问她一次：“你听见的是什么？
+他又问她一次：「你听见的是什么？
 
 
-生命的声音意味着什么？”她回答：“爱！
+生命的声音意味着什么？」她回答：「爱！
 
 
 因为爱就是生命，不爱的人
@@ -11050,10 +11109,9 @@ Lives in the heart of God and hears Him speak.”
 就不算活着。而每一个爱的灵魂，
 
 
-都活在上帝心里，听见祂说话。”
+都活在上帝心里，听见祂说话。」
 
 1898 年。
-
 
 ## Another Chance / 再一次机会
 
@@ -11592,6 +11650,7 @@ You to love,
 Purely, purely, purely.
 
 ===Chinese===
+
 梦的幻潮已退去，随黑暗一同消散，
 
 
@@ -11601,7 +11660,7 @@ Purely, purely, purely.
 如今她出发了，穿过友善的树林与钻石般的露野，
 
 
-每个声音都喊“欢喜吧！”仿佛世界全新。
+每个声音都喊「欢喜吧！」仿佛世界全新。
 
 这是蓝鸲（Bluebird）唱的歌谣，
 
@@ -11631,6 +11690,7 @@ Purely, purely, purely.
 
 
 纯粹，纯粹，纯粹。
+
 ===Original===
 There’s wild azalea on the hill, and iris down the dell,
 
@@ -11747,6 +11807,7 @@ Hark how it bubbles and rings,
 Mark how it closes:
 
 ===Chinese===
+
 那么来吧，朋友，忘掉你的仇敌，把恐惧留在身后，
 
 
@@ -11756,7 +11817,7 @@ Mark how it closes:
 因为无论运势大小，你领受的都是上帝愿意给的，
 
 
-一整天你的心都会说：“活着就是够好的运气。”
+一整天你的心都会说：「活着就是够好的运气。」
 
 这是棕曲嘴嘲鸫（Brown Thrush）抛出的歌，
 
@@ -11768,6 +11829,7 @@ Mark how it closes:
 
 
 注意它怎样收尾：
+
 ===Original===
 Luck, luck,
 
@@ -11897,6 +11959,7 @@ And every wave, as it merrily ran,
 Cried, “Enter Rip van Winkle!”
 
 ===Chinese===
+
 1898 年 5 月 4 日。——今天，我沿斯威特沃特溪（Swiftwater）下行垂钓，看见约瑟夫·杰斐逊（Joseph Jefferson）坐在溪中央一块大岩石上，向鳟鱼抛着毛钩。他说四十三年前，他正是在这条溪上垂钓；就在近旁的天堂谷（Paradise Valley）里，他写出了他那部名剧。
 
 我们在自然的舞台上相遇，
@@ -11925,7 +11988,7 @@ Cried, “Enter Rip van Winkle!”
 每一道欢快奔流的波浪，
 
 
-都喊：“瑞普·凡·温克尔（Rip van Winkle），登场！”
+都喊：「瑞普·凡·温克尔（Rip van Winkle），登场！」
 
 ## “Little Boatie” / 小船儿
 
@@ -13990,6 +14053,7 @@ That olden, golden roundelay,
 “Remember and forget!”
 
 ===Chinese===
+
 三
 
 游戏之歌
@@ -14068,7 +14132,8 @@ That olden, golden roundelay,
 那支古老而金色的回旋曲，
 
 
-“记得，又忘掉！”
+「记得，又忘掉！」
+
 ===Original===
 IV
 
@@ -16032,13 +16097,14 @@ Forgetting all myself, and said,
 And in that moment peace was won.
 
 ===Chinese===
+
 怀着热切的心与燃烧的意志，
 
 
 我奋力去赢取我最大的心愿。
 
 
-“平安必属于我，”我说；可生命
+「平安必属于我，」我说；可生命
 
 
 在贫瘠的争斗中变得苦涩。
@@ -16049,7 +16115,7 @@ And in that moment peace was won.
 受了重伤；我向天呼喊：
 
 
-“上帝啊给我平安，不然我必死；”
+「上帝啊给我平安，不然我必死；」
 
 
 喑哑的星星闪烁，没有回答。
@@ -16060,11 +16126,10 @@ And in that moment peace was won.
 忘掉自己的一切，说：
 
 
-“无论来什么，愿祂的旨意成就；”
+「无论来什么，愿祂的旨意成就；」
 
 
 就在那一刻，平安赢得了。
-
 
 ## Victor Hugo / 维克多·雨果
 
@@ -17421,6 +17486,7 @@ At eventide, to play and love and rest,
 Because I know for me my work is best.
 
 ===Chinese===
+
 一
 
 工作
@@ -17440,13 +17506,13 @@ Because I know for me my work is best.
 当游荡的愿望招我迷路：
 
 
-“这是我的工作；是我的祝福，不是我的厄运；
+「这是我的工作；是我的祝福，不是我的厄运；
 
 
 在所有活着的人中，我正是那一个，
 
 
-这工作能由我以正当的方式做到最好。”
+这工作能由我以正当的方式做到最好。」
 
 那时我将看它不太大，也不太小，
 
@@ -17464,6 +17530,7 @@ Because I know for me my work is best.
 
 
 因为我知道，我的工作于我是最好。
+
 ===Original===
 II
 
@@ -17687,6 +17754,7 @@ With eyes that knew no shade of sin or fear:
 I am the little child you used to be.”
 
 ===Chinese===
+
 近来我来到那无忧之念的花园，
 
 
@@ -17705,10 +17773,10 @@ I am the little child you used to be.”
 似乎须有更纯洁的声音先说话，
 
 
-我才敢踏上那从前提爱的园子，
+我才敢踏上那从前深爱的园子，
 
 
-那失乐园，不寻而获、不求而知。
+那浑然失去、不求自得的伊甸园。
 
 于是在门内我看见一个孩子——
 
@@ -17722,10 +17790,10 @@ I am the little child you used to be.”
 眼睛里没有一丝罪或惧怕的阴影：
 
 
-“进来吧，”他说，“和我玩一会儿；
+「进来吧，」他说，「和我玩一会儿；
 
 
-我就是你曾经的那个小孩。”
+我就是你曾经的那个小孩。」
 
 ## Love’s Reason / 爱的理由
 
@@ -18380,6 +18448,7 @@ Who serves the King must serve with perfect trust.”
 February, 1902.
 
 ===Chinese===
+
 众天使之主（愿祂的名受赞颂！）心中喜悦，
 
 
@@ -18679,7 +18748,7 @@ February, 1902.
 你我皆无权质疑或抗辩，
 
 
-当祂吩咐下来，还问「如何」或「为何」。
+当祂吩咐下来，还问『如何』或『为何』。
 
 
 祂知晓缘由；祂的道路智慧而公义；
@@ -20399,6 +20468,7 @@ Will call again to thee:
 1898.
 
 ===Chinese===
+
 一
 
 所有的树都睡了，所有的风都停了，
@@ -20457,7 +20527,7 @@ Will call again to thee:
 「等我喊
 
 
-库咿，库咿，库咿——！
+库咿，库咿，库咿——！」
 
 二
 
@@ -20488,7 +20558,7 @@ Will call again to thee:
 你听见没有？
 
 
-库咿，库咿，库咿——！
+库咿，库咿，库咿——！」
 
 每年春天为他唱满欢乐的鸟儿，
 
@@ -20607,85 +20677,86 @@ Sweet memory, keep our child with us alway.
 November, 1903.
 
 ===Chinese===
+
 很久很久以前，我听过一支小小的歌，
 
 
-（啊，那是很久以前，还是昨天？）
+（啊，是很久以前，还是昨天？）
 
 
-那曲调那样低回、那样缓缓蜿蜒，
+那曲调低回、缓缓地一路蜿蜒，
 
 
-一路找到了我心底最深处：
+竟远远寻着了路，走进我的心间：
 
 
-一支抚慰人心、令人亲昵的旋律；
+一支慰藉而缠绵的旋律；
 
 
-而如今，在静默的时辰，我常常听见
+如今在静默的时辰，我常常听见
 
 
-那支不曾消逝的小小甜歌。
+那支细小而甜美的歌，它不曾消逝。
 
 很久很久以前，我见过一朵小小的花——
 
 
-（啊，那是很久以前，还是昨天？）
+（啊，是很久以前，还是昨天？）
 
 
-它那样秀美，芬芳了一时，
+它容颜那样秀美，一个时辰里芬芳馥郁，
 
 
-仿佛在对我说着什么亲爱的话——
+仿佛要对我说一句亲密的话——
 
 
-一种无字的欢欣绽放成形；
+一份无言的欢欣，绽放成了存在；
 
 
-而如今，在冬日的日子里，我常常看见
+如今在冬日里，我常常看见
 
 
-那朵不曾凋谢的亲切的花。
+那朵亲切的花，它不曾凋谢。
 
 很久很久以前，我们有过一个小小的孩子——
 
 
-（啊，那是很久以前，还是昨天？）
+（啊，是很久以前，还是昨天？）
 
 
-他对他母亲的眼睛和我的眼睛，
+他朝他母亲的眼睛和我的眼睛微笑，
 
 
-无意识地笑着；他暖暖地躺在我们怀中。
+笑出懵懂的爱；暖暖地躺在我们怀中。
 
 
-一位天使召唤了他！亲爱的人，我们留不住他；
+一位天使呼唤了他！亲爱的，我们留不住他；
 
 
-然而你我的臂弯仍在暗中拥着他——
+可你的手臂和我的手臂仍暗暗拥着他——
 
 
-我们那不曾离去的小小孩儿。
+我们小小的孩子，他不曾离去。
 
-很久很久以前吗？啊，记忆，请你说明白——
-
-
-（那不是很久以前，就是昨天。）
+很久很久以前？啊，记忆，让它清晰——
 
 
-那样小、那样无助、那样亲爱——
+（那不是很久以前，而是昨天。）
 
 
-别让那支歌散失，那朵花凋残！
+那么小、那么无助、那么亲爱——
 
 
-他的声音，他醒来的眼睛，他恬静的睡眠：
+别让那支歌散失，别让那朵花凋残！
 
 
-最微小的托付给你最稳妥——
+他的声音，他初醒的眼睛，他安恬的睡态：
 
 
-甜蜜的记忆，让我们的孩子永远与我们同在。
+最微小的物事，托在你手中最是稳当——
+
+
+甜蜜的记忆啊，让我们的孩子永远与我们同在。
 
 1903 年 11 月。
 
@@ -23472,6 +23543,7 @@ My hand could feel your hand was warm, warm, warm!
 1905.
 
 ===Chinese===
+
 一
 
 前几天夜里，我做了一个梦，最是清晰，
@@ -23721,7 +23793,7 @@ My hand could feel your hand was warm, warm, warm!
 
 
 
-「两个孩子，年少又欢欣。」
+两个孩子，年少又欢欣。」
 
 可这一切时辰，一个无声的问题
 
@@ -24155,6 +24227,7 @@ And be the City’s Crown.
 June, 1908.
 
 ===Chinese===
+
 （纽约城市学院之歌）
 
 啊，巨人同辈中最年幼的
@@ -24174,13 +24247,13 @@ June, 1908.
 
 你要以什么来加冕？
 
-「别给我编骄矜的宫冕花环，
+「别给我编骄矜的宫冕花环，」
 
 
 这王者的城市说；
 
 
-也别用蹙额的堡垒城墙
+「也别用蹙额的堡垒城墙
 
 
 为我锻一顶头盔；
@@ -24741,6 +24814,7 @@ Where the air is full of sunlight and the flag is full of stars.
 June, 1909.
 
 ===Chinese===
+
 旧世界固然值得一看，也值得纵横游历，
 
 
@@ -24783,7 +24857,7 @@ June, 1909.
 可是，哦，牵着你的手，亲爱的，去
 
 
-友善的西部林地漫游一天！
+自然率性而行的友善西部林地漫游一天！
 
 我知道欧洲精彩绝伦，却似乎缺了点什么：
 
@@ -28615,6 +28689,7 @@ And deep within their trysting-nook
 Thy spirit blends with mine.
 
 ===Chinese===
+
 只要让我感到你眼波的拥抱，
 
 
@@ -28638,7 +28713,7 @@ Thy spirit blends with mine.
 
 比任何亲吻都更亲密。
 
-一杯金色的友爱之酒，
+盛满金色美酒的友爱之杯，
 
 
 一支银色溪流的歌，
@@ -29181,7 +29256,8 @@ And murmured gently in my ear,
 Was in your arms, my dear!”
 
 ===Chinese===
-“你的旅程走过了多少国度，
+
+「你的旅程走过了多少国度，
 
 
 看遍了世界足以自夸的胜景：
@@ -29190,7 +29266,7 @@ Was in your arms, my dear!”
 现在告诉我，旅人，如果你说得出，
 
 
-哪个地方最让你称心。”
+哪个地方最让你称心。」
 
 她把双手放在我的胸前，
 
@@ -29198,10 +29274,10 @@ Was in your arms, my dear!”
 在我耳边温柔地低语，
 
 
-“我爱过、最喜欢的地方，
+「我爱过、最喜欢的地方，
 
 
-是在你的怀抱里，亲爱的！”
+是在你的怀抱里，亲爱的！」
 
 ## Sicily, December, 1908 / 西西里，1908 年 12 月
 
@@ -29373,6 +29449,7 @@ And the arms of God around her, she quietly takes her rest.”
 Neuilly, June, 1909.
 
 ===Chinese===
+
 整夜，靠着一口远处的钟，
 
 
@@ -29402,13 +29479,13 @@ Neuilly, June, 1909.
 哦，小窗，你在黑暗里看见了什么，为何这样窥望？
 
 
-“我看见花园里挤满悄悄爬行的恐惧之形：
+「我看见花园里挤满悄悄爬行的恐惧之形：
 
 
 刺槐树里小小的白色幽灵，在夜风的呼吸中摇曳，
 
 
-而在茂密的月桂深处，潜伏着死亡的暗影。”
+而在茂密的月桂深处，潜伏着死亡的暗影。」
 
 一只醒来之鸟甜美清亮的音符
 
@@ -29439,13 +29516,13 @@ Neuilly, June, 1909.
 哦，小窗，你在房间里看见了什么，令你这样明亮？
 
 
-“我看见一个孩子睡在她的枕上，柔软雪白：
+「我看见一个孩子睡在她的枕上，柔软雪白：
 
 
 她唇上印着生命的玫瑰，胸中跳着生命的脉搏，
 
 
-上帝的臂膀环抱着她，她安然歇息。”
+上帝的臂膀环抱着她，她安然歇息。」
 
 讷伊（Neuilly），1909 年 6 月。
 
@@ -29499,6 +29576,7 @@ Of sovereign love, and song began to flow.
 Zermatt, 1872.
 
 ===Chinese===
+
 I
 
 冰川
@@ -29512,7 +29590,7 @@ I
 但在远方，雪崩唤醒了
 
 
-隆隆的回声，沉钝如在天梦中；
+隆隆的回声，沉钝如在梦中；
 
 
 它们刹那的雷声，在消逝中仿佛
@@ -29593,6 +29671,7 @@ To cheer my pilgrim-heart, no more alone.
 Zermatt, 1872.
 
 ===Chinese===
+
 II
 
 雪原
@@ -29615,10 +29694,10 @@ II
 生命的迹象或踪迹，我的灵说：
 
 
-“凡敢踏上死神这王家巢穴的活物，
+「凡敢踏上死神这王家巢穴的活物，
 
 
-可有一个能再逃脱？”
+可有一个能再逃脱？」
 
 但就在那时，我看见自己脚前
 
@@ -29788,6 +29867,7 @@ And paid your debts, and kept you in my house,
 And brought you here to make a man of you!
 
 ===Chinese===
+
 哈德逊湾（Hudson Bay）上的小艇
 
 1611 年 6 月 22 日
@@ -29817,7 +29897,7 @@ And brought you here to make a man of you!
 
 
 
-我的“发现号”（Discoverie）！
+我的「发现号」（Discoverie）！
 那群阴沉的恶狗，
 
 
@@ -29903,6 +29983,7 @@ While passing mariners look up and say:
 Who left their captain in the frozen North!”
 
 ===Chinese===
+
 还有你，罗伯特·朱厄特（Robert Juet），年迈狡黠的人，
 
 
@@ -29918,7 +29999,7 @@ Who left their captain in the frozen North!”
 你这水手文书，你这腌足了咸味的清教徒，
 
 
-你早知道这个阴谋，默默默许，
+你早知道这个阴谋，暗中默许，
 
 
 拿一句伪善的谎言安抚你的良心！
@@ -29960,10 +30041,10 @@ Who left their captain in the frozen North!”
 过往的水手抬头会说：
 
 
-“那是哈德逊（Hudson）船员的朽骨，
+「那是哈德逊（Hudson）船员的朽骨，
 
 
-他们把自己的船长丢在了冰封的北方！”
+他们把自己的船长丢在了冰封的北方！」
 
 ===Original===
 O God of justice, why hast Thou ordained
@@ -30041,6 +30122,7 @@ Until we found the water-path that leads
 From Europe into Asia.
 
 ===Chinese===
+
 哦公义的上帝，你为何定意，
 
 
@@ -30100,7 +30182,7 @@ From Europe into Asia.
 同领圣餐，
 
 
-就在“霍普韦尔号”（Hopewell）驶出圣凯瑟琳码头（St. Catherine’s docks）
+就在「霍普韦尔号」（Hopewell）驶出圣凯瑟琳码头（St. Catherine’s docks）
 
 
 开始我们首航之前？就在那时我起誓，
@@ -30206,11 +30288,12 @@ I groped among the inlets and the isles,
 To find the passage to the Land of Spice.
 
 ===Chinese===
+
 我相信
 
 
 
-上帝把海洋倾倒在他的世界四周，
+上帝把海洋倾倒在祂的世界四周，
 
 
 不是为了分隔，而是为了连结诸陆。
@@ -30231,7 +30314,7 @@ To find the passage to the Land of Spice.
 都写在上帝的骑士册里，
 
 
-视为成全他旨意的人。我愿在那
+视为成全祂旨意的人。我愿在那
 
 
 海上骑士团中求得一席；
@@ -30266,7 +30349,7 @@ To find the passage to the Land of Spice.
 不知为什么，我心里总有一样东西
 
 
-总在低语：“向西去寻你的目标！”
+总在低语：「向西去寻你的目标！」
 
 
 他们三次派我向东，我却仍把
@@ -30394,6 +30477,7 @@ But what a river! God has never poured
 A stream more royal through a land more rich.
 
 ===Chinese===
+
 我还没有找到它——可我已经找到
 
 
@@ -30406,7 +30490,7 @@ A stream more royal through a land more rich.
 两年前那些醇和的秋日，
 
 
-我们第一次派我们的小船“半月号”（Half-Moon）——
+我们第一次派我们的小船「半月号」（Half-Moon）——
 
 
 荷兰的旗帜在她桅顶飘扬——
@@ -30589,6 +30673,7 @@ By Henry Hudson, on his way to seek
 The Northwest Passage.”
 
 ===Chinese===
+
 此刻我在梦里仍看见它流淌，
 
 
@@ -30676,14 +30761,14 @@ The Northwest Passage.”
 我的名字将在那里被记起，世人
 
 
-会说：“这条河和这座岛，是亨利·哈德逊
+会说：「这条河和这座岛，是亨利·哈德逊
 
 
 在寻找西北航道（Northwest Passage）的途中
 
 
 
-发现的。”
+发现的。」
 
 ===Original===
 Yes, I seek it still﻿—
@@ -30878,6 +30963,7 @@ Lead us to our Sabbath rest.
 8.7.8.7.D Beecher.
 
 ===Chinese===
+
 耶稣，你这神圣的同伴，
 
 
@@ -31540,6 +31626,7 @@ O my King show me thy face shining in the dark:
 While I drink the loving-cup of death to thy glory.
 
 ===Chinese===
+
 我的仇敌已经胜过了我，哦上帝：
 
 
@@ -31573,7 +31660,7 @@ While I drink the loving-cup of death to thy glory.
 哦我的王，求你在黑暗中向我显出你发光的脸：
 
 
-当我为着你的荣耀，饮下这死亡的爱杯。
+当我为着你的荣耀，饮下这死亡的友爱之杯。
 
 ## The Unseen Altar / 无形的祭坛
 
@@ -33547,6 +33634,7 @@ If God were blind thy Beauty could not be!
 February 24﻿–﻿26, 1913.
 
 ===Chinese===
+
 美之灵，欢愉之母，
 
 
@@ -33589,13 +33677,13 @@ February 24﻿–﻿26, 1913.
 让所有闪亮的石柱传信，上帝！
 
 
-唯有他，在光的神秘密织机上
+唯有祂，在光的神秘织机上
 
 
-织出可爱的锦缎，来为他
+织出可爱的锦缎，来为祂
 
 
-至威严的作为披衣：也唯有他
+至威严的作为披衣：也唯有祂
 
 
 精巧地制出仙人掌的花，
@@ -33606,7 +33694,7 @@ February 24﻿–﻿26, 1913.
 哦美，至高者的手工，
 
 
-你在哪里，他就在哪里向人诉说他的爱，
+你在哪里，祂就在哪里向人诉说祂的爱，
 
 
 看哪，天破晓了，阴影逃遁！
@@ -33716,6 +33804,7 @@ I murmur your name and lift up mine eyes to the hills.
 Pasadena, March, 1913.
 
 ===Chinese===
+
 哦群山之母！如波涛绵延远至雪国，
 
 
@@ -33763,7 +33852,7 @@ Pasadena, March, 1913.
 群山回答了，在远处朦胧如梦：
 
 
-“我们的，是那珍藏雨水财富的森林；
+「我们的，是那珍藏雨水财富的森林；
 
 
 我们的，是秘密的泉源和银亮
@@ -33771,16 +33860,16 @@ Pasadena, March, 1913.
 
 流下的溪涧，穿过平原繁盛的花。
 
-“缺水的尘土里人们纵然劳作也是徒然，
+「缺水的尘土里人们纵然劳作也是徒然，
 
 
 无水的田野上耕种栽植也是徒然，
 
 
-若非我们从天乡送下赐生命的气流，
+若非我们从天乡送下赐生命的水流，
 
 
-若非我们与雨云相拥结出果实。”
+若非我们与雨云相拥结出果实。」
 
 哦群山之母，马德雷山（Madre Sierra），我爱你们！
 
@@ -33910,6 +33999,7 @@ Like a whirlwind through the forest,
 Leaving empty lands behind them!
 
 ===Chinese===
+
 一
 
 野蜂
@@ -33950,16 +34040,16 @@ Leaving empty lands behind them!
 抽着陶土烟斗，侧耳倾听。
 
 
-“这是什么？”他们惊异地问；
+「这是什么？」他们惊异地问；
 
 
-“谁能给这声音一个含义？
+「谁能给这声音一个含义？
 
 
 谁能听懂这种语言，
 
 
-这树梢间的穿行？”
+这树梢间的穿行？」
 
 
 于是特哈斯人（Tejas）中最智慧的
@@ -33968,7 +34058,7 @@ Leaving empty lands behind them!
 放下烟斗，回答道：
 
 
-“哦弟兄们，这些是人，
+「哦弟兄们，这些是人，
 
 
 很小很小的、长翅膀的人，
@@ -34208,6 +34298,7 @@ And the country of the Tejas
 Was the fertile land of Texas.
 
 ===Chinese===
+
 不是墨西哥人和西班牙人，
 
 
@@ -34319,7 +34410,7 @@ Was the fertile land of Texas.
 向西去，永远向西去，
 
 
-在那里像父辈那样生活。”
+在那里像父辈那样生活。」
 
 
 于是红种人赶着小马，
@@ -34446,6 +34537,7 @@ Above the bloody path of border war,
 Leaps the Lone Star!
 
 ===Chinese===
+
 二
 
 孤星
@@ -34471,7 +34563,7 @@ Leaps the Lone Star!
 以一敌二十，用噎住血沫的呼吸
 
 
-呐喊出口号：“不胜利，毋宁死——”
+呐喊出口号：「不胜利，毋宁死——」
 
 
 从那低低压下的可怕云团里，
@@ -35746,6 +35838,7 @@ The first bird o’ Spring!
 The Bend, California, April 29, 1913.
 
 ===Chinese===
+
 致奥利芙·惠勒（Olive Wheeler）
 
 冬天还在沙斯塔山（Mount Shasta）上，
@@ -35797,7 +35890,7 @@ The Bend, California, April 29, 1913.
 烛光与炉火
 
 
-在“河湾”（the Bend）交融；
+在「河湾」（the Bend）交融；
 
 
 在博海潘（Bo-hai-pan）的屋顶下，
@@ -35968,6 +36061,7 @@ Nex’ winter I buy dat house wid de garden on France
 An’ I tell adieu to de sea, and I leev’ on de lan’ in ripose.”
 
 ===Chinese===
+
 这就是老普瓦松（Poisson）的梦想——你认识那位船长吗？
 
 
@@ -35979,10 +36073,10 @@ An’ I tell adieu to de sea, and I leev’ on de lan’ in ripose.”
 
 一座爬满玫瑰的小屋，装下他们和他，是他心心念念的愿望。
 
-“俺跑船，”他说，用他那七零八落的法国腔，
+「俺跑船，」他说，用他那七零八落的法国腔，
 
 
-“差不多四十二年；海上湿的地方俺都去过。
+「差不多四十二年；海上湿的地方俺都去过。
 
 
 俺腻烦了船和水。俺宁愿走走，
@@ -35990,7 +36084,7 @@ An’ I tell adieu to de sea, and I leev’ on de lan’ in ripose.”
 
 跟俺的约瑟芬（Josephine）在花园里；累了，咱就坐下歇歇！
 
-“你瞧那条船，圣布里吉特号（Sainte Brigitte）？俺把她
+「你瞧那条船，圣布里吉特号（Sainte Brigitte）？俺把她
 
 
 从布列塔尼海岸弄到这儿，老天爷，整整十五年前。
@@ -36001,7 +36095,7 @@ An’ I tell adieu to de sea, and I leev’ on de lan’ in ripose.”
 
 把她买了下来，雇俺沿着那条要命的北岸跑船。
 
-“那机器有点儿晃悠——太老了，你瞧——
+「那机器有点儿晃悠——太老了，你瞧——
 
 
 她在浪里又滚又颠。可俺还挺喜欢她；
@@ -36012,7 +36106,7 @@ An’ I tell adieu to de sea, and I leev’ on de lan’ in ripose.”
 
 煤舱里装着四十吨煤，俺驾着那条船闯过地狱。
 
-“可俺不想再冒险了；俺运气一直不坏：
+「可俺不想再冒险了；俺运气一直不坏：
 
 
 俺已经攒下一万美元，俺想够用了！
@@ -36021,7 +36115,7 @@ An’ I tell adieu to de sea, and I leev’ on de lan’ in ripose.”
 今年冬天俺就买下法国那座带园子的房子，
 
 
-跟大海说声再见，上岸安安稳稳过日子。”
+跟大海说声再见，上岸安安稳稳过日子。」
 
 ===Original===
 All summer he talked of his house﻿—you could see the flowers
@@ -36102,6 +36196,7 @@ For the monstrous waves were leapin’ high astern,
 And the shelter of Seven Island Bay was the only hope.
 
 ===Chinese===
+
 整个夏天他都在念叨他的房子——你几乎能看见
 
 
@@ -36130,18 +36225,18 @@ And the shelter of Seven Island Bay was the only hope.
 眼睛挤在一处，钱是他们唯一的上帝；
 
 
-于是他们告诉船长，还得再跑一趟“布里吉特号”，
+于是他们告诉船长，还得再跑一趟「布里吉特号」，
 
 
 去莫瓦西（Moisie）运货，两千公担鳕鱼。
 
-他说航季已经完了。他们说：“还没完。
+他说航季已经完了。他们说：「还没完。
 
 
-活儿干利索了再走，老头，不然一个子儿也别想拿！”
+活儿干利索了再走，老头，不然一个子儿也别想拿！」
 
 
-（他们给“布里吉特号”上了足额保险。）
+（他们给「布里吉特号」上了足额保险。）
 
 
 船长又反对，又咒骂，又哭。可他还是去了。
@@ -36155,18 +36250,18 @@ And the shelter of Seven Island Bay was the only hope.
 要去魁北克上学的姑娘——船长一见她就叹了口气，
 
 
-说：“俺的小菲菲（Fifi）就有那样的头发，卷卷的！”
+说：「俺的小菲菲（Fifi）就有那样的头发，卷卷的！」
 
 雪下了一尺深，风正紧，
 
 
-“布里吉特号”顶着莫瓦西沙洲上的巨浪硬闯。
+「布里吉特号」顶着莫瓦西沙洲上的巨浪硬闯。
 
 
 黑暗随狂风加剧，天上没有一颗星，
 
 
-船长赌咒说：“今晚说什么也得到七岛（Sept Isles），老天爷！”
+船长赌咒说：「今晚说什么也得到七岛（Sept Isles），老天爷！」
 
 他不能回头，因为不敢掉头；
 
@@ -36236,6 +36331,7 @@ She was made to be loved﻿—but remember, she won’t love you﻿—
 The men who trust her the least are the sailors who know her the best.
 
 ===Chinese===
+
 有一群破碎的山丘半沉在海湾
 
 
@@ -36283,7 +36379,7 @@ The men who trust her the least are the sailors who know her the best.
 去写你们的海洋之歌吧，像岸上人那样，
 
 
-管她叫“伟大的甜蜜母亲”，叫“新娘”，随你们叫；
+管她叫「伟大的甜蜜母亲」，叫「新娘」，随你们叫；
 
 
 她生来就是让人爱的——可记住，她不会爱你——
@@ -36330,6 +36426,7 @@ Bear witness, These were men!
 November 9, 1912.
 
 ===Chinese===
+
 向勇士们致敬，他们长眠
 
 
@@ -36341,7 +36438,7 @@ November 9, 1912.
 
 当他与死亡对视的时候。
 
-“妇女和孩子优先”——
+「妇女和孩子优先」——
 
 
 啊，多有力又多温柔的呼喊！
@@ -36403,12 +36500,13 @@ The King has trusted his banner to me,
 And I must fight for the King.”
 
 ===Chinese===
+
 一
 
-“我怎么分得清，”埃德蒙爵士（Sir Edmund）说，
+「我怎么分得清，」埃德蒙爵士（Sir Edmund）说，
 
 
-“这件事谁对谁错？
+「这件事谁对谁错？
 
 
 克伦威尔（Cromwell）捍卫人民的事业，
@@ -36435,7 +36533,7 @@ And I must fight for the King.”
 国王把军旗托付给了我，
 
 
-我必须为国王而战。”
+我必须为国王而战。」
 
 ===Original===
 II
@@ -39007,6 +39105,7 @@ May roses bloom for you, and may you find
 Your richest harvest in a tranquil mind.
 
 ===Chinese===
+
 一首为纽约大学俱乐部（University Club）「农夫晚宴」而作的颂歌，1913 年 1 月 23 日
 
 万岁，你们这些赫赫有名的农夫！
@@ -39042,7 +39141,7 @@ Your richest harvest in a tranquil mind.
 正像很久以前康科德（Concord）的农夫，
 
 
-你们相聚在「桥」下高地上，
+你们相聚在楼下「桥」室之上，
 
 
 拔出那声闻寰宇的软木塞！
@@ -43078,6 +43177,7 @@ With murderers in the dark!
 On the S.S. Baltic, May, 1917.
 
 ===Chinese===
+
 家，因为我的心仍在呼唤；
 
 
@@ -43111,7 +43211,7 @@ On the S.S. Baltic, May, 1917.
 
 只教它们屠杀，不教它们交战。
 
-德意志『文化』的花朵，
+德意志「文化」的花朵，
 
 
 德皇海军的夸耀，
@@ -46379,6 +46479,7 @@ C.M.D.
 St. Leonard.
 
 ===Chinese===
+
 他们好像市集上的孩童。
 
 像市集上的孩童，
@@ -46456,7 +46557,7 @@ St. Leonard.
 它真实、勇敢而真切；
 
 
-是一趟怀荣目标的旅程，
+是一趟怀着光荣目标的旅程，
 
 
 一项要坚持到底的追寻。
@@ -47565,6 +47666,7 @@ And always contented and happy was he﻿—
 The very best kind of a Christmas tree.
 
 ===Chinese===
+
 到这时候，仙子们准在笑了，我知道；
 
 
@@ -47660,7 +47762,7 @@ The very best kind of a Christmas tree.
 正是树林中央一棵尖塔似的枞树！
 
 
-他的枝条带着凤脂香气的甜，
+他的枝条带着香脂香气的甜，
 
 
 白雪飘落时，他的针叶正绿。
@@ -50760,6 +50862,7 @@ Thy broadening empire never know decrease﻿—
 Thy strength is union and thy glory peace.
 
 ===Chinese===
+
 四
 
 哦西方的旗帜，
@@ -50864,7 +50967,7 @@ Thy strength is union and thy glory peace.
 把你升上天空的缆绳有两根：
 
 
-对上帝坚定的信仰，他是在高天统治的王；
+对上帝坚定的信仰，祂是在高天统治的王；
 
 
 还有对人性永不失效的
@@ -53065,7 +53168,8 @@ O dear California, our pride and delight!
 1927.
 
 ===Chinese===
-（请用旧调《阿拉伯的女儿》（“Araby’s Daughter”）演唱）
+
+（请用旧调《阿拉伯的女儿》〔Araby’s Daughter〕演唱）
 
 你的美多么像新嫁娘，啊，亲爱的加利福尼亚（California）；
 

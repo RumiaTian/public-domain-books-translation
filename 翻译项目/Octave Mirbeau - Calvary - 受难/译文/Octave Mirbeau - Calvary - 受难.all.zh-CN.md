@@ -6,7 +6,7 @@ I was born one evening in October at Saint-Michel-les-Hêtres, a small town in t
 Saint-Michel-les-Hêtres is situated on the outskirts of a great national forest, the Tourouvre forest. Although it counts fifteen hundred inhabitants, it makes no more noise than is made in the fields on a calm day by the trees, the grass, the corn. A grove of giant beech trees, which turn purple in autumn, shields it from the northern winds, and the houses with pentile roofs, descending the declivity of the hill, extend far out until they meet the great valley, broad and always green, where one can see straying herds of oxen. The Huisne River, glittering under the sun, winds and loses itself in the meadows which are separated by rows of tall poplars. Dilapidated tanneries, small windmills scale its course, clearly visible among clumps of alders. On the other side of the valley are cultivated fields with straight lines of fences and apple trees scattered here and there. The horizon is enlivened by small pink farms, by hamlets one can see here and there in the midst of the verdure which appears almost black. Because of the proximity of the woods, the sky is alive with crows and yellow-beaked jackdaws coming and going at all seasons.
 
 ===Chinese===
-我于十月的一个傍晚出生在奥恩省的小镇圣米歇尔-莱埃特尔（Saint-Michel-les-Hêtres），随即受了洗，得名让-弗朗索瓦-马里·曼蒂耶（Jean-François-Marie-Mintié）。为了像模像样地庆祝我降临人世，我的教父——也就是我的叔叔——大撒糖果点心，还朝聚在教堂台阶上的一群乡下孩子抛去许多铜子儿和零钱。其中一个孩子在与同伴争抢时，一头摔在石头的利棱上，摔断了脖子，第二天就死了。至于我叔叔，他回到家里便染上班疹伤寒，没过几个星期也咽了气。这些事，我的保姆老玛丽（Marie）常常带着自豪与叹服讲给我听。
+我于十月的一个傍晚出生在奥恩省的小镇圣米歇尔-莱埃特尔（Saint-Michel-les-Hêtres），随即受了洗，得名让-弗朗索瓦-马里·曼蒂埃（Jean-François-Marie-Mintié）。为了像模像样地庆祝我降临人世，我的教父——也就是我的叔叔——大撒糖果点心，还朝聚在教堂台阶上的一群乡下孩子抛去许多铜子儿和零钱。其中一个孩子在与同伴争抢时，一头摔在石头的利棱上，摔断了脖子，第二天就死了。至于我叔叔，他回到家里便染上班疹伤寒，没过几个星期也咽了气。这些事，我的保姆老玛丽（Marie）常常带着自豪与叹服讲给我听。
 
 圣米歇尔-莱埃特尔坐落在一片辽阔的国有森林——图鲁夫尔森林——的边缘。小镇虽有一千五百居民，动静却比不上风平浪静的日子里田野间的树木、青草和玉米。一丛丛高大的山毛榉入秋便染上紫红，替小镇挡住北风；屋顶铺着木瓦的房屋顺着山坡逶迤而下，一直延伸到那片宽阔而四季常青的大山谷，谷中望得见游荡的牛群。于讷河在阳光下粼粼闪光，蜿蜒流淌，隐没在由一行行高大白杨隔开的一块块草场之间。沿岸错落着破旧的制革作坊和小风车，在一片片桤木丛中清晰可见。山谷另一侧是耕耘过的田野，围栏笔直成行，苹果树东一棵西一棵地散落着。地平线上点缀着粉墙的小农庄，村舍时时从那近乎墨绿的草木深处显露出来。因为临近森林，天空中四季都有乌鸦和黄喙寒鸦来来往往，喧闹不息。
 
@@ -16,7 +16,7 @@ Our family lived on the outskirts of the town, opposite a church, very old and t
 Years and years have passed. Everything that I loved is now dead. Everything that I knew has taken on a new appearance. The church has been rebuilt. It now has an embellished doorway, arched windows, fancy gutter-spouts representing flaming mouths of demons; its new brick belfry laughs gaily into the blue; in place of the old house there now rises an elaborate Swiss cottage built by the new proprietor who, in the enclosure, has increased the number of colored glass balls, small cascades and plaster statues of Love, soiled by rain. But things and people are engraved so profoundly upon my memory that time could not apply a burnisher hard enough to erase them.
 
 ===Chinese===
-我们家住在镇郊，正对着一座教堂。教堂年久失修、摇摇欲坠；我们家那座古老而奇特的老宅，人称「修道院老宅」（the Priory）——它原是一座修道院的附属建筑，修道院在大革命期间被毁，只剩两三堵爬满常春藤的断墙残壁。我童年所居的那些地方，一枝一叶我都记得清清楚楚，却毫无眷恋之情。我记得那扇疏于照管的铁门，推开时吱呀作响，通向一个大院，院里一块草坪斑驳枯瘠；两棵寒碜的花楸，常有乌鸫光顾；还有几棵栗树，老得很，树干粗得四个男人合抱不拢——我父亲常为此得意，逢客便夸。我记得那座房子：砖墙阴沉粗砺；半圆形的台阶两侧种着天竺葵，聊添一点生趣；参差的窗户像一个个窟窿；屋顶陡峭，顶上立着风标，风一吹便发出猫头鹰似的叫声。我记得屋后有一方水池，浑浊的白头翁花在池水里洗浴，或是银白鳞片的小鲤鱼在池中嬉戏。我记得那道阴沉的杉树帷幕，把菜园遮得看不见了；后院；还有我父亲沿着宅边大路盖起的事务所——位置选得巧妙，当事人和文书来往进出，惊扰不着家里的清静。我记得那座园子：树木硕大无朋，枝干扭曲得奇形怪状，被瘤疤和苔藓蛀蚀殆尽，又被缠结的藤蔓连成一片；小径从来无人耙扫，破损的石凳东一处西一处地隆起，像一座座古墓。我还记得我自己：一个病弱的孩子，穿着一件绢料罩衫，在这一片被遗弃的阴郁中跑来跑去，在黑莓丛里划破皮肤，到后院去折磨小动物，或是整天坐在厨房里，看着费利克斯（Felix）干活——他一人兼着我们家的园丁、仆役和车夫。
+我们家住在镇郊，正对着一座教堂。教堂年久失修、摇摇欲坠；我们家那座古老而奇特的老宅，人称“修道院老宅”（the Priory）——它原是一座修道院的附属建筑，修道院在大革命期间被毁，只剩两三堵爬满常春藤的断墙残壁。我童年所居的那些地方，一枝一叶我都记得清清楚楚，却毫无眷恋之情。我记得那扇疏于照管的铁门，推开时吱呀作响，通向一个大院，院里一块草坪斑驳枯瘠；两棵寒碜的花楸，常有乌鸫光顾；还有几棵栗树，老得很，树干粗得四个男人合抱不拢——我父亲常为此得意，逢客便夸。我记得那座房子：砖墙阴沉粗砺；半圆形的台阶两侧种着天竺葵，聊添一点生趣；参差的窗户像一个个窟窿；屋顶陡峭，顶上立着风标，风一吹便发出猫头鹰似的叫声。我记得屋后有一方水池，浑浊的白头翁花在池水里洗浴，或是银白鳞片的小鲤鱼在池中嬉戏。我记得那道阴沉的杉树帷幕，把菜园遮得看不见了；后院；还有我父亲沿着宅边大路盖起的事务所——位置选得巧妙，当事人和文书来往进出，惊扰不着家里的清静。我记得那座园子：树木硕大无朋，枝干扭曲得奇形怪状，被瘤疤和苔藓蛀蚀殆尽，又被缠结的藤蔓连成一片；小径从来无人耙扫，破损的石凳东一处西一处地隆起，像一座座古墓。我还记得我自己：一个病弱的孩子，穿着一件绢料罩衫，在这一片被遗弃的阴郁中跑来跑去，在黑莓丛里划破皮肤，到后院去折磨小动物，或是整天坐在厨房里，看着费利克斯（Felix）干活——他一人兼着我们家的园丁、仆役和车夫。
 
 许多许多年过去了。我所爱过的一切如今都已死去。我所认识的一切都换了新颜。教堂重建过了：门面装饰一新，配着拱窗，还有花哨的滴水嘴，雕成恶魔喷火的嘴巴；新砌的砖钟楼欢欢喜喜地笑对蓝天；老宅原址上，如今立起一座新业主盖的讲究的瑞士式木屋；院子里的彩色玻璃球、小瀑布和石膏爱神像又添了许多，都被雨水弄得污迹斑斑。然而人与物在我记忆中刻得那样深，时间便是磨得再狠，也磨不掉它们。
 
@@ -28,7 +28,7 @@ My father was a notary public. Since time immemorial it had been so with the Min
 ===Chinese===
 从今往后，我想谈谈我的父母，不是谈我幼年时所识得的他们，而是谈如今他们在我眼中呈现的样子——经记忆补全了的，也可以说，经亲密与启示而变得有血有肉了的样子；带着生活全部的粗粝，带着生活那无情的阅历赋予人的印象的全部直露——这阅历，对爱得太轻率、知得太真切的人，向来不留情面。
 
-我父亲是位公证人。曼蒂耶家世代如此，由来已久。倘若曼蒂耶家有人胆敢打破这一家传，丢弃那像贵族头衔似的一代代虔诚相传的镀金纹章盾，那简直就是骇人听闻，近乎造反了。在圣米歇尔-莱埃特尔及四周乡里，我父亲地位举足轻重，几乎不可动摇——祖上的尊荣、他乡绅气派的端方举止，尤其是一年两万法郎的进项，都加固着这份地位。他是圣米歇尔镇长、省议会议员、代理治安法官、农业委员会副主席，还是无数农学会和林学会的会员；凡是能带来几分体面和势力的名号，无论大小，他一概不肯放过。他是个顶好的人，非常诚实，非常温和——只是嗜杀成癖。他只要看见一只鸟、一只猫、一只虫——任何活物——就会生出一种古怪的欲望，非要弄死它不可。他对乌鸫、金翅雀、苍头燕雀和红腹灰雀发动着一场猎户式的、毫不留情的战争。家里吩咐过费利克斯，园子里一有鸟落，立刻禀报老爷；我父亲便会撂下一切——当事人、事务、饭桌——去杀那只鸟。他常常一动不动地在树后埋伏几个钟头，守着园丁指给他看的一只蓝头小山雀。散步的时候，每逢望见枝头有鸟而枪又不在手边，他就抡起手杖掷过去，嘴里必定念叨一句：「见鬼！它今儿早上还在这儿！」或是「见鬼！准是打偏了，太远了。」鸟在他心里唤起的，从来就只有这些念头。
+我父亲是位公证人。曼蒂埃家世代如此，由来已久。倘若曼蒂埃家有人胆敢打破这一家传，丢弃那像贵族头衔似的一代代虔诚相传的镀金纹章盾，那简直就是骇人听闻，近乎造反了。在圣米歇尔-莱埃特尔及四周乡里，我父亲地位举足轻重，几乎不可动摇——祖上的尊荣、他乡绅气派的端方举止，尤其是一年两万法郎的进项，都加固着这份地位。他是圣米歇尔镇长、省议会议员、代理治安法官、农业委员会副主席，还是无数农学会和林学会的会员；凡是能带来几分体面和势力的名号，无论大小，他一概不肯放过。他是个顶好的人，非常诚实，非常温和——只是嗜杀成癖。他只要看见一只鸟、一只猫、一只虫——任何活物——就会生出一种古怪的欲望，非要弄死它不可。他对乌鸫、金翅雀、苍头燕雀和红腹灰雀发动着一场猎户式的、毫不留情的战争。家里吩咐过费利克斯，园子里一有鸟落，立刻禀报老爷；我父亲便会撂下一切——当事人、事务、饭桌——去杀那只鸟。他常常一动不动地在树后埋伏几个钟头，守着园丁指给他看的一只蓝头小山雀。散步的时候，每逢望见枝头有鸟而枪又不在手边，他就抡起手杖掷过去，嘴里必定念叨一句：“见鬼！它今儿早上还在这儿！”或是“见鬼！准是打偏了，太远了。”鸟在他心里唤起的，从来就只有这些念头。
 
 ===Original===
 He was also greatly engrossed with cats. Whenever he recognized the trail of a cat he could not rest until he discovered and killed it. Sometimes on a moonlight night he would get up, go out with his gun and stay outside till dawn. You should have seen him, musket on shoulder, holding by the tail the cadaver of a cat, bleeding and motionless! Never have I admired anything so heroic; and David on killing Goliath must have had no more intoxicated an air of triumph! With a majestic gesture he threw the cat at the feet of the cook who said, “Oh! the nasty beast!” and thereupon started to cut it up, saving the meat for the beggars, leaving the skin to dry on the end of a stick, later to be sold at Auvergnats. If I dwell so much on details of a seemingly unimportant character, it is because during all my life I was obsessed with and haunted by these feline episodes of my childhood. There is one among them which has left such an impression on my spirit that to this very day, in spite of all the years that have gone by and all the sorrows that I have experienced, not a day passes without my thinking of it sadly.
@@ -36,7 +36,7 @@ He was also greatly engrossed with cats. Whenever he recognized the trail of a c
 One afternoon father and I were walking in the garden. My father carried a long stick ending in an iron skewer, by means of which he unearthed snails and limaxes that were eating up the plants. Suddenly on the edge of the basin we noticed a little kitten drinking. We hid behind a thick shrub.
 
 ===Chinese===
-他对猫也十分上心。只要认出猫的踪迹，他不到寻见并弄死它，是安不下心来的。有时月夜里，他会爬起来，提着枪出门，在外面一直待到天亮。您真该看看他那副样子：肩上扛着枪，手里倒提着一条猫尸，血淋淋的，一动不动！我从没见过比这更豪壮的气概；大卫杀死歌利亚时，那副陶醉的凯旋神情，想必也不过如此！他威风凛凛地一挥手，把猫扔到厨娘脚边；厨娘说一声「嗐！这畜生！」便动手开膛，肉留给叫花子，皮套在棍头上晾干，日后好卖给奥弗涅货郎。我之所以在这些看似无足轻重的细节上流连，是因为童年这些猎猫的插曲纠缠了我一生，如影随形。其中有一桩，在我心上刻得那样深，以至到今天，尽管岁月流逝、历尽忧患，没有一天不想起它，一想起来便觉悲伤。
+他对猫也十分上心。只要认出猫的踪迹，他不到寻见并弄死它，是安不下心来的。有时月夜里，他会爬起来，提着枪出门，在外面一直待到天亮。您真该看看他那副样子：肩上扛着枪，手里倒提着一条猫尸，血淋淋的，一动不动！我从没见过比这更豪壮的气概；大卫杀死歌利亚时，那副陶醉的凯旋神情，想必也不过如此！他威风凛凛地一挥手，把猫扔到厨娘脚边；厨娘说一声“嗐！这畜生！”便动手开膛，肉留给叫花子，皮套在棍头上晾干，日后好卖给奥弗涅货郎。我之所以在这些看似无足轻重的细节上流连，是因为童年这些猎猫的插曲纠缠了我一生，如影随形。其中有一桩，在我心上刻得那样深，以至到今天，尽管岁月流逝、历尽忧患，没有一天不想起它，一想起来便觉悲伤。
 
 一天下午，父亲和我在园子里散步。父亲提着一根长棍，头上装着铁钎，用来把啃食花草的蜗牛和蛞蝓从土里挑出来。忽然，在池边，我们望见一只小猫在喝水。我们躲到一丛茂密的灌木后面。
 
@@ -50,13 +50,13 @@ And squatting down, he moved apart the twigs of the shrub so that he might obser
 “Papa! Papa!” I shouted. At the same time a sharp report was heard, which sounded like the crack of a whip.
 
 ===Chinese===
-「孩子，」父亲压低声音说，「快去，把我的枪取来，再回来。留神别让猫瞧见你。」
+“孩子，”父亲压低声音说，“快去，把我的枪取来，再回来。留神别让猫瞧见你。”
 
 他蹲下身去，拨开灌木的枝条，好把小猫的一举一动看个真切。那小猫前腿撑地，脖颈伸得老长，摇着尾巴，正舔着池里的水，不时转过头来舔舔嘴、挠挠脖子。
 
-「快着呀，」父亲又说，「去吧！」我怜惜那只小猫。它多好看啊：黄褐色的皮毛上缀着丝缎般的黑条纹，动作又柔韧又优雅，小舌头一探一探地吸着水，活像一片玫瑰花瓣！我真想违抗父亲，甚至想弄出点声响——我想咳嗽，想粗暴地拨响枝条，好叫那可怜的小东西知道大祸临头。可父亲狠狠地瞪了我一眼，我便朝屋子走去。不多时，我取了枪回来。小猫还在那儿，无忧无虑，欢欢喜喜。水喝完了，它后腿坐在地上，耳朵竖着，眼睛亮亮的，正追着空中一只蝴蝶的飞舞。啊，那一刻我心里是怎样一种难言的煎熬啊！心跳得那么厉害，我都怕自己要晕过去了。
+“快着呀，”父亲又说，“去吧！”我怜惜那只小猫。它多好看啊：黄褐色的皮毛上缀着丝缎般的黑条纹，动作又柔韧又优雅，小舌头一探一探地吸着水，活像一片玫瑰花瓣！我真想违抗父亲，甚至想弄出点声响——我想咳嗽，想粗暴地拨响枝条，好叫那可怜的小东西知道大祸临头。可父亲狠狠地瞪了我一眼，我便朝屋子走去。不多时，我取了枪回来。小猫还在那儿，无忧无虑，欢欢喜喜。水喝完了，它后腿坐在地上，耳朵竖着，眼睛亮亮的，正追着空中一只蝴蝶的飞舞。啊，那一刻我心里是怎样一种难言的煎熬啊！心跳得那么厉害，我都怕自己要晕过去了。
 
-「爸爸！爸爸！」我喊了起来。就在同时，一声尖利的枪响炸开，像鞭子抽了一下。
+“爸爸！爸爸！”我喊了起来。就在同时，一声尖利的枪响炸开，像鞭子抽了一下。
 
 ===Original===
 “Damned rascal!” my father swore.
@@ -64,7 +64,7 @@ And squatting down, he moved apart the twigs of the shrub so that he might obser
 He aimed again. I saw his finger pull the trigger; quickly I shut my eyes and stopped my ears. Bang!!﻿ ﻿… and I heard a mewing, at first plaintive and then sorrowful, oh, so sorrowful that one might have said it was the cry of a child. And the little kitten jumped, writhed, pawed the grass and did not stir anymore.
 
 ===Chinese===
-「该死的家伙！」父亲骂道。
+“该死的家伙！”父亲骂道。
 
 他又瞄准了。我看见他的手指扣动扳机，赶紧闭上眼睛、捂住耳朵。砰！！……随后我听见一声猫叫，先是哀哀的，随即变得凄惨，啊，凄惨得简直像婴儿的啼哭。小猫蹦了一下，抽搐着，爪子扒着草，就再也不动了。
 
@@ -82,7 +82,7 @@ Whether or not in the beginning he felt hurt on that score, I do not know; at an
 My mother was not beautiful, not even good looking, but there was so much simple dignity in her carriage, so much natural gracefulness in her movements, an expression of such broad kindness on her lips, somewhat pale, and in her eyes which by turns changed their color like the skies in April and shone like a sapphire, a smile so caressing, so sad, so humble, that one overlooked her forehead which was a little too high, swelling out under spots of hair irregularly planted, her nose all too large and her skin which was ash-colored and metal-like in appearance and which at times had an eruption of pimples on it. In her presence, as one of her old friends often told me, and as since then I sorrowfully realized myself, one felt at first slightly affected, then gradually carried away and finally violently possessed by a strange feeling of sympathy in which there was mingled a sort of affectionate respect, a vague desire, pity, and a longing to offer oneself as a sacrifice for her. Despite her physical imperfections or rather because of these very imperfections, she possessed the sad and irresistible charm which is given to certain creatures privileged by misfortune, and around whom there floats an atmosphere of something irreparable. Her childhood and her early youth were periods of illness and were marked by some disquieting nervous fits. But it was hoped that marriage, in modifying the conditions of her existence, would restore her health which the physicians believed was suffering only from an excessive sensitiveness. It was not so at all. Marriage, on the contrary, only developed the morbid tendencies that were in her, and her sensitiveness was heightened to such a degree that, among other alarming symptoms, my poor mother could not stand the slightest odor, without being thrown into a fit, which always ended in a swoon. Of what did she suffer? Why these melancholic fits, these prostrations, which left her huddled up on the lounge for entire days, motionless and sullen like an old paralytic? Why these tears which would suddenly choke her throat to suffocation and for hours roll from her eyes in burning streams? Why this disgust with everything, which nothing could overcome: neither distractions nor prayers? She could not tell, for she herself did not know﻿ ﻿… Of the causes of her physical ailments, her mental tortures, her hallucinations which filled her heart and brains with a passionate desire to die, she knew nothing. She knew not why one evening as she sat in front of the glowing fireplace, she was suddenly seized with a horrible temptation to roll on the fire grate, to deliver her body over to the kisses of the flame which called her, fascinated her, sang to her hymns of unknown love. Nor did she know why on another day, while taking a stroll in the country and noticing a man walking in a half-mowed meadow with his scythe on the shoulder, she ran towards him with outstretched arms, shouting “Death, O blessed death, take me, carry me away!” No, she knew not the cause or reason for all that. What she did know was that at such moments the image of her mother, her dead mother, was always before her, the image of her mother whom she herself, one Sunday morning, had found hanging from the chandelier in the parlor. And she again beheld the dead body which oscillated slowly in the air, she saw the face all black, the eyes all white and without pupils, she saw everything up to the sunbeam which, penetrating through the closed shutters, illuminated with a tragic light the tongue, stuck out, and the swollen lips. This anguish, these frenzies, this yearning for death, her mother had no doubt transmitted to her when she gave life to her; it is from her mother’s side that she drew, it is from her mother’s breast that she drank the poison, this poison which now filled her veins, with which her flesh was permeated, which fuddled her brain, which gnawed at her soul. During the intervals of calm which grew less frequent as the days, months and years passed by, she often thought of these things; and brooding over her life, recalling its remotest incidents and comparing the physical resemblances between the mother who died voluntarily and the daughter who wished to die, she felt more and more upon her the crushing weight of this lugubrious inheritance. She exalted in and completely abandoned herself to the idea that it was impossible for her to resist the fate of her ancestors who appeared to her as a long chain of suicides emerging from the depth of night, far in the past, and extending over ages to terminate﻿ ﻿… where? At this question her eyes became troubled, her temples grew moist with a cold sweat and her hands gripped her throat as if striving to grasp the imaginary cord, the loop of which she felt was bruising her neck and choking her. Every object seemed to her an instrument of fatal death; everything reminded her of the image of death, decomposed and bleeding; the branches of the trees appeared to her as so many sinister gibbets, and in the green water of the fish pond, among the reeds and water lilies, in the river shaded by tall herbage, she distinguished the floating form covered with slime.
 
 ===Chinese===
-我母亲不美，甚至连好看都算不上；可她的仪态中有那样一种朴素的端庄，动作里有那样一种天然的优雅；她那略嫌苍白的唇上，她那双会像四月的晴空一样变换颜色、又蓝宝石般莹莹生辉的眼睛里，凝着那样宽厚的慈祥；她的微笑那样缠绵、那样哀愁、那样谦卑——以至于人们竟不计较她那稍稍过高、在几绺散乱头发下隆起的额头，不计较她那过大的鼻子，也不计较她那灰白如土、泛着金属光、时而迸出疹子的皮肤。她的一位老友后来常对我说——我自己也在岁月里悲哀地体会到了——待在她身边，人起初只觉得心头微微一动，继而渐渐被裹挟，末了便被一种奇异的怜惜之情牢牢攫住，那里面搀和着一种含情脉脉的敬重、一种朦胧的欲望、一种悲悯，还有一种甘愿为她献祭自身的渴望。她虽有这些形体上的缺憾——或者不如说，正因了这些缺憾——反倒生出一种悲哀而不可抗拒的魅力。这种魅力，上天只赋予某些为不幸所偏爱的人，她们周身浮动着一种无可挽回的气氛。她的童年和少年是在病痛中度过的，还发作过几场令人心惊的神经性症候。人们原指望婚姻改变她的生活境况，好让她的健康恢复；医生们认为，她不过是神经过于敏感罢了。事实全然不是这样。婚姻反倒助长了她体内潜伏的病根，她的敏感变本加厉，以至在别的种种吓人的症状之外，我可怜的母亲连最轻微的气味都受不得，一闻着便要发作，发作末了总是一场昏厥。她到底受的是什么苦？为什么有这一阵阵忧郁、一次次委顿，害她整天蜷在长榻上，一动不动、阴沉着脸，像个瘫痪的老妇？为什么有这些泪水，突然噎住她的喉咙，令她窒息，一连几个钟头从眼里滚出灼烫的泪河？为什么有这种对万事万物的厌倦，什么也驱不散——分心不成，祈祷也不成？她说不上来，因为她自己也不知道……她肉体上的病痛由何而起，精神上的折磨、那些在她心里脑里灌满狂热的死念的幻觉由何而来，她一概不知。她不知道，为什么一天晚上，她坐在熊熊的壁炉前，会突然生出一股可怕的冲动，想滚到炉箅子上去，想把身子交给火焰的爱抚——那火焰唤着她，迷着她，向她唱着无名之爱的颂歌。她也不知道，为什么另一天，她在乡间散步，望见一个男人扛着长柄镰走过半割的草场，她会张开双臂朝他奔去，喊道：「死亡，啊，蒙福的死亡，带我走，把我带走吧！」不，这一切的缘由她都不知道。她唯一知道的，是每逢这样的时候，她母亲的形象——她那死去的母亲——总在她眼前；那母亲，正是一个星期日的早晨，被她亲手发现在客厅的吊灯上悬着。于是她又看见那具在空中缓缓摇晃的尸体，看见那张全黑的脸、那双全白而无瞳的眼睛；她什么都看见了，连那道从紧闭的百叶窗缝里透进、悲剧般照亮那吐出的舌头和肿胀的双唇的阳光，也看见了。这份惊悸，这些狂乱，这股求死的渴望，想必是她母亲把她生到世上时便传给了她；她是从母亲那一脉里承袭的，是从母亲的乳头上吮下这毒的——如今这毒汁注满了她的血管，浸透了她的血肉，迷乱了她的头脑，啃噬着她的灵魂。在平静的间隙里——随着日日月月年年过去，这间隙愈发稀少——她常常想这些事；她细细咀嚼着自己的一生，追忆最遥远的往事，把那位自愿死去的母亲和这位渴望死去的女儿在相貌上一一比对，便越发感到这份阴惨的遗产沉重地压在自己身上。她索性沉溺其中，全然信服：她无力挣脱祖先的命运——那命运在她眼里化作一长串自尽者，从往古的暗夜深处逶迤而出，绵延过一个又一个世纪，最后终止于……终止在哪里？一想到这个问题，她的眼睛便乱了，鬓角沁出冷汗，双手掐住自己的喉咙，仿佛要去抓住那根想象中的绳索——她分明觉得绳套正勒着她的脖子，使她窒息。在她眼里，每一样东西都成了致命的凶器；一切都让她想起死亡的形影，腐烂的、流血的；树木的枝桠在她看来是一座座阴森的绞架；而在鱼池碧绿的水里，在芦苇与睡莲之间，在两岸高草遮阴的河里，她总辨出那具浮尸，浑身裹着淤泥。
+我母亲不美，甚至连好看都算不上；可她的仪态中有那样一种朴素的端庄，动作里有那样一种天然的优雅；她那略嫌苍白的唇上，她那双会像四月的晴空一样变换颜色、又蓝宝石般莹莹生辉的眼睛里，凝着那样宽厚的慈祥；她的微笑那样缠绵、那样哀愁、那样谦卑——以至于人们竟不计较她那稍稍过高、在几绺散乱头发下隆起的额头，不计较她那过大的鼻子，也不计较她那灰白如土、泛着金属光、时而迸出疹子的皮肤。她的一位老友后来常对我说——我自己也在岁月里悲哀地体会到了——待在她身边，人起初只觉得心头微微一动，继而渐渐被裹挟，末了便被一种奇异的怜惜之情牢牢攫住，那里面搀和着一种含情脉脉的敬重、一种朦胧的欲望、一种悲悯，还有一种甘愿为她献祭自身的渴望。她虽有这些形体上的缺憾——或者不如说，正因了这些缺憾——反倒生出一种悲哀而不可抗拒的魅力。这种魅力，上天只赋予某些为不幸所偏爱的人，她们周身浮动着一种无可挽回的气氛。她的童年和少年是在病痛中度过的，还发作过几场令人心惊的神经性症候。人们原指望婚姻改变她的生活境况，好让她的健康恢复；医生们认为，她不过是神经过于敏感罢了。事实全然不是这样。婚姻反倒助长了她体内潜伏的病根，她的敏感变本加厉，以至在别的种种吓人的症状之外，我可怜的母亲连最轻微的气味都受不得，一闻着便要发作，发作末了总是一场昏厥。她到底受的是什么苦？为什么有这一阵阵忧郁、一次次委顿，害她整天蜷在长榻上，一动不动、阴沉着脸，像个瘫痪的老妇？为什么有这些泪水，突然噎住她的喉咙，令她窒息，一连几个钟头从眼里滚出灼烫的泪河？为什么有这种对万事万物的厌倦，什么也驱不散——分心不成，祈祷也不成？她说不上来，因为她自己也不知道……她肉体上的病痛由何而起，精神上的折磨、那些在她心里脑里灌满狂热的死念的幻觉由何而来，她一概不知。她不知道，为什么一天晚上，她坐在熊熊的壁炉前，会突然生出一股可怕的冲动，想滚到炉箅子上去，想把身子交给火焰的爱抚——那火焰唤着她，迷着她，向她唱着无名之爱的颂歌。她也不知道，为什么另一天，她在乡间散步，望见一个男人扛着长柄镰走过半割的草场，她会张开双臂朝他奔去，喊道：“死亡，啊，蒙福的死亡，带我走，把我带走吧！”不，这一切的缘由她都不知道。她唯一知道的，是每逢这样的时候，她母亲的形象——她那死去的母亲——总在她眼前；那母亲，正是一个星期日的早晨，被她亲手发现在客厅的吊灯上悬着。于是她又看见那具在空中缓缓摇晃的尸体，看见那张全黑的脸、那双全白而无瞳的眼睛；她什么都看见了，连那道从紧闭的百叶窗缝里透进、悲剧般照亮那吐出的舌头和肿胀的双唇的阳光，也看见了。这份惊悸，这些狂乱，这股求死的渴望，想必是她母亲把她生到世上时便传给了她；她是从母亲那一脉里承袭的，是从母亲的乳头上吮下这毒的——如今这毒汁注满了她的血管，浸透了她的血肉，迷乱了她的头脑，啃噬着她的灵魂。在平静的间隙里——随着日日月月年年过去，这间隙愈发稀少——她常常想这些事；她细细咀嚼着自己的一生，追忆最遥远的往事，把那位自愿死去的母亲和这位渴望死去的女儿在相貌上一一比对，便越发感到这份阴惨的遗产沉重地压在自己身上。她索性沉溺其中，全然信服：她无力挣脱祖先的命运——那命运在她眼里化作一长串自尽者，从往古的暗夜深处逶迤而出，绵延过一个又一个世纪，最后终止于……终止在哪里？一想到这个问题，她的眼睛便乱了，鬓角沁出冷汗，双手掐住自己的喉咙，仿佛要去抓住那根想象中的绳索——她分明觉得绳套正勒着她的脖子，使她窒息。在她眼里，每一样东西都成了致命的凶器；一切都让她想起死亡的形影，腐烂的、流血的；树木的枝桠在她看来是一座座阴森的绞架；而在鱼池碧绿的水里，在芦苇与睡莲之间，在两岸高草遮阴的河里，她总辨出那具浮尸，浑身裹着淤泥。
 
 ===Original===
 In the meantime my father, squatted behind some thick shrub, musket in hand, was watching a cat or bombarding some vocalizing warbler hidden in the branches. In the evening, by way of consolation he would gently say to mother, “Well, dearie, your health is not always good. You see, what you need is some bitters, take some bitters. A glass in the morning, a glass in the evening.﻿ ﻿… That’s all that’s needed.” He did not complain of anything, he never got excited over anything. Seating himself at his desk, he would go over the papers which were brought to him by the city clerk during the day and sign them rapidly with an air of disdain. “Here!” he would exclaim, “it is just like this corrupt administration; it would do a whole lot better if it occupied itself with the farmer instead of pestering us with these small matters.﻿ ﻿… Here is some more silly stuff!”﻿ ﻿… Then he would go to bed, repeating in a calm voice: “Bitters, take some bitters.”
@@ -90,7 +90,7 @@ In the meantime my father, squatted behind some thick shrub, musket in hand, was
 This resignation hurt my mother like a reproach. Although my father’s education was rather limited and though she did not find in him any trace of that masculine tenderness or fanciful romanticism of which she had dreamed, she nevertheless could not deny his physical energy and a sort of moral vigor which she envied in him, despising as she did its application to things which she considered petty and sordid. She felt guilty toward herself, guilty toward life so uselessly wasted in tears. Not only did she not meddle in the affairs of her husband, but little by little she lost her interest even in household duties, leaving them to the whims of the servants. She took so little care of herself that her chambermaid, good old Marie, who was present at her birth, often had to nurse and feed her, while scolding her affectionately, as one does a little infant in the cradle. In her desire for isolation she came to a point where she could no longer stand the presence of her parents, of her friends who, discomfited and repelled by her countenance more and more morose, by this mouth whence no word ever came, by this forced smile which was immediately shrivelled by an involuntary trembling of her lips﻿—called, less and less frequently and ended by forgetting altogether the path leading to the Priory. Religion, like everything else, became a burden to her. She no longer put in an appearance in the church, did not pray anymore, and two Easters passed without anyone seeing her approach the holy table.
 
 ===Chinese===
-这当口，我父亲正蹲在某丛茂密的灌木后面，端着枪守一只猫，或是朝藏在枝头的一只聒噪的莺儿开火。到了晚上，他安慰母亲，总是温温和和地说：「我说，亲爱的，你的身子总不见好。你瞧，你缺的就是苦味酒，喝点苦味酒吧。早上一杯，晚上一杯。……就这么着就够了。」他什么都不抱怨，什么事也激不动他。他在书案前坐下，把市镇文书白天送来的文件过一遍，带着轻蔑的神气飞快签掉。「瞧！」他会感叹，「这腐败的官府就是这么回事儿；它要是多操操心庄稼人，别拿这些鸡毛蒜皮来纠缠我们，倒要好得多。……又是一堆蠢玩意儿！」……然后他便上床去，嘴里还平平静静地念叨着：「苦味酒，喝点苦味酒。」
+这当口，我父亲正蹲在某丛茂密的灌木后面，端着枪守一只猫，或是朝藏在枝头的一只聒噪的莺儿开火。到了晚上，他安慰母亲，总是温温和和地说：“我说，亲爱的，你的身子总不见好。你瞧，你缺的就是苦味酒，喝点苦味酒吧。早上一杯，晚上一杯。……就这么着就够了。”他什么都不抱怨，什么事也激不动他。他在书案前坐下，把市镇文书白天送来的文件过一遍，带着轻蔑的神气飞快签掉。“瞧！”他会感叹，“这腐败的官府就是这么回事儿；它要是多操操心庄稼人，别拿这些鸡毛蒜皮来纠缠我们，倒要好得多。……又是一堆蠢玩意儿！”……然后他便上床去，嘴里还平平静静地念叨着：“苦味酒，喝点苦味酒。”
 
 这种安之若素刺伤了我母亲，像是一种责备。我父亲虽教养有限，她在他身上也寻不见自己梦想过的那种男子汉的柔情与浪漫的诗意，可她无法否认他充沛的精力，无法否认一种她暗自艳羡的道德上的元气——尽管这元气所寄注的事，在她看来琐屑而卑俗，令她鄙夷。她觉得自己对不起自己，对不起这把生命白白抛洒在泪水里的自己。她不但从不插手丈夫的事务，就连家务也渐渐没了兴致，任凭仆人们随心所欲地操持。她把自己疏忽到这般地步，以至她的贴身女仆——在我母亲出生时就在场的善良的老玛丽——常常不得不侍候她、照管她吃穿，一面又像哄摇篮里的婴孩那样疼爱地数落她。她一心求静，到了后来，连亲生父母和朋友的面前也待不住了；那些朋友被她愈发阴沉的脸色、那张终日吐不出一句话的嘴、那还未挂稳便被嘴唇不由自主的颤抖扭歪的强笑弄得讪讪的、望而却步，来得越来越少，末了干脆把通往修道院老宅的路忘了个干净。宗教也同一切别的东西一样，成了她的重负。她不再上教堂，不再祈祷；接连两个复活节，都不曾有人见她上前领过圣体。
 
@@ -102,7 +102,7 @@ Dissatisfied with the management of his domestic affairs, my father at length de
 ===Chinese===
 后来，我母亲便开始把自己锁在房里，关上百叶窗，拉拢窗帘，把四周的黑暗再加深沉。她整日整日地待在里面，时而直挺挺躺在长榻上，时而在角落里跪着，额头抵住墙壁。门外最轻微的响动都搅得她心烦：关门的砰然声，走廊里旧鞋底的吱咯声，院中一声马嘶，都会来惊扰她这场遁入虚无的初修。唉！有什么法子呢！她同那无名之病搏斗了那么久，而病比她强，早把她击倒在地了。如今她的意志已经瘫痪。她再没有力气起身，再没有力气行动。一股神秘的力量锁住了她，叫她双臂僵沉，头脑昏乱，心像一豆被风抽打的昏昧火苗，摇曳不定；她非但不抵抗，反倒变着法儿往苦海更深的地方沉，带着一种畸变的狂喜，咂摸着自戕自毁的骇人滋味。
 
-我父亲见家事料理得不像样，总算决意关心一下我母亲的病况——那病是他无论如何也琢磨不透的。他费了九牛二虎之力，才让母亲点头去巴黎求医，去请教照他的说法——「科学王侯」们。那是一趟败兴的旅行。他领她看了三位名医：第一位断定我母亲贫血，开了滋补的食谱；第二位诊断她患了神经性风湿，开了削减体力的疗法；第三位则认为「根本没病」，劝她心神安定便是一切。
+我父亲见家事料理得不像样，总算决意关心一下我母亲的病况——那病是他无论如何也琢磨不透的。他费了九牛二虎之力，才让母亲点头去巴黎求医，去请教照他的说法——“科学王侯”们。那是一趟败兴的旅行。他领她看了三位名医：第一位断定我母亲贫血，开了滋补的食谱；第二位诊断她患了神经性风湿，开了削减体力的疗法；第三位则认为“根本没病”，劝她心神安定便是一切。
 
 ===Original===
 No one saw clearly into her soul. She herself did not know it. Obsessed with the cruel memory to which she attributed all her misfortunes, she could not unravel with clearness all that stirred obscurely in the innermost depths of her being, nor understand the vague passions, the imprisoned aspirations, the captive dreams which had accumulated in her since childhood. She was like a nestling bird that, without realizing the obscure and nostalgic forces which drew it toward heaven of which it has no knowledge, crushes its head and maims its wings against the cage bars. Instead of craving death as she thought she was, her soul within her, just like that bird that hungered for the unknown skies, hungered for life radiant with tenderness, filled with love; and just like that bird, was dying from this unassuaged hunger. As a child, she gave herself entirely, with all the exaggerations of her fervid nature, to the love for material things and animals; as a young girl she was given to love of dreams of the impossible, but material objects never brought her peace, nor did her dreams assume a precise and soothing form. She had no one to guide her, no one to set right this youthful mind already shaken by internal shocks, no one to open the door of this heart to wholesome reality, a door already guarded by chimeric shadows in her vacant state; no one to whom she could pour out the exuberance of her thoughts, her tenderness, her desires, which finding no outlet for expansion, accumulated, boiled within her, ready to burst the fragile mould poorly protected by nerves too jaded.
@@ -128,15 +128,15 @@ And when someone expressed his unbelief:
 Nevertheless reproach never came from his lips, although he realized the embarrassing condition in which this situation placed his business affairs and which he ascribed to nothing but the irritating obduracy of my mother in not wanting to try anything that might cure her.
 
 ===Chinese===
-修道院老宅不久便沉寂下来。小径的砂石路上，再也听不见邻邑好友的马车辚辚，驶到那装点着天竺葵的正门前。大门上了闩，好让车马从后院进出。厨房里，仆人们彼此低声说话，踮着脚尖走来走去，像在死了人的家里那样。园丁奉我母亲之命——她受不了独轮车的声音，受不了耙子刮地的声音——任野蔷薇吸干黄了的玫瑰的汁液，任莠草闷死花坛里的花、漫过一条条小径。这座房子，西面那道黑沉沉的杉树帷幕像一顶灵幔遮着它，窗子常年关闭，那具活着的尸体就埋在它古砖砌成的四壁之内——它看着活脱脱是一座墓穴。星期日惯常到林子里散步的乡下人，路过修道院老宅时无不生出几分迷信的恐怖，仿佛那宅子是一处闹鬼的凶地。很快，这里便生出了一个传说：一个伐木人说，一天夜里收工回家，他瞧见曼蒂耶夫人一身白衣，披头散发，高高掠过天空，手里攥着十字架捶打自己的胸膛。
+修道院老宅不久便沉寂下来。小径的砂石路上，再也听不见邻邑好友的马车辚辚，驶到那装点着天竺葵的正门前。大门上了闩，好让车马从后院进出。厨房里，仆人们彼此低声说话，踮着脚尖走来走去，像在死了人的家里那样。园丁奉我母亲之命——她受不了独轮车的声音，受不了耙子刮地的声音——任野蔷薇吸干黄了的玫瑰的汁液，任莠草闷死花坛里的花、漫过一条条小径。这座房子，西面那道黑沉沉的杉树帷幕像一顶灵幔遮着它，窗子常年关闭，那具活着的尸体就埋在它古砖砌成的四壁之内——它看着活脱脱是一座墓穴。星期日惯常到林子里散步的乡下人，路过修道院老宅时无不生出几分迷信的恐怖，仿佛那宅子是一处闹鬼的凶地。很快，这里便生出了一个传说：一个伐木人说，一天夜里收工回家，他瞧见曼蒂埃夫人一身白衣，披头散发，高高掠过天空，手里攥着十字架捶打自己的胸膛。
 
 我父亲比以往更把自己关进事务所，能不待在家里就不待，除了开饭，家里难得见着他的影儿。他还迷上了出远门，添了许多由他主持的委员会和学会，变着法儿替自己在家门之外找新的消遣和新的事务。省议会、农业委员会、重罪法院的陪审团，在这上头帮了他大忙。每逢有人向他问起妻子，他总是摇着头答道：
 
-「唉，我很不安，很犯愁。这可怎么了呢？不瞒您说，我怕她要疯。……」
+“唉，我很不安，很犯愁。这可怎么了呢？不瞒您说，我怕她要疯。……”
 
 若对方露出不信的神色，他便说：
 
-「不，不，我不是说笑。……您又不是不知道，这是她家祖上传下来的毛病，他们家的脑子可不大牢靠！」
+“不，不，我不是说笑。……您又不是不知道，这是她家祖上传下来的毛病，他们家的脑子可不大牢靠！”
 
 尽管如此，责备的话他却从不出口，虽然他也明白这局面给他生意上添了多少难堪；他把这一切只归咎于一点：我母亲那股叫人光火的执拗劲儿——任什么能治病的法子，她一概不肯试。
 
@@ -158,11 +158,11 @@ One day she noticed in me a certain predisposition to nervous fits, to a disease
 “My little Jean, it is not true, is it? You will live and be happy, won’t you?﻿ ﻿… Answer me!﻿ ﻿… Alas! You can’t talk, my poor little angel.﻿ ﻿… Oh, don’t cry, never cry, Jean, my Jean, my dear little Jean!﻿ ﻿…”
 
 ===Chinese===
-我长大了。「这孩子眼看着一天一个样，」奶妈总这么说。我母亲怀着心醉神迷的感情，注视着大自然隐秘的劳作：它打磨着血肉粗粝的地方，赋予它更柔顺的形体、更分明的眉目、更匀停的动作，又往那颗刚从虚无中钻出来的、昏昧的头脑里，注入本能的最初微光。啊，如今在她眼里，一切都披上了明亮而迷人的色彩！处处是迎迓的乐声，是爱的祝福；连那些从前满怀恐惧与威胁的树木，如今也向她张开枝桠，像一条条护佑的手臂。人们不由得指望：母亲把那个女人救下了。唉！这指望为时何其短。
+我长大了。“这孩子眼看着一天一个样，”奶妈总这么说。我母亲怀着心醉神迷的感情，注视着大自然隐秘的劳作：它打磨着血肉粗粝的地方，赋予它更柔顺的形体、更分明的眉目、更匀停的动作，又往那颗刚从虚无中钻出来的、昏昧的头脑里，注入本能的最初微光。啊，如今在她眼里，一切都披上了明亮而迷人的色彩！处处是迎迓的乐声，是爱的祝福；连那些从前满怀恐惧与威胁的树木，如今也向她张开枝桠，像一条条护佑的手臂。人们不由得指望：母亲把那个女人救下了。唉！这指望为时何其短。
 
-有一天，她发觉我有些神经性发作的倾向，肌肉会病态地抽紧，不由得慌了。我大约一岁那年出过一场惊风，险些要了我的命。发作得那样凶，以至惊风过去许久，我的嘴还歪着，扭成一副难看的怪相，像瘫了似的。人们说孩子长个儿的当口多数都要发这类毛病，我母亲却怎么也不肯认。她在那里面看见了她自己、她的祖先独有的印记；她看见了一种遗传病的最初征兆，一种可怕的病，她认定它要在她儿子身上延续下去。然而她同这些念头狠狠地斗——那念头像荨麻疹似的成片冒出来；她使出浑身解数驱散它们，把我当作一座不可侵犯的圣所，躲进来避那些幽灵邪祟。她把我紧紧搂在怀里，密密地吻我，嘴里说：
+有一天，她发觉我有些神经性发作的倾向，肌肉会病态地抽紧，不由得慌了。我大约一岁那年出过一场惊风，险些要了我的命。发作得那样凶，以至惊风过去许久，我的嘴还歪着，扭成一副难看的怪相，像瘫了似的。人们说孩子长个儿的当口多数都要发这类毛病，我母亲却怎么也不肯认。她在那里面看见了她自己、她的祖先独有的印记；她看见了一种遗传病的最初征兆，一种可怕的病，她认定它要在她儿子身上延续下去。然而她同这些念头狠狠地斗——那念头如蜂群般成团涌来；她使出浑身解数驱散它们，把我当作一座不可侵犯的圣所，躲进来避那些幽灵邪祟。她把我紧紧搂在怀里，密密地吻我，嘴里说：
 
-「我的小让，不是真的，对不对？你会活下去，会幸福的，是不是？……答应我呀！……唉！你还不会说话，我可怜的小天使。……噢，别哭，千万别哭，让，我的让，我亲爱的小让！……」
+“我的小让，不是真的，对不对？你会活下去，会幸福的，是不是？……答应我呀！……唉！你还不会说话，我可怜的小天使。……噢，别哭，千万别哭，让，我的让，我亲爱的小让！……”
 
 ===Original===
 But question as she might, feel as she might my heart beating against her own, my awkward hands gripping her breasts, my legs dangling from under the loosed swaddling cloth﻿—her confidence was gone, doubts gained the upper hand. An incident which was related to me time and again with a sort of religious terror served to bring consternation into my mother’s soul.
@@ -182,13 +182,13 @@ She brought me to the spot where my countenance so suddenly changed its expressi
 
 一天，她正在洗澡。浴室的过厅里铺着黑白方格的石板，玛丽弯着腰扶着我，看我迈出最初的、还站不稳的步子。忽然，我的目光定在一块黑方格上，像是吓了一大跳。我喊了一声，浑身发抖，仿佛看见了什么可怕的东西，一头扎进奶妈的围裙里。
 
-「怎么了？」我母亲焦急地问。
+“怎么了？”我母亲焦急地问。
 
-「不知道，」老玛丽答道。瞧那样子，像是让少爷叫一块铺路石给吓着了。
+“不知道，”老玛丽答道。瞧那样子，像是让少爷叫一块铺路石给吓着了。
 
 她把我抱到我脸色骤变的地方。可我一见那块石板，又叫喊起来，浑身直哆嗦。
 
-「这里面一定有名堂！」我母亲喊道。「玛丽，快，快，我的内衣！……我的天主！——他到底看见什么了？」
+“这里面一定有名堂！”我母亲喊道。“玛丽，快，快，我的内衣！……我的天主！——他到底看见什么了？”
 
 ===Original===
 Having come out of the bathroom, she did not want to wait to be wiped, and scarcely covered by her peignoir she stooped over the stone and examined it.
@@ -202,11 +202,11 @@ She took me in her arms, swayed me. I smiled now, uttering inarticulate sounds a
 ===Chinese===
 她从浴室里出来，等不得擦身，晨衣胡乱一披，便俯下身去察看那块石头。
 
-「真怪，」她喃喃道，「可他分明看见了什么……是什么呢？……什么也没有啊。……」
+“真怪，”她喃喃道，“可他分明看见了什么……是什么呢？……什么也没有啊。……”
 
 她把我抱在怀里，摇着。这下我笑了，咿咿呀呀地叫着，摆弄她晨衣上的缎带。她把我放回地上。我迈着细碎踉跄的步子，两条小胳膊张着，小猫似的呜呜欢叫。我停在哪块石板前都不害怕。可一到那块要命的黑石板跟前，我的脸又摆出惊恐的表情，吓得哭着，赶快缩回我母亲身边。
 
-「我跟你说，这里面一定有名堂！」她喊了起来。「去叫费利克斯。让他带上家什……一把锤子，快，快！也告诉老爷一声！」
+“我跟你说，这里面一定有名堂！”她喊了起来。“去叫费利克斯。让他带上家什……一把锤子，快，快！也告诉老爷一声！”
 
 ===Original===
 “It seems strange all the same,” assented Marie who, with gaping mouth and eyes wide open, was looking at the mysterious slab. “He must be a sorcerer then!”
@@ -220,15 +220,15 @@ In the excitement of her gestures, forgetting that there was a man around, she u
 “If Madame wants me to tell her.﻿ ﻿… For the rest, Monsieur is way out in the park, busy sharpening the pickaxe.﻿ ﻿… And besides, there is nothing to it﻿ ﻿… the stone blocks are like stone blocks, seemingly of the pavement. That’s all!﻿ ﻿… Madame may be sure.﻿ ﻿… Only it might be that that was only in Master Jean’s imagination.﻿ ﻿… Madame knows that children are like grown-up folks and that they see things! But as to these slabs, they are just slabs, neither more nor less.”
 
 ===Chinese===
-「话说回来，也真够怪的，」玛丽附和着；她张着嘴、瞪着眼，盯着那块神秘的石板。「那这孩子准是个小巫师了！」
+“话说回来，也真够怪的，”玛丽附和着；她张着嘴、瞪着眼，盯着那块神秘的石板。“那这孩子准是个小巫师了！”
 
 费利克斯撬起一块石头，仔细看了看，又往下面的灰浆里抠了抠。
 
-「再撬一块！」我母亲命令道。「那块也要……再一块……全都要……统统给我撬起来！我要弄个明白。……老爷怎么还不来！」
+“再撬一块！”我母亲命令道。“那块也要……再一块……全都要……统统给我撬起来！我要弄个明白。……老爷怎么还不来！”
 
 她比划得性起，忘了跟前还有个男人，晨衣敞开，露出了赤裸的身子。费利克斯跪在石板上，只管一块块撬。他用粗壮的双手把石头一块块搬出来，只是摇头。
 
-「夫人要是容我说一句。……再说，老爷在园子那头，正忙着磨镐呢。……而且这真没什么……这些石板就是石板，铺地的石板，就这么回事！……夫人尽管放心。……顶多啊，是让少爷自己脑子里想的。……夫人知道，小孩子跟大人一样，也会看见些子虚乌有的东西！可这些石板嘛，就是石板，不多也不少。」
+“夫人要是容我说一句。……再说，老爷在园子那头，正忙着磨镐呢。……而且这真没什么……这些石板就是石板，铺地的石板，就这么回事！……夫人尽管放心。……顶多啊，是让少爷自己脑子里想的。……夫人知道，小孩子跟大人一样，也会看见些子虚乌有的东西！可这些石板嘛，就是石板，不多也不少。”
 
 ===Original===
 My mother became pale, haggard.
@@ -242,7 +242,7 @@ She never thought, however, poor dear creature that she was, of giving to the ba
 ===Chinese===
 我母亲脸色发白，形容大变。
 
-「住口！」她喝道，「都给我出去，你们全都出去！」
+“住口！”她喝道，“都给我出去，你们全都出去！”
 
 她不等他们照办，抱起我就出了屋。她的喊声被砰然的关门声截断，在楼梯上、在过厅里回荡。
 
@@ -260,11 +260,11 @@ And while Marie was putting back her clothes which slipped to the ground, trying
 ===Chinese===
 玛丽进去时，女主人半裸着，直挺挺躺在床上。
 
-「我的天主！我的天主！」她呻吟道，「完了，全完了。……我可怜的小让！……连你，他们也要从我身边夺走！……噢，天主，怜悯他吧！……这怎么可能呢！……这么小，这么弱！……」
+“我的天主！我的天主！”她呻吟道，“完了，全完了。……我可怜的小让！……连你，他们也要从我身边夺走！……噢，天主，怜悯他吧！……这怎么可能呢！……这么小，这么弱！……”
 
 玛丽一面替她拢好滑落的衣裳，一面竭力让她平静：
 
-「好玛丽，」她结结巴巴地说，「听我说。答应我，对，答应我，照我说的做。……你方才看见了，你看见了，是不是？……那么，把让带走，由你把他带大，因为我——你明白……他不能。……我会害死他的。……这样吧，你带着他住这间屋，就在我近旁。……你要好好照看他，他的事样样讲给我听。……这样我还觉出他在那儿，我听得见他。……可你懂吗，他不能见我。……他成了这个样子，都是我造的孽！……」
+“好玛丽，”她结结巴巴地说，“听我说。答应我，对，答应我，照我说的做。……你方才看见了，你看见了，是不是？……那么，把让带走，由你把他带大，因为我——你明白……他不能。……我会害死他的。……这样吧，你带着他住这间屋，就在我近旁。……你要好好照看他，他的事样样讲给我听。……这样我还觉出他在那儿，我听得见他。……可你懂吗，他不能见我。……他成了这个样子，都是我造的孽！……”
 
 ===Original===
 Marie held me in her arms.
@@ -278,11 +278,11 @@ It was impossible to make her abandon this idea. Marie well understood that if h
 ===Chinese===
 玛丽把我抱在怀里。
 
-「夫人，这话说得可全没了道理，」她说，「真该好好说说您，给您个教训。……瞧瞧您的小让吧！……他壮实得像只小鹌鹑。快告诉她，告诉她呀，我的小让，说你好好的，什么都不怕！……瞧，瞧他笑呢，这小东西。……抱抱他吧，夫人。」
+“夫人，这话说得可全没了道理，”她说，“真该好好说说您，给您个教训。……瞧瞧您的小让吧！……他壮实得像只小鹌鹑。快告诉她，告诉她呀，我的小让，说你好好的，什么都不怕！……瞧，瞧他笑呢，这小东西。……抱抱他吧，夫人。”
 
-「不，不！」我母亲狂乱地喊道，「我不行。……往后吧。……把他带走！……」
+“不，不！”我母亲狂乱地喊道，“我不行。……往后吧。……把他带走！……”
 
-谁也没法让她丢开这个念头。玛丽心里透亮：女主人若还有一线指望回到正常的生活里，治好她的「黑色忧郁」，那指望断断不在同孩子分开上。在我母亲陷身的这片惨境里，她本只有这一条自救的路，如今她偏偏把它推开——一股新的、说不清的疯狂撵着她这么干。一个小婴孩能带给母亲心头的欢喜、牵挂、忙碌、焦灼和忘我，桩桩件件都是她正需要的；可她偏偏说：
+谁也没法让她丢开这个念头。玛丽心里透亮：女主人若还有一线指望回到正常的生活里，治好她的“黑色忧郁”，那指望断断不在同孩子分开上。在我母亲陷身的这片惨境里，她本只有这一条自救的路，如今她偏偏把它推开——一股新的、说不清的疯狂撵着她这么干。一个小婴孩能带给母亲心头的欢喜、牵挂、忙碌、焦灼和忘我，桩桩件件都是她正需要的；可她偏偏说：
 
 ===Original===
 “No, no.﻿ ﻿… I must not.﻿ ﻿… Later.﻿ ﻿… Take him away!﻿ ﻿…”
@@ -296,15 +296,15 @@ But mother, always sobbing, could but repeat:
 “No, no.﻿ ﻿… I must not.﻿ ﻿… Later.﻿ ﻿… Take him away!﻿ ﻿…”
 
 ===Chinese===
-「不，不。……我不行。……往后吧。……把他带走！……」
+“不，不。……我不行。……往后吧。……把他带走！……”
 
 老女仆凭着多年虔敬给自己挣下的资格，用她那套家常而粗直的话，把常识和庄稼人的淳朴心肠教给她的道理和说辞，一股脑儿都摆了出来。她甚至怪我母亲不尽本分，数说她的自私，还放言：一个做母亲的但凡有点儿教门之心，哪怕是头野兽，也做不出她这样的事来。
 
-「说真的，」她末了说，「这可不对！……您对您丈夫已经够狠心的了，可怜的人。如今还要叫您的孩子跟着受苦吗？」
+“说真的，”她末了说，“这可不对！……您对您丈夫已经够狠心的了，可怜的人。如今还要叫您的孩子跟着受苦吗？”
 
 可母亲只是一径抽泣，翻来覆去只有一句：
 
-「不，不。……我不行。……往后吧。……把他带走！……」
+“不，不。……我不行。……往后吧。……把他带走！……”
 
 ===Original===
 What was my childhood? A long torpor. Separated from my mother whom I saw but rarely, avoiding my father whom I did not love at all, living almost in seclusion, a miserable orphan between old Marie and Felix in this grand lugubrious house, the silence and neglect of which weighed down upon me like a night of death﻿—I was bored. Yes, I was that rare and wretched specimen of a child who is bored. Always sad and grave, hardly speaking at all, I had none of the inquisitiveness and mischievousness of my age, one might have said that my intellect had been slumbering forever in the numbness of maternal gestation. I am trying to recall, I am trying to bring to life again my feelings of childhood; verily I believe I had none. I was dragging on, all wasted and stultified, without knowing what to do with my legs, my arms, my eyes, my poor little body which annoyed me like a tiresome companion whom one wishes to get rid of. There is not one recollection, not one single impression that has been retained by me even in part. I always wished to be where I was not, and the toys exhaling the wholesome odor of fir trees were lying in heaps around me, without inducing me even to think of touching them. Never did I dream about a knife or wooden horse or picture book. Today, when I see little children running, jumping, chasing one another on the garden lawns, the sandy beaches, I recall with sadness the first mournful years of my life, and while listening to the clear laughter which sounds like the ringing of the angelus of human dawn, I say to myself that all my misfortunes have come from this childhood, lonely and lifeless, unbroken by a single bright event.
@@ -318,9 +318,9 @@ I was not quite twelve years old when my mother died. The day on which this misf
 Every evening, before going to bed, I fervently entreated the beautiful image of the Virgin to whom I addressed my prayers: “Holy Virgin, please grant my dear mother good health and a long life.” But one morning my father, silent and pale, accompanied the physician to the gate, and the countenances of both were so grave that it was easy to surmise that something irreparable had happened. Then the servants were crying. What else could they have cried about, if not the loss of their mistress?﻿ ﻿… And then did not the curé come up to me and say “poor little devil!” in a tone of irremediable pity? I remember the smallest details of that frightful day as if it were yesterday. From the room where I was shut in with old Marie I could hear the coming and going of people and other strange noises, and with my forehead pressed against the windowpane, I could see through the window blinds women beggars squatted on the lawn, waxpaper in hand, muttering prayers. I saw people enter the courtyard, the men in black, the women with long black veils. “Ah! here is Monsieur Bacoup!﻿ ﻿…” “Why, that’s Madame Provost!” I noticed that all of them looked sad, while at the gate which was wide open the children of the choir, the choristers uncomfortable in their black vestments, the Brothers of Charity with their red tunics, one of whom carried a banner and another a heavy silver cross, were laughing aloud and amusing themselves by pushing and jostling one another. The beadle, tinkling his bell, was driving back inquisitive mendicants, and a wagon loaded with hay which had come up on the road was compelled to stop and wait. In vain did I look for the eyes of little Sorieul, a crippled child of my age whom I used to give a small loaf of bread every Saturday; I could not find him anywhere, and that made me feel uneasy. Then suddenly the bells on the church belfry began to toll. *Ding! Ding! Dong!* The sky was of deep blue, the sun was ablaze. Slowly the funeral procession started out, first the Brothers of Charity and the choristers, the cross which glittered, the banner which fluttered in the air, the curé in a white surplice, shielding his head with the psalmbook, then something heavy and long covered with flowers and wreaths which some men carried shaking at their knees, then the crowd, a crawling crowd which filled the courtyard, wound itself out on the road, a crowd in which I could distinguish no one except my cousin Merel who was mopping his head with a checkered handkerchief. *Ding! Dong! Dong!* The church bell tolled for a long, long time; ah! the sad knell! *Ding! Dong! Dong!* And while the bells were tolling, tolling, three white pigeons continuously fluttered about, pursuing one another around the church right opposite me which projected its warped roof and its slate steeple out of plumb above a clump of acacia and chestnut trees.
 
 ===Chinese===
-我母亲去世时，我还不到十二岁。大祸临头的那一天，一向非常喜欢我们的好本堂神父布拉什蒂埃（Blanchetière）把我搂在怀里，随后他端详了我好一阵，噙着满眼泪水，一遍遍低声说：「可怜的小家伙！」一见好本堂神父哭了，我也忍不住放声大哭；因为我怎么也不肯认这个理：母亲死了，再也不会回来了。她患病期间不许我进她的屋子；如今她去了，竟没让我抱她一抱！……她真的就这样撇下我了吗？……我大约七岁、身子见好的时候，她才重新让我回到她的生活里。也正是从那时起，我才明白我有母亲，才把她奉若神明。我那悲愁的母亲，在我的记忆里就是她那双眼睛：一双又大又圆的眼睛，定定的，四周晕着红圈，总在流泪，眼皮却不眨一眨；那泪像雨云，像泉水，流个不住。忽然之间，我为母亲的悲愁感到了切肤之痛；也正是借着这悲愁，我才醒入了人间。我不知道她害的是什么病，可我知道那病一定骇人；我是从她拥抱我的样子知道的。她一阵阵的柔情从前吓着我，到今天想起仍叫我心惊。她捧住我的头，勒着我的脖子，嘴唇在我的额头、腮帮、嘴上移动；她那狂乱的吻常常变成咬，像野兽的爱抚；她把自己全部的、情人般的真情都注进这些拥抱里，仿佛我就是她梦中崇拜的那个幻影，是那个从不曾来、她的灵魂和肉体如此炽烈渴盼的人。这么说，她真的死了吗？
+我母亲去世时，我还不到十二岁。大祸临头的那一天，一向非常喜欢我们的好本堂神父布朗什蒂埃尔（Blanchetière）把我搂在怀里，随后他端详了我好一阵，噙着满眼泪水，一遍遍低声说：“可怜的小家伙！”一见好本堂神父哭了，我也忍不住放声大哭；因为我怎么也不肯认这个理：母亲死了，再也不会回来了。她患病期间不许我进她的屋子；如今她去了，竟没让我抱她一抱！……她真的就这样撇下我了吗？……我大约七岁、身子见好的时候，她才重新让我回到她的生活里。也正是从那时起，我才明白我有母亲，才把她奉若神明。我那悲愁的母亲，在我的记忆里就是她那双眼睛：一双又大又圆的眼睛，定定的，四周晕着红圈，总在流泪，眼皮却不眨一眨；那泪像雨云，像泉水，流个不住。忽然之间，我为母亲的悲愁感到了切肤之痛；也正是借着这悲愁，我才醒入了人间。我不知道她害的是什么病，可我知道那病一定骇人；我是从她拥抱我的样子知道的。她一阵阵的柔情从前吓着我，到今天想起仍叫我心惊。她捧住我的头，勒着我的脖子，嘴唇在我的额头、腮帮、嘴上移动；她那狂乱的吻常常变成咬，像野兽的爱抚；她把自己全部的、情人般的真情都注进这些拥抱里，仿佛我就是她梦中崇拜的那个幻影，是那个从不曾来、她的灵魂和肉体如此炽烈渴盼的人。这么说，她真的死了吗？
 
-每天晚上睡前，我都热切地向圣母的美丽圣像祈求——我的祷告都是呈给她的：「童贞圣母，求您赐给我亲爱的母亲健康和长寿。」可是有天早晨，我父亲一声不吭、脸色煞白，把医生送到大门口；两人面色那样凝重，一望便知出了无可挽回的事。接着，仆人们哭起来了。若不是遭了女主人，她们还能哭什么呢？……再说，本堂神父不是也走到我跟前，用一种无可挽回的怜惜声调，说了句「可怜的小家伙」吗？那可怕的一天的细枝末节，我记得清清楚楚，恍如昨日。我和老玛丽被关在屋里，听得见外面人来人往和种种古怪的声响；我额头贴着窗玻璃，透过百叶窗，望见女乞丐们蹲在草坪上，手里捏着蜡纸，咕哝着祷文。我看见人们走进院子：男的穿黑衣，女的蒙着长长的黑纱。「啊！巴库（Bacoup）先生来了！……」「哟，那不是普罗沃（Provost）太太嘛！」我留意到人人面带戚容；而大门口敞开着，唱诗班的孩子——那些穿着黑法衣浑身不自在的歌手——和穿红罩衫的仁爱会修士，其中一个打着旗幡，另一个捧着沉重的银十字架，正高声说笑，推推搡搡地闹着玩。教堂司事摇着铃铛，驱赶探头探脑的乞丐；一辆装干草的大车打大路上过来，也只好停下等着。我徒然寻找小索里厄（Sorieul）的眼睛——他是我同龄的瘸腿孩子，从前我每星期六都给他一只小面包；可哪儿也找不见他，这让我心里发慌。忽然，教堂钟楼上的钟敲响了。*当！当！咚！*天空湛蓝湛蓝，太阳明晃晃地烧着。送葬的队伍缓缓启行：走在头里的是仁爱会修士和唱诗班的孩子，十字架闪闪发亮，旗幡在空中猎猎；本堂神父披着白色罩袍，用圣咏集遮着头顶；随后是一样又长又沉的东西，盖满鲜花和花圈，几个男人抬着，膝头直打颤；再后是人群，蠕蠕而动的人群，填满了院子，蜿蜒着涌到大路上——人群里我谁也认不出，只认得我表兄梅雷尔（Merel），他正用一方格纹手帕抹着头上的汗。*当！咚！咚！*教堂的钟敲了好久好久；啊，凄凉的丧钟！*当！咚！咚！*钟声敲着，敲着，三只白鸽不住地扑棱，绕着教堂追来逐去——那教堂正对着我家，把扭曲的屋顶和歪斜的石板尖顶，探出在一丛洋槐和栗树之上。
+每天晚上睡前，我都热切地向圣母的美丽圣像祈求——我的祷告都是呈给她的：“童贞圣母，求您赐给我亲爱的母亲健康和长寿。”可是有天早晨，我父亲一声不吭、脸色煞白，把医生送到大门口；两人面色那样凝重，一望便知出了无可挽回的事。接着，仆人们哭起来了。若不是失去了女主人，她们还能哭什么呢？……再说，本堂神父不是也走到我跟前，用一种无可挽回的怜惜声调，说了句“可怜的小家伙”吗？那可怕的一天的细枝末节，我记得清清楚楚，恍如昨日。我和老玛丽被关在屋里，听得见外面人来人往和种种古怪的声响；我额头贴着窗玻璃，透过百叶窗，望见女乞丐们蹲在草坪上，手里捏着蜡纸，咕哝着祷文。我看见人们走进院子：男的穿黑衣，女的蒙着长长的黑纱。“啊！巴库（Bacoup）先生来了！……”“哟，那不是普罗沃（Provost）太太嘛！”我留意到人人面带戚容；而大门口敞开着，唱诗班的孩子——那些穿着黑法衣浑身不自在的歌手——和穿红罩衫的仁爱会修士，其中一个打着旗幡，另一个捧着沉重的银十字架，正高声说笑，推推搡搡地闹着玩。教堂司事摇着铃铛，驱赶探头探脑的乞丐；一辆装干草的大车打大路上过来，也只好停下等着。我徒然寻找小索里厄（Sorieul）的眼睛——他是我同龄的瘸腿孩子，从前我每星期六都给他一只小面包；可哪儿也找不见他，这让我心里发慌。忽然，教堂钟楼上的钟敲响了。*当！当！咚！*天空湛蓝湛蓝，太阳明晃晃地烧着。送葬的队伍缓缓启行：走在头里的是仁爱会修士和唱诗班的孩子，十字架闪闪发亮，旗幡在空中猎猎；本堂神父披着白色罩袍，用圣咏集遮着头顶；随后是一样又长又沉的东西，盖满鲜花和花圈，几个男人抬着，膝头直打颤；再后是人群，蠕蠕而动的人群，填满了院子，蜿蜒着涌到大路上——人群里我谁也认不出，只认得我表兄梅雷尔（Merel），他正用一方格纹手帕抹着头上的汗。*当！咚！咚！*教堂的钟敲了好久好久；啊，凄凉的丧钟！*当！咚！咚！*钟声敲着，敲着，三只白鸽不住地扑棱，绕着教堂追来逐去——那教堂正对着我家，把扭曲的屋顶和歪斜的石板尖顶，探出在一丛洋槐和栗树之上。
 
 ===Original===
 The ceremony ended, my father entered my room. He walked back and forth for some time without speaking, his arms crossed on his back.
@@ -336,13 +336,13 @@ He sank into an armchair, heaving a sigh. I can see him right now with his swoll
 ===Chinese===
 仪式过后，我父亲走进我的房间。他把手臂背在身后，来回踱了好一阵，一言不发。
 
-「唉！我可怜的先生，」老玛丽哀叹道，「多大的不幸啊！」
+“唉！我可怜的先生，”老玛丽哀叹道，“多大的不幸啊！”
 
-「是啊，是啊，」我父亲答道，「这是大祸，天大的不幸！」
+“是啊，是啊，”我父亲答道，“这是大祸，天大的不幸！”
 
 他跌坐在扶手椅里，长叹一声。此刻我还能看见他：眼皮肿着，神色颓然，双臂垂着。他手里捏着一块手帕，不时举到那双哭红了的眼上。
 
-「玛丽，兴许是我没照护好她。……她不喜欢我在跟前。……可我尽了力，什么都尽了。……她躺在床上一身僵直的样子，多吓人啊！……啊，天主！那样子我要看一辈子的。后天她就满三十一了，是不是？」
+“玛丽，兴许是我没照护好她。……她不喜欢我在跟前。……可我尽了力，什么都尽了。……她躺在床上一身僵直的样子，多吓人啊！……啊，天主！那样子我要看一辈子的。后天她就满三十一了，是不是？”
 
 ===Original===
 My father drew me toward him and seated me on his knees.
@@ -360,15 +360,15 @@ And as if at that very moment he had divined in my eyes which resembled the eyes
 ===Chinese===
 我父亲把我拉过去，抱放在膝上。
 
-「你还是爱我的，对不对，我的小让？」他一面摇着我，一面问，「告诉我，你爱我吗？我除了你，谁也没有了！……」
+“你还是爱我的，对不对，我的小让？”他一面摇着我，一面问，“告诉我，你爱我吗？我除了你，谁也没有了！……”
 
 接着又像自言自语地说：
 
-「也许这样倒好。往后会落个什么结局，谁知道呢！……是啊，也许这样倒好。……啊！可怜的小家伙，正眼看看我！……」
+“也许这样倒好。往后会落个什么结局，谁知道呢！……是啊，也许这样倒好。……啊！可怜的小家伙，正眼看看我！……”
 
 仿佛就在那一刻，他在我这双酷似我母亲的眼睛里，读出了一整场受难的命运；他把我紧紧搂在胸口，失声痛哭起来。
 
-「我的小让！——啊！我可怜的小让！」
+“我的小让！——啊！我可怜的小让！”
 
 ===Original===
 Worn out by the emotion and fatigue of the night before, he fell asleep, holding me in his arms. And I, seized suddenly with a feeling of great pity, listened to this unknown heart which for the first time was beating close to mine.
@@ -394,7 +394,7 @@ In the church of Saint-Michel, inside a small chapel, illumined by the red glimm
 ===Chinese===
 里加尔先生拿希腊文和拉丁文把我轰得昏头涨脑——如此而已。啊！多少孩子，倘若引导得法、被人理解，本可以成大器，却叫愚蠢的父亲或无知的教师把脑子压得永远变了形。难道在一夜情热里纵欲地把人生下来，就算完了？难道不该继续那生命的伟业，再给你精神的滋养，好叫它长你的筋骨，给你保卫生命的武器？实情是：同父亲在一起，我的灵魂比同教师在一起还要孤单！可他千方百计地讨我欢心，他确实——尽管愚蠢地——努力向我显露他的爱。但只要我挨着他，他就再也找不出什么可讲的，无非是些蠢话闲篇儿、妖怪吃人的故事、1848 年革命的骇人传说——那场革命在他心里留下了一股克不住的恐惧——再不然就是哪个勒贝克（Lebecq）行凶撒泼的事：一个天字号共和党人，死心塌地跟本堂神父作对、国庆日死活不肯往墙上挂红布，把乡里搅得沸沸扬扬。
 
-他下乡办事，常带我坐在他的双轮轻便马车里。天地间的奥秘天天在我四周铺展，把我弄得满腹迷惑；我一发问，他要么答不上来，要么不知怎么答，便这样搪塞：「这个你太小，还不能听！等你长大再说。」我偎在大块头的父亲身边——他的身子随着路上的颠簸摇来晃去——心里发苦，缩在车厢一角；父亲则用鞭杆敲杀那叮满母马屁股的牛虻。过不了一会儿他便说一句：「这样的烦人玩意儿真是少见；要下雷雨了，错不了。」
+他下乡办事，常带我坐在他的双轮轻便马车里。天地间的奥秘天天在我四周铺展，把我弄得满腹迷惑；我一发问，他要么答不上来，要么不知怎么答，便这样搪塞：“这个你太小，还不能听！等你长大再说。”我偎在大块头的父亲身边——他的身子随着路上的颠簸摇来晃去——心里发苦，缩在车厢一角；父亲则用鞭杆敲杀那叮满母马屁股的牛虻。过不了一会儿他便说一句：“这样的烦人玩意儿真是少见；要下雷雨了，错不了。”
 
 圣米歇尔教堂里有个小礼拜堂，一扇窗子透进红幽幽的光；祭坛饰着绣品和满瓶的鲜花，坛上立着一尊圣母像。她的身体是粉红色的，蓝斗篷上缀满银星，丁香紫的长袍，裙裾端端正正地垂落在金色的鞋履上。……她怀里抱着一个孩子，红扑扑、光溜溜的，头上罩着金色的圆光；母亲的眼睛痴痴地落在孩子身上。有好几个月，这尊石膏圣母是我唯一的朋友；凡是能从功课里偷出来的工夫，我全用来守在这尊像前，凝望她温柔的色泽。在我眼里她那么美，那么仁慈，那么甜美——血肉之人，谁也比不上这尊彩绘的塑像之美、之慈、之甜；她用一种我不识得却令人愉悦的语言同我说话，身上散出一种什么，像乳香和没药熏人欲醉的气味。一到她跟前，我确实变了另一个孩子：我觉得两颊红润起来，血在血管里流得旺了，思路也松快、利落了；仿佛罩在我心智上的那层黑纱正被缓缓揭开，向我露出一片片新的光亮。
 
@@ -404,7 +404,7 @@ Marie was made an accomplice in my stealthy flights to the church; she often led
 I took a notion to make a sketch of her: with what love, it would be impossible for you to imagine. When the statue had taken on a semblance of crude form on the paper, it gave me joy without end. All the energy in me that I could put forward I employed in this work, which I thought admirable and superhuman. More than twenty times I started the drawing over again, incensed with the crayon for not conforming to the delicacy of the lines, incensed with the paper upon which the image would not appear as live and real as I should have liked to see it. I was rabid on this point. My will was bent upon this unique goal. At length I succeeded in giving more or less exact substance to my idea of the plaster Virgin﻿—but how naive an idea it was. And immediately thereafter I stopped thinking of it. An inner voice had told me that nature was more beautiful, more moving, more splendid, and I began to notice the sun which caressed the trees, which played upon the pentiles of the roof, covered the grass with gold, illumined the rivers; and I began to listen to all the palpitations of life, whose puffed up creatures scourge the earth like a body of flesh.
 
 ===Chinese===
-我偷偷往教堂溜，玛丽成了我的同谋；她常领我到那小礼拜堂去，我在那里一待几个钟头，同圣母交谈；老奶妈则跪在祭坛前，虔诚地念她的玫瑰经。她得硬把我从出神的状态里拽出来；不然的话，我沉在那腾云驾雾的梦里，压根儿想不起回家。我对这尊圣母的痴恋到了这般地步：一离开她我便愁苦，直后悔不该离开她。「让少爷将来准要做神父，」老玛丽常这么说。那像是一种占有欲，一种狂暴的渴望：想把她夺过来，把她缠住，把她吻个遍。
+我偷偷往教堂溜，玛丽成了我的同谋；她常领我到那小礼拜堂去，我在那里一待几个钟头，同圣母交谈；老奶妈则跪在祭坛前，虔诚地念她的玫瑰经。她得硬把我从出神的状态里拽出来；不然的话，我沉在那腾云驾雾的梦里，压根儿想不起回家。我对这尊圣母的痴恋到了这般地步：一离开她我便愁苦，直后悔不该离开她。“让少爷将来准要做神父，”老玛丽常这么说。那像是一种占有欲，一种狂暴的渴望：想把她夺过来，把她缠住，把她吻个遍。
 
 我起了个念头，要给她画一张素描：那份爱，您是想象不来的。当石像在纸上初具一个粗拙的轮廓时，我快活得了不得。我把身上使得出的力气全数用在这件作品上，觉得它妙极、神极。我画废了不止二十张，恼炭笔跟不出线条的纤婉，恼纸留不住那形象——它总不像我渴望看见的那样活、那样真。这一点上我像发了狂。我的意志全押在这唯一的目标上。我终于或多或少画出了我心中那尊石膏圣母的样子——可那心思多么幼稚啊。而此后我立刻把它抛在了脑后。一个内心的声音告诉我：大自然更美、更动人、更辉煌。我便开始去留意爱抚树木的太阳，留意它在屋顶木瓦上嬉戏，给草地镀金，照亮河流；我开始去倾听生命的一切悸动——大地就像一具血肉之躯，任由生命那些鼓胀的造物鞭笞。
 
@@ -424,7 +424,7 @@ Children usually say: “I’ll be a general, priest, physician, innkeeper.” I
 Paris amazed me. It struck me like a place of tempestuous uproar and raving madness. Individuals and throngs were passing by, strange, incoherent, hurrying to work which I imagined terrible and monstrous. Knocked down by horses, jostled by men, deafened by the roar of the city always in motion like some colossal and hellish factory, blinded by the glare of lights to which I was not accustomed, I roamed about the city in the strange dream of a demented one. I was very much surprised to find trees there. How could they grow there, in that soil of pavements, how could they shoot upwards in the forest of stone, amidst the rumbling noise of men, their branches lashed by evil winds?
 
 ===Chinese===
-孩子们通常总说：「我将来要当将军、当神父、当医生、当客栈老板。」这一类话我从来没说过，从来没有；我从不曾把自己从眼下拔出来，也从不曾朝未来探一探眼。人在我眼里像一棵树，把枝叶张开，把臂膀伸进风雨翻滚的天空，却不知道脚边会开出什么花，梢头会有什么鸟歌唱，哪一道雷电会把它劈倒在地。尽管如此，我身陷的那种精神上的孤独，还是压得我喘不过气、吓得住我。我无法向父亲、向教师、向任何人敞开心扉。我没有朋友，没有一个活人能懂得我、引导我、爱我。我父亲和我的家庭教师都叫我的不服管教伤透了心；在乡里，我落了个痴呆怪人的名声。尽管如此，家里还是让我参加了升学考试；虽然我父亲和我都不清楚我该学什么，我还是去巴黎学了法律。「学了法律，哪儿都去得，」我父亲常说。
+孩子们通常总说：“我将来要当将军、当神父、当医生、当客栈老板。”这一类话我从来没说过，从来没有；我从不曾把自己从眼下拔出来，也从不曾朝未来探一探眼。人在我眼里像一棵树，把枝叶张开，把臂膀伸进风雨翻滚的天空，却不知道脚边会开出什么花，梢头会有什么鸟歌唱，哪一道雷电会把它劈倒在地。尽管如此，我身陷的那种精神上的孤独，还是压得我喘不过气、吓得住我。我无法向父亲、向教师、向任何人敞开心扉。我没有朋友，没有一个活人能懂得我、引导我、爱我。我父亲和我的家庭教师都叫我的不服管教伤透了心；在乡里，我落了个痴呆怪人的名声。尽管如此，家里还是让我参加了升学考试；虽然我父亲和我都不清楚我该学什么，我还是去巴黎学了法律。“学了法律，哪儿都去得，”我父亲常说。
 
 巴黎把我震住了。它给我的感觉，像一处狂风暴雨般的喧嚣与谵妄之地。人与人流不断打身边涌过，古怪，错乱，匆匆赶去干那在我看来可怕而狰狞的活计。我被马撞倒，被人推搡，被那座永不停歇、活像一座庞大地狱工厂的城市的轰鸣震得耳聋，被我不惯见的耀眼灯火照得目眩；我像在疯人的怪梦里，在城中四处游荡。我十分惊讶那里竟有树。它们怎么能在那里生长，在那铺路石的土壤里？怎么能在石头森林里往上蹿，在人群的轰响中，枝叶任凭邪风抽打？
 
@@ -436,7 +436,7 @@ At Saint-Michel, although I was lonely, I at least knew some human beings and ob
 ===Chinese===
 我用了很久才习惯这种生活——它在我看来处处与自然相反；而在这座沸腾的地狱深处，我的思绪常飘回远方宁静的田野——那里送进我鼻孔的，是翻耕过的沃土的好闻气息；飘回林间苍翠的幽僻处——在那里我只听见树叶轻微的沙沙声，偶尔在回响的深处，听见斧子沉闷的砍击和老橡树近乎人声的呻吟。然而好奇心又常把我从奥迪诺街（Rue Oudinot）那间小屋里赶出来。我沿着街道、林荫大道、河岸信步游荡，被一种行走的狂热驱赶着：手指紧张得抽搐，脑子被巴黎宏大而炽烈的活动压得扁扁的，感官也被这一切色彩、气味、声响，被这初次经历的接触的悖乱与陌生，搅得失了衡。我越是混进人流，越是醉心于这喧嚣，越是看见无数生命擦肩而过、彼此漠然、不见牵挂，看见另一些生命涌上来、隐没、再涌上来，如此往复，永无止境——便越是感到那无可逃遁的孤独沉沉压来。
 
-在圣米歇尔，我虽孤独，至少还识得些人、认得些物。我的精神处处有可以依凭的路标：弯腰侍弄田亩的农人的脊背，路拐角上一处建筑的残垣，一条沟，一条狗，一口黏土坑，一张讨人喜欢的脸——那里的一切我虽说不爱，至少是熟的。在巴黎，一切于我都陌生、未知。在人人仿佛都在奔忙的那阵骇人的急促里，在那深深的自私里，在那彼此坠入的晕眩的相互遗忘里，你怎么能留住这些人、这些幽灵的注意，哪怕一小会儿？我说的还不是温情或怜悯的注意，仅仅是「被看见」的注意！……一天，我看见一个人杀了另一个人：人人钦佩他，他的名字立刻挂上了众人的嘴边；第二天早晨，我看见一个女人掀起裙子做种种下流的动作：人群跟在她后面。
+在圣米歇尔，我虽孤独，至少还识得些人、认得些物。我的精神处处有可以依凭的路标：弯腰侍弄田亩的农人的脊背，路拐角上一处建筑的残垣，一条沟，一条狗，一口黏土坑，一张讨人喜欢的脸——那里的一切我虽说不爱，至少是熟的。在巴黎，一切于我都陌生、未知。在人人仿佛都在奔忙的那阵骇人的急促里，在那深深的自私里，在那彼此坠入的晕眩的相互遗忘里，你怎么能留住这些人、这些幽灵的注意，哪怕一小会儿？我说的还不是温情或怜悯的注意，仅仅是“被看见”的注意！……一天，我看见一个人杀了另一个人：人人钦佩他，他的名字立刻挂上了众人的嘴边；第二天早晨，我看见一个女人掀起裙子做种种下流的动作：人群跟在她后面。
 
 ===Original===
 Being awkward, ignorant of the ways of the world, very timid, I found it hard to make friends. I never even set foot in the homes where I was recommended, for fear of appearing ridiculous. I had been invited for dinner to the home of a cousin of my mother’s who was rich and kept a large retinue. The sight of the mansion, the footmen in the vestibule, the lights, the carpets, the heavy perfume of smothered flowers﻿—all this frightened me and I fled, knocking down on the stairway a woman in a red cloak who got up and started to laugh at my bewildered look.
@@ -446,7 +446,7 @@ The noisy gayety of the young men, my school comrades, whom I had met at the lec
 ===Chinese===
 我笨拙，不懂人情世故，又极腼腆，交朋友难上加难。人家给我写了荐帖的人家，我连门都不敢登，生怕出丑。我母亲的一位表亲——家里有钱，仆从成群——请我去吃饭。那宅子的气派，门厅里的听差，灯火，地毯，闷在屋里的鲜花的浓香——这一切吓着了我，我扭头便跑，在楼梯上撞倒了一个披红斗篷的女人；她爬起来，冲着我发窘的模样放声大笑。
 
-那些年轻人——我在课堂、饭馆、咖啡馆里结识的同学们——闹哄哄的作乐，也不合我的胃口。他们寻欢的粗俗刺着我；那些女人，眼睛描着深褐，嘴唇抹得过分猩红，言谈举止放诞无耻，也引不动我。然而一天晚上，我的神经全都绷着，又被一阵突发的肉欲撵着，进了一处窑子；出来时浑身烧着羞耻，鄙夷自己，悔恨交加，皮肤上黏着洗不掉的污秽感。什么！人竟是从这样黏腻、这样可憎的行为里生出来的！从这天起，我看女人看得勤了，可那目光再不清白；它钉在她们身上，像钉在不洁的画像上，搜求着性，隔着衣褶把她们剥个精光。我渐渐识得了她们暗藏的恶习，这使我愈加颓丧、烦躁、百不适。
+那些年轻人——我在课堂、饭馆、咖啡馆里结识的同学们——闹哄哄的作乐，也不合我的胃口。他们寻欢的粗俗刺着我；那些女人，眼睛描着深褐，嘴唇抹得过分猩红，言谈举止放诞无耻，也引不动我。然而一天晚上，我的神经全都绷着，又被一阵突发的肉欲撵着，进了一处窑子；出来时浑身烧着羞耻，鄙夷自己，悔恨交加，皮肤上黏着洗不掉的污秽感。什么！人竟是从这样黏腻、这样可憎的行为里生出来的！从这天起，我看女人看得勤了，可那目光再不清白；它钉在她们身上，像钉在不洁的画像上，搜求着性，隔着衣褶把她们剥个精光。我渐渐识得了她们暗藏的恶习，这使我愈加颓丧、烦躁、百般不适。
 
 ===Original===
 A kind of crapulous torpor settled down upon me. I used to stay in bed several days at a stretch, sunk in the brutishness of obscene dreams, awakened now and then by sudden nightmares, by painful attacks of heartache which caused my skin to perspire. In my room, behind drawn curtains, I was thus living like a corpse which was conscious of its death and which from the depth of its grave in the frightful night could hear the stamping of many feet and the rumble of the city about it. Sometimes, tearing myself loose from this dejection, I went out. But what was I going to do? Where could I go? I was indifferent to everything, and I had not a single desire or curiosity. With fixed gaze, with heavy drooping head and listless, I used to walk straight ahead, without purpose, and I would end by flinging myself on a bench in the Luxembourg, senilely shrunk into myself, lying motionless for many hours, without seeing anything, without hearing anything, without asking myself why there were children about me, why there were birds singing, why young couples passed.﻿ ﻿… Naturally I was not working and did not think of anything.﻿ ﻿…
@@ -458,7 +458,7 @@ Then war came, then defeat.﻿ ﻿… Despite the opposition of my father, des
 
 后来战争来了，接着是战败。……我不管父亲反对，也不顾老玛丽的苦劝，投军去了。
 
-## II / 第二章
+## II / 二
 
 ===Original===
 Our regiment was what is called a march regiment, that is, one formed while on the march. It had been made up at Mans, after much trouble, of all the remains of a corps of dissimilar fighting units which encumbered the city. Zouaves, mobilized soldiers, of franc-tireurs, forestry guards, dismounted cavalrymen, including gendarmes, Spaniards and Wallachians﻿—there were troops of every kind and description, and they were all under the command of an old captain quickly promoted for the occasion to the rank of lieutenant colonel. At that time, such promotions were not infrequent. The gaps of human flesh wrought in the ranks of the French by the cannons of Wissembourg and Sedan had to be filled. Several companies lacked officers.
@@ -466,7 +466,7 @@ Our regiment was what is called a march regiment, that is, one formed while on t
 At the head of mine was a little lieutenant of the reserves, a young man of twenty, frail and pallid and so weak that after marching a few kilometers he was out of breath, dragged his feet and usually reached his destination in an ambulance wagon. The poor little devil! It was enough to look at him to make him blush, and never did he allow himself to issue orders for fear of appearing ridiculous. We jeered at him because of his timidity and weakness, and no doubt because he was kind and would sometimes distribute cigars and meat supplies to the men. I quickly inured myself to this new life, carried away by examples and overexcited by the fever about me. And reading the heartbreaking reports of our lost battles, I felt myself transported by enthusiasm which, however, was not mingled with any thought of my threatened fatherland. We remained a month in Mans for training, to get our full equipment and to frequent cabarets and houses of ill-fame. At last, October 3, we started out.
 
 ===Chinese===
-我们团是所谓的“行军团”，也就是在行军途中仓促编成的团。它在勒芒（Mans）费了好大的周折才拼凑起来，收拢了大批发各色杂牌部队的残余——这些残部把全城塞得水泄不通。朱阿夫兵、动员兵、自由射手（franc-tireurs）、护林员、没了坐骑的骑兵——宪兵也算在内——还有西班牙人、瓦拉几亚人——形形色色的队伍应有尽有，统统归一名老上尉指挥，此人为了应急被火速擢升为中校。在那个年月，这样的提拔并不罕见。维桑堡和色当的炮火在法军队列里撕开的一个个血肉窟窿，总得有人去填。好几个连队都缺军官。
+我们团是所谓的“行军团”，也就是在行军途中仓促编成的团。它在勒芒（Mans）费了好大的周折才拼凑起来，收拢了大批各色杂牌部队的残余——这些残部把全城塞得水泄不通。朱阿夫兵、动员兵、自由射手（franc-tireurs）、护林员、没了坐骑的骑兵——宪兵也算在内——还有西班牙人、瓦拉几亚人——形形色色的队伍应有尽有，统统归一名老上尉指挥，此人为了应急被火速擢升为中校。在那个年月，这样的提拔并不罕见。维桑堡和色当的炮火在法军队列里撕开的一个个血肉窟窿，总得有人去填。好几个连队都缺军官。
 
 带领我们连的是个预备役的小少尉，二十岁的年轻人，羸弱苍白，身子虚得厉害，行军几公里便气喘吁吁、两脚拖沓，往往要坐救护马车才到得了目的地。可怜的小家伙！别人看他一眼，就足以叫他涨红了脸；他从不敢发号施令，生怕显得可笑。我们讥笑他的怯懦和软弱，无疑也因为他和气，有时还给弟兄们分发雪茄和肉食。我很快便习惯了这种新生活，被周围的榜样裹挟着，被身边的热病煽得亢奋。读着我们损兵折将、令人心碎的战报，我竟感到一阵热情在胸中激荡，只是这热情里并没有掺进半点对危殆祖国的挂念。我们在勒芒驻训了一个月，领齐了全部装备，也把小酒馆和窑子逛了个够。终于，十月三日，我们开拔了。
 
@@ -678,7 +678,7 @@ On the threshold I met a peasant woman who asked me:
 
 门槛外我遇见一个村妇，她问我：
 
-“这儿就是瞧大夫的地方吗。”
+“这儿就是瞧大夫的地方吗？”
 
 “又来个娘们！”军士长咆哮道，“你又想干什么？”
 
@@ -746,7 +746,7 @@ I walked away with a heavy heart and felt so discouraged that I was asking mysel
 In the morning I felt a great deal better than I thought I would. I was relieved of all work, and after having greased my rifle which became rusted in the rain, I enjoyed a few hours of rest. Stretched out on my blanket, with my body torpid in delicious half slumber where I distinctly heard all the noises of the camp﻿—the sounding of the bugle, the neighing of the horses as if coming from afar﻿—I was thinking of the people and the things I had left behind me. A thousand images and a thousand scenes of the past rapidly filed before my eyes. I saw again the Priory, my dead mother and my father, with his large straw hat and the short beggar with his flaxen hair and Felix squatted in the lettuce patches, lying in wait for a mole. I saw again my study room, my schoolmates and, topping the noise of the Bal Bullier, Nini, her hair loose and brown, with her ruddy neck and her pink stockings showing like some lascivious flower from under the skirt raised in dancing. Then the image of an unknown woman in a yellow dress, whom I noticed in the shadow of a box in a theatre one evening, came back to me﻿—an insistent and sweet vision.
 
 ===Chinese===
-早晨起来，我觉得比预想的好多了。一切勤务都免了我的，给在雨里生了锈的步枪上过油之后，我享受了几个钟头的休息。我摊开身子躺在毯子上，身体在美妙的半睡半醒里发着沉——营地里种种声响我都听得真真切切：号声，还有仿佛从极远处传来的马嘶——我想起了留在身后的人和事。千百种旧日的影像和场面飞快地从我眼前列队而过。我又看见了隐修院老宅（the Priory），我死去的母亲和父亲——戴着他那顶大草帽——还有亚麻色头发的矮个子乞丐，还有蹲在莴苣地里守着鼹鼠的费利克斯（Felix）。我又看见了我的书房、我的同学们，还有浮在布利耶舞厅（Bal Bullier）喧闹声之上的妮妮（Nini）——她一头棕发散乱着，脖颈红润，跳舞时裙裾掀起，粉色的长袜露出来，像一朵撩人的花。然后，一个穿黄裙子的陌生女子的形象又回到我心头——某天晚上，我在剧院一个包厢的暗影里注意到过她——一个挥之不去的、甜美的幻影。
+早晨起来，我觉得比预想的好多了。一切勤务都免了我的，给在雨里生了锈的步枪上过油之后，我享受了几个钟头的休息。我摊开身子躺在毯子上，身体在美妙的半睡半醒里发着沉——营地里种种声响我都听得真真切切：号声，还有仿佛从极远处传来的马嘶——我想起了留在身后的人和事。千百种旧日的影像和场面飞快地从我眼前列队而过。我又看见了修道院老宅，我死去的母亲和父亲——戴着他那顶大草帽——还有亚麻色头发的矮个子乞丐，还有蹲在莴苣地里守着鼹鼠的费利克斯（Felix）。我又看见了我的书房、我的同学们，还有浮在布利耶舞厅（Bal Bullier）喧闹声之上的妮妮（Nini）——她一头棕发散乱着，脖颈红润，跳舞时裙裾掀起，粉色的长袜露出来，像一朵撩人的花。然后，一个穿黄裙子的陌生女子的形象又回到我心头——某天晚上，我在剧院一个包厢的暗影里注意到过她——一个挥之不去的、甜美的幻影。
 
 ===Original===
 During this time the strongest among us had gone out to roam in the fields and on the farms. They came back merrily carrying bundles of straw, chickens, turkeys and ducks. One of them was driving before him with a switch, a big, grunting pig; another was balancing a sheep on his shoulder. At the end of a halter the latter was also dragging a calf which, tangled up in the rope, resisted comically and shook its snout, bellowing all the time. The peasants came up running to the camp to complain that they had been robbed; they were hooted and driven out.
@@ -1020,7 +1020,7 @@ They condemn to death the stealthy murderer who kills the passerby with a knife,
 My thought traveled toward impossible philosophies of love, toward utopias of undying brotherhood.﻿ ﻿… I saw all men bent down beneath some crushing heels; they all resembled the little soldier of the reserves at Saint-Michel, whose eyes were running, who was coughing and spitting blood, and as I knew nothing of the necessity of higher laws of nature, a feeling of compassion rose within me, clogging my throat with suppressed sobs. I have noticed that a man has no real compassion for anyone except when he himself is unhappy. Was this not, after all, but a form of self-pity? And if on this cold night, close to the enemy who would perhaps come out of the fogs of the morrow, I loved humanity so much﻿—was it not myself only that I loved, myself only that I wanted to save from suffering? These regrets of the past, these plans for the future, this sudden passion for study, this ardor which I employed in picturing myself in the future in my room on the Rue Oudinot, in the midst of books and papers, my eyes burning with the fever of work﻿—was this not after all only a means to ward off the perils of the present, to dispel other horrible visions, visions of death which, blurred and blunted, incessantly followed one another in the terror of darkness?
 
 ===Chinese===
-我的思绪飞向了不可能实现的爱之哲学，飞向了博爱永存的乌托邦。……我看见所有的人都弯着腰，压在某种碾人的脚跟底下；他们全都像圣米歇尔那个预备役小兵，眼睛流着脓，咳着，咯着血；而既然我对自然界更高法则的必然一无所知，一种怜悯之情便在我胸中升起，压住的呜咽堵住了我的喉咙。我注意到，人只有自己不幸的时候，才会真正怜悯别人。这说到底，难道不也只是自怜的一种形式吗？在这个寒冷的夜里，挨着那也许明天就要从雾里冒出来的敌人，我如此热爱人类——难道我爱的不正是我自己，想从苦难中拯救的不正是我自己吗？对过去的悔恨，对将来的规划，这突然燃起的研究热情，这番想象未来的热劲——想象自己将来坐在乌迪诺街（Rue Oudinot）的房间里，埋在书本和稿纸中间，双眼因工作的热狂而灼灼放光——这说到底，难道不只是一种避开眼前危难的法子，好驱散另一些可怕的幻象、那些死亡的幻象吗？它们模模糊糊、钝钝地，在黑暗的恐怖里一个接一个不停袭来。
+我的思绪飞向了不可能实现的爱之哲学，飞向了博爱永存的乌托邦。……我看见所有的人都弯着腰，压在某种碾人的脚跟底下；他们全都像圣米歇尔那个预备役小兵，眼睛流着脓，咳着，咯着血；而既然我对自然界更高法则的必然一无所知，一种怜悯之情便在我胸中升起，压住的呜咽堵住了我的喉咙。我注意到，人只有自己不幸的时候，才会真正怜悯别人。这说到底，难道不也只是自怜的一种形式吗？在这个寒冷的夜里，挨着那也许明天就要从雾里冒出来的敌人，我如此热爱人类——难道我爱的不正是我自己，想从苦难中拯救的不正是我自己吗？对过去的悔恨，对将来的规划，这突然燃起的研究热情，这番想象未来的热劲——想象自己将来坐在奥迪诺街的房间里，埋在书本和稿纸中间，双眼因工作的热狂而灼灼放光——这说到底，难道不只是一种避开眼前危难的法子，好驱散另一些可怕的幻象、那些死亡的幻象吗？它们模模糊糊、钝钝地，在黑暗的恐怖里一个接一个不停袭来。
 
 ===Original===
 Night, impenetrable night continued. Under the sky which brooded over them, sinister and greedy, the fields stretched like a vast sea of Shadow. At long intervals, out of the dead whiteness, long curtains of fog were floating up above, grazing the invisible ground where clumps of trees here and there appeared still darker in the surrounding darkness. I never stirred from the place where I sat down, and the cold numbed my members and chapped my lips. With difficulty I raised myself and walked on the outskirt of the woods. The sound of my own steps on the ground frightened me, it always seemed to me that someone was walking behind me. I was walking carefully, on tiptoe, as if afraid to wake the sleeping earth, and listened, trying to penetrate the darkness, for in spite of everything, I had not yet given up the hope that someone would come to relieve me. Not a stir, not a breath, not a glimmer of light in this blind and mute night. Twice, however, I distinctly heard the sound of steps, and my heart thumped violently.﻿ ﻿… But the noise moved away, grew fainter by degrees, ceased altogether and silence set in again, more oppressive, more terrible, more disheartening than ever.
@@ -1044,13 +1044,13 @@ Then an abominable thought flashed through my mind.﻿ ﻿… Yes, why not dis
 “Let’s see now,” I said aloud to myself to make sure that I was awake, that I was alive.﻿ ﻿… In two gulps I swallowed the remainder of the whiskey in my flask, and I started to walk very fast, tramping with rage upon the clods under my feet, whistling the air of a soldier song which we used to sing in chorus to relieve the tedium of the march. Somewhat calmed, I came back to the oak tree and kicked its trunk with the sole of my boots; for I was in need of this noise and this physical motion.﻿ ﻿… And now I thought of my father so lonely at the Priory. It was more than three weeks since I had received a letter from him. Oh! How sad and heartrending his last letter was!﻿ ﻿… It did not complain of anything, but one felt in it a deep despair, a wearisomeness of being alone in that large empty house, and anxiety about me who, he knew, was wandering, knapsack on back, amidst the dangers of battle.﻿ ﻿… Poor father! He had not been happy with my mother﻿—who was ill, always fretful, who did not love him and could not stand his presence.﻿ ﻿… And never a sign of reproach, not even when meeting with the most painful rebuff and unkindness!﻿ ﻿… He used to bend his back like a dog, and walk out.﻿ ﻿…
 
 ===Chinese===
-“喂，清醒点，”我大声对自己说，好确认自己是醒着的、活着的。……我两口把壶里剩的威士忌灌下肚，随即放开脚步快走，愤愤地踩着脚下的土块，吹着一支军歌的调子——从前行军闷了，我们总爱齐声唱它。心神稍稍安定之后，我回到那棵橡树旁，用靴底踹了踹树干；因为我需要这点声响、这点身体的动作。……这时我想起了父亲，他孤零零地待在隐修院老宅。我已有三个多星期没收到他的信了。唉！他那最后一封信写得多愁苦、多揪心啊！……信里什么都不抱怨，可字里行间透着深深的绝望：一个人守着那栋空荡荡的大宅子的厌倦，还有对我的牵挂——他知道我背着背包，正在战阵的凶险里流浪。……可怜的父亲！他同我母亲在一起从没快活过——她多病，成天烦躁，不爱他，连他在跟前都受不了。……而他从没有一点责怪的意思，哪怕碰上最痛心的抢白和刻薄！……他总是像条狗似的弓起背，走开了事。……
+“喂，清醒点，”我大声对自己说，好确认自己是醒着的、活着的。……我两口把壶里剩的威士忌灌下肚，随即放开脚步快走，愤愤地踩着脚下的土块，吹着一支军歌的调子——从前行军闷了，我们总爱齐声唱它。心神稍稍安定之后，我回到那棵橡树旁，用靴底踹了踹树干；因为我需要这点声响、这点身体的动作。……这时我想起了父亲，他孤零零地待在修道院老宅。我已有三个多星期没收到他的信了。唉！他那最后一封信写得多愁苦、多揪心啊！……信里什么都不抱怨，可字里行间透着深深的绝望：一个人守着那栋空荡荡的大宅子的厌倦，还有对我的牵挂——他知道我背着背包，正在战阵的凶险里流浪。……可怜的父亲！他同我母亲在一起从没快活过——她多病，成天烦躁，不爱他，连他在跟前都受不了。……而他从没有一点责怪的意思，哪怕碰上最痛心的抢白和刻薄！……他总是像条狗似的弓起背，走开了事。……
 
 ===Original===
 Ah! how I repented of the fact that I did not love him enough. Perhaps he had not brought me up in the manner he should have done. But what difference did it make? He did everything he could!﻿ ﻿… He was himself without experience in life, defenseless against evil, of a kindly but timid nature. And in the measure that the features of my father stood out clearly before me even to their smallest details, the face of my mother was obliterating itself, and I was no longer able to recall its endearing outline. At this moment all the affection that I had for my mother I transferred to my father. I recalled with tenderness how on the day my mother died he took me on his lap and said, “Perhaps it’s for the best.” And now I understood how much sorrow accumulated in the past and terror in facing the future there was summed up in that phrase. It was for her sake that he said that, and also for the sake of one who resembled my mother so much, and not for his own consolation, unhappy man that he was, who had resigned himself to suffering all.﻿ ﻿… During the last three years he had aged very much; his tall frame was worn out, his face, formerly so red with the color of health, grew yellow and wrinkled, his hair became almost white. He no longer lay in wait for the birds in the park, he let the cats rove among the lianas and lick the water from the basin; he took little interest in his practice, the direction of which he left to his chief clerk, a trusted man who was stealing from him; he no longer occupied himself with the small but honorable affairs of his locality. He never went out, he would not even stir from his rocking-chair with small pillows which he ordered moved into the kitchen, not wishing to stay alone﻿—without Marie who would bring him his cane and his hat.
 
 ===Chinese===
-啊！我多么悔恨，悔恨自己没有足够地爱他。也许他没有用他应有的方式抚养我长大。可那又有什么要紧？他已经尽了全力！……他自己就缺乏人生阅历，在恶面前毫无防备，天性善良却怯懦。父亲的容貌在我眼前愈发清晰，连最细小的纹路都显现出来；与此同时，母亲的脸却在渐渐消隐，我再也想不起它那亲切的轮廓了。此时此刻，我对母亲全部的爱都移到了父亲身上。我温柔地回想起母亲去世那天，他把我抱到膝上，说：“这样也许倒好。”如今我才明白，这一句话里凝缩着多少往日积攒的哀伤、多少面对未来的恐惧。他是为了她的缘故才这样说的，也为了另一个那么像我妈的人，却不是为了宽慰他自己——这个不幸的人啊，早已认命，把一切苦都咽了下去。……这三年间他老了许多；高大的身躯垮了，那张从前红润健康的脸变得蜡黄、布满皱纹，头发几乎全白了。他不再到园子里守着打鸟了，任凭猫儿们在藤蔓间游荡、舔食水池里的水；他对自己的诊疗所没多少兴致，丢给主任文书去打理——那人是个受着信任的人，正在偷他的钱；他也不再过问本地那些虽小却体面的事务。他从不出门，连那把安着小靠垫的摇椅都不肯离开——那椅子是他叫人搬进厨房的，因为他不愿独自待着——离不开玛丽（Marie），是她给他拿来手杖和帽子。
+啊！我多么悔恨，悔恨自己没有足够地爱他。也许他没有用他应有的方式抚养我长大。可那又有什么要紧？他已经尽了全力！……他自己就缺乏人生阅历，在恶面前毫无防备，天性善良却怯懦。父亲的容貌在我眼前愈发清晰，连最细小的纹路都显现出来；与此同时，母亲的脸却在渐渐消隐，我再也想不起它那亲切的轮廓了。此时此刻，我对母亲全部的爱都移到了父亲身上。我温柔地回想起母亲去世那天，他把我抱到膝上，说：“这样也许倒好。”如今我才明白，这一句话里凝缩着多少往日积攒的哀伤、多少面对未来的恐惧。他是为了她的缘故才这样说的，也为了另一个那么像我妈的人，却不是为了宽慰他自己——这个不幸的人啊，早已认命，把一切苦都咽了下去。……这三年间他老了许多；高大的身躯垮了，那张从前红润健康的脸变得蜡黄、布满皱纹，头发几乎全白了。他不再到园子里守着打鸟了，任凭猫儿们在藤蔓间游荡、舔食水池里的水；他对自己的公证事务所没多少兴致，丢给主任文书去打理——那人是个受着信任的人，正在偷他的钱；他也不再过问本地那些虽小却体面的事务。他从不出门，连那把安着小靠垫的摇椅都不肯离开——那椅子是他叫人搬进厨房的，因为他不愿独自待着——离不开玛丽（Marie），是她给他拿来手杖和帽子。
 
 ===Original===
 “Well, Monsieur, you must take a little walk. You are getting all ‘rusty’ in your corner there.﻿ ﻿…”
@@ -1102,7 +1102,7 @@ The sky was gradually clearing way yonder on the horizon whose outline stood out
 Hardly had I time enough to squat down behind the oak tree, when on the road, at a distance of twenty paces in front of me, there suddenly appeared a large shadow, surprisingly immobile, like an equestrian statue of bronze, and this enormous shadow which obtruded itself almost entirely upon the brightness of the eastern sky was terrible to behold.﻿ ﻿… The man appeared to me superhuman, inordinately large against the sky!﻿ ﻿… He wore the flat cap of the Prussians, a long black cloak, under which the chest was bulging out greatly. Was he an officer or a plain soldier? I did not know, for I could not distinguish any insignia of rank on the dark uniform.﻿ ﻿… His features, at first indistinct, became more accentuated. He had clear eyes, very limpid, a broad beard, his bearing bespoke youthful strength; his face breathed power and kindness along with something noble, audacious and sad which struck me. Holding his hand flat on his thigh, he studied the country before him, and his horse scraped the ground with its hoofs and puffed long streams of vapor in the air through its quivering nostrils.﻿ ﻿… Evidently this Prussian was reconnoitering, he came to observe our position, the nature of the ground; undoubtedly a whole army was swarming behind him, waiting for a signal from this man to throw themselves on the plain!﻿ ﻿…
 
 ===Chinese===
-我险些来不及蹲到橡树后面——大路上，离我二十步远的前方，骤然立起了一个巨大的身影，出奇地一动不动，像一尊青铜骑马像；这庞大的黑影几乎整个嵌在东方天空的亮光上，看上去骇人极了。……在我眼里，这人超乎凡人，衬着天幕，大得出格！……他戴着普鲁士人的平顶帽，一件黑色的长披风，风下胸膛高高鼓起。他是军官还是普通士兵？我不知道，深色军服上看不出任何军衔标志。……他的面目起初模糊，渐渐清晰起来。他有一双清亮的眼睛，非常澄澈，一部宽宽的胡须，仪态透着青春的膂力；他的脸上焕发着威严与和善，还有一种高贵、勇猛而忧郁的神情，打动了我。他一只手平按在大腿上，察看面前的原野；他的马用蹄子刨着地，颤动的鼻孔朝空中喷出一股股长长的白气。……显然，这个普鲁士人是来侦察的，是来观察我们的阵地和地势的；无疑有一整支大军正在他身后蜂拥待命，只等这个人一声令下，便扑向平原！……
+我险些来不及蹲到橡树后面——大路上，离我二十步远的前方，骤然立起了一个巨大的身影，出奇地一动不动，像一尊青铜骑马像；这庞大的黑影几乎整个嵌在东方天空的亮光上，看上去骇人极了。……在我眼里，这人超乎凡人，衬着天幕，大得出格！……他戴着普鲁士人的平顶帽，一件黑色的长披风，披风下胸膛高高鼓起。他是军官还是普通士兵？我不知道，深色军服上看不出任何军衔标志。……他的面目起初模糊，渐渐清晰起来。他有一双清亮的眼睛，非常澄澈，一部宽宽的胡须，仪态透着青春的膂力；他的脸上焕发着威严与和善，还有一种高贵、勇猛而忧郁的神情，打动了我。他一只手平按在大腿上，察看面前的原野；他的马用蹄子刨着地，颤动的鼻孔朝空中喷出一股股长长的白气。……显然，这个普鲁士人是来侦察的，是来观察我们的阵地和地势的；无疑有一整支大军正在他身后蜂拥待命，只等这个人一声令下，便扑向平原！……
 
 ===Original===
 Well hidden in my woods, with rifle ready, I was watching him.﻿ ﻿… He was handsome indeed, life flowed abundantly in this robust body.﻿ ﻿… What a pity! He kept on studying the country, and it seemed to me as though he were studying it more like a poet than a soldier.﻿ ﻿… I detected a sort of emotion in his eyes.﻿ ﻿… Perhaps he forgot why he had come here and allowed himself to be fascinated by the beauty of this virginal and triumphant dawn. The sky became all red, it blazed up gloriously, the awakened fields unrolled themselves in the distance, emerging one after another from their veil of mist, rose-colored and blue, which floated like long scarves ruffled by invisible hands. The trees were dripping dew, the hovels separated themselves from the pink and blue background, the dove-cot of a large farm whose new tile roofs began to glitter, projected its whitish cone into the purple glare of the east.﻿ ﻿… Yes, this Prussian who started out with the notion to kill, was arrested, dazzled and reverently stirred by the splendor of a newborn day, and his soul for a few minutes was the captive of love.
@@ -1142,7 +1142,7 @@ Stupidly, unconsciously, I had killed a man whom I loved, a man with whom my sou
 From this moment on I don’t remember anything.﻿ ﻿… I see again smoky fields covered with snow, and ruins burning incessantly, ever recurring dismal flights, delirious marches during the night, confusion at the crossroads congested with ammunition wagons, where the dragoons with drawn swords were driving their horses right into our midst and trying to cut a way through the wagons; I see again funeral carriages, followed by dead bodies of young men which we buried in the frozen ground, saying to ourselves that tomorrow would be our turn; I see again, near the cannon carriages, large carcasses of horses dismembered by howitzer shells, stiff, cut up, over which we used to quarrel in the evening, from which we used to carry away, into our tents, bleeding portions which we devoured growling, showing our teeth like wolves!﻿ ﻿… And I see again the surgeon, with sleeves of his white coat rolled up, pipe in mouth, amputating on a table, in a farmhouse, by the smoky light of a tallow candle, the foot of a little soldier still wearing his coarse shoes!﻿ ﻿… But above all I see again the Priory, when worn out and broken in body and spirit by these sufferings, rendered apathetic by the disaster of defeat I reentered it one nice and sunny day.﻿ ﻿… The windows of the large house were closed, the window blinds were down in every room.﻿ ﻿… Felix, more bent than ever, was cleaning the walk and Marie, seated near the kitchen door, was knitting a pair of stockings, wagging her head.
 
 ===Chinese===
-从这一刻起，我什么都不记得了。……我又看见硝烟弥漫、积雪覆盖的田野，看见无休无止燃烧着的废墟，一次又一次凄惶的奔逃，夜里神志狂乱的行军，堆满弹药车、拥堵不堪的十字路口——龙骑兵们拔出军刀，纵马直冲进我们中间，想在车队里劈出一条路来；我又看见灵车，后面跟着一个个年轻人的尸体，我们把他们埋进冻土，心里想着明天就轮到自己；我又看见炮车旁边那些被榴弹炮撕碎的马的巨大残躯，僵硬的，剁开的一块块，傍晚我们曾围着它们争吵，曾从上面割下一块块带血的肉，端回帐篷，咆哮着吞食，像狼一样龇着牙！……我又看见那个军医，白大褂的袖子卷着，嘴里叼着烟斗，在一间农舍里，就着一支牛油蜡烛的烟雾昏光，在桌上给一个小兵截脚——那脚上还穿着粗糙的鞋子！……而最清晰的，是我又看见了隐修院老宅——那天天气晴朗，阳光和煦，我被这些苦难折磨得身心俱碎，被溃败的灾难磨得麻木不仁，重新走进了它。……大宅的窗子全关着，每个房间的百叶窗都放了下来。……费利克斯比从前更驼了，正在打扫步道；玛丽坐在厨房门边，织着一双长袜，不住地摇着头。
+从这一刻起，我什么都不记得了。……我又看见硝烟弥漫、积雪覆盖的田野，看见无休无止燃烧着的废墟，一次又一次凄惶的奔逃，夜里神志狂乱的行军，堆满弹药车、拥堵不堪的十字路口——龙骑兵们拔出军刀，纵马直冲进我们中间，想在车队里劈出一条路来；我又看见灵车，后面跟着一个个年轻人的尸体，我们把他们埋进冻土，心里想着明天就轮到自己；我又看见炮车旁边那些被榴弹炮撕碎的马的巨大残躯，僵硬的，剁开的一块块，傍晚我们曾围着它们争吵，曾从上面割下一块块带血的肉，端回帐篷，咆哮着吞食，像狼一样龇着牙！……我又看见那个军医，白大褂的袖子卷着，嘴里叼着烟斗，在一间农舍里，就着一支牛油蜡烛的烟雾昏光，在桌上给一个小兵截脚——那脚上还穿着粗糙的鞋子！……而最清晰的，是我又看见了修道院老宅——那天天气晴朗，阳光和煦，我被这些苦难折磨得身心俱碎，被溃败的灾难磨得麻木不仁，重新走进了它。……大宅的窗子全关着，每个房间的百叶窗都放了下来。……费利克斯比从前更驼了，正在打扫步道；玛丽坐在厨房门边，织着一双长袜，不住地摇着头。
 
 ===Original===
 “Well! Well!” I shouted, “is that the way you receive me!”
@@ -1226,7 +1226,7 @@ Lirat took a childish pride in this dilapidated studio, and he boasted of its ba
 The young woman was attractively seated in her chair, her bust slightly bent forward, her hands buried in her muff; from time to time she would take out an embroidered handkerchief and bring it slowly to her mouth which I could not see because of the thick border of the veil which hid it, but which I surmised was very beautiful, very red and exquisitely shaped. In her whole figure, elegant and refined, about which, in spite of the smile which rendered it so alluring, there was an air of modesty and even haughtiness, I could distinguish only these beautiful eyes which rested on objects like the rays of some heavenly star, and I followed her gaze which passed from the floor to the frame work, so vibrant with luminosity and caresses. The embarrassing silence continued. I thought I alone was the cause of this embarrassment and I was getting ready to leave, when Lirat exclaimed:
 
 ===Chinese===
-画家利拉的画室坐落在圣奥诺雷郊区（Faubourg Saint Honoré）一处僻静地段的罗德里格斯广场（Rodrigues Square）上，是一片宽敞空荡的屋子：灰墙裸露，木工粗陋，不见家具。利拉亲昵地管它叫“我的库房”。它也确实像座库房，北风在里面呼呼地灌，雨水顺着屋顶的小缝隙渗进屋来。两张长长的白木桌上，堆着颜料盒、剪贴簿、画夹、扇骨、日本画册、石膏模型，还有一大堆零七八碎、毫无用处的玩意儿。角落里一只塞满旧杂志的书柜旁边，摞着硬纸板、画布和撕破的素描，撑布的木框条从里面戳出来。一张破沙发，人一坐上去便咯吱作响，活像走了调的钢琴；两把摇摇欲坠的扶手椅；一面没有框子的穿衣镜——这便是这间被颤巍巍的日光照亮的画室里仅有的豪华陈设。到了冬天，若有模特儿来画室摆姿势，利拉便生起他的小铸铁火炉；那炉子的烟囱弯成几个大拐，用铁丝吊着，锈迹斑斑，蛇一样盘旋着升到屋子中央，最后从一个未免太大的窟窿里钻进屋顶。其余的日子，哪怕是最冷的夜晚，他也拿一件阿斯特拉罕羔皮旧大衣代替炉火——那大衣磨得光秃斑驳，他却穿得有滋有味。
+画家利拉的画室坐落在圣奥诺雷区（Faubourg Saint Honoré）一处僻静地段的罗德里格斯广场（Rodrigues Square）上，是一片宽敞空荡的屋子：灰墙裸露，木工粗陋，不见家具。利拉亲昵地管它叫“我的库房”。它也确实像座库房，北风在里面呼呼地灌，雨水顺着屋顶的小缝隙渗进屋来。两张长长的白木桌上，堆着颜料盒、剪贴簿、画夹、扇骨、日本画册、石膏模型，还有一大堆零七八碎、毫无用处的玩意儿。角落里一只塞满旧杂志的书柜旁边，摞着硬纸板、画布和撕破的素描，撑布的木框条从里面戳出来。一张破沙发，人一坐上去便咯吱作响，活像走了调的钢琴；两把摇摇欲坠的扶手椅；一面没有框子的穿衣镜——这便是这间被颤巍巍的日光照亮的画室里仅有的豪华陈设。到了冬天，若有模特儿来画室摆姿势，利拉便生起他的小铸铁火炉；那炉子的烟囱弯成几个大拐，用铁丝吊着，锈迹斑斑，蛇一样盘旋着升到屋子中央，最后从一个未免太大的窟窿里钻进屋顶。其余的日子，哪怕是最冷的夜晚，他也拿一件阿斯特拉罕羔皮旧大衣代替炉火——那大衣磨得光秃斑驳，他却穿得有滋有味。
 
 利拉对这间破画室怀着孩子气的自豪；他夸耀它的空空荡荡，正如别的画家夸耀他们那些来历必定不凡的织锦与挂毯。不，他还嫌它不够寒碜，恨不得连地板也换成光秃秃的泥地。“我就是在这画室里认出谁是我最好的朋友的，”他常说，“他们总会再来，旁人就不露面了。这多省事。”来过第二回的人，果然寥寥无几。
 
@@ -1628,7 +1628,7 @@ That evening I did not go out and remained at home to muse in solitude. Stretche
 “Hey there, uncle Ribot, you have not seen the mailman, by any chance?”
 
 ===Chinese===
-那天晚上我没有出门，独自待在家里冥想。我仰躺在沙发上，双眼半阖，身子被炉火的暖意烘得慵懒，似睡非睡，喜欢这样回到自己的过去，唤醒死灭了的事物，追回那些逃避我的记忆。战争过去五年了——在那场战争里，我加入了“杀人”这门煎熬人的行当，开始了人生学徒。已经五年了！……却恍如昨日……硝烟，覆着积雪的田野，浸着血与废墟；在那片田野上，我们像幽灵似的，可怜巴巴地游荡，累得要死。……才五年！……待我回到修院老宅（the Priory），屋子空空的，父亲死了！……我的信到他手里的寥寥无几，隔上好久才一封，而且总是又短又干，匆匆写在我的背包背面。只有一回，熬过一夜可怕的煎熬之后，我动了柔情，笔下深情款款；只有那一回，我向他倾吐了衷肠；而那封本该带给他甜意、希望和安慰的信，他竟没有收到！……玛丽（Marie）告诉我，每天早晨，邮差到达之前一个钟头，他总要走到园门口，望着大路的拐弯处，被对噩耗的恐惧攫住。老伐木人路过，上树林里去；父亲总要叫住他们问：
+那天晚上我没有出门，独自待在家里冥想。我仰躺在沙发上，双眼半阖，身子被炉火的暖意烘得慵懒，似睡非睡，喜欢这样回到自己的过去，唤醒死灭了的事物，追回那些逃避我的记忆。战争过去五年了——在那场战争里，我加入了“杀人”这门煎熬人的行当，开始了人生学徒。已经五年了！……却恍如昨日……硝烟，覆着积雪的田野，浸着血与废墟；在那片田野上，我们像幽灵似的，可怜巴巴地游荡，累得要死。……才五年！……待我回到修道院老宅，屋子空空的，父亲死了！……我的信到他手里的寥寥无几，隔上好久才一封，而且总是又短又干，匆匆写在我的背包背面。只有一回，熬过一夜可怕的煎熬之后，我动了柔情，笔下深情款款；只有那一回，我向他倾吐了衷肠；而那封本该带给他甜意、希望和安慰的信，他竟没有收到！……玛丽（Marie）告诉我，每天早晨，邮差到达之前一个钟头，他总要走到园门口，望着大路的拐弯处，被对噩耗的恐惧攫住。老伐木人路过，上树林里去；父亲总要叫住他们问：
 
 “喂，里博（Ribot）大叔，没碰见邮差吧？”
 
@@ -1720,13 +1720,13 @@ What was there to do at Saint-Michel? There was no one to whom I could communica
 
 “上校，上校！”父亲摇着头说。……“我不求那么多。……只求他回来！……”
 
-有一天——谁也说不清那是怎么闹的——圣米歇尔（Saint-Michel）满街都是普鲁士兵。修院老宅也被占了。我们的老屋里架起了一柄柄长长的马刀。从这时起，父亲病得更重了，发起烧来，卧床不起；谵妄之中，他没完没了地念叨：“套车，费利克斯，套车，我要去阿朗松（Alençon）打听让的消息！”他想象自己已经上了路。“驾，驾，比谢特（Bichette），驾，走！……今晚就能打听到让的消息了。……驾，驾，走哇！……”我可怜的父亲，就在布朗什蒂埃尔神父的怀抱里咽了气，费利克斯（Felix）和玛丽围在旁边，哭作一团！……在修院老宅住了六个月之后，我比先前更加愁闷，腻烦得要死……老玛丽惯会按她自己那一套当家，叫我无法忍受；她尽管一片忠心，那些怪脾气却激得我冒火，家里总有吵不完的嘴，而我从来占不到最后一句话的上风。我唯一的伴儿，就是那位好心的本堂神父——天下的行当里，再没有比当公证人更叫他动心的了。他从早到晚给我开导：
+有一天——谁也说不清那是怎么闹的——圣米歇尔（Saint-Michel）满街都是普鲁士兵。修道院老宅也被占了。我们的老屋里架起了一柄柄长长的马刀。从这时起，父亲病得更重了，发起烧来，卧床不起；谵妄之中，他没完没了地念叨：“套车，费利克斯，套车，我要去阿朗松（Alençon）打听让的消息！”他想象自己已经上了路。“驾，驾，比谢特（Bichette），驾，走！……今晚就能打听到让的消息了。……驾，驾，走哇！……”我可怜的父亲，就在布朗什蒂埃尔神父的怀抱里咽了气，费利克斯（Felix）和玛丽围在旁边，哭作一团！……在修道院老宅住了六个月之后，我比先前更加愁闷，腻烦得要死……老玛丽惯会按她自己那一套当家，叫我无法忍受；她尽管一片忠心，那些怪脾气却激得我冒火，家里总有吵不完的嘴，而我从来占不到最后一句话的上风。我唯一的伴儿，就是那位好心的本堂神父——天下的行当里，再没有比当公证人更叫他动心的了。他从早到晚给我开导：
 
 “您祖父是公证人，您父亲也是，还有您几位叔叔、堂表兄弟，可以说您全家都是。……您总不能丢了自己的本分哪，亲爱的孩子。您将来要做圣米歇尔的镇长，过几年，说不定还能接您可怜父亲的班进省议会呢。……哎呀，这可了不得！再说——信我的话——往后的世道，对敬爱天主的老实人可要难熬喽。……您瞧那个无赖勒贝克（Lebecq），当上了镇议员。他满脑子想的就是怎么抢人、害人，那家伙就是个土匪。……咱们国家头上，得有个心术端正的人来维护宗教、捍卫正义的原则。……巴黎，巴黎！……哼！那些糊涂脑袋，那些毛头小子！……倒要请您说说，您在巴黎干成了什么名堂？……那地方的空气都是有毒的！瞧瞧大个子芒热（big Mange），好人家出身，可这不挡着他从巴黎回来时戴了顶红帽子。这算哪一档子事？”
 
 他就这样顺着这个调子一说几个钟头，捏一撮鼻烟吸一吸，眼前浮现着大个子芒热那顶红帽子——在他看来，那比魔鬼的犄角还要可憎。
 
-在圣米歇尔又能做什么呢？没有一个人可以让我倾吐心思、倾吐梦想；生活的热忱没有出口，无处安放那股智力的精力、那股对知识、对创造性工作的热情——战争锻炼了我的筋骨、强健了我的体魄，把这热情唤醒在我身上，而狼吞虎咽的博览群书，又使它在我心里一天比一天更加亢奋。我明白，唯独巴黎——那个从前叫我如此害怕的巴黎——唯独它能滋养我心中那些尚且模糊、却催我上路的抱负。于是家产一经料理停当，藏书一经变卖，我突然动身走了，把修院老宅托给费利克斯和玛丽照管。……我又回到巴黎了！……
+在圣米歇尔又能做什么呢？没有一个人可以让我倾吐心思、倾吐梦想；生活的热忱没有出口，无处安放那股智力的精力、那股对知识、对创造性工作的热情——战争锻炼了我的筋骨、强健了我的体魄，把这热情唤醒在我身上，而狼吞虎咽的博览群书，又使它在我心里一天比一天更加亢奋。我明白，唯独巴黎——那个从前叫我如此害怕的巴黎——唯独它能滋养我心中那些尚且模糊、却催我上路的抱负。于是家产一经料理停当，藏书一经变卖，我突然动身走了，把修道院老宅托给费利克斯和玛丽照管。……我又回到巴黎了！……
 
 ===Original===
 What have I accomplished during these five years, to use the words of the curé?﻿ ﻿… Carried away by vague ardors, by confused enthusiasm which blended together some sort of a chimeric ideal with a kind of impracticable apostleship, how far did I get?﻿ ﻿… I am no longer the timid child whom the footmen, in the vestibule flooded with light, used to put to flight. If I have not acquired much self-assurance, I at least know how to behave in society without appearing too ridiculous. I pass pretty much unnoticed, a condition which is the best that could be wished for a man of my calibre who possesses none of the graces and qualities which are necessary to shine there.
@@ -1872,9 +1872,9 @@ There were few people in the Bois. On the grand lake drive, carriages were passi
 ===Chinese===
 可这个女人不是朱丽叶特。我觉得有点败兴，便暗暗报复，把她想得丑极了。已经两点了！……要不要去看看利拉？去做什么？好让他谈谈朱丽叶特，逼他承认他对我说了谎，好让他给我讲讲她品性里那些崇高而揪心的特点，讲讲她舍己为人的动人故事——这倒馋人。可我把事情掂量了一番：知道利拉会动怒，会嘲笑我、嘲笑她，而我受不了他的讥诮；我已经听见那些险恶的字句、可憎的话，从他扭歪的嘴角咝咝地吐出来。
 
-到了香榭丽舍大街，我叫了一辆出租马车，往布洛涅林园去。何必遮遮掩掩？我正是希望在那儿遇见朱丽叶特。是的，我确实盼着，可同时又怕着。一点也见不着她，我想，准会叫我失望。可另一方面，倘若她同别的太太们一样，惯于在这个风月市场上按时招摇过市，我又会觉得受了伤害。到头来，我竟不知道，是见到她的盼望更搅动我，还是撞见她的恐惧更搅动我。
+到了香榭丽舍大街，我叫了一辆出租马车，往布洛涅森林去。何必遮遮掩掩？我正是希望在那儿遇见朱丽叶特。是的，我确实盼着，可同时又怕着。一点也见不着她，我想，准会叫我失望。可另一方面，倘若她同别的太太们一样，惯于在这个风月市场上按时招摇过市，我又会觉得受了伤害。到头来，我竟不知道，是见到她的盼望更搅动我，还是撞见她的恐惧更搅动我。
 
-布洛涅林园里人不多。环湖的大道上，马车彼此隔得相当远，缓缓驶过，车夫高踞在车座上。有时一辆布鲁厄姆马车（brougham）驶出稀稀拉拉的车队，一转弯，随着马蹄的小跑声不见了，天知道把一个女人的侧影、几张苍白无血色的脸，或一截皱裾裙的残影载到哪里去了——那裙影只在车门窗口一闪。……我的心和太阳穴里的血跳得更快了；焦灼使我的指尖抽动；我的脖子总朝同一个方向扭，想看透马车的暗影，扭得生疼；我焦躁地嚼着一支雪茄的烟头，总下不了决心点上，生怕点烟的当儿，错过她的马车。有一回，我以为在对面驶来的一辆布鲁厄姆马车里看见了她。
+布洛涅森林里人不多。环湖的大道上，马车彼此隔得相当远，缓缓驶过，车夫高踞在车座上。有时一辆布鲁厄姆马车（brougham）驶出稀稀拉拉的车队，一转弯，随着马蹄的小跑声不见了，天知道把一个女人的侧影、几张苍白无血色的脸，或一截皱裾裙的残影载到哪里去了——那裙影只在车门窗口一闪。……我的心和太阳穴里的血跳得更快了；焦灼使我的指尖抽动；我的脖子总朝同一个方向扭，想看透马车的暗影，扭得生疼；我焦躁地嚼着一支雪茄的烟头，总下不了决心点上，生怕点烟的当儿，错过她的马车。有一回，我以为在对面驶来的一辆布鲁厄姆马车里看见了她。
 
 ===Original===
 “Turn, turn,” I shouted to the driver, “and follow that brougham.”
@@ -1940,7 +1940,7 @@ As was proper, I arrived during the intermission, when the crowd, very elegant i
 ===Chinese===
 可是，吃完晚饭，我沿着林荫大道溜达了一阵，享受着身体的舒泰——它给我的步伐添了一种特别的轻快与弹性——随后，在杂剧院（Variété）的一把椅子上落座时，我离这些阴郁的情绪又是多么遥远！那里正上演一出走红的音乐喜剧！户外的凉风把我那张脸拂拭得爽快清新，我的心全然皈依了一种普遍的宽容，我当真过得快活。快活什么呢？我不知道，也懒得知道，实在没有心思作心理上的自我剖析。
 
-依着得体的规矩，我在幕间休息时到场，衣着入时的人群正挤满休息厅。把大衣寄存之后，我穿过楼下的包厢带，怀着先前在布洛涅林园里已尝到过的那种甜滋滋的焦灼、那种美妙的忐忑；到了第一层楼座，我又把一个个包厢照样细细巡视了一遍。“她怎么不在这儿？”我自问。每逢认不清一张女人的脸——或因那张脸微微低垂，或因隐在暗处，或因被一柄扇子挡住——我便对自己说：“那是朱丽叶特！”而每一回都不是朱丽叶特。戏把我逗乐了；那些构成全剧精髓的平淡笑话，我笑得由衷；这整套乖张的浅薄、这全套的俗气粗鄙，我居然受用，还当真从中品出一种不无文学价值的讥讽意味。演到爱情的场面，我动了感情。最后一次幕间休息时，我遇上一位几乎不认识的年轻人。正愁满肚子的陈词滥调没处倾倒，我便缠住了他。
+依着得体的规矩，我在幕间休息时到场，衣着入时的人群正挤满休息厅。把大衣寄存之后，我穿过楼下的包厢带，怀着先前在布洛涅森林里已尝到过的那种甜滋滋的焦灼、那种美妙的忐忑；到了第一层楼座，我又把一个个包厢照样细细巡视了一遍。“她怎么不在这儿？”我自问。每逢认不清一张女人的脸——或因那张脸微微低垂，或因隐在暗处，或因被一柄扇子挡住——我便对自己说：“那是朱丽叶特！”而每一回都不是朱丽叶特。戏把我逗乐了；那些构成全剧精髓的平淡笑话，我笑得由衷；这整套乖张的浅薄、这全套的俗气粗鄙，我居然受用，还当真从中品出一种不无文学价值的讥讽意味。演到爱情的场面，我动了感情。最后一次幕间休息时，我遇上一位几乎不认识的年轻人。正愁满肚子的陈词滥调没处倾倒，我便缠住了他。
 
 ===Original===
 “An amazing thing, isn’t it?” he said to me. “It is stunning, eh?”
@@ -1994,7 +1994,7 @@ An uncontrollable feeling of disgust rose within me; I was ashamed of being here
 
 一阵按捺不住的厌恶从我心底涌起；我为自己坐在这里而羞愧，并且拿这些女人吵嚷可笑的举止，同温柔的朱丽叶特在利拉画室里那副矜持的风度相比。这些沙哑刺耳的嗓门，反倒衬出她嗓音的清新；那嗓音还在我耳边说着：“很高兴，先生！不过我早就知道您了。”我站起身来。
 
-“这个利拉，到底是个恶棍，”上床睡觉时我嚷道；一想到他那样作践一位年轻女人——我在街上、布洛涅林园、餐馆、剧院、夜咖啡馆，哪儿都没有遇见过她——我就火冒三丈。
+“这个利拉，到底是个恶棍，”上床睡觉时我嚷道；一想到他那样作践一位年轻女人——我在街上、布洛涅森林、餐馆、剧院、夜咖啡馆，哪儿都没有遇见过她——我就火冒三丈。
 
 ## IV / 四
 
@@ -2026,7 +2026,7 @@ And she disappeared, leaving me alone in the room.
 So I was at her house! For eight days the thought of this visit had tortured me. I had no special business, I simply wanted to see Juliette; some kind of keen curiosity, which I did not stop to analyze, drew me to her. Several times I had gone to the Rue Saint Petersbourg with the firm intention of calling on her, but at the last moment my nerve failed me, and I left without mustering sufficient courage to cross her threshold. And now I was the most embarrassed being in the world, and I regretted my foolish step, for obviously it was a foolish step. How would she receive me? What should I say? What caused me the greatest uneasiness was that after I had made a thorough search in my brain I found not a single phrase, not a single word with which to begin our conversation when Juliette entered. What if words should fail me and I should be left standing here with gaping mouth! How ridiculous that would be!
 
 ===Chinese===
-我居然到了她家里！八天来，登门拜访这个念头一直折磨着我。我并没有什么正经事，只是想见见朱丽叶特；某种我未及细想的强烈好奇心，把我引到了她跟前。有好几回，我已经走到圣彼得堡路（Rue Saint Petersbourg），抱定主意要去登门，可到了最后关头又怯了阵，没敢跨进她的门槛便掉头走了。而此刻，我成了天底下最窘迫的人，直后悔自己走出这愚蠢的一步，因为这明摆着是愚蠢的一步。她会怎样接待我呢？我又该说些什么呢？最叫我惶惶不安的是，我在脑子里翻箱倒柜搜了一遍，竟找不出一句话、一个词，好在朱丽叶特进来时拿来开场。倘若到时候我张口结舌、干瞪眼站在这里，那可怎么好！那有多可笑啊！
+我居然到了她家里！八天来，登门拜访这个念头一直折磨着我。我并没有什么正经事，只是想见见朱丽叶特；某种我未及细想的强烈好奇心，把我引到了她跟前。有好几回，我已经走到圣彼得堡街（Rue Saint Petersbourg），抱定主意要去登门，可到了最后关头又怯了阵，没敢跨进她的门槛便掉头走了。而此刻，我成了天底下最窘迫的人，直后悔自己走出这愚蠢的一步，因为这明摆着是愚蠢的一步。她会怎样接待我呢？我又该说些什么呢？最叫我惶惶不安的是，我在脑子里翻箱倒柜搜了一遍，竟找不出一句话、一个词，好在朱丽叶特进来时拿来开场。倘若到时候我张口结舌、干瞪眼站在这里，那可怎么好！那有多可笑啊！
 
 ===Original===
 I examined the room into which Juliette was presently to come. It was a dressing room which also served as a parlor. It made a rather unfavorable impression on me. The toilet table, ostentatiously displayed with its two wash basins of cracked, pink cut glass, shocked me. The walls and ceiling, hung with loud red satin, the furniture, bordered with elaborate plush hangings, the knickknacks, costly and ugly, placed here and there on the furniture, the queer tables serving no apparent purpose, consols weighed down with heavy ornaments﻿—all this bespoke a vulgar taste. I noticed in the center of the mantelpiece, between two massive vases of onyx, a terra cotta statuette of Cupid, smiling with a sort of grimace and offering a flower held at the tips of his outspread fingers. Every detail revealed, on the one hand, a love of expensive and unrefined luxury, and on the other a regrettable predilection for romance and puerile affection. It was at once distressing and sentimental. Nevertheless, and that was a relief to me, I saw here no evidence of that incongruity, that transitory air, that severity of aspect so characteristic of ladies’ boarding houses, those apartments where one is made aware of a haggard existence, where by the number of knickknacks one can count the number of lovers who have passed there, lovers for an hour, a night, a year; where every chair tells of the lack of decency, the unfaithfulness; where on the glass one can see the tragedy of fortune’s fickleness; on the marble, traces of a tear still warm; on the candlestick, blood drops still moist. The door opened and Juliette appeared wearing a white, long flowing dress. I trembled, color came to my face; but she recognized me and, smiling that smile of hers which at last I found again, she stretched out her hand.
@@ -2184,7 +2184,7 @@ During this long conversation with Spy, I had a chance to observe Juliette at le
 It was hard for me to form a definite opinion of her. There was in this woman a mixture of innocence and voluptuousness, of shrewdness and stupidity, of kindness and malevolence, which was disconcerting. And a curious thing! At one moment I saw the horrible image of the singer at the Bouffes taking shape near her. And this image formed Juliette’s shadow, so to speak. Far from vanishing, this image, as I looked at it, was assuming in some way a fixed corporeal form. It grimaced, wriggled, leaped with lurid contortions, its foul, obscene lips distended toward Juliette, who seemed to draw the image toward herself and whose hand sank in its hair and passed tremblingly along its body, happy to sully herself with its impure contact. And the sordid juggler was removing Juliette’s clothes and showing her to me in a swoon, in the wretched splendor of sin! I had to shut my eyes and make a painful effort to dispel this abominable image, and Juliette immediately assumed her expression of enigmatic, candid tenderness.
 
 ===Chinese===
-我很难对她形成一个确定的看法。这个女人身上，天真与肉欲、精明与愚蠢、善良与刻毒搀和在一起，叫人无所适从。还有一桩怪事！一时之间，我看见布夫剧院那个歌女的可怕形象，在她身边渐渐成形。可以说，这形象构成了朱丽叶特的影子。它非但不消散，反而在我的注视下，渐渐凝成一副固定的血肉之躯。它挤眉弄眼，扭扭摆摆，带着狰狞的扭曲跳跃着，那张污秽淫邪的嘴向朱丽叶特张开；朱丽叶特呢，仿佛把这形象往自己身上拽，一只手插进它的头发，颤巍巍地顺着它的身子抚过去，甘愿让这不洁的接触玷污自己。那卑污的要把戏人正扒下朱丽叶特的衣裳，把她昏厥的身子亮给我看，亮在罪恶的凄惨光华里！我不得不闭上眼睛，费一番痛苦的努力，驱散这可惜的形象；朱丽叶特随即又恢复了那副谜一样的、坦白的温柔神情。
+我很难对她形成一个确定的看法。这个女人身上，天真与肉欲、精明与愚蠢、善良与刻毒搀和在一起，叫人无所适从。还有一桩怪事！一时之间，我看见布夫剧院那个歌伶的可怕形象，在她身边渐渐成形。可以说，这形象构成了朱丽叶特的影子。它非但不消散，反而在我的注视下，渐渐凝成一副固定的血肉之躯。它挤眉弄眼，扭扭摆摆，带着狰狞的扭曲跳跃着，那张污秽淫邪的嘴向朱丽叶特张开；朱丽叶特呢，仿佛把这形象往自己身上拽，一只手插进它的头发，颤巍巍地顺着它的身子抚过去，甘愿让这不洁的接触玷污自己。那卑污的耍把戏人正扒下朱丽叶特的衣裳，把她昏厥的身子亮给我看，亮在罪恶的凄惨光华里！我不得不闭上眼睛，费一番痛苦的努力，驱散这可憎的形象；朱丽叶特随即又恢复了那副谜一样的、坦白的温柔神情。
 
 ===Original===
 “And above all, come to see me, often, very often,” she said, seeing me to the door, while Spy, who had followed her into the antechamber, barked and danced on his thin, spider legs.
@@ -2192,9 +2192,9 @@ It was hard for me to form a definite opinion of her. There was in this woman a 
 Outside, I felt the return of a sudden and passionate affection for Lirat and, reproaching myself for being sulky with him, I resolved to ask him to dine with me that very evening. On my way from the Rue Saint Petersbourg to the Boulevard de Courcelles where Lirat lived, I made some bitter reflections. The visit had disillusioned me, I was no longer under the spell of a dream and I quickly returned to desolate reality, to the denial of love. What I had imagined about Juliette was quite vague.
 
 ===Chinese===
-“千万要来看我，常来，要常常来！”她送我到门口时说；斯派也跟进前厅来了，正踩着蜘蛛似的细胞，又叫又蹦。
+“千万要来看我，常来，要常常来！”她送我到门口时说；斯派也跟进前厅来了，正踩着蜘蛛似的细腿，又叫又蹦。
 
-走出门外，我对利拉陡然又生出一股热烈的友爱，怪自己先前跟他闹别扭，便决意当晚就邀他共进晚餐。从圣彼得堡路走到利拉住的库尔塞勒林荫大道（Boulevard de Courcelles），一路我不无苦涩地想着心事。这次拜访让我幻灭了；我不再受梦境的蛊惑，很快回到凄凉的现实里，回到对爱情的否定里。我原先对朱丽叶特的种种想象，实在含混得很。
+走出门外，我对利拉陡然又生出一股热烈的友爱，怪自己先前跟他闹别扭，便决意当晚就邀他共进晚餐。从圣彼得堡街走到利拉住的库尔塞勒林荫大道（Boulevard de Courcelles），一路我不无苦涩地想着心事。这次拜访让我幻灭了；我不再受梦境的蛊惑，很快回到凄凉的现实里，回到对爱情的否定里。我原先对朱丽叶特的种种想象，实在含混得很。
 
 ===Original===
 My spirit, exalted by her beauty, was ascribing to her moral qualities and mental attainments which I could not define and which I assumed were extraordinary, the more so since Lirat, by attributing to her, without reason, a dishonorable existence and shameful proclivities, had made her a veritable martyr in my eyes, and my heart was moved. Pushing this folly still further, I thought that by some sort of irresistible sympathy she would confide her suffering to me, the grave and sorrowful secrets of her soul; I already saw myself consoling her, speaking to her of duty, virtue, resignation. I looked forward to a series of solemn and touching things.
@@ -2322,7 +2322,7 @@ Six days later I went again to Juliette and gradually I formed the habit of call
 Not only did the things which at first had shocked me no longer do so, but, on the contrary, they now moved me, and each time Juliette talked to Spy or attended to him with exaggerated care, it was a positive pleasure to me, appearing as an added proof of the simplicity and affectionate qualities of her heart. In the end I, too, began to speak this dog language. One evening, when Spy was sick, I grew uneasy and, removing the covers and quilts which covered him, I gently murmured: “Baby Spy has a hurt; where does it hurt our little baby?” Only the image of the singer, rising near Juliette, somewhat disturbed the tranquility of our meetings, but I only had to close my eyes for a moment or turn away my head, and the image would instantly disappear. I persuaded Juliette to tell me her life. Until now she had always refused.
 
 ===Chinese===
-起初叫我刺眼的那些东西，如今非但不再刺眼，反倒打动起我来；每逢朱丽叶特跟斯派说话，或是煞有介事地悉心照料它，我竟觉得是一桩实打实的乐事，仿佛又添了一道凭证，证明她心地单纯、性情温厚。到后来，连我也讲起这套狗语来了。一天晚上，斯派病了，我心里不安，揭开盖着它的被子夹被，柔声细语地问：“斯派宝宝疼了；咱们的小宝宝哪儿疼呀？”只有那个歌女的形象，一在朱丽叶特身边升起，便要搅扰一点我们聚会的安宁；不过我只消闭一会儿眼，或是把头掉开，那形象便霎时消散。我劝朱丽叶特把她的身世讲给我听。直到这时，她始终不肯。
+起初叫我刺眼的那些东西，如今非但不再刺眼，反倒打动起我来；每逢朱丽叶特跟斯派说话，或是煞有介事地悉心照料它，我竟觉得是一桩实打实的乐事，仿佛又添了一道凭证，证明她心地单纯、性情温厚。到后来，连我也讲起这套狗语来了。一天晚上，斯派病了，我心里不安，揭开盖着它的被子夹被，柔声细语地问：“斯派宝宝疼了；咱们的小宝宝哪儿疼呀？”只有那个歌伶的形象，一在朱丽叶特身边升起，便要搅扰一点我们聚会的安宁；不过我只消闭一会儿眼，或是把头掉开，那形象便霎时消散。我劝朱丽叶特把她的身世讲给我听。直到这时，她始终不肯。
 
 ===Original===
 “No! no!” she would say.
@@ -2410,7 +2410,7 @@ Gabrielle Bernier irritated me very much.
 Malterre’s friends, on the other hand, spoke of races and high life; they always had club and women stories to tell and never tired of discussing theatrical matters. It seemed to me that Juliette took an exaggerated pleasure in these conversations, but I excused her, ascribing it to excessive politeness. Jesselin, a very rich young man, considered a serious fellow, was the leader of the circle and all bowed before his evident superiority. “What will Jesselin say? We must ask Jesselin. Jesselin did not advise that.” He was very much sought after. He had traveled widely and knew better than anyone else the best hotels. Having been in Afghanistan, he remembered one particular thing of the entire trip through Central Asia, namely that the Emir of Caboul, with whom he had had the honor of playing chess one day, played as fast as the French. “Why that Emir certainly amazed me.” Quite often he would also offer this information: “You know how much I enjoy travel. Well, I can say this much. In sleeping cars, in cabins, in a Russian telega, no matter how or where I was, at half past seven every evening I was in my dress suit!”
 
 ===Chinese===
-至于马尔特尔那帮助朋友，开口赛马，开口上流社会的寻欢作乐；他们总有用不完的俱乐部故事和女人故事，谈起戏剧上的事情更是百说不厌。我看朱丽叶特从这些谈话里得到的乐趣未免过分了些，可我原谅她，把这归之于过分的客气。热瑟兰（Jesselin），一个极有钱的年轻人，被众人看作稳重角色，是这圈子的头领，人人都拜倒在他那明摆着的优越之下。“热瑟兰会怎么说？得问问热瑟兰。热瑟兰可不这么主张。”他到处受人追捧。他游历甚广，比谁都熟悉各地最好的旅馆。他到过阿富汗；贯穿中亚的整趟旅程，他记得住的只有一件事：喀布尔的埃米尔——他有幸同那位埃米尔下过一回棋——下起棋来跟法国人一样快。“那个埃米尔真叫我叹服。”他还时常奉上这样一条见闻：“你们知道我多么喜欢旅行。这么说吧：卧铺车厢里也罢，客舱里也罢，俄国的四轮驿车里也罢，不管怎么走、走到哪儿，每天晚上七点半，我准已穿上我的燕尾服！”
+至于马尔特尔那帮朋友，开口赛马，开口上流社会的寻欢作乐；他们总有用不完的俱乐部故事和女人故事，谈起戏剧上的事情更是百说不厌。我看朱丽叶特从这些谈话里得到的乐趣未免过分了些，可我原谅她，把这归之于过分的客气。热瑟兰（Jesselin），一个极有钱的年轻人，被众人看作稳重角色，是这圈子的头领，人人都拜倒在他那明摆着的优越之下。“热瑟兰会怎么说？得问问热瑟兰。热瑟兰可不这么主张。”他到处受人追捧。他游历甚广，比谁都熟悉各地最好的旅馆。他到过阿富汗；贯穿中亚的整趟旅程，他记得住的只有一件事：喀布尔的埃米尔——他有幸同那位埃米尔下过一回棋——下起棋来跟法国人一样快。“那个埃米尔真叫我叹服。”他还时常奉上这样一条见闻：“你们知道我多么喜欢旅行。这么说吧：卧铺车厢里也罢，客舱里也罢，俄国的四轮驿车里也罢，不管怎么走、走到哪儿，每天晚上七点半，我准已穿上我的燕尾服！”
 
 ===Original===
 Malterre did not like me, friendly though he was. Having a quiet, timid nature, he dared not show his aversion for me, for fear of displeasing Juliette, but I could see it flaring up in his smiling look which was like that of a good-natured but frightened dog, and in his handshake I felt it clamoring for an outlet.
@@ -2774,7 +2774,7 @@ I had to make up my mind to see him. From the Rue de Balzac to Rodrigue Place is
 
 “不，不！”朱丽叶特执意道。……“今天就去！你了解他，知道他那个人多刻薄。天知道他说过咱们多少难听话了！”
 
-我只得横下心去见他。从巴尔扎克街到罗德里格斯广场不过几步路。为了把这难堪的一晤尽量往后拖，我绕了个大弯，一直步行到圣奥诺雷郊区的商铺区。我一路想：“干脆别去见利拉了。回来就对她说，我们闹翻了，再编出一套话，叫这趟拜访从此一劳永逸地免了。”想到这样孩子气的念头，我自己都臊得慌。……接着我又指望利拉不在家！那我就欢天喜地，把名片卷成一个小筒，从钥匙孔里塞进去！靠这个念头壮着胆，我终于拐向罗德里格斯广场，在那扇画室门前站住——那扇门仿佛叫我胆战。我还是敲了门，随即里面一个声音，利拉的声音，喊道：
+我只得横下心去见他。从巴尔扎克街到罗德里格斯广场不过几步路。为了把这难堪的一晤尽量往后拖，我绕了个大弯，一直步行到圣奥诺雷区的商铺区。我一路想：“干脆别去见利拉了。回来就对她说，我们闹翻了，再编出一套话，叫这趟拜访从此一劳永逸地免了。”想到这样孩子气的念头，我自己都臊得慌。……接着我又指望利拉不在家！那我就欢天喜地，把名片卷成一个小筒，从钥匙孔里塞进去！靠这个念头壮着胆，我终于拐向罗德里格斯广场，在那扇画室门前站住——那扇门仿佛叫我胆战。我还是敲了门，随即里面一个声音，利拉的声音，喊道：
 
 ===Original===
 “Come in!”
@@ -2796,7 +2796,7 @@ I turned the door knob.
 
 我转动了门把。
 
-“啊！是你呀，曼蒂耶，”利拉嚷道。“快进来。”
+“啊！是你呀，曼蒂埃，”利拉嚷道。“快进来。”
 
 ===Original===
 Lirat was seated at his table, writing a letter.
@@ -2818,7 +2818,7 @@ He resumed writing. It was a relief not to feel upon myself the chill of his loo
 
 “好久没见着你了，我的好利拉。”
 
-“可不是嘛，亲爱的曼蒂耶！”
+“可不是嘛，亲爱的曼蒂埃！”
 
 ===Original===
 “I have moved.”
@@ -2872,7 +2872,7 @@ I became excited.
 ===Chinese===
 “听我说，”我抽抽噎噎地喊道，“利拉，看在上帝分上，听我说。……我待你不地道。……我知道……我求你饶我。……我本该把一切都告诉你。……可我没有这份勇气。……你叫我怕。……再说……你记得朱丽叶特么，就是你在这儿同我说起过的那一个……你记得……正是她，不叫我说出口。……你明白么？”
 
-“亲爱的曼蒂耶，”利拉打断我，“我本就不要你告诉我什么。我既不是你的父亲，也不是你的听告解神父。你爱做什么做什么，同我毫不相干。”
+“亲爱的曼蒂埃，”利拉打断我，“我本就不要你告诉我什么。我既不是你的父亲，也不是你的听告解神父。你爱做什么做什么，同我毫不相干。”
 
 我激动起来。
 
@@ -2924,7 +2924,7 @@ Managing the house might have filled the void of her idle days, but I soon reali
 ===Chinese===
 朱丽叶特不久便对这套漂亮公寓厌倦起来——她原本指望在这里得到那么多安宁和幸福。衣橱收拾停当，小摆设一一归置就绪，接下来该做些什么，她不知道了，而且为这一发现暗暗诧异。挂毯再也引不起她的赞叹，读书也宽解不了她的心绪。她从一间屋子踱到另一间屋子，不知道做什么好，不知道拿什么来占住心思，打着哈欠，伸着懒腰。她把自己关在房间里，一待就是几个钟头：穿衣裳，对着穿衣镜一件件试新装，拧浴缸的放水龙头——这营生能逗她乐上一阵；再不然就给斯派（Spy）梳毛，用旧帽子的缎带给它打讲究的蝴蝶结。
 
-操持家务本可以填补她闲散日子的空虚，可是我不久便怅然发觉，朱丽叶特根本不是她自己夸口的那种当家人。她马虎，没有品位，心里只惦记自己的贴身内衣和她那条狗；其余一切在她眼里都无足轻重，事情任其自流，或者说，全凭仆人们的心意去办。我们重新雇的一班仆人是：一个厨娘，邋里邋遢的老太婆，贪财又乖戾，烹调的本事超不出木薯布丁、白汁小牛肉末和生菜沙拉；一个贴身女仆塞莱斯特（Célestine），无礼而又品行不端，只敬重挥金如土的人；还有一个女管家索夏尔大妈（Mother Sochard），祷告不停，又常常喝得烂醉——照她的说法，是为了忘掉她的苦处：打她抢她钱的丈夫，还有那个一无是处的女儿。
+操持家务本可以填补她闲散日子的空虚，可是我不久便怅然发觉，朱丽叶特根本不是她自己夸口的那种当家人。她马虎，没有品位，心里只惦记自己的贴身内衣和她那条狗；其余一切在她眼里都无足轻重，事情任其自流，或者说，全凭仆人们的心意去办。我们重新雇的一班仆人是：一个厨娘，邋里邋遢的老太婆，贪财又乖戾，烹调的本事超不出木薯布丁、白汁小牛肉末和生菜沙拉；一个贴身女仆塞莱斯特（Célestine），无礼而又品行不端，只敬重挥金如土的人；还有一个女管家苏夏尔大妈（Mother Sochard），祷告不停，又常常喝得烂醉——照她的说法，是为了忘掉她的苦处：打她抢她钱的丈夫，还有那个一无是处的女儿。
 
 ===Original===
 The waste was enormous, our table very bad and the rest correspondingly so. Whenever we happened to have visitors, Juliette would order from Bignon the rarest and most elaborate dishes. I viewed with displeasure the uncommon intimacy, a sort of bond of friendship, which had sprung up between Juliette and Celestine. When dressing her mistress, the maid told her stories which the former enjoyed immensely; she disclosed improper secrets of the homes where she had served and advised Juliette in all matters. “At Mme. K’s they do it this way﻿—at Mme. V’s they do it that way.” That they were “swell places” goes without saying. Juliette often went into the linen room where Celestine was sewing and stayed there for hours, seated on a heap of bedsheets, listening to the inexhaustible gossip of the servant-girl.﻿ ﻿… From time to time an argument would arise over some stolen thing or some neglected duty. Celestine would get excited, hurling the grossest insults, knocking the furniture, screaming in her squeaky voice:
@@ -2984,7 +2984,7 @@ For more than a month packages and strange cases were being delivered to us ever
 ===Chinese===
 一个多月里，每天傍晚都有包裹和稀奇古怪的箱子送到我们家来。……裙子接着裙子，帽子接着斗篷，还有阳伞和绣花衬衫；最贵的内衣堆成小山，塞满了所有的抽屉、衣橱、衣柜。
 
-“您瞧，亲爱的，”朱丽叶特看出我眼里的惊讶，向我解释道，“您瞧，我从前可什么都没有。……这些全是我要的。往后呢，我什么事也不用干，只管会客。……啊，别怕！……我会过日子着呢。瞧，我所有的裙袍都做了高领口，平日上街穿；另配低领袒胸的（décolleté），上歌剧院穿！您算算这能替我省下多少条裙子。……一条……两条……三条……四条……五条……条裙子哪，亲爱的！……您这回明白了吧！”
+“您瞧，亲爱的，”朱丽叶特看出我眼里的惊讶，向我解释道，“您瞧，我从前可什么都没有。……这些全是我要的。往后呢，我什么事也不用干，只管会客。……啊，别怕！……我会过日子着呢。瞧，我所有的裙袍都做了高领口，平日上街穿；另配低领袒胸的（décolleté），上歌剧院穿！您算算这能替我省下多少条裙子。……一条……两条……三条……四条……五条……裙子哪，亲爱的！……您这回明白了吧！”
 
 ===Original===
 For the first appearance at the theatre she put on a gown that was the sensation of the evening. As long as the tormenting affair lasted I was the most miserable man in the world.﻿ ﻿… I felt the covetous glances of the entire audience directed on Juliette, glances that devoured her, that disrobed her, glances that defile the woman one adores. I would have liked to hide Juliette deep in the loge and throw a thick dark woolen cloak on her shoulders, and with heart clawed by hatred I wished the theatre had sunk into the ground through some sudden cataclysm, that by a sudden collapse of its ceiling and chandeliers it had crushed to a powder all these men, each of whom was stealing a little of Juliette’s chastity, a little of her love from me. She, on the other hand, triumphant, seemed to say: “I love you all, gentlemen, for thinking me beautiful. You are nice people.”
@@ -3280,7 +3280,7 @@ And casting her eyes on the blank sheet of paper on which I had not written a li
 “Is that all you wrote?﻿ ﻿… Well!﻿ ﻿… You do not seem to have worked very hard.﻿ ﻿… And here I have been sitting around all this time to inspire you to work!﻿ ﻿… Oh, well, I know you won’t get anywhere.﻿ ﻿… You are too lazy!”
 
 ===Chinese===
-“咱们不出去走走么，亲爱的？到布洛涅林园去散散步，多好。”
+“咱们不出去走走么，亲爱的？到布洛涅森林去散散步，多好。”
 
 说着，她把目光落到我那一个字也没写的白纸上：
 
@@ -3324,7 +3324,7 @@ The women with elbows resting on the table, an ice cream soda in front of them, 
 It was into this atmosphere charged with ennui, restlessness and heavy odors that we used thereafter to come every evening. During the day, visits to the dressmakers, the Bois, the races; in the evening, restaurants, theatres and fashionable gatherings. Wherever this special brand of society people came together, one was certain to see us; we were even made much of because of Juliette’s beauty which began to be the subject of people’s talk, and her dresses which called forth the envy and emulation of other women. We no longer dined at home. Our apartment served us as hardly anything more than a place to dress. When Juliette was dressing she grew harsh, even cruel. The wrinkle on her forehead cut into her skin like a scar. She uttered disjointed words, grew angry, seemed to be incensed to the point of breaking up things.
 
 ===Chinese===
-此后每天晚上，我们来到的就是这样一片空气：充塞着厌倦、躁动和浓重的气味。白天，逛裁缝铺，跑布洛涅林园，看赛马；晚上，下馆子，上剧院，赶时髦聚会。凡是这路特殊的社交人物麇集的地方，保准看得到我们；我们甚至颇受抬举，因为朱丽叶特的美貌渐渐成了众人谈论的话题，她的裙裳惹得别的女人又羡又妒。我们不再在家吃饭。我们的公寓对我们来说，几乎只剩下一个更衣的地方。朱丽叶特梳妆的时候，脾气就变坏，甚至变得冷酷。额上那道皱纹像一道疤，割进她的皮肉。她说着颠三倒四的话，发起火来，仿佛怒不可遏，要把东西统统砸烂才罢休。
+此后每天晚上，我们来到的就是这样一片空气：充塞着厌倦、躁动和浓重的气味。白天，逛裁缝铺，跑布洛涅森林，看赛马；晚上，下馆子，上剧院，赶时髦聚会。凡是这路特殊的社交人物麇集的地方，保准看得到我们；我们甚至颇受抬举，因为朱丽叶特的美貌渐渐成了众人谈论的话题，她的裙裳惹得别的女人又羡又妒。我们不再在家吃饭。我们的公寓对我们来说，几乎只剩下一个更衣的地方。朱丽叶特梳妆的时候，脾气就变坏，甚至变得冷酷。额上那道皱纹像一道疤，割进她的皮肉。她说着颠三倒四的话，发起火来，仿佛怒不可遏，要把东西统统砸烂才罢休。
 
 ===Original===
 All around her the room seemed as if it had been pillaged: trunks were opened, skirts thrown on the carpet, fans taken out of their cases and scattered on the chairs, opera glasses left on the furniture; muslin gowns were lying in heaps in the corners, the floor was strewn with flowers, towels, soiled with rouge, gloves, stockings, veils were hanging on the branches of the candlesticks. And in the midst of this confusion, Celestine, agile, brazen-faced, cynical, was going through all sorts of evolutions, jumping, sliding, kneeling at the feet of her mistress, sticking a pin here, adjusting the pleats there, knotting threads, her soft, flabby hands, made to handle filthy things, gliding all over Juliette’s body with affection. She was happy, she no longer replied to insinuating remarks, to bitter reproaches, and her eyes, persistently ironical, shining with a flame of vulgar depravity were riveted on me.
@@ -3362,7 +3362,7 @@ Jesselin gave us information about the people in the place; he knew all the insi
 “And that other big, stout fellow whose fleshy, wrinkled face is eternally split by an idiotic laugh? He is but a child!﻿ ﻿… Hardly eighteen years old. He has a mistress known to all, with whom he appears in public every Monday at the Bois, and also has a teacher, an Abbot whom he takes to the lake every Tuesday in the same carriage. His mother has thus conceived of the education of her son, wishing him to lead a life of religious saintliness on the one hand and of gallant adventures on the other. Aside from that he gets drunk every evening, and horsewhips his old fool of a mother. A real type!” Jesselin summed up.
 
 ===Chinese===
-“还有那个大块头的胖子，那张肥肉打褶的脸永远咧着一副傻笑？他还不过是个孩子！……勉强十八岁。他有个尽人皆知的情妇，每星期一带着她到布洛涅林园露面；还有一位教师，一位神父，每星期二用同一辆马车拉他去湖边。他母亲给儿子想定的就是这样的教育：一头过圣洁的教徒生活，一头过风流的艳遇生涯。此外，他每天晚上喝得烂醉，拿马鞭抽他那个老傻瓜母亲。一个典型！”热瑟兰总结道。
+“还有那个大块头的胖子，那张肥肉打褶的脸永远咧着一副傻笑？他还不过是个孩子！……勉强十八岁。他有个尽人皆知的情妇，每星期一带着她到布洛涅森林露面；还有一位教师，一位神父，每星期二用同一辆马车拉他去湖边。他母亲给儿子想定的就是这样的教育：一头过圣洁的教徒生活，一头过风流的艳遇生涯。此外，他每天晚上喝得烂醉，拿马鞭抽他那个老傻瓜母亲。一个典型！”热瑟兰总结道。
 
 ===Original===
 “That duke over there, who bears one of the most illustrious names in France! Ah! that swell duke! the king of spongers! He comes in timidly like a frightened dog, looks through his monocle, takes in the smell of supper, sits down and devours some ham and minced liver pie. Perhaps he has not dined yet, this duke; undoubtedly he has just come back from an unsuccessful daily visit to the café Anglais, or the Maison Doré or Bignon’s, in quest of some friend who will treat him to a meal. Being on very good terms with women and horse dealers, he runs errands for the former and rides the horses for the latter. Instructed to say wherever he goes: ‘Oh! What a charming woman!’﻿ ﻿… ‘Oh! what a wonderful horse!’ he receives a few louis for this service with which he pays his valet.
@@ -3398,7 +3398,7 @@ Jesselin gave us information about the people in the place; he knew all the insi
 Juliette was listening, amused by the stories, attracted by this filth and crime, flattered by this ignoble homage which she felt the glances of these fools and criminals were paying her. But she preserved her modest bearing, her maiden charm, all her graces, self-conscious and inviting at one and the same time, for the sake of which, one day at Lirat’s, I earned damnation!
 
 ===Chinese===
-朱丽叶特听着，让这些故事逗得乐不可支，让这片污秽和罪恶性住了，让这份下流的敬意奉承着——她觉出这些蠢货和罪犯的目光正向她行着这样的敬礼。可她仍旧守着她端庄的举止、她少女的风致、她全部的可人之处，又自觉、又撩人；而为了这一切，我当年在利拉的画室里，挣来了自己的万劫不复！
+朱丽叶特听着，让这些故事逗得乐不可支，让这片污秽和罪恶迷住了，让这份下流的敬意奉承着——她觉出这些蠢货和罪犯的目光正向她行着这样的敬礼。可她仍旧守着她端庄的举止、她少女的风致、她全部的可人之处，又自觉、又撩人；而为了这一切，我当年在利拉的画室里，挣来了自己的万劫不复！
 
 ===Original===
 Faces grow more pallid now, features become drawn out. Fatigue swells and colors the eyelids. One after another they leave the cabaret, tired and worried. Do they know what the next day has in store for them, what troubles await them, what disasters lie in ambush for them? Once in a while the report of a pistol shot creates a void in the ranks of this gang! Perhaps tomorrow will be their turn? Tomorrow! Perhaps it will be my turn, too? Ah! Tomorrow! The ever present menace of tomorrow! And we go home again, without saying a word to one another, sad and weary.
@@ -3432,7 +3432,7 @@ The most painful moment to me was in the morning when I woke up. With eyes close
 Gradually all these insane notions took hold of my distracted mind. I was presenting Juliette with palaces and castles; I overwhelmed her with diamonds and pearls; gold streamed and glittered all around her, and I raised her high above the earth, upon dizzy, royal heights. Then the sense of reality would suddenly return. I buried myself deeper in the bed. I sought realms of nonexistence in whose depth I could disappear. I forced myself to sleep. And suddenly, out of breath, with sweat on my forehead and a haggard look in my eyes, I would snuggle up to Juliette, press her in my arms with all my strength, sobbing:
 
 ===Chinese===
-渐渐地，这一切实疯狂的念头把我那失魂落魄的头脑攥在了手心。我把宫殿和城堡献给朱丽叶特；我用钻石和珍珠把她压得喘不过气；黄金在她四周流淌、闪耀，我把她高高举到大地之上，举上令人晕眩的帝王般的高处。随后，现实的感觉忽然回来了。我往被窝深处埋得更深。我寻觅种种“不存在”的疆域，好让自己消失在它们的深处。我强迫自己入睡。而突然，我气喘吁吁，额头冒汗，眼里带着惶惶的神色，蹭到朱丽叶特身边，用尽全身力气把她搂在怀里，呜咽着：
+渐渐地，这一切疯狂的念头把我那失魂落魄的头脑攥在了手心。我把宫殿和城堡献给朱丽叶特；我用钻石和珍珠把她压得喘不过气；黄金在她四周流淌、闪耀，我把她高高举到大地之上，举上令人晕眩的帝王般的高处。随后，现实的感觉忽然回来了。我往被窝深处埋得更深。我寻觅种种“不存在”的疆域，好让自己消失在它们的深处。我强迫自己入睡。而突然，我气喘吁吁，额头冒汗，眼里带着惶惶的神色，蹭到朱丽叶特身边，用尽全身力气把她搂在怀里，呜咽着：
 
 ===Original===
 “You’ll never leave me, will you, my Juliette! Tell me, tell me that you’ll never leave me. Because, you see.﻿ ﻿… I’ll die﻿ ﻿… if you do﻿—I’ll go crazy. I’ll kill myself! Juliette, I swear to you that I’ll kill myself!”
@@ -3546,7 +3546,7 @@ I looked at her, the wrinkle on her forehead terrified me; I saw a hidden glimme
 
 “啊！”朱丽叶特只应了一声。
 
-我望着她；她额上那道皱纹吓着了我；我看见一点藏着的火光在她眼里蹿起来，而一秒钟之间，一个我从未见识过的、异样的感官世界把我攫住了。清清楚楚地，带着全然的了然、冷酷的淡漠、惊人的判断之简洁，我向自己提出了这样一个问题：“朱丽叶特，还是耻辱；朱丽叶特，还是监狱？”我没有犹豫。
+我望着她；她额上那道皱纹吓着了我；我看见一点藏着的火光在她眼里蹿起来，而一秒钟之间，一个我从未见识过的、异样的感官世界把我攫住了。清清楚楚地，带着全然的了然、冷酷的淡漠、惊人的判断之简洁，我向自己提出了这样一个问题：“朱丽叶特和耻辱；朱丽叶特和监狱？”我没有犹豫。
 
 ===Original===
 “Let’s go in,” I said.
@@ -3652,7 +3652,7 @@ The train sped on; it had cleared the plains of Beauce, even more melancholy to 
 
 在这些梦里，我看见橡树的枝条伸出比往日更绿的叶丛，为重又觅到我而欢喜；年轻的小树在我走过时沙沙作响，向我致意；它们仿佛对我说：“瞧我们长得多大了，树干多么光滑、多么结实；我们舒开纤细摇曳的枝条，这里的空气多么好；我们把根须扎进永远涌着生命之汁的沃土里，这土壤多么丰厚。”苔藓和泥炭也唤我：“小家伙，我们给你铺好了一张好床，一张香喷喷的小床，大城市里那些寒酸的金屋里可找不出这样的床。……躺下来吧，热了就在上面打个滚；羊齿草会朝你头顶轻轻摇起它温柔的扇子，山毛榉会敞开枝条，放进一缕阳光，叫你心里欢喜。”唉！自从我爱上朱丽叶特——这些声音便渐渐沉寂了。这些记忆再不像守护天使那般回来哄我入睡，再不在我梦境纷乱的碧空里轻轻扇动它们白白的翅膀了！……我的过去疏远了我，为我羞惭！……
 
-火车飞驰，已经驶过了博斯（Beauce）平原——比起战争的惨淡岁月，眼前的平原看着愈发愁惨。……我认出了那些高低不平的小块田地、丛木编的篱笆、东一株西一株散立的苹果树、狭长的谷地；还有那些杨树，树顶弯成兜帽模样，立在田野里，像一队古怪的蓝衣苦修士；苔痕斑斑的高顶农舍；深深下切、坎坷不平的大路，路旁夹着被环剥过树皮的树，在茁壮的苍翠中间倾斜而下；远处的小树林，衬着落日，一片黢黑。……到达圣米歇尔时，天擦黑了。这样倒更好。……大白天里穿过街道，在看着我长大的善良乡邻的注视下走过，对我未免太痛苦了。……我自觉满身耻辱，他们准会骇然避开我，像躲一条癞皮狗似的。……我加快脚步，竖起大衣领子。……杂货店的女主人亨利埃特（Henriette）太太——从前她总拿糕点塞满我的口袋——正站在店门前同邻居们说话。……我怕她们谈的正是我，便离开人行道，走到了车行道上。……幸亏一辆大车驶过，轰隆声盖过了这些女人的话音：本堂神父住宅……修女院……教堂……修道院老宅！……这个时辰，修道院老宅只是天幕底下一大团黑影。……我的心一下沉了下去。……我只好扶住大门的一根门柱，喘一口气。……几步之外，森林在低语，那喑哑的声音愈来愈壮阔、愈来愈忿怒，像拍岸惊涛的怒吼。……
+火车飞驰，已经驶过了博斯（Beauce）平原——比起战争的惨淡岁月，眼前的平原看着愈发愁惨。……我认出了那些高低不平的小块田地、丛木编的篱笆、东一株西一株散立的苹果树、狭长的谷地；还有那些杨树，树顶弯成兜帽模样，立在田野里，像一队古怪的蓝衣苦修士；苔痕斑斑的高顶农舍；深深下切、坎坷不平的大路，路旁夹着被环剥过树皮的树，在茁壮的苍翠中间倾斜而下；远处的小树林，衬着落日，一片黢黑。……到达圣米歇尔时，天擦黑了。这样倒更好。……大白天里穿过街道，在看着我长大的善良乡邻的注视下走过，对我未免太痛苦了。……我自觉满身耻辱，他们准会骇然避开我，像躲一条癞皮狗似的。……我加快脚步，竖起大衣领子。……杂货店的女主人亨利埃特太太（Madame Henriette）——从前她总拿糕点塞满我的口袋——正站在店门前同邻居们说话。……我怕她们谈的正是我，便离开人行道，走到了车行道上。……幸亏一辆大车驶过，轰隆声盖过了这些女人的话音：本堂神父住宅……修女院……教堂……修道院老宅！……这个时辰，修道院老宅只是天幕底下一大团黑影。……我的心一下沉了下去。……我只好扶住大门的一根门柱，喘一口气。……几步之外，森林在低语，那喑哑的声音愈来愈壮阔、愈来愈忿怒，像拍岸惊涛的怒吼。……
 
 ===Original===
 Marie and Felix were waiting for me.﻿ ﻿… Marie older and more wrinkled, Felix, more stooping and shaking his head more than ever.﻿ ﻿…
@@ -4000,7 +4000,7 @@ But am I really going to kill her?﻿ ﻿… When one is dead, everything is f
 ===Chinese===
 我粗暴地把她拽向马车……我们上了车。……两个人蜷作一团，她紧挨着我坐在那儿，抽抽噎噎。……现在我该怎么办？……我不知道。……真的，我不知道。我什么也不问自己，什么也不想。……仿佛一座石头山压到了我身上。……我觉出压断我脖颈的沉重的岩石，磨烂我皮肉的岩石。……为什么，在我沉入的这漆黑的绝望里，这些高墙偏偏朝天空耸起？为什么这些阴郁的鸟偏在想不到的阳光里盘旋？……为什么这个蜷在我身边的东西在哭？……为什么？……我不知道。……
 
-我要杀了她。……她在卧房里，没点灯，躺在床上。……我在梳妆室里踱来踱去……我来回走动，屏着呼吸，脑袋烧得发烫，攥紧的拳头一心只想惩罚。……我要杀了她！……我不时在门边停下，听一听。……她在哭。……再过一分钟我就进去。……我要进去，把她从床上拖下来，拽着她的头发，打得她不省人事，把她的脖子往壁炉的大理石棱上磕断。……我要让这房间染红她的血。……我要看着她的身子被打成一堆稀烂的肉，同其余的垃圾一起扔出去，明天让收垃圾的拉走。……哭吧，哭吧！……再过一分钟你就要嚎了，我的心肝！……我多蠢啊！……什么都想到了，就是没想到这个！……什么都怕，就是不怕这个！……只对自己说：“她会离开我”，却从来不、从来不说：“她会欺骗我。……”竟没看透这个贼窝的底细，没看透这老头儿、这满眼的腌臜！……真的，我从前想都没想过，我真是个瞎眼的傻瓜。我哀求她别离开我的时候，她心里一定在笑！……离开我。……啊！是啊，离开我！……她当然不愿意离开我。……如今我懂了。……我既没让她心里生出廉耻，也没让她行止懂得体面；在她眼里，我不过是一张标签、一个牌号……一件抬高身价的标记！……是啊，人家见她偎在我怀里，于是给她定的价就更高；比起像个夜行的食尸鬼那样在人行道上转悠、出没于街头淫秽暗影里所能到手的，她能把自己卖出多得多的钱。……她一口吞掉了我的财产。……她的嘴唇头一贴上来，就把我的心智吮成了不毛之地——。如今她拿我的名誉做赌注，这倒顺理成章。……拿我的名誉！……她哪里知道，我早已一钱不剩？……
+我要杀了她。……她在卧房里，没点灯，躺在床上。……我在梳妆室里踱来踱去……我来回走动，屏着呼吸，脑袋烧得发烫，攥紧的拳头一心只想惩罚。……我要杀了她！……我不时在门边停下，听一听。……她在哭。……再过一分钟我就进去。……我要进去，把她从床上拖下来，拽着她的头发，打得她不省人事，把她的脖子往壁炉的大理石棱上磕断。……我要让这房间染红她的血。……我要看着她的身子被打成一堆稀烂的肉，同其余的垃圾一起扔出去，明天让收垃圾的拉走。……哭吧，哭吧！……再过一分钟你就要嚎了，我的心肝！……我多蠢啊！……什么都想到了，就是没想到这个！……什么都怕，就是不怕这个！……只对自己说：“她会离开我”，却从来不、从来不说：“她会欺骗我。……”竟没看透这个贼窝的底细，没看透这老头儿、这满眼的腌臜！……真的，我从前想都没想过，我真是个瞎眼的傻瓜。我哀求她别离开我的时候，她心里一定在笑！……离开我。……啊！是啊，离开我！……她当然不愿意离开我。……如今我懂了。……我既没让她心里生出廉耻，也没让她行止懂得体面；在她眼里，我不过是一张标签、一个牌号……一件抬高身价的标记！……是啊，人家见她偎在我怀里，于是给她定的价就更高；比起像个夜行的食尸鬼那样在人行道上转悠、出没于街头淫秽暗影里所能到手的，她能把自己卖出多得多的钱。……她一口吞掉了我的财产。……她的嘴唇头一贴上来，就把我的心智吮成了不毛之地——如今她拿我的名誉做赌注，这倒顺理成章。……拿我的名誉！……她哪里知道，我早已一钱不剩？……
 
 可我真的要杀她吗？……人一死，什么都烟消云散了！……罪人的灵柩前，人们脱帽致哀；娼妓的尸身前，人们黯然躬身。……教堂里，信徒们跪下来，为受苦的人祈祷，为犯罪的人祈祷。……墓园里，肃穆守望着坟茔，十字架护佑着它们。……死，就是得到宽恕！……是啊，死是美的、神圣的、高贵的！……死，是伟大永恒之光的发端。……啊，死去吧！……把自己安放在一张床垫上，比鸟巢里最柔软的苔藓还要柔软。……再也什么都不想。……再也听不见生命的嘈杂！……去感受虚无的无穷甘美！……化作一个灵魂！……
 
@@ -4024,9 +4024,9 @@ A knife glistens in Juliette’s hands.﻿ ﻿… She is going to kill herself
 ===Chinese===
 我记得她出门的情形。……我什么都记得！……我记得她穿着那身灰裙，她的手的影子在她颈后古怪地跳舞。……我看见她，清清楚楚，仿佛她此刻就在我眼前，甚至比眼前更真切。……她伤心，她哭着。……我敢肯定那不是我的凭空想象……她确实哭了，因为我的脸颊还沾着她的泪，湿着呢！她哭的是谁？是我，还是她自己？啊！……谁知道呢？……我记得。……我对她说：“别出去，我的朱丽叶特！……”她答道：“抱紧我，紧紧的，再紧一些！……”她的爱抚里带着绝望的激情，一种攥得人发皱的紧搂，一种恐惧，仿佛她想攀住我，想颤颤地在我怀里寻求庇护。……我看得见她的眼睛，她那哀恳的目光。……那目光仿佛在恳求我：“有种可憎的东西在拉我往前去。……拦住我！……我贴着你的心……别放我走！……”而我非但没有把她搂进怀里，把她带走，把她藏起来，用爱把她爱得幸福得发晕，反倒张开两臂，放她走了！……她到我的爱情里来避难，我却把它拒之门外。……她向我喊：“我爱你，我爱你！……”而我呆站在那里，像个孩子，眼见笼中鸟冷不防扑棱着翅膀逃走了，只顾发怔。……我没能懂得那份悲伤、那些眼泪、那些爱抚、那些比平时更温存的话、那阵战栗。……直到如今，我才听见那些无声的、忧郁的话：“亲爱的让，我是个可怜的小女人，有点儿傻，又这样软弱！……我从来不懂什么大事、什么正经事。……又有谁教过我，贞洁是什么、本分是什么、美德是什么！……我还是个孩子的时候，坏环境就把我污染了，教我学坏的，恰恰是那些本该做我监护人的人。……可我并不坏，我爱你。……我比从前任何时候都爱你！……我亲爱的让，你强壮，你懂得许多我不懂的美好的东西。……那么，保护我吧！……一股压不住的欲望把我往那儿拽。……难就难在，我见过的珠宝太多、裙子太多，还有那么多精美昂贵的小玩意儿——你再也买不起给我了，别人却答应给我！……我凭本能觉出这是错的，觉出这会让你受苦。……那么，制住我吧！……我只求做个又好又贞洁的人，别的什么都不要。……教教我该怎么做！……我要是不肯听……就打我！……”
 
-可怜的朱丽叶特！……我仿佛看见她跪在我面前，双手合十。……泪水从她眼睛里滚下来，从她那双低垂着的大眼睛里滚下来，那双眼睛多么温柔。……泪水从她眼里流个不住，就像从前从我母亲眼里流个不住一样。……一想到我竟想杀她，竟想用可怕的残毁糟蹋她那张又可爱又悲愁的脸，悔恨便攫住了我，我的忿怒化作了怜悯。……她接着说下去。……
+可怜的朱丽叶特！……我仿佛看见她跪在我面前，双手合十。……泪水从她眼睛里滚下来，从她那双低垂着的大眼睛里滚下来，那双眼睛多么温柔。……泪水从她眼里流个不住，就像从前从我母亲眼里流个不住一样。……一想到我竟想杀她，竟想用可怕的残毁糟蹋她那张又可爱又悲愁的脸，悔恨便攫住了我，我的忿怒化作了怜悯。……她接着说下去。……“饶恕我！……啊！我的让，你务必饶恕我。……这不是我的错，我向你保证。……你好好回想回想。……你可曾劝诫过我，哪怕一次？……你可曾哪怕一次指给我该走的路？因为软弱，因为怕失去我，因为那过分的、有罪的仁慈，你依了我所有的任性，连最坏的任性也依了。……你从来没对我说过什么，我又怎么会知道那是错呢？……你非但没有在我正走向的悬崖边上拦住我，反倒亲手把我推了进去。……你在我眼前立下的是什么榜样？……你把我领到了什么田地？……你可曾设法把我从这种骇人的放荡空气里拉出去过？……你为什么不把热瑟兰、把加布里埃尔赶出我们家门，赶走那些堕落的家伙？他们一来，只会添长我的恶。……把你灵魂的一星半点吹进我胸中，往我脑子的黑暗里送进一线光——那才是你该做的！……是啊，你本该给我另一种生活，本该把我重新造过！……我有罪，我的让！……我羞惭到这地步：就算拿整整一生的牺牲和忏悔，我也不敢指望赎净这恶时辰的耻辱。……可是你呢！……你的良心可安宁，说你尽了本分？……我不怕为我的罪受罚。……恰恰相反，我欢迎它，我要它。……可是你呢？……这桩罪，我承认我犯了；可你也有份，因为你什么都没有做去阻止它——这样的罪，你还能坐在审判席上审我吗！……亲爱的，你听我说。……这具我企图糟蹋的身子叫你憎厌；往后你再看它，只能又恨又痛。……那好，就让它毁灭吧！……让它在墓园的湮没无闻中腐烂吧！……留给你的还有我的灵魂，它是你的，因为它从不曾背弃你，因为它爱你。……你瞧，它多么洁白，多么纯净。……”
 
-“饶恕我！……啊！我的让，你务必饶恕我。……这不是我的错，我向你保证。……你好好回想回想。……你可曾劝诫过我，哪怕一次？……你可曾哪怕一次指给我该走的路？因为软弱，因为怕失去我，因为那过分的、有罪的仁慈，你依了我所有的任性，连最坏的任性也依了。……你从来没对我说过什么，我又怎么会知道那是错呢？……你非但没有在我正走向的悬崖边上拦住我，反倒亲手把我推了进去。……你在我眼前立下的是什么榜样？……你把我领到了什么田地？……你可曾设法把我从这种骇人的放荡空气里拉出去过？……你为什么不把热瑟兰、把加布里埃尔赶出我们家门，赶走那些堕落的家伙？他们一来，只会添长我的恶。……把你灵魂的一星半点吹进我胸中，往我脑子的黑暗里送进一线光——那才是你该做的！……是啊，你本该给我另一种生活，本该把我重新造过！……我有罪，我的让！……我羞惭到这地步：就算拿整整一生的牺牲和忏悔，我也不敢指望赎净这恶时辰的耻辱。……可是你呢！……你的良心可安宁，说你尽了本分？……我不怕为我的罪受罚。……恰恰相反，我欢迎它，我要它。……可是你呢？……这桩罪，我承认我犯了；可你也有份，因为你什么都没有做去阻止它——这样的罪，你还能坐在审判席上审我吗！……亲爱的，你听我说。……这具我糟蹋了的身子叫你憎厌；往后你再看它，只能又恨又痛。……那好，就让它毁灭吧！……让它在墓园的湮没无闻中腐烂吧！……留给你的还有我的灵魂，它是你的，因为它从不曾背弃你，因为它爱你。……你瞧，它多么洁白，多么纯净。……”
+朱丽叶特手里亮起一把刀。……她要用它自杀。……我抓住她的双臂，喊道：“不，不，朱丽叶特，不，我不要你这样！……我爱你！……不，不。……我不要你这样！”
 
 ===Original===
 My arms are brought together in an embrace, but I enclose nothing but space.﻿ ﻿… I look around me, frightened, the place is empty!﻿ ﻿… I look again.﻿ ﻿… The gas is burning with a yellow flame over the dressing table﻿ ﻿… rumpled skirts are strewn all over the carpet﻿ ﻿… shoes lie scattered about.﻿ ﻿… And pale daylight is stealing into the room through the open spaces in the shutters.﻿ ﻿… I begin to fear in earnest that Juliette may kill herself, for otherwise why should this vision arise before me?﻿ ﻿… On tiptoe, quietly I walk toward the door and listen.﻿ ﻿… A feeble sigh reaches my ear, then a wailing, then a sob.﻿ ﻿… And like a fool I rush into the room.﻿ ﻿… A voice speaks to me in the darkness, the voice of Juliette:
@@ -4036,7 +4036,7 @@ My arms are brought together in an embrace, but I enclose nothing but space.﻿�
 And chastely, as Christ kissed Magdalene, I kissed her on the forehead.
 
 ===Chinese===
-朱丽叶特手里亮起一把刀。……她要用它自杀。……我抓住她的双臂，喊道：“不，不，朱丽叶特，不，我不要你这样！……我爱你！……不，不。……我不要你这样！”
+我双臂合拢作拥抱状，抱住的却只是一片虚空。……我惊恐地环顾四周，屋里空无一人！……我再看一遍。……梳妆台上的煤气灯燃着昏黄的火苗……揉皱的裙子散落满地毯……鞋子扔得到处都是。……苍白的晨光正透过百叶窗的缝隙悄悄溜进屋里。……我开始真真切切地害怕朱丽叶特会自杀，否则我眼前怎会出现这样的幻象？……我踮起脚尖，悄无声息地走到门边侧耳倾听。……一声微弱的叹息传进耳里，接着是一声哀泣，又是一声啜泣。……我像疯了似的冲进房间。……黑暗中一个声音对我说，那是朱丽叶特的声音：
 
 “啊！我的让！我亲爱的小让！”
 
@@ -4090,7 +4090,7 @@ Lirat looked at me, blinked his eyes and paced up and down the study with long s
 ===Original===
 “I tremble with rage and want to sink my teeth into her body; my wrath is kindled to a frenzy and boils within me﻿—I feel like killing her. And I say nothing! Often I even come up to her to embrace her﻿ ﻿… but she pushes me away: ‘No, leave me alone, I am tired!’ At first, when this abominable life started, I used to beat her﻿ ﻿… for you must know, Lirat, there isn’t a disgraceful act that I have not committed. I have exhausted every form of indecency﻿—yes, I beat her! She bent her back﻿ ﻿… and hardly uttered a complaint. One evening I seized her by the throat, I threw her to the ground. Oh! I had quite made up my mind to finish her. While I was strangling her, I turned my head away for fear that I might be moved to pity, fixed my gaze upon a flower design on the carpet, and in order to hear nothing, neither her wailing nor rattling, I shrieked out inarticulate words, like a possessed one. How long did it last? Soon she ceased struggling﻿ ﻿… her muscles relaxed.﻿ ﻿… I felt her vitality giving out under my fingers﻿ ﻿… a few more convulsions﻿ ﻿… and that was the end.﻿ ﻿… She did not stir anymore. And suddenly I saw her black-blue face, her contracted eyes, her mouth, large and wide open, her rigid body, her motionless arms. And like a madman I rushed into every room of the apartment, calling the servants: ‘Help, help, I have killed Madame! I have killed Madame!’
 ===Chinese===
-“我气得发抖，真想一口咬进她的肉里；我的怒火烧到狂乱的地步，在胸中翻腾——我觉得自己真会杀了她。可我一个字也不说！常常我甚至还走上前去搂她……她却把我推开：‘不，别缠我，我累了！’起初，这种可憎的日子刚开始的时候，我还打过她……因为你该如何道，利拉，天下没有一件下作的勾当是我没有干过的。种种无耻的样式我都使尽了——是的，我打过她！她弯下背去……几乎不哼一声。有一天晚上，我掐住她的喉咙，把她摔在地上。啊！我是打定了主意要结果她的。我扼着她的时候，把头扭向一边，生怕自己动了怜悯；眼睛盯住地毯上的一处花纹，为了什么都听不见——她的哀号也好，喉咙里的格格声也好——我像个着了魔的人，扯着嗓子喊出不成语句的喊叫。那样持续了多久？不久她就不挣扎了……肌肉松了下来。……我觉出她的生机在我指缝间消逝……又抽搐了几下……就完了。……她一动也不动了。冷不防我看见她那张青黑的脸，抽紧的眼睛，那张大张着的嘴，僵直的身体，不动的双臂。我像个疯子，冲进公寓的每一个房间，喊仆人们：‘救命，救命，我把太太杀死了！我把太太杀死了！’
+“我气得发抖，真想一口咬进她的肉里；我的怒火烧到狂乱的地步，在胸中翻腾——我觉得自己真会杀了她。可我一个字也不说！常常我甚至还走上前去搂她……她却把我推开：‘不，别缠我，我累了！’起初，这种可憎的日子刚开始的时候，我还打过她……因为你该知道，利拉，天下没有一件下作的勾当是我没有干过的。种种无耻的样式我都使尽了——是的，我打过她！她弯下背去……几乎不哼一声。有一天晚上，我掐住她的喉咙，把她摔在地上。啊！我是打定了主意要结果她的。我扼着她的时候，把头扭向一边，生怕自己动了怜悯；眼睛盯住地毯上的一处花纹，为了什么都听不见——她的哀号也好，喉咙里的格格声也好——我像个着了魔的人，扯着嗓子喊出不成语句的喊叫。那样持续了多久？不久她就不挣扎了……肌肉松了下来。……我觉出她的生机在我指缝间消逝……又抽搐了几下……就完了。……她一动也不动了。冷不防我看见她那张青黑的脸，抽紧的眼睛，那张大张着的嘴，僵直的身体，不动的双臂。我像个疯子，冲进公寓的每一个房间，喊仆人们：‘救命，救命，我把太太杀死了！我把太太杀死了！’
 
 ===Original===
 “I fled, tumbling down the stairway, without a hat, dashed into the caretakers: ‘Go upstairs quickly, I have killed Madame!’ Then I darted out on the street, in a frenzy. The whole night I was running without knowing whither, rushing along the boulevards, crossing bridges, dashing against benches in the parks and mechanically turning back toward the house. It seemed to me that through its closed shutters there penetrated the light of wax tapers; priests’ vestments, surplices, eucharists passed before me in confusion; it seemed to me that I could hear funeral chants, the rumble of organs, the noise of ropes rubbing against the wood of the coffin. I pictured Juliette stretched out on the bed, dressed in a white robe, her hands clasped, a crucifix on her breast and flowers about her. And I was surprised not to see black draperies on the door, or a hearse with flowers and wreaths at the entrance outside, or people in mourning fighting for a chance to be sprinkled with holy water.
@@ -4145,12 +4145,12 @@ I was exhausted﻿ ﻿… the words came out of my throat with a hissing sound
 ===Original===
 “And I used to wish that Juliette were sick all the time! But as soon as she recovers she does not remember anything; her promises, her resolutions are gone and our life of hell begins again, more violent and exasperating than ever. And from that little bit of heaven to which I have held on for a while, I tumble down again into the filth and crime of this love even more frightfully maimed in spirit! Ah! that is not all, Lirat! I should have stayed in that apartment to brood over my shame, don’t you think! I should have withdrawn into obscurity and oblivion sufficient to make people believe that I am dead. And instead of that! Well! Go to the Bois and you see me there every day. At the theatre it is I whom you will find in the stage box, in a dress suit, with a flower in my buttonhole, always I! Juliette is resplendent amidst flowers, plumes and gems. She is exquisite, she has a new dress which everyone admires, a stock of smiles each more modest than the other, and the string of pearls, for which I have not paid, which she toys gracefully with the tips of her fingers and without the least remorse. And here I have not a sou, not a sou! And I am at the end of my rope, having exhausted all my swindling tricks and crooked schemes! Often I tremble. It seems to me that the heavy hand of a gendarme is bearing down upon me. Already I hear the painful whisper, I catch the stealthy looks of contempt.
 ===Chinese===
-“我竟常常盼着朱丽叶特一直病下去！可她一好，就什么都不记得了；她的许诺、她的决心统统烟消云散，我们的地狱日子重新开场，比先前更狂暴、更气人。我刚刚在那一小片天上攀附了片刻，又跌进这场爱情的污秽和罪孽里，精神上摔得比先前更遍体鳞伤！啊！这还没完呢，利拉！我本该守在那套公寓里，闷着头咀嚼我的耻辱，你说是不是！本该退进足够的昏暗和遗忘里去，好叫人家相信我已经死了。可实际上呢！好啊！你到布洛涅林园去，天天都碰得见我。上剧院，在舞台包厢里找到的准是我，一身礼服，钮扣眼里插一朵花，回回都是我！朱丽叶特在花丛、羽饰和珠光宝气里光彩夺目。她风致绝佳，她有一条人人夸的新裙子，一整套微笑，一副比一副娴静，还有那串我没付账的珍珠项链，她用指尖优雅地拨弄着，没有半点愧色。而我呢，一个苏也没有，一个苏也没有！我已经山穷水尽，坑蒙拐骗的花招、歪门邪道的算计全都使尽了！我常常发抖。我觉得宪兵那只沉重的手正朝我压下来。刺人的低语我已经听见了，偷偷投来的轻蔑眼色，我也已经捉住了。
+“我竟常常盼着朱丽叶特一直病下去！可她一好，就什么都不记得了；她的许诺、她的决心统统烟消云散，我们的地狱日子重新开场，比先前更狂暴、更气人。我刚刚在那一小片天上攀附了片刻，又跌进这场爱情的污秽和罪孽里，精神上摔得比先前更遍体鳞伤！啊！这还没完呢，利拉！我本该守在那套公寓里，闷着头咀嚼我的耻辱，你说是不是！本该退进足够的昏暗和遗忘里去，好叫人家相信我已经死了。可实际上呢！好啊！你到布洛涅森林去，天天都碰得见我。上剧院，在舞台包厢里找到的准是我，一身礼服，钮扣眼里插一朵花，回回都是我！朱丽叶特在花丛、羽饰和珠光宝气里光彩夺目。她风致绝佳，她有一条人人夸的新裙子，一整套微笑，一副比一副娴静，还有那串我没付账的珍珠项链，她用指尖优雅地拨弄着，没有半点愧色。而我呢，一个苏也没有，一个苏也没有！我已经山穷水尽，坑蒙拐骗的花招、歪门邪道的算计全都使尽了！我常常发抖。我觉得宪兵那只沉重的手正朝我压下来。刺人的低语我已经听见了，偷偷投来的轻蔑眼色，我也已经捉住了。
 
 ===Original===
 “Little by little emptiness broadens and recedes all around me as around a pestiferous person. Old friends pass by, turn their heads away, avoid me in order not to greet me.﻿ ﻿… And unwillingly I assume the sly and servile manner of disreputable people who walk with eyes asquint and cringing back in search of an outstretched hand! The horrible thing about it, you see, is that I am perfectly conscious of the fact that it is Juliette’s beauty that protects me. It is the desire which she awakens, it is her mouth, it is the mystery of her nude and defiled body which in this pleasure-seeking world shields me with a false esteem, with a lying semblance of respect. A handshake, a grateful look seems to say: ‘I have been with your Juliette, and I owe that to you. Perhaps you prefer money? Do you want it?’ Yes, just let me quit Juliette and with one kick I shall even be thrown out of this crowd, this facile, fawning and perverted crowd and shall be reduced to sordid association with gamblers and pimps!”
 ===Chinese===
-“渐渐地，我四周空了出去，人人往后退，仿佛围着一个带疫的人。旧日的相识打旁边走过，把头扭开，躲着我，免得同我打招呼。……我不知不觉也摆出那班不体面人的狡黠和奴态，斜着眼、缩着背走路，指望寻到一只伸过来的手！这事情的可怕之处，你瞧，就在于我心知肚明：庇护着我的，正是朱丽叶特的美貌。是她唤起的欲念，是她的嘴，是她那裸露而遭蹂躏的肉体的神秘，在这个寻欢作乐的世界里，拿一种虚假的敬重、一种说谎似的尊敬皮面，遮护着我。一次握手、一道感激的眼风，仿佛在说：‘我同你的朱丽叶特好过，这份人情我欠你的。兴许你宁愿要钱？你要么？’是啊，只消我一离开朱丽叶特，人家一脚就会把我从这班人里踢出去，从这班轻浮、逢迎而邪僻的人物里踢出去，我就只得同赌棍和拉皮条的为伍，陷进肮脏的交往里去！
+“渐渐地，我四周空了出去，人人往后退，仿佛围着一个带疫的人。旧日的相识打旁边走过，把头扭开，躲着我，免得同我打招呼。……我不知不觉也摆出那班不体面人的狡黠和奴态，斜着眼、缩着背走路，指望寻到一只伸过来的手！这事情的可怕之处，你瞧，就在于我心知肚明：庇护着我的，正是朱丽叶特的美貌。是她唤起的欲念，是她的嘴，是她那裸露而遭蹂躏的肉体的神秘，在这个寻欢作乐的世界里，拿一种虚假的敬重、一种说谎似的尊敬皮面，遮护着我。一次握手、一道感激的眼风，仿佛在说：‘我同你的朱丽叶特好过，这份人情我欠你的。兴许你宁愿要钱？你要么？’是啊，只消我一离开朱丽叶特，人家一脚就会把我从这班人里踢出去，从这班轻浮、逢迎而邪僻的人物里踢出去，我就只得同赌棍和拉皮条的为伍，陷进肮脏的交往里去！”
 
 ===Original===
 I burst out sobbing. Lirat did not stir, did not raise his head. Motionless, with clasped hands he was looking at something I knew not what﻿ ﻿… nothing, I suppose. After a few moments of silence I continued:
@@ -4263,7 +4263,7 @@ The train left at eight o’clock in the evening. Lirat did not leave me all day
 
 I believe he was giving me instructions about my trip to the place of exile I was bound for﻿ ﻿… told me the names of villages, persons. The word “sea” recurred again and again with the rumble of pebbles, washed by the waves and rubbing against one another.
 ===Chinese===
-火车晚上八点开。利拉一整天都没有离开我。他多半是想占据住我的心思，让我的意志一直绷得紧紧的，说话时做出大幅的手势；可我什么也没听见，只听见一片嘈杂，在我耳边嗡嗡盘旋，像扰人的苍蝇。我们在蒙帕纳斯（Mont Parnasse）火车站附近一家饭馆里吃了晚饭。利拉还是说个不停，用手势和言语把我轰得发懵，还用刀子在桌上划出一条条奇怪的地理线路。
+火车晚上八点开。利拉一整天都没有离开我。他多半是想占据住我的心思，让我的意志一直绷得紧紧的，说话时做出大幅的手势；可我什么也没听见，只听见一片嘈杂，在我耳边嗡嗡盘旋，像扰人的苍蝇。我们在蒙帕纳斯火车站（Mont Parnasse）附近一家饭馆里吃了晚饭。利拉还是说个不停，用手势和言语把我轰得发懵，还用刀子在桌上划出一条条奇怪的地理线路。
 
 “瞧，就在这儿！然后你顺着这边……再……”
 
@@ -4340,7 +4340,7 @@ The sea, held back by the shore, ever turbulent and white with foam, leaps and b
 It is here that I come every day. Whether it be windy or rainy, whether the sea howl or hum peacefully, whether it be clear or dark, I always come to this place.﻿ ﻿… It is not, however, because the sight impresses and moves me or that the terrible or charming aspect of nature consoles me. I hate this nature; I hate the sea, I hate the sky, the cloud that passes, the wind that blows, the birds that circle in the air; I hate everything that surrounds me, everything that I see, everything that I hear. I come here by force of habit, impelled by an animal instinct which calls animals back to the place that is familiar to them. Like the hare, I have dug my seat in the sand and I always come back to it. Whether it is upon the sand or on the moss, in the shadow of the woods, in the depths of the caves or in the sun of the solitary strand﻿—does not matter!
 
 ===Chinese===
-我俯卧在沙丘上，脸埋向沙面，双肘插进沙里，头埋在两只手中，凝望着眼前的空茫，做着梦。……大海横在我面前，浩瀚而灰绿，掠过一道道紫色的暗影，被滔天的巨浪犁开；浪峰起起落落、来回翻卷，在太阳底下泛着白。拉加梅勒礁（la Gamelle）不时露出礁石黑黢黢的尖顶，发出一阵沉闷的声响，像远处的炮轰。昨天风暴骤然发作；今天风势已经平息，海却还不肯安静下来。浪头涌上来，鼓胀，翻滚，高高扬起，甩起一圈圈打着旋的白沫鬃毛，碎成涟漪，又平平地、破碎地跌回卵石滩上，带着一声狂怒的、可怖的咆哮。可是天空不再摆出威胁的脸色了，一道道蓝色在飞驰而去的云隙间显露出来，海鸥在高空里翱翔。渔船刚刚出港，正在远处退去，变小，散开，模糊，终于消失。我的右边，在渐渐塌陷的沙丘俯瞰之下，是一线长长的海滩，一直延伸到普洛赫（Ploch）；它隐在一道隆起的地面后面、一片阴郁的青翠之中，望得见最近几户人家的屋顶，还有那花岗岩的钟楼，楼顶上立着一座灯塔。防波堤之外，目力所及是无边无际的粉色海岸、银色的海湾、笼着雾的淡蓝色峭壁，远得那么微茫，看上去像一根根雾柱；还有那无处不在的海、无处不在的天，它们在远方融为一体，化作一种对万物的神秘而揪心的消解。……我的左边，沙丘在列当（broomrape）铺开紫色花穗的地方陡然中断。地势升高，变得陡峭，岩石层层堆叠，倾覆，张开一个个咆哮的深渊之口，或者一头扎进海里，像巨舰的船首把海的身躯劈开。再往前，又是一片海滩。
+我俯卧在沙丘上，脸埋向沙面，双肘插进沙里，头埋在两只手中，凝望着眼前的空茫，做着梦。……大海横在我面前，浩瀚而灰绿，掠过一道道紫色的暗影，被滔天的巨浪犁开；浪峰起起落落、来回翻卷，在太阳底下泛着白。拉加梅勒礁（la Gamelle）不时露出礁石黑黢黢的尖顶，发出一阵沉闷的声响，像远处的炮轰。昨天风暴骤然发作；今天风势已经平息，海却还不肯安静下来。浪头涌上来，鼓胀，翻滚，高高扬起，甩起一圈圈打着旋的白沫鬃毛，碎成涟漪，又平平地、破碎地跌回卵石滩上，带着一声狂怒的、可怖的咆哮。可是天空不再摆出威胁的脸色了，一道道蓝色在飞驰而去的云隙间显露出来，海鸥在高空里翱翔。渔船刚刚出港，正在远处退去，变小，散开，模糊，终于消失。我的右边，在渐渐塌陷的沙丘俯瞰之下，是一线长长的海滩，一直延伸到勒普洛什（Ploch）；它隐在一道隆起的地面后面、一片阴郁的青翠之中，望得见最近几户人家的屋顶，还有那花岗岩的钟楼，楼顶上立着一座灯塔。防波堤之外，目力所及是无边无际的粉色海岸、银色的海湾、笼着雾的淡蓝色峭壁，远得那么微茫，看上去像一根根雾柱；还有那无处不在的海、无处不在的天，它们在远方融为一体，化作一种对万物的神秘而揪心的消解。……我的左边，沙丘在列当（broomrape）铺开紫色花穗的地方陡然中断。地势升高，变得陡峭，岩石层层堆叠，倾覆，张开一个个咆哮的深渊之口，或者一头扎进海里，像巨舰的船首把海的身躯劈开。再往前，又是一片海滩。
 
 海被海岸拦住，永远骚动不宁，白沫四溅，急速地跃起，猛烈地扑打峭壁的侧翼。海岸继续着它锯齿般的走势，被浪头永恒的猛冲啃得凹进、磨得坍塌，碎成一片狼藉，或者高高扬起，在天幕上现出可怖的巨大黑影。一群群朱顶雀从我头顶飞过；在浪涛的狂怒之上，风给我送来鸽子和杓鹬的哀鸣。
 
@@ -4372,7 +4372,7 @@ Though the sun rise in the splendor of silver gilt dawns, though it go down in p
 
 这里的人都当我疯了。我的胳膊断了。我的皮肉挫伤了。然而，一分钟、一秒钟也不曾，我的情欲离开过我；它把我攫住得比从前更紧了。我觉出它怎样勒住我，怎样压瘪我的脑子，碾轧我的胸口，啃噬我的心，吮干我的血脉。……我像一只被鸡貂咬住的小兽；任凭我在地上怎么打滚、怎么拼死同它的牙齿搏斗，鸡貂咬定了我，不肯松口。我为什么要走？……难道我不能躲进一家带家具出租的客寓房间里去？……朱丽叶特会时时来看我，没有人知道我这个人存在，我就可以在那份不见天日里，享受我那如登天堂又万劫不复的极乐。……利拉同我讲过名誉，讲过责任，我信了他！……他对我说过：“大自然会安慰你的。”我信了他！利拉骗了我。大自然没有灵魂。她一门心思扑在她那永恒的毁灭劳作上，附在我耳边念叨的，只有死亡的念头和犯罪的念头。她从不曾俯下身来，为我滚烫的额头降降温，也不曾伏在我喘息的胸口上，让它平静下来。而无垠，只不过把我的愁苦更拉近了些！如今我再也无力抵抗，被征服了，便听任悲伤摆布，连偶尔把它赶开一下的力气也不肯出了。
 
-任凭太阳在金银般辉煌的黎明里升起，任凭它在紫红的荣光里沉落，任凭海炫耀它的宝石，任凭万物闪光、歌唱、吐出甜香——我什么也不想看见，什么也不想听见。……我只愿在云那倏忽即逝的轮廓里看见朱丽叶特；我只愿在风那飘忽无定的哀鸣里听见朱丽叶特；为了能在身周的万物里抓住她那捉摸不住的形象，我随时准备去死！……我看见她在布洛涅林园里微笑着，为自己的自由自在而快活。我看见她在剧院的包厢里招摇；我尤其看见她夜里，在她的卧室里。男人们进进出出，另一些人又进来、又离开，个个餍足了爱欲！夜灯的微光里，淫秽的影子绕着她的床跳舞、做怪相；笑声、亲吻和沉闷的痉挛闷死在枕头里；她带着迷醉的眼神、颤抖的嘴唇，把她那永不厌倦欢愉的奢靡身体，献给每一个人。我脑子里烧着火，指甲掐进喉咙，尖声喊叫：“朱丽叶特！朱丽叶特！”仿佛朱丽叶特真能隔着这茫茫太空听见我：“朱丽叶特！朱丽叶特！”唉！回答我的，只有海鸥的啼叫和浪涛拍击礁石的轰响：“朱丽叶特！朱丽叶特！”
+任凭太阳在金银般辉煌的黎明里升起，任凭它在紫红的荣光里沉落，任凭海炫耀它的宝石，任凭万物闪光、歌唱、吐出甜香——我什么也不想看见，什么也不想听见。……我只愿在云那倏忽即逝的轮廓里看见朱丽叶特；我只愿在风那飘忽无定的哀鸣里听见朱丽叶特；为了能在身周的万物里抓住她那捉摸不住的形象，我随时准备去死！……我看见她在布洛涅森林里微笑着，为自己的自由自在而快活。我看见她在剧院的包厢里招摇；我尤其看见她夜里，在她的卧室里。男人们进进出出，另一些人又进来、又离开，个个餍足了爱欲！夜灯的微光里，淫秽的影子绕着她的床跳舞、做怪相；笑声、亲吻和沉闷的痉挛闷死在枕头里；她带着迷醉的眼神、颤抖的嘴唇，把她那永不厌倦欢愉的奢靡身体，献给每一个人。我脑子里烧着火，指甲掐进喉咙，尖声喊叫：“朱丽叶特！朱丽叶特！”仿佛朱丽叶特真能隔着这茫茫太空听见我：“朱丽叶特！朱丽叶特！”唉！回答我的，只有海鸥的啼叫和浪涛拍击礁石的轰响：“朱丽叶特！朱丽叶特！”
 
 ===Original===
 And evening comes.﻿ ﻿… The fogs float up, pink and weightless, enveloping the shore, the village, while the jetty, almost black, assumes the appearance of the hull of a huge vessel without masts; the sun inclines its copper-colored ball toward the sea, tracing a path of rippling, crimson light upon its limitless extent. Near the shore the water grows darker, and sparkles flare up on the crests of the waves. At this sad hour I return through the fields, meeting again the same carts pulled by oxen covered with cloths of grey flax, seeing the same silhouettes of peasants who, bent over the niggardly soil, struggle grimly with the heath and the rocks. And upon the heights of Saint-Jean where the windmills rotate their sails in the blue of the sky, the same calvary stretches out its supplicating arms.﻿ ﻿…
@@ -4426,7 +4426,7 @@ And in a musical voice which all Bretons possess, she used to say:
 I was not listening and was thinking of Juliette. Where is she? Why does she keep silent? Eternal questions!
 
 ===Chinese===
-“勒加内克是普洛赫最好的渔夫，是整条海岸线上最大胆的水手。谁的渔船也没有他的装备齐全，谁也不比他更清楚哪些礁石周围鱼多。每逢有渔船敢顶着坏天气出海，那准是玛丽·约瑟夫号（Marie Joseph）。人人敬重他，不光因为他胆子大，还因为他品行无可指摘、叫人敬重。他躲酒馆像躲瘟疫，最恨醉鬼，能跟他一条心就是体面。我还得告诉你，他是救生艇的艇长。我们有两个儿子，我的曼蒂埃朋友，结结实实，体体面面，一个十八岁，一个二十岁，当爹的指望他们俩都成为跟他一样勇敢的水手。……啊！你要是见过我那两个英俊的儿子就好了，我的曼蒂埃朋友！日子本来过得顺当，实在顺当得很，靠着我们的积蓄，盖起了这座房子，置办了这些家具。我们多知足！可是有一天夜里——那是两年前——当爹的带着两个孩子没有回来！我一点儿也不慌。他常常出海出得远，远到克鲁瓦西克（Croisic）、莱萨布勒（Sables），或是埃尔博迪埃尔（Herbaudière）。跟着鱼群走，不就是他的本分么？可是一天天过去，一个人影也不见！日子还在一天天过去。……一个也没有回来！每天早晨、每天傍晚，我都到港口去望海。……碰见渔夫我就问：‘见着玛丽·约瑟夫号了么？’‘没有，’有人答，‘怎么回事，他们还不回来？’‘不知道。’‘你想他们是遭了什么不幸么？’‘很可能！’嘴上这么说着，那渔夫便画一个十字。于是我就到善航圣母（Notre Dame du Bon Voyage）那儿去，点上三支蜡烛！……终于有一天，他们回来了，爷儿仨，装在一辆大车上，黑的，胀的，被螃蟹和海星啃掉了一半。……死了。……死了……爷儿仨都死了，我的男人，还有我那两个英俊的儿子。是潘马尔什（Penmarch）灯塔的看守发现他们被冲上了礁石。”
+“勒加内克是勒普洛什最好的渔夫，是整条海岸线上最大胆的水手。谁的渔船也没有他的装备齐全，谁也不比他更清楚哪些礁石周围鱼多。每逢有渔船敢顶着坏天气出海，那准是玛丽·约瑟夫号（Marie Joseph）。人人敬重他，不光因为他胆子大，还因为他品行无可指摘、叫人敬重。他躲酒馆像躲瘟疫，最恨醉鬼，能跟他一条心就是体面。我还得告诉你，他是救生艇的艇长。我们有两个儿子，我的曼蒂埃朋友，结结实实，体体面面，一个十八岁，一个二十岁，当爹的指望他们俩都成为跟他一样勇敢的水手。……啊！你要是见过我那两个英俊的儿子就好了，我的曼蒂埃朋友！日子本来过得顺当，实在顺当得很，靠着我们的积蓄，盖起了这座房子，置办了这些家具。我们多知足！可是有一天夜里——那是两年前——当爹的带着两个孩子没有回来！我一点儿也不慌。他常常出海出得远，远到克鲁瓦西克（Croisic）、莱萨布勒（Sables），或是埃尔博迪埃尔（Herbaudière）。跟着鱼群走，不就是他的本分么？可是一天天过去，一个人影也不见！日子还在一天天过去。……一个也没有回来！每天早晨、每天傍晚，我都到港口去望海。……碰见渔夫我就问：‘见着玛丽·约瑟夫号了么？’‘没有，’有人答，‘怎么回事，他们还不回来？’‘不知道。’‘你想他们是遭了什么不幸么？’‘很可能！’嘴上这么说着，那渔夫便画一个十字。于是我就到善航圣母（Notre Dame du Bon Voyage）那儿去，点上三支蜡烛！……终于有一天，他们回来了，爷儿仨，装在一辆大车上，黑的，胀的，被螃蟹和海星啃掉了一半。……死了。……死了……爷儿仨都死了，我的男人，还有我那两个英俊的儿子。是潘马尔什（Penmarch）灯塔的看守发现他们被冲上了礁石。”
 
 我没有听，我在想朱丽叶特。她在哪儿？她为什么一声不吭？永远是这几个问不完的问题！
 
@@ -4622,7 +4622,7 @@ There were no violins, no wind instruments any longer, only the howl of anguish 
 ===Chinese===
 这迷狂没有持续多久；我很快就发现自己还是在沙丘上，同朱丽叶特面对面。
 
-不再有小提琴，不再有管乐器，只有痛苦和反抗的嗥叫，一头被擒的牡鹿渴求同类的嘶鸣。
+不再有小提琴，不再有管乐器，只有痛苦和反抗的嗥叫，一头被擒的牡鹿渴求雌鹿的嘶鸣。
 
 “朱丽叶特！朱丽叶特！”
 
@@ -4864,7 +4864,7 @@ One thing tormented me: how many days or weeks would Juliette stay with me? She 
 
 “至于利拉，你放心好了，亲爱的，我要跟他算这笔账。你瞧着吧！有好戏看的！你的朋友利拉是个多卑鄙的人！你瞧着吧。”
 
-有一件事折磨着我：朱丽叶特会陪我待多少天、多少个礼拜？她随身带来了六只箱子；这么说，她打算在普洛赫至少住上一个月——也许更久。想到即将可以无所畏惧、无所阻拦地拥有她，那份巨大的欢喜里，掺进了一股尖锐的不安。我没有钱；我对朱丽叶特太了解了，不会不明白她是决计安不了我这种日子的；我预见到一笔笔我根本无力应付的开销。怎么办呢？我没有勇气直接问她，只好答道：
+有一件事折磨着我：朱丽叶特会陪我待多少天、多少个礼拜？她随身带来了六只箱子；这么说，她打算在勒普洛什至少住上一个月——也许更久。想到即将可以无所畏惧、无所阻拦地拥有她，那份巨大的欢喜里，掺进了一股尖锐的不安。我没有钱；我对朱丽叶特太了解了，不会不明白她是决计安不了我这种日子的；我预见到一笔笔我根本无力应付的开销。怎么办呢？我没有勇气直接问她，只好答道：
 
 “咱们有的是工夫慢慢商量，亲爱的。大概三个月以后，等咱们回巴黎去再说。”
 
@@ -5038,9 +5038,9 @@ The other day I met a fisherwoman on the strand. She was black, dirty, foul-smel
 
 ===Chinese===
 
-一个星期以来，我一直无法入睡。有一顶烧红的铁盔箍在我头上。我的血液变稠了，简直可以说，我那涨粗的动脉就要爆裂，我觉出一条条火舌在舔着我的腰。我身上还剩下的那点人性——那一点点羞耻、悔恨、自尊，还有那一点点埋在污秽堆底下、由精神的苦痛留给我的模糊希望，还有那仍旧靠一根线——哪怕细得不能再细——把我同有思想的人们牵在一处的那一点点——这一切，如今都被一头发狂的畜生的疯狂毁掉了。我心里不再存着善、真理、正义，不再存着自然那些不可变更的法则。我再也意识不到动物界各物种之间存在的那种性的排斥——正是它使世界保持着恒久的和谐：一切都在打旋，一切都混淆成一种巨大的、不能孕育的肉欲本质，在感官的谵妄中，我满口呓语的尽是些悖逆自然的拥抱。堕落为娼的朱丽叶特的形象非但不再折磨我，反倒撩拨起我的情欲！我在心里寻觅她、抓住她不放，想用抹不掉的印记把她固定在记忆里；我把她同器物、同畜生、同种种怪物搅在一起，我自己也在灼痛的鞭策下，把她引向罪恶的放纵。朱丽叶特已不再是唯一诱惑我、纠缠我的形象。加布里埃尔、拉比诺家的那个女人、勒加内克大妈（Mother Le Gannec）、兰迪德克小姐（Demoiselle Landudec），都以淫荡的姿态从我眼前走过。无论是美德、善良、不幸，还是神圣的老年，都拦不住我；而且我还故意拣选圣洁的处所——教堂里的祭坛、墓地里的坟茔——来做这等骇人狂乱的场面。我不再在灵魂里受苦；我只在肉体里受苦。我的灵魂死在了朱丽叶特最后的一吻里，如今我不过是一具污秽而耽于淫乐的皮囊，恶魔们正发疯似的往里面倾灌一股股熔化沸腾的金属。啊！我从来不曾料到会有这样的酷刑！
+一个星期以来，我一直无法入睡。有一顶烧红的铁盔箍在我头上。我的血液变稠了，简直可以说，我那涨粗的动脉就要爆裂，我觉出一条条火舌在舔着我的腰。我身上还剩下的那点人性——那一点点羞耻、悔恨、自尊，还有那一点点埋在污秽堆底下、由精神的苦痛留给我的模糊希望，还有那仍旧靠一根线——哪怕细得不能再细——把我同有思想的人们牵在一处的那一点点——这一切，如今都被一头发狂的畜生的疯狂毁掉了。我心里不再存着善、真理、正义，不再存着自然那些不可变更的法则。我再也意识不到动物界各物种之间存在的那种性的排斥——正是它使世界保持着恒久的和谐：一切都在打旋，一切都混淆成一种巨大的、不能孕育的肉欲本质，在感官的谵妄中，我满口呓语的尽是些悖逆自然的拥抱。堕落为娼的朱丽叶特的形象非但不再折磨我，反倒撩拨起我的情欲！我在心里寻觅她、抓住她不放，想用抹不掉的印记把她固定在记忆里；我把她同器物、同畜生、同种种怪物搅在一起，我自己也在灼痛的鞭策下，把她引向罪恶的放纵。朱丽叶特已不再是唯一诱惑我、纠缠我的形象。加布里埃尔、拉比诺家的那个女人、勒加内克大妈（Mother Le Gannec）、朗迪德克小姐（Demoiselle Landudec），都以淫荡的姿态从我眼前走过。无论是美德、善良、不幸，还是神圣的老年，都拦不住我；而且我还故意拣选圣洁的处所——教堂里的祭坛、墓地里的坟茔——来做这等骇人狂乱的场面。我不再在灵魂里受苦；我只在肉体里受苦。我的灵魂死在了朱丽叶特最后的一吻里，如今我不过是一具污秽而耽于淫乐的皮囊，恶魔们正发疯似的往里面倾灌一股股熔化沸腾的金属。啊！我从来不曾料到会有这样的酷刑！
 
-前几天，我在海滩上遇见一个渔妇。她黑黢黢、脏兮兮，浑身恶臭，像一堆腐烂的海草。我做着愚蠢的手势向她挑逗。可我突然逃开了，因为我觉出一种魔鬼般的诱惑，想朝她扑上去，把她按倒在卵石和一洼洼积水中间。我张着鼻孔在乡野间游荡奔波，像一只鹞子似的嗅着性的气味。……一天夜里，我喉咙火烧火燎，被可憎的幻象逼疯了，摸进村里弯弯曲曲的小巷，敲响了一个私娼的门。于是我走进了这个窝。可刚一触到那陌生的肉体，我就发出一声狂怒的叫喊；我要走；她拉住了我。
+前几天，我在海滩上遇见一个渔妇。她黑黢黢、脏兮兮，浑身恶臭，像一堆腐烂的海草。我做着愚蠢的手势向她挑逗。可我突然逃开了，因为我觉出一种魔鬼般的诱惑，想朝她扑上去，把她按倒在卵石和一洼洼积水中间。我张着鼻孔在乡野间游荡奔波，像一只猎犬似的嗅着性的气味。……一天夜里，我喉咙火烧火燎，被可憎的幻象逼疯了，摸进村里弯弯曲曲的小巷，敲响了一个私娼的门。于是我走进了这个窝。可刚一触到那陌生的肉体，我就发出一声狂怒的叫喊；我要走；她拉住了我。
 
 ===Original===
 
@@ -5056,15 +5056,15 @@ The other day I met a fisherwoman on the strand. She was black, dirty, foul-smel
 
 ===Chinese===
 
-「放开我！」我喊道。
+“放开我！”我喊道。
 
-「你为什么要走？」
+“你为什么要走？”
 
-「放开我！」
+“放开我！”
 
-「留下吧。我会爱你的。我常常在海滩上跟着你。我常在你住的那所房子周围转悠。我想要你。留下吧！」
+“留下吧。我会爱你的。我常常在海滩上跟着你。我常在你住的那所房子周围转悠。我想要你。留下吧！”
 
-「放开我，我跟你说！你不知道你让我有多恶心！」
+“放开我，我跟你说！你不知道你让我有多恶心！”
 
 ===Original===
 
@@ -5082,13 +5082,13 @@ Mad! Yes, I am mad! Whenever Mother Le Gannec is moving about me, when I hear he
 
 可当她搂上我的脖子时，我打了她。她呻吟了一声。
 
-「啊！我的上帝！他疯了！」
+“啊！我的上帝！他疯了！”
 
 疯了！是的，我疯了！我在镜子里照过自己，我怕自己的影子。我那双睁大的眼睛从深陷的眼窝里闪着光；骨头从发黄的皮肤底下凸出来；我的嘴苍白、颤抖、耷拉着，像好色的老头们的嘴。我的动作慌乱无定，手指头让神经的震颤抖个不停，噼啪作响，在空中摸索着搜寻猎物。
 
 疯了！是的，我疯了！每当勒加内克大妈在我身旁走动，当我听见她的拖鞋在地板上拖沓作响，当她的裙子擦到我身上，犯罪的念头便袭来，攫住我；它们追逼着我，我就喊：
 
-「走开，勒加内克大妈，走开。」
+“走开，勒加内克大妈，走开。”
 
 ===Original===
 
@@ -5106,9 +5106,9 @@ When dawn came I went downstairs and said to Mother Le Gannec: “I must leave! 
 
 ===Chinese===
 
-疯了！是的，我疯了！常常在夜里，我在她房门口一站就是几个钟头，手搭在门把上，随时准备一头扎进房里的黑暗。我不知道还有什么在拦着我。多半是害怕吧，因为我对自己说：「她会挣扎，会喊叫，会呼救，那我就不得不杀了她！」有一回，她被响动惊起，下了床，光着两条腿；一见我，她愣了好一会儿。
+疯了！是的，我疯了！常常在夜里，我在她房门口一站就是几个钟头，手搭在门把上，随时准备一头扎进房里的黑暗。我不知道还有什么在拦着我。多半是害怕吧，因为我对自己说：“她会挣扎，会喊叫，会呼救，那我就不得不杀了她！”有一回，她被响动惊起，下了床，光着两条腿；一见我，她愣了好一会儿。
 
-「怎么啦！是您哪，曼蒂埃朋友？您在这儿做什么？您病了吗？」
+“怎么啦！是您哪，曼蒂埃朋友？您在这儿做什么？您病了吗？”
 
 我结结巴巴说了几句不连贯的话，上楼回自己房里去了。
 
@@ -5116,7 +5116,7 @@ When dawn came I went downstairs and said to Mother Le Gannec: “I must leave! 
 
 我必须离开！我必须再找到朱丽叶特！我必须把这该诅咒的疯狂发泄到她身上去！
 
-天一亮，我就下了楼，对勒加内克大妈说：「我得走了！给我些钱吧。日后我会还给您的。给我些钱吧。我得走了！」
+天一亮，我就下了楼，对勒加内克大妈说：“我得走了！给我些钱吧。日后我会还给您的。给我些钱吧。我得走了！”
 
 ## XI / 十一
 
@@ -5284,7 +5284,7 @@ When she was gone, I abandoned myself to an outburst of anger against her, above
 
 In the space of a second I had a very clear vision of a new life of work and happiness. I was to cleanse myself of this filth, to seize my interrupted dreams; not only did I want to redeem my honor, but I wanted also to achieve a glory so great, so undisputed, so universal, that Juliette would burst with spite for having lost a man like me. I already saw myself perpetuated in bronze and marble by posterity, placed upon columns and symbolic pedestals, filling the centuries to come with my immortalized image. And what gave me particular pleasure was the thought that Juliette would not share a particle of this glory, and that I pitilessly pushed her off my lofty plane entirely.
 ===Chinese===
-她走后，我任着自己对她、尤其对我自己大发了一通脾气；等怒气平息下去，我愕然发觉：我竟不再痛苦了。是的，我呼吸畅快了些，我能更带动地伸展双臂了，四肢里有了一种新的轻快；可以说，那副我扛了许久、压得我直不起腰的重担，终于有人从我肩上卸下去了。一天早晨，这感觉乘着我从床上一跃而起朝我袭来——活动活动四肢、运转运转肌肉和关节、让神经震颤起来，我从中尝到一种锐利的欢快。我这不是从一场深得像死亡的酣睡里醒过来了吗？我这不是从一种僵住症里缓过来了么——在那病症里，我整个身心沉陷于麻木，尝尽了不复存在的骇人噩梦？我像一个被活埋的人重见天日，像一个饿到极点的人得了一块面包，像一个死囚得了赦书。……我走到窗前，朝街上望去。斜照的阳光把金色的薄雾漫上我对面的房屋；人行道上行人匆匆来去，心事重重，脚步却轻快；马车欢欢喜喜地交错而过。生活的熙攘与喧声使我陶醉、使我振奋、把我卷了去，我喊出声来：
+她走后，我任着自己对她、尤其对我自己大发了一通脾气；等怒气平息下去，我愕然发觉：我竟不再痛苦了。是的，我呼吸畅快了些，我能更有力地伸展双臂了，四肢里有了一种新的轻快；可以说，那副我扛了许久、压得我直不起腰的重担，终于有人从我肩上卸下去了。一天早晨，这感觉乘着我从床上一跃而起朝我袭来——活动活动四肢、运转运转肌肉和关节、让神经震颤起来，我从中尝到一种锐利的欢快。我这不是从一场深得像死亡的酣睡里醒过来了吗？我这不是从一种僵住症里缓过来了么——在那病症里，我整个身心沉陷于麻木，尝尽了不复存在的骇人噩梦？我像一个被活埋的人重见天日，像一个饿到极点的人得了一块面包，像一个死囚得了赦书。……我走到窗前，朝街上望去。斜照的阳光把金色的薄雾漫上我对面的房屋；人行道上行人匆匆来去，心事重重，脚步却轻快；马车欢欢喜喜地交错而过。生活的熙攘与喧声使我陶醉、使我振奋、把我卷了去，我喊出声来：
 
 “我不爱你了！我不爱你了！”
 
@@ -5623,7 +5623,7 @@ The old servant raised her arms to the ceiling in bewilderment.
 
 老女仆没了主意，朝天举起双臂。
 
-“我拿天主向你起誓！她还没有回来，曼蒂埃先生！您自己进她卧室去看！我说的句句是实话！”
+“我拿天主向您起誓！她还没有回来，曼蒂埃先生！您自己进她卧室去看！我说的句句是实话！”
 
 ===Original===
 In two bounds I was in the bedroom﻿ ﻿… the bedroom was empty﻿ ﻿… the bed had not been touched. Mother Souchard followed every step I made, repeating:
@@ -5718,7 +5718,7 @@ She did not finish. With bulging eyes, her mouth wide open and distorted into a 
 
 “瞧瞧我要干什么，苏夏尔大妈！”我喊道，“看好了！”
 
-我使尽全身的力气把斯派抛上半空，叫它翻了好几个滚，然后把它朝壁炉的墙角砸去，砸得脑浆迸裂。鲜血溅满了镜子和床帏，脑浆的碎块粘在烛台上，一只剜出来的眼睛掉落在地毯上。
+我使尽全身的力气把斯派抛上半空，叫它翻了好几个滚，然后把它朝壁炉的墙角砸去，砸得脑浆迸裂。鲜血溅满了镜子和床帏，脑浆的碎块粘在烛台上，一只脱眶而出的眼睛掉落在地毯上。
 
 “我要干什么，苏夏尔大妈？”我又说了一遍，把那具尸首扔到床中央，床上洇开一摊血。“我要干什么？哈，哈！你看见这血、这眼睛、这脑浆、这尸首、这张床了吧！哈，哈！好，我对朱丽叶特就要这么办，苏夏尔大妈！我对朱丽叶特就要这么办，听见没有，你这老醉婆！”
 
@@ -5734,7 +5734,7 @@ What was also tormenting was the thought that Juliette would never forgive me th
 
 ===Chinese===
 等我回过神来，杀死斯派这件事在我眼里成了一桩骇人的罪行。我惊恐万分，仿佛杀死的是一个孩子。在我犯下的所有怯懦行径之中，我想那是最怯懦、最可憎的一桩！要是杀死朱丽叶特呢！那当然算是犯罪，可在我痛苦的抗争之中，那桩罪或许还能找到——即使不是开脱的借口，至少也算一个缘由。可我杀的是斯派啊！一条狗……一个可怜无害的生灵！为什么呢？只因为我是个畜生，只因为我身上有着杀人凶手那种野蛮而不可抗拒的本能，再没有别的原因！战争期间，我杀过一个人，一个和善、年轻、健壮的人，而且我杀他，恰恰是在他看得出神、心儿怦怦直跳、正欣喜若狂地望着冉冉升起的朝阳的那一刻！我是躲在树后、借着阴影的掩护杀死他的，活像个懦夫！他是个普鲁士人？那又有什么关系！他也是一个人，一个和我一样的人，一个比我更好的人。他的性命上系着妇孺们微弱的生计；受苦人类的一部分正在为他祈祷、等他归去；说不定，在他那男子汉的青春里，在他那副结实的躯体里，正怀藏着人类一直期盼着的更高等的人的胚芽呢？而我用一支蠢头蠢脑、抖个不停的枪，一枪就把这一切全毁了。如今我又杀了一条狗！……而且是在它向我跑过来的时候，是在它用小爪子扒着我的膝盖往上爬的时候杀的！说实在的，我就是个杀人凶手！那具小小的尸体缠住了我，我眼前总浮现出那颗被砸得不成样子的脑袋，鲜血溅满了卧室里白色的衣物，床铺上留着再也洗不掉的血渍。
-同样折磨着我的，是想到朱丽叶特永远不会原谅我害死了斯派。她只要一看见我就会惊骇厌恶。我给她写了一封封悔罪的短信，向她保证，从今往后她肯赏我一点眷顾我就知足了，我绝不再抱怨，也绝不再指责她的行为；我的信号得那么卑下、那么自轻自贱、那么下贱地百依百顺，换个不是朱丽叶特的人读了都会作呕。我差信差把信送去，自己焦灼地守在巴尔扎克街（Rue de Balzac）的街角，等信差回来。
+同样折磨着我的，是想到朱丽叶特永远不会原谅我害死了斯派。她只要一看见我就会惊骇厌恶。我给她写了一封封悔罪的短信，向她保证，从今往后她肯赏我一点眷顾我就知足了，我绝不再抱怨，也绝不再指责她的行为；我的信写得那么卑下、那么自轻自贱、那么下贱地百依百顺，换个不是朱丽叶特的人读了都会作呕。我差信差把信送去，自己焦灼地守在巴尔扎克街（Rue de Balzac）的街角，等信差回来。
 
 ===Original===
 “No answer!”
@@ -5940,7 +5940,7 @@ It was midnight when I returned to the Rue de Balzac. I had gone through several
 ===Chinese===
 “不然又怎样？哼，我烦透你了，你这个倒霉蛋！你要是不赶紧滚开，我就叫警察去，听见没有？”
 她把我朝门口猛力一推，又添上一句：
-“没错，我是说真的！这里这些骚货比狗都不如！”
+“没错，我是说真的！这里这些下流东西比狗都不如！”
 我还算有理智，没同塞莱斯特争吵起来，羞得满脸发烫，走下了楼梯。
 等我回到巴尔扎克街，已是半夜了。我跑了好几家饭馆，眼睛在镜子里、在门帘的缝隙里搜寻朱丽叶特。我进过几家戏院。在她常年订座、常去的跑马场（Hippodrome），我把正厅的座儿搜了个遍。这偌大的场子，灯火炫目，尤其是那支演奏着缓慢慵懒曲子的乐队——这一切搅得我神经发木，让我哭了出来！我凑近一群群男人，心想他们也许正谈论着朱丽叶特，我或许能探听出点什么。而每回看见一个穿夜礼服的男人，我都暗自说：
 
@@ -5956,7 +5956,7 @@ What was I doing here? It seemed it was my fate to run after her everywhere, alw
 From there I could observe everything without being seen, if it were necessary not to show myself. I did not have to wait very long. A hackney coach coming from Faubourg Saint Honoré, passed into the Rue de Balzac, crossed the street diagonally to the side where I was standing and, grazing the sidewalk, stopped in front of Juliette’s house! I held my breath. My whole body trembled, shaken by convulsions. Juliette came out first. I recognized her at once. She ran across the sidewalk and I heard her pull the handle of the door bell. Then a man came out; it seemed to me that I knew the man also. He came to the lamp post, searched in his pocketbook and awkwardly took out a few silver pieces which he examined by the light with upraised arm. And his shadow upon the ground assumed an angular and monstrous form! I wanted to rush out of my place of hiding. Something heavy held me nailed to the ground. I wanted to shout. The cry was throttled in my throat. At the same time a chill rose from my heart to my brains. I had a feeling as though life were slowly leaving my body. I made a superhuman effort and with tottering steps I went toward the man. The door was opened and Juliette disappeared through it, saying:
 
 ===Chinese===
-躲在那儿，若有必要不露面，一切尽收眼底。我没有等多久。一辆出租马车从圣奥诺雷郊区街（Faubourg Saint Honoré）驶来，拐进巴尔扎克街，斜穿过马路，朝我站的这一侧过来，擦着人行道，停在朱丽叶特家门前！我屏住呼吸。我浑身发抖，一阵阵抽搐。朱丽叶特先下了车。我立刻认出了她。她快步穿过人行道，我听见她拉动了门铃的拉手。随后下来一个男人；我觉得那男人我也认得。他走到路灯杆下，在皮夹子里翻寻，笨拙地摸出几枚银币，举起胳膊凑到灯下察看。他投在地上的影子，显出一副棱角嶙峋的怪状！我想从藏身处冲出去。一种沉重的东西把我钉在原地。我想喊。喊声卡在喉咙里。与此同时，一股寒气从心口直冲头顶。我觉得生命仿佛正慢慢离开我的躯体。我使出超人的力气，迈着踉跄的步子朝那男人走去。门开了，朱丽叶特边说边走了进去：
+躲在那儿，若有必要不露面，一切尽收眼底。我没有等多久。一辆出租马车从圣奥诺雷区（Faubourg Saint Honoré）驶来，拐进巴尔扎克街，斜穿过马路，朝我站的这一侧过来，擦着人行道，停在朱丽叶特家门前！我屏住呼吸。我浑身发抖，一阵阵抽搐。朱丽叶特先下了车。我立刻认出了她。她快步穿过人行道，我听见她拉动了门铃的拉手。随后下来一个男人；我觉得那男人我也认得。他走到路灯杆下，在皮夹子里翻寻，笨拙地摸出几枚银币，举起胳膊凑到灯下察看。他投在地上的影子，显出一副棱角嶙峋的怪状！我想从藏身处冲出去。一种沉重的东西把我钉在原地。我想喊。喊声卡在喉咙里。与此同时，一股寒气从心口直冲头顶。我觉得生命仿佛正慢慢离开我的躯体。我使出超人的力气，迈着踉跄的步子朝那男人走去。门开了，朱丽叶特边说边走了进去：
 
 ===Original===
 “Well, are you coming?”

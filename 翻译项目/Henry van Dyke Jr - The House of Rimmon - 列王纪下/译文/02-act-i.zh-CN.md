@@ -82,6 +82,7 @@ Tsarpi: I? I do not think; I only do my part. But can the gods bless this?
 Rezon: The gods can bless Whatever they decree; their will makes right; And this is for the glory of the house Of Rimmon—and for thee, my queen. Come, come! The night grows dark: we'll perfect our alliance.
 
 ===Chinese===
+
 利汛：瑟璧！
 
 瑟璧：乃缦之家的主母，向临门之家的守护者问安。
@@ -90,7 +91,7 @@ Rezon: The gods can bless Whatever they decree; their will makes right; And this
 
 瑟璧：（把手伸给他，却挡开他的拥抱。）瑟璧就这样迎接利汛！好了，不要再过来！除非我已听见，是什么事让你在夜里，来到这个在全大马士革最恨你、却最不惧你的人的园中。
 
-利汛：（起身，怒声说道。）信我，我以加倍的仇恨回报他的轻蔑——乃缦，这个君王所尊崇、百姓所爱戴的人，他与贵族和祭司作对，与临门之家的神谕作对，高喊："我们要为大马士革的自由而战！"这个有权有势的愚人，这个对自由不虔敬的信徒，他爱这座城市，胜过敬畏这座城的古神：这个把我置于他对一群奴隶的职责梦想之下的冷淡丈夫：这个人我恨，我要叫他低头。
+利汛：（起身，怒声说道。）信我，我以加倍的仇恨回报他的轻蔑——乃缦，这个君王所尊崇、百姓所爱戴的人，他与贵族和祭司作对，与临门之家的神谕作对，高喊：“我们要为大马士革的自由而战！”这个有权有势的愚人，这个敬奉自由却亵渎神明的信徒，他爱这座城市，胜过敬畏这座城的古神：这个把我置于他对一群奴隶的职责梦想之下的冷淡丈夫：这个人我恨，我要叫他低头。
 
 瑟璧：我想我也恨他。即便他拥我入怀，他也与我隔着一层，被某种我所不能理解的东西，既不顺从我的意愿，也不被泪水融化，更不能被百般温柔彻底化解，尽管他发誓他爱妻子仅次于爱荣誉！其次？那太低了！我要么居首，要么宁可不要。
 
@@ -110,7 +111,7 @@ Rezon: The gods can bless Whatever they decree; their will makes right; And this
 
 瑟璧：若我失败呢？
 
-利汛：我还有一支箭。在王做决断之前，最后的申诉是诉诸临门的神谕。由你来解读征兆！你曾是这神庙的女祭司，你将作天意的诠释者，说一句话，在此青铜之卒的胸中融化他的心。
+利汛：我还有一支箭。在王做决断之前，最后的申诉是诉诸临门的神谕。由你来解读征兆！你曾是这神庙的女祭司，你将作天意的诠释者，说一句话，在这铁石心肠的军人胸中融化他的心。
 
 瑟璧：可若那反而燃起火来呢？
 
@@ -186,6 +187,7 @@ Naaman: Child, thy words are wild; Thy troubles have bewildered all thy brain. G
 Ruahmah: Master, good night, And may thy slumber be as sweet and deep As if thou camped at snowy Hermon's foot, Amid the music of his waterfalls And watched by winged sentries of the sky. There friendly oak-trees bend their boughs above The weary head, pillowed on earth's kind breast, And unpolluted breezes lightly breathe A song of sleep among the murmuring leaves. There the big stars draw nearer, and the sun Looks forth serene, undimmed by city's mirk Or smoke of idol-temples, to behold The waking wonder of the widespread world, And life renews itself with every morn In purest joy of living. May the Lord Deliver thee, dear master, from the nets Laid for thy feet, and lead thee out, along The open path, beneath the open sky! Thou shall be followed always by the heart Of one poor captive maid who prays for thee.
 
 ===Chinese===
+
 如阿玛：我听到了什么？神啊，在你纯洁无声的星斗之下，竟谋划着何等的羞耻之事！难道就是为这个，我才被从以色列蒙福的群山间掳来，在这谎言之乡伺候一个异教主母吗？啊，奸诈可耻的祭司！啊，无耻的妻子，你的丈夫太高贵，竟不会疑心你的罪！正是他那慷慨之心的伟大，将他送入他们的手中。我能做什么？什么也不能——一个奴隶——被所有同伴奴隶所恨所嘲！啊，苦楚的囚徒生涯！我在这情欲与奢华的阴暗背信之气中窒息；我在这临门之家的阴影下昏厥。神啊，开恩！领我回到以色列吧。回到以色列！
 
 努布塔：看！那个希伯来使女在这里——她想家了；我们来安慰安慰她！
@@ -220,7 +222,7 @@ Ruahmah: Master, good night, And may thy slumber be as sweet and deep As if thou
 
 乃缦：你从哪里来？你的声音像你主母，可你的面貌有几分异乡之色。说出你的名字、你的故土。
 
-如阿玛：如阿玛是我的名字，一个被掳的使女，以色列一位公主的女儿——在那里，从前我曾见过老爷骑马穿过我们的高地，那时撒马利亚与大马士革结盟，要击败亚述——我们共同的仇敌。
+如阿玛：如阿玛是我的名字，一个被掳的使女，以色列一位王子的女儿——在那里，从前我曾见过老爷骑马穿过我们的高地，那时撒玛利亚与大马士革结盟，要击败亚述——我们共同的仇敌。
 
 乃缦：啊，荣耀的日子，生机盎然！你还记得那些日子？
 
@@ -424,6 +426,7 @@ Benhadad: Speak not so high, my son. Must we not bow Our heads before the sovere
 Naaman: O King, I am unlearned in the lore of priests; Yet well I know that there are hidden powers About us, working mortal weal and woe Beyond the force of mortal to control. And if these powers appear in love and truth, I think they must be gods, and worship them. But if their secret will is manifest In blind decrees of sheer omnipotence, That punish where no fault is found, and smite The poor with undeserved calamity, And pierce the undefended in the dark With arrows of injustice, and foredoom The innocent to burn in endless pain, I will not call this fierce almightiness Divine. Though I must bear, with every man, The burden of my life ordained, I'll keep My soul unterrified, and tread the path Of truth and honour with a steady heart! But if I err in this; and if there be Divinities whose will is cruel, unjust, Capricious and supreme, I will forswear The favour of these gods, and take my part With man to suffer and for man to die. Have ye not heard, my lords? The oracle Proclaims to me, to me alone, the doom Of vengeance if I lead the army out. "Conquered or conquering!" I grip that chance! Damascus free, her foes all beaten back, The people saved from slavery, the King Upheld in honour on his ancient throne— O what's the cost of this? I'll gladly pay Whatever gods there be, whatever price They ask for this one victory. Give me This gilded sign of shame to carry back; I'll shake it in the face of Asshur's king, And break it on his teeth.
 
 ===Chinese===
+
 拉卡兹：（煞有介事地。）王啊，我是个讲理的人；有人称我极其聪明谨慎；但这一点我不愿多言，因为我也是谦逊之人。请容我为你陈词、劝导，以道理说服你选择和平。这副金轭或是一杯苦酒，但拥抱在怀，总胜过让我们那些值钱的家当，在战争那野蛮的角上冒险。我们要让所有的财富、我们这些宝贵的性命冒风险吗？贵族本不多，富人本罕见，聪明人更稀少；他们是生命之树上的珍宝，而那些平民不过是新娘、是泥土木屑罢了。舍了这座城罢，但要救起那些托浮这船的基石！我说得可好？
 
 便哈达：（摇头。）好得很！雄辩得很！只是意思朦胧难明。
@@ -446,9 +449,9 @@ Naaman: O King, I am unlearned in the lore of priests; Yet well I know that ther
 
 乃缦：我的王啊，没有哪一种咒诅，比点燃一颗胸中烈火更为可怖——那是为出卖荣誉以苟延怯懦之命、每一口呼吸皆是耻辱的人所点燃！我若出卖追随我的人、出卖信赖我的城、出卖我誓言所系的国家，有什么王能护我免于我内心深处的鄙夷，有什么神能将我从那自造的地狱中释放？亚述的慈悲我晓得；那如同潜行的猛虎一般残忍。交出大马士革，她的街道将流淌无辜之血的江河；这城的心脏，那颗强健劳作的心，在野牛残暴的蹄下受伤、碾碎，将控告她的元帅——他正安然端坐于贵族之间，在某个惬意之处。我倒是安全了——免于未识之神们所威吓的愤怒，却要被我所认识的人永远咒骂——那才是我所怕的咒诅。
 
-便哈达：我的儿，不要把话说的这样高。我们岂不应当在天上的众主权之前低头？那些看不见的掌权者，乃是神圣的。
+便哈达：我的儿，不要把话说得这样高。我们岂不应当在天上的众主权之前低头？那些看不见的掌权者，乃是神圣的。
 
-乃缦：王啊，我在祭司的学问上未曾受教；然而我深知，在我们四围有隐秘的权势，主宰着凡人的祸福，非人力所能左右。倘若这些权势以爱与真理显现，我想他们必是神，我必敬拜他们。但若他们隐秘的旨意，显在纯粹全能之盲目的命令之中——无罪之处施罚，以不应受的灾祸击打穷人，在暗中以不义之箭刺穿无防备之人，注定无辜者于无尽痛苦中焚烧——我便不称这凶猛的全能为神圣。虽然我必须与每个人一样，承担我所受之生命的重担，我仍要保全我的灵魂不受惊吓，以稳定之心踏上真理与荣誉之路！但若我于此有误；倘若真有意愿残酷、不公、喜怒无常而又至高无上的神，我愿弃绝这些神的恩宠，站在人这一边，与人同受苦，为人而死。诸位大人可曾听见？那神谕向我——只向我一人——宣告：我若率军出征，便要遭报应。"非胜即败！"我紧握这一线生机！大马士革得自由，她的一切仇敌被击退，百姓得免于奴役，王在他古老的宝座上受尊崇——哦，这代价为何？凡存在的神，无论他们为何这一次胜利索取何等代价，我都甘愿支付。把这镀金的耻辱之记交给我带回去；我要在亚述王面前摇晃它，把它摔碎在他的牙齿上。
+乃缦：王啊，我在祭司的学问上未曾受教；然而我深知，在我们四围有隐秘的权势，主宰着凡人的祸福，非人力所能左右。倘若这些权势以爱与真理显现，我想他们必是神，我必敬拜他们。但若他们隐秘的旨意，显在纯粹全能之盲目的命令之中——无罪之处施罚，以不应受的灾祸击打穷人，在暗中以不义之箭刺穿无防备之人，注定无辜者于无尽痛苦中焚烧——我便不称这凶猛的全能为神圣。虽然我必须与每个人一样，承担我所受之生命的重担，我仍要保全我的灵魂不受惊吓，以稳定之心踏上真理与荣誉之路！但若我于此有误；倘若真有意愿残酷、不公、喜怒无常而又至高无上的神，我愿弃绝这些神的恩宠，站在人这一边，与人同受苦，为人而死。诸位大人可曾听见？那神谕向我——只向我一人——宣告：我若率军出征，便要遭报应。“无论胜败！”我紧握这一线生机！大马士革得自由，她的一切仇敌被击退，百姓得免于奴役，王在他古老的宝座上受尊崇——哦，这代价为何？凡存在的神，无论他们为何这一次胜利索取何等代价，我都甘愿支付。把这镀金的耻辱之记交给我带回去；我要在亚述王面前摇晃它，把它摔碎在他的牙齿上。
 
 ===Original===
 Benhadad: (Rising.) Then go, my never-beaten captain, go! And may the powers that hear thy solemn vow Forgive thy rashness for Damascus' sake, Prosper thy fighting, and remit thy pledge.

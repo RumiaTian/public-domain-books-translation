@@ -84,9 +84,10 @@ Elderly Miss Chapman twiddled her chain. “I hope I did right Mrs. Gurley. She 
 “I don’t think she’s lazy,” said Miss Chapman. “At least she takes great pains with her lessons at night.”
 
 ===Chinese===
+
 年长的查普曼小姐捻动她的金链。「但愿我没做错，格利太太。她轮过一个星期的清晨练琴，可那天过后她一整天都白着一张脸，我就没再把她排进去。但愿我没做错吧？」
 
-「哦，这个嘛，咱们总不想把她们弄出病来，你是知道的，」格利太太答道，用的是她对查普曼小姐惯常的那副受理不理的口气。「只要不是光偷懒就好。」
+「哦，这个嘛，咱们总不想把她们弄出病来，你是知道的，」格利太太答道，用的是她对查普曼小姐惯常的那副爱理不理的口气。「只要不是光偷懒就好。」
 
 「我看她不懒，」查普曼小姐说。「至少夜里做功课，她是很下苦功的。」
 
@@ -174,13 +175,14 @@ Here Bertha’s chum, a girl called Inez, chimed in from the other side.
 “It’s all very well for you,” she said to Bertha, in a deep, slow voice. “You’re a weekly boarder.”
 
 ===Chinese===
+
 劳拉艳羡地望着那满满一盒，谦逊地挑了最短的一支。伯莎·拉姆齐画完了自己的地图，往椅背上一靠。
 
 「还有，下回你要是想在茶桌上呜呜地哭鼻子，就按住你的眉毛，唱《统治吧，不列颠尼亚》（Rule Britannia）去。——它*当真*想它的妈妈了呀，可怜的小东西？」
 
 这时，伯莎的死党、一个名叫伊内兹（Inez）的姑娘从另一边搭了腔。
 
-「你说起来自然轻巧，」她用低沉迟缓的嗓音对伯莎说。「你是每个礼拜都回家住的。」
+「你说起来自然轻巧，」她用低沉迟缓的嗓音对伯莎说。「你是每周回家的寄宿生。」
 
 ===Original===
 Laura had the wish to be very pleasant, in return for the pencil. So she drew a sigh, and said, with overemphasis: “How nice for your mother to have you home every week!”
@@ -192,9 +194,10 @@ Bertha only laughed at this, in a teasing way: “Yes, isn’t it?” But Inez l
 “Who’s talking down there?” came the governess’s cry. “Here you, the new girl, Laura what’s-your-name, come up to the map.”
 
 ===Chinese===
+
 劳拉有心报答这支铅笔，想显得格外亲热。于是她叹了口气，加重语气说：「你妈妈每个礼拜都能接你回家，多好呀！」
 
-伯莎听了只是逗弄似的笑道：「可不是嘛！」伊内兹却从她背后探讨身来，捅了劳拉一下。
+伯莎听了只是逗弄似的笑道：「可不是嘛！」伊内兹却从她背后探过身来，捅了劳拉一下。
 
 「闭嘴！」她用眼色传话。
 

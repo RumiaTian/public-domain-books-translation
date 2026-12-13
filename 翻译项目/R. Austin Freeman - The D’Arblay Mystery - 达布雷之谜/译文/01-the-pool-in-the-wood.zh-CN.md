@@ -58,7 +58,7 @@ It was a truly appalling experience. Utterly unprepared for this awful apparitio
 ===Original===
 Recovering somewhat from the shock of this sudden and fearful encounter, I stood up and rapidly considered what I had better do. It was clearly not for me to make any examination or meddle with the corpse in any way; indeed, when I considered the early hour and the remoteness of this solitary place, it seemed prudent to avoid the possibility of being seen there by any chance stranger. Thus reflecting, with my eyes still riveted on the pallid, impassive face, so strangely sleeping below the glassy surface and conveying to me somehow a dim sense of familiarity, I pocketed my tubes, and, turning back, stole away along the woodland track, treading lightly, almost stealthily, as one escaping from the scene of a crime.
 ===Chinese===
-从这场突然而可怕的相遇的震撼中稍稍定下神来，我站起身，飞快地盘算着下一步该怎么办。显然，不该由我来验看，也不该以任何方式惊动这具尸体；的确，想到时辰尚早、此地又是这般僻静，还是谨慎为妙，免得被哪个偶然路过的陌生人看见我在这里。我一面这样想着，一面目光仍钉在那张苍白、木然的脸——它在玻璃似的水面下奇怪地沉睡着，不知怎的给我一种隐隐的似曾相识之感——一面把管子装进口袋，转身往回走，沿着林中小学蹑足而去，脚步放得极轻，几乎是偷偷摸摸的，像一个人正从犯罪现场逃开。
+从这场突然而可怕的相遇的震撼中稍稍定下神来，我站起身，飞快地盘算着下一步该怎么办。显然，不该由我来验看，也不该以任何方式惊动这具尸体；的确，想到时辰尚早、此地又是这般僻静，还是谨慎为妙，免得被哪个偶然路过的陌生人看见我在这里。我一面这样想着，一面目光仍钉在那张苍白、木然的脸——它在玻璃似的水面下奇怪地沉睡着，不知怎的给我一种隐隐的似曾相识之感——一面把管子装进口袋，转身往回走，沿着林中小径蹑足而去，脚步放得极轻，几乎是偷偷摸摸的，像一个人正从犯罪现场逃开。
 
 ===Original===
 Very different was my mood, as I retraced my steps, from that in which I had come. Gone was all my gaiety and holiday spirit. The dread meeting had brought me into an atmosphere of tragedy, perchance even of something more than tragedy. With death I was familiar enough; death as it comes to men, prefaced by sickness or even by injury. But the dead man who lay in that still and silent pool in the heart of the wood had come there by none of the ordinary chances of normal life. It seemed barely possible that he could have fallen in by mere misadventure, for the pond was too shallow and its bottom shelved too gently for accidental drowning to be conceivable. Nor was the strange, sequestered spot without significance. It was just such a spot as might well be chosen by one who sought to end his life﻿—or another’s.
@@ -173,7 +173,7 @@ She looked up at me, and to my relief answered me with quiet composure:
 ===Original===
 There was nothing more to be said; and loath as I was to leave her alone with the dead, my heart assented to her decision. In her place, I should have had the same feeling. Accordingly, with a promise to return as quickly as I could, I stole away along the woodland track. When I turned to take a last glance at her before plunging into the wood, she was once more leaning over the head that lay in her lap, looking with fond grief into the impassive face and stroking the dank hair.
 ===Chinese===
-再没有别的话可说了；虽然我不忍把她独自留在死者身边，我的内心却赞成她的决定。我若处在她的地位，也会有同样的心情。于是，我答应尽快赶回来，便沿着林中小学悄悄离开了。在我正要没入林中时，回头看了她最后一眼，只见她又俯身对着躺在膝上的那颗头，带着深情的哀恸凝望那张木然的脸，抚着那湿漉漉的头发。
+再没有别的话可说了；虽然我不忍把她独自留在死者身边，我的内心却赞成她的决定。我若处在她的地位，也会有同样的心情。于是，我答应尽快赶回来，便沿着林中小径悄悄离开了。在我正要没入林中时，回头看了她最后一眼，只见她又俯身对着躺在膝上的那颗头，带着深情的哀恸凝望那张木然的脸，抚着那湿漉漉的头发。
 
 ===Original===
 My intention had been to go straight to the police-station, when I had ascertained its whereabouts, and make my report to the officer in charge. But a fortunate chance rendered this proceeding unnecessary, for, at the moment when I emerged from the top of Wood Lane, I saw a police-officer, mounted on a bicycle﻿—a road patrol, as I assumed him to be﻿—approaching along the Archway Road. I hailed him to stop, and as he dismounted and stepped on to the footway I gave him a brief account of the finding of the body and my meeting with the daughter of the dead man. He listened with calm, businesslike interest, and, when I had finished, said:
@@ -188,7 +188,7 @@ My intention had been to go straight to the police-station, when I had ascertain
 ===Original===
 I agreed gladly to this arrangement, and when I had seen him mount his machine and shoot away along the road, I turned back down the Lane and reentered the wood. Before taking up my post, I walked quickly down the path and along the track to the opening by the pond. My new friend was sitting just as I had left her, but she looked up as I emerged from the track and advanced towards her. I told her briefly what had happened and was about to retire when she asked: “Will they take him to our house?”
 ===Chinese===
-我欣然同意了这个安排，看着它跨上车、顺着大路飞驰而去，我便转身走下木巷，重新进了林子。在上岗等候之前，我快步顺着小路沿窄径走到池塘边的空地。我这位新朋友还坐在我离开时的老地方，但我从径口一出来朝她走去时，她抬起了头。我把经过简单告诉了她，正要退开，她问道：“他们会把他抬回我们家吗？”
+我欣然同意了这个安排，看着他跨上车、顺着大路飞驰而去，我便转身走下木巷，重新进了林子。在上岗等候之前，我快步顺着小路沿窄径走到池塘边的空地。我这位新朋友还坐在我离开时的老地方，但我从径口一出来朝她走去时，她抬起了头。我把经过简单告诉了她，正要退开，她问道：“他们会把他抬回我们家吗？”
 
 ===Original===
 “I am afraid not,” I replied. “There will have to be an inquiry by the coroner, and until that is finished his body will have to remain in the mortuary.”

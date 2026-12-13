@@ -102,8 +102,6 @@ Captain Brown said, “I can offer you fifty dollars to guide us to the ruined c
 
 布朗船长说：“请你给我们当向导，带我们去那座废城——查恩，我可以付你五十美元。而且，也许，我还能出*一万美元*，请你再替我们干一件小差事。”
 
----
-
 ===Original===
 The shock of that was more effective than cold water had been. Garth jerked back, for the first time looking at his companions. There were two of them—a man and a girl, their neat tropical outfits looking out of a place in this grimy dive. The man was thin and bronzed, looking as though all the moisture had been boiled out of him by hot suns. He was made of tough leather, Garth thought. His face was the most expressionless one Garth had ever seen—pale, shallow eyes, a rattrap mouth, and the general air of a tiger taking it easy.
 
@@ -175,8 +173,6 @@ Brown stroked his cheek with a calloused thumb. “Suit yourself. Here’s the s
 “别提了，”加思说，“就算在木卫三，人也通常各管各的事——多半如此。”
 
 布朗用长着老茧的拇指摩挲着脸颊。“随你。那么，事情是这样的。这事绝对机密，否则交易就告吹。往后你自会明白为什么。不管怎样——我们要你给我们当向导，进黑森林去。”
-
----
 
 ===Original===
 Garth’s laughter rang harsh and bitter. Brown and the girl watched him with impassive eyes.
@@ -280,19 +276,18 @@ Garth said angrily, “Remember what I told you about the Noctoli? The effect of
 “Natural immunity,” Garth said. “Built up over a period of generations. I didn’t have that—then.”
 
 ===Chinese===
+
 “从扎尔诺（the Zarno）那儿学的吗，加思？”
 
 “我不知道！根本就没有证据证明扎尔诺真的存在！”
 
 “要是你钻进黑森林够深的话——”
 
-加思恼怒地说：“还记得我跟你说过的诺克托利花吗？花粉的作用？等我回到这儿的奥尔镇（Oretown）时，我已经失忆了。我——”他迟疑了一下，“我不记得了。黑森林里发生过什么，我从来就没想起来过。”
+加思恼怒地说：“还记得我跟你说过的诺克托利花吗？花粉的作用？等我回到这儿的奥尔镇（Oreport）时，我已经失忆了。我——”他迟疑了一下，“我不记得了。黑森林里发生过什么，我从来就没想起来过。”
 
 “嗯——”布朗又摩挲了一下脸颊，“一个外人从未见过的、野蛮人的失落种族——一个说着古族语言的种族。他们怎么能住在你那些诺克托利花的附近？”
 
 “天然免疫，”加思说，“一代代积累起来的。我那时——还没有。”
-
----
 
 ===Original===
 The girl leaned forward, ignoring Brown. “Mr. Garth,” she said swiftly, “I think I’d better explain a bit more. Shut up, Carver!” She frowned at Brown. “There’ve been too many mysteries. Here’s the setup. I’ve got half of a—a map. It shows the location of something in the Black Forest that’s immensely valuable—the greatest treasure the System’s ever known. I don’t know what it is. The original inscription, in the Ancient’s language, is cryptic as the devil. But the Ancients thought this treasure important enough to be worth hiding in the Black Forest. They set the Zarno to guard it. See?”
@@ -310,7 +305,8 @@ Garth grunted. “So what?”
 Garth said, “No cure’s been found yet, then.”
 
 ===Chinese===
-“是这样——我叫葆拉·特伦特（Paula Trent），考古学家。这倒不重要。几个月来，卡弗和我一直在等机会，凑齐一支探险队赶到这儿来。起初我们没钱，等有了钱，政府又不批。他们说我们拿不出证据，黑森林又是无法穿越的。于是我们等。一个月前，我们听说有一艘考察船『猎人号』（the Hunter）要来这儿考察查恩。还是老一套——在废墟里东挖西掘，想弄明白那些机器和机器人是怎么运转的，想从铭文里看出点名堂。想找到治愈银瘟的办法。”
+
+“是这样——我叫葆拉·特伦特（Paula Trent），考古学家。这倒不重要。几个月来，卡弗和我一直在等机会，凑齐一支探险队赶到这儿来。起初我们没钱，等有了钱，政府又不批。他们说我们拿不出证据，黑森林又是无法穿越的。于是我们等。一个月前，我们听说有一艘考察船“猎人号”（the Hunter）要来这儿考察查恩。还是老一套——在废墟里东挖西掘，想弄明白那些机器和机器人是怎么运转的，想从铭文里看出点名堂。想找到治愈银瘟的办法。”
 
 加思说：“这么说，到现在还没找到治法。”
 
@@ -320,7 +316,8 @@ Paula shook her head. “No. Since it started on Earth ten years ago, it’s wip
 “Desertion, eh?”
 
 ===Chinese===
-葆拉摇摇头。“没有。自从十年前它在地球上出现以来，已经夺走了二十分之一人口的生命，要是不遏止住，它就会毁掉我们世界上所有的生命。可这都是旧闻了。只是政府正把他们最出色的人派到木卫三来，因为人们知道银瘟曾经在这里存在过、后来被制服了。查恩的铭文证明了这一点。可铭文没说治法是什么，也没留下任何线索。不过——”她把金红色的头发从额前往后一捋，“卡弗和我已经在『猎人号』的船员里安插了自己人。都是些硬朗的好手，会跟我们一起冲进黑森林去。带着装备。”
+
+葆拉摇摇头。“没有。自从十年前它在地球上出现以来，已经夺走了二十分之一人口的生命，要是不遏止住，它就会毁掉我们世界上所有的生命。可这都是旧闻了。只是政府正把他们最出色的人派到木卫三来，因为人们知道银瘟曾经在这里存在过、后来被制服了。查恩的铭文证明了这一点。可铭文没说治法是什么，也没留下任何线索。不过——”她把金红色的头发从额前往后一捋，“卡弗和我已经在“猎人号”的船员里安插了自己人。都是些硬朗的好手，会跟我们一起冲进黑森林去。带着装备。”
 
 “开小差，是吧？”
 
@@ -332,11 +329,12 @@ Paula shook her head. “No. Since it started on Earth ten years ago, it’s wip
 “That’s why we want you. You know the Forest, and you know the Ancient Tongue. Guide the Hunter crew to Chahnn. Then, when we give the word—head for the Black Forest with us.”
 
 ===Chinese===
+
 “理论上算是吧。但这是唯一的办法。没人肯听我们的。我们明知——我们明知——古族把他们最珍贵的宝藏藏在了黑森林里。那是什么我们不知道。我们盼着它能解开一堆难题——他们机器靠什么驱动的谜、古族到底出了什么事——诸如此类。”
 
 “飞机用不了，”加思说，“森林里没有地方降落。”
 
-“正因如此我们才要你。你熟森林，又懂古语。领着『猎人号』的船员去查恩。然后，等我们一声令下——跟我们一起奔黑森林去。”
+“正因如此我们才要你。你熟森林，又懂古语。领着“猎人号”的船员去查恩。然后，等我们一声令下——跟我们一起奔黑森林去。”
 
 ===Original===
 Garth said, “On one condition. You can’t go.”
@@ -355,8 +353,6 @@ Captain Brown nodded to the girl. “All right, it’s a deal. Sorry, Paula, but
 “男人或许还能闯过去。女人不行。爱要不要，”加思固执地重复。
 
 布朗船长朝姑娘点点头。“行，成交。对不住，葆拉，不过他说得在理。这给你十美元，加思。余下的等到了查恩再结清。我们明天木星升起之时出发。”
-
----
 
 ===Original===
 Garth didn’t answer. After a moment Paula and Brown rose and went out through the mildewed tapestry curtain. Garth didn’t blame them. The Moonflower-Ritz smelled.
@@ -394,9 +390,10 @@ He didn’t feel like talking to natives. The Tor towered against the purple sky
 Swaying a little, clutching the bottle, he headed in that direction. He had waited five years for this moment. Now, when at last he might find the answer to the problem that had turned him into a derelict, he was afraid.
 
 ===Chinese===
+
 “*Sfant!*”托洛莫在他朝门口走时冲他身后甩过来一句。听见这个词，加思的脸颊烧得通红——那是句木卫三的脏话，无法翻译；但他没有回头。他踏进泥泞的街道，一股冰冷、浓烈、带着硫磺味的风刺进他的鼻腔。
 
-他环顾四周那一簇塑料搭的原住民棚屋。在『猎人号』到来之前，他一直是奥尔镇上唯一的地球人。如今——
+他环顾四周那一簇塑料搭的原住民棚屋。在“猎人号”到来之前，他一直是奥尔镇上唯一的地球人。如今——
 
 他没心思跟原住民搭话。托尔峰（the Tor）巍然耸立在紫色的天空下，那里有木星的三颗卫星像灯笼一样闪着光。托尔峰脚下，就是加思的窝棚。
 
@@ -438,8 +435,6 @@ Moira and Doc Willard.
 
 *该死！*加思一把抓起酒瓶，逃出了屋子。他吃力地沿着通往托尔峰顶的陡峭小径往上爬。身体的劳顿反倒让他好受了些。
 
----
-
 ===Original===
 At the top, he sat down, his back against a rock. Beneath him lay Oretown, yellow-blue lights winking dimly. In a cleared field some distance away was the ovoid shape of the spaceship that had brought Paula and Brown—the Hunter.
 
@@ -450,7 +445,8 @@ Six years ago Dr. Jem Willard had come to Ganymede with his intern, Ed Garth. Wi
 An emergency call had come in one night. A native needed an appendectomy. Willard couldn’t fly a plane. He had called on Garth, and Garth had been drunk.
 
 ===Chinese===
-到了山顶，他坐下来，背靠一块岩石。脚下是奥尔镇，黄蓝相间的灯火明明灭灭。在远处一片清理出来的空地上，停着那艘把葆拉和布朗带来的宇宙飞船的卵形身影——『猎人号』。
+
+到了山顶，他坐下来，背靠一块岩石。脚下是奥尔镇，黄蓝相间的灯火明明灭灭。在远处一片清理出来的空地上，停着那艘把葆拉和布朗带来的宇宙飞船的卵形身影——“猎人号”。
 
 往西，越过一片沙质荒漠，便是查恩——一座死城，曾孕育过一种不可思议的先进科学，如今尽已失传，它的子民化为尘土。西北方，在远远的山脊之外，是黑森林，未被探索、神秘莫测、杀机四伏。
 

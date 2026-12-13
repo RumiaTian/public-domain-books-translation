@@ -1,4 +1,5 @@
 ## VI Sidelights / 六 侧闻
+
 ===Original===
 The association of coal with potatoes is one upon which I have frequently speculated, without arriving at any more satisfactory explanation than that both products are of the earth, earthy. Of the connection itself Barnard’s practise furnished several instances besides Mrs. Jablett’s establishment in Fleur-de-Lys Court, one of which was a dark and mysterious cavern a foot below the level of the street, that burrowed under an ancient house on the west side of Fetter Lane﻿—a crinkly, timber house of the three-decker type that leaned back drunkenly from the road as if about to sit down in its own back yard.
 
@@ -339,7 +340,7 @@ When I called for her a couple of hours later I found her waiting in the garden 
 As I walked up the court with this wonderful maid by my side I could hardly believe in my good fortune. By her presence and my own resulting happiness the mean surroundings became glorified and the commonest objects transfigured into things of beauty. What a delightful thoroughfare, for instance, was Fetter Lane, with its quaint charm and medieval grace! I snuffed the cabbage-laden atmosphere and seemed to breathe the scent of the asphodel. Holborn was even as the Elysian Fields; the omnibus that bore us westward was a chariot of glory; and the people who swarmed verminously on the pavements bore the semblance of the children of light.
 
 ===Chinese===
-同这位奇妙的小姐并肩走上巷子时，我几乎不敢相信自己的好运。有她在身旁，加上我自己随之而来的幸福，鄙陋的环境全都变得辉煌，最寻常的物件也化成了美的东西。譬如菲特巷，多么可喜的一条通衢，带着它古雅的情致和中世纪的风韵！我吸着满载白菜味的空气，却仿佛吸到了日光兰（asphodel）的芬芳。霍尔本（Holborn）直如极乐野（Elysian Fields）一般；载着我们西去的公共马车是一辆荣耀的战车；人行道上虫豸般糜集的人们，也都俨然光明之子的模样。
+同这位奇妙的小姐并肩走上巷子时，我几乎不敢相信自己的好运。有她在身旁，加上我自己随之而来的幸福，鄙陋的环境全都变得辉煌，最寻常的物件也化成了美的东西。譬如菲特巷，多么可喜的一条通衢，带着它古雅的情致和中世纪的风韵！我吸着满载白菜味的空气，却仿佛吸到了日光兰（asphodel）的芬芳。霍尔本（Holborn）直如极乐野（Elysian Fields）一般；载着我们西去的公共马车是一辆荣耀的战车；人行道上虫豸般麇集的人们，也都俨然光明之子的模样。
 
 ===Original===
 Love is a foolish thing judged by workaday standards, and the thoughts and actions of lovers foolish beyond measure. But the workaday standard is the wrong one, after all; for the utilitarian mind does but busy itself with the trivial and transitory interests of life, behind which looms the great and everlasting reality of the love of man and woman. There is more significance in a nightingale’s song in the hush of a summer night than in all the wisdom of Solomon (who, by the way, was not without his little experiences of the tender passion).

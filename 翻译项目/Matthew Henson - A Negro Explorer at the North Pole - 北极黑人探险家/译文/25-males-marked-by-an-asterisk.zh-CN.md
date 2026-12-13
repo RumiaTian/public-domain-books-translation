@@ -227,7 +227,7 @@ Total
 218
 
 ===Chinese===
-II 史密斯海峡因纽特人名单
+II 史密斯海峡因纽特人名单（原书按拉丁音节拼读记录，标「*」者为男性）
 1. Ac-com-o-díng-wah *
 2. Ah-díng-ah-loo
 3. Ah-dul-ah-ko-tée-ah *

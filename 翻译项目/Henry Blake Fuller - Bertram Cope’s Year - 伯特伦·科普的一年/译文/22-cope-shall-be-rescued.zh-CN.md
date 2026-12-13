@@ -26,9 +26,10 @@ They had talked through much of the dead middle of the night. Foster, wakeful an
 Cope had now no self-love to consider, no self-esteem to guard. He did not raise his face from out the pillow to reply. But he found Lemoyne rather drastic. Arthur had shown himself much in earnest, of course; he had the right, doubtless, to be reproachful; and he was fertile in suggestions looking toward his friend’s freedom. Yet his expedients were not always delicate or fair: Cope would have welcomed a lighter hand on his exacerbated spirit, a more disinterested, more impartial touch. He was glad when, one afternoon at five, a few days later, he met Randolph on the steps of the library. Randolph, by his estimate, was disinterested and impartial.
 
 ===Chinese===
+
 「你觉得她怎么样？」科普曾这么问过。随即他把脸埋进枕头，留出一只耳朵来听回答。
 
-「她是个黏人的，」勒莫因答道。「她会一直黏下去，直到有什么事、什么人把她掰开为止。然后她会像黏头一个人那样，狠狠去黏第二个人。我不敢说，她就格外看中你这个人本身。
+「她是个黏人的，」勒莫因答道。「她会一直黏下去，直到有什么事、什么人把她掰开为止。然后她会像黏头一个人那样，狠狠去黏第二个人。我不敢说，她就格外看中你这个人本身。」
 
 科普此刻既没有自负之心要顾惜，也没有自尊之意要维护。他没有从枕头里抬起脸来作答。但他觉得勒莫因未免太狠辣了些。阿瑟（Arthur）当然是一片至诚；无疑也有权苛责有加；而且为了朋友的自由，他出的主意层出不穷。只是那些权宜之计未必都细致公道：科普那颗被磨得焦灼的心，原盼着有一只更轻柔的手、一种更无私也更持平的抚触。因此几天之后，一个下午的五点钟，他在图书馆的台阶上遇见伦道夫（Randolph），心里很是乐意。照他估量，伦道夫便是个无私而持平的人。
 

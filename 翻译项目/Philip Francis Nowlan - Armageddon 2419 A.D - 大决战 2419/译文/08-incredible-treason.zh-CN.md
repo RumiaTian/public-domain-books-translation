@@ -64,7 +64,7 @@ In later years, I felt that there was a certain softening of moral fiber among t
 All this, however, is wandering afar from my story, which concerns our early battles against the Hans, and not our more modern problems of self-control.
 
 ===Chinese===
-不过，对这一切我有一点异端之见。我的同仁们一想到这个念头便惊恐万分，恰如 20 世纪的许多正人君子，听到任何异端的说法——说第一部宪法（First Constitution）最初拟定的政府框架，用到 20 世纪已不如用到 19 世纪早期那般合宜——时所感到的那样。
+不过，对这一切我有一点异端之见。我的同仁们一想到这个念头便惊恐万分，恰如 20 世纪的许多正人君子，听到任何异端的说法——说第一宪法（First Constitution）最初拟定的政府框架，用到 20 世纪已不如用到 19 世纪早期那般合宜——时所感到的那样。
 
 汉人连同他们的一切事业终被荡尽之后，我觉得民间的道德骨气有了某种程度的松软，美国人发展出了一种新的奢侈经济。我看到了贪婪、自私重新苏醒的迹象。永恒的循环似乎又在运转。我担心，私财正在缓缓地、却确定地重现，僵硬的规矩正在滋生；接下去便是腐败、堕落；到头来，某场天崩地裂的大事变会终结这个时代，开启一个新的。
 
@@ -96,7 +96,7 @@ It was a few weeks later that Big Boss Hart sent for me.
 
 “托尼，”他说，“有两件事我要同你谈谈。其中一件，我想不出几天就要成为公开的事了。咱们再想靠射击斥力射线来击落汉船，是不行了，除非用大得多的火箭弹。他们学乖了。他们正把厚厚的装甲装上船壳，装在斥力机下方的部位。今天早晨，巴-弗洛近旁，一队伊利帮（Eries）的人对一艘开了火，没有得手。爆炸震得它直晃，却穿不透。从他们的报告里我们大致得知，汉人的实验室造出了一种抗拉强度和弹性都极高的新合金，可它对斥力射线却又像筛子一般全放过去。我们的报告说，伊利帮的火箭弹都无害地弹开了。裂解光束一转向他们，那一队人几乎全军覆没。
 
-“这样一来，要不了多久，所有的帮都有硬仗打了。各位大头领刚开完全国超波电话会议，决定美国必须在全国规模上组织起来。第一步是按战区（Zone）建立分区组织。我被任命为中大西洋战区的超级头领（Superboss）。
+“这样一来，要不了多久，所有的帮都要做真买卖了。各位大头领刚开完全国超波电话会议，决定美国必须在全国规模上组织起来。第一步是按战区（Zone）建立分区组织。我被任命为中大西洋战区的超级头领（Superboss）。
 
 ===Original===
 “We’re in for it now. The Hans are sure to launch reprisal expeditions. If we’re to save the race we must keep them away from our camps and plants. I’m thinking of developing a permanent field force, along the lines of the regular armies of the 20th century you told me about. Its business will be twofold: to carry the warfare as much as possible to the Hans, and to serve as a decoy, to beep their attention from our plants. I’m going to need your help in this.

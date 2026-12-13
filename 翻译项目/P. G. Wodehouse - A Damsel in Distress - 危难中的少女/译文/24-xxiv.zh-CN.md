@@ -132,8 +132,6 @@ George laughed. Somehow the intrusion of Plummer had removed the tension. Plumme
 
 “不，不是那么回事。今天早上我收到了杰弗里的信。他叔叔中风去世了，他们当时正在曼彻斯特（Manchester）办事。”她顿了顿。“他把名下的钱全数留给了杰弗里，”她接着说，“一个便士都不剩。”
 
----
-
 ===Original===
 
 The silence seemed to stretch out interminably. The music from the castle had ceased. The quiet of the summer night was unbroken. To George the stillness had a touch of the sinister. It was the ghastly silence of the end of the world. With a shock he realized that even now he had been permitting himself to hope, futile as he recognized the hope to be. Maud had told him she loved another man. That should have been final. And yet somehow his indomitable subconscious self had refused to accept it as final. But this news ended everything. The only obstacle that had held Maud and this man apart was removed. There was nothing to prevent them marrying. George was conscious of a vast depression. The last strand of the rope had parted, and he was drifting alone out into the ocean of desolation.
@@ -249,8 +247,6 @@ She broke off. The corncrake began to call again out in the distance.
 “真希望我知道该怎么办才好，”她说着，喉咙里哽了一下。
 
 “怎么办，我两句话就能告诉您。整件事简单得近乎可笑。您爱这个男人，这个男人也爱您；先前隔开你们俩的，无非是一桩事实——他囊中羞涩，娶不起您。如今他阔了，障碍一点儿也没有了。我绝不容许您把我、把我的感情，当成什么障碍。把我一笔勾销，彻底排除在外。令尊闹的这个误会，让局面比本来要多绕几个弯，可这不难补救。学一学雷吉·宾那个绝妙的榜样吧。他当时的处境，是把打定的事一宣布就会难堪；于是他很识相，悄悄溜出去把事办了，办完之后才让大伙儿自己发现。说句实话，我从来不曾把雷吉看作什么旷世奇才；可说到替难堪的场面找条出路，不能不承认，他这条路子走得对。照他那样办吧！”
-
----
 
 ===Original===
 
@@ -395,8 +391,6 @@ George had to make an effort before he could reply. For all his sane and convinc
 乔治鼓了一把劲，才答得上话来。他那番道理讲得再清醒不过、再叫人信服不过，可眼见她当真一口应承，他心口仍旧猛地一抽。直到此刻，他才开始体会到，自己方才是绷紧到什么地步在说话。
 
 “您必须去办，”他说，“那么……再见。”
-
----
 
 ===Original===
 

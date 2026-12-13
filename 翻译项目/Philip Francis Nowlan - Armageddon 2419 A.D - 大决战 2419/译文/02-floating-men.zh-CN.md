@@ -26,7 +26,7 @@ When he alighted, his foot caught in a projecting root, and he sprawled gently f
 
 打了几枪之后，他似乎猛然拿定了主意，转身朝着我的方向一跃——令我惊愕的是，他竟从疏落的树木之间凌空飞掠过去，那一跃是我平生从未见过的。那一跳准有足足五十英尺远，尽管在弧线的顶点，他离地也不过十英尺或十二英尺。
 
-他落地时，脚绊在一根凸出的树根上，身子朝前扑倒。我说“轻轻地”，是因为他并没有像我料想的那样重重摔下。唯一能相比的，是慢动作电影，尽管我从没看过哪一种，是水平动作照常速放映、唯独垂直动作放慢的。
+他落地时，脚绊在一根凸出的树根上，身子轻轻地朝前扑倒。我说“轻轻地”，是因为他并没有像我料想的那样重重摔下。唯一能相比的，是慢动作电影，尽管我从没看过哪一种，是水平动作照常速放映、唯独垂直动作放慢的。
 
 ===Original===
 Due to my surprise, I suppose my brain did not function with its normal quickness, for I gazed at the prone figure for several seconds before I saw the blood that oozed out from under the tight green cap. Regaining my power of action, I dragged him out of sight back of the big tree. For a few moments I busied myself in an attempt to staunch the flow of blood. The wound was not a deep one. My companion was more dazed than hurt. But what of the pursuers?

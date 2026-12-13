@@ -228,7 +228,7 @@ When aunt Helen left me I plastered my hair down in an instant without even a gl
 ===Original===
 The time which I should have spent in arranging my toilet passed in gazing at my mother’s portrait. It was one of the loveliest faces imaginable. The features may not have been perfect according to rule of thumb, but the expression was simply angelic﻿—sweet, winning, gentle, and happy. I turned from the contemplation of it to another photograph﻿—one of my father﻿—in a silver frame on the dressing-table. This, too, was a fine countenance, possessed of well-cut features and refined expression. This was the prince who had won Lucy Bossier from her home. I looked around my pretty bedroom﻿—it had been my mother’s in the days of her maidenhood. In an exclusive city boarding-school, and amid the pleasant surroundings of this home, her youth had been spent.
 ===Chinese===
-本该花在梳洗打点上的工夫，都耗在凝望母亲的画像上了。那是可以想见的最可爱的脸庞之一。五官若照刻板的老规矩量，也许算不得十全，可那神情简直如天使一般——甜美、动人、温婉、欢喜。我从这凝望里转过身，去看另一张照片——父亲的一——装在梳妆台上的银相框里。这也是一张出色的脸，眉目轮廓分明，气韵清雅。这正是当年把露西·博西耶（Lucy Bossier）从娘家迎娶走的那位王子。我环顾我这间漂亮的卧室——它当年是母亲闺中岁月的居室。她的青春，就消磨在一所门禁森严的城市寄宿学校里，和这座宅子愉快的环境之间。
+本该花在梳洗打点上的工夫，都耗在凝望母亲的画像上了。那是可以想见的最可爱的脸庞之一。五官若照刻板的老规矩量，也许算不得十全，可那神情简直如天使一般——甜美、动人、温婉、欢喜。我从这凝望里转过身，去看另一张照片——父亲的一张——装在梳妆台上的银相框里。这也是一张出色的脸，眉目轮廓分明，气韵清雅。这正是当年把露西·博西耶（Lucy Bossier）从娘家迎娶走的那位王子。我环顾我这间漂亮的卧室——它当年是母亲闺中岁月的居室。她的青春，就消磨在一所门禁森严的城市寄宿学校里，和这座宅子愉快的环境之间。
 
 ===Original===
 I thought of a man and his wife at Possum Gully. The man was blear-eyed, disreputable in appearance, and failed to fulfil his duties as a father and a citizen. The woman was work-roughened and temper-soured by endless care and an unavailing struggle against poverty. Could that pair possibly be identical with this?

@@ -8,7 +8,7 @@ His heart gave a tremendous surge. It made his hands falter as he reached for th
 “Luck, Tom.”
 
 ===Chinese===
-东方的地平线刚刚透出光来——那光比炮火的闪耀更稳定——命令就下来了。雨果咬着嘴唇，一直咬到渗出血来，血色发暗。他要让他们看看——就是现在。他们尽可以命令他等待——可他再也无法克制自己了。士兵们一直紧张而镇静地站在那里，针一样的刺刀笔直朝天。“En avant！”（前进！）
+东方的地平线刚刚透出光来——那光比炮火的闪耀更稳定——命令就下来了。雨果咬着嘴唇，一直咬到渗出血来，血色发暗。他要让他们看看——就是现在。他们尽可以命令他等待——可他再也无法克制自己了。士兵们一直紧张而镇静地站在那里，针一样的刺刀笔直朝天。“前进（*En avant!*）！”
 
 他的心猛地一阵翻涌。伸手去抓梯级的时候，手都颤了一下。“出发了，雨果。”
 
@@ -136,7 +136,7 @@ Men who slept like death were kicked conscious. They rose and fired into the nig
 Hugo lit a cigarette. His eyes moved up and down the shambles. At intervals of two yards a man, his helmet trickling rain, his clothes filthy, his face inscrutable. Shayne was there on sagging knees. Hugo could not understand why he had not been killed.
 
 ===Chinese===
-他们让雨果站岗，因为他看上去仍然精力充沛。那些不必强撑着清醒的人一头栽进泥土里，立刻睡死过去。将近黎明，雨果听见无人地带里有动静。他跃过胸墙，三个纵跳就落进了敌人中间。他们正匍匐着向前摸。雨果又跳了回来。“*Ils viennent!*”（他们来了！）
+他们让雨果站岗，因为他看上去仍然精力充沛。那些不必强撑着清醒的人一头栽进泥土里，立刻睡死过去。将近黎明，雨果听见无人地带里有动静。他跃过胸墙，三个纵跳就落进了敌人中间。他们正匍匐着向前摸。雨果又跳了回来。“他们来了（*Ils viennent!*）！”
 
 睡得如同死人的人们被踢醒。他们爬起来，朝黑夜里开火。偷袭的突然性被粉碎了。敌人继续涌上前来，在黑暗中与精疲力竭的外籍军团士兵接战。两次，当防线眼看要被淹没时，雨果冲进敌群，把枪管当棍子使，横扫四方。他在人群里穿行，又打又砸。两次，他都把自己的突出部从覆灭的边缘救了回来。天色阴沉地亮了。下起雨来。士兵们默默地站在他们的死者中间。
 

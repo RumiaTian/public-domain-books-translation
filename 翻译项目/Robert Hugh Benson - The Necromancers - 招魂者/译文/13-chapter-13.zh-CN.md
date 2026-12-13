@@ -20,8 +20,6 @@ But young Mr. Baxter was another matter, and there was a deal to say about him.
 
 可年轻的巴克斯特先生就另当别论了，关于他大有可谈之处。他是位绅士——这错不了；瞧着也像是有头脑的人；可惜这阵子为了这档子事，来得这样勤。今儿晚上他脱外套时，对帕克先生半个字也没说；帕克先生觉着他气色不大好。
 
----
-
 ===Original===
 “He was too quiet-like,” said the butler.
 
@@ -36,8 +34,6 @@ As for human motives, these were not called in question at all. It appeared to a
 
 至于人情上的动机，那压根儿不在被追究之列。有些人似乎以此等事为乐，正如别的人也许搜集古瓷、或是练习科蒂荣舞（cotillion）。事情就是这样，一桩既成的事实，再没有什么可说的了。帕克先生从前在卡拉登夫人府上做副男仆总管的时候，那位老夫人迷上了养凸胸鸽；贝克小姐也听人说过，有位贵族老爷自家还开着一爿木工铺呢。
 
----
-
 ===Original===
 These things were so, then; and meantime here was a cigar to be smoked by Mr. Parker, and a little weak tea to be taken by the three ladies.
 
@@ -51,8 +47,6 @@ But, without, the wind tore unceasingly, laden with rain, through the gusty dark
 大约十点一刻光景，话头又转回到天气上来。在这屋里，一切都舒服到了极点。熊熊炉火前铺着一块黑色呢毯，镶一道红色流苏边，搁脚正合适；厚重的红窗帘把黑暗挡在外面，凡是摆瓷器的玻璃柜让得出的地方，墙上便挂着大幅的合影——成婚的喜宴、贵族的宅邸。另一只玻璃柜里，一只查理王小猎犬以一种永恒的龇牙咧嘴望着在座的诸人，可它那一双褐眼的温和却叫这凶相露了馅；与它遥遥相对、在壁炉另一边的，是一大窝蜂鸟，略微蒙尘、色泽黯淡，永远停驻在一棵生着地衣的树的花枝之上，身后一片火红的落日，把它们的身影衬出来。
 
 可外头呢，风一刻也不停地裹着雨，撕裂那小花园里一阵阵的黑夜；风势稍歇的间隙，屋顶上急促的滴水便一遍又一遍地溅落在石板小径上。这一夜狂暴得很，帕克先生前后说了四回：他只盼没人会要一辆双轮马车。他今夜也真是糊涂，竟自己揽下了送客出门的差事，还准了威廉想睡便去睡。而这种事向来拖得晚，十一点前难得收场，常常要闹到将近午夜。
-
----
 
 ===Original===
 Mrs. Martin, in her blouse, moved a little nearer the fire, and said she must be off soon to bed; Mrs. Mayle, in her black silk, added that there was no telling when her ladyship would get to bed, what with Mrs. Stapleton and all, and commiserated Miss Baker; Miss Baker moaned a little in self-pity; and Mr. Parker remarked for the fifth time that it was a wild night. It was an astonishingly serene and domestic atmosphere: no effort of imagination or wit was required from anybody; it was enough to make observations when they occurred to the brain, and they would meet with a tranquil response.
@@ -92,8 +86,6 @@ At the beginning of the séance the medium had repeated his warnings as to Lauri
 
 降神会（séance）伊始，那灵媒又重申了一遍他对劳里不可入出神（trance）状态的告诫，另外又添了一两条防备之策。随后他便进了那柜棚（cabinet）；炉火已被压在灰下，一支蜡烛点着了，搁在隔壁那间小屋的拐角后面，位置恰好，使它那罩着的光只落在柜棚上、落在其中的灵媒身上。
 
----
-
 ===Original===
 When the silence became fixed, Lady Laura for the first time perceived the rage of wind and rain outside. The very intensity of the interior stillness and the rapture of attention emphasized to an extraordinary degree the windy roar without. Yet the silence seemed to her, now as always, to have a peculiar faculty of detaching the psychical from the physical atmosphere. In spite of the batter of rain not ten feet away, the sighing between the shutters, and even the lift now and again of the heavy curtains in the draught, she seemed to herself as remote from it as does a man crouching in the dark under some ruin feels himself at an almost infinite distance from the pick and the hammer of the rescuers. These were in one world, she in another.
 
@@ -107,8 +99,6 @@ An endless procession of thoughts defiled before her as she sat, yet these too w
 一个多钟头里，没有任何动静。她自己面朝炉火坐着，劳里在她左侧、背对窗户望向那柜棚，斯台普顿太太坐在她对面。
 
 她坐着，一列无穷无尽的想法从眼前鱼贯而过，可这些也有些隔膜——可以说，远远地浮在意识的表层：它们并不曾接近那个意志的领域——那意志此刻悬着、警醒着，守在另一度存在之上。她偶或不动头，只拿眼角瞟一瞟左侧那张大半侧过去的侧脸，瞟一瞟对面那个有几分祖鲁人似的轮廓；又低下头去，看那张打光的小圆桌，和搁在上头的六只手。与此同时，她脑子里转着的与其说是念头，不如说是些影像；与其说是思量，不如说是些记忆——可以说是些小剪影——老卡特卡特先生穿着他的鞋套和双排扣常礼服；那灵媒听到这位生客的名字时脸上那一现即逝的神色；今晨她面朝的圣坛上那一排雕花橡木座席；那园林的景致；尚未生叶的树上那一层粉霜；那春日蓝天的明光。……
-
----
 
 ===Original===
 It must have been, she thought, after a little over an hour that the first expected movement made itself felt—a long trembling shudder through the wood beneath her hands, followed by a strange sensation of lightness, as if the whole table rose a little from the floor. Then, almost before the movement subsided, a torrent of little taps poured itself out, as delicate and as swift and, it seemed, as perfectly calculated, as the rapping of some minute electric hammer. This was new to her, yet not so unlike other experiences as to seem strange or perturbing in any way.… Again she bent her attention to the table as the vibration ceased.
@@ -124,8 +114,6 @@ It must have been about ten minutes later that she became aware of the next phen
 
 约莫十分钟之后，她才察觉到下一个现象；叫她注意到的，是左侧那张侧脸忽地、无声地抬了起来。她把脸转向柜棚望去；那里，清清楚楚地，帷帐之间正有什么动静。有一瞬她能清楚地看见那灵媒——他双臂交叠，由胸前那两道白的袖口标出来，头深深地垂向前，睡得正沉；下一瞬，帷帐啪啪地扇了两三下，像是从里头被猛地一拽，末了便整个儿合拢，不动了。
 
----
-
 ===Original===
 She glanced quickly at the boy on her left, and in the diffused light from the other room could see him distinctly, his eyes open and watching, his lips compressed as if in some tense effort of self-control.
 
@@ -140,8 +128,6 @@ When it quieted again the breathing had become a measured moaning, as that which
 
 风再静下来时，那呼吸已变成一种有节律的呜咽，像一条睡梦中的狗在每一口呼气末了发出的那种声息；她自己则吸了一口长长的、发着颤的气——她被一种感觉压住了：这屋里正有一种角力，是她从前不曾经历过的。
 
----
-
 ===Original===
 It was impossible for her to express this even to herself; yet the perception was clear—as clear as some presentment of the senses. She knew during those moments, as she watched the swaying curtains of the cabinet in the shaded light that fell upon them, and heard now and again that low moan from behind them, that some kind of stress lay upon something that was new to her in this connection. For the time she forgot her undertone of anxiety as to this boy at her side, and a curious terrified excitement took its place. Once, even then, she glanced at him again, and saw the motionless profile watching, always watching.…
 
@@ -151,8 +137,6 @@ Then in an instant the climax came, and this is what she saw.
 她连对自己都说不清这是怎么回事；可那感知却分外分明——分明得如同感官所现的某种兆象。在那几个瞬间里，她望着罩光下摇撼的柜棚帷帐，听着背后不时传来的那一声低低呜咽，便知道：某一种重压，正压在某个——在这上头——她所全然陌生的东西身上。她一时忘了对身旁这少年那一缕隐隐的忧虑，取而代之的是一种古怪的、叫人害怕的亢奋。有一回，即便在那种时刻，她又瞟了他一眼，瞧见那纹丝不动的侧脸正盯着，永远盯着。……
 
 随后，一瞬间，高潮来了。下面便是她所见的。
-
----
 
 ===Original===
 The commotion of the curtains ceased suddenly, and they hung in straight folds from roof to floor of the little cabinet. Then they gently parted—she saw the long fingers that laid hold of them—and the form of a person came out, descended the single step, and stood on the floor before her eyes, in the plain candlelight, not four steps away.
@@ -168,8 +152,6 @@ And so for a few seconds the apparition remained.
 
 那幻影就这样停了几秒钟。
 
----
-
 ===Original===
 It seemed to the watcher that during those seconds the whole world was still. Whether in truth the wind had dropped, or whether the absorbed attention perceived nothing but the marvel before it, yet so it seemed. Even the breathing of the medium had stopped; Lady Laura heard only the ticking of the watch upon her own wrist.
 
@@ -183,8 +165,6 @@ She stood so near now, though with her back to the diffused light of the anteroo
 随即，又一阵风从西南方撕裂着卷上来，那人影朝桌子这边向前迈了一步，那动作像是一个活人走出来的，甚至——瞧着——还在地板上引起了一个活人躯体才会引起的那一缕轻颤。
 
 她此刻站得这样近——虽说背对着前室漫过来的散光——五官却比先前更清楚了：那染了色的唇，那双睁着的眼睛，鼻翼和下巴底下的阴影，甚至交叠在胸前的那些白指头。先前有一次在这屋里见过的那种朦胧的雾气，此刻一丝也无；每一道线条都如活人脸上那样分明；便连双手底下那胸脯的起伏、那纤秀斜溜的肩、那从胯到踝一道长长的曲线，全都真真切切、看得见。观望的那一双圆睁的眼又一次收进了、她的心又一次察觉了——那张俏丽的、惹人怜的脸上，那一缕淡淡的面具似的神气。
-
----
 
 ===Original===
 Once again the figure came forward, straight on to the table; and then, so swift that not a motion or a word could check it, the catastrophe fell.

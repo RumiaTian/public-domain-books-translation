@@ -88,7 +88,7 @@ Meanwhile the weather was good. One of them sat up, and rolled off the reef’s 
 A brother and sister to whom the house belonged, and a young man they had known a long time. They called her Scylla from her name Drusilla, altering it because they said she was sometimes a witch and sometimes a bitch. They were handsome and young, always together, and often visited by their friends. It was Felix, the brother, who had swum out. His sister sat up and watched him with the touch of anxiety common to females, however disciplined. “Be careful,” she called, “the tide’s turning.” He wallowed under the sea.
 
 ===Chinese===
-宅子归一对兄妹所有，同他们在一起的，还有一个相识已久的年轻人。她本名德鲁西拉（Drusilla），他们却把这名字叫成了斯库拉（Scylla）——改名，是因为他们说，她有时是个女巫，有时是条母狗。他们都俊美，都年轻，总在一处，朋友们也常来探访。游出去的，是当哥哥的菲利克斯（Felix）。妹妹坐起身来望着他，带着再怎么训练有素也免不了的那一点女性的焦心。“当心，”她喊道，“转潮了。”他在海面底下打着滚。
+宅子归一对兄妹所有，同他们在一起的，还有一个相识已久的年轻人。她本名德鲁西拉（Drusilla），他们却把这名字叫成了斯库拉（Scylla）——改名，是因为他们说，她有时是个女巫，有时是条母狗。他们都俊美，都年轻，总在一处，朋友们也常来探访。游出去的，是当弟弟的菲利克斯（Felix）。姐姐坐起身来望着他，带着再怎么训练有素也免不了的那一点女性的焦心。“当心，”她喊道，“转潮了。”他在海面底下打着滚。
 
 ===Original===
 “Leave him alone,” said the other man, “it’s the last day’s peace,” and rolled over on his face and ate pink seaweed.
@@ -482,7 +482,7 @@ Not so sure, he waited. They came back. Their fatigue was different from his, an
 That was the situation for him, as he listened, translating, to the story Felix had to tell. Felix said that Ross and he had been to a place called Gault, and he’d sung to it. Presumably a dangerous place. They had then decided to call on distant friends, who might or might not be inhabiting a cottage on a place called Tollerdown. Anyhow, supposing they were not there, a rare species of hawk known as a honey-buzzard might be observed in the vicinity. On arriving they had found their friends (Scylla seemed to be the only woman in the group, a point for reflection) in difficulties owing to their well, shrunk by the drought, yielding nothing but dead hedgehogs. A digression on the use of soda-water to make tea. An excursion down the well to clean out the hedgehogs had led to a discovery. An odd cup of some greenish stone had been found, rather like pea-soup carnelian. The state of the well had necessitated the transfer of Picus and Clarence for an indefinite stay. “You’re done in this country if your well gives out. Wait till ours does.” Carston was not interested. This might interfere with his making love to Scylla, which he had decided was to be his expression of a successful visit. Unless he found out how to use it.
 
 ===Chinese===
-这就是他的处境——他一面听、一面在心里翻译，听菲利克斯讲那段他非讲不可的故事。菲利克斯说，罗斯和他去了一个叫高尔特（Gault）的地方，他还对着它唱了歌。多半是个凶险的地方。随后他们决定去拜访远处的朋友，那些人也许住、也许没住在托勒当的一座村舍里。反正，就算扑了空，附近兴许还能观察到一种珍稀的鹰，名叫蜂鹰（honey-buzzard）。到了那儿，他们发现朋友们（这一伙里，斯库拉似乎是唯一的女人，此点可供玩味）正陷在困境里，因为他们的井遭了旱、缩了水，打上来的除了死刺猬什么都没有。中间岔开一笔，谈了用苏打水沏茶的用法。一趟下井清刺猬的探险，引出了一项发现：一只某种泛绿石头做的古怪的杯被找到了，颇像豌豆汤色的玛瑙。井的状况迫使皮库斯和克拉伦斯搬了过去长住，住到几时没个准话。“在这地界儿，井要是断了水，你就完了。等着咱这口井断水吧。”卡斯顿不感兴趣。这兴许会碍着他向斯库拉求爱——那件事他已认定，是他此行圆满的表达。除非他能想出怎么利用这件事。
+这就是他的处境——他一面听、一面在心里翻译，听菲利克斯讲那段他非讲不可的故事。菲利克斯说，罗斯和他去了一个叫高尔特（Gault）的地方，他还对着它唱了歌。多半是个凶险的地方。随后他们决定去拜访远处的朋友，那些人也许住、也许没住在托勒当的一座村舍里。反正，就算扑了空，附近兴许还能观察到一种珍稀的鹰，名叫蜂鹰（honey-buzzard）。到了那儿，他们发现朋友们（这一伙里，斯库拉似乎是唯一的女人，此点可供玩味）正陷在困境里，因为他们的井遭了旱、缩了水，打上来的除了死刺猬什么都没有。中间岔开一笔，谈了用苏打水沏茶的用法。一趟下井清刺猬的探险，引出了一项发现：一只某种泛绿石头做的古怪的杯被找到了，颇像豌豆汤色的玛瑙。井的状况迫使皮库斯和克拉伦斯搬了过来长住，住到几时没个准话。“在这地界儿，井要是断了水，你就完了。等着咱这口井断水吧。”卡斯顿不感兴趣。这兴许会碍着他向斯库拉求爱——那件事他已认定，是他此行圆满的表达。除非他能想出怎么利用这件事。
 
 ===Original===
 Then Ross produced the cup suddenly, out of his pocket, and handed it round. Carston said:
@@ -640,7 +640,7 @@ To have power at a moment’s notice, it is as well to begin by knowing a secret
 Felix was thinking that here was something nice and new, who did the things they did, a little differently. With the fundamental error that being an American, simplicity and kindness would be his chief characteristic. He surprised Carston with his quickness to explain.﻿—“We got over there, and found Picus saying he was ill and Clarence doing all the work. As usual. So, after tea with soda water, I went down in the bucket. The others hung on to the windlass and Picus strolled out. Got a fishing spear with him, because he said high hedgehogs aren’t things to handle (they smell water and fall in, poor brutes). I raised that cup along with the corpses. We were looking at it, and Picus began to whistle. You must hear him whistle; it’s like Mozart. Said he was perfectly well again. He and Ross are mighty queer birds.”
 
 ===Chinese===
-菲利克斯心里想的却是：来了个新鲜可爱的人物，干着他们干的事，只是路数略有不同。还带着一个根本性的错误认识：以为他既是美国人，头脑简单、心肠和善就该是他的头号品性。他解释得那样爽快，倒叫卡斯顿吃了一惊。——“我们到了那边，发现皮库斯（Picus）说自己病了，克拉伦斯（Clarence）一个人包揽了全部活计。跟平常一样。于是，喝过掺苏打水的茶，我就坐着吊桶下了井。其他人抓着绞盘，皮库斯溜达出去了。随身带了杆鱼矛，因为他说高处的刺猬不是能上手摆弄的东西（它们闻见水就掉进去，可怜的畜生）。我把那只杯连同那些尸体一并捞了上来。我们正端详着，皮库斯吹起口哨来了。你一定得听听他吹口哨；那像莫扎特（Mozart）。他说自己已经全好了。他和罗斯是两只了不得的怪鸟。”
+菲利克斯心里想的却是：来了个新鲜可爱的人物，干着他们干的事，只是路数略有不同。还带着一个根本性的错误认识：以为他既是美国人，头脑简单、心肠和善就该是他的头号品性。他解释得那样爽快，倒叫卡斯顿吃了一惊。——“我们到了那边，发现皮库斯（Picus）说自己病了，克拉伦斯（Clarence）一个人包揽了全部活计。跟平常一样。于是，喝过掺苏打水的茶，我就坐着吊桶下了井。其他人抓着绞盘，皮库斯溜达出去了。随身带了杆鱼矛，因为他说发臭的刺猬不是能上手摆弄的东西（它们闻见水就掉进去，可怜的畜生）。我把那只杯连同那些尸体一并捞了上来。我们正端详着，皮库斯吹起口哨来了。你一定得听听他吹口哨；那像莫扎特（Mozart）。他说自己已经全好了。他和罗斯是两只了不得的怪鸟。”
 
 ===Original===
 “Tell me more about your friends.”
@@ -816,7 +816,7 @@ Carston came upstairs to wash, bewildered by the dark stair, the corridor crosse
 Pushed out of his politeness, he said:
 
 ===Chinese===
-被一股客气劲儿推出了口，他说：
+他顾不得客气了，脱口说道：
 
 ===Original===
 “You’re the one who discovered the cup, aren’t you?”
@@ -860,8 +860,6 @@ They went down to lunch. It was his first lunch, but he felt as though never in 
 ===Chinese===
 他们下楼去吃午饭。这是他来后的头一顿午饭，可他只觉自己这辈子仿佛没干过别的，净在这儿吃饭了。他曾在美国住过，也曾来过欧洲，可那些都不作数了。那座剧场恍如另一颗地球，那些戏也不是他这出戏的序幕。这出戏没有排演过，他不知道自己的角色。或者说，纵然有个角色，他也得临场自编，而且非编出个好角色不可。迷失在一个绿色透明世界里，他是瞎的。他开始用一种自己厌恶的新方式看东西，一种近于嫉妒的看，毫无章法；核心是对斯库拉的一种敏感，眼看要化作欲望的狂怒。他记得前一夜它初起时还何等收敛，待同她弟弟进一步相熟，他还把它摒退过。——如今它又在皮库斯身上发作起来。有人说：“今天下午咱们干什么？”暑热替他们作了答。他摊在游廊上一把贝壳似的柳条椅里，一动不动，与树林面面相对。其余的人一个接一个走散了。
 
----
-
 ===Original===
 Ross went up the hill, carrying his painting things. The place he wanted could not be seen from any shade there was on the down-top. He planted his easel in the full light.
 
@@ -885,8 +883,6 @@ There was a hard, explosive sound. Several mixed noises. A bird tore out of a th
 
 ===Chinese===
 一声爆响，又硬又炸。接着几样声响混作一团。一只鸟从树丛里猛蹿出来，曲曲折折、慌慌张张地掠过一片空地，不见了。他学了一声鸟叫，随即放声大笑。“啄木鸟又耍他的把戏了。”然后他回到活计上，眯起眼睛使劲看。
-
----
 
 ===Original===
 In the verandah, Clarence slept. He dreamed that he was walking, at night, on a thin spit of rock across the sea, Picus’s slender height and great weight against his shoulders, in his arms. Picus was dead, and he was glad he was dead and it was over. The difficulty was to get rid of the body, which was coming alive somewhere else and following him. It could only be got rid of at the end of the rock, and he could not go on much longer like that. There were dark hills round the sea, and in them was the living Picus, not his at all, but another, the real one. It was such a bother, his feet were covered with blood. It wasn’t till the dead Picus was in the sea, that the real one would come out of the hills and play with him. No use waiting for day, because it was always dark in that country.
@@ -1146,7 +1142,7 @@ He answered: “You said two things at tea. The Latin bit, which means, I think,
 “Then you said another thing﻿—you said that you all knew what despair is. How can that be true?”
 
 ===Chinese===
-“后来你还说了另一件——你们说，你们全都知道绝望是什么。这怎么会是真的？”
+“后来你还说了另一件——你说，你们全都知道绝望是什么。这怎么会是真的？”
 
 ===Original===
 Scylla said: “Well, I take it that we have to know everything about being lost.”
@@ -1329,8 +1325,6 @@ And called it: *The last twist of the knife.* Adieu.”
  睡吧，为人生作好准备。
 
 还给它起了个名字：*刀子的最后一拧。*再会。”
-
----
 
 ===Original===
 The log, as he expected, was large and most unwilling to be moved; the cliff-path more a gesture in broken clay than an ascent.
@@ -1730,7 +1724,7 @@ Ross caught up Scylla, walking ahead, picking out the track. “A word with you,
 “Perhaps not Felix. Brothers will be brothers.”
 
 ===Chinese===
-“菲利克斯也许除外。兄弟到底是兄弟。”
+“菲利克斯也许除外。弟弟到底是弟弟。”
 
 ===Original===
 “Carston’s bored. Today he’s upset. Satan’s looking for a job for him. I think you were to have been the job.”
@@ -2176,7 +2170,7 @@ Carston’s fatigue had passed into charity. They were all overtired, of course.
 “There were no bones broken,” he said, “you’ve got the mead, and we’ve all got back.” He was furious when Clarence ignored him, and went out into the half-light after the man who seemed to combine all the elements of a family curse. Felix began:
 
 ===Chinese===
-“又没伤筋断骨，”他说，“蜂蜜酒也到手了，咱们也全都回来了。”克拉伦斯只当他不存在，他火透了，便走进半明半暗里，去追那个仿佛把一份家族诅咒的所有成分集于一身的男人。菲利克斯开了腔：
+“又没伤筋断骨，”他说，“蜂蜜酒也到手了，咱们也全都回来了。”克拉伦斯只当他不存在，径自走进半明半暗里，去追那个仿佛把一份家族诅咒的所有成分集于一身的男人，卡斯顿顿时火透了。菲利克斯开了腔：
 
 ===Original===
 “God! I’m sick of this. Why can’t we be at Biarritz leading a reasonable life?”
@@ -2504,7 +2498,7 @@ Gault Cliff hung over them, a terror to look up at, its seamed head raw in the l
 “There’s a badger that bit me, and a vixen I can almost nurse﻿—there’s the skeleton of a man﻿—”
 
 ===Chinese===
-“有一只咬过我的獾，有一只雌狐，我差不多能把奶喂给它——还有一具人的骷髅——”
+“有一只咬过我的獾，有一只雌狐，我差不多能抱在怀里——还有一具人的骷髅——”
 
 ===Original===
 “We won’t look there now﻿—”
@@ -2534,7 +2528,7 @@ Again Picus said: “Hush!” She listened, loving him. The bird was back, the l
 She said: “He was a famous bird once, Picus Martius. He was Zeus.” He nodded, as if he was saying: “I thought as much.” But she had turned the corner where love sees. When she saw that she was lying by the same thing. That what she had said to confuse them prettily, to hide love by revealing, had been about this. Between the tree and the skeleton there had been the bird who had been god. He had seen it, who was called Picus the Woodpecker, who was a man, who was the same thing. Now she knew, who was her lover. And what was she now, the lover of a bird?
 
 ===Chinese===
-她说：“他从前是只有名的鸟，皮库斯·马提乌斯（Picus Martius）。他就是宙斯（Zeus）。”他点点头，仿佛在说：“我料到就是这么回事。”可她已经拐过了爱开始看见的那道弯。她看见自己正躺在同一件东西旁边。她先前说的那些话——为了漂亮地搅乱他们、以揭示来遮掩爱意的话——说的原来就是这个。在那棵树与那具骷髅之间，一直有着那只做过神的鸟。看见它的是他，那被唤作啄木鸟皮库斯的人，他和它本是同一件东西。如今，身为恋人的她知道了。而她如今又算什么呢——一只鸟的恋人？
+她说：“他从前是只有名的鸟，皮库斯·马提乌斯（Picus Martius）。他就是宙斯（Zeus）。”他点点头，仿佛在说：“我料到就是这么回事。”可她已经拐过了爱开始看见的那道弯。她看见自己正躺在同一件东西旁边。她先前说的那些话——为了漂亮地搅乱他们、以揭示来遮掩爱意的话——说的原来就是这个。在那棵树与那具骷髅之间，一直有着那只做过神的鸟。看见它的是他，那被唤作啄木鸟皮库斯的人，他和它本是同一件东西。如今她知道了，她的恋人究竟是谁。而她如今又算什么呢——一只鸟的恋人？
 
 ===Original===
 *Even Leda found a blue egg.* She laughed. How long was this going to last? What was this? It was all right; worth whatever it hatched.
@@ -2624,7 +2618,7 @@ The water divided them. She crossed it. He moved his hands as though he would be
 “Woodpecker-Zeus,” she said, “leave your skeleton under the tree. Stop flirting with us. We know who you are. Eagle. Kingfisher. Swan. We have met you before. I am Leda. You know best who he is.”
 
 ===Chinese===
-“啄木鸟宙斯，”她说，“把你的骷髅留在树下吧。别再跟我们调情了。我们知道你是谁。鹰。翠鸟。天鹅。我们从前进见过你。我是勒达。他是谁，你最清楚。”
+“啄木鸟宙斯，”她说，“把你的骷髅留在树下吧。别再跟我们调情了。我们知道你是谁。鹰。翠鸟。天鹅。我们从前见过你。我是勒达。他是谁，你最清楚。”
 
 ===Original===
 She waited, hoping for the best.
@@ -2782,7 +2776,7 @@ To hide it in his baggage. In the house. To put it somewhere﻿—say, in Picus�
 The first would make a fool of him, the second a thief, the third impossible, the fourth a trickster; the fifth might bring him to a bad end. This was what had come of his nosing round for power. Scylla would be coming in, burnt with kisses. Perhaps she had played off this trick on him. How many years had he been living in this Chinese box of tricks? If he could have believed in their belief of the possibility of a possible sanctity, gone down to them and said: “Here is something that may be precious,” he would have walked into their hearts. But that would not have served him, because he did not want their hearts. Did not want hearts. Wanted scalps.
 
 ===Chinese===
-头一样会让他出丑，第二样会让他做贼，第三样根本办不到，第四样会让他做骗子；第五样兴许会送他去一个坏下场。这就是他四处嗅探权力的下场。斯库拉（Scylla）就要进来了，带着一身吻出来的灼痕。说不定这个把戏正是她捉弄他的。他住在这只层层设套的中国魔盒里，住了多少年了？倘若他能够信下他们所信的——那种「可能的圣性之可能」——下楼去对他们说：“这里有样东西，也许很珍贵”，他就走进他们心里去了。可那样对他没用，因为他不要他们的心。不要心。要的是头皮。
+头一样会让他出丑，第二样会让他做贼，第三样根本办不到，第四样会让他做骗子；第五样兴许会送他去一个坏下场。这就是他四处嗅探权力的下场。斯库拉（Scylla）就要进来了，带着一身吻出来的灼痕。说不定这个把戏正是她捉弄他的。他住在这只层层设套的中国魔盒里，住了多少年了？倘若他能够信下他们所信的——那种“可能的圣性之可能”——下楼去对他们说：“这里有样东西，也许很珍贵”，他就走进他们心里去了。可那样对他没用，因为他不要他们的心。不要心。要的是头皮。
 
 ===Original===
 On a final sweep of rage he went downstairs with a cup in his hands to Felix and Clarence and Ross. He said: “Here’s your cup. I should like to know which of you played this off on me. I should like to know who put it in my room.”
@@ -2860,7 +2854,7 @@ Felix answered: “And we might as well tell the world that your thirst for anti
 Carston looked at the brother; felt like a man pulling up blinds.
 
 ===Chinese===
-卡斯顿看着那位当哥哥的；觉得自己像个正在哗啦拉起百叶窗的人。
+卡斯顿看着那位当弟弟的；觉得自己像个正在哗啦拉起百叶窗的人。
 
 ===Original===
 “Love made them mischievous, I suppose.”
@@ -3004,7 +2998,7 @@ Carston felt disintegrating, sticky, a loser, afraid. Still standing, he stared 
 Five left, hating each other. Then Felix modestly, like the youngest: “I’ll go down the wood, and see about the dinner fish.” Four left. “Work to do,” said Ross. Three left. “Have you a time table?” said Carston. Clarence said: “Hadn’t you better stay till we know the truth?” Carston turned his back on him, and went out neatly through the library door. Two left.
 
 ===Chinese===
-五个人散了，彼此怀恨。接着菲利克斯谦逊地、像最年幼的那个似的说：“我下树林去，看看晚饭的鱼。”剩下四个。“还有活儿要干。”罗斯说。剩下三个。“你们有列车时刻表吗？”卡斯顿说。克拉伦斯说：“不等弄清真相再走吗？”卡斯顿给他一个脊背，利利索索地从书房那道门出去了。剩下两个。
+剩下五个，彼此怀恨。接着菲利克斯谦逊地、像最年幼的那个似的说：“我下树林去，看看晚饭的鱼。”剩下四个。“还有活儿要干。”罗斯说。剩下三个。“你们有列车时刻表吗？”卡斯顿说。克拉伦斯说：“不等弄清真相再走吗？”卡斯顿给他一个脊背，利利索索地从书房那道门出去了。剩下两个。
 
 ===Original===
 “What is this about you and Scylla?”
@@ -3104,8 +3098,6 @@ Like the mass of Celtic art. Like, now she considered it, the whole Grail story,
 ===Chinese===
 像凯尔特艺术的大部分。像——如今她细想了——整个圣杯的故事，那篇*绝无仅有*的萨迦故事，从未圆满演成，从未找到它的形式或它的诗人。不像金羊毛，不像喀耳刻（Circe）家的奥德修斯（Odysseus）。他们的生活里有什么东西也是这样被败坏了、悬而不决，像圣杯的故事一样。下一个轮到她受皮库斯的羞辱，正像他对一位外国客人开了一个无谓的玩笑。这个念头引出一串不快的情绪，主要是被搅乱的性的虚荣——天下大乱，正是拜它所赐。生活亮得像冰，又硬得讨厌，像燧石。它是一场自伤自怜的梦。偶然的偶合，小小的心智各自配对起舞。蚂蚁对血肉斯芬克斯的胜利：对鸟的胜利。
 
----
-
 ===Original===
 She watched the flies flashing across the window, a bee searching a flower head in ajar of mixed wild stalks Felix had put there. Then to detach herself she played an old game, that she was lying out on the wood’s roof: translating the stick and leaf that upheld her into herself: into sea: into sky. Sky back again into wood, flesh and sea.
 
@@ -3128,7 +3120,7 @@ But under Gault Cliff there had been no parody. That she had to love Picus by, a
 As she attended to what she was thinking, she laughed, her immense vitality racing back. Her entry had made his trick glorious. Dinner would be difficult. What had been wrong with Carston? She would go and talk to him. What about? She would propitiate Felix. How? They will all hate me. Without whom Picus would not have turned creator. Woman’s place indeed. Clarence wanted that job. He did the work, and I wear the crown. Not my fault. Chances of the sacred game.
 
 ===Chinese===
-她留意到自己正在想的这些，笑了，那股巨大的活力奔驰着涌了回来。她那一进屋，把他的恶作剧衬得辉煌。晚饭不好办。卡斯顿到底是哪儿不对了？她要去找他谈谈。谈什么？她要安抚菲利克斯。怎么安抚？他们都会恨我。没有我，皮库斯成不了造物者。这可真是「女人的位置」了。克拉伦斯（Clarence）倒想要这份差事。活是他干的，王冠却由我来戴。不怪我。神圣游戏的机缘。
+她留意到自己正在想的这些，笑了，那股巨大的活力奔驰着涌了回来。她那一进屋，把他的恶作剧衬得辉煌。晚饭不好办。卡斯顿到底是哪儿不对了？她要去找他谈谈。谈什么？她要安抚菲利克斯。怎么安抚？他们都会恨我。没有我，皮库斯成不了造物者。这可真是“女人的位置”了。克拉伦斯（Clarence）倒想要这份差事。活是他干的，王冠却由我来戴。不怪我。神圣游戏的机缘。
 
 ===Original===
 Swept off into stadium of the game; which is the pleasure in actions for their own sake. Done for the love of playing. Done for the fun of it. Done for no pompous end.
@@ -3242,7 +3234,7 @@ She thought: Try and have faith. No. Don’t try and have anything. Be with me.
 And in answer, she told him about the wood. The bird, Picus. *O lady, be good.* Everything. That she could not have told the others. She heard a thought in his head: I shan’t be able to keep this up, but today I am my sister’s.
 
 ===Chinese===
-作为回答，她把那片树林讲给他听。那只鸟，皮库斯。*哦，女士，待我好些。*一切。那些她没法讲给别人听的东西。她听见他脑子里的一个念头：这我撑不长久的，可今天，我是属于我妹妹的。
+作为回答，她把那片树林讲给他听。那只鸟，皮库斯。*哦，女士，待我好些。*一切。那些她没法讲给别人听的东西。她听见他脑子里的一个念头：这我撑不长久的，可今天，我是属于我姐姐的。
 
 ===Original===
 More love for her now, handed back through Carston’s spite; peace in the scullery with her flesh and blood. Fish blood and flesh on a stone between them. In one day, two kinds of perfect love. Life with Picus. Life with him. (He had understood love for Picus. Picus would not understand love for him.) Life without Picus? Life without him? She remade Antigone’s discovery that you can have more lovers and more children. Not another brother, once your people’s bearing days are gone.
@@ -3266,7 +3258,7 @@ Life with the two gone. Life with Clarence, Carston, Ross? She thought she heard
 Behind this somewhere was an immense discovery, a huge principle which made it immaterial if she could help it or not. She rested in the knowledge that it was there. Their nurse came in, and they thought at once of washing and going away to change. Mounting the stairs, their arms round each other’s shoulders, Carston saw them from his room, and was inexpressibly shocked, unable to understand how Scylla had persuaded her brother that her relations with Picus had been misunderstood.
 
 ===Chinese===
-这话背后某个地方，有一个巨大的发现，一条庞大的原理，她拦得住拦不住，在它面前都成了无关紧要。她安然栖止于「它就在那里」的认知里。他们的老保姆进来了，两人立刻想到洗漱，各自回房更衣。上楼时两人互相搂着肩，卡斯顿从自己房里望见，受到难以言喻的震动，怎么也想不明白：斯库拉是怎么让她哥哥相信，她与皮库斯的关系只是一场误会。
+这话背后某个地方，有一个巨大的发现，一条庞大的原理，她拦得住拦不住，在它面前都成了无关紧要。她安然栖止于“它就在那里”的认知里。他们的老保姆进来了，两人立刻想到洗漱，各自回房更衣。上楼时两人互相搂着肩，卡斯顿从自己房里望见，受到难以言喻的震动，怎么也想不明白：斯库拉是怎么让她弟弟相信，她与皮库斯的关系只是一场误会。
 
 ## XIV / 十四、神圣出逃
 
@@ -3292,7 +3284,7 @@ He was still on the crest of the energy he had spent in denouncing them in a gen
 Divine escape. On the down-crest, the earth was a map of naked beauty he saw in the piece and understood. “I’ve been living inside a work of art”﻿—living what was meant to be looked at, not lived in; not to be chewed, swallowed, handled, kissed. He lay back, rocking over the grass track, almost satisfied with this. A piece of life, definitely over for him, with the stone age, and the Middle Ages, and﻿—A patch of purple gauze ahead, smoke of no earthly fire, now a patch of those tall, bee-shaken spikes they called foxgloves. As they passed it, he saw thin legs stuck out of it along the earth, a body backed against the flower wall. It was Picus out there, up there. Looking out at nothing; out to sea. Sitting on the top of the world.
 
 ===Chinese===
-神圣的逃离。到了下坡的脊线，大地成了一幅裸露之美的地图，他看的是整幅，也尽皆懂得。“我原来一直住在一件艺术品里”——住的那样东西，本是生来给人看的，不是给人住的；不该拿来咀嚼、吞咽、抚弄、亲吻。他仰身靠回去，任车子在草径上颠簸，几乎为此感到满足。一段生活，对他算是断然收场了，连同石器时代，连同中世纪，连同——前方一片紫色的轻纱，一缕非人间之火的烟，再看，是一丛高高的、被蜜蜂摇得乱颤的花穗——他们管那叫毛地黄（foxgloves）。车经过时，他看见几条细长的腿从花丛里沿地面伸出来，一副身子抵着那面花墙。是皮库斯（Picus），在外面，在上面。望着一片空无；望着海。坐在世界的顶上。
+神圣的逃离。到了丘原的脊顶，大地成了一幅裸露之美的地图，他看的是整幅，也尽皆懂得。“我原来一直住在一件艺术品里”——住的那样东西，本是生来给人看的，不是给人住的；不该拿来咀嚼、吞咽、抚弄、亲吻。他仰身靠回去，任车子在草径上颠簸，几乎为此感到满足。一段生活，对他算是断然收场了，连同石器时代，连同中世纪，连同——前方一片紫色的轻纱，一缕非人间之火的烟，再看，是一丛高高的、被蜜蜂摇得乱颤的花穗——他们管那叫毛地黄（foxgloves）。车经过时，他看见几条细长的腿从花丛里沿地面伸出来，一副身子抵着那面花墙。是皮库斯（Picus），在外面，在上面。望着一片空无；望着海。坐在世界的顶上。
 
 ## XV / 十五、斯塔恩夜谈
 
@@ -3660,7 +3652,7 @@ Inspiration came lighdy.
 “You half talked me into that. Now I remember it had a bookplate in it, Felix Taverner’s.” If I fool him too much, he’ll go to bed. And I ought to warn them. Warn them of what? That the old man knows the cup’s gone. Certainly. Picus is the sort to take it out on Scylla. The Sanc-Grail theory’s bust anyhow. Tell ’em that. He listened to a theory of the rights of owners to their property which sounded exaggerated even in the mouth of an elderly English collector.
 
 ===Chinese===
-“那话有一半是您引我说的。对了，我想起来了，那本书里贴着一张藏书票——菲利克斯·塔弗纳（Felix Taverner）的。”我若骗他太过，他就要起身去睡了。再说，我也该给他们递个信。递什么信？就说老头儿知道杯子丢了。一定得递。皮库斯是那号人，会拿斯库拉出气。圣杯（Sanc-Grail）之说反正已经砸了。就这么告诉他们。他听着一整套物主对其财产之权利的理论——那套理论即便出诸一位年迈的英国收藏家之口，也显得夸张。
+“那话有一半是您引我说的。对了，我想起来了，那本书里贴着一张藏书票——菲利克斯·塔弗纳（Felix Taverner）的。”我若骗他太过，他就要起身去睡了。再说，我也该给他们递个信。递什么信？就说老头儿知道杯子丢了。一定得递。皮库斯是那号人，会拿斯库拉出气。圣所圣杯（Sanc-Grail）之说反正已经砸了。就这么告诉他们。他听着一整套物主对其财产之权利的理论——那套理论即便出诸一位年迈的英国收藏家之口，也显得夸张。
 
 ===Original===
 The old red lips moved unpleasantly in their thatch of dead-white hair:
@@ -3696,7 +3688,7 @@ The old man seemed to have come out of the Roman world. That was difficult to un
 “I can’t exactly promise to avenge your wrongs, Mr. Carston. But I assure you my son will regret it if he has tampered with my collection. If he has with him a small jade cup, quite ageless in appearance, and slightly ornamented, and if he has persuaded himself that it has some superstitious history, my visit may afford you some satisfaction.”
 
 ===Chinese===
-“替你雪冤，我可不能确切应承，卡斯顿先生。但我向你保证：他若动了我的藏品，必会后懊。假使他身边带着一只小小的玉杯，看去全然无年代可考，略饰花纹；又假使他说服了自己，信它有什么迷信的来历——那么我这一趟，或许能让你出口气。”
+“替你雪冤，我可不能确切应承，卡斯顿先生。但我向你保证：他若动了我的藏品，必会后悔。假使他身边带着一只小小的玉杯，看去全然无年代可考，略饰花纹；又假使他说服了自己，信它有什么迷信的来历——那么我这一趟，或许能让你出口气。”
 
 ===Original===
 Carston thought: He is mad about property, and he hates his son. And his son’s lover, and youth and imagination, and all there is to love over there. He believes in something too. In the thing which he accuses in his son. Whatever that is. Something I can no more imagine in Picus than that Picus doesn’t wash. The devils believe backwards. I can’t grudge the man a trick or two with that behind him. Now I know the father, I can’t hate the son any more.
@@ -3782,7 +3774,7 @@ Next morning Carston was by no means in the same mind, and hardly in the same bo
 Not until he was on the down-track again, by the foxglove patch, did any of last night’s elation return. He yielded to the idea that he was on a pilgrimage, dismissed the car, left his suitcase under a wall and walked the last mile. Over dew, through gauze and long sun-shafts down to the house.
 
 ===Chinese===
-直到重新走上那条下坡小径，走到那丛毛地黄旁边，昨夜的一点兴奋才又回到他身上。他由着那个念头占了上风——他这是在朝圣——于是打发走汽车，把手提箱撂在一堵墙根下，步行完最后一英里。踏过露水，穿过薄纱似的雾霭和一道道长长的日光，一路下到宅子跟前。
+直到重新走上那条丘原小径，走到那丛毛地黄旁边，昨夜的一点兴奋才又回到他身上。他由着那个念头占了上风——他这是在朝圣——于是打发走汽车，把手提箱撂在一堵墙根下，步行完最后一英里。踏过露水，穿过薄纱似的雾霭和一道道长长的日光，一路下到宅子跟前。
 
 ===Original===
 Seven-thirty o’clock. The old nurse in an older dressing-gown was waking up the kitchen life. He asked for Scylla, the easiest and the hardest person to see, and waited for her below. She came down, heavenly sleepy. He told her that he was sorry, and what had happened at Starn.
@@ -3908,7 +3900,7 @@ And she managed to say, coolly: “I don’t see why a book not a novel or even 
 That bothered the old man’s exit. Ross went too, and she sat alone, wondering where Carston had got to. “He’s up with the bees, honey,” said her nurse. Tell the bees. Nanna did that when one of them died. Which of them was going to die first?
 
 ===Chinese===
-这话把老头儿的退场搅乱了。罗斯也上去了，她独自坐着，纳闷卡斯顿究竟去了哪里。“他跟蜜蜂做伴呢，宝贝儿。”她的老保姆说。有话得告诉蜜蜂。娜娜向来这样，蜂群里死了哪只，就对它们说一声。他们中间，哪一个会先死呢？
+这话把老头儿的退场搅乱了。罗斯也上去了，她独自坐着，纳闷卡斯顿究竟去了哪里。“他跟蜜蜂做伴呢，宝贝儿。”她的老保姆说。有话得告诉蜜蜂。娜娜向来这样，家里死了哪一位，就去对它们说一声。他们中间，哪一个会先死呢？
 
 ===Original===
 Picus had taken his father’s cup.
@@ -3920,7 +3912,7 @@ Picus had taken his father’s cup.
 Picus had stunted its origin.
 
 ===Chinese===
-皮库斯把它的来历掐残了。
+皮库斯拿它的来历编排了一出戏。
 
 ===Original===
 Picus had had an idea, or why the book?
@@ -3980,7 +3972,7 @@ Meanwhile, Carston had discovered a dormer in the attic roof, and saw her walkin
 “Go over to Tollerdown to satisfy myself. Why? You’ve got it and you can keep it. Would you like to know its history? In India it was the poison-cup of a small rajah I knew. He was poisoned, all the same, drinking out of it. I saw him with a yard of froth bubble coming out of his mouth. Burnt up inside, I believe. I brought it away and gave it to a lady, who was frequently at Tambourne when you were at school. When she contracted tuberculosis she had a fancy for it as a spitting-cup. That is, so far as I know, any interest that attaches to the thing.”
 
 ===Chinese===
-“到托勒当去，好叫我自己死心。为什么？东西在你手里，你就留着吧。愿不愿听听它的来历？在印度，它是我认识的一位小拉贾（rajah）的毒杯。饶是这样，他自己用它喝东西，照样中了毒。我见过他嘴里冒出一尺来长的泡沫。我看他是从里头烧坏了。我把它带了回来，送给一位太太——你上学那阵子，她在坦伯恩（Tambourne）常来常往。她染上肺结核之后，又喜好拿它当痰盂用。据我所知，这东西身上沾的趣味，也就这些了。”
+“到托勒当去，好叫我自己死心。为什么？东西在你手里，你就留着吧。愿不愿听听它的来历？在印度，它是我认识的一位小拉贾（rajah）的毒杯。饶是这样，他自己用它喝东西，照样中了毒。我见过他嘴里冒出一码来长的泡沫。我看他是从里头烧坏了。我把它带了回来，送给一位太太——你上学那阵子，她在坦伯恩（Tambourne）常来常往。她染上肺结核之后，又喜好拿它当痰盂用。据我所知，这东西身上沾的趣味，也就这些了。”
 
 ===Original===
 “Your mother drowned herself, didn’t she, Picus?” said Ross, with that impersonal interest in the event which was sometimes too strong an antiseptic, never a poison.
@@ -4052,7 +4044,7 @@ Picus raised his shoulders out of the sheets:
 “A snip of an American called Carston told me last night at Starn. Another candidate for your rather secondhand beauties, Scylla﻿—”
 
 ===Chinese===
-“昨晚在斯塔恩，有个叫卡斯顿的美国小子跟我说的。斯库拉，你那批相当二手的美男子，又添了一位候选——”
+“昨晚在斯塔恩，有个叫卡斯顿的美国小子跟我说的。斯库拉，觊觎你那副相当二手的姿色的人，又添了一位候选——”
 
 ===Original===
 “Felix, will you fetch him?” said Ross.
@@ -4344,7 +4336,7 @@ Scylla saw that Carston had had enough, and felt stifled and alone. Clarence ret
 “Tired,” said Scylla, changing her dress, and leaving that to stare out at the wood﻿—“Tired of your wretched beauty, your rearrangements of light on a leaf.”
 
 ===Chinese===
-“腻了，”斯库拉（Scylla）说，一边换着衣裳，把换下的那件撂在那里，由它去瞪着外面的树林——“腻了你这恼人的美，腻了你把光在一片叶子上排来布去的把戏。”
+“腻了，”斯库拉（Scylla）说，一边换着衣裳，随即停下手，望向窗外的树林——“腻了你这恼人的美，腻了你把光在一片叶子上排来布去的把戏。”
 
 ===Original===
 “Bored,” said Picus, who had gone to meet Clarence and missed him. And he meant sad. And Clarence, giving Nanna a hand skinning the rabbits he had shot, looked at his bloody hands: “I suppose I’ve got a broken heart and these wretched feelings come in through the holes.”
@@ -4968,7 +4960,7 @@ He walked some way before he remembered that he had a rendezvous with a person a
 His friend was with a band. Felix hated bands. No setting for him when he felt that he was not really there. He knew he had an inferiority complex, but there were too many draped legs and wrapped coats, and he might not have heard the last story, would have to pretend it had arrived stale from London. He would be found out, and no one would care how he loved Paris, or how much he knew about art. And with what was left of his generous simplicity, he did not count at all on his clothes which were the original of many replicas, or on his money, which was not borrowed.
 
 ===Chinese===
-他的朋友同一个乐队圈子坐在一处。菲利克斯讨厌乐队圈子。他自觉魂不守舍的时候，这种场合便没有他的座。他知道自己有自卑情结，可眼前叠着的玉腿太多、裹紧的大衣太多，最新的笑话他又多半没听过，只好装作它从伦敦捎来时已经不新鲜了。他会露馅，而谁也不会在乎他多么爱巴黎，不在乎他对艺术懂得多少。凭他那份慷慨与单纯剩下的余沥，他也全不指望自己的衣裳——那是许多仿品的原样——更不指望他的钱——那可不是借来的。
+他的朋友同好一伙人坐在一处。菲利克斯讨厌凑堆儿的一伙人。他自觉魂不守舍的时候，这种场合便没有他的座。他知道自己有自卑情结，可眼前叠着的玉腿太多、裹紧的大衣太多，最新的笑话他又多半没听过，只好装作它从伦敦捎来时已经不新鲜了。他会露馅，而谁也不会在乎他多么爱巴黎，不在乎他对艺术懂得多少。凭他那份慷慨与单纯剩下的余沥，他也全不指望自己的衣裳——那是许多仿品的原样——更不指望他的钱——那可不是借来的。
 
 ===Original===
 Here was a different kind of loneliness. With his own generation, not as at home with the half-generation ahead. Loneliness all the same, self-imposed. In the French-American group he was a distinguishable figure. Boys fresh as roses in a shopwindow, as picked and perfect. Only a close observer might have said that Felix was still on his bush. Or having left it, that his stalk was not down in the water.
@@ -5064,7 +5056,7 @@ A baby-faced negro rolled his drum. The saxophone began to cough out variations,
 “All right, if we’re up.” The voice was soft and virile, touched with a brogue. No getting him to himself where everyone was out to be seen. In desperate need of a focus he gave up trying to understand French, and began to describe the people at his table to himself. He would never get to know them. Who ever gets to know the French? He might as well have something to remember. When he was a famous man, they’d wish they’d been nicer to him. There was the Frenchwoman in her man’s coat, without makeup, half-boy, half great lady, level-eyed and low-voiced, incapable of pretension or any false gesture. Then the musician’s Chinese rotundity, the pouting lips, flat and amiable white hands, contradicted by a chin cleft like a Caesar’s, and terribly intelligent eyes. Felix respected those eyes. They had looked at him kindly, and he suspected pity, found himself caught with an emotion that was like pity when he looked at the third, the young Frenchman, because his beauty was “no stronger than a flower.” Scented like one, too, out of a bottle Felix wanted the name of.﻿—“But he’s no brains,” he said, “and they say he takes drugs. It’s a pity.” He nursed the idea that he could be happy nowhere. Was there anyone else in the room who was alone? He looked around. Even two boys having a row at the bar were in contact. A swing door burst open. It was the Russian back again, if anything, tighter. Felix saw a glass of champagne beginning to slide on the top of the downy black head. Skull of a tibetan idol: mouth of a wicked baby. In the middle of the floor he lowered the glass, and began an on-the-spot Charleston. “Hey, hey,” he shouted. Then a rune:
 
 ===Chinese===
-“行啊，只要起得来。”那嗓音柔和而雄浑，带一点土腔。人人都在争着露脸的地方，休想把他单独拉出来。他急需要个焦点，索性死了听懂法语的这条心，转而在心里给同桌的人一一画像。他永远别想真正认识他们。又有谁真正认识过法国人？不如记下点什么，留作日后的念想。等他成了名人，他们会后悔当初没待他更好些。那位法国女人，穿一件男式外套，不施脂粉，半个假小子，半个贵妇人，眼神平正，嗓音低沉，做不出虚骄，也做不出任何假手势。再就是音乐家那佛陀式的圆浑——嘟起的嘴唇，白皙、平板而和善的双手——却被一副凯撒般开裂的下巴和一双聪明得吓人的眼睛拆了台。菲利克斯敬重那双眼睛。它们曾和善地看过他，而他疑心那和善是怜悯；待到望向第三位、那个年轻的法国人，他发觉自己被一种近于怜悯的情绪攫住了——因为那人的美“还不及一朵花结实”。香气也像花，打一个菲利克斯想知道名字的瓶子里来。——“可他没有脑子，”他说，“人家还说他吸毒。可惜了。”他抱着一个念头不放：他到哪儿也快活不起来。这屋里还有谁形单影只？他环顾四周。连吧台边吵翻了脸的两个少年，也是彼此连通的。一扇弹簧门砰地撞开。还是那个俄国人，又来了——若是还能更醉，这回更醉了。菲利克斯看见一杯香槟正开始顺着那绒毛似的黑头顶往下滑。一副西藏偶像的骷髅：一张恶婴的嘴。他到舞池正中放平了杯子，当场跳起一支查尔斯顿。“嘿，嘿，”他喊道。接着是一段咒歌：
+“行啊，只要起得来。”那嗓音柔和而雄浑，带一点土腔。人人都在争着露脸的地方，休想把他单独拉出来。他急需要个焦点，索性死了听懂法语的这条心，转而在心里给同桌的人一一画像。他永远别想真正认识他们。又有谁真正认识过法国人？不如记下点什么，留作日后的念想。等他成了名人，他们会后悔当初没待他更好些。那位法国女人，穿一件男式外套，不施脂粉，半个假小子，半个贵妇人，眼神平正，嗓音低沉，做不出虚骄，也做不出任何假手势。再就是音乐家那佛陀式的圆浑——嘟起的嘴唇，白皙、平板而和善的双手——却被一副恺撒般开裂的下巴和一双聪明得吓人的眼睛拆了台。菲利克斯敬重那双眼睛。它们曾和善地看过他，而他疑心那和善是怜悯；待到望向第三位、那个年轻的法国人，他发觉自己被一种近于怜悯的情绪攫住了——因为那人的美“还不及一朵花结实”。香气也像花，打一个菲利克斯想知道名字的瓶子里来。——“可他没有脑子，”他说，“人家还说他吸毒。可惜了。”他抱着一个念头不放：他到哪儿也快活不起来。这屋里还有谁形单影只？他环顾四周。连吧台边吵翻了脸的两个少年，也是彼此连通的。一扇弹簧门砰地撞开。还是那个俄国人，又来了——若是还能更醉，这回更醉了。菲利克斯看见一杯香槟正开始顺着那绒毛似的黑头顶往下滑。一副西藏偶像的骷髅：一张恶婴的嘴。他到舞池正中放平了杯子，当场跳起一支查尔斯顿。“嘿，嘿，”他喊道。接着是一段咒歌：
 
 ===Original===
 > “O qu’il est beau, mon village,
@@ -5158,73 +5150,73 @@ The space was diversified with the stone boxes of a country churchyard. Dressed 
 “*Pretty mother, why did you do it?*”
 
 ===Chinese===
-"*漂亮的妈妈，你为什么那样做？*"
+“*漂亮的妈妈，你为什么那样做？*”
 
 ===Original===
 “*Why did that tart matter?*”
 
 ===Chinese===
-"*那个浪蹄子有什么要紧的？*"
+“*那个浪蹄子有什么要紧的？*”
 
 ===Original===
 “*What did you want me to do?*”
 
 ===Chinese===
-"*你要我怎么做呢？*"
+“*你要我怎么做呢？*”
 
 ===Original===
 “*Why do I hate all women?*”
 
 ===Chinese===
-"*我为什么恨所有的女人？*"
+“*我为什么恨所有的女人？*”
 
 ===Original===
 Once Nanna had made him ill when he had heard her say: “What did Mrs. Tracy mean by drowning herself with Mr. Picus a boy, and his father taking his child to the inquest and saying it was suicide?”
 
 ===Chinese===
-有一回，娜娜（Nanna）一句话害他病了一场，他听见她说："特雷西太太到底安的什么心？小皮库斯先生还那么点儿大，她就投了水；他父亲又领着亲儿子去验尸，一口咬定那是自杀。"
+有一回，娜娜（Nanna）一句话害他病了一场，他听见她说：“特雷西太太到底安的什么心？小皮库斯先生还那么点儿大，她就投了水；他父亲又领着亲儿子去验尸，一口咬定那是自杀。”
 
 ===Original===
 And Scylla’s answer: “People went in for sensibilities then.” Blaming his mother. Now he’d see if she had any. He grasped the turf mound and tried to shake it. Get mother out and make her tell him what had really happened and that he must never make anyone suffer as she had suffered. That was like his father and he must never be like his father﻿—The marble parody of a nymph went on offering him an urn. He tried to see if the lid would come off, but it was all in one meanly designed, badly chiselled piece. His father with his impeccable taste had stuck it up on purpose. Fattened on his son’s hatred. Had used the cup to make him wicked. To lose him the people who comforted him. Would go on living forever. The wires of the rust tin flower-box caught his cuff. Rain water in it, and no flowers. Can’t go daisy-hunting at midnight in the rain. That’s all mother had, an empty tin box with the rain in it and no flowers. He did not count his six feet of young man flung there.
 
 ===Chinese===
-还有斯库拉（Scylla）的回答："那个年头的人，讲究的就是这份多愁善感。"这是怪他母亲。好啊，如今他倒要看看她自己有没有那份心肠。他攥住草皮坟包，使劲想把它摇开。把母亲摇出来，逼她告诉他真正出了什么事，告诉他：他万万不能叫任何人像她那样受苦。那是他父亲的做派，而他万万不能像他父亲——大理石雕的山林仙女，一件拙劣的仿品，还在朝他捧着那只瓮。他试着看瓮盖能不能掀开，可那是一件设计寒碜、凿工粗糙的整体货。他那品味无懈可击的父亲，是存心把它竖在这儿的。靠儿子的恨把自己养肥了。用那只杯子把他教坏。害他失去那些安慰他的人。还要一直活下去，活到永远。生锈铁皮花箱的铁丝挂住了他的袖口。箱里积着雨水，没有花。总不能半夜里冒雨去采雏菊。母亲就只有这个：一只空铁箱，盛着雨，没有花。他没有把自己那六英尺的年轻身子算在内——它就那么抛掷在坟上。
+还有斯库拉（Scylla）的回答：“那个年头的人，讲究的就是这份多愁善感。”这是怪他母亲。好啊，如今他倒要看看她自己有没有那份心肠。他攥住草皮坟包，使劲想把它摇开。把母亲摇出来，逼她告诉他真正出了什么事，告诉他：他万万不能叫任何人像她那样受苦。那是他父亲的做派，而他万万不能像他父亲——大理石雕的山林仙女，一件拙劣的仿品，还在朝他捧着那只瓮。他试着看瓮盖能不能掀开，可那是一件设计寒碜、凿工粗糙的整体货。他那品味无懈可击的父亲，是存心把它竖在这儿的。靠儿子的恨把自己养肥了。用那只杯子把他教坏。害他失去那些安慰他的人。还要一直活下去，活到永远。生锈铁皮花箱的铁丝挂住了他的袖口。箱里积着雨水，没有花。总不能半夜里冒雨去采雏菊。母亲就只有这个：一只空铁箱，盛着雨，没有花。他没有把自己那六英尺的年轻身子算在内——它就那么抛掷在坟上。
 
 ===Original===
 “You’d no business to go off and leave me like that. Gives me nothing to do but want you back. Just for a minute to tell me something: put kick into me again. Mummy, don’t you see: you gave the old boy the game? You were so much prettier: might have stayed and seen me through. Now you’ve made me be a bitch.”
 
 ===Chinese===
-"你真不该就那么一走了之，把我一个人丢下。害得我无事可做，只想把你讨回来。哪怕就回来一分钟，跟我说句什么：再往我心里添一把劲儿。妈妈，你难道不明白：你把那一局白白送给了老头儿？你比他标致多了：本可以留下来，看着我熬出头。这下好了，你把我变成了一个混蛋。"
+“你真不该就那么一走了之，把我一个人丢下。害得我无事可做，只想把你讨回来。哪怕就回来一分钟，跟我说句什么：再往我心里添一把劲儿。妈妈，你难道不明白：你把那一局白白送给了老头儿？你比他标致多了：本可以留下来，看着我熬出头。这下好了，你把我变成了一个混蛋。”
 
 ===Original===
 He sat there weeping and considering how he had been a bitch and couldn’t stop. Didn’t know how to find old Clarence and Scylla again and love them and see that they loved him. Clarence now. One of his suspicions was that the change in Clarence was his fault. Why wasn’t it entirely the man’s own fault if he chose to go gaga and mope about like a frustrated hen? Funny. They used to call Clarence a bit too handsome, like a super-chorus-boy. Now you might say like a butler with a past. Tell him that. Now Felix beginning to act like a toad. Good old Carston. And great Ross. Hats off to Ross, doing nothing at all but what he had to. He remembered their old conviction that Ross had some sort of stable tip in invisible affairs. “*Won’t tell. Says we can look at his pictures.*”
 
 ===Chinese===
-他坐在那里流着泪，寻思自己怎么就当了个混蛋，还收不住。不知道怎样才能重新找回老克拉伦斯（Clarence）和斯库拉，去爱他们，也让他们爱他。就说克拉伦斯吧。他的疑心之一，就是克拉伦斯身上的变化是他造成的。可那人要是自己乐意变得疯疯傻傻，乐意像只孵蛋落空的母鸡那样终日蔫头耷脑，凭什么不干脆全怪他自己？可笑。从前大家总说克拉伦斯漂亮得过了头，像大型歌舞队里的头号美少年。如今你不妨说，像个有一段不清白往事的管家。这话你倒说给他听。如今连菲利克斯（Felix）也开始摆起癞蛤蟆的做派了。好样的老卡斯顿。还有伟大的罗斯（Ross）。向罗斯脱帽——人家除了非做不可的事，什么都不做。他想起他们从前的定见：罗斯在无形之事上，总握着几分马房内线般的可靠消息。"*他不肯说。只说我们可以看他的画。*"
+他坐在那里流着泪，寻思自己怎么就当了个混蛋，还收不住。不知道怎样才能重新找回老克拉伦斯（Clarence）和斯库拉，去爱他们，也让他们爱他。就说克拉伦斯吧。他的疑心之一，就是克拉伦斯身上的变化是他造成的。可那人要是自己乐意变得疯疯傻傻，乐意像只孵蛋落空的母鸡那样终日蔫头耷脑，凭什么不干脆全怪他自己？可笑。从前大家总说克拉伦斯漂亮得过了头，像大型歌舞队里的头号美少年。如今你不妨说，像个有一段不清白往事的管家。这话你倒说给他听。如今连菲利克斯（Felix）也开始摆起癞蛤蟆的做派了。好样的老卡斯顿。还有伟大的罗斯（Ross）。向罗斯脱帽——人家除了非做不可的事，什么都不做。他想起他们从前的定见：罗斯在无形之事上，总握着几分马房内线般的可靠消息。“*他不肯说。只说我们可以看他的画。*”
 
 ===Original===
 “*We should have been all right together, Scylla and I, and now the sight of her scares me stiff. Lovely and witty, and decent and passionate and kind. There’s a figure that stands sentinel before her. I can’t see its face. Not a chap you’d care to meet. If I looked at him, he’d go.*”
 
 ===Chinese===
-"*本来，斯库拉和我，我们俩在一起会好好的；可如今一看见她，我就吓得僵在那里。可爱，机智，正派，热烈，又善良。她面前立着一个守哨的身影。我看不见它的脸。不是那种你乐意见着的人。我要是朝它看过去，它就会走开。*"
+“*本来，斯库拉和我，我们俩在一起会好好的；可如今一看见她，我就吓得僵在那里。可爱，机智，正派，热烈，又善良。她面前立着一个守哨的身影。我看不见它的脸。不是那种你乐意见着的人。我要是朝它看过去，它就会走开。*”
 
 ===Original===
 “*These things matter a devil of a lot, and they don’t matter at all.*”
 
 ===Chinese===
-"*这些事要紧得要命，又全然不要紧。*"
+“*这些事要紧得要命，又全然不要紧。*”
 
 ===Original===
 “*Scylla’s a darling. Want my Scylla.*”
 
 ===Chinese===
-"*斯库拉是个可人儿。我要我的斯库拉。*"
+“*斯库拉是个可人儿。我要我的斯库拉。*”
 
 ===Original===
 “*Mother, why can’t I have Scylla?*”
 
 ===Chinese===
-"*妈妈，为什么我不能得到斯库拉？*"
+“*妈妈，为什么我不能得到斯库拉？*”
 
 ===Original===
 The angel went on holding the urn. He kicked the turf till a sod tore off. A glowworm turned its back on him. By infinite degrees the green gem moved off.
@@ -5236,19 +5228,19 @@ The angel went on holding the urn. He kicked the turf till a sod tore off. A glo
 “*And for half a minute I thought that cup had come to light us up a bit.*” He whistled “Waiting for the Moon to Rise.”
 
 ===Chinese===
-"*而且有那么半分钟，我还以为那只杯子是来给我们添点亮光的。*"他吹起口哨，吹的是《等月升起》（Waiting for the Moon to Rise）。
+“*而且有那么半分钟，我还以为那只杯子是来给我们添点亮光的。*”他吹起口哨，吹的是《等月升起》（Waiting for the Moon to Rise）。
 
 ===Original===
 “*And it was the old man after all!*”
 
 ===Chinese===
-"*闹了半天，原来还是那老头儿！*"
+“*闹了半天，原来还是那老头儿！*”
 
 ===Original===
 “*And Carston shan’t have Scylla if he does call the old man’s bluff.*”
 
 ===Chinese===
-"*就算卡斯顿当真戳穿了老头儿的把戏，他也休想把斯库拉弄到手。*"
+“*就算卡斯顿当真戳穿了老头儿的把戏，他也休想把斯库拉弄到手。*”
 
 ===Original===
 He had the usual difficulty in extracting the glowworm from the grass.
@@ -5260,25 +5252,25 @@ He had the usual difficulty in extracting the glowworm from the grass.
 “*Go and light up mummy’s tomb.*” He stuck it round the knob of the urn, where it fell off. He kicked the muffled earth that squelched, the tears pouring down, till he found a cache of pebbles under his heel and pelted the marble female in the thick dark, and then he had another idea, and with a handful in his pocket went across, round and over the graves, to a low, unlighted house, and tossed them up against a window. A head poked out:
 
 ===Chinese===
-"*去把妈妈的坟墓照亮吧。*"他把它按到瓮顶的圆球上，它却掉了下来。他踢着那吃透了雨、噗叽作响的闷土，眼泪哗哗直淌，直到脚跟底下踩出一批藏着的石子，他便在浓黑里拿它们掷那大理石的女人；接着又生出一个新主意，往口袋里揣上一把，绕过、跨过一座座坟茔，走向一栋低矮无灯的房子，把石子一颗颗抛上了窗。一颗脑袋探了出来：
+“*去把妈妈的坟墓照亮吧。*”他把它按到瓮顶的圆球上，它却掉了下来。他踢着那吃透了雨、噗叽作响的闷土，眼泪哗哗直淌，直到脚跟底下踩出一批藏着的石子，他便在浓黑里拿它们掷那大理石的女人；接着又生出一个新主意，往口袋里揣上一把，绕过、跨过一座座坟茔，走向一栋低矮无灯的房子，把石子一颗颗抛上了窗。一颗脑袋探了出来：
 
 ===Original===
 “What’s that?”
 
 ===Chinese===
-"谁呀？"
+“谁呀？”
 
 ===Original===
 “Me.”
 
 ===Chinese===
-"是我。"
+“是我。”
 
 ===Original===
 “Come in, my dear boy, come in.” An old man in a nightshirt opened his front-door and let him in.
 
 ===Chinese===
-"进来吧，亲爱的孩子，进来吧。"一个穿长睡衣的老人打开前门，让他进去了。
+“进来吧，亲爱的孩子，进来吧。”一个穿长睡衣的老人打开前门，让他进去了。
 
 ## When We Were Very Young / 当我们还很小的时候
 
@@ -5402,7 +5394,7 @@ And both the young women knew that this meeting if inevitable was unfortunate, t
 The husband came in. Knocked over his wife’s book with a movie paper, and began to talk about himself. A row at the garage and how he had scored. Lydia frowned.
 
 ===Chinese===
-丈夫进来了。用一份电影画报打翻了太太的书，便开始谈他自己。车行里吵了一架，他如何大获全胜。
+丈夫进来了。用一份电影画报打翻了太太的书，便开始谈他自己。车行里吵了一架，他如何大获全胜。莉迪亚蹙起了眉头。
 
 ===Original===
 “Phil, Scylla is here.” He kissed Scylla several times, while she stared up to see what the prettier woman could do with her eyes; while she was loathing him because he had taken her friend away from her. To use Lydia’s practical brain and her unpractised love for his own little ends, to betray her, mishandle her, exploit her. And be dreadfully punished when Lydia recovered from her passion because he had laid familiar paws on her pride. Her heaven-born pride which might as easily move to hell. In a timeless instant she saw the woman Lydia would be, when she would punish her fancy-boy for being the slick little animal he was. And, during the transition, break both hearts.
@@ -5444,7 +5436,7 @@ A new aspect of the worst had arrived. They were already too accustomed to it. H
 “What happened down South?” said Lydia. “London makes me ache for it. I hear the waves turning over﻿—don’t interrupt, Phil﻿—and the branches turning round in the wood.” Scylla thought: Concentrate on Carston. Make him funny﻿—with the fun left out. Nothing that she said held together, who had Picus and under Gault to tell to the proper person to hear it, *sœur douce amie*. Lydia must know that because of Philip she could not tell. Lydia had refused to dine alone with her. Scylla did not know the stupid scene he had made when Lydia had tried to go, until he had made love to her, and snatched a promise she did not dare break.
 
 ===Chinese===
-“南方那边怎么样了？”莉迪亚说。“伦敦想得我心口发疼。我听得见浪头翻着身——菲尔，别打岔——听得见林子里的枝条打着旋儿。”斯库拉心想：专讲卡斯顿（Carston）。把他讲得滑稽——只是把乐趣抽掉的那种滑稽。她说什么都串不成篇，她本是有皮库斯、有高尔特土层（Gault）之下的那件东西要讲的，讲给那配听的人，*sœur douce amie*（温柔亲密的姊妹）。莉迪亚一定知道，只因菲利普在，她才讲不得。莉迪亚拒绝过单独同她吃饭。斯库拉却不知道，先前莉迪亚想走的时候，他闹过怎样一场蠢戏——直到向她求了欢，又攫去她一个不敢反悔的诺言方才罢休。
+“南方那边怎么样了？”莉迪亚说。“伦敦想得我心口发疼。我听得见浪头翻着身——菲尔，别打岔——听得见林子里的枝条打着旋儿。”斯库拉心想：专讲卡斯顿（Carston）。把他讲得滑稽——只是把乐趣抽掉的那种滑稽。她说什么都串不成篇，她本是有皮库斯、有高尔特崖（Gault）下的那件事要讲的，讲给那配听的人，*sœur douce amie*（温柔亲密的姊妹）。莉迪亚一定知道，只因菲利普在，她才讲不得。莉迪亚拒绝过单独同她吃饭。斯库拉却不知道，先前莉迪亚想走的时候，他闹过怎样一场蠢戏——直到向她求了欢，又攫去她一个不敢反悔的诺言方才罢休。
 
 ===Original===
 Lydia knew and was not consoled. There might be news of Clarence. She was a jealous woman. Scylla had had Clarence to herself: had looked up at Philip, smiling. Already she knew what she had married, what they would become. Soon she would not be with Scylla’s people, or even in their world. And Scylla stayed in and walked out of it so airily. Soft, bitter, little laps of farseeing. The quickest thing to do was hate, before it was taken out of her in sorrow. Hadn’t Scylla come to triumph? Her husband’s delicious voice and vulgar accent enchanted and fretted her. His words and the beauty of his wrist as he lit Scylla’s cigarette. How could she keep him? And keep him Phil? Be sure of him and improve him? Possible or impossible, it was not her job. Who should have been advising Scylla, correcting and fortifying her.
@@ -5585,13 +5577,13 @@ So attractive﻿—”
  
  
 
- 不像话。**”
+ **不像话。**”
 **菲利普与斯库拉。** *二重唱。*“这些男人于你有什么好处？”
  
 
  “那我于他们又有什么好处？”
 **菲利普与莉迪亚。** *急板宣叙。*“可你就不能想一想，人人都当你们轮流同彼此睡觉？”
-**菲利普、莉迪亚与斯库拉。** *三重唱。*“连我哥哥也算在内？”
+**菲利普、莉迪亚与斯库拉。** *三重唱。*“连我弟弟也算在内？”
 “行了，斯库拉，放规矩点儿！”
 “我正跟你们学规矩呢。”
 “你这么年轻，
@@ -5604,7 +5596,7 @@ So attractive﻿—”
 Philip really said that, and when Scylla giggled, the string that tied them burned through and snapped. She remembered Picus at home: under Gault. A cup in a well: in a house. Out of India: in a book out of no man’s land.
 
 ===Chinese===
-菲利普还真说了这话；斯库拉噗嗤一笑，维系着他们的那根弦便烧穿、绷断了。她想起在家乡的皮库斯：高尔特土层之下。井里的一只杯：在一座宅子里。来自印度：在一本出自无人之地的书里。
+菲利普还真说了这话；斯库拉噗嗤一笑，维系着他们的那根弦便烧穿、绷断了。她想起在家乡的皮库斯：高尔特崖下。井里的一只杯：在一座宅子里。来自印度：在一本出自无人之地的书里。
 
 ===Original===
 > A shore like that, my dear,
@@ -5748,7 +5740,7 @@ Insolent little cub. She had a last look at Lydia, twisting her wedding-ring.
 “Of course, I am,” she said. “I know something about it. Very naturally, now. I’ve been trying to tell you. We have all separated now because (not my brother, of course) we can’t decide which one of them shall marry me, and we’ve run away to think; I can’t make up my mind. Not Ross, or Picus. But I’ve decided not to look outside our set.”
 
 ===Chinese===
-“我当然是，”她说。“这个嘛，我还略知一二。眼下再自然不过。我一直想告诉你们来着。我们现在全都散伙了，就因为（我哥哥当然不算）我们定不下他们当中哪一位该娶我，于是各自跑开去想一想；我拿不定主意。不是罗斯，也不是皮克（Pic）。不过我已经拿定主意，决不到我们这个圈子以外去找。”
+“我当然是，”她说。“这个嘛，我还略知一二。眼下再自然不过。我一直想告诉你们来着。我们现在全都散伙了，就因为（我弟弟当然不算）我们定不下他们当中哪一位该娶我，于是各自跑开去想一想；我拿不定主意。不是罗斯，也不是皮库斯。不过我已经拿定主意，决不到我们这个圈子以外去找。”
 
 ===Original===
 She saw the blood rising in Lydia’s face. Not a blush, a tide to the brain.
@@ -5778,7 +5770,7 @@ Lydia was saying:
 A gulf had opened between them, on whose widening edge they shouted brutal farewells. They were telling her that her brother had given dishonoured cheques: that Picus had syphilis: Carston blackmailed: Ross was a satyr and a stunt painter. And Philip that Clarence had shown cowardice at the front. Then his wife turned on him a look of insanity, and Scylla saw a tiny thread of blood run out of her nostril. A posy stood in Felix’s wedding-present, a bowl of flint glass. Philip dashed the water of it on her forehead, and held the sweet scented names to her nose. Lydia struggled up and the bowl was knocked out of his hands and splintered. Scylla had to force herself to laugh, and not to say: “It’s a camp story I told you: invented it, spite for spite.” “I’m going,” she said.
 
 ===Chinese===
-一道鸿沟在他们之间裂开，他们站在愈裂愈宽的沟沿上，吼着残忍的道别。他们告诉她：她哥哥开过空头支票：皮库斯得了梅毒：卡斯顿遭人敲诈：罗斯是个色情狂，外加一个耍噱头的画匠。菲利普还说克拉伦斯在前线上怯过阵。随后他妻子朝他转过一记癫狂的眼色，斯库拉看见一线细细的血从她鼻孔里淌出来。一小束花插在菲利克斯的结婚礼物——一只燧石玻璃碗——里。菲利普把碗里的水泼在她额头上，把那束甜香扑鼻的名字举到她鼻子底下。莉迪亚挣扎着起身，碗从他手里被打落，摔得粉碎。斯库拉只得逼着自己发笑，忍住不说：“那是我讲给你听的一个军营传闻：现编的，以毒攻毒。”“我走了。”她说。
+一道鸿沟在他们之间裂开，他们站在愈裂愈宽的沟沿上，吼着残忍的道别。他们告诉她：她弟弟开过空头支票：皮库斯得了梅毒：卡斯顿遭人敲诈：罗斯是个色情狂，外加一个耍噱头的画匠。菲利普还说克拉伦斯在前线上怯过阵。随后他妻子朝他转过一记癫狂的眼色，斯库拉看见一线细细的血从她鼻孔里淌出来。一小束花插在菲利克斯的结婚礼物——一只燧石玻璃碗——里。菲利普把碗里的水泼在她额头上，把那束甜香扑鼻的名字举到她鼻子底下。莉迪亚挣扎着起身，碗从他手里被打落，摔得粉碎。斯库拉只得逼着自己发笑，忍住不说：“那是我讲给你听的胡诌的戏话：现编的，以毒攻毒。”“我走了。”她说。
 
 ===Original===
 Lydia cried: “Is that all that happened?”
@@ -5842,7 +5834,7 @@ Lydia sat at her writing-table, without her mask, either of love or makeup. Her 
 ===Chinese===
 > 亲爱的克拉伦斯（Clarence）：
 > 你们大家都好吗？
-> 斯库拉已经下床，昨晚还下来用了餐。她看上去很好，还带几分神秘。我了解到——尽管我也许完全会错了意——你们俩是在打算结婚。
+> 斯库拉来伦敦了，昨晚还过来用了餐。她看上去很好，还带几分神秘。我了解到——尽管我也许完全会错了意——你们俩是在打算结婚。
 > 若真有其事，请让我和菲尔（Phil）知道。不能头一个祝你们好运，简直叫人心里不是滋味。
 > 菲尔没再做成几桩买卖，我们就没有脱身的指望；到那时，他还想去伊斯特本（Eastbourne）呢！
 
@@ -5856,7 +5848,7 @@ She went out herself and posted it to Tollerdown.
 Once, down South, one of the boys had called Scylla “bird-alone.” They had all asked for names. Picus had been cat-by-himself. Felix, *l’œuf sur le toit*. Ross, bird-catcher. They had quarrelled a little that morning, and she had not been pleased when Ross had said, grinning: “If Scylla’s the bird, one might call you ‘wolf-alone.’ ”
 
 ===Chinese===
-有一回在南方，男孩们中的一个管斯库拉叫"孤鸟"。于是人人都讨了自己的诨名。皮库斯（Picus）是"独行猫"。菲利克斯（Felix）是"屋顶上的蛋"（*l’œuf sur le toit*）。罗斯（Ross）是"捕鸟人"。那天早晨他们小小拌了一场嘴；罗斯咧嘴说了句"要是斯库拉是那只鸟，倒尽可以叫你‘孤狼’"，她听了很不受用。
+有一回在南方，男孩们中的一个管斯库拉叫“孤鸟”。于是人人都讨了自己的诨名。皮库斯（Picus）是“独行猫”。菲利克斯（Felix）是“屋顶上的蛋”（*l’œuf sur le toit*）。罗斯（Ross）是“捕鸟人”。那天早晨他们小小拌了一场嘴；罗斯咧嘴说了句“要是斯库拉是那只鸟，倒尽可以叫你‘孤狼’”，她听了很不受用。
 
 ## Felix / 菲利克斯
 
@@ -5864,7 +5856,7 @@ Once, down South, one of the boys had called Scylla “bird-alone.” They had a
 Felix sobbed in the taxi: “Can’t you see we are all damned.” And that love and death were one.
 
 ===Chinese===
-菲利克斯在出租汽车里呜咽着："难道你们看不见吗，我们全都要下地狱。"还哭诉说，爱与死原是一体。
+菲利克斯在出租汽车里呜咽着：“难道你们看不见吗，我们全都要下地狱。”还哭诉说，爱与死原是一体。
 
 ===Original===
 They had considerably enlivened the cabaret, a sentimental infamy, its men and girls drunker than the clients. Among their slobbering, rapacious familiarity, the three appeared like drunk young gods. And Felix, a young king receiving his subjects, was courtly to the fawning, swarming band of both sexes in changed clothes. Proud of his companions, unconscious that he was paying for the party, he did not know that Boris owed money there, how he balanced the chance of being dunned with his worth as conductor of a rich client, and hoped that his debt would be put on to Felix’s bill. A thing he would not arrange. He had not yet come to that.
@@ -5876,13 +5868,13 @@ They had considerably enlivened the cabaret, a sentimental infamy, its men and g
 Round their table moved the herd of painted animals, Felix’s subjects, their tongues parting their lips for what they might get out of the flower-skinned, sapphire-eyed boy, who looked at nothing but Boris. Black briar-rose, he called him, who saw Felix an absurd young splendour. Felix noticed him strange, observant, a moon-baby. Not how the infant was putting two and two together. Nor would he have cared, lifted above any complex of the shopkeeper to be paid in any kind of thanks.
 
 ===Chinese===
-围着他们那张桌子打转的，是一群涂了油彩的走兽——菲利克斯的臣民；他们舌头舔开嘴唇，惦着能从这个花般肌肤、蓝宝石眼睛的男孩身上榨出点什么，而这男孩的眼睛里只看得见鲍里斯。菲利克斯唤他"黑刺野蔷薇"；在这位的眼里，菲利克斯不过是一场可笑的年少荣华。菲利克斯觉出他古怪、有眼力，是个月亮婴孩；却没觉出这婴孩正把桩桩件件串到一处，渐渐看出端倪。他也不会在乎——他早已凌驾于小店主那种非得收进某种谢报才安生的心病之上。
+围着他们那张桌子打转的，是一群涂了油彩的走兽——菲利克斯的臣民；他们舌头舔开嘴唇，惦着能从这个花般肌肤、蓝宝石眼睛的男孩身上榨出点什么，而这男孩的眼睛里只看得见鲍里斯。菲利克斯唤他“黑刺野蔷薇”；在这位的眼里，菲利克斯不过是一场可笑的年少荣华。菲利克斯觉出他古怪、有眼力，是个月亮婴孩；却没觉出这婴孩正把桩桩件件串到一处，渐渐看出端倪。他也不会在乎——他早已凌驾于小店主那种非得收进某种谢报才安生的心病之上。
 
 ===Original===
 It was the American, later, who developed an intoxicated conscience about Felix when, in the taxi, romantic metaphysics and song gave way to hysteria. He cuffed him roughly into place. Unfortunately, Felix’s head broke a window, and all he did was lean out and cry: “I want to suffer as you have suffered, Boris﻿—Police! police!”
 
 ===Chinese===
-后来，在出租汽车里，当浪漫的形而上学和歌声让位于歇斯底里，对菲利克斯生出一份醉醺醺良心的，正是那位美国人。他抡起拳头，把他狠狠搡回原位。不巧，菲利克斯的头撞破了一扇车窗，而他做的唯一一件事，就是探出身子喊道："我要像你受过的苦那样受苦，鲍里斯——警察！警察！"
+后来，在出租汽车里，当浪漫的形而上学和歌声让位于歇斯底里，对菲利克斯生出一份醉醺醺良心的，正是那位美国人。他抡起拳头，把他狠狠搡回原位。不巧，菲利克斯的头撞破了一扇车窗，而他做的唯一一件事，就是探出身子喊道：“我要像你受过的苦那样受苦，鲍里斯——警察！警察！”
 
 ===Original===
 The taxi slowed round a corner. He was bleeding from a cut. Boris alone kept his wits. Withdrew Felix’s head delicately from the hole in the glass, shouted in Russian at the chauffeur he had picked. Felix had become merely a thing to get home. They pulled up at the Foyot and got him out. Out but not up. The American retrieved the silk hat rolling on the stones: while Boris extracted three hundred francs, taxi, window money and useful change for the next day.
@@ -5900,7 +5892,7 @@ Then came the pilgrimage to which they were hardly equal, in the liftless, ancie
 They dumped Felix on the bed. Boris sponged away the blood, and got off the clothes that would hurt. The blood sickened the other and made him fretful. He gave an odd exhibition of nerves. Boris soothed him and they stumbled downstairs. In the street he said: “I have a little money. Let’s go on.” The American refused. Boris circled a little on the pavement, and, finding himself alone, drifted off to his little hotel, and slept face-downwards in his only convincing suit.
 
 ===Chinese===
-他们把菲利克斯撂倒在床上。鲍里斯用海绵揩去血污，脱下那些会磨疼他的衣裳。血腥气让另一个恶心难受、焦躁起来，发作了一通古怪的神经质。鲍里斯安抚住他，两人跌跌撞撞下了楼。到了街上，他说："我还有一点钱。咱们接着玩去。"美国人拒绝了。鲍里斯在人行道上兜了一小圈，发觉只剩自己孤零零一个，便飘回他那家小旅馆，穿着他唯一一套像样的衣服，脸朝下睡着了。
+他们把菲利克斯撂倒在床上。鲍里斯用海绵揩去血污，脱下那些会磨疼他的衣裳。血腥气让另一个恶心难受、焦躁起来，发作了一通古怪的神经质。鲍里斯安抚住他，两人跌跌撞撞下了楼。到了街上，他说：“我还有一点钱。咱们接着玩去。”美国人拒绝了。鲍里斯在人行道上兜了一小圈，发觉只剩自己孤零零一个，便飘回他那家小旅馆，穿着他唯一一套像样的衣服，脸朝下睡着了。
 
 ## Clarence / 克拉伦斯
 
@@ -6054,31 +6046,31 @@ He followed the tunnel about ten yards, where it led him on to a wood-path paral
 Half an hour later he was in the library. He heard: “So you want to buy that mischief-making cup for an antiquarian friend in the States? And you want its pedigree? I can write you out the particulars, of course. My name counts for something, but I imagine that I was sufficiently precise last time we met.”
 
 ===Chinese===
-半小时后，他已经待在书房里。他听见："这么说，你要替美国古董界的一位朋友买下那只惹是生非的杯子？还想要它的出身谱系？具体情形我当然可以写给你。我的名字也还作数，不过我想，上次见面时我已经说得够准确了。"
+半小时后，他已经待在书房里。他听见：“这么说，你要替美国古董界的一位朋友买下那只惹是生非的杯子？还想要它的出身谱系？具体情形我当然可以写给你。我的名字也还作数，不过我想，上次见面时我已经说得够准确了。”
 
 ===Original===
 “No, sir,” said Carston, “you were not. I have its photograph in the book that wasn’t burned as thoroughly as you might have wished. There it’s described as a mass-vessel, early English, from your collection. Now, I don’t give a damn which it is, but it can’t be that and a poison-cup. And before I write out a cheque I want to know which.”
 
 ===Chinese===
-"不，先生，"卡斯顿说，"你并不准确。它的照片就在那本书里——那本书烧得不像您指望的那么干净。书里把它描述成一件早期英格兰的弥撒祭器，出自您的收藏。好了，它是哪一路东西我根本不在乎，可它不能既是那件祭器，又是一只毒杯。我开支票之前，想知道它到底是哪一个。"
+“不，先生，”卡斯顿说，“你并不准确。它的照片就在那本书里——那本书烧得不像您指望的那么干净。书里把它描述成一件早期英格兰的弥撒祭器，出自您的收藏。好了，它是哪一路东西我根本不在乎，可它不能既是那件祭器，又是一只毒杯。我开支票之前，想知道它到底是哪一个。”
 
 ===Original===
 “But, in any case, Mr. Carston, while we are speaking of money, I imagine that any cheque should be made out to me.”
 
 ===Chinese===
-"不过，无论如何，卡斯顿先生，既然谈到了钱，我想，任何支票都该抬头开给我。"
+“不过，无论如何，卡斯顿先生，既然谈到了钱，我想，任何支票都该抬头开给我。”
 
 ===Original===
 “No, sir. I and three other persons heard you confirm your son’s gift of it to Miss Taverner.” (His reputation as a collector’s at stake. It can’t be two things at once)﻿—“As to a second opinion, I expect your British Museum could give us that.”
 
 ===Chinese===
-"不，先生。我同另外三个人，亲耳听见您确认您儿子已把它赠予塔弗纳（Taverner）小姐。"（他收藏家的名声押在这上头。一件东西总不能同时是两样东西）——"至于第二份鉴定意见，我想贵国的大英博物馆就能给出。"
+“不，先生。我同另外三个人，亲耳听见您确认您儿子已把它赠予塔弗纳（Taverner）小姐。”（他收藏家的名声押在这上头。一件东西总不能同时是两样东西）——“至于第二份鉴定意见，我想贵国的大英博物馆就能给出。”
 
 ===Original===
 “I admit,” said Mr. Tracy, “that it is probably a mass-cup. In my horror of loose feeling I preferred to suggest any origin, however grim or far-fetched, than that my relatives should abandon themselves to superstition.”
 
 ===Chinese===
-"我承认，"特雷西先生说，"它多半是一只弥撒杯。我一向怕的就是滥情的松垮做派，宁可为它另派一个来历——多阴森、多牵强都在所不惜——也不愿让我的亲眷们放纵于迷信。"
+“我承认，”特雷西先生说，“它多半是一只弥撒杯。我一向怕的就是滥情的松垮做派，宁可为它另派一个来历——多阴森、多牵强都在所不惜——也不愿让我的亲眷们放纵于迷信。”
 
 ===Original===
 This might have sounded noble, but Carston kept on. Bit of bunk: what has he been up to? That’s what I’m not to find out. He said:
@@ -6090,7 +6082,7 @@ This might have sounded noble, but Carston kept on. Bit of bunk: what has he bee
 “It seems to me that you’ve exchanged a fine, mysterious, almost sacred fable for a sordid, even brutal, personal invention. Facts are what I’m here for.”
 
 ===Chinese===
-"依我看，您是拿一个卑琐、甚至残忍的私人杜撰，换下了一个精妙的、神秘的、近乎神圣的传说。我为事实而来。"
+“依我看，您是拿一个卑琐、甚至残忍的私人杜撰，换下了一个精妙的、神秘的、近乎神圣的传说。我为事实而来。”
 
 ===Original===
 What I won’t get, not the ones that matter.
@@ -6102,19 +6094,19 @@ What I won’t get, not the ones that matter.
 “You can be satisfied that in all probability the photograph describes it correctly. An early Church vessel, its shape suggests a chalice, with the setting lost. If so, it might well have been part of a crusader’s loot. Incidentally, since its probable origin greatly enhances its value, you might do well to stick to my earlier suggestion, the last part of which is no more than simple fact﻿—”
 
 ===Chinese===
-"您大可放心，照片多半描述得不错。一件早期教会器皿，形制指向一只圣餐杯，托座已经失散。倘若如此，它很可能是十字军战利品的一部分。顺带说一句，既然这可能的来历大大抬升了它的身价，您不妨还是坚持我早先的说法——那说法的最后半句，不过是简单的事实——"
+“您大可放心，照片多半描述得不错。一件早期教会器皿，形制指向一只圣餐杯，托座已经失散。倘若如此，它很可能是十字军战利品的一部分。顺带说一句，既然这可能的来历大大抬升了它的身价，您不妨还是坚持我早先的说法——那说法的最后半句，不过是简单的事实——”
 
 ===Original===
 “Cool!” Carston gasped. Cucumbers and icebergs.
 
 ===Chinese===
-"真够冷的！"卡斯顿倒抽一口气。黄瓜似的凉，冰山似的冷。
+“真够冷的！”卡斯顿倒抽一口气。黄瓜似的凉，冰山似的冷。
 
 ===Original===
 “﻿—Or is to be part of the price for Scylla Taverner’s hypothetical virginity?” Carston thought:
 
 ===Chinese===
-"——再不然，它是不是要算作斯库拉·塔弗纳那份假想童贞的价钱的一部分？"卡斯顿心想：
+“——再不然，它是不是要算作斯库拉·塔弗纳那份假想童贞的价钱的一部分？”卡斯顿心想：
 
 ===Original===
 If I start losing my temper, it is he who will find things out. He chose blind-man’s bluff. We must play until we needn’t. At the same time conviction came to him that they would find out nothing. His direct attack was obvious, useless, unfruitful.
@@ -6126,13 +6118,13 @@ If I start losing my temper, it is he who will find things out. He chose blind-m
 “I have nothing to say, but that I buy nothing with my eyes shut. And what I’ve come to get is your reasons for supposing it a Church vessel﻿—” Vain repetition. Not even taken the wind out of the old man’s sails. Sailing serenely on: through a weak position: through fraud.
 
 ===Chinese===
-"我没什么可说的，只有一句：我不做闭着眼睛的买卖。我来要的，是您凭什么认定它是一件教会器皿——"白白重复了一遍。连老头儿帆里的风都夺不走一丝。人家稳稳当当照样扬帆：穿过一处破绽百出的阵脚：穿过一场欺诈。
+“我没什么可说的，只有一句：我不做闭着眼睛的买卖。我来要的，是您凭什么认定它是一件教会器皿——”白白重复了一遍。连老头儿帆里的风都夺不走一丝。人家稳稳当当照样扬帆：穿过一处破绽百出的阵脚：穿过一场欺诈。
 
 ===Original===
 “You shall have them, Mr. Carston, tonight. Signed on my authority. You are staying at the Star?”
 
 ===Chinese===
-"您今夜就能拿到，卡斯顿先生。以我的名义签署作保。您下榻在星宿旅馆（the Star）？"
+“您今夜就能拿到，卡斯顿先生。以我的名义签署作保。您下榻在星宿旅馆（the Star）？”
 
 ## In and Out / 里里外外
 
@@ -6171,8 +6163,6 @@ On his way down the drive Carston knew what you did. In Trollope, in cases of sp
 
 ===Chinese===
 “我凌晨两点才离开墓地，说了声‘是我’，打那以后就一直待在这儿。夜里顶着雾走路，走得腻透了。我什么都告诉他了。进来吧。”
-
----
 
 ===Original===
 Felix woke, rolled over in a flood of gold-spangled dust to find himself lapped in faultless health and spirits. Paris’ morning surprise for her children, last night’s debauch innocent as a game of kiss-in-the-ring. Last night’s resolution clarified and unimpaired. He had Boris to find and explain to him what he had meant. Claim his own. He shaved his hardly perceptible beard, whistling an air from *Louise*. Paris was waiting for him, had given him the day, now in midmorning, which would only be begun by night.
@@ -6221,8 +6211,6 @@ Curiously, that fanned Felix. The older boy for the first time liked him well. W
 
 ===Chinese===
 “好，”菲利克斯说，“我就一家一家地找。”
-
----
 
 ===Original===
 Boris woke up. The young head, a little brutal and afraid in sleep, on waking lost those expressions. “*Comme j’ai fait la bombe hier*,” rubbing his eyes like a baby. A sixth-floor room in a cheap hotel in old Paris has no romantic quality. It was as much as Boris could do to rise nightly like some sort of phoenix out of the ashes of old clothes, torn socks, and Russian newspapers. A miserably recognisable room, in a bitter world now burning under the sun-cracked roof, with no room in it for penniless, palace-reared brats. No excuse for the room either. A shameless, shameful pity of disorder, and want not above the trickery. Only on the lavabo shelf there was some sort of order, and a glass full of brushes for the bright white teeth.
@@ -6290,8 +6278,6 @@ And Felix, brimmed with grace, said:
 ===Chinese===
 “我这趟专为告诉你一声。一个钟头后，弗瓦约碰头。”
 
----
-
 ===Original===
 In another room, in another hotel, in a chaos of elegant poverty, Scylla answered the telephone bell. Philip’s voice said:
 
@@ -6332,7 +6318,7 @@ The voice changed:
 “Well, she might have married him herself once,” and rang off and sat still. This would not do. If their alliance was not to break up, she must get the idea out of Clarence’s head. Played into Clarence’s hands, she had: to finish her with Picus: give Clarence the game. Subtle-minded, he would know how to bitch things more than they were already bitched. All to bitch Lydia for bitching her. God, what a world! So much for Sanc-Grail cups and maidens. She felt positively superstitious over her own experiences. Then suffered under what seemed, after all, an unfair lack of grace. Then saw the cottage on Tollerdown, a desolation with something in it that raved. Translated it into possibility of annoyance, petty insult, even tragedy. Playing the Freud game, the name rose “Philoctetes.” Just the sort of role Clarence would pick and play badly. Did Philoctetes play well before he found his Sophocles? Oh! damn analogies. Better go down at once, make at worst an armed peace, and give him something else to think about.
 
 ===Chinese===
-“哼，她自己当年差一点儿就嫁了他。”她挂上电话，坐着不动。这样可不行。她们这个同盟若不想散伙，就得把那个念头从克拉伦斯脑子里赶出去。她倒好，正把牌送进克拉伦斯手里：好断了她和皮库斯：把这一局让给克拉伦斯。他心思阴细，自然懂得怎么把已经搅坏的事搅得更坏。全为了作践莉迪亚，谁叫莉迪亚先作践她。天哪，这是个什么世道！什么圣杯呀少女呀，也就不过如此。她对自己的亲身经历，简直要迷信起来。接着，又为一桩终究似欠公道的恩宠之缺受着苦。随后，看见托勒当上的小屋，一片荒凉，屋里有什么东西在嘶号。把它译成种种可能：搅扰、小小的难堪，甚至悲剧。玩起弗洛伊德那套游戏，一个名字浮上来：“菲罗克忒忒斯”（Philoctetes）。正是克拉伦斯会挑中、又定会演砸的那种角色。菲罗克忒忒斯没遇上他的索福克勒斯（Sophocles）之前，戏演得好吗？哦！见鬼的类比。还是立刻南下，往最坏处说也结成个武装和平，再塞点别的事给他想。
+“哼，她自己当年差一点儿就嫁了他。”她挂上电话，坐着不动。这样可不行。她们这个同盟若不想散伙，就得把那个念头从克拉伦斯脑子里赶出去。她倒好，正把牌送进克拉伦斯手里：好断了她和皮库斯：把这一局让给克拉伦斯。他心思阴细，自然懂得怎么把已经搅坏的事搅得更坏。全为了作践莉迪亚，谁叫莉迪亚先作践她。天哪，这是个什么世道！什么圣所圣杯呀少女呀，也就不过如此。她对自己的亲身经历，简直要迷信起来。接着，又为一桩终究似欠公道的恩宠之缺受着苦。随后，看见托勒当上的小屋，一片荒凉，屋里有什么东西在嘶号。把它译成种种可能：搅扰、小小的难堪，甚至悲剧。玩起弗洛伊德那套游戏，一个名字浮上来：“菲罗克忒忒斯”（Philoctetes）。正是克拉伦斯会挑中、又定会演砸的那种角色。菲罗克忒忒斯没遇上他的索福克勒斯（Sophocles）之前，戏演得好吗？哦！见鬼的类比。还是立刻南下，往最坏处说也结成个武装和平，再塞点别的事给他想。
 
 ===Original===
 A telegram:
@@ -6357,8 +6343,6 @@ With serene courage, for she was uneasy, she made her preparations.
 
 ===Chinese===
 怀着安详的勇气——因为她心里其实不安——她收拾起行装。
-
----
 
 ===Original===
 Picus introduced Carston to English ecclesiastical life. At last there would be something that he had been led to expect. The old man in his library looked and spoke right.
@@ -6520,13 +6504,13 @@ Picus said: “Lighten what?”
 “This story as I see it,” said the second old man, “is true Sanc-Grail. The cup may have been an ashtray in a Cairo club. But it seems to me that you are having something like a ritual. A find, illumination, doubt, and division, collective and then dispersed. A land enchanted and disenchanted with the rapidity of a cinema. Adventures. *Danger and awe and love.* What has Felix found in Paris that brings him home so quick? Our virtues we keep to serve these emergencies. Our virtue to induce them.”
 
 ===Chinese===
-“依我看，这个故事是真正的圣杯故事。那只杯子，兴许只是开罗哪家俱乐部的一只烟灰缸。可在我看来，你们正在经历一场近乎仪式的东西。一次发现，一线启明，随之是怀疑与分裂，先是同聚，继而离散。一片土地着了魔又破了魔，快得像银幕换景。冒险。*危险、敬畏与爱。*菲利克斯在巴黎找到了什么，叫他这么快回家？我们的德行留着，正为应付这类变故；我们的德行，也正为招来这类变故。”
+“依我看，这个故事是真正的圣所圣杯故事。那只杯子，兴许只是开罗哪家俱乐部的一只烟灰缸。可在我看来，你们正在经历一场近乎仪式的东西。一次发现，一线启明，随之是怀疑与分裂，先是同聚，继而离散。一片土地着了魔又破了魔，快得像银幕换景。冒险。*危险、敬畏与爱。*菲利克斯在巴黎找到了什么，叫他这么快回家？我们的德行留着，正为应付这类变故；我们的德行，也正为招来这类变故。”
 
 ===Original===
 “M’yes,” said Picus﻿—“but there ought to be sharper detail. It was Clarence’s spear that started me.”
 
 ===Chinese===
-“唔，是啊——可总该有更分明的细节。当初挑起我来的，是克拉伦斯那支矛。”
+“唔，是啊，”皮库斯说，“——可总该有更分明的细节。当初挑起我来的，是克拉伦斯那支矛。”
 
 ===Original===
 Carston said: “It is true. It has happened like that.” He was in a state of consciousness unique to him. Not vision, but wonder become a state, an impregnation of being: that excited and held him in absolute rest. An expectancy more real than the old furniture, the two men with him, the shallow stream that tore past the window, water whistling to itself, a running trap for light.
@@ -6938,7 +6922,7 @@ Carston’s day had been a penance. A train had landed him some time in midmorni
 At the foot of the turf, he set Carston down. “Go up the track,” he said, “and make towards the sea. If it’s not this shoulder, it’s the one that follows it.” Carston mounted, into silence, on to height. He had never been so well in his life, could not have stood that if he had not been so well. Never had his heart been so touched. Could he stand that?
 
 ===Chinese===
-在草坡脚下，他把卡斯顿放下。「沿这条小径上去，」他说，「朝着海走。要不是这道山肩，就是紧挨着它的那下一道。」卡斯顿往上爬，爬进寂静，爬上高处。他这辈子从没这么硬朗过；若不是这么硬朗，他也扛不住眼前这件事。他的心也从没这样被触动过。他扛得住吗？
+在草坡脚下，他把卡斯顿放下。“沿这条小径上去，”他说，“朝着海走。要不是这道山肩，就是紧挨着它的那下一道。”卡斯顿往上爬，爬进寂静，爬上高处。他这辈子从没这么硬朗过；若不是这么硬朗，他也扛不住眼前这件事。他的心也从没这样被触动过。他扛得住吗？
 
 ===Original===
 He mounted, past the trees, the copses, the gorse patches, on to the last crest of raw grass. The earth and the sea extended in a perfect circle round him. He had only to follow the hill’s spine, and drop halfway into the valley to strike the cottage before he walked over into the sea. Like a man who has been given a heavy treasure that he has not looked at and must carry home, he walked on.
@@ -6968,7 +6952,7 @@ Playact. He pulled out the cup. It had kept its jade-coolness. He showed it to C
 “Just got here. Picus wants it put back in the well, and you to come to Tambourne. See? Sent me.” He took his arm: “Put it in yourself. He said you were to. Drop it in. Feel how cool it is. Wants to get back to where it came﻿—into water. He’ll be wretched if you don’t.”
 
 ===Chinese===
-「刚到。皮库斯要把它放回井里，还要你去坦伯恩（Tambourne）。明白？是他派我来的。」他挽住他的胳膊：「你自己来放。他吩咐的该是你。扔下去就是。摸摸它多凉。它想回到它来的地方——回到水里。你不放，他会难过的。」
+“刚到。皮库斯要把它放回井里，还要你去坦伯恩（Tambourne）。明白？是他派我来的。”他挽住他的胳膊：“你自己来放。他吩咐的该是你。扔下去就是。摸摸它多凉。它想回到它来的地方——回到水里。你不放，他会难过的。”
 
 ===Original===
 Clarence staggered a little, moving towards the well.
@@ -6980,7 +6964,7 @@ Clarence staggered a little, moving towards the well.
 “My head’s not cool,” he said. “Hurts like hell. The boy wants it dropped in. I can’t see why I should attend to all his fancies.”
 
 ===Chinese===
-「我的脑子不清凉，」他说。「疼得要命。这孩子非要把它扔进去。我不明白，凭什么他一时一个念头都得由我来伺候。」
+“我的脑子不清凉，”他说。“疼得要命。这孩子非要把它扔进去。我不明白，凭什么他一时一个念头都得由我来伺候。”
 
 ===Original===
 Carston tried not to look at Scylla, not let him turn. Clarence’s step shambled a little, his head dropped.
@@ -6992,27 +6976,25 @@ Carston tried not to look at Scylla, not let him turn. Clarence’s step shamble
 “I’m not to do it. Only you.”
 
 ===Chinese===
-「不该我来做。只能是你。」
+“不该我来做。只能是你。”
 
 ===Original===
 “All right. Here goes.” Plop went a noise a very long way below them. Clarence covered his eyes with his hands.
 
 ===Chinese===
-「好吧。这就来。」噗通一声，响在他们底下极深极远的地方。克拉伦斯双手捂住了眼睛。
+“好吧。这就来。”噗通一声，响在他们底下极深极远的地方。克拉伦斯双手捂住了眼睛。
 
 ===Original===
 “Dear man, it was decent of you to come. Such a way and the country strange to you. Hope you had a car. D’you mind if I go in for a bit and fix you up some tea?” Carston guided him carefully, back turned from what was out there in the sun, into the house-shadow, into the studio.
 
 ===Chinese===
-「亲爱的，你能来真是太够意思了。这么远的路，这地方你又人生地不熟。但愿你坐了车。我进去一小会儿，给你弄点茶，行吗？」卡斯顿小心地引着他，背朝太阳底下那些东西，走进屋影里，走进画室。
+“亲爱的，你能来真是太够意思了。这么远的路，这地方你又人生地不熟。但愿你坐了车。我进去一小会儿，给你弄点茶，行吗？”卡斯顿小心地引着他，背朝太阳底下那些东西，走进屋影里，走进画室。
 
 ===Original===
 “I’ll make tea. You lie down a bit.” He was thinking how to lock him in, when the young man dropped, moaning that his head hurt, and that something was trying to get out through his eyes. Carston hoped it might be the tears he’d cry when he knew what he’d done. He had always liked Clarence, disliked that his affection should have turned to horror. He even put a cushion under his head. Then snatched up a knife in the kitchen, rushed out and cut Scylla free, and carried her on to the sitting-room couch. Then followed a time when time indefinitely suspended and extended itself. Attempts to withdraw the wood that pierced her, to stop the blood, to revive her, sustain her, dreading her consciousness and her unconsciousness alike. Listen to Clarence moaning, listen for him moving. He had not found a key to lock him in. Try to find a revolver without leaving Scylla, and later not to fall over the gun he had laid across the table at full cock. At one time he wondered if he should pitch Clarence over the cliff while he went for a doctor, and went nearly mad as the light failed, for he saw her coming back to her right mind alone, and the ghost of the man who had injured her crawling up the cliff-face to go on with his dream out of the flesh, and two ghosts, not one, would carry on, the torturing and the tortured.
 
 ===Chinese===
-「我去沏茶。你躺一会儿。」他正盘算怎么把他锁在屋里，年轻人就瘫倒了，呻吟着说头疼，说有什么东西正想从他的眼睛里钻出去。卡斯顿希望那会是眼泪——等他知道了自己干下的事之后，会淌下的眼泪。他一向喜欢克拉伦斯，不甘心这份好感竟化作了恐怖。他甚至还往他头底下垫了一只靠垫。随后他从厨房抄起一把刀，冲出去割断绳索放下斯库拉，把她抱到起居室的长沙发上。接下来是一段时光自己无限悬停又无限延展的时光。把穿透她的木杆拔出来，止血，唤她醒转，把她撑住，她昏着怕、她醒了也怕。听克拉伦斯呻吟，留神听他有没有起身。他没找着锁门的钥匙。想找一把左轮枪，又不肯离开斯库拉；过后又得小心，别绊着他自己横在桌上、顶上膛的那把枪。有一阵他甚至盘算，要不要趁去请医生的工夫把克拉伦斯推下悬崖；天光将尽时他几乎发了疯，因为他眼见她独自一个醒转过来，而那个伤了她的人的鬼魂正爬上崖壁，要撇下肉身继续做它的梦——那样一来，作祟的就不是一条鬼，而是两条，一个施刑，一个受刑，没完没了地演下去。
-
----
+“我去沏茶。你躺一会儿。”他正盘算怎么把他锁在屋里，年轻人就瘫倒了，呻吟着说头疼，说有什么东西正想从他的眼睛里钻出去。卡斯顿希望那会是眼泪——等他知道了自己干下的事之后，会淌下的眼泪。他一向喜欢克拉伦斯，不甘心这份好感竟化作了恐怖。他甚至还往他头底下垫了一只靠垫。随后他从厨房抄起一把刀，冲出去割断绳索放下斯库拉，把她抱到起居室的长沙发上。接下来是一段时光自己无限悬停又无限延展的时光。把穿透她的木杆拔出来，止血，唤她醒转，把她撑住，她昏着怕、她醒了也怕。听克拉伦斯呻吟，留神听他有没有起身。他没找着锁门的钥匙。想找一把左轮枪，又不肯离开斯库拉；过后又得小心，别绊着他自己横在桌上、顶上膛的那把枪。有一阵他甚至盘算，要不要趁去请医生的工夫把克拉伦斯推下悬崖；天光将尽时他几乎发了疯，因为他眼见她独自一个醒转过来，而那个伤了她的人的鬼魂正爬上崖壁，要撇下肉身继续做它的梦——那样一来，作祟的就不是一条鬼，而是两条，一个施刑，一个受刑，没完没了地演下去。
 
 ===Original===
 An immensely long shadow flung back was travelling the hills. As the sun slipped incandescent into a crescent of far cliff, Carston heard outside whistling, liquid notes of everything that has wings. He remembered, Like Mozart. Thought it might be death, coming sweetly for Scylla, as Picus walked into the house.
@@ -7030,7 +7012,7 @@ He saw Carston glaring, feeling for the gun, heard him say:
 “You sent her to this. You laid this trap for her. You drove him mad﻿—”
 
 ===Chinese===
-「是你把她送进这一步的。是你给她设下了这个套。是你把他逼疯的——」
+“是你把她送进这一步的。是你给她设下了这个套。是你把他逼疯的——”
 
 ===Original===
 He answered:
@@ -7042,63 +7024,61 @@ He answered:
 “If that were so, should I have sent you? Should I have come myself? Whisht man, let’s look.” Passing, he put the gun at safe, and Carston saw him lay Scylla’s body across his knees, open the chemise he had slit up and retied with a scarf.
 
 ===Chinese===
-「果真如此，我还会派你来？还会亲自来？嘘，伙计，来看看。」走过时他把枪扳到保险上。卡斯顿看见他把斯库拉的身体横放到自己膝上，解开那件贴身衬衣——他先前剪开、又用一条围巾重新系上的。
+“果真如此，我还会派你来？还会亲自来？嘘，伙计，来看看。”走过时他把枪扳到保险上。卡斯顿看见他把斯库拉的身体横放到自己膝上，解开那件贴身衬衣——他先前剪开、又用一条围巾重新系上的。
 
 ===Original===
 “Scylla, you silly bitch, wake up. Man, I know all about wounds. Side glanced off a rib, the rest’s nothing.”
 
 ===Chinese===
-「斯库拉，你个小傻瓜，醒醒。老兄，伤口的事我门儿清。肋上擦过一道，其余都不算什么。」
+“斯库拉，你个小傻瓜，醒醒。老兄，伤口的事我门儿清。肋上擦过一道，其余都不算什么。”
 
 ===Original===
 “All but our cruelty to her. I’ve not been that.”
 
 ===Chinese===
-「只除开我们对她的狠心。我倒没狠过心。」
+“只除开我们对她的狠心。我倒没狠过心。”
 
 ===Original===
 “No, you’ve not. Less than us. Yes, call it my fault. I can be sane. Where’s Clarence?”
 
 ===Chinese===
-「是啊，你没有。比我们谁都轻。行，就算我的错。我还清醒得了。克拉伦斯在哪儿？」
+“是啊，你没有。比我们谁都轻。行，就算我的错。我还清醒得了。克拉伦斯在哪儿？”
 
 ===Original===
 “In the studio, not quite conscious. I can’t find the key.”
 
 ===Chinese===
-「在画室里，神志不清。钥匙我找不着。」
+“在画室里，神志不清。钥匙我找不着。”
 
 ===Original===
 “He’ll do. Scylla’s quite comfy here. Go and make her some tea. Stiff whisky for us. Clarence had a bad head wound. With that and the sun, and my bitchery﻿—Where’s the cup?”
 
 ===Chinese===
-「他不碍事。斯库拉在这儿挺安适。去给她沏点茶。给咱们俩来烈的威士忌。克拉伦斯头上伤得不轻。加上那伤、加上这太阳、再加上我干的混账事——杯子呢？」
+“他不碍事。斯库拉在这儿挺安适。去给她沏点茶。给咱们俩来烈的威士忌。克拉伦斯头上伤得不轻。加上那伤、加上这太阳、再加上我干的混账事——杯子呢？”
 
 ===Original===
 “In the well. I made him put it down. Said it was your orders. Then he collapsed.”
 
 ===Chinese===
-「在井里。我让他放下去的。说是你的吩咐。跟着他就垮了。」
+“在井里。我让他放下去的。说是你的吩咐。跟着他就垮了。”
 
 ===Original===
 “Where did this happen?”
 
 ===Chinese===
-「这是在哪儿出的事？」
+“这是在哪儿出的事？”
 
 ===Original===
 “At the back. Go and look.”
 
 ===Chinese===
-「在屋后。去看看吧。」
+“在屋后。去看看吧。”
 
 ===Original===
 Picus went out into the quarry and looked at the statue of himself. Spots of Scylla’s blood, blackening in the dying light. None of his own. He took an axe from the woodpile and knocked the image of himself to a stump. Carston heard the dry pieces falling, the patter of dust.
 
 ===Chinese===
 皮库斯走进屋后的采石场，看着他自己那尊雕像。斯库拉的血点，在渐熄的天光里发黑。没有一滴是他自己的。他从柴堆上取下一柄斧头，把自我的像砍成一截短桩。卡斯顿听见干燥的碎块纷纷坠落，尘土簌簌作响。
-
----
 
 ===Original===
 Scylla stirred and sat up. Two cups of tea pressed to her lips met and clicked together.
@@ -7110,13 +7090,13 @@ Scylla stirred and sat up. Two cups of tea pressed to her lips met and clicked t
 “I can’t drink out of two cups at once.” Carston withdrew his. She drank.
 
 ===Chinese===
-「我不能一口气用两只杯子喝茶。」卡斯顿收回了他的那只。她喝了。
+“我不能一口气用两只杯子喝茶。”卡斯顿收回了他的那只。她喝了。
 
 ===Original===
 “Is it Picus?” she said, feeling for their hands.
 
 ===Chinese===
-「是皮库斯吗？」她说着，伸手去摸他们的手。
+“是皮库斯吗？”她说着，伸手去摸他们的手。
 
 ===Original===
 Carston said:
@@ -7128,31 +7108,31 @@ Carston said:
 “Is there nowhere in this hell-forsaken country where we can get a doctor?”
 
 ===Chinese===
-「这该遭天谴的鬼地方，就没有一处请得到医生？」
+“这该遭天谴的鬼地方，就没有一处请得到医生？”
 
 ===Original===
 “She doesn’t need one,” said Picus﻿—“only us. No, love, I won’t go away. We’re going to sleep here. Hush, love. I’ve got to do magic and make you well. Better magic than at Gault.”
 
 ===Chinese===
-「她用不着医生，」皮库斯说——「有咱们就够了。不，亲爱的，我不走。咱们就在这儿睡。嘘，亲爱的。我得施一回魔法，把你治好。比在高尔特（Gault）施的魔法更高明。」
+“她用不着医生，”皮库斯说——“有咱们就够了。不，亲爱的，我不走。咱们就在这儿睡。嘘，亲爱的。我得施一回魔法，把你治好。比在高尔特（Gault）施的魔法更高明。”
 
 ===Original===
 “What’s happened to Clarence?”
 
 ===Chinese===
-「克拉伦斯怎么了？」
+“克拉伦斯怎么了？”
 
 ===Original===
 “We’ve put him in the studio. His head’s all wrong. Tomorrow he won’t remember about this.”
 
 ===Chinese===
-「我们把他安置进画室了。他脑子全乱了。到明天，他就记不得这一出了。」
+“我们把他安置进画室了。他脑子全乱了。到明天，他就记不得这一出了。”
 
 ===Original===
 “He isn’t coming back? Picus, I don’t know how. Lydia wrote an idiot letter. I just came in. Not to be beastly, but to try﻿—” She began to cry a great deal. Carston stayed with her. Picus went to the studio alone.
 
 ===Chinese===
-「他不回来了？皮库斯，我不知道事情怎么就闹成了这样。莉迪亚（Lydia）写了封蠢透的信。我进来……不是存心使坏，只是想——」她放声大哭起来。卡斯顿留下来陪她。皮库斯独自去了画室。
+“他不回来了？皮库斯，我不知道事情怎么就闹成了这样。莉迪亚（Lydia）写了封蠢透的信。我进来……不是存心使坏，只是想——”她放声大哭起来。卡斯顿留下来陪她。皮库斯独自去了画室。
 
 ===Original===
 Soon he came back with an armful of bedding. He laid it on the floor.
@@ -7164,37 +7144,37 @@ Soon he came back with an armful of bedding. He laid it on the floor.
 “He’s asleep. He will sleep.”
 
 ===Chinese===
-「他睡着了。他会一直睡下去。」
+“他睡着了。他会一直睡下去。”
 
 ===Original===
 “What are we going to do?” cried Carston, at exhaustion’s breaking point.
 
 ===Chinese===
-「我们到底该怎么办？」卡斯顿喊道，人已到了精疲力竭崩断的边缘。
+“我们到底该怎么办？”卡斯顿喊道，人已到了精疲力竭崩断的边缘。
 
 ===Original===
 “Sleep. We shall all sleep. Where we are, round her. Cover her over. Put a drink for her in the night. Finish the whisky. So. We shall all sleep. You at the foot. I at the side. On this side, love, or you’ll lie on the cut in your hair.
 
 ===Chinese===
-「睡觉。我们都睡。就在这儿，围着她睡。给她盖严实。夜里给她搁一份喝的。把威士忌喝完。就这样。我们都睡。你睡脚那头。我睡旁边。睡这一边，亲爱的，不然要压着你头发里的伤口了。
+“睡觉。我们都睡。就在这儿，围着她睡。给她盖严实。夜里给她搁一份喝的。把威士忌喝完。就这样。我们都睡。你睡脚那头。我睡旁边。睡这一边，亲爱的，不然要压着你头发里的伤口了。
 
 ===Original===
 “Shoes off, Carston. We shall need our feet tomorrow.
 
 ===Chinese===
-「鞋脱了，卡斯顿。明天咱们用得着脚。
+“鞋脱了，卡斯顿。明天咱们用得着脚。
 
 ===Original===
 “Door open, and perhaps a rabbit will come in.
 
 ===Chinese===
-「门开着，说不定会进来一只兔子。
+“门开着，说不定会进来一只兔子。
 
 ===Original===
 “Sleep, man, sleep. We must. Scylla, that’s a fat star winking. Clarence is locked in. Had a turn like this before, and thought he was a nun.”
 
 ===Chinese===
-「睡吧，老兄，睡吧。非睡不可。斯库拉，那是一颗胖星星在眨眼。克拉伦斯锁在里头了。他从前也这么发作过一回，还只当自己是修女。」
+“睡吧，老兄，睡吧。非睡不可。斯库拉，那是一颗胖星星在眨眼。克拉伦斯锁在里头了。他从前也这么发作过一回，还只当自己是修女。”
 
 ===Original===
 Carston heard a giggle.
@@ -7208,8 +7188,6 @@ Of course, if Picus said a rabbit would come in. If Scylla wanted a rabbit to co
 ===Chinese===
 当然，只要皮库斯说兔子会进来。只要斯库拉想要兔子进来。……
 
----
-
 ===Original===
 The shepherd’s wife sat up on a heap of rag quilts. The thatch bore down over a window sunk in the rubble wall, the panes wood-squared, double-fastened with paint, the ledge filled by a tropical green geranium, flowerless, filtering the light. The shepherd snored.
 
@@ -7220,7 +7198,7 @@ The shepherd’s wife sat up on a heap of rag quilts. The thatch bore down over 
 “Get up!” she squealed, and kicked him. “I be going across to the house.”
 
 ===Chinese===
-「起来！」她尖声嚷道，踹了他一脚。「俺这就过宅子那边去。」
+“起来！”她尖声嚷道，踹了他一脚。“俺这就过宅子那边去。”
 
 ===Original===
 A little later the old trollop left the rustic slum, and was crossing the hill’s dewy shoulder in the delicate light. The day before she had been afraid to go; but in the night, encouraged by a bottle of whisky, she had seen Mr. Ross in a dream.
@@ -7238,7 +7216,7 @@ Clarence had built the studio out into the quarry at the back. She looked in fir
 “You’re early,” he said﻿—“Get some tea.” And I’m in my clothes. “And mind you put it in with the teaspoon.”
 
 ===Chinese===
-「你来早了，」他说——「去沏点茶。」好在我还和衣躺着。「记住，要用茶匙量着放。」
+“你来早了，”他说——“去沏点茶。”好在我还和衣躺着。“记住，要用茶匙量着放。”
 
 ===Original===
 He went to the well to sluice himself and saw his statue in bits. Looked up for a rockfall from the quarry, which was impossible. Found bits of wood and feathers sticking in the clay and strode back to the kitchen. Heard her clacking that indeed she didn’t know, and that the living-room door was locked.
@@ -7256,31 +7234,31 @@ He went round to the front, to the open door, saw where a hare had made her form
 “Hi, boy, what’s happened?” Picus woke at a touch, pointed outside and rose silently.
 
 ===Chinese===
-「喂，老弟，出什么事了？」皮库斯一碰就醒，朝外面指了指，悄没声地起了身。
+“喂，老弟，出什么事了？”皮库斯一碰就醒，朝外面指了指，悄没声地起了身。
 
 ===Original===
 “Who’s taken my statue outside and smashed it?”
 
 ===Chinese===
-「谁把我的雕像搬出去砸了？」
+“谁把我的雕像搬出去砸了？”
 
 ===Original===
 “Come out with me. Out and down a bit. A boat’s in. Down at the Lobster Pot they’ll fry us fish.”
 
 ===Chinese===
-「跟我出来。出去往下走一截。有船进港了。到龙虾锅（Lobster Pot）去，他们会给我们炸鱼吃。」
+“跟我出来。出去往下走一截。有船进港了。到龙虾锅（Lobster Pot）去，他们会给我们炸鱼吃。”
 
 ===Original===
 “But I’m not shaved. Can Carston fix up some breakfast for Scylla? Does he know the old woman can’t? What’s happened, lad? You look like a wet Sunday. Headache again?”
 
 ===Chinese===
-「可我还没刮脸呢。卡斯顿能不能给斯库拉弄顿早饭？他知道那老太婆弄不来吗？到底出什么事了，小伙子？你蔫得像下雨天的礼拜日。又头疼了？」
+“可我还没刮脸呢。卡斯顿能不能给斯库拉弄顿早饭？他知道那老太婆弄不来吗？到底出什么事了，小伙子？你蔫得像下雨天的礼拜日。又头疼了？”
 
 ===Original===
 “No. Only you must come on.”
 
 ===Chinese===
-「没有。只是你必须跟我来。」
+“没有。只是你必须跟我来。”
 
 ===Original===
 He dropped sharply down the hill, Clarence behind him. He felt his mouth twist into a sneer. Clarence the kindly host, the country-gentleman making the best of a cottage and lack of retainers. Then that contempt was unjust. The unfamiliar concept of justice and injustice stuck and was accepted.
@@ -7292,7 +7270,7 @@ He dropped sharply down the hill, Clarence behind him. He felt his mouth twist i
 Then that punishment was on him. He had to operate on Clarence, not prick and bewilder. Had to undo his arts, his graces, his wit. Clarence’s first protection would be to turn on him. A man of perverse and subtle mind, he would be quick to distort to save himself. Making me think.
 
 ===Chinese===
-接着，那惩罚落到了他自己头上。他必须给克拉伦斯动手术，不能只是刺一刺、搅一搅。必须拆掉他的技艺、他的风致、他的才思。克拉伦斯头一重自卫，必是反咬他一口。这样一个人，心思乖张而精细，为求自保，歪曲起来是很快的。让我想想。
+接着，那惩罚落到了他自己头上。他必须给克拉伦斯动手术，不能只是刺一刺、搅一搅。必须拆掉他的技艺、他的风致、他的才思。克拉伦斯头一重自卫，必是反咬他一口。这样一个人，心思乖张而精细，为求自保，歪曲起来是很快的。逼得我动脑筋。
 
 ===Original===
 Then at the Lobster Pot he acquired immediately tea, butter, bread, jam, and the first batch of the landlady’s personal fish.
@@ -7304,7 +7282,7 @@ Then at the Lobster Pot he acquired immediately tea, butter, bread, jam, and the
 “Damned hungry,” said Clarence, helping him to the one small real sole.
 
 ===Chinese===
-「饿死了。」克拉伦斯说着，把那份唯一货真价实的小鳎鱼往他盘里让。
+“饿死了。”克拉伦斯说着，把那份唯一货真价实的小鳎鱼往他盘里让。
 
 ===Original===
 Ouf. Why did Clarence look so lovingly at him, when for the first time on record he threw it back on to his plate? He did not like being hurt. The others were more used to being hurt. Now that he had to hurt, he did not want to. (A reaction impossible to Carston, for whose race sadism is not fun but a serious expression.)
@@ -7346,43 +7324,43 @@ Picus looked for a moment out to sea, and began:
 “What have you been doing the last three days, since I went off to Tambourne?”
 
 ===Chinese===
-「我去了坦伯恩之后，这三天你都做了些什么？」
+“我去了坦伯恩之后，这三天你都做了些什么？”
 
 ===Original===
 “Stayed on with Ross a bit. Walked over. Got the place shined up.”
 
 ===Chinese===
-「陪罗斯多待了几天。一路走了过来。把屋子拾掇得亮亮堂堂。」
+“陪罗斯多待了几天。一路走了过来。把屋子拾掇得亮亮堂堂。”
 
 ===Original===
 “It must have been pretty hot?”
 
 ===Chinese===
-「一定够热的吧？」
+“一定够热的吧？”
 
 ===Original===
 “The sun bored like worms into your head.”
 
 ===Chinese===
-「太阳跟虫子似的往你脑袋里钻。」
+“太阳跟虫子似的往你脑袋里钻。”
 
 ===Original===
 “What happened then?”
 
 ===Chinese===
-「后来呢？」
+“后来呢？”
 
 ===Original===
 “There was lots to do, but I found the nights, short as they are, damned long. When it isn’t dark and it’s going to get dark and you listen out. You know. But in places like this you can never tell what day which happened.”
 
 ===Chinese===
-「事情多的是可做，可我发现这些夜晚，短归短，却长得要命。天还没黑、眼见又要黑下去的时候，你竖起耳朵听着动静。你懂的。可在这种地方，你永远说不清哪件事是哪一天出的。」
+“事情多的是可做，可我发现这些夜晚，短归短，却长得要命。天还没黑、眼见又要黑下去的时候，你竖起耳朵听着动静。你懂的。可在这种地方，你永远说不清哪件事是哪一天出的。”
 
 ===Original===
 “What was yesterday like?”
 
 ===Chinese===
-「昨天是什么光景？」
+“昨天是什么光景？”
 
 ===Original===
 Clarence screwed round, ever so little equivocally.
@@ -7394,25 +7372,25 @@ Clarence screwed round, ever so little equivocally.
 “I sort of remember that something rather miserable happened in the morning. Might have been a letter.” And quickly﻿—“But I can’t account at all for the statue being in bits. I know you’ll say it doesn’t matter what happens to my work, but Ross liked it. You said you liked it yourself﻿—”
 
 ===Chinese===
-「我影影绰绰记得，早上出了件挺凄惨的事。兴许是一封信。」随即又急急地——「可雕像碎成这样，我怎么也解释不通。我知道你会说我的作品落个什么下场无所谓，可罗斯喜欢它。你自己也说过喜欢——」
+“我影影绰绰记得，早上出了件挺凄惨的事。兴许是一封信。”随即又急急地——“可雕像碎成这样，我怎么也解释不通。我知道你会说我的作品落个什么下场无所谓，可罗斯喜欢它。你自己也说过喜欢——”
 
 ===Original===
 “Looksey,” said Picus, tenderly﻿—“you’ve got to know, you know. You went off the deep-end again.”
 
 ===Chinese===
-「听我说，」皮库斯温声道——「你得知道，你是知道的。你又发作了一回。」
+“听我说，”皮库斯温声道——“你得知道，你是知道的。你又发作了一回。”
 
 ===Original===
 “You mean I smashed it myself?”
 
 ===Chinese===
-「你是说，是我自个儿砸了它？」
+“你是说，是我自个儿砸了它？”
 
 ===Original===
 “No. I did a bit. I mean I broke it. I felt I had to.”
 
 ===Chinese===
-「不。我砸了一小半。我是说，是我砸的。我觉得非砸不可。」
+“不。我砸了一小半。我是说，是我砸的。我觉得非砸不可。”
 
 ===Original===
 Clarence listened gravely, his eyes still altering their angle.
@@ -7424,121 +7402,121 @@ Clarence listened gravely, his eyes still altering their angle.
 “Well, if you thought it bad, that’s that. But you’ve taken so much of my life, do you think you should do in my work, also?”
 
 ===Chinese===
-「好吧，你既然觉得它坏，那就这样吧。可你已经拿走了我那么多生命，你觉得，还该连我的作品也结果掉吗？」
+“好吧，你既然觉得它坏，那就这样吧。可你已经拿走了我那么多生命，你觉得，还该连我的作品也结果掉吗？”
 
 ===Original===
 “It wasn’t for that. You’ve forgotten about yesterday. You said something miserable happened, and it did.” (Now are his eyes shifting memory or madness?) “Remember when you thought you were a nun? This time you must have thought you were Apollo, or a Roman official with an early Christian. There was some story in town, and Lydia sent you a letter. And Scylla came down here on purpose to clear it up and fetch you along. She found you shooting at me, and you tied her up and shot her. Carston came over and probably saved her life. I followed, and by then you’d got through your fit and were asleep. She isn’t badly hurt. That’s what happened. Why I brought you down here. And you can kick me for my fantasies and tempers. Half the blame’s on me.” Is this going to release me? Have I been looking for that? *This sweetie goes?*
 
 ===Chinese===
-「不是为了那个。你把昨天忘了。你说出了件凄惨的事，也真出了。」（此刻他眼里转的是记忆还是疯癫？）「记得你当自己是修女的那回吗？这一回，你准是把自己当成阿波罗了，或者一个看守早期基督徒的罗马官员。城里传了桩闲话，莉迪亚给你来了封信。斯库拉特意下来把话说清，接你回去。她撞见你在朝我放箭，你就把她捆起来，射她。卡斯顿赶了过来，多半救了她一条命。我随后到，那时你已发作完毕，睡熟了。她伤得不重。事情就是这样。这也是我把你带下这儿来的缘故。你尽管冲我的幻想和脾气踢我一脚。一半的错在我。」这样能放得过我吗？我一直找的，就是这个吗？*这小亲亲这就去了？*
+“不是为了那个。你把昨天忘了。你说出了件凄惨的事，也真出了。”（此刻他眼里转的是记忆还是疯癫？）“记得你当自己是修女的那回吗？这一回，你准是把自己当成阿波罗了，或者一个看守早期基督徒的罗马官员。城里传了桩闲话，莉迪亚给你来了封信。斯库拉特意下来把话说清，接你回去。她撞见你在朝我放箭，你就把她捆起来，射她。卡斯顿赶了过来，多半救了她一条命。我随后到，那时你已发作完毕，睡熟了。她伤得不重。事情就是这样。这也是我把你带下这儿来的缘故。你尽管冲我的幻想和脾气踢我一脚。一半的错在我。”这样能放得过我吗？我一直找的，就是这个吗？*这小亲亲这就去了？*
 
 ===Original===
 “It’s another of your stories,” Clarence said.
 
 ===Chinese===
-「这又是你编的一套故事。」克拉伦斯说。
+“这又是你编的一套故事。”克拉伦斯说。
 
 ===Original===
 “Go up and see.”
 
 ===Chinese===
-「上去看看。」
+“上去看看。”
 
 ===Original===
 “Excuse to put me in an asylum. I get you.”
 
 ===Chinese===
-「找由头把我送进疯人院。我明白你。」
+“找由头把我送进疯人院。我明白你。”
 
 ===Original===
 “Balls, man. The old man at Tambourne, the vicar, I mean c’d explain. Tell us what we could do.”
 
 ===Chinese===
-「胡扯，伙计。坦伯恩那位老人家，我是说牧师，他能说明白。会告诉咱们该怎么办。」
+“胡扯，伙计。坦伯恩那位老人家，我是说牧师，他能说明白。会告诉咱们该怎么办。”
 
 ===Original===
 “His orders aren’t even valid.”
 
 ===Chinese===
-「他下的训谕根本就不作数。」
+“他的圣秩根本就不作数。”
 
 ===Original===
 “Don’t know what you mean. Go and see. You tied her with the lariat. You shot a gull to wing your arrows. There’s one struck her shoulder and her side. After Carston had cut her down, I smashed myself up with the axe. Sort of apology.”
 
 ===Chinese===
-「不知道你什么意思。去看看。你用套索捆的她。你射下一只海鸥给箭装翎。有一支中了她的肩和肋。卡斯顿把她解下来之后，我拿斧头把我自己的像砸了。算是赔个不是。」
+“不知道你什么意思。去看看。你用套索捆的她。你射下一只海鸥给箭装翎。有一支中了她的肩和肋。卡斯顿把她解下来之后，我拿斧头把我自己的像砸了。算是赔个不是。”
 
 ===Original===
 “Did I really shoot a gull?”
 
 ===Chinese===
-「我真射了一只海鸥？」
+“我真射了一只海鸥？”
 
 ===Original===
 “You shot her till she fainted.”
 
 ===Chinese===
-「你射她，一直把她射得晕死过去。」
+“你射她，一直把她射得晕死过去。”
 
 ===Original===
 “Did I drag your statue out and shoot you?”
 
 ===Chinese===
-「我把你的雕像拖出去，还射了你？」
+“我把你的雕像拖出去，还射了你？”
 
 ===Original===
 “Picked me out carefully.”
 
 ===Chinese===
-「还细细地挑中了我。」
+“还细细地挑中了我。”
 
 ===Original===
 “It was the best thing I’ve done, but I haven’t hurt you, boy?”
 
 ===Chinese===
-「那是我干过的最漂亮的一件事，可我没伤着你吧，老弟？」
+“那是我干过的最漂亮的一件事，可我没伤着你吧，老弟？”
 
 ===Original===
 “You threw Scylla. She cut her head on a stone. Carston took an arrow out below her left breast. She was pinned to me by her shoulder﻿—”
 
 ===Chinese===
-「你把斯库拉掼了出去。她的头磕在石头上，破了。卡斯顿从她左乳底下取出一支箭。她让肩上那支钉在了我身上——」
+“你把斯库拉掼了出去。她的头磕在石头上，破了。卡斯顿从她左乳底下取出一支箭。她让肩上那支钉在了我身上——”
 
 ===Original===
 “Getting kick out of it, aren’t you?”
 
 ===Chinese===
-「你从这上头找着乐子了，是不是？」
+“你从这上头找着乐子了，是不是？”
 
 ===Original===
 “Go and see.”
 
 ===Chinese===
-「去看看。」
+“去看看。”
 
 ===Original===
 “And face that dumb fool Carston.”
 
 ===Chinese===
-「还得去对着那个闷葫芦卡斯顿。」
+“还得去对着那个闷葫芦卡斯顿。”
 
 ===Original===
 “Look at Scylla.”
 
 ===Chinese===
-「去看看斯库拉。」
+“去看看斯库拉。”
 
 ===Original===
 “Where’s the cup?”
 
 ===Chinese===
-「杯子在哪儿？」
+“杯子在哪儿？”
 
 ===Original===
 “You put it in the well.”
 
 ===Chinese===
-「你把它放进井里了。」
+“你把它放进井里了。”
 
 ===Original===
 Silence, while Picus watched the bright, brown close-set eyes turn this way and that. Never into his eyes. Never out to sea. Over his shoulder, at the fish-bones, into his cup.
@@ -7550,13 +7528,13 @@ Silence, while Picus watched the bright, brown close-set eyes turn this way and 
 “It’s a clever way of breaking things up. You say that you came later?”
 
 ===Chinese===
-「这拆散一局的好手段。你说你是后来才到的？」
+“这拆散一局的好手段。你说你是后来才到的？”
 
 ===Original===
 “An hour. You were lying in the studio. You were saying something about worms and time and cups. I think you know, that you actually *did* a dream.”
 
 ===Chinese===
-「晚了一个钟头。你正躺在画室里。嘴里念叨着什么虫子啦、时间啦、杯子啦。我想你是知道的——你是真的*做*成了一场梦。」
+“晚了一个钟头。你正躺在画室里。嘴里念叨着什么虫子啦、时间啦、杯子啦。我想你是知道的——你是真的*做*成了一场梦。”
 
 ===Original===
 His simplicity amazed Clarence: made him thoughtful.
@@ -7568,13 +7546,13 @@ His simplicity amazed Clarence: made him thoughtful.
 “I am sure that you’re letting Carston take you in. You’re simple sometimes, bless you. You weren’t there. He found me a bit off my head and I went in and fell asleep. As a matter of fact, I don’t remember yesterday.
 
 ===Chinese===
-「我敢担保，是你让卡斯顿给蒙了。你有时候真是单纯，老天保佑。你当时不在场。他发现我有点神志失常，我就进了屋，睡着了。说实在的，昨天我一点不记得。
+“我敢担保，是你让卡斯顿给蒙了。你有时候真是单纯，老天保佑。你当时不在场。他发现我有点神志失常，我就进了屋，睡着了。说实在的，昨天我一点不记得。
 
 ===Original===
 “I’m going up. You might stay and see if that net we broke is mended and follow. I even think you believe this, but it is more likely to be some revenge of Carston’s﻿—”
 
 ===Chinese===
-「我这就上去。你不妨留下，看看咱们弄破的那张网补好了没有，再跟上来。我甚至觉得连你自己都信了；可这多半是卡斯顿的什么报复——」
+“我这就上去。你不妨留下，看看咱们弄破的那张网补好了没有，再跟上来。我甚至觉得连你自己都信了；可这多半是卡斯顿的什么报复——”
 
 ===Original===
 It was suggested to him, fretfully and quite unjustly, that Carston could neither improvise a bow and arrows, throw a leaded cord, or hit a sitting haystack. And it was painful on their present undertaking to see Clarence stride off to clear up the affair. Picus fidgeted about the beach and threw unsuccessful ducks and drakes. One suddenly skimmed out. So much for that.
@@ -7587,8 +7565,6 @@ It was suggested to him, fretfully and quite unjustly, that Carston could neithe
 
 ===Chinese===
 > 而无论风往哪边吹，这小亲亲都往那边去，在南方。
-
----
 
 ===Original===
 Clarence followed him full of anger, full of breakfast up the hill. Then, as he climbed and felt the strengthening sun, of a kind of catchy fear. The nut was shrinking. How was he to persuade Carston that they had not been entertained by a sadist? The business faintly excited him. With each step he felt the sun’s menace. He wanted to be alone under the cool thatch and whittle at a mazer he was making to hold punch at parties. A present for Scylla.
@@ -7606,13 +7582,13 @@ The night before Carston had thrown out the half-plucked gull over the cliff. It
 “I suppose I thought she was the bird.” The whole memory came back. The nut in his head dissolved like a drop of wax. His skull filled with pure memory.
 
 ===Chinese===
-「我大概是把她当成那只鸟了。」全部的记忆涌了回来。他脑子里的那枚坚果像一滴蜡似的消融了。颅骨里灌满了纯粹的回忆。
+“我大概是把她当成那只鸟了。”全部的记忆涌了回来。他脑子里的那枚坚果像一滴蜡似的消融了。颅骨里灌满了纯粹的回忆。
 
 ===Original===
 The figure he had cut with his excuses. How save his reputation for sanity? With Picus. With all of them?
 
 ===Chinese===
-他已用自己的遁辞雕成了眼前这副人形。他还怎么保得住神志清明的名声？在皮库斯跟前。在他们所有人跟前？
+他靠那些遁辞摆出的那副狼狈模样。他还怎么保得住神志清明的名声？在皮库斯跟前。在他们所有人跟前？
 
 ===Original===
 What does one do when one has done a thing like that?
@@ -7630,19 +7606,19 @@ How act a repentance unfelt as yet, only betrayal by time, chance, magic, interf
 The gull, held on a twig by a pinion-feather, loosened, balanced a second, and vanished over the cliff.
 
 ===Chinese===
-那只海鸥让一根拨风羽挂在细枝上，松了脱，悬空稳了一瞬，消失在悬崖外头。
+那只海鸥让一根拨风羽挂在细枝上，松脱了，悬空稳了一瞬，消失在悬崖外头。
 
 ===Original===
 “I must follow,” he said, “now.”
 
 ===Chinese===
-「我必须跟着去，」他说，「现在就去。」
+“我必须跟着去，”他说，“现在就去。”
 
 ===Original===
 The sun had thrown his shadow to the threshold. Carston saw it and said nothing, afraid, helping Scylla to splash in water smoky with most of her host’s scents, combing the blood out of her hair. Sweet to have her safe and look after her. Then he heard her say, “There’s Clarence.” She had seen him at the cliffs edge. Carston held that he waited to be seen, but in truth he had forgotten Carston and Scylla. Carefully looking not down but out to sea. Taking a last pull at memories there.
 
 ===Chinese===
-太阳已把他的影子掷到门槛上。卡斯顿看见了，一言不发，心里害怕，正扶着斯库拉在水里扑腾——那水里雾蒙蒙溶着她男主人多半瓶的香水——替她把发里的血一梳一梳清出来。她平安了，由他照看，这滋味是甜的。随后他听见她说：「克拉伦斯来了。」她已在崖边望见了他。卡斯顿认定他是存心等人瞧见，其实他早把卡斯顿和斯库拉忘在了脑后。他小心地不看脚下，只望着海。在那儿对种种记忆做最后一番啜饮。
+太阳已把他的影子掷到门槛上。卡斯顿看见了，一言不发，心里害怕，正扶着斯库拉在水里扑腾——那水里雾蒙蒙溶着她男主人多半瓶的香水——替她把发里的血一梳一梳清出来。她平安了，由他照看，这滋味是甜的。随后他听见她说：“克拉伦斯来了。”她已在崖边望见了他。卡斯顿认定他是存心等人瞧见，其实他早把卡斯顿和斯库拉忘在了脑后。他小心地不看脚下，只望着海。在那儿对种种记忆做最后一番啜饮。
 
 ===Original===
 Of Picus. Of the band he had grown up with. Of war, whose issues he had found too simple. Of their spiritual adventure he had not been equal to. Of the fool he had made of himself. The revenge his death would be. Not stay to be called Judas. *And bring our souls to His high city.*
@@ -7660,7 +7636,7 @@ He took a step to the edge. Scylla jumped off the divan, and with her hand at he
 “Clarence, come in.”
 
 ===Chinese===
-「克拉伦斯，进来。」
+“克拉伦斯，进来。”
 
 ===Original===
 She had hold of him as he had held her.
@@ -7672,25 +7648,25 @@ She had hold of him as he had held her.
 “What’r’you doing out in your chemise?”
 
 ===Chinese===
-「你穿着贴身衬衣出来做什么？」
+“你穿着贴身衬衣出来做什么？”
 
 ===Original===
 “You know. Come in.”
 
 ===Chinese===
-「你知道的。进来。」
+“你知道的。进来。”
 
 ===Original===
 “Get me,” she said to Carston, “a wooden bowl in the studio, and a green baize roll of tools.” She lay down again. Clarence paced about once or twice, and sat down beside her.
 
 ===Chinese===
-「给我拿来，」她对卡斯顿说，「画室里那只木碗，还有那卷绿呢裹着的工具。」她又躺下了。克拉伦斯踱了一两个来回，在她身边坐下。
+“给我拿来，”她对卡斯顿说，“画室里那只木碗，还有那卷绿呢裹着的工具。”她又躺下了。克拉伦斯踱了一两个来回，在她身边坐下。
 
 ===Original===
 “There’s going to be an awful party over at the house. Felix is bringing home a Russian.”
 
 ===Chinese===
-「宅子里就要办一场了不得的宴会了。菲利克斯（Felix）要带一个俄国人回家来。」
+“宅子里就要办一场了不得的宴会了。菲利克斯（Felix）要带一个俄国人回家来。”
 
 ===Original===
 He said:
@@ -7702,25 +7678,25 @@ He said:
 “I’m not mad. No need to go on like that. I remember. The bird made me.”
 
 ===Chinese===
-「我没有疯。用不着这样没完没了。我记得的。是那只鸟支使我干的。」
+“我没有疯。用不着这样没完没了。我记得的。是那只鸟支使我干的。”
 
 ===Original===
 “Did you think I was it?”
 
 ===Chinese===
-「你当时以为我就是它？」
+“你当时以为我就是它？”
 
 ===Original===
 “No. There was a letter, and the sun and you know my head.”
 
 ===Chinese===
-「不是。有那么一封信，有太阳，再说你也知道我这脑袋。」
+“不是。有那么一封信，有太阳，再说你也知道我这脑袋。”
 
 ===Original===
 “Look,” she said, and pulled off the handkerchief that tied her shoulder﻿—“and my head is cut and my side. It was partly my fault that Lydia wrote to you. Go on carving while we talk.”
 
 ===Chinese===
-「看，」她说着，扯下扎在肩上的那方手帕——「我的头破了，肋也破了。莉迪亚给你写信，一半怪我。咱们说话，你只管刻你的。」
+“看，”她说着，扯下扎在肩上的那方手帕——“我的头破了，肋也破了。莉迪亚给你写信，一半怪我。咱们说话，你只管刻你的。”
 
 ===Original===
 He did as she told him. Carston watched them. Like an idyll: a young lover making a present for his sweetheart, sitting on her bed. A harrow of wild geese with their necks out at flight. A border of fish.
@@ -7732,7 +7708,7 @@ He did as she told him. Carston watched them. Like an idyll: a young lover makin
 “It ought to be set. Can you work in silver, Clarence? We might melt down that atrocious salver﻿—”
 
 ===Chinese===
-「该给它镶一道口。你做得了银活吗，克拉伦斯？咱们可以把那只难看透顶的大银盘熔了——」
+“该给它镶一道口。你做得了银活吗，克拉伦斯？咱们可以把那只难看透顶的大银盘熔了——”
 
 ===Original===
 Insufferable to be hushed like this. He preferred Carston glaring at him, wondering if he should get the gun. Picus came in.
@@ -7744,73 +7720,73 @@ Insufferable to be hushed like this. He preferred Carston glaring at him, wonder
 “D’you know now?”
 
 ===Chinese===
-「现在你知道了？」
+“现在你知道了？”
 
 ===Original===
 “Yes. And I’m not fool enough to imagine that there’s any apology or excuse. Or forgiveness that isn’t from duty or impulse. You can have Scylla.”
 
 ===Chinese===
-「知道了。我也还没傻到指望什么道歉或者开脱。也没傻到指望那不出于责任或冲动的宽恕。斯库拉归你。」
+“知道了。我也还没傻到指望什么道歉或者开脱。也没傻到指望那不出于责任或冲动的宽恕。斯库拉归你。”
 
 ===Original===
 “I knew you’d take it wrong,” said Picus. “We’re not talking about beds and we know who we’ll sleep with. What you ought to know is﻿—”
 
 ===Chinese===
-「我就知道你会把话听拧，」皮库斯说。「我们谈的不是床笫之事，各人跟谁睡，大家心里都有数。你该知道的是——」
+“我就知道你会把话听拧，”皮库斯说。“我们谈的不是床笫之事，各人跟谁睡，大家心里都有数。你该知道的是——”
 
 ===Original===
 “Look here,” said Carston. “You’ve had a touch of the sun. We’ll grant that. Scylla has a fool female friend in London, fool enough to be in love with you. Wrote you a spiteful letter you lap up. Scylla comes down to explain it and comfort your feelings, and you try to kill her by torture. I know you were mad. If you don’t pull yourself together and try and face it, everyone will know you were mad; for you’ll do it again outside your home circle. The world won’t make delicate excuses for you, you spoilt, hysterical, self-pitying, self-centred, uninventive, incompetent son of a bitch.”
 
 ===Chinese===
-「你听着，」卡斯顿说。「你是中了暑。这一点我们认。斯库拉在伦敦有个犯傻的闺中朋友，傻到爱上了你。给你写了封恶毒的信，你还受用得了不得。斯库拉下来解释这事，安慰你的情绪，你倒好，用酷刑想弄死她。我知道你当时疯了。你要不振作起来，试着去面对它，人人都会知道你疯了；因为出了自家这个小圈子，你还会再来一回。这世界不会细声细气替你找台阶的，你这个惯坏的、歇斯底里的、自怜自艾的、自我中心的、没点子、没本事的狗娘养的。」
+“你听着，”卡斯顿说。“你是中了暑。这一点我们认。斯库拉在伦敦有个犯傻的闺中朋友，傻到爱上了你。给你写了封恶毒的信，你还受用得了不得。斯库拉下来解释这事，安慰你的情绪，你倒好，用酷刑想弄死她。我知道你当时疯了。你要不振作起来，试着去面对它，人人都会知道你疯了；因为出了自家这个小圈子，你还会再来一回。这世界不会细声细气替你找台阶的，你这个惯坏的、歇斯底里的、自怜自艾的、自我中心的、没点子、没本事的狗娘养的。”
 
 ===Original===
 “Not uninventive,” said Scylla, “but you’d better try something else.”
 
 ===Chinese===
-「不是没点子，」斯库拉说，「不过你最好换个法子试试。」
+“不是没点子，”斯库拉说，“不过你最好换个法子试试。”
 
 ===Original===
 “I’m taking you over to Tambourne right away. We’ll start now, and you can wait at the inn while I get a car. The old parson there is the company you need. You can come back to Gault, if they want you, when you’ve got your senses back.”
 
 ===Chinese===
-「我这就送你去坦伯恩。现在就动身，我去张罗车的时候，你在客栈里等着。那边那位老牧师，正是你需要做伴的人。等你神志恢复了，他们若还肯要你，你再回高尔特来。」
+“我这就送你去坦伯恩。现在就动身，我去张罗车的时候，你在客栈里等着。那边那位老牧师，正是你需要做伴的人。等你神志恢复了，他们若还肯要你，你再回高尔特来。”
 
 ===Original===
 Picus nodded. “We are all for you, Carston.”
 
 ===Chinese===
-皮库斯点了点头。「我们都向着你，卡斯顿。」
+皮库斯点了点头。“我们都向着你，卡斯顿。”
 
 ===Original===
 “All of us,” said Scylla.
 
 ===Chinese===
-「我们都是。」斯库拉说。
+“我们都是。”斯库拉说。
 
 ===Original===
 “Don’t say,” he answered, “that if I stay here much longer, I shall be one of you. Because I never shall, and I don’t want to be.”
 
 ===Chinese===
-「可别说，」他答道，「我再在这儿待久些，就会变成你们一路的人。因为我永远不会，我也不想。」
+“可别说，”他答道，“我再在这儿待久些，就会变成你们一路的人。因为我永远不会，我也不想。”
 
 ===Original===
 “Our house is your house,” said Scylla.
 
 ===Chinese===
-「我们的家就是你的家。」斯库拉说。
+“我们的家就是你的家。”斯库拉说。
 
 ===Original===
 “Besides,” said Picus, “did you ever enjoy a summer more?”
 
 ===Chinese===
-「再说，」皮库斯道，「你还更痛快地享受过哪个夏天吗？」
+“再说，”皮库斯道，“你还更痛快地享受过哪个夏天吗？”
 
 ===Original===
 “Hasn’t it been better than a movie? Leave Clarence at Tambourne and come over and look at Felix’s find.”
 
 ===Chinese===
-「这不比电影还好看？把克拉伦斯撂在坦伯恩，过来瞧瞧菲利克斯寻来的宝贝。」
+“这不比电影还好看？把克拉伦斯撂在坦伯恩，过来瞧瞧菲利克斯寻来的宝贝。”
 
 ===Original===
 In his heart he knew he would not. Though there was continuity in this adventure, a circle like the design on Clarence’s mazer, a ring near to a magic ring, he knew that nothing would induce him to go back to that poverty and pride, cant and candour, raw flesh and velvet; into that dateless, shiftless, shifting, stable and unstable Heartbreak House. Not for a bit. Off to Paris on his own folk-adventure. In his last moments with them, looking at Clarence’s bowl, he saw the changes in things.
@@ -7846,7 +7822,7 @@ He said:
 “Perhaps you’ll send my clothes. We must go before midday. I shouldn’t like Carston to have a repetition before he gets me to Tambourne.”
 
 ===Chinese===
-「或许你们会把我的衣裳捎来。我们必须在正午前动身。我可不想让卡斯顿在把我送到坦伯恩之前，再经一遍重演。」
+“或许你们会把我的衣裳捎来。我们必须在正午前动身。我可不想让卡斯顿在把我送到坦伯恩之前，再经一遍重演。”
 
 ===Original===
 *And bring our souls to His high city.*
@@ -7860,8 +7836,6 @@ He took Scylla’s hand, remained a moment in her embrace. Carston followed him 
 ===Chinese===
 他握了斯库拉的手，在她怀里停了片刻。卡斯顿跟着他下了山。
 
----
-
 ===Original===
 That afternoon cloud flecks flew over and the wind freshened. Ross and Nanna left the house scented with boiling sugar and took a walk down to the sea. He listened to a comparative history of her jam-making and a sketch of her intentions about the vegetable marrows with the interest he gave to each man on his subject alike. From the cliff above the fisherman’s hut they saw a ketch running before the south wind, straight for the bay.
 
@@ -7872,25 +7846,25 @@ That afternoon cloud flecks flew over and the wind freshened. Ross and Nanna lef
 “A French boat,” he said, “they’re running her in too close to the reef.” The old nurse shaded her eyes.
 
 ===Chinese===
-「一条法国船，」他说，「他们抢进得太贴礁石了。」老保姆抬手遮住眼睛。
+“一条法国船，”他说，“他们抢进得太贴礁石了。”老保姆抬手遮住眼睛。
 
 ===Original===
 “It’s Mr. Felix steering. In a hurry he is as usual. It’s a nice way to bring his friend home.” Silence. A Russian brought over in a fishing-smack: in a hurry. The ketch made the channel (where the bluff hid it from the coastguards’ telescopes and the sooner the better), and Ross saw Felix and a sailor drop into a dinghy and pull fast for shore. In the stern sat another. They went down to the water’s edge to meet them. A few strokes out, Felix sprang thigh deep in the weed and dragged up the boat till her keel scraped the rocks. He embraced Ross, turned and gave the boy a hand to spring to shore.
 
 ===Chinese===
-「是菲利克斯先生在掌舵。还是那样急慌慌的。这可真是个把朋友接回家的好法子。」一阵沉默。用一条捕鱼帆船捎带过来的一个俄国人：急急忙忙。双桅船进了水道（海岬在那儿正好挡住缉私队的望远镜，越快越好），罗斯看见菲利克斯和一个水手跳进小艇，飞快朝岸上划来。艇尾还坐着一个人。他们走到水边去迎接。离岸还有几桨远，菲利克斯跳进齐腿深的海草里，把小艇拽上来，直拽到龙骨刮上礁石。他拥抱了罗斯，又转身伸手，扶那年轻人跃上岸来。
+“是菲利克斯先生在掌舵。还是那样急慌慌的。这可真是个把朋友接回家的好法子。”一阵沉默。用一条捕鱼帆船捎带过来的一个俄国人：急急忙忙。双桅船进了水道（海岬在那儿正好挡住缉私队的望远镜，越快越好），罗斯看见菲利克斯和一个水手跳进小艇，飞快朝岸上划来。艇尾还坐着一个人。他们走到水边去迎接。离岸还有几桨远，菲利克斯跳进齐腿深的海草里，把小艇拽上来，直拽到龙骨刮上礁石。他拥抱了罗斯，又转身伸手，扶那年轻人跃上岸来。
 
 ===Original===
 “Ross, this is Boris.”
 
 ===Chinese===
-「罗斯，这位是鲍里斯（Boris）。」
+“罗斯，这位是鲍里斯（Boris）。”
 
 ===Original===
 “But what made you come this way?”
 
 ===Chinese===
-「可你们怎么走了这一条道？」
+“可你们怎么走了这一条道？”
 
 ===Original===
 He thought that he was looking at something at the same time old and young. A youth he understood. An age he did not. Also that it was worn and tired and sick. And that Felix’s eyes were like dark-blue coals, his step certain, his voice without petulance.
@@ -7902,13 +7876,13 @@ He thought that he was looking at something at the same time old and young. A yo
 “I had no papers,” said Boris.
 
 ===Chinese===
-「我没有证件。」鲍里斯说。
+“我没有证件。”鲍里斯说。
 
 ===Original===
 “We got into a row,” said Felix, “the police raided a café, and we did a bolt. We ran straight into two men up a back street and sent them spinning. One was hurt. Then I saw that it was no good, especially for Boris, and got a car to the coast. Paid up those chaps to bring us and cut back. There’s a third man below to replace Boris in case we were seen from the shore.”
 
 ===Chinese===
-「我们惹出了一场乱子，」菲利克斯说，「警察突袭了一家咖啡馆，我们撒腿就跑。在后街迎面撞上两个人，把他们打得团团转。有一个挂了彩。随后我看出这样不行，尤其对鲍里斯，就雇了辆汽车到海边。付钱给那几位送我们过来，再折回去。舱里还藏着第三个人，万一从岸上叫人望见，好顶替鲍里斯。」
+“我们惹出了一场乱子，”菲利克斯说，“警察突袭了一家咖啡馆，我们撒腿就跑。在后街迎面撞上两个人，把他们打得团团转。有一个挂了彩。随后我看出这样不行，尤其对鲍里斯，就雇了辆汽车到海边。付钱给那几位送我们过来，再折回去。舱里还藏着第三个人，万一从岸上叫人望见，好顶替鲍里斯。”
 
 ===Original===
 Not bad for Felix. Ross looked again at what he had brought, standing on the tidemark, his back to the water, the ooze soaking his poor shoes. The sailors landed two suitcases.
@@ -7920,31 +7894,31 @@ Not bad for Felix. Ross looked again at what he had brought, standing on the tid
 “See here,” he said, “and excuse us. D’you mean you have no papers and no papers you can show﻿—?”
 
 ===Chinese===
-「是这样，」他说，「恕我们直言。你是说，你没有证件，也拿不出任何可以出示的证件——？」
+“是这样，”他说，“恕我们直言。你是说，你没有证件，也拿不出任何可以出示的证件——？”
 
 ===Original===
 “He’s a White,” cried Felix, “and he lost them.”
 
 ===Chinese===
-「他是白俄，」菲利克斯嚷道，「证件丢了。」
+“他是白俄，”菲利克斯嚷道，“证件丢了。”
 
 ===Original===
 Boris said: “That is exactly so.”
 
 ===Chinese===
-鲍里斯说：「正是如此。」
+鲍里斯说：“正是如此。”
 
 ===Original===
 “And you’re not running dope, or away from any crime worth mentioning?”
 
 ===Chinese===
-「你也不贩毒，也没有犯下什么值得一提的罪在逃？」
+“你也不贩毒，也没有犯下什么值得一提的罪在逃？”
 
 ===Original===
 “On my honour, no﻿—I need a holiday and your cousin was good enough﻿—”
 
 ===Chinese===
-「以我的名誉担保，没有——我需要休养一阵，承蒙令表弟好意——」
+“以我的名誉担保，没有——我需要休养一阵，承蒙令表弟好意——”
 
 ===Original===
 Ross saw that, so far as it went, this was true. The vistas opening were more oblique. He had only to look at that head in its sea-wide aureole, the high forehead and temple-thinned black hair, the slanted cheekbones, and observant green eyes. From the remote east. Out of the sea. Lovely, ugly, helpless, highborn thing. Whipcord and ice and worn out. Wangle him papers in London.
@@ -7956,7 +7930,7 @@ Ross saw that, so far as it went, this was true. The vistas opening were more ob
 “Boris, our stranger,” he said. “Our nurse.”
 
 ===Chinese===
-「鲍里斯，我们的远客。」他说。「我们的保姆。」
+“鲍里斯，我们的远客。”他说。“我们的保姆。”
 
 ===Original===
 Boris kissed her hand. They climbed the little cliff path. At the top he began to look around him.
@@ -7968,4 +7942,4 @@ Boris kissed her hand. They climbed the little cliff path. At the top he began t
 Out at sea, it had been land, earth under his feet after a night and day’s pitching. Land: an interesting new place. Another people who might have no use for him. Why should they? No longer in doubt, soon there would be food and a bath and fresh linen and bed, he took a look at England. He saw a line of treeless hills, a puzzle of fields; under his feet a pattern of sweet herbs. An arrow of wood they entered, into a tunnel of light where birds broke cover, green even under the feet. A house where the windows were doors and stood open, in front of which a yucca, taller than a man, had opened its single flower-spike. Over the house, a hill turned wall. Into a room where air and bees whispered, honey smelt and the sea. And something he remembered: the smell of fruit bubbling in copper pans, in a kitchen﻿—a child with his nurse﻿—in a country-house, in Russia, in a pine forest.
 
 ===Chinese===
-在海上时，它一直是陆地；颠簸了一夜一天之后，此刻泥土就在他脚下。陆地：一个有趣的新地方。又一个也许用不着他的民族。凭什么用得着他呢？疑虑既去，很快就有饭吃、有澡洗、有干净衬衣和床铺了，他便放眼看了看英格兰。他看见一线不长树的丘山，一片谜阵似的田畴；脚底下是一幅香草的图纹。他们走进一支木头箭，走进一条光的隧道，鸟儿从掩蔽处惊起，连脚底下都是绿的。一座窗即是门、门洞大开的房子，房前一株高过人的丝兰，绽开了它独一枝花穗。房子上方，一座山化成了墙。走进一个房间，那里空气与蜜蜂低语，闻得见蜂蜜和海。还有一样他记得的东西：果子在铜锅里咕嘟冒泡的气味，在一间厨房里——一个孩子和他的保姆——在一座乡间宅邸里，在俄国，在一片松林里。
+在海上时，它一直是陆地；颠簸了一夜一天之后，此刻泥土就在他脚下。陆地：一个有趣的新地方。又一个也许用不着他的民族。凭什么用得着他呢？疑虑既去，很快就有饭吃、有澡洗、有干净衬衣和床铺了，他便放眼看了看英格兰。他看见一线不长树的丘山，一片谜阵似的田畴；脚底下是一幅香草的图纹。他们走进一片箭形的树林，走进一条光的隧道，鸟儿从掩蔽处惊起，连脚底下都是绿的。一座窗即是门、门洞大开的房子，房前一株高过人的丝兰，绽开了它独一枝花穗。房子上方，一座山化成了墙。走进一个房间，那里空气与蜜蜂低语，闻得见蜂蜜和海。还有一样他记得的东西：果子在铜锅里咕嘟冒泡的气味，在一间厨房里——一个孩子和他的保姆——在一座乡间宅邸里，在俄国，在一片松林里。

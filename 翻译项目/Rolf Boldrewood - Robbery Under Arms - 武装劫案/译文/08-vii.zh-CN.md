@@ -1,4 +1,4 @@
-## VII / 七
+## VII / 第七章
 ===Original===
 
 It was pretty late that night when we got home, and poor mother and Aileen were that glad to see us that they didn’t ask too many questions. Mother would sit and look at the pair of us for ever so long without speaking, and then the tears would come into her eyes and she’d turn away her head.
@@ -86,7 +86,7 @@ Aileen pulled him out, and carried him in to mother, telling her that he was the
 
 ===Chinese===
 
-我常看见艾琳同乔治说话，傍晚活计一完，两个人便一块儿走走——他一条胳膊搂着她的腰，她用那副安安静静喜滋滋的脸望着他，那神气又骄傲又疼他，仿佛他还是当年那个小不点，她牵着他的手，把他抱上老马驹，挤奶时领他到牛犊栏里去。我记得他同一头小公牛犊打过一架，那牛犊约莫一个礼拜大，跟一头野母牛混进来，艾琳把他的勇气夸上了天，仿佛他斗的是一头荒丛里的野公牛（mallee scrubber）。牛犊哞哞叫着朝吉姆顶撞——只要血统里有野性，最小的牛犊也会这样——差点把他撞倒；他那时才刚学步。可吉姆抄起一条挤奶凳的活凳腿，两个就你死我活地干上了。我笑得站都站不住，直到牛犊认输走开。
+我常看见艾琳同吉姆说话，傍晚活计一完，两个人便一块儿走走——他一条胳膊搂着她的腰，她用那副安安静静喜滋滋的脸望着他，那神气又骄傲又疼他，仿佛他还是当年那个小不点，她牵着他的手，把他抱上老马驹，挤奶时领他到牛犊栏里去。我记得他同一头小公牛犊打过一架，那牛犊约莫一个礼拜大，跟一头野母牛混进来，艾琳把他的勇气夸上了天，仿佛他斗的是一头荒丛里的野公牛（mallee scrubber）。牛犊哞哞叫着朝吉姆顶撞——只要血统里有野性，最小的牛犊也会这样——差点把他撞倒；他那时才刚学步。可吉姆抄起一条挤奶凳的活凳腿，两个就你死我活地干上了。我笑得站都站不住，直到牛犊认输走开。
 艾琳把他拽出来，抱去给母亲，说他是天底下顶勇敢的小家伙；我记得我倒挨了骂，怪我不去帮他。这些小事多会回上心头啊！
 “我开始担心了，”一天晚上乔治说，“今年要是个旱年。”
 “日子还宽裕着呢，”吉姆说，他凡事总往好处想，“月底兴许还有雨。”

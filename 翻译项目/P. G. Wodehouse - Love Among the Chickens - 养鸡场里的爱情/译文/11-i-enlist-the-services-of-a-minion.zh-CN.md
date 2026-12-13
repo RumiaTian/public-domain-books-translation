@@ -128,7 +128,7 @@ I had never heard of the disease before, but it sounded bad.
 
 「咱们该怎么办？」厄克里奇问。
 
-「呃，老爷，俺姨妈家的鸡得鸡喉瘟那阵，她给它们闻鼻烟。
+「呃，老爷，俺姨妈家的鸡得鸡喉瘟那阵，她给它们闻鼻烟。」
 
 ===Original===
 “Give them snuff, she did,” he repeated, with relish, “every morning.”
@@ -386,7 +386,7 @@ And at the end of half-an-hour he had grasped the salient points of the scheme. 
 
 我说得气派。我雄辩，却又简洁。措辞精美绝伦。我把主意凝炼成孩童也听得懂的警策之句。
 
-半个钟头之后，他总算把握了方案的要点。同时他认定，我是想借教授落水行一个实际的玩笑。他让我明白，这正是伦敦来的绅士们意想之中的那路幽默。我怕是他生涯中的某一时期，准在那种一日游游客麇集的海滨住过。他似乎不大瞧得起伦敦人。
+半个钟头之后，他总算把握了方案的要点。同时他认定，我是想借教授落水开一个恶作剧。他让我明白，这正是伦敦来的绅士们意想之中的那路幽默。我怕是他生涯中的某一时期，准在那种一日游游客麇集的海滨住过。他似乎不大瞧得起伦敦人。
 
 ===Original===
 I let it rest at that. I could not give my true reason, and this served as well as any.

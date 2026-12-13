@@ -80,6 +80,7 @@ Mrs. Phillips reread the closing lines of the first sonnet, and then ran over t
 “Is that quite fair? So many writers think it unjust﻿—and even obtuse and offensive﻿—if the thing is put on too personal a basis. It’s all just an imagined situation, manipulated artistically.﻿ ﻿…”
 
 ===Chinese===
+
 「哎哟，」她倒抽一口气；「这般热烈，这般直白！」
 
 「如今的女诗人就兴这一路，」科普以就事论事的口吻回道。「她们一程一程越走越远，到自己都意识不到究竟走出了多远。您别让她们搅扰了您。」
@@ -90,7 +91,7 @@ Mrs. Phillips reread the closing lines of the first sonnet, and then ran over t
 
 「可不是。」她的目光从杂志移向科普。「我倒想知道，那位『唯一的孕育者』会是谁。」
 
-「这么说公平吗？只要把事情放到过于个人的地步，多少作家都要喊冤——甚至觉得您迟钝、觉得您无礼。这一切不过是一个想象出来的情境，靠艺术手法加以调度罢了。……
+「这么说公平吗？只要把事情放到过于个人的地步，多少作家都要喊冤——甚至觉得您迟钝、觉得您无礼。这一切不过是一个想象出来的情境，靠艺术手法加以调度罢了。……」
 
 ===Original===
 Mrs. Phillips looked straight at him. “Bertram Cope, it’s *you*!” She spoke with elation. These sonnets constituted a tribute. Cope, she knew, had never looked three times, all told, at Carolyn Thorpe; yet here was Carolyn saying that she﻿ ﻿…

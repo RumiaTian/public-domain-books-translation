@@ -66,7 +66,7 @@ Big Tall Man and Man Hammer moved up to two dead trees of roughly the same size.
 Then they had wrestling for the young men. Laughing Boy bet a little and lost a couple of dollars. There was a tall man wearing an American shirt and trousers and a hat, who made a great deal of noise about himself. He beat one challenger easily. Laughing Boy recognized the man who danced so outrageously last night.
 
 ===Chinese===
-接着是小伙子们的摔跤。笑娃押了点小注，输了两块钱。有个高个子，穿着美国式的衬衫和长裤，戴着帽子，把自己咋呼得震天响。他轻轻松松撂倒了一个来挑战的。笑娘认出来了，正是昨儿夜里舞跳得那么放浪形骸的家伙。
+接着是小伙子们的摔跤。笑娃押了点小注，输了两块钱。有个高个子，穿着美国式的衬衫和长裤，戴着帽子，把自己咋呼得震天响。他轻轻松松撂倒了一个来挑战的。笑娃认出来了，正是昨儿夜里舞跳得那么放浪形骸的家伙。
 
 ===Original===
 “Who is that?” he asked.

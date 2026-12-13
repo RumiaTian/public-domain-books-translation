@@ -82,7 +82,7 @@ He bent down and looked on the ground, and there in the earth, just in front of 
 “On the contrary,” replied the gnome, “I shall give a very great deal. For as long as I remain in your house, all things will go well with you. You are a poor man now, but you will soon be a rich one. If you sow seeds they will give twice as much crop as other people’s. All your animals will do well, and in a little time, instead of being a poor ploughman, you will be the richest farmer in the countryside.”
 
 ===Chinese===
-“恰恰相反，”地精答道，“我会给你非常多。只要我住在你家，事事都会顺顺当当。你如今是个穷人，可很快就阔了。你撒下种子，收成会比别人家的多上一倍。你的牲口只只兴旺，要不了一会儿，你就不是穷农夫，而是方圆一带最富的富农了。”
+“恰恰相反，”地精答道，“我会给你非常多。只要我住在你家，事事都会顺顺当当。你如今是个穷人，可很快就阔了。你撒下种子，收成会比别人家的多上一倍。你的牲口只只兴旺，要不了多久，你就不是穷农夫，而是方圆一带最富的富农了。”
 
 ===Original===
 “Well,” quoth the ploughman, “I don’t mind trying. I think it would rather amuse me to take you to my cottage; but if you don’t keep your part of the bargain, and I don’t find things are going very well with me, I warn you I’ll pretty soon turn you out.”
@@ -352,7 +352,7 @@ Next morning, when they sat at breakfast, he told his wife all he had heard and 
 “No, not quite that, either,” said the ploughman, “more like the pictures of angels in the old churches, and they say it is the great thing for it to curl up all round the head, and when it does that of itself, they are very proud of it.”
 
 ===Chinese===
-“不，也不尽然，”农夫说，“倒更象老教堂里画像上天使的模样。据说顶要紧的是头发四边自己卷起来；要是能自己卷起来，她们就得意得不得了。”
+“不，也不尽然，”农夫说，“倒更像老教堂里画像上天使的模样。据说顶要紧的是头发四边自己卷起来；要是能自己卷起来，她们就得意得不得了。”
 
 ===Original===
 “Well, then, some of them might be very proud of mine,” said the wife, “for it’s as curly as may be, and if I were to cut it short would be all in tiny curls.”
@@ -364,7 +364,7 @@ Next morning, when they sat at breakfast, he told his wife all he had heard and 
 When her husband had gone to his work, the ploughman’s wife could do nothing but think of the strange new fashion of which her husband had told her. “I wonder how it would suit me,” she thought, and when he came in to dinner she said to him—
 
 ===Chinese===
-丈夫下地干活去了，妻子满脑子想的都是他讲的那桩奇怪的新时样。“不知道我剪了合不合适。”她心想。丈夫回来吃晚饭时，她便对他说——
+丈夫下地干活去了，妻子满脑子想的都是他讲的那桩奇怪的新时样。“不知道我剪了合不合适。”她心想。丈夫回来吃午饭时，她便对他说——
 
 ===Original===
 “Husband, is it really true that all those fine ladies looked very pretty and smart with their hair short?”
@@ -454,7 +454,7 @@ So for a time all went on quietly with the ploughman, and he hoped he should not
 “Not at all,” said the gnome, “neither would it hurt her, for she would scarcely feel my little knife; the only thing is, that when I have done, her skin will be rather black and shrivelled like my own, but as mine has been good enough for me all these years, it will surely be good enough for a common human woman. Anyhow, now you know. I must have your wife’s complexion to wear with her hair, or else I go at once. And as it will be you who have broken the compact, I shall take all your wealth with me.” And repeating in a deep voice, “Remember, this day week at twelve o’clock,” the gnome grew small, and disappeared through the hole.
 
 ===Chinese===
-“根本不会，”地精说，“也伤不着她，我那把小刀，她几乎觉不出疼。只有一桩：等我刮完，她的皮肤会变得又黑又皱，跟我这张一样。可我这张皮这些年自己用着也挺够用，给一个寻常的凡人妇道人家，保管也尽够了。总之，话就这样：我必须拿你妻子的脸皮，配她那头发；不然我立刻就走。而且是你先毁的约，我会把你的全部家财一并带走。”末了，她又用低沉的声音重了一句：“记住，七天后的今天，正午十二点。”说罢便缩小了身子，钻进洞里不见了。
+“根本不会，”地精说，“也伤不着她，我那把小刀，她几乎觉不出疼。只有一桩：等我刮完，她的皮肤会变得又黑又皱，跟我这张一样。可我这张皮这些年自己用着也挺够用，给一个寻常的凡人妇道人家，保管也尽够了。总之，话就这样：我必须拿你妻子的脸皮，配她那头发；不然我立刻就走。而且是你先毁的约，我会把你的全部家财一并带走。”末了，她又用低沉的声音重复了一句：“记住，七天后的今天，十二点。”说罢便缩小了身子，钻进洞里不见了。
 
 ===Original===
 Next day the ploughman was very miserable, and whenever he looked at his wife felt inclined to burst into tears. The wife, not knowing what was amiss, tried to cheer him, and asked if he were ill. But he shook his head, and told her “no,” and had not the courage to tell her the truth. Thus things went on, the ploughman growing sadder and sadder every day, till the evening before that on which the gnome had told him he must bring his wife to meet her. The ploughman was scarce able to check his sobs before his wife, and at last she came into the kitchen, and there found him crying outright.
@@ -502,7 +502,7 @@ At first the wife would scarcely believe it, and then she cried, “But if ’ti
 On hearing this the wife burst into tears, and wept more bitterly than her husband, for she would not stop at all. It was in vain for him to try to cheer her and tell her that poor folk could be quite as happy as rich ones. She declared she could never be happy poor. Then when he said if she would let her face go, he would love her just as much or more without it, she cried that she could never be happy with a dreadful shrivelled black skin like a monkey’s. All that night she cried, and when morning came her skin was all red, and her eyes could scarce be seen, so swelled were their lids, but still she cried on all day, and her husband said nothing to comfort her, because he did not know what to say. By the time it grew dark, her face was so swelled and sore that she could not bear to touch it, and she had cried herself almost blind, but still the tears were rolling down. When the time came for the clock to strike twelve, her husband took her hand and led her to the kitchen, and there she sat with her face in her hands sobbing. Just as the clock struck, they heard the voice like thunder shouting, “Stop! I am coming up,” and the wife peeped between her fingers and saw the little thing no bigger than a black beetle come through the hole and then grow, and grow, and grow, till it was like an ugly little black woman near a foot high. And when she saw how hideous it was she thought, “Never, never will I consent to have a skin like that—not for millions of pounds.”
 
 ===Chinese===
-一听这话，妻子放声大哭，哭得比丈夫还伤心，一发不可收拾。他百般劝解，说穷人也能活得同富人一样快活，全是白费口舌。她一口咬定，受穷她这辈子快活不起来。后来他说，她若肯把脸让出去，没了那张脸他也照样疼她，只会更疼；她哭喊着说，顶着一副猴子似的又皱又黑的皮，她一辈子也别想快活。她哭了一整夜，天亮时满脸通红，眼睛肿得只剩一条缝，还是哭个不停；一整天丈夫一句话也没劝，因为他不知说什么好。挨到天黑，她的脸肿得碰都碰不得，眼泪几乎哭干了，泪水还是不住往下滚。钟快敲十二点时，丈夫牵起她的手，领她到厨房，她双手捂脸坐着抽泣。钟声敲响的一刻，两人听见一个雷霆般的声音喊道：“站住！我要上来了。”妻子从指缝里偷看，只见那不比黑甲虫大的小东西钻出洞来，随即越长、越长、越长，长成一个将近一尺高的丑陋小黑女人。她一见那东西如此骇人，心想：“叫我换那样一张皮，我死也不肯——给百万千万镑也不肯。”
+一听这话，妻子放声大哭，哭得比丈夫还伤心，一发不可收拾。他百般劝解，说穷人也能活得同富人一样快活，全是白费口舌。她一口咬定，受穷她这辈子快活不起来。后来他说，她若肯把脸让出去，没了那张脸他也照样疼她，只会更疼；她哭喊着说，顶着一副猴子似的又皱又黑的皮，她一辈子也别想快活。她哭了一整夜，天亮时满脸通红，眼睛肿得只剩一条缝，还是哭个不停；一整天丈夫一句话也没劝，因为他不知说什么好。挨到天黑，她的脸肿得碰都碰不得，眼睛几乎哭瞎了，泪水还是不住往下滚。钟快敲十二点时，丈夫牵起她的手，领她到厨房，她双手捂脸坐着抽泣。钟声敲响的一刻，两人听见一个雷霆般的声音喊道：“站住！我要上来了。”妻子从指缝里偷看，只见那不比黑甲虫大的小东西钻出洞来，随即越长、越长、越长，长成一个将近一尺高的丑陋小黑女人。她一见那东西如此骇人，心想：“叫我换那样一张皮，我死也不肯——给百万千万镑也不肯。”
 
 ===Original===
 The gnome did not speak to her, but said to the ploughman, “So you have brought your wife. That is a good thing, if you wish me to remain with you. So now tell her to take down her hands and let me see this face you make such a fuss about. I have my knife all ready.”

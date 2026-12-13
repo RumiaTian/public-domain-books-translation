@@ -1,20 +1,6 @@
 ## Never, Never﻿—Never, Never / 永不，永不——永不，永不
-===Original===
-
-
-
-===Chinese===
-
-​
 
 ### Volume I / 第一卷
-===Original===
-
-
-
-===Chinese===
-
-​
 
 ## I Mary Tomkins / 一 玛丽·汤普金斯
 ===Original===
@@ -86,13 +72,6 @@ Mary sat as usual with her waist encircled by his arm, while with her left hand 
 「永不，永不，永不，永不！」她说着，头垂到了他肩上。
 
 ### Volume II / 第二卷
-===Original===
-
-
-
-===Chinese===
-
-​
 
 ## I That Sobered Him / 一 那叫他醒了酒
 ===Original===
@@ -160,13 +139,6 @@ But she answered him only as she had ever answered, “Never, never, never, neve
 可她答他的，仍是她向来答人的一句：「永不，永不，永不，永不！」
 
 ### Volume III / 第三卷
-===Original===
-
-
-
-===Chinese===
-
-​
 
 ## I The New Bishop / 一 新主教
 ===Original===

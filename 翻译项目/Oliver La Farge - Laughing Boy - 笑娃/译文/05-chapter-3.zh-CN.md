@@ -24,7 +24,7 @@ He followed it. Behind the oak, currant bushes grew in a niche of red rock like 
 It was a stone-lined pocket, scarce twenty feet across, narrower at the top. One went forward along a ledge at one side, shouldering against young aspens, then slid down a rock face into a curving bowl, with a seep at one lip from which silent water oozed over moss and cress into the bottom. Spears of grass grew in cracks. By the tiny pool of water in the bowl was a square of soft turf with imprints of moccasins. He squatted there, leaning back against the rock. Here was all shade and peace, soft, grey stone, dark, shadowed green, coolness, and the sweet smell of dampness. He dabbled his hands, wet his face, drank a little. He rolled a cigarette with crumpled cigar tobacco. This was good, this was beautiful.
 
 ===Chinese===
-那是一处石壁围成的洞窝，宽不过二十英尺，顶上收得更窄。人沿着一侧的石台往前走，肩膀擦过幼小的白杨，再滑下一面石壁，进到一个弯曲的碗状石盆；盆沿一边有个渗水口，无声的水顺着苔藓和水田芥渗到盆底。石缝里钻出一支支草叶。盆里那一小汪水旁边，有一方软草皮，上面印着鹿皮鞋的脚印。他蹲在那儿，背往后靠着岩石。这里全是阴凉和安宁，软和的灰石头，幽暗的、荫翳的绿，凉意，还有潮气的甜香。他把手在水里搅了搅，湿了湿脸，喝了一小口。他用揉皱的雪茄烟丝卷了支烟。这儿真好，这儿真美。
+那是一处石壁围成的洞窝，宽不过二十英尺，顶上收得更窄。人沿着一侧的石台往前走，肩膀擦过幼小的白杨，再滑下一面石壁，进到一个弯曲的碗状石盆；盆沿一边有个渗水口，无声的水顺着苔藓和水田芥渗到盆底。石缝里钻出一支支草叶。盆里那一小汪水旁边，有一方软草皮，上面印着鹿皮靴的脚印。他蹲在那儿，背往后靠着岩石。这里全是阴凉和安宁，软和的灰石头，幽暗的、荫翳的绿，凉意，还有潮气的甜香。他把手在水里搅了搅，湿了湿脸，喝了一小口。他用揉皱的雪茄烟丝卷了支烟。这儿真好，这儿真美。
 
 ===Original===
 Away above, the intolerant sky gleamed, and a corner of cloud was white fire. His eyes shifting lightly, the edge of the rocks above took on a glowing halo. He amused himself trying to fit it back again, to get the spot the cloud made back against the cloud, playing tricks with his half-closed eyelashes that made things seem vague.
@@ -296,7 +296,7 @@ He went back to the far edge of the mesa. He did not want to sleep, not ever aga
 
 						大步跨过山麓的丘岗。
 
-						如今在暮年的古道上，如今在美之径上徘徊。
+						如今在暮年的古道上，如今在美之路上徘徊。
 
 						在美之中——霍卓吉，霍卓吉，霍卓吉，霍卓吉伊。”
 
@@ -321,7 +321,7 @@ The deep resonance of the prayer carried his exaltation through the land. Then h
 He was up and down, restless, no longer on the path of beauty, yet tormented by a new beauty. Far away, high-pitched, he heard the faint “*Yo-o galeana, yo-o galeana*,” and the thudding drum. He walked to and fro. My mind is made up, I shall make things as they should be. Now with a god I walk﻿—or is it a game, looseness?
 
 ===Chinese===
-他起来又坐下，坐立不安，人已不在美之径上，却被一种新的美折磨着。远远地，尖细高亢，他听见那隐约的“哟-哦 加莱阿纳，哟-哦 加莱阿纳”，还有闷闷的鼓声。他走来走去。主意我拿定了，我要把事情弄成它们该有的样子。如今我与一位神明同行——还是说，这是一场游戏，一场放荡？
+他起来又坐下，坐立不安，人已不在美之路上，却被一种新的美折磨着。远远地，尖细高亢，他听见那隐约的“哟-哦 加莱亚纳，哟-哦 加莱亚纳”，还有闷闷的鼓声。他走来走去。主意我拿定了，我要把事情弄成它们该有的样子。如今我与一位神明同行——还是说，这是一场游戏，一场放荡？
 
 ===Original===
 Suddenly he fled to sleep for refuge, rolling in his blanket by a high place under thickly clustered, brilliant, unhelpful stars, falling asleep with the feeling of vastness about him and clean, gracious silence.

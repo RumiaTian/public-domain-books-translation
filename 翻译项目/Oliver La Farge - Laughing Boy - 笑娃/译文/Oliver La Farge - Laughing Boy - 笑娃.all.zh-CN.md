@@ -44,11 +44,16 @@ O. La F.
 			forgotten
 
 ===Chinese===
-**献给**
+**献**
+
+**给**
 
 我一生中所见过的
+
 唯一美丽的婆娘，
+
 她的名字
+
 我已经忘了
 
 ## I / 第一章
@@ -76,7 +81,7 @@ He was riding the hundred miles from T’o Tlakai to Tsé Lani to attend a dance
 Rope’s end, shoulders, song, all moved together, and life flowed in one stream. He threw his head back to sing louder, and listened to the echo from the cliffs on his right. He was thinking about a bracelet he should make, with four smooth bars running together, and a turquoise in the middle﻿—if he could get the silver. He wished he could work while riding; everything was so perfect then, like the prayers, *hozoji nashad*, travelling in beauty. His hands, his feet, his head, his insides all were *hozoji*, all were very much alive. He whooped and struck up the Magpie Song till the empty desert resounded﻿—
 
 ===Chinese===
-绳头、肩膀、歌，全都一起动，生命流成一道。他把头往后一仰，唱得更响，听那歌声从右边的峭壁上撞回的回声。他心里正盘算着要打的一只手镯：四道光滑的银条并排奔流，当中嵌一颗绿松石——只要他弄得到银子。他巴不得能一边骑马一边做活计；那时候样样都那么圆满，就像那些祷词，霍卓吉·纳沙德（hozoji nashad），在美之中行进。他的手、他的脚、他的脑袋、他的五脏六腑，全都霍卓吉，全都活得旺旺的。他高声呼哨，唱起喜鹊歌，唱得空荡荡的沙漠四处回响——
+绳头、肩膀、歌，全都一起动，生命流成一道。他把头往后一仰，唱得更响，听那歌声从右边的峭壁上撞回的回声。他心里正盘算着要打的一只手镯：四道光滑的银条并排奔流，当中嵌一颗绿松石——只要他弄得到银子。他巴不得能一边骑马一边做活计；那时候样样都那么圆满，就像那些祷词，霍卓吉·纳沙德（hozoji nashad），在美之中行进。他的手、他的脚、他的脑袋、他的五脏六腑，全都霍卓吉，全都活得旺旺的。他高声呼哨，唱起喜鹊之歌，唱得空荡荡的沙漠四处回响——
 
 ===Original===
 “A-a-a-iné, a-a-a-iné,
@@ -147,7 +152,7 @@ At noon, having no money, he begged coffee from a trader at Chinlee and went on,
 Tall Hunter and his wife drove past in a brand-new buckboard behind two fast-trotting, grey mules. He owned over five hundred head of horses, and his wife had thick strings of turquoise and coral around her neck.
 
 ===Chinese===
-高猎人（Tall Hunter）和他老婆赶着一辆崭新的四轮轻便马车过去了，拉车的是两匹快步小跑的灰骡子。他有五百多匹马，他老婆脖子上挂着一串串厚实的绿松石和珊瑚。
+高猎人（Tall Hunter）和他老婆赶着一辆崭新的轻便四轮马车过去了，拉车的是两匹快步小跑的灰骡子。他有五百多匹马，他老婆脖子上挂着一串串厚实的绿松石和珊瑚。
 
 ===Original===
 “His brother is in jail for stealing cattle, they say.”
@@ -201,7 +206,7 @@ He tended his pony minutely. The little mare had had two days of loping; shortly
 He was thinking some of these things, half hearing the noises of the people. Just like the prayer, “travelling in beauty.” It would be good to be a singer as well, to express all these things through the prayers. He would like to know many of them, to learn to conduct the Mountain Chant, and know all the beautiful stories behind the songs and ceremonies inside the Dark Circle of Branches. That would be really on the trail of beauty; to work in silver and turquoise, own soft-moving ponies, and lead the Mountain Chant. Just thinking about it was good. It made him feel cool inside.
 
 ===Chinese===
-他心里转着这些念头，人声嘈嘈，一半进耳一半不闻。就像那祷词，“在美之中行进”。要是还能做个颂唱师（Singer），也很好，借祈祷把这些东西一一唱出来。他想多懂得些，学到能主持山地颂仪（Mountain Chant），把暗枝圈（Dark Circle of Branches）里那些歌与仪式背后的美故事统统知道。那才算真正踏上了美的小径；以银和绿松石做活计，养几匹步子轻柔的小马，再执掌山地颂仪。光是想想就是好的。想得他心里一片清凉。
+他心里转着这些念头，人声嘈嘈，一半进耳一半不闻。就像那祷词，“在美之中行进”。要是还能做个颂唱师（Singer），也很好，借祈祷把这些东西一一唱出来。他想多懂得些，学到能主持山地颂仪（Mountain Chant），把暗枝圈（Dark Circle of Branches）里那些歌与仪式背后的美故事统统知道。那才算真正踏上了美之踪迹；以银和绿松石做活计，养几匹步子轻柔的小马，再执掌山地颂仪。光是想想就是好的。想得他心里一片清凉。
 
 ===Original===
 “*Hozho hogan ladin nasha woyen﻿ ﻿…*
@@ -292,7 +297,7 @@ Twelve girls in single file stole into the open space, moving quietly and aloof 
 Laughing Boy at the back of the crowd looked at them with mild interest; he liked to watch their suave movements and the rich display of blankets and jewelry. One caught his attention; he thought she had on more silver, coral, turquoise, and white shell than he had ever seen on any one person. He speculated on its value﻿—horses﻿—she must have a very rich mother, or uncles. She was too slender, seeming frail to dance in all that rich, heavy ornamentation. He wished she would move more into the firelight. She was well dressed to show off what she wore; silver and stones with soft highlights and deep shadows glowed against the night-blue velveteen of her blouse; oval plaques of silver were at her waist, and ceremonial jewels in the fringe of her sash. Her blue skirt swung with her short, calculated steps, ankle-length, above the dull red leggings and moccasins with silver buttons. The dark clothing, matching the night, was in contrast to the other dancers, even her blanket was mainly blue. He felt animosity towards her, dark and slight, like a wisp of grass﻿—only part of a woman. Her gaze, examining the singers, was too coolly appraising. Now she was looking at him. He threw his head back, losing himself in the singing. He wished he, too, had an American hat.
 
 ===Chinese===
-笑娃在人群后头看着她们，带着淡淡的兴味；他爱看她们柔缓的步态，爱看毯子和首饰铺排出的阔绰。有一个攫住了他的注意；他觉得她身上的银子、珊瑚、绿松石和白贝，比他生平在任何人身上见过的都多。他掂估这份家当值多少——马——她娘准是个很有钱的，再不就是舅舅们有钱。她太瘦了，裹着那么一身又富丽又沉重的行头跳舞，简直显得单薄。他盼着她往火光里多挪几步。她这身穿戴，正是为了把身上的东西炫出来；银器和宝石柔光浅浅、阴影深深，在她夜蓝色平绒的衬衫上幽幽发亮；腰间缀着椭圆形的银牌，腰带的流苏上垂着仪礼的珠饰。蓝裙子随着她那短促而有算计的步子摆动，长可及踝，下面是暗红的绑腿和钉着银扣的鹿皮鞋。这身同夜色相合的深色衣裳，在众舞者中间显得独异，连她的毯子也大半是蓝的。他对她生出一股敌意——黑黑的，细细的，像一茎草——只是半个女人。她打量歌手们的目光，太冷静，太会估价。这会儿她正看他。他把头往后一仰，把自己丢进歌声里。他想，自己要是也有一顶美国人的帽子就好了。
+笑娃在人群后头看着她们，带着淡淡的兴味；他爱看她们柔缓的步态，爱看毯子和首饰铺排出的阔绰。有一个攫住了他的注意；他觉得她身上的银子、珊瑚、绿松石和白贝，比他生平在任何人身上见过的都多。他掂估这份家当值多少——马——她娘准是个很有钱的，再不就是舅舅们有钱。她太瘦了，裹着那么一身又富丽又沉重的行头跳舞，简直显得单薄。他盼着她往火光里多挪几步。她这身穿戴，正是为了把身上的东西炫出来；银器和宝石柔光浅浅、阴影深深，在她夜蓝色平绒的衬衫上幽幽发亮；腰间缀着椭圆形的银牌，腰带的流苏上垂着仪礼的珠饰。蓝裙子随着她那短促而有算计的步子摆动，长可及踝，下面是暗红的绑腿和钉着银扣的鹿皮靴。这身同夜色相合的深色衣裳，在众舞者中间显得独异，连她的毯子也大半是蓝的。他对她生出一股敌意——黑黑的，细细的，像一茎草——只是半个女人。她打量歌手们的目光，太冷静，太会估价。这会儿她正看他。他把头往后一仰，把自己丢进歌声里。他想，自己要是也有一顶美国人的帽子就好了。
 
 ===Original===
 Her mincing steps took her out of sight. Jesting Squaw’s Son’s arm was over his shoulder, and on the other side another Indian, unknown, but young. Their life flowed together with all those others, complete to themselves, merged in one body of song, with the drumbeats for a heart,
@@ -514,7 +519,7 @@ Big Tall Man and Man Hammer moved up to two dead trees of roughly the same size.
 Then they had wrestling for the young men. Laughing Boy bet a little and lost a couple of dollars. There was a tall man wearing an American shirt and trousers and a hat, who made a great deal of noise about himself. He beat one challenger easily. Laughing Boy recognized the man who danced so outrageously last night.
 
 ===Chinese===
-接着是小伙子们的摔跤。笑娃押了点小注，输了两块钱。有个高个子，穿着美国式的衬衫和长裤，戴着帽子，把自己咋呼得震天响。他轻轻松松撂倒了一个来挑战的。笑娘认出来了，正是昨儿夜里舞跳得那么放浪形骸的家伙。
+接着是小伙子们的摔跤。笑娃押了点小注，输了两块钱。有个高个子，穿着美国式的衬衫和长裤，戴着帽子，把自己咋呼得震天响。他轻轻松松撂倒了一个来挑战的。笑娃认出来了，正是昨儿夜里舞跳得那么放浪形骸的家伙。
 
 ===Original===
 “Who is that?” he asked.
@@ -1236,7 +1241,7 @@ He followed it. Behind the oak, currant bushes grew in a niche of red rock like 
 It was a stone-lined pocket, scarce twenty feet across, narrower at the top. One went forward along a ledge at one side, shouldering against young aspens, then slid down a rock face into a curving bowl, with a seep at one lip from which silent water oozed over moss and cress into the bottom. Spears of grass grew in cracks. By the tiny pool of water in the bowl was a square of soft turf with imprints of moccasins. He squatted there, leaning back against the rock. Here was all shade and peace, soft, grey stone, dark, shadowed green, coolness, and the sweet smell of dampness. He dabbled his hands, wet his face, drank a little. He rolled a cigarette with crumpled cigar tobacco. This was good, this was beautiful.
 
 ===Chinese===
-那是一处石壁围成的洞窝，宽不过二十英尺，顶上收得更窄。人沿着一侧的石台往前走，肩膀擦过幼小的白杨，再滑下一面石壁，进到一个弯曲的碗状石盆；盆沿一边有个渗水口，无声的水顺着苔藓和水田芥渗到盆底。石缝里钻出一支支草叶。盆里那一小汪水旁边，有一方软草皮，上面印着鹿皮鞋的脚印。他蹲在那儿，背往后靠着岩石。这里全是阴凉和安宁，软和的灰石头，幽暗的、荫翳的绿，凉意，还有潮气的甜香。他把手在水里搅了搅，湿了湿脸，喝了一小口。他用揉皱的雪茄烟丝卷了支烟。这儿真好，这儿真美。
+那是一处石壁围成的洞窝，宽不过二十英尺，顶上收得更窄。人沿着一侧的石台往前走，肩膀擦过幼小的白杨，再滑下一面石壁，进到一个弯曲的碗状石盆；盆沿一边有个渗水口，无声的水顺着苔藓和水田芥渗到盆底。石缝里钻出一支支草叶。盆里那一小汪水旁边，有一方软草皮，上面印着鹿皮靴的脚印。他蹲在那儿，背往后靠着岩石。这里全是阴凉和安宁，软和的灰石头，幽暗的、荫翳的绿，凉意，还有潮气的甜香。他把手在水里搅了搅，湿了湿脸，喝了一小口。他用揉皱的雪茄烟丝卷了支烟。这儿真好，这儿真美。
 
 ===Original===
 Away above, the intolerant sky gleamed, and a corner of cloud was white fire. His eyes shifting lightly, the edge of the rocks above took on a glowing halo. He amused himself trying to fit it back again, to get the spot the cloud made back against the cloud, playing tricks with his half-closed eyelashes that made things seem vague.
@@ -1508,7 +1513,7 @@ He went back to the far edge of the mesa. He did not want to sleep, not ever aga
 
 						大步跨过山麓的丘岗。
 
-						如今在暮年的古道上，如今在美之径上徘徊。
+						如今在暮年的古道上，如今在美之路上徘徊。
 
 						在美之中——霍卓吉，霍卓吉，霍卓吉，霍卓吉伊。”
 
@@ -1533,7 +1538,7 @@ The deep resonance of the prayer carried his exaltation through the land. Then h
 He was up and down, restless, no longer on the path of beauty, yet tormented by a new beauty. Far away, high-pitched, he heard the faint “*Yo-o galeana, yo-o galeana*,” and the thudding drum. He walked to and fro. My mind is made up, I shall make things as they should be. Now with a god I walk﻿—or is it a game, looseness?
 
 ===Chinese===
-他起来又坐下，坐立不安，人已不在美之径上，却被一种新的美折磨着。远远地，尖细高亢，他听见那隐约的“哟-哦 加莱阿纳，哟-哦 加莱阿纳”，还有闷闷的鼓声。他走来走去。主意我拿定了，我要把事情弄成它们该有的样子。如今我与一位神明同行——还是说，这是一场游戏，一场放荡？
+他起来又坐下，坐立不安，人已不在美之路上，却被一种新的美折磨着。远远地，尖细高亢，他听见那隐约的“哟-哦 加莱亚纳，哟-哦 加莱亚纳”，还有闷闷的鼓声。他走来走去。主意我拿定了，我要把事情弄成它们该有的样子。如今我与一位神明同行——还是说，这是一场游戏，一场放荡？
 
 ===Original===
 Suddenly he fled to sleep for refuge, rolling in his blanket by a high place under thickly clustered, brilliant, unhelpful stars, falling asleep with the feeling of vastness about him and clean, gracious silence.
@@ -2458,7 +2463,7 @@ That is a good religion, as good as Christianity. I wonder if I can learn to bel
 The sun was low; the shadow sides of cliffs became deep pools of violet seeping out across the sand. She rose and drew her blanket about her, composing herself for contacts with intrusive humanity. Down the steep trail her little, moccasined feet sought the sure footholds lightly. Above her feet, the clumsy deerskin leggings were thick; the heavy blanket gave a quaint stiffness to her body. Wrapped so, her feet and head and slender hands alone showing, she became pathetically small, a wisp; but her thoughtful eyes were not pathetic.
 
 ===Chinese===
-太阳低了；岩壁背阴的那一面成了一汪汪紫色的深潭，慢慢渗到沙地上去。她站起身，把毯子往身上一裹，定住神，预备去应付闯上来的世人。陡峭的小径上，她那双小小的、裹着鹿皮鞋的脚，轻轻地找着一个个稳当的落脚处。脚踝往上，是厚墩墩、笨乎乎的鹿皮绑腿；沉重的毯子给她的身子添了一种古怪的僵直。这样裹着，只露出一双脚、一颗头和一双细长的手，她显得小得可怜，像一茎细草；可她那双若有所思的眼睛，一点不可怜。
+太阳低了；岩壁背阴的那一面成了一汪汪紫色的深潭，慢慢渗到沙地上去。她站起身，把毯子往身上一裹，定住神，预备去应付闯上来的世人。陡峭的小径上，她那双小小的、裹着鹿皮靴的脚，轻轻地找着一个个稳当的落脚处。脚踝往上，是厚墩墩、笨乎乎的鹿皮绑腿；沉重的毯子给她的身子添了一种古怪的僵直。这样裹着，只露出一双脚、一颗头和一双细长的手，她显得小得可怜，像一茎细草；可她那双若有所思的眼睛，一点不可怜。
 
 ===Original===
 The American guide hailed her as she passed his camp, using her school name, “Hi, there, Lily!” She dismissed him with a measuring glance that made his backbone feel cool.
@@ -2624,7 +2629,7 @@ She thought she had stood for twenty years with a rifle pointed at her breast. H
 I am like Natinesthani and the magician’s daughter, he thought, but I have no sacred tobacco. I have just myself and my bow. I wonder what medicine will she give me? I shall make a bracelet that is like her walking; she is silver strong as iron. When I have horses again, we must both come back to T’o Tlakai. There is good water in Tseya Kien canyon, that is the place for our hogan.
 
 ===Chinese===
-我就像纳蒂内斯塔尼（Natinesthani）和那巫师的女儿，他想，只是我没有神烟。我有的只是我自己和我的弓。不知道她会给我什么药？我要打一只手镯，打得像她走路的样子；她是银子，却硬得像铁。等我再有了马，我们俩一定要回特奥·特莱凯去。特塞亚基恩峡谷（Tseya Kien）里有好水，我们的霍根屋就该安在那儿。
+我就像纳蒂内斯塔尼（Natinesthani）和巫师之女，他想，只是我没有神烟。我有的只是我自己和我的弓。不知道她会给我什么药？我要打一只手镯，打得像她走路的样子；她是银子，却硬得像铁。等我再有了马，我们俩一定要回特奥·特莱凯去。特塞亚基恩峡谷（Tseya Kien）里有好水，我们的霍根屋就该安在那儿。
 
 ===Original===
 He rolled a cigarette. The freshness would leave the air soon. Already he felt tired.
@@ -2796,7 +2801,7 @@ She did not quite know why she obeyed so immediately. He took off saddle and bri
 She knew by the sun that he had not been gone over half an hour, but it seemed more than she could stand to wait longer. Her feelings alarmed her; was she falling in love? She saw him rounding a butte, trotting, driving two more ponies ahead of him. This, she thought, was madness. Truly, she must take him in hand. She rose as he drew near.
 
 ===Chinese===
-她凭日头知道他走了还不到半个钟头，可再等下去，她觉得自己就受不住了。这份心事叫她自己吃惊：她莫不是在坠入情网？她望见他绕过一座孤丘，小跑着，前头还赶着两匹马。这简直是疯了，她想。说真的，她得把他拿在手里管起来。他走近时，她站起身。
+她凭日头知道他走了还不到半个钟头，可再等下去，她觉得自己就受不住了。这份心事叫她自己吃惊：她莫不是在坠入情网？她望见他绕过一座方山，小跑着，前头还赶着两匹马。这简直是疯了，她想。说真的，她得把他拿在手里管起来。他走近时，她站起身。
 
 ===Original===
 “What have you done? American Chief will put you in jail.”
@@ -2808,7 +2813,7 @@ She knew by the sun that he had not been gone over half an hour, but it seemed m
 “No; it is all right. That man”﻿—he gestured toward the butte﻿—“I did not hurt him much; besides, he is a Pah-Ute. He took this horse from my brother last year. He is bad, that one. He lives up beyond Oljeto. I saw him at the dance. Now I have something, to come with you. He was a bad shot, look.”
 
 ===Chinese===
-“不怕；没事的。那个人”——他朝那座孤丘一指——“我没怎么伤着他；再说，他是个派尤特人（Pah-Ute）。去年他从我兄弟手里抢走了这匹马。那家伙不是个好东西。他住在奥尔赫托（Oljeto）再往上去的地方。我在舞会上见过他。这下我手里总算有点东西，好来投奔你了。他那枪法不济，你瞧。”
+“不怕；没事的。那个人”——他朝那座方山一指——“我没怎么伤着他；再说，他是个派尤特人（Pah-Ute）。去年他从我兄弟手里抢走了这匹马。那家伙不是个好东西。他住在奥尔赫托（Oljeto）再往上去的地方。我在舞会上见过他。这下我手里总算有点东西，好来投奔你了。他那枪法不济，你瞧。”
 
 ===Original===
 He showed her proudly a long, shallow scratch on his forearm.
@@ -2882,7 +2887,7 @@ The town of Los Palos shimmered in the heat. A lot of adobe houses and frame sha
 A few yards of concrete and some blistered paint made a gesture of civic pride at the railroad’s edge. A two-story hotel, compounding Spanish mission with cubism, was a monument of the railroad’s profitable beneficence. From a rise where the trail crossed the railroad track, a little way to the west, it all compounded into a picture; the dejected town with its dominant hotel-station, the green strip behind it, yellow-grey sand, and farther, dancing buttes in the mirage.
 
 ===Chinese===
-铁路边上，几码长的水泥地和几片起了泡的油漆，算是摆出一点市民的自豪。一座两层旅馆，西班牙传教式掺和着立体派，是铁路一本万利的善举纪念碑。从小道跨过铁道的一处高坡上，略偏西望过去，这一切合成为一幅画：蔫头耷脑的镇子，压镇的旅馆兼车站，镇子背后那条绿地，黄灰色的沙地，再远处，海市蜃楼里翩然舞动的孤丘。
+铁路边上，几码长的水泥地和几片起了泡的油漆，算是摆出一点市民的自豪。一座两层旅馆，西班牙传教式掺和着立体派，是铁路一本万利的善举纪念碑。从小道跨过铁道的一处高坡上，略偏西望过去，这一切合成为一幅画：蔫头耷脑的镇子，压镇的旅馆兼车站，镇子背后那条绿地，黄灰色的沙地，再远处，海市蜃楼里翩然舞动的方山。
 
 ===Original===
 Laughing Boy’s attention was divided. “Do these iron paths run all the way to Washindon? That is a beautiful place; there must be much water there. I have never seen so many houses; how many are there? Five hundred? I should like to go there. Are there many trading posts, or just one? Those are rich fields. Can one come here and see the iron-fire-drives?” He silenced himself, ashamed at having shown himself so carried away.
@@ -2912,7 +2917,7 @@ Laughing Boy’s attention was divided. “Do these iron paths run all the way t
 They gave the town a wide berth, trotting east past the end of the irrigated land along a trail between two buttes. About three miles farther on, where the clay walls widened again to face the southern desert, an adobe shack stood in the shadow of one wall. Behind it a tiny spring leaked out. Here they dismounted.
 
 ===Chinese===
-他们远远避开镇子，策着小跑往东，走过灌溉地的尽头，沿一条夹在两座孤丘之间的小道前行。再往前约莫三英里，泥壁又豁然张开，面朝南方的大漠，一座土坯棚屋立在其中一面崖壁的荫里。屋后有一眼小泉渗出水来。他们在这里下了马。
+他们远远避开镇子，策着小跑往东，走过灌溉地的尽头，沿一条夹在两座方山之间的小道前行。再往前约莫三英里，泥壁又豁然张开，面朝南方的大漠，一座土坯棚屋立在其中一面崖壁的荫里。屋后有一眼小泉渗出水来。他们在这里下了马。
 
 ===Original===
 “But this is not a hogan, it is a house. Did an American make it?”
@@ -3002,7 +3007,7 @@ He thought that something was wrong. Her face was too blank. “Not all missiona
 Her strange, pensive smile troubled him. He thought how beautiful she was. He thought again of the magician’s daughter. He did not care what bad magic she might do to him; just she was worth all other things.
 
 ===Chinese===
-她那古怪而若有所思的笑叫他心乱。他想她有多美。他又想起那巫师的女儿。哪怕她要对他使什么邪法，他都不在乎；单是她这个人，就抵得过世上其余的一切。
+她那古怪而若有所思的笑叫他心乱。他想她有多美。他又想起巫师之女。哪怕她要对他使什么邪法，他都不在乎；单是她这个人，就抵得过世上其余的一切。
 
 ===Original===
 Sprawled out on his saddle-blanket, he watched as she brought food from the house and began to prepare it. Her movements were like grass in the wind. He eyed a banquet of luxury﻿—canned goods, tomatoes, fruit.
@@ -3543,11 +3548,16 @@ She sat down on the rug beside him. Yellow Singer divided the mush in four direc
 
 ===Chinese===
 “黎明之光筑成的屋宇，
-暮色之光筑成的屋宇，
-黑云筑成的屋宇，
-雄雨筑成的屋宇，
-黑雾筑成的屋宇，
-花粉筑成的屋宇……”
+
+						暮色之光筑成的屋宇，
+
+						黑云筑成的屋宇，
+
+						雄雨筑成的屋宇，
+
+						黑雾筑成的屋宇，
+
+						花粉筑成的屋宇……”
 
 ===Original===
 Yellow Singer’s wife, fat and sleepy, sat in the corner. She was vaguely sorry for that young man. She rolled a cigarette, wishing he had not chosen so long a prayer.
@@ -3563,7 +3573,8 @@ Yellow Singer’s wife, fat and sleepy, sat in the corner. She was vaguely sorry
 
 ===Chinese===
 “在美之中告成，
-在美之中告成。”
+
+						在美之中告成。”
 
 ===Original===
 The confident, solemn voice ceased. He looked at Slim Girl. Now they were married “in a beautiful way.” It might seem a little furtive, that ceremony without relatives, almost without guests, but now the gods had married them. Slim Girl was staring back at him with wide eyes.
@@ -3818,7 +3829,7 @@ His cigarette was long dead. Boy Chasing His Arrow had moved far across the sky.
 He sat by the hogan fire, and his uncle was telling the end of the Coming Up Story. He did not really see much, but he knew it was his uncle, and he felt angry with him for what he had said about Slim Girl. He knew that the other children were there, and that the snow coming through the smoke-hole melted in the air, and fell on the fire with little hisses. It was his uncle speaking, it was Wind God speaking in his mind; they were the same. None of that was clear; only the old, familiar words came to him, very definitely, spoken with emphasis, as when one wants to impress a lesson upon children.
 
 ===Chinese===
-他坐在霍根屋的火边，伯父正讲到上升传说（Coming Up Story）的结尾。他其实看不大真切，但他知道那是伯父，他还在为伯父说瘦姑娘的那些话生他的气。他知道别的孩子们也在跟前，知道从烟洞里飘进来的雪花在半空中就化了，落在火上，嘶嘶地轻响。是伯父在开口，也是风神（Wind God）在他心里开口；两个本是同一个。这些都不清楚；只有那些老的、熟悉的话来到他耳边，字字分明，带着着重的语气，像要把一个道理深深印进孩子们心里去时那样。
+他坐在霍根屋的火边，舅舅正讲到上升传说（Coming Up Story）的结尾。他其实看不大真切，但他知道那是舅舅，他还在为舅舅说瘦姑娘的那些话生他的气。他知道别的孩子们也在跟前，知道从烟洞里飘进来的雪花在半空中就化了，落在火上，嘶嘶地轻响。是舅舅在开口，也是风神（Wind God）在他心里开口；两个本是同一个。这些都不清楚；只有那些老的、熟悉的话来到他耳边，字字分明，带着着重的语气，像要把一个道理深深印进孩子们心里去时那样。
 
 ===Original===
 “Slayer of Enemy Gods came to the Hunger People, they say﻿ ﻿… He said, ‘Now I am going to kill you, because you are bad for my people.’ Hunger Chief said, ‘If you kill us, nobody will be hungry any more, nobody will care about feasting. They will not go out and hunt for good food, venison, and fat prairie-dog. Nobody will want to go hunting,’ he said,” they say.
@@ -4100,7 +4111,7 @@ He felt proud of the part he had played, and wanted to tell her about it.
 “I could hear them shooting at me; I could hear their bullets. I was very much afraid, but there was nothing to do except ride hard.
 
 ===Chinese===
-“我听得见他们朝我放松；听得见子弹飕飕地过。我怕极了，可没有别的法子，只有拼命地跑。
+“我听得见他们朝我放枪；听得见子弹飕飕地过。我怕极了，可没有别的法子，只有拼命地跑。
 
 ===Original===
 “Then I felt something hit me. It made a dull thump; it did not hurt. I thought, ‘I have been hit in the bottom of my spine. In a minute it will hurt. Probably I shall die, I do not want to die.’ That way I thought.
@@ -4537,7 +4548,7 @@ A tiny touch of white brings the red meander to life, and deepens the thunderous
 Navajo women are growing old when Americans are just getting really strong. I am not going to turn into a fat old squaw. My dear, my dear, will you be gay when you are old? Your silver is beautiful. Is anything in the world worth the risk of separating your forge and my loom?
 
 ===Chinese===
-纳瓦霍女人正当美国人才真正强壮起来的年纪，就见老了。我可不打算变成个肥肥胖老的婆娘。亲爱的，亲爱的，你老了还会快活吗？你打的银子是美的。这世上可有什么，值得冒把你的铁匠炉同我的织机拆散的险？
+纳瓦霍女人正当美国人才真正强壮起来的年纪，就见老了。我可不打算变成个又肥又老的婆娘。亲爱的，亲爱的，你老了还会快活吗？你打的银子是美的。这世上可有什么，值得冒把你的铁匠炉同我的织机拆散的险？
 
 ===Original===
 The blue shuttle goes under six warp strands, the black, coming under two, meets it. A close weave looks like a true diagonal.
@@ -4655,7 +4666,7 @@ He had accepted Slim Girl’s difference and unconventionality, but for some tim
 On those few occasions when she warned him that the missionary’s wife would want her to stay overnight, he did not like to come home. He tried it once, and found that the house without her was a long song of emptiness. Usually he would stay with some friends on the reservation, feeling a little patronizing towards their family life, slightly disturbed only by the presence of their children. Those nights he missed his drink, finding himself with but a poor appetite for supper, and with little desire for talk. Their food seemed coarse to him nowadays.
 
 ===Chinese===
-有那么几回，她提醒他说，女传教士会要她留宿过夜，他就不愿意回家。他试过一回，发觉没有她的房子是一支绵长而空落的歌。他通常便留在保留地上哪个朋友家里，对他们的家庭生活怀着几分俯就，只有他们孩子的在场叫他微微不安。那些夜晚他惦记自己那口咖啡，晚饭没了胃口，也提不起说话的兴致。如今他们家的饭食，在他嘴里显得粗了。
+有那么几回，她提醒他说，女传教士会要她留宿过夜，他就不愿意回家。他试过一回，发觉没有她的房子是一支绵长而空落的歌。他通常便留在保留地上哪个朋友家里，对他们的家庭生活怀着几分俯就，只有他们孩子的在场叫他微微不安。那些夜晚他惦记自己那杯酒，晚饭没了胃口，也提不起说话的兴致。如今他们家的饭食，在他嘴里显得粗了。
 
 ===Original===
 Aside from all other things, going away was worth while for the sake of coming back, well tired, to be greeted at the house. It was so different from coming back to T’o Tlakai. There was a thrill in riding up to the door, particularly when he came on a newly traded, yet finer horse. Or it was a real source of pleasure to bring in a string for the tourist company, whooping at them as they debouched from the narrow place between the bluffs, herding and mastering them at a run, into the corral, conscious of Slim Girl leaning in the doorway, delightfully aware of her admiration. There would be news, talk, and all the magic when the sun began to set. Quite often he was first home. He would amuse himself by arranging things for supper, piling wood, drawing water. He learned to handle the can-opener. Then she would come through the opening; he would see her pace quicken as she noticed his horse in the corral, and he would sit back, smiling, to receive her smile.
@@ -5518,7 +5529,7 @@ These Navajos were just like that. She couldn’t make it seem reasonable to her
 During the day she occupied herself with the women’s work of preparing the semi-sacramental ceremonial foods. She knew very little, indeed, about the ancient ways of cooking, but her sisters-in-law taught her. They were prepared to like her. Her bad reputation had reached them only vaguely, and already they were discrediting it, so that she became to them someone somehow belonging to a larger world, said to be dangerous, hence superior. Now they found her ignorant in this matter, humble, and anxious to learn. She was normal, then, what their slight experience had taught them to expect of returned schoolgirls, who were always to be pitied. They were delighted to make her their protégée and have the feeling of taking this woman of the world under their wing. Her warm response was not all acting, either; it was not often that women of any race were friendly to her without reservations.
 
 ===Chinese===
-白天她跟着妇人们操持制备那半带圣餐性质的仪式吃食。古法烹调她实在懂得极少，妯娌们便一样样教她。她们原是存心要喜欢她的。她的坏名声传到她们耳朵里只剩个模模糊糊的影子，她们早就在替它打折扣了，于是在她们眼里，她成了个不知怎么归属更阔大天地的人物，据说危险，因此高人一等。如今她们见她在这上头一窍不通，肯低头，急着要学。这么说她是正常的，正合她们那点阅历教她们料想的学堂归来的姑娘——那种姑娘总是叫人可怜的。她们高高兴兴把她收作被护着的人，享受把这位见过世面的女人拢进翅膀底下的感觉。她那热络的回应也不全是做戏；不论哪一族的女人，能不带保留地对她好，这样的时候本来不多。
+白天她跟着妇人们操持制备那半带圣餐性质的仪式吃食。古法烹调她实在懂得极少，他的姐妹们便一样样教她。她们原是存心要喜欢她的。她的坏名声传到她们耳朵里只剩个模模糊糊的影子，她们早就在替它打折扣了，于是在她们眼里，她成了个不知怎么归属更阔大天地的人物，据说危险，因此高人一等。如今她们见她在这上头一窍不通，肯低头，急着要学。这么说她是正常的，正合她们那点阅历教她们料想的学堂归来的姑娘——那种姑娘总是叫人可怜的。她们高高兴兴把她收作被护着的人，享受把这位见过世面的女人拢进翅膀底下的感觉。她那热络的回应也不全是做戏；不论哪一族的女人，能不带保留地对她好，这样的时候本来不多。
 
 ===Original===
 Their mother, she saw, was merely conscientiously fulfilling the ceremonial requirement that everyone should feel kind towards everyone else during the days of the dance. That atmosphere of *hozoji* pervaded the whole camp with a sweetness that was saved from being laughable by the deep devotion behind it. The time of trial was not yet. Slim Girl had some cause to be happy, and so fell in with the general frame of mind, finding a certain reality of meaning in the eternally repeated “trail of beauty,” “walking in beauty,” of the ceremony.
@@ -5666,7 +5677,7 @@ The fire began to make warmth, and tobacco was passed round. Nobody spoke for se
 They went on smoking. They were sombre bundles of shadow, in their blankets, with faces of people faintly seen. Wounded Face spat out a grain of tobacco. “My nephew, we do not think it is good, this thing you are doing. We have talked about it a long time among ourselves. We know about that woman, that she﻿—”
 
 ===Chinese===
-众人接着抽烟。一个个裹在毯子里，成了黑沉沉的一团团影子，人脸依稀可辨。疤脸吐出一粒烟丝。“侄儿，你眼下做的这件事，我们觉得不好。我们自己人当中已经商议了很久。那个女人的底细我们知道，她——”
+众人接着抽烟。一个个裹在毯子里，成了黑沉沉的一团团影子，人脸依稀可辨。疤脸吐出一粒烟丝。“外甥，你眼下做的这件事，我们觉得不好。我们自己人当中已经商议了很久。那个女人的底细我们知道，她——”
 
 ===Original===
 Laughing Boy raised his head. “You have said those things once, uncle, and I have heard them. Do not say them again, those things. If you do, there will not be any talk. Tell yourself that I have heard them, and know what I think of them. They were said in Killed a Navajo’s hogan. I heard them there. Now go on from that.”
@@ -6864,7 +6875,7 @@ It was a well-built hut beside a corral. Smoke issued from the hole in the roof.
 “To Tlakai.”
 
 ===Chinese===
-“特莱凯。”
+“特奥·特莱凯。”
 
 ===Original===
 “Where’s that?”
@@ -7028,7 +7039,7 @@ But it was not his dream, there was nothing portentous about this voice. Slim Gi
 Slim Girl reflected. Hashché Lto’i was one of the few real goddesses, but she had nothing at all to do with the Coming Up story. He had covered his slip neatly, that man of hers. He was no child. They two would go far, far, under her direction.
 
 ===Chinese===
-瘦姑娘心里寻思。Hashché Lto’i 本是寥寥可数的几位真女神之一，可她同上升传说毫不相干。他把口误遮掩得干净利落，她这个男人。他可不是个孩子了。他们两个，在她的指引之下，会走得远，远远的。
+瘦姑娘心里寻思。Hashché Lto’i（狩猎女神）本是寥寥可数的几位真女神之一，可她同上升传说毫不相干。他把口误遮掩得干净利落，她这个男人。他可不是个孩子了。他们两个，在她的指引之下，会走得远，远远的。
 
 ===Original===
 The story-telling ended, and the flakes had ceased falling through the smoke-hole. Tomorrow would be clear. The banked fire became a dull redness, scarcely glowing.
@@ -7488,7 +7499,7 @@ Out of the bundle he took a bottle of red liquor, looked at it a moment, and the
 He rode to his usual camping place by Natahnetinn, and went solemnly about the prescribed ceremonial. Then he tasted the drink. It was unlike the white whiskey; not so bad, but still pretty bad﻿—low-grade, frontier tanglefoot rye, dear at a dollar a bottle.
 
 ===Chinese===
-他骑马到纳塔内廷（Natahnetinn）旁边他惯常的宿营地，郑重其事地行了规定的仪节。然后他尝了尝那酒。它不像白人的威士忌；没那么难喝，可仍旧够呛——低档的边地劣酿黑麦威士忌，一块钱一瓶都算贵。
+他骑马到纳塔内廷（Natahnetinn）旁边他惯常的宿营地，郑重其事地行了规定的仪节。然后他尝了尝那酒。它不像那种白色的威士忌；没那么难喝，可仍旧够呛——低档的边地劣酿黑麦威士忌，一块钱一瓶都算贵。
 
 ===Original===
 After the first few drinks it came easier, but it did not make him feel very happy. As he grew drunk, he longed more and more for his own country, and for a truce from the constant feeling of the presence of alien things. About the time it grew dark, he stopped drinking and walked up and down. At first he sang, then he was silent.
@@ -7506,7 +7517,7 @@ Liquor, taken in solitude, sometimes has this effect. Along with a megalomaniac 
 I am not happy in the house at Chiziai. It is too lonely, too strange a life; no one ever comes. We see people only at dances. That American town, what is there there? What is this preacher’s wife? The look in her face when she returns﻿—I do not know. There is something wrong, always something hidden. She is always hiding something. Let us go North, go North, to T’o Tlakai! Oh, my mother!
 
 ===Chinese===
-我在这奇扎伊（Chiziai）的屋子里过得不快活。这日子太冷清、太生分；从来没有人上门。我们只有赶舞会才见得着人。那座美国人的镇子，那里面到底有什么？那个女传教士又是怎么回事？她回来时脸上的那副神情——我说不透。有什么不对，总是有什么藏着的事。她总在藏什么。咱们往北去吧，往北去，去特奥·特莱凯（T’o Tlakai）！啊，我的母亲！
+我在这奇扎伊（Chiziai）的屋子里过得不快活。这日子太冷清、太生分；从来没有人上门。我们只有赶舞会才见得着人。那座美国人的镇子，那里面到底有什么？那个传教士的妻子又是怎么回事？她回来时脸上的那副神情——我说不透。有什么不对，总是有什么藏着的事。她总在藏什么。咱们往北去吧，往北去，去特奥·特莱凯（T’o Tlakai）！啊，我的母亲！
 
 ===Original===
 When I told her about her weaving; when we rode together that time, then she needed me, then I, too, was strong. We were happiest then, both of us. She is stronger; it is she who leads me.
@@ -8942,7 +8953,7 @@ She stared into the fire as she took a sip of liquor.
 “ ‘I am going to have a child. It is that man’s. He will not marry me.
 
 ===Chinese===
-“‘我有了身子。是那个男人的。他不会娶我。
+“‘我有了身子。是那个男人的。他不会娶我。’
 
 ===Original===
 “They were astonished; then the preacher looked angry. He called me bad. He asked what good all my training had done me; he called me ungrateful. He said a lot of things. If I had waited until he got through, his wife would have spoken, and they would have taken care of me, I think. But I was finding out that everyone said one thing and did another. The Jesus trail seemed to be a lie, too. I told him that. I threw his religion at him. Then he said all sorts of things about me, and ordered me out of his house.
@@ -9122,7 +9133,7 @@ She paused. “Roll me a cigarette.” She smoked it through, then resumed:
 “And I did not want to herd sheep and grow heavy and ugly early from work, as Navajo women do. I wanted much money, and then to go North and have children with you and stay beautiful until I am old, as American women do. I was foolish.
 
 ===Chinese===
-“再说，我也不想放羊，不想像纳瓦霍女人们那样，早早叫活计压得又粗笨又丑。我想要许多钱，然后到北方去，同你生儿育女，像美国女人那样，一直到老都保得住好看。我那时真傻。
+“再说，我也不想放羊，不想象纳瓦霍女人们那样，早早叫活计压得又粗笨又丑。我想要许多钱，然后到北方去，同你生儿育女，像美国女人那样，一直到老都保得住好看。我那时真傻。
 
 ===Original===
 “Then I saw your face in the window, and the world turned to ashes, and I knew that there were things that were worse than death. That is all, that is the truth. I have spoken.”
@@ -9738,7 +9749,7 @@ Then he saw her, standing on the other side of the fire. He started to his feet,
 This, too, became a discussion outside himself. The spirits of the dead are bad; if they walk, it is for destruction. She is different, she would come to protect him. She would lead him to some frightful end. But no one could imagine blue fire coming out of her eyes and mouth. It went on and on. There was an outline of something he had not seen before, it moved and he felt his scalp crawl. Then he let out a deep sigh and related. It was a bush, some little distance away. Dawn was coming.
 
 ===Chinese===
-这也成了身外的一场争论。死人的魂是凶的；它们若行走，是为了毁灭。她不同，她会来护着他。她会把他引到什么可怕的结局里去。可谁也想像不出她的眼睛和嘴里会喷出蓝火来。争了又争。有个他从未见过的东西的轮廓，它一动，他觉出头皮发麻。随后他深深叹了口气，定下神来。原来是一丛灌木，隔着一小段路。天快亮了。
+这也成了身外的一场争论。死人的魂是凶的；它们若行走，是为了毁灭。她不同，她会来护着他。她会把他引到什么可怕的结局里去。可谁也想象不出她的眼睛和嘴里会喷出蓝火来。争了又争。有个他从未见过的东西的轮廓，它一动，他觉出头皮发麻。随后他深深叹了口气，定下神来。原来是一丛灌木，隔着一小段路。天快亮了。
 
 ===Original===
 A little water and the clear sunshine revived him for a time, but soon he was tired and miserable again, listlessly occupying himself with gathering more firewood, bringing a branch at a time, setting aside without interest those that would do for making a sweat-bath. Later, he thought of that day as the day of treason. He protracted his occupation, being meticulous about finding all the wood in one section before moving to the next. He thought of the eventual bath, which should wash him clean of the taint of death; he wished it might wash out his mind. He thought that if he never had met her, he would be happy now, remembering Slender Hair riding by and telling him of the dance that was to be, remembering himself riding, singing, down to Tsé Lani, the firelight and that girl, remembering what chance, what meeting of eyes in a crowd, his uncle’s tactlessness, had put an end to a young man who had no cares.

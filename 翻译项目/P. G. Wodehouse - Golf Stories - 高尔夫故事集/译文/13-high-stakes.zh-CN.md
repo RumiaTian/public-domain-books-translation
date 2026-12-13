@@ -77,9 +77,6 @@ The young man’s jaw fell a couple of notches.
 
 ===Chinese===
 “行吧，”年轻人认命地说。“那就麻利点讲。”
-
----
-
 ===Original===
 It has been well said﻿—I think by the man who wrote the subtitles for *Cage-Birds of Society* (began the Oldest Member)﻿—that wealth does not always bring happiness. It was so with Bradbury Fisher, the hero of the story which I am about to relate. One of America’s most prominent tainted millionaires, he had two sorrows in life﻿—his handicap refused to stir from twenty-four and his wife disapproved of his collection of famous golf relics. Once, finding him crooning over the trousers in which Ouimet had won his historic replay against Vardon and Ray in the American Open, she had asked him why he did not collect something worthwhile like Old Masters or first editions.
 
@@ -103,9 +100,6 @@ The distressing episode had occurred in London, and he was now on his way back t
 
 ===Chinese===
 这桩痛心事故发生在伦敦，如今他把老婆留在英国继续度假，自己踏上了回纽约的归途。一路航程他郁郁寡欢、心不在焉；船上音乐会他被迫主持，有人听见他对事务长说，要是那位刚唱完《我在西部的小灰屋》（“My Little Grey Home in the West”）的所谓女高音竟有天大的胆子再来一段返场，他但愿她被一个高音绊一跤，扭断了脖子。
-
----
-
 ===Original===
 Such was Bradbury Fisher’s mood throughout the ocean journey, and it remained constant until he arrived at his palatial home at Goldenville, Long Island, where, as he sat smoking a moody after-dinner cigar in the Versailles drawing-room, Blizzard, his English butler, informed him that Mr. Gladstone Bott desired to speak to him on the telephone.
 
@@ -351,9 +345,6 @@ Bradbury Fisher passed his handkerchief over his streaming brow.
 
 ===Chinese===
 “就这么办吧，”他低声说。
-
----
-
 ===Original===
 The Jones baffy arrived that night, and for some hours Bradbury Fisher gloated over it with the unmixed joy of a collector who has secured the prize of a lifetime. Then, stealing gradually over him, came the realization of what he had done.
 
@@ -425,9 +416,6 @@ And then, in the small hours of the morning, as he tossed sleeplessly on his Lou
 
 ===Chinese===
 于是，凌晨时分，他在路易十五式（Louis Quinze）大床上翻来覆去睡不着，那颗巨人般的脑袋想出了一条妙计。
-
----
-
 ===Original===
 On the following afternoon he made his way to the clubhouse, and was informed that Bott was out playing a round with another millionaire of his acquaintance. Bradbury waited, and presently his rival appeared.
 
@@ -486,7 +474,7 @@ Bradbury Fisher’s eyes gleamed. His moment had come.
 “Luck?” he said. “What do you mean, luck? Luck has nothing to do with it. You’re always beefing about your luck. The trouble with you is that you play rottenly.
 
 ===Chinese===
-“运气？”他说。“你讲什么运气？跟运气半点关系没有。你老是在那儿嘟囔运气不好。你的毛病是打得稀烂。
+“运气？”他说。“你讲什么运气？跟运气半点关系没有。你老是在那儿嘟囔运气不好。你的毛病是打得稀烂。”
 
 ===Original===
 “What?”
@@ -631,14 +619,11 @@ It seemed to him that his troubles were over. Like all twenty-four handicap men,
 
 ===Chinese===
 在他看来，麻烦算是解决了。天下二十四点差点的球手一个样，个个都信心十足，笃定能击败其余所有二十四点差点的球手。至于格拉德斯通·博特，他知道自己只要能把此人诱出会所，随时可以开膛破肚。
-
----
-
 ===Original===
 Nevertheless, as he breakfasted on the morning of the fateful match, Bradbury Fisher was conscious of an unwonted nervousness. He was no weakling. In Wall Street his phlegm in moments of stress was a byword. On the famous occasion when the B. and G. crowd had attacked C. and D., and in order to keep control of L. and M. he had been compelled to buy so largely of S. and T., he had not turned a hair. And yet this morning, in endeavouring to prong up segments of bacon, he twice missed the plate altogether and on a third occasion speared himself in the cheek with his fork. The spectacle of Blizzard, so calm, so competent, so supremely the perfect butler, unnerved him.
 
 ===Chinese===
-尽管如此，到了决定命运那场比赛的早晨，布拉德伯里·费希尔吃早饭时仍觉出一阵反常的心慌。他并非软弱之辈。在华尔街，危急关头的沉着冷静是他的美谈。当年 B. and G. 集团围攻 C. and D.，他为保住 L. and M. 的控制权被迫大手笔吃进 S. and T.，他眉毛都没动一根。可今天早晨，他叉培根片愣是两次整个叉空了盘子，第三次更一叉子叉进了自己腮帮子。布利扎德那副气度——如此沉静，如此干练，如此登峰造极的完美管家——叫他心神不宁。
+尽管如此，到了决定命运那场比赛的早晨，布拉德伯里·费希尔吃早饭时仍觉出一阵反常的心慌。他并非软弱之辈。在华尔街，危急关头的沉着冷静是他的美谈。当年 B 与 G 集团围攻 C 与 D，他为保住 L 与 M 的控制权被迫大手笔吃进 S 与 T，他眉毛都没动一根。可今天早晨，他叉培根片愣是两次整个叉空了盘子，第三次更一叉子叉进了自己腮帮子。布利扎德那副气度——如此沉静，如此干练，如此登峰造极的完美管家——叫他心神不宁。
 
 ===Original===
 “I am jumpy today, Blizzard,” he said, forcing a laugh.
@@ -729,9 +714,6 @@ Gladstone Bott was awaiting him on the first tee, in company with two caddies. A
 
 ===Chinese===
 格拉德斯通·博特已在一号发球台候着他，身边带着两名球童。寒暄一句，抛一枚硬币，格拉德斯通·博特赢得先开球权，跨步上场，开始了这场较量。
-
----
-
 ===Original===
 Although there are, of course, endless subspecies in their ranks, not all of which have yet been classified by science, twenty-four handicap golfers may be stated broadly to fall into two classes, the dashing and the cautious﻿—those, that is to say, who endeavour to do every hole in a brilliant one and those who are content to win with a steady nine. Gladstone Bott was one of the cautious brigade. He fussed about for a few moments like a hen scratching gravel, then with a stiff quarter-swing sent his ball straight down the fairway for a matter of seventy yards, and it was Bradbury Fisher’s turn to drive.
 
@@ -785,9 +767,6 @@ The seventh was a short hole, guarded by two large bunkers between which ran a n
 
 ===Chinese===
 “差点没进，”格拉德斯通·博特说着，深深吸了一口气。
-
----
-
 ===Original===
 Bradbury Fisher looked out upon a world that swam and danced before his eyes. He had not been prepared for this sort of thing. The way things were shaping, he felt that it would hardly surprise him now if the cups were to start jumping up and snapping at Bott’s ball like starving dogs.
 
@@ -871,9 +850,6 @@ The thirteenth and fourteenth were halved, but Bradbury, driving another long ba
 
 ===Chinese===
 第十三、十四洞双双言和，而布拉德伯里又开出一记长球，拿下第十五洞，将比分扳平。
-
----
-
 ===Original===
 It seemed to Bradbury Fisher, as he took his stand on the sixteenth tee, that he now had the situation well in hand. At the thirteenth and fourteenth his drive had flickered, but on the fifteenth it had come back in all its glorious vigour and there appeared to be no reason to suppose that it had not come to stay. He recollected exactly how he had done that last colossal slosh, and he now prepared to reproduce the movements precisely as before. The great thing to remember was to hold the breath on the backswing and not to release it before the moment of impact. Also, the eyes should not be closed until late in the downswing. All great golfers have their little secrets, and that was Bradbury’s.
 
@@ -891,9 +867,6 @@ When he opened his eyes, they fell upon a horrid spectacle. Either he had closed
 
 ===Chinese===
 等他睁开眼，一幕惨象映入眼帘。不是眼睛闭得太早，就是气吐得太急——总之不知何故，那颗本该正南直去的球，正全速朝南南东方向飞驰。就在他凝望之际，球划出一道弧线落向地面，栽进了一块他平生钻过的最拒人于千里之外的长草区。而他，可是个在无数长草区里泡过大把光阴的人。
-
----
-
 ===Original===
 Leaving Gladstone Bott to continue his imitation of a spavined octogenarian rolling peanuts with a toothpick, Bradbury Fisher, followed by his caddie, set out on the long trail into the jungle.
 
@@ -934,7 +907,7 @@ Bradbury Fisher gazed upon the caddie, whom until now he had not had any occasio
 The caddie was not a boy. He was a man, apparently in the middle forties, with bushy eyebrows and a walrus moustache; and there was something about his appearance which suggested to Bradbury that here was a kindred spirit. He reminded Bradbury a little of Spike Huggins, the safe-blower, who had been a member of his frat at Sing-Sing. It seemed to him that this caddie could be trusted in a delicate matter involving secrecy and silence. Had he been some babbling urchin, the risk might have been too great.
 
 ===Chinese===
-这球童并非少年。是个男子，看摸样四十开外，浓眉，蓄两撇海象胡；他相貌上有某种东西向布拉德伯里暗示：眼前这是位同道中人。他让布拉德伯里隐约想起开保险柜的斯派克·哈金斯（Spike Huggins），当年在新新监狱他俩同属一个兄弟会。这样一位球童，布拉德伯里觉得，凡涉及保密与缄默的细密勾当，尽可托付。倘若换个喋喋不休的小猴崽子，风险兴许就太大了。
+这球童并非少年。是个男子，看模样四十开外，浓眉，蓄两撇海象胡；他相貌上有某种东西向布拉德伯里暗示：眼前这是位同道中人。他让布拉德伯里隐约想起开保险柜的斯派克·哈金斯（Spike Huggins），当年在新新监狱他俩同属一个兄弟会。这样一位球童，布拉德伯里觉得，凡涉及保密与缄默的细密勾当，尽可托付。倘若换个喋喋不休的小猴崽子，风险兴许就太大了。
 
 ===Original===
 “Caddie,” said Bradbury.
@@ -1222,10 +1195,7 @@ Bradbury Fisher covered his face with his hands and uttered a hollow groan.
 “My match,” said Gladstone Bott, with vindictive triumph. “I’ll trouble you to deliver that butler to me f.o.b. at my residence not later than noon tomorrow. Oh, yes, and I was forgetting. You owe me three railroads.”
 
 ===Chinese===
-“比赛是我的了，”格拉德斯通·博特说，挟着泄愤般的得意。“那就劳您大驾，明日正午之前，把那位管家按 f.o.b.（离岸交货）条件送到舍下。哦对了，差点忘了。你还欠我三条铁路。”
-
----
-
+“比赛是我的了，”格拉德斯通·博特说，挟着泄愤般的得意。“那就劳您大驾，明日正午之前，把那位管家按离岸交货（f.o.b.）条件送到舍下。哦对了，差点忘了。你还欠我三条铁路。”
 ===Original===
 Blizzard, dignified but kindly, met Bradbury in the Byzantine hall on his return home.
 
@@ -1327,9 +1297,6 @@ He wondered dully what had caused her change of plans, and came to the conclusio
 
 ===Chinese===
 “好的，先生，”布利扎德说。
-
----
-
 ===Original===
 For a man with anything on his mind, any little trouble calculated to affect the joie de vivre, there are few spots less cheering than the Customs sheds of New York. Draughts whistle dismally there﻿—now to, now fro. Strange noises are heard. Customs officials chew gum and lurk grimly in the shadows like tigers awaiting the luncheon-gong. It is not surprising that Bradbury’s spirits, low when he reached the place, should have sunk to zero long before the gangplank was lowered and the passengers began to stream down it.
 
@@ -1544,7 +1511,7 @@ Bradbury Fisher reeled.
 Bradbury Fisher was thinking﻿—and for the first time in a week without agony.
 
 ===Chinese===
-布拉德伯里·费希尔正在想——而且一周以来头一回，想得不痛不痒。
+布拉德伯里·费希尔正在想——而且一周以来头一回，想得毫不痛苦。
 
 ===Original===
 “Evangeline,” he said, gravely, “this is awkward.”

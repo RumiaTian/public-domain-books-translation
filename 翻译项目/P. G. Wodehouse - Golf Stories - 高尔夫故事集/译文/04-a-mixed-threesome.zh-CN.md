@@ -101,9 +101,6 @@ I saw the girl’s eyes flash, and there came into her face that peculiar set ex
 
 ===Chinese===
 我看见姑娘的眼睛寒光一闪，她脸上掠过那种已婚男人都认得的、独特的僵硬神情。转瞬即逝，但它给我的思索素材，足够我从她家门口一路想到自家门口，再想进夜的静更深处。我是喜欢莫蒂默·斯特吉斯的，而我能像一次收费两基尼的看手相先生端详他的手掌那样，清清楚楚看见前面的祸事。世上还有跟莫蒂默翻译的那句斯瓦希里谚语一样明智的谚语，其中顶明智的一条，是那句古怪的东伦敦老话——它在一代代街头果贩中间口耳相传，午夜时分在卖海螺佬的棚子里被压低嗓门念叨——“千万别把你家娘们儿介绍给兄弟。”这七个词里，装着千古的智慧。我把未来看得一清二楚。莫蒂默先用朋友浪漫生涯的故事烧旺了贝蒂的想象，末了又添一把火，把他宣传成仇女之人——此后除了那件事，还能有什么别的结局？他简直不如当场就把戒指要回去。我为莫蒂默心都揉碎了。
-
----
-
 ===Original===
 I happened to call at his house on the second evening of the explorer’s visit, and already the mischief had been done.
 
@@ -199,9 +196,6 @@ I could bear no more. I am a tenderhearted man, and I made some excuse and got a
 
 ===Chinese===
 我再也听不下去了。我是个心软的人，便寻了个由头脱身走了。从姑娘脸上的神情看，要不了几天，她就会把一颗心交到这位浪漫的新客手里。
-
----
-
 ===Original===
 As a matter of fact, it was on the following afternoon that she called on me and told me that the worst had happened. I had known her from a child, you understand, and she always confided her troubles to me.
 
@@ -555,9 +549,6 @@ She was silent for a moment, and her glance fell on the carpet. That, however, d
 
 ===Chinese===
 “回见，”我答道，“明天六点半我同莫蒂默碰头。八点前后，你就在府上候着我们吧。”
-
----
-
 ===Original===
 Mortimer was punctual at the tryst next morning. When I reached the tenth tee he was already there. We exchanged a brief greeting and I handed him a driver, outlined the essentials of grip and swing, and bade him go to it.
 
@@ -628,19 +619,19 @@ He seemed reassured, and began to address the ball. Then he paused again.
 “Isn’t there something you say before you start?” he asked. “ ‘Five,’ or something?”
 
 ===Chinese===
-“开打之前，是不是得喊一声什么？”他问。“‘Five（五）’，还是怎么的？”
+“开打之前，是不是得喊一声什么？”他问。“‘五（Five）’，还是怎么的？”
 
 ===Original===
 “You may say ‘Fore!’ if it makes you feel any easier. But it isn’t necessary.”
 
 ===Chinese===
-“你要是喊一声‘Fore!（看球）’心里能踏实些，倒也不妨喊。不过并无必要。”
+“你要是喊一声‘看球！（Fore!）’心里能踏实些，倒也不妨喊。不过并无必要。”
 
 ===Original===
 “If I am going to learn this silly game,” said Mortimer, firmly, “I am going to learn it *right*. Fore!”
 
 ===Chinese===
-“我既然要学这个傻游戏，”莫蒂默斩钉截铁地说，“就非把它学*到位*不可。Fore！”
+“我既然要学这个傻游戏，”莫蒂默斩钉截铁地说，“就非把它学*到位*不可。看球！（Fore!）”
 
 ===Original===
 I watched him curiously. I never put a club into the hand of a beginner without something of the feeling of the sculptor who surveys a mass of shapeless clay. I experience the emotions of a creator. Here, I say to myself, is a semi-sentient being into whose soulless carcass I am breathing life. A moment before, he was, though technically living, a mere clod. A moment hence he will be a golfer.
@@ -887,9 +878,6 @@ He broke off and fell into a reverie.
 
 ===Chinese===
 他收住话头，坠入了遐想。
-
----
-
 ===Original===
 From this point onward Mortimer Sturgis proved the truth of what I said to you about the perils of taking up golf at an advanced age. A lifetime of observing my fellow-creatures has convinced me that Nature intended us all to be golfers. In every human being the germ of golf is implanted at birth, and suppression causes it to grow and grow till﻿—it may be at forty, fifty, sixty﻿—it suddenly bursts its bonds and sweeps over the victim like a tidal wave. The wise man, who begins to play in childhood, is enabled to let the poison exude gradually from his system, with no harmful results. But a man like Mortimer Sturgis, with thirty-eight golfless years behind him, is swept off his feet. He is carried away. He loses all sense of proportion. He is like the fly that happens to be sitting on the wall of the dam just when the crack comes.
 
@@ -913,9 +901,6 @@ His golf library kept pace with his collection of clubs. He bought all the stand
 
 ===Chinese===
 他的高尔夫书库同球杆收藏齐头并进。经典著作他买了个遍，高尔夫报刊他订了个全；后来他在一本杂志上读到一小段，说前业余冠军哈钦斯先生（Mr. Hutchings）年过四十方才起步，而他那场决赛的对手 S. H. 弗莱先生（Mr. S. H. Fry）三十五岁以前连球杆都没摸过——他当即把这段话誊上上等羊皮纸，配上镜框，挂在剃须镜旁边。
-
----
-
 ===Original===
 And Betty, meanwhile? She, poor child, stared down the years into a bleak future, in which she saw herself parted forever from the man she loved, and the golf-widow of another for whom﻿—even when he won a medal for lowest net at a weekly handicap with a score of a hundred and three minus twenty-four﻿—she could feel nothing warmer than respect. Those were dreary days for Betty. We three﻿—she and I and Eddie Denton﻿—often talked over Mortimer’s strange obsession. Denton said that, except that Mortimer had not come out in pink spots, his symptoms were almost identical with those of the dreaded *mongo-mongo*, the scourge of the West African hinterland. Poor Denton! He had already booked his passage for Africa, and spent hours looking in the atlas for good deserts.
 
@@ -1137,9 +1122,6 @@ Betty Weston drew herself up. Her face was hard.
 
 ===Chinese===
 “戒指还你！”她说罢，一阵风似的卷出了房间。
-
----
-
 ===Original===
 For a moment after she had gone Mortimer remained very still, looking at the glistening circle in his hand. I stole across the room and patted his shoulder.
 
@@ -1222,10 +1204,7 @@ There was a silence.
 “And yet﻿—” he said, at last, in a low voice. He paused. An odd, bright look had come into his eyes. He seemed suddenly to be himself again, the old, happy Mortimer Sturgis I had known so well. “And yet,” he said, “who knows? Perhaps it is all for the best. They might all have turned out tennis-players!” He raised his niblick again, his face aglow. “Playing thirteen!” he said. “I think the game here would be to chip out through the door and work round the clubhouse to the green, don’t you?”
 
 ===Chinese===
-“可是——”他终于低声开了口。他顿了顿。眼里透出一种异样的亮光。他似乎霎时恢复了本色，又成了那个我熟得不能再熟的、快活的莫蒂默·斯特吉斯。“可是，”他说，“谁知道呢？没准儿这样再好不过。他们兴许一个个全长成了网球选手呢！”他重新举起尼布利克，容光焕发。“打第十三杆喽！”他说。“我琢磨这儿最聪明的打法，是切出门去，绕过会馆奔果岭，你说呢？”
-
----
-
+“可是——”他终于低声开了口。他顿了顿。眼里透出一种异样的亮光。他似乎霎时恢复了本色，又成了那个我熟得不能再熟的、快活的莫蒂默·斯特吉斯。“可是，”他说，“谁知道呢？没准儿这样再好不过。他们兴许一个个全长成了网球选手呢！”他重新举起尼布利克，容光焕发。“打第十三杆喽！”他说。“我琢磨这儿最聪明的打法，是切出门去，绕过会所奔果岭，你说呢？”
 ===Original===
 Little remains to be told. Betty and Eddie have been happily married for years. Mortimer’s handicap is now down to eighteen, and he is improving all the time. He was not present at the wedding, being unavoidably detained by a medal tournament; but, if you turn up the files and look at the list of presents, which were both numerous and costly, you will see﻿—somewhere in the middle of the column, the words:
 

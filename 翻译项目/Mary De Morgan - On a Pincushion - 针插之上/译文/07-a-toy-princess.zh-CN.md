@@ -172,7 +172,7 @@ Into this shop Taboret flew; and as she was well known there as a good customer,
 “Well, under those circumstances,” said the wizard, “I will do it for four cat’s footfalls, two fish’s screams, and two swan’s songs.”
 
 ===Chinese===
-“好吧，既然这样，”巫师说，“四声猫的脚步、两声鱼的尖叫，再加两支天鹅的歌，我就给您做。”
+“好吧，既然这样，”巫师说，“四声猫的脚步声、两声鱼的尖叫，再加两支天鹅的歌，我就给您做。”
 
 ===Original===
 “It is too much,” cried Taboret. “I’ll give you the footfalls and the screams, but to ask for swans’ songs!”
@@ -592,7 +592,7 @@ If she spoke or moved they looked shocked, and at last she was so frightened and
 And all the ladies disliked poor Ursula, and soon showed her their dislike. Before the end of the week, when Taboret was to return, she had grown quite thin and pale, and seemed afraid of speaking above a whisper.
 
 ===Chinese===
-女官们个个讨厌可怜的厄休拉，不多久便把厌烦摆在了脸上。还没到一个礼拜，也就是塔博蕾快回来的时候，她已经变得又瘦又白，说起话来连比耳语高一点的声气都不敢了。
+女官们个个讨厌可怜的厄休拉，不多久便把厌烦摆在了脸上。还没到一个礼拜，也就是塔博蕾快回来的时候，她已经变得形容消瘦、面色苍白，说起话来连比耳语高一点的声气都不敢了。
 
 ===Original===
 “Why, what is wrong?” cried Taboret, when she returned and saw how much poor Ursula had changed. “Don’t you like being here? Aren’t they kind to you?”

@@ -16,7 +16,7 @@ His face was turned in the opposite direction when we came up with him. He was f
 
 第二个错——这一条几乎立刻就得到了证实——是把厄克里奇带了去。其实谈不上我带他，倒不如说是甩他不掉。第二天早晨七点三刻，他在屋外碎石道上同我碰头，身上一件晦暗的雨衣，敞开一晃，露出里面一条紫色泳裤。我承认，我的心往下一沉。不幸的是，我劝他别陪同前往的一切努力，都被他归因于一种情有可原的紧张——用他的话说，怯场了。
 
-“振作点，小老弟！”他打气似的吼道，“这我早料到了。冥冥中似有什么告诉我，事到临头你准会泄气。有你老马这样的汉子在身边，你运气真是好极了。哼，你要是孤身一人，半句整话也说不出口，只会干瞪着人家，嗷嗷干嚎。可有我跟着你呢，小老弟，我跟着你呢。你的话头一断，只管指望我给它续上。”
+「振作点，小老弟！」他打气似的吼道，「这我早料到了。冥冥中似有什么告诉我，事到临头你准会泄气。老马，有我这样的汉子在你身边，你运气真是好极了。哼，你要是孤身一人，半句整话也说不出口，只会干瞪着人家，嗷嗷干嚎。可有我跟着你呢，小老弟，我跟着你呢。你的话头一断，只管指望我给它续上。」
 
 于是事情便成了这样：到了科布防波堤，远远望见教授那颗灰白的脑袋在水面起伏，我们纵身入水，朝他疾游过去。
 
@@ -38,11 +38,11 @@ He expelled the last remnant of water from his mouth with a wrathful splutter, a
 
 他怒气冲冲地喷溅着，吐出口中最后一点残水，用手背抹了抹眼睛。迎上他的目光时，我承认心里微微发怵。厄克里奇在后方像头大海豹似的识趣地扑腾，这一景象也没能减轻我的不安。厄克里奇至今一言未发。他入水时姿势拍得极平，我想他那口气还没缓回来。他那副神气，是打算先适应了环境，再放心开口的人。
 
-“这水温宜人极了。”我说。
+「这水温宜人极了。」我说。
 
-“哦，是你！”教授说；他这口气热络不热络，我骗不了自己。厄克里奇在近海处大声喷了个响鼻。教授猛地转身，仿佛急于一睹这海洋奇观；他发出的那声恼怒的咕噜表明，他对厄克里奇也无好感。我自己对厄克里奇也无好感。我巴不得他没来。厄克里奇一入水，便有失体统。我觉得他坏了我的事。
+「哦，是你！」教授说；他这口气热络不热络，我骗不了自己。厄克里奇在近海处大声喷了个响鼻。教授猛地转身，仿佛急于一睹这海洋奇观；他发出的那声恼怒的咕噜表明，他对厄克里奇也无好感。我自己对厄克里奇也无好感。我巴不得他没来。厄克里奇一入水，便有失体统。我觉得他坏了我的事。
 
-“您今早游得真是漂亮。”我锲而不舍地续道，深谙一钱奉承抵得上一磅雄辩的道理。“倘若，”我又补一句，“您容我直言的话。”
+「您今早游得真是漂亮。」我锲而不舍地续道，深谙一钱奉承抵得上一磅雄辩的道理。「倘若，」我又补一句，「您容我直言的话。」
 
 ===Original===
 “I will not!” he snapped. “I﻿—” here a small wave, noticing that his mouth was open, stepped in. “I wish,” he resumed warmly, “as I said in me letter, to have nothing to do with you. I consider that ye’ve behaved in a manner that can only be described as abominable, and I will thank you to leave me alone.”
@@ -56,15 +56,15 @@ He expelled the last remnant of water from his mouth with a wrathful splutter, a
 “Go to the devil!” said the professor. “I wish to have nothing to do with either of you. I should be glad if you would cease this persecution. Persecution, sir!”
 
 ===Chinese===
-“不容！”他厉声道。“俺——”话音未落，一个小浪见他的嘴张着，便进去了。“俺希望，”他热烈地续道，“正像俺信里说的，同您一刀两断。俺认为您的行径，只能用恶劣透顶来形容，请您行行好，离俺远点。”
+「不容！」他厉声道。「我——」话音未落，一个小浪见他的嘴张着，便进去了。「我希望，」他热烈地续道，「正像我信里说的，同您一刀两断。我认为您的行径，只能用恶劣透顶来形容，请您行行好，离我远点。」
 
-“可是请容我——”
+「可是请容我——」
 
-“俺不会容您，先生。俺什么都容不得您。俺已经成了全镇的笑柄、笑料，先生，这还不够吗？俺只想安安静静游个泳，您还要这般追赶？”
+「我不会容您，先生。我什么都容不得您。我已经成了全镇的笑柄、笑料，先生，这还不够吗？我只想安安静静游个泳，您还要这般追赶？」
 
-“行了，老弟，老弟，”厄克里奇把一只大手搭上他的肩膀，“这话可就重了！讲点道理！想好了再开口。您哪里知道……”
+「行了，老弟，老弟，」厄克里奇把一只大手搭上他的肩膀，「这话可就重了！讲点道理！想好了再开口。您哪里知道……」
 
-“见鬼去吧！”教授说，“俺跟你们俩哪一个都两不相干。你们若肯停止这场迫害，俺感激不尽。迫害，先生！”
+「见鬼去吧！」教授说，「我跟你们俩哪一个都两不相干。你们若肯停止这场迫害，我感激不尽。迫害，先生！」
 
 ===Original===
 His remarks, which I have placed on paper as if they were continuous and uninterrupted, were punctuated in reality by a series of gasps and puffings, as he received and ejected the successors of the wave he had swallowed at the beginning of our little chat. The art of conducting conversation while in the water is not given to every swimmer. This he seemed to realise, for, as if to close the interview, he proceeded to make his way as quickly as he could to the shore. Unfortunately, his first dash brought him squarely up against Ukridge, who, not having expected the collision, clutched wildly at him and took him below the surface again. They came up a moment later on the worst terms.
@@ -80,13 +80,13 @@ His remarks, which I have placed on paper as if they were continuous and uninter
 ===Chinese===
 他这些话，我在纸上写得仿佛一气呵成、绝无中断，实际上却让一阵阵喘息与喷气打着标点——他刚把开场那口浪吞下去，又接连收进吐出它的后继者们。在水里同时进行谈话的艺术，并非人人皆能。他似乎也明白这一点，因为像是要结束会晤似的，他开始竭尽全力往岸边游。不幸，他头一个冲刺便正正撞上厄克里奇；后者没提防这场相撞，慌乱中一把死抱住他，又把他按到了水面之下。片刻后两人浮上来时，关系已坏到了极点。
 
-“您是想淹死俺吗，先生？”教授喝道。
+「您是想淹死我吗，先生？」教授喝道。
 
-“我亲爱的老马，”厄克里奇委屈地说，“这可有点冤。您也该看看自己往哪儿游。”
+「我亲爱的老马，」厄克里奇委屈地说，「这可有点冤。您也该看看自己往哪儿游。」
 
-“是您抱住了俺！”
+「是您抱住了我！」
 
-“您杀了我个措手不及，老弟。请打消您在打水球的错觉。”
+「您杀了我个措手不及，老弟。请打消您在打水球的错觉。」
 
 ===Original===
 “But, professor,” I said, joining the group and treading water, “one moment.”
@@ -100,15 +100,15 @@ I was growing annoyed with the man. I could have ducked him, but for the reflect
 “But he has lots to say to you,” said Ukridge. “Now’s the time, old horse,” he added encouragingly to me. “Spill the news!”
 
 ===Chinese===
-“可是，教授，”我加入这堆人，踩着水说，“请稍等片刻。”
+「可是，教授，」我加入这堆人，踩着水说，「请稍等片刻。」
 
 我对这个人渐渐光火。我本可以把他按到水里涮一涮，只是转念一想：这样做，恐怕无助于增进我求得他准婚的前景。
 
-“可是，教授，”我说，“稍等片刻。”
+「可是，教授，」我说，「稍等片刻。」
 
-“走开，先生！俺跟您无话可说。”
+「走开，先生！我跟您无话可说。」
 
-“可他跟您有的是话说，”厄克里奇道，“正是时候，老马，”他又给我打气，“把好消息抖出来！”
+「可他跟您有的是话说，」厄克里奇道，「正是时候，老马，」他又给我打气，「把好消息抖出来！」
 
 ===Original===
 Without preamble I gave out the text of my address.
@@ -124,13 +124,13 @@ The professor went under as if he had been seized with cramp. It was a little tr
 ===Chinese===
 我开门见山，端出了我演讲的正文。
 
-“我爱您的女儿菲莉斯，德里克先生。她也爱我。实际上，我们已经订了婚。”
+「我爱您的女儿菲莉斯，德里克先生。她也爱我。实际上，我们已经订了婚。」
 
-“措辞妙极了，小老弟。”厄克里奇赞许道。
+「措辞妙极了，小老弟。」厄克里奇赞许道。
 
 教授沉了下去，仿佛突然抽了筋。同人讲理，而这个人你又没把握担保他哪一刻不待在水下，未免有点折磨人。这容易折损雄辩的流畅。再精彩的论证，听众讲到一半突然没影了，也是白搭。
 
-“咬住不放，老马，”厄克里奇说，“我看你要马到成功了。”
+「咬住不放，老马，」厄克里奇说，「我看你要马到成功了。」
 
 ===Original===
 I stuck to it.
@@ -146,11 +146,11 @@ My reply was more gentlemanly, more courteous, on a higher plane altogether.
 ===Chinese===
 我咬住了不放。
 
-“德里克先生，”等他的头冒出来，我说，“您自然是大吃一惊。”
+「德里克先生，」等他的头冒出来，我说，「您自然是大吃一惊。」
 
-“换谁都得惊，”厄克里奇说，“我们不怪您。”他宽宏大量地补了一句。
+「换谁都得惊，」厄克里奇说，「我们不怪您。」他宽宏大量地补了一句。
 
-“你——你——你——”大剂量的水非但没给教授降温，反而似乎叫他愈烧愈旺。“你这无法无天的恶棍！”
+「你——你——你——」大剂量的水非但没给教授降温，反而似乎叫他愈烧愈旺。「你这无法无天的恶棍！」
 
 我的回话则更有君子之风，更加谦恭有礼，格调整体高出一筹。
 
@@ -166,15 +166,15 @@ From his remarks I gathered that we could not. I continued. I was under the unfo
 “I learned last night that she loved me. But she will not marry me without your consent. Stretch your arms out straight from the shoulders and fill your lungs well and you can’t sink. So I have come this morning to ask for your consent.”
 
 ===Chinese===
-我动听地说：“过去的，咱们就不能让它过去吗？”
+我动听地说：「过去的，咱们就不能让它过去吗？」
 
 从他的话里我听出：不能。我继续讲。我不幸不得不压缩讲稿。没法像指望的那样纵情挥洒，因为时间是重要考量。照他眼下这个灌水速率，要不了多久，教授就不可避免要泡胀沉底了。
 
-“我自初见令嫒，”我语速飞快地说，“便一往情深……”
+「我自初见令嫒，」我语速飞快地说，「便一往情深……」
 
-“而且他是条顶好的汉子，”厄克里奇插话道，“拔尖的那种。我认识他多年了。您会喜欢他的。”
+「而且他是条顶好的汉子，」厄克里奇插话道，「拔尖的那种。我认识他多年了。您会喜欢他的。」
 
-“我昨夜得知她也爱我。但没有您的应允，她不肯嫁我。把双臂从肩头平直伸出，吸满两肺，您就沉不下去。所以我今早前来，求您应允。”
+「我昨夜得知她也爱我。但没有您的应允，她不肯嫁我。把双臂从肩头平直伸出，吸满两肺，您就沉不下去。所以我今早前来，求您应允。」
 
 ===Original===
 “Give it!” advised Ukridge. “Couldn’t do better. A very sound fellow. Pots of money, too. At least he will have when he marries.”
@@ -188,13 +188,13 @@ From his remarks I gathered that we could not. I continued. I was under the unfo
 He reappeared some few feet to the left. I swam up, and resumed.
 
 ===Chinese===
-“答应了吧！”厄克里奇进言道，“再好不过了。一个非常靠谱的汉子。钱也多得是。至少他一结婚就有了。”
+「答应了吧！」厄克里奇进言道，「再好不过了。一个非常靠谱的汉子。钱也多得是。至少他一结婚就有了。」
 
-“我知道近来我们处得不睦。千万老天在上，别开口说话，不然要沉的。错处，”我宽宏地说，“在我……”
+「我知道近来我们处得不睦。千万老天在上，别开口说话，不然要沉的。错处，」我宽宏地说，「在我……」
 
-“说得好。”厄克里奇说。
+「说得好。」厄克里奇说。
 
-“可等您听完我的解释，我确信您会原谅我。瞧，我说什么来着。”
+「可等您听完我的解释，我确信您会原谅我。瞧，我说什么来着。」
 
 他在左边几英尺外重新露头。我游过去，接着讲。
 
@@ -210,15 +210,15 @@ He reappeared some few feet to the left. I swam up, and resumed.
 “You see what a fix I was in, don’t you? Keep your arms well out. I thought for hours and hours, to try and find some means of bringing about a reconciliation. You wouldn’t believe how hard I thought.”
 
 ===Chinese===
-“那日小宴之后，您拂袖而去——”
+「那日小宴之后，您拂袖而去——」
 
-“改天夜里请再来，”厄克里奇热忱地说，“路过就好，随时光临。”
+「改天夜里请再来，」厄克里奇热忱地说，「路过就好，随时光临。」
 
-“……您可把我置于十分难堪的境地了。我爱令嫒爱得神魂颠倒，而只要您还抱着拂袖而去时的心绪，我就休想寻到机会向她吐露心迹。”
+「……您可把我置于十分难堪的境地了。我爱令嫒爱得神魂颠倒，而只要您还抱着拂袖而去时的心绪，我就休想寻到机会向她吐露心迹。」
 
-“吐露心迹，用得好，”厄克里奇赞许道，“干净利落。”
+「吐露心迹，用得好，」厄克里奇赞许道，「干净利落。」
 
-“您明白我处境多尴尬，对不对？两臂尽管摊开。我左思右想了许多个钟头，想找出一条重修旧好的路子。我费的那番脑子，您都不会信。”
+「您明白我处境多尴尬，对不对？两臂尽管摊开。我左思右想了许多个钟头，想找出一条重修旧好的路子。我费的那番脑子，您都不会信。」
 
 ===Original===
 “Got as thin as a corkscrew,” said Ukridge.
@@ -232,13 +232,13 @@ He reappeared some few feet to the left. I swam up, and resumed.
 Here I paused, and he seized the opportunity to curse me﻿—briefly, with a wary eye on an incoming wavelet.
 
 ===Chinese===
-“人都想瘦成了一根开瓶钻。”厄克里奇说。
+「人都想瘦成了一根开瓶钻。」厄克里奇说。
 
-“末了，一天早晨我在科布防波堤上，望见您在垂钓，忽然灵光一闪……”
+「末了，一天早晨我在科布防波堤上，望见您在垂钓，忽然灵光一闪……」
 
-“那种滋味您是懂的。”厄克里奇说。
+「那种滋味您是懂的。」厄克里奇说。
 
-“……灵光一闪：最好的法子，莫过于安排一场小小的翻船事故。我满有把握，准能把您救起来。”
+「……灵光一闪：最好的法子，莫过于安排一场小小的翻船事故。我满有把握，准能把您救起来。」
 
 讲到这里我停了停，他抓住机会咒骂了我一顿——简短有力，还提防地瞟着一记涌来的小浪。
 
@@ -254,15 +254,15 @@ He managed to slip past me, and made for the shore.
 “Look at the thing from the standpoint of a philosopher, old horse,” urged Ukridge, splashing after him. “The fact that the rescue was arranged oughtn’t to matter. I mean to say, you didn’t know it at the time, so, relatively, it was not, and you were genuinely saved from a watery grave and all that sort of thing.”
 
 ===Chinese===
-“若不是上天的安排深不可测——它有个癖好，专爱把一切都掀翻——本来万事大吉。实际上，在您察觉之前，一切本已大吉。”
+「若不是上天的安排深不可测——它有个癖好，专爱把一切都掀翻——本来万事大吉。实际上，在您察觉之前，一切本已大吉。」
 
-“向来如此，”厄克里奇怃然道，“向来如此。”
+「向来如此，」厄克里奇怃然道，「向来如此。」
 
-“你这小恶棍！”
+「你这小恶棍！」
 
 他从我身边挣脱滑过，直奔岸去。
 
-“从哲学家的角度看看这事，老马，”厄克里奇一路泼着水追劝，“救援是预先安排的，这一节无关宏旨。我是说，您当时并不知道，所以，相对而言，它就不算数；您可是货真价实地被人从水坟里救了出来，如此等等。”
+「从哲学家的角度看看这事，老马，」厄克里奇一路泼着水追劝，「救援是预先安排的，这一节无关宏旨。我是说，您当时并不知道，所以，相对而言，它就不算数；您可是货真价实地被人从水坟里救了出来，如此等等。」
 
 ===Original===
 I had not imagined Ukridge capable of such an excursion into metaphysics. I saw the truth of his line of argument so clearly that it seemed to me impossible for anyone else to get confused over it. I had certainly pulled the professor out of the water, and the fact that I had first caused him to be pushed in had nothing to do with the case. Either a man is a gallant rescuer or he is not a gallant rescuer. There is no middle course. I had saved his life﻿—for he would certainly have drowned if left to himself﻿—and I was entitled to his gratitude. That was all there was to be said about it.
@@ -280,11 +280,11 @@ He stamped angrily, and his bare foot came down on a small, sharp pebble. With a
 
 这些道理，厄克里奇和我一边游，一边竭力阐明白。可是，不知是他吞下的海水钝化了教授平日敏锐的智力，还是我们陈述案情的功力太弱，事实是：他踏上沙滩时，依然是个未被说服的人。
 
-“那么可否认为，”我说，“您的反对已经撤销？您应允了？”
+「那么可否认为，」我说，「您的反对已经撤销？您应允了？」
 
 他怒冲冲一跺脚，光脚板正踩上一颗小而尖的卵石。他短短惊呼一声，一手攥住脚，单腿蹦上了海滩。蹦跳之间，他发布了最后通牒。做父亲的用这般姿势打发求婚者，有案可稽的，恐怕仅此一例。
 
-“您不可以！”他嚷道，“您什么都不可以认为。俺的反对从未这般斩钉截铁。您把俺扣在水里，先生，扣得俺都发青了，先生，冻得发青，就为听俺此生所闻最荒唐、最放肆的浑话。”
+「您不可以！」他嚷道，「您什么都不可以认为。我的反对从未这般斩钉截铁。您把我扣在水里，先生，扣得我都发青了，先生，冻得发青，就为听我此生所闻最荒唐、最放肆的浑话。」
 
 ===Original===
 This was unjust. If he had listened attentively from the first and avoided interruptions and had not behaved like a submarine we should have got through the business in half the time.
@@ -302,11 +302,11 @@ I said so.
 
 我如此说了。
 
-“别跟俺说话，先生，”他答道，一瘸一拐走向更衣帐篷，“俺不听您的。俺跟您两不相干。俺认为您放肆无礼，先生。”
+「别跟我说话，先生，」他答道，一瘸一拐走向更衣帐篷，「我不听您的。我跟您两不相干。我认为您放肆无礼，先生。」
 
-“我向您担保，那绝非有意。”
+「我向您担保，那绝非有意。」
 
-“咄！”他说——这一声奇绝的单音节从人类口中吐出，是我此生所闻的头一遭，也是末一遭。说罢他便隐入帐篷，踪影全无。
+「咄！」他说——这一声奇绝的单音节从人类口中吐出，是我此生所闻的头一遭，也是末一遭。说罢他便隐入帐篷，踪影全无。
 
 ===Original===
 “Laddie,” said Ukridge solemnly, “do you know what I think?”
@@ -316,8 +316,8 @@ I said so.
 “You haven’t clicked, old horse!” said Ukridge.
 
 ===Chinese===
-“小老弟，”厄克里奇郑重地说，“你可知道我在想什么？”
+「小老弟，」厄克里奇郑重地说，「你可知道我在想什么？」
 
-“想什么？”
+「想什么？」
 
-“你没戏了，老马！”厄克里奇说。
+「你没戏了，老马！」厄克里奇说。

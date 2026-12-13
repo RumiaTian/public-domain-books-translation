@@ -14,6 +14,7 @@ cloud_import.py — 云端沙箱校审产物一键校验与回灌脚本。
 """
 import argparse
 import glob
+import io
 import json
 import os
 import posixpath
@@ -115,11 +116,12 @@ def _build_todo_note(meta):
     return note
 
 
-def _parse_zip_archive(zip_path):
-    """解析单个 zip，返回 {project: {"meta": dict, "chapters": {orig_fn: text}, "glossary": str|None, "report": str|None, "skipped": list}}。"""
+def _parse_zip_archive(zip_path, label=None):
+    """解析单个 zip（支持嵌套 .zip），返回 {project: {"meta": dict, "chapters": {orig_fn: text}, "glossary": str|None, "report": str|None, "skipped": list}}。"""
     books = {}
     metas_by_proj = {}
     skipped_global = []
+    display_label = label or (zip_path if isinstance(zip_path, str) else "<memory>")
 
     with zipfile.ZipFile(zip_path, "r") as z:
         members = z.namelist()
@@ -127,15 +129,24 @@ def _parse_zip_archive(zip_path):
             if raw_name.endswith("/") or os.path.basename(raw_name).startswith("._"):
                 continue
             if not _is_safe_zip_member(raw_name):
-                raise ValueError(f"{zip_path} 包含非法路径: {raw_name}")
+                raise ValueError(f"{display_label} 包含非法路径: {raw_name}")
             norm_name = _nfc(raw_name.replace("\\", "/").lstrip("./"))
             base = posixpath.basename(norm_name)
+
+            if base.lower().endswith(".zip"):
+                nested_books = _parse_zip_archive(
+                    io.BytesIO(z.read(raw_name)),
+                    label=f"{display_label}::{norm_name}",
+                )
+                for nproj, npayload in nested_books.items():
+                    books[nproj] = npayload
+                continue
 
             if re.fullmatch(r"cloud_result.*\.json", base):
                 data = json.loads(z.read(raw_name).decode("utf-8"))
                 proj = _nfc(str(data.get("project") or "").strip())
                 if not proj:
-                    raise ValueError(f"{zip_path} 中的 {raw_name} 缺少 project 字段")
+                    raise ValueError(f"{display_label} 中的 {raw_name} 缺少 project 字段")
                 metas_by_proj[proj] = data
                 continue
 
@@ -170,11 +181,12 @@ def _parse_zip_archive(zip_path):
 
     for proj, meta in metas_by_proj.items():
         if proj not in books:
-            raise ValueError(f"{zip_path} 中存在 {proj} 的 result json，但未找到对应 翻译项目/{proj}/ 文件")
+            raise ValueError(f"{display_label} 中存在 {proj} 的 result json，但未找到对应 翻译项目/{proj}/ 文件")
         books[proj]["meta"] = meta
 
     for proj, entry in books.items():
-        entry["skipped_global"] = list(skipped_global)
+        if "skipped_global" not in entry:
+            entry["skipped_global"] = list(skipped_global)
     return books
 
 

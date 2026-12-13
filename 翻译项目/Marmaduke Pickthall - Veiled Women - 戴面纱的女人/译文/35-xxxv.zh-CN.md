@@ -84,7 +84,7 @@ They passed beneath an ancient gateway. The city was behind them. Still there wa
 
 ===Chinese===
 她赞颂着安拉，再次走了出去。然而目的既已拿稳，她的头脑便迟钝下来。仿佛先前唯有那悬念撑着它清醒似的。它把此行的用意丢了，费一把劲才又拾起，随即又撒手放掉。
-他们从一道古老的门楼下穿过。城市落在了身后。四下依然不见荒僻。成群的人四面八方地穿行在沙地上。这是一个无月的夜。黑暗中移动的点点灯笼，仿佛是繁星的倒影；星星在绸缎般的夜空里闪烁，像一颗颗多面的宝石。巴拉卡看着这两者，都像是金色的虫豸，糜集在一朵巨大紫花的杯盏里。时而，她头晕目眩，错把大地当作天空，只觉得自己是倒悬着行走。
+他们从一道古老的门楼下穿过。城市落在了身后。四下依然不见荒僻。成群的人四面八方地穿行在沙地上。这是一个无月的夜。黑暗中移动的点点灯笼，仿佛是繁星的倒影；星星在绸缎般的夜空里闪烁，像一颗颗多面的宝石。巴拉卡看着这两者，都像是金色的虫豸，麋集在一朵巨大紫花的杯盏里。时而，她头晕目眩，错把大地当作天空，只觉得自己是倒悬着行走。
 
 ===Original===
 “There is the cemetery,” said her guide. His whisper seemed to her a long way off. Nor did she see the city of the dead till they were in its streets, which loomed mysterious. The very stars looked sinister above the frowning domes, from which a blacker darkness seemed to emanate. The many crescents looked like horns against the sky. Bats flitted past her; from the distance came a jackal’s howl. What had she come to do there? She could not remember. “To pray,” she told herself, but that meant nothing. She strove with all her might to recollect. Then in a flash remembrance came to her; it bore her on, excited, to the mausoleum. She dismounted, and then, upon the threshold, she forgot once more. She entered, shuddering, too dazed to question why the gate was left ajar, and turned instinctively towards the women’s quarters. A step or two and she stood still in deadly terror, hardly venturing to breathe. There was a light upon the men’s side; beasts were tethered in the court; she heard a sound of digging and men’s voices. Her thought was, “They expect me, and have dug a grave.” As soon as fear would let her, she fled back to where the guide was waiting.

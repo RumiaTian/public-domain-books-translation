@@ -93,7 +93,7 @@ By other Nature books I’m sure,
 
 它们无比新奇，又经精挑细选，
 
-里面有开在鹳背的花、鸟中的福禄考（Phlox），
+里面有长在鹳（Storks，谐音茎秆 stalks）上的花、成群的福禄考（Phlox，谐音鸟群 flocks）鸟，
 
 还附上几句说明的文字。
 

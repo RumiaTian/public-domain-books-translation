@@ -1,6 +1,6 @@
-## IV Roots / 根基
+## IV Roots / 第四章 根基
 
-### I / 第一章
+### I / 一
 
 ===Original===
 It was a Monday evening, late in July. Pamela Hilary, returning from a Care Committee meeting, fitted her latchkey into the door of the rooms in Cow Lane which she shared with Frances Carr, and let herself into the hot dark passage hall.
@@ -18,7 +18,7 @@ A voice from a room on the right called "Come along, my dear. Your pap’s ready
 Pamela entered the room on the right. A pleasant, Oxfordish room, with the brown paper and plain green curtains of the college days of these women, and Dürer engravings, and sweet peas in a bowl, and Frances Carr stirring bread and milk over a gas ring. Frances Carr was small and thirty-eight, and had a nice brown face and a merry smile. Pamela was a year older and tall and straight and pale, and her ash-brown hair swept smoothly back from a broad white forehead. Her grey eyes regarded the world shrewdly and pleasantly through pince-nez. Pamela was distinguished-looking, and so well-bred that you never got through her guard; she never hurt the feelings of others or betrayed her own. Competent she was, too, and the best organizer in Hoxton, which is to say a great deal, Hoxton needing and getting, one way and another, a good deal of organisation. Some people complained that they couldn’t get to know Pamela, the guard was too complete. But Frances Carr knew her.
 
 ===Chinese===
-帕梅拉走进了右边的房间。这是一个宜人的、牛津风格的房间，有着这些女性大学时代的棕色纸和朴素的绿色窗帘，还有丢勒的版画，一碗碗甜豌豆，以及弗朗西丝·卡尔在煤气炉上搅动面包和牛奶。弗朗西丝·卡尔身材娇小，三十八岁，有一张讨喜的棕色脸庞和开朗的笑容。帕梅拉年长一岁，高挑、挺拔、苍白，灰褐色的头发从宽阔白皙的前额光滑地向后梳。她的灰色眼睛透过夹鼻眼镜敏锐而愉快地审视着世界。帕梅拉气质出众，教养极好，你永远无法突破她的防线；她从不伤害别人的感情，也从不流露自己的感情。她也很有能力，是霍克斯顿（Hoxton）最好的组织者，这很了不起，因为霍克斯顿无论如何都需要大量组织工作。有些人抱怨说他们无法了解帕梅拉，她的防线太严密了。但弗朗西丝·卡尔了解她。
+帕梅拉走进了右边的房间。这是一个宜人的、牛津风格的房间，有着这些女性大学时代的棕色墙纸和朴素的绿色窗帘，还有丢勒的版画，一碗香豌豆，以及弗朗西丝·卡尔在煤气炉上搅动面包和牛奶。弗朗西丝·卡尔身材娇小，三十八岁，有一张讨喜的棕色脸庞和开朗的笑容。帕梅拉年长一岁，高挑、挺拔、苍白，灰褐色的头发从宽阔白皙的前额光滑地向后梳。她的灰色眼睛透过夹鼻眼镜敏锐而愉快地审视着世界。帕梅拉气质出众，教养极好，你永远无法突破她的防线；她从不伤害别人的感情，也从不流露自己的感情。她也很有能力，是霍克斯顿（Hoxton）最好的组织者，这很了不起，因为霍克斯顿无论如何都需要大量组织工作。有些人抱怨说他们无法了解帕梅拉，她的防线太严密了。但弗朗西丝·卡尔了解她。
 
 ===Original===
 Frances Carr had piled cushions in a deep chair for her.
@@ -80,7 +80,7 @@ She went to the door, and there, her lithe, drooping slimness outlined against t
 ===Chinese===
 “哦，南。……但这么晚来访。是的，帕梅拉刚从委员会回来。累得要死；她这周一直神经痛。她真的不能熬夜。但请进来吧。”
 
-### II / 第二章
+### II / 二
 
 ===Original===
 Nan came into the room, her dark eyes blinking against the gaslight, her small round face pale and smutty. She bent to kiss Pamela, then curled herself up in a wicker chair and yawned.
@@ -140,7 +140,7 @@ Yet how happy they were, these two, in their useful, competent work and devoted 
 In here it was cool and calm, soft and blurred with the smoke of their cigarettes. Frances Carr left them to talk, telling them not to be late. When she had gone, Pamela said "I thought you were still down at Windover, Nan."
 
 ===Chinese===
-这里凉爽而平静，因她们香烟的烟雾而柔和模糊。弗朗西丝·卡尔留下她们谈话，告诉她们不要晚归。她走后，帕梅拉说：“我以为你还在温多弗（Windover），南。”
+这里凉爽而平静，因她们香烟的烟雾而柔和模糊。弗朗西丝·卡尔留下她们谈话，叮嘱她们别聊太晚。她走后，帕梅拉说：“我以为你还在温多弗（Windover），南。”
 
 ===Original===
 "Left it on Saturday. … Mother and Grandmama had been there a week. I couldn’t stick it any longer. Mother was outrageously jealous, of course."
@@ -224,7 +224,7 @@ Nan broke off and thought "It’s Frances Carr she’s got. That’s permanent. 
 They looked at each other in silence. Pamela said then, "You don’t look well, child."
 
 ===Chinese===
-她们沉默地互相看着。帕梅拉 then 说：“你看起来不太好，孩子。”
+她们沉默地互相看着。帕梅拉这才说道：“你看起来不太好，孩子。”
 
 ===Original===
 "Oh—" Nan threw her cigarette end impatiently into the grate. "I’m all right. I’m tired, and I’ve been thinking too much. That never suits me. … Thanks, Pam. You’ve helped me to make up my mind. I like you, Pam," she added dispassionately, "because you’re so gentlewomanly. You don’t ask questions, or pry. Most people do."
@@ -242,7 +242,7 @@ They looked at each other in silence. Pamela said then, "You don’t look well, 
 "Most people aren’t decent. You think they are. You’ve not lived in my set—nor in Rosalind’s. You’re still fresh from Oxford—stuck all over with Oxford manners and Oxford codes. You don’t know the raddled gossip who fishes for your secrets and then throws them about for fun, like tennis balls."
 
 ===Chinese===
-“大多数人不正派。你以为他们正派。你没在我圈子里生活过——也没在罗莎琳德（Rosalind）的圈子里。你刚从牛津毕业——满身牛津的礼仪和牛津的准则。你不知道那些打扮俗艳的长舌妇，她们探听你的秘密，然后像网球一样抛来抛去取乐。”
+“大多数人不正派。你以为他们正派。你没在我圈子里生活过——也没在罗莎琳德（Rosalind）的圈子里。你至今还像刚从牛津毕业一样——满身牛津的礼仪和牛津的准则。你不知道那些打扮俗艳的长舌妇，她们探听你的秘密，然后像网球一样抛来抛去取乐。”
 
 ===Original===
 "I know Rosalind, thank you, Nan."
@@ -280,13 +280,13 @@ The door closed after Nan, shutting in the friends and their friendship and thei
 ===Chinese===
 门在南身后关上了，把朋友们和她们的友谊以及她们锚定的安宁关在了里面。
 
-### III / 第三章
+### III / 三
 
 ===Original===
 Off went Nan on the bus at the corner, whistling softly into the night. Like a bird her heart rose up and sang, at the lit pageant of London swinging by. Queer, fantastic, most lovely life! Sordid, squalid, grotesque life, bitter as black tea, sour as stale wine! Gloriously funny, brilliant as a flowerbed, bright as a Sitwell street in hell—
 
 ===Chinese===
-南坐上街角的公交车走了，对着夜色轻声吹着口哨。像一只鸟，她的心升起歌唱，在伦敦灯火辉煌的游行队伍中摇曳而过。奇妙、梦幻、极其可爱的生活！肮脏、污秽、怪诞的生活，苦如黑茶，酸如陈酒！极其有趣，如花坛般灿烂，如地狱中的西特韦尔街般明亮——
+南坐上街角的公交车走了，对着夜色轻声吹着口哨。像一只鸟，她的心升起歌唱，望着伦敦灯火辉煌的画卷在眼前掠过。奇妙、梦幻、极其可爱的生活！肮脏、污秽、怪诞的生活，苦如黑茶，酸如陈酒！极其有趣，如花坛般灿烂，如西特韦尔笔下地狱中的街道般明亮——
 
 ===Original===
 "(Down in Hell’s gilded street
@@ -376,7 +376,7 @@ How unsuited a pair they were, in many ways, and what fun they would have! Unsui
 She was going away, down into Cornwall, in two days. She would stay in rooms by herself at Marazion and finish her book and bathe and climb, and lie in the sun (if only it came out) and sleep and eat and drink. There was nothing in the world like your own company; you could be purely animal then. And in a month Gerda and Kay were coming down, and they were going to bicycle along the coast, and she would ask Barry to come too, and when Barry came she would let him say what he liked, with no more fencing, no more cover. Down by the green edge of the Cornish sea they would have it out—"grip hard, become a root …" become men as trees walking, rooted in a quiet dream. Dream? No, reality. This was the dream, this world of slipping shadows and hurrying gleams of heartbreaking loveliness, through which one roamed, a child chasing butterflies which ever escaped, or which, if captured, crumbled to dust in one’s clutching hands. Oh for something strong and firm to hold. Oh Barry, Barry, these few more weeks of dream, of slipping golden shadows and wavering lights, and then reality. Shall I write, thought Nan, "Dear Barry, you may ask me to marry you now." Impossible. Besides, what hurry was there? Better to have these few more gay and lovely weeks of dream. They would be the last.
 
 ===Chinese===
-她两天后就要离开，去康沃尔（Cornwall）。她会一个人住在马拉西翁（Marazion）的房间里，完成她的书，游泳，爬山，躺在阳光下（如果它出来的话），睡觉，吃东西，喝东西。世界上没有什么比得上你自己的陪伴；那时你可以纯粹是动物。一个月后格尔达和凯会来，他们会骑自行车沿海岸线走，她会邀请巴里也来，当巴里来时，她会让他想说什么就说什么，不再闪躲，不再掩饰。在康沃尔海边的绿色边缘，他们会摊牌——“紧紧抓住，成为一根根……”成为行走的树人，扎根于宁静的梦中。梦？不，现实。这才是梦，这个充满滑动阴影和匆匆闪烁令人心碎可爱事物的世界，一个人在其中漫游，一个追逐蝴蝶的孩子，蝴蝶总是逃走，或者，如果被抓住，在紧握的手中化为尘土。哦，有什么坚实可靠的东西可以抓住。哦，巴里，巴里，这几个星期的梦，滑动的金色阴影和摇曳的灯光，然后是现实。南想，我会写信说，“亲爱的巴里，你现在可以向我求婚了。”不可能。而且，有什么好急的？最好拥有这几个星期欢乐可爱的梦。那将是最后的。
+她两天后就要离开，去康沃尔（Cornwall）。她会一个人住在马拉西翁（Marazion）的房间里，完成她的书，游泳，爬山，躺在阳光下（如果它出来的话），睡觉，吃东西，喝东西。世界上没有什么比得上你自己的陪伴；那时你可以纯粹是动物。一个月后格尔达和凯会来，他们会骑自行车沿海岸线走，她会邀请巴里也来，当巴里来时，她会让他想说什么就说什么，不再闪躲，不再掩饰。在康沃尔海边的绿色边缘，他们会摊牌——“紧紧抓住，化作一条根……”成为行走的树人，扎根于宁静的梦中。梦？不，现实。这才是梦，这个充满滑动阴影和匆匆闪烁令人心碎可爱事物的世界，一个人在其中漫游，一个追逐蝴蝶的孩子，蝴蝶总是逃走，或者，如果被抓住，在紧握的手中化为尘土。哦，有什么坚实可靠的东西可以抓住。哦，巴里，巴里，这几个星期的梦，滑动的金色阴影和摇曳的灯光，然后是现实。南想，我会写信说，“亲爱的巴里，你现在可以向我求婚了。”不可能。而且，有什么好急的？最好拥有这几个星期欢乐可爱的梦。那将是最后的。
 
 ===Original===
 Has Barry squandered and spilt his love about as I mine? Likely enough. Likely enough not. Who cares? Perhaps we shall tell one another all these things sometime; perhaps, again, we shan’t. What matter? One loves, and passes on, and loves again. One’s heart cracks and mends; one cracks the hearts of others, and these mend too. That is—inter alia—what life is for. If one day you want the tale of my life, Barry, you shall have it; though that’s not what life is for, to make a tale about. So thrilling in the living, so flat and stale in the telling—oh let’s get on and live some more of it, lots and lots more, and let the dead past bury its dead.

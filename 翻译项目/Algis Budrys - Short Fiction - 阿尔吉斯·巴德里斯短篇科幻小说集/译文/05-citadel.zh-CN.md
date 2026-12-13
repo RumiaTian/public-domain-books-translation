@@ -1,6 +1,6 @@
 ## Citadel / 堡垒
 
-### I
+### I / 一
 
 ===Original===
 The aging man was sweating profusely, and he darted sidelong glances at the windowless walls of the outer office. By turns, he sat stiffly in a corner chair or paced uneasily, his head swiveling constantly.
@@ -98,7 +98,7 @@ Mead nodded quickly as he saw his features knot convulsively. “Of course, Mr.�
 
 「我相信一定会的，霍利迪先生。」米德说。
 
-### II
+### II / 二
 
 ===Original===
 Marlowe was obese. He sat behind his desk like a tuskless sea lion crouched behind a rock, and his cheeks merged into jowls and obliterated his neck. His desk was built specially, so that he could get his thighs under it. His office chair was heavier and wider by far than any standard size, its casters rolling on a special composition base that had been laid down over the carpeting, for Marlowe’s weight would have cut any ordinary rug to shreds. His jacket stretched like pliofilm to enclose the bulk of his stooped shoulders, and his eyes surveyed his world behind the battlemented heaviness of the puffing flesh that filled their sockets.
@@ -214,7 +214,7 @@ Marlowe switched off and picked up a report which he began to read by the page-b
 
 马洛关掉通话器，拿起一份报告，用整块翻页的法子读了起来，翻页间隙眼睛几乎一眨不眨。「哈里森，嗯？」他咕哝了一句，停下来若有所思地看了看桌面。他轻声笑了。
 
-### III
+### III / 三
 
 ===Original===
 At fifteen-fifteen, the light on his interphone blinked twice, and Marlowe hastily initialed a directive with his right hand while touching the switch with his left.
@@ -357,7 +357,7 @@ The light on Marlowe’s interphone blinked once. Marlowe looked at it in moment
 
 「有客到了，克里斯。看我眼色行事。」他一边按开关，一边在心里过了一遍多韦尼利德人（Dovenilid）头衔体系的资料。「请乌德·克拉万进来，呃……玛丽。」
 
-### IV
+### IV / 四
 
 ===Original===
 Dalish ud Klavan was almost a twin for the pictured typical Dovenilid in Marlowe’s library. Since the pictures were usually idealized, it followed that Klavan was an above-average specimen of his people. He stood a full eight feet from fetters to crest, and had not yet begun to thicken his shoes in compensation for the stoop that marked advancing middle age for his race.
@@ -427,11 +427,10 @@ Marlowe leaned forward a trifle. “Forgetting exact principles for a moment, ud
 Ud Klavan nodded. “Quite understood, thank you, Marlowe.”
 
 ===Chinese===
+
 马洛微微前倾。「暂且撇开条文化的原则不谈，乌德·克拉万，您想必明白，实际情形有时会偏离理想。譬如，我们的公民并不习惯随身携带武器，除非情况特殊。但这是一种民间禁忌，而非我们宪法的固定修正条款。我毫不怀疑，等民风流转之后，未来某代人会重拾*决斗法*（code duello）。」
 
 乌德·克拉万颔首。「完全明白，谢谢您，马洛。」
-
----
 
 ===Original===
 “Good. Now, to proceed:
@@ -481,7 +480,7 @@ Marlowe shrugged helplessly. “I tend to agree with you thoroughly, ud Klavan, 
 
 「正是。」多韦尼利德人答道。
 
-### V
+### V / 五
 
 ===Original===
 Marlowe stared at his irrevocable clock. His interphone light flickered, and he touched the switch absently.
@@ -522,13 +521,12 @@ The thought of going home broke out afresh, insidiously avoiding the barriers of
 Finally, he could not delay any longer. Everyone else was out of the building, and the robots were taking over. Metal treads spun along the corridors, bearing brooms, and the robot switchboards guarded the communications of the Ministry. Soon the char-robots would be bustling into this very office. He sighed and walked slowly out, down the empty halls where no human eye could see him waddling.
 
 ===Chinese===
+
 他的厚嘴唇动了动，对自己这番念头作了个讥诮的评语。帝国这个传统的权力宝座，是永远不会有人来迁的。这里积淀的怀旧太多，同湿气一起。总有一天，当联邦的疆域连成整个银河，人们仍会把首都唤作华盛顿——在这颗老旧、偏僻的地球上。人类，作为一个种族，从来不是逻辑严密的种族。
 
 回家的念头又冒了出来，鬼鬼祟祟地绕开他试图筑起的心不在焉的壁垒。他猛地转身离开窗子，靠果断的行动来换取行动本身。他拽开抽屉，往上衣口袋里塞满糖棒，撕开一根的糖纸，嚼着一头，一边往公文包里收拾文件。
 
 终于，他再也拖不下去了。楼里的人都已散尽，机器人来接班了。金属履带拖着扫帚在走廊里转，机器人接线台守卫着部的通讯。不多会儿，清洁机器人就要窸窸窣窣开进这间办公室了。他叹口气，慢慢走出去，走过空无一人的长廊——那里没有一只人眼，看得见他蹒跚的摇摆步态。
-
----
 
 ===Original===
 He stepped into his car, and as he opened the door the automatic recording said “Home, please,” in his own voice. The car waited until he was settled and then accelerated gently, pointing for his apartment.
@@ -538,6 +536,7 @@ He would not get an official car and protect himself with its license number. He
 His fingers shaking, he tore the film from another candy bar.
 
 ===Chinese===
+
 他跨进汽车，车门一开，自动录音就用他自己的嗓音说：「回家。」等他坐稳，车子轻柔地加速，朝他的公寓驶去。
 
 这条录音是他不得已而为之的自虐措施。他非这么做不可，因为那种把车开到一个航站、一座机场、一个火箭发射场或火车站——*随便哪里*——的诱惑，已经熬煎得他受不了。
@@ -547,8 +546,6 @@ His fingers shaking, he tore the film from another candy bar.
 他不要公车，不要借车牌号码庇护自己。他不要当懦夫。他*绝不*要！
 
 他手指发着抖，又撕开一根糖棒。
-
----
 
 ===Original===
 Marlowe huddled in his chair, the notebook clamped on one broad thigh by his heavy hand, his lips mumbling nervously while his pencil-point checked off meter.
@@ -663,6 +660,7 @@ He picked up the notebook, his breath cold in his constricted throat. “All rig
 “If you don’t want to﻿—”
 
 ===Chinese===
+
 「哦。」她绕过椅子，他赶忙用一只手偷偷抹了把面颊。她在他对面坐下，脸上堆着恳求的笑。「那你肯念给我听吗，大卫？好不好，亲爱的？」
 
 「这个，它还没……还没写完——还不成样子。」
@@ -672,8 +670,6 @@ He picked up the notebook, his breath cold in his constricted throat. “All rig
 他拿起笔记本，憋紧的喉咙里呵出一口凉气。「好吧。」他说，声音沙哑地挤出来，「我念。可它还没写完。」
 
 「你要是不愿意——」
-
----
 
 ===Original===
 He began to read hurriedly, his eyes locked on the notebook, his voice a suppressed hoarse, spasmodic whisper.
@@ -883,7 +879,7 @@ Leonora, recoiling from his cold fury, was a shaking pair of shoulders and a mas
 ===Chinese===
 「晚安，莉奥诺拉。」
 
-### VI
+### VI / 六
 
 ===Original===
 The light flickered on Marlowe’s interphone.
@@ -1030,7 +1026,7 @@ Mead bit his lip. “Yes, sir.”
 
 「是……戴夫。」
 
-### VII
+### VII / 七
 
 ===Original===
 Dalish ud Klavan sat easily in his chair opposite Marlowe. He rested one digit on his notebook and waited.
@@ -1057,6 +1053,7 @@ The secretary chuckled in his mind once more. He doubted if ud Klavan could acce
 “I hope so, ud Klavan,” Marlowe replied. Having exchanged this last friendly lie, they went through the customary Dovenilid formula of leave-taking.
 
 ===Chinese===
+
 多韦尼利德人逼视着他，马洛却摆出一副毫无表情的庞然身墙。
 
 秘书又一次在心里发笑。他怀疑乌德·克拉万能接受这样一个假设：马洛并不知道他是间谍。可这位多韦尼利德人此刻必定一头雾水。
@@ -1064,8 +1061,6 @@ The secretary chuckled in his mind once more. He doubted if ud Klavan could acce
 「谢谢您，马洛。」他终于开口，「我感激不尽，而且我确信，我的人民会把它解读为联邦情谊的又一明证。」
 
 「但愿如此，乌德·克拉万。」马洛答道。交换完这最后一句友好的谎言，两人依惯例行了多韦尼利德人的道别仪轨。
-
----
 
 ===Original===
 Marlowe slapped his interphone switch as soon as the alien was gone. “Uh﻿ ﻿… Mary, what’s the latest on Holliday?”
@@ -1076,6 +1071,7 @@ Mary’s voice was perfectly even, without the slightest hint that there was any
 He picked up the GenSurv on the Dovenil area and began skimming it rapidly.
 
 ===Chinese===
+
 外星人一走，马洛立刻拍下内线通话器的开关。「呃……玛丽，霍利迪的最新情况？」
 
 「他的班机半小时后降落在艾德怀尔德（Idlewild），先生。」
@@ -1087,8 +1083,6 @@ He picked up the GenSurv on the Dovenil area and began skimming it rapidly.
 玛丽的声音平平稳稳，没有一丝一毫发生了什么不寻常之事的迹象。马洛切断通话，扭了扭嘴。
 
 他拿起多韦尼尔地区的总勘测报告，快速浏览起来。
-
----
 
 ===Original===
 He kept his eyes carefully front as he walked out of his office, past the battery of clerks in the outer office, and down the hall. He kept them rigidly fixed on the door of his personal elevator which, during the day, was human-operated under the provisions of the Human Employment Act of 2302. He met Mead in front of the building and did not look into the eyes of Bussard, the man from Emigration, as they shook hands. He followed them down the walk in a sweating agony of obliviousness, and climbed into the car with carefully normal lack of haste.
@@ -1144,7 +1138,7 @@ Marlowe looked at him coldly. “Don’t be an ass,” he snorted.
 
 马洛冷冷地看他。「别当蠢驴。」他嗤了一声。
 
-### VIII
+### VIII / 八
 
 ===Original===
 Martin Holliday climbed slowly out of the shuttle’s lock and moved fumblingly down the stairs, leaning on the attendant’s arm. His face was a mottled gray, and his hands shook uncontrollably. He stepped down to the tarmac and his head turned from side to side as his eyes gulped the field’s distances.
@@ -1218,13 +1212,12 @@ Holliday nodded out of painful politeness, not seeing the connection with himsel
 “We must, somehow, discover what the Dovenilids intend to do next. For this reason, I earnestly request that you accept our offer of another planet than the one you have optioned, closer to the Dovenilid system. We are willing, under these extraordinary circumstances, to consider your credit sufficient for the outright purchase of half the planet, and Mr. Bussard, here, will do his utmost to get you suitable colonists for the other half as rapidly as it can be done. Will you help us, Mr. Holliday?”
 
 ===Chinese===
+
 「您了解我们这个自由放任的社会。您知道联邦政府几乎无能为力，联邦本身不过是一个松散的联盟，由一大批独立国家组成，把它们拴在一起的，除了我们都是地球人这一条，几乎再无别物。
 
 「面对多韦尼利德人这样的国家，我们几乎束手无策。尽管我们竭尽全力，他们已经胜了我们一筹。没有任何迹象表明，他们不能随心所欲再来一次。
 
 「我们必须设法查明多韦尼利德人下一步的图谋。为此，我恳切地请求您接受我们的提议，换一颗行星，不是您已取得期权的那颗，而是一颗更靠近多韦尼利德星系的行星。在此非常情形之下，我们愿认定您的信用金足够直购半颗行星，这边这位巴萨德先生也会竭尽所能，尽快为另外半颗招来合适的殖民者。您愿帮助我们吗，霍利迪先生？」
-
----
 
 ===Original===
 Marlowe sank back in his chair. He became conscious of a messy feeling in his left hand, and looked down to discover the half-eaten candy bar had melted. He tried furtively to wipe his hand clean on the underside of the desk, but he knew Bussard had noticed, and he cringed and cursed himself.
@@ -1250,6 +1243,7 @@ Marlowe wiped his hand on the underside of the desk again, but he only made matt
 “Mr. Mead, will you give Mr. Holliday the details on the new planet?” he said, trying to get his handkerchief out without smearing his suit. He could almost hear Bussard snickering.
 
 ===Chinese===
+
 「是啊。」霍利迪迟疑地说，「这我能明白。我……我不知道。」他又说了一遍。「看着没问题。而且，正如您所说，在我这辈子它无关紧要，这已经超出我真正指望的了。」他紧张地看看米德。「您怎么看，米德先生？您一向尽力于我。」
 
 米德朝马洛飞快瞥了一眼。「我认为马洛先生是在为联邦竭尽全力。」他终于说，「我也知道，他对您的个人利益了然于胸。我认为他在当前情势下的做法合乎情理，他向您提出的方案，正如他所陈述的那样，是您不能不加考虑的。当然，最终决定权在您。」
@@ -1261,8 +1255,6 @@ Marlowe wiped his hand on the underside of the desk again, but he only made matt
 马洛又把手往桌子底面擦，结果越擦越糟，指头反倒沾上了先前蹭掉的一些巧克力。
 
 「米德先生，麻烦你把新行星的详情给霍利迪先生说说？」他说着，想把手帕掏出来，又别弄脏了西装。他几乎听得见巴萨德在窃笑。
-
----
 
 ===Original===
 Holliday signed the new option contract and shook Marlowe’s hand. “I’d like to thank you again, sir. Looking at it from my point of view, it’s something for nothing﻿—at least, while I’m alive. And it’s a very nice planet, too, from the way Mr. Mead described it. Even better than Karlshaven.”
@@ -1289,6 +1281,7 @@ Holliday’s face began to bead with fresh perspiration at the thought of bulkhe
 “Good luck, Mr. Holliday,” Mead said.
 
 ===Chinese===
+
 想到四壁又要围拢过来，霍利迪脸上重新沁出成串的汗珠，但他还是挤出一笑，然后迟疑地问：「我可不可以……可不可以在外面等班机，先生？」
 
 「当然可以。我们会安排好的。那么，再见了，霍利迪先生。」
@@ -1296,8 +1289,6 @@ Holliday’s face began to bead with fresh perspiration at the thought of bulkhe
 「再见，马洛先生。再见，巴萨德先生。还有再见，米德先生。我想，你们不会再见到我了。」
 
 「祝您好运，霍利迪先生。」米德说。
-
----
 
 ===Original===
 Marlowe twisted awkwardly on the car’s back seat, wiping futilely at the long smear of chocolate on his trouser pocket.
@@ -1332,7 +1323,7 @@ Marlowe nodded.
 
 *戴夫*！难道人人都得恨我吗？就没有一个人能理解？连你也一样，呃——信条。连你也一样，米德？
 
-### IX
+### IX / 九
 
 ===Original===
 Dalish ud Klavan, stooped and withered, sat hopelessly, opposite Marlowe, who sat behind his desk like a grizzled polar bear, his thinning mane of white hair unkempt and straggling.

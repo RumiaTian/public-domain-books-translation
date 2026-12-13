@@ -1,12 +1,4 @@
 ## Measles / 麻疹
-===Original===
-
-
-
-===Chinese===
-
-​
-
 ### I / 一
 
 

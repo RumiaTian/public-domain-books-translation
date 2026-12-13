@@ -48,7 +48,7 @@ She saw the party of riders coming across the bridge, and they were all splendid
 But none of the party noticed the two girls who stood at the cottage door, and the horses’ feet raised a cloud of dust, which flew into Zaire’s face, and she fell into a passion. “If that is all one gets, forsooth, for opening the gate for the King’s son,” she cried, “I will never do it again.” But Blanchelys stood at the door and watched the party of horsemen till they were quite out of sight, and then she sighed. “I would stand at the gate all day if he would only ride by once,” she said, and her cousin laughed at her scornfully. But when the royal party rode back, Blanchelys opened the gate, and stood and gazed at the King’s son as before, and when she returned into the cottage she wept silently, and when she slept at night she dreamed of the King’s son. Every day he came across the bridge on his snow-white horse as he rode to the hunt, and every day Blanchelys came out and opened the gates and gazed on his face; but he never noticed her, and she sighed as she turned again to the cottage. So the days passed, and Blanchelys grew thin and pale. Zaire laughed at her, and asked what ailed her. “If you lose all your good looks like that,” she said, “you will never get a husband.”
 
 ===Chinese===
-可这一队人马，谁也没有留意站在农舍门口的两个姑娘。马蹄扬起一片尘土，扑了扎伊尔一脸，她顿时大怒。“好啊，给国王的儿子开闸，原来就落得这么个报答！”她嚷道，“往后再也不干了。”布兰雪莉丝却站在门口，望着那队骑手直到完全看不见了，才叹了口气。“只要他能打这儿经过一回，我就是整天站在闸门口也甘心。”她说。扎伊尔听见了，嗤笑她。等王室一行猎罢回程，布兰雪莉丝又开了闸，照旧站在那儿凝望国王的儿子；回到农舍，她暗暗地哭，夜里睡着了，梦见的还是国王的儿子。他每天骑着雪白的马去行猎，每天打桥上过；布兰雪莉丝每天出来开闸，望着他的脸，可他从来不曾留意她，她只好叹着气转回屋去。就这样一天天过去，布兰雪莉丝瘦了，也白了。扎伊尔笑话她，问她哪儿不舒坦。“你要是照这么损下去，”她说，“可就永远嫁不出去啦。”
+可这一队人马，谁也没有留意站在农舍门口的两个姑娘。马蹄扬起一片尘土，扑了扎伊尔一脸，她顿时大怒。“好啊，给国王的儿子开闸，原来就落得这么个报答！”她嚷道，“往后再也不干了。”布兰雪莉丝却站在门口，望着那队骑手直到完全看不见了，才叹了口气。“只要他能打这儿经过一回，我就是整天站在闸门口也甘心。”她说。扎伊尔听见了，嗤笑她。等王室一行猎罢回程，布兰雪莉丝又开了闸，照旧站在那儿凝望国王的儿子；回到农舍，她暗暗地哭，夜里睡着了，梦见的还是国王的儿子。他每天骑着雪白的马去行猎，每天打桥上过；布兰雪莉丝每天出来开闸，望着他的脸，可他从来不曾留意她，她只好叹着气转回屋去。就这样一天天过去，布兰雪莉丝消瘦了，脸色也苍白了。扎伊尔笑话她，问她哪儿不舒坦。“你要是照这么损下去，”她说，“可就永远嫁不出去啦。”
 
 ===Original===
 “I want no husband whom I shall ever wed,” said Blanchelys sadly; and at that Zaire laughed the more.
@@ -304,7 +304,7 @@ Next day when Queen Blanchelys came to look at her tree she found it drooping, s
 “Now I will stay here no longer,” she said, “since my tree is dead and my husband no longer loves me. I will go and find Love, and ask him to help me.” So she rose in the night, and wrapped herself in a large cloak, and said goodbye to her baby, and started alone.
 
 ===Chinese===
-第二天，布兰雪莉丝王后来看她的树，见它蔫蔫地垂着头，便叫园丁来浇水；可把天下的水全浇上，也救不活它了。树一天比一天更蔫，花开始枯死、凋落。可怜的布兰雪莉丝王后含泪守着它。她把远近的园丁都请了来，可谁也没有法子。王后心里害了病，人变得又白又瘦，因为她知道，丈夫爱她爱得一天淡似一天。他天天带着扎伊尔骑马行猎，宫里所有的舞会上，他同谁也不跳，只同扎伊尔跳。布兰雪莉丝王后默默哀伤，直到树上最后一片叶子落尽。
+第二天，布兰雪莉丝王后来看她的树，见它蔫蔫地垂着头，便叫园丁来浇水；可把天下的水全浇上，也救不活它了。树一天比一天更蔫，花开始枯死、凋落。可怜的布兰雪莉丝王后含泪守着它。她把远近的园丁都请了来，可谁也没有法子。王后心里害了病，人变得形容消瘦、脸色苍白，因为她知道，丈夫爱她爱得一天淡似一天。他天天带着扎伊尔骑马行猎，宫里所有的舞会上，他同谁也不跳，只同扎伊尔跳。布兰雪莉丝王后默默哀伤，直到树上最后一片叶子落尽。
 
 “我再也不能待在这儿了，”她说，“我的树死了，丈夫也不爱我了。我要去找爱神，求他帮帮我。”于是她趁着夜色起身，裹上一件大斗篷，同小宝宝道了别，独自上路了。
 
@@ -463,8 +463,6 @@ But when the rose-tree burst into bloom, the roses, which were white before, wer
 
 ===Chinese===
 待到玫瑰树繁花盛开，从前的白玫瑰，红得就像从王后心头涌出的血——正是那血，把它们染红了。
-
----
 
 ===Original===
 “Now I call that an uncomfortable story,” said the Brooch, in rather a husky voice. “For my part, I like stories that end up all right.”

@@ -5,7 +5,7 @@
 ===Original===
 For Hiero, ruler of Syracuse, on his victory in the chariot-race, 470 BC, in which he was proclaimed as "of Etna," a new city founded by him near Mt. Etna. In 480 BC he had defeated the Carthaginian invaders in the battle of Himera, and in 474 BC, the Etruscans in a sea-fight of Cumae. In BC 475 there was a great eruption of Mt. Etna. All these events are referred to in this Ode.
 ===Chinese===
-献给叙拉古的君主希耶罗（Hiero），庆其战车赛获胜，公元前 470 年；赛会上他被宣告为“埃特纳人”——埃特纳是他在埃特纳山附近新建的城邦。公元前 480 年，他曾在希梅拉战役中击败迦太基入侵者；公元前 474 年，又在库迈海战中击败伊特鲁里亚人。公元前 475 年，埃特纳山曾大喷发。本颂提到了所有这些事件。
+献给叙拉古的君主希耶罗（Hiero），庆其战车赛获胜，公元前 470 年；赛会上他被宣告为“埃特纳人”——埃特纳是他在埃特纳山附近新建的城邦。公元前 480 年，他曾在希墨拉战役中击败迦太基入侵者；公元前 474 年，又在库迈海战中击败伊特鲁里亚人。公元前 475 年，埃特纳山曾大喷发。本颂提到了所有这些事件。
 
 ===Original===
 Strophe 1
@@ -22,7 +22,7 @@ Javelined with flame-jets aye outstreaming.
 On the sceptre of Zeus the slumber-tide
 O’er his eagle ripples, on either side
 ===Chinese===
-首节 1（Strophe 1）
+正旋节 1
 
 哦，金色的里拉琴，你是福玻斯的珍宝，
 那珍宝他永远与黑发的歌队女王们共享；
@@ -51,7 +51,7 @@ Gods’ hearts are thy shafts in enchantment steeping
 By the inspiration of Phoebus to rest
 Lulled, and by the deep-bosomed Muses’ behest.
 ===Chinese===
-次节 1（Antistrophe 1）
+反旋节 1
 
 鸟王的翎翼垂敛的两旁：
 一团黑雾漫过它低俯的头，
@@ -81,12 +81,12 @@ Of a crag-column crusheth him—Etna, white
 Through the livelong year with snows that bite
 With ice-fangs cold.
 ===Chinese===
-末节 1（Epode 1）
+收束节 1
 
 而不为宙斯所爱的生灵——那些出没于
 大地幽穴、怒涛翻卷的海渊中的东西——
 一听见皮厄里得姊妹的歌唱，就惊惶奔逃，
-正如提丰，被塔耳塔罗斯骇人的冥深所囚的
+正如堤丰，被塔耳塔罗斯骇人的冥深所囚的
 那百首怪物，众神不死憎恨的
 宿敌，古时候养在西里西亚的洞窟中。
 如今西西里和她那蔑视怒海、高踞
@@ -111,7 +111,7 @@ Jaws that fire-fountain fearfully flashing—
 A wondrous portent appalling the eye,
 A marvel to hear when men pass by;
 ===Chinese===
-首节 2
+正旋节 2
 
 从他深藏的地穴中喷涌出一眼火泉，
 纯白的烈焰，无人敢于靠近。
@@ -140,7 +140,7 @@ Was “of Etna” published by proclamation
 Of the Pythian herald who spake the renown
 Of Hiero’s car-won victory-crown.
 ===Chinese===
-次节 2
+反旋节 2
 
 这样的恐怖被囚禁于无尽的岁月，
 在大地怀抱中暗叶蔽天的山巅之下，
@@ -170,7 +170,7 @@ And Delian, who lovest Castaly’s spring,
 Of thy goodwill vouchsafe it, and stablish the thing
 For this hero-land.
 ===Chinese===
-末节 2
+收束节 2
 
 正如航海者把起锚之后
 疾风鼓满船帆视为上天的头一份恩赐，
@@ -200,7 +200,7 @@ May the days through his life-tide be alway bringing
 Wealth, bliss, in a course ever steered aright,
 With oblivion of fortune’s past despite.
 ===Chinese===
-首节 3
+正旋节 3
 
 是众神为凡人开启了条条道路，
 辛劳的人循之抵达卓越；
@@ -229,7 +229,7 @@ From foes over-strong—as the heroes went sailing
 To Lemnos, to bring him to Troyland’s shore
 Whom the wound snake-venomed tormented sore,
 ===Chinese===
-次节 3
+反旋节 3
 
 他必定会追忆往昔战争的故事——
 他那坚毅的灵魂曾是战阵的支柱——
@@ -259,12 +259,12 @@ Of the father whose triumph is joy for the son.
 This king, then, whose reign is in Etna begun,
 Sing we his fame,
 ===Chinese===
-末节 3
+收束节 3
 
 那位弓手、波阿斯之子，虽然病体孱弱，
 也一路同行去了特洛伊；
 他蹂躏了普里阿摩斯的城池，终结了
-丹瑙人的辛劳；这乃是命运的定数。
+达那俄斯人的辛劳；这乃是命运的定数。
 愿一位神明也这样在希耶罗身旁
 引导他的脚步，一如既往岁月，永不更改，
 按时节供给他心中所愿。
@@ -289,7 +289,7 @@ Who from Pindus down-swooping in glory excelling
 By the Tyndarids dwelt, who on white steeds ride,
 And their spear-fame as flower-studded meads blossomed wide.
 ===Chinese===
-首节 4
+正旋节 4
 
 正是为了他——为了让自由立足于神的磐石之上、
 为了立誓维护许罗斯[17]的法度——
@@ -297,7 +297,7 @@ And their spear-fame as flower-studded meads blossomed wide.
 因为帕姆菲洛斯的子孙素来甘愿——
 是的，栖身于塔宇格托斯嶙峋危崖下的
 赫拉克勒斯一族的血脉也一样——
-恪守埃吉米奥斯的多利安律法。
+恪守埃吉米奥斯的多里安律法。
 他们夺得阿米克莱，昌盛难言——
 那些自品多斯山俯冲而下、荣耀超群的人，
 住在乘白马的廷达瑞俄斯之子身旁，
@@ -318,7 +318,7 @@ Be heard on our shores since battle’s decision
 By Cumae brought woe for lost ships upon these
 Who in insolence claimed to be lords of the seas;
 ===Chinese===
-次节 4
+反旋节 4
 
 成就万事的宙斯啊，求你恩准：
 市民与君王的气运，永不再比今日更糟；
@@ -348,7 +348,7 @@ And by Himera’s bank shall the song-flood swell
 To Deinomenes’ sons’ battle-prowess, and tell
 Of their victory.
 ===Chinese===
-末节 4
+收束节 4
 
 当西西里舰队的统帅统领着
 叙拉古的大军，把那些从船上飞身扑下的
@@ -359,7 +359,7 @@ Of their victory.
 酬报我的萨拉米斯颂歌，酬报基泰戎[18]阵前
 那一役的故事——弯弓的米底人
 倒下时赢得的荣光：
-而在希梅拉河畔，歌的洪流也将为
+而在希墨拉河畔，歌的洪流也将为
 德诺墨涅斯诸子的战斗伟功而激荡，传述
 他们的胜利。
 
@@ -378,7 +378,7 @@ Yet better is envy than pity, which sigheth
 Over failure. In justice thy folk do thou steer,
 And in truth’s forge fashion thy tongue’s keen spear.
 ===Chinese===
-首节 5
+正旋节 5
 
 假使你的言辞合乎时宜，假使你的思想
 如织工收拢丝线般交织成
@@ -407,7 +407,7 @@ Onward. Let time-serving guile not ensnare thee
 By flattery, friend! Nought save the sincere
 Praise that, when mortals are no more here,
 ===Chinese===
-次节 5
+反旋节 5
 
 纵然从你唇边飞出的只是轻语，
 因出自你口，也自有千钧之重。
@@ -437,7 +437,7 @@ Best of all is fair fortune; yet fame is sweet.
 Who wins both, life’s chief crowns all meet
 To engarland his head.
 ===Chinese===
-末节 5
+收束节 5
 
 在死后仍长存，向世间昭示
 那些日子已尽的人真正度过的生平，
@@ -457,7 +457,7 @@ To engarland his head.
 ===Original===
 For Hiero of Syracuse, on his victory in a chariot-race, not at Pytho, but at Thebes, BC 475 (?).
 ===Chinese===
-献给叙拉古的希耶罗，庆其战车赛获胜——不在皮托，而在忒拜，公元前 475 年（?）。
+献给叙拉古的希耶罗，庆其战车赛获胜——不在皮托，而在忒拜，公元前 475 年（？）。
 
 ===Original===
 Strophe 1
@@ -477,7 +477,7 @@ Artemis—aided of her, I ween,
 His hands as with spells of enchantment were guiding
 Those steeds with a bridle of rainbow-gleam;
 ===Chinese===
-首节 1
+正旋节 1
 
 哦叙拉古，宏伟超群的城市，
 阿瑞斯的圣域——他纵身跃入战争的深渊——
@@ -488,7 +488,7 @@ Those steeds with a bridle of rainbow-gleam;
 那迅疾震撼大地的四马战车，
 在那场赛会中，希耶罗驭车驶向凯旋，
 驾着他辉煌的车队掠过赛道，光华夺目，
-并为奥尔提吉亚戴上远处可见的花冠——
+并为奥尔提癸亚戴上远处可见的花冠——
 那是河流女王阿尔忒弥斯
 栖居的圣地——蒙她相助，我想，
 他的双手如被魔法符咒引领，
@@ -512,7 +512,7 @@ Chant Kinyras’ praises once and again,
 Aphrodite’s priestly minion singing
 Whom Apollo the golden-haired loved well;
 ===Chinese===
-次节 1
+反旋节 1
 
 因为她，那箭技得胜的处女神，
 与赫尔墨斯——赛会的主宰——一同降下
@@ -547,7 +547,7 @@ Unto men’s ears up from the underworld—
 “Be the kindness of thy benefactors rewarded
 With all the love that thine heart can reveal!”
 ===Chinese===
-末节 1
+收束节 1
 
 因为他们感恩的赞美——感念他的恩德——
 正从虔敬俯首的心中涌出。
@@ -582,7 +582,7 @@ That vengeance—the one, that he was the first
 Who stained mankind with contamination
 Of the treacherous spilling of blood of kin;
 ===Chinese===
-首节 2
+正旋节 2
 
 这个教训他领受到了极致；
 因为，虽然他在克洛诺斯的
@@ -617,7 +617,7 @@ For the hands of Zeus had fashioned the snare,
 The beautiful bane, for his soul’s delusion.
 So he compassed his own dire doom thereby,
 ===Chinese===
-次节 2
+反旋节 2
 
 其二，他竟敢在宙斯婚寝
 至圣的深闺里，对天后
@@ -652,7 +652,7 @@ Wondrous to see, for the likeness they bare
 Of either parent; the upper portion
 As man was shapen, the nether as brute.
 ===Chinese===
-末节 2
+收束节 2
 
 他被张开双臂钉缚在轮上，
 缠在无从挣脱的羁绊之中，
@@ -687,7 +687,7 @@ Who with rancorous speech fed fat his hate.
 Of all things that Fortune can give in possession
 Riches with wisdom are best to attain.
 ===Chinese===
-首节 3
+正旋节 3
 
 神所构想的任何旨意，
 他都必成就；无人能违逆他的意图——
@@ -698,7 +698,7 @@ Riches with wisdom are best to attain.
 那荣耀随岁月飞逝而不衰老。
 于我而言，所幸我并不缺少审慎，
 懂得远离谗言的蝮蛇毒牙。
-是啊，毒舌的阿基洛科斯的下场
+是啊，毒舌的阿尔基洛科斯的下场
 我早已知晓，还有他那卑微的境遇——
 那以怨毒之词喂养仇恨的人。
 在命运所能给予的一切之中，
@@ -722,7 +722,7 @@ From courage when trumpets for onset ring.
 Yea, thou, I proclaim it, hast won thee glory
 Therefrom, a glory that knows no bound,
 ===Chinese===
-次节 3
+反旋节 3
 
 这些福分属于你，愿众人看得明白；
 你正是这样昭示的，心胸慷慨的人啊，
@@ -757,7 +757,7 @@ To the seven-stringed lute. To thyself be true,
 To the royal wisdom the years have taught thee.
 ’Tis from children alone that the ape doth gain
 ===Chinese===
-末节 3
+收束节 3
 
 时而在骑兵队中驱驰赴战，
 时而在步战的武士中间搏杀。
@@ -768,11 +768,11 @@ To the royal wisdom the years have taught thee.
 万福！这首歌，越过白色的海沫——
 看哪，如推罗的商货——我已带到你的面前。
 愿你的双目微笑，注视那卡斯托调式的歌，
-我的手指自埃奥利亚琴弦上把它拨出：
+我的手指自伊奥利亚琴弦上把它拨出：
 请以献给七弦琴的应得之礼
 迎接它。愿你忠于自己，
 忠于岁月教给你的君王之智。
-唯有孩子才赞美猿猴的
+唯有在孩童眼中，猿猴才赢得
 
 ===Original===
 Strophe 4
@@ -792,9 +792,9 @@ In the briny darkness doth toilsomely sweep
 The sea-floor—I, like the float unsinking
 Am riding the waves high over the net.
 ===Chinese===
-首节 4
+正旋节 4
 
-出自孩童的美丽之赞，才永远动人！
+美丽的赞誉，永远显得美！
 拉达曼提斯安居在至福者的岛屿，
 因为他灵魂的果实从未被诡诈蛀蚀：
 他不以谗佞者行卑劣毁谤的
@@ -829,7 +829,7 @@ Or where the rabble hot-headed strains
 Against use and wont, or where sages excelling
 In wisdom the helm of the commonweal sway.
 ===Chinese===
-次节 4
+反旋节 4
 
 在正人君子的城里，
 骗子的聒噪终归无用，然而他仍在尝试，
@@ -866,7 +866,7 @@ But on me be this fair fortune bestowed,
 To dwell among them which walk uprightly,
 And to be well-pleasing in good men’s eyes.
 ===Chinese===
-末节 4
+收束节 4
 
 不要与神抗争——神随己意
 时而抬举这人，时而高举那人。
@@ -888,7 +888,7 @@ And to be well-pleasing in good men’s eyes.
 ===Original===
 For Hiero of Syracuse, on victories won by his racehorse, Pherenikus, in 482 and 478 BC. Probable date of Ode, 474, when Hiero was suffering from the disease of which he died in 467.
 ===Chinese===
-献给叙拉古的希耶罗，庆其赛马斐瑞尼科斯（Pherenikus）于公元前 482 年和公元前 478 年获胜。本颂约作于公元前 474 年，时希耶罗正罹患痼疾——他于公元前 467 年死于此病。
+献给叙拉古的希耶罗，庆其赛马菲勒尼科斯（Pherenikus）于公元前 482 年和公元前 478 年获胜。本颂约作于公元前 474 年，时希耶罗正罹患痼疾——他于公元前 467 年死于此病。
 
 ===Original===
 Strophe 1
@@ -909,7 +909,7 @@ From the limbs of the stricken banished pain
 With salves by the which each malady’s bane
 From their frames was banned.
 ===Chinese===
-首节 1
+正旋节 1
 
 我多愿意——倘若我的舌头能吐出
 众人唇上颤抖的那句祈祷——愿菲吕拉之子、
@@ -946,7 +946,7 @@ To her bridal troth, to her plighted word,
 To the love of Apollo the Archer-lord
 Of the hair unshorn,
 ===Chinese===
-次节 1
+反旋节 1
 
 弗勒吉阿斯——战车的领主——的女儿，
 还未曾借助分娩女神之力
@@ -980,7 +980,7 @@ And gaze upon things that be far away,
 And chase an ever-elusive prey
 With hopes whose fulfilment shall never appear.
 ===Chinese===
-末节 1
+收束节 1
 
 虽然她的衣带之下已怀着神明的纯洁种子，
 她却不肯等候婚宴的来临；
@@ -1014,7 +1014,7 @@ He knows not delusion, whom neither man
 Nor God by thought or by action can
 Deceive or misguide.
 ===Chinese===
-首节 2
+正旋节 2
 
 正是以这种压倒一切的强力，
 放纵的情欲扫荡了
@@ -1051,7 +1051,7 @@ As when on a mountain the fire that hath leapt
 From one spark over a forest hath swept,
 And doth wholly consume.
 ===Chinese===
-次节 2
+反旋节 2
 
 于是当福玻斯察觉她与
 异乡人埃拉托斯之子伊斯科斯的苟合，
@@ -1085,7 +1085,7 @@ The flames asunder. That babe he brought
 To Magnesia’s Centaur, by him to be taught
 To heal each mortal malady’s pang.
 ===Chinese===
-末节 2
+收束节 2
 
 然而，当她的亲族把那少女
 安放在松木垒成的火葬堆中央，
@@ -1119,7 +1119,7 @@ The limbs of those would he swathe around,
 Or for cureless sores was a remedy found
 In the merciful knife.
 ===Chinese===
-首节 3
+正旋节 3
 
 于是，凡间罹难的众生，
 凡来向他求治的，
@@ -1156,7 +1156,7 @@ That, knowing what lies at the feet of man,
 And discerning the bounds of our mortal span,
 We abide therein.
 ===Chinese===
-次节 3
+反旋节 3
 
 可是唉，就连医术之学
 也可能沦为贪欲的奴仆！
@@ -1190,7 +1190,7 @@ O’er Ionian waters voyaging
 Oh then had I reached Arethusa’s spring,
 And to Etna’s ruler, mine host, had I gone,
 ===Chinese===
-末节 3
+收束节 3
 
 我的灵魂啊，不要贪求
 不朽者的生命！让我们善用
@@ -1224,7 +1224,7 @@ Had come as a light clear-shining afar,
 Ay, beaming brighter than any star
 In yonder sky.
 ===Chinese===
-首节 4
+正旋节 4
 
 他君临叙拉古，
 对邦人心怀仁厚的君王；
@@ -1235,7 +1235,7 @@ In yonder sky.
 双重的礼物：健康的纯金，
 和我同声唱出的凯歌，
 以辉煌的光辉点亮那顶皮托花冠——
-他的骏马斐瑞尼科斯昔日
+他的骏马菲勒尼科斯昔日
 在基尔拉为君主的荣名赢得的花冠；
 那样，渡过深深的大海，我便如
 一盏在远方清澈闪耀的明灯，
@@ -1265,7 +1265,7 @@ But spirits heroic their sorrow can hide
 ’Neath a calm smile; so life’s fairer side
 To the world do they show.
 ===Chinese===
-次节 4
+反旋节 4
 
 然而，哦众神之母，受尊崇的女神，
 为了求得你的帮助，我愿以祈祷趋近你的座前。
@@ -1299,7 +1299,7 @@ And in Thebes of the seven gates, when the bride
 Of the one was Harmonia lovely-eyed,
 And Thetis the Sea-queen Peleus won.
 ===Chinese===
-末节 4
+收束节 4
 
 然而，一份幸福的命运正等待着你；
 因为全权的命运女神若曾垂青
@@ -1333,7 +1333,7 @@ Yet Thyone the white-armed drew from above
 Down to her couch by the spell of love
 Zeus’ majesty.
 ===Chinese===
-首节 5
+正旋节 5
 
 是啊，众神曾与这两位同席欢宴，
 他们目睹了克洛诺斯的儿子们
@@ -1370,13 +1370,13 @@ Not long doth the bliss of mortals endure,
 Yea, though it have come in full measure, and pure
 From sorrow’s leaven.
 ===Chinese===
-次节 5
+反旋节 5
 
 而珀琉斯之子——那不朽的女神忒提斯
 在弗提亚为他生下的独子——
 从那位荣耀者身上，战场的箭矢
 夺走了他甜美的生命；
-当他在火葬堆上燃烧，丹瑙人的哀号响彻，
+当他在火葬堆上燃烧，达那俄斯人的哀号响彻，
 他们痛悼失去的最强者。
 如今，倘若凡人中有人凭智慧的教诲
 在灵魂中辨明了真理之路，
@@ -1404,7 +1404,7 @@ Uppiled by the master-builders of song;
 For through glorious strains liveth chivalry long—
 But the path unto that fame few may find.
 ===Chinese===
-末节 5
+收束节 5
 
 命运若小，我便甘于渺小；
 命运若大，我便随之宏大。
@@ -1424,7 +1424,7 @@ But the path unto that fame few may find.
 ===Original===
 For Arkesilas of Kyrene, on his victory in the chariot-race, 462 BC. The Ode is mainly taken up with the story of the Argonauts because one of them, Euphemus, was the ancestor of the kings of Kyrene, and his descendant Battus was the founder of the colony.
 ===Chinese===
-献给库瑞涅的阿尔克西拉斯（Arkesilas），庆其战车赛获胜，公元前 462 年。本颂主要以阿尔戈英雄们（Argonauts）的故事为内容，因为其中的欧斐摩斯（Euphemus）是库瑞涅诸王的祖先，而他的后裔巴托斯（Battus）则是那片殖民地的创建者。
+献给昔兰尼的阿尔克西拉斯（Arkesilas），庆其战车赛获胜，公元前 462 年。本颂主要以阿尔戈英雄们（Argonauts）的故事为内容，因为其中的欧斐摩斯（Euphemus）是昔兰尼诸王的祖先，而他的后裔巴托斯（Battus）则是那片殖民地的创建者。
 
 ===Original===
 Strophe 1
@@ -1440,10 +1440,10 @@ That Battus should found an empire in Libya’s fruitful field,
 Should depart from his hallowed island, and build on the gleaming height
 Of the breast of the earth a city of chariots splendour-dight.
 ===Chinese===
-首节 1
+正旋节 1
 
 缪斯啊，今日你当在一位朋友面前侍立，
-那就是库瑞涅的君王——那良驹战马的疆土之主，
+那就是昔兰尼的君王——那良驹战马的疆土之主，
 好让阿尔克西拉斯引领欢舞的长队逶迤而行时，
 你在他身旁鼓荡起赞颂之歌的清风——
 这歌是勒托的儿女应得的，也是皮托圣殿应得的；
@@ -1461,7 +1461,7 @@ Which at Thera Medea spake, which the daughter passionate-willed
 Of Aietes, the Colchian princess, breathed from immortal lips
 To the heroes that with Jason fared on the highway of ships:
 ===Chinese===
-反旋节 1（Antistrophe 1）
+反旋节 1
 
 到第十七代，那话语必将应验——
 那话语是美狄亚（Medea）在特拉（Thera）所说出的；那任性刚烈的女儿——
@@ -1491,7 +1491,7 @@ Wield reins instead of the oar-blade, drive chariots of whirlwind speed.
 For by that augury-token fulfilled shall be Thera’s fate
 To become the mother-city of burgs exceeding great,
 ===Chinese===
-收束节 1（Epode 1）
+收束节 1
 
 “他们不再执持短鳍的海豚，而将驾驭捷足的骏马，
 以缰绳取代桨叶，驱策旋风般迅疾的战车。
@@ -1518,7 +1518,7 @@ Over ridges of homeless desert had they borne for twelve days’ space
 Away from the Ocean the galley that wont o’er the sea to race;
 For they haled her ashore, obeying the counsel spoken of me.
 ===Chinese===
-正旋节 2（Strophe 2）
+正旋节 2
 
 “原来那异乡人与我们相遇，正当众人准备把锚——
 那青铜獠牙的勒羁——系上阿尔戈号的船舷。
@@ -1548,7 +1548,7 @@ But Eurypylus he named him, deathless Earth-shaker’s son,
 Born of the Land-enfolder: yet marking our haste to begone,
 He put forth his hand, and straightway caught up from the earth a clod
 ===Chinese===
-反旋节 2（Antistrophe 2）
+反旋节 2
 
 “然而那宴饮留客之事，英雄们却无从停留，
 因为甜美归乡的呼唤时时引他们离去。
@@ -1577,7 +1577,7 @@ My charge to watch it safely on our helpers the serving-men:
 But ah, they forgat! So on Thera’s isle the unperishing seed
 Of Libya the wide is upwashen before the time decreed.
 ===Chinese===
-收束节 2（Epode 2）
+收束节 2
 
 “漂荡于起伏的外海：我曾一而再
 把这看护的重任托付给我们帮手的仆役：
@@ -1604,9 +1604,9 @@ For then from great Lacedaemon, from Argos’ wide-mouthed bay
 And Mycenae, had warriors thither fared in a mighty array.
 But, as things have befallen, Euphemus shall wed with an alien dame,
 ===Chinese===
-正旋节 3（Strophe 3）
+正旋节 3
 
-“那么到第四代，他的血裔本可借达纳俄斯人（Danaans）之助
+“那么到第四代，他的血裔本可借达那俄斯人（Danaans）之助
 占据利比亚那无边的原野；
 因为那时自伟大的拉栖代梦（Lacedaemon）、自阿尔戈斯（Argos）宽口的港湾
 与迈锡尼（Mycenae），本有武士浩荡而来。
@@ -1634,7 +1634,7 @@ To Kronion’s fertile precinct that lieth beside the Nile.”
 Even such was the chant prophetic that Medea uttered, the while
 Moveless sitting in silence the heroes bowed the head,
 ===Chinese===
-反旋节 3（Antistrophe 3）
+反旋节 3
 
 “当他日后的年岁降临，步入皮托（Pytho）的圣所，
 谕令他率领一队民众渡海，
@@ -1663,12 +1663,12 @@ For thy stammering tongue. Of a surety now in the latter days,
 As when mid the springtide’s roses a burgeoning tree is seen,
 So, eighth in the line of Battus, Arkesilas’ leaf is green.
 ===Chinese===
-收束节 3（Epode 3）
+收束节 3
 
 那时你正前去求问：诸神愿施何等恩典，
 医治你口吃的舌头。诚然，到了今日这迟来的岁月，
 恰如春日蔷薇丛中见一株抽芽的幼树，
-巴图斯（Battus）世系第八代的阿尔克西拉斯（Arkesilas），枝叶正葱茏。
+巴托斯（Battus）世系第八代的阿尔克西拉斯（Arkesilas），枝叶正葱茏。
 
 ===Original===
 Even him did Apollo and Pytho cause to be triumph-renowned
@@ -1690,7 +1690,7 @@ A god-given oracle boded that Pelias should die
 By the hands of Aiolus’ children, or their merciless subtlety.
 Yea, a prophecy came to him chilling the heart of the crafty-souled;
 ===Chinese===
-正旋节 4（Strophe 4）
+正旋节 4
 
 是怎样的伟力如天光覆被，引他们踏上那漫长的海上征途？
 是何等危难以金刚石般的巨钳，把那远征牢牢束紧？
@@ -1720,13 +1720,13 @@ And twofold vesture arrayed him; the garb of the Magnete folk
 To his goodly limbs close-lapping clung; but tossed like a cloak
 O’er his shoulders a pard’s fell screening from arrowy showers lay.
 ===Chinese===
-反旋节 4（Antistrophe 4）
+反旋节 4
 
 那人终于来到，一位魁伟奇异的英雄；
 他来了，铁一般的手握中双矛颤动。
 他一身双重装束：玛格涅忒人（Magnete）的衣装
 紧紧裹住他健美的肢体；肩头却似披风般
-搭着一张豹皮，抵御箭矢如雨的袭击。
+搭着一张豹皮，抵御如箭的骤雨。
 
 ===Original===
 From the glory of his bright tresses nought had been shorn away,
@@ -1749,7 +1749,7 @@ And no man knew him; but awestruck they gazed, and one spake word:
 Of the chariot of brass! And Otus, and Ephialtes thou
 The dauntless, in gleaming Naxos perished long ere now,
 ===Chinese===
-收束节 4（Epode 4）
+收束节 4
 
 无人识得他；众人只惶然凝望，有人开口道：
 “这断然不是阿波罗，也不是阿佛洛狄忒（Aphrodite）的夫君——
@@ -1776,7 +1776,7 @@ His mules and his polished chariot—suddenly stayed he and stared
 In amaze at the one foot sandalled of the man with the left foot bared,
 The unmistakable token! Howbeit he hid in his heart
 ===Chinese===
-正旋节 5（Strophe 5）
+正旋节 5
 
 众人如此彼此相询，一问一答。
 此时珀利阿斯疾驰而来，
@@ -1806,7 +1806,7 @@ From Chariklo and Philyra’s presence, from the cave of the shadows I come
 Whom the Centaur’s stainless daughters reared in their mountain-home.
 Years twice ten there I accomplished, and never deed or word
 ===Chinese===
-反旋节 5（Antistrophe 5）
+反旋节 5
 
 那异乡人却毫无惧色，心平气和地回答君王：
 “我带来的是喀戎（Cheiron）的教诲：
@@ -1835,7 +1835,7 @@ By the lusts of his envy, by violence snatched the sceptre away
 From my father and mother, to whom it pertained by ancestral right,
 These, dreading the tyrant’s outrage, so soon as I looked on the light,
 ===Chinese===
-收束节 5（Epode 5）
+收束节 5
 
 “我听闻有个目无法纪的人，名叫珀利阿斯，
 为嫉羡的欲火所惑，凭强力夺走权杖，
@@ -1862,7 +1862,7 @@ The dwelling wherein my fathers, lords of white steeds, abode;
 For the feet of a son of Aison shall surely not have trode
 Upon alien soil in the homeland, the land I claim for mine!
 ===Chinese===
-正旋节 6（Strophe 6）
+正旋节 6
 
 “我这番身世的梗概与底蕴，你们如今已经知晓；
 我恳请诸位仁厚的市民，明白告诉我
@@ -1892,7 +1892,7 @@ Not from afar came Pheres from Hypereia’s spring:
 From Messene fared Amythaon: Admetus hastening
 Thitherward came with Melampus, and greeted lovingly
 ===Chinese===
-反旋节 6（Antistrophe 6）
+反旋节 6
 
 父亲的两位兄弟也闻讯赶来迎接这归家的儿子，
 一听得他归家踏门的音讯便即启程。
@@ -1921,7 +1921,7 @@ To set forth from the beginning the whole tale unto his kin.
 And these to his counsel consented: from the banqueting-couch straightway
 With these he uprose; to the palace of Pelias on passed they.
 ===Chinese===
-收束节 6（Epode 6）
+收束节 6
 
 到第六日，伊阿宋终于郑重开口，
 向亲眷们从头细诉全部的经过。
@@ -1947,7 +1947,7 @@ Yet their lives glide on to the reckoning stern that for all doth remain.
 But thee and me it behoveth by law our passions to rein,
 And for days to come to be weaving the web of our well-being so.
 ===Chinese===
-正旋节 7（Strophe 7）
+正旋节 7
 
 “人心奔得太快，在背信弃义的酬劳之途上，
 何其迅疾，远胜奔向正义的赏报；
@@ -1977,7 +1977,7 @@ Nor needeth it—lo, all sheep-flocks and tawny herds of kine
 I yield unto thee, and the pastures and tilth-lands, still to be thine,
 Whereof thou hast spoiled my parents, and ever art swelling thy store.
 ===Chinese===
-反旋节 7（Antistrophe 7）
+反旋节 7
 
 “你我二人断不该以长枪或青铜锻的剑
 来瓜分我们父辈财库的美产；
@@ -2006,7 +2006,7 @@ And with words that peaceably sounded did Pelias answer make:
 “I will be as thou wilt: but already is old age compassing
 Mine head; but thy life is waxing in the flower-tide of thy spring;
 ===Chinese===
-收束节 7（Epode 7）
+收束节 7
 
 “免得从中生出新的祸端。”他如此说。
 珀利阿斯以平和的言辞作答：
@@ -2033,7 +2033,7 @@ Whether truly the quest should be ventured; and the oracle biddeth me
 To make ready with speed a galley to bring these home oversea.
 This emprise do thou accomplish of free will: then, when again
 ===Chinese===
-正旋节 8（Strophe 8）
+正旋节 8
 
 “梦中来的声音如此奇异晓谕。
 我也已遣人往卡斯塔利亚（Kastaly）的神谕处问询此事，
@@ -2063,7 +2063,7 @@ The one of Alkmena the star-eyed was born, and of Leda twain.
 And there came two heroes with helmets tossing the stormy mane;
 And these were the Earth-shaker’s scions, and honour was blent with their might.
 ===Chinese===
-反旋节 8（Antistrophe 8）
+反旋节 8
 
 看哪，克洛诺斯之子的三个儿子应召立至：
 战斗的劳苦不能使他们疲乏，他们是至高者的苗裔！
@@ -2092,9 +2092,9 @@ To the toil wherefrom no respite was given, Echion the one,
 And the other Eurytus, joying in the strength of life’s spring-day.
 And swiftly came from their dwelling at the roots of Pangaius that lay
 ===Chinese===
-收束节 8（Epode 8）
+收束节 8
 
-金剑之主赫耳墨斯（Hermes）的两个儿子也奔赴
+金剑之主赫尔墨斯（Hermes）的两个儿子也奔赴
 那不得喘息的劳役：一个是厄喀翁（Echion），
 另一个欧律托斯（Eurytus），正欣享生命春日的力量。
 仄忒斯（Zetes）与卡拉伊斯（Kalais）疾然辞别他们那在潘盖俄斯（Pangaius）
@@ -2119,7 +2119,7 @@ Along with the rest his compeers he should find in the land oversea
 And drain the magic chalice of the glory of chivalry.
 So came they, the flower of all shipmen, down to Iolkos’ shore;
 ===Chinese===
-正旋节 9（Strophe 9）
+正旋节 9
 
 好教无人还依偎在母亲身旁，
 昏沉地酣睡于无险无难的浑噩生涯，而是纵使以死为价，
@@ -2148,10 +2148,10 @@ On the stern unto Zeus the Father of the Heavenly Ones did he cry,
 Unto him whose lance is the lightning; to the rushing feet did he pray
 Of the waves, and the wild wind-pinions, to speed them on their way;
 ===Chinese===
-反旋节 9（Antistrophe 9）
+反旋节 9
 
 他们的首领双手捧起金盏，高高立在船尾，
-向诸天之天的父宙斯呼告，
+向诸天众神之父宙斯呼告，
 向那以闪电为长枪的神明；又祈求涌浪的疾足
 与狂野的风之羽翼为他们催程，
 
@@ -2177,7 +2177,7 @@ To smite with the oar the waters: the swiftly-flashing blade
 Swung by their hands untiring over the sea sped on,
 And the south-wind onward-wafting blew; and so they won
 ===Chinese===
-收束节 9（Epode 9）
+收束节 9
 
 先知言说希望，其中并无恐惧掺杂，一面吩咐
 以桨击水：迅疾闪动的桨刃
@@ -2204,12 +2204,13 @@ And alive they were, and onward they rolled more fearful-fast
 Than the thunderous-roaring battalions of winds; but death at the last
 By the demigods’ voyage was dealt them. To Phasis then came they,
 ===Chinese===
-正旋节 10（Strophe 10）
+正旋节 10
 
 他们呼求航船者之主，护佑他们安然穿过
 那对撞之岩无可抵御的奔冲；那原是两座活岩，
 生生向前翻滚，比雷霆轰鸣的列阵狂风
-更其可怖；而半神们的航行终叫它们毙命。随后他们来到法西斯（Phasis），
+更其可怖；而半神们的航行
+终叫它们毙命。随后他们来到法西斯（Phasis），
 
 ===Original===
 And there with the swart-faced Colchians they clashed in battle-play,
@@ -2233,9 +2234,10 @@ The Suppliant’s Incantation, whose glamour should cause to depart
 All reverent love of parents out of Medea’s heart,
 That a longing for Hellas might lash her with Suasion’s whip, till afire
 ===Chinese===
-反旋节 10（Antistrophe 10）
+反旋节 10
 
-那轮盘无从挣脱；这符咒她是最先传入人间的。女神又把
+那轮盘无从挣脱；这符咒
+她是最先传入人间的。女神又把
 祈援者的咒歌教给埃宋之子，那咒语的魔力当使
 一切对父母的敬爱从美狄亚心头离去，
 好教对希腊（Hellas）的渴念以“劝服”之鞭抽策她，直到她
@@ -2261,7 +2263,7 @@ And the bulls, which out of their glowing jaws were breathing now
 The flame of a fire fierce-burning, as hoof after hoof of them stamped
 On the shuddering ground, as with brazen feet they heavily tramped,
 ===Chinese===
-收束节 10（Epode 10）
+收束节 10
 
 及至埃厄忒斯把金刚石的犁驱到田心，
 连同那双牛——它们炽燃的巨颚间正吞吐
@@ -2288,7 +2290,7 @@ As he spake it, his saffron mantle did Jason cast aside,
 And trusting in God he grappled with the task, and the rushing tide
 Of flame played on him unquailing, for magic wrapped him round
 ===Chinese===
-正旋节 11（Strophe 11）
+正旋节 11
 
 “并赢取那不朽的华衾作为酬报——
 那缀满金光流苏的羊毛。”
@@ -2318,7 +2320,7 @@ And with loving praises they hailed him, and glad acclaiming shout.
 Then straightway the wondrous scion of Helios pointed out
 The place where the golden-gleaming Fleece was hung, wide-strained
 ===Chinese===
-反旋节 11（Antistrophe 11）
+反旋节 11
 
 同伴们向那肢体雄健的英雄伸出手来，
 以示他们的爱戴，把花冠戴上他的鬓发，
@@ -2348,12 +2350,13 @@ Who am leader in song unto many. The serpent lurid-eyed,
 Iridescent-scaled, by the magic spells of the hero died—
 O Arkesilas;—and aided of Medea, he stole her, and fled
 ===Chinese===
-收束节 11（Epode 11）
+收束节 11
 
 对我而言那车轮碾轧的长途太远，时间之沙
 已然低落；况且我自知捷径一条——我乃是为
 众人引歌的向导。那目光幽焰、鳞光幻彩的
-巨龙，便死在那英雄的魔法之下——哦阿尔克西拉斯；——他赖美狄亚之助窃得羊毛，携她而遁，
+巨龙，便死在那英雄的魔法之下，
+哦阿尔克西拉斯；——他赖美狄亚之助窃得羊毛，携她而遁，
 
 ===Original===
 With her who was Pelias’ death-snare. Through Ocean’s deeps they sped
@@ -2373,7 +2376,7 @@ Of your line’s fair fortune. Planted there was Euphemus’ race,
 Destined to fadeless increase through ever-during days.
 In the homesteads of Lacedaemon the wanderers tarried awhile;
 ===Chinese===
-正旋节 12（Strophe 12）
+正旋节 12
 
 他们与那些妇人同衾共枕：就在异乡的田垄里，
 无论黑夜白昼，他们播下你们家门的锦绣命运的
@@ -2404,10 +2407,10 @@ Now learn thou of Oedipus’ wisdom:20—“*If one should shear away*
 *Of its fruitage, it still giveth token of that which it was of old,*
 *Yea, though it should come to the hearth-fire at last in the winter’s cold,*
 ===Chinese===
-反旋节 12（Antistrophe 12）
+反旋节 12
 
 为他们谋划了永秉公义的治道。
-如今请领教俄狄浦斯（Oedipus）的智慧：20——“*倘若有人挥动*
+如今请领教俄狄浦斯（Oedipus）的智慧：[20]——“*倘若有人挥动*
 *利斧斫去一株巍然橡树的枝柯，并羞辱了*
 *它的荣华，纵使它果实凋尽，*
 *它依然昭示着它旧日的姿态，*
@@ -2432,7 +2435,7 @@ The Healer-god honours. For tending a deeply festering sore
 One needeth a hand most gentle. The weakest fool may shake
 A state to its very foundations; but hard is the struggle to make
 ===Chinese===
-收束节 12（Epode 12）
+收束节 12
 
 你是一位恰逢其时的医者；疗愈之神
 荣耀自你倾洒的光辉。疗治深溃的疮伤
@@ -2460,13 +2463,13 @@ The Muse herself is exalted. Now Kyrene knoweth of old,
 And the world-famed hall of Battus knoweth, how righteously
 Demophilus ruled his spirit: a youth mid the youths was he
 ===Chinese===
-正旋节 13（Strophe 13）
+正旋节 13
 
 再把荷马（Homer）的格言中这一句细细思量：——
 “*审慎的信使为每一番*”他说，“*事业带来*
 *格外的美誉。*”一条传达得宜的讯息，
 连缪斯（Muse）本人也为之增辉。昔兰尼早已知晓，
-声名远播的巴图斯王庭也知道，德摩菲卢斯（Demophilus）
+声名远播的巴托斯王庭也知道，德摩菲卢斯（Demophilus）
 怎样以公义驾驭自己的心神：论年岁他是青年中的青年，
 
 ===Original===
@@ -2488,10 +2491,10 @@ In bringing a work to fulfilment;—for Opportunity stays
 By a man but a fleeting moment: well is it marked of him still
 How it waiteth on him as a helper, not as the slave of his will.
 ===Chinese===
-反旋节 13（Antistrophe 13）
+反旋节 13
 
 他不与高贵者争竞；他把事情办到圆满，
-从不久拖：——因为“时机”在一个身旁
+从不久拖：——因为“时机”在一个人身旁
 只作短暂的停留：他分明了然，
 时机如何以助手的身份候立一旁，而非他意志的奴仆。
 
@@ -2519,7 +2522,7 @@ Epode 13
 And this thy banished one prayeth that, now that his cup of pain
 Hath been drained to the dregs, he may look on the home of his youth again,
 ===Chinese===
-收束节 13（Epode 13）
+收束节 13
 
 你这位放逐之人如今祈愿：痛苦的杯盏
 既已饮到残滴，愿他重见青春的故园，
@@ -2546,6 +2549,7 @@ For Arkesilas, late welcomed by a friend on Theban ground.
 ### V / 第五首
 For Arkesilas of Kyrene, on the same victory as the preceding ode. It was sung at Kyrene on the return of the charioteer Karrhotus, the king’s brother-in-law, and leader of his armies (according to the scholiast). He brought back his horses, but his chariot remained at Delphi, consecrated to Apollo.
 ===Chinese===
+第五首
 致昔兰尼的阿尔克西拉斯（Arkesilas），与前一首颂歌庆祝同一胜利。据注疏家（scholiast）所记，此颂系在御者卡尔洛托斯（Karrhotus）——国王的妹婿兼军队统帅——归抵昔兰尼时献唱。他带回了马匹，战车则留在德尔斐（Delphi），奉献给阿波罗。
 
 ===Original===
@@ -2558,14 +2562,14 @@ A charm that wins him friends.
 Thon, O Arkesilas the heaven-blest,
 Since from its first steps glory crowned
 ===Chinese===
-正旋节 1（Strophe 1）
+正旋节 1
 
 财富的权势广被远方，赐予那得享它的人——
 那是命运送来的赠礼，
 与无瑕的尊荣相连：如此他便领回
 一种为他赢得朋友的魅力。
 你，蒙天福的阿尔克西拉斯啊，
-既然荣耀自我生命的最初脚步起便为你加冕，
+既然荣耀自你生命的最初脚步起便为你加冕，
 
 ===Original===
 Thy life, hast held that boon of Heaven in quest,
@@ -2592,7 +2596,7 @@ Crowned with prosperity;
 For over mighty cities king thou art;
 And thy discernment eagle-eyed,
 ===Chinese===
-反旋节 1（Antistrophe 1）
+反旋节 1
 
 凡属高贵者承受神明所赐的权柄，
 无不以最美的风仪；
@@ -2628,7 +2632,7 @@ Not back, to cloak disaster’s shame,
 Excuse, the child of late-wise Afterthought,
 When to the halls he came
 ===Chinese===
-收束节 1（Epode 1）
+收束节 1
 
 福玻斯的欢愉。所以，当人们环绕
 阿佛洛狄忒的昔兰尼秀美园林
@@ -2645,7 +2649,7 @@ But, hailed her guest by Kastaly’s Spring,
 Won for thee with his car a crown of glory—
 Thy car all-conquering!
 ===Chinese===
-巴图斯诸子的殿堂，他们公正的统治永载史册；
+巴托斯诸子的殿堂，他们公正的统治永载史册；
 而是在卡斯塔利亚泉畔受迎为嘉宾，
 以他的战车为你赢得荣耀的花冠——
 你那战无不胜的战车！
@@ -2660,7 +2664,7 @@ But dedicate hath hung
 On Phoebus’ wall the craftsmen’s masteries
 Riding whereon he passed ere then
 ===Chinese===
-正旋节 2（Strophe 2）
+正旋节 2
 
 缰绳始终未断，他驾着战车
 环绕那神圣赛道的十二圈驰过一周，
@@ -2681,7 +2685,7 @@ Unto the God upraised.
 怀抱的幽谷中的平川。
 柏木的圣所如今把它们收藏，
 就安置在那尊自成的塑像近旁——
-那像是克里特弓手们在帕纳索斯（Parnassus）屋顶下
+那像是克里特弓手们在帕尔纳索斯（Parnassus）屋顶下
 向神明举起的。
 
 ===Original===
@@ -2694,7 +2698,7 @@ O Graces of bright hair!
 O happy thou, that after labour sore
 Thou hast the praise of noblest song
 ===Chinese===
-反旋节 2（Antistrophe 2）
+反旋节 2
 
 你理应满心欢悦，欢迎那位
 为你立下如此美功的人。
@@ -2728,11 +2732,11 @@ And grief may intertwine.
 Kyrene’s warder-tower is this, a light
 Of splendour on the stranger shed.
 ===Chinese===
-收束节 2（Epode 2）
+收束节 2
 
 如今没有谁，将来也没有谁能全然
 免于忧患：然而古老的福祉
-仍守候在巴图斯的世系，纵然幸福
+仍守候在巴托斯的世系，纵然幸福
 与哀伤不免交缠。
 这便是昔兰尼的守望之塔，一束华光
 洒照异乡的来客。
@@ -2746,7 +2750,7 @@ Of prophecy might sure fulfilment follow
 For him, Kyrene’s lord.
 ===Chinese===
 是啊，雷霆般喉音的狮子也惊惶地
-从巴图斯的呼喝声中逃散——
+从巴托斯的呼喝声中逃散——
 那来自海外的声音！你们的建立者阿波罗
 以战栗慑住它们，好叫预言的言辞
 在他——昔兰尼之主——身上，
@@ -2762,9 +2766,10 @@ All Song’s sweet melodies.
 Into men’s hearts Fair Governance he brings,
 Mother of peace: o’er Pytho’s cell
 ===Chinese===
-正旋节 3（Strophe 3）
+正旋节 3
 
-是福玻斯赐予男男女女医百病之术；
+是福玻斯赐予男男女女
+医治百病之术；
 他赐下里拉琴，又随己意教人
 唱尽歌之甜美的曲调。
 他把公正的治理带入人心，
@@ -2795,7 +2800,7 @@ That Feast inherited
 Of sacrifice wherein all people share,
 And in thy feast Karneian, King
 ===Chinese===
-反旋节 3（Antistrophe 3）
+反旋节 3
 
 我的先祖——埃吉代家族（Aigeïdae）——源出于此，
 他们蒙诸神恩典、为命运所引，
@@ -2829,7 +2834,7 @@ In swift ships o’er the wave,
 Cleaving a deep path through the sea, and made
 Greater the temple-groves divine,
 ===Chinese===
-收束节 3（Epode 3）
+收束节 3
 
 他们盛情款待那队御车的客人，
 馈以礼物与牺牲——
@@ -2850,7 +2855,7 @@ Hard by the market-place.
 铺出一条平坦的石路，
 供践踏的骏马驰骋，供朝圣的人群
 礼赞我们的护族者阿波罗。
-而如今，巴图斯已在身后长眠，
+而如今，巴托斯已在身后长眠，
 就在市场近旁的一隅。
 
 ===Original===
@@ -2863,7 +2868,7 @@ Before the palace set.
 To them in Hades wins some echo through—
 If such life-music reach the dead—
 ===Chinese===
-正旋节 4（Strophe 4）
+正旋节 4
 
 他与世人同处之时便是有福的：
 至今众人仍敬他如英雄。
@@ -2897,7 +2902,7 @@ In these my triumph-strains.
 His mind, his tongue, transcend his spring of life;
 In courage as a broad-winged erne
 ===Chinese===
-反旋节 4（Antistrophe 4）
+反旋节 4
 
 他，欢欣的皮托颂歌使之不朽的人——
 那是对一切辛劳的胜者酬赏。
@@ -2931,7 +2936,7 @@ Blest Kronos’ Sons, do ye
 Vouchsafe to him alike with hand and mind
 Still to excel. May his work stay,
 ===Chinese===
-收束节 4（Epode 4）
+收束节 4
 
 凡能为他利比亚家园增光的路径
 他都一一走过。如今神明
@@ -2952,13 +2957,14 @@ Also in Pisa’s dell.
 也不被摧折万物的狂风撼毁。
 宙斯宏大的心智永远引导着
 他所钟爱者的命运。
-愿他也赐巴图斯的苗裔以恒久的声名，
+愿他也赐巴托斯的苗裔以恒久的声名，
 直到皮萨（Pisa）的山谷。
 
 ===Original===
 ### VI / 第六首
 For Xenocrates of Akragas, in Sicily, on the victory in the chariot-race won by his son, Thrasybulus, 490 BC.
 ===Chinese===
+第六首
 致西西里阿克拉加斯（Akragas）的色诺克拉底（Xenocrates），贺其子特拉叙布卢斯（Thrasybulus）战车赛夺魁，公元前 490 年。
 
 ===Original===
@@ -2977,7 +2983,7 @@ Of a treasure-house song-upholden
 In Apollo’s glen of the golden
 Gifts gracing his temple-wall.
 ===Chinese===
-正旋节 1（Strophe 1）
+正旋节 1
 
 听啊！我们的犁铧正在划开
 星眸的阿佛洛狄忒的
@@ -3008,7 +3014,7 @@ In Krisa; and men shall acclaim it
 For thy sire and thy kindred, shall name it
 Their glory, their splendour-star.
 ===Chinese===
-正旋节 2（Strophe 2）
+正旋节 2
 
 那宝库任凭暴雨自云端
 驱遣它无情的万军，
@@ -3039,7 +3045,7 @@ And be reverence alway given
 Unto thy parents, even
 To the end, till life be o’er.”
 ===Chinese===
-正旋节 3（Strophe 3）
+正旋节 3
 
 你总是让他坐在你的右手边，
 你如此恪守着那古老的嘱托——
@@ -3070,7 +3076,7 @@ By the lance that Memnon was plying;
 And the sire to his son spake, crying
 For help, being terror-distraught.
 ===Chinese===
-正旋节 4（Strophe 4）
+正旋节 4
 
 昔年强大的安提洛科斯（Antilochus）
 胸中怀着的正是这同样的心肠：
@@ -3097,7 +3103,7 @@ So in after days he seemed
 To the sons of each new generation
 In those old times bygone
 ===Chinese===
-正旋节 5（Strophe 5）
+正旋节 5
 
 那呼声在空中并未落空；
 那神明的儿子独自迎战一位更强者，
@@ -3108,7 +3114,6 @@ In those old times bygone
 每一代新生的儿女眼中，
 他总显得——
 
-### VI（续）/ 第六颂（续）
 
 ===Original===
 Ever the noblest son
@@ -3125,7 +3130,7 @@ Is Thrasybulus outdone
 
 而如今——不论出自何邦何国，无人
 
-能胜过特拉西布洛斯（Thrasybulus）
+能胜过特拉叙布卢斯（Thrasybulus）
 
 ===Original===
 Strophe 6
@@ -3142,7 +3147,7 @@ Grasps at youth’s pleasures, but gathers
 
 Flower-wisdom of poesy
 ===Chinese===
-正旋 6（Strophe 6）
+正旋节 6
 
 在先辈立定的职责之上。
 
@@ -3199,7 +3204,7 @@ When he would hymn the far-prevailing Alkmaionidae,
 
 And their swift steeds’ renown.
 ===Chinese===
-正旋
+正旋节
 
 歌者的胜利之歌，再没有更美的起调，
 
@@ -3237,7 +3242,7 @@ Who made thy shrine in hallowed Pytho, Phoebus Harper-King,
 
 A marvel to behold.
 ===Chinese===
-反旋（Antistrophe）
+反旋节
 
 没有哪座城邦不回荡着那段傲人的传闻——
 
@@ -3275,7 +3280,7 @@ Yet for the recompense my soul is grieved
 
 That envy doth requite
 ===Chinese===
-尾旋（Epode）
+收束节
 
 墨伽克勒斯啊，这些是你与列祖一同赢得的。
 
@@ -3322,7 +3327,7 @@ The master-keys thou holdest. Of thy grace
 
 Welcome the praise
 ===Chinese===
-正旋 1（Strophe 1）
+正旋节 1
 
 温厚慈心的和平女王啊，公义的
 
@@ -3364,7 +3369,7 @@ Their insolence into the abyss of sea
 
 Is hurled by thee.
 ===Chinese===
-反旋 1（Antistrophe 1）
+反旋节 1
 
 可你，一旦有人把你的心
 
@@ -3406,7 +3411,7 @@ Escaped not thee, nor yet the Giants’ king,
 
 Whom lightning’s wing
 ===Chinese===
-尾旋 1（Epode 1）
+收束节 1
 
 而强暴终必压服那狂妄自大的愚人。
 
@@ -3431,9 +3436,9 @@ Crowned with Parnassian wreaths and Dorian song.
 
 福玻斯以仁惠的眷顾，
 
-迎接色诺克拉特斯（Xenokrates）之子从基尔拉一路归乡，
+迎接色诺克拉底（Xenokrates）之子从基尔拉一路归乡，
 
-头戴帕纳索斯（Parnassus）的花冠，和着多里安的歌。
+头戴帕尔纳索斯（Parnassus）的花冠，和着多里安的歌。
 
 ===Original===
 Strophe 2
@@ -3448,7 +3453,7 @@ Her fame abideth flawless as is told
 
 In songs of old.
 ===Chinese===
-正旋 2
+正旋节 2
 
 那座海岛从未失去美惠女神（Graces）的眷爱——
 
@@ -3490,7 +3495,7 @@ To lyre-strings and to song’s soft-rippling gale
 
 Of all that tale,
 ===Chinese===
-反旋 2
+反旋节 2
 
 是啊，她至今仍卓然出众——一族
 
@@ -3532,7 +3537,7 @@ His, nor Kleitomachus’ fame by thee is dimmed,
 
 The mighty-limbed
 ===Chinese===
-尾旋 2
+收束节 2
 
 在角力的搏斗中，你以永不失足的双足，
 
@@ -3574,7 +3579,7 @@ Spake riddling, while that first fight yet was striven:
 
 Brighter shall flame
 ===Chinese===
-正旋 3
+正旋节 3
 
 那第二代的种族，七雄的儿子们，
 
@@ -3616,7 +3621,7 @@ Compassed as with a wreath of victory.
 
 Yet also he
 ===Chinese===
-反旋 3
+反旋节 3
 
 “而那一位，此战中不得不避开敌人的
 
@@ -3658,7 +3663,7 @@ My wreaths of song: the dews of poesy
 
 Thereon shall lie.
 ===Chinese===
-尾旋 3
+收束节 3
 
 “凭诸神的裁定，回到阿巴斯（Abas）壮丽的街衢。”
 
@@ -3700,7 +3705,7 @@ The greatest of all joys within the ken
 
 Of mortal men.
 ===Chinese===
-正旋 4
+正旋节 4
 
 而你，远程的击射者啊，皮托幽谷中那座
 
@@ -3742,7 +3747,7 @@ Voices, doth Justice pace. Ye Gods, hear me!
 
 Oh let there be
 ===Chinese===
-反旋 4
+反旋节 4
 
 你的慧眼，垂顾每一支新歌，使我的吟唱
 
@@ -3784,13 +3789,13 @@ On high the low, abaseth the renowned
 
 Even to the ground.
 ===Chinese===
-尾旋 4
+收束节 4
 
 那些愚人以为，凯旋总出自
 
 自己一己的良谋；然而成功不由人：
 
-上帝才是一切的赐予者；是啊，他
+神明才是一切的赐予者；是啊，他
 
 抬举卑微者，把显赫者
 
@@ -3826,7 +3831,7 @@ From Pythian Games thy glad mien home to bring
 
 Which now I sing;
 ===Chinese===
-正旋 5
+正旋节 5
 
 你怀着决绝的心志，奋力扑向
 
@@ -3868,7 +3873,7 @@ With lifting pinions: riches’ witchery
 
 Doth he defy.
 ===Chinese===
-反旋 5
+反旋节 5
 
 青春正茂便新近赢得
 
@@ -3910,7 +3915,7 @@ Then rests on men a sunbright splendour-sheen
 
 And life serene.
 ===Chinese===
-尾旋 5
+收束节 5
 
 我们是什么？——又算什么？——不过一日即逝的事物！
 
@@ -3944,7 +3949,7 @@ Peleus, Achilles, valiant Telamon ward!
 ===Original===
 For Telesikrates of Kyrene, on his victory in the race in full-armour, 474 BC.
 ===Chinese===
-致库瑞涅（Kyrene）的忒勒西克拉特斯（Telesikrates），贺其全副武装赛跑夺冠，公元前 474 年。
+致昔兰尼（Kyrene）的忒勒西克拉特斯（Telesikrates），贺其全副武装赛跑夺冠，公元前 474 年。
 
 ===Original===
 Strophe 1
@@ -3959,13 +3964,13 @@ At Pytho in the brazen-harnessed races.
 
 His fortune fair I sing, and chant the glory
 ===Chinese===
-正旋 1
+正旋节 1
 
 我欣愿仰承美惠女神深萦的恩典，
 
 放声高唱忒勒西克拉特斯
 
-——库瑞涅之子——
+——昔兰尼之子——
 
 在皮托铜甲武装赛跑中赢得的胜利。
 
@@ -3984,7 +3989,7 @@ And bare her thence upon his chariot golden,
 ===Chinese===
 它为飞驰战车的城邦加冕：
 
-库瑞涅！——古老的传说讲道，
+昔兰尼！——古老的传说讲道，
 
 亮发的勒托（Leto）之子阿波罗（Apollo），把她远远擒获
 
@@ -4022,7 +4027,7 @@ And o’er their bridal couch, the rapture-fruited,
 
 The loveliness of shamefastness down-shedding
 ===Chinese===
-反旋 1
+反旋节 1
 
 于是银足的阿佛洛狄忒（Aphrodite）
 
@@ -4085,9 +4090,9 @@ With maiden-friends home-keeping young as she;
 
 But warring with bronze darts without surcease,
 ===Chinese===
-尾旋 1
+收束节 1
 
-他的孩子库瑞涅，臂膊如雪，
+他的孩子昔兰尼，臂膊如雪，
 
 不爱在织机前来回
 
@@ -4135,7 +4140,7 @@ Apollo, God of the wide quiver, found her.
 
 Straightway amazement-stricken did he cry on
 ===Chinese===
-正旋 2
+正旋节 2
 
 在她四围幽暗的森林深处，
 
@@ -4198,7 +4203,7 @@ To lay on her his glorious hands all-quelling
 
 Even now, or rather to pluck this sweet flower
 ===Chinese===
-反旋 2
+反旋节 2
 
 “以致她如今该在幽暗群山的
 
@@ -4261,7 +4266,7 @@ The maiden’s lineage!—thou to whom everything
 
 Is known, all issues whereto all things tend,
 ===Chinese===
-尾旋 2
+收束节 2
 
 “如今连你——舌头从未撒谎、
 
@@ -4311,7 +4316,7 @@ Of Zeus, where thou shalt make her royal lady
 
 Of a new city. Thou shalt gather thither
 ===Chinese===
-正旋 3
+正旋节 3
 
 “我便说下去吧。你来到这幽荫的林间空地
 
@@ -4374,7 +4379,7 @@ And to the Hours, the splendour-throned in Heaven.
 
 And while upon their knees thy child is lying
 ===Chinese===
-反旋 3
+反旋节 3
 
 “在那里她将生下你赐予的儿子，
 
@@ -4437,7 +4442,7 @@ For in a golden chamber were the twain
 
 Made one, in Libya’s bower, whence she looks down
 ===Chinese===
-尾旋 3
+收束节 3
 
 神明的作为何其迅疾，他们的路何其短促，
 
@@ -4466,7 +4471,7 @@ Greets him who brings to her from Delphi lovely fame.
 
 卡墨阿得斯（Kameades）之子已在皮托
 
-把库瑞涅的城邦与命运送来的美之花朵相连。
+把昔兰尼的城邦与命运送来的美之花朵相连。
 
 他那里的胜利把她的名传扬四方。
 
@@ -4487,7 +4492,7 @@ In everything to grasp the season fitting
 
 Crowneth the emprise. Thebe seven-gated
 ===Chinese===
-正旋 4
+正旋节 4
 
 伟大的武勋总诱使歌者不知不觉
 
@@ -4550,7 +4555,7 @@ Ever, these twain, in battle’s grim arena.
 
 A dullard is the man who never raiseth
 ===Chinese===
-反旋 4
+反旋节 4
 
 王魂尊贵的阿尔克墨涅（Alkmena）在爱中与他和宙斯相连，
 
@@ -4598,7 +4603,7 @@ Three times ere this, Kyrene’s praise outringing.
 
 埃伊纳与尼索斯山（Nisus’ Hill）此前已三度
 
-听过我的歌，都压着库瑞涅的赞美之音。
+听过我的歌，都回荡着昔兰尼的赞美之音。
 
 ===Original===
 Epode 4
@@ -4613,7 +4618,7 @@ Good work accomplished for the common weal,
 
 That jealousy set not at nought the rede
 ===Chinese===
-尾旋 4
+收束节 4
 
 这样，我便逃脱了那讷于言辞的歌者
 
@@ -4663,7 +4668,7 @@ But lo, as I would quench my thirst for singing,
 
 I hear a voice that speaks of old-time glory
 ===Chinese===
-正旋 5
+正旋节 5
 
 在奥林匹亚赛会上，你的名声远播四方，
 
@@ -4726,7 +4731,7 @@ Her father purposed for his princess-daughter.
 
 For he had heard how Danaus meditated
 ===Chinese===
-反旋 5
+反旋节 5
 
 怀着对爱之果实的灼热渴慕，他们追求她，
 
@@ -4789,7 +4794,7 @@ To be the goal and prize, and cried to them
 
 That he should lead her home who foremost sped
 ===Chinese===
-尾旋 5
+收束节 5
 
 那位利比亚之主便要如此裁定，
 
@@ -4846,7 +4851,7 @@ Me from Pelinna and Pytho and sons of Aleuas, for these
 
 Would bring to Hippokleas chanting of victory-choruses.
 ===Chinese===
-正旋 1
+正旋节 1
 
 幸福的斯巴达（Sparta），蒙福的色萨利，因为两地同由
 
@@ -4871,9 +4876,9 @@ Sweet in beginning and end; and this he achieved by thy grace;
 
 And his prowess inborn in the print of the feet of his father doth pace.
 ===Chinese===
-反旋 1
+反旋节 1
 
-他已尝到竞技者的欢悦：帕纳索斯的峡谷迎迓他，
+他已尝到竞技者的欢悦：帕尔纳索斯的峡谷迎迓他，
 
 四周的居民尊他为少年双程赛跑的魁首。
 
@@ -4896,7 +4901,7 @@ So ever may fortune fair follow these in the days to be!
 
 So may their splendour of wealth ever bloom as the flower-starred lea.
 ===Chinese===
-尾旋 1
+收束节 1
 
 因为在奥林匹亚的赛会上，弗里基亚斯（Phrikias）
 
@@ -4921,7 +4926,7 @@ And is hymned of the singers, whose prowess of hands or of feet to the height
 
 Of athlete-triumph hath climbed by his courage and bodily might,
 ===Chinese===
-正旋 2
+正旋节 2
 
 愿这一家赢得希腊甘美福乐的厚赐！
 
@@ -4946,7 +4951,7 @@ But neither the journeying foot nor the galley, quest as they may,
 
 To the Rest-land Auroral shall find the mvstery-hidden way.
 ===Chinese===
-反旋 2
+反旋节 2
 
 还有那有生之年得见儿子蒙命运眷顾、
 
@@ -4971,7 +4976,7 @@ In the festival-banquets of these, and their chants that heavenward soar;
 
 And he laugheth beholding the beasts as they wanton with ramp and roar.
 ===Chinese===
-尾旋 2
+收束节 2
 
 然而统兵的珀耳修斯曾在他们的厅堂赴宴，也曾观瞻
 
@@ -4996,7 +5001,7 @@ Blithely they banquet, nor eld nor wasting disease draw near
 
 To that hallowed folk, but from toil and from clash of sword and spear
 ===Chinese===
-正旋 3
+正旋节 3
 
 是啊，缪斯也从未被放逐于他们的生活之外：少女们
 
@@ -5021,7 +5026,7 @@ And the Gorgon he slew, and he bare that head which luridly shone
 
 With serpents that dealt to the island people a death of stone.
 ===Chinese===
-反旋 3
+反旋节 3
 
 远远而居，也躲开了那专制的报应女神。
 
@@ -5046,7 +5051,7 @@ For the flower-sweet glory of this my song ever restlessly flies
 
 From legend to legend, a bee with honey-laden thighs.
 ===Chinese===
-尾旋 3
+收束节 3
 
 只要神明成全，便没有什么事难得让人不敢信、不足惊叹。
 
@@ -5071,7 +5076,7 @@ Looked on by maidens young, for his victory-garlands’ sake.
 
 Men’s hearts do diverse temptations with longing captive take;
 ===Chinese===
-正旋 4
+正旋节 4
 
 啊，我相信，当厄菲瑞（Ephyra）歌者的嘴唇
 
@@ -5096,7 +5101,7 @@ Shall be Thorax’ friendship, I trust! On this car of the Muses I ride
 
 By the help he hath rendered, a friend to a friend, and a guide to a guide.
 ===Chinese===
-反旋 4
+反旋节 4
 
 但每个人奋力拼搏赢得的彩品，才是当下
 
@@ -5121,7 +5126,7 @@ Yea, best in the hands of highborn men doth the piloting lie
 
 Of cities wherein their fathers have ruled in the years gone by.
 ===Chinese===
-尾旋 4
+收束节 4
 
 那从不偏离正道的灵魂，如黄金经试金石检验。
 
@@ -5151,11 +5156,11 @@ Was Ino, who dost share the hyaline caves
 
 Of Nereus’ daughters, maidens of the waves;
 ===Chinese===
-正旋 1
+正旋节 1
 
 卡德摩斯的女儿们！——在烈焰中升上
 
-奥林波斯（Olympus）街衢的塞墨勒（Semele）——还有白袍女神，
+奥林匹斯（Olympus）街衢的塞墨勒（Semele）——还有白袍女神，
 
 她在尘世的名字叫伊诺（Ino），如今与涅柔斯（Nereus）的女儿们、
 
@@ -5189,7 +5194,7 @@ Born of Harmonia! Lo, he doth command
 
 The host of goddess-heroines of the land
 ===Chinese===
-反旋 1
+反旋节 1
 
 并命名那圣所为伊斯墨尼昂（Ismenian），真确
 
@@ -5231,7 +5236,7 @@ In those rich fields where Pylades the loyal
 
 Welcomed the heir to Sparta’s sceptre royal,
 ===Chinese===
-尾旋 1
+收束节 1
 
 歌唱七门忒拜的荣光，
 
@@ -5256,13 +5261,13 @@ Most foul of Klytaemnestra, when she laid
 
 The young child’s father dead with murderous blade,
 ===Chinese===
-正旋 2
+正旋节 2
 
 俄瑞斯忒斯（Orestes）：他的乳母阿尔西诺厄（Arsinoe）
 
 把他从凶暴的手中、从克吕泰墨涅斯特拉（Klytaemnestra）
 
-最早鄙的背叛里救出；那时她挥凶刃
+最卑鄙的背叛里救出；那时她挥凶刃
 
 砍倒了幼孩的父亲，
 
@@ -5294,7 +5299,7 @@ When on the altar Iphigeneia lay
 
 Beside Euripus’ sea-gorge, far away
 ===Chinese===
-反旋 2
+反旋节 2
 
 那屠杀出自一个无情妇人之手。她可是被
 
@@ -5336,7 +5341,7 @@ So, after ten long years returned, to die on
 
 His own hearthstone in Amyklae, Atreus’ scion,
 ===Chinese===
-尾旋 2
+收束节 2
 
 任凭邻人幸灾乐祸的口舌传播：因为
 
@@ -5348,7 +5353,7 @@ His own hearthstone in Amyklae, Atreus’ scion,
 
 就这样，那阿特柔斯（Atreus）的后裔远征十年归来，
 
-却死在阿密克莱（Amyklae）自家的炉边，
+却死在阿米克莱（Amyklae）自家的炉边，
 
 ===Original===
 Strophe 3
@@ -5361,7 +5366,7 @@ Low all Troy’s homes delectable in flame.
 
 But that child-head, his son Orestes, came
 ===Chinese===
-正旋 3
+正旋节 3
 
 还把那位先知少女一同拽向死亡；
 
@@ -5382,7 +5387,7 @@ A son to join with hers her paramour’s slaughter.
 ===Chinese===
 平安抵达老斯特罗菲俄斯（Strophius）家中——他父亲的义友，
 
-住在帕纳索斯峰下的山谷里。
+住在帕尔纳索斯峰下的山谷里。
 
 岁月冷眼守着那女凶手，直到为她送来
 
@@ -5399,7 +5404,7 @@ Sought the straight path I travelled hitherto!
 
 Was it some wind that from the right course blew
 ===Chinese===
-反旋 3
+反旋节 3
 
 朋友们啊，真的，走到岔路一分为二之处，
 
@@ -5441,7 +5446,7 @@ When down Olympus’ world-famed course went dashing
 
 Their horses’ splendour of swiftness sunlike-flashing.
 ===Chinese===
-尾旋 3
+收束节 3
 
 忽而献给父亲在皮托赢得的花冠，
 
@@ -5453,7 +5458,7 @@ Their horses’ splendour of swiftness sunlike-flashing.
 
 当骏马疾驰而下，在举世闻名的
 
-奥林波斯赛道上，迅疾的神采如骄阳闪耀。
+奥林匹斯赛道上，迅疾的神采如骄阳闪耀。
 
 ===Original===
 Strophe 4
@@ -5466,7 +5471,7 @@ A host of Hellene rivals by their speed.
 
 God grant that I may crave such prowess-meed
 ===Chinese===
-正旋 4
+正旋节 4
 
 最后，在赤裸的赛跑者中间，他们昂然
 
@@ -5504,7 +5509,7 @@ When he who hath climbed high holds his spirit’s reins,
 
 And the brute pride of arrogance restrains.
 ===Chinese===
-反旋 4
+反旋节 4
 
 我以全力谋求公众的福祉。
 
@@ -5546,7 +5551,7 @@ Who in the tomb lie through one day of sorrow,
 
 On whom Heaven’s glory shineth on each morrow.
 ===Chinese===
-尾旋 4
+收束节 4
 
 正是这美名，把伊菲克勒斯之子伊俄拉俄斯
 
@@ -5578,7 +5583,7 @@ Sheep-pastured, throned on thine hill of the ramparts stately-towered,
 
 With kindly favour of Gods and of men accept, O Queen,
 ===Chinese===
-正旋 1
+正旋节 1
 
 华光的恋人，蒙受美之恩赐超越万城的女王，
 
@@ -5616,9 +5621,9 @@ When Perseus had smitten the third, their sister, with bronze death-wreaking,
 
 And bare thence doom to Seriphus’ island-folk and their chief.
 ===Chinese===
-正旋 2
+正旋节 2
 
-那哀恸，她听自家蛇发的可怖少女们尖声哀号，
+那哀恸，她听见自蛇发的可怖少女们尖声哀号，
 
 最深沉的悲恸之苦自她们唇间倾泻而出——
 
@@ -5654,7 +5659,7 @@ The man she befriended, she framed the manifold music that welleth
 
 From the flute, that her harmonies so might mimic the shrieks of pain
 ===Chinese===
-正旋 3
+正旋节 3
 
 那达那厄之子——传说讲，他因金雨而生。
 
@@ -5692,7 +5697,7 @@ Of the Nymph of Kephisus, true witnesses they of the dance soft-swinging.
 
 If bliss among mortals there be, ’tis not won but with travail-throes.
 ===Chinese===
-正旋 4
+正旋节 4
 
 乐音急管繁弦，穿过锤薄的铜器与挺立的苇管，
 

@@ -8,8 +8,6 @@ To my sisters
 
 **萨阿达与阿黛尔**
 
----
-
 ===Original===
 To my brother
 

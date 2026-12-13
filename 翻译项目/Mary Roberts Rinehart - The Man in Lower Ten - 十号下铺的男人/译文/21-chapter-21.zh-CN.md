@@ -78,7 +78,7 @@ But McKnight never sees any jokes but his own. He flung the horn clattering into
 Stogie came in, bringing a few additions to our comfort. When he went out I told my story.
 
 ===Chinese===
-斯托吉（Stogie）进来了，给我们带了些让我们更舒服的东西。他出去后，我就讲了我的经历。
+斯托基（Stogie）进来了，给我们带了些让我们更舒服的东西。他出去后，我就讲了我的经历。
 
 ===Original===
 “You must remember,” I said, “that I had seen this woman before the morning of the wreck. She was buying her Pullman ticket when I did. Then the next morning, when the murder was discovered, she grew hysterical, and I gave her some whisky. The third and last time I saw her, until tonight, was when she crouched beside the road, after the wreck.”
@@ -138,7 +138,7 @@ McKnight straightened up and looked at me.
 “But listen, man.” McKnight was growing excited. “What do you figure out of this? The Conway woman knows you have taken the notes to Pittsburg. The probabilities are that she follows you there, on the chance of an opportunity to get them, either for Bronson or herself.
 
 ===Chinese===
-“但是听着，伙计。”麦克奈特变得激动起来。“你对此有什么看法？康威（Conway）那个女人知道你把笔记带到了匹兹堡（Pittsburg）。很可能她跟着你去了那里，指望有机会拿到它们，不管是为布朗森还是为她自己。
+“但是听着，伙计。”麦克奈特变得激动起来。“你对此有什么看法？康威（Conway）那个女人知道你把票据带到了匹兹堡（Pittsburg）。很可能她跟着你去了那里，指望有机会拿到它们，不管是为布朗森还是为她自己。
 
 ===Original===
 “Nothing doing during the trip over or during the day in Pittsburg; but she learns the number of your berth as you buy it at the Pullman ticket office in Pittsburg, and she thinks she sees her chance. No one could have foreseen that that drunken fellow would have crawled into your berth.
@@ -150,7 +150,7 @@ McKnight straightened up and looked at me.
 “Now, I figure it out this way: She wanted those notes desperately—does still—not for Bronson, but to hold over his head for some purpose. In the night, when everything is quiet, she slips behind the curtains of lower ten, where the man’s breathing shows he is asleep. Didn’t you say he snored?”
 
 ===Chinese===
-“现在，我是这样推断的：她极其需要那些笔记——现在仍然需要——不是为了布朗森，而是为了在某种目的上要挟他。夜里，万籁俱寂时，她溜到十号下铺的帘子后面，从那男人的呼吸声可以判断他睡着了。你不是说他打鼾吗？”
+“现在，我是这样推断的：她极其需要那些票据——现在仍然需要——不是为了布朗森，而是为了在某种目的上要挟他。夜里，万籁俱寂时，她溜到十号下铺的帘子后面，从那男人的呼吸声可以判断他睡着了。你不是说他打鼾吗？”
 
 ===Original===
 “He did!” I affirmed. “But I tell you—”
@@ -174,7 +174,7 @@ He was leaning forward, excitedly, and I could almost see the gruesome tragedy h
 “She draws out the wallet. Then, perhaps she remembers the alligator bag, and on the possibility that the notes are there, instead of in the pocketbook, she gropes around for it. Suddenly, the man awakes and clutches at the nearest object, perhaps her neck chain, which breaks. She drops the pocketbook and tries to escape, but he has caught her right hand.
 
 ===Chinese===
-“她抽出钱包。然后，也许她想起了鳄鱼皮包，想着笔记可能在那里，而不是在钱包里，于是她摸索着去找。突然，男人醒了，抓住了离他最近的东西，也许是她的项链，项链断了。她丢下钱包想逃跑，但他抓住了她的右手。
+“她抽出钱包。然后，也许她想起了鳄鱼皮包，想着票据可能在那里，而不是在钱包里，于是她摸索着去找。突然，男人醒了，抓住了离他最近的东西，也许是她的项链，项链断了。她丢下钱包想逃跑，但他抓住了她的右手。
 
 ===Original===
 “It is all in silence; the man is still stupidly drunk. But he holds her in a tight grip. Then the tragedy. She must get away; in a minute the car will be aroused. Such a woman, on such an errand, does not go without some sort of a weapon, in this case a dagger, which, unlike a revolver, is noiseless.
@@ -186,7 +186,7 @@ He was leaning forward, excitedly, and I could almost see the gruesome tragedy h
 “With a quick thrust—she’s a big woman and a bold one—she strikes. Possibly Hotchkiss is right about the left-hand blow. Harrington may have held her right hand, or perhaps she held the dirk in her left hand as she groped with her right. Then, as the man falls back, and his grasp relaxes, she straightens and attempts to get away. The swaying of the car throws her almost into your berth, and, trembling with terror, she crouches behind the curtains of lower ten until everything is still. Then she goes noiselessly back to her berth.”
 
 ===Chinese===
-“她迅速一刺——她是个高大而大胆的女人——她出手了。也许霍奇基斯关于左手刺击的看法是对的。哈灵顿（Harrington）可能抓住了她的右手，或者她在右手摸索时左手握着匕首。然后，当男人向后倒下，他的抓握松开时，她直起身试图逃跑。车厢的摇晃几乎把她甩进了你的铺位，她浑身颤抖地蜷缩在十号下铺的帘子后面，直到一切归于平静。然后她悄无声息地回到了自己的铺位。”
+“她迅速一刺——她是个高大而大胆的女人——她出手了。也许霍奇基斯关于左手刺击的看法是对的。哈林顿（Harrington）可能抓住了她的右手，或者她在右手摸索时左手握着匕首。然后，当男人向后倒下，他的抓握松开时，她直起身试图逃跑。车厢的摇晃几乎把她甩进了你的铺位，她浑身颤抖地蜷缩在十号下铺的帘子后面，直到一切归于平静。然后她悄无声息地回到了自己的铺位。”
 
 ===Original===
 I nodded.
@@ -198,7 +198,7 @@ I nodded.
 “It seems to fit partly, at least,” I said. “In the morning when she found that the crime had been not only fruitless, but that she had searched the wrong berth and killed the wrong man; when she saw me emerge, unhurt, just as she was bracing herself for the discovery of my dead body, then she went into hysterics. You remember, I gave her some whisky.
 
 ===Chinese===
-“至少部分吻合，”我说。“早上她发现犯罪不仅徒劳无功，而且她找错了铺位，杀错了人；当她看到我安然无恙地出现，而她正准备面对我发现我的尸体时，她歇斯底里了。你记得，我给了她一些威士忌。
+“至少部分吻合，”我说。“早上她发现犯罪不仅徒劳无功，而且她找错了铺位，杀错了人；当她看到我安然无恙地出现，而她正准备面对我的尸体时，她歇斯底里了。你记得，我给了她一些威士忌。
 
 ===Original===
 “It really seems a tenable theory. But, like the Sullivan theory, there are one or two things that don’t agree with the rest. For one thing, how did the remainder of that chain get into Alison West’s possession?”
@@ -228,7 +228,7 @@ I nodded.
 “Hotchkiss is no fool,” I said warmly. “Under all his theories there’s a good hard layer of common sense. And we must remember, Rich, that neither of our theories includes the woman at Doctor Van Kirk’s hospital, that the charming picture you have just drawn does not account for Alison West’s connection with the case, or for the bits of telegram in the Sullivan fellow’s pajamas pocket. You are like the man who put the clock together; you’ve got half of the works left over.”
 
 ===Chinese===
-“霍奇基斯不是傻瓜，”我热切地说。“在他所有的理论下面，都有一层坚实可靠的常识。而且我们必须记住，里奇，我们俩的理论都没有包括范·柯克医生（Doctor Van Kirk）医院里的那个女人，你刚刚描绘的那幅迷人图景也没有解释艾莉森·韦斯特与此案的关联，或者沙利文那家伙睡衣口袋里的那些电报碎片。你就像那个组装钟表的人；你剩下了一半零件。”
+“霍奇基斯不是傻瓜，”我热切地说。“在他所有的理论下面，都有一层坚实可靠的常识。而且我们必须记住，里奇，我们俩的理论都没有包括范柯克医生（Doctor Van Kirk）医院里的那个女人，你刚刚描绘的那幅迷人图景也没有解释艾莉森·韦斯特与此案的关联，或者沙利文那家伙睡衣口袋里的那些电报碎片。你就像那个组装钟表的人；你剩下了一半零件。”
 
 ===Original===
 “Oh, go home,” said McKnight disgustedly. “I’m no Edgar Allan Poe. What’s the use of coming here and asking me things if you’re so particular?”

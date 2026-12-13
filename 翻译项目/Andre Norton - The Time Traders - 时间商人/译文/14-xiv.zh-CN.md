@@ -1,4 +1,4 @@
-## XIV
+## XIV / 第十四章
 
 ===Original===
 "… that's my half of it. The rest of it you know." Ross held his hands close to the small fire sheltered in the pit he had helped dig and flexed his cold-numbed fingers in the warmth.

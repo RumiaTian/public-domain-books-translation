@@ -106,7 +106,7 @@ Half-past eight found me ascending the great, dim staircase of the house in Nevi
 Mr. Bellingham chuckled grimly. “You make me feel like a microbe,” he said. “However, if you would care to take a peep at me through your microscope, I will crawl on to the stage for your inspection, though it is not *my* actions that furnish the materials for your psychological studies. It is my poor brother who is the *Deus ex machina*, who, from his unknown grave, as I fear, pulls the strings of this infernal puppet-show.”
 
 ===Chinese===
-贝林厄姆先生苦笑了一声。“您让我觉得自己像只微生物，”他说，“不过，您既然肯透过显微镜窥我一眼，我就自己爬上载物台听凭检验吧——只是为您的心理研究供给材料的，并不是*我*的行止。那*Deus ex machina*（解围之神）的角色，是由我那可怜的哥哥充当的——他，我恐怕，正从那座无人知晓的坟墓里，牵动着这出可恶傀儡戏的提线。”
+贝林厄姆先生苦笑了一声。“您让我觉得自己像只微生物，”他说，“不过，您既然肯透过显微镜窥我一眼，我就自己爬上载物台听凭检验吧——只是为您的心理研究供给材料的，并不是*我*的行止。那“解围之神”（*Deus ex machina*）的角色，是由我那可怜的哥哥充当的——他，我恐怕，正从那座无人知晓的坟墓里，牵动着这出可恶傀儡戏的提线。”
 
 ===Original===
 He paused and for a space gazed thoughtfully into the grate as if he had forgotten my presence. At length he looked up and resumed:

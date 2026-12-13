@@ -10,7 +10,7 @@ Might it not prove something if we were to discover where that morphine had come
 ===Chinese===
 我得承认，那天夜里我做起分内事来多少有些机械，而且总忍不住留意着梅达——您要明白，这并非出于猜疑，只不过近日接连出的事端实在让我心绪难宁。的确，那天夜里我有太多事情要想。
 
-科罗尔的晚宴以及随后那场骇人的变故，发生在星期四夜里。星期五午后不久，莱瑟尼医生的尸体就被发现了。星期五夜里我们值第二班，一名警察斜倚着18号病房（Room 18）那扇不祥的房门；星期六就是刚刚过去的那一天。星期六夜里——其实已是星期日凌晨——我正坐在病历台旁值第二班，那个惊人的念头忽然冒了出来。我当时正盯着一份份病历单出神，满心都是这几日堆来的难解之谜，忽然之间，我想起了吗啡。
+科罗尔的晚宴以及随后那场骇人的变故，发生在星期四夜里。星期五午后不久，莱瑟尼医生的尸体就被发现了。星期五夜里我们值第二班，一名警察斜倚着18号病房那扇不祥的房门；星期六就是刚刚过去的那一天。星期六夜里——其实已是星期日凌晨——我正坐在病历台旁值第二班，那个惊人的念头忽然冒了出来。我当时正盯着一份份病历单出神，满心都是这几日堆来的难解之谜，忽然之间，我想起了吗啡。
 
 倘若我们能查明那批吗啡的来路，会不会就能说明些什么呢？吗啡可不是能随手揣在口袋或小化妆包里的东西；它极难到手，而在圣安医院，对这种药物的使用数量有着最严格的核查。南翼那一周的吗啡记录，账目能对得上吗？
 
@@ -140,11 +140,11 @@ There were some disbelievers at table, this despite the student nurse appearing 
 Higgins was down there, fussing around a grape basket which he had lined with an old duster, which, by the way, made the baby cats smell quite distinctly of cedar oil and must have puzzled their proud and complacent mother. The kittens themselves were not much to boast of, resembling, indeed, very young and scrawny rats and squirming vigorously and squealing when the girls picked them up and passed them from one to the other. There was a heated discussion over their names; it was felt they should bear some relation to the mother’s name, and Morgue is not an easy name with which to relate. They settled on Accident, Appendicitis, and Ambulance. The kittens were all black, to my mind not a particularly happy or propitious colour, and Melvina Smith, who is pale and superstitious and would not touch an opal with a ten-foot rod, exclaimed in italics that trouble was coming to St. Ann’s. Upon which someone murmured that trouble had already come and Melvina said, yes, but it always came in Threes and these three black cats were a sure sign that bad luck would come in threes here. She pointed out, reasonably enough, that Morgue could as well have had four kittens, or two, but no, she had had three. And that furthermore, who ever heard of Morgue having kittens before, and it was certain she had had them this time just to warn us of the third—er—trouble.
 
 ===Chinese===
-头一桩，地下室那只名叫「太平间」（Morgue）的猫——它瘦巴巴、脾气坏，养着纯粹图个实用——竟产下三只健壮的小猫，把我们全都惊动了。一连好几年，大家的定论都是这在本领上属于生理不可能；这消息由一名当真见过小猫的学生护士带上餐桌，登时引起一阵轰动，好歹有那么片刻，把我们从这几日太过缠人的难题里分了分神。
+头一桩，地下室那只名叫“太平间”（Morgue）的猫——它瘦巴巴、脾气坏，养着纯粹图个实用——竟产下三只健壮的小猫，把我们全都惊动了。一连好几年，大家的定论都是这在本领上属于生理不可能；这消息由一名当真见过小猫的学生护士带上餐桌，登时引起一阵轰动，好歹有那么片刻，把我们从这几日太过缠人的难题里分了分神。
 
-餐桌上仍有几位不信，尽管那名学生护士为把这事敲实，还搬出希金斯的意见，说「太平间」在这方面显露了相当的天赋。于是早饭过后，我们成群结队地下到锅炉房，要亲眼看个究竟。
+餐桌上仍有几位不信，尽管那名学生护士为把这事敲实，还搬出希金斯的意见，说“太平间”在这方面显露了相当的天赋。于是早饭过后，我们成群结队地下到锅炉房，要亲眼看个究竟。
 
-希金斯正在下面忙活，围着一只葡萄絮篮打转——篮里垫了块旧掸布，顺带一提，这使得小猫们浑身一股分明的雪松油味，想必也叫它们那位高傲自得的猫妈妈纳闷。小猫本身没什么可夸口的，实在像极了初生的瘦老鼠，姑娘们把它们抱起来一个个传递时，它们拼命扭动，吱吱尖叫。为起名字还起过一场热烈的争执；大家觉得名字总该同母亲的名字沾亲，可「太平间」这名字实在不好沾亲。最后定下来叫「意外」「阑尾炎」和「救护车」。小猫全是黑的，依我看这颜色算不得多喜幸或多吉利，而梅尔维娜·史密斯（Melvina Smith）——她面色苍白又迷信，给她十尺长的杆子都不肯碰蛋白石一下——用斜体字般加重的口气惊呼道，圣安医院要出事了。于是有人低声嘀咕说事早出了，梅尔维娜说，是出了，可祸事从来都是三件一齐来，这三只黑猫便是铁证，坏运道要在这里一而再、再而三地降临。她还振振有词地指出，「太平间」本可以生四只小猫，或者两只，可不，偏偏生了三只。再说，谁听说过「太平间」从前生过小猫？可见它这回产崽，铁定就是为了警示我们第三桩——呃——祸事。
+希金斯正在下面忙活，围着一只葡萄絮篮打转——篮里垫了块旧掸布，顺带一提，这使得小猫们浑身一股分明的雪松油味，想必也叫它们那位高傲自得的猫妈妈纳闷。小猫本身没什么可夸口的，实在像极了初生的瘦老鼠，姑娘们把它们抱起来一个个传递时，它们拼命扭动，吱吱尖叫。为起名字还起过一场热烈的争执；大家觉得名字总该同母亲的名字沾亲，可“太平间”这名字实在不好沾亲。最后定下来叫“意外”“阑尾炎”和“救护车”。小猫全是黑的，依我看这颜色算不得多喜幸或多吉利，而梅尔维娜·史密斯（Melvina Smith）——她面色苍白又迷信，给她十尺长的杆子都不肯碰蛋白石一下——用斜体字般加重的口气惊呼道，圣安医院要出事了。于是有人低声嘀咕说事早出了，梅尔维娜说，是出了，可祸事从来都是三件一齐来，这三只黑猫便是铁证，坏运道要在这里一而再、再而三地降临。她还振振有词地指出，“太平间”本可以生四只小猫，或者两只，可不，偏偏生了三只。再说，谁听说过“太平间”从前生过小猫？可见它这回产崽，铁定就是为了警示我们第三桩——呃——祸事。
 
 ===Original===
 Well, for my part, I felt that Morgue would not go to so much bother, she being by nature unobliging and apt to mistrust our most friendly advances. But already the girls were putting the kittens in the basket and casting rather frightened glances into Morgue’s inscrutable yellow eyes, and drifting toward the stairway. I could have wrung Melvina’s foolish little neck, but naturally I followed them.
@@ -154,9 +154,9 @@ On the way upstairs Olma Flynn remarked earnestly that it was nice that Morgue h
 As I reached the top of the stairs Higgins called to me.
 
 ===Chinese===
-唉，就我而言，我倒觉得「太平间」才不肯费这么大周章，它天性不肯通融，对我们最友善的亲近也多半犯疑。可姑娘们已经在把小猫放回篮里，一边朝「太平间」那双高深莫测的黄眼睛投去颇为惧怕的目光，一边朝楼梯口飘然而去。我真想拧断梅尔维娜那愚蠢的小脖子，可自然，我还是跟了上去。
+唉，就我而言，我倒觉得“太平间”才不肯费这么大周章，它天性不肯通融，对我们最友善的亲近也多半犯疑。可姑娘们已经在把小猫放回篮里，一边朝“太平间”那双高深莫测的黄眼睛投去颇为惧怕的目光，一边朝楼梯口飘然而去。我真想拧断梅尔维娜那愚蠢的小脖子，可自然，我还是跟了上去。
 
-上楼路上，奥尔玛·弗琳一脸恳切地说，「太平间」幸亏没生十只小猫，真是万幸。几个不那么缺心眼的姑娘闻言笑了，梅尔维娜朝奥尔玛投去苍白而责备的一瞥。而奥尔玛呢，实实在在是一片赤诚的感恩，才说出那句话来的。
+上楼路上，奥尔玛·弗琳一脸恳切地说，“太平间”幸亏没生十只小猫，真是万幸。几个不那么缺心眼的姑娘闻言笑了，梅尔维娜朝奥尔玛投去苍白而责备的一瞥。而奥尔玛呢，实实在在是一片赤诚的感恩，才说出那句话来的。
 
 我刚到楼梯顶上，希金斯喊住了我。
 
@@ -204,7 +204,7 @@ I found the noon service in the little chapel remarkably well attended, with pra
 
 上楼时我顺手捡起了星期天的报纸。副刊又是医院的照片：成群的护士、一段圣安医院的小史，着意铺陈它多年的服务，末了却把过去几天的案子耸人听闻地摘要一番——星期天副刊向来就是这个做派，倒也并不惹人厌。我甚至找到了自己几年前的一张照片，那时兴的还是蓬巴杜高发髻和垫得高高的胸脯。照片拍得不能算恭维人，下面的说明文字更不能——竟称我是圣安医院最老的护士之一！往下又乖巧地补一句，说是就资历而论最老，可这张照片无可辩驳地出卖了我的年头，我把报纸往废纸篓里一摔，努力安顿自己入睡。而且不妨再补一句：没能睡着。
 
-午间礼拜时，我发现小教堂里出席的人出奇地多，祈祷书堂堂在目，护士们倾巢而出。年轻牧师布了一篇相当不错的道，讲的是「你们不要害怕」，只是依我看，这题目切景得有点过了头，叫人不安，也有失风雅。
+午间礼拜时，我发现小教堂里出席的人出奇地多，祈祷书堂堂在目，护士们倾巢而出。年轻牧师布了一篇相当不错的道，讲的是“你们不要害怕”，只是依我看，这题目切景得有点过了头，叫人不安，也有失风雅。
 
 ===Original===
 Sunday is usually a rather festive day in St. Ann’s but that Sunday was anything but pleasant. No visitors were permitted, which made the patients fretful and hard to please. Moreover, we could not prevent an almost constant stream of morbidly inclined sightseers whose automobiles splashed along the muddy road in front of the hospital, and who stared through the fog and pointed with melancholy satisfaction.
@@ -298,7 +298,7 @@ I joined the other two in the study in time to catch a strained something in the
 ===Chinese===
 我并不比先前多明白多少，而且实在看不出还能再问赫尔达些什么。反正她多半已把知道的都倒给了我，因为赫尔达的天性，就是听到什么传什么。
 
-我回到书房那两位中间时，正赶上空气里有种紧绷绷的什么，叫我不由自主地顿住，把两人来回打量。梅达直挺挺地站着，眼睛像蓝色的火焰在烧，十指紧攥，攥得指节和指甲都发了白，浑身的姿态透着挑衅、愤怒，还有——没错，惊惶。科罗尔则优雅地向后靠在椅中，奶白的蕾丝茶会袍从她褐色的颈边柔柔滑落，一只手上的黄玉接着火光，那双奇异的眼睛懒懒眯起，神情像极了「太平间」，我差点倒抽一口气。
+我回到书房那两位中间时，正赶上空气里有种紧绷绷的什么，叫我不由自主地顿住，把两人来回打量。梅达直挺挺地站着，眼睛像蓝色的火焰在烧，十指紧攥，攥得指节和指甲都发了白，浑身的姿态透着挑衅、愤怒，还有——没错，惊惶。科罗尔则优雅地向后靠在椅中，奶白的蕾丝茶会袍从她褐色的颈边柔柔滑落，一只手上的托帕石接着火光，那双奇异的眼睛懒懒眯起，神情像极了“太平间”，我差点倒抽一口气。
 
 ===Original===
 But as to that, resemblance to a cat or other animal is nothing to hold against a person, I argued reasonably to myself; there is a cashier in the City National who looks like nothing so much as a mild and woolly sheep and is yet, as far as I know, an upright and respectable man.
@@ -354,7 +354,7 @@ He was about to decline, I think, when Huldah opened the door, said “Mr. O’L
 
 “什么？——哦，茶？”巴尔曼医生把写下的记录同原件核对了一遍，抬眼朝屋子里扫了一圈，那嫌恶几乎不加掩饰。他向来是个感觉敏锐的人，我敢说，走进这间处处鲜明诉说着莱瑟尼医生的屋子，他的感受同我当初别无二致。
 
-我想他正要推辞，赫尔达开了门，报出一声「奥利里先生」，那架势活像放了一铳霰弹；兰斯·奥利里走了进来，灰色的眼睛因这通报的方式微微闪出笑意。
+我想他正要推辞，赫尔达开了门，报出一声“奥利里先生”，那架势活像放了一铳霰弹；兰斯·奥利里走了进来，灰色的眼睛因这通报的方式微微闪出笑意。
 
 ===Original===
 It was odd to see how the appearance of this slight, perfectly groomed young man, with his clear, gray eyes and thoughtful, well-shaven face, affected us all. Dr. Balman sat down slowly as if after all he had decided to stay. Jim Gainsay fastened a narrow, enigmatic look upon the newcomer and lit another cigarette, Maida’s eyes widened a little and her hands sought each other in her white lap—and Corole adjusted the lace of her gown, smiled seductively at O’Leary, remembered she was mourning and sobered wistfully.
@@ -412,7 +412,7 @@ I shook myself free from such morbid reflections, said a brusque goodbye to Coro
 ===Chinese===
 恰巧他说这话时，我的目光正落在科罗尔身上，于是看见她柔软的褐色手指把捏着的那块杏仁饼攥得粉碎，直到它散落在茶具推车上，成了一小堆敷着糖粉的甜屑。我飞快地看了看奥利里，可他的目光显然正落在壁炉里那段木柴上。
 
-那一刻真叫人难堪，就在那间屋子里——沿墙的书籍、壁龛里的三角钢琴，无不鲜活地诉说着莱瑟尼医生。我们「全体」都要被传唤作证了。而几天前的那个夜晚，我们还坐在这间屋里，听那双强健的白手弹奏《升c小调前奏曲》——那双手，再也不会触碰钢琴了。
+那一刻真叫人难堪，就在那间屋子里——沿墙的书籍、壁龛里的三角钢琴，无不鲜活地诉说着莱瑟尼医生。我们“全体”都要被传唤作证了。而几天前的那个夜晚，我们还坐在这间屋里，听那双强健的白手弹奏《升c小调前奏曲》——那双手，再也不会触碰钢琴了。
 
 我甩脱这些阴郁的念头，向科罗尔草草道了别，便离开了。梅达与我同行，走到小径半途，吉姆·盖恩赛又冒了出来。
 

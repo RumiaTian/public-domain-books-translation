@@ -23,7 +23,7 @@ He was riding the hundred miles from T’o Tlakai to Tsé Lani to attend a dance
 Rope’s end, shoulders, song, all moved together, and life flowed in one stream. He threw his head back to sing louder, and listened to the echo from the cliffs on his right. He was thinking about a bracelet he should make, with four smooth bars running together, and a turquoise in the middle﻿—if he could get the silver. He wished he could work while riding; everything was so perfect then, like the prayers, *hozoji nashad*, travelling in beauty. His hands, his feet, his head, his insides all were *hozoji*, all were very much alive. He whooped and struck up the Magpie Song till the empty desert resounded﻿—
 
 ===Chinese===
-绳头、肩膀、歌，全都一起动，生命流成一道。他把头往后一仰，唱得更响，听那歌声从右边的峭壁上撞回的回声。他心里正盘算着要打的一只手镯：四道光滑的银条并排奔流，当中嵌一颗绿松石——只要他弄得到银子。他巴不得能一边骑马一边做活计；那时候样样都那么圆满，就像那些祷词，霍卓吉·纳沙德（hozoji nashad），在美之中行进。他的手、他的脚、他的脑袋、他的五脏六腑，全都霍卓吉，全都活得旺旺的。他高声呼哨，唱起喜鹊歌，唱得空荡荡的沙漠四处回响——
+绳头、肩膀、歌，全都一起动，生命流成一道。他把头往后一仰，唱得更响，听那歌声从右边的峭壁上撞回的回声。他心里正盘算着要打的一只手镯：四道光滑的银条并排奔流，当中嵌一颗绿松石——只要他弄得到银子。他巴不得能一边骑马一边做活计；那时候样样都那么圆满，就像那些祷词，霍卓吉·纳沙德（hozoji nashad），在美之中行进。他的手、他的脚、他的脑袋、他的五脏六腑，全都霍卓吉，全都活得旺旺的。他高声呼哨，唱起喜鹊之歌，唱得空荡荡的沙漠四处回响——
 
 ===Original===
 “A-a-a-iné, a-a-a-iné,
@@ -94,7 +94,7 @@ At noon, having no money, he begged coffee from a trader at Chinlee and went on,
 Tall Hunter and his wife drove past in a brand-new buckboard behind two fast-trotting, grey mules. He owned over five hundred head of horses, and his wife had thick strings of turquoise and coral around her neck.
 
 ===Chinese===
-高猎人（Tall Hunter）和他老婆赶着一辆崭新的四轮轻便马车过去了，拉车的是两匹快步小跑的灰骡子。他有五百多匹马，他老婆脖子上挂着一串串厚实的绿松石和珊瑚。
+高猎人（Tall Hunter）和他老婆赶着一辆崭新的轻便四轮马车过去了，拉车的是两匹快步小跑的灰骡子。他有五百多匹马，他老婆脖子上挂着一串串厚实的绿松石和珊瑚。
 
 ===Original===
 “His brother is in jail for stealing cattle, they say.”
@@ -148,7 +148,7 @@ He tended his pony minutely. The little mare had had two days of loping; shortly
 He was thinking some of these things, half hearing the noises of the people. Just like the prayer, “travelling in beauty.” It would be good to be a singer as well, to express all these things through the prayers. He would like to know many of them, to learn to conduct the Mountain Chant, and know all the beautiful stories behind the songs and ceremonies inside the Dark Circle of Branches. That would be really on the trail of beauty; to work in silver and turquoise, own soft-moving ponies, and lead the Mountain Chant. Just thinking about it was good. It made him feel cool inside.
 
 ===Chinese===
-他心里转着这些念头，人声嘈嘈，一半进耳一半不闻。就像那祷词，“在美之中行进”。要是还能做个颂唱师（Singer），也很好，借祈祷把这些东西一一唱出来。他想多懂得些，学到能主持山地颂仪（Mountain Chant），把暗枝圈（Dark Circle of Branches）里那些歌与仪式背后的美故事统统知道。那才算真正踏上了美的小径；以银和绿松石做活计，养几匹步子轻柔的小马，再执掌山地颂仪。光是想想就是好的。想得他心里一片清凉。
+他心里转着这些念头，人声嘈嘈，一半进耳一半不闻。就像那祷词，“在美之中行进”。要是还能做个颂唱师（Singer），也很好，借祈祷把这些东西一一唱出来。他想多懂得些，学到能主持山地颂仪（Mountain Chant），把暗枝圈（Dark Circle of Branches）里那些歌与仪式背后的美故事统统知道。那才算真正踏上了美之踪迹；以银和绿松石做活计，养几匹步子轻柔的小马，再执掌山地颂仪。光是想想就是好的。想得他心里一片清凉。
 
 ===Original===
 “*Hozho hogan ladin nasha woyen﻿ ﻿…*
@@ -239,7 +239,7 @@ Twelve girls in single file stole into the open space, moving quietly and aloof 
 Laughing Boy at the back of the crowd looked at them with mild interest; he liked to watch their suave movements and the rich display of blankets and jewelry. One caught his attention; he thought she had on more silver, coral, turquoise, and white shell than he had ever seen on any one person. He speculated on its value﻿—horses﻿—she must have a very rich mother, or uncles. She was too slender, seeming frail to dance in all that rich, heavy ornamentation. He wished she would move more into the firelight. She was well dressed to show off what she wore; silver and stones with soft highlights and deep shadows glowed against the night-blue velveteen of her blouse; oval plaques of silver were at her waist, and ceremonial jewels in the fringe of her sash. Her blue skirt swung with her short, calculated steps, ankle-length, above the dull red leggings and moccasins with silver buttons. The dark clothing, matching the night, was in contrast to the other dancers, even her blanket was mainly blue. He felt animosity towards her, dark and slight, like a wisp of grass﻿—only part of a woman. Her gaze, examining the singers, was too coolly appraising. Now she was looking at him. He threw his head back, losing himself in the singing. He wished he, too, had an American hat.
 
 ===Chinese===
-笑娃在人群后头看着她们，带着淡淡的兴味；他爱看她们柔缓的步态，爱看毯子和首饰铺排出的阔绰。有一个攫住了他的注意；他觉得她身上的银子、珊瑚、绿松石和白贝，比他生平在任何人身上见过的都多。他掂估这份家当值多少——马——她娘准是个很有钱的，再不就是舅舅们有钱。她太瘦了，裹着那么一身又富丽又沉重的行头跳舞，简直显得单薄。他盼着她往火光里多挪几步。她这身穿戴，正是为了把身上的东西炫出来；银器和宝石柔光浅浅、阴影深深，在她夜蓝色平绒的衬衫上幽幽发亮；腰间缀着椭圆形的银牌，腰带的流苏上垂着仪礼的珠饰。蓝裙子随着她那短促而有算计的步子摆动，长可及踝，下面是暗红的绑腿和钉着银扣的鹿皮鞋。这身同夜色相合的深色衣裳，在众舞者中间显得独异，连她的毯子也大半是蓝的。他对她生出一股敌意——黑黑的，细细的，像一茎草——只是半个女人。她打量歌手们的目光，太冷静，太会估价。这会儿她正看他。他把头往后一仰，把自己丢进歌声里。他想，自己要是也有一顶美国人的帽子就好了。
+笑娃在人群后头看着她们，带着淡淡的兴味；他爱看她们柔缓的步态，爱看毯子和首饰铺排出的阔绰。有一个攫住了他的注意；他觉得她身上的银子、珊瑚、绿松石和白贝，比他生平在任何人身上见过的都多。他掂估这份家当值多少——马——她娘准是个很有钱的，再不就是舅舅们有钱。她太瘦了，裹着那么一身又富丽又沉重的行头跳舞，简直显得单薄。他盼着她往火光里多挪几步。她这身穿戴，正是为了把身上的东西炫出来；银器和宝石柔光浅浅、阴影深深，在她夜蓝色平绒的衬衫上幽幽发亮；腰间缀着椭圆形的银牌，腰带的流苏上垂着仪礼的珠饰。蓝裙子随着她那短促而有算计的步子摆动，长可及踝，下面是暗红的绑腿和钉着银扣的鹿皮靴。这身同夜色相合的深色衣裳，在众舞者中间显得独异，连她的毯子也大半是蓝的。他对她生出一股敌意——黑黑的，细细的，像一茎草——只是半个女人。她打量歌手们的目光，太冷静，太会估价。这会儿她正看他。他把头往后一仰，把自己丢进歌声里。他想，自己要是也有一顶美国人的帽子就好了。
 
 ===Original===
 Her mincing steps took her out of sight. Jesting Squaw’s Son’s arm was over his shoulder, and on the other side another Indian, unknown, but young. Their life flowed together with all those others, complete to themselves, merged in one body of song, with the drumbeats for a heart,

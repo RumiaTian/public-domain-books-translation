@@ -14,13 +14,13 @@ A yell of welcome drowned the tumult of the looters.
 ===Chinese===
 一声欢呼的呐喊，压过了劫掠者们的喧嚣。
 
-“是你吗，加尼老马？出什么事了？怎么回事？大家都疯了不成？鸡场里那群天杀的恶棍是谁？他们在干什么？出了什么事？”
+「是你吗，加尼老马？出什么事了？怎么回事？大家都疯了不成？鸡场里那群天杀的恶棍是谁？他们在干什么？出了什么事？」
 
-“我刚才正招待着你的债主们开一个小会，”我说，“现在轮到他们自娱自乐了。”
+「我刚才正招待着你的债主们开一个小会，」我说，「现在轮到他们自娱自乐了。」
 
-“可你干吗由着他们胡来？”
+「可你干吗由着他们胡来？」
 
-“寡不敌众，为之奈何？”
+「寡不敌众，为之奈何？」
 
 ===Original===
 “Well, ’pon my Sam,” moaned Ukridge, as, her sardonic calm laid aside, that sinister hen which we called Aunt Elizabeth flashed past us pursued by the whiskered criminal, “it’s a little hard! I can’t go away for a day﻿—”
@@ -34,15 +34,15 @@ A yell of welcome drowned the tumult of the looters.
 “The one I left on the dining-room table.”
 
 ===Chinese===
-“唉，我向上天起誓，”厄克里奇哀叹道。恰在此时，那只被我们唤作伊丽莎白姨妈的阴险母鸡，撇开它一惯的讥诮安详，被那个蓄络腮胡的罪犯追着，从我们面前一闪而过。“这可有点儿难受！我才离开一天——”
+「唉，我向上天起誓，」厄克里奇哀叹道。恰在此时，那只被我们唤作伊丽莎白姨妈的阴险母鸡，撇开它一贯的讥诮安详，被那个蓄络腮胡的罪犯追着，从我们面前一闪而过。「这可有点儿难受！我才离开一天——」
 
-“你当然是不能！这话不假。你不能一声不吭就一走了之——”
+「你当然是不能！这话不假。你不能一声不吭就一走了之——」
 
-“一声不吭？你这是什么话？加尼老兄，定定神。你太激动了。你莫不是要告诉我，你没见到我的便条？”
+「一声不吭？你这是什么话？加尼老兄，定定神。你太激动了。你莫不是要告诉我，你没见到我的便条？」
 
-“什么便条？”
+「什么便条？」
 
-“我留在饭厅桌上的那张。”
+「我留在饭厅桌上的那张。」
 
 ===Original===
 “There was no note there.”
@@ -56,15 +56,15 @@ I was reminded of the scene that had taken place on the first day of our visit.
 “Why, damme, here it is!” he said in amazement.
 
 ===Chinese===
-“桌上可没有便条。”
+「桌上可没有便条。」
 
-“什么！”
+「什么！」
 
 我想起我们到访头一天发生过的一幕。
 
-“摸摸你的口袋。”我说。
+「摸摸你的口袋。」我说。
 
-“咦，怪了，它在这儿呢！”他惊讶地说。
+「咦，怪了，它在这儿呢！」他惊讶地说。
 
 ===Original===
 “Of course. Where did you expect it would be? Was it important?”
@@ -78,15 +78,15 @@ I was reminded of the scene that had taken place on the first day of our visit.
 “That’s good about worrying. You’re a thoughtful chap, Ukridge.”
 
 ===Chinese===
-“可不。你还指望它在哪儿？要紧吗？”
+「可不。你还指望它在哪儿？要紧吗？」
 
-“怎么不要紧，它把一切都说明白了。”
+「怎么不要紧，它把一切都说明白了。」
 
-“那么，”我说，“劳驾让我拜读一下吧。那样的便条，想必值得一读。”
+「那么，」我说，「劳驾让我拜读一下吧。那样的便条，想必值得一读。」
 
-“它让你稳坐钓鱼台，别为我们出门操心——”
+「它让你稳坐钓鱼台，别为我们出门操心——」
 
-“这声操心说得好。你真是个体贴人的人，厄克里奇。”
+「这声操心说得好。你真是个体贴人的人，厄克里奇。」
 
 ===Original===
 “﻿—because we should be back immediately.”
@@ -100,15 +100,15 @@ I was reminded of the scene that had taken place on the first day of our visit.
 “You remember Aunt Elizabeth? The old girl who wrote that letter.”
 
 ===Chinese===
-“——因为我们立刻就回来。”
+「——因为我们立刻就回来。」
 
-“那是什么风把你们吹进城去了？”
+「那是什么风把你们吹进城去了？」
 
-“嗨，我们去找米莉的伊丽莎白姨妈敲竹杠去了。”
+「嗨，我们去找米莉的伊丽莎白姨妈敲竹杠去了。」
 
-“哦！”我说，一道光照亮了我懵懂的黑暗。
+「哦！」我说，一道光照亮了我懵懂的黑暗。
 
-“你还记得伊丽莎白姨妈吧？写那封信的老太太。”
+「你还记得伊丽莎白姨妈吧？写那封信的老太太。」
 
 ===Original===
 “I know. She called you a gaby.”
@@ -122,15 +122,15 @@ I was reminded of the scene that had taken place on the first day of our visit.
 “Bless her for that!”
 
 ===Chinese===
-“记得。她管你叫傻小子。”
+「记得。她管你叫傻瓜。」
 
-“还叫你老糊涂。”
+「还叫我咕芬。」
 
-“不错。我记得当时就想，这位老太太精明识人，勾勒人物性格的天才着实了得。这么说，你们找她敲竹杠去了？”
+「不错。我记得当时就想，这位老太太精明识人，勾勒人物性格的天才着实了得。这么说，你们找她敲竹杠去了？」
 
-“正是。我们非得再弄点钱。于是我自然想到了她。伊丽莎白姨妈算不上我的崇拜者——”
+「正是。我们非得再弄点钱。于是我自然想到了她。伊丽莎白姨妈算不上我的崇拜者——」
 
-“这一点要为她祝福！”
+「这一点要为她祝福！」
 
 ===Original===
 “﻿—but she’s very fond of Millie, and would do anything if she’s allowed to chuck about a few home-truths before doing it. So we went off together, looked her up at her house, stated our case, and collected the stuff. Millie and I shared the work. She did the asking, while I inquired after the rheumatism. She mentioned the figure that would clear us; I patted the dog. Little beast! Got after me when I wasn’t looking and chewed my ankle!”
@@ -144,15 +144,15 @@ I was reminded of the scene that had taken place on the first day of our visit.
 “Twice. And a guffin three times.”
 
 ===Chinese===
-“——可她疼米莉疼得紧，只要允许她先把几句逆耳忠言劈头盖脸扔出来，让她干什么都行。于是我们双双出动，到她府上拜望，陈明来意，把货款收齐了。米莉跟我分工合作。她管开口要钱，我管问候风湿。她报出能解咱们之困的数目，我拍拍那条狗。小畜生！趁我不注意扑上来，啃了我的脚脖子！”
+「——可她疼米莉疼得紧，只要允许她先把几句逆耳忠言劈头盖脸扔出来，让她干什么都行。于是我们双双出动，到她府上拜望，陈明来意，把货款收齐了。米莉跟我分工合作。她管开口要钱，我管问候风湿。她报出能解咱们之困的数目，我拍拍那条狗。小畜生！趁我不注意扑上来，啃了我的脚脖子！」
 
-“谢天谢地！”
+「谢天谢地！」
 
-“最后，米莉拿到了钱，我领到了逆耳忠言。”
+「最后，米莉拿到了钱，我领到了逆耳忠言。」
 
-“她叫你傻小子了吗？”
+「她叫你傻瓜了吗？」
 
-“叫了两回。老糊涂叫了三回。”
+「叫了两回。咕芬叫了三回。」
 
 ===Original===
 “Your Aunt Elizabeth is beginning to fascinate me. She seems just the sort of woman I would like. Well, you got the money?”
@@ -166,15 +166,15 @@ Ukridge’s jaw dropped slightly. But he rallied swiftly.
 “Idiot! That wasn’t what she meant. Millie’s an angel!”
 
 ===Chinese===
-“你这位伊丽莎白姨妈开始叫我着迷了。她似乎正是我中意的那类女人。那么，钱到手了？”
+「你这位伊丽莎白姨妈开始叫我着迷了。她似乎正是我中意的那类女人。那么，钱到手了？」
 
-“到手了！再告诉你一件事，老马。临告辞我还大获全胜呢。她那时已进行到引格言的阶段了。‘唉，亲爱的，’她对米莉说，‘匆匆结婚，悠悠后悔。’米莉像条小好汉似的顶了回去。‘恐怕这句格言用不到我头上，伊丽莎白姨妈，’她说，‘因为我压根儿没后悔过！’这个你怎么看，小老弟？”
+「到手了！再告诉你一件事，老马。临告辞我还大获全胜呢。她那时已进行到引格言的阶段了。『唉，亲爱的，』她对米莉说，『匆匆结婚，悠悠后悔。』米莉像条小好汉似的顶了回去。『恐怕这句格言用不到我头上，伊丽莎白姨妈，』她说，『因为我压根儿没后悔过！』这个你怎么看，小老弟？」
 
-“可不，近来她确实*没有*多少闲暇。”我附和道。
+「可不，近来她确实*没有*多少闲暇。」我附和道。
 
 厄克里奇的下巴微微垂了下来。但他随即恢复了元气。
 
-“蠢材！她不是那个意思。米莉是位天使！”
+「蠢材！她不是那个意思。米莉是位天使！」
 
 ===Original===
 “Of course she is,” I said cordially. “She’s a precious sight too good for you, you old rotter. You bear that fact steadily in mind, and we’ll make something of you yet.”
@@ -188,15 +188,15 @@ I felt a worm. Had I done as much as I might have done to stem the tide?
 “I’m awfully sorry, Mrs. Ukridge,” I said humbly. “I really don’t think I could have done much more. We tried every method. Beale had seven fights, and I made a speech on the lawn, but it was all no good. Directly they had finished the whisky﻿—”
 
 ===Chinese===
-“她当然是，”我由衷地说，“配你呀，简直是天大的委屈，你这老无赖。你把这一条牢牢记在心里，咱们迟早还能把你造就成个人样。”
+「她当然是，」我由衷地说，「配你呀，简直是天大的委屈，你这老无赖。你把这一条牢牢记在心里，咱们迟早还能把你造就成个人样。」
 
 这时厄克里奇太太来到我们中间。她刚把宅子巡了一遍，清点损失。她那双眼睛瞪到了极限。
 
-“哎呀，加尼特先生，您就*不能*拦住他们吗？”
+「哎呀，加尼特先生，您就*不能*拦住他们吗？」
 
 我自觉形同虫豸。力挽狂澜这件事，我是否已尽了全力？
 
-“实在对不住，厄克里奇太太，”我谦卑地说，“我真觉得已无计可施了。什么法子都试过。比尔打了七架，我还在草坪上发表了一篇演说，可全不顶事。他们一灌完威士忌——”
+「实在对不住，厄克里奇太太，」我谦卑地说，「我真觉得已无计可施了。什么法子都试过。比尔打了七架，我还在草坪上发表了一篇演说，可全不顶事。他们一灌完威士忌——」
 
 ===Original===
 Ukridge’s cry was like that of a lost spirit.
@@ -212,11 +212,11 @@ Ukridge preserved a gloomy silence. Of all the disasters of that stricken field,
 ===Chinese===
 厄克里奇的呼号，像出自一个沉沦的亡魂。
 
-“他们没碰威士忌吧！”
+「他们没碰威士忌吧！」
 
-“碰了！依我看，把酒分发下去，兴许能让局面平顺些。那群人已开始有点收不住缰了。”
+「碰了！依我看，把酒分发下去，兴许能让局面平顺些。那群人已开始有点收不住缰了。」
 
-“我还纳闷那些可怕的男人怎么那么吵。”厄克里奇太太说。
+「我还纳闷那些可怕的男人怎么那么吵。」厄克里奇太太说。
 
 厄克里奇阴郁地缄默着。那片劫后战场上所有的灾殃里，我想最扎心刺骨击中他的，还数威士忌的覆灭。那打击对他不啻当头一棒。
 
@@ -232,13 +232,13 @@ The Hired Retainer came running out at the sound of the well-remembered voice.
 It was the first time Beale had ever betrayed any real emotion in my presence. To him, I suppose, the return of Ukridge was as sensational and astonishing an event as a reappearance from the tomb. He was not accustomed to find those who had shot the moon revisiting their ancient haunts.
 
 ===Chinese===
-“是不是该把这些人集合起来，把事情讲讲清楚了？”我提议道，“我看他们谁都不知道你回来了。”
+「是不是该把这些人集合起来，把事情讲讲清楚了？」我提议道，「我看他们谁都不知道你回来了。」
 
-“会知道的！”厄克里奇从出神中醒转，狠狠地说，“马上就会知道！比尔呢！比尔！”
+「会知道的！」厄克里奇从出神中醒转，狠狠地说，「马上就会知道！比尔呢！比尔！」
 
 听见这条人人心有余悸的嗓音，雇来的老家人飞跑出来。
 
-“我的老天，厄克里奇先生！”他倒抽着气说。
+「我的老天，厄克里奇先生！」他倒抽着气说。
 
 这是比尔头一回当着我的面流露真情。我猜想，在他看来，厄克里奇的归来，简直同死人还阳一样耸人听闻。夜里卷铺盖逃了债的人，居然还回到老巢来，这种事他可不习惯遇见。
 
@@ -254,13 +254,13 @@ It was the first time Beale had ever betrayed any real emotion in my presence. T
 Ukridge groaned.
 
 ===Chinese===
-“比尔，去各处转转，告诉那群恶棍，我回来了，请在草坪上对他们讲几句。还有，碰见偷鸡的，一律撂倒！”
+「比尔，去各处转转，告诉那群恶棍，我回来了，请在草坪上对他们讲几句。还有，碰见偷鸡的，一律撂倒！」
 
-“俺已经撂倒一两个咧，”比尔赞许地说，“那个查理——”
+「俺已经撂倒一两个咧，」比尔赞许地说，「那个查理——」
 
-“比尔，”厄克里奇大为感动，“你是条好汉子！顶顶好的那种。睡觉之前，我一定把欠你的工钱结清。”
+「比尔，」厄克里奇大为感动，「你是条好汉子！顶顶好的那种。睡觉之前，我一定把欠你的工钱结清。」
 
-“那帮家伙，先生，”比尔表达过感激之后说，“他们已经把那些鸡追散了大半咧，先生。这半个钟头一直在撵它们。”
+「那帮家伙，先生，」比尔表达过感激之后说，「他们已经把那些鸡追散了大半咧，先生。这半个钟头一直在撵它们。」
 
 厄克里奇哀叹一声。
 
@@ -276,11 +276,11 @@ Mrs. Ukridge went into the house, and the vanguard of the audience began to com
 They assembled on the lawn in the moonlight, and Ukridge, with his cap well over his eyes and his mackintosh hanging round him like a Roman toga, surveyed them sternly, and began his speech.
 
 ===Chinese===
-“恶棍！恶魔！”
+「恶棍！恶魔！」
 
 比尔去了。
 
-“米莉，老姑娘，”厄克里奇说着，扶正耳后箍夹鼻眼镜的姜汁汽水铁丝，又提了提总想往下出溜的灰法兰绒裤子，“你最好先进屋去。我打算同这帮混账痛快聊聊；聊到兴头上，没准会蹦出一两个你不爱听的词儿。你在这儿，会缚住我的手脚。”
+「米莉，老姑娘，」厄克里奇说着，扶正耳后箍夹鼻眼镜的姜汁汽水铁丝，又提了提总想往下出溜的灰法兰绒裤子，「你最好先进屋去。我打算同这帮混账痛快聊聊；聊到兴头上，没准会蹦出一两个你不爱听的词儿。你在这儿，会缚住我的手脚。」
 
 厄克里奇太太进了屋，听众的先头部队开始走上草坪。有几个满面红光、衣衫不整。我疑心比尔已把清醒摇晃进了他们体内。我还注意到，查理乌青了一只眼。
 
@@ -298,7 +298,7 @@ Beale at this point came out with the shotgun, and the meeting dispersed without
 ---
 
 ===Chinese===
-“你们——你们——你们——你们这群恶棍！混账！蛆虫！莠草！”
+「你们——你们——你们——你们这群恶棍！混账！蛆虫！莠草！」
 
 我总喜欢照那一刻的模样，去忆想斯坦利·费瑟斯通豪·厄克里奇。多年的交情里，也有几个时候，他的行径叫我不敢恭维。我也不时在他身上看出些瑕疵。可这一回，他发挥得淋漓尽致。他雄辩滔滔。他慑服了全场。离他讲完还早得很，我便庆幸他当机立断把厄克里奇太太打发进了屋；而比尔正一字不漏地听着，眼里有一种我从未见过的神采——崇敬，近乎敬畏，门徒聆听宗师时的神采。
 
@@ -326,9 +326,9 @@ The dark moments of optimistic minds are sacred, and I would no more have ventur
 
 乐观心灵的阴郁时刻是神圣的。此时贸然搅扰厄克里奇的思绪，就好比假如我是大军团里的一名将军，绝不会在撤离莫斯科途中上前同拿破仑搭话。我正蹑手蹑脚地退走，脚下却在砾石上一硌。厄克里奇回过头来。
 
-“喂，加尼。”
+「喂，加尼。」
 
-“喂，老兄。”我用临终探视般的嗓音嗫嚅道。
+「喂，老兄。」我用临终探视般的嗓音嗫嚅道。
 
 ===Original===
 He came towards me, Bob trotting at his heels: and, as he came, I saw with astonishment that his mien was calm, even cheerful. I should have known my Ukridge better than to be astonished. You cannot keep a good man down, and already Stanley Featherstonehaugh Ukridge was himself again. His eyes sparkled buoyantly behind their pince-nez.
@@ -342,8 +342,8 @@ He came towards me, Bob trotting at his heels: and, as he came, I saw with aston
 ===Chinese===
 他朝我走来，博布小跑着跟在脚跟。他一路走近，我惊讶地发现他神色平静，甚至称得上欢快。我本该更了解我的厄克里奇，不至于大惊小怪。好汉子是压不垮的，斯坦利·费瑟斯通豪·厄克里奇已经又是他自己了。夹鼻眼镜后面，他的双眼轻盈地闪着光。
 
-“加尼老马，我一直在琢磨呢，小老弟！我想到一个主意！一辈子最好的主意。空前绝后，我对天起誓！我要办一个鸭子农场！”
+「加尼老马，我一直在琢磨呢，小老弟！我想到一个主意！一辈子最好的主意。空前绝后，我对天起誓！我要办一个鸭子农场！」
 
-“鸭子农场！”
+「鸭子农场！」
 
-“鸭子农场，小老弟！而且不用水。你听我讲，我的理论是：鸭子之所以瘦，就瘦在锻炼和满世界凫水上。所以，把它们一直圈在旱地上，膘就肥得快一倍——还省心省钱。懂了吗？怎么样？一个破绽也没有，老马！整个事儿我全盘想通了。”他亲热地挽住我的胳膊。“来，听着。咱们就算第一年的利润，按保守估计……”
+「鸭子农场，小老弟！而且不用水。你听我讲，我的理论是：鸭子之所以瘦，就瘦在锻炼和满世界凫水上。所以，把它们一直圈在旱地上，膘就肥得快一倍——还省心省钱。懂了吗？怎么样？一个破绽也没有，老马！整个事儿我全盘想通了。」他亲热地挽住我的胳膊。「来，听着。咱们就算第一年的利润，按保守估计……」

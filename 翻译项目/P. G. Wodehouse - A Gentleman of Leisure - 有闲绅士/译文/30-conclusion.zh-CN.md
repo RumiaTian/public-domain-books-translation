@@ -42,7 +42,7 @@ Spike concentrated his gaze on a weedy young emigrant in a blue jersey, who was 
 “Ulysses Mullins!” said Jimmy, looking at him curiously. “I know the feeling. There’s only one cure. I sketched it out for you once, but I doubt if you’ll ever take it. You don’t think a lot of women, do you? You’re the rugged bachelor.”
 
 ===Chinese===
-「这一整桩事真叫古怪，」吉米停了停，说道。「古怪得见鬼。话虽如此，无论如何，我自己在这桩事里收场收得很不坏。要我说，咱们这些人里，唯独你一个落不着个好结局，斯派克。我结了婚。麦克伊彻恩一头扎进了上流社会，扎得那么深，得派一支背着炸药的挖掘队，才能把他掏出来。莫莉嘛——莫莉是做了一笔吃亏的买卖，但愿她日后不会后悔。咱们个个都要发达了，唯独你除外。你又要踏上老道上路的——那条道起自第三大道，终点站是辛辛监狱（Sing Sing）。何苦非要抽身走人呢，斯派克？」
+「这一整桩事真叫古怪，」吉米停了停，说道。「古怪得见鬼。话虽如此，无论如何，我自己在这桩事里收场收得很不坏。要我说，咱们这些人里，唯独你一个落不着个好结局，斯派克。我结了婚。麦克伊彻恩一头扎进了上流社会，扎得那么深，得派一支背着炸药的挖掘队，才能把他掏出来。莫莉嘛——莫莉是做了一笔吃亏的买卖，但愿她日后不会后悔。咱们个个都要发达了，唯独你除外。你又要踏上老路了——那条道起自第三大道，终点站是辛辛监狱（Sing Sing）。何苦非要抽身走人呢，斯派克？」
 
 斯派克把目光集中在一个瘦骨伶仃的年轻移民身上。那人穿着蓝色毛线衫，正让忙得不可开交的医生检查眼睛，一副老大不情愿的样子。
 
@@ -89,8 +89,6 @@ A light of understanding came into Spike’s eyes. His face beamed with the smil
 斯派克的眼里透出恍然大悟的光。他满脸绽开笑容，喜气洋洋——那是闷葫芦终于被人解开的人才有的笑容。
 
 「所以您才不肯由着咱们把它弄走啊！」他大声说。
-
----
 
 ===Original===
 The last voyager had embarked. The deck was full to congestion.
@@ -141,8 +139,6 @@ A steward passed.
 「再见，老大。」
 
 「再见，」吉米说。「祝你好运。」
-
----
 
 ===Original===
 The sun had gone behind the clouds. As the ship slid out on its way a stray beam pierced the greyness.

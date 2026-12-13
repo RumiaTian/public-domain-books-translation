@@ -100,7 +100,7 @@ There had been an addition to the guests at the castle that afternoon. Mr. McEac
 "Spike, I'm surprised at you! Do you know you're getting a regular Mephistopheles, Spike? Suppose I hadn't an iron will, what would happen? You really must select your subjects of conversation more carefully. You're bad company for the likes of me."
 
 ===Chinese===
-「一个待在下房仆人厅里的家伙。头里我还不敢把他看死，这会儿可摸透他的路数了。他是个暗探，错不了。这第二号家伙是汤玛斯爵士的贴身跟班；可他才不是什么跟班！他是来盯着，不叫哪个人朝那批珠宝下手的。喂，你觉得那批珠宝怎么样，老大？」
+「一个待在下房仆人厅里的家伙。头里我还不敢把他看死，这会儿可摸透他的路数了。他是个暗探，错不了。这第二号家伙是托马斯爵士的贴身跟班；可他才不是什么跟班！他是来盯着，不叫哪个人朝那批珠宝下手的。喂，你觉得那批珠宝怎么样，老大？」
 
 「我平生所见最好的一批。」
 

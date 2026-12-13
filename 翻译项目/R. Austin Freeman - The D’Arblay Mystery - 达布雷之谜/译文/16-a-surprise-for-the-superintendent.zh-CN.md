@@ -214,7 +214,7 @@ Thorndyke shook his head. “If I had known,” he replied, “I should have tol
 “Perfectly,” the latter replied, a little glumly, I thought, “and you may rely on us both to do everything that we can to keep the affair secret.”
 
 ===Chinese===
-“明白得很，”后者答道，我觉得语气里透着几分阴沉，“这事您尽可能赖我们两个，我们必竭尽所能，把事情瞒住。”
+“明白得很，”后者答道，我觉得语气里透着几分阴沉，“这事您大可信赖我们两个，我们必竭尽所能，把事情瞒住。”
 
 ===Original===
 With this we all emerged from the screen and walked back slowly towards the gate; and as we went, I strove vainly to get my ideas into some kind of order. But the more I considered the astonishing event which had just happened the more incomprehensible did it appear. And yet I saw plainly that it could not really be incomprehensible since Thorndyke had actually arrived at its probability in advance. The glaring discrepancies and inconsistencies which chased one another through my mind could not be real. They must be susceptible of reconciliation with the observed facts. But by no effort was I able to reconcile them.

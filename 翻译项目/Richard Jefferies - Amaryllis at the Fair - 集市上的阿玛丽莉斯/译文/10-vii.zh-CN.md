@@ -1,4 +1,4 @@
-## VII
+## VII / 第七章
 
 ===Original===
 The crowd began to pass more thickly, when Amaryllis saw a man coming up the road in the opposite direction to that in which the multitude was moving. They were going to the fair; he had his back to it, and a party in a trap rallied him smartly for his folly.
@@ -12,9 +12,9 @@ She knew him very well, for he lived in the hamlet, but she would not have taken
 ===Chinese===
 路上的人流渐渐稠密起来，阿玛丽莉斯（Amaryllis）看见一个人沿着大路迎面走来，与人群行进的方向恰好相反。大伙儿都往集市去；他却背对着集市，一辆轻便马车上的人毫不留情地取笑他的犯傻。
 
-"哎！你不去赶集吗？鸭老爷（Measter Duck），怎么了？在等雷雨？"——据说小鸭子是喜欢雷雨的。"哈哈哈！"
+“哎！你不去赶集吗？达克老爷（Measter Duck，Duck意为鸭子），怎么了？在等雷雨？”——据说小鸭子是喜欢雷雨的。“哈哈哈！”
 
-鸭老爷满脸堆笑，仍旧步履沉稳地走上山来，从阿玛丽莉斯脚下经过。
+达克老爷满脸堆笑，仍旧步履沉稳地走上山来，从阿玛丽莉斯脚下经过。
 
 她对他非常熟悉，他就住在那个小村子里，但若不是他穿戴得如此考究，她原本不会留意他。他那顶高筒礼帽擦得锃亮；黑色宽幅呢子外套是新做的，仔细刷过；他通身黑色，与那天早上经过的那一大群人形成鲜明对比。一条蓝色领带鲜亮干净，衬衫洁白无瑕，一副手套团成一团攥在手里，连鬓胡子梳理过，皮鞋锃亮，牙齿也干干净净——约翰尼（Johnny）赶集去也！
 
@@ -40,7 +40,7 @@ Compared with the Continental folk, most Englishmen are big, and therefore, as t
 ===Chinese===
 不知为什么，大个子男人穿黑色亮面礼服、戴丝绸礼帽就是不好看；他们似乎该配平顶草帽、圆顶礼帽、便帽——什么都行，就是别戴巴黎式的礼帽——再配一件宽松剪裁、颜色随便的外套，适合下地、打板球或划船的那种。他们不属于城市和狭窄的门廊；大自然生养他们是为了山丘和田野。
 
-跟欧洲大陆的人相比，大多数英国男人都算高大，因此当他们的"最好的"套装与他们四肢和肩膀所展现的性格格格不入时，大陆人便觉得我们笨拙。事实是，笨拙的是大陆人——他们太小了。
+跟欧洲大陆的人相比，大多数英国男人都算高大，因此当他们的“最好的”套装与他们四肢和肩膀所展现的性格格格不入时，大陆人便觉得我们笨拙。事实是，笨拙的是大陆人——他们太小了。
 
 ===Original===
 "Isn't he ugly?" thought Amaryllis, looking down on poor John Duck. "Isn't he ugly?" Now the top of the wall was crusted with moss, which has a way of growing into bricks and mortar, and attaching particles of brick to its roots. As she watched the people she unconsciously trifled with a little piece of moss—her hand happened at the moment to project over the wall, and as John Duck went under she dropped the bit of moss straight on his glossy hat. Tap! the fragment of brick adhering to the moss struck the hollow hat smartly like a drum.
@@ -54,15 +54,15 @@ In a minute Amaryllis peeped over the wall, and, seeing his broad back a long wa
 "How ever could I do such a stupid thing?" she thought. "But isn't he ugly? Aren't they *all* ugly? All of them—horridly ugly."
 
 ===Chinese===
-"他可真丑啊？"阿玛丽莉斯低头看着可怜的杰克·达克（John Duck），心里想着。"他可真丑啊？"此刻墙头覆着一层苔藓，苔藓总爱钻进砖缝和灰浆里，根上还能粘住砖屑。她望着路人，不知不觉地把玩起一小块苔藓——她的手恰好探出了墙外，杰克·达克从下面经过时，她把那块苔藓正正地丢在了他锃亮的礼帽上。嗒！苔藓上粘着的那片碎砖敲在空心帽顶上，发出一声清脆的鼓响。
+“他可真丑啊？”阿玛丽莉斯低头看着可怜的约翰·达克（John Duck），心里想着。“他可真丑啊？”此刻墙头覆着一层苔藓，苔藓总爱钻进砖缝和灰浆里，根上还能粘住砖屑。她望着路人，不知不觉地把玩起一小块苔藓——她的手恰好探出了墙外，约翰·达克从下面经过时，她把那块苔藓正正地丢在了他锃亮的礼帽上。嗒！苔藓上粘着的那片碎砖敲在空心帽顶上，发出一声清脆的鼓响。
 
 她迅速缩回来，又笑又脸红，同时又生自己的气，因为她完全是无意中做出来的。
 
-杰克摘下帽子，什么也没看见，又戴了回去，怀疑是旁边经过的轻便马车上有人朝他"扔"了什么东西。
+杰克摘下帽子，什么也没看见，又戴了回去，怀疑是旁边经过的轻便马车上有人朝他“扔”了什么东西。
 
 过了一分钟，阿玛丽莉斯探头往外看，见他宽厚的背影已经在大路远处了，才重新站好。
 
-"我怎么干了这么蠢的事？"她想。"可他真的很丑啊。他们难道不*都*丑吗？所有人——丑得可怕。"
+“我怎么干了这么蠢的事？”她想。“可他真的很丑啊。他们难道不*都*丑吗？所有人——丑得可怕。”
 
 ===Original===
 The entire unknown race of Man was hideous. So coarse in feature—their noses were thick, half an inch thick, or enormously long and knobbed at the end like a walking-stick, or curved like a reaping-hook, or slewed to one side, or flat as if they had been smashed, or short and stumpy and incomplete, or spotted with red blotches, or turned up in the vulgarest manner—nobody had a good nose.
@@ -82,7 +82,7 @@ Whoever could tell what they were talking about? these creatures.
 They had no form or grace like a woman—no lovely sloped shoulders, no beautiful bosom, no sweeping curve of robe down to the feet. No softness of cheek, or silky hair, or complexion, or taper fingers, or arched eyebrows; no sort of style whatever. They were mere wooden figures; and, in short, sublimely ugly.
 
 ===Chinese===
-整个人类这个未知种族都是丑陋的。五官如此粗陋——鼻子又厚，足有半英寸厚，或者长得离谱、末端鼓起像根手杖，或者弯得像把镰刀，或者歪向一边，或者扁塌塌的像被砸过，或者又短又粗又残缺，或者布满红色斑块，或者朝天翘得俗不可耐——没有一个人的鼻子长得好看。
+整个男人这个未知种族都是丑陋的。五官如此粗陋——鼻子又厚，足有半英寸厚，或者长得离谱、末端鼓起像根手杖，或者弯得像把镰刀，或者歪向一边，或者扁塌塌的像被砸过，或者又短又粗又残缺，或者布满红色斑块，或者朝天翘得俗不可耐——没有一个人的鼻子长得好看。
 
 他们的眼睛像护目镜，圆鼓鼓、直愣愣的——像液态弹珠——没有睫毛，眉毛不是白得看不见，就是乱蓬蓬的，好像额头沿上长了一排蓟草。
 
@@ -118,7 +118,7 @@ But if we look pale, and slim, and so forth, then they despise us, and there is 
 
 可如果我们长得白净清瘦，她们又瞧不起我们，总而言之，男人就是被造错了。
 
-"而杰克是所有人里最丑的，"阿玛丽莉斯想。"他简直*就是*丑。"
+“而杰克是所有人里最丑的，”阿玛丽莉斯想。“他简直*就是*丑。”
 
 ===Original===
 Pounding up the slope, big John Duck came by-and-by to the gateway, and entering without ceremony, as is the custom in the country, found Mr. Iden near the back door talking to a farmer who had seated himself on a stool.
@@ -134,9 +134,9 @@ A good many have been "helped up" with a woman before now.
 
 那农夫是个中年人，身材壮实、面色红润，粗得像一块木头，但为了赶集穿上了最好的棕色衣服。他正向艾登先生倾诉自己的满腹委屈，泪水顺着圆鼓鼓的大脸滚落——
 
-"来，你瞧瞧我被这娘们折腾成什么样了，"杰克进门时他刚好说完。艾登先生正巴不得有机会逃开——他已经耐心听了一遍，实在不想再听第二遍——于是拉起杰克的胳膊，领他进了屋。他们走的时候，凳子上的男人朝他们徒劳地伸出胳膊——"你瞧瞧我被这娘们折腾成什么样了！"
+“来，你瞧瞧我被这娘们折腾成什么样了，”杰克进门时他刚好说完。艾登先生正巴不得有机会逃开——他已经耐心听了一遍，实在不想再听第二遍——于是拉起杰克的胳膊，领他进了屋。他们走的时候，凳子上的男人朝他们徒劳地伸出胳膊——“你瞧瞧我被这娘们折腾成什么样了！”
 
-被一个女人"折腾"过的人自古以来可不少。
+被一个女人“折腾”过的人自古以来可不少。
 
 ===Original===
 Mrs. Iden met Jack with a gracious smile—she always did—yet there could not have imagined a man less likely to have pleased her.
@@ -150,13 +150,13 @@ The best of matrons like to see Another Man enter their houses; there's no vicio
 Besides, John Duck, that mountain of slowness and stolidity, was not perhaps a fool, notwithstanding his outward clumsiness. A little attention is appreciated even by a matron of middle age.
 
 ===Chinese===
-艾登夫人（Mrs. Iden）微笑着和杰克打招呼——她一向如此——可你无论如何也想不到竟会有这么一个男人能讨她欢心。
+艾登太太（Mrs. Iden）微笑着和杰克打招呼——她一向如此——可你无论如何也想不到竟会有这么一个男人能讨她欢心。
 
 一个敏捷而神经质的性情，一双善于挑错和发现蠢事的眼睛，欣赏干脆利落和活泼生动，她为什么要热情迎接杰克·达克（John Duck）——那个迟钝木讷的化身，那个巨大的肉山？是因为物极必反？不对，因为她一直在抱怨艾登沉闷无趣的生活；所以吸引她的并不是和她自己性情的反差。
 
-杰克·达克是"另一个男人"——不是艾登先生。
+杰克·达克是“另一个男人”——不是艾登先生。
 
-再贤淑的主妇也乐意看到"另一个男人"走进自家门；这里面没有邪念，不过是天性使然，而天性需要多样性。再忠诚的丈夫也乐意让另一个女人——或两个、三个——来家里做客；没有什么不对的，完全是清白无事的，不过是给单调的生活添一点滋味罢了。
+再贤淑的主妇也乐意看到“另一个男人”走进自家门；这里面没有邪念，不过是天性使然，而天性需要多样性。再忠诚的丈夫也乐意让另一个女人——或两个、三个——来家里做客；没有什么不对的，完全是清白无事的，不过是给单调的生活添一点滋味罢了。
 
 况且杰克·达克——那座迟钝木讷的大山——尽管外表笨拙，说不定并不蠢。一点殷勤即便是对一个中年主妇来说也是受用的。
 
@@ -176,19 +176,19 @@ Mrs. Iden, beaming with smiles, replied that she was not going to the fair.
 "Hum!" said Iden, fiddling with his chin, a trick he had when undecided. "I don't zactly know; fine day, you see; want to see that hedge grubbed; want to fill up the gaps; want to go over to the wood meads; thought about—"
 
 ===Chinese===
-"给我们弄点麦芽酒来好吗？"艾登说。艾登夫人亲自端来满满一壶——这可是稀罕事，因为她讨厌歌利亚（Goliath）酒桶，而艾登却引以为乐。
+“给我们弄点麦芽酒来好吗？”艾登说。艾登太太亲自端来满满一壶——这可是稀罕事，因为她讨厌歌利亚（Goliath）酒桶，而艾登却引以为乐。
 
-"赶集去吗，鸭先生？"
+“赶集去吗，达克先生？”
 
-"嗯，太太，"杰克说，声音低沉粗哑，差不多就像一匹马若能开口说话你所期待的那种声音。"您去吗，太太？我来就是想问您愿不愿意坐我的狗车去？"
+“嗯，太太，”杰克说，声音低沉粗哑，差不多就像一匹马若能开口说话你所期待的那种声音。“您去吗，太太？我来就是想问您愿不愿意坐我的双轮轻马车去？”
 
 杰克有一辆一流的轻便马车。
 
-艾登夫人笑容满面地回答说她不去赶集。
+艾登太太笑容满面地回答说她不去赶集。
 
-"很乐意送您去，您知道的，"杰克说着，在麦芽酒里蘸了蘸。"您一会儿去吗？"——转向艾登先生。"也许您会有个位子坐？"
+“很乐意送您去，您知道的，”杰克说着，抿了几口麦芽酒。“您一会儿去吗？”——转向艾登先生。“也许您会有个位子坐？”
 
-"嗯！"艾登说，摸着下巴——这是他拿不定主意时的习惯动作。"我说不准；您看，天气这么好；想去把那道树篱刨掉；想把缺口补上；想去木草地那边看看；想——"
+“嗯！”艾登说，摸着下巴——这是他拿不定主意时的习惯动作。“我说不准；您看，天气这么好；想去把那道树篱刨掉；想把缺口补上；想去木草地那边看看；想——”
 
 ===Original===
 "There, take and go!" said Mrs. Iden. "Sit there thinking—take and go."
@@ -204,17 +204,17 @@ Mrs. Iden, beaming with smiles, replied that she was not going to the fair.
 "So I wull," said Jack, looking out of the great bow window at the mention of Plum Corner—he could just see the flutter of Amaryllis' dress in the distance between the trees. That part of the garden was called Plum Corner because of a famous plum tree—the one that had not been pruned and was sprawling about the wall.
 
 ===Chinese===
-"得了，去就去！"艾登夫人说。"坐在这儿想——去就去。"
+“得了，去就去！”艾登太太说。“坐在这儿想——去就去。”
 
-"我说不准，约翰；似乎没什么非去不可的理由。"
+“我说不准，约翰；似乎没什么非去不可的理由。”
 
-"别人去是为什么？"艾登夫人轻蔑地说。"你为什么不能像别人一样？穿上干净衬衫，去。杰克等得及——你换衣服的时候他可以和阿玛丽莉斯说话。"
+“别人去是为什么？”艾登太太轻蔑地说。“你为什么不能像别人一样？穿上干净衬衫，去。杰克等得及——你换衣服的时候他可以和阿玛丽莉斯说话。”
 
-"也许小姐愿意去，"杰克轻声提议，仿佛这事对他无所谓；他来就是为了这个——看看能不能让阿玛丽莉斯跟他坐车去。他知道艾登夫人从来不出门，也知道艾登先生不可能一时拿定主意——至少要磨蹭三四天——所以先问他们俩是完全没有风险的。
+“也许小姐愿意去，”杰克轻声提议，仿佛这事对他无所谓；他来就是为了这个——看看能不能让阿玛丽莉斯跟他坐车去。他知道艾登太太从来不出门，也知道艾登先生不可能一时拿定主意——至少要磨蹭三四天——所以先问他们俩是完全没有风险的。
 
-"她当然愿意去，"艾登夫人说。"她是打算去的——去她外公家吃饭；坐你的车正好省得她走一大段路。你最好去问问她；她在梅子角（Plum Corner）那边，看路人呢。"
+“她当然愿意去，”艾登太太说。“她是打算去的——去她祖父家吃饭；坐你的车正好省得她走一大段路。你最好去问问她；她在梅子角（Plum Corner）那边，看路人呢。”
 
-"那我去，"杰克一听到梅子角便朝大弓形窗望去——他能远远看到阿玛丽莉斯的裙裾在树丛间飘动。花园那一片叫梅子角，是因为有一棵出名的李树——就是那棵没修剪、在墙头四散蔓延的李树。
+“那我去，”杰克一听到梅子角便朝大弓形窗望去——他能远远看到阿玛丽莉斯的裙裾在树丛间飘动。花园那一片叫梅子角，是因为有一棵出名的李树——就是那棵没修剪、在墙头四散蔓延的李树。
 
 ===Original===
 Mr. Iden had planted that plum tree specially for Mrs. Iden, because she was so fond of a ripe luscious plum. But of late years he had not pruned it.
@@ -228,11 +228,11 @@ It really was humming stuff, but John well knew how proud Iden was of it, and ho
 The inhabitants of the City of London conceitedly imagine that no one can be sharp-witted outside the sound of Bow Bells—country people are stupid. My opinion is that clumsy Jack Duck, who took about half an hour to write his name, was equal to most of them.
 
 ===Chinese===
-艾登先生种那棵李树是专门为艾登夫人种的，因为她特别爱吃熟透多汁的李子。可近年来他没再修剪过。
+艾登先生种那棵李树是专门为艾登太太种的，因为她特别爱吃熟透多汁的李子。可近年来他没再修剪过。
 
-"好酒！"杰克喝完杯中酒，说道。"顶好的酒！"
+“好酒！”杰克喝完杯中酒，说道。“顶好的酒！”
 
-"是不错吧？"艾登先生说。
+“是不错吧？”艾登先生说。
 
 那酒确实是上好的佳酿，但杰克很清楚艾登对自己的酒有多自豪，也有多爱听人夸赞。
 

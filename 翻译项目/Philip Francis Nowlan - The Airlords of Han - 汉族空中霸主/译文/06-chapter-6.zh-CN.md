@@ -10,7 +10,7 @@ Its width was probably twice as great as its depth, and its length about twice i
 ===Chinese===
 不过，还是回到我的叙述，回到我那艘俯冲艇上来吧——我正从艇上凝望汉船的内部。
 
-这船的形状同 20 世纪的大飞艇相去不远，只是没有吊下来的操纵舱和吊篮，没有螺旋桨，也没有方向舵——只在尾部装着一具固定死的双鱼尾稳定翼，还有几道"龙骨"，安排得把斥力射线的空气升力柱用到十足。
+这船的形状同 20 世纪的大飞艇相去不远，只是没有吊下来的操纵舱和吊篮，没有螺旋桨，也没有方向舵——只在尾部装着一具固定死的双鱼尾稳定翼，还有几道“龙骨”，安排得把斥力射线的空气升力柱用到十足。
 
 它的宽度大约是深度的两倍，长度又是宽度的两倍。也就是说，从主龙骨到顶甲板最远相距约 100 英尺，船舯最宽约 200 英尺，全长在 400 到 500 英尺之间。除顶甲板外，里面还有三层甲板。就整体的弧度而言，这船是真流线型同扁圆柱之间的一个折中。
 
@@ -26,7 +26,7 @@ The operation officers within the control room, so far as their vision was conce
 ===Chinese===
 艇首往后大约 75 到 100 英尺的一段，除了船壳底面构成的甲板外没有甲板。但从这里往后，各层甲板一直铺到离艇尾几英尺处。
 
-在这巨大的"空腔艇首"里，船壳弧面上的各处设着平台，裂解射线发生器和电子镜、电子电话设备的操作组就在平台上摆弄他们的仪器。
+在这巨大的“空腔艇首”里，船壳弧面上的各处设着平台，裂解射线发生器和电子镜、电子电话设备的操作组就在平台上摆弄他们的仪器。
 
 操纵室从中央甲板的前端探进这片空间。这间舱室的墙壁、天花板和地板，干脆就是一面面视屏的屏面。没有窗，也没有别的开口。
 
@@ -40,11 +40,11 @@ There were, of course, many other viewplates at executive posts throughout the s
 The Hans followed a peculiar system in the command of their ships. Each ship had a double complement of officers. Active Officers and Base Officers. The former were in actual, active charge of the ship and its apparatus. The latter remained at the ship base, at desks equipped with viewplates and phones, in constant communication with their “correspondents,” on the ship. They acted continuously as consultants, observers, recorders and advisors during the flight or action. Although not primarily accountable for the operation of the ship, they were senior to, and in a sense responsible for the training and efficiency of the Active Officers.
 
 ===Chinese===
-我了解，操纵室里有五名军官各守一职：舰长，加上观测、电话、裂解射线和领航四科的科长。每人通过内线电话同全船各岗位的部下保持经常联络。每面视屏都有自己的电话，通着船壳上的"眼睛机器"，其操作组一接命令，便把望远视野切换成常规视野。
+我了解，操纵室里有五名军官各守一职：舰长，加上观测、电话、裂解射线和领航四科的科长。每人通过内线电话同全船各岗位的部下保持经常联络。每面视屏都有自己的电话，通着船壳上的“眼睛机器”，其操作组一接命令，便把望远视野切换成常规视野。
 
 当然，全船各执行岗位上还有许多别的视屏。
 
-汉人舰船的指挥沿用一套独特的体制。每条船配两套军官：现役军官（Active Officer）和基地军官（Base Officer）。前者实际在位，掌管船和船上的设备。后者留在船的基地，坐在配着视屏和电话的办公桌前，同船上各自的"对班"保持经常联络。船在飞行或作战期间，他们持续充当顾问、观察员、记录员和参议。他们虽不直接对船的运转负责，职位却高于现役军官，而且在某种意义上，对现役军官的训练和效率负有责任。
+汉人舰船的指挥沿用一套独特的体制。每条船配两套军官：现役军官（Active Officer）和基地军官（Base Officer）。前者实际在位，掌管船和船上的设备。后者留在船的基地，坐在配着视屏和电话的办公桌前，同船上各自的“对班”保持经常联络。船在飞行或作战期间，他们持续充当顾问、观察员、记录员和参议。他们虽不直接对船的运转负责，职位却高于现役军官，而且在某种意义上，对现役军官的训练和效率负有责任。
 
 ===Original===
 The ionomagnetic coils, which served as the casings, “plates” and insulators of the gigantic condensers, were all located amidship on a center line, reaching clear through from the top to the bottom of the hull, and reaching from the forward to the rear rep-ray generators; that is, from points about 110 feet from bow and stern. The crew’s quarters were arranged on both sides of the coils. To the outside of these, where the several decks touched the hull, were located the various pieces of phone, scope and dis ray apparatus.
@@ -56,7 +56,7 @@ The Hans loved their ease, and despite the fact that this was a war ship, every 
 ---
 
 ===Chinese===
-离子磁线圈充任那些巨型电容器的外壳、"极板"和绝缘体，全部装在船舯一条中心线上，从船壳顶直贯到底，又从前面一台斥力发生器排到后面一台，也就是排到离艇首艇尾各约 110 英尺的地方。水手的舱位排在线圈两侧。再往外，几层甲板贴着船壳的地方，装着电话、观测和裂解射线的种种设备。
+离子磁线圈充任那些巨型电容器的外壳、“极板”和绝缘体，全部装在船舯一条中心线上，从船壳顶直贯到底，又从前面一台斥力发生器排到后面一台，也就是排到离艇首艇尾各约 110 英尺的地方。水手的舱位排在线圈两侧。再往外，几层甲板贴着船壳的地方，装着电话、观测和裂解射线的种种设备。
 
 我用超波镜（调在望远兼透视档）凝望的这条船，全船水手满打满算约 150 人。若不是他们那一张张恶毒的黄脸上神情紧张，我简直要疑心自己在看 25 世纪的一场游览，因为船上没有一个人跑动，看不出半点忙乱。
 
@@ -108,7 +108,7 @@ I was free of the trap in which I had been caught, but unable to take advantage 
 ===Chinese===
 终于，在艇首指向汉船那么零点几秒的一瞬，我按下了火箭枪的按钮。我命中了，但不准。弹丸擦着船壳的上部掠过。饶是这样，它也造成了可怕的破坏。爆炸砸塌了直径约五十英尺的一片，把顶甲板毁了一部分。
 
-打出火箭的同一瞬间，我为了逃出那团翻滚空气的乱局，拚死一搏，扳开搭扣，把乌尔特隆配重能丢的全丢了。俯冲艇向上射去，像一颗直蹿水面的气泡。
+打出火箭的同一瞬间，我为了逃出那团翻滚空气的乱局，拼死一搏，扳开搭扣，把乌尔特隆配重能丢的全丢了。俯冲艇向上射去，像一颗直蹿水面的气泡。
 
 我脱出了那个陷住我的罗网，却没法利用汉船上那一团混乱。
 
